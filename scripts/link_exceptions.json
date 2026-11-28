@@ -1857,6 +1857,10 @@
     {
       "sentence": "*Finally, teachers do not have to take the age of their students into account in selecting a particular type of guidance.",
       "target": "wiki/methods/qualitative/Accounts.md"
+    },
+    {
+      "sentence": "This suggests that “strong guidance” does not necessarily mean “specific guidance;” other dimensions such as the frequency and duration of the guidance might be more imperative to help reduce the demands of inquiry-based learning on working memory.*",
+      "target": "wiki/facts/global/Dimensions.md"
     }
   ],
   "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Demantowsky_Waldis_2014_HistoryEducation.md": [
@@ -1875,6 +1879,12 @@
     {
       "sentence": "**聚焦因子比较，淡化微观设计差异** 作为对 800 余项元分析的综合，其核心旨趣在于横向比较各类学校与教学影响因子的相对效力，难以刻画单一教学设计特征的细致形态。",
       "target": "wiki/methods/quantitative/Journal Impact Factor.md"
+    }
+  ],
+  "wiki/persons/us/Cindy E. Hmelo-Silver.md": [
+    {
+      "sentence": "**1980 年代** 最初接受作业治疗与康复医学训练，深刻体会到临床医学教育中传统灌输教学与真实病理诊疗脱节的弊端，萌发对问题导向学习的研究热情。",
+      "target": "wiki/concepts/instruction-pedagogy/Homework.md"
     }
   ]
 }

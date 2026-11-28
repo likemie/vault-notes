@@ -72,7 +72,7 @@ related_persons:
 confidence: high
 status: active
 created: 2026-09-10
-updated: 2026-11-15
+updated: 2026-11-28
 ---
 
 ---
@@ -91,19 +91,19 @@ updated: 2026-11-15
 
 > [!timeline] 生平与职涯
 > - **1990 年代** 于伊利诺伊大学厄巴纳-香槟分校（UIUC）师从著名认知心理学家 Richard C. Anderson 获得博士学位，深耕儿童协作推理（Collaborative Reasoning）与论证对话。
-> - **2000 年代初** 进入罗格斯大学教育研究生院任教，系统聚焦科学探究、[[Reflexivity\|反思性]]论证与概念转变教学。
-> - **2007** 与 [[Cindy E. Hmelo-Silver]] 及 Ravit Golan Duncan 联合发表对 Kirschner, Sweller, & Clark (2006) 的里程碑式反驳文章，开启学习科学界捍卫[[Inquiry-Based Learning\|指导式探究]]与问题导向学习的国际辩论。
+> - **2000 年代初** 进入罗格斯大学教育研究生院任教，系统聚焦科学探究、[[Reflexivity\|反思性]]论证与概念转变教学，并剖析学校探究任务与[[Authentic Science Practices|真实科学实践]]的认识论差距（Chinn & Malhotra, 2002b）。
+> - **2007** 与 [[Cindy E. Hmelo-Silver]] 及 Ravit Golan Duncan 联合发表对 Kirschner, Sweller, & Clark (2006) 的代表性反驳文章，开启学习科学界捍卫[[Inquiry-Based Learning\|指导式探究]]与问题导向学习的国际辩论。
 > - **2011** 在《教育心理学家》发表纲领性文章，系统提出扩展[[Epistemic Cognition\|认识论认知]][[Analytic Framework\|分析框架]]，推动教育[[Epistemology\|认识论]]从发展心理学向[[Practical Epistemology\|实践认识论]]转型。[[Argument_Chinn_2011_EducPsychol\|(Chinn et al., 2011)]]
 > - **2014–2020** 进一步提炼出著名的 [[AIR Model of Epistemic Cognition\|AIR]] 认识论认知模型；主持研发[[National Science Foundation\|美国国家科学基金会]]资助的“促进情境化科学探究推理项目”（[[PRACCIS]]）；与 Duncan 提炼出探究学习六要素分析框架。
-> - **2023** 与 [[Ton de Jong]] 等国际学者联合发表反击[[Direct Instruction\|直接教学]]绝对优越论的综述，系统捍卫指导式探究在深层概念建构中的实证基石。[[Argument_DeJong_2023_ERR\|(De Jong et al., 2023)]]
+> - **2023** 与 [[Ton de Jong]] 等国际学者联合发表反击[[Direct Instruction\|直接教学]]绝对优越论的综述，系统捍卫指导式探究在深层概念建构中的实证基础。[[Argument_DeJong_2023_ERR\|(De Jong et al., 2023)]]
 > - **2025** 与 Duncan 在《认知与教学》（*Cognition and Instruction*）联合发表论证质量评价专论，确立超越图尔敏句法形式、直达因果机制与[[Epistemic Ideals\|认识论理想]]的新[[Paradigm\|范式]]。[[Argument_Duncan_2025_CI\|(Duncan & Chinn, 2025)]]
 
 ---
 
 > [!thought-timeline] 思想发展
-> - **1990–2000 年代 — 协作论证对话与指导探究奠基阶段** 聚焦课堂日常对话中的论辩与推理结构，反驳认知负荷派将探究教学贬低为无指导试错的观点，确立[[Scaffolding\|脚手架]]支持在探究中的核心地位。
->   - **代表著作** *Collaborative reasoning: Language rich approaches to reading comprehension* (2001); *Scaffolding and achievement in problem-based and inquiry learning: A response to Kirschner, Sweller, and Clark (2006)* (2007, 与 C. E. Hmelo-Silver & R. G. Duncan 合著).
->   - **关键概念／方法** 协作推理、探究脚手架、论证对话。
+> - **1990–2000 年代 — 协作论证对话与指导探究确立阶段** 聚焦课堂日常对话中的论辩与推理结构，反驳认知负荷派将探究教学贬低为无指导试错的观点，确立[[Scaffolding\|脚手架]]支持在探究中的核心地位，并界定学校探究与[[Authentic Science Practices|真实科学实践]]的认识论特征（Chinn & Malhotra, 2002b; [[Argument_Lazonder_2016_RER\|Lazonder & Harmsen, 2016]]）。
+>   - **代表著作** *Collaborative reasoning: Language rich approaches to reading comprehension* (2001); *Epistemologically authentic inquiry in schools: A theoretical framework for evaluating inquiry tasks* (2002, 与 B. A. Malhotra 合著); *Scaffolding and achievement in problem-based and inquiry learning: A response to Kirschner, Sweller, and Clark (2006)* (2007, 与 C. E. Hmelo-Silver & R. G. Duncan 合著).
+>   - **关键概念／方法** 协作推理、探究脚手架、论证对话、[[Authentic Science Practices|真实科学实践]]。
 >   - **阶段转向** 从微观阅读理解对话走向跨学科复杂探究与教学[[Paradigm\|范式]]论争。
 > - **2010 年代 — [[Epistemic Cognition\|认识论认知]] [[AIR Model of Epistemic Cognition\|AIR]] 模型与实践转向阶段** 批判传统个人[[Epistemology\|认识论]][[Questionnaire\|问卷]]的抽象性与脱嵌性，系统引入[[Theory of Knowledge\|知识论]]哲学，构建由目标（Aims）、理想（Ideals）与[[Reliable Epistemic Processes\|可靠过程]]（Reliable processes）构成的三[[Metacognition\|元认知]]模型。
 >   - **代表著作** *Expanding the [[Dimensions|dimensions]] of epistemic cognition: Arguments from philosophy and psychology* (2011); *Epistemic cognition and evaluating information: Applying the AIR model* (2014); *[[PRACCIS]]: Promoting reasoning and conceptual change in science* (2018).
@@ -116,18 +116,21 @@ updated: 2026-11-15
 
 ---
 
-> [!claim] 核心思想
-> 真正的学习是学习者在富有社会互动支持的共同体中行使[[Epistemic Agency\|认识能动性]]，协调经验证据与替代性理论模型，并在元[[Epistemology\|认识论]]审议中达成[[Knowledge Building Theory|知识建构]]。被动吸收预制结论或机械执行探究步骤与此不同。科学教育的核心目标不仅在于掌握既定结论，更在于培育学生对什么是可靠证据生成过程、什么构成了良好解释标准的深刻认识论反思。
-
-> [!citation-card] 论科学探究教学的六大认识论要素
-> 有效的科学探究必须具备六个本质要素：自主生成新知、高阶主动认知加工、依托经验证据、行使认识能动性、复杂推理协调以及参与共同体批判协商。照方抓药的烹饪式实验与此不同。[[Argument_DeJong_2023_ERR\|(De Jong et al., 2023, p. 2)]]
+> [!person-thesis] 主张一｜科学探究是以认识能动性与共同体批判协商为核心的知识建构实践
+> 真正的学习是学习者在富有社会互动支持的共同体中行使[[Epistemic Agency\|认识能动性]]，协调经验证据与替代性理论模型，并在元[[Epistemology\|认识论]]审议中达成[[Knowledge Building Theory|知识建构]]。科学教育的核心目标除了掌握既定结论，还在于培育学生对什么是可靠证据生成过程、什么构成了良好解释标准的深刻认识论反思。[[Argument_DeJong_2023_ERR\|(De Jong et al., 2023, p. 2)]]
 >
-> *[[Inquiry-Based Learning\|inquiry-based instruction]] is defined by six essential elements: generating knowledge, active intellectual work, using evidence, exercising epistemic agency, complex reasoning, and engaging in collaborative communities.*
+> > [!thesis-quote] *Educational Research Review*（2023）
+> > 有效的科学探究必须具备六个本质要素：自主生成新知、高阶主动认知加工、依托经验证据、行使认识能动性、复杂推理协调以及参与共同体批判协商。照方抓药的烹饪式实验与此不同。[[Argument_DeJong_2023_ERR\|(De Jong et al., 2023, p. 2)]]
+> >
+> > *[[Inquiry-Based Learning\|inquiry-based instruction]] is defined by six essential elements: generating knowledge, active intellectual work, using evidence, exercising epistemic agency, complex reasoning, and engaging in collaborative communities.*
 
-> [!citation-card] 论[[Epistemic Cognition\|认识论认知]]的 [[AIR Model of Epistemic Cognition\|AIR]] 三元构架
-> 认识论认知是学习者在特定情境中对[[Epistemic Aims\|认识目标]]（寻求真理或理解）、[[Epistemic Ideals\|认识论理想]]（评估知识质量的标准，如因果机制、预测力与观察[[Reliability\|可靠性]]）以及可靠认识过程（生成符合理想的知识主张的程序与方法）的协调与反思。静止的心理特质与此不同。[[Argument_Duncan_2025_CI\|(Duncan & Chinn, 2025, pp. 222–223)]]; [[Argument_Chinn_2011_EducPsychol\|(Chinn et al., 2011, pp. 142–144)]]
+> [!person-thesis] 主张二｜认识论认知由认识目标、认识论理想与可靠认识过程三元协同构成
+> 认识论认知是在具体情境中围绕[[Epistemic Aims\|认识目标]]、[[Epistemic Ideals\|认识论理想]]与[[Reliable Epistemic Processes\|可靠过程]]展开的动态实践与元认识论协调，从而超越了将认识论视为孤立、静态心理信念的传统测量观。[[Argument_Duncan_2025_CI\|(Duncan & Chinn, 2025, pp. 222–223)]]; [[Argument_Chinn_2011_EducPsychol\|(Chinn et al., 2011, pp. 142–144)]]
 >
-> *The AIR model conceptualizes epistemic cognition as comprised of epistemic aims, epistemic ideals used to evaluate epistemic products, and [[Reliable Epistemic Processes]] used to [[Achieve]] those aims.*
+> > [!thesis-quote] [[Argument_Duncan_2025_CI|Duncan and Chinn (2025)]] 与 [[Argument_Chinn_2011_EducPsychol|Chinn et al. (2011)]]
+> > 认识论认知是学习者在特定情境中对[[Epistemic Aims\|认识目标]]（寻求真理或理解）、[[Epistemic Ideals\|认识论理想]]（评估知识质量的标准，如因果机制、预测力与观察[[Reliability\|可靠性]]）以及可靠认识过程（生成符合理想的知识主张的程序与方法）的协调与反思。静止的心理特质与此不同。[[Argument_Duncan_2025_CI\|(Duncan & Chinn, 2025, pp. 222–223)]]; [[Argument_Chinn_2011_EducPsychol\|(Chinn et al., 2011, pp. 142–144)]]
+> >
+> > *The AIR model conceptualizes epistemic cognition as comprised of epistemic aims, epistemic ideals used to evaluate epistemic products, and [[Reliable Epistemic Processes]] used to [[Achieve]] those aims.*
 
 ---
 
@@ -139,7 +142,7 @@ updated: 2026-11-15
 
 ---
 
-> [!citation-card] 学习科学界对 Chinn 理论贡献的定性评价
+> [!citation-card] Duncan et al. 论 Chinn 的认识论认知转向
 > Chinn 与合作伙伴通过将当代[[Epistemology\|认识论]]哲学与真实科学课堂实践深度打通，成功带领教育心理学跨越了个体抽象信念的狭窄视角，将[[Epistemic Cognition\|认识论认知]]确立为当代学习科学最具活力的实践研究纲领之一。[[Argument_Duncan_2025_CI\|(Duncan & Chinn, 2025, pp. 221–224)]]
 >
 > *Clark Chinn's integrative scholarship bridges philosophy and the learning sciences, transforming epistemic cognition from passive survey measures into vibrant situated classroom inquiry.*
@@ -181,6 +184,7 @@ updated: 2026-11-15
 > | [[AIR Model of Epistemic Cognition]] | 理论 | 核心开创者，系统建构目标、理想与[[Reliable Epistemic Processes\|可靠过程]]三元框架。 |
 > | [[Inquiry-Based Learning]] | 概念 | 提出科学探究六要素模型，系统反驳[[Direct Instruction\|直接教学]]绝对优越论。 |
 > | [[Epistemic Agency]] | 概念 | 将认识主体性从行为参与深化为元[[Epistemology\|认识论]]审议与因果准则共建。 |
+> | [[Authentic Science Practices]] | 概念 | 建立学校探究任务认识论真实性的理论评估框架（Chinn & Malhotra, 2002b）。 |
 > | [[PRACCIS]] | 项目 | 主持研发的大型科学探究课程，将 AIR 认知模型转化为实践支架。 |
 > | 罗格斯大学（Rutgers University） | 组织 | 长期任教与研究基地。 |
 > | 国际学习科学学会（ISLS） | 组织 | 学术共同体核心依托。 |

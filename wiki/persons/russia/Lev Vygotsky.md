@@ -5,7 +5,7 @@ aliases:
   - 维果茨基
   - 列夫·维果茨基
   - 维高斯基
-summary: "苏联心理学家，社会文化心理学与文化-历史活动理论奠基人，提出最近发展区（ZPD）、心理中介工具与科学/自发概念区分，对社会实在论课程设计、对话教学及跨国活动理论产生深远影响"
+summary: "苏联心理学家，社会文化心理学与文化-历史活动理论创立者，提出最近发展区（ZPD）、心理中介工具与科学/自发概念区分，对社会实在论课程设计、对话教学及跨国活动理论产生深远影响"
 type: person
 cssclasses:
   - person-page
@@ -18,7 +18,7 @@ person_related_color: "#e0e7ff"
 confidence: high
 status: draft
 created: 2026-06-06
-updated: 2026-11-15
+updated: 2026-11-28
 born: "1896"
 died: "1934"
 lifespan: "1896–1934"
@@ -64,7 +64,7 @@ related_arguments:
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 苏联心理学家、教育心理学家，文化-历史心理学（Cultural-Historical Psychology）奠基人，前帝俄与早期苏联心理学革新者。
+> - **身份位置** 苏联心理学家、教育心理学家，文化-历史心理学（Cultural-Historical Psychology）创立者，前帝俄与早期苏联心理学革新者。
 > - **核心角色** 20 世纪社会文化理论（Sociocultural Theory）与第一代文化-历史[[Third Generation Activity Theory\|活动理论]]（CHAT）创始人；在心理学与教育学交汇处构建了中介符号、概念分化与社会认知发展的理论框架。
 > - **代表贡献** 提出心理中介三角（第一代活动理论）；提出科学概念与自发概念的[[Epistemology\|认识论]]区分；提出[[Zone of Proximal Development\|最近发展区]]（ZPD）与[[Scaffolding\|认知支架]]（Cognitive Scaffolding）理论。[[Argument_McPhail_2023_JCS\|(McPhail et al., 2023, p. 4)]]; [[Argument_Wang_2025_CE\|(Wang & McLaughlin, 2025, pp. 590, 596)]]
 
@@ -91,22 +91,21 @@ related_arguments:
 
 ---
 
-> [!claim] 核心思想
-> 人类高级心理功能由社会文化符号、语言与工具（Mediating Tools）所中介，超越单纯的生物神经刺激；学习是一个嵌入在社会历史与人际互动中的合作过程，学校系统教育通过传授科学概念引导认知发展。
-
-> [!claim] 科学概念与自发概念的分化
-> 维果茨基将概念区分为**科学概念（scientific concepts）** 与**自发概念（spontaneous concepts）**。科学概念是在学校教育中系统传授的、具有明确逻辑体系与抽象结构的知识；自发概念是在日常生活经验中自然形成的、缺乏系统结构的知识。这一区分被[[Social Realism\|社会实在论]]（Social Realism）学者作为划分“日常知识”与“[[Epistemology\|认识论]]知识/强大知识”的关键来源。[[Argument_McPhail_2023_JCS\|(McPhail et al., 2023, p. 4)]]
-
-> [!claim] 社会文化互动与传统对话信念的亲和
-> 维果茨基断言社会互动是认知深化的核心中介。在东亚高压考试与教学改革语境中，这一论断被发现与[[Confucius\|孔子]]关于“启发式[[Dialogue in Education|对话教学]]有助于深度思考”的古老传统信念产生了深刻的[[Selective Affinity\|选择性亲和]]（Selective Affinity），帮助本土教师消解了对外来以学生为中心教育（[[Learner-Centred Education\|LCE]]）的异己感。[[Argument_Wang_2025_CE\|(Wang & McLaughlin, 2025, p. 596)]]
-
-> [!claim] [[Scaffolding\|认知支架]]与社会化引导
-> 维果茨基学派提出**认知支架（Cognitive Scaffolding）** 与[[Zone of Proximal Development\|最近发展区]]理论，强调儿童通过社交世界（如照料者与教师）的持续引导获得文化性认知工具，其技能建构嵌入社会互动之中。[[Argument_Li_2012_Cambridge\|(Li, 2012, p. 198)]]
-
-> [!citation-card] 关键表述
-> 科学概念与自发概念的区分，为课程设计中理解日常知识与[[Theoretical Knowledge\|理论知识]]的区别提供了坚实基础。（p.4）
+> [!person-thesis] 主张一｜高级心理功能由社会文化符号中介，科学概念与自发概念分化构成课程认识论基础
+> 人类高级心理功能由社会文化符号、语言与工具（Mediating Tools）所中介，学习是嵌入在社会历史与人际互动中的合作过程。维果茨基将概念区分为**科学概念（scientific concepts）** 与**自发概念（spontaneous concepts）** 前者在学校教育中系统传授，具有明确逻辑体系与抽象结构；后者在日常生活经验中自然形成，缺乏系统结构。这一区分被[[Social Realism\|社会实在论]]（Social Realism）学者作为划分“日常知识”与“[[Epistemology\|认识论]]知识/强大知识”的关键来源。[[Argument_McPhail_2023_JCS\|(McPhail et al., 2023, p. 4)]]
 >
-> *"Vygotsky's distinction between scientific and spontaneous concepts provides a foundational basis for distinguishing between everyday and theoretical knowledge in curriculum design." [[Argument_McPhail_2023_JCS\|(McPhail et al., 2023, p. 4)]]*
+> > [!thesis-quote] [[Argument_McPhail_2023_JCS|McPhail et al. (2023)]] 转述 Vygotsky 概念分化理论
+> > 科学概念与自发概念的区分，为课程设计中理解日常知识与[[Theoretical Knowledge\|理论知识]]的区别提供了坚实基础。（p.4）
+> >
+> > *"Vygotsky's distinction between scientific and spontaneous concepts provides a foundational basis for distinguishing between everyday and theoretical knowledge in curriculum design." [[Argument_McPhail_2023_JCS\|(McPhail et al., 2023, p. 4)]]*
+
+> [!person-thesis] 主张二｜最近发展区与认知支架通过社会互动引导儿童获得文化性认知工具
+> 维果茨基学派提出 **[[Scaffolding\|认知支架]]（Cognitive Scaffolding）** 与[[Zone of Proximal Development\|最近发展区]]（ZPD）理论，强调儿童通过照料者、教师与同伴等社交世界的持续引导获得文化性认知工具，其技能建构嵌入社会互动之中（[[Argument_Li_2012_Cambridge\|Li, 2012, p. 198]]）；在当代东亚高压考试与教学改革语境中，这一社会互动促进认知深化的论断亦与[[Confucius\|孔子]]“启发式[[Dialogue in Education|对话教学]]”传统产生[[Selective Affinity\|选择性亲和]]（[[Argument_Wang_2025_CE\|Wang & McLaughlin, 2025, p. 596]]），并持续启发探究教学中的支架设计（Vygotsky, 1978; [[Argument_Lazonder_2016_RER\|Lazonder & Harmsen, 2016]]）。
+>
+> > [!thesis-quote] [[Argument_Wang_2025_CE|Wang and McLaughlin (2025)]] 论社会互动与对话传统亲和
+> > 维果茨基关于社会互动促进认知发展的见解，恰好呼应了[[Confucius\|孔子]]关于对话式教学有助于深度思考的古老信念。（p.596）
+> >
+> > *"Vygotsky’s insights echo Confucius’ beliefs that [[Dialogue in Education|dialogic teaching]] contributes to deep thinking." [[Argument_Wang_2025_CE\|(Wang & McLaughlin, 2025, p. 596)]]*
 
 ---
 
@@ -124,7 +123,7 @@ related_arguments:
 ---
 
 > [!person-network] 关系网络
-> - **研究伙伴 / 莫斯科三人组** Alexander Luria & Alexei Leontiev — 1920–1930 年代共同奠定苏联文化-历史心理学与早期[[Third Generation Activity Theory\|活动理论]]。
+> - **研究伙伴 / 莫斯科三人组** Alexander Luria & Alexei Leontiev — 1920–1930 年代共同创立苏联文化-历史心理学与早期[[Third Generation Activity Theory\|活动理论]]。
 > - **继承与扩展者** [[Yrjö Engeström]] — 在 Vygotsky 心理中介三角基础上增加共同体、规则与劳动分工，发展出第二代与[[Third Generation Activity Theory\|第三代活动理论]]。[[Argument_Wang_2025_CE\|(Wang & McLaughlin, 2025, p. 590)]]
 > - **理论吸收者** Graham McPhail & [[Michael Young]] — 吸收其科学概念与自发概念区分，构建[[Social Realism\|社会实在论]]与 [[Curriculum Design Coherence Model\|CDCM]] 课程框架。[[Argument_McPhail_2023_JCS\|(McPhail et al., 2023, p. 4)]]
 > - **思想对话与文化亲和** [[Confucius]] — 维果茨基的社会认知中介论在东亚教育实践中与孔子启发式对话传统产生[[Selective Affinity\|选择性亲和]]。[[Argument_Wang_2025_CE\|(Wang & McLaughlin, 2025, p. 596)]]
