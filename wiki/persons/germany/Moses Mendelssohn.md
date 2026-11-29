@@ -34,6 +34,7 @@ related_concepts:
   - "[[Aesthetic Autonomy]]"
   - "[[Ontology]]"
   - "[[Sensual Cognition]]"
+  - "[[Naïve and Sentimental Poetry]]"
 related_persons:
   - "[[Gottfried Wilhelm Leibniz]]"
   - "[[Alexander Gottlieb Baumgarten]]"
@@ -43,17 +44,18 @@ related_persons:
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch01]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch02]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch03]]"
 confidence: high
 status: active
 created: "2026-11-14"
-updated: 2026-11-24
+updated: 2026-11-29
 ---
 
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 18 世纪德国[[Enlightenment|启蒙运动]]核心哲学家，[[Gottfried Wilhelm Leibniz|莱布尼茨]]-沃尔夫理性主义传统在情感与心理[[Philosophical Aesthetics|美学]]方向上的代表人物。
-> - **核心角色** 在[[Alexander Gottlieb Baumgarten|亚历山大·戈特利布·鲍姆加登]]（Alexander Gottlieb Baumgarten）的[[Epistemology|认识论]]美学之外开辟情感与接受美学维度，搭建起从理性主义向德国古典主义[[Aesthetic Education|美育]]思想过渡的桥梁。
+> - **身份位置** 18 世纪德国[[Enlightenment|启蒙运动]]核心哲学家（1729–1786），[[Gottfried Wilhelm Leibniz|莱布尼茨]]-沃尔夫理性主义传统在情感与心理[[Philosophical Aesthetics|哲学美学]]方向上的代表人物。
+> - **核心角色** 在[[Alexander Gottlieb Baumgarten|亚历山大·戈特利布·鲍姆加登]]（Alexander Gottlieb Baumgarten）的[[Epistemology|认识论]]美学之外开辟情感与接受美学维度，构建起从理性主义向德国古典主义[[Aesthetic Education|审美教育]]思想过渡的桥梁。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, pp. 13–15)]]；[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, p. 42)]]
 > - **代表贡献** 提出作为第三灵魂官能的[[Disinterested Pleasure|赞许能力]]（*Billigungsvermögen*）、在德国哲学中系统阐发[[The Sublime|崇高]]与素朴概念、首创艺术符号分类体系。
 
 > [!citation-card] 门德尔松论人性完善
@@ -64,12 +66,12 @@ updated: 2026-11-24
 ---
 
 > [!timeline] 生平与职涯
-> - **1729** 出生于德国。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, p. 13)]]
+> - **1729** 出生于德国德绍。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, p. 13)]]
 > - **1755** 仿效沙夫茨伯里（Shaftesbury）《道德家》的体裁与文风，发表《论情感的书信》（*Briefe über die Empfindungen*），确立其情感美学与完美论的基本框架。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, pp. 14–15)]]
 > - **1757–1758** 先后发表《论美的艺术与自由艺术的主要原则》与《论自由艺术中的崇高与素朴》，系统推进表象完美论、符号艺术分类及崇高理论。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, pp. 14, 17–18)]]
 > - **1761** 发表《狂想曲，或论情感书信补遗》（*Rhapsodie*），提出感官愉悦促进诸心理官能和谐游戏的观点。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, pp. 14, 17)]]
 > - **1785** 将灵魂第三官能“感觉官能”重新命名为“赞许能力（*Billigungsvermögen*）”。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, p. 19)]]
-> - **1786** 逝世。
+> - **1786** 逝世于柏林。
 
 ---
 
@@ -101,18 +103,34 @@ updated: 2026-11-24
 
 > [!influence-path] 影响路径
 > - **接受美学与心理学路径** 从鲍姆加登侧重艺术生产的规则诗学转向强调愉悦与接受的心理美学，经莫里茨（Karl Philipp Moritz）发展至高峰。
-> - **古典主义美育路径** 将艺术视为实现人性全面发展与官能和谐的工具，直接开启了[[Friedrich Schiller|席勒]]（Friedrich Schiller）《审美教育书简》与歌德（J. W. Goethe）《威廉·迈斯特的学习时代》的美育传统。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, pp. 14, 19)]]
-> - **批判哲学与浪漫派先声** 其“赞许能力”直接成为[[Immanuel Kant|康德]]“无功利愉悦”的先驱；素朴概念深刻影响了席勒对素朴诗的界定；自然符号与任意符号的艺术分类被莱辛（Gotthold Ephraim Lessing）和赫尔德（[[Johann Gottfried von Herder|Johann Gottfried Herder]]）继承改造。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, p. 18)]]
+> - **古典主义美育路径** 将艺术视为实现人性全面发展与官能和谐的工具，直接启发了席勒《审美教育书简》关于人性协调与感性救赎的构想，其素朴理论亦成为席勒《论素朴的诗与感伤的诗》的核心先声。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, pp. 14, 18–19)]]；[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, p. 42)]]
+> - **批判哲学先驱** 其“赞许能力”直接成为康德“无利害快感”的先驱概念，促成了第三批判将鉴赏判断确立为连接理论哲学与实践哲学的独立桥梁。[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, pp. 28–29)]]
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Hammermeister_2002_Cambridge_Ch01|Hammermeister (2002)]] — [[Argument_Hammermeister_2002_Cambridge_Ch01|第 1 章]]分析其情感转向在争取艺术自主上的得失；[[Argument_Hammermeister_2002_Cambridge_Ch02|第 2 章]]考订其赞许能力对康德无利害快感的思想史谱系贡献。
+> - [[Argument_Hammermeister_2002_Cambridge_Ch01|Hammermeister (2002)]] — 析门德尔松美学贡献：第 1 章论情感转向与赞许能力；第 2 章论其对康德无利害快感的思想史奠立作用；第 3 章论其素朴概念与美育思想对席勒的启发（pp. 14, 18–19, 42）。
 
 ---
 
 > [!person-network] 关系网络
-> - **同时代互补者** [[Alexander Gottlieb Baumgarten|鲍姆加登]] — 门德尔松认同美感基于“[[Sensual Cognition|清晰而混乱的认识]]”，但将研究重心从认识论转向心理学与情感愉悦。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, pp. 13–15, 18)]]
+> - **同时代互补者** [[Alexander Gottlieb Baumgarten|鲍姆加登]] — 门德尔松认同美感基于清晰而混乱的认识，但将研究重心从认识论转向心理学与情感愉悦。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, pp. 13–15, 18)]]
 > - **思想先驱** [[Gottfried Wilhelm Leibniz|莱布尼茨]] — 沿用其完美宇宙预设与认知层级，但打破真、善、美与完善之间的绝对等同。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, pp. 13–16)]]
-> - **后世继承者** [[Immanuel Kant|康德]] — 吸收并激进化了门德尔松的赞许能力与美学主观化转向，而在崇高理论方面取代了门德尔松的影响。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, pp. 17–20)]]
+> - **后世思想继承者** [[Immanuel Kant|康德]]与[[Friedrich Schiller|席勒]] — 康德继承其赞许能力并激进化为主观无利害快感；席勒继承其素朴范畴与人性官能和谐的美育理想。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, pp. 17–20)]]；[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, p. 42)]]
+
+---
+
+> [!debates] 学术争议
+>
+> > [!axis] 赞许能力的心理学归因 vs 纯粹审美先验性
+> > 争论门德尔松对赞许能力的心理学界定是否足以确立审美的普遍必然性。
+> >
+> > - **启蒙经验心理学立场** 认为通过分析感官愉悦、同情与官能和谐的经验心理事实，能够为人性完善与审美共通感提供充分的世俗依据。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, pp. 14–19)]]
+> > - **康德先验哲学批判** 康德认为经验心理学进路无法提供普遍必然的鉴赏法则，主张必须摆脱生理快感与心理归纳，在先验认识官能的自由游戏中寻求审美的先天根据。[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, pp. 27–29)]]
+
+> [!critique] 批评索引
+> - [[Argument_Hammermeister_2002_Cambridge_Ch02|Hammermeister (2002)]] — 阐发康德对门德尔松经验主义心理学美学的扬弃，指出赞许能力虽具开创性，但在未完成先验演绎前仍受制于心理偶然性（pp. 28–29）。
+
+> [!warning] 未解问题与边界
+> 门德尔松将审美体验锚定于人性的整体完善与官能和谐，这一目标使得美在最终目的上依然紧密附着于启蒙伦理学的善，未能在体系内部彻底实现审美价值与道德伦理的完全决裂。
 
 ---
 
@@ -123,3 +141,5 @@ updated: 2026-11-24
 > | [[Philosophical Aesthetics]] | 概念 | 推动美学从规则生产论向接受心理学和人性美育范式转移。[[Argument_Hammermeister_2002_Cambridge_Ch01\|(Hammermeister, 2002, pp. 18–19)]] |
 > | [[Disinterested Pleasure]] | 概念 | 提出赞许能力，将审美愉悦剥离认知与欲望并推动艺术自主。[[Argument_Hammermeister_2002_Cambridge_Ch01\|(Hammermeister, 2002, pp. 18–19)]] |
 > | [[The Sublime]] | 概念 | 将崇高界定为超越感官瞬间把握之伟岸，产生混合着赞叹的复合情感。[[Argument_Hammermeister_2002_Cambridge_Ch01\|(Hammermeister, 2002, pp. 17–18)]] |
+> | [[Naïve and Sentimental Poetry]] | 概念 | 率先系统界定素朴范畴，直接启迪席勒区分素朴与感伤两种诗性态度。[[Argument_Hammermeister_2002_Cambridge_Ch01\|(Hammermeister, 2002, p. 18)]]；[[Argument_Hammermeister_2002_Cambridge_Ch03\|(Hammermeister, 2002, p. 42)]] |
+> | [[Friedrich Schiller]] | 人物 | 思想后继，受其人性完善论与素朴范畴启迪建立审美教育书简体系。[[Argument_Hammermeister_2002_Cambridge_Ch03\|(Hammermeister, 2002, p. 42)]] |

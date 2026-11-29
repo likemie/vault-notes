@@ -30214,6 +30214,8 @@
     "建制学者与强世功, 2022": "建制学者与强世功, 2022",
     "建构命题 (1982)": "建构命题, 1982",
     "建构命题, 1982": "建构命题, 1982",
+    "弗兰克 (1989)": "弗兰克, 1989",
+    "弗兰克, 1989": "弗兰克, 1989",
     "弗里曼 (1987)": "弗里曼, 1987",
     "弗里曼 (1995)": "弗里曼, 1995",
     "弗里曼, 1987": "弗里曼, 1987",
@@ -97066,7 +97068,8 @@
       "seen_in": [
         "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch02.md",
         "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch03.md",
-        "wiki/concepts/educational-philosophy/Sensus Communis.md"
+        "wiki/concepts/educational-philosophy/Sensus Communis.md",
+        "wiki/persons/germany/Friedrich Hölderlin.md"
       ],
       "title": "Einführung in die frühromantische Ästhetik"
     },
@@ -117381,7 +117384,9 @@
         "Henrich, 1957"
       ],
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/persons/germany/Friedrich Hölderlin.md"
+      ],
       "title": "Der Begriff des Schönen in Schillers Ästhetik"
     },
     "Henrich, 1971": {
@@ -251357,6 +251362,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/persons/us/Michael W. Apple.md"
+      ],
+      "title": ""
+    },
+    "弗兰克, 1989": {
+      "aliases": [
+        "弗兰克, 1989",
+        "弗兰克 (1989)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "弗兰克, 1989"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/persons/germany/Friedrich Hölderlin.md"
       ],
       "title": ""
     },

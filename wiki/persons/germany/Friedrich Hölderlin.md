@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 11
+person_related_count: 15
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -49,15 +49,15 @@ related_arguments:
 confidence: high
 status: draft
 created: "2026-11-15"
-updated: 2026-11-28
+updated: 2026-11-29
 ---
 
 ---
 
 > [!person-profile] 人物档案
 > - **身份位置** 德国诗人与德国唯心论先驱思想家（1770–1843），与[[Georg Wilhelm Friedrich Hegel|黑格尔]]及[[Friedrich Wilhelm Joseph Schelling|谢林]]同窗于图宾根神学院。
-> - **核心角色** 在[[Friedrich Schiller|席勒]]的[[Immanuel Kant|康德]]式[[Philosophical Aesthetics|哲学美学]]与谢林、黑格尔的客观唯心论之间架设桥梁，首次论证单纯依靠概念反思无法通达绝对者，确立美与审美直观作为通向原初“存在”（*Seyn*）的通道。[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, pp. 55–56)]]；[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 64, 68–70)]]
-> - **代表贡献** 在《判断与存在》（1795）中论证命题判断即主客原初分割（*Ur-Theilung*），反对以[[Johann Gottlieb Fichte|费希特]]的“自我”作为终极原理；在《许佩里翁》与书简中提出超越二元论的“统一哲学”（philosophy of unification）。[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, pp. 55–56)]]；[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 68–70)]]
+> - **核心角色** 在[[Friedrich Schiller|席勒]]的[[Immanuel Kant|康德]]式[[Philosophical Aesthetics|哲学美学]]与谢林、黑格尔的客观唯心论之间架设桥梁，首次论证单纯依靠概念反思无法通达绝对者，确立美与审美直观作为通向原初“存在”（*Seyn*）的通道。[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, pp. 55–56)]]
+> - **代表贡献** 在《判断与存在》（1795）中论证命题判断即主客原初分割（*Ur-Theilung*），反对以[[Johann Gottlieb Fichte|费希特]]的“自我”作为终极原理；在《许佩里翁》与书简中提出超越二元论的“统一哲学”（philosophy of unification）。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 68–70)]]
 
 > [!citation-card] 人物定位的关键来源：判断作为主客的原初分割
 > 判断（*Urtheil*）在最高和最严格的意义上，是在理智直观中紧密合一的主体与客体的原初分离，是首先使主体与客体成为可能的那种分离，即原初分割（*Ur = Theilung*）。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, p. 68)]]
@@ -124,7 +124,7 @@ updated: 2026-11-28
 > > 争论荷尔德林诉诸感性美的统一哲学是真正解决了主客分离，还是仍停留在诗意隐喻层面。
 > >
 > > - **统一哲学阐释者（Frank, 1989）** [[Manfred Frank|曼弗雷德·弗兰克]]认为荷尔德林深刻洞察到反思结构的内在悖论，为摆脱理性中心主义提供了至关重要的客观唯心论通道。[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, pp. 55–56)]]
-> > - **体系反思批评派（Henrich, 1957）** 迪特尔·亨利希指出，若美仅仅在感官直观中映射存在，便难以通过概念论证解释这种美如何反过来统摄具体的社会生活与逻辑认知。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, p. 70)]]
+> > - **体系反思批评派（Henrich, 1957）** 迪特尔·亨利希指出，若美仅仅在感官直观中映射存在，便难以通过概念论证解释这种美如何反过来规范具体的社会生活与逻辑认知。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, p. 70)]]
 
 > [!critique] 批评索引
 > - [[Argument_Hammermeister_2002_Cambridge_Ch03|Hammermeister (2002)]] — 转述亨利希（1957）与弗兰克（1989）对荷尔德林的研究，剖析统一哲学对席勒美育模型的突破及其在处理感性直观与逻辑思维鸿沟时的内在张力（pp. 55–56, 70）。

@@ -15,10 +15,10 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 19
-person_related_level: 1
-person_related_stars: "⭐"
-person_related_color: "#dbeafe"
+person_related_count: 21
+person_related_level: 2
+person_related_stars: "⭐⭐"
+person_related_color: "#e0e7ff"
 born: "1714"
 died: "1762"
 lifespan: "1714–1762"
@@ -59,7 +59,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-11-14"
-updated: 2026-11-28
+updated: 2026-11-29
 ---
 
 ---
