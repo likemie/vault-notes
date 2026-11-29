@@ -1,6 +1,18 @@
 {
   "recentFiles": [
     {
+      "basename": "Argument_Maassen_Stensaker_2019_HEQ",
+      "path": "wiki/arguments/journal-articles/Higher Education Quarterly/Argument_Maassen_Stensaker_2019_HEQ.md"
+    },
+    {
+      "basename": "Argument_DeJong_2026_SHE",
+      "path": "wiki/arguments/journal-articles/Studies in Higher Education/Argument_DeJong_2026_SHE.md"
+    },
+    {
+      "basename": "Argument_DeJong_2024_SHE",
+      "path": "wiki/arguments/journal-articles/Studies in Higher Education/Argument_DeJong_2024_SHE.md"
+    },
+    {
       "basename": "Argument_VanderKloet_Campisi_2023_JHEPM",
       "path": "wiki/arguments/journal-articles/Journal of Higher Education Policy and Management/Argument_VanderKloet_Campisi_2023_JHEPM.md"
     },
@@ -9,16 +21,8 @@
       "path": "wiki/concepts/higher-education/Professional Support Staff.md"
     },
     {
-      "basename": "Argument_DeJong_2026_SHE",
-      "path": "wiki/arguments/journal-articles/Studies in Higher Education/Argument_DeJong_2026_SHE.md"
-    },
-    {
       "basename": "Enabling Bureaucracy",
       "path": "wiki/concepts/higher-education/Enabling Bureaucracy.md"
-    },
-    {
-      "basename": "Argument_DeJong_2024_SHE",
-      "path": "wiki/arguments/journal-articles/Studies in Higher Education/Argument_DeJong_2024_SHE.md"
     },
     {
       "basename": "Argument_Ryttberg_Geschwind_2021_TEM",
@@ -195,10 +199,6 @@
     {
       "basename": "Argument_Hammermeister_2002_Cambridge_Ch07",
       "path": "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch07.md"
-    },
-    {
-      "basename": "Argument_Dang_2017_ORE",
-      "path": "wiki/arguments/journal-articles/Oxford Review of Education/Argument_Dang_2017_ORE.md"
     }
   ],
   "omittedPaths": [],

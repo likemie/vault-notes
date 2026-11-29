@@ -54,7 +54,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-11-25
-updated: 2026-11-25
+updated: 2026-11-29
 ---
 
 ---
@@ -96,15 +96,15 @@ updated: 2026-11-25
 
 > [!logic-map]- 要素关系
 > ```mermaid
-> flowchart TD
->   A["学术体制主导话语规范"] --> B["从属屈从：承认学术至上价值序列"]
->   A --> C["技巧精熟：驾驭研究方法与论证规程"]
+> flowchart LR
+>   A["学术话语规范体系"] --> B["从属屈从<br>（认同教师中心）"]
+>   A --> C["技巧精熟<br>（方法与论证驾驭）"]
 >   B --> D["情境化表演与自我叙事"]
 >   C --> D
->   D --> E["话语可理解性 (Intelligibility) 门槛"]
->   E --> F["同行关系性相互承认 (Mutual Recognition)"]
->   F --> G["动态生成合法学术主体 (Legitimate Academicity)"]
->   G -.边界推移反哺.-> A
+>   D <--> E["话语可理解性门槛<br>（Intelligibility）"]
+>   E <--> F["关系性相互承认<br>（Mutual Recognition）"]
+>   F --> G["合法学术主体<br>（Legitimate Academicity）"]
+>   G -.边界推移与再生产.-> A
 > ```
 
 ---
