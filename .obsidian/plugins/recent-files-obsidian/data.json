@@ -5,6 +5,18 @@
       "path": "wiki/arguments/journal-articles/Higher Education Quarterly/Argument_Maassen_Stensaker_2019_HEQ.md"
     },
     {
+      "basename": "Triple Helix",
+      "path": "wiki/theories/university-industry-collaboration/Triple Helix.md"
+    },
+    {
+      "basename": "De-coupled Bureaucracy",
+      "path": "wiki/concepts/higher-education/De-coupled Bureaucracy.md"
+    },
+    {
+      "basename": "Complete Organisation",
+      "path": "wiki/concepts/higher-education/Complete Organisation.md"
+    },
+    {
       "basename": "Argument_VanderKloet_Campisi_2023_JHEPM",
       "path": "wiki/arguments/journal-articles/Journal of Higher Education Policy and Management/Argument_VanderKloet_Campisi_2023_JHEPM.md"
     },
@@ -187,18 +199,6 @@
     {
       "basename": "Cohort Study",
       "path": "wiki/methods/quantitative/Cohort Study.md"
-    },
-    {
-      "basename": "Cognitive Extent",
-      "path": "wiki/methods/quantitative/Cognitive Extent.md"
-    },
-    {
-      "basename": "Hammermeister_2002_Cambridge_英汉对照",
-      "path": "output/美学翻译/Hammermeister_2002_Cambridge_英汉对照.md"
-    },
-    {
-      "basename": "Argument_Hammermeister_2002_Cambridge_Ch07",
-      "path": "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch07.md"
     }
   ],
   "omittedPaths": [],
