@@ -38,3 +38,6 @@ private/
 /datasets/
 /output/
 /Users/
+
+# Rust build artifacts
+rust/*/target/

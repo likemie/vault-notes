@@ -29,6 +29,11 @@ from vaultlib import (  # noqa: E402
     yaml_quote,
 )
 
+try:
+    import _wiki_linker_rs as _RS_LINKER  # type: ignore[import-not-found]
+except ImportError:
+    _RS_LINKER = None
+
 ROOT = Path(__file__).resolve().parents[1]
 WIKI_DIR = ROOT / "wiki"
 INDEX_JSON = WIKI_DIR / "index.json"
@@ -197,15 +202,10 @@ def prune_link_exceptions(root, data):
     return kept
 
 
-def mask_link_exceptions(body, records, entries, boundary):
-    """Hide only excluded occurrences before the unchanged ordinary-link pipeline."""
-    if not records: return body, {}
+def build_exception_context(entries):
+    """Precompute entry lookup maps and optional Rust Aho-Corasick index for mask_link_exceptions."""
     entries = list(entries)
     by_path = {e.path: e for e in entries if e.type in {'concept', 'theory', 'method', 'instrument', 'person', 'fact'}}
-    units = list(link_exception_sentences(body))
-    counts = Counter(sentence for sentence, _, _ in units)
-    if any(counts[r['sentence']] > 1 for r in records):
-        raise ValueError('链接例外句子重复，请先改写区分或移除该例外')
     names = {}
     all_terms = []
     for entry in entries:
@@ -213,12 +213,30 @@ def mask_link_exceptions(body, records, entries, boundary):
             names.setdefault(link_exception_text(name).casefold(), set()).add(entry.path)
         if entry.path in by_path:
             all_terms.extend((term, entry.path) for term in {entry.title, *entry.aliases} if term)
+    rs_index = None
+    if _RS_LINKER is not None and not os.environ.get("WIKI_LINKER_NO_RUST"):
+        rs_index = _RS_LINKER.RsExceptionTermIndex(all_terms)
+    return by_path, names, all_terms, rs_index
+
+
+def mask_link_exceptions(body, records, entries, boundary, exc_context=None):
+    """Hide only excluded occurrences before the unchanged ordinary-link pipeline."""
+    if not records: return body, {}
+    if exc_context is not None:
+        by_path, names, all_terms, rs_index = exc_context
+    else:
+        by_path, names, all_terms, rs_index = build_exception_context(entries)
+    units = list(link_exception_sentences(body))
+    counts = Counter(sentence for sentence, _, _ in units)
+    if any(counts[r['sentence']] > 1 for r in records):
+        raise ValueError('链接例外句子重复，请先改写区分或移除该例外')
     protected = []
     # Preserve code, embeds, Markdown links and HTML; exclusions never edit these.
     for rx in (r'(?ms)^\s*(?:>\s*)?(`{3,}|~{3,})[^\n]*\n.*?^\s*(?:>\s*)?\1[^\n]*',
                r'`+[^`\n]*`+', r'!\[\[[^\]]*\]\]', r'!?\[[^\]]*\]\([^)]*\)', r'<[^>]*>'):
         protected.extend(m.span() for m in re.finditer(rx, body))
     spans = []
+    use_rust = rs_index is not None and not os.environ.get("WIKI_LINKER_NO_RUST")
     for sentence, start, end in units:
         blocked = {r['target'] for r in records if r['sentence'] == sentence and r['target'] in by_path}
         if not blocked: continue
@@ -229,6 +247,7 @@ def mask_link_exceptions(body, records, entries, boundary):
             if len(targets) == 1 and targets <= blocked:
                 label = match[2] if match[2] is not None else match[1]
                 spans.append((start + match.start(), start + match.end(), label))
+        all_valid = rs_index.find_all_valid_matches(raw) if use_rust else None
         for target in blocked:
             entry = by_path.get(target)
             if entry is None: continue
@@ -238,15 +257,22 @@ def mask_link_exceptions(body, records, entries, boundary):
                     if any(a.start() < match.end() and a.end() > match.start() for a in links): continue
                     if boundary(raw, match.start(), match.end(), term):
                         # Do not mask a short alias inside another target's longer term.
-                        longer = False
-                        for other, other_target in all_terms:
-                            if other_target == target or len(other) <= len(term): continue
-                            for candidate in re.finditer(re.escape(other), raw, re.I):
-                                if (candidate.start() <= match.start() and candidate.end() >= match.end()
-                                        and boundary(raw, candidate.start(), candidate.end(), other)):
-                                    longer = True
-                                    break
-                            if longer: break
+                        if all_valid is not None:
+                            ms, me, tlen = match.start(), match.end(), len(term)
+                            longer = any(
+                                other_target != target and other_len > tlen and os_ <= ms and oe_ >= me
+                                for os_, oe_, other_len, other_target in all_valid
+                            )
+                        else:
+                            longer = False
+                            for other, other_target in all_terms:
+                                if other_target == target or len(other) <= len(term): continue
+                                for candidate in re.finditer(re.escape(other), raw, re.I):
+                                    if (candidate.start() <= match.start() and candidate.end() >= match.end()
+                                            and boundary(raw, candidate.start(), candidate.end(), other)):
+                                        longer = True
+                                        break
+                                if longer: break
                         if longer: continue
                         spans.append((start + match.start(), start + match.end(), match[0]))
     selected = []
@@ -423,6 +449,8 @@ class TermMatcher:
     _TERMINALS = ""
 
     def __init__(self, terms: list[Term]) -> None:
+        self._terms = terms
+        self._rs_cache: dict[frozenset[Term], Any] = {}
         self._exact: dict[str, dict] = {}
         self._folded: dict[str, dict] = {}
         self._rank = {term: rank for rank, term in enumerate(terms)}
@@ -475,6 +503,21 @@ class TermMatcher:
         matches = [term for term in matches if match_term_at(text, start, term.text)]
         matches.sort(key=self._rank.__getitem__)
         return matches
+
+    def get_rs_matcher(self, person_prefix_registry: PersonPrefixRegistry | None):
+        if _RS_LINKER is None:
+            return None
+        longer = person_prefix_registry.longer_terms if person_prefix_registry else frozenset()
+        cached = self._rs_cache.get(longer)
+        if cached is None:
+            terms_data = []
+            for term in self._terms:
+                has_ascii_alpha = any(ch.isascii() and ch.isalpha() for ch in term.text)
+                exact_only = not has_ascii_alpha or (len(term.text) <= 3 and term.text.isupper())
+                terms_data.append((term.text, term.target, exact_only, term in longer))
+            cached = _RS_LINKER.RsTermMatcher(terms_data)
+            self._rs_cache[longer] = cached
+        return cached
 
 
 @dataclass(frozen=True)
@@ -1403,6 +1446,16 @@ def link_plain_text(
     person_prefix_registry: PersonPrefixRegistry | None = None,
 ) -> tuple[str, int]:
     term_matcher = term_matcher or TermMatcher(terms)
+    if _RS_LINKER is not None and not os.environ.get("WIKI_LINKER_NO_RUST"):
+        rs_matcher = term_matcher.get_rs_matcher(person_prefix_registry)
+        if rs_matcher is not None:
+            return rs_matcher.link_plain_text(
+                chunk,
+                current_title,
+                already_linked,
+                table_safe,
+                person_prefix_registry is not None,
+            )
     additions = 0
     i = 0
     n = len(chunk)
@@ -1700,6 +1753,7 @@ def sync_file(
     missing_citations: list[str] | None = None,
     exclusions: list[dict[str, str]] | None = None,
     org_map: dict[str, str] | None = None,
+    exc_context: tuple | None = None,
 ) -> tuple[bool, int, int, int, int]:
     original = path.read_text(encoding="utf-8", errors="ignore")
     working = original
@@ -1726,7 +1780,8 @@ def sync_file(
         yaml_added += org_added
         original_link_count = len(WIKILINK_RE.findall(body)) if exclusions else 0
         body, excluded_spans = mask_link_exceptions(body, exclusions or [],
-                                                   entries_by_title.values(), valid_boundary)
+                                                   entries_by_title.values(), valid_boundary,
+                                                   exc_context=exc_context)
         excluded_removed = original_link_count - len(WIKILINK_RE.findall(body)) if exclusions else 0
         cleaned_body, removed, cleaned_table_pipes = clean_invalid_links(body, entries_by_title)
         removed += excluded_removed
@@ -2339,7 +2394,7 @@ _SYNC_SHARED: tuple = ()
 def _sync_one(path: Path, shared: tuple, citation_stats: dict[str, int], missing: list[str]):
     (terms, term_matcher, source_pattern, source_links, entries_by_title, path_to_title,
      author_map, person_prefix_registry, dry_run, tables_only, citation_lookup,
-     citation_targets, exclusions, org_map) = shared
+     citation_targets, exclusions, org_map, exc_context) = shared
     return sync_file(
         path, terms, term_matcher, source_pattern, source_links, entries_by_title,
         path_to_title, author_map, person_prefix_registry, dry_run,
@@ -2348,6 +2403,7 @@ def _sync_one(path: Path, shared: tuple, citation_stats: dict[str, int], missing
         missing_citations=missing,
         exclusions=exclusions.get(path.relative_to(ROOT).as_posix(), []),
         org_map=org_map,
+        exc_context=exc_context,
     )
 
 
@@ -2423,17 +2479,20 @@ def run_sync(paths: list[str], dry_run: bool, git_only: bool, full: bool, tables
     terms, entries_by_title, path_to_title = make_terms(entries)
     term_matcher = TermMatcher(terms)
     person_prefix_registry = build_person_prefix_registry(terms)
+    if _RS_LINKER is not None and not os.environ.get("WIKI_LINKER_NO_RUST"):
+        term_matcher.get_rs_matcher(person_prefix_registry)
     author_map = make_yaml_author_term_map(entries)
     org_map = make_yaml_organization_term_map(entries)
     for source in source_entries:
         entries_by_title.setdefault(source.title, source)
     source_pattern = make_source_pattern({source.title for source in source_entries})
     source_links = make_source_links(source_entries)
+    exc_context = build_exception_context(entries_by_title.values()) if exclusions else None
 
     stats = LinkStats()
     shared = (terms, term_matcher, source_pattern, source_links, entries_by_title, path_to_title,
               author_map, person_prefix_registry, dry_run, tables_only, citation_lookup,
-              citation_targets, exclusions, org_map)
+              citation_targets, exclusions, org_map, exc_context)
     for path, result in sync_files(files, shared, citation_stats, missing_citations):
         changed, added, removed, table_pipes_escaped, heading_styles_normalized = result
         if changed:
