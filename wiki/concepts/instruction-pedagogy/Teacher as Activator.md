@@ -69,7 +69,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-24
-updated: 2026-11-28
+updated: 2026-11-29
 ---
 
 ---
@@ -166,6 +166,17 @@ updated: 2026-11-28
 
 ---
 
+> [!empirical-divider]
+
+> [!ma-table]- 二阶元分析结果
+> <span class="scrollable-table-marker concept-second-order-meta-table-marker" aria-hidden="true"></span>
+>
+> | 二阶元分析 | 效应值 | 95% CI | 效应指标与模型 | 证据规模 $M$ / $E$ / $k$ / $N$ | 当前概念角色与总体结果 | 异质性与 95% PI | 关键解释边界 |
+> |---|---|---|---|---|---|---|---|
+> | [[Argument_Terhart_2011_JCS\|Hattie (2009) / Terhart (2011)]] | <span class="mx-bar ef-bar" title="Cohen's d 0.60"><span class="b12"></span></span>0.60 | — | Cohen's $d$ / 二阶均值 | — | 干预因素：教师作为“激活者”（[[Direct Instruction\|直接教学]]、交互教学、[[Feedback\|反馈]]等主动干预）对[[Academic Achievement\|学业成就]]的平均效应量 | — | 与“促进者”平均效应量 $d = 0.17$ 形成对比；底册多为 1980–1990 年代英语国家研究，未报告加权 CI 与去重 $k$ / $N$（pp. 428, 432–433） |
+
+---
+
 > [!entry-map] 条目关联
 >
 > | 条目 | 类型 | 关系 |
@@ -189,3 +200,4 @@ updated: 2026-11-28
 > - [[Argument_Terhart_2011_JCS|Terhart (2011)]] — 从欧陆普通教学论传统评价哈蒂的教师激活效应，指出其本质为对结构化直接教学传统经验的经验重述（pp. 428–433）。
 > - [[Argument_Hattie_2005_ACER|Hattie (2005)]] — 论证高影响教师行为特征，阐发形成性评价与挑战性目标对认知进阶的驱动效应（pp. 11–18）。
 > - [[Argument_Kremers_2014_CooperativeLearning|Kremers (2014)]] — 阐明激活型教师在合作学习中的紧凑时限结构职责，以及在讲授教学中嵌入合作微策略的双轨路径（pp. 87–88）。
+> - [[Argument_VonOlberg_2014_GeneralDidactics|von Olberg (2014)]] — 解析哈蒂教师版关于教师从开课伊始扮演评估者与激活者（Auswerter und Aktivierer）的教学规程，并置入德语一般教学论对话（pp. 54–55）。

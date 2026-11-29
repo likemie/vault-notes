@@ -62,7 +62,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-16
-updated: 2026-11-28
+updated: 2026-11-29
 ---
 
 ---
@@ -233,3 +233,5 @@ updated: 2026-11-28
 > - [[Argument_Hattie_2015_Paideia|Hattie (2015b)]] — 重申开端明示成功标准与平衡表层/深层学习的协同定位，反对将其缩水为空洞的“尽力而为”口号。
 > - [[Argument_Skipp_Tanner_2015_EEF|Skipp and Tanner (2015)]] — 在英国教育捐赠基金会 [[Visible Classroom]] 试点观察编码中将“说明并回到目标与成功标准”操作化为第 16 项核心指标（p. 30）。
 > - [[Argument_Knudsen_2017_NordSTEP|Knudsen (2017, pp. 256–257)]] — 记录[[John Hattie|哈蒂]]对原子化[[Learning Intentions|学习意图]]误用的反思，主张以 10 至 12 周大周期成功标准呈现优秀样例，融合表层与深层认知进阶。
+> - [[Argument_Hattie_2017_SLM|Hattie (2017)]] — 将清晰界定成功标准列为可见学习尚未被经验研究证伪的核心猜想之一，强调其与课堂信任及反馈循环的协同定位。
+> - [[Argument_Ross_Morrison_2021_ECNUROE|Ross and Morrison (2021)]] — 指出教育证据解释高度依赖“什么结果最重要”，若各方设定的成功标准不同，即便面对相同实证数据也会得出截然相反的政策结论。

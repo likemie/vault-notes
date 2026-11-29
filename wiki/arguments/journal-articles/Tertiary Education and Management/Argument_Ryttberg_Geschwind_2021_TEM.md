@@ -52,7 +52,7 @@ sources:
 part_of:
 status: draft
 created: 2026-11-25
-updated: 2026-11-26
+updated: 2026-11-29
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Ryttberg_Geschwind_2021_TEM"
@@ -124,7 +124,7 @@ issuing_organization: ""
 > | **访谈策略与[[Reliability\|信度]]** | 提前通过邮件说明研究目的但不过度透露具体问题，以降低高层受访者背诵“官方标准答案”的风险；研究团队中一名成员具备长期专业支持人员经历，有助于在访谈中建立信任（Marshall & Rossman, 2014）。 |
 > | **受访者岗位与层级分布** | 下表呈现受访者职务与组织位置分布。 |
 
-> [!ref-table] 访谈受访者职务与组织位置
+> [!ref-table]- 访谈受访者职务与组织位置
 > | 受访者职务 | 组织位置 |
 > |---|---|
 > | 发展事务顾问（Advice worker, development issues） | 校级中央（Central） |
@@ -214,14 +214,29 @@ issuing_organization: ""
 ---
 
 > [!claim|step] 论证步骤四　支持服务的有效组织是依托学政对话的多维持续平衡
-> 组织[[Professional Support Staff|专业支持人员]]需要根据任务所需的胜任力与服务水准，通过学术人员与支持人员之间的持续对话动态调整集权与分权边界。
+> 组织[[Professional Support Staff|专业支持人员]]需要根据任务所需的胜任力与服务水准，通过学术人员与支持人员之间的持续对话动态调整集权与分权边界，并在效率追求与“学术腹地”规范之间保持双向制衡。
 
 > [!sub-claim] 1. 胜任力、服务水准与集权/分权经由对话机制动态校准
 
-在集权与分权的光谱上，高灵活性与低集权、低标准化成正比，反之亦然（Maassen et al., 2017）。常规性、可编码的任务适合交由中央标准化与数字化自助处理；而需要高度定制、贴近学术现场的任务则应配置在院系层面。如图 1 所示，“效率与效能”位于组织设计的顶端，分解为“胜任力”与“服务水准”两个垂直传导维度，贯穿于由学术人员与支持人员“持续对话”构成的循环回路之中，以此在“集权化—标准化”与“分权化—贴近学术”两极之间动态校准每一项具体支持任务的配置方案。
+> [!dimension] 高校专业支持人员组织的四重联动维度（见图 1）
+> - **效率与效能导向（Efficiency & Effectiveness）**
+>   位于组织设计的顶端目标层，支持人员普遍认同其工作的效率与效能取向，但反对将其简化为单一的成本削减。
+> - **胜任力与服务水准校准（Competence & Service Level）**
+>   每项支持任务均需评估所需的专业胜任力组合与精确服务水准；可编码的常规事务适合中央标准化或自助处理，高度定制的学术支持则需更高灵活性。
+> - **集权标准化与分权贴近（Centralisation/Standardisation vs. Decentralisation/Close to Academics）**
+>   在组织光谱上，高灵活性与低集权、低标准化成正比（Maassen et al., 2017），具体配置方案依任务属性在两极间权衡，不存在“一刀切”模式。
+> - **学政持续对话回路（Continuous Dialogue）**
+>   学术人员与支持人员之间的持续对话与协作构成核心调节机制，使所需胜任力、服务水准及相应的集权/分权安排得以在日常互动中动态决定。
 
 > [!figure]- 图1：高校专业支持人员组织的维度（Aspects of organising professional support staff at HEIs）
 > ![](https://img.mylikemie.icu/sources/Ryttberg_Geschwind_2021_TEM/figures/Ryttberg_Geschwind_2021_TEM_Fig1_Aspects_Of_Organising_Support_Staff.jpg)
+
+> [!sub-claim] 2. 平衡效率诉求与“学术腹地”规范以防止短视改革
+
+> [!feature] 维系组织长期可持续性的三项制衡原则
+> - **避免将集权与裁减作为唯一方案** 将集权化视为首要解决方案并将成本削减单向指向专业支持人员的做法过于简化，可能因未预留职能发展资源而使改革沦为短视且不可持续的举措。
+> - **以整体效能视角审视自助负荷** 评估数字化自助改革时，须将学者因自助系统增加的行政工作量纳入高校整体效能的成本核算，逐项审视不同支持任务的适宜配置。
+> - **以“学术腹地”规范制衡过度精简化** 支持服务在塑造自身形态时须兼顾“学术腹地”（academic heartland）的规范与价值（Sahlin & Eriksson-Zetterquist, 2016），借此制衡管理层的过度集权与精简化，同时防止学术共同体与管理层过度松散脱节。
 
 ---
 

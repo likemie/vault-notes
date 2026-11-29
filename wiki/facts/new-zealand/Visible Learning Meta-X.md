@@ -74,7 +74,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-09-18
-updated: 2026-11-28
+updated: 2026-11-29
 ---
 
 > [!program-context] 项目背景
@@ -85,7 +85,7 @@ updated: 2026-11-28
 > - **官方平台 / 访问形式** 官方在线门户为 [Visible Learning Meta-X](https://www.visiblelearningmetax.com/)（提供各教育影响因素综合效应量图谱与检索系统）；底层全量结构化数据限于合作[[Research Utilization|研究使用]]。
 
 > [!claim] 数据库定位
-> Visible Learning Meta-X 是[[Visible Learning|可见的学习]]框架的核心实证基础设施——世界上规模最大的教育元分析汇聚数据库，系统收录一阶元分析的综合效应量（$d$）、纳入研究篇数（$k$）与参与者总人数（$N$），使研究者得以在单一结构化数据集上开展[[Meta-meta-analysis|二阶元分析]]（Second-Order Meta-Analysis, SOMA）比较。
+> Visible Learning Meta-X 是[[Visible Learning|可见的学习]]框架的核心实证基础设施，即世界上规模最大的教育元分析汇聚数据库，系统收录一阶元分析的综合效应量（$d$）、纳入研究篇数（$k$）与参与者总人数（$N$），使研究者得以在单一结构化数据集上开展[[Meta-meta-analysis|二阶元分析]]（Second-Order Meta-Analysis, SOMA）比较。
 
 ---
 
@@ -870,11 +870,12 @@ MetaX 现行分类扩展为 9 个领域、43 个子领域。下表用 2026 年 1
 > - **教育政策与实务决策者** 利用数据库快速检索并定位特定教育干预的综合[[Effect Size|效应量]]证据，支持学校改进决策、资源分配与政策优先级排序。
 > - **[[Research Synthesis|证据综合]]与方法学研究者** 将数据库作为[[Meta-meta-analysis|二阶元分析]]的数据来源与测试基准，用于检验[[Meta-analysis|元分析]]方法稳健性、评估自动化与 AI 辅助数据提取工具，或开展跨国实证证据比较。
 
-> [!evidence-grid] 典型学术研究与方法学检验
-> - **[[Argument_Jansen_2026_EPR|Jansen et al. (2026)]]** 从数据库随机抽取 156 项[[Academic Achievement|学业成就]]相关元分析，系统评估三种前沿大语言模型（Gemini 2.5 Pro、[[General Purpose Technology|GPT]]-4.1、GPT-o3）在[[Automated Data Extraction|自动化数据提取]]中的准确性，建立人机混合验证[[Paradigm|范式]]。
-> - **[[Argument_Kalmendal_2025_PsyArXiv|Kalmendal et al. (2025)]]** 对数据库 1.2 版的全部 322 项影响因素（1,369 篇一阶元分析）开展穷尽式[[Metascience|元科学]]质量评估与独立复现检验，系统诊断数据库在 [[PICO Framework|PICO]] 准入、模型设计混淆与数据提取上的系统性偏差。
-> - **[[Argument_Wecker_2016_ZfE|Wecker et al. (2016)]]** 推导[[Fixed-Effect Model|固定效应]]二阶元分析数学等价性公理，揭示数据库在[[Standard Error|标准误]]与标准差混淆、测度直接[[Commensuration|通约]]及初级研究重复加权上的统计学失范。
-> - **跨主题二阶综合研究** 研究者基于数据库开展主题聚焦的二阶元分析（如特定学科教学效果、弱势群体干预效能），汇聚跨元分析的[[Effect Size|效应量]]变异，检验调节[[Variable|变量]]与[[Publication Bias|发表偏倚]]。
+> [!evidence-grid-a] 相关研究索引
+> - [[Argument_Jansen_2026_EPR|Jansen et al. (2026)]] — 从数据库随机抽取 156 项[[Academic Achievement|学业成就]]相关元分析，评测三大前沿大语言模型在[[Automated Data Extraction|自动化数据提取]]中的准确性并建立人机混合验证[[Paradigm|范式]]。
+> - [[Argument_Kalmendal_2025_PsyArXiv|Kalmendal et al. (2025)]] — 对数据库 1.2 版全部 322 项影响因素（1,369 篇一阶元分析）开展穷尽式[[Metascience|元科学]]审计，揭示 [[PICO Framework|PICO]] 合规率仅 19% 且数据提取复现率不足 1%。
+> - [[Argument_Wecker_2016_ZfE|Wecker et al. (2016)]] — 推导[[Fixed-Effect Model|固定效应]]二阶元分析数学等价性公理，揭示数据库在[[Standard Error|标准误]]与标准差混淆、测度直接[[Commensuration|通约]]及初级研究重复加权上的统计学失范。
+> - [[Argument_Golovchin_2019_ESC|Golovchin (2019)]] — 运用变差系数检验（$V_\sigma = 56.87\%$）证实数据库各维度效应量呈极端离散分布，评估其作为教育决策基准的统计稳健性局限。
+> - [[Argument_Reiss_Bernhard_2014_MathematicsEducation|Reiss and Bernhard (2014)]] — 以数学问题解决为例拆解数据库关键词聚合与算术平均对不同概念及深浅效应的掩盖机制（pp. 93–96）。
 > - [[Argument_Johnson_2023_CritEduc|Johnson and Janzen (2023)]] — 系统批判 Meta-X 的均值稀释效应、缺乏文献淘汰机制及课堂非人化研发实验室[[Alienation|异化]]。
 
 ---
