@@ -6036,6 +6036,16 @@
     ]
   },
   {
+    "title": "Grace and Dignity",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Grace and Dignity.md",
+    "aliases": [
+      "优雅与尊严",
+      "秀美与尊严",
+      "Anmut und Würde"
+    ]
+  },
+  {
     "title": "Haraway's SF",
     "type": "concept",
     "path": "wiki/concepts/educational-philosophy/Haraway's SF.md",
@@ -24986,6 +24996,16 @@
     "path": "wiki/theories/educational-philosophy/Phenomenology.md",
     "aliases": [
       "现象学"
+    ]
+  },
+  {
+    "title": "Philosophy of Unification",
+    "type": "theory",
+    "path": "wiki/theories/educational-philosophy/Philosophy of Unification.md",
+    "aliases": [
+      "合一哲学",
+      "统一哲学",
+      "Vereinigungsphilosophie"
     ]
   },
   {
