@@ -221,7 +221,7 @@ updated: 2026-11-29
 > |---|---|---|---|
 > | **强制性官僚与行政膨胀论** | 专业支持人员激增代表大学科层化与对教职人员的强制管理，压抑创造力、制造不满并削弱动机（Adler & Borys, 1996） | （Ginsberg, 2011; Halffman & Radder, 2015; Hedrick et al., 2009; Rhoades, 1998） | 往往忽略专业支持人员自身声音，论证中支持人员缺少清晰可辨的实践在场 |
 > | **[[Loosely Coupled Systems\|松散耦合]]与中性隔离论** | 学术核心工作与非学术员工工作之间耦合松散，故支持人员对教学科研主要流程的实际影响有限 | （Hüther & Krücken, 2018; [[Argument_Maassen_Stensaker_2019_HEQ\|Maassen & Stensaker, 2019]]） | 假定行政与学术界限近乎隔绝，未追踪微观资源转化链条中的实质性互动 |
-> | **既有 PS 描述性研究** | 聚焦工作满意度（Bauer, 2000; Johnsrud, 2002）、职业发展（Gander et al., 2019）、组织权责（Schneijderberg & Merkator, 2013）、与学者关系（Szekeres, 2011）及一般争议（Veles & Carter, 2016） | （Bossu et al., 2018; Kerridge et al., 2023; Schneijderberg, 2015） | 重点回答支持人员是谁，较少从一线经验检验他们如何影响科研与学术知识发展 |
+> | **聚焦雇员特征与身份的既有研究** | 聚焦工作满意度（Bauer, 2000; Johnsrud, 2002）、职业发展（Gander et al., 2019）、组织权责（Schneijderberg & Merkator, 2013）、与学者关系（Szekeres, 2011）及一般争议（Veles & Carter, 2016） | （Bossu et al., 2018; Kerridge et al., 2023; Schneijderberg, 2015） | 重点回答支持人员是谁，较少从一线经验检验他们如何影响科研与学术知识发展 |
 > | **[[Enabling Bureaucracy\|赋能型官僚]]视角** | 官僚制通过提供必要指引并明晰权责边界缓解角色压力，帮助个体切实提高效能并增强胜任感（Adler & Borys, 1996） | 资源管理实证进路（引入信用循环框架） | 将关注重心从支持人员是谁转为支持人员如何推动知识发展 |
 
 ---
