@@ -526,12 +526,14 @@ textarea:focus {
 .msg {
   max-width: 960px;
   width: 100%;
+  min-width: 0;
   margin: 0 auto;
   background: var(--panel);
   border: 1px solid var(--border);
   border-radius: 14px;
   padding: 18px 22px;
   box-shadow: var(--shadow-sm);
+  overflow-wrap: anywhere;
 }
 
 .msg.user {
@@ -601,6 +603,22 @@ textarea:focus {
   font-size: 14.5px;
   line-height: 1.75;
   color: var(--text);
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.md-math-block {
+  margin: 12px 0;
+  padding: 8px 12px;
+  background: var(--panel-subtle);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  overflow-x: auto;
+  text-align: center;
+}
+.md-math-inline {
+  display: inline-block;
+  max-width: 100%;
+  vertical-align: middle;
 }
 .md-h1 { font-size: 19px; margin: 16px 0 8px; font-weight: 700; }
 .md-h2 { font-size: 17px; margin: 16px 0 8px; font-weight: 700; border-bottom: 1px solid #f0ede4; padding-bottom: 4px; }
@@ -835,10 +853,22 @@ textarea:focus {
   margin-top: 8px;
 }
 
+.trace-section {
+  margin-top: 12px;
+}
+
+.trace-title {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+
 .ref-chip {
   display: inline-flex;
   align-items: center;
   gap: 5px;
+  max-width: 100%;
   font-size: 12px;
   border: 1px solid var(--border);
   background: var(--panel-subtle);
@@ -846,16 +876,22 @@ textarea:focus {
   padding: 4px 8px;
   cursor: pointer;
 }
+.ref-chip-text {
+  overflow-wrap: anywhere;
+  text-align: left;
+}
 .ref-chip:hover { border-color: var(--accent); }
 
 .citation-list {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
   gap: 10px;
-  margin-top: 10px;
+  margin-top: 8px;
 }
 
 .citation-card {
+  min-width: 0;
+  overflow: hidden;
   background: var(--panel-subtle);
   border: 1px solid var(--border);
   border-radius: 9px;
@@ -864,9 +900,20 @@ textarea:focus {
 
 .citation-head {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   flex-wrap: wrap;
   gap: 6px;
+  min-width: 0;
+}
+
+.citation-head .link-btn,
+.citation-title-raw {
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  text-align: left;
+  font-size: 13px;
 }
 
 .quartz-link {
@@ -875,15 +922,17 @@ textarea:focus {
   color: var(--accent);
   text-decoration: none;
   font-weight: 500;
+  white-space: nowrap;
 }
 .quartz-link:hover { text-decoration: underline; }
 
 .path-line {
   font-size: 11px;
   color: var(--faint);
-  margin-top: 4px;
+  margin-top: 5px;
   font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-  word-break: break-all;
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 
 .snippet-line {
@@ -891,6 +940,8 @@ textarea:focus {
   color: var(--muted);
   margin-top: 6px;
   line-height: 1.5;
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 
 /* Composer */

@@ -1,3 +1,4 @@
+import katex from 'katex';
 import { Fragment, useEffect, useId, useState, type ReactNode } from 'react';
 
 interface MarkdownViewProps {
@@ -123,6 +124,14 @@ function MermaidBlock({ code }: { code: string }) {
   );
 }
 
+function renderLatexHtml(expr: string, displayMode: boolean): string {
+  return katex.renderToString(expr.trim(), {
+    displayMode,
+    throwOnError: false,
+    strict: 'ignore',
+  });
+}
+
 function splitTableRow(line: string): string[] {
   let trimmed = line.trim();
   if (trimmed.startsWith('|')) trimmed = trimmed.slice(1);
@@ -169,7 +178,7 @@ function isTableStart(lines: string[], idx: number): boolean {
 }
 
 /**
- * Lightweight, XSS-safe Markdown + GFM Table + Mermaid + [[wikilink]] renderer.
+ * Lightweight, XSS-safe Markdown + GFM Table + Mermaid + KaTeX + [[wikilink]] renderer.
  */
 export function MarkdownView({ text, onWikilinkClick }: MarkdownViewProps) {
   const lines = text.replace(/\r\n/g, '\n').split('\n');
@@ -199,6 +208,50 @@ export function MarkdownView({ text, onWikilinkClick }: MarkdownViewProps) {
           </pre>,
         );
       }
+      continue;
+    }
+
+    // Display math block: $$ ... $$ or \[ ... \]
+    const trimmed = line.trim();
+    if (trimmed.startsWith('$$') || trimmed.startsWith('\\[')) {
+      const isDollar = trimmed.startsWith('$$');
+      const openTok = isDollar ? '$$' : '\\[';
+      const closeTok = isDollar ? '$$' : '\\]';
+      const afterOpen = trimmed.slice(openTok.length);
+
+      if (afterOpen.includes(closeTok) && afterOpen.indexOf(closeTok) > 0) {
+        const expr = afterOpen.slice(0, afterOpen.indexOf(closeTok));
+        blocks.push(
+          <div
+            key={`math-${i}`}
+            className="md-math-block"
+            dangerouslySetInnerHTML={{ __html: renderLatexHtml(expr, true) }}
+          />,
+        );
+        i++;
+        continue;
+      }
+
+      const mathLines: string[] = [];
+      if (afterOpen) mathLines.push(afterOpen);
+      i++;
+      while (i < lines.length && !lines[i].trim().includes(closeTok)) {
+        mathLines.push(lines[i]);
+        i++;
+      }
+      if (i < lines.length) {
+        const endLine = lines[i].trim();
+        const beforeClose = endLine.slice(0, endLine.indexOf(closeTok));
+        if (beforeClose) mathLines.push(beforeClose);
+        i++;
+      }
+      blocks.push(
+        <div
+          key={`math-${i}`}
+          className="md-math-block"
+          dangerouslySetInnerHTML={{ __html: renderLatexHtml(mathLines.join('\n'), true) }}
+        />,
+      );
       continue;
     }
 
@@ -298,7 +351,7 @@ export function MarkdownView({ text, onWikilinkClick }: MarkdownViewProps) {
       continue;
     }
 
-    // Ordered list (preserves explicit starting index if indented/split across blocks)
+    // Ordered list
     const ordFirst = line.match(/^\s*(\d+)\.\s+(.+)$/);
     if (ordFirst) {
       const startNum = Number(ordFirst[1]);
@@ -345,6 +398,8 @@ export function MarkdownView({ text, onWikilinkClick }: MarkdownViewProps) {
       i < lines.length &&
       lines[i].trim() &&
       !lines[i].trim().startsWith('```') &&
+      !lines[i].trim().startsWith('$$') &&
+      !lines[i].trim().startsWith('\\[') &&
       !isTableStart(lines, i) &&
       !/^\s*([-*_])\1{2,}\s*$/.test(lines[i]) &&
       !/^#{1,4}\s+/.test(lines[i]) &&
@@ -366,12 +421,57 @@ export function MarkdownView({ text, onWikilinkClick }: MarkdownViewProps) {
 }
 
 const INLINE_TOKEN_RE =
-  /(\[\[[^\]]+\]\]|`[^`]+`|\*\*[^*]+\*\*|\*[^*]+\*|\[[^\]]+\]\(https?:\/\/[^)]+\))/g;
+  /(\$\$[^$]+\$\$|\\\[[\s\S]+?\\\]|\\\([\s\S]+?\\\)|\$(?!\s)(?:\\\$|[^$\n])+(?<!\s)\$|\[\[[^\]]+\]\]|`[^`]+`|\*\*[^*]+\*\*|\*[^*]+\*|\[[^\]]+\]\(https?:\/\/[^)]+\))/g;
 
 function renderInline(text: string, onWikilinkClick?: (target: string) => void): ReactNode[] {
   const parts = text.split(INLINE_TOKEN_RE);
   return parts.map((part, idx) => {
     if (!part) return null;
+
+    if (part.startsWith('$$') && part.endsWith('$$') && part.length > 4) {
+      return (
+        <span
+          key={idx}
+          className="md-math-inline"
+          dangerouslySetInnerHTML={{ __html: renderLatexHtml(part.slice(2, -2), true) }}
+        />
+      );
+    }
+
+    if (part.startsWith('\\[') && part.endsWith('\\]')) {
+      return (
+        <span
+          key={idx}
+          className="md-math-inline"
+          dangerouslySetInnerHTML={{ __html: renderLatexHtml(part.slice(2, -2), true) }}
+        />
+      );
+    }
+
+    if (part.startsWith('\\(') && part.endsWith('\\)')) {
+      return (
+        <span
+          key={idx}
+          className="md-math-inline"
+          dangerouslySetInnerHTML={{ __html: renderLatexHtml(part.slice(2, -2), false) }}
+        />
+      );
+    }
+
+    if (part.startsWith('$') && part.endsWith('$') && part.length > 2) {
+      const inner = part.slice(1, -1);
+      // Avoid mis-rendering plain currency like "$10" or "$1,500"
+      if (/^[\d,.\s]+$/.test(inner)) {
+        return <Fragment key={idx}>{part}</Fragment>;
+      }
+      return (
+        <span
+          key={idx}
+          className="md-math-inline"
+          dangerouslySetInnerHTML={{ __html: renderLatexHtml(inner, false) }}
+        />
+      );
+    }
 
     if (part.startsWith('[[') && part.endsWith(']]')) {
       const inner = part.slice(2, -2);

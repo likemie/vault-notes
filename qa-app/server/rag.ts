@@ -216,13 +216,23 @@ function matchEntryByTitleOrPath(
   rawTitle?: string,
 ): WikiEntry | undefined {
   if (!rawTitle) return undefined;
-  const cleaned = rawTitle.replace(/\.md$/i, '').trim().toLowerCase();
-  return entries.find(
-    (e) =>
-      e.path.toLowerCase() === rawTitle.toLowerCase() ||
-      e.title.toLowerCase() === cleaned ||
-      path.basename(e.path, '.md').toLowerCase() === cleaned,
-  );
+  const normRaw = rawTitle.normalize('NFC').trim().toLowerCase();
+  const cleaned = normRaw.replace(/\.md$/i, '');
+  const rawBase = path.basename(cleaned);
+  return entries.find((e) => {
+    const ePath = e.path.normalize('NFC').toLowerCase();
+    const eTitle = e.title.normalize('NFC').toLowerCase();
+    const eBase = path.basename(ePath, '.md');
+    return ePath === normRaw || eTitle === cleaned || eBase === rawBase;
+  });
+}
+
+function cleanSnippet(rawText?: string): string | undefined {
+  if (!rawText) return undefined;
+  const withoutFrontmatter = rawText.replace(/^---\s*\r?\n[\s\S]*?\r?\n---\s*\r?\n?/, '');
+  const compacted = withoutFrontmatter.replace(/\s+/g, ' ').trim();
+  if (!compacted) return undefined;
+  return compacted.length > 180 ? `${compacted.slice(0, 180)}…` : compacted;
 }
 
 export type OutputMode = 'qa' | 'synthesis' | 'report' | 'ppt';
@@ -265,7 +275,7 @@ function buildVaultUseSystemInstruction(outputMode: OutputMode = 'qa'): string {
     '【三、APA 引用与库内定位】',
     '1. 一般使用 APA 后引格式：先陈述主张与证据，再在句末或段末附 `(Author, Year)` 或 `(Author, Year, p. 12)`（仅使用检索文本中确切出现的作者—年份与页码，不私自汉化作者姓氏，不猜测卷期或 DOI）。仅在比较不同作者立场或追踪概念归属时使用叙述式引用。',
     '2. 引用 Concept、Theory、Fact、Method 等非 Argument 条目中的文献结论时，尽可能回溯其中提到的 Argument 与 APA 出处。',
-    '3. 回答末尾单独列出“参考条目”，写明条目名称与库内路径（例如 `[[条目名]]` 与 `wiki/.../*.md`），方便用户回库核查。',
+    '3. 严禁在回答末尾另起一节或用列表罗列“参考条目”“参考文献”“涉及的核心知识库条目”或条目路径清单；系统界面底部已有专门的溯源面板展示命中条目，正文只需保留行内 APA 后引即可。',
     '',
     ACADEMIC_WRITING_STYLE_RULES,
     '',
@@ -436,7 +446,7 @@ export async function answerWithKnowledgeBase(
       citations.push({
         title: matchedEntry?.title ?? title,
         uri: ctx.uri ?? undefined,
-        textSnippet: ctx.text ? ctx.text.slice(0, 260) : undefined,
+        textSnippet: cleanSnippet(ctx.text),
         entryPath: matchedEntry?.path,
         entryType: matchedEntry?.type,
         quartzUrl: matchedEntry

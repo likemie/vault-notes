@@ -101,9 +101,6 @@ const MODEL_OPTIONS = [
   { value: 'gemini-3.8-flash', label: 'Gemini 3.8 Flash（快速低耗）' },
   { value: 'gemini-4-neon', label: 'Gemini 4 Neon（最新均衡）' },
   { value: 'gemini-4-hydrogen', label: 'Gemini 4 Hydrogen（深度推理）' },
-  { value: 'gemini-pro-latest', label: 'Gemini Pro Latest（深度综合）' },
-  { value: 'gemini-flash-latest', label: 'Gemini Flash Latest' },
-  { value: 'gemini-3.1-pro-preview', label: 'Gemini 3.1 Pro Preview' },
 ];
 
 const OUTPUT_MODE_OPTIONS = [
@@ -943,75 +940,94 @@ export default function App() {
                   </section>
                 )}
 
-                {msg.usedIndexQueries && msg.usedIndexQueries.length > 0 && (
+                {((msg.usedIndexQueries && msg.usedIndexQueries.length > 0) ||
+                  (msg.indexMatches && msg.indexMatches.length > 0) ||
+                  (msg.citations && msg.citations.length > 0)) && (
                   <details className="meta-details">
                     <summary>
-                      索引工具检索记录（{msg.usedIndexQueries.length} 次查询，命中{' '}
-                      {msg.indexMatches?.length ?? 0} 个候选条目）
+                      检索溯源与索引工具记录（引用 {msg.citations?.length ?? 0} 篇 · 索引候选{' '}
+                      {msg.indexMatches?.length ?? 0} 篇）
                     </summary>
-                    <ul className="meta-list">
-                      {msg.usedIndexQueries.map((q, idx) => (
-                        <li key={idx}>
-                          <code>{q.query}</code>
-                          {q.type ? ` [${q.type}]` : ''} → {q.hitCount} 条
-                        </li>
-                      ))}
-                    </ul>
-                    {msg.indexMatches && msg.indexMatches.length > 0 && (
-                      <div className="chip-row">
-                        {msg.indexMatches.map((m) => (
-                          <button
-                            key={m.path}
-                            type="button"
-                            className="ref-chip"
-                            onClick={() => openEntryPreview(m.path)}
-                          >
-                            <span className={`type-pill type-${m.type}`}>{m.type}</span>
-                            {m.title}
-                          </button>
-                        ))}
+
+                    {msg.usedIndexQueries && msg.usedIndexQueries.length > 0 && (
+                      <div className="trace-section">
+                        <div className="trace-title">
+                          索引检索（wiki/index.json · {msg.usedIndexQueries.length} 次查询）
+                        </div>
+                        <ul className="meta-list">
+                          {msg.usedIndexQueries.map((q, idx) => (
+                            <li key={idx}>
+                              <code>{q.query}</code>
+                              {q.type ? ` [${q.type}]` : ''} → {q.hitCount} 条
+                            </li>
+                          ))}
+                        </ul>
                       </div>
                     )}
-                  </details>
-                )}
 
-                {msg.citations && msg.citations.length > 0 && (
-                  <details className="meta-details" open>
-                    <summary>知识库引用来源（{msg.citations.length}）</summary>
-                    <div className="citation-list">
-                      {msg.citations.map((c, idx) => (
-                        <div key={idx} className="citation-card">
-                          <div className="citation-head">
-                            {c.entryType && (
-                              <span className={`type-pill type-${c.entryType}`}>{c.entryType}</span>
-                            )}
-                            {c.entryPath ? (
-                              <button
-                                type="button"
-                                className="link-btn"
-                                onClick={() => openEntryPreview(c.entryPath!)}
-                              >
-                                {c.title}
-                              </button>
-                            ) : (
-                              <strong>{c.title}</strong>
-                            )}
-                            {c.quartzUrl && (
-                              <a
-                                href={c.quartzUrl}
-                                target="_blank"
-                                rel="noreferrer"
-                                className="quartz-link"
-                              >
-                                打开站点页面 ↗
-                              </a>
-                            )}
-                          </div>
-                          {c.entryPath && <div className="path-line">{c.entryPath}</div>}
-                          {c.textSnippet && <div className="snippet-line">{c.textSnippet}</div>}
+                    {msg.indexMatches && msg.indexMatches.length > 0 && (
+                      <div className="trace-section">
+                        <div className="trace-title">索引命中候选条目</div>
+                        <div className="chip-row">
+                          {msg.indexMatches.map((m) => (
+                            <button
+                              key={m.path}
+                              type="button"
+                              className="ref-chip"
+                              onClick={() => openEntryPreview(m.path)}
+                              title={m.path}
+                            >
+                              <span className={`type-pill type-${m.type}`}>{m.type}</span>
+                              <span className="ref-chip-text">{m.title}</span>
+                            </button>
+                          ))}
                         </div>
-                      ))}
-                    </div>
+                      </div>
+                    )}
+
+                    {msg.citations && msg.citations.length > 0 && (
+                      <div className="trace-section">
+                        <div className="trace-title">知识库正文召回来源</div>
+                        <div className="citation-list">
+                          {msg.citations.map((c, idx) => (
+                            <div key={idx} className="citation-card">
+                              <div className="citation-head">
+                                {c.entryType && (
+                                  <span className={`type-pill type-${c.entryType}`}>
+                                    {c.entryType}
+                                  </span>
+                                )}
+                                {c.entryPath ? (
+                                  <button
+                                    type="button"
+                                    className="link-btn"
+                                    onClick={() => openEntryPreview(c.entryPath!)}
+                                  >
+                                    {c.title}
+                                  </button>
+                                ) : (
+                                  <strong className="citation-title-raw">{c.title}</strong>
+                                )}
+                                {c.quartzUrl && (
+                                  <a
+                                    href={c.quartzUrl}
+                                    target="_blank"
+                                    rel="noreferrer"
+                                    className="quartz-link"
+                                  >
+                                    打开站点页面 ↗
+                                  </a>
+                                )}
+                              </div>
+                              {c.entryPath && <div className="path-line">{c.entryPath}</div>}
+                              {c.textSnippet && (
+                                <div className="snippet-line">{c.textSnippet}</div>
+                              )}
+                            </div>
+                          ))}
+                        </div>
+                      </div>
+                    )}
                   </details>
                 )}
               </article>
