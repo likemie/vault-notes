@@ -74,7 +74,7 @@
               "type": "markdown",
               "state": {
                 "file": "output/美学翻译/Hammermeister_2002_Cambridge_英汉对照/04 谢林.md",
-                "mode": "source",
+                "mode": "preview",
                 "source": false,
                 "backlinks": false
               },
@@ -98,7 +98,7 @@
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -315,13 +315,14 @@
       "ai-usage-float:显示或隐藏额度浮窗": false
     }
   },
-  "active": "56e5cf1bed0e4691",
+  "active": "3643ff474ee79da9",
   "lastOpenFiles": [
+    "output/世界一流大学专业行政体系研究/世界一流大学行政管理队伍建设研究报告.md",
+    "wiki/arguments/journal-articles/Higher Education Quarterly/Argument_Maassen_Stensaker_2019_HEQ.md",
     "output/世界一流大学专业行政体系研究/世界一流大学专业行政体系研究.docx",
     "output/世界一流大学专业行政体系研究",
     "sources/Maassen_extracted.txt",
     "wiki/theories/university-industry-collaboration/Triple Helix.md",
-    "wiki/arguments/journal-articles/Higher Education Quarterly/Argument_Maassen_Stensaker_2019_HEQ.md",
     "wiki/concepts/higher-education/De-coupled Bureaucracy.md",
     "wiki/concepts/higher-education/Complete Organisation.md",
     "wiki/arguments/journal-articles/Journal of Higher Education Policy and Management/Argument_VanderKloet_Campisi_2023_JHEPM.md",
@@ -345,7 +346,6 @@
     "output/related-updates/Argument_Lazonder_2016_RER-ec519e37/batch-015/result.json",
     "output/related-updates/Argument_Lazonder_2016_RER-ec519e37/batch-014/result.json",
     "output/related-updates/Argument_Lazonder_2016_RER-ec519e37/batch-013/result.json",
-    "output/related-updates/Argument_Demantowsky_Waldis_2014_HistoryEducation-2a0efc61/batch-011/result.json",
     "output/related-updates/Argument_Demantowsky_Waldis_2014_HistoryEducation-2a0efc61/batch-011/prompt.md",
     "output/related-updates/Argument_Demantowsky_Waldis_2014_HistoryEducation-2a0efc61/batch-010/prompt.md",
     "output/related-updates/Argument_Demantowsky_Waldis_2014_HistoryEducation-2a0efc61/batch-009/prompt.md",
