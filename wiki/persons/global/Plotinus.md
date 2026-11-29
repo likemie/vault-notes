@@ -3,63 +3,144 @@ title: Plotinus
 aliases:
   - 普罗提诺
   - 普罗丁
-summary: "新柏拉图主义核心哲学家，其将美视为感性与理智和解的传统深刻影响了谢林与黑格尔的美学定义，并在《九章集》中将丑归因于灵魂沉溺于肉体。"
+  - Plotinus of Lycopolis
+summary: "古罗马时期新柏拉图主义代表哲学家，著有《九章集》。在美学史上开创将美视作感性与理智和解以及太一显现的新柏拉图主义传统，将爱界定为对合一的追求并将美视为合一的显现；其论述启发了席勒的美与爱范畴，并构成谢林与黑格尔“理念的感性显现”命题的古典思想源头。"
 type: person
 cssclasses:
   - person-page
 nationality: global
 person_region: "global"
-person_related_count: 8
-person_related_level: 0
-person_related_stars: "☆"
-person_related_color: "#e5e7eb"
+person_related_count: 10
+person_related_level: 1
+person_related_stars: "⭐"
+person_related_color: "#dbeafe"
 born: "204"
 died: "270"
 lifespan: "204–270"
 tags:
   - region/global
   - field/philosophy
-  - theme/aesthetics
+  - field/aesthetics
+  - school/neoplatonism
+  - theme/beauty
+  - theme/metaphysics
 related_concepts:
   - "[[Philosophical Aesthetics]]"
-  - "[[Document]]"
+  - "[[Aesthetic State]]"
+  - "[[Apollonian and Dionysian]]"
   - "[[Mimesis]]"
 related_theories:
+  - "[[Philosophy of Unification]]"
   - "[[Hegel's Aesthetics]]"
   - "[[Schelling's Aesthetics]]"
 related_methods: []
 related_instruments: []
 related_persons:
   - "[[Plato]]"
+  - "[[Friedrich Schiller]]"
   - "[[Georg Wilhelm Friedrich Hegel]]"
+  - "[[Friedrich Wilhelm Joseph Schelling]]"
 related_facts: []
 related_arguments:
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch03]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch05]]"
 confidence: high
-status: draft
+status: active
 created: "2026-11-15"
-updated: 2026-11-15
+updated: 2026-11-29
 ---
 
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 古代晚期新[[Plato|柏拉图]]主义哲学家，著有《九章集》（*Enneads*）。
-> - **核心角色** 在德国唯心论[[Philosophical Aesthetics|美学]]中，构成“美是感性世界与理智世界之和解”这一定义背后的核心古典思想传统；同时也是古代讨论“丑”的哲学先驱。
-> - **代表[[Document|文献]]** 《九章集》（*Ennead* I, 6, 5）。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, pp. 95, 105)]]
+> - **身份位置** 公元 3 世纪古代晚期罗马帝国哲学家，新柏拉图主义学派集大成者，曾于亚历山大里亚与罗马讲学授徒。
+> - **核心角色** 在欧洲哲学史上重构柏拉图理念论，确立“太一、理智、灵魂”的三层本体流溢说；在美学维度开创“美是感性与理智和解”的思想传统，为近代德国唯心论美学提供了古典本体论根基。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, p. 95)]]
+> - **代表文献** 《九章集》（*Enneads*，由弟子波菲利编纂为六部九卷）。[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, pp. 54–55)]]
+
+> [!citation-card] 哈默迈斯特论普罗提诺的美学史地位
+> 正如谢林一样，黑格尔将美界定为理念的感性显现，把艺术呈现为感性世界与理智世界的和解，这一表述强有力地延续了以普罗提诺为代表的新柏拉图主义传统。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, p. 95)]]
+>
+> *Just like Schelling, Hegel defines beauty as the sensual manifestation of the idea, presenting art as the reconciliation of the sensual and the intellectual worlds. This formulation strongly continues the Neoplatonic tradition represented by Plotinus.*
 
 ---
 
-> [!claim] 核心思想与[[Hegel's Aesthetics|黑格尔美学]]关联
-> 普罗提诺在《剑桥德国唯心论美学史》第五章的[[Hegel's Aesthetics|黑格尔美学]]论述中具有双重关联：第一，正如谢林一样，[[Georg Wilhelm Friedrich Hegel|黑格尔]]将美定义为“理念的感性显现”，把艺术呈现为感性世界与理智世界的和解，这一表述有力延续了以普罗提诺为代表（而非[[Plato|柏拉图]]本人）的新柏拉图主义传统（p. 95）；第二，在古代关于丑的哲学探讨中，普罗提诺在《九章集》（I, 6, 5）中提出，当灵魂沉溺并受困于肉体之中时，灵魂便会变得丑陋（p. 105）。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, pp. 95, 105)]]
+> [!timeline] 生平与职涯
+> - **204** 出生于罗马帝国埃及行省利科波利斯（今艾斯尤特）。
+> - **232–243** 在亚历山大里亚师从哲学家阿摩尼乌斯·萨卡斯研习柏拉图哲学长达十一年。
+> - **243–244** 随罗马皇帝戈尔迪安三世远征波斯，意图汲取波斯与印度哲学，远征失败后辗转逃至安条克。
+> - **244** 定居罗马，开办哲学学校，吸引包括元老院议员在内的众多门徒。
+> - **253–270** 开始撰写系统的哲学论文，共计 54 篇，探讨本体论、认识论、灵魂与美。
+> - **270** 逝世于意大利坎帕尼亚隐修庄园。后由弟子波菲利（Porphyry）整理编订为《九章集》。
+
+---
+
+> [!work-line] 主要著作
+> - **约 253–270 — *Enneads*（《九章集》）** 全书分为六卷，每卷九篇。其中第一卷第六篇《论美》（*De Pulchritudine*, I, 6）与第五卷第八篇《论智性美》（*De Intelligibili Pulchritudine*, V, 8）系统建立新柏拉图主义美学，阐发美作为太一光辉显现、爱对合一的追求以及灵魂摆脱肉体羁绊的飞升历程。[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, pp. 54–55)]]
+
+---
+
+> [!person-thesis] 主张一｜爱是对合一的追求，美是合一的显现并激发生命的超越渴望
+> 普罗提诺在《九章集》中确立了美与爱的本体论联结。他主张爱在本质上是有限灵魂对原初神圣合一的渴求，而美则是这一合一在可感知形式中的光辉显现。当主体被真正的美所触动时，内心会激发起强烈的酒神式迷狂（Dionysian ecstasy），这种狂喜促使灵魂渴望摆脱肉身形骸的狭隘囚禁，复归于至高太一的完满存在。席勒在《审美教育书简》中将对优美对象的纯粹愉悦命名为“爱”，并以此调和主客对立，正是对普罗提诺新柏拉图主义传统的直接承接。[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, pp. 54–55)]]
+>
+> > [!thesis-quote] 《九章集》（I, 6, 5）
+> > 唯有当灵魂瞥见与自身神圣本质相契合的美时，它才会欢欣战栗，被一种混合着渴望与惊异的狂喜所捕获，渴望挣脱肉身的沉重束缚，飞升至与至高太一的和合之中。[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, pp. 54–55, 224 n.12)]]
+> >
+> > *The soul, seeing something akin to its own divine nature, rejoices and is stirred with a Dionysian ecstasy and a yearning to shed its bodily confines.*
+
+> [!person-thesis] 主张二｜美是感性与理智世界的和解，灵魂沉溺于肉体物质则堕入丑陋
+> 普罗提诺将美界定为神圣理智形式对混沌物质的塑形与光照。美使杂多感官质料获得了精神内在秩序，达成了感性世界与理智世界的和谐统一；相反，在对丑的阐释中，普罗提诺指出当灵魂失去自主的理智光辉、完全沉溺并受困于肉体物质的泥沼时，便会丧失原本的纯净而变得丑陋。德国唯心论美学将美界定为理念的感性显现，深刻延续了普罗提诺关于感性与理智和解的核心论旨。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, pp. 95, 105)]]
+>
+> > [!thesis-quote] 《九章集》（I, 6, 5）
+> > 灵魂之所以变得丑陋，是因为它沉沦于物质，被肉体的欲念所玷污，宛如一个人深陷泥淖之中，其原本优美的形貌被污秽所遮蔽。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, p. 105)]]
+> >
+> > *An ugly soul is one that has become bogged down and imprisoned in the bodily realm, defiled by immersion in matter.*
+
+---
+
+> [!influence-path] 影响路径
+> - **唯心论合一美学思想渊源** 普罗提诺关于美是合一显现、爱是合一追求的学说，直接启迪了席勒与荷尔德林建立以爱沟通感性与理性的[[Philosophy of Unification|合一哲学]]。[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, pp. 54–55)]]
+> - **德国唯心论“理念感性显现”命题的先导** 谢林与黑格尔打破康德的主观反思立场，将艺术定义为感性世界与理智世界的高级和解，在本体论建构上深刻承接了普罗提诺而非柏拉图本人的路线。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, p. 95)]]
+> - **艺术超越摹仿的本体提升** 普罗提诺反驳柏拉图对艺术摹仿的贬抑，主张艺术家并非单纯摹仿自然表象，而是直接领悟并显现统摄自然的理智原型，为近代艺术自律与浪漫派天才论奠定了形而上学基石。
+
+> [!evidence-grid-a] 相关研究索引
+> - [[Argument_Hammermeister_2002_Cambridge|Hammermeister (2002)]] — 专著系统评析普罗提诺对德国美学传统的深远影响：[[Argument_Hammermeister_2002_Cambridge_Ch03|第 3 章]]论席勒美与爱学说溯源至普罗提诺关于合一追求与酒神狂喜的阐发（pp. 54–55）；[[Argument_Hammermeister_2002_Cambridge_Ch05|第 5 章]]论黑格尔与谢林承继普罗提诺将美界定为感性与理智的和解，并剖析其将丑归因于灵魂沉溺肉体的形而上学论断（pp. 95, 105）。
 
 ---
 
 > [!person-network] 关系网络
-> - **后世回响** [[Georg Wilhelm Friedrich Hegel|黑格尔]]、谢林：两人将艺术视作感性与理智和解的美学表述，均承接了普罗提诺的新柏拉图主义路线。
-> - **主题对照** [[Plato|柏拉图]]：哈默迈斯特明确指出，黑格尔与[[Schelling's Aesthetics|谢林美学]]继承的新柏拉图主义传统源头在于普罗提诺，有别于柏拉图本人对感性[[Mimesis|模仿]]的排斥。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, p. 95)]]
+> - **古典哲学渊源与改造对象** [[Plato|柏拉图]] — 普罗提诺继承并改造柏拉图理念论，打破其将艺术斥为影子的摹仿偏见，赋予艺术直通理念的本体地位。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, p. 95)]]
+> - **近代美学继承者** [[Friedrich Schiller|弗里德里希·席勒]] — 席勒吸收普罗提诺美与爱的合一学说，在《审美教育书简》中将爱确立为主客融合的终极力量。[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, pp. 54–55)]]
+> - **思辨唯心论美学继承者** [[Friedrich Wilhelm Joseph Schelling|弗里德里希·谢林]] — 谢林哲学将自然与精神在艺术中的同一作为最高呈现，延续了普罗提诺理智感性一体的新柏拉图主义构架。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, p. 95)]]
+> - **唯心论集大成继承者** [[Georg Wilhelm Friedrich Hegel|格奥尔格·威廉·弗里德里希·黑格尔]] — 黑格尔美学将美界定为“理念的感性显现”，系统推进了普罗提诺开启的感性与理智和解传统。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, p. 95)]]
 
 ---
 
-> [!evidence-grid-a] 相关研究索引
-> - [[Argument_Hammermeister_2002_Cambridge_Ch05|Hammermeister (2002, Ch. 5)]]：点明普罗提诺新柏拉图主义对黑格尔、谢林美学的深层影响，以及《九章集》中关于灵魂沉溺肉体致丑的论断（pp. 95, 105）。
+> [!debates] 学术争议
+>
+> > [!axis] 美学终极归宿：超验神圣流溢 vs 历史精神实践
+> > 争议聚焦于普罗提诺所开启的美的合一，应当被理解为脱离历史的超验灵魂升华，抑或应当被改造为现实历史中的精神自我实现。
+> >
+> > - **新柏拉图主义神秘主义立场** 主张真正的美在于超越经验物质世界，灵魂通过内省与审美沉醉脱离肉身，复归于不可言说的超验太一。
+> > - **德国唯心论历史化改造立场** 黑格尔等人批评普罗提诺缺乏具体的历史辩证演进，坚持理念的感性显现必须在人类具体的历史文化与社会制度实践中展开。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, p. 95)]]
+
+> [!critique] 物质消极论对现实感性力量的贬损
+> 现代美学批判指出，普罗提诺将丑陋完全归处于灵魂对肉体与物质的沉溺，预设了物质本质上具有消极阻滞性的本体论偏见，未能充分认识物质质料本身对艺术创造的积极生产潜能。
+
+> [!warning] 审美体验神秘化对公共交往界限的逾越
+> 普罗提诺晚年自述，灵魂与太一的终极合一属于不可通过普通概念传递的秘契体验，这种高度内在化的出神状态难以转化为具有普遍可交流性的公共理性标准。
+
+---
+
+> [!entry-map] 条目关联
+>
+> | 条目 | 类型 | 贡献 |
+> |:-----|:-----|:-----|
+> | [[Philosophical Aesthetics]] | 概念 | 开创感性与理智和解的形而上学传统，为近代哲学美学奠定本体论基石。 |
+> | [[Aesthetic State]] | 概念 | 其美是太一合一之显现的命题，为席勒审美国家中以爱维系和谐共同体提供古典渊源。[[Argument_Hammermeister_2002_Cambridge_Ch03\|(Hammermeister, 2002, pp. 54–55)]] |
+> | [[Apollonian and Dionysian]] | 概念 | 阐发灵魂触碰美时的酒神狂喜与超越渴望，构成尼采酒神精神的重要思想渊源。[[Argument_Hammermeister_2002_Cambridge_Ch03\|(Hammermeister, 2002, p. 55)]] |
+> | [[Mimesis]] | 概念 | 修正柏拉图将摹仿降为三等影子的立场，将艺术塑形提升为对理智原型的直接呈现。[[Argument_Hammermeister_2002_Cambridge_Ch05\|(Hammermeister, 2002, p. 95)]] |
+> | [[Philosophy of Unification]] | 理论 | 将爱界定为对合一的追求、美界定为合一的显现，直接启发早期唯心论合一哲学。[[Argument_Hammermeister_2002_Cambridge_Ch03\|(Hammermeister, 2002, pp. 54–55)]] |
+> | [[Hegel's Aesthetics]] | 理论 | 其美是感性与理智和解的论断深刻影响黑格尔“理念的感性显现”命题。[[Argument_Hammermeister_2002_Cambridge_Ch05\|(Hammermeister, 2002, p. 95)]] |
+> | [[Schelling's Aesthetics]] | 理论 | 其太一流溢与理智和解架构为谢林艺术哲学的主客绝对同一提供古典范本。[[Argument_Hammermeister_2002_Cambridge_Ch05\|(Hammermeister, 2002, p. 95)]] |
+> | [[Plato]] | 人物 | 哲学渊源与批判性重构对象，普罗提诺提升了柏拉图哲学中艺术的本体地位。 |
+> | [[Friedrich Schiller]] | 人物 | 吸收普罗提诺美与爱的合一学说，在美育书简中将爱确立为调和感性与理性的枢纽。[[Argument_Hammermeister_2002_Cambridge_Ch03\|(Hammermeister, 2002, pp. 54–55)]] |
