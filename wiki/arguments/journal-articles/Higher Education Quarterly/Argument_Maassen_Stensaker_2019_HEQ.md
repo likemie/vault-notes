@@ -33,7 +33,6 @@ related_concepts:
   - "[[University-Industry Collaboration]]"
   - "[[Heterogeneity]]"
   - "[[Champ]]"
-  - "[[Alienation]]"
   - "[[Research Administrator]]"
   - "[[Professional Judgment]]"
   - "[[21st Century Skills and Competencies Discourse]]"
@@ -62,7 +61,7 @@ title: "Argument_Maassen_Stensaker_2019_HEQ"
 argument_key: "Argument_Maassen_Stensaker_2019_HEQ"
 argument_display_title: "From organised anarchy to de‐coupled bureaucracy: The transformation of university organisation"
 argument_kind: "journal-article"
-argument_related_count: 25
+argument_related_count: 24
 argument_related_level: 2
 argument_related_stars: "⭐⭐"
 argument_related_color: "#dbeafe"
@@ -122,7 +121,7 @@ issuing_organization: ""
 > [!row-contrast] 5 国公立研究型大学层级治理与协调机制跨国案例矩阵
 > | 国别案例 | 宏观政策与层级治理导向 | 纵向控制障碍与能力短板 | 横向跨部门整合壁垒 | 基层组织样态与实证表征 |
 > | :--- | :--- | :--- | :--- | :--- |
-> | **澳大利亚** | [[New Public Management\|新公共管理]]（New Public Management, NPM）市场化改革前沿，推行绩效问责与集中化决断。 | 2010 年全校性改制后层级指令繁琐，高层追求快速决断造成边缘失序。 | 强推三螺旋（[[Triple Helix]]）[[University-Industry Collaboration\|产学合作]]战略，但院系自由支配预算匮乏，仅保薪资与基础运维。 | 横向协调阻力最为突出；频繁聘请外部商业顾问以弥补内部协调赤字。 |
+> | **澳大利亚** | [[New Public Management\|新公共管理]]（New Public Management, NPM）市场化改革前沿，推行绩效问责与决断提速。 | 基层偏好敏捷务实决断而回避繁复的全校统筹，在外围演变为局部失序；2010 年改制被指加剧组织混乱。 | 对接三螺旋（[[Triple Helix]]）[[University-Industry Collaboration\|产学合作]]战略，但院系预算极其刚性，缺乏自主支配资金。 | 横向协调阻力最为突出；频繁聘请外部商业咨询顾问以弥补内部协调短板。 |
 > | **芬兰** | 推进法人化改制，确立自上而下的目标管理与规章标准化。 | 人力资源管理（Human Resource Management, HRM）规划与专业分析能力存在系统性短板，校级缺乏战略储备。 | 设立三个独立的科研与管理政策协调委员会，与教学学部发生权责重合交叠。 | 确立严格的三级招聘审批链；规章密集发布于网站，规则繁复严苛。 |
 > | **荷兰** | 扩大机构自主权，精简行政审批链条以追求决策高效运转。 | 决策决断虽提速，但协商过程缩减导致学术人员对管理决策的心理所有权丧失。 | 财务、人事、招生营销等职能支持部门高度专门化，各自划定排他性管辖防线。 | 院系管理者产生强烈的失控感与管辖权危机，常规信息宣讲会无法弥合裂痕。 |
 > | **比利时** | 法律地位变革赋予大学完全法人实体地位，强化校领导行政权责。 | 学术人员被期许追求卓越研究与自由创新，却面临日益繁重的合规审查与行政文牍负担。 | 基层专门化科研实体与承担教学轨道的院系结构脱节，在课程管辖权上摩擦频发。 | 专职行政支持匮乏，学术骨干承担大量合规与报表事务，跨部门协同停滞。 |
@@ -161,7 +160,7 @@ issuing_organization: ""
 > [!challenges] 纵向科层管控面临的治理困境
 > - **管理规程繁密与裁量权限脱节** 院系虽承受持续强化的自上而下规程压力，但在重大聘任与经费统筹上难以厘清合规边界，耗费大量管理精力用于应对形式化审查。
 > - **关键领域缺乏专业规划能力** 全校缺乏长远的人力资源管理（HRM）规划与统筹能力，芬兰、比利时和挪威的高校均反映编制规划薄弱，不得不花钱雇外部顾问摸排。
-> - **决断提速挤压民主协商** 高层单向追求快速决断，绕开基层学术人员的集体讨论，在具体执行层面引发意外摩擦与混乱。
+> - **决策提速与全域协调存在权衡** 决策流线化提速虽提高了行政决断效率，但削弱了成员对决策流程的归属认同；且基层学者追求局部敏捷往往回避全校统筹，引发协调脱节。
 > - **战略规划缺乏实际财力支持** 校级战略方案层出不穷，但经费预算被既有基数锁死，校级领导手里缺少能实际调动的机动筹码。
 
 > [!case] 芬兰案例：编制规划能力匮乏与依赖外部咨询
@@ -180,21 +179,21 @@ issuing_organization: ""
 > >
 > > *So, there’s all sorts of compliance methods with the funding body, with finance reports having … to be sent back to the funding body on a regular basis. And they will go through each line of expenditure to make sure that there’s nothing that contravenes to the rules. So, I think again there’s those constraints there … to answer your question, I do get the sense of the heads feeling that they don’t have as much free capacity to make changes as they would like to do, I think.*
 
-> [!sub-claim] 1.2 单向追求决策提速损害了基层学者的认同感并引发边缘混乱
-> 层级集权往往以提高决策效率、快速响应外部需求为名，绕开传统的学术民主协商。这种决策提速不仅在边缘院系引发无序和抵触，更严重侵蚀了基层教师对大学公共事务的认同感，促成了行政与学术的情感[[Alienation|疏离]]。
+> [!sub-claim] 1.2 决策流程提速与组织全域协调存在权衡张力，弱化了制度认同并伴生局部失序
+> 治理改革推动了决策链条流线化并加快了决断速度，但这与全校组织协调构成了内在权衡 (trade-off)。一方面，精简流程虽提升了决断效率，却削弱了组织成员对决策过程的心理认同与参与感；另一方面，基层学者偏好敏捷务实与去官僚化的自主决断，往往回避繁冗的集中协调，客观上在外围院系衍生出自发行动与全校统筹的脱节摩擦。
 
-> [!case] 荷兰案例：行政决策提速剥离学者心理归属感
-> 荷兰案例大学的高层管理人员证实，纵向集权追求形式效率虽然缩短了决策审批周期，却削弱了充分的协商过程，导致学术人员对管理决策的心理所有权丧失；单向的信息宣讲无法弥合组织裂痕。
+> [!case] 荷兰案例：决策效率提升与决策过程认同感流失
+> 荷兰案例大学的行政主管坦言，纵向集权改制虽然压缩了决策周期、提高了行政效率，但伴随深度协商过程的削减，组织成员对决策流程的心理认同与主人翁意识（ownership）显著减弱；即使校方事后试图通过召开全校信息通气会予以弥补，依然难以实质重建这种认同。
 >
-> > [!voice] 高层管理主管访谈：决策提速的认同代价
-> > “我认为我们在决策上花费的时间确实减少了，流程更有效率，但大家对决策过程的归属感和认同感却随之减弱；即便后续通过召开信息通气会等方式试图重建这种认同感，效果依然有限。”
+> > [!voice] 荷兰行政主管访谈：决策提速与流程认同感的削弱
+> > “我认为我们在决策上花费的时间确实减少了，流程更有效率，但大家对决策过程的主人翁意识却随之减弱；即便后续通过召开信息通气会等方式试图重建这种认同，效果依然有限。”
 > >
 > > *I think we spend less time on it (decision‐making), it is more efficient, but there is less ownership to the process. Despite attempts at creating ownership by having ... information meetings.*
 
-> [!case] 澳大利亚案例：单方追求快决断在边缘院系引发制度失序
-> 澳大利亚案例大学呈现了片面追求决断速度对全校统筹的负面冲击。学者在追求迅速决断与务实灵活的同时，忽略了全校层面的统筹协同，脱离基层的快速决断反而在边缘院系制造了管理摩擦与混乱。
+> [!case] 澳大利亚案例：基层偏好敏捷务实决断与全校协调的脱节
+> 澳大利亚案例大学揭示了基层学术人员对决策效率的偏好与全校组织统筹之间的深层张力。受访教授坦陈，一线学者高度认同去官僚化、敏捷务实的决策流程，但为了维持自身业务的灵活性与快速决断，往往主动减少对全校跨部门统筹协调的参与；这种植根于基层边缘院系的自主务实行动，反向成为中央集中协调视角下的“局部混乱源”。
 >
-> > [!voice] 基层教授访谈：边缘部门的混乱效应
+> > [!voice] 澳大利亚教授访谈：敏捷决断偏好与边缘混乱效应
 > > “我倾向于能够迅速做出决断、避免高度官僚化的系统，并保持灵活与务实。因此我一直支持具有这类特征的流程。这或许就是我对决策施加的影响。我也许没有深度参与跨部门的组织协调，若说这带来了某种负面影响，那就是我可能在边缘部门扮演了一个制造混乱的微小源头……”
 > >
 > > *I like that we can take fast decisions, not have a very bureaucratic system and be flexible and pragmatic. So I have supported … processes that have been like that. That is probably my influence on it. I am perhaps not taking very strongly part in it (coordination) and perhaps that is a negative influence that I am a little chaos generator in the outskirts…*
@@ -223,8 +222,8 @@ issuing_organization: ""
 > >
 > > *There are now three of these groups that are concerned with research and management policy matters. But there are also faculties that are responsible for the (coordination of) teaching. It is a complicated and sometimes problematic structure because some of the mandates / responsibilities overlap or are unclear. What is a real change with the past is that in the ‘old days’ it was easier to get things done. There were always people to fix things. Now it seems that things are administratively better organised, but it is more bureaucratic (cumbersome). You come across rules you have never heard of. They are on websites and seem very strict.*
 
-> [!sub-claim] 2.2 标准化行政规程难以适配异质学科探索，显著加重一线学者文牍负担
-> 行政支持系统推行的标准化管理规程，难以适配教学科研核心业务的异质性与情境敏感性；统一的合规要求未能有效契合差异化知识生产模式，反而引发繁复的文牍填报与审批负担，加剧了跨学院、跨学科协同的制度成本。在推行市场化问责最彻底的澳大利亚案例中，基层对横向协调摩擦的反映最为强烈，印证了高度纵向控制与严重[[Horizontal Coordination|横向协调赤字]]之间的直接关联 (Christensen, 2012; Ramirez, 2006)。
+> [!sub-claim] 2.2 标准化行政规程与预算刚性难以适配差异化业务需求，显著加剧横向协调赤字
+> 行政支持系统推行的标准化管理规程与指标控制，难以适配教学科研核心业务的异质性与情境自适应需求；繁复的文牍合规要求不仅加重了学者的非教学科研负担，加之基层机动预算匮乏，严重制约了跨学院、跨学科横向战略协同的落地推进 (Christensen, 2012; Ramirez, 2006)。
 
 > [!case] 比利时案例：倡导自由探索与文牍合规负担加重的制度悖论
 > 比利时案例大学的院系行政主管指出了科层管理制度演进中的深层悖论：大学一方面鼓励学者开展原创性与自由度极高的前沿探索，另一方面却在制度层面不断增加合规审查与文牍报表要求，同时缺乏专业行政人员提供实质性支持，导致学术人员承担的行政事务负担不降反升；此外，专门化科研实体与教学学部权责脱节，在课程管辖归属上纠纷不断。
