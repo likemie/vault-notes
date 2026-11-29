@@ -316,9 +316,11 @@
     "Adolfsson (2018)": "Adolfsson, 2018",
     "Adolfsson, 2018": "Adolfsson, 2018",
     "Adorno (1962)": "Adorno, 1962",
+    "Adorno (1970)": "Adorno, 1970",
     "Adorno (1977)": "Adorno, 1977",
     "Adorno (1997)": "Adorno, 1997",
     "Adorno, 1962": "Adorno, 1962",
+    "Adorno, 1970": "Adorno, 1970",
     "Adorno, 1977": "Adorno, 1977",
     "Adorno, 1997": "Adorno, 1997",
     "Adrian Raftery & Michael Hout (1993)": "Adrian Raftery & Michael Hout, 1993",
@@ -33002,6 +33004,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch07.md"
+      ],
+      "title": ""
+    },
+    "Adorno, 1970": {
+      "aliases": [
+        "Adorno, 1970",
+        "Adorno (1970)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Adorno, 1970"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/persons/germany/Gottfried Wilhelm Leibniz.md"
       ],
       "title": ""
     },
