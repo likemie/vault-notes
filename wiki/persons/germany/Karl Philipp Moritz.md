@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 12
+person_related_count: 13
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -65,7 +65,7 @@ updated: 2026-11-29
 > - **1782** 创办并主编德意志第一份经验心理学学术期刊《经验心灵学杂志》（*Magazin zur Erfahrungsseelenkunde*）。
 > - **1785–1790** 出版四卷本心理分析小说《安东·赖泽尔》，开启德语现代心理长篇小说先河。
 > - **1786–1788** 游历意大利，在罗马与歌德结下深厚学术友谊，共同切磋艺术造型自律原则。
-> - **1788** 出版美学里程碑论著《论对美的造型模仿》，并在柏林发表《在自身完满概念下统摄一切优美艺术与科学的尝试》。
+> - **1788** 出版美学里程碑论著《论对美的造型模仿》，并在柏林发表《在自身完满概念下统一一切优美艺术与科学的尝试》。
 > - **1789** 受普鲁士国王聘任为柏林皇家艺术学院古代语言与艺术理论教授。
 > - **1793** 逝世于柏林。
 
@@ -74,7 +74,7 @@ updated: 2026-11-29
 > [!work-line] 主要著作
 > - **1785–1790 — *Anton Reiser: Ein psychologischer Roman*（《安东·赖泽尔》）** 运用细密心理自省与实证观察展现个体精神发展危机，成为经验心理学文学典范。
 > - **1788 — *Über die bildende Nachahmung des Schönen*（《论对美的造型模仿》）** 系统提出艺术品“自身完满”命题，论证审美静观脱离外在功利与道德训诫的自足特性。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, p. 18)]]
-> - **1788 — *Versuch einer Vereinigung aller schönen Künste und Wissenschaften unter dem Begriff des in sich selbst Vollendeten*（《在自身完满概念下统摄一切优美艺术与科学的尝试》）** 提出对美的纯粹愉悦必须日益趋近于爱，从而打破自我中心，使主体在与完满客体的交融中参与更高存在。[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, p. 55)]]
+> - **1788 — *Versuch einer Vereinigung aller schönen Künste und Wissenschaften unter dem Begriff des in sich selbst Vollendeten*（《在自身完满概念下统一一切优美艺术与科学的尝试》）** 提出对美的纯粹愉悦必须日益趋近于爱，从而打破自我中心，使主体在与完满客体的交融中参与更高存在。[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, p. 55)]]
 > - **1791 — *Götterlehre*（《神祇学》）** 从造型诗学与象征维度重新诠释古典希腊罗马神话体系。
 
 ---
@@ -88,9 +88,9 @@ updated: 2026-11-29
 > > *Das Schöne aber hat seinen Zweck in sich selbst; wir betrachten es um seiner selbst willen, und unser Wohlgefallen ruht in seiner Vollendung.*
 
 > [!person-thesis] 主张二｜对美的纯粹愉悦必须趋近于爱以克服个体的有限性
-> 莫里茨指出，审美主体对优美对象的纯粹愉悦具有深层的超越维度。面对真正自足完满的艺术作品，主体对美的愉悦绝非停留在被动的感官快适，而是必定日益趋近于爱；在爱慕沉醉的静观状态中，个体自觉消解对自身狭隘私利的执着，通过将心灵全神贯注地奉献于对象的完满整体，克服了有限自我的孤立隔绝，在与更高存在的交融中获得精神的提升。这一思想先于德国唯心论美学确立了美与爱的自律纽带。[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, p. 55)]]
+> 莫里茨指出，审美主体对优美对象的纯粹愉悦具有深层的超越维度。面对真正自足完满的艺术作品，主体对美的愉悦必定日益趋近于纯粹的爱；在爱慕沉醉的静观状态中，个体自觉消解对自身狭隘私利的执着，通过将心灵全神贯注地奉献于对象的完满整体，克服了有限自我的孤立隔绝，在与更高存在的交融中获得精神的提升。这一思想先于德国唯心论美学确立了美与爱的自律纽带。[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, p. 55)]]
 >
-> > [!thesis-quote] 《在自身完满概念下统摄一切优美艺术与科学的尝试》（1788）
+> > [!thesis-quote] 《在自身完满概念下统一一切优美艺术与科学的尝试》（1788）
 > > 对美的愉悦如果应当是纯粹的，就必须日益趋近于爱。在面对完满之物时，我们渴望放弃个体的狭隘存在，使其完满在我们的感知中得以圆融呈现。[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, p. 55, n. 13)]]
 > >
 > > *Das Vergnügen an dem Schönen muß der Liebe immer näher kommen, wenn es rein seyn soll.*
@@ -112,7 +112,7 @@ updated: 2026-11-29
 > - **思想挚友与学术同道** [[Johann Wolfgang von Goethe|约翰·沃尔夫冈·冯·歌德]] — 旅居罗马时期的密友，歌德高度赞扬其《论对美的造型模仿》为其艺术思考理清了关键逻辑。
 > - **先验美学同代巨擘** [[Immanuel Kant|伊曼纽尔·康德]] — 莫里茨于 1785 年在《论所有优美艺术与科学的统一》中先于第三批判五年确立艺术作品“内在目的取代外在目的”的自足性，直接启迪康德无利害快感与形式合目的性学说。[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, pp. 28–29)]]
 > - **规则诗学范式对立者** [[Alexander Gottlieb Baumgarten|亚历山大·戈特利布·鲍姆加登]] — 鲍姆加登立足修辞法度指导诗艺生产，莫里茨则彻底转向探讨受众审美心灵的完满与直觉沉醉。
-> - **美学与爱范式继承者** [[Friedrich Schiller|弗里德里希·席勒]] — 席勒承接莫里茨关于美作为自身完满以及对美的愉悦趋近于爱的论述，在《卡里亚斯书简》与《审美教育书简》中将爱作为统摄主客与消融自我的核心范畴。[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, p. 55)]]
+> - **美学与爱范式继承者** [[Friedrich Schiller|弗里德里希·席勒]] — 席勒承接莫里茨关于美作为自身完满以及对美的愉悦趋近于爱的论述，在《卡里亚斯书简》与《审美教育书简》中将爱作为融通主客与消融自我的核心范畴。[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, p. 55)]]
 
 ---
 
