@@ -10,7 +10,7 @@ title: "Argument_Hammermeister_2002_Cambridge_Ch03"
 argument_key: "Argument_Hammermeister_2002_Cambridge_Ch03"
 argument_display_title: "The German aesthetic tradition"
 argument_kind: "book-chapter"
-argument_related_count: 41
+argument_related_count: 43
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#fef3c7"
@@ -80,7 +80,7 @@ related_arguments: []
 confidence: high
 status: draft
 created: "2026-11-15"
-updated: "2026-11-28"
+updated: 2026-11-29
 ---
 
 ---

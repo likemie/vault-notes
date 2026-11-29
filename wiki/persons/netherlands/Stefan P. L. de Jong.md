@@ -57,7 +57,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-27
-updated: 2026-11-27
+updated: 2026-11-29
 ---
 
 ---
@@ -75,7 +75,7 @@ updated: 2026-11-27
 ---
 
 > [!work-line] 主要著作
-> - **2024 — *How do professional staff influence academic knowledge development? A literature review and research agenda*（与 Cay del Junco 合著）** [[Systematic Review|系统综述]] 54 篇英语一手实证研究，梳理专业支持人员的能力转向与四重关系网络，打通[[Institutional Logics|制度逻辑]]、[[Institutional Work|制度工作]]、[[Actor-Network Theory|行动者网络理论]]与[[Cycle of Credit|信用循环]]，提出科研趋同与大学合法性假说。[[Argument_DeJong_2024_SHE|(de Jong & del Junco, 2024)]]
+> - **2024 — *How do professional staff influence academic knowledge development? A literature review and research agenda*（与 Cay del Junco 合著）** [[Systematic Review|系统综述]]高校专业支持人员的英语一手实证研究，梳理专业支持人员的能力转向与四重关系网络，打通[[Institutional Logics|制度逻辑]]、[[Institutional Work|制度工作]]、[[Actor-Network Theory|行动者网络理论]]与[[Cycle of Credit|信用循环]]，提出科研趋同与大学合法性假说。[[Argument_DeJong_2024_SHE|(de Jong & del Junco, 2024)]]
 > - **2024 — 荷兰《忠信报》（*Trouw*）9 月 26 日公共政策专栏评论（op-ed）** 基于大学支持工作对知识生产的实际贡献，在紧缩政策背景下论证审慎对待科研管理费削减（[[Argument_DeJong_2026_SHE|de Jong, 2026, p. 1251, Note 3]]）。
 > - **2026 — *Invisible forces: the management of resources by professional staff as a contribution to knowledge development in universities*** 基于美国一所精英研究型大学 22 位专业支持人员的质性访谈，确立支持人员作为[[Enabling Bureaucracy|赋能型官僚]]通过四类资源转化与跨层调解参与大学知识发展的机制。[[Argument_DeJong_2026_SHE|(de Jong, 2026)]]
 
