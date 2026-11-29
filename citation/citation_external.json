@@ -2266,6 +2266,8 @@
     "Beaudry & Miller, 2016": "Beaudry & Miller, 2016",
     "Becheikh et al. (2009)": "Becheikh et al., 2009",
     "Becheikh et al., 2009": "Becheikh et al., 2009",
+    "Becher (1989)": "Becher, 1989",
+    "Becher, 1989": "Becher, 1989",
     "Bechtel (1991)": "Bechtel, 1991",
     "Bechtel, 1991": "Bechtel, 1991",
     "Beck (1979)": "Beck, 1979",
@@ -4695,8 +4697,6 @@
     "Cat, 1995": "Cat, 1995",
     "Catalini et al. (2015)": "Catalini et al., 2015",
     "Catalini et al., 2015": "Catalini et al., 2015",
-    "Catherine Manathunga & Angela Brew (2012)": "Catherine Manathunga & Angela Brew, 2012",
-    "Catherine Manathunga & Angela Brew, 2012": "Catherine Manathunga & Angela Brew, 2012",
     "Cathy Amanti (1992)": "Cathy Amanti, 1992",
     "Cathy Amanti, 1992": "Cathy Amanti, 1992",
     "Catlaks (2009)": "Catlaks, 2009",
@@ -47325,6 +47325,21 @@
       ],
       "title": ""
     },
+    "Becher, 1989": {
+      "aliases": [
+        "Becher, 1989",
+        "Becher (1989)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Becher, 1989"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Higher Education Policy and Management/Argument_VanderKloet_Campisi_2023_JHEPM.md"
+      ],
+      "title": ""
+    },
     "Bechtel, 1991": {
       "aliases": [
         "Bechtel, 1991",
@@ -65442,21 +65457,6 @@
       "seen_in": [
         "wiki/arguments/books/Wang_Barabasi_2021_Cambridge/Argument_Wang_Barabasi_2021_Cambridge_Unit08.md",
         "wiki/concepts/science-policy/Negative Citation.md"
-      ],
-      "title": ""
-    },
-    "Catherine Manathunga & Angela Brew, 2012": {
-      "aliases": [
-        "Catherine Manathunga & Angela Brew, 2012",
-        "Catherine Manathunga & Angela Brew (2012)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Catherine Manathunga & Angela Brew, 2012"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Higher Education Policy and Management/Argument_VanderKloet_Campisi_2023_JHEPM.md"
       ],
       "title": ""
     },
@@ -156310,7 +156310,9 @@
         "Manathunga & Brew, 2012"
       ],
       "isbn": "9780415615648",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Higher Education Policy and Management/Argument_VanderKloet_Campisi_2023_JHEPM.md"
+      ],
       "title": "Beyond tribes and territories new metaphors for new times"
     },
     "Manathunga, 2007": {

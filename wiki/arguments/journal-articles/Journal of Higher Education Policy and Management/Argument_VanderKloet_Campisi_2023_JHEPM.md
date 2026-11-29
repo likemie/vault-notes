@@ -233,26 +233,34 @@ issuing_organization: ""
 
 ---
 
+> [!claim|step] 论证步骤五　引入知识海洋隐喻能够解构专任教职的排他特权并重塑大学治理生态
+> 针对第三空间专业人员在传统科层中遭遇的边缘化与排斥，引入马纳通加与布鲁（Manathunga & Brew, 2012）的“知识海洋”（Oceans of Knowledge）隐喻，能够打破科研仅归属于专任教职的排他性绑定，证实研究智慧在多元岗位网络中流动互通。
+
+> [!sub-claim] 1. 突破学术部落领地割据，科研劳动在多元岗位水系中流动共享
+> 传统大学将科研界定为专任教师固守的领地，导致非教职专业人员长期处于学术边缘并产生无家可归感（Manathunga, 2007）。知识海洋隐喻将科研知识视作连通流动的广阔水系网络（江河、湖泊、溪流与瀑布），科研智慧与创造力在跨学科、跨职能人员网络中自由交汇与滋养（Becher, 1989; Manathunga & Brew, 2012）。
+
+> [!tension] 学术部落领地割据 vs 知识海洋水系网络
+> - **学术部落与领地（Becher, 1989）** 将大学预设为专任学者割据、边界森严的排他领地，导致非教职专业人员长期处于制度边缘并产生无家可归感（Manathunga, 2007）。
+> - **知识海洋隐喻（Manathunga & Brew, 2012）** 将知识与科研视作连通流动的广阔水系网络（江河、湖泊、溪流与瀑布），科研智慧与创造力在跨学科、跨职能人员网络中自由交汇与滋养。
+
+> [!sub-claim] 2. 走出常任轨教职不等于学术知识干涸，岗位流动促成更宽广的智力释放
+> 学者从传统教职轨道转向科研管理等另类学术岗位，并不意味着其积累的“学术知识之池（pools of knowledge）”归于干涸。从业者将学术背景转化为课题构思、论证把关与政策转译的专业资产，推动大学从维护学术中心特权的刚性科层体制，迈向包容多元主体协同创造的柔性治理生态。
+
+---
+
 > [!finding-cards] 核心发现
 > 1. **入职叙事是对学术脆弱与照料匮乏的策略抗争** 科研管理者将转入非教职轨道描述为摆脱恶性竞争、守护家庭照料的理性抉择，解构了离开教职即为失败的话语霸权。
 > 2. **科研邻近性与智能非专家定位赋予劳动智力尊严** 从业者依托博士训练深度介入重大课题的早期白日梦构思与知识动员设计，在知识生产源头获得充实的智力成就感。
 > 3. **关照伦理与情感劳动筑牢跨界协作共生同盟** 管理者主动承担繁重杂务、为学者提供情绪支撑，以尊崇学者核心地位的屈从姿态有效消解了潜在的行政干预敌意。
 > 4. **主体合法性建构折射出微观权力的流动与限度** 另类学术主体在话语缝隙中确立了被认可的学术性，为依托“知识海洋”隐喻重构大学治理、超越学术与管理二元对立提供了微观经验基础。
+> 5. **知识海洋隐喻重塑了科研劳动在多元岗位间的流动关系** 打破了科研劳动专属于专任教师的排他性假设，确认非教职学术人员的知识池在跨岗位流动中持续释放治理效能。
 
 ---
-
-> [!conclusion] 理论总结与大学治理意涵：从“学术部落领地”走向“知识海洋”
-> 基于戴维斯主体化理论，研究揭示出[[Research Administrator|科研管理人员]]作为新兴学术主体，在第三空间中通过顺应大学学术使命与熟练驾驭科研支撑规程，探索出一条兼顾尊严与专业效能的生存路径。这种主体性生成折射出当代大学内部知识劳动关系的深刻重组。
-> 
-> 针对这一群体在传统大学中感受到的“无家可归感”（unhomeliness; Manathunga, 2007），作者引入凯瑟琳·马纳通加与安杰拉·布鲁（Catherine Manathunga & Angela Brew, 2012）提出的**知识海洋（Oceans of Knowledge）** 隐喻，为重塑大学治理提供了前瞻性理论框架：
-> - **解构封闭的学科领地壁垒** 托尼·比彻（Tony Becher）经典的“学术部落与领地（Academic Tribes and Territories）”隐喻将大学预设为由专任学者割据、边界森严且排他的领地，导致非教职专业人员长期被驱逐至学术边缘；而“知识海洋”隐喻将科学研究视作宽广、连通且动态流动的整体水系（涵括江河、湖泊、溪流与瀑布），科研智慧与创造力在跨学科、跨职能的网络中自由交汇与滋养。
-> - **打破科研劳动与专任教职的排他性绑定** 在知识海洋视域下，科学探索不再被窄化为专任教师单一身份的特权领地，而是流动穿梭于大学内部的多重岗位之中。学者从教职常任轨转向科研管理等另类学术岗位，并不意味着其积累的“学术知识之池（pools of knowledge）”归于干涸，而是通过课题孵化、政策转译与战略协同在水系网络中持续释放智力活力。
-> - **消解跨界协同中的职业焦灼与层级壁垒** 面对当代前沿研究日益复杂的跨学科性与知识流动性，知识海洋框架为第三空间专业人员提供了正当的制度安放位置，推动大学从维护学术中心特权的刚性科层体制，迈向包容多元主体共同创造的柔性治理生态。
 
 > [!citation-card] 范德克洛特与坎皮西论知识海洋隐喻对科研劳动边界的重构
 > 借由知识海洋隐喻，科研工作不再被视作与专任教师单一身份排他性绑定的孤立领地，而是在大学的不同角色之间流动与穿梭。
 >
-> *Perhaps rather than seeing research as connected to the roles and identities of academic staff alone, through the subjectification of the research administrator subject, we can observe research work flowing into and across other roles in the academy. If we can conceive of research knowledge and research work as large, flowing and connected, we may find many lakes, rivers, creeks and waterfalls which flow into and feed one another. One’s pools of knowledge need not dry up if one moves to another role.*
+> *"Perhaps rather than seeing research as connected to the roles and identities of academic staff alone, through the subjectification of the research administrator subject, we can observe research work flowing into and across other roles in the academy. If we can conceive of research knowledge and research work as large, flowing and connected, we may find many lakes, rivers, creeks and waterfalls which flow into and feed one another. One’s pools of knowledge need not dry up if one moves to another role."*
 
 ---
 

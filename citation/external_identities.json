@@ -9875,6 +9875,14 @@
       ],
       "title": ""
     },
+    "Becher, 1989": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Higher Education Policy and Management/Argument_VanderKloet_Campisi_2023_JHEPM.md"
+      ],
+      "title": ""
+    },
     "Bechtel, 1991": {
       "datasets": [
         "eef:extending-school-time"
@@ -20659,14 +20667,6 @@
       "seen_in": [
         "wiki/arguments/books/Wang_Barabasi_2021_Cambridge/Argument_Wang_Barabasi_2021_Cambridge_Unit08.md",
         "wiki/concepts/science-policy/Negative Citation.md"
-      ],
-      "title": ""
-    },
-    "Catherine Manathunga & Angela Brew, 2012": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Higher Education Policy and Management/Argument_VanderKloet_Campisi_2023_JHEPM.md"
       ],
       "title": ""
     },
@@ -75105,7 +75105,9 @@
     "Manathunga & Brew, 2012": {
       "doi": "",
       "isbn": "9780415615648",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Higher Education Policy and Management/Argument_VanderKloet_Campisi_2023_JHEPM.md"
+      ],
       "title": "Beyond tribes and territories new metaphors for new times"
     },
     "Manathunga, 2007": {
