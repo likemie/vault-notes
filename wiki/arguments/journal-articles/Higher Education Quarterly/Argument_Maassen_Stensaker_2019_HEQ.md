@@ -34,7 +34,6 @@ related_concepts:
   - "[[Heterogeneity]]"
   - "[[Champ]]"
   - "[[Alienation]]"
-  - "[[Red Tape]]"
   - "[[Research Administrator]]"
   - "[[Professional Judgment]]"
   - "[[21st Century Skills and Competencies Discourse]]"
@@ -63,7 +62,7 @@ title: "Argument_Maassen_Stensaker_2019_HEQ"
 argument_key: "Argument_Maassen_Stensaker_2019_HEQ"
 argument_display_title: "From organised anarchy to de‐coupled bureaucracy: The transformation of university organisation"
 argument_kind: "journal-article"
-argument_related_count: 26
+argument_related_count: 25
 argument_related_level: 2
 argument_related_stars: "⭐⭐"
 argument_related_color: "#dbeafe"
@@ -126,13 +125,13 @@ issuing_organization: ""
 > | **澳大利亚** | [[New Public Management\|新公共管理]]（New Public Management, NPM）市场化改革前沿，推行绩效问责与集中化决断。 | 2010 年全校性改制后层级指令繁琐，高层追求快速决断造成边缘失序。 | 强推三螺旋（[[Triple Helix]]）[[University-Industry Collaboration\|产学合作]]战略，但院系自由支配预算匮乏，仅保薪资与基础运维。 | 横向协调阻力最为突出；频繁聘请外部商业顾问以弥补内部协调赤字。 |
 > | **芬兰** | 推进法人化改制，确立自上而下的目标管理与规章标准化。 | 人力资源管理（Human Resource Management, HRM）规划与专业分析能力存在系统性短板，校级缺乏战略储备。 | 设立三个独立的科研与管理政策协调委员会，与教学学部发生权责重合交叠。 | 确立严格的三级招聘审批链；规章密集发布于网站，规则繁复严苛。 |
 > | **荷兰** | 扩大机构自主权，精简行政审批链条以追求决策高效运转。 | 决策决断虽提速，但协商过程缩减导致学术人员对管理决策的心理所有权丧失。 | 财务、人事、招生营销等职能支持部门高度专门化，各自划定排他性管辖防线。 | 院系管理者产生强烈的失控感与管辖权危机，常规信息宣讲会无法弥合裂痕。 |
-> | **比利时** | 法律地位变革赋予大学完全法人实体地位，强化校领导行政权责。 | 学术人员被期许追求卓越研究与自由创新，却面临日益沉重的合规与文牍报销负担。 | 基层专门化科研实体与承担教学轨道的院系结构脱节，在课程管辖权上摩擦频发。 | 行政专职支持人员匮乏，科研骨干深陷填表报销与审计合规泥潭，跨部门协作停滞。 |
-> | **挪威** | 强化公共拨款绩效回溯，推行自上而下的机构战略与合规管控。 | 外部资助机构对财务报告进行逐行逐项严密核查，院系领导行政裁量权受到挤压。 | 财务、人事与科研系统各自引进专有数字化管理平台，数据格式割裂无法互通。 | 数字化技术系统沦为数据孤岛；高层难以敏捷整合全校信息，纵横协同机制受阻。 |
+> | **比利时** | 法律地位变革赋予大学完全法人实体地位，强化校领导行政权责。 | 学术人员被期许追求卓越研究与自由创新，却面临日益繁重的合规审查与行政文牍负担。 | 基层专门化科研实体与承担教学轨道的院系结构脱节，在课程管辖权上摩擦频发。 | 专职行政支持匮乏，学术骨干承担大量合规与报表事务，跨部门协同停滞。 |
+> | **挪威** | 强化公共拨款绩效回溯，推行自上而下的机构战略与合规管控。 | 外部资助机构推行逐行支出审核，反向收窄了系主任自主推行变革的管理空间。 | 财务、人事与科研系统各自引进专有数字化管理平台，数据格式割裂无法互通。 | 数字化技术系统沦为数据孤岛；高层难以敏捷整合全校信息，纵横协同机制受阻。 |
 
 > [!contrast-table] 4 类学科院系知识生产范式与科层摩擦对照矩阵
 > | 学科院系类别 | 知识生产范式与技术特征 | 资源依赖与外部网络属性 | 核心行政科层摩擦节点 | 基层应对与自适应机制 |
 > | :--- | :--- | :--- | :--- | :--- |
-> | **化学（自然科学）** | 依赖重资产实验室、昂贵精密仪器与长周期实验；操作规程确定性相对较高。 | 高度依赖外部重大竞争性科研基金与跨国科研合作网络，团队规模庞大。 | 财务系统逐行支出审计与刚性报销规程，阻碍实验耗材紧急采购与外籍博士后快速入职。 | 借助项目经费自建边缘行政辅助，绕开校级集中采购平台以维系实验流水线连续运转。 |
+> | **化学（自然科学）** | 依赖重资产实验室、昂贵精密仪器与长周期实验；操作规程确定性相对较高。 | 高度依赖外部重大竞争性科研基金与跨国科研合作网络，团队规模庞大。 | 财务系统逐行支出审计与刚性财务审批规程，阻碍实验耗材紧急采购与外籍博士后快速入职。 | 借助项目经费自建边缘行政辅助，绕开校级集中采购平台以维系实验流水线连续运转。 |
 > | **心理学（社会科学）** | 兼具严密认知实验与质性临床干预，研究情境具有高度微观[[Heterogeneity\|异质性]]。 | 依托学术同行共同体与跨学科合作网络，成果多呈现为高水平英文期刊长文。 | 统一伦理审查系统与行政进度指标僵化，无法适应田野调查与人类被试研究的动态调整。 | 学者在院系内部结成学术小生境，将行政汇报指标转化为形式化履约，保护探索自由。 |
 > | **公共卫生（医学）** | 跨学科属性鲜明，连接基础流行病学模型与复杂现实公共医疗治理实践。 | 需同时向大学行政体系与外部卫生行政机构、医疗合作伙伴双向履约汇报。 | 跨部门与跨学院科研合作遭遇院系独立财务核算壁垒，间接管理费与工作量分成纠纷丛生。 | 形成双轨运行机制：在对外科研上保持跨界联合，在校内行政汇报上依附传统院系。 |
 > | **教师教育（教育科学）** | 强实践应用导向，高度依赖中小学校地协同实习与真实教育[[Champ\|场域]]情境互动。 | 嵌入本土中小学教育生态系统，承载区域基础教育政策咨询与社会公益功能。 | 统一科研绩效评价指标唯国际引文刊物发表挂帅，严重排挤教师深入中小学指导实习的时间。 | 教学专业团队与校级纯学术指标体系深度脱节，院系在学术晋升考核中陷入边缘化困境。 |
@@ -160,22 +159,26 @@ issuing_organization: ""
 > 大学普遍把教学科研规章、预算指标与合规审查权收拢到校级行政部门，形成外部竞争与审计压力直插基层的[[Penetrated Hierarchies|穿透型科层]] (Bleiklie et al., 2015; Ramirez, 2006)。但平行管理机构林立，导致责任边界严重重叠；基层院系领导虽有清晰的纵向汇报链条，却不清楚哪些事务必须向上请示、哪些可以自行决断，使向上汇报流于形式化应付。
 
 > [!challenges] 纵向科层管控面临的治理困境
-> - **规章死板与裁量权限脱节** 院系深感自上而下的规章压力，但在重大聘任与经费使用上难以确定合规边界，整天疲于应付形式化审查。
+> - **管理规程繁密与裁量权限脱节** 院系虽承受持续强化的自上而下规程压力，但在重大聘任与经费统筹上难以厘清合规边界，耗费大量管理精力用于应对形式化审查。
 > - **关键领域缺乏专业规划能力** 全校缺乏长远的人力资源管理（HRM）规划与统筹能力，芬兰、比利时和挪威的高校均反映编制规划薄弱，不得不花钱雇外部顾问摸排。
-> - **决断提速挤压民主协商** 高层单向追求快速拍板，绕开基层学术人员的集体讨论，在具体执行层面引发意外摩擦与混乱。
+> - **决断提速挤压民主协商** 高层单向追求快速决断，绕开基层学术人员的集体讨论，在具体执行层面引发意外摩擦与混乱。
 > - **战略规划缺乏实际财力支持** 校级战略方案层出不穷，但经费预算被既有基数锁死，校级领导手里缺少能实际调动的机动筹码。
 
 > [!case] 芬兰案例：编制规划能力匮乏与依赖外部咨询
 > 芬兰案例大学推行目标管理时，暴露出专业分析能力的严重短板。层级改制并没有内生出专业管理能力，学院甚至专门聘请外部职场咨询顾问逐一摸排梳理院系，加深了对外部商业咨询市场的依赖。
 >
 > > [!voice] 院系主任访谈：人员编制规划短板
-> > “我们眼下根本没有像样的人员编制规划能力，不过校方也意识到了这个软肋。学院甚至专门聘请了一位外部职场咨询顾问，一家家院系去摸排梳理……”
+> > “我们目前并不具备较强的人员编制规划能力，不过学校也意识到了这一短板。学院自身已经聘请了一位职场顾问，逐步进驻各个院系协助开展规划……”
+> >
+> > *We do not have any strong workforce planning capability at the moment, but the university is aware of that weakness and the faculty itself has employed a workplace consultant, if you like, to begin to work through with each of our schools…*
 
-> [!case] 挪威案例：死板逐项开销审计对基层自主权的规训
-> 挪威案例大学的田野调查显示，外部拨款机构与校内财务审计层层加码。资助机构设置了五花八门的合规门槛，财务报表必须定期按期回传并逐笔核对每一项开销，这种死板约束彻底捆死了系主任的手脚，导致学术自主权严重缩水。
+> [!case] 挪威案例：外部逐行经费核查收紧院系管理空间
+> 层级治理改革原本旨在赋予管理者更大的施展空间，但挪威案例大学呈现了相反的制度后果：外部资助机构推行严格的合规审计，要求定期报送财务报告并逐行核验每一笔支出细目；严密的外部监管反向束缚了基层，导致系主任普遍感到自主支配经费与推行变革的自由空间受到严重挤压。
 >
-> > [!voice] 资深教授访谈：财务合规门槛约束
-> > “资助机构设置了五花八门的合规门槛，财务报表必须定期按期回传。他们会逐笔核对每一项开销，确保没有任何违规支出。这种死板约束让系主任们深感手脚被彻底捆死，根本没办法按实际需要灵活调整工作。”
+> > [!voice] 挪威教授访谈：资助方逐行核账对系主任变革空间的挤压
+> > “外部资助机构设立了各类合规审查手段，财务报告必须定期报送。审查人员会逐行核对每一笔支出明细，确保没有任何违规项。正因存在这些层层要求……我认为系主任们切实觉得，自己并不具备期望中那么多自主推行变革的机动空间。”
+> >
+> > *So, there’s all sorts of compliance methods with the funding body, with finance reports having … to be sent back to the funding body on a regular basis. And they will go through each line of expenditure to make sure that there’s nothing that contravenes to the rules. So, I think again there’s those constraints there … to answer your question, I do get the sense of the heads feeling that they don’t have as much free capacity to make changes as they would like to do, I think.*
 
 > [!sub-claim] 1.2 单向追求决策提速损害了基层学者的认同感并引发边缘混乱
 > 层级集权往往以提高决策效率、快速响应外部需求为名，绕开传统的学术民主协商。这种决策提速不仅在边缘院系引发无序和抵触，更严重侵蚀了基层教师对大学公共事务的认同感，促成了行政与学术的情感[[Alienation|疏离]]。
@@ -184,13 +187,17 @@ issuing_organization: ""
 > 荷兰案例大学的高层管理人员证实，纵向集权追求形式效率虽然缩短了决策审批周期，却削弱了充分的协商过程，导致学术人员对管理决策的心理所有权丧失；单向的信息宣讲无法弥合组织裂痕。
 >
 > > [!voice] 高层管理主管访谈：决策提速的认同代价
-> > “决策花的时间确实少了，表面效率也提高了，但大家对决策过程的归属感和认同感却丢光了。哪怕后来开了各种宣讲会试图补救，大家依然觉得与己无关。”
+> > “我认为我们在决策上花费的时间确实减少了，流程更有效率，但大家对决策过程的归属感和认同感却随之减弱；即便后续通过召开信息通气会等方式试图重建这种认同感，效果依然有限。”
+> >
+> > *I think we spend less time on it (decision‐making), it is more efficient, but there is less ownership to the process. Despite attempts at creating ownership by having ... information meetings.*
 
 > [!case] 澳大利亚案例：单方追求快决断在边缘院系引发制度失序
-> 澳大利亚案例大学呈现了片面追求决断速度对全校统筹的负面冲击。学者在追求快速拍板与务实灵活的同时，忽略了全校层面的统筹协同，脱离基层的快速决断反而在边缘院系制造了管理摩擦与混乱。
+> 澳大利亚案例大学呈现了片面追求决断速度对全校统筹的负面冲击。学者在追求迅速决断与务实灵活的同时，忽略了全校层面的统筹协同，脱离基层的快速决断反而在边缘院系制造了管理摩擦与混乱。
 >
 > > [!voice] 基层教授访谈：边缘部门的混乱效应
-> > “我确实喜欢能迅速拍板、不搞[[Red Tape|繁文缛节]]，能保持灵活务实。但我也因此很少顾及全校层面的统筹——如果说这有什么坏处的话，那就是我在边缘部门成了一台小型混乱制造机。”
+> > “我倾向于能够迅速做出决断、避免高度官僚化的系统，并保持灵活与务实。因此我一直支持具有这类特征的流程。这或许就是我对决策施加的影响。我也许没有深度参与跨部门的组织协调，若说这带来了某种负面影响，那就是我可能在边缘部门扮演了一个制造混乱的微小源头……”
+> >
+> > *I like that we can take fast decisions, not have a very bureaucratic system and be flexible and pragmatic. So I have supported … processes that have been like that. That is probably my influence on it. I am perhaps not taking very strongly part in it (coordination) and perhaps that is a negative influence that I am a little chaos generator in the outskirts…*
 
 ---
 
@@ -204,28 +211,36 @@ issuing_organization: ""
 > 挪威案例大学的行政主管直言，各职能部门各自采购专有软件，导致数据格式割裂与系统互不兼容。数字系统的局部标准化反而锁死了数据流动，高层难以敏捷整合全校信息，使跨部门统筹遭遇技术与制度双重壁垒。
 >
 > > [!voice] 行政主管访谈：信息系统壁垒
-> > “校内的各个数据系统根本不支持快速、灵活地汇总信息，但要掌握最新的实际情况，偏偏又非得依赖这些数据不可。”
+> > “校内现有的各类数据系统实际上无法支持我们敏捷、快速地汇聚信息，然而为了获取全校最新的运转情况，我们又必须具备这种数据整合能力。”
+> >
+> > *So our data systems within the university do not really allow us to pool … information quickly and nimbly, but we need to be able to do that for getting up‐to‐date information.*
 
-> [!case] 芬兰案例：专门化机构叠床架屋与生硬规章丛林林立
-> 芬兰案例大学在科研与管理政策领域设立了三个独立的专门委员会，同时各学院统筹教学，导致架构叠床架屋、权责犬牙交错。行政在表面齐整正规的同时，衍生出密集繁琐且极其生硬的规章条块。
+> [!case] 芬兰案例：管理机构专门化与行政规程繁复化
+> 芬兰案例大学在科研与管理政策领域设立了三个独立的专门协调委员会，同时各学院承担教学统筹职能，导致组织架构多头设立、权责边界相互交叠。行政体系在形式上趋向正规化的同时，衍生出繁复严苛且多有重合的规章体系。
 >
 > > [!voice] 资深学者访谈：管理专门化与规章膨胀
-> > “现在光管科研和管理政策的小组就有三个，同时各个学院又要负责统筹教学。这种架构不仅叠床架屋，而且权责犬牙交错。过去办事要顺当得多，总有人出面把事情办成；现在行政表面上正规齐整了，实际上却变得极其僵化繁琐。官网上动不动就会冒出一堆闻所未闻且极其严苛的条条框框。”
+> > “现在涉及科研与管理政策事务的专责小组就有三个，同时各学院还承担教学统筹职责。这种架构相当复杂且时常产生摩擦，因为部分职权与职责存在重叠或界定不清。相较以往真正的变化在于，过去推动事情落实要顺畅得多，总有具体的人出面协调解决；如今行政从形式上看更有条理了，但实质流程更为繁琐官僚。网站上公布着各类此前闻所未闻的规章，要求显得极为严苛。”
+> >
+> > *There are now three of these groups that are concerned with research and management policy matters. But there are also faculties that are responsible for the (coordination of) teaching. It is a complicated and sometimes problematic structure because some of the mandates / responsibilities overlap or are unclear. What is a real change with the past is that in the ‘old days’ it was easier to get things done. There were always people to fix things. Now it seems that things are administratively better organised, but it is more bureaucratic (cumbersome). You come across rules you have never heard of. They are on websites and seem very strict.*
 
-> [!sub-claim] 2.2 统一的死板规章压制了不同学科的探索特性，加重学者文牍负担
-> 行政系统试图用一刀切的死板规章规训高度异质的学术探索，既机械捆绑了实验科学与应用社科，又在财务核算上割裂了跨学院合作，更让一线学者深陷文牍报销泥潭。在推行市场化问责最彻底的澳大利亚案例中，基层对横向协调摩擦的反映最为强烈，印证了高度纵向控制与严重[[Horizontal Coordination|横向协调赤字]]之间的直接关联 (Christensen, 2012; Ramirez, 2006)。
+> [!sub-claim] 2.2 标准化行政规程难以适配异质学科探索，显著加重一线学者文牍负担
+> 行政支持系统推行的标准化管理规程，难以适配教学科研核心业务的异质性与情境敏感性；统一的合规要求未能有效契合差异化知识生产模式，反而引发繁复的文牍填报与审批负担，加剧了跨学院、跨学科协同的制度成本。在推行市场化问责最彻底的澳大利亚案例中，基层对横向协调摩擦的反映最为强烈，印证了高度纵向控制与严重[[Horizontal Coordination|横向协调赤字]]之间的直接关联 (Christensen, 2012; Ramirez, 2006)。
 
-> [!case] 比利时案例：倡导自由创新与文牍报销泥潭的制度悖论
-> 比利时案例大学的基层主管揭示了科层规制与学术探索的尖锐矛盾：大学口头上大力鼓励学者追求原创突破与自由思考，实践中却堆满了无穷无尽的合规审查与报销填表，且缺乏专职行政人员提供实质协助；同时专门化科研实体与教学学部权责脱节，在课程管辖归属上纠纷不断。
+> [!case] 比利时案例：倡导自由探索与文牍合规负担加重的制度悖论
+> 比利时案例大学的院系行政主管指出了科层管理制度演进中的深层悖论：大学一方面鼓励学者开展原创性与自由度极高的前沿探索，另一方面却在制度层面不断增加合规审查与文牍报表要求，同时缺乏专业行政人员提供实质性支持，导致学术人员承担的行政事务负担不降反升；此外，专门化科研实体与教学学部权责脱节，在课程管辖归属上纠纷不断。
 >
-> > [!voice] 院系主管访谈：学术追求与文牍负担的断裂
-> > “学者身上的行政负担越来越重：口头上不断鼓励大家自由思考、追求原创突破，背地里却堆满了无穷无尽的合规审查与报销填表，而真正能给学者提供实质协助的行政人员却越来越少。”
+> > [!voice] 院系主管访谈：学术追求与行政文牍负担的矛盾
+> > “学者身上的行政负担是否在持续加重？现实情况是，一方面学校鼓励大家成为富有创造力的独立思考者去深耕科研；但另一方面，合规要求越来越多，文牍填表与报表事务与日俱增，而真正能提供专业支持的行政人员却在减少。据我评估，这就是我们当下所处的真实境况。”
+> >
+> > *Is this increasing burden of the administration on academic staff? So, on the one hand, they’re encouraged to be creative and free thinkers and pursue their research. But on the other hand, there’s more compliance, there’s more paperwork, there’s less professional staff offering that support. And that’s what we’re experiencing here, in my estimate anyway.*
 
-> [!case] 澳大利亚案例：口头产学研战略与基层机动经费匮乏的脱节
-> 澳大利亚案例大学全面高调推进产学研创新战略，基层系所积极对接三大业务重心。然而划拨预算极其紧张，账面经费发完工资和零星维护费后所剩无几，基层缺乏落实战略所需的自由支配资金。
+> [!case] 澳大利亚案例：宏观产学协同战略与基层机动财力匮乏的脱节
+> 澳大利亚案例大学全面确立了产学研创新战略导向，基层系所积极对接三大业务重心。然而常规拨款预算被人员薪酬与基础运维支出锁定，院系层级普遍缺乏推进战略举措所需的自由支配资金。
 >
 > > [!voice] 院系主管访谈：战略推行与机动财力匮乏
-> > “院系都在积极跟进产学研三螺旋战略，三大业务重心也立起来了；但账面预算极其紧张，系里几乎没有任何可以自由支配的机动经费。划拨的钱发完工资、留点零星维护费就见底了，根本无力真正落实战略。”
+> > “就我的经验而言，所有院系都在主动对接产学协同（三螺旋）理念，确立了三大核心业务重心。然而现实是预算极其紧张，院系缺少用于开展各项业务的机动经费；经费在支付人员薪酬与基本运维支出后所剩无几，基层在推动战略落地时处处受制。”
+> >
+> > *So, all of the departments, in my experience anyway, are all aligning with that (the triple helix idea), they have the three areas of focus … but having said that … the budgets are very tight, the department don’t have a lot of discretionary funds for various things. So there’s salaries and a little bit of extra for maintenance, so they’re a little bit constrained in what they can do…*
 
 ---
 
