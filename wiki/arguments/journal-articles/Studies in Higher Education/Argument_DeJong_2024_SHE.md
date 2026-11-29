@@ -7,7 +7,7 @@ title: "Argument_DeJong_2024_SHE"
 argument_key: "Argument_DeJong_2024_SHE"
 argument_display_title: "How do professional staff influence academic knowledge development? A literature review and research agenda"
 argument_kind: "journal-article"
-argument_related_count: 40
+argument_related_count: 41
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -80,6 +80,7 @@ related_facts:
   - "[[Research Excellence Framework]]"
 related_arguments:
   - "[[Argument_Maassen_Stensaker_2019_HEQ]]"
+  - "[[Argument_DeJong_2026_SHE]]"
 sources:
   - "[[sources/DeJong_2024_SHE/DeJong_2024_SHE|DeJong_2024_SHE]]"
 part_of:
@@ -306,9 +307,9 @@ updated: 2026-11-29
 > - **结果假说：制度同构推动科研趋同，压缩多元探索却维系大学外部合法性**
 >   由此，跨校共识引发全行业的[[Institutional Isomorphism|制度同构]]（DiMaggio & Powell, 1983），使支持人员比传统学术共同体更强有力地推动科研趋同，进而可能缩小需要不同方法并存的科学突破空间（Danchev et al., 2019）；与此同时，他们把政府与企业的期待转译进校园，关键性地维系了高校的社会信赖与资源合法性（Hessels et al., 2009）。
 
-> [!sub-claim] 2. 检验科研影响须以支持人员为独立研究主体，贯通日常制度实践与项目转化两条路径
+> [!sub-claim] 2. 未来实证检验须以支持人员为独立研究主体，贯通日常制度实践与项目转化两条路径
 
-> [!proc] 实证检验的四步操作方案
+> [!proc] 拟议的未来实证检验四步研究议程（本综述未予实施）
 >
 > > [!step] 第一步：以支持人员为独立主体测度价值取向（[[Institutional Logics|制度逻辑]]）
 > > - **理论定位与既有盲区** 桑顿与奥卡西奥（Thornton & Ocasio, 1999, p. 804）将制度逻辑界定为塑造行动与意义的价值模式，逻辑碰撞为变革带来土壤（Thornton et al., 2012, p. 77）。Cai and Mountford（2021）梳理 54 篇高教制度逻辑文献发现仅 16 篇提及支持人员，仅 Oertel（2018）专论该群体却仍将其只当作观察大学整体的工具窗口（Bruckmann & Carvalho, 2018; Larsen, 2020; Wang & Jones, 2021 亦然）。
@@ -322,7 +323,7 @@ updated: 2026-11-29
 > > 依托 ANT（Latour, 1987）把知识生产视作人、机构与文档工具结网共塑成果可接受性的视角，对具体科研项目做田野跟踪，观察画清支持人员关系网后，课题怎样一路经过不同岗位并在利益碰撞中被修改。
 >
 > > [!step] 第四步：核对资源流向（用[[Cycle of Credit|信用循环]]定位转化速率与捷径变化）
-> > 沿用声誉→资金→设备人力→数据→论据→发表→声誉的循环模型（Latour & Woolgar, 1986），通过长期部门访谈与[[Qualitative Observation|田野观察]]，识别支持人员在哪些节点加快或放慢了资源转化速率（量），在哪些环节直接开辟捷径跳过原有环节（质），并把发展筹款、财务、人事、院校研究与传播岗全盘纳入。
+> > 沿用声誉→资金→设备人力→数据→论据→发表→声誉的循环模型（Latour & Woolgar, 1986），通过长期部门访谈与[[Qualitative Observation|田野观察]]，识别支持人员在哪些节点加快或放慢了资源转化速率（量），在哪些环节直接开辟捷径跳过原有环节（质），并把发展筹款、财务、人事、院校研究与传播岗全盘纳入。在后续实证研究中，[[Argument_DeJong_2026_SHE|de Jong (2026)]] 率先将该步信用循环框架落地于美国研究型大学 22 位跨部门支持人员（含财务、隐私管理、安全合规与传播外联岗位）的质性访谈分析，而前三步的制度逻辑问卷、社会网络定位与长期项目民族志追踪仍有待进一步验证。
 
 > [!actor-grid] 同一科研项目在六类校内岗位眼中的不同意义（ANT 转译推演）
 > - **学术人员** 将项目视为积累学术同行声誉的机会。
@@ -385,7 +386,7 @@ updated: 2026-11-29
 > [!warning] 自述局限
 > - **检索语种与学术数据库范围局限** 文献检索仅纳入英语文献及 WoS、Scopus 等索引学术出版物，主动排除了灰色文献与行业专业报告；尽管前五位高产研究者中多数具备专业支持人员从业背景，排除非学术实务报告仍可能漏掉从业者自己总结的部分内部经验。
 > - **未逐篇评价既有研究的方法与理论深度** 仅梳理纳入实证文献在概念框架与研究设计上的整体分布，未逐篇考核各自的方法严谨度与理论展开细节。
-> - **研究假说尚待后续实证检验** 有关制度逻辑转变（尤其是私营部门经验的具体能力内涵）、知识趋同假说、非精英大学中影响更强之预期以及幕后行政岗位对信用循环之作用的判断，均作为待检命题提出，有待依托[[Ethnography|民族志]]、问卷改编、社会网络分析与文本追踪加以检验。
+> - **研究假说尚待后续实证检验** 有关制度逻辑转变（尤其是私营部门经验的具体能力内涵）、知识趋同假说、非精英大学中影响更强之预期以及幕后行政岗位对信用循环之作用的判断，在该综述中均作为待检命题提出。其中非近研岗位通过资源管理影响信用循环的部分设想已由 [[Argument_DeJong_2026_SHE|de Jong (2026)]] 通过访谈展开初步检验，其余命题仍待依托长期[[Ethnography|民族志]]配合问卷改编、社会网络分析与文本追踪加以检验。
 
 ---
 

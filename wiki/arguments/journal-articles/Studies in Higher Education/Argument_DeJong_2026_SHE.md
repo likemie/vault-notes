@@ -7,7 +7,7 @@ title: "Argument_DeJong_2026_SHE"
 argument_key: "Argument_DeJong_2026_SHE"
 argument_display_title: "Invisible forces: The management of resources by professional staff as a contribution to knowledge development in universities"
 argument_kind: "journal-article"
-argument_related_count: 44
+argument_related_count: 45
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -78,6 +78,7 @@ related_facts:
   - "[[Marie Skłodowska-Curie Actions]]"
 related_arguments:
   - "[[Argument_Maassen_Stensaker_2019_HEQ]]"
+  - "[[Argument_DeJong_2024_SHE]]"
   - "[[Argument_VanderKloet_Campisi_2023_JHEPM]]"
   - "[[Argument_Ryttberg_Geschwind_2021_TEM]]"
 sources:
@@ -85,7 +86,7 @@ sources:
 part_of:
 status: active
 created: 2026-11-26
-updated: 2026-11-27
+updated: 2026-11-29
 ---
 
 ---
@@ -124,7 +125,7 @@ updated: 2026-11-27
 > | 模块 | 材料与处理方式 |
 > |---|---|
 > | **抽样与伦理方案** | 涵盖高等教育特有岗位（如[[Research Administrator\|科研管理人员]]）与通用职能岗位（如财务控制官）；跨人文至自然科学 7 个学院及校级、系级单元抽样以抑制学科偏差。研究获蒂尔堡大学社会与行为科学学院伦理审查委员会批准（编号 RP248），全部受访者签署书面[[Informed Consent\|知情同意]]；为保护唯一岗位受访者匿名性，隐去学校名称、具体学科与真实职称。本研究受欧盟地平线 2020 [[Marie Skłodowska-Curie Actions\|玛丽·居里行动计划]]（Grant 883676）资助。 |
-> | **[[Qualitative Interview\|质性访谈]]** | 遵循[[Ethnography\|民族志]]访谈原则（Spradley, 1979）与系统[[Literature Review\|文献综述]]（de Jong & del Junco, 2024）编制非引导式[[Interview Protocol\|访谈提纲]]，避免先入为主强加预设概念。核心包含两大开放主问：（1）“能否说明您的工作包含哪些内容？”以此了解受访者的日常工作世界；（2）“您认为自己工作中的重要成就有哪些？”以此把握其工作实际成效，并明确只考察受访者自身视角，不作外部核证或绩效评估；收尾时还会询问是否有未谈及的话题，并确认对方是否希望获取研究成果。多数访谈持续 50–60 分钟（2 场因时间受限为 30–45 分钟），首问初始回答从不足 1 分钟至逾 10 分钟不等（多为 2–5 分钟），其间结合笔记以澄清式追问与口头总结核验理解。 |
+> | **[[Qualitative Interview\|质性访谈]]** | 遵循[[Ethnography\|民族志]]访谈原则（Spradley, 1979）与系统[[Literature Review\|文献综述]]（[[Argument_DeJong_2024_SHE\|de Jong & del Junco, 2024]]）编制非引导式[[Interview Protocol\|访谈提纲]]，避免先入为主强加预设概念。核心包含两大开放主问：（1）“能否说明您的工作包含哪些内容？”以此了解受访者的日常工作世界；（2）“您认为自己工作中的重要成就有哪些？”以此把握其工作实际成效，并明确只考察受访者自身视角，不作外部核证或绩效评估；收尾时还会询问是否有未谈及的话题，并确认对方是否希望获取研究成果。多数访谈持续 50–60 分钟（2 场因时间受限为 30–45 分钟），首问初始回答从不足 1 分钟至逾 10 分钟不等（多为 2–5 分钟），其间结合笔记以澄清式追问与口头总结核验理解。 |
 > | **[[Field Notes\|田野笔记]]与现场观察** | 受疫情期间居家办公影响，半数访谈（11 场）通过 Microsoft Teams 或 Zoom 线上面谈，另 11 场在受访者办公室或校园自选地点面谈；每次访谈结束均即时撰写日志梳理核心要点，线下访谈并记录办公陈设与科研象征物细节。 |
 > | **[[Open Coding\|开放编码]]与软件分析** | 录音借助 Teams 或 Amberscript 自动[[Transcription in Qualitative Research\|逐字转录]]（2 场因质量不足改为人工转录），依托[[Qualitative Computer Software\|质性计算机软件]] NVivo 12 分两阶段分析：第一阶段在资料收集同步进行，重读田野笔记归纳出社会外联期望管理与学术工作关联两大主题，并在后半程访谈中重点跟进追问；第二阶段在收集结束后建立[[Qualitative Codebook\|编码手册]]（Strauss & Corbin, 1998），依据信用循环归纳发生、内容、转化率与速度四类作用，另有 12 段相关引文未归入具体子主题（部分引文同时涉及多个子主题）。 |
 
