@@ -36,6 +36,11 @@ import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import vaultlib  # noqa: E402
+
+try:
+    import _wiki_linker_rs as _RS_LINKER  # type: ignore[import-not-found]
+except ImportError:
+    _RS_LINKER = None
 from vaultlib import (  # noqa: E402
     author_label,
     chinese_author_part,
@@ -1080,7 +1085,6 @@ def sightings_in_text(text: str) -> list[tuple[str, int]]:
     """Return (comma key, offset in text) for unlinked short citations."""
     wl = linker()
     frontmatter, body = wl.split_frontmatter(text)
-    masked = mask_body(body)
     found: list[tuple[str, int]] = []
 
     def add(author: str, year: str, offset: int) -> None:
@@ -1090,6 +1094,18 @@ def sightings_in_text(text: str) -> list[tuple[str, int]]:
         if not author:
             return
         found.append((f"{author}, {year}", offset))
+
+    if _RS_LINKER is not None and not os.environ.get("WIKI_LINKER_NO_RUST"):
+        paren_raw, narr_raw = _RS_LINKER.scan_citation_sightings(body, len(frontmatter))
+        for author, year, offset in paren_raw:
+            add(author, year, offset)
+        for raw_author, year, offset in narr_raw:
+            author = choose_author(raw_author)
+            if author:
+                add(author, year, offset)
+        return found
+
+    masked = mask_body(body)
 
     for pattern in (wl.APA_PAREN_GROUP_RE, wl.APA_FULLWIDTH_PAREN_GROUP_RE):
         for group in pattern.finditer(masked):

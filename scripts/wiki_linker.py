@@ -109,6 +109,8 @@ def link_exception_text(text):
 
 def link_exception_visible_map(text):
     """Visible wiki labels with source offsets, so linking does not change identity."""
+    if _RS_LINKER is not None and not os.environ.get("WIKI_LINKER_NO_RUST"):
+        return _RS_LINKER.link_exception_visible_map(text)
     chars, offsets = [], []
     cursor = 0
     for match in LINK_EXCEPTION_LINK_RE.finditer(text):
@@ -891,6 +893,8 @@ def split_protected_spans(text: str, protect_wikilinks: bool = True, current_tit
     not be pulled inside the bold span the way vault_lint.py's fix_body_spans
     also excludes bare `(p. N)` locators.
     """
+    if _RS_LINKER is not None and not os.environ.get("WIKI_LINKER_NO_RUST"):
+        return _RS_LINKER.split_protected_spans(text, protect_wikilinks, current_title)
     protected: list[tuple[int, int]] = []
 
     def add(start: int, end: int) -> None:
