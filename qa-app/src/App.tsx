@@ -18,6 +18,9 @@ interface IndexEntry {
   path: string;
   aliases: string[];
   score?: number;
+  relation?: 'seed' | 'related-1' | 'related-2';
+  via?: string;
+  cited?: boolean;
   quartzUrl?: string;
 }
 
@@ -41,6 +44,8 @@ interface ChatMessage {
   text: string;
   mode?: 'file-search' | 'local-preview' | 'index-only';
   model?: string;
+  searchDepth?: number;
+  readEntryCount?: number;
   usedIndexQueries?: Array<{ query: string; type?: string; hitCount: number }>;
   indexMatches?: IndexEntry[];
   citations?: CitationItem[];
@@ -110,6 +115,14 @@ const OUTPUT_MODE_OPTIONS = [
   { value: 'ppt', label: 'PPT 叙事结构' },
 ];
 
+const DEPTH_OPTIONS = [
+  { value: 5, label: '精简（至少 5 篇相关条目）' },
+  { value: 10, label: '标准（至少 10 篇相关条目）' },
+  { value: 15, label: '深入（至少 15 篇相关条目）' },
+  { value: 20, label: '全面（至少 20 篇相关条目）' },
+  { value: 25, label: '穷尽（至少 25 篇相关条目）' },
+];
+
 function createConversationId(): string {
   return `conv-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`;
 }
@@ -151,6 +164,65 @@ function formatShortTime(iso: string): string {
     : d.toLocaleDateString('zh-CN', { month: 'numeric', day: 'numeric' });
 }
 
+function mergeTraceEntries(msg: ChatMessage): Array<{
+  key: string;
+  title: string;
+  type: string;
+  path?: string;
+  cited: boolean;
+  relation?: string;
+  via?: string;
+  quartzUrl?: string;
+}> {
+  const byKey = new Map<
+    string,
+    {
+      key: string;
+      title: string;
+      type: string;
+      path?: string;
+      cited: boolean;
+      relation?: string;
+      via?: string;
+      quartzUrl?: string;
+    }
+  >();
+
+  for (const m of msg.indexMatches ?? []) {
+    const key = m.path || m.title;
+    byKey.set(key, {
+      key,
+      title: m.title,
+      type: m.type || 'concept',
+      path: m.path,
+      cited: Boolean(m.cited),
+      relation: m.relation,
+      via: m.via,
+      quartzUrl: m.quartzUrl,
+    });
+  }
+
+  for (const c of msg.citations ?? []) {
+    const key = c.entryPath || c.title;
+    const existing = byKey.get(key);
+    if (existing) {
+      existing.cited = true;
+      if (!existing.quartzUrl && c.quartzUrl) existing.quartzUrl = c.quartzUrl;
+    } else {
+      byKey.set(key, {
+        key,
+        title: c.title,
+        type: c.entryType || 'concept',
+        path: c.entryPath,
+        cited: true,
+        quartzUrl: c.quartzUrl,
+      });
+    }
+  }
+
+  return Array.from(byKey.values());
+}
+
 export default function App() {
   const [health, setHealth] = useState<HealthInfo | null>(null);
   const [password, setPassword] = useState(() => localStorage.getItem('qa_password') || '');
@@ -169,6 +241,7 @@ export default function App() {
   const [typeFilter, setTypeFilter] = useState('');
   const [model, setModel] = useState('gemini-3.8-flash');
   const [outputMode, setOutputMode] = useState('qa');
+  const [searchDepth, setSearchDepth] = useState(10);
   const [allowWebSearch, setAllowWebSearch] = useState(false);
   const [sidebarOpen, setSidebarOpen] = useState(false);
 
@@ -180,9 +253,9 @@ export default function App() {
   const [input, setInput] = useState('');
   const [sending, setSending] = useState(false);
 
-  const [previewEntry, setPreviewEntry] = useState<(IndexEntry & { content?: string | null }) | null>(
-    null,
-  );
+  const [previewEntry, setPreviewEntry] = useState<
+    (IndexEntry & { summary?: string | null; content?: string | null }) | null
+  >(null);
   const messagesEndRef = useRef<HTMLDivElement | null>(null);
   const textareaRef = useRef<HTMLTextAreaElement | null>(null);
 
@@ -546,6 +619,7 @@ export default function App() {
           typeFilter: typeFilter || undefined,
           model,
           outputMode,
+          searchDepth,
           allowWebSearch,
         }),
       });
@@ -561,6 +635,8 @@ export default function App() {
         text: data.answer,
         mode: data.mode,
         model: data.model,
+        searchDepth: data.searchDepth,
+        readEntryCount: data.readEntryCount,
         usedIndexQueries: data.usedIndexQueries,
         indexMatches: data.indexMatches,
         citations: data.citations,
@@ -747,6 +823,20 @@ export default function App() {
               </div>
 
               <div className="panel-section">
+                <label className="field-label">检索深度（至少阅读关联条目数）</label>
+                <select
+                  value={searchDepth}
+                  onChange={(e) => setSearchDepth(Number(e.target.value))}
+                >
+                  {DEPTH_OPTIONS.map((opt) => (
+                    <option key={opt.value} value={opt.value}>
+                      {opt.label}
+                    </option>
+                  ))}
+                </select>
+              </div>
+
+              <div className="panel-section">
                 <label className="field-label">限定条目类型</label>
                 <select value={typeFilter} onChange={(e) => setTypeFilter(e.target.value)}>
                   {TYPE_OPTIONS.map((opt) => (
@@ -823,6 +913,7 @@ export default function App() {
             </button>
             <div className="topbar-chips">
               <span className="topbar-chip">模式：{currentModeLabel}</span>
+              <span className="topbar-chip">深度：至少 {searchDepth} 篇</span>
               {typeFilter && <span className="topbar-chip accent">类型：{typeFilter}</span>}
               {allowWebSearch && <span className="topbar-chip web">已启用联网补充</span>}
             </div>
@@ -940,96 +1031,69 @@ export default function App() {
                   </section>
                 )}
 
-                {((msg.usedIndexQueries && msg.usedIndexQueries.length > 0) ||
-                  (msg.indexMatches && msg.indexMatches.length > 0) ||
-                  (msg.citations && msg.citations.length > 0)) && (
-                  <details className="meta-details">
-                    <summary>
-                      检索溯源与索引工具记录（引用 {msg.citations?.length ?? 0} 篇 · 索引候选{' '}
-                      {msg.indexMatches?.length ?? 0} 篇）
-                    </summary>
+                {(() => {
+                  const traceEntries = mergeTraceEntries(msg);
+                  const readCount =
+                    msg.readEntryCount ?? traceEntries.filter((t) => t.cited).length;
+                  const hasQueries = Boolean(msg.usedIndexQueries && msg.usedIndexQueries.length > 0);
+                  if (!hasQueries && traceEntries.length === 0) return null;
 
-                    {msg.usedIndexQueries && msg.usedIndexQueries.length > 0 && (
-                      <div className="trace-section">
-                        <div className="trace-title">
-                          索引检索（wiki/index.json · {msg.usedIndexQueries.length} 次查询）
-                        </div>
-                        <ul className="meta-list">
-                          {msg.usedIndexQueries.map((q, idx) => (
-                            <li key={idx}>
-                              <code>{q.query}</code>
-                              {q.type ? ` [${q.type}]` : ''} → {q.hitCount} 条
-                            </li>
-                          ))}
-                        </ul>
-                      </div>
-                    )}
+                  return (
+                    <details className="meta-details">
+                      <summary>
+                        索引命中与关联检索条目（深读 {readCount} 篇 · 候选 {traceEntries.length} 篇）
+                      </summary>
 
-                    {msg.indexMatches && msg.indexMatches.length > 0 && (
-                      <div className="trace-section">
-                        <div className="trace-title">索引命中候选条目</div>
-                        <div className="chip-row">
-                          {msg.indexMatches.map((m) => (
-                            <button
-                              key={m.path}
-                              type="button"
-                              className="ref-chip"
-                              onClick={() => openEntryPreview(m.path)}
-                              title={m.path}
-                            >
-                              <span className={`type-pill type-${m.type}`}>{m.type}</span>
-                              <span className="ref-chip-text">{m.title}</span>
-                            </button>
-                          ))}
+                      {msg.usedIndexQueries && msg.usedIndexQueries.length > 0 && (
+                        <div className="trace-section">
+                          <div className="trace-title">
+                            索引检索（wiki/index.json · {msg.usedIndexQueries.length} 次查询）
+                          </div>
+                          <ul className="meta-list">
+                            {msg.usedIndexQueries.map((q, idx) => (
+                              <li key={idx}>
+                                <code>{q.query}</code>
+                                {q.type ? ` [${q.type}]` : ''} → {q.hitCount} 条
+                              </li>
+                            ))}
+                          </ul>
                         </div>
-                      </div>
-                    )}
+                      )}
 
-                    {msg.citations && msg.citations.length > 0 && (
-                      <div className="trace-section">
-                        <div className="trace-title">知识库正文召回来源</div>
-                        <div className="citation-list">
-                          {msg.citations.map((c, idx) => (
-                            <div key={idx} className="citation-card">
-                              <div className="citation-head">
-                                {c.entryType && (
-                                  <span className={`type-pill type-${c.entryType}`}>
-                                    {c.entryType}
-                                  </span>
-                                )}
-                                {c.entryPath ? (
-                                  <button
-                                    type="button"
-                                    className="link-btn"
-                                    onClick={() => openEntryPreview(c.entryPath!)}
-                                  >
-                                    {c.title}
-                                  </button>
-                                ) : (
-                                  <strong className="citation-title-raw">{c.title}</strong>
-                                )}
-                                {c.quartzUrl && (
-                                  <a
-                                    href={c.quartzUrl}
-                                    target="_blank"
-                                    rel="noreferrer"
-                                    className="quartz-link"
-                                  >
-                                    打开站点页面 ↗
-                                  </a>
-                                )}
-                              </div>
-                              {c.entryPath && <div className="path-line">{c.entryPath}</div>}
-                              {c.textSnippet && (
-                                <div className="snippet-line">{c.textSnippet}</div>
-                              )}
-                            </div>
-                          ))}
+                      {traceEntries.length > 0 && (
+                        <div className="trace-section">
+                          <div className="trace-title">
+                            索引命中与关联深读条目（带 ✓ 为本次正文召回深读）
+                          </div>
+                          <div className="chip-row">
+                            {traceEntries.map((item) => {
+                              const tipParts = [item.path || item.title];
+                              if (item.relation === 'seed') tipParts.push('核心种子');
+                              else if (item.via) tipParts.push(`关联自 ${item.via}`);
+                              if (item.cited) tipParts.push('已全文召回');
+                              return (
+                                <button
+                                  key={item.key}
+                                  type="button"
+                                  className={`ref-chip ${item.cited ? 'cited' : ''}`}
+                                  onClick={() => {
+                                    if (item.path) openEntryPreview(item.path);
+                                    else openWikilinkTarget(item.title);
+                                  }}
+                                  title={tipParts.join(' · ')}
+                                >
+                                  <span className={`type-pill type-${item.type}`}>{item.type}</span>
+                                  <span className="ref-chip-text">{item.title}</span>
+                                  {item.cited && <span className="cited-dot" aria-label="已深读">✓</span>}
+                                </button>
+                              );
+                            })}
+                          </div>
                         </div>
-                      </div>
-                    )}
-                  </details>
-                )}
+                      )}
+                    </details>
+                  );
+                })()}
               </article>
             ))
           )}
@@ -1037,8 +1101,8 @@ export default function App() {
             <div className="msg model loading">
               <span className="spinner" />
               <span>
-                正在依次检索 <code>wiki/index.json</code> 与知识库条目
-                {allowWebSearch ? '，并补充外部联网搜索…' : '…'}
+                正在检索索引并展开至少 {searchDepth} 篇关联条目进行深读
+                {allowWebSearch ? '，随后补充外部联网搜索…' : '…'}
               </span>
             </div>
           )}
@@ -1053,21 +1117,38 @@ export default function App() {
           }}
         >
           <div className="composer-toolbar">
-            <label className={`web-toggle ${allowWebSearch ? 'active' : ''}`}>
-              <input
-                type="checkbox"
-                checked={allowWebSearch}
-                onChange={(e) => setAllowWebSearch(e.target.checked)}
-              />
-              <span className="toggle-track">
-                <span className="toggle-thumb" />
-              </span>
-              <span>允许联网补充外部信息（Google Search）</span>
-            </label>
+            <div className="toolbar-left">
+              <label className="depth-control">
+                <span>检索深度</span>
+                <select
+                  value={searchDepth}
+                  onChange={(e) => setSearchDepth(Number(e.target.value))}
+                  aria-label="检索深度"
+                >
+                  {DEPTH_OPTIONS.map((opt) => (
+                    <option key={opt.value} value={opt.value}>
+                      {opt.label}
+                    </option>
+                  ))}
+                </select>
+              </label>
+
+              <label className={`web-toggle ${allowWebSearch ? 'active' : ''}`}>
+                <input
+                  type="checkbox"
+                  checked={allowWebSearch}
+                  onChange={(e) => setAllowWebSearch(e.target.checked)}
+                />
+                <span className="toggle-track">
+                  <span className="toggle-thumb" />
+                </span>
+                <span>允许联网补充（Google Search）</span>
+              </label>
+            </div>
             <span className="composer-hint">
               {allowWebSearch
-                ? '已开启：外部网页结果将单独标注，不混入库内引用'
-                : '默认关闭：仅依据自有知识库作答'}
+                ? '已开启联网：外部网页结果将单独标注，不混入库内引用'
+                : '仅依据自有知识库深读作答'}
             </span>
           </div>
 
@@ -1119,6 +1200,9 @@ export default function App() {
             </div>
             {previewEntry.aliases?.length > 0 && (
               <div className="alias-box">别名：{previewEntry.aliases.join(' · ')}</div>
+            )}
+            {previewEntry.summary && (
+              <div className="summary-box">摘要：{previewEntry.summary}</div>
             )}
             <pre className="entry-content">
               {previewEntry.content ??

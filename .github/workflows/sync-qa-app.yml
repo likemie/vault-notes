@@ -69,13 +69,13 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           if [ -z "${GEMINI_API_KEY}" ]; then
-            echo "::warning::GEMINI_API_KEY secret is not set; skipping File Search upload and refreshing bundled wiki-index.json only."
-            cp ../wiki/index.json data/wiki-index.json
+            echo "::warning::GEMINI_API_KEY secret is not set; skipping File Search upload and refreshing bundled index/graph only."
+            node --experimental-strip-types scripts/sync-vault.ts --graph-only
           elif [ -n "${{ steps.base.outputs.sha }}" ]; then
             node --experimental-strip-types scripts/sync-vault.ts --git-diff "${{ steps.base.outputs.sha }}" "${{ github.sha }}" --concurrency 6
           else
-            echo "::warning::No comparison base SHA available; refreshing bundled wiki-index.json only."
-            cp ../wiki/index.json data/wiki-index.json
+            echo "::warning::No comparison base SHA available; refreshing bundled index/graph only."
+            node --experimental-strip-types scripts/sync-vault.ts --graph-only
           fi
 
       - name: Sync qa-app repository (likemie/mynotes-qa-app)

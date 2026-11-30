@@ -31,6 +31,7 @@ const VAULT_ROOT = path.resolve(APP_DIR, '..');
 const WIKI_DIR = path.join(VAULT_ROOT, 'wiki');
 const SOURCE_INDEX_JSON = path.join(WIKI_DIR, 'index.json');
 const BUNDLED_INDEX_JSON = path.join(APP_DIR, 'data', 'wiki-index.json');
+const BUNDLED_GRAPH_JSON = path.join(APP_DIR, 'data', 'wiki-graph.json');
 const APP_CONFIG_JSON = path.join(APP_DIR, 'data', 'app-config.json');
 const STATE_PATH = path.join(APP_DIR, 'data', 'sync-state.json');
 
@@ -56,6 +57,7 @@ function readDefaultStoreName(): string {
 function parseArgs(argv: string[]) {
   const args = {
     dryRun: false,
+    graphOnly: false,
     reset: false,
     limit: Infinity,
     concurrency: 3,
@@ -69,6 +71,7 @@ function parseArgs(argv: string[]) {
   for (let i = 0; i < argv.length; i++) {
     const token = argv[i];
     if (token === '--dry-run') args.dryRun = true;
+    else if (token === '--graph-only') args.graphOnly = true;
     else if (token === '--reset') args.reset = true;
     else if (token === '--limit' && argv[i + 1]) args.limit = Number(argv[++i]);
     else if (token === '--concurrency' && argv[i + 1]) args.concurrency = Math.max(1, Number(argv[++i]));
@@ -206,6 +209,64 @@ function saveState(state: SyncState) {
   fs.writeFileSync(STATE_PATH, JSON.stringify(state, null, 2), 'utf-8');
 }
 
+const GRAPH_RELATION_FIELDS: Array<[string, string]> = [
+  ['related_arguments', 'a'],
+  ['related_theories', 't'],
+  ['related_concepts', 'c'],
+  ['related_facts', 'f'],
+  ['related_methods', 'm'],
+  ['related_instruments', 'i'],
+  ['related_persons', 'p'],
+];
+
+function extractFrontmatterScalar(fm: string, key: string): string {
+  const m = fm.match(new RegExp(`^${key}:\\s*(.+)$`, 'm'));
+  if (!m) return '';
+  const val = m[1].trim();
+  if (!val || val.startsWith('[') || val === '|' || val === '>') return '';
+  return val.replace(/^["']|["']$/g, '').trim();
+}
+
+function extractFrontmatterLinks(fm: string, key: string): string[] {
+  const blockRe = new RegExp(`^${key}:\\s*\\n((?:\\s+-\\s+.*\\n?)*)`, 'm');
+  const m = fm.match(blockRe);
+  if (!m) return [];
+  const items: string[] = [];
+  for (const line of m[1].split(/\r?\n/)) {
+    const mm = line.match(/^\s*-\s+["']?(?:\[\[([^\]|]+)(?:\|[^\]]+)?\]\]|([^"'\n]+))["']?\s*$/);
+    if (mm) {
+      const cleaned = (mm[1] || mm[2] || '').trim();
+      if (cleaned) items.push(cleaned);
+    }
+  }
+  return items;
+}
+
+function buildWikiGraph(): number {
+  const allMdFiles = collectMarkdownFiles(WIKI_DIR).sort();
+  const graph: Record<string, Record<string, string | string[]>> = {};
+  for (const fullPath of allMdFiles) {
+    const raw = fs.readFileSync(fullPath, 'utf-8');
+    const fmMatch = raw.match(/^---\s*\r?\n([\s\S]*?)\r?\n---/);
+    if (!fmMatch) continue;
+    const fm = fmMatch[1];
+    const relPath = path.relative(VAULT_ROOT, fullPath).replace(/\\/g, '/').normalize('NFC');
+    const node: Record<string, string | string[]> = {};
+    const summary = extractFrontmatterScalar(fm, 'summary');
+    if (summary) node.s = summary;
+    for (const [yamlKey, shortKey] of GRAPH_RELATION_FIELDS) {
+      const links = extractFrontmatterLinks(fm, yamlKey);
+      if (links.length > 0) node[shortKey] = links;
+    }
+    if (Object.keys(node).length > 0) {
+      graph[relPath] = node;
+    }
+  }
+  fs.mkdirSync(path.dirname(BUNDLED_GRAPH_JSON), { recursive: true });
+  fs.writeFileSync(BUNDLED_GRAPH_JSON, JSON.stringify(graph), 'utf-8');
+  return Object.keys(graph).length;
+}
+
 async function main() {
   const opts = parseArgs(process.argv.slice(2));
 
@@ -213,10 +274,17 @@ async function main() {
     throw new Error(`Cannot find wiki directory or wiki/index.json at ${WIKI_DIR}`);
   }
 
-  // Always refresh qa-app/data/wiki-index.json from vault's wiki/index.json
+  // Always refresh qa-app/data/wiki-index.json and wiki-graph.json from vault's wiki/
   fs.mkdirSync(path.dirname(BUNDLED_INDEX_JSON), { recursive: true });
   fs.copyFileSync(SOURCE_INDEX_JSON, BUNDLED_INDEX_JSON);
-  console.log(`[sync] Copied ${SOURCE_INDEX_JSON} -> ${BUNDLED_INDEX_JSON}`);
+  const graphCount = buildWikiGraph();
+  console.log(
+    `[sync] Refreshed wiki-index.json and built wiki-graph.json (${graphCount} nodes).`,
+  );
+
+  if (opts.graphOnly) {
+    return;
+  }
 
   const indexItems = JSON.parse(fs.readFileSync(SOURCE_INDEX_JSON, 'utf-8')) as WikiIndexItem[];
   const indexByPath = new Map(indexItems.map((item) => [item.path, item]));

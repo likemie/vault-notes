@@ -4,8 +4,11 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
   buildQuartzUrl,
+  expandRelatedEntries,
   getIndexStats,
+  loadWikiGraph,
   loadWikiIndex,
+  resolveGraphPath,
   resolveIndexPath,
   searchWikiIndex,
 } from './wikiIndex.ts';
@@ -58,4 +61,49 @@ test('buildQuartzUrl encodes path cleanly', () => {
     'https://likemie.github.io/',
   );
   assert.equal(url, 'https://likemie.github.io/wiki/concepts/academic-writing/APA-Style');
+});
+
+test('searchWikiIndex avoids EC and Document false positives inside Recontextualization sentences', () => {
+  const indexPath = resolveIndexPath(APP_DIR);
+  const entries = loadWikiIndex(indexPath);
+
+  const sentenceHits = searchWikiIndex(entries, {
+    query: '“再情境化（Recontextualization）”在知识库中有哪些核心界定与代表文献？',
+    limit: 8,
+  });
+  const titles = sentenceHits.map((h) => h.title);
+  assert.ok(titles.includes('Recontextualization'), `Expected Recontextualization in ${titles}`);
+  assert.ok(!titles.includes('Document'), `Did not expect Document noise in ${titles}`);
+  assert.ok(
+    !titles.includes('European Commission'),
+    `Did not expect European Commission noise in ${titles}`,
+  );
+
+  // Direct searches still work
+  const ecHits = searchWikiIndex(entries, { query: 'EC', limit: 5 });
+  assert.ok(ecHits.some((h) => h.title === 'European Commission'));
+
+  const docHits = searchWikiIndex(entries, { query: '文献', limit: 5 });
+  assert.ok(docHits.some((h) => h.title === 'Document'));
+});
+
+test('loads bundled wiki-graph.json and expands related entries up to targetDepth', () => {
+  const entries = loadWikiIndex(resolveIndexPath(APP_DIR));
+  const graphPath = resolveGraphPath(APP_DIR);
+  assert.ok(graphPath, 'Expected bundled wiki-graph.json to exist');
+  const graph = loadWikiGraph(graphPath);
+
+  const seeds = searchWikiIndex(entries, { query: 'Recontextualization', limit: 3 });
+  const expanded = expandRelatedEntries({
+    seeds,
+    entries,
+    graph,
+    query: 'Recontextualization',
+    targetDepth: 10,
+  });
+
+  const related = expanded.filter((e) => e.relation !== 'seed');
+  assert.equal(related.length, 10);
+  const argCount = related.filter((e) => e.type === 'argument').length;
+  assert.ok(argCount >= 5, `Expected Argument entries prioritized, got ${argCount}`);
 });

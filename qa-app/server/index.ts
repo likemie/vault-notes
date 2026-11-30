@@ -13,7 +13,9 @@ import { answerWithKnowledgeBase } from './rag.js';
 import {
   buildQuartzUrl,
   getIndexStats,
+  loadWikiGraph,
   loadWikiIndex,
+  resolveGraphPath,
   resolveIndexPath,
   searchWikiIndex,
 } from './wikiIndex.js';
@@ -57,11 +59,13 @@ const QUARTZ_BASE_URL =
 
 const VAULT_WIKI_DIR = path.resolve(APP_DIR, '..', 'wiki');
 const INDEX_PATH = resolveIndexPath(APP_DIR);
+const GRAPH_PATH = resolveGraphPath(APP_DIR);
 const wikiEntries = loadWikiIndex(INDEX_PATH);
+const wikiGraph = loadWikiGraph(GRAPH_PATH);
 const typeCounts = getIndexStats(wikiEntries);
 
 console.log(
-  `[server] Loaded ${wikiEntries.length} wiki entries from ${INDEX_PATH}`,
+  `[server] Loaded ${wikiEntries.length} wiki entries from ${INDEX_PATH} (graph nodes: ${Object.keys(wikiGraph).length})`,
 );
 
 const app = express();
@@ -137,8 +141,11 @@ app.get('/api/entry', requirePassword, (req, res) => {
     }
   }
 
+  const graphNode = wikiGraph[entry.path];
+
   res.json({
     ...entry,
+    summary: graphNode?.s ?? null,
     quartzUrl: buildQuartzUrl(entry.path, QUARTZ_BASE_URL),
     content,
   });
@@ -168,6 +175,8 @@ app.post('/api/chat', requirePassword, async (req, res) => {
       ? (req.body.outputMode as 'qa' | 'synthesis' | 'report' | 'ppt')
       : undefined;
   const allowWebSearch = Boolean(req.body?.allowWebSearch);
+  const rawDepth = Number(req.body?.searchDepth);
+  const searchDepth = Number.isFinite(rawDepth) && rawDepth > 0 ? rawDepth : undefined;
 
   try {
     const result = await answerWithKnowledgeBase(
@@ -177,9 +186,10 @@ app.post('/api/chat', requirePassword, async (req, res) => {
         defaultModel: DEFAULT_MODEL,
         quartzBaseUrl: QUARTZ_BASE_URL || undefined,
         vaultWikiDir: fs.existsSync(VAULT_WIKI_DIR) ? VAULT_WIKI_DIR : undefined,
+        wikiGraph,
       },
       wikiEntries,
-      { message, history, typeFilter, model, outputMode, allowWebSearch },
+      { message, history, typeFilter, model, outputMode, allowWebSearch, searchDepth },
     );
     res.json(result);
   } catch (err) {

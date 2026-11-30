@@ -5982,7 +5982,9 @@
     "type": "concept",
     "path": "wiki/concepts/educational-philosophy/Freedom in Appearance.md",
     "aliases": [
-      "显现中的自由"
+      "外观中的自由",
+      "显现中的自由",
+      "Freiheit in der Erscheinung"
     ]
   },
   {
@@ -6031,6 +6033,16 @@
     "aliases": [
       "生成性主题",
       "核心生成主题"
+    ]
+  },
+  {
+    "title": "Grace and Dignity",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Grace and Dignity.md",
+    "aliases": [
+      "优雅与尊严",
+      "秀美与尊严",
+      "Anmut und Würde"
     ]
   },
   {
@@ -12781,6 +12793,17 @@
     ]
   },
   {
+    "title": "Effective Factor Bundle",
+    "type": "concept",
+    "path": "wiki/concepts/instruction-pedagogy/Effective Factor Bundle.md",
+    "aliases": [
+      "强效因子束",
+      "Wirkstarkes Faktorenbündel",
+      "教学因子束",
+      "因子束"
+    ]
+  },
+  {
     "title": "Effective Teaching",
     "type": "concept",
     "path": "wiki/concepts/instruction-pedagogy/Effective Teaching.md",
@@ -12945,6 +12968,16 @@
       "赫尔巴特-齐勒主义教育学",
       "Herbartian-Zillerist Pedagogy",
       "赫尔巴特学派五段教学法"
+    ]
+  },
+  {
+    "title": "History Didactics",
+    "type": "concept",
+    "path": "wiki/concepts/instruction-pedagogy/History Didactics.md",
+    "aliases": [
+      "历史教学论",
+      "Geschichtsdidaktik",
+      "Didactics of History"
     ]
   },
   {
@@ -13802,6 +13835,18 @@
     ]
   },
   {
+    "title": "Think-Aloud",
+    "type": "concept",
+    "path": "wiki/concepts/instruction-pedagogy/Think-Aloud.md",
+    "aliases": [
+      "出声思考",
+      "有声思维",
+      "思维出声法",
+      "Lautes Denken",
+      "Think-Aloud Protocol"
+    ]
+  },
+  {
     "title": "Think-Pair-Share",
     "type": "concept",
     "path": "wiki/concepts/instruction-pedagogy/Think-Pair-Share.md",
@@ -14462,6 +14507,17 @@
     "path": "wiki/concepts/learning-science-cognitive-science/Revising Record.md",
     "aliases": [
       "复习笔记"
+    ]
+  },
+  {
+    "title": "Scientific Reasoning",
+    "type": "concept",
+    "path": "wiki/concepts/learning-science-cognitive-science/Scientific Reasoning.md",
+    "aliases": [
+      "科学推理",
+      "科学推理能力",
+      "科学思维",
+      "Scientific Thinking"
     ]
   },
   {
@@ -24943,6 +24999,16 @@
     ]
   },
   {
+    "title": "Philosophy of Unification",
+    "type": "theory",
+    "path": "wiki/theories/educational-philosophy/Philosophy of Unification.md",
+    "aliases": [
+      "合一哲学",
+      "统一哲学",
+      "Vereinigungsphilosophie"
+    ]
+  },
+  {
     "title": "Popper's Three Worlds Theory",
     "type": "theory",
     "path": "wiki/theories/educational-philosophy/Popper's Three Worlds Theory.md",
@@ -25871,6 +25937,16 @@
       "高等教育新封建主义",
       "academic neo-feudalism",
       "学术新封建主义"
+    ]
+  },
+  {
+    "title": "System of Professions",
+    "type": "theory",
+    "path": "wiki/theories/higher-education/System of Professions.md",
+    "aliases": [
+      "职业系统理论",
+      "职业分工与管辖权理论",
+      "专业系统理论"
     ]
   },
   {
@@ -28714,6 +28790,17 @@
       "框架综合",
       "框架式综合",
       "best fit framework synthesis"
+    ]
+  },
+  {
+    "title": "Gioia Methodology",
+    "type": "method",
+    "path": "wiki/methods/qualitative/Gioia Methodology.md",
+    "aliases": [
+      "Gioia 归纳法",
+      "Gioia 方法论",
+      "Gioia 编码法",
+      "Gioia 数据结构法"
     ]
   },
   {
@@ -34656,7 +34743,9 @@
     "type": "person",
     "path": "wiki/persons/germany/Dieter Henrich.md",
     "aliases": [
+      "迪特尔·亨利希",
       "迪特·亨利希",
+      "亨利希",
       "Henrich, D."
     ]
   },
@@ -35500,7 +35589,8 @@
     "path": "wiki/persons/global/Plotinus.md",
     "aliases": [
       "普罗提诺",
-      "普罗丁"
+      "普罗丁",
+      "Plotinus of Lycopolis"
     ]
   },
   {
@@ -35943,6 +36033,17 @@
       "伊登堡",
       "Philip Jacobus Idenburg",
       "Philippus Jacobus Idenburg"
+    ]
+  },
+  {
+    "title": "Stefan P. L. de Jong",
+    "type": "person",
+    "path": "wiki/persons/netherlands/Stefan P. L. de Jong.md",
+    "aliases": [
+      "斯特凡·德容",
+      "Stefan de Jong",
+      "de Jong, S. P. L.",
+      "S. P. L. de Jong"
     ]
   },
   {
@@ -36855,6 +36956,7 @@
     "path": "wiki/persons/uk/Edmund Burke.md",
     "aliases": [
       "埃德蒙·伯克",
+      "伯克",
       "Burke, E."
     ]
   },
@@ -38687,6 +38789,18 @@
     ]
   },
   {
+    "title": "David W. Johnson",
+    "type": "person",
+    "path": "wiki/persons/us/David W. Johnson.md",
+    "aliases": [
+      "Johnson, D. W.",
+      "戴维·约翰逊",
+      "大卫·约翰逊",
+      "戴维·W. 约翰逊",
+      "David Johnson"
+    ]
+  },
+  {
     "title": "Dean Keith Simonton",
     "type": "person",
     "path": "wiki/persons/us/Dean Keith Simonton.md",
@@ -39080,6 +39194,15 @@
       "威廉·施坚雅",
       "G·威廉·施坚雅",
       "Skinner, G. W."
+    ]
+  },
+  {
+    "title": "Gary Rhoades",
+    "type": "person",
+    "path": "wiki/persons/us/Gary Rhoades.md",
+    "aliases": [
+      "加里·罗兹",
+      "Rhoades, G."
     ]
   },
   {
@@ -57062,6 +57185,11 @@
     "path": "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Brugelmann_2014_LocalPractice.md"
   },
   {
+    "title": "Argument_Demantowsky_Waldis_2014_HistoryEducation",
+    "type": "argument",
+    "path": "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Demantowsky_Waldis_2014_HistoryEducation.md"
+  },
+  {
     "title": "Argument_Koller_2014_WhatWorks",
     "type": "argument",
     "path": "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Koller_2014_WhatWorks.md"
@@ -57070,6 +57198,11 @@
     "title": "Argument_Kremers_2014_CooperativeLearning",
     "type": "argument",
     "path": "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Kremers_2014_CooperativeLearning.md"
+  },
+  {
+    "title": "Argument_Reiss_Bernhard_2014_MathematicsEducation",
+    "type": "argument",
+    "path": "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Reiss_Bernhard_2014_MathematicsEducation.md"
   },
   {
     "title": "Argument_Rolff_2014_SchoolStructure",
@@ -58330,6 +58463,11 @@
     "title": "Argument_Hofer_1997_RER",
     "type": "argument",
     "path": "wiki/arguments/journal-articles/Review of Educational Research/Argument_Hofer_1997_RER.md"
+  },
+  {
+    "title": "Argument_Lazonder_2016_RER",
+    "type": "argument",
+    "path": "wiki/arguments/journal-articles/Review of Educational Research/Argument_Lazonder_2016_RER.md"
   },
   {
     "title": "Argument_Wadhwa_2024_RER",

@@ -881,6 +881,16 @@ textarea:focus {
   text-align: left;
 }
 .ref-chip:hover { border-color: var(--accent); }
+.ref-chip.cited {
+  background: #f0fdf4;
+  border-color: #bbf7d0;
+}
+.cited-dot {
+  color: #15803d;
+  font-weight: 700;
+  font-size: 11px;
+  flex-shrink: 0;
+}
 
 .citation-list {
   display: grid;
@@ -959,7 +969,31 @@ textarea:focus {
   align-items: center;
   justify-content: space-between;
   flex-wrap: wrap;
-  gap: 8px;
+  gap: 10px;
+}
+
+.toolbar-left {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.depth-control {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.depth-control select {
+  width: auto;
+  padding: 4px 8px;
+  font-size: 12px;
+  border-radius: 7px;
+  background: var(--panel-subtle);
 }
 
 .web-toggle {
@@ -1145,6 +1179,16 @@ textarea:focus {
   border: 1px solid var(--border);
   padding: 8px 10px;
   border-radius: 8px;
+}
+
+.summary-box {
+  font-size: 13px;
+  color: var(--text);
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  padding: 9px 12px;
+  border-radius: 8px;
+  line-height: 1.55;
 }
 
 .entry-content {
