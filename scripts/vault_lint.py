@@ -86,6 +86,11 @@ try:
 except Exception:
     yaml = None
 
+try:
+    import _wiki_linker_rs as _RS_LINKER  # type: ignore[import-not-found]
+except ImportError:
+    _RS_LINKER = None
+
 
 if yaml is not None:
     class DuplicateFrontmatterKey(yaml.constructor.ConstructorError):
@@ -1501,6 +1506,44 @@ def check_retired_headings(path: Path, text: str, issues: List[Issue]) -> None:
                 line=n, code="RETIRED_HEADING"))
 
 
+_GIT_DIRTY_PATHS_CACHE: Optional[set[str]] = None
+
+
+def _git_dirty_paths_vs_head() -> Optional[set[str]]:
+    """Return vault-relative paths modified/untracked vs HEAD, cached per process."""
+    global _GIT_DIRTY_PATHS_CACHE
+    if _GIT_DIRTY_PATHS_CACHE is not None:
+        return _GIT_DIRTY_PATHS_CACHE
+    try:
+        res = subprocess.run(
+            ["git", "status", "--porcelain", "-z", "-uall"],
+            capture_output=True,
+            cwd=str(ROOT),
+        )
+        if res.returncode != 0:
+            return None
+        dirty: set[str] = set()
+        entries = res.stdout.decode("utf-8", errors="replace").split("\0")
+        i = 0
+        while i < len(entries):
+            entry = entries[i]
+            if len(entry) >= 4:
+                status = entry[:2]
+                path_str = entry[3:]
+                dirty.add(path_str)
+                dirty.add(unicodedata.normalize("NFC", path_str))
+                if status[0] in ("R", "C") and i + 1 < len(entries):
+                    i += 1
+                    old_path = entries[i]
+                    dirty.add(old_path)
+                    dirty.add(unicodedata.normalize("NFC", old_path))
+            i += 1
+        _GIT_DIRTY_PATHS_CACHE = dirty
+        return dirty
+    except Exception:
+        return None
+
+
 def check_effect_tables(path: Path, text: str, issues: List[Issue]) -> None:
     """实证表格：指标白名单、数值格式、效应条一致性；新增行必须有数据。见 scripts/effect_table.py。"""
     if "table-marker" not in text:
@@ -1511,12 +1554,17 @@ def check_effect_tables(path: Path, text: str, issues: List[Issue]) -> None:
     except Exception as e:  # pragma: no cover
         issues.append(Issue("WARN", rel(path), f"effect_table.py unavailable: {e}", code="EFFECT_TABLE_TOOL"))
         return
-    try:
-        head_text = subprocess.run(["git", "show", f"HEAD:{rel(path)}"], capture_output=True, text=True, cwd=str(ROOT)).stdout
-    except Exception:
-        head_text = ""
+    rp = rel(path)
+    dirty = _git_dirty_paths_vs_head()
+    if dirty is not None and rp not in dirty and unicodedata.normalize("NFC", rp) not in dirty:
+        head_text = text
+    else:
+        try:
+            head_text = subprocess.run(["git", "show", f"HEAD:{rp}"], capture_output=True, text=True, cwd=str(ROOT)).stdout
+        except Exception:
+            head_text = ""
     for q in lint_file(path, text, head_text):
-        issues.append(Issue(q.sev, rel(path), q.msg, line=q.line, code=q.code))
+        issues.append(Issue(q.sev, rp, q.msg, line=q.line, code=q.code))
 
 
 def check_quartz_safety(path: Path, text: str, issues: List[Issue]) -> None:
@@ -2518,7 +2566,6 @@ def check_markdown_misc(path: Path, text: str, issues: List[Issue]) -> None:
         return
 
     _, body, body_start_line = split_frontmatter(text)
-    scan = mask_markdown_code(body)
 
     for position in bold_boundary_insertions(body):
         issues.append(Issue(
@@ -2529,7 +2576,50 @@ def check_markdown_misc(path: Path, text: str, issues: List[Issue]) -> None:
             code="BOLD_DELIMITER_BOUNDARY",
         ))
 
-    if is_wiki_entry_path(path) and "/arguments/" not in f"/{rel(path)}":
+    check_source_subject = is_wiki_entry_path(path) and "/arguments/" not in f"/{rel(path)}"
+    if _RS_LINKER is not None and not os.environ.get("WIKI_LINKER_NO_RUST"):
+        subj_hits, colon_hits, eng_hits = _RS_LINKER.scan_markdown_misc_body(body, check_source_subject)
+        for line_off, subject in subj_hits:
+            issues.append(
+                Issue(
+                    "WARN",
+                    rel(path),
+                    f"wiki prose should state the knowledge claim directly instead of using {subject!r} as the routine subject",
+                    line=body_start_line + line_off,
+                    code="WIKI_SOURCE_CENTERED_SUBJECT",
+                )
+            )
+        for line_off, title in colon_hits:
+            issues.append(
+                Issue(
+                    "ERROR",
+                    rel(path),
+                    f"bold heading must not be followed by a colon: **{title}**",
+                    line=body_start_line + line_off,
+                    code="BOLD_HEADING_COLON",
+                )
+            )
+        for line_off, chinese, annotation in eng_hits:
+            if re.fullmatch(r"[（(]\s*pp?\.\s*[^）)]+[）)]", annotation, flags=re.IGNORECASE):
+                continue
+            if re.fullmatch(r"[（(]\s*\[\[Argument_[^\]]*\]\]\s*[）)]", annotation):
+                continue
+            if BARE_CITATION_PARENS_RE.fullmatch(annotation):
+                continue
+            issues.append(
+                Issue(
+                    "ERROR",
+                    rel(path),
+                    f"English annotation belongs inside the bold heading: **{chinese}{annotation}**",
+                    line=body_start_line + line_off,
+                    code="BOLD_HEADING_ENGLISH_OUTSIDE",
+                )
+            )
+        return
+
+    scan = mask_markdown_code(body)
+
+    if check_source_subject:
         source_subject_re = re.compile(
             r"(?:^|[。！？\n>|])\s*(?:[-*]\s*)?(?:\*\*[^*\n]+\*\*\s*)?"
             # "研究者" is left out: in method/concept entries the researcher is the
@@ -3558,6 +3648,9 @@ def writing_review_legend(codes: Iterable[str]) -> List[str]:
 
 def academic_prose_scan(text: str) -> str:
     """Keep visible prose and source offsets; ignore code, comments and link targets."""
+    if _RS_LINKER is not None and not os.environ.get("WIKI_LINKER_NO_RUST"):
+        return _RS_LINKER.academic_prose_scan(text)
+
     def blank(match: re.Match[str]) -> str:
         return re.sub(r"[^\n]", " ", match.group(0))
 
@@ -3726,6 +3819,22 @@ def writing_review_id(code: str, location: str, original_line: str) -> str:
     return hashlib.sha256(payload.encode("utf-8")).hexdigest()[:16]
 
 
+_ACADEMIC_SCANNER = None
+
+
+def _get_academic_scanner():
+    global _ACADEMIC_SCANNER
+    if _RS_LINKER is None or os.environ.get("WIKI_LINKER_NO_RUST"):
+        return None
+    if _ACADEMIC_SCANNER is None:
+        _ACADEMIC_SCANNER = _RS_LINKER.RsAcademicScanner(
+            list(ACADEMIC_BUZZWORDS),
+            list(NEGATIVE_CONTRAST_MARKERS),
+            list(SELF_REFERENCE_MARKERS),
+        )
+    return _ACADEMIC_SCANNER
+
+
 def check_academic_language(path: Path, text: str, data: Optional[Dict[str, Any]], issues: List[Issue]) -> None:
     """Require edits or a context-bound approved exception for each new match."""
     if not is_wiki_entry_path(path) or not data or data.get("type") not in VALID_TYPES - {"source"}:
@@ -3755,8 +3864,32 @@ def check_academic_language(path: Path, text: str, data: Optional[Dict[str, Any]
     if fm is not None and isinstance(data.get("summary"), str):
         segments.append((data["summary"], frontmatter_line_number(fm, "summary") or 2, "summary"))
     active_ids = set()
+    rs_scanner = _get_academic_scanner()
     for content, offset, location in segments:
         original_lines = content.splitlines()
+        if rs_scanner is not None:
+            for index, line, buzz_hits, contrast_hits, self_hits in rs_scanner.scan_hits(content):
+                context = markdown_visible_text(line).strip()
+                if not context:
+                    continue
+                context = re.sub(r"\s+", " ", context)[:160]
+                for hits, code in (
+                    (buzz_hits, "ACADEMIC_BUZZWORD"),
+                    (contrast_hits, "ACADEMIC_NEGATIVE_CONTRAST"),
+                    (self_hits, "ACADEMIC_SELF_REFERENCE"),
+                ):
+                    if not hits:
+                        continue
+                    review_id = writing_review_id(code, location, original_lines[index])
+                    active_ids.add(review_id)
+                    if review_id in valid_reviews:
+                        continue
+                    issues.append(Issue(
+                        "WARN", rel(path),
+                        f"{location}待审查 [{review_id}]（命中：{'、'.join(hits)}） 语境：{context}",
+                        line=offset + index, code=code,
+                    ))
+            continue
         for index, line in enumerate(academic_prose_scan(content).splitlines()):
             context = markdown_visible_text(line).strip()
             if not context:
@@ -4393,7 +4526,9 @@ def lint_files(items, by_title, path_to_title, argument_citations, baseline: boo
         except ValueError:  # no fork (Windows): stay serial
             ctx = None
         if ctx is not None:
-            # Workers inherit the loaded index maps through fork (no pickling).
+            # Workers inherit the loaded index maps and compiled Rust scanners through fork.
+            _get_academic_scanner()
+            _git_dirty_paths_vs_head()
             _LINT_SHARED = (by_title, path_to_title, argument_citations, baseline)
             size = max(10, len(items) // (workers * 6))
             chunks = [items[i:i + size] for i in range(0, len(items), size)]
