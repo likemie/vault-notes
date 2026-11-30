@@ -113,7 +113,7 @@
             }
           }
         ],
-        "currentTab": 6
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -330,8 +330,9 @@
       "ai-usage-float:显示或隐藏额度浮窗": false
     }
   },
-  "active": "782cd35410c4175d",
+  "active": "3643ff474ee79da9",
   "lastOpenFiles": [
+    "wiki/arguments/journal-articles/Review of Educational Research/Argument_Lazonder_2016_RER.md",
     "qa-app/dist/client/assets/KaTeX_Script-Regular-D3wIWfF6.woff2",
     "qa-app/dist/client/assets/index-CMHW5aU0.js",
     "qa-app/dist/client/assets/index-CXx9JpEK.css",
@@ -342,7 +343,6 @@
     "rust/wiki_linker_rs/target/release/build/wiki_linker_rs/a1f2a11c9d3c0bac/out/_wiki_linker_rs.pyo3_ffi-71020c1a861c0c82.pyo3_ffi.f03bec64789e2bd8-cgu.0.rcgu.o.rcgu.o",
     "rust/wiki_linker_rs/target/release/build/wiki_linker_rs/a1f2a11c9d3c0bac/out/_wiki_linker_rs.unindent-8c1d4c9b53513040.unindent.74b542f3ad45d4-cgu.0.rcgu.o.rcgu.o",
     "rust/wiki_linker_rs/target/release/build/wiki_linker_rs/a1f2a11c9d3c0bac/out/_wiki_linker_rs.std_detect-3a79d476addaf54c.std_detect.49000c7603bc121c-cgu.0.rcgu.o.rcgu.o",
-    "rust/wiki_linker_rs/target/release/build/wiki_linker_rs/a1f2a11c9d3c0bac/out/_wiki_linker_rs.libc-410ccbd840f7de36.libc.506dca10bb10df06-cgu.0.rcgu.o.rcgu.o",
     "output/世界一流大学专业行政体系研究/世界一流大学行政管理队伍建设的趋势、典型案例与中国启示.md",
     "qa-app/node_modules/katex/README.md",
     "qa-app/node_modules/@types/katex/README.md",
