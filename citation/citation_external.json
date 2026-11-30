@@ -29914,6 +29914,10 @@
     "van der Kleij et al., 2015": "van der Kleij et al., 2015",
     "van der Laan (2006)": "van der Laan, 2006",
     "van der Laan, 2006": "van der Laan, 2006",
+    "von Borries (1995)": "von Borries, 1995",
+    "von Borries (1999)": "von Borries, 1999",
+    "von Borries, 1995": "von Borries, 1995",
+    "von Borries, 1999": "von Borries, 1999",
     "von Saldern (2006)": "von Saldern, 2006",
     "von Saldern, 2006": "von Saldern, 2006",
     "von Stumm & Ackerman (2013)": "von Stumm & Ackerman, 2013",
@@ -249130,6 +249134,32 @@
       "isbn": "",
       "seen_in": [],
       "title": "The effects of the Lindamood Phoneme Sequencing Program on reading fluency and comprehension of at-risk first-graders"
+    },
+    "von Borries, 1995": {
+      "aliases": [
+        "von Borries, 1995",
+        "von Borries (1995)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "von Borries, 1995"
+      ],
+      "isbn": "",
+      "seen_in": [],
+      "title": "Das Geschichtsbewusstsein Jugendlicher. Erste repräsentative Untersuchung über Vergangenheitsdeutungen und Zukunftserwartungen von Schülerinnen und Schülern in Ost- und Westdeutschland"
+    },
+    "von Borries, 1999": {
+      "aliases": [
+        "von Borries, 1999",
+        "von Borries (1999)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "von Borries, 1999"
+      ],
+      "isbn": "",
+      "seen_in": [],
+      "title": "Jugend und Geschichte. Ein europäischer Kulturvergleich aus deutscher Sicht"
     },
     "von Saldern, 2006": {
       "aliases": [
