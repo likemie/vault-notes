@@ -5,16 +5,20 @@
       "path": "output/美学翻译/Hammermeister_2002_Cambridge_英汉对照/04 谢林.md"
     },
     {
+      "basename": "Argument_Maassen_Stensaker_2019_HEQ",
+      "path": "wiki/arguments/journal-articles/Higher Education Quarterly/Argument_Maassen_Stensaker_2019_HEQ.md"
+    },
+    {
       "basename": "Argument_Lazonder_2016_RER",
       "path": "wiki/arguments/journal-articles/Review of Educational Research/Argument_Lazonder_2016_RER.md"
     },
     {
-      "basename": "世界一流大学行政管理队伍建设的趋势、典型案例与中国启示",
-      "path": "output/世界一流大学专业行政体系研究/世界一流大学行政管理队伍建设的趋势、典型案例与中国启示.md"
+      "basename": "Argument_Hammermeister_2002_Cambridge_Ch03",
+      "path": "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch03.md"
     },
     {
-      "basename": "Argument_Maassen_Stensaker_2019_HEQ",
-      "path": "wiki/arguments/journal-articles/Higher Education Quarterly/Argument_Maassen_Stensaker_2019_HEQ.md"
+      "basename": "世界一流大学行政管理队伍建设的趋势、典型案例与中国启示",
+      "path": "output/世界一流大学专业行政体系研究/世界一流大学行政管理队伍建设的趋势、典型案例与中国启示.md"
     },
     {
       "basename": "Triple Helix",
@@ -67,10 +71,6 @@
     {
       "basename": "Argument_Kratsios_2026_OSTP",
       "path": "wiki/arguments/reports-policy-documents/Argument_Kratsios_2026_OSTP.md"
-    },
-    {
-      "basename": "Argument_Hammermeister_2002_Cambridge_Ch03",
-      "path": "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch03.md"
     },
     {
       "basename": "Argument_Hammermeister_2002_Cambridge_Ch02",

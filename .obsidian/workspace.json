@@ -68,7 +68,7 @@
             }
           },
           {
-            "id": "3643ff474ee79da9",
+            "id": "56e5cf1bed0e4691",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -80,21 +80,6 @@
               },
               "icon": "lucide-file",
               "title": "04 谢林"
-            }
-          },
-          {
-            "id": "56e5cf1bed0e4691",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "wiki/arguments/journal-articles/Higher Education Quarterly/Argument_Maassen_Stensaker_2019_HEQ.md",
-                "mode": "preview",
-                "source": false,
-                "backlinks": false
-              },
-              "icon": "lucide-file",
-              "title": "Argument_Maassen_Stensaker_2019_HEQ"
             }
           },
           {
@@ -330,8 +315,14 @@
       "ai-usage-float:显示或隐藏额度浮窗": false
     }
   },
-  "active": "3643ff474ee79da9",
+  "active": "56e5cf1bed0e4691",
   "lastOpenFiles": [
+    "wiki/arguments/journal-articles/Higher Education Quarterly/Argument_Maassen_Stensaker_2019_HEQ.md",
+    "wiki/arguments/journal-articles/Review of Educational Research/Argument_Lazonder_2016_RER.md",
+    "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch03.md",
+    "output/世界一流大学专业行政体系研究/~$一流大学行政管理队伍建设的趋势、典型案例与中国启示.docx",
+    "output/世界一流大学专业行政体系研究/世界一流大学行政管理队伍建设的趋势、典型案例与中国启示.md",
+    "output/美学翻译/Hammermeister_2002_Cambridge_英汉对照/04 谢林.md",
     "output/related-updates/Argument_Demantowsky_Waldis_2014_HistoryEducation-20261130-111649/batch-006/result.json",
     "output/related-updates/Argument_Demantowsky_Waldis_2014_HistoryEducation-20261130-111649/batch-005/result.json",
     "output/related-updates/Argument_Demantowsky_Waldis_2014_HistoryEducation-20261130-111649/batch-004/result.json",
@@ -345,9 +336,7 @@
     "output/related-updates/Argument_Demantowsky_Waldis_2014_HistoryEducation-20261130-111649/batch-013/prompt.md",
     "output/related-updates/Argument_Demantowsky_Waldis_2014_HistoryEducation-20261130-111649/batch-013/batch-result.schema.json",
     "output/related-updates/Argument_Demantowsky_Waldis_2014_HistoryEducation-20261130-111649/batch-012/prompt.md",
-    "output/related-updates/Argument_Demantowsky_Waldis_2014_HistoryEducation-20261130-111649/batch-012/batch-result.schema.json",
     "output/related-updates/Argument_Demantowsky_Waldis_2014_HistoryEducation-20261130-111649/batch-011/prompt.md",
-    "output/related-updates/Argument_Demantowsky_Waldis_2014_HistoryEducation-20261130-111649/batch-011/batch-result.schema.json",
     "output/related-updates/Argument_Demantowsky_Waldis_2014_HistoryEducation-20261130-111649/batch-008/prompt.md",
     "output/related-updates/Argument_Demantowsky_Waldis_2014_HistoryEducation-20261130-111649/batch-010/prompt.md",
     "output/related-updates/Argument_Demantowsky_Waldis_2014_HistoryEducation-20261130-111649/batch-009/prompt.md",
@@ -358,16 +347,12 @@
     "output/related-updates/Argument_Demantowsky_Waldis_2014_HistoryEducation-20261130-111649/batch-004/prompt.md",
     "output/related-updates/Argument_Demantowsky_Waldis_2014_HistoryEducation-20261130-111649/batch-003/prompt.md",
     "output/related-updates/Argument_Demantowsky_Waldis_2014_HistoryEducation-20261130-111649/batch-002/prompt.md",
-    "wiki/arguments/journal-articles/Review of Educational Research/Argument_Lazonder_2016_RER.md",
-    "output/世界一流大学专业行政体系研究/世界一流大学行政管理队伍建设的趋势、典型案例与中国启示.md",
     "qa-app/node_modules/katex/README.md",
     "qa-app/node_modules/@types/katex/README.md",
     "qa-app/node_modules/commander/Readme.md",
     "qa-app/node_modules/katex/src/metrics/README.md",
     "qa-app/node_modules/katex/contrib/mathtex-script-type/README.md",
     "qa-app/node_modules/katex/contrib/mhchem/README.md",
-    "qa-app/node_modules/katex/contrib/copy-tex/README.md",
-    "qa-app/node_modules/katex/contrib/auto-render/README.md",
     "output/世界一流大学专业行政体系研究/图1_研究型大学专业支持体系协同架构.jpg",
     "qa-app/node_modules/cytoscape-fcose/node_modules/layout-base/layout-schema.png",
     "qa-app/node_modules/cytoscape-fcose/demo/incrementalConstraints.gif",
