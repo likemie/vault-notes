@@ -1861,6 +1861,18 @@
     {
       "sentence": "Für die geschichtsdidaktische Forschung und die unterrichtliche Praxis stellt Hattie eine positive Provokation dar, die dazu anregt, für selbstverständlich gehaltene Tatsachen zu reflektieren.*",
       "target": "wiki/concepts/educational-philosophy/Praxis.md"
+    },
+    {
+      "sentence": "尽管《可见的学习》因跨学科跨学段汇总、教育心理学主导及英语国家样本占优，缺少真正体现学科深度的教学质量指标，它对长期避谈效率话语的德国历史教学论仍是一次有益的刺激。",
+      "target": "wiki/concepts/research-methodology/Discourse.md"
+    },
+    {
+      "sentence": "**历史课的小学与文理中学目标断层** 从历史教学论看，同一历史学科在不同学段的教学方法与具体学习目标截然不同：小学阶段重在启蒙初步的历史思维，而文理中学阶段则要求发展对过去与历史的有据、批判及反思性应对能力。",
+      "target": "wiki/concepts/research-methodology/Reflexivity.md"
+    },
+    {
+      "sentence": "表 1 按宽泛的学科性标准划分左右两栏：左栏收录无须处理学科特殊性即可在各科普遍实施的一般教学质量特征（15 项），右栏收录至少要求教师围绕具体学科内容作针对性准备方能定向运用的特征（12 项），其中包含形成性评价（$d = 0.90$）、教师清晰度（$d = 0.75$）与反馈（$d = 0.73$）等极高效应因素。",
+      "target": "wiki/concepts/educational-philosophy/Typicality.md"
     }
   ],
   "wiki/persons/us/Cindy E. Hmelo-Silver.md": [

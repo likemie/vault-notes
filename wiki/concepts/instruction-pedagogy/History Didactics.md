@@ -39,7 +39,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-11-28
-updated: 2026-11-28
+updated: 2026-11-30
 ---
 
 ---
@@ -71,17 +71,17 @@ updated: 2026-11-28
 
 ---
 
-> [!concept-proposition] 命题二｜有效历史教学依赖教师的学科诊断能力、历史学习心理学素养与[[Grand Theory|宏大叙事]]参照框架
+> [!concept-proposition] 命题二｜有效历史教学依赖教师的学科诊断能力、历史学习心理学素养与通史叙事参照框架
 > **教师专业化的学科要件与练习研究缺口** 围绕历史教师培养的结构性短板，界定实现高质量历史教学所需的三项专业支柱及被忽视的情境化练习议题。
 
 > [!claim] Demantowsky, M., & Waldis, M.
-> **以学科诊断、领域发展心理学与宏大叙事架构突破碎片化师资培养** 高效历史教师须具备三项核心能力：其一，学科诊断能力，即在课堂起点探明学生想什么以理解其如何思考，将历史前设作为公开讨论的起点，把系统板书与测验复述置于学习终点；其二，历史学习心理学素养，超越一般学习与发展心理学概论以及纯规范性教学概念，掌握自 1990 年代[[Domain Specificity|领域特异性]]转向以来关于青少年历史思维发展结构的实证成果；其三，在反思自身历史偏见的基础上构建符合学术标准与民主规范（如博伊特尔斯巴赫共识）的宏大叙事参照框架（*Referenzrahmen*），借鉴阿里·维尔许特（Arie Wilschut）的参照框架概念及丹尼斯·谢米尔特（Denis Shemilt）的多元主题叙事（*polythetic narratives*），克服高校历史课程过度偏重孤立断代细节、缺乏宏观通史叙事训练的缺陷。同时，历史教学论须警惕陷入固定教法套路陷阱（*Rezeptfalle*），补齐将练习嵌入情境化[[Learning Strategies|学习策略]]的实证研究空白。[[Argument_Demantowsky_Waldis_2014_HistoryEducation|(Demantowsky & Waldis, 2014, pp. 111–114)]]
+> **以学科诊断、领域发展心理学与通史叙事架构突破碎片化师资培养** 高效历史教师须具备三项核心能力：其一，学科诊断能力，即在课堂起点探明学生想什么以理解其如何思考，将历史前设作为公开讨论的起点，把系统板书与测验复述置于学习终点；其二，历史学习心理学素养，超越一般学习与发展心理学概论以及纯规范性教学概念，掌握自 1990 年代[[Domain Specificity|领域特异性]]转向以来关于青少年乃至学前儿童历史思维发展结构的实证成果，并回应小学历史思维启蒙与文理中学批判反思目标之间的学段差异；其三，在反思自身历史偏见的基础上构建符合学术标准与民主规范（如博伊特尔斯巴赫共识）的通史参照框架（*Referenzrahmen*），借鉴阿里·维尔许特（Arie Wilschut）的参照框架构想、丹尼斯·谢米尔特（Denis Shemilt）的多主题叙事（*polythetic narratives*），以及罗伯特·马克斯（Robert B. Marks）的全球生态大叙事与施勒策尔（August Ludwig von Schlözer）的经典世界史导论，克服高校历史课程过度偏重孤立断代细节、缺乏长时段通史叙事训练的缺陷。同时，历史教学论须警惕陷入固定教法套路陷阱，补齐自卡琳·克奈勒-克伦克（Karin Kneile-Klenk）的套路化读物（Kneile-Klenk, 2007）以来将练习嵌入情境化[[Learning Strategies|学习策略]]的实证研究空白。[[Argument_Demantowsky_Waldis_2014_HistoryEducation|(Demantowsky & Waldis, 2014, pp. 104, 111–114)]]
 
 ---
 
 > [!dev-timeline] 概念演变
-> - **1960–1970 年代 — 联邦德国现代历史教学论形成与效率[[Discourse|话语]]避忌** 现代历史教学论在联邦德国兴起时，为区隔德意志民主共和国（Deutsche Demokratische Republik, DDR）依附国家合法化宣传的过度有效性诉求，并反思西德早期教法套路实验（如 Müller, 1972）的片面性，学界长期对效率与有效性议题持排斥[[Student Attitude|态度]]。[[Argument_Demantowsky_Waldis_2014_HistoryEducation|(Demantowsky & Waldis, 2014, pp. 102–103)]]
-> - **1990 年代以降 — 实证历史意识调查与领域特异性转向** 博多·冯·博里斯（Bodo von Borries; von Borries, 1995, 1999）开展青少年历史意识的代表性实证调查，揭示学校历史教学的成效困境；与此同时，发展心理学经历领域特异性转向（Sodian, 1995），推动了针对儿童与青少年历史思维发展的专题实证研究（Wineburg, 2001b; Kölbl, 2004; Kübler et al., 2013）。[[Argument_Demantowsky_Waldis_2014_HistoryEducation|(Demantowsky & Waldis, 2014, pp. 109–112)]]
+> - **1960–1970 年代 — 联邦德国现代历史教学论形成与效率议题避忌** 现代历史教学论在联邦德国兴起时，为区隔德意志民主共和国（Deutsche Demokratische Republik, DDR）教育科学院依附国家合法化宣传的过度有效性诉求（Kruppa & Wermes, 1975），并反思西德早期教法套路实验（Müller, 1972; Grieshammer, 1976）的片面性，学界长期回避效率与有效性议题。[[Argument_Demantowsky_Waldis_2014_HistoryEducation|(Demantowsky & Waldis, 2014, pp. 102–103)]]
+> - **1990 年代以降 — 实证历史意识调查与领域特异性转向** 博多·冯·博里斯（Bodo von Borries）开展青少年历史意识的代表性实证调查（von Borries, 1995; von Borries, 1999），揭示学校历史教学的成效困境；与此同时，发展心理学经历领域特异性转向（Sodian, 1995），推动了针对儿童与青少年历史思维发展的专题实证研究（Wineburg, 2001b; Kölbl, 2004; Kübler et al., 2013）。[[Argument_Demantowsky_Waldis_2014_HistoryEducation|(Demantowsky & Waldis, 2014, pp. 109–112)]]
 > - **2010 年代以降 — 历史教师研究兴起与审慎重返有效性讨论** 历史教师专业化发展为独立研究领域（Popp et al., 2013; Seidenfuss, 2014），学界开始以更开放且反思偏见的姿态重新讨论历史教学有效性（Gautschi, 2013），并借由[[Visible Learning|可见的学习]]引发的学科对话推动教学原理的学科化检验。[[Argument_Demantowsky_Waldis_2014_HistoryEducation|(Demantowsky & Waldis, 2014, pp. 103, 110–111)]]
 
 ---

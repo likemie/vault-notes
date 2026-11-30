@@ -74,7 +74,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-21
-updated: 2026-11-26
+updated: 2026-11-30
 ---
 
 ---
@@ -203,3 +203,4 @@ updated: 2026-11-26
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Ertl_2006_ORE|Ertl (2006)]] — 系统剖析后 PISA 德国教育学界如何爆发由普通教学论向实证教学研究的“急剧经验转向”与认识论冲突（pp. 627–628）。
 > - [[Argument_Terhart_2014_HolyGrail|Terhart (2014)]] — 编撰德语学界对话专著，系统审读哈蒂元综合，反思实证教学研究过程-结果范式的“路灯效应”与不可度量维度的排斥（pp. 20–21）。
+> - [[Argument_Demantowsky_Waldis_2014_HistoryEducation|Demantowsky and Waldis (2014)]] — 指出英美教师效能范式下的实证教学研究起步更早且长期由教育心理学主导，1985 至 2000 年数据窗口早于德语区学科教学论实证兴起，造成《可见的学习》缺失实质学科质量指标（pp. 104–105, 107–108）。

@@ -87,7 +87,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-08-17
-updated: 2026-11-28
+updated: 2026-11-30
 ---
 
 ---
@@ -239,7 +239,7 @@ updated: 2026-11-28
 > > - **微观情境资源派（[[Argument_Sandoval_2016_RRE|Sandoval et al., 2016]]）** 批评学科细节尺度过大，指出学习者在具体任务中按需动态激活细粒度认知资源。
 
 > [!warning|limits] 适用局限
-> 领域特异性主要适用于[[Theory of Knowledge|知识论]]规范与探究方法具有本质差异的成熟学科门类或特定认知任务；过度强调学科壁垒可能阻碍跨学科通识素养的培养与通用逻辑规则的有效迁移。
+> 领域特异性主要适用于[[Theory of Knowledge|知识论]]规范与探究方法具有本质差异的成熟学科门类或特定认知任务；过度强调学科壁垒可能阻碍跨学科通识素养的培养与通用逻辑规则的有效迁移。在人文与文化科学领域，[[History Didactics|历史教学论]]同样提醒避免仓促宣称排他性的单一学科领域特异性，而忽视诸人文学科共享的学科性（*humanities*），同时也须将 1995 年以来的领域特异性发展心理学成果切实纳入分科师资培养。[[Argument_Demantowsky_Waldis_2014_HistoryEducation|(Demantowsky & Waldis, 2014, pp. 108, 111–112)]]
 
 ---
 

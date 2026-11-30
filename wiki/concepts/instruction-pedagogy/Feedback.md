@@ -110,7 +110,7 @@ related_instruments:
 confidence: high
 status: active
 created: 2026-05-04
-updated: 2026-11-28
+updated: 2026-11-30
 ---
 
 > [!def] Feedback
@@ -581,4 +581,5 @@ updated: 2026-11-28
 > - [[Argument_Rømer_2018_EPT|Rømer (2018)]] — 从教育哲学与政治治理视角批判哈蒂反馈倒置学说，揭示逆向数据捕获与[[Panopticism|全景敞视]]集权控制机制（pp. 9–10）。
 > - [[Argument_Nielsen_2021_IRTP|Nielsen and Klitmøller (2021b)]] — 从批判理论审视技术理性下的反馈工程回路如何迎合现代教育系统的行政合法化需求。
 > - [[Argument_Barrenechea_2023_JEC|Barrenechea et al. (2023)]] — 结合课程规制理论范式，阐述中央集权课程体制如何依托统一教科书与常态化教学反馈维系系统各阶段的学业一致性。
+> - [[Argument_Demantowsky_Waldis_2014_HistoryEducation|Demantowsky and Waldis (2014)]] — 从历史教学论指出信息性双向反馈与纠错文化无法脱离学科内容运转，须在不同学科文化中差异化操作，并批评高校历史师范评价清一色评定良好的失真反馈文化（pp. 105, 108, 113）。
 

@@ -51,7 +51,7 @@ related_arguments:
 confidence: high
 status: completed
 created: '2026-09-16'
-updated: 2026-11-25
+updated: 2026-11-30
 ---
 
 ---
@@ -175,3 +175,4 @@ updated: 2026-11-25
 > - [[Argument_Hattie_2005_ACER|Hattie (2005)]] — 系统阐释学业进阶对于打破学校数据过载与提升教学效能的关键论证。
 > - [[Argument_McDonnell_2013_AmJE|McDonnell and Weatherford (2013)]] — 考证 CCSS 标准研制中学习进阶在不同学段的实证基础分化与同行审查校准机制。
 > - [[Argument_Terhart_2014_HolyGrail|Terhart (2014)]] — 援引田纳西增值追踪数据（TVAAS），论述前 20% 与后 20% 教师对学生学业进阶（提升 52 vs 14 个百分位点）的深远分流效应。
+> - [[Argument_Demantowsky_Waldis_2014_HistoryEducation|Demantowsky and Waldis (2014)]] — 从历史教学论指出精确把握历史学习进阶须依托领域特异性历史学习心理学，并回应小学历史思维启蒙与文理中学批判反思之间的学段差异（pp. 104, 111–112）。
