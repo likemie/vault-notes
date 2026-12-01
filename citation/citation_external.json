@@ -5101,8 +5101,6 @@
     "Chien, 2022": "Chien, 2022",
     "Childs & Shakeshaft (1986)": "Childs & Shakeshaft, 1986",
     "Childs & Shakeshaft, 1986": "Childs & Shakeshaft, 1986",
-    "Chilisa & Tsheko (2014)": "Chilisa & Tsheko, 2014",
-    "Chilisa & Tsheko, 2014": "Chilisa & Tsheko, 2014",
     "Chin (2007)": "Chin, 2007",
     "Chin et al. (2013)": "Chin et al., 2013",
     "Chin et al. (2019)": "Chin et al., 2019",
@@ -16305,11 +16303,9 @@
     "Lincoln & Guba, 1985": "Lincoln & Guba, 1985",
     "Lincoln & Guba, 1986": "Lincoln & Guba, 1986",
     "Lincoln (1990)": "Lincoln, 1990",
-    "Lincoln (2009)": "Lincoln, 2009",
     "Lincoln et al. (2011)": "Lincoln et al., 2011",
     "Lincoln et al., 2011": "Lincoln et al., 2011",
     "Lincoln, 1990": "Lincoln, 1990",
-    "Lincoln, 2009": "Lincoln, 2009",
     "Lind (2013)": "Lind, 2013",
     "Lind, 2013": "Lind, 2013",
     "Linda Zagzebski (1996)": "Linda Zagzebski, 1996",
@@ -18160,8 +18156,6 @@
     "Merritt, 2011": "Merritt, 2011",
     "Merry (2013)": "Merry, 2013",
     "Merry, 2013": "Merry, 2013",
-    "Mertens & Ginsberg (2009)": "Mertens & Ginsberg, 2009",
-    "Mertens & Ginsberg, 2009": "Mertens & Ginsberg, 2009",
     "Mertens (2007)": "Mertens, 2007",
     "Mertens (2009)": "Mertens, 2009",
     "Mertens (2010)": "Mertens, 2010",
@@ -23304,8 +23298,6 @@
     "Salmon, 1976": "Salmon, 1976",
     "Salmon, 1989": "Salmon, 1989",
     "Salmon, 1998": "Salmon, 1998",
-    "Salmons (2010)": "Salmons, 2010",
-    "Salmons, 2010": "Salmons, 2010",
     "Saltelli (2017)": "Saltelli, 2017",
     "Saltelli, 2017": "Saltelli, 2017",
     "Saltman (2010)": "Saltman, 2010",
@@ -25345,8 +25337,6 @@
     "Stadler et al. (2024)": "Stadler et al., 2024",
     "Stadler et al., 2007": "Stadler et al., 2007",
     "Stadler et al., 2024": "Stadler et al., 2024",
-    "Stadnick et al. (2021)": "Stadnick et al., 2021",
-    "Stadnick et al., 2021": "Stadnick et al., 2021",
     "Staeheli & Hammett (2010)": "Staeheli & Hammett, 2010",
     "Staeheli & Hammett, 2010": "Staeheli & Hammett, 2010",
     "Stage & Aagaard (2019)": "Stage & Aagaard, 2019",
@@ -68266,21 +68256,6 @@
       "seen_in": [],
       "title": "A meta-analysis of research on the relationship between educational expenditures and student achievement"
     },
-    "Chilisa & Tsheko, 2014": {
-      "aliases": [
-        "Chilisa & Tsheko, 2014",
-        "Chilisa & Tsheko (2014)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Chilisa & Tsheko, 2014"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/research-methodology/Research Ethics.md"
-      ],
-      "title": ""
-    },
     "Chin et al., 2013": {
       "aliases": [
         "Chin et al., 2013",
@@ -75018,7 +74993,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Technology Studies/Argument_Murphy_2026_JTS.md",
-        "wiki/concepts/research-methodology/Research Ethics.md",
         "wiki/methods/qualitative/Winnowing.md"
       ],
       "title": ""
@@ -103339,7 +103313,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch02.md",
-        "wiki/concepts/research-methodology/Consequential Validity.md",
         "wiki/methods/qualitative/Feminist Research.md"
       ],
       "title": ""
@@ -149676,7 +149649,6 @@
         "wiki/concepts/curriculum/Learning Intentions.md",
         "wiki/concepts/educational-policy-reform/Performativity of Measurement.md",
         "wiki/concepts/instruction-pedagogy/Critiques of Visible Learning.md",
-        "wiki/concepts/instruction-pedagogy/Effective Teaching.md",
         "wiki/facts/australia/Victorian HITS and Literacy Toolkit.md"
       ],
       "title": ""
@@ -150130,21 +150102,6 @@
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch05.md",
         "wiki/concepts/research-methodology/Privacy in Research.md"
-      ],
-      "title": ""
-    },
-    "Lincoln, 2009": {
-      "aliases": [
-        "Lincoln, 2009",
-        "Lincoln (2009)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Lincoln, 2009"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/research-methodology/Research Ethics.md"
       ],
       "title": ""
     },
@@ -163521,21 +163478,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Sociology of Education/Argument_Downey_2016_SoE.md"
-      ],
-      "title": ""
-    },
-    "Mertens & Ginsberg, 2009": {
-      "aliases": [
-        "Mertens & Ginsberg, 2009",
-        "Mertens & Ginsberg (2009)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Mertens & Ginsberg, 2009"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/research-methodology/Research Ethics.md"
       ],
       "title": ""
     },
@@ -201472,21 +201414,6 @@
       ],
       "title": ""
     },
-    "Salmons, 2010": {
-      "aliases": [
-        "Salmons, 2010",
-        "Salmons (2010)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Salmons, 2010"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/research-methodology/Research Ethics.md"
-      ],
-      "title": ""
-    },
     "Saltelli, 2017": {
       "aliases": [
         "Saltelli, 2017",
@@ -207088,8 +207015,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch05.md",
-        "wiki/concepts/research-methodology/Research Ethics.md"
+        "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch05.md"
       ],
       "title": ""
     },
@@ -216315,21 +216241,6 @@
       ],
       "title": ""
     },
-    "Stadnick et al., 2021": {
-      "aliases": [
-        "Stadnick et al., 2021",
-        "Stadnick et al. (2021)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Stadnick et al., 2021"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/research-methodology/Research Ethics.md"
-      ],
-      "title": ""
-    },
     "Staeheli & Hammett, 2010": {
       "aliases": [
         "Staeheli & Hammett, 2010",
@@ -219525,8 +219436,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch05.md",
-        "wiki/concepts/research-methodology/Research Ethics.md"
+        "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch05.md"
       ],
       "title": ""
     },
@@ -238233,7 +238143,6 @@
         "wiki/arguments/journal-articles/Educational Research Review/Argument_Hagevold_Forsstrom_Keles_2026_ERR.md",
         "wiki/concepts/curriculum/Learning Intentions.md",
         "wiki/concepts/instruction-pedagogy/Critiques of Visible Learning.md",
-        "wiki/concepts/instruction-pedagogy/Effective Teaching.md",
         "wiki/facts/australia/Victorian HITS and Literacy Toolkit.md"
       ],
       "title": ""
@@ -239058,8 +238967,7 @@
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch05.md",
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch11.md",
-        "wiki/concepts/research-methodology/Non-maleficence and Beneficence in Research.md",
-        "wiki/concepts/research-methodology/Research Ethics.md"
+        "wiki/concepts/research-methodology/Non-maleficence and Beneficence in Research.md"
       ],
       "title": ""
     },

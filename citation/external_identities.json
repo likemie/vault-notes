@@ -22397,14 +22397,6 @@
       "seen_in": [],
       "title": "A meta-analysis of research on the relationship between educational expenditures and student achievement"
     },
-    "Chilisa & Tsheko, 2014": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/research-methodology/Research Ethics.md"
-      ],
-      "title": ""
-    },
     "Chin et al., 2013": {
       "doi": "10.1109/Tlt.2013.24",
       "isbn": "",
@@ -26448,7 +26440,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Technology Studies/Argument_Murphy_2026_JTS.md",
-        "wiki/concepts/research-methodology/Research Ethics.md",
         "wiki/methods/qualitative/Winnowing.md"
       ],
       "title": ""
@@ -43285,7 +43276,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch02.md",
-        "wiki/concepts/research-methodology/Consequential Validity.md",
         "wiki/methods/qualitative/Feminist Research.md"
       ],
       "title": ""
@@ -71101,7 +71091,6 @@
         "wiki/concepts/curriculum/Learning Intentions.md",
         "wiki/concepts/educational-policy-reform/Performativity of Measurement.md",
         "wiki/concepts/instruction-pedagogy/Critiques of Visible Learning.md",
-        "wiki/concepts/instruction-pedagogy/Effective Teaching.md",
         "wiki/facts/australia/Victorian HITS and Literacy Toolkit.md"
       ],
       "title": ""
@@ -71385,14 +71374,6 @@
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch05.md",
         "wiki/concepts/research-methodology/Privacy in Research.md"
-      ],
-      "title": ""
-    },
-    "Lincoln, 2009": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/research-methodology/Research Ethics.md"
       ],
       "title": ""
     },
@@ -79424,14 +79405,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Sociology of Education/Argument_Downey_2016_SoE.md"
-      ],
-      "title": ""
-    },
-    "Mertens & Ginsberg, 2009": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/research-methodology/Research Ethics.md"
       ],
       "title": ""
     },
@@ -102021,14 +101994,6 @@
       ],
       "title": ""
     },
-    "Salmons, 2010": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/research-methodology/Research Ethics.md"
-      ],
-      "title": ""
-    },
     "Saltelli, 2017": {
       "doi": "",
       "isbn": "",
@@ -105373,8 +105338,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch05.md",
-        "wiki/concepts/research-methodology/Research Ethics.md"
+        "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch05.md"
       ],
       "title": ""
     },
@@ -110956,14 +110920,6 @@
       ],
       "title": ""
     },
-    "Stadnick et al., 2021": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/research-methodology/Research Ethics.md"
-      ],
-      "title": ""
-    },
     "Staeheli & Hammett, 2010": {
       "doi": "",
       "isbn": "",
@@ -112858,8 +112814,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch05.md",
-        "wiki/concepts/research-methodology/Research Ethics.md"
+        "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch05.md"
       ],
       "title": ""
     },
@@ -124171,7 +124126,6 @@
         "wiki/arguments/journal-articles/Educational Research Review/Argument_Hagevold_Forsstrom_Keles_2026_ERR.md",
         "wiki/concepts/curriculum/Learning Intentions.md",
         "wiki/concepts/instruction-pedagogy/Critiques of Visible Learning.md",
-        "wiki/concepts/instruction-pedagogy/Effective Teaching.md",
         "wiki/facts/australia/Victorian HITS and Literacy Toolkit.md"
       ],
       "title": ""
@@ -124675,8 +124629,7 @@
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch05.md",
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch11.md",
-        "wiki/concepts/research-methodology/Non-maleficence and Beneficence in Research.md",
-        "wiki/concepts/research-methodology/Research Ethics.md"
+        "wiki/concepts/research-methodology/Non-maleficence and Beneficence in Research.md"
       ],
       "title": ""
     },

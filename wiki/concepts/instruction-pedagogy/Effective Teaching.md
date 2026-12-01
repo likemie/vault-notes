@@ -146,7 +146,7 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-05-05'
-updated: 2026-11-25
+updated: 2026-12-01
 ---
 
 ---
@@ -156,7 +156,7 @@ updated: 2026-11-25
 >
 > 有效教学的核心重心聚焦于教学行为背后的深层质量条件：教学方法与学科内容及目标的适配度、学生对学习路径与[[Success Criteria|成功标准]]的清晰度，以及课堂兼具的心理安全感与学术高挑战。在当代[[Evidence-Based Education|循证教育]]改革视野中，有效教学正经历从抽象通用原则向经过因果检验的具体课程方案与实施支架的实践[[Paradigm|范式]]转向。[[Argument_Laursen_2015_Paideia|(Laursen, 2015, pp. 35–40)]]; [[Argument_Slavin_2019_EducPsychol|(Slavin, 2019, pp. 22–23)]]
 
-> [!concept-lens] 概念透镜
+> [!concept-lens|notitle]
 > - **含义** 概括跨学科、跨学段促进深度学习的课堂微观教学质量特征，强调教师作为主动[[Teacher as Activator|激活者]]（Activator）与[[Scaffolding|认知脚手架]]搭建者的关键职能。
 > - **用途** 用于评价课堂教学质量、指导教师专业发展标准编制，并作为教学实验与[[School Effectiveness|学校效能]]研究的核心[[Dependent Variable|因变量]]参照。
 > - **边界** 区别于静态的[[Teacher Personality|教师人格]]特征或单一教学方法；在批判视角下，有效教学作为复杂的关系型实践，其实施深度依赖教师的[[Professional Judgment|专业判断]]与师生伦理关系，超越外部监控系统单纯量化考核的技术清单。
@@ -212,7 +212,7 @@ updated: 2026-11-25
 > **教师认知领导与课堂基本质量** 跨国[[Meta-analysis|元分析]]与教学论综合表明，决定学习成效的关键机制是教师在课堂中主动设定目标、示范与反馈的激活者角色，外在教学组织形式（全班、小组或个别）本身对成效的直接决定力极为有限。
 
 > [!claim] Hattie et al.
-> **跨国共识指向课堂经典基本质量** 综合 [[John Hattie]]（可见学习）、[[Hilbert Meyer]] 及 [[Andreas Helmke]] 的实证体系，有效教学高度汇合于清晰目标、积极教师领导、学习导向气氛与形成性反馈。丹麦国家社会科学研究所（[[Science Foundation Ireland|SFI]]）的实证研究进一步确证，清晰一致的[[Classroom Management|课堂管理]]与高学业要求在北欧情境下同样是提升[[Academic Achievement|学业成绩]]的关键决定因素。[[Argument_Laursen_2015_Paideia|(Laursen, 2015, pp. 35–37)]]
+> **跨国共识指向课堂经典基本质量** 综合 [[John Hattie]]（可见学习）、[[Hilbert Meyer]] 及 [[Andreas Helmke]] 的实证体系，有效教学高度汇合于清晰目标、积极教师领导、学习导向气氛与形成性反馈。丹麦国家社会科学研究所（SFI）的实证研究进一步确证，清晰一致的[[Classroom Management|课堂管理]]与高学业要求在北欧情境下同样是提升[[Academic Achievement|学业成绩]]的关键决定因素。[[Argument_Laursen_2015_Paideia|(Laursen, 2015, pp. 35–37)]]
 
 > [!claim] [[Argument_Cartiff_2021_JEP|Cartiff et al. (2021)]]
 > **显性证据规则与支架介入确立有效教学基线** 对[[Epistemology|认识论]]教学干预的因果元分析量化证实了教师显性领导的不可替代性：明确向学生讲授证据确证规则并提供实验[[Variable|变量]]支架的[[Inquiry-Based Learning|指导式探究]]与[[Source Evaluation|信源评估]]模式，成效显著优于缺乏支架的自主[[Problem Solving|问题解决]]与开放辩论。这一结果从反面推翻了放任探究自发有效的假设，确立了教师提供结构化[[Scaffolding|脚手架]]、嵌入即时诊断反馈并开展短周期高浓度聚焦教学，是实现高品质有效教学的循证基准。[[Argument_Cartiff_2021_JEP|(Cartiff et al., 2021, pp. 485–486, 492)]]
@@ -242,7 +242,7 @@ updated: 2026-11-25
 > **育人伦理本质与技术管理规训** 围绕有效教学究系自上而下的标准化清单与外部监视操作，还是根植于特定社区与班级情境的人际伦理实践展开。
 
 > [!claim] [[Argument_Johnson_2023_CritEduc|Johnson and Janzen (2023)]]
-> **清单化规训解构专业自主性与伦理育人实质** 以可见学习为代表的实证效能[[Discourse|话语]]，往往依托[[Neo-Taylorism|新泰勒主义]]工业管理逻辑，将有效教学规范为外显指标、标准化清单（如高影响力教学策略，[[Victorian HITS and Literacy Toolkit|HITS]]）与气压计式监控（源自 [[Assessment Tools for Teaching and Learning|asTTle]] 问责系统）。该取向援引保守派智库[[Thomas B. Fordham Institute|福特汉姆研究所]]学者（Carnine, 2000）的论调，将教师的[[Phronesis|实践智慧]]贬损为缺乏科学依据的战地传闻与轶事，把教学定性为不成熟职业，并极力将教学比附为外科手术缝合与高山救援打结等具备明确正误标准的机械技术工种。然而，教学的核心关切深植于具体社区、特定学校与差[[Alienation|异化]]班级之中，依托教师的专业伦理认真负责地建设具有深厚人际交往与关怀的师生学习共同体，超越外科手术式核查清单或机械操作规程的技术化规训。过度迷恋量化清单不仅无助于提升真实课堂质量，反而在公立学校诱发严重的[[Performativity|表演性]]危机与职业倦怠，使教师沦为听令行事的流水线操作工，削弱[[Teacher Professional Agency|教师专业自主权]]与执教热情，最终将学生异化为孤立的应试数据点。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, pp. 28–30)]]
+> **清单化规训解构专业自主性与伦理育人实质** 以可见学习为代表的实证效能[[Discourse|话语]]，往往依托[[Neo-Taylorism|新泰勒主义]]工业管理逻辑，将有效教学规范为外显指标、标准化清单（如高影响力教学策略，[[Victorian HITS and Literacy Toolkit|HITS]]）与气压计式监控（源自 [[Assessment Tools for Teaching and Learning|asTTle]] 问责系统）。该取向援引保守派智库[[Thomas B. Fordham Institute|福特汉姆研究所]]学者（Carnine, 2000）的论调，将教师的[[Phronesis|实践智慧]]贬损为缺乏科学依据的战地传闻与轶事，把教学定性为不成熟职业，并极力将教学比附为外科手术缝合与高山救援打结等具备明确正误标准的机械技术工种。然而，教学的核心关切深植于具体社区、特定学校与差异化班级之中，依托教师的专业伦理认真负责地建设具有深厚人际交往与关怀的师生学习共同体，超越外科手术式核查清单或机械操作规程的技术化规训。过度迷恋量化清单不仅无助于提升真实课堂质量，反而在公立学校诱发严重的[[Performativity|表演性]]危机与职业倦怠，使教师沦为听令行事的流水线操作工，削弱[[Teacher Professional Agency|教师专业自主权]]与执教热情，最终将学生异化为孤立的应试数据点。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, pp. 28–30)]]
 
 > [!claim] [[Argument_Snook_2009_NZJES|Snook et al. (2009)]]
 > **关怀互信的教研室[[Peer-Supported Learning|同伴文化]]作为有效教学的生态基石 vs [[Performance Pay|绩效工资]]的破坏性撕裂** 约翰·哈蒂与[[Ivan Snook|斯努克]]等学者指出，有效教学的持续生长绝不能仅仅归结为个别教师的孤军奋战，其关键在于学校组织内部能否培育出“关怀、支持、包容试错以及向同行学习的教师同伴文化（Peer culture of trust and shared passion）”。然而，[[New Public Management|新公共管理]]所兜售的绩效工资（[[Performance Pay]]）通过引入奖金差额与排名竞争，直接将教师团队推向零和博弈；同行之间由教研共事者退化为争夺资源的竞争对手，导致彼此戒备、隐匿教学经验与教研合作破裂，从根本上摧毁了滋养有效教学的专业信任土壤。[[Argument_Snook_2009_NZJES|(Snook et al., 2009, pp. 103–104)]]
@@ -283,7 +283,7 @@ updated: 2026-11-25
 > - **2014 年 — 德语区可见学习接受与优质教学论争** [[Ewald Terhart|特哈特]]系统梳理德国对可见学习的接受史，辨析“优质教学”（guter Unterricht）从规范教学论向实证研究的过渡，指出[[Teacher Effects|教师效应]]源于认知激活与反馈而非人格神话，并揭示其 8%–21% 的有限方差边界。[[Argument_Terhart_2014_HolyGrail|(Terhart, 2014, pp. 9–14)]]
 > - **2014 年 — 德语区实证审读与三大基准维度统整** [[Olaf Köller|奥拉夫·克勒]]系统梳理可见学习中教师与教学变量，将高成效教学策略统整于教学质量三大基准维度（班级管理、认知激活、建设性支持），提出以学生为中心的循证教学改进规程。[[Argument_Koller_2014_WhatWorks|(Köller, 2014, pp. 35–36)]]
 > - **2014 年 — 学科教学论视角下的有效学科教学改造** [[Argument_Demantowsky_Waldis_2014_HistoryEducation|Demantowsky and Waldis (2014)]] 指出可见学习课堂高效应因素中缺少内容连贯性与概念深度等学科核心指标，提出须依托学科认识论、通史参照框架与情境化练习转化通用有效原则，避免陷入脱离学科语境的教法套路陷阱（pp. 105–114）。
-> - **2015 年 — 跨文化检验与社会背景调节深化** Per Fibæk Laursen 结合丹麦 [[Science Foundation Ireland|SFI]] 报告检验国际综合，揭示有效教学质量的跨文化普适性及学生社会背景对开放教学效果的深度调节。[[Argument_Laursen_2015_Paideia|(Laursen, 2015, pp. 38–40)]]
+> - **2015 年 — 跨文化检验与社会背景调节深化** Per Fibæk Laursen 结合丹麦 SFI 报告检验国际综合，揭示有效教学质量的跨文化普适性及学生社会背景对开放教学效果的深度调节。[[Argument_Laursen_2015_Paideia|(Laursen, 2015, pp. 38–40)]]
 > - **2019 年 — 跨国观察规程与社会情感整合（Teach 范式）** [[World Bank|世界银行]]发布 Teach [[Classroom Observation|课堂观察]]框架，针对低收入与中等收入国家确立了有效教学四维测量架构（在任务时间、课堂文化、教学指导、社会情感技能），推动有效教学评估从高收入国家传统工具向全球普适性田野规程拓展。[[Argument_WorldBank_2019_Teach|(World Bank Group, 2019)]]
 > - **2019 年至今 — 循证改革批判与具体方案转向** [[Robert Slavin]] 系统指出抽象通用原则的实践失效，倡导将有效教学内嵌于达到 [[Every Student Succeeds Act|ESSA]] 强[[Evidence Standards|证据标准]]的成套课程与干预产品中。[[Argument_Slavin_2019_EducPsychol|(Slavin, 2019, pp. 22–23)]]
 > - **2021 年 — [[Epistemology|认识论]]因果干预对有效教学核心要素的量化提炼** [[Argument_Cartiff_2021_JEP|Cartiff et al. (2021)]] 开展首个认识论教学元分析，实证确立了有效教学的四大循证支柱：显性[[Inquiry-Based Learning|指导式探究]]与[[Source Evaluation|信源评估]]的机制优势、1–4 周高浓度聚焦实施、[[Formative Assessment|形成性评价]]反馈撬动延时内化反弹，以及评价工具与深层[[Higher-Order Thinking Skills|高阶思维]]的精准对齐。
@@ -291,7 +291,7 @@ updated: 2026-11-25
 
 ---
 
-> [!debates] 学术争议
+> [!debates|notitle] 学术争议
 >
 > > [!axis] 技术化标准清单（[[Neo-Taylorism]]） vs 关系型学习共同体（Relational Ethics）
 > > 探讨有效教学应当被视为依据外部循证清单执行的标准化技术操作，还是立足微观情境的复杂人际伦理建构。
@@ -315,7 +315,7 @@ updated: 2026-11-25
 > > 探讨教学模式在跨国移植时究竟受国家宏观文化制约，还是受班级微观社会阶层结构调节。
 > >
 > > - **国家文化假设（Hofstede 视角）** 认为低权力距离与高个人主义文化（如北欧）天然更适配开放对话式教学。
-> > - **阶层实证否定（[[Science Foundation Ireland|SFI]] / Laursen）** 实证表明文化画像仅代表中产阶级偏好；在任何国家，弱势阶层学生均最需要高度结构化与明确目标的有效教学。[[Argument_Laursen_2015_Paideia|(Laursen, 2015, p. 40)]]
+> > - **阶层实证否定（SFI / Laursen）** 实证表明文化画像仅代表中产阶级偏好；在任何国家，弱势阶层学生均最需要高度结构化与明确目标的有效教学。[[Argument_Laursen_2015_Paideia|(Laursen, 2015, p. 40)]]
 >
 > > [!axis] 专业信任[[Peer-Supported Learning|同伴文化]] vs [[Performance Pay|绩效工资]]零和规训
 > > 探讨保障并激发有效教学质量究竟应当依靠培育关怀互信、包容试错的校本教研室同伴共同体，还是依靠自上而下的绩效工资与奖金考核机制进行外部经济施压。
@@ -335,7 +335,7 @@ updated: 2026-11-25
 > > - **全能教师修辞派（Visible Learning 宣讲话语）** 将教师重塑为决定学生成败的天生英雄与唯一关键[[Variable|变量]]，宣称只要教师掌握有效教学法则即可克服一切环境阻碍。
 > > - **方差分解现实派（[[Argument_Terhart_2011_JCS|Terhart, 2011, p. 432]]）** 指出全能话语与底层实证存在深刻断裂；统计方差分解确证，教师效能仅能解释学生[[Academic Achievement|学业成绩]]变异的 8% 至 21%，约 80% 的成绩方差仍由家庭背景、先天禀赋与社会阶层牢固决定；将系统性社会不平等的责任单方面转嫁给一线教师属于不公正的道德绑架。
 
-> [!warning] 适用局限
+> [!warning|limits] 适用局限
 > - **[[Academic Achievement|学业成绩]]指标的单一性** 现有有效教学研究多以标准化统考成绩为产出标准，在衡量学生创造力、审美体验及公民素养时存在解释力边界。
 > - **测试频率的适度区间** 尽管频繁形成性测试能促进学习，但过度高利害测试会诱发[[Teaching Test Taking and Coaching|应试技巧训练]]与课程窄化等系统性[[Side Effects|副作用]]。[[Argument_Laursen_2015_Paideia|(Laursen, 2015, p. 39)]]
 
@@ -378,14 +378,11 @@ updated: 2026-11-25
 > [!ref-table]- 其他实证结果（无[[Effect Size|效应量]]）
 > <span class="concept-other-empirical-table-marker" aria-hidden="true"></span>
 >
-> | 研究 / 评估报告 | 样本与情境 | 研究设计与方法 | 核心[[Variable\|变量]]与考察维度 | 主要统计结果与发现 | 解释边界 |
-> |---|---|---|---|---|---|
-> | [[SFI Report\|SFI 报告 (2015)]]，引自 [[Argument_Laursen_2015_Paideia\|Laursen (2015, pp. 37–38)]] | 丹麦全国公立中小学样本 | 大规模量化调查与毕业统考成绩回归分析 | [[Classroom Management\|课堂管理]]、清晰目标、高期望、差异化教学及开放教学 | 明确课堂管理、清晰目标和高学业要求与优异成绩显著正相关；教学差异化未显显著效应；开放教学效果显著受学生家庭 [[Socioeconomic Status\|SES]] 调节 | 证实有效教学基本质量在北欧情境下的普适性与阶层调节特征 |
-> | Mehlbye (2004, 2010)，引自 [[Argument_Laursen_2015_Paideia\|Laursen (2015, pp. 38–39)]] | 丹麦高绩效学校追踪样本 | [[School Effectiveness\|学校效能]]案例对比与纵向质性/量化追踪 | [[School Leadership\|学校领导力]]、学业导向、测试频率与课堂规范 | 高绩效学校普遍具备高学业期待、严格课堂管理与频繁诊断性测试机制 | 确立了学校层面对有效教学实践的组织支撑规律 |
-> | [[Argument_Slavin_2019_EducPsychol\|Slavin (2019)]] | 全美中小学阅读与数学实证干预项目库 | 政策综述与[[Best Evidence Synthesis\|最佳证据综合]] | 抽象有效教学原则推广 vs 具体成套方案实施 | 单纯培训抽象有效原则极少在独立 RCT 中产生显著学业增益；而成套结构化方案（如 SFA $ES=+0.41$）产生稳健因果效应 | 确立了从抽象原则向具体实验验证方案转型的政策与实践依据 |
-> | [[Argument_WorldBank_2019_Teach\|World Bank Group (2019)]] | 莫桑比克、巴基斯坦、菲律宾、乌拉圭四国课堂样本 | 大规模视频盲测[[Reliability\|信度]]检验与两段式观察回归分析 | 10 项核心教学要素、[[Inter-Rater Reliability\|评分者间信度]]、两段式测量方差捕捉率 | 评分者认证通过率达 74%–100%；两段式各 15 分钟连续观察可稳定捕捉教学效能方差，同时揭示[[Critical Thinking\|批判性思维]]普遍处于得分最低洼地 | 证实有效教学四维测量架构在跨语境低资源环境下的信度汇合与测量敏感度 |
-> | [[Argument_Johnson_2023_CritEduc\|Johnson and Janzen (2023)]]（引自 Lilley, 2022; Wescott, 2022） | 澳大利亚维多利亚州公立中小学推行 [[Victorian HITS and Literacy Toolkit\|HITS]] 区域样本 | 批判性政策质性调查与[[Document\|文献]]核查 | [[Victorian HITS and Literacy Toolkit\|HITS]] 清单实施、形式主义板书打卡、[[Teacher Professional Agency\|教师专业自主权]] | 刚性推行有效教学策略清单导致教师必须在铃响前于白板抄写[[Learning Intentions\|学习意图]]，引发普遍的[[Performativity\|表演性]]应付，教师专业自主感与同行信任度显著下降 | 揭示将有效教学降格为标准化行政打卡清单对基层教学实践与教师心态的负面挤压效应 |
-| [[Argument_Sarbiewska_2019_KiW\|Sarbiewska (2019)]]（引自 Alton-Lee, 2003; Hanushek, 1992） | 新西兰 2003 年优质教学最佳[[Research Synthesis\|证据综合]]（BES）与美国实证模型 | 国家政策演化分析与方差分解 | 校内班级方差 vs 校际方差；优秀教师与低效教师年增长率 | 班级与教师层面的方差贡献高达 59%，远超学校间差异；高成效教师可使学生年学业进步达 1.5 年，低效教师仅 0.5 年 | 确立国家政策从宏观结构改革向微观课堂优质教学聚焦的实证依据 |
+> | 研究 | 样本与情境 | 研究设计 | [[Variable\|变量]]或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
+> |---|---|---|---|---|---|---|
+> | [[Argument_Slavin_2019_EducPsychol\|Slavin (2019)]] | 全美中小学阅读与数学实证干预项目库 | 政策综述与[[Best Evidence Synthesis\|最佳证据综合]] | 抽象有效教学原则推广 vs 具体成套方案实施 | 单纯培训抽象有效原则极少在独立 RCT 中产生显著学业增益；成套结构化方案（如 SFA $ES = +0.41$）产生稳健因果效应 | 跨多项独立 RCT 综合 | 确立从抽象原则向具体实验验证方案转型的政策与实践依据 |
+> | [[Argument_WorldBank_2019_Teach\|World Bank Group (2019)]] | 莫桑比克、巴基斯坦、菲律宾、乌拉圭四国课堂样本 | 大规模视频盲测[[Reliability\|信度]]检验与两段式观察回归分析 | 10 项核心教学要素与[[Inter-Rater Reliability\|评分者间信度]] | 评分者认证通过率达 74%–100%；两段各 15 分钟连续观察稳定捕捉教学效能方差，[[Critical Thinking\|批判性思维]]处于得分最低洼地 | 跨四国盲测信度检验 | 证实有效教学四维测量架构在低资源环境下的信度汇合与测量敏感度 |
+> | [[Argument_Sarbiewska_2019_KiW\|Sarbiewska (2019)]]（引自 Alton-Lee, 2003; Hanushek, 1992） | 新西兰 2003 年优质教学最佳[[Research Synthesis\|证据综合]]（BES）与美国实证模型 | 国家政策演化分析与方差分解 | 校内班级方差 vs 校际方差；优秀与低效教师年增长率 | 班级与教师层面方差贡献达 59%；高成效教师可使学生年学业进步达 1.5 年，低效教师仅 0.5 年 | 跨国方差分解与成长率估计 | 确立国家政策从宏观结构改革向微观课堂优质教学聚焦的实证依据 |
 
 ---
 
@@ -397,7 +394,7 @@ updated: 2026-11-25
 > [!citation-card] 特哈特论有效教学形式化与学科教化实质的抽空
 > 《[[Visible Learning|可见的学习]]》构建的有效教学图景以形式化的认知技能与概念建构为核心。然而，如果仅仅关注认知过程的复杂性，却排除了对所教内容本身的批判性反思，教学便失去了[[Bildung|精神教化]]（Bildung）的灵魂。教学论的根本问题始终在于：选择何种文化内容、为何选择以及如何将其转化为促进学生心智生成的教育载体。越是强调[[Higher-Order Thinking Skills|高阶思维技能]]的训练，学生越需要扎实、广泛的学科实质知识作为基础；脱离了学科实质内容的有效教学模型，必然沦为抽空教化实质的形式主义空壳。[[Argument_Terhart_2011_JCS|(Terhart, 2011, pp. 430–431)]]
 >
-> *Visible Learning develops a formalized model of effective teaching focused on cognitive skills and concept formation. However, by ignoring the critical reflection on content, it [[CREATES Project|CREATES]] a vacuum of material Bildung. The [[Central Question]] of Didaktik remains: which cultural contents are chosen, with what educational justification, and how they foster human development. The more thinking skills are emphasized, the more domain-specific substantive knowledge is required.*
+> *Visible Learning develops a formalized model of effective teaching focused on cognitive skills and concept formation. However, by ignoring the critical reflection on content, it creates a vacuum of material Bildung. The [[Central Question]] of Didaktik remains: which cultural contents are chosen, with what educational justification, and how they foster human development. The more thinking skills are emphasized, the more domain-specific substantive knowledge is required.*
 
 > [!citation-card] 特哈特论有效教学[[Epistemology|认识论]]的双重困境与修补中的金字塔
 > [[Meta-meta-analysis|二阶元分析]]既受制于常识渐近逼近的[[Stability vs. Variability Dilemma|稳定性假说]]，又受制于旧结论被前沿实证颠覆的变异性假说。[[John Hattie|哈蒂]]未曾寻获终结教学有效性争议的圣杯，其实际成果为筑起了一座庞大的金字塔：一方面体量巨大、形式固化而无法移位；另一方面局部不断受损、整体无休止扩建修复，始终处于临时性与未完成状态。[[Argument_Terhart_2011_JCS|(Terhart, 2011, pp. 436–437)]]
@@ -448,8 +445,8 @@ updated: 2026-11-25
 
 ---
 
-> [!evidence-grid-a] 相关研究索引
-> - [[Argument_Laursen_2015_Paideia|Laursen (2015)]] — 比较 Hattie、Meyer 与 Helmke 国际综合与丹麦 [[Science Foundation Ireland|SFI]] 报告，系统论证有效教学核心质量的普适性及其受学生社会背景的调节。
+> [!evidence-grid-a|notitle] 相关研究索引
+> - [[Argument_Laursen_2015_Paideia|Laursen (2015)]] — 比较 Hattie、Meyer 与 Helmke 国际综合与丹麦 SFI 报告，系统论证有效教学核心质量的普适性及其受学生社会背景的调节。
 > - [[Argument_Slavin_2019_EducPsychol|Slavin (2019)]] — 从循证改革与实施科学视角，批判抽象有效教学原则的实践困境，论证具体结构化方案对课堂质量提升的决定性支撑。
 > - [[Argument_Terhart_2011_JCS|Terhart (2011)]] — 从德语教学论视角审视有效教学[[Meta-meta-analysis|二阶元分析]]，量化激活者（$d = 0.60$）与促进者（$d = 0.17$）实证分化，批判其抽空学科实质内容与[[Bildung|精神教化]]维度的形式化弊端（pp. 425–438）。
 > - [[Argument_Terhart_2014_HolyGrail|Terhart (2014)]] — 评析可见的学习对德语区优质教学规范传统的冲击与重构，界定教师效应的胜任力机制与方差边界。
