@@ -7137,8 +7137,6 @@
     "Don et al., 2020": "Don et al., 2020",
     "Donahue (2011)": "Donahue, 2011",
     "Donahue, 2011": "Donahue, 2011",
-    "Donald A. Schön (1983)": "Donald A. Schön, 1983",
-    "Donald A. Schön, 1983": "Donald A. Schön, 1983",
     "Donald Cruickshank (1985)": "Donald Cruickshank, 1985",
     "Donald Cruickshank, 1985": "Donald Cruickshank, 1985",
     "Donald E. Stokes (1997)": "Donald E. Stokes, 1997",
@@ -11697,8 +11695,6 @@
     "Heinrich & Streblow, 2019": "Heinrich & Streblow, 2019",
     "Heintz (2010)": "Heintz, 2010",
     "Heintz, 2010": "Heintz, 2010",
-    "Heinz Klippert (2013)": "Heinz Klippert, 2013",
-    "Heinz Klippert, 2013": "Heinz Klippert, 2013",
     "Heinze & Fuchs (2022)": "Heinze & Fuchs, 2022",
     "Heinze & Fuchs, 2022": "Heinze & Fuchs, 2022",
     "Heinze et al. (2007)": "Heinze et al., 2007",
@@ -18305,8 +18301,6 @@
     "Michael Clemens, 2004": "Michael Clemens, 2004",
     "Michael Deacon (2013)": "Michael Deacon, 2013",
     "Michael Deacon, 2013": "Michael Deacon, 2013",
-    "Michael Feiten (2010)": "Michael Feiten, 2010",
-    "Michael Feiten, 2010": "Michael Feiten, 2010",
     "Michael Fullan (2010)": "Michael Fullan, 2010",
     "Michael Fullan, 2010": "Michael Fullan, 2010",
     "Michael Huberman (1994)": "Michael Huberman, 1994",
@@ -19124,9 +19118,7 @@
     "Mário Moutinho, 2007": "Mário Moutinho, 2007",
     "Míguez-Álvarez et al. (2022)": "Míguez-Álvarez et al., 2022",
     "Míguez-Álvarez et al., 2022": "Míguez-Álvarez et al., 2022",
-    "Möller (2013)": "Möller, 2013",
     "Möller (2015)": "Möller, 2015",
-    "Möller, 2013": "Möller, 2013",
     "Möller, 2015": "Möller, 2015",
     "Mölling (2022)": "Mölling, 2022",
     "Mölling, 2022": "Mölling, 2022",
@@ -36589,7 +36581,7 @@
         "wiki/concepts/teacher-education/Teacher-as-Researcher.md",
         "wiki/methods/mixed/Action Research.md"
       ],
-      "title": ""
+      "title": "Lehrerinnen und Lehrer erforschen ihren Unterricht"
     },
     "Altshuller, 1984": {
       "aliases": [
@@ -83175,21 +83167,6 @@
       "seen_in": [],
       "title": "Neuropsychological instruction  A process related approach in early reading skill development"
     },
-    "Donald A. Schön, 1983": {
-      "aliases": [
-        "Donald A. Schön, 1983",
-        "Donald A. Schön (1983)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Donald A. Schön, 1983"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Meyer_2014_InterpretingData.md"
-      ],
-      "title": ""
-    },
     "Donald Cruickshank, 1985": {
       "aliases": [
         "Donald Cruickshank, 1985",
@@ -84589,7 +84566,7 @@
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Meyer_2014_InterpretingData.md",
         "wiki/concepts/instruction-pedagogy/Scaffolding.md"
       ],
-      "title": ""
+      "title": "Lehrerverhalten"
     },
     "Ducas & Michaud-Oystryk, 2003": {
       "aliases": [
@@ -84858,7 +84835,7 @@
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Meyer_2014_InterpretingData.md",
         "wiki/concepts/educational-philosophy/Didaktik.md"
       ],
-      "title": ""
+      "title": "The model of educational reconstruction"
     },
     "Duko et al., 2024": {
       "aliases": [
@@ -93295,7 +93272,7 @@
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Meyer_2014_InterpretingData.md",
         "wiki/concepts/teacher-education/Teacher-as-Researcher.md"
       ],
-      "title": ""
+      "title": "Studentische Forschung im Lehramtsstudium"
     },
     "Feinstein, 1995": {
       "aliases": [
@@ -93355,7 +93332,7 @@
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Meyer_2014_InterpretingData.md",
         "wiki/concepts/instruction-pedagogy/Direct Instruction.md"
       ],
-      "title": ""
+      "title": "Auf die Lehrer kommt es an! Für eine Rückkehr der Pädagogik in die Schule"
     },
     "Feldman, 1989": {
       "aliases": [
@@ -94001,7 +93978,7 @@
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Meyer_2014_InterpretingData.md",
         "wiki/concepts/teacher-education/Teacher-as-Researcher.md"
       ],
-      "title": ""
+      "title": "Forschendes Lernen in der Lehrerbildung – das Oldenburger Modell"
     },
     "Fidalgo, 2008": {
       "aliases": [
@@ -95345,7 +95322,7 @@
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Meyer_2014_InterpretingData.md",
         "wiki/concepts/teacher-education/Teacher Beliefs.md"
       ],
-      "title": ""
+      "title": "Spring cleaning for the \"messy\" construct of teacher beliefs"
     },
     "Fives, 2013": {
       "aliases": [
@@ -114568,7 +114545,7 @@
       "seen_in": [
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Meyer_2014_InterpretingData.md"
       ],
-      "title": ""
+      "title": "Die Hattie-Studie auf dem Prüfstand"
     },
     "Hartmann, 2021": {
       "aliases": [
@@ -116804,21 +116781,6 @@
       ],
       "title": ""
     },
-    "Heinz Klippert, 2013": {
-      "aliases": [
-        "Heinz Klippert, 2013",
-        "Heinz Klippert (2013)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Heinz Klippert, 2013"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Meyer_2014_InterpretingData.md"
-      ],
-      "title": ""
-    },
     "Heinze & Fuchs, 2022": {
       "aliases": [
         "Heinze & Fuchs, 2022",
@@ -117822,7 +117784,7 @@
         "wiki/concepts/educational-philosophy/Didaktik.md",
         "wiki/concepts/teacher-education/Teacher Beliefs.md"
       ],
-      "title": ""
+      "title": "Professionalisierung als Entwicklungsaufgabe"
     },
     "Heritage Foundation, 1991": {
       "aliases": [
@@ -138520,7 +138482,7 @@
       "seen_in": [
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Meyer_2014_InterpretingData.md"
       ],
-      "title": ""
+      "title": "Unterrichtsentwicklung – aber wie?"
     },
     "Kliziene, 2020": {
       "aliases": [
@@ -143027,6 +142989,7 @@
       "isbn": "9783486745108",
       "seen_in": [
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Kremers_2014_CooperativeLearning.md",
+        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Meyer_2014_InterpretingData.md",
         "wiki/concepts/instruction-pedagogy/Jigsaw.md",
         "wiki/concepts/instruction-pedagogy/Reciprocal Teaching.md",
         "wiki/concepts/learning-science-cognitive-science/Learning Strategies.md"
@@ -164263,7 +164226,7 @@
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Meyer_2014_InterpretingData.md",
         "wiki/concepts/instruction-pedagogy/Three Basic Forms of Instruction.md"
       ],
-      "title": ""
+      "title": "Leitfaden für Lehrende in der Elementarpädagogik"
     },
     "Meyer Schapiro, 1994": {
       "aliases": [
@@ -164454,7 +164417,7 @@
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Meyer_2014_InterpretingData.md",
         "wiki/concepts/teacher-education/Teacher Beliefs.md"
       ],
-      "title": ""
+      "title": "Leitfaden Unterrichtsvorbereitung"
     },
     "Meyer, 2010": {
       "aliases": [
@@ -164627,21 +164590,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Grey_2018_CE.md"
-      ],
-      "title": ""
-    },
-    "Michael Feiten, 2010": {
-      "aliases": [
-        "Michael Feiten, 2010",
-        "Michael Feiten (2010)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Michael Feiten, 2010"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Meyer_2014_InterpretingData.md"
       ],
       "title": ""
     },
@@ -170667,21 +170615,6 @@
       "isbn": "",
       "seen_in": [],
       "title": "Relationships between phonological awareness and reading in Spanish: A meta-analysis."
-    },
-    "Möller, 2013": {
-      "aliases": [
-        "Möller, 2013",
-        "Möller (2013)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Möller, 2013"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Meyer_2014_InterpretingData.md"
-      ],
-      "title": ""
     },
     "Möller, 2015": {
       "aliases": [
@@ -193044,7 +192977,7 @@
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Meyer_2014_InterpretingData.md",
         "wiki/concepts/teacher-education/Teacher Beliefs.md"
       ],
-      "title": ""
+      "title": "Berufsbezogene Überzeugungen von Lehrerinnen und Lehrern"
     },
     "Reuters Institute DNR, 2025": {
       "aliases": [
@@ -196773,7 +196706,7 @@
       "seen_in": [
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Meyer_2014_InterpretingData.md"
       ],
-      "title": ""
+      "title": "Die Hattie-Studie. Ein Rorschach-Test"
     },
     "Rolfhus, 2012": {
       "aliases": [
@@ -238493,7 +238426,7 @@
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Meyer_2014_InterpretingData.md",
         "wiki/concepts/educational-philosophy/Didaktik.md"
       ],
-      "title": ""
+      "title": "Teaching as a reflective practice: The German didaktik tradition"
     },
     "Westbury, 1994": {
       "aliases": [
