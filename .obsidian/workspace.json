@@ -53,7 +53,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -270,11 +270,11 @@
       "ai-usage-float:显示或隐藏额度浮窗": false
     }
   },
-  "active": "f97219e411bce2a5",
+  "active": "bcd129338dd527c4",
   "lastOpenFiles": [
+    "output/美学翻译/Hammermeister_2002_Cambridge_英汉对照/04 谢林.md",
     "output/制度适配如何塑造教育科技人才/~$重构框架_国家治理形态与教育科技人才协同.docx",
     "output/美学翻译/Hammermeister_2002_Cambridge_英汉对照/03 席勒.md",
-    "output/美学翻译/Hammermeister_2002_Cambridge_英汉对照/04 谢林.md",
     "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18.md",
     "output/制度适配如何塑造教育科技人才/03-outline.md",
     "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch19.md",
@@ -312,7 +312,6 @@
     "output/制度适配如何塑造教育科技人才.docx",
     "output/未命名文件夹",
     "output/related-updates/Argument_Demantowsky_Waldis_2014_HistoryEducation-20261130-111649/batch-013/result.json",
-    "output/related-updates/Argument_Demantowsky_Waldis_2014_HistoryEducation-20261130-111649/batch-012/result.json",
     "wiki/arguments/journal-articles/Studies in Higher Education/Argument_DeJong_2024_SHE.md",
     "output/世界一流大学专业行政体系研究/图1_研究型大学专业支持体系协同架构.jpg",
     "qa-app/node_modules/cytoscape-fcose/node_modules/layout-base/layout-schema.png",
