@@ -5,7 +5,7 @@ aliases:
 summary: "一种试图管理、遏制或使政策争议不可见的治理过程，同时运作于公众感知控制和政策本身的构建两个层面，在教育研究中用于解释国家政策话语为何以及如何将矛盾声明组合进同一份政策文件"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 13
+related_count: 12
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -24,7 +24,6 @@ related_concepts:
   - "[[Global Citizenship]]"
 related_theories: []
 related_methods:
-  - "[[Participatory Research]]"
   - "[[Analytic Framework]]"
 related_persons:
   - "[[Jason Beech]]"
@@ -35,7 +34,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-06-09
-updated: 2026-10-22
+updated: 2026-12-01
 ---
 
 ---
@@ -46,7 +45,7 @@ updated: 2026-10-22
 > [!concept-lens] 概念透镜
 > - **含义** 该概念揭示了国家政策话语如何通过策略性地并置不兼容的声明（如同时追求革新与保守），来掩盖改革在实施中的潜在冲突，并在不同受众面前呈现不同的政策侧面。
 > - **用途** 帮助研究者超越单纯的“政策失败”或“设计瑕疵”视角，理解政策话语在协调超国家网络压力与领土历史传统之间的功能性妥协逻辑。
-> - **边界** 它不仅是事后的包装、修饰或单纯的公共关系宣传（[[Participatory Research\|PR]]），更在深层上预先决定并构建了政策话语本身的文本结构。
+> - **边界** 它不仅是事后的包装、修饰或单纯的公共关系宣传（PR），更在深层上预先决定并构建了政策话语本身的文本结构。
 
 > [!citation-card] 关键表述
 > 舆论操控或印象管理是“试图管理、遏制或使与政策制定和实施相关的潜在争议不可见的治理过程”（Gewirtz, Dickson & Power, 2004, p. 98）。[[Argument_Beech_2009_CE\|Beech, 2009a, p. 357]]
@@ -54,7 +53,7 @@ updated: 2026-10-22
 > *Spin, or impression management are 'processes of governance which attempt to manage, contain, or render invisible potential controversies that relate to policy development and implementation' (Gewirtz, Dickson and Power 2004, 98).*
 
 > [!boundary]- 概念边界
-> - **不同于“政策设计缺陷”** 不兼容声明的共存并非政策制定者的技术失误，而是为了迎合多元利益相关者、避免直接政治对抗的功能性政治手段。
+> - **不同于“政策设计缺陷”** 不兼容声明的共存源于政策制定者迎合多元利益相关者、避免直接政治对抗的功能性政治策略，有别于单纯的技术失误。
 > - **不同于“纯粹的大众传播包装”** 舆论操控是政策构建的内在过程。为使政策具备可操控性，政策话语在编写时就必须满足“可塑性”（malleability）与“稳定性”（stability）的双重语义条件。
 >
 > 概念界分与特征见：[[Argument_Beech_2009_CE\|Beech, 2009a, pp. 356–357]]

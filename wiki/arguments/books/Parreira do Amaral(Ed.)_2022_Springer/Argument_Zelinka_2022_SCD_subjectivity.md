@@ -46,7 +46,7 @@ sources:
 part_of: "[[Parreira do Amaral(Ed.)_2022_Springer]]"
 status: draft
 created: 2026-05-20
-updated: 2026-11-19
+updated: 2026-12-01
 subtype: book-chapter
 publication_type: book
 title: "Argument_Zelinka_2022_SCD_subjectivity"
@@ -78,7 +78,7 @@ citation_aliases:
 
 > [!info] 研究方法
 > 该章采用批判性[[Discourse Analysis\|话语分析]]（critical [[Discourse]] analysis）方法，具体做法为：
-> - **文本汇编** 收集并整理七个国际和国家层面的 21 世纪关键技能与素养框架（enGauge, P21, [[National Research Council|NRC]], ATCS, WEF, [[OECD]], [[European Commission|EC]]），时间跨度超过 15 年。
+> - **文本汇编** 收集并整理七个国际和国家层面的 21 世纪关键技能与素养框架（enGauge, P21, [[National Research Council|NRC]], ATCS, WEF, [[OECD]], [[European Commission|欧委会]] [EC]），时间跨度超过 15 年。
 > - **[[Critical Companion\|批判性伴随]]（critical companion）** 不提供传统的系统性[[Literature Review\|文献综述]]，而是对这些框架进行批判性检视，识别其核心特征、共同模式和盲点(p.254)。
 > - **精细化分析（fine-grained analysis）** 在总体检视后，聚焦三组"张力对"（tension-pairs）来更细致地揭示主体性的生产过程(p.260)。
 

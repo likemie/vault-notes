@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 33
+person_related_count: 32
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -52,7 +52,6 @@ related_methods:
   - "[[Analytic Framework]]"
   - "[[Ethnography]]"
   - "[[Participant Observation]]"
-  - "[[Cognitive Extent]]"
   - "[[Qualitative Research]]"
 related_instruments: []
 related_persons:
@@ -67,7 +66,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-01
-updated: 2026-11-19
+updated: 2026-12-01
 ---
 
 ---
@@ -80,7 +79,7 @@ updated: 2026-11-19
 > [!citation-card] 人物定位的关键来源
 > 正如美国著名的比较教育学者菲利普·阿特巴赫在 1991 年谈及美国比较教育时所写道的：“自 20 世纪 70 年代以来，比较教育学发生了重大变化。那些曾被认为无关紧要的主题（如教育中的性别角色）已成为研究与分析的核心；民族志和[[Participant Observation|参与观察]]等新方法论变得愈发重要；马克思主义等替代性意识形态已被用于启发比较教育分析。[[Structural Functionalism|结构功能主义]]等范式的霸权被彻底打破……各种不同的视角涌入了比较教育研究中。”[[Argument_Kazamias_2009_HistoricalReflections|(Kazamias, 2009a, p. 155)]]
 >
-> *As Philip Altbach, a leading American comparative educator, wrote in 1991 about American [[Cognitive Extent|CE]]: 'Comparative education has changed significantly since the 1970s. Topics that were considered unimportant, such as the role of gender in education, have become the subject of research and analysis. New methodologies, such as ethnography and participant observation, have become important. And alternative ideologies such as Marxism have been used to inform analysis in comparative education. The domination of such paradigms as structural functionalism was broken... Rather, a variety of different perspectives have entered into comparative education research' (Altbach, 1991: 504).*
+> *As Philip Altbach, a leading American comparative educator, wrote in 1991 about American CE: 'Comparative education has changed significantly since the 1970s. Topics that were considered unimportant, such as the role of gender in education, have become the subject of research and analysis. New methodologies, such as ethnography and participant observation, have become important. And alternative ideologies such as Marxism have been used to inform analysis in comparative education. The domination of such paradigms as structural functionalism was broken... Rather, a variety of different perspectives have entered into comparative education research' (Altbach, 1991: 504).*
 
 ---
 
@@ -89,7 +88,7 @@ updated: 2026-11-19
 > - **1966** 在芝加哥大学获得教育学与社会学博士学位，博士期间深入考察印度学生运动与高等教育政治，奠定跨国比较与学生能动性研究基础。
 > - **1978–1988** 担任国际顶级期刊《比较教育评论》（CER）主编长达十年，在此期间秉持包容开放的办刊方针，大力扶持[[Qualitative Research|质性研究]]、[[Critical Theory|批判理论]]与全球南方学者的发声，见证并助推了比较教育学[[Paradigm|范式]]多元化。
 > - **1989–1990** 当选[[Comparative and International Education Society|比较与国际教育学会]]（CIES）会长，发表著名的就职演说，倡导在全球化背景下重建国际主义学术正义。
-> - **1991** 在《比较教育评论》发表里程碑论文《比较教育的趋势》（*Trends in Comparative Education*），系统梳理学科后功能主义时代的智识版图。[[Argument_Kazamias_2009_HistoricalReflections|(Kazamias, 2009a, p. 155)]]
+> - **1991** 在《比较教育评论》发表专文《比较教育的趋势》（*Trends in Comparative Education*），系统梳理学科后功能主义时代的智识版图。[[Argument_Kazamias_2009_HistoricalReflections|(Kazamias, 2009a, p. 155)]]
 > - **1994** 在波士顿学院创办国际高等教育中心（Center for International Higher Education, CIHE），创办《国际高等教育》（*International Higher Education*, IHE）资讯季刊，使其成为全球高等教育政策研究与学术领袖交流的最具影响力网络。
 
 ---

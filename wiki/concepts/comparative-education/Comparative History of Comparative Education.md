@@ -7,7 +7,7 @@ aliases:
 summary: "比较教育学学科史编纂方法论纲领，主张超越孤立的国别学科史与合法性起源神话，将比较视野、多中心历史、边缘学者与批判史学反思引入学科发展研究"
 type: concept
 domain: "comparative-education"
-related_count: 44
+related_count: 43
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -46,7 +46,6 @@ related_theories:
   - "[[Modernization Theory]]"
 related_methods:
   - "[[Analytic Framework]]"
-  - "[[Cognitive Extent]]"
   - "[[Archival Research]]"
 related_instruments: []
 related_persons:
@@ -69,13 +68,13 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-09-05
-updated: 2026-11-19
+updated: 2026-12-01
 ---
 
 ---
 
 > [!def] Comparative History of Comparative Education
-> 比较教育学的比较史（Comparative History of Comparative Education）是指将比较[[Analytic Framework\|分析框架]]、多元区域脉络与批判史学反思引入比较教育学（Comparative Education, [[Cognitive Extent|CE]]）学科自身演变历程的[[Paradigm\|研究范式]]。它主张超越单一国别或英美中心主义的线性起源神话，将学科的制度化历程、元[[Epistemology\|认识论假设]]（Meta-Epistemic Assumptions）、跨国学术网络与被遮蔽的历史主体（包括女性学者与非西方地区经验）置于动态的比较视野中展开考察，以此揭示学科[[Knowledge Production\|知识生产]]的社会建构本质与历史偶联性[[Argument_Cowen_2009_HistoryCreation\|(Cowen, 2009a, pp. 8–9)]]。
+> 比较教育学的比较史（Comparative History of Comparative Education）是指将比较[[Analytic Framework\|分析框架]]、多元区域脉络与批判史学反思引入比较教育学（Comparative Education, CE）学科自身演变历程的[[Paradigm\|研究范式]]。它主张超越单一国别或英美中心主义的线性起源神话，将学科的制度化历程、元[[Epistemology\|认识论假设]]（Meta-Epistemic Assumptions）、跨国学术网络与被遮蔽的历史主体（包括女性学者与非西方地区经验）置于动态的比较视野中展开考察，以此揭示学科[[Knowledge Production\|知识生产]]的社会建构本质与历史偶联性[[Argument_Cowen_2009_HistoryCreation\|(Cowen, 2009a, pp. 8–9)]]。
 
 > [!concept-lens] 概念透镜
 > - **含义** 指向对比较教育学学科史编纂本身的方法论与历史诠释学审视。

@@ -10,9 +10,9 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 30
-fact_related_level: 3
-fact_related_stars: "💎"
+fact_related_count: 29
+fact_related_level: 2
+fact_related_stars: "⭐⭐"
 fact_related_color: "#dcfce7"
 org_type: "government-database"
 headquarters: "Washington, D.C., USA"
@@ -40,7 +40,6 @@ related_methods:
   - "[[Experimental Research]]"
   - "[[Correlational Research]]"
   - "[[Effect Size]]"
-  - "[[Instrumental Variables]]"
   - "[[Meta-analysis]]"
 related_instruments: []
 related_persons:
@@ -64,7 +63,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-17
-updated: 2026-11-11
+updated: 2026-12-01
 ---
 
 ---
@@ -81,7 +80,7 @@ updated: 2026-11-11
 ---
 
 > [!dev-timeline] 组织发展历程
-> - **1964–1970 年代 — 分散清算所网络奠基期** 初期采取分布式网络架构，在全美知名大学与科研机构设立十余个专业分科清算所（Clearinghouses，如阅读、初等教育、测试评价、高等教育等），负责分头采集并加工特定学科领域的学术文献与灰色报告。
+> - **1964–1970 年代 — 分散清算所网络初创期** 初期采取分布式网络架构，在全美知名大学与科研机构设立十余个专业分科清算所（Clearinghouses，如阅读、初等教育、测试评价、高等教育等），负责分头采集并加工特定学科领域的学术文献与灰色报告。
 > - **1980–1990 年代 — 光盘索引向互联网检索转型** 引入计算机微缩胶片与光盘检索（CD-ROM），随后全面接入万维网，发布《ERIC 叙词表》（Thesaurus of ERIC Descriptors），成为[[International Education|国际教育]]实证研究通用的受控标引规范。
 > - **2002–2004 年 — [[Institute of Education Sciences|IES]] 成立与中央集权化重构** 随着美国通过《2002 年[[Education Sciences Reform Act 2002|教育科学改革法]]》设立 IES，联邦政府撤并了分散在各大学的 16 个专业清算所，将采购、编目与网络运维集中化，建立了统一管理的单点在线门户与更严格的同行评议文献遴选标准。
 > - **2015 年至今 — [[Every Student Succeeds Act|ESSA]] 循证浪潮下的公共证据中枢** 作为免费公开的国家公共数字文献库，与 [[What Works Clearinghouse|WWC]]、[[Evidence for ESSA]] 等专用证据分级平台相互补充，成为学区管理者与科研人员检索因果[[Experimental Research|实验研究]]与全量证据体的基础平台；在国际教育研究中，与 [[Scopus]]、[[Web of Science]] 并列为开展跨国[[Systematic Review|系统综述]]的三大核心检索数据源。[[Argument_Ginsberg_2024_EducPolicy|(Ginsberg et al., 2024, p. 171)]]; [[Argument_Hagevold_Forsstrom_Keles_2026_ERR|(Hagevold et al., 2026, p. 4)]]
@@ -135,7 +134,7 @@ updated: 2026-11-11
 > > 关于 ERIC 与 [[What Works Clearinghouse|WWC]] / [[Evidence for ESSA]] 等专用证据平台职能定位的辨析。
 > >
 > > - **证据库广度优势（文献发现中枢）** [[Mark Ginsburg|金斯伯格]]等（[[Argument_Ginsberg_2024_EducPolicy|Ginsberg et al., 2024, p. 171]]）在审计学区 [[Title I of the Elementary and Secondary Education Act|Title I]] 采购实践时，将 ERIC 与 WWC、Evidence for [[Every Student Succeeds Act|ESSA]] 及 [[Education Endowment Foundation|EEF]] 并列为 4 个核心检索来源。相比后三者只收录经过严格因果质评过滤的少数标准化项目，ERIC 能够提供跨越各细分学科与边缘形态的更广泛实证文献。
-> > - **证据评级缺位（实践筛选门槛高）** ERIC 本质上是[[Literature Search|文献检索]]与索引系统，不提供类似 WWC 的因果[[Effect Size|效应量]]、挂锁评级或 ESSA Tier I–[[Instrumental Variables|IV]] 官方认证标志。一线中小学管理者若缺乏足够的科研素养，极难从数千篇相互冲突的检索结果中辨析研究设计的[[Internal Validity|内部效度]]与偏倚风险。
+> > - **证据评级缺位（实践筛选门槛高）** ERIC 本质上是[[Literature Search|文献检索]]与索引系统，不提供类似 WWC 的因果[[Effect Size|效应量]]、挂锁评级或 ESSA Tier I–IV 官方认证标志。一线中小学管理者若缺乏足够的科研素养，极难从数千篇相互冲突的检索结果中辨析研究设计的[[Internal Validity|内部效度]]与偏倚风险。
 
 ---
 

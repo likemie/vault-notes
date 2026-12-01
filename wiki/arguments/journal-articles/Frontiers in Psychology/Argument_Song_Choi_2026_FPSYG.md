@@ -94,7 +94,6 @@ related_facts:
   - "[[Education Resources Information Center]]"
   - "[[Gaokao]]"
   - "[[Free Semester System]]"
-  - "[[European Commission]]"
 related_arguments:
   - "[[Argument_Greene_2018_JEP]]"
   - "[[Argument_Hofer_1997_RER]]"
@@ -105,14 +104,14 @@ sources:
 part_of:
 status: draft
 created: 2026-08-20
-updated: 2026-11-15
+updated: 2026-12-01
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Song_Choi_2026_FPSYG"
 argument_key: "Argument_Song_Choi_2026_FPSYG"
 argument_display_title: "A three-level meta-analysis of the association between students’ epistemic cognition and learning outcomes in South Korea"
 argument_kind: "journal-article"
-argument_related_count: 74
+argument_related_count: 73
 argument_related_level: 7
 argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -391,7 +390,7 @@ issuing_organization: ""
 > 认识论构念维度显著调节效应量大小（$F(7, 498) = 3.193, p = 0.002$）；处于外围的学习本质（速度、能力）充当近端动机桥梁，处于核心的认识本质（确证、来源）驱动证据评估，而属于[[Ontology\|本体论]]维度的知识本质（简单性、确定性）因距离即时学习任务最远而预测力最弱。
 
 > [!chain-link] 证据到判断
-> - **总体构念聚合优势** 总体认识论认知总分（Total [[European Commission|EC]], $r = 0.288$）通过多维度聚合降低测量误差，预测力最高。
+> - **总体构念聚合优势** 总体认识论认知总分（Total EC, $r = 0.288$）通过多维度聚合降低测量误差，预测力最高。
 > - **学习本质的近端驱动** 学习速度（$r = 0.207$）与学习能力（$r = 0.174$）直接关联增量智力观与自我效能，迅速转化为行动坚持力。
 > - **认识本质的证据评估** 知识确证（$r = 0.187$）与[[Source of Knowledge\|知识来源]]（$r = 0.185$）支撑对复杂信息的反思加工与来源批判。
 > - **知识本体信念的效能衰减** 知识简单性（$r = 0.157$）、死记硬背（$r = 0.142$）与知识确定性（$r = 0.122$）属于抽象哲学世界观，对具体学科任务的直接驱动力最弱。

@@ -11,7 +11,7 @@ title: "Argument_Wang_Barabasi_2021_Cambridge_Unit07"
 argument_key: "Argument_Wang_Barabasi_2021_Cambridge_Unit07"
 argument_display_title: "The Science of Science"
 argument_kind: "book-chapter"
-argument_related_count: 53
+argument_related_count: 52
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -67,7 +67,6 @@ related_methods:
   - "[[Mark and Recapture Method in Scientometrics]]"
   - "[[Questionnaire]]"
   - "[[Bibliometric Analysis]]"
-  - "[[Participatory Research]]"
   - "[[Experimental Research]]"
 related_instruments: []
 related_persons:
@@ -94,7 +93,7 @@ sources:
 part_of: "[[Argument_Wang_Barabasi_2021_Cambridge]]"
 status: active
 created: "2026-10-30"
-updated: 2026-11-11
+updated: 2026-12-01
 ---
 
 ---
@@ -445,7 +444,7 @@ updated: 2026-11-11
 
 > [!figure]- 图16-4：科学界前 1% 成果的引文份额与美国前 1% 收入份额历史轨迹对比
 > ![](https://img.mylikemie.icu/books/Wang_Barabasi_2021_Cambridge/figures/Figure_16-4_Top_1_Percent_Citation_Disparity.jpg)
-> *1930 至 2010 年间美国前 1% 人口获得的总收入份额走势，与 1893 至 2009 年《物理评论》（[[Participatory Research|PR]]）全量成果中排名前 1% 顶尖文献所获得的次年引文份额轨迹比对。两组来自经济学与科学学的曲线展现出近乎平行的持续上升态势，揭示了科学界影响力集中度加剧的宏观演变 (Barabási et al., 2012, p. 180)。*
+> *1930 至 2010 年间美国前 1% 人口获得的总收入份额走势，与 1893 至 2009 年《物理评论》（PR）全量成果中排名前 1% 顶尖文献所获得的次年引文份额轨迹比对。两组来自经济学与科学学的曲线展现出近乎平行的持续上升态势，揭示了科学界影响力集中度加剧的宏观演变 (Barabási et al., 2012, p. 180)。*
 
 ---
 

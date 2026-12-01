@@ -11,7 +11,7 @@ subtype: program
 region: us
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 29
+fact_related_count: 28
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
@@ -44,7 +44,6 @@ related_concepts:
   - "[[Paradigm]]"
 related_theories: []
 related_methods:
-  - "[[Instrumental Variables]]"
   - "[[Cohort Study]]"
   - "[[Meta-analysis]]"
   - "[[Systematic Review]]"
@@ -65,7 +64,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-02
-updated: 2026-11-11
+updated: 2026-12-01
 ---
 
 ---
@@ -86,7 +85,7 @@ updated: 2026-11-11
 
 > [!policy-design] 方案设计
 > - **项目目标** 建立透明、可审计、具有法律强制力的全球临床实验与医疗证据档案库，支撑系统评价、药物研发评估与前沿科学学科研转化度量。
-> - **覆盖对象** 全球范围内所有涉及严重或危及生命疾病的药物、生物制品与医疗器械 I 至 [[Instrumental Variables|IV]] 期介入性临床试验，以及观察性患者[[Cohort Study|队列研究]]。
+> - **覆盖对象** 全球范围内所有涉及严重或危及生命疾病的药物、生物制品与医疗器械 I 至 IV 期介入性临床试验，以及观察性患者[[Cohort Study|队列研究]]。
 > - **干预措施** 
 >   - **统一分配 NCT 编码** 赋予每项临床试验唯一且不可篡改的标识符（如 `NCT00000419`），作为学术期刊引证、监管审评与公众查询的核心主键。
 >   - **试验方案结构化预注册** 强制在纳入首位受试者前登记[[Hypothesis|研究假设]]、主要与次要终点指标（Primary/Secondary Endpoints）、入组标准与[[Statistical Analysis Plan|统计分析计划]]。
@@ -119,7 +118,7 @@ updated: 2026-11-11
 > [!pathways] 实施路径与管理
 > - **纵向传导与支持** 依托网络协议注册系统（Protocol Registration and Results System, PRS）向全球申办方提供标准化表单与质量审核指南，人工初审员核验是否存在虚假宣传或合规漏洞。
 > - **横向跨部门协同** 与世界卫生组织国际临床试验注册平台（WHO ICTRP）保持数据镜像互认，支持跨国多中心试验的编号对齐与去重。
-> - **动态反馈与调整** 通过向未按时提交结果的申办方发出官方违规通告信（Notice of Noncompliance）并依法处以每日民事罚款，倒逼临床证据真实透明公开。
+> - **动态反馈与调整** 通过向未按时提交结果的申办方发出官方违规通告信（Notice of Noncompliance）并依法处以每日民事罚款，促使临床证据真实透明公开。
 
 ---
 

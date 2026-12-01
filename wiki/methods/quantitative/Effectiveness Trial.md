@@ -31,11 +31,11 @@ related_concepts:
   - "[[Epistemology]]"
   - "[[Central Question]]"
   - "[[Internal Validity]]"
-  - "[[Variable]]"
   - "[[Counterfactual]]"
   - "[[Preregistration]]"
   - "[[Statistical Analysis Plan]]"
   - "[[Attrition]]"
+  - "[[Variable]]"
   - "[[Fade-out Effect]]"
   - "[[Implementation Fidelity]]"
 related_theories: []
@@ -66,7 +66,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-15
-updated: 2026-11-11
+updated: 2026-12-01
 ---
 
 ---
@@ -109,7 +109,7 @@ updated: 2026-11-11
 > [!method-stack] 方法层级
 > - **研究设计** 多地点大规模整群[[Randomised Controlled Trials\|随机对照试验]]（Multi-site [[Cluster Randomized Trials\|Cluster RCT]]）、阶梯楔形整群试验（Stepped-Wedge Cluster RCT）。
 > - **数据收集** 关联国家行政普查数据库（如英国[[National Pupil Database\|国家学生数据库]] NPD）、盲法全纳终点统考、大规模[[Questionnaire\|问卷]]与教师日志。
-> - **分析方法** 多水平协方差模型（Hierarchical [[Analysis of Covariance\|ANCOVA]]）、工具[[Variable\|变量]]法（[[Instrumental Variables|IV]]-2SLS 估计 [[Complier Average Causal Effect\|CACE]]）、流失敏感性检验。
+> - **分析方法** 多水平协方差模型（Hierarchical [[Analysis of Covariance\|ANCOVA]]）、[[Instrumental Variables|工具变量法]]（IV-2SLS 估计 [[Complier Average Causal Effect\|CACE]]）、流失敏感性检验。
 > - **辅助技术** IPE 实施过程六维核查矩阵、常态对照基线行为追踪。
 
 ---
@@ -122,7 +122,7 @@ updated: 2026-11-11
 > 在小规模效力阶段，核心专家能将方案的深层教学法哲学直接传递给教师；而当推广到 200 所学校时，提供方被迫建立多层“级联培训”网络（研发者 $\to$ 区域新培训师 $\to$ 一线教师）。信息在转导中层层损耗，导致普通教师仅能照搬表层活动程序，深层认知对话规程完全变形，最终引发实效试验效应归零（[[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald & Nevill, 2021, p. 57]]）。
 
 > [!claim] 动态[[Business as Usual\|常态教学]]（BAU）的高基线吞噬
-> 在大规模田野中，对照组学校并非原地踏步的真空，其在日常教研中已自发吸纳了大量前沿理念。当对照组的常态教学水平整体提升时，干预组相对于对照组的[[Counterfactual\|反事实]]边界被显著抹平，导致原本在[[Efficacy Trial\|效力试验]]中显著的边际增益在大规模实效试验中完全被吸收（[[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald & Nevill, 2021, p. 57]]）。
+> 在大规模田野中，对照组学校处于动态教学实践中，其在日常教研中常已自发吸纳大量前沿理念。当对照组的常态教学水平整体提升时，干预组相对于对照组的[[Counterfactual\|反事实]]边界被显著抹平，导致原本在[[Efficacy Trial\|效力试验]]中显著的边际增益在大规模实效试验中完全被吸收（[[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald & Nevill, 2021, p. 57]]）。
 
 ---
 

@@ -10,7 +10,7 @@ aliases:
 summary: "由阿奇舒勒创立的算法化发明问题解决理论体系，主张技术与心智系统的演化遵循客观规律，通过识别并消除系统内在矛盾（技术与物理矛盾）、应用 40 条通用发明原理与理想最终解（IFR）启发式，系统克服思维定势并实现高阶创新。"
 type: theory
 theory_field: "instruction-pedagogy"
-theory_related_count: 26
+theory_related_count: 24
 theory_related_level: 2
 theory_related_stars: "⭐⭐"
 theory_related_color: "#e0e7ff"
@@ -27,7 +27,6 @@ related_concepts:
   - "[[Creativity Training]]"
   - "[[Problem Solving]]"
   - "[[SCAMPER]]"
-  - "[[Champ]]"
   - "[[Nature of Innovation]]"
   - "[[Engineering Mindset]]"
   - "[[Side Effects]]"
@@ -45,7 +44,6 @@ related_theories:
 related_methods:
   - "[[Experimental Research]]"
   - "[[Meta-analysis]]"
-  - "[[Follow-on Engagement]]"
 related_instruments:
   - "[[Creative Engineering Design Assessment]]"
 related_arguments:
@@ -55,7 +53,7 @@ related_persons:
 confidence: high
 status: active
 created: 2026-09-03
-updated: 2026-11-11
+updated: 2026-12-01
 ---
 
 ---
@@ -64,10 +62,10 @@ updated: 2026-11-11
 > - **解释对象** 复杂技术、系统与劣构发明问题中阻碍创新的系统矛盾（Contradictions），以及突破心智定势、走向颠覆性解决方案的客观演化规律与算法化路径。
 > - **理论问题** 传统[[Creativity\|创造力]]研究长期将创新视为不可控的天赋、偶发的直觉顿悟或盲目试错（Trial-and-Error）；TRIZ 回应了“发明创新能否作为一套可学习、可传授的客观规律与算法化方法学”这一经典难题。
 > - **理论类型** 规范性与程序性并重的系统性中层理论体系，兼具演化哲学、机制模型与认知启发式方法学三重属性。
-> - **知识位置** 创立于苏联发明工程学派，由[[Genrich Altshuller\|根里奇·阿奇舒勒]]（Genrich Altshuller, 1926–1998）及其学派奠基，后在全球[[Engineering Education|工程教育]]、[[STEM Education\|STEM]] 教学与[[Creativity Training\|创造性思维训练]]中广泛制度化。
+> - **知识位置** 创立于苏联发明工程学派，由[[Genrich Altshuller\|根里奇·阿奇舒勒]]（Genrich Altshuller, 1926–1998）及其学派创立，后在全球[[Engineering Education|工程教育]]、[[STEM Education\|STEM]] 教学与[[Creativity Training\|创造性思维训练]]中广泛制度化。
 
 > [!claim] 核心主张
-> 发明问题的本质是系统内部各要素间的冲突与矛盾，真正的创新不是妥协折中，而是彻底消除系统矛盾；技术的演进遵循客观法则并趋向“理想最终解（Ideal Final Result, IFR）”，通过将特定问题抽象为通用矛盾并检索标准发明原理，学习者能够摆脱盲目试错与心理惯性，实现高水平的[[Creative Problem Solving\|创造性问题解决]]。[[Argument_Guo_2025_TSC\|(Guo et al., 2025, pp. 2–3, 10)]]; Altshuller (1984)
+> 发明问题的本质是系统内部各要素间的冲突与矛盾，真正的创新在于彻底消除系统矛盾，区别于常规妥协折中；技术的演进遵循客观法则并趋向“理想最终解（Ideal Final Result, IFR）”，通过将特定问题抽象为通用矛盾并检索标准发明原理，学习者能够摆脱盲目试错与心理惯性，实现高水平的[[Creative Problem Solving\|创造性问题解决]]。[[Argument_Guo_2025_TSC\|(Guo et al., 2025, pp. 2–3, 10)]]; Altshuller (1984)
 
 > [!citation-card] 关键表述：技术型训练与外显创新工具（[[Argument_Guo_2025_TSC\|Guo et al., 2025]]; Altshuller, 1984）
 > 技术型创造力干预系统讲授并演练外显启发式工具——如发明[[Problem Solving\|问题解决]]理论（TRIZ）、[[SCAMPER]] 技法及形态分析矩阵；这些标准化操作规程为学习者提供了具象认知锚点，显著降低了发散启动时的无序迷茫感。[[Argument_Guo_2025_TSC\|(Guo et al., 2025, p. 10)]]
@@ -85,14 +83,14 @@ updated: 2026-11-11
 > | **40 个发明原理（40 Inventive Principles）** | 启发式工具 | 从海量高水平专利中提炼出的跨学科通用矛盾解决算子（如分割、抽取、局部质量、不对称、动态化等）。 |
 > | **[[Genrich Altshuller\|阿奇舒勒]]矛盾矩阵（Contradiction Matrix）** | 工具 | 由 39 个通用工程参数构建的二维交叉检索表，指导特定技术矛盾对应检索最可能的发明原理。 |
 > | **理想最终解（Ideal Final Result, IFR）** | 机制 | 系统演化的终极理想状态——“系统本身不存在，但其功能完全实现”，作为逆向解题的终极认知航标。 |
-> | **物-场分析（Substance-[[Champ\|field]] Analysis, Su-Field）** | 方法 | 建立包含两种物质（$S_1, S_2$）与一种能量场（$F$）的极简模型，结合 76 个标准解消除有害或不足效应。 |
+> | **物-场分析（Substance-field Analysis, Su-Field）** | 方法 | 建立包含两种物质（$S_1, S_2$）与一种能量场（$F$）的极简模型，结合 76 个标准解消除有害或不足效应。 |
 > | **发明[[Problem Solving\|问题解决]]算法（ARIZ）** | 流程 | 将现实中复杂、模糊的不良结构问题逐步转化为清晰物理矛盾的严格结构化解题程序。 |
 
 ---
 
 > [!proposition-chain] 核心命题一｜高阶发明[[Nature of Innovation|创新的本质]]是彻底消除系统矛盾而非妥协折中
 > - **前提一** 绝大多数看似不可逾越的劣构技术或实践难题，其核心阻碍都在于系统内存在“牵一发而动全身”的技术矛盾或物理矛盾。Altshuller (1984)
-> - **前提二** 常规[[Engineering Mindset|工程思维]]倾向于采用折中方案（Trade-off），即牺牲一部分次要性能换取主要性能的微调，但这只属于低水平的渐进微调，无法产生质的创新跃升。[[Argument_Guo_2025_TSC\|(Guo et al., 2025, p. 10)]]
+> - **前提二** 常规[[Engineering Mindset|工程思维]]倾向于采用折中方案（Trade-off），即牺牲一部分次要性能换取主要性能的微调，但这只属于低水平的渐进微调，难以产生实质性创新突破。[[Argument_Guo_2025_TSC\|(Guo et al., 2025, p. 10)]]
 > - **推导** 只有准确定位深层系统矛盾，并通过空间分离、时间分离、条件分离或整体与部分分离等机制，在不恶化任何参数的前提下彻底化解矛盾，才能实现发明级别（Invention Level）的创新突破。
 
 > [!proposition-chain] 核心命题二｜系统演化遵循向“理想度（Ideality）”渐进逼近的客观规律
@@ -181,5 +179,5 @@ updated: 2026-11-11
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Guo_2025_TSC\|Guo et al. (2025)]] — [[Meta-analysis\|元分析]]确立技术型训练（以 TRIZ 与 [[SCAMPER]] 为代表）对大学生[[Creativity\|创造力]]表现的稳健促学效应（$g = 0.552, N = 20$），解析其具象认知锚点与迁移特征。
-> - Altshuller (1984) — TRIZ 理论奠基之作，系统阐明矛盾消除、理想度规律与 40 发明原理的算法体系。
-> - Morin et al. (2018) — 加拿大高校开展的长周期技术型发明工程训练准实验（$[[Follow-on Engagement|EG]] = 59 / CG = 59$），结合 [[Creative Engineering Design Assessment\|CEDA]] 测验检验学生工程设计创造力增益。
+> - Altshuller (1984) — TRIZ 理论开创性著作，系统阐明矛盾消除、理想度规律与 40 发明原理的算法体系。
+> - Morin et al. (2018) — 加拿大高校开展的长周期技术型发明工程训练准实验（$EG = 59 / CG = 59$），结合 [[Creative Engineering Design Assessment\|CEDA]] 测验检验学生工程设计创造力增益。
