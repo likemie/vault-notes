@@ -34,10 +34,10 @@ related_concepts:
   - "[[Peer Pressure]]"
   - "[[Employability]]"
   - "[[Lifelong Learning]]"
-  - "[[Academic Inbreeding]]"
   - "[[Epistemic Infrastructure]]"
   - "[[Geopolitics]]"
   - "[[State Educational Sovereignty]]"
+  - "[[Academic Inbreeding]]"
   - "[[Regimes of Truth]]"
   - "[[The Sublime]]"
   - "[[Neoliberalism]]"
@@ -92,13 +92,13 @@ related_arguments:
   - "[[Argument_Grek_2024_EERJ]]"
   - "[[Argument_Garcia_Garrido_2009_SpainEU]]"
   - "[[Argument_Chou_2017_PolSoc]]"
+  - "[[Argument_Demantowsky_Waldis_2014_HistoryEducation]]"
   - "[[Argument_Indrarajah_2026_NJCIE]]"
   - "[[Argument_Dang_2017_ORE]]"
-  - "[[Argument_Demantowsky_Waldis_2014_HistoryEducation]]"
 confidence: high
 status: active
 created: 2026-06-29
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 ---
@@ -167,7 +167,7 @@ updated: 2026-12-01
 > - **从单一政策协调向复合[[Epistemic Infrastructure|认识论基础设施]]演变** 摆脱了最初仅依赖单一政策文件的局限，深化演进为由标准（ESG）、注册机构（[[European Quality Assurance Register for Higher Education|EQAR]]）、微观高校注册库（[[European Tertiary Education Register|ETER]]）与质保数据库（[[Database of External Quality Assurance Results|DEQAR]]）构成的多行动者、多标尺认识论基础设施；质量保障从最初的技术核验工具转化为驱动博洛尼亚深化与全欧高教一体化的核心引擎。[[Argument_Grek_2024_EERJ|(Grek & Russell, 2024, pp. 216, 230–232)]]
 > - **激发高校的[[Geopolitics|地缘政治]]能动性** 实证研究确证，高校能在多层级权力网络中展现出卓越能动性，超越国家政策与地缘政治动荡被动承受者的传统角色，通过跨国联盟、共同学位及空间布局直接参与塑造高等教育地缘秩序。[[Argument_Yu_Xie_2025_JHE|(余婧然和谢爱磊, 2025, p. 11)]]
 > - **推动欧洲大陆传统体制行政现代化** 促使德、法、意等传统中央集权或讲座制国家打破繁琐终身文凭体系，推动课程大纲向强调就业能力（[[Employability]]）与学习产出的模块化转型。
-> - **随堂考核差异化接口在德国历史师资培养中的失灵** 在德国高校历史师资培养中，博洛尼亚进程确立的随堂过程性考核（*studienbegleitende Prüfungen*）本可为按学习状态实施个体化差异评价提供重要制度接口；但现实中的学业评价长期收缩在狭窄分数区间内，强烈偏向统一评定“良好”（*gut*）等级，不及格仅见于极端例外，既不奖赏积极投入，也难以清晰标示能力短板以激发改进。[[Argument_Demantowsky_Waldis_2014_HistoryEducation|(Demantowsky & Waldis, 2014, p. 112)]]
+> - **随堂考核差异化接口在德国历史师资培养中的失灵** 在德国高校历史师资培养中，博洛尼亚进程确立的随堂过程性考核（*studienbegleitende Prüfungen*）本可为按学习状态实施个体化差异评价提供重要制度接口；但现实中的学业评价长期收缩在狭窄分数区间内，强烈偏向统一评定“良好”（*gut*）等级，不及格仅见于极端例外，既不奖赏积极投入，也难以清晰标示能力短板以激发改进。[[Argument_Demantowsky_Waldis_2014_HistoryEducation|(Demantowsky & Waldis, 2014, p. 113)]]
 
 > [!effect-table]- 实施规模与跨国对标指标
 > <span class="fact-policy-eval-table-marker" aria-hidden="true"></span>
@@ -200,7 +200,7 @@ updated: 2026-12-01
 > >
 > > - **政界政绩修辞** 南欧等国政客与高校行政层频频将学制改革（如出台 4+1 或 3+2 新规）包装为对标欧洲空间、融入现代化的成功典范。
 > > - **南欧大学结构实证批判** [[José Luis García Garrido|何塞·路易斯·加西亚·加里多]]（[[José Luis García Garrido]]）指出，西班牙等国在立法上高唱博洛尼亚欧洲主义，但大学法案借自治之名将人事与财权下放给自治区，助长了地方孤立主义与严重的[[Academic Inbreeding|学术近亲繁殖]]（高达 95%，教师多由本校嫡系提拔，外地学者遭排斥）；新学制大纲助长了地方分割，且大学在软科[[Academic Ranking of World Universities|世界大学学术排名]]与[[Times Higher Education World University Rankings|泰晤士高等教育世界大学排名]]中表现低迷，博洛尼亚对标沦为掩盖质量危机的表面修辞。[[Argument_Garcia_Garrido_2009_SpainEU|(García Garrido, 2009, pp. 332–333)]]
-> > - **德国历史师资培养的评价趋同反差** [[Argument_Demantowsky_Waldis_2014_HistoryEducation|Demantowsky and Waldis (2014, p. 112)]] 观察到，博洛尼亚进程的随堂过程性考核原则在理论上有助于在师资培养阶段依学习状态实施差异化评价，但在德国高校历史师范现实评价中，成绩分布高度收窄并偏向统一的“良好”等级，未能实质打破教师能力均质化假定。
+> > - **德国历史师资培养的评价趋同反差** [[Argument_Demantowsky_Waldis_2014_HistoryEducation|Demantowsky and Waldis (2014, p. 113)]] 观察到，博洛尼亚进程的随堂过程性考核原则在理论上有助于在师资培养阶段依学习状态实施差异化评价，但在德国高校历史师范现实评价中，成绩分布高度收窄并偏向统一的“良好”等级，未能实质打破教师能力均质化假定。
 >
 > > [!axis] 知识欧洲修辞下的资本化操演与[[Regimes of Truth|真理体制]]重构
 > > 博洛尼亚进程是建设欧洲文化智识共同体的[[The Sublime|崇高]]方案，还是[[Neoliberalism|新自由主义]]重塑高教市场的工具？
@@ -269,4 +269,4 @@ updated: 2026-12-01
 > - [[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|Pasias and Roussakis (2009)]] — 从福柯权力-知识理论批判解构博洛尼亚进程如何作为知识欧洲支柱之一服务于经贸竞争与全景监控。
 > - [[Argument_Beech_2009_GlobalGarden|Beech (2009b)]] — 从跨国空间与[[Policy Borrowing|政策借用]]视角，剖析欧盟借助博洛尼亚进程等三重机制绕开辅助性原则推行趋同的逻辑。
 > - [[Argument_Grek_2024_EERJ|Grek and Russell (2024)]] — 论述欧洲高等教育质保如何超越政府间博洛尼亚进程并演进为复合认识论基础设施。
-> - [[Argument_Demantowsky_Waldis_2014_HistoryEducation|Demantowsky and Waldis (2014)]] — 以德国高校历史师资培养为例，说明博洛尼亚随堂考核接口虽具差异化评价潜力，却被“良好”等级均质化倾向所架空（p. 112）。
+> - [[Argument_Demantowsky_Waldis_2014_HistoryEducation|Demantowsky and Waldis (2014)]] — 以德国高校历史师资培养为例，说明博洛尼亚随堂考核接口虽具差异化评价潜力，却被“良好”等级均质化倾向所架空（p. 113）。

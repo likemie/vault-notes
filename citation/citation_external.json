@@ -30552,8 +30552,6 @@
     "脉泽与激光器, 1958": "脉泽与激光器, 1958",
     "自传 (1949)": "自传, 1949",
     "自传, 1949": "自传, 1949",
-    "舍恩 (1983)": "舍恩, 1983",
-    "舍恩, 1983": "舍恩, 1983",
     "舒茨 (1962)": "舒茨, 1962",
     "舒茨 (1967)": "舒茨, 1967",
     "舒茨, 1962": "舒茨, 1962",
@@ -207078,6 +207076,7 @@
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Reiss_Bernhard_2014_MathematicsEducation.md",
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_VonOlberg_2014_GeneralDidactics.md",
         "wiki/concepts/educational-policy-reform/Class Size.md",
+        "wiki/concepts/instruction-pedagogy/Subject Didactics.md",
         "wiki/methods/quantitative/Meta-analysis.md",
         "wiki/persons/germany/Tina Seidel.md",
         "wiki/theories/instruction-pedagogy/Process-Product Paradigm.md"
@@ -213885,7 +213884,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Demantowsky_Waldis_2014_HistoryEducation.md",
-        "wiki/concepts/instruction-pedagogy/History Didactics.md"
+        "wiki/concepts/instruction-pedagogy/History Didactics.md",
+        "wiki/concepts/instruction-pedagogy/Subject Didactics.md"
       ],
       "title": "Entwicklung bereichsspezifischen Wissens"
     },
@@ -253894,21 +253894,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Karp_Zamiska_2025_Technological_Republic/Argument_Karp_Zamiska_2025_Technological_Republic_Ch06.md"
-      ],
-      "title": ""
-    },
-    "舍恩, 1983": {
-      "aliases": [
-        "舍恩, 1983",
-        "舍恩 (1983)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "舍恩, 1983"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/persons/us/Donald A. Schön.md"
       ],
       "title": ""
     },

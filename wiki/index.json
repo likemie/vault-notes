@@ -13686,6 +13686,18 @@
     ]
   },
   {
+    "title": "Subject Didactics",
+    "type": "concept",
+    "path": "wiki/concepts/instruction-pedagogy/Subject Didactics.md",
+    "aliases": [
+      "学科教学论",
+      "专业教学论",
+      "Fachdidaktik",
+      "Fachdidaktiken",
+      "Subject-Specific Didactics"
+    ]
+  },
+  {
     "title": "Synectics",
     "type": "concept",
     "path": "wiki/concepts/instruction-pedagogy/Synectics.md",
