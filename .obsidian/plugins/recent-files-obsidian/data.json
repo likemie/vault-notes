@@ -5,6 +5,26 @@
       "path": "output/制度适配如何塑造教育科技人才/03-outline.md"
     },
     {
+      "basename": "01-evidence-map",
+      "path": "output/制度适配如何塑造教育科技人才/01-evidence-map.md"
+    },
+    {
+      "basename": "Argument_Koller_2014_WhatWorks",
+      "path": "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Koller_2014_WhatWorks.md"
+    },
+    {
+      "basename": "制度适配如何塑造教育科技人才",
+      "path": "output/制度适配如何塑造教育科技人才/制度适配如何塑造教育科技人才.md"
+    },
+    {
+      "basename": "Argument_Vavrus_2006_CICE",
+      "path": "wiki/arguments/journal-articles/Current Issues in Comparative Education/Argument_Vavrus_2006_CICE.md"
+    },
+    {
+      "basename": "Combined Weighting AHP-EWM",
+      "path": "wiki/methods/quantitative/Combined Weighting AHP-EWM.md"
+    },
+    {
       "basename": "Argument_Hammermeister_2002_Cambridge_Ch03",
       "path": "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch03.md"
     },
@@ -61,10 +81,6 @@
       "path": "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Brugelmann_2014_LocalPractice.md"
     },
     {
-      "basename": "Argument_Koller_2014_WhatWorks",
-      "path": "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Koller_2014_WhatWorks.md"
-    },
-    {
       "basename": "Argument_Terhart_2014_HolyGrail",
       "path": "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Terhart_2014_HolyGrail.md"
     },
@@ -103,10 +119,6 @@
     {
       "basename": "Science A New Golden Age 2026",
       "path": "wiki/facts/us/Science A New Golden Age 2026.md"
-    },
-    {
-      "basename": "Argument_Vavrus_2006_CICE",
-      "path": "wiki/arguments/journal-articles/Current Issues in Comparative Education/Argument_Vavrus_2006_CICE.md"
     },
     {
       "basename": "Argument_Silova_2009_EE",
@@ -185,20 +197,8 @@
       "path": "file:/Users/shaoyangwu/Downloads/# 数智时代的科研范式变革：智体科研的兴起与人文社会科学的未来.md"
     },
     {
-      "basename": "Combined Weighting AHP-EWM",
-      "path": "wiki/methods/quantitative/Combined Weighting AHP-EWM.md"
-    },
-    {
       "basename": "Combinatorial Novelty Measurement",
       "path": "wiki/methods/quantitative/Combinatorial Novelty Measurement.md"
-    },
-    {
-      "basename": "02 康德",
-      "path": "output/美学翻译/Hammermeister_2002_Cambridge_英汉对照/02 康德.md"
-    },
-    {
-      "basename": "同一本书不同版本",
-      "path": "file:/Users/shaoyangwu/Documents/zhangyue/docs/同一本书不同版本.md"
     }
   ],
   "omittedPaths": [],
