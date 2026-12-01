@@ -37,7 +37,6 @@ related_concepts:
   - "[[Metascience]]"
   - "[[PICO Framework]]"
   - "[[Commensuration]]"
-  - "[[Alienation]]"
   - "[[Reliability]]"
   - "[[Primary and Secondary Documents]]"
   - "[[Zone of Desired Effects]]"
@@ -69,6 +68,7 @@ related_arguments:
   - "[[Argument_Wecker_2016_ZfE]]"
   - "[[Argument_Golovchin_2019_ESC]]"
   - "[[Argument_Reiss_Bernhard_2014_MathematicsEducation]]"
+  - "[[Argument_Demantowsky_Waldis_2014_HistoryEducation]]"
   - "[[Argument_Johnson_2023_CritEduc]]"
 confidence: medium
 status: active
@@ -872,7 +872,8 @@ updated: 2026-12-01
 > - [[Argument_Wecker_2016_ZfE|Wecker et al. (2016)]] — 推导[[Fixed-Effect Model|固定效应]]二阶元分析数学等价性公理，揭示数据库在[[Standard Error|标准误]]与标准差混淆、测度直接[[Commensuration|通约]]及初级研究重复加权上的统计学失范。
 > - [[Argument_Golovchin_2019_ESC|Golovchin (2019)]] — 运用变差系数检验（$V_\sigma = 56.87\%$）证实数据库各维度效应量呈极端离散分布，评估其作为教育决策基准的统计稳健性局限。
 > - [[Argument_Reiss_Bernhard_2014_MathematicsEducation|Reiss and Bernhard (2014)]] — 以数学问题解决为例拆解数据库关键词聚合与算术平均对不同概念及深浅效应的掩盖机制（pp. 93–96）。
-> - [[Argument_Johnson_2023_CritEduc|Johnson and Janzen (2023)]] — 系统批判 Meta-X 的均值稀释效应、缺乏文献淘汰机制及课堂非人化研发实验室[[Alienation|异化]]。
+> - [[Argument_Demantowsky_Waldis_2014_HistoryEducation|Demantowsky and Waldis (2014)]] — 重排教学领域 27 项 $d \ge 0.40$ 因素，揭示 50,000 项原始研究集中于 1985 至 2000 年（早于学科教学论实证兴起）导致实质学科质量指标空白（pp. 105–108）。
+> - [[Argument_Johnson_2023_CritEduc|Johnson and Janzen (2023)]] — 系统批判 Meta-X 的均值稀释效应、缺乏文献淘汰机制及课堂非人化研发实验室导向。
 
 ---
 
@@ -896,6 +897,7 @@ updated: 2026-12-01
 > [!method-limits] 方法学与使用局限
 > - **访问限制与复现壁垒** 完整底层字段数据库不公开，仅限合作机构[[Research Utilization|研究使用]]，阻碍独立复现与[[Metascience|元科学]]检验；公开出版物与网站提供的汇总数据不包含细粒度原始提取字段。
 > - **效应量口径[[Heterogeneity|异质性]]** 数据库汇聚来自不同方法学规范下编制的元分析，各研究在效应量计算模型（[[Fixed-Effect Model|固定效应]] vs [[Random-Effects Model|随机效应]]）、样本纳入标准和测量工具的选取上存在实质性差异，限制了跨主题直接比较的效度。
+> - **数据年代窗口滞后与学科性空白** 底层 50,000 项原始研究大多完成于 1985 至 2000 年之间，早于各学科教学论课堂实证研究的集中兴起；即使放宽标准重排教学领域 27 项 $d \ge 0.40$ 高效应因素（15 项一般教学质量特征与 12 项潜在学科性特征），内容连贯性、认知深度与典范性等实质学科指标仍然缺席（[[Argument_Demantowsky_Waldis_2014_HistoryEducation|Demantowsky & Waldis, 2014, pp. 105–108]]）。
 
 ---
 
@@ -915,8 +917,8 @@ updated: 2026-12-01
 >
 > | 条目 | 类型 | 关联维度与知识脉络 |
 > |:-----|:-----|:-------------------|
-> | [[Visible Learning]] | Concept | 以 Meta-X 数据库为核心实证基石构建的教育有效性框架与 $d = 0.40$ 基准理论。 |
-> | [[John Hattie]] | Person | 数据库创建者与主持者，《可见的学习》系列著作撰写者与跨国推广核心行动者。 |
-> | [[Visible Learning Branding and Global Influences]] | Fact | 数据库依托的商业授权生态、品牌化运作与跨国政策渗透历程。 |
-> | [[Meta-meta-analysis]] | Method | 以 Meta-X 等[[Meta-analysis\|元分析]]汇聚数据库为主要数据来源的二阶定量合成方法学。 |
-> | [[Automated Data Extraction]] | Method | 以 Meta-X 数据库[[Random Sampling\|随机抽样]]样本为核心评测平台的 AI 辅助与自动化数据提取研究。 |
+> | [[Visible Learning]] | 概念 | 以 Meta-X 数据库为核心实证基石构建的教育有效性框架与 $d = 0.40$ 基准理论。 |
+> | [[Meta-meta-analysis]] | 方法 | 以 Meta-X 等[[Meta-analysis\|元分析]]汇聚数据库为主要数据来源的二阶定量合成方法学。 |
+> | [[Automated Data Extraction]] | 方法 | 以 Meta-X 数据库[[Random Sampling\|随机抽样]]样本为核心评测平台的 AI 辅助与自动化数据提取研究。 |
+> | [[John Hattie]] | 人物 | 数据库创建者与主持者，《可见的学习》系列著作撰写者与跨国推广核心行动者。 |
+> | [[Visible Learning Branding and Global Influences]] | 事实 | 数据库依托的商业授权生态、品牌化运作与跨国政策渗透历程。 |

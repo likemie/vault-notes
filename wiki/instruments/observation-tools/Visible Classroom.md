@@ -6,7 +6,7 @@ aliases:
 summary: "由墨尔本大学与 Ai-Media 联合研发的课堂移动端语音即时转录与自动编码系统，3 秒内生成言语记录并反馈师生互动指标，用于诊断教师课堂知觉盲区"
 type: instrument
 instrument_type: observation-tool
-instrument_related_count: 14
+instrument_related_count: 15
 instrument_related_level: 1
 instrument_related_stars: "⭐"
 instrument_related_color: "#cffafe"
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Success Criteria]]"
   - "[[Captions and Subtitles]]"
   - "[[Teacher Clarity]]"
+  - "[[Visible Learning]]"
 related_theories: []
 related_methods:
   - "[[Transcription in Qualitative Research]]"
@@ -160,3 +161,28 @@ updated: 2026-12-01
 
 > [!warning] 工具商业化运作与制度边界
 > 政策与财务档案追踪显示，Visible Classroom 于 2013–2015 年间由墨尔本大学研究团队与商业转录机构 Ai-Media 合作推出，面向学校与教师以收费服务形式提供课堂录音反馈，构成了[[John Hattie|哈蒂]]学术出版、咨询培训与教育软件产品商业整合的关键一环（[[Argument_ONeill_2016_Report|O'Neill et al., 2016, pp. 67–69]]）。此外，英国发展性试点期间主要采用人工转写编码且学生原声未进入文本，尚未检验对学生学业成绩的直接因果效应（[[Argument_Skipp_Tanner_2015_EEF|Skipp & Tanner, 2015, pp. 6, 35]]）。
+
+---
+
+> [!entry-map] 相关条目网络
+>
+> | 条目 | 类型 | 关系 |
+> |---|---|---|
+> | [[Visible Learning]] | 概念 | 课堂话语转录与实时反馈系统所服务的母理论框架。 |
+> | [[Learning Intentions]] | 概念 | 观察编码表 A1 第 16 项聚焦测量的课堂教学目标公开表述维。 |
+> | [[Success Criteria]] | 概念 | 观察编码表 A1 第 16 项配套监测的预期学习结果标准。 |
+> | [[Teacher Clarity]] | 概念 | 课后学生问卷与编码工具直接追踪的核心教学清晰度指标。 |
+> | [[Captions and Subtitles]] | 概念 | 系统实时生成课堂言语字幕并对质量作五星评价的技术构念。 |
+> | [[Transcription in Qualitative Research]] | 方法 | 支撑人工转写编码与 3 秒极速语音转文字的核心记录方法。 |
+> | [[Implementation and Process Evaluation]] | 方法 | [[Education Endowment Foundation\|EEF]] 英国试点采用的独立过程评估框架。 |
+> | [[Randomised Controlled Trials]] | 方法 | 英国评估阶段拟采用的结果验证试验设计路径。 |
+> | [[John Hattie]] | 人物 | 工具主要开发者、墨尔本大学研究负责人与商业产品整合主导者。 |
+> | [[Education Endowment Foundation]] | 事实 | 资助英国 10 所小学发展性试点与后续评估的机构。 |
+> | [[Visible Learning Branding and Global Influences]] | 事实 | 汇聚 Visible Classroom 等商业产品线全球扩张的总事实条目。 |
+
+---
+
+> [!evidence-grid-a] 相关研究索引
+> - [[Argument_Skipp_Tanner_2015_EEF|Skipp and Tanner (2015)]] — 开展 10 所小学 36 名教师的发展性试点过程评估，建立 16 项教学实践编码准则并说明未检验学业成绩因果效应（pp. 6–12, 29–35）。
+> - [[Argument_Knudsen_2017_NordSTEP|Knudsen (2017)]] — 基于 7,000 至 8,000 名教师移动端实测数据，揭示教师自估发言 20%–30% 与系统实测 70%–80% 之间的知觉偏差（p. 258）。
+> - [[Argument_ONeill_2016_Report|O'Neill et al. (2016)]] — 披露墨尔本大学与 Ai-Media 于 2013–2015 年联合推出 Visible Classroom 的付费模式及政商商业整合背景（pp. 67–69）。

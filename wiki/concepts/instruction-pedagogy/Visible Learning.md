@@ -504,9 +504,9 @@ updated: 2026-12-01
 > | **核心理论与教学论** | [[Success Criteria]] | 概念 | 显性成功标准；维护分阶成就阶梯、评价标准共享与学生自我调节评价机制。 |
 > | **因子交互与榜单纠偏** | [[Effective Factor Bundle]] | 概念 | 强效因子束；维护德语教学论对孤立单因素排位误读的纠偏与多因子协同增效机制。 |
 > | **效应量视觉修辞** | [[Barometer of Achievement]] | 概念 | 效应量气压计视觉修辞；维护半圆形仪表盘、四象限区间划分、[[Assessment Tools for Teaching and Learning\|asTTle]] 图示渊源与视觉修辞批判。 |
-> | **外部学理批判总揽** | [[Critiques of Visible Learning]] | 概念 | 外部学理批评全景枢纽；承接二阶元分析算法、欧陆教学论、新泰勒制及[[Ideology Critique\|意识形态批判]]，下辖细分批评子矩阵。 |
+> | **外部学理批判总揽** | [[Critiques of Visible Learning]] | 概念 | 外部学理批评全景枢纽；承接二阶元分析算法、欧陆及德语一般教学论（如 `Terhart (2014)` 编著）、新泰勒制与[[Ideology Critique\|意识形态批判]]，下辖细分批评子矩阵。 |
 > | **实证[[Data Infrastructure\|数据基础设施]]** | [[Visible Learning Meta-X]] | 事实 / 项目 | 底层数据库；承接 2,100+ 项一阶元分析收录、因素层加权计算口径及自动化提取质控。 |
-> | **商业化与全球政策扩散** | [[Visible Learning Branding and Global Influences]] | 事实 / 事件 | 全球商业化与跨国政策总枢纽；收口 VLplus 专营培训、考文收购、高额版税追踪与跨国采纳（下辖 [[Hattie på dansk]]、[[Visible Learning in Sweden]]、[[Russian Translation of Visible Learning]] 及 [[Visible Classroom]] 商业产品线）。 |
+> | **商业化与全球政策扩散** | [[Visible Learning Branding and Global Influences]] | 事实 / 事件 | 全球商业化与跨国政策总枢纽；收口 VLplus 专营培训、考文收购、高额版税追踪与德国、北欧及俄语区跨国采纳（下辖 [[Hattie på dansk]]、[[Visible Learning in Sweden]]、[[Russian Translation of Visible Learning]] 与作为测量工具的 [[Visible Classroom]] 商业产品线）。 |
 > | **核心人物** | [[John Hattie]] | 人物 | 理论开创者与首席研究员；承接学者生平、学术转向、机构任职及学术声誉变迁。 |
 
 ---
