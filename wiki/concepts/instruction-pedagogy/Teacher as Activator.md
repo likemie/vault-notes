@@ -39,7 +39,6 @@ related_concepts:
   - "[[Individualised Instruction]]"
   - "[[Epistemology]]"
   - "[[Paradigm]]"
-  - "[[International Education]]"
   - "[[Cooperative Learning]]"
   - "[[Lecturing]]"
   - "[[Placemat]]"
@@ -47,9 +46,9 @@ related_concepts:
   - "[[Discourse]]"
   - "[[Progressive Education]]"
   - "[[Feedback]]"
+  - "[[Academic Achievement]]"
   - "[[Think-Pair-Share]]"
   - "[[Constructivist Instruction]]"
-  - "[[Document]]"
 related_theories:
   - "[[Radical Constructivism]]"
   - "[[Creative Problem Solving]]"
@@ -66,12 +65,11 @@ related_arguments:
   - "[[Argument_Hattie_2005_ACER]]"
   - "[[Argument_Kremers_2014_CooperativeLearning]]"
   - "[[Argument_Terhart_2011_JCS]]"
+  - "[[Argument_VonOlberg_2014_GeneralDidactics]]"
 confidence: high
 status: active
 created: 2026-11-24
-updated: 2026-11-29
----
-
+updated: 2026-12-01
 ---
 
 > [!def] Teacher as Activator
@@ -82,7 +80,7 @@ updated: 2026-11-29
 > - **用途** 帮助研究者透视[[Direct Instruction|直接教学]]与探究教学的实证成效差异，纠正[[Constructivist Paradigm|建构主义]]对教师主导角色的边缘化偏向。
 > - **边界** 聚焦微观课堂教学行为的效能差异，不代表传统威权式单向灌输，亦不否定学生自主建构认知的必要性。
 
-> [!citation-card|notitle] 关键表述
+> [!citation-card] 特哈特论激活者与促进者教师角色的效应量分野
 > 哈蒂区分了教师作为激活者与作为促进者的两种截然不同的行为取向。德译本将其转译为挑战者（Herausforderer），旨在凸显主动发起认知冲突并提供支架的专业能动性。实证数据表明，排名前列的高效教学策略几乎全部属于激活者范畴。[[Argument_Terhart_2014_HolyGrail|(Terhart, 2014, pp. 18–19)]]
 >
 > *“Hattie models the role of the teacher as an activator rather than a facilitator. The activator role shows substantially higher effect sizes across multiple meta-analyses than the passive facilitator approach.”*
@@ -125,7 +123,7 @@ updated: 2026-11-29
 > **认知理论与教学法的范畴厘清** 澄清建构主义属于说明人类如何理解世界的[[Epistemology|认识论]][[Paradigm|范式]]，不可直接推导为降低教学干预密度的行动指南。
 
 > [!claim] Terhart, E.
-> **建构主义认识论与直接教学的内在兼容** 针对[[International Education|国际教育]]界借建构主义之名推行教师边缘化与课堂放任的思潮，特哈特引述哈蒂论断指出，学习在心智本质上确实是主动建构的，然而这种内在建构恰恰需要结构严整的外在讲授、概念支架与即时反馈作为催化条件。将建构主义误读为教师退隐的放任教学，混淆了心理学习机制与学校教学工程的逻辑界限。[[Argument_Terhart_2014_HolyGrail|(Terhart, 2014, p. 20)]]
+> **建构主义认识论与直接教学的内在兼容** 针对国际教育学界借建构主义之名推行教师边缘化与课堂放任的思潮，特哈特引述哈蒂论断指出，学习在心智本质上确实是主动建构的，然而这种内在建构恰恰需要结构严整的外在讲授、概念支架与即时反馈作为催化条件。将建构主义误读为教师退隐的放任教学，混淆了心理学习机制与学校教学工程的逻辑界限。[[Argument_Terhart_2014_HolyGrail|(Terhart, 2014, p. 20)]]
 
 ---
 
@@ -153,13 +151,13 @@ updated: 2026-11-29
 
 ---
 
-> [!debates|notitle] 学术争议
+> [!debates] 学术争议
 >
 > > [!axis] 教学法范式纠偏 vs 教师中心威权复辟
 > > 围绕激活型教师模型究竟属于对有效教学经验法则的科学总结，还是对[[Progressive Education|进步主义教育]]民主成果的技术官僚倒退展开论战。
 > >
 > > - **John Hattie（2009, 2013）** 主张元分析证据客观表明显性直接教学具有最高效能，激活型教师是打破学业失败宿命、确保教育公平的最有力路径。[[Argument_Hattie_2005_ACER|(Hattie, 2005, pp. 14–16)]]
-> > - **Ewald [[Argument_Terhart_2014_HolyGrail|Terhart (2014)]]** 肯定该模型对放任式伪建构主义的清算作用，但指出这一模型将教学牢牢锚定在教师主导视界内，存在强化微观行为规训的技术主义风险。[[Argument_Terhart_2014_HolyGrail|(Terhart, 2014, pp. 22–23)]]
+> > - **[[Argument_Terhart_2014_HolyGrail|Terhart (2014)]]** 肯定该模型对放任式伪建构主义的清算作用，但指出这一模型将教学牢牢锚定在教师主导视界内，存在强化微观行为规训的技术主义风险。[[Argument_Terhart_2014_HolyGrail|(Terhart, 2014, pp. 22–23)]]
 
 > [!warning|limits] 适用局限
 > 激活型教师模型所依托的效应量数据主要来自标准化测验能够度量的认知与技能目标；在培养学生批判性反思意识、审美情趣以及面对不确定情境的[[Creative Problem Solving|创造性问题解决]]方面，高密度结构化指导的解释力存在显著边界（[[Argument_Terhart_2014_HolyGrail|Terhart, 2014, p. 21]]）。
@@ -191,7 +189,7 @@ updated: 2026-11-29
 > | [[Constructivist Instruction]] | 概念 | 激活型教师批判并予以纠偏的对立教学论立场。 |
 > | [[Process-Product Paradigm]] | 理论 | 支撑激活型教师有效性测量的实证研究方法论范式。 |
 > | [[John Hattie]] | 人物 | 概念提出者，首倡可见学习与激活者教师模型。 |
-> | [[Ewald Terhart]] | 人物 | 德语普通教学论学者，对激活者模型开展系统[[Document\|文献]]审计与概念史辨析。 |
+> | [[Ewald Terhart]] | 人物 | 德语普通教学论学者，对激活者模型开展系统文献审计与概念史辨析。 |
 
 ---
 

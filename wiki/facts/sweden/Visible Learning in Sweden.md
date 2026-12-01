@@ -42,9 +42,7 @@ related_arguments:
 confidence: medium
 status: active
 created: '2026-05-20'
-updated: 2026-11-25
----
-
+updated: 2026-12-01
 ---
 
 > [!claim] 核心定性

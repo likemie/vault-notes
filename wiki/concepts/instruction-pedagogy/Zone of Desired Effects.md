@@ -87,10 +87,10 @@ related_arguments:
   - "[[Argument_Hattie_2005_ACER]]"
   - "[[Argument_Eacott_2017_SLM]]"
   - "[[Argument_Higgins_2016_ROE]]"
+  - "[[Argument_Terhart_2014_HolyGrail]]"
   - "[[Argument_Koller_2014_WhatWorks]]"
   - "[[Argument_Reiss_Bernhard_2014_MathematicsEducation]]"
   - "[[Argument_Kalmendal_2025_PsyArXiv]]"
-  - "[[Argument_Terhart_2014_HolyGrail]]"
   - "[[Argument_Brugelmann_2014_LocalPractice]]"
   - "[[Argument_Golovchin_2019_ESC]]"
   - "[[Argument_Terhart_2011_JCS]]"
@@ -98,9 +98,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-10-16"
-updated: 2026-11-28
----
-
+updated: 2026-12-01
 ---
 
 > [!def] Zone of Desired Effects
@@ -208,7 +206,7 @@ updated: 2026-11-28
 > [!contrast-table] 围绕期望效应区形成的命题归纳
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
-> | **统计基准虚假性质疑** | $d=0.40$ 是无权算术均值的机械产物，缺乏比率尺度与物理基准，随变量扩充而漂移 | [[Meta-meta-analysis\|二阶元分析]]方法论反思、教育测量理论评估 | Johnson & Janzen; Simpson; Berger |
+> | **统计基准虚假性质疑** | $d=0.40$ 是无权算术均值的机械产物，缺乏比率尺度与物理基准，随变量扩充而漂移 | [[Meta-meta-analysis\|二阶元分析]]方法论反思、教育测量理论评估 | Johnson & Janzen; Simpson; Bergeron & Rivard |
 > | **实践异质性掩盖批判** | 单一截断值抹杀了小学与高中的关键学段差异，导致政策制定全盘误判 | 宏观教育政策分析、课程与作业政策制定、班级编制预算评估 | Johnson & Janzen |
 > | **叙事修辞与决策扭曲** | 截断值纯属讲故事门槛，背离阿司匹林等临床低效应高价值常识并诱发异质拼贴 | [[Evidence-Based Education\|循证教育]]决策审查、[[Cost-Benefit Analysis\|成本效益分析]]、元分析[[Construct Validity\|构念效度]]检验 | Nielsen & Klitmøller; Snook et al. |
 > | **数理虚增与基准颠倒批判** | $r=0.196$（仅解释 3.85% 方差）即可虚增至 $d=0.40$；基准反转将低效干预直接逆转为有害因素 | [[Effect Size Conversion\|效应量换算]]边界审计、二阶元综合因果效度检验、教育政策优先级审查 | Bergeron & Rivard |
@@ -220,7 +218,7 @@ updated: 2026-11-28
 > - **1992–2005 年 — 通用连续体与关节点正式确立** [[John Hattie|哈蒂]]早于 1992 年汇总 134 项元分析提出以标准差为单位的“通用连续体”（均值 0.40，标准差 0.13；[[Argument_Higgins_2016_ROE|Higgins, 2016]]），并于 [[Argument_Hattie_2005_ACER|Hattie (2005)]] ACER 报告首次正式阐发以 $d=0.40$ 关节点评估“相对有效性”的系统模型。
 > - **2009 年 — 铰接点创立与期望效应区定型** [[John Hattie]] 出版《[[Visible Learning|可见的学习]]》，综合 800 余项[[Meta-analysis|元分析]]，正式提出以 $d=0.40$ 为界的期望效应区，将其界定为值得在学校推广的高效教学标准。
 > - **2010–2018 年 — 商业化普及与治理工具化** 伴随 [[Cognition Education|认知教育]]与[[Corwin Press|考文出版社]]运营的 [[Visible Learning Branding and Global Influences|Visible Learningplus]] 项目，期望效应区与[[Barometer of Achievement|成就气压计]]被打包为全球校长认证培训与校本 ROI 审计的标准化评级工具（[[Argument_Eacott_2017_SLM|Eacott, 2017]]）。
-> - **2014–2015 年 — 德语区“合成人工制品”批判与哈蒂学段校准** [[Ewald Terhart|特哈特]]（2014）系统评述德语区对 $d=0.40$ 铰接点的审视，批评其为“合成人工制品”；克勒（[[Argument_Koller_2014_WhatWorks|Köller, 2014]]）结合德国常模予以有限辩护，赖斯与伯恩哈德（[[Argument_Reiss_Bernhard_2014_MathematicsEducation|Reiss & Bernhard, 2014]]）揭示数学问题双因子横跨阈值的编码假象；[[Argument_Hattie_2015_Paideia|Hattie (2015b)]] 在 *Paideia* 专刊改称 0.40 仅是谈话起点并区分小学与中学年增幅。
+> - **2014–2015 年 — 德语区“合成人工制品”批判与哈蒂学段校准** [[Ewald Terhart|特哈特]]（[[Argument_Terhart_2014_HolyGrail|Terhart, 2014]]）系统评述德语区对 $d=0.40$ 铰接点的审视，批评其为“合成人工制品”；克勒（[[Argument_Koller_2014_WhatWorks|Köller, 2014]]）结合德国常模予以有限辩护，赖斯与伯恩哈德（[[Argument_Reiss_Bernhard_2014_MathematicsEducation|Reiss & Bernhard, 2014]]）揭示数学问题双因子横跨阈值的编码假象；[[Argument_Hattie_2015_Paideia|Hattie (2015b)]] 在 *Paideia* 专刊改称 0.40 仅是谈话起点并区分小学与中学年增幅。
 > - **2017–2025 年 — 统计学、批判实在论与全库审计合围** [[Argument_Simpson_2017_JEdPolicy|Simpson (2017)]]、[[Argument_Wrigley_2018_BERJ|Wrigley (2018)]] 与 [[Argument_Bergeron_2017_MJE|Bergeron and Rivard (2017)]] 分别从设计操控自由度、时长年龄递减、非比率尺度与简单平均漏洞拆解阈值合法性；[[Argument_Kalmendal_2025_PsyArXiv|Kalmendal et al. (2025)]] 开展全库预注册元科学审计，动摇了底层数据链完整性。
 
 ---

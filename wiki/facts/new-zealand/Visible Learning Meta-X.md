@@ -10,9 +10,9 @@ subtype: program
 region: new-zealand
 fact_region: "new-zealand"
 fact_kind: "program"
-fact_related_count: 40
-fact_related_level: 4
-fact_related_stars: "💎⭐"
+fact_related_count: 39
+fact_related_level: 3
+fact_related_stars: "💎"
 fact_related_color: "#ede9fe"
 period: "2008–至今"
 initiator_organization: "[[John Hattie]]"
@@ -28,23 +28,20 @@ related_concepts:
   - "[[Visible Learning]]"
   - "[[Academic Achievement]]"
   - "[[Research Utilization]]"
-  - "[[Document]]"
   - "[[School Leadership]]"
   - "[[Class Size]]"
   - "[[Technology Infusion]]"
   - "[[Heterogeneity]]"
   - "[[Automated Data Extraction]]"
-  - "[[General Purpose Technology]]"
   - "[[Paradigm]]"
   - "[[Metascience]]"
   - "[[PICO Framework]]"
   - "[[Commensuration]]"
-  - "[[Variable]]"
-  - "[[Publication Bias]]"
   - "[[Alienation]]"
   - "[[Reliability]]"
   - "[[Primary and Secondary Documents]]"
   - "[[Zone of Desired Effects]]"
+  - "[[Variable]]"
   - "[[Corporate R&D Labs]]"
 related_theories: []
 related_methods:
@@ -70,11 +67,13 @@ related_arguments:
   - "[[Argument_Jansen_2026_EPR]]"
   - "[[Argument_Kalmendal_2025_PsyArXiv]]"
   - "[[Argument_Wecker_2016_ZfE]]"
+  - "[[Argument_Golovchin_2019_ESC]]"
+  - "[[Argument_Reiss_Bernhard_2014_MathematicsEducation]]"
   - "[[Argument_Johnson_2023_CritEduc]]"
 confidence: medium
 status: active
 created: 2026-09-18
-updated: 2026-11-29
+updated: 2026-12-01
 ---
 
 > [!program-context] 项目背景
@@ -91,9 +90,9 @@ updated: 2026-11-29
 
 > [!feature] 数据库核心特征
 > - **收录规模** 截至 2026 年，已收录超过 2,100 项涉及学生[[Academic Achievement|学业成就]]的教育一阶[[Meta-analysis|元分析]]，是目前同类研究基础设施中规模最大的。[[Argument_Jansen_2026_EPR|(Jansen et al., 2026, pp. 1–2)]]
-> - **核心字段** 每项元分析均记录综合[[Effect Size|效应量]]（Cohen's $d$ 或 Hedges' $g$）、贡献研究篇数（$k$）、参与者总人数（$N$），并对教育干预进行主题分类与来源[[Document|文献]]标注。
+> - **核心字段** 每项元分析均记录综合[[Effect Size|效应量]]（Cohen's $d$ 或 Hedges' $g$）、贡献研究篇数（$k$）、参与者总人数（$N$），并对教育干预进行主题分类与来源文献标注。
 > - **覆盖主题** 跨越课程内容、教学方式、反馈机制、教师专业发展、[[School Leadership|学校领导]]、[[Class Size|班级规模]]、家庭参与、[[Technology Infusion|技术整合]]等数百个教育影响因素分类。
-> - **访问形式** 数据库通过官方在线平台 [Visible Learning Meta-X](https://www.visiblelearningmetax.com/) 提供公开检索交互图谱，并由 [[Corwin Press|Corwin]] [[Visible Learning]] Plus 平台向研究伙伴机构提供合作访问；底层全量字段限于学术合作与[[Research Utilization|研究使用]]。
+> - **访问形式** 数据库通过官方在线平台 [Visible Learning Meta-X](https://www.visiblelearningmetax.com/) 提供公开检索交互图谱，并由 [[Corwin Press|Corwin]] [[Visible Learning Branding and Global Influences|Visible Learning Plus]] 平台向研究伙伴机构提供合作访问；底层全量字段限于学术合作与[[Research Utilization|研究使用]]。
 
 > [!index-table] 数据库关键统计量说明
 > | 字段 | 定义 | 提取规范要点 |
@@ -121,9 +120,8 @@ updated: 2026-11-29
 
 ---
 
-## 领域汇总及其局限
-
-《[[Visible Learning|可见的学习]]》先把影响因素归入领域，再以领域内的平均[[Effect Size|效应量]]代表该领域对[[Academic Achievement|学业成就]]的影响。
+> [!note] 领域汇总及其局限
+> 《[[Visible Learning|可见的学习]]》先把影响因素归入领域，再以领域内的平均[[Effect Size|效应量]]代表该领域对[[Academic Achievement|学业成就]]的影响。MetaX 现行分类扩展为 9 个领域、43 个子领域，以下用 2026 年 10 月采集的 MetaX 数据按同一做法重算，并列出两种平均方式与离散程度。
 
 > [!metax-chips] 《可见的学习》（2009）六个领域的平均效应量（[[Argument_Terhart_2011_JCS|Terhart, 2011, p. 428]]）
 > - 教师 **0.49**
@@ -132,8 +130,6 @@ updated: 2026-11-29
 > - 学生 **0.40**
 > - 家庭 **0.31**
 > - 学校 **0.23**
-
-MetaX 现行分类扩展为 9 个领域、43 个子领域。下表用 2026 年 10 月采集的 MetaX 数据按同一做法重算，并列出两种平均方式与离散程度，便于看出领域均值掩盖了什么。
 
 > [!metax-domain] 九个领域（按因素等权平均降序）
 > | dom | n | ma | dm | dw | med | sd | rng | neg |
@@ -861,7 +857,7 @@ MetaX 现行分类扩展为 9 个领域、43 个子领域。下表用 2026 年 1
 > [!dev-timeline] 数据库发展历程
 > - **2009 — 初版发布** [[John Hattie|哈蒂]]出版《[[Visible Learning|可见的学习]]》，首次系统汇聚 800+ 项[[Meta-analysis|元分析]]，确立 $d = 0.40$ 关节点基准，数据库以附录与工作文件形式伴随出版物发布。
 > - **2012 — 教师版扩展** 出版《教师可见的学习》（*Visible Learning for Teachers*），进一步扩充至 900+ 项元分析，强化教学实践导向。
-> - **2015 至 2023 — 持续滚动更新** 数据库随哈蒂团队的持续[[Document|文献]]监测同步更新，元分析数量稳步增长，主题分类体系随证据积累调整精化；至 2023 年前后已超过 2,100 项。[[Argument_Jansen_2026_EPR|(Jansen et al., 2026, p. 7)]]
+> - **2015 至 2023 — 持续滚动更新** 数据库随哈蒂团队的持续文献监测同步更新，元分析数量稳步增长，主题分类体系随证据积累调整精化；至 2023 年前后已超过 2,100 项。[[Argument_Jansen_2026_EPR|(Jansen et al., 2026, p. 7)]]
 > - **2024 至今 — [[Meta-meta-analysis|二阶元分析]]研究平台** Meta-X 数据库逐步成为国际研究团队开展二阶元分析与[[Automated Data Extraction|自动化数据提取]]方法学研究的标准测试平台，[[Argument_Jansen_2026_EPR|Jansen et al. (2026)]] 即以其[[Random Sampling|随机抽样]]的 156 项元分析开展大语言模型（Large Language Models, LLMs）数据提取准确性评估。
 
 ---

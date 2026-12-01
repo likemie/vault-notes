@@ -8,7 +8,7 @@ aliases:
 summary: "教师与学生在教学活动前共同明确的核心认知理解与概念迁移目标；但在新泰勒主义问责与循证政策规训下，原本指向深层认知建构的学习意图容易异化为形式主义的白板打卡与管理监控指标。"
 type: concept
 domain: "curriculum"
-related_count: 45
+related_count: 44
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -24,10 +24,11 @@ related_concepts:
   - "[[Instructional Design]]"
   - "[[Success Criteria]]"
   - "[[Causality]]"
+  - "[[Visible Learning]]"
+  - "[[Performativity]]"
   - "[[Learning Progression]]"
   - "[[Metacognition]]"
   - "[[Formative Assessment]]"
-  - "[[Performativity]]"
   - "[[Neoliberalism]]"
   - "[[Teacher Professional Agency]]"
   - "[[Neo-Taylorism]]"
@@ -45,11 +46,9 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Academic Achievement]]"
   - "[[Self-control]]"
-  - "[[Visible Learning]]"
-  - "[[The Sublime]]"
-  - "[[Critical Pedagogy]]"
   - "[[Disciplina and Doctrina]]"
   - "[[Positivism]]"
+  - "[[Critical Pedagogy]]"
 related_theories:
   - "[[Behaviorism]]"
   - "[[Phenomenology]]"
@@ -74,9 +73,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-16
-updated: 2026-11-28
----
-
+updated: 2026-12-01
 ---
 
 > [!def] Learning Intentions
@@ -92,6 +89,16 @@ updated: 2026-11-28
 > - **不等于[[Behaviorism|行为主义]]操作目标（Behavioral Objectives）** 行为目标通常将学习还原为可观察的外在肢体或机械动作（如“列举三条要点”）；学习意图聚焦于高阶认知图式的建构、[[Causality|因果关系]]的推导与概念迁移。
 > - **不等于课堂活动指令（Activity Instructions）** 活动指令告诉学生“翻开课本第 20 页完成填空”；学习意图阐明“通过该填空任务理解供求变动如何影响价格机制”。
 > - **不等于行政督导的打卡板书** 教学情境中的学习意图应当是动态生成、师生共享的认知契约，而非管理者在上课铃响前强行核验的白板静态标语。
+
+> [!citation-card] [[John Hattie|哈蒂]]论学习意图与任务形式主义的脱节
+> 观察表明，绝大多数学生在进入课堂任务时并不清楚活动背后的实质认知目的，普遍将写得长、字迹整洁、拼写正确等外在形式误当作优秀的标志。唯有清晰阐明学习意图与[[Success Criteria|成功标准]]，才能使学生理解知识深层的因果机制与结构关系，克服做完活动却未发生学习的盲区。[[Argument_Hattie_2005_ACER|(Hattie, 2005, p. 17)]]
+>
+> *Students need to know the learning intentions and the success criteria of the tasks... Too often students think that completing the activity or writing neatly is the goal, rather than understanding the underlying concepts and causal relationships.*
+
+> [!citation-card] 约翰逊与詹岑论学习意图沦为白板打卡与形式主义表演
+> 在澳大利亚部分推行了基于《[[Visible Learning|可见的学习]]》的高影响教学策略（[[Victorian HITS and Literacy Toolkit|HITS]]）的学区中，教师被迫卷入极其肤浅的[[Performativity|表演性]]技术操作，例如在上课前必须在白板上端正写出当堂课程的课题与学习意图。随着证据本位最佳实践取代了原本存在于教师专业决策中的信任，教师的自主权、对职业的热爱以及同行间的专业共同体发展显著萎缩（Lilley, 2022）。规定式的教学不再是一门关乎伦理与人际关系的崇高事业。学校被重塑为管理森严的特许加盟店，由沦为技术操作工的教师提供一套标准化的教学核查清单。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, pp. 29–30)]]
+>
+> *In Australian districts where High Impact Teaching Strategies (HITS) based on Visible Learning have been implemented, teachers are forced into simplistic performative technical actions such as writing the topic of a class on the board before beginning a lesson. Teacher autonomy, enjoyment of the profession, and collegial professional development decrease (Lilley, 2022) as "evidence based best practices" replace the trust that once existed in their professional decision making. Prescriptive teaching ceases to be an ethical, relational profession. Schools are recast as tightly managed franchises, staffed by teacher technicians, delivering a checklist of best practice teaching strategies.*
 
 ---
 
@@ -212,30 +219,6 @@ updated: 2026-11-28
 
 ---
 
----
-
-> [!citation-card] [[John Hattie|哈蒂]]论学习意图与任务形式主义的脱节
-> 观察表明，绝大多数学生在进入课堂任务时并不清楚活动背后的实质认知目的，普遍将写得长、字迹整洁、拼写正确等外在形式误当作优秀的标志。唯有清晰阐明学习意图与[[Success Criteria|成功标准]]，才能使学生理解知识深层的因果机制与结构关系，克服做完活动却未发生学习的盲区。[[Argument_Hattie_2005_ACER|(Hattie, 2005, p. 17)]]
->
-> *Students need to know the learning intentions and the success criteria of the tasks... Too often students think that completing the activity or writing neatly is the goal, rather than understanding the underlying concepts and causal relationships.*
-
-> [!citation-card] 约翰逊与詹岑论学习意图沦为白板打卡与形式主义表演
-> 在澳大利亚部分推行了基于《[[Visible Learning|可见的学习]]》的高影响教学策略（[[Victorian HITS and Literacy Toolkit|HITS]]）的学区中，教师被迫卷入极其肤浅的[[Performativity|表演性]]技术操作，例如在上课前必须在白板上端正写出当堂课程的课题与学习意图。随着证据本位最佳实践取代了原本存在于教师专业决策中的信任，教师的自主权、对职业的热爱以及同行间的专业共同体发展显著萎缩（Lilley, 2022）。规定式的教学不再是一门关乎伦理与人际关系的[[The Sublime|崇高]]事业。学校被重塑为管理森严的特许加盟店，由沦为技术操作工的教师提供一套标准化的教学核查清单。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, pp. 29–30)]]
->
-> *In Australian districts where High Impact Teaching Strategies (HITS) based on Visible Learning have been implemented, teachers are forced into simplistic performative technical actions such as writing the topic of a class on the board before beginning a lesson. Teacher autonomy, enjoyment of the profession, and collegial professional development decrease (Lilley, 2022) as "evidence based best practices" replace the trust that once existed in their professional decision making. Prescriptive teaching ceases to be an ethical, relational profession. Schools are recast as tightly managed franchises, staffed by teacher technicians, delivering a checklist of best practice teaching strategies.*
-
----
-
-> [!evidence-grid-a] 相关研究索引
-> - [[Argument_Hattie_2005_ACER|Hattie (2005)]] — 结合克拉克、廷珀利与[[John Hattie|哈蒂]]（Clarke, Timperley, & Hattie, 2003）的教学实验，论述显性学习意图与[[Success Criteria|成功标准]]如何打破学生的形式化迷思、激活深层因果理解。
-> - [[Argument_Johnson_2023_CritEduc|Johnson and Janzen (2023)]] — 从[[Critical Pedagogy|批判教育学]]视角剖析维多利亚州 [[Victorian HITS and Literacy Toolkit|HITS]] 政策落地过程中，学习意图如何被[[Neo-Taylorism|新泰勒主义]]行政规训异化为白板打卡与[[Performativity|表演性]]考核，摧毁[[Teacher Professional Agency|教师专业自主权]]。
-> - [[Argument_Nielsen_2021_IRTP|Nielsen and Klitmøller (2021b)]] — 批判可见学习将教学目标封闭化与手段神圣化的[[Technical Rationality|技术理性]]逻辑，揭示其如何以心理学[[Variable|变量]]替换学生探索生活世界的[[Intentionality|主体意向性]]（pp. 86–89）。
-> - [[Argument_Knudsen_2017_NordSTEP|Knudsen (2017, pp. 256–257)]] — 记录哈蒂关于课堂教学中学习意图常被误用为低阶原子化任务的反思，指出孤立意图对求知欲的挫伤，并提出转向成功标准的纠偏主张。
-> - [[Argument_VonOlberg_2014_GeneralDidactics|von Olberg (2014)]] — 解析哈蒂教学准备环节设定教学意图与成功标准的五项要素，并从德语一般教学论指出其在课程内容合法化与制度分析上的局限（pp. 53–54, 62–65）。
-> - [[Argument_Hattie_2015_SOTLP|Hattie (2015a)]] — 论证明确传达目标意图与成功标准须以教师评估自身影响的思维框架为前提，有别于孤立的方法操作清单。
-
----
-
 > [!entry-map] 条目关联
 >
 > | 条目 | 类型 | 关系 |
@@ -250,3 +233,13 @@ updated: 2026-11-28
 > | [[Technical Rationality]] | 概念 | 审视学习意图被封闭为手段-目的因果工程背后的[[Positivism\|实证主义]]理性前提。 |
 > | [[Victorian HITS and Literacy Toolkit]] | 事实 | 澳大利亚维多利亚州推行 HITS、将白板书写学习意图硬性化的典型政策案例。 |
 > | [[Visible Learning Branding and Global Influences]] | 事实 | 记录了学习意图与清晰教学作为商业培训模块被推向全球的历史轨迹。 |
+
+---
+
+> [!evidence-grid-a] 相关研究索引
+> - [[Argument_Hattie_2005_ACER|Hattie (2005)]] — 结合克拉克、廷珀利与[[John Hattie|哈蒂]]（Clarke, Timperley, & Hattie, 2003）的教学实验，论述显性学习意图与[[Success Criteria|成功标准]]如何打破学生的形式化迷思、激活深层因果理解。
+> - [[Argument_Johnson_2023_CritEduc|Johnson and Janzen (2023)]] — 从[[Critical Pedagogy|批判教育学]]视角剖析维多利亚州 [[Victorian HITS and Literacy Toolkit|HITS]] 政策落地过程中，学习意图如何被[[Neo-Taylorism|新泰勒主义]]行政规训异化为白板打卡与[[Performativity|表演性]]考核，摧毁[[Teacher Professional Agency|教师专业自主权]]。
+> - [[Argument_Nielsen_2021_IRTP|Nielsen and Klitmøller (2021b)]] — 批判可见学习将教学目标封闭化与手段神圣化的[[Technical Rationality|技术理性]]逻辑，揭示其如何以心理学[[Variable|变量]]替换学生探索生活世界的[[Intentionality|主体意向性]]（pp. 86–89）。
+> - [[Argument_Knudsen_2017_NordSTEP|Knudsen (2017, pp. 256–257)]] — 记录哈蒂关于课堂教学中学习意图常被误用为低阶原子化任务的反思，指出孤立意图对求知欲的挫伤，并提出转向成功标准的纠偏主张。
+> - [[Argument_VonOlberg_2014_GeneralDidactics|von Olberg (2014)]] — 解析哈蒂教学准备环节设定教学意图与成功标准的五项要素，并从德语一般教学论指出其在课程内容合法化与制度分析上的局限（pp. 53–54, 62–65）。
+> - [[Argument_Hattie_2015_SOTLP|Hattie (2015a)]] — 论证明确传达目标意图与成功标准须以教师评估自身影响的思维框架为前提，有别于孤立的方法操作清单。

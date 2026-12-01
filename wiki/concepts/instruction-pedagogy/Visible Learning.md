@@ -5,7 +5,7 @@ aliases:
 summary: "John Hattie 发起的教育证据综合与学校改进框架，主张通过汇总海量元分析建立 d=0.40 关节点相对有效性判准，将教师确立为成就变异的核心因果枢纽（30%），依托学业进阶、显性成功标准与形成性反馈重塑教学评价性判断。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 209
+related_count: 206
 related_level: 20
 related_stars: "💎💎💎💎💎💎⭐⭐"
 related_color: "#ddd6fe"
@@ -32,12 +32,9 @@ related_concepts:
   - "[[Feedback]]"
   - "[[Clinical Trial]]"
   - "[[Public Value]]"
-  - "[[Homophily]]"
-  - "[[Document]]"
   - "[[Web-Based Learning]]"
   - "[[Direct Instruction]]"
   - "[[Creativity]]"
-  - "[[Ganz-Methode]]"
   - "[[Homework]]"
   - "[[Variable]]"
   - "[[Epistemology]]"
@@ -86,7 +83,6 @@ related_concepts:
   - "[[Didaktik]]"
   - "[[Bildung]]"
   - "[[Streetlight Effect]]"
-  - "[[Sage]]"
   - "[[Pure Evaluation]]"
   - "[[Policy Borrowing]]"
   - "[[Automated Data Extraction]]"
@@ -113,6 +109,7 @@ related_concepts:
   - "[[Teacher Immediacy]]"
   - "[[Data Infrastructure]]"
   - "[[Teacher Subject Matter Knowledge]]"
+  - "[[History Didactics]]"
   - "[[Teacher Collaboration]]"
   - "[[Research Utilization]]"
   - "[[Science and Technology Studies]]"
@@ -164,7 +161,6 @@ related_persons:
   - "[[B. F. Skinner]]"
   - "[[Robert Glaser]]"
   - "[[Donald A. Schön]]"
-  - "[[Christian Wolff]]"
   - "[[Jürgen Habermas]]"
 related_facts:
   - "[[Visible Learning Branding and Global Influences]]"
@@ -228,12 +224,13 @@ related_arguments:
   - "[[Argument_VonOlberg_2014_GeneralDidactics]]"
   - "[[Argument_Rolff_2014_SchoolStructure]]"
   - "[[Argument_Reiss_Bernhard_2014_MathematicsEducation]]"
+  - "[[Argument_Demantowsky_Waldis_2014_HistoryEducation]]"
   - "[[Argument_Eacott_2017_SLM]]"
   - "[[Argument_Nielsen_2021_IRTP]]"
 confidence: high
 status: active
 created: 2026-05-02
-updated: 2026-11-28
+updated: 2026-12-01
 ---
 
 > [!tip] 知识网络与子条目维护分流指引
@@ -242,22 +239,22 @@ updated: 2026-11-28
 ---
 
 > [!def] Visible Learning
-> **可见的学习（Visible Learning, VL）** 是新西兰教育学者[[John Hattie\|约翰·哈蒂]]（John Hattie）开创的教育[[Research Synthesis|证据综合]]与学校改进框架。该框架通过对全球数百项[[Meta-analysis\|元分析]]（涵盖数万项原始研究与数千万学生样本）进行二阶[[Meta-meta-analysis\|元-元分析]]，以标准化[[Effect Size\|效应量]]（$d$）为尺度建立影响教育成就的比较性证据地图；确立平均效应量 $d=0.40$ 为干预“相对有效性”的关节点判准；并将教师界定为教育系统可控的核心因果枢纽（占成就变异的 30%），倡导通过使教师看清自身教学对学生学习的实际影响（Know thy impact）、使学生成为自身学习的主导者，实现教与学的双向可见。[[Argument_Hattie_2005_ACER\|(Hattie, 2005, pp. 11–16)]]; [[Argument_McKnight_2020_Discourse\|(McKnight & Whitburn, 2020, p. 32)]]
+> **可见的学习（Visible Learning, VL）** 是新西兰教育学者[[John Hattie|约翰·哈蒂]]（John Hattie）开创的教育[[Research Synthesis|证据综合]]与学校改进框架。该框架通过对全球数百项[[Meta-analysis|元分析]]（涵盖数万项原始研究与数千万学生样本）进行二阶[[Meta-meta-analysis|元-元分析]]，以标准化[[Effect Size|效应量]]（$d$）为尺度建立影响教育成就的比较性证据地图；确立平均效应量 $d=0.40$ 为干预“相对有效性”的关节点判准；并将教师界定为教育系统可控的核心因果枢纽（占成就变异的 30%），倡导通过使教师看清自身教学对学生学习的实际影响（Know thy impact）、使学生成为自身学习的主导者，实现教与学的双向可见。[[Argument_Hattie_2005_ACER|(Hattie, 2005, pp. 11–16)]]; [[Argument_McKnight_2020_Discourse|(McKnight & Whitburn, 2020, p. 32)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **核心指向** 宏观实证证据地图（效应量分布与关节点判准）与微观课堂教学认知（教师思维框架、形成性反馈与双向可见性）的整合。
 > - **理论用途** 打破教育政策中盲目追求硬件资源投入与自上而下惩罚性测验问责的迷思，将循证改进的核心重塑为教师对课堂数据的形成性专业诠释。
-> - **适用边界** 强调以具体[[Learning Progression\|学业进阶]]与质性认知深度为导向的评价性[[Professional Judgment\|专业判断]]；严禁等同于机械照搬高效应量因子的技术清单或[[Neo-Taylorism\|新泰勒主义]]式的行为监控工具。
+> - **适用边界** 强调以具体[[Learning Progression|学业进阶]]与质性认知深度为导向的评价性[[Professional Judgment|专业判断]]；严禁等同于机械照搬高效应量因子的技术清单或[[Neo-Taylorism|新泰勒主义]]式的行为监控工具。
 
 > [!citation-card] 教学效能与教师思维框架的核心地位
-> 教学质量的关键取决于教师如何理解并思考自己的专业角色。至关重要的是他们的思维框架，即看待教与学的方式。相比于具体的教学行为形式，教师内隐的思维框架对学生学习具有根本性影响。[[Argument_Hattie_2015_SOTLP\|(Hattie, 2015a, p. 81)]]
+> 教学质量的关键取决于教师如何理解并思考自己的专业角色。至关重要的是他们的思维框架，即看待教与学的方式。相比于具体的教学行为形式，教师内隐的思维框架对学生学习具有根本性影响。[[Argument_Hattie_2015_SOTLP|(Hattie, 2015a, p. 81)]]
 >
 > *It is less what teachers do in their teaching, but more how they think about their role. It is their mind frames, or ways of thinking about teaching and learning, that are most critical.*
 
 > [!boundary]- 概念边界
 > - **不等于 单纯的方法排名清单（Ranked Checklist）** VL 虽然呈现了干预措施的效应量排序，但 Hattie 反复强调效应量只是激发专业研讨的探针；脱离学生先备知识与具体情境机械套用高分方法违背了 VL 核心原则。
-> - **不等于 外部惩罚性测验问责（High-Stakes Accountability）** VL 明确反对以“体温计牵引理论”为底层的惩罚性统考；主张依托形成性测评（如 [[Assessment Tools for Teaching and Learning\|asTTle]]）为教师提供诊断学情与调整后续教学的即时线索。
-> - **不等于 商业化脚本式培训（Scripted Fidelity Products）** 商业推广机构将 VL 包装为标准化培训方案，但学术层面的 VL 核心在于培育教师的评价性专业判断与[[Reflexivity\|反思性]]对话。
+> - **不等于 外部惩罚性测验问责（High-Stakes Accountability）** VL 明确反对以“体温计牵引理论”为底层的惩罚性统考；主张依托形成性测评（如 [[Assessment Tools for Teaching and Learning|asTTle]]）为教师提供诊断学情与调整后续教学的即时线索。
+> - **不等于 商业化脚本式培训（Scripted Fidelity Products）** 商业推广机构将 VL 包装为标准化培训方案，但学术层面的 VL 核心在于培育教师的评价性专业判断与[[Reflexivity|反思性]]对话。
 
 ---
 
@@ -275,11 +272,11 @@ updated: 2026-11-28
 可见的学习框架由证据统计基准、[[Academic Achievement|学业成就]]方差分解、教师思维框架、显性进阶目标与形成性反馈循环五大核心要素深度咬合构成。
 
 > [!feature] 可见的学习五大核心要素
-> - **相对有效性关节点（[[Zone of Desired Effects|Hinge Point]], $d=0.40$）** 基于 100 余项创新与 30 万项研究[[Meta-meta-analysis\|元综合]]确立的正态均值基准；超越“是否有效”的低阶提问，唯有增幅大于 $0.40$ 的干预才具有实质推广价值。[[Argument_Hattie_2005_ACER\|(Hattie, 2005, p. 16)]]
-> - **学业成就方差分解（Variance Breakdown）** 将学业变异分解为学生个人（50%）、教师教学效能（30%）、家庭（5–10%）、学校（5–10%）与同伴（5–10%），确立教师为系统内部可控的核心枢纽。[[Argument_Hattie_2005_ACER\|(Hattie, 2005, p. 13)]]
-> - **教师思维框架（Teacher Mind Frames）** 以“认识自身影响（Know thy impact）”为核心，包含“我是变革推动者”、“评价是对我教学的反馈”等八项指引教师[[Professional Judgment\|专业判断]]的内隐信念图式。[[Argument_Hattie_2015_SOTLP\|(Hattie, 2015a, pp. 88–89)]]
-> - **显性[[Learning Intentions\|学习意图]]与[[Success Criteria\|成功标准]]（Learning Intentions & Success Criteria）** 在任务开始前向学生充分敞开清晰的认知挑战目标与评估达成准则，消除形式主义认知盲区。[[Argument_Hattie_2005_ACER\|(Hattie, 2005, p. 17)]]
-> - **三维形成性反馈与 DIE 循环（Formative [[Feedback]] & DIE Cycle）** 围绕“目标通往何处”、“当前行进至何处”与“下一步走向何方”展开诊断（Diagnose）、干预（Intervene）与评估（Evaluate）的持续调适。[[Argument_Hattie_2005_ACER\|(Hattie, 2005, p. 15)]]
+> - **相对有效性关节点（[[Zone of Desired Effects|Hinge Point]], $d=0.40$）** 基于 100 余项创新与 30 万项研究[[Meta-meta-analysis|元综合]]确立的正态均值基准；超越“是否有效”的低阶提问，唯有增幅大于 $0.40$ 的干预才具有实质推广价值。[[Argument_Hattie_2005_ACER|(Hattie, 2005, p. 16)]]
+> - **学业成就方差分解（Variance Breakdown）** 将学业变异分解为学生个人（50%）、教师教学效能（30%）、家庭（5–10%）、学校（5–10%）与同伴（5–10%），确立教师为系统内部可控的核心枢纽。[[Argument_Hattie_2005_ACER|(Hattie, 2005, p. 13)]]
+> - **教师思维框架（Teacher Mind Frames）** 以“认识自身影响（Know thy impact）”为核心，包含“我是变革推动者”、“评价是对我教学的反馈”等八项指引教师[[Professional Judgment|专业判断]]的内隐信念图式。[[Argument_Hattie_2015_SOTLP|(Hattie, 2015a, pp. 88–89)]]
+> - **显性[[Learning Intentions|学习意图]]与[[Success Criteria|成功标准]]（Learning Intentions & Success Criteria）** 在任务开始前向学生充分敞开清晰的认知挑战目标与评估达成准则，消除形式主义认知盲区。[[Argument_Hattie_2005_ACER|(Hattie, 2005, p. 17)]]
+> - **三维形成性反馈与 DIE 循环（Formative [[Feedback]] & DIE Cycle）** 围绕“目标通往何处”、“当前行进至何处”与“下一步走向何方”展开诊断（Diagnose）、干预（Intervene）与评估（Evaluate）的持续调适。[[Argument_Hattie_2005_ACER|(Hattie, 2005, p. 15)]]
 
 > [!logic-map]- 可见的学习系统运作逻辑
 > ```mermaid
@@ -296,26 +293,26 @@ updated: 2026-11-28
 > [!concept-proposition] 命题一｜教育干预必须以平均[[Effect Size|效应量]]（$d=0.40$）为关节点研判“相对有效性”，而非停留于“是否有效”的二元判断
 > **相对有效性与统计基准** 探讨教育干预全域正向偏移的经验事实，论证为何必须设立超越自然成熟与常规教学的平均效应基准。
 
-> [!claim] [[John Hattie\|Hattie, J.]]
-> **相对有效性关节点判准** 在基础教育实践中，声称某项教学方法“有效”几乎没有信息量，因为基于对 100 余项重大教育创新、30 余万项原始实证研究的[[Meta-analysis\|元分析]]综合发现，几乎所有干预措施的[[Effect Size\|效应量]]都在零点以上（$d > 0$）。所有干预的效应量呈现以 $d = 0.40$ 为中心的钟形正态分布；该均值大致对应学生自然成熟（约 0.15）与一年常规教学效应的总和。因此，真正的专业提问必须从“该方法是否有效”转向“该方法能否带来大于 $0.40$ 的相对增益”；任何低于 $0.40$ 的举措实质上是在拖累学生，因为常规环境中一半的干预都能轻易跨越该门槛。[[Argument_Hattie_2005_ACER\|(Hattie, 2005, p. 16)]]; [[Argument_Higgins_2016_ROE\|(Higgins, 2016, pp. 43–44)]]
+> [!claim] [[John Hattie|Hattie, J.]]
+> **相对有效性关节点判准** 在基础教育实践中，声称某项教学方法“有效”几乎没有信息量，因为基于对 100 余项重大教育创新、30 余万项原始实证研究的[[Meta-analysis|元分析]]综合发现，几乎所有干预措施的[[Effect Size|效应量]]都在零点以上（$d > 0$）。所有干预的效应量呈现以 $d = 0.40$ 为中心的钟形正态分布；该均值大致对应学生自然成熟（约 0.15）与一年常规教学效应的总和。因此，真正的专业提问必须从“该方法是否有效”转向“该方法能否带来大于 $0.40$ 的相对增益”；任何低于 $0.40$ 的举措实质上是在拖累学生，因为常规环境中一半的干预都能轻易跨越该门槛。[[Argument_Hattie_2005_ACER|(Hattie, 2005, p. 16)]]; [[Argument_Higgins_2016_ROE|(Higgins, 2016, pp. 43–44)]]
 
 > [!claim] Snook et al.
 > **截断值武断性与底层二阶质控缺位** [[Ivan Snook|斯努克]]（Snook）等学者在新西兰首发学术评议中论证，以 $d=0.40$ 作为界定干预“相对有效性”或“[[Zone of Desired Effects|期望效应区]]”的通用判准在逻辑上纯属武断。他们援引全美医学[[Clinical Trial|临床试验]]中采用低剂量阿司匹林预防心脏病的经典案例证明，该干预的效应量仅为 $d=0.07$，却换算为每 1,000 人中净挽救 34 条生命；在涉及数百万学生的公共教育系统中，低于 0.40 的微小效应量在大样本和长期累积中同样具有重大的[[Public Value|公共价值]]，机械将其贬抑为“常规发展效应”严重脱离了干预成本与边际效益的实际权衡。此外，哈蒂的[[Meta-meta-analysis|二阶元分析]]未对所纳入的一阶元分析开展任何研究质量评估，彻底违背了元分析开创者 Smith and Glass (1980) 强调的质控前提；若底层汇聚的研究充斥着设计拙劣的方法缺陷，宏观二阶合成得出的所谓“全域正态均值 $d=0.40$”必然沦为“垃圾进、垃圾出（Garbage in, garbage out）”的技术虚妄。[[Argument_Snook_2009_NZJES|(Snook et al., 2009, pp. 94–95, 99)]]
 
 > [!claim] Golovchin, M. A.
-> **变差系数数理检验否定效应量数据集稳健性** 戈洛夫钦（Golovchin）系统梳理了西方学者对 Hattie 理论的十大批评，并首次运用精确变差系数（Variation Coefficient, $V_\sigma = \frac{\sigma}{\bar{x}} \times 100\%$）对 Hattie 效应量数据集进行原创数理稳健性检验。测算表明，Hattie 纳入的 133 项正值效应量总体变差系数达到 **56.87%**，远超统计学公认的 33% 样本[[Homophily|同质性]]安全阈值（属于高震荡的极度不均数据集）；六大影响源的变差系数亦全面超标（学生 71.24%、学校 65.97%、教师 51.01%、教学方法 50.65%、课程 41.95%、家庭 38.57%）。这在数学上证实了 Hattie 数据基础极度脆弱且缺乏有效质控，以此为据建立的 $d=0.40$ 标尺缺乏客观实体效度；且其轻视教师专业学科知识（$d=0.10$）的去专业化倾向及数据监控诉求，与俄罗斯 79% 教师深陷报表负担的现实剧烈冲突，盲目借用极易坠入教师集体流失的制度陷阱。[[Argument_Golovchin_2019_ESC\|(Golovchin, 2019, pp. 238–241)]]
+> **变差系数数理检验否定效应量数据集稳健性** 戈洛夫钦（Golovchin）系统梳理了西方学者对 Hattie 理论的十大批评，并首次运用精确变差系数（Variation Coefficient, $V_\sigma = \frac{\sigma}{\bar{x}} \times 100\%$）对 Hattie 效应量数据集进行原创数理稳健性检验。测算表明，Hattie 纳入的 133 项正值效应量总体变差系数达到 **56.87%**，远超统计学公认的 33% 样本同质性安全阈值（属于高震荡的极度不均数据集）；六大影响源的变差系数亦全面超标（学生 71.24%、学校 65.97%、教师 51.01%、教学方法 50.65%、课程 41.95%、家庭 38.57%）。这在数学上证实了 Hattie 数据基础极度脆弱且缺乏有效质控，以此为据建立的 $d=0.40$ 标尺缺乏客观实体效度；且其轻视教师专业学科知识（$d=0.10$）的去专业化倾向及数据监控诉求，与俄罗斯 79% 教师深陷报表负担的现实剧烈冲突，盲目借用极易坠入教师集体流失的制度陷阱。[[Argument_Golovchin_2019_ESC|(Golovchin, 2019, pp. 238–241)]]
 
 > [!claim] Kalmendal et al.
-> **通用连续体与关节点判准的统计破产** 卡尔门达尔（Kalmendal）等学者对 VL 全库 322 个影响因素开展独立审计发现，$d=0.40$ 通用连续体存在根本性统计破产：Hattie 将不同对照条件（对照组为空白控制、常规教学还是积极替代干预）进行无加权简单平均。根据常规规律，相比于空白对照，与积极干预比较产生的效应量通常减半；当混合两类对照时，平均效应量纯粹取决于两类研究的样本比例，丧失了实质解释力。加之 27% 的影响因素混杂了组内与组间设计（估计完全不同的总体参数），所谓跨情境统一的 $0.40$ 关节点基准并不具备科学效力。[[Argument_Kalmendal_2025_PsyArXiv\|(Kalmendal et al., 2025, pp. 1, 16)]]
+> **通用连续体与关节点判准的统计破产** 卡尔门达尔（Kalmendal）等学者对 VL 全库 322 个影响因素开展独立审计发现，$d=0.40$ 通用连续体存在根本性统计破产：Hattie 将不同对照条件（对照组为空白控制、常规教学还是积极替代干预）进行无加权简单平均。根据常规规律，相比于空白对照，与积极干预比较产生的效应量通常减半；当混合两类对照时，平均效应量纯粹取决于两类研究的样本比例，丧失了实质解释力。加之 27% 的影响因素混杂了组内与组间设计（估计完全不同的总体参数），所谓跨情境统一的 $0.40$ 关节点基准并不具备科学效力。[[Argument_Kalmendal_2025_PsyArXiv|(Kalmendal et al., 2025, pp. 1, 16)]]
 
 > [!claim] Wecker et al.
-> **两级[[Fixed-Effect Model|固定效应模型]]等价性与关节点因果基础破裂** [[Christof Wecker|韦克尔]]（Christof Wecker）等学者从数理统计底层证明，[[Meta-meta-analysis|二级元分析]]在数学上等价于对所有原始研究直接加权合并的充要条件，是各一级元分析纳入的样本完全独立且互不重叠（$D = \bar{d}, v_D = v_{\bar{d}}$）。然而在《可见的学习》实际操作中，不仅普遍忽视元分析之间高达 90% 以上的[[Document|文献]]重叠（如[[Web-Based Learning|网络学习]]领域 93.3% 重叠，校正后效应量自 $0.59$ 暴跌至 $0.23$，排名从第 26 位雪崩至第 98 位并跌破 $0.40$ 关节点），而且充斥着将[[Standard Error|标准误]]当标准差（导致个别效应量虚增 10 倍）以及依据离散度硬造假标准误（[[Direct Instruction|直接教学]]权重被削减 53.5%）等低级计算错误。加之教育现实彻底违背固定效应模型的同质性假定，所谓的 $d=0.40$ 关节点不仅在经验上因数据受损而失真，在因果与数理统计逻辑上亦根本无法立足。[[Argument_Wecker_2016_ZfE|(Wecker et al., 2016, pp. 24–30, 37–38)]]
+> **两级[[Fixed-Effect Model|固定效应模型]]等价性与关节点因果基础破裂** [[Christof Wecker|韦克尔]]（Christof Wecker）等学者从数理统计底层证明，[[Meta-meta-analysis|二级元分析]]在数学上等价于对所有原始研究直接加权合并的充要条件，是各一级元分析纳入的样本完全独立且互不重叠（$D = \bar{d}, v_D = v_{\bar{d}}$）。然而在《可见的学习》实际操作中，不仅普遍忽视元分析之间高达 90% 以上的文献重叠（如[[Web-Based Learning|网络学习]]领域 93.3% 重叠，校正后效应量自 $0.59$ 暴跌至 $0.23$，排名从第 26 位雪崩至第 98 位并跌破 $0.40$ 关节点），而且充斥着将[[Standard Error|标准误]]当标准差（导致个别效应量虚增 10 倍）以及依据离散度硬造假标准误（[[Direct Instruction|直接教学]]权重被削减 53.5%）等低级计算错误。加之教育现实彻底违背固定效应模型的同质性假定，所谓的 $d=0.40$ 关节点不仅在经验上因数据受损而失真，在因果与数理统计逻辑上亦根本无法立足。[[Argument_Wecker_2016_ZfE|(Wecker et al., 2016, pp. 24–30, 37–38)]]
 
 > [!claim] [[Pierre-Jérôme Bergeron|Bergeron, P.-J.]] & Rivard, L.
-> **初等计算崩溃、受控模拟公式排名相反与相关换算爆炸** 皮埃尔-热罗姆·伯杰龙（Pierre-Jérôme Bergeron）与利桑·里瓦尔（Lysanne Rivard）从数理统计学底层系统审查哈蒂二阶元分析程序，指出其 $d=0.40$ 关节点与通用连续体存在根本性数理崩溃：① **初等概率计算错误** [[Common Language Effect Size|普通语言效应量]]（[[Common Language Effect Size|CLES]]）计算出现算术失误，汇报出不可能出现的负概率与超过 100% 概率；② **公式选择决定排名颠倒** 通过四组受控数值模拟（$\mu=75, \sigma=5$）严格证实，跨研究设计的效应量缺乏普适通用标尺，组间净差异、组内时间序列增长与相关转化三类技术合法公式对完全相同的数据得出互不相容的排名（$3>2>1>0$ vs $1=2=3$ vs $0>1>2>3$），证实排行榜反映的是公式选择而非教学干预优劣；③ **相关向均值差换算极值爆炸** $r \to d$ 换算公式在强相关下急剧发散，且仅需 $r=0.196$（仅解释 3.85% 方差，剩余 96.15% 属于随机噪声）即可机械换算为 $d=0.40$，从而轻易跨入期望效应区；将[[Creativity|创造力]]横向相关与自我预估成绩自相关硬性包装为因果干预效应量，确证其[[Ganz-Methode|整体方法]]论属于用真实数据构建的伪科学纸牌屋。（pp. 238–245）
+> **初等计算崩溃、受控模拟公式排名相反与相关换算爆炸** 皮埃尔-热罗姆·伯杰龙（Pierre-Jérôme Bergeron）与利桑·里瓦尔（Lysanne Rivard）从数理统计学底层系统审查哈蒂二阶元分析程序，指出其 $d=0.40$ 关节点与通用连续体存在根本性数理崩溃：① **初等概率计算错误** [[Common Language Effect Size|普通语言效应量]]（[[Common Language Effect Size|CLES]]）计算出现算术失误，汇报出不可能出现的负概率与超过 100% 概率；② **公式选择决定排名颠倒** 通过四组受控数值模拟（$\mu=75, \sigma=5$）严格证实，跨研究设计的效应量缺乏普适通用标尺，组间净差异、组内时间序列增长与相关转化三类技术合法公式对完全相同的数据得出互不相容的排名（$3>2>1>0$ vs $1=2=3$ vs $0>1>2>3$），证实排行榜反映的是公式选择而非教学干预优劣；③ **相关向均值差换算极值爆炸** $r \to d$ 换算公式在强相关下急剧发散，且仅需 $r=0.196$（仅解释 3.85% 方差，剩余 96.15% 属于随机噪声）即可机械换算为 $d=0.40$，从而轻易跨入期望效应区；将[[Creativity|创造力]]横向相关与自我预估成绩自相关硬性包装为因果干预效应量，确证其整体方法论属于用真实数据构建的伪科学纸牌屋。（pp. 238–245）
 
 > [!claim] Johnson, G. R. & Janzen, M. D.
-> **隐藏计算公式与简单算术平均陷阱** 约翰逊与詹森（Johnson & Janzen）系统核查附录 A 指出，VL 确立的效应量高度依赖未加权的简单算术平均。以[[Homework|作业]]（[[Homework]]）为例，正文仅报告 $d=0.29$，完全隐去计算公式；实际运算是将 5 项研究规模从 15 到 77 项不等的元分析数值简单相加除以 5，违背了依据[[Sample Size Determination|样本量]]加权的基本统计原则。此外，笼统的总体平均值掩盖了小学（$d=0.15$）与高中（$d=0.64$）的实质学段差异，而 $d=0.40$ 的所谓期望门槛仅仅是纳入的 138 个[[Variable|变量]]的简单均值，不具备任何客观实体物理基准。[[Argument_Johnson_2023_CritEduc\|(Johnson & Janzen, 2023, pp. 25–27)]]
+> **隐藏计算公式与简单算术平均陷阱** 约翰逊与詹森（Johnson & Janzen）系统核查附录 A 指出，VL 确立的效应量高度依赖未加权的简单算术平均。以[[Homework|作业]]（[[Homework]]）为例，正文仅报告 $d=0.29$，完全隐去计算公式；实际运算是将 5 项研究规模从 15 到 77 项不等的元分析数值简单相加除以 5，违背了依据[[Sample Size Determination|样本量]]加权的基本统计原则。此外，笼统的总体平均值掩盖了小学（$d=0.15$）与高中（$d=0.64$）的实质学段差异，而 $d=0.40$ 的所谓期望门槛仅仅是纳入的 138 个[[Variable|变量]]的简单均值，不具备任何客观实体物理基准。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, pp. 25–27)]]
 
 > [!claim] [[Klaus Nielsen|Nielsen, K.]] & Klitmøller, J.
 > **$d=0.40$ 关节点的叙事修辞本质与学段抹平悖论** 尼尔森与克利特默勒（[[Argument_Nielsen_2021_NordPsych|Nielsen & Klitmøller, 2021a]]）指出，哈蒂在面对学界批评时自己承认，$d=0.40$ 的期望门槛实质上是一个用于将分散数据串联起来的“叙事修辞故事”（a story needs to accompany these data, [[Argument_Hattie_2010_NZJES|Hattie, 2010]]），缺乏自然科学规律的实体确定性。然而在政策和学校治理层面，这一主观修辞门槛却被硬化为一刀切的机械淘汰标尺。例如在[[Homework|家庭作业]]（[[Homework]]）干预中，哈蒂报告的总体效应量为 $d=0.29$ 并因此归入低于 $0.40$ 的低效区；但其底层元分析显示，小学阶段作业效应量仅为 $d=0.15$（处于学生自然成长基准），而高中阶段作业效应量高达 $d=0.64$（显著超越期望门槛）。用单一宏观均值和叙事性 $0.40$ 门槛进行跨学段一刀切排位，完全抹平了基础教育不同发展阶段的实质认知规律，造成严重的政策与教学误判。[[Argument_Nielsen_2021_NordPsych|(Nielsen & Klitmøller, 2021a, pp. 50–52)]]
@@ -326,13 +323,13 @@ updated: 2026-11-28
 ---
 
 > [!concept-proposition] 命题二｜教师教学效能是学校系统内部可控的最大因果枢纽，测验数据本质是检验教师自身教学的镜子
-> **因果归因与评价[[Epistemology\|认识论]]转型** 剖析[[Academic Achievement\|学业成就]]的多层次方差来源，揭示数据本位模式下将评价从“判定学生资质”彻底转向“反思教学策略”的认识论跨越。
+> **因果归因与评价[[Epistemology|认识论]]转型** 剖析[[Academic Achievement|学业成就]]的多层次方差来源，揭示数据本位模式下将评价从“判定学生资质”彻底转向“反思教学策略”的认识论跨越。
 
 > [!claim] Hattie, J.
-> **学业成就方差分解与教师因果中心** 影响学业成就的六大方差源中，学生个体背景占 50%，但公立学校无法挑选社区生源；家庭、学校硬件与同伴各占 5–10%；而教师教学效能独占 30% 方差，构成了学校教育系统内部最大且唯一受政策直接调控的核心因果枢纽。将问责定位于教师，要求彻底调整评价数据的认识论功能：将其直接定位为检验教师自身教学是否奏效的反光镜，学生未能掌握知识构成了教师调整后续教学方案的即时诊断线索，超越了传统将测验作为判定学生资质标签的做法。[[Argument_Hattie_2005_ACER\|(Hattie, 2005, pp. 13, 17)]]
+> **学业成就方差分解与教师因果中心** 影响学业成就的六大方差源中，学生个体背景占 50%，但公立学校无法挑选社区生源；家庭、学校硬件与同伴各占 5–10%；而教师教学效能独占 30% 方差，构成了学校教育系统内部最大且唯一受政策直接调控的核心因果枢纽。将问责定位于教师，要求彻底调整评价数据的认识论功能：将其直接定位为检验教师自身教学是否奏效的反光镜，学生未能掌握知识构成了教师调整后续教学方案的即时诊断线索，超越了传统将测验作为判定学生资质标签的做法。[[Argument_Hattie_2005_ACER|(Hattie, 2005, pp. 13, 17)]]
 
 > [!claim] Hattie, J.
-> **八项教师思维框架与认识论自觉** 教师的教学效能根本上取决于其内隐的思维框架（Mind Frames）。以“认识自身影响（Know thy impact）”为核心枢纽，成功教师将自己视为变革推动者（Change Agent）、视评价为关于自身教学的反馈、主动与同事校准学业标准、倡导课堂深度对话并视学生错误为宝贵的诊断契机，从而在日常教学中实现持续的自我监控与调整。[[Argument_Hattie_2015_SOTLP\|(Hattie, 2015a, pp. 88–89)]]
+> **八项教师思维框架与认识论自觉** 教师的教学效能根本上取决于其内隐的思维框架（Mind Frames）。以“认识自身影响（Know thy impact）”为核心枢纽，成功教师将自己视为变革推动者（Change Agent）、视评价为关于自身教学的反馈、主动与同事校准学业标准、倡导课堂深度对话并视学生错误为宝贵的诊断契机，从而在日常教学中实现持续的自我监控与调整。[[Argument_Hattie_2015_SOTLP|(Hattie, 2015a, pp. 88–89)]]
 
 > [!claim] Snook et al.
 > **排除校外社会背景与混淆两类方差导致的归因失真** 针对哈蒂将学业成就方差绝大部分归因于校内教师（30%）并将校外家庭与社会结构变量边缘化的论调，斯努克等人指出这是对[[School Effectiveness|学校效能]]实证文献的根本性扭曲。他们援引英国格雷（Gray et al., 1986）针对数十所中学的权威追踪与新西兰哈克（Harker, 1995）的本土大样本实证表明，**70% 至 80% 的校际学业方差均由学生的社会阶层背景与生源构成（Student Mix）所决定**，留给校内所有其他变量（包括教师与[[School Leadership|学校领导]]）解释的方差份额仅占 20% 至 30%。哈蒂混淆了两类完全不同的学校效能[[Paradigm|研究范式]]：第一类研究关注在已知且均等的生源背景下教师教学的具体改善（微观[[Within-School Variance|校内方差]]），而第二类研究关注学校能否克服更广泛的社会不平等（宏观校际方差）。哈蒂误将第一类研究的结论外推至第二类研究，犯下了严重的[[Category Mistake|范畴谬误]]；这种选择性“屏蔽”校外现实的实证模型，极易导致政策制定者将贫困与阶层不平等的宏观社会问题错误转嫁为一线教师的个人道德与专业责任。[[Argument_Snook_2009_NZJES|(Snook et al., 2009, pp. 97–99)]]
@@ -349,7 +346,7 @@ updated: 2026-11-28
 > **课堂可见性与形成性操作机制** 探讨如何打破师生之间的认知盲区，通过显性目标、质性进阶阶梯与动态反馈循环达成教学可见。
 
 > [!claim] Hattie, J.; Clarke, S. & Timperley, H.
-> **显性[[Learning Intentions\|学习意图]]与[[Success Criteria\|成功标准]]的共享** 课堂中大量学生因不了解学习意图而陷入将“字迹工整、篇幅长”误当优秀的表象认知。通过在课程初始向学生显性呈现分阶段的成功标准（如毛利历史单元中明确区分事实描述与因果阐释），并在教学中贯通“目标通往何处、当前行进至何处、下一步走向何方”三核心提问，评价标准向学生完全敞开，使学生能够对自身学习展开准确的自我监控与自我调整。[[Argument_Hattie_2005_ACER\|(Hattie, 2005, pp. 15, 17)]]
+> **显性[[Learning Intentions|学习意图]]与[[Success Criteria|成功标准]]的共享** 课堂中大量学生因不了解学习意图而陷入将“字迹工整、篇幅长”误当优秀的表象认知。通过在课程初始向学生显性呈现分阶段的成功标准（如毛利历史单元中明确区分事实描述与因果阐释），并在教学中贯通“目标通往何处、当前行进至何处、下一步走向何方”三核心提问，评价标准向学生完全敞开，使学生能够对自身学习展开准确的自我监控与自我调整。[[Argument_Hattie_2005_ACER|(Hattie, 2005, pp. 15, 17)]]
 
 > [!claim] Knudsen, H.
 > **课堂[[Discourse|话语]]盲点与双向可见性** [[Classroom Observation|课堂观察]]显示教师普遍无法察觉课堂中 80% 正在发生的事情，且自认讲授仅占 20–30%（实测达 70–80%）。可见的学习通过技术工具与[[Formative Assessment|形成性评价]]打通盲区，促使教师通过学生的眼睛看教学、学生通过教师的眼睛看学习，达成教与学的双向透明。[[Argument_Knudsen_2017_NordSTEP|(Knudsen, 2017, pp. 257–258)]]
@@ -384,7 +381,7 @@ updated: 2026-11-28
 > **[[Positivism|实证主义]][[Technical Rationality|技术理性]]、[[Behaviorism|行为主义]]工程论与学习者[[Intentionality|意向性]]消解** 尼尔森与克利特默勒（[[Argument_Nielsen_2021_NordPsych|Nielsen & Klitmøller, 2021a]]）从思想史与科学哲学维度揭示，哈蒂表面上自称为[[Constructivist Paradigm|建构主义]]者，其实质学理底色深深植根于[[B. F. Skinner|斯金纳]]（B.F. Skinner）操作性条件反射与[[Robert Glaser|格拉泽]]（Robert Glaser）[[Instructional Design|教学设计]]的行为主义工程学传统，遵循[[Donald A. Schön|唐纳德·舍恩]]（Donald Schön）所批判的[[Technical Rationality|技术理性]]（Technical Rationality）范式。该范式将复杂的师生互动还原为线性的“输入-产出”因果变量对应关系，试图将教学活动拆解为可量化、可预设的标准技术规程；其致命盲区在于彻底抽空了学习者的主观意向性（Intentionality）以及师生间的主体间性承认，把活生生的学生客体化为被动接受刺激的因果终端。这种将教育简化为原子化技术指标的架构，为自上而下的[[Neo-Taylorism|新泰勒主义]]管理与绩效控制提供了理论掩护。[[Argument_Nielsen_2021_NordPsych|(Nielsen & Klitmøller, 2021a, pp. 47–49, 56–58)]]
 
 > [!claim] Kremers, T.
-> **[[Effective Factor Bundle|强效因子束]]视角打破孤立排行误读与传统讲授复辟** 托马斯·克雷默斯（Thomas Kremers）结合德译修订版编者[[Christian Wolff|沃尔夫]]冈·贝伊尔（Wolfgang Beywl）与克劳斯·齐勒（Klaus Zierer）提出的强效因子束（wirkstarkes Faktorenbündel）构想指出，德国教师室借《可见的学习》宣称只需传统讲授、[[Cooperative Learning|合作学习]]无效，根源于脱离文本的孤立排位误读。在 VL 体系中评判一种教学模式，必须超越单一榜单条目去追踪协同运作且内嵌于该模式的高成效因子束；例如[[Cooperative Learning|合作学习]]既通过元分析直接证实有效，更在日常结构中持续调动反思评价、[[Teacher Clarity|教师清晰度]]、反馈与[[Student-Teacher Relationship|师生关系]]等多项高排名因素协同增效，同时哈蒂支持的[[Teacher as Activator|激活型教师]]（Activator）要求将启发式讲解与激活参与结合，拒斥老式独白满堂灌。[[Argument_Kremers_2014_CooperativeLearning|(Kremers, 2014, pp. 78, 83–88)]]
+> **[[Effective Factor Bundle|强效因子束]]视角打破孤立排行误读与传统讲授复辟** 托马斯·克雷默斯（Thomas Kremers）结合德译修订版编者沃尔夫冈·贝伊尔（Wolfgang Beywl）与克劳斯·齐勒（Klaus Zierer）提出的强效因子束（wirkstarkes Faktorenbündel）构想指出，德国教师室借《可见的学习》宣称只需传统讲授、[[Cooperative Learning|合作学习]]无效，根源于脱离文本的孤立排位误读。在 VL 体系中评判一种教学模式，必须超越单一榜单条目去追踪协同运作且内嵌于该模式的高成效因子束；例如[[Cooperative Learning|合作学习]]既通过元分析直接证实有效，更在日常结构中持续调动反思评价、[[Teacher Clarity|教师清晰度]]、反馈与[[Student-Teacher Relationship|师生关系]]等多项高排名因素协同增效，同时哈蒂支持的[[Teacher as Activator|激活型教师]]（Activator）要求将启发式讲解与激活参与结合，拒斥老式独白满堂灌。[[Argument_Kremers_2014_CooperativeLearning|(Kremers, 2014, pp. 78, 83–88)]]
 
 ---
 
@@ -404,7 +401,7 @@ updated: 2026-11-28
 > - **2009–2010 — 著作出版与新西兰学术首发论战** 《可见的学习》专著出版，汇总 800 余项元分析引发全球轰动；[[Ivan Snook|斯努克]]等学者（[[Argument_Snook_2009_NZJES|Snook et al., 2009]]）随即在《新西兰教育研究杂志》（NZJES）发表首发批判性评论，直指其底层质控缺失、0.40 门槛武断（阿司匹林反例）、忽视 70%–80% 生源方差及政策误用风险，拉开学界长达三回合的 Snook-Hattie 论战序幕；[[John Hattie|哈蒂]]发文辩护（[[Argument_Hattie_2010_NZJES|Hattie, 2010]]）后，格雷斯（[[Argument_Grace_2010_NZJES|Grace, 2010]]）进一步发表学理质询，区隔学术领域批评者与[[Critic and Conscience of Society|社会的批评者与良知]]，指认排除非学校因素的[[Educational Reductionism|教育还原主义]]为维持现状与推卸阶级治理责任提供政治掩护。
 > - **2011 — [[Didaktik|欧陆教学论]]系统审视与双重困境提出** 德国学者[[Ewald Terhart|特哈特]]（[[Argument_Terhart_2011_JCS|Terhart, 2011]]）在《课程研究杂志》（JCS）发表首篇国际长篇书评，从德语教学论（Didaktik）与教化（[[Bildung]]）传统指出 VL 存在严重的学科实质内容真空（“肉在哪里”），通过福柯视角揭示其视觉隐喻下潜藏的现代化教师隐性主导与全景监控，并提出二阶元分析同时受制于[[Stability vs. Variability Dilemma|稳定性假说]]与变异性假说的内在双重困境。
 > - **2014 — 德语区系统引介评注与“圣杯神话”去魅** 特哈特主持编撰德语学界对话专著《讨论中的哈蒂研究》（[[Argument_Terhart_2014_HolyGrail|Terhart, 2014]]），评注德译本《让学习可见》（*Lernen sichtbar machen*），从[[Process-Product Paradigm|过程-结果范式]]的[[Streetlight Effect|路灯效应]]剖析其对道德判断、审美陶冶与民主公民等不可度量育人维度的遮蔽，以福柯视角解构“大眼睛”双向注视背后的微观心理规训与全面学习狂热，并最终定性其为启发反思的经验矿藏而非机械操作药方。
-> - **2010–2018 — 品牌化扩张与全球政策采纳** 随着 商业化品牌运作 的推进，[[Cognition Education]] 与 [[Corwin Press|Corwin]]（[[Sage]] 集团）将 VL 转化为全球专业发展培训品牌；英国 [[Education Endowment Foundation|EEF]]、澳大利亚 [[Gonski 2.0]] 改革、维多利亚州 [[Victorian HITS and Literacy Toolkit|HITS]] 以及[[Danish Public School Reform|丹麦公立学校改革]]等相继将 VL 列为政策基准。[[Argument_Bates_2017_CognitionEducationTrust|(Bates, 2017)]]; [[Argument_Qvortrup_2019_NordSTEP|(Qvortrup, 2019)]]
+> - **2010–2018 — 品牌化扩张与全球政策采纳** 随着商业化品牌运作的推进，[[Cognition Education]] 与 [[Corwin Press|Corwin]]（Sage 集团）将 VL 转化为全球专业发展培训品牌；英国 [[Education Endowment Foundation|EEF]]、澳大利亚 [[Gonski 2.0]] 改革、维多利亚州 [[Victorian HITS and Literacy Toolkit|HITS]] 以及[[Danish Public School Reform|丹麦公立学校改革]]等相继将 VL 列为政策基准。[[Argument_Bates_2017_CognitionEducationTrust|(Bates, 2017)]]; [[Argument_Qvortrup_2019_NordSTEP|(Qvortrup, 2019)]]
 > - **2016 — 德语计量方法学系统质询与数学公理推导** [[Christof Wecker|韦克尔]]等人（[[Argument_Wecker_2016_ZfE|Wecker et al., 2016]]）在《教育科学杂志》（*Zeitschrift für Erziehungswissenschaft*）发表系统性批判，首次从[[Fixed-Effect Model|固定效应模型]]数学公理推导了二级元分析的代数等价性与六步规范规程，实证揭示[[John Hattie|哈蒂]]因混淆[[Standard Error|标准误]]、硬造假误差与忽略 93% 重叠导致网络学习排名雪崩，在科学上判定超级元分析不可行。
 > - **2017 — 数理统计审计与伪科学纸牌屋定性** 加拿大统计学家伯杰龙与里瓦尔（[[Argument_Bergeron_2017_MJE|Bergeron & Rivard, 2017]]）在《麦吉尔教育学刊》发表系统审查，通过受控模拟证实三类合法公式对同一数据得出完全相反排名，揭示[[Common Language Effect Size|普通语言效应量]]负概率与相关换算数学爆炸（$r=0.196 \to d=0.40$ 仅解释 3.85% 方差），确立教育研究全流程必须引入独立专业统计咨询。
 > - **2018 — 教育哲学与教学论审查：[[Pure Evaluation|纯粹评价]]与[[Epistemology|认识论]][[Category Mistake|范畴错误]]** 丹麦学者罗默（[[Argument_Rømer_2018_EPT|Rømer, 2018]]）在《教育哲学与理论》（EPT）发表哲学批判，将可见学习定性为教育与教学完全屈从于简陋评价图式（纯粹评价）的产物；通过对反馈概念的[[Philosophical Analysis in Education|哲学分析]]，论证哈蒂将[[Feedback|教学反馈]]窄化为“缩小当前状态与目标差距”在逻辑上混淆了目的、手段与评估，构成范畴错误；并揭示哈蒂试图依托波普尔世界三理论确立客观证据基础，实质理论建构却滑向[[Radical Constructivism|激进建构主义]]与独我论，形成认识论自相矛盾。
@@ -458,13 +455,13 @@ updated: 2026-11-28
 > - **数据与文化局限** 原始元分析主要基于英语国家历史文献，直接跨语境迁移到非英语国家或不同社会文化体制中存在显著适应性障碍。[[Argument_Golovchin_2019_ESC|(Golovchin, 2019, p. 232)]]
 
 > [!warning|limits] 适用局限
-> 元分析所汇总的标准化测验多偏向于测量表层知识与常规技能，对深层[[Critical Thinking\|批判性思维]]、概念建构与非认知福祉的测量覆盖度存在天然局限；同时全库 27% 存在组间、组内与[[Correlational Research|相关设计]]的违规混并，加权缺失进一步放大了极端偏倚。[[Argument_Qvortrup_2015_Paideia\|(Qvortrup, 2015, p. 29)]]; [[Argument_Kalmendal_2025_PsyArXiv\|(Kalmendal et al., 2025, p. 16)]]
+> 元分析所汇总的标准化测验多偏向于测量表层知识与常规技能，对深层[[Critical Thinking|批判性思维]]、概念建构与非认知福祉的测量覆盖度存在天然局限；同时全库 27% 存在组间、组内与[[Correlational Research|相关设计]]的违规混并，加权缺失进一步放大了极端偏倚。[[Argument_Qvortrup_2015_Paideia|(Qvortrup, 2015, p. 29)]]; [[Argument_Kalmendal_2025_PsyArXiv|(Kalmendal et al., 2025, p. 16)]]
 
 ---
 
 > [!empirical-divider]
 
-> [!ma-table]- [[Meta-meta-analysis\|二阶元分析]]结果
+> [!ma-table]- [[Meta-meta-analysis|二阶元分析]]结果
 > <span class="scrollable-table-marker concept-second-order-meta-table-marker" aria-hidden="true"></span>
 >
 > | 二阶[[Meta-analysis\|元分析]] | 效应值 | 95% CI | 效应指标与模型 | 证据规模 $M$ / $E$ / $k$ / $N$ | 当前概念角色与总体结果 | [[Heterogeneity\|异质性]]与 95% PI | 关键解释边界 |
@@ -472,7 +469,7 @@ updated: 2026-11-28
 > | [[Argument_Hattie_2005_ACER\|Hattie (2005)]] | <span class="mx-bar ef-bar" title="SMD 0.40"><span class="b8"></span></span>0.40 | — | 标准化均值差 $d$；全域元综合分布 | $M > 100$；$k > 300,000$ 项底层原始研究 | 干预因素：宏观教学与学校创新综合 | 效应量呈正态分布，绝大多数干预 $d > 0$ | 确立 $d=0.40$ 为全行业平均关节点基准，不代表单一干预在特定情境下的确定性效果；注：效应量分布标准差 $\approx 0.20$ |
 > | Hattie (2009, 2015b); [[Visible Learning Meta-X]] | <span class="mx-bar ef-bar" title="SMD 0.40"><span class="b8"></span></span>0.40 | — | 标准化均值差 $d$；排名矩阵与二阶汇聚模型 | $M > 800$（2009版）/ 2,100+（Meta-X 现行版）；涵盖数万项原始研究与超 3 亿学生 | 干预因素：基础教育与高等教育教学影响因素综合（滚存至 Meta-X 数据库） | 因子效应跨度从 $d = -0.34$ 至 $d = 1.56$ | 汇总横跨数十年跨国研究，存在原始测验工具偏向表层技能与早期人工单方录入局限 |
 
-> [!ref-table]- 其他实证结果（无[[Effect Size\|效应量]]）
+> [!ref-table]- 其他实证结果（无[[Effect Size|效应量]]）
 > <span class="concept-other-empirical-table-marker" aria-hidden="true"></span>
 >
 > | 研究 | 样本与情境 | 研究设计 | [[Variable\|变量]]或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
@@ -515,13 +512,13 @@ updated: 2026-11-28
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Hattie_2005_ACER\|Hattie (2005)]] — 奠定 VL 理论与统计框架，提出 $d=0.40$ 关节点、30% 教师方差贡献、[[Assessment Tools for Teaching and Learning\|asTTle]] 形成性三提问与[[Learning Progression\|学业进阶]]共享语言。
-> - [[Argument_Hattie_2015_SOTLP\|Hattie (2015a)]] — 提炼八项教师思维框架、DIE 教学循环及高等教育情境下的六项高影响条件。
-> - [[Argument_Hattie_2015_Paideia\|Hattie (2015b)]] — 回应方法学与学习层次质疑，阐明 $d=0.40$ 作为比较起点的语境条件、Rowland 测试反馈分化（$d=0.03$ 至 $0.73$）与三项民主问题化追问。
-> - [[Argument_Hansen_2015_Paideia\|Hansen et al. (2015)]] — 梳理北欧学界接受谱系，将 VL 核心压缩为教师持续评估自身教学影响的专业姿态。
-> - [[Argument_Laursen_2015_Paideia\|Laursen (2015)]] — 对照丹麦本土实证与国际教学综合，发现学生社会背景解释力显著强于国家文化，并指出频繁测试边际效应与反馈问项口径偏差。
-> - [[Argument_ONeill_2012_NZJES\|O'Neill (2012)]] — 解剖新西兰财政部 2011 年简报如何过滤原著警示，借混淆师生比与大学评教“教学质量”为削减教育投入辩护。
-> - [[Argument_ONeill_2016_Report\|O'Neill et al. (2016)]] — 追踪公共研发与营利专营交织的政策创业网络，披露 2011–2015 年间累计超 86.9 万新西兰元第三方劳务报酬明细。
+> - [[Argument_Hattie_2005_ACER|Hattie (2005)]] — 奠定 VL 理论与统计框架，提出 $d=0.40$ 关节点、30% 教师方差贡献、[[Assessment Tools for Teaching and Learning|asTTle]] 形成性三提问与[[Learning Progression|学业进阶]]共享语言。
+> - [[Argument_Hattie_2015_SOTLP|Hattie (2015a)]] — 提炼八项教师思维框架、DIE 教学循环及高等教育情境下的六项高影响条件。
+> - [[Argument_Hattie_2015_Paideia|Hattie (2015b)]] — 回应方法学与学习层次质疑，阐明 $d=0.40$ 作为比较起点的语境条件、Rowland 测试反馈分化（$d=0.03$ 至 $0.73$）与三项民主问题化追问。
+> - [[Argument_Hansen_2015_Paideia|Hansen et al. (2015)]] — 梳理北欧学界接受谱系，将 VL 核心压缩为教师持续评估自身教学影响的专业姿态。
+> - [[Argument_Laursen_2015_Paideia|Laursen (2015)]] — 对照丹麦本土实证与国际教学综合，发现学生社会背景解释力显著强于国家文化，并指出频繁测试边际效应与反馈问项口径偏差。
+> - [[Argument_ONeill_2012_NZJES|O'Neill (2012)]] — 解剖新西兰财政部 2011 年简报如何过滤原著警示，借混淆师生比与大学评教“教学质量”为削减教育投入辩护。
+> - [[Argument_ONeill_2016_Report|O'Neill et al. (2016)]] — 追踪公共研发与营利专营交织的政策创业网络，披露 2011–2015 年间累计超 86.9 万新西兰元第三方劳务报酬明细。
 > - [[Argument_Terhart_2011_JCS|Terhart (2011)]] — 从欧陆教学论与教化传统批判可见学习抽空学科实质内容与课程合法化反思的形式主义局限。
 > - [[Argument_Terhart_2014_HolyGrail|Terhart (2014)]] — 编撰德语学界对话专著，评注德译本《让学习可见》，从过程-结果范式与“路灯效应”揭示其对不可度量育人维度的排斥，借助福柯权力视角解构双向注视隐喻的微观规训风险，将其定性为反思工具而非操作药方。
 > - [[Argument_Koller_2014_WhatWorks|Köller (2014)]] — 立足德语区实证教育研究，区隔表层结构与深层结构，基于 [[COACTIV]] 等追踪数据直接驳斥哈蒂低估[[Teacher Subject Matter Knowledge|教师学科知识]]（$d=0.09$）的论断，提出以认知激活、有效班级管理与建设性支持为维度的循证教学改进规程。
@@ -531,24 +528,24 @@ updated: 2026-11-28
 > - [[Argument_Kremers_2014_CooperativeLearning|Kremers (2014)]] — 驳斥将《可见的学习》误读为传统讲授复辟的倾向，从显性效应量与强效因子束交互论证[[Cooperative Learning|合作学习]]的高成效与实践边界（pp. 78–88）。
 > - [[Argument_Reiss_Bernhard_2014_MathematicsEducation|Reiss and Bernhard (2014)]] — 以数学问题解决为例拆解两类问题因子排名反差背后的关键词聚合与算术平均掩盖机制，论证理论模型与国别语境校准的必要性（pp. 89–98）。
 > - [[Argument_Demantowsky_Waldis_2014_HistoryEducation|Demantowsky and Waldis (2014)]] — 从[[History Didactics|历史教学论]]审视可见学习的学科性缺口与文化边界，将可见性、教师专业化与学习策略转译为历史课堂的诊断与叙事框架（pp. 101–116）。
-> - [[Argument_Fredens_2015_Paideia\|Fredens (2015)]] — 从学习科学与脑科学视角解读 VL，提出“使学校成为反馈文化”的组织转型主张。
-> - [[Argument_Nordahl_2015_Paideia\|Nordahl (2015)]] — 斯堪的纳维亚学派将 VL 重构为校本改进、[[Teacher Collaboration|教师协作]]研讨与能力建设的微观实践路径。
-> - [[Argument_Eacott_2017_SLM\|Eacott (2017)]] — 结合澳大利亚测试下滑恐慌与效率崇拜历史类比，剖析 [[School Leadership\|学校领导]]向[[Cult of the Guru\|大师崇拜]]与新泰勒主义规训的制度锁定条件。
-> - [[Argument_Simpson_2017_JEdPolicy\|Simpson (2017)]] — 揭示元分析工具包在零干预对照、窄化人群范围限制（[[Floor and Ceiling Effects\|range restriction]]）与开发者自编测验（2 倍效应虚增）上的系统偏差。
-> - [[Argument_Wrigley_2018_BERJ\|Wrigley (2018)]] — 解构从 RCT、元分析到元-元分析的三级统计简化与异质抹除，指出 0.40 关节点忽视干预时长、学龄特征与课程广度。
-> - [[Argument_Eacott_2019_IJLE\|Eacott (2019)]] — 批判 VL 在行政与商业推广中异化为[[Neo-Taylorism\|新泰勒主义]]控制与[[Cult of the Guru\|大师崇拜]]的制度风险。
-> - [[Argument_Simpson_2019_ERE\|Simpson (2019)]] — 通过匈牙利语 *oktatás* 思想实验论证高排名主要反映低噪声实验清晰度，澄清信噪比与真实教育影响力的范畴混淆。
-> - [[Argument_Wrigley_2019_ERE\|Wrigley and McCusker (2019)]] — 检视 EEF 与 VL 跨级均值对实验异质性与窄化证据的放大，警示其对教育民主讨论与多元课程目标的挤压。
-> - [[Argument_Qvortrup_2015_Paideia\|Qvortrup (2015)]] — 批判 VL 测量工具对表层技能的偏向，倡导建立区分知识层次的动态学习模型。
+> - [[Argument_Fredens_2015_Paideia|Fredens (2015)]] — 从学习科学与脑科学视角解读 VL，提出“使学校成为反馈文化”的组织转型主张。
+> - [[Argument_Nordahl_2015_Paideia|Nordahl (2015)]] — 斯堪的纳维亚学派将 VL 重构为校本改进、[[Teacher Collaboration|教师协作]]研讨与能力建设的微观实践路径。
+> - [[Argument_Eacott_2017_SLM|Eacott (2017)]] — 结合澳大利亚测试下滑恐慌与效率崇拜历史类比，剖析 [[School Leadership|学校领导]]向[[Cult of the Guru|大师崇拜]]与新泰勒主义规训的制度锁定条件。
+> - [[Argument_Simpson_2017_JEdPolicy|Simpson (2017)]] — 揭示元分析工具包在零干预对照、窄化人群范围限制（[[Floor and Ceiling Effects|range restriction]]）与开发者自编测验（2 倍效应虚增）上的系统偏差。
+> - [[Argument_Wrigley_2018_BERJ|Wrigley (2018)]] — 解构从 RCT、元分析到元-元分析的三级统计简化与异质抹除，指出 0.40 关节点忽视干预时长、学龄特征与课程广度。
+> - [[Argument_Eacott_2019_IJLE|Eacott (2019)]] — 批判 VL 在行政与商业推广中异化为[[Neo-Taylorism|新泰勒主义]]控制与[[Cult of the Guru|大师崇拜]]的制度风险。
+> - [[Argument_Simpson_2019_ERE|Simpson (2019)]] — 通过匈牙利语 *oktatás* 思想实验论证高排名主要反映低噪声实验清晰度，澄清信噪比与真实教育影响力的范畴混淆。
+> - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 检视 EEF 与 VL 跨级均值对实验异质性与窄化证据的放大，警示其对教育民主讨论与多元课程目标的挤压。
+> - [[Argument_Qvortrup_2015_Paideia|Qvortrup (2015)]] — 批判 VL 测量工具对表层技能的偏向，倡导建立区分知识层次的动态学习模型。
 > - [[Argument_Wecker_2016_ZfE|Wecker et al. (2016)]] — 推导两级[[Fixed-Effect Model|固定效应模型]]代数等价性定理，基于 Eisenstaedt、Haas 及 Olson & Wisher 等案例实证揭示[[Meta-meta-analysis|二级元分析]]在当前学术发表体制下的不可行性。
-> - [[Argument_Steiner-Khamsi_2024_CE\|Steiner-Khamsi, Martens, et al. (2024)]] — 比较北欧五国课程改革引用链，实证揭示法定行政法令阶段对个体学术明星引文过滤超 95%（pp. 547–548）。
-> - [[Argument_Kelly_2025_ROE\|Kelly et al. (2025)]] — 比较英格兰、苏格兰与德国[[School Leadership\|学校领导]]者的[[Research Utilization\|证据使用]]经验，实证指出苏格兰校长面对 VL 等流行概念时，依托“[[Practitioner Enquiry\|实践者探究]]”（Practitioner Enquiry）与[[Contributory Expertise\|贡献型专长]]进行批判性审视与情境化校准。（pp. 20–21）
-> - [[Argument_Kalmendal_2025_PsyArXiv\|Kalmendal et al. (2025)]] — 开展[[Preregistration|预注册]]全库[[Metascience|元科学]]审计，实证揭示 VL 体系仅 19% 满足 [[PICO Framework|PICO]] 标准且仅 2 项可复现数据提取，为学界彻底终结该体系的政策依赖提供了实证定论。
-> - [[Argument_Hagevold_Forsstrom_Keles_2026_ERR\|Hagevold et al. (2026)]] — 基于 109 项实证研究的框架综合批判个体缺陷归因与工具性问责，论证学校研究使用需要转向依托信任与可持续结构的集体专业整合。
-> - [[Argument_Johnson_2023_CritEduc\|Johnson and Janzen (2023)]] — 运用[[Cargo Cult Science|货物崇拜科学]]、劳动过程监控与政治经济学批判框架，系统解构 VL 的简单算术平均算法缺陷、对[[Class Size|班级规模]][[Meta-analysis|元分析]]的失真提取以及兼任商业咨询机构董事的高额版税收益链条。
-> - [[Argument_Golovchin_2019_ESC\|Golovchin (2019)]] — 运用精确变差系数（$V_\sigma = 56.87\%$）对 Hattie [[Effect Size|效应量]]数据集进行数学同质性检验，实证证实其严重离散不均；结合全俄教师面临 79% 报表重压与去专业化现实，全面评估了 VL 对俄罗斯教育政策的不可适用性。
+> - [[Argument_Steiner-Khamsi_2024_CE|Steiner-Khamsi, Martens, et al. (2024)]] — 比较北欧五国课程改革引用链，实证揭示法定行政法令阶段对个体学术明星引文过滤超 95%（pp. 547–548）。
+> - [[Argument_Kelly_2025_ROE|Kelly et al. (2025)]] — 比较英格兰、苏格兰与德国[[School Leadership|学校领导]]者的[[Research Utilization|证据使用]]经验，实证指出苏格兰校长面对 VL 等流行概念时，依托“[[Practitioner Enquiry|实践者探究]]”（Practitioner Enquiry）与[[Contributory Expertise|贡献型专长]]进行批判性审视与情境化校准。（pp. 20–21）
+> - [[Argument_Kalmendal_2025_PsyArXiv|Kalmendal et al. (2025)]] — 开展[[Preregistration|预注册]]全库[[Metascience|元科学]]审计，实证揭示 VL 体系仅 19% 满足 [[PICO Framework|PICO]] 标准且仅 2 项可复现数据提取，为学界彻底终结该体系的政策依赖提供了实证定论。
+> - [[Argument_Hagevold_Forsstrom_Keles_2026_ERR|Hagevold et al. (2026)]] — 基于 109 项实证研究的框架综合批判个体缺陷归因与工具性问责，论证学校研究使用需要转向依托信任与可持续结构的集体专业整合。
+> - [[Argument_Johnson_2023_CritEduc|Johnson and Janzen (2023)]] — 运用[[Cargo Cult Science|货物崇拜科学]]、劳动过程监控与政治经济学批判框架，系统解构 VL 的简单算术平均算法缺陷、对[[Class Size|班级规模]][[Meta-analysis|元分析]]的失真提取以及兼任商业咨询机构董事的高额版税收益链条。
+> - [[Argument_Golovchin_2019_ESC|Golovchin (2019)]] — 运用精确变差系数（$V_\sigma = 56.87\%$）对 Hattie [[Effect Size|效应量]]数据集进行数学同质性检验，实证证实其严重离散不均；结合全俄教师面临 79% 报表重压与去专业化现实，全面评估了 VL 对俄罗斯教育政策的不可适用性。
 > - [[Argument_Rømer_2018_EPT|Rømer (2018)]] — 从教育哲学与教学论视角展开概念审查，指出可见学习是教学屈从于简陋评价理论的产物，揭示反馈概念界定中的[[Category Mistake|范畴错误]]及挪用波普尔世界三理论时产生的[[Epistemology|认识论]]自相矛盾。
-> - [[Argument_Nielsen_2021_IRTP\|Nielsen and Klitmøller (2021b)]] — 结合[[Jürgen Habermas|哈贝马斯]][[Legitimation Crisis|合法化危机]]与舍恩[[Technical Rationality|技术理性]]理论，实证剖析丹麦 2014 年教育改革，揭示 VL 的流行实质在于满足了国家行政管理的技术控制与自我证成需求。
+> - [[Argument_Nielsen_2021_IRTP|Nielsen and Klitmøller (2021b)]] — 结合[[Jürgen Habermas|哈贝马斯]][[Legitimation Crisis|合法化危机]]与舍恩[[Technical Rationality|技术理性]]理论，实证剖析丹麦 2014 年教育改革，揭示 VL 的流行实质在于满足了国家行政管理的技术控制与自我证成需求。
 > - [[Argument_Nielsen_2021_NordPsych|Nielsen and Klitmøller (2021a)]] — 思想史考证证实其[[Behaviorism|行为主义]]与技术理性的学理渊源，揭露剔除 [[Socioeconomic Status|SES]] 的阶级盲偏见与 0.40 修辞门槛导致的学段误判，并通过对覆盖 92% 样本的 5 大反馈元分析文献学细读揭示底层[[Construct|构念]]错位。
 > - [[Argument_Grace_2010_NZJES|Grace (2010)]] — 针对 NZJES 首发论战发表批判，区隔学术领域批评者与[[Critic and Conscience of Society|社会的批评者与良知]]，揭露排除非学校因素的[[Educational Reductionism|教育还原主义]]为政策推卸阶级不平等责任提供掩护。
 > - [[Argument_Knudsen_2017_NordSTEP|Knudsen (2017)]] — 借助[[Science and Technology Studies|科学技术研究]]（STS）考察 VL 的跨国商业特许专营与脚本化实施规程，揭示客观语音[[Transcription in Qualitative Research|转录]]打破教师 80% 课堂盲区、10 至 12 周大周期[[Success Criteria|成功标准]]与表层至深层认知进阶，直击[[John Hattie|哈蒂]]自称统计测量者与实质推行强固教学模型之间的身份张力。

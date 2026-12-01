@@ -51,11 +51,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-19
-updated: 2026-11-28
----
-
-（可见课堂）
-
+updated: 2026-12-01
 ---
 
 > [!instrument-profile] Visible Classroom
@@ -66,9 +62,7 @@ updated: 2026-11-28
 
 ---
 
-### 2014 年英国试点的人工转写与编码
-
-> [!instrument-profile] 人工实时转写与教学行为编码
+> [!case] 2014 年英国试点的人工转写与编码
 > 教师声音传给英国转写员，转写文本再由编码员按教学实践评价准则记录频次。每份转写分配十五至三十分钟编码时间；新编码员与有经验编码员在练习材料上达到至少 80% 一致后开始正式编码，项目经理核查数据。学生原声不进入转写文本。[[Argument_Skipp_Tanner_2015_EEF|(Skipp & Tanner, 2015, pp. 6, 9, 29)]]
 
 > [!observation-focus]- 教学实践编码准则（表 A1）

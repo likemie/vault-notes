@@ -10,9 +10,9 @@ subtype: event
 region: russia
 fact_region: "russia"
 fact_kind: "event"
-fact_related_count: 33
-fact_related_level: 3
-fact_related_stars: "💎"
+fact_related_count: 29
+fact_related_level: 2
+fact_related_stars: "⭐⭐"
 fact_related_color: "#fef3c7"
 tags:
 - visible-learning
@@ -28,8 +28,6 @@ related_concepts:
   - "[[Critical Thinking]]"
   - "[[School Effectiveness]]"
   - "[[Academic Achievement]]"
-  - "[[Document]]"
-  - "[[Champ]]"
   - "[[School Leadership]]"
   - "[[Alienation]]"
   - "[[Performance Indicators]]"
@@ -37,8 +35,6 @@ related_concepts:
   - "[[Neoliberalism]]"
   - "[[Ecological Validity]]"
   - "[[Normal School]]"
-  - "[[Homophily]]"
-  - "[[The Sublime]]"
   - "[[Teacher Subject Matter Knowledge]]"
   - "[[Inquiry-Based Learning]]"
   - "[[Theoretical Perspective]]"
@@ -62,9 +58,7 @@ related_arguments:
 confidence: medium
 status: active
 created: '2026-05-02'
-updated: 2026-11-28
----
-
+updated: 2026-12-01
 ---
 
 > [!claim] 核心定性
@@ -92,9 +86,9 @@ updated: 2026-11-28
 > *Hattie, J. (2017). Vidimoe obuchenie: sintez rezul'tatov bolee 800 meta-analizov v otnoshenii dostizhenii [Visible Learning: A Synthesis of Over 800 Meta-Analyses Relating to Achievement]. Moscow: Natsional'noe obrazovanie. 496 p.*
 
 > [!citation-card] Borisenko 权威正面书评
-> 《可见的学习》的出版是近年来翻译教育[[Document|文献]]出版领域的主要事件之一。迄今为止，这是唯一一部对影响学童教育成就的最重要因素进行系统评估的科学著作。[[Argument_Golovchin_2019_ESC|(Golovchin, 2019, p. 237, citing Borisenko, 2018)]]
+> 《可见的学习》的出版是近年来翻译教育文献出版领域的主要事件之一。迄今为止，这是唯一一部对影响学童教育成就的最重要因素进行系统评估的科学著作。[[Argument_Golovchin_2019_ESC|(Golovchin, 2019, p. 237, citing Borisenko, 2018)]]
 >
-> *"The publication of 'Visible Learning' is one of the main events in the [[Champ|field]] of publishing translated pedagogical literature in recent years. She notes that so far it is the only scientific work 'in which the most important factors affecting the educational achievements of schoolchildren are evaluated'."*
+> *"The publication of 'Visible Learning' is one of the main events in the field of publishing translated pedagogical literature in recent years. She notes that so far it is the only scientific work 'in which the most important factors affecting the educational achievements of schoolchildren are evaluated'."*
 
 > [!citation-card] 政策拒斥结论
 > 在俄罗斯教育政策框架内推行哈蒂的观点是不适用的，因为这可能引发消极后果并带来一系列新问题（特别是在追求‘[[School Leadership|学校领导力]]’的过程中加剧教师职业的官僚化职能）。……即使官僚压力的轻微增加，也可能成为中小学教师以大规模‘退出职业’为形式的抗议活动的催化剂。[[Argument_Golovchin_2019_ESC|(Golovchin, 2019, pp. 240–241)]]
@@ -129,13 +123,13 @@ updated: 2026-11-28
 
 > [!finding-cards] 关键历史后果
 > - **终结单向赞美神话** 首次将西方学界长达十年的批判武器（Snook、Terhart、Eacott、Slavin、McKnight 等）全面引入俄语语境，扭转了引介初期毫无抵抗的全面背书局面。[[Argument_Golovchin_2019_ESC|(Golovchin, 2019, pp. 229, 236–238)]]
-> - **数理检验的范式确立** 创立了以变差系数（Variation Coefficient, $V_\sigma$）检验二阶综合数据[[Homophily|同质性]]的实证路径，证实 Hattie 模型总体波动高达 56.87%，远超 33% 的同质性安全标准。[[Argument_Golovchin_2019_ESC|(Golovchin, 2019, pp. 238–239)]]
+> - **数理检验的范式确立** 创立了以变差系数（Variation Coefficient, $V_\sigma$）检验二阶综合数据同质性的实证路径，证实 Hattie 模型总体波动高达 56.87%，远超 33% 的同质性安全标准。[[Argument_Golovchin_2019_ESC|(Golovchin, 2019, pp. 238–239)]]
 > - **揭示[[Policy Borrowing|政策借用]]制度陷阱** 明确了外来循证模型与本土制度环境的冲突机理：在教师职业认同脆弱的土壤中叠加量化监控，将直接引爆集体转行离职的制度危机。[[Argument_Golovchin_2019_ESC|(Golovchin, 2019, pp. 240–241)]]
 
 > [!stat-cards]- 核心历史数据
 > - **56.87%** Hattie 纳入的 133 项正向[[Effect Size|效应量]]在数理检验中的总体变差系数，处于极度不均匀区间。
 > - **79%** 俄罗斯总统行政学院（RANEPA 2018）全俄监测中反映报表文书显著增加、工作急剧加重的中学教师比例。[[Argument_Golovchin_2019_ESC|(Golovchin, 2019, p. 240)]]
-> - **16% vs. 66%+** 全俄民调（VTsIOM 2018）中认为教师职业[[The Sublime|崇高]]受尊重的公民仅 16%，而[[Teaching and Learning International Survey|TALIS]]-2013 显示新加坡、韩国等亚洲国家超三分之二教师认同自身社会价值。[[Argument_Golovchin_2019_ESC|(Golovchin, 2019, p. 239)]]
+> - **16% vs. 66%+** 全俄民调（VTsIOM 2018）中认为教师职业崇高受尊重的公民仅 16%，而[[Teaching and Learning International Survey|TALIS]]-2013 显示新加坡、韩国等亚洲国家超三分之二教师认同自身社会价值。[[Argument_Golovchin_2019_ESC|(Golovchin, 2019, p. 239)]]
 > - **>25%** 沃洛格达州打算近期转行离职的教师中，将行政文书与官僚化压力作为首要退职动因的比例。[[Argument_Golovchin_2019_ESC|(Golovchin, 2019, pp. 240–241)]]
 
 ---
@@ -157,7 +151,7 @@ updated: 2026-11-28
 > [!citation-card] Golovchin 论俄语文献批判缺位
 > 出于某种原因，西方批评者的论点在俄语文献中完全未被提及。……这导致俄罗斯教育界在面对外来循证方案时失去了必要的批判性反思与风险预警。[[Argument_Golovchin_2019_ESC|(Golovchin, 2019, p. 229)]]
 >
-> *"For some reason, the arguments of critics have not been mentioned in Russian literature ... which CREATES a biased positive perception of [[Visible Learning]]."*
+> *"For some reason, the arguments of critics have not been mentioned in Russian literature ... which creates a biased positive perception of [[Visible Learning]]."*
 
 ---
 

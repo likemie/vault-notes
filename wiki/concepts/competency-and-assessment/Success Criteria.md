@@ -8,7 +8,7 @@ aliases:
 summary: "伴随学习意图向学生显性呈现的具体质性表现指标、证据特征与进阶阶梯，用于判定学生在何种程度上达成了预期的认知理解与能力目标"
 type: concept
 domain: "competency-and-assessment"
-related_count: 34
+related_count: 33
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -27,14 +27,11 @@ related_concepts:
   - "[[Dialogue in Education]]"
   - "[[Chain of Evidence]]"
   - "[[Scaffolding]]"
-  - "[[Self-control]]"
   - "[[Variable]]"
   - "[[Learning Progression]]"
   - "[[Evidence-Based Teaching]]"
   - "[[Formative Assessment]]"
   - "[[Creativity]]"
-  - "[[Open-Mindedness]]"
-  - "[[Alienation]]"
   - "[[Higher-Order Thinking Skills]]"
   - "[[Heterogeneity]]"
   - "[[Academic Achievement]]"
@@ -59,12 +56,12 @@ related_arguments:
   - "[[Argument_Hattie_2015_Paideia]]"
   - "[[Argument_Skipp_Tanner_2015_EEF]]"
   - "[[Argument_Knudsen_2017_NordSTEP]]"
+  - "[[Argument_Hattie_2017_SLM]]"
+  - "[[Argument_Ross_Morrison_2021_ECNUROE]]"
 confidence: high
 status: active
 created: 2026-09-16
-updated: 2026-11-29
----
-
+updated: 2026-12-01
 ---
 
 > [!def] Success Criteria
@@ -101,7 +98,7 @@ updated: 2026-11-29
 > - **阶段性进阶梯级（Progressive Milestones）** 针对长周期复杂单元，设立中间节点（如第 3 周过程标准）与终期目标标准，帮助学生建立循序渐进的掌握路径。[[Argument_Hattie_2005_ACER|(Hattie, 2005, p. 17)]]
 > - **质性证据显性化（Observable Evidence of Understanding）** 清晰列出高水平理解所必须包含的核心[[Chain of Evidence|证据链]]条与因果机制。
 > - **去模糊化共同语言（De-mystified Shared Language）** 摒弃“有深刻见解”、“条理清晰”等主观模糊词汇，采用具体的操作性行为与逻辑描述。
-> - **支持自我与同伴调节（[[Scaffolding]] [[Self-control|self-regulation]]）** 使学生在无教师干预时，能够独立比对草稿与标准，自主发现缺漏并实施修订。
+> - **[[Scaffolding|支架]]支持自我与同伴调节（Self-regulation）** 使学生在无教师干预时，能够独立比对草稿与标准，自主发现缺漏并实施修订。
 
 > [!dimension] 成功标准的阶段分层架构（Clarke et al., 2003；Hattie, 2005）
 > - **初阶过程标准（Process / Mid-point Criteria）** 聚焦基础事实梳理、趋势描述与核心概念准确再现（如正确识别历史人口变迁曲线）。
@@ -154,7 +151,7 @@ updated: 2026-11-29
 > |---|---|---|---|
 > | **阶梯式自我调节支架** | 分阶段成功标准能将长周期任务转化为可见的进阶台阶，支持学生自主监控 | 在单元设计中区分中间过程标准与终期达标标准 | Clarke, Timperley, & Hattie (2003) |
 > | **深层因果证据牵引** | 明确因果证据链要求的标准能抑制机械记忆，牵引高阶整合思维 | 将评分与评估关注点聚焦于因果论证的逻辑严密性 | [[Argument_Hattie_2005_ACER\|Hattie (2005)]]；Sadler (1989) |
-> | **循证改进目标锚点** | 单元伊始界定成功标准为终结核验、前测诊断与增值测量确立客观基准 | 落实以学生为中心的循证教学改进规程与课程逆向设计 | [[Argument_Koller_2014_WhatWorks\|Köller (2014, p. 35)]]；Hattie (2012) |
+> | **循证改进目标锚点** | 单元伊始界定成功标准为终结核验、前测诊断与增值测量确立客观基准 | 落实以学生为中心的循证教学改进规程与课程逆向设计 | [[Argument_Koller_2014_WhatWorks\|Köller (2014, p. 35)]]；[[Argument_VonOlberg_2014_GeneralDidactics\|von Olberg (2014, pp. 53–54)]]；Hattie (2012) |
 
 ---
 
@@ -171,11 +168,11 @@ updated: 2026-11-29
 > > [!axis] 精细化标准指引 vs 限制[[Creativity|创造性]]发散
 > >
 > > - **标准化促进论** 认为标准越具体透明，弱势学生的学业差距缩小越明显，能最大限度消除隐性特权与认知模糊。
-> > - **过度规范批判论** 担忧过于微观具体的成功标准会将[[Open-Mindedness|开放性]]探究矮化为机械照方抓药，削弱学生突破既定框架的探索精神与独创性。
+> > - **过度规范批判论** 担忧过于微观具体的成功标准会将开放性探究矮化为机械照方抓药，削弱学生突破既定框架的探索精神与独创性。
 >
 > > [!axis] 原子化目标偏狭 vs 大周期成功标准的卓越具象化
 > >
-> > - **原子化目标弊端** 实践中[[Learning Intentions|学习意图]]常被[[Alienation|异化]]为孤立、碎片化且低阶的技术清单，容易挫伤学生的求知好奇心。
+> > - **原子化目标弊端** 实践中[[Learning Intentions|学习意图]]常流于孤立、碎片化且低阶的技术清单，容易挫伤学生的求知好奇心。
 > > - **大周期卓越指引** [[John Hattie|哈蒂]]反思指出若重新设计评价体系将优先使用成功标准，主张以 10 至 12 周为适宜评估周期，通过公开往届优秀范例（如 A 与 B 等级样本）向学生整体展现卓越的实质构成。[[Argument_Knudsen_2017_NordSTEP|(Knudsen, 2017, pp. 256–257)]]
 
 > [!warning|limits] 适用局限

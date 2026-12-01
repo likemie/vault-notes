@@ -9,7 +9,7 @@ aliases:
 summary: "John Hattie 在《可见学习》中用于直观展示效应量区间的半圆形仪表盘图表，直接移植自其此前主导开发的 asTTle 行政全网监控软件，被批判为将工业泰勒制控制逻辑与全景监视物化为教学图腾的伪科学视觉修辞。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 43
+related_count: 41
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -23,9 +23,7 @@ related_concepts:
   - "[[Visible Learning]]"
   - "[[Zone of Desired Effects]]"
   - "[[Heterogeneity]]"
-  - "[[Tracking]]"
   - "[[Learning Analytics]]"
-  - "[[Document]]"
   - "[[Neo-Taylorism]]"
   - "[[Disciplina and Doctrina]]"
   - "[[Self-Regulated Learning]]"
@@ -72,9 +70,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-10-16"
-updated: 2026-11-28
----
-
+updated: 2026-12-01
 ---
 
 > [!def] Barometer of Achievement
@@ -88,11 +84,11 @@ updated: 2026-11-28
 > [!citation-card] 气压计图表的行政监控软件渊源
 > 《可见学习》中标志性的气压计图表是直接取自哈蒂为新西兰教育部开发的 asTTle 计算机系统，有别于纯粹的科普插图。该系统的管理界面专门设计用于支持学校管理层对全校 6 个科目的软件运行与测验实施情况进行全网实时追踪，将行政问责的监控逻辑直接内嵌于图表结构之中。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, p. 28)]]
 >
-> *The iconic barometer graphics throughout Visible Learning were borrowed directly from the administrative interface of the asTTle computer system developed by Hattie for the New Zealand Ministry of Education, which explicitly supported managerial [[Tracking]] of software usage across six subjects.*
+> *The iconic barometer graphics throughout Visible Learning were borrowed directly from the administrative interface of the asTTle computer system developed by Hattie for the New Zealand Ministry of Education, which explicitly supported managerial tracking of software usage across six subjects.*
 
 > [!boundary]- 概念边界
 > - 不等于 [[Zone of Desired Effects|期望效应区]]（Zone of Desired Effects） — 期望效应区是数值门槛标准（$d \ge 0.40$），成就气压计是将该数值阈值及各区间可视化的仪表盘媒介载体。
-> - 不等于仪表板数据分析系统（Dashboard Analytics） — 现代[[Learning Analytics|学习分析]]仪表板反映真实的个体学习行为日志，而成就气压计是对跨异质性[[Document|文献]]的宏观[[Meta-meta-analysis|二阶元分析]]合成值的静态符号拟态。
+> - 不等于仪表板数据分析系统（Dashboard Analytics） — 现代[[Learning Analytics|学习分析]]仪表板反映真实的个体学习行为日志，而成就气压计是对跨异质性文献的宏观[[Meta-meta-analysis|二阶元分析]]合成值的静态符号拟态。
 > - 不适用于动态微观课堂互动 — 无法反映师生对话质量、情境生成性问题与人际伦理关怀。
 
 ---
@@ -155,8 +151,8 @@ updated: 2026-11-28
 > [!concept-proposition] 命题三｜单维度气压计表盘压缩研究异质性与因素交互机制，仅反映试验清晰度与行政问责导向
 > **单维度量化压缩与试验清晰度错觉** 阐明气压计如何将方法异质的元分析与动态因素协同简化为单一刻度，导致测量内涵错位与行政规训强化。
 
-> [!claim] [[Ewald Terhart|Terhart, E.]]; Reiss, K. & Bernhard, S.
-> **异质经验参数丢失与因素协同遮蔽** [[Ewald Terhart|埃瓦尔德·特哈特]]（Ewald Terhart）在分析四级气压计区间时指出，尽管表盘视觉呈现直观，却将迥异的研究方法、测量工具与教学情境强行压缩至单一度量刻度，制造出客观确定性的量化假象并抹杀了具体的经验参数。克里斯蒂娜·赖斯与斯特凡·伯恩哈德（Kristina Reiss & Stefan Bernhard）在数学问题解决研究中进一步说明，脱离理论框架孤立阅读气压计式的排名与平均效应量，既无法揭示因素之间的配合规律，也难以为课堂教学设计提供可靠指引。[[Argument_Terhart_2011_JCS|(Terhart, 2011, p. 433)]]; [[Argument_Reiss_Bernhard_2014_MathematicsEducation|(Reiss & Bernhard, 2014, pp. 97–98)]]
+> [!claim] [[Ewald Terhart|Terhart, E.]]; Reiss, K. & Bernhard, M.
+> **异质经验参数丢失与因素协同遮蔽** [[Ewald Terhart|埃瓦尔德·特哈特]]（Ewald Terhart）在分析四级气压计区间时指出，尽管表盘视觉呈现直观，却将迥异的研究方法、测量工具与教学情境强行压缩至单一度量刻度，制造出客观确定性的量化假象并抹杀了具体的经验参数。克里斯蒂娜·赖斯与马蒂亚斯·伯恩哈德（Kristina Reiss & Matthias Bernhard）在数学问题解决研究中进一步说明，脱离理论框架孤立阅读气压计式的排名与平均效应量，既无法揭示因素之间的配合规律，也难以为课堂教学设计提供可靠指引。[[Argument_Terhart_2011_JCS|(Terhart, 2011, p. 433)]]; [[Argument_Reiss_Bernhard_2014_MathematicsEducation|(Reiss & Bernhard, 2014, pp. 97–98)]]
 
 > [!claim] [[Adrian Simpson|Simpson, A.]]; Nielsen, K. & Klitmøller, J.
 > **试验清晰度混淆与行政控制标准化** [[Adrian Simpson|阿德里安·辛普森]]（Adrian Simpson）批判指出，用于构建影响气压计的数字摘要测量的实际上是研究设计的敏感度与“试验清晰度”（experimental clarity），有别于真实的教育影响力，不能据此指导国家教育资源分配。克劳斯·尼尔森与雅各布·克利特默勒（Klaus Nielsen & Jacob Klitmøller）亦补充论证，效应量气压计与相关干预清单为教育行政部门提供了可携带的量化问责技术，在实际推广中挤压了课堂对话与师生意向性探索的空间。[[Argument_Simpson_2017_JEdPolicy|(Simpson, 2017)]]; [[Argument_Nielsen_2021_NordPsych|(Nielsen & Klitmøller, 2021a)]]
