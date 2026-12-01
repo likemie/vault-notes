@@ -4,6 +4,8 @@ aliases: []
 summary: "Obsidian/Quartz callout component documentation and templates"
 type: template
 tags: []
+related_concepts:
+  - "[[Opportunist Mode]]"
 status: active
 created: 2026-06-20
 updated: 2026-10-21
@@ -887,6 +889,7 @@ Method 条目沿用 v4.1 扁平体系（短横眉标 + 衬线标题 + 发丝线�
 | `[!quad-grid]` | 恰好 4 项且权重相当的类型、案例或框架；有两个明确维度时可启用坐标模式 |
 | `[!frames-ref]` | 固定数量的框架、原则或要点，适合 6–12 项 |
 | `[!principles]` | 分组原则、信条与准则清单（v4.1 Editorial Hairline 轨道编号样式：`01/02/03` 编号方块 + 竖向发丝轨道 + 子项横发丝分隔；适合含二级分组的 6–20 项原则清单） |
+| `[!levels]` | 概念递进层级与分析层次（v4.1 Editorial Hairline 轨道层级样式：`L1/L2/L3` 靛蓝方块 + 竖向发丝轨道 + 子项横发丝分隔；用于非时间性的逐层深化结构，区别于时间阶段 `[!phase]`） |
 | `[!actor-grid]` | 行动者或利益相关者双栏分组；三项时首项通栏，其他奇数末项通栏；窄屏单栏 |
 | `[!nexus-model]` | 核心纽带理论模型：2×2 四象限矩阵与中心枢纽，复刻多维网络联动模型 |
 | `[!contribution-map]` | 贡献／正向产出双列发丝线卡片网格（v4.1 Editorial Hairline，奇数尾项自动通栏） |

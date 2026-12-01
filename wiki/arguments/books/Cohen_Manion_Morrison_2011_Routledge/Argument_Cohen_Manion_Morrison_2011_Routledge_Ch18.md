@@ -12,7 +12,7 @@ title: "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18"
 argument_key: "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18"
 argument_display_title: "Research Methods in Education · Ch18"
 argument_kind: "book-chapter"
-argument_related_count: 76
+argument_related_count: 75
 argument_related_level: 7
 argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -114,7 +114,6 @@ related_persons:
   - "[[Donald A. Schön]]"
 related_instruments: []
 related_facts:
-  - "[[Recommendation-Based Graduate Admission System]]"
   - "[[AIMS Programme]]"
 status: draft
 created: 2026-07-18
@@ -124,7 +123,7 @@ updated: 2026-12-01
 ---
 
 > [!question]
-> [[Action Research|行动研究]]试图将行动与研究合二为一，使一线教师、教职员发展促进者与社区群体得以立足现场推动变革，弥合长期存在的研究与实践鸿沟。然而，从追求效率提升的技术改良、强调[[Professional Judgment|专业判断]]的反思实践，到依托[[Critical Theory|批判理论]]推动社会解放的激进议程，不同流派对行动研究的定位大相径庭。在官僚科层的学校体制、利益牵涉的汇报偏倚以及数据解释准则缺失的多重制约下，行动研究究竟是确[[Recommendation-Based Graduate Admission System|保研]]究切实改进实践的可靠通途，还是一种在双重标准间两头落空的折中拼盘（recessive hybrid）？
+> [[Action Research|行动研究]]试图将行动与研究合二为一，使一线教师、教职员发展促进者与社区群体得以立足现场推动变革，弥合长期存在的研究与实践鸿沟。然而，从追求效率提升的技术改良、强调[[Professional Judgment|专业判断]]的反思实践，到依托[[Critical Theory|批判理论]]推动社会解放的激进议程，不同流派对行动研究的定位大相径庭。在官僚科层的学校体制、利益牵涉的汇报偏倚以及数据解释准则缺失的多重制约下，行动研究究竟是保障研究切实改进实践的可靠通途，还是一种在双重标准间两头落空的折中拼盘（recessive hybrid）？
 
 > [!claim] 核心主张
 > 行动研究以严谨的数据与[[Chain of Evidence|证据链]]将日常教学思考提升为系统探究，其方法论优势在于贴近真实情境、顺应教育系统的动态复杂性，并能通过循环螺旋灵活嵌入多元研究设计与群体共识技术。随着[[Participatory Action Research|参与式行动研究]]（Participatory Action Research，PAR）与[[Emancipatory Action Research|解放性行动研究]]的兴起，行动研究进一步与[[Jürgen Habermas|哈贝马斯]]（[[Jürgen Habermas]]）的知识构成性兴趣和[[Ideal Speech Situation|理想言说情境]]接轨，旨在打破权力不公与科层束缚。然而，过度政治化的批判转向也招致了乌托邦化、低估权力差距、排斥个体[[Teacher Professional Agency|教师能动性]]与学院精英化等尖锐批评；同时，研究者兼具局中人与观察者的双重身份，使实践落地持续面临科层体制冲突、同事内部抵制、义务教育伦理灰色地带以及数据解释方法论缺位等深层难题（pp. 344–361）。
@@ -208,7 +207,7 @@ updated: 2026-12-01
 
 > [!sub-claim] 2. 不同学者的定义由操作严谨延伸至社会正义，并与日常教学思考划清界线
 
-> [!phase] 行动研究定义的三层深化（pp. 345–346）
+> [!levels] 行动研究定义的三层深化（pp. 345–346）
 >
 > - **操作严谨与现场改进**
 >

@@ -30170,3 +30170,153 @@ body .callout.callout.callout[data-callout="principles"] > .callout-content > :i
   font-weight: 600 !important;
   margin-right: .35rem !important;
 }
+
+/* --- 18.3 新建 levels：v4.1 Editorial Hairline 递进层级（概念深化/分析层次） --- */
+body .callout.callout.callout[data-callout="levels"] {
+  --callout-color: 74, 118, 178;
+  --ac-accent: rgb(var(--callout-color));
+  --ac-ink: color-mix(in srgb, rgb(var(--callout-color)) 76%, var(--text-normal));
+  --ac-edge: color-mix(in srgb, rgb(var(--callout-color)) 26%, var(--background-modifier-border));
+  --ac-hair: color-mix(in srgb, var(--text-normal) 10%, transparent);
+  --ac-paper: color-mix(in srgb, rgb(var(--callout-color)) 3%, var(--background-primary));
+  background: var(--ac-paper) !important;
+  background-image: none !important;
+  border: 1px solid var(--ac-edge) !important;
+  border-radius: 10px !important;
+  padding: 1.05rem 1.25rem !important;
+  box-shadow: none !important;
+}
+body .callout.callout.callout[data-callout="levels"]::before,
+body .callout.callout.callout[data-callout="levels"]::after { display: none !important; }
+body .callout.callout.callout[data-callout="levels"] > .callout-title {
+  padding: 0 0 .6rem !important;
+  margin: 0 0 .85rem !important;
+  background: none !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--ac-hair) !important;
+  box-shadow: none !important;
+  align-items: flex-start !important;
+}
+body .callout.callout.callout[data-callout="levels"] > .callout-title .callout-icon { display: none !important; }
+body .callout.callout.callout[data-callout="levels"] > .callout-title .callout-title-inner {
+  font-family: var(--ac-serif) !important;
+  font-size: 1.1em !important;
+  font-weight: 500 !important;
+  line-height: 1.45 !important;
+  color: var(--text-normal) !important;
+  letter-spacing: 0 !important;
+}
+body .callout.callout.callout[data-callout="levels"] > .callout-title .callout-title-inner::before {
+  content: "LEVELS" !important;
+  display: block !important;
+  width: max-content !important;
+  margin: 0 0 .35rem !important;
+  padding: 0 0 0 20px !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  background: linear-gradient(var(--ac-accent), var(--ac-accent)) left center / 12px 2px no-repeat !important;
+  color: var(--ac-ink) !important;
+  font-family: var(--ac-sans) !important;
+  font-size: .62em !important;
+  font-weight: 650 !important;
+  letter-spacing: .14em !important;
+  line-height: 1.5 !important;
+  text-transform: uppercase !important;
+  animation: none !important;
+}
+body .callout.callout.callout[data-callout="levels"] > .callout-content {
+  padding: 0 !important;
+  background: none !important;
+}
+body .callout.callout.callout[data-callout="levels"] > .callout-content > :is(ul, ol) {
+  counter-reset: ac-lvl !important;
+  list-style: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  position: relative !important;
+}
+body .callout.callout.callout[data-callout="levels"] > .callout-content > :is(ul, ol) > li {
+  counter-increment: ac-lvl !important;
+  position: relative !important;
+  padding: 0 0 1rem 2.75rem !important;
+  margin: 0 !important;
+  background: none !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  font-size: .95em !important;
+  line-height: 1.72 !important;
+}
+body .callout.callout.callout[data-callout="levels"] > .callout-content > :is(ul, ol) > li:last-child {
+  padding-bottom: 0 !important;
+}
+body .callout.callout.callout[data-callout="levels"] > .callout-content > :is(ul, ol) > li > :is(.list-bullet, .list-collapse-indicator) {
+  display: none !important;
+}
+body .callout.callout.callout[data-callout="levels"] > .callout-content > :is(ul, ol) > li::before {
+  content: "L" counter(ac-lvl) !important;
+  position: absolute !important;
+  left: 0 !important;
+  top: .08rem !important;
+  width: 1.85rem !important;
+  height: 1.85rem !important;
+  border-radius: 6px !important;
+  background: color-mix(in srgb, rgb(var(--callout-color)) 76%, var(--background-primary)) !important;
+  color: #fff !important;
+  font-family: var(--ac-mono) !important;
+  font-size: .74rem !important;
+  font-weight: 650 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  box-shadow: none !important;
+  border: 0 !important;
+}
+body .callout.callout.callout[data-callout="levels"] > .callout-content > :is(ul, ol) > li:not(:last-child)::after {
+  content: "" !important;
+  position: absolute !important;
+  left: .91rem !important;
+  top: 2.2rem !important;
+  bottom: .25rem !important;
+  width: 1px !important;
+  background: var(--ac-edge) !important;
+}
+body .callout.callout.callout[data-callout="levels"] > .callout-content > :is(ul, ol) > li > :is(strong, p > strong):first-of-type {
+  display: block !important;
+  color: var(--text-normal) !important;
+  font-weight: 600 !important;
+  font-size: 1em !important;
+  margin-bottom: .3rem !important;
+}
+body .callout.callout.callout[data-callout="levels"] > .callout-content > :is(ul, ol) > li > p {
+  margin: 0 !important;
+}
+body .callout.callout.callout[data-callout="levels"] > .callout-content > :is(ul, ol) > li > :is(ul, ol) {
+  list-style: none !important;
+  margin: .2rem 0 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+}
+body .callout.callout.callout[data-callout="levels"] > .callout-content > :is(ul, ol) > li > :is(ul, ol) > li {
+  padding: .46rem 0 !important;
+  margin: 0 !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--ac-hair) !important;
+  background: none !important;
+  font-size: .95em !important;
+  line-height: 1.7 !important;
+}
+body .callout.callout.callout[data-callout="levels"] > .callout-content > :is(ul, ol) > li > :is(ul, ol) > li:last-child {
+  border-bottom: 0 !important;
+  padding-bottom: .1rem !important;
+}
+body .callout.callout.callout[data-callout="levels"] > .callout-content > :is(ul, ol) > li > :is(ul, ol) > li > :is(.list-bullet, .list-collapse-indicator),
+body .callout.callout.callout[data-callout="levels"] > .callout-content > :is(ul, ol) > li > :is(ul, ol) > li::before,
+body .callout.callout.callout[data-callout="levels"] > .callout-content > :is(ul, ol) > li > :is(ul, ol) > li::after {
+  display: none !important;
+}
+body .callout.callout.callout[data-callout="levels"] > .callout-content > :is(ul, ol) > li > :is(ul, ol) > li > strong:first-of-type {
+  color: var(--text-normal) !important;
+  font-weight: 600 !important;
+  margin-right: .35rem !important;
+}
