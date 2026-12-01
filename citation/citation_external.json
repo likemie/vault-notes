@@ -3328,8 +3328,6 @@
     "Boulay et al., 2018": "Boulay et al., 2018",
     "Boulet (1990)": "Boulet, 1990",
     "Boulet, 1990": "Boulet, 1990",
-    "Boulton (1992)": "Boulton, 1992",
-    "Boulton, 1992": "Boulton, 1992",
     "Boulware-Gooden (2007)": "Boulware-Gooden, 2007",
     "Boulware-Gooden, 2007": "Boulware-Gooden, 2007",
     "Bourdieu & Passeron (1970)": "Bourdieu & Passeron, 1970",
@@ -55215,21 +55213,6 @@
       "seen_in": [],
       "title": "Formative evaluation effects on learning music"
     },
-    "Boulton, 1992": {
-      "aliases": [
-        "Boulton, 1992",
-        "Boulton (1992)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Boulton, 1992"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/methods/qualitative/Non-participant Observation.md"
-      ],
-      "title": ""
-    },
     "Boulware-Gooden, 2007": {
       "aliases": [
         "Boulware-Gooden, 2007",
@@ -83627,8 +83610,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch13.md",
-        "wiki/concepts/research-methodology/Pre-test Sensitisation.md",
-        "wiki/methods/quantitative/Longitudinal Study.md"
+        "wiki/concepts/research-methodology/Pre-test Sensitisation.md"
       ],
       "title": ""
     },
@@ -192615,7 +192597,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch20.md",
-        "wiki/methods/quantitative/Rating Scale.md",
         "wiki/methods/quantitative/Semantic Differential.md"
       ],
       "title": ""
@@ -197023,7 +197004,6 @@
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch08.md",
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch13.md",
         "wiki/concepts/research-methodology/Sampling Error.md",
-        "wiki/methods/quantitative/Longitudinal Study.md",
         "wiki/theories/research-methodology/Central Limit Theorem.md"
       ],
       "title": ""
@@ -205895,8 +205875,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch20.md",
-        "wiki/methods/quantitative/Likert Scale.md",
-        "wiki/methods/quantitative/Rating Scale.md"
+        "wiki/methods/quantitative/Likert Scale.md"
       ],
       "title": ""
     },
@@ -205945,8 +205924,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch20.md",
-        "wiki/methods/quantitative/Likert Scale.md",
-        "wiki/methods/quantitative/Rating Scale.md"
+        "wiki/methods/quantitative/Likert Scale.md"
       ],
       "title": ""
     },
@@ -219934,7 +219912,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/methods/quantitative/Likert Scale.md",
-        "wiki/methods/quantitative/Rating Scale.md",
         "wiki/methods/quantitative/Semantic Differential.md"
       ],
       "title": ""

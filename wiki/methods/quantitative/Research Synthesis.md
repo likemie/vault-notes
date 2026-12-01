@@ -8,7 +8,7 @@ summary: "研究综合是系统检索、严格评估并整合针对特定研究�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 48
+method_related_count: 47
 method_related_level: 4
 method_related_stars: "💎⭐"
 method_related_color: "#dcfce7"
@@ -21,7 +21,6 @@ tags:
   - meta-analysis
 related_concepts:
   - "[[Research Question]]"
-  - "[[Document]]"
   - "[[Unit of Analysis]]"
   - "[[Policy Network]]"
   - "[[Epistemology]]"
@@ -75,9 +74,9 @@ related_arguments:
   - "[[Argument_Steiner-Khamsi_2024_UNESCO]]"
   - "[[Argument_Wadhwa_2024_RER]]"
 confidence: high
-status: completed
+status: active
 created: 2026-10-17
-updated: 2026-10-30
+updated: 2026-12-02
 ---
 
 ---
@@ -86,7 +85,7 @@ updated: 2026-10-30
 > 研究综合（Research Synthesis，亦称证据综合 Evidence Synthesis）是一个涵盖性方法家族与学术伞式术语，指运用系统、显式且可复现的方法，对针对特定[[Research Question|研究问题]]或公共政策议题的多项独立原始实证研究进行全面检索、方法学质量严格审查、信息提取与智力整合，旨在形成超越单一研究局限的高阶科学证据或决策咨询报告。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch17|(Cohen et al., 2011, Ch17, p. 384)]]
 
 > [!method-scope] 方法范围
-> - **研究对象** 针对特定主题公开发表或未发表的原始实证研究[[Document|文献]]（期刊成果、硕博学位成果、学术专著、评估报告、预印本等）。
+> - **研究对象** 针对特定主题公开发表或未发表的原始实证研究文献（期刊成果、硕博学位成果、学术专著、评估报告、预印本等）。
 > - **问题类型** 因果效应检验（干预措施是否有效）、[[Phenomenology|现象学]]解释（参与者体验与机制理解）、综合评价（政策方案比较）与证据基础诊断。
 > - **[[Unit of Analysis|分析单位]]** 独立的初级研究（Primary Study）或独立的[[Effect Size|效应量]]估计值（Effect Size）。
 > - **输出形式** 综合效应量估计与[[Confidence Interval|置信区间]]（量化[[Meta-analysis|元分析]]）、质性主题框架（元[[Ethnography|民族志]]/质性元整合）、证据图谱（Evidence Map）或结构化政策简报。
@@ -101,14 +100,14 @@ updated: 2026-10-30
 > [!method-position] [[Epistemology|认识论]]与方法定位
 > - **知识观** 视科学知识为累积性与情境性共存的产物；单个实证研究受限于样本[[Sampling Error|抽样误差]]、地域局限与测量噪声，唯有通过跨情境的系统综合方能辨析稳健机制；但统计聚合不能自动取代情境化理论反思。
 > - **研究者角色** 在检索策略构建、纳入与排除标准设定、方法学质量评级（Risk of Bias / Study Quality Appraisal）以及[[Heterogeneity|异质性]]解释中承担审慎的学术把关者角色。
-> - **有效性标准** 过程透明度（[[PRISMA]] 规范）、检索全面性（覆盖灰色文献以控制[[Publication Bias|发表偏倚]]）、初级研究[[Internal Validity|内部效度]]控制（剔除低质研究）、统计结论效度与[[Ecological Validity|生态效度]]（[[Ecological Validity|生态效度]]）。
+> - **有效性标准** 过程透明度（[[PRISMA]] 规范）、检索全面性（覆盖灰色文献以控制[[Publication Bias|发表偏倚]]）、初级研究[[Internal Validity|内部效度]]控制（剔除低质研究）、统计结论效度与[[Ecological Validity|生态效度]]。
 > - **不声称回答的问题** 不能依靠数学平均数消除初级研究本身的测量错误与设计缺陷；不能脱离微观教学情境与组织条件将抽象平均效应直接等同于万能处方。
 
 > [!method-stack] 方法层级
 > - **研究设计** [[Systematic Review|系统综述]]设计（Systematic Review Design）、[[Meta-analysis|元分析]]设计（Meta-Analytic Design）、质性元整合设计（meta-synthesis）、[[Umbrella Review|综述之综述]]（Overview of Reviews / [[Meta-meta-analysis|二阶元分析]]）。
 > - **数据收集** 数据库布尔检索、灰色[[Literature Search|文献检索]]、引文滚雪球追溯、双人独立盲审筛选、系统[[Qualitative Codebook|编码手册]]提取。
-> - **分析方法** 量化[[Inverse-Variance Weighting|逆方差加权]]合成（[[Fixed-Effect Model|固定效应]]与[[Random-Effects Model|随机效应模型]]）、亚组分析与[[Meta-regression|元回归]]、质性主题[[Network Analysis|网络分析]]、[[Narrative Synthesis|叙事综合]]（[[Narrative Synthesis|叙事综合]]）。
-> - **辅助技术** PRISMA 流程图、[[Funnel Plot|漏斗图]]（[[Funnel Plot|漏斗图]]）、Egger 回归检验、偏倚风险评估工具（RoB 2、ROBINS-I）、证据质量分级系统（GRADE）。
+> - **分析方法** 量化[[Inverse-Variance Weighting|逆方差加权]]合成（[[Fixed-Effect Model|固定效应]]与[[Random-Effects Model|随机效应模型]]）、亚组分析与[[Meta-regression|元回归]]、质性主题[[Network Analysis|网络分析]]、[[Narrative Synthesis|叙事综合]]。
+> - **辅助技术** PRISMA 流程图、[[Funnel Plot|漏斗图]]、Egger 回归检验、偏倚风险评估工具（RoB 2、ROBINS-I）、证据质量分级系统（GRADE）。
 
 ---
 
@@ -119,6 +118,11 @@ updated: 2026-10-30
 > 4. **数据与特征编码** 建立标准化编码表，抽取[[Study Population and Sample|研究样本]]特征、干预实施细节、测量工具、统计结果及[[Effect Size|效应量]]。
 > 5. **证据整合与[[Heterogeneity|异质性]]检验** 依据数据性质选择量化效应合并或质性综合，严格进行亚组分析、[[Interaction Effect|调节效应]]检验与敏感性分析。
 > 6. **偏倚诊断与结论解释** 检验[[Publication Bias|发表偏倚]]与小样本效应，结合实践生态条件审慎形成政策启示与局限反思。
+
+> [!method-stack] 数据与变量
+> - **数据结构** 跨独立初级研究的汇总统计量数据库（效应量、标准误、样本量）或嵌套于研究内的多效应量多层结构。
+> - **样本与单位** 经筛选纳入的初级研究库（或二阶综合中的元分析集合），分析单位为独立研究或独立效应量。
+> - **变量或测量** 因变量为标准化效应量（如 Cohen's $d$、Hedges' $g$）；调节变量包括学段、学科、干预时长、样本背景与方法学质量评级。
 
 ---
 
@@ -141,16 +145,16 @@ updated: 2026-10-30
 >
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
-> | [[Pragmatic Paradigm]] | 理论 | 实用主义[[Epistemology\|认识论]]主张实证综合证据只提供明智解决问题的假设而非一成不变的技术规则，约束了研究综合结论的外推边界。 |
-> | [[Systematic Review]] | 规范进路 | 系统综述是研究综合的核心规范化体现，强调透明规程、系统检索与方法学质量筛选。 |
-> | [[Meta-analysis]] | 量化分支 | 元分析是研究综合中专门用于对独立实证研究的统计[[Effect Size\|效应量]]实施定量合成的核心方法。 |
-> | [[Meta-meta-analysis]] | 扩展层级 | 二阶元分析将研究综合的单位推进至一阶元分析，若缺乏对一阶乃至底层原始研究的质控，会成倍放大方法学缺陷。 |
-> | [[Weight of Evidence Framework]] | 质控工具 | 评估[[Primary and Secondary Documents\|初级文献]]方法学严谨性与主题相关性的系统框架，为研究综合的文献准入提供操作依据。 |
+> | [[Pragmatic Paradigm]] | 理论 | 实用主义[[Epistemology\|认识论]]主张实证综合证据只提供明智解决问题的假设而非一成不变的技术规则，约束了研究综合结论的外推边界 |
+> | [[Systematic Review]] | 补充方法 | 系统综述是研究综合的核心规范化体现，强调透明规程、系统检索与方法学质量筛选 |
+> | [[Meta-analysis]] | 补充方法 | 元分析是研究综合中专门用于对独立实证研究的统计[[Effect Size\|效应量]]实施定量合成的核心方法 |
+> | [[Meta-meta-analysis]] | 补充方法 | 二阶元分析将研究综合的单位推进至一阶元分析，若缺乏对一阶乃至底层原始研究的质控，会成倍放大方法学缺陷 |
+> | [[Weight of Evidence Framework]] | 补充方法 | 评估[[Primary and Secondary Documents\|初级文献]]方法学严谨性与主题相关性的系统框架，为研究综合的文献准入提供操作依据 |
 
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Snook_2009_NZJES|Snook et al. (2009)]] — 援引国际循证[[Policy Network|政策网络]]（[[EVIPNet]]）对研究综合的规范定义，严肃审查[[John Hattie|哈蒂]]未审查原始研究质量所带来的理论与政策风险。
+> - [[Argument_Snook_2009_NZJES|Snook et al. (2009)]] — 援引国际循证[[Policy Network|政策网络]]（[[EVIPNet]]）对研究综合的规范定义，审查[[John Hattie|哈蒂]]未筛查原始研究质量的风险。
 > - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch17|Cohen et al. (2011, Ch17)]] — 将研究综合界定为整合多篇实证成果以为政策和实践提供高质量证据基础的方法家族。
-> - [[Argument_Steiner-Khamsi_2024_UNESCO|Steiner-Khamsi, Faul, et al. (2024)]] — 阐述乌干达[[Center for Rapid Evidence Synthesis|快速证据综合中心]]（ACRES）在数周内为内阁产出高质量实证简报并结合政策对话的常设治理机制。
-> - [[Argument_Wadhwa_2024_RER|Wadhwa et al. (2024)]] — 在梳理跨国阅读与数学教育干预中阐明研究综合的证据评级与最高方法学筛选标准。
+> - [[Argument_Steiner-Khamsi_2024_UNESCO|Steiner-Khamsi, Faul, et al. (2024)]] — 阐述乌干达[[Center for Rapid Evidence Synthesis|快速证据综合中心]]（ACRES）在数周内产出政策实证简报的治理机制。
+> - [[Argument_Wadhwa_2024_RER|Wadhwa et al. (2024)]] — 在跨国阅读与数学教育干预综述中阐明研究综合的证据评级与方法学筛选标准。
