@@ -5,6 +5,18 @@
       "path": "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18.md"
     },
     {
+      "basename": "Critical Theory",
+      "path": "wiki/theories/educational-philosophy/Critical Theory.md"
+    },
+    {
+      "basename": "Chain of Evidence",
+      "path": "wiki/concepts/research-methodology/Chain of Evidence.md"
+    },
+    {
+      "basename": "Concurrency of Learning",
+      "path": "wiki/concepts/curriculum/Concurrency of Learning.md"
+    },
+    {
       "basename": "Participatory Action Research",
       "path": "wiki/methods/qualitative/Participatory Action Research.md"
     },
@@ -187,18 +199,6 @@
     {
       "basename": "Argument_Silova_2009_EE",
       "path": "wiki/arguments/journal-articles/European Education/Argument_Silova_2009_EE.md"
-    },
-    {
-      "basename": "Xie_2017_PKUER",
-      "path": "sources/Xie_2017_PKUER.md"
-    },
-    {
-      "basename": "Argument_Xie_2017_PKUER",
-      "path": "wiki/arguments/journal-articles/Peking University Education Review/Argument_Xie_2017_PKUER.md"
-    },
-    {
-      "basename": "Visible Learning",
-      "path": "wiki/concepts/instruction-pedagogy/Visible Learning.md"
     }
   ],
   "omittedPaths": [],

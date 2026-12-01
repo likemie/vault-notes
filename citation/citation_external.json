@@ -14115,10 +14115,13 @@
     "Keith & Frese, 2008": "Keith & Frese, 2008",
     "Keith Johnstone (1979)": "Keith Johnstone, 1979",
     "Keith Johnstone, 1979": "Keith Johnstone, 1979",
+    "Keith Morrison (1995)": "Keith Morrison, 1995",
     "Keith Morrison (2001)": "Keith Morrison, 2001",
     "Keith Morrison (2002)": "Keith Morrison, 2002",
     "Keith Morrison (2008)": "Keith Morrison, 2008",
     "Keith Morrison (2009)": "Keith Morrison, 2009",
+    "Keith Morrison, 1995": "Keith Morrison, 1995",
+    "Keith Morrison, 1995a": "Keith Morrison, 1995",
     "Keith Morrison, 2001": "Keith Morrison, 2001",
     "Keith Morrison, 2002": "Keith Morrison, 2002",
     "Keith Morrison, 2002a": "Keith Morrison, 2002",
@@ -88615,7 +88618,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18.md"
+        "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18.md",
+        "wiki/concepts/educational-philosophy/Ideal Speech Situation.md"
       ],
       "title": "What is action-research in schools?"
     },
@@ -109170,6 +109174,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18.md",
+        "wiki/concepts/educational-philosophy/Ideal Speech Situation.md",
         "wiki/methods/qualitative/Emancipatory Action Research.md"
       ],
       "title": "Educational action research in Australia: the state of the art (an overview)"
@@ -120505,7 +120510,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18.md"
+        "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18.md",
+        "wiki/concepts/educational-philosophy/Ideal Speech Situation.md"
       ],
       "title": "Action Research: A Cautionary Note"
     },
@@ -134297,6 +134303,21 @@
       ],
       "title": ""
     },
+    "Keith Morrison, 1995": {
+      "aliases": [
+        "Keith Morrison, 1995",
+        "Keith Morrison (1995)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Keith Morrison, 1995a"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/research-methodology/Reflexivity.md"
+      ],
+      "title": ""
+    },
     "Keith Morrison, 2001": {
       "aliases": [
         "Keith Morrison, 2001",
@@ -134825,6 +134846,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18.md",
+        "wiki/concepts/teacher-education/Teacher Professional Agency.md",
         "wiki/concepts/teacher-education/Teacher-as-Researcher.md",
         "wiki/methods/qualitative/Emancipatory Action Research.md",
         "wiki/persons/australia/Stephen Kemmis.md",
@@ -217755,7 +217777,8 @@
         "wiki/arguments/books/Darwish_2009_Queens/Argument_Darwish_2009_Queens.md",
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Brugelmann_2014_LocalPractice.md",
         "wiki/concepts/curriculum/Curriculum as Process.md",
-        "wiki/concepts/educational-policy-reform/Professional Judgment.md"
+        "wiki/concepts/educational-policy-reform/Professional Judgment.md",
+        "wiki/concepts/teacher-education/Teacher Professional Agency.md"
       ],
       "title": "An introduction to curriculum research and development"
     },
@@ -238896,6 +238919,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18.md",
+        "wiki/concepts/teacher-education/Teacher Professional Agency.md",
         "wiki/concepts/teacher-education/Teacher-as-Researcher.md"
       ],
       "title": "An analysis of an individual’s educational development: the basis for personally oriented action research"
@@ -248160,6 +248184,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18.md",
+        "wiki/concepts/educational-philosophy/Ideal Speech Situation.md",
         "wiki/methods/qualitative/Emancipatory Action Research.md"
       ],
       "title": "Introduction"

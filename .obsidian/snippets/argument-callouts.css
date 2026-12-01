@@ -30028,147 +30028,155 @@ body .callout.callout.callout[data-callout="contribution-map"] > .callout-conten
   padding: 0 !important;
 }
 
-/* --- 18.2 新建 principles：v4.1 Editorial Hairline 分组轨道原则清单 --- */
-body .callout.callout.callout[data-callout="principles"] {
-  --callout-color: 42, 130, 120;
-  --ac-accent: rgb(var(--callout-color));
-  --ac-ink: color-mix(in srgb, rgb(var(--callout-color)) 76%, var(--text-normal));
-  --ac-edge: color-mix(in srgb, rgb(var(--callout-color)) 26%, var(--background-modifier-border));
-  --ac-hair: color-mix(in srgb, var(--text-normal) 10%, transparent);
-  --ac-paper: color-mix(in srgb, rgb(var(--callout-color)) 3%, var(--background-primary));
-  background: var(--ac-paper) !important;
-  background-image: none !important;
-  border: 1px solid var(--ac-edge) !important;
-  border-radius: 10px !important;
-  padding: 1.15rem 1.35rem !important;
-  box-shadow: none !important;
-}
-body .callout.callout.callout[data-callout="principles"]::before,
-body .callout.callout.callout[data-callout="principles"]::after { display: none !important; }
-body .callout.callout.callout[data-callout="principles"] > .callout-title {
-  padding: 0 0 .65rem !important;
-  margin: 0 0 .9rem !important;
-  background: none !important;
-  border: 0 !important;
-  border-bottom: 1px solid var(--ac-hair) !important;
-  box-shadow: none !important;
-  align-items: flex-start !important;
-}
-body .callout.callout.callout[data-callout="principles"] > .callout-title .callout-icon { display: none !important; }
-body .callout.callout.callout[data-callout="principles"] > .callout-title .callout-title-inner {
-  font-family: var(--ac-serif) !important;
-  font-size: 1.1em !important;
-  font-weight: 500 !important;
-  line-height: 1.45 !important;
-  color: var(--text-normal) !important;
-  letter-spacing: 0 !important;
-}
-body .callout.callout.callout[data-callout="principles"] > .callout-title .callout-title-inner::before {
-  content: "PRINCIPLES" !important;
-  display: block !important;
-  width: max-content !important;
-  margin: 0 0 .35rem !important;
-  padding: 0 0 0 20px !important;
-  border: 0 !important;
-  border-radius: 0 !important;
-  box-shadow: none !important;
-  background: linear-gradient(var(--ac-accent), var(--ac-accent)) left center / 12px 2px no-repeat !important;
-  color: var(--ac-ink) !important;
-  font-family: var(--ac-sans) !important;
-  font-size: .62em !important;
-  font-weight: 650 !important;
-  letter-spacing: .14em !important;
-  line-height: 1.5 !important;
-  text-transform: uppercase !important;
-  animation: none !important;
-}
-body .callout.callout.callout[data-callout="principles"] > .callout-content {
-  padding: 0 !important;
-  background: none !important;
-}
-body .callout.callout.callout[data-callout="principles"] > .callout-content > :is(ul, ol) {
-  counter-reset: ac-princ !important;
-  list-style: none !important;
-  margin: 0 !important;
-  padding: 0 !important;
-  position: relative !important;
-}
-body .callout.callout.callout[data-callout="principles"] > .callout-content > :is(ul, ol) > li {
-  counter-increment: ac-princ !important;
-  position: relative !important;
-  padding: 0 0 1.05rem 2.75rem !important;
-  margin: 0 !important;
-  background: none !important;
-  border: 0 !important;
-  box-shadow: none !important;
-  font-size: .95em !important;
-  line-height: 1.72 !important;
-}
-body .callout.callout.callout[data-callout="principles"] > .callout-content > :is(ul, ol) > li:last-child {
-  padding-bottom: 0 !important;
-}
-body .callout.callout.callout[data-callout="principles"] > .callout-content > :is(ul, ol) > li::before {
+/* --- 18.2 升级 principles：v4.1 Editorial Hairline 分组原则清单（修复默认圆点与三级字体层级） --- */
+html body .callout.callout.callout.callout.callout.callout.callout.callout[data-callout="principles"] {
+ --pr-accent: #2a8278; --pr-ink: #1e625a; --pr-badge-fg: #fff;
+ --pr-soft: color-mix(in srgb, var(--pr-accent) 24%, var(--background-modifier-border));
+ --pr-ease: cubic-bezier(.22,.68,.25,1);
+ --callout-color: 42,130,120 !important;
+ --ac-accent: var(--pr-accent) !important; --ac-ink: var(--pr-ink) !important;
+ container-type: inline-size; position: relative !important; overflow: hidden !important;
+ padding: 1.05rem 1.35rem 1.15rem !important;
+ background:
+  radial-gradient(50% 140px at 100% 0%, color-mix(in srgb, var(--pr-accent) 7%, transparent), transparent 72%),
+  var(--ac-paper) !important;
+ border: 1px solid var(--pr-soft) !important; border-left: 1px solid var(--pr-soft) !important;
+ border-radius: 10px !important; box-shadow: none !important; transform: none !important;
+ transition: border-color 260ms var(--pr-ease) !important;
+
+ &:where(.theme-dark *) {
+  --pr-accent: #54b8ab; --pr-ink: #8fd8ce; --pr-badge-fg: #12211f;
+  --callout-color: 84,184,171 !important;
+ }
+ &::before, &::after { display: none !important; }
+
+ /* Header */
+ & > .callout-title {
+  position: relative !important; width: 100% !important; box-sizing: border-box;
+  display: flex !important; align-items: flex-start !important; gap: .6rem !important;
+  padding: 0 0 .75rem !important; margin: 0 0 1rem !important;
+  border: 0 !important; background: none !important; box-shadow: none !important;
+ }
+ & > .callout-title .callout-icon { display: none !important; }
+ & > .callout-title .callout-title-inner {
+  display: block !important; position: relative !important; flex: 1 1 0% !important;
+  width: auto !important; max-width: none !important; min-width: 0 !important;
+  padding: 0 68px 0 0 !important; box-sizing: border-box;
+  font-family: var(--ac-serif) !important; font-size: 1.12rem !important; font-weight: 500 !important;
+  line-height: 1.45 !important; letter-spacing: .015em !important; color: var(--text-normal) !important;
+ }
+ & > .callout-title .callout-title-inner::before {
+  content: "PRINCIPLES" !important; display: block !important; width: max-content; height: auto !important;
+  margin: 0 0 .38rem !important; padding: 0 0 0 22px !important;
+  font: 600 10.5px/1.5 var(--ac-sans) !important; letter-spacing: .12em !important; text-transform: none !important;
+  background: linear-gradient(var(--pr-accent), var(--pr-accent)) left center / 12px 2px no-repeat !important;
+  border: 0 !important; border-radius: 0 !important; box-shadow: none !important; color: var(--pr-ink) !important;
+  animation: none !important; transition: background-size 280ms var(--pr-ease) !important;
+ }
+ /* Motif: structured rulebook / tenets lines */
+ & > .callout-title .callout-title-inner::after {
+  content: "" !important; display: block !important; position: absolute; right: 0; top: 1px;
+  width: 52px; height: 38px; pointer-events: none;
+  background: var(--pr-accent) !important; opacity: .48;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 52 38' fill='none' stroke='black' stroke-width='1.2' stroke-linecap='round'%3E%3Cpath d='M8 8h36M8 19h28M8 30h32'/%3E%3Ccircle cx='4' cy='8' r='2'/%3E%3Ccircle cx='4' cy='19' r='2'/%3E%3Ccircle cx='4' cy='30' r='2'/%3E%3Cpath d='M4 10v7M4 21v7' opacity='.45'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 52 38' fill='none' stroke='black' stroke-width='1.2' stroke-linecap='round'%3E%3Cpath d='M8 8h36M8 19h28M8 30h32'/%3E%3Ccircle cx='4' cy='8' r='2'/%3E%3Ccircle cx='4' cy='19' r='2'/%3E%3Ccircle cx='4' cy='30' r='2'/%3E%3Cpath d='M4 10v7M4 21v7' opacity='.45'/%3E%3C/svg%3E") center / contain no-repeat;
+  border: 0 !important; box-shadow: none !important; margin: 0 !important; padding: 0 !important;
+ }
+ & > .callout-title::after {
+  content: "" !important; display: block !important; position: absolute; left: 0; right: 0; bottom: 0; height: 1px;
+  background: linear-gradient(90deg, var(--pr-accent), color-mix(in srgb, var(--pr-accent) 18%, transparent) 65%, transparent);
+  opacity: .55; pointer-events: none;
+ }
+
+ /* Body: strip all native Obsidian bullets and indent guides */
+ & > .callout-content {
+  padding: 0 !important; margin: 0 !important; background: none !important;
+  font-family: var(--ac-sans) !important; color: var(--text-normal) !important;
+ }
+ & .callout-content :is(.list-bullet, .list-collapse-indicator) { display: none !important; }
+ & .callout-content li::marker { content: none !important; }
+ & .callout-content :is(ul, ol)::before { display: none !important; content: none !important; }
+
+ /* Group level (01 / 02 / 03) */
+ & > .callout-content > :is(ul, ol) {
+  counter-reset: ac-princ !important; list-style: none !important;
+  margin: 0 !important; padding: 0 !important; position: relative !important;
+ }
+ & > .callout-content > :is(ul, ol) > li {
+  counter-increment: ac-princ !important; position: relative !important;
+  padding: 0 0 1.25rem 2.6rem !important; margin: 0 !important;
+  background: none !important; border: 0 !important; box-shadow: none !important;
+ }
+ & > .callout-content > :is(ul, ol) > li:last-child { padding-bottom: 0 !important; }
+ & > .callout-content > :is(ul, ol) > li::before {
   content: counter(ac-princ, decimal-leading-zero) !important;
-  position: absolute !important;
-  left: 0 !important;
-  top: .08rem !important;
-  width: 1.85rem !important;
-  height: 1.85rem !important;
-  border-radius: 6px !important;
-  background: color-mix(in srgb, rgb(var(--callout-color)) 75%, var(--background-primary)) !important;
-  color: #fff !important;
-  font-family: var(--ac-mono) !important;
-  font-size: .74rem !important;
-  font-weight: 650 !important;
-  display: flex !important;
-  align-items: center !important;
-  justify-content: center !important;
-  box-shadow: none !important;
-  border: 0 !important;
-}
-body .callout.callout.callout[data-callout="principles"] > .callout-content > :is(ul, ol) > li:not(:last-child)::after {
-  content: "" !important;
-  position: absolute !important;
-  left: .91rem !important;
-  top: 2.2rem !important;
-  bottom: .25rem !important;
+  position: absolute !important; left: 0 !important; top: .12rem !important;
+  width: 1.8rem !important; height: 1.55rem !important; border-radius: 5px !important;
+  background: var(--pr-accent) !important; color: var(--pr-badge-fg) !important;
+  font: 700 11px/1 var(--ac-mono) !important; letter-spacing: .04em !important;
+  display: grid !important; place-items: center !important;
+  box-shadow: none !important; border: 0 !important;
+ }
+ & > .callout-content > :is(ul, ol) > li:not(:last-child)::after {
+  content: "" !important; position: absolute !important;
+  left: .88rem !important; top: 1.95rem !important; bottom: .25rem !important;
   width: 1px !important;
-  background: var(--ac-edge) !important;
-}
-body .callout.callout.callout[data-callout="principles"] > .callout-content > :is(ul, ol) > li > :is(strong, p > strong):first-of-type {
-  display: block !important;
+  background: linear-gradient(var(--pr-accent), color-mix(in srgb, var(--pr-accent) 18%, transparent)) !important;
+  opacity: .55;
+ }
+ /* Group Heading: 1.02rem crisp serif + two-tone signature underline */
+ & > .callout-content > :is(ul, ol) > li > :is(strong, p > strong):first-of-type {
+  display: block !important; width: fit-content; max-width: 100%;
+  margin: 0 0 .45rem !important; padding: 0 0 .22rem !important;
+  border: 0 !important; background: none !important; box-shadow: none !important;
+  font: 600 1.02rem/1.45 var(--ac-serif) !important; letter-spacing: .02em !important;
   color: var(--text-normal) !important;
-  font-weight: 600 !important;
-  font-size: 1em !important;
-  margin-bottom: .35rem !important;
-}
-body .callout.callout.callout[data-callout="principles"] > .callout-content > :is(ul, ol) > li > :is(ul, ol) {
-  list-style: none !important;
-  margin: .2rem 0 0 !important;
-  padding: 0 !important;
-  border: 0 !important;
-}
-body .callout.callout.callout[data-callout="principles"] > .callout-content > :is(ul, ol) > li > :is(ul, ol) > li {
-  padding: .48rem 0 !important;
-  margin: 0 !important;
-  border: 0 !important;
-  border-bottom: 1px solid var(--ac-hair) !important;
+  background-image:
+   linear-gradient(var(--pr-accent), var(--pr-accent)),
+   linear-gradient(color-mix(in srgb, var(--pr-accent) 26%, transparent), color-mix(in srgb, var(--pr-accent) 26%, transparent)) !important;
+  background-repeat: no-repeat !important; background-position: left bottom, left bottom !important;
+  background-size: 2.6rem 2px, 100% 1px !important;
+  transition: background-size 380ms var(--pr-ease) !important;
+ }
+ & > .callout-content > :is(ul, ol) > li > p { margin: 0 !important; }
+
+ /* Sub-items: hollow ring + tinted serif lead-in + muted sans body */
+ & > .callout-content > :is(ul, ol) > li > :is(ul, ol) {
+  list-style: none !important; margin: .15rem 0 0 !important; padding: 0 !important; border: 0 !important;
+ }
+ & > .callout-content > :is(ul, ol) > li > :is(ul, ol) > li {
+  position: relative !important; padding: .45rem 0 .45rem 1.05rem !important; margin: 0 !important;
+  border: 0 !important; border-bottom: 1px solid color-mix(in srgb, var(--pr-accent) 12%, var(--background-modifier-border)) !important;
   background: none !important;
-  font-size: .95em !important;
-  line-height: 1.72 !important;
-}
-body .callout.callout.callout[data-callout="principles"] > .callout-content > :is(ul, ol) > li > :is(ul, ol) > li:last-child {
-  border-bottom: 0 !important;
-  padding-bottom: .1rem !important;
-}
-body .callout.callout.callout[data-callout="principles"] > .callout-content > :is(ul, ol) > li > :is(ul, ol) > li::before,
-body .callout.callout.callout[data-callout="principles"] > .callout-content > :is(ul, ol) > li > :is(ul, ol) > li::after {
-  display: none !important;
-}
-body .callout.callout.callout[data-callout="principles"] > .callout-content > :is(ul, ol) > li > :is(ul, ol) > li > strong:first-of-type {
-  color: var(--text-normal) !important;
-  font-weight: 600 !important;
-  margin-right: .35rem !important;
+  font: 400 .88rem/1.72 var(--ac-sans) !important;
+  color: color-mix(in srgb, var(--text-normal) 85%, transparent) !important;
+ }
+ & > .callout-content > :is(ul, ol) > li > :is(ul, ol) > li:last-child {
+  border-bottom: 0 !important; padding-bottom: .1rem !important;
+ }
+ & > .callout-content > :is(ul, ol) > li > :is(ul, ol) > li::before {
+  content: "" !important; display: block !important; position: absolute !important;
+  left: .08rem; top: .88rem; width: 5px; height: 5px; border-radius: 50%;
+  border: 1px solid var(--pr-accent); background: transparent; opacity: .7;
+  transition: background-color 180ms ease, opacity 180ms ease;
+ }
+ & > .callout-content > :is(ul, ol) > li > :is(ul, ol) > li::after { display: none !important; }
+ & > .callout-content > :is(ul, ol) > li > :is(ul, ol) > li > strong:first-of-type {
+  font-family: var(--ac-serif) !important; font-size: .9rem !important; font-weight: 500 !important;
+  color: var(--pr-ink) !important; margin-right: .45rem !important;
+ }
+ & > .callout-content a.internal-link { color: var(--pr-ink) !important; text-underline-offset: .22em; }
+
+ @media (hover: hover) {
+  &:hover { border-color: color-mix(in srgb, var(--pr-accent) 48%, transparent) !important; }
+  & > .callout-content > :is(ul, ol) > li:hover > :is(strong, p > strong):first-of-type { background-size: 100% 2px, 100% 1px !important; }
+  & > .callout-content > :is(ul, ol) > li > :is(ul, ol) > li:hover::before { background: var(--pr-accent); opacity: 1; }
+ }
+ @container (max-width: 440px) {
+  & > .callout-title .callout-title-inner { padding-right: 0 !important; }
+  & > .callout-title .callout-title-inner::after { display: none !important; }
+  & > .callout-content > :is(ul, ol) > li { padding-left: 2.25rem !important; }
+ }
 }
 
 /* --- 18.3 新建 levels：v4.1 Editorial Hairline 叠层深化结构（对齐 exegesis / intellectual-history 规范） --- */
