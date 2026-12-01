@@ -37,7 +37,6 @@ related_concepts:
   - "[[Heterogeneity]]"
   - "[[Academic Achievement]]"
   - "[[Paradigm]]"
-  - "[[Document]]"
   - "[[Critique of Randomized Controlled Trials]]"
   - "[[Variable]]"
   - "[[Operationalization]]"
@@ -54,7 +53,6 @@ related_concepts:
   - "[[Alienation]]"
   - "[[Evidence-Based Policy-Making]]"
   - "[[Small Group Tuition]]"
-  - "[[Champ]]"
 related_theories: []
 related_methods:
   - "[[Research Synthesis]]"
@@ -91,7 +89,7 @@ title: "Argument_Ginsberg_2024_EducPolicy"
 argument_key: "Argument_Ginsberg_2024_EducPolicy"
 argument_display_title: "Does ESSA assure the use of evidence-based educational practices? Educational Policy, 38(1), 161–185"
 argument_kind: "journal-article"
-argument_related_count: 44
+argument_related_count: 42
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -124,7 +122,7 @@ issuing_organization: ""
 > | **教育财政投入与产出关联假说**<br>Compensatory Education Hypotheses | Dynarski and Kainz (2015) 提出的资金强度不足假说与无效实践挤占假说，以及 Gordon (2004) 证实的地方财政挤出效应（crowd-out effect），用于解释 [[Title I of the Elementary and Secondary Education Act\|Title I]] 资金为何长期未能一致改善处境不利学生的[[Academic Achievement\|学业成就]]。 |
 
 > [!warrant]- 理论框架对实证审计的支撑机理
-> 论文通过并置比较 [[Every Student Succeeds Act\|ESSA]] 法定四级证据框架与全量证据评价[[Paradigm\|范式]]，搭建起检验政策执行实质效力的理论桥梁。长期以来关于 Title I 资金对学业影响的实证[[Document|文献]]结论分歧严重：Borman & D'Agostino (1996) 与 Torgesen et al. (2007) 发现了积极效果，而 Puma et al. (1997)、van der Klaauw (2008) 及 Deke et al. (2012) 则未发现显著影响。Dynarski and Kainz (2015) 明确提出两大理论猜想：其一是人均拨款强度过低；其二是大量资金被耗散在缺乏实效的实践中。若法定证据标准过于宽松（仅需单项研究证明显著效果），学区便可利用挑樱桃（cherry-picking）策略为既有低效支出披上合法外衣；这一治理困境深度呼应了[[Critique of Randomized Controlled Trials\|随机对照试验批判]]对法定单项因果证据作为政策通货的质疑；只有引入全量[[Research Synthesis|证据综合]]视角，才能测出形式合规与实质有效之间的真实差距。
+> 该研究通过并置比较 [[Every Student Succeeds Act\|ESSA]] 法定四级证据框架与全量证据评价[[Paradigm\|范式]]，搭建起检验政策执行实质效力的理论桥梁。长期以来关于 Title I 资金对学业影响的实证文献结论分歧严重：Borman & D'Agostino (1996) 与 Torgesen et al. (2007) 发现了积极效果，而 Puma et al. (1997)、van der Klaauw (2008) 及 Deke et al. (2012) 则未发现显著影响。Dynarski and Kainz (2015) 明确提出两大理论猜想：其一是人均拨款强度过低；其二是大量资金被耗散在缺乏实效的实践中。若法定证据标准过于宽松（仅需单项研究证明显著效果），学区便可利用挑樱桃（cherry-picking）策略为既有低效支出披上合法外衣；这一治理困境深度呼应了[[Critique of Randomized Controlled Trials\|随机对照试验批判]]对法定单项因果证据作为政策通货的质疑；只有引入全量[[Research Synthesis|证据综合]]视角，才能测出形式合规与实质有效之间的真实差距。
 
 > [!coding-frame] 核心[[Variable\|变量]][[Operationalization\|操作化]]定义与编码规程
 > | [[Variable\|变量]]维度与分类 | [[Construct\|理论构念]]与操作化定义 | 核心教学规程、典型测量工具与纳入案例 |
@@ -303,14 +301,14 @@ issuing_organization: ""
 > [!challenges] 教育实证科研供给侧的三重结构性不足
 > - **目标学段实证研究全面断档** 样本学校采购的教育实践中，有多达 26 项实践在相关学段（小学、初中或高中）根本检索不到任何实证研究；学区中心办公室项目中有 7 项实践在部分学段无证据，5 项实践在全学段毫无证据。
 > - **微观实施形态缺乏细分证据** 虽有海量关于宏观教师专业发展的文献，但学区实际采购的驻校咨询辅导（on-site consulting）或针对特定学科微课的交付方式几乎没有独立因果检验。
-> - **有效性证据的情境迁移衰减** 即使某项[[Small Group Tuition|小组辅导]]在小学三年级数学障碍儿童中被严谨证实有效（如 Jitendra et al., 2013），也无法外推保证其在学区全样本、其他学科或不同学段同样产生积极学业回报。现场考察（[[Champ\|field]] trips）被广泛纳入青少年项目并获 WWC 认可，但独立检验现场考察效用的研究仅有 Whitesell (2016) 一篇初中科学相关性研究，而学区却将其大量用于小学。
+> - **有效性证据的情境迁移衰减** 即使某项[[Small Group Tuition|小组辅导]]在小学三年级数学障碍儿童中被严谨证实有效（如 Jitendra et al., 2013），也无法外推保证其在学区全样本、其他学科或不同学段同样产生积极学业回报。现场考察（field trips）被广泛纳入青少年项目并获 WWC 认可，但独立检验现场考察效用的研究仅有 Whitesell (2016) 一篇初中科学相关性研究，而学区却将其大量用于小学。
 
-上述多重视角共同收敛至深层因果链条，揭示了联邦循证政策面临的制度制约。
+上述多重视角共同指向深层因果链条，揭示了联邦循证政策面临的制度制约。
 
 > [!chain-link] 联邦证据立法要求与地方学区采购惯性的互锁机制
 > - **制度前提** ESSA 法案确立单项合格研究即可合规的宽松法定界定，且联邦教育部指导全量证据评价的非约束性指南缺乏法律强制力。
 > - **执行机制** 地方学区面临既有师资编制固化、商业供应商关系锁定以及科研证据供给断层的三重制约，优先采取最低阻力的文牍主义合规策略。
-> - **终局结论** 外部法定证据门槛被学区既有行政与采购路径完全吸收，导致联邦宏观法律规约在未能重塑基层资金分配结构的同时，维持着 95% 以上达标的虚假合规表象。
+> - **终局结论** 外部法定证据门槛被学区既有行政与采购路径完全吸收，导致联邦宏观法律约束在未能重塑基层资金分配结构的同时，维持着 95% 以上达标的虚假合规表象。
 
 ---
 
@@ -350,7 +348,7 @@ issuing_organization: ""
 
 ---
 
-> [!pathways] 作者针对[[Evidence-Based Education\|循证教育]]生态体系提出的改进路径
+> [!pathways] 循证教育生态体系改进路径
 > - **联邦与州教育行政部门** 应当主动调查地方学区最常实施的教育活动，定向资助开展情境迁移研究（Transferability Studies）或改良型复现研究（Modified Replications, Schneider, 2021），系统检验干预措施在不同学段、生源背景及区域环境中的适用边界。
 > - **科研证据清算与检索门户** 证据门户应当增设按具体资金流（如 [[Title I of the Elementary and Secondary Education Act\|Title I]] 资格）、学生细分特征（如英语学习者、特殊教育）及目标学业产出进行多维度交叉筛选的功能，并提供实施成本、资源门槛与保真度要求的经济学评估信息。
 > - **实证教育科研共同体** 针对实证结论不一致的实践，研究者应深化子群体分析（Subgroup Analysis），解释情境与实施差异带来的效应波动；重点拆解打包项目的核心有效构件，开展[[Cost-Benefit Analysis|成本效益分析]]。

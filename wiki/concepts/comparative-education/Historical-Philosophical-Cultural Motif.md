@@ -95,7 +95,7 @@ updated: 2026-12-01
 
 > [!concept-lens] 概念透镜
 > - **含义** 指称 20 世纪中叶前主导比较教育学的经典学术范式，其特征为推崇文化整体论、历史因果探寻、哲学观念比较与自由民主人文主义关怀。
-> - **用途** 帮助研究者摆脱 1960 年代[[Behaviorism|行为主义]]与逻辑实证学派对学科历史的前科学标签化贬抑，重新认识人文主义与历史诠释学在比较教育学奠基中的核心贡献。
+> - **用途** 帮助研究者摆脱 1960 年代[[Behaviorism|行为主义]]与逻辑实证学派对学科历史的前科学标签化贬抑，重新认识人文主义与历史诠释学在比较教育学创立中的核心贡献。
 > - **边界** 该母题不追求构建去情境化的普遍规律或因果预测公式，也不等同于纯粹描述外国制度现状的事实汇编，其分析聚焦于特定时空坐标中教育传统的精神底色与制度生成。
 
 > [!citation-card] 比较教育的人文科学性质与历史因果探寻
@@ -209,7 +209,7 @@ updated: 2026-12-01
 > | **文化与情境决定论命题** | 论证校外深层无形历史与文化力量对学校体制的根本决定与支配地位 | 跨国办学经验考察与学校体制生成分析 | [[Michael Sadler\|Sadler]]; [[Isaac Kandel\|Kandel]] |
 > | **政治国家情境变量命题** | 将政治国家确立为首要解释[[Independent Variable\|自变量]]，分析不同政体对教育机会与学校性质的塑造 | 主权国家教育制度比较与政体[[Typological Analysis\|类型学分析]] | [[Isaac Kandel\|Kandel]]; [[Nicholas Hans\|Hans]] |
 > | **中程工作假设方法论命题** | 借由布林顿比较史学归纳法，论证历史比较建构非普适探索性假说与因果阐释的科学合法性 | 历史跨国比较与制度转型质性[[Case Study\|个案研究]] | [[Andreas Kazamias\|Kazamias]]; Brinton |
-> | **人本主义文明教化命题** | 将比较教育奠基为以人为中心直面文明伦理危机的人文教化知识体系，抵御技术官僚异化 | 比较教育学科元理论反思与[[Whole Person Education\|全人教育]]研究 | [[Robert Ulich\|Ulich]]; [[Andreas Kazamias\|Kazamias]] |
+> | **人本主义文明教化命题** | 将比较教育确立为以人为中心直面文明伦理危机的人文教化知识体系，抵御技术官僚异化 | 比较教育学科元理论反思与[[Whole Person Education\|全人教育]]研究 | [[Robert Ulich\|Ulich]]; [[Andreas Kazamias\|Kazamias]] |
 
 ---
 
@@ -243,7 +243,7 @@ updated: 2026-12-01
 > - **[[Whiggism\|辉格史观]]与[[National Character\|国民性格]]循环论证** 卡扎米亚斯（Kazamias, 1961, 2009）深刻指出老一代历史学者混淆现状实然描述与道德改良应然诉求，借由主观臆断的[[National Character\|国民性格]]解释教育差异，陷入同义反复与辉格史观的理论陷阱。[[Argument_Kazamias_2009_ForgottenThemes\|(Kazamias, 2009b, pp. 54–55)]]
 
 > [!warning] 适用局限
-> - **资产阶级自由主义改良预设局限** 历史学派奠基学者多带有西方资产阶级自由民主制的先验偏见，未深入考察发达资本主义社会内部的阶级对抗、种族主义与深层权力不平等。[[Argument_Kazamias_2009_ForgottenThemes\|(Kazamias, 2009b, pp. 48, 55)]]
+> - **资产阶级自由主义改良预设局限** 历史学派开创学者多带有西方资产阶级自由民主制的先验偏见，未深入考察发达资本主义社会内部的阶级对抗、种族主义与深层权力不平等。[[Argument_Kazamias_2009_ForgottenThemes\|(Kazamias, 2009b, pp. 48, 55)]]
 > - **无法直接服务于微观政策量化工程** 该母题立足宏观文明史、思想观念与制度文化生态，不适用于寻求单一可测量[[Variable\|变量]][[Effect Size\|效应量]]、即时问责评估或短期处方开具的微观技术工程。
 
 ---
@@ -256,7 +256,7 @@ updated: 2026-12-01
 > | **核心分析[[Construct\|构念]]** | [[National Character]] | 早期历史学者用于解释跨国制度独特性与文化活体有机体的核心分析构念 |
 > | **价值与伦理导向** | [[Educational Meliorism]]；[[Bildung]] | 服务于审慎的历史改良主义，旨在涵养哲学态度与促进全人教化以抵御专制与虚无 |
 > | **批判对立范式** | [[Positivism]]；[[Technical Rationality]]；[[Falsification]] | 抵抗狭隘经验实证主义的规律预测论、技术理性[[Disciplina and Doctrina\|规训]]与教条化证伪主义围剿 |
-> | **经典奠基者** | [[Michael Sadler]]；[[Isaac Kandel]]；[[Nicholas Hans]]；[[Robert Ulich]] | 开创并集大成无形精神力量、政治国家[[Variable\|变量]]、三维因素分析与全人教化思想长河 |
+> | **经典开创者** | [[Michael Sadler]]；[[Isaac Kandel]]；[[Nicholas Hans]]；[[Robert Ulich]] | 开创并集大成无形精神力量、政治国家[[Variable\|变量]]、三维因素分析与全人教化思想长河 |
 > | **战后反思与重塑** | [[Andreas Kazamias]] | 清算[[Whiggism\|辉格史观]]与国民性偏误，激活布林顿非普适探索性假说重构现代学术合法性 |
 > | **核心研究专著** | [[Argument_Kazamias_2009_ForgottenThemes\|Kazamias (2009b)]] | 系统挖掘被遗忘的人物与母题，确立历史-哲学-文化传统的现代学术尊严 |
 

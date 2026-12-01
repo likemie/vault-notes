@@ -121,7 +121,7 @@ updated: 2026-12-01
 ---
 
 > [!feature] 核心要素
-> - **跨学科人文科学属性（Epistemic Identity as Human Science）** 奠基于德语广义科学（*Wissenschaft*）与古典理知（*Episteme*）传统，抗拒将比较研究狭隘等同于[[Behaviorism|行为主义]]量化实证，坚持教育研究必须兼顾价值反思与深层文化理解。[[Argument_Kazamias_2009_HistoricalReflections|(Kazamias, 2009a, p. 139)]]
+> - **跨学科人文科学属性（Epistemic Identity as Human Science）** 植根于德语广义科学（*Wissenschaft*）与古典理知（*Episteme*）传统，抗拒将比较研究狭隘等同于[[Behaviorism|行为主义]]量化实证，坚持教育研究必须兼顾价值反思与深层文化理解。[[Argument_Kazamias_2009_HistoricalReflections|(Kazamias, 2009a, p. 139)]]
 > - **汉斯式广义教育科学与精神科学溯源（Hansian Erziehungswissenschaft and Human Science Roots）** 普罗透斯式认识体系承继[[Nicholas Hans|尼古拉斯·汉斯]]（Nicholas Hans）对“教育科学（*Vergleichende Erziehungswissenschaft*）”的广义界定与欧陆[[Geisteswissenschaften|精神科学]]传统，将“科学”确立为跨学科、多视角的人文学术综合，坚决抗拒英语世界将科学降格为行为主义量化实证的狭隘专断。[[Argument_Kazamias_2009_HistoricalReflections|(Kazamias, 2009a, pp. 139–141)]]
 > - **时代思潮与意识形态编织（Weaving of Cultural Strands and Ideological Fads）** 学科的方法论面貌与[[Research Topic|研究主题]]深刻折射出特定历史阶段的智识潮流（如启蒙理性、战后现代性工程、冷战对抗、全球化市场化）与统治阶级治理诉求。[[Argument_Kazamias_2009_HistoricalReflections|(Kazamias, 2009a, pp. 139–140)]]
 > - **代际演替与论述类型更迭（Succession of [[Discourse]] Generations）** [[Knowledge Production|知识生产]]是呈现为不同代际之间围绕“科学 vs 艺术”、“解释 vs 预测”、“宏观国家 vs 微观学校”展开的周期性论辩与话语重塑，有别于单一累加。[[Argument_Kazamias_2009_HistoricalReflections|(Kazamias, 2009a, p. 140)]]
@@ -180,7 +180,7 @@ updated: 2026-12-01
 > **历史维度放逐与[[Historical Amnesia|学科历史健忘症]]的诊断** 卡扎米亚斯警示：在经历实证主义洗礼、冲突理论批判与世纪之交理论繁荣之后，比较教育学内部发生了一场严重的[[Epistemology|认识论]]退化——对历史维度近乎彻底的遗忘与抛弃。
 
 > [!claim] Larsen, M. & Kazamias, A. M.
-> **历史研究边缘化与学科历史健忘症** 尽管比较教育学在 1980 至 1990 年代吸纳了女性主义批判、后现代思潮、[[Comparative Pedagogy|比较教学论]]等新范式，展现出理论[[Pluralism|多元主义]]的繁荣，但这种扩张是以牺牲历史维度为沉重代价的。实证期刊计量研究显示，在 1955 至 1994 年间英美三大旗舰学术期刊发表的近 2000 篇文章中，仅有 10.5% 依赖史学编纂与历史研究；而在 1985 至 1995 年间，这一比例更是雪崩式跌至不足 5%。学科由此患上了严重的“历史健忘症”（Historical Amnesia），切断了与自身奠基传统的有机联系，极易沦为追逐当代方法论时髦与技术指标的短视附庸。[[Argument_Kazamias_2009_HistoricalReflections|(Larsen, 2001; Kazamias, 2009a, pp. 155–156)]]
+> **历史研究边缘化与学科历史健忘症** 尽管比较教育学在 1980 至 1990 年代吸纳了女性主义批判、后现代思潮、[[Comparative Pedagogy|比较教学论]]等新范式，展现出理论[[Pluralism|多元主义]]的繁荣，但这种扩张是以牺牲历史维度为沉重代价的。实证期刊计量研究显示，在 1955 至 1994 年间英美三大旗舰学术期刊发表的近 2000 篇文章中，仅有 10.5% 依赖史学编纂与历史研究；而在 1985 至 1995 年间，这一比例更是雪崩式跌至不足 5%。学科由此患上了严重的“历史健忘症”（Historical Amnesia），切断了与自身开创传统的有机联系，极易沦为追逐当代方法论时髦与技术指标的短视附庸。[[Argument_Kazamias_2009_HistoricalReflections|(Larsen, 2001; Kazamias, 2009a, pp. 155–156)]]
 
 ---
 

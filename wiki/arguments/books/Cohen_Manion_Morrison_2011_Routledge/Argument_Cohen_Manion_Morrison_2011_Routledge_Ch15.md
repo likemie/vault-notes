@@ -12,7 +12,7 @@ title: "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch15"
 argument_key: "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch15"
 argument_display_title: "Research Methods in Education · Ch15"
 argument_kind: "book-chapter"
-argument_related_count: 37
+argument_related_count: 36
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#fef3c7"
@@ -57,7 +57,6 @@ related_methods:
   - "[[Ex Post Facto Research]]"
   - "[[Experimental Research]]"
   - "[[Random Assignment]]"
-  - "[[Instrumental Variables]]"
   - "[[Co-relational Study]]"
   - "[[Criterion Group Study]]"
   - "[[Sample Size Determination]]"
@@ -73,7 +72,7 @@ related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch08]]"
 status: draft
 created: 2026-07-12
-updated: 2026-11-11
+updated: 2026-12-01
 part_of: "[[Argument_Cohen_Manion_Morrison_2011_Routledge]]"
 sources:
   - "[[books/Cohen_Manion_Morrison_2011_Routledge/Cohen_Manion_Morrison_2011_Routledge|Cohen_Manion_Morrison_2011_Routledge]]"
@@ -94,7 +93,7 @@ sources:
 >     C --> H["Figure 15.2<br/>两个原因与两个效果"]
 > ```
 
-事后回溯研究对新手研究者可能较为陌生，其关键特征及实施方法如下（p. 304）。作为[[Experimental Research|实验研究]]的引言，本章展示如何利用已有数据构建实验形式并探索因果与效应关系，阅读时可结合[[Causality|因果关系]]（[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch04|第4章]]）、抽样（[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch08|第8章]]）和实验研究（第16章）。
+事后回溯研究对新手研究者可能较为陌生，其关键特征及实施方法如下（p. 304）。作为[[Experimental Research|实验研究]]的引言，该节展示如何利用已有数据构建实验形式并探索因果与效应关系，阅读时可结合[[Causality|因果关系]]（[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch04|第4章]]）、抽样（[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch08|第8章]]）和实验研究（第16章）。
 
 ---
 
@@ -129,7 +128,7 @@ sources:
 
 #### Kerlinger 的定义与反向实验逻辑
 
-Kerlinger（1970）将事后回溯研究定义为：自变量（[[Instrumental Variables|IV]]）已经发生，从因变量（DV）的观察出发，回溯研究自变量与因变量可能关系的方法。由此回溯性地检查一个自然发生的事件对后续结果的影响，以建立二者之间的因果联系。建立原因的关键在于：谨慎识别可能的原因，逐一对照证据进行检验，淘汰无法通过检验的原因，同时确保关注谨慎抽样和控制，即将某些变量固定不变（p. 305）。
+Kerlinger（1970）将事后回溯研究定义为：自变量（IV）已经发生，从因变量（DV）的观察出发，回溯研究自变量与因变量可能关系的方法。由此回溯性地检查一个自然发生的事件对后续结果的影响，以建立二者之间的因果联系。建立原因的关键在于：谨慎识别可能的原因，逐一对照证据进行检验，淘汰无法通过检验的原因，同时确保关注谨慎抽样和控制，即将某些变量固定不变（p. 305）。
 
 > [!contrast-table] 真正实验与事后回溯的逻辑对比
 > | 维度 | 真正实验 | 事后回溯研究 |
@@ -264,7 +263,7 @@ Ary et al.（2009, p. 335）进一步将这两种路径分别命名为前瞻性�
 >
 > 研究设计包含两个标准组：(a) 存在同事课程规划；(b) 不存在同事课程规划。通过检查两组教师在教学效能上的差异（无论怎样测量），可以推断一个可能的因果差异。
 >
-> 但必须谨慎：这最多是一项相关研究（correlational study），因果不等于相关。第三因素（如教职工社交性 staff sociability）可能同时影响有效/无效教学和有无同事课程规划，即两条因果路径可能共享一个共同原因，而不是一条路径中的 X 导致了 O（pp. 307–308）。
+> 但必须谨慎：这最多是一项相关研究（correlational study），因果不等于相关。第三因素（如教职工社交性 staff sociability）可能同时影响有效/无效教学和有无同事课程规划，即两条因果路径可能共享一个共同原因，从而否定一条路径中的 X 导致了 O 的简单推论（pp. 307–308）。
 
 ---
 
@@ -307,7 +306,7 @@ Ary et al.（2009, p. 335）进一步将这两种路径分别命名为前瞻性�
 > 因果关系常常建立在脆弱的基础上：仅因某变量先于所研究的现象发生，就假定它是原因（在此之后，因此因为此，after this, therefore because of this）。仅因一个变量在时间上先于另一个，并不意味前者引发了后者（p. 309）。
 
 > [!case] 咖啡与失眠
-> 喝咖啡然后失眠，并不意味咖啡导致了失眠，可能有其他原因（Cohen & Nagel, 1961）。即使发现两个变量之间存在关系，也必须认识到二者可能都是某个共同第三因素的个别结果，而不是第一个必然是第二个的原因（p. 309）。
+> 喝咖啡然后失眠，并不意味咖啡导致了失眠，可能有其他原因（Cohen & Nagel, 1961）。即使发现两个变量之间存在关系，也必须认识到二者可能都是某个共同第三因素的个别结果，未必存在前者引起后者的因果关系（p. 309）。
 
 ---
 
@@ -322,7 +321,7 @@ Ary et al.（2009, p. 335）进一步将这两种路径分别命名为前瞻性�
 不能因此认为事后回溯研究价值不大，教育和心理学中许多重要研究都是事后回溯设计。通常别无选择：无法使一组人成为失败者、犯罪者、自杀者、脑损伤者或辍学者，研究必须依赖已有群体。
 
 > [!conclusion] 事后回溯研究应被理解为调查
-> 事后回溯设计无法融入基本的控制需求（通过操纵或[[Random Assignment\|随机化]]），使其从科学角度易受攻击，产生误导的可能性应被明确承认。事后回溯设计更适合被更谨慎地理解为**调查（surveys）**，作为需由更常规实验方法在日后检验的假设的有用来源，而不是具有更大确定性的实验（p. 310）。
+> 事后回溯设计无法融入基本的控制需求（通过操纵或[[Random Assignment\|随机化]]），使其从科学角度易受攻击，产生误导的可能性应被明确承认。事后回溯设计更适合被更谨慎地理解为**调查（surveys）**，作为需由更常规实验方法在日后检验的假设的有用来源，其在结论确定性上低于常规实验（p. 310）。
 
 ---
 
@@ -414,7 +413,7 @@ Ary et al.（2009, p. 335）进一步将这两种路径分别命名为前瞻性�
 > | 实验组 E | X | O₁ |
 > | 控制组 C | — | O₂ |
 
-（虚线表示比较组 E 和 C 不是通过随机分配来等价的。）
+（虚线表示比较组 E 和 C 未经随机分配形成等价组。）
 
 使用这一模型时，假设自变量 X，然后比较两组：暴露于自变量 X 的实验组（E）和未暴露的控制组（C）。或检查两个在某些方面不同的组，然后通过调查可能的先行因素来解释差异。
 
@@ -478,7 +477,7 @@ Ary et al.（2009, p. 335）进一步将这两种路径分别命名为前瞻性�
 > *Researchers can only report what has happened or what is happening, by trying to hold factors constant by careful attention to the sampling. [[Independent Variable\|independent variables]] cannot be manipulated as in true experiments, as they have already happened. Hence the researcher is in the realms of [[Probabilistic Causation]], inferring causes tentatively rather than being able to demonstrate causality unequivocally.*
 
 > [!citation-card] 反向实验：事后回溯是实验的逻辑镜像
-> 事后回溯设计在某种程度上相当于反向进行的[[Experimental Research\|实验研究]]：从已经在某些方面存在差异的组出发，回溯搜索导致差异的因素，而不是取等效组并施加不同处理以产生[[Dependent Variable\|因变量]]差异。Spector（1993, p. 42）认为事后回溯研究是一种试图将非实验研究设计转化为伪实验形式的程序。（第15章，pp. 305–306）
+> 事后回溯设计在某种程度上相当于反向进行的[[Experimental Research\|实验研究]]：从已经在某些方面存在差异的组出发，回溯搜索导致差异的因素，从而区别于取等效组并施加不同处理以产生[[Dependent Variable\|因变量]]差异的实验路径。Spector（1993, p. 42）认为事后回溯研究是一种试图将非实验研究设计转化为伪实验形式的程序。（第15章，pp. 305–306）
 >
 > *Some instances of ex post facto designs correspond to experimental research in reverse, for instead of taking groups that are equivalent and subjecting them to different treatments so as to bring about differences in the dependent variables to be measured, an ex post facto experiment begins with groups that are already different in some respect and searches in retrospect for the factor that brought about the difference.*
 

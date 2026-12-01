@@ -79,7 +79,7 @@ citation_aliases:
 > [!info] 研究方法
 > 该章采用批判性[[Discourse Analysis\|话语分析]]（critical [[Discourse]] analysis）方法，具体做法为：
 > - **文本汇编** 收集并整理七个国际和国家层面的 21 世纪关键技能与素养框架（enGauge, P21, [[National Research Council|NRC]], ATCS, WEF, [[OECD]], [[European Commission|欧委会]] [EC]），时间跨度超过 15 年。
-> - **[[Critical Companion\|批判性伴随]]（critical companion）** 不提供传统的系统性[[Literature Review\|文献综述]]，而是对这些框架进行批判性检视，识别其核心特征、共同模式和盲点(p.254)。
+> - **[[Critical Companion\|批判性伴随]]（critical companion）** 区别于传统的系统性[[Literature Review\|文献综述]]，专注对这些框架进行批判性检视，识别其核心特征、共同模式和盲点(p.254)。
 > - **精细化分析（fine-grained analysis）** 在总体检视后，聚焦三组"张力对"（tension-pairs）来更细致地揭示主体性的生产过程(p.260)。
 
 > [!example] 论证结构
@@ -91,7 +91,7 @@ citation_aliases:
 
 这一全球转型同时被理解为[[Theory of Knowledge|知识论]]转变和[[Geopolitics|地缘政治]]博弈，由此催生了"（新）[[Geopolitics of Knowledge|知识地缘政治]]"（(new) [[Geopolitics of Knowledge]]）概念(Mignolo, 2002)。关键的特征是它嵌入新自由主义之中——新自由主义作为一种**理性（rationality）**，重新想象、解释和[[Assemblage|组装]]人与物之间的关系以实现 **[[Governing at a Distance|远距治理]](governing at a distance, Ward & England, 2007; Bell & Green, 2016, p.240)**。新自由主义[[Governmentality|治理术]]**远距组织**全球教育转型(Ball, 2010, p.135)，试图通过创造可欲的自我引导形式来操控个体。
 
-注意这里的论证前提：因为新自由主义治理术运作于"远处"，所以它不能通过直接命令来塑造行为，而是必须**生产特定的主体性**——即个体将主动采纳的思维和行动模式。这就将分析焦点引向了主体性生产。
+这一论证前提在于：新自由主义治理术运作于“远处”，依托生产特定主体性（个体主动采纳的思维与行动模式）塑造行为，有别于直接行政命令。这就将分析焦点引向了主体性生产。
 
 ### 第二层：21 世纪 SCD 作为主体性生产的话语装置
 
@@ -114,7 +114,7 @@ citation_aliases:
 
 SCD 将焦点从结构变革转向个体技能发展，主体有义务获取新能力。这催生了 **[[Self-Entrepreneur|自我企业家]](self-entrepreneur, Bröckling, 2015)**——一种以 **[[Employability|就业力]]** 和市场为导向的主体性。
 
-关键推论在这一步：在这种"生产文化"中，被生产的不是技能和素养本身，而是基于受期望能力的**主体性**——即自我引导模式——成为生产的来源(Reed, 2009, p.33)。主体的"意愿"和"激情"成为新的生产要素。主体只有在展现对增长的激情和加速意愿时才不被弃置(Vostal, 2016)。
+关键推论在于：在这种“生产文化”中，真正构成生产来源的是基于受期望能力的主体性（自我引导模式），远超单纯技能与素养的获取本身(Reed, 2009, p.33)。主体的“意愿”和“激情”成为新的生产要素；主体只有在展现对增长的激情和加速意愿时才不被弃置(Vostal, 2016)。
 
 这一步同时生产了其反面——不愿主体被标记为失业者、可弃置个体(Oksala, 2015)，成为[[Lifelong Learning|终身学习]]话语的政策干预对象(Parreira do Amaral & Zelinka, 2019, p.409)。
 
@@ -134,7 +134,7 @@ SCD 将焦点从结构变革转向个体技能发展，主体有义务获取新�
 
 ### 综合：将（新）知识地缘政治概念化为全球治理术
 
-三个分析层次最终收敛于一个综合判断(pp.264-265)：（新）知识地缘政治可以作为一种全球治理技术来理解，其运作机制有三：
+三个分析层次共同指向一个综合判断(pp.264-265)：（新）知识地缘政治可以作为一种全球治理技术来理解，其运作机制有三：
 
 1. **[[Problematisation|问题化]]与个体化** 教育挑战被表述为 [[VUCA]]（波动性、不确定性、复杂性、模糊性，Hughes, 2018, p.xiv），回应方式被锁定为"让个体装备必要技能"。
 2. **授权的[[Knowledge Production|知识生产]]手段** 全球治理术成功想象出一个空间，其中特定人群可以决定什么算作"卓越"和"创新"，什么值得获得资源分配，由此强化了那些被授权定义未来进步者的权力地位。
@@ -153,10 +153,10 @@ SCD 将焦点从结构变革转向个体技能发展，主体有义务获取新�
 
 **Eurocentric frame**。尽管该章批评 SCD 的全球同质化和对区域差异的忽视，但其自身的理论资源（Foucault [[Governmentality|治理术]]、[[Discourse Analysis|话语分析]]）和分析视角主要来自欧洲学术传统，对非西方教育哲学和主体性概念的参照有限。
 
-> [!quote] 关键引用
+> [!quote] 主体性作为生产源泉（Reed, 2009）
 > “成为生产源泉的，不是主体获得的技能和能力，而是主体性，即基于期望能力的自我行为模式。”
-> (“成为生产源泉的，不是主体获得的技能和能力，而是主体性，即基于期望能力的自我行为模式。”
-> ("It is not skills and competencies gained by subjects, but subjectivities, i.e. modes of self-conduct based on desired competencies, that become a source of production."))(Reed, 2009, p.33, cit. by, p.261)
+>
+> *"It is not skills and competencies gained by subjects, but subjectivities, i.e. modes of self-conduct based on desired competencies, that become a source of production."* (Reed, 2009, p.33, cit. by, p.261)
 
 > [!quote|notitle]
 > “主体只有承认并增强其自我创业的主体性，表现出对成长的热情和加速的意愿，才不会沦为一次性用品（被随时抛弃）。”

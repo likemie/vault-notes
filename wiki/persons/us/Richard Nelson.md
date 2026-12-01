@@ -5,13 +5,13 @@ aliases:
   - 理查德·R·纳尔逊
   - Nelson, R. R.
   - Richard R. Nelson
-summary: "美国著名演化经济学家、创新经济学哥伦比亚学派领军学者，与悉尼·温特（Sidney Winter）合著《经济变迁的演化理论》奠定现代演化经济学基石；与克里斯·弗里曼（Chris Freeman）、本格特-奥克·伦德瓦尔（Bengt-Åke Lundvall）并称为国家创新系统理论的三大奠基人；主持开展跨国国家创新系统大型实证比较，深刻批判新古典增长理论将技术与制度变迁简化为无法解构的“索洛余值”。"
+summary: "美国著名演化经济学家、创新经济学哥伦比亚学派领军学者，与悉尼·温特（Sidney Winter）合著《经济变迁的演化理论》奠定现代演化经济学基石；与克里斯·弗里曼（Chris Freeman）、本格特-奥克·伦德瓦尔（Bengt-Åke Lundvall）并称为国家创新系统理论的三大开创者；主持开展跨国国家创新系统大型实证比较，深刻批判新古典增长理论将技术与制度变迁简化为无法解构的“索洛余值”。"
 type: person
 cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 18
+person_related_count: 17
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -26,7 +26,6 @@ tags:
 related_concepts:
   - "[[National Innovation System]]"
   - "[[Paradigm]]"
-  - "[[The Interesting]]"
   - "[[Market Failure]]"
   - "[[Heterogeneity]]"
   - "[[Competitiveness]]"
@@ -57,13 +56,13 @@ updated: 2026-12-01
 
 > [!person-profile] 人物档案
 > - **身份位置** 美国[[Evolutionary Economics|演化经济学]]家、新[[Joseph Schumpeter|熊彼特]]创新学派代表人物，哥伦比亚大学国际与公共事务学院荣休教授，曾任兰德公司高级经济学家、耶鲁大学教授。
-> - **核心角色** 现代演化经济学微观理论体系与[[National Innovation System|国家创新系统]]跨国比较[[Paradigm|范式]]的共同奠基者。
+> - **核心角色** 现代演化经济学微观理论体系与[[National Innovation System|国家创新系统]]跨国比较[[Paradigm|范式]]的共同开创者。
 > - **代表贡献** 1982 年与 Winter 合著《经济变迁的演化理论》，开创以“企业惯例”（Routines）与搜寻为核心的演化模型；1993 年主编出版跨国里程碑巨著《国家[[Systems of Innovation|创新系统]]：比较分析》（*National Innovation Systems: A Comparative Analysis*）。
 
 > [!citation-card] 人物定位的关键来源
 > 正如对十几个国家创新系统的主要比较研究所阐明的那样（Nelson (ed.), 1993），国家创新系统的差异在美、日、欧之间以及欧洲各国内部同样极其显著；形式增长理论与数学模型无法提供有效解释，因为最有趣的现象全部被局限在无法被令人满意地分解的‘余值’（residual）之中，并涉及深层的系统互依性（Nelson, 1973）。[[Argument_Freeman_1995_CJE|(Freeman, 1995, pp. 15, 20)]]
 >
-> *Differences in national systems are also very important between Japan, the United States and the EC and between European countries themselves, as the major comparative study between more than a dozen national systems of innovation illustrates (Nelson (ed.), 1993)... Nor did formal growth theory and models provide much help since most of [[The Interesting|the interesting]] phenomena were confined to a 'residual' which could not be satisfactorily disaggregated and because of the interdependencies involved (Nelson, 1973).*
+> *Differences in national systems are also very important between Japan, the United States and the EC and between European countries themselves, as the major comparative study between more than a dozen national systems of innovation illustrates (Nelson (ed.), 1993)... Nor did formal growth theory and models provide much help since most of the interesting phenomena were confined to a 'residual' which could not be satisfactorily disaggregated and because of the interdependencies involved (Nelson, 1973).*
 
 ---
 
@@ -117,7 +116,7 @@ updated: 2026-12-01
 > [!person-network] 关系网络
 > - **终身理论盟友** [[Chris Freeman]] — 共同开创[[Evolutionary Economics|演化经济学]]国际学术网络与[[National Innovation System|国家创新系统]]理论。
 > - **终身理论盟友** [[Bengt-Åke Lundvall]] — 共同推进互动学习与国家[[Systems of Innovation|创新系统]]的国际比较。
-> - **微观理论合作者** Sidney G. Winter — 共同开创基于组织惯例的现代演化经济学[[Paradigm|范式]]。
+> - **微观理论合作学者** Sidney G. Winter — 共同开创基于组织惯例的现代演化经济学[[Paradigm|范式]]。
 
 ---
 
@@ -126,5 +125,5 @@ updated: 2026-12-01
 > | 条目 | 类型 | 贡献 |
 > |:-----|:-----|:-----|
 > | [[National Innovation System]] | 概念 | 主持十余国实证比较，论证国家体制差异的长期韧性。 |
-> | [[Systems of Innovation]] | 理论 | 理论共同奠基人之一，将制度互依性纳入演化模型。 |
+> | [[Systems of Innovation]] | 理论 | 理论共同开创者之一，将制度互依性纳入演化模型。 |
 > | [[Evolutionary Economics]] | 理论 | 奠定新[[Joseph Schumpeter\|熊彼特]]演化理论微观行为与组织惯例分析[[Paradigm\|范式]]。 |

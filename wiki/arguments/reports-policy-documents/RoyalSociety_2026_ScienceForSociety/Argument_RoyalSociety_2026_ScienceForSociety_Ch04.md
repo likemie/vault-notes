@@ -10,7 +10,7 @@ title: "Argument_RoyalSociety_2026_ScienceForSociety_Ch04"
 argument_key: "Argument_RoyalSociety_2026_ScienceForSociety_Ch04"
 argument_display_title: "Chapter four: Industry and business sector"
 argument_kind: "book-chapter"
-argument_related_count: 49
+argument_related_count: 48
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#fef3c7"
@@ -70,7 +70,6 @@ related_methods:
   - "[[Delphi Technique]]"
   - "[[Observation Protocol]]"
   - "[[Accounts]]"
-  - "[[Participatory Research]]"
 related_instruments: []
 related_persons: []
 related_facts:
@@ -88,7 +87,7 @@ related_facts:
   - "[[Gatsby Benchmarks]]"
 status: draft
 created: 2026-09-04
-updated: 2026-11-15
+updated: 2026-12-01
 ---
 ---
 
@@ -459,7 +458,7 @@ updated: 2026-11-15
 > *Medical research must look beyond clinical and biochemical endpoints; the lived experience of patients and carers is not merely a humanitarian concern, but a crucial epistemological resource. When patients have equal decision-making seats in priority-setting, trial design and outcome evaluation, the adherence, quality and societal impact of clinical research are profoundly enhanced.*
 
 > [!citation-card] 前沿颠覆性技术的去神秘化与常态化审议
-> 任何可能对社会生活方式造成颠覆性改变的前沿技术——当前以包含人工智能在内的数据赋能技术最为突出——绝不能等到商业应用完全定型后才进行单向的公共关系（Public Relations, [[Participatory Research\|PR]]）包装。企业必须主动去神秘化，深入倾听社会公众的真实关切，将公众审议制度化内嵌于研发治理全生命周期之中。（pp. 73, 76）
+> 任何可能对社会生活方式造成颠覆性改变的前沿技术——当前以包含人工智能在内的数据赋能技术最为突出——绝不能等到商业应用完全定型后才进行单向的公共关系（Public Relations, PR）包装。企业必须主动去神秘化，深入倾听社会公众的真实关切，将公众审议制度化内嵌于研发治理全生命周期之中。（pp. 73, 76）
 >
 > *Any frontier technology capable of profoundly transforming societal ways of life – currently exemplified by data-enabled technologies including AI – cannot wait until commercial applications are fully finalized before engaging in one-way PR marketing. Businesses must proactively demystify their technologies, listen deeply to public concerns, and institutionalize public deliberation throughout the entire research and governance lifecycle.*
 

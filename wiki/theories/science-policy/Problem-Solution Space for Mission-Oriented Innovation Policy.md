@@ -10,10 +10,10 @@ aliases:
 summary: "基于争议性、复杂性与不确定性解构社会问题与创新方案，划分二维象限并阐释三条收敛治理路径的政策分析框架"
 type: theory
 theory_field: "science-policy"
-theory_related_count: 31
-theory_related_level: 3
-theory_related_stars: "💎"
-theory_related_color: "#ede9fe"
+theory_related_count: 28
+theory_related_level: 2
+theory_related_stars: "⭐⭐"
+theory_related_color: "#e0e7ff"
 tags:
   - theory/science-policy
   - innovation-policy
@@ -22,8 +22,6 @@ tags:
   - science-policy
 related_concepts:
   - "[[Mission-Oriented Innovation Policy]]"
-  - "[[Alienation]]"
-  - "[[Document]]"
   - "[[Wicked Problem]]"
   - "[[Grand Challenges]]"
   - "[[Transformative System Failures]]"
@@ -47,7 +45,6 @@ related_concepts:
   - "[[Determinism]]"
 related_methods:
   - "[[Analytic Framework]]"
-  - "[[Instrumental Variables]]"
   - "[[Qualitative Content Analysis]]"
 related_facts:
   - "[[Manhattan Project]]"
@@ -59,24 +56,24 @@ related_theories:
 confidence: medium
 status: draft
 created: 2026-10-03
-updated: 2026-11-15
+updated: 2026-12-01
 ---
 
 ---
 
 > [!theory-position] 理论定位
-> - **解释对象** [[Mission-Oriented Innovation Policy|使命导向创新政策]]（Mission-Oriented Innovation Policy, MIP）在应对复杂社会挑战时，如何识别社会问题与创新解决方案两端的特征错位，并通过差[[Alienation|异化]]的政策路径推动两者走向合法化收敛。
-> - **理论问题** 回应既有使命政策[[Document|文献]]过度预设问题共识明确且技术方案可行（即阿波罗登月式的工程确定性思维）、忽视重大社会系统转型中价值撕裂、部门管辖冲突与认知未知的理论盲区。
+> - **解释对象** [[Mission-Oriented Innovation Policy|使命导向创新政策]]（Mission-Oriented Innovation Policy, MIP）在应对复杂社会挑战时，如何识别社会问题与创新解决方案两端的特征错位，并通过差异化的政策路径推动两者走向合法化收敛。
+> - **理论问题** 回应既有使命政策文献过度预设问题共识明确且技术方案可行（即阿波罗登月式的工程确定性思维）、忽视重大社会系统转型中价值撕裂、部门管辖冲突与认知未知的理论盲区。
 > - **理论类型** 属于中观制度[[Analytic Framework|分析框架]]与政策过程理论（Policy Process Theory）。
 > - **知识位置** 深度融合了规划学与公共管理中的[[Wicked Problem|棘手问题]]理论（Rittel & Webber, 1973）、科技政策中的变革性系统转型框架（Weber & Rohracher, 2012; Schot & Steinmueller, 2018）以及多层级社会–技术转型视角（Geels, 2004）。
 
 > [!claim] 核心判断
-> 使命导向创新政策不应被视为自上而下确定技术攻关目标的线性工程，而是一个在二维问题–解决方案空间中，通过差异化治理策略逐步化解问题端与方案端的争议性、复杂性与不确定性，最终推动系统走向合法化对齐落地的过程导向动态机制。[[Argument_Wanzenbock_2020_SPP|(Wanzenböck et al., 2020, pp. 474–478)]]
+> 使命导向创新政策应作为二维问题–解决方案空间中的过程导向动态机制来理解，通过差异化治理策略逐步化解问题端与方案端的争议性、复杂性与不确定性，最终推动系统走向合法化对齐落地，而非自上而下确定技术攻关目标的线性工程。[[Argument_Wanzenbock_2020_SPP|(Wanzenböck et al., 2020, pp. 474–478)]]
 
 ---
 
 > [!theory-origin] 提出者如何形成理论
-> - **提出者与原始文本** 伊里斯·万岑伯克（Iris Wanzenböck）、约里·韦瑟林（Joeri H. Wesseling）、科恩·弗伦肯（Koen Frenken）、马尔科·赫克特（Marko P. Hekkert）与 K. 马蒂亚斯·韦伯（K. Matthias Weber）于 2020 年在期刊 *Science and Public Policy* 发表论文 *A framework for [[Mission-Oriented Innovation Policy]]: Alternative pathways through the problem–solution space*，首次系统构建该理论模型。[[Argument_Wanzenbock_2020_SPP|(Wanzenböck et al., 2020, pp. 474–489)]]
+> - **提出者与原始文本** 伊里斯·万岑伯克（Iris Wanzenböck）、约里·韦瑟林（Joeri H. Wesseling）、科恩·弗伦肯（Koen Frenken）、马尔科·赫克特（Marko P. Hekkert）与 K. 马蒂亚斯·韦伯（K. Matthias Weber）于 2020 年在期刊 *Science and Public Policy* 发表题为《A framework for [[Mission-Oriented Innovation Policy]]: Alternative pathways through the problem–solution space》的研究，首次系统构建该理论模型。[[Argument_Wanzenbock_2020_SPP|(Wanzenböck et al., 2020, pp. 474–489)]]
 > - **原初问题** 各国创新政策在转向气候变化、能源转型和公共卫生等[[Grand Challenges|重大挑战]]时，普遍遭遇公众抵触、社会合法性缺失与[[Path Dependence|技术锁定]]等制度瓶颈，学界缺乏能够诊断挑战属性并指导政策工具组合选择的系统[[Analytic Framework|分析框架]]。
 > - **理论资源与材料** 吸收了 Turnpenny et al.（2009）关于[[Wicked Problem|棘手问题]]三维度（争议性、复杂性、不确定性）的提炼，结合[[Systems of Innovation|创新系统]]中的[[Transformative System Failures|变革性系统失灵]]概念，并运用英国闭路电视监控（Closed-Circuit Television, CCTV）、公共场所禁烟规制以及荷兰陆上风电治理等案例进行比较论证。
 > - **形成路径** 将公共问题端与创新解决方案端分别做发散与收敛的二分处理，构建 $2 \times 2$ 象限空间，并在静态分类基础上引入时间演化与治理干预向量，推导出三条动态收敛路径。
@@ -104,7 +101,7 @@ updated: 2026-11-15
 > - **棘手性三要素评估判据（Three Wickedness Criteria）**
 >   以争议性（价值规范与利益博弈）、复杂性（系统结构与多部门管辖）及不确定性（认知证据与未来风险）作为诊断两端发散与收敛程度的通用判据。[[Argument_Wanzenbock_2020_SPP|(Wanzenböck et al., 2020, pp. 476–478)]]
 > - **四类政策情境象限（Four Policy Quadrants）**
->   正交交叉形成迷失状态（I）、寻找方案的问题（II）、寻找问题的方案（III）与对齐落地（[[Instrumental Variables|IV]]），界定不同阶段的治理矛盾与合法性赤字。[[Argument_Wanzenbock_2020_SPP|(Wanzenböck et al., 2020, pp. 478–481)]]
+>   正交交叉形成迷失状态（I）、寻找方案的问题（II）、寻找问题的方案（III）与对齐落地（IV），界定不同阶段的治理矛盾与合法性赤字。[[Argument_Wanzenbock_2020_SPP|(Wanzenböck et al., 2020, pp. 478–481)]]
 > - **三维动态收敛路径（Three Convergence Pathways）**
 >   构建问题导向、方案导向与混合演化三条通往双重收敛象限的替代演进轨道，明确不同路径的核心治理机制与工具搭配。[[Argument_Wanzenbock_2020_SPP|(Wanzenböck et al., 2020, pp. 481–485)]]
 
@@ -153,7 +150,7 @@ updated: 2026-11-15
 > 在可持续农业转型中，减少碳氮排放、保护生物多样性、农户经济收益与粮食安全之间存在严重的多目标冲突（高争议性与高复杂性），无论单一推广高科技过滤畜舍还是强推减肉政策，均会因两端高度发散而陷入政策阻滞。
 
 > [!theory-proposition] 命题二｜高度发散的棘手挑战必须通过差异化的收敛路径实现向合法化对齐的结构性转变
-> 面对问题与方案双重发散的高度棘手挑战（第一象限），不存在单一普适的最优治理模式，政策制定者可以通过三条不同路径实现向双重收敛（第四象限）的跃迁：
+> 面对问题与方案双重发散的高度棘手挑战（第一象限），不存在单一普适的最优治理模式，政策制定者可以通过三条不同路径实现向双重收敛（第四象限）的演进：
 > 1. **问题导向路径（Problem-led Pathway）** 优先通过科学共识建构、伦理[[Discourse|话语]]重构与公众审议消除问题争议，在确立坚实社会需求共识后再探索与筛选多元技术方案；
 > 2. **解决方案导向路径（Solution-led Pathway）** 优先通过[[Regulatory Sandbox|监管沙盒]]、利基试验消除技术不确定性，在方案成熟后反向重构并激发公共问题意识与制度需求；
 > 3. **混合演化路径（Hybrid / Co-evolutionary Pathway）** 在多元利益相关方参与平台中，通过[[Reflexivity|反思性]]治理与小步渐进策略，实现问题重构与技术方案迭代的同步演化。[[Argument_Wanzenbock_2020_SPP|(Wanzenböck et al., 2020, pp. 481–485)]]
@@ -278,4 +275,4 @@ updated: 2026-11-15
 ---
 
 > [!evidence-grid-a] 应用研究索引
-> - [[Argument_Wanzenbock_2020_SPP|Wanzenböck et al. (2020)]] — 原始提出文献，运用公共场所禁烟、闭路电视监控与荷兰陆上风电三大经典案例系统论证了二维空间框架与三条收敛路径的解释力。
+> - [[Argument_Wanzenbock_2020_SPP|Wanzenböck et al. (2020)]]：原始提出文献，运用公共场所禁烟、闭路电视监控与荷兰陆上风电三大经典案例系统论证了二维空间框架与三条收敛路径的解释力。
