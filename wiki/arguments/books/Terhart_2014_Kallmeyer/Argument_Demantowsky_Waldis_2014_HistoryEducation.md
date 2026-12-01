@@ -7,10 +7,10 @@ title: "Argument_Demantowsky_Waldis_2014_HistoryEducation"
 argument_key: "Argument_Demantowsky_Waldis_2014_HistoryEducation"
 argument_display_title: "Wirksamer Fachunterricht: Visible Learning in geschichtsdidaktischer Perspektive"
 argument_kind: "book-chapter"
-argument_related_count: 49
-argument_related_level: 4
-argument_related_stars: "💎⭐"
-argument_related_color: "#fef3c7"
+argument_related_count: 50
+argument_related_level: 5
+argument_related_stars: "💎⭐⭐"
+argument_related_color: "#fecdd3"
 authors:
   - "Demantowsky, M."
   - "Waldis, M."
@@ -68,6 +68,7 @@ related_concepts:
   - "[[Operationalization]]"
   - "[[Falsification]]"
   - "[[Epistemology]]"
+  - "[[Teacher Diagnostic Competence]]"
   - "[[Objectivism]]"
   - "[[Constructivist Paradigm]]"
   - "[[Dialogue in Education]]"
@@ -285,7 +286,7 @@ updated: 2026-12-02
 > [!sub-claim] 2. 历史课做到可见，要把师生各自的历史观摆上台面并容忍分歧
 
 > [!proc] 历史课堂落实双向可见性的四重环节（pp. 109–110）
-> 1. **师生双向可见与教学诊断** 哈蒂可见性的精髓在于双向互惠：不仅学生的学习须对教师与学生自身可见，**教师的学习（!）同样须对学生可见**，且教师关于学生学习的认知须对其他任课教师与家长可见。这一原则汇集了自我评估学习水平（$d = 1.44$）、教学形成性评价（$d = 0.90$）、教师清晰度（$d = 0.75$）、交互式教学（$d = 0.74$）与反馈（$d = 0.73$）五项前十位强效因素，直指教师的诊断能力。
+> 1. **师生双向可见与教学诊断** 哈蒂可见性的精髓在于双向互惠：不仅学生的学习须对教师与学生自身可见，**教师的学习（!）同样须对学生可见**，且教师关于学生学习的认知须对其他任课教师与家长可见。这一原则汇集了自我评估学习水平（$d = 1.44$）、教学形成性评价（$d = 0.90$）、教师清晰度（$d = 0.75$）、交互式教学（$d = 0.74$）与反馈（$d = 0.73$）五项前十位强效因素，直指教师的[[Teacher Diagnostic Competence|学科诊断能力]]。
 > 2. **直面历史教学成效难以证实的实证困境** 博多·冯·博里斯（Bodo von Borries）的大型代表性调查（von Borries, 1995; von Borries, 1999）与克劳斯·施罗德（Klaus Schroeder）的新近调查（Schroeder, 2012）共同呈现悲观基调，说明迄今尚无研究可靠证明学校历史课的长期教学成效，课堂隐含前设的遮蔽成为关键障碍。
 > 3. **借助叙事表达摆出师生各自的历史图景** 课堂须将关于历史本身的基本预设以及关于具体历史现象的既定图景反复转化为教学对象，并通过耐心、循序渐进的叙事表达（*Narrativieren*）练习让所有参与者的历史图景得以公开呈现。
 > 4. **学会承受阐释分歧并转化为共同的策略知识** 在多元化社会课堂中，师生须学会公开协商显现出来的认知差异，承受阐释分歧（模糊容忍度，*Ambiguitätstoleranz*），并将其转化为共同的元层级学习过程与策略性知识。

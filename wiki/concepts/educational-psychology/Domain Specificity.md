@@ -9,10 +9,10 @@ aliases:
 summary: "指出个体的认知能力、思维技能与认识论信念是深度内嵌于特定学科知识结构与社会情境中，有别于跨情境通用的；现代研究主张通过通用规则与学科融入相结合的混合双层模型实现认知迁移"
 type: concept
 domain: "educational-psychology"
-related_count: 58
-related_level: 5
-related_stars: "💎⭐⭐"
-related_color: "#fecdd3"
+related_count: 60
+related_level: 6
+related_stars: "💎💎"
+related_color: "#ddd6fe"
 tags:
   - educational-psychology
   - epistemic-cognition
@@ -25,7 +25,6 @@ related_concepts:
   - "[[Metacognition]]"
   - "[[Evidence Standards]]"
   - "[[Higher-Order Thinking Skills]]"
-  - "[[Alienation]]"
   - "[[Epistemic Resources]]"
   - "[[Discourse]]"
   - "[[Epistemology]]"
@@ -51,6 +50,8 @@ related_concepts:
   - "[[Hot Streak]]"
   - "[[Big Science]]"
   - "[[Theory of Knowledge]]"
+  - "[[History Didactics]]"
+  - "[[Teacher Diagnostic Competence]]"
   - "[[Infusion Approach]]"
   - "[[Epistemological Understanding]]"
   - "[[Academic Achievement]]"
@@ -82,12 +83,13 @@ related_arguments:
   - "[[Argument_Park_2026_TSC]]"
   - "[[Argument_Cartiff_2021_JEP]]"
   - "[[Argument_Chen_2025_HSSC]]"
+  - "[[Argument_Demantowsky_Waldis_2014_HistoryEducation]]"
   - "[[Argument_Greene_2018_JEP]]"
   - "[[Argument_Song_Choi_2026_FPSYG]]"
 confidence: high
 status: draft
 created: 2026-08-17
-updated: 2026-11-30
+updated: 2026-12-02
 ---
 
 ---
@@ -98,7 +100,7 @@ updated: 2026-11-30
 > 现代认知心理学与教育研究表明，领域特异性与领域通用性是构成一种**双层互动结构** 通用性的逻辑论证与[[Metacognition\|元认知]]原则（上层）必须与特定学科的核心概念、探究规范及[[Evidence Standards\|证据标准]]（下层）深度融合，才能有效催生[[Higher-Order Thinking Skills\|高阶思维]]能力，有别于绝对对立的二元极端。[[Argument_Hofer_1997_RER\|(Hofer & Pintrich, 1997)]]; [[Argument_Abrami_2015_RER\|(Abrami et al., 2015, p. 281)]]
 
 > [!concept-lens|notitle] 概念透镜
-> - **含义** 认知能力升级是不同学科应用模块在特定情境规则下的差[[Alienation|异化]]建构，有别于计算机单一“操作系统”的全局重装。
+> - **含义** 认知能力升级是不同学科应用模块在特定情境规则下的差异化建构，有别于计算机单一“操作系统”的全局重装。
 > - **用途** 用于解释为何自然科学领域的顶尖学者在面对社会伦理争端时可能表现出初级幼稚的认知，并指导课程设计中如何将通用思维技巧嵌入具体学科知识中。
 > - **边界** 区别于假定心智能力跨学科完全通用的**领域一般性（Domain Generality）**；同时面临更微观的“细粒度情境资源（[[Epistemic Resources]]）”对宏大学科边界的理论解构。
 
@@ -239,7 +241,7 @@ updated: 2026-11-30
 > > - **微观情境资源派（[[Argument_Sandoval_2016_RRE|Sandoval et al., 2016]]）** 批评学科细节尺度过大，指出学习者在具体任务中按需动态激活细粒度认知资源。
 
 > [!warning|limits] 适用局限
-> 领域特异性主要适用于[[Theory of Knowledge|知识论]]规范与探究方法具有本质差异的成熟学科门类或特定认知任务；过度强调学科壁垒可能阻碍跨学科通识素养的培养与通用逻辑规则的有效迁移。在人文与文化科学领域，[[History Didactics|历史教学论]]同样提醒避免仓促宣称排他性的单一学科领域特异性，而忽视诸人文学科共享的学科性（*humanities*），同时也须将 1995 年以来的领域特异性发展心理学成果切实纳入分科师资培养。[[Argument_Demantowsky_Waldis_2014_HistoryEducation|(Demantowsky & Waldis, 2014, pp. 108, 111–112)]]
+> 领域特异性主要适用于[[Theory of Knowledge|知识论]]规范与探究方法具有本质差异的成熟学科门类或特定认知任务；过度强调学科壁垒可能阻碍跨学科通识素养的培养与通用逻辑规则的有效迁移。在人文与文化科学领域，[[History Didactics|历史教学论]]援引山姆·温伯格（Sam Wineburg）与德曼托夫斯基和施滕布洛克（Wineburg, 2001a; Demantowsky & Steenblock, 2011）提醒避免仓促宣称排他性的单一学科领域特异性，而忽视诸人文学科共享的学科性（*humanities*），同时强调须将贝娅特·索迪安（Beate Sodian; Sodian, 1995）确立的领域特异性发展心理学成果切实纳入分科师资培养与[[Teacher Diagnostic Competence|学科诊断能力]]训练。[[Argument_Demantowsky_Waldis_2014_HistoryEducation|(Demantowsky & Waldis, 2014, pp. 108, 111–112)]]
 
 ---
 

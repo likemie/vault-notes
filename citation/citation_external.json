@@ -46856,6 +46856,7 @@
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Terhart_2011_JCS.md",
         "wiki/concepts/instruction-pedagogy/Effective Teaching.md",
         "wiki/concepts/research-methodology/Critique of Meta-analysis.md",
+        "wiki/concepts/teacher-education/Teacher Diagnostic Competence.md",
         "wiki/concepts/teacher-education/Teacher Effects.md",
         "wiki/concepts/teacher-education/Teacher Subject Matter Knowledge.md",
         "wiki/facts/germany/COACTIV.md",
@@ -79754,7 +79755,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Demantowsky_Waldis_2014_HistoryEducation.md"
+        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Demantowsky_Waldis_2014_HistoryEducation.md",
+        "wiki/concepts/educational-psychology/Domain Specificity.md"
       ],
       "title": "Ein Gespräch der „Fachdidaktiken“ – wozu? Zur Einleitung"
     },
@@ -142145,6 +142147,7 @@
       "isbn": "9783830925439",
       "seen_in": [
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Koller_2014_WhatWorks.md",
+        "wiki/concepts/teacher-education/Teacher Diagnostic Competence.md",
         "wiki/concepts/teacher-education/Teacher Subject Matter Knowledge.md",
         "wiki/facts/germany/COACTIV.md",
         "wiki/theories/instruction-pedagogy/Three Basic Dimensions of Teaching Quality.md"
@@ -213884,6 +213887,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Demantowsky_Waldis_2014_HistoryEducation.md",
+        "wiki/concepts/educational-psychology/Domain Specificity.md",
         "wiki/concepts/instruction-pedagogy/History Didactics.md",
         "wiki/concepts/instruction-pedagogy/Subject Didactics.md"
       ],
@@ -240687,7 +240691,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Demantowsky_Waldis_2014_HistoryEducation.md"
+        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Demantowsky_Waldis_2014_HistoryEducation.md",
+        "wiki/concepts/educational-psychology/Domain Specificity.md"
       ],
       "title": "Historical thinking and other unnatural acts"
     },

@@ -7,10 +7,10 @@ aliases:
 summary: "源自英美实证教学研究的实践取向，主张依据元分析与效应量数据提炼通用教学原则与课堂行动步骤，但因缺乏目的论证、学校制度维度与课程内容关联而面临成为片面方面教学论的学理限制。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 30
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 29
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - theme/evidence-based-education
   - theme/teaching-quality
@@ -50,7 +50,6 @@ related_persons:
   - "[[Geoff Petty]]"
   - "[[Hans-Joachim von Olberg]]"
   - "[[Robert Marzano]]"
-  - "[[Christian Wolff]]"
 related_facts:
   - "[[Evidence-Based Teachers Network]]"
 related_arguments:
@@ -58,7 +57,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-11-25
-updated: 2026-11-25
+updated: 2026-12-02
 ---
 
 ---
@@ -118,7 +117,7 @@ updated: 2026-11-25
 > [!dev-timeline] 概念演变
 > - **2006–2009 年 — 英国循证[[Framework for Teaching|教学框架]]成型** [[Geoff Petty|杰夫·佩蒂]]出版《循证教学》（*Evidence-Based Teaching*），综合马扎诺的元分析与哈蒂的阶段性报告，提出从效应量研究中提炼通用原则的 [[Participatory Action Research|PAR]] 模型。[[Argument_VonOlberg_2014_GeneralDidactics|(von Olberg, 2014, p. 60)]]
 > - **2007–2011 年 — 美国高效指令体系推广** 罗伯特·J. 马扎诺及其团队出版《教学的艺术与科学》（2007）及修订版《有效的课堂指令》（Dean, 2011），构建“课堂现状—研究理论—行动步骤”三段式实操手册。[[Argument_VonOlberg_2014_GeneralDidactics|(von Olberg, 2014, pp. 59–60)]]
-> - **2012–2014 年 — 《[[Visible Learning|可见的学习]]：教师版》发布与德语区学理审思** 哈蒂出版面向教师的行动手册（2012），[[Christian Wolff|沃尔夫]]冈·贝伊尔（Wolfgang Beywl）与克劳斯·齐勒（Klaus Zierer）将其译入德语界（2014）；冯·奥尔贝格随之系统评估其能否成立为一种一般教学论。[[Argument_VonOlberg_2014_GeneralDidactics|(von Olberg, 2014, pp. 51–52, 55)]]
+> - **2012–2014 年 — 《[[Visible Learning|可见的学习]]：教师版》发布与德语区学理审思** 哈蒂出版面向教师的行动手册（2012），沃尔夫冈·贝伊尔（Wolfgang Beywl）与克劳斯·齐勒（Klaus Zierer）将其译入德语界（2014）；冯·奥尔贝格随之系统评估其能否成立为一种一般教学论。[[Argument_VonOlberg_2014_GeneralDidactics|(von Olberg, 2014, pp. 51–52, 55)]]
 
 ---
 

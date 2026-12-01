@@ -7,7 +7,7 @@ aliases:
 summary: "研究历史教与学的学科教学论分支，聚焦历史学科性、历史思维发展、叙事参照框架与教师专业化，探讨如何引导学习者形成批判反思的历史认知。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 17
+related_count: 16
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -17,6 +17,7 @@ tags:
   - theme/teacher-education
   - region/germany
 related_concepts:
+  - "[[Subject Didactics]]"
   - "[[Visible Learning]]"
   - "[[Didaktik]]"
   - "[[Domain Specificity]]"
@@ -26,10 +27,8 @@ related_concepts:
   - "[[Objectivism]]"
   - "[[Constructivist Paradigm]]"
   - "[[Metacognition]]"
-  - "[[Grand Theory]]"
+  - "[[Teacher Diagnostic Competence]]"
   - "[[Learning Strategies]]"
-  - "[[Discourse]]"
-  - "[[Student Attitude]]"
   - "[[Feedback]]"
   - "[[Formative Assessment]]"
 related_facts:
@@ -39,13 +38,13 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-11-28
-updated: 2026-11-30
+updated: 2026-12-02
 ---
 
 ---
 
 > [!def] History Didactics
-> **历史教学论（History Didactics，德语 *Geschichtsdidaktik*）** 是归属于人文与文化科学学科群的学科教学论（*Fachdidaktik*）分支，专门研究学校及社会语境中的历史教与学、历史思维发展、历史文化传承以及历史教师专业化问题。它立足于历史学的学科母体与文化科学传统，关注学习者如何通过史料探究与叙事建构形成经得起学术检验且契合民主社会规范的历史认知。[[Argument_Demantowsky_Waldis_2014_HistoryEducation|(Demantowsky & Waldis, 2014, pp. 102–103, 108–109)]]
+> **历史教学论（History Didactics，德语 *Geschichtsdidaktik*）** 是归属于人文与文化科学学科群的[[Subject Didactics|学科教学论]]（*Fachdidaktik*）分支，专门研究学校及社会语境中的历史教与学、历史思维发展、历史文化传承以及历史教师专业化问题。它立足于历史学的学科母体与文化科学传统，关注学习者如何通过史料探究与叙事建构形成经得起学术检验且契合民主社会规范的历史认知。[[Argument_Demantowsky_Waldis_2014_HistoryEducation|(Demantowsky & Waldis, 2014, pp. 102–103, 108–109)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 界定历史学科特有的知识结构、认知发展规律与课堂教学原则，强调历史学习兼具学科规范性与文化建构性。
@@ -75,7 +74,7 @@ updated: 2026-11-30
 > **教师专业化的学科要件与练习研究缺口** 围绕历史教师培养的结构性短板，界定实现高质量历史教学所需的三项专业支柱及被忽视的情境化练习议题。
 
 > [!claim] Demantowsky, M., & Waldis, M.
-> **以学科诊断、领域发展心理学与通史叙事架构突破碎片化师资培养** 高效历史教师须具备三项核心能力：其一，学科诊断能力，即在课堂起点探明学生想什么以理解其如何思考，将历史前设作为公开讨论的起点，把系统板书与测验复述置于学习终点；其二，历史学习心理学素养，超越一般学习与发展心理学概论以及纯规范性教学概念，掌握自 1990 年代[[Domain Specificity|领域特异性]]转向以来关于青少年乃至学前儿童历史思维发展结构的实证成果，并回应小学历史思维启蒙与文理中学批判反思目标之间的学段差异；其三，在反思自身历史偏见的基础上构建符合学术标准与民主规范（如博伊特尔斯巴赫共识）的通史参照框架（*Referenzrahmen*），借鉴阿里·维尔许特（Arie Wilschut）的参照框架构想、丹尼斯·谢米尔特（Denis Shemilt）的多主题叙事（*polythetic narratives*），以及罗伯特·马克斯（Robert B. Marks）的全球生态大叙事与施勒策尔（August Ludwig von Schlözer）的经典世界史导论，克服高校历史课程过度偏重孤立断代细节、缺乏长时段通史叙事训练的缺陷。同时，历史教学论须警惕陷入固定教法套路陷阱，补齐自卡琳·克奈勒-克伦克（Karin Kneile-Klenk）的套路化读物（Kneile-Klenk, 2007）以来将练习嵌入情境化[[Learning Strategies|学习策略]]的实证研究空白。[[Argument_Demantowsky_Waldis_2014_HistoryEducation|(Demantowsky & Waldis, 2014, pp. 104, 111–114)]]
+> **以学科诊断、领域发展心理学与通史叙事架构突破碎片化师资培养** 高效历史教师须具备三项核心能力：其一，[[Teacher Diagnostic Competence|学科诊断能力]]，即在课堂起点探明学生想什么以理解其如何思考，将历史前设作为公开讨论的起点，把系统板书与测验复述置于学习终点；其二，历史学习心理学素养，超越一般学习与发展心理学概论以及纯规范性教学概念，掌握自 1990 年代[[Domain Specificity|领域特异性]]转向以来关于青少年乃至学前儿童历史思维发展结构的实证成果，并回应小学历史思维启蒙与文理中学批判反思目标之间的学段差异；其三，在反思自身历史偏见的基础上构建符合学术标准与民主规范（如博伊特尔斯巴赫共识）的通史参照框架（*Referenzrahmen*），借鉴阿里·维尔许特（Arie Wilschut）的参照框架构想、丹尼斯·谢米尔特（Denis Shemilt）的多主题叙事（*polythetic narratives*），以及罗伯特·马克斯（Robert B. Marks）的全球生态大叙事与施勒策尔（August Ludwig von Schlözer）的经典世界史导论，克服高校历史课程过度偏重孤立断代细节、缺乏长时段通史叙事训练的缺陷。同时，历史教学论须警惕陷入固定教法套路陷阱，补齐自卡琳·克奈勒-克伦克（Karin Kneile-Klenk）的套路化读物（Kneile-Klenk, 2007）以来将练习嵌入情境化[[Learning Strategies|学习策略]]的实证研究空白。[[Argument_Demantowsky_Waldis_2014_HistoryEducation|(Demantowsky & Waldis, 2014, pp. 104, 111–114)]]
 
 ---
 
@@ -91,6 +90,8 @@ updated: 2026-11-30
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
 > | [[Didaktik]] | 概念 | 一般教学论与学科教学论的上位及对照框架，历史教学论需在学科母体中具体化一般教学原则。 |
+> | [[Subject Didactics]] | 概念 | 居中连接一般教学论与各门具体学校学科的上位概念群，历史教学论是其在历史学科的具体分支。 |
+> | [[Teacher Diagnostic Competence]] | 概念 | 历史课堂揭示师生隐含历史前设与识别学习起点的关键教师专业能力（*sachbezogene Diagnosekompetenz*）。 |
 > | [[Domain Specificity]] | 概念 | 历史思维发展的心理学基础，同时历史教学论提醒避免过度窄化人文学科共享的学科性。 |
 > | [[Visible Learning]] | 概念 | 通用教学有效性综合模型，为历史教学论在可见性、教师诊断与练习机制上提供学科改造参照。 |
 > | [[Feedback]] | 概念 | 需依托历史学科内容与纠错文化方能落地的核心教学交互机制。 |

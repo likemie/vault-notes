@@ -22767,6 +22767,19 @@
     ]
   },
   {
+    "title": "Teacher Diagnostic Competence",
+    "type": "concept",
+    "path": "wiki/concepts/teacher-education/Teacher Diagnostic Competence.md",
+    "aliases": [
+      "教师学科诊断能力",
+      "教师诊断能力",
+      "学科诊断能力",
+      "Diagnosekompetenz",
+      "sachbezogene Diagnosekompetenz",
+      "Diagnostic Competence"
+    ]
+  },
+  {
     "title": "Teacher Effects",
     "type": "concept",
     "path": "wiki/concepts/teacher-education/Teacher Effects.md",
