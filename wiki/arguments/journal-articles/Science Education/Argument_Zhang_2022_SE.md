@@ -35,7 +35,6 @@ related_concepts:
   - "[[Artefact]]"
   - "[[Scaffolding]]"
   - "[[Open-Mindedness]]"
-  - "[[Knowledge Exchange]]"
   - "[[Community of Inquiry]]"
   - "[[Creativity]]"
   - "[[Flow]]"
@@ -55,7 +54,6 @@ related_instruments: []
 related_persons:
   - "[[Jianwei Zhang]]"
   - "[[Anthony Giddens]]"
-  - "[[Thomas D. Seeley]]"
 related_facts: []
 related_arguments: []
 sources:
@@ -63,16 +61,16 @@ sources:
 part_of:
 status: draft
 created: 2026-09-22
-updated: 2026-11-19
+updated: 2026-12-01
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Zhang_2022_SE"
 argument_key: "Argument_Zhang_2022_SE"
 argument_display_title: "Epistemic agency for costructuring expansive knowledge‐building practices"
 argument_kind: "journal-article"
-argument_related_count: 30
-argument_related_level: 3
-argument_related_stars: "💎"
+argument_related_count: 28
+argument_related_level: 2
+argument_related_stars: "⭐⭐"
 argument_related_color: "#dbeafe"
 journal: "Science Education"
 book_title: ""
@@ -98,8 +96,8 @@ issuing_organization: ""
 > [!framework-table] 理论工具箱
 > | 理论工具 | 解释功能 |
 > |---|---|
-> | **[[Knowledge Building Theory\|知识建构理论]]**<br>[[Knowledge Building Theory]] | 确立学生作为知识创造者的主体地位，强调科学学习不是记忆现成知识点，而是班级共同体围绕彼此提出的观点持续推敲与改进，共同承担集体[[Epistemic Responsibility\|认知责任]]（Collective Cognitive Responsibility）。 |
-> | **[[Reflective Structuration\|反思性结构化]]**<br>[[Reflective Structuration]] | 吸收社会学家[[Anthony Giddens\|安东尼·吉登斯]]（Anthony Giddens）的结构化理论，指出探究的规则和组织形式不是课前定死的紧箍咒，而是师生在实际探究中共同商定、并在发现新线索时随时调整的动态支架。 |
+> | **[[Knowledge Building Theory\|知识建构理论]]**<br>[[Knowledge Building Theory]] | 确立学生作为知识创造者的主体地位，强调科学学习在于班级共同体围绕彼此提出的观点持续推敲与改进，共同承担集体[[Epistemic Responsibility\|认知责任]]（Collective Cognitive Responsibility），超越单纯记忆现成知识点。 |
+> | **[[Reflective Structuration\|反思性结构化]]**<br>[[Reflective Structuration]] | 吸收社会学家[[Anthony Giddens\|安东尼·吉登斯]]（Anthony Giddens）的结构化理论，指出探究的规则和组织形式是师生在实际探究中共同商定、并在发现新线索时随时调整的动态支架，取代课前定死的刚性束缚。 |
 > | **[[Epistemic Agency\|认识能动性]]**<br>[[Epistemic Agency]] | 界定学生在探究中拥有真正的思考与决策权：不仅包括提出假设、查阅证据等[[Knowledge Production\|知识生产]]行动，还包括自主调整研究计划、重构小组协作等元认知监控行动。 |
 
 > [!warrant]- 理论如何支撑论证
@@ -146,14 +144,14 @@ issuing_organization: ""
 ---
 
 > [!claim|step] 论证步骤一　师生共同商定探究方向与小组规则，既避免了死板照搬教案，又防止了自由放任的混乱
-> 针对传统科学教学中“管得太死”与“放得太松”的两难困境，[[Reflective Structuration|反思性结构化]]框架提出：探究活动不需要由教师课前写死每一步，而是由师生在探究过程中，围绕四个维度共同商定并随时调整活动架构（研究什么、谁和谁合作、怎么开展研究、遵循什么准则），让组织规则成为支持学生自主探究的[[Scaffolding|脚手架]]。
+> 针对传统科学教学中“管得太死”与“放得太松”的两难困境，[[Reflective Structuration|反思性结构化]]框架提出：探究活动无需由教师课前写死每一步，可由师生在探究过程中围绕四个维度共同商定并随时调整活动架构（研究什么、谁和谁合作、怎么开展研究、遵循什么准则），让组织规则成为支持学生自主探究的[[Scaffolding|脚手架]]。
 
 > [!sub-claim] 1. 师生共同确立涵盖问题、协作、操作与准则的四维架构，为自主探究提供了清晰支架
 
 传统科学教学往往在“刚性预设”与“放任自流”两极摇摆。反思性结构化理论指出，通过在课堂中确立涵盖四个维度的共享架构，能够为学生的自主探究提供兼具[[Open-Mindedness|开放性]]与规范性的支撑：
 
 > [!quad-grid] 共享探究架构的四个核心维度
-> - **研究什么（认识维度，Epistemic Framing）** 师生共同商定全班最想弄明白的核心大问题与关键科学概念，明确探究的重点不是死记名词，而是弄清背后的因果机制。
+> - **研究什么（认识维度，Epistemic Framing）** 师生共同商定全班最想弄明白的核心大问题与关键科学概念，明确探究的重心在于弄清背后的因果机制，区别于单纯死记名词。
 > - **谁和谁合作（协作维度，Social Configurations）** 打破传统固定分组，允许学生根据各自关心的具体问题自发组队，并随着新线索的出现随时流转和重组。
 > - **怎么开展研究（操作规程，Pragmatic Framing）** 规范提出想法、查阅资料、设计微实验、核对证据以及在数字论坛上交流讨论的具体做法。
 > - **遵循什么准则（价值准则，Values and Principles）** 确立“想法需要持续改进”、“对全班共同知识负责”等科学准则，让每个学生明白为什么我们要互相倾听、提出建设性意见。
@@ -202,14 +200,14 @@ issuing_organization: ""
 > [!coding-frame]- 表 1　学生在公共总结区（BOOK 视图）反思笔记的内容编码分析
 > | 编码维度 | 类别划分 | 数量 | 占比与通俗解释 |
 > |---|---|---|---|
-> | **问题类型** | 寻找事实型（Fact-seeking）<br>寻找因果机制型（Explanation-seeking） | 7<br>23 | 机制解释型问题占比高达 76.7%，孩子们不再满足于“骨头叫什么名字”，而是追问“胃酸为什么不会把胃本身烧伤”、“骨骼关节是如何协同受力的”等深层原理 |
+> | **问题类型** | 寻找事实型（Fact-seeking）<br>寻找因果机制型（Explanation-seeking） | 7<br>23 | 机制解释型问题占比高达 76.7%，孩子们从询问“骨头叫什么名字”进一步深入追问“胃酸为什么不会把胃本身烧伤”、“骨骼关节是如何协同受力的”等深层原理 |
 > | **问题跨度** | 单一器官/系统（Single-area）<br>跨系统综合联动（Cross-area） | 15<br>15 | 跨系统问题占到 50.0%，学生主动探索“大脑是如何从血液中获取养分和氧气的”等跨系统协同机制 |
 > | **科学理解水平** | 前科学/迷思概念（Prescientific）<br>直觉与科学混合（Hybrid）<br>基本科学水平（Basically scientific）<br>完全科学水平（Scientific） | 0<br>0<br>2<br>13 | 81.25% 的总结观点达到了完全科学的准确水平，没有任何学生停留在前科学的错误直觉中 |
 > | **解释复杂度** | 简单罗列事实（Unelaborated fact）<br>详细阐述事实（Elaborated fact）<br>简单机制解释（Unelaborated explanation）<br>系统因果机制解释（Elaborated explanation） | 0<br>6<br>2<br>7 | 详细因果机制解释占比达 43.75%，学生能够结合证据给出有逻辑链条的完整机制阐述 |
 
 > [!sub-claim] 2. 学生打破固定分组并根据认知兴趣自发流动组队，在全班形成了高频的专题协作讨论（RQ2 & RQ3）
 
-在反思性结构化支持下，分组不再由教师指定，而是由学生依据问题兴趣与协作需要自发结对与流转：
+在反思性结构化支持下，学生依据问题兴趣与协作需要自发结对与流转，取代由教师预先指定分组：
 
 > [!index-table]- 表 2　全班 22 名学生在整个学年中探究焦点的流动轨迹
 > | 学生代号 | 9月初始选择的领域 | 10月流动轨迹 | 11月流动轨迹 | 12月流动轨迹 | 1月及以后的流动与拓展方向 |
@@ -221,7 +219,7 @@ issuing_organization: ""
 > | **SA** | 大脑 | 大脑（持续深化） | 大脑（持续深化） | 大脑（持续深化） | 转向研究耳朵 |
 > | **CA** | 大脑 | 转向研究瘀伤与血液 | 血液（持续深化） | 血液（持续深化） | 转向研究呼吸与吸烟 |
 > | **JO** | 大脑 | 大脑（持续深化） | 大脑（持续深化） | 大脑（持续深化） | 转向研究耳朵 |
-> | **[[Knowledge Exchange\|KE]]** | 大脑 | 大脑（持续深化） | 转向研究头发与头虱 | 头发（持续深化） | 转向研究皮肤 |
+> | **KE** | 大脑 | 大脑（持续深化） | 转向研究头发与头虱 | 头发（持续深化） | 转向研究皮肤 |
 > | **RU** | 大脑 | 大脑（持续深化） | 转向研究基因与身体生长 | 生长发育 | 生长发育（持续深化） |
 > | **SE** | 大脑 | 大脑（持续深化） | 转向研究基因与身体生长 | 生长发育 | 生长发育（持续深化） |
 > | **IS** | 大脑 | 大脑（持续深化） | 转向研究头发与头虱 | 头发（持续深化） | 转向研究皮肤 |
@@ -272,7 +270,7 @@ issuing_organization: ""
 > [!voice] 眼睛探究小组自发成立与初始困惑对话录音（9月22日–25日）
 > ST：你看……这块蓝色代表思考，深蓝色代表语言，听觉在那边，深绿色是味觉和触觉，浅绿色管运动。
 > CH：那我们的大脑里面真的是彩色的吗？
-> ST：不是，大脑都是一种颜色。书上涂成不同颜色只是为了……
+> ST：不对，大脑都是一种颜色。书上涂成不同颜色只是为了……
 > CH：……为了让我们看清楚大脑的不同功能分区。
 > ST：但有一点我想不通：我们的眼睛长在脸的正前方，但管视觉的脑区却在后脑勺。离得这么远，到底是怎么连起来看清东西的？
 > CH：这确实太奇怪了。
@@ -349,7 +347,7 @@ issuing_organization: ""
 社会网络分析图清楚地表明，全班的交流网络从学期初分散的几个独立小圈子，最终发展成为全班人人紧密互联、没有任何人被边缘化的知识共享网络。
 
 > [!warrant]- 教师在探究中的关键角色：启发者与脚手架搭建者
-> 整个过程中，科学教师 Mrs. K 从未直接给出标准答案，也没有强行给学生分工，而是扮演了启发者与后盾的角色：她组织全班反思研讨会、引导大家把问题整理成海报、在关键时刻提供高水平图书与显微镜资源，并在讨论卡壳时提出启发性问题。正是这种到位的过程[[Scaffolding|脚手架]]，让小学生能够稳稳地掌握探究的主动权。
+> 整个过程中，科学教师 Mrs. K 从未直接给出标准答案，也未强行给学生分工，持续扮演启发者与支持者的角色：她组织全班反思研讨会、引导大家把问题整理成海报、在关键时刻提供高水平图书与显微镜资源，并在讨论卡壳时提出启发性问题。正是这种到位的过程[[Scaffolding|脚手架]]，让小学生能够稳稳地掌握探究的主动权。
 
 ---
 
@@ -359,7 +357,7 @@ issuing_organization: ""
 > 3. **自发弹性组队打破了小组孤岛并促进了全班知识共享** 学生根据兴趣和需要自发组队与流动，产生了大量跨领域的思维碰撞，形成了紧密互联的班级知识网络。
 
 > [!stat-cards]- 核心数据概览
-> - **22 / 7** （学生人数 / 追踪月数） 覆盖 15 个[[Theory of Knowledge|知识论]]坛专题工作区，历经一整个学年。
+> - **22 / 7** （学生人数 / 追踪月数） 覆盖 15 个知识论坛专题工作区，历经一整个学年。
 > - **8 → 12** （问题领域） 初始梳理出 8 个大主题，后随探究深入分化出 12 个深度领域。
 > - **76.7% / 50.0%** （机制探究 / 跨系统联动） 总结笔记包含 23 个深层因果问题与 15 个跨系统综合问题。
 > - **81.25%** （达到完全科学理解） 16 篇总结中有 13 篇达到完全科学水平，无任何错误直觉残留。
@@ -372,7 +370,7 @@ issuing_organization: ""
 > *As a hallmark of authentic science practices, students need to enact epistemic agency to shape/reshape the key aspects of their inquiry work as a collaborative community. This study elaborates an emergent temporal mechanism for engaging students' epistemic agency: 'reflective structuration' by which members of a classroom community coconstruct ever-evolving inquiry directions and group structures as their collective inquiry work proceeds.*
 
 > [!citation-card] [[Creativity|创造性]]知识工作的激流皮划艇隐喻
-> 知识创造团队应对的是[[Creativity|创造性]]过程中突现、不确定与不断展开的本质，鼓励所有参与者提出多元观点并展现领导力，借助灵活的观点互动与[[Opportunistic Collaboration|自组织协作]]进行探究。安·M·彭德尔顿-朱利安（Ann M. Pendleton-Jullian）与约翰·[[Thomas D. Seeley|西利]]·布朗（John Seely Brown）使用白水皮划艇漂流的隐喻来描述互联世界中的创造性知识工作：[[Knowledge Building Theory|知识建构]]者如同皮划艇团队，绝非沿着一条固定航线死板向前推进，而是需要持续研读不断演化的情境并调整自身重心，以参与并塑造周围流淌的知识洪流。
+> 知识创造团队应对的是[[Creativity|创造性]]过程中突现、不确定与不断展开的本质，鼓励所有参与者提出多元观点并展现领导力，借助灵活的观点互动与[[Opportunistic Collaboration|自组织协作]]进行探究。安·M·彭德尔顿-朱利安（Ann M. Pendleton-Jullian）与约翰·西利·布朗（John Seely Brown）使用白水皮划艇漂流的隐喻来描述互联世界中的创造性知识工作：[[Knowledge Building Theory|知识建构]]者如同皮划艇团队，摆脱沿着固定航线僵化推进的模式，持续研读不断演化的情境并调整自身重心，以参与并塑造周围流淌的知识洪流。
 >
 > *Knowledge creation teams work with the emergent, uncertain, and ever-unfolding nature of creative processes, encourage diverse ideas and leadership among all participants and leverage flexible idea interaction and self-organized collaboration. Pendleton-Jullian and Brown use the metaphor of white-water kayaking to describe creative knowledge work: Instead of pushing forward along a fixed path, knowledge builders, like kayaking teams, need to constantly read the evolving context and reposition their center of gravity to participate in and shape the [[Flow]] of knowledge around them.*
 
@@ -384,7 +382,7 @@ issuing_organization: ""
 ---
 
 > [!warning] 自述局限
-> 原文作者指出了本研究的以下局限与后续方向：① 研究是在一所小学的单个五年级班级展开的定性探索性[[Design-Based Research|基于设计的研究]]（[[Design-Based Research]], DBR），[[Sample Size Determination|样本量]]较小（$n = 22$），结论的推广性需要在不同年级、学科与学校文化中进一步验证；② 研究主要对眼睛探究小组进行了微观[[Rich and Thick Description|深描]]，对其他小组（如骨骼、消化组）的微观互动记录相对有限；③ 执教教师 Mrs. K 具备 19 年丰富教龄且熟悉[[Knowledge Building Theory|知识建构理论]]，未来需要进一步研究经验较少的新手教师在开展[[Reflective Structuration|反思性结构化]]教学时可能面临的挑战与所需的支架支持。
+> 本研究具有以下局限与后续方向：① 研究是在一所小学的单个五年级班级展开的定性探索性[[Design-Based Research|基于设计的研究]]（[[Design-Based Research]], DBR），[[Sample Size Determination|样本量]]较小（$n = 22$），结论的推广性需要在不同年级、学科与学校文化中进一步验证；② 研究主要对眼睛探究小组进行了微观[[Rich and Thick Description|深描]]，对其他小组（如骨骼、消化组）的微观互动记录相对有限；③ 执教教师 Mrs. K 具备 19 年丰富教龄且熟悉[[Knowledge Building Theory|知识建构理论]]，未来需要进一步研究经验较少的新手教师在开展[[Reflective Structuration|反思性结构化]]教学时可能面临的挑战与所需的支架支持。
 
 ---
 

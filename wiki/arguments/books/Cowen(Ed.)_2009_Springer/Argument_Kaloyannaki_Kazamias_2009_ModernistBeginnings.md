@@ -7,7 +7,7 @@ title: "Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings"
 argument_key: "Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings"
 argument_display_title: "The modernist beginnings of comparative education: The proto-scientific and the reformist-meliorist administrative motif"
 argument_kind: "book-chapter"
-argument_related_count: 78
+argument_related_count: 77
 argument_related_level: 7
 argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -40,7 +40,6 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Cosmopolitanism]]"
   - "[[Positivism]]"
-  - "[[Document]]"
   - "[[Faculty Psychology]]"
   - "[[International Education]]"
   - "[[Transnational Education]]"
@@ -56,8 +55,8 @@ related_concepts:
   - "[[Normal School]]"
   - "[[Performance Indicators]]"
   - "[[Rote Learning]]"
-  - "[[Value Neutrality]]"
   - "[[Geisteswissenschaften]]"
+  - "[[Value Neutrality]]"
   - "[[Leading Questions]]"
   - "[[Variable]]"
   - "[[Falsification]]"
@@ -127,7 +126,7 @@ updated: 2026-12-01
 ---
 
 > [!question]
-> [[Comparative Education|比较教育学]]（Comparative Education, CE）在 19 世纪前中期的现代主义起源具有何种[[Epistemology\|认识论]]根基、方法论程序与意识形态诉求？作为公认学科始祖的[[Marc-Antoine Jullien\|马克-安托万·朱利安]]（Marc-Antoine Jullien de Paris）所倡导的准实证科学（science positive），与同时代活跃于大西洋两岸的政策制定者（如法国的[[Victor Cousin\|维克多·库森]]（Victor Cousin）与美国的[[Horace Mann\|霍勒斯·曼]]（Horace Mann）等）的[[Auslandspadagogik\|外国教育学]]（Auslandspädagogik）考察[[Discourse|话语]]之间，存在怎样的内在承继与结构性裂痕？贯穿于所有异域教育探究背后的[[Educational Meliorism\|教育改良主义]]（Educational Meliorism），如何将跨国事实探究分化为以国家主权为核心的制度移植（transplantation）与以抗衡国内政治阻力为目的的合法化依据（legitimating rationales）双重机制？（pp.11–13, 24–25, 33–34）
+> 比较教育学（Comparative Education, CE）在 19 世纪前中期的现代主义起源具有何种[[Epistemology\|认识论]]根基、方法论程序与意识形态诉求？作为公认学科始祖的[[Marc-Antoine Jullien\|马克-安托万·朱利安]]（Marc-Antoine Jullien de Paris）所倡导的准实证科学（science positive），与同时代活跃于大西洋两岸的政策制定者（如法国的[[Victor Cousin\|维克多·库森]]（Victor Cousin）与美国的[[Horace Mann\|霍勒斯·曼]]（Horace Mann）等）的[[Auslandspadagogik\|外国教育学]]（Auslandspädagogik）考察[[Discourse|话语]]之间，存在怎样的内在承继与结构性裂痕？贯穿于所有异域教育探究背后的[[Educational Meliorism\|教育改良主义]]（Educational Meliorism），如何将跨国事实探究分化为以国家主权为核心的制度移植（transplantation）与以抗衡国内政治阻力为目的的合法化依据（legitimating rationales）双重机制？（pp.11–13, 24–25, 33–34）
 
 > [!claim] 核心主张
 > 比较教育学的现代主义发端由后启蒙现代性[[Paradigm\|范式]]所催生的两种核心母题共同塑造：
@@ -135,8 +134,8 @@ updated: 2026-12-01
 > 2. **政策导向的行政改良主义母题** 由英美法教育决策者确立，在欧洲体现为库森基于普鲁士考察将外部成功经验直接制度化为法国[[Guizot Law of 1833\|1833年基佐法案]]（Guizot Law of 1833）的选择性借用，在北美则体现为霍勒斯·曼等人将欧洲初等公立学校的卓越实绩转化为**击败国内保守势力、论证自由共和政体必须普及公共教育的强大合法化依据**。（pp.11–13, 24–30, 33–34）
 
 > [!concept-lens] 阅读透镜
-> - **对象** 19 世纪前中期现代比较教育学奠基文本，包括朱利安 1817 年《计划》（Esquisse）与问卷题项、库森 1831 年《普鲁士公共教育现状报告》与法国 1833 年基佐法案、霍勒斯·曼 1844 年《[[Seventh Annual Report of the Massachusetts Board of Education\|第七次年度报告]]》、[[Calvin Stowe\|卡尔文·斯托]]（Calvin Stowe）1837 年俄亥俄州报告，以及[[Henry Barnard\|亨利·巴纳德]]（Henry Barnard）1872 年《[[National Education|国民教育]]》（[[National Education]]）两卷本巨著。
-> - **张力** 20 世纪行为[[Positivism\|实证主义]]对早期[[Document|文献]]主观偏见与方法粗糙的时代倒错指责 vs 历史情境中启蒙人文理性、[[Faculty Psychology\|心灵官能心理学]]（faculty psychology）与国家道德重生的整全抱负；欧洲行政官员以实定法条文移植为核心的借用 vs 美国改革者在共和政体危机下将外部经验作为国内政治动员合法化工具的深层修辞。
+> - **对象** 19 世纪前中期现代比较教育学早期核心文本，包括朱利安 1817 年《计划》（Esquisse）与问卷题项、库森 1831 年《普鲁士公共教育现状报告》与法国 1833 年基佐法案、霍勒斯·曼 1844 年《[[Seventh Annual Report of the Massachusetts Board of Education\|第七次年度报告]]》、[[Calvin Stowe\|卡尔文·斯托]]（Calvin Stowe）1837 年俄亥俄州报告，以及[[Henry Barnard\|亨利·巴纳德]]（Henry Barnard）1872 年《[[National Education|国民教育]]》（[[National Education]]）两卷本巨著。
+> - **张力** 20 世纪行为[[Positivism\|实证主义]]对早期文献主观偏见与方法粗糙的时代倒错指责 vs 历史情境中启蒙人文理性、[[Faculty Psychology\|心灵官能心理学]]（faculty psychology）与国家道德重生的整全抱负；欧洲行政官员以实定法条文移植为核心的借用 vs 美国改革者在共和政体危机下将外部经验作为国内政治动员合法化工具的深层修辞。
 > - **贡献** 系统解构了学科起源叙事中的单向度实证主义偏见，揭示出朱利安文献兼具实证分类与[[International Education\|国际教育]]和平主义的双重特质，并在跨大西洋视野下提炼出改良主义在欧陆制度直接移植与北美政治合法化依据之间的机制分殊。
 
 ---
@@ -144,7 +143,7 @@ updated: 2026-12-01
 > [!framework-table] 理论工具箱
 > | 理论工具 | 解释功能 |
 > |----------|----------|
-> | **[[Educational Meliorism\|教育改良主义]]**<br>Educational Meliorism | 源自拉丁语 *melior*（更好），界定以改善现实制度与人类境况为先验目标的探究旨趣，统摄了 19 世纪[[Transnational Education\|跨国教育]]事实收集与社会病理诊断的共生关系。（pp.33–34） |
+> | **[[Educational Meliorism\|教育改良主义]]**<br>Educational Meliorism | 源自拉丁语 *melior*（更好），界定以改善现实制度与人类境况为先验目标的探究旨趣，贯穿了 19 世纪[[Transnational Education\|跨国教育]]事实收集与社会病理诊断的共生关系。（pp.33–34） |
 > | **[[Policy Borrowing\|政策借用]]**<br>Policy Borrowing / Educational Borrowing | 解释跨国教育流动机制，区分将外国法案直接吸纳为实定法的制度移植，以及将外部声望作为解决国内争议的合法化依据。（pp.23–24, 30, 34） |
 > | **[[Comparative History of Comparative Education\|比较教育学的比较史]]**<br>Comparative History of Comparative Education | 批判性学科史编纂纲领，破除线性起源神话，将先驱思想置于启蒙现代性、民族国家建构与大西洋[[Geopolitics of Knowledge\|知识地缘政治]]脉络中展开历史还原。（pp.11–13） |
 > | **[[Enlightenment\|启蒙现代性范式]]**<br>Enlightenment Paradigm of Modernity | 涵盖[[Rationalism in International Relations\|理性主义]]、经验主义、[[Scientific Method\|科学方法]]、世俗化、普遍主义与民族国家建构，构成 19 世纪公共教育改革与比较研究的母体土壤。（pp.12, 24–25） |
@@ -204,7 +203,7 @@ updated: 2026-12-01
 
 ---
 
-> [!claim|step] 论证步骤一　朱利安将比较教育奠基为服从伦理规范的准实证人文科学，以全人教化预防暴力革命并构建和平秩序
+> [!claim|step] 论证步骤一　朱利安将比较教育确立为服从伦理规范的准实证人文科学，以全人教化预防暴力革命并构建和平秩序
 > 朱利安将比较教育界定为一门类似于比较解剖学的准实证科学，首创标准化[[Questionnaire\|问卷]]与跨国比较观察表以推进教育事实分类；这一早期构想植根于启蒙自由主义与欧洲大陆人文科学传统，旨在通过体智德协调发展实现全人重生、预防流血革命并促进国际和平。（pp.11–24）
 
 > [!sub-claim] 1. 朱利安借比较解剖学类比构建事实分类，设计覆盖六大领域的跨国教育观察指标体系
@@ -244,12 +243,12 @@ updated: 2026-12-01
 
 ---
 
-> [!sub-claim] 2. 朱利安准实证科学并非现代[[Value Neutrality|价值无涉]]实证论，而是归属欧陆二级[[Geisteswissenschaften|精神科学]]并服从全人教化
+> [!sub-claim] 2. 朱利安准实证科学归属欧陆二级[[Geisteswissenschaften|精神科学]]并服从全人教化，区别于现代[[Value Neutrality|价值无涉]]实证论
 
 在 20 世纪下半叶的学科史叙事中，朱利安因最早倡导建立事实分析图表而被尊为实证主义先驱。然而，当[[Behaviorism|行为主义]]实证学派以现代定量测量的“[[Value Neutrality|价值无涉]]”尺度检验其问卷时，却指认其题项充斥着大量不可容忍的主观偏见与诱导性提问：
 
 > [!critique-method] 20 世纪行为实证派对朱利安问卷的“偏见”批判
-> - **先验哲学预设主导提问（Biased Questions）** [[Harold Noah\|哈罗德·诺亚]]（Harold Noah）与[[Max Eckstein\|马克斯·埃克斯坦]]（Max Eckstein）（Noah & Eckstein, 1969:29）尖锐指出，朱利安问卷过于冗长且带有严重主观偏见，其对理想教育目标的先验哲学假设彻底渗透并支配了所提的问题，绝非客观事实调查。（p.16）
+> - **先验哲学预设主导提问（Biased Questions）** [[Harold Noah\|哈罗德·诺亚]]（Harold Noah）与[[Max Eckstein\|马克斯·埃克斯坦]]（Max Eckstein）（Noah & Eckstein, 1969:29）尖锐指出，朱利安问卷过于冗长且带有严重主观偏见，其对理想教育目标的先验哲学假设彻底渗透并支配了所提的问题，背离客观事实调查。（p.16）
 > - **道德宗教题项中的价值诱导（[[Leading Questions]]）** 题项设计充斥盘根错节的引导性提问，直接质问“宗教教学是否局限于枯燥教条与仪式背诵，还是深入触及儿童心灵良知培养虔敬与博爱”，并借用巴西道（Johann Bernhard Basedow）之说质问是否引导儿童分清美德与恶习以避免伪善，借调查强力推销自身启蒙伦理。（pp.16–17）
 > - **智育设问中的学派独尊与内容预设** 题项公然预设特定教学流派，直接质问学校“是否采用了[[Johann Heinrich Pestalozzi\|裴斯泰洛齐]]（Johann Heinrich Pestalozzi）先生在其实验学校成功践行的算术教学法”，并在括号中大段论证完整学科体系对文明人的必要性。（p.17; Fraser, 1964:63）
 > - **单一[[Faculty Psychology\|官能心理学]]教条垄断** 在心智训练题项中，完全以法国哲学家皮埃尔·拉罗米吉埃（Pierre Laromiguière）在《哲学课》中确立的三官能学说为绝对真理，强行要求各地答卷者汇报如何按顺序训练注意力（首要官能）、比较力与推理力。（pp.16–17; Fraser, 1964:64）
@@ -317,8 +316,8 @@ updated: 2026-12-01
 面对七月革命后的社会震荡，库森将外部考察牢牢锚定于母国利益，确立了主导 19 世纪比较借用的双重公理：
 
 > [!axioms] 库森比较借用双重公理：民族国家立足点与审慎吸收改造
-> - **民族国家建制立足点公理** “如果说我考察的是普鲁士，那么我心中始终牵挂的都是法兰西”；异域教育考察绝非脱离本土情境的学术猎奇，其本体价值必须绝对立足于救治母国政治危机与服务现代民族国家建制。（Brewer, 1971）
-> - **审慎吸收改造公理** “真正的民族自豪感不在于盲目排斥外来之物，而在于处处借用优良之物，并在吸收改造中使其臻于完善”；确立了 19 世纪比较教育学超越狭隘沙文主义排外与盲目机械照搬的经典借用准则。（pp. 25, 30）
+> - **民族国家建制立足点公理** “如果说我考察的是普鲁士，那么我心中始终牵挂的都是法兰西”；异域教育考察有别于脱离本土情境的学术猎奇，其本体价值必须立足于救治母国政治危机与服务现代民族国家建制。（Brewer, 1971）
+> - **审慎吸收改造公理** 真正的民族自豪感体现为处处借用优良之物并在吸收改造中使其臻于完善，优于盲目排斥外来之物；这一准则确立了 19 世纪比较教育学超越狭隘沙文主义排外与盲目机械照搬的借用规范。（pp. 25, 30）
 
 七月革命后的法国深陷政治动荡与秩序解体，急需借助外国成熟经验重构国家教育机器，这促成了库森官方比较考察使命的诞生：
 
@@ -333,7 +332,7 @@ updated: 2026-12-01
 > [!quad-grid] 普鲁士 1819 年聚芬法案国家教育机器的四大制度支柱
 > - **强制就学与公社供养义务** 将送学由家长私事升格为国家法定强制义务，教区或公社自费设立并维持初等学校。（p.26）
 > - **分权化地方行政管理** 统一法令下打破单一官僚统揽，市镇小学设立独立地方管理委员会与督导视导组。
-> - **国家最高统摄下的政教同盟** 顺应民情维系初等教育与宗教道德结合，但世俗教育部对一切教学拥有最高行政监督权。（p.27）
+> - **国家最高管辖下的政教同盟** 顺应民情维系初等教育与宗教道德结合，但世俗教育部对一切教学拥有最高行政监督权。（p.27）
 > - **教师专业化遴选与法制考核** 建立初等教师资格考试、公职委任、法定最低薪酬标准与失职惩戒法律规程。（p.28）
 
 ---
@@ -343,13 +342,13 @@ updated: 2026-12-01
 库森 1831 年官方报告《普鲁士公共教育现状报告》英译后风靡大西洋两岸，展现出跨国经验在不同国家政体中的多维制度转化效能：
 
 > [!reception] [[Report on the State of Public Instruction in Prussia\|库森报告]]的跨大西洋反响与政治合法化效应
-> - **英格兰公学辩护与“海陆军之比”** 英国《外国季刊评论》（*Foreign Quarterly Review*）宣称该报告以“完全实际成功的确凿论据”证明，国民公立教育绝非空想哲学家的虚幻嵌合体（chimera），而是如常备陆军或海军一样切实可行的现代国家制度。（Knight, 1930:116–119; Brewer, 1971:54–57; p. 27）
+> - **英格兰公学辩护与“海陆军之比”** 英国《外国季刊评论》（*Foreign Quarterly Review*）宣称该报告以“完全实际成功的确凿论据”证明，国民公立教育是如常备陆军或海军一样切实可行的现代国家制度，有力驳斥了“空想哲学家的虚幻嵌合体（chimera）”这一质疑。（Knight, 1930:116–119; Brewer, 1971:54–57; p. 27）
 > - **北美各州公立集权与师范立法** 在美国，报告深刻启发了密歇根州与马萨诸塞州的教育改革家，为强化州立[[School Inspection\|教育督导]]权及创办公立[[Normal School\|师范学校]]提供了无可争议的域外成功依据。（Knight, 1930:116; p. 27）
 > - **法国本土实定法直接转置** 在母国法国，库森直接主持将普鲁士考察成果法典化为 1833 年基佐法案，开创了从跨国调研走向国家强制立法的欧陆经典范式。（Brewer, 1971:36; Halls, 1965:20; pp. 27–28）
 
 外国技术条款在母国的直接法典化，深刻依赖于法哲学对国家公权力强制介入的伦理正当性论证：
 
-> [!info] 制度背景：法哲学对实定法立法的正当性奠基功能
+> [!info] 制度背景：法哲学对实定法立法的正当性支撑功能
 > - **法哲学的规范追问** 探究法律的效力渊源、正义目标与公权力行使的伦理正当性。在教育立法与制度转置中，法哲学为国家介入公共领域提供超越实定法条文的[[Ontology\|本体论]]基础。
 > - **教育权归属的历史博弈** 传统宗法与自由放任秩序将教育视为教会神权或家庭私事；国家若要动用公共财政强制推行[[Education for All\|全民教育]]，必须在法哲学层面打破“教育属私人消费品”的旧观念，确立国家公权力的介入合法性。
 
@@ -358,10 +357,10 @@ updated: 2026-12-01
 > [!def] 库森的国家教育权法哲学：教育作为神圣的公共资源
 > 教育权既非个人的天然私权，亦非信奉特定教义之宗教团体的特权，更非自由市场买卖的私人产业；它是神圣的国家公共资源（public resource）。有组织的现代文明社会——即国家——通过动用公共财政税收建立学校网络，便拥有不可让渡的最高主权与伦理责任，对整个公共教育过程行使全面督导控制。（p.28）
 
-在这一法理统摄下，库森主笔起草的 1833年基佐法案（Guizot Law of 1833） 将普鲁士[[Prussian Draft Education Law of 1819|聚芬法案]]的技术条款系统性吸纳为法国实定法，消除了外来制度转置的正当性赤字：
+在这一法理指引下，库森主笔起草的 1833年基佐法案（Guizot Law of 1833） 将普鲁士[[Prussian Draft Education Law of 1819|聚芬法案]]的技术条款系统性吸纳为法国实定法，消除了外来制度转置的正当性赤字：
 
 > [!warrant]- 法哲学作为外国经验向本土国家实定法直接转置的推论桥梁
-> 外来技术条款若脱离本土合法性论证便无法打破既有宗派势力的阻抗：库森将教育定义为国家“公共资源”的法哲学，在法理上赋予了中央世俗国家强制征税与统摄办学的最高主权，从而为外国制度条款直接转置为本国实定法消除了正当性赤字，奠定了自上而下行政移植的法权基石。（pp.26–29）
+> 外来技术条款若脱离本土合法性论证便无法打破既有宗派势力的阻抗：库森将教育定义为国家“公共资源”的法哲学，在法理上赋予了中央世俗国家强制征税与主管办学的最高主权，从而为外国制度条款直接转置为本国实定法消除了正当性赤字，奠定了自上而下行政移植的法权基石。（pp.26–29）
 
 在这一法理推论支撑下，库森将普鲁士初等教育考察报告中的制度构架系统转化为实定法条文，在全法国奠定了初等教育的四大法定建制：
 
@@ -376,7 +375,7 @@ updated: 2026-12-01
 > [!proc] 库森欧陆实定法直接转置的四阶段机制
 > 1. **官方行政使命调研** 受教育部委派作为官方使节赴德开展实地调研，聚焦普鲁士[[Prussian Draft Education Law of 1819\|聚芬法案]]的体制构架，确立为法国提供技术蓝本的考察目标。（pp.26–27）
 > 2. **编制官方比较报告** 发表《普鲁士公共教育现状报告》，以“考察普鲁士、心系法兰西”确立审慎借用准则，在欧美大西洋两岸确立广泛的政策[[Discourse|话语]]影响力。（pp.25–26, 30）
-> 3. **国家公共资源法哲学奠基** 提炼“教育属国家公共资源”的核心法理，破除教会神权与家庭私权对教育的垄断，为国家最高督导权确立伦理与法权正当性。（p.28）
+> 3. **确立国家公共资源法哲学** 提炼“教育属国家公共资源”的核心法理，破除教会神权与家庭私权对教育的垄断，为国家最高督导权确立伦理与法权正当性。（p.28）
 > 4. **国家最高立法实定法化** 主笔将外国技术条款转化为《1833年基佐法案》，通过强制市镇建校、省立师范与中央督学网络，完成外国经验的国家法典转置。（pp.28–29）
 
 ---
@@ -395,7 +394,7 @@ updated: 2026-12-01
 > [!concept-lens] 资产阶级中庸折衷主义与“普通文化”通识课程理想
 > - **含义（Meaning）** 作为七月王朝（1830–1848）统治意识形态的哲学表述，折衷主义奉行“中庸之道（middle-of-the-road）”，既不冒犯天主教亦不安抚无神论，承认大革命的自由法权却坚决拒斥激进共和主义，本质上是“大资产阶级（upper bourgeoisie）统治的辩护哲学”（Brewer, 1971:30; Roberts, 1996:352）。在课程哲学上，库森基于[[Faculty Psychology\|心灵官能心理学]]（faculty psychology）与“心智训练”（mental discipline）理论，将古典人文学科（古代语言与语文学）视为探究人类本性最高维度的本体，同时引入现代语言、数学与自然科学，构建出文理融通的“普通文化（*culture générale*）”通识课程理想，主导法国中等教育逾一个世纪。（pp.28, 30; Brewer, 1971:91–92; Halls, 1965:2）
 > - **用途（Use）** 构筑严密的四级阶层分流双轨学校系统（Brewer, 1971:95）：初级初等小学面向全体平民子弟，以读写算与宗教道德巩固社会安定；高级初等小学面向工商业中产阶级培养技术管理人才；低阶中学（*collèges*）面向中上阶层传授现代学科；高阶文理中学（*lycées*）面向社会上层精英（upper ranks of society），以古典教养与高级科学的“普通文化”再生产国家统治精英，使教育借用精准服务于维护七月王朝立宪君主制的阶级秩序。（pp.28–29; Brewer, 1971:95）
-> - **边界（Boundary）** 外部经验借用具有严格的主权理性边界：反对机械照搬外国建制，确立审慎借用（judicious borrowing）准则——“一个民族真正的伟大，不在于从不[[Mimesis|模仿]]他人，而在于处处借用优良之物，并在吸收改造中使其臻于完善”（Brewer, 1971:vii, 97; p.30）；所有借用经验必须全面服从于法国中央集权民族国家的世俗最高督导权。（p.30）
+> - **边界（Boundary）** 外部经验借用具有严格的主权理性边界：反对机械照搬外国建制，确立审慎借用（judicious borrowing）准则，即民族的真正伟大体现为处处借用优良之物并在吸收改造中使其臻于完善，哪怕需要[[Mimesis|模仿]]他人经验（Brewer, 1971:vii, 97; p.30）；所有借用经验必须全面服从于法国中央集权民族国家的世俗最高督导权。（p.30）
 
 
 ---
@@ -464,17 +463,17 @@ updated: 2026-12-01
 
 ---
 
-> [!claim|step] 论证步骤四　教育改良主义作为统摄性母题，通过行政移植与政治合法化确立了兼具事实求真与伦理关怀的比较认识论问题域
-> 教育改良主义统摄了 19 世纪所有的比较与国际教育探究，它通过制度移植与政治合法化两种不同路径将求知与改善现实融为一体，最终确立了现代比较认识论的核心问题域。（pp.33–34）
+> [!claim|step] 论证步骤四　教育改良主义作为贯穿性母题，通过行政移植与政治合法化确立了兼具事实求真与伦理关怀的比较认识论问题域
+> 教育改良主义贯穿了 19 世纪所有的比较与国际教育探究，它通过制度移植与政治合法化两种不同路径将求知与改善现实融为一体，最终确立了现代比较认识论的核心问题域。（pp.33–34）
 
-> [!sub-claim] 1. 教育改良主义统摄 19 世纪跨国教育探究，分化为行政制度移植与政治动员合法化两大实践路径
+> [!sub-claim] 1. 教育改良主义主导 19 世纪跨国教育探究，分化为行政制度移植与政治动员合法化两大实践路径
 
-超越实定法移植与政治合法化论证的外在分歧，贯穿于所有 19 世纪跨国考察精神底色之中的，是统摄一切先驱求知活动的教育改良主义母题：
+超越实定法移植与政治合法化论证的外在分歧，贯穿于所有 19 世纪跨国考察精神底色之中的，是主导一切先驱求知活动的教育改良主义母题：
 
-> [!def] 教育改良主义（Educational Meliorism）的本体统摄地位
+> [!def] 教育改良主义（Educational Meliorism）的主导地位
 > 源自拉丁语 *melior*（更好），定义为**以现实改进为先验目标的探究（inquiry with the objective of improvement）**。它是贯穿 19 世纪所有比较教育先驱精神底色的统治性母题：坚信人类社会存在可救治的制度与道德缺陷，通过跨国事实汇纂与横向比较能够探寻普遍善好法则，以增进人类境况与制度福祉；传统学科史偏爱“借用期”等外在行为标签，严重遮蔽了这一深层认识论动力。（pp.33–34）
 
-这一统摄性母题在大西洋两岸具体制度情境的催化下，分化为两条互为镜像的制度改良与政治动员路径：
+这一贯穿性母题在大西洋两岸具体制度情境的催化下，分化为两条互为镜像的制度改良与政治动员路径：
 
 > [!contrast-table] 教育改良主义的双重结构路径：行政制度移植 vs 政治合法化论证
 > | 分析维度 | 路径 A：制度移植与行政改良模式 | 路径 B：政治动员与合法化论证模式 |
@@ -493,8 +492,8 @@ updated: 2026-12-01
 
 > [!critique] 现代比较教育学的技术自满迷思与历史传统回归
 > - **实证主义的方法论拜物教与自然[[Scientism\|科学主义]]僭越** 20 世纪后半叶，诺亚与埃克斯坦（Noah & Eckstein, 1969）、芝加哥功能主义学派（Anderson, 1961; Foster, 1960）及斯坦福世界体系学派（Arnove, 1982），狭隘地将“科学（*science*）”等同于自然科学假设检验与数理统计建模，将跨国比较[[Alienation|异化]]为脱离历史文化脉络与阶级权力结构的纯技术指标演算；这一实证主义自满彻底割裂了学科初创期脱胎于欧陆“精神与人文科学（*human sciences* / *sciences humaines*）”的原初母体，使跨国研究退化为去语境化、服务于官僚问责的技术工具。（pp.17–18; Noah & Eckstein, 1969）
-> - **[[Whiggism\|辉格史学]]的时代倒错与起源神话编造** 战后实证派出于学科专业化自满，编造了一套单向度的“科学进化神话”，将 19 世纪早期发端轻率贬为“幼稚前科学（pre-scientific）”与“粗劣的[[Artefact\|器物]]借用期（borrowing phase）”（Bereday, 1964; Noah & Eckstein, 1969:25–26）。卡洛扬纳基与卡扎米亚斯（pp.32–33）严正批驳了这种后发标准的时代倒错（anachronism）：早期先驱作为卓越的“教育编年史官”、“叙事家”与“早期民族志记录者”，其百科全书式的事实汇纂为后世比较学科筑就了不可替代的经验史料母体，绝非实证派笔下不加鉴别的盲目抄录。（pp.32–33; Holmes, 1965）
-> - **教育改良主义与比较认识论问题域的遮蔽** 实证主义片面标榜“价值无涉”，导致现代学界遗忘了统摄 19 世纪所有先驱求知实践的最高动因——“教育改良主义（Educational Meliorism）”，即“以现实改进为先验目标的探究（inquiry with the objective of improvement）”（pp.33–34）。朱利安关照大革命创伤与[[Perpetual Peace\|永久和平]]，库森捍卫大资产阶级立宪秩序与[[State Educational Sovereignty\|国家教育权]]，霍勒斯·曼、斯托与巴纳德捍卫合众国自由共和政体免于文盲与专制退化；先驱们的跨国探究自始至终深嵌于应对“现代性危机（crisis of modernity）”的伦理关怀之中，构成了学科不可让渡的“比较认识论问题域（comparative epistemic problematique）”。（p.34; Palmer, 1993; Cremin, 1957）
+> - **[[Whiggism\|辉格史学]]的时代倒错与起源神话编造** 战后实证派出于学科专业化自满，编造了一套单向度的“科学进化神话”，将 19 世纪早期发端轻率贬为“幼稚前科学（pre-scientific）”与“粗劣的[[Artefact\|器物]]借用期（borrowing phase）”（Bereday, 1964; Noah & Eckstein, 1969:25–26）。卡洛扬纳基与卡扎米亚斯（pp.32–33）严正批驳了这种后发标准的时代倒错（anachronism）：早期先驱作为卓越的“教育编年史官”、“叙事家”与“早期民族志记录者”，其百科全书式的事实汇纂为后世比较学科筑就了不可替代的经验史料母体，迥异于实证派笔下不加鉴别的盲目抄录。（pp.32–33; Holmes, 1965）
+> - **教育改良主义与比较认识论问题域的遮蔽** 实证主义片面标榜“价值无涉”，导致现代学界遗忘了主导 19 世纪所有先驱求知实践的最高动因——“教育改良主义（Educational Meliorism）”，即“以现实改进为先验目标的探究（inquiry with the objective of improvement）”（pp.33–34）。朱利安关照大革命创伤与[[Perpetual Peace\|永久和平]]，库森捍卫大资产阶级立宪秩序与[[State Educational Sovereignty\|国家教育权]]，霍勒斯·曼、斯托与巴纳德捍卫合众国自由共和政体免于文盲与专制退化；先驱们的跨国探究自始至终深嵌于应对“现代性危机（crisis of modernity）”的伦理关怀之中，构成了学科不可让渡的“比较认识论问题域（comparative epistemic problematique）”。（p.34; Palmer, 1993; Cremin, 1957）
 > - **历史-哲学传统的失落与学科人道主义救赎** 现代比较研究若沉溺于官僚化的指标测验与去语境化的跨国政策借用，必将沦为无灵魂的技术拼盘。卡洛扬纳基与卡扎米亚斯呼吁学界打破方法论拜物教与技术自满，重返现代主义发端奠定的伟大传统：将客观事实调查的实证求真，与人性解放、社会正义、共和公民德性与世界文明互鉴的[[The Sublime|崇高]]伦理关怀重新熔铸为一体，找回学科失落的批判与人文灵魂。（pp.11–13, 33–34）
 
 思想史的重新审视证明，事实分类求真与规范伦理关怀在学科初创期本是不可分割的孪生母题，共同奠定了现代比较认识论的核心问题域：
@@ -504,16 +503,16 @@ updated: 2026-12-01
 
 > [!implication]- 比较教育学现代主义发端的深层认识论启示
 > - **理论后果** 解构了学科史单向度的实证主义起源神话，恢复了学科诞生之初对人性尊严、政治善治与世界和平的宏大文明抱负。（pp.11–13）
-> - **方法后果** 确立了经验事实调查必须与规范伦理价值深度统摄的传统，警示现代学者警惕脱离社会语境的纯技术指标游戏。（pp.17–18, 33–34）
-> - **政策后果** 确立跨国借用作为民族国家动用外部经验展开国内制度创制与政治正当性建构的战略杠杆。（pp.28–30, 33–34）
+> - **方法后果** 确立了经验事实调查必须与规范伦理价值紧密结合的传统，警示现代学者警惕脱离社会语境的纯技术指标游戏。（pp.17–18, 33–34）
+> - **政策后果** 确立跨国借用作为民族国家动用外部经验展开国内制度创制与政治正当性建构的重要政策手段。（pp.28–30, 33–34）
 
 ---
 
 > [!finding-cards] 核心发现
-> 1. **现代主义发端由准科学人道主义与行政[[Educational Meliorism\|改良主义]]双重母题共同塑造** 比较教育学的现代主义发端由后启蒙现代性催生的两大母题共同奠基：朱利安开创的准[[Proto-Scientific Motif\|科学人道主义母题]]，以及欧美教育决策者推进的政策导向行政改良主义母题，二者合力构筑了学科早期的[[Epistemology\|认识论]]骨架。（pp.11–13, 33–34）
-> 2. **朱利安准实证科学构想本质上是服从全人教化与世界和平的欧陆人文[[Geisteswissenschaften|精神科学]]** 朱利安以比较解剖学为类比的分析图表与标准化[[Questionnaire\|问卷]]设计，本质上属于欧陆传统意义上的人文科学；其经验事实调查统摄于体智德协调发展、全人道德重生、预防流血革命与国际和平的[[Cosmopolitanism|世界主义]]工程，绝非 20 世纪[[Value Neutrality\|价值无涉]]的技术官僚实证论。（pp.12–14, 16–22）
+> 1. **现代主义发端由准科学人道主义与行政[[Educational Meliorism\|改良主义]]双重母题共同塑造** 比较教育学的现代主义发端由后启蒙现代性催生的两大母题共同塑造：朱利安开创的准[[Proto-Scientific Motif\|科学人道主义母题]]，以及欧美教育决策者推进的政策导向行政改良主义母题，二者合力构筑了学科早期的[[Epistemology\|认识论]]骨架。（pp.11–13, 33–34）
+> 2. **朱利安准实证科学构想本质上是服从全人教化与世界和平的欧陆人文[[Geisteswissenschaften|精神科学]]** 朱利安以比较解剖学为类比的分析图表与标准化[[Questionnaire\|问卷]]设计，本质上属于欧陆传统意义上的人文科学；其经验事实调查服务于体智德协调发展、全人道德重生、预防流血革命与国际和平的[[Cosmopolitanism|世界主义]]工程，明显区别于 20 世纪[[Value Neutrality\|价值无涉]]的技术官僚实证论。（pp.12–14, 16–22）
 > 3. **跨大西洋借用机制发生根本分化：欧陆侧重国家立法移植，北美转向政治合法化依据** 欧美改革者在对待外部经验时呈现出深刻的机制分化：以[[Victor Cousin\|库森]]为代表的欧洲语境将普鲁士考察直接转化为国家实定法（1833 年基佐法案）中的具体制度规程移植；而以[[Horace Mann\|霍勒斯·曼]]为代表的北美语境则开创了**将外国先进经验作为国内争议政策的合法化依据**的全新路径，借外部实绩击败国内保守势力，奠定共和政体公立学校基石。（pp.28–30, 33–34）
-> 4. **教育改良主义作为统摄性母题，确立了兼具事实经验求真与社会伦理关怀的比较认识论问题域** 改良主义（源自拉丁语 *melior*，即以改善为探究宗旨）是统摄 19 世纪所有外国教育探究的统治性母题；它将跨国事实探究与国家治理危机、共和政体存续及公民权利紧密绑定，确立了比较教育学从发端起便兼具事实求真与规范价值关怀的比较认识论问题域（comparative epistemic problematique）。（pp.33–34）
+> 4. **教育改良主义作为贯穿性母题，确立了兼具事实经验求真与社会伦理关怀的比较认识论问题域** 改良主义（源自拉丁语 *melior*，即以改善为探究宗旨）是主导 19 世纪所有外国教育探究的统治性母题；它将跨国事实探究与国家治理危机、共和政体存续及公民权利紧密绑定，确立了比较教育学从发端起便兼具事实求真与规范价值关怀的比较认识论问题域（comparative epistemic problematique）。（pp.33–34）
 
 ---
 
@@ -522,8 +521,8 @@ updated: 2026-12-01
 >
 > *Education, as all other sciences and all the arts, is composed of facts and observations. It, therefore, seems necessary to form, for this science as one has done for other branches of knowledge, collections of facts and observations, arranged in analytical charts, which permit them to be related and compared, to deduct from them certain principles, determined rules, so that education might become almost nearly a positive science.*
 
-> [!citation-card] [[Victor Cousin\|库森]]：民族的真正伟大不在于对他人一无所仿，而在于处处借鉴优良之物
-> 一个民族的真正伟大不在于对他人一无所仿，而在于处处借用优良之物，并在吸收改造中使其臻于完善。（p.30）
+> [!citation-card] [[Victor Cousin\|库森]]论民族伟大的核心在于审慎借用
+> 一个民族的真正伟大，正体现为处处借用优良之物并在吸收改造中使其臻于完善，而非对他人一无所仿。（p.30）
 >
 > *The true greatness of a people does not consist in imitating nothing from others, but in borrowing everywhere what is good and in perfecting it while appropriating for oneself.*
 
@@ -533,7 +532,7 @@ updated: 2026-12-01
 > *Mann understood well the integral relationship between freedom, [[Popular Education]], and republican government ... A nation cannot long remain ignorant and free. No political structure, however artfully devised, can inherently guarantee the rights and liberties of citizens, for freedom can be secure only as knowledge is widely distributed among the populace. Hence, universal popular education is the only foundation on which republican government can securely rest.*
 
 > [!citation-card] 卡洛扬纳基与卡扎米亚斯：美洲借用的实质是将外国实绩转译为本土争议改革的合法化依据
-> 毫无疑问，与欧洲人一样，美利坚的决策者和行政官员同样受到从海外汲取有益教训这一愿望的驱动，但其目的绝非朱利安和库森所理解的那种[[Policy Borrowing\|教育借用]]或制度移植。更为确切的表述应当是：美国的[[Educational Meliorism\|改良主义]]者远赴海外寻找教训，主要是为了将其用作推进合众国国家公共教育改革的雄辩的合法化依据。（p.34）
+> 毫无疑问，与欧洲人一样，美利坚的决策者和行政官员同样受到从海外汲取有益教训这一愿望的驱动，但其目的有别于朱利安和库森所理解的那种[[Policy Borrowing\|教育借用]]或制度移植。更为确切的表述应当是：美国的[[Educational Meliorism\|改良主义]]者远赴海外寻找教训，主要是为了将其用作推进合众国国家公共教育改革的雄辩的合法化依据。（p.34）
 >
 > *It is, of course, the case that, like the Europeans, the American policy-makers and administrators were motivated 'by a desire to gain useful lessons from abroad', but not for the purpose of 'educational borrowing' or 'transplantation' as understood by Jullien and Cousin. It would be more accurate to say that the American meliorists sought 'lessons' from abroad to use as legitimating rationales for the reform of national public education in the United States.*
 

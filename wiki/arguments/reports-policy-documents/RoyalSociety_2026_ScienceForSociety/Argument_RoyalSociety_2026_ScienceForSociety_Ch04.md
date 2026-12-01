@@ -2,7 +2,7 @@
 authors:
   - "[[The Royal Society]]"
 source_language: en
-summary: "系统剖析产业界在英国研发创新体系中承担逾三分之二总量的核心枢纽地位，诊断公众对商业科学家信任度下滑（47% vs 大学 87%）与对人工智能利益认可低迷（33%）的双重信任赤字，实证揭示历史烟草与转基因争议造成的偏见烙印，阐述依托政府采购 10% 社会价值法定杠杆撬动企业与非正式科学场馆协同的机制，并提炼第三部门在医学研究全生命周期患者参与（PPI）与自然保护大规模公民科学动员的示范经验，提出面向产业与非营利部门的系统行动建议体系。"
+summary: "系统剖析产业界在英国研发创新体系中承担逾三分之二总量的核心枢纽地位，诊断公众对商业科学家信任度下滑（47% vs 大学 87%）与对人工智能利益认可低迷（33%）的双重信任赤字，实证揭示历史烟草与转基因争议造成的偏见烙印，阐述依托政府采购 10% 社会价值法定权重激励企业与非正式科学场馆协同的机制，并提炼第三部门在医学研究全生命周期患者参与（PPI）与自然保护大规模公民科学动员的示范经验，提出面向产业与非营利部门的系统行动建议体系。"
 type: argument
 subtype: monograph
 publication_type: book-chapter
@@ -10,7 +10,7 @@ title: "Argument_RoyalSociety_2026_ScienceForSociety_Ch04"
 argument_key: "Argument_RoyalSociety_2026_ScienceForSociety_Ch04"
 argument_display_title: "Chapter four: Industry and business sector"
 argument_kind: "book-chapter"
-argument_related_count: 48
+argument_related_count: 44
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#fef3c7"
@@ -43,13 +43,11 @@ related_concepts:
   - "[[Citizen Science]]"
   - "[[Generative Artificial Intelligence]]"
   - "[[Algorithmic Bias]]"
-  - "[[Alienation]]"
   - "[[Paradigm]]"
   - "[[Competitiveness]]"
   - "[[Informed Consent]]"
   - "[[Clinical Trial]]"
   - "[[Patient and Public Involvement]]"
-  - "[[The Sublime]]"
   - "[[Theories of Policy Change]]"
   - "[[Metascience]]"
   - "[[Document]]"
@@ -69,7 +67,6 @@ related_methods:
   - "[[Focus Group]]"
   - "[[Delphi Technique]]"
   - "[[Observation Protocol]]"
-  - "[[Accounts]]"
 related_instruments: []
 related_persons: []
 related_facts:
@@ -80,7 +77,6 @@ related_facts:
   - "[[Association for Science and Discovery Centres]]"
   - "[[Sciencewise]]"
   - "[[UK Research and Innovation]]"
-  - "[[Advanced Manufacturing Research Centre]]"
   - "[[Association of Medical Research Charities]]"
   - "[[Big Butterfly Count]]"
   - "[[The Royal Society]]"
@@ -148,7 +144,7 @@ updated: 2026-12-01
 
 > [!sub-claim] 主题二：商业模式与行业属性决定的参与动机分化
 
-企业投身[[Public Engagement with Science|公众科学参与]]的内在驱动力并非铁板一块，而是由其商业模式与客户形态深刻塑造：
+企业投身[[Public Engagement with Science|公众科学参与]]的内在驱动力呈现显著分化，主要由其商业模式与客户形态塑造：
 
 > [!taxonomy] 企业开展公众科学参与的三大商业形态与动力结构
 > - **面向大众消费者的终端企业（Business-to-Consumer, B2C）** 商业利益直接依赖终端市场认同，天然具备较强的公众参与动力，倾向于积极建立双向对话渠道，收集用户关于技术可行性、产品设计伦理与社会接纳度的反馈。
@@ -186,10 +182,10 @@ updated: 2026-12-01
 
 ### 论证步骤二：历史争议引发的信任赤字与《社会价值模型》政策撬动（pp. 69–71）
 
-公众对产业界研究的不信任并非凭空产生，而是过去数十年间重大科技争议和少数企业恶劣行为累积的系统性创伤。（pp. 69–70）
+公众对产业界研究的不信任源于过去数十年间重大科技争议和少数企业恶劣行为累积的系统性创伤。（pp. 69–70）
 
 > [!claim|lead] 步骤二核心主张
-> 历史上的公众沟通灾难（如欧洲转基因食品风波）与商业操纵恶行（如烟草行业长期掩盖健康危害），在全社会形成了产业界“唯利是图”的深层刻板印象，导致公众对私营企业科学家的信任度急剧滑坡至 47%；然而，英国中央政府采购推行的《[[The Social Value Model\|社会价值模型]]》（法定 10% 评审权重），为激励企业投资社区科学沟通、携手非正式科学场馆提供了强大的制度化财税杠杆。（pp. 69–71）
+> 历史上的公众沟通灾难（如欧洲转基因食品风波）与商业操纵恶行（如烟草行业长期掩盖健康危害），在全社会形成了产业界“唯利是图”的深层刻板印象，导致公众对私营企业科学家的信任度急剧滑坡至 47%；然而，英国中央政府采购推行的《[[The Social Value Model\|社会价值模型]]》（法定 10% 评审权重），为激励企业投资社区科学沟通、携手非正式科学场馆提供了制度化的采购激励机制。（pp. 69–71）
 
 > [!sub-claim] 主题一：历史恶劣案例的声誉溢出与“利润导向”刻板印象
 
@@ -218,19 +214,19 @@ updated: 2026-12-01
 > - **53%** 超半数公众对以盈利为目的的私人研发持中立态度，表明企业研发依然具备巨大的社会争取潜能（CaSE, 2025, p. 70）。
 > - **33%** 仅三分之一公众认同前沿人工智能（[[Generative Artificial Intelligence\|Artificial Intelligence]], AI）带来的社会利益大于弊端，面临严重的民意赤字与审议危机（PAS, 2025, p. 73）。
 
-> [!sub-claim] 主题三：中央政府采购《社会价值模型》10% 评审权重的政策杠杆
+> [!sub-claim] 主题三：中央政府采购《社会价值模型》10% 评审权重的政策激励
 
-为了破解企业投身公共科学沟通缺乏直接经济回报的痛点，英国国家层面的采购制度改革带来了根本性的制度杠杆：
+为了破解企业投身公共科学沟通缺乏直接经济回报的痛点，英国国家层面的采购制度改革带来了根本性的制度激励：
 
-> [!policy-design] 英国《国家政府采购政策声明》与《社会价值模型》法定杠杆
+> [!policy-design] 英国《国家政府采购政策声明》与《社会价值模型》法定权重机制
 > - **政策目标** 激发商业承包企业实质投资在地社区科学外展与青年技能培训，消除阶层机会壁垒并修复公众信任。
 > - **适用对象** 竞标英国中央政府采购重大商业合同的所有大中型商业企业、研发供应商与交付联合体。
 > - **政策工具** 依据政府采购政策声明备忘录《社会价值模型指南》（Procurement Policy Note, PPN 002/2025），在中央政府采购合同评审最终阶段，**社会价值（Social VALUE）强制占据至少 10% 评审权重**。
-> - **约束机制** 实行严格的可审计（Auditable）方案核算，倒逼企业携手[[Association for Science and Discovery Centres\|英国科学与探索中心协会]]（Association for Science and Discovery Centres, ASDC）成员场馆落地普惠科普，形成长期造血双赢闭环。（p. 69）
+> - **约束机制** 实行严格的可审计（Auditable）方案核算，促使企业携手[[Association for Science and Discovery Centres\|英国科学与探索中心协会]]（Association for Science and Discovery Centres, ASDC）成员场馆落地普惠科普，形成长期稳定的资助协同机制。（p. 69）
 
-> [!example] 图4-2：英国政府采购《社会价值模型》（PPN 002）10% 法定权重撬动产业与非正式科学场馆协同机制图（基于 Cabinet Office 2025 与 PPN 002 指南，pp. 69, 76）
+> [!example] 图4-2：英国政府采购《社会价值模型》（PPN 002）10% 法定权重激励产业与非正式科学场馆协同机制图（基于 Cabinet Office 2025 与 PPN 002 指南，pp. 69, 76）
 > ![](https://img.mylikemie.icu/sources/RoyalSociety_2026_ScienceForSociety/figures/RoyalSociety_2026_ScienceForSociety_Fig4-2_Social_Value_Procurement_Partnership_Model.jpg)
-> *(图示呈现中央政府采购将 10% 社会价值硬性挂钩商业合同评审，激励大型工业承包商与地方科技探索中心、学校及社区深度合作，形成资金造血与普惠科普双赢闭环)*
+> *(图示呈现中央政府采购将 10% 社会价值硬性挂钩商业合同评审，激励大型工业承包商与地方科技探索中心、学校及社区深度合作，形成资金支持与普惠科普的双向协同机制)*
 
 > [!contrast-table] 表4-2：英国重大产业科技争议与社会信任演化历程对比表（pp. 69–73）
 > | 科技领域与历史事件 | 核心争议焦点与公众关切 | 产业初期沟通策略与缺陷 | 公众信任演进走向与社会后果 | 现代科技治理的核心启示 |
@@ -238,13 +234,13 @@ updated: 2026-12-01
 > | **欧洲转基因生物（GMOs）推广危机** | 食品安全风险、生态基因漂移、跨国企业种子垄断 | 居高临下的赤字模型说教，试图隐瞒标识强推 | 引发全欧范围抵制，超级市场下架，立法事实性冻结数十载（p. 69） | 科技越颠覆，越不能依赖单向灌输，早期双向协商是生死线 |
 > | **传统烟草工业危害隐瞒丑闻** | 吸烟致癌与尼古丁成瘾的致命健康危害 | 系统性出资操纵研究结论，长期掩盖真实医学证据 | 彻底摧毁产业科学家声誉，深植了“资本唯利是图”的普遍偏见（pp. 69–70） | 科研诚信与信息披露是维系社会许可的前提，造假必遭历史清算 |
 > | **核能工业社会许可重塑** | 辐射安全、核废料长期储存及切尔诺贝利等灾难创伤 | 早期封闭保密，近年来全面转向透明信息披露与多轮社区协商（p. 71） | 过去十年间全国支持率稳步微升，反对率下降（Statista, 2024） | 真诚面对不确定性与风险，在地深耕是化解邻避效应（Not In My Back Yard, NIMBY）的关键 |
-> | **新兴人工智能（AI）审议危机** | [[Algorithmic Bias\|算法偏见]]、失业冲击、隐私泄露与不可控自主决策 | 停留在公关层面的零散公民陪审团试验，缺乏决策闭环 | 仅 33% 公众认同利大于弊（疫苗为 80%），存在严重信任赤字（p. 73） | 亟需终结碎片化探索，将公众审议制度化内嵌于模型架构与治理体系 |
+> | **新兴人工智能（AI）审议危机** | [[Algorithmic Bias\|算法偏见]]、失业冲击、隐私泄露与不可控自主决策 | 停留在公关层面的零散公民陪审团试验，缺乏与决策衔接的反馈机制 | 仅 33% 公众认同利大于弊（疫苗为 80%），存在严重信任赤字（p. 73） | 亟需终结碎片化探索，将公众审议制度化内嵌于模型架构与治理体系 |
 
 ---
 
 ### 论证步骤三：重点工业领域的参与范式创新与前沿新兴技术（AI）的审议危机（pp. 71–73）
 
-不同行业在应对公众关切中摸索出了差[[Alienation|异化]]的参与路径，其中新兴数据赋能技术的民主审议尤为紧迫。（pp. 71–73）
+不同行业在应对公众关切中摸索出了差异化的参与路径，其中新兴数据赋能技术的民主审议尤为紧迫。（pp. 71–73）
 
 > [!claim|lead] 步骤三核心主张
 > 传统核能、交通基建与生命科学已逐步探索出透明协商、社区大使及以患者为中心（Patient Centricity）的全生命周期参与[[Paradigm\|范式]]；然而，在关系国家未来[[Competitiveness|竞争力]]的数据与人工智能（AI）前沿领域，公众利益认可度极低（仅 33% 认同利大于弊），商业 AI 实验室的公众参与多停留在碎片化、临时性的公关试验层面，亟需构建全流程的常态化民主审议机制。（pp. 71–73）
@@ -263,9 +259,9 @@ updated: 2026-12-01
 > - **社会成效与推广价值** 工程以极低的社会阻力顺利交付，通车后社区居民对新车站的满意度与利用率显著提升，被英国规划援助网络收录为涉科学基础设施建设公众参与的标准操作范本。
 > - **邻避效应化解启示** 聘用本土熟面孔作为沟通中介，将晦涩工程参数转化为日常生活语言，并将弱势群体使用需求吸纳进设计细节，是被动承受转变为共同设计的成功关键。
 
-> [!sub-claim] 主题二：生命科学从伦理合规审查向“以患者为中心”（Patient Centricity）全生命周期共创的跃升
+> [!sub-claim] 主题二：生命科学从伦理合规审查向“以患者为中心”（Patient Centricity）全生命周期共创的转型
 
-生命科学领域实现了从传统被动受试向全方位伙伴共创的深刻范式跃迁：
+生命科学领域实现了从传统被动受试向全方位伙伴共创的深刻范式转变：
 
 > [!concept-lens] “以患者为中心”（Patient Centricity）全生命周期共创范式
 > - **核心内涵** 超越传统将患者仅视作被动试验数据提供者的狭隘范式，将患者与照护者的真实生活体验（Lived Experience）机制化确立为药物研发全生命周期的平等决策伙伴。（p. 71）
@@ -309,7 +305,7 @@ updated: 2026-12-01
 >   - *DeepMind 伦理公民陪审团（Citizens' Jury）* 2018 年，Google DeepMind 联合英国皇家艺术、制造与商业学会（Royal Society of Arts, RSA）举办 AI 医疗伦理公民陪审团，邀请具有人口代表性的普通公民就算法辅助疾病诊断中的数据所有权与算法偏见进行多天封闭式深度质询与民主审议；
 >   - *OpenAI“AI 民主输入”（Democratic Inputs to AI）* 设立专项资助基金，邀请全球跨学科团队探索利用维基审议、公民议会等工具向大语言模型输入集体价值取向。
 > - **取得的试验成效** 为前沿实验室探索公众审议机制积累了一手经验，揭示了普通公民在充分信息赋权下对算法偏见与数据正义的敏锐洞察。
-> - **制度化局限与启示** 权威评估表明此类探索多具单次公关性质，未能与核心模型训练迭代产生长效闭环，商业 AI 亟需建立常态化、受外部独立审计的民主审议制度。
+> - **制度化局限与启示** 权威评估表明此类探索多具单次公关性质，未能与核心模型训练迭代建立长效反馈联动，商业 AI 亟需建立常态化、受外部独立审计的民主审议制度。
 
 > [!critique] 艾达·洛夫莱斯研究所对商业 AI 实验室临时性公众审议的批判（Groves, 2023）
 > - **临时性与孤立性（Ad hoc）** 现有商业 AI 公众参与多为单次、短期的公关试验，缺乏长效机制与法律制度保障；
@@ -323,7 +319,7 @@ updated: 2026-12-01
 第三部门（Third Sector）涵盖非政府、非商业的各类慈善组织、志愿与社区社群、社会企业、合作社以及非政府组织（Non-Governmental Organizations, NGOs）。（pp. 74–75）
 
 > [!claim|lead] 步骤四核心主张
-> 第三部门以[[The Sublime|崇高]]使命为绝对驱动，拥有全社会最深厚的信任纽带与全流程参与专业经验；医学研究慈善联合会（[[Advanced Manufacturing Research Centre\|AMRC]]）将患者真实生活体验机制化融入 16 亿英镑研发生态，自然保护与土地管理机构依托数百万大众会员动员大规模[[Citizen Science\|公民科学]]，为整个科学界重构公众信任提供了示范性的实操范本。（pp. 74–75）
+> 第三部门以公益使命为根本驱动，拥有全社会最深厚的信任纽带与全流程参与专业经验；医学研究慈善联合会（[[Association of Medical Research Charities\|AMRC]]）将患者真实生活体验机制化融入 16 亿英镑研发生态，自然保护与土地管理机构依托数百万大众会员动员大规模[[Citizen Science\|公民科学]]，为整个科学界重构公众信任提供了示范性的实操范本。（pp. 74–75）
 
 > [!sub-claim] 主题一：医学研究慈善机构（AMRC）与患者生活经验深度嵌入研发生态
 
@@ -339,7 +335,7 @@ updated: 2026-12-01
 > - **全流程平权嵌入路径**
 >   1. *课题申请书盲审与投票权* 任何申请 CRUK 资助的科研课题，除接受严格的国际同行专家学术评议外，必须提交专门撰写的通俗概要（Lay Summary），由具有癌症经历的患者与照护者独立审阅并拥有一票否决或关键加权打分权；
 >   2. *临床试验指导委员会常设席位* 在每一项由 CRUK 资助的重症临床试验指导委员会中，硬性要求配备至少 2 名患者代表，全程监督试验伦理与受试者心理关怀；
->   3. *科研成果通俗化共创* 邀请病患与一线科研人员共同将最新的肿瘤免疫疗法学术论文翻译改写为患者社群易懂的普及读物。
+>   3. *科研成果通俗化共创* 邀请病患与一线科研人员共同将最新的肿瘤免疫疗法研究成果改写为患者社群易懂的普及读物。
 > - **示范价值** 彻底颠覆了“科研人员自上而下施舍知识”的传统观念，展现了第三部门在处理高度痛苦与复杂伦理议题中成熟的平权共创智慧。
 > - **平权共创核心启示** 赋予患者实质性投票权并将其真实生活经验融入全程指导，不仅没有稀释科研专业严谨性，反而极大地提升了研发方案的依从性与转化社会价值。
 
@@ -399,7 +395,7 @@ updated: 2026-12-01
 > 企业雇主必须确保产业科学家获得充分的鼓励、专业培训与制度支持，使其能够自信、公开地向公众阐述产业科学对国家社会的核心贡献，并使这些参与努力获得切实的职业认可。
 > - **将公众沟通培训嵌入新员工职业发展通道** 在企业新入职研发人员的入职培训与职业晋升考核路径中，机制化嵌入公共科学参与技能模块，并提供薪酬、假期或荣誉等实质性激励，鼓励产业科学家参与学校开放日等科普活动。
 > - **行业协会与行业代表组织发挥示范引领** 促使英国工业联合会（Confederation of British Industry, CBI）、各行业协会及高研发密集型企业代表机构，将公众参与正式列入行业常设战略议程，向全体会员单位广泛普及与推广最佳实践案例。
-> - **推动各级政府在政策咨询中吸纳产业公众参与成果** 鼓励地方、区域及中央政府在其针对重大议题的靶向调查（Targeted Inquiries）与白皮书报告研制中，广泛咨询产业研发界并吸纳其公众沟通信念。
+> - **推动各级政府在政策咨询中吸纳产业公众参与成果** 鼓励地方、区域及中央政府在其针对重大议题的专项调查（Targeted Inquiries）与白皮书报告研制中，广泛咨询产业研发界并吸纳其公众沟通信念。
 > - **呼吁科技与商业媒体强化对产业研发的深度追踪** 引导主流媒体、专业[[Science Journalism\|科技新闻]]界及财经商业媒体，将工业技术创新与产业研发的全流程探索作为其重点报道与深度分析的核心组成部分。
 
 > [!ref-table] 表4-5：英国皇家学会面向产业界与第三部门三大核心建议（Recommendations 11–13）落地实施机制与责任矩阵表（pp. 76–77）
@@ -407,7 +403,7 @@ updated: 2026-12-01
 > |---|---|---|---|---|
 > | **建议 11：深化社群联结与采购激励** | 建立可审计且具成本核算的公众参与，强化教师产业见习与场馆协同 | 英国中央政府、内阁办公室、地方政府、研发企业 | 政府采购 10% 社会价值硬性考核、公共 R&D 资助拨款前置条件、在线职业见习平台 | 消除公众与产业研发脱节感，为非正式科技场馆注入稳定造血资源 |
 > | **建议 12：新兴与 AI 科技去神秘化** | 前沿颠覆性技术主动倾听民意、去神秘化，突破大都市空间垄断 | 商业 AI 实验室、前沿数据赋能企业、中小学校 | 中小学数字 AI 与 3D 打印硬件习惯化资助、走出中心城市的在地定制化审议 | 扭转仅 33% 认同 AI 利益的社会赤字，建立稳固的新兴科技社会许可 |
-> | **建议 13：雇主赋权与科学家激励** | 雇主系统培训、支持并表彰产业科学家开展公开公共沟通 | 工业企业雇主、行业联合会（CBI）、专业媒体、各级政府 | 入职考核与晋升通道嵌入 PES 模块、带薪科普假、白皮书靶向咨询吸纳产业声音 | 消除科学家发声后顾之忧，在全社会树立公正、透明的产业科学公众形象 |
+> | **建议 13：雇主赋权与科学家激励** | 雇主系统培训、支持并表彰产业科学家开展公开公共沟通 | 工业企业雇主、行业联合会（CBI）、专业媒体、各级政府 | 入职考核与晋升通道嵌入 PES 模块、带薪科普假、白皮书专项咨询吸纳产业声音 | 消除科学家发声后顾之忧，在全社会树立公正、透明的产业科学公众形象 |
 
 > [!sub-claim] 主题四：第四章专家研制工作组背景与产业专家构成（Annex 1, p. 110）
 
@@ -428,9 +424,9 @@ updated: 2026-12-01
 > [!finding-cards] 核心发现
 > 1. **产业研发承担国家科技创新绝对主力却面临严峻的社会认知脱节** 商业部门承担全英超三分之二（>67%）的研发创新支出，但在公众生活成本、医疗卫生与生态等最高优先痛点上，公民几乎完全感知不到私人研发的贡献。（pp. 68–69）
 > 2. **历史恶劣丑闻造成深层利润偏见但过半数公众仍具中立争取空间** 烟草隐瞒与转基因推广危机导致公众对私企科学家信任度跌至 47%（大学科学家为 87%），但 53% 公众对私人研发持中立态度，表明企业依然拥有巨大的社会争取潜能。（pp. 69–70）
-> 3. **政府采购《[[The Social Value Model\|社会价值模型]]》10% 评审权重构成撬动企业科普的硬性制度杠杆** 中央政府采购强制将 10% 社会价值纳入合同评审，倒逼大型商业承包企业与地方科技探索中心（[[Association for Science and Discovery Centres\|ASDC]]）协同落地普惠科普，建立长期造血机制。（pp. 69, 76）
+> 3. **政府采购《[[The Social Value Model\|社会价值模型]]》10% 评审权重构成激励企业科普的硬性制度机制** 中央政府采购强制将 10% 社会价值纳入合同评审，促使大型商业承包企业与地方科技探索中心（[[Association for Science and Discovery Centres\|ASDC]]）协同落地普惠科普，建立长期支持机制。（pp. 69, 76）
 > 4. **生命科学全流程患者参与（[[Patient and Public Involvement\|PPI]]）与第三部门[[Citizen Science\|公民科学]]树立了平权共创示范** 阿斯利康以患者为中心的研发框架与 CRUK 重症患者投票权机制，证明吸纳真实生活经验不仅不削弱科研严谨性，反而大幅提高了临床转化成功率。（pp. 71, 74）
-> 5. **前沿人工智能技术面临严峻民意认可赤字（33%）亟需建立常态化民主审议** 仅三分之一公众认同 AI 利益大于弊端，商业 AI 实验室的碎片化公关试验未能与核心算法训练闭环，亟需推行全流程独立审计与常态化审议机制。（pp. 72–73）
+> 5. **前沿人工智能技术面临严峻民意认可赤字（33%）亟需建立常态化民主审议** 仅三分之一公众认同 AI 利益大于弊端，商业 AI 实验室的碎片化公关试验未能与核心算法训练决策建立联系，亟需推行全流程独立审计与常态化审议机制。（pp. 72–73）
 
 > [!stat-cards]- 核心数据
 > - **> 67%** 商业部门承担并出资的全英研究与试验发展总支出份额（ONS, 2026, p. 68）。
@@ -438,17 +434,17 @@ updated: 2026-12-01
 > - **53%** 超过半数英国公众对以盈利为目的的私人资助研发持中立态度（CaSE, 2025, p. 70）。
 > - **33%** 仅三分之一公众认同前沿人工智能带来的社会利益大于潜在弊端（PAS 2025, p. 73）。
 > - **10%** 英国中央政府采购重大商业合同评审中《社会价值模型》强制最低权重（PPN 002/2025, p. 69）。
-> - **£1.6B** [[Association of Medical Research Charities\|英国医学研究慈善联合会]]（[[Advanced Manufacturing Research Centre\|AMRC]]）148 家成员机构年均非商业医学研发总投资（AMRC, 2025, p. 74）。
+> - **£1.6B** [[Association of Medical Research Charities\|英国医学研究慈善联合会]]（[[Association of Medical Research Charities\|AMRC]]）148 家成员机构年均非商业医学研发总投资（AMRC, 2025, p. 74）。
 
 ---
 
 > [!citation-card] 研发执行的隐形巨人与公众认知脱节
 > 商业部门承担了全英三分之二以上的研究与试验发展支出，商业界科学家在数量上构成了英国科技队伍的绝大多数。然而，当公众思考关系切身福祉的优先议题时，几乎完全无法将产业界研发与这些痛点的解决联系起来。商业研发体量庞大，却对公众处于隐形状态。（pp. 68–69）
 >
-> *The business sector [[Accounts]] for over two-thirds of total UK R&D expenditure, and scientists in business make up the majority of the UK's scientific workforce. However, when the public consider high-priority societal issues affecting their daily lives, they rarely connect business R&D with addressing these challenges. Business R&D is massive in scale, yet largely invisible to the public.*
+> *The business sector accounts for over two-thirds of total UK R&D expenditure, and scientists in business make up the majority of the UK's scientific workforce. However, when the public consider high-priority societal issues affecting their daily lives, they rarely connect business R&D with addressing these challenges. Business R&D is massive in scale, yet largely invisible to the public.*
 
 > [!citation-card] 资本利润动机与公众信任的脆弱性
-> 历史上的负面案例——尤其是烟草行业系统性压制健康危害证据的行为——在公众心目中深植了一种普遍怀疑：只要利润动机占据主导，科学证据与公众福祉就会退居次席。这种历史创伤极易溢出至其他科技行业。获取与维系[[Social License to Operate\|社会许可]]，要求企业展现无懈可击的科研诚信与坦诚的双向沟通。（p. 70）
+> 历史上的负面案例，尤其是烟草行业系统性压制健康危害证据的行为，在公众心目中深植了一种普遍怀疑：只要利润动机占据主导，科学证据与公众福祉就会退居次席。这种历史创伤极易溢出至其他科技行业。获取与维系[[Social License to Operate\|社会许可]]，要求企业展现无懈可击的科研诚信与坦诚的双向沟通。（p. 70）
 >
 > *Historical negative examples – notably the tobacco industry's systematic suppression of evidence regarding health harms – have embedded a deep-seated public scepticism that when profit motives dominate, scientific evidence and public wellbeing are compromised. This historical damage easily spills over to other sectors. Securing and maintaining a social licence to operate requires companies to demonstrate unassailable [[Responsible Conduct of Research\|research integrity]] and candid two-way dialogue.*
 
@@ -470,7 +466,7 @@ updated: 2026-12-01
 ---
 
 > [!warning] 自述局限
-> 本章分析主要聚焦于英国大中型商业研发企业、生物医药与前沿人工智能实验室以及旗舰型第三部门慈善组织的公众参与经验；对于体量巨大但资金链极度紧绷的高科技衍生初创企业（University Spin-Outs）和中小型研发企业（Small and Medium-sized Enterprises, SMEs），如何在资源匮乏和生存压力下开展实质性公众参与，报告仅提出了依托孵化器共享机制的初步方向，未提供各垂直行业的专属支持细则；此外，跨国工业集团如何在不同主权国家的多元规制框架与文化习惯下协调一致的公众参与政策，仍有待未来跨国实证研究的深入拓展。（pp. 72, 77）
+> 报告第四章分析主要聚焦于英国大中型商业研发企业、生物医药与前沿人工智能实验室以及旗舰型第三部门慈善组织的公众参与经验；对于体量巨大但资金链极度紧绷的高科技衍生初创企业（University Spin-Outs）和中小型研发企业（Small and Medium-sized Enterprises, SMEs），如何在资源匮乏和生存压力下开展实质性公众参与，报告仅提出了依托孵化器共享机制的初步方向，未提供各垂直行业的专属支持细则；此外，跨国工业集团如何在不同主权国家的多元规制框架与文化习惯下协调一致的公众参与政策，仍有待未来跨国实证研究的深入拓展。（pp. 72, 77）
 
 ---
 
