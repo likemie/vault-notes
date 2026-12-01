@@ -5,7 +5,6 @@ aliases:
   - 后继研究互动度
   - follow-on paper engagement
   - follow-on scientific engagement
-  - EG
 summary: "科学计量学中测度同引某项奠基成果的后继文献群体内部交叉引用与学术互动密度的量化指标；以实际发生的相互引用次数占理论最大可能引用次数的百分比计算，反映新兴研究领域是形成网状思想对话还是退化为孤立的中心辐射星状引文拓扑（McMahan & Evans, 2018; Hao et al., 2026）。"
 type: method
 method_type: quantitative

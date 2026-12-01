@@ -234,7 +234,7 @@ updated: 2026-11-11
 > |:-----|:-----|:-----|
 > | [[Analysis of Variance]] | 基础方法 | MANOVA 的单变量特例（$p=1$），MANOVA 多元检验显著后的主要分解工具。 |
 > | [[Analysis of Covariance]] | 拓展方法 | 引入连续协[[Variable\|变量]]进行控制的多元协方差分析（MANCOVA）的单变量对应物。 |
-> | 判别分析（Discriminant Analysis） | 对偶方法 | MANOVA 关注“组别（[[Instrumental Variables\|IV]]）如何影响变量组合（DV）”，判别分析关注“变量组合如何反向预测组别归属”。 |
+> | 判别分析（Discriminant Analysis） | 对偶方法 | MANOVA 关注“组别（IV）如何影响变量组合（DV）”，判别分析关注“变量组合如何反向预测组别归属”。 |
 > | [[Confirmatory Factor Analysis\|结构方程模型（SEM）]] | 进阶替代 | 当[[Dependent Variable\|因变量]]包含测量误差或需要同时拟合复杂中介/调节链条时的现代结构化替代框架。 |
 > | [[Classical Test Theory]] | 测量理论 | 为多维度量表的[[Reliability\|信度]]与因变量相关结构提供心理测量学理论基础。 |
 

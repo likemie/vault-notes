@@ -2,7 +2,6 @@
 title: Google Scholar
 aliases:
   - 谷歌学术
-  - GS
   - Google Scholar Citations
   - 谷歌学术引文档案
 summary: "由谷歌公司于2004年创立的全球覆盖最广的免费学术搜索与引文追踪平台；依托网络爬虫全量索引出版商、机构仓储与预印本，开创性构建低门槛学者个人档案（GS Profiles）并衍生出 i10 指数；在科学学与跨学科实证中被广泛用于学者消歧与生涯累积引文测度，同时因元数据不透明与缺乏严格质控面临方法学审视（Martín-Martín et al., 2018; Liu et al., 2018）。"

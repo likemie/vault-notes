@@ -2,7 +2,6 @@
 title: Plausible Values
 aliases:
   - 似真值
-  - PV
   - Plausible Value
   - 似真值技术
   - 似真值插补

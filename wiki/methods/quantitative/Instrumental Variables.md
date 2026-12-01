@@ -3,7 +3,6 @@ title: Instrumental Variables
 aliases:
   - 工具变量法
   - 工具变量
-  - IV
   - Instrumental Variable
   - 2SLS
   - 两阶段最小二乘法

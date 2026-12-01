@@ -63,7 +63,7 @@ updated: 2026-10-26
 ---
 
 > [!contrast-table] 患者与公众参与（PPI）与相邻科研维度的系统对比
-> | 比较维度 | 患者与公众参与（PPI / Patient Centricity） | [[Clinical Trial\|临床试验]]受试招募（[[Research Topic\|research subject]] / Trial Recruitment） | 传统科学传播与公关（Public Communication / [[Participatory Research\|PR]]） |
+> | 比较维度 | 患者与公众参与（PPI / Patient Centricity） | [[Clinical Trial\|临床试验]]受试招募（[[Research Topic\|research subject]] / Trial Recruitment） | 传统科学传播与公关（Public Communication / PR） |
 > |---|---|---|---|
 > | **公众行动者角色** | 平等共创的研究伙伴（Partners / Co-designers） | 提供生物/心理数据的研究客体（Human Subjects） | 接收既定科技知识的受众（Audience / Consumers） |
 > | **介入时间节点** | 贯穿立项优先级、方案设计、执行到监管审议全周期 | 严格限于临床试验入组至随访干预阶段 | 主要发生在研究成果取得突破或产品获批后 |

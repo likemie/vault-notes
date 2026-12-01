@@ -5,7 +5,6 @@ aliases:
   - NIE
   - 教师教育学院
   - Institute of Education
-  - IE
 summary: "新加坡唯一的国家级教师职前与在职培训机构，隶属于南洋理工大学，前身为教师训练学院与教育学院。该机构与新加坡教育部及公立学校保持集权化三方伙伴关系，承担全国统一师资认证、学校领导力培养与教育实证科研功能，构成新加坡发展型国家教育治理体系的基石机构。"
 type: fact
 subtype: organization

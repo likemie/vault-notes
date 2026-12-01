@@ -151,7 +151,7 @@ updated: 2026-11-02
 > | [[Computer Simulation]] | 概念 | 虚拟实验仿真微世界构成了 Inq-ITS 开展数据挖掘与学生探究的底层环境。 |
 > | [[Web-based Inquiry Science Environment]] | 事实 | 与 WISE 并列为全美最受推崇的现代技术增强科学探究平台。 |
 > | [[Control of Variables Strategy]] | 概念 | 变量控制策略是 Inq-ITS 核心算法诊断与自动[[Scaffolding\|脚手架]]推送的最主要目标技能。 |
-> | [[Direct Instruction]] | 概念 | 系统在学生遇到瓶颈时适时推送即时直接讲授（Just-in-Time [[Discursive Institutionalism\|DI]]），实现协同。 |
+> | [[Direct Instruction]] | 概念 | 系统在学生遇到瓶颈时适时推送即时直接讲授（Just-in-Time DI），实现协同。 |
 
 ---
 

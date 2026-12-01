@@ -5,7 +5,6 @@ aliases:
   - 智能专业化
   - Smart Specialization
   - Smart Specialisation Strategies
-  - S3
 summary: "欧盟主导的区域创新政策范式，主张各地区立足自身历史基础与产业比较优势，通过多主体网络识别并聚焦整合性产业集群与社会挑战，推动差异化路径发展。"
 type: concept
 domain: "university-industry-collaboration"

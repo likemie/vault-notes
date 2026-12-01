@@ -79,7 +79,7 @@ updated: 2026-11-15
 ---
 
 > [!contrast-table] 专业科学新闻与相近传播形态辨析
-> | 维度 | 本概念（专业科学新闻） | 机构科研公关（Science [[Participatory Research\|PR]] / Press Releases） | 社交媒体科普网红（Science Influencers） |
+> | 维度 | 本概念（专业科学新闻） | 机构科研公关（Science PR / Press Releases） | 社交媒体科普网红（Science Influencers） |
 > |---|---|---|---|
 > | **实践主体** | 专业科学记者、新闻调查调查员与编辑部 | 高校、科研院所与企业的新闻发言人（Press Officers） | 个人内容创作人、视频博主与社交账号运营者 |
 > | **核心驱动** | 公共利益监察、新闻独立性与事实真实性 | 机构声誉维护、基金考核指标与科研成果可见度（Overselling） | 用户黏性、注意力留存、算法流量分成与商业变现 |

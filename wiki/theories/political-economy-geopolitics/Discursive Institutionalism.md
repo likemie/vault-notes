@@ -2,7 +2,6 @@
 title: Discursive Institutionalism
 aliases:
   - 话语制度主义
-  - DI
   - discursive institutionalist approach
 summary: "由薇薇安·施密特（Vivien A. Schmidt）系统确立的制度主义分析范式，将理念与话语置于制度解释的核心，区分实质内容（认知性理念与规范性理念）与互动语境（协调性话语与交流性话语），结合理念权力（通过、支配与内置理念之权力），阐明行动者如何在既有制度结构中协商、重塑或维系制度权威与政策议程。"
 type: theory

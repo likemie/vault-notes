@@ -226,7 +226,7 @@ issuing_organization: "[[National Bureau of Economic Research]]"
 > | **MIT Whirlwind** | \$4,000–\$5,000 | 海军 / 空军 | 1951 |
 > | **[[Institute for Advanced Study\|Princeton IAS]] Computer** | \$650 | 陆军 / 海军 / RCA / 原子能委员会（Atomic Energy Commission, [[ASEAN Economic Community\|AEC]]） | 1951 |
 > | **UC Berkeley CALDIC** | \$95 | 海军（Navy） | 1951 |
-> | **Harvard Mark [[Instrumental Variables\|IV]]** | 不详 | 空军（Air Force） | 1951 |
+> | **Harvard Mark IV** | 不详 | 空军（Air Force） | 1951 |
 > | **EDVAC** | \$467 | 陆军（Army） | 1952 |
 > | **Raytheon Hurricane (RAYDAC)** | \$460 | 海军（Navy） | 1952 |
 > | **ORDVAC** | \$600 | 陆军（Army） | 1952 |

@@ -2,7 +2,6 @@
 title: Participatory Research
 aliases:
   - 参与式研究
-  - PR
 summary: "一种批判理论驱动的质性与行动研究方法，主张研究者与社区成员建立平等合作共创关系，将研究控制权归还给参与者，通过知识生产直接服务于社区赋权与社会变革。"
 type: method
 method_type: qualitative

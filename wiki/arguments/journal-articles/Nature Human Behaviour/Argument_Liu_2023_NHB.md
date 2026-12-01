@@ -357,7 +357,7 @@ issuing_organization: ""
 > | **描述性与预测性进路**<br>（Descriptive & Predictive） | **生成机制模型**<br>（Mechanistic Models） | 运用微观数学方程刻画底层数据生成过程；为形式理论提供可证伪检验。 | 结合优先连接、适应度与引文老化的引文动力学模型，合作网络演化动力学。 |
 > | **描述性与预测性进路**<br>（Descriptive & Predictive） | **机器学习与深度表征**<br>（Machine Learning） | 在多层抽象空间中表征复杂非结构化数据；提供优异的样本外预测精度。 | 运用自然语言处理词向量嵌入预测热电新材料物性，预测科学成果可复现性。 |
 > | **因果推断进路**<br>（Causal Approaches） | **匹配与固定效应**<br>（[[Matching]] & Fixed Effects） | 削减回归估计中的选择偏误；控制驱动变量相关的可观测与时不变混杂特征。 | 性别多样性团队对成果影响力的匹配分析；学者个体固定效应排除天资差异。 |
-> | **因果推断进路**<br>（Causal Approaches） | **准实验设计**<br>（[[Difference-in-Differences\|DID]] / [[Instrumental Variables\|IV]] / [[Regression Discontinuity Design\|RDD]]） | 利用数据情境中的外生随机性构建[[Counterfactual\|反事实]]对比，推断变量间的真实因果关系。 | 明星学者猝逝对同行产出的 DID 识别；基金资助评审分数截断处的 RDD 效应。 |
+> | **因果推断进路**<br>（Causal Approaches） | **准实验设计**<br>（[[Difference-in-Differences\|DID]] / [[Instrumental Variables\|工具变量]] (IV) / [[Regression Discontinuity Design\|RDD]]） | 利用数据情境中的外生随机性构建[[Counterfactual\|反事实]]对比，推断变量间的真实因果关系。 | 明星学者猝逝对同行产出的 DID 识别；基金资助评审分数截断处的 RDD 效应。 |
 > | **因果推断进路**<br>（Causal Approaches） | **实验与随机对照试验**<br>（Lab Experiments & [[Randomised Controlled Trials\|RCT]]） | 在高度可控环境或田野试点中实施随机分配，识别具体因果机制与干预成效。 | 实验室检验双盲评审消除性别偏见；在科技资助机构中试点部分随机化资助。 |
 
 ---

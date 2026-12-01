@@ -2,7 +2,6 @@
 title: Dynamic Assessment
 aliases:
   - 动态评估
-  - DA
   - 动态测验
   - 动态测评
   - Dynamic Testing

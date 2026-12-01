@@ -53,7 +53,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -270,8 +270,9 @@
       "ai-usage-float:显示或隐藏额度浮窗": false
     }
   },
-  "active": "c90584d69db85c71",
+  "active": "f97219e411bce2a5",
   "lastOpenFiles": [
+    "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18.md",
     "output/related-updates/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18-7205e460/batch-008/result.json",
     "output/related-updates/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18-7205e460/batch-007/result.json",
     "output/世界一流大学专业行政体系研究/~$点评与发言稿.docx",
@@ -284,7 +285,6 @@
     "output/related-updates/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18-7205e460/batch-016/prompt.md",
     "output/related-updates/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18-7205e460/batch-018/prompt.md",
     "output/related-updates/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18-7205e460/batch-018/batch-result.schema.json",
-    "output/related-updates/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18-7205e460/batch-017/batch-result.schema.json",
     "output/related-updates/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18-7205e460/batch-017/prompt.md",
     "output/related-updates/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18-7205e460/batch-014/prompt.md",
     "output/related-updates/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18-7205e460/batch-015/prompt.md",
@@ -302,7 +302,6 @@
     "output/related-updates/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18-7205e460/batch-002/prompt.md",
     "output/related-updates/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18-7205e460/batch-001/prompt.md",
     "wiki/theories/educational-philosophy/Critical Theory.md",
-    "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18.md",
     "wiki/concepts/research-methodology/Chain of Evidence.md",
     "wiki/concepts/curriculum/Concurrency of Learning.md",
     "wiki/methods/qualitative/Participatory Action Research.md",

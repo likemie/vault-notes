@@ -5,7 +5,6 @@ aliases:
   - 认知疆界
   - 认知领地
   - cognitive extent of science
-  - CE
 summary: "科学计量学与知识图谱分析中基于词汇与短语离散空间测度某一学科认知领地与概念多样性的量化方法；通过从学术出版物标题与摘要中提取独立概念短语，并依托希普斯定律（Heaps Law）或固定规模样本控制样本量偏误，评估学科知识边界的探索范围（Milojević, 2015; Hao et al., 2026）。"
 type: method
 method_type: quantitative
