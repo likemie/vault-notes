@@ -77,7 +77,7 @@ updated: 2026-12-01
 ---
 
 > [!feature] 核心要素
-> - **延续效应（Carry-over Effect）** 第一次干预的影响持续残留至第二次干预的测量时段（如先习得的记忆策略在后续策略测试中继续发挥作用），使后续条件的净效应难以独立剥离。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16|(Cohen et al., 2011, Ch. 16, pp. 325–326)]]
+> - **延续效应（Carry-over Effect）** 第一次干预的影响持续残留至第二次干预的测量时段（如先习得的记忆策略在后续策略测试中继续发挥作用），使后续条件的净效应难以独立剥离。
 > - **早期优势效应** 研究初期的干预因参与者更投入、专注且未疲劳而呈现更大效应，后期优势则随疲劳累积而衰减。
 > - **拉丁方排列的均衡逻辑** 在三条件重复测量中系统排列六种序列，使每种条件出现在每个位置的概率相等，从而使顺序效应在各条件间取得统计均衡；随机化排序亦可使用，但不保证序列完全平衡。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16|(Cohen et al., 2011, Ch. 16, pp. 325–326)]]
 > - **问卷中的首因效应与情境效应** 受访者倾向优先选择列表中靠前的选项，且网球与足球兴趣反转实验（Dillman et al., 2003, p. 6）表明早期选项权重更大；网络问卷中首因效应尤为突出，且先见题项或预先浏览的问题会构建思维定式影响作答。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch20|(Cohen et al., 2011, Ch. 20, pp. 122–124)]]
@@ -179,5 +179,4 @@ updated: 2026-12-01
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16|Cohen et al. (2011, Ch. 16)]] — 阐述[[Repeated Measures Design|重复测量设计]]中的延续效应、适用条件与六序列拉丁方排列均衡逻辑（pp. 325–326）。
-> - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch20|Cohen et al. (2011, Ch. 20)]] — 系统分析[[Questionnaire|问卷]]中的首因效应、情境效应、心理排序、矩阵回答定势及分支指令位置效应（pp. 122–124, 150–153, 163–166）。
+> - [[Argument_Cohen_Manion_Morrison_2011_Routledge|Cohen et al. (2011)]] — [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16|第 16 章]]论重复测量中的延续效应与拉丁方均衡（pp. 325–326）；[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch20|第 20 章]]论问卷首因效应、回答定势与题目排序（pp. 122–124, 150–153, 163–166）。
