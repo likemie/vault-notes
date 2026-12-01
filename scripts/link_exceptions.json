@@ -1984,5 +1984,17 @@
       "sentence": "约翰·哈蒂虽呈现价值中立的实证主义姿态，实则是凭借实证数据支撑规范诉求的实用主义改革教育学者，其短板在于仅简略勾勒了教育理论上层建构。",
       "target": "wiki/concepts/educational-philosophy/Pragmatic Paradigm.md"
     }
+  ],
+  "wiki/concepts/instruction-pedagogy/Three Basic Forms of Instruction.md": [
+    {
+      "sentence": "围绕个体学习起点与步调展开的差异化任务",
+      "target": "wiki/concepts/educational-philosophy/Alienation.md"
+    }
+  ],
+  "wiki/concepts/instruction-pedagogy/Peer-Supported Learning.md": [
+    {
+      "sentence": "**用途** 用于指导差异化课堂小组合作、课代表与小先生制度设计，并作为反思学校组织气候、评估新公共管理（NPM）绩效工资政策副作用的批判透镜。",
+      "target": "wiki/concepts/educational-philosophy/Alienation.md"
+    }
   ]
 }

@@ -59,7 +59,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-18
-updated: 2026-11-23
+updated: 2026-12-02
 ---
 
 ---
@@ -67,7 +67,7 @@ updated: 2026-11-23
 > [!def] Reform Pedagogy
 > **改革教育学（Reformpädagogik）** 指发端于 19 世纪末至 20 世纪初的欧洲德语区与北欧、并在 20 世纪 60 至 70 年代经历批判性复兴的一系列反权威主义与反注入灌输的教育理论与学校实验思潮；其核心在于拒斥将学生视作被动[[Received Knowledge|接收知识]]注入的“空容器”或“白板”，主张立足儿童的生活经验、自主探究意愿与民主交往潜能，通过问题导向学习、跨学科小组合作与自治学校实验，重构教育的社会解放功能与生命陶成价值。[[Argument_Larsen_2019_EducSci|(Larsen, 2019, p. 8)]]
 
-> [!concept-lens] 概念透镜
+> [!concept-lens|notitle] 概念透镜
 > - **含义** 指向欧陆现代教育史上以对抗传统死板学校（Old School）、国家官僚规训与漏斗灌输式教学为目标的民主革新流派。
 > - **用途** 帮助研究者透视以儿童为中心与问题导向探究的历史演进，审视[[Progressive Education|进步教育]]理念如何从反体制批判工具转变为被后工业资本主义治理吸纳的双重命运。
 > - **边界** 改革教育学深植于欧陆[[Geisteswissenschaften|精神科学]]教化传统（[[Bildung]]）与[[Critical Theory|批判理论]]，不同于单纯追求工业效率、测试技能或心理主义分流的功利性教学调整。
@@ -158,6 +158,7 @@ updated: 2026-11-23
 > >
 > > - **[[Argument_Terhart_2014_HolyGrail|Terhart (2014)]]** 指出德国改革教育学传统偏向将“学习”视为儿童自主发现过程，但实证研究与元分析数据表明，缺少教师结构化指导与即时反馈的纯粹发现学习收效有限，倡导重构兼顾直接教学与自主探究的教学论平衡。[[Argument_Terhart_2014_HolyGrail|(Terhart, 2014, pp. 20–21)]]
 > > - **[[Argument_Larsen_2019_EducSci|Larsen (2019)]]** 强调改革教育学发端于对威权灌输式教学的批判，其核心价值在于培育反思性民主公民与自决权，警惕将教学矮化为追求标准化测验产出的技术主义管控。[[Argument_Larsen_2019_EducSci|(Larsen, 2019, p. 8)]]
+> > - **[[Argument_Meyer_2014_InterpretingData|Meyer (2014)]]** 指出哈蒂的六大路标与八项心智框架实际呼应欧洲改革教育学传统，反驳学校管理层借所谓保守结论压制教学法改革实验的做法，并援引比勒费尔德实验学校、海伦·朗格学校与温特胡德改革学校的长期评估证明三分均等可行。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, pp. 117–119, 125)]]
 
 ---
 
@@ -174,9 +175,11 @@ updated: 2026-11-23
 > | [[John Dewey]] | 人物 | 实用主义哲学家，其“做中学”与民主教育理念被欧陆改革教育学广泛汲取。 |
 > | [[Wolfgang Klafki]] | 人物 | 德国批判建设性教学论代表，其范例教学思想深度融合了改革教育学的问题探究理念。 |
 > | [[Ewald Terhart]] | 人物 | 教学论学者，系统梳理并评析了德语区改革教育学在可见的学习冲击下的争鸣与调适。[[Argument_Terhart_2014_HolyGrail\|(Terhart, 2014, pp. 20–21)]] |
+> | [[Hilbert Meyer]] | 人物 | 一般教学论学者，指出哈蒂理念呼应欧洲改革教育学传统，以德国三所改革校评估回应反改革误用（[[Argument_Meyer_2014_InterpretingData\|Meyer, 2014, pp. 117–119, 125]]）。 |
 
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Larsen_2019_EducSci|Larsen (2019)]] — 考证丹麦教育语境中改革教育学的批判复兴与后续被新自由主义学习化治理吸纳的演变脉络。
 > - [[Argument_Terhart_2014_HolyGrail|Terhart (2014)]] — 评析可见的学习对德语区改革教育学自主建构神话的冲击，论证教师直接干预与自主探究的辩证关系。
+> - [[Argument_Meyer_2014_InterpretingData|Meyer (2014)]] — 反驳校方借哈蒂数据阻止教学法改革实验，并以三所德国改革学校长期评估论证基本形式三分均等可行（pp. 117–119, 125）。

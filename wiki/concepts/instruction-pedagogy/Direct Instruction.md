@@ -179,13 +179,16 @@ updated: 2026-12-02
 > **教师作为“激活者”的极高[[Effect Size\|效应量]]** 在可见学习综合体系中，直接教学的合并效应量达 $d = 0.59$（远超 $d = 0.40$ 的发展[[Zone of Desired Effects|铰接点]]），显著高于教师仅充当促进者（Facilitator，如非指导性[[Discovery Learning\|发现学习]] $d = 0.17$）的模式。这表明由教师主动设定目标、清晰示范并监控掌握进度的结构化行为具有强力实证支持。[[Argument_Terhart_2011_JCS\|(Terhart, 2011, p. 433)]]; [[Argument_Zhao_2017_JEC\|(Zhao, 2017, p. 7)]]
 
 > [!claim] [[Olaf Köller|Köller, O.]]
-> **目标透明与结构化引导对直接教学污名化的澄清** 奥拉夫·克勒指出，直接教学常因被误解为死板灌输而遭受不公正的贬损。二阶元分析证实直接教学具备卓越的促学效能（ = 0.59$），其核心特征在于教师主导的结构化清晰性：教师在教学单元开始时明确学习目标并向学生充分透明化；在课堂中主动讲解核心内容，示范问题解决思路，全程敏锐监控学生的理解进展，并在课程结尾系统总结核心成果。直接教学构成了维系有效班级管理与支撑深层认知激活的关键引导机制。[[Argument_Koller_2014_WhatWorks|(Köller, 2014, pp. 34–35)]]
+> **目标透明与结构化引导对直接教学污名化的澄清** 奥拉夫·克勒指出，直接教学常因被误解为死板灌输而遭受不公正的贬损。二阶元分析证实直接教学具备卓越的促学效能（$d = 0.59$），其核心特征在于教师主导的结构化清晰性：教师在教学单元开始时明确学习目标并向学生充分透明化；在课堂中主动讲解核心内容，示范问题解决思路，全程敏锐监控学生的理解进展，并在课程结尾系统总结核心成果。直接教学构成了维系有效班级管理与支撑深层认知激活的关键引导机制。[[Argument_Koller_2014_WhatWorks|(Köller, 2014, pp. 34–35)]]
 
 > [!claim] Sweller, J., & Kirschner, P. A.
 > **[[Cognitive Load Theory\|认知负荷理论]]对显性直接指导的辩护** 初学者在面对新领域时缺乏长时记忆中的知识图式（Schemata）。若采用未加指导的自由探索，有限的工作记忆会瞬间被盲目搜寻的外在负荷挤爆；直接教学通过“专家示范 + 样例解析 + 指导练习”，将外部认知负荷降至最低，使认知资源完全聚焦于图式建构与技能自动化。[[Argument_DeJong_2023_ERR\|(De Jong et al., 2023, pp. 1–2)]]
 
 > [!claim] [[Argument_Hogan_2013_ROE|Hogan et al. (2013)]]; [[Argument_Deng_2016_CE|Deng and Gopinathan (2016)]]
 > **高绩效系统中的主干规程与因果中介中枢** 新加坡中学课堂大规模实证表明，直接教学由示范、复习、新内容结构化、提问和反馈五项行为构成，在数学与英语课中均保持高频实施（均分 3.67 与 3.61）；结构方程模型证实直接教学是连接传统讲授与高阶[[Teaching for Understanding|理解性教学]]的必要中介中枢（相关度 .68 至 .75），构成了维系高水平学术成就的基石规程。[[Argument_Hogan_2013_ROE|(Hogan et al., 2013, pp. 69–73, 90–93)]]; [[Argument_Deng_2016_CE|(Deng & Gopinathan, 2016, pp. 458–460)]]
+
+> [!claim] [[Hilbert Meyer|Meyer, H.]]
+> **师资训练潜能开发、均等格局与六项深层脚手架** [[Hilbert Meyer|希尔伯特·迈耶]]（Hilbert Meyer）指出，直接教学很大程度上由传统讲授构成，而讲授长期占据各国教师教育训练的核心地位，因此其教学法与方法论潜能得到了相对充分的发挥。迈耶明确反驳将哈蒂数据误读为传统讲授教学（Frontalunterricht）全面优于开放式教学的媒体简化论（如 Feiten, 2010），重申直接教学应与[[Cooperative Learning|合作学习]]及[[Individualised Instruction|个别化教学]]共同构成[[Three Basic Forms of Instruction|教学三种基本形式]]的三分均等格局（Drittelparität，“混交林胜过单一林”），并在课堂落地时配套六项深层[[Scaffolding|脚手架]]：由教师明晰呈现贯穿全课的逻辑主线与过程结构（roter Faden）、持续性的[[Formative Assessment|形成性评价]]、赋予意义建构功能的小组或全班学生讨论、师生共同反思学习过程的元教学（Meta-Unterricht）、定位于学生能力上限的挑战性学习目标，以及差异化布置的[[Homework|家庭作业]]。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, pp. 117, 120, 124–127)]]
 
 ---
 
@@ -241,7 +244,7 @@ updated: 2026-12-02
 > [!contrast-table] 所有命题归纳
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
-> | **认知负荷与技能精熟** | 小步子示范与指导练习优化认知负荷，基础知识与程序技能效应量显著（$d \approx 0.59$） | 基础教育入门、数学计算、语法规则、技能补救 | Rosenshine (1986); [[John Sweller\|Sweller (2006)]]; [[John Hattie\|Hattie (2009)]]; [[Argument_Deng_2016_CE\|Deng and Gopinathan (2016)]] |
+> | **认知负荷与技能精熟** | 小步子示范与指导练习优化认知负荷，在师资训练中潜能开发较充分，需配套深层脚手架且基础知识与程序技能效应量显著（$d \approx 0.59$） | 基础教育入门、数学计算、语法规则、技能补救 | Rosenshine (1986); [[John Sweller\|Sweller (2006)]]; [[John Hattie\|Hattie (2009)]]; [[Argument_Meyer_2014_InterpretingData\|Meyer (2014)]]; [[Argument_Deng_2016_CE\|Deng and Gopinathan (2016)]] |
 > | **高阶思维工具箱定位** | 显性直接传授思维准则是高阶思维形成的重要基石，但须与情境探究融合成混合模式 | 批判性思维课程、创造力培训、跨学科综合探究 | [[Argument_Abrami_2015_RER\|Abrami et al. (2015)]]; [[Argument_Park_2026_TSC\|Park et al. (2026)]] |
 > | **教育副作用与生态代价** | 长期依赖高控制直接教学可能压制学生的创造性探索、好奇心与自我调节能力 | 教学政策评估、全人发展与长周期教育追踪 | [[Argument_Zhao_2017_JEC\|Zhao (2017)]]; [[Argument_Terhart_2011_JCS\|Terhart (2011)]] |
 > | **时序协同与长效保持** | 单一直接教学长效迁移受限，与探究实践前后衔接（如生产性失败与即时支架）方能实现深层概念内化 | 科学概念转变、延迟学业保持与跨情境迁移 | [[Argument_DeJong_2023_ERR\|De Jong et al. (2023)]]; [[Deanna Kuhn\|Dean & Kuhn (2007)]] |
@@ -260,7 +263,7 @@ updated: 2026-12-02
 
 ---
 
-> [!debates] 学术争议
+> [!debates|notitle] 学术争议
 >
 > > [!axis] 主动激活（Activator） vs 自主建构与探究（Facilitator）
 > > 争论课堂究竟应当以教师清晰示范与高结构推进为主，还是以学生自主探索[[Wicked Problem|劣构问题]]为主。
@@ -285,7 +288,7 @@ updated: 2026-12-02
 > > - **宏观粗放排序派（Hattie, 2009）** 将直接教学（$d = 0.59$）与所有教学微观技术排在同一线性座次表上，宣扬跨情境普适效能。
 > > - **范畴区分与组合派（[[Argument_Wecker_2016_ZfE|Wecker et al., 2016]]）** 指出直接教学是贯穿整学年的综合模式，微观实验无法线性外推，二者时间尺度与对照基线完全不可比；教学决策的精髓在于探索直接教学与分布式练习的最优组合（德甲联赛隐喻，p. 34）。
 
-> [!warning] 适用局限
+> [!warning|limits] 适用局限
 > - **[[Procedural Skill\|程序性技能]]适用，发散性探究受限** 在良构知识、计算规则与初学者入门阶段效能极高，但在艺术创作、哲学思辨与[[Open-Mindedness|开放性]]科研探究中边际收益递减。
 > - **不可孤立用于[[Higher-Order Thinking Skills\|高阶思维]]** [[Critical Thinking\|批判性思维]]与高阶[[Problem Solving\|问题解决]]必须依赖显性教学 + 学科探究 + 对话导师的混合模式方能实现跨情境迁移。
 > - **长效保持脆弱** 若缺乏情境化实践与探究演练，直接讲授习得的规则在长周期[[Pre-test and Post-test\|后测]]中容易发生严重衰减。
@@ -347,9 +350,11 @@ updated: 2026-12-02
 > | [[Academic Achievement]] | 概念 | 直接讲授与应试操练对标准化纸笔测验学业成就具有最稳健的预测效力。 |
 > | [[Inquiry-Based Learning]] | 概念 | 与直接教学构成互补的时序关系，二者结合保障长效保持与概念内化。 |
 > | [[Critical Thinking]] | 概念 | 显性直接指导与学科探究相结合的混合模式最能促进批判性思维。 |
+> | [[Three Basic Forms of Instruction]] | 概念 | 迈耶将直接教学与合作学习、个别化教学并列为须保持三分均等格局的教学三大支柱。 |
 > | [[Cognitive Load Theory]] | 理论 | 为直接教学提供认知科学机理解释，强调降低初学者工作记忆负荷。 |
 > | [[John Hattie]] | 人物 | 在可见学习综合中确立直接教学的高效应量（$d = 0.59$）与激活者地位。 |
 > | [[Ewald Terhart]] | 人物 | 评析可见学习中直接教学（$d = 0.59$）与促进者低效模式差异的德国学者。 |
+> | [[Hilbert Meyer]] | 人物 | 反对借直接教学复辟传统满堂灌，主张在三种基本形式均等格局中配套六项深层脚手架（[[Argument_Meyer_2014_InterpretingData\|Meyer, 2014]]）。 |
 
 ---
 

@@ -193,7 +193,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-06-13
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 > [!def] Positivism
@@ -329,6 +329,9 @@ updated: 2026-12-01
 > [!claim] [[Klaus Nielsen\|Nielsen, K.]] & Klitmøller, J.
 > **非理论化统计修辞与[[Technical Rationality|技术理性]]实证还原** 尼尔森与克利特默勒指出，当代以《[[Visible Learning\|可见的学习]]》为代表的循证巨制是 19 世纪实证主义在当代的典型表现。[[John Hattie|哈蒂]]自称纯粹统计测量专家，声明不持[[Theoretical Standpoint|理论立场]]（[[Argument_Knudsen_2017_NordSTEP|Knudsen, 2017]]），企图以此宣称经验数字具有未经理论中介的客观性；然而正如舍恩（Schön, 1983, p. 31）所揭示的，[[Technical Rationality\|技术理性]]构成了实证主义的直接遗产。这种实证主义进路将教学比附为工程材料分析与医学病理诊断，在抽离社会历史文化脉络的同时，隐蔽地将行为主义刺激—反应—纠错逻辑固化为通用规程，削弱了学习者的[[Intentionality|意向性]]与主体间交往，导致了经验层面的[[Construct|构念]]混淆与阶级盲偏误。[[Argument_Nielsen_2021_NordPsych\|(Nielsen & Klitmøller, 2021a, pp. 3–5, 13–15)]]
 
+> [!claim] [[Hilbert Meyer|Meyer, H.]]
+> **实证主义表面姿态与隐含规范诉求之间的张力** [[Hilbert Meyer|希尔伯特·迈耶]]（Hilbert Meyer）在剖析《[[Visible Learning|可见的学习]]》时指出，哈蒂表面上呈现出严守[[Value Neutrality|价值中立]]的实证主义学者形象，在演讲中以“I like to count”自况；然而这种纯经验表象掩盖了其文本实际依赖的规范性导向，即便面对二十余年统计汇总的数据巨著，也无法脱离规范立场而写成，其六大路标与八项心智框架正与欧洲改革教学论的发展方向趋同。迈耶据此主张，从实然经验汇总走向课堂规范指导，必须依托明确的一般教学论论证框架补齐其教育理论上层建构的短板。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, pp. 117–118, 121)]]
+
 > [!claim] [[Argument_Campbell_2026_JPCC|Campbell et al. (2026)]]
 > **超国家[[Output-Oriented Governance|循证治理]]中的绝对客观性神话与实证主义采购清单批判** 坎贝尔等（[[Argument_Campbell_2026_JPCC|Campbell et al., 2026]]）基于对[[World Bank|世界银行]]、[[OECD|经合组织]]与全球教育证据顾问小组（[[Global Education Evidence Advisory Panel]], GEEAP）政策文本的解构指出，当代跨国治理深陷将证据视作价值中立输入的实证主义假定中；GEEAP 宣称其建议完全基于实证证据且免于任何利益干预，凭借成本效益比率将干预划分为“[[Smart Buys|智能购买]]”（Smart Buys）等投资等级。这种实证主义取向剥离了政策落地所需的制度情境与文化土壤，将复杂的教育变革降格为去情境化的商品采购清单，并通过技术中立修辞掩盖了[[Epistemic Inequality|认识论不平等]]与权力博弈。[[Argument_Campbell_2026_JPCC|(Campbell et al., 2026, pp. 341, 346–348)]]
 
@@ -365,7 +368,7 @@ updated: 2026-12-01
 > | **经典实证统一法则** | 自然与社会探究方法论统一与产出同构，追求跨情境客观普遍规律 | 实证哲学发轫、社会物理学与量化测量规范确立 | Comte; Giddens; Oldroyd |
 > | **启蒙准实证伦理导向** | 经验事实分类归属于欧陆二级精神科学，全面服务于全人教化与社会改良 | 19 世纪初现代主义比较教育发轫期 | Jullien; Kaloyannaki & Kazamias; Palmer |
 > | **学科科学化范式围剿** | 以前科学和主观神秘为由贬斥历史学派，确立可[[Operationalization\|操作化]]假设检验与未来预测力标尺 | 20 世纪 60 年代比较教育学科范式转型与实证主义鼎盛期 | Noah & Eckstein; Holmes; Epstein; Anderson & Foster; Mattheou; Kazamias |
-> | **技术异化与主体遮蔽** | 揭示去情境客观性与价值中立导致科学主义异化、工具理性极权并抽空教育交往本体 | 批判理论、存在主义哲学与当代[[Critique of Evidence-Based Education\|循证教育批判]] | Brügelmann; Habermas; Horkheimer; Kierkegaard; Skourdoumbis & Rowe; Nielsen & Klitmøller; [[Argument_Campbell_2026_JPCC\|Campbell et al. (2026)]] |
+> | **技术异化与主体遮蔽** | 揭示去情境客观性与价值中立导致科学主义异化、工具理性极权并抽空教育交往本体 | 批判理论、存在主义哲学与当代[[Critique of Evidence-Based Education\|循证教育批判]] | Brügelmann; Habermas; Horkheimer; Kierkegaard; Skourdoumbis & Rowe; Nielsen & Klitmøller; [[Argument_Campbell_2026_JPCC\|Campbell et al. (2026)]]; [[Argument_Meyer_2014_InterpretingData\|Meyer (2014)]] |
 > | **政治规划合法化借口** | 实证量化垄断根源于充当国家五年计划与技术官僚的政治借口（alibi），并在危机后向多元范式演进 | 战后教育扩张、跨国政策规划与全球治理制度化分析 | Mattheou; Husén; Cowen; Carnoy; Kazamias |
 > | **唯方法论历史健忘症** | 唯方法论主义放逐历史分析导致学科历史研究跌破5%并诱发历史健忘症，呼唤历史与科学的综合 | 学科元研究计量、知识社会学与历史维度批判反思 | Rust; Larsen; Kazamias |
 
@@ -389,7 +392,7 @@ updated: 2026-12-01
 
 ---
 
-> [!debates] 学术争议
+> [!debates|notitle] 学术争议
 > 
 > > [!axis] 自然主义[[Determinism\|因果决定论]] vs 人类行动主体的自我诠释
 > > 争论焦点在于：人类社会是否存在与自然界相同的客观规律？研究者能否采取冷漠的外部客观测视？
@@ -479,6 +482,7 @@ updated: 2026-12-01
 > - [[Argument_Sandoval_2005_SE\|Sandoval (2005)]] — 揭示中小学科学教育深受教条实证主义影响，呼吁突破[[Formal Epistemology|形式认识论]]转向[[Practical Epistemology|实践认识论]]。
 > - [[Argument_Skourdoumbis_2024_AER\|Skourdoumbis and Rowe (2024)]] — 剖析当代[[Evidence-Based Education|循证教育]]狂热标榜的实证主义科学[[Discourse|话语]]，揭示将教学质量简化为[[Meta-analysis|元分析]][[Effect Size|效应量]]对微观教学[[Ontology|本体论]]的抽空。
 > - [[Argument_Brugelmann_2014_LocalPractice|Brügelmann (2014, pp. 38–41, 46)]] — 解构循证教育中新实证主义对通用因果律与宏观平均数的迷信，提出课程不确定性原理与平均数陷阱，阐明微观实践生态异质性对实证主义输入-输出决定论模型的解构。
+> - [[Argument_Meyer_2014_InterpretingData|Meyer (2014, pp. 117–118, 121)]] — 揭示哈蒂严守价值中立的实证主义表象下隐含的规范教育导向，指出实然统计汇总无法替代教育理论上层建构。
 > - [[Argument_Nielsen_2021_IRTP|Nielsen and Klitmøller (2021b)]] — 运用舍恩与[[Jürgen Habermas|哈贝马斯]]的[[Critical Theory|批判理论]]，解构[[John Hattie|约翰·哈蒂]]《[[Visible Learning|可见的学习]]》背后的实证主义与“无意识理论”预设，揭示其实证手段-目的控制回路如何将教学异化为流水线，并充当现代国家规避教育[[Legitimation Crisis|合法化危机]]的技术工具（pp. 79–83, 86–89）。
 > - [[Argument_Nielsen_2021_NordPsych|Nielsen and Klitmøller (2021a)]] — 结合舍恩[[Technical Rationality|技术理性]]批判，细读哈蒂《可见的学习》反馈效应元分析底层数据，揭示其实证主义非理论化修辞掩盖下的行为主义预设、[[Construct|构念]]混淆与[[Neo-Taylorism|新泰勒主义]]规训本质（pp. 3–15）。
 > - [[Argument_Eisenhart_Towne_2003_ER|Eisenhart and Towne (2003)]] — 系统考证 2000–2003 年美国联邦立法中法定实证主义与后实证科学原则的历史争鸣。

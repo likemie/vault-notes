@@ -91,9 +91,11 @@ updated: 2026-12-02
 >
 > *That might have been the starting point of a [[Discourse]] about the substance of education and teaching, but Hattie does not follow this possible line of thought. So one wonders: Where is the beef? In the chapter on “curriculum” one would expect more information about the substance, the content of school learning. However, again nothing can be found there... The question of content, the question of the pedagogical significance of subjects, reflections about problems, and possibilities of legitimizing curricular decisions (Why include this—why exclude that?) are completely ignored.*
 
----
+> [!boundary]- 概念边界与关联
+> - **与[[Phenomenon-Based Learning|现象本位学习]]（Phenomenon-Based Learning, PhBL）的关联** 教学论是深厚的课程与教学理论传统，而现象本位学习是一种具体的跨学科教学取向。德国教育学家[[Wolfgang Klafki|沃尔夫冈·克拉夫基]]（Wolfgang Klafki）提出的[[Epochal Key Problems|时代关键问题]]（Epochal key problems）为现象本位学习选择教学现象与设计跨学科对话提供了核心理论支撑。[[Argument_Schaffar_2024_CogentEdu|Schaffar & Wolff, 2024, pp. 6–7]]
+> - **有别于能力本位课程** 教学论关注知识的选择价值、人性的教化目的与开放未来；而[[Neoliberalism|新自由主义]]主导的能力本位课程若被可测量指标主导，容易导致知识与技能的原子化碎片拆散，损害学科的深层逻辑。[[Argument_Schaffar_2024_CogentEdu|Schaffar & Wolff, 2024, pp. 5, 10]]
 
-教学论史中存在着关于知识控制与[[Knowledge Production|知识生成]]的关键区分。
+---
 
 > [!contrast-table] 教学取向辨析
 > | 维度 | [[Disciplina and Doctrina\|规训]]（disciplina，规训式教学） | 生成（doctrina，生成式教学） |
@@ -109,10 +111,6 @@ updated: 2026-12-02
 > | **内容定位** | 形式教学论与实质教学论统一，反思学科知识的教育学意义与正当性 | 侧重形式化认知加工与通用学习策略，学科具体内容被[[Epoché\|悬置]]或仅作背景[[Variable\|变量]] |
 > | **教师角色** | 依据学科特性与学生境遇进行审慎课程转化的[[Professional Judgment\|专业判断]]者 | 依据[[Effect Size\|效应量]]基准进行目标定向监控与认知激活的实施者 |
 > | **未来取向** | 拥抱非预设与不可完全预测的开放生长空间 | 预设量化绩效门槛（如 $d > 0.40$），通过数据反馈控制教学产出 |
-
-> [!boundary]- 概念边界与关联
-> - **与[[Phenomenon-Based Learning|现象本位学习]]（Phenomenon-Based Learning, PhBL）的关联** 教学论是深厚的课程与教学理论传统，而现象本位学习是一种具体的跨学科教学取向。德国教育学家[[Wolfgang Klafki|沃尔夫冈·克拉夫基]]（Wolfgang Klafki）提出的[[Epochal Key Problems|时代关键问题]]（Epochal key problems）为现象本位学习选择教学现象与设计跨学科对话提供了核心理论支撑。[[Argument_Schaffar_2024_CogentEdu|Schaffar & Wolff, 2024, pp. 6–7]]
-> - **有别于能力本位课程** 教学论关注知识的选择价值、人性的教化目的与开放未来；而[[Neoliberalism|新自由主义]]主导的能力本位课程若被可测量指标主导，容易导致知识与技能的原子化碎片拆散，损害学科的深层逻辑。[[Argument_Schaffar_2024_CogentEdu|Schaffar & Wolff, 2024, pp. 5, 10]]
 
 ---
 
@@ -166,7 +164,7 @@ updated: 2026-12-02
 > **一般教学论的四层知识整合与循证教学论的方面局限** 汉斯-约阿希姆·冯·奥尔贝格（[[Hans-Joachim von Olberg]]）将教学论界定为研究“教的条件下的学习”的多层级知识形态。对照弗里德里希·W. 克朗（Friedrich W. Kron）2008 年的教学论五级范围谱系，以[[John Hattie|约翰·哈蒂]]（John Hattie）、罗伯特·J. 马扎诺（[[Robert Marzano|Robert J. Marzano]]）与[[Geoff Petty|杰夫·佩蒂]]（Geoff Petty）为代表的[[Evidence-Based Teaching|循证教学]]仅对应“学习过程调控理论”与“心理教学理论应用”两个较窄层级，且在目标论证、学校制度情境及课程内容关联上存在结构缺口，因此只构成一种单向度的方面教学论（Aspekt-Didaktik）。健全的专业教学要求教师在职业成长中将日常知识（Alltagswissen）、职业规则知识（Berufswissen）与系统科学知识（Wissenschaftliches Wissen）整合为专业知识（Professionswissen）。[[Argument_VonOlberg_2014_GeneralDidactics|(von Olberg, 2014, pp. 51, 61–65)]]
 
 > [!claim] [[Hilbert Meyer|Meyer, H.]]
-> **以教育理论论证脉络与反思性实践重塑实证数据的教学论归属** 希尔伯特·迈耶（[[Hilbert Meyer]]）指出，哈蒂作为“收集者”汇总了 150 余项教学变量却缺少教育理论（bildungstheoretisch）上层建构，无法从实证测得的现状（Sein）直接推导出规范性的教学应然（Sollen）。要将实证发现转化为课堂行动，必须引入德语一般教学论作为“反思性实践”（Westbury et al., 2000）的传统资源，包括借助[[Wolfgang Klafki|克拉夫基]] 1959 年的教学分析（Didaktische Analyse）追问内容结构、范例意义与当下及未来关切，并借鉴卡特曼（Ulrich Kattmann）团队的教育重构模型（Modell der Didaktischen Rekonstruktion；Duit et al., 2012），通过受方法控制的建设性解释实现从实证分析向实践指引的转化。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, pp. 117–118, 121, 128)]]
+> **以教育理论论证脉络与反思性实践重塑实证数据的教学论归属** 希尔伯特·迈耶（[[Hilbert Meyer]]）指出，哈蒂作为“收集者”汇总了 150 余项教学变量却缺少教育理论（bildungstheoretisch）上层建构，无法从实证测得的现状（Sein）直接推导出规范性的教学应然（Sollen）。要将实证发现转化为课堂行动，必须引入德语一般教学论作为“反思性实践”（Westbury et al., 2000）的传统资源，包括借助[[Wolfgang Klafki|克拉夫基]] 1959 年的教学分析（Didaktische Analyse）追问内容结构、范例意义与当下及未来关切，借鉴卡特曼（Ulrich Kattmann）团队的教育重构模型（Modell der Didaktischen Rekonstruktion；Duit et al., 2012）通过受方法控制的建设性解释转化实证结论，并依托一般教学论补齐民主教育与师生关系方面的理论空白。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, pp. 117–118, 121, 128)]]
 
 ---
 
@@ -204,7 +202,10 @@ updated: 2026-12-02
 > > 教学论若被简化为国家课程意识形态的传递工具，其设计的知识结构易流于精英保守主义，削弱其本应具备的个体解放与自我实现功能。
 >
 > > [!axis] 实质教学论反思与形式化效能技术主义之争
-> > 实证效能主义倾向于将教学提炼为通用的教学法程序与标准化[[Effect Size|效应量]]指标。[[Ewald Terhart|特哈特]]（[[Argument_Terhart_2011_JCS|Terhart, 2011]]）等学者指出，这种取向将教学论完全还原为形式化认知加工，[[Epoché|悬置]]了课程内容的教育学意义与正当性反思；健全的教学理论必须在关注教学方法的同时，坚守对教什么与为何教的实质教学论追问。[[Argument_Terhart_2011_JCS|(Terhart, 2011, pp. 430–431)]] 特哈特（[[Argument_Terhart_2014_HolyGrail|Terhart, 2014]]）进一步指出，实证教学研究的过程-结果范式陷入了“路灯效应”，排斥了非量化的育人核心价值；澄清建构主义本质是认知理论而非教学模式，教学论框架下的有效教学要求教师进行积极直接的显性干预与双向透视转换，而非放任式自主探索。
+> > 实证效能主义倾向于将教学提炼为通用的教学法程序与标准化[[Effect Size|效应量]]指标，教学论学者围绕教什么、为何教与如何保持育人完整性的正当性反思作出回应。
+> >
+> > - **[[Argument_Terhart_2011_JCS|Terhart (2011)]] / [[Argument_Terhart_2014_HolyGrail|Terhart (2014)]]** 指出该取向将教学论还原为形式化认知加工，悬置了课程内容的教育学意义与正当性反思；过程-结果范式陷入“路灯效应”，排斥了非量化的育人核心价值，而有效教学要求教师进行积极直接的显性干预与双向透视转换。[[Argument_Terhart_2011_JCS|(Terhart, 2011, pp. 430–431)]]
+> > - **[[Argument_Meyer_2014_InterpretingData|Meyer (2014)]]** 认为《可见的学习》在教学分析（内容结构、范例与当下未来关联）、教育重构模型与民主教育及师生关系上留有空白，须借一般教学论补齐上层论证。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, p. 128)]]
 >
 > > [!axis] 教学法自由与能力本位测评的治理冲突
 > > 新自由主义教育治理试图通过标准化测试与通用能力指标加强对学校教学的产出控制。教学论学者指出，这种模式将测试绩效的全部重压转嫁给基层教师，强行将内容与意义绑定为单一答案，在制度上严重挤压了教师的教学法自由与克制型教学空间。[[Argument_Hopmann_2007_EERJ|(Hopmann, 2007, pp. 119–120)]]

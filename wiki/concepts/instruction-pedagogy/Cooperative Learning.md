@@ -188,6 +188,9 @@ updated: 2026-11-28
 > [!claim] Kremers, T.
 > **渐进过程建构、课堂双平衡管理与教师养成周期** 克雷默斯（Thomas Kremers）强调，合作学习具有明显的过程性特征，须遵循深度独立学习—同伴配对交流—复杂小组协作的阶梯逐步培育学生能力，并将教师长期专业发展视为前提（Johnson et al., 2005 认为培养一名胜任合作学习的教师需要三年时间）。在课堂实施中，教师一方面需通过紧凑而切合实际的时间限制与高主导性（hohe Dominanz）、高合作性（hohe Kooperation）并重的[[Classroom Management|课堂管理]]护航互动秩序，另一方面须防止将合作学习拆解为脱离心理学五大原则的零散方法库拼凑（Methodensteinbruch），否则会直接拉低课堂教学成效。[[Argument_Kremers_2014_CooperativeLearning|(Kremers, 2014, pp. 80–81, 84, 86–87)]]
 
+> [!claim] [[Hilbert Meyer|Meyer, H.]]
+> **三种基本形式三分均等定位与六项合作脚手架** [[Hilbert Meyer|希尔伯特·迈耶]]（Hilbert Meyer）将合作学习确立为[[Three Basic Forms of Instruction|教学三种基本形式]]的核心支柱之一，主张在长期学校发展中促使合作学习与[[Direct Instruction|直接教学]]、[[Individualised Instruction|个别化教学]]达成三分均等（Drittelparität），并以“混交林胜过单一林”阐明三种形态协同育人的原则。为避免表层分组流于形式，课堂实施须配套六项专属深层[[Scaffolding|脚手架]]：团队协作能力专项训练、学生自主计划能力训练、定期阶段性反思（追问学习进度与后续方向）、由学生轮流承担教学任务的[[Reciprocal Teaching|互惠教学]]（reziprokes Lernen）、面向全班及校园公众的成果展示，以及过程性[[Learning Portfolio|学习档案袋]]作业。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, pp. 125–127)]]
+
 ---
 
 > [!contrast-table] 所有命题归纳
@@ -196,7 +199,7 @@ updated: 2026-11-28
 > | **多维学习成效协同** | 合作学习在学业成就、高阶思维与情感行为上均具中等程度显著促进效应，高阶思维提升最为突出。 | 全学段教学干预设计与多维课程评价体系 | [[Argument_Gungor_2026_CP\|Güngör et al. (2026)]]; Slavin (2014); Johnson and Johnson (2009) |
 > | **技术与学科调节分化** | CIRC 与[[Group Investigation\|小组调查法]]效应更强；语言与科学学科成效突出，体育学科需专门重构教学设计。 | 学科针对性合作教学策略选型与教师培训 | [[Argument_Gungor_2026_CP\|Güngör et al. (2026)]]; Çapar & Tarım (2015); Kyndt et al. (2013) |
 > | **生态情境效度优势** | 准实验设计更能捕捉真实课堂社会互动的长期增益，人工实验室设计易造成效应低估。 | [[Evidence-Based Teaching\|循证教学]]研究的方法学评估与生态效度权衡 | [[Argument_Gungor_2026_CP\|Güngör et al. (2026)]]; Rogers & Révész (2019); Stanczak et al. (2022) |
-> | **专业素养实施保障** | 形式主义分组无法激活互赖机制，教师理论素养与五大要素规范落实是成败关键。 | 教师在职培训课程设计与课堂教学质量监控 | [[Argument_Gungor_2026_CP\|Güngör et al. (2026)]]; Morgan (2019); Legrain et al. (2019) |
+> | **专业素养实施保障** | 形式主义分组无法激活互赖机制，教师理论素养、五大要素规范及三分均等下六项深层脚手架的落实决定成效。 | 教师在职培训课程设计与课堂教学质量监控 | [[Argument_Gungor_2026_CP\|Güngör et al. (2026)]]; [[Argument_Meyer_2014_InterpretingData\|Meyer (2014)]]; Morgan (2019); Legrain et al. (2019) |
 
 ---
 
@@ -348,7 +351,9 @@ updated: 2026-11-28
 > | [[Placemat]] | 概念 | 微策略：以纸面外围独立区与中央共识区落实思考—配对—分享沟通结构。 |
 > | [[Collaborative Learning]] | 概念 | 概念对照：区分教师控制任务与责任的合作学习与去中心化的协作学习。 |
 > | [[Cooperative, Competitive and Individualistic Learning]] | 概念 | 目标结构分类：与竞争式及个体式学习共同构成 Johnson and Johnson 界定的三类合法学习取向。 |
+> | [[Three Basic Forms of Instruction]] | 概念 | 教学基本形式架构：合作学习应与直接教学、个别化教学保持三分均等并互补协同。 |
 > | [[Robert Slavin]] | 人物 | 创立学生团队学习项目并研发 STAD、CIRC 等系统化技术的代表学者。 |
+> | [[Hilbert Meyer]] | 人物 | 确立合作学习的教学基本形式地位并拟定团队训练、互惠教学等六项深层脚手架（[[Argument_Meyer_2014_InterpretingData\|Meyer, 2014]]）。 |
 
 ---
 
@@ -356,4 +361,5 @@ updated: 2026-11-28
 > - [[Argument_Gungor_2026_CP\|Güngör et al. (2026)]] — 综合 15 项[[Meta-analysis\|元分析]]的[[Meta-meta-analysis\|二阶元分析]]显示合作学习对[[Academic Achievement\|学业成就]]（0.71）、[[Higher-Order Thinking Skills\|高阶思维]]（0.76）与情感（0.51）均有效，[[Jigsaw\|拼图法]]等技术与学科具调节作用。
 > - [[Argument_Koller_2014_WhatWorks\|Köller (2014)]] — 结合德语区实证教育研究审读可见学习，报告合作学习总体效应量 $d = 0.41$，指出互惠教学（$d = 0.74$）为其高效能代表形态，并将其归入教学质量三大基准维度中的认知激活维度（pp. 31, 35）。
 > - [[Argument_Kremers_2014_CooperativeLearning|Kremers (2014)]] — 评估[[John Hattie|哈蒂]]研究中合作学习的显性效应量（$d = 0.41$–$0.59$）与隐性因子束作用，驳斥传统讲授复辟并重申五大心理学要素（pp. 78–88）。
+> - [[Argument_Meyer_2014_InterpretingData|Meyer (2014, pp. 125–127)]] — 确立合作学习在[[Three Basic Forms of Instruction|教学三种基本形式]]中的三分均等支柱地位，并拟定团队训练、互惠教学与档案袋学习等六项深层脚手架。
 

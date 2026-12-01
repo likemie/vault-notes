@@ -64,7 +64,7 @@ updated: 2026-12-02
 > - **用途** 帮助教学论研究者与学校实践者克服将单因素[[Effect Size|效应量]]排序误读为单一最佳教法的简化倾向，为学校层面的课程时间分配与课堂深层支持设计提供结构框架。
 > - **边界** 属于课堂表层组织形态（Oberflächenstrukturen）的规范性配置框架，自身不自动产生学习增量，必须与深层互动质量及具体学科内容相结合。
 
-> [!citation-card|notitle] 迈耶论混合林原则与脚手架养护
+> [!citation-card] 迈耶论混合林原则与脚手架养护
 > 将不同的教学基本形式相互对立毫无益处……因此对于德国学校的教学发展，混合林优于单一人工林。然而，仅仅建成混合林远远不够，这片林地还必须得到精心的养护；唯有如此，才能促成基本形式的良性混合，并释放各自蕴含的独特潜能。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, pp. 125–126)]]
 >
 > *Es bringt nichts, die verschiedenen Grundformen des Unterrichts gegeneinander auszuspielen... „Mischwald ist besser als Monokultur!“ ... Es reicht nicht aus, den oben geforderten „Mischwald“ herzustellen. Der Wald muss gepflegt werden. Erst dann kann eine gelungene Mischung der Grundformen hergestellt werden, die es erlaubt, die je spezifischen Potenziale zu entfalten!*
@@ -75,10 +75,10 @@ updated: 2026-12-02
 
 ---
 
-> [!contrast-table|notitle] 三种基本形式的定位与专属学习脚手架对照
+> [!contrast-table] 三种基本形式的定位与专属学习脚手架对照
 > | 维度 | [[Direct Instruction\|直接教学]] | [[Cooperative Learning\|合作教学]] | [[Individualised Instruction\|个别化教学]] |
 > |---|---|---|---|
-> | **组织特征** | 教师主导全班结构化讲解、示范与练习 | 小组协同、角色分工与集体研讨交流 | 围绕个体学习起点与步调展开的差[[Alienation\|异化]]任务 |
+> | **组织特征** | 教师主导全班结构化讲解、示范与练习 | 小组协同、角色分工与集体研讨交流 | 围绕个体学习起点与步调展开的差异化任务 |
 > | **专属学习脚手架** | 教师清晰勾勒教学结构主线；过程性[[Formative Assessment\|形成性评价]]；赋予意义的学生讨论；师生共同反思学习的元教学；贴近能力上限的挑战性目标；分层布置家庭作业 | 团队合作能力训练；规划能力培养练习；定位进展的反思阶段；学生承担教学任务的[[Reciprocal Teaching\|互惠教学]]；全班与校内公开展示；学习档案袋工作 | 作业过程中的即时形成性评价；引导觉察实际使用的[[Learning Strategies\|学习策略]]；教师陪伴的个人学习地图；[[Peer-Supported Learning\|同伴辅导]]助学体系；基于清晰诊断的个别化辅导计划；学习档案袋工作 |
 > | **常见实现难点** | 易退化为缺乏互动与元教学的单向传统讲授 | 小组形式化围坐而缺乏实质互赖与反思规划 | 对教师诊断与组织要求极高，易出现放任自流 |
 
@@ -93,15 +93,17 @@ updated: 2026-12-02
 
 > [!concept-proposition] 命题一｜教育理论上有意义的教学形式不因当前经验实现的欠佳而丧失规范正当性
 > **实然现状与应然潜能的区分** 围绕如何解释经验综合研究中不同教学基本形式效应量高低的悬殊差异，主张不能从现存实态的薄弱直接推导出放弃某种基本形式的规范结论。
->
-> > [!claim] Meyer, H.
-> > **区分实存现状与教学潜能的规范辩护** 在整理《[[Visible Learning|可见的学习]]》表层特征数据时，直接教学与合作学习呈现中等以上成效，个别化教学却明显偏低。然而，第一，英美[[Document|文献]]中的个别化教学界定与德语区存在差异；第二，教育理论（bildungstheoretisch）上确立为有意义的教学方向，不会因为既有的实践实现尚不充分而变得无效。德国比勒费尔德实验学校（Laborschule Bielefeld）、威斯巴登海伦·朗格学校（Helene-Lange-Schule Wiesbaden）与温特胡德改革学校（Reformschule Winterhude）的[[Evaluation Research|评估研究]]已经表明，三种基本形式实现三分均等在实践上完全可行且能够取得良好学业成果；个别化教学当前偏低的实证表现主要警示其操作难度较高，仍需持续的学校发展工作。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, p. 125)]]
+
+> [!claim] Meyer, H.
+> **区分实存现状与教学潜能的规范辩护** 在整理《[[Visible Learning|可见的学习]]》表层特征数据时，直接教学与合作学习呈现中等以上成效，个别化教学却明显偏低。然而，第一，英美[[Document|文献]]中的个别化教学界定与德语区存在差异；第二，教育理论（bildungstheoretisch）上确立为有意义的教学方向，不会因为既有的实践实现尚不充分而变得无效。德国比勒费尔德实验学校（Laborschule Bielefeld）、威斯巴登海伦·朗格学校（Helene-Lange-Schule Wiesbaden）与温特胡德改革学校（Reformschule Winterhude）的[[Evaluation Research|评估研究]]已经表明，三种基本形式实现三分均等在实践上完全可行且能够取得良好学业成果；个别化教学当前偏低的实证表现主要警示其操作难度较高，仍需持续的学校发展工作。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, p. 125)]]
+
+---
 
 > [!concept-proposition] 命题二｜三种基本形式的真实促学效果取决于配套学习脚手架对学习者自我反思能力的培育
 > **脚手架养护与表深层结构结合** 探讨教学组织形式如何通过配套脚手架转化为学生的深度认知参与，而非停留在表层教法套路之争。
->
-> > [!claim] Meyer, H.
-> > **超越开放与教师中心二元争论的支架转向** 比开放教学是否优于传统教师中心教学更具决定性的问题，在于课堂是否在全部三种基本形式中均搭建起了有效的工作脚手架。在各类脚手架中，最具长远回报的是那些虽会暂缓学习进度、却能[[Reinforcement Learning|强化学习]]者自我[[Reflexivity|反思性]]的举措，包括课堂讨论、经常性的学生反馈以及师生共同检视学习过程的元教学（Metaunterricht）。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, pp. 126–127)]]
+
+> [!claim] Meyer, H.
+> **超越开放与教师中心二元争论的支架转向** 比开放教学是否优于传统教师中心教学更具决定性的问题，在于课堂是否在全部三种基本形式中均搭建起了有效的工作脚手架。在各类脚手架中，最具长远回报的是那些虽会暂缓学习进度、却能增强学习者自我[[Reflexivity|反思性]]的举措，包括课堂讨论、经常性的学生反馈以及师生共同检视学习过程的元教学（Metaunterricht）。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, pp. 126–127)]]
 
 ---
 

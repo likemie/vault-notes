@@ -383,6 +383,9 @@ updated: 2026-12-02
 > [!claim] Kremers, T.
 > **[[Effective Factor Bundle|强效因子束]]视角打破孤立排行误读与传统讲授复辟** 托马斯·克雷默斯（Thomas Kremers）结合德译修订版编者沃尔夫冈·贝伊尔（Wolfgang Beywl）与克劳斯·齐勒（Klaus Zierer）提出的强效因子束（wirkstarkes Faktorenbündel）构想指出，德国教师室借《可见的学习》宣称只需传统讲授、[[Cooperative Learning|合作学习]]无效，根源于脱离文本的孤立排位误读。在 VL 体系中评判一种教学模式，必须超越单一榜单条目去追踪协同运作且内嵌于该模式的高成效因子束；例如[[Cooperative Learning|合作学习]]既通过元分析直接证实有效，更在日常结构中持续调动反思评价、[[Teacher Clarity|教师清晰度]]、反馈与[[Student-Teacher Relationship|师生关系]]等多项高排名因素协同增效，同时哈蒂支持的[[Teacher as Activator|激活型教师]]（Activator）要求将启发式讲解与激活参与结合，拒斥老式独白满堂灌。[[Argument_Kremers_2014_CooperativeLearning|(Kremers, 2014, pp. 78, 83–88)]]
 
+> [!claim] [[Hilbert Meyer|Meyer, H.]]
+> **现状测查边界、实用取向改革立场与教学论上层建构** [[Hilbert Meyer|希尔伯特·迈耶]]（Hilbert Meyer）剖析德语区围绕《可见的学习》产生的选择性“罗夏测验”式误读，指出哈蒂表面呈现为追求价值中立的统计学者，实则是借助经验数据支撑规范诉求的实用方向改革教育学者，其短板在于教育理论上层建构仅作简略勾勒。鉴于二阶元分析只测查既成教学现状（Ist-Stand），不能由此直接推论某项措施缺乏教学潜能，亦不能从实然数据直接推导出规范应然；迈耶将哈蒂百余项变量重排为表层组织与高推论深层互动结构，主张保持基本形式均等并配置学习脚手架，同时借助一般教学论补齐内容结构与民主教育缺口。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, pp. 117–128)]]
+
 ---
 
 > [!contrast-table] 所有命题归纳
@@ -391,7 +394,7 @@ updated: 2026-12-02
 > | **相对有效性判准** | 确立 $d=0.40$ 关节点，以超越常规教学均值为标准衡量干预价值；但阿司匹林反例证伪门槛普适性，二阶质控缺位、对照组混并与跨设计缺陷瓦解了该连续体，且自认叙事故事造成学段一刀切误导 | 教育政策循证筛选与教学干预效果评估（及[[Metascience\|元科学]]审计） | [[Argument_Hattie_2005_ACER\|Hattie (2005)]]; [[Argument_Snook_2009_NZJES\|Snook et al. (2009)]]; [[Argument_Golovchin_2019_ESC\|Golovchin (2019)]]; [[Argument_Wecker_2016_ZfE\|Wecker et al. (2016)]]; [[Argument_Bergeron_2017_MJE\|Bergeron and Rivard (2017)]]; [[Argument_Kalmendal_2025_PsyArXiv\|Kalmendal et al. (2025)]]; [[Argument_Johnson_2023_CritEduc\|Johnson and Janzen (2023)]]; [[Argument_Nielsen_2021_NordPsych\|Nielsen and Klitmøller (2021a)]] |
 > | **教师因果枢纽与归因** | 教师占 30% 方差，评价数据是检验自身教学策略的反光镜；但混淆校内相对变异与校际方差，剔除 SES 调节效应制造阶级盲假象，忽视生源背景解释 70%–80% 差异并演变为政策推卸治理责任的还原主义掩护 | 教师专业发展、评价观念重塑与责任界定 | [[Argument_Hattie_2015_SOTLP\|Hattie (2015a)]]; [[Argument_Snook_2009_NZJES\|Snook et al. (2009)]]; [[Argument_Grace_2010_NZJES\|Grace (2010)]]; [[Argument_Nielsen_2021_NordPsych\|Nielsen and Klitmøller (2021a)]] |
 > | **显性进阶与双向可见** | 共享成功标准与形成性三提问，破除课堂认知盲区实现自主演进；但双向可见性在福柯视角下展现为将外显统治转化为内化自我监控的微观全景规训 | 课堂教学设计、形成性评价实施与师生互动 | Clarke, Timperley, & Hattie; [[Argument_Knudsen_2017_NordSTEP\|Knudsen (2017)]]; [[Argument_Terhart_2011_JCS\|Terhart (2011)]] |
-> | **评价性判断与文化重塑** | 倡导 DIE 诊断循环与校本反馈文化，警惕机械清单、货物崇拜科学、技术理性工程论消解学习者意向性、班级规模削减与新泰勒主义行政监控 | 学校改进机制建构与[[Evidence-Based Teaching\|循证教学]]文化培育 | [[Argument_Fredens_2015_Paideia\|Fredens (2015)]]; [[Argument_Nordahl_2015_Paideia\|Nordahl (2015)]]; [[Argument_Kelly_2025_ROE\|Kelly et al. (2025)]]; [[Argument_Snook_2009_NZJES\|Snook et al. (2009)]]; [[Argument_Eacott_2019_IJLE\|Eacott (2019)]]; [[Argument_Johnson_2023_CritEduc\|Johnson and Janzen (2023)]]; [[Argument_Nielsen_2021_NordPsych\|Nielsen and Klitmøller (2021a)]] |
+> | **评价性判断与文化重塑** | 倡导 DIE 诊断循环与校本反馈文化，警惕机械清单、货物崇拜科学、技术理性工程论消解学习者意向性、班级规模削减与新泰勒主义行政监控 | 学校改进机制建构与[[Evidence-Based Teaching\|循证教学]]文化培育 | [[Argument_Fredens_2015_Paideia\|Fredens (2015)]]; [[Argument_Nordahl_2015_Paideia\|Nordahl (2015)]]; [[Argument_Kelly_2025_ROE\|Kelly et al. (2025)]]; [[Argument_Snook_2009_NZJES\|Snook et al. (2009)]]; [[Argument_Eacott_2019_IJLE\|Eacott (2019)]]; [[Argument_Johnson_2023_CritEduc\|Johnson and Janzen (2023)]]; [[Argument_Nielsen_2021_NordPsych\|Nielsen and Klitmøller (2021a)]]; [[Argument_Meyer_2014_InterpretingData\|Meyer (2014)]] |
 
 ---
 

@@ -165,6 +165,7 @@ updated: 2026-12-02
 > | [[High-Stakes Testing]] | 概念 | 塑造、规锁并迫使教师信念走向应试功利化的外部核心制度环境。 |
 > | [[Pedagogical Hybridity]] | 概念 | 教师在应试信念与素养信念双重撕裂下发展出的折衷性教学实践形态。 |
 > | [[Inquiry-Based Learning]] | 概念 | 常受制于教师传统讲授信念与统考焦虑而难以常态化落地的高阶教学方式。 |
+> | [[Hilbert Meyer]] | 人物 | 将“好教学的个人理论”归入教师信念谱系，主张以教师自身理论为反思与修订起点（[[Argument_Meyer_2014_InterpretingData\|Meyer, 2014]]）。 |
 
 ---
 

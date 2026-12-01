@@ -106,7 +106,7 @@ updated: 2026-12-02
 > [!def] Scaffolding
 > 教学脚手架（Scaffolding）源于 Wood, Bruner, & Ross (1976) 在儿童[[Problem Solving\|问题解决]]辅导研究中的开创性界定，并植根于[[Lev Vygotsky\|维果茨基]]的[[Zone of Proximal Development\|最近发展区]]（ZPD）理论。它指教师、专家同伴或数字化与智能系统在学习者独自难以完成复杂任务时，所提供的具有针对性、自适应且随能力提升逐步撤除（渐隐，Fading）的临时性认知与结构支持。在科学探究与理科教学中，脚手架涵盖过程约束、状态提示、启发线索、概念模板、即时原理解释与操作反思等多种形态，通过分担表层信息检索与规则排错负荷，脚手架使学习者有限的[[Working Memory\|工作记忆]]能够集中于高阶因果推理与证据协调，最终促进外部支持内化为自主认知图式。在智能[[Man-Computer Symbiosis|人机协同]]与决策支持中，脚手架进一步拓展为提供可抗辩性支持与审议所有权的反思机制，校准批判性信任并防范[[Automation Bias|自动化偏差]]。[[Argument_Zhao_2025_JIntell\|(Zhao et al., 2025, pp. 3–5)]]; [[Argument_Lei_Ding_Chiu_2026_ERR\|(Lei et al., 2026, p. 4)]]; [[Argument_DeJong_2023_ERR\|(De Jong et al., 2023, pp. 3–4)]]; [[Argument_Wu_2025_ER\|(Wu et al., 2025, pp. 358–360)]]; [[Argument_Jovchevski_2026_PT|(Jovchevski et al., 2026, pp. 20–24)]]
 
-> [!concept-lens] 概念透镜
+> [!concept-lens|notitle] 概念透镜
 > - **含义** 支撑学习者在超出当前独立能力但处于潜在能力范围的区间内展开探究的动态辅助体系。
 > - **用途** 帮助教学研究者审视外部介入如何降低无关认知负荷并诱发深度心智建构。
 > - **边界** 脚手架必须具备动态可变性与“可撤除性”（渐隐原则）；缺乏撤除机制的永久性外部拐杖不属于脚手架，而属于替代性代劳工具。
@@ -238,7 +238,7 @@ updated: 2026-12-02
 
 ---
 
-> [!debates] 学术争议
+> [!debates|notitle] 学术争议
 >
 > > [!axis] 概念泛化与“支架膨胀”之争
 > > 学界对将任何形式的教学辅助、教材提示甚至界面按钮统统冠以“脚手架”之名提出了深刻反思。
@@ -258,7 +258,7 @@ updated: 2026-12-02
 > > - **[[Argument_Wu_2025_ER\|Wu et al. (2025)]]** 论证静态提示无法防范大模型的算法幻觉与表面顺从，必须采用“技术提示+教学法”双轨支架，将提示词设计与同伴质询深度绑定。
 > > - **传统自适应学习支持者** 倾向于继续依赖预设产生式规则与良构知识图谱进行确定性反馈。
 
-> [!warning] 适用局限
+> [!warning|limits] 适用局限
 > 教学脚手架依赖于对学习者现有状态的有效洞察与良性互动契约；当学习情境完全缺乏教师或自适应系统的有效监控、或者学习任务属于纯粹机械式记忆时，设计复杂的脚手架机制往往难以发挥预期的理论效益。此外，必须警惕多重支架同时施加带来的认知过载风险。[[Argument_DeJong_2023_ERR\|(De Jong et al., 2023, p. 8)]]
 
 ---
@@ -315,7 +315,26 @@ updated: 2026-12-02
 
 ---
 
-> [!evidence-grid-a] 相关研究索引
+> [!entry-map] 条目关联
+>
+> | 条目 | 类型 | 关系 |
+> |:-----|:-----|:-----|
+> | [[Zone of Proximal Development]] | 概念 | 理论根基：脚手架作用于学习者独立能力与潜在发展水平之间的最近发展区区间。 |
+> | [[Working Memory]] | 概念 | 认知机制：脚手架通过卸载表层检索与排错负荷释放工作记忆带宽。 |
+> | [[Direct Instruction]] | 概念 | 教学对比：有别于教师主导全部步骤的直接教学，脚手架保留学习者的探究主导地位。 |
+> | [[Inquiry-Based Learning]] | 概念 | 核心场景：科学探究须配备结构化指导支架方能避免新手认知超载（[[Argument_DeJong_2023_ERR\|De Jong et al., 2023, p. 4]]）。 |
+> | [[Cognitive Offloading]] | 概念 | 退化风险：缺乏渐隐撤除设计的永久辅助将诱发认知外包与思维惰性（[[Argument_Zhao_2025_JIntell\|Zhao et al., 2025]]）。 |
+> | [[Self-Scaffolding]] | 概念 | 内化终点：成熟学习者内化外部脚手架后于长时记忆自发调动的内部表征结构。 |
+> | [[Epistemic Agency]] | 概念 | 认识目标：双轨支架矩阵保障学生在人机协同探究中维系认识主体性（[[Argument_Wu_2025_ER\|Wu et al., 2025]]）。 |
+> | [[Three Basic Forms of Instruction]] | 概念 | 教学论配置：迈耶为直接、合作与个别化三种基本形式分别设计专属学习脚手架（[[Argument_Meyer_2014_InterpretingData\|Meyer, 2014, pp. 126–127]]）。 |
+> | [[Virtue Epistemology]] | 理论 | 德性支撑：提问型导师脚手架依托美德认识论防范生成式 AI 时代的认知去技能化（[[Argument_Naeem_2026_Episteme\|Naeem, 2026]]）。 |
+> | [[Meta-analysis]] | 方法 | 实证综合：跨研究验证六类指导脚手架促学等价性与渐隐持续时长倒 U 型规律。 |
+> | [[Lev Vygotsky]] | 人物 | 理论先驱：提出最近发展区概念，为脚手架机制建立社会建构发展心理学基础。 |
+> | [[Hilbert Meyer]] | 人物 | 教学论学者：将学习脚手架引入一般教学论并提出慢节奏反思脚手架极具长期回报（[[Argument_Meyer_2014_InterpretingData\|Meyer, 2014, pp. 126–128]]）。 |
+
+---
+
+> [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Wu_2025_ER\|Wu et al. (2025)]] — 提出[[Man-Computer Symbiosis|人机共生]]双轨干预支架矩阵（技术提示支架 + 教学法支架），系统阐明支架在促进学习者[[Epistemic Stances\|认识立场]]从绝对主义向评价主义演进、防范算法幻觉与维系人类[[Epistemic Agency\|认识主体性]]中的决定性机制。
 > - [[Argument_DeJong_2023_ERR\|De Jong et al. (2023)]] — [[Systematic Review\|系统综述]][[Inquiry-Based Learning\|指导式探究]]的实证全景，引用 [[Argument_Lazonder_2016_RER\|Lazonder and Harmsen (2016)]] 确证支架干预提升半个标准差及六类指导形式等价性，并辨析先验知识调节与多重支架过载边界。
 > - [[Argument_Lazonder_2016_RER\|Lazonder and Harmsen (2016)]] — 综合 72 项探究学习实验与准实验开展元分析，检验六类指导具体性及年龄调节效应，证实脚手架在学习活动、任务表现与学习成果上均具显著正效应。

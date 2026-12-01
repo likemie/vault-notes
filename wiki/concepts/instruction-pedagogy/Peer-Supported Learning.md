@@ -96,7 +96,7 @@ updated: 2026-11-28
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 揭示学习过程具有本质的社会性与关系性，无论是儿童认知发展还是教师专业成长，均深度依赖于去阶层化、充满心理安全感的人际对话网络。
-> - **用途** 用于指导差[[Alienation|异化]]课堂小组合作、课代表与小先生制度设计，并作为反思学校组织气候、评估[[New Public Management|新公共管理]]（NPM）[[Performance Pay|绩效工资]]政策[[Side Effects|副作用]]的批判透镜。
+> - **用途** 用于指导差异化课堂小组合作、课代表与小先生制度设计，并作为反思学校组织气候、评估[[New Public Management|新公共管理]]（NPM）[[Performance Pay|绩效工资]]政策[[Side Effects|副作用]]的批判透镜。
 > - **边界** 严格区别于无结构的放任小组闲聊，亦区别于外部行政强推的表面教研听课走过场；真正的同伴互助以**平权互信**与**包容错误（tolerance of errors as learning opportunities）** 为[[Ontology|本体论]]前提。
 
 > [!boundary]- 概念边界
