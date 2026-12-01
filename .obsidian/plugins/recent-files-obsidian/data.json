@@ -1,12 +1,32 @@
 {
   "recentFiles": [
     {
-      "basename": "04 谢林",
-      "path": "output/美学翻译/Hammermeister_2002_Cambridge_英汉对照/04 谢林.md"
-    },
-    {
       "basename": "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18",
       "path": "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18.md"
+    },
+    {
+      "basename": "Argument_Hammermeister_2002_Cambridge_Ch03",
+      "path": "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch03.md"
+    },
+    {
+      "basename": "Argument_Hammermeister_2002_Cambridge_Ch04",
+      "path": "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch04.md"
+    },
+    {
+      "basename": "Argument_Wang_Barabasi_2021_Cambridge_Unit03",
+      "path": "wiki/arguments/books/Wang_Barabasi_2021_Cambridge/Argument_Wang_Barabasi_2021_Cambridge_Unit03.md"
+    },
+    {
+      "basename": "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch14",
+      "path": "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch14.md"
+    },
+    {
+      "basename": "template-argument-textbook",
+      "path": "wiki/templates/template-argument-textbook.md"
+    },
+    {
+      "basename": "04 谢林",
+      "path": "output/美学翻译/Hammermeister_2002_Cambridge_英汉对照/04 谢林.md"
     },
     {
       "basename": "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch17",
@@ -15,10 +35,6 @@
     {
       "basename": "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16",
       "path": "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16.md"
-    },
-    {
-      "basename": "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch14",
-      "path": "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch14.md"
     },
     {
       "basename": "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch13",
@@ -71,10 +87,6 @@
     {
       "basename": "Combined Weighting AHP-EWM",
       "path": "wiki/methods/quantitative/Combined Weighting AHP-EWM.md"
-    },
-    {
-      "basename": "Argument_Hammermeister_2002_Cambridge_Ch03",
-      "path": "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch03.md"
     },
     {
       "basename": "Argument_DeJong_2024_SHE",
@@ -187,18 +199,6 @@
     {
       "basename": "Visible Learning Branding and Global Influences",
       "path": "wiki/facts/new-zealand/Visible Learning Branding and Global Influences.md"
-    },
-    {
-      "basename": "Argument_Natario_2025_IndHE",
-      "path": "wiki/arguments/journal-articles/Industry and Higher Education/Argument_Natario_2025_IndHE.md"
-    },
-    {
-      "basename": "人工智能时代的科研范式变革与人文社会科学的未来",
-      "path": "output/人工智能时代的科研范式变革与人文社会科学的未来.md"
-    },
-    {
-      "basename": "智体科研的兴起与人文社会科学的未来",
-      "path": "file:/Users/shaoyangwu/Downloads/智体科研的兴起与人文社会科学的未来.md"
     }
   ],
   "omittedPaths": [],

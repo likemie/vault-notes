@@ -51,9 +51,24 @@
               "icon": "lucide-file",
               "title": "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18"
             }
+          },
+          {
+            "id": "bcd129338dd527c4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch03.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "Argument_Hammermeister_2002_Cambridge_Ch03"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -270,15 +285,20 @@
       "ai-usage-float:显示或隐藏额度浮窗": false
     }
   },
-  "active": "f97219e411bce2a5",
+  "active": "a6ff3ecfacee93b7",
   "lastOpenFiles": [
+    "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch03.md",
+    "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch04.md",
+    "wiki/arguments/books/Wang_Barabasi_2021_Cambridge/Argument_Wang_Barabasi_2021_Cambridge_Unit03.md",
+    "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18.md",
+    "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch14.md",
+    "wiki/templates/template-argument-textbook.md",
+    "output/美学翻译/Hammermeister_2002_Cambridge_英汉对照/04 谢林.md",
     "books/Cohen_Manion_Morrison_2011_Routledge/figures/Figure_18-3_Framework_for_Action_Research.jpg",
     "books/Cohen_Manion_Morrison_2011_Routledge/figures/Figure_18-2_Full_Action_Research_Cycle.jpg",
     "books/Cohen_Manion_Morrison_2011_Routledge/figures/Figure_18-1_Emancipatory_Action_Research_for_Organizational_Change.jpg",
-    "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18.md",
     "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch17.md",
     "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16.md",
-    "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch14.md",
     "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch13.md",
     "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch11.md",
     "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch09.md",
@@ -286,14 +306,12 @@
     "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch06.md",
     "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch07.md",
     "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch08.md",
-    "output/美学翻译/Hammermeister_2002_Cambridge_英汉对照/04 谢林.md",
     "output/制度适配如何塑造教育科技人才/03-outline.md",
     "output/制度适配如何塑造教育科技人才/01-evidence-map.md",
     "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Koller_2014_WhatWorks.md",
     "output/制度适配如何塑造教育科技人才/制度适配如何塑造教育科技人才.md",
     "wiki/arguments/journal-articles/Current Issues in Comparative Education/Argument_Vavrus_2006_CICE.md",
     "wiki/methods/quantitative/Combined Weighting AHP-EWM.md",
-    "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch03.md",
     "output/制度适配如何塑造教育科技人才/二维坐标系_制度适配框架.png",
     "output/制度适配如何塑造教育科技人才/image1.png",
     "output/related-updates/Argument_Demantowsky_Waldis_2014_HistoryEducation-20261130-111649/batch-015/result.json",
@@ -310,14 +328,11 @@
     "output/世界一流大学专业行政体系研究/世界一流大学行政管理队伍建设趋势与本校未来展望（简版）.md",
     "output/世界一流大学专业行政体系研究/15分钟点评与发言稿（面向年轻干部）.md",
     "output/世界一流大学专业行政体系研究/世界一流大学行政管理队伍建设的趋势、典型案例与中国启示.md",
-    "wiki/arguments/journal-articles/Review of Educational Research/Argument_Lazonder_2016_RER.md",
-    "wiki/arguments/journal-articles/Higher Education Quarterly/Argument_Maassen_Stensaker_2019_HEQ.md",
     "output/世界一流大学专业行政体系研究/图1_研究型大学专业支持体系协同架构.jpg",
     "qa-app/node_modules/cytoscape-fcose/node_modules/layout-base/layout-schema.png",
     "qa-app/node_modules/cytoscape-fcose/demo/incrementalConstraints.gif",
     "qa-app/node_modules/cytoscape-fcose/demo/demo.gif",
     "qa-app/node_modules/layout-base/layout-schema.png",
-    "sources/DeJong_2024_SHE/figures/DeJong_2024_SHE_Fig3_Data_Structure.jpg",
     "未命名.canvas"
   ]
 }
