@@ -51,7 +51,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-31
-updated: 2026-11-03
+updated: 2026-12-01
 ---
 
 ---
@@ -59,13 +59,13 @@ updated: 2026-11-03
 > [!def] Research Problem
 > **研究议题（Research Problem，亦称研究难题）** 指引导研究需求的实际困境、理论矛盾或现实争议（problem or issue that leads to the need for a study）。它是学术[[Research Introduction|研究引言]]（Introduction）部分的核心要素，为整项探究提供存在理由（justification for the study）；其在逻辑层级上严格区别于通过收集与分析实证数据予以具体解答的[[Research Question|研究问题]]句（Research Questions），并在超国家政策治理中构成资源配置与地缘博弈的隐蔽[[Champ|场域]]。[[Argument_Creswell_2022_SAGE|(Creswell & Creswell, 2022, ch. 5)]]; [[Argument_Campbell_2026_JPCC|(Campbell et al., 2026, p. 347)]]
 
-> [!concept-lens] 概念透镜
+> [!concept-lens|notitle]
 > - **含义** 指向激发研究动因、亟待解决的客观矛盾、知识空白或现实困境。
 > - **用途** 帮助研究者建立探究的合法性依据，确立[[Research Topic|研究选题]]对实践改进、理论争鸣或政策决策的贡献价值。
 > - **边界** 严格区别于通过数据分析回答的具体“研究问题句”（Research Questions）；亦区别于客观陈述的社会背景现象（Facts）。
 
 > [!citation-card] 克雷斯威尔论研究议题的本质
-> "研究议题是引导研究需求的难题或争议所在。"[[Argument_Creswell_2022_SAGE|(Creswell & Creswell, 2022, ch. 5)]]
+> “研究议题是引导研究需求的难题或争议所在。”[[Argument_Creswell_2022_SAGE|(Creswell & Creswell, 2022, ch. 5)]]
 >
 > *"A research problem is the problem or issue that leads to the need for a study."*
 
@@ -115,41 +115,55 @@ updated: 2026-11-03
 > **议题设定的去政治化修辞与权力遮蔽** 探讨超国家与国家治理机器如何将价值驱动的议题筛选包装为客观中立的技术决策。
 
 > [!claim] [[Argument_Campbell_2026_JPCC|Campbell et al. (2026)]]
-> **议题遴选的去政治化假象与权力诉求** 坎贝尔等（[[Argument_Campbell_2026_JPCC|Campbell et al., 2026]]）深入批判了以[[Global Education Evidence Advisory Panel|全球教育证据咨询小组]]（GEEAP）与[[World Bank|世界银行]]等超国家机构推行的证据主义修辞。咨询机构宣称自身建议纯粹基于客观证据、不受任何利益左右，实质上构筑了一种去政治化假象；这种[[Discourse|话语]]遮蔽了究竟“哪些问题能够被界定为值得资助的研究议题”背后深层的政治、意识形态与地缘诉求。资助方将特定量化实验与干预采购确立为优先研究议题，系统性排斥了关注本土深层结构不平等与制度历史根源的研究议题，将实质上的政治决断降维为去语境化的技术命题。[[Argument_Campbell_2026_JPCC|(Campbell et al., 2026, p. 347)]]
+> **议题遴选的去政治化假象与权力诉求** 坎贝尔等深入批判了以[[Global Education Evidence Advisory Panel|全球教育证据咨询小组]]（Global Education Evidence Advisory Panel, GEEAP）与[[World Bank|世界银行]]等超国家机构推行的证据主义修辞。咨询机构宣称自身建议纯粹基于客观证据、不受任何利益左右，实质上构筑了一种去政治化假象；这种[[Discourse|话语]]遮蔽了究竟“哪些问题能够被界定为值得资助的研究议题”背后深层的政治、意识形态与地缘诉求。资助方将特定量化实验与干预采购确立为优先研究议题，系统性排斥了关注本土深层结构不平等与制度历史根源的研究议题，将实质上的政治决断降维为去语境化的技术命题。[[Argument_Campbell_2026_JPCC|(Campbell et al., 2026, p. 347)]]
 
 ---
 
 > [!contrast-table] 所有命题归纳
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
-> | **方法论合法性命题** | 研究议题为探究提供存在理由，在量化因果与质性探索路径中呈现范式分异 | 学术成果设计、[[Research Proposal\|课题申报]]引言撰写、方法论设计 | [[Argument_Creswell_2022_SAGE\|Creswell and Creswell (2022)]] |
-> | **批判性政治社会学命题** | 宣称客观证据掩盖了研究议题遴选背后的地缘政治与资金分配权力诉求 | 超国家教育治理、循证政策议程设定、科研基金规划 | [[Argument_Campbell_2026_JPCC\|Campbell et al. (2026)]] |
+> | **方法论合法性** | 研究议题为探究提供存在理由，在量化因果与质性探索路径中呈现范式分异 | 学术成果设计、[[Research Proposal\|课题申报]]引言撰写、方法论设计 | [[Argument_Creswell_2022_SAGE\|Creswell and Creswell (2022)]] |
+> | **批判性政治社会学** | 宣称客观证据掩盖了研究议题遴选背后的地缘政治与资金分配权力诉求 | 超国家教育治理、循证政策议程设定、科研基金规划 | [[Argument_Campbell_2026_JPCC\|Campbell et al. (2026)]] |
 
 ---
 
 > [!dev-timeline] 概念演变
 > - **20 世纪中叶 — [[Positivism|实证主义]]研究设计中的问题陈述规范化** [[Scientific Method|科学方法]]论将问题陈述（Problem Statement）作为严密研究程序的第一步，强调通过经验观察与理论推演提出明确假设。
-> - **1990s — 质性与混合方法视阈下的议题分类学** Morse (1991) 与克雷斯威尔系统界定[[Qualitative Research|质性研究]]中由于理论不成熟而引发的探索性研究议题，奠定量化、质性与混合设计的问题类型学。[[Argument_Creswell_2022_SAGE|(Creswell & Creswell, 2022, ch. 5)]]
+> - **1990s — 质性与混合方法视阈下的议题分类学** Morse (1991) 与克雷斯威尔系统界定[[Qualitative Research|质性研究]]中由于理论不成熟而引发的探索性研究议题，确立量化、质性与混合设计的问题类型学。[[Argument_Creswell_2022_SAGE|(Creswell & Creswell, 2022, ch. 5)]]
 > - **2022 — 研究议题与研究问题句的层级界分规范** 克雷斯威尔在《研究设计》第六版中进一步厘清研究议题（为什么研究）与研究问题句（收集何种数据解答）的逻辑界限，提出识别根本难题的操作建议。[[Argument_Creswell_2022_SAGE|(Creswell & Creswell, 2022, ch. 5)]]
 > - **2026 — 超国家教育治理中议题设定的去政治化批判** [[Argument_Campbell_2026_JPCC|Campbell et al. (2026)]] 揭示“纯粹基于证据”的独立性修辞遮蔽了研究议题确立与科研资金配置背后的地缘政治偏向，倡导对科研议程设定展开[[Epistemology|认识论]]反思（p. 347）。
 
 ---
 
-> [!debates] 学术争议
+> [!debates|notitle] 学术争议
 >
-> > [!axis] 客观中立发现还是社会政治建构
+> > [!axis] 客观中立发现 vs 社会政治建构
 > > 研究议题究竟是客观存在于[[Document|文献]]或现实中等待被科学发现的空白，还是由资助机制、政治权力和学术[[Champ|场域]]共同建构的话语产物。
 > >
 > > - **[[Technical Rationality|技术理性]]取向** 强调研究议题源于[[Literature Review|文献综述]]中的知识空白（Gap）或现实效率瓶颈，通过[[Literature Search|文献检索]]即可客观识别。[[Argument_Creswell_2022_SAGE|(Creswell & Creswell, 2022, ch. 5)]]
 > > - **批判政治社会学取向** 强调哪些难题能够被上升为研究议题并获得资助，深刻受制于地缘政治与统治合法性需求。[[Argument_Campbell_2026_JPCC|(Campbell et al., 2026, p. 347)]]
 
-> [!warning] 适用局限与撰写误区
-> - **混淆事实陈述与[[Problem Finding|问题界定]]** 仅仅罗列关于某一情境的事实性统计数据并不等同于识别出需要解决的核心难题；缺乏对矛盾成因的追问将导致研究沦为无靶心的文献堆砌。[[Argument_Creswell_2022_SAGE|(Creswell & Creswell, 2022, ch. 5)]]
+> [!warning|limits] 适用局限与撰写误区
+> - **混淆事实陈述与问题界定** 仅仅罗列关于某一情境的事实性统计数据并不等同于识别出需要解决的核心难题；缺乏对矛盾成因的追问将导致研究沦为无靶心的文献堆砌。[[Argument_Creswell_2022_SAGE|(Creswell & Creswell, 2022, ch. 5)]]
 > - **混淆宏观议题与[[Operationalization|操作化]]问题句** 将宏观现实困境直接等同于微观数据求解问题，容易造成研究设计缺乏深度或无法落实具体[[Variable|变量]]测量。[[Argument_Creswell_2022_SAGE|(Creswell & Creswell, 2022, ch. 5)]]
 > - **议题设定的去情境化偏误** 在国际政策研究中盲目套用全球通行议题模板，容易忽视本土深层社会结构矛盾与教育现场真实需求。[[Argument_Campbell_2026_JPCC|(Campbell et al., 2026, p. 347)]]
 
 ---
 
-> [!evidence-grid-a] 相关研究索引
+> [!entry-map] 条目关联
+> | 条目 | 类型 | 关联说明 |
+> |---|---|---|
+> | [[Research Introduction\|研究引言]] | 概念 | 承载研究议题陈述、确立整篇研究存在理由的核心文本板块 |
+> | [[Research Question\|研究问题]] | 概念 | 承接宏观研究议题并转化为可经实证数据检验的具体操作化问句 |
+> | [[Research Topic\|研究选题]] | 概念 | 较研究议题更为宽泛的主题域，经难题聚焦后形成研究议题 |
+> | [[Central Phenomenon\|核心现象]] | 概念 | 质性研究议题围绕展开开放探索的核心构念或经验现象 |
+> | [[Output-Oriented Governance\|循证治理]] | 概念 | 揭示超国家机构通过证据修辞隐蔽塑造优先研究议题的治理语境 |
+> | [[Quantitative Research\|量化研究]] | 方法 | 以检验自变量因果效应为典型导向的研究议题表征路径 |
+> | [[Qualitative Research\|质性研究]] | 方法 | 以探索理论不成熟核心现象为典型导向的研究议题表征路径 |
+> | [[Mixed Methods Research\|混合方法研究]] | 方法 | 依托多元议题整合定性与定量证据以克服单一方法盲区 |
+
+---
+
+> [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Creswell_2022_SAGE|Creswell and Creswell (2022)]] — 经典研究设计专著，第 5 章系统界定研究议题（Research Problem）的内涵、来源、常见撰写误区及其在量化、质性与混合方法路径中的差异。
 > - [[Argument_Campbell_2026_JPCC|Campbell et al. (2026)]] — 批判超国家循证咨询小组将研究议题包装为去政治化技术选择的意识形态机制，揭示议题确立与资金分配背后的地缘政治诉求（p. 347）。

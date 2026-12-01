@@ -32,7 +32,6 @@ related_concepts:
   - "[[Metascience]]"
   - "[[Epistemology]]"
   - "[[Critical Pedagogy]]"
-  - "[[Document]]"
   - "[[PICO Framework]]"
   - "[[Bildung]]"
   - "[[Class Size]]"
@@ -250,7 +249,7 @@ updated: 2026-11-29
 > - **适用边界** 聚焦于对可见学习（Visible Learning, VL）体系外在学理批判、统计方法缺陷、制度扩散风险与商业化网络的研究；不负责替代 VL 理论本体的建构性论述（见 [[Visible Learning]]），亦不否定一线教师在教学实践中追求反馈透明与自主反思的合理努力。
 
 > [!citation-card] 商业化热潮下的货物崇拜产物与方法论不透明性批判
-> 《可见的学习》是一个存在于由教育大师与万能药时尚所构成的市场化世界中的产品，与严谨实验和同行评审的学术传统相去甚远……它是一个由质量未知的研究、统计把戏与作者自以为是的观点拼凑而成的可疑大杂烩。与全书庞大篇幅相比，书中为哈蒂自创的元-[[Meta-analysis|元分析]]方程式所提供的极简说明显得尤为刺眼，这种不透明的方法论阐述完全游离于科学探究的精神之外。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, pp. 25–26, 30, 35)]]
+> 《可见的学习》是一个存在于由教育大师与万能药时尚所构成的市场化世界中的产品，与严谨实验和同行评审的学术传统相去甚远……它是一个由质量未知的研究、统计把戏与著者自以为是的观点拼凑而成的可疑大杂烩。与全书庞大篇幅相比，书中为哈蒂自创的元-[[Meta-analysis|元分析]]方程式所提供的极简说明显得尤为刺眼，这种不透明的方法论阐述完全游离于科学探究的精神之外。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, pp. 25–26, 30, 35)]]
 >
 > *“Visible Learning is a product that exists in the marketized world of educational gurus and magic bullet fads. This is far from the tradition of careful experimentation and peer review... Visible Learning is a dubious mishmash of research of unknown quality, statistical juggling, and the author’s self-assured opinion... We view this opaque exposition of methodology as outside the spirit of scientific inquiry.”*
 
@@ -422,7 +421,7 @@ updated: 2026-11-29
 > - **初等数理错误违背基础科学规范** 依据 Allison et al. (2016) 在《自然》（*Nature*）发表的科学研究错误分类准则，计算错误属于破坏科学结论有效性的底层失误。哈蒂在普通语言效应量计算中竟得出负概率与超过 100% 的不可能概率（Topphol, 2012），暴露了全书基础计算质控的系统性溃败。
 > - **费希尔统计事后尸检困境** 援引统计学先驱罗纳德·费希尔（Ronald Fisher, 1938）的经典警示：“在实验完成后才去咨询统计学家，往往只是请他来做一场尸检，他至多只能告诉你这项实验究竟死于什么原因。”哈蒂团队在研究方案设计、数据清洗与合成阶段缺乏专业统计学家把关，导致初等数学错误演变为全球教育决策依据。
 
-> [!tension-table] 比较基线反转引发的解释颠覆：[[Class Size\|班级规模]]与[[Socioeconomic Status\|社会经济地位]]案例（[[Argument_Bergeron_2017_MJE\|Bergeron & Rivard, 2017, pp. 240–242]]）
+> [!tension-table] 比较基线反转引发的解释颠覆：[[Class Size|班级规模]]与[[Socioeconomic Status|社会经济地位]]案例（[[Argument_Bergeron_2017_MJE|Bergeron & Rivard, 2017, pp. 240–242]]）
 > | 考量因素与案例 | 正向设定（以常规或劣势组为基线） | 反向设定（以干预或优势组为基线） | 对政策与实践的解释颠覆 |
 > |---|---|---|---|
 > | **[[Class Size\|班级规模]]** | **小班比大班** $d \approx +0.20$ | **大班比小班** $d = -0.20$ | 正向计算因低于 0.40 门槛被武断判定为收效平庸；反向基线则依据哈蒂自身负值即有害的逻辑，直接推导出大班教学具有显著破坏性。 |

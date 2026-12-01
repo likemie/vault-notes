@@ -55,15 +55,15 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-08-24
-updated: 2026-11-09
+updated: 2026-12-01
 ---
 
 ---
 
 > [!def] Problem Finding
-> [[Problem Finding|问题发现]]（Problem Finding，亦称问题建构 Problem Construction 或问题界定 Problem Identification）是指个体在开放、模糊或不良结构（Ill-structured）的情境中，主动探查信息缺口、重构潜在挑战并明确提出新颖且有价值的研究或实践问题的认知加工过程（Getzels & Csikszentmihalyi, 1976; Runco & Okuda, 1988; [[Argument_Runco_2026_CRJ|Runco et al., 2026, pp. 3, 8]]）。问题发现构成了完整创造过程（Creative Process）的前端核心枢纽，决定了后续观念生成（Ideation）与方案评价的认知方向与深度。
+> 问题发现（Problem Finding，亦称问题建构 Problem Construction 或问题界定 Problem Identification）是指个体在开放、模糊或不良结构（Ill-structured）的情境中，主动探查信息缺口、重构潜在挑战并明确提出新颖且有价值的研究或实践问题的认知加工过程（Getzels & Csikszentmihalyi, 1976; Runco & Okuda, 1988; [[Argument_Runco_2026_CRJ|Runco et al., 2026, pp. 3, 8]]）。问题发现构成了完整创造过程（Creative Process）的前端核心枢纽，决定了后续观念生成（Ideation）与方案评价的认知方向与深度。
 
-> [!concept-lens] 概念透镜
+> [!concept-lens|notitle]
 > - **含义** 指向[[Creativity|创造性]]思维从被动接收现成问题向主动重构与提出未知问题的高阶认知转化。
 > - **用途** 帮助研究者超越单纯的观念生成数量，揭示为何高水平创造者能够在常人忽视的日常情境中开辟新领域。
 > - **边界** 区别于良结构情境中的常规[[Problem Solving|问题解决]]（Problem Solving）；常规解题关注从已知条件推导预设答案，而问题发现关注问题本身的定义与重塑。
@@ -126,8 +126,8 @@ updated: 2026-11-09
 > [!contrast-table] 所有命题归纳
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
-> | **命题一：高阶认知瓶颈** | 问题发现能力决定了创造性成就的上限与突破性，超越常规解题技能 | 拔尖创新人才培养、科研选题、设计思维 | Getzels & Csikszentmihalyi; Runco & Okuda |
-> | **命题二：多维过程整合优势** | 涵盖问题发现的过程测量比单一发散思维展现更强实证关联（$r = 0.27$ vs $r = 0.14$） | 创造力心理测量、二阶效应量建模 | [[Argument_Runco_2026_CRJ\|Runco et al. (2026)]]; Abdulla 等 |
+> | **高阶认知瓶颈** | 问题发现能力决定了创造性成就的上限与突破性，超越常规解题技能 | 拔尖创新人才培养、科研选题、设计思维 | Getzels & Csikszentmihalyi; Runco & Okuda |
+> | **多维过程整合优势** | 涵盖问题发现的过程测量比单一发散思维展现更强实证关联（$r = 0.27$ vs $r = 0.14$） | 创造力心理测量、二阶效应量建模 | [[Argument_Runco_2026_CRJ\|Runco et al. (2026)]]; Abdulla 等 |
 
 ---
 
@@ -140,7 +140,7 @@ updated: 2026-11-09
 
 ---
 
-> [!debates] 学术争议与理论张力
+> [!debates|notitle] 学术争议
 >
 > > [!axis] 领域一般性 vs [[Domain Specificity|领域特殊性]]争论
 > > 争论问题发现能力属于通用的发散启发式策略，还是依赖于具体学科领域的深层专业知识储备。
@@ -148,7 +148,7 @@ updated: 2026-11-09
 > > - **领域一般性立场** 认为问题发现依赖于通用的注意广度、好奇心、[[Cognitive Flexibility|认知灵活性]]与发散联想，其核心策略可跨学科迁移。
 > > - **领域特殊性立场** 强调问题发现高度依赖于深厚的领域专门知识；若缺乏对特定领域基本规律的深刻洞察，个体无法准确识别出哪些问题具有真实的科学突破价值。
 
-> [!warning] 适用局限
+> [!warning|limits] 适用局限
 > 问题发现任务在[[Ecological Validity|生态效度]]与评分客观性上存在局限：人工主观评分存在[[Inter-Rater Reliability|评分者信度]]波动，且高度受限于被试的语言表达流畅性与特定领域的专业前备经验。
 
 ---

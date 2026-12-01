@@ -8,7 +8,7 @@ aliases:
 summary: "沃尔夫冈·贝伊尔与克劳斯·齐勒在《可见的学习》德译修订版中提出、并由托马斯·克雷默斯系统运用于合作学习分析的教学概念，指具有内在结构关联的多个教学因素通过交互作用产生超越单项效应量机械累加的协同增效整体。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 31
+related_count: 35
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -37,10 +37,11 @@ related_concepts:
   - "[[Time on Task]]"
   - "[[Peer-Supported Learning]]"
   - "[[Think-Aloud]]"
-  - "[[Document]]"
   - "[[Learning Strategies]]"
   - "[[Externalization]]"
   - "[[Problem Solving]]"
+  - "[[Barometer of Achievement]]"
+  - "[[Class Size]]"
 related_theories: []
 related_methods:
   - "[[Effect Size]]"
@@ -48,28 +49,36 @@ related_methods:
   - "[[Meta-meta-analysis]]"
 related_instruments: []
 related_persons:
-  - "[[Christian Wolff]]"
   - "[[David W. Johnson]]"
   - "[[John Hattie]]"
+  - "[[Hans-Günter Rolff]]"
 related_facts:
   - "[[Complex Instruction Programme]]"
 related_arguments:
   - "[[Argument_Kremers_2014_CooperativeLearning]]"
+  - "[[Argument_Reiss_Bernhard_2014_MathematicsEducation]]"
+  - "[[Argument_Rolff_2014_SchoolStructure]]"
+  - "[[Argument_Terhart_2014_Kallmeyer]]"
 confidence: high
 status: active
 created: 2026-11-28
-updated: 2026-11-28
+updated: 2026-12-01
 ---
 
 ---
 
 > [!def] Effective Factor Bundle
-> **强效因子束（Effective Factor Bundle，德语原称 wirkstarkes Faktorenbündel）** 由[[Christian Wolff|沃尔夫]]冈·贝伊尔（Wolfgang Beywl）与克劳斯·齐勒（Klaus Zierer）在《[[Visible Learning|可见的学习]]》德译修订版导言中提出，并由托马斯·克雷默斯（Thomas Kremers）系统[[Operationalization|操作化]]为教学结构分析概念。该概念指在复杂教学安排内部，多个具有功能互补性与结构内生性的教学因素同时运作并发生[[Interaction Effect|交互作用]]，从而相互放大其中一项或多项因素的实际促学效能，形成超越单项[[Effect Size|效应量]]简单相加的协同组合整体。[[Argument_Kremers_2014_CooperativeLearning|(Kremers, 2014, pp. 83–87)]]
+> **强效因子束（Effective Factor Bundle，德语原称 wirkstarkes Faktorenbündel）** 由沃尔夫冈·贝伊尔（Wolfgang Beywl）与克劳斯·齐勒（Klaus Zierer）在《[[Visible Learning|可见的学习]]》德译修订版导言中提出，并由托马斯·克雷默斯（Thomas Kremers）系统[[Operationalization|操作化]]为教学结构分析概念。该概念指在复杂教学安排内部，多个具有功能互补性与结构内生性的教学因素同时运作并发生[[Interaction Effect|交互作用]]，从而相互放大其中一项或多项因素的实际促学效能，形成超越单项[[Effect Size|效应量]]简单相加的协同组合整体。[[Argument_Kremers_2014_CooperativeLearning|(Kremers, 2014, pp. 83–87)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 揭示课堂教学中的干预因素始终嵌套在整体教学生态中协同起效，单因素在统计排名表上的孤立数值无法完整代表其嵌套运作时的真实教学潜力。
 > - **用途** 纠正脱离上下文孤立查榜误读《[[Visible Learning|可见的学习]]》的偏差，识别[[Cooperative Learning|合作学习]]与[[Co-Teaching|协同教学]]等复杂教学模式背后隐含的持久或情境增效机制。
 > - **边界** 强效因子束绝不等同于将几项高排名教法随意外挂拼凑；只有当被纳入因素的特质原本属于该主导教学模式的内在构成要件时，因子束才具备概念合法性与稳定效力。[[Argument_Kremers_2014_CooperativeLearning|(Kremers, 2014, p. 83)]]
+
+> [!citation-card] 赖斯与伯恩哈德论气压计榜单脱离因素协同的局限
+> 光看气压表式的排名和平均效应量数字，既说明不了问题，也无法直接拿来指导学校和课堂教学。只有把目光放到多种教学因素的相互配合上，才能真正把教与学设计好。[[Argument_Reiss_Bernhard_2014_MathematicsEducation|(Reiss & Bernhard, 2014, pp. 97–98)]]
+>
+> *Die schlichte Darstellung der Ergebnisse in Form eines Barometers und die konkrete Angabe von Rangplätzen und durchschnittlichen Effektstärken alleine [ist] nicht aussagekräftig [...] Dabei muss das Augenmerk auf das Zusammenspiel von Faktoren gelegt werden, denn nur so kann es gelingen, Lehren und Lernen optimal zu gestalten.*
 
 > [!boundary]- 概念边界
 > - **区别于单一因素排行榜阅读** 单一因素排位拆解并隔离了同时在课堂发力的协同要素，容易让教师误以为低排位单项无效或只需机械叠加高分单项。[[Argument_Kremers_2014_CooperativeLearning|(Kremers, 2014, pp. 83–84)]]
@@ -121,6 +130,12 @@ updated: 2026-11-28
 > [!claim] Kremers, T.
 > **内生要件界限与师生信任先决序位** 克雷默斯界定了强效因子束的双重边界条件：首先，被组合的高成效质量必须原本就是主导教学概念自身结构中的有机成分，类似教学反思虽然理论上可挂载于多种教学形式，但在合作学习中“频繁反思与小组评价”原本即是约翰逊学派五大基石之一，因此才构成真正意义上的内在因子束；其次，因素激活存在先后因果秩序，比如互惠对话与同伴辅导均须以预先建好的互信[[Student-Teacher Relationship|师生关系]]与教师清晰指令框架为前提，否则生生互动既难有效展开，也无法形成正向协同。[[Argument_Kremers_2014_CooperativeLearning|(Kremers, 2014, pp. 83–86)]]
 
+> [!concept-proposition] 命题三｜脱离学科理论模型与学校系统协同的孤立变量排名，无法指导课堂设计且掩盖制度制约
+> **学科交互设计与系统属性质量观** 从数学教学论与德国学校发展研究视域，指出仅凭[[Barometer of Achievement|成就气压计]]或单变量排序会割裂教学与学校组织内部的协同运作机制。
+>
+> [!claim] Reiss, K. & Bernhard, M.; [[Hans-Günter Rolff|Rolff, H.-G.]]
+> **学科因素配合与人—结构系统协同** 克里斯蒂娜·赖斯与马蒂亚斯·伯恩哈德（Kristina Reiss & Matthias Bernhard）在数学[[Problem Solving|问题解决]]审读中指出，单纯以气压计呈现排名与平均效应量既无明确解释力也无法指导教学，必须以学科理论模型统领多种教学因素的相互配合（*Zusammenspiel von Faktoren*）。[[Hans-Günter Rolff|汉斯-京特·罗尔夫]]（Hans-Günter Rolff）进一步从学校系统论论证，孤立审视[[Class Size|班级规模]]或单一教师因素效应量会遗漏校内教师协作、同伴教练与中层管理协同的系统推进条件；决定学校质量的正是“人与结构的协同作用”（*Zusammenspiel von Person und Struktur*），而非脱离制度生态的单个变量。[[Argument_Reiss_Bernhard_2014_MathematicsEducation|(Reiss & Bernhard, 2014, pp. 97–98)]]; [[Argument_Rolff_2014_SchoolStructure|(Rolff, 2014, pp. 72–77)]]
+
 ---
 
 > [!contrast-table] 所有命题归纳
@@ -128,12 +143,13 @@ updated: 2026-11-28
 > |---|---|---|---|
 > | **非线性交互增效** | 多因素在教学结构中共时互嵌可彼此放大，效用超越单项效应算术相加 | 综合元分析排行解读、双师教学配置与合作课堂评估 | Beywl & Zierer; [[Argument_Kremers_2014_CooperativeLearning\|Kremers (2014)]] |
 > | **内生契合与前置边界** | 纳入因素须为主导教法的内在构成且遵循师生信任与清晰指令前置条件 | 防止“方法拼盘”、设计与诊断合作学习单元结构 | [[Argument_Kremers_2014_CooperativeLearning\|Kremers (2014)]] |
+> | **学科配合与系统协同** | 脱离理论模型与校内结构协同的孤立排名无法指导教学，质量属人—结构系统交互产物 | 学科教学论建模、反驳教师个体归咎与学校系统改进 | [[Argument_Reiss_Bernhard_2014_MathematicsEducation\|Reiss and Bernhard (2014)]]; [[Argument_Rolff_2014_SchoolStructure\|Rolff (2014)]] |
 
 ---
 
 > [!dev-timeline] 概念演变
 > - **2013 — 概念提出（《让学习可见》德译修订版导言）** 贝伊尔与齐勒在为[[John Hattie|哈蒂]]著述撰写的德文版导言中提出“强效因子束”（wirkstarkes Faktorenbündel），并以团队教学与同伴辅导组合为例批评孤立读榜误区。[[Argument_Kremers_2014_CooperativeLearning|(Kremers, 2014, p. 83)]]
-> - **2014 — 合作学习体系系统操作化** 克雷默斯（Thomas Kremers）进一步确立因子束的“结构内生性”标准，将哈蒂榜单十二项合作特征因子区分为持久因子与情境因子两类运转维度。[[Argument_Kremers_2014_CooperativeLearning|(Kremers, 2014, pp. 83–87)]]
+> - **2014 — 合作学习操作化与德语区跨领域汇流** 克雷默斯（Thomas Kremers）确立因子束的“结构内生性”标准并将合作学习特征因子区分为持久与情境两类维度；同期赖斯与伯恩哈德（[[Argument_Reiss_Bernhard_2014_MathematicsEducation|Reiss & Bernhard, 2014]]）及罗尔夫（[[Argument_Rolff_2014_SchoolStructure|Rolff, 2014]]）在[[Argument_Terhart_2014_Kallmeyer|特哈特主编文集]]中分别从数学问题解决与学校系统结构角度呼应转向“因素协同”分析。[[Argument_Kremers_2014_CooperativeLearning|(Kremers, 2014, pp. 83–87)]]
 
 ---
 
@@ -142,8 +158,16 @@ updated: 2026-11-28
 
 ---
 
+> [!debates] 学术争议
+>
+> > [!axis] 孤立单因素排位参照 vs 因子束结构协同解释
+> > 围绕元分析排行榜应当拆解为单项策略独立比较，还是必须在教学系统与因子束协同中加以诠释。
+> >
+> > - **强效因子束与系统协同立场（[[Argument_Kremers_2014_CooperativeLearning|Kremers, 2014]]; [[Argument_Reiss_Bernhard_2014_MathematicsEducation|Reiss & Bernhard, 2014]]; [[Argument_Rolff_2014_SchoolStructure|Rolff, 2014]]）** 主张课堂与学校要素共时嵌套，只有从内生因子配合与“人—结构”系统交互切入，才能解释[[Cooperative Learning|合作学习]]等复杂安排的真实教学效力并避免孤立查榜误读。
+> > - **实证量化检验审慎立场** 指出强效因子束目前主要依托单因素二阶[[Meta-analysis|元分析]]均值与教学心理学推理推演，组合后的净交互效应量大小尚缺乏大规模因子实验或[[Meta-meta-analysis|二阶元分析]]调节模型直接定量验证。
+
 > [!warning|limits] 适用局限
-> 目前[[Document|文献]]对强效因子束的论证主要建立在单因素二阶[[Meta-analysis|元分析]]均值与教学心理学结构推理的结合之上；各项因素组合后的净交互效应量大小目前缺乏直接大规模因子实验或[[Meta-meta-analysis|二阶元分析]]调节模型加以精确量化，因此使用该概念时须严格警惕将无关技巧拼贴为伪因子束。[[Argument_Kremers_2014_CooperativeLearning|(Kremers, 2014, pp. 83, 87)]]
+> 目前文献对强效因子束的论证主要建立在单因素二阶[[Meta-analysis|元分析]]均值与教学心理学结构推理的结合之上；各项因素组合后的净交互效应量大小目前缺乏直接大规模因子实验或[[Meta-meta-analysis|二阶元分析]]调节模型加以精确量化，因此使用该概念时须严格警惕将无关技巧拼贴为伪因子束。[[Argument_Kremers_2014_CooperativeLearning|(Kremers, 2014, pp. 83, 87)]]
 
 ---
 
@@ -152,10 +176,11 @@ updated: 2026-11-28
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
 > | [[Visible Learning]] | 概念 | 概念起源语境：源自该研究德译修订版导言对单因素排行孤立解读的方法纠偏。 |
+> | [[Barometer of Achievement]] | 概念 | 批评靶点：脱离因素配合规律而孤立展示单因子数值的气压计视觉排行形式。 |
 > | [[Cooperative Learning]] | 概念 | 核心分析载体：克雷默斯将其内部十二项高排名机制界定为持久与情境双层强效因子束。 |
 > | [[Co-Teaching]] | 概念 | 经典示范案例：单因素效应偏弱，需与同伴辅导结合构成交互放大的强效因子束。 |
 > | [[Peer-Supported Learning]] | 概念 | 关键增效伙伴：与协同教学及合作结构组合以激发对等互动放大效应。 |
-> | [[Teacher Clarity]] | 概念 | 核心持久因子：为合作学习因子束中的高互动交流奠定语言组织与示范前提。 |
+> | [[Teacher Clarity]] | 概念 | 核心持久因子：为合作学习因子束中的高互动交流确立语言组织与示范前提。 |
 > | [[Student-Teacher Relationship]] | 概念 | 因果前置条件：构成合作学习及其他高互动因子束得以安全运行的信任基础。 |
 > | [[Self-reported Grades]] | 概念 | 核心持久因子：借合作小组频繁评价与反思机制实现能力感知的常态修正。 |
 > | [[Feedback]] | 概念 | 核心持久因子：在师徒与同伴双重渠道中与自我评估共同放大理解增益。 |
@@ -163,9 +188,14 @@ updated: 2026-11-28
 > | [[Reciprocal Teaching]] | 概念 | 核心情境因子：按课文理解与协作需要嵌入合作单元以促进深度语义协商。 |
 > | [[Concept Mapping]] | 概念 | 核心情境因子：支持学习者在个体预备阶段[[Externalization\|外化]]知识结构并对接小组讨论。 |
 > | [[Think-Aloud]] | 概念 | 核心情境因子：在合作[[Problem Solving\|问题解决]]阶段外显推理路径，强化同伴互检与元认知共享。 |
+> | [[Class Size]] | 概念 | 系统协同例证：单一变量排行低估其作用，须放在早期长期配置与师培协同中评估（[[Argument_Rolff_2014_SchoolStructure\|Rolff, 2014, pp. 72–74]]）。 |
 > | [[David W. Johnson]] | 人物 | 结构契合源头：其团队提出的合作五大基本要素为判断因素是否内生于合作束提供依据。 |
+> | [[Hans-Günter Rolff]] | 人物 | 学校系统协同论证者：提出学校质量属“人与结构共同作用”的系统属性，批判孤立变量归因。 |
 
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Kremers_2014_CooperativeLearning|Kremers (2014)]] — 引入贝伊尔与齐勒提出的强效因子束概念，界定“内在构成要件”边界并区分合作学习中的持久作用与情境激活两类高排名因素（pp. 78, 83–87）。
+> - [[Argument_Kremers_2014_CooperativeLearning|Kremers (2014)]] — 引入贝伊尔与齐勒提出的强效因子束概念，界定“内在构成要件”边界并区分合作学习中的持久与情境两类高排名因素（pp. 78, 83–87）。
+> - [[Argument_Reiss_Bernhard_2014_MathematicsEducation|Reiss and Bernhard (2014)]] — 批评孤立气压计排名的局限，论证数学教学设计须由理论模型统领并聚焦多因素交互配合（pp. 97–98）。
+> - [[Argument_Rolff_2014_SchoolStructure|Rolff (2014)]] — 指出孤立变量效应排行遮蔽校内教师协作、听课与中层管理协同，确立“人与结构协同作用”质量观（pp. 72–77）。
+> - [[Argument_Terhart_2014_Kallmeyer|Terhart (2014)]] — 编著全书导览中将贝伊尔与齐勒提出的强效因子束定位为穿透《可见的学习》合作学习篇章（第 6 篇）的分析线索。
