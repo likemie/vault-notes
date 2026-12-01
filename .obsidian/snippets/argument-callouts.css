@@ -30173,9 +30173,12 @@ body .callout.callout.callout[data-callout="principles"] > .callout-content > :i
 
 /* --- 18.3 新建 levels：v4.1 Editorial Hairline 叠层深化结构（对齐 exegesis / intellectual-history 规范） --- */
 html body .callout.callout.callout.callout.callout.callout.callout.callout[data-callout="levels"] {
- --lv-accent: #4a76b2; --lv-ink: #345a8f;
+ --lv-accent: #4a76b2; --lv-ink: #345a8f; --lv-badge-fg: #fff;
+ --lv-base: var(--background-primary);
  --lv-soft: color-mix(in srgb, var(--lv-accent) 24%, var(--background-modifier-border));
- --lv-panel: color-mix(in srgb, var(--lv-accent) 3.5%, var(--background-primary));
+ --lv-panel-1: color-mix(in srgb, var(--lv-accent) 2.5%, var(--lv-base));
+ --lv-panel-2: color-mix(in srgb, var(--lv-accent) 6.5%, var(--lv-base));
+ --lv-panel-3: color-mix(in srgb, var(--lv-accent) 11%, var(--lv-base));
  --lv-ease: cubic-bezier(.22,.68,.25,1);
  --callout-color: 74,118,178 !important;
  --ac-accent: var(--lv-accent) !important; --ac-ink: var(--lv-ink) !important;
@@ -30189,9 +30192,12 @@ html body .callout.callout.callout.callout.callout.callout.callout.callout[data-
  transition: border-color 260ms var(--lv-ease) !important;
 
  &:where(.theme-dark *) {
-  --lv-accent: #7da6de; --lv-ink: #a6c4ec;
+  --lv-accent: #7da6de; --lv-ink: #a6c4ec; --lv-badge-fg: #141921;
+  --lv-base: #1e2127;
   --callout-color: 125,166,222 !important;
-  --lv-panel: color-mix(in srgb, var(--lv-accent) 4.5%, #1f2228);
+  --lv-panel-1: color-mix(in srgb, var(--lv-accent) 3%, var(--lv-base));
+  --lv-panel-2: color-mix(in srgb, var(--lv-accent) 8%, var(--lv-base));
+  --lv-panel-3: color-mix(in srgb, var(--lv-accent) 13.5%, var(--lv-base));
  }
  &::before, &::after { display: none !important; }
 
@@ -30207,7 +30213,7 @@ html body .callout.callout.callout.callout.callout.callout.callout.callout[data-
   display: block !important; position: relative !important; flex: 1 1 0% !important;
   width: auto !important; max-width: none !important; min-width: 0 !important;
   padding: 0 84px 0 0 !important; box-sizing: border-box;
-  font-family: var(--ac-serif) !important; font-size: 1.24rem !important; font-weight: 600 !important; letter-spacing: .015em !important;
+  font-family: var(--ac-serif) !important; font-size: 1.12rem !important; font-weight: 500 !important; letter-spacing: .015em !important;
   color: var(--text-normal) !important;
  }
  & > .callout-title .callout-title-inner::before {
@@ -30272,7 +30278,7 @@ html body .callout.callout.callout.callout.callout.callout.callout.callout[data-
   content: "L" counter(lv-n) !important;
   position: absolute !important; left: 0 !important; top: .14rem !important; right: auto !important;
   width: 1.85rem !important; height: 1.45rem !important; margin: 0 !important; padding: 0 !important;
-  border-radius: 5px !important; border: 1px solid var(--lv-accent) !important;
+  border-radius: 5px !important; border: 1px solid color-mix(in srgb, var(--lv-accent) 55%, var(--background-modifier-border)) !important;
   background: var(--ac-paper) !important; color: var(--lv-ink) !important;
   font: 700 10.5px/1 var(--ac-mono) !important; letter-spacing: .06em !important;
   display: grid !important; place-items: center !important;
@@ -30280,10 +30286,12 @@ html body .callout.callout.callout.callout.callout.callout.callout.callout[data-
   transition: background-color 240ms ease, color 240ms ease, transform 280ms var(--lv-ease) !important;
  }
  & > .callout-content > :is(ul, ol) > li:nth-child(2)::before {
-  background: color-mix(in srgb, var(--lv-accent) 16%, var(--ac-paper)) !important;
+  border-color: color-mix(in srgb, var(--lv-accent) 80%, transparent) !important;
+  background: color-mix(in srgb, var(--lv-accent) 22%, var(--ac-paper)) !important;
  }
  & > .callout-content > :is(ul, ol) > li:nth-child(n + 3)::before {
-  background: var(--lv-accent) !important; color: #fff !important;
+  border-color: var(--lv-accent) !important;
+  background: var(--lv-accent) !important; color: var(--lv-badge-fg) !important;
  }
  /* Fine vertical depth rail connecting strata */
  & > .callout-content > :is(ul, ol) > li::after {
@@ -30299,9 +30307,9 @@ html body .callout.callout.callout.callout.callout.callout.callout.callout[data-
  & > .callout-content > :is(ul, ol) > li > strong:first-of-type,
  & > .callout-content > :is(ul, ol) > li > p:first-of-type > strong:first-of-type {
   display: block !important; width: fit-content; max-width: 100%;
-  margin: 0 0 .35rem !important; padding: 0 0 .22rem !important;
+  margin: 0 0 .32rem !important; padding: 0 0 .2rem !important;
   border: 0 !important; background: none !important; box-shadow: none !important;
-  font: 600 1.12rem/1.45 var(--ac-serif) !important; letter-spacing: .02em !important;
+  font: 500 1.02rem/1.45 var(--ac-serif) !important; letter-spacing: .02em !important;
   color: var(--text-normal) !important;
   background-image:
    linear-gradient(var(--lv-accent), var(--lv-accent)),
@@ -30314,58 +30322,68 @@ html body .callout.callout.callout.callout.callout.callout.callout.callout[data-
  & > .callout-content > :is(ul, ol) > li > p:first-of-type > strong:first-of-type + br { display: none !important; }
  & > .callout-content > :is(ul, ol) > li > p { margin: 0 !important; }
 
- /* Layer 2 · stacked stratum panel (1 sheet -> 2 stacked sheets -> 3 stacked sheets) */
+ /* Layer 2 · stacked stratum panel (progressive tonal depth + 1 / 2 / 3 stacked sheets) */
  & > .callout-content > :is(ul, ol) > li > :is(ul, ol) {
   display: block !important; list-style: none !important; position: relative !important;
   margin: .65rem 0 0 !important; padding: .1rem 1rem !important;
-  background: var(--lv-panel) !important;
-  border: 1px solid var(--lv-soft) !important; border-radius: 8px !important;
+  background: var(--lv-panel-1) !important;
+  border: 1px solid color-mix(in srgb, var(--lv-accent) 18%, var(--background-modifier-border)) !important; border-radius: 8px !important;
   box-shadow: none !important; transition: border-color 240ms ease !important;
  }
- /* L2: two-layer crisp paper deckle edge */
+ /* L2: medium tonal depth + two-layer crisp paper deckle edge */
  & > .callout-content > :is(ul, ol) > li:nth-child(2) > :is(ul, ol) {
+  background: var(--lv-panel-2) !important;
+  border-color: color-mix(in srgb, var(--lv-accent) 30%, var(--background-modifier-border)) !important;
   margin-bottom: 5px !important;
   box-shadow:
    0 4px 0 -1px var(--ac-paper),
-   0 4px 0 0 color-mix(in srgb, var(--lv-accent) 34%, var(--background-modifier-border)) !important;
+   0 4px 0 0 color-mix(in srgb, var(--lv-accent) 36%, var(--background-modifier-border)) !important;
  }
- /* L3+: three-layer crisp paper deckle edge */
+ /* L3+: richest tonal depth + three-layer crisp paper deckle edge */
  & > .callout-content > :is(ul, ol) > li:nth-child(n + 3) > :is(ul, ol) {
+  background: var(--lv-panel-3) !important;
+  border-color: color-mix(in srgb, var(--lv-accent) 44%, var(--background-modifier-border)) !important;
   margin-bottom: 10px !important;
   box-shadow:
    0 4px 0 -1px var(--ac-paper),
-   0 4px 0 0 color-mix(in srgb, var(--lv-accent) 42%, var(--background-modifier-border)),
+   0 4px 0 0 color-mix(in srgb, var(--lv-accent) 46%, var(--background-modifier-border)),
    0 8px 0 -2px var(--ac-paper),
-   0 8px 0 -1px color-mix(in srgb, var(--lv-accent) 24%, var(--background-modifier-border)) !important;
+   0 8px 0 -1px color-mix(in srgb, var(--lv-accent) 26%, var(--background-modifier-border)) !important;
  }
  & > .callout-content > :is(ul, ol) > li > :is(ul, ol)::before,
  & > .callout-content > :is(ul, ol) > li > :is(ul, ol)::after { display: none !important; content: none !important; }
 
- /* Two-column editorial rows inside each stratum panel */
+ /* Two-column editorial rows inside each stratum panel (aligned to method-panel typography) */
  & > .callout-content > :is(ul, ol) > li > :is(ul, ol) > li {
-  position: relative !important; margin: 0 !important; padding: .58rem 0 .58rem 11.8rem !important;
-  border: 0 !important; border-top: 1px dashed color-mix(in srgb, var(--lv-accent) 18%, var(--background-modifier-border)) !important;
+  position: relative !important; margin: 0 !important; padding: .56rem 0 .56rem 11.5rem !important;
+  border: 0 !important; border-top: 1px solid color-mix(in srgb, var(--lv-accent) 14%, var(--background-modifier-border)) !important;
   background: none !important; box-shadow: none !important; transform: none !important;
-  font: 400 .92rem/1.75 var(--ac-sans) !important; color: color-mix(in srgb, var(--text-normal) 84%, transparent) !important;
+  font: 400 .88rem/1.75 var(--ac-sans) !important; color: var(--text-normal) !important;
   transition: background-color 200ms ease !important;
  }
  & > .callout-content > :is(ul, ol) > li > :is(ul, ol) > li:first-child { border-top: 0 !important; }
- & > .callout-content > :is(ul, ol) > li > :is(ul, ol) > li::before,
+ & > .callout-content > :is(ul, ol) > li > :is(ul, ol) > li::before {
+  content: "" !important; display: block !important; position: absolute !important;
+  left: 10.5rem; top: .72rem; bottom: .72rem; width: 1px;
+  background: var(--lv-accent); opacity: .22; pointer-events: none;
+  transition: opacity 220ms ease;
+ }
  & > .callout-content > :is(ul, ol) > li > :is(ul, ol) > li::after { display: none !important; content: none !important; }
 
- /* Left label column: restrained sans-serif + fine dot, clearly subordinate to Layer 1 serif heading */
+ /* Left label column: serif + hollow ring dot, matching method-panel index column */
  & > .callout-content > :is(ul, ol) > li > :is(ul, ol) > li > strong:first-of-type,
  & > .callout-content > :is(ul, ol) > li > :is(ul, ol) > li > p:first-of-type > strong:first-of-type {
-  position: absolute !important; left: 0; top: .62rem; width: 11rem;
-  display: flex !important; align-items: baseline; gap: .45em;
+  position: absolute !important; left: 0; top: .58rem; width: 9.8rem;
+  display: flex !important; align-items: baseline; gap: .48em;
   margin: 0 !important; padding: 0 !important; border: 0 !important; background: none !important; box-shadow: none !important;
-  font: 600 .9rem/1.55 var(--ac-sans) !important; letter-spacing: .015em !important; color: var(--lv-ink) !important;
+  font: 500 .88rem/1.62 var(--ac-serif) !important; letter-spacing: .01em !important; color: var(--lv-ink) !important;
  }
  & > .callout-content > :is(ul, ol) > li > :is(ul, ol) > li > strong:first-of-type::before,
  & > .callout-content > :is(ul, ol) > li > :is(ul, ol) > li > p:first-of-type > strong:first-of-type::before {
   content: "" !important; flex: 0 0 auto; width: 5px; height: 5px; border-radius: 50%;
-  background: var(--lv-accent); transform: translateY(-1px);
-  transition: transform 240ms var(--lv-ease);
+  border: 1px solid var(--lv-accent); background: transparent; opacity: .65;
+  transform: translateY(-2px);
+  transition: background-color 180ms ease, opacity 180ms ease;
  }
  & > .callout-content > :is(ul, ol) > li > :is(ul, ol) > li > strong:first-of-type + br,
  & > .callout-content > :is(ul, ol) > li > :is(ul, ol) > li > p:first-of-type > strong:first-of-type + br { display: none !important; }
@@ -30388,7 +30406,8 @@ html body .callout.callout.callout.callout.callout.callout.callout.callout[data-
   & > .callout-content > :is(ul, ol) > li:hover > strong:first-of-type,
   & > .callout-content > :is(ul, ol) > li:hover > p:first-of-type > strong:first-of-type { background-size: 100% 2px, 100% 1px !important; }
   & > .callout-content > :is(ul, ol) > li:hover > :is(ul, ol) { border-color: color-mix(in srgb, var(--lv-accent) 48%, transparent) !important; }
-  & > .callout-content > :is(ul, ol) > li > :is(ul, ol) > li:hover > :is(strong, p > strong):first-of-type::before { transform: translateY(-1px) scale(1.4); }
+  & > .callout-content > :is(ul, ol) > li > :is(ul, ol) > li:hover::before { opacity: .55; }
+  & > .callout-content > :is(ul, ol) > li > :is(ul, ol) > li:hover > :is(strong, p > strong):first-of-type::before { background: var(--lv-accent); opacity: 1; }
  }
 
  @container (max-width: 500px) {
@@ -30396,6 +30415,7 @@ html body .callout.callout.callout.callout.callout.callout.callout.callout[data-
   & > .callout-title .callout-title-inner::after { display: none !important; }
   & > .callout-content > :is(ul, ol) > li { padding-left: 2.2rem !important; }
   & > .callout-content > :is(ul, ol) > li > :is(ul, ol) > li { padding-left: 0 !important; }
+  & > .callout-content > :is(ul, ol) > li > :is(ul, ol) > li::before { display: none !important; }
   & > .callout-content > :is(ul, ol) > li > :is(ul, ol) > li > :is(strong, p > strong):first-of-type {
    position: static !important; width: auto; margin-bottom: .15rem !important;
   }

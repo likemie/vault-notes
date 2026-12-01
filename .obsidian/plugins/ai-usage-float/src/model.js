@@ -4,7 +4,7 @@ const PROVIDERS = {
   codex: { title: "GPT / Codex", scope: "Codex 订阅", source: "Codex CLI" },
   claude: { title: "Claude", scope: "Claude Code 订阅", source: "Claude Code" },
   antigravity: { title: "Antigravity", scope: "", source: "Antigravity 桌面端" },
-  grok: { title: "Grok", scope: "SuperGrok 积分", source: "Grok Build" },
+  grok: { title: "Grok", scope: "Grok 订阅额度", source: "Grok Build" },
 };
 const KEYS = Object.keys(PROVIDERS);
 const INTERVALS = [0, 1, 5, 10, 15, 30];

@@ -192,8 +192,42 @@ function grokWindows(result) {
   }] };
 }
 
+async function grokUsage(path, signal) {
+  let output;
+  try {
+    output = await command(path, ["usage", "--json"], signal, {
+      timeout: 14_000, env: { ...process.env, PATH: cliDirectories().join(":") },
+    });
+  } catch (error) {
+    signal.throwIfAborted();
+    const message = text(error.message, 1024).toLowerCase();
+    if (/can't show your plan's usage here yet|unexpected argument ['\"]--json['\"]|unrecognized subcommand ['\"]usage['\"]/.test(message)) {
+      return null;
+    }
+    if (/not logged in|please (?:log|sign) in|authentication required|unauthorized|grok login/.test(message)) {
+      throw new SourceError("auth", "请在 Grok Build 中登录订阅账号。");
+    }
+    throw new SourceError("offline", error.killed ? "Grok 额度查询超时。" : "Grok Build 未能返回订阅额度。");
+  }
+  let result;
+  try {
+    result = JSON.parse(output);
+  } catch {
+    throw new SourceError("offline", "Grok Build 返回的额度数据无法读取。");
+  }
+  const plan = text(result?.plan);
+  const used = percent(result?.usedPercent);
+  if (result?.status !== "ok" || !plan || used === null) {
+    throw new SourceError("unsupported", "Grok Build 暂未提供可用的订阅额度。");
+  }
+  const name = { weekly: "每周积分", monthly: "每月积分" }[text(result.period)] ?? "当前周期积分";
+  return row("grok", [{ id: "credits", name, remaining: 100 - used, resetAt: isoTimestamp(result.resetsAt) }], { plan });
+}
+
 async function grok(signal) {
   const path = await executable("grok", "grok");
+  const usage = await grokUsage(path, signal);
+  if (usage) return [usage];
   const result = await rpc("grok", path, ["agent", "stdio"], {
     protocolVersion: "1", clientCapabilities: { fs: { readTextFile: false, writeTextFile: false }, terminal: false },
   }, "_x.ai/billing", signal);

@@ -12,7 +12,7 @@ var require_model = __commonJS({
       codex: { title: "GPT / Codex", scope: "Codex \u8BA2\u9605", source: "Codex CLI" },
       claude: { title: "Claude", scope: "Claude Code \u8BA2\u9605", source: "Claude Code" },
       antigravity: { title: "Antigravity", scope: "", source: "Antigravity \u684C\u9762\u7AEF" },
-      grok: { title: "Grok", scope: "SuperGrok \u79EF\u5206", source: "Grok Build" }
+      grok: { title: "Grok", scope: "Grok \u8BA2\u9605\u989D\u5EA6", source: "Grok Build" }
     };
     var KEYS2 = Object.keys(PROVIDERS2);
     var INTERVALS2 = [0, 1, 5, 10, 15, 30];
@@ -380,8 +380,42 @@ var require_collectors = __commonJS({
         resetAt: isoTimestamp(period?.end) ?? isoTimestamp(config?.billingPeriodEnd)
       }] };
     }
+    async function grokUsage(path, signal) {
+      let output;
+      try {
+        output = await command(path, ["usage", "--json"], signal, {
+          timeout: 14e3,
+          env: { ...process.env, PATH: cliDirectories().join(":") }
+        });
+      } catch (error) {
+        signal.throwIfAborted();
+        const message = text2(error.message, 1024).toLowerCase();
+        if (/can't show your plan's usage here yet|unexpected argument ['\"]--json['\"]|unrecognized subcommand ['\"]usage['\"]/.test(message)) {
+          return null;
+        }
+        if (/not logged in|please (?:log|sign) in|authentication required|unauthorized|grok login/.test(message)) {
+          throw new SourceError("auth", "\u8BF7\u5728 Grok Build \u4E2D\u767B\u5F55\u8BA2\u9605\u8D26\u53F7\u3002");
+        }
+        throw new SourceError("offline", error.killed ? "Grok \u989D\u5EA6\u67E5\u8BE2\u8D85\u65F6\u3002" : "Grok Build \u672A\u80FD\u8FD4\u56DE\u8BA2\u9605\u989D\u5EA6\u3002");
+      }
+      let result;
+      try {
+        result = JSON.parse(output);
+      } catch {
+        throw new SourceError("offline", "Grok Build \u8FD4\u56DE\u7684\u989D\u5EA6\u6570\u636E\u65E0\u6CD5\u8BFB\u53D6\u3002");
+      }
+      const plan = text2(result?.plan);
+      const used = percent(result?.usedPercent);
+      if (result?.status !== "ok" || !plan || used === null) {
+        throw new SourceError("unsupported", "Grok Build \u6682\u672A\u63D0\u4F9B\u53EF\u7528\u7684\u8BA2\u9605\u989D\u5EA6\u3002");
+      }
+      const name = { weekly: "\u6BCF\u5468\u79EF\u5206", monthly: "\u6BCF\u6708\u79EF\u5206" }[text2(result.period)] ?? "\u5F53\u524D\u5468\u671F\u79EF\u5206";
+      return row("grok", [{ id: "credits", name, remaining: 100 - used, resetAt: isoTimestamp(result.resetsAt) }], { plan });
+    }
     async function grok(signal) {
       const path = await executable("grok", "grok");
+      const usage = await grokUsage(path, signal);
+      if (usage) return [usage];
       const result = await rpc("grok", path, ["agent", "stdio"], {
         protocolVersion: "1",
         clientCapabilities: { fs: { readTextFile: false, writeTextFile: false }, terminal: false }
