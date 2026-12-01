@@ -12,7 +12,7 @@ subtype: policy
 region: europe
 fact_region: "europe"
 fact_kind: "policy"
-fact_related_count: 66
+fact_related_count: 64
 fact_related_level: 6
 fact_related_stars: "💎💎"
 fact_related_color: "#fecdd3"
@@ -53,7 +53,6 @@ related_concepts:
   - "[[European Education Space]]"
   - "[[Geopolitics of Higher Education]]"
   - "[[Global Universities Rankings]]"
-  - "[[Alienation]]"
   - "[[Pluriverse]]"
 related_theories:
   - "[[Panopticism]]"
@@ -74,11 +73,9 @@ related_facts:
   - "[[EU]]"
   - "[[European Standards and Guidelines]]"
   - "[[Erasmus Programme]]"
-  - "[[Achieve]]"
   - "[[European University Association]]"
   - "[[Bologna Follow-Up Group]]"
   - "[[European Association for Quality Assurance in Higher Education]]"
-  - "[[Higher Education Act of 1965]]"
   - "[[European Quality Assurance Register for Higher Education]]"
   - "[[European Tertiary Education Register]]"
   - "[[Database of External Quality Assurance Results]]"
@@ -97,10 +94,11 @@ related_arguments:
   - "[[Argument_Chou_2017_PolSoc]]"
   - "[[Argument_Indrarajah_2026_NJCIE]]"
   - "[[Argument_Dang_2017_ORE]]"
+  - "[[Argument_Demantowsky_Waldis_2014_HistoryEducation]]"
 confidence: high
 status: active
 created: 2026-06-29
-updated: 2026-11-19
+updated: 2026-12-01
 ---
 
 ---
@@ -130,7 +128,7 @@ updated: 2026-11-19
 > [!citation-card] 1999 年《博洛尼亚宣言》核心目标
 > 欧洲高等教育区是一项至关重要的战略，旨在促进欧洲公民的流动性与[[Employability|就业能力]]，并提升欧洲高等教育体系的国际竞争力和吸引力；各成员国承诺在 2010 年前建立一个清晰、易懂且相互可比的学位架构体系。[[Argument_Yu_Xie_2025_JHE|(余婧然和谢爱磊, 2025, p. 11)]]
 >
-> *The European Higher Education Area is a key way to promote the mobility and employability of citizens and the international competitiveness and attractiveness of European higher education; signatories commit to coordinating policies to [[Achieve|achieve]] a system of easily readable and comparable degrees.*
+> *The European Higher Education Area is a key way to promote the mobility and employability of citizens and the international competitiveness and attractiveness of European higher education; signatories commit to coordinating policies to achieve a system of easily readable and comparable degrees.*
 
 ---
 
@@ -153,14 +151,14 @@ updated: 2026-11-19
 
 > [!pathways] 实施路径
 > - **跨国议程设计** 通过每 2–3 年召开的部长级峰会发布联合公报，由 BFUG 常设协调执行。[[Argument_Grek_2024_EERJ|(Grek & Russell, 2024, pp. 221–222)]]
-> - **成员国法定转化** 各成员国通过修改国内[[Higher Education Act of 1965|高等教育法]]案，将三级学制架构与 ECTS 学分转化为国内法定规范。[[Argument_Garcia_Garrido_2009_SpainEU|(García Garrido, 2009, pp. 332–333)]]
+> - **成员国法定转化** 各成员国通过修改国内高等教育法案，将三级学制架构与 ECTS 学分转化为国内法定规范。[[Argument_Garcia_Garrido_2009_SpainEU|(García Garrido, 2009, pp. 332–333)]]
 > - **中介与高校落实** 高校修订教学计划并推行以学习成果为导向的培养方案，质保中介依据 ESG 实施外部评估与认证。[[Argument_Grek_2024_EERJ|(Grek & Russell, 2024, pp. 221, 223)]]
 
 ---
 
-> [!tension]- 治理维度核心制度冲突
-> - **政府间自愿协商 vs 超国家规制吸纳** 传统上教育事务属于各民族国家严格把守的主权禁区（《罗马条约》与《马斯特里赫特条约》明确排除了超国家统一教育立法）；然而[[António Nóvoa|安东尼奥·诺瓦]]（António Nóvoa, 2002）与[[Jason Beech|杰森·比奇]]（[[Argument_Beech_2009_GlobalGarden|Beech, 2009b, p. 343]]）指出，欧盟受限于[[Subsidiarity Principle|辅助性原则]]无法强行推行统一立法，因而演化出影响成员国教育政策的三重互补治理机制：① 倡导“最佳实践”展示与政策对话；② 设立量化指标体系与基准指标实施软法施压；③ 依托博洛尼亚进程构建“欧洲高等教育区”，通过学制架构、ECTS 学分与质保认证的标准整合，在形式上尊重国家边界的同时实质推行超国家一体化。随着欧盟委员会将博洛尼亚进程与欧盟研发框架计划及[[Erasmus Programme|伊拉斯谟计划]]深度捆绑，区域治理机构逐步反向吸纳并削弱了成员国对高教系统的自主控制力（[[Argument_Chou_2017_PolSoc|Chou & Ravinet, 2017]]；[[Argument_Yu_Xie_2025_JHE|余婧然和谢爱磊, 2025, p. 11]]）。
-> - **形式化指标趋同 vs 内部深层病理固化** 部分成员国在法案上高度标榜对齐博洛尼亚标准（如出台 4+1 或 3+2 学制新规），但大学内部的选聘考核却被激进的地方分权与地方保护主义俘获，出现严重的[[Academic Inbreeding|学术近亲繁殖]]（高达 95%）与跨区域学者排斥，使跨国趋同退化为行政纸面工程。[[Argument_Garcia_Garrido_2009_SpainEU|(García Garrido, 2009, pp. 332–333)]]
+> [!tension] 政府间自愿协调 vs 超国家规制吸纳
+> - **政府间自愿主义立场** 依据《欧洲联盟运作条约》与既往条约确立的[[Subsidiarity Principle|辅助性原则]]，教育事务原则上属于各民族国家保留权限，超国家统一立法被明确排除；博洛尼亚进程形式上立足于政府间自愿签署的部长级公报、相互承认与“最佳实践”对话，保留各国高等教育体制自主权。
+> - **超国家治理与规训吸纳** [[António Nóvoa|安东尼奥·诺瓦]]（António Nóvoa, 2002）、[[Jason Beech|杰森·比奇]]（[[Argument_Beech_2009_GlobalGarden|Beech, 2009b, p. 343]]）及后续学者指出，借助量化基准、学制与 ECTS 学分对齐、质保认证以及欧盟研发框架计划和[[Erasmus Programme|伊拉斯谟计划]]的资源绑定，区域治理机构实质上绕开了立法禁区并反向吸纳协调机制，削弱了成员国政府对高教系统的自主控制力（[[Argument_Chou_2017_PolSoc|Chou & Ravinet, 2017]]；[[Argument_Yu_Xie_2025_JHE|余婧然和谢爱磊, 2025, p. 11]]）。
 
 ---
 
@@ -169,6 +167,7 @@ updated: 2026-11-19
 > - **从单一政策协调向复合[[Epistemic Infrastructure|认识论基础设施]]演变** 摆脱了最初仅依赖单一政策文件的局限，深化演进为由标准（ESG）、注册机构（[[European Quality Assurance Register for Higher Education|EQAR]]）、微观高校注册库（[[European Tertiary Education Register|ETER]]）与质保数据库（[[Database of External Quality Assurance Results|DEQAR]]）构成的多行动者、多标尺认识论基础设施；质量保障从最初的技术核验工具转化为驱动博洛尼亚深化与全欧高教一体化的核心引擎。[[Argument_Grek_2024_EERJ|(Grek & Russell, 2024, pp. 216, 230–232)]]
 > - **激发高校的[[Geopolitics|地缘政治]]能动性** 实证研究确证，高校能在多层级权力网络中展现出卓越能动性，超越国家政策与地缘政治动荡被动承受者的传统角色，通过跨国联盟、共同学位及空间布局直接参与塑造高等教育地缘秩序。[[Argument_Yu_Xie_2025_JHE|(余婧然和谢爱磊, 2025, p. 11)]]
 > - **推动欧洲大陆传统体制行政现代化** 促使德、法、意等传统中央集权或讲座制国家打破繁琐终身文凭体系，推动课程大纲向强调就业能力（[[Employability]]）与学习产出的模块化转型。
+> - **随堂考核差异化接口在德国历史师资培养中的失灵** 在德国高校历史师资培养中，博洛尼亚进程确立的随堂过程性考核（*studienbegleitende Prüfungen*）本可为按学习状态实施个体化差异评价提供重要制度接口；但现实中的学业评价长期收缩在狭窄分数区间内，强烈偏向统一评定“良好”（*gut*）等级，不及格仅见于极端例外，既不奖赏积极投入，也难以清晰标示能力短板以激发改进。[[Argument_Demantowsky_Waldis_2014_HistoryEducation|(Demantowsky & Waldis, 2014, p. 112)]]
 
 > [!effect-table]- 实施规模与跨国对标指标
 > <span class="fact-policy-eval-table-marker" aria-hidden="true"></span>
@@ -184,35 +183,42 @@ updated: 2026-11-19
 
 > [!debates] 政策争议与理论反思
 >
-> > [!axis] 争议一：[[State Educational Sovereignty|国家教育主权]]的隐性让渡与区域治理吸纳
-> > 博洛尼亚进程是平等的政府间自愿协调，还是欧盟委员会推行超国家规训的特洛伊木马？
+> > [!axis] [[State Educational Sovereignty|国家教育主权]]的隐性让渡与区域治理吸纳
+> > 博洛尼亚进程是平等的政府间自愿协调，还是欧盟委员会推行超国家规训的通道？
+> >
 > > - **官方辩护** 强调进程严格遵循[[Subsidiarity Principle|辅助性原则]]，完全建立在自愿互认基础之上，尊重各国学术传统。
 > > - **地缘政治解构** 余婧然与谢爱磊援引 [[Argument_Chou_2017_PolSoc|Chou and Ravinet (2017)]] 指出，协调机制逐渐被区域治理机构（如欧盟委员会）吸纳，实际上削弱了欧盟各国政府对高等教育的直接控制权，重构了高等教育的权力地理。[[Argument_Yu_Xie_2025_JHE|(余婧然和谢爱磊, 2025, p. 11)]]
 >
-> > [!axis] 争议二：高校能动性的制度边界与英国脱欧对照
+> > [!axis] 高校能动性的制度边界与英国脱欧对照
 > > 高校面对地缘政治变迁与区域治理框架是消极受体还是战略行动者？
+> >
 > > - **高校能动性例证** 在博洛尼亚进程中，大学组织（如欧洲大学协会）积极参与议程设置，左右了治理空间秩序的重组。
 > > - **英国脱欧（Brexit）的反向验证** 与博洛尼亚的制度融入形成对比，英国大学在脱欧后因丧失欧盟科研资助与生源渠道，主动加速在欧陆布局分校与跨境项目，试图通过跨国网络再嵌入规避风险（Marginson, 2022; Courtois & Veiga, 2022）。
 >
-> > [!axis] 争议三：表面趋同修辞掩盖深层[[Academic Inbreeding|学术近亲繁殖]]与质量赤字
-> > 博洛尼亚学位体系的机械套用能否自动催生世界一流大学？
-> > - **政界政绩修辞** 南欧等国政客与高校行政层频频将学制改革包装为对标欧洲空间、融入现代化的成功典范。
-> > - **比较学者实证批判** [[José Luis García Garrido|何塞·路易斯·加西亚·加里多]]（[[José Luis García Garrido]]）尖锐指出，西班牙等国在立法上高唱博洛尼亚欧洲主义，但实质上耗费了大量时间却难见实效。大学法案借自治之名将人事与财权下放给自治区，反而助长了地方孤立主义与学术近亲繁殖（教师多由本校嫡系提拔，外地学者遭排斥）；新学制大纲不仅未促进趋同，反而造成地方分割。此外，大学在软科[[Academic Ranking of World Universities|世界大学学术排名]]与[[Times Higher Education World University Rankings|泰晤士高等教育世界大学排名]]中表现低迷，博洛尼亚对标彻底沦为掩盖质量危机的表面修辞。[[Argument_Garcia_Garrido_2009_SpainEU|(García Garrido, 2009, pp. 332–333)]]
+> > [!axis] 表面趋同修辞与内部实质分化张力
+> > 博洛尼亚学位与随堂考核体系的引入，能否自动纠治高校内部的制度惯性与评价均质化？
+> >
+> > - **政界政绩修辞** 南欧等国政客与高校行政层频频将学制改革（如出台 4+1 或 3+2 新规）包装为对标欧洲空间、融入现代化的成功典范。
+> > - **南欧大学结构实证批判** [[José Luis García Garrido|何塞·路易斯·加西亚·加里多]]（[[José Luis García Garrido]]）指出，西班牙等国在立法上高唱博洛尼亚欧洲主义，但大学法案借自治之名将人事与财权下放给自治区，助长了地方孤立主义与严重的[[Academic Inbreeding|学术近亲繁殖]]（高达 95%，教师多由本校嫡系提拔，外地学者遭排斥）；新学制大纲助长了地方分割，且大学在软科[[Academic Ranking of World Universities|世界大学学术排名]]与[[Times Higher Education World University Rankings|泰晤士高等教育世界大学排名]]中表现低迷，博洛尼亚对标沦为掩盖质量危机的表面修辞。[[Argument_Garcia_Garrido_2009_SpainEU|(García Garrido, 2009, pp. 332–333)]]
+> > - **德国历史师资培养的评价趋同反差** [[Argument_Demantowsky_Waldis_2014_HistoryEducation|Demantowsky and Waldis (2014, p. 112)]] 观察到，博洛尼亚进程的随堂过程性考核原则在理论上有助于在师资培养阶段依学习状态实施差异化评价，但在德国高校历史师范现实评价中，成绩分布高度收窄并偏向统一的“良好”等级，未能实质打破教师能力均质化假定。
 >
-> > [!axis] 争议四：知识欧洲修辞下的资本化操演与[[Regimes of Truth|真理体制]]重构
+> > [!axis] 知识欧洲修辞下的资本化操演与[[Regimes of Truth|真理体制]]重构
 > > 博洛尼亚进程是建设欧洲文化智识共同体的[[The Sublime|崇高]]方案，还是[[Neoliberalism|新自由主义]]重塑高教市场的工具？
+> >
 > > - **官方文化主义修辞** 1999 年《索邦宣言》声称欧洲不仅属于欧元与银行，也必须成为以知识为基础的智识与文化共同体。
 > > - **福柯权力-知识理论批判** [[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|Pasias and Roussakis (2009)]] 解构指出，“知识欧洲”构成了欧盟权力-知识的规训蓝图；欧盟委员会积极介入博洛尼亚进程，其实质是将高等教育学位与学分改造为适应全球劳动力流动、可消费且可替换的商业化无形资本，依托[[Open Method of Coordination|开放协调法]]（OMC）与资历框架将高校纳入[[Panopticism|全景敞视]]监控网络。[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|(Pasias & Roussakis, 2009, pp. 480, 488–492)]]
 >
-> > [!axis] 争议五：[[Bologna Process Export Thesis|博洛尼亚进程输出假说]]与[[Global Regionalisms|全球区域主义]]的多元自主性
+> > [!axis] [[Bologna Process Export Thesis|博洛尼亚进程输出假说]]与[[Global Regionalisms|全球区域主义]]的多元自主性
 > > 博洛尼亚进程是全球高等教育区域合作的普适模板，还是特定历史制度脉络的区域产物？
+> >
 > > - **输出假说（Export Thesis）** 传统欧洲高等教育研究与新[[Comparative Regionalism|比较区域主义]]常预设博洛尼亚进程作为全球高等教育一体化的标准范本，主张其他地理区域主要通过政策借鉴、竞争或[[Mimesis|模仿]]吸收其经验。
 > > - **实证批判** [[Argument_Chou_2017_PolSoc|Chou and Ravinet (2017)]] 通过实地调研指出，东南亚等地区早在博洛尼亚进程之前已开展内生的高教政策合作；[[SEAMEO RIHED]]的区域测绘报告明确警惕博洛尼亚的大一统路径并建议规避；东南亚国家基于国家主权维护与[[ASEAN|东盟]]方式，自主选择了以大学结网与政府柔性协调并存的多元化路径，反驳了单向扩散预设。[[Argument_Chou_2017_PolSoc|(Chou & Ravinet, 2017, pp. 153–156)]]
 > > - **去殖民视角反思** [[Argument_Indrarajah_2026_NJCIE|Indrarajah (2026, pp. 4, 7–8)]] 进一步揭示，东盟在构建高等教育共同空间时试图复制博洛尼亚进程以促进[[Student Mobility|学生流动]]与学分互认，但这一跨国[[Policy Borrowing|政策借用]]将欧洲标准预设为理想范本，再生产了“前宗主国为高教专家、被剥削国必须模仿其机制与成果”的单向知识流动与新殖民性；加之欧盟外交官公开强调借助跨国教育合作施加[[Soft Power|软实力]]影响以巩固地缘利益，东南亚区域主义亟需引入[[Epistemology|认识论]]去殖民实践与本土原住民哲学以破除对博洛尼亚模式的技术迷信。
 > > - **双向互鉴与柔性协调反思** 邓（[[Argument_Dang_2017_ORE|Dang, 2017, pp. 6–13]]）指出，东盟官员与高教行动者在[[Asia-Europe Meeting|亚欧会议]]与[[SHARE Programme|SHARE 项目]]互动中明确拒绝克隆博洛尼亚模式，批评欧洲将协调视作推行统一规则的刚性拘束；东盟将协调界定为尊重多样性与寻求共同参照的交响乐团协奏与持续旅程，促使跨大洲合作从单向规范输出转向对等互学互鉴。[[European University Association|欧洲大学协会]]亦公开表明博洛尼亚进程不以消解或统一各成员国国民教育体系为目标，展现出区域模式在跨洲对话中的自我界限省思。[[Argument_Dang_2017_ORE|(Dang, 2017, pp. 11–13)]]
 >
-> > [!axis] 争议六：政府间博洛尼亚进程的动能衰竭与认识论基础设施转型
+> > [!axis] 政府间博洛尼亚进程的动能衰竭与认识论基础设施转型
 > > 博洛尼亚进程的传统政府间协调模式是否已经耗尽政治动力？
+> >
 > > - **博洛尼亚疲惫论** 历经二十余年发展，诸多国家代表反映每两年一次的部长级公报陷入重复陈述与动能衰减（TL int.），自上而下的政府间政治磋商日益难以撬动深层体制变革。[[Argument_Grek_2024_EERJ|(Grek & Russell, 2024, pp. 220–222)]]
 > > - **认识论基础设施超越论** 格雷克与拉塞尔（[[Argument_Grek_2024_EERJ|Grek & Russell, 2024]]）指出，欧洲高教质保的重心已“超越博洛尼亚”（Beyond Bologna），转向由元标准（ESG）、数字化注册库（DEQAR、ETER）与跨国专家网络构成的认识论基础设施，通过持续的常态化[[Commensuration|通约]]与数据可见性维持区域一体化动能。[[Argument_Grek_2024_EERJ|(Grek & Russell, 2024, pp. 216–218, 230–232)]]
 
@@ -222,7 +228,7 @@ updated: 2026-11-19
 > *Nóvoa (2002) has distinguished three mechanisms through which the European Union influences the educational policies of member states. The first is through promoting cooperation, an approach based on the presentation of 'best practices' and the development of a climate of dialogue. The second mechanism is through the establishment of indicators and benchmarks. The third mechanism that Nóvoa mentions is the creation of a 'European Higher Education Area' through the Bologna process.*
 
 > [!citation-card] 论大学近亲繁殖与博洛尼亚对标假象
-> 在大学层面，孤立主义甚至受到法律的鼓励。大学教职的近亲繁殖是一项被广泛批评的旧疾，但现行立法不仅未能予以纠治，反而提供了助长这种封闭的新土壤。目前尽管有许多政界人士和大学当局高调宣示欧洲主义，但人们一致确信：西班牙高校根本无法在 2010 年在所谓欧洲高等教育区内展开有效竞争，浪费了太多宝贵时间。国际排名中西班牙大学位次低迷，创造了极其不利的外部评价。[[Argument_Garcia_Garrido_2009_SpainEU|(García Garrido, 2009, pp. 332–333)]]
+> 在大学层面，孤立主义甚至受到法律的鼓励。大学教职的近亲繁殖是一项被广泛批评的旧疾，但现行立法未能予以纠治，还在客观上提供了助长这种封闭的新土壤。目前尽管有许多政界人士和大学当局高调宣示欧洲主义，但人们一致确信：西班牙高校根本无法在 2010 年在所谓欧洲高等教育区内展开有效竞争，浪费了太多宝贵时间。国际排名中西班牙大学位次低迷，创造了极其不利的外部评价。[[Argument_Garcia_Garrido_2009_SpainEU|(García Garrido, 2009, pp. 332–333)]]
 >
 > *At the moment, despite the manifestation of Europeanism of many politicians and university authorities, the unanimous conviction exists that Spain will not be fit to adequately compete in 2010 within the so-called European space of higher education. Too much time is being lost. If we look at the international evaluations, the image of the Spanish university from without is quite poor.*
 
@@ -237,21 +243,21 @@ updated: 2026-11-19
 >
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
-> | [[European Education Space]] | Concept | 博洛尼亚进程构成了欧洲构建统一高等教育空间最核心的体制平台。 |
-> | [[Erasmus Programme]] | Fact (Program) | 欧洲学分互认（ECTS）与学位对齐直接为伊拉斯谟[[Student Mobility\|跨国学生流动]]提供了制度支撑。 |
-> | [[European Standards and Guidelines]] | Fact (Policy) | 博洛尼亚部长级会议确立的全欧质保元标准与制度基石。 |
-> | [[Epistemic Infrastructure]] | Concept | Grek 与 Russell 用于解释欧洲高教质保如何超越博洛尼亚公报政治的[[Analytic Framework\|分析框架]]。 |
-> | [[Subsidiarity Principle]] | Concept | 条约限制超国家硬法立法权，促成博洛尼亚柔性协调与软治理模式的生成。 |
-> | [[State Educational Sovereignty]] | Concept | 民族国家高等教育主权在博洛尼亚趋同进程中面临超国家治理网络的隐性吸纳。 |
-> | [[Geopolitics of Higher Education]] | Concept | 余婧然与谢爱磊将博洛尼亚进程作为透视高校地缘政治能动性的关键案例。 |
-> | [[Academic Ranking of World Universities]] | Fact (Event) | 国际大学排名持续暴露出博洛尼亚形式趋同背后南欧部分国家的实质质量赤字。 |
-> | [[Global Universities Rankings]] | Concept | 衡量欧洲高等教育区全球学术竞争力与声誉的跨国量化评估工具系统。 |
-> | [[Sotiria Grek]] | Person | 提出认识论基础设施分析框架，解构欧洲高教质保与博洛尼亚进程演化的政策社会学家。 |
-> | [[António Nóvoa]] | Person | 提出欧盟软法治理三重机制与博洛尼亚趋同逻辑的比较教育学者。 |
-> | [[Jason Beech]] | Person | 揭示欧盟借助博洛尼亚进程进行超国家政策转移与治理重构的比较教育学者。 |
-> | [[José Luis García Garrido]] | Person | 深入剖析博洛尼亚进程在南欧成员国落地中的制度[[Alienation\|异化]]与质量困境的比较学者。 |
-> | [[Asia-Europe Meeting]] | Fact (Event) | 亚欧国家开展跨大洲高等教育对话、推动博洛尼亚经验反思与双向互鉴的政府间多边平台。[[Argument_Dang_2017_ORE\|(Dang, 2017, pp. 6–13)]] |
-> | [[SHARE Programme]] | Fact (Program) | 欧盟资助的东盟高等教育项目，构成博洛尼亚经验跨洲互动与双向对齐的关键实践载体。[[Argument_Dang_2017_ORE\|(Dang, 2017, pp. 11–13)]] |
+> | [[European Education Space]] | 概念 | 博洛尼亚进程构成了欧洲构建统一高等教育空间的核心体制平台。 |
+> | [[Epistemic Infrastructure]] | 概念 | Grek 与 Russell 用于解释欧洲高教质保如何超越博洛尼亚公报政治的[[Analytic Framework\|分析框架]]。 |
+> | [[Subsidiarity Principle]] | 概念 | 条约限制超国家硬法立法权，促成博洛尼亚柔性协调与软治理模式的生成。 |
+> | [[State Educational Sovereignty]] | 概念 | 民族国家高等教育主权在博洛尼亚趋同进程中面临超国家治理网络的隐性吸纳。 |
+> | [[Geopolitics of Higher Education]] | 概念 | 余婧然与谢爱磊将博洛尼亚进程作为透视高校地缘政治能动性的关键案例。 |
+> | [[Global Universities Rankings]] | 概念 | 衡量欧洲高等教育区全球学术竞争力与声誉的跨国量化评估工具系统。 |
+> | [[European Standards and Guidelines]] | 政策 | 博洛尼亚部长级会议确立的全欧质保元标准与制度基石。 |
+> | [[Erasmus Programme]] | 项目 | 欧洲学分互认（ECTS）与学位对齐直接为伊拉斯谟[[Student Mobility\|跨国学生流动]]提供了制度支撑。 |
+> | [[SHARE Programme]] | 项目 | 欧盟资助的东盟高等教育项目，构成博洛尼亚经验跨洲互动与双向对齐的关键实践载体。[[Argument_Dang_2017_ORE\|(Dang, 2017, pp. 11–13)]] |
+> | [[Academic Ranking of World Universities]] | 事件 | 国际大学排名持续暴露出博洛尼亚形式趋同背后南欧部分国家的实质质量赤字。 |
+> | [[Asia-Europe Meeting]] | 事件 | 亚欧国家开展跨大洲高等教育对话、推动博洛尼亚经验反思与双向互鉴的政府间多边平台。[[Argument_Dang_2017_ORE\|(Dang, 2017, pp. 6–13)]] |
+> | [[Sotiria Grek]] | 人物 | 提出认识论基础设施分析框架，解构欧洲高教质保与博洛尼亚进程演化的政策社会学家。 |
+> | [[António Nóvoa]] | 人物 | 提出欧盟软法治理三重机制与博洛尼亚趋同逻辑的比较教育学者。 |
+> | [[Jason Beech]] | 人物 | 揭示欧盟借助博洛尼亚进程进行超国家政策转移与治理重构的比较教育学者。 |
+> | [[José Luis García Garrido]] | 人物 | 深入剖析博洛尼亚进程在南欧成员国落地中的制度偏离与质量困境的比较学者。 |
 
 ---
 
@@ -263,3 +269,4 @@ updated: 2026-11-19
 > - [[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|Pasias and Roussakis (2009)]] — 从福柯权力-知识理论批判解构博洛尼亚进程如何作为知识欧洲支柱之一服务于经贸竞争与全景监控。
 > - [[Argument_Beech_2009_GlobalGarden|Beech (2009b)]] — 从跨国空间与[[Policy Borrowing|政策借用]]视角，剖析欧盟借助博洛尼亚进程等三重机制绕开辅助性原则推行趋同的逻辑。
 > - [[Argument_Grek_2024_EERJ|Grek and Russell (2024)]] — 论述欧洲高等教育质保如何超越政府间博洛尼亚进程并演进为复合认识论基础设施。
+> - [[Argument_Demantowsky_Waldis_2014_HistoryEducation|Demantowsky and Waldis (2014)]] — 以德国高校历史师资培养为例，说明博洛尼亚随堂考核接口虽具差异化评价潜力，却被“良好”等级均质化倾向所架空（p. 112）。

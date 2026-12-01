@@ -34,7 +34,6 @@ related_concepts:
   - "[[School Inspection]]"
   - "[[Evaluation Research]]"
   - "[[Topological Spatialisation]]"
-  - "[[Total War]]"
   - "[[Test Production]]"
   - "[[Data Infrastructure]]"
   - "[[Scoring Rubrics]]"
@@ -69,45 +68,35 @@ related_arguments:
 confidence: high
 status: stable
 created: 2026-09-18
-updated: 2026-11-02
+updated: 2026-12-01
 ---
 
 ---
-
-## 项目背景与立项契机
-
-校际比较测试构成了德国在经历 [[PISA]] 震荡后，由联邦各州协同推进的基础教育[[Output-Oriented Governance|产出导向治理]]与微观教学诊断的核心技术支柱。
 
 > [!claim] 项目定位
-> **校际比较测试（Vergleichsarbeiten，简称 VERA，包含小学 3 年级测试 VERA-3 与初中 8 年级测试 VERA-8）** 是德意志联邦共和国[[Standing Conference of the Ministers of Education and Cultural Affairs\|常设各州教育与文化部长会议]]（Standing Conference of the Ministers of Education and Cultural Affairs, KMK）于 2006 年确立的《[[Gesamtstrategie zum Bildungsmonitoring\|国家教育监测总体战略]]》（Gesamtstrategie zum Bildungsmonitoring）四大实证支柱之一；该项目通过对全德所有公立学校特定年级全体学生开展对标国家教育标准的普查性学业测试，向单体学校与各州教育行政部门提供细粒度诊断反馈。（[[Argument_Dedering_2009_EERJ\|Dedering, 2009, pp. 484–485]]；[[Argument_Hartong_2018_GSE\|Hartong, 2018, pp. 140–144]]）
+> **校际比较测试（Vergleichsarbeiten，简称 VERA，包含小学 3 年级测试 VERA-3 与初中 8 年级测试 VERA-8）** 是德意志联邦共和国[[Standing Conference of the Ministers of Education and Cultural Affairs|常设各州教育与文化部长会议]]（Standing Conference of the Ministers of Education and Cultural Affairs, KMK）于 2006 年确立的《[[Gesamtstrategie zum Bildungsmonitoring|国家教育监测总体战略]]》（Gesamtstrategie zum Bildungsmonitoring）四大实证支柱之一；该项目通过对全德所有公立学校特定年级全体学生开展对标国家教育标准的普查性学业测试，向单体学校与各州教育行政部门提供细粒度诊断反馈。（[[Argument_Dedering_2009_EERJ|Dedering, 2009, pp. 484–485]]；[[Argument_Hartong_2018_GSE|Hartong, 2018, pp. 140–144]]）
 
 > [!program-context] 项目背景
-> - **立项时间 / 周期** 2000 年代初由莱茵兰-普法尔茨、勃兰登堡等州率先先导研发，2006 年由 KMK 正式制度化为全国性常规监测项目，按学年定期常态化推进。[[Argument_Dedering_2009_EERJ\|(Dedering, 2009, pp. 484, 495)]]
-> - **发起方与资助机制** 由 KMK 统一部署，16 个联邦州教育部联合资助与协同推进，委托[[Institute for Educational Quality Improvement\|柏林教育质量发展研究所]]（IQB）作为国家[[Center of Calculation\|计算中心]]统一研发标定试题库与数字化任务平台。[[Argument_Hartong_2018_GSE\|(Hartong, 2018, p. 140)]]
-> - **覆盖范围与对象** 覆盖全德 16 个联邦州所有公立学校的小学 3 年级全体学生（VERA-3）与初中 8 年级全体学生（VERA-8），属于全样本普查性测试。[[Argument_Dedering_2009_EERJ\|(Dedering, 2009, p. 494)]]
-> - **核心问题导向** 扭转传统德意志联邦体系下各州教学大纲离散、各校评分主观性强以及大型国际测评无法指导具体学校改进的制度缺陷，建立全国统一的学业[[Criterion-Referenced Test\|标准参照]]系。
+> - **立项时间 / 周期** 2000 年代初由莱茵兰-普法尔茨、勃兰登堡等州率先先导研发，2006 年由 KMK 正式制度化为全国性常规监测项目，按学年定期常态化推进。[[Argument_Dedering_2009_EERJ|(Dedering, 2009, pp. 484, 495)]]
+> - **发起方与资助机制** 由 KMK 统一部署，16 个联邦州教育部联合资助与协同推进，委托[[Institute for Educational Quality Improvement|柏林教育质量发展研究所]]（IQB）作为国家[[Center of Calculation|计算中心]]统一研发标定试题库与数字化任务平台。[[Argument_Hartong_2018_GSE|(Hartong, 2018, p. 140)]]
+> - **覆盖范围与对象** 覆盖全德 16 个联邦州所有公立学校的小学 3 年级全体学生（VERA-3）与初中 8 年级全体学生（VERA-8），属于全样本普查性测试。[[Argument_Dedering_2009_EERJ|(Dedering, 2009, p. 494)]]
+> - **核心问题导向** 扭转传统德意志联邦体系下各州教学大纲离散、各校评分主观性强以及大型国际测评无法指导具体学校改进的制度缺陷，建立全国统一的学业[[Criterion-Referenced Test|标准参照]]系。
 
 ---
 
-## 方案设计与运行机制
-
-VERA 方案通过将国家教育标准转化为经过心理测量学标定的题库与数字化练习平台，实现了宏观治理目标向微观教学场景的精准传导。
-
 > [!claim] 核心机制假说
-> 通过建立对标国家教育标准的全样本普查测试与分层反馈机制，既为单体学校任课教师提供消除主观评价偏差的形成性教学诊断依据，又为各州教育部排查薄弱学校、实施定点行政干预与倾斜性资源配置提供客观事实支撑，同时在宪制禁止排名的约束下实现跨尺度拓扑远距离治理。（[[Argument_Dedering_2009_EERJ\|Dedering, 2009, pp. 493–494]]；[[Argument_Hartong_2018_GSE\|Hartong, 2018, pp. 144–146]]）
+> 通过建立对标国家教育标准的全样本普查测试与分层反馈机制，既为单体学校任课教师提供消除主观评价偏差的形成性教学诊断依据，又为各州教育部排查薄弱学校、实施定点行政干预与倾斜性资源配置提供客观事实支撑，同时在宪制禁止排名的约束下实现跨尺度拓扑远距离治理。（[[Argument_Dedering_2009_EERJ|Dedering, 2009, pp. 493–494]]；[[Argument_Hartong_2018_GSE|Hartong, 2018, pp. 144–146]]）
 
 > [!policy-design] 方案设计
-> - **测试学科与内容** 核心聚焦于德语（阅读理解、正字法、听力）与数学两个基础学科，命题严格对接 [[Standing Conference of the Ministers of Education and Cultural Affairs\|KMK]] 颁布的国家教育标准能力水平模型（Kompetenzstufenmodelle）。[[Argument_Dedering_2009_EERJ\|(Dedering, 2009, p. 495)]]
-> - **普查覆盖特征** 与 [[PISA]] 或 [[TIMSS]] 等抽样评估不同，VERA 采取全样本普查（Vollerhebung），纳入目标年级所有学校与班级，确保测试结果具备单所学校层面的直接指涉性。[[Argument_Dedering_2009_EERJ\|(Dedering, 2009, p. 494)]]
+> - **测试学科与内容** 核心聚焦于德语（阅读理解、正字法、听力）与数学两个基础学科，命题严格对接 [[Standing Conference of the Ministers of Education and Cultural Affairs|KMK]] 颁布的国家教育标准能力水平模型（Kompetenzstufenmodelle）。[[Argument_Dedering_2009_EERJ|(Dedering, 2009, p. 495)]]
+> - **普查覆盖特征** 与 [[PISA]] 或 [[TIMSS]] 等抽样评估不同，VERA 采取全样本普查（Vollerhebung），纳入目标年级所有学校与班级，确保测试结果具备单所学校层面的直接指涉性。[[Argument_Dedering_2009_EERJ|(Dedering, 2009, p. 494)]]
 > - **低利害诊断属性** 测试成绩严格不计入学生日常成绩册（Zeugnis），不作为升学或分流筛选依据；测试的核心功能在于校本自我评估与行政发展性监督，避免高利害问责引发的剧烈应试扭曲。
-> - **数字化题库与拓扑折叠** [[Institute for Educational Quality Improvement\|IQB]] 依托[[Item Response Theory\|项目反应理论]]（IRT）对试题难度与能力等级进行跨年等值标定，建立国家标准题库（Aufgabenpool）与在线任务平台；教师可随时下载匹配标准的能力训练题，实现国家标准向日常备课与课堂教学的直接拓扑折叠。[[Argument_Hartong_2018_GSE\|(Hartong, 2018, pp. 144–145)]]
+> - **数字化题库与拓扑折叠** [[Institute for Educational Quality Improvement|IQB]] 依托[[Item Response Theory|项目反应理论]]（IRT）对试题难度与能力等级进行跨年等值标定，建立国家标准题库（Aufgabenpool）与在线任务平台；教师可随时下载匹配标准的能力训练题，实现国家标准向日常备课与课堂教学的直接拓扑折叠。[[Argument_Hartong_2018_GSE|(Hartong, 2018, pp. 144–145)]]
 > - **双向反馈机制** IQB 与各州数据中心向参测学校出具班级与校级诊断报告，展示学生在各能力层级上的分布态势及与全州常模的对比；同时向州教育部提供匿名的学区与学校总体表现分布图。
 
 > [!citation-card] VERA 的微观治理价值与全域覆盖特征
-> 相比于抽样样本且局限于学业产出的大规模国际评估，校际比较测试通过全样本覆盖提供了实用治理价值更高的经验知识：
-> 
-> 校际比较测试和[[School Inspection\|学校督导]]被认为能够提供更适用于治理决策的实践知识。一方面，相对于大规模国际[[Evaluation Research\|评估研究]]，其信息价值的提升得益于并非依赖[[Random Sampling\|随机抽样]]，而是将特定年龄组的所有学生或某个联邦州的所有学校均纳入评估之中。另一方面，受访官员认为此类程序能够获取更多信息增量，从而更便于解释表现不佳的原因。（[[Argument_Dedering_2009_EERJ\|Dedering, 2009, p. 494]]）
-> 
+> 校际比较测试和[[School Inspection|学校督导]]被认为能够提供更适用于治理决策的实践知识。一方面，相对于依赖[[Random Sampling|随机抽样]]的大规模国际[[Evaluation Research|评估研究]]，其信息价值的提升得益于将特定年龄组的所有学生或某个联邦州的所有学校均纳入评估之中。另一方面，受访官员认为此类程序能够获取更多信息增量，从而更便于解释表现不佳的原因。[[Argument_Dedering_2009_EERJ|(Dedering, 2009, p. 494)]]
+>
 > *Comparative tests and school inspections presumably provide knowledge that is better applicable to governance decisions. On the one hand, an increase in informative value as compared to large-scale assessment studies is due to the fact that instead of referring to random samples, all of the students of a particular age group or all the schools in a particular Land are included in an evaluation. On the other hand, the interviewees believed that added information can be gained... thus facilitating the explanation of poor performance.*
 
 ---
