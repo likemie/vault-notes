@@ -15022,8 +15022,6 @@
     "Krol, 1980": "Krol, 1980",
     "Kron (2008)": "Kron, 2008",
     "Kron, 2008": "Kron, 2008",
-    "Krosnick & Alwin (1987)": "Krosnick & Alwin, 1987",
-    "Krosnick & Alwin, 1987": "Krosnick & Alwin, 1987",
     "Kroupova et al. (2021)": "Kroupova et al., 2021",
     "Kroupova et al., 2021": "Kroupova et al., 2021",
     "Krowka et al. (2017)": "Krowka et al., 2017",
@@ -30766,7 +30764,6 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/concepts/research-methodology/Order Effects.md",
         "wiki/methods/quantitative/Likert Scale.md"
       ],
       "title": ""
@@ -140872,21 +140869,6 @@
       ],
       "title": "Grundwissen Didaktik"
     },
-    "Krosnick & Alwin, 1987": {
-      "aliases": [
-        "Krosnick & Alwin, 1987",
-        "Krosnick & Alwin (1987)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Krosnick & Alwin, 1987"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/research-methodology/Order Effects.md"
-      ],
-      "title": ""
-    },
     "Kroupova et al., 2021": {
       "aliases": [
         "Kroupova et al., 2021",
@@ -156466,7 +156448,6 @@
       "seen_in": [
         "wiki/concepts/research-methodology/Heterogeneity.md",
         "wiki/concepts/research-methodology/Hypothesis.md",
-        "wiki/concepts/research-methodology/Order Effects.md",
         "wiki/concepts/research-methodology/Type I and Type II Errors.md",
         "wiki/concepts/research-methodology/Visual Data.md",
         "wiki/methods/quantitative/Likert Scale.md",

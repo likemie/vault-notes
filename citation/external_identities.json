@@ -21,7 +21,6 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/concepts/research-methodology/Order Effects.md",
         "wiki/methods/quantitative/Likert Scale.md"
       ],
       "title": ""
@@ -65760,14 +65759,6 @@
       ],
       "title": "Grundwissen Didaktik"
     },
-    "Krosnick & Alwin, 1987": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/research-methodology/Order Effects.md"
-      ],
-      "title": ""
-    },
     "Kroupova et al., 2021": {
       "datasets": [
         "metax:S2403"
@@ -75196,7 +75187,6 @@
       "seen_in": [
         "wiki/concepts/research-methodology/Heterogeneity.md",
         "wiki/concepts/research-methodology/Hypothesis.md",
-        "wiki/concepts/research-methodology/Order Effects.md",
         "wiki/concepts/research-methodology/Type I and Type II Errors.md",
         "wiki/concepts/research-methodology/Visual Data.md",
         "wiki/methods/quantitative/Likert Scale.md",
