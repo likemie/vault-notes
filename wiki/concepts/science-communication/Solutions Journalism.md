@@ -7,7 +7,7 @@ aliases:
 summary: "指基于实证证据对社会、环境与健康议题应对方案进行系统调查、成效评估与局限审视的严谨新闻实践范式；旨在克服传统轰动性负面报道引发的“新闻回避”与受众习得性无助，在肯定行动希望的同时恪守证据批判与反思边界。"
 type: concept
 domain: "science-communication"
-related_count: 16
+related_count: 15
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -29,7 +29,6 @@ related_concepts:
   - "[[Variable]]"
 related_theories: []
 related_methods:
-  - "[[Participatory Research]]"
   - "[[Randomised Controlled Trials]]"
   - "[[Experimental Research]]"
 related_instruments: []
@@ -42,7 +41,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-09-03
-updated: 2026-11-11
+updated: 2026-12-01
 ---
 
 ---
@@ -53,7 +52,7 @@ updated: 2026-11-11
 > [!concept-lens] 概念透镜
 > - **含义** 指向超越单纯“揭露灾难、冲突与腐败”的传统侦查报道模式，将新闻聚光灯对准“问题应对机制与实证评估”的建设性实践。
 > - **用途** 帮助研究者分析公众信息回避背后的心理防御机制、科技成果如何向公共政策与公民赋能转化，以及科学传播如何兼顾希望引导与反思批判。
-> - **边界** 严禁退化为缺乏证据支撑的企业公关通稿（[[Participatory Research\|PR]]）、非黑即白的英雄主义吹捧（Hero-worship）或廉价的情感慰藉（Fluff）。
+> - **边界** 严禁退化为缺乏证据支撑的企业公关通稿（PR）、非黑即白的英雄主义吹捧（Hero-worship）或廉价的情感慰藉（Fluff）。
 
 > [!citation-card] 关键表述
 > 权威调研一致表明，公众的新闻回避行为与负面轰动报道所带来的绝望与无力感紧密相关；受众真正期望从新闻中获得的是解决方案与行动希望。科学研究在回应重大社会挑战方面具有天然优势，是新闻界走出流量恶性竞争、赢回公众信任的核心力量。[[Argument_RoyalSociety_2026_ScienceForSociety\|(The Royal Society, 2026, pp. 59, 63)]]

@@ -37,12 +37,10 @@ related_concepts:
   - "[[Construct]]"
   - "[[Direct Instruction]]"
   - "[[Procedural Skill]]"
-  - "[[Co-regulated Learning]]"
-  - "[[Metacognition]]"
   - "[[High-Stakes Testing]]"
-  - "[[Curriculum Alignment]]"
   - "[[Confucian Heritage Cultures]]"
   - "[[Academic Achievement]]"
+  - "[[Curriculum Alignment]]"
   - "[[Operationalization]]"
   - "[[Homework]]"
   - "[[Rote Learning]]"
@@ -57,6 +55,7 @@ related_concepts:
   - "[[Epistemology]]"
   - "[[Discourse]]"
   - "[[Reliability]]"
+  - "[[Co-regulated Learning]]"
   - "[[Dialogue in Education]]"
   - "[[Learning Strategies]]"
   - "[[Formative Assessment]]"
@@ -72,7 +71,6 @@ related_concepts:
   - "[[Pragmatic Paradigm]]"
   - "[[Achievement and Aptitude Tests]]"
 related_theories:
-  - "[[Discursive Institutionalism]]"
   - "[[Knowledge Building Theory]]"
   - "[[Institutional Isomorphism]]"
 related_methods:
@@ -109,16 +107,16 @@ sources:
 part_of: ""
 status: active
 created: 2026-11-18
-updated: 2026-11-20
+updated: 2026-12-01
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Hogan_2013_ROE"
 argument_key: "Argument_Hogan_2013_ROE"
 argument_display_title: "Assessment and the logic of instructional practice in Secondary 3 English and mathematics classrooms in Singapore"
 argument_kind: "journal-article"
-argument_related_count: 70
-argument_related_level: 7
-argument_related_stars: "💎💎⭐"
+argument_related_count: 68
+argument_related_level: 6
+argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
 journal: "Review of Education"
 book_title: ""
@@ -351,7 +349,7 @@ issuing_organization: ""
 > [!spectrum] 四类教学策略知觉均值与梯队分化光谱
 > **讲授操练极（高频常态）** · **自主调节极（边缘低谷）**
 > - **传统教学（TI）** 数学 3.69，英语 3.45。教材大纲覆盖与习题记忆操练，构成日常教学高频基础。
-> - **显性直接教学（[[Discursive Institutionalism|DI]]）** 数学 3.67，英语 3.61。示范讲解、内容结构化与针对性练习纠错，均分居于首位。
+> - **显性直接教学（DI）** 数学 3.67，英语 3.61。示范讲解、内容结构化与针对性练习纠错，均分居于首位。
 > - **理解性教学（TfU）** 数学 3.38，英语 3.43。讲评反馈与目标传达保持平稳，全班研讨与小组探究显著受抑。
 > - **共同调节学习（CRLS）** 数学 3.01，英语 3.28。自评互评与反思监控全线处于最低边缘区间。
 

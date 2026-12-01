@@ -132,7 +132,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-06-13
-updated: 2026-11-21
+updated: 2026-12-01
 ---
 
 ---
@@ -256,7 +256,7 @@ updated: 2026-11-21
 > **以实验科学方法反躬审视科研资助机制与体制设计** 现代社会耗费数千亿美元资助科研，但在评估如何资助科学、如何组织科研团队时，极少运用科学家用来探索自然界的受控实验与因果检验方法。[[Pierre Azoulay|皮埃尔·阿祖莱]]（Pierre Azoulay）呼吁将[[Pragmatism in China|实验主义]]引入科技体制设计，通过实地[[Randomised Controlled Trials|随机对照试验]]、[[Mechanism Experiments|机制实验]]与断点准实验，系统评估同行评审模式、基金资助周期以及物理空间偶遇对科研创新的实质因果影响，推动国家科技决策从经验主义与政治直觉走向基于严谨科学方法的[[Output-Oriented Governance|循证治理]]。[[Argument_Wang_Barabasi_2021_Cambridge_Unit11|(Wang & Barabási, 2021, p. 251)]]; [[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 31–32)]]
 
 > [!claim] [[Argument_Liu_2023_NHB|Liu et al. (2023)]]
-> **科学学的反身方法论范畴与因果识别进路** 刘等人在《自然-人类行为》综述中指出，随着记录科学运行的大规模数据资源的出现，研究者将科学方法反身应用于科学系统本身，形成了现代科学学。科学学方法可划分为描述性与预测性进路（经验规律、经典回归、生成机制模型、机器学习深度表征）与因果推断进路（匹配与[[Fixed-Effect Model|固定效应]]、[[Difference-in-Differences|DID]]/[[Instrumental Variables|IV]]/[[Regression Discontinuity Design|RDD]] 准实验、实验室与田野随机对照试验）。通过将系统观察、微观数学建模与严格因果识别结合起来，科学方法反躬检验了关于同行评议、资助偏见与[[Scientific Productivity|学者生产力]]的传统信念，为优化国家科技政策提供了严谨的实证基底。[[Argument_Liu_2023_NHB|(Liu et al., 2023, pp. 314–317, 341–350, 368)]]
+> **科学学的反身方法论范畴与因果识别进路** 刘等人在《自然-人类行为》综述中指出，随着记录科学运行的大规模数据资源的出现，研究者将科学方法反身应用于科学系统本身，形成了现代科学学。科学学方法可划分为描述性与预测性进路（经验规律、经典回归、生成机制模型、机器学习深度表征）与因果推断进路（匹配与[[Fixed-Effect Model|固定效应]]、[[Difference-in-Differences|DID]]/[[Instrumental Variables|工具变量]]（IV）/[[Regression Discontinuity Design|RDD]] 准实验、实验室与田野随机对照试验）。通过将系统观察、微观数学建模与严格因果识别结合起来，科学方法反躬检验了关于同行评议、资助偏见与[[Scientific Productivity|学者生产力]]的传统信念，为优化国家科技政策提供了严谨的实证基底。[[Argument_Liu_2023_NHB|(Liu et al., 2023, pp. 314–317, 341–350, 368)]]
 
 ---
 

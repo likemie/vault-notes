@@ -7,7 +7,7 @@ aliases:
 summary: "由 John Sweller 于 1988 年创立的经典学习与教学设计理论，以人类工作记忆容量有限与长时记忆图式无限为核心架构，解构内在负荷、外在负荷与关联负荷，主张通过减少外在负荷、优化内在负荷以促进图式建构和自动化。"
 type: theory
 theory_field: "learning-science-cognitive-science"
-theory_related_count: 55
+theory_related_count: 54
 theory_related_level: 5
 theory_related_stars: "💎⭐⭐"
 theory_related_color: "#ffedd5"
@@ -59,7 +59,6 @@ related_concepts:
   - "[[Alienation]]"
 related_theories:
   - "[[Bounded Rationality]]"
-  - "[[Discursive Institutionalism]]"
 related_methods:
   - "[[Pre-test and Post-test]]"
   - "[[Questionnaire]]"
@@ -80,7 +79,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-06
-updated: 2026-11-28
+updated: 2026-12-01
 ---
 
 ---
@@ -111,7 +110,7 @@ updated: 2026-11-28
 > - **1988 — 理论提出与初创阶段** Sweller 提出手段—目的分析引发工作记忆超载，确立工作样例效应优于盲目解题的实验范式。
 > - **1990 年代 — 三维负荷模型与主观测量标准化** Paas 与 van Merriënboer 提出内在负荷（Intrinsic）、外在负荷（Extraneous）与关联负荷（Germane）的三维负荷结构，并开发 9 点李克特主观心智负荷量表。
 > - **1998 — 经典综合与教学效应群确立** Sweller、van Merriënboer 与 Paas 联合发表经典[[Document|文献]]，系统总结分心效应、[[Modality Effect|通道效应]]、冗余效应与专业反转效应（Expertise Reversal Effect）。
-> - **2006 — 最小指导批判与教学论争** Kirschner、Sweller 与 Clark 发表争议文章，断言未加指导的[[Constructivist Paradigm\|建构主义]]与[[Inquiry-Based Learning\|探究学习]]因引发工作记忆超载而彻底无效，主张回归[[Direct Instruction\|显性直接教学]]（Direct Instruction, [[Discursive Institutionalism|DI]]）。
+> - **2006 — 最小指导批判与教学论争** Kirschner、Sweller 与 Clark 发表争议文章，断言未加指导的[[Constructivist Paradigm\|建构主义]]与[[Inquiry-Based Learning\|探究学习]]因引发工作记忆超载而彻底无效，主张回归[[Direct Instruction\|显性直接教学]]（Direct Instruction, DI）。
 > - **2011 — 进化心理学基础整合** Sweller 结合 David C. Geary 进化心理学，提出生物初级知识与生物次级知识划分，论证次级学科知识必须依赖显性指导教学。
 > - **2023 — 学习科学边界审视与时序协同拓展** [[Argument_DeJong_2023_ERR\|De Jong et al. (2023)]] 系统反驳将探究等同于极简指导的狭隘解读，指出辅以支架的指导式探究能有效管理认知负荷，且探究前置（如[[Productive Failure\|生产性失败]]）能激活图式、提高后续讲授的认知接受度。
 > - **2026 — 生成式 AI 时代：负荷双向分化与[[Epistemic Friction\|认识论摩擦]]机制** [[Argument_Li_2026_CEAI\|Li et al. (2026)]] 揭示大语言模型（Large Language Model, LLM）在结构化设计中释放外在负荷赋能高阶探究，而在非结构化使用中切除关联负荷（认识论摩擦）导致认知侵蚀的双向分化机制。

@@ -8,10 +8,10 @@ aliases:
 summary: "历史制度主义与政策变迁分析中的渐进制度变迁核心机制；指在维持既有制度总体框架的前提下，通过向既有结构附加新规则、新行动者、新政策工具或新管理程序，随时间推移逐步改变原有制度地位、行为结构与治理后果的演进过程。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 47
-related_level: 4
-related_stars: "💎⭐"
-related_color: "#fdba74"
+related_count: 31
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 concept_field: political-economy-geopolitics
 tags:
   - theme/institutional-change
@@ -23,45 +23,29 @@ related_concepts:
   - "[[Institutional Drift]]"
   - "[[Institutional Conversion]]"
   - "[[Venue Shopping]]"
-  - "[[Alienation]]"
   - "[[Problem of Many Hands]]"
   - "[[Regulatory Ratchet]]"
-  - "[[Variable]]"
   - "[[Subversives]]"
-  - "[[Document]]"
-  - "[[Paradigm]]"
-  - "[[Liberalization]]"
   - "[[School Vouchers]]"
   - "[[Neoliberalism]]"
-  - "[[Composite-Standard Model]]"
-  - "[[Learning Gain]]"
   - "[[Operationalization]]"
+  - "[[Apprenticeship]]"
   - "[[National Large-Scale Assessments]]"
   - "[[Veto Possibilities]]"
   - "[[Enforcement Discretion]]"
-  - "[[Apprenticeship]]"
 related_theories:
   - "[[Historical Institutionalism]]"
   - "[[Theory of Gradual Institutional Change]]"
   - "[[Punctuated Equilibrium Theory]]"
   - "[[Path Dependence]]"
-  - "[[Realist Evaluation]]"
   - "[[Policy Instrumentation Theory]]"
-related_methods:
-  - "[[Analytic Framework]]"
-  - "[[Instrumental Variables]]"
-  - "[[Documentary Analysis]]"
-  - "[[Systematic Review]]"
+related_methods: []
 related_instruments: []
 related_persons:
   - "[[Kathleen Thelen]]"
-  - "[[James Mahoney]]"
   - "[[Jeroen van der Heijden]]"
-  - "[[Michael Fullan]]"
-  - "[[Charles Taylor]]"
   - "[[Ray Pawson]]"
 related_facts:
-  - "[[Integrated Programme]]"
   - "[[EU]]"
   - "[[SIMCE]]"
   - "[[SNED]]"
@@ -70,12 +54,12 @@ related_arguments:
   - "[[Argument_VanDerHeijden_2011_Politics]]"
   - "[[Argument_Streeck_Thelen_2005_OUP]]"
   - "[[Argument_Mahoney_Thelen_2009_Gradual_Institutional_Change]]"
-  - "[[Argument_Verger_2019_Discourse]]"
   - "[[Argument_Hippach-Schneider_Rieder_2022_RCIE]]"
+  - "[[Argument_Verger_2019_Discourse]]"
 confidence: high
 status: active
 created: 2026-10-11
-updated: 2026-11-20
+updated: 2026-12-01
 ---
 
 > [!def] Institutional Layering
@@ -156,7 +140,7 @@ updated: 2026-11-20
 > **变迁与再生产的理论分界** 审视当代经验文献对层叠概念的宽泛化应用，界定外围层叠究竟是推动了制度转型，还是充当护城河强化了既有制度核心。
 
 > [!claim] Van der Heijden, J.
-> **变迁与再生产的理论边界** 层叠必须随时间推移导致原有规则地位、结构或约束行为方式的质性改变；若在外围叠加新机构或新标准仅仅充当了吸收外部震荡的防震缓冲带，反倒强化了既有制度核心并推高了转换成本（如互联网 TCP/[[Integrated Programme|IP]] 协议与[[EU|欧盟]]预算锁定），该现象实质属于制度再生产与制度加固，不能泛化贴上层叠变迁的标签。[[Argument_VanDerHeijden_2011_Politics|(Van der Heijden, 2011, pp. 12–14)]]
+> **变迁与再生产的理论边界** 层叠必须随时间推移导致原有规则地位、结构或约束行为方式的质性改变；若在外围叠加新机构或新标准仅仅充当了吸收外部震荡的防震缓冲带，反倒强化了既有制度核心并推高了转换成本（如互联网 TCP/IP 协议与[[EU|欧盟]]预算锁定），该现象实质属于制度再生产与制度加固，不能泛化贴上层叠变迁的标签。[[Argument_VanDerHeijden_2011_Politics|(Van der Heijden, 2011, pp. 12–14)]]
 
 ---
 

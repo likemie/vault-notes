@@ -7,9 +7,9 @@ summary: "一种回溯性非实验研究设计，通过观察已发生的因变�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 30
-method_related_level: 3
-method_related_stars: "💎"
+method_related_count: 29
+method_related_level: 2
+method_related_stars: "⭐⭐"
 method_related_color: "#dcfce7"
 cssclasses:
   - method-manual
@@ -38,7 +38,6 @@ related_concepts:
   - "[[Single-sex Schools]]"
   - "[[Counterfactual]]"
 related_methods:
-  - "[[Instrumental Variables]]"
   - "[[Random Assignment]]"
   - "[[Quasi-Experimental Designs]]"
   - "[[Experimental Research]]"
@@ -56,13 +55,13 @@ related_facts: []
 confidence: medium
 status: draft
 created: 2026-07-12
-updated: 2026-11-11
+updated: 2026-12-01
 ---
 
 ---
 
 > [!def] Ex Post Facto Research
-> 事后回溯研究（ex POST facto research）字面意为"事后"，指通过观察已存在的条件或状态，并回溯搜索可能的因果因素来探索因果-效应关系的研究方法（p.304）。研究者从因[[Variable\|变量]]（DV）出发，逆向搜索已经发生、无法被操纵或控制的可能[[Independent Variable\|自变量]]（[[Instrumental Variables|IV]]），然后通过假设、检验、控制样本和匹配等方式试图建立因果联系（pp.304–305）。由于自变量已发生且无法被研究者操纵，[[Causality\|因果推断]]属于概率性因果关系的范畴（p.304）。
+> 事后回溯研究（ex POST facto research）字面意为"事后"，指通过观察已存在的条件或状态，并回溯搜索可能的因果因素来探索因果-效应关系的研究方法（p.304）。研究者从因[[Variable\|变量]]（DV）出发，逆向搜索已经发生、无法被操纵或控制的可能[[Independent Variable\|自变量]]（IV），然后通过假设、检验、控制样本和匹配等方式试图建立因果联系（pp.304–305）。由于自变量已发生且无法被研究者操纵，[[Causality\|因果推断]]属于概率性因果关系的范畴（p.304）。
 
 > [!method-scope] 方法范围
 > - **研究对象** 已发生的自然事件、条件或处理对后续结果的影响，如家庭暴力对学生成绩的影响、教师培训质量对教学效能的影响。

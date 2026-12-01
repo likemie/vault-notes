@@ -51,7 +51,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-28
-updated: 2026-11-19
+updated: 2026-12-01
 ---
 
 > [!claim] 核心定位
@@ -79,7 +79,7 @@ updated: 2026-11-19
 >
 >   - **2004** 正式转为欧洲高等教育质量保障协会（ENQA）。
 >   - **2005** 牵头研制的《欧洲高等教育区质量保障标准与准则》（ESG）在卑尔根部长级会议上获得正式通过。[[Argument_Grek_2024_EERJ|(Grek & Russell, 2024, p. 221)]]
->   - **2008** 协同 [[E4 Group|E4]] 伙伴共同发起创设[[European Quality Assurance Register for Higher Education|欧洲高等教育质量保障注册局]]（[[European Quality Assurance Register for Higher Education|EQAR]]）。[[Argument_Grek_2024_EERJ|(Grek & Russell, 2024, p. 223)]]
+>   - **2008** 协同 [[E4 Group|E4 集团]]伙伴共同发起创设[[European Quality Assurance Register for Higher Education|欧洲高等教育质量保障注册局]]（[[European Quality Assurance Register for Higher Education|EQAR]]）。[[Argument_Grek_2024_EERJ|(Grek & Russell, 2024, p. 223)]]
 >
 > - **2015–至今** **准则修订与全球网络辐射期**
 >

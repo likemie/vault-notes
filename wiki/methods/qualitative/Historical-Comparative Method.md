@@ -10,7 +10,7 @@ summary: "运用历史因果考证与跨国情境对照解释教育制度、国�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 111
+method_related_count: 110
 method_related_level: 11
 method_related_stars: "💎💎💎⭐⭐"
 method_related_color: "#dbeafe"
@@ -95,7 +95,6 @@ related_methods:
   - "[[Process Tracing]]"
   - "[[Mixed Methods Research]]"
   - "[[Triangulation]]"
-  - "[[Cognitive Extent]]"
   - "[[Content Analysis]]"
   - "[[Case Study]]"
 related_instruments: []
@@ -125,6 +124,7 @@ related_arguments:
   - "[[Argument_Kattel_Mazzucato_2018_ICC]]"
   - "[[Argument_Mitter_2009_Europe]]"
   - "[[Argument_Kazamias_2009_HistoricalReflections]]"
+  - "[[Argument_Silova_2009_EE]]"
   - "[[Argument_Freeman_1995_CJE]]"
   - "[[Argument_Atkinson_2008_TIS]]"
   - "[[Argument_Fabrizio_Mowery_2005_REI]]"
@@ -139,11 +139,10 @@ related_arguments:
   - "[[Argument_Mowery_2011_NBER]]"
   - "[[Argument_Anderson_2016_Verso]]"
   - "[[Argument_Anderson_2016_Verso_Ch09]]"
-  - "[[Argument_Silova_2009_EE]]"
 confidence: high
 status: completed
 created: 2026-09-06
-updated: 2026-11-20
+updated: 2026-12-01
 ---
 
 > [!def] Historical-Comparative Method
@@ -244,7 +243,7 @@ updated: 2026-11-20
 > - **补救方式** 坚持[[Primary and Secondary Documents|一手文献]]与二手研究的多重[[Triangulation|三角互证]]；公开反思研究者的价值前设与[[Theoretical Perspective|理论视角]]；引入中程社会学理论规范因果机制推导。
 
 > [!danger] 当代危机与学科“[[Historical Amnesia|历史健忘症]]”（Historical Amnesia）
-> 20 世纪下半叶经验[[Positivism|实证主义]]与[[Empiricism|唯方法论主义]]的兴起，使历史比较法遭遇严重的边缘化危机。实证学派指责历史法依赖个人主观洞见、缺乏可[[Operationalization|操作化]][[Variable|变量]]与假说检验规程，贬低其为“前科学”（Noah & Eckstein, 1969）。[[Marianne Larsen|玛丽安·拉森]]（Marianne Larsen, 2001）与[[Val D. Rust|瓦尔·D·拉斯特]]（Val D. Rust et al., 1999）对英美三大旗舰学术期刊（《比较教育评论》[Comparative Education Review, CER]、《比较教育》[Comparative Education, [[Cognitive Extent|CE]]]、《[[International Education|国际教育]]发展杂志》[International Journal of Educational Development, IJED]）长达四十年的文献计量[[Content Analysis|内容分析]]证实，历史比较研究成果的占比从 1955–1994 年间的 10.5% 断崖式下跌至 1985–1995 年间的不足 5%。学科在沉醉于去情境化的现时性政策与纯量化调查的同时，付出了近乎彻底放逐历史维度的沉重[[Epistemology|认识论]]代价，患上了严重的“历史健忘症”。[[Andreas Kazamias|安德烈亚斯·卡扎米亚斯]]（Andreas Kazamias）疾呼必须通过历史学与社会科学的理性综合，重申历史比较法在破除技术工具主义、维系批判理性与人文底蕴方面的不可替代性。[[Argument_Kazamias_2009_HistoricalReflections|(Kazamias, 2009a, pp. 151–152, 155–156)]]
+> 20 世纪下半叶经验[[Positivism|实证主义]]与[[Empiricism|唯方法论主义]]的兴起，使历史比较法遭遇严重的边缘化危机。实证学派指责历史法依赖个人主观洞见、缺乏可[[Operationalization|操作化]][[Variable|变量]]与假说检验规程，贬低其为“前科学”（Noah & Eckstein, 1969）。[[Marianne Larsen|玛丽安·拉森]]（Marianne Larsen, 2001）与[[Val D. Rust|瓦尔·D·拉斯特]]（Val D. Rust et al., 1999）对英美三大旗舰学术期刊（《比较教育评论》[Comparative Education Review, CER]、《比较教育》[Comparative Education, CE]、《[[International Education|国际教育]]发展杂志》[International Journal of Educational Development, IJED]）长达四十年的文献计量[[Content Analysis|内容分析]]证实，历史比较研究成果的占比从 1955–1994 年间的 10.5% 断崖式下跌至 1985–1995 年间的不足 5%。学科在沉醉于去情境化的现时性政策与纯量化调查的同时，付出了近乎彻底放逐历史维度的沉重[[Epistemology|认识论]]代价，患上了严重的“历史健忘症”。[[Andreas Kazamias|安德烈亚斯·卡扎米亚斯]]（Andreas Kazamias）疾呼必须通过历史学与社会科学的理性综合，重申历史比较法在破除技术工具主义、维系批判理性与人文底蕴方面的不可替代性。[[Argument_Kazamias_2009_HistoricalReflections|(Kazamias, 2009a, pp. 151–152, 155–156)]]
 
 ---
 

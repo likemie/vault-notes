@@ -9,7 +9,7 @@ aliases:
 summary: "一种主张真正知识唯独建立在感官经验、观察与实验基础之上的认识论立场，预设自然与社会遵循同质客观法则；在启蒙发轫期曾从属于全人道德教化与社会改良，而在20世纪演化为追求价值中立与法则概括的统治性实证范式。"
 type: concept
 domain: "educational-philosophy"
-related_count: 166
+related_count: 165
 related_level: 16
 related_stars: "💎💎💎💎💎⭐"
 related_color: "#ddd6fe"
@@ -19,11 +19,8 @@ tags:
   - theme/research-philosophy
   - theme/research-methodology
 related_concepts:
-  - "[[Epistemology]]"
-  - "[[Paradigm]]"
   - "[[Epistemic Stances]]"
   - "[[Determinism]]"
-  - "[[Scientific Method]]"
   - "[[Objectivism]]"
   - "[[Empiricism]]"
   - "[[Causality]]"
@@ -35,22 +32,24 @@ related_concepts:
   - "[[Scientism]]"
   - "[[Alienation]]"
   - "[[Avatar]]"
-  - "[[Ontology]]"
   - "[[Postpositivism]]"
   - "[[Interpretive Paradigm]]"
   - "[[Falsification]]"
   - "[[Dialogue in Education]]"
   - "[[Epoché]]"
   - "[[External Validity]]"
+  - "[[Scientific Method]]"
   - "[[Principle of Parsimony]]"
   - "[[Operationalization]]"
   - "[[Hypothesis]]"
   - "[[The Sublime]]"
+  - "[[Paradigm]]"
   - "[[Bildung]]"
   - "[[Perpetual Peace]]"
   - "[[Educational Meliorism]]"
   - "[[Intangible Spiritual Forces]]"
   - "[[Scientific Paradigm]]"
+  - "[[Ontology]]"
   - "[[Critical Dualism]]"
   - "[[Instrumental Rationality]]"
   - "[[Evidence-Based Education]]"
@@ -71,6 +70,7 @@ related_concepts:
   - "[[Historical Amnesia]]"
   - "[[Document]]"
   - "[[Critique of Evidence-Based Education]]"
+  - "[[Epistemology]]"
   - "[[Independent Variable]]"
   - "[[Dependent Variable]]"
   - "[[Technological Republic]]"
@@ -115,7 +115,6 @@ related_methods:
   - "[[Meta-analysis]]"
   - "[[Effect Size]]"
   - "[[Sample Size Determination]]"
-  - "[[Cognitive Extent]]"
   - "[[Qualitative Research]]"
   - "[[Intervention Research]]"
   - "[[Correlational Research]]"
@@ -169,7 +168,6 @@ related_facts:
   - "[[National Research Council]]"
   - "[[Education Sciences Reform Act 2002]]"
 related_arguments:
-  - "[[Argument_Brugelmann_2014_LocalPractice]]"
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01]]"
   - "[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings]]"
   - "[[Argument_Kazamias_2009_HistoricalReflections]]"
@@ -179,6 +177,7 @@ related_arguments:
   - "[[Argument_Knudsen_2017_NordSTEP]]"
   - "[[Argument_Nielsen_2021_NordPsych]]"
   - "[[Argument_Campbell_2026_JPCC]]"
+  - "[[Argument_Brugelmann_2014_LocalPractice]]"
   - "[[Argument_Mitter_2009_Europe]]"
   - "[[Argument_Eisenhart_Towne_2003_ER]]"
   - "[[Argument_Nielsen_2021_IRTP]]"
@@ -194,7 +193,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-06-13
-updated: 2026-11-25
+updated: 2026-12-01
 ---
 
 > [!def] Positivism
@@ -356,7 +355,7 @@ updated: 2026-11-25
 > **历史维度流失与学科失忆诊断** 该维度关注实证唯方法论主义垄断如何导致历史学方法被急剧边缘化，使学科失去审视制度起源与文化积淀的批判反思力。
 
 > [!claim] Kazamias, A. M.
-> **历史比较研究骤降与实证霸权下的[[Historical Amnesia|历史健忘症]]** 卡扎米亚斯（[[Argument_Kazamias_2009_HistoricalReflections|Kazamias, 2009a]]）结合[[Val D. Rust|瓦尔·拉斯特]]（Val D. Rust）团队与[[Marianne Larsen|玛丽安·拉森]]（Marianne Larsen）的[[Document|文献]]计量数据指出，实证唯方法论主义对跨国变量与短期经验数据的偏执，导致英美旗舰期刊（CER、[[Cognitive Extent|CE]]、IJED）中历史比较研究成果份额从战前的绝对主导急剧跌至不足 5%；学科深陷“历史健忘症”（Historical Amnesia），切断了与历史意识、文化传统与哲学反思的联系，使比较研究退化为无根的技术应用。卡扎米亚斯力倡复兴历史假说检验，重申历史学与社会科学的辩证统一。[[Argument_Kazamias_2009_HistoricalReflections\|Kazamias (2009a, pp. 155–156)]]
+> **历史比较研究骤降与实证霸权下的[[Historical Amnesia|历史健忘症]]** 卡扎米亚斯（[[Argument_Kazamias_2009_HistoricalReflections|Kazamias, 2009a]]）结合[[Val D. Rust|瓦尔·拉斯特]]（Val D. Rust）团队与[[Marianne Larsen|玛丽安·拉森]]（Marianne Larsen）的[[Document|文献]]计量数据指出，实证唯方法论主义对跨国变量与短期经验数据的偏执，导致英美旗舰期刊（CER、CE、IJED）中历史比较研究成果份额从战前的绝对主导急剧跌至不足 5%；学科深陷“历史健忘症”（Historical Amnesia），切断了与历史意识、文化传统与哲学反思的联系，使比较研究退化为无根的技术应用。卡扎米亚斯力倡复兴历史假说检验，重申历史学与社会科学的辩证统一。[[Argument_Kazamias_2009_HistoricalReflections\|Kazamias (2009a, pp. 155–156)]]
 
 ---
 

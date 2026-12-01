@@ -9,7 +9,7 @@ aliases:
 summary: "对真实世界复杂系统的计算机建模与交互式表征，既作为教育与科学学研究中基于复杂性理论检验假设与探索涌现规律的建模方法，又作为科学教育中为学习者提供可操纵变量与实时反馈的数字化探究微世界"
 type: concept
 domain: "educational-technology"
-related_count: 49
+related_count: 48
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -56,7 +56,6 @@ related_concepts:
   - "[[Ontology]]"
 related_theories:
   - "[[Complexity Theory]]"
-  - "[[Discursive Institutionalism]]"
   - "[[Team Assembly Model]]"
 related_methods:
   - "[[Meta-analysis]]"
@@ -80,7 +79,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-07-19
-updated: 2026-11-11
+updated: 2026-12-01
 ---
 
 ---
@@ -195,7 +194,7 @@ updated: 2026-11-11
 > - **2000–2010 年代 — 科学探究数字化微世界全盛期** 随着互联网普及，以 [[PhET Interactive Simulations|PhET]]（科罗拉多大学）、WISE（伯克利）与 Molecular Workbench 为代表的交互式物理、化学仿真微世界全面进入课堂，成为转变前概念迷思的主流技术。（Moore & Perkins, 2018; Slotta & Linn, 2009）
 > - **2005–2021 年代 — 复杂网络与科学学团队微观组装计算仿真** 吉梅拉等（Guimerà et al., 2005）与王大顺等（[[Argument_Wang_Barabasi_2021_Cambridge_Unit05|Wang & Barabási, 2021]]）将计算机数值模拟引入科学学，通过算法动态迭代微观组装参数，成功推导并复现全学科合著网络宏观结构相变与巨组件涌现。[[Argument_Wang_Barabasi_2021_Cambridge_Unit05|(Wang & Barabási, 2021, pp. 254–256)]]
 > - **2014–2018 年代 — 权威元分析确立模拟探究循证优势** Smetana and Bell (2012) 与 d'Angelo et al. (2014) 元分析全面确立了模拟探究在内容知识与科学推理上的显著优势，学界焦点从“模拟是否有效”转向“如何为模拟提供最优支架”。
-> - **2020–至今 — 眼动追踪、即时介入与 AI 自适应智能仿真** 深度融合眼动仪（van der Graaf et al., 2020）、教育数据挖掘与智能代理，实现对学生探究路径的秒级自动诊断、即时[[Direct Instruction|直接讲授]]（Just-in-Time [[Discursive Institutionalism|DI]]）与教师看板联动。[[Argument_DeJong_2023_ERR|(De Jong et al., 2023, pp. 8–10)]]
+> - **2020–至今 — 眼动追踪、即时介入与 AI 自适应智能仿真** 深度融合眼动仪（van der Graaf et al., 2020）、教育数据挖掘与智能代理，实现对学生探究路径的秒级自动诊断、即时[[Direct Instruction|直接讲授]]（Just-in-Time DI）与教师看板联动。[[Argument_DeJong_2023_ERR|(De Jong et al., 2023, pp. 8–10)]]
 
 ---
 

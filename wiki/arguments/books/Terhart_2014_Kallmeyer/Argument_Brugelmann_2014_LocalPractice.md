@@ -7,7 +7,7 @@ title: "Argument_Brugelmann_2014_LocalPractice"
 argument_key: "Argument_Brugelmann_2014_LocalPractice"
 argument_display_title: "Gilt nach Hattie: Je häufiger, desto besser? Zur Bedeutung von „Evidenzbasierung“ für pädagogisches Handeln vor Ort"
 argument_kind: "book-chapter"
-argument_related_count: 36
+argument_related_count: 35
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#fef3c7"
@@ -70,13 +70,12 @@ related_methods:
   - "[[Case Study]]"
   - "[[Meta-analysis]]"
   - "[[Meta-meta-analysis]]"
-  - "[[Participatory Research]]"
   - "[[Systematic Review]]"
 related_facts:
   - "[[Gesamtschule]]"
 status: completed
 created: 2026-11-24
-updated: 2026-11-25
+updated: 2026-12-01
 ---
 
 ---
@@ -155,7 +154,7 @@ updated: 2026-11-25
 
 > [!case] 德国小学跨年级由写促读教学班级 HSP 追踪记录 (pp. 39–40)
 > - **班级生源构成** 仅包含一名[[Immigrant Status|移民背景]]儿童，但包含较多被判定为存在学习障碍的特殊需求儿童。
-> - **全体学生常模表现** 包含特殊需求儿童在内的全班平均百分位等级（Percentile Rank）达到 [[Participatory Research|PR]] 69；排除特殊需求儿童后的全班平均成绩达到 PR 73。
+> - **全体学生常模表现** 包含特殊需求儿童在内的全班平均百分位等级（Percentile Rank）达到 PR 69；排除特殊需求儿童后的全班平均成绩达到 PR 73。
 > - **高年级学业突破** 四年级学生在汉堡书写测试中取得了平均 PR 82 的优异表现。
 > - **落后个体精准归因** 全班仅有两名二年级学生低于全国平均线（PR 34 与 PR 47），且均源于明确的个体生活史原因（一名提前入学儿童，一名伴随边界型学习障碍家庭影响的过度呵护儿童）。
 > - **方法论诘问** 面对该班级扎实的优异成效，决策者能否依据其他教师采用该法取得的较差平均成绩，而以循证名义强制禁止该教师继续施用这一行之有效的方法？

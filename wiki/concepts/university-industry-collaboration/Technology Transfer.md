@@ -9,7 +9,7 @@ aliases:
 summary: "大学与科研机构将科学发现与工程知识转化为产业应用、商业产品及社会生产力的全过程。除以《拜杜法案》为核心的专利排他许可与衍生孵化路径外，战后信息技术体系亦证实了公共领域开源披露与人才流动的决定性作用；当代科技政策进一步依托敏捷授权协议与跨国联合实验室平台，将技术转移深度锚定于国家制造能力与战略性产业走廊。"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 92
+related_count: 94
 related_level: 9
 related_stars: "💎💎💎"
 related_color: "#ddd6fe"
@@ -70,7 +70,9 @@ related_concepts:
 related_theories:
   - "[[Human Capital Theory]]"
   - "[[Developmental State]]"
+  - "[[Cycle of Credit]]"
   - "[[Developmental Network State]]"
+  - "[[Institutional Work]]"
   - "[[Tragedy of the Anticommons]]"
   - "[[Academic Capitalism]]"
   - "[[Triple Helix]]"
@@ -86,7 +88,6 @@ related_persons:
   - "[[Fred Block]]"
 related_facts:
   - "[[Bayh-Dole Act of 1980]]"
-  - "[[Integrated Programme]]"
   - "[[Office of Science and Technology Policy]]"
   - "[[Bell Labs]]"
   - "[[Activate Fellowship]]"
@@ -109,6 +110,7 @@ related_arguments:
   - "[[Argument_Woo_2023_HEP]]"
   - "[[Argument_Ulrichsen_2025_UIR_Evolution]]"
   - "[[Argument_DeJong_2026_SHE]]"
+  - "[[Argument_DeJong_2024_SHE]]"
   - "[[Argument_Mody_2017_MOH]]"
   - "[[Argument_Block_2008_PS]]"
   - "[[Argument_Qu_2024_IJED]]"
@@ -120,7 +122,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-26
-updated: 2026-11-26
+updated: 2026-12-01
 ---
 
 ---
@@ -139,7 +141,7 @@ updated: 2026-11-26
 > [!concept-lens] 概念透镜
 > - **含义** 连接科学发现与产业应用的关键转换枢纽，既表现为契约驱动的法定知识产权交易，更包含关系网络中的人员流动、技术标准共建与隐性经验扩散。
 > - **用途** 在高等教育与科技政策中用以评估[[Research Universities|研究型大学]]的经济社会溢出绩效；在创新经济学中解释[[General Purpose Technology|通用技术]]扩散、产业集群[[Emergence|涌现]]与区域经济演进的因果机制。
-> - **边界** 必须超越将技术转移等同于“专利申请与授权版税分成”的狭隘认知；颠覆性底层技术（如 TCP/[[Integrated Programme|IP]] 协议与早期冯·诺依曼计算架构）的成功转移，恰恰基于零专利许可壁垒与公共领域扩散；单纯许可而无本土制造生态承接，极易导致国家创新红利外流。
+> - **边界** 必须超越将技术转移等同于“专利申请与授权版税分成”的狭隘认知；颠覆性底层技术（如 TCP/IP 协议与早期冯·诺依曼计算架构）的成功转移，恰恰基于零专利许可壁垒与公共领域扩散；单纯许可而无本土制造生态承接，极易导致国家创新红利外流。
 
 > [!citation-card] 白宫 [[Office of Science and Technology Policy|OSTP]] 论技术许可的敏捷化与消除制度壁垒
 > 消除大学与国家实验室技术许可过程中的行政与法律壁垒是盘活国家科技资产的前提。全美大学差异巨大的技术转让政策导致初创企业在跨校获取技术许可时面临巨大的交易摩擦与谈判延误。联邦政府必须推动建立统一标准化的知识产权授权框架，大幅压缩国家实验室与产业伙伴订立合作研发协议（CRADA）的审批周期，并全面深化其它交易授权（OTA）的应用，绕过繁琐的传统政府采购法案，赋予机构按商业灵活条款迅速与硬科技初创企业订立合作的权限。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, p. 41)]]

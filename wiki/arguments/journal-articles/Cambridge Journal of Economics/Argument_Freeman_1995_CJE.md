@@ -63,7 +63,6 @@ related_facts:
   - "[[UNESCO]]"
   - "[[Gewerbe-Institut]]"
   - "[[EU]]"
-  - "[[European Commission]]"
   - "[[Frascati Manual]]"
   - "[[Chinese Academy of Sciences]]"
   - "[[Education for All]]"
@@ -73,14 +72,14 @@ sources:
 part_of:
 status: completed
 created: 2026-10-05
-updated: 2026-11-11
+updated: 2026-12-01
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Freeman_1995_CJE"
 argument_key: "Argument_Freeman_1995_CJE"
 argument_display_title: "The 'National System of Innovation' in historical perspective"
 argument_kind: "journal-article"
-argument_related_count: 44
+argument_related_count: 43
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -209,7 +208,7 @@ issuing_organization: ""
 > | **日本** | 0.1% | 1.0% | 2.7% | 2.7% |
 > | **前苏联（USSR）** | 0.3% | 3.2% | 3.6% | 1.0% |
 >
-> **说明** *[[European Commission|EC]] 为 12 个欧洲共同体成员国的估算加权平均值。<br>**来源** 根据 Bernal (1939) 结合《[[Frascati Manual|弗拉斯卡蒂手册]]》标准、OECD 统计数据以及 Freeman and Young (1965) 对苏联统计数据的修正综合估算。<br>**数据解读** 数据清楚展示了单一研发总额指标的误导性：1983 年前苏联的研发经费总占比高达 3.6%，位居各国之首；但其中超七成投向国防军工，民用研发仅占 1.0%，远落后于日本的 2.7%；这表明仅仅投入高额研发经费，并不等于民用经济具有创新活力。
+> **说明** *EC 为 12 个欧洲共同体成员国的估算加权平均值。<br>**来源** 根据 Bernal (1939) 结合《[[Frascati Manual|弗拉斯卡蒂手册]]》标准、OECD 统计数据以及 Freeman and Young (1965) 对苏联统计数据的修正综合估算。<br>**数据解读** 数据清楚展示了单一研发总额指标的误导性：1983 年前苏联的研发经费总占比高达 3.6%，位居各国之首；但其中超七成投向国防军工，民用研发仅占 1.0%，远落后于日本的 2.7%；这表明仅仅投入高额研发经费，并不等于民用经济具有创新活力。
 
 ---
 

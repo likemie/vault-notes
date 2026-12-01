@@ -12,7 +12,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 23
+person_related_count: 22
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -40,7 +40,6 @@ related_concepts:
   - "[[Scientism]]"
   - "[[Teacher Professional Agency]]"
 related_theories:
-  - "[[Discursive Institutionalism]]"
   - "[[Behaviorism]]"
 related_methods: []
 related_instruments: []
@@ -58,13 +57,13 @@ related_arguments:
 confidence: high
 status: draft
 created: "2026-10-16"
-updated: 2026-11-19
+updated: 2026-12-01
 ---
 
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 美国俄勒冈大学（University of Oregon）教育学荣休教授，[[Direct Instruction|直接教学]]法（Direct Instruction, [[Discursive Institutionalism|DI]]）的代表性领军人物与[[Evidence-Based Education|循证教育]]倡导者。
+> - **身份位置** 美国俄勒冈大学（University of Oregon）教育学荣休教授，[[Direct Instruction|直接教学]]法（Direct Instruction, DI）的代表性领军人物与[[Evidence-Based Education|循证教育]]倡导者。
 > - **核心角色** 在当代教育循证规范与[[Neo-Taylorism|新泰勒主义]]技术治理网络中担任激进技术主义者角色；因极力主张教育全面效仿现代医学、严厉斥责传统教学经验为非科学而成为美国教育界争议的核心人物。
 > - **代表贡献** 与齐格弗里德·恩格尔曼（Siegfried Engelmann）共同奠定直接教学法的结构化教材系统；2000 年为保守派智库[[Thomas B. Fordham Institute|福特汉姆研究所]]撰写里程碑式政策报告《为什么教育专家抵制有效做法》。
 

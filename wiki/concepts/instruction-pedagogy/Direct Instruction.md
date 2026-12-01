@@ -7,7 +7,7 @@ aliases:
 summary: "由教师主动主导、以明确目标说明、分步示范、有指导练习、理解检查与即时反馈为核心的高结构化教学模式，在程序性知识与基础技能教学中成效显著，但在高阶思维培养中需与情境探究结合以避免教育副作用"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 82
+related_count: 84
 related_level: 8
 related_stars: "💎💎⭐⭐"
 related_color: "#ddd6fe"
@@ -48,6 +48,7 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Productive Failure]]"
   - "[[Control of Variables Strategy]]"
+  - "[[Procedural Knowledge]]"
   - "[[Incommensurability]]"
   - "[[Commensuration]]"
   - "[[Category Mistake]]"
@@ -66,7 +67,6 @@ related_concepts:
   - "[[Infusion Approach]]"
   - "[[Lesson Study]]"
 related_theories:
-  - "[[Discursive Institutionalism]]"
   - "[[Cognitive Load Theory]]"
   - "[[Knowledge Building Theory]]"
 related_methods:
@@ -82,6 +82,7 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[John Hattie]]"
+  - "[[Olaf Köller]]"
   - "[[Yong Zhao]]"
   - "[[Ewald Terhart]]"
   - "[[Christof Wecker]]"
@@ -98,25 +99,26 @@ related_arguments:
   - "[[Argument_Abrami_2015_RER]]"
   - "[[Argument_Terhart_2011_JCS]]"
   - "[[Argument_Slavin_2019_EducPsychol]]"
+  - "[[Argument_Koller_2014_WhatWorks]]"
   - "[[Argument_DeJong_2023_ERR]]"
   - "[[Argument_Hogan_2013_ROE]]"
   - "[[Argument_Deng_2016_CE]]"
   - "[[Argument_Park_2026_TSC]]"
   - "[[Argument_Wecker_2016_ZfE]]"
+  - "[[Argument_Gopinathan_2007_GSE]]"
   - "[[Argument_Sahlgren_2015_CPS]]"
   - "[[Argument_Cole_2015_AJE]]"
-  - "[[Argument_Gopinathan_2007_GSE]]"
   - "[[Argument_Terhart_2014_HolyGrail]]"
 confidence: high
 status: active
 created: 2026-05-04
-updated: 2026-11-24
+updated: 2026-12-01
 ---
 
 ---
 
 > [!def] Direct Instruction
-> 直接教学（Direct Instruction, [[Discursive Institutionalism|DI]]）是指一种由教师主动规划、高度结构化且循序渐进的显性教学模式。其核心教学流程包括：明确阐述学习目标、小步子分步示范（Modeling）、提供有指导的练习（Guided Practice）、高频检查理解并给予即时矫正性反馈，最终过渡到学生的独立练习与自动化巩固。[[Argument_Zhao_2017_JEC\|(Zhao, 2017, p. 7)]]; [[Argument_Abrami_2015_RER\|(Abrami et al., 2015, pp. 280–281)]]
+> 直接教学（Direct Instruction, DI）是指一种由教师主动规划、高度结构化且循序渐进的显性教学模式。其核心教学流程包括：明确阐述学习目标、小步子分步示范（Modeling）、提供有指导的练习（Guided Practice）、高频检查理解并给予即时矫正性反馈，最终过渡到学生的独立练习与自动化巩固。[[Argument_Zhao_2017_JEC\|(Zhao, 2017, p. 7)]]; [[Argument_Abrami_2015_RER\|(Abrami et al., 2015, pp. 280–281)]]
 >
 > 在学术传统中，直接教学存在广义与狭义之分：
 > 1. **狭义的大写 DI（Direct Instruction）** 专指 Siegfried Engelmann 与 Wes Becker 开发的高度脚本化（Scripted）、基于精细行为分析与快速口头响应的标准化课程补救项目（如美国 Project Follow Through 研究）；

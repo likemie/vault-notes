@@ -2878,7 +2878,6 @@
     "path": "wiki/concepts/competency-and-assessment/Dynamic Assessment.md",
     "aliases": [
       "动态评估",
-      "DA",
       "动态测验",
       "动态测评",
       "Dynamic Testing"
@@ -3830,8 +3829,7 @@
     "path": "wiki/concepts/curriculum/Knowledge Questions.md",
     "aliases": [
       "知识问题",
-      "TOK knowledge questions",
-      "KQ"
+      "TOK knowledge questions"
     ]
   },
   {
@@ -23166,7 +23164,6 @@
     "aliases": [
       "企业大学",
       "公司大学",
-      "CU",
       "corporate training academy"
     ]
   },
@@ -23912,8 +23909,7 @@
       "智慧专业化",
       "智能专业化",
       "Smart Specialization",
-      "Smart Specialisation Strategies",
-      "S3"
+      "Smart Specialisation Strategies"
     ]
   },
   {
@@ -26445,7 +26441,6 @@
     "path": "wiki/theories/political-economy-geopolitics/Discursive Institutionalism.md",
     "aliases": [
       "话语制度主义",
-      "DI",
       "discursive institutionalist approach"
     ]
   },
@@ -29150,8 +29145,7 @@
     "type": "method",
     "path": "wiki/methods/qualitative/Participatory Research.md",
     "aliases": [
-      "参与式研究",
-      "PR"
+      "参与式研究"
     ]
   },
   {
@@ -29986,8 +29980,7 @@
       "认知广度",
       "认知疆界",
       "认知领地",
-      "cognitive extent of science",
-      "CE"
+      "cognitive extent of science"
     ]
   },
   {
@@ -30540,8 +30533,7 @@
       "后继学术卷入度",
       "后继研究互动度",
       "follow-on paper engagement",
-      "follow-on scientific engagement",
-      "EG"
+      "follow-on scientific engagement"
     ]
   },
   {
@@ -30719,7 +30711,6 @@
     "aliases": [
       "工具变量法",
       "工具变量",
-      "IV",
       "Instrumental Variable",
       "2SLS",
       "两阶段最小二乘法",
@@ -30929,8 +30920,7 @@
       "知识广度",
       "知识跨度",
       "知识范围",
-      "知识向量空间跨度",
-      "KE"
+      "知识向量空间跨度"
     ]
   },
   {
@@ -31444,7 +31434,6 @@
     "path": "wiki/methods/quantitative/Plausible Values.md",
     "aliases": [
       "似真值",
-      "PV",
       "Plausible Value",
       "似真值技术",
       "似真值插补"
@@ -43588,7 +43577,6 @@
     "aliases": [
       "E4 集团",
       "E4 组织",
-      "E4",
       "The E4 Group"
     ],
     "subtype": "organization"
@@ -43625,8 +43613,7 @@
     "aliases": [
       "欧盟委员会",
       "欧洲联盟委员会",
-      "欧委会",
-      "EC"
+      "欧委会"
     ],
     "subtype": "organization"
   },
@@ -47424,7 +47411,6 @@
     "path": "wiki/facts/global/Google Scholar.md",
     "aliases": [
       "谷歌学术",
-      "GS",
       "Google Scholar Citations",
       "谷歌学术引文档案"
     ],
@@ -49951,8 +49937,7 @@
       "新加坡国立教育学院",
       "NIE",
       "教师教育学院",
-      "Institute of Education",
-      "IE"
+      "Institute of Education"
     ],
     "subtype": "organization"
   },
@@ -50088,7 +50073,6 @@
       "综合课程",
       "直通车计划",
       "IP 直通车",
-      "IP",
       "Singapore Integrated Programme"
     ],
     "subtype": "policy"

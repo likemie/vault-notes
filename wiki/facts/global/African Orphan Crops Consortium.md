@@ -9,7 +9,7 @@ subtype: organization
 region: global
 fact_region: "global"
 fact_kind: "organization"
-fact_related_count: 4
+fact_related_count: 3
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#dcfce7"
@@ -26,13 +26,12 @@ related_theories: []
 related_methods: []
 related_persons:
   - "[[Bronwyn Davies]]"
-related_facts:
-  - "[[Integrated Programme]]"
+related_facts: []
 related_arguments: []
 confidence: medium
 status: draft
 created: 2026-06-02
-updated: 2026-11-25
+updated: 2026-12-01
 ---
 
 > [!info] 概述
@@ -44,7 +43,7 @@ updated: 2026-11-25
 > [!abstract] 组织结构
 > AOCC 是一种少见的合作结构：超过 30 个政府组织、科学和农业机构、大学、企业、区域组织和非政府组织的联盟，外加超过 15 个农业和园艺机构的网络（p.321）。关键特征包括：
 > - **非传统的参与方组合** 跨国企业（Mars）、政府间组织（非盟）、环保 NGO（WWF）和[[Research Universities|研究型大学]]（UC Davis）在同一平台上共同定义问题和投入资源
-> - **开放获取的知识共享** 所有科学成果免费公开在互联网上，这一 [[Integrated Programme|IP]] 策略与[[University-Industry Collaboration\|产学合作]]中惯常的保密逻辑截然相反
+> - **开放获取的知识共享** 所有科学成果免费公开在互联网上，这一 IP 策略与[[University-Industry Collaboration\|产学合作]]中惯常的保密逻辑截然相反
 
 > [!success] 核心数据
 > 截至 2023 年（AOCC 2023 进度报告，cited on p.321）：
@@ -52,7 +51,7 @@ updated: 2026-11-25
 > - UC Davis 协调的非洲植物育种学院（AfPBA）已培训超过 172 名非洲科学家
 > - AfPBA 校友获得超过 1.75 亿美元竞争性资助
 > - 正在研发 143 个改良作物品种，其中超过 40 个为 AOCC 指定孤儿作物
-> - 发表超过 665 篇同行评审科学论文
+> - 发表超过 665 篇同行评审期刊文章
 > - 校友开发了 62 门研究生级别植物育种课程，建立了非洲植物育种者协会（APBA）
 > - 该倡议已获非洲联盟大会非洲国家元首批准，是非洲大陆最全面、最综合的作物改良计划（p.321）
 

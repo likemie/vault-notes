@@ -7,7 +7,7 @@ aliases:
 summary: "断裂平衡理论（PET）的核心分析概念，指特定政策议题在公众和政治精英心目中的符号化表征、价值框架与社会建构；它由实证信息、核心价值与情感修辞共同编织而成，决定了政策被认知为中立的专业自治还是急需政府介入的治理危机，是政策企业家瓦解既有政策垄断的关键话语手段。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 16
+related_count: 15
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -30,8 +30,7 @@ related_concepts:
   - "[[Constructivist Paradigm]]"
 related_theories:
   - "[[Punctuated Equilibrium Theory]]"
-related_methods:
-  - "[[Participatory Research]]"
+related_methods: []
 related_instruments: []
 related_persons: []
 related_facts:
@@ -43,7 +42,7 @@ related_arguments:
 confidence: high
 status: stable
 created: 2026-09-26
-updated: 2026-11-14
+updated: 2026-12-01
 ---
 
 ---
@@ -62,7 +61,7 @@ updated: 2026-11-14
 > *Policy entrepreneurs alter well-established policy monopolies by creating a new policy image and by engaging in 'venue shopping' to find alternative decision-making arenas that are more receptive to their arguments. In the CCSS case, proponents created a negative policy image of current state standards, showing they were weak and fragmented, which challenged the long-standing monopoly of state and local control.* [[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, pp. 3–5, 8–9)]]
 
 > [!boundary]- 概念边界
-> - 不等于 公关舆论宣传（[[Participatory Research|PR]] Propaganda） — 公关宣传侧重短期的形象修饰与包装；政策形象是决定政策管辖权归属与制度场所门槛的底层因果叙事架构。
+> - 不等于 公关舆论宣传（PR Propaganda） — 公关宣传侧重短期的形象修饰与包装；政策形象是决定政策管辖权归属与制度场所门槛的底层因果叙事架构。
 > - 不等于 [[Problem Finding|问题界定]]（Problem Definition） — 问题界定侧重指认特定现象为政策问题的微观认知建构；政策形象是更高阶的符号框架，涵盖了对整个政策子系统的合法性定性。
 
 ---

@@ -64,7 +64,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-01
 ---
 
 ---
@@ -74,7 +74,7 @@ updated: 2026-11-19
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 揭示强[[Developmental State|发展型国家]]在后工业知识经济转型中，主动将人才规格由单一工业流水线技术工转向差[[Alienation|异化]]创新英才的教育顶层哲学。
-> - **用途** 用于解构新加坡新世纪以来推行直通车课程（[[Integrated Programme|IP]]）、设立专科特色学校、推行直接招生（[[Direct School Admission|DSA]]）及科目编班（SBB）的底层制度逻辑。
+> - **用途** 用于解构新加坡新世纪以来推行[[Integrated Programme|直通车课程]]（IP）、设立专科特色学校、推行直接招生（[[Direct School Admission|DSA]]）及科目编班（SBB）的底层制度逻辑。
 > - **边界** 聚焦于国家主导的系统性学制重组与多元分流框架，不指涉完全脱离国家大纲要求的个体非正式自由学习。
 
 > [!citation-card|notitle] 能力驱动课程的进步与制度局限

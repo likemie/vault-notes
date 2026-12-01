@@ -10,7 +10,7 @@ aliases:
 summary: "指大学及科研机构在法律法定办学资质之外，由周边社区、纳税人、政策制定者及广大公众基于对学术机构公共价值、透明伦理及社会贡献的认可而自发赋予的非正式、动态演变的社会信任与合法性契约"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 14
+related_count: 13
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -32,8 +32,7 @@ related_concepts:
   - "[[Academic Freedom]]"
   - "[[Quasi-markets in Higher Education]]"
 related_theories: []
-related_methods:
-  - "[[Participatory Research]]"
+related_methods: []
 related_instruments: []
 related_persons: []
 related_facts:
@@ -45,7 +44,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-04
-updated: 2026-11-03
+updated: 2026-12-01
 ---
 
 ---
@@ -56,7 +55,7 @@ updated: 2026-11-03
 > [!concept-lens] 概念透镜
 > - **含义** 强调大学的存在与发展有别于脱离社会的孤立象牙塔特权，其教学与科研占用的大量公共财政与社会资源，时刻依赖外部社会的道德许可与价值认可。
 > - **用途** 帮助大学领导者看见在财政紧缩、学费争议与反建制思潮冲击下高校面临的深层合法性赤字；解释为何高校必须将公众参与、社区服务与科学传播列为战略性生命线投资。
-> - **边界** 不等于官方的学位授予权或行政法规合规（Legal [[Strategic Compliance|compliance]]）；亦不等于单向的企业公关（[[Participatory Research\|PR]]），它由公众依据大学的真实行为持续评估，极具动态性与脆弱性。
+> - **边界** 不等于官方的学位授予权或行政法规合规（Legal [[Strategic Compliance|compliance]]）；亦不等于单向的企业公关（PR），它由公众依据大学的真实行为持续评估，极具动态性与脆弱性。
 
 > [!boundary]- 概念边界
 > - 不等于法定办学执照（Legal Charter / Accreditation） — 法定资质由国家教育行政机构依据成文法一次性或周期性授予；社会运营许可由社会多元公众自发赋予，无法通过行政命令强制索取。

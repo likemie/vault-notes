@@ -10,7 +10,7 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 37
+fact_related_count: 36
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#dcfce7"
@@ -53,7 +53,6 @@ related_persons: []
 related_facts:
   - "[[National Academy of Sciences]]"
   - "[[National Science Foundation]]"
-  - "[[Integrated Programme]]"
   - "[[Network of Academic Corporate Relations Officers]]"
   - "[[University Industry Innovation Network]]"
   - "[[Oxford UIDP Summit 2019]]"
@@ -69,13 +68,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-26
-updated: 2026-11-25
+updated: 2026-12-01
 ---
 
 ---
 
 > [!claim] 核心定位
-> 大学-产业展示合作伙伴组织（University Industry Demonstration Partnership，简称 UIDP）是一个全球性的[[University-Industry Collaboration|产学合作]]专业机构与实践者联盟。该组织定位于产学合作领域的“制度性基础设施提供者”，不直接撮合单一具体科研项目，而是致力于通过开发可操作的标准化实践工具、汇聚全球产学前沿管理者与推动跨部门规则共识，系统降低大学与企业之间的制度交易成本。[[Argument_Boccanfuso_Hall_2025_OrgStrategy|(Boccanfuso & Hall, 2025b, pp. 16–20)]]; [[Argument_Hoffman_2025_UI_Alliances_Consortia|(Hoffman et al., 2025, pp. 103–108)]]
+> 大学-产业展示合作伙伴组织（University Industry Demonstration Partnership，简称 UIDP）是一个全球性的[[University-Industry Collaboration|产学合作]]专业机构与实践者联盟。该组织定位于产学合作领域的“制度性基础设施提供者”，专注于通过开发可操作的标准化实践工具、汇聚全球产学前沿管理者与推动跨部门规则共识，系统降低大学与企业之间的制度交易成本。[[Argument_Boccanfuso_Hall_2025_OrgStrategy|(Boccanfuso & Hall, 2025b, pp. 16–20)]]; [[Argument_Hoffman_2025_UI_Alliances_Consortia|(Hoffman et al., 2025, pp. 103–108)]]
 
 > [!org-context] 机构背景
 > - **成立时间 / 创设背景** 2004 年由[[National Academy of Sciences|美国国家科学院]]（National Academy of Sciences, NAS）召集的专门委员会倡议发起，旨在打破长期以来高校与企业在知识产权谈判、合作研发合同及利益冲突中的制度僵局。
@@ -88,9 +87,9 @@ updated: 2026-11-25
 > [!dev-timeline] 组织发展历程
 > - **1980s–2003 — 产学合同困境与 GUIRR 早期探索** [[National Academy of Sciences|美国国家科学院]]成立政府-大学-产业研究圆桌会议（Government-University-Industry Research Roundtable, GUIRR），致力于简化科研合同流程；2003 年 GUIRR 推出首份知识产权示范协议，但实践表明“一刀切”的合同模板无法适应多元产业需求；工业研究学会（IRI）与全美大学研究管理者委员会（NCURA）亦相继成立跨部门工作组，凝聚了建立客观第三方常设平台的行业共识。[[Argument_Boccanfuso_Hall_2025_OrgStrategy|(Boccanfuso & Hall, 2025b, pp. 15–16)]]
 > - **2004–2006 — 倡议确立与创始原则发布** 2004 年筹备委员会正式提议在国家科学院框架下设立 UIDP；2006 年发布《大学-产业合作行动指导原则》（*Guiding Principles to University-Industry Endeavors*），获得[[National Science Foundation|美国国家科学基金会]]（National Science Foundation, NSF）、考夫曼基金会（Kauffman Foundation）以及加利福尼亚大学洛杉矶分校、惠普、辉瑞等机构的联合资助。[[Argument_Boccanfuso_Hall_2025_OrgStrategy|(Boccanfuso & Hall, 2025b, p. 16)]]
-> - **2007–2014 — 标志性工具研发与连续体发布** 组织开发早期机器学习合同谈判辅助工具 Turbonegotiator，并逐步沉淀为系统性的《合同共识》（Contract Accords）；2012 年基于惠普高管团队的实践经验正式发布[[Partnership Continuum|伙伴关系连续体]]（Partnership Continuum），系统构建了[[University-Industry Collaboration|产学合作]]五大领域与三级参与梯度的分析标准。[[Argument_UIDP_2012_PartnershipContinuum|(Southerton et al., 2012, pp. 4–5)]]
+> - **2007–2014 — 标志性工具研发与连续体发布** 组织开发早期机器学习合同谈判辅助工具 Turbonegotiator，并逐步整合为系统性的《合同共识》（Contract Accords）；2012 年基于惠普高管团队的实践经验正式发布[[Partnership Continuum|伙伴关系连续体]]（Partnership Continuum），系统构建了[[University-Industry Collaboration|产学合作]]五大领域与三级参与梯度的分析标准。[[Argument_UIDP_2012_PartnershipContinuum|(Southerton et al., 2012, pp. 4–5)]]
 > - **2015–2018 — 独立非营利运作与国际化试点** 2015 年 7 月从国家科学院正式毕业独立，成立独立运营实体；2016 年启动国际试点，邀请牛津大学、多伦多大学、东京大学等海外名校加入，海外会员比例逐步攀升至 12% 以上。[[Argument_Boccanfuso_Hall_2025_OrgStrategy|(Boccanfuso & Hall, 2025b, p. 19)]]
-> - **2019–至今 — 跨国峰会拓展与前沿机制引领** 2019 年与牛津大学联合举办首届牛津 UIDP 国际峰会，发布《面向未来的大学-产业伙伴关系》；2024 年发布《产学合作中[[Joint Faculty Appointments|联合教职]]聘用的演进与影响》前沿专题报告；截至 2025 年，累计研制发布逾 60 项面向实践者的操作指南出版物，议题由传统合同法务拓展至战略关系、联合聘用、区域经济生态与前沿技术协同。[[Argument_OxfordUIDP_2019_UIPartnerships|(Oxford & UIDP, 2019, pp. 2–3)]]; [[Argument_Ramming_2025_CorporateSupport|(Ramming, 2025, p. 230)]]
+> - **2019–至今 — 跨国峰会拓展与前沿机制引领** 2019 年与牛津大学联合举办首届牛津 UIDP 国际峰会，发布《面向未来的大学-产业伙伴关系》；2024 年发布《产学合作中[[Joint Faculty Appointments|联合教职]]聘用的演进与影响》前沿专题报告；截至 2025 年，累计研制发布逾 60 项面向实践者的操作指南出版物，议题由既有合同法务拓展至战略关系、联合聘用、区域经济生态与前沿技术协同。[[Argument_OxfordUIDP_2019_UIPartnerships|(Oxford & UIDP, 2019, pp. 2–3)]]; [[Argument_Ramming_2025_CorporateSupport|(Ramming, 2025, p. 230)]]
 
 ---
 
@@ -101,7 +100,7 @@ updated: 2026-11-25
 > - **全球会员代表大会（Membership Network）** 汇聚全美及国际[[Research Universities|研究型大学]]、科技领军企业的一线产学管理者，构成全行业最佳实践的高频交流网络。
 
 > [!pathways] 业务运行机制
-> - **摩擦点溯源与议程设定** 依托年度会议与会员调研，直接从一线谈判人员的实际诉求中提炼反复出现的制度堵点（如背景 [[Integrated Programme|IP]] 授权范围、联合教职责任分割），拒绝脱离实际的纯理论推演。
+> - **摩擦点溯源与议程设定** 依托年度会议与会员调研，直接从一线谈判人员的实际诉求中提炼反复出现的制度堵点（如背景 IP 授权范围、联合教职责任分割），拒绝脱离实际的纯理论推演。
 > - **双重视角平衡的指南研制** 在编制每项《合同共识》或操作规程时，必须设立大学与企业双组长制，分别陈述高校立场、企业立场以及达成建设性妥协的操作策略。
 > - **开源工具库与全行业知识共享** 指南形成后形成非排他性出版物向全社会开放，充当全球产学合作领域的通用公共品。
 
@@ -158,7 +157,7 @@ updated: 2026-11-25
 > > UIDP 作为收取年费的精英会员制组织，其资源与[[Discourse|话语]]权是否过度偏向财力雄厚的顶尖名校与大型跨国巨头。
 > >
 > > - **资源集中性反思** 地方中小型高校与资源匮乏的区域初创企业因难以承担会费或缺乏专职产学团队，往往难以充分接入 UIDP 核心议程。
-> > - **外溢公共品辩护** UIDP 坚持将大部分操作指南与共识原则公开发布，使全社会非会员机构同样能免费受益于其沉淀的最佳实践。
+> > - **外溢公共品辩护** UIDP 坚持将大部分操作指南与共识原则公开发布，使全社会非会员机构同样能免费受益于其积累的最佳实践。
 
 ---
 
