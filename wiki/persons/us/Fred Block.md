@@ -74,13 +74,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-12
-updated: 2026-11-25
+updated: 2026-12-01
 ---
 
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 美国经济社会学家、国家理论学者，加利福尼亚大学[[Bronwyn Davies|戴维斯]]分校（University of California, Davis）社会学系研究教授。长期从事卡尔·波兰尼（Karl Polanyi）思想、宏观政治经济学与国家创新政策研究。
+> - **身份位置** 美国经济社会学家、国家理论学者，加利福尼亚大学戴维斯分校（University of California, Davis）社会学系研究教授。长期从事卡尔·波兰尼（Karl Polanyi）思想、宏观政治经济学与国家创新政策研究。
 > - **核心角色** 在当代国家政治经济学中开创了[[Developmental Network State|发展型网络国家]]（DNS）与“隐藏的[[Developmental State|发展型国家]]”（Hidden Developmental State）分析[[Paradigm|范式]]，打破了[[Neoliberalism|新自由主义]]“自由市场放任”与东亚集权“科层发展型国家”的二元对立，揭示了[[Post-Fordism|后福特制]][[Knowledge-Based Economy|知识经济]]下公共部门的去中心化[[Network Governance|网络治理]]本质。
 > - **代表贡献** 确立[[Developmental Network State|发展型网络国家]]理论，系统剖析[[Market Fundamentalism|市场原教旨主义]]对国家产业干预的政治遮蔽，提出将知识视为波兰尼式“虚构商品”并批判激进知识产权制度对跨组织技术协作的侵蚀。
 
@@ -101,12 +101,12 @@ updated: 2026-11-25
 ---
 
 > [!thought-timeline] 思想发展
-> - **1970s–1980s — 资本主义国家自主性与国际经济秩序** 探索资本主义国家相对于资产阶级阶级利益的“相对自主性”，反思[[Mark Bray|布雷]]顿森林体系崩溃背后的[[Geopolitics|地缘政治]]经济逻辑。
+> - **1970s–1980s — 资本主义国家自主性与国际经济秩序** 探索资本主义国家相对于资产阶级阶级利益的“相对自主性”，反思布雷顿森林体系崩溃背后的[[Geopolitics|地缘政治]]经济逻辑。
 >   - **代表著作** *The Roots of International Economic Disorder* (1977); *Revising State Theory: Essays in Politics and Postindustrialism* (1987)。
 >   - **关键概念／方法** 国家自主性、后工业转型、制度结构分析。
 >   - **阶段转向** 从结构马克思主义国家争论转向经验历史制度分析与[[Post-Fordism|后福特制]]组织演变。
 > - **1990s–2000s — 波兰尼复兴、虚构商品与[[Knowledge-Based Economy|知识经济]]** 阐发波兰尼双重运动理论，指出自由市场是国家制度建构的产物，并反驳自发形成的说法；将劳动力、土地与货币三类虚构商品扩展至当代知识产权。
->   - **代表著作** *Towards a New Understanding of Economic Modernity* (2002); *Swimming Against the Current: The [[Research in Schools Evaluation|RISE]] of a [[Developmental Network State|Hidden Developmental State]] in the United States* (2008)。[[Argument_Block_2008_PS|(Block, 2008, pp. 169–206)]]
+>   - **代表著作** *Towards a New Understanding of Economic Modernity* (2002); *Swimming Against the Current: The Rise of a [[Developmental Network State|Hidden Developmental State]] in the United States* (2008)。[[Argument_Block_2008_PS|(Block, 2008, pp. 169–206)]]
 >   - **关键概念／方法** [[Developmental Network State|发展型网络国家]]、[[Market Fundamentalism|市场原教旨主义]]、虚构商品、[[Pasteur's Quadrant|巴斯德象限]]。
 >   - **阶段转向** 全面转向对美国科技创新体制的政治经济学实证考察，揭示国家隐形介入与意识形态神话的断裂。
 > - **2010s–至今 — 市场原教旨主义批判与进步主义产业治理** 剖析自由放任思想如何以“自然法则”伪装固化社会不平等；主张重构[[Public-Private Partnership|公私伙伴关系]]，将发展型国家工具导向应对气候危机与消除不平等的民主议程。
@@ -116,35 +116,40 @@ updated: 2026-11-25
 
 ---
 
-> [!claim] 核心思想
-> 现代美国的真正成功源于冷战后悄然成型的去中心化“[[Developmental Network State|发展型网络国家]]”。自由市场的无干预自发调节，是他拒绝用来解释这一成功的说法。由于两党政治逻辑与[[Market Fundamentalism|市场原教旨主义]]意识形态的束缚，这一国家机器不得不以隐形形态在暗中运作；唯有破除市场神话、克服知识商品化障碍，并将公帑投入与公众收益、劳工技能及民主问责有机绑定，国家创新能力才能真正服务于包容性繁荣。[[Argument_Block_2008_PS|(Block, 2008, pp. 169–172, 193–204)]]
-
-> [!citation-card] 隐藏在聚光灯下的国家创新机器
-> 各种发展型国家职能机构公开运作。提供技术创新扶持的机构在商业界广泛宣传其服务，并在官网上炫耀成功案例。地下或秘密运作，是他要纠正的印象。如同爱伦·坡小说中的‘被窃的信件’，隐藏的发展型国家就明明白白隐藏在众目睽睽之下。然而，由于市场原教旨主义意识形态的全面胜利，它在公共辩论中被彻底隐形了。[[Argument_Block_2008_PS|(Block, 2008, pp. 182–183)]]
+> [!person-thesis] 主张一｜美国当代高科技繁荣依托隐匿于市场意识形态之后的“隐藏发展型国家”
+> 现代美国的创新能力源于冷战后悄然成型的去中心化“[[Developmental Network State|发展型网络国家]]”，自由市场无干预的自发调节无法单独解释这一创新绩效。受制于两党政治逻辑与[[Market Fundamentalism|市场原教旨主义]]意识形态的束缚，这一国家创新机器虽在公共辩论中几乎隐形，却始终在众目睽睽之下为私营部门提供关键研发资助与技术支持。[[Argument_Block_2008_PS|(Block, 2008, pp. 169–172, 182–183)]]
 >
-> *Like the purloined letter, the hidden developmental state is hidden in plain view. But it has been rendered invisible by the success of market fundamentalist ideology... the play of partisan politics has been the key factor in keeping this developmental activity largely hidden from public view.*
+> > [!thesis-quote] *Swimming Against the Current*（2008）
+> > 各种发展型国家职能机构公开运作。提供技术创新扶持的机构在商业界广泛宣传其服务，并在官网上展示成功案例。如同爱伦·坡小说中的“被窃的信件”，隐藏的发展型国家就明明白白隐藏在众目睽睽之下。然而，由于市场原教旨主义意识形态的胜利，它在公共辩论中被彻底隐形了。[[Argument_Block_2008_PS|(Block, 2008, pp. 182–183)]]
+> >
+> > *Like the purloined letter, the hidden developmental state is hidden in plain view. But it has been rendered invisible by the success of market fundamentalist ideology... the play of partisan politics has been the key factor in keeping this developmental activity largely hidden from public view.*
 
-> [!citation-card] 科层指令的终结与发展型网络国家的崛起
-> 欧美高科技公共干预根本不同于战后东亚以[[Ministry of International Trade and Industry|日本通商产业省]]（[[Ministry of International Trade and Industry|MITI]]）为代表的科层发展型国家（DBS）。在后工业[[Knowledge-Based Economy|知识经济]]中，技术创新的核心是在[[Pasteur's Quadrant|巴斯德象限]]中探索未有先例的前沿，二战后依靠集中部委自上而下挑选赢家与保护成熟产业的模式已无法适应高度不确定的分散化创新；欧美由此发展出依托去中心化专业机构网络与公私跨界协同的发展型网络国家（DNS）。[[Argument_Block_2008_PS|(Block, 2008, pp. 171–173)]]
+> [!person-thesis] 主张二｜后工业[[Knowledge-Based Economy|知识经济]]推动发展型国家由科层指令转型为去中心化网络治理
+> 欧美高科技公共干预不同于战后东亚以[[Ministry of International Trade and Industry|日本通商产业省]]（[[Ministry of International Trade and Industry|MITI]]）为代表的科层发展型国家（DBS）。在后工业知识经济中，[[Pasteur's Quadrant|巴斯德象限]]内的前沿探索具有高度不确定性，依靠集中部委自上而下挑选赢家的模式难以适应分散化创新需求，由此催生了依托去中心化专业机构与公私跨界协同的发展型网络国家（DNS）。[[Argument_Block_2008_PS|(Block, 2008, pp. 171–173)]]
 >
-> *The state agencies that supported civilian technologies in this era are fundamentally different from the agencies that were central to the 'developmental state' in Japan... the postindustrial transition has made that earlier model obsolete. Innovation requires decentralized networks and collaborative initiatives rather than top-down bureaucratic direction.*
+> > [!thesis-quote] *Swimming Against the Current*（2008）
+> > 这一时期支持民用技术的美国国家机构与当年在[[Ministry of International Trade and Industry|日本]]发挥核心作用的“发展型国家”机构截然不同……后工业转型使早期的科层模式难以为继，技术创新需要去中心化网络与协同倡议，远离自上而下的科层指令。[[Argument_Block_2008_PS|(Block, 2008, pp. 171–173)]]
+> >
+> > *The state agencies that supported civilian technologies in this era are fundamentally different from the agencies that were central to the 'developmental state' in Japan... the postindustrial transition has made that earlier model obsolete. Innovation requires decentralized networks and collaborative initiatives rather than top-down bureaucratic direction.*
 
-> [!citation-card] 知识作为虚构商品与科研协作障碍
-> 美国发展型网络国家受到市场原教旨主义影响，将知识等同于普通商业商品，催生了严苛的知识产权专有体制。然而知识本质上有别于商品；激进的排他性产权主张直接构筑了组织间跨界研发协作的壁垒，因担忧合作方夺走专利而遏制了本应开展的合作，直接伤害了科学共同体赖以生存的开放交流。[[Argument_Block_2008_PS|(Block, 2008, pp. 196–197)]]
+> [!person-thesis] 主张三｜知识具有非商品属性，激进知识产权排他主张阻碍跨组织科研协同
+> 受市场原教旨主义影响，美国发展型网络国家倾向于将知识等同于普通商业商品，催生了严苛的知识产权专有体制。然而知识有别于普通商品，排他性产权争夺会令合作方担忧丧失知识所有权而放弃跨企业研发协同，伤害科学共同体赖以存续的开放交流；唯有破除知识商品化障碍并将公帑投入与公众收益、劳工技能及民主问责绑定，国家创新能力方能服务于包容性繁荣。[[Argument_Block_2008_PS|(Block, 2008, pp. 193–204)]]
 >
-> *Knowledge is not a commodity, and aggressive ownership claims threaten the open debate and discussion on which scientific communities depend. Fear that one of the other collaborators might gain ownership of any knowledge that is produced can act as a powerful deterrent to launching cross-firm research collaborations.*
+> > [!thesis-quote] *Swimming Against the Current*（2008）
+> > 知识有别于商品，激进的专有产权主张威胁着科学共同体赖以维系的开放辩论与交流。担忧其他合作方攫取任何新产生知识的所有权，往往成为阻遏跨企业研发合作的有力障碍。[[Argument_Block_2008_PS|(Block, 2008, pp. 196–197)]]
+> >
+> > *Knowledge is not a commodity, and aggressive ownership claims threaten the open debate and discussion on which scientific communities depend. Fear that one of the other collaborators might gain ownership of any knowledge that is produced can act as a powerful deterrent to launching cross-firm research collaborations.*
 
 ---
 
 > [!influence-path] 影响路径
-> - **理论路径** 与克里斯托弗·安塞尔（Christopher Ansell）共同奠定[[Developmental Network State|发展型网络国家]]理论，为[[Erica Fuchs|埃丽卡·福克斯]]（[[Argument_Fuchs_2010_RP|Fuchs, 2010]]）等学者实证发展“[[Embedded Network Governance|嵌入型网络治理]]”提供了奠基性分析架构。
+> - **理论路径** 与克里斯托弗·安塞尔（Christopher Ansell）共同提出[[Developmental Network State|发展型网络国家]]理论，为[[Erica Fuchs|埃丽卡·福克斯]]（[[Argument_Fuchs_2010_RP|Fuchs, 2010]]）等学者实证发展“[[Embedded Network Governance|嵌入型网络治理]]”提供了基础性分析架构。
 > - **方法路径** 倡导结合法规政策演进、联邦财政支出分类与行业创新奖项（如 R&D 100 大奖）追踪的制度政治经济学分析[[Paradigm|范式]]。
 > - **政策路径** 深刻启发了当代关于美国国家战略、[[CHIPS and Science Act|芯片法案]]及[[Inflation Reduction Act|通胀削减法案]]的公共讨论，为[[Mariana Mazzucato|玛丽安娜·马祖卡托]]（Mariana Mazzucato）的“创业型国家”（Entrepreneurial State）理论提供了先驱性证据支持。
 > - **跨国／跨领域传播** 其对波兰尼思想的当代重构广泛影响了社会学、政治学、国际关系与公共政策学界，成为剖析当代[[Varieties of Capitalism|资本主义多样性]]（Varieties of Capitalism）与新自由主义悖论的经典[[Document|文献]]。
 
-> [!evidence-grid-a] 相关文献索引
-> - [[Argument_Block_2008_PS|Block (2008)]] — 提出“隐藏的发展型国家”命题，系统梳理 1980 年代以来美国联邦科研网络对高科技产业的结构性重塑与制度张力。
-> - [[Argument_Fuchs_2010_RP|Fuchs (2010)]] — 借鉴布洛克 DNS 理论，进一步以 [[DARPA]] 为实证案例揭示公共代理人主动引导国家战略[[Technological Trajectories|技术轨道]]的微观嵌入机制。
+> [!evidence-grid-a] 相关研究索引
+> - [[Argument_Fuchs_2010_RP|Fuchs (2010)]] — 借鉴布洛克 DNS 理论，以 [[DARPA]] 为实证案例揭示公共代理人主动引导国家战略[[Technological Trajectories|技术轨道]]的微观嵌入机制。
 
 ---
 
@@ -172,7 +177,11 @@ updated: 2026-11-25
 >
 > | 条目 | 类型 | 贡献 |
 > |:-----|:-----|:-----|
-> | [[DARPA]] | 组织 | 布洛克剖析美国网络型国家运行机制与东亚[[Bureaucracy\|科层制]]对照的标志性机构。 |
-> | [[SBIR and STTR Programs]] | 项目 | 布洛克剖析美国网络型国家运行机制与东亚[[Bureaucracy\|科层制]]对照的标志性机构。 |
-> | [[Advanced Technology Program]] | 项目 | 布洛克剖析美国网络型国家运行机制与东亚[[Bureaucracy\|科层制]]对照的标志性机构。 |
-> | [[Ministry of International Trade and Industry]] | 组织 | 布洛克剖析美国网络型国家运行机制与东亚[[Bureaucracy\|科层制]]对照的标志性机构。 |
+> | [[Developmental Network State]] | 理论 | 提出去中心化公共机构与私营研发网络协同的“隐藏发展型国家”理论。 |
+> | [[Developmental State]] | 理论 | 对比东亚集中科层型国家与美国网络型国家，拓展比较发展型国家理论。 |
+> | [[Market Fundamentalism]] | 概念 | 立足波兰尼视角批判自由市场自发调节神话对国家产业干预的遮蔽。 |
+> | [[Embedded Network Governance]] | 概念 | 为后续学者剖析公共代理人主动引导技术轨道提供理论起点。 |
+> | [[DARPA]] | 组织 | 剖析美国隐藏发展型国家去中心化研发协同的代表性联邦机构案例。 |
+> | [[Ministry of International Trade and Industry]] | 组织 | 作为战后东亚科层指令式发展型国家（[[Bureaucracy\|科层制]]）的历史对照机构。 |
+> | [[SBIR and STTR Programs]] | 项目 | 揭示联邦政府通过小企业创新研发资助培育前沿技术商业化的制度工具。 |
+> | [[Advanced Technology Program]] | 项目 | 剖析高风险共性技术资助计划在反政府意识形态政治压力下的制度边界。 |

@@ -1885,12 +1885,38 @@
     {
       "sentence": "**德国历史教学论的练习研究空白** 在德国历史教学论领域，除卡琳·克奈勒-克伦克（Karin Kneile-Klenk）偏重操作套路的读物外（Kneile-Klenk, 2007），练习效应长期罕见系统的实证研究、理论开发与课程传授，学界对不同练习方案的真实成效所知甚少。",
       "target": "wiki/concepts/research-methodology/Order Effects.md"
+    },
+    {
+      "sentence": "**四类学科内容指标在教学大类中全部空白** 纵览表 1 全部 27 项因素，明确带有学科印记的核心质量指标均未出现，包括内容连贯性、内容与既定学习目标的关联度、学科认知要求深度（概念知识建构或复杂历史联系分析），以及用于揭示学科原则的典范性。",
+      "target": "wiki/theories/learning-science-cognitive-science/Knowledge Building Theory.md"
+    },
+    {
+      "sentence": "Hattie (2009) 英文版 *Visible Learning*（800 余项元分析、50,000 项原始研究、138 项影响因素）及沃尔夫冈·拜维尔（Wolfgang Beywl）与克劳斯·齐勒（Klaus Zierer）主持的德译修订版（Hattie, 2013）。",
+      "target": "wiki/persons/germany/Christian Wolff.md"
+    },
+    {
+      "sentence": "**警惕排他性的领域特异性** 马尔科·德曼托夫斯基（Marko Demantowsky）与福尔克尔·施滕布洛克（Volker Steenblock）指出，各门文化科学学科教学论须从自身学科传统与母体出发阐明学科性（Demantowsky & Steenblock, 2011）；同时山姆·温伯格（Sam Wineburg）警示学界切忌草率宣称排他性的领域特异性（Wineburg, 2001a），因为文化科学诸学科在保持各自特色之余，共享以英文 *humanities* 恰当概括的共同学科性。",
+      "target": "wiki/persons/us/Fred Block.md"
     }
   ],
   "wiki/persons/us/Cindy E. Hmelo-Silver.md": [
     {
       "sentence": "**1980 年代** 最初接受作业治疗与康复医学训练，深刻体会到临床医学教育中传统灌输教学与真实病理诊疗脱节的弊端，萌发对问题导向学习的研究热情。",
       "target": "wiki/concepts/instruction-pedagogy/Homework.md"
+    }
+  ],
+  "wiki/persons/us/Fred Block.md": [
+    {
+      "sentence": "**身份位置** 美国经济社会学家、国家理论学者，加利福尼亚大学戴维斯分校（University of California, Davis）社会学系研究教授。",
+      "target": "wiki/persons/australia/Bronwyn Davies.md"
+    },
+    {
+      "sentence": "**1970s–1980s — 资本主义国家自主性与国际经济秩序** 探索资本主义国家相对于资产阶级阶级利益的“相对自主性”，反思布雷顿森林体系崩溃背后的地缘政治经济逻辑。",
+      "target": "wiki/persons/uk/Mark Bray.md"
+    },
+    {
+      "sentence": "**代表著作** *Towards a New Understanding of Economic Modernity* (2002); *Swimming Against the Current: The Rise of a Hidden Developmental State in the United States* (2008)。",
+      "target": "wiki/facts/uk/Research in Schools Evaluation.md"
     }
   ]
 }
