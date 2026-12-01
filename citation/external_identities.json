@@ -18187,14 +18187,6 @@
       ],
       "title": ""
     },
-    "C. H., 1995": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/theories/educational-policy-reform/Theory of Change.md"
-      ],
-      "title": ""
-    },
     "C. K., 2017": {
       "doi": "",
       "isbn": "",
@@ -26120,14 +26112,6 @@
       "isbn": "",
       "seen_in": [],
       "title": "Racing against the vocabulary gap  Matthew effects in early vocabulary instruction and intervention"
-    },
-    "Craig Reynolds, 1987": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/theories/educational-philosophy/Complexity Theory.md"
-      ],
-      "title": ""
     },
     "Craig et al., 2008": {
       "doi": "",
@@ -43849,7 +43833,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch19.md"
+        "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch19.md",
+        "wiki/theories/educational-philosophy/Complexity Theory.md"
       ],
       "title": ""
     },
@@ -59762,8 +59747,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Beiträge zur Schulentwicklung/Argument_Manitius_vanHolt_2019_BzS.md",
-        "wiki/concepts/comparative-education/Recontextualization.md",
-        "wiki/theories/educational-philosophy/Complexity Theory.md"
+        "wiki/concepts/comparative-education/Recontextualization.md"
       ],
       "title": ""
     },
@@ -61782,14 +61766,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/research-methodology/Critique of Randomized Controlled Trials.md"
-      ],
-      "title": ""
-    },
-    "Keith Morrison, 2002a": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/theories/educational-philosophy/Complexity Theory.md"
       ],
       "title": ""
     },
@@ -64583,8 +64559,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Beiträge zur Schulentwicklung/Argument_Manitius_vanHolt_2019_BzS.md",
         "wiki/concepts/comparative-education/Recontextualization.md",
-        "wiki/concepts/educational-leadership-administration/Absorptive Capacity.md",
-        "wiki/theories/educational-philosophy/Complexity Theory.md"
+        "wiki/concepts/educational-leadership-administration/Absorptive Capacity.md"
       ],
       "title": ""
     },
@@ -67745,7 +67720,6 @@
         "wiki/concepts/educational-policy-reform/Knowledge Mediation.md",
         "wiki/concepts/educational-policy-reform/Research Utilization.md",
         "wiki/theories/educational-policy-reform/COM-B Model.md",
-        "wiki/theories/educational-policy-reform/Theory of Change.md",
         "wiki/theories/educational-policy-reform/Typology of Factors Influencing Research Use.md"
       ],
       "title": ""
@@ -91985,8 +91959,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18.md",
-        "wiki/theories/educational-philosophy/Complexity Theory.md"
+        "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18.md"
       ],
       "title": "Exploring the complementarities between complexity and action research: the story of Technology Together"
     },
@@ -112932,8 +112905,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/persons/us/Stuart Kauffman.md",
-        "wiki/theories/educational-philosophy/Complexity Theory.md"
+        "wiki/persons/us/Stuart Kauffman.md"
       ],
       "title": ""
     },
@@ -123758,6 +123730,14 @@
       "seen_in": [
         "wiki/concepts/educational-philosophy/Value Neutrality.md",
         "wiki/persons/us/Carol Weiss.md"
+      ],
+      "title": ""
+    },
+    "Weiss, 1972": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/theories/educational-policy-reform/Theory of Change.md"
       ],
       "title": ""
     },

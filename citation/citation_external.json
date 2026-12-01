@@ -4137,8 +4137,6 @@
     "C & A Guide, 2021": "C & A Guide, 2021",
     "C. Arnold Anderson (1961)": "C. Arnold Anderson, 1961",
     "C. Arnold Anderson, 1961": "C. Arnold Anderson, 1961",
-    "C. H. (1995)": "C. H., 1995",
-    "C. H., 1995": "C. H., 1995",
     "C. K. (2017)": "C. K., 2017",
     "C. K. (2025)": "C. K., 2025",
     "C. K., 2017": "C. K., 2017",
@@ -5962,8 +5960,6 @@
     "Coyne, 2018b": "Coyne, 2018b",
     "Craig (2011)": "Craig, 2011",
     "Craig (2013)": "Craig, 2013",
-    "Craig Reynolds (1987)": "Craig Reynolds, 1987",
-    "Craig Reynolds, 1987": "Craig Reynolds, 1987",
     "Craig et al. (2008)": "Craig et al., 2008",
     "Craig et al., 2008": "Craig et al., 2008",
     "Craig, 2011": "Craig, 2011",
@@ -14112,12 +14108,9 @@
     "Keith Johnstone (1979)": "Keith Johnstone, 1979",
     "Keith Johnstone, 1979": "Keith Johnstone, 1979",
     "Keith Morrison (2001)": "Keith Morrison, 2001",
-    "Keith Morrison (2002)": "Keith Morrison, 2002",
     "Keith Morrison (2008)": "Keith Morrison, 2008",
     "Keith Morrison (2009)": "Keith Morrison, 2009",
     "Keith Morrison, 2001": "Keith Morrison, 2001",
-    "Keith Morrison, 2002": "Keith Morrison, 2002",
-    "Keith Morrison, 2002a": "Keith Morrison, 2002",
     "Keith Morrison, 2008": "Keith Morrison, 2008",
     "Keith Morrison, 2009": "Keith Morrison, 2009",
     "Keith Pavitt (1984)": "Keith Pavitt, 1984",
@@ -28281,6 +28274,7 @@
     "Weiskopf & Laske, 1996": "Weiskopf & Laske, 1996",
     "Weiss & Steger (2021)": "Weiss & Steger, 2021",
     "Weiss & Steger, 2021": "Weiss & Steger, 2021",
+    "Weiss (1972)": "Weiss, 1972",
     "Weiss (1977)": "Weiss, 1977",
     "Weiss (1979)": "Weiss, 1979",
     "Weiss (1980)": "Weiss, 1980",
@@ -28292,6 +28286,7 @@
     "Weiss (2006)": "Weiss, 2006",
     "Weiss et al. (2008)": "Weiss et al., 2008",
     "Weiss et al., 2008": "Weiss et al., 2008",
+    "Weiss, 1972": "Weiss, 1972",
     "Weiss, 1977": "Weiss, 1977",
     "Weiss, 1979": "Weiss, 1979",
     "Weiss, 1980": "Weiss, 1980",
@@ -61254,21 +61249,6 @@
       ],
       "title": ""
     },
-    "C. H., 1995": {
-      "aliases": [
-        "C. H., 1995",
-        "C. H. (1995)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "C. H., 1995"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/theories/educational-policy-reform/Theory of Change.md"
-      ],
-      "title": ""
-    },
     "C. K., 2017": {
       "aliases": [
         "C. K., 2017",
@@ -74460,21 +74440,6 @@
       "isbn": "",
       "seen_in": [],
       "title": "Racing against the vocabulary gap  Matthew effects in early vocabulary instruction and intervention"
-    },
-    "Craig Reynolds, 1987": {
-      "aliases": [
-        "Craig Reynolds, 1987",
-        "Craig Reynolds (1987)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Craig Reynolds, 1987"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/theories/educational-philosophy/Complexity Theory.md"
-      ],
-      "title": ""
     },
     "Craig et al., 2008": {
       "aliases": [
@@ -104269,7 +104234,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch19.md"
+        "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch19.md",
+        "wiki/theories/educational-philosophy/Complexity Theory.md"
       ],
       "title": ""
     },
@@ -130936,8 +130902,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Beiträge zur Schulentwicklung/Argument_Manitius_vanHolt_2019_BzS.md",
-        "wiki/concepts/comparative-education/Recontextualization.md",
-        "wiki/theories/educational-philosophy/Complexity Theory.md"
+        "wiki/concepts/comparative-education/Recontextualization.md"
       ],
       "title": ""
     },
@@ -134263,21 +134228,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/research-methodology/Critique of Randomized Controlled Trials.md"
-      ],
-      "title": ""
-    },
-    "Keith Morrison, 2002": {
-      "aliases": [
-        "Keith Morrison, 2002",
-        "Keith Morrison (2002)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Keith Morrison, 2002a"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/theories/educational-philosophy/Complexity Theory.md"
       ],
       "title": ""
     },
@@ -138934,8 +138884,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Beiträge zur Schulentwicklung/Argument_Manitius_vanHolt_2019_BzS.md",
         "wiki/concepts/comparative-education/Recontextualization.md",
-        "wiki/concepts/educational-leadership-administration/Absorptive Capacity.md",
-        "wiki/theories/educational-philosophy/Complexity Theory.md"
+        "wiki/concepts/educational-leadership-administration/Absorptive Capacity.md"
       ],
       "title": ""
     },
@@ -144125,7 +144074,6 @@
         "wiki/concepts/educational-policy-reform/Knowledge Mediation.md",
         "wiki/concepts/educational-policy-reform/Research Utilization.md",
         "wiki/theories/educational-policy-reform/COM-B Model.md",
-        "wiki/theories/educational-policy-reform/Theory of Change.md",
         "wiki/theories/educational-policy-reform/Typology of Factors Influencing Research Use.md"
       ],
       "title": ""
@@ -184540,8 +184488,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18.md",
-        "wiki/theories/educational-philosophy/Complexity Theory.md"
+        "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18.md"
       ],
       "title": "Exploring the complementarities between complexity and action research: the story of Technology Together"
     },
@@ -219632,8 +219579,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/persons/us/Stuart Kauffman.md",
-        "wiki/theories/educational-philosophy/Complexity Theory.md"
+        "wiki/persons/us/Stuart Kauffman.md"
       ],
       "title": ""
     },
@@ -237544,6 +237490,21 @@
       "seen_in": [
         "wiki/concepts/educational-philosophy/Value Neutrality.md",
         "wiki/persons/us/Carol Weiss.md"
+      ],
+      "title": ""
+    },
+    "Weiss, 1972": {
+      "aliases": [
+        "Weiss, 1972",
+        "Weiss (1972)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Weiss, 1972"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/theories/educational-policy-reform/Theory of Change.md"
       ],
       "title": ""
     },
