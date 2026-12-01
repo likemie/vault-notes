@@ -29915,14 +29915,14 @@ body .callout.callout.callout[data-callout="contribution-map"] {
   background-image: none !important;
   border: 1px solid var(--ac-edge) !important;
   border-radius: 10px !important;
-  padding: 1.15rem 1.35rem !important;
+  padding: .95rem 1.15rem !important;
   box-shadow: none !important;
 }
 body .callout.callout.callout[data-callout="contribution-map"]::before,
 body .callout.callout.callout[data-callout="contribution-map"]::after { display: none !important; }
 body .callout.callout.callout[data-callout="contribution-map"] > .callout-title {
-  padding: 0 0 .65rem !important;
-  margin: 0 0 .85rem !important;
+  padding: 0 0 .5rem !important;
+  margin: 0 0 .7rem !important;
   background: none !important;
   border: 0 !important;
   border-bottom: 1px solid var(--ac-hair) !important;
@@ -29963,31 +29963,51 @@ body .callout.callout.callout[data-callout="contribution-map"] > .callout-conten
 }
 body .callout.callout.callout[data-callout="contribution-map"] > .callout-content > :is(ul, ol) {
   display: grid !important;
-  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-  gap: .65rem !important;
+  grid-template-columns: repeat(6, minmax(0, 1fr)) !important;
+  gap: .5rem !important;
   margin: 0 !important;
   padding: 0 !important;
   list-style: none !important;
+}
+body .callout.callout.callout[data-callout="contribution-map"] > .callout-content > :is(ul, ol) > li {
+  grid-column: span 3 !important;
+  background: var(--background-primary) !important;
+  background-image: none !important;
+  border: 1px solid var(--ac-hair) !important;
+  border-radius: 7px !important;
+  padding: .55rem .75rem !important;
+  margin: 0 !important;
+  box-shadow: none !important;
+  font-size: .9em !important;
+  line-height: 1.52 !important;
+  transition: border-color 160ms ease !important;
+}
+body .callout.callout.callout[data-callout="contribution-map"] > .callout-content > :is(ul, ol):has(> li:nth-child(1):last-child) > li {
+  grid-column: span 6 !important;
+}
+body .callout.callout.callout[data-callout="contribution-map"] > .callout-content > :is(ul, ol):has(> li:nth-child(3):last-child) > li {
+  grid-column: span 2 !important;
+}
+body .callout.callout.callout[data-callout="contribution-map"] > .callout-content > :is(ul, ol):has(> li:nth-child(5):last-child) > li:nth-child(-n + 2) {
+  grid-column: span 3 !important;
+}
+body .callout.callout.callout[data-callout="contribution-map"] > .callout-content > :is(ul, ol):has(> li:nth-child(5):last-child) > li:nth-child(n + 3) {
+  grid-column: span 2 !important;
+}
+body .callout.callout.callout[data-callout="contribution-map"] > .callout-content > :is(ul, ol):has(> li:nth-child(7):last-child) > li:nth-child(-n + 2),
+body .callout.callout.callout[data-callout="contribution-map"] > .callout-content > :is(ul, ol):has(> li:nth-child(7):last-child) > li:nth-child(n + 6) {
+  grid-column: span 3 !important;
+}
+body .callout.callout.callout[data-callout="contribution-map"] > .callout-content > :is(ul, ol):has(> li:nth-child(7):last-child) > li:nth-child(n + 3):nth-child(-n + 5) {
+  grid-column: span 2 !important;
 }
 @media (max-width: 560px) {
   body .callout.callout.callout[data-callout="contribution-map"] > .callout-content > :is(ul, ol) {
     grid-template-columns: 1fr !important;
   }
-}
-body .callout.callout.callout[data-callout="contribution-map"] > .callout-content > :is(ul, ol) > li {
-  background: var(--background-primary) !important;
-  background-image: none !important;
-  border: 1px solid var(--ac-hair) !important;
-  border-radius: 8px !important;
-  padding: .75rem .9rem !important;
-  margin: 0 !important;
-  box-shadow: none !important;
-  font-size: .93em !important;
-  line-height: 1.65 !important;
-  transition: border-color 160ms ease !important;
-}
-body .callout.callout.callout[data-callout="contribution-map"] > .callout-content > :is(ul, ol) > li:last-child:nth-child(odd) {
-  grid-column: 1 / -1 !important;
+  body .callout.callout.callout[data-callout="contribution-map"] > .callout-content > :is(ul, ol) > li {
+    grid-column: 1 / -1 !important;
+  }
 }
 body .callout.callout.callout[data-callout="contribution-map"] > .callout-content > :is(ul, ol) > li:hover {
   border-color: var(--ac-edge) !important;
@@ -30000,10 +30020,10 @@ body .callout.callout.callout[data-callout="contribution-map"] > .callout-conten
 }
 body .callout.callout.callout[data-callout="contribution-map"] > .callout-content > :is(ul, ol) > li > strong:first-of-type {
   display: block !important;
-  margin-bottom: .22rem !important;
+  margin-bottom: .15rem !important;
   color: var(--ac-ink) !important;
   font-weight: 600 !important;
-  font-size: .96em !important;
+  font-size: .95em !important;
   background: none !important;
   padding: 0 !important;
 }
