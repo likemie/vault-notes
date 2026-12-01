@@ -30171,152 +30171,239 @@ body .callout.callout.callout[data-callout="principles"] > .callout-content > :i
   margin-right: .35rem !important;
 }
 
-/* --- 18.3 新建 levels：v4.1 Editorial Hairline 递进层级（概念深化/分析层次） --- */
-body .callout.callout.callout[data-callout="levels"] {
-  --callout-color: 74, 118, 178;
-  --ac-accent: rgb(var(--callout-color));
-  --ac-ink: color-mix(in srgb, rgb(var(--callout-color)) 76%, var(--text-normal));
-  --ac-edge: color-mix(in srgb, rgb(var(--callout-color)) 26%, var(--background-modifier-border));
-  --ac-hair: color-mix(in srgb, var(--text-normal) 10%, transparent);
-  --ac-paper: color-mix(in srgb, rgb(var(--callout-color)) 3%, var(--background-primary));
-  background: var(--ac-paper) !important;
-  background-image: none !important;
-  border: 1px solid var(--ac-edge) !important;
-  border-radius: 10px !important;
-  padding: 1.05rem 1.25rem !important;
-  box-shadow: none !important;
-}
-body .callout.callout.callout[data-callout="levels"]::before,
-body .callout.callout.callout[data-callout="levels"]::after { display: none !important; }
-body .callout.callout.callout[data-callout="levels"] > .callout-title {
-  padding: 0 0 .6rem !important;
-  margin: 0 0 .85rem !important;
-  background: none !important;
-  border: 0 !important;
-  border-bottom: 1px solid var(--ac-hair) !important;
-  box-shadow: none !important;
-  align-items: flex-start !important;
-}
-body .callout.callout.callout[data-callout="levels"] > .callout-title .callout-icon { display: none !important; }
-body .callout.callout.callout[data-callout="levels"] > .callout-title .callout-title-inner {
-  font-family: var(--ac-serif) !important;
-  font-size: 1.1em !important;
-  font-weight: 500 !important;
-  line-height: 1.45 !important;
+/* --- 18.3 新建 levels：v4.1 Editorial Hairline 叠层深化结构（对齐 exegesis / intellectual-history 规范） --- */
+html body .callout.callout.callout.callout.callout.callout.callout.callout[data-callout="levels"] {
+ --lv-accent: #4a76b2; --lv-ink: #345a8f;
+ --lv-soft: color-mix(in srgb, var(--lv-accent) 24%, var(--background-modifier-border));
+ --lv-panel: color-mix(in srgb, var(--lv-accent) 3.5%, var(--background-primary));
+ --lv-ease: cubic-bezier(.22,.68,.25,1);
+ --callout-color: 74,118,178 !important;
+ --ac-accent: var(--lv-accent) !important; --ac-ink: var(--lv-ink) !important;
+ container-type: inline-size; position: relative !important; overflow: hidden !important;
+ padding: 1.1rem 1.4rem 1.2rem !important;
+ background:
+  radial-gradient(50% 150px at 0% 0%, color-mix(in srgb, var(--lv-accent) 8%, transparent), transparent 72%),
+  var(--ac-paper) !important;
+ border: 1px solid var(--lv-soft) !important; border-left: 1px solid var(--lv-soft) !important;
+ border-radius: 10px !important; box-shadow: none !important; transform: none !important;
+ transition: border-color 260ms var(--lv-ease) !important;
+
+ &:where(.theme-dark *) {
+  --lv-accent: #7da6de; --lv-ink: #a6c4ec;
+  --callout-color: 125,166,222 !important;
+  --lv-panel: color-mix(in srgb, var(--lv-accent) 4.5%, #1f2228);
+ }
+ &::before, &::after { display: none !important; }
+
+ /* Header: eyebrow, serif title, stacked-strata SVG motif, fold button */
+ & > .callout-title {
+  position: relative !important; width: 100% !important; box-sizing: border-box;
+  display: flex !important; align-items: flex-start !important; gap: .6rem !important;
+  padding: 0 0 .85rem !important; margin: 0 0 1.15rem !important;
+  border: 0 !important; background: none !important; box-shadow: none !important;
+ }
+ & > .callout-title .callout-icon { display: none !important; }
+ & > .callout-title .callout-title-inner {
+  display: block !important; position: relative !important; flex: 1 1 0% !important;
+  width: auto !important; max-width: none !important; min-width: 0 !important;
+  padding: 0 84px 0 0 !important; box-sizing: border-box;
+  font-family: var(--ac-serif) !important; font-size: 1.24rem !important; font-weight: 600 !important; letter-spacing: .015em !important;
   color: var(--text-normal) !important;
-  letter-spacing: 0 !important;
-}
-body .callout.callout.callout[data-callout="levels"] > .callout-title .callout-title-inner::before {
-  content: "LEVELS" !important;
-  display: block !important;
-  width: max-content !important;
-  margin: 0 0 .35rem !important;
-  padding: 0 0 0 20px !important;
-  border: 0 !important;
-  border-radius: 0 !important;
-  box-shadow: none !important;
-  background: linear-gradient(var(--ac-accent), var(--ac-accent)) left center / 12px 2px no-repeat !important;
-  color: var(--ac-ink) !important;
-  font-family: var(--ac-sans) !important;
-  font-size: .62em !important;
-  font-weight: 650 !important;
-  letter-spacing: .14em !important;
-  line-height: 1.5 !important;
-  text-transform: uppercase !important;
-  animation: none !important;
-}
-body .callout.callout.callout[data-callout="levels"] > .callout-content {
-  padding: 0 !important;
-  background: none !important;
-}
-body .callout.callout.callout[data-callout="levels"] > .callout-content > :is(ul, ol) {
-  counter-reset: ac-lvl !important;
-  list-style: none !important;
-  margin: 0 !important;
-  padding: 0 !important;
-  position: relative !important;
-}
-body .callout.callout.callout[data-callout="levels"] > .callout-content > :is(ul, ol) > li {
-  counter-increment: ac-lvl !important;
-  position: relative !important;
-  padding: 0 0 1rem 2.75rem !important;
-  margin: 0 !important;
-  background: none !important;
-  border: 0 !important;
-  box-shadow: none !important;
-  font-size: .95em !important;
-  line-height: 1.72 !important;
-}
-body .callout.callout.callout[data-callout="levels"] > .callout-content > :is(ul, ol) > li:last-child {
-  padding-bottom: 0 !important;
-}
-body .callout.callout.callout[data-callout="levels"] > .callout-content > :is(ul, ol) > li > :is(.list-bullet, .list-collapse-indicator) {
-  display: none !important;
-}
-body .callout.callout.callout[data-callout="levels"] > .callout-content > :is(ul, ol) > li::before {
-  content: "L" counter(ac-lvl) !important;
-  position: absolute !important;
-  left: 0 !important;
-  top: .08rem !important;
-  width: 1.85rem !important;
-  height: 1.85rem !important;
-  border-radius: 6px !important;
-  background: color-mix(in srgb, rgb(var(--callout-color)) 76%, var(--background-primary)) !important;
-  color: #fff !important;
-  font-family: var(--ac-mono) !important;
-  font-size: .74rem !important;
-  font-weight: 650 !important;
-  display: flex !important;
-  align-items: center !important;
-  justify-content: center !important;
-  box-shadow: none !important;
-  border: 0 !important;
-}
-body .callout.callout.callout[data-callout="levels"] > .callout-content > :is(ul, ol) > li:not(:last-child)::after {
-  content: "" !important;
-  position: absolute !important;
-  left: .91rem !important;
-  top: 2.2rem !important;
-  bottom: .25rem !important;
-  width: 1px !important;
-  background: var(--ac-edge) !important;
-}
-body .callout.callout.callout[data-callout="levels"] > .callout-content > :is(ul, ol) > li > :is(strong, p > strong):first-of-type {
-  display: block !important;
+ }
+ & > .callout-title .callout-title-inner::before {
+  content: "LEVELS" !important; display: block !important; width: max-content; height: auto !important;
+  margin: 0 0 .45rem !important; padding: 0 0 0 22px !important;
+  font: 600 10.5px/1.5 var(--ac-sans) !important; letter-spacing: .12em !important; text-transform: none !important;
+  background: linear-gradient(var(--lv-accent), var(--lv-accent)) left center / 12px 2px no-repeat !important;
+  border: 0 !important; border-radius: 0 !important; box-shadow: none !important; color: var(--lv-ink) !important;
+  animation: none !important; transition: background-size 280ms var(--lv-ease) !important;
+ }
+ /* Motif: three isometric stacked strata planes */
+ & > .callout-title .callout-title-inner::after {
+  content: "" !important; display: block !important; position: absolute; right: 0; top: 0;
+  width: 64px; height: 46px; pointer-events: none;
+  background: var(--lv-accent) !important; opacity: .52;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 46' fill='none' stroke='black' stroke-width='1.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M32 6L56 15L32 24L8 15Z'/%3E%3Cpath d='M8 23L32 32L56 23'/%3E%3Cpath d='M8 31L32 40L56 31'/%3E%3Cpath d='M32 24v16' stroke-dasharray='2 2.2' opacity='.55'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 46' fill='none' stroke='black' stroke-width='1.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M32 6L56 15L32 24L8 15Z'/%3E%3Cpath d='M8 23L32 32L56 23'/%3E%3Cpath d='M8 31L32 40L56 31'/%3E%3Cpath d='M32 24v16' stroke-dasharray='2 2.2' opacity='.55'/%3E%3C/svg%3E") center / contain no-repeat;
+  border: 0 !important; box-shadow: none !important; margin: 0 !important; padding: 0 !important;
+  transform: translateY(1px); transition: transform 420ms var(--lv-ease), opacity 220ms ease !important;
+ }
+ & > .callout-title .callout-fold {
+  flex: 0 0 auto; align-self: center; display: grid !important; place-items: center;
+  width: 26px; height: 26px; padding: 0 !important; margin: 0 !important; border-radius: 50%;
+  border: 1px solid var(--lv-soft); color: var(--lv-ink) !important;
+  transition: background-color 220ms ease, border-color 220ms ease !important;
+ }
+ & > .callout-title .callout-fold svg { width: 14px; height: 14px; }
+ /* Graduated hairline rule under header */
+ & > .callout-title::after {
+  content: "" !important; display: block !important; position: absolute; left: 0; right: 0; bottom: 0; height: 1px;
+  background: linear-gradient(90deg, var(--lv-accent), color-mix(in srgb, var(--lv-accent) 20%, transparent) 65%, transparent);
+  opacity: .6; pointer-events: none; transition: opacity 260ms ease;
+ }
+
+ /* Body */
+ & > .callout-content {
+  padding: 0 !important; margin: 0 !important; background: none !important;
+  font-family: var(--ac-sans) !important; color: var(--text-normal) !important;
+ }
+ & > .callout-content > p { margin: .6em 0 !important; font-size: .95em; line-height: 1.8; }
+ & > .callout-content > :first-child { margin-top: 0 !important; }
+ & > .callout-content > :last-child { margin-bottom: 0 !important; }
+ & .callout-content li > :is(.list-bullet, .list-collapse-indicator) { display: none !important; }
+ & .callout-content li::marker { content: none !important; }
+
+ /* Layer 1 · strata on a clean left depth rail (flush Swiss grid, zero jagged indent) */
+ & > .callout-content > :is(ul, ol) {
+  counter-reset: lv-n; position: relative !important; display: block !important; list-style: none !important;
+  margin: 0 !important; padding: 0 !important; border: 0 !important; background: none !important;
+ }
+ & > .callout-content > :is(ul, ol)::before, & > .callout-content > :is(ul, ol)::after { display: none !important; content: none !important; }
+ & > .callout-content > :is(ul, ol) > li {
+  counter-increment: lv-n; position: relative !important;
+  margin: 0 !important; padding: 0 0 1.45rem 2.55rem !important;
+  border: 0 !important; background: none !important; box-shadow: none !important; transform: none !important;
+  font: 400 .95em/1.8 var(--ac-sans) !important; color: color-mix(in srgb, var(--text-normal) 88%, transparent) !important;
+ }
+ & > .callout-content > :is(ul, ol) > li:last-child { padding-bottom: .3rem !important; }
+
+ /* Left stratum tag L1 / L2 / L3: hairline mono pill, progressively deeper tone */
+ & > .callout-content > :is(ul, ol) > li::before {
+  content: "L" counter(lv-n) !important;
+  position: absolute !important; left: 0 !important; top: .14rem !important; right: auto !important;
+  width: 1.85rem !important; height: 1.45rem !important; margin: 0 !important; padding: 0 !important;
+  border-radius: 5px !important; border: 1px solid var(--lv-accent) !important;
+  background: var(--ac-paper) !important; color: var(--lv-ink) !important;
+  font: 700 10.5px/1 var(--ac-mono) !important; letter-spacing: .06em !important;
+  display: grid !important; place-items: center !important;
+  box-shadow: 0 0 0 3px var(--ac-paper) !important; z-index: 1;
+  transition: background-color 240ms ease, color 240ms ease, transform 280ms var(--lv-ease) !important;
+ }
+ & > .callout-content > :is(ul, ol) > li:nth-child(2)::before {
+  background: color-mix(in srgb, var(--lv-accent) 16%, var(--ac-paper)) !important;
+ }
+ & > .callout-content > :is(ul, ol) > li:nth-child(n + 3)::before {
+  background: var(--lv-accent) !important; color: #fff !important;
+ }
+ /* Fine vertical depth rail connecting strata */
+ & > .callout-content > :is(ul, ol) > li::after {
+  content: "" !important; display: block !important; position: absolute !important;
+  left: .91rem !important; top: 1.75rem !important; bottom: -.2rem !important; right: auto !important;
+  width: 1px !important; height: auto !important; border: 0 !important;
+  background: linear-gradient(var(--lv-accent), color-mix(in srgb, var(--lv-accent) 22%, transparent)) !important;
+  opacity: .55; pointer-events: none;
+ }
+ & > .callout-content > :is(ul, ol) > li:last-child::after { display: none !important; }
+
+ /* Stratum Heading: large crisp serif (> body) + two-layer editorial signature underline */
+ & > .callout-content > :is(ul, ol) > li > strong:first-of-type,
+ & > .callout-content > :is(ul, ol) > li > p:first-of-type > strong:first-of-type {
+  display: block !important; width: fit-content; max-width: 100%;
+  margin: 0 0 .35rem !important; padding: 0 0 .22rem !important;
+  border: 0 !important; background: none !important; box-shadow: none !important;
+  font: 600 1.12rem/1.45 var(--ac-serif) !important; letter-spacing: .02em !important;
   color: var(--text-normal) !important;
-  font-weight: 600 !important;
-  font-size: 1em !important;
-  margin-bottom: .3rem !important;
-}
-body .callout.callout.callout[data-callout="levels"] > .callout-content > :is(ul, ol) > li > p {
-  margin: 0 !important;
-}
-body .callout.callout.callout[data-callout="levels"] > .callout-content > :is(ul, ol) > li > :is(ul, ol) {
-  list-style: none !important;
-  margin: .2rem 0 0 !important;
-  padding: 0 !important;
-  border: 0 !important;
-}
-body .callout.callout.callout[data-callout="levels"] > .callout-content > :is(ul, ol) > li > :is(ul, ol) > li {
-  padding: .46rem 0 !important;
-  margin: 0 !important;
-  border: 0 !important;
-  border-bottom: 1px solid var(--ac-hair) !important;
-  background: none !important;
-  font-size: .95em !important;
-  line-height: 1.7 !important;
-}
-body .callout.callout.callout[data-callout="levels"] > .callout-content > :is(ul, ol) > li > :is(ul, ol) > li:last-child {
-  border-bottom: 0 !important;
-  padding-bottom: .1rem !important;
-}
-body .callout.callout.callout[data-callout="levels"] > .callout-content > :is(ul, ol) > li > :is(ul, ol) > li > :is(.list-bullet, .list-collapse-indicator),
-body .callout.callout.callout[data-callout="levels"] > .callout-content > :is(ul, ol) > li > :is(ul, ol) > li::before,
-body .callout.callout.callout[data-callout="levels"] > .callout-content > :is(ul, ol) > li > :is(ul, ol) > li::after {
-  display: none !important;
-}
-body .callout.callout.callout[data-callout="levels"] > .callout-content > :is(ul, ol) > li > :is(ul, ol) > li > strong:first-of-type {
-  color: var(--text-normal) !important;
-  font-weight: 600 !important;
-  margin-right: .35rem !important;
+  background-image:
+   linear-gradient(var(--lv-accent), var(--lv-accent)),
+   linear-gradient(color-mix(in srgb, var(--lv-accent) 28%, transparent), color-mix(in srgb, var(--lv-accent) 28%, transparent)) !important;
+  background-repeat: no-repeat !important; background-position: left bottom, left bottom !important;
+  background-size: 3rem 2px, 100% 1px !important;
+  transition: background-size 420ms var(--lv-ease) !important;
+ }
+ & > .callout-content > :is(ul, ol) > li > strong:first-of-type + br,
+ & > .callout-content > :is(ul, ol) > li > p:first-of-type > strong:first-of-type + br { display: none !important; }
+ & > .callout-content > :is(ul, ol) > li > p { margin: 0 !important; }
+
+ /* Layer 2 · stacked stratum panel (1 sheet -> 2 stacked sheets -> 3 stacked sheets) */
+ & > .callout-content > :is(ul, ol) > li > :is(ul, ol) {
+  display: block !important; list-style: none !important; position: relative !important;
+  margin: .65rem 0 0 !important; padding: .1rem 1rem !important;
+  background: var(--lv-panel) !important;
+  border: 1px solid var(--lv-soft) !important; border-radius: 8px !important;
+  box-shadow: none !important; transition: border-color 240ms ease !important;
+ }
+ /* L2: two-layer crisp paper deckle edge */
+ & > .callout-content > :is(ul, ol) > li:nth-child(2) > :is(ul, ol) {
+  margin-bottom: 5px !important;
+  box-shadow:
+   0 4px 0 -1px var(--ac-paper),
+   0 4px 0 0 color-mix(in srgb, var(--lv-accent) 34%, var(--background-modifier-border)) !important;
+ }
+ /* L3+: three-layer crisp paper deckle edge */
+ & > .callout-content > :is(ul, ol) > li:nth-child(n + 3) > :is(ul, ol) {
+  margin-bottom: 10px !important;
+  box-shadow:
+   0 4px 0 -1px var(--ac-paper),
+   0 4px 0 0 color-mix(in srgb, var(--lv-accent) 42%, var(--background-modifier-border)),
+   0 8px 0 -2px var(--ac-paper),
+   0 8px 0 -1px color-mix(in srgb, var(--lv-accent) 24%, var(--background-modifier-border)) !important;
+ }
+ & > .callout-content > :is(ul, ol) > li > :is(ul, ol)::before,
+ & > .callout-content > :is(ul, ol) > li > :is(ul, ol)::after { display: none !important; content: none !important; }
+
+ /* Two-column editorial rows inside each stratum panel */
+ & > .callout-content > :is(ul, ol) > li > :is(ul, ol) > li {
+  position: relative !important; margin: 0 !important; padding: .58rem 0 .58rem 11.8rem !important;
+  border: 0 !important; border-top: 1px dashed color-mix(in srgb, var(--lv-accent) 18%, var(--background-modifier-border)) !important;
+  background: none !important; box-shadow: none !important; transform: none !important;
+  font: 400 .92rem/1.75 var(--ac-sans) !important; color: color-mix(in srgb, var(--text-normal) 84%, transparent) !important;
+  transition: background-color 200ms ease !important;
+ }
+ & > .callout-content > :is(ul, ol) > li > :is(ul, ol) > li:first-child { border-top: 0 !important; }
+ & > .callout-content > :is(ul, ol) > li > :is(ul, ol) > li::before,
+ & > .callout-content > :is(ul, ol) > li > :is(ul, ol) > li::after { display: none !important; content: none !important; }
+
+ /* Left label column: restrained sans-serif + fine dot, clearly subordinate to Layer 1 serif heading */
+ & > .callout-content > :is(ul, ol) > li > :is(ul, ol) > li > strong:first-of-type,
+ & > .callout-content > :is(ul, ol) > li > :is(ul, ol) > li > p:first-of-type > strong:first-of-type {
+  position: absolute !important; left: 0; top: .62rem; width: 11rem;
+  display: flex !important; align-items: baseline; gap: .45em;
+  margin: 0 !important; padding: 0 !important; border: 0 !important; background: none !important; box-shadow: none !important;
+  font: 600 .9rem/1.55 var(--ac-sans) !important; letter-spacing: .015em !important; color: var(--lv-ink) !important;
+ }
+ & > .callout-content > :is(ul, ol) > li > :is(ul, ol) > li > strong:first-of-type::before,
+ & > .callout-content > :is(ul, ol) > li > :is(ul, ol) > li > p:first-of-type > strong:first-of-type::before {
+  content: "" !important; flex: 0 0 auto; width: 5px; height: 5px; border-radius: 50%;
+  background: var(--lv-accent); transform: translateY(-1px);
+  transition: transform 240ms var(--lv-ease);
+ }
+ & > .callout-content > :is(ul, ol) > li > :is(ul, ol) > li > strong:first-of-type + br,
+ & > .callout-content > :is(ul, ol) > li > :is(ul, ol) > li > p:first-of-type > strong:first-of-type + br { display: none !important; }
+ & > .callout-content > :is(ul, ol) > li > :is(ul, ol) > li > p { margin: 0 !important; }
+ & > .callout-content a.internal-link { color: var(--lv-ink) !important; text-underline-offset: .22em; }
+ & a:focus-visible { outline: 2px solid var(--lv-accent); outline-offset: 3px; }
+
+ &.is-collapsed > .callout-title { margin-bottom: 0 !important; padding-bottom: 0 !important; }
+ &.is-collapsed > .callout-title::after { display: none !important; }
+ &.is-collapsed > .callout-title .callout-title-inner::after { opacity: .32; }
+ &[data-callout-metadata~="notitle"]:not(.is-collapsible) > .callout-title { display: none !important; }
+ &:focus-within { border-color: var(--lv-accent) !important; }
+
+ @media (hover: hover) {
+  &:hover { border-color: color-mix(in srgb, var(--lv-accent) 52%, transparent) !important; box-shadow: none !important; }
+  &:hover > .callout-title .callout-title-inner::before { background-size: 16px 2px !important; }
+  &:hover > .callout-title .callout-title-inner::after { transform: translateY(-1px) scale(1.04); opacity: .9; }
+  &:hover > .callout-title::after { opacity: .95; }
+  & > .callout-title:hover .callout-fold { background: color-mix(in srgb, var(--lv-accent) 14%, transparent); border-color: var(--lv-accent); }
+  & > .callout-content > :is(ul, ol) > li:hover > strong:first-of-type,
+  & > .callout-content > :is(ul, ol) > li:hover > p:first-of-type > strong:first-of-type { background-size: 100% 2px, 100% 1px !important; }
+  & > .callout-content > :is(ul, ol) > li:hover > :is(ul, ol) { border-color: color-mix(in srgb, var(--lv-accent) 48%, transparent) !important; }
+  & > .callout-content > :is(ul, ol) > li > :is(ul, ol) > li:hover > :is(strong, p > strong):first-of-type::before { transform: translateY(-1px) scale(1.4); }
+ }
+
+ @container (max-width: 500px) {
+  & > .callout-title .callout-title-inner { padding-right: 0 !important; }
+  & > .callout-title .callout-title-inner::after { display: none !important; }
+  & > .callout-content > :is(ul, ol) > li { padding-left: 2.2rem !important; }
+  & > .callout-content > :is(ul, ol) > li > :is(ul, ol) > li { padding-left: 0 !important; }
+  & > .callout-content > :is(ul, ol) > li > :is(ul, ol) > li > :is(strong, p > strong):first-of-type {
+   position: static !important; width: auto; margin-bottom: .15rem !important;
+  }
+ }
+ @media (prefers-reduced-motion: reduce) {
+  &, & *, & *::before, & *::after { animation: none !important; transition: none !important; }
+ }
+ @media print {
+  & { background: none !important; }
+ }
 }
