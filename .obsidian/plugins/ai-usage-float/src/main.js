@@ -18,10 +18,10 @@ class UsageSettings extends PluginSettingTab {
     new Setting(containerEl).setName("固定额度浮窗")
       .setDesc("固定后，鼠标移开时仍可查看和调整浮窗。")
       .addToggle(control => control.setValue(plugin.preferences.pinned).onChange(value => plugin.configure({ pinned: value })));
-    new Setting(containerEl).setName("自动刷新")
-      .setDesc("遇到采集失败时延长自动重试间隔。手动刷新可随时重试。")
+    new Setting(containerEl).setName("定时刷新")
+      .setDesc("打开浮窗时会查询额度。定时查询失败时会延长自动重试间隔。")
       .addDropdown(control => {
-        for (const interval of INTERVALS) control.addOption(String(interval), interval ? interval + " 分钟" : "仅手动");
+        for (const interval of INTERVALS) control.addOption(String(interval), interval ? interval + " 分钟" : "关闭定时刷新");
         control.setValue(String(plugin.preferences.interval)).onChange(value => plugin.configure({ interval: Number(value) }));
       });
     new Setting(containerEl).setName("监控服务").setHeading();
@@ -74,6 +74,7 @@ class UsageFloatPlugin extends Plugin {
       dashboard: () => this.openDashboard(),
       toggle: () => this.toggle(),
       refresh: (id, account) => void this.refreshFromControl(id, account),
+      refreshOnOpen: () => void this.refresh(),
       collapse: () => this.configure({ collapsed: !this.preferences.collapsed }),
       hide: () => this.configure({ pinned: false }),
       geometry: patch => this.configure(patch),

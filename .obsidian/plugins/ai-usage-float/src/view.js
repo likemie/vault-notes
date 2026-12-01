@@ -328,7 +328,10 @@ class FloatingPanel {
     this.root.id = "auf-floating-panel";
     this.root.hidden = true;
     this.root.setAttribute("aria-label", "额度用量");
-    this.launcher = control(win.document.body, "额度", actions.toggle, { name: "launcher", icon: "chart-no-axes-column" });
+    this.launcher = control(win.document.body, "额度", () => {
+      if (actions.state().settings.pinned) this.dismiss();
+      else this.showPreview();
+    }, { name: "launcher", icon: "chart-no-axes-column" });
     this.launcher.setAttribute("aria-controls", this.root.id);
     this.header = add(this.root, "header", "float-head");
     this.handle = add(this.header, "div", "handle", "额度用量");
@@ -371,7 +374,11 @@ class FloatingPanel {
       control(this.buttons, "打开额度总览", this.actions.dashboard, {
         icon: "panel-top", iconOnly: true, name: "icon-button", id: "dashboard",
       });
-      if (pinned) {
+      if (!pinned) {
+        control(this.buttons, "固定额度浮窗", this.actions.toggle, {
+          icon: "pin", iconOnly: true, name: "icon-button", id: "pin",
+        });
+      } else {
         control(this.buttons, collapsed ? "展开浮窗" : "折叠浮窗", this.actions.collapse, {
           icon: collapsed ? "chevron-down" : "minus", iconOnly: true, name: "icon-button", id: "collapse",
         }).setAttribute("aria-expanded", String(!collapsed));
@@ -431,6 +438,7 @@ class FloatingPanel {
 
   updateVisibility(pinned = this.actions.state().settings.pinned) {
     const visible = pinned || this.preview === true;
+    const opened = visible && this.root.hidden;
     const restoreFocus = !visible && this.root.contains(this.win.document.activeElement);
     if (!visible && !this.root.hidden) {
       for (const entry of this.body.querySelectorAll(".auf-gemini-snapshot[open]")) entry.open = false;
@@ -438,8 +446,11 @@ class FloatingPanel {
     this.root.hidden = !visible;
     this.launcher.setAttribute("aria-expanded", String(visible));
     this.launcher.setAttribute("aria-pressed", String(pinned));
-    this.launcher.title = pinned ? "取消固定额度浮窗" : "悬停查看额度，点击固定";
+    this.launcher.title = pinned ? "取消固定额度浮窗" : "查看额度";
     if (restoreFocus) this.launcher.focus({ preventScroll: true });
+    if (opened) this.win.queueMicrotask(() => {
+      if (!this.events.signal.aborted && !this.root.hidden) this.actions.refreshOnOpen();
+    });
   }
 
   clearPreviewTimer() {
@@ -454,18 +465,25 @@ class FloatingPanel {
     else this.updateVisibility();
   }
 
+  showPreview() {
+    this.clearPreviewTimer();
+    this.preview = true;
+    this.updateVisibility();
+    this.place();
+  }
+
   listenForPreview() {
     const { signal } = this.events;
     this.launcher.addEventListener("pointerenter", event => {
-      if (event.pointerType !== "mouse") return;
-      this.clearPreviewTimer();
-      this.preview = true;
-      this.updateVisibility();
-      this.place();
+      if (event.pointerType === "mouse" && !this.actions.state().settings.pinned) this.showPreview();
     }, { signal });
     this.root.addEventListener("pointerenter", event => {
       if (event.pointerType === "mouse") this.clearPreviewTimer();
     }, { signal });
+    this.win.document.addEventListener("pointerdown", event => {
+      if (!this.preview || this.actions.state().settings.pinned) return;
+      if (!this.root.contains(event.target) && !this.launcher.contains(event.target)) this.dismiss();
+    }, { signal, capture: true });
     for (const region of [this.launcher, this.root]) {
       region.addEventListener("pointerleave", event => {
         if (event.pointerType !== "mouse") return;

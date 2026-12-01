@@ -1017,7 +1017,10 @@ var require_view = __commonJS({
         this.root.id = "auf-floating-panel";
         this.root.hidden = true;
         this.root.setAttribute("aria-label", "\u989D\u5EA6\u7528\u91CF");
-        this.launcher = control(win.document.body, "\u989D\u5EA6", actions.toggle, { name: "launcher", icon: "chart-no-axes-column" });
+        this.launcher = control(win.document.body, "\u989D\u5EA6", () => {
+          if (actions.state().settings.pinned) this.dismiss();
+          else this.showPreview();
+        }, { name: "launcher", icon: "chart-no-axes-column" });
         this.launcher.setAttribute("aria-controls", this.root.id);
         this.header = add(this.root, "header", "float-head");
         this.handle = add(this.header, "div", "handle", "\u989D\u5EA6\u7528\u91CF");
@@ -1067,7 +1070,14 @@ var require_view = __commonJS({
             name: "icon-button",
             id: "dashboard"
           });
-          if (pinned) {
+          if (!pinned) {
+            control(this.buttons, "\u56FA\u5B9A\u989D\u5EA6\u6D6E\u7A97", this.actions.toggle, {
+              icon: "pin",
+              iconOnly: true,
+              name: "icon-button",
+              id: "pin"
+            });
+          } else {
             control(this.buttons, collapsed ? "\u5C55\u5F00\u6D6E\u7A97" : "\u6298\u53E0\u6D6E\u7A97", this.actions.collapse, {
               icon: collapsed ? "chevron-down" : "minus",
               iconOnly: true,
@@ -1127,6 +1137,7 @@ var require_view = __commonJS({
       }
       updateVisibility(pinned = this.actions.state().settings.pinned) {
         const visible = pinned || this.preview === true;
+        const opened = visible && this.root.hidden;
         const restoreFocus = !visible && this.root.contains(this.win.document.activeElement);
         if (!visible && !this.root.hidden) {
           for (const entry of this.body.querySelectorAll(".auf-gemini-snapshot[open]")) entry.open = false;
@@ -1134,8 +1145,11 @@ var require_view = __commonJS({
         this.root.hidden = !visible;
         this.launcher.setAttribute("aria-expanded", String(visible));
         this.launcher.setAttribute("aria-pressed", String(pinned));
-        this.launcher.title = pinned ? "\u53D6\u6D88\u56FA\u5B9A\u989D\u5EA6\u6D6E\u7A97" : "\u60AC\u505C\u67E5\u770B\u989D\u5EA6\uFF0C\u70B9\u51FB\u56FA\u5B9A";
+        this.launcher.title = pinned ? "\u53D6\u6D88\u56FA\u5B9A\u989D\u5EA6\u6D6E\u7A97" : "\u67E5\u770B\u989D\u5EA6";
         if (restoreFocus) this.launcher.focus({ preventScroll: true });
+        if (opened) this.win.queueMicrotask(() => {
+          if (!this.events.signal.aborted && !this.root.hidden) this.actions.refreshOnOpen();
+        });
       }
       clearPreviewTimer() {
         this.win.clearTimeout(this.leaveTimer);
@@ -1147,18 +1161,24 @@ var require_view = __commonJS({
         if (this.actions.state().settings.pinned) this.actions.hide();
         else this.updateVisibility();
       }
+      showPreview() {
+        this.clearPreviewTimer();
+        this.preview = true;
+        this.updateVisibility();
+        this.place();
+      }
       listenForPreview() {
         const { signal } = this.events;
         this.launcher.addEventListener("pointerenter", (event) => {
-          if (event.pointerType !== "mouse") return;
-          this.clearPreviewTimer();
-          this.preview = true;
-          this.updateVisibility();
-          this.place();
+          if (event.pointerType === "mouse" && !this.actions.state().settings.pinned) this.showPreview();
         }, { signal });
         this.root.addEventListener("pointerenter", (event) => {
           if (event.pointerType === "mouse") this.clearPreviewTimer();
         }, { signal });
+        this.win.document.addEventListener("pointerdown", (event) => {
+          if (!this.preview || this.actions.state().settings.pinned) return;
+          if (!this.root.contains(event.target) && !this.launcher.contains(event.target)) this.dismiss();
+        }, { signal, capture: true });
         for (const region of [this.launcher, this.root]) {
           region.addEventListener("pointerleave", (event) => {
             if (event.pointerType !== "mouse") return;
@@ -1300,8 +1320,8 @@ var UsageSettings = class extends PluginSettingTab {
     const { containerEl, plugin } = this;
     containerEl.empty();
     new Setting(containerEl).setName("\u56FA\u5B9A\u989D\u5EA6\u6D6E\u7A97").setDesc("\u56FA\u5B9A\u540E\uFF0C\u9F20\u6807\u79FB\u5F00\u65F6\u4ECD\u53EF\u67E5\u770B\u548C\u8C03\u6574\u6D6E\u7A97\u3002").addToggle((control) => control.setValue(plugin.preferences.pinned).onChange((value) => plugin.configure({ pinned: value })));
-    new Setting(containerEl).setName("\u81EA\u52A8\u5237\u65B0").setDesc("\u9047\u5230\u91C7\u96C6\u5931\u8D25\u65F6\u5EF6\u957F\u81EA\u52A8\u91CD\u8BD5\u95F4\u9694\u3002\u624B\u52A8\u5237\u65B0\u53EF\u968F\u65F6\u91CD\u8BD5\u3002").addDropdown((control) => {
-      for (const interval of INTERVALS) control.addOption(String(interval), interval ? interval + " \u5206\u949F" : "\u4EC5\u624B\u52A8");
+    new Setting(containerEl).setName("\u5B9A\u65F6\u5237\u65B0").setDesc("\u6253\u5F00\u6D6E\u7A97\u65F6\u4F1A\u67E5\u8BE2\u989D\u5EA6\u3002\u5B9A\u65F6\u67E5\u8BE2\u5931\u8D25\u65F6\u4F1A\u5EF6\u957F\u81EA\u52A8\u91CD\u8BD5\u95F4\u9694\u3002").addDropdown((control) => {
+      for (const interval of INTERVALS) control.addOption(String(interval), interval ? interval + " \u5206\u949F" : "\u5173\u95ED\u5B9A\u65F6\u5237\u65B0");
       control.setValue(String(plugin.preferences.interval)).onChange((value) => plugin.configure({ interval: Number(value) }));
     });
     new Setting(containerEl).setName("\u76D1\u63A7\u670D\u52A1").setHeading();
@@ -1343,6 +1363,7 @@ var UsageFloatPlugin = class extends Plugin {
       dashboard: () => this.openDashboard(),
       toggle: () => this.toggle(),
       refresh: (id, account) => void this.refreshFromControl(id, account),
+      refreshOnOpen: () => void this.refresh(),
       collapse: () => this.configure({ collapsed: !this.preferences.collapsed }),
       hide: () => this.configure({ pinned: false }),
       geometry: (patch) => this.configure(patch)

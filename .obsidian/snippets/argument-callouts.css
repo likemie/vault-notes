@@ -30637,28 +30637,29 @@ html body .callout.callout.callout.callout.callout.callout.callout.callout[data-
   list-style: none !important; margin: 0 !important; padding: 0 !important;
  }
  & > .callout-content > :is(ul, ol) > li {
-  position: relative !important; margin: 0 !important; padding: .48rem 0 .48rem 1.15rem !important;
+  position: relative !important; margin: 0 !important; padding: .52rem 0 .52rem 1.2rem !important;
   border: 0 !important; border-top: 1px solid color-mix(in srgb, var(--tp-accent) 12%, var(--background-modifier-border)) !important;
   background: none !important; box-shadow: none !important;
-  font: 400 .88rem/1.75 var(--ac-sans) !important; color: var(--text-normal) !important;
+  font: 400 .88rem/1.72 var(--ac-sans) !important; color: color-mix(in srgb, var(--text-normal) 86%, transparent) !important;
  }
- & > .callout-content > :is(ul, ol) > li:first-child { border-top: 0 !important; padding-top: .2rem !important; }
+ & > .callout-content > :is(ul, ol) > li:first-child { border-top: 0 !important; padding-top: .22rem !important; }
  & > .callout-content > :is(ul, ol) > li:last-child { padding-bottom: .1rem !important; }
  & > .callout-content > :is(ul, ol) > li::marker { content: none !important; }
  & > .callout-content > :is(ul, ol) > li > :is(.list-bullet, .list-collapse-indicator) { display: none !important; }
- /* Hollow ring bullet aligned to method-panel */
+ /* Hollow ring bullet aligned with sub-heading line */
  & > .callout-content > :is(ul, ol) > li::before {
   content: "" !important; display: block !important; position: absolute !important;
-  left: .1rem; top: .88rem; width: 5px; height: 5px; border-radius: 50%;
-  border: 1px solid var(--tp-accent); background: transparent; opacity: .7;
+  left: .12rem; top: .88rem; width: 6px; height: 6px; border-radius: 50%;
+  border: 1.2px solid var(--tp-accent); background: transparent; opacity: .75;
   transition: background-color 180ms ease, opacity 180ms ease;
  }
- & > .callout-content > :is(ul, ol) > li:first-child::before { top: .6rem; }
+ & > .callout-content > :is(ul, ol) > li:first-child::before { top: .58rem; }
  & > .callout-content > :is(ul, ol) > li > strong:first-of-type,
  & > .callout-content > :is(ul, ol) > li > p:first-child > strong:first-of-type {
-  display: inline !important; margin-right: .45em !important; padding: 0 !important;
+  display: block !important; margin: 0 0 .18rem !important; padding: 0 !important;
   border: 0 !important; background: none !important; box-shadow: none !important;
-  font-family: var(--ac-serif) !important; font-weight: 500 !important; color: var(--tp-ink) !important;
+  font-family: var(--ac-serif) !important; font-size: .96rem !important; font-weight: 600 !important;
+  line-height: 1.45 !important; letter-spacing: .015em !important; color: var(--tp-ink) !important;
  }
  & > .callout-content > :is(ul, ol) > li > p { margin: 0 !important; }
  & > .callout-content a.internal-link { color: var(--tp-ink) !important; text-underline-offset: .22em; }

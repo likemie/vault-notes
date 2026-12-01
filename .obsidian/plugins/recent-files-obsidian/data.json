@@ -5,6 +5,10 @@
       "path": "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18.md"
     },
     {
+      "basename": "Participatory Action Research",
+      "path": "wiki/methods/qualitative/Participatory Action Research.md"
+    },
+    {
       "basename": "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch19",
       "path": "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch19.md"
     },
@@ -195,10 +199,6 @@
     {
       "basename": "Visible Learning",
       "path": "wiki/concepts/instruction-pedagogy/Visible Learning.md"
-    },
-    {
-      "basename": "Argument_Terhart_2014_Kallmeyer",
-      "path": "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Terhart_2014_Kallmeyer.md"
     }
   ],
   "omittedPaths": [],
