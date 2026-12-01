@@ -16359,8 +16359,6 @@
     "Lipman (2003)": "Lipman, 2003",
     "Lipman, 1991": "Lipman, 1991",
     "Lipman, 2003": "Lipman, 2003",
-    "Lippitt & White (1939)": "Lippitt & White, 1939",
-    "Lippitt & White, 1939": "Lippitt & White, 1939",
     "Lipsey & Hurley (2009)": "Lipsey & Hurley, 2009",
     "Lipsey & Hurley, 2009": "Lipsey & Hurley, 2009",
     "Lipsey & Wilson (1993)": "Lipsey & Wilson, 1993",
@@ -64335,7 +64333,6 @@
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch02.md",
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch03.md",
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18.md",
-        "wiki/persons/australia/Stephen Kemmis.md",
         "wiki/theories/educational-philosophy/Critical Theory.md"
       ],
       "title": "Becoming Critical"
@@ -78139,7 +78136,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18.md",
-        "wiki/methods/qualitative/Participatory Action Research.md"
+        "wiki/methods/qualitative/Participatory Action Research.md",
+        "wiki/persons/us/Kurt Lewin.md"
       ],
       "title": "Problems of participation"
     },
@@ -97931,7 +97929,8 @@
         "wiki/concepts/educational-philosophy/Critical Pedagogy.md",
         "wiki/concepts/political-economy-geopolitics/Forced Knowledge Transfer.md",
         "wiki/methods/qualitative/Participatory Action Research.md",
-        "wiki/persons/brazil/Paulo Freire.md"
+        "wiki/persons/brazil/Paulo Freire.md",
+        "wiki/persons/us/Carlos Alberto Torres.md"
       ],
       "title": "Pedagogy of the Oppressed"
     },
@@ -134661,7 +134660,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch05.md",
-        "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18.md"
+        "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18.md",
+        "wiki/persons/us/Kurt Lewin.md"
       ],
       "title": "The Action Research Planner"
     },
@@ -150505,21 +150505,6 @@
         "wiki/concepts/instruction-pedagogy/Community of Inquiry.md"
       ],
       "title": "Thinking in Education"
-    },
-    "Lippitt & White, 1939": {
-      "aliases": [
-        "Lippitt & White, 1939",
-        "Lippitt & White (1939)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Lippitt & White, 1939"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/persons/us/Kurt Lewin.md"
-      ],
-      "title": ""
     },
     "Lipsey & Hurley, 2009": {
       "aliases": [
@@ -227426,7 +227411,9 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18.md",
-        "wiki/methods/qualitative/Participatory Action Research.md"
+        "wiki/methods/qualitative/Participatory Action Research.md",
+        "wiki/persons/brazil/Paulo Freire.md",
+        "wiki/persons/us/Carlos Alberto Torres.md"
       ],
       "title": "Participatory action research and popular education in Latin America"
     },
