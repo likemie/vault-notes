@@ -8,21 +8,33 @@ aliases:
 summary: "将两个及以上相邻年级的学生编入同一教学班级共同学习的课堂组织形式；实证汇总显示其现有平均效应接近零，但教学论研究指出该低值源于实践中多退化为年级分部教学而未激活同伴互助与小组协作潜能。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 0
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 12
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - metax
   - instruction
   - pedagogy
-related_concepts: []
+related_concepts:
+  - "[[Heterogeneity]]"
+  - "[[Visible Learning]]"
+  - "[[Blended Learning]]"
+  - "[[Peer-Supported Learning]]"
+  - "[[Variable]]"
+  - "[[Document]]"
+  - "[[Small Group Tuition]]"
+  - "[[Feedback]]"
 related_theories: []
-related_methods: []
+related_methods:
+  - "[[Meta-analysis]]"
+  - "[[Effect Size]]"
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Hilbert Meyer]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Meyer_2014_InterpretingData]]"
 confidence: medium
 status: active
 created: 2026-10-22
@@ -30,7 +42,7 @@ updated: 2026-12-02
 ---
 
 > [!def] Multi-Grade Classes
-> **复式班级（Multi-Grade Classes，德语：jahrgangsgemischter Unterricht）** 指打破单一按出生年份或学籍年级分班的常规编班模式，将不同年级的学生混合编入同一教学班级开展日常教学的课堂组织形式。在课堂表层组织形态分类中，复式编班属于学校与班级的外部结构安排，其实际教学效能高度依赖于教师是否真正围绕跨年级异质性重组教学互动与学习支持机制。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, pp. 123–125)]]
+> **复式班级（Multi-Grade Classes，德语：jahrgangsgemischter Unterricht）** 指打破单一按出生年份或学籍年级分班的常规编班模式，将不同年级的学生混合编入同一教学班级开展日常教学的课堂组织形式。在课堂表层组织形态分类中，复式编班属于学校与班级的外部结构安排，其实际教学效能高度依赖于教师是否真正围绕跨年级[[Heterogeneity|异质性]]重组教学互动与学习支持机制。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, pp. 123–125)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 通过跨年级混合编班构建年龄与先验知识异质的共同学习集体。
@@ -43,10 +55,10 @@ updated: 2026-12-02
 ---
 
 > [!concept-proposition] 命题一｜复式班级在现有汇总研究中的微弱效应反映的是形式化实施现状，有别于其内在教学潜能
-> **实态与潜能的落差** 探讨为何跨年级教学在大型元分析汇总中接近零效应，以及这一统计结果在决策推导上的方法论边界。
+> **实态与潜能的落差** 探讨为何跨年级教学在大型[[Meta-analysis|元分析]]汇总中接近零效应，以及这一统计结果在决策推导上的方法论边界。
 >
-> > [!claim] Meyer, H.
-> > **退化为分部教学导致高潜能机制缺席** 细读《[[Visible Learning|可见的学习]]》关于复式班级低效应的底层研究可见，绝大多数标称采用复式教学的教师在课堂中并未真正实施跨年级混合学习，实质上仍在开展按年级切割的分部教学（jahrgangsbezogener Abteilungsunterricht）。然而，其他实证维度显示出一系列在复式班级中具备优越落地条件的强效教学因素，包括[[Small Group Tuition|小组学习]]、[[Feedback|反馈文化]]建设以及[[Peer-Supported Learning|同伴互助]]体系，这些因素在被统计的样本课堂中显然并未得到充分实现。从“现行如此”无法逻辑推导出“可能如此”；低效应数据只能警示单纯在制度形式上引入复式编班不会自动产生增值，而不能作为放弃探索复式教学潜能的依据。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, pp. 123–124)]]
+> > [!claim] [[Hilbert Meyer|Meyer, H.]]
+> > **退化为分部教学导致高潜能机制缺席** 细读《[[Visible Learning|可见的学习]]》关于复式班级低效应的底层研究可见，绝大多数标称采用复式教学的教师在课堂中并未真正实施跨年级[[Blended Learning|混合学习]]，实质上仍在开展按年级切割的分部教学（jahrgangsbezogener Abteilungsunterricht）。然而，其他实证维度显示出一系列在复式班级中具备优越落地条件的强效教学因素，包括小组学习、反馈文化建设以及[[Peer-Supported Learning|同伴互助]]体系，这些因素在被统计的样本课堂中显然并未得到充分实现。从既成现状无法逻辑推导出全部潜能；低效应数据只能警示单纯在制度形式上引入复式编班不会自动产生增值，而不能作为放弃探索复式教学潜能的依据。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, pp. 123–124)]]
 
 ---
 
@@ -67,12 +79,12 @@ updated: 2026-12-02
 
 > [!empirical-divider]
 
-> [!ref-table]- 其他实证结果（无效应量）
+> [!ref-table]- 其他实证结果（无[[Effect Size|效应量]]）
 > <span class="concept-other-empirical-table-marker" aria-hidden="true"></span>
 >
-> | 研究 | 样本与情境 | 研究设计 | 变量或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
+> | 研究 | 样本与情境 | 研究设计 | [[Variable\|变量]]或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
 > |---|---|---|---|---|---|---|
-> | [[Argument_Meyer_2014_InterpretingData\|Meyer (2014, pp. 123–125)]]<br>（引述 Hattie, 2012, pp. 251–254） | 《[[Visible Learning\|可见的学习]]》教学表层特征汇总 | 二阶文献重审与课堂实态归因 | 复式班级对学业成就的汇总效应（$d$） | $d = 0.04$（归入表层组织特征末位） | 数据基础相对较窄 | 反映教师多行年级分部教学之实态，未体现配备小组合作、反馈文化与助学系统的潜在效应 |
+> | [[Argument_Meyer_2014_InterpretingData\|Meyer (2014, pp. 123–125)]]<br>（引述 Hattie, 2012, pp. 251–254） | 《[[Visible Learning\|可见的学习]]》教学表层特征汇总 | 二阶[[Document\|文献]]重审与课堂实态归因 | 复式班级对学业成就的汇总效应（$d$） | $d = 0.04$（归入表层组织特征末位） | 数据基础相对较窄 | 反映教师多行年级分部教学之实态，未体现配备小组合作、反馈文化与助学系统的潜在效应 |
 
 ---
 
@@ -84,7 +96,7 @@ updated: 2026-12-02
 > | [[Peer-Supported Learning]] | 概念 | 跨年级混龄生态下高年级带动低年级学生的潜在核心促学机制。 |
 > | [[Feedback]] | 概念 | 复式课堂激发高年级学生表达与互评所依赖的反馈文化支持。 |
 > | [[Visible Learning]] | 概念 | 在二阶综合中报告复式班级低效应值（$d = 0.04$），成为实态与潜能混淆争论的代表案例。 |
-> | [[Hilbert Meyer]] | 人物 | 剖析复式班级微弱效应背后“分部教学”实态的教学论学者。 |
+> | [[Hilbert Meyer]] | 人物 | 剖析复式班级微弱效应背后分部教学实态的教学论学者。 |
 
 ---
 

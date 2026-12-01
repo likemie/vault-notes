@@ -2724,9 +2724,11 @@
     "Beynon (1988)": "Beynon, 1988",
     "Beynon, 1988": "Beynon, 1988",
     "Beywl & Zierer (2013)": "Beywl & Zierer, 2013",
+    "Beywl & Zierer (2014)": "Beywl & Zierer, 2014",
     "Beywl & Zierer (2015a)": "Beywl & Zierer, 2015a",
     "Beywl & Zierer (2015b)": "Beywl & Zierer, 2015b",
     "Beywl & Zierer, 2013": "Beywl & Zierer, 2013",
+    "Beywl & Zierer, 2014": "Beywl & Zierer, 2014",
     "Beywl & Zierer, 2015a": "Beywl & Zierer, 2015a",
     "Beywl & Zierer, 2015b": "Beywl & Zierer, 2015b",
     "Bezzi (1999)": "Bezzi, 1999",
@@ -50750,6 +50752,21 @@
         "wiki/concepts/instruction-pedagogy/Co-Teaching.md"
       ],
       "title": "Einleitung zu: Lernen sichtbar machen (pp. VI–XXVI)"
+    },
+    "Beywl & Zierer, 2014": {
+      "aliases": [
+        "Beywl & Zierer, 2014",
+        "Beywl & Zierer (2014)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Beywl & Zierer, 2014"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Meyer_2014_InterpretingData.md"
+      ],
+      "title": ""
     },
     "Beywl & Zierer, 2015a": {
       "aliases": [
