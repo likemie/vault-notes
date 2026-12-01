@@ -138,15 +138,15 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-31
-updated: 2026-11-15
+updated: 2026-12-01
 ---
 
 ---
 
 > [!def] Causality
-> **因果关系（Causality / Causal Inference）** 指实证研究中通过严密的研究设计与统计分析，确立原因 $X$ 导致结果 $Y$ 发生的推理过程([[Argument_Creswell_2022_SAGE\|Creswell & Creswell, 2022, p. 56]])。在科学研究中，建立有效因果推断必须同时满足三大基石要件：(1) **统计关联性（[[Variable\|变量]]间存在稳定的协变证据）**；(2) **时间先后序**（原因在时间上严格先于结果发生）；(3) **排除替代解释**（系统排除潜在混杂变量与虚假关联）([[Argument_Creswell_2022_SAGE\|Creswell & Creswell, 2022, pp. 56–57]])。
+> **因果关系（Causality / Causal Inference）** 指实证研究中通过严密的研究设计与统计分析，确立原因 $X$ 导致结果 $Y$ 发生的推理过程([[Argument_Creswell_2022_SAGE|Creswell & Creswell, 2022, p. 56]])。在科学研究中，建立有效因果推断必须同时满足三大基石要件：(1) **统计关联性（[[Variable|变量]]间存在稳定的协变证据）**；(2) **时间先后序**（原因在时间上严格先于结果发生）；(3) **排除替代解释**（系统排除潜在混杂变量与虚假关联）([[Argument_Creswell_2022_SAGE|Creswell & Creswell, 2022, pp. 56–57]])。
 >
-> 在社会科学与教育研究中，因果关系通常体现为 **[[Probabilistic Causation\|概率因果性]]（即[[Independent Variable\|自变量]] $X$ 提高了[[Dependent Variable\|因变量]] $Y$ 发生的概率）**，其经验识别的底层逻辑依赖于 **[[Counterfactual\|反事实]]比较（Counterfactual Comparison）**——即对比干预实际发生的世界与假设该干预未发生的反事实世界之间的状态差异([[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch04\|Cohen et al., 2011, pp. 54–59]])。
+> 在社会科学与教育研究中，因果关系通常体现为 **[[Probabilistic Causation|概率因果性]]（即[[Independent Variable|自变量]] $X$ 提高了[[Dependent Variable|因变量]] $Y$ 发生的概率）**，其经验识别的底层逻辑依赖于 **[[Counterfactual|反事实]]比较（Counterfactual Comparison）**，即对比干预实际发生的世界与假设该干预未发生的反事实世界之间的状态差异([[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch04|Cohen et al., 2011, pp. 54–59]])。
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 因果推断追问并回答“什么有效（What Works）”、“对谁有效（For Whom）”、“在什么情境下有效（Under What Conditions）”以及“通过何种机制产生效果（How/Why）”。
@@ -182,7 +182,7 @@ updated: 2026-11-15
 
 > [!feature] 因果推断的五大核心要素
 > - **时间优先序（Temporal Precedence）** [[Independent Variable\|自变量]] $X$ 的施加必须在时间轴上严格先于[[Dependent Variable\|因变量]] $Y$ 的变动，防范反向因果（Reverse Causality）([[Argument_Creswell_2022_SAGE\|Creswell & Creswell, 2022, p. 57]])。
-> - **[[Counterfactual\|反事实]]基准构建（Counterfactual Benchmark）** 解决“因果推断基本问题（Holland, 1986）”——通过[[Random Assignment\|随机化]]（[[Randomised Controlled Trials\|RCT]]）或[[Quasi-Experimental Designs\|准实验设计]]（QED/[[Regression Discontinuity Design\|RDD]]）构建出在期望上完全可比的反事实控制组。
+> - **[[Counterfactual|反事实]]基准构建（Counterfactual Benchmark）** 解决“因果推断基本问题（Holland, 1986）”，通过[[Random Assignment|随机化]]（[[Randomised Controlled Trials|RCT]]）或[[Quasi-Experimental Designs|准实验设计]]（QED/[[Regression Discontinuity Design|RDD]]）构建出在期望上完全可比的反事实控制组。
 > - **[[Screening Off\|筛选隔离]]与混杂控制（Screening Off & Confounder Control）** 基于 Reichenbach-Salmon 原理，通过实验物理隔离或统计控制（偏相关、结构方程模型），切断共同原因导致的伪相关([[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch04\|Cohen et al., 2011, pp. 59–60]])。
 > - **因果识别设计层级（Causal Design Hierarchy）** 依据[[Internal Validity\|内部效度]]控制强度，将实证设计划分为 0–3 级严密阶梯（RCT/RDD 为 3 级，严谨 QED 为 2–3 级，单组前[[Pre-test and Post-test\|后测]]为 0 级）([[Argument_Wadhwa_2024_RER\|Wadhwa et al., 2024, p. 8]])。
 > - **因果机制与情境条件（Mechanisms & Contextual Conditions）** 识别[[Compound Causes\|复合原因]]（Compound Causes）与[[Interaction Effect\|交互效应]]，解释干预在特定生态情境中赖以起效的中介机制。
@@ -198,7 +198,7 @@ updated: 2026-11-15
 > [!formula-step] 前后测控制组真实验的平均因果[[Effect Size\|效应量]]化
 > 在[[Pretest-Posttest Control Group Design\|前后测控制组设计]]（Pretest-Posttest Control Group Design）中，平均因果效应量化模型为([[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16\|Cohen et al., 2011, Ch. 16, p. 314]])：
 >
-> $$\text{平均因果效应（[[Advanced Technological Education|ATE]]）} = (E_1 - E_2) - (C_1 - C_2)$$
+> $$\text{平均因果效应（ATE）} = (E_1 - E_2) - (C_1 - C_2)$$
 >
 > - **数学含义** $E_1, E_2$ 分别为实验组后测与前测分值；$C_1, C_2$ 分别为控制组后测与前测分值。$(E_1 - E_2)$ 包含“干预净效应 + 自然成熟 + 历史变动”，$(C_1 - C_2)$ 包含“纯自然成熟 + 历史变动”；二者[[Difference-in-Differences\|双重差分]]相减，剥离出纯净的因果效应。
 > - **成立前提** 依赖于**其他条件不变假定（Ceteris Paribus）**；随机分配（Random Assignment）通过大数定律保证了两组在期望上的完全等价性。
@@ -222,7 +222,7 @@ updated: 2026-11-15
 > **[[Counterfactual|反事实]]潜在结果模型** 因果推断的核心任务在于回答“如果干预未发生，结果会怎样”。
 
 > [!claim] [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch04|Cohen, Manion, & Morrison (2011)]]
-> **因果推断基本问题与实验[[Operationalization|操作化]]回答** 依据 Holland (1986) 确立的“因果推断基本问题”，同一个体无法同时处于接受干预与未接受干预的状态，因此个体反事实永远无法直接观测。[[Experimental Research|实验设计]]通过[[Random Assignment|随机化]]构建控制组，用控制组的平均潜在结果作为实验组反事实的无偏替代，从而在群体均值层面实现平均因果效应（[[Advanced Technological Education|ATE]]）的无偏估计。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch04|(Cohen et al., 2011, pp. 55–56)]]; [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16|(Cohen et al., 2011, Ch. 16, p. 314)]]
+> **因果推断基本问题与实验[[Operationalization|操作化]]回答** 依据 Holland (1986) 确立的“因果推断基本问题”，同一个体无法同时处于接受干预与未接受干预的状态，因此个体反事实永远无法直接观测。[[Experimental Research|实验设计]]通过[[Random Assignment|随机化]]构建控制组，用控制组的平均潜在结果作为实验组反事实的无偏替代，从而在群体均值层面实现平均因果效应（Average Treatment Effect, ATE）的无偏估计。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch04|(Cohen et al., 2011, pp. 55–56)]]; [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16|(Cohen et al., 2011, Ch. 16, p. 314)]]
 
 > [!claim] [[Argument_Fortunato_2018_Science|Fortunato et al. (2018)]]
 > **反事实政策评估厘清资助机制对突破性创新的因果效能** [[Santo Fortunato|桑托·福图纳托]]（Santo Fortunato）等指出，评估科技体制与资助机制对[[Scientific Creativity|学术创造力]]的真实影响必须超越经验性相关，依赖严谨的反事实推断。通过对比接受长期稳定资助且包容早期失败的学者（[[Howard Hughes Medical Institute|HHMI]]）与同资历传统短期项目负责人（[[NIH R01 Grant|NIH R01]]），反事实分析证实长周期资助机制能使成果进入全球前 1% 高被引行列的概率提升一倍，为破除选择偏倚并确证政策因果成效提供了科学学[[Paradigm|范式]]支撑。[[Argument_Fortunato_2018_Science|(Fortunato et al., 2018, p. 5)]]
@@ -237,7 +237,7 @@ updated: 2026-11-15
 
 ---
 
-> [!concept-proposition] 命题三｜前向干[[Pilot Testing|预实验]]与后向机制追溯构成因果识别的互补双翼
+> [!concept-proposition] 命题三｜前向干预实验与后向机制追溯构成因果识别的互补双翼
 > **两种因果研究策略** 量化实验回答“原因之效果”，质性[[Process Tracing|过程追踪]]回答“效果之原因”。
 
 > [!claim] [[Argument_Creswell_2022_SAGE\|Creswell and Creswell (2022)]]; [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch04\|Cohen et al. (2011)]]
@@ -289,55 +289,68 @@ updated: 2026-11-15
 
 ---
 
-> [!proc] 建立严谨因果推断的六步规程
-> 1. **明确界定因果识别问题** 清晰界定干预[[Variable\|变量]] $X$ 的具体成分与目标[[Dependent Variable\|结果变量]] $Y$，锁定目标推断人群。
-> 2. **选择高等级因果设计** 优先选用[[Randomised Controlled Trials\|随机对照试验]]（RCT）或严谨准实验（[[Regression Discontinuity Design\|RDD]]/[[Quasi-Experimental Designs\|QED]]/[[Single-Case Design\|SCD]]），在设计阶段阻断选择偏倚。
-> 3. **核查基线等值性与流失边界** 严格检验对照组基线等值性（差值 $< 0.05\text{ SD}$），套用 WWC 流失模型排查样本流失偏倚风险([[Argument_Wadhwa_2024_RER\|Wadhwa et al., 2024, p. 8]])。
-> 4. **规范实施[[Intent-to-Treat Analysis\|意向治疗分析]]（[[Initial Teacher Training\|ITT]]）** 保留所有[[Random Assignment\|随机化]]入组样本，防范处理依从性（[[Strategic Compliance|compliance]]）选择偏倚对因果识别的破坏。
+> [!feature] 建立严谨因果推断的六步操作要点
+> 1. **明确界定因果识别问题** 清晰界定干预[[Variable|变量]] $X$ 的具体成分与目标[[Dependent Variable|结果变量]] $Y$，锁定目标推断人群。
+> 2. **选择高等级因果设计** 优先选用[[Randomised Controlled Trials|随机对照试验]]（RCT）或严谨准实验（[[Regression Discontinuity Design|RDD]]/[[Quasi-Experimental Designs|QED]]/[[Single-Case Design|SCD]]），在设计阶段阻断选择偏倚。
+> 3. **核查基线等值性与流失边界** 严格检验对照组基线等值性（差值 $< 0.05\text{ SD}$），套用 WWC 流失模型排查样本流失偏倚风险([[Argument_Wadhwa_2024_RER|Wadhwa et al., 2024, p. 8]])。
+> 4. **规范实施[[Intent-to-Treat Analysis|意向治疗分析]]（Intent-to-Treat, ITT）** 保留所有[[Random Assignment|随机化]]入组样本，防范处理依从性（[[Strategic Compliance|compliance]]）选择偏倚对因果识别的破坏。
 > 5. **开展敏感性与多重假设校正** 针对多重比较实施 Benjamini-Hochberg 校正，开展混杂敏感性分析检验因果结论的稳健性。
-> 6. **结合质性[[Process Tracing|过程追踪]]** 嵌入[[Action Narratives\|行动叙事]]与[[Implementation Fidelity\|实施忠实度]]监控，打开因果起效的微观机制黑箱([[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch04\|Cohen et al., 2011, pp. 71–74]])。
+> 6. **结合质性[[Process Tracing|过程追踪]]** 嵌入[[Action Narratives|行动叙事]]与[[Implementation Fidelity|实施忠实度]]监控，打开因果起效的微观机制黑箱([[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch04|Cohen et al., 2011, pp. 71–74]])。
 
 ---
 
 > [!debates|notitle] 学术争议
 >
 > > [!axis] 纯净因果控制 vs 现实生态复杂性
-> > 争论过于追求隔离受控场景中的高[[Internal Validity\|内部效度]]控制，是否会牺牲干预在常规学校与复杂课堂中的真实生命力。
+> > 争论过于追求隔离受控场景中的高[[Internal Validity|内部效度]]控制，是否会牺牲干预在常规学校与复杂课堂中的真实生命力。
 > >
-> > - **实验方法学派** 坚守内部效度优先原则，强调因果关系不清的研究无法提供任何有效实践指导([[Argument_Hitchcock_2015_JBE\|Hitchcock et al., 2015, p. 461]])。
-> > - **复杂系统学派** 批评社会系统具有[[Open-Mindedness|开放性]]与[[Emergence\|涌现]]性（Emergence），过度隔离混杂可能脱离真实情境脉络([[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16\|Cohen et al., 2011, Ch. 16, p. 319]])。
+> > - **实验方法学派** 坚守内部效度优先原则，强调因果关系不清的研究无法提供任何有效实践指导([[Argument_Hitchcock_2015_JBE|Hitchcock et al., 2015, p. 461]])。
+> > - **复杂系统学派** 批评社会系统具有[[Open-Mindedness|开放性]]与[[Emergence|涌现]]性（Emergence），过度隔离混杂可能脱离真实情境脉络([[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16|Cohen et al., 2011, Ch. 16, p. 319]])。
 >
-> > [!axis] 平均处理效应（[[Advanced Technological Education|ATE]]） vs [[Heterogeneity\|异质性]]因果效应（HTE）
-> > 争论宏观平均[[Effect Size\|效应量]]是否会掩盖弱势群体中的差[[Alienation|异化]]因果反应（如高能力与低能力学生的完全相反表现）。
+> > [!axis] 平均处理效应（ATE） vs [[Heterogeneity|异质性]]因果效应（HTE）
+> > 争论宏观平均[[Effect Size|效应量]]是否会掩盖弱势群体中的差异化因果反应（如高能力与低能力学生的完全相反表现）。
 >
 > > [!axis] 跨国普适因果规律（[[Nomothetic]]） vs 历史文化脉络独特性（[[Idiographic]]）
 > > 争论比较教育学能否像自然科学一样确立超越具体国别的跨国普遍因果法则。
 > >
-> > - **[[Positivism|实证主义]]因果学派（Noah, Eckstein）** 主张将复杂教育体系分解为可测[[Variable|变量]]，借助[[Multiple Regression|多元回归]]建立跨国恒定因果法则。[[Argument_Kazamias_2009_HistoricalReflections\|(Kazamias, 2009a, pp. 148–149)]]
+> > - **[[Positivism|实证主义]]因果学派（Noah, Eckstein）** 主张将复杂教育体系分解为可测[[Variable|变量]]，借助[[Multiple Regression|多元回归]]建立跨国恒定因果法则。[[Argument_Kazamias_2009_HistoricalReflections|(Kazamias, 2009a, pp. 148–149)]]
 > > - **历史哲学与批判学派（Sadler, Kandel, Barber）** 批评将因果推断降格为统计操作的方法论主义（[[Empiricism|Methodologism]]），强调教育因果深深植根于[[National Character|民族性格]]与文化传统之中。
-> > - **批判理性主义学派（Holmes, Popper）** 主张因果推断必须依赖特定初始条件（$L + I = P$），只能得出暂时的、可被经验[[Falsification|证伪]]的条件性预测，而非无条件的[[Determinism|决定论]]铁律。[[Argument_Kazamias_2009_HistoricalReflections\|(Kazamias, 2009a, p. 150)]]
+> > - **批判理性主义学派（Holmes, Popper）** 主张因果推断必须依赖特定初始条件（$L + I = P$），只能得出暂时的、可被经验[[Falsification|证伪]]的条件性预测，而非无条件的[[Determinism|决定论]]铁律。[[Argument_Kazamias_2009_HistoricalReflections|(Kazamias, 2009a, p. 150)]]
 
-> [!critique] 常见因果推断误用
+> [!critique|notitle] 常见因果推断误用
 > - **以[[Statistical Significance|统计显著性]]不当替代真实因果关联** 戈洛夫钦（[[Argument_Golovchin_2019_ESC|Golovchin, 2019, p. 237]]）在梳理《[[Visible Learning|可见的学习]]》国际方法论批判谱系时指出，将大规模[[Meta-analysis|元分析]]聚合后的统计显著性（Statistical Significance）机械等同于因果效应是严重的因果混淆；正如其引用批评所言，效应量“本身不能构成因果（cannot be causal）”，基于统计相关与均值排位的宏观推断往往掩盖了具体课堂情境中复杂的因果机制。
-> - **把相关性直接解读为因果结论** 在回归模型中控制若干[[Variable\|变量]]后便轻率得出“政策导致提分”的结论。
-> - **以单组前[[Pre-test and Post-test\|后测]]声称因果成效** 忽略时间推移带来的自然成熟与均值回归假象。
-> - **混淆局部处理效应（LATE）与全局平均效应（ATE）** 将[[Regression Discontinuity Design\|断点回归]]或[[Instrumental Variables|工具变量]]识别出的局域因果效应盲目推广至全样本。
+> - **把相关性直接解读为因果结论** 在回归模型中控制若干[[Variable|变量]]后便轻率得出“政策导致提分”的结论。
+> - **以单组前[[Pre-test and Post-test|后测]]声称因果成效** 忽略时间推移带来的自然成熟与均值回归假象。
+> - **混淆局部处理效应（LATE）与全局平均效应（ATE）** 将[[Regression Discontinuity Design|断点回归]]或[[Instrumental Variables|工具变量]]识别出的局域因果效应盲目推广至全样本。
 
 ---
 
 > [!empirical-divider]
 
-> [!ref-table]- 因果推断核心实证与方法学案例
+> [!ref-table]- 因果推断核心实证结果（无效应量）
 > <span class="concept-other-empirical-table-marker" aria-hidden="true"></span>
 >
-> | 研究与案例 | 案例情境与对象 | 因果设计类型 | 核心因果机制与[[Variable\|变量]] | 关键结论与启示 | 解释边界 |
-> |:---|:---|:---|:---|:---|:---|
-> | [[Argument_Wadhwa_2024_RER\|Wadhwa et al. (2024)]] | 10 个清算中心审查的 1,359 个去重教育项目 | 因果设计分级与跨平台综合评级 | 因果识别设计（[[Randomised Controlled Trials\|RCT]]/[[Quasi-Experimental Designs\|QED]]/RDD）与综合门槛 | 证明单项研究的因果识别（[[Internal Validity\|内部效度]]）不等于宏观评级结论的一致性；35.4% 的极端评级冲突源于独立复制与随访门槛差异 | 宏观清算体系元评估 |
-> | [[Argument_Hitchcock_2015_JBE\|Hitchcock et al. (2015)]] | [[What Works Clearinghouse\|WWC]] [[Single-Subject Design\|单一被试设计]]（[[Single-Case Design\|SCD]]）审查标准 | [[ABAB Design\|ABAB 设计]]与多基线设计 (SCD) | 阶段撤回与多基线阶梯式介入 | 证明 SCD 凭借密集的阶段内重复测量与阶段间对比，与组间 RCT 共享相同的排除成熟/历史替代解释逻辑 | 单一个案因果推断 |
-> | [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch04\|Cohen et al. (2011)]] | 阅读时间增加与阅读能力提升案例 | 机制展开与[[Process Tracing\|过程追踪]] | 阅读动机、专注度、文本难度、教师支架 | 证明单一输入变量包含复杂的多元因果，背后存在至少 18 个微观维度的动态交互与能动性转化过程 | 复杂[[Causal Processes\|因果过程]]模型 |
-> | [[Argument_Wang_Barabasi_2021_Cambridge_Unit11\|Wang & Barabási (2021)]]; Boudreau et al. (2017) | 哈佛医学院研讨会随机分组的医学科研人员 | 微观随机对照试验（RCT）与外生断点设计（RDD） | 面对面交流干预；合作发表概率；基金评审截断分数 | 面对面交流干预使合作概率净增 75%（$p < 0.01$）；断点准实验揭示早期资助挫折对流失率与后续被引的双向效应 | 证实外生识别能彻底剥离不可测潜质，但微观高确定性向全局政策外推面临效度张力 |
-> | [[Compound Causes\|复合原因]]哲学案例 (Morrison, 2009) | 冰面摔倒骨折经典案例 | [[Necessary and Sufficient Conditions\|必要条件]]与充分条件析因 | 冰面、视力不佳、鞋底光滑、平衡感差、骨质疏松 | 证明冰面仅为贡献原因之一，需与其他条件结合构成充分条件组合，揭示复合原因本质 | 哲学因果分析 |
-> | [[Argument_Fortunato_2018_Science\|Fortunato et al. (2018)]]; [[Argument_Azoulay_2011_RJE\|Azoulay et al. (2011)]] | HHMI 长期稳定资助学者与 [[National Institutes of Health\|NIH]] R01 传统短期课题负责人 | 反事实准实验评估（QED） | 资助周期与容错机制；前 1% 高被引成果概率 | 稳定长周期资助与包容失败机制使突破性成果概率提升一倍，剥离个人能力选择偏倚 | 科技资助政策因果评估 |
+> | 研究 | 样本与情境 | 研究设计 | [[Variable\|变量]]或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
+> |---|---|---|---|---|---|---|
+> | [[Argument_Wadhwa_2024_RER\|Wadhwa et al. (2024)]] | 10 个清算中心审查的 1,359 个去重教育项目 | 因果设计分级与跨平台综合评级比较 | 单项因果识别（RCT/QED/RDD）与跨机构综合评级一致性 | 跨清算中心综合评级出现高达 35.4% 的极端冲突，主因在于独立复制与 12 个月随访门槛分歧 | 全样本跨平台核查 | 证明单项研究内部效度达标不等同于宏观政策认证一致性 |
+> | [[Argument_Wang_Barabasi_2021_Cambridge_Unit11\|Wang & Barabási (2021)]]; Boudreau et al. (2017) | 哈佛医学院研讨会随机分组的医学科研人员 | 微观随机对照试验（RCT）与外生断点设计（RDD） | 面对面交流干预对合作发表概率的净因果效应 | 面对面交流干预使合作发表概率净增 75% | $p < .01$ | 外生识别可剥离不可测潜质，但微观高确定性向全局政策外推面临效度张力 |
+> | [[Argument_Fortunato_2018_Science\|Fortunato et al. (2018)]]; [[Argument_Azoulay_2011_RJE\|Azoulay et al. (2011)]] | HHMI 长期稳定资助学者与 [[National Institutes of Health\|NIH]] R01 传统短期课题负责人 | 反事实准实验评估（QED） | 资助周期与容错机制对进入全球前 1% 高被引成果概率的影响 | 长周期稳定且容错的资助机制使成果进入全球前 1% 高被引行列的概率提升一倍 | 反事实匹配控制个人能力选择偏倚 | 揭示科技资助制度的因果净效应，聚焦顶尖生物医学研究群体 |
+
+---
+
+> [!entry-map] 条目关联
+> | 条目 | 类型 | 关系 |
+> |---|---|---|
+> | [[Counterfactual\|反事实]] | 概念 | 因果推断的底层识别逻辑，通过对比潜在结果差估计净效应 |
+> | [[Probabilistic Causation\|概率因果]] | 概念 | 社会科学因果关系的基本形态，表现为原因提高结果发生概率 |
+> | [[Internal Validity\|内部效度]] | 概念 | 衡量研究设计排除混杂与替代解释、确立因果关联的严谨程度 |
+> | [[Screening Off\|筛选隔离]] | 概念 | 通过物理隔离或统计控制切断共同原因伪相关的核心机制 |
+> | [[Compound Causes\|复合原因]] | 概念 | 刻画多因素组合与交互作用共同产生社会效应的复杂因果形态 |
+> | [[Potential Outcomes Framework\|潜在结果框架]] | 理论 | 形式化反事实比较与平均因果效应估计的数理理论基础 |
+> | [[Realist Evaluation\|现实主义评估]] | 理论 | 强调在“情境—机制—结果”架构下揭示生成性因果机制 |
+> | [[Randomised Controlled Trials\|随机对照试验]] | 方法 | 依托随机分配构建无偏反事实控制组的强因果识别设计 |
+> | [[Quasi-Experimental Designs\|准实验设计]] | 方法 | 在无法随机分配时依托基线等值或外生断点识别因果效应 |
+> | [[Process Tracing\|过程追踪]] | 方法 | 通过后向机制追溯揭示因果链条中行动者与情境互动过程 |
 
 ---
 

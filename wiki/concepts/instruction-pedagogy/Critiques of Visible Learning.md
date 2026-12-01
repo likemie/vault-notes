@@ -226,13 +226,14 @@ related_arguments:
   - "[[Argument_Nielsen_2021_NordPsych]]"
   - "[[Argument_VonOlberg_2014_GeneralDidactics]]"
   - "[[Argument_Kremers_2014_CooperativeLearning]]"
+  - "[[Argument_Hogan_2013_ROE]]"
 related_instruments:
   - "[[Assessment Tools for Teaching and Learning]]"
   - "[[Framework for Teaching]]"
 confidence: medium
 status: active
 created: 2026-05-21
-updated: 2026-11-29
+updated: 2026-12-01
 ---
 
 > [!tip] 知识网络与批评条目维护分流指引
@@ -255,15 +256,11 @@ updated: 2026-11-29
 
 ---
 
-## 概念辨析
-
-对可见学习的学术批判由研究视角、[[Epistemic Stances|认识论立场]]与政治关怀截然不同的三大批评取向共同构成，超越了单纯的技术性纠错。辨析这三种进路有助于准确把握批评谱系的理论层次。
-
 > [!contrast-table] 对可见学习之批评的[[Paradigm|范式]]与进路辨析
 > | 比较维度 | 内部计量与[[Metascience\|元科学]]复现审计 | 外部学理与[[Epistemology\|认识论]]/哲学批判 | 政治经济学与批判政策分析 |
 > |---|---|---|---|
 > | **核心视角** | 统计学、计量经济学、[[Metascience\|元科学]]审计 | 欧陆[[Didaktik\|教学论]]、科学哲学、分析哲学、现象学 | [[Critical Pedagogy\|批判教育学]]、教育社会学、劳动过程理论、政策[[Discourse Analysis\|话语分析]] |
-> | **代表[[Document\|文献]]** | [[Argument_Wecker_2016_ZfE\|Wecker et al. (2016)]]；[[Argument_Bergeron_2017_MJE\|Bergeron and Rivard (2017)]]；[[Argument_Kalmendal_2025_PsyArXiv\|Kalmendal et al. (2025)]] | [[Argument_Terhart_2011_JCS\|Terhart (2011)]]；[[Argument_Rømer_2018_EPT\|Rømer (2018)]]；[[Argument_Larsen_2019_EducSci\|Larsen (2019)]] | [[Argument_Grace_2010_NZJES\|Grace (2010)]]；[[Argument_Eacott_2019_IJLE\|Eacott (2019)]]；[[Argument_Johnson_2023_CritEduc\|Johnson and Janzen (2023)]] |
+> | **代表文献** | [[Argument_Wecker_2016_ZfE\|Wecker et al. (2016)]]；[[Argument_Bergeron_2017_MJE\|Bergeron and Rivard (2017)]]；[[Argument_Kalmendal_2025_PsyArXiv\|Kalmendal et al. (2025)]] | [[Argument_Terhart_2011_JCS\|Terhart (2011)]]；[[Argument_Rømer_2018_EPT\|Rømer (2018)]]；[[Argument_Larsen_2019_EducSci\|Larsen (2019)]] | [[Argument_Grace_2010_NZJES\|Grace (2010)]]；[[Argument_Eacott_2019_IJLE\|Eacott (2019)]]；[[Argument_Johnson_2023_CritEduc\|Johnson and Janzen (2023)]] |
 > | **审查焦点** | 计算公式透明度、样本量加权、[[PICO Framework\|PICO]] 合规率、方差失控与数据复现率 | 概念空洞化、学科内容缺席、评价技术殖民教育目的、[[Bildung]] 遮蔽 | 排除社会不平等、新泰勒制监控、政商旋转门利益输送、[[Class Size\|班额]]无效论服务于财政紧缩 |
 > | **批评终局判定** | 在当前学术发表条件下不可行；数据复现率 <1%，不可作为决策依据 | 未找到教育有效性的普遍法则；以工具理性替代生命价值，造成观察视域的系统性盲区 | 充当新自由主义治理与跨国咨询资本推销廉价修补方案的意识形态武器 |
 
@@ -876,15 +873,12 @@ updated: 2026-11-29
 ---
 
 > [!dev-timeline] 对可见学习批评的四个演进阶段
-> - **2009–2010 年 — 起源反弹与政策警示期** 《[[Visible Learning|可见的学习]]》出版同年，新西兰梅西大学[[Ivan Snook|伊万·斯努克]]（Ivan Snook）领衔的批判团队（[[Argument_Snook_2009_NZJES\|Snook et al., 2009]]）即从[[Meta-meta-analysis|二阶元分析]]缺乏底层质控导致粗糙输入诱发荒谬输出（GIGO）、0.40 截断值主观武断（医学阿司匹林 $d=0.07$ 反例）、单一均值抹杀学段学科差异，以及援引[[Roy Nash|罗伊·纳什]]（Roy Nash）与 Richard Harker et al. 方差分解证实 70%–80% 差异取决于家庭背景等维度系统敲响警钟，严厉警示宏观数据被滥用为削减生均投入与转嫁问责的危险；[[Argument_Grace_2010_NZJES\|Grace (2010)]] 从学者社会良知出发批判其排除贫困与社会不平等，预示了方法论与社会学批判的基本分野。
-> - **2011–2016 年 — 德语学理深化与逐步技术审计期** 以[[Ewald Terhart|特哈特]]为代表的德国教学论与制度研究学界（[[Argument_Terhart_2011_JCS\|Terhart, 2011]]; [[Argument_Terhart_2014_HolyGrail\|Terhart, 2014]]; [[Argument_Koller_2014_WhatWorks\|Köller, 2014]]; [[Argument_Brugelmann_2014_LocalPractice\|Brügelmann, 2014]]; [[Argument_Rolff_2014_SchoolStructure\|Rolff, 2014]]; [[Argument_Reiss_Bernhard_2014_MathematicsEducation\|Reiss & Bernhard, 2014]]）对二阶元分析开展了系统反思与实证审读。布吕格尔曼从均值陷阱、课程测不准原理与[[Implementation Fidelity|实施保真度]]缺失系统解构教学法内容中立性神话；赖斯与伯恩哈德解剖数学问题解决排名反差背后的关键词聚合遮蔽；[[Hans-Günter Rolff|罗尔夫]]针砭政策界将哈蒂数据图当作罗夏墨迹测验（Rorschach-Test）按预设立场各取所需，揭露以“只需好教师而无需好结构”推卸系统责任并使个别教师沦为替罪羊的个体归咎倾向，指出哈蒂的结构无关论源于英语国家综合中学而无法适用于多轨制德意志语境；随后 [[Argument_Wecker_2016_ZfE\|Wecker et al. (2016)]] 开展了长达 6 步的全面统计技术审计，从[[Fixed-Effect Model\|固定效应]]违反、加权缺失到方差失控，实证判定该方法在科学上不可行。
-> - **2017–2020 年 — 数理统计审计、政治哲学批判与新泰勒制解构期** 加拿大统计学者[[Pierre-Jérôme Bergeron|伯杰龙]]与里瓦尔（[[Argument_Bergeron_2017_MJE\|Bergeron & Rivard, 2017]]）发表系统数理审计，受控模拟证实三类合法公式对同一数据得出完全相反排名，揭示普通语言[[Effect Size|效应量]]负概率与相关换算数学爆炸，将该体系定性为违背数理统计公理的伪科学构架；英国学者辛普森与里格利（[[Argument_Simpson_2017_JEdPolicy\|Simpson, 2017]]; [[Argument_Wrigley_2018_BERJ\|Wrigley, 2018]]; [[Argument_Simpson_2019_ERE\|Simpson, 2019]]; [[Argument_Wrigley_2019_ERE\|Wrigley & McCusker, 2019]]）进一步剖析对照组设计、范围限制、开发者自编测验两倍偏差与实验清晰度谬误，解构三阶聚合对课程复杂性与研究异质性的层层过滤；同时丹麦与澳洲学者转向哲学与微观权力批判：[[Argument_Rømer_2018_EPT\|Rømer (2018)]] 论证评价理论殖民教育理论，[[Argument_Larsen_2019_EducSci\|Larsen (2019)]] 指出可见性遮蔽了不可见的深层育人价值；[[Argument_Eacott_2019_IJLE\|Eacott (2019)]] 与 [[Argument_McKnight_2020_Discourse\|McKnight and Whitburn (2020)]] 揭露[[Cult of the Guru|大师崇拜]]与新泰勒制监控；[[Argument_OConnor_2020_AJLL\|O'Connor (2020)]] 通过[[Whole Language|全语言]]案例实证揭露先验立场对数据提取的扭曲。
-> - **2021–2026 年 — 深度意识形态解构、实践研究整合与[[Metascience|元科学]]可复现性审计期** 批判深化为整体性科学划界与实证审计：[[Argument_Nielsen_2021_IRTP\|Nielsen and Klitmøller (2021b)]] 揭示[[Technical Rationality|技术理性]]满足[[Legitimation Crisis|合法化危机]]；[[Argument_Johnson_2023_CritEduc\|Johnson and Janzen (2023)]] 系统运用[[Cargo Cult Science|货物崇拜科学]]、[[Neo-Taylorism|新泰勒主义]]、简单算术平均与商业利益追踪实施四位一体解构；[[Argument_Kalmendal_2025_PsyArXiv\|Kalmendal et al. (2025)]] 开展首个[[Preregistration|预注册]]元科学全库审计，以不足 1% 的数据复现率在实证上彻底确立了其不可作为决策依据的定论；欧洲学校实证与研究使用综述（[[Argument_Kelly_2025_ROE\|Kelly et al., 2025]]; [[Argument_Hagevold_Forsstrom_Keles_2026_ERR\|Hagevold et al., 2026]]）则揭示自上而下推行循证指标容易退化为象征性合规，学校研究改进需要依托[[Practitioner Enquiry|实践者探究]]、信任与可持续结构展开集体专业整合。
+> - **2009–2010 年 — 起源反弹与政策警示期** 《[[Visible Learning|可见的学习]]》出版同年，新西兰梅西大学[[Ivan Snook|伊万·斯努克]]（Ivan Snook）领衔的批判团队（[[Argument_Snook_2009_NZJES|Snook et al., 2009]]）即从[[Meta-meta-analysis|二阶元分析]]缺乏底层质控导致粗糙输入诱发荒谬输出（GIGO）、0.40 截断值主观武断（医学阿司匹林 $d=0.07$ 反例）、单一均值抹杀学段学科差异，以及援引[[Roy Nash|罗伊·纳什]]（Roy Nash）与 Richard Harker et al. 方差分解证实 70%–80% 差异取决于家庭背景等维度系统敲响警钟，严厉警示宏观数据被滥用为削减生均投入与转嫁问责的危险；[[Argument_Grace_2010_NZJES|Grace (2010)]] 从学者社会良知出发批判其排除贫困与社会不平等，预示了方法论与社会学批判的基本分野。
+> - **2011–2016 年 — 德语学理深化与逐步技术审计期** 以[[Ewald Terhart|特哈特]]为代表的德国教学论与制度研究学界（[[Argument_Terhart_2011_JCS|Terhart, 2011]]; [[Argument_Terhart_2014_HolyGrail|Terhart, 2014]]; [[Argument_Koller_2014_WhatWorks|Köller, 2014]]; [[Argument_Brugelmann_2014_LocalPractice|Brügelmann, 2014]]; [[Argument_Rolff_2014_SchoolStructure|Rolff, 2014]]; [[Argument_Reiss_Bernhard_2014_MathematicsEducation|Reiss & Bernhard, 2014]]）对二阶元分析开展了系统反思与实证审读。布吕格尔曼从均值陷阱、课程测不准原理与[[Implementation Fidelity|实施保真度]]缺失系统解构教学法内容中立性神话；赖斯与伯恩哈德解剖数学问题解决排名反差背后的关键词聚合遮蔽；[[Hans-Günter Rolff|罗尔夫]]针砭政策界将哈蒂数据图当作罗夏墨迹测验（Rorschach-Test）按预设立场各取所需，揭露以“只需好教师而无需好结构”推卸系统责任并使个别教师沦为替罪羊的个体归咎倾向，指出哈蒂的结构无关论源于英语国家综合中学而无法适用于多轨制德意志语境；随后 [[Argument_Wecker_2016_ZfE|Wecker et al. (2016)]] 开展了长达 6 步的全面统计技术审计，从[[Fixed-Effect Model|固定效应]]违反、加权缺失到方差失控，实证判定该方法在科学上不可行。
+> - **2017–2020 年 — 数理统计审计、政治哲学批判与新泰勒制解构期** 加拿大统计学者[[Pierre-Jérôme Bergeron|伯杰龙]]与里瓦尔（[[Argument_Bergeron_2017_MJE|Bergeron & Rivard, 2017]]）发表系统数理审计，受控模拟证实三类合法公式对同一数据得出完全相反排名，揭示普通语言[[Effect Size|效应量]]负概率与相关换算数学爆炸，将该体系定性为违背数理统计公理的伪科学构架；英国学者辛普森与里格利（[[Argument_Simpson_2017_JEdPolicy|Simpson, 2017]]; [[Argument_Wrigley_2018_BERJ|Wrigley, 2018]]; [[Argument_Simpson_2019_ERE|Simpson, 2019]]; [[Argument_Wrigley_2019_ERE|Wrigley & McCusker, 2019]]）进一步剖析对照组设计、范围限制、开发者自编测验两倍偏差与实验清晰度谬误，解构三阶聚合对课程复杂性与研究异质性的层层过滤；同时丹麦与澳洲学者转向哲学与微观权力批判：[[Argument_Rømer_2018_EPT|Rømer (2018)]] 论证评价理论殖民教育理论，[[Argument_Larsen_2019_EducSci|Larsen (2019)]] 指出可见性遮蔽了不可见的深层育人价值；[[Argument_Eacott_2019_IJLE|Eacott (2019)]] 与 [[Argument_McKnight_2020_Discourse|McKnight and Whitburn (2020)]] 揭露[[Cult of the Guru|大师崇拜]]与新泰勒制监控；[[Argument_OConnor_2020_AJLL|O'Connor (2020)]] 通过[[Whole Language|全语言]]案例实证揭露先验立场对数据提取的扭曲。
+> - **2021–2026 年 — 深度意识形态解构、实践研究整合与[[Metascience|元科学]]可复现性审计期** 批判深化为整体性科学划界与实证审计：[[Argument_Nielsen_2021_IRTP|Nielsen and Klitmøller (2021b)]] 揭示[[Technical Rationality|技术理性]]满足[[Legitimation Crisis|合法化危机]]；[[Argument_Johnson_2023_CritEduc|Johnson and Janzen (2023)]] 系统运用[[Cargo Cult Science|货物崇拜科学]]、[[Neo-Taylorism|新泰勒主义]]、简单算术平均与商业利益追踪实施四位一体解构；[[Argument_Kalmendal_2025_PsyArXiv|Kalmendal et al. (2025)]] 开展首个[[Preregistration|预注册]]元科学全库审计，以不足 1% 的数据复现率在实证上彻底确立了其不可作为决策依据的定论；欧洲学校实证与研究使用综述（[[Argument_Kelly_2025_ROE|Kelly et al., 2025]]; [[Argument_Hagevold_Forsstrom_Keles_2026_ERR|Hagevold et al., 2026]]）则揭示自上而下推行循证指标容易退化为象征性合规，学校研究改进需要依托[[Practitioner Enquiry|实践者探究]]、信任与可持续结构展开集体专业整合。
 
 ---
-## 争议与批评
-
-围绕对《[[Visible Learning|可见的学习]]》的批评，学术界在[[Epistemic Stances|认识论立场]]、方法论合法性以及实践转化层面展开了高强度的学术交锋。支持者与批评者之间的分歧集中体现为三大核心论战轴线，同时批评谱系内部也存在着计量纠偏与激进哲学解构之间的进路张力。
 
 > [!debates] 学术争议与辩护交锋
 >
@@ -939,6 +933,10 @@ updated: 2026-11-29
 > - [[Argument_Grace_2010_NZJES|Grace (2010)]] — 批判政策分析，从学者社会良知出发批判排除校外贫困与阶级不平等，揭示其为政府紧缩削支提供政策掩护。
 > - [[Argument_Terhart_2011_JCS|Terhart (2011)]] — [[Didaktik|欧陆教学论]]权威首度系统提出元-[[Meta-analysis|元分析]]双重困境、教学论内容真空与福柯式全景规训。
 > - [[Argument_ONeill_2012_NZJES|O'Neill (2012)]] — 政策[[Discourse Analysis|话语分析]]，以新西兰财政部简报为例解剖决策者如何刻意过滤学术警示、挪用[[Effect Size|效应量]]推行预算紧缩。
+> - [[Argument_Hogan_2013_ROE|Hogan et al. (2013)]] — 新加坡 32 所中学 624 节数学课观察证实可见学习高参与度指标出现率极低，学业表现主要依托直接讲授与应试训练（p. 420）。
+> - [[Argument_Terhart_2014_HolyGrail|Terhart (2014)]] — 德语编著导论长篇审读：剖析底册文献陈旧与质控缺失、0.40 自然基准、路灯效应及师生互视微观规训，终结圣杯神话（pp. 10–23）。
+> - [[Argument_Koller_2014_WhatWorks|Köller (2014)]] — 肯定表面与深层教学质量区分，但依据 COACTIV 追踪实证直接驳斥哈蒂低估教师学科专业知识（$d=0.09$）的结论（p. 32）。
+> - [[Argument_Brugelmann_2014_LocalPractice|Brügelmann (2014)]] — 揭示均值掩盖组内方差离散度、文献断代滞后与保真度缺失，指出开放教学（$d=0.01$）与非指导教学（$d=0.54$）指标自相矛盾（pp. 38–50）。
 > - [[Argument_VonOlberg_2014_GeneralDidactics|von Olberg (2014)]] — 从德语[[Didaktik|一般教学论]]审视哈蒂教师手册与[[Evidence-Based Teaching|循证教学]]，揭示其社会技术主义知识观及目标、制度与课程内容三重结构缺口。
 > - [[Argument_Rolff_2014_SchoolStructure|Rolff (2014)]] — 指出哈蒂的学校结构低效应结论源自综合制英语国家，无法外推至德国多轨制，结合 PISA、IGLU 与 STAR 批评其忽视机会均等与学校系统属性。
 > - [[Argument_Kremers_2014_CooperativeLearning|Kremers (2014)]] — 德语区[[Cooperative Learning|合作学习]]教学论审读：揭示孤立因子排名被误读为传统讲授复辟与社交测度盲区，提出高成效[[Effective Factor Bundle|强效因子束]]协同解释框架。

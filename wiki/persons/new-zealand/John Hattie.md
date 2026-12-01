@@ -476,9 +476,9 @@ updated: 2026-12-01
 > - [[Argument_Hagevold_Forsstrom_Keles_2026_ERR|Hagevold et al., 2026]] — 基于 109 项研究的系统框架综合：批判将研究使用局限归因于教师个体缺陷的工具性问责，论证循证推行须转向信任与[[Third Voice|第三声音]]协同。
 
 > [!warning] 未解问题与边界
-> - **Hattie 对批评的回应与自辩** Hattie 始终坚持技术批评未削弱支撑《[[Visible Learning\|可见的学习]]》信息的核心故事；强调研究由持续元分析支撑以识别潜在[[Falsification\|可证伪性]]；制定学者参与公共事务的三条自我约束原则。[[Argument_Hattie_2010_NZJES\|(Hattie, 2010)]]; [[Argument_Hattie_2017_SLM\|(Hattie, 2017)]]
-> - **对排名的放弃与立场转向** Hattie and Donoghue（2016）承认策略内部变异过大而放弃单一排名，开发三阶段学习模型；公开表示若能重来会极力避免“结果的暴政”；2020 年演讲进一步肯定失败与[[Inquiry-Based Learning\|探究式学习]]的价值，呈现出晚期理论反思与早期直接教学排名的割裂。[[Argument_Blass_2020_JESP\|(Blass, 2020, pp. 95–96)]]
-> - **[[Professional Judgment\|专业判断]]与系统论张力** 支持者（如 Qvortrup）主张教学与学习之间是[[Structural Coupling\|结构耦合]]而非简单因果决定，《可见的学习》提供的是智能解决问题的假设而非死板食谱，教育专业判断（Professional Judgment）仍是连接实证数据与课堂情境的不可替代中介。[[Argument_Qvortrup_2019_NordSTEP\|(Qvortrup, 2019, pp. 3–7)]]
+> - **Hattie 对批评的回应与自辩** Hattie 始终坚持技术批评未削弱支撑《[[Visible Learning|可见的学习]]》信息的核心故事；强调研究由持续元分析支撑以识别潜在[[Falsification|可证伪性]]；制定学者参与公共事务的三条自我约束原则。[[Argument_Hattie_2010_NZJES|(Hattie, 2010)]]; [[Argument_Hattie_2017_SLM|(Hattie, 2017)]]
+> - **对排名的放弃与立场转向** Hattie and Donoghue（2016）承认策略内部变异过大而放弃单一排名，开发三阶段学习模型；公开表示若能重来会极力避免“结果的暴政”；2020 年演讲进一步肯定失败与[[Inquiry-Based Learning|探究式学习]]的价值，呈现出晚期理论反思与早期直接教学排名的割裂。[[Argument_Blass_2020_JESP|(Blass, 2020, pp. 95–96)]]
+> - **[[Professional Judgment|专业判断]]与系统论张力** 支持者（如 Qvortrup）主张教学与学习之间是[[Structural Coupling|结构耦合]]而非简单因果决定，《可见的学习》提供的是智能解决问题的假设而非死板食谱，教育专业判断（Professional Judgment）仍是连接实证数据与课堂情境的不可替代中介。[[Argument_Qvortrup_2019_NordSTEP|(Qvortrup, 2019, pp. 3–7)]]
 
 ---
 
@@ -498,10 +498,11 @@ updated: 2026-12-01
 > | [[Effect Size]] | 方法 | 确立 $d=0.40$ 关节点与影响气压计作为教育干预效果的通用比较标尺。 |
 > | [[Meta-meta-analysis]] | 方法 | 开创并将教育领域大规模元综合发展为系统化证据生产方法论。 |
 > | [[Visible Classroom]] | 测量工具 | 主导推出并获 EEF 资助试点的实时语音转录与教学行为编码课堂反馈应用。 |
+> | [[Assessment Tools for Teaching and Learning]] | 测量工具 | 受新西兰教育部委托主导开发的标准化识字与算术诊断测评系统，后依托 [[Cognition Education]] 实现跨国商业化延展。 |
 > | [[Visible Learning Meta-X]] | 事实 | 亲自创建并持续维护的底层[[Meta-meta-analysis\|二阶元分析]]数据库（收录 2,100+ 项[[Meta-analysis\|元分析]]），为可见的学习提供实证基础设施。 |
 > | [[Visible Learning Branding and Global Influences]] | 事实 | 记录其学术研究成果转化为跨国商业品牌、授权网络与全球政策采纳的制度化演变。 |
-> | [[Evidence for Learning]] | 事实 | 出任其学校专家咨询委员会主席，指导澳大利亚循证工具包与实践指南的[[Going Native\|本土化]]。 |
+> | [[Evidence for Learning]] | 事实 | 出任其学校专家咨询委员会主席，指导澳大利亚循证工具包与实践指南的本土化。 |
 > | [[Cognition Education]] | 事实 | 全球教师培训商业化特许运营商。 |
 > | [[Australian Institute for Teaching and School Leadership\|AITSL]] | 事实 | 担任董事会主席并推动嵌入国家专业标准。 |
-> | 新西兰教育部 | 事实 | [[Assessment Tools for Teaching and Learning\|asTTle]] 委托开发。 |
+> | [[New Zealand National Standards]] | 事实 | 担任独立专家咨询小组主席并援引可见学习阈值参与国家标准的政策制定与公共辩护。 |
 > | [[Education Endowment Foundation\|EEF]] | 事实 | 英澳循证证据工具箱。 |
