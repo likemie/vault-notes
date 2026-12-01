@@ -43833,8 +43833,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch19.md",
-        "wiki/theories/educational-philosophy/Complexity Theory.md"
+        "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch19.md"
       ],
       "title": ""
     },
@@ -47861,7 +47860,6 @@
         "wiki/concepts/educational-philosophy/Positivism.md",
         "wiki/concepts/educational-philosophy/Scientism.md",
         "wiki/concepts/educational-philosophy/Value Neutrality.md",
-        "wiki/methods/qualitative/Emancipatory Action Research.md",
         "wiki/methods/qualitative/Ideology Critique.md",
         "wiki/persons/france/Auguste Comte.md",
         "wiki/persons/germany/Jürgen Habermas.md",
@@ -58387,14 +58385,6 @@
       ],
       "title": ""
     },
-    "Joe L. Kincheloe, 2003": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/methods/qualitative/Emancipatory Action Research.md"
-      ],
-      "title": ""
-    },
     "Joel Samoff, 1990": {
       "doi": "",
       "isbn": "",
@@ -62039,7 +62029,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18.md"
+        "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18.md",
+        "wiki/methods/mixed/Action Research.md"
       ],
       "title": "The Action Research Planner"
     },
@@ -70245,6 +70236,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18.md",
+        "wiki/methods/mixed/Action Research.md",
         "wiki/persons/us/Kurt Lewin.md"
       ],
       "title": "Resolving Social Conflicts"
@@ -78569,7 +78561,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18.md"
+        "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18.md",
+        "wiki/methods/mixed/Action Research.md"
       ],
       "title": "Doing and Writing Action Research"
     },
@@ -82234,6 +82227,7 @@
         "wiki/concepts/educational-philosophy/Ideal Speech Situation.md",
         "wiki/concepts/educational-technology/Virtual World.md",
         "wiki/concepts/research-methodology/Reflexivity.md",
+        "wiki/methods/mixed/Action Research.md",
         "wiki/methods/qualitative/Emancipatory Action Research.md",
         "wiki/theories/educational-philosophy/Critical Theory.md"
       ],
@@ -82243,7 +82237,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18.md"
+        "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18.md",
+        "wiki/methods/qualitative/Emancipatory Action Research.md"
       ],
       "title": "Dewey, Habermas and reflective practice"
     },
@@ -85145,7 +85140,8 @@
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18.md",
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch21.md",
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch30.md",
-        "wiki/concepts/research-methodology/Reflexivity.md"
+        "wiki/concepts/research-methodology/Reflexivity.md",
+        "wiki/methods/mixed/Action Research.md"
       ],
       "title": "Research Methods for Education"
     },
@@ -111715,7 +111711,8 @@
         "wiki/concepts/curriculum/Curriculum as Process.md",
         "wiki/concepts/educational-policy-reform/Professional Judgment.md",
         "wiki/concepts/teacher-education/Teacher Professional Agency.md",
-        "wiki/concepts/teacher-education/Teacher-as-Researcher.md"
+        "wiki/concepts/teacher-education/Teacher-as-Researcher.md",
+        "wiki/methods/qualitative/Emancipatory Action Research.md"
       ],
       "title": "An introduction to curriculum research and development"
     },
@@ -111832,6 +111829,14 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Psychologist/Argument_Serpell_2020_EducPsychol.md",
         "wiki/concepts/educational-policy-reform/Policymaking Chronosystem.md"
+      ],
+      "title": ""
+    },
+    "Stephen Kemmis, 1997": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/methods/qualitative/Emancipatory Action Research.md"
       ],
       "title": ""
     },
@@ -123730,14 +123735,6 @@
       "seen_in": [
         "wiki/concepts/educational-philosophy/Value Neutrality.md",
         "wiki/persons/us/Carol Weiss.md"
-      ],
-      "title": ""
-    },
-    "Weiss, 1972": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/theories/educational-policy-reform/Theory of Change.md"
       ],
       "title": ""
     },

@@ -6,9 +6,9 @@ summary: "研究者与实践者平等合作，通过计划—行动—观察—�
 type: method
 method_type: mixed
 method_family: "mixed"
-method_related_count: 51
-method_related_level: 5
-method_related_stars: "💎⭐⭐"
+method_related_count: 47
+method_related_level: 4
+method_related_stars: "💎⭐"
 method_related_color: "#fef3c7"
 cssclasses:
   - method-manual
