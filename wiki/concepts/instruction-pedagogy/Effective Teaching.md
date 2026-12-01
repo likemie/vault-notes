@@ -282,6 +282,7 @@ updated: 2026-11-25
 > - **2011 年 — 欧陆教学论审视与[[Epistemology|认识论]]双重假说解构** [[Ewald Terhart|特哈特]]（[[Argument_Terhart_2011_JCS|Terhart, 2011, pp. 427–437]]）从德语教学论与思想史视角系统审视有效教学的[[Meta-meta-analysis|二阶元分析]]金字塔，量化提炼激活者（$d = 0.60$）与促进者（$d = 0.17$）的实证分化，揭示其常识逼近与结论过时的认识论双重困境，并批评其抽空学科实质内容与教化正当性的形式化弊端。
 > - **2014 年 — 德语区可见学习接受与优质教学论争** [[Ewald Terhart|特哈特]]系统梳理德国对可见学习的接受史，辨析“优质教学”（guter Unterricht）从规范教学论向实证研究的过渡，指出[[Teacher Effects|教师效应]]源于认知激活与反馈而非人格神话，并揭示其 8%–21% 的有限方差边界。[[Argument_Terhart_2014_HolyGrail|(Terhart, 2014, pp. 9–14)]]
 > - **2014 年 — 德语区实证审读与三大基准维度统整** [[Olaf Köller|奥拉夫·克勒]]系统梳理可见学习中教师与教学变量，将高成效教学策略统整于教学质量三大基准维度（班级管理、认知激活、建设性支持），提出以学生为中心的循证教学改进规程。[[Argument_Koller_2014_WhatWorks|(Köller, 2014, pp. 35–36)]]
+> - **2014 年 — 学科教学论视角下的有效学科教学改造** [[Argument_Demantowsky_Waldis_2014_HistoryEducation|Demantowsky and Waldis (2014)]] 指出可见学习课堂高效应因素中缺少内容连贯性与概念深度等学科核心指标，提出须依托学科认识论、通史参照框架与情境化练习转化通用有效原则，避免陷入脱离学科语境的教法套路陷阱（pp. 105–114）。
 > - **2015 年 — 跨文化检验与社会背景调节深化** Per Fibæk Laursen 结合丹麦 [[Science Foundation Ireland|SFI]] 报告检验国际综合，揭示有效教学质量的跨文化普适性及学生社会背景对开放教学效果的深度调节。[[Argument_Laursen_2015_Paideia|(Laursen, 2015, pp. 38–40)]]
 > - **2019 年 — 跨国观察规程与社会情感整合（Teach 范式）** [[World Bank|世界银行]]发布 Teach [[Classroom Observation|课堂观察]]框架，针对低收入与中等收入国家确立了有效教学四维测量架构（在任务时间、课堂文化、教学指导、社会情感技能），推动有效教学评估从高收入国家传统工具向全球普适性田野规程拓展。[[Argument_WorldBank_2019_Teach|(World Bank Group, 2019)]]
 > - **2019 年至今 — 循证改革批判与具体方案转向** [[Robert Slavin]] 系统指出抽象通用原则的实践失效，倡导将有效教学内嵌于达到 [[Every Student Succeeds Act|ESSA]] 强[[Evidence Standards|证据标准]]的成套课程与干预产品中。[[Argument_Slavin_2019_EducPsychol|(Slavin, 2019, pp. 22–23)]]
@@ -434,16 +435,16 @@ updated: 2026-11-25
 >
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
-> | [[Three Basic Dimensions of Teaching Quality]] | 理论 | 德语区实证教育研究中统整班级管理、认知激活与建设性支持的系统教学质量框架。 |
 > | [[Peer-Supported Learning]] | 概念 | 关怀互信的教研室同伴文化构成了教师维系有效教学不可或缺的专业心理安全土壤。 |
 > | [[Performance Pay]] | 概念 | 绩效工资诱发的零和博弈与经验隐匿，构成破坏有效教学专业信任环境的主要政策威胁。 |
+> | [[Individualised Instruction]] | 概念 | 有效教学中根据学情差异动态调整支架深度的微观组织维度。 |
+> | [[Direct Instruction]] | 概念 | 提供高清晰度概念示范与显性结构指导的基础有效教学模式。 |
+> | [[Visible Learning]] | 概念 | [[John Hattie\|哈蒂]]基于[[Meta-meta-analysis\|元综合]]提出的激活型教师有效教学实证[[Paradigm\|范式]]。 |
+> | [[Three Basic Dimensions of Teaching Quality]] | 理论 | 德语区实证教育研究中统整班级管理、认知激活与建设性支持的系统教学质量框架。 |
 > | [[John Dewey]] | 人物 | 确立有效教学证据仅作为解决问题的探究假设而非行动规程的[[Pragmatic Paradigm\|实用主义]][[Epistemology\|认识论]]。 |
 > | [[Olaf Köller]] | 人物 | 审读可见学习并将有效教学策略系统统整于教学质量三大基准维度的德国实证学者。 |
 > | [[Picking Up the Pace]] | 事实 | 揭示有效教学创新技术必须依托小[[Class Size\|班额]]（15人）物理空间与高强度师资培训才能产生实效。 |
 > | [[The Scott Report]] | 事实 | 新西兰议会调查报告揭示量化界定教师教学效能的复杂性，警告盲目推行绩效工资的系统风险。 |
-> | [[Individualised Instruction]] | 概念 | 有效教学中根据学情差异动态调整支架深度的微观组织维度。 |
-> | [[Direct Instruction]] | 概念 | 提供高清晰度概念示范与显性结构指导的基础有效教学模式。 |
-> | [[Visible Learning]] | 概念 | [[John Hattie\|哈蒂]]基于[[Meta-meta-analysis\|元综合]]提出的激活型教师有效教学实证[[Paradigm\|范式]]。 |
 
 ---
 
@@ -453,6 +454,7 @@ updated: 2026-11-25
 > - [[Argument_Terhart_2011_JCS|Terhart (2011)]] — 从德语教学论视角审视有效教学[[Meta-meta-analysis|二阶元分析]]，量化激活者（$d = 0.60$）与促进者（$d = 0.17$）实证分化，批判其抽空学科实质内容与[[Bildung|精神教化]]维度的形式化弊端（pp. 425–438）。
 > - [[Argument_Terhart_2014_HolyGrail|Terhart (2014)]] — 评析可见的学习对德语区优质教学规范传统的冲击与重构，界定教师效应的胜任力机制与方差边界。
 > - [[Argument_Koller_2014_WhatWorks|Köller (2014)]] — 结合德语区实证教育研究审读可见学习，将高成效教学策略系统统整于教学质量三大基准维度（班级管理、认知激活、建设性支持），提出以学生为中心的循证教学改进规程（pp. 35–36）。
+> - [[Argument_Demantowsky_Waldis_2014_HistoryEducation|Demantowsky and Waldis (2014)]] — 剖析可见学习高效应因素中学科内容缺席的成因，提出以学科认识论、通史参照框架与情境化练习转化通用有效教学原则（pp. 105–114）。
 > - [[Argument_Abrami_2015_RER|Abrami et al. (2015)]] — 实证检验[[Direct Instruction|显性直接教学]]与情境探究融合对培养高阶[[Critical Thinking|批判性思维]]的最优效能。
 > - [[Argument_Cartiff_2021_JEP|Cartiff et al. (2021)]] — 开展[[Epistemology|认识论]]干预[[Meta-analysis|元分析]]，实证确立[[Inquiry-Based Learning|指导式探究]]与[[Source Evaluation|信源评估]]的机制优势、短周期高浓度教学特征与[[Formative Assessment|形成性评价]]反馈对[[Academic Achievement|学业成就]]的因果促进作用，提炼出有效教学的循证关键支柱。
 > - [[Argument_WorldBank_2019_Teach|World Bank Group (2019)]] — 确立全球基础教育有效教学四维架构（在任务时间、课堂文化、教学指导、社会情感技能），提供跨国大样本[[Classroom Observation|课堂观察]]测量基准。

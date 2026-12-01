@@ -1873,6 +1873,18 @@
     {
       "sentence": "表 1 按宽泛的学科性标准划分左右两栏：左栏收录无须处理学科特殊性即可在各科普遍实施的一般教学质量特征（15 项），右栏收录至少要求教师围绕具体学科内容作针对性准备方能定向运用的特征（12 项），其中包含形成性评价（$d = 0.90$）、教师清晰度（$d = 0.75$）与反馈（$d = 0.73$）等极高效应因素。",
       "target": "wiki/concepts/educational-philosophy/Typicality.md"
+    },
+    {
+      "sentence": "师范生在大学学业与教学实习中的表现千差万别，个体专业化轨迹各不相同，历史师资培养与进修项目却长期回避面向教师个体的差异化诊断。",
+      "target": "wiki/concepts/educational-philosophy/Alienation.md"
+    },
+    {
+      "sentence": "**多主题叙事构想** 谢米尔特围绕开明叙事参照框架提出的多主题叙事（*polythetic narratives*），为设计兼顾开放性与整体性的历史课程提供了概念工具（Shemilt, 2000）。",
+      "target": "wiki/concepts/educational-psychology/Open-Mindedness.md"
+    },
+    {
+      "sentence": "**德国历史教学论的练习研究空白** 在德国历史教学论领域，除卡琳·克奈勒-克伦克（Karin Kneile-Klenk）偏重操作套路的读物外（Kneile-Klenk, 2007），练习效应长期罕见系统的实证研究、理论开发与课程传授，学界对不同练习方案的真实成效所知甚少。",
+      "target": "wiki/concepts/research-methodology/Order Effects.md"
     }
   ],
   "wiki/persons/us/Cindy E. Hmelo-Silver.md": [
