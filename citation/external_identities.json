@@ -3471,7 +3471,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Meyer_2014_InterpretingData.md",
-        "wiki/concepts/teacher-education/Teacher-as-Researcher.md"
+        "wiki/concepts/teacher-education/Teacher-as-Researcher.md",
+        "wiki/methods/mixed/Action Research.md"
       ],
       "title": ""
     },
@@ -31260,6 +31261,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "Neuropsychological instruction  A process related approach in early reading skill development"
+    },
+    "Donald A. Schön, 1983": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Meyer_2014_InterpretingData.md"
+      ],
+      "title": ""
     },
     "Donald Cruickshank, 1985": {
       "doi": "",
@@ -91705,14 +91714,6 @@
       ],
       "title": ""
     },
-    "Peter Posch, 2011": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Meyer_2014_InterpretingData.md"
-      ],
-      "title": ""
-    },
     "Peter Sandiford, 1918": {
       "doi": "",
       "isbn": "",
@@ -133070,14 +133071,6 @@
       ],
       "title": ""
     },
-    "波施, 2007": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/methods/mixed/Action Research.md"
-      ],
-      "title": ""
-    },
     "波普尔, 1978": {
       "doi": "",
       "isbn": "",
@@ -133485,14 +133478,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cowen(Ed.)_2009_Springer/Argument_Rizvi_Lingard_2009_OECDEducationPolicy.md"
-      ],
-      "title": ""
-    },
-    "结合, 2012": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/teacher-education/Teacher Beliefs.md"
       ],
       "title": ""
     },

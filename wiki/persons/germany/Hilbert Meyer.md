@@ -44,7 +44,7 @@ updated: 2026-12-02
 > [!work-line] 主要著作
 > - **2005 — *Hvad er god undervisning?*（Gyldendal）** 德语有效教学研究综合著作的丹麦译本之一，提出“好教学”的十项质量标准，与[[John Hattie|约翰·哈蒂]]（John Hattie）、[[Andreas Helmke|安德烈亚斯·赫尔姆克]]（Andreas Helmke）的研究综合常被并列参照。[[Argument_Laursen_2015_Paideia|(Laursen, 2015, pp. 34–35, 40)]]
 > - **2007 — *Leitfaden Unterrichtsvorbereitung*（Berlin: Cornelsen Scriptor）** 围绕备课与教师关于“好教学的个人理论”（persönliche Theorie guten Unterrichts）展开论述，将其视作教师信念与专业感知的调控核心。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, p. 130)]]
-> - **2009 — *Forschendes Lernen in der Lehrerbildung – das Oldenburger Modell*（与 Wolfgang Fichten 合著）** 总结奥尔登堡大学持续 18 年的团队研究（Oldenburger Teamforschung）实践，探索师范生与在职教师合作研究日常教学问题。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, p. 130)]]
+> - **2009 — *Forschendes Lernen in der Lehrerbildung – das Oldenburger Modell*（与 Wolfgang Fichten 合著）** 总结奥尔登堡大学持续 18 年的团队研究（Oldenburger Teamforschung）实践，探索师范生与在职教师合作研究日常教学问题。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, pp. 129–130)]]
 > - **2012 — *Leitfaden für Lehrende in der Elementarpädagogik*（与 Catherine Walter-Laager 合著）** 将直接教学、合作教学与个别化教学界定为教学三种基本形式，并提出学校发展中追求三分均等（Drittelparität）的目标。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, p. 125)]]
 > - **2014 — *Auf den Unterricht kommt es an! Hatties Daten deuten lernen*** 在[[Ewald Terhart|埃瓦尔德·特哈特]]（Ewald Terhart）主编文集中系统回应德语区“哈蒂热”，主张重塑教学论正当性论证并将哈蒂数据重排为表层与深层结构。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, pp. 117–133)]]
 

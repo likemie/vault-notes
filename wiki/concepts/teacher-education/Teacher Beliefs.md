@@ -120,7 +120,7 @@ updated: 2026-12-02
 > - **1980s — 认知革命与教师思考研究兴起** Christopher Clark 与 Penelope Peterson 等学者将研究重心由外显行为转向“教师思维与信念”，确立教师信念作为理解教学决策不可或缺的认知中介。
 > - **1990s — 认识论信念与建构主义转向** 广泛探讨教师关于知识性质的信念如何阻碍或促进以学生为中心的建构主义课程改革。
 > - **2013 — 高利害评价对信念规锁的大规模实证测查** David Hogan et al. 通过对新加坡近千名教师的调查，定量刻画了全国统考如何深度规锁教师对大纲控制、应试效能与专业自主权的信念分布。[[Argument_Hogan_2013_ROE|(Hogan et al., 2013, pp. 95–97)]]
-> - **2014 — 个人教学理论与行动反思起点定位** [[Hilbert Meyer|迈耶]]（[[Argument_Meyer_2014_InterpretingData|Meyer, 2014, p. 130]]）将德国教学论中的“好教学个人理论”（Meyer, 2007）与国际教师信念研究（Reusser et al., 2011; Fives & Buehl, 2012）对接，结合[[John Hattie|哈蒂]]（2012, p. 181）与生命历程发展任务（Hericks, 2006）指出，反思型教师通过评估实践持续建构个人教学论，借此摆脱指导者与上级的单向控制。
+> - **2014 — 个人教学理论与行动反思起点定位** [[Hilbert Meyer|迈耶]]（[[Argument_Meyer_2014_InterpretingData|Meyer, 2014, p. 130]]）将德国教学论中的“好教学个人理论”（Meyer, 2007）与国际教师信念研究（Reusser et al., 2011; Fives & Buehl, 2012）对接，结合[[John Hattie|哈蒂]]观点（Hattie, 2012, p. 181）与生命历程发展任务（Hericks, 2006）指出，反思型教师通过评估实践持续建构个人教学论，借此摆脱指导者与上级的单向控制。
 > - **2019 — 探究性特色课程中信念重塑的实证检验** Bergeron 与 Rogers 证实教授跨学科反思课程能够实质性重塑教师的批判性思维信念与效能感。[[Argument_Bergeron_2019_JRIE|(Bergeron & Rogers, 2019)]]
 
 ---

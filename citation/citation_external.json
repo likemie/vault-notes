@@ -7137,6 +7137,8 @@
     "Don et al., 2020": "Don et al., 2020",
     "Donahue (2011)": "Donahue, 2011",
     "Donahue, 2011": "Donahue, 2011",
+    "Donald A. Schön (1983)": "Donald A. Schön, 1983",
+    "Donald A. Schön, 1983": "Donald A. Schön, 1983",
     "Donald Cruickshank (1985)": "Donald Cruickshank, 1985",
     "Donald Cruickshank, 1985": "Donald Cruickshank, 1985",
     "Donald E. Stokes (1997)": "Donald E. Stokes, 1997",
@@ -20940,8 +20942,6 @@
     "Peter Ninnes & Greg Burnett, 2003": "Peter Ninnes & Greg Burnett, 2003",
     "Peter Perdue (2015)": "Peter Perdue, 2015",
     "Peter Perdue, 2015": "Peter Perdue, 2015",
-    "Peter Posch (2011)": "Peter Posch, 2011",
-    "Peter Posch, 2011": "Peter Posch, 2011",
     "Peter Sandiford (1918)": "Peter Sandiford, 1918",
     "Peter Sandiford, 1918": "Peter Sandiford, 1918",
     "Peter Singer (1975)": "Peter Singer, 1975",
@@ -30456,8 +30456,6 @@
     "沈颐, 1915": "沈颐, 1915",
     "法学博士 (1992)": "法学博士, 1992",
     "法学博士, 1992": "法学博士, 1992",
-    "波施 (2007)": "波施, 2007",
-    "波施, 2007": "波施, 2007",
     "波普尔 (1978)": "波普尔, 1978",
     "波普尔, 1978": "波普尔, 1978",
     "波森与蒂利 (1997)": "波森与蒂利, 1997",
@@ -30559,8 +30557,6 @@
     "经合组织 (2006)": "经合组织, 2006",
     "经合组织, 1961": "经合组织, 1961",
     "经合组织, 2006": "经合组织, 2006",
-    "结合 (2012)": "结合, 2012",
-    "结合, 2012": "结合, 2012",
     "编辑团队 (1971)": "编辑团队, 1971",
     "编辑团队, 1971": "编辑团队, 1971",
     "罗宾逊等 (2008)": "罗宾逊等, 2008",
@@ -36590,7 +36586,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Meyer_2014_InterpretingData.md",
-        "wiki/concepts/teacher-education/Teacher-as-Researcher.md"
+        "wiki/concepts/teacher-education/Teacher-as-Researcher.md",
+        "wiki/methods/mixed/Action Research.md"
       ],
       "title": ""
     },
@@ -83177,6 +83174,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Neuropsychological instruction  A process related approach in early reading skill development"
+    },
+    "Donald A. Schön, 1983": {
+      "aliases": [
+        "Donald A. Schön, 1983",
+        "Donald A. Schön (1983)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Donald A. Schön, 1983"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Meyer_2014_InterpretingData.md"
+      ],
+      "title": ""
     },
     "Donald Cruickshank, 1985": {
       "aliases": [
@@ -184099,21 +184111,6 @@
       ],
       "title": ""
     },
-    "Peter Posch, 2011": {
-      "aliases": [
-        "Peter Posch, 2011",
-        "Peter Posch (2011)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Peter Posch, 2011"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Meyer_2014_InterpretingData.md"
-      ],
-      "title": ""
-    },
     "Peter Sandiford, 1918": {
       "aliases": [
         "Peter Sandiford, 1918",
@@ -253248,21 +253245,6 @@
       ],
       "title": ""
     },
-    "波施, 2007": {
-      "aliases": [
-        "波施, 2007",
-        "波施 (2007)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "波施, 2007"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/methods/mixed/Action Research.md"
-      ],
-      "title": ""
-    },
     "波普尔, 1978": {
       "aliases": [
         "波普尔, 1978",
@@ -254020,21 +254002,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cowen(Ed.)_2009_Springer/Argument_Rizvi_Lingard_2009_OECDEducationPolicy.md"
-      ],
-      "title": ""
-    },
-    "结合, 2012": {
-      "aliases": [
-        "结合, 2012",
-        "结合 (2012)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "结合, 2012"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/teacher-education/Teacher Beliefs.md"
       ],
       "title": ""
     },
