@@ -29896,3 +29896,257 @@ body .callout.callout.callout:is([data-callout="ref-table"], [data-callout="samp
   letter-spacing: 0.02em !important;
 }
 
+
+
+/* ════════════════════════════════════════════════════════════════════════════
+   18 · Editorial Hairline v4.1 补齐：contribution-map 升级 & principles 新建
+   对齐 v4.1 极简发丝线美学（短横眉标 + 衬线标题 + 1px 发丝线 + 01/02 轨道编号）
+   ════════════════════════════════════════════════════════════════════════════ */
+
+/* --- 18.1 contribution-map 升级为 v4.1 Editorial Hairline 双列发丝线卡片 --- */
+body .callout.callout.callout[data-callout="contribution-map"] {
+  --callout-color: 16, 148, 114;
+  --ac-accent: rgb(var(--callout-color));
+  --ac-ink: color-mix(in srgb, rgb(var(--callout-color)) 76%, var(--text-normal));
+  --ac-edge: color-mix(in srgb, rgb(var(--callout-color)) 24%, var(--background-modifier-border));
+  --ac-hair: color-mix(in srgb, var(--text-normal) 10%, transparent);
+  --ac-paper: color-mix(in srgb, rgb(var(--callout-color)) 3.5%, var(--background-primary));
+  background: var(--ac-paper) !important;
+  background-image: none !important;
+  border: 1px solid var(--ac-edge) !important;
+  border-radius: 10px !important;
+  padding: 1.15rem 1.35rem !important;
+  box-shadow: none !important;
+}
+body .callout.callout.callout[data-callout="contribution-map"]::before,
+body .callout.callout.callout[data-callout="contribution-map"]::after { display: none !important; }
+body .callout.callout.callout[data-callout="contribution-map"] > .callout-title {
+  padding: 0 0 .65rem !important;
+  margin: 0 0 .85rem !important;
+  background: none !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--ac-hair) !important;
+  box-shadow: none !important;
+  align-items: flex-start !important;
+}
+body .callout.callout.callout[data-callout="contribution-map"] > .callout-title .callout-icon { display: none !important; }
+body .callout.callout.callout[data-callout="contribution-map"] > .callout-title .callout-title-inner {
+  font-family: var(--ac-serif) !important;
+  font-size: 1.1em !important;
+  font-weight: 500 !important;
+  line-height: 1.45 !important;
+  color: var(--text-normal) !important;
+  letter-spacing: 0 !important;
+}
+body .callout.callout.callout[data-callout="contribution-map"] > .callout-title .callout-title-inner::before {
+  content: "CONTRIBUTIONS" !important;
+  display: block !important;
+  width: max-content !important;
+  margin: 0 0 .35rem !important;
+  padding: 0 0 0 20px !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  background: linear-gradient(var(--ac-accent), var(--ac-accent)) left center / 12px 2px no-repeat !important;
+  color: var(--ac-ink) !important;
+  font-family: var(--ac-sans) !important;
+  font-size: .62em !important;
+  font-weight: 650 !important;
+  letter-spacing: .14em !important;
+  line-height: 1.5 !important;
+  text-transform: uppercase !important;
+  animation: none !important;
+}
+body .callout.callout.callout[data-callout="contribution-map"] > .callout-content {
+  padding: 0 !important;
+  background: none !important;
+}
+body .callout.callout.callout[data-callout="contribution-map"] > .callout-content > :is(ul, ol) {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: .65rem !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  list-style: none !important;
+}
+@media (max-width: 560px) {
+  body .callout.callout.callout[data-callout="contribution-map"] > .callout-content > :is(ul, ol) {
+    grid-template-columns: 1fr !important;
+  }
+}
+body .callout.callout.callout[data-callout="contribution-map"] > .callout-content > :is(ul, ol) > li {
+  background: var(--background-primary) !important;
+  background-image: none !important;
+  border: 1px solid var(--ac-hair) !important;
+  border-radius: 8px !important;
+  padding: .75rem .9rem !important;
+  margin: 0 !important;
+  box-shadow: none !important;
+  font-size: .93em !important;
+  line-height: 1.65 !important;
+  transition: border-color 160ms ease !important;
+}
+body .callout.callout.callout[data-callout="contribution-map"] > .callout-content > :is(ul, ol) > li:last-child:nth-child(odd) {
+  grid-column: 1 / -1 !important;
+}
+body .callout.callout.callout[data-callout="contribution-map"] > .callout-content > :is(ul, ol) > li:hover {
+  border-color: var(--ac-edge) !important;
+  transform: none !important;
+  box-shadow: none !important;
+}
+body .callout.callout.callout[data-callout="contribution-map"] > .callout-content > :is(ul, ol) > li::before,
+body .callout.callout.callout[data-callout="contribution-map"] > .callout-content > :is(ul, ol) > li::after {
+  display: none !important;
+}
+body .callout.callout.callout[data-callout="contribution-map"] > .callout-content > :is(ul, ol) > li > strong:first-of-type {
+  display: block !important;
+  margin-bottom: .22rem !important;
+  color: var(--ac-ink) !important;
+  font-weight: 600 !important;
+  font-size: .96em !important;
+  background: none !important;
+  padding: 0 !important;
+}
+
+/* --- 18.2 新建 principles：v4.1 Editorial Hairline 分组轨道原则清单 --- */
+body .callout.callout.callout[data-callout="principles"] {
+  --callout-color: 42, 130, 120;
+  --ac-accent: rgb(var(--callout-color));
+  --ac-ink: color-mix(in srgb, rgb(var(--callout-color)) 76%, var(--text-normal));
+  --ac-edge: color-mix(in srgb, rgb(var(--callout-color)) 26%, var(--background-modifier-border));
+  --ac-hair: color-mix(in srgb, var(--text-normal) 10%, transparent);
+  --ac-paper: color-mix(in srgb, rgb(var(--callout-color)) 3%, var(--background-primary));
+  background: var(--ac-paper) !important;
+  background-image: none !important;
+  border: 1px solid var(--ac-edge) !important;
+  border-radius: 10px !important;
+  padding: 1.15rem 1.35rem !important;
+  box-shadow: none !important;
+}
+body .callout.callout.callout[data-callout="principles"]::before,
+body .callout.callout.callout[data-callout="principles"]::after { display: none !important; }
+body .callout.callout.callout[data-callout="principles"] > .callout-title {
+  padding: 0 0 .65rem !important;
+  margin: 0 0 .9rem !important;
+  background: none !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--ac-hair) !important;
+  box-shadow: none !important;
+  align-items: flex-start !important;
+}
+body .callout.callout.callout[data-callout="principles"] > .callout-title .callout-icon { display: none !important; }
+body .callout.callout.callout[data-callout="principles"] > .callout-title .callout-title-inner {
+  font-family: var(--ac-serif) !important;
+  font-size: 1.1em !important;
+  font-weight: 500 !important;
+  line-height: 1.45 !important;
+  color: var(--text-normal) !important;
+  letter-spacing: 0 !important;
+}
+body .callout.callout.callout[data-callout="principles"] > .callout-title .callout-title-inner::before {
+  content: "PRINCIPLES" !important;
+  display: block !important;
+  width: max-content !important;
+  margin: 0 0 .35rem !important;
+  padding: 0 0 0 20px !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  background: linear-gradient(var(--ac-accent), var(--ac-accent)) left center / 12px 2px no-repeat !important;
+  color: var(--ac-ink) !important;
+  font-family: var(--ac-sans) !important;
+  font-size: .62em !important;
+  font-weight: 650 !important;
+  letter-spacing: .14em !important;
+  line-height: 1.5 !important;
+  text-transform: uppercase !important;
+  animation: none !important;
+}
+body .callout.callout.callout[data-callout="principles"] > .callout-content {
+  padding: 0 !important;
+  background: none !important;
+}
+body .callout.callout.callout[data-callout="principles"] > .callout-content > :is(ul, ol) {
+  counter-reset: ac-princ !important;
+  list-style: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  position: relative !important;
+}
+body .callout.callout.callout[data-callout="principles"] > .callout-content > :is(ul, ol) > li {
+  counter-increment: ac-princ !important;
+  position: relative !important;
+  padding: 0 0 1.05rem 2.75rem !important;
+  margin: 0 !important;
+  background: none !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  font-size: .95em !important;
+  line-height: 1.72 !important;
+}
+body .callout.callout.callout[data-callout="principles"] > .callout-content > :is(ul, ol) > li:last-child {
+  padding-bottom: 0 !important;
+}
+body .callout.callout.callout[data-callout="principles"] > .callout-content > :is(ul, ol) > li::before {
+  content: counter(ac-princ, decimal-leading-zero) !important;
+  position: absolute !important;
+  left: 0 !important;
+  top: .08rem !important;
+  width: 1.85rem !important;
+  height: 1.85rem !important;
+  border-radius: 6px !important;
+  background: color-mix(in srgb, rgb(var(--callout-color)) 75%, var(--background-primary)) !important;
+  color: #fff !important;
+  font-family: var(--ac-mono) !important;
+  font-size: .74rem !important;
+  font-weight: 650 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  box-shadow: none !important;
+  border: 0 !important;
+}
+body .callout.callout.callout[data-callout="principles"] > .callout-content > :is(ul, ol) > li:not(:last-child)::after {
+  content: "" !important;
+  position: absolute !important;
+  left: .91rem !important;
+  top: 2.2rem !important;
+  bottom: .25rem !important;
+  width: 1px !important;
+  background: var(--ac-edge) !important;
+}
+body .callout.callout.callout[data-callout="principles"] > .callout-content > :is(ul, ol) > li > :is(strong, p > strong):first-of-type {
+  display: block !important;
+  color: var(--text-normal) !important;
+  font-weight: 600 !important;
+  font-size: 1em !important;
+  margin-bottom: .35rem !important;
+}
+body .callout.callout.callout[data-callout="principles"] > .callout-content > :is(ul, ol) > li > :is(ul, ol) {
+  list-style: none !important;
+  margin: .2rem 0 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+}
+body .callout.callout.callout[data-callout="principles"] > .callout-content > :is(ul, ol) > li > :is(ul, ol) > li {
+  padding: .48rem 0 !important;
+  margin: 0 !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--ac-hair) !important;
+  background: none !important;
+  font-size: .95em !important;
+  line-height: 1.72 !important;
+}
+body .callout.callout.callout[data-callout="principles"] > .callout-content > :is(ul, ol) > li > :is(ul, ol) > li:last-child {
+  border-bottom: 0 !important;
+  padding-bottom: .1rem !important;
+}
+body .callout.callout.callout[data-callout="principles"] > .callout-content > :is(ul, ol) > li > :is(ul, ol) > li::before,
+body .callout.callout.callout[data-callout="principles"] > .callout-content > :is(ul, ol) > li > :is(ul, ol) > li::after {
+  display: none !important;
+}
+body .callout.callout.callout[data-callout="principles"] > .callout-content > :is(ul, ol) > li > :is(ul, ol) > li > strong:first-of-type {
+  color: var(--text-normal) !important;
+  font-weight: 600 !important;
+  margin-right: .35rem !important;
+}
