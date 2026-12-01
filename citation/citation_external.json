@@ -3918,8 +3918,6 @@
     "Buckner & Abdelaziz (2023)": "Buckner & Abdelaziz, 2023",
     "Buckner & Abdelaziz, 2023": "Buckner & Abdelaziz, 2023",
     "Budd (2020)": "Budd, 2020",
-    "Budd L. Hall (1996)": "Budd L. Hall, 1996",
-    "Budd L. Hall, 1996": "Budd L. Hall, 1996",
     "Budd, 2020": "Budd, 2020",
     "Budde (2008)": "Budde, 2008",
     "Budde, 2008": "Budde, 2008",
@@ -14115,13 +14113,10 @@
     "Keith & Frese, 2008": "Keith & Frese, 2008",
     "Keith Johnstone (1979)": "Keith Johnstone, 1979",
     "Keith Johnstone, 1979": "Keith Johnstone, 1979",
-    "Keith Morrison (1995)": "Keith Morrison, 1995",
     "Keith Morrison (2001)": "Keith Morrison, 2001",
     "Keith Morrison (2002)": "Keith Morrison, 2002",
     "Keith Morrison (2008)": "Keith Morrison, 2008",
     "Keith Morrison (2009)": "Keith Morrison, 2009",
-    "Keith Morrison, 1995": "Keith Morrison, 1995",
-    "Keith Morrison, 1995a": "Keith Morrison, 1995",
     "Keith Morrison, 2001": "Keith Morrison, 2001",
     "Keith Morrison, 2002": "Keith Morrison, 2002",
     "Keith Morrison, 2002a": "Keith Morrison, 2002",
@@ -20932,8 +20927,6 @@
     "Peter Lang, 2011": "Peter Lang, 2011",
     "Peter M. Haas (1992)": "Peter M. Haas, 1992",
     "Peter M. Haas, 1992": "Peter M. Haas, 1992",
-    "Peter Newby (2010)": "Peter Newby, 2010",
-    "Peter Newby, 2010": "Peter Newby, 2010",
     "Peter Ninnes & Greg Burnett (2003)": "Peter Ninnes & Greg Burnett, 2003",
     "Peter Ninnes & Greg Burnett, 2003": "Peter Ninnes & Greg Burnett, 2003",
     "Peter Perdue (2015)": "Peter Perdue, 2015",
@@ -59649,21 +59642,6 @@
         "wiki/arguments/journal-articles/Social Sciences/Argument_Phyo_2025_SocSci.md"
       ],
       "title": "Wealth-Based Inequalities in Higher Education Attendance: A Global Snapshot"
-    },
-    "Budd L. Hall, 1996": {
-      "aliases": [
-        "Budd L. Hall, 1996",
-        "Budd L. Hall (1996)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Budd L. Hall, 1996"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/research-methodology/Reflexivity.md"
-      ],
-      "title": ""
     },
     "Budd, 2020": {
       "aliases": [
@@ -134303,21 +134281,6 @@
       ],
       "title": ""
     },
-    "Keith Morrison, 1995": {
-      "aliases": [
-        "Keith Morrison, 1995",
-        "Keith Morrison (1995)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Keith Morrison, 1995a"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/research-methodology/Reflexivity.md"
-      ],
-      "title": ""
-    },
     "Keith Morrison, 2001": {
       "aliases": [
         "Keith Morrison, 2001",
@@ -168314,6 +168277,7 @@
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch19.md",
         "wiki/concepts/educational-philosophy/Ideal Speech Situation.md",
         "wiki/concepts/educational-technology/Virtual World.md",
+        "wiki/concepts/research-methodology/Reflexivity.md",
         "wiki/methods/qualitative/Emancipatory Action Research.md",
         "wiki/theories/educational-philosophy/Critical Theory.md"
       ],
@@ -183990,21 +183954,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/political-economy-geopolitics/Epistemic Community.md"
-      ],
-      "title": ""
-    },
-    "Peter Newby, 2010": {
-      "aliases": [
-        "Peter Newby, 2010",
-        "Peter Newby (2010)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Peter Newby, 2010"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/research-methodology/Reflexivity.md"
       ],
       "title": ""
     },

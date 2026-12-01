@@ -48,15 +48,15 @@ related_methods:
 confidence: high
 status: draft
 created: 2026-09-09
-updated: 2026-11-15
+updated: 2026-12-01
 ---
 
 ---
 
 > [!def] Typification
-> **类型化（Typification）**，是由[[Phenomenology\|现象学]]社会学家[[Alfred Schutz\|阿尔弗雷德·舒茨]]（[[Alfred Schutz]]）系统奠立的核心认知与社会互动机制（[[Argument_Cohen_Manion_Morrison_2011_Routledge\|Cohen et al., 2011]], Ch. 1, p. 19）。舒茨指出，人类理解他人行为并是依赖于一套类似于[[Max Weber\|马克斯·韦伯]]“理想类型（ideal types）”的常识性[[Concept Mapping\|概念图]]式，有别于直接透视他人不可直接通达的意识流。这些概念图式源自行动者的日常生活经验、传记情境（biographical locations）以及代代传承的社会手头知识库（stock of knowledge at hand）。行动者正是通过类型化来对纷繁复杂的日常生活世界进行分类、赋义与秩序化重组，从而能够在不同的“多重实在（multiple realities）”之间自如穿梭并遵循各领域的互动游戏规则。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01\|(Cohen et al., 2011, Ch. 1, p. 19)]]
+> **类型化（Typification）** 是由[[Phenomenology|现象学]]社会学家[[Alfred Schutz|阿尔弗雷德·舒茨]]（Alfred Schutz）系统提出的核心认知与社会互动机制。舒茨指出，行动者无法直接透视他人意识流，理解他人行为依赖于一套类似于[[Max Weber|马克斯·韦伯]]理想类型（ideal types）的常识性[[Concept Mapping|概念图]]式。这些图式源自日常生活经验、传记情境（biographical locations）与社会手头知识库（stock of knowledge at hand）；行动者借此对日常生活世界进行分类、赋义与秩序化重组，从而在多重实在（multiple realities）之间自如穿梭并遵循各领域的互动规则。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01|(Cohen et al., 2011, Ch. 1, p. 19)]]
 
-> [!concept-lens] 概念透镜
+> [!concept-lens|notitle] 概念透镜
 > - **含义** 指向行动者在社会交往中将独特的个别经验归入匿名化、一般化的常识范畴的心智与符号过程。
 > - **用途** 帮助教育研究者揭示课堂微观互动中师生如何相互分类（如教师构建“理想学生”标签），以及[[Qualitative Research\|质性研究]]者如何从一阶常识[[Construct\|构念]]提炼二阶科学理论模型。
 > - **边界** 必须警惕类型化僵化演变为排他性的刻板印象（stereotyping）与自证预言，不能代替对行动者独特鲜活主观经验的微观[[Rich and Thick Description\|深描]]。
@@ -118,7 +118,7 @@ updated: 2026-11-15
 > **情境多元性与多重实在维度** 探讨行动者在不同社会领域中的适应能力。类型化图式赋予行动者自如切换规则的能力。
 
 > [!claim] Burrell & Morgan
-> **传记情境与多重实在导航判定** 行动者借以类型化他人行为的日常知识储备因情境与个人传记脉络而异；社会行动者生活在多重实在共存的世界中，正是凭借差[[Alienation|异化]]的类型化图式，行动者才能在不同世界之间从容穿梭，并严格遵守每个实在各自的独特游戏规则。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01\|(Burrell & Morgan, 1979 via Cohen et al., 2011, Ch. 1, p. 19)]]
+> **传记情境与多重实在导航判定** 行动者借以类型化他人行为的日常知识储备因情境与个人传记脉络而异；社会行动者生活在多重实在共存的世界中，正是凭借差异化的类型化图式，行动者才能在不同世界之间从容穿梭，并遵守每个实在各自的独特游戏规则。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01|(Burrell & Morgan, 1979 via Cohen et al., 2011, Ch. 1, p. 19)]]
 
 ---
 
@@ -141,7 +141,7 @@ updated: 2026-11-15
 
 > [!dev-timeline] 概念演变
 > - **1900s–1920s — 韦伯理想类型发轫** [[Max Weber\|马克斯·韦伯]]（Max Weber）提出方法论上的“理想类型”，作为社会科学研究者单方面夸大特定特征以进行比较研究的概念工具。
-> - **1932 — 舒茨[[Phenomenology\|现象学]]社会学奠基** [[Alfred Schutz\|阿尔弗雷德·舒茨]]出版《社会世界的意义建构》，将韦伯的“理想类型”从纯粹方法论工具改造为普通行动者日常生活的普遍认知机制（类型化）。
+> - **1932 — 舒茨[[Phenomenology|现象学]]社会学确立** [[Alfred Schutz|阿尔弗雷德·舒茨]]出版《社会世界的意义建构》，将韦伯的理想类型从纯粹方法论工具改造为普通行动者日常生活的普遍认知机制（类型化）。
 > - **1966 — 知识社会学集大成** 伯格与卢克曼（Berger & Luckmann）出版《现实的社会构建》，将类型化确立为制度化与客观社会实在再生产的核心枢纽。
 > - **1970s 至今 — 教育社会学标签理论深化** 凯迪（Nell Keddie）、哈格里夫斯（[[David Hargreaves]]）等将类型化全面运用于[[Lesson Study\|课堂研究]]，揭示教师“理想学生”类型化如何隐秘催生教育不平等。
 
@@ -167,18 +167,18 @@ updated: 2026-11-15
 
 ---
 
-> [!evidence-grid-a] 相关研究索引
-> - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01\|Cohen et al. (2011, Ch. 1, p. 19)]] — 阐述舒茨[[Phenomenology\|现象学]]社会学中的类型化、理想类型与传记情境；全书另述课堂标签建构、[[Qualitative Interview\|质性访谈]]编码与[[Ethnography\|民族志]]中的常识解释。
+> [!entry-map] 条目关联
+>
+> | 条目 | 类型 | 关系 |
+> |:-----|:-----|:-----|
+> | [[Interpretive Paradigm]] | 概念 | 将类型化视作理解行动者主观生活世界与互动意义生成的关键认识论工具。 |
+> | [[Indexicality]] | 概念 | 与类型化构成互动互补，行动者依靠类型化克服索引性的情境碎片化。 |
+> | [[Reflexivity]] | 概念 | 行动者通过反思性回顾意识流中的经验，提炼并修正手头类型化图式。 |
+> | [[Epoché]] | 概念 | 现象学悬置要求研究者暂时括弧化既有类型化图式，以直面未被歪曲的现象本身。 |
+> | [[Phenomenology]] | 理论 | 类型化所属的哲学母体，揭示生活世界常识建构机制。 |
+> | [[Alfred Schutz]] | 人物 | 现象学社会学代表学者，系统提出类型化与社会手头知识库概念。 |
 
 ---
 
-> [!entry-map] 领域应用
->
-> | 条目 | 类型 | 关联与贡献 |
-> |:-----|:-----|:-----|
-> | [[Alfred Schutz\|阿尔弗雷德·舒茨]] | 人物 | 现代[[Phenomenology\|现象学]]社会学泰斗，类型化概念的理论奠基者。 |
-> | [[Interpretive Paradigm\|诠释范式]] | 概念 | 将类型化视作理解行动者主观生活世界与互动意义生成的关键[[Epistemology\|认识论]]工具。 |
-> | [[Phenomenology\|现象学]] | 理论 | 类型化所属的哲学母体，致力于揭示先验意识与生活世界常识建构机制。 |
-> | [[Indexicality\|索引性]] | 概念 | 与类型化构成互动互补：行动者依靠类型化克服索引性的情境碎片化。 |
-> | [[Reflexivity\|反思性]] | 概念 | 行动者通过反思性回顾意识流中的经验，从而提炼并修正其手头类型化图式。 |
-> | [[Epoché\|悬置]] | 概念 | 现象学悬置要求研究者暂时括弧化自身的既有类型化图式，以直面未被歪曲的现象本身。 |
+> [!evidence-grid-a|notitle] 相关研究索引
+> - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01|Cohen et al. (2011)]] — 阐述舒茨现象学社会学中的类型化、理想类型与传记情境，并说明二阶科学构念须忠实于行动者一阶常识图式（Ch. 1, pp. 19–20）。
