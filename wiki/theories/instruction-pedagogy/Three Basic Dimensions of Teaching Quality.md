@@ -75,7 +75,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-24
-updated: 2026-11-25
+updated: 2026-12-02
 ---
 
 > [!theory-position] 理论定位
@@ -98,7 +98,7 @@ updated: 2026-11-25
 > [!dev-timeline] 理论版本与贡献
 > - **2001 — 框架提出** 克利梅团队结合 TIMSS 德国录像研究提出课堂教学质量三大基础维度，确立区分表层结构与深层结构的分析[[Paradigm|范式]]。
 > - **2006 — 胜任力模型整合** 鲍默特与孔特尔将三大基准维度纳入教师专业胜任力模型，论证学科教学知识通过三大深层维度中介影响学生学业成长。
-> - **2014 — 二阶综合验证** [[Olaf Köller|奥拉夫·科勒]]（[[Olaf Köller]]）结合[[John Hattie|哈蒂]][[Meta-meta-analysis|二阶元分析]]数据，系统论证三大维度涵盖的深层教学[[Variable|变量]]（反馈 $d=0.73$、[[Student-Teacher Relationship|师生关系]] $d=0.72$、[[Metacognition|元认知]]策略 $d=0.69$、班级管理 $d=0.52$）均具实质促学效应。[[Argument_Koller_2014_WhatWorks|(Köller, 2014, pp. 31–35)]]
+> - **2014 — 二阶综合验证** [[Olaf Köller|奥拉夫·科勒]]（[[Olaf Köller]]）结合[[John Hattie|哈蒂]][[Meta-meta-analysis|二阶元分析]]数据，系统论证三大维度涵盖的深层教学[[Variable|变量]]（反馈 $d=0.73$、[[Student-Teacher Relationship|师生关系]] $d=0.72$、[[Metacognition|元认知]]策略 $d=0.69$、班级管理 $d=0.52$）均具实质促学效应。[[Argument_Koller_2014_WhatWorks|(Köller, 2014, pp. 31–35)]] 同年，[[Hilbert Meyer|希尔伯特·迈耶]]（[[Argument_Meyer_2014_InterpretingData|Meyer, 2014, pp. 120, 124–126]]）在肯定 COACTIV 三大维度获哈蒂研究印证的同时指出该结论部分源于其高度抽象的概括力，并独立将哈蒂 150 项变量重排为表层结构与高推论深层结构，印证高推论深层因素（如教师可信度、形成性评价、课堂讨论、教师清晰度）呈现显著高于表层组织特征的效应量（与 Seidel & Shavelson, 2007 一致）。
 > - **2018 — [[Domain Specificity|学科特异性]]反思** 普雷托里乌斯等学者（Praetorius et al., 2018）对三大维度展开[[Systematic Review|系统综述]]，厘清其在不同学科中的[[Operationalization|操作化]]边界，引发对通用教学质量与学科特异性教学质量关系的深入讨论。
 
 ---
@@ -182,3 +182,4 @@ updated: 2026-11-25
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Koller_2014_WhatWorks|Köller (2014)]] — 运用三大基准维度系统整合哈蒂二阶[[Meta-analysis|元分析]]的核心变量，论证深层教学过程对学业增益的决定性作用（pp. 28, 35）。
+> - [[Argument_Meyer_2014_InterpretingData|Meyer (2014, pp. 120, 124–126)]] — 评述 COACTIV 三大基准维度与哈蒂数据的高抽象契合度，并将哈蒂变量按表层组织特征与高推论深层教学特征重新归类对比。

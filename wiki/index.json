@@ -13199,7 +13199,10 @@
     "type": "concept",
     "path": "wiki/concepts/instruction-pedagogy/Multi-Grade Classes.md",
     "aliases": [
-      "复式班级"
+      "复式班级",
+      "混龄班级",
+      "跨年级教学",
+      "jahrgangsgemischter Unterricht"
     ]
   },
   {
@@ -13864,6 +13867,19 @@
       "思考配对分享",
       "思考-配对-分享",
       "Think Pair Share"
+    ]
+  },
+  {
+    "title": "Three Basic Forms of Instruction",
+    "type": "concept",
+    "path": "wiki/concepts/instruction-pedagogy/Three Basic Forms of Instruction.md",
+    "aliases": [
+      "教学三种基本形式",
+      "三种教学基本形式",
+      "Grundformen des Unterrichts",
+      "三分均等原则",
+      "Drittelparität",
+      "混合林隐喻"
     ]
   },
   {
@@ -57208,6 +57224,11 @@
     "title": "Argument_Kremers_2014_CooperativeLearning",
     "type": "argument",
     "path": "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Kremers_2014_CooperativeLearning.md"
+  },
+  {
+    "title": "Argument_Meyer_2014_InterpretingData",
+    "type": "argument",
+    "path": "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Meyer_2014_InterpretingData.md"
   },
   {
     "title": "Argument_Reiss_Bernhard_2014_MathematicsEducation",

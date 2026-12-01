@@ -71,7 +71,7 @@ related_arguments:
 confidence: medium
 status: active
 created: '2026-05-06'
-updated: 2026-11-25
+updated: 2026-12-02
 ---
 
 ---
@@ -165,13 +165,16 @@ updated: 2026-11-25
 > [!claim] [[Hans-Joachim von Olberg|von Olberg, H.-J.]]
 > **一般教学论的四层知识整合与循证教学论的方面局限** 汉斯-约阿希姆·冯·奥尔贝格（[[Hans-Joachim von Olberg]]）将教学论界定为研究“教的条件下的学习”的多层级知识形态。对照弗里德里希·W. 克朗（Friedrich W. Kron）2008 年的教学论五级范围谱系，以[[John Hattie|约翰·哈蒂]]（John Hattie）、罗伯特·J. 马扎诺（[[Robert Marzano|Robert J. Marzano]]）与[[Geoff Petty|杰夫·佩蒂]]（Geoff Petty）为代表的[[Evidence-Based Teaching|循证教学]]仅对应“学习过程调控理论”与“心理教学理论应用”两个较窄层级，且在目标论证、学校制度情境及课程内容关联上存在结构缺口，因此只构成一种单向度的方面教学论（Aspekt-Didaktik）。健全的专业教学要求教师在职业成长中将日常知识（Alltagswissen）、职业规则知识（Berufswissen）与系统科学知识（Wissenschaftliches Wissen）整合为专业知识（Professionswissen）。[[Argument_VonOlberg_2014_GeneralDidactics|(von Olberg, 2014, pp. 51, 61–65)]]
 
+> [!claim] [[Hilbert Meyer|Meyer, H.]]
+> **以教育理论论证脉络与反思性实践重塑实证数据的教学论归属** 希尔伯特·迈耶（[[Hilbert Meyer]]）指出，哈蒂作为“收集者”汇总了 150 余项教学变量却缺少教育理论（bildungstheoretisch）上层建构，无法从实证测得的现状（Sein）直接推导出规范性的教学应然（Sollen）。要将实证发现转化为课堂行动，必须引入德语一般教学论作为“反思性实践”（Westbury et al., 2000）的传统资源，包括借助[[Wolfgang Klafki|克拉夫基]] 1959 年的教学分析（Didaktische Analyse）追问内容结构、范例意义与当下及未来关切，并借鉴卡特曼（Ulrich Kattmann）团队的教育重构模型（Modell der Didaktischen Rekonstruktion；Duit et al., 2012），通过受方法控制的建设性解释实现从实证分析向实践指引的转化。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, pp. 117–118, 121, 128)]]
+
 ---
 
 > [!contrast-table] 所有命题归纳
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
 > | **课程内容选择的教化正当性** | 关注知识选择的本体论深度与时代关切度，确立学科深度的正当性 | 批判原子化技能课程，指导跨学科现象本位设计 | 莉萨·维拉汉; 沃尔夫冈·克拉夫基; 埃瓦尔德·特哈特; 托马斯·奥斯特鲁普·罗默 |
-> | **教学判断与行动机制的分野** | 关注教师在规训/生成、内容/教化/规范之间的复杂[[Professional Judgment\|专业判断]] | 剖析数字化背景下的绩效主义、双向监控以及标准化教学评估 | 安德烈亚斯·格鲁施卡; 比尔吉特·沙法尔; 莉莉-安·沃尔夫; 埃瓦尔德·特哈特; 斯特凡·霍普曼; 汉斯-约阿希姆·冯·奥尔贝格 |
+> | **教学判断与行动机制的分野** | 关注教师在规训/生成、内容/教化/规范之间的复杂[[Professional Judgment\|专业判断]] | 剖析数字化背景下的绩效主义、双向监控以及标准化教学评估 | 安德烈亚斯·格鲁施卡; 比尔吉特·沙法尔; 莉莉-安·沃尔夫; 埃瓦尔德·特哈特; 斯特凡·霍普曼; 汉斯-约阿希姆·冯·奥尔贝格; 希尔伯特·迈耶 |
 
 ---
 
@@ -187,6 +190,7 @@ updated: 2026-11-25
 > - **2007年 — 霍普曼提炼克制型教学共同核心** 霍普曼系统考掘欧陆教学论的共同基石为克制型教学，从内容与意义差异及教与学自主性视阈，批判能力本位测试对教学法自由与教化追求的制度瓦解。[[Argument_Hopmann_2007_EERJ|(Hopmann, 2007, pp. 109, 118–121)]]
 > - **2014年 — 德语区学科教学论对话与“圣杯神话”去魅** 特哈特主持编撰《讨论中的哈蒂研究》（[[Argument_Terhart_2014_HolyGrail|Terhart, 2014]]），厘清建构主义属于认知理论而非放任教学模式，从过程-结果范式的[[Streetlight Effect|路灯效应]]批判标准化测验对道德判断、审美陶冶与文化反思等教学论核心维度的遮蔽，将巨型综合定性为启发教学反思的经验矿藏。
 > - **2014年 — 循证教学的“方面教学论”定性与知识层级批判** 冯·奥尔贝格（[[Argument_VonOlberg_2014_GeneralDidactics|von Olberg, 2014]]）将英美[[Evidence-Based Teaching|循证教学]]纳入跨大西洋教学论对话史，指出其虽对应克朗五级分类中的学习过程调控层级，但因缺少目标论证、学校理论与课程内容关联而难以成为完整的一般教学论，并提出四层教学知识整合框架。
+> - **2014年 — 一般教学论论证脉络、教育重构与个人教学论整合** [[Hilbert Meyer|希尔伯特·迈耶]]（[[Argument_Meyer_2014_InterpretingData|Meyer, 2014]]）强调[[Visible Learning|可见的学习]]缺少内容结构化、民主教育与师生关系理论阐明，主张引入“作为反思性实践的教学论”（Westbury et al., 2000）、克拉夫基教学分析与教育重构模型（Duit et al., 2012）建设性转译实证发现，并在师资专业化中经由发展任务（Hericks, 2006）培育“个人教学论”。
 > - **2014年 — 芬兰跨学科课程改革的理论整合** 教学论传统的时代危机意识与[[Phenomenon-Based Learning|现象本位学习]]取向融合，成为芬兰核心课程政策的哲学底色。[[Argument_Schaffar_2024_CogentEdu|Schaffar & Wolff, 2024, p. 7]]
 
 ---
@@ -221,6 +225,7 @@ updated: 2026-11-25
 > | [[Restrained Teaching]] | 概念 | 德语及北欧欧陆教学论传统的共同核心，主张教学通过最小必要介入为教化生成敞开空间。 |
 > | [[Visible Learning]] | 概念 | 英美效能主义代表模型，因抽空学科实质内容与教学三角形而成为当代教学论的批判靶标。 |
 > | [[Hans-Joachim von Olberg]] | 人物 | 德国教学论学者，提出教学知识四层整合模型并系统评判循证教学的一般教学论地位。 |
+> | [[Hilbert Meyer]] | 人物 | 德国一般教学论学者，主张以教学分析与教育重构模型填补实证教学汇总的规范与内容缺口。 |
 
 ---
 
@@ -231,6 +236,7 @@ updated: 2026-11-25
 > - [[Argument_Terhart_2011_JCS|Terhart (2011)]] — 从欧陆教学论与教化传统批判可见学习抽空学科实质内容与课程合法化反思的形式主义局限。
 > - [[Argument_Terhart_2014_HolyGrail|Terhart (2014)]] — 编撰德语学界对话专著，从教学论视阈厘清认知建构与积极教学干预的内在兼容性，指出过程-结果范式“路灯效应”对非认知育人维度的排斥，破除终极圣杯神话。
 > - [[Argument_VonOlberg_2014_GeneralDidactics|von Olberg (2014)]] — 从一般教学论四层知识整合与克朗范围分类出发，将哈蒂及英美循证教学定性为缺少目标、制度与课程维度的方面教学论。
+> - [[Argument_Meyer_2014_InterpretingData|Meyer (2014)]] — 主张借由克拉夫基教学分析与教育重构模型搭建一般教学论论证脉络，以建设性解释取代从实证均值直接推导规范指令（pp. 117–133）。
 > - [[Argument_Rømer_2018_EPT|Rømer (2018)]] — 从教学论与教化传统批判可见学习放逐教学论[[Central Phenomenon|核心范畴]]、以简陋评价图式瓦解三元教学三角形的理论危机。
 > - [[Argument_Hopmann_2007_EERJ|Hopmann (2007)]] — 考掘教学论历史演进，确立克制型教学为教学论诸学派共同基础，并反思标准化能力测评对教学法自由的挤压。
 

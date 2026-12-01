@@ -91,7 +91,7 @@ related_instruments:
 confidence: high
 status: active
 created: 2026-05-05
-updated: 2026-11-25
+updated: 2026-12-02
 ---
 
 ---
@@ -183,7 +183,7 @@ updated: 2026-11-25
 > - **1992–2009 年 — [[Meta-analysis|元分析]]综合的低[[Effect Size|效应量]]量化定性** [[John Hattie|约翰·哈蒂]]（John Hattie, 1992, 2008）综合 134 项元分析指出，个别化教学平均效应量仅为 $d = 0.14$，在 138 项干预中居于垫底梯队，从而在循证政策界确立了“个别化教学投入大而收效微”的主流定调。[[Argument_Higgins_2016_ROE|(Higgins, 2016, p. 42)]]
 > - **2006 — [[Peer-Learning Activities|欧盟同伴学习活动]]与芬兰个别化教学处方化** [[EU|欧盟]]委员会通过“[[Open Method of Coordination|开放协调法]]”组织各成员国教育专家前往芬兰考察，将芬兰综合学校面向特殊需求与学业落后学生的早期个别化教学经验，提炼为跨国流通的优质均衡政策处方（[[Argument_Grek_2009_JEdPolicy|Grek, 2009, p. 33]]）。
 > - **2009 年 — 新西兰[[Critical Pedagogy|批判教育学]]者揭示情境与[[Variable|变量]]交互机制** [[Ivan Snook|斯努克]]等学者（[[Argument_Snook_2009_NZJES|Snook et al., 2009]]）批判哈蒂割裂变量的做法，基于奥克兰 [[Picking Up the Pace|PACE 项目]]指出个别化教学与[[Class Size|班额]]、教师专业培训深度交织，不能被简单单变量统计所否定。[[Argument_Snook_2009_NZJES|(Snook et al., 2009, pp. 102–103)]]
-> - **2015 年至今 — 北欧教学差异化反思与结构化回归** 丹麦与瑞典学者（[[Argument_Laursen_2015_Paideia|Laursen, 2015]]; Håkansson, 2015）深入解构“自由个别化”造成的[[Teacher Support for Students|教师支持]]退场与学生迷失，倡导将个别化重新锚定于[[Structured Teaching|结构化教学]]与共同学习社群之中。
+> - **2015 年至今 — 北欧教学差异化反思与结构化回归** 丹麦与瑞典学者（[[Argument_Laursen_2015_Paideia|Laursen, 2015]]; Håkansson, 2015）深入解构“自由个别化”造成的[[Teacher Support for Students|教师支持]]退场与学生迷失，倡导将个别化重新锚定于[[Structured Teaching|结构化教学]]与共同学习社群之中；在德语教学论界，[[Hilbert Meyer|希尔伯特·迈耶]]（[[Argument_Meyer_2014_InterpretingData|Meyer, 2014, p. 125]]）指出个别化教学在哈蒂表层分类中偏低既源自英语世界与德语区术语界定差异，亦警示其极高的实施门槛，并援引比勒费尔德实验学校等改革校评估主张坚守[[Three Basic Forms of Instruction|教学三种基本形式]]三分均等。
 
 > [!debates] 学术争议
 >
@@ -248,6 +248,7 @@ updated: 2026-11-25
 > - [[Argument_Grek_2009_JEdPolicy|Grek (2009)]] — 政策社会学与跨国治理分析，剖析欧盟同伴学习活动如何将芬兰面向落后学生的早期个别化教学经验构造成兼顾卓越与公平的跨国通用政策处方。
 > - [[Argument_Terhart_2014_HolyGrail|Terhart (2014)]] — 评析可见学习德译本中个别化教学（$d = 0.20$）归入协助者角色的低效成因，论证缺乏教师积极认知介入的个别化难以自发促进深层概念理解。
 > - [[Argument_Brugelmann_2014_LocalPractice|Brügelmann (2014, pp. 38–41)]] — 结合案例剖析大样本元分析效应量的平均数陷阱，论证宏观统计证据无法否定微观异质课堂实施个别化教学的实践必要性，确立教师专业判断对个别化方案的裁量权。
+> - [[Argument_Meyer_2014_InterpretingData|Meyer (2014, pp. 125–127)]] — 指出哈蒂中个别化教学（$d = 0.22$）与德语界定差异及操作高难度，援引德国改革示范校评估论证其与直接、合作教学三分均等的可行性并拟定六项专属脚手架。
 
 > [!metax-divider]
 

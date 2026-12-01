@@ -72,7 +72,7 @@ related_facts:
 confidence: high
 status: stable
 created: 2026-06-25
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 ---
@@ -169,5 +169,6 @@ updated: 2026-12-01
 > - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18|Cohen et al. (2011, Ch. 18, pp. 344–361)]] — 全面梳理行动研究的定义谱系、三分类型学、多模型螺旋程序、双重报告标准及反身性控制方法。
 > - [[Argument_Peterson_1987_OpenCourt_Ch02|Peterson (1987, Ch. 2)]]；[[Argument_Peterson_1987_OpenCourt_Ch04|Ch. 4]] — [[International Schools Examination Syndicate|国际学校考试辛迪加]]将[[International Baccalaureate|国际文凭]]项目组织为长期行动研究，检验课程可行性。
 > - [[Argument_Bangs_2022_PerspectivesOnResearch|Bangs et al. (2022)]] — 记录匈牙利小学与大学科研团队平等协作改进斯坦福[[Complex Instruction Programme|复合教学计划]]的高质量行动研究范例。
+> - [[Argument_Meyer_2014_InterpretingData|Meyer (2014, pp. 129–130)]] — 将[[Herbert Altrichter|阿尔特里希特]]与波施（2007）的教师行动研究及奥尔登堡团队研究纳入“评估自身影响”专业化方案，强调在行动反思螺旋与大学“反思性结构场所”中检验教师个人教学理论。
 > - [[Argument_Gorard_2020_ROE|Gorard et al. (2020)]]；See et al. (2016) — 评估英格兰 9 所小学教师围绕课堂反馈开展的行动研究循环，揭示教师方法学素养不足对干预成效的制约。
 > - [[Argument_Edmondson_2005_EPAA|Edmondson (2005)]] — 从批判[[Pluralism|多元主义]]与[[Subgovernment Theory|次政府理论]]切入，批判国家量化循证政策对教师行动研究的排挤。

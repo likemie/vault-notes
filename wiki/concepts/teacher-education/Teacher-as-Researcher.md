@@ -62,7 +62,7 @@ related_facts: []
 confidence: high
 status: active
 created: 2026-07-19
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 ---
@@ -162,7 +162,7 @@ updated: 2026-12-01
 > - **1975 年 — 运动倡导发端** 斯滕豪斯（Lawrence Stenhouse）出版《课程研究与开发导论》，率先倡导“教师即研究者”，主张课程发展必须依靠教师的专业研究与自主试验[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18|(Stenhouse, 1975, cited in Cohen et al., 2011, Ch. 18, pp. 348–349)]]。
 > - **1980s — 认识论深化与身份重塑** 怀特海德（Jack Whitehead）提出个人反思四问与活态教育理论，诺夫克与蔡克纳（Noffke & Zeichner）系统提炼教师参与研究实现的七重专业身份重构[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18|(Cohen et al., 2011, Ch. 18, pp. 346, 348)]]。
 > - **1990s — 理论分化与制度反思** 埃利奥特（John Elliott）与[[Stephen Kemmis|斯蒂芬·凯米斯]]（Stephen Kemmis）分别从实践诠释学与批判理论维度展开辩论，探讨微观课堂反思与宏观社会结构变革的张力[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18|(Kemmis, 1997, p. 177; Cohen et al., 2011, Ch. 18, pp. 349–350)]]。
-> - **2000s 至今 — 复杂系统理论视阈与循证反思** 复杂性理论学者（[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01|Cohen et al., 2011, Ch. 1, p. 30]]）引入自组织与共生网络深化该理念；在证据本位教育兴起背景下，布吕格尔曼（[[Argument_Brugelmann_2014_LocalPractice|Brügelmann, 2014, pp. 44–47]]）将教师即研究者确立为检验宏观量化统计假说并平衡外部证据的实践基石。
+> - **2000s 至今 — 复杂系统理论视阈与循证反思** 复杂性理论学者（[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01|Cohen et al., 2011, Ch. 1, p. 30]]）引入自组织与共生网络深化该理念；在证据本位教育兴起背景下，布吕格尔曼（[[Argument_Brugelmann_2014_LocalPractice|Brügelmann, 2014, pp. 44–47]]）将教师即研究者确立为检验宏观量化统计假说并平衡外部证据的实践基石；[[Hilbert Meyer|希尔伯特·迈耶]]（[[Argument_Meyer_2014_InterpretingData|Meyer, 2014, pp. 129–130]]）结合奥尔登堡团队研究（Oldenburger Teamforschung；Fichten & Meyer, 2009）与奥地利[[Herbert Altrichter|阿尔特里希特]]、波施的教师[[Action Research|行动研究]]方案（Altrichter & Posch, 2007），将[[John Hattie|哈蒂]]“好教师是自身影响的评估者”的倡导转化为依托大学教师教育“反思性结构场所”（Feindt, 2007）开展的团队行动反思螺旋。
 
 ---
 
@@ -203,4 +203,5 @@ updated: 2026-12-01
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Brugelmann_2014_LocalPractice|Brügelmann (2014, pp. 44–47)]] — 从循证医学三联体（Sackett triad）与均值陷阱出发，将教师即研究者与累积性个案研究确立为检验大样本统计概率假说的实践试金石。
+> - [[Argument_Meyer_2014_InterpretingData|Meyer (2014, pp. 129–130)]] — 援引阿尔特里希特与波施的教师行动研究及奥尔登堡团队研究，论证教师须在行动反思螺旋中结合学理模型检验自身个人理论以评估教学影响。
 > - [[Argument_Cohen_Manion_Morrison_2011_Routledge|Cohen et al. (2011)]] — 在复杂性理论下阐释大学与一线的共生网络（[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01|Ch. 1, p. 30]]），并梳理教师即研究者的起源、实践者界定、专业重构与个体集体之争（[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18|Ch. 18, pp. 344–350, 358–359]]）。

@@ -3,13 +3,13 @@ title: Hilbert Meyer
 aliases:
   - Meyer, H.
   - 希尔伯特·迈耶
-summary: "德国教育学者和 Didaktik 研究者，好教学十项标准提出者，为教学质量研究和课堂观察提供系统参照。"
+summary: "德国一般教学论与有效教学研究者，奥尔登堡大学教授，好教学十项标准及教学三种基本形式三分均等原则的提出者，主张以一般教学论与教育理论框架审慎解读实证教学研究数据。"
 type: person
 cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 3
+person_related_count: 0
 person_related_level: 0
 person_related_stars: "☆"
 person_related_color: "#e5e7eb"
@@ -17,36 +17,88 @@ born: "1941"
 died: "2025"
 lifespan: "1941–2025"
 tags:
-- hilbert-meyer
-- effective-teaching
-- region/germany
-related_concepts:
-  - "[[Effective Teaching]]"
+  - hilbert-meyer
+  - effective-teaching
+  - theme/didactics
+  - region/germany
+related_concepts: []
 related_theories: []
-related_methods:
-  - "[[Research Synthesis]]"
+related_methods: []
+related_instruments: []
 related_persons: []
 related_facts: []
-related_arguments:
-  - "[[Argument_Laursen_2015_Paideia]]"
-confidence: low
-status: draft
+related_arguments: []
+confidence: medium
+status: active
 created: '2026-05-05'
-updated: 2026-10-22
+updated: 2026-12-02
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** Hilbert Meyer 是德语[[Effective Teaching\|有效教学]][[Research Synthesis|研究综合]]的重要作者，代表作 *Hvad er god undervisning?* 提出了一套"好教学"的十项质量标准。他的研究综合常与 Hattie、Helmke 的工作并列讨论，用来概括教师领导、照顾个别学生、清晰目标和学习导向课堂气氛等有效教学质量([[Argument_Laursen_2015_Paideia\|Laursen, 2015, pp.34–35]])。
+> - **身份位置** 德国一般教学论与[[Effective Teaching|有效教学]]学者，奥尔登堡大学（University of Oldenburg）教授，长期参与教师教育改革与奥尔登堡团队研究（Oldenburger Teamforschung）。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, pp. 117, 130)]]; [[Argument_Laursen_2015_Paideia|(Laursen, 2015, pp. 34–35)]]
+> - **核心角色** 在德语区一般[[Didaktik|教学论]]传统与国际实证[[Empirische Unterrichtsforschung|实证教学研究]]之间建立对话桥梁，反对将效应量数据简化为“关键只在教师”或传统讲授复辟的口号，主张从教学的整体结构与教育理论依据出发解读实证证据。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, pp. 117–118, 121)]]
+> - **代表贡献** 好教学十项质量标准（*Was ist guter Unterricht?*）、[[Three Basic Forms of Instruction|教学三种基本形式]]与三分均等（Drittelparität）构想、奥尔登堡团队研究与单阶段教师教育主张。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, pp. 125–131)]]; [[Argument_Laursen_2015_Paideia|(Laursen, 2015, pp. 34–36)]]
 
-> [!info] 核心思想
-> - Meyer 提出了一份包含十项[[Effective Teaching\|有效教学]]质量的清单。虽然 Laursen 没有逐项列出该清单，但他指出 Meyer and Hattie、Helmke 在核心方向上高度一致：三者都强调教师领导、照顾个别学生、清晰目标和学习导向的课堂气氛([[Argument_Laursen_2015_Paideia\|Laursen, 2015, p.35]])。
-> - Meyer 的综合比 Hattie 的核心要点更细致。Meyer and Helmke 的十项清单与 Hattie 的概括虽有细微差异，但相似性十分显著。
+---
 
-> [!success] 主要贡献
-> - [[Effective Teaching]] — Meyer 的[[Research Synthesis|研究综合]]是德语有效教学证据的重要来源之一；它与 Hattie、Helmke 共同支持一个判断：促进学生学习的关键不是某种固定教学方法，而是清晰目标、教师领导、良好氛围、适配学生前提和学生主动参与等基础质量([[Argument_Laursen_2015_Paideia\|Laursen, 2015, pp.35–36]])。
+> [!work-line] 主要著作
+> - **2005 — *Hvad er god undervisning?*（Gyldendal）** 德语有效教学研究综合著作的丹麦译本之一，提出“好教学”的十项质量标准，与[[John Hattie|约翰·哈蒂]]（John Hattie）、[[Andreas Helmke|安德烈亚斯·赫尔姆克]]（Andreas Helmke）的研究综合常被并列参照。[[Argument_Laursen_2015_Paideia|(Laursen, 2015, pp. 34–35, 40)]]
+> - **2007 — *Leitfaden Unterrichtsvorbereitung*（Berlin: Cornelsen Scriptor）** 围绕备课与教师关于“好教学的个人理论”（persönliche Theorie guten Unterrichts）展开论述，将其视作教师信念与专业感知的调控核心。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, p. 130)]]
+> - **2009 — *Forschendes Lernen in der Lehrerbildung – das Oldenburger Modell*（与 Wolfgang Fichten 合著）** 总结奥尔登堡大学持续 18 年的团队研究（Oldenburger Teamforschung）实践，探索师范生与在职教师合作研究日常教学问题。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, p. 130)]]
+> - **2012 — *Leitfaden für Lehrende in der Elementarpädagogik*（与 Catherine Walter-Laager 合著）** 将直接教学、合作教学与个别化教学界定为教学三种基本形式，并提出学校发展中追求三分均等（Drittelparität）的目标。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, p. 125)]]
+> - **2014 — *Auf den Unterricht kommt es an! Hatties Daten deuten lernen*** 在[[Ewald Terhart|埃瓦尔德·特哈特]]（Ewald Terhart）主编文集中系统回应德语区“哈蒂热”，主张重塑教学论正当性论证并将哈蒂数据重排为表层与深层结构。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, pp. 117–133)]]
 
-> [!abstract] 主要著作
-> - Meyer, H. (2005). *Hvad er god undervisning?* Gyldendal. — 德语[[Effective Teaching\|有效教学]]综合的丹麦译本之一，提出"好教学"的十项质量标准([[Argument_Laursen_2015_Paideia\|Laursen, 2015, pp.34–35, p.40]])。
+---
+
+> [!person-thesis] 主张一｜好教学取决于教师领导、清晰目标与学生参与等核心质量，而非单一固定教法
+> 迈耶基于研究综合提出包含十项质量标准的“好教学”框架，涵盖教师领导、照顾个别学生、清晰目标以及以学习为导向的课堂氛围等核心维度。迈耶与[[John Hattie|哈蒂]]、[[Andreas Helmke|赫尔姆克]]在总体方向上高度一致，并且迈耶的综合在课堂操作层面比哈蒂的核心要点更为细致，共同指向促学关键在于基础教学质量，有别于固守某一种单一教学方法。[[Argument_Laursen_2015_Paideia|(Laursen, 2015, pp. 34–36)]]
+>
+> > [!thesis-quote] 劳尔森（[[Argument_Laursen_2015_Paideia|Laursen, 2015]]）转述
+> > 迈耶（Meyer）、哈蒂（Hattie）与赫尔姆克（Helmke）虽有细微差异，但高度相似，均强调教师领导、照顾个别学生、清晰目标与学习导向的课堂氛围；促进学生学习的关键取决于这些基础质量，有别于某种固定教学方法。[[Argument_Laursen_2015_Paideia|(Laursen, 2015, pp. 35–36)]]
+> >
+> > *Meyer's synthesis aligns closely with Hattie and Helmke in emphasizing teacher leadership, attention to individual students, clear goals, and a learning-oriented classroom climate as decisive over any fixed teaching method.*
+
+> [!person-thesis] 主张二｜关键在于教学本身及其脚手架养护，且必须以一般教学论填补实证汇总的规范缺口
+> 面对德语区将《[[Visible Learning|可见的学习]]》简化的流行口号“关键在于教师”，迈耶强调核心判断应为“关键在于教学”（Auf den Unterricht kommt es an!），主张维持直接教学、合作教学与个别化教学的三分均等（混合林优于单一人工林），并为每种基本形式配置相应的学习脚手架（Lerngerüste）。同时，鉴于实证分析只能测量现有实态（Ist-Stand）而无法直接推导出教育应然目标与教学潜能，从数据走向教学行动必须依托以[[Wolfgang Klafki|沃尔夫冈·克拉夫基]]（Wolfgang Klafki）教学分析与教育重构模型为代表的教育理论论证框架。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, pp. 117–118, 121, 123–128)]]
+>
+> > [!thesis-quote] 《关键在教学，学习解释哈蒂的数据》（2014）
+> > 德国流行的“关键在于教师”公式远远不够：关键在于教学！……任何想要从哈蒂数据中得出结论的人，都必须构建自己的教学论论证脉络；“实用主义改革教育学者”哈蒂为此提供了线索，但这些线索必须加以系统化并在教育理论上予以定位。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, p. 117)]]
+> >
+> > *Die in Deutschland populäre Formel „Auf den Lehrer/die Lehrerin kommt es an“ greift mithin zu kurz: Auf den Unterricht kommt es an! ... Wer Konsequenzen aus Hatties Daten ziehen will, muss einen eigenen didaktischen Begründungszusammenhang aufbauen, für den der „pragmatische Reformpädagoge“ Hattie Hinweise liefert, die aber systematisiert und bildungstheoretisch verortet werden müssen.*
+
+> [!person-thesis] 主张三｜教师专业化依赖行动反思螺旋、个人教学理论更新与一二阶段融合培养
+> 迈耶将《可见的学习》“评估自身影响”的号召转化为扎根德国教师专业化研究的四重行动方案，强调教师须在行动与反思的螺旋中开展教师行动研究与团队研究，持续修正自身关于好教学的个人理论（persönliche Theorie guten Unterrichts）与个人教学论（persönliche Didaktik）。在制度层面，迈耶主张借鉴奥尔登堡大学曾经实践的单阶段教师教育模式（Einphasige Lehrerbildung），将硕士学位教育与见习实习期（Referendariat）融合为一体化培养单元。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, pp. 129–131)]]
+>
+> > [!thesis-quote] 《关键在教学，学习解释哈蒂的数据》（2014）
+> > 凡是定期评估自身教学的教师，同时就在打磨其“好教学的个人理论”。……对学生有益的事，对教师同样有益！教师需要尊重、认可、可靠的反馈以及自主试错的空间。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, pp. 130–131)]]
+> >
+> > *Wer seinen Unterricht regelmäßig evaluiert, arbeitet zugleich an seiner „persönlichen Theorie guten Unterrichts“. ... Was Schülerinnen und Schülern gut tut, tut auch Lehrenden gut! Sie benötigen Respekt, Anerkennung, verlässliche Rückmeldungen und Spielräume für eigenes Erproben.*
+
+---
+
+> [!influence-path] 影响路径
+> - **理论路径** 在德国一般教学论（[[Didaktik]]）视阈下提出好教学十项标准与三种教学基本形式二分框架，为辨析课堂表层形式与深层支持机制提供教学论参照。
+> - **跨国传播与比较验证** 其《什么是好教学？》被译为丹麦文（*Hvad er god undervisning?*），在北欧有效教学讨论中与哈蒂、赫尔姆克并列接受实证适用性检验。[[Argument_Laursen_2015_Paideia|(Laursen, 2015, pp. 34–35, 40)]]
+> - **教师教育与教研实践** 在奥尔登堡大学推动持续 18 年的团队研究（Oldenburger Teamforschung）及探究式学习改革，并在德语区倡议打通大学理论阶段与见习实习阶段的一体化师资培养。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, pp. 130–131)]]
+
+> [!evidence-grid-a] 相关研究索引
+> - [[Argument_Meyer_2014_InterpretingData|Meyer (2014, pp. 117–133)]] — 在特哈特主编研讨文集中分析德语区哈蒂热成因，重排哈蒂表层与深层教学变量，提出三种基本形式脚手架表与四项教师行动反思路径。
+
+---
 
 > [!warning] 争议与批评
-> - Meyer and Hattie、Helmke 所概括的核心[[Effective Teaching\|有效教学]]质量，在丹麦研究中总体得到支持；这一点构成 Laursen 关于国际有效教学综合"总体上"适用于丹麦的依据之一([[Argument_Laursen_2015_Paideia\|Laursen, 2015, p.40]])。
+> - **跨国研究综合适用性争议** 彼得·福尔克·劳尔森（Peter Folkmar Laursen）在检视丹麦本土研究后指出，迈耶、哈蒂与赫尔姆克概括的核心有效教学质量在丹麦情境中总体获得实证支持，这构成国际有效教学综合原则可在丹麦适用的依据之一。[[Argument_Laursen_2015_Paideia|(Laursen, 2015, p. 40)]]
+
+---
+
+> [!entry-map] 条目关联
+>
+> | 条目 | 类型 | 关系 |
+> |:-----|:-----|:-----|
+> | [[Effective Teaching]] | 概念 | 迈耶提出好教学十项质量标准，构成了德语区有效教学研究综合的重要支柱。 |
+> | [[Three Basic Forms of Instruction]] | 概念 | 迈耶与瓦尔特-拉格尔界定的核心课堂组织构念，提出三种基本形式的三分均等原则与配套学习脚手架矩阵。 |
+> | [[Didaktik]] | 概念 | 迈耶主张用一般教学论与教育理论论证框架统整实证数据，避免从实然效应量直接推导规范指令。 |
+> | [[Teacher Beliefs]] | 概念 | 迈耶提出“好教学的个人理论”，将其定位为教师信念中主导课堂感知与决策的实践核心。 |
+> | [[Teacher-as-Researcher]] | 概念 | 迈耶在奥尔登堡推动团队研究与教师行动研究，将评估教学影响落到一线合作探究之中。 |
+> | [[Research Synthesis]] | 方法 | 迈耶结合德语区教学研究综合文献，与哈蒂二阶元分析展开批判性对话。 |
+> | [[John Hattie]] | 人物 | 迈耶将其定性为“实用主义改革教育学者”与“收集者而非教学论学者”，肯定其实证支撑同时指出其教育理论缺口。 |

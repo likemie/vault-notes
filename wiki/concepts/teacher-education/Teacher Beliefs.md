@@ -35,7 +35,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-08-05
-updated: 2026-11-18
+updated: 2026-12-02
 ---
 
 ---
@@ -101,6 +101,9 @@ updated: 2026-11-18
 >
 > > [!claim] Hogan et al.
 > > **统考驱动信念抑制了教师的教学创新自主感** 针对新加坡近千名中学教师的调查实证表明，超过八成教师确信全国统考支配着课程教学，且极大地限制了其推行进步主义探究教学的自由度；这种应试信念迫使教师将教学成功等同于考试分数，从而在认知层面自我消解了政策倡导的教学自主权。[[Argument_Hogan_2013_ROE|(Hogan et al., 2013, pp. 95–97)]]
+>
+> > [!claim] Meyer, H.
+> > **好教学的个人理论主导课堂感知与决策** [[Hilbert Meyer|希尔伯特·迈耶]]（Hilbert Meyer）将定期评估自身教学视为持续打磨“好教学的个人理论”（persönliche Theorie guten Unterrichts）的过程，并指出该个人理论属于数十年来以“教师信念”（teacher beliefs；参见 Reusser et al., 2011; Fives & Buehl, 2012）为名加以研究的教师知识核心组成部分。在日常教学中，教师个人理论对课堂感知与即时教学决策的支配力远强于学术理论家的理论体系，这具有实践功能性；[[John Hattie|约翰·哈蒂]]（Hattie, 2012, p. 181）亦认可教师的经验知识，主张将教师自身理论作为修正与深化的起点并反对自上而下机械套用研究结论。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, p. 130)]]
 
 ---
 
@@ -109,6 +112,7 @@ updated: 2026-11-18
 > |---|---|---|---|
 > | **双向互塑命题** | 探究式教学实践与反思性认识论信念相互强化 | 教师专业发展与课程改革适应性研究 | [[Argument_Bergeron_2019_JRIE\|Bergeron and Rogers (2019)]] |
 > | **制度规锁命题** | 高利害统考环境促使教师信念聚焦于应试绩效 | 强问责与集权大纲体制下的教学行为分析 | [[Argument_Hogan_2013_ROE\|Hogan et al. (2013)]] |
+> | **个人理论主导命题** | 好教学的个人理论强力引导课堂感知与即时决策并作为反思修订起点 | 德国教师专业化、自我评估与个人教学论建构 | [[Argument_Meyer_2014_InterpretingData\|Meyer (2014)]] |
 
 ---
 
@@ -116,6 +120,7 @@ updated: 2026-11-18
 > - **1980s — 认知革命与教师思考研究兴起** Christopher Clark 与 Penelope Peterson 等学者将研究重心由外显行为转向“教师思维与信念”，确立教师信念作为理解教学决策不可或缺的认知中介。
 > - **1990s — 认识论信念与建构主义转向** 广泛探讨教师关于知识性质的信念如何阻碍或促进以学生为中心的建构主义课程改革。
 > - **2013 — 高利害评价对信念规锁的大规模实证测查** David Hogan et al. 通过对新加坡近千名教师的调查，定量刻画了全国统考如何深度规锁教师对大纲控制、应试效能与专业自主权的信念分布。[[Argument_Hogan_2013_ROE|(Hogan et al., 2013, pp. 95–97)]]
+> - **2014 — 个人教学理论与行动反思起点定位** [[Hilbert Meyer|迈耶]]（[[Argument_Meyer_2014_InterpretingData|Meyer, 2014, p. 130]]）将德国教学论中的“好教学个人理论”（Meyer, 2007）与国际教师信念研究（Reusser et al., 2011; Fives & Buehl, 2012）对接，结合[[John Hattie|哈蒂]]（2012, p. 181）与生命历程发展任务（Hericks, 2006）指出，反思型教师通过评估实践持续建构个人教学论，借此摆脱指导者与上级的单向控制。
 > - **2019 — 探究性特色课程中信念重塑的实证检验** Bergeron 与 Rogers 证实教授跨学科反思课程能够实质性重塑教师的批判性思维信念与效能感。[[Argument_Bergeron_2019_JRIE|(Bergeron & Rogers, 2019)]]
 
 ---
@@ -166,3 +171,4 @@ updated: 2026-11-18
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Bergeron_2019_JRIE|Bergeron and Rogers (2019)]] — 调查国际文凭项目 TOK 教师的认识论信念，揭示教授开放反思课程对提升批判性思维教学自我效能感的积极互塑机制。
 > - [[Argument_Hogan_2013_ROE|Hogan et al. (2013)]] — 通过对新加坡近千名中学教师的大规模调查，实证揭示高利害统一考试对教师大纲依从信念与专业自主权的结构性规锁。
+> - [[Argument_Meyer_2014_InterpretingData|Meyer (2014, pp. 130–131)]] — 将“好教学的个人理论”纳入教师信念谱系，论证教师个人理论主导课堂感知与决策，并在行动反思螺旋中充当自我发展起点。

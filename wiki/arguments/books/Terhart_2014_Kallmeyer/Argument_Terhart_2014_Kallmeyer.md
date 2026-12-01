@@ -74,7 +74,7 @@ related_facts:
   - "[[KMK-Bildungsstandards]]"
 status: "draft"
 created: "2026-10-17"
-updated: 2026-11-28
+updated: 2026-12-02
 ---
 
 > [!volume-profile] 阅读档案
@@ -95,7 +95,7 @@ updated: 2026-11-28
 > [!chapter-roadmap] 阅读进度
 > - **准备完成** 十一篇文章已分别转换为十一个 TXT，原有脚注与参考[[Document|文献]]随文章保留。
 > - **阅读顺序** 按目录从第 1 篇开始推进。
-> - **当前进度** 已完成第 1 篇论证页（[[Argument_Terhart_2014_HolyGrail]]）、第 2 篇论证页（[[Argument_Koller_2014_WhatWorks]]）、第 3 篇论证页（[[Argument_Brugelmann_2014_LocalPractice]]）、第 4 篇论证页（[[Argument_VonOlberg_2014_GeneralDidactics]]）、第 5 篇论证页（[[Argument_Rolff_2014_SchoolStructure]]）、第 6 篇论证页（[[Argument_Kremers_2014_CooperativeLearning]]）、第 7 篇论证页（[[Argument_Reiss_Bernhard_2014_MathematicsEducation]]）与第 8 篇论证页（[[Argument_Demantowsky_Waldis_2014_HistoryEducation]]）；后续各篇具体主张、证据评价与跨篇综合留待逐篇推进。
+> - **当前进度** 已完成第 1 篇论证页（[[Argument_Terhart_2014_HolyGrail]]）、第 2 篇论证页（[[Argument_Koller_2014_WhatWorks]]）、第 3 篇论证页（[[Argument_Brugelmann_2014_LocalPractice]]）、第 4 篇论证页（[[Argument_VonOlberg_2014_GeneralDidactics]]）、第 5 篇论证页（[[Argument_Rolff_2014_SchoolStructure]]）、第 6 篇论证页（[[Argument_Kremers_2014_CooperativeLearning]]）、第 7 篇论证页（[[Argument_Reiss_Bernhard_2014_MathematicsEducation]]）、第 8 篇论证页（[[Argument_Demantowsky_Waldis_2014_HistoryEducation]]）与第 9 篇论证页（[[Argument_Meyer_2014_InterpretingData]]）；后续各篇具体主张、证据评价与跨篇综合留待逐篇推进。
 
 > [!chapter-index] 篇章阅读入口
 > - **第 1 篇，学校与教学研究的圣杯找到了吗** [[Argument_Terhart_2014_HolyGrail|Der Heilige Gral der Schul- und Unterrichtsforschung – gefunden? Eine Auseinandersetzung mit Visible Learning]]。[[Ewald Terhart]]，pp. 10–23。系统剖析二阶[[Meta-analysis|元分析]]的统计汇总方法、关键阈值与时效质控缺陷，解构激活型与促进型教师模型及对[[Constructivist Instruction|建构主义教学]]的批判，并从[[Process-Product Paradigm|过程-结果范式]]、[[Streetlight Effect|路灯效应]]、福柯式可见性规训与教育狂热修辞剖析其理论局限，终结终极圣杯神话。[TXT](../../../../raw/Terhart_2014_Kallmeyer_txt/Ch01_Terhart_Holy_Grail_of_Educational_Research.txt)。已完成解读。
@@ -110,7 +110,7 @@ updated: 2026-11-28
 > - **第 8 篇，有效的学科教学，历史教学论的视角** [[Argument_Demantowsky_Waldis_2014_HistoryEducation|Wirksamer Fachunterricht: Visible Learning in geschichtsdidaktischer Perspektive]]。Marko Demantowsky; Monika Waldis，pp. 101–116。从[[History Didactics|历史教学论]]审视哈蒂二阶元分析的方法边界与文化样本偏倚，对教学领域 27 项高效因子按潜在学科性再分类以揭示实质学科指标缺席及 1985–2000 年数据滞后，并将可见性、教师专业化与学习策略转译为隐含历史观显性化、宏大叙事参照框架与情境化练习的研究议程。[TXT](../../../../raw/Terhart_2014_Kallmeyer_txt/Ch08_Demantowsky_Waldis_History_Education.txt)。已完成解读。
 
 > [!chapter-index] 篇章阅读入口
-> - **第 9 篇，关键在教学，学习解释哈蒂的数据** Auf den Unterricht kommt es an! Hatties Daten deuten lernen。[[Hilbert Meyer]]，pp. 117–133。[TXT](../../../../raw/Terhart_2014_Kallmeyer_txt/Ch09_Meyer_Interpreting_Hatties_Data.txt)。待解读。
+> - **第 9 篇，关键在教学，学习解释哈蒂的数据** [[Argument_Meyer_2014_InterpretingData|Auf den Unterricht kommt es an! Hatties Daten deuten lernen]]。[[Hilbert Meyer]]，pp. 117–133。剖析德语区哈蒂热成因与选择性“罗夏测验”式挪用，确立实存现状（Ist-Stand）不等于教学潜能的解读准则，将哈蒂百余项变量重排为表层特征与高推论深层特征，提出[[Three Basic Forms of Instruction|教学三种基本形式]]三分均等与专属学习脚手架矩阵，并主张以[[Wolfgang Klafki|克拉夫基]]教学分析、教育重构模型与行动反思螺旋支撑教师专业自主。[TXT](../../../../raw/Terhart_2014_Kallmeyer_txt/Ch09_Meyer_Interpreting_Hatties_Data.txt)。已完成解读。
 > - **第 10 篇，可见的证据，对[[Meta-meta-analysis|元元分析]]的方法审视** Visible Evidence? Eine methodisch orientierte Auseinandersetzung mit John Hatties Meta-Metaanalysen。Hans Anand Pant，pp. 134–146。[TXT](../../../../raw/Terhart_2014_Kallmeyer_txt/Ch10_Pant_Visible_Evidence.txt)。待解读。
 > - **第 11 篇，从可见学习到让学习可见，翻译与修订说明** „Visible Learning“ wird zu „Lernen sichtbar machen“: Ein Kommentar zur Übersetzung und Überarbeitung der Hattie-Studie。Wolfgang Beywl; Klaus Zierer，pp. 147–162。[TXT](../../../../raw/Terhart_2014_Kallmeyer_txt/Ch11_Beywl_Zierer_Translation_and_Revision.txt)。待解读。
 
