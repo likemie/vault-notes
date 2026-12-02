@@ -4593,6 +4593,18 @@
     ]
   },
   {
+    "title": "Knowledge Management",
+    "type": "concept",
+    "path": "wiki/concepts/educational-leadership-administration/Knowledge Management.md",
+    "aliases": [
+      "知识管理",
+      "知识管理能力",
+      "知识管理胜任力",
+      "Knowledge Management Competences",
+      "KM competences"
+    ]
+  },
+  {
     "title": "Lean Production",
     "type": "concept",
     "path": "wiki/concepts/educational-leadership-administration/Lean Production.md",
@@ -12115,8 +12127,11 @@
       "科研管理人员",
       "大学科研管理人员",
       "科研管理员",
+      "科研管理者",
       "research administration",
-      "research administrators"
+      "research administrators",
+      "Research Manager",
+      "Research Managers"
     ]
   },
   {
@@ -43790,6 +43805,17 @@
     "subtype": "policy"
   },
   {
+    "title": "European Competence Framework for Research Managers",
+    "type": "fact",
+    "path": "wiki/facts/eu/European Competence Framework for Research Managers.md",
+    "aliases": [
+      "RM Comp",
+      "欧洲科研管理者胜任力框架",
+      "欧洲科研管理人员胜任力框架"
+    ],
+    "subtype": "policy"
+  },
+  {
     "title": "European Education Area",
     "type": "fact",
     "path": "wiki/facts/eu/European Education Area.md",
@@ -58204,6 +58230,11 @@
     "title": "Argument_Hughes_2014_JRIE",
     "type": "argument",
     "path": "wiki/arguments/journal-articles/Journal of Research in International Education/Argument_Hughes_2014_JRIE.md"
+  },
+  {
+    "title": "Argument_Hofinghoff_Oliveira_2026_JRMA",
+    "type": "argument",
+    "path": "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md"
   },
   {
     "title": "Argument_Wolf_2020_JREE",

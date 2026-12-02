@@ -47,7 +47,7 @@ related_persons: []
 confidence: high
 status: active
 created: 2026-10-02
-updated: 2026-11-11
+updated: 2026-12-02
 ---
 
 ---
@@ -78,6 +78,7 @@ updated: 2026-11-11
 > - **2000–2006 — 战略提出与框架计划整合** 确立欧洲研究区战略构想，将[[EU|欧盟]]第六框架计划（FP6）全面转向支撑 ERA 一体化网络，重点资助跨国卓越网络（Networks of Excellence）与大型联合研究项目。
 > - **2007–2013 — 欧洲研究理事会（[[Engineering Research Centers|ERC]]）诞生与同行评议重塑** 突破传统欧盟基金偏重应用合作的局限，正式建立 ERC，参照美国 [[National Science Foundation|NSF]] 经验实施纯学术质量驱动的个人竞争性课题资助，使欧洲顶尖大学教授首次获得摆脱本国教育部行政管辖的泛欧学术资助。
 > - **2014 至今 — 新时代 ERA 深度协同与技术主权** 伴随 Horizon 2020 与 [[Horizon Europe]] 的实施，ERA 进一步强化开放科学（Open Science）、研究数据云（EOSC）共享与战略性关键技术（半导体、绿色氢能、量子计算）自主可控。
+> - **2022–2027 — ERA 政策议程与科研管理职业化标准（[[European Competence Framework for Research Managers\|RM Comp]]）** 2022–2024 年及 2025–2027 年两期 ERA 政策议程明确将强化[[Research Administrator|科研管理]]能力、推动职业化与建立跨国培训和职业通道列为重点；[[European Commission|欧盟委员会]]据此于 2025 年正式发布 RM Comp，确立科研管理者的欧洲通用胜任力标准。[[Argument_Hofinghoff_Oliveira_2026_JRMA|(Höfinghoff & Oliveira, 2026)]]
 
 ---
 
@@ -94,5 +95,6 @@ updated: 2026-11-11
 > |:-----|:-----|:-----|
 > | [[CNRS]] | Fact (Organization) | 深度融入 ERA 跨国科研网络并代表传统欧陆[[Chinese Academy of Sciences\|科学院]]体制的法国科研旗舰机构。 |
 > | [[Bayh-Dole Act of 1980]] | Fact (Policy) | ERA 试图对标并弥补其高技术产业转化微观产权激励不足的美国制度参照。 |
-> | [[Systems of Innovation]] | Theory | 分析 ERA 跨国创新系统与国家间制度互补性的核心[[Theoretical Perspective\|理论视角]]。 |
+> | [[European Competence Framework for Research Managers]] | Fact (Policy) | 落实 2022–2027 年 ERA 政策议程科研管理职业化目标而发布的欧洲通用胜任力框架（[[Argument_Hofinghoff_Oliveira_2026_JRMA\|Höfinghoff & Oliveira, 2026]]）。 |
 > | [[Academic Ranking of World Universities]] | Fact (Policy) | 反映欧洲研究区高校在全球顶尖学术[[Competitiveness\|竞争力]]排位中面临美国压倒性优势的测量指标。 |
+> | [[Systems of Innovation]] | Theory | 分析 ERA 跨国创新系统与国家间制度互补性的核心[[Theoretical Perspective\|理论视角]]。 |

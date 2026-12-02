@@ -55,7 +55,7 @@ related_facts:
 confidence: medium
 status: draft
 created: 2026-07-09
-updated: 2026-11-11
+updated: 2026-12-02
 ---
 
 > [!def] Internet-based Survey
@@ -182,7 +182,7 @@ Reips (2002a)的两项核心策略至今仍是提高在线调查回应率的基�
 ---
 
 > [!method-limits] 方法局限
-> - **偏误来源** 志愿者偏误（自我选择参与）；覆盖误差（并非每个人都有互联网接入）；无回应偏误（无回应者系统性不同于回应者）；社会期望偏误（即使匿名，在线环境仍可能存在）；自我报告偏误。
+> - **偏误来源** 志愿者偏误（自我选择参与）；覆盖误差（部分群体不具备互联网接入条件）；无回应偏误（无回应者系统性不同于回应者）；社会期望偏误（即使匿名，在线环境仍可能存在）；自我报告偏误。
 > - **适用边界** 泛化性受限于互联网用户群体特征；最适合封闭总体（已知总体清单）或[[Quota Sampling\|配额抽样]]设计；在线和纸笔工具的测量等价性需先验证才能合并或比较数据；因子结构和[[Variable\|变量]]载荷需在两种模式中等价。
 > - **误用风险** 将便利的在线样本当作概率样本进行统计推断；忽视在线和纸笔工具的测量等价性问题；将低回应率的在线调查结果无条件泛化到总体。
 > - **补救方式** 使用配额抽样或[[Stratified Sampling\|分层抽样]]提高样本代表性（Stewart & Yalonis, 2001）；对代表性不足的子群体采用加权调整；报告样本特征并与总体参数对比以评估覆盖误差；进行在线和纸笔工具的测量等价性检验；使用试测评估工具在目标平台上的表现。
@@ -201,3 +201,4 @@ Reips (2002a)的两项核心策略至今仍是提高在线调查回应率的基�
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch13\|Cohen et al. (2011d)]] — 系统讨论了互联网调查的设计原则、技术问题、抽样挑战、伦理问题及提高回应率的策略（表 13.3）。
 > - [[Argument_Brown_Greany_2018_LPS\|Brown and Greany (2018)]] — 以 Survey Monkey 编制[[Questionnaire\|问卷]]并经各校校长以电子方式分发至所有 [[Research Learning Communities\|RLC]] 学校与对照学校，在两周的调查期内（2014 年 10 月 2 日至 19 日）回收 797 份应答。
+> - [[Argument_Hofinghoff_Oliveira_2026_JRMA\|Höfinghoff and Oliveira (2026)]] — 依托 SoSci Survey 平台开展五周跨国计算机辅助网络调查（CAWI），结合专业协会邮件组与 LinkedIn 分发回收欧洲高校 119 名[[Research Administrator\|科研管理者]]完全填答样本。

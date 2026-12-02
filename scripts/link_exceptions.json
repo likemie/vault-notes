@@ -2016,5 +2016,15 @@
       "sentence": "**学业分化中的认识信念与认知方式根源** 探讨学生长期学业成绩的优劣分化以及群体间性别差异背后的心理机制，阐明能力可塑性观与认知方式如何驱动差异化学习产出。",
       "target": "wiki/concepts/educational-philosophy/Alienation.md"
     }
+  ],
+  "wiki/concepts/instruction-pedagogy/Inclusive Education.md": [
+    {
+      "sentence": "**不同于无支持放任（Dumping）** 融合教育必须伴随针对性的特教资源入校、同伴支持与弹性课程评价，单纯将特需学生安置在普通班级而缺乏差异化支持属于假性融合。",
+      "target": "wiki/concepts/educational-philosophy/Alienation.md"
+    },
+    {
+      "sentence": "代表学者 / 文献",
+      "target": "wiki/concepts/research-methodology/Document.md"
+    }
   ]
 }

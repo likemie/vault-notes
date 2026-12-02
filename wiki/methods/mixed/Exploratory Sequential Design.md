@@ -69,7 +69,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-31
-updated: 2026-11-11
+updated: 2026-12-02
 ---
 
 ---
@@ -161,3 +161,4 @@ updated: 2026-11-11
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Creswell_2022_SAGE|Creswell and Creswell (2022)]] — 系统阐发探索性序列混合方法设计的核心逻辑、阶段转化规程、联合展示矩阵与测量工具情境适切性价值。（pp. 138, 242–244）
 > - [[Argument_Mo_2026_BNSFC|莫申江等 (2026)]] — 规范运用探索性序列混合方法：第一阶段对 14 位国家级基础研究[[Early-Career Researchers|青年学者]]开展半结构化深度访谈提炼六重关键张力，第二阶段转化为量化测量问卷，第三阶段面向全国 4,569 名青年学者展开大样本调查并完成实证检验。（pp. 18–20）
+> - [[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff and Oliveira (2026)]] — 运用探索性序列混合方法先基于三套知识管理胜任力框架定性内容分析编制 29 项实践活动问卷，再调查欧洲 119 名高校科研管理者，最终将高分胜任力映射至 RM Comp 框架定位表征缺口。
