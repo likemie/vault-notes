@@ -88,7 +88,7 @@ updated: 2026-11-03
 > [!def] Self-Efficacy
 > 自我效能感（Self-Efficacy）是指个体在面对**特定任务情境**时，对自身能否成功调动认知、动机与行为资源以达成预期表现的主观胜任信念。[[Albert Bandura|阿尔伯特·班杜拉]]（Albert Bandura）在社会认知理论中强调，感到自我有效（feeling efficacious）是驱动个体走向积极探索与技能掌握的直接动力；反之，低自我效能感会引发任务逃避与[[Learned Helplessness\|习得性无助]]。[[Argument_Li_2012_Cambridge\|(Li, 2012, p. 58)]]；[[Argument_Bergeron_2015_TeachingTOK\|(Bergeron & Rogers, 2015, p. 9)]]
 
-> [!concept-lens] 概念透镜
+> [!concept-lens|notitle] 概念透镜
 > - **含义** 指向个体对自身在具体情境与特定任务中行动效能的主观信念系统，涵盖学习者的学习自我效能与教师的教学自我效能（Teacher Self-Efficacy）。
 > - **用途** 解释为何在具备同等客观知识与技能水平的条件下，不同个体在面临认知挑战或教学困境时会表现出截然不同的动机唤醒、努力持久度、应对韧性与任务表现。
 > - **边界** 严格区别于跨情境的自尊（Self-Esteem）、一般能力感（General Competence）或客观能力水平。它始终回答“我在具体任务中能否做到”，而非“我整体是个怎样的人”。
@@ -127,14 +127,14 @@ updated: 2026-11-03
 > - **跨国治理与大规模测评中的非认知指标化（Non-Cognitive [[Operationalization]] in Global Governance）** [[Argument_Grek_2009_JEdPolicy|Grek (2009, p. 27)]] 揭示，国际大规模教育评价（如 [[OECD]] 的 [[PISA]]）将自我效能感、学习动机与自主规制策略等非认知心理[[Construct|构念]]，制度化为跨国度量空间中的关键政策指标，用于衡量青年学生面向未来生活与[[Knowledge-Based Economy|知识经济]]的通用胜任力。
 
 > [!logic-map]- 自我效能感的双向交互决定与教学实践机制
-```mermaid
-flowchart LR
-    A["信息来源<br/>亲历经验/替代示范/专业反馈"] --> B["自我效能信念<br/>（特定任务胜任力评价）"]
-    B --> C["认知与动机调节<br/>积极预期/任务选择/坚持度"]
-    C --> D["实践行动与成效<br/>高阶探究教学/深度学习投入"]
-    D --> A
-    E["教育神经神话/本质主义标签<br/>（如学习风格定型）"] -.->|"习得性削弱与设限"| B
-```
+> ```mermaid
+> flowchart LR
+>     A["信息来源<br/>亲历经验/替代示范/专业反馈"] --> B["自我效能信念<br/>（特定任务胜任力评价）"]
+>     B --> C["认知与动机调节<br/>积极预期/任务选择/坚持度"]
+>     C --> D["实践行动与成效<br/>高阶探究教学/深度学习投入"]
+>     D --> A
+>     E["教育神经神话/本质主义标签<br/>（如学习风格定型）"] -.->|"习得性削弱与设限"| B
+> ```
 
 ---
 
@@ -203,7 +203,7 @@ flowchart LR
 
 ---
 
-> [!debates] 学术争议
+> [!debates|notitle] 学术争议
 >
 > > [!axis] 任务特定效能 vs 一般自我效能
 > > 争论围绕自我效能感应当严格限定于微观特定任务情境（Bandura 经典取向），还是可以抽象为跨情境的一般自我效能感（General Self-Efficacy, GSE）特质。经典学者强调特定性才能精准预测因果行为，而人格心理学者主张一般效能感有助于评估个体的普遍适应性。
@@ -214,7 +214,7 @@ flowchart LR
 > [!critique] [[Voluntarism\|唯意志论]]倾向与结构性忽视批判
 > 批判社会学者指出，过度强调自我效能感容易陷入“唯意志论（voluntarism）”的认知陷阱，将学生的学业落后或教师的教学倦怠完全归咎于个体心理胜任信念不足，掩盖了学校资源匮乏、家庭[[Socioeconomic Status|社会经济地位]]劣势及制度支持缺失等深层结构性矛盾。
 
-> [!warning] 适用局限
+> [!warning|limits] 适用局限
 > 自我效能感的提升必须以真实能力建设与合理的外部支持为支撑。脱离客观技能训练的虚假口头鼓励无法带来持久的效能提升，反而在遭遇真实挫折后引发更严重的效能崩塌。
 
 ---
@@ -274,7 +274,28 @@ flowchart LR
 
 ---
 
-> [!evidence-grid-a] 相关研究索引
+> [!entry-map] 条目关联
+>
+> | 条目 | 类型 | 关系 |
+> |:-----|:-----|:-----|
+> | [[Learned Helplessness]] | 概念 | 低自我效能感长期累积与持续失败归因共同诱发的习得性无助状态。 |
+> | [[Epistemological Beliefs]] | 概念 | 与高阶探究教学效能感双向重塑、协同向建构与审辩取向演进的信念体系。 |
+> | [[Student Motivation]] | 概念 | 自我效能感通过预期塑造、任务选择与努力持久度直接调控的学习动机系统。 |
+> | [[Academic Achievement]] | 概念 | 自我效能感驱动高抱负与深度学习投入进而显著预测的学业产出维度。 |
+> | [[Metacognition]] | 概念 | 高效能信念支撑个体维持高水平元认知监控与自我调控策略调用。 |
+> | [[Teacher Beliefs]] | 概念 | 涵盖教师教学效能信念并在探究课程实践中发生动态重塑的认知网络。 |
+> | [[Inquiry-Based Learning]] | 概念 | 通过亲历掌握经验培育学生科学自我效能感与认识论动因的核心教学路径。 |
+> | [[Epistemic Practices]] | 概念 | 教师显性元话语中介下帮助边缘学生建构科学知者身份与效能感的课堂实践。 |
+> | [[Learning Styles]] | 概念 | 以本质主义感官定型系统性削弱学生多模态任务自我效能感的教育神经神话。 |
+> | [[Knowledge Building Theory]] | 理论 | 阐明支架式探究中作为“知识发现与检验者”亲历掌握经验生成机制的理论框架。 |
+> | [[Legitimate Peripheral Participation]] | 理论 | 解释多元文化科学课堂中边缘群体通过参与意义协商建构学科效能感的路径。 |
+> | [[Albert Bandura]] | 人物 | 创立社会认知理论并系统界定自我效能感四大信息源与行为调节机制的学者。 |
+> | [[Sotiria Grek]] | 人物 | 剖析经合组织将自我效能感制度化为跨国终身学习非认知政策指标的学者。 |
+> | [[PISA]] | 事实 | 将自我效能感纳入跨国可比问卷测量体系以评估知识经济通用胜任力的国际测评。 |
+
+---
+
+> [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_DeJong_2023_ERR\|De Jong et al. (2023)]] — 系统阐明[[Inquiry-Based Learning\|探究式学习]]在培养学生科学自我效能感、[[Nature of Science\|科学本质观]]与[[Epistemology\|认识论]]动因（[[Epistemic Agency]]）上的独特育人机制，突破了将教学法成效窄化为单一事实概念测验的局限。
 > - [[Argument_Kelly_Licona_2018_EpistemicPractices\|Kelly and Licona (2018)]] — 结合课堂[[Discourse Analysis\|话语分析]]案例，阐释微观[[Epistemic Practices\|认识论实践]]参与和教师显性元[[Discourse|话语]]如何帮助多元文化背景下的边缘学生构建科学知者地位与学科自我效能感（pp. 146–147, 159）。
 > - [[Argument_Li_2012_Cambridge\|Li (2012)]] — 详细梳理了[[Albert Bandura\|班杜拉]]关于自我效能感如何通过预期、努力、任务选择和目标设定等四大机制调控学习者动机的基础心理学模型。

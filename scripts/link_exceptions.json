@@ -2047,6 +2047,10 @@
     {
       "sentence": "**Item 10** Addressing ethical, legal, and compliance aspects<br>妥善应对知识使用中的伦理、法律与合规议题",
       "target": "wiki/concepts/political-economy-geopolitics/Strategic Compliance.md"
+    },
+    {
+      "sentence": "在认知能力簇的可靠性与可信度条目中有明确表述。",
+      "target": "wiki/concepts/research-methodology/Reliability.md"
     }
   ],
   "wiki/concepts/instruction-pedagogy/Feedback.md": [

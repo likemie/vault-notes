@@ -59,7 +59,7 @@ updated: 2026-11-28
 >
 > *Classroom teaching strategies and student learning strategies form a hierarchical sequence: teaching for understanding directly supports co-regulated learning strategies... while the latter requires substantial cognitive scaffolding.*
 
-> [!boundary] 概念边界辨析
+> [!boundary]- 概念边界辨析
 > - **不同于孤立的学习技能（Study Skills）** 技能侧重于操作动作的熟练与自动化（如记笔记的速度与书写排版）；策略侧重于根据任务难度与自身认知状态进行弹性选择与调控（如根据文章难度决定是否采用图表重构）。
 > - **不同于固定的认知风格（Cognitive Style）** 认知风格指个体偏好的稳定信息加工习惯（如场独立与场依存），具有人格倾向性；学习策略具有高度的情境敏感性与可教性，能够通过外显训练获得显著提升。
 > - **不同于死记硬背算法** 策略性学习追求深层概念联系与认知负荷的合理分配，机械抄写与缺乏反思的刷题属于低阶维持性行为。
@@ -114,6 +114,9 @@ updated: 2026-11-28
 > [!claim] Hattie, J.; Dignath, C. et al.
 > **复合策略训练的认知赋能机制** 国际元分析研究表明，在中小学课堂中系统讲授学习策略与自我调节策略，比单纯传授孤立记忆技巧更能提升学业表现。把组织概念图、精细加工等认知策略与自我提问、目标设定等元认知监控活动组合训练时，学生获得一套可随任务情境调配的心智调控工具箱，从而更稳健地完成复杂知识建构（Hattie, 2009; Dignath et al., 2008）。
 
+> [!claim] [[Hilbert Meyer|Meyer, H.]]
+> **个别化教学与元教学中的“策略自觉化”取向** [[Hilbert Meyer|希尔伯特·迈耶]]（Hilbert Meyer）将“引导学生觉察自身实际运用的学习策略”（Bewusstmachen der von den Schülern/Schülerinnen genutzten Lernstrategien）确立为[[Individualised Instruction|个别化教学]]六项核心深层[[Scaffolding|脚手架]]之一。在日常教学改进建议中，迈耶主张教师通过有意识嵌入简短的元教学（Metaunterricht）反思对话环节，帮助学生辨析自身真实采用的学习策略，进而将学生学情与学科及跨学科任务有机衔接，弥补纯外部指令灌输与实际学习过程之间的脱节。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, pp. 127, 129)]]
+
 ---
 
 > [!concept-proposition] 命题二｜学生高阶学习策略的行使高度依附于前期教师的显性教学脚手架
@@ -143,7 +146,7 @@ updated: 2026-11-28
 > [!contrast-table] 所有命题归纳
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
-> | **策略赋能命题** | 将认知加工与元认知监控结合的显性策略培训有助于突破记忆瓶颈 | 策略教学干预、学习方法课程设计 | Hattie (2009); Dignath et al. |
+> | **策略赋能命题** | 将认知加工与元认知监控结合的显性策略培训及学生既有策略自觉化有助突破记忆瓶颈 | 策略教学干预、个别化教学与元教学反思对话 | Hattie (2009); Dignath et al.; [[Argument_Meyer_2014_InterpretingData\|Meyer (2014)]] |
 > | **阶梯依赖命题** | 共同调节与深层学习策略的行使高度依附于前期教师理解性支架 | 课堂教学法整合、认知学徒制建构 | [[Argument_Hogan_2013_ROE\|Hogan et al. (2013)]] |
 > | **制度塑形命题** | 高利害考试问责迫使师生优先选择表层步骤演练，抑制深层策略发育 | 选拔性评价体系、课程与评价社会学 | [[Argument_Hogan_2013_ROE\|Hogan et al. (2013)]] |
 > | **合作协同命题** | 小组协作需配合专门合作策略、即时提问摘要指导与元认知调节方能释放增值效应 | [[Cooperative Learning\|合作学习]]课堂、[[Reciprocal Teaching\|互惠教学]]与小组讨论 | [[Argument_Kremers_2014_CooperativeLearning\|Kremers (2014)]]; Köller et al. |
@@ -161,7 +164,7 @@ updated: 2026-11-28
 > - **1990 年代 — 自主调节学习理论（SRL）成熟** 保罗·宾特里奇（Paul Pintrich）开发动机与学习策略问卷（MSLQ），巴里·齐默曼（Barry Zimmerman）构建自主调节循环模型，学习策略被拓展为涵盖动机、情感与环境管理的综合系统。
 > - **2009 年 — 可见学习元分析确立策略教学核心地位** 约翰·哈蒂（John Hattie）在《可见的学习》中综合数十项元分析，确立教授学习策略具有 $d = 0.72$ 的显著加速效应。
 > - **2013 年 — 结构方程实证确证与应试制度挤压揭示** [[Argument_Hogan_2013_ROE|Hogan et al. (2013)]] 基于大规模中小学课堂编码与 SEM 建模，实证确证共同调节学习策略对教师理解性教学的强路径依赖（$\beta = .73 \sim .77$），同时量化揭示了高利害考试对高阶策略的现实挤压。
-> - **2014 — 合作学习中的方法与元认知策略协同阐释，以及历史教学中的情境化练习议题** [[Argument_Terhart_2014_HolyGrail|Terhart (2014)]] 梳理德译本中元认知策略（$d = 0.67$）作为激活型教学的核心位置；[[Argument_Kremers_2014_CooperativeLearning|Kremers (2014, pp. 80, 82–86)]] 系统论证学习策略能力既是合作学习的四大目标维度之一，也是决定小组合作超越表面喧闹的关键机制；[[Argument_Demantowsky_Waldis_2014_HistoryEducation|Demantowsky and Waldis (2014, pp. 113–114)]] 则结合历史教学论指出练习唯有嵌入情境化学习策略才具实效，呼吁打破教法套路陷阱并补齐历史学科练习效果研究空白。
+> - **2014 — 合作学习中的方法与元认知策略协同阐释，以及个别化与历史教学中的策略自觉** [[Argument_Terhart_2014_HolyGrail|Terhart (2014)]] 梳理德译本中元认知策略（$d = 0.67$）作为激活型教学的核心位置；[[Argument_Meyer_2014_InterpretingData|Meyer (2014, pp. 127, 129)]] 将“引导觉察实际运用的学习策略”纳入[[Individualised Instruction|个别化教学]]专属脚手架，并倡导借助简短元教学对话激发策略自觉；[[Argument_Kremers_2014_CooperativeLearning|Kremers (2014, pp. 80, 82–86)]] 系统论证学习策略能力既是合作学习的四大目标维度之一，也是决定小组合作超越表面喧闹的关键机制；[[Argument_Demantowsky_Waldis_2014_HistoryEducation|Demantowsky and Waldis (2014, pp. 113–114)]] 则结合历史教学论指出练习唯有嵌入情境化学习策略才具实效，呼吁打破教法套路陷阱并补齐历史学科练习效果研究空白。
 
 ---
 
@@ -182,8 +185,6 @@ updated: 2026-11-28
 > [!warning|limits] 适用局限
 > - 策略培训若脱离具体的任务情境与持续反馈，极易退化为学生应付检查的形式主义填表，无法内化为自主调控习惯。
 > - 过度复杂的元认知监控程序可能占用过多工作记忆容量，对低先验知识的初学者造成次生认知负荷超载。
-
----
 
 ---
 
@@ -252,9 +253,11 @@ updated: 2026-11-28
 > | [[Reciprocal Teaching]] | 概念 | 依托轮流提问、摘要、澄清与预测实现合作场景中的高阶认知策略操练。 |
 > | [[Jigsaw]] | 概念 | 通过专家组摘要梳理与原组互教训练组织及精细加工策略的结构化合作方法。 |
 > | [[Concept Mapping]] | 概念 | 作为合作学习独学打底与信息整合阶段的核心图形组织策略工具。 |
+> | [[Individualised Instruction]] | 概念 | 迈耶将“引导觉察实际运用的学习策略”列为其六项深层脚手架之一的个别化教学路径。 |
 > | [[Visible Learning]] | 概念 | 将学习策略（$d = 0.67 \sim 0.72$）标定为激活型教学核心要素的宏观元分析模型。 |
 > | [[John Hattie]] | 人物 | 在二阶元分析中量化学习策略与元认知策略高促学效应的代表学者。 |
 > | [[Ewald Terhart]] | 人物 | 梳理元认知策略作为激活型高成效教学代表实践（$d = 0.67$）的德国教育学者。 |
+> | [[Hilbert Meyer]] | 人物 | 主张通过个别化脚手架与元教学对话唤醒学生既有学习策略意识（[[Argument_Meyer_2014_InterpretingData\|Meyer, 2014]]）。 |
 
 ---
 
@@ -266,3 +269,4 @@ updated: 2026-11-28
 > - [[Argument_Terhart_2014_HolyGrail|Terhart (2014)]] — 梳理《可见的学习》德译本中元认知策略作为激活型高成效实践的核心地位，阐明自我监控对学业增益的支撑。
 > - [[Argument_Kremers_2014_CooperativeLearning|Kremers (2014)]] — 论述学习策略作为合作学习四大整合能力之一，剖析专门合作策略与即时提问摘要指导对小组增效的决定作用（pp. 80, 82–86）。
 > - [[Argument_Demantowsky_Waldis_2014_HistoryEducation|Demantowsky and Waldis (2014)]] — 结合历史教学论阐明练习须嵌入情境化学习策略方能生效，揭示该领域长期忽视练习效果研究的空白（pp. 113–114）。
+> - [[Argument_Meyer_2014_InterpretingData|Meyer (2014, pp. 127, 129)]] — 将“引导觉察实际运用的学习策略”设为个别化教学深层脚手架，并倡导借助简短元教学对话促发策略自觉。

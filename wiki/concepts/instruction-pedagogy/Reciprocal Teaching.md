@@ -65,7 +65,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-22
-updated: 2026-11-28
+updated: 2026-12-03
 ---
 
 > [!def] Reciprocal Teaching
@@ -191,7 +191,7 @@ updated: 2026-11-28
 > > [!metax-ma]- 2 项
 > > | ref | var | k | n | m | d | e |
 > > | --- | --- | --- | --- | --- | --- | --- |
-> > | Rosenshine and Meister (1994) | Reciprocal teaching | 16 | NA | 31 | 0.74 |  |
+> > | Rosenshine & Meister (1994) | Reciprocal teaching | 16 | NA | 31 | 0.74 |  |
 > > | Galloway (2003) | Reciprocal teaching on reading comprehension | 22 | 677 | 22 | 0.74 |  |
 
 > [!empirical-divider]

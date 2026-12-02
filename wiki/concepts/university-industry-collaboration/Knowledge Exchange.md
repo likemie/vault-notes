@@ -62,7 +62,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-27
-updated: 2026-12-01
+updated: 2026-12-03
 ---
 
 ---
@@ -92,7 +92,7 @@ updated: 2026-12-01
 
 ---
 
-> [!contrast-table] 概念辨析
+> [!contrast-table|notitle] 概念辨析
 > | 维度 | 知识交流（Knowledge Exchange） | 技术转移（[[Technology Transfer]]） | [[University-Industry Collaboration\|产学合作]]研发（Joint R&D） | [[Tacit Knowledge\|隐性知识]]外溢（Tacit Knowledge Spillovers） |
 > |---|---|---|---|---|
 > | **流动方向** | 双向循环、网络化交互流动 | 单向线性（大学研发 → 企业商业化） | 双向任务协同与联合攻关 | 非意图性环境渗透与非正式扩散 |
@@ -160,7 +160,7 @@ updated: 2026-12-01
 
 ---
 
-> [!debates] 学术争议
+> [!debates|notitle] 学术争议
 >
 > > [!axis] 商业化功利主义侵蚀[[Academic Freedom|学术自由]] vs 服务经济社会的社会契约
 > > 深度推进知识交流是否会诱使大学偏离基础科学探索与博雅[[General Education|通识教育]]初衷？

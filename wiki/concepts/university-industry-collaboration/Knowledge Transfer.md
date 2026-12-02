@@ -82,7 +82,7 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-05-10'
-updated: 2026-11-26
+updated: 2026-12-03
 ---
 
 ---
@@ -225,7 +225,7 @@ updated: 2026-11-26
 
 ---
 
-> [!debates] 学术争议
+> [!debates|notitle] 学术争议
 >
 > > [!axis] “[[Knowledge Production|知识生产]] vs. 知识转移”的分离是否构成虚假二元对立
 > > 批评者质疑能否在经验上将知识生产与知识转移截然分开。
@@ -249,7 +249,7 @@ updated: 2026-11-26
 
 > [!empirical-divider]
 
-> [!ref-table]- 其他实证结果（无[[Effect Size|效应量]]）
+> [!ref-table]- 其他实证结果（无效应量）
 > <span class="concept-other-empirical-table-marker" aria-hidden="true"></span>
 >
 > | 研究 | 样本与情境 | 研究设计 | [[Variable\|变量]]或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
@@ -276,10 +276,10 @@ updated: 2026-11-26
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Partaken_2022_Springer|Partaken (2022)]] — 奠定[[Geopolitics of Knowledge|知识地缘政治]]（GPK）中的知识转移概念，系统提出知识在运动中的六大权力模态。
+> - [[Argument_Partaken_2022_Springer|Partaken (2022)]] — 确立[[Geopolitics of Knowledge|知识地缘政治]]（GPK）中的知识转移概念，系统提出知识在运动中的六大权力模态。
 > - [[Argument_Boccanfuso_Hall_2025_OrgStrategy|Boccanfuso and Hall (2025b)]] — 阐释[[University-Industry Collaboration|产学合作]]中的知识转移全谱系，区分正式知识产权交易与非正式/半正式人际渠道。
 > - [[Argument_Glitz_2020_AmEconRev|Glitz and Meyersson (2020)]] — 提供国家支持经济间谍实现强制性知识转移的大规模实证计量证据。
 > - [[Argument_Torres_2022_KMModels|Torres (2022b)]] — 梳理[[Knowledge Mobilisation|知识动员]]中的第一代线性知识转移模型（Lavis 五问框架），阐明其向关系协同与自组织生态演进的脉络。
-> - [[Argument_Manitius_vanHolt_2019_BzS|Manitius & van Holt (2019)]] — 审视德语区教育治理中的知识转移与[[Transfer Science|转移科学]]，揭示监测数据回传在单体学校的成效缺失，批判机械套用循证医学临床转化类比。（pp. 9, 11）
+> - [[Argument_Manitius_vanHolt_2019_BzS|Manitius & van Holt (2019)]] — 审视德语区教育治理中的知识转移与[[Transfer Science|转移科学]]，揭示监测数据回传在单体学校的成效缺失，批判机械套用循证医学临床转化类比（pp. 9, 11）。
 > - [[Argument_Mody_2017_MOH|Mody (2017)]] — 从历史组织学视角剖析大学微电子中心如何通过驻留工程师、轮转科学家及 FMA 校企双[[Mentorship|导师制]]，实现尖端工程制造隐性经验（Lore）与博士人才培养的深度双向转移。
 > - [[Argument_DeJong_2026_SHE|de Jong (2026)]] — 揭示大学知识转移与企业联络专员通过拿捏科学细节深度并筛选专利价值，提升产学成果转化效率（p. 1248）。
