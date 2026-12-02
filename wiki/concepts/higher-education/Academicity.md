@@ -9,7 +9,7 @@ aliases:
 summary: "后结构主义高等教育研究中指个体在特定话语共同体中被认可为合法‘学者’所必须持续履行的规范标记、话语实践与情境表演；打破将学术身份预设为内在稳定心理特质的本质主义假设，揭示学术合法性是在规训从属与技巧精熟的张力中动态维系的制度性生成过程。"
 type: concept
 domain: "higher-education"
-related_count: 25
+related_count: 26
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -23,6 +23,7 @@ related_concepts:
   - "[[Construct]]"
   - "[[Discourse]]"
   - "[[Third Space Discourse]]"
+  - "[[Research Administrator]]"
   - "[[Performativity]]"
   - "[[Mentorship]]"
   - "[[Cultural Capital]]"
@@ -30,9 +31,9 @@ related_concepts:
   - "[[Champ]]"
   - "[[Ontology]]"
   - "[[Student Attitude]]"
-  - "[[Research Administrator]]"
   - "[[Knowledge Production]]"
   - "[[Alt-Ac]]"
+  - "[[Blended Professional]]"
   - "[[Research Proposal]]"
   - "[[Scientific Creativity]]"
   - "[[Transnational Education]]"
@@ -54,13 +55,13 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-11-25
-updated: 2026-11-29
+updated: 2026-12-03
 ---
 
 ---
 
 > [!def] Academicity
-> **学术性（Academicity，亦常译为学术资格或学术主体合法性）** 是[[Post-structuralism|后结构主义]]教育哲学与高等教育研究的核心[[Construct|构念]]，特指行动者在特定的学术[[Discourse|话语]]共同体中，为了被自我及他人认可为合格且正当的“学者”（academic），所必须持续履行的情境化话语标记、行为规范与可理解的身份表演（Petersen, 2007, p. 478）。该构念由丹麦教育学者埃娃·本迪克斯·彼得森（Eva Bendix Petersen）于 2007 年系统阐发，旨在解构将学术身份视作先验、稳定且超脱语境之心理本质的传统假定；后由玛丽·范德克洛特（Marie Vander Kloet）与凯特琳·坎皮西（Caitlin Campisi, 2023）拓展至大学“[[Third Space Discourse|第三空间]]”专业人员，揭示非教职科研管理者如何在高校科层规训与学术中心主义秩序的缝隙中争夺学术主体合法性。[[Argument_VanderKloet_Campisi_2023_JHEPM|(Petersen, 2007, p. 478; Vander Kloet & Campisi, 2023, pp. 660–661)]]
+> **学术性（Academicity，亦常译为学术资格或学术主体合法性）** 是[[Post-structuralism|后结构主义]]教育哲学与高等教育研究的核心[[Construct|构念]]，特指行动者在特定的学术[[Discourse|话语]]共同体中，为了被自我及他人认可为合格且正当的“学者”（academic），所必须持续履行的情境化话语标记、行为规范与可理解的身份表演（Petersen, 2007, p. 478）。该构念由丹麦教育学者埃娃·本迪克斯·彼得森（Eva Bendix Petersen）于 2007 年系统阐发，旨在解构将学术身份视作先验、稳定且超脱语境之心理本质的传统假定；后由玛丽·范德克洛特（Marie Vander Kloet）与凯特琳·坎皮西（Caitlin Campisi, 2023）拓展至大学“[[Third Space Discourse|第三空间]]”专业人员，揭示非教职[[Research Administrator|科研管理者]]如何在高校科层规训与学术中心主义秩序的缝隙中争夺学术主体合法性。[[Argument_VanderKloet_Campisi_2023_JHEPM|(Petersen, 2007, p. 478; Vander Kloet & Campisi, 2023, pp. 660–661)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 标识个体被学术共同体承认为合法成员的门槛标准与动态[[Performativity|表演性]]实践，强调学者身份是在微观权力关系与话语互动中持续协商生成的脆弱产物。
@@ -134,7 +135,7 @@ updated: 2026-11-29
 ---
 
 > [!dev-timeline] 概念演变
-> - **2007 — 概念提出与边界界定** 埃娃·本迪克斯·彼得森（Eva Bendix Petersen）在《Studies in Higher Education》发表论文，立足博士生指导情境正式提出“协商学术性”（Negotiating academicity）框架，将其定义为行动者被承认为合格学者所必须履行的范畴边界工作。
+> - **2007 — 概念提出与边界界定** 埃娃·本迪克斯·彼得森（Eva Bendix Petersen）在《Studies in Higher Education》发表文章，立足博士生指导情境正式提出“协商学术性”（Negotiating academicity）框架，将其定义为行动者被承认为合格学者所必须履行的范畴边界工作。
 > - **2014 — 非传统学生主体重塑** 彼得森将学术性分析运用于澳大利亚非传统背景博士研究生的个案追踪，揭示边缘学生如何借助叙事重构自我认同、抵抗主流学术文化的排他性。
 > - **2023 — 拓展至高校第三空间专业群体** 范德克洛特与坎皮西（Vander Kloet & Campisi）将彼得森的学术性概念延伸至大学科研管理专业人员，实证揭示高学历行政管理群体在学术至上体制中争夺智力尊严的话语机制。
 
@@ -145,7 +146,7 @@ updated: 2026-11-29
 > > [!axis] 表演性生成 vs 实体性学术门槛
 > > 争论学术资格究竟是依赖微观修辞表演即可达成的流动效应，还是必须以同行评议论著与独立科学发现为硬性门槛。
 > >
-> > - **后结构主义批判派（Petersen, 2007; [[Argument_VanderKloet_Campisi_2023_JHEPM|Vander Kloet & Campisi, 2023]]）** 强调大学内部学术性充满了权力建构特征，承认第三空间专业人员在协助[[Research Proposal|课题论证]]中的智力贡献有助于瓦解封建化的学术特权等级。
+> > - **后结构主义批判派（Petersen, 2007; [[Argument_VanderKloet_Campisi_2023_JHEPM|Vander Kloet & Campisi, 2023]]）** 强调大学内部学术性充满了权力建构特征，承认[[Blended Professional|第三空间专业人员]]在协助[[Research Proposal|课题论证]]中的智力贡献有助于瓦解封建化的学术特权等级。
 > > - **传统建制学派** 担忧将学术资格泛化为日常行政协助会混淆学术生产与事务性支持的实质边界，弱化大学对高精尖[[Scientific Creativity|科学创造力]]的专业要求。
 
 > [!warning|limits] 适用局限

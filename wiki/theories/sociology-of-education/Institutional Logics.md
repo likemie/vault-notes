@@ -44,7 +44,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-11-26
-updated: 2026-11-26
+updated: 2026-12-03
 ---
 
 ---
@@ -103,7 +103,7 @@ updated: 2026-11-26
 > [!theory-use] 框架入口
 > - **[[Research Question|研究问题]]** 高校不同群体（如学术人员、领导层与专业支持人员）分别秉持何种制度逻辑；新进入高校的外部人员背景如何通过引入竞争性逻辑改变大学科研条件与知识生产优先序。
 > - **分析对象与单位** 高等教育机构中的不同行动者群体及其职业认同载体；必须区分观察单位（借某群体信息推论大学整体）与分析单位（直接测量该群体自身秉持的制度逻辑）。
-> - **需要的材料** 改编自 Shields and Watermeyer（2020）的 28 项逻辑测量[[Questionnaire|问卷]]、高等教育与科研管理培训项目教学大纲、欧洲科研经理与管理员协会（European Association of Research Managers and Administrators, EARMA）、国际[[Research Administrator|科研管理员]]学会（Society of Research Administrators International, SRAI）与国际科研管理学会网络（International Network of Research Management Societies, INORMS）等专业组织文件及会议摘要，以及岗位招聘启事文本。
+> - **需要的材料** 改编自 Shields and Watermeyer（2020）的 28 项逻辑测量[[Questionnaire|问卷]]、高等教育与科研管理培训项目教学大纲、欧洲科研经理与管理员协会（European Association of [[Research Administrator|Research Managers]] and Administrators, EARMA）、国际[[Research Administrator|科研管理员]]学会（Society of Research Administrators International, SRAI）与国际科研管理学会网络（International Network of Research Management Societies, INORMS）等专业组织文件及会议摘要，以及岗位招聘启事文本。
 > - **解释目标** 识别行动者思维与行动背后的主导逻辑及多重逻辑冲突，解释组织战略转向与群体间互动张力的深层根源。
 
 > [!theory-framework] 命题如何转化为分析维度

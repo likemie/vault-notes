@@ -10,10 +10,10 @@ aliases:
 summary: "包含显式概念节点、指示连线、命题连接词与跨分支横向交叉连接，用于结构化表征复杂领域知识与语义命题关系的高阶认知建模与评价工具。在有意义学习与科学教育中，它为深层知识整合提供严密语法，既是促学支架亦是诊断认知结构的评价工具。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 39
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 40
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 tags:
   - theme/instruction
   - construct/cognitive-process
@@ -42,6 +42,7 @@ related_concepts:
   - "[[Metacognition]]"
   - "[[Champ]]"
   - "[[Surface and Deep Learning]]"
+  - "[[Knowledge Management]]"
   - "[[Effective Factor Bundle]]"
   - "[[Alienation]]"
   - "[[Heterogeneity]]"
@@ -68,7 +69,7 @@ related_persons:
 confidence: high
 status: active
 created: 2026-08-25
-updated: 2026-11-28
+updated: 2026-12-03
 ---
 
 > [!def] Concept Mapping
@@ -188,7 +189,7 @@ updated: 2026-11-28
 > [!dev-timeline] 概念图理论与技术应用演进脉络
 > - **1970 年代 — 约瑟夫·诺瓦克创立概念图技术** 康奈尔大学团队基于 Ausubel 有意义学习理论开发概念图，用于长期追踪儿童在基础科学学习中的概念结构转变。
 > - **1984 年 — 确立命题语法与交叉连接评估体系** Novak & Gowin 出版专著《Learning How to Learn》，正式确立包含层级、命题、交叉连接与实例的标准四维评分规程。
-> - **2000 年代 — CmapTools 数字化建模平台普及** 佛罗里达人机认知研究所（IHMC）开发 CmapTools 软件，推动概念图在全球科学教育、医学培训与企业知识管理中大规模落地。
+> - **2000 年代 — CmapTools 数字化建模平台普及** 佛罗里达人机认知研究所（IHMC）开发 CmapTools 软件，推动概念图在全球科学教育、医学培训与企业[[Knowledge Management|知识管理]]中大规模落地。
 > - **2006 年 — 系统性[[Meta-analysis\|元分析]]确立促学效应基准** Nesbit and Adesope (2006) 发表包含 55 项实证的元分析，确立概念图对知识保持与知识迁移的稳健促学效应。
 > - **2014 年 — 德语教学论与合作学习机制整合** [[Argument_Koller_2014_WhatWorks|Köller (2014, p. 34)]] 阐明概念图对学业薄弱生的工作记忆减负机制；[[Argument_Kremers_2014_CooperativeLearning|Kremers (2014, pp. 85–86)]] 则将其列入合作学习特征[[Effective Factor Bundle|因子束]]，说明个性化概念图如何服务独学打底向小组深层理解的过渡。
 > - **2020 年代 — [[Graphic Organizer\|图形组织器]]多维元分析与结构开销梯度** [[Argument_Lei_Ding_Chiu_2026_ERR\|Lei et al. (2026)]] 实证确立概念图在[[Higher-Order Thinking Skills\|高阶思维]]干预中的稳健效能（$g = 0.548$），并清晰量化了其与[[Mind Mapping\|思维导图]]、[[Argument Mapping\|论证图]]的结构复杂度梯度。

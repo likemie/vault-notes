@@ -7,7 +7,7 @@ aliases:
 summary: "戴安娜·斯通（Diane Stone）于 2000 年提出的概念，指世界银行在 1990 年代詹姆斯·沃尔芬森任内从传统基建项目放贷机构向以知识生产、研究分发与政策咨询为核心业务的全球智识中枢转型的制度性演变。该模式将教育研究、指标评估与政策处方深度绑定，构成了其推行自指性政策中介的制度基础；然而圈内实务分析表明，纯粹依靠政策咨询收费的设想在现实中难以成立，知识建议的实质约束力与推行效能根本上依赖于巨额主权信贷的资金撬动与约束，且其倡导的政策信条呈现出长达数十年的成熟时滞与周期性摇摆。"
 type: concept
 domain: "comparative-education"
-related_count: 60
+related_count: 61
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -35,6 +35,7 @@ related_concepts:
   - "[[Lifelong Learning]]"
   - "[[Governing by Numbers]]"
   - "[[Epistemic Governance]]"
+  - "[[Knowledge Management]]"
   - "[[Document]]"
   - "[[Knowledge-Based Economy]]"
   - "[[Multilateral Development Bank]]"
@@ -88,7 +89,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-12
-updated: 2026-11-19
+updated: 2026-12-03
 ---
 
 ---
@@ -121,7 +122,7 @@ updated: 2026-11-19
 
 > [!feature] 知识银行运作的核心制度构件
 > - **自指性最佳实践数据库（[[Warehousing of Good Practices]]）** 建立集中化政策数据库，将各借贷国的试点数据汇总至华盛顿总部清洗后归纳为通用处方，在后续国别借贷报告中反复循环引用自身既往项目，形成自我引证的实证支持体系。[[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, pp. 544–545)]]
-> - **[[Epistemic Governance|认知治理]]三维架构（Epistemic Governance Triad）** 迈克·扎普（Mike Zapp）实证揭示，知识银行依托知识生产（自主科研与学术专著发表）、知识管理（[[Document|文献]]库集中化与 SABER/[[Skills Toward Employment and Productivity|STEP]] 指标标准化）与知识传播（决策者培训、实地项目干预与仪式性赞誉）三维机制，构筑起系统化的全球认知治理网络，其教育学术产出达到全球顶尖大学均值的三倍。[[Argument_Zapp_2017_IJED|(Zapp, 2017, pp. 5–7)]]
+> - **[[Epistemic Governance|认知治理]]三维架构（Epistemic Governance Triad）** 迈克·扎普（Mike Zapp）实证揭示，知识银行依托知识生产（自主科研与学术专著发表）、[[Knowledge Management|知识管理]]（[[Document|文献]]库集中化与 SABER/[[Skills Toward Employment and Productivity|STEP]] 指标标准化）与知识传播（决策者培训、实地项目干预与仪式性赞誉）三维机制，构筑起系统化的全球认知治理网络，其教育学术产出达到全球顶尖大学均值的三倍。[[Argument_Zapp_2017_IJED|(Zapp, 2017, pp. 5–7)]]
 > - **[[Epistemology|认识论]]规训与指标诊断体系（[[Epistemic Governance]] & [[Systems Approach for Better Education Results|SABER]]）** 推出涵盖 13 个领域的政策基准量规，将复杂的国家教育治理体制转译为可量化比较的标准指标，使外部政策干预呈现为客观、技术化的专业评估工具。[[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, pp. 542–543)]]
 > - **信贷资金作为政策推进支点（Funds as Policy Levers）** 资金注入构成了促使借款国政府协商并推进深层体制改革的关键机制；脱离贷款资金支持的单纯政策建议难以克服国内制度阻力（[[Argument_Castro_2009_MultilateralBanks|Castro, 2009, pp. 472–473]]）。然而批判学者指出，[[World Bank|世行]]资金在受援国教育总支出中的占比实际不足 0.5%，正是资金体量的有限性促成了其在 1996 年转向“知识银行”，转而以微小资金份额推动借款国采纳成套的外部制度模型。[[Argument_Beech_2009_GlobalGarden|(Beech, 2009b, pp. 345–346)]]
 > - **理念成熟时滞与政策风潮更迭（Policy Fashion Cycles & Policy Maturation Lag）** 知识银行提出的前沿理念往往需要经历 10 至 20 年的漫长渗透方能被个别受援国在国家层面采纳（如学生学业评价、教科书标准化）；同时其政策优先项呈现出周期性的明显波动（从 20 世纪 60 年代大力资助高等教育，到暂停大学贷款十余年，再到在[[Knowledge-Based Economy|知识经济]]背景下重新支持高等教育）。[[Argument_Castro_2009_MultilateralBanks|(Castro, 2009, pp. 473–474)]]
@@ -176,11 +177,11 @@ updated: 2026-11-19
 ---
 
 > [!dev-timeline] 知识银行演变轨迹
-> - **1968–1981 — 麦克纳马拉时代的智力投资与制度奠基** 罗伯特·麦克纳马拉（Robert McNamara）执掌[[World Bank|世行]]期间，大幅扩充教育借贷规模并组建中央经济研究团队，建立[[Return on Investment|教育投资回报率]]（Rate of Return on Education, RORE）实证计量传统，奠定了日后知识银行转型的人才储备与实证数据基础。[[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, pp. 541–542)]]
+> - **1968–1981 — 麦克纳马拉时代的智力投资与制度起步** 罗伯特·麦克纳马拉（Robert McNamara）执掌[[World Bank|世行]]期间，大幅扩充教育借贷规模并组建中央经济研究团队，建立[[Return on Investment|教育投资回报率]]（Rate of Return on Education, RORE）实证计量传统，奠定了日后知识银行转型的人才储备与实证数据基础。[[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, pp. 541–542)]]
 > - **1980 — 《教育部门政策文件》与[[UNESCO|教科文组织]]决裂** 世行正式发布具有里程碑意义的政策白皮书，单方面终结此前与联合国教科文组织长达 16 年的《合作协定》，确立了以[[Human Capital Theory|人力资本理论]]与[[Cost-Benefit Analysis|成本效益分析]]为核心的自主教育政策研究与借贷体系。[[Argument_Steiner-Khamsi_2024_CE|(Psacharopoulos, 1981; Steiner-Khamsi et al., 2024, p. 542)]]
 > - **1989 — [[World Development Indicators|世界发展指标]]（World Development Indicators, WDI）确立[[Governing by Numbers|数字治理]]基础** 正式以数据库形式发布世界发展指标，[[Performance Indicators|教育指标]]从最初的 116 项扩展至 1,600 余项，开创跨国量化监测先河，构成了知识银行依托数据重塑全球政策议程的统计基础。
 > - **1995–1996 — 0.5% 资金比重与沃尔芬森“知识银行”战略转型** 1995 年世行成为南方国家最大外部出资方，但其资金占借款国教育总支出不足 0.5%；由于无法仅靠资本体量主导全局，行长沃尔芬森于 1996 年正式宣布转型为“知识银行”，开启以较小资金推动借款国引入成套西方制度方案的时期。[[Argument_Beech_2009_GlobalGarden|(Beech, 2009b, pp. 345–346)]]; [[Argument_Castro_2009_MultilateralBanks|(Castro, 2009, pp. 472–473)]]
-> - **1996–1998 — 教育部门先导试验与教育知识管理系统（EKMS）奠基** 教育部门率先被确立为全行知识管理系统试点的关键领域；奥鲁克（[[Maris O'Rourke]]）主持构建教育知识管理系统（EKMS）与教育咨询服务部，开创了电子化档案与知识仓储转化模板。[[Argument_Zapp_2017_IJED|(Zapp, 2017, pp. 4–5)]]
+> - **1996–1998 — 教育部门先导试验与教育知识管理系统（EKMS）建立** 教育部门率先被确立为全行知识管理系统试点的关键领域；奥鲁克（[[Maris O'Rourke]]）主持构建教育知识管理系统（EKMS）与教育咨询服务部，开创了电子化档案与知识仓储转化模板。[[Argument_Zapp_2017_IJED|(Zapp, 2017, pp. 4–5)]]
 > - **1999 — [[Global Development Network|全球发展网络]]（Global Development Network, GDN）去中心化构想的实践起伏** 建立全球发展网络以期培育全球南方本土研究能力；然而在华盛顿总部的组织惯性下，GDN 逐渐被边缘化，决策权力仍高度集中于总部统筹的评估工具中。[[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, p. 543)]]
 > - **2000s–至今 — [[Systems Approach for Better Education Results|SABER]] 量规体系、买方市场竞争与自指性中介** 推出改善教育成果系统分析法（SABER）等 13 领域基准诊断量规，确立自指性最佳实践知识库；与此同时，新兴市场国家自主融资能力提升使世行面临更激烈的业务竞争，促使知识银行探索基于成果的信贷等新型治理工具。[[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, pp. 543–545)]]; [[Argument_Castro_2009_MultilateralBanks|(Castro, 2009, pp. 475–476)]]
 > - **2010–2014 — 开放发展战略、[[Skills Toward Employment and Productivity|STEP]] 跨国技能测评与全球知识集散地成型** 启动开放知识与开放数据倡议，设立开放知识库（OKR）与开放学习园区（OLC），配合 STEP 成人技能测试与 SABER 全球评估，实现从微观借贷向全方位跨国认知治理的系统升级。[[Argument_Zapp_2017_IJED|(Zapp, 2017, pp. 7–8)]]

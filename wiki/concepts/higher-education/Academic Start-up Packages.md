@@ -54,7 +54,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-02
-updated: 2026-11-27
+updated: 2026-12-03
 ---
 
 ---
@@ -94,7 +94,7 @@ updated: 2026-11-27
 > - **学术廉价用工铺底（Graduate & Postdoc Personnel）** 用于资助尚未获得项目支持的研究生研究助理（GRA）津贴与博士后薪酬，迅速为实验室搭建基础实验生产流水线。
 > - **[[Pilot Testing|预实验]]探索缓冲（Pilot Data Runway）** 为新教师提供无需顾及短期外部评审指标的 3 年探索期，积累申请国家级基金所必需的初步概念验证数据。(pp. 23, 28)
 > - **明星学者转会溢价（Senior Recruitment Premium）** 针对已有成熟名望的正教授提供数倍于助理教授的超大规模配套金，成为大学通过挖角提升排名的关键武器。[[Argument_Stephan_2013_NBER|(Stephan, 2013, pp. 23–24)]]
-> - **基层行政幕后游说支持（Behind-the-Scenes Administrative Advocacy）** 系级[[Research Administrator|科研管理人员]]等[[Professional Support Staff|专业支持人员]]在教职招聘过程中往往居于幕后主动游说，推动校方为拟引进学者匹配足够规模的启动资源包与有竞争力的薪酬，从而打通大学招聘经费转化为高水平科研人力与后续产出的起始条件。[[Argument_DeJong_2026_SHE|(de Jong, 2026, p. 1244)]]
+> - **基层行政幕后游说支持（Behind-the-Scenes Administrative Advocacy）** 系级[[Research Administrator|科研管理人员]]等[[Professional Support Staff|专业支持人员]]在教职招聘过程中往往居于幕后主动游说，推动校方为拟引进学者匹配足够规模的启动资源包与有[[Competitiveness|竞争力]]的薪酬，从而打通大学招聘经费转化为高水平科研人力与后续产出的起始条件。[[Argument_DeJong_2026_SHE|(de Jong, 2026, p. 1244)]]
 
 > [!logic-map]- 启动配套金的微观运作与成本转嫁机制
 > ```mermaid

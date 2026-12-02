@@ -12,10 +12,10 @@ cssclasses:
   - person-page
 nationality: "us"
 person_region: "us"
-person_related_count: 9
-person_related_level: 0
-person_related_stars: "☆"
-person_related_color: "#e5e7eb"
+person_related_count: 10
+person_related_level: 1
+person_related_stars: "⭐"
+person_related_color: "#dbeafe"
 born: "1909"
 died: "2005"
 lifespan: "1909–2005"
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Symphony Orchestra Model]]"
   - "[[Paradigm]]"
   - "[[Creativity]]"
+  - "[[Knowledge Management]]"
   - "[[Engineering Mindset]]"
   - "[[Alienation]]"
 related_theories: []
@@ -44,7 +45,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-08
-updated: 2026-11-15
+updated: 2026-12-03
 ---
 
 ---
@@ -89,7 +90,7 @@ updated: 2026-11-15
 ---
 
 > [!influence-path] 影响路径
-> - **现代管理理论路径** 开创了以知识管理、目标自治与员工潜能释放为核心的现代管理思想体系。
+> - **现代管理理论路径** 开创了以[[Knowledge Management|知识管理]]、目标自治与员工潜能释放为核心的现代管理思想体系。
 > - **高科技组织与敏捷工程路径** 为硅谷高科技企业打破传统工业[[Bureaucracy|官僚制]]、将软件工程师视作独立艺术家并建立直连扁平架构提供了前瞻性的理论支柱。
 
 ---

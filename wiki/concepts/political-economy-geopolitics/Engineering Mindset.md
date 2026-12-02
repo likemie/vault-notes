@@ -6,7 +6,7 @@ aliases:
 summary: "指在解决高度复杂现实危机与工程挑战过程中形成的一种以实战结果、系统演化、敏捷协作与权责对称机制为核心的组织文化与协同范式；在卡普与扎米斯卡（2025）的论证中，工程思维是互联网泡沫破裂与软件世纪洗礼后留下的最具颠覆性的组织制度遗产，它打破了官僚体制的避险合规与程序虔敬迷思，构成了重塑西方公共治理与重建技术共和国的核心组织基石。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 78
+related_count: 79
 related_level: 7
 related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
@@ -53,6 +53,7 @@ related_concepts:
   - "[[Asceticism]]"
   - "[[Competitiveness]]"
   - "[[Pragmatic Paradigm]]"
+  - "[[Knowledge Management]]"
   - "[[Variable]]"
   - "[[Geopolitics]]"
   - "[[Commercial Off-The-Shelf]]"
@@ -105,7 +106,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-08
-updated: 2026-11-26
+updated: 2026-12-03
 ---
 
 ---
@@ -289,7 +290,7 @@ updated: 2026-11-26
 > - **1950s–2000s — [[Swarm Intelligence|群体智能]]生物学与物理学渊源** [[Martin Lindauer|林道尔]]对蜜蜂蜂群决策的解密与[[Giorgio Parisi|帕里西]]对[[Flocking Behavior|椋鸟群飞]]自组织物理机制的破译，为工程思维中的去中心化协同提供了深层科学依据。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch10|(Karp & Zamiska, 2025, pp. 115–121)]]
 > - **1953–1955 — 突破常规规章的战略核动力突破** [[Hyman Rickover|海曼·里科弗]]领导海军工程团队突破传统海军规章条例束缚，成功交付鹦鹉螺号核潜艇，确立以实战交付为最高准绳的国防工程典范。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch16|(Karp & Zamiska, 2025, pp. 183–185)]]
 > - **1970s — 工业根因分析法确立** [[Taiichi Ohno|大野耐一]]在丰田创立[[Five Whys|五问法]]排查机械深层缺陷，为工程思维提供微观诊断工具。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch14|(Karp & Zamiska, 2025, pp. 164–165)]]
-> - **1970s–1980s — [[Role-playing|即兴戏剧]]与知识管理理论启发** [[Keith Johnstone|基思·约翰斯通]]的[[Status Transactions|地位交易]]演练与[[Peter Drucker|彼得·德鲁克]]的[[Symphony Orchestra Model|交响乐团组织模型]]，为工程思维中的去等级化与去中介化提供了微观组织哲学。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch11|(Karp & Zamiska, 2025, pp. 122–129)]]
+> - **1970s–1980s — [[Role-playing|即兴戏剧]]与[[Knowledge Management|知识管理]]理论启发** [[Keith Johnstone|基思·约翰斯通]]的[[Status Transactions|地位交易]]演练与[[Peter Drucker|彼得·德鲁克]]的[[Symphony Orchestra Model|交响乐团组织模型]]，为工程思维中的去等级化与去中介化提供了微观组织哲学。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch11|(Karp & Zamiska, 2025, pp. 122–129)]]
 > - **1990s 末 — 破产废墟中的意外收获** [[Dot-Com Bubble|互联网泡沫]]破裂淘汰了虚浮商业模式，确立了以敏捷软件工程为代表的协同[[Paradigm|范式]]。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch09|(Karp & Zamiska, 2025, p. 111)]]
 > - **1994 — 公共治理激励机制的现实主义重构** [[Lee Kuan Yew|李光耀]]在新加坡推行公务员薪酬对标私营部门政策，以市场化激励打破公职人员“圣职者”迷思，吸纳顶尖工程与治理人才。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch16|(Karp & Zamiska, 2025, pp. 181–183)]]
 > - **2005 — 政治专家判断预测实证检验** [[Philip Tetlock|泰特洛克]]以大规模跟踪数据证实狐狸型概率思维对复杂政治系统预测的显著优越性。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch14|(Karp & Zamiska, 2025, pp. 162–164)]]

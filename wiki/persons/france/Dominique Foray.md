@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: france
 person_region: "france"
-person_related_count: 33
+person_related_count: 35
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -30,7 +30,9 @@ related_concepts:
   - "[[Learning Economy]]"
   - "[[Lifelong Learning]]"
   - "[[Tacit Knowledge]]"
+  - "[[Smart Specialisation]]"
   - "[[Discourse]]"
+  - "[[Knowledge Management]]"
   - "[[Paradigm]]"
   - "[[Codification]]"
   - "[[Knowledge Production]]"
@@ -68,7 +70,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-14
-updated: 2026-11-19
+updated: 2026-12-03
 ---
 
 ---
@@ -76,7 +78,7 @@ updated: 2026-11-19
 > [!person-profile] 人物档案
 > - **身份位置** 法国当代著名经济学家、创新学学者，瑞士洛桑联邦理工学院（EPFL）创新与[[Knowledge-Based Economy|知识经济]]管理荣休教授，曾任[[CNRS|法国国家科学研究中心]]（[[CNRS]]）研究主任、巴黎第九大学教授，以及[[OECD|经济合作与发展组织]]（[[OECD]]）科技与工业司资深分析师及[[Centre for Educational Research and Innovation|教育研究与创新中心]]（[[Centre for Educational Research and Innovation|CERI]]）核心学术顾问。
 > - **核心角色** 知识经济学（Economics of Knowledge）与“学习型经济”（[[Learning Economy]]）的理论开创者之一。在教育政策社会学中，其关于编码知识贬值与默会技能稀缺性的论断，被经合组织采纳为重构全球[[Lifelong Learning|终身学习]]议程与职业技能转向的核心经济学支柱。
-> - **代表贡献** 与[[Bengt-Åke Lundvall|本格特-奥克·伦德瓦尔]]（[[Bengt-Åke Lundvall]]）共同提出“学习型经济”框架，系统阐明[[Tacit Knowledge|默会知识]]在数字经济中的战略价值，奠定 OECD 报告《[[Knowledge-Based Economy|知识经济]]》（1996）的理论根基；开创[[EU|欧盟]]“智能专门化”（Smart Specialisation）区域创新战略。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, p. 445)]]
+> - **代表贡献** 与[[Bengt-Åke Lundvall|本格特-奥克·伦德瓦尔]]（[[Bengt-Åke Lundvall]]）共同提出“学习型经济”框架，系统阐明[[Tacit Knowledge|默会知识]]在数字经济中的战略价值，奠定 OECD 报告《[[Knowledge-Based Economy|知识经济]]》（1996）的理论根基；开创[[EU|欧盟]]“智能专门化”（[[Smart Specialisation]]）区域创新战略。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, p. 445)]]
 
 > [!citation-card] 人物定位的关键来源
 > [[Fazal Rizvi|法扎尔·里兹维]]与[[Bob Lingard|鲍勃·林加德]]指出，多米尼克·福雷与伦德瓦尔（Foray & Lundvall, 1996）等新增长理论学者提出，一个国家利用知识经济红利的能力，关键取决于其转变为“学习型经济”的速度。学习不仅包含利用新技术获取信息的能力，更核心的是培育终身创造新知识的默会技能；经合组织正是以此为依据，推动教育全面倒向面向劳动力市场的实用操作能力。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, p. 445)]]
@@ -89,7 +91,7 @@ updated: 2026-11-19
 > - **1955 年** 出生于法国，早年在里昂第二大学攻读经济学，获经济学博士学位，早期聚焦于技术变革、产业经济学与自动化扩散机制研究。
 > - **1985–1993 年** 担任[[CNRS|法国国家科学研究中心]]（[[CNRS]]）研究员及里昂第二大学技术经济与生产组织研究所（LEST）研究主任，深入考察专利制度、知识产权与企业技术溢出。
 > - **1993–2000 年** 担任巴黎第九大学经济学教授并兼任 [[OECD]] 科学、技术与产业司资深顾问；1996 年与[[Bengt-Åke Lundvall|本格特-奥克·伦德瓦尔]]（[[Bengt-Åke Lundvall]]）深度合作，主编 OECD 里程碑报告《[[Knowledge-Based Economy|知识经济]]中的就业与增长》，系统奠定“学习型经济”政策[[Discourse|话语]]。
-> - **2000–2004 年** 出任[[Centre for Educational Research and Innovation|经合组织教育研究与创新中心]]（[[Centre for Educational Research and Innovation|CERI]]）高级顾问，推动发布《学习型社会的知识管理》（*Knowledge Management in the Learning Society*, 2000）；2004 年出版经典理论著作《知识经济学》（*The Economics of Knowledge*）。
+> - **2000–2004 年** 出任[[Centre for Educational Research and Innovation|经合组织教育研究与创新中心]]（[[Centre for Educational Research and Innovation|CERI]]）高级顾问，推动发布《学习型社会的[[Knowledge Management|知识管理]]》（*Knowledge Management in the Learning Society*, 2000）；2004 年出版经典理论著作《知识经济学》（*The Economics of Knowledge*）。
 > - **2004–2021 年** 获聘瑞士洛桑联邦理工学院（EPFL）创新与知识经济学讲席教授；出任[[EU|欧盟]]委员会“知识促进增长”（Knowledge for Growth）专家组副主席，创立并推广“智能专门化”（Smart Specialisation）政策[[Paradigm|范式]]，深刻重塑欧洲区域发展与科技基金配置。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, p. 445)]]
 
 ---

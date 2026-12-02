@@ -7,7 +7,7 @@ aliases:
 summary: "企业集中组织教育培训、知识管理和领导力发展的制度形式，常用于把员工学习、组织战略和内部认证体系整合起来"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 7
+related_count: 8
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -16,6 +16,7 @@ tags:
 - region/global
 - subject/comparative-education
 related_concepts:
+  - "[[Mimesis]]"
   - "[[Knowledge Production]]"
   - "[[Champ]]"
   - "[[Corporate Education]]"
@@ -31,7 +32,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: '2026-05-18'
-updated: 2026-10-22
+updated: 2026-12-03
 ---
 
 ---
@@ -39,7 +40,7 @@ updated: 2026-10-22
 > [!info] 定义
 > 企业大学（Corporate University, CU）是跨国公司为其集中化的教育培训项目所使用的总称。它涵盖了从高度标准化的"学校型"培训到更复杂的管理层项目的广泛培训类型，反映了知识对这些公司的重要性以及它们大量招聘大学毕业生的现实([[Argument_Hartmann_2022_CorporateEducation\|Hartmann, 2022, p.185]])。
 
-术语"企业大学"不仅仅是将现有培训部门重新包装的营销噱头（尽管有此批评），更代表了企业模仿高等教育以提升其培训声誉的策略——这是模仿型同构（mimetic isomorphism）的典型案例([[Argument_Hartmann_2022_CorporateEducation|Hartmann, 2022, p.189]])。
+术语"企业大学"不仅仅是将现有培训部门重新包装的营销噱头（尽管有此批评），更代表了企业[[Mimesis|模仿]]高等教育以提升其培训声誉的策略——这是模仿型同构（mimetic isomorphism）的典型案例([[Argument_Hartmann_2022_CorporateEducation|Hartmann, 2022, p.189]])。
 
 ---
 

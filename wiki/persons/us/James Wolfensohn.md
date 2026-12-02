@@ -11,10 +11,10 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 29
-person_related_level: 2
-person_related_stars: "⭐⭐"
-person_related_color: "#e0e7ff"
+person_related_count: 31
+person_related_level: 3
+person_related_stars: "💎"
+person_related_color: "#ede9fe"
 born: "1933"
 died: "2020"
 lifespan: "1933–2020"
@@ -28,6 +28,7 @@ tags:
 related_concepts:
   - "[[Knowledge Bank]]"
   - "[[Epistemic Governance]]"
+  - "[[Knowledge Management]]"
   - "[[Paradigm]]"
   - "[[Washington Consensus]]"
   - "[[Structural Adjustment Programs]]"
@@ -59,11 +60,12 @@ related_theories:
 related_methods:
   - "[[Randomised Controlled Trials]]"
 related_persons:
+  - "[[Alexandre de Rhodes]]"
   - "[[Maris O'Rourke]]"
 confidence: high
 status: active
 created: 2026-10-22
-updated: 2026-11-11
+updated: 2026-12-03
 ---
 
 ---
@@ -74,7 +76,7 @@ updated: 2026-11-11
 > - **代表贡献** 提出将世界银行打造为全球[[Knowledge Bank|知识银行]]的战略构想；发起全面发展框架（CDF）并联合[[International Monetary Fund|国际货币基金组织]]推行[[Poverty Reduction Strategy Papers|减贫战略文件]]（PRSPs）；创设[[Global Development Network|全球发展网络]]（GDN）以赋权全球南方本土学者。
 
 > [!citation-card] 沃尔芬森的“知识银行”战略奠基宣言
-> 我们长期从事发展经验的研究与传播工作。我们需要在华盛顿总部及全球范围内投资建设必要的信息与知识管理系统，以增强我们收集发展信息与实证经验的能力，并与广大客户共同分享。实际上，我们需要成为一家‘知识银行’。[[Argument_Zapp_2017_IJED|(Zapp, 2017, p. 4)]]
+> 我们长期从事发展经验的研究与传播工作。我们需要在华盛顿总部及全球范围内投资建设必要的信息与[[Knowledge Management|知识管理]]系统，以增强我们收集发展信息与实证经验的能力，并与广大客户共同分享。实际上，我们需要成为一家‘知识银行’。[[Argument_Zapp_2017_IJED|(Zapp, 2017, p. 4)]]
 >
 > *We have been in the business of researching and disseminating the lessons of development for a long time. [ . . . ] we need to invest in the necessary systems, in Washington and worldwide, that will enhance our ability to gather development information and experience, and share it with our clients. We need to become, in effect, the Knowledge Bank. (Wolfensohn, 1996)*
 
@@ -82,7 +84,7 @@ updated: 2026-11-11
 
 > [!timeline] 生平与职涯发展
 > - **1933 年** 出生于澳大利亚悉尼，先后就读于悉尼大学（法学学士）与哈佛商学院（工商管理硕士），青年时期曾代表澳大利亚击剑队参加 1956 年墨尔本奥运会。
-> - **1960–1980 年代** 活跃于伦敦与纽约投资银行界，先后出任施罗德银行（J. Henry Schroder）高管、所罗门兄弟公司（Salomon Brothers）执行合伙人，随后创办私人投资银行詹姆斯·沃尔芬森公司（James D. Wolfensohn, Inc.）。
+> - **1960–1980 年代** 活跃于伦敦与纽约投资银行界，先后出任施[[Alexandre de Rhodes|罗德]]银行（J. Henry Schroder）高管、所罗门兄弟公司（Salomon Brothers）执行合伙人，随后创办私人投资银行詹姆斯·沃尔芬森公司（James D. Wolfensohn, Inc.）。
 > - **1990 年代初** 深度介入公共文化与国际政策事务，出任纽约肯尼迪表演艺术中心与卡内基音乐厅董事会主席。
 > - **1995 年** 经美国总统比尔·克林顿提名，正式就任世界银行集团第九任行长。
 > - **1996 年** 在世行与 IMF 年会发表标志性演说，首次向国际社会提出建立“[[Knowledge Bank|知识银行]]”的战略纲领，并直言谴责阻碍发展的“腐败之癌”。[[Argument_Zapp_2017_IJED|(Zapp, 2017, p. 4)]]

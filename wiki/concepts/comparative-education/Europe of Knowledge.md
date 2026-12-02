@@ -7,7 +7,7 @@ aliases:
 summary: "欧盟在 20 世纪 90 年代中后期确立的超国家宏观政策话语与治理图式，将教育、科研与培训深度绑定于全球经济竞争与就业增长，把知识界定为可度量与可消费的商品，依托欧洲教育区建设与全景敞视式软法规训驱动成员国体制趋同"
 type: concept
 domain: "comparative-education"
-related_count: 33
+related_count: 35
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -22,6 +22,7 @@ related_concepts:
   - "[[Lifelong Learning]]"
   - "[[Neoliberalism]]"
   - "[[Academic Freedom]]"
+  - "[[Social Economy]]"
   - "[[Paradigm]]"
   - "[[European Education Space]]"
   - "[[Knowledge-Based Economy]]"
@@ -48,6 +49,7 @@ related_facts:
   - "[[European Commission]]"
   - "[[Lisbon Strategy]]"
   - "[[European Education Area]]"
+  - "[[European Education]]"
   - "[[OECD]]"
   - "[[Growth, Competitiveness, Employment]]"
   - "[[Teaching and Learning - Towards the Learning Society]]"
@@ -60,7 +62,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-27
-updated: 2026-11-19
+updated: 2026-12-03
 ---
 
 ---
@@ -74,7 +76,7 @@ updated: 2026-11-19
 > - **边界** 不等于成员国本土传统的文化认同培育方案，也不属于纯粹的[[Academic Freedom|学术自由]]交流合作设想。
 
 > [!citation-card] 知识欧洲作为权力-知识关系图式
-> 知识欧洲作为一种教育路径，被视为特定社会经济、政治、文化与教育[[Paradigm|范式]]的象征符号，与欧洲教育现实的特定建构紧密相连。正如欧盟所呈现的那样，知识欧洲实质上充当了欧洲联盟内部权力与知识关系的路线图或图式，展现了旨在形成欧洲教育区的密集话语与实践网络。[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|(Pasias & Roussakis, 2009, p. 480)]]
+> 知识欧洲作为一种教育路径，被视为特定[[Social Economy|社会经济]]、政治、文化与教育[[Paradigm|范式]]的象征符号，与[[European Education|欧洲教育]]现实的特定建构紧密相连。正如欧盟所呈现的那样，知识欧洲实质上充当了欧洲联盟内部权力与知识关系的路线图或图式，展现了旨在形成欧洲教育区的密集话语与实践网络。[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|(Pasias & Roussakis, 2009, p. 480)]]
 >
 > *As an approach to education, 'Europe of Knowledge' is sometimes considered as a signifier of a certain socio-economic, political, cultural and educational 'paradigm', identified with a certain construction of the European educational reality. In this sense, the way 'Europe of Knowledge' is presented by the EU actually serves as a 'roadmap' or a 'diagram' of 'power-knowledge' relations in the European Union, exemplifying the close nexus of discourses and practices that aim at the formation of a European Area of Education.*
 
@@ -106,7 +108,7 @@ updated: 2026-11-19
 > **经济工具主义与知识商品化** 探讨超国家政策[[Discourse|话语]]如何借助全球化与信息技术震荡的危机叙事，将教育从公共福祉领域改造为从属于市场效率与经济[[Competitiveness|竞争力]]的生产要素。
 
 > [!claim] [[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|Pasias and Roussakis (2009)]]
-> **危机修辞驱动的市场化话语建构** 乔治·帕西亚斯（George Pasias）与扬尼斯·鲁萨基斯（Yannis Roussakis）指出，[[European Commission|欧盟委员会]]在 20 世纪 90 年代相继发布的《[[Growth, Competitiveness, Employment|增长、竞争力、就业]]》（1993）与《[[Teaching and Learning - Towards the Learning Society|教与学：迈向学习型社会]]》（1995）白皮书，正式奠定了知识欧洲的市场导向话语。该话语将全球化、信息社会与技术科学（techno-science）预设为不可逆转的外部巨变，以此倒逼欧洲重塑教育结构；教育被直接界定为决定就业与社会凝聚的无形投资，个体在社会中的地位也被简化为其掌握工具性知识的能力。该话语深度吸纳[[OECD|经合组织]]、[[World Bank|世界银行]]与[[International Monetary Fund|国际货币基金组织]]的新自由主义信条，倡导削减公共教育开支、推行受教育者共同出资以及按可测量绩效拨款，从而将知识矮化为可消费、可折旧与可替换的商业产品。[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|(Pasias & Roussakis, 2009, pp. 482–484)]]
+> **危机修辞驱动的市场化话语建构** 乔治·帕西亚斯（George Pasias）与扬尼斯·鲁萨基斯（Yannis Roussakis）指出，[[European Commission|欧盟委员会]]在 20 世纪 90 年代相继发布的《[[Growth, Competitiveness, Employment|增长、竞争力、就业]]》（1993）与《[[Teaching and Learning - Towards the Learning Society|教与学：迈向学习型社会]]》（1995）白皮书，正式奠定了知识欧洲的市场导向话语。该话语将全球化、信息社会与技术科学（techno-science）预设为不可逆转的外部巨变，以此推动欧洲重塑教育结构；教育被直接界定为决定就业与社会凝聚的无形投资，个体在社会中的地位也被简化为其掌握工具性知识的能力。该话语深度吸纳[[OECD|经合组织]]、[[World Bank|世界银行]]与[[International Monetary Fund|国际货币基金组织]]的新自由主义信条，倡导削减公共教育开支、推行受教育者共同出资以及按可测量绩效拨款，从而将知识矮化为可消费、可折旧与可替换的商业产品。[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|(Pasias & Roussakis, 2009, pp. 482–484)]]
 
 > [!claim] Chou & Ravinet
 > **从政策边缘向战略核心的定位转移与干预合法化** 周孟萱（Meng-Hsuan Chou）与波琳·拉维内（Pauline Ravinet）基于欧洲高等教育区域政策演进指出，2000 年[[Lisbon Strategy|里斯本战略]]与欧洲 2020 战略将一体化整体目标锚定于建设“知识欧洲”，促使高等教育部门迅速从[[EU|欧洲共同体]]决策的边缘地带上升至核心战略枢纽。[[Knowledge-Based Economy|知识经济]]话语将原本属于文化交流维度的[[Student Mobility|学生流动]]重新诠释为向欧盟统一大市场输送高素质技能劳动力与创新活力的关键支撑；这种战略再定位突破了条约对超国家教育立法权的宪制约束（[[Subsidiarity Principle|辅助性原则]]），为[[European Commission|欧盟委员会]]合法运用深层协调工具、深度介入成员国高等教育体制提供了坚实的政治与话语合法性基础。[[Argument_Chou_2017_PolSoc|(Chou & Ravinet, 2017, pp. 147–148)]]

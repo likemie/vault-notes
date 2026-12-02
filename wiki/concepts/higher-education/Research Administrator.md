@@ -12,10 +12,10 @@ aliases:
 summary: "刻画高等教育与学术机构中从事科研基金申请、伦理合规审查、成果转化与项目推进的专业行政人员群体。他们多具备博士或高级学术训练背景，处于学术人员与基层行政之间的边界地带，通过邻近科研、学术转译与对学者的照料建立合法学术主体性，同时服从学术人员在知识生产中的核心地位。"
 type: concept
 domain: "higher-education"
-related_count: 27
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 45
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 tags:
   - level/higher-education
   - theme/academic-profession
@@ -29,36 +29,54 @@ related_concepts:
   - "[[University Corporate Engagement Professional]]"
   - "[[Champ]]"
   - "[[Institutional Review Board]]"
+  - "[[Boundary Spanner]]"
+  - "[[Knowledge Management]]"
   - "[[Research Proposal]]"
   - "[[Knowledge Mobilisation]]"
   - "[[Research Universities]]"
   - "[[Professional Support Staff]]"
   - "[[Research Question]]"
   - "[[Enabling Bureaucracy]]"
+  - "[[Gatekeepers]]"
+  - "[[Document]]"
+  - "[[Neoliberalism]]"
+  - "[[Competitiveness]]"
+  - "[[Knowledge Mediation]]"
   - "[[Policy Translation]]"
   - "[[Blended Professional]]"
   - "[[Theoretical Perspective]]"
   - "[[Academic Precarity]]"
+  - "[[Variable]]"
   - "[[Discourse]]"
 related_theories:
   - "[[Cycle of Credit]]"
+  - "[[Institutional Isomorphism]]"
+  - "[[Knowledge Integration]]"
   - "[[Davies' Subjectification Theory]]"
   - "[[Post-structuralism]]"
 related_methods:
   - "[[Qualitative Interview]]"
   - "[[Active Listening]]"
+  - "[[Mixed Methods Research]]"
+  - "[[Effect Size]]"
+  - "[[Systematic Review]]"
+  - "[[Exploratory Sequential Design]]"
   - "[[Semi-structured Interview]]"
   - "[[In-depth Interview]]"
 related_instruments: []
 related_persons: []
-related_facts: []
+related_facts:
+  - "[[European Commission]]"
+  - "[[European Competence Framework for Research Managers]]"
 related_arguments:
   - "[[Argument_VanderKloet_Campisi_2023_JHEPM]]"
   - "[[Argument_DeJong_2026_SHE]]"
+  - "[[Argument_DeJong_2024_SHE]]"
+  - "[[Argument_Hofinghoff_Oliveira_2026_JRMA]]"
 confidence: high
 status: draft
 created: 2026-11-25
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 
 ---
@@ -99,7 +117,7 @@ updated: 2026-12-02
 > - **情感劳动与照料取向** 将支持处于高压考评生态下的教师视为自身价值来源，通过耐心安抚、流程代办与心理支持构筑信任同盟。[[Argument_VanderKloet_Campisi_2023_JHEPM|(Vander Kloet & Campisi, 2023, pp. 667–668)]]
 > - **资源转化与跨界统筹** 依托[[Cycle of Credit|信用循环]]介入师资招募启动资源配置、[[Institutional Review Board|伦理审查委员会]]（Institutional Review Board, IRB）合规转译、多元博士生源培育与全国学术网络比对，直接打通并加速学术产出环节。[[Argument_DeJong_2026_SHE|(de Jong, 2026, pp. 1244–1250)]]
 > - **外部资助全周期实务与跨校网络联动** 专攻资助机会识别、财务预算与伦理合规拟定、校内多方审批及结题报告，体察学术与行政工作的节奏差异，并依托跨校专业网络共享申报标准与同行经验。[[Argument_DeJong_2024_SHE|(de Jong & del Junco, 2024, pp. 1050–1052)]]
-> - **跨项目知识协调与学习促进功能** 在项目化与跨学科的大学科研生态中，科研管理者不仅处理申报合规，还作为边界跨越者承担组织知识协调、理解信息流转、培训赋能与开放共享文化培育等[[Knowledge Management|知识管理]]职能，且资深从业者更偏重战略统筹协调。[[Argument_Hofinghoff_Oliveira_2026_JRMA|(Höfinghoff & Oliveira, 2026)]]
+> - **跨项目知识协调与学习促进功能** 在项目化与跨学科的大学科研生态中，科研管理者不仅处理申报合规，还作为[[Boundary Spanner|边界跨越者]]承担组织知识协调、理解信息流转、培训赋能与开放共享文化培育等[[Knowledge Management|知识管理]]职能，且资深从业者更偏重战略统筹协调。[[Argument_Hofinghoff_Oliveira_2026_JRMA|(Höfinghoff & Oliveira, 2026)]]
 
 > [!logic-map]- 要素关系
 > ```mermaid
@@ -141,7 +159,7 @@ updated: 2026-12-02
 > **规范守门与外部合法性维护** 剖析科研管理人员如何借跨校专业网络形成共享竞争标准，在基金辅导与校内筛选中传导市场逻辑、推动全行业科研趋同，同时维持高校对外部资助方的制度合法性。
 
 > [!claim] [[Argument_DeJong_2024_SHE|de Jong & del Junco (2024)]]
-> **市场中介、立项守门人与跨校科研趋同推演** [[Argument_DeJong_2024_SHE|de Jong and del Junco (2024)]] 综合高校专业支持文献与[[Institutional Isomorphism|制度同构]]视角指出，科研管理人员在机构内直接撰写或审阅大量基金申请书，并在申报培训中向学者传递资助方政策、“游戏规则”与竞争标准，充当新自由主义市场与研究者之间的中介。依托跨校同行网络，科研管理人员围绕研究者履历、选题与方法的“竞争力”逐步凝聚跨校共识，并在校内预审时以守门人身份裁决哪些课题获得机构支持；此类共有模板借培训与筛人不断复制，在理论上可能比学者群体内部交流更强力地推动科研走向趋同，并在[[Cycle of Credit|信用循环]]中加快声誉向经费的转化速率；与此同时，他们将外部资助要求转为内部规范，又关键性地守护了高等教育体系的外部合法性（pp. 1051–1052, 1054–1056, 1058）。
+> **市场中介、立项[[Gatekeepers|守门人]]与跨校科研趋同推演** [[Argument_DeJong_2024_SHE|de Jong & del Junco (2024)]] 综合高校专业支持[[Document|文献]]与[[Institutional Isomorphism|制度同构]]视角指出，科研管理人员在机构内直接撰写或审阅大量基金申请书，并在申报培训中向学者传递资助方政策、“游戏规则”与竞争标准，充当[[Neoliberalism|新自由主义]]市场与研究者之间的中介。依托跨校同行网络，科研管理人员围绕研究者履历、选题与方法的“[[Competitiveness|竞争力]]”逐步凝聚跨校共识，并在校内预审时以守门人身份裁决哪些课题获得机构支持；此类共有模板借培训与筛人不断复制，在理论上可能比学者群体内部交流更强力地推动科研走向趋同，并在[[Cycle of Credit|信用循环]]中加快声誉向经费的转化速率；与此同时，他们将外部资助要求转为内部规范，又关键性地守护了高等教育体系的外部合法性（pp. 1051–1052, 1054–1056, 1058）。
 
 ---
 
@@ -149,7 +167,7 @@ updated: 2026-12-02
 > **知识管理透镜与可见度缺口** 揭示科研管理者在项目化大学中承担的跨边界知识连接与学习促进职能，以及此类职能因未被胜任力框架显性界定而面临的制度性忽视。
 
 > [!claim] [[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff and Oliveira (2026)]]
-> **关系型知识协调核心与框架隐性嵌合** [[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff and Oliveira (2026)]] 通过整合[[Knowledge Management|知识管理]]框架与欧洲高校科研管理者调研发现，科研管理者在日常工作中普遍高度倚重学习与文化促进（如培训指导、知识经纪与开放共享文化）及对机构信息流转过程的理解，且职业资历越深越转向战略与管理维度的知识协调。然而，对比欧盟委员会发布的[[European Competence Framework for Research Managers|欧洲科研管理者胜任力框架]]（RM Comp）发现，框架虽在沟通、协作与战略规划中功能性地触及部分行为，却将大多数知识管理能力以隐性、碎片化方式分散嵌入各能力簇，且完全缺少知识管理基础方法与知识动态意识。缺乏明确的概念可见度，会使科研管理中的关系协调与知识整合工作更易作为无形劳动被吸收到常规事务中，从而加剧负荷压力与职业倦怠风险。
+> **关系型知识协调核心与框架隐性嵌合** [[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff and Oliveira (2026)]] 通过整合[[Knowledge Management|知识管理]]框架与欧洲高校科研管理者调研发现，科研管理者在日常工作中普遍高度倚重学习与文化促进（如培训指导、[[Knowledge Mediation|知识经纪]]与开放共享文化）及对机构信息流转过程的理解，且职业资历越深越转向战略与管理维度的知识协调。然而，对比[[European Commission|欧盟委员会]]发布的[[European Competence Framework for Research Managers|欧洲科研管理者胜任力框架]]（RM Comp）发现，框架虽在沟通、协作与战略规划中功能性地触及部分行为，却将大多数知识管理能力以隐性、碎片化方式分散嵌入各能力簇，且完全缺少知识管理基础方法与知识动态意识。缺乏明确的概念可见度，会使科研管理中的关系协调与[[Knowledge Integration|知识整合]]工作更易作为无形劳动被吸收到常规事务中，从而加剧负荷压力与职业倦怠风险。
 
 ---
 
@@ -159,7 +177,7 @@ updated: 2026-12-02
 > | **知识邻近性与意义建构命题** | 借助参与课题论证与[[Policy Translation\|政策转译]]的智力邻近性，在非教职轨道上确立合法学术主体性 | 大学科研办公室、跨学科研究中心与学术辅助平台分析 | [[Argument_VanderKloet_Campisi_2023_JHEPM\|Vander Kloet and Campisi (2023)]] |
 > | **关照同盟与边界协商命题** | 通过情感劳动与照料实践软化学术与行政界限，构建协作共生同盟以稳固职业认同 | 高校行政与学术人员权力互动、学术劳动力边界研究 | [[Argument_VanderKloet_Campisi_2023_JHEPM\|Vander Kloet and Campisi (2023)]] |
 > | **信用循环资源调控命题** | 通过启动经费游说、伦理审批转译、多元生源培育与同行比对直接促成并加速科研产出 | 研究型大学科研支持全周期、[[Enabling Bureaucracy\|赋能型官僚制]]与知识生产机制研究 | [[Argument_DeJong_2026_SHE\|de Jong (2026)]] |
-> | **规范守门与科研趋同命题** | 借申报培训与校内预审传导跨校共享竞争力标准，推动研究趋同并维系外部合法性 | 基金资助辅导、校内预审制度化与高校[[Institutional Isomorphism\|制度同构]]研究 | [[Argument_DeJong_2024_SHE\|de Jong and del Junco (2024)]] |
+> | **规范守门与科研趋同命题** | 借申报培训与校内预审传导跨校共享竞争力标准，推动研究趋同并维系外部合法性 | 基金资助辅导、校内预审制度化与高校[[Institutional Isomorphism\|制度同构]]研究 | [[Argument_DeJong_2024_SHE\|de Jong & del Junco (2024)]] |
 > | **知识协调透镜与框架隐性化** | 科研管理以学习促进与跨界知识协调为核心，但 RM Comp 仅隐性分散覆盖并缺失 KM 基础概念 | 欧洲高校科研管理职业化、RM Comp 框架修订与分层培训设计 | [[Argument_Hofinghoff_Oliveira_2026_JRMA\|Höfinghoff and Oliveira (2026)]] |
 
 ---
@@ -168,9 +186,9 @@ updated: 2026-12-02
 > - **2000s — 无形劳动力与第三空间的提出** 国际高等教育学者开始关注大学里处于学术与行政交叉地带的[[Blended Professional|混合型专业人员]]，指出其作为无形劳动力的组织贡献。
 > - **2010s — 专业化推进与学术边界争议** 随着科研资助竞争加剧与合规问责趋紧，科研管理逐步演变为具备独立职业伦理与准入标准的专门化职业，同时也引发了专任教师关于行政权力扩张的警惕。
 > - **2023 — 主体化[[Theoretical Perspective|理论视角]]下的科研管理主体建构** 范德克洛特与坎皮西引入主体化理论，揭示科研管理人员如何在逃避[[Academic Precarity|学术不稳定状态]]、邻近科研以及关照教师的过程中建构有意义的学术主体地位。[[Argument_VanderKloet_Campisi_2023_JHEPM|(Vander Kloet & Campisi, 2023)]]
-> - **2024 — 科研趋同假说与信用循环分析议程确立** [[Argument_DeJong_2024_SHE|de Jong and del Junco (2024)]] 系统梳理既有文献证实科研管理人员居研究频次首位，并结合制度理论与信用循环提出其通过守门与培训推动科研趋同、维系大学合法性的检验框架（pp. 1048, 1054–1058）。
+> - **2024 — 科研趋同假说与信用循环分析议程确立** [[Argument_DeJong_2024_SHE|de Jong & del Junco (2024)]] 系统梳理既有文献证实科研管理人员居研究频次首位，并结合制度理论与信用循环提出其通过守门与培训推动科研趋同、维系大学合法性的检验框架（pp. 1048, 1054–1058）。
 > - **2026 — 信用循环与科研资源管理贡献的实证阐明** de Jong 将关注重心从主体身份延伸至学术产出贡献，借助信用循环证实科研管理人员在启动支持、伦理转译、多元生源与设备批复上直接推动知识发展。[[Argument_DeJong_2026_SHE|(de Jong, 2026, pp. 1244–1250)]]
-> - **2026 — 知识管理胜任力实证与欧洲胜任力框架对齐评估** [[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff and Oliveira (2026)]] 对欧洲高校 119 名科研管理者开展混合方法调查，揭示知识管理作为理解科研管理核心活动的概念透镜，并定位[[European Competence Framework for Research Managers|RM Comp]] 中 KM 胜任力的隐性化与结构缺口。
+> - **2026 — 知识管理胜任力实证与欧洲胜任力框架对齐评估** [[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff and Oliveira (2026)]] 对欧洲高校 119 名科研管理者开展[[Mixed Methods Research|混合方法]]调查，揭示知识管理作为理解科研管理核心活动的概念透镜，并定位[[European Competence Framework for Research Managers|RM Comp]] 中 KM 胜任力的隐性化与结构缺口。
 
 ---
 
@@ -181,10 +199,10 @@ updated: 2026-12-02
 
 > [!empirical-divider]
 
-> [!ref-table]- 其他实证结果（无效应量）
+> [!ref-table]- 其他实证结果（无[[Effect Size|效应量]]）
 > <span class="concept-other-empirical-table-marker" aria-hidden="true"></span>
 >
-> | 研究 | 样本与情境 | 研究设计 | 变量或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
+> | 研究 | 样本与情境 | 研究设计 | [[Variable\|变量]]或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
 > |---|---|---|---|---|---|---|
 > | [[Argument_DeJong_2024_SHE\|de Jong & del Junco (2024, pp. 1048, 1051–1052, 1054)]] | 1992–2021 年 54 篇英语高校专业支持人员实证研究 | [[Systematic Review\|系统综述]]（Gioia 归纳编码与引文文献集成统计） | 岗位文献分布、跨校网络兼职比例与基金申请介入比例 | 科研管理人员相关文献计 15 篇（占 54 篇文献首位）；综述引用全球调查显示近四分之三（约 75%）科研管理者同时担任跨校专业网络管理者，且参与撰写或审阅高达半数（50%）基金申请 | — | 文献统计仅反映英语学术索引库分布（英、澳占近半数），介入比例与网络兼职率转引自既有多国调查 |
 > | [[Argument_Hofinghoff_Oliveira_2026_JRMA\|Höfinghoff and Oliveira (2026)]] | 欧洲高校 $N = 119$ 名科研管理者（EU-27 $n = 111$，女性 74.8%，校级中心部门 73.1%，项目前 76.5%、项目中后期 52.9%） | [[Exploratory Sequential Design\|探索性序列混合方法]]（框架内容分析 + 5 点李克特在线调查 + 非参数检验） | 三大 KM 胜任力簇感知重要性、理解机构信息流及资历差异 | 学习与文化促进 $M = 3.90$、战略与管理 $M = 3.74$、技术与内容 $M = 3.58$；最高单条目“理解机构知识与信息过程” $M = 4.53$（$SD = 0.734$）；战略与管理簇中位数随资历从基础级 $3.32$ 升至专家级 $4.20$ | 簇间差异（H04）与资历对战略簇影响（H01）均显著；部门位置与院校规模（H02–H03）不显著 | 非概率抽样与自陈重要度评估，且高资历样本（平均 $9.74$ 年）占比较高，向外推演需结合职业阶段与区域背景 |
@@ -212,6 +230,6 @@ updated: 2026-12-02
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_VanderKloet_Campisi_2023_JHEPM|Vander Kloet and Campisi (2023)]] — [[In-depth Interview|深度访谈]]加拿大 5 所大学 19 位科研管理人员，揭示其如何通过远离学术不稳定状态、智力邻近科研与关照教师来确立合法学术主体性。
-> - [[Argument_DeJong_2024_SHE|de Jong and del Junco (2024)]] — 综述 54 篇高校专业支持文献发现科研管理人员以 15 篇居首，参与撰改半数基金申请并借守门与跨校网络影响科研趋同（pp. 1048, 1054–1056）。
+> - [[Argument_DeJong_2024_SHE|de Jong & del Junco (2024)]] — 综述 54 篇高校专业支持文献发现科研管理人员以 15 篇居首，参与撰改半数基金申请并借守门与跨校网络影响科研趋同（pp. 1048, 1054–1056）。
 > - [[Argument_DeJong_2026_SHE|de Jong (2026)]] — 基于美国研究型大学 22 位专业支持人员（含 6 位科研管理者）的访谈，阐明其通过资源转化直接推动知识产出（pp. 1244–1250）。
 > - [[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff and Oliveira (2026)]] — 基于欧洲高校 119 名科研管理者调查与 RM Comp 内容映射，揭示学习促进与知识经纪的核心地位及资历对战略协调的强化效应。

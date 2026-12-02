@@ -1,5 +1,5 @@
 ---
-summary: "论文集整体论证：经合组织教育研究与创新中心（CERI）系统检视跨国教育研究利用的结构性困境，从概念演进、行动者与中介机制到多方共创与系统论范式，提出激活整体教育证据生态系统的行动蓝图"
+summary: "编著整体论证：经合组织教育研究与创新中心（CERI）系统检视跨国教育研究利用的结构性困境，从概念演进、行动者与中介机制到多方共创与系统论范式，提出激活整体教育证据生态系统的行动蓝图"
 type: argument
 subtype: edited-volume-overview
 publication_type: edited-volume
@@ -7,7 +7,7 @@ title: "Argument_Revai(Ed.)_2022_OECD"
 argument_key: "Argument_Revai(Ed.)_2022_OECD"
 argument_display_title: "Who cares about using education research in policy and practice?: Strengthening research engagement"
 argument_kind: "edited-volume"
-argument_related_count: 66
+argument_related_count: 67
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -54,6 +54,7 @@ related_concepts:
   - "[[Third Space Discourse]]"
   - "[[Democratising Evidence]]"
   - "[[Knowledge Mediation]]"
+  - "[[Knowledge Management]]"
   - "[[Research Problem]]"
   - "[[International Education]]"
   - "[[Self-report Bias]]"
@@ -106,7 +107,7 @@ sources:
 part_of: null
 status: draft
 created: 2026-09-12
-updated: 2026-11-11
+updated: 2026-12-03
 ---
 
 ---
@@ -114,8 +115,8 @@ updated: 2026-11-11
 > [!volume-profile] 编著档案
 > - **核心议题** 剖析教育系统为何长期面临教育研究生产与政策实践应用严重脱节的顽疾，系统梳理跨国[[Knowledge Mobilisation\|知识动员]]机制、中介机构演进、多主体[[Knowledge Co-production\|知识共创]]与[[Evidence Ecosystem\|证据生态系统]]构建。
 > - **材料边界** 依据[[OECD\|经合组织]]（OECD）[[Centre for Educational Research and Innovation\|教育研究与创新中心]]（CERI）“[[Strengthening the Impact of Education Research Project\|强化教育研究影响力项目]]”（Strengthening the Impact of Education Research）2021 年对 29 国 37 个教育系统教育部开展的政策调查（[[Strengthening the Impact of Education Research Policy Survey]]）实证数据、前言致谢、执行摘要及全书 11 个核心章节。
-> - **章节关系** 全书采用“[[Concept Mapping\|概念图]]景奠基（Part I）➔ 行动者与促成机制实证剖析（Part II）➔ 理解研究应用的新路径与实践前瞻（Part III）”的三大板块递进推进架构，汇聚多国教育学者、跨领域政策专家与一线决策者的多元视点。
-> - **使用方式** 作为全书结构导航与全系统知识沉淀入口，统摄教育知识动员、[[Evidence-Informed Decision-Making\|证据知情决策]]与证据生态系统等核心议题的研究网络。
+> - **章节关系** 全书采用“[[Concept Mapping\|概念图]]景梳理（Part I）➔ 行动者与促成机制实证剖析（Part II）➔ 理解研究应用的新路径与实践前瞻（Part III）”的三大板块递进推进架构，汇聚多国教育学者、跨领域政策专家与一线决策者的多元视点。
+> - **使用方式** 作为全书结构导航与全系统知识汇集入口，涵盖教育知识动员、[[Evidence-Informed Decision-Making\|证据知情决策]]与证据生态系统等核心议题的研究网络。
 
 ---
 
@@ -123,7 +124,7 @@ updated: 2026-11-11
 > 为什么在各国持续扩大教育研究投资并大范围提倡[[Evidence-Based Policy-Making|循证决策]]的背景下，教育研究依然难以在政策与课堂教学实践中得到系统化、规模化应用？究竟是何种机制、制度障碍与行动者互动模式决定了教育证据能否真正进入决策与实践？（pp.3, 11, 16）
 
 > [!volume-argument] 编者组织主张
-> - **共同问题** 将分散的知识传播孤岛、中介机构职能分化、教师与政策制定者参与不足，以及学术评价体制对跨界合作的阻碍，统摄于“[[Evidence Ecosystem\|证据生态系统]]的系统性激活与质量治理”这一统一问题框架之下。（pp.11–13）
+> - **共同问题** 将分散的知识传播孤岛、中介机构职能分化、教师与政策制定者参与不足，以及学术评价体制对跨界合作的阻碍，整合于“[[Evidence Ecosystem\|证据生态系统]]的系统性激活与质量治理”这一统一问题框架之下。（pp.11–13）
 > - **组织逻辑** 从批判早期的线性[[Knowledge Transfer\|知识转移]]单向管道出发，逐步递进至考察中介机构与多方关系网络，最终升华至以[[Complexity Theory\|复杂适应系统]]论审视研究生产、中介与使用的动态反馈回路，为政策调查实证发现提供多[[Discipline-Based Theory\|学科理论]]透镜。（pp.18–22）
 > - **整体贡献** 突破了单一关注“研究产出供给”或“教师素养需求”的二元割裂，明确提出“在促成机制中探究何者有效”（What works in what works）的元研究命题，确立了以[[Knowledge Co-production\|知识共创]]、双向中介与激励机制重塑为核心的国家级证据治理战略路线。（pp.12–13, 237–243）
 
@@ -137,7 +138,7 @@ updated: 2026-11-11
 > [!volume-structure] 全书结构
 > - **Part I: Conceptual landscape and the evolution of the [[Champ\|field]]（Ch. 1–3）** [[Concept Mapping\|概念图]]景与领域演进。从历史视阈梳理证据知情政策与实践（EIPP）[[Discourse|话语]]变迁，辨析研究、证据与知识的边界，系统评述与比较主流[[Knowledge Mobilisation\|知识动员]]模型，考证[[Educational Brokerage Agency\|教育中介机构]]的发展脉络与体制困境。（pp.14–74）
 > - **Part II: Actors and mechanisms facilitating [[Research Utilization\|Research Use]] in policy and practice（Ch. 4–7）** 促进研究应用的行动者与机制。全面呈现 [[OECD]] 跨国政策调查核心数据，描绘国家与地方教育系统中促进研究利用的组织与个人行动者图景，分类诊断促成机制与结构性障碍，借鉴医疗与环境等跨行业证据应用经验，并提出中介机制本身的循证标准。（pp.75–164）
-> - **Part III: New approaches to understanding research use（Ch. 8–11）** 理解研究应用的新路径与未来方向。从知识共建（Co-construction）、实践情境中的[[Quality Use of Research Evidence Framework\|高质量研究使用]]（Quality Use of Research）、多利益相关者争议视角（涵盖工会、政府与基金会），最终汇聚收束为改善研-政-学深度联动的系统性治理启示。（pp.165–245）
+> - **Part III: New approaches to understanding research use（Ch. 8–11）** 理解研究应用的新路径与未来方向。从知识共建（Co-construction）、实践情境中的[[Quality Use of Research Evidence Framework\|高质量研究使用]]（Quality Use of Research）、多利益相关者争议视角（涵盖工会、政府与基金会），最终归纳为改善研-政-学深度联动的系统性治理启示。（pp.165–245）
 
 > [!volume-map]- 全书组织逻辑架构图
 > ```mermaid
@@ -175,7 +176,7 @@ updated: 2026-11-11
 > [!volume-tools] 理论与方法工具箱
 > - **[[Knowledge Mobilisation]]** 全书核心概念基石，涵盖从早期的线性转移（Push/Pull）向关系网络、知识到行动（KTA）及复杂系统论模型的深度演进。（pp.18–20, 33–54）
 > - **[[Evidence-Informed Practice]] / [[Evidence-Informed Decision-Making\|证据知情决策]]** 作为替代狭隘工具主义有效性教条（What Works）的审慎[[Epistemic Stances\|认识论立场]]，强调外部研究证据与实践者专业智慧的有机融合。（pp.17–18, 146–162）
-> - **[[Evidence Ecosystem]]** 统摄全书系统论视角的宏观框架，将研究生产、综合、翻译、中介与本土实践视为具有自组织特征与动态反馈的生态网络。（pp.20, 148–155）
+> - **[[Evidence Ecosystem]]** 贯穿全书系统论视角的宏观框架，将研究生产、综合、翻译、中介与本土实践视为具有自组织特征与动态反馈的生态网络。（pp.20, 148–155）
 > - **[[Survey Research\|调查研究]]法（[[Survey Research]]）** [[OECD]] 政策调查依托标准化跨国[[Questionnaire\|问卷]]与半结构化[[In-depth Interview\|深度访谈]]，对 29 国 37 个教育系统教育部进行系统画像与跨国比较。（pp.25–27, 75–124）
 > - **关键词** 知识动员（Knowledge Mobilisation）、证据知情政策与实践（EIPP）、中介机构（Brokerage Agencies）、[[Knowledge Co-production\|知识共创]]（Co-production）、高质量[[Research Utilization\|研究使用]]（Quality Use of Research）、证据生态系统（Evidence Ecosystem）。
 
@@ -202,7 +203,7 @@ updated: 2026-11-11
 >   - Ch. 04 [[Argument_Hill_2022_FacilitatingActors]]。Jordan Hill 基于 OECD 跨国政策调查（29 国 37 个教育系统）实证数据，全景刻画促进研究应用的 17 类组织行动者与个体专业角色，揭示大学垄断生产、实践组织边缘化、部委依附生产而非促成转化、教师被局限为被动数据收集客体，以及政策制定者人际网络沦为狭隘“交易型”接触等系统性结构断层。
 >   - Ch. 05 [[Argument_Torres_2022_BarriersMechanisms]]。José Manuel Torres 基于 OECD 政策调查（29 国 37 个教育系统）数据，构建信息、互动、个体、结构与文化五维影响因素类型学（[[Typology of Factors Influencing Research Use]]），实证映射机制与障壁分布，揭示互动与资助高企而能力与战略匮乏的结构性失衡，解构“机制短缺”的认知悖论，剖析科研委托倒置于需求识别的供给驱动病理，并倡导复杂系统协同治理战略。
 >   - Ch. 07 [[Argument_Gough_2022_EvidenceOnEIPP]]。[[David Gough]]、[[Jonathan Sharples]] 与 Chris Maidment 深入反思知识中介机构自身的“循证赤字”，提出指导中介实践的五大支柱：既有生态需求分析、外层社会政治系统整合、基于行为改变机制的[[Theory of Change\|变革理论]]、透明严谨的六维[[Evidence Standards\|证据标准]]与适切功效主张，以及针对最终受益人成效的因果评估与元研究积累。
->   - Ch. 09 [[Argument_Rickinson_2022_UsingResearchWell]]。[[Mark Rickinson]] 等人基于澳大利亚[[Monash Q Project\|莫纳什 Q 项目]]对 4 州 906 名教育工作者的实证调查，系统阐述[[Quality Use of Research Evidence Framework\|高质量研究证据使用框架]]（QURE）的理论内核与多层使能结构，提炼实践端界定优质使用的六大核心特征，揭示[[School Leadership\|学校领导力]]示范与[[Professional Learning Community\|专业学习共同体]]的显著正向作用，以及压倒性时间赤字构成的制度瓶颈。
+>   - Ch. 09 [[Argument_Rickinson_2022_UsingResearchWell]]。[[Mark Rickinson]] 等人基于澳大利亚[[Monash Q Project\|莫纳什 Q 项目]]对 4 州 906 名教育工作者的实证调查，系统阐述[[Quality Use of Research Evidence Framework\|高质量研究证据使用框架]]（QURE）的理论核心与多层使能结构，提炼实践端界定优质使用的六大核心特征，揭示[[School Leadership\|学校领导力]]示范与[[Professional Learning Community\|专业学习共同体]]的显著正向作用，以及压倒性时间赤字构成的制度瓶颈。
 >   - Ch. 10 [[Argument_Bangs_2022_PerspectivesOnResearch]]。汇集学者（[[Dirk Van Damme\|Van Damme]]）、美国联邦科学资助长官（Schneider）、全球最大教师工会领袖（Bangs & Henry）、一线兼任大学教员的中小学校长（Nagy）、国家级试点评估专家（Prøitz）、大型慈善基金会副总裁（Tseng）与国家教师研修院学者（Yurita）的多元交锋，系统反思教育科研供给侧质量与[[Replication in Education Research\|复现危机]]，提出 SEER 循证卓越标准、教师工会证据倡导、校本[[Action Research\|行动研究]]共创与[[Third Space Discourse\|第三空间]]伙伴关系，倡导推进[[Democratising Evidence\|证据民主化]]以终结榨取式科研，并深刻警惕功利主义“可用性修辞”对离群弱势群体的制度性排斥。
 > - **优先处理章节**
 >   - Ch. 11（Révai）：全书总结与未来系统性政策行动蓝图。
@@ -219,7 +220,7 @@ updated: 2026-11-11
 > - **Ch. 05 — Facilitating Research Use: Scary Barriers (and Super Mechanisms)** [[Argument_Torres_2022_BarriersMechanisms]] — 构建五维影响因素类型学，基于 29 国 37 个教育系统调查数据实证测度促成机制与阻碍障壁，揭示机制数量与障壁感知的错配悖论，以及科研委托倒置于需求识别的制度化脱节。
 > - **Ch. 06 — Linking Research, Policy and Practice: Learning from Other Sectors** Argument_Boaz_2022_LinkingOtherSectors — 跨行业审视医疗、农业与环境等领域 500 余家促进研究应用的机构实践，提炼对教育领域的借鉴启示。
 > - **Ch. 07 — Evidence on Evidence-Informed Policy and Practice** [[Argument_Gough_2022_EvidenceOnEIPP]] — 探讨中介举措如何自身实现循证，提出需求分析、系统情境整合、[[Theory of Change\|变革理论]]、[[Evidence Standards\|证据标准]]与成效评估五大中介支柱。
-> - **Ch. 08 — Communication, Collaboration and [[Knowledge Co-production\|co-production]] in Research: Challenges and Benefits** Argument_Halasz_2022_CoProduction — 从知识共创视角反思研究应用与影响力，结合创新与知识管理路径探讨合作生产的制度收益与文化挑战。
+> - **Ch. 08 — Communication, Collaboration and [[Knowledge Co-production\|co-production]] in Research: Challenges and Benefits** Argument_Halasz_2022_CoProduction — 从知识共创视角反思研究应用与影响力，结合创新与[[Knowledge Management|知识管理]]路径探讨合作生产的制度收益与文化挑战。
 > - **Ch. 09 — Using Research Well in Educational Practice** [[Argument_Rickinson_2022_UsingResearchWell]] — 基于澳大利亚[[Monash Q Project\|莫纳什 Q 项目]]对 906 名教育者的实证调查，阐述[[Quality Use of Research Evidence Framework\|高质量研究证据使用框架]]（[[Quality Use of Research Evidence Framework\|QURE]]）的核心内涵、六大实践表征与[[School Leadership\|学校领导力]]及时间支撑策略。
 > - **Ch. 10 — Perspectives on Education Research** [[Argument_Bangs_2022_PerspectivesOnResearch]] — 汇集学者、官方资助者、工会领袖与一线校长等多元视点，围绕学科自主建制、SEER 循证卓越标准、工会证据倡导、校本[[Action Research\|行动研究]]、[[Third Space Discourse\|第三空间]]伙伴关系、[[Democratising Evidence\|证据民主化]]与反思功利主义修辞展开系统论辩。
 > - **Ch. 11 — Improving Research-Policy-Practice Engagement: Lessons Learnt and Ways Forward** Argument_Revai_2022_WaysForward — 整合全书研究发现与政策调查结果，提炼促进研-政-学深度协同的六大核心战略，描绘未来系统性治理蓝图。
@@ -232,9 +233,9 @@ updated: 2026-11-11
 > - **资料价值** 既是一部系统总结近三十年国际证据知情政策与实践（EIPP）思想史的高端学术专著，也是政策制定者、中介机构与[[School Leadership\|学校领导]]者[[Design-Based Research\|设计研究]]转化制度的战略行动指南。
 
 > [!volume-limits] 使用边界
-> - **不能直接代表单章观点** Overview 旨在统摄编者组织主张与全书整体框架，各章作者的独立理论假定、案例考证与实证模型详见分章 Argument。
+> - **不能直接代表单章观点** Overview 旨在概括编者组织主张与全书整体框架，各章学者的独立理论假定、案例考证与实证模型详见分章 Argument。
 > - **调查数据的[[Self-report Bias\|自陈偏差]]限制** OECD 政策调查数据主要来源于各参与国教育部的官方统一填报与高级官员[[In-depth Interview\|深度访谈]]，反映的是国家/地方最高教育行政部门的主观认知，可能与一线学校教师的真实体感存在落差。
-> - **章节[[Heterogeneity\|异质性]]** 各章作者在[[Epistemic Stances\|认识论立场]]（如循证医学[[Positivism\|实证主义]] vs 批判性[[Constructivist Paradigm\|社会建构主义]]）上存在深刻分歧，引用时必须精准回到具体章节的情境脉络。
+> - **章节[[Heterogeneity\|异质性]]** 各章学者在[[Epistemic Stances\|认识论立场]]（如循证医学[[Positivism\|实证主义]] vs 批判性[[Constructivist Paradigm\|社会建构主义]]）上存在深刻分歧，引用时必须精准回到具体章节的情境脉络。
 
 ---
 

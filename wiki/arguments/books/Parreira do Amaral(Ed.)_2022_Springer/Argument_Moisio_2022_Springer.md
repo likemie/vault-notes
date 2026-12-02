@@ -9,7 +9,7 @@ title: "Argument_Moisio_2022_Springer"
 argument_key: "Argument_Moisio_2022_Springer"
 argument_display_title: "In what sense a geopolitical knowledge-based economy? In M"
 argument_kind: "book"
-argument_related_count: 40
+argument_related_count: 42
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#ede9fe"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Knowledge-Based Economization]]"
   - "[[National Competitive Advantage]]"
   - "[[Competitiveness]]"
+  - "[[Knowledge Management]]"
   - "[[Theoretical Knowledge]]"
   - "[[Discourse]]"
   - "[[Presence]]"
@@ -47,6 +48,7 @@ related_concepts:
   - "[[Geopolitical Subject]]"
   - "[[Creativity]]"
   - "[[Spatial Sortings]]"
+  - "[[Entrepreneurial Ecosystem]]"
   - "[[Research Problem]]"
   - "[[Progressive Neoliberalism]]"
   - "[[Nationalism]]"
@@ -75,7 +77,7 @@ sources:
 part_of: '[[Argument_Parreira do Amaral_2022_Springer]]'
 status: draft
 created: '2026-05-07'
-updated: 2026-11-19
+updated: 2026-12-03
 year: 2022
 doi: ""
 citation_aliases:
@@ -84,14 +86,14 @@ citation_aliases:
 ---
 > [!question]
 
-当代知识密集型资本主义在什么意义上是一种[[Geopolitics|地缘政治]]经济？Moisio 的核心论旨是：当代知识密集型资本主义并非纯粹的经济现象，而是一种"历史偶然的地缘政治星座"，将空间、城市、国家、[[Human Capital Theory|人力资本]]、教育和技术统合在一起。被常规性地视为地缘经济（geoeconomic）的当代现实，需要从地缘政治的角度重新理解——因为 [[Knowledge-Based Economy|KBE]] 不仅是市场交易，更是通过政治行动（国家、城市、区域）持续再领土化的[[Relational Space|关系性空间]]过程(p.21)。
+当代知识密集型资本主义在什么意义上是一种[[Geopolitics|地缘政治]]经济？Moisio 批驳将其单纯视为地缘经济（geoeconomic）现象的常规观点，核心论旨主张当代知识密集型资本主义作为一种“历史偶然的地缘政治星座”，将空间、城市、国家、[[Human Capital Theory|人力资本]]、教育和技术汇聚在一起——因为 [[Knowledge-Based Economy|KBE]] 不仅是市场交易，更是通过政治行动（国家、城市、区域）持续再领土化的[[Relational Space|关系性空间]]过程(p.21)。
 
 
 > [!abstract] 理论框架
 
 Moisio 从多学科传统中整合理论资源，构建分析[[Knowledge-Based Economization|知识经济化]][[Geopolitics|地缘政治]]的复合框架：
 
-- David Harvey（1985/2001）的资本主义地缘政治理论 — 本章最核心的理论支柱。地缘政治源于资本主义生产方式内部的政治经济动力：资本流通中的固着与流动之间的张力（tension between fixity and motion）。资本主义需要地方锚定来促进流动，但流动又不断破坏既有地方配置。这一悖论成为 Moisio 解释[[Knowledge-Based Economization|知识经济化]]空间动态的核心机制(pp.27–28)
+- David Harvey（1985/2001）的资本主义地缘政治理论 — 该研究最核心的理论支柱。地缘政治源于资本主义生产方式内部的政治经济动力：资本流通中的固着与流动之间的张力（tension between fixity and motion）。资本主义需要地方锚定来促进流动，但流动又不断破坏既有地方配置。这一悖论成为 Moisio 解释[[Knowledge-Based Economization|知识经济化]]空间动态的核心机制(pp.27–28)
 - [[Knowledge-Based Economization]] — Moisio(2018)自有的核心分析概念，将注意力从 [[Knowledge-Based Economy|KBE]] 作为既成事物转向其被持续生产的过程。该概念架起了经济分析和地缘政治分析之间的桥梁(pp.24–26)
 - Polanyi(1982)的经济作为制度化过程（economy as instituted process）— 论证所有资本积累体制（包括 KBE）均依赖于国家和额外经济实践（教育、科学、法律等）的构成性角色(p.25)
 - Ҫalişkan & Callon(2009)的 economization 概念 — 提供从"经济"到"经济化过程"的方法论转向关键资源(p.25)
@@ -113,11 +115,11 @@ Moisio 的论证分为四个递进步骤，从概念梳理到方法论转向，�
 
 ### 第一步：确立 KBE 作为分析对象（2.2）
 
-Moisio 首先论证 [[Knowledge-Based Economy|KBE]] 并非天然、必然的经济形态，而是具有特定知识谱系的历史建构：
+Moisio 首先论证 [[Knowledge-Based Economy|KBE]] 具有特定知识谱系与历史建构性，批判将其视为天然、必然经济形态的看法：
 
 1. **十九世纪先驱**[[Argument_Freeman_1995_CJE|Freeman (1995)]]将"国家[[Systems of Innovation|创新系统]]"概念追溯至 [[Friedrich List]] 的《政治经济学的国家系统》（[1841] 1991）。List 已指出国家应通过技术教育、科学培训、研发实践和长期产业政策来增强自身——而非仅获取他国成就。十九世纪政府实验室的增长表明"'国家的'创新过程开始决定国家的整体[[Competitiveness|竞争力]]"([[Argument_Freeman_1995_CJE|Freeman, 1995, p.9]], p.22)。
 
-2. **二战后学术多元探索** 不同学科学者从各自视角理解资本主义的结构转型——Drucker（1959/1969）的"知识工作者"概念和知识管理学术领域的确立；Bell(1973)的后工业社会理论强调[[Theoretical Knowledge|理论知识]]的相对重要性；二者共同揭示"经济-社会界面正在发生结构性转变"(p.22)。
+2. **二战后学术多元探索** 不同学科学者从各自视角理解资本主义的结构转型——Drucker（1959/1969）的"知识工作者"概念和[[Knowledge Management|知识管理]]学术领域的确立；Bell(1973)的后工业社会理论强调[[Theoretical Knowledge|理论知识]]的相对重要性；二者共同揭示"经济-社会界面正在发生结构性转变"(p.22)。
 
 3. **[[New Growth Theory|内生增长理论]]的经济学授权**Romer(1986)等新增长理论家"提出创新、学习、[[Human Capital Theory|人力资本]]、创业和技术是'内生增长'的根本"，知识和人力资本投资被视为不受有限限制的增长资产，为 KBE 提供了经济学合法性基础(p.23)。
 
@@ -129,7 +131,7 @@ Moisio 首先论证 [[Knowledge-Based Economy|KBE]] 并非天然、必然的经�
 
 ### 第二步：方法论转向——从 KBE 到知识经济化（2.3）
 
-这是章中最关键的论证创新。Moisio 不满足于描述 KBE 是什么，而是追问 KBE 如何被持续生产：
+这一转向构成关键论证推进，重点追问 KBE 如何被持续生产：
 
 1. **问题的提出** KBE 被呈现为具有"无限增长的诱人承诺"——作为对 1980 年代已显现的各种物质和环境增长极限的解毒剂。在这种能力中，"[[Knowledge-Based Economization|知识经济化]]话语与 1990 年代以来资本主义被呈现为唯一能提供无限增长和利润的社会系统的方式紧密绑定"(p.24)。
 
@@ -191,7 +193,7 @@ Moisio 在结论中勾勒了知识经济化的当代演变和后果：
 
 1. **三阶段演变** 知识经济化自 1990 年代初以来经历了质变——从晚期[[Tim Cain|凯恩]]斯主义"技术极化"（technopolization）和"创业型国家"策略，到 1990 年代末基于"智能性"（smartness）的各种想象和实践，到 2008 年全球衰退后的创业经济（start-up economy）形式。发达资本主义社会正在经历"创业化和民族国家城市化过程的显著扩展"(pp.29–30)。
 
-2. **[[Spatial Sortings|空间分选]]与极化** Moisio 论证知识经济化"有能力将某些地点和人口置于发展和资本积累的中心，同时将其他地点和人口边缘化"。城市创新综合体(Zukin, 2020)在主要城市中心兴起，与较小城市群和农村地区的边缘化同步发生——"支持创业生态系统形成的政策实际上生产了民族国家的战略性城市化"(pp.30–31)。
+2. **[[Spatial Sortings|空间分选]]与极化** Moisio 论证知识经济化"有能力将某些地点和人口置于发展和资本积累的中心，同时将其他地点和人口边缘化"。城市创新综合体(Zukin, 2020)在主要城市中心兴起，与较小城市群和农村地区的边缘化同步发生——"支持[[Entrepreneurial Ecosystem|创业生态系统]]形成的政策实际上生产了民族国家的战略性城市化"(pp.30–31)。
 
 3. **三个[[Research Problem|研究议题]]** (1) KBE 通过不同种类的空间分选被根本性地构成——这些分选既包含又排斥地点和行动者；(2) 后凯恩斯主义世界的核心组织逻辑是对人和传统资本主义的"驱逐"(expulsion, Sassen, 2010)以喂养高科技和高金融的需求；(3) 国家在导致空间分裂的过程中扮演关键但研究不足的角色(pp.31–32)。
 
@@ -220,7 +222,7 @@ Moisio 的核心论旨：
 > (“在本章中，我试图将据称是地缘经济的现在地缘政治化。具体而言，我主张当代知识密集型资本主义是一个具有历史偶然性的地缘政治星系，它将空间、城市、国家、人力资本、教育和技术等一系列议题汇聚在一起。”
 > ("In this chapter, I seek to geopoliticize the purportedly geoeconomic present. In particular, I argue that the contemporary knowledge-intensive capitalism is a historically contingent geopolitical constellation that brings together a range of issues such as space, cities, states, human capital, education, and technology."))(p.21)
 
-Harvey 的[[Fixity-Motion Tension|固着-流动张力]]——本章最核心的理论资源：
+Harvey 的[[Fixity-Motion Tension|固着-流动张力]]作为最核心的理论资源：
 
 > “因此，资本主义永远在努力按照自己的形象并为满足自己在特定时间点的需求，去创造一种社会和物质景观，然而在随后的时间点，它又同样确凿地会去破坏、扰乱甚至摧毁这种景观。”
 > (“因此，资本主义永远在努力按照自己的形象并为满足自己在特定时间点的需求，去创造一种社会和物质景观，然而在随后的时间点，它又同样确凿地会去破坏、扰乱甚至摧毁这种景观。”

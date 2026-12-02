@@ -9,10 +9,10 @@ aliases:
 summary: "高等教育组织社会学中指具备高阶学术文凭（硕士或博士）且在教学、科研与行政交叉边界从事专业支持与治理工作的跨界从业者；该群体打破了传统大学中‘学术人员-行政人员’严格二元划分，在项目制管理、学术发展与科研管理等第三空间中调动双重知识资本推动机构目标。"
 type: concept
 domain: "higher-education"
-related_count: 18
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 26
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - concept
   - higher-education
@@ -22,18 +22,25 @@ tags:
 related_concepts:
   - "[[Third Space Discourse]]"
   - "[[Construct]]"
+  - "[[Research Administrator]]"
   - "[[New Public Management]]"
   - "[[Knowledge-Based Economy]]"
-  - "[[Research Administrator]]"
   - "[[Alt-Ac]]"
   - "[[Discourse]]"
   - "[[Paradigm]]"
   - "[[Knowledge Mobilisation]]"
   - "[[Academicity]]"
+  - "[[Knowledge Production]]"
+  - "[[Epistemic Infrastructure]]"
+  - "[[Document]]"
   - "[[Neoliberalism]]"
+  - "[[Knowledge Exchange]]"
+  - "[[Professional Support Staff]]"
+  - "[[Analytical Stance]]"
   - "[[Discursive Field]]"
   - "[[Privileging of Carelessness]]"
 related_theories:
+  - "[[Institutional Work]]"
   - "[[Post-structuralism]]"
 related_methods:
   - "[[Semi-structured Interview]]"
@@ -44,16 +51,17 @@ related_facts: []
 related_instruments: []
 related_arguments:
   - "[[Argument_VanderKloet_Campisi_2023_JHEPM]]"
+  - "[[Argument_DeJong_2024_SHE]]"
 confidence: high
 status: completed
 created: 2026-11-25
-updated: 2026-11-29
+updated: 2026-12-03
 ---
 
 ---
 
 > [!def] Blended Professional
-> **混合型专业人员（Blended Professional，亦称[[Third Space Discourse|第三空间]]专业人员 Third-space Professional）** 是高等教育社会学与大学治理研究中的核心[[Construct|构念]]，特指在当代大学中拥有高阶学术资质（硕士或博士学位），同时在学术事务、科研支撑与科层行政之间的交叉重叠地带从事复合型管理与专业服务工作的群体（Whitchurch, 2008b, p. 384）。该概念由英国高等教育学者[[Celia Whitchurch|西莉亚·惠特彻奇]]（Celia Whitchurch）于 2008 年提出，旨在打破大学内部“学术人员（Academic Staff）”与“非学术/行政人员（Non-academic / Administrative Staff）”二元对立的传统科层分类，用以界定穿梭于学术与管理边界的混合从业者；后经波利（Stefano Poli, 2018）、史密斯等人（C. Smith et al., 2021）以及范德克洛特与坎皮西（Marie Vander Kloet & Caitlin Campisi, 2023）拓展至加拿大与欧洲高校科研管理者与超级管理者（Superadministrators）的身份与劳动分析。[[Argument_VanderKloet_Campisi_2023_JHEPM|(Whitchurch, 2008b, pp. 384–385; Poli, 2018, p. 8; Vander Kloet & Campisi, 2023, pp. 659–661)]]
+> **混合型专业人员（Blended Professional，亦称[[Third Space Discourse|第三空间]]专业人员 Third-space Professional）** 是高等教育社会学与大学治理研究中的核心[[Construct|构念]]，特指在当代大学中拥有高阶学术资质（硕士或博士学位），同时在学术事务、科研支撑与科层行政之间的交叉重叠地带从事复合型管理与专业服务工作的群体（Whitchurch, 2008b, p. 384）。该概念由英国高等教育学者[[Celia Whitchurch|西莉亚·惠特彻奇]]（Celia Whitchurch）于 2008 年提出，旨在打破大学内部“学术人员（Academic Staff）”与“非学术/行政人员（Non-academic / Administrative Staff）”二元对立的传统科层分类，用以界定穿梭于学术与管理边界的混合从业者；后经波利（Stefano Poli, 2018）、史密斯等人（C. Smith et al., 2021）以及范德克洛特与坎皮西（Marie Vander Kloet & Caitlin Campisi, 2023）拓展至加拿大与欧洲高校[[Research Administrator|科研管理者]]与超级管理者（Superadministrators）的身份与劳动分析。[[Argument_VanderKloet_Campisi_2023_JHEPM|(Whitchurch, 2008b, pp. 384–385; Poli, 2018, p. 8; Vander Kloet & Campisi, 2023, pp. 659–661)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 指向兼具学术素养与行政专业技能的复合从业群体，关注其在大学“第三空间”中的交叉角色、知识杂合与身份张力。
@@ -105,15 +113,15 @@ updated: 2026-11-29
 > **组织分化与功能转向** 高等教育市场化与科研竞争加剧打破了学术与行政的传统二分格局，迫使跨界人员由被动事务支撑转向统筹科研基础设施与机构目标。
 
 > [!claim] [[Argument_VanderKloet_Campisi_2023_JHEPM|Vander Kloet and Campisi (2023)]]
-> **学术性建构缓解退轨污名** 范德克洛特与坎皮西梳理惠特彻奇等学者研究指出，随着高校科层化与基金竞争加剧，第三空间持续扩张并吸纳大量具硕博学历的专业管理者；面对退出终身教职轨道可能伴随的职业落差，混合型专业人员通过紧贴科研过程与建构自身[[Academicity|学术性]]，在微观交往中逐步将非教职岗位确立为具备智力含量的战略性枢纽角色（pp. 658–661, 664–667）。
+> **[[Academicity|学术性]]建构缓解退轨污名** 范德克洛特与坎皮西梳理惠特彻奇等学者研究指出，随着高校科层化与基金竞争加剧，第三空间持续扩张并吸纳大量具硕博学历的专业管理者；面对退出终身教职轨道可能伴随的职业落差，混合型专业人员通过紧贴科研过程与建构自身[[Academicity|学术性]]，在微观交往中逐步将非教职岗位确立为具备智力含量的战略性枢纽角色（pp. 658–661, 664–667）。
 
 ---
 
-> [!concept-proposition] 命题二｜功能性界定比单纯身份分类更能揭示混合型专业人员对知识生产的实质影响
-> **从职业身份转向知识基础设施机制** 突破既往研究聚焦身份认同与第三空间边界模糊化的局限，从开发和维护教研基础条件的职能视角追踪跨界人员如何直接改写科研条件与进程。
+> [!concept-proposition] 命题二｜功能性界定比单纯身份分类更能揭示混合型专业人员对[[Knowledge Production|知识生产]]的实质影响
+> **从职业身份转向[[Epistemic Infrastructure|知识基础设施]]机制** 突破既往研究聚焦身份认同与第三空间边界模糊化的局限，从开发和维护教研基础条件的职能视角追踪跨界人员如何直接改写科研条件与进程。
 
 > [!claim] [[Argument_DeJong_2024_SHE|de Jong & del Junco (2024)]]
-> **身份边界框架的盲区与基础设施界定转向** [[Argument_DeJong_2024_SHE|de Jong and del Junco (2024)]] 评估 54 篇英语实证研究后指出，既有文献普遍依托身份认同、新自由主义与第三空间框架刻画混合专业人员的工作张力与模糊边界，却极少触及他们如何实质改变知识生产（pp. 1043–1044, 1047）。因此，应当从建设、维护与调整教研及[[Knowledge Exchange|知识交流]]基础条件的功能视角统一界定[[Professional Support Staff|专业支持人员]]，追踪具有高学历与私营部门背景的跨界从业者如何凭借日常制度工作（Institutional Work）与资源转化介入，在推动跨校科研趋同的同时维护大学外部合法性（pp. 1043, 1054–1059）。
+> **身份边界框架的盲区与基础设施界定转向** [[Argument_DeJong_2024_SHE|de Jong & del Junco (2024)]] 评估 54 篇英语实证研究后指出，既有[[Document|文献]]普遍依托身份认同、[[Neoliberalism|新自由主义]]与第三空间框架刻画混合专业人员的工作张力与模糊边界，却极少触及他们如何实质改变知识生产（pp. 1043–1044, 1047）。因此，应当从建设、维护与调整教研及[[Knowledge Exchange|知识交流]]基础条件的功能视角统一界定[[Professional Support Staff|专业支持人员]]，追踪具有高学历与私营部门背景的跨界从业者如何凭借日常[[Institutional Work|制度工作]]（Institutional Work）与资源转化介入，在推动跨校科研趋同的同时维护大学外部合法性（pp. 1043, 1054–1059）。
 
 ---
 
@@ -121,7 +129,7 @@ updated: 2026-11-29
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
 > | **组织分化与学术性建构** | 第三空间扩张促使混合专业人员由被动支撑转向枢纽角色，借学术性辩护消解退轨污名 | 英国、加拿大及欧洲高校科研管理与跨界主体建构分析 | [[Argument_VanderKloet_Campisi_2023_JHEPM\|Vander Kloet and Campisi (2023)]] |
-> | **基础设施功能转向** | 从关注模糊身份边界转向追踪教研基础设施建构、制度工作与知识生产影响机制 | 跨国高校专业支持人员履历变化与科研产出中介机制研究 | [[Argument_DeJong_2024_SHE\|de Jong and del Junco (2024)]] |
+> | **基础设施功能转向** | 从关注模糊身份边界转向追踪教研基础设施建构、制度工作与知识生产影响机制 | 跨国高校专业支持人员履历变化与科研产出中介机制研究 | [[Argument_DeJong_2024_SHE\|de Jong & del Junco (2024)]] |
 
 ---
 
@@ -130,8 +138,8 @@ updated: 2026-11-29
 > - **2008 年 — 混合型专业人员与第三空间概念确立** [[Celia Whitchurch|西莉亚·惠特彻奇]]系统阐发“混合型专业人员”与“第三空间”，为处于学术与行政交叉地带的新兴群体确立分析概念。[[Argument_VanderKloet_Campisi_2023_JHEPM|(Vander Kloet & Campisi, 2023, pp. 659–660)]]
 > - **2018 年 — 科研管理群体精细分类** 斯特凡诺·波利（Stefano Poli）将科研管理人员细分为混合专业人员与超级管理者（Superadministrators），展现科研支撑劳动的内部分化。[[Argument_VanderKloet_Campisi_2023_JHEPM|(Vander Kloet & Campisi, 2023, p. 660)]]
 > - **2021 年 — 加拿大高校第三空间抗争实证** 辛迪·史密斯等人（C. Smith et al.）考察加拿大高校中的第三空间专业人员，揭示其在权能界定模糊中的日常协商实践。[[Argument_VanderKloet_Campisi_2023_JHEPM|(Vander Kloet & Campisi, 2023, pp. 659–661)]]
-> - **2023 年 — 后结构主义学术性视角拓展** 范德克洛特与坎皮西结合[[Post-structuralism|后结构主义]]学术性视角，剖析加拿大高校女性混合专业人员如何争夺合法学术主体资格。[[Argument_VanderKloet_Campisi_2023_JHEPM|(Vander Kloet & Campisi, 2023, pp. 658–661)]]
-> - **2024 年 — 私营履历输入与知识生产研究议程转向** [[Argument_DeJong_2024_SHE|de Jong and del Junco (2024)]] 梳理涵盖 18 种相关称谓的 54 篇实证文献，指明企业私营背景加速替代传统公职与学术履历的趋势，主张超越身份与第三空间讨论而转向追踪知识生产影响（pp. 1043–1044, 1049–1050, 1054–1059）。
+> - **2023 年 — [[Post-structuralism|后结构主义]]学术性视角拓展** 范德克洛特与坎皮西结合[[Post-structuralism|后结构主义]]学术性视角，剖析加拿大高校女性混合专业人员如何争夺合法学术主体资格。[[Argument_VanderKloet_Campisi_2023_JHEPM|(Vander Kloet & Campisi, 2023, pp. 658–661)]]
+> - **2024 年 — 私营履历输入与知识生产研究议程转向** [[Argument_DeJong_2024_SHE|de Jong & del Junco (2024)]] 梳理涵盖 18 种相关称谓的 54 篇实证文献，指明企业私营背景加速替代传统公职与学术履历的趋势，主张超越身份与第三空间讨论而转向追踪知识生产影响（pp. 1043–1044, 1049–1050, 1054–1059）。
 
 ---
 
@@ -141,7 +149,7 @@ updated: 2026-11-29
 > > 争论混合型专业人员群体扩张究竟释放了学者科研精力，还是代表了外部管理逻辑对大学自治的渗透。
 > >
 > > - **协同增效立场** 认为混合型专业人员提供了高水平的智力协同，帮助学者从繁琐基金申报与合规程序中脱身。
-> > - **管理主义批判立场（Jones, 2013）** 质疑混合专业人员的膨胀体现了[[Neoliberalism|新自由主义]]管理主义对传统学术自治的稀释与干预。
+> > - **管理主义[[Analytical Stance|批判立场]]（Jones, 2013）** 质疑混合专业人员的膨胀体现了[[Neoliberalism|新自由主义]]管理主义对传统学术自治的稀释与干预。
 >
 > > [!axis] 权力平等化还是校内层级再生产
 > > 争论第三空间的模糊边界究竟消弭了学术与行政等级，还是在形式平等下维持了教职人员的支配地位。
@@ -175,4 +183,4 @@ updated: 2026-11-29
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_VanderKloet_Campisi_2023_JHEPM|Vander Kloet and Campisi (2023)]] — 考察加拿大高校 19 位科研管理者（混合型专业人员与超级管理者），揭示其在第三空间通过顺应教师核心与精熟智力支撑争夺学术合法性。
-> - [[Argument_DeJong_2024_SHE|de Jong and del Junco (2024)]] — 综述涵盖 18 种相关称谓的 54 篇高校专业支持文献，提出以建设科研基础条件取代单纯身份界定并揭示私营履历上升趋势（pp. 1043–1044, 1049–1051）。
+> - [[Argument_DeJong_2024_SHE|de Jong & del Junco (2024)]] — 综述涵盖 18 种相关称谓的 54 篇高校专业支持文献，提出以建设科研基础条件取代单纯身份界定并揭示私营履历上升趋势（pp. 1043–1044, 1049–1051）。

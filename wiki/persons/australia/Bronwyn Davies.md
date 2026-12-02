@@ -62,7 +62,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-11-25
-updated: 2026-11-25
+updated: 2026-12-03
 ---
 
 ---
@@ -118,7 +118,7 @@ updated: 2026-11-25
 ---
 
 > [!influence-path] 影响路径
-> - **理论路径** 极大地丰富了教育哲学与[[Critical Pedagogy|批判教育学]]对“主体化”范畴的理解，为解释高等教育从常任轨学者到[[Third Space Discourse|第三空间]]科研管理者的身份操演提供了核心概念工具。
+> - **理论路径** 极大地丰富了教育哲学与[[Critical Pedagogy|批判教育学]]对“主体化”范畴的理解，为解释高等教育从常任轨学者到[[Third Space Discourse|第三空间]][[Research Administrator|科研管理者]]的身份操演提供了核心概念工具。
 > - **方法路径** 倡导的反思性话语分析与集体自传法，打破了传统质性研究主客体二分的实证预设，成为后结构女性主义质性探究的经典范式。
 > - **高等教育批判** 激发了关于学术劳动力商品化、常任轨体制下的学术不稳定以及新自由主义大学治理的大规模国际学术反思。
 

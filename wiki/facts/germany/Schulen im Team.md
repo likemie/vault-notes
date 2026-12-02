@@ -12,7 +12,7 @@ subtype: program
 region: germany
 fact_region: "germany"
 fact_kind: "program"
-fact_related_count: 21
+fact_related_count: 24
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Social Economy]]"
   - "[[Knowledge Transfer]]"
   - "[[Absorptive Capacity]]"
+  - "[[Cognitive Activation]]"
   - "[[Alienation]]"
   - "[[Homework]]"
   - "[[Public-Private Partnership]]"
@@ -40,6 +41,7 @@ related_concepts:
   - "[[Inquiry-Based Learning]]"
   - "[[Recontextualization]]"
   - "[[Heterogeneity]]"
+  - "[[Knowledge Management]]"
   - "[[Phronesis]]"
   - "[[Champ]]"
 related_theories:
@@ -51,12 +53,13 @@ related_facts:
   - "[[Hauptschule]]"
   - "[[Realschule]]"
   - "[[Gesamtschule]]"
+  - "[[Gymnasium]]"
 related_arguments:
   - "[[Argument_Manitius_vanHolt_2019_BzS]]"
 confidence: high
 status: active
 created: 2026-09-27
-updated: 2026-11-21
+updated: 2026-12-03
 ---
 
 ---
@@ -67,7 +70,7 @@ updated: 2026-11-21
 > [!program-context] 项目背景
 > - **立项时间与演进周期** 第一期（2007–2011 年）重点攻坚鲁尔核心区不同学轨初中学校间的跨校教研结对与课堂教学改进；第二期（2011–2015 年）以“连接区域与协同构建小升初衔接”（*Schulen im Team – Regionen vernetzen / Übergänge gemeinsam gestalten*）为主题，将协同网络延伸至小学学段与市政教育行政部门。
 > - **公私伙伴资助机制** 由大型慈善基金会墨卡托基金会注入数百万欧元核心资助，北威州教育部提供行政配套与教师减免课时保障，多特蒙德工业大学 IFS 研究所承担学术设计、项目协调与全周期实证追踪评估。
-> - **覆盖范围与区域生态** 深度扎根鲁尔工业区（包括多特蒙德、杜伊斯堡、埃森、盖尔森基兴、黑尔讷、黑尔滕、米尔海姆、奥伯豪森等城市），覆盖数十个跨校网络及百余所主体中学（[[Hauptschule]]）、[[Realschule|实科中学]]（Realschule）、[[Gesamtschule|综合中学]]（Gesamtschule）与文理中学（Gymnasium）。
+> - **覆盖范围与区域生态** 深度扎根鲁尔工业区（包括多特蒙德、杜伊斯堡、埃森、盖尔森基兴、黑尔讷、黑尔滕、米尔海姆、奥伯豪森等城市），覆盖数十个跨校网络及百余所主体中学（[[Hauptschule]]）、[[Realschule|实科中学]]（Realschule）、[[Gesamtschule|综合中学]]（Gesamtschule）与[[Gymnasium|文理中学]]（Gymnasium）。
 > - **核心治理痛点** 传统自上而下的行政督导与抽象测评数据回传无法直接激活基层教学（Demski, 2017），而各校在面对高移民比例与社会经济不利背景时普遍陷入单打独斗与专业孤立，亟需建立校际平等的专业支持生态。
 
 ---
@@ -79,7 +82,7 @@ updated: 2026-11-21
 > - **跨校多轨教研网络（Schulnetzwerke）**
 >   打破传统德国分流学制壁垒，组织 4 至 5 所地理相近但不同类型的中学（以及后期的对口小学）组成紧密型区域教研网络，针对跨学段、跨学轨教学断层建立常规会商机制。
 > - **教师网络团队与学科备课工作坊**
->   各校选拔骨干学科教师组成“网络团队”（Netzwerkteams），定期举行跨校联合教研与备课工作坊，聚焦核心议题（如语言敏感型学科教学 Sprachförderung、认知激活、差[[Alienation|异化]][[Homework|作业]]设计）协同研发具体教学单元。
+>   各校选拔骨干学科教师组成“网络团队”（Netzwerkteams），定期举行跨校联合教研与备课工作坊，聚焦核心议题（如语言敏感型学科教学 Sprachförderung、[[Cognitive Activation|认知激活]]、差[[Alienation|异化]][[Homework|作业]]设计）协同研发具体教学单元。
 > - **专业网络主持人（Netzwerkmoderator/innen）专业支架**
 >   项目为每个网络配备经过专门培训的外部专业主持人，由大学专家与州立研训骨干提供过程辅导与组织管理咨询，为校际协商提供流程规范与方法学支架。
 > - **校领导协同网络（Schulleitungsnetzwerke）**
@@ -129,8 +132,8 @@ updated: 2026-11-21
 > - **转移对象（Transfergegenstand）特质深刻制约扩散阻抗**
 >   实证研究表明，可直接感知的具象工具（如导学案、实验活动清单）在网络中极易扩散，但往往停留在形式[[Mimesis|模仿]]层面；而深层教学理念（如语言敏感型施教、[[Inquiry-Based Learning|探究式学习]]）的转移必须依托同侪持续对话和结构化支架，经由一线教师的“[[Recontextualization|本土重构]]”（Re-Kontextualisierung）方能实现微观行为转化（van Holt, 2014; [[Argument_Manitius_vanHolt_2019_BzS|Manitius & van Holt, 2019, p. 12]]）。
 > - **[[Absorptive Capacity|组织吸收能力]]（Absorptionsfähigkeit）决定转移成效的可持续性**
->   单体学校并非被动的技术接收器，各校内部微观政治生态与[[Organizational Culture|组织文化]]的[[Heterogeneity|异质性]]导致其对网络成果的吸纳能力存在显著分化。具备开放教研文化与校领导明确支持的学校能够将网络创新顺利制度化；反之，内部孤立、缺乏校本研讨机制的学校在外部项目支持撤出后迅速遭遇创新衰减（Manitius & Groot-Wilken, 2017）。
-> - **合作性知识管理（Kooperatives Wissensmanagement）是网络成功的催化剂**
+>   各校内部微观政治生态与[[Organizational Culture|组织文化]]的[[Heterogeneity|异质性]]使其作为能动组织对网络成果的吸纳能力存在显著分化，打破了将其视作被动技术接收器的假设。具备开放教研文化与校领导明确支持的学校能够将网络创新顺利制度化；反之，内部孤立、缺乏校本研讨机制的学校在外部项目支持撤出后迅速遭遇创新衰减（Manitius & Groot-Wilken, 2017）。
+> - **合作性[[Knowledge Management|知识管理]]（Kooperatives Wissensmanagement）是网络成功的催化剂**
 >   在处境不利学校的复杂生态下，隐性[[Phronesis|实践智慧]]的显性化与跨校共享无法自发完成，必须依靠专业网络主持人的中介催化以及常态化的协同备课制度，构建安全的跨校专业信任[[Champ|场域]]。
 
 ---

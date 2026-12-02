@@ -12,7 +12,7 @@ summary: "通过互联网进行数据收集的调查方式，成本低、速度�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 24
+method_related_count: 27
 method_related_level: 2
 method_related_stars: "⭐⭐"
 method_related_color: "#dcfce7"
@@ -25,6 +25,7 @@ tags:
   - online
   - data-collection
 related_concepts:
+  - "[[Student Attitude]]"
   - "[[Unit of Analysis]]"
   - "[[Epistemology]]"
   - "[[Positivism]]"
@@ -34,6 +35,7 @@ related_concepts:
   - "[[Informed Consent]]"
   - "[[Study Population and Sample]]"
   - "[[Causality]]"
+  - "[[Research Administrator]]"
 related_methods:
   - "[[Questionnaire]]"
   - "[[Trend Study]]"
@@ -50,19 +52,20 @@ related_methods:
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch13]]"
   - "[[Argument_Brown_Greany_2018_LPS]]"
+  - "[[Argument_Hofinghoff_Oliveira_2026_JRMA]]"
 related_facts:
   - "[[Research Learning Communities]]"
 confidence: medium
 status: draft
 created: 2026-07-09
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 
 > [!def] Internet-based Survey
 > 互联网调查（Internet-based Survey）是通过互联网进行数据收集的调查方式。其形态从电子邮件发展为电子邮件附带[[Questionnaire\|问卷]]附件，再到电子邮件引导受访者访问网站，或直接使用网站。电子邮件调查往往比网站调查获得更高回应，但网站调查有触及更多参与者的潜力（p.290）。
 
 > [!method-scope] 方法范围
-> - **研究对象** 个体、群体的态度、意见、行为、偏好和经历。
+> - **研究对象** 个体、群体的[[Student Attitude|态度]]、意见、行为、偏好和经历。
 > - **问题类型** 描述、比较、相关分析，与传统的纸笔调查相同。
 > - **[[Unit of Analysis\|分析单位]]** 个体或群体（通常为封闭式总体，如组织员工）。
 > - **输出形式** 频数、比例、均值、相关、因子结构等量化数据，现代平台可自动整理和呈现结果。

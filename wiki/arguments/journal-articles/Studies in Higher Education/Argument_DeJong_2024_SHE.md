@@ -7,7 +7,7 @@ title: "Argument_DeJong_2024_SHE"
 argument_key: "Argument_DeJong_2024_SHE"
 argument_display_title: "How do professional staff influence academic knowledge development? A literature review and research agenda"
 argument_kind: "journal-article"
-argument_related_count: 41
+argument_related_count: 43
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -51,6 +51,7 @@ related_concepts:
   - "[[Time Management]]"
   - "[[Competitiveness]]"
   - "[[Structural Holes]]"
+  - "[[Research Universities]]"
 related_theories:
   - "[[Institutional Logics]]"
   - "[[Institutional Work]]"
@@ -69,6 +70,7 @@ related_methods:
   - "[[Qualitative Research]]"
   - "[[Network Analysis]]"
   - "[[Qualitative Observation]]"
+  - "[[Qualitative Interview]]"
   - "[[Ethnography]]"
 related_instruments: []
 related_persons:
@@ -86,7 +88,7 @@ sources:
 part_of:
 status: draft
 created: 2026-11-26
-updated: 2026-11-29
+updated: 2026-12-03
 ---
 
 ---
@@ -323,7 +325,7 @@ updated: 2026-11-29
 > > 依托 ANT（Latour, 1987）把知识生产视作人、机构与文档工具结网共塑成果可接受性的视角，对具体科研项目做田野跟踪，观察画清支持人员关系网后，课题怎样一路经过不同岗位并在利益碰撞中被修改。
 >
 > > [!step] 第四步：核对资源流向（用[[Cycle of Credit|信用循环]]定位转化速率与捷径变化）
-> > 沿用声誉→资金→设备人力→数据→论据→发表→声誉的循环模型（Latour & Woolgar, 1986），通过长期部门访谈与[[Qualitative Observation|田野观察]]，识别支持人员在哪些节点加快或放慢了资源转化速率（量），在哪些环节直接开辟捷径跳过原有环节（质），并把发展筹款、财务、人事、院校研究与传播岗全盘纳入。在后续实证研究中，[[Argument_DeJong_2026_SHE|de Jong (2026)]] 率先将该步信用循环框架落地于美国研究型大学 22 位跨部门支持人员（含财务、隐私管理、安全合规与传播外联岗位）的质性访谈分析，而前三步的制度逻辑问卷、社会网络定位与长期项目民族志追踪仍有待进一步验证。
+> > 沿用声誉→资金→设备人力→数据→论据→发表→声誉的循环模型（Latour & Woolgar, 1986），通过长期部门访谈与[[Qualitative Observation|田野观察]]，识别支持人员在哪些节点加快或放慢了资源转化速率（量），在哪些环节直接开辟捷径跳过原有环节（质），并把发展筹款、财务、人事、院校研究与传播岗全盘纳入。在后续实证研究中，[[Argument_DeJong_2026_SHE|de Jong (2026)]] 率先将该步信用循环框架落地于美国[[Research Universities|研究型大学]] 22 位跨部门支持人员（含财务、隐私管理、安全合规与传播外联岗位）的[[Qualitative Interview|质性访谈]]分析，而前三步的制度逻辑问卷、社会网络定位与长期项目[[Ethnography|民族志]]追踪仍有待进一步验证。
 
 > [!actor-grid] 同一科研项目在六类校内岗位眼中的不同意义（ANT 转译推演）
 > - **学术人员** 将项目视为积累学术同行声誉的机会。

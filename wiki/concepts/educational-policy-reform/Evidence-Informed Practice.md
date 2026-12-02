@@ -6,9 +6,9 @@ aliases:
 summary: "一种将研究证据定位为多元决策资源之一的实践取向，主张以专业判断为核心枢纽，情境化整合研究证据、系统数据与课堂数据，并依托榜样领导、专有排程与全系统知识动员推进高质量证据使用与教育改进"
 type: concept
 domain: "educational-policy-reform"
-related_count: 99
-related_level: 9
-related_stars: "💎💎💎"
+related_count: 102
+related_level: 10
+related_stars: "💎💎💎⭐"
 related_color: "#ddd6fe"
 tags:
   - evidence-informed-practice
@@ -34,6 +34,7 @@ related_concepts:
   - "[[Formative Assessment]]"
   - "[[Homework]]"
   - "[[Differentiated Instruction]]"
+  - "[[Student Attitude]]"
   - "[[School Leadership]]"
   - "[[Research Translation]]"
   - "[[Data Literacy]]"
@@ -72,8 +73,10 @@ related_concepts:
   - "[[Knowledge Transfer]]"
   - "[[Research-Practice Gap]]"
   - "[[Absorptive Capacity]]"
+  - "[[Typicality]]"
   - "[[Academic Achievement]]"
   - "[[Causality]]"
+  - "[[Knowledge Management]]"
   - "[[Evidence Ecosystem]]"
 related_theories:
   - "[[Inquiry Cycle]]"
@@ -126,7 +129,7 @@ related_arguments:
 confidence: high
 status: draft
 created: "2026-05-01"
-updated: 2026-11-15
+updated: 2026-12-03
 ---
 
 ---
@@ -184,7 +187,7 @@ updated: 2026-11-15
 
 > [!factors] 支撑 EIP 常态化落地的校级使能条件
 > - **适切性甄别能力（Skillsets）** 低门槛获取切合校情与教学目标的高质量研究，抵御商业包装与时髦风向的诱惑。
-> - **批判审思心智（Mindsets）** 保持探究求索内在动力，以开放且审慎的态度持续反思自身前设与教学惯例。
+> - **批判审思心智（Mindsets）** 保持探究求索内在动力，以开放且审慎的[[Student Attitude|态度]]持续反思自身前设与教学惯例。
 > - **教研协作信任网络（Relationships）** 在专业学习教研组（PLTs）中集体研讨、共同归因，打破教师单打独斗孤岛。
 > - **榜样型领导力示范（Role-modelling Leadership）** [[School Leadership\|学校领导]]层言行一致、躬身示范[[Research Translation\|研究转化]]，为教师试错提供心理安全感。
 > - **内置工时与排程保障（Protected Infrastructure）** 在日常排课与作息中刚性划拨专业研讨时间，坚决削减行政繁冗负担。
@@ -321,7 +324,7 @@ updated: 2026-11-15
 ---
 
 > [!dev-timeline] 概念演变
-> - **1979 — [[Research Utilization\|研究利用]]理论奠基** Weiss (1979) 提出研究利用的多元模式（工具性、概念性、象征性等），打破研究直接指导决策的[[Technical Rationality\|技术理性]]设想，为 EIP 奠定[[Epistemology\|认识论]]基石。[[Argument_Nelson_2017_EducRes\|(Nelson & Campbell, 2017, p. 127)]]
+> - **1979 — [[Research Utilization\|研究利用]]多元模式提出** Weiss (1979) 提出研究利用的多元模式（工具性、概念性、象征性等），打破研究直接指导决策的[[Technical Rationality\|技术理性]]设想，为 EIP 奠定[[Epistemology\|认识论]]基石。[[Argument_Nelson_2017_EducRes\|(Nelson & Campbell, 2017, p. 127)]]
 > - **1996 — 教学作为研究本位专业** Hargreaves (1996) 发表演讲，倡导重塑教学为由研究支撑的专业，引发英美等国关于教育证据角色的大规模政策论争。
 > - **2000s–2010s — 制度化推进与因果问责** 英国实施 [[Teaching and Learning Research Programme\|TLRP]] 研究计划，美国出台 [[No Child Left Behind Act 2001\|NCLB]] 强化因果实验标准与 What Works 运动，加拿大安大略省推进教育研究与评估战略。
 > - **2013–2015 — 草根转向与翻转系统** 英国一线教师发起 [[ResearchED]] 草根运动，[[Chartered College of Teaching\|特许教学学院]]成立；Evers and Kneyber (2015) 编著《Flip the System》，倡导教师[[Professional Judgment\|专业判断]]引领变革、抗衡自上而下行政问责。[[Argument_Nelson_2017_EducRes\|(Nelson & Campbell, 2017, p. 128)]]
@@ -361,7 +364,7 @@ updated: 2026-11-15
 
 > [!tension] 核心张力
 > - **实验黄金标准（What Works）** 追求普遍因果效度与标准化干预效果，主张依据证据金字塔等级实施干预方案。
-> - **多元价值审议（What Matters）** 关注教育的长远育人目的、伦理适切性与情境特殊性，主张专业判断具有最高裁决权。[[Argument_Nelson_2017_EducRes\|(Nelson & Campbell, 2017, p. 128)]]
+> - **多元价值审议（What Matters）** 关注教育的长远育人目的、伦理适切性与情境[[Typicality|特殊性]]，主张专业判断具有最高裁决权。[[Argument_Nelson_2017_EducRes\|(Nelson & Campbell, 2017, p. 128)]]
 
 > [!warning] 适用局限
 > - **多源整合的模糊性与权衡标准缺失** 若未建立严谨的审议框架，多源整合容易导致不同利益主体各取所需，使同一批评估数据得出截然相反的结论。[[Argument_Ross_Morrison_2021_ECNUROE\|(Ross & Morrison, 2021, p. 123)]]
@@ -395,7 +398,7 @@ updated: 2026-11-15
 > - [[Argument_Brown_2017_EducRes\|Brown et al. (2017)]] — 诊断 EIP 在微观实践中的 [[Data-Based Decision Making\|DBDM]] 与 [[Research-Informed Teaching Practice\|RITP]] 双轨割裂困境，提出八步 [[School Enquiry Cycle\|ESTI]] [[Inquiry Cycle\|探究循环]]与三大微观支撑机制，为两界整合与 EIP 微观[[Operationalization\|操作化]]奠定理论与实证基石。
 > - [[Argument_Rickinson_2022_UsingResearchWell\|Rickinson, Walsh, et al. (2022)]] — 莫[[Roy Nash|纳什]]大学 Q 项目旗舰成果，结合全澳 906 名教育者两轮调查与[[In-depth Interview\|深度访谈]]，系统揭示从证据质量向使用质量转向的实践机制，确立六大特征并量化检验榜样领导力与时间赤字的决定性影响。
 > - [[Argument_Burns_Schuller_2022_BrokerageAgencies\|Burns and Schuller (2022)]] — 追溯 15 年来循证运动从政策端向实践端的演进历程，反思证据知情标签的商业公关化风险，并借助循证医学反思捍卫教师[[Professional Judgment\|专业判断]]与[[Knowledge Mediation\|知识中介]]的独立性。
-> - [[Argument_Revai_2022_ChangingLandscape\|Révai (2022)]] — 梳理 EIP [[Epistemology\|认识论]]变迁与 20 年知识管理脉络，将实践知情与政策决策整合进复杂[[Evidence Ecosystem\|证据生态系统]]，并对 29 国跨国政策调查框架展开系统奠基。
+> - [[Argument_Revai_2022_ChangingLandscape\|Révai (2022)]] — 梳理 EIP [[Epistemology\|认识论]]变迁与 20 年[[Knowledge Management|知识管理]]脉络，将实践知情与政策决策整合进复杂[[Evidence Ecosystem\|证据生态系统]]，并构建 29 国跨国政策调查分析框架。
 > - [[Argument_Nelson_2017_EducRes\|Nelson and Campbell (2017)]] — 系统构建 EIP 的三维理论框架，阐述四源整合机制、[[Knowledge Mobilisation\|知识动员]]策略与成果测量类型学。
 > - [[Argument_Ross_Morrison_2021_ECNUROE\|Ross and Morrison (2021)]] — 通过马里兰州 [[Students and Teachers Accessing Tomorrow\|STAT]] 技术改革项目，检验 [[Every Student Succeeds Act\|ESSA]] [[Evidence Standards\|证据标准]]在学区采购与复杂改革中的局限性，论证[[Local Knowledge in Evidence-Based Policy\|地方知识]]与实施成本对[[Evidence-Informed Decision-Making\|证据知情决策]]的塑造作用。
 > - [[Argument_Pellegrini_2021_ECNUROE\|Pellegrini and Vivanet (2021)]] — 梳理[[EU|欧盟]]证据知情教育政策与中介机构网络，提出适应成员国教育主权、非处方式推进评价文化与证据支持的跨国治理路径。

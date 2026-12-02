@@ -7,7 +7,7 @@ title: "Argument_DeJong_2026_SHE"
 argument_key: "Argument_DeJong_2026_SHE"
 argument_display_title: "Invisible forces: The management of resources by professional staff as a contribution to knowledge development in universities"
 argument_kind: "journal-article"
-argument_related_count: 45
+argument_related_count: 43
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -46,11 +46,9 @@ related_concepts:
   - "[[Strategic Autonomy]]"
   - "[[Technology Transfer]]"
   - "[[Theoretical Standpoint]]"
-  - "[[Academic Start-up Packages]]"
   - "[[Institutional Review Board]]"
   - "[[Privacy in Research]]"
   - "[[Professional Judgment]]"
-  - "[[Public Engagement with Science]]"
   - "[[Knowledge Mediation]]"
   - "[[De-coupled Bureaucracy]]"
   - "[[Recommendations for Practice]]"
@@ -73,9 +71,9 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[Bruno Latour]]"
-  - "[[Stefan P. L. de Jong]]"
 related_facts:
   - "[[Marie Skłodowska-Curie Actions]]"
+  - "[[Recommendation-Based Graduate Admission System]]"
 related_arguments:
   - "[[Argument_Maassen_Stensaker_2019_HEQ]]"
   - "[[Argument_DeJong_2024_SHE]]"
@@ -86,7 +84,7 @@ sources:
 part_of:
 status: active
 created: 2026-11-26
-updated: 2026-11-29
+updated: 2026-12-03
 ---
 
 ---
@@ -232,7 +230,7 @@ updated: 2026-11-29
 > [!sub-claim] 1. 纳入学界之外的公开产出并贯通个人与大学两级循环
 
 > [!warrant]- 信用循环如何从个体科学家延伸至大学组织及支持岗位
-> 在第一阶段田野笔记分析中，系级科研管理者 Angela 在招聘新教师时幕后游说留住人选、配足[[Academic Start-up Packages|启动经费]]并提高薪酬的叙事，已经显露支持工作与学术核心的紧密关联。第二阶段引入信用循环后进一步明确：（1）出版物节点不仅指期刊论著，还涵盖专利、政策报告与媒体传播等向社会公开论证成果的渠道（Smith et al., 2020），从而将外联传播与[[Technology Transfer|技术转移]]纳入知识生产链条；（2）学者个人的资源转化直接牵动大学组织层面的循环，例如斯塔佩尔（Stapel）社会心理学造假案（转引自 Enserink, 2012 年 *Science* 关于该案最终调查报告亦追责整个学科的报道；该例仅在理论推演中简述三句，未展开案情细节）：涉事研究者跳过资金→人员与设备→数据的正常转化而直接从资金虚构数据，结果引发外界对所在机构防造假政策与程序的质疑，并损伤整个学科声誉。因此，保障这些转化合规、顺畅或避免停摆的支持工作，就是直接保障知识生产运转。
+> 在第一阶段田野笔记分析中，系级科研管理者 Angela 在招聘新教师时幕后游说留住人选、配足启动经费并提高薪酬的叙事，已经显露支持工作与学术核心的紧密关联。第二阶段引入信用循环后进一步明确：（1）出版物节点不仅指期刊论著，还涵盖专利、政策报告与媒体传播等向社会公开论证成果的渠道（Smith et al., 2020），从而将外联传播与[[Technology Transfer|技术转移]]纳入知识生产链条；（2）学者个人的资源转化直接牵动大学组织层面的循环，例如斯塔佩尔（Stapel）社会心理学造假案（转引自 Enserink, 2012 年 *Science* 关于该案最终调查报告亦追责整个学科的报道；该例仅在理论推演中简述三句，未展开案情细节）：涉事研究者跳过资金→人员与设备→数据的正常转化而直接从资金虚构数据，结果引发外界对所在机构防造假政策与程序的质疑，并损伤整个学科声誉。因此，保障这些转化合规、顺畅或避免停摆的支持工作，就是直接保障知识生产运转。
 
 > [!sub-claim] 2. 对接产业、翻译伦理条款与防范违规让研究环节得以启动
 
@@ -279,7 +277,7 @@ updated: 2026-11-29
 > [!sub-claim] 2. 调动媒体名录与跨校网络缩短了成果传播和设备批复周期
 
 > [!case] 案例组四｜提升资源转化速度（6 场访谈 / 9 段引文）
-> - **Jennifer（学院传播与外联，5–10 年）— 记者名录加速研究成果公共传播** 凭借多年跨机构[[Public Engagement with Science|科学传播]]经验，Jennifer 一旦发掘适合回应公共关切的学者，便迅速依托团队手中成熟的记者通讯录，向报纸或广播媒体发出选题推介，大幅缩短学者将学术论据转化为报纸文章或广播专访等公共出版物的周期。
+> - **Jennifer（学院传播与外联，5–10 年）— 记者名录加速研究成果公共传播** 凭借多年跨机构科学传播经验，Jennifer 一旦发掘适合回应公共关切的学者，便迅速依托团队手中成熟的记者通讯录，向报纸或广播媒体发出选题推介，大幅缩短学者将学术论据转化为报纸文章或广播专访等公共出版物的周期。
 > - **Monica（学院科研管理，5–10 年）— 全国联系网络加速前沿仪器立项批复** 曾任科研人员的 Monica 在学科教师反映“同行高校都已配齐前沿设备，本院缺设备即将落后”并向院长室申请采购时，立刻动用自己遍布全国的同行联系网络，迅速核查其他研究型大学同行的配置情况，协助教师组织扎实的采购论证材料，推动学院更快批准前沿设备购置经费。
 > - **机制区分补充** 在编码界定中，速度提升既包括缩短既有路径资源 A → 资源 B 的耗时（如上两例），也包括借助外部替代使学者直接从资源 A → 资源 C（跳过资源 B 环节）。
 
@@ -311,7 +309,7 @@ updated: 2026-11-29
 > | **科学系统层（新增）** | 专业支持人员在大学知识生产系统中的资源管理贡献 | 扩展版信用循环实证分析 | 确立把专业支持人员排除在外便无法真正看清科研与学术如何运转的方法论前提 |
 
 > [!implication]- 三项[[Recommendations for Practice|实践建议]]及其政策背景
-> - **紧缩时期的[[Indirect Costs of Research|管理费]]（overhead）审慎裁员** 政府与大学董事会在推行财政紧缩时常将削减[[Indirect Costs of Research|科研间接成本]]视为现成的节流方案（该建议源自[[Stefan P. L. de Jong|德容]] 2024 年 9 月 26 日在荷兰全国性日报《忠信报》[*Trouw*] 发表的专栏文章），但专业支持人员正是归入管理费、却让大学能以更少资源产出更多成果的关键力量。因此，裁员前应先梳理任务优先级、识别完成任务所需的胜任力，再核实究竟由哪一群体（学术人员还是专业支持人员）持有该能力，最后决定裁撤对象。
+> - **紧缩时期的管理费（overhead）审慎裁员** 政府与大学董事会在推行财政紧缩时常将削减[[Indirect Costs of Research|科研间接成本]]视为现成的节流方案（该建议源自德容 2024 年 9 月 26 日在荷兰全国性日报《忠信报》[*Trouw*] 发表的专栏文章），但专业支持人员正是归入管理费、却让大学能以更少资源产出更多成果的关键力量。因此，裁员前应先梳理任务优先级、识别完成任务所需的胜任力，再核实究竟由哪一群体（学术人员还是专业支持人员）持有该能力，最后决定裁撤对象。
 > - **学者重构日常协作认知** 建议科研人员把专业支持人员视作帮助自己将声誉转化为经费、将论据转化为成果的合作伙伴，改变将其视为经费竞争对手的成见。
 > - **支持人员主动阐明知识贡献** 建议支持人员在介绍校内行政分工之余，有意识地从知识发展的资源管理者角度说明自身价值，从而赢得大学董事会与学者的实质认可。
 
@@ -347,7 +345,7 @@ updated: 2026-11-29
 > *I think that some of the needs around obtaining [ethics] approval, and even sort of launching the funding processes, they’re not intuitive needs. You know, they’re frustrating, they’re tedious, they’re nuanced, you know. So it just takes [scientists] much longer often to do it on their own. And I think they’re more like, you know, they are more likely to sort of give up or feel like they can’t get it launched.*
 
 > [!citation-card] 隐私违规向大学整体资助与招聘传导的系统性风险
-> 必须确保研究过程不出现重大差错，否则整所大学的科研资助都可能被叫停，这正是波及校内所有研究的连锁风险所在……一旦外部审查认定漏洞出在制度层面，也就是嵌入规章与政策本身的问题，他们就会扩大关停范围……进而流失师资招聘人选，因为没有人愿意承担两年后实验设施再度被关停的风险。
+> 必须确[[Recommendation-Based Graduate Admission System|保研]]究过程不出现重大差错，否则整所大学的科研资助都可能被叫停，这正是波及校内所有研究的连锁风险所在……一旦外部审查认定漏洞出在制度层面，也就是嵌入规章与政策本身的问题，他们就会扩大关停范围……进而流失师资招聘人选，因为没有人愿意承担两年后实验设施再度被关停的风险。
 >
 > *You want to make sure that nothing goes wrong, and then funding gets shut down for the university. Because that is the impact, the risk, and then that impacts all the research... When they consider it systemic, meaning that it is whatever went wrong, went wrong in a way that’s embedded in the rules and the policies and everything, then they shut down more... You are going to lose faculty recruitment […] Because no one wants to risk that in two years’ time the facility will be shut down again.*
 

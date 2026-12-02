@@ -9,7 +9,7 @@ aliases:
 summary: "由一群围绕共同关注的问题、事业或追求，通过持续而规律的社会交往与共享实践，共同深化专业知识并逐步建构专业身份认同的社会化协作群体。"
 type: concept
 domain: "learning-science-cognitive-science"
-related_count: 25
+related_count: 26
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -26,6 +26,7 @@ related_concepts:
   - "[[Tacit Knowledge]]"
   - "[[Heterogeneity]]"
   - "[[Apprenticeship]]"
+  - "[[Knowledge Management]]"
   - "[[Research Universities]]"
   - "[[Emergence]]"
   - "[[Alienation]]"
@@ -49,7 +50,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-05
-updated: 2026-11-15
+updated: 2026-12-03
 ---
 
 ---
@@ -120,7 +121,7 @@ updated: 2026-11-15
 > [!dev-timeline] 实践共同体概念演化
 > - **1991 — 起源与[[Apprenticeship|学徒制]]研究** 让·莱夫（Jean Lave）与艾蒂安·温格（Etienne Wenger）在 *Situated Learning* 中提出合法边缘性参与，以真实文化学徒制阐明实践共同体的原始生成机制。[[Argument_Murphy_2026_JTS|(Murphy Jr. et al., 2026, p. 6)]]
 > - **1998 — 理论体系化与三要素确立** 温格出版 *Communities of Practice: Learning, Meaning, and Identity*，系统确立“领域、社群、实践”三大构件与身份认同理论。
-> - **2000s — 组织管理与知识管理迁移** CoP 广泛进入商业管理、跨国企业与政府组织，成为促进[[Tacit Knowledge|隐性知识]]共享、打破部门孤岛的战略管理工具。
+> - **2000s — 组织管理与[[Knowledge Management|知识管理]]迁移** CoP 广泛进入商业管理、跨国企业与政府组织，成为促进[[Tacit Knowledge|隐性知识]]共享、打破部门孤岛的战略管理工具。
 > - **2020s — 国家战略导向的高校跨学科攻关生态** [[Argument_Murphy_2026_JTS|Murphy Jr. et al. (2026)]] 将其拓展至高水平[[Research Universities|研究型大学]]有组织科研领域，通过[[Design-Based Research|基于设计的研究]]（DBR）工作坊在半导体紧缺领域系统孵化跨院系实践共同体。
 
 ---

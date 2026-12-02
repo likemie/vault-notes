@@ -8,9 +8,9 @@ subtype: organization
 region: australia
 fact_region: "australia"
 fact_kind: "organization"
-fact_related_count: 29
-fact_related_level: 2
-fact_related_stars: "⭐⭐"
+fact_related_count: 31
+fact_related_level: 3
+fact_related_stars: "💎"
 fact_related_color: "#dcfce7"
 org_type: "venture-philanthropy"
 headquarters: "Melbourne, Australia"
@@ -26,7 +26,9 @@ related_concepts:
   - "[[Knowledge Mediation]]"
   - "[[Evidence Ecosystem]]"
   - "[[Social Impact Investing]]"
+  - "[[Development Expert]]"
   - "[[Evidence-Based Education]]"
+  - "[[Knowledge Management]]"
   - "[[Policy Network]]"
   - "[[Value Neutrality]]"
   - "[[Neoliberalism]]"
@@ -59,7 +61,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-16
-updated: 2026-11-19
+updated: 2026-12-03
 ---
 
 ---
@@ -84,7 +86,7 @@ updated: 2026-11-19
 ---
 
 > [!actor-grid] 组织治理架构
-> - **董事会（Board of Directors）** 由必和必拓集团高级管理层、国际发展专家与前政府高官组成，掌控制定全球资助战略与大额拨备审批。
+> - **董事会（Board of Directors）** 由必和必拓集团高级管理层、[[Development Expert|国际发展专家]]与前政府高官组成，掌控制定全球资助战略与大额拨备审批。
 > - **教育项目执行团队** 设立专职项目官员，与受资助国际中介机构的高层管理团队保持常态化战略协同。
 > - **跨国伙伴协同网络** 核心合作伙伴包括英国[[Education Endowment Foundation\|教育捐赠基金会]]（EEF）、智利 [[SUMMA]] 实验室、澳大利亚社会公益组织[[Impetus\|动力信托]]（[[Social Ventures Australia]] / [[Evidence for Learning\|E4L]]），以及后续成立的官方机构 [[Australian Education Research Organisation\|AERO]]。
 
@@ -112,11 +114,11 @@ updated: 2026-11-19
 > [!indicators] 影响力维度与指标
 > - **跨国中介孵化** 成功资助建立了辐射拉美和加勒比 21 国的 [[SUMMA]] 平台以及澳大利亚 [[Evidence for Learning\|E4L]] 组织，成为南半球最具影响力的两大[[Evidence-Based Education\|循证教育]]中介。
 > - **政策与大纲重构** 在澳大利亚，基金会资助的生态网络直接催生了国家级官方机构 [[Australian Education Research Organisation\|AERO]]，并主导了联邦教师教育核心大纲的法定修订。
-> - **资金杠杆效应** 凭借数千万美元的慈善种子资金，成功撬动了澳大利亚联邦与各州政府数亿澳元的公共财政匹配投入。[[Argument_Skourdoumbis_2024_AER\|(Skourdoumbis & Rowe, 2024, p. 8)]]
+> - **资金撬动效应** 凭借数千万美元的慈善种子资金，成功撬动了澳大利亚联邦与各州政府数亿澳元的公共财政匹配投入。[[Argument_Skourdoumbis_2024_AER\|(Skourdoumbis & Rowe, 2024, p. 8)]]
 
 > [!finding-cards] 关键成效与辐射影响
 > - **跨国证据中介多中心网络成型** 改变了以往证据由英美单向输出的格局，促成了拉美和澳洲本土因果试验生产与多语种证据转译体系的建立。[[Argument_Edovald_Nevill_2021_ECNUROE\|(Edovald & Nevill, 2021, p. 49)]]
-> - **企业绩效理性对公共教育的重塑** 将复杂的教育教学人际互动实践，全面降维包装为以[[Effect Size\|效应量]]、标准化工具包为核心的企业化知识管理模式。
+> - **企业绩效理性对公共教育的重塑** 将复杂的教育教学人际互动实践，全面降维包装为以[[Effect Size\|效应量]]、标准化工具包为核心的企业化[[Knowledge Management|知识管理]]模式。
 
 ---
 
@@ -136,7 +138,7 @@ updated: 2026-11-19
 > > [!axis] 人事交叉任职与主权政策隐形绑定
 > > 争论前 [[Education Endowment Foundation\|EEF]] 领袖柯文·柯林斯爵士（[[Sir Kevan Collins]]）等核心专家跨越英澳两国的多重角色。
 > >
-> > - **批判学者指出** 关键专家既代表由必和必拓资助的跨国中介网络，又主导澳大利亚官方 AERO 董事会与联邦大纲评审团，这种政、学、资三位一体的人事闭环，使公共政策制定极易沦为少数资本赞助网络的闭门产物。[[Argument_Skourdoumbis_2024_AER\|(Skourdoumbis & Rowe, 2024, p. 8)]]
+> > - **批判学者指出** 关键专家既代表由必和必拓资助的跨国中介网络，又主导澳大利亚官方 AERO 董事会与联邦大纲评审团，这种政、学、资三位一体的人事交叉网络，使公共政策制定极易沦为少数资本赞助网络的闭门产物。[[Argument_Skourdoumbis_2024_AER\|(Skourdoumbis & Rowe, 2024, p. 8)]]
 
 > [!citation-card] 批判政策社会学的审视[[Document|文献]]
 > 澳大利亚教育研究组织（AERO）的创设及其对初任教师教育大纲的重塑，绝非单纯的专业技术决策，而是深嵌于由必和必拓基金会资助、连接英国教育捐赠基金会（EEF）的人事与制度异层治理网络之中；资本借由循证科学的合法性外衣，悄然重构了主权国家公共教育的规训机制。[[Argument_Skourdoumbis_2024_AER\|(Skourdoumbis & Rowe, 2024, p. 8)]]

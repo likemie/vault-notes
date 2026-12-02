@@ -4,13 +4,13 @@ aliases:
   - 战略契约
   - 世界银行战略契约
   - World Bank Strategic Compact
-summary: "1997年世界银行行长詹姆斯·沃尔芬森主导推出的为期三年（1997–2000）、投入2.5亿美元的组织再造与战略重构计划，旨在从根本上转变业务运作以更有效减贫，打破传统地域筒仓建立了专题知识网络与咨询服务，是世行由实体基础设施借贷转向“知识银行”与认知治理的制度底座。"
+summary: "1997年世界银行行长詹姆斯·沃尔芬森主导推出的为期三年（1997–2000）、投入2.5亿美元的组织再造与战略重构计划，旨在从根本上转变业务运作以更有效减贫，打破传统地域筒仓建立了专题知识网络与咨询服务，是世行由实体基础设施借贷转向“知识银行”与认知治理的制度基础。"
 type: fact
 subtype: program
 region: global
 fact_region: "global"
 fact_kind: "program"
-fact_related_count: 16
+fact_related_count: 17
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -27,6 +27,7 @@ related_concepts:
   - "[[Knowledge Bank]]"
   - "[[Epistemic Governance]]"
   - "[[Intellectual Capital]]"
+  - "[[Knowledge Management]]"
   - "[[Document]]"
   - "[[Red Tape]]"
   - "[[Neoliberalism]]"
@@ -49,13 +50,13 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-23
-updated: 2026-11-19
+updated: 2026-12-03
 ---
 
 ---
 
 > [!claim] 项目定位
-> 战略契约（Strategic Compact）是 1997 年 4 月由[[World Bank|世界银行]]行长[[James Wolfensohn|詹姆斯·沃尔芬森]]提出并经执行董事会批准的为期三年、总额 2.5 亿美元的全面组织重组与战略再造计划。该计划确立了以“[[Knowledge Bank|知识银行]]（[[Knowledge Bank]]）”为核心导向的组织再造目标，旨在从根本上转变内部运作方式以提升消除贫困的实际效能，是世界银行从战后实体基础设施借贷机构向全球[[Epistemic Governance|认知治理]]中枢转型的制度底座。[[Argument_Zapp_2017_IJED|(Zapp, 2017, p. 4)]]
+> 战略契约（Strategic Compact）是 1997 年 4 月由[[World Bank|世界银行]]行长[[James Wolfensohn|詹姆斯·沃尔芬森]]提出并经执行董事会批准的为期三年、总额 2.5 亿美元的全面组织重组与战略再造计划。该计划确立了以“[[Knowledge Bank|知识银行]]（[[Knowledge Bank]]）”为核心导向的组织再造目标，旨在从根本上转变内部运作方式以提升消除贫困的实际效能，是世界银行从战后实体基础设施借贷机构向全球[[Epistemic Governance|认知治理]]中枢转型的制度基础。[[Argument_Zapp_2017_IJED|(Zapp, 2017, p. 4)]]
 
 > [!program-context] 项目背景
 > - **立项时间与周期** 1997 年 4 月经世行执董会正式批准立项，原定执行周期为 1997–2000 财年（为期 3 年），后续延续至 2001 年完成终期独立评估。[[Argument_Zapp_2017_IJED|(Zapp, 2017, p. 4)]]
@@ -66,7 +67,7 @@ updated: 2026-11-19
 ---
 
 > [!claim] 核心机制假说
-> 通过向组织再造注入专项重组资金、重置横向专业知识网络矩阵、下放决策权限至借款国现场并建立电子知识管理平台，世界银行得以打破地域官僚阻隔，将前沿开发经验与科学证据直接转化为贷款项目的制度化成效。[[Argument_Zapp_2017_IJED|(Zapp, 2017, p. 4)]]
+> 通过向组织再造注入专项重组资金、重置横向专业知识网络矩阵、下放决策权限至借款国现场并建立电子[[Knowledge Management|知识管理]]平台，世界银行得以打破地域官僚阻隔，将前沿开发经验与科学证据直接转化为贷款项目的制度化成效。[[Argument_Zapp_2017_IJED|(Zapp, 2017, p. 4)]]
 
 > [!policy-design] 方案设计
 > - **专业网络矩阵化重组** 打破战后长期按地理区域分割的“官僚筒仓”（Silos），确立了人类发展网络（Human Development Network）、环境可持续发展网络等横向专业知识网络，并将教育部门确立为首批知识管理先行示范领域。[[Argument_Zapp_2017_IJED|(Zapp, 2017, p. 4)]]

@@ -11,7 +11,7 @@ subtype: organization
 region: global
 fact_region: "global"
 fact_kind: "organization"
-fact_related_count: 21
+fact_related_count: 22
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dcfce7"
@@ -29,6 +29,7 @@ tags:
 related_concepts:
   - "[[Paradigm]]"
   - "[[Knowledge Bank]]"
+  - "[[Knowledge Management]]"
   - "[[Discourse]]"
   - "[[Data Infrastructure]]"
   - "[[Document]]"
@@ -57,7 +58,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-23
-updated: 2026-11-11
+updated: 2026-12-03
 ---
 
 # Development Economics Vice Presidency
@@ -81,7 +82,7 @@ updated: 2026-11-11
 ## 历史沿革与组织演变
 
 > [!org-evolution] 组织发展历程
-> - **1982–1996** **实体化学术建制奠基期**
+> - **1982–1996** **实体化学术建制形成期**
 >
 >   整合分散的国别经济调查力量，确立专职研究员制度与首席经济学家领衔机制；1986 年创办旗舰学术期刊《[[World Bank|世界银行]]经济评论》（[[World Bank Economic Review|WBER]]）与《世界银行研究观察》（WBRO）。
 >
@@ -92,7 +93,7 @@ updated: 2026-11-11
 >
 >   配合世界银行“[[Knowledge Bank|知识银行]]”战略，大幅扩充教育等社会部门研究力量；教育科研直接投入达 4,900 万美元，产出 280 部专著与分析成果，年均课题突破 360 项。[[Argument_Zapp_2017_IJED|(Zapp, 2017, p. 5)]]
 >
->   - **1996** 深度参与全行知识管理系统重构，设立专题研究计划。
+>   - **1996** 深度参与全行[[Knowledge Management|知识管理]]系统重构，设立专题研究计划。
 >   - **2006** 年度受资助科研课题总数达到 285 项的历史峰值。[[Argument_Zapp_2017_IJED|(Zapp, 2017, p. 5)]]
 >
 > - **2010–至今** **开放科学与数字化智库转型期**

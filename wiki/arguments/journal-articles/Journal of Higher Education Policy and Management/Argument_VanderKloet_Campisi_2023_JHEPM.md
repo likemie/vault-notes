@@ -33,6 +33,7 @@ related_concepts:
   - "[[Competitiveness]]"
   - "[[Privileging of Carelessness]]"
   - "[[Alt-Ac]]"
+  - "[[Research Proposal]]"
   - "[[Gatekeepers]]"
   - "[[Team Science]]"
   - "[[Knowledge Mobilisation]]"
@@ -41,6 +42,8 @@ related_concepts:
   - "[[Early-Career Researchers]]"
   - "[[Discursive Field]]"
   - "[[Bureaucracy]]"
+  - "[[Policy Translation]]"
+  - "[[Flow]]"
   - "[[Big Science]]"
 related_theories:
   - "[[Post-structuralism]]"
@@ -57,16 +60,16 @@ sources:
 part_of:
 status: draft
 created: 2026-11-25
-updated: 2026-11-29
+updated: 2026-12-03
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_VanderKloet_Campisi_2023_JHEPM"
 argument_key: "Argument_VanderKloet_Campisi_2023_JHEPM"
 argument_display_title: "Becoming legitimate academic subjects: Doing meaningful work in research administration"
 argument_kind: "journal-article"
-argument_related_count: 27
-argument_related_level: 2
-argument_related_stars: "⭐⭐"
+argument_related_count: 30
+argument_related_level: 3
+argument_related_stars: "💎"
 argument_related_color: "#dbeafe"
 journal: "Journal of Higher Education Policy and Management"
 book_title: ""
@@ -166,7 +169,7 @@ issuing_organization: ""
 
 ---
 
-> [!claim|step] 论证步骤二　深度参与课题论证让非教职人员赢得了真实的智力尊严
+> [!claim|step] 论证步骤二　深度参与[[Research Proposal|课题论证]]让非教职人员赢得了真实的智力尊严
 > 科研管理人员拒绝将自身工作贬低为机械收发文件的跑腿杂务；他们凭借深厚的学术底子指导课题打磨、参与前期构思，在知识生产的源头确立了不可替代的专业地位与智力尊严（Allen-Collinson, 2007; Ryttberg & Geschwind, 2017; Szekeres, 2011）。
 
 > [!sub-claim] 1. 管理人员运用学术功底把关申报方案，充当双向翻译者
@@ -244,7 +247,7 @@ issuing_organization: ""
 > - **知识海洋隐喻（Manathunga & Brew, 2012）** 将知识与科研视作连通流动的广阔水系网络（江河、湖泊、溪流与瀑布），科研智慧与创造力在跨学科、跨职能人员网络中自由交汇与滋养。
 
 > [!sub-claim] 2. 走出常任轨教职不等于学术知识干涸，岗位流动促成更宽广的智力释放
-> 学者从传统教职轨道转向科研管理等另类学术岗位，并不意味着其积累的“学术知识之池（pools of knowledge）”归于干涸。从业者将学术背景转化为课题构思、论证把关与政策转译的专业资产，推动大学从维护学术中心特权的刚性科层体制，迈向包容多元主体协同创造的柔性治理生态。
+> 学者从传统教职轨道转向科研管理等另类学术岗位，并不意味着其积累的“学术知识之池（pools of knowledge）”归于干涸。从业者将学术背景转化为课题构思、论证把关与[[Policy Translation|政策转译]]的专业资产，推动大学从维护学术中心特权的刚性科层体制，迈向包容多元主体协同创造的柔性治理生态。
 
 ---
 
@@ -260,7 +263,7 @@ issuing_organization: ""
 > [!citation-card] 范德克洛特与坎皮西论知识海洋隐喻对科研劳动边界的重构
 > 借由知识海洋隐喻，科研工作不再被视作与专任教师单一身份排他性绑定的孤立领地，而是在大学的不同角色之间流动与穿梭。
 >
-> *"Perhaps rather than seeing research as connected to the roles and identities of academic staff alone, through the subjectification of the research administrator subject, we can observe research work flowing into and across other roles in the academy. If we can conceive of research knowledge and research work as large, flowing and connected, we may find many lakes, rivers, creeks and waterfalls which flow into and feed one another. One’s pools of knowledge need not dry up if one moves to another role."*
+> *"Perhaps rather than seeing research as connected to the roles and identities of academic staff alone, through the subjectification of the research administrator subject, we can observe research work flowing into and across other roles in the academy. If we can conceive of research knowledge and research work as large, flowing and connected, we may find many lakes, rivers, creeks and waterfalls which [[Flow|flow]] into and feed one another. One’s pools of knowledge need not dry up if one moves to another role."*
 
 ---
 

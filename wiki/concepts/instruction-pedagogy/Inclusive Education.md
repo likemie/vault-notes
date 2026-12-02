@@ -8,7 +8,7 @@ aliases:
 summary: "重新组织学校文化、制度政策与课堂教学实践以接纳并支持所有异质性学习者共同参与常态学习的教育理念与组织模式，实证证实其相比隔离式特殊学校安置具有显著正向学业增益且不损害普通学生发展。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 26
+related_count: 27
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -25,6 +25,7 @@ related_concepts:
   - "[[Academic Achievement]]"
   - "[[Learned Helplessness]]"
   - "[[Educational Expectations]]"
+  - "[[Alienation]]"
   - "[[Scaffolding]]"
   - "[[Surface and Deep Learning]]"
   - "[[Individualised Instruction]]"
@@ -53,7 +54,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-22
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 
 ---
@@ -106,7 +107,7 @@ updated: 2026-12-02
 
 ---
 
-> [!concept-proposition] 命题三｜融合教育的实效依赖于特教专业支持与差异化[[Scaffolding|教学脚手架]]
+> [!concept-proposition] 命题三｜融合教育的实效依赖于特教专业支持与差[[Alienation|异化]][[Scaffolding|教学脚手架]]
 > **物理合并与深度参与的实践转化** 探讨如何通过专业协同与个别化调整避免出现“身体在场而认知缺席”的假性融合。
 
 > [!claim] 国际特殊与融合教育实证共识

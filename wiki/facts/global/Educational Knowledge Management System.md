@@ -12,9 +12,9 @@ subtype: program
 region: global
 fact_region: "global"
 fact_kind: "program"
-fact_related_count: 19
-fact_related_level: 1
-fact_related_stars: "⭐"
+fact_related_count: 20
+fact_related_level: 2
+fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
 period: "1996–2000s"
 initiator_organization: "World Bank"
@@ -25,6 +25,7 @@ tags:
   - theme/knowledge-management
   - theme/epistemic-governance
 related_concepts:
+  - "[[Knowledge Management]]"
   - "[[Knowledge Bank]]"
   - "[[Epistemic Governance]]"
   - "[[Document]]"
@@ -53,7 +54,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-23
-updated: 2026-11-11
+updated: 2026-12-03
 ---
 
 # Educational Knowledge Management System
@@ -63,7 +64,7 @@ updated: 2026-11-11
 ## 项目背景与立项契机
 
 > [!claim] 项目定位
-> 教育知识管理系统（Educational Knowledge Management System, EKMS）是[[World Bank|世界银行]]（World Bank）于 1996 年在行长[[James Wolfensohn|詹姆斯·沃尔芬森]]（[[James Wolfensohn]]）倡导的“[[Knowledge Bank|知识银行]]”战略下设立的首个部门级知识管理先导系统。由首任教育总监[[Maris O'Rourke|玛丽斯·奥罗克]]（[[Maris O'Rourke]]）主持创建，该系统将教育部门确立为全行知识编码与分发的首批试验田，首创电子化知识咨询台与专业智库中介机制，构成了世界银行从工程贷款实体转向[[Epistemic Governance|知识治理]]中枢的制度母本。[[Argument_Zapp_2017_IJED|(Zapp, 2017, p. 4)]]
+> 教育[[Knowledge Management|知识管理]]系统（Educational Knowledge Management System, EKMS）是[[World Bank|世界银行]]（World Bank）于 1996 年在行长[[James Wolfensohn|詹姆斯·沃尔芬森]]（[[James Wolfensohn]]）倡导的“[[Knowledge Bank|知识银行]]”战略下设立的首个部门级知识管理先导系统。由首任教育总监[[Maris O'Rourke|玛丽斯·奥罗克]]（[[Maris O'Rourke]]）主持创建，该系统将教育部门确立为全行知识编码与分发的首批试验田，首创电子化知识咨询台与专业智库中介机制，构成了世界银行从工程贷款实体转向[[Epistemic Governance|知识治理]]中枢的制度母本。[[Argument_Zapp_2017_IJED|(Zapp, 2017, p. 4)]]
 
 > [!program-context] 项目背景
 > - **立项时间 / 周期** 1996 年正式启动构建，作为为期三年的全行内部组织变革“[[Strategic Compact|战略契约]]”（Strategic Compact, 1997–1999）的核心示范工程，随后常态化演化为全行知识管理基础设施。[[Argument_Zapp_2017_IJED|(Zapp, 2017, p. 4)]]
@@ -85,7 +86,7 @@ updated: 2026-11-11
 > - **跨部门电子知识库联网** 建立全行统一检索数据库，实现国别评估报告、项目完成总结与全球学术文献的跨大区协同共享。
 
 > [!citation-card] 全行知识转型的先导试验与中介网络
-> 在[[Maris O'Rourke|玛丽斯·奥罗克]]（1995–2001 年在任）的主持下，世界银行创建了首个教育知识管理系统（EKMS）。教育部门被选为全行知识变革的试点先驱；系统设立了拥有 250 名工作人员与外部顾问的教育咨询服务部（EAS），通过电子服务台向全行业务团队与借款国客户提供即时政策分析与最佳实践。这一机制开创了跨国发展知识系统化中介的组织[[Paradigm|范式]]。[[Argument_Zapp_2017_IJED|(Zapp, 2017, p. 4)]]
+> 在[[Maris O'Rourke|玛丽斯·奥罗克]]（1995–2001 年在任）的主持下，世界银行创建了首个教育[[Knowledge Management|知识管理]]系统（EKMS）。教育部门被选为全行知识变革的试点先驱；系统设立了拥有 250 名工作人员与外部顾问的教育咨询服务部（EAS），通过电子服务台向全行业务团队与借款国客户提供即时政策分析与最佳实践。这一机制开创了跨国发展知识系统化中介的组织[[Paradigm|范式]]。[[Argument_Zapp_2017_IJED|(Zapp, 2017, p. 4)]]
 >
 > *Under Maris O'Rourke (1995–2001), the Bank created the first Knowledge Management System in education (EKMS)... Education was chosen as the pilot sector for the entire Bank's knowledge transformation under Wolfensohn's [[Strategic Compact]]... featuring an Education Advisory Service (EAS) consisting of 250 staff and external consultants.*
 
@@ -96,7 +97,7 @@ updated: 2026-11-11
 > [!dev-timeline] 项目推进历程
 > - **1996–1997 — 顶层设计确立与部门试点启动** 配合行长[[James Wolfensohn|沃尔芬森]]提出的“[[Knowledge Bank|知识银行]]”倡议，[[Maris O'Rourke|奥罗克]]牵头编制教育知识战略纲要，确立以咨询服务部为中枢的运作机制。[[Argument_Zapp_2017_IJED|(Zapp, 2017, p. 4)]]
 > - **1997–2000 — 主题小组繁荣与跨国咨询台成型** EAS 专家团队全面扩充至 250 人规模，累计为逾百个借贷国项目提供技术审核与[[Document|文献]]支撑，确立全行领先的[[Knowledge Mediation|知识中介]]标杆。[[Argument_Zapp_2017_IJED|(Zapp, 2017, p. 4)]]
-> - **2000 年代初–至今 — 数字化全面演进与模块承继** EKMS 的内部知识管理架构逐步拓展为面向全球全开放的数字化基础设施，其文献库演化为[[Open Knowledge Repository|开放知识库]]（OKR），其政策诊断工具包直接发展为[[Systems Approach for Better Education Results|改善教育成果系统分析法]]（SABER）。
+> - **2000 年代初–至今 — 数字化全面演进与模块承继** EKMS 的内部[[Knowledge Management|知识管理]]架构逐步拓展为面向全球全开放的数字化基础设施，其文献库演化为[[Open Knowledge Repository|开放知识库]]（OKR），其政策诊断工具包直接发展为[[Systems Approach for Better Education Results|改善教育成果系统分析法]]（SABER）。
 
 ---
 
@@ -104,7 +105,7 @@ updated: 2026-11-11
 
 > [!actor-grid] 实施协同矩阵
 > - **顶层领导与战略推动者** [[World Bank|世界银行]]行长[[James Wolfensohn|詹姆斯·沃尔芬森]]（[[James Wolfensohn]]）及[[Strategic Compact|战略契约]]指导委员会。
-> - **业务设计与领导中枢** 世界银行首任教育总监[[Maris O'Rourke|玛丽斯·奥罗克]]（[[Maris O'Rourke]]），主导企业知识管理理念向公共教育部门的移植。
+> - **业务设计与领导中枢** 世界银行首任教育总监[[Maris O'Rourke|玛丽斯·奥罗克]]（[[Maris O'Rourke]]），主导企业[[Knowledge Management|知识管理]]理念向公共教育部门的移植。
 > - **核心运营与咨询主体** 教育咨询服务部（EAS）专职团队及 250 名全球专家顾问网络。[[Argument_Zapp_2017_IJED|(Zapp, 2017, p. 4)]]
 > - **直接服务对象** 各国教育项目任务主管（Task Team Leaders, TTLs）、借款国中央教育部规划技术人员。
 
@@ -120,7 +121,7 @@ updated: 2026-11-11
 > [!indicators] 评估指标体系
 > - **机构规模与人力投入** EAS 专家顾问总数（250 名）、设立的主题工作群数量。
 > - **服务输出与业务覆盖** 年均处理的技术咨询请求数、生成的政策指引工具包数量。
-> - **组织变革示范度** 全行其他部门（如卫生、农业、交通）借鉴 EKMS 架构复制知识管理系统的比例。
+> - **组织变革示范度** 全行其他部门（如卫生、农业、交通）借鉴 EKMS 架构复制[[Knowledge Management|知识管理]]系统的比例。
 
 > [!finding-cards] 核心实证结论
 > - **确立[[World Bank|世界银行]][[Epistemic Governance|认知治理]]的组织孵化器** 扎普（[[Argument_Zapp_2017_IJED|Zapp, 2017]]）指出，EKMS 不仅是一套内部计算机网络，更是世界银行将[[Knowledge Production|知识生产]]、分类整理与跨国传播实体化的关键试验；它使世界银行率先在教育领域掌握了将学术实证转化为通用政策处方的技术能力。[[Argument_Zapp_2017_IJED|(Zapp, 2017, pp. 4–5)]]
@@ -143,7 +144,7 @@ updated: 2026-11-11
 > > - **回应辩护** [[World Bank|世行]]项目团队强调该系统旨在降低发展中国家的政策搜寻成本，为缺乏实证分析能力的政府提供严谨的国际证据基准。
 
 > [!lessons] 经验教训与启示
-> - **实施教训** 知识管理若过度偏重自上而下的技术分发与总部的处方输出，容易招致借款国本土官僚的消极应付；必须强化双向的本土知识回收与经验互鉴。
+> - **实施教训** [[Knowledge Management|知识管理]]若过度偏重自上而下的技术分发与总部的处方输出，容易招致借款国本土官僚的消极应付；必须强化双向的本土知识回收与经验互鉴。
 > - **对未来改革的启示** 跨国组织的[[Epistemic Infrastructure|知识基础设施]]应超越单一的咨询中介定位，更多与在地智库、大学开展联合[[Knowledge Co-production|知识共创]]。
 
 ---
@@ -165,5 +166,5 @@ updated: 2026-11-11
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Zapp_2017_IJED|Zapp (2017)]] — 记录 EKMS 作为世行首个知识管理先导系统及拥有 250 名专家的 EAS 运作机制（pp. 4–5）。
+> - [[Argument_Zapp_2017_IJED|Zapp (2017)]] — 记录 EKMS 作为世行首个[[Knowledge Management|知识管理]]先导系统及拥有 250 名专家的 EAS 运作机制（pp. 4–5）。
 

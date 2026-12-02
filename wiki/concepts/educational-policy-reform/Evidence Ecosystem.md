@@ -9,9 +9,9 @@ aliases:
 summary: "指由研究生产者、政策制定者、教育实践者、中介机构与资助方等多方行动者共同构成，通过评价、综合、翻译、中介动员与实践应用等多向交互与动态反馈回路，驱动研究证据协同演化的复杂自适应系统。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 97
-related_level: 9
-related_stars: "💎💎💎"
+related_count: 101
+related_level: 10
+related_stars: "💎💎💎⭐"
 related_color: "#ddd6fe"
 tags:
   - knowledge-mobilisation
@@ -42,8 +42,10 @@ related_concepts:
   - "[[Formative Assessment]]"
   - "[[Conceptual, Instrumental, and Symbolic Use of Research]]"
   - "[[Discourse]]"
+  - "[[Alienation]]"
   - "[[Preregistration]]"
   - "[[Innovation Hub]]"
+  - "[[Evidence-Based Teaching]]"
   - "[[Professional Learning Community]]"
   - "[[Knowledge Production]]"
   - "[[Recommendations for Practice]]"
@@ -56,7 +58,6 @@ related_concepts:
   - "[[Phronesis]]"
   - "[[Champ]]"
   - "[[Pragmatic Paradigm]]"
-  - "[[Alienation]]"
   - "[[Scientism]]"
   - "[[Technical Rationality]]"
   - "[[Embedded Researcher]]"
@@ -65,6 +66,7 @@ related_concepts:
   - "[[Falsification]]"
   - "[[Evidence-Informed Decision-Making]]"
   - "[[Research-Practice Partnership]]"
+  - "[[Knowledge Management]]"
   - "[[Positivism]]"
   - "[[Transnational Education]]"
   - "[[The Sublime]]"
@@ -72,6 +74,7 @@ related_concepts:
   - "[[Research Question]]"
   - "[[Analytical Stance]]"
   - "[[Implementation Fidelity]]"
+  - "[[Philosophy in Schools]]"
   - "[[Dialogue in Education]]"
   - "[[Knowledge Mediation]]"
 related_theories:
@@ -103,6 +106,7 @@ related_facts:
   - "[[National Pupil Database]]"
   - "[[Teaching and Learning Research Programme]]"
   - "[[Early Intervention Foundation]]"
+  - "[[Recommendation-Based Graduate Admission System]]"
   - "[[Ofsted]]"
   - "[[Literacy Octopus]]"
   - "[[Centre for Educational Research and Innovation]]"
@@ -127,7 +131,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-12
-updated: 2026-11-15
+updated: 2026-12-03
 ---
 
 ---
@@ -251,7 +255,7 @@ updated: 2026-11-15
 > |---|---|---|
 > | **外部接纳性制度环境** | 外部是否存在接纳中介机构工作的制度化基础设施？中介机构与该基础设施是何种关系？ | 脱离现实闭门编写指南，漠视一线学校根本缺乏消化证据的时间与机制条件。 |
 > | **全系统统筹权责归属** | 究竟由谁负责为中介工作打造良好的接纳性环境？谁负责统筹整个证据生态与外部大系统？ | 治理权责真空，政府部门与中介组织相互推卸系统协调责任。 |
-> | **政学互动信任与距离** | 证据生态内行动者与外部权力主体（如中央政府部门）的关系质量如何？ | 陷入完全依附沦为政策合理化包装工具，或彻底疏离导致循证建议沦为废纸。 |
+> | **政学互动信任与距离** | 证据生态内行动者与外部权力主体（如中央政府部门）的关系质量如何？ | 陷入完全依附沦为政策合理化包装工具，或彻底[[Alienation\|疏离]]导致循证建议沦为废纸。 |
 
 > [!contrast-table] 中介整合外层大系统的两大战略范式对比（[[Argument_Gough_2022_EvidenceOnEIPP\|Gough et al., 2022, p. 151]]）
 > | 比较维度 | 功能拓展范式（Broad Remit） | 紧凑聚焦与系统统筹范式（Focused & Integrated） |
@@ -263,7 +267,7 @@ updated: 2026-11-15
 > | **面临挑战** | 机构运营成本高昂，边界无序膨胀，容易与既有师训机构冲突 | 高度依赖外部体制的成熟度与法定授权，在松散治理领域难以复制 |
 
 > [!case] 证据生态系统的系统级实践载体与治理创新
-> - **英国[[Education Endowment Foundation\|教育捐赠基金会]][[Research Schools Network\|研究学校网络]]（EEF Research Schools Network）与全链条证据生态** EEF 在英格兰构建了全球最大规模的学校因果试验动员与证据中介生态体系：累计资助逾 200 项学校现场试验（占过去十年全球已知教育 [[Randomised Controlled Trials\|RCT]] 约 19%），动员过半数公立学校（14,000 余所校次与 158 万学生）；通过建立三方独立协议防火墙与强制 [[ISRCTN]] 方案[[Preregistration\|预注册]]杜绝利益冲突；依托[[National Pupil Database\|国家学生数据库]]（NPD）建立了汇集 105 项试验微观数据的全球首个开放档案库；评选 40 所标杆学校（32 所常设与 8 所联合研究学校）组建全国研究学校网络作为区域[[Innovation Hub\|创新枢纽]]，面向中小学校长与教师开展常态化循证教学培训，依托学者与一线教师深度结对开展学习对话（Learning Conversations），在课堂真实情境中协同调试与本土化创生教学证据。[[Argument_Edovald_Nevill_2021_ECNUROE\|(Edovald & Nevill, 2021, pp. 48–56)]]
+> - **英国[[Education Endowment Foundation\|教育捐赠基金会]][[Research Schools Network\|研究学校网络]]（EEF Research Schools Network）与全链条证据生态** EEF 在英格兰构建了全球最大规模的学校因果试验动员与证据中介生态体系：累计资助逾 200 项学校现场试验（占过去十年全球已知教育 [[Randomised Controlled Trials\|RCT]] 约 19%），动员过半数公立学校（14,000 余所校次与 158 万学生）；通过建立三方独立协议防火墙与强制 [[ISRCTN]] 方案[[Preregistration\|预注册]]杜绝利益冲突；依托[[National Pupil Database\|国家学生数据库]]（NPD）建立了汇集 105 项试验微观数据的全球首个开放档案库；评选 40 所标杆学校（32 所常设与 8 所联合研究学校）组建全国研究学校网络作为区域[[Innovation Hub\|创新枢纽]]，面向中小学校长与教师开展常态化[[Evidence-Based Teaching|循证教学]]培训，依托学者与一线教师深度结对开展学习对话（Learning Conversations），在课堂真实情境中协同调试与本土化创生教学证据。[[Argument_Edovald_Nevill_2021_ECNUROE\|(Edovald & Nevill, 2021, pp. 48–56)]]
 > - **英国[[Teaching and Learning Research Programme\|教学与学习研究项目]]（Teaching and Learning Research Programme，TLRP，2000–2011）** 将教师与决策官员作为平等研究伙伴嵌入立项与执行全过程，跨越高校与中小学校际边界组建跨[[Professional Learning Community\|专业学习共同体]]，联合界定实践难题并协同完成研究设计与成果转化，为全系统培育兼具学术洞察与实践敏感度的跨界人才。[[Argument_Revai_2022_ChangingLandscape\|(Révai, 2022, pp. 20–21)]]
 > - **斯洛文尼亚与挪威教育部常设内部中介单元** 斯洛文尼亚教育部质量与分析处及挪威教育与研究部政策分析处设立于行政中枢内部，充当常驻专职[[Boundary Spanner\|知识经纪人]]。团队由高级公务员与科研人员混合组成，快速响应决策官员的实证需求，分发研究要报并开展定制化量化分析，有效突破外部中介响应滞后的制度壁垒。[[Argument_Hill_2022_FacilitatingActors\|(Hill, 2022, pp. 80–81)]]
 > - **荷兰与匈牙利一线教师科研制度化支撑机制** 荷兰科学研究组织（NWO）教师博士资助计划常态化资助学前至高职一线教师开展课堂实证研究，全额承担代课聘用成本以保障最高 0.4 全职当量的法定带薪科研工时；匈牙利 pedagogical career 模式设立研究型教师（Researcher Teacher）终身职级，为通过博士考核的教师配备 5 年可续规划与法定专项津贴，打破大学对[[Knowledge Production\|知识生产]]的垄断，在行政中枢与微观教学间构筑起独立造血的中介支点。[[Argument_Hill_2022_FacilitatingActors\|(Hill, 2022, pp. 89–92)]]
@@ -300,7 +304,7 @@ updated: 2026-11-15
 > **协同生产治理风险与方法学规范** 针对将研究者与实践者联合攻关（Co-production）视为破解理论脱节最优解的乐观设想，剖析协同知识生产在质量控制与规模化推广上的结构性挑战。
 
 > [!claim] Cooper, A.; Enthoven, M.
-> **知识共创的双重治理张力** 让教师与决策官员深度介入研究设计虽能确保研究直击真实痛点并强化认同感，但在缺乏传统同行把关的情况下，地方性经验易受短期[[Pragmatic Paradigm\|实用主义]]裹挟而丧失理论纵深与方法严谨性；且共创成果极度依赖个别带头人的默契协作，若缺乏在多样化情境中的反复复验，难以向全系统规模化迁移。[[Argument_Revai_2022_ChangingLandscape\|(Cooper et al., 2017; Enthoven & de Bruijn, 2010; Révai, 2022, pp. 21–22)]]
+> **知识共创的双重治理张力** 让教师与决策官员深度介入研究设计虽能确[[Recommendation-Based Graduate Admission System|保研]]究直击真实痛点并强化认同感，但在缺乏传统同行把关的情况下，地方性经验易受短期[[Pragmatic Paradigm\|实用主义]]裹挟而丧失理论纵深与方法严谨性；且共创成果极度依赖个别带头人的默契协作，若缺乏在多样化情境中的反复复验，难以向全系统规模化迁移。[[Argument_Revai_2022_ChangingLandscape\|(Cooper et al., 2017; Enthoven & de Bruijn, 2010; Révai, 2022, pp. 21–22)]]
 
 ---
 
@@ -370,7 +374,7 @@ updated: 2026-11-15
 ---
 
 > [!dev-timeline] 概念演变
-> - **2000s 初 — 部门知识管理赤字诊断** [[Centre for Educational Research and Innovation\|经合组织教育研究与创新中心]]（CERI）跨部门调查揭示，教育系统相较于医疗与农业部门存在严重的知识管理与研发赤字。[[Argument_Revai_2022_ChangingLandscape\|(OECD, 2000, 2003; Révai, 2022, p. 16)]]
+> - **2000s 初 — 部门[[Knowledge Management|知识管理]]赤字诊断** [[Centre for Educational Research and Innovation\|经合组织教育研究与创新中心]]（CERI）跨部门调查揭示，教育系统相较于医疗与农业部门存在严重的知识管理与研发赤字。[[Argument_Revai_2022_ChangingLandscape\|(OECD, 2000, 2003; Révai, 2022, p. 16)]]
 > - **2000s 中 — 循证金标准扩散与中介库兴起** 英美等国强力推行[[Positivism\|实证主义]]循证运动，设立美国什么是有效研究所（[[What Works Clearinghouse]]，WWC）与新西兰[[Best Evidence Synthesis\|最佳证据综合]]（Best [[Research Synthesis|Evidence Synthesis]]，BES），尝试以等级化因果干预库指导决策。[[Argument_Revai_2022_ChangingLandscape\|(Révai, 2022, pp. 16–17)]]
 > - **2010 — 复杂系统模型与嵌套[[Paradigm\|范式]]确立** Best and Holmes (2010) 提出[[Knowledge Mobilisation\|知识动员]]三代嵌套演进模型（线性模型、关系模型、复杂系统模型），奠定了证据生态系统的理论骨架。[[Argument_Revai_2022_ChangingLandscape\|(Best & Holmes, 2010; Révai, 2022, pp. 18–19)]]
 > - **2011–2019 — 系统级中介、双层嵌套与[[Research Schools Network\|研究学校网络]]探索** 英国 [[Teaching and Learning Research Programme\|TLRP]] 项目（2000–2011）与英国[[Education Endowment Foundation\|教育捐赠基金会]]（EEF）研究学校网络相继落地，探索将评估、转译与实践反思有机统整的生态实践模式。[[Argument_Revai_2022_ChangingLandscape\|(Révai, 2022, pp. 20–21)]] 同时，Gough et al. (2011, 2018, 2019) 历经近十年演进，提出反转供需构图的需求拉力模型，并以虚线确立狭义证据生态与广义社会政治环境的双层嵌套生态架构。[[Argument_Torres_2022_KMModels\|(Torres, 2022b, pp. 41–43)]]
@@ -413,7 +417,7 @@ updated: 2026-11-15
 > > 探讨在证据生态系统中，追求跨区域、跨学区的大规模试验与政策推广，与现场干预依从度保障之间的固有张力。
 > >
 > > - **大样本与统计功效立场** 强调生态系统必须依赖大样本多中心试验与大规模复制，以克服小样本统计功效不足与特定学校偶发混淆，从而为全系统政策与预算分配提供坚实的普遍因果证据。
-> > - **生态实施[[Heterogeneity\|异质性]]立场（[[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald & Nevill, 2021]]）** 指出干预方案一旦从紧密可控的试点学校向数百所学校或全系统扩展，培训层级增加、教研脱产受阻与校本情境异质性将急剧稀释[[Implementation Fidelity\|实施保真度]]（如 P4C 与全班级掌握式数学试验），导致大样本试验频繁遭遇因级联衰减而引发的[[Effect Size\|效应量]]缩减（Effect Size Attenuation），单纯追求规模反而可能破坏生态运转的微观机理。
+> > - **生态实施[[Heterogeneity\|异质性]]立场（[[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald & Nevill, 2021]]）** 指出干预方案一旦从紧密可控的试点学校向数百所学校或全系统扩展，培训层级增加、教研脱产受阻与校本情境异质性将急剧稀释[[Implementation Fidelity\|实施保真度]]（如 [[Philosophy in Schools|P4C]] 与全班级掌握式数学试验），导致大样本试验频繁遭遇因级联衰减而引发的[[Effect Size\|效应量]]缩减（Effect Size Attenuation），单纯追求规模反而可能破坏生态运转的微观机理。
 
 > [!warning] 适用局限
 > - **全系统战略协调机制的普遍缺失** 绝大多数国家和地区虽有活跃的点状中介或学校试点，但缺乏统领科研经费配置、大学绩效考核与跨界流动的国家级长效战略，生态协同极易在政党更迭中中断。[[Argument_Revai_2022_ChangingLandscape\|(Révai, 2022, pp. 12–13)]]

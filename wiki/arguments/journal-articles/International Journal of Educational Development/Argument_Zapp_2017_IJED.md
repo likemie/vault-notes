@@ -22,6 +22,7 @@ related_concepts:
   - "[[Policy Conditionalities]]"
   - "[[Cognitive Authority]]"
   - "[[Knowledge Production]]"
+  - "[[Knowledge Management]]"
   - "[[Epistemic Governance]]"
   - "[[International Education]]"
   - "[[Peer Pressure]]"
@@ -39,7 +40,9 @@ related_concepts:
   - "[[Online Education]]"
   - "[[Structural Adjustment Programs]]"
   - "[[Early-Career Researchers]]"
+  - "[[Academisation]]"
   - "[[Heterogeneity]]"
+  - "[[Regionness]]"
   - "[[Transnational Education]]"
   - "[[General Purpose Technology]]"
   - "[[Gamification]]"
@@ -102,14 +105,14 @@ sources:
 part_of: ""
 status: active
 created: 2026-10-22
-updated: 2026-11-19
+updated: 2026-12-03
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Zapp_2017_IJED"
 argument_key: "Argument_Zapp_2017_IJED"
 argument_display_title: "The World Bank and education: Governing (through) knowledge"
 argument_kind: "journal-article"
-argument_related_count: 72
+argument_related_count: 75
 argument_related_level: 7
 argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -125,7 +128,7 @@ issuing_organization: ""
 > 在国际组织教育治理研究长期聚焦于强制性[[Policy Conditionalities|贷款附加条件]]（硬治理）与规范性议程设置（软治理）的背景下，[[World Bank|世界银行]]自 1990 年代中期以来的知识转向如何重塑其全球影响力的制度基础？国际多边机构如何通过生产、管理、传播与教化教育科学知识行使深层的[[Cognitive Authority|认知权威]]？
 
 > [!claim] 核心主张
-> [[World Bank|世界银行]]已从战后初期的硬通货放贷实体与物理基础设施资助方，演进为全球最重要的教育研究生产中心、知识集散地与跨国基准设定者；其依托[[Knowledge Production|知识生产]]（资助、开展与发表研究）、知识管理（汇聚知识与标准化指标）与知识传播（分发、培训、项目落地与礼仪性赞誉）三重机制所实施的[[Epistemic Governance|认知治理]]（Epistemic Governance），在深层重构了全球教育政策议程与科学知识生产图景。
+> [[World Bank|世界银行]]已从战后初期的硬通货放贷实体与物理基础设施资助方，演进为全球最重要的教育研究生产中心、知识集散地与跨国基准设定者；其依托[[Knowledge Production|知识生产]]（资助、开展与发表研究）、[[Knowledge Management|知识管理]]（汇聚知识与标准化指标）与知识传播（分发、培训、项目落地与礼仪性赞誉）三重机制所实施的[[Epistemic Governance|认知治理]]（Epistemic Governance），在深层重构了全球教育政策议程与科学知识生产图景。
 
 > [!concept-lens] 阅读透镜
 > - **对象** 世界银行自 1944 年创立至 2014 年间的教育信贷投资序列、[[Development Economics Vice Presidency|发展经济学研究局]]（Development Economics Vice Presidency, DEC）、出版物组合、[[Open Knowledge Repository|开放知识库]]（Open Knowledge Repository, OKR）、[[Systems Approach for Better Education Results|改善教育成果系统分析法]]（Systems Approach for Better Education Results, SABER）政策诊断工具、[[Skills Toward Employment and Productivity|就业与生产力技能项目]]（Skills Toward Employment and Productivity, STEP）测评项目及全球项目外联网络。
@@ -160,7 +163,7 @@ issuing_organization: ""
 > | **知识管理集中化与标准化程度**<br>（Intervention / Mechanism Code: Knowledge Management） | 将碎片化国别经验清洗、归纳为普适最佳实践，并构建跨国可比度量量规的制度化能力。 | 测量指标包括：开放知识库（OKR，收录 6,900+ 份教育文献，日均下载 6,164 次）、改善教育成果系统分析法（SABER，13 个政策领域，4 级成熟度量规，2014 年完成 200+ 次跨国诊断与 55 份国别报告）及 [[Skills Toward Employment and Productivity\|STEP]] 成人技能测试（9 国测评数据）。 |
 > | **知识传播广度与实地干预深度**<br>（Outcome / Diffusion Code: Knowledge Transmission） | 将标准化知识向全球科学界、决策官员和借贷项目一线进行全方位灌输与制度化植入。 | 测量指标包括：开放学习园区（Open Learning Campus, OLC，开设 100+ 门政策研修课程并颁发认证）、教育援助与贷款项目总数（1947 年以来逾 10,000 个项目，总投资 690 亿美元，1998–2013 年覆盖 110 国）及典型实地巨型项目（[[Third Elementary Education Project in India\|印度基础教育三期项目]] 10 亿美元、罗马尼亚中等教育项目 2 亿欧元）。 |
 >
-> **图表解读** 知识生产、知识管理与知识传播三维指标界定了世界银行从硬性信贷向认知治理转型的实证度量基础，支撑跨期纵向计量与组织演化分析。
+> **图表解读** 知识生产、[[Knowledge Management|知识管理]]与知识传播三维指标界定了世界银行从硬性信贷向认知治理转型的实证度量基础，支撑跨期纵向计量与组织演化分析。
 
 ---
 
@@ -202,7 +205,7 @@ issuing_organization: ""
 
 ---
 
-> [!claim|step] 论证步骤一　信贷份额见顶倒逼世界银行转向智识输出
+> [!claim|step] 论证步骤一　信贷份额见顶促使世界银行转向智识输出
 > 世界银行教育贷款在经历三十年扩张后面临资本总额与资金份额双重上限；受制于微弱的外部出资占比，世行于 1996 年确立[[Knowledge Bank|知识银行]]战略，并将教育部门作为数字化转型的先导试验田。
 
 > [!sub-claim] 1. 教育贷款占比回落显露单纯信贷扩张的制度上限
@@ -219,13 +222,13 @@ issuing_organization: ""
 
 纵向借贷数据揭示出世界银行单纯依靠资本扩张的制度天花板，促成了从信贷干预向理念引领的深层逻辑推导：
 
-> [!chain-link] 信贷扩张受阻倒逼治理机制转型的推导逻辑
+> [!chain-link] 信贷扩张受阻推动治理机制转型的推导逻辑
 > - **信贷资本规模与相对份额触及制度天花板** 1998 年教育贷款创下 34 亿美元历史高位后，在全行总借贷中的占比由 10% 阶段性回落并长期稳定在 6%–7% 左右。
 > - **微弱的出资占比无法维持刚性政策控制权** 世行资金在受援国公共教育总预算中平均占比不足 0.5%，单靠主权放贷与附加条件难以持续主导各国内部政策。
 > - **边际效用递减驱动治理重心移向认知规训** 当硬通货信贷无法垄断[[Discourse|话语]]权时，世行必须转向生产客观实证知识与普适基准以重塑对主权国家的深层影响力。
-> - **世界银行由资金银行向理念银行战略转型** 资本供给模式的制度上限最终倒逼全行确立知识银行战略，实现全球教育治理[[Paradigm|范式]]向[[Epistemic Governance|认知治理]]的根本重构。
+> - **世界银行由资金银行向理念银行战略转型** 资本供给模式的制度上限最终促使全行确立知识银行战略，实现全球教育治理[[Paradigm|范式]]向[[Epistemic Governance|认知治理]]的根本重构。
 
-> [!sub-claim] 2. 教育知识管理试验将世行重塑为全球智识中枢
+> [!sub-claim] 2. 教育[[Knowledge Management|知识管理]]试验将世行重塑为全球智识中枢
 
 1996 年 10 月，世界银行时任行长[[James Wolfensohn|詹姆斯·沃尔芬森]]在年会演讲中正式提出建设[[Knowledge Bank|知识银行]]的战略倡议，拉开了全行动员的知识转型序幕。
 
@@ -278,7 +281,7 @@ issuing_organization: ""
 
 > [!sub-claim] 2. 教育学术成果激增确立世行在发展研究领域的发表霸权
 
-世界银行出版物组合在过去三十年间经历了结构性转型，从早期的政策白皮书演变为高度学术化的专著与工作文稿库。
+世界银行出版物组合在过去三十年间经历了结构性转型，从早期的政策白皮书演变为高度[[Academisation|学术化]]的专著与工作文稿库。
 
 > [!figure]- 图 3　世界银行全行出版物组合演变趋势（1978–2006年）
 > ![](https://img.mylikemie.icu/sources/Zapp_2017_IJED/figures/Zapp_2017_IJED_Fig3_WB_Publication_Portfolio_Evolution_1978-2006.png)
@@ -307,7 +310,7 @@ issuing_organization: ""
 
 > [!feature] 数字化文献仓储与多源测评汇聚网络
 > - **开放知识库（OKR）** 2012 年正式上线，收录全行 19,000 余份智力成果；教育是其中最大的单一领域，收录逾 6,900 份免费文献。2013 年单年下载量即达 225 万次，日均下载达 6,164 次，成为全球最具辐射力的数据仓库。
-> - **多源学生评估数据库合并** [[EdStats|教育统计查询系统]]（EdStats）整合了覆盖 242 个国家和地区的 3,261 项指标，更将高收入国家的国际测验（如[[PISA|国际学生评估项目]] [Programme for International Student Assessment, PISA]、[[TIMSS|国际数学与科学趋势研究]] [Trends in International Mathematics and Science Study, TIMSS]）与全球南方的区域性评估（如南部和东部非洲教育质量监测联合会 ([[SACMEQ|Southern and Eastern Africa Consortium for Monitoring Educational Quality]], SACMEQ)、法语国家教育系统分析项目 [Programme d'Analyse des Systèmes Éducatifs de la CONFEMEN, [[PASEC]]]、[[LLECE|拉丁美洲教育质量评估实验室]] [Latin American Laboratory for Assessment of the Quality of Education, LLECE] 及其第二次区域比较与解释性研究 [Second Regional Comparative and Explanatory Study, SERCE]）融合至统一中枢，构建了[[Transnational Education|跨国教育]]成就的全球度量衡。
+> - **多源学生评估数据库合并** [[EdStats|教育统计查询系统]]（EdStats）整合了覆盖 242 个国家和地区的 3,261 项指标，更将高收入国家的国际测验（如[[PISA|国际学生评估项目]] [Programme for International Student Assessment, PISA]、[[TIMSS|国际数学与科学趋势研究]] [Trends in International Mathematics and Science Study, TIMSS]）与全球南方的[[Regionness|区域性]]评估（如南部和东部非洲教育质量监测联合会 ([[SACMEQ|Southern and Eastern Africa Consortium for Monitoring Educational Quality]], SACMEQ)、法语国家教育系统分析项目 [Programme d'Analyse des Systèmes Éducatifs de la CONFEMEN, [[PASEC]]]、[[LLECE|拉丁美洲教育质量评估实验室]] [Latin American Laboratory for Assessment of the Quality of Education, LLECE] 及其第二次区域比较与解释性研究 [Second Regional Comparative and Explanatory Study, SERCE]）融合至统一中枢，构建了[[Transnational Education|跨国教育]]成就的全球度量衡。
 
 > [!sub-claim] 2. 四级成熟度量规将主权教育体制转译为[[General Purpose Technology|通用技术]]指标
 
@@ -402,9 +405,9 @@ issuing_organization: ""
 长时段纵向统计与[[Bibliometric Analysis|文献计量分析]]，揭示了[[World Bank|世界银行]]在全球教育治理中角色定位的深层演化：
 
 > [!finding-cards] 核心发现
-> 1. **国际组织[[Epistemic Governance|认知治理]][[Analytic Framework|分析框架]]的理论奠基** Scott (2001) 制度化三支柱理论与 Jakobi (2009) 治理工具分类在此拓展为涵盖[[Knowledge Production|知识生产]]、知识管理与知识传播三维机制的全球教育认知治理模型，填补了以往研究偏重硬性制裁与规范议程的分析缺口。
+> 1. **国际组织[[Epistemic Governance|认知治理]][[Analytic Framework|分析框架]]的理论建构** Scott (2001) 制度化三支柱理论与 Jakobi (2009) 治理工具分类在此拓展为涵盖[[Knowledge Production|知识生产]]、[[Knowledge Management|知识管理]]与知识传播三维机制的全球教育认知治理模型，填补了以往研究偏重硬性制裁与规范议程的分析缺口。
 > 2. **教育部门作为世行知识转向的核心试验田** 自[[James Wolfensohn|沃尔芬森]] 1996 年提出[[Knowledge Bank|知识银行]]战略以来，教育部门率先通过建立[[Educational Knowledge Management System|教育知识管理系统]]（EKMS）开展数字化知识集散试验，推动世界银行演进为全球规模最大的教育科研生产基地，其[[Document|文献]]发表量达到顶尖大学均值的三倍。
-> 3. **政策[[Discourse|话语]]的高度学术化与自指性封闭风险** 战略文献纵向引文分析显示，世行报告已从 1970 年代缺乏引证的行政文本演进为拥有上千条引文的学术巨著；然而正如批判学者[[Robin Broad|罗宾·布罗德]]（[[Robin Broad]], 2006）所揭示的“[[Paradigm|范式]]维护”机制，世行高密度的自引特征形成了自我引证的实证支持循环，强化了特定微观计量[[Paradigm|范式]]的[[Epistemology|认识论]]统治地位。
+> 3. **政策[[Discourse|话语]]的高度[[Academisation|学术化]]与自指性封闭风险** 战略文献纵向引文分析显示，世行报告已从 1970 年代缺乏引证的行政文本演进为拥有上千条引文的学术巨著；然而正如批判学者[[Robin Broad|罗宾·布罗德]]（[[Robin Broad]], 2006）所揭示的“[[Paradigm|范式]]维护”机制，世行高密度的自引特征形成了自我引证的实证支持循环，强化了特定微观计量[[Paradigm|范式]]的[[Epistemology|认识论]]统治地位。
 > 4. **标准化度量与虚拟培训实现全球认知常识塑造** 依托 [[Open Knowledge Repository|OKR]] 文献库、[[Systems Approach for Better Education Results|SABER]] 政策诊断量规、[[Skills Toward Employment and Productivity|STEP]] 技能测试以及[[Open Learning Campus|开放学习园区]]（OLC）在线培训，世行实现了从数据采集、标准确立、人员认证到项目贷款的全链条覆盖，确立了全球教育改革常识的定义权。
 
 > [!stat-cards]- 核心数据

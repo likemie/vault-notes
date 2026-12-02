@@ -10,9 +10,9 @@ subtype: organization
 region: global
 fact_region: "global"
 fact_kind: "organization"
-fact_related_count: 198
-fact_related_level: 19
-fact_related_stars: "💎💎💎💎💎💎⭐"
+fact_related_count: 204
+fact_related_level: 20
+fact_related_stars: "💎💎💎💎💎💎⭐⭐"
 fact_related_color: "#fecdd3"
 org_type: intergovernmental
 headquarters: 巴黎（法国）
@@ -47,6 +47,7 @@ related_concepts:
   - "[[Innovation Policy Paradigms]]"
   - "[[Epistemic Governance]]"
   - "[[Governing by Numbers]]"
+  - "[[Knowledge Management]]"
   - "[[Peer Pressure]]"
   - "[[Mutual Learning]]"
   - "[[South-South Cooperation]]"
@@ -91,6 +92,7 @@ related_concepts:
   - "[[Avatar]]"
   - "[[Methodological Statism]]"
   - "[[Methodological Educationism]]"
+  - "[[Institutional Hybridity]]"
   - "[[Performance Pay]]"
   - "[[Global Educational Discourse]]"
   - "[[Metacognition]]"
@@ -119,6 +121,7 @@ related_concepts:
   - "[[Rashomon Effect]]"
   - "[[Champ]]"
   - "[[Construct]]"
+  - "[[Social Economy]]"
   - "[[Output-Oriented Governance]]"
 related_theories:
   - "[[Governing at a Distance]]"
@@ -129,10 +132,10 @@ related_theories:
   - "[[New Growth Theory]]"
   - "[[Governmentality]]"
   - "[[Wight's Three Traditions of International Theory]]"
+  - "[[Institutional Isomorphism]]"
   - "[[Panopticism]]"
   - "[[Policy Transfer Framework]]"
   - "[[Beech's Model of Discourse Circulation]]"
-  - "[[Institutional Isomorphism]]"
 related_methods:
   - "[[Peer Debriefing]]"
   - "[[Item Response Theory]]"
@@ -148,6 +151,7 @@ related_persons:
   - "[[Kerstin Martens]]"
   - "[[Alain Desrosières]]"
   - "[[Nikolas Rose]]"
+  - "[[Richard Münch]]"
   - "[[Michael Gove]]"
   - "[[Steen Nepper Larsen]]"
   - "[[Andreas Schleicher]]"
@@ -190,8 +194,10 @@ related_facts:
   - "[[PISA for Development]]"
   - "[[Strengthening the Impact of Education Research Project]]"
   - "[[EU]]"
+  - "[[Organisations of the World of Work]]"
   - "[[Whole Earth Catalog]]"
   - "[[Education GPS]]"
+  - "[[AIMS Programme]]"
   - "[[Achieve]]"
   - "[[UNICEF]]"
   - "[[Lisbon Strategy]]"
@@ -205,7 +211,6 @@ related_facts:
   - "[[World Education Reform Database]]"
   - "[[European Commission]]"
 related_arguments:
-  - "[[Argument_Ertl_2006_ORE]]"
   - "[[Argument_Klerides_2023_CE]]"
   - "[[Argument_Steiner-Khamsi_2024_CE]]"
   - "[[Argument_Freeman_1995_CJE]]"
@@ -228,14 +233,15 @@ related_arguments:
   - "[[Argument_Grek_2009_JEdPolicy]]"
   - "[[Argument_Volmari_2025_CE]]"
   - "[[Argument_Barrenechea_2023_JEC]]"
+  - "[[Argument_Munch_2014_TCR]]"
   - "[[Argument_Larsen_2019_EducSci]]"
   - "[[Argument_Deng_2016_CE]]"
+  - "[[Argument_Ertl_2006_ORE]]"
   - "[[Argument_Nordtveit_2011_IJED]]"
-  - "[[Argument_Munch_2014_TCR]]"
 confidence: high
 status: active
 created: 2026-10-14
-updated: 2026-11-21
+updated: 2026-12-03
 ---
 
 > [!claim] 核心定位
@@ -289,7 +295,7 @@ updated: 2026-11-21
 >   经合组织开创跨国量化排名的[[Governing by Numbers|数字治理]]（Governing by Numbers）模式，并通过工具打包与外向型国别借鉴演进为全球教育政策规范制定者。这一经济导向的政策与大规模量化测试瓦解了战后劳威斯倡导的超然咨询模式，使比较研究深度卷入主权国家人力资本问责与技术官僚治理。[[Argument_Klerides_2023_CE|(Klerides, 2023, pp. 424–425)]]; [[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, pp. 543–545)]]; [[Argument_Mitter_2009_Europe|(Mitter, 2009, pp. 95–96)]]
 >
 >   - **2000** 推出首轮 [[PISA]] 测评。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, pp. 441–444)]]
->   - **2000 / 2003** CERI 开展部门知识治理调查，开启长达二十余年的教育知识管理与知识治理探索。[[Argument_Revai_2022_ChangingLandscape|(Révai, 2022, pp. 16–27)]]
+>   - **2000 / 2003** CERI 开展部门知识治理调查，开启长达二十余年的教育[[Knowledge Management|知识管理]]与知识治理探索。[[Argument_Revai_2022_ChangingLandscape|(Révai, 2022, pp. 16–27)]]
 >   - **2002** 正式设立独立的教育司（Directorate for Education），以秘书处主导的优先项设定、跨国比较绩效指标与强制性[[Peer Pressure|同侪压力]]（peer pressure）取代早期的哲理辩论。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, pp. 441–444, 446–448)]]
 >   - **2005** 将[[PISA Governing Board|参测国委员会]]（BPC）升格为直接直属于教育理事会的 PISA 管理委员会（PGB），使参测国高级教育官员深度卷入战略决策，进一步巩固测评生产的行政统领架构。[[Argument_Morgan_Shahjahan_2014_CE|(Morgan & Shahjahan, 2014, p. 198)]]
 >   - **2008–2015** 启动[[OECD AHELO Project|高等教育学习成果评估]]（AHELO）可行性研究，试图将 PISA 模式从基础教育拓展至高等教育领域，以填补高校教学产出指标的空白并制衡商业大学排名，后因通用技能硬移植挫折与高校自主权抵制而未能实现机制化推广。[[Argument_Morgan_Shahjahan_2014_CE|(Morgan & Shahjahan, 2014, pp. 198–203)]]
@@ -307,7 +313,7 @@ updated: 2026-11-21
 > - **最高决策中枢（理事会 Council）** 由全体成员国常驻大使代表及[[EU|欧盟]]代表组成的高级别权力机构，负责审议工作规划、战略重点与财政预算，采取全体协商一致（Consensus）决策原则。
 > - **专业领导机构（教育政策委员会，EDPC 与 [[Centre for Educational Research and Innovation|CERI]] 理事会）** 由各成员国教育部高级官员与政策代表组成的常设专门委员会，统筹制定教育领域的跨国战略优先项与大型项目启动决议；早期教育委员会（1970 年设立）与[[Centre for Educational Research and Innovation|教育研究与创新中心]]（CERI，1968 年由福特基金会与壳牌资助创立）长期分工并立，包容成员国不同政策取向。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, pp. 441–442)]]
 > - **常设执行部门（教育与技能司，Directorate for Education and Skills）** 位于巴黎总部的常设专业研究与行政管理团队。2002 年前从属于教育、就业、劳工与社会事务司（DEELSA），2002 年正式分立为独立教育司，确立了秘书处强大的自主议程设置权与跨国统筹能力。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, pp. 442–444)]]
-> - **发展合作与多边援助审议机构（发展援助委员会，DAC）** 专门负责协调成员国官方发展援助（ODA）政策、制定国际援助统计标准并推动援助效益评估的常设专门机构；2011 年釜山第四届援助效益高层论坛推动国际发展援助框架向包容南南合作与三方合作机制转型。[[Argument_Stone_2020_PolSoc|(Stone et al., 2020, pp. 210–211)]]
+> - **发展合作与多边援助审议机构（发展援助委员会，DAC）** 专门负责协调成员国官方发展援助（[[Organisations of the World of Work|ODA]]）政策、制定国际援助统计标准并推动援助效益评估的常设专门机构；2011 年釜山第四届援助效益高层论坛推动国际发展援助框架向包容南南合作与三方合作机制转型。[[Argument_Stone_2020_PolSoc|(Stone et al., 2020, pp. 210–211)]]
 > - **全球外联中枢（非成员经济体合作处，Unit for Cooperation with Non-member Economies, NME）** 设立专门的全球外联机构，依托“全球关系项目”（Global Relations Programme）将非成员国（如中国、印度、巴西、俄罗斯）纳入 OECD 指标网络与跨国政策对话，并与[[UNESCO|联合国教科文组织]]、[[World Bank|世界银行]]联合推行“世界[[Performance Indicators|教育指标]]”（[[World Education Indicators|WEI]]）项目，使 OECD 跨越成员国地理边界成为全球性政策行动者。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, pp. 442–443)]]
 > - **外部方法论与统计顾问网络** 汇聚全球顶尖心理测量学家、统计学家与比较教育学者的独立专家委员会，负责量化测评框架研发、[[Item Response Theory|项目反应理论]]建模与跨国等值性质控。
 
@@ -339,7 +345,7 @@ updated: 2026-11-21
 > 2. 在经济发展过程中，促进成员国以及非成员国的健康经济扩张；
 > 3. 根据国际义务，在多边、非歧视的基础上促进世界贸易的扩大。
 >
-> *The aims of the Organisation for Economic Co-operation and Development shall be to promote policies designed: (a) to [[Achieve]] the highest sustainable economic growth and employment and a rising standard of living in Member countries... (b) to contribute to sound economic expansion in Member as well as non-member countries... and (c) to contribute to the expansion of world trade on a multilateral, non-discriminatory basis...*
+> *The [[AIMS Programme|aims]] of the Organisation for Economic Co-operation and Development shall be to promote policies designed: (a) to [[Achieve]] the highest sustainable economic growth and employment and a rising standard of living in Member countries... (b) to contribute to sound economic expansion in Member as well as non-member countries... and (c) to contribute to the expansion of world trade on a multilateral, non-discriminatory basis...*
 
 > [!citation-card] 《[[Mediterranean Regional Project\|地中海区域项目]]报告》（1962年）
 > 地中海区域项目（Mediterranean Regional Project）是经合组织在教育领域的第一个重大制度实践。它将成员国（如意大利、西班牙、葡萄牙、希腊、土耳其和南斯拉夫）的教育规划与未来十五年经济发展的预期[[Human Capital Theory\|人力资本]]需求挂钩，系统地将教育投入重构为经济“投资”，成为冷战“[[Development Turn in Comparative Education\|发展转向]]”期间将人力资本理论转化为国家政策模板的关键蓝本。
@@ -386,7 +392,7 @@ updated: 2026-11-21
 > >
 > > - **科学客观论（机构立场）** OECD 坚称其测评框架基于严密的心理计量学技术，具有跨文化等值性与客观中立性，为各国超越体制利益保护、精准识别教育短板和促进社会流动提供了不可或缺的循证依据。
 > > - **去情境化[[Positivism\|实证主义]]霸权（批评视角）** 比较教育学者指出，OECD 陷入了深刻的[[Methodological Statism\|方法论国家主义]]与[[Methodological Educationism\|教育主义]]陷阱。去情境化的数据测试强行抹杀了各民族国家的历史传统、本土文化生态与教育固有的育人本质，诱发了急功近利的“为测验而教”与全球教育政策的病态同质化。
-> > - **跨国认知网络与教育合法性垄断批判（制度社会学视角）** 制度社会学者理查德·明希（Richard Münch）指出，经合组织的 PISA 测评标志着跨国研究精英对教育合法性定义的垄断；经合组织为跨国认知精英提供了制度依托，借助符号权力将心理测量标准奉为唯一科学客观的评判标尺，并通过[[Institutional Isomorphism|制度同构]]向主权国家输出量化规制；然而，当这种立足于人力资本范式与通用基础技能的外来规制强行嵌入德国等深植于洪堡教养传统与严密学科逻辑的本土教育体制时，不仅未能消除传统分流壁垒，反而催生了课程碎片化与深层功能失调的制度混杂体。[[Argument_Munch_2014_TCR|(Münch, 2014, pp. 2–4, 18–20)]]
+> > - **跨国认知网络与教育合法性垄断批判（制度社会学视角）** 制度社会学者[[Richard Münch|理查德·明希]]（Richard Münch）指出，经合组织的 PISA 测评标志着跨国研究精英对教育合法性定义的垄断；经合组织为跨国认知精英提供了制度依托，借助符号权力将心理测量标准奉为唯一科学客观的评判标尺，并通过[[Institutional Isomorphism|制度同构]]向主权国家输出量化规制；然而，当这种立足于人力资本范式与通用基础技能的外来规制强行嵌入德国等深植于洪堡教养传统与严密学科逻辑的本土教育体制时，不仅未能消除传统分流壁垒，反而催生了课程碎片化与深层功能失调的[[Institutional Hybridity|制度混杂]]体。[[Argument_Munch_2014_TCR|(Münch, 2014, pp. 2–4, 18–20)]]
 >
 > > [!axis] 测试品牌霸权与对本土政治曲解的象征性共谋
 > > 探讨 OECD 面对主权国家政客公然扭曲其报告实证结论时的默许立场与民主授权争议。
@@ -510,7 +516,7 @@ updated: 2026-11-21
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Ertl_2006_ORE|Ertl (2006)]] — 阐明 OECD 的 PISA 测评与指标报告（EAG）如何暴露德国教育体制的深层社会经济梯度，并推动德国从输入导向教学论规制转向产出导向国家教育标准（pp. 619–620, 627–628）。
+> - [[Argument_Ertl_2006_ORE|Ertl (2006)]] — 阐明 OECD 的 PISA 测评与指标报告（EAG）如何暴露德国教育体制的深层[[Social Economy|社会经济]]梯度，并推动德国从输入导向教学论规制转向产出导向国家教育标准（pp. 619–620, 627–628）。
 > - [[Argument_Nordtveit_2011_IJED|Nordtveit (2011)]] — 将中国对非教育合作模式与 OECD-DAC 传统官方发展援助（ODA）框架进行制度对比，阐明新兴援助主体在不附带政治条件与项目直达上的差异。
 > - [[Argument_Klerides_2023_CE|Klerides (2023)]] — 运用国际关系理论透镜剖析 OECD 远处治理、量化排名与知识霸权对主权国家教育体系的规训。
 > - [[Argument_Steiner-Khamsi_2024_CE|Steiner-Khamsi, Martens, et al. (2024)]] — 运用[[World Education Reform Database|世界教育改革数据库]]实证检验 OECD 政策中介机制、挪威课程改革中的中介垄断以及跨国机构竞争。

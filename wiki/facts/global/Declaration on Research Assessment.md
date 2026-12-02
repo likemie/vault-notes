@@ -11,9 +11,9 @@ subtype: policy
 region: global
 fact_region: "global"
 fact_kind: "policy"
-fact_related_count: 19
-fact_related_level: 1
-fact_related_stars: "⭐"
+fact_related_count: 20
+fact_related_level: 2
+fact_related_stars: "⭐⭐"
 fact_related_color: "#dbeafe"
 issuing_organization: "American Society for Cell Biology (ASCB) / DORA Steering Committee"
 tags:
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Author Contribution Disclosures]]"
   - "[[University-Industry Collaboration]]"
   - "[[Technology Transfer]]"
+  - "[[Research Administrator]]"
   - "[[Document]]"
   - "[[Research Contribution]]"
   - "[[Construct]]"
@@ -50,7 +51,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-03
-updated: 2026-11-15
+updated: 2026-12-03
 ---
 
 ---
@@ -117,7 +118,7 @@ updated: 2026-11-15
 > > [!axis] 理想主义定性综合 vs 行政操作成本与人情壁垒
 > > 各方对完全摒弃标准化量化指标后的现实可行性存在显著分歧。
 > >
-> > - **管理操作担忧** 部分科研管理者担忧，完全弃用客观标准化的量化指标后，全面转向定性同行评议将大幅增加评审行政成本；且在缺乏硬性指标制约的情境下，容易放大资深权威的主观偏好与学术圈层的人情壁垒。
+> > - **管理操作担忧** 部分[[Research Administrator|科研管理者]]担忧，完全弃用客观标准化的量化指标后，全面转向定性同行评议将大幅增加评审行政成本；且在缺乏硬性指标制约的情境下，容易放大资深权威的主观偏好与学术圈层的人情壁垒。
 > > - **倡导者辩护** DORA 主张将负责任的定量指标与定性同行评议有机结合，旨在反对将期刊层面宏观指标机械替代单项成果本身质量，而非排斥一切量化证据。
 >
 > > [!axis] 制度倡导信号 vs 资源支撑脱节

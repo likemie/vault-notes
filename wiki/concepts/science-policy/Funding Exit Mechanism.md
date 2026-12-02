@@ -13,7 +13,7 @@ aliases:
 summary: "科技政策与前沿研发治理中的适时退出规则。指公共资助机构在受资助的前沿技术于高校实验室完成概念验证并在产业界或常规科研基金会确立可信度后，主动终止专项政府补贴并撤出资助的制度安排；旨在防止受资助主体对国家财政产生路径依赖与利益套牢，促使成果走向自主造血，并腾出公共资源投入下一轮颠覆性探索。"
 type: concept
 domain: "science-policy"
-related_count: 12
+related_count: 13
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -26,6 +26,7 @@ tags:
 related_concepts:
   - "[[Proof of Concept Programs]]"
   - "[[Reliability]]"
+  - "[[Research Administrator]]"
   - "[[Paradigm]]"
   - "[[Seed Funding]]"
   - "[[Institutional Complementarity]]"
@@ -45,17 +46,17 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-04
-updated: 2026-11-03
+updated: 2026-12-03
 ---
 
 ---
 
 > [!def] Funding Exit Mechanism
-> **资助退出机制 / 断乳机制（Funding Exit Mechanism / De-weaning）** 指在科技创新政策与公共前沿科研项目治理中，政府研发管理机构在某一新兴技术于大学实验室或联合体完成关键概念验证（[[Proof of Concept Programs|proof of concept]]）、并在商业市场或常规科学基金（如 [[National Science Foundation|NSF]]）中确立技术可[[Reliability|信度]]之后，**主动决断地停止专项公共拨款并退出项目资助**的制度化管理机制。该机制的核心宗旨在于消除受资助高校实验室与产业企业对国家财政的长期“依附性”（Dependency）与利益寻租套牢，强制倒逼科研成果向市场化自立或常规学术同行评议轨道过渡，从而使有限的国家战略性公共资源得以迅速回流并投入下一轮颠覆性未知前沿的孵化。[[Argument_Fuchs_2010_RP|(Fuchs, 2010, pp. 1143, 1146)]]
+> **资助退出机制 / 断乳机制（Funding Exit Mechanism / De-weaning）** 指在科技创新政策与公共前沿科研项目治理中，政府研发管理机构在某一新兴技术于大学实验室或联合体完成关键概念验证（[[Proof of Concept Programs|proof of concept]]）、并在商业市场或常规科学基金（如 [[National Science Foundation|NSF]]）中确立技术可[[Reliability|信度]]之后，**主动决断地停止专项公共拨款并退出项目资助**的制度化管理机制。该机制的核心宗旨在于消除受资助高校实验室与产业企业对国家财政的长期“依附性”（Dependency）与利益寻租套牢，推动科研成果向市场化自立或常规学术同行评议轨道过渡，从而使有限的国家战略性公共资源得以迅速回流并投入下一轮颠覆性未知前沿的孵化。[[Argument_Fuchs_2010_RP|(Fuchs, 2010, pp. 1143, 1146)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 指向公共科技管理中“始于前瞻孵化、终于自立断乳”的全生命周期反馈回路治理规则。
-> - **用途** 帮助科技政策与大学科研管理者解决“政府资助何时该退出”的经典难题，防止公共计划沦为落后技术或特定既得利益学术团体的永久保护伞。
+> - **用途** 帮助科技政策与大学[[Research Administrator|科研管理者]]解决“政府资助何时该退出”的经典难题，防止公共计划沦为落后技术或特定既得利益学术团体的永久保护伞。
 > - **边界** 不等同于因科研失败而实施的惩罚性合同终止（Termination for Default），是特指在技术取得预期阶段性成功、具备自我生存能力后的主动战略断乳。
 
 > [!citation-card] 适时断乳以防范国家科研资金套牢
@@ -69,7 +70,7 @@ updated: 2026-11-03
 > | 维度 | 资助断乳退出机制（De-weaning） | 失败淘汰机制（Go/No-Go Termination） | 常规科学基金周期结束（Project Expiration） |
 > |------|-----------------------------|-----------------------------------|---------------------------------------|
 > | 触发条件 | **技术取得实质突破**并在外部生态确立可[[Reliability\|信度]] | 未达到预设工程里程碑或物理指标 | 合同规定年限自然届满 |
-> | 战略意图 | 倒逼技术走向自主造血，释放战略资金 | 及时止损，终止无前景路线 | 按既定预算计划正常归档 |
+> | 战略意图 | 促使技术走向自主造血，释放战略资金 | 及时止损，终止无前景路线 | 按既定预算计划正常归档 |
 > | 后续承接 | 移交产业代工厂、VC 风险投资或常规 [[National Science Foundation\|NSF]] 基金 | 项目归档，人员解散或重组 | 依赖学者重新申请新一轮同类基金 |
 > | 管理哲学 | 拒绝长期国家包办，维护公共机构敏捷属性 | 严苛问责，容忍单点失败 | 程序合规优先，尊重学术渐进积累 |
 

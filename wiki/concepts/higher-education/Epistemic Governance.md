@@ -8,7 +8,7 @@ aliases:
 summary: "以规范、认知与知识体系为基石的全球与跨国治理机制；剖析高等教育机构与国际组织如何通过观念建构、议程设置与专业网络确立知识权威，并在地缘博弈中充当认识论规则重塑与软实力投射的制度载体。"
 type: concept
 domain: "higher-education"
-related_count: 64
+related_count: 67
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -38,6 +38,7 @@ related_concepts:
   - "[[Commensuration]]"
   - "[[Research Translation]]"
   - "[[Epistemology]]"
+  - "[[Knowledge Management]]"
   - "[[Champ]]"
   - "[[Epistemic Coloniality]]"
   - "[[Geopolitics of Higher Education]]"
@@ -59,6 +60,7 @@ related_theories:
   - "[[Cultural Models]]"
   - "[[Tianxia Heuristic]]"
   - "[[World Society Theory]]"
+  - "[[Institutional Logics]]"
   - "[[Radical Constructivism]]"
 related_methods:
   - "[[Analytic Framework]]"
@@ -77,6 +79,7 @@ related_facts:
   - "[[Belt and Road Initiative]]"
   - "[[University Alliance of the Silk Road]]"
   - "[[Asian Universities Alliance]]"
+  - "[[European Education]]"
   - "[[EdStats]]"
   - "[[Open Knowledge Repository]]"
   - "[[Systems Approach for Better Education Results]]"
@@ -90,7 +93,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-11
-updated: 2026-11-11
+updated: 2026-12-03
 ---
 
 ---
@@ -153,7 +156,7 @@ updated: 2026-11-11
 > **知识网络对全球治理议程的认知支撑** 扎普指出，全球治理已从单纯依赖国家强制力的硬治理拓展为以观念和知识为资源的软治理架构。大学依托其科学研究的普适性与中立性声誉，通过研究对齐、教学供给、组织社会责任对齐以及跨国网络联结四重机制，深嵌于[[UN Sustainable Development Goals|联合国可持续发展目标]]（SDGs）等全球重大议程。国际组织通过系统引用学术[[Document|文献]]，将分散的专业[[Research Translation|研究转化]]为全球政策的[[Epistemic Infrastructure|认知基础设施]]；这种知识流动使符合科学规范的议题获得天然正当性，确立起不依赖枪炮却深刻约束成员国行为的认知治理基准。[[Argument_Zapp_2022_Springer|(Zapp, 2022, pp. 145–153)]]
 
 > [!claim] [[Argument_Zapp_2017_IJED|Zapp (2017)]]
-> **国际组织认知治理的三维运作机制** 扎普指出，全球治理机制可划分为规制性（强制）、规范性（道德）与认知/[[Epistemology|认识论]]（文化与知识）三大维度。现代多边机构（如[[World Bank|世界银行]]）依托[[Knowledge Production|知识生产]]（自主科研与学术专著发表）、知识管理（文献库集中化与指标标准化）与知识传播（官员培训、实地项目与仪式赞誉）三维机制行使认知治理权威。国际组织不仅是政策协调平台，更是世界社会普遍理性化与科学化变迁的“理论家”，通过自我引证与技术中立性[[Discourse|话语]]将特定政策[[Paradigm|范式]]建构为全球普遍常识。[[Argument_Zapp_2017_IJED|(Zapp, 2017, pp. 2–5, 9–10)]]
+> **国际组织认知治理的三维运作机制** 扎普指出，全球治理机制可划分为规制性（强制）、规范性（道德）与认知/[[Epistemology|认识论]]（文化与知识）三大维度。现代多边机构（如[[World Bank|世界银行]]）依托[[Knowledge Production|知识生产]]（自主科研与学术专著发表）、[[Knowledge Management|知识管理]]（文献库集中化与指标标准化）与知识传播（官员培训、实地项目与仪式赞誉）三维机制行使认知治理权威。国际组织不仅是政策协调平台，更是世界社会普遍理性化与科学化变迁的“理论家”，通过自我引证与技术中立性[[Discourse|话语]]将特定政策[[Paradigm|范式]]建构为全球普遍常识。[[Argument_Zapp_2017_IJED|(Zapp, 2017, pp. 2–5, 9–10)]]
 
 ---
 
@@ -187,7 +190,7 @@ updated: 2026-11-11
 
 > [!dev-timeline] 概念演变
 > - **1990s — 国际关系与社会学的“知识转向”** [[Constructivist Paradigm|建构主义]]与[[World Society Theory|世界社会理论]]（Wendt, 1999; Meyer et al., 1997）揭示规范、[[Cultural Models|文化模型]]与意义系统的建构性力量，治理研究从关注国家[[Hard Power|硬实力]]竞争拓展至观念与认知基础。[[Argument_Zapp_2022_Springer|(Zapp, 2022, p. 145)]]
-> - **2000s–2010s — 欧洲教育政策分析与证据生态工程开拓** Normand (2016) 将概念系统引入欧洲教育治理分析；[[OECD]] [[Centre for Educational Research and Innovation|CERI]] 自 2000 年开启从外在指标调控转向重塑主权国家内部“教育知识治理”（Education Knowledge Governance）与[[Evidence Ecosystem|证据生态系统]]建设。[[Argument_Revai_2022_ChangingLandscape|(Révai, 2022, pp. 16–27)]]
+> - **2000s–2010s — [[European Education|欧洲教育]]政策分析与证据生态工程开拓** Normand (2016) 将概念系统引入欧洲教育治理分析；[[OECD]] [[Centre for Educational Research and Innovation|CERI]] 自 2000 年开启从外在指标调控转向重塑主权国家内部“教育知识治理”（Education Knowledge Governance）与[[Evidence Ecosystem|证据生态系统]]建设。[[Argument_Revai_2022_ChangingLandscape|(Révai, 2022, pp. 16–27)]]
 > - **2017 — 国际组织“认知治理”三维[[Analytic Framework|分析框架]]奠定** 扎普（[[Argument_Zapp_2017_IJED|Zapp, 2017]]）系统建构涵盖知识生产、知识管理与知识传播的三维认知治理模型，通过多源纵向统计揭示世界银行如何凭借科研产出、指标标准化与全球培训演进为全球教育认知治理中枢。
 > - **2015–2022 — 大学嵌入全球治理与软性规训机制确立** 扎普（[[Argument_Zapp_2022_Springer|Zapp, 2022]]）阐明高等教育通过四重对齐机制深度嵌入 [[UN Sustainable Development Goals|SDGs]] 知识治理网络；同时批判学者（[[Argument_Huang_2020_APJE|Huang & Kan, 2020]]; [[Argument_Yu_Xie_2025_JHE|余婧然和谢爱磊, 2025]]）系统揭示学校测评与大学排名作为[[Epistemology|认识论]]治理装置的规训与象征暴力机制。
 > - **2024 至今 — 后西方地缘转向与关系性多轨治理探索** 周孟芬与德米尔约尔（[[Argument_Chou_Demiryol_2024_HE|Chou & Demiryol, 2024]]）基于亚洲与丝路多边大学联盟经验，揭示非西方新兴大国如何依托天下关系性哲学，将开放[[Knowledge Diplomacy|知识外交]]与精英[[Knowledge Power|知识权力]]统一于多极化跨国治理实践。
@@ -232,7 +235,7 @@ updated: 2026-11-11
 > > - **关系性共生治理** 认为多轨网络融合了非零和互惠与多层次协作，反映了后西方时代多中心知识治理的内生诉求。[[Argument_Chou_Demiryol_2024_HE|(Chou & Demiryol, 2024, pp. 1703–1705)]]
 
 > [!warning] 适用边界
-> 知识治理概念有助于解构“[[Soft Power|软实力]]”背后的制度逻辑，但研究者若将一切国际学术交流皆还原为隐秘的地缘权力图谋，容易滑向[[Radical Constructivism|激进建构主义]]的阴谋论偏见；分析必须结合具体的经费流动、制度文本与科研实质产出，保持对知识在应对人类共同挑战中不可替代价值的清醒审视。
+> 知识治理概念有助于解构“[[Soft Power|软实力]]”背后的[[Institutional Logics|制度逻辑]]，但研究者若将一切国际学术交流皆还原为隐秘的地缘权力图谋，容易滑向[[Radical Constructivism|激进建构主义]]的阴谋论偏见；分析必须结合具体的经费流动、制度文本与科研实质产出，保持对知识在应对人类共同挑战中不可替代价值的清醒审视。
 
 ---
 
