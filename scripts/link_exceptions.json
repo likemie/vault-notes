@@ -2043,6 +2043,22 @@
     {
       "sentence": "如果问卷直接采用本体论知识规划或超文本组织转化等高度抽象的学术概念发问，承担项目申报支持与经费合规审核的一线从业者往往难以准确对接自身职责。",
       "target": "wiki/concepts/educational-philosophy/Ontology.md"
+    },
+    {
+      "sentence": "**Item 10** Addressing ethical, legal, and compliance aspects<br>妥善应对知识使用中的伦理、法律与合规议题",
+      "target": "wiki/concepts/political-economy-geopolitics/Strategic Compliance.md"
+    }
+  ],
+  "wiki/concepts/instruction-pedagogy/Feedback.md": [
+    {
+      "sentence": "代表学者与文献",
+      "target": "wiki/concepts/research-methodology/Document.md"
+    }
+  ],
+  "wiki/concepts/competency-and-assessment/Metacognition.md": [
+    {
+      "sentence": "核验 AI 生成文献与证据的真实性",
+      "target": "wiki/concepts/research-methodology/Document.md"
     }
   ]
 }

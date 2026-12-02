@@ -141,6 +141,9 @@ updated: 2026-11-28
 > [!claim] Kremers, T.; Köller, O. et al.
 > **合作框架下的策略嵌入与师生信任前置** 托马斯·克雷默斯（Thomas Kremers）援引科勒等（Köller et al., 2013, p. 42）指出，在清晰课堂结构铺垫下运用互惠教学或[[Jigsaw|拼图法]]让学生轮流担任教师与学习者角色时，若教师同时及时传授“如何提问题”“如何把复杂对象提炼为要点摘要”等认知学习策略，学生的知识与能力增进尤为突出。克雷默斯同时在合作学习因子束分析中强调，互惠教学与同伴辅导虽能推进生生交流并改善小组气氛与[[Strong Classroom Cohesion|班级凝聚力]]，但因果次序不可倒置：教师须先与全班建立互信安全的[[Student-Teacher Relationship|师生关系]]，互惠对话方能在合作课堂中切实生效。[[Argument_Kremers_2014_CooperativeLearning|(Kremers, 2014, pp. 84–86)]]
 
+> [!claim] [[Hilbert Meyer|Meyer, H.]]
+> **合作教学基本形式中的专属深层脚手架定位** [[Hilbert Meyer|希尔伯特·迈耶]]（Hilbert Meyer）在重构《[[Visible Learning|可见的学习]]》表层与深层结构谱系时，将互惠教学（Reziprokes Lernen，学生相互帮助与承担教学任务）列为高推理深层结构核心特征；在配套的[[Three Basic Forms of Instruction|教学三种基本形式]]脚手架矩阵中，迈耶进一步将互惠教学明确划归为[[Cooperative Learning|合作学习]]的六项专属脚手架之一，与团队协作训练、自主计划训练、阶段反思、公开展示及档案袋学习协同运转，以落实“混交林胜过单一林”的多形态均等教学目标（有别于划归个别化教学的生生同伴辅导系统）。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, pp. 125–127)]]
+
 ---
 
 > [!contrast-table] 所有命题归纳
@@ -148,7 +151,7 @@ updated: 2026-11-28
 > |---|---|---|---|
 > | **认知支架转化命题** | 四步策略示范与角色渐进转移能促成元认知策略内化与文本深层理解 | 语文及学科阅读、学困生认知干预、[[Critical Thinking\|批判性思维]]培养 | Palincsar and Brown (1984); [[Argument_Terhart_2014_HolyGrail\|Terhart (2014)]] |
 > | **激活效能压倒命题** | 交互教学稳居激活型教学榜首梯队，超越去指导化的自主探索 | 教学法循证选择、教师培训课程、二阶元分析审读 | Rosenshine and Meister (1994); [[John Hattie\|Hattie (2009)]]; [[Argument_Terhart_2011_JCS\|Terhart (2011)]]; [[Argument_Koller_2014_WhatWorks\|Köller (2014)]] |
-> | **合作嵌套与信任前置** | 作为合作学习特征因子，互惠教学依赖清晰结构、即时提问摘要指导及互信师生关系前提 | 复杂[[Cooperative Learning\|合作学习]]课堂、[[Jigsaw\|拼图法]]与小组研读 | [[Argument_Kremers_2014_CooperativeLearning\|Kremers (2014)]]; Köller et al. (2013) |
+> | **合作嵌套与信任前置** | 作为合作学习特征因子与六项专属脚手架之一，互惠教学依赖清晰结构、即时提问摘要指导及互信师生关系前提 | 复杂[[Cooperative Learning\|合作学习]]课堂、[[Jigsaw\|拼图法]]与小组研读 | [[Argument_Kremers_2014_CooperativeLearning\|Kremers (2014)]]; [[Argument_Meyer_2014_InterpretingData\|Meyer (2014)]]; Köller et al. (2013) |
 
 ---
 
@@ -160,7 +163,7 @@ updated: 2026-11-28
 > [!dev-timeline] 概念演变
 > - **1984 — 帕林克萨与布朗创立经典[[Paradigm|范式]]** 安·玛丽·帕林克萨与安·布朗（Palincsar & Brown）首次提出并实证检验交互教学模式，聚焦提问、总结、澄清与预测四维策略，显著改善了中学生阅读障碍。
 > - **1994 — 罗森夏因元分析系统确证效能** 罗森夏因与迈斯特（Rosenshine & Meister, 1994）汇总 16 项[[Experimental Research|实验研究]]，得出 $d = 0.74$ 的稳定总体效应量，确立其作为阅读教学黄金策略的经验地位。
-> - **2009–2014 — 可见学习激活者定位与合作因子束整合** 哈蒂与特哈特（[[Argument_Terhart_2011_JCS|Terhart, 2011]], 2014）将交互教学定性为激活者主导高成效教学的标杆（$d = 0.74$）；[[Argument_Koller_2014_WhatWorks|Köller (2014, pp. 31, 34–35)]] 阐明其讲解者角色转换的认知激活机理；[[Argument_Kremers_2014_CooperativeLearning|Kremers (2014, pp. 84–86)]] 进一步将其定位为合作学习特征因子束的核心成分，并点明即时策略讲授与师生信任前置条件。
+> - **2009–2014 — 可见学习激活者定位与合作因子束整合** 哈蒂与特哈特（[[Argument_Terhart_2011_JCS|Terhart, 2011]], 2014）将交互教学定性为激活者主导高成效教学的标杆（$d = 0.74$）；[[Argument_Koller_2014_WhatWorks|Köller (2014, pp. 31, 34–35)]] 阐明其讲解者角色转换的认知激活机理；[[Argument_Kremers_2014_CooperativeLearning|Kremers (2014, pp. 84–86)]] 进一步将其定位为合作学习特征因子束的核心成分，并点明即时策略讲授与师生信任前置条件；[[Argument_Meyer_2014_InterpretingData|Meyer (2014, pp. 125–127)]] 将其列为深层结构核心特征并划归合作学习六项专属脚手架之一。
 
 ---
 
@@ -188,7 +191,7 @@ updated: 2026-11-28
 > > [!metax-ma]- 2 项
 > > | ref | var | k | n | m | d | e |
 > > | --- | --- | --- | --- | --- | --- | --- |
-> > | Rosenshine & Meister (1994) | Reciprocal teaching | 16 | NA | 31 | 0.74 |  |
+> > | Rosenshine and Meister (1994) | Reciprocal teaching | 16 | NA | 31 | 0.74 |  |
 > > | Galloway (2003) | Reciprocal teaching on reading comprehension | 22 | 677 | 22 | 0.74 |  |
 
 > [!empirical-divider]
@@ -215,8 +218,10 @@ updated: 2026-11-28
 > | [[Student-Teacher Relationship]] | 概念 | 互信安全的师生关系构成互惠教学在合作课堂放手实施的因果前置条件。 |
 > | [[Zone of Desired Effects]] | 概念 | 交互教学以 $d = 0.74$ 稳居期望效应区最高梯队的经验典型。 |
 > | [[Visible Learning]] | 概念 | 将交互教学标定为激活型教学第一排位的宏观元分析模型。 |
+> | [[Three Basic Forms of Instruction]] | 概念 | 迈耶将互惠教学划入合作学习六项专属深层脚手架矩阵的三大教学支柱体系。 |
 > | [[John Hattie]] | 人物 | 在二阶元分析中量化交互教学高实证效应量的代表学者。 |
 > | [[Ewald Terhart]] | 人物 | 梳理交互教学作为激活型高成效教学标杆的德国教育学者。 |
+> | [[Hilbert Meyer]] | 人物 | 将互惠教学归入教学深层结构并划入合作学习专属脚手架矩阵（[[Argument_Meyer_2014_InterpretingData\|Meyer, 2014]]）。 |
 
 ---
 
@@ -225,3 +230,4 @@ updated: 2026-11-28
 > - [[Argument_Terhart_2011_JCS|Terhart (2011)]] — 梳理可见学习核心因素表，确立交互教学以 $d = 0.74$ 位列所有具体教学法效应榜首（p. 432）。
 > - [[Argument_Terhart_2014_HolyGrail|Terhart (2014)]] — 结合德译本进一步论证交互教学作为挑战者/激活型实践的标杆地位，反思被动探究教学的局限（p. 19）。
 > - [[Argument_Kremers_2014_CooperativeLearning|Kremers (2014)]] — 论证交互教学作为合作学习特征因子束成分，需配合即时提问摘要策略指导与互信师生关系前置（pp. 84–86）。
+> - [[Argument_Meyer_2014_InterpretingData|Meyer (2014, pp. 125–127)]] — 将互惠教学归为教学深层结构核心特征，并明确划入合作学习六项专属脚手架矩阵。

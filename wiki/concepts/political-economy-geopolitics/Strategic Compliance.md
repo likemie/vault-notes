@@ -54,7 +54,7 @@ updated: 2026-11-03
 > [!def] Strategic Compliance
 > **策略性遵从（Strategic Compliance）** 指政治行动者在面对成文规范时，依据自身长期制度诉求与外部权力约束，审时度势地选择日常遵守、偏离、变通乃至策略性违规的微观博弈行为模式。[[Historical Institutionalism|历史制度主义]]打破了传统理论将“遵从”视为理所当然常数的静态假设，论证遵从是充满策略计算的经验[[Variable|变量]]；通过将行动者的“短期遵从行为”（是否遵守规则）与其“长期制度偏好”（是否追求维系制度）严格脱钩，确立了四类微观变革行动者的策略行为基础。[[Argument_Mahoney_Thelen_2009_Gradual_Institutional_Change|(Mahoney & Thelen, 2009, pp. 10–11, 22–27)]]
 
-> [!concept-lens] 概念透镜
+> [!concept-lens|notitle] 概念透镜
 > - **含义** 指向行动者在日常规则执行与适用中非线性的、充满权衡的依从选择。
 > - **用途** 帮助研究者穿透“模范合规”与“局部违规”的表象，识别行动者隐藏的真实制度意图（如伪装合规的[[Subversives|颠覆者]]、违规维稳的互利[[Symbionts|共生者]]）。
 > - **边界** 不等于毫无策略考量的无意识文化顺从，亦不等于完全无视任何秩序的随机无序犯罪。
@@ -124,7 +124,7 @@ updated: 2026-11-03
 
 ---
 
-> [!debates] 学术争议
+> [!debates|notitle] 学术争议
 >
 > > [!axis] 策略性遵从中的动机识别挑战
 > > - **[[Positivism|实证主义]]批评** 行动者在政治博弈中善于隐匿真实偏好与言辞伪装，研究者在历史档案中难以在经验上可靠地区分“真诚合规的拥护者”与“潜伏合规的[[Subversives|颠覆者]]”。
@@ -133,16 +133,16 @@ updated: 2026-11-03
 ---
 
 > [!entry-map] 条目关联
-> | 条目 | 类型 | 贡献 |
-> |:---|:---|:---|
-> | **[[Theory of Gradual Institutional Change]]** | 理论 | 为行动者类型学（Table 1.3）与联盟博弈提供核心微观机制支柱。 |
-> | **[[Historical Institutionalism]]** | 理论 | 克服传统结构主义忽视微观能动性与策略计算的理论盲区。 |
-> | **[[Rule Ambiguity]]** | 概念 | 规则内生模糊性为策略性遵从提供了可资操弄的操作软肋。 |
-> | **[[Subversives]]** | 概念 | 颠覆者策略性选择模范合规以掩护边缘[[Institutional Layering\|制度层叠]]。 |
-> | **[[Symbionts]]** | 概念 | 共生者策略性违规套利并阻挠规则更新以驱动[[Institutional Drift\|制度漂移]]。 |
+>
+> | 条目 | 类型 | 关系 |
+> |:-----|:-----|:-----|
+> | [[Theory of Gradual Institutional Change]] | 理论 | 为行动者类型学（Table 1.3）与联盟博弈提供核心微观机制支柱。 |
+> | [[Historical Institutionalism]] | 理论 | 克服传统结构主义忽视微观能动性与策略计算的理论盲区。 |
+> | [[Rule Ambiguity]] | 概念 | 规则内生模糊性为策略性遵从提供了可资操弄的操作软肋。 |
+> | [[Subversives]] | 概念 | 颠覆者策略性选择模范合规以掩护边缘[[Institutional Layering\|制度层叠]]。 |
+> | [[Symbionts]] | 概念 | 共生者策略性违规套利并阻挠规则更新以驱动[[Institutional Drift\|制度漂移]]。 |
 
 ---
 
-## 参考文献
-
-- [[James Mahoney|Mahoney, J.]], & Thelen, K. (2009). A [[Theory of Gradual Institutional Change]]. In J. Mahoney & K. Thelen (Eds.), *Explaining institutional change: Ambiguity, agency, and power* (pp. 1–37). Cambridge: Cambridge University Press.
+> [!evidence-grid-a|notitle] 相关研究索引
+> - [[Argument_Mahoney_Thelen_2009_Gradual_Institutional_Change|Mahoney and Thelen (2009)]] — 将遵从界定为经验政治变量，通过短期遵从行为与长期制度偏好的脱钩推导出四类微观变革行动者（pp. 10–11, 22–32）。

@@ -53,7 +53,7 @@ updated: 2026-11-26
 > - **用途** 帮助研究者解释为何大学在顶层设计了一体化发展战略与跨学科规划，但在微观执行中却频繁遭遇职能部门推诿、规章冲突、系统割裂与基层协同梗阻。
 > - **边界** 区别于纵向层级控制（依靠校级领导层的法定指挥链向下推行命令）；横向协调依赖平级主体之间的规则互通、信息兼容与利益协商。
 
-> [!citation-card|notitle] 关键表述
+> [!citation-card|notitle] 层级扩编下的横向协调赤字
 > 在反思导致大学演变为更为复杂且缺乏透明度的组织的因素时，五所大学的知情人不仅提及了与新治理层级相伴的问题，也指出了与缺乏横向协调相关的因素。总体而言，新管理职能以及行政服务与专门化单元的授权、权责与角色，并未被感知为清晰明确。[[Argument_Maassen_Stensaker_2019_HEQ|(Maassen & Stensaker, 2019, p. 463)]]
 >
 > *When reflecting on the factors that may have caused the transformation towards to a more complex and less transparent organisation, many informants in all five universities not only mentioned the problems associated with the new governance hierarchies, but also indicated factors that can be associated with a lack of horizontal coordination. Overall, the mandates, responsibilities and roles of new managerial functions, and administrative services and specialisations are not perceived as clear.*
@@ -105,6 +105,9 @@ updated: 2026-11-26
 > [!claim] [[Argument_DeJong_2024_SHE|de Jong & del Junco (2024)]]
 > **专业支持团队的跨部门协调张力与主管桥梁作用** [[Argument_DeJong_2024_SHE|de Jong and del Junco (2024)]] 梳理高校专业支持人员文献指出，随着大学承接多类外部治理任务，协调新增工作推动了管理及专门化岗位扩编；然而在内部运转中，亲近科研的支持人员易遭非近研同事排斥，校级中央部门亦常在会议中冷落院系基层人员（pp. 1043, 1051–1052）。在跨部门联合推进 RDM 等需要多方专长的任务时，图书馆员、IT 人员与法务顾问之间的视角分歧虽属常态，各单元主管的良好工作关系与平级请求优先调度构成了项目落地的关键粘合剂；此外，科研管理人员感知到的组织知识共享氛围越强，机构获批的外部科研经费也越多（pp. 1051–1052）。
 
+> [!claim] [[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff and Oliveira (2026)]]
+> **科研管理者对跨部门协调与跨职能团队的高位需求** 对欧洲高校科研管理者的混合方法调查进一步表明，组建并支持跨院系、跨职能协作团队在日常实践中被赋予较高重要性，受访者在开放题中亦反复强调跨部门协调（cross-unit coordination）的现实必要性；据此，高校需借助跨部门[[Communities of Practice|实践共同体]]、领导承诺与共享数字基础设施将横向协调嵌入正式组织制度，防止协调工作沦为缺乏认可的隐形负荷。[[Argument_Hofinghoff_Oliveira_2026_JRMA|(Höfinghoff & Oliveira, 2026, pp. 18, 25)]]
+
 ---
 
 > [!contrast-table] 所有命题归纳
@@ -112,7 +115,7 @@ updated: 2026-11-26
 > |---|---|---|---|
 > | **层级与协同的内在张力** | 纵向集权与专门化分工导致平级机构权责重叠与协同阻力增加 | 推进法人化改制与[[New Public Management\|新公共管理]]的研究型大学 | [[Argument_Maassen_Stensaker_2019_HEQ\|Maassen and Stensaker (2019)]] |
 > | **技术治理的悖论** | 部门专有软件的碎片化定制阻碍跨系统数据打通与敏捷决策 | 快速推进管理数字化的现代大型大学 | [[Argument_Maassen_Stensaker_2019_HEQ\|Maassen and Stensaker (2019)]] |
-> | **支持单元跨界粘合** | 专业支持部门在分歧与排斥下依靠主管互信与知识共享氛围推进跨界项目与经费获取 | 高校 RDM 联合开发、科研支持体系与校院两级行政协同 | [[Argument_DeJong_2024_SHE\|de Jong and del Junco (2024)]] |
+> | **支持单元跨界粘合** | 专业支持部门在分歧与排斥下依靠主管互信、跨职能团队与知识共享氛围推进跨界协同 | 高校 RDM 联合开发、科研支持体系与校院两级行政协同 | [[Argument_DeJong_2024_SHE\|de Jong and del Junco (2024)]]; [[Argument_Hofinghoff_Oliveira_2026_JRMA\|Höfinghoff and Oliveira (2026)]] |
 
 ---
 
@@ -120,7 +123,7 @@ updated: 2026-11-26
 > - **1937 — 经典公共行政视角** Gulick 与 Urwick 在组织科学中区分纵向指挥与横向职能协助，确立组织协调二元结构基础。
 > - **1979 — 专业[[Bureaucracy|官僚制]]分析** Mintzberg 在《组织的结构》（*The Structuring of Organizations*）中指出专业组织主要依靠专业技能标准化实现横向协同，行政规程介入往往适得其反。
 > - **2019 — 大学科层治理实证批判** Maassen 与 Stensaker 在《高等教育季刊》（*Higher Education Quarterly*）实证论证：在追求[[Complete Organisation|完整组织]]转型的现代大学中，由于缺乏跨部门协调机制，横向协调赤字成为大学定型为[[De-coupled Bureaucracy|解耦型官僚制]]的核心机制。[[Argument_Maassen_Stensaker_2019_HEQ|(Maassen & Stensaker, 2019, pp. 463–465)]]
-> - **2024 — 专业支持部门微观协同机制综合** [[Argument_DeJong_2024_SHE|de Jong and del Junco (2024)]] 综合高校支持人员研究揭示跨单元主管协调、校院层级隔阂与组织知识共享氛围在联合项目与经费获取中的具体作用（pp. 1043, 1051–1052）。
+> - **2024–2026 — 专业支持部门微观协同与科研管理实践检验** [[Argument_DeJong_2024_SHE|de Jong and del Junco (2024)]] 综合高校支持人员研究揭示跨单元主管协调与知识共享氛围的作用（pp. 1043, 1051–1052）；[[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff and Oliveira (2026)]] 实证检验欧洲高校科研管理者对跨职能团队支持与跨部门协调的日常需求（pp. 18, 25）。
 
 ---
 
@@ -134,6 +137,17 @@ updated: 2026-11-26
 
 > [!warning|limits] 适用局限
 > 该概念主要适用于院系林立、学科[[Paradigm|范式]][[Heterogeneity|异质性]]高、行政支持部门专门化分工明确的多科性与综合性公立研究型大学。对于组织规模较小、学科单一或组织边界高度灵活的小型学院，部门藩篱问题并不突出。[[Argument_Maassen_Stensaker_2019_HEQ|(Maassen & Stensaker, 2019, pp. 463–465)]]
+
+---
+
+> [!empirical-divider]
+
+> [!ref-table]- 其他实证结果（无效应量）
+> <span class="concept-other-empirical-table-marker" aria-hidden="true"></span>
+>
+> | 研究 | 样本与情境 | 研究设计 | 变量或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
+> |---|---|---|---|---|---|---|
+> | [[Argument_Hofinghoff_Oliveira_2026_JRMA\|Höfinghoff and Oliveira (2026, p. 18)]] | $N = 119$ 名欧洲高校科研管理者 | 标准化在线问卷调查与开放题分析 | “组建并支持跨院系、跨职能协作团队”的重要性评分（1–5 分制） | $M = 3.82, SD = 1.127$；开放题亦多次强调跨部门协调必要性 | $N = 119$（完全有效作答） | 非概率探索样本，反映科研管理者在跨学科、跨单元科研支持中的协调需求 |
 
 ---
 
@@ -153,3 +167,4 @@ updated: 2026-11-26
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Maassen_Stensaker_2019_HEQ|Maassen and Stensaker (2019)]] — 设立专节实证考察 5 国公立大学内部治理，阐明部门壁垒与横向协调赤字如何阻碍一体化整合并促成解耦型官僚制（pp. 463–465）。
 > - [[Argument_DeJong_2024_SHE|de Jong and del Junco (2024)]] — 综述指出跨部门协调需求推高大学管理者规模，并总结专业支持单位借助主管互信跨越分歧与知识共享助推外部经费的机制（pp. 1043, 1051–1052）。
+> - [[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff and Oliveira (2026)]] — 调查欧洲高校科研管理者发现跨职能团队支持与跨部门协调具较高实践重要性，呼吁通过跨部门实践共同体固化协同（pp. 18, 25）。

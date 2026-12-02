@@ -164,6 +164,9 @@ updated: 2026-11-26
 > [!claim] [[Argument_DeJong_2026_SHE|de Jong (2026)]]
 > **大学非学术[[Professional Support Staff|专业支持人员]]的内部知识中介职能** 针对美国[[Research Universities|研究型大学]] 22 位[[Professional Support Staff|专业支持人员]]的实证访谈（pp. 1246, 1248–1249）与既有高校[[Document|文献]]综合（Sapir, 2020, p. 249）表明，知识中介并不局限于专设外部机构或教学科研人员自身：高校[[Research Administrator|科研管理人员]]将复杂研究设计转译给伦理审查评审者、外联专员依托记者网络把科研成果面向公众媒体推介、[[Knowledge Transfer|知识转移]]专员在学术界与产业市场之间开展翻译与专利筛选，均通过资源转化管理直接将中介功能嵌入大学日常知识生产链条之中。[[Argument_DeJong_2026_SHE|(de Jong, 2026, pp. 1246, 1248–1249)]]
 
+> [!claim] [[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff and Oliveira (2026)]]
+> **欧洲高校科研管理者的知识经纪定位与隐性劳动风险** 针对欧洲高校[[Research Administrator|科研管理者]]的混合方法调查表明，以“知识经纪人”身份联结学者与校内外利益相关方居于从业者日常核心实践前列，但欧洲科研管理者胜任力框架（RM Comp）仅将该能力零散隐含于沟通协作条款中而未显性命名；这种制度可见度缺失容易使高强度的关系经纪与知识协调沦为缺乏岗位承认与薪酬回报的隐形工作负荷，推高倦怠风险。[[Argument_Hofinghoff_Oliveira_2026_JRMA|(Höfinghoff & Oliveira, 2026, pp. 9–10, 18, 25, 27)]]
+
 ---
 
 > [!concept-proposition] 命题二｜知识中介从单向报告交付演进为双向关系撮合与全生态治理枢纽
@@ -199,7 +202,7 @@ updated: 2026-11-26
 > [!contrast-table] 所有命题归纳
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
-> | **功能本体命题** | 确立中介的功能属性与跨界重叠性，打破行动者一维组织标签；大学支持人员亦承担日常中介职能 | 知识动员模型设计、高校教研与支持团队建设 | Ben Levin (2013); [[Argument_Torres_2022_KMModels\|Torres (2022b)]]; [[Argument_DeJong_2026_SHE\|de Jong (2026)]] |
+> | **功能本体命题** | 确立中介的功能属性与跨界重叠性，打破行动者一维组织标签；大学支持人员亦承担日常中介职能 | 知识动员模型设计、高校教研与支持团队建设 | Ben Levin (2013); [[Argument_Torres_2022_KMModels\|Torres (2022b)]]; [[Argument_DeJong_2026_SHE\|de Jong (2026)]]; [[Argument_Hofinghoff_Oliveira_2026_JRMA\|Höfinghoff and Oliveira (2026)]] |
 > | **范式演进命题** | 阐明中介从单向信息分发向关系协同与自组织系统生态枢纽的演进 | 国际组织中介枢纽布局、有效研究所运营、跨国政策大使转译与区域教育创新网络 | Gough et al. (2019); [[Argument_Steiner-Khamsi_2024_CE\|Steiner-Khamsi, Martens, et al. (2024)]]; [[Argument_Stone_2020_PolSoc\|Stone et al. (2020, pp. 2–6)]]; [[Argument_Campbell_2026_JPCC\|Campbell et al. (2026)]] |
 > | **制度实证命题** | 揭示中层中介机构作为治理枢纽的核心地位与面临的严峻实证研究赤字 | 州级研训院所改革、学校督导反馈机制、证据清理平台评估 | [[Argument_Manitius_vanHolt_2019_BzS\|Manitius & van Holt (2019)]] |
 > | **跨界中介命题** | 大学依托科研基础设施与人才流动充当国家安全与商业产业间的实体知识中介 | 国家创新体系分析、产学研军民[[Technology Transfer\|技术转移]]与大学基础设施评估 | Fabrizio & Mowery |
@@ -214,11 +217,11 @@ updated: 2026-11-26
 > - **2019 — 德语区反思中层中介机构的实证成效与双重脱节** 马尼蒂乌斯与范霍尔特（[[Argument_Manitius_vanHolt_2019_BzS|Manitius & van Holt, 2019]]）系统审视德语区各州研训研究所与[[School Inspection|学校督导]]的知识中介功能，指出制度化中介机构在承担枢纽角色的同时面临严重的实证研究赤字，呼吁建立兼顾科学严谨与实践适切的中介研究体系。
 > - **2020 — 政策大使作为新型跨国知识中介** 戴安娜·斯通等（[[Argument_Stone_2020_PolSoc|Stone et al., 2020]]）提出[[Policy Ambassador|政策大使]][[Construct|构念]]，阐发兼具本土扎根实践与国际外交资本的个体知识中介在推动南方[[Representational Knowledge|代表性知识]]进入全球多边议程中的桥梁机制（pp. 2–6）。
 > - **2022 — [[OECD]] 整合比较中的反思与超越** [[Argument_Torres_2022_KMModels|Torres (2022b)]] 横向对比主流模型，指出未来知识中介必须突破单纯的学术证据推销，转向促进证据与教育创新的深度共生（Révai, 2020），并以学生与教师的深度专业学习为[[The Sublime|崇高]]目标。
-> - **2026 — 超国家知识中介修辞批判与认识论平等倡导** [[Argument_Campbell_2026_JPCC|Campbell et al. (2026)]] 分析经合组织 288 家中介调研报告，解构跨国知识中介的修辞隐喻与守门机制，主张中介机构应超越被动分发管道，充当捍卫本土实践知识与认识论平等的对话平台（pp. 344, 347–348, 350–351）；同期研究亦实证揭示高校[[Professional Support Staff|专业支持人员]]在内部承担的媒体转译、伦理桥梁与产学知识中介功能（[[Argument_DeJong_2026_SHE|de Jong, 2026, pp. 1246, 1248–1249]]）。
+> - **2026 — 超国家知识中介修辞批判与认识论平等倡导** [[Argument_Campbell_2026_JPCC|Campbell et al. (2026)]] 分析经合组织 288 家中介调研报告，解构跨国知识中介的修辞隐喻与守门机制，主张中介机构应超越被动分发管道，充当捍卫本土实践知识与认识论平等的对话平台（pp. 344, 347–348, 350–351）；同期研究亦实证揭示高校[[Professional Support Staff|专业支持人员]]承担伦理桥梁、媒体转译与产学知识中介角色（[[Argument_DeJong_2026_SHE|de Jong, 2026, pp. 1246, 1248–1249]]），欧洲高校科研管理者更将知识经纪视为核心实践，凸显将隐性中介劳动纳入胜任力标准与奖酬体系的迫切性（[[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff & Oliveira, 2026, pp. 18, 25]]）。
 
 ---
 
-> [!debates] 学术争议
+> [!debates|notitle] 学术争议
 >
 > > [!axis] 中介者的“[[Value Neutrality|价值中立]]”与权力[[Gatekeepers|守门人]]争议
 > > 中介者究竟是中立的转译管道，还是带有特定意识形态偏好的权力守门人（Gatekeeper）。
@@ -233,18 +236,19 @@ updated: 2026-11-26
 > > - **实证批判学者（[[Argument_Manitius_vanHolt_2019_BzS|Manitius & van Holt, 2019, p. 12]]）** 指出制度化中介组织常面临双重脱节风险：一方面被大学科研指责缺乏严格的方法学严谨性与理论纵深，另一方面被中小学一线教师指责过于官僚化、脱离真实的日常教学情境，沦为封闭运作的行政科层缓冲带。
 
 > [!warning|limits] 适用局限
-> 知识中介的实效高度依赖长效稳定的资源投入与跨界行动者的制度合法性。专设中介机构若缺乏持续财政资助容易陷入碎片化运转（[[Argument_Campbell_2026_JPCC|Campbell et al., 2026]]），而中层研训与督导中介机构则面临学术严谨度与基层适切性“双重脱节”的结构困境，其实际效能仍有待更多实证检验（[[Argument_Manitius_vanHolt_2019_BzS|Manitius & van Holt, 2019, pp. 11–12]]）。
+> 知识中介的实效高度依赖长效稳定的资源投入与跨界行动者的制度合法性。专设中介机构若缺乏持续财政资助容易陷入碎片化运转（[[Argument_Campbell_2026_JPCC|Campbell et al., 2026]]），中层研训与督导中介机构面临学术严谨度与基层适切性“双重脱节”的结构困境（[[Argument_Manitius_vanHolt_2019_BzS|Manitius & van Holt, 2019, pp. 11–12]]），而高校科研支持岗位的知识经纪角色若未进入正式胜任力标准与绩效奖酬，则会沦为难以衡量的隐形负荷（[[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff & Oliveira, 2026, p. 25]]）。
 
 ---
 
 > [!empirical-divider]
 
-> [!ref-table]- 其他实证结果（无[[Effect Size|效应量]]）
+> [!ref-table]- 其他实证结果（无效应量）
 > <span class="concept-other-empirical-table-marker" aria-hidden="true"></span>
 >
 > | 研究 | 样本与情境 | 研究设计 | [[Variable\|变量]]或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
 > |---|---|---|---|---|---|---|
 > | [[Argument_Fabrizio_Mowery_2005_REI\|Fabrizio and Mowery (2005, pp. 29, 36)]] | 战后美国[[Research Universities\|研究型大学]]计算机与工程科学科研经费及人才流动 | 历史制度分析与财政计量考证 | 大学在军民技术知识流动中的中介网络载体指标 | 2001 财年国防部支撑高校计算机科学 35%、工程科学 30% 以上的联邦科研预算；大学成为连接军民知识并向新兴 IT 产业持续供给系统工程师的核心中介中枢 | 历史统计与官方决算事实 | 证实大学实体科研基础设施与人才培养构成了国家最具活力的跨界知识中介网络 |
+> | [[Argument_Hofinghoff_Oliveira_2026_JRMA\|Höfinghoff and Oliveira (2026, p. 18)]] | $N = 119$ 名欧洲高校科研管理者 | 标准化在线问卷调查与开放题分析 | “担任知识经纪人连接相关人员与利益相关方”的重要性评分（1–5 分制） | $M = 4.08, SD = 1.018$（学习与文化促进簇第 2、全卷 29 项第 4）；开放题亦反复凸显知识经纪定位 | $N = 119$（完全有效作答） | 非概率探索样本，证实知识经纪是高校科研管理日常中的核心能力之一 |
 
 ---
 
@@ -258,6 +262,7 @@ updated: 2026-11-26
 > | [[Technology Transfer]] | 概念 | 聚焦专利许可与产学商业化成果转换的关联机制。 |
 > | [[Research-Practice Partnership]] | 概念 | 通过长期协同生产机制将知识中介制度化的伙伴组织形态。 |
 > | [[Professional Support Staff]] | 概念 | 在大学内部承担伦理审批转译、媒体推介与产学中介的支持群体。 |
+> | [[Research Administrator]] | 概念 | 高校中充当知识经纪人与跨界中介的典型科研管理专业人员。 |
 > | [[Research Knowledge Mobilisation Model]] | 理论 | 将中介确立为连接生产与使用核心功能重叠区的理论模型。 |
 > | [[Systems of Innovation]] | 理论 | 解释研究型大学在国家创新系统中履行跨界中介的[[Theoretical Perspective\|理论视角]]。 |
 > | [[Systematic Review]] | 方法 | 支撑中介机构筛选、评判并综合一手实证证据的基础方法。 |
@@ -274,3 +279,4 @@ updated: 2026-11-26
 > - [[Argument_Campbell_2026_JPCC|Campbell et al. (2026)]] — 结合经合组织调研文本解构超国家知识中介的守门机制与修辞隐喻，提出认识论平等倡导者的生态重塑路径（pp. 344, 347–348, 350–351）。
 > - [[Argument_Stone_2020_PolSoc|Stone et al. (2020)]] — 提出政策大使与代表性知识构念，阐发跨越母国行政体系与国际多边组织的新型跨国知识中介机制（pp. 2–6）。
 > - [[Argument_DeJong_2026_SHE|de Jong (2026)]] — 揭示高校专业支持人员在伦理审查转译、媒体推介与产学专利把关中所承担的内部知识中介角色（pp. 1246, 1248–1249）。
+> - [[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff and Oliveira (2026)]] — 调查 119 名欧洲高校科研管理者，证实知识经纪居日常实践前列而胜任力框架表述隐晦，提示隐形负荷风险（pp. 9–10, 18, 25）。

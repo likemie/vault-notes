@@ -49,7 +49,6 @@ related_concepts:
   - "[[Self-Efficacy]]"
   - "[[Study Population and Sample]]"
   - "[[Threats to Internal Validity]]"
-  - "[[Document]]"
   - "[[Transfer Strategies]]"
   - "[[Scaffolding]]"
   - "[[Epistemic Practices]]"
@@ -168,7 +167,7 @@ updated: 2026-11-28
 > | **核心对象** | 认知过程本身（二阶心智反思） | 外部任务客体或领域知识（一阶加工） | 论证推理的真伪、效度与偏倚 | 整个学习生态系统与自我行为 | 个体应对创新挑战的自信与信念 |
 > | **主要功能** | 监控、评估、调准策略与突破定势 | 编码、存储、提取、运算与生成表达 | 评估论据、识别谬误、权衡替代解释 | 协调动机、情感、行为与物理环境 | 激发启动动机、维持抗挫折韧性 |
 > | **经典操作示例** | “我当前这套解题策略可能陷入了死胡同，需要退回重新表征问题” | “根据欧姆定律公式，计算当前电路的电流与电压数值” | “该[[Study Population and Sample\|研究样本]]缺乏[[Random Assignment\|随机分组]]，因而因果推论存在[[Threats to Internal Validity\|内部效度威胁]]” | “设定每天早晨专注阅读 45 分钟，并清理桌面手机干扰” | “我相信自己面对新颖[[Wicked Problem\|劣构问题]]时能构想出突破性解决方案” |
-> | **在[[Man-Computer Symbiosis\|人机协同]]中的角色** | 维持[[Epistemological Vigilance\|认识论警觉]]，抵抗算法流畅假象 | 借助 AI 提高打字、翻译与检索效率 | 核验 AI 生成[[Document\|文献]]与证据的真实性 | 规划人机协作分工并监控交互耗时 | 维持对自身原创能力的信心防线 |
+> | **在[[Man-Computer Symbiosis\|人机协同]]中的角色** | 维持[[Epistemological Vigilance\|认识论警觉]]，抵抗算法流畅假象 | 借助 AI 提高打字、翻译与检索效率 | 核验 AI 生成文献与证据的真实性 | 规划人机协作分工并监控交互耗时 | 维持对自身原创能力的信心防线 |
 
 ---
 
@@ -260,6 +259,9 @@ updated: 2026-11-28
 > [!claim] Kremers, T.
 > **充足的元认知策略支撑[[Cooperative Learning\|合作学习]]达成表层与深层学习平衡** 克雷默斯在解析[[Cooperative Learning\|合作学习]]的效能结构时指出，富有成效的团队协作之所以能实现“表层学习与[[Surface and Deep Learning\|深层学习]]的平衡”，依赖先由学习者在个体阶段借助[[Graphic Organizer\|图形组织器]]等形式完成较为再现性的基础信息吸纳，再通过同伴配对或小组交流推进至更高阶的认知加工层级；适切的元认知策略（metakognitive Strategien）正是串联个体知识梳理与合作深度加工、保障学生自主监控理解缺口并调整交流重点的必要前提。[[Argument_Kremers_2014_CooperativeLearning\|(Kremers, 2014, pp. 85–86)]]
 
+> [!claim] [[Hilbert Meyer|Meyer, H.]]
+> **作为师生共同反思过程的元教学（Metaunterricht）与三形式分化配置** [[Hilbert Meyer|希尔伯特·迈耶]]（Hilbert Meyer）将《[[Visible Learning|可见的学习]]》中的元认知策略转化为教学论核心范畴“元教学（Metaunterricht）”，明确界定为学生与教师共同针对学习进程展开的反思对话。在深层脚手架体系中，迈耶将其定性为虽然耗时且短期内放慢学习节奏（Verlangsamung des Lerntempos）、却能通过培育自我反思力获得持久回报的核心策略，并在日常教学建议中主张有意识嵌入简短的元教学环节以促进学生讨论与策略自觉。迈耶同时按[[Three Basic Forms of Instruction|教学三种基本形式]]对元认知支架作出差异化配置：在[[Direct Instruction|直接教学]]中体现为“元教学”，在[[Individualised Instruction|个别化教学]]中体现为“引导觉察学生实际使用的学习策略”，在[[Cooperative Learning|合作学习]]中则落实为追问“我们现在处于何处、要往何处去”的阶段性反思。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, pp. 117, 126–129)]]
+
 ---
 
 > [!contrast-table] 所有命题归纳与理论边界
@@ -269,14 +271,14 @@ updated: 2026-11-28
 > | **自主性核心支撑** | 意识性元认知监控使学生能够进行知情决策与精准认知资源配置 | 状态感知、知情决策、资源自适应管理 | [[Argument_Lakhani_2012_AKUIED\|Lakhani (2012)]]; Pintrich (2002) |
 > | **双向思维共同基础** | 创造力与批判性思维共享评价、方案筛选与自我调节等元认知调控通道 | [[Construct\|构念]]底层正相关、发散汇合协同 | [[Argument_Park_2026_TSC\|Park et al. (2026)]] |
 > | **人机协同警觉防线** | 显性元认知反思支架抵御 AI 表面流畅性，防止中间认识动作剥离与元认知惰性 | 认识论摩擦、元认知惰性假说、对抗性质询 | [[Argument_Li_2026_CEAI\|Li et al. (2026)]]; [[Argument_Chen_Cheung_2025_ERR\|Chen and Cheung (2025)]]; [[Argument_Du_Yuan_2026_AIS\|Du and Yuan (2026)]]; [[Argument_Wu_2025_ER\|Wu et al. (2025)]] |
-> | **创造干预与合作串联** | 显性元认知指导促进创造性问题解决，个体深思与结构化“个体—小组”合作序列共同促进内化 | 元认知指导（MAI）、独立调控回路、个体至小组认知递进 | Hargrove and Nietfeld (2015); [[Argument_Guo_2025_TSC\|Guo et al. (2025)]]; [[Argument_Kremers_2014_CooperativeLearning\|Kremers (2014)]] |
+> | **创造干预与合作串联** | 显性元认知指导促进创造性问题解决，个体深思、结构化合作序列与三形式分化“元教学”脚手架共同促进策略内化 | 元认知指导（MAI）、独立调控回路、师生共思元教学 | Hargrove and Nietfeld (2015); [[Argument_Guo_2025_TSC\|Guo et al. (2025)]]; [[Argument_Kremers_2014_CooperativeLearning\|Kremers (2014)]]; [[Argument_Meyer_2014_InterpretingData\|Meyer (2014)]] |
 
 ---
 
 > [!dev-timeline] 元认知理论与实践应用演进脉络
 > - **1970 年代** — 概念界定与双成分模型：弗拉维尔（Flavell, 1976, 1979）正式提出元认知概念，区分为元认知知识与元认知体验/调节，开创人类心智自我监控的实证研究。
 > - **1990–2000 年代** — [[Self-Regulated Learning\|自我调节学习]]整合与可教性实证：宾特里奇（Pintrich, 2000, 2002）与齐默曼（Zimmerman）将元认知整合入自我调节学习（SRL）理论体系，编制 [[Motivated Strategies for Learning Questionnaire Critical Thinking Subscale\|MSLQ]] 等工具，确立元认知策略的可教性。
-> - **2010 年代** — 批判反思、[[Cooperative Learning\|合作学习]]整合与[[Creative Problem Solving\|创造性问题解决]]：[[Argument_Kremers_2014_CooperativeLearning\|Kremers (2014)]] 将元认知策略界定为合作学习实现表层与深层学习平衡的必要前提；[[Argument_Cole_2015_AJE\|Cole et al. (2015)]] 探讨 IB 认识论（ToK）课程的元认知训练效能；哈格罗夫与尼特菲尔德（Hargrove & Nietfeld, 2015）开展准实验，证实显性元认知指导对高校[[Creativity\|创造性]][[Problem Solving\|问题解决]]的因果促学作用。
+> - **2010 年代** — 批判反思、[[Cooperative Learning\|合作学习]]整合与[[Creative Problem Solving\|创造性问题解决]]：[[Argument_Kremers_2014_CooperativeLearning\|Kremers (2014)]] 将元认知策略界定为合作学习实现表层与深层学习平衡的必要前提；[[Argument_Meyer_2014_InterpretingData\|Meyer (2014, pp. 117, 126–129)]] 将元认知策略本土化界定为师生共思的“元教学”（Metaunterricht），并配置于三种教学基本形式的脚手架矩阵之中；[[Argument_Cole_2015_AJE\|Cole et al. (2015)]] 探讨 IB 认识论（ToK）课程的元认知训练效能；哈格罗夫与尼特菲尔德（Hargrove & Nietfeld, 2015）开展准实验，证实显性元认知指导对高校[[Creativity\|创造性]][[Problem Solving\|问题解决]]的因果促学作用。
 > - **2025 年** — 基线控制[[Meta-analysis\|元分析]]确证“[[Metacognitive Laziness\|元认知惰性]]”：[[Argument_Chen_Cheung_2025_ERR\|Chen and Cheung (2025)]] 通过 57 项高校实验元分析证实生成式 AI 对元认知无统计显著促进，实证确立防范元认知惰性的紧迫性。
 > - **2025–2026 年** — 大规模[[Meta-analysis\|元分析]]确立协同机制与 AI 警觉防线：[[Argument_Park_2026_TSC\|Park et al. (2026)]] 确立[[Creativity\|创造力]]与[[Critical Thinking\|批判性思维]]共享元认知基础；[[Argument_Guo_2025_TSC\|Guo et al. (2025)]] 揭示独立练习深思促进元认知策略内化的组织优势；[[Argument_Li_2026_CEAI\|Li et al. (2026)]] 确立显性元认知监控作为生成式 AI 时代维系[[Epistemological Vigilance\|认识论警觉]]的防线。
 > - **2025 年** — [[Man-Computer Symbiosis|人机共生]]学习伙伴中的元认知质询与立场进阶：[[Argument_Wu_2025_ER\|Wu et al. (2025)]] 通过统计推论多轮交互对话追踪，揭示高阶元认知监控如何驱动学习者突破大模型的虚假流畅与自相矛盾，实现向评价论立场的演进。
@@ -327,7 +329,7 @@ updated: 2026-11-28
 > > | Haller et al. (1988) | Meta-cognitive training programs in reading | 20 | 1,553 | 20 | 0.71 |  |
 > > | Chiu (1998) | Meta-cognitive interventions in reading | 43 | 3,475 | 123 | 0.67 |  |
 > > | Fan (1993) | Metacognitive training on reading comprehension | 41 | 3,219 | 223 | 0.56 |  |
-> > | Jacob & Parkinson (2015) | Executive functioning | 67 | 15,879 | 67 | 0.63 |  |
+> > | Jacob and Parkinson (2015) | Executive functioning | 67 | 15,879 | 67 | 0.63 |  |
 > > | Baek (2018) | Metacognitive strategies | 19 | NA | 19 | 0.79 |  |
 > > | Fauzan (2003) | Metacognitive strategies on comprehension | 27 | NA | 82 | 0.50 |  |
 > > | [[Argument_Greene_2018_JEP\|Greene et al. (2018)]] | Epistemic knowing | 132 | 55,418 | 752 | 0.33 |  |
@@ -335,12 +337,12 @@ updated: 2026-11-28
 > > | Allan et al. (2014) | Inhibitory control in early years | 75 | 14,424 | 85 | 0.56 |  |
 > > | Liu et al. (2021) | Meta-cognitive strategies | 54 | NA | 106 | 0.02 |  |
 > > | Muncer et al. (2021) | Metacognition and math | 31 | NA | 31 | 0.80 |  |
-> > | Antonio & Prudente (2022) | Metacognition in science | 10 | NA | 10 | 0.81 |  |
+> > | Antonio and Prudente (2022) | Metacognition in science | 10 | NA | 10 | 0.81 |  |
 > > | Lei et al. (2020) | Computational thinking | 34 | 8,946 | 34 | 0.60 |  |
 > > | Scionti et al. (2020) | Cognitive training in executive functioning | 27 | NA | 123 | 0.34 |  |
-> > | Wongdaeng & Higgins (2023) | Metacognitive training in EFF | 29 | NA | 29 | 1.33 |  |
+> > | Wongdaeng and Higgins (2023) | Metacognitive training in EFF | 29 | NA | 29 | 1.33 |  |
 > > | Shirvan et al. (2016) | Strategy instruction | 26 | NA | 26 | 0.99 |  |
-> > | Sercenia & Prudente (2023) | Metacognitive interventions | 23 | NA | 23 | 1.36 |  |
+> > | Sercenia and Prudente (2023) | Metacognitive interventions | 23 | NA | 23 | 1.36 |  |
 > > | Yan, Peng, et al. (2024) | Reducing extraneous processing in CAI | 49 | 4,700 | 53 | 0.65 |  |
 > > | Eberhart et al. (2024) | Metacognitive interventions | 44 | NA | 44 | 0.34 |  |
 > > | Liu (2010) | Metacognitive programs on writing | 11 | 768 | 11 | 0.77 |  |
@@ -781,11 +783,13 @@ updated: 2026-11-28
 > | [[Visible Learning]] | 概念 | 在宏观元分析中证实元认知策略具备高增益回报（$d=0.69$）的效能模型。 |
 > | [[Cooperative Learning]] | 概念 | 通过“个体表层吸纳—同伴与小组深化”序列调用元认知策略达成表层与深层学习平衡的教学组织形式。 |
 > | [[Graphic Organizer]] | 概念 | 辅助合作学习个体预备期知识结构化并与元认知监控配合发挥作用的视觉工具。 |
+> | [[Three Basic Forms of Instruction]] | 概念 | 迈耶按直接、合作与个别化三种基本形式差异化配置元教学与策略觉察脚手架的框架。 |
 > | [[Man-Computer Symbiosis]] | 理论 | 探讨人机协同认识论演进与自适应思维建构的系统理论。 |
 > | [[Theory of Knowledge]] | 理论 | IB 课程中通过显性认识论追问塑造大学生元认知批判倾向的理论载体。 |
 > | [[John Hattie]] | 人物 | 在可见学习二阶元分析中量化元认知策略教学超常效应的代表学者。 |
 > | [[Ewald Terhart]] | 人物 | 评析可见学习中[[Active Learning\|主动学习]]者发展元认知监控与优秀教师教学交互的德国教学论学者。 |
 > | [[Olaf Köller]] | 人物 | 德语区实证教学研究学者，论证元认知策略系统训练（$d = 0.69$）对深层学习的高效促进。 |
+> | [[Hilbert Meyer]] | 人物 | 将元认知策略界定为师生共思的“元教学”并配置于三种教学基本形式脚手架中（[[Argument_Meyer_2014_InterpretingData\|Meyer, 2014]]）。 |
 
 ---
 
@@ -801,4 +805,5 @@ updated: 2026-11-28
 > - [[Argument_Lakhani_2012_AKUIED|Lakhani (2012)]] — 质性实证阐明元认知意识如何支撑学生的自主性发展与知情决策。
 > - [[Argument_Koller_2014_WhatWorks|Köller (2014)]] — 结合德语区实证教育研究与元分析数据，阐明元认知策略训练（$d = 0.69$）对认知监控与思维调节的卓越促学价值（p. 34）。
 > - [[Argument_Kremers_2014_CooperativeLearning|Kremers (2014)]] — 在[[Cooperative Learning|合作学习]]的要素协同框架中，将充足的元认知策略确立为串联个体信息吸纳与同伴深度加工、平衡表层与深层学习的关键前置条件（pp. 85–86）。
+> - [[Argument_Meyer_2014_InterpretingData|Meyer (2014, pp. 117, 126–129)]] — 将元认知策略界定为师生共思的“元教学”（Metaunterricht），并按三种教学基本形式差异化配置反思脚手架。
 

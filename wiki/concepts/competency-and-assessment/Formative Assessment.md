@@ -150,7 +150,10 @@ updated: 2026-11-25
 > **评价数据的教学归因转向** 形成性评价最深层的效能在于将学生未掌握的内容视作对教师后续行动的即时提示，有别于向学生打上“会”或“不会”的标签。当教师将评价数据理解为对自己教学成效的反思（而非仅仅关于学生智力或努力）时，形成性评价才能促使教师改变教学策略与重组支架，完成教学改进的实质转化。[[Argument_Hattie_2005_ACER|(Hattie, 2005, p. 17)]]
 
 > [!claim] Köller
-> **[[Three Basic Dimensions of Teaching Quality|教学质量三大基准维度]]统整下的形成性反馈回路** 德语区实证教育研究审读表明，高质量课堂反馈呈现出强劲的促学效应（$d = 0.73$），且规则性测验在紧密结合形成性反馈时效应攀升至 $d > 0.60$。形成性评估不仅服务于诊断学生困难，更是连接教师专业反思与教学质量改进的核心纽带。在[[Three Basic Dimensions of Teaching Quality|教学质量三大基准维度]]框架下，形成性反馈系统归入[[Constructive Support|建设性支持]]维度，强调明确指明学习目标、当前达成水平以及后续具体行动方案，以此杜绝盲目无效的重复操练，构成了以学生为中心循证教学改进规程的关键基石。[[Argument_Koller_2014_WhatWorks|(Köller, 2014, pp. 31, 35–36)]]
+> **[[Three Basic Dimensions of Teaching Quality|教学质量三大基准维度]]统整下的形成性反馈回路** 德语区实证教育研究审读表明，高质量课堂反馈呈现出强劲的促学效应，且规则性测验在紧密结合形成性反馈时成效更为突出。形成性评估不仅服务于诊断学生困难，更是连接教师专业反思与教学质量改进的核心纽带。在[[Three Basic Dimensions of Teaching Quality|教学质量三大基准维度]]框架下，形成性反馈系统归入[[Constructive Support|建设性支持]]维度，强调明确指明学习目标、当前达成水平以及后续具体行动方案，以此杜绝盲目无效的重复操练，构成了以学生为中心循证教学改进规程的关键基石。[[Argument_Koller_2014_WhatWorks|(Köller, 2014, pp. 31, 35–36)]]
+
+> [!claim] [[Hilbert Meyer|Meyer, H.]]
+> **教学过程中的深层反馈定位与跨基本形式脚手架配置** [[Hilbert Meyer|希尔伯特·迈耶]]（Hilbert Meyer）将形成性评价（formative assessment）界定为教学进程中实时给予学生的学习反馈，并重排将其列入《[[Visible Learning|可见的学习]]》高推理深层结构特征（Tiefenstruktur-Merkmale）前列。迈耶同时将其明确配置为跨[[Three Basic Forms of Instruction|教学三种基本形式]]的专属深层[[Scaffolding|脚手架]]：在[[Direct Instruction|直接教学]]与[[Individualised Instruction|个别化教学]]两条路径中均将形成性评价列为关键支撑工具，明确强调反馈必须在学生作业和学习活动进行过程中实时给出，有别于等到单元结束再作事后评价，并要求教师养成定期征集并即时回馈反馈的日常教学习惯。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, pp. 126–127, 129)]]
 
 ---
 
@@ -159,7 +162,7 @@ updated: 2026-11-25
 > |---|---|---|---|
 > | **描述性反馈与探索保护** | 纯评语反馈比分数更能保护任务卷入，促进批判性与创造性思维发展 | 高等教育探究性课程与文章指导 | [[Argument_Bouckaert_2023_OECD\|Bouckaert (2023)]]；Butler (1988) |
 > | **模块化过载的挤出效应** | 频繁的短期模块考试导致评价过载，挤压深度形成性对话时间 | 学分制改革与模块化课程设计 | Wu and Jessop (2018) |
-> | **教学归因与策略转化** | 将评价结果视为对教师自身教学效能的检验，结合建设性支持与规则性反馈驱动教学改进 | 校本评价体系构建、三大基准维度质量统整与数据驱动教学 | [[Argument_Hattie_2005_ACER\|Hattie (2005)]]；Black & Wiliam (1998, 2009)；[[Argument_Koller_2014_WhatWorks\|Köller (2014, pp. 31, 35–36)]] |
+> | **教学归因与策略转化** | 将评价结果视为对教师自身教学效能的检验，结合建设性支持与过程性脚手架驱动教学改进 | 校本评价体系构建、三大基准维度质量统整与跨形式教学脚手架配置 | [[Argument_Hattie_2005_ACER\|Hattie (2005)]]；Black & Wiliam (1998, 2009)；[[Argument_Koller_2014_WhatWorks\|Köller (2014, pp. 31, 35–36)]]；[[Argument_Meyer_2014_InterpretingData\|Meyer (2014)]] |
 
 ---
 
@@ -169,12 +172,13 @@ updated: 2026-11-25
 > - **1998 年 — 黑色箱子（Inside the Black Box）与 AfL 运动** 保罗·布莱克（Paul Black）与[[Dylan Wiliam|迪伦·威廉]]（Dylan Wiliam）发表[[Meta-analysis|元分析]]综述，确立高质量形成性评价能够产生实质学业增益（$d = 0.4 \sim 0.7$），催生英国及全球“促学评价（Assessment for Learning, AfL）”改革浪潮。
 > - **2000 年代中叶 — 形成性评价五大关键策略确立** 威廉与布莱克等（Black & Wiliam, 2007）将促学评价系统提炼为五大核心策略（澄清标准、设计任务、前瞻反馈、同伴互评与自我调节）。
 > - **2005 年 — 形成性数据系统与教师反思支持** [[John Hattie|哈蒂]]（[[Argument_Hattie_2005_ACER|Hattie, 2005]]）在新西兰研发 [[Assessment Tools for Teaching and Learning|asTTle]] 形成性评价工具，推动将评价数据由外部监控转向教师自我教学诊断。
+> - **2014 年 — 深层结构归类与跨基本形式脚手架整合** [[Hilbert Meyer|希尔伯特·迈耶]]（[[Argument_Meyer_2014_InterpretingData|Meyer, 2014, pp. 126–127, 129]]）将形成性评价列入高推理教学深层结构前列，并同时将其设为[[Direct Instruction|直接教学]]与[[Individualised Instruction|个别化教学]]的专属脚手架，主张反馈应嵌入作业进行过程之中。
 > - **2016 年 — 高利害选拔体制中的工具性吸纳** [[Zongyi Deng|邓宗怡]]与戈皮纳坦（[[Argument_Deng_2016_CE|Deng & Gopinathan, 2016]]）记录新加坡在实施“[[Teach Less, Learn More|少教多学]]”时引入形成性评价，揭示在统考支配下形成性工具常被教师改造为快速筛查应试盲区的诊断手段。
 > - **2023 年 — 批判性思维与[[Creativity Assessment|创造力评价]]整合** 布卡尔特（[[Argument_Bouckaert_2023_OECD|Bouckaert, 2023]]）结合 [[OECD]] 跨国项目，倡导将形成性评价作为培养学生高阶思维与创新素养的核心脚手架。
 
 ---
 
-> [!debates] 学术争议
+> [!debates|notitle] 学术争议
 >
 > > [!axis] 质性描述反馈 vs 等级分数激励
 > > 争论评价是否应当完全剥离量化打分。
@@ -205,13 +209,13 @@ updated: 2026-11-25
 > > [!metax-ma]- 8 项
 > > | ref | var | k | n | m | d | e |
 > > | --- | --- | --- | --- | --- | --- | --- |
-> > | Fuchs & Fuchs (1986b) | Formative evaluation | 21 | 3,835 | 21 | 0.70 |  |
+> > | Fuchs and Fuchs (1986b) | Formative evaluation | 21 | 3,835 | 21 | 0.70 |  |
 > > | Kim (2005b) | Formative assessment | 148 | NA | 644 | 0.39 |  |
-> > | Faber & Visscher (2014) | Formative assessment | 15 | NA | 40 | 0.40 |  |
+> > | Faber and Visscher (2014) | Formative assessment | 15 | NA | 40 | 0.40 |  |
 > > | Graham et al. (2015) | Feedback on writing | 27 | NA | 27 | 0.61 |  |
 > > | Lee, Chung, et al. (2018) | Formative assessment | 32 | NA | 125 | 0.28 |  |
-> > | Kingston & Nash (2011) | Efficacy of formative assessment | 13 | 114,480 | 42 | 0.25 |  |
-> > | Chen & Li (2021) | Formative assessment on EFL | 27 | 5,187 | 33 | 0.46 |  |
+> > | Kingston and Nash (2011) | Efficacy of formative assessment | 13 | 114,480 | 42 | 0.25 |  |
+> > | Chen and Li (2021) | Formative assessment on EFL | 27 | 5,187 | 33 | 0.46 |  |
 > > | Xuan et al. (2022) | Formative assessment | 48 | 116,051 | 48 | 0.19 |  |
 
 > [!empirical-divider]
@@ -236,8 +240,10 @@ updated: 2026-11-25
 > | [[Higher-Order Thinking Skills]] | 概念 | 培育目标：低利害形成性评价为批判性思维与创造力的多轮试错提供安全探索空间。 |
 > | [[Peer Assessment]] | 概念 | 实施方式：激活学生作为学习资源，通过同伴互评促进元认知反思。 |
 > | [[Constructive Alignment]] | 概念 | [[Curriculum Alignment\|课程对齐]]：将形成性评价任务与教学目标及[[Surface and Deep Learning\|深层学习]]成果实现系统建构性对齐。 |
+> | [[Three Basic Forms of Instruction]] | 概念 | 教学基本形式框架：迈耶将形成性评价同时设为直接教学与个别化教学的专属深层脚手架。 |
 > | [[Assessment Tools for Teaching and Learning]] | 工具 | 实践系统：以教师为核心的形成性评价系统，辅助教学诊断与数据反思。 |
 > | [[Olaf Köller]] | 人物 | 审读可见学习并将形成性反馈归入建设性支持及循证教学改进规程的德国实证学者。 |
+> | [[Hilbert Meyer]] | 人物 | 将形成性评价列为高推理深层结构特征前列并配置于直接与个别化教学（[[Argument_Meyer_2014_InterpretingData\|Meyer, 2014]]）。 |
 > | [[Formative Program Evaluation]] | 方法 | 概念对照：区分微观课堂教学中的认知评价与宏观教育改革方案的过程性评估。 |
 
 ---
@@ -248,3 +254,4 @@ updated: 2026-11-25
 > - [[Argument_Hattie_2005_ACER|Hattie (2005)]] — 论证以教师为核心的形成性评价系统（[[Assessment Tools for Teaching and Learning|asTTle]]）如何通过三核心反馈提问引导目标设定与教学反思，打破传统自上而下的总结性问责困局（pp. 11–21）。
 > - [[Argument_Deng_2016_CE|Deng and Gopinathan (2016)]] — 揭示新加坡在“少教多学”改革中引入形成性评价的实践样态，剖析在高利害考试机制约束下形成性技巧被工具性吸纳为应试查漏补缺手段的制度现实。
 > - [[Argument_Koller_2014_WhatWorks|Köller (2014)]] — 结合德语区实证教育研究审读可见学习，报告规则性测验结合形成性反馈[[Effect Size|效应量]]达 $d > 0.60$，并将形成性评估确立为落实教学质量三大基准维度与循证教学改进的核心基石（pp. 31, 35–36）。
+> - [[Argument_Meyer_2014_InterpretingData|Meyer (2014, pp. 126–127, 129)]] — 将形成性评价归入高推理教学深层结构前列，并设为直接与个别化教学的过程性反馈脚手架。

@@ -39,7 +39,6 @@ related_concepts:
   - "[[Problem Solving]]"
   - "[[Construct Validity]]"
   - "[[Category Mistake]]"
-  - "[[Document]]"
   - "[[Dialogue in Education]]"
   - "[[Scaffolding]]"
   - "[[Analytical Stance]]"
@@ -182,6 +181,9 @@ updated: 2026-11-30
 > [!claim] Hattie, J.; Laursen, P. F.
 > **均值掩盖下的测试—反馈交互与测量口径敏感性** 哈蒂本人亦在后续方法论回应中承认，不能用“反馈有效”的笼统均值替代对反馈方向、接受方式与任务阶段的细粒度分析；以 [[Argument_Hattie_2015_Paideia|Hattie (2015b)]] 引述的 Rowland 测试效应 61 项研究综合为例，重复测试整体效应量为 $d = 0.50$，无反馈条件下仅为 $d = 0.03$，高反馈条件下则升至 $d = 0.73$。劳尔森（[[Argument_Laursen_2015_Paideia|Laursen, 2015]]）进一步指出，丹麦全国研究中反馈呈零效应，主要源于调查问项仅询问教师是否经常告知学生发展或表现如何，未能捕捉“帮助学生明确下一步怎样改进”这一形成性机制。
 
+> [!claim] [[Hilbert Meyer|Meyer, H.]]
+> **双向反馈收集—回馈循环与慢节奏自我反思回报** [[Hilbert Meyer|希尔伯特·迈耶]]（Hilbert Meyer）高度赞同彼得·波施（Peter Posch, 2011）关于学生反馈至关重要的判断，并在重整《[[Visible Learning|可见的学习]]》深层结构特征时将教师在教学中给予学生的形成性反馈与“定期学生反馈”（Regelmäßiges Schüler-Feedback）并列为核心高推理要素。迈耶将学生向教师提供反馈纳入能够强化学习者自我反思力的慢节奏脚手架序列，虽会短期放慢教学进度却能在后续带来持久回报；在课堂操作层面，迈耶提出“征集并回馈反馈”（Feedback einholen und zurückgeben）的双向规程，主张教师应持续且规律地向学生征询教学反馈，唯有如此才能在教学进行过程中即时给回有效指导。依据“对学生有益的条件对教师同样有益”的原则，师范生与在职教师在培养三阶段中同样依赖来自同行与导师的可靠反馈与试错空间。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, pp. 117, 120, 126–129, 131)]]
+
 ---
 
 > [!concept-proposition] 命题二｜将反馈还原为[[Behaviorism|行为主义]]刺激—纠错回路消解了学习者[[Intentionality|意向性]]与主体间承认
@@ -204,9 +206,9 @@ updated: 2026-11-30
 ---
 
 > [!contrast-table] 教学反馈核心命题归纳
-> | 命题类型 | 核心判断 | 实践机制与情境边界 | 代表学者与[[Document\|文献]] |
+> | 命题类型 | 核心判断 | 实践机制与情境边界 | 代表学者与文献 |
 > |---|---|---|---|
-> | **效应分布与心理敏感** | 反馈存在高比例负效应与注意转向风险；内容导向反馈、测试交互与合作反思共同驱动实质增益 | 聚焦任务过程与策略（FT/FP/FR）及改进方向，区分反馈强度与测量口径 | Kluger and DeNisi (1996); [[Argument_Hattie_2015_Paideia\|Hattie (2015b)]]; [[Argument_Wiliam_2019_ERE\|Wiliam (2019)]]; [[Argument_Koller_2014_WhatWorks\|Köller (2014)]]; [[Argument_Kremers_2014_CooperativeLearning\|Kremers (2014)]]; [[Argument_Laursen_2015_Paideia\|Laursen (2015)]] |
+> | **效应分布与心理敏感** | 反馈存在高比例负效应与注意转向风险；内容导向反馈、测试交互、双向征集回馈与合作反思共同驱动实质增益 | 聚焦任务过程与策略（FT/FP/FR）及改进方向，区分反馈强度与测量口径 | Kluger and DeNisi (1996); [[Argument_Hattie_2015_Paideia\|Hattie (2015b)]]; [[Argument_Wiliam_2019_ERE\|Wiliam (2019)]]; [[Argument_Koller_2014_WhatWorks\|Köller (2014)]]; [[Argument_Kremers_2014_CooperativeLearning\|Kremers (2014)]]; [[Argument_Laursen_2015_Paideia\|Laursen (2015)]]; [[Argument_Meyer_2014_InterpretingData\|Meyer (2014)]] |
 > | **主体意向与承认批判** | 行为主义回路将人异化为技术修正器，消解主体意向性 | 真正[[Dialogue in Education\|教育对话]]必须建立在平等互惠交往与主体间相互承认基础之上 | [[Argument_Nielsen_2021_NordPsych\|Nielsen and Klitmøller (2021a)]]; Honneth (1996) |
 > | **构念纯度与实证质检** | 宏观反馈超级指标由异质现象拼贴而成，高排位亦受低噪声实验清晰度驱动 | 排除外在奖励、[[Teacher Immediacy\|教师即时性]]与测验诊断提示，区分实验清晰度与教育影响力 | [[Argument_Nielsen_2021_NordPsych\|Nielsen and Klitmøller (2021a)]]; [[Argument_Wrigley_2018_BERJ\|Wrigley (2018)]]; [[Argument_Simpson_2019_ERE\|Simpson (2019)]]; [[Argument_Kalmendal_2025_PsyArXiv\|Kalmendal et al. (2025)]] |
 
@@ -244,14 +246,14 @@ updated: 2026-11-30
 > > [!metax-ma]- 10 项
 > > | ref | var | k | n | m | d | e |
 > > | --- | --- | --- | --- | --- | --- | --- |
-> > | Jeong-Hwa & Byung-gee (2019) | Feedback | 180 | NA | 1,393 | 0.59 |  |
-> > | Yeany & Miller (1983) | Diagnostic feedback in college science | 49 | NA | 49 | 0.52 |  |
-> > | Kluger & DeNisi (1996) | Feedback | 470 | 12,652 | 470 | 0.38 |  |
+> > | Jeong-Hwa and Byung-gee (2019) | Feedback | 180 | NA | 1,393 | 0.59 |  |
+> > | Yeany and Miller (1983) | Diagnostic feedback in college science | 49 | NA | 49 | 0.52 |  |
+> > | Kluger and DeNisi (1996) | Feedback | 470 | 12,652 | 470 | 0.38 |  |
 > > | Neubert (1998) | Goals plus feedback | 16 | 744 | 16 | 0.63 |  |
 > > | Hatala et al. (2014) | Feedback for simulation skills | 31 | 653 | 31 | 0.74 |  |
 > > | Biber et al. (2011) | Feedback in ESL Writing and Reading | 25 | NA | 88 | 0.87 |  |
-> > | Thirakunkovit & Chamcharatsri (2019) | Teacher feedback | 27 | NA | 52 | 0.90 |  |
-> > | Lee & Bak (2018) | Feedback | 180 | NA | 991 | 0.59 |  |
+> > | Thirakunkovit and Chamcharatsri (2019) | Teacher feedback | 27 | NA | 52 | 0.90 |  |
+> > | Lee and Bak (2018) | Feedback | 180 | NA | 991 | 0.59 |  |
 > > | Mertens et al. (2022) | Computer presented feedback | 77 | NA | 163 | 0.40 |  |
 > > | Gui et al. (2022) | Feedback in rich technology contexts | 61 | NA | 180 | 0.44 |  |
 
@@ -279,11 +281,11 @@ updated: 2026-11-30
 > > [!metax-ma]- 6 项
 > > | ref | var | k | n | m | d | e |
 > > | --- | --- | --- | --- | --- | --- | --- |
-> > | Tenenbaum & Goldring (1989) | Cues, and reinforcement | 15 | 522 | 15 | 0.72 |  |
-> > | Lysakowski & Walberg (1982) | Cues, participation and corrective feedback | 54 | 15,689 | 94 | 0.97 |  |
-> > | Lysakowski & Walberg (1980) | Classroom reinforcement | 39 | 4,842 | 102 | 1.17 |  |
+> > | Tenenbaum and Goldring (1989) | Cues, and reinforcement | 15 | 522 | 15 | 0.72 |  |
+> > | Lysakowski and Walberg (1982) | Cues, participation and corrective feedback | 54 | 15,689 | 94 | 0.97 |  |
+> > | Lysakowski and Walberg (1980) | Classroom reinforcement | 39 | 4,842 | 102 | 1.17 |  |
 > > | Schenck (2022) | Corrective feedback on learning | 15 | NA | 15 | 1.28 |  |
-> > | Lim & Renandya (2020) | Corrective feedback on writing | 35 | NA | 35 | 0.59 |  |
+> > | Lim and Renandya (2020) | Corrective feedback on writing | 35 | NA | 35 | 0.59 |  |
 > > | Gramling (2016) | Corrective feedback on learning | 6 | 494 | 6 | 0.47 |  |
 
 > [!metax] [反馈（学生评教） · Feedback (from student re quality)](https://www.visiblelearningmetax.com/influences/view/feedback_(from_student_re_quality))
@@ -300,12 +302,12 @@ updated: 2026-11-30
 > > | Cohen (1981) | Student rating of teacher | 19 | NA | 19 | 0.68 |  |
 > > | Cohen (1981) | Student rating of teacher | 41 | NA | 68 | 0.48 |  |
 > > | L'Hommedieu et al. (1990) | Feedback from college student ratings | 28 | 1,698 | 28 | 0.34 |  |
-> > | Dowell & Neal (1982) | Student rating of teacher | 6 | NA | 6 | 0.40 |  |
+> > | Dowell and Neal (1982) | Student rating of teacher | 6 | NA | 6 | 0.40 |  |
 > > | Clayson (2009) | Student rating of teacher | 17 | NA | 42 | 0.66 |  |
 > > | Uttl et al. (2017) | Student rating of learning | 51 | NA | 97 | 0.47 |  |
-> > | Menges & Brinko (1986) | Student evaluation as feedback | 27 | NA | 31 | 0.44 |  |
+> > | Menges and Brinko (1986) | Student evaluation as feedback | 27 | NA | 31 | 0.44 |  |
 > > | Cohen (1986) | Student rating of teacher | 47 | NA | 74 | 0.44 |  |
-> > | Penny & Coe (2004) | Consultation after student feedback | 11 | NA | 11 | 0.69 |  |
+> > | Penny and Coe (2004) | Consultation after student feedback | 11 | NA | 11 | 0.69 |  |
 > > | McCallum (1984) | Teacher rating and achievement | 14 | NA | 14 | 0.68 |  |
 
 > [!metax] [反馈（来自测验） · Feedback (from Tests)](https://www.visiblelearningmetax.com/influences/view/feedback_(from_tests))
@@ -320,7 +322,7 @@ updated: 2026-11-30
 > > | --- | --- | --- | --- | --- | --- | --- |
 > > | Schimmel (1983) | Feedback from tests | 15 | NA | 15 | 0.47 |  |
 > > | Bangert-Drowns, Kulik, Kulik, et al. (1991) | Feedback from tests | 40 | 4,666 | 58 | 0.26 |  |
-> > | Travlos & Pratt (1995) | Knowledge of results | 17 | NA | 17 | 0.71 |  |
+> > | Travlos and Pratt (1995) | Knowledge of results | 17 | NA | 17 | 0.71 |  |
 
 > [!metax] [反馈（自我层面） · Feedback (Self)](https://www.visiblelearningmetax.com/influences/view/feedback_(self))
 > 教学策略 › 反馈
@@ -346,11 +348,11 @@ updated: 2026-11-30
 > > | ref | var | k | n | m | d | e |
 > > | --- | --- | --- | --- | --- | --- | --- |
 > > | Miller (2003) | Corrective feedback on learning | 8 | NA | 8 | 1.08 |  |
-> > | Kang & Han (2015) | Corrective feedback on learning | 22 | NA | 22 | 0.68 |  |
-> > | Lyster & Saito (2010) | Oral feedback on learning | 15 | NA | 28 | 0.74 |  |
+> > | Kang and Han (2015) | Corrective feedback on learning | 22 | NA | 22 | 0.68 |  |
+> > | Lyster and Saito (2010) | Oral feedback on learning | 15 | NA | 28 | 0.74 |  |
 > > | Li (2010) | Corrective feedback on learning | 33 | 1,773 | 28 | 0.64 |  |
 > > | Truscott (2007) | Error correction on writing | 6 | 283 | 20 | 0.15 |  |
-> > | Russell & Spada (2006) | Error correction on writing | 15 | NA | 15 | 1.16 |  |
+> > | Russell and Spada (2006) | Error correction on writing | 15 | NA | 15 | 1.16 |  |
 > > | Lv et al. (2021) | Online feedback on learning | 17 | 1,568 | 17 | 0.75 |  |
 > > | Kao (2013) | Focused feedback | 7 | NA | 7 | 0.70 |  |
 > > | Swart et al. (2022) | Feedback targeting comprehension | 8 | NA | 8 | 0.61 |  |
@@ -367,7 +369,7 @@ updated: 2026-11-30
 > > | ref | var | k | n | m | d | e |
 > > | --- | --- | --- | --- | --- | --- | --- |
 > > | van der Kleij et al. (2015) | Feedback in ICT | 40 | 4,266 | 70 | 0.42 |  |
-> > | Azevedo & Bernard (1995) | Computer presented feedback | 22 | NA | 22 | 0.80 |  |
+> > | Azevedo and Bernard (1995) | Computer presented feedback | 22 | NA | 22 | 0.80 |  |
 > > | Moshen (2022) | Computer mediated feedback | 14 | 1,220 | 14 | 1.21 |  |
 > > | Mohamed (2022) | Feedback re computer in language learning | 26 | 1,283 | 26 | 0.56 |  |
 
@@ -381,7 +383,7 @@ updated: 2026-11-30
 > > [!metax-ma]- 1 项
 > > | ref | var | k | n | m | d | e |
 > > | --- | --- | --- | --- | --- | --- | --- |
-> > | Kulik & Kulik (1988) | Timing of feedback | 53 | NA | 53 | 0.49 |  |
+> > | Kulik and Kulik (1988) | Timing of feedback | 53 | NA | 53 | 0.49 |  |
 
 > [!eef-divider]
 
@@ -558,6 +560,7 @@ updated: 2026-11-30
 > | [[Dylan Wiliam]] | 人物 | 聚焦课堂[[Formative Assessment\|形成性评价]]、反馈情境异质性与负效应分布的教学学者。 |
 > | [[Thomas Aastrup Rømer]] | 人物 | 批判可见学习反馈倒置与集权监控的丹麦教育哲学家。 |
 > | [[Axel Honneth]] | 人物 | 提出承认理论，为真诚教育反馈与主体间性提供伦理阐释的哲学家。 |
+> | [[Hilbert Meyer]] | 人物 | 主张定期向学生征集反馈并在教学进行中即时回馈，将学生反馈列为慢节奏深层脚手架（[[Argument_Meyer_2014_InterpretingData\|Meyer, 2014]]）。 |
 
 ---
 
@@ -582,4 +585,5 @@ updated: 2026-11-30
 > - [[Argument_Nielsen_2021_IRTP|Nielsen and Klitmøller (2021b)]] — 从批判理论审视技术理性下的反馈工程回路如何迎合现代教育系统的行政合法化需求。
 > - [[Argument_Barrenechea_2023_JEC|Barrenechea et al. (2023)]] — 结合课程规制理论范式，阐述中央集权课程体制如何依托统一教科书与常态化教学反馈维系系统各阶段的学业一致性。
 > - [[Argument_Demantowsky_Waldis_2014_HistoryEducation|Demantowsky and Waldis (2014)]] — 从历史教学论指出信息性双向反馈与纠错文化无法脱离学科内容运转，须在不同学科文化中差异化操作，并批评高校历史师范评价清一色评定良好的失真反馈文化（pp. 105, 108, 113）。
+> - [[Argument_Meyer_2014_InterpretingData|Meyer (2014, pp. 117, 120, 126–129, 131)]] — 将学生反馈与过程性反馈同列教学深层结构，主张定期征集学生反馈并在教学中即时回馈。
 
