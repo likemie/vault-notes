@@ -75,7 +75,7 @@ updated: 2026-12-03
 > - **边界** 超越单纯的信息系统、数据库或软件工具部署；缺少信任文化、领导承诺、结构化反思惯例与跨边界协调角色时，技术设施本身难以形成有效知识管理（Tian et al., 2009; Rego et al., 2009; [[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff & Oliveira, 2026]]）。
 
 > [!citation-card|notitle] 高等教育科研管理视野下的知识管理透镜
-> 知识管理不应仅被视为[[Research Administrator|科研管理者]]需要额外掌握的一项胜任力，而应作为理解该职业诸多核心活动的概念透镜；从这一视角看，科研管理本身即可被视为一种嵌入复杂科研生态的组织知识协调形式。[[Argument_Hofinghoff_Oliveira_2026_JRMA|(Höfinghoff & Oliveira, 2026)]]
+> 知识管理不应只被看作[[Research Administrator|科研管理者]]需要额外掌握的一项技能，更应成为理解这一职业诸多核心活动的概念透镜；从这一视角看，科研管理本身就是在高校中统筹组织知识。[[Argument_Hofinghoff_Oliveira_2026_JRMA|(Höfinghoff & Oliveira, 2026)]]
 >
 > *Knowledge management should be understood not merely as an additional competence required by research managers, but rather as a conceptual lens through which many of the profession's core activities can be understood... research management can increasingly be understood as a form of organisational knowledge coordination within HEIs.*
 
@@ -97,11 +97,11 @@ updated: 2026-12-03
 
 > [!feature] 核心要素
 > - **六大核心知识过程** 涵盖知识识别、获取、开发、共享、应用与保存（Probst et al., 2012），在高校场景下同时支撑校级战略规划、资助决策、课程研制与科研全周期管理（Kidwell et al., 2000; Gourova et al., 2013）。
-> - **显隐性知识转化与超文本连接（SECI & Hypertext）** 依野中郁次郎（Ikujiro Nonaka, 1994）与 Nonaka and Takeuchi (1995) 模型，知识在社会化、外显化、组合化与内隐化间循环生成，并经由超文本组织结构将临时项目团队生成的经验反馈嵌入持久的机构知识库。
+> - **显隐性知识转化与超文本连接（SECI & Hypertext）** 依野中郁次郎（Nonaka, 1994, p. 20）与 Nonaka and Takeuchi (1995, p. 170) 模型，知识在社会化、外显化、组合化与内隐化间循环生成，并经由超文本组织结构将临时项目团队生成的经验反馈嵌入持久的机构知识库。
 > - **战略与管理胜任力簇（Strategic & Managerial）** 包括研判外部环境以预判未来知识需求、识别组织单元能力缺口、分析改进跨部门工作流程、平衡多方机构利益、评估[[Intellectual Capital|智力资本]]以及制定知识管理战略。
 > - **技术与内容胜任力簇（Technical & Content-related）** 包括理解机构知识与信息流转过程、运用基础知识管理方法、应对伦理法律合规、编排机构政策指南、捕捉保存专长，以及运维数字系统、仓储与人工智能应用。
 > - **学习与文化促进胜任力簇（Learning & Cultural Facilitation）** 包括提供培训教练与学习机会、担任[[Boundary Spanner|知识经纪人]]连接人员与利益相关者、培育开放共享文化、尊重知识产权与学术诚信、建设跨职能团队与[[Communities of Practice|实践共同体]]及组织项目经验复盘（[[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff & Oliveira, 2026]]）。
-> - **社会文化赋能条件与学习型组织基准** ISO 30401:2018 知识管理标准与彼得·圣吉（Peter Senge, 1990）学习型组织理论一致强调，系统思维、共同反思、信任氛围与领导支持决定知识内化与跨边界共享的实际成效（Lee & Choi, 2003; Tian et al., 2009; Rego et al., 2009）。
+> - **社会文化赋能条件与学习型组织基准** ISO 30401:2018 知识管理标准（International Organization for Standardization, 2018, pp. 6–7）与彼得·圣吉（Senge, 1990, p. 1）学习型组织理论一致强调，系统思维、共同反思、信任氛围与领导支持决定知识内化与跨边界共享的实际成效（Lee & Choi, 2003, pp. 188ff; Tian et al., 2009, pp. 86–90; Rego et al., 2009, pp. 39–43）。
 
 > [!logic-map]- 要素关系
 > ```mermaid
@@ -115,7 +115,7 @@ updated: 2026-12-03
 
 ---
 
-> [!concept-proposition] 命题一｜在项目化科研生态中，知识管理能力构成整合分散知识与防范组织失忆的关键机制
+> [!concept-proposition] 命题一｜科研越是按临时项目运转，大学越需要靠知识管理留住积累
 > **项目化碎片风险与组织记忆整合** 阐明当代大学在外部竞争性资助主导下转向项目制科研组织后何以诱发经验割裂，以及知识管理机制如何衔接临时项目与长期组织能力。
 
 > [!claim] [[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff and Oliveira (2026)]]
@@ -123,7 +123,7 @@ updated: 2026-12-03
 
 ---
 
-> [!concept-proposition] 命题二｜知识管理在专业实践中以关系促进和流程素养为主导重心，战略统筹诉求随职业资历增长而递增
+> [!concept-proposition] 命题二｜一线实践靠牵线搭桥与摸清流程，资深管理者则更重全局规划
 > **社会文化优先逻辑与资历分化规律** 揭示知识密集型支持岗位的知识管理能力结构为何重人际促进轻后台运维，以及职业发展阶段如何塑造能力侧重点。
 
 > [!claim] [[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff and Oliveira (2026)]]
@@ -131,7 +131,7 @@ updated: 2026-12-03
 
 ---
 
-> [!concept-proposition] 命题三｜高等院校的学科孤岛特征与隐性胜任力框架共同抑制知识管理制度化，并诱发无形劳动负荷
+> [!concept-proposition] 命题三｜院系孤岛结构与隐性能力标准使知识协调工作难以获得正式承认
 > **制度壁垒与概念可见度缺口** 解释为何高等教育机构普遍认可知识管理价值却制度化程度落后于企业部门，以及框架命名缺位如何损害从业者权益。
 
 > [!claim] [[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff and Oliveira (2026)]]
@@ -149,8 +149,8 @@ updated: 2026-12-03
 ---
 
 > [!dev-timeline] 概念演变
-> - **1990s — 多[[Discipline-Based Theory|学科理论]]形成期** 知识管理吸收管理学、组织理论、信息学与社会心理学资源起步，代表性早期理论包括彼得·圣吉（Peter Senge, 1990）学习型组织、野中郁次郎（Ikujiro Nonaka, 1994）SECI 模型与超文本组织模型（Nonaka & Takeuchi, 1995）、普罗布斯特（Gilbert Probst, 1998）知识循环、诺思（Klaus North, 1998）知识市场，以及 Davenport and Prusak (1998) [[Working Knowledge|工作知识]]观。
-> - **1999–2007 — 知识管理胜任力框架[[Operationalization|操作化]]** TFPL (1999) 基于企业岗位分析与组织案例推出实践导向的早期胜任力模型；齐藤（Andre Saito, 2007）在非欧洲学术语境下建立经实证验证的知识管理胜任力体系。
+> - **1990s — 多[[Discipline-Based Theory|学科理论]]形成期** 知识管理吸收管理学、组织理论、信息学与社会心理学资源起步，代表性早期理论包括彼得·圣吉（Senge, 1990, p. 1）学习型组织、野中郁次郎（Nonaka, 1994, p. 20）SECI 模型与超文本组织模型（Nonaka & Takeuchi, 1995, p. 170）、普罗布斯特（Probst, 1998）知识循环、诺思（North, 1998）知识市场，以及 Davenport and Prusak (1998, p. 5) [[Working Knowledge|工作知识]]观。
+> - **1999–2007 — 知识管理胜任力框架[[Operationalization|操作化]]** TFPL (1999) 基于企业岗位分析与组织案例推出实践导向的早期胜任力模型；齐藤（Saito, 2007, pp. 55–56）在非欧洲学术语境下建立经实证验证的知识管理胜任力体系。
 > - **2018–2024 — 国际标准确立与当代从业者目录更新** 国际标准化组织颁布 ISO 30401:2018 知识管理体系标准，确立学习与内化核心过程；德国知识管理学会（GfWM）由一线从业者工作组发布适应数字时代的胜任力目录（Mittelmann et al., 2024）。
 > - **2026 — 欧洲高校科研管理领域的操作化与实证检验** [[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff and Oliveira (2026)]] 综合上述三套互补胜任力框架研制面向高校科研管理的 29 项实践活动[[Questionnaire|问卷]]，在欧洲 119 名科研管理者中验证实践优先序，并完成与[[European Competence Framework for Research Managers|欧洲科研管理者胜任力框架]]（RM Comp）的系统内容映射。
 

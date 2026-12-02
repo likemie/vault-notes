@@ -6520,7 +6520,7 @@ Total entries: **5650**
 > - [[Argument_Hughes_2014_JRIE]] — 以批判性思维分类框架对照国际文凭知识论课程的目标、评估目标与评分描述符，指出课程内部对齐较强，却因偏重认识论、真实情境与类比联系而不足以覆盖其声称测量的批判性思维构念。
 
 > [!index-list]- Journal of Research Management and Administration (1)
-> - [[Argument_Hofinghoff_Oliveira_2026_JRMA]] — 聚焦学术资本主义与科研项目化背景下高校知识碎片化难题，整合三套知识管理胜任力框架并基于欧洲高校 119 名科研管理者调查及 RM Comp 内容映射，阐明科研管理本质上承担以学习促进、知识经纪与流程理解为核的组织知识协调职能，进而揭示 RM Comp 概念隐性化造成的职业可见度缺口与横向修订路径。
+> - [[Argument_Hofinghoff_Oliveira_2026_JRMA]] — 高校科研日益依赖临时项目团队，周期结束或人员流动极易引发经验断层；整合三套知识管理胜任力模型、调查欧洲高校 119 名科研管理者并比照 RM Comp 框架，阐明科研管理本质上承担牵线搭桥与疏通信息流的组织知识协调职能，而现行标准对此隐而不彰且缺位基础理论，使协调工作易沦为隐形负荷。
 
 > [!index-list]- Journal of Research on Educational Effectiveness (1)
 > - [[Argument_Wolf_2020_JREE]] — 以多元元回归分析 WWC 数据库 755 个效应量，发现开发者研究效应量平均比独立评估高 0.141 SD（约 1.8 倍），识别发表偏倚、选择性报告和研究者自由度为可能解释机制

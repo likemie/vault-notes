@@ -54,7 +54,7 @@ updated: 2026-12-03
 ---
 
 > [!policy-context] 政策背景
-> - **发布时间 / 发布主体** 2025 年由[[European Commission|欧盟委员会]]（European Commission）正式发布，前期概念与调研基础由 O'Regan 与 Zsár（2024）推进，并在第一期[[European Research Area|欧洲研究区]]（European Research Area, ERA）框架下形成政策共识（European Commission, 2025）。
+> - **发布时间 / 发布主体** 2025 年由[[European Commission|欧盟委员会]]（European Commission）正式发布，前期概念与调研基础由 O'Regan and Zsár (2024, pp. 3–5) 推进，并在第一期[[European Research Area|欧洲研究区]]（European Research Area, ERA）框架下形成政策共识（European Commission, 2025）。
 > - **适用地区 / 对象** 面向欧洲研究区范围内的高等教育机构、科研执行与资助机构、[[Research Administrator|科研管理者]]及科研支持专业协会与培训提供方。
 > - **问题背景** 伴随[[Horizon Europe|地平线欧洲]]（Horizon Europe）等[[EU|欧盟]]框架计划规模扩大与项目化复杂化，欧洲科研管理长期存在头衔杂乱、边界模糊、缺乏跨国统一培养路径与职业承认的短板（Zsár et al., 2024; [[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff & Oliveira, 2026]]）。
 > - **制度位置** 直接落实欧盟理事会《新欧洲研究区结论》（Council of the European Union, 2020）、第一期 ERA 政策议程（2022–2024）及第二期 ERA 政策议程（2025–2027）关于推动科研管理职业化与能力建构的战略授权（Council of the European Union, 2025）。
@@ -70,8 +70,8 @@ updated: 2026-12-03
 > - **政策工具** 以跨职能胜任力簇为核心结构（含认知能力 Cognitive Abilities、沟通 Communication、利益相关者参与 Stakeholder Engagement、直线管理与人才培养 Line Management and Talent Development、科研项目监督 Research Project Oversight、专业领域专长 Subject Matter Expertise 及技术熟练度 Technical Proficiency 等），并搭配基础级（Foundational）、中级（Intermediate）、高级（Advanced）与专家级（Expert）四阶熟练度标尺。
 > - **约束机制** 作为非强制性欧洲参照规范（soft standardization），通过 ERA 政策监测、欧盟科研协同项目（如 RM ROADMAP 与 CITADELS）及科研管理专业协会网络向高校与培训体系自愿扩散采纳（[[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff & Oliveira, 2026]]）。
 
-> [!citation-card] 胜任力框架显性命名对职业承认的制度作用
-> 胜任力框架在塑造职业认同、界定培训优先事项、引导招聘标准与构建机构期望方面发挥着关键作用；那些仅以隐性方式存在于框架中的能力，在组织内部更难获得系统性的发展、评估或制度承认。[[Argument_Hofinghoff_Oliveira_2026_JRMA|(Höfinghoff & Oliveira, 2026)]]
+> [!citation-card] 条文含糊致使一线协调劳动缺乏制度认可
+> 胜任力框架直接影响职业认同、培训优先序、招聘遴选标准与组织期望；只在条文中以隐性方式提及的能力，在实践层面更难得到系统性的培养、评估与制度承认。[[Argument_Hofinghoff_Oliveira_2026_JRMA|(Höfinghoff & Oliveira, 2026)]]
 >
 > *Competence frameworks play an important role in shaping professional recognition, career development, training priorities, and institutional expectations. Competences that remain only implicitly represented are less likely to be systematically developed, assessed, or institutionally recognised within professional practice.*
 

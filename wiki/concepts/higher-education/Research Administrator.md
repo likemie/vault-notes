@@ -162,7 +162,7 @@ updated: 2026-12-03
 
 ---
 
-> [!concept-proposition] 命题五｜科研管理实务构成组织知识协调的关键载体，但现有职业胜任力框架尚处于概念隐性化阶段
+> [!concept-proposition] 命题五｜科研管理者承担高校跨界知识协调重任，但现行职业标准尚未显性承认
 > **知识管理透镜与可见度缺口** 揭示科研管理者在项目化大学中承担的跨边界知识连接与学习促进职能，以及此类职能因未被胜任力框架显性界定而面临的制度性忽视。
 
 > [!claim] [[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff and Oliveira (2026)]]

@@ -351,8 +351,6 @@
     "Agnew (2003)": "Agnew, 2003",
     "Agnew, 1994": "Agnew, 1994",
     "Agnew, 2003": "Agnew, 2003",
-    "Agostinho et al. (2018)": "Agostinho et al., 2018",
-    "Agostinho et al., 2018": "Agostinho et al., 2018",
     "Agrawal et al. (2017)": "Agrawal et al., 2017",
     "Agrawal et al., 2017": "Agrawal et al., 2017",
     "Aguilera & Perales-Palacios (2018)": "Aguilera & Perales-Palacios, 2018",
@@ -899,6 +897,8 @@
     "Amsden, 2001": "Amsden, 2001",
     "Amsler & Bolsmann (2012)": "Amsler & Bolsmann, 2012",
     "Amsler & Bolsmann, 2012": "Amsler & Bolsmann, 2012",
+    "Anand & Singh (2011)": "Anand & Singh, 2011",
+    "Anand & Singh, 2011": "Anand & Singh, 2011",
     "Anania (1981)": "Anania, 1981",
     "Anania, 1981": "Anania, 1981",
     "Anastasiou et al. (2024)": "Anastasiou et al., 2024",
@@ -968,8 +968,6 @@
     "Andrade et al. (2019)": "Andrade et al., 2019",
     "Andrade et al., 2019": "Andrade et al., 2019",
     "Andrade, 2008": "Andrade, 2008",
-    "Andre Saito (2007)": "Andre Saito, 2007",
-    "Andre Saito, 2007": "Andre Saito, 2007",
     "Andrea Mennicken (2019)": "Andrea Mennicken, 2019",
     "Andrea Mennicken, 2019": "Andrea Mennicken, 2019",
     "Andreas Kazamias (1961)": "Andreas Kazamias, 1961",
@@ -2707,6 +2705,8 @@
     "Besa, 2022": "Besa, 2022",
     "Besançon & Barbot (2011)": "Besançon & Barbot, 2011",
     "Besançon & Barbot, 2011": "Besançon & Barbot, 2011",
+    "Besio (2012)": "Besio, 2012",
+    "Besio, 2012": "Besio, 2012",
     "Best & Holmes (2010)": "Best & Holmes, 2010",
     "Best & Holmes, 2010": "Best & Holmes, 2010",
     "Best & Wolf (2015)": "Best & Wolf, 2015",
@@ -4462,6 +4462,8 @@
     "Caracelli & Greene, 1993": "Caracelli & Greene, 1993",
     "Carayannis & Campbell (2006)": "Carayannis & Campbell, 2006",
     "Carayannis & Campbell, 2006": "Carayannis & Campbell, 2006",
+    "Carayannis et al. (2016)": "Carayannis et al., 2016",
+    "Carayannis et al., 2016": "Carayannis et al., 2016",
     "Carberry (2003)": "Carberry, 2003",
     "Carberry, 2003": "Carberry, 2003",
     "Carboni (2013)": "Carboni, 2013",
@@ -8214,9 +8216,11 @@
     "Etzkowitz & Zhou (2017)": "Etzkowitz & Zhou, 2017",
     "Etzkowitz & Zhou, 2017": "Etzkowitz & Zhou, 2017",
     "Etzkowitz (2003)": "Etzkowitz, 2003",
+    "Etzkowitz (2016)": "Etzkowitz, 2016",
     "Etzkowitz et al. (2000)": "Etzkowitz et al., 2000",
     "Etzkowitz et al., 2000": "Etzkowitz et al., 2000",
     "Etzkowitz, 2003": "Etzkowitz, 2003",
+    "Etzkowitz, 2016": "Etzkowitz, 2016",
     "Euan Auld & Paul Morris (2023)": "Euan Auld & Paul Morris, 2023",
     "Euan Auld & Paul Morris, 2023": "Euan Auld & Paul Morris, 2023",
     "Eugene Bardach & Robert Kagan (1982)": "Eugene Bardach & Robert Kagan, 1982",
@@ -9521,6 +9525,8 @@
     "Gale et al., 2013": "Gale et al., 2013",
     "Galeano (2012)": "Galeano, 2012",
     "Galeano, 2012": "Galeano, 2012",
+    "Galgotia & Lakshmi (2022)": "Galgotia & Lakshmi, 2022",
+    "Galgotia & Lakshmi, 2022": "Galgotia & Lakshmi, 2022",
     "Gall (2018)": "Gall, 2018",
     "Gall, 2018": "Gall, 2018",
     "Galland et al. (2015)": "Galland et al., 2015",
@@ -9843,8 +9849,6 @@
     "Gewirtz & Ozga, 1994": "Gewirtz & Ozga, 1994",
     "Gewurtz et al. (2016)": "Gewurtz et al., 2016",
     "Gewurtz et al., 2016": "Gewurtz et al., 2016",
-    "GfWM (2024)": "GfWM, 2024",
-    "GfWM, 2024": "GfWM, 2024",
     "Ghaith (1998)": "Ghaith, 1998",
     "Ghaith (2003)": "Ghaith, 2003",
     "Ghaith, 1998": "Ghaith, 1998",
@@ -9909,8 +9913,6 @@
     "Gilbert (1961)": "Gilbert, 1961",
     "Gilbert (2013)": "Gilbert, 2013",
     "Gilbert (2017)": "Gilbert, 2017",
-    "Gilbert Probst (1998)": "Gilbert Probst, 1998",
-    "Gilbert Probst, 1998": "Gilbert Probst, 1998",
     "Gilbert Ryle (1949)": "Gilbert Ryle, 1949",
     "Gilbert Ryle, 1949": "Gilbert Ryle, 1949",
     "Gilbert, 1961": "Gilbert, 1961",
@@ -10680,6 +10682,8 @@
     "Grisay et al., 2007": "Grisay et al., 2007",
     "Grissmer (1999)": "Grissmer, 1999",
     "Grissmer, 1999": "Grissmer, 1999",
+    "Groeninx van Zoelen (2023)": "Groeninx van Zoelen, 2023",
+    "Groeninx van Zoelen, 2023": "Groeninx van Zoelen, 2023",
     "Grolig (2020)": "Grolig, 2020",
     "Grolig, 2020": "Grolig, 2020",
     "Grolnick (2007)": "Grolnick, 2007",
@@ -12357,6 +12361,8 @@
     "Hopmann, 2008": "Hopmann, 2008",
     "Hopper (1971)": "Hopper, 1971",
     "Hopper, 1971": "Hopper, 1971",
+    "Hoq & Akter (2012)": "Hoq & Akter, 2012",
+    "Hoq & Akter, 2012": "Hoq & Akter, 2012",
     "Horak (1981)": "Horak, 1981",
     "Horak (1985)": "Horak, 1985",
     "Horak, 1981": "Horak, 1981",
@@ -12806,8 +12812,6 @@
     "Ihmeideh, 2020": "Ihmeideh, 2020",
     "Ijsselsteijn et al. (2000)": "Ijsselsteijn et al., 2000",
     "Ijsselsteijn et al., 2000": "Ijsselsteijn et al., 2000",
-    "Ikujiro Nonaka (1994)": "Ikujiro Nonaka, 1994",
-    "Ikujiro Nonaka, 1994": "Ikujiro Nonaka, 1994",
     "Ilakovac et al. (2007)": "Ilakovac et al., 2007",
     "Ilakovac et al., 2007": "Ilakovac et al., 2007",
     "Ilgun Dibek et al. (2024)": "Ilgun Dibek et al., 2024",
@@ -12856,6 +12860,8 @@
     "Insight Assessment, 2000": "Insight Assessment, 2000",
     "IntHout et al. (2014)": "IntHout et al., 2014",
     "IntHout et al., 2014": "IntHout et al., 2014",
+    "International Organization for Standardization (2018)": "International Organization for Standardization, 2018",
+    "International Organization for Standardization, 2018": "International Organization for Standardization, 2018",
     "Intersil (1967)": "Intersil, 1967",
     "Intersil, 1967": "Intersil, 1967",
     "Interview 12 (2009)": "Interview 12, 2009",
@@ -14325,8 +14331,11 @@
     "Kerr-Wilson et al., 2011": "Kerr-Wilson et al., 2011",
     "Kerres et al. (2022)": "Kerres et al., 2022",
     "Kerres et al., 2022": "Kerres et al., 2022",
-    "Kerridge et al. (2023)": "Kerridge et al., 2023",
-    "Kerridge et al., 2023": "Kerridge et al., 2023",
+    "Kerridge et al. (2023a)": "Kerridge et al., 2023a",
+    "Kerridge et al. (2023b)": "Kerridge et al., 2023b",
+    "Kerridge et al., 2023": "Kerridge et al., 2023a",
+    "Kerridge et al., 2023a": "Kerridge et al., 2023a",
+    "Kerridge et al., 2023b": "Kerridge et al., 2023b",
     "Kersh (1970)": "Kersh, 1970",
     "Kersh, 1970": "Kersh, 1970",
     "Kerstin Martens (2007)": "Kerstin Martens, 2007",
@@ -14341,6 +14350,8 @@
     "Kevin Anthony Hoff & Masooda Bashir, 2015": "Kevin Anthony Hoff & Masooda Bashir, 2015",
     "Keyworth (1986)": "Keyworth, 1986",
     "Keyworth, 1986": "Keyworth, 1986",
+    "Kezar (2005)": "Kezar, 2005",
+    "Kezar, 2005": "Kezar, 2005",
     "Kgaile & Morrison (2006)": "Kgaile & Morrison, 2006",
     "Kgaile & Morrison, 2006": "Kgaile & Morrison, 2006",
     "Khabsa & Giles (2014)": "Khabsa & Giles, 2014",
@@ -14686,8 +14697,6 @@
     "Klaus Krippendorff, 2004": "Klaus Krippendorff, 2004",
     "Klaus Nielsen (2021)": "Klaus Nielsen, 2021",
     "Klaus Nielsen, 2021": "Klaus Nielsen, 2021",
-    "Klaus North (1998)": "Klaus North, 1998",
-    "Klaus North, 1998": "Klaus North, 1998",
     "Kleibert (2018)": "Kleibert, 2018",
     "Kleibert, 2018": "Kleibert, 2018",
     "Klein & Verhulst (2017)": "Klein & Verhulst, 2017",
@@ -15433,6 +15442,8 @@
     "Labov, 1972": "Labov, 1972",
     "Labovitz & Hagedorn (1971)": "Labovitz & Hagedorn, 1971",
     "Labovitz & Hagedorn, 1971": "Labovitz & Hagedorn, 1971",
+    "Labuschagne (2024)": "Labuschagne, 2024",
+    "Labuschagne, 2024": "Labuschagne, 2024",
     "Lacher (1983)": "Lacher, 1983",
     "Lacher, 1983": "Lacher, 1983",
     "Lachney (2002)": "Lachney, 2002",
@@ -15954,6 +15965,8 @@
     "Lehmann, 2014": "Lehmann, 2014",
     "Lehmbruch & Schmitter (1982)": "Lehmbruch & Schmitter, 1982",
     "Lehmbruch & Schmitter, 1982": "Lehmbruch & Schmitter, 1982",
+    "Lehner (2014)": "Lehner, 2014",
+    "Lehner, 2014": "Lehner, 2014",
     "Lehrer & Schauble (2006)": "Lehrer & Schauble, 2006",
     "Lehrer & Schauble, 2006": "Lehrer & Schauble, 2006",
     "Lei & Cui (2016)": "Lei & Cui, 2016",
@@ -19808,6 +19821,8 @@
     "North & Kumta, 2018": "North & Kumta, 2018",
     "North & Maier (2018)": "North & Maier, 2018",
     "North & Maier, 2018": "North & Maier, 2018",
+    "North (1998)": "North, 1998",
+    "North, 1998": "North, 1998",
     "Norton (1973)": "Norton, 1973",
     "Norton, 1973": "Norton, 1973",
     "Nott & Wellington (1998)": "Nott & Wellington, 1998",
@@ -20418,8 +20433,6 @@
     "O’Connor, 2014": "O’Connor, 2014",
     "O’Day & Quick (2009)": "O’Day & Quick, 2009",
     "O’Day & Quick, 2009": "O’Day & Quick, 2009",
-    "O’Regan & Zsár (2024)": "O’Regan & Zsár, 2024",
-    "O’Regan & Zsár, 2024": "O’Regan & Zsár, 2024",
     "P. David Miller (1989)": "P. David Miller, 1989",
     "P. David Miller, 1989": "P. David Miller, 1989",
     "P. Davies (2007)": "P. Davies, 2007",
@@ -21016,8 +21029,6 @@
     "Peter Perdue, 2015": "Peter Perdue, 2015",
     "Peter Sandiford (1918)": "Peter Sandiford, 1918",
     "Peter Sandiford, 1918": "Peter Sandiford, 1918",
-    "Peter Senge (1990)": "Peter Senge, 1990",
-    "Peter Senge, 1990": "Peter Senge, 1990",
     "Peter Singer (1975)": "Peter Singer, 1975",
     "Peter Singer, 1975": "Peter Singer, 1975",
     "Peter Thiel (2011)": "Peter Thiel, 2011",
@@ -21572,6 +21583,8 @@
     "Prawat, 1991": "Prawat, 1991",
     "Preckel et al. (2011)": "Preckel et al., 2011",
     "Preckel et al., 2011": "Preckel et al., 2011",
+    "Prelipcean & Bejinaru (2016)": "Prelipcean & Bejinaru, 2016",
+    "Prelipcean & Bejinaru, 2016": "Prelipcean & Bejinaru, 2016",
     "Premack & Woodruff (1978)": "Premack & Woodruff, 1978",
     "Premack & Woodruff, 1978": "Premack & Woodruff, 1978",
     "Prendergast & Rickinson (2019)": "Prendergast & Rickinson, 2019",
@@ -21628,8 +21641,10 @@
     "Pritchard, 2014": "Pritchard, 2014",
     "Pro Bono Economics (2016)": "Pro Bono Economics, 2016",
     "Pro Bono Economics, 2016": "Pro Bono Economics, 2016",
+    "Probst (1998)": "Probst, 1998",
     "Probst et al. (2012)": "Probst et al., 2012",
     "Probst et al., 2012": "Probst et al., 2012",
+    "Probst, 1998": "Probst, 1998",
     "Proctor (2006)": "Proctor, 2006",
     "Proctor (2015)": "Proctor, 2015",
     "Proctor, 2006": "Proctor, 2006",
@@ -22433,6 +22448,8 @@
     "Ritchhart (2015)": "Ritchhart, 2015",
     "Ritchhart, 2015": "Ritchhart, 2015",
     "Ritchie (1996)": "Ritchie, 1996",
+    "Ritchie et al. (2023)": "Ritchie et al., 2023",
+    "Ritchie et al., 2023": "Ritchie et al., 2023",
     "Ritchie, 1996": "Ritchie, 1996",
     "Rittel & Webber (1973)": "Rittel & Webber, 1973",
     "Rittel & Webber, 1973": "Rittel & Webber, 1973",
@@ -23513,6 +23530,8 @@
     "Santangelo et al., 2016": "Santangelo et al., 2016",
     "Santos & Pekkola (2022)": "Santos & Pekkola, 2022",
     "Santos & Pekkola, 2022": "Santos & Pekkola, 2022",
+    "Santos & Poli (2025)": "Santos & Poli, 2025",
+    "Santos & Poli, 2025": "Santos & Poli, 2025",
     "Santos (1999)": "Santos, 1999",
     "Santos et al. (2022)": "Santos et al., 2022",
     "Santos et al. (2023)": "Santos et al., 2023",
@@ -24251,8 +24270,10 @@
     "Sencibaugh, 2005": "Sencibaugh, 2005",
     "Senekal et al. (2022)": "Senekal et al., 2022",
     "Senekal et al., 2022": "Senekal et al., 2022",
+    "Senge (1990)": "Senge, 1990",
     "Senge et al. (2012)": "Senge et al., 2012",
     "Senge et al., 2012": "Senge et al., 2012",
+    "Senge, 1990": "Senge, 1990",
     "Sennett (1994)": "Sennett, 1994",
     "Sennett, 1994": "Sennett, 1994",
     "Seo & Bryant (2009)": "Seo & Bryant, 2009",
@@ -24628,6 +24649,8 @@
     "Siemieniako et al., 2021": "Siemieniako et al., 2021",
     "Siew (2019)": "Siew, 2019",
     "Siew, 2019": "Siew, 2019",
+    "Sigahi & Saltorato (2020)": "Sigahi & Saltorato, 2020",
+    "Sigahi & Saltorato, 2020": "Sigahi & Saltorato, 2020",
     "Sigmund Freud (1907)": "Sigmund Freud, 1907",
     "Sigmund Freud, 1907": "Sigmund Freud, 1907",
     "Signetics (1961)": "Signetics, 1961",
@@ -29876,7 +29899,9 @@
     "Zou & Agyemang (2022)": "Zou & Agyemang, 2022",
     "Zou & Agyemang, 2022": "Zou & Agyemang, 2022",
     "Zsár et al. (2024)": "Zsár et al., 2024",
+    "Zsár et al. (2025)": "Zsár et al., 2025",
     "Zsár et al., 2024": "Zsár et al., 2024",
+    "Zsár et al., 2025": "Zsár et al., 2025",
     "Zuber-Skerritt (1996a)": "Zuber-Skerritt, 1996a",
     "Zuber-Skerritt (1996b)": "Zuber-Skerritt, 1996b",
     "Zuber-Skerritt, 1996a": "Zuber-Skerritt, 1996b",
@@ -33377,21 +33402,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Parreira do Amaral(Ed.)_2022_Springer/Argument_Parreira do Amaral_2022_geopolitics-knowledge.md"
-      ],
-      "title": ""
-    },
-    "Agostinho et al., 2018": {
-      "aliases": [
-        "Agostinho et al., 2018",
-        "Agostinho et al. (2018)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Agostinho et al., 2018"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md"
       ],
       "title": ""
     },
@@ -37328,6 +37338,21 @@
       ],
       "title": ""
     },
+    "Anand & Singh, 2011": {
+      "aliases": [
+        "Anand & Singh, 2011",
+        "Anand & Singh (2011)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Anand & Singh, 2011"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md"
+      ],
+      "title": "Understanding Knowledge Management: A literature review"
+    },
     "Anania, 1981": {
       "aliases": [
         "Anania, 1981",
@@ -37850,21 +37875,6 @@
       "isbn": "",
       "seen_in": [],
       "title": "Putting rubrics to the test  The effect of a model, criteria generation, and rubric-referenced self-assessment on elementary school students' writing"
-    },
-    "Andre Saito, 2007": {
-      "aliases": [
-        "Andre Saito, 2007",
-        "Andre Saito (2007)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Andre Saito, 2007"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/educational-leadership-administration/Knowledge Management.md"
-      ],
-      "title": ""
     },
     "Andrea Mennicken, 2019": {
       "aliases": [
@@ -40785,15 +40795,16 @@
         "Asiedu et al., 2022",
         "Asiedu et al. (2022)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1080/23311975.2022.2108218",
       "identity_keys": [
         "Asiedu et al., 2022"
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md",
         "wiki/concepts/educational-leadership-administration/Knowledge Management.md"
       ],
-      "title": ""
+      "title": "Understanding knowledge management strategies in institutions of higher learning and the corporate world: A systematic review"
     },
     "Askew & Wiliam, 1995": {
       "aliases": [
@@ -44823,7 +44834,7 @@
         "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md",
         "wiki/concepts/educational-leadership-administration/Knowledge Management.md"
       ],
-      "title": ""
+      "title": "Knowledge Management Practices in Higher Education Institutions: a Systematic Literature Review"
     },
     "Bar-Hillel, 1954": {
       "aliases": [
@@ -49851,7 +49862,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md"
       ],
-      "title": ""
+      "title": "Wissenschaftliches Arbeiten in den Wirtschafts- und Sozialwissenschaften"
     },
     "Bergeron, 2016": {
       "aliases": [
@@ -50707,6 +50718,21 @@
         "wiki/instruments/tests/Evaluation of Potential for Creativity.md"
       ],
       "title": ""
+    },
+    "Besio, 2012": {
+      "aliases": [
+        "Besio, 2012",
+        "Besio (2012)"
+      ],
+      "doi": "https://doi.org/10.1007/978-3-531-93312-2_13",
+      "identity_keys": [
+        "Besio, 2012"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md"
+      ],
+      "title": "Forschungsorganisationen"
     },
     "Best & Holmes, 2010": {
       "aliases": [
@@ -52952,7 +52978,7 @@
         "Block et al., 2018",
         "Block et al. (2018)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.3389/fpsyg.2018.01353",
       "identity_keys": [
         "Block et al., 2018"
       ],
@@ -52961,7 +52987,7 @@
         "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md",
         "wiki/concepts/higher-education/Research Administrator.md"
       ],
-      "title": ""
+      "title": "Worth Less?: Why Men (and Women) Devalue Care-Oriented Careers"
     },
     "Block, 1993": {
       "aliases": [
@@ -56876,7 +56902,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md"
       ],
-      "title": ""
+      "title": "How to do empirische Sozialforschung: Eine Gebrauchsanleitung"
     },
     "Brautigam, 2020": {
       "aliases": [
@@ -58291,7 +58317,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md"
       ],
-      "title": ""
+      "title": "Methoden der empirischen Kommunikationsforschung: eine Einführung"
     },
     "Broucker et al., 2017": {
       "aliases": [
@@ -63822,7 +63848,22 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md"
       ],
-      "title": ""
+      "title": "Mode 3: Meaning and implications from a knowledge systems perspective"
+    },
+    "Carayannis et al., 2016": {
+      "aliases": [
+        "Carayannis et al., 2016",
+        "Carayannis et al. (2016)"
+      ],
+      "doi": "https://doi.org/10.1186/s13731-016-0045-9",
+      "identity_keys": [
+        "Carayannis et al., 2016"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md"
+      ],
+      "title": "Mode 3 knowledge production: systems and systems theory, clusters and networks"
     },
     "Carberry, 2003": {
       "aliases": [
@@ -72461,7 +72502,7 @@
         "Compagnucci & Spigarelli, 2020",
         "Compagnucci & Spigarelli (2020)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1016/j.techfore.2020.120284",
       "identity_keys": [
         "Compagnucci & Spigarelli, 2020"
       ],
@@ -72469,7 +72510,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md"
       ],
-      "title": ""
+      "title": "The Third Mission of the university: A systematic literature review on potentials and constraints"
     },
     "Comparative Education, 2024": {
       "aliases": [
@@ -74337,7 +74378,7 @@
         "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md",
         "wiki/facts/eu/European Competence Framework for Research Managers.md"
       ],
-      "title": ""
+      "title": "Council conclusions on the New European Research Area"
     },
     "Council of the European Union, 2025": {
       "aliases": [
@@ -74352,7 +74393,7 @@
       "seen_in": [
         "wiki/facts/eu/European Competence Framework for Research Managers.md"
       ],
-      "title": ""
+      "title": "Council Recommendation of 24 June 2025 on the European Research Area Policy Agenda 2025-2027"
     },
     "Courtney, 2007": {
       "aliases": [
@@ -75260,7 +75301,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md"
       ],
-      "title": ""
+      "title": "Designing and Conducting Mixed Methods Research"
     },
     "Creswell & Plano Clark, 2018": {
       "aliases": [
@@ -78048,7 +78089,7 @@
         "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md",
         "wiki/concepts/educational-leadership-administration/Knowledge Management.md"
       ],
-      "title": ""
+      "title": "Working Knowledge: How Organizations Manage What They Know"
     },
     "Davenport, 1999": {
       "aliases": [
@@ -87103,7 +87144,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md"
       ],
-      "title": ""
+      "title": "Wissenschaftliches Arbeiten für Wirtschafts- und Sozialwissenschaftler"
     },
     "Eby et al., 2008": {
       "aliases": [
@@ -90649,7 +90690,7 @@
         "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md",
         "wiki/concepts/educational-leadership-administration/Knowledge Management.md"
       ],
-      "title": ""
+      "title": "Einführung. In Handbuch Kompetenzmessung: Erkennen, verstehen und bewerten von Kompetenzen in der betrieblichen, pädagogischen und psychologischen Praxis"
     },
     "Errington, 1997": {
       "aliases": [
@@ -91178,7 +91219,7 @@
         "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md",
         "wiki/concepts/university-industry-collaboration/Innovation Ecosystem.md"
       ],
-      "title": ""
+      "title": "The Triple Helix - University-Industry-Government Relations: A Laboratory for Knowledge Based Economic Development"
     },
     "Etzkowitz & Leydesdorff, 2000": {
       "aliases": [
@@ -91243,6 +91284,21 @@
         "wiki/arguments/journal-articles/International and Comparative Education/Argument_Zhuo_2026_ICE.md"
       ],
       "title": ""
+    },
+    "Etzkowitz, 2016": {
+      "aliases": [
+        "Etzkowitz, 2016",
+        "Etzkowitz (2016)"
+      ],
+      "doi": "https://doi.org/10.1016/j.techfore.2016.04.026",
+      "identity_keys": [
+        "Etzkowitz, 2016"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md"
+      ],
+      "title": "Innovation Lodestar: The entrepreneurial university in a stellar knowledge firmament"
     },
     "Euan Auld & Paul Morris, 2023": {
       "aliases": [
@@ -91492,15 +91548,16 @@
         "European Commission, 2021",
         "European Commission (2021)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.2777/202859",
       "identity_keys": [
         "European Commission, 2021"
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md",
         "wiki/facts/eu/Horizon Europe Missions.md"
       ],
-      "title": ""
+      "title": "Horizon Europe, budget: Horizon Europe - the most ambitious EU research & innovation programme ever"
     },
     "European Commission, 2022": {
       "aliases": [
@@ -91531,7 +91588,7 @@
         "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md",
         "wiki/facts/eu/European Competence Framework for Research Managers.md"
       ],
-      "title": ""
+      "title": "RM Comp: The European Competence Framework for Research Managers"
     },
     "European Council, 1997": {
       "aliases": [
@@ -100763,6 +100820,21 @@
       ],
       "title": ""
     },
+    "Galgotia & Lakshmi, 2022": {
+      "aliases": [
+        "Galgotia & Lakshmi, 2022",
+        "Galgotia & Lakshmi (2022)"
+      ],
+      "doi": "https://doi.org/10.3389/fpsyg.2022.944153",
+      "identity_keys": [
+        "Galgotia & Lakshmi, 2022"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md"
+      ],
+      "title": "Implementation of Knowledge Management in Higher Education: A Comparative Study of Private and Government Universities in India and Abroad"
+    },
     "Gall, 2018": {
       "aliases": [
         "Gall, 2018",
@@ -103103,21 +103175,6 @@
       ],
       "title": ""
     },
-    "GfWM, 2024": {
-      "aliases": [
-        "GfWM, 2024",
-        "GfWM (2024)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "GfWM, 2024"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md"
-      ],
-      "title": ""
-    },
     "Ghaith, 1998": {
       "aliases": [
         "Ghaith, 1998",
@@ -103243,7 +103300,7 @@
         "wiki/arguments/journal-articles/The Journal of Technology Transfer/Argument_Cohen_2025_JTT.md",
         "wiki/concepts/university-industry-collaboration/Mode 2 Knowledge Production.md"
       ],
-      "title": ""
+      "title": "The New Production of Knowledge: The Dynamics of Science and Research in Contemporary Societies"
     },
     "Gibbs & Kharouf, 2020": {
       "aliases": [
@@ -103589,21 +103646,6 @@
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch19.md",
         "wiki/concepts/educational-technology/Computer Simulation.md"
-      ],
-      "title": ""
-    },
-    "Gilbert Probst, 1998": {
-      "aliases": [
-        "Gilbert Probst, 1998",
-        "Gilbert Probst (1998)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Gilbert Probst, 1998"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/educational-leadership-administration/Knowledge Management.md"
       ],
       "title": ""
     },
@@ -104179,9 +104221,10 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md",
         "wiki/concepts/educational-leadership-administration/Knowledge Management.md"
       ],
-      "title": ""
+      "title": "Defining Knowledge Management: Toward an Applied Compendium"
     },
     "Giroux in Shim, 2008": {
       "aliases": [
@@ -107402,15 +107445,16 @@
         "Gourova et al., 2013",
         "Gourova et al. (2013)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1145/2739011.2739035",
       "identity_keys": [
         "Gourova et al., 2013"
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md",
         "wiki/concepts/educational-leadership-administration/Knowledge Management.md"
       ],
-      "title": ""
+      "title": "Knowledge management strategy for academic organisations"
     },
     "Gove, 2010": {
       "aliases": [
@@ -109277,6 +109321,21 @@
         "wiki/concepts/educational-policy-reform/Programme Fidelity vs Adaptation.md"
       ],
       "title": ""
+    },
+    "Groeninx van Zoelen, 2023": {
+      "aliases": [
+        "Groeninx van Zoelen, 2023",
+        "Groeninx van Zoelen (2023)"
+      ],
+      "doi": "https://doi.org/10.1108/978-1-80382-701-820231008",
+      "identity_keys": [
+        "Groeninx van Zoelen, 2023"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md"
+      ],
+      "title": "The Development of Research Management and Administration in Europe: A Short History"
     },
     "Grolig, 2020": {
       "aliases": [
@@ -113698,7 +113757,7 @@
         "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md",
         "wiki/concepts/educational-leadership-administration/Knowledge Management.md"
       ],
-      "title": ""
+      "title": "What's your strategy for managing knowledge?"
     },
     "Hansford & Hattie, 1980": {
       "aliases": [
@@ -121807,6 +121866,21 @@
       ],
       "title": ""
     },
+    "Hoq & Akter, 2012": {
+      "aliases": [
+        "Hoq & Akter, 2012",
+        "Hoq & Akter (2012)"
+      ],
+      "doi": "https://doi.org/10.3329/bjlis.v2i1.12925",
+      "identity_keys": [
+        "Hoq & Akter, 2012"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md"
+      ],
+      "title": "Knowledge Management in Universities: Role of Knowledge Workers"
+    },
     "Horak, 1981": {
       "aliases": [
         "Horak, 1981",
@@ -122985,7 +123059,7 @@
         "Huber, 2012",
         "Huber (2012)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1007/978-3-531-93312-2_12",
       "identity_keys": [
         "Huber, 2012"
       ],
@@ -122993,7 +123067,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md"
       ],
-      "title": ""
+      "title": "Die Organisation Universität"
     },
     "Huberman & Saldaña, 2014": {
       "aliases": [
@@ -125016,22 +125090,6 @@
       ],
       "title": ""
     },
-    "Ikujiro Nonaka, 1994": {
-      "aliases": [
-        "Ikujiro Nonaka, 1994",
-        "Ikujiro Nonaka (1994)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Ikujiro Nonaka, 1994"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md",
-        "wiki/concepts/educational-leadership-administration/Knowledge Management.md"
-      ],
-      "title": ""
-    },
     "Ilakovac et al., 2007": {
       "aliases": [
         "Ilakovac et al., 2007",
@@ -125376,6 +125434,22 @@
         "wiki/methods/quantitative/Meta-analysis.md"
       ],
       "title": ""
+    },
+    "International Organization for Standardization, 2018": {
+      "aliases": [
+        "International Organization for Standardization, 2018",
+        "International Organization for Standardization (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "International Organization for Standardization, 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md",
+        "wiki/concepts/educational-leadership-administration/Knowledge Management.md"
+      ],
+      "title": "Knowledge management systems – Requirements (ISO 30401:2018)"
     },
     "Intersil, 1967": {
       "aliases": [
@@ -127601,9 +127675,10 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md",
         "wiki/concepts/educational-leadership-administration/Knowledge Management.md"
       ],
-      "title": ""
+      "title": "Knowledge Management: An Integrated Approach"
     },
     "Jasjeet S. Sekhon, 2013": {
       "aliases": [
@@ -133580,7 +133655,7 @@
         "Kasvi et al., 2003",
         "Kasvi et al. (2003)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1016/S0263-7863(02)00057-1",
       "identity_keys": [
         "Kasvi et al., 2003"
       ],
@@ -133589,7 +133664,7 @@
         "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md",
         "wiki/concepts/educational-leadership-administration/Knowledge Management.md"
       ],
-      "title": ""
+      "title": "Managing knowledge and knowledge competences in projects and project organisations"
     },
     "Kates et al., 2018": {
       "aliases": [
@@ -136050,20 +136125,37 @@
       ],
       "title": ""
     },
-    "Kerridge et al., 2023": {
+    "Kerridge et al., 2023a": {
       "aliases": [
-        "Kerridge et al., 2023",
-        "Kerridge et al. (2023)"
+        "Kerridge et al., 2023a",
+        "Kerridge et al. (2023a)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1108/978-1-80382-701-820231001",
       "identity_keys": [
-        "Kerridge et al., 2023"
+        "Kerridge et al., 2023",
+        "Kerridge et al., 2023a"
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md",
         "wiki/arguments/journal-articles/Studies in Higher Education/Argument_DeJong_2026_SHE.md"
       ],
       "title": "Introduction and Structure"
+    },
+    "Kerridge et al., 2023b": {
+      "aliases": [
+        "Kerridge et al., 2023b",
+        "Kerridge et al. (2023b)"
+      ],
+      "doi": "https://doi.org/10.1108/978-1-80382-701-820231079",
+      "identity_keys": [
+        "Kerridge et al., 2023b"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md"
+      ],
+      "title": "Reflections on Research Management and Administration in Various Countries Around the World"
     },
     "Kersh, 1970": {
       "aliases": [
@@ -136166,6 +136258,21 @@
         "wiki/persons/us/George A. Keyworth II.md"
       ],
       "title": ""
+    },
+    "Kezar, 2005": {
+      "aliases": [
+        "Kezar, 2005",
+        "Kezar (2005)"
+      ],
+      "doi": "https://doi.org/10.1007/s11162-004-6227-5",
+      "identity_keys": [
+        "Kezar, 2005"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md"
+      ],
+      "title": "Redesigning for Collaboration within Higher Education Institutions: An Exploration into the Developmental Process"
     },
     "Kgaile & Morrison, 2006": {
       "aliases": [
@@ -136515,9 +136622,10 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md",
         "wiki/concepts/educational-leadership-administration/Knowledge Management.md"
       ],
-      "title": ""
+      "title": "Applying corporate knowledge management practices in higher education"
     },
     "Kiener, 2004a": {
       "aliases": [
@@ -138624,21 +138732,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/research-methodology/Reflexivity.md"
-      ],
-      "title": ""
-    },
-    "Klaus North, 1998": {
-      "aliases": [
-        "Klaus North, 1998",
-        "Klaus North (1998)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Klaus North, 1998"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/educational-leadership-administration/Knowledge Management.md"
       ],
       "title": ""
     },
@@ -143976,6 +144069,21 @@
       ],
       "title": ""
     },
+    "Labuschagne, 2024": {
+      "aliases": [
+        "Labuschagne, 2024",
+        "Labuschagne (2024)"
+      ],
+      "doi": "https://doi.org/10.18552/jorma.v3i1.1093",
+      "identity_keys": [
+        "Labuschagne, 2024"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md"
+      ],
+      "title": "Navigating the Evolving Landscape of Researcher Capacity Development"
+    },
     "Lacher, 1983": {
       "aliases": [
         "Lacher, 1983",
@@ -147014,7 +147122,7 @@
         "Lee & Choi, 2003",
         "Lee & Choi (2003)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1080/07421222.2003.11045756",
       "identity_keys": [
         "Lee & Choi, 2003"
       ],
@@ -147023,7 +147131,7 @@
         "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md",
         "wiki/concepts/educational-leadership-administration/Knowledge Management.md"
       ],
-      "title": ""
+      "title": "Knowledge Management Enablers, Processes, and Organizational Performance: An Integrative View and Empirical Examination"
     },
     "Lee & Gage, 2020": {
       "aliases": [
@@ -147818,6 +147926,21 @@
       ],
       "title": ""
     },
+    "Lehner, 2014": {
+      "aliases": [
+        "Lehner, 2014",
+        "Lehner (2014)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Lehner, 2014"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md"
+      ],
+      "title": "Wissensmanagement: Grundlagen, Methoden und technische Unterstützung"
+    },
     "Lehrer & Schauble, 2006": {
       "aliases": [
         "Lehrer & Schauble, 2006",
@@ -148009,7 +148132,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md"
       ],
-      "title": ""
+      "title": "SoSci Survey (Version 3.8.00) [computer software]"
     },
     "Leithwood & Sun, 2012": {
       "aliases": [
@@ -161153,7 +161276,7 @@
         "wiki/concepts/educational-leadership-administration/Knowledge Management.md",
         "wiki/methods/qualitative/Qualitative Content Analysis.md"
       ],
-      "title": ""
+      "title": "Qualitative Inhaltsanalyse: Grundlagen und Techniken"
     },
     "Mazeh, 2020": {
       "aliases": [
@@ -167107,7 +167230,7 @@
         "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md",
         "wiki/concepts/educational-leadership-administration/Knowledge Management.md"
       ],
-      "title": ""
+      "title": "Gfwm Wissensmanagement-Kompetenzkatalog (Version 2.3)"
     },
     "Mixon, 1974": {
       "aliases": [
@@ -175467,7 +175590,7 @@
         "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md",
         "wiki/concepts/educational-leadership-administration/Knowledge Management.md"
       ],
-      "title": ""
+      "title": "The Knowledge-Creating Company: How Japanese Companies Create the Dynamics of Innovation"
     },
     "Nonaka, 1991": {
       "aliases": [
@@ -175482,7 +175605,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md"
       ],
-      "title": ""
+      "title": "The Knowledge Creating Company"
     },
     "Nonaka, 1994": {
       "aliases": [
@@ -175495,9 +175618,10 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md",
         "wiki/concepts/educational-leadership-administration/Knowledge Management.md"
       ],
-      "title": ""
+      "title": "A Dynamic Theory of Organizational Knowledge Creation"
     },
     "Noordzij et al., 2021": {
       "aliases": [
@@ -175848,7 +175972,7 @@
         "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md",
         "wiki/concepts/educational-leadership-administration/Knowledge Management.md"
       ],
-      "title": ""
+      "title": "Knowledge Management: Value Creation Through Organizational Learning"
     },
     "North & Maier, 2018": {
       "aliases": [
@@ -175863,7 +175987,22 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md"
       ],
-      "title": ""
+      "title": "Wissen 4.0 – Wissensmanagement im digitalen Wandel"
+    },
+    "North, 1998": {
+      "aliases": [
+        "North, 1998",
+        "North (1998)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "North, 1998"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/educational-leadership-administration/Knowledge Management.md"
+      ],
+      "title": "Wissensorientierte Unternehmensführung. Wertschöpfung durch Wissen"
     },
     "Norton, 1973": {
       "aliases": [
@@ -177022,9 +177161,10 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md",
         "wiki/facts/eu/European Competence Framework for Research Managers.md"
       ],
-      "title": ""
+      "title": "RM COMP: A Competence Based Approach for Research Manager Career Development in the European Research Area (Long Version)"
     },
     "O'Reilly & Tushman, 2008": {
       "aliases": [
@@ -177761,7 +177901,7 @@
         "OECD, 2025",
         "OECD (2025)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1787/e808086f-en",
       "identity_keys": [
         "OECD, 2025"
       ],
@@ -177774,7 +177914,7 @@
         "wiki/concepts/educational-policy-reform/Separate Orbits Metaphor.md",
         "wiki/concepts/higher-education/Research Administrator.md"
       ],
-      "title": ""
+      "title": "Gender Equality in a Changing World: Taking Stock and Moving Forward"
     },
     "OED, 2020": {
       "aliases": [
@@ -180337,21 +180477,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/educational-leadership-administration/Distributed Leadership.md"
-      ],
-      "title": ""
-    },
-    "O’Regan & Zsár, 2024": {
-      "aliases": [
-        "O’Regan & Zsár, 2024",
-        "O’Regan & Zsár (2024)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "O’Regan & Zsár, 2024"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md"
       ],
       "title": ""
     },
@@ -184794,22 +184919,6 @@
       ],
       "title": ""
     },
-    "Peter Senge, 1990": {
-      "aliases": [
-        "Peter Senge, 1990",
-        "Peter Senge (1990)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Peter Senge, 1990"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md",
-        "wiki/concepts/educational-leadership-administration/Knowledge Management.md"
-      ],
-      "title": ""
-    },
     "Peter Singer, 1975": {
       "aliases": [
         "Peter Singer, 1975",
@@ -187484,7 +187593,7 @@
         "Poli et al., 2023",
         "Poli et al. (2023)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1108/978-1-80382-701-820231019",
       "identity_keys": [
         "Poli et al., 2023"
       ],
@@ -187492,7 +187601,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md"
       ],
-      "title": ""
+      "title": "From Conceptualisation to Action – The Quest for Understanding Attitudes of Research Managers and Administrators in the Wider World"
     },
     "Poli, 2018": {
       "aliases": [
@@ -188896,6 +189005,21 @@
       "seen_in": [],
       "title": "Chronotype, cognitive abilities, and academic achievement: A meta-analytic investigation"
     },
+    "Prelipcean & Bejinaru, 2016": {
+      "aliases": [
+        "Prelipcean & Bejinaru, 2016",
+        "Prelipcean & Bejinaru (2016)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Prelipcean & Bejinaru, 2016"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md"
+      ],
+      "title": "Universities as Learning Organizations in the Knowledge Economy"
+    },
     "Premack & Woodruff, 1978": {
       "aliases": [
         "Premack & Woodruff, 1978",
@@ -189328,7 +189452,7 @@
         "Probst et al., 2012",
         "Probst et al. (2012)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1007/978-3-8349-4563-1",
       "identity_keys": [
         "Probst et al., 2012"
       ],
@@ -189337,7 +189461,22 @@
         "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md",
         "wiki/concepts/educational-leadership-administration/Knowledge Management.md"
       ],
-      "title": ""
+      "title": "Wissen managen: wie Unternehmen ihre wertvollste Ressource optimal nutzen"
+    },
+    "Probst, 1998": {
+      "aliases": [
+        "Probst, 1998",
+        "Probst (1998)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Probst, 1998"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/educational-leadership-administration/Knowledge Management.md"
+      ],
+      "title": "Practical Knowledge Management: A Model That Works"
     },
     "Proctor, 2006": {
       "aliases": [
@@ -190518,7 +190657,7 @@
         "Quarchioni et al., 2020",
         "Quarchioni et al. (2020)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1080/14778238.2020.1730717",
       "identity_keys": [
         "Quarchioni et al., 2020"
       ],
@@ -190527,7 +190666,7 @@
         "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md",
         "wiki/concepts/educational-leadership-administration/Knowledge Management.md"
       ],
-      "title": ""
+      "title": "Knowledge management in higher education: a literature review and further research avenues"
     },
     "Quarks, 2022": {
       "aliases": [
@@ -193031,7 +193170,7 @@
         "Rego et al., 2009",
         "Rego et al. (2009)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.2753/JMR1536-5433070103",
       "identity_keys": [
         "Rego et al., 2009"
       ],
@@ -193040,7 +193179,7 @@
         "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md",
         "wiki/concepts/educational-leadership-administration/Knowledge Management.md"
       ],
-      "title": ""
+      "title": "Barriers and Facilitators to Knowledge Management in University Research Centers: An Exploratory Study"
     },
     "Regtvoort, 2013": {
       "aliases": [
@@ -195200,6 +195339,21 @@
         "wiki/arguments/reports-policy-documents/Argument_Bouckaert_2023_OECD.md"
       ],
       "title": ""
+    },
+    "Ritchie et al., 2023": {
+      "aliases": [
+        "Ritchie et al., 2023",
+        "Ritchie et al. (2023)"
+      ],
+      "doi": "https://doi.org/10.1108/978-1-80382-701-820231016",
+      "identity_keys": [
+        "Ritchie et al., 2023"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md"
+      ],
+      "title": "RMA education, training and professional development in North America and Europe"
     },
     "Ritchie, 1996": {
       "aliases": [
@@ -202063,9 +202217,10 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md"
+        "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md",
+        "wiki/concepts/educational-leadership-administration/Knowledge Management.md"
       ],
-      "title": ""
+      "title": "Educating Knowledge Managers: A Competence-Based Approach"
     },
     "Sakakibara, 1983": {
       "aliases": [
@@ -203197,6 +203352,21 @@
       ],
       "title": ""
     },
+    "Santos & Poli, 2025": {
+      "aliases": [
+        "Santos & Poli, 2025",
+        "Santos & Poli (2025)"
+      ],
+      "doi": "https://doi.org/10.18552/jorma.v4i1.1251",
+      "identity_keys": [
+        "Santos & Poli, 2025"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md"
+      ],
+      "title": "Charting The Course: Navigating the Evolving Field of Research Management and Administration Research"
+    },
     "Santos et al., 2022": {
       "aliases": [
         "Santos et al., 2022",
@@ -203232,7 +203402,7 @@
         "Santos et al., 2024",
         "Santos et al. (2024)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.3390/su16125078",
       "identity_keys": [
         "Santos et al., 2024"
       ],
@@ -203241,7 +203411,7 @@
         "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md",
         "wiki/concepts/educational-leadership-administration/Knowledge Management.md"
       ],
-      "title": ""
+      "title": "Sustainable Enablers of Knowledge Management Strategies in a Higher Education Institution"
     },
     "Santos, 1999": {
       "aliases": [
@@ -205208,7 +205378,7 @@
         "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md",
         "wiki/concepts/educational-leadership-administration/Knowledge Management.md"
       ],
-      "title": ""
+      "title": "Wissensmanagement in der Projektabwicklung: Grundlagen, Determinanten und Gestaltungskonzepte eines ganzheitlichen Projektwissensmanagements"
     },
     "Schinke, 2000": {
       "aliases": [
@@ -207372,7 +207542,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md"
       ],
-      "title": ""
+      "title": "University Research Management: An Exploratory Literature Review"
     },
     "Science of Comparative Education, 1969": {
       "aliases": [
@@ -208646,6 +208816,22 @@
         "wiki/concepts/educational-policy-reform/Evidence Ecosystem.md"
       ],
       "title": ""
+    },
+    "Senge, 1990": {
+      "aliases": [
+        "Senge, 1990",
+        "Senge (1990)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Senge, 1990"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md",
+        "wiki/concepts/educational-leadership-administration/Knowledge Management.md"
+      ],
+      "title": "The Fifth Discipline: The Art and Practice of the Learning Organization"
     },
     "Sennett, 1994": {
       "aliases": [
@@ -211374,6 +211560,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Supporting Preschool Children’s Early Writing with Self-Regulated Learning Strategies"
+    },
+    "Sigahi & Saltorato, 2020": {
+      "aliases": [
+        "Sigahi & Saltorato, 2020",
+        "Sigahi & Saltorato (2020)"
+      ],
+      "doi": "https://doi.org/10.1007/s10734-019-00467-4",
+      "identity_keys": [
+        "Sigahi & Saltorato, 2020"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md"
+      ],
+      "title": "Academic capitalism: distinguishing without disjoining through classification schemes"
     },
     "Sigmund Freud, 1907": {
       "aliases": [
@@ -215141,7 +215342,7 @@
         "Sokhanvar et al., 2014",
         "Sokhanvar et al. (2014)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1016/j.proeng.2014.12.336",
       "identity_keys": [
         "Sokhanvar et al., 2014"
       ],
@@ -215150,7 +215351,7 @@
         "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md",
         "wiki/concepts/educational-leadership-administration/Knowledge Management.md"
       ],
-      "title": ""
+      "title": "Importance of Knowledge Management Processes in a Project-based organization: A Case Study of Research Enterprise"
     },
     "Sokolowski et al., 2015": {
       "aliases": [
@@ -220291,7 +220492,7 @@
         "Stratton, 2024",
         "Stratton (2024)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1017/S1049023X24000281",
       "identity_keys": [
         "Stratton, 2024"
       ],
@@ -220299,7 +220500,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md"
       ],
-      "title": ""
+      "title": "Purposeful sampling: advantages and pitfalls"
     },
     "Strauss & Corbin, 1990": {
       "aliases": [
@@ -223127,7 +223328,7 @@
         "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md",
         "wiki/concepts/educational-leadership-administration/Knowledge Management.md"
       ],
-      "title": ""
+      "title": "Skills for knowledge management: building a knowledge economy"
     },
     "THE, 2020": {
       "aliases": [
@@ -223849,7 +224050,7 @@
         "Tan, 2016",
         "Tan (2016)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1007/s10734-015-9922-6",
       "identity_keys": [
         "Tan, 2016"
       ],
@@ -223859,7 +224060,7 @@
         "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md",
         "wiki/concepts/educational-leadership-administration/Knowledge Management.md"
       ],
-      "title": ""
+      "title": "Enhancing knowledge sharing and research collaboration among academics: the role of knowledge management"
     },
     "Tan, 2017": {
       "aliases": [
@@ -226771,7 +226972,7 @@
         "Tian et al., 2009",
         "Tian et al. (2009)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1108/13673270910942718",
       "identity_keys": [
         "Tian et al., 2009"
       ],
@@ -226780,7 +226981,7 @@
         "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md",
         "wiki/concepts/educational-leadership-administration/Knowledge Management.md"
       ],
-      "title": ""
+      "title": "Knowledge management and knowledge creation in academia: a study based on surveys in a Japanese research university"
     },
     "Tian et al., 2020": {
       "aliases": [
@@ -227712,7 +227913,7 @@
         "Tolofari, 2005",
         "Tolofari (2005)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.2304/pfie.2005.3.1.11",
       "identity_keys": [
         "Tolofari, 2005"
       ],
@@ -227720,7 +227921,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md"
       ],
-      "title": ""
+      "title": "New Public Management and Education"
     },
     "Tom Loveless, 2012": {
       "aliases": [
@@ -231731,7 +231932,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Industry and Higher Education/Argument_Natario_2025_IndHE.md"
+        "wiki/arguments/journal-articles/Industry and Higher Education/Argument_Natario_2025_IndHE.md",
+        "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md"
       ],
       "title": "New challenges for universities in the knowledge triangle"
     },
@@ -239700,7 +239902,7 @@
         "Whitchurch, 2023",
         "Whitchurch (2023)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1108/978-1-80382-701-820231082",
       "identity_keys": [
         "Whitchurch, 2023"
       ],
@@ -239708,7 +239910,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md"
       ],
-      "title": ""
+      "title": "Preface"
     },
     "White & Casto, 1985": {
       "aliases": [
@@ -249170,7 +249372,7 @@
         "Zsár et al., 2024",
         "Zsár et al. (2024)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.6084/m9.figshare.26519527.v1",
       "identity_keys": [
         "Zsár et al., 2024"
       ],
@@ -249179,7 +249381,22 @@
         "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md",
         "wiki/facts/eu/European Competence Framework for Research Managers.md"
       ],
-      "title": ""
+      "title": "RM ROADMAP survey - WP1 results"
+    },
+    "Zsár et al., 2025": {
+      "aliases": [
+        "Zsár et al., 2025",
+        "Zsár et al. (2025)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Zsár et al., 2025"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md"
+      ],
+      "title": "RM Roadmap Survey: Results of the RM Roadmap Survey"
     },
     "Zuber-Skerritt, 1996a": {
       "aliases": [
