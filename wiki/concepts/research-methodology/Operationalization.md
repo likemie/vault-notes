@@ -280,3 +280,4 @@ updated: 2026-11-21
 > - [[Argument_Larsen_2019_EducSci|Larsen (2019)]] — 批评将[[Student-Teacher Relationship|师生关系]]与漫长教化过程还原为[[Effect Size|效应量]]（$d$）的操作化指标体系，阐明可[[Commensuration|通约化]]操作对教育本真体验的遮蔽。（pp. 2–3）
 > - [[Argument_Kuortti_2025_JEdPolicy|Kuortti (2025)]] — 示范后结构主义政策分析中巴奇 WPR 框架的本土操作化规程，通过 6 大核心设问将抽象的问题表征转化为质性分析操作链条。
 > - [[Argument_Ertl_2006_ORE|Ertl (2006)]] — 揭示德国废除传统教学大纲后，因缺乏配套的转化机制导致一线教师陷入胜任力操作化真空，被迫重归对商业教科书编写质量的高度依附。
+> - [[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff and Oliveira (2026)]]：示范依据胜任力活动可观察原则将三套抽象[[Knowledge Management|知识管理]]框架操作化为 29 项高校科研管理日常工作指标并映射胜任力标准。

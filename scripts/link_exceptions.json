@@ -2026,5 +2026,11 @@
       "sentence": "代表学者 / 文献",
       "target": "wiki/concepts/research-methodology/Document.md"
     }
+  ],
+  "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md": [
+    {
+      "sentence": "**张力** 现有知识管理胜任力模型主要源于企业或非欧洲场景，未贴合高校科研支持情境；而科研管理文献与 RM Comp 虽高频涉及边界跨越与成果转化，却长期缺少知识管理概念框架的统整，造成实践重心与制度表述相互错位。",
+      "target": "wiki/concepts/research-methodology/Document.md"
+    }
   ]
 }

@@ -75,7 +75,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-27
-updated: 2026-11-19
+updated: 2026-12-03
 ---
 
 ---
@@ -224,7 +224,7 @@ updated: 2026-11-19
 > | 研究 | 样本与情境 | 研究设计 | 核心指标或[[Variable\|变量]] | 关键实证发现与制度证据 | 解释边界 |
 > |---|---|---|---|---|---|
 > | [[Argument_Boccanfuso_Hall_2025_OrgStrategy\|Boccanfuso and Hall (2025b)]] | 全美高水平[[Research Universities\|研究型大学]]创业组织转型样本（2020–2025） | 多案例比较与组织战略文本分析 | 文化适应程度、[[Technology Transfer Office\|TTO]] 激励兼容机制、跨学科中心配比 | 证实设立概念验证中心与引入[[Entrepreneur in Residence\|驻校企业家]]的高校，其教师参与产业研发意愿与衍生企业成立数提升超 40% | 侧重于美国顶尖研究型大学内部组织微观机制 |
-> | [[Argument_Gilison_Wilson_2025_UniversityStartups\|Gilison and Wilson (2025)]] | 全美 12 所顶尖大学衍生初创企业追踪样本（[[Technology Readiness Level\|TRL]] 3–5 阶段） | 纵向[[Process Tracing\|过程追踪]]与企业生存分析 | PoC 基金规模、导师辅导频次、[[Valley of Death\|死亡之谷]]存活率 | 获得 1–10 万美元非稀释性 PoC 资助并配对 [[Education Innovation and Research\|EIR]] 导师的衍生企业，其后续轮次外部风投融通率提升近 3 倍 | 依赖自陈辅导记录与高选择性早期样本 |
+> | [[Argument_Gilison_Wilson_2025_UniversityStartups\|Gilison and Wilson (2025)]] | 全美 12 所顶尖大学衍生初创企业追踪样本（[[Technology Readiness Level\|TRL]] 3–5 阶段） | 纵向[[Process Tracing\|过程追踪]]与企业生存分析 | PoC 基金规模、导师辅导频次、[[Valley of Death\|死亡之谷]]存活率 | 获得 1–10 万美元非稀释性 PoC 资助并配对 EIR 导师的衍生企业，其后续轮次外部风投融通率提升近 3 倍 | 依赖自陈辅导记录与高选择性早期样本 |
 
 ---
 
@@ -232,22 +232,22 @@ updated: 2026-11-19
 >
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
-> | [[University-Industry Collaboration]] | Concept | 创业型大学开展外部互动与技术商业化的微观行动网络。 |
-> | [[Triple Helix]] | Theory | 创业型大学在大学—产业—政府三元协同治理框架中的制度化形态。 |
-> | [[Academic Capitalism]] | Theory | 解释创业型大学在高等教育市场化背景下追求外生资源与竞争优势的政治经济学理论。 |
-> | [[Proof of Concept Programs]] | Concept | 创业型大学为早期科研成果跨越[[Valley of Death\|死亡之谷]]提供的核心转化工具。 |
-> | [[Mission-Oriented Innovation Policy]] | Concept | 驱动创业型大学从传统专利创收向重大社会挑战活体实验室转型的宏观政策[[Paradigm\|范式]]。 |
-> | [[Public Value]] | Concept | 第三代使命导向创业型大学所追求的根本价值取向。 |
-> | [[Steering at a Distance]] | Concept | 欧洲高教改革中取代极端自由市场企业家型大学方案的现代间接调控范式。 |
-> | [[Walter J. M. Kickert]] | Person | 记录并理论剖析荷兰高教改革否决极端自由市场企业化大学提案的公共行政学者。 |
-> | [[Research Universities]] | Concept | 创业型大学赖以进行组织重构与职能扩展的基础大学母体。 |
-> | [[Horizon Europe Missions]] | Fact (Policy) | 欧洲创业型大学深度参与跨学科使命攻坚与活体实验室建设的旗舰政策平台。 |
+> | [[Research Universities]] | 概念 | 创业型大学赖以进行组织重构与职能扩展的基础大学母体。 |
+> | [[University-Industry Collaboration]] | 概念 | 创业型大学开展外部互动与技术商业化的微观行动网络。 |
+> | [[Proof of Concept Programs]] | 概念 | 创业型大学为早期科研成果跨越[[Valley of Death\|死亡之谷]]提供的核心转化工具。 |
+> | [[Mission-Oriented Innovation Policy]] | 概念 | 驱动创业型大学从传统专利创收向重大社会挑战活体实验室转型的宏观政策[[Paradigm\|范式]]。 |
+> | [[Public Value]] | 概念 | 第三代使命导向创业型大学所追求的根本价值取向。 |
+> | [[Steering at a Distance]] | 概念 | 欧洲高教改革中取代极端自由市场企业家型大学方案的现代间接调控范式。 |
+> | [[Triple Helix]] | 理论 | 创业型大学在大学、产业与政府三元协同治理框架中的制度化形态。 |
+> | [[Academic Capitalism]] | 理论 | 解释创业型大学在高等教育市场化背景下追求外生资源与竞争优势的政治经济学理论。 |
+> | [[Walter J. M. Kickert]] | 人物 | 记录并理论剖析荷兰高教改革否决极端自由市场企业化大学提案的公共行政学者。 |
+> | [[Horizon Europe Missions]] | 事实 | 欧洲创业型大学深度参与跨学科使命攻坚与活体实验室建设的旗舰政策平台。 |
 
 ---
 
-> [!evidence-grid] 相关研究索引
-> - [[Argument_Boccanfuso_Hall_2025_OrgStrategy|Boccanfuso and Hall (2025b)]] — 系统论述创业型大学文化调适、组织重构与激励机制的代表性实证[[Document|文献]]。
-> - [[Argument_Gilison_Wilson_2025_UniversityStartups|Gilison and Wilson (2025)]] — 详尽剖析[[University Spin-Out|大学衍生企业]]跨越早期转化鸿沟过程中概念验证基金与[[Entrepreneur in Residence|驻校企业家]]（[[Education Innovation and Research|EIR]]）[[Mentorship|导师制]]的实操文献。
-> - [[Argument_Kickert_1995_Governance|Kickert (1995)]] — 记录 20 世纪 80 年代荷兰高教改革在面对财政紧缩时明确否决极端自由市场“企业家型大学”方案，转而探索维系公共任务与“间接[[Steering at a Distance|远距离操纵]]”体制的经典比较行政研究。
-> - [[Argument_Schulze-Cleven_2017_HE|Schulze-Cleven et al. (2017)]] — 深入剖析创业型大学与[[Academic Capitalism|学术资本主义]]在符号权力与排名指标盲区上的经典文献。
-> - [[Argument_Mazzucato_2018_ICC|Mazzucato (2018)]] — 探讨高校在使命导向政策与跨界共创网络中向应对全球社会挑战之活体实验室演进的理论性文献。
+> [!evidence-grid-a|notitle] 相关研究索引
+> - [[Argument_Boccanfuso_Hall_2025_OrgStrategy|Boccanfuso and Hall (2025b)]]：系统论述创业型大学文化调适、组织重构与激励机制的代表性实证研究。
+> - [[Argument_Gilison_Wilson_2025_UniversityStartups|Gilison and Wilson (2025)]]：剖析[[University Spin-Out|大学衍生企业]]跨越早期转化鸿沟过程中概念验证基金与[[Entrepreneur in Residence|驻校企业家]]（EIR）[[Mentorship|导师制]]的实操机制。
+> - [[Argument_Kickert_1995_Governance|Kickert (1995)]]：记录 20 世纪 80 年代荷兰高教改革否决极端自由市场企业家型大学方案并探索公共任务与间接[[Steering at a Distance|远距离操纵]]的比较研究。
+> - [[Argument_Schulze-Cleven_2017_HE|Schulze-Cleven et al. (2017)]]：剖析创业型大学与[[Academic Capitalism|学术资本主义]]在符号权力与排名指标盲区上的批判研究。
+> - [[Argument_Mazzucato_2018_ICC|Mazzucato (2018)]]：探讨高校在使命导向政策与跨界共创网络中向应对全球社会挑战之活体实验室演进的理论研究。
