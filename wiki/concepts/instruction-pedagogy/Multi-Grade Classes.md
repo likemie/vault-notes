@@ -56,9 +56,9 @@ updated: 2026-12-02
 
 > [!concept-proposition] 命题一｜复式班级在现有汇总研究中的微弱效应反映的是形式化实施现状，有别于其内在教学潜能
 > **实态与潜能的落差** 探讨为何跨年级教学在大型[[Meta-analysis|元分析]]汇总中接近零效应，以及这一统计结果在决策推导上的方法论边界。
->
-> > [!claim] [[Hilbert Meyer|Meyer, H.]]
-> > **退化为分部教学导致高潜能机制缺席** 细读《[[Visible Learning|可见的学习]]》关于复式班级低效应的底层研究可见，绝大多数标称采用复式教学的教师在课堂中并未真正实施跨年级[[Blended Learning|混合学习]]，实质上仍在开展按年级切割的分部教学（jahrgangsbezogener Abteilungsunterricht）。然而，其他实证维度显示出一系列在复式班级中具备优越落地条件的强效教学因素，包括小组学习、反馈文化建设以及[[Peer-Supported Learning|同伴互助]]体系，这些因素在被统计的样本课堂中显然并未得到充分实现。从既成现状无法逻辑推导出全部潜能；低效应数据只能警示单纯在制度形式上引入复式编班不会自动产生增值，而不能作为放弃探索复式教学潜能的依据。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, pp. 123–124)]]
+
+> [!claim] [[Hilbert Meyer|Meyer, H.]]
+> **退化为分部教学导致高潜能机制缺席** 细读《[[Visible Learning|可见的学习]]》在相对狭窄的数据基础上得出的复式班级低效应结论可见，绝大多数标称采用复式教学的教师在课堂中并未真正实施跨年级[[Blended Learning|混合学习]]，实质上仍在开展按年级切割的分部教学（jahrgangsbezogener Abteilungsunterricht），迈耶亦将其归入教学表层组织特征的末位。然而，其他实证维度显示出一系列在真正混龄的复式班级中比单一年级班级更具落地条件的强效教学因素，包括小组学习、[[Feedback|反馈]]文化建设以及学生助学系统（Helfersysteme，参见[[Peer-Supported Learning|同伴互助学习]]），这些要素在既有研究样本课堂中明显未获充分实现。从既成现状（Ist-Stand）无从逻辑推导出全部教学潜能（Potenzial）；低效应数据重在警示单靠制度形式引入复式编班尚不足以自动产生增值，有待配套上述深层支持条件以兑现其教育潜力。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, pp. 123–125)]]
 
 ---
 

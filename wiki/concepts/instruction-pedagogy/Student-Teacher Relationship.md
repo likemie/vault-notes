@@ -100,7 +100,7 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-05-06'
-updated: 2026-11-26
+updated: 2026-12-02
 ---
 
 > [!def] Student-Teacher Relationship
@@ -204,6 +204,7 @@ updated: 2026-11-26
 
 > [!critique|notitle] 外部批评
 > - **评价[[Paradigm|范式]]对教育交往本体的降维** [[Argument_Rømer_2018_EPT|Rømer (2018)]] 从[[Didaktik|欧陆教学论]]与教化传统出发，批判可见学习将师生关系降维为提升[[Effect Size|效应量]]的输入工具；在[[Pure Evaluation|纯粹评价]]逻辑下，教师退化为依据学生反馈调控自身效果的技术员，学生则被格式化为自我监控的操作员，致使师生间作为文化世代传承与主体间相遇的实质伦理纽带被技术指标全面消解。[[Argument_Rømer_2018_EPT|(Rømer, 2018, pp. 3–4, 6–8)]]
+> - **高推理深层结构定位与教学论理论澄清的缺失** [[Hilbert Meyer|希尔伯特·迈耶]]（Hilbert Meyer）将积极的师生关系（促学氛围）归入《[[Visible Learning|可见的学习]]》高推理教学深层结构特征（Tiefenstruktur-Merkmale），肯定学生作为教师“自信合作伙伴”在认知激活课堂中的支撑作用；但迈耶同时指出，单凭教学效应分析无从建构完整的教学理论体系，《可见的学习》虽在数据层面记录了师生关系的高相关性，却明显欠缺关于师生关系（Lehrer-Schüler-Verhältnis）本身的理论澄清，这一空白尚须借助[[Didaktik|一般教学论]]予以系统填补。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, pp. 126, 128)]]
 
 ---
 
@@ -265,6 +266,7 @@ updated: 2026-11-26
 > | [[Strong Classroom Cohesion]] | 概念 | 由同伴交流与合作学习促成、并与师生关系协同支撑积极课堂风气的群体指标。 |
 > | [[Confucian Learning Tradition]] | 理论 | 将师生关系确立为求知维度核心独立支柱的东亚学习传统。 |
 > | [[Critical Realism]] | 理论 | 批判师生关系被[[Positivism\|实证主义]]量化降维与工具化指标改造的理论资源。 |
+> | [[Hilbert Meyer]] | 人物 | 将积极师生关系归入教学深层结构特征，同时指出效应分析缺乏师生关系的理论澄清（[[Argument_Meyer_2014_InterpretingData\|Meyer, 2014]]）。 |
 
 ---
 
@@ -282,4 +284,5 @@ updated: 2026-11-26
 > - [[Argument_Terhart_2014_HolyGrail|Terhart (2014)]] — 论述积极融洽的师生关系构成优秀教师与[[Active Learning|主动学习]]者共同劳作的基础，教学本质上是对行动效果的持续反思与学习过程。
 > - [[Argument_VonOlberg_2014_GeneralDidactics|von Olberg (2014)]] — 剖析哈蒂要求教师在师生关系层面让学习过程可见的“双重目光”，指出其“使命”“可见性”“共同旅程”等隐喻属于超越分析科学的规范性预设（pp. 53, 57）。
 > - [[Argument_Kremers_2014_CooperativeLearning|Kremers (2014)]] — 论证互信的师生关系是[[Cooperative Learning|合作学习]]营造安全环境并发挥成效的先决因果前提（pp. 85–86）。
+> - [[Argument_Meyer_2014_InterpretingData|Meyer (2014, pp. 126, 128)]] — 将积极师生关系归入促学深层结构特征，同时揭示效应分析对师生关系理论澄清的欠缺。
 

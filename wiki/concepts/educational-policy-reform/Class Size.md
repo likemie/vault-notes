@@ -150,7 +150,7 @@ updated: 2026-12-02
 > [!feature|notitle] 核心要素
 > - **测量方式与口径精细度** 评估班级人数是基于宏观注册名册、平均日常出勤，还是[[Classroom Observation|课堂观察]]当天的实际分性别在场人数。[[Argument_WorldBank_2019_Teach|(World Bank Group, 2019, pp. 16–17)]]
 > - **微观课堂教与学生态** 人数变化如何重塑教师注意力分配、[[Individualised Instruction|个别化指导]]、任务在轨率及课堂纪律压力。[[Argument_ONeill_2012_NZJES|(O'Neill, 2012, pp. 157–158)]]
-> - **师资教学[[Paradigm|范式]]调适** 班级规模是教学行为展开的制度载体，其成效取决于教师能否从标准化全班讲授转向差[[Alienation|异化]]与个别化诊断。[[Argument_Nielsen_2021_NordPsych|(Nielsen & Klitmøller, 2021a, pp. 5–7)]]
+> - **师资教学[[Paradigm|范式]]调适** 班级规模是教学行为展开的制度载体，其成效取决于教师能否从标准化全班讲授转向差异化与个别化诊断。[[Argument_Nielsen_2021_NordPsych|(Nielsen & Klitmøller, 2021a, pp. 5–7)]]
 > - **证据外推与物质约束边界** 实验室或局部优质实验（如 STAR 项目）结论在师资紧缺或极端大班额（60–100人）环境中的有效性限度。[[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, pp. 108–109)]]
 
 > [!logic-map]- 要素关系与微观课堂交互回路
@@ -214,7 +214,7 @@ updated: 2026-12-02
 > **成本效益与政策替代方案** 探讨即便小班具有统计显著正效应，在相同财政约束下是否应优先选择更具成本效益与补偿效能的教学支持策略。
 
 > [!claim] [[Olaf Köller|Köller, O.]]
-> **表层结构改革的边际产出断裂与资源错配** 奥拉夫·克勒结合二阶元分析与冯·萨尔登（von Saldern, 2006）汇集 96 项研究（超 50 万名学生）的实证证据指出，班级规模缩减效应量仅为  = 0.21$；即便将班额从 25 人剧减至 15 人，实际学业增益也仅介于  = 0.10 \sim 0.20$ 之间，与所需耗费的庞大财政预算严重不成比例。依据过程-结果教学范式（Seidel & Shavelson, 2007），缩班仅改变了外部容易观察记录的表层结构，未能自发驱动课堂内部的认知激活与个别化反馈。若不改变深层教学互动机制，单纯削减班额无法带来实质性的教育质量改善。[[Argument_Koller_2014_WhatWorks|(Köller, 2014, pp. 28–29)]]
+> **表层结构改革的边际产出断裂与资源错配** 奥拉夫·克勒结合二阶元分析与冯·萨尔登（von Saldern, 2006）汇集 96 项研究（超 50 万名学生）的实证证据指出，班级规模缩减效应量仅为 $d = 0.21$；即便将班额从 25 人剧减至 15 人，实际学业增益也仅介于 $d = 0.10 \sim 0.20$ 之间，与所需耗费的庞大财政预算严重不成比例。依据过程-结果教学范式（Seidel & Shavelson, 2007），缩班仅改变了外部容易观察记录的表层结构，未能自发驱动课堂内部的认知激活与个别化反馈。若不改变深层教学互动机制，单纯削减班额无法带来实质性的教育质量改善。[[Argument_Koller_2014_WhatWorks|(Köller, 2014, pp. 28–29)]]
 
 > [!claim] [[Argument_Pellegrini_2021_ECNUROE|Pellegrini and Vivanet (2021)]]
 > **缩班政策的高成本与低边际产出** 法国教育部在弱势地区一、二年级推行班额从 24 人减至 12 人的大规模改革（[[French Class Size Reduction]]），Campbell 协作网元分析显示其阅读效应微弱而数学效应未达统计显著。佩莱格里尼与维瓦内特论断：缩减班额属于财政耗费极高而边际产出相对温和的政策，同等预算若投入高针对性成人个别化辅导或教师循证[[Feedback|教学反馈]]，往往能产生更为强劲的学业补偿效果。[[Argument_Pellegrini_2021_ECNUROE|(Pellegrini & Vivanet, 2021, pp. 27–28)]]
@@ -232,6 +232,9 @@ updated: 2026-12-02
 
 > [!claim] [[Argument_Garcia_Garrido_2009_SpainEU|García Garrido (2009)]]
 > **宏观课程体系对物理指标的制约** [[José Luis García Garrido|加西亚·加里多]]在西班牙的宏观分析表明，即便公立学校班级规模和生师比全面优于[[EU|欧盟]]均值，但在均质不分流课程导致学生大面积厌学与纪律溃退的情境下，优渥的物理班额指标依然无法对冲体制平庸与 33% 的学业失败率，表明班额指标受制于宏观课程治理。[[Argument_Garcia_Garrido_2009_SpainEU|(García Garrido, 2009, pp. 331–332)]]
+
+> [!claim] [[Hilbert Meyer|Meyer, H.]]
+> **大班惯性压抑小班潜能与“实然—潜能”论证边界** [[Hilbert Meyer|希尔伯特·迈耶]]（Hilbert Meyer）转述[[John Hattie|约翰·哈蒂]]（John Hattie）2013 年 4 月 17 日在奥尔登堡大学演讲的现场回应指出，即便将班级人数从 25 人缩减至 15 人，既有统计也未显现显著的学业提升，原因在于数十年习惯于大班授课的教师未能利用小班化带来的教学空间；哈蒂甚至援引研究证实，教师在小班课堂中的讲授时长反而多于大班课堂。迈耶强调，《[[Visible Learning|可见的学习]]》中的班级规模数据记录的是既成实然现状（Ist-Stand），尚须区分教学措施的潜在效能（Potenzial），据此推导出缩班无意义的论断属于典型的论证短接，混淆了现状描述与规范潜能。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, p. 123)]]
 
 ---
 
@@ -266,7 +269,7 @@ updated: 2026-12-02
 > |---|---|---|---|
 > | **方法控制调节** | 班级规模与学业成就呈稳定负相关，实验控制越充分则小班优势越陡峭 | 大规模元分析设计、测量模型校准 | Glass and Smith (1978); [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch17\|Cohen et al. (2011)]] |
 > | **成本效益约束** | 单纯缩班财政成本极其昂贵，边际效益常逊色于定向个别辅导与教师反馈方案 | 教育公共财政决策、干预方案横向比选 | [[Argument_Pellegrini_2021_ECNUROE\|Pellegrini and Vivanet (2021)]] |
-> | **生态系统交互** | 班级规模无法作为独立分析单元，小班红利严格取决于教学范式转型与系统变量协同 | 教师专业发展、课堂教学革新、课程治理 | Berger (1982); Murnane and Levy (1996); [[Argument_Snook_2009_NZJES\|Snook et al. (2009)]]; [[Argument_Nielsen_2021_NordPsych\|Nielsen and Klitmøller (2021a)]]; [[Argument_Garcia_Garrido_2009_SpainEU\|García Garrido (2009)]] |
+> | **生态系统交互** | 班级规模无法作为独立分析单元，小班红利严格取决于教学范式转型与系统变量协同 | 教师专业发展、课堂教学革新、课程治理 | Berger (1982); Murnane and Levy (1996); [[Argument_Snook_2009_NZJES\|Snook et al. (2009)]]; [[Argument_Meyer_2014_InterpretingData\|Meyer (2014)]]; [[Argument_Nielsen_2021_NordPsych\|Nielsen and Klitmøller (2021a)]]; [[Argument_Garcia_Garrido_2009_SpainEU\|García Garrido (2009)]] |
 > | **财政紧缩护盾** | 班级规模无效论被政治建构为实证护盾，掩盖 16 倍词频偏差并服务于财政紧缩与阶级盲技术控制 | 批判性教育政策分析、新自由主义紧缩批判 | [[Argument_Johnson_2023_CritEduc\|Johnson and Janzen (2023)]]; [[Argument_Snook_2009_NZJES\|Snook et al. (2009)]]; [[Argument_Nielsen_2021_NordPsych\|Nielsen and Klitmøller (2021a)]]; [[Argument_Golovchin_2019_ESC\|Golovchin (2019)]] |
 
 ---
@@ -279,12 +282,13 @@ updated: 2026-12-02
 > - **2001–2002 年 — 新西兰 [[Picking Up the Pace|PACE 项目]]实证突破** 奥克兰南区处境不利小学将班额自 28 人降至 15 人，赋能教师组建 3 人微型阅读辅导组，录得常规模范两倍以上的学业增益，确立小班与针对性教学法协同的红利（Phillips et al., 2001; [[Argument_Snook_2009_NZJES|Snook et al., 2009, p. 95]]）。
 > - **2003–2004 年 — 全球南方极端班额与物质约束视野** 安德森-莱维特（Anderson-Levitt, 2003, 2004）跨国对比几内亚与欧美课堂，确立大班额与教材匮乏作为吸收外部先进教学法物质屏障的“双重视野”（Double Vision）。
 > - **2009 年 — 新西兰部长征用[[John Hattie|哈蒂]]数据风波** 新西兰教育部长安妮·托利（Anne Tolley）在广播电视与政策辩论中征用哈蒂《[[Visible Learning|可见的学习]]》数据（$d=0.21$），公开宣称“缩小班额毫无用处”以抗拒设定班额上限并强推教师[[Performance Pay|绩效工资]]，引发学界关于剥离教学机制将量化元分析政治武器化的剧烈反弹（[[Argument_Snook_2009_NZJES|Snook et al., 2009, pp. 93–94]]）。
+> - **2013–2014 年 — 奥尔登堡演讲机制澄清与“实然—潜能”辨析** [[John Hattie|哈蒂]]在 2013 年奥尔登堡演讲中以“大班惯性教师在小班反而讲得更多”解释缩班低效应表象；[[Hilbert Meyer|希尔伯特·迈耶]]（[[Argument_Meyer_2014_InterpretingData|Meyer, 2014, p. 123]]）据此强调现有数据只记录教学现状（Ist-Stand），不能据此否定小班潜在效能。
 > - **2018–2019 年 — 教师效能函数中的班额控制与微观测量突破** [[World Bank|世界银行]]发布 Teach 工具（[[Argument_WorldBank_2019_Teach|World Bank Group, 2019]]；Molina et al., 2018），在跨国大样本计量模型中将班级规模作为关键控制协[[Variable|变量]]，证实即便在控制班级规模后，微观教学实践仍显著贡献 0.08–0.12 SD 的学业增益；同时揭示 60–100 人超大班额对低推论快照测量的代表性挑战。
 > - **2021 年 — 阶级盲思维与孤立因果归因的系统解构** 尼尔森与克利特默勒（[[Argument_Nielsen_2021_NordPsych|Nielsen & Klitmøller, 2021a]]）重访可见学习数据，重申伯格多变量交互原则，批判哈蒂将班级规模孤立为单一线性变量、主观清洗社会阶层[[Interaction Effect|调节效应]]并建立[[Socioeconomic Status|阶级盲教学思维]]的[[Positivism|实证主义]]局限。
 
 ---
 
-> [!debates] 学术争议
+> [!debates|notitle] 学术争议
 >
 > > [!axis] 平均[[Effect Size|效应量]]基准 vs 弱势群体关键情境收益
 > > 争论聚焦于证据解读者如何界定有效性阈值、隐性成本与外推适用边界，超越了“人数是否越少越好”的简单二元假定。
@@ -502,6 +506,7 @@ updated: 2026-12-02
 > | [[Kathryn Anderson-Levitt]] | 人物 | 理论阐发：跨国民族志学者，揭示几内亚巨型班额与教材匮乏对西方儿童中心教学范式的刚性阻隔。 |
 > | [[José Luis García Garrido]] | 人物 | 制度批判：揭露西班牙优越的班级规模与生师比指标与 33% 义务教育失败率脱节的制度性平庸。 |
 > | [[Pierre-Jérôme Bergeron]] | 人物 | 方法学批判：针对哈蒂班额元分析实施数理对偶审计，揭示比较基准颠倒导致的性质判定矛盾。 |
+> | [[Hilbert Meyer]] | 人物 | 转述哈蒂奥尔登堡演讲中“大班惯性”解释，厘清班级规模现状值与教学潜能的边界（[[Argument_Meyer_2014_InterpretingData\|Meyer, 2014]]）。 |
 
 ---
 

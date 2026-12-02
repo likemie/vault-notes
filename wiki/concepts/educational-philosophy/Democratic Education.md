@@ -33,7 +33,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-07-26
-updated: 2026-11-26
+updated: 2026-12-02
 ---
 
 > [!def] Democratic Education
@@ -100,6 +100,9 @@ updated: 2026-11-26
 > > - **[[John Dewey\|杜威]]（沟通改良路径）** 主张通过扩大共同体内部的平等沟通和弹性制度调整实现社会经验的持续改进，但未直接承诺指向推翻压迫结构的政治实践（[[Argument_Darwish_2009_Queens|Darwish, 2009, pp. 41–43]]）。
 > > - **[[Paulo Freire\|弗莱雷]]（解放[[Praxis|实践]]路径）** 在[[Critical Pedagogy|批判教育学]]立场下主张，在阶级与制度压迫场域中，教育必须作为提问式政治行动，赋权受压迫者打破[[Culture of Silence|沉默文化]]并主动改造现实（p. 43）。
 
+> [!critique|notitle] 外部批评
+> - **量化效应综合对民主教育的边缘化** [[Hilbert Meyer|希尔伯特·迈耶]]（Hilbert Meyer）在审视《[[Visible Learning|可见的学习]]》方法论局限时指出，既有元分析样本高度集中于认知学业进步，情感与社会性学习遭到边缘化，针对“民主学习”（Demokratie-Lernen）等核心议题几乎难以检索到系统实证证据。迈耶进一步论证，任何试图单纯依据教学效应统计拼搭完整教学论的构想均会受挫，《可见的学习》因缺乏一般教学论与学科教学论框架而留下民主教育（Demokratieerziehung）的阐释空白，须依托[[Wolfgang Klafki|克拉夫基]]教学分析与教育重构模型等[[Didaktik|一般教学论]]传统予以规范性补全。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, pp. 121, 128)]]
+
 > [!warning|limits] 适用局限
 > 课堂合作机制向民主素养的转化依赖明确的小组规范、教师引导与长期训练周期，缺乏结构支撑的自由分组可能演变为话语垄断或排斥少数派；此外，沟通协商取向在高度不平等的社会结构中难以独立消解校外压迫根源。
 
@@ -115,11 +118,14 @@ updated: 2026-11-26
 > | [[Professional Learning Community]] | 概念 | 教师团队协作与民主治理使学校整体发展为民主专业学习共同体。 |
 > | [[Praxis]] | 概念 | [[Paulo Freire\|弗莱雷]]以反思与改造现实的解放实践补充杜威的沟通改良路径。 |
 > | [[Critical Pedagogy]] | 概念 | 追问结构性权力压迫与民主教育解放潜能的批判教育理论阵营。 |
+> | [[Didaktik]] | 概念 | 迈耶主张借一般教学论传统补全量化教学效应综合在民主教育上的规范缺口（[[Argument_Meyer_2014_InterpretingData\|Meyer, 2014]]）。 |
 > | [[John Dewey]] | 人物 | 提出“民主即联合生活与协同沟通经验模式”的核心哲学家。 |
 > | [[Paulo Freire]] | 人物 | 围绕解放实践与打破沉默文化批判反思民主教育条件的教育家。 |
+> | [[Hilbert Meyer]] | 人物 | 批评《可见的学习》因偏重认知成果与缺少一般教学论支撑而遗漏民主教育议题（[[Argument_Meyer_2014_InterpretingData\|Meyer, 2014]]）。 |
 
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Darwish_2009_Queens\|Darwish (2009)]] — 剖析杜威“民主即联合生活与协同沟通经验”的三项核心要素，并比较其沟通改良取向与弗莱雷解放实践之间的哲学张力（pp. 41–43）。
 > - [[Argument_Kremers_2014_CooperativeLearning\|Kremers (2014)]] — 论证[[Cooperative Learning|合作学习]]通过小组沟通、宽容异见与妥协体验推进民主教育，并借助教师协作带动学校建成民主专业学习共同体（p. 81）。
+> - [[Argument_Meyer_2014_InterpretingData|Meyer (2014, pp. 121, 128)]] — 指出偏重认知产出的量化综合边缘化民主学习，论证民主教育规范缺口须依托[[Didaktik|一般教学论]]补齐。

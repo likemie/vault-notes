@@ -1983,6 +1983,14 @@
     {
       "sentence": "约翰·哈蒂虽呈现价值中立的实证主义姿态，实则是凭借实证数据支撑规范诉求的实用主义改革教育学者，其短板在于仅简略勾勒了教育理论上层建构。",
       "target": "wiki/concepts/educational-philosophy/Pragmatic Paradigm.md"
+    },
+    {
+      "sentence": "结合哈蒂 2013 年奥尔登堡演讲现场回应与哈蒂文献细读，剖析性别差异、班级规模与复式班级三例，证明低效应量源自潜能未激活与操作走样（pp.",
+      "target": "wiki/concepts/research-methodology/Document.md"
+    },
+    {
+      "sentence": "**低值表象与课堂实态** 在数据基础本就较薄的背景下，复式教学仅测得 $d = 0.04$；细读哈蒂讨论可见，底层研究中绝大多数表面采取复式编班的教师并未真正组织跨年级混合学习，实质上仍在同一教室内各自开展按年级切分的分部教学（jahrgangsbezogener Abteilungsunterricht）。",
+      "target": "wiki/concepts/instruction-pedagogy/Blended Learning.md"
     }
   ],
   "wiki/concepts/instruction-pedagogy/Three Basic Forms of Instruction.md": [
@@ -1994,6 +2002,18 @@
   "wiki/concepts/instruction-pedagogy/Peer-Supported Learning.md": [
     {
       "sentence": "**用途** 用于指导差异化课堂小组合作、课代表与小先生制度设计，并作为反思学校组织气候、评估新公共管理（NPM）绩效工资政策副作用的批判透镜。",
+      "target": "wiki/concepts/educational-philosophy/Alienation.md"
+    }
+  ],
+  "wiki/concepts/educational-policy-reform/Class Size.md": [
+    {
+      "sentence": "**师资教学范式调适** 班级规模是教学行为展开的制度载体，其成效取决于教师能否从标准化全班讲授转向差异化与个别化诊断。",
+      "target": "wiki/concepts/educational-philosophy/Alienation.md"
+    }
+  ],
+  "wiki/concepts/competency-and-assessment/Academic Achievement.md": [
+    {
+      "sentence": "**学业分化中的认识信念与认知方式根源** 探讨学生长期学业成绩的优劣分化以及群体间性别差异背后的心理机制，阐明能力可塑性观与认知方式如何驱动差异化学习产出。",
       "target": "wiki/concepts/educational-philosophy/Alienation.md"
     }
   ]

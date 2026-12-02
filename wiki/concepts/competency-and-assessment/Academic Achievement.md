@@ -10,7 +10,7 @@ aliases:
 summary: "衡量学生在特定学习阶段、特定学科或特定学术任务中知识、技能与高阶思维掌握程度的多维结果指标。在教育心理学中通常通过课程加权总评成绩（Official Academic Achievement, OAA）、预估总评成绩（Estimated Overall Academic Achievement, EOAA）、标准化测试及良构与劣构任务表现进行操作化测度。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 194
+related_count: 193
 related_level: 19
 related_stars: "💎💎💎💎💎💎⭐"
 related_color: "#ddd6fe"
@@ -40,7 +40,6 @@ related_concepts:
   - "[[Epistemology]]"
   - "[[Simplicity of Knowledge]]"
   - "[[Ways of Knowing]]"
-  - "[[Alienation]]"
   - "[[Learned Helplessness]]"
   - "[[Theoretical Validity]]"
   - "[[Measurement Alignment]]"
@@ -222,7 +221,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-08-15
-updated: 2026-11-26
+updated: 2026-12-02
 ---
 
 ---
@@ -303,7 +302,7 @@ updated: 2026-11-26
 ---
 
 > [!concept-proposition] 命题二｜学生学业成就的水平梯度与性别优势深植于能力可塑性观与反思性认识方式
-> **学业分化中的认识信念与[[Ways of Knowing|认知方式]]根源** 探讨学生长期学业成绩的优劣分化以及群体间性别差异背后的心理机制，阐明能力可塑性观与认知方式如何驱动差[[Alienation|异化]]学习产出。
+> **学业分化中的认识信念与[[Ways of Knowing|认知方式]]根源** 探讨学生长期学业成绩的优劣分化以及群体间性别差异背后的心理机制，阐明能力可塑性观与认知方式如何驱动差异化学习产出。
 
 > [!claim] [[Argument_Lodewyk_2007_EducPsych|Lodewyk (2007)]]; [[Argument_Greene_2010_JEP|Greene et al. (2010)]]
 > **高低学业阶梯中的信念断层与恶性循环** 学生长期学业成绩的优劣分化与能力可塑性信念及知识复杂性认识紧密相关。学业优异学生普遍持有成长型能力信念与复杂知识网络观，倾向于将学习视为主动建构与概念整合的过程，从而在面对挑战时保持坚韧的自我调节；相反，学业落后群体普遍深信学习能力天生固定且知识仅为被动记忆的碎片，遇到学业困难时极易产生[[Learned Helplessness|习得性无助]]；此外，特定学科的持续失败经验会反向强化教条主义认识，促使学生滑向初级认识论阶段。[[Argument_Lodewyk_2007_EducPsych|(Lodewyk, 2007, pp. 318–320)]]; [[Argument_Greene_2010_JEP|(Greene et al., 2010)]]
@@ -471,6 +470,7 @@ updated: 2026-11-26
 > - **均质综合制的形式平等修辞与学业成就平庸化陷阱** 政策制定者常宣称推迟普职分流、统一步调的义务教育大纲能够保障教育公平与全员学业达标；然而比较教育实证反思表明，忽视禀赋差异的机械均质化极易诱发均值下移与两极恶化：既无法阻止大量学生陷入学业失败与学业抗拒，又以牺牲卓越生培养为代价，导致学业成就分布整体滑向系统性平庸。[[Argument_Garcia_Garrido_2009_SpainEU|(García Garrido, 2009, pp. 330–332)]]
 > - **测度可量化偏倚与非认知育人维度的系统性排除** 循证综合为了追求大样本统整，倾向于将学业成就操作化为便于量化测验的技术指标。然而，这种窄化以牺牲道德判断、公民参与、人际合作以及发散[[Creativity|创造力]]等关键育人目标为代价。片面追逐纸笔测验分数的提升容易诱发高强度的机械应试刷题，对学生的探索热情与长远创造潜质产生附带损害。[[Argument_Snook_2009_NZJES|(Snook et al., 2009, pp. 95–96, 149)]]
 > - **学科产出测度对四维能力目标的覆盖盲区** [[Argument_Kremers_2014_CooperativeLearning|Kremers (2014)]] 指出，以[[John Hattie|哈蒂]]《[[Visible Learning|可见的学习]]》（Hattie, 2013, p. 36）为代表的二阶汇总将研究重心置于认知学业成果（Leistungs-Outcomes），虽能显性捕捉[[Cooperative Learning|合作学习]]培养的学科能力，却只能顺带触及社会能力、沟通能力与方法能力三维，因而在仅看学业成绩统计时容易低估合作学习的整体育人效力（pp. 78–79, 81–82）。
+> - **认知学习进步偏倚对情感、社会与民主学习的排挤** [[Hilbert Meyer|希尔伯特·迈耶]]（[[Argument_Meyer_2014_InterpretingData|Meyer, 2014, pp. 121–124]]）指出，面对定量研究者对数字的固着，《[[Visible Learning|可见的学习]]》绝大多数底层研究只测查了认知层面的学习进步（kognitive Lernfortschritte），致使情感学习、社会性学习与民主学习等核心育人议题遭到边缘化；迈耶同时结合[[Class Size|班级规模]]与[[Multi-Grade Classes|复式班级]]案例阐明，抽离课堂情境的学业成效均值仅反映既成实态（Ist-Stand），无从据此推导未获激活的教学潜能。
 > - **[[Dependent Variable|因变量]]操作化断裂与循环自指牢笼** 罗默（[[Argument_Rømer_2018_EPT|Rømer, 2018]]）揭示宏观元分析综合中核心因[[Variable|变量]]学业成就的双重效度危机：其一，理论上的高阶建构性认知与实证测量的表层纸笔测验严重断裂，使学业成就退化为狭隘标准化测验的代名词；其二，元分析将大量本身属于学业成就构成要素的变量混同为[[Independent Variable|自变量]]，导致因变量与自变量形成循环互证，在经验上构筑起脱离具身学校实践的[[Research Cage|封闭研究牢笼]]。[[Argument_Rømer_2018_EPT|(Rømer, 2018, pp. 5–6)]]
 > - **二阶证据库指标混杂与学业成就标签错位危机** 卡尔门达尔等学者（[[Argument_Kalmendal_2025_PsyArXiv|Kalmendal et al., 2025]]）对宏观证据库开展[[Preregistration|预注册]][[Metascience|元科学]]质量审计发现，大量被归入促进学业成就的影响因素，在初级研究中实质测量的仅是非学业产出（如态度、满意度、教师感知）、非对比设计或缺乏干预对照，导致学业成就标签发生严重概念错位与泛化污染。[[Argument_Kalmendal_2025_PsyArXiv|(Kalmendal et al., 2025, p. 14)]]
 > - **学业成就归因的技术主义简化与政策合谋** [[Gerald Grace|杰拉尔德·格雷斯]]（[[Argument_Grace_2010_NZJES|Grace, 2010, p. 91]]）指出，将学业成就差异全然简化为校内教学变量的技术主义倾向，迎合了政策制定者的政治便利。抽离家庭[[Cultural Capital|文化资本]]、阶级结构与经济贫困等校外社会变量，会制造出单凭校内教学干预即可消除学业不平等的虚假错觉，使学业成就归因成为回避社会贫困与经济不平等根源性改革的合法化掩护。
@@ -586,6 +586,7 @@ updated: 2026-11-26
 > | [[PISA]] | 事实 | 衡量国家宏观学业成就的国际大规模评估项目，常被政治化转译为危机修辞。 |
 > | [[National Pupil Database]] | 事实 | 英格兰官方学业档案数据库，为因果干预评估提供低损耗客观基准。 |
 > | [[John Hattie]] | 人物 | 提出学业成就方差分解模型与可见学习二阶综合体系的学者。 |
+> | [[Hilbert Meyer]] | 人物 | 批评《可见的学习》因偏重认知学习进步测度而边缘化情感、社会与民主学习（[[Argument_Meyer_2014_InterpretingData\|Meyer, 2014]]）。 |
 
 ---
 
@@ -623,3 +624,4 @@ updated: 2026-11-26
 > - [[Argument_Zheng_2023_ShanghaiSanlian_Ch04|郑雅君 (2023)]] — 第四章实证剖析精英大学中学分绩点向初赛准入底线的退化，揭示目标掌控者对学业成就的边际精力管理与社会性投入协同机制。
 > - [[Argument_Deng_2016_CE|Deng and Gopinathan (2016)]] — 结合新加坡课堂编码与[[Multiple Regression|多元回归]]分析，揭示以直接讲授与应试操练为主干的混合教学规程对 PISA 与 TIMSS 等国际测评学业成绩具有最强预测效力，打破将高分归因于纯建构主义探究的政策借用迷思。
 > - [[Argument_Kremers_2014_CooperativeLearning|Kremers (2014)]] — 辨析《可见的学习》聚焦认知学业产出的测度边界，指出学科成绩统计无法完整反映合作学习的社会、沟通与方法三维育人成效（pp. 78–79, 81–82）。
+> - [[Argument_Meyer_2014_InterpretingData|Meyer (2014, pp. 121–124)]] — 批评《可见的学习》过度聚焦认知学习进步并边缘化情感、社会与民主学习，区分学业成效实态值与潜在教学空间。

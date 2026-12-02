@@ -76,7 +76,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-22
-updated: 2026-11-27
+updated: 2026-12-02
 ---
 
 > [!def] Classroom Management
@@ -204,6 +204,12 @@ updated: 2026-11-27
 > >
 > > - **低资源大班现实** 在低收入国家动辄 50 至 90 人的超大班额（如莫桑比克、巴基斯坦乡村公立学校）中，教师难以实施个性化私下重定向，极易滑向集体体罚与声嘶力竭的机械管制。[[Argument_WorldBank_2019_Teach\|(World Bank Group, 2019)]]
 > > - **行为锚定规程适应** Teach 工具的实地应用表明，即使在大班额情境下，通过建立可视化常规与表扬正面行为，依然能显著改善课堂文化，降低惩罚依赖。
+>
+> > [!axis] 深层教学质量基准维度 vs 表层课堂组织特征
+> > 争论持续一致的课堂管理（konsequente Klassenführung）在教学论分类体系中究竟属于深层结构要素，还是偏外显的表层组织特征。
+> >
+> > - **深层基准维度定位（COACTIV; [[Argument_Koller_2014_WhatWorks|Köller, 2014]]）** 将课堂管理与认知激活、建设性支持并列为保障深层学习的三大基本教学质量维度。
+> > - **表层特征重分类提醒（[[Argument_Meyer_2014_InterpretingData|Meyer, 2014, pp. 124–125]]）** [[Hilbert Meyer|希尔伯特·迈耶]]在重排《[[Visible Learning|可见的学习]]》150 项变量时，将“贯通一致的班级管理”（konsequente Klassenführung）归入“成功教学的表层特征”（Oberflächen-Merkmale），指出其属于少数取得较高实证效应的表层组织因子，同时也坦言表层与深层归类在边界处尚具一定交叉性。
 
 > [!warning|limits] 适用局限
 > - **必要非[[Necessary and Sufficient Conditions|充分条件]]** 优良的课堂管理是高品质教学的必要前提，但仅有良好的秩序并不能保证[[Higher-Order Thinking Skills|高阶思维]]与[[Surface and Deep Learning|深层学习]]的自发发生；若缺乏优质的教学解析与认知挑战，课堂极易沦为形式化空转。
@@ -261,6 +267,7 @@ updated: 2026-11-27
 > | [[Teach Classroom Observation Tool]] | 工具 | 评估工具，大规模[[Classroom Observation\|课堂观察]]中在任务时间快照与积极行为预期评定的全球标准工具 |
 > | [[Olaf Köller]] | 人物 | 德语区[[Empirische Unterrichtsforschung\|实证教学研究]]学者，系统论证有效班级管理作为三大基准维度对在任务时间的保障 |
 > | [[Robert Marzano]] | 人物 | 提出高主导性与高合作性兼备的课堂管理特征，揭示有效小组组织与早期干预机制 |
+> | [[Hilbert Meyer]] | 人物 | 重排《可见的学习》变量时将贯通一致的班级管理归入教学表层特征（[[Argument_Meyer_2014_InterpretingData\|Meyer, 2014, pp. 124–125]]）。 |
 
 ---
 
@@ -271,4 +278,5 @@ updated: 2026-11-27
 > - [[Argument_Kalmendal_2025_PsyArXiv|Kalmendal et al. (2025)]] — 专家德尔菲评审确立课堂管理为现实相关度最高的前 3 项核心教学实践之一（$M=4.75$），为破除超级证据库外围不可控因素干扰、聚焦微观课堂干预提供实证判据。
 > - [[Argument_Koller_2014_WhatWorks|Köller (2014)]] — 结合德语区实证教育研究与[[John Hattie|哈蒂]]数据，阐明有效班级管理是教学三大基准维度之一，能显著提升在任务时间并减少干扰（$d=0.52$）。
 > - [[Argument_Kremers_2014_CooperativeLearning|Kremers (2014)]] — 以高主导性与高合作性及早期行为干预剖析课堂管理，阐明其对[[Cooperative Learning|合作学习]]“个体—同伴—小组”运作的前置保障（pp. 85–87）。
+> - [[Argument_Meyer_2014_InterpretingData|Meyer (2014, pp. 124–125)]] — 重审《可见的学习》表层与深层变量分类，将贯通一致的班级管理归为高效应表层特征并讨论分类边界。
 
