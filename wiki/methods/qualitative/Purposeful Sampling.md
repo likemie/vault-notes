@@ -73,7 +73,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-06-01
-updated: 2026-11-19
+updated: 2026-12-03
 ---
 
 ---
@@ -193,3 +193,4 @@ updated: 2026-11-19
 > - [[Argument_Cai_Gao_Liu_2025_HE|Cai et al. (2025)]] — 结合档案分析与目的性抽样，从[[Guangdong-Hong Kong-Macau Greater Bay Area|粤港澳大湾区]]高校中锁定 30 位跨部门关键学者开展深入访谈。
 > - [[Argument_Zheng_2023_ShanghaiSanlian|郑雅君 (2023)]] — 采用目的性抽样结合追踪设计，分阶段选取 62 名不同阶层背景的名校大学生探究[[Cultural Capital|文化资本]]与生涯决策。
 > - [[Argument_Lim_2015_CurricInq|Lim and Apple (2015)]] — 采用最大变异目的性抽样（Purposeful Maximal Sampling），对比选取一所主流公立邻里中学与一所顶尖独立精英高中，探究思维课程形态的阶层再生产机制。
+> - [[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff and Oliveira (2026)]] — 阶段一目的性选取三套互补知识管理胜任力框架提炼 29 项高校活动指标（p. 11），阶段二结合目的与[[Snowball Sampling|滚雪球抽样]]经科研管理协会招募 119 名从业者（p. 13）。

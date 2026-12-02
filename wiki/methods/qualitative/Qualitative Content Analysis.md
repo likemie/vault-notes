@@ -87,7 +87,7 @@ updated: 2026-12-03
 > [!citation-card] Mayring 论质性内容分析的规则性与情境性
 > 质性内容分析将自身定义为对传播脉络中的书面材料进行方法学控制的经验分析方法。它保留了内容分析中由规则主导的逐步分析程序，使分析过程具备高度透明度与互为主体复验性，同时坚决避免草率的数字化量化，始终将文本锚定于社会生成情境之中。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch30|(Cohen et al., 2011, p. 563)]]
 >
-> *Qualitative content analysis defines itself as an approach of empirical, methodological controlled analysis of texts within their context of communication, following content analytical rules and [[Skills Toward Employment and Productivity|step]] by step models, without rash quantification. (Mayring, 2000, 2004)*
+> *Qualitative content analysis defines itself as an approach of empirical, methodological controlled analysis of texts within their context of communication, following content analytical rules and step by step models, without rash quantification. (Mayring, 2000, 2004)*
 
 ---
 
@@ -162,4 +162,4 @@ updated: 2026-12-03
 > - [[Argument_Hippach-Schneider_Rieder_2022_RCIE|Hippach-Schneider and Rieder (2022, p. 626)]] — 运用 Mayring 归纳总结性质性内容分析法处理德瑞两国 16 场职教专家访谈逐字稿，提取数字化转型中行动者诉求与利益博弈范畴。
 > - [[Argument_Luo_2026_IFDCK|Luo (2026)]] — 运用 Mayring 质性内容分析法对 2015 至 2024 年间德国联邦对华政策文本、资助指南与智库报告系统编码，重构“[[China Competence|中国能力]]”从合作建构向[[De-risking|去风险]]安全治理的动态演化。
 > - [[Argument_Santos_Silova_2026_Discourse|Santos and Silova (2026)]] — 运用 Mayring (2014) 质性内容分析法处理 23 位[[Transnational Education|跨国教育]]专家访谈文本与国际组织政策公文，解构全球学习危机话语的权力逻辑。
-> - [[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff and Oliveira (2026)]]：阶段一归纳三套知识管理胜任力框架为 29 项高校活动指标，阶段三依 Mayring (2022) 将 20 项高分能力映射编码为[[European Competence Framework for Research Managers|欧洲科研管理者胜任力框架]]的显性、隐性与缺失表征。
+> - [[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff and Oliveira (2026)]] — 阶段一归纳三套知识管理胜任力框架为 29 项高校活动指标，阶段三依 Mayring (2022) 将 20 项高分能力映射编码为[[European Competence Framework for Research Managers|欧洲科研管理者胜任力框架]]的显性、隐性与缺失表征。

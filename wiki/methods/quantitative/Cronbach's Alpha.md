@@ -20,6 +20,7 @@ cssclasses:
   - method-manual
 tags:
   - method/quantitative
+  - method/statistical
   - statistics/psychometrics
   - measurement/reliability
   - scale-development/validation
@@ -55,7 +56,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-08-29
-updated: 2026-10-29
+updated: 2026-12-03
 ---
 
 ---
@@ -110,7 +111,11 @@ updated: 2026-10-29
 >
 > **数学直觉** 当题项之间完全没有协变关系（$\sigma_{ij} = 0$）时，总方差等于各题方差之和，括号内为 $1 - 1 = 0$，$\alpha = 0$；当题项间高度正相关时，协方差使得总方差 $\sigma_X^2 \gg \sum \sigma_i^2$，分式接近 0，$\alpha \to 1$。
 >
-> **结果怎么读** $\alpha \in [0, 1]$。$\alpha < .60$ 不可接受；$.70 \le \alpha < .80$ 可接受；$.80 \le \alpha < .90$ 良好；$\alpha \ge .90$ 卓越。[[Argument_Kazanci_Tinmaz_Sezgin_2023_SO\|(Kazancı Tınmaz & Sezgin, 2023, p. 11)]]
+> > [!formula-reading] 结果解读与注意事项
+> > | 类型 | 要点 | 说明 |
+> > |---|---|---|
+> > | 读法 | 系数阈值区间 | $\alpha \in [0, 1]$：$.60$ 以下不可接受，$.70\text{–}.80$ 可接受，$.80\text{–}.90$ 良好，$.90$ 以上卓越。[[Argument_Kazanci_Tinmaz_Sezgin_2023_SO\|(Kazancı Tınmaz & Sezgin, 2023, p. 11)]] |
+> > | 注意 | 单维与冗余上限 | 高 $\alpha$ 不能证明量表呈单维结构，且 $\alpha > .95$ 常提示题项语义高度冗余。 |
 
 > [!formula-step] 公式步骤二　标准化克隆巴赫 $\alpha$ 公式（Standardized Alpha / Spearman-Brown 形式）
 > $$\alpha_{\text{standardized}} = \frac{k \bar{r}}{1 + (k - 1) \bar{r}}$$
@@ -121,7 +126,13 @@ updated: 2026-10-29
 > - $\bar{r}$：题项间相关矩阵非对角线元素的算术平均值。
 > - $k$：题项数量。
 >
-> **注意事项** 该公式揭示了 $\alpha$ 的**题项数量依赖性** 即使题间平均相关 $\bar{r}$ 较低，只要不断增加题项数 $k$，$\alpha$ 也会机械膨胀。因此不可盲目追求高 $\alpha$ 而增加冗余题项。
+> **数学直觉** 随着题项平均相关 $\bar{r}$ 或题项数量 $k$ 增大，分子增长快于分母中 $(k-1)\bar{r}$ 项后的常数值 $1$，整体比值单调趋近于 $1$。
+>
+> > [!formula-reading] 结果解读与注意事项
+> > | 类型 | 要点 | 说明 |
+> > |---|---|---|
+> > | 读法 | 题间均相关含义 | 在各题项方差相等或经标准化后，$\bar{r}$ 越高则同质性越高，$\alpha_{\text{standardized}}$ 越接近 $1$。 |
+> > | 注意 | 题数机械膨胀 | 即使 $\bar{r}$ 较低，只要不断增加题项数 $k$ 即可拉高 $\alpha$，不可为追求高 $\alpha$ 堆砌冗余题项。 |
 
 ---
 
@@ -149,6 +160,13 @@ updated: 2026-10-29
 >   ```
 > - **SPSS**
 >   `Analyze -> Scale -> Reliability Analysis`，Model 选择 `Alpha`，在 `Statistics` 中勾选 `Scale if item deleted`。
+
+---
+
+> [!method-fit] 适用判断
+> - **适合使用** 适合评估采用[[Likert Scale|李克特量表]]、[[Semantic Differential|语义差异量表]]或连续计分的单维多题项分量表的[[Internal Consistency|内部一致性]][[Reliability|信度]]。[[Argument_Creswell_2022_SAGE|(Creswell & Creswell, 2022, pp. 310–312)]]
+> - **谨慎使用** 当各题项因子载荷存在明显差异、或分量表题项较少（如少于 3 题）与较多（如超过 20 题）时需谨慎解读，宜并列报告 McDonald's $\omega$ 或平均题间相关。
+> - **不适合使用** 不适合未经因子结构检验的多维混合总分（多维构念加总后计算总体 $\alpha$ 无明确含义），亦不适合形成性指标（Formative Indicators）或仅含单一题项的测量。
 
 ---
 

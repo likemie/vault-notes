@@ -15,7 +15,7 @@ method_related_color: "#dcfce7"
 cssclasses:
   - method-manual
 tags:
-  - method/measurement
+  - method/statistical
   - quantitative-research
   - reliability
 related_concepts:
@@ -50,7 +50,7 @@ related_theories:
   - "[[Classical Test Theory]]"
 status: draft
 created: 2026-05-31
-updated: 2026-11-11
+updated: 2026-12-03
 ---
 
 ---
@@ -64,8 +64,8 @@ updated: 2026-11-11
 > - **[[Unit of Analysis|分析单位]]** 测验题项、量表维度与受试者单次反应得分。
 > - **输出形式** 半分相关系数、Spearman-Brown 校正系数与 Cronbach's $\alpha$ 估计值。
 
-> [!citation-card] 关键定义
-> 对于多项目工具来说，最重要的信度形式是工具的内部一致性——即工具上各组条目以相同方式运作的程度。[[Argument_Creswell_2022_SAGE|(Creswell & Creswell, 2022, Ch. 8)]]
+> [!citation-card] Creswell 与 Creswell（2022）论内部一致性的首要地位
+> 对于多项目工具来说，最重要的信度形式是工具的内部一致性，即工具上各组条目以相同方式运作的程度。[[Argument_Creswell_2022_SAGE|(Creswell & Creswell, 2022, Ch. 8)]]
 >
 > *The most important form of reliability for multi-item instruments is the instrument's internal consistency—the degree to which sets of items on an instrument behave in the same way.*
 
@@ -110,7 +110,11 @@ updated: 2026-11-11
 >
 > **数学直觉** 测验信度随测验长度增加而提高，公式逆向弥补将项目折半造成的信度人为衰减。
 >
-> **结果怎么读** 数值介于 0 到 1 之间，越接近 1 表明两半题项测量的内容越趋于一致。
+> > [!formula-reading] 结果解读与注意事项
+> > | 类型 | 要点 | 说明 |
+> > |---|---|---|
+> > | 读法 | 数值区间 $[0, 1]$ | 越接近 1 表明对等折半后的两部分题项测量同一构念越一致。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch10\|Cohen et al. (2011, p. 202)]] |
+> > | 注意 | 折半划分依赖性 | 不同奇偶或前后折半方式会改变 $r$ 值，进而影响全量表推算结果。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch10\|Cohen et al. (2011, p. 202)]] |
 
 > [!formula-step] 公式步骤　[[Cronbach's Alpha]] 内部一致性系数
 > $$\alpha = \frac{k}{k - 1} \left(1 - \frac{\sum_{i=1}^k \sigma^2_i}{\sigma^2_{\text{total}}}\right)$$
@@ -124,10 +128,13 @@ updated: 2026-11-11
 >
 > **数学直觉** 当题项高度协同测量同一特质时，协方差推高总分方差，使单项方差和占比缩减，$\alpha$ 逼近 1。数学上等效于所有可能折半方式下 Spearman-Brown 校正值的均值。
 >
-> **结果怎么读**
-> - $\alpha \ge 0.90$：极高一致性，但需排查题项表述高度雷同带来的内容冗余。
-> - $0.70 \le \alpha < 0.90$：处于最佳区间，题项同质且保有独特信息增量。
-> - $\alpha < 0.70$：内部一致性偏低，需审查题项质量或是否存在多维度混杂。
+> > [!formula-reading] 结果解读与注意事项
+> > | 类型 | 要点 | 说明 |
+> > |---|---|---|
+> > | 读法 | $\alpha \ge 0.90$ 高一致 | 一致性极高，需排查题项表述高度雷同导致的语义冗余。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch10\|Cohen et al. (2011, pp. 202–204)]] |
+> > | 读法 | $0.70 \le \alpha < 0.90$ | 处于常用理想区间，题项兼具同质性与独立信息贡献。[[Argument_Creswell_2022_SAGE\|Creswell & Creswell (2022, Ch. 8)]] |
+> > | 读法 | $\alpha < 0.70$ 偏低 | 内部一致性不足，需审查劣质题项或量表是否存在多维混杂。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch10\|Cohen et al. (2011, pp. 202–204)]] |
+> > | 注意 | $\tau$ 等值与题数膨胀 | 假定各题项因子载荷相等，且题项数 $k$ 增多会自动推高 $\alpha$。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch10\|Cohen et al. (2011, pp. 202–204)]] |
 
 > [!software-impl] 软件实现
 > - **数据处理** 确认反向计分题已正确转换，排查缺失值与极端异常反应。

@@ -2071,6 +2071,10 @@
     {
       "sentence": "知识管理不应仅被看作科研管理者需要额外掌握的一项胜任力，而更应成为理解这一职业诸多核心活动的概念透镜；从这一视角出发，科研管理本身即可被视为一种嵌入复杂科研生态的组织知识协调形式，科研管理者在其中连接人员、项目、机构结构与利益相关者网络，同时促进组织学习与知识整合。",
       "target": "wiki/theories/instruction-pedagogy/Knowledge Integration.md"
+    },
+    {
+      "sentence": "采用标准化计算机辅助网络调查（Computer Assisted Web Interviewing, CAWI），部署于 SoSci Survey 平台（Leiner, 2025）；正式施测前邀请目标群体成员进行前测预试（Braunecker, 2023, pp.",
+      "target": "wiki/methods/quantitative/Pre-test and Post-test.md"
     }
   ],
   "wiki/concepts/instruction-pedagogy/Feedback.md": [
@@ -2083,6 +2087,12 @@
     {
       "sentence": "核验 AI 生成文献与证据的真实性",
       "target": "wiki/concepts/research-methodology/Document.md"
+    }
+  ],
+  "wiki/methods/qualitative/Qualitative Content Analysis.md": [
+    {
+      "sentence": "*Qualitative content analysis defines itself as an approach of empirical, methodological controlled analysis of texts within their context of communication, following content analytical rules and step by step models, without rash quantification.",
+      "target": "wiki/facts/global/Skills Toward Employment and Productivity.md"
     }
   ]
 }

@@ -101,7 +101,7 @@ related_instruments: []
 confidence: high
 status: active
 created: 2026-06-14
-updated: 2026-11-10
+updated: 2026-12-03
 ---
 
 ---
@@ -137,7 +137,7 @@ updated: 2026-11-10
 
 > [!dev-timeline] 发展演进
 > - **1985–1990 年 — 方法论倡议兴起** 管理学、社会学与评估学者开始系统撰写混合方法论著，回应[[Paradigm Wars|范式战争]]（Bryman, 1988; Greene et al., 1989）。
-> - **2003 年 — 领域奠基巨著出版** *Handbook of Mixed Methods in the Social and Behavior Sciences* 正式出版，确立规范体系。
+> - **2003 年 — 领域标志性手册出版** *Handbook of Mixed Methods in the Social and Behavior Sciences* 正式出版，确立规范体系。
 > - **2007 年 — 专业学会与会刊创立** 专业国际权威学术期刊 *Journal of Mixed Methods Research*（JMMR）创刊。
 > - **2014 年 — 国际研究组织成立** [[Mixed Methods International Research Association|混合方法国际研究协会]]（MMIRA）成立，建立全球学术共同体网络。
 > - **2020 年 — 报告标准法定化** 美国心理学会（APA）《出版手册》第七版正式确立混合方法研究报告标准（JARS-Mixed）。
@@ -222,7 +222,7 @@ updated: 2026-11-10
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Mo_2026_BNSFC|莫申江等 (2026)]] — 综合运用探索性序列混合方法设计，将 14 位[[Early-Career Researchers|青年学者]]半结构化深度访谈与全国 4,569 份大样本问卷调查深度整合，实证揭示基础研究青年人才面临的六重两难抉择与[[Original Innovation Capability|原始创新突破]]机制。（pp. 18–20）
 > - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01|Cohen et al. (2011, Ch. 1, p. 28)]] — 论述混合方法的实用主义范式与设计类型；数据收集时序见 [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch07|Ch. 7]]，虚拟世界研究的应用见 [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch19|Ch. 19]]。
-> - [[Argument_Creswell_2022_SAGE|Creswell and Creswell (2022)]] — 奠定混合方法与多方法的核心区分，规范聚敛式、解释序列与探索序列三大核心设计及联合展示规程。（p. 232）
+> - [[Argument_Creswell_2022_SAGE|Creswell and Creswell (2022)]] — 确立混合方法与多方法的核心区分，规范聚敛式、解释序列与探索序列三大核心设计及联合展示规程。（p. 232）
 > - [[Argument_Brady_2023_EPR|Brady et al. (2023)]] — 追踪教育心理学期刊中混合方法的使用占比（6%）及其包含实践建议的高比例特征（60%）。（pp. 6–7）
 > - [[Argument_Boccanfuso_Hall_2025_OrgStrategy|Boccanfuso and Hall (2025b)]] — 综合运用理论框架建构、65 所大学[[Website Content Analysis|网站内容分析]]与问卷调查三步混合设计，透视大学[[University-Industry Collaboration|产学参与]]模式。（p. 55）
 > - [[Argument_Teng_2025_CE|Teng and Wang (2025)]] — 采用解释性混合设计，先通过问卷回归识别[[Peidu|陪读]]社会分层梯度，再依托深度访谈阐释微观运作机制。（p. 305）
@@ -230,3 +230,4 @@ updated: 2026-11-10
 > - [[Argument_Metli_2022_IJEdReform|Metli and Akış (2022)]] — 结合问卷调查与[[Focus Group|焦点小组]]访谈，质性阐释[[Concurrency of Learning|并发学习]]认知挑战，量化统计印证定性发现。（p. 222）
 > - [[Argument_Bergeron_2015_TeachingTOK|Bergeron and Rogers (2015)]] — 采用解释性序列设计，结合大规模问卷与焦点[[Group Interview|小组访谈]]评估 TOK 课程实施影响。（p. 10）
 > - [[Argument_Barrenechea_2023_JEC|Barrenechea et al. (2023)]] — [[Systematic Review|系统综述]]纳入融合量化成效评估与实地田野追踪的混合方法研究设计，为阐明教育系统提质机制提供综合证据（p. 5）。
+> - [[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff and Oliveira (2026)]] — 采用探索性序列混合方法设计，将三套知识管理胜任力框架内容分析、119 名科研管理者问卷与 RM Comp 对照映射相整合（pp. 10–13）。

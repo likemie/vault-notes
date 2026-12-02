@@ -17,14 +17,6 @@
       ],
       "title": ""
     },
-    "A.N., 1992": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/methods/quantitative/Likert Scale.md"
-      ],
-      "title": ""
-    },
     "AAC & U, 2016": {
       "doi": "",
       "isbn": "",
@@ -24299,7 +24291,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/concepts/research-methodology/Self-report Bias.md"
+        "wiki/concepts/research-methodology/Self-report Bias.md",
+        "wiki/methods/quantitative/Internet-based Survey.md"
       ],
       "title": ""
     },
@@ -52428,8 +52421,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16.md",
-        "wiki/methods/quantitative/Internet-Based Experiments.md",
-        "wiki/methods/quantitative/Internet-based Survey.md"
+        "wiki/methods/quantitative/Internet-Based Experiments.md"
       ],
       "title": ""
     },
@@ -75566,7 +75558,6 @@
         "wiki/concepts/research-methodology/Hypothesis.md",
         "wiki/concepts/research-methodology/Type I and Type II Errors.md",
         "wiki/concepts/research-methodology/Visual Data.md",
-        "wiki/methods/quantitative/Likert Scale.md",
         "wiki/methods/quantitative/Parametric and Non-parametric Tests.md",
         "wiki/theories/educational-philosophy/Postmodernism.md"
       ],
@@ -105298,8 +105289,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch20.md",
-        "wiki/methods/quantitative/Likert Scale.md"
+        "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch20.md"
       ],
       "title": ""
     },
@@ -105326,8 +105316,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch20.md",
-        "wiki/methods/quantitative/Likert Scale.md"
+        "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch20.md"
       ],
       "title": ""
     },
@@ -109604,14 +109593,6 @@
       ],
       "title": ""
     },
-    "Smith & Leigh, 1997": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/methods/quantitative/Internet-based Survey.md"
-      ],
-      "title": ""
-    },
     "Smith et al., 2000": {
       "doi": "",
       "isbn": "",
@@ -113327,7 +113308,8 @@
       "doi": "https://doi.org/10.1017/S1049023X24000281",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md"
+        "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md",
+        "wiki/methods/qualitative/Snowball Sampling.md"
       ],
       "title": "Purposeful sampling: advantages and pitfalls"
     },
@@ -124239,7 +124221,6 @@
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch20.md",
         "wiki/concepts/research-methodology/Order Effects.md",
-        "wiki/methods/quantitative/Likert Scale.md",
         "wiki/methods/quantitative/Rating Scale.md"
       ],
       "title": ""
@@ -126629,14 +126610,6 @@
       ],
       "title": ""
     },
-    "Witmer et al., 1999": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/methods/quantitative/Internet-based Survey.md"
-      ],
-      "title": ""
-    },
     "Witt et al., 2004": {
       "doi": "",
       "isbn": "",
@@ -126673,14 +126646,6 @@
       "seen_in": [
         "wiki/concepts/educational-leadership-administration/Neo-Taylorism.md",
         "wiki/concepts/instruction-pedagogy/Feedback.md"
-      ],
-      "title": ""
-    },
-    "Witte et al., 1999": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/methods/quantitative/Internet-based Survey.md"
       ],
       "title": ""
     },

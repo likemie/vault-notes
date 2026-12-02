@@ -70,7 +70,7 @@ related_facts:
 confidence: medium
 status: draft
 created: 2026-06-22
-updated: 2026-11-19
+updated: 2026-12-03
 ---
 
 ---
@@ -162,3 +162,4 @@ updated: 2026-11-19
 > - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch08|Cohen, Manion & Morrison (2011, Ch. 8)]] — 系统阐述滚雪球抽样、受访者驱动抽样与声誉滚雪球的技术规程及其系统偏差；[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch09|Ch. 9]] 讨论运用非正式网络化策略绕过守门人行政屏蔽以进入敏感现场。
 > - [[Argument_Grek_2024_EERJ|Grek and Russell (2024)]] — 在欧洲高等教育质保政策网络中逐层招募 [[European Association for Quality Assurance in Higher Education|ENQA]]、[[European Quality Assurance Register for Higher Education|EQAR]]、[[European Commission|欧盟委员会]]及[[OECD|经合组织]]的高级决策官员，揭示跨国官僚协同机制。
 > - [[Argument_Santos_Silova_2026_Discourse|Santos and Silova (2026)]] — 依托芬兰外交部初始候选名单在知情同意下开展滚雪球抽样，招募 23 位曾在三大国际组织任职的芬兰教育专家。
+> - [[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff and Oliveira (2026)]] — 在缺乏统一[[Sampling Frame|抽样框]]的条件下（Stratton, 2024, p. 121），经欧洲科研管理协会、各国协会及领英平台开展五周滚雪球招募，收集 119 份有效问卷（p. 13）。

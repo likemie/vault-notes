@@ -5,8 +5,6 @@
     "14.1 Adelman et al., 1980": "14.1 Adelman et al., 1980",
     "14.2 Nisbet & Watt (1984)": "14.2 Nisbet & Watt, 1984",
     "14.2 Nisbet & Watt, 1984": "14.2 Nisbet & Watt, 1984",
-    "A.N. (1992)": "A.N., 1992",
-    "A.N., 1992": "A.N., 1992",
     "AAC & U (2016)": "AAC & U, 2016",
     "AAC & U, 2016": "AAC & U, 2016",
     "AACU (2002)": "AACU, 2002",
@@ -25030,8 +25028,6 @@
     "Smith & Hantula, 2007": "Smith & Hantula, 2007",
     "Smith & Heshusius (1986)": "Smith & Heshusius, 1986",
     "Smith & Heshusius, 1986": "Smith & Heshusius, 1986",
-    "Smith & Leigh (1997)": "Smith & Leigh, 1997",
-    "Smith & Leigh, 1997": "Smith & Leigh, 1997",
     "Smith (1968)": "Smith, 1968",
     "Smith (1970)": "Smith, 1970",
     "Smith (1975)": "Smith, 1975",
@@ -28930,8 +28926,6 @@
     "Wissenschaftsrat, 2004": "Wissenschaftsrat, 2004",
     "Witkin (1974)": "Witkin, 1974",
     "Witkin, 1974": "Witkin, 1974",
-    "Witmer et al. (1999)": "Witmer et al., 1999",
-    "Witmer et al., 1999": "Witmer et al., 1999",
     "Witt (1993)": "Witt, 1993",
     "Witt (2004)": "Witt, 2004",
     "Witt et al. (2004a)": "Witt et al., 2004a",
@@ -28941,8 +28935,6 @@
     "Witt et al., 2004b": "Witt et al., 2004b",
     "Witt, 1993": "Witt, 1993",
     "Witt, 2004": "Witt, 2004",
-    "Witte et al. (1999)": "Witte et al., 1999",
-    "Witte et al., 1999": "Witte et al., 1999",
     "Wittgenstein (1974)": "Wittgenstein, 1974",
     "Wittgenstein, 1974": "Wittgenstein, 1974",
     "Wittwer & Renkl (2010)": "Wittwer & Renkl, 2010",
@@ -30893,21 +30885,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch14.md"
-      ],
-      "title": ""
-    },
-    "A.N., 1992": {
-      "aliases": [
-        "A.N., 1992",
-        "A.N. (1992)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "A.N., 1992"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/methods/quantitative/Likert Scale.md"
       ],
       "title": ""
     },
@@ -71633,7 +71610,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/concepts/research-methodology/Self-report Bias.md"
+        "wiki/concepts/research-methodology/Self-report Bias.md",
+        "wiki/methods/quantitative/Internet-based Survey.md"
       ],
       "title": ""
     },
@@ -118781,8 +118759,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16.md",
-        "wiki/methods/quantitative/Internet-Based Experiments.md",
-        "wiki/methods/quantitative/Internet-based Survey.md"
+        "wiki/methods/quantitative/Internet-Based Experiments.md"
       ],
       "title": ""
     },
@@ -157251,7 +157228,6 @@
         "wiki/concepts/research-methodology/Hypothesis.md",
         "wiki/concepts/research-methodology/Type I and Type II Errors.md",
         "wiki/concepts/research-methodology/Visual Data.md",
-        "wiki/methods/quantitative/Likert Scale.md",
         "wiki/methods/quantitative/Parametric and Non-parametric Tests.md",
         "wiki/theories/educational-philosophy/Postmodernism.md"
       ],
@@ -207154,8 +207130,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch20.md",
-        "wiki/methods/quantitative/Likert Scale.md"
+        "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch20.md"
       ],
       "title": ""
     },
@@ -207203,8 +207178,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch20.md",
-        "wiki/methods/quantitative/Likert Scale.md"
+        "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch20.md"
       ],
       "title": ""
     },
@@ -214297,21 +214271,6 @@
       ],
       "title": ""
     },
-    "Smith & Leigh, 1997": {
-      "aliases": [
-        "Smith & Leigh, 1997",
-        "Smith & Leigh (1997)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Smith & Leigh, 1997"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/methods/quantitative/Internet-based Survey.md"
-      ],
-      "title": ""
-    },
     "Smith et al., 2000": {
       "aliases": [
         "Smith et al., 2000",
@@ -220515,7 +220474,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md"
+        "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md",
+        "wiki/methods/qualitative/Snowball Sampling.md"
       ],
       "title": "Purposeful sampling: advantages and pitfalls"
     },
@@ -238561,7 +238521,6 @@
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch20.md",
         "wiki/concepts/research-methodology/Order Effects.md",
-        "wiki/methods/quantitative/Likert Scale.md",
         "wiki/methods/quantitative/Rating Scale.md"
       ],
       "title": ""
@@ -242521,21 +242480,6 @@
       ],
       "title": ""
     },
-    "Witmer et al., 1999": {
-      "aliases": [
-        "Witmer et al., 1999",
-        "Witmer et al. (1999)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Witmer et al., 1999"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/methods/quantitative/Internet-based Survey.md"
-      ],
-      "title": ""
-    },
     "Witt et al., 2004a": {
       "aliases": [
         "Witt et al., 2004a",
@@ -242594,21 +242538,6 @@
       "seen_in": [
         "wiki/concepts/educational-leadership-administration/Neo-Taylorism.md",
         "wiki/concepts/instruction-pedagogy/Feedback.md"
-      ],
-      "title": ""
-    },
-    "Witte et al., 1999": {
-      "aliases": [
-        "Witte et al., 1999",
-        "Witte et al. (1999)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Witte et al., 1999"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/methods/quantitative/Internet-based Survey.md"
       ],
       "title": ""
     },
