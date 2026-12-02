@@ -97,10 +97,10 @@ updated: 2026-12-03
 ---
 
 > [!thought-timeline] 思想发展
-> - **1990 年代初中期 — 学习型经济与知识微观机制奠基期** 批判传统新古典增长模型将知识视为外生公共品的假设，论证信息通信技术虽然极大加速了知识编码（[[Codification]]），但有效应用编码信息必须依赖高度本地化的默会技能。
+> - **1990 年代初中期 — 学习型经济与知识微观机制形成期** 批判传统新古典增长模型将知识视为外生公共品的假设，论证信息通信技术虽然极大加速了知识编码（[[Codification]]），但有效应用编码信息必须依赖高度本地化的默会技能。
 >   - **代表著作** 《[[Knowledge-Based Economy|知识经济]]中的就业与增长》（*Employment and Growth in the Knowledge-Based Economy*, OECD, 1996, 与 Lundvall 共同主编）。
 >   - **关键概念／方法** 学习型经济、默会技能、知识编码化、[[Knowledge-Based Economy|知识经济]]。
->   - **阶段转向** 从传统技术经济学跃升为以知识属性、学习过程与教育培训为核心的新增长分析[[Paradigm|范式]]。
+>   - **阶段转向** 从传统技术经济学转向以知识属性、学习过程与教育培训为核心的新增长分析[[Paradigm|范式]]。
 > - **2000 年代初 — 知识经济学体系化与教育创新期** 系统建构“知识经济学”学科框架，阐释知识的非竞争性、复制成本与排他性机制；指导[[OECD|经合组织]] [[Centre for Educational Research and Innovation|CERI]] 探索教育部门内部的[[Knowledge Production|知识生产]]、中介与转化机制。
 >   - **代表著作** 《知识经济学》（*The Economics of Knowledge*, MIT Press, 2004）；《学习型社会的知识管理》（OECD/CERI, 2000）。
 >   - **关键概念／方法** [[Knowledge Mediation|知识中介]]、知识池（Knowledge Pools）、[[Evidence-Based Education|循证教育]]实践。
@@ -113,7 +113,7 @@ updated: 2026-12-03
 ---
 
 > [!claim] 核心思想
-> 在数字信息时代，信息与通信技术的普及使得形式化、符号化的编码知识（Codified Knowledge）能够以接近于零的边际成本进行瞬间全球传输与复制，其市场交换价值随之迅速稀释；与此形成鲜明对照的是，深植于行动主体身心经验之中、无法被完全文字化或算法化的[[Tacit Knowledge|默会知识]]（Tacit Knowledge）与程序性实践技能（[[Procedural Knowledge|knowing how]]），反而成为决定创新效率与经济增值的唯一稀缺要素。因此，现代国家与教育系统的首要任务不再是灌输静态的学科事实，而是将整个社会重塑为持续[[Lifelong Learning|终身学习]]、反思与动态重组默会能力的“学习型经济”。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, p. 445)]]
+> 在数字信息时代，信息与通信技术的普及使得形式化、符号化的编码知识（Codified Knowledge）能够以接近于零的边际成本进行瞬间全球传输与复制，其市场交换价值随之迅速稀释；与此形成鲜明对照的是，深植于行动主体身心经验之中、无法被完全文字化或算法化的[[Tacit Knowledge|默会知识]]（Tacit Knowledge）与程序性实践技能（[[Procedural Knowledge|knowing how]]），反而成为决定创新效率与经济增值的唯一稀缺要素。因此，现代国家与教育系统的首要任务超越了对静态学科事实的单向灌输，转向将整个社会重塑为持续[[Lifelong Learning|终身学习]]、反思与动态重组默会能力的“学习型经济”。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, p. 445)]]
 
 > [!citation-card] 福雷论编码知识的廉价化与默会能力的绝对稀缺性
 > 伴随数字技术的革命性扩散，编码知识正以极快速度商品化与公共化。然而，拥有信息绝不等于具备运用信息解决真实问题的能力。学习绝不仅仅是利用电脑获取数据库中的编码文本，而是一项高度依赖具身试错、社群协作与经验感知的默会技艺。一个社会能否繁荣，不再取决于它囤积了多少书本知识，而取决于它培育劳动力终身适应、反思并创造新知识的默会学习生态。
@@ -134,7 +134,7 @@ updated: 2026-12-03
 ---
 
 > [!person-network] 关系网络
-> - **合作者／思想盟友** [[Bengt-Åke Lundvall]] — 丹麦阿尔堡学派领军人物，共同主编 [[OECD]] 1996 年奠基报告并提出“学习型经济”理论。
+> - **合作者／思想盟友** [[Bengt-Åke Lundvall]] — 丹麦阿尔堡学派领军人物，共同主编 [[OECD]] 1996 年关键报告并提出“学习型经济”理论。
 > - **学术合作者** 内森·罗森伯格（Nathan Rosenberg）、保罗·戴维（Paul A. David） — 斯坦福大学著名经济史学家与创新学者，长期共同探讨技术扩散与科学政策。
 > - **批判分析者** [[Fazal Rizvi]]、[[Bob Lingard]] — 揭示其学习型经济理论虽具有深刻洞察，但在被国际组织采纳后沦为压制人本主义[[Democratic Education|民主教育]]、推行[[Neoliberalism|新自由主义]]技能[[Pragmatic Paradigm|实用主义]]的理论工具。
 
@@ -165,7 +165,7 @@ updated: 2026-12-03
 > |:-----|:-----|:-----|
 > | [[Tacit Knowledge]] | 概念 | 将波兰尼的哲学概念引入[[Knowledge-Based Economy\|知识经济]]学，系统论证编码知识贬值背景下默会技能的不可替代性。 |
 > | [[Learning Economy]] | 概念 | 核心理论提出者，界定现代经济竞争从静态知识存量转向动态快速学习与反思能力的[[Paradigm\|范式]]演变。 |
-> | [[Knowledge-Based Economy]] | 概念 | 奠基人之一，主编[[OECD\|经合组织]] 1996 年标志性报告，确立知识作为内生生产要素的全球政策共识。 |
+> | [[Knowledge-Based Economy]] | 概念 | 主要提出者之一，主编[[OECD\|经合组织]] 1996 年标志性报告，确立知识作为内生生产要素的全球政策共识。 |
 > | [[OECD]] | 机构 | 长期担任科技工业司与 [[Centre for Educational Research and Innovation\|CERI]] 资深学术顾问，直接起草并指导了多项全球技能与创新政策报告。
 > | [[Centre for Educational Research and Innovation\|CERI]] | 机构 | 长期参与国际决策咨询与前沿创新研究的枢纽平台。
 > | [[EU\|欧盟]]委员会 | 机构 | 长期参与国际决策咨询与前沿创新研究的枢纽平台。

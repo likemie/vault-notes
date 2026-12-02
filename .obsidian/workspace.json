@@ -272,6 +272,9 @@
   },
   "active": "f97219e411bce2a5",
   "lastOpenFiles": [
+    "sources/Hofinghoff_Oliveira_2026_JRMA/figures/Hofinghoff_Oliveira_2026_JRMA_Fig3_Competence_Cluster_Means.jpg",
+    "sources/Hofinghoff_Oliveira_2026_JRMA/figures/Hofinghoff_Oliveira_2026_JRMA_Fig2_Seniority_Strategic_Boxplot.jpg",
+    "sources/Hofinghoff_Oliveira_2026_JRMA/figures/Hofinghoff_Oliveira_2026_JRMA_Fig1_Exploratory_Sequential_Design.jpg",
     "sources/Hofinghoff_Oliveira_2026_JRMA/figures",
     "sources/Hofinghoff_Oliveira_2026_JRMA/Hofinghoff_Oliveira_2026_JRMA.pdf",
     "sources/Hofinghoff_Oliveira_2026_JRMA/Hofinghoff_Oliveira_2026_JRMA.md",
@@ -287,7 +290,6 @@
     "output/related-updates/Argument_Meyer_2014_InterpretingData-d0eb622c/batch-004/result.json",
     "output/related-updates/Argument_Meyer_2014_InterpretingData-d0eb622c/batch-003/result.json",
     "output/世界一流大学专业行政体系研究/~$一流大学专业行政体系研究.docx",
-    "output/世界一流大学专业行政体系研究/~$点评与发言稿.docx",
     "output/related-updates/Argument_Meyer_2014_InterpretingData-d0eb622c/batch-016/prompt.md",
     "output/related-updates/Argument_Meyer_2014_InterpretingData-d0eb622c/batch-015/prompt.md",
     "output/related-updates/Argument_Meyer_2014_InterpretingData-d0eb622c/batch-014/prompt.md",
@@ -316,8 +318,6 @@
     "output/制度适配如何塑造教育科技人才/image1.png",
     "output/世界一流大学专业行政体系研究/图1_研究型大学专业支持体系协同架构.jpg",
     "qa-app/node_modules/cytoscape-fcose/node_modules/layout-base/layout-schema.png",
-    "qa-app/node_modules/cytoscape-fcose/demo/incrementalConstraints.gif",
-    "qa-app/node_modules/cytoscape-fcose/demo/demo.gif",
     "未命名.canvas"
   ]
 }

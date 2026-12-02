@@ -75,7 +75,7 @@ updated: 2026-12-03
 > - **核心角色** 战后国际多边金融机构从传统工程信贷向“[[Knowledge Bank|知识银行]]”战略转型的倡导者与总设计师；在比较教育与全球治理领域，开启了国际组织以客观科学知识、指标基准与能力培训实施[[Epistemic Governance|认知治理]]的历史序幕。[[Argument_Zapp_2017_IJED|(Zapp, 2017, pp. 1, 4)]]
 > - **代表贡献** 提出将世界银行打造为全球[[Knowledge Bank|知识银行]]的战略构想；发起全面发展框架（CDF）并联合[[International Monetary Fund|国际货币基金组织]]推行[[Poverty Reduction Strategy Papers|减贫战略文件]]（PRSPs）；创设[[Global Development Network|全球发展网络]]（GDN）以赋权全球南方本土学者。
 
-> [!citation-card] 沃尔芬森的“知识银行”战略奠基宣言
+> [!citation-card] 沃尔芬森提出“知识银行”战略宣言
 > 我们长期从事发展经验的研究与传播工作。我们需要在华盛顿总部及全球范围内投资建设必要的信息与[[Knowledge Management|知识管理]]系统，以增强我们收集发展信息与实证经验的能力，并与广大客户共同分享。实际上，我们需要成为一家‘知识银行’。[[Argument_Zapp_2017_IJED|(Zapp, 2017, p. 4)]]
 >
 > *We have been in the business of researching and disseminating the lessons of development for a long time. [ . . . ] we need to invest in the necessary systems, in Washington and worldwide, that will enhance our ability to gather development information and experience, and share it with our clients. We need to become, in effect, the Knowledge Bank. (Wolfensohn, 1996)*
