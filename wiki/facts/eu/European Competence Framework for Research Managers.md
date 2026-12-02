@@ -56,7 +56,7 @@ updated: 2026-12-03
 > [!policy-context] 政策背景
 > - **发布时间 / 发布主体** 2025 年由[[European Commission|欧盟委员会]]正式发布，前期概念与调研基础由 O'Regan and Zsár (2024, pp. 3–5) 推进，并在第一期[[European Research Area|欧洲研究区]]（European Research Area, ERA）框架下形成政策共识（European Commission, 2025）。
 > - **适用地区 / 对象** 面向欧洲研究区范围内的高等教育机构、科研执行与资助机构、[[Research Administrator|科研管理者]]及科研支持专业协会与培训提供方。
-> - **问题背景** 伴随[[Horizon Europe|地平线欧洲]]等欧盟框架计划规模扩大与项目化复杂化，欧洲科研管理长期存在头衔杂乱、边界模糊、缺乏跨国统一培养路径与职业承认的短板（Zsár et al., 2024; [[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff & Oliveira, 2026]]）。
+> - **问题背景** 伴随[[Horizon Europe|地平线欧洲]]等[[EU|欧盟]]框架计划规模扩大与项目化复杂化，欧洲科研管理长期存在头衔杂乱、边界模糊、缺乏跨国统一培养路径与职业承认的短板（Zsár et al., 2024; [[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff & Oliveira, 2026]]）。
 > - **制度位置** 直接落实欧盟理事会《新欧洲研究区结论》（Council of the European Union, 2020）、第一期 ERA 政策议程（2022–2024）及第二期 ERA 政策议程（2025–2027）关于推动科研管理职业化与能力建构的战略授权（Council of the European Union, 2025）。
 
 ---
@@ -99,10 +99,10 @@ updated: 2026-12-03
 ---
 
 > [!finding-cards] 效果与评价：知识管理胜任力对齐度（[[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff & Oliveira, 2026]]）
-> - **通用分析与沟通协作获得显性确立** 概念与分析思维、战略规划、[[Reliability|可靠性]]与可信度（认知能力簇），沟通能力（沟通簇），咨询辅导促进（直线管理与人才培养簇）以及人际关系与协作团队（跨越沟通与利益相关者参与簇）共计 7 项高分胜任力在框架中获得明确界定。
-> - **过半数协调与学习能力呈隐性分散** 组织结构协调、识别组织能力、情境意识、组织政治应对、KM 战略开发、文化解读、学习导向、[[Instructional Design|教学设计]]能力及 KM [[Implementation and Process Evaluation|过程评估]]改进等 11 项高分能力虽跨多簇隐含，却缺少将知识视为战略资源的概念串联。
-> - **基础理论方法与知识动态视角空白** 属于技术与内容（Technical & Content-related, T&C）维度的知识管理基础概念与方法（T&C 02）以及属于学习与文化促进（Learning & Cultural Facilitation, L&C）维度的知识导向与知识动态意识（L&C 09）两项关键胜任力在 RM Comp 中完全缺失，既未定义知识管理专门方法，亦未界定个体与组织间知识创造、共享与转化动态。
-> - **无形劳动吸收与培训失焦隐忧** 隐性表征削弱了关系协调与[[Knowledge Mediation|知识经纪]]在高校招聘、绩效考评与薪酬补偿中的合法性，易使其沦为无形负担并推高倦怠风险，同时令培训供给过度停留在合规与常规操作层面。
+> 1. **通用分析与沟通协作获得显性确立** 概念与分析思维、战略规划、[[Reliability|可靠性]]与可信度（认知能力簇），沟通能力（沟通簇），咨询辅导促进（直线管理与人才培养簇）以及人际关系与协作团队（跨越沟通与利益相关者参与簇）共计 7 项高分胜任力在框架中获得明确界定。
+> 2. **过半数协调与学习能力呈隐性分散** 组织结构协调、识别组织能力、情境意识、组织政治应对、KM 战略开发、文化解读、学习导向、[[Instructional Design|教学设计]]能力及 KM [[Implementation and Process Evaluation|过程评估]]改进等 11 项高分能力虽跨多簇隐含，却缺少将知识视为战略资源的概念串联。
+> 3. **基础理论方法与知识动态视角空白** 属于技术与内容（Technical & Content-related, T&C）维度的知识管理基础概念与方法（T&C 02）以及属于学习与文化促进（Learning & Cultural Facilitation, L&C）维度的知识导向与知识动态意识（L&C 09）两项关键胜任力在 RM Comp 中完全缺失，既未定义知识管理专门方法，亦未界定个体与组织间知识创造、共享与转化动态。
+> 4. **无形劳动吸收与培训失焦隐忧** 隐性表征削弱了关系协调与[[Knowledge Mediation|知识经纪]]在高校招聘、绩效考评与薪酬补偿中的合法性，易使其沦为无形负担并推高倦怠风险，同时令培训供给过度停留在合规与常规操作层面。
 
 > [!stat-cards]- 核心数据（[[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff & Oliveira, 2026]]）
 > - **4** 框架划分的经验熟练度等级（基础级、中级、高级、专家级）
