@@ -51,20 +51,20 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-22
-updated: 2026-11-03
+updated: 2026-12-03
 ---
 
 ---
 
 > [!def] Scientific Explanation
-> [[Scientific Explanation|科学解释]]（Scientific Explanation，亦作科学解释建构）指在科学教育与科学探究中，学习者依据经验证据与[[Discipline-Based Theory|学科理论]]，为自然现象背后的为什么与如何发生建构因果机制模型与连贯阐述的[[Epistemic Practices|认识论实践]]。它不仅要求陈述客观现象的事实状态，更要求揭示驱动现象演变的不可见中介过程、因果链条与概念网络，是《下一代科学标准》（NGSS, 2013）与学习科学确立的核心科学认识论实践之一。[[Argument_Han_Gutierez_2026_IJSE|(Sandoval, 2005; de Andrade et al., 2019; Han & Gutierez, 2026, pp. 2–5)]]; [[Argument_Zhang_2022_SE|(Zhang et al., 2022, pp. 891–892, 905–907)]]
+> **科学解释（Scientific Explanation，亦作科学解释建构）** 指在科学教育与科学探究中，学习者依据经验证据与[[Discipline-Based Theory|学科理论]]，为自然现象背后的为什么与如何发生建构因果机制模型与连贯阐述的[[Epistemic Practices|认识论实践]]。它不仅要求陈述客观现象的事实状态，更要求揭示驱动现象演变的不可见中介过程、因果链条与概念网络，是《下一代科学标准》（NGSS, 2013）与学习科学确立的核心科学认识论实践之一。[[Argument_Han_Gutierez_2026_IJSE|(Sandoval, 2005; de Andrade et al., 2019; Han & Gutierez, 2026, pp. 2–5)]]; [[Argument_Zhang_2022_SE|(Zhang et al., 2022, pp. 891–892, 905–907)]]
 
-> [!concept-lens] 概念透镜
+> [!concept-lens|notitle] 概念透镜
 > - **含义** 指向连接可观察经验现象与不可见理论机制的因果建构与模型阐释过程。
 > - **用途** 帮助科学教育者超越机械死记科学术语与事实清单，引导学生经历协调证据、阐明因果链条与评估模型严密性的[[Authentic Science Practices|真实科学探究]]。
 > - **边界** 科学解释不同于纯粹的事实描述（回答是什么）或单纯的断言声明（回答是什么结论），其核心特质在于因果机制的阐明与学科概念的连贯表征。
 
-> [!citation-card] 科学解释评价标准的[[Epistemology|认识论]]功能
+> [!citation-card|notitle] 科学解释评价标准的[[Epistemology|认识论]]功能
 > 优质科学解释的评价标准能够作为显性[[Epistemic Ideals|认识论标准]]，帮助学生摆脱听起来像科学的直觉判断，转而运用科学共同体的规范准则系统检验与修正所建构的解释。[[Argument_Han_Gutierez_2026_IJSE|(de Andrade et al., 2019, 引自 Han & Gutierez, 2026, p. 5)]]
 >
 > *The criteria for good scientific explanations make explicit the disciplinary standards that scientists use to judge the quality of explanations, moving students beyond intuitive judgments toward rigorous evaluation.*
@@ -76,7 +76,7 @@ updated: 2026-11-03
 
 ---
 
-> [!contrast-table] 科学解释与相近[[Epistemic Practices|认识论实践]]的辨析
+> [!contrast-table|notitle] 概念辨析
 > | 维度 | 科学解释（Scientific Explanation） | 科学描述（Scientific Description） | 科学论证（Scientific Argumentation） | 科学预测（Scientific Prediction） |
 > |---|---|---|---|---|
 > | **核心问题指向** | 为什么发生？因果机制是什么？ | 是什么？观察到了什么特征？ | 为什么该主张比对立观点更可信？ | 在特定条件下未来将发生什么？ |
@@ -148,7 +148,7 @@ updated: 2026-11-03
 > **[[Knowledge Building Theory|协作知识建构]]与解释模型历时演进维度** 阐明在长周期开放探究中，共同体如何通过历时反思与意向领域重构，实现从低阶事实罗列向高阶跨系统因果解释的深化演进。
 
 > [!claim] [[Argument_Zhang_2022_SE|Zhang et al. (2022)]]
-> **[[Reflective Structuration|反思性结构化]]驱动科学解释的高阶演进** 科学解释的认知复杂度演进深度依赖师生对探究架构的历时共同结构化，呈现出非线性的动态生长特征。在长周期知识建构课堂中，学生依托意向领域海报与多重视图[[Discourse|话语]]，持续反思已有解释的局限性；通过提出解释寻求型问题（占比达 76.7%）与跨系统关联问题，学生自发打破器官孤岛，构建起眼睛光学成像与大脑神经信号处理协同的复杂因果机制，使班级绝大多数最终综合笔记达到完全科学水平与详细因果解释。[[Argument_Zhang_2022_SE|(Zhang et al., 2022, pp. 905–907, 915–916)]]
+> **[[Reflective Structuration|反思性结构化]]驱动科学解释的高阶演进** 科学解释的认知复杂度演进深度依赖师生对探究架构的历时共同结构化，呈现出非线性的动态生长特征。在长周期知识建构课堂中，学生依托意向领域海报与多重视图[[Discourse|话语]]，持续反思已有解释的局限性；通过提出解释寻求型问题与跨系统关联问题，学生自发打破器官孤岛，构建起眼睛光学成像与大脑神经信号处理协同的复杂因果机制，使班级绝大多数最终综合笔记达到完全科学水平与详细因果解释。[[Argument_Zhang_2022_SE|(Zhang et al., 2022, pp. 905–907, 915–916)]]
 
 ---
 
@@ -170,7 +170,7 @@ updated: 2026-11-03
 
 ---
 
-> [!debates] 学术争议
+> [!debates|notitle] 学术争议
 >
 > > [!axis] CER 句法模板化 vs 实质因果机制表征
 > > 传统主张-证据-推理（CER）模板在教学中常退化为死板的句式套用，学生填入关键词却未真正理解因果机制；四维标准与复杂度编码强调因果叙事与概念框架的深层理解，超越单纯句法合规。
@@ -178,14 +178,14 @@ updated: 2026-11-03
 > > - **句法规范立场** 认为统一的 CER 句式有助于初学者快速建立论证基本意识。
 > > - **机制建模立场** 强调科学解释的核心在于因果机制的阐明与多模态表征，机械套词反而压制真实思维。[[Argument_Han_Gutierez_2026_IJSE|(Sandoval, 2005; de Andrade et al., 2019, 引自 Han & Gutierez, 2026)]]; [[Argument_Zhang_2022_SE|(Zhang et al., 2022)]]
 
-> [!warning] 适用局限
+> [!warning|limits] 适用局限
 > 科学解释必须扎根于具体的学科经验事实与教材规范。若缺乏实验观察或权威文本的支撑，学生仅凭直觉套用评价标准，容易建构出看似逻辑自洽但违背真实科学规律的伪解释。[[Argument_Han_Gutierez_2026_IJSE|(Han & Gutierez, 2026, pp. 22–24)]]
 
 ---
 
 > [!empirical-divider]
 
-> [!ref-table]- 其他实证结果（无[[Effect Size|效应量]]）
+> [!ref-table]- 其他实证结果（无效应量）
 > <span class="concept-other-empirical-table-marker" aria-hidden="true"></span>
 >
 > | 研究 | 样本与情境 | 研究设计 | [[Variable\|变量]]或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
@@ -195,6 +195,22 @@ updated: 2026-11-03
 
 ---
 
-> [!evidence-grid] 相关研究索引
-> - [[Argument_Zhang_2022_SE|Zhang et al. (2022)]] — 提出科学理解（4 级）与认知复杂度（4 级）双维[[Analytic Framework|分析框架]]，揭示[[Reflective Structuration|反思性结构化]]如何驱动小学生在 7 个月人体系统探究中建构出高质量、跨系统的详细因果科学解释。
-> - [[Argument_Han_Gutierez_2026_IJSE|Han and Gutierez (2026)]] — 将 de Andrade et al. (2019) 的四项科学解释标准应用于初中生[[Man-Computer Symbiosis|人机协同]]探究，揭示学生如何依据相关性、因果叙事、概念网络与表征水平对 AI 输出展开微观[[Discourse|话语]]审问与多模态制品重构。
+> [!entry-map] 条目关联
+>
+> | 条目 | 类型 | 关系 |
+> |:-----|:-----|:-----|
+> | [[Epistemic Practices]] | 概念 | 科学解释是中小学科学探究与学习科学确立的核心学科认识论实践之一。 |
+> | [[Discipline-Based Theory]] | 概念 | 为科学解释提供上位概念框架与因果机制解释约束。 |
+> | [[Epistemic Ideals]] | 概念 | 优质科学解释的四维评价标准充当学生检验模型严密性的显性认识论准绳。 |
+> | [[Authentic Science Practices]] | 概念 | 借由因果建模与证据协调使课堂学习逼近科学共同体的真实探究。 |
+> | [[Reflective Structuration]] | 概念 | 长周期探究中师生共同结构化反思推动科学解释向跨系统因果模型深化。 |
+> | [[Man-Computer Symbiosis]] | 概念 | 生成式人工智能协同探究场景下四维评价标准赋能学生审查模型输出的因果缺口。 |
+> | [[Knowledge Building Theory]] | 理论 | 支撑协作知识建构课堂中科学解释模型历时演进的核心学习理论。 |
+> | [[Interactional Ethnography]] | 方法 | 用于追踪长周期科学探究课堂内科学解释复杂度演进的研究方法。 |
+> | [[Multimodal Discourse Analysis]] | 方法 | 用于剖析人机协同科学课中文本与图示多模态因果建构的微观分析方法。 |
+
+---
+
+> [!evidence-grid-a|notitle] 相关研究索引
+> - [[Argument_Zhang_2022_SE|Zhang et al. (2022)]] — 提出科学理解（4 级）与认知复杂度（4 级）双维[[Analytic Framework|分析框架]]，揭示[[Reflective Structuration|反思性结构化]]如何驱动小学生建构出跨系统详细因果科学解释（pp. 891–916）。
+> - [[Argument_Han_Gutierez_2026_IJSE|Han and Gutierez (2026)]] — 将四项科学解释标准应用于初中生[[Man-Computer Symbiosis|人机协同]]探究，揭示学生对 AI 输出展开微观[[Discourse|话语]]审问与多模态重构（pp. 2–18）。

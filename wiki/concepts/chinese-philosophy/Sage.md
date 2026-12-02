@@ -66,30 +66,30 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-05-22
-updated: 2026-11-15
+updated: 2026-12-03
 ---
 
 ---
 
 > [!def] Sage
-> **圣人（Sage / Shengxian / 圣贤）** 是[[Confucian Learning Tradition|儒家学习传统]]与比较哲学中的终极理想人格，代表了人类道德卓越、普世[[Benevolence|仁爱]]与知行合一的最高境界。在[[Jin Li|李瑾]]（[[Argument_Li_2012_Cambridge|Li, 2012, pp. 41–44]]）的阐释中，圣人超越了“士”与“[[Junzi|君子]]”的阶梯，指那些将同理心、关怀与仁德无差别地扩展至全人类的完人；其可达性在历史上经历了从先秦[[Confucius|孔子]]的“遥不可及”到[[Neo-Confucianism|宋明理学]]“人人皆可成圣”的平民化演变。而在现代比较政治与制度诊断中，亚历山大·C·卡普（[[Alexander Karp]]）与尼古拉斯·W·扎米斯卡（[[Nicholas Zamiska]]）进一步将“圣人/神职人员”作为一种制度假设进行反思——指出若在公共治理中不切实际地假定公职人员皆为不求物质回报的道德圣人，反而会扭曲制度激励，构筑隐性[[Red Tape|繁文缛节]]并加剧治理阶层的寡头化。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 41–47)]]; [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch16|(Karp & Zamiska, 2025, pp. 180–183)]]
+> **圣人（Sage / Shengxian / 圣贤）** 是[[Confucian Learning Tradition|儒家学习传统]]与比较哲学中的终极理想人格，代表了人类道德卓越、普世[[Benevolence|仁爱]]与知行合一的最高境界。在[[Jin Li|李瑾]]（[[Argument_Li_2012_Cambridge|Li, 2012, pp. 41–44]]）的阐释中，圣人超越了“士”与“[[Junzi|君子]]”的阶梯，指那些将同理心、关怀与仁德无差别地扩展至全人类的完人；其可达性在历史上经历了从先秦[[Confucius|孔子]]的“遥不可及”到[[Neo-Confucianism|宋明理学]]“人人皆可成圣”的平民化演变。而在现代比较政治与制度诊断中，亚历山大·C·卡普（[[Alexander Karp]]）与尼古拉斯·W·扎米斯卡（[[Nicholas Zamiska]]）进一步将“圣人/神职人员”作为一种制度假设进行反思，指出若在公共治理中不切实际地假定公职人员皆为不求物质回报的道德圣人，反而会扭曲制度激励，构筑隐性[[Red Tape|繁文缛节]]并加剧治理阶层的寡头化。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 41–47)]]; [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch16|(Karp & Zamiska, 2025, pp. 180–183)]]
 
-> [!concept-lens] 概念透镜
+> [!concept-lens|notitle] 概念透镜
 > - **含义** 在哲学与学习传统中指向道德修养与天下关怀的终极[[Paradigm|范式]]；在公共治理与政治经济学中指向预设从政者无私奉献的“圣人治理假设”。
 > - **用途** 帮助研究者透视东亚[[Student Motivation|学习动机]]中“由内圣而外王”的精神动力，以及在现代公共行政中反思道德理想主义与制度激励设计之间的张力。
 > - **边界** 区别于宗教中脱离世俗社会、遁世修行的苦行僧；儒家圣人深植于世俗伦常（齐家治国平天下），强调以道德实践化解社会危机。
 
-> [!citation-card] 李瑾论圣人与普世仁爱
-> 圣人是那些爱、关心并将仁爱扩展到全人类的人——显然，这样的人已经将他们的人类情感和思想扩展到拥抱整个人类种族。[[Argument_Li_2012_Cambridge|(Li, 2012, p. 42)]]
+> [!citation-card|notitle] 李瑾论圣人与普世仁爱
+> 圣人是那些爱、关心并将仁爱扩展到全人类的人；显然，这样的人已经将他们的人类情感和思想扩展到拥抱整个人类种族。[[Argument_Li_2012_Cambridge|(Li, 2012, p. 42)]]
 >
 > *Sages are those who "love, care, and extend [[Benevolence]] to all human beings"—clearly, such individuals have expanded their human affections and thoughts to embrace the entire human race.*
 
-> [!citation-card] [[Lee Kuan Yew|李光耀]]论公共治理中圣人假设的破灭
+> [!citation-card|notitle] [[Lee Kuan Yew|李光耀]]论公共治理中圣人假设的破灭
 > 当我们高谈阔论所有这些高尚宏大的事业时，请记住归根结底，极少有人会成为神职人员。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch16|(Karp & Zamiska, 2025, p. 182)]]
 >
 > *So when we talk of all these high-falutin, noble, lofty causes, remember at the end of the day, very few people become priests.*
 
-> [!citation-card] [[Plato|柏拉图]]论哲学王与善者执政
+> [!citation-card|notitle] [[Plato|柏拉图]]论哲学王与善者执政
 > 善者不会为了金钱或荣誉而同意执政，因为他们没有虚荣的野心。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch16|(Plato, The Republic / Karp & Zamiska, 2025, p. 254)]]
 >
 > *Good men will not consent to govern for cash or honours, for they aren't ambitious.*
@@ -101,7 +101,7 @@ updated: 2026-11-15
 
 ---
 
-> [!contrast-table] 圣人与相近德性及治理原型的辨析
+> [!contrast-table|notitle] 概念辨析
 > | 维度 | 儒家圣人（Sage） | 儒家君子（[[Junzi]]） | [[Plato\|柏拉图]]哲学王（Philosopher King） | 现代专业技术官僚（Technocrat） |
 > |:---|:---|:---|:---|:---|
 > | **德性境界** | 仁德圆满、通达天理、视天下为一体 | 自觉[[Self-Cultivation\|修身]]、克己复礼、道德自律 | 洞悉理念世界、掌握绝对理性与正义 | 具备专业[[Technical Rationality\|技术理性]]、中立执行规章 |
@@ -134,7 +134,7 @@ updated: 2026-11-15
 > **儒家德性伦理与学习层级维度** 阐明圣人在儒家人格进阶（士 → [[Junzi|君子]] → 圣人）中的顶端位置，以及其超越血缘差序的普世关怀核心。
 
 > [!claim] [[Confucius]], [[Mencius]], & [[Jin Li|Li, J.]]
-> **德性最高阶梯与普世[[Benevolence|仁爱]]断言** 李瑾指出，在儒家传统的人格光谱中，“士”是初入德性之门的学徒，“[[Junzi|君子]]”是在日常生活中自发实践道德的模范，而“圣人”则是连孔子本人都自谦未能达到的终极境界；圣人的核心特质在于突破个体的家庭与宗族界限，将同理心与仁爱无差别地推及整个人类社会，成为历代学者矢志追求的精神灯塔。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 41–44)]]
+> **德性最高阶梯与普世[[Benevolence|仁爱]]断言** 李瑾指出，在儒家传统的人格光谱中，“士”是初入德性之门的学徒，“[[Junzi|君子]]”是在日常生活中自发实践道德的模范，而“圣人”则是连孔子本人都自谦未能达到的终极境界；圣人的核心特质在于突破个体的家庭与宗族界限，将同理心与仁爱无差别地推及整个人类社会，成为历代学者矢志追求的精神灯塔。对中国文化背景学习者表达词汇的考察也显示，“两耳不闻窗外事，一心只读圣贤书”“潜心学习”等表述持续以“圣贤”指代学习专注与自我完善的最高灯塔。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 41–44, 144)]]
 
 ---
 
@@ -162,9 +162,9 @@ updated: 2026-11-15
 
 ---
 
-> [!contrast-table] 圣人概念的核心理论命题归纳
-> | 命题维度 | 核心理论指向 | 适用情境 | 代表学者与实践者 |
-> |:---|:---|:---|:---|
+> [!contrast-table] 所有命题归纳
+> | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
+> |---|---|---|---|
 > | **先秦德性阶梯命题** | 圣人是超越士与君子的最高人格，代表对全人类的普世仁爱与终极道德卓越 | 儒家[[Self-Cultivation\|修身]]理论、东亚学习信念 | [[Confucius]]; [[Mencius]]; [[Jin Li\|Li (2012)]] |
 > | **宋明平民成圣命题** | 通过格物穷理与致良知知行合一，成圣路径打破学术与门阀壁垒面向全民开放 | 新儒家心性哲学、道德教育 | [[Cheng Brothers]]; [[Zhu Xi]]; [[Wang Yangming]]; [[Jin Li\|Li (2012)]] |
 > | **现代启蒙重塑命题** | 传统圣人原型向现代科学、民主与创造力领袖转化，塑造“现代圣人”[[Paradigm\|范式]] | 现代思想史、跨文化比较教育 | [[Argument_Schulte_2009_EncuentrosEducacion\|Schulte (2009)]]; Keenan (1977) |
@@ -172,17 +172,17 @@ updated: 2026-11-15
 
 ---
 
-> [!dev-timeline] 圣人概念的历史与跨文化演进
-> - **公元前 5 世纪 — 先秦德性奠基** [[Confucius|孔子]]确立尧、舜、禹、周公等历史圣人典范，以[[Benevolence|仁爱]]界定圣人境界，但自谦未达；[[Mencius|孟子]]提出“人皆可以为尧舜”，奠定普遍成圣的性善论潜能。[[Argument_Li_2012_Cambridge|(Li, 2012, p. 42)]]
+> [!dev-timeline] 概念演变
+> - **公元前 5 世纪 — 先秦德性原型确立** [[Confucius|孔子]]确立尧、舜、禹、周公等历史圣人典范，以[[Benevolence|仁爱]]界定圣人境界，但自谦未达；[[Mencius|孟子]]提出“人皆可以为尧舜”，奠定普遍成圣的性善论潜能。[[Argument_Li_2012_Cambridge|(Li, 2012, p. 42)]]
 > - **11 世纪 — 宋代理学“学以至圣”** [[Cheng Brothers|二程]]与[[Zhu Xi|朱熹]]将成圣从遥远图腾转化为系统[[Self-Cultivation|修身]]工夫，以《大学》[[The Great Learning|八条目]]规范格物、致知、诚意、正心、修齐治平的成圣通途。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 44–46)]]
-> - **16 世纪 — 明代心学平民化跃进** [[Wang Yangming|王阳明]]倡导演绎“心即理”与“致良知”，宣示“满街人都是圣人”，只要知行合一，贩夫走卒皆可成圣。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 46–47)]]
+> - **16 世纪 — 明代心学平民化转向** [[Wang Yangming|王阳明]]倡导演绎“心即理”与“致良知”，宣示“满街人都是圣人”，只要知行合一，贩夫走卒皆可成圣。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 46–47)]]
 > - **1919 年 — 五四时期现代圣人重构** 蔡元培在孔子诞辰与[[John Dewey|杜威]]六十寿辰演说中将[[John Dewey|杜威]]塑造为提倡民主与科学创造的“现代圣人”，完成传统圣人原型的现代性批判性重构。[[Argument_Schulte_2009_EncuentrosEducacion|(Schulte, 2009, p. 75)]]
 > - **1994 年 — 治理领域圣人假设的现实主义破除** [[Lee Kuan Yew|李光耀]]在新加坡国会直言“极少有人会成为神职人员”，确立公务员薪酬对标私营部门机制，破除公共治理中对公职人员无私圣人化的道德绑架。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch16|(Karp & Zamiska, 2025, pp. 181–183)]]
 > - **2025 年 — [[Technological Republic|技术共和国]]与制度激励反思** 卡普与扎米斯卡在《技术共和国》中系统批判西方政治将公职人员预设为圣人的虚伪禁欲主义，主张以[[Engineering Mindset|工程思维]]与利益对称重塑现代公共治理能力。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch16|(Karp & Zamiska, 2025, pp. 179–189)]]
 
 ---
 
-> [!debates] 学术与哲学争议
+> [!debates|notitle] 学术争议
 >
 > > [!axis] 圣人可达性的高远严苛性 vs. 平民化普及后的标准降解
 > > 探讨在儒家伦理中，圣人究竟应当是极少数人仰望的至高典范，还是人人皆可践行的日常心性。
@@ -196,50 +196,49 @@ updated: 2026-11-15
 > > - **传统政治道德主义** 认为执政者必须具备[[The Sublime|崇高]]的无私献身精神与清贫操守，道德教化是良政的根本保障。
 > > - **卡普与[[Lee Kuan Yew|李光耀]]的现代现实主义** 指出将公职人员预设为圣人是脱离实际的虚伪道德主义，必然导致平庸官僚盛行与富豪寡头垄断；唯有对标市场、给予公正回报才能吸纳顶尖实干人才。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch16|(Karp & Zamiska, 2025, pp. 180–183)]]
 
-> [!warning] 适用局限
+> [!warning|limits] 适用局限
 > 圣人概念在个体德性追求、精神成人与文化传统研究中具备深厚的感召力与解释力；但在设计现代公共政策、官僚薪酬体系与法律问责制度时，切忌直接以“圣人假设”替代制度性的监督、问责与权责对称机制。
 
 ---
 
 > [!empirical-divider]
 
-> [!ref-table]- 圣人概念相关文化学习词汇与现代治理实证记录
+> [!ref-table]- 其他实证结果（无效应量）
 > <span class="concept-other-empirical-table-marker" aria-hidden="true"></span>
 >
-> | 研究与事件 | 样本与情境 | 考察维度 | 核心表现与实证数据 | 理论解释与启示 |
-> |:---|:---|:---|:---|:---|
-> | [[Argument_Li_2012_Cambridge\|Li (2012, p. 144)]] | 中国文化背景学习者表达词汇库 | 中文学习信念与德性追求词汇聚类 | 包含“两耳不闻窗外事，一心只读圣贤书”、“潜心学习”、“专心致志”等高度专注表达 | 实证揭示“圣贤”在中国文化中作为学习专注与自我完善最高灯塔的心理表征 |
-> | [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch16\|Krcmaric et al. (2023)]] | 全球 2000 名福布斯亿万富豪数据 | 公共部门微薄薪酬与政治参选群体构成 | 亿万富豪中约 $11\%$ 曾竞选或出任公职；美联储主席年薪仅 $190,000 | 证实低薪道德预设并未带来平民奉献，反而诱发参政群体的富豪寡头化 |
-> | [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch16\|Lee (1994); Mydans (2007)]] | 1994–2007 新加坡政府薪酬改革 | 公共官员薪酬对标私营部门前列专业人士 | 2007 年部长平均年薪达到 126 万美元 | 打破公共机构“圣职者”低薪预设，建立起全球廉洁度与治理效能最高的技术官僚团队 |
+> | 研究 | 样本与情境 | 研究设计 | 变量或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
+> |---|---|---|---|---|---|---|
+> | [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch16\|Krcmaric et al. (2023)]] | 全球 2000 名福布斯亿万富豪 | 精英履历与公共任职统计分析 | 政治竞选或出任公职比例、核心公职年薪 | 亿万富豪中约 $11\%$ 曾竞选或出任公职；美联储主席年薪 $190,000 | — | 揭示低薪道德预设下政治参选群体偏向富豪阶层的结构性特征 |
+> | [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch16\|Lee (1994); Mydans (2007)]] | 1994–2007 新加坡政府薪酬改革 | 政策制度记录与薪酬水平报告 | 部长平均年薪（对标私营部门前列专业人士） | 2007 年部长平均年薪达到 126 万美元 | — | 记录竞争性薪酬改革后的名义薪酬水平，治理成效依赖整体制度配套 |
 
 ---
 
 > [!entry-map] 条目关联
 >
-> | 条目 | 类型 | 贡献 |
+> | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
-> | [[Junzi]] | 概念 | 德性进阶阶梯：君子构成通往圣人的坚实基石，圣人是君子[[Self-Cultivation\|修身]]的终极境界。 |
-> | [[Benevolence]] | 概念 | 核心德性核心：仁是圣人品格的本质，圣人将仁爱无差别扩展至全人类。 |
-> | [[Self-Cultivation]] | 概念 | 实践工夫路径：修身是儒家[[The Great Learning\|八条目]]的枢纽，为所有人提供了成圣的修养起点。 |
-> | [[Take the World Upon Oneself]] | 概念 | 担当伦理体现：以天下为己任展现了圣人超越自利、承担苍生重量的社会责任感。 |
+> | [[Junzi]] | 概念 | 德性进阶阶梯：君子构成通往圣人的基石，圣人是君子[[Self-Cultivation\|修身]]的终极境界。 |
+> | [[Benevolence]] | 概念 | 核心德性基础：仁是圣人品格的本质，圣人将仁爱无差别扩展至全人类。 |
+> | [[Self-Cultivation]] | 概念 | 实践工夫路径：修身是儒家[[The Great Learning\|八条目]]的枢纽，为所有人提供成圣修养起点。 |
+> | [[Take the World Upon Oneself]] | 概念 | 担当伦理体现：以天下为己任展现圣人超越自利、承担苍生的社会责任。 |
 > | [[The Great Learning]] | 概念 | 经典[[Document\|文献]]依据：确立格物、致知、诚意、正心、修身、齐家、治国、平天下之成圣通途。 |
+> | [[Engineering Mindset]] | 概念 | 现代治理对照：工程思维强调实战交付与现实激励，破除传统道德教条。 |
+> | [[Red Tape]] | 概念 | 制度病理反思：以道德禁欲假设要求公职人员容易诱发繁文缛节与人才流失。 |
 > | [[Confucian Learning Tradition]] | 理论 | 文化理论母体：确立以德性完善和天下关怀为核心的东亚学习传统模型。 |
-> | [[Neo-Confucianism]] | 理论 | 理论推进[[Paradigm\|范式]]：程朱理学与陆王心学系统推动了圣人概念的平民化与心性化。 |
-> | [[Engineering Mindset]] | 概念 | 现代治理对照：工程思维强调实战交付与现实激励，破除传统的空头道德教条。 |
-> | [[Red Tape]] | 概念 | 制度病理反思：指出以虚伪圣人道德要求公职人员会导致繁文缛节与人才流失。 |
-> | [[Civil Service Examination]] | 概念 | 制度落地媒介：科举制实现了儒家道德学习、社会流动与国家权力的历史性汇流。 |
-> | [[Singapore Civil Service Salary Benchmarking Policy]] | 事实 | 现代制度典范：以市场对标打破公共治理圣人迷思、实现高效廉洁治理的现实范例。 |
+> | [[Neo-Confucianism]] | 理论 | 理论推进[[Paradigm\|范式]]：程朱理学与陆王心学推动了圣人概念的平民化与心性化。 |
 > | [[Confucius]] | 人物 | 儒家学派创立者：确立圣人作为最高道德典范的经典地位。 |
-> | [[Mencius]] | 人物 | 性善论阐发者：提出人皆可以为尧舜，奠定人人成圣的内在潜能。 |
-> | [[Zhu Xi]] | 人物 | 理学集大成者：编纂《四书》并将大学八条目整合为普遍成圣的严密工夫。 |
+> | [[Mencius]] | 人物 | 性善论阐发者：提出“人皆可以为尧舜”，奠定人人成圣的内在潜能。 |
+> | [[Zhu Xi]] | 人物 | 理学集大成者：编纂《四书》并将大学八条目整合为普遍成圣的工夫体系。 |
 > | [[Wang Yangming]] | 人物 | 心学集大成者：以致良知与知行合一打破门第学问壁垒，实现平民化成圣。 |
-> | [[John Dewey]] | 人物 | 现代圣人典范：在五四时期被蔡元培等学者重塑为科学与民主[[Creativity\|创造力]]的现代圣人。 |
-> | [[Lee Kuan Yew]] | 人物 | 现实治理大师：指出极少有人能成神职人员，以竞争性薪酬吸纳顶尖治国才干。 |
+> | [[John Dewey]] | 人物 | 现代圣人典范：在五四时期被蔡元培等重塑为科学与民主[[Creativity\|创造力]]的现代圣人。 |
+> | [[Lee Kuan Yew]] | 人物 | 现实治理推动者：指出极少有人能成神职人员，以竞争性薪酬吸纳治国人才。 |
+> | [[Civil Service Examination]] | 事实 | 制度落地媒介：科举制实现儒家道德学习、社会流动与国家权力的历史汇流。 |
+> | [[Singapore Civil Service Salary Benchmarking Policy]] | 事实 | 现代制度典范：以市场对标打破公共治理圣人迷思、实现廉洁治理的实例。 |
 
 ---
 
-> [!evidence-grid] 相关研究索引
-> - **文化学习信念与圣人人格传统** [[Argument_Li_2012_Cambridge|Li (2012)]] 系统剖析儒家传统中圣人作为最高德性追求的[[Epistemology|认识论]]演进及其对东亚学习心理的深远影响。
-> - **五四现代性转型中的圣人重构** [[Argument_Schulte_2009_EncuentrosEducacion|Schulte (2009)]] 探讨蔡元培等学者如何在跨文化交流中将[[John Dewey|杜威]]重塑为象征民主与科学的“现代圣人”。
-> - **公共治理中的圣人假设与制度激励反思** [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch16|Karp & Zamiska (2025, Ch. 16)]] 批判西方与传统治理中将公职人员预设为圣人或神职人员的虚伪禁欲主义，论证以权责对称薪酬构建[[Technological Republic|技术共和国]]的制度必要性。
+> [!evidence-grid-a|notitle] 相关研究索引
+> - [[Argument_Li_2012_Cambridge|Li (2012)]] — 系统剖析儒家传统中圣人作为最高德性追求的[[Epistemology|认识论]]演进及其对东亚学习心理的影响（pp. 41–47, 144）。
+> - [[Argument_Schulte_2009_EncuentrosEducacion|Schulte (2009)]] — 探讨蔡元培等学者在跨文化交流中将[[John Dewey|杜威]]重塑为象征民主与科学的“现代圣人”（p. 75）。
+> - [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch16|Karp & Zamiska (2025, Ch. 16)]] — 批判将公职人员预设为圣人或神职人员的禁欲假设，论证权责对称薪酬的制度必要性（pp. 179–189）。
 

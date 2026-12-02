@@ -10,7 +10,7 @@ subtype: policy
 region: eu
 fact_region: "eu"
 fact_kind: "policy"
-fact_related_count: 17
+fact_related_count: 16
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dbeafe"
@@ -26,7 +26,6 @@ related_concepts:
   - "[[Innovation Ecosystem]]"
   - "[[Knowledge Management]]"
   - "[[Further Education]]"
-  - "[[Reliability]]"
   - "[[Instructional Design]]"
   - "[[Knowledge Mediation]]"
   - "[[Blended Professional]]"
@@ -99,7 +98,7 @@ updated: 2026-12-03
 ---
 
 > [!finding-cards] 效果与评价：知识管理胜任力对齐度（[[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff & Oliveira, 2026]]）
-> 1. **通用分析与沟通协作获得显性确立** 概念与分析思维、战略规划、[[Reliability|可靠性]]与可信度（认知能力簇），沟通能力（沟通簇），咨询辅导促进（直线管理与人才培养簇）以及人际关系与协作团队（跨越沟通与利益相关者参与簇）共计 7 项高分胜任力在框架中获得明确界定。
+> 1. **通用分析与沟通协作获得显性确立** 概念与分析思维、战略规划、可靠性与可信度（认知能力簇），沟通能力（沟通簇），咨询辅导促进（直线管理与人才培养簇）以及人际关系与协作团队（跨越沟通与利益相关者参与簇）共计 7 项高分胜任力在框架中获得明确界定。
 > 2. **过半数协调与学习能力呈隐性分散** 组织结构协调、识别组织能力、情境意识、组织政治应对、KM 战略开发、文化解读、学习导向、[[Instructional Design|教学设计]]能力及 KM [[Implementation and Process Evaluation|过程评估]]改进等 11 项高分能力虽跨多簇隐含，却缺少将知识视为战略资源的概念串联。
 > 3. **基础理论方法与知识动态视角空白** 属于技术与内容（Technical & Content-related, T&C）维度的知识管理基础概念与方法（T&C 02）以及属于学习与文化促进（Learning & Cultural Facilitation, L&C）维度的知识导向与知识动态意识（L&C 09）两项关键胜任力在 RM Comp 中完全缺失，既未定义知识管理专门方法，亦未界定个体与组织间知识创造、共享与转化动态。
 > 4. **无形劳动吸收与培训失焦隐忧** 隐性表征削弱了关系协调与[[Knowledge Mediation|知识经纪]]在高校招聘、绩效考评与薪酬补偿中的合法性，易使其沦为无形负担并推高倦怠风险，同时令培训供给过度停留在合规与常规操作层面。
@@ -115,7 +114,7 @@ updated: 2026-12-03
 > |---|---|---|
 > | **S&M 07 / 11 / 12** 概念分析、战略思维、责任担当 | 显性 / 显性横向（3 项） | 明确归入认知能力簇（含战略规划、可靠性与可信度等条目） |
 > | **L&C 04 / 05 / 06 / 08** 咨询辅导、人际关系、沟通、团队协作 | 显性 / 显性横向（4 项） | 明确分布于沟通、利益相关者参与、直线管理与人才培养簇 |
-> | **S&M 05 / 08 / 09 / 13 / 15** 组织协调、能力识别、情境意识、组织政治、适应力 | 隐性 / 隐性横向（5 项） | 作为跨领域赋能条件散见于认知能力、专业领域专长、利益相关者参与与直线管理，未单列 |
+> | **S&M 05 / 08 / 09 / 13 / 15** 组织协调、能力识别、情境意识、组织政治、适应力 | 隐性 / 隐性横向（5 项） | 作为跨领域支撑条件散见于认知能力、专业领域专长、利益相关者参与与直线管理，未单列 |
 > | **S&M 10** 制定知识管理战略 | 隐性（无 KM 聚焦） | 跨多簇覆盖一般性战略规划与知识活动，未明确界定专门 KM 战略 |
 > | **T&C 03 / 06** KM 循证评估、依托 KM 改进业务流程 | 隐性 / 无 KM 聚焦（2 项） | 监测评估与流程管理分散于项目监督、技术熟练度、认知能力与专业专长簇 |
 > | **L&C 02 / 03 / 07** 学习导向、解读[[Organizational Culture\|组织文化]]、教学设计能力 | 隐性 / 隐性横向（3 项） | 散见于直线管理（高阶或专家级）、认知能力与利益相关者管理中，缺少独立条目 |
@@ -142,7 +141,7 @@ updated: 2026-12-03
 > | [[European Research Area]] | 事实 | RM Comp 的上位欧洲政策框架，ERA 2022–2027 政策议程直接驱动其研制。 |
 > | [[European Commission]] | 事实 | RM Comp 的正式发布与主导机构。 |
 > | [[Horizon Europe]] | 事实 | 推动欧洲科研资助复杂化并催生科研管理标准化能力需求的核心资助计划。 |
-> | [[Research Administrator]] | 概念 | RM Comp 所规范与赋能的核心职业群体。 |
+> | [[Research Administrator]] | 概念 | RM Comp 所规范与支持的核心职业群体。 |
 > | [[Knowledge Management]] | 概念 | 检验 RM Comp 内容覆盖度与概念显性度的重要分析透镜。 |
 > | [[Blended Professional]] | 概念 | 刻画 RM Comp 所覆盖从业者跨越学术与行政边界的混合职业身份。 |
 > | [[Boundary Spanner]] | 概念 | 揭示科研管理者在框架之外实际承担的[[Knowledge Mediation\|知识经纪]]与跨界连接功能。 |
@@ -151,5 +150,5 @@ updated: 2026-12-03
 
 ---
 
-> [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff and Oliveira (2026)]]：调查欧洲高校 119 名科研管理者并将 20 项高分知识管理胜任力映射至 RM Comp，揭示其 7 项显性、11 项隐性分散与 2 项缺失的结构特征，并建议采用横向贯通修订路径。
+> [!evidence-grid-a] 相关研究索引
+> - [[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff and Oliveira (2026)]] — 调查欧洲高校 119 名科研管理者并将 20 项高分知识管理胜任力映射至 RM Comp，揭示其 7 项显性、11 项隐性分散与 2 项缺失的结构特征，并建议采用横向贯通修订路径。

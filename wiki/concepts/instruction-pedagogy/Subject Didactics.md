@@ -43,7 +43,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-12-02
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 
 ---
@@ -56,7 +56,7 @@ updated: 2026-12-02
 > - **用途** 揭示跨学科实证合成（如[[Visible Learning|可见的学习]]）为何会缺失内容质量指标，并为一般教学原则向具体学科课堂转化及接受可证伪检验提供分析坐标。
 > - **边界** 在结构上区分于跨越全学科的上位[[Didaktik|教学论]]与单一学科分支（如[[History Didactics|历史教学论]]），同时也防止仓促宣称排他性的领域封闭而忽略人文学科共享的学科特征。
 
-> [!citation-card] 学科教学论的学科矩阵与人文学科共享性
+> [!citation-card|notitle] 学科教学论的学科矩阵与人文学科共享性
 > “学科性”究竟意味着什么，每一门文化科学学科教学论都必须从其各自的学科传统与研究矩阵中加以阐明（Demantowsky/Steenblock, 2011）。然而，人们也应警惕在各个学科中草率且错误地宣称独占性的“领域特异性”（vgl. Wineburg, 2001a）。尽管存在各自的学科特色，文化科学各学科之间无疑拥有共享的学科性，英文中的“人文学科（humanities）”一词恰如其分地概括了这一共同基质。[[Argument_Demantowsky_Waldis_2014_HistoryEducation|(Demantowsky & Waldis, 2014, p. 108)]]
 >
 > *Was „Fachlichkeit“ konkret bedeutet, muss jede Didaktik der kulturwissenschaftlichen Fächer aus ihrer jeweiligen disziplinären Tradition und Matrix heraus eigens ausbuchstabieren (Demantowsky/Steenblock 2011). Vor der falschen und vorschnellen Beanspruchung von „Domänenspezifik“ in den einzelnen Unterrichtsfächern sollte man sich allerdings hüten (vgl. Wineburg 2001a). Es gibt – unbeschadet aller Fachspezifik – gewiss eine geteilte Fachlichkeit kulturwissenschaftlicher Fächer, was sich durch den englischsprachigen Begriff der humanities sehr angemessen ausdrücken lässt.*
@@ -104,24 +104,27 @@ updated: 2026-12-02
 > [!claim] von Olberg, H.-J.
 > **学科教学论与一般教学论、领域教学论共同构成当代教学论的分化格局** 德语教学论研究图谱分化为一般性流派教学论（*Richtungs-Didaktiken*）、跨越邻近学科的领域教学论（*Bereichsdidaktiken*）以及锚定单门学科的学科教学论（*Fachdidaktiken*）；由于一般教育科学教学论长期存在经验研究缺口，定量心理学取向与神经教学论得以竞相填补教学设计空间，致使跨学科教学理论自身边界趋于模糊。[[Argument_VonOlberg_2014_GeneralDidactics|(von Olberg, 2014, pp. 62–63)]]
 
+> [!claim] [[Hilbert Meyer|Meyer, H.]]
+> **实证教学分析的学科教学论缺口与教师日常研习路径** [[Hilbert Meyer|希尔伯特·迈耶]]（Hilbert Meyer）从一般教学论与师资培养视角指出，[[Visible Learning|可见的学习]]在系统分析中明显欠缺一般教学论与学科教学论的双重框架，尤其缺乏对教学内容结构化的充分处理（亦见 [[Argument_VonOlberg_2014_GeneralDidactics|von Olberg, 2014]]）；要落实“了解你的影响”，一线教师须在日常专业实践中持续研读一般教学论与各所教学科的学科教学论新著，从学生视角把握学科学习规律。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, pp. 128–129)]]
+
 ---
 
 > [!contrast-table] 所有命题归纳
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
 > | **内容嵌入与分科转译** | 通用教学原则须结合具体学科内容结构、理解深度与多因素交互进行分科操作化与检验 | 学科教学论评价跨学科元分析榜单、课程与问题任务设计 | [[Argument_Demantowsky_Waldis_2014_HistoryEducation\|Demantowsky and Waldis (2014)]]; [[Argument_Reiss_Bernhard_2014_MathematicsEducation\|Reiss and Bernhard (2014)]] |
-> | **学科史错位与制度分化** | 教育心理学主导与 1985–2000 数据滞后掩盖了学科质量指标，且各国师资学科培养结构各异 | 解释实证教学文献的学科空白及德美师培结论外推边界 | [[Argument_Demantowsky_Waldis_2014_HistoryEducation\|Demantowsky and Waldis (2014)]]; [[Argument_VonOlberg_2014_GeneralDidactics\|von Olberg (2014)]] |
+> | **学科史错位与制度分化** | 教育心理学主导与 1985–2000 数据滞后掩盖了学科质量指标，且教学论内部分化与师培研习要求各异 | 解释实证教学文献的学科空白、德美师培外推边界及教师学科研习 | [[Argument_Demantowsky_Waldis_2014_HistoryEducation\|Demantowsky and Waldis (2014)]]; [[Argument_VonOlberg_2014_GeneralDidactics\|von Olberg (2014)]]; [[Argument_Meyer_2014_InterpretingData\|Meyer (2014)]] |
 
 ---
 
 > [!dev-timeline] 概念演变
 > - **1985–2000 — 教育心理学主导的实证教学窗口** 英美教师效能研究主要由教育心理学推动，高校学校学科母体很少介入教学质量实证讨论，形成了日后二阶元分析的数据基础（[[Argument_Demantowsky_Waldis_2014_HistoryEducation|Demantowsky & Waldis, 2014, pp. 107–108]]）。
 > - **1995 年以后 — 领域特异性转向与学科教学论实证兴起** 伴随发展心理学确立领域特异性转向（Sodian, 1995），德语区[[History Didactics|历史教学论]]与数学教学论等学科教学论分支逐步推进围绕学科思维、能力阶梯与教师专业化的实证研究（[[Argument_Demantowsky_Waldis_2014_HistoryEducation|Demantowsky & Waldis, 2014, pp. 107–108, 111–112]]）。
-> - **2008–2014 — 借国际比对与《可见的学习》讨论深化制度反思** 依托 TEDS-M 2008 等国际师资比较发现德美数学师培课程显著有别（[[Argument_Reiss_Bernhard_2014_MathematicsEducation|Reiss & Bernhard, 2014, p. 98]]），并借助哈蒂研究德语译本引发一般教学论与各门学科教学论关于学科质量指标、因素交互与师资培养短板的系统对话（[[Argument_VonOlberg_2014_GeneralDidactics|von Olberg, 2014, pp. 62–63]]；[[Argument_Demantowsky_Waldis_2014_HistoryEducation|Demantowsky & Waldis, 2014, pp. 101–114]]）。
+> - **2008–2014 — 借国际比对与《可见的学习》讨论深化制度反思** 依托 TEDS-M 2008 等国际师资比较发现德美数学师培课程显著有别（[[Argument_Reiss_Bernhard_2014_MathematicsEducation|Reiss & Bernhard, 2014, p. 98]]），并借助哈蒂研究德语译本引发一般教学论与各门学科教学论关于学科质量指标、因素交互、内容结构化缺口与教师专业研习的系统对话（[[Argument_VonOlberg_2014_GeneralDidactics|von Olberg, 2014, pp. 62–63]]；[[Argument_Demantowsky_Waldis_2014_HistoryEducation|Demantowsky & Waldis, 2014, pp. 101–114]]；[[Argument_Meyer_2014_InterpretingData|Meyer, 2014, pp. 128–129]]）。
 
 ---
 
-> [!warning] 适用局限
+> [!warning|limits] 适用局限
 > - **防备排他性的领域封闭** 各门学科强调自身学科性时，须避免草率将跨学科或人文科学共享的认知机制排他化，应识别人文社会学科共享的学科基础（[[Argument_Demantowsky_Waldis_2014_HistoryEducation|Demantowsky & Waldis, 2014, p. 108]]）。
 > - **个案学科外推限制** 不同学科在实证传统、问题任务形态与测验工具上差异显著，数学教学论或历史教学论中的发现需在各自领域独立检验后再作横向概括（[[Argument_Reiss_Bernhard_2014_MathematicsEducation|Reiss & Bernhard, 2014, p. 90]]）。
 > - **实证补充的长期视域** 真正源自各门学科教学论的新教学质量指标对既有跨学科元分析模型的修正，尚需依托长周期实证研究积累方能逐步兑现（[[Argument_Demantowsky_Waldis_2014_HistoryEducation|Demantowsky & Waldis, 2014, pp. 107–108]]）。
@@ -138,6 +141,7 @@ updated: 2026-12-02
 > | [[Empirische Unterrichtsforschung]] | 概念 | 源自教育心理学传统的实证教学研究路径，与学科教学论共同构成当代课堂研究的两大支柱。 |
 > | [[Visible Learning]] | 概念 | 激发德语区学科教学论重审学科质量指标缺口与分科可证伪检验的跨学科综合模型。 |
 > | [[Hans-Joachim von Olberg]] | 人物 | 将一般教学论与学科教学论、领域教学论并置梳理当代教学论分化格局的学者。 |
+> | [[Hilbert Meyer]] | 人物 | 指出《可见的学习》欠缺一般与学科教学论框架，并将研读学科教学论列为教师日常工作路径的教育学者。[[Argument_Meyer_2014_InterpretingData\|(Meyer, 2014, pp. 128–129)]] |
 > | [[John Hattie]] | 人物 | 其《可见的学习》引发德语区关于通用教学因素与学科性张力争论的核心代表学者。 |
 > | [[Bologna Process]] | 事实 | 影响欧洲高校各学科师资培养与考核制度结构的跨国高教改革框架。 |
 
@@ -147,3 +151,4 @@ updated: 2026-12-02
 > - [[Argument_Demantowsky_Waldis_2014_HistoryEducation|Demantowsky and Waldis (2014)]] — 从历史教学论剖析通用高效因素中实质学科指标空白的学科史与数据时滞根源，界定分科转译与可证伪检验使命（pp. 101–116）。
 > - [[Argument_Reiss_Bernhard_2014_MathematicsEducation|Reiss and Bernhard (2014)]] — 立足数学教学论拆解《可见的学习》问题解决类因子的统计归类假象，论证理论驱动与国别师培校准确定的必要性（pp. 89–98）。
 > - [[Argument_VonOlberg_2014_GeneralDidactics|von Olberg (2014)]] — 在当代教学论知识形式谱系中厘清一般教学论、领域教学论与学科教学论的分化及实证接口（pp. 62–63）。
+> - [[Argument_Meyer_2014_InterpretingData|Meyer (2014)]] — 指出《可见的学习》欠缺一般与学科教学论框架及内容结构化维度，并将持续研读学科教学论列为教师理解学生学习的日常路径（pp. 128–129）。
