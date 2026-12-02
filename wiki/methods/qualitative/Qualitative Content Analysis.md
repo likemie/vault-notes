@@ -9,7 +9,7 @@ summary: "将规则主导的系统性程序与质性诠释深度融合的文本�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 41
+method_related_count: 40
 method_related_level: 4
 method_related_stars: "💎⭐"
 method_related_color: "#dbeafe"
@@ -39,7 +39,6 @@ related_concepts:
   - "[[China Competence]]"
   - "[[De-risking]]"
   - "[[Transnational Education]]"
-  - "[[Knowledge Management]]"
 related_theories:
   - "[[Decolonial Geopolitics of Knowledge]]"
 related_methods:
@@ -163,4 +162,4 @@ updated: 2026-12-03
 > - [[Argument_Hippach-Schneider_Rieder_2022_RCIE|Hippach-Schneider and Rieder (2022, p. 626)]] — 运用 Mayring 归纳总结性质性内容分析法处理德瑞两国 16 场职教专家访谈逐字稿，提取数字化转型中行动者诉求与利益博弈范畴。
 > - [[Argument_Luo_2026_IFDCK|Luo (2026)]] — 运用 Mayring 质性内容分析法对 2015 至 2024 年间德国联邦对华政策文本、资助指南与智库报告系统编码，重构“[[China Competence|中国能力]]”从合作建构向[[De-risking|去风险]]安全治理的动态演化。
 > - [[Argument_Santos_Silova_2026_Discourse|Santos and Silova (2026)]] — 运用 Mayring (2014) 质性内容分析法处理 23 位[[Transnational Education|跨国教育]]专家访谈文本与国际组织政策公文，解构全球学习危机话语的权力逻辑。
-> - [[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff and Oliveira (2026)]] — 运用 Mayring (2022) 质性内容分析将调查识别的 20 项高重要度[[Knowledge Management|知识管理胜任力]]系统映射至[[European Competence Framework for Research Managers|欧洲科研管理者胜任力框架]]（RM Comp），编码划分为显性、隐性与缺失三类表征。
+> - [[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff and Oliveira (2026)]] — 阶段一有目的归纳 TFPL、Saito 与 GfWM 三套框架为 29 项高校活动指标，阶段三依 Mayring (2022) 将 20 项高分能力映射编码为[[European Competence Framework for Research Managers|RM Comp]] 中的显性、隐性与缺失表征。

@@ -12,7 +12,7 @@ summary: "通过互联网进行数据收集的调查方式，成本低、速度�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 27
+method_related_count: 26
 method_related_level: 2
 method_related_stars: "⭐⭐"
 method_related_color: "#dcfce7"
@@ -35,7 +35,6 @@ related_concepts:
   - "[[Informed Consent]]"
   - "[[Study Population and Sample]]"
   - "[[Causality]]"
-  - "[[Research Administrator]]"
 related_methods:
   - "[[Questionnaire]]"
   - "[[Trend Study]]"
@@ -204,4 +203,4 @@ Reips (2002a)的两项核心策略至今仍是提高在线调查回应率的基�
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch13\|Cohen et al. (2011d)]] — 系统讨论了互联网调查的设计原则、技术问题、抽样挑战、伦理问题及提高回应率的策略（表 13.3）。
 > - [[Argument_Brown_Greany_2018_LPS\|Brown and Greany (2018)]] — 以 Survey Monkey 编制[[Questionnaire\|问卷]]并经各校校长以电子方式分发至所有 [[Research Learning Communities\|RLC]] 学校与对照学校，在两周的调查期内（2014 年 10 月 2 日至 19 日）回收 797 份应答。
-> - [[Argument_Hofinghoff_Oliveira_2026_JRMA\|Höfinghoff and Oliveira (2026)]] — 依托 SoSci Survey 平台开展五周跨国计算机辅助网络调查（CAWI），结合专业协会邮件组与 LinkedIn 分发回收欧洲高校 119 名[[Research Administrator\|科研管理者]]完全填答样本。
+> - [[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff and Oliveira (2026)]] — 基于 SoSci Survey 与预测试编制 29 项李克特[[Questionnaire|问卷]]，经 EARMA 等网络五周滚雪球分发并按 GDPR 匿名控制回收 119 份完卷，行非参数检验。
