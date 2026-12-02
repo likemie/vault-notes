@@ -63,7 +63,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-13
-updated: "2026-11-22"
+updated: 2026-12-03
 ---
 
 ---
@@ -71,7 +71,7 @@ updated: "2026-11-22"
 > [!def] Ontology
 > **本体论（Ontology）** 是关于实在本质与事物性质的元理论假设（assumptions about the nature of reality and the nature of things；Hitchcock & Hughes, 1995, p. 21）。在社会科学研究哲学中，它聚焦于社会现象究竟是独立于人类知觉的外在客观实体（实在论），还是人类个体意识与语言符号建构的心灵产物（唯名论/观念论；Burrell & Morgan, 1979）；在教育心理学与学习科学中，它指代个体学习者对知识属性（如[[Simplicity of Knowledge\|知识的简单性]]与确定性）进行排他性分类的心智认知系统[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01\|(Cohen et al., 2011, p. 115)]][[Argument_Greene_2010_JEP\|(Greene et al., 2010, p. 237)]]。
 
-> [!concept-lens] 概念透镜
+> [!concept-lens|notitle] 概念透镜
 > - **含义（哲学视角）** 回答“被研究现象的本质是什么”——社会世界是客观外在于主体的硬性实体，还是主体间赋予意义建构的发明物。
 > - **含义（心理视角）** 探讨个体心智如何对知识本质进行范畴分类（表征为静态实体、动态过程或情境关系）。
 > - **用途** 为研究者选定[[Paradigm\|范式]]提供本体基石，从源头决定[[Epistemology\|认识论]]进路与方法论规程；为教育者诊断学生的[[Epistemological Beliefs\|认识论信念]]与概念改变障碍提供分析工具。
@@ -176,13 +176,13 @@ updated: "2026-11-22"
 > - **20世纪中叶 — 组织与方法论[[Paradigm\|范式]]确立** 进入社会科学研究方法论领域，成为划分[[Positivism\|实证主义]]、[[Interpretive Paradigm\|诠释范式]]与[[Critical Theory\|批判理论]]的底层分水岭，建构起从[[Axiology\|价值论]]到本体论、再到[[Epistemology\|认识论]]与方法论的衍生链条（Hitchcock & Hughes, 1995; Burrell & Morgan, 1979）。
 > - **1970年代 — 组织实在观念论革命** Greenfield（1975）以观念论颠覆组织实在论，确立教育组织为行动者主观发明的社会实在。
 > - **2010年代 — 认知心理学转向** 被引入教育心理学与学习科学，剥离出独立的“本体论认知”（Ontological Cognition）维度，揭示学习者关于知识属性分类的[[Domain Specificity\|领域特殊性]]心智演进（[[Argument_Greene_2010_JEP\|Greene et al., 2010]]）。
-> - **当代前沿 — [[Complexity Theory\|复杂性理论]]动态[[Emergence\|涌现]]** 复杂适应系统（[[Chinese Academy of Sciences|CAS]]）彻底解构机械静态实在观，确立实在具有动态生成、自组织临界与非线性共生属性（Kuhn, 2007）。
+> - **当代前沿 — [[Complexity Theory\|复杂性理论]]动态[[Emergence\|涌现]]** 复杂适应系统（Complex Adaptive Systems）彻底解构机械静态实在观，确立实在具有动态生成、自组织临界与非线性共生属性（Kuhn, 2007）。
 > - **2024年 — 非西方开放空间本体论拓展** [[Argument_Chou_Demiryol_2024_HE|Chou and Demiryol (2024)]] 将非西方“天下”哲学引入全球高等教育与[[Knowledge Power|知识权力]]分析，提出超越主权国家领土实体二元对立的开放空间本体论（open spatial ontology），确立多边共生与网络互嵌的全球秩序本体图景。
 > - **2025年 — 比较教育大写背景的关系性本体论确立** [[Argument_Volmari_2025_CE|Volmari et al. (2025)]] 突破传统将民族国家视作外在固定物理容器的被动实在观，确立制度背景是由政策行动者、知识证据网络与跨国流动话语相互装配与纠缠而动态生成的社会实在（Context；pp. 531, 542–544）。
 
 ---
 
-> [!debates] 学术争议
+> [!debates|notitle] 学术争议
 >
 > > [!axis] 客观实在论 vs 唯名论与社会建构
 > > 争论社会现实是外在硬性的客观规律，还是主体意义赋予与语言符号的发明物。
@@ -196,23 +196,23 @@ updated: "2026-11-22"
 > > - **传统小写背景观** 将民族国家和学校体制视为外在于干预措施的给定容器或控制变量。
 > > - **关系性大写背景观（[[Argument_Volmari_2025_CE|Volmari et al., 2025]]）** 论证背景是由政策行动者、证据网络与跨国流动话语相互装配与纠缠而动态生成的社会实在（Context），超越外在物理容器的设想。
 
-> [!tension] 核心张力
+> [!tension|notitle] 核心张力
 > - **实在论（Realism）** 坚信客体具有独立于知觉者的客观硬质存在，不以人类意志为转移；社会结构与组织是客观实体。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01|(Cohen et al., 2011, p. 115)]]
 > - **唯名论（Nominalism）** 坚信概念与范畴仅是人类指称事物的语言标签；外部世界不存在独立于知觉者的实体，社会现实是主体意义赋予的产物。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01|(Cohen et al., 2011, p. 115)]]
 
-> [!warning] 适用局限
+> [!warning|limits] 适用局限
 > 本体论假设界定实在的存在范畴与基本属性，不可直接代替认识论探究标准与具体方法论程序；在具体研究设计中，过于执念于抽象本体论对立容易陷入认识论僵局，阻碍跨范式协作与多源经验证据的审议互补。
 
 ---
 
 > [!empirical-divider]
 
-> [!ref-table]- 其他实证结果
+> [!ref-table]- 其他实证结果（无效应量）
 > <span class="concept-other-empirical-table-marker" aria-hidden="true"></span>
 >
-> | 研究 | 样本与情境 | 研究设计 | [[Variable\|变量]]或指标 | 关键结果 | 不确定性或显著性 | 解释边界 |
+> | 研究 | 样本与情境 | 研究设计 | [[Variable\|变量]]或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
 > |---|---|---|---|---|---|---|
-> | [[Argument_Greene_2010_JEP\|Greene et al. (2010)]] | 740名美国中学生至研究生 | 定量[[Questionnaire\|问卷调查]] | 本体论认知得分（衡量对知识是否“简单且确定”的信念，分数越高越坚信知识是简单的客观事实） | 数学领域的本体论评分（$M=3.35, SD=0.74$）显著高于历史领域（$M=3.09, SD=0.74$）。 | $p < .05$ | 表明学生在面对不同学科时，其本体论认知呈现出[[Domain Specificity\|领域特殊性]]，通常认为数学知识的本体比历史知识更加“客观且不可动摇”。 |
+> | [[Argument_Greene_2010_JEP\|Greene et al. (2010)]] | $N = 740$ 名美国中学生至研究生 | 定量[[Questionnaire\|问卷调查]] | 本体论认知得分（衡量对知识是否“简单且确定”的信念，分数越高越坚信知识是简单的客观事实） | 数学领域本体论评分（$M = 3.35, SD = 0.74$）高于历史领域（$M = 3.09, SD = 0.74$） | $p < .05$ | 表明学生在面对不同学科时，其本体论认知呈现出[[Domain Specificity\|领域特殊性]]，通常认为数学知识的本体比历史知识更加“客观且不可动摇”。 |
 
 ---
 
@@ -229,7 +229,7 @@ updated: "2026-11-22"
 
 ---
 
-> [!evidence-grid] 相关研究索引
+> [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01\|Cohen et al. (2011)]] — 详细阐述了本体论在五层研究框架中的基石地位，剖析了 Burrell & Morgan 的实在论–[[Nominalism\|唯名论]]连续统与 Greenfield 组织替代架构。
 > - [[Argument_Greene_2010_JEP\|Greene et al. (2010)]] — 将本体论从哲学[[Paradigm\|范式]]引入个体认知发展测量，实证检验了学习者在不同学科领域中的本体论认知特征。
 > - [[Argument_Larsen_2019_EducSci|Larsen (2019)]] — 依托具身认知与[[Phenomenology|现象学]]划分经验[[Epistemology|认识论]]与存在本体论界限，批判将活生生的具身学习降解为标准化量化指标的本体论扁平化（pp. 3–6）。

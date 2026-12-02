@@ -2031,6 +2031,18 @@
     {
       "sentence": "**张力** 现有知识管理胜任力模型主要源于企业或非欧洲场景，未贴合高校科研支持情境；而科研管理文献与 RM Comp 虽高频涉及边界跨越与成果转化，却长期缺少知识管理概念框架的统整，造成实践重心与制度表述相互错位。",
       "target": "wiki/concepts/research-methodology/Document.md"
+    },
+    {
+      "sentence": "**最终有效样本规模**",
+      "target": "wiki/concepts/research-methodology/Effective Sample Size.md"
+    },
+    {
+      "sentence": "在日本先端科学技术大学院大学学位研究中经过严格检验的学术化体系",
+      "target": "wiki/concepts/educational-policy-reform/Academisation.md"
+    },
+    {
+      "sentence": "如果问卷直接采用本体论知识规划或超文本组织转化等高度抽象的学术概念发问，承担项目申报支持与经费合规审核的一线从业者往往难以准确对接自身职责。",
+      "target": "wiki/concepts/educational-philosophy/Ontology.md"
     }
   ]
 }

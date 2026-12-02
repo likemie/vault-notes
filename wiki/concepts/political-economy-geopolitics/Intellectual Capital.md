@@ -66,7 +66,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-05
-updated: 2026-11-03
+updated: 2026-12-03
 ---
 
 ---
@@ -172,42 +172,42 @@ updated: 2026-11-03
 
 ---
 
-> [!warning] 测量难度与指标替代偏误
-> 由于智力资本具有极强的无形性、情境依附性与外溢性，传统统计学往往退而求其次，以正规 R&D 经费支出或专利数量作为代理指标；Freeman 警告这种做法容易引发盲目攀比研发排名的技术官僚偏误，忽略生产现场工艺经验与普通技工的实际技能水平。[[Argument_Freeman_1995_CJE|(Freeman, 1995, pp. 9–11)]]
-
-> [!warning] 市场价值信号失真与社会价值脱节
-> 自由市场对软件与工程智力资本的估值往往由风险投资与消费广告流量所决定；这导致能够创造巨大商业市值的消费级算法开发人员获得极高的资本回报，而投身国防硬件、公共卫生与基础科学的智力资本受到市场冷落，引发国家关键领域的智力资源匮乏。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch01|(Karp & Zamiska, 2025, pp. 9–10)]]
+> [!warning|limits] 适用局限
+> - **测量难度与指标替代偏误** 由于智力资本具有极强的无形性、情境依附性与外溢性，传统统计学往往退而求其次，以正规 R&D 经费支出或专利数量作为代理指标；Freeman 警告这种做法容易引发盲目攀比研发排名的技术官僚偏误，忽略生产现场工艺经验与普通技工的实际技能水平。[[Argument_Freeman_1995_CJE|(Freeman, 1995, pp. 9–11)]]
+> - **市场价值信号失真与社会价值脱节** 自由市场对软件与工程智力资本的估值往往由风险投资与消费广告流量所决定；这导致能够创造巨大商业市值的消费级算法开发人员获得极高的资本回报，而投身国防硬件、公共卫生与基础科学的智力资本受到市场冷落，引发国家关键领域的智力资源匮乏。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch01|(Karp & Zamiska, 2025, pp. 9–10)]]
 
 ---
 
 > [!empirical-divider]
 
-> [!ref-table]- 智力资本投入与国家创新能力实证指标对比（1980s）
+> [!ref-table]- 智力资本投入与国家创新能力实证指标对比
 > <span class="concept-other-empirical-table-marker" aria-hidden="true"></span>
 >
 > | 研究 | 样本与情境 | 研究设计 | [[Variable\|变量]]或指标 | 原始统计结果（无[[Effect Size\|效应量]]） | 不确定性或显著性 | 解释边界 |
 > |---|---|---|---|---|---|---|
 > | [[Argument_Freeman_1995_CJE\|Freeman (1995)]] | 巴西与韩国（1980 年代） | 跨国历史比较与多维制度指标对照 | 高等教育入学率、工科生占人口比、企业研发占比、数控机床与专利 | 韩国高教入学率达 32%（巴西 11%）；工科生占比达 0.54%（巴西 0.13%）；企业研发占 65%（巴西 30%）；美获批专利数 159 件（巴西 36 件） | — | 强力印证了智力资本与工程技术人才基础直接决定了后发国家应对技术[[Paradigm\|范式]]转型的承接能力 |
 > | [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch01\|Karp & Zamiska (2025)]] | 现代硅谷头部科技企业收入结构与人才投向（2010s–2020s） | 产业演化与政治经济学分析 | 广告营收占比、工程师资源分配、防务/公共合作意愿 | 头部科技巨头（如 Alphabet）广告营收长期占总营收 80% 以上；海量顶尖计算机人才集中于照片分享、短视频及送餐算法优化 | 行业财务数据与政策案例 | 揭示了晚期资本主义市场激励下国家顶尖工程智力资本向浅层消费领域的结构性错配 |
+> | [[Argument_Hofinghoff_Oliveira_2026_JRMA\|Höfinghoff and Oliveira (2026)]] | 欧洲高校 $N = 119$ 名科研管理者（单项 $n = 118$） | 标准化五点李克特网络问卷调查 | 评估单位知识资产与智力资本条目（S&M Item 4）重要度均值 | $M = 3.42$（$SD = 1.143$），处于战略与管理簇（均值 $3.74$）十项活动中的第 7 位 | — | 反映高校科研支持岗位认为企业化智力资本测度不及流程改进与人际赋能直接适用 |
 
 ---
 
-> [!evidence-grid-a] 相关研究索引
-> - [[Argument_Freeman_1995_CJE|Freeman (1995)]] — 溯源[[Friedrich List|李斯特]]智力资本理论，结合德、美、日、韩等国追赶历程，论证国家教育与技术学习网络是不可替代的增长引擎。
-> - [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch01|Karp & Zamiska (2025)]] — 剖析硅谷技术生态从冷战国家战略合作向消费主义撤退的历史演变，警示顶尖工程智力资本脱离国家核心使命的系统性风险。
-
----
-
-> [!entry-map] 相关条目网络
+> [!entry-map] 条目关联
 >
-> | 条目 | 类型 | 理论与实践关联说明 |
-> |:---|:---|:---|
-> | [[Technological Republic]] | Concept | 智力资本是构建技术共和国与维系国家战略[[Competitiveness\|竞争力]]的核心人力与认知支柱。 |
-> | [[Public Value]] | Concept | 引导智力资本服务于公共健康、国防与教育是实现技术公共价值的核心路径。 |
-> | [[Innovation Desert]] | Concept | 智力资本从公共部门大面积撤退并被消费软件吸纳，直接加剧了公共治理的创新荒漠。 |
-> | [[National Innovation System]] | Concept | 智力资本的积累与增殖依赖于国家[[Systems of Innovation\|创新系统]]内部产学研及政府的制度化协同。 |
-> | [[Human Capital Theory]] | Theory | 智力资本理论批判并超越的微观新古典人力资本[[Paradigm\|范式]]。 |
-> | [[Friedrich List]] | Person | 率先提出精神/智力资本（Mental/Intellectual Capital）概念的经济学家。 |
-> | [[Chris Freeman]] | Person | 将李斯特智力资本理论重新引入现代[[Evolutionary Economics\|演化经济学]]与国家创新系统的学者。 |
-> | [[Alexander Karp]] | Person | 批判硅谷智力资本被浅层消费主义吸纳并主张重塑国家工程使命的理论家与实践者。 |
-> | [[Nicholas Zamiska]] | Person | 共同提出技术共和国命题并剖析顶尖工程师国家使命认同演变的学者。 |
+> | 条目 | 类型 | 关系 |
+> |:-----|:-----|:-----|
+> | [[Technological Republic]] | 概念 | 智力资本是构建技术共和国与维系国家战略[[Competitiveness\|竞争力]]的核心人力与认知支柱。 |
+> | [[Public Value]] | 概念 | 引导智力资本服务于公共健康、国防与教育是实现技术公共价值的核心路径。 |
+> | [[Innovation Desert]] | 概念 | 智力资本从公共部门大面积撤退并被消费软件吸纳，直接加剧了公共治理的创新荒漠。 |
+> | [[National Innovation System]] | 概念 | 智力资本的积累与增殖依赖于国家[[Systems of Innovation\|创新系统]]内部产学研及政府的制度化协同。 |
+> | [[Human Capital Theory]] | 理论 | 智力资本理论批判并超越的微观新古典人力资本[[Paradigm\|范式]]。 |
+> | [[Friedrich List]] | 人物 | 率先提出精神/智力资本（Mental/Intellectual Capital）概念的经济学家。 |
+> | [[Chris Freeman]] | 人物 | 将李斯特智力资本理论重新引入现代[[Evolutionary Economics\|演化经济学]]与国家创新系统的学者。 |
+> | [[Alexander Karp]] | 人物 | 批判硅谷智力资本被浅层消费主义吸纳并主张重塑国家工程使命的理论家与实践者。 |
+> | [[Nicholas Zamiska]] | 人物 | 共同提出技术共和国命题并剖析顶尖工程师国家使命认同演变的学者。 |
+
+---
+
+> [!evidence-grid-a|notitle] 相关研究索引
+> - [[Argument_Freeman_1995_CJE|Freeman (1995)]]：溯源[[Friedrich List|李斯特]]智力资本理论，结合德、美、日、韩等国追赶历程，论证国家教育与技术学习网络是不可替代的增长引擎。
+> - [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch01|Karp & Zamiska (2025)]]：剖析硅谷技术生态从冷战国家战略合作向消费主义撤退的历史演变，警示顶尖工程智力资本脱离国家核心使命的系统性风险。
+> - [[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff and Oliveira (2026)]]：调查欧洲高校 119 名科研管理者发现，偏企业评估色彩的智力资本测度（$M = 3.42$）显著低于日常流程改进与学习促进。
