@@ -90,18 +90,18 @@ updated: 2026-12-03
 > |---|---|---|---|
 > | **分析层次** | 组织制度、惯例、流程与战略架构层 | 从业者个体的知识认知、关系技能与协同行为倾向 | 软件平台、数据库、数字仓储与技术接口层 |
 > | **知识形态** | 兼顾显性制度资产与嵌入实践中的[[Tacit Knowledge\|默会知识]] | 侧重流程理解、情境判断、人际促进与知识转化行动 | 主要存储与检索结构化、可编码的显性信息与数据 |
-> | **核心目标** | 维系长期组织记忆、建设学习型组织与应对[[VUCA\|VUCA]]环境 | 在具体岗位（如[[Research Administrator\|科研管理]]）中疏通跨边界知识流动 | 提升文档归档、检索响应与行政合规自动化效率 |
+> | **核心目标** | 维系长期组织记忆、建设学习型组织与应对[[VUCA\|易变、不确定、复杂且模糊（Volatile, Uncertain, Complex, and Ambiguous, VUCA）]]环境 | 在具体岗位（如[[Research Administrator\|科研管理]]）中疏通跨边界知识流动 | 提升文档归档、检索响应与行政合规自动化效率 |
 > | **主要限制** | 易受高校学科孤岛、时间激励匮乏与顶层战略缺位阻滞 | 若缺乏胜任力框架与绩效认可，易沦为增加倦怠的无形劳动 | 缺乏信任文化与人际促进机制时难以触发实质性经验共享 |
 
 ---
 
 > [!feature] 核心要素
 > - **六大核心知识过程** 涵盖知识识别、获取、开发、共享、应用与保存（Probst et al., 2012），在高校场景下同时支撑校级战略规划、资助决策、课程研制与科研全周期管理（Kidwell et al., 2000; Gourova et al., 2013）。
-> - **显隐性知识转化与超文本连接（SECI & Hypertext）** 依野中郁次郎（Nonaka, 1994, p. 20）与 Nonaka and Takeuchi (1995, p. 170) 模型，知识在社会化、外显化、组合化与内隐化间循环生成，并经由超文本组织结构将临时项目团队生成的经验反馈嵌入持久的机构知识库。
-> - **战略与管理胜任力簇（Strategic & Managerial）** 包括研判外部环境以预判未来知识需求、识别组织单元能力缺口、分析改进跨部门工作流程、平衡多方机构利益、评估[[Intellectual Capital|智力资本]]以及制定知识管理战略。
-> - **技术与内容胜任力簇（Technical & Content-related）** 包括理解机构知识与信息流转过程、运用基础知识管理方法、应对伦理法律合规、编排机构政策指南、捕捉保存专长，以及运维数字系统、仓储与人工智能应用。
-> - **学习与文化促进胜任力簇（Learning & Cultural Facilitation）** 包括提供培训教练与学习机会、担任[[Boundary Spanner|知识经纪人]]连接人员与利益相关者、培育开放共享文化、尊重知识产权与学术诚信、建设跨职能团队与[[Communities of Practice|实践共同体]]及组织项目经验复盘（[[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff & Oliveira, 2026]]）。
-> - **社会文化赋能条件与学习型组织基准** ISO 30401:2018 知识管理标准（International Organization for Standardization, 2018, pp. 6–7）与彼得·圣吉（Senge, 1990, p. 1）学习型组织理论一致强调，系统思维、共同反思、信任氛围与领导支持决定知识内化与跨边界共享的实际成效（Lee & Choi, 2003, pp. 188ff; Tian et al., 2009, pp. 86–90; Rego et al., 2009, pp. 39–43）。
+> - **显隐性知识转化与超文本连接** 依野中郁次郎（Nonaka, 1994, p. 20）提出的社会化、外显化、组合化与内隐化知识转化模型（Socialization, Externalization, Combination, and Internalization, SECI）及 Nonaka and Takeuchi (1995, p. 170) 的超文本组织理论，知识在循环转化中生成，并经由双层结构将临时项目团队生成的经验反馈嵌入持久机构知识库。
+> - **战略与管理胜任力簇（Strategic & Managerial, S&M）** 包括研判外部环境以预判未来知识需求、识别组织单元能力缺口、分析改进跨部门工作流程、平衡多方机构利益、评估[[Intellectual Capital|智力资本]]以及制定知识管理战略。
+> - **技术与内容胜任力簇（Technical & Content-related, T&C）** 包括理解机构知识与信息流转过程、运用基础知识管理方法、应对伦理法律合规、编排机构政策指南、捕捉保存专长，以及运维数字系统、仓储与人工智能应用。
+> - **学习与文化促进胜任力簇（Learning & Cultural Facilitation, L&C）** 包括提供培训教练与学习机会、担任[[Boundary Spanner|知识经纪人]]连接人员与利益相关者、培育开放共享文化、尊重知识产权与学术诚信、建设跨职能团队与[[Communities of Practice|实践共同体]]及组织项目经验复盘（[[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff & Oliveira, 2026]]）。
+> - **社会文化赋能条件与学习型组织基准** 国际标准化组织（International Organization for Standardization, ISO）颁布的 ISO 30401:2018 知识管理标准（International Organization for Standardization, 2018, pp. 6–7）与彼得·圣吉（Senge, 1990, p. 1）学习型组织理论一致强调，系统思维、共同反思、信任氛围与领导支持决定知识内化与跨边界共享的实际成效（Lee & Choi, 2003, pp. 188ff; Tian et al., 2009, pp. 86–90; Rego et al., 2009, pp. 39–43）。
 
 > [!logic-map]- 要素关系
 > ```mermaid
@@ -119,7 +119,7 @@ updated: 2026-12-03
 > **项目化碎片风险与组织记忆整合** 阐明当代大学在外部竞争性资助主导下转向项目制科研组织后何以诱发经验割裂，以及知识管理机制如何衔接临时项目与长期组织能力。
 
 > [!claim] [[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff and Oliveira (2026)]]
-> **项目化张力下的知识转化与边界协调机制** 伴随[[New Public Management|新公共管理]]、[[Academic Capitalism|学术资本主义]]、[[Entrepreneurial University|创业型大学]]与知识工作 4.0（Knowledge Work 4.0）推进，高校科研日益以临时性、跨学科的外部资助项目形式组织。项目制虽然强化了跨界合作与响应弹性，却使科学发现与[[Procedural Knowledge|程序性知识]]离散于短期项目团队之中；当资助周期结束或骨干人员流动时，过程经验教训难以跨项目留存，引发知识碎片化与组织流失（Kasvi et al., 2003; Sokhanvar et al., 2014; Schindler, 2001）。依据 Nonaka (1994) 的 SECI 模型与超文本组织模型，高校唯有依靠制度化的知识协调实践，将项目场景中生成的新鲜体验转化为共享惯例，方能在[[VUCA]]环境中维持学习型组织的制度连续性（Nonaka & Takeuchi, 1995; [[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff & Oliveira, 2026]]）。
+> **项目化张力下的知识转化与边界协调机制** 伴随[[New Public Management|新公共管理]]、[[Academic Capitalism|学术资本主义]]、[[Entrepreneurial University|创业型大学]]与知识工作 4.0 推进，高校科研日益以临时性、跨学科的外部资助项目形式组织。项目制虽然强化了跨界合作与响应弹性，却使科学发现与[[Procedural Knowledge|程序性知识]]离散于短期项目团队之中；当资助周期结束或骨干人员流动时，过程经验教训难以跨项目留存，引发知识碎片化与组织流失（Kasvi et al., 2003; Sokhanvar et al., 2014; Schindler, 2001）。依据 Nonaka (1994) 的 SECI 模型与超文本组织模型，高校唯有依靠制度化的知识协调实践，将项目场景中生成的新鲜体验转化为共享惯例，方能在[[VUCA]]环境中维持学习型组织的制度连续性（Nonaka & Takeuchi, 1995; [[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff & Oliveira, 2026]]）。
 
 ---
 
@@ -135,7 +135,7 @@ updated: 2026-12-03
 > **制度壁垒与概念可见度缺口** 解释为何高等教育机构普遍认可知识管理价值却制度化程度落后于企业部门，以及框架命名缺位如何损害从业者权益。
 
 > [!claim] [[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff and Oliveira (2026)]]
-> **跨界协调劳动的制度隐形化与倦怠传导** 相较企业界，高等教育机构深受学科孤岛文化、时间激励匮乏、领导层协调承诺不足及整体知识战略缺位制约（Tian et al., 2009; Rego et al., 2009; Quarchioni et al., 2020; Asiedu et al., 2022）。在这一背景下，诸如[[European Competence Framework for Research Managers|欧洲科研管理者胜任力框架]]（RM Comp）等官方能力标准若仅将组织协调、文化解读与学习导向以隐性跨领域词汇嵌入条文，同时忽略知识管理基础概念与知识动态规律，就会剥夺此类协调工作的制度可见度。结果是，大量关系促进与知识经纪劳动在缺少岗位明晰界定与绩效奖酬的条件下被非正式吸收到繁忙的常规职务之中，进而加重职业倦怠与[[Brain Drain|人才流失]]风险（[[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff & Oliveira, 2026]]）。
+> **跨界协调劳动的制度隐形化与倦怠传导** 相较企业界，高等教育机构深受学科孤岛文化、时间激励匮乏、领导层协调承诺不足及整体知识战略缺位制约（Tian et al., 2009; Rego et al., 2009; Quarchioni et al., 2020; Asiedu et al., 2022）。在这一背景下，诸如[[European Competence Framework for Research Managers|欧洲科研管理者胜任力框架]]（European Competence Framework for Research Managers, RM Comp）等官方能力标准若仅将组织协调、文化解读与学习导向以隐性跨领域词汇嵌入条文，同时忽略知识管理基础概念与知识动态规律，就会剥夺此类协调工作的制度可见度。结果是，大量关系促进与知识经纪劳动在缺少岗位明晰界定与绩效奖酬的条件下被非正式吸收到繁忙的常规职务之中，进而加重职业倦怠与[[Brain Drain|人才流失]]风险（[[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff & Oliveira, 2026]]）。
 
 ---
 
@@ -150,9 +150,9 @@ updated: 2026-12-03
 
 > [!dev-timeline] 概念演变
 > - **1990s — 多[[Discipline-Based Theory|学科理论]]形成期** 知识管理吸收管理学、组织理论、信息学与社会心理学资源起步，代表性早期理论包括彼得·圣吉（Senge, 1990, p. 1）学习型组织、野中郁次郎（Nonaka, 1994, p. 20）SECI 模型与超文本组织模型（Nonaka & Takeuchi, 1995, p. 170）、普罗布斯特（Probst, 1998）知识循环、诺思（North, 1998）知识市场，以及 Davenport and Prusak (1998, p. 5) [[Working Knowledge|工作知识]]观。
-> - **1999–2007 — 知识管理胜任力框架[[Operationalization|操作化]]** TFPL (1999) 基于企业岗位分析与组织案例推出实践导向的早期胜任力模型；齐藤（Saito, 2007, pp. 55–56）在非欧洲学术语境下建立经实证验证的知识管理胜任力体系。
-> - **2018–2024 — 国际标准确立与当代从业者目录更新** 国际标准化组织颁布 ISO 30401:2018 知识管理体系标准，确立学习与内化核心过程；德国知识管理学会（GfWM）由一线从业者工作组发布适应数字时代的胜任力目录（Mittelmann et al., 2024）。
-> - **2026 — 欧洲高校科研管理领域的操作化与实证检验** [[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff and Oliveira (2026)]] 综合上述三套互补胜任力框架研制面向高校科研管理的 29 项实践活动[[Questionnaire|问卷]]，在欧洲 119 名科研管理者中验证实践优先序，并完成与[[European Competence Framework for Research Managers|欧洲科研管理者胜任力框架]]（RM Comp）的系统内容映射。
+> - **1999–2007 — 知识管理胜任力框架[[Operationalization|操作化]]** 英国知识管理咨询机构 TFPL 基于企业岗位分析与组织案例推出实践导向的早期胜任力模型（TFPL, 1999）；齐藤（Saito, 2007, pp. 55–56）在非欧洲学术语境下建立经实证验证的知识管理胜任力体系。
+> - **2018–2024 — 国际标准确立与当代从业者目录更新** 国际标准化组织颁布 ISO 30401:2018 知识管理体系标准，确立学习与内化核心过程；德国知识管理学会（Gesellschaft für Wissensmanagement, GfWM）由一线从业者工作组发布适应数字时代的胜任力目录（Mittelmann et al., 2024）。
+> - **2026 — 欧洲高校科研管理领域的操作化与实证检验** [[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff and Oliveira (2026)]] 综合上述三套互补胜任力框架研制面向高校科研管理的 29 项实践活动[[Questionnaire|问卷]]，在欧洲 119 名科研管理者中验证实践优先序，并完成与 RM Comp 的系统内容映射。
 
 ---
 
@@ -168,10 +168,10 @@ updated: 2026-12-03
 >
 > | 研究 | 样本与情境 | 研究设计 | [[Variable\|变量]]或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
 > |---|---|---|---|---|---|---|
-> | [[Argument_Hofinghoff_Oliveira_2026_JRMA\|Höfinghoff and Oliveira (2026)]] | 欧洲高校 $N = 119$ 名科研管理者（[[EU]]-27 $n = 111$，平均从业 $9.74$ 年，$SD = 6.60$；校级中心部门 $73.1\%$） | [[Exploratory Sequential Design\|探索性序列混合方法]]（3 框架内容分析 + 五点李克特 CAWI 调查 + Friedman / Wilcoxon 检验） | 三大 KM 胜任力簇聚合均值差异（H04） | 学习与文化促进簇 $M = 3.90$（精确值 $3.8969$，整簇 $n = 115$）；战略与管理簇 $M = 3.74$（$3.7373$，$n = 116$）；技术与内容簇 $M = 3.58$（$3.5768$，$n = 113$） | 簇间差异具有统计学显著性（支持 H04） | 非概率目的与滚雪球抽样，样本以资深（约 $76\%$ 高级/专家级）及女性（$74.8\%$）从业者为主，未评估无回应偏误。 |
-> | [[Argument_Hofinghoff_Oliveira_2026_JRMA\|Höfinghoff and Oliveira (2026)]] | 同上（单项有效样本 $n = 114\text{–}119$） | 标准化在线[[Questionnaire\|问卷]]描述统计（SoSci Survey / SPSS 31） | 极高重要度（$M \ge 4.00$）与低分技术运维条目比较 | 全卷 7 项 $\ge 4.00$：理解机构知识与信息过程 $M = 4.53$（$SD = 0.734$）、分析改进组织流程 $4.29$（$0.875$）、提供培训学习机会 $4.29$（$0.907$）、识别组织能力缺口 $4.21$（$0.973$）、研判外部环境 $4.10$（$1.045$）、担任知识经纪人 $4.08$（$1.018$）、培育开放共享文化 $4.05$（$0.986$）；技术运维项偏低：数字系统 $3.48$（$1.134$）、仓储更新 $3.33$（$1.236$）、AI 工具 $3.31$（$1.145$）、数据迁移 $3.24$（$1.229$）、成果出版支持 $3.14$（$1.316$） | — | 测量个体主观感知重要度而非客观行为绩效，文章正文中未逐项列出显著性两两比较 $p$ 值。 |
-> | [[Argument_Hofinghoff_Oliveira_2026_JRMA\|Höfinghoff and Oliveira (2026)]] | 同上（按 RM Comp 四级经验划分） | 非参数独立样本检验（Kruskal–Wallis 与 Mann–Whitney U） | 职业资历（H01）、组织位置与角色（H02）、院校规模（H03）分组差异 | 战略与管理簇指数中位数随经验梯次递升：基础级 $3.32$、中级 $3.40$、高级 $3.80$、专家级 $4.20$ | H01 支持（资深者评分显著更高）；H02 与 H03 不显著 | 正文仅报告显著性结论与箱线图四分位分布，具体检验统计量与精确 $p$ 值存档于克雷姆斯 DOOR 知识库。 |
-> | [[Argument_Hofinghoff_Oliveira_2026_JRMA\|Höfinghoff and Oliveira (2026)]] | 阶段二前 20 项高分 KM 胜任力与 2025 RM Comp 全文本 | Mayring (2022) 质性内容映射编码（H05） | 20 项胜任力在 RM Comp 中的表征分布 | 显性/显性横向表征 $7$ 项（占 $35\%$：S&M 3 项、L&C 4 项）；隐性/跨领域散落 $11$ 项（占 $55\%$：S&M 6 项、T&C 2 项、L&C 3 项）；完全缺失 $2$ 项（占 $10\%$：T&C 02 KM 基础方法与 L&C 09 知识动态意识） | 存在结构性隐性与缺位特征（支持 H05） | 编码基于 3 套历史/区域[[Heterogeneity\|异质性]]源框架合并而成，直接对标 2025 欧洲 RM Comp 存在语境张力。 |
+> | [[Argument_Hofinghoff_Oliveira_2026_JRMA\|Höfinghoff and Oliveira (2026)]] | 欧洲高校 $N = 119$ 名科研管理者（[[EU\|欧盟 27 个成员国]] $n = 111$，平均从业 $9.74$ 年，$SD = 6.60$；校级中心部门 $73.1\%$） | [[Exploratory Sequential Design\|探索性序列混合方法]]（3 框架内容分析 + 五点李克特计算机辅助网络调查［Computer Assisted Web Interviewing, CAWI］ + Friedman / Wilcoxon 检验） | 三大 KM 胜任力簇聚合均值差异 | 学习与文化促进簇 $M = 3.90$（精确值 $3.8969$，整簇 $n = 115$）；战略与管理簇 $M = 3.74$（$3.7373$，$n = 116$）；技术与内容簇 $M = 3.58$（$3.5768$，$n = 113$） | 簇间差异具有统计学显著性 | 非概率目的与滚雪球抽样，样本以资深（约 $76\%$ 高级/专家级）及女性（$74.8\%$）从业者为主，未评估无回应偏误。 |
+> | [[Argument_Hofinghoff_Oliveira_2026_JRMA\|Höfinghoff and Oliveira (2026)]] | 同上（单项有效样本 $n = 114\text{–}119$） | 标准化在线[[Questionnaire\|问卷]]描述统计（使用 SoSci Survey 平台及社会科学统计软件包［Statistical Package for the Social Sciences, SPSS；第 31 版］） | 极高重要度（$M \ge 4.00$）与低分技术运维条目比较 | 全卷 7 项 $\ge 4.00$：理解机构知识与信息过程 $M = 4.53$（$SD = 0.734$）、分析改进组织流程 $4.29$（$0.875$）、提供培训学习机会 $4.29$（$0.907$）、识别组织能力缺口 $4.21$（$0.973$）、研判外部环境 $4.10$（$1.045$）、担任知识经纪人 $4.08$（$1.018$）、培育开放共享文化 $4.05$（$0.986$）；技术运维项偏低：数字系统 $3.48$（$1.134$）、仓储更新 $3.33$（$1.236$）、人工智能工具 $3.31$（$1.145$）、数据迁移 $3.24$（$1.229$）、成果出版支持 $3.14$（$1.316$） | 无 | 测量个体主观感知重要度而非客观行为绩效，文章正文中未逐项列出显著性两两比较 $p$ 值。 |
+> | [[Argument_Hofinghoff_Oliveira_2026_JRMA\|Höfinghoff and Oliveira (2026)]] | 同上（按 RM Comp 四级经验划分） | 非参数独立样本检验（Kruskal–Wallis 与 Mann–Whitney U） | 职业资历、组织位置与角色、院校规模分组差异 | 战略与管理簇指数中位数随经验梯次递升：基础级 $3.32$、中级 $3.40$、高级 $3.80$、专家级 $4.20$ | 职业资历组间差异显著；组织位置、岗位角色与院校规模均不显著 | 正文仅报告显著性结论与箱线图四分位分布，具体检验统计量与精确 $p$ 值存档于奥地利多瑙大学克雷姆斯机构知识库。 |
+> | [[Argument_Hofinghoff_Oliveira_2026_JRMA\|Höfinghoff and Oliveira (2026)]] | 阶段二前 20 项高分 KM 胜任力与 2025 RM Comp 全文本 | Mayring (2022) 质性内容映射编码 | 20 项胜任力在 RM Comp 中的表征分布 | 显性与显性横向表征 $7$ 项（占 $35\%$：S&M 3 项、L&C 4 项）；隐性与跨领域散落 $11$ 项（占 $55\%$：S&M 6 项、T&C 2 项、L&C 3 项）；完全缺失 $2$ 项（占 $10\%$：T&C 02 KM 基础方法与 L&C 09 知识动态意识） | 存在结构性隐性与缺位特征 | 编码基于 3 套历史与区域[[Heterogeneity\|异质性]]源框架合并而成，直接对标 2025 欧洲 RM Comp 存在语境张力。 |
 
 ---
 
@@ -193,4 +193,4 @@ updated: 2026-12-03
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff and Oliveira (2026)]] — 整合三套知识管理框架并调查欧洲 119 名高校科研管理者，证实学习促进与流程理解居于核心地位，且 RM Comp 仅隐性分散嵌入相关能力。
+> - [[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff and Oliveira (2026)]]：整合三套知识管理框架并调查欧洲 119 名高校科研管理者，证实学习促进与流程理解居于核心地位，且 RM Comp 仅隐性分散嵌入相关能力。

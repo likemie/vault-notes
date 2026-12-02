@@ -165,4 +165,4 @@ updated: 2026-12-03
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Creswell_2022_SAGE|Creswell and Creswell (2022)]] — 系统阐发探索性序列混合方法设计的核心逻辑、阶段转化规程、联合展示矩阵与测量工具情境适切性价值。（pp. 138, 242–244）
 > - [[Argument_Mo_2026_BNSFC|莫申江等 (2026)]] — 规范运用探索性序列混合方法：第一阶段对 14 位国家级基础研究[[Early-Career Researchers|青年学者]]开展半结构化深度访谈提炼六重关键张力，第二阶段转化为量化测量问卷，第三阶段面向全国 4,569 名青年学者展开大样本调查并完成实证检验。（pp. 18–20）
-> - [[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff and Oliveira (2026)]] — 先对三套[[Knowledge Management|知识管理]]框架定性归纳出 3 簇 29 项活动矩阵，再经 CAWI 调查欧洲 119 名[[Research Administrator|科研管理者]]，最终对照 [[European Competence Framework for Research Managers|RM Comp]] 映射定位三层表征缺口。
+> - [[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff and Oliveira (2026)]]：先将三套[[Knowledge Management|知识管理]]框架归纳为 29 项活动指标，再对 119 名[[Research Administrator|科研管理者]]施测网络问卷，最终对照[[European Competence Framework for Research Managers|欧洲科研管理者胜任力框架]]定位缺口。
