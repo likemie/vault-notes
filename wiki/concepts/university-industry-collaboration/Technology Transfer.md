@@ -122,7 +122,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-26
-updated: 2026-12-01
+updated: 2026-12-03
 ---
 
 ---
@@ -138,7 +138,7 @@ updated: 2026-12-01
 > 3. **国家实验室敏捷许可与实体制造锚定模式** 依托[[Cooperative Research and Development Agreement|合作研发协议]]（CRADA）与[[Other Transaction Authority|其它交易授权]]（OTA），建立统一标准化的跨校许可框架，破除行政法律壁垒，将公共研发成果迅速锚定于本土先进制造与战略产业；[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 34–35, 41)]]
 > 4. **跨国走廊与联合平台模式** 依托顶尖[[Research Universities|研究型大学]]在海外设立的联合实验室、技术转移中心与联合[[Innovation Park|科技园区]]，将高新科技与工程标准直接嵌入双边产能合作与国家战略走廊。[[Argument_Woo_2023_HEP|(Woo, 2023, pp. 685–687)]]
 
-> [!concept-lens] 概念透镜
+> [!concept-lens|notitle] 概念透镜
 > - **含义** 连接科学发现与产业应用的关键转换枢纽，既表现为契约驱动的法定知识产权交易，更包含关系网络中的人员流动、技术标准共建与隐性经验扩散。
 > - **用途** 在高等教育与科技政策中用以评估[[Research Universities|研究型大学]]的经济社会溢出绩效；在创新经济学中解释[[General Purpose Technology|通用技术]]扩散、产业集群[[Emergence|涌现]]与区域经济演进的因果机制。
 > - **边界** 必须超越将技术转移等同于“专利申请与授权版税分成”的狭隘认知；颠覆性底层技术（如 TCP/IP 协议与早期冯·诺依曼计算架构）的成功转移，恰恰基于零专利许可壁垒与公共领域扩散；单纯许可而无本土制造生态承接，极易导致国家创新红利外流。
@@ -301,7 +301,7 @@ updated: 2026-12-01
 
 ---
 
-> [!debates] 学术争议
+> [!debates|notitle] 学术争议
 >
 > > [!axis] 技术转移机制选择：专利排他垄断 vs 公共领域开源
 > > 争论聚焦于大学技术转移是否必须依赖强专利保护来提供商业化投资激励。
@@ -326,18 +326,18 @@ updated: 2026-12-01
 > > - **自由授权派** 认为知识产权应遵循市场价格信号向全球出价最高者许可，以最大化大学特许权版税收入。
 > > - **国家战略制造派（Kratsios 2026）** 指出单边开放许可若脱离本土制造生态，会导致国家纳税人资助的重大成果被竞争对手低成本承接并形成产业垄断（如平板显示与电池），主张将技术许可与本土制造及安全审查紧密挂钩。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 34–35)]]
 
-> [!critique] 外部批评
+> [!critique|notitle] 外部批评
 > - **大学“[[Academic Capitalism|学术资本主义]]”异化批评** 批评者指出高校对专利许可收益和版税分成的过度追逐，扭曲了大学作为公共知识灯塔的[[The Sublime|崇高]]使命，诱发利益冲突、科研保密增加以及本科基础教学被边缘化。[[Argument_Gilison_Wilson_2025_UniversityStartups|(Gilison & Wilson, 2025, p. 144)]]
 > - **跨国技术转移的非法情报与安全摩擦** 国家间技术转移并不完全通过公开透明的市场与法定渠道进行；冷战时期的大规模工业间谍活动证实了非正式秘密转移的客观存在，而在当代[[Geopolitics|地缘政治]]竞争中，跨国技术转移日益面临更严苛的[[Research Security|科研安全]]审查与合规摩擦。[[Argument_Glitz_2020_AmEconRev|(Glitz & Meyersson, 2020, pp. 1056, 1096)]]
 
-> [!warning] 适用局限
+> [!warning|limits] 适用局限
 > 技术转移制度框架在很大程度上建立在发达经济体完善的产权法治与风险投资市场环境之上；在制度环境不健全或[[Absorptive Capacity|吸收能力]]薄弱的发展中地区，单纯复制[[Bayh-Dole Act of 1980|拜杜法案]]往往无法激活产业需求，反而导致高校专利大量沉睡闲置。[[Argument_Ulrichsen_2025_UIR_Evolution|(Ulrichsen, 2025, p. 44)]]
 
 ---
 
 > [!empirical-divider]
 
-> [!ref-table]- 其他实证结果（无[[Effect Size|效应量]]）
+> [!ref-table]- 其他实证结果（无效应量）
 > <span class="concept-other-empirical-table-marker" aria-hidden="true"></span>
 >
 > | 研究 | 样本与情境 | 研究设计 | [[Variable\|变量]]或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |

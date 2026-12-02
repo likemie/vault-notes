@@ -66,7 +66,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-06-01
-updated: 2026-11-28
+updated: 2026-12-03
 ---
 
 ---
@@ -89,15 +89,15 @@ updated: 2026-11-28
 > - **形成路径** 从追踪美、英、澳、加四国高校教师获取竞争性研究基金、申请专利与提供商业咨询的微观行动出发，提炼出高等教育机构如何从“公共品知识体制”向“学术资本主义知识体制”整体迁移的制度化解释。
 
 > [!dev-timeline] 理论演进脉络
-> - **1997 — 原始奠基版本（Slaughter & Leslie）** 聚焦高校面临国家财政削减时的应对策略，界定院校和教师为获取外部竞争性资金而采取的市场和类市场行为。
+> - **1997 — 原始提出版本（Slaughter & Leslie）** 聚焦高校面临国家财政削减时的应对策略，界定院校和教师为获取外部竞争性资金而采取的市场和类市场行为。
 > - **2004 — 知识体制扩展（Slaughter & Rhoades）** 从个体行为策略拓展为制度分析，提出“学术资本主义知识体制”，关注大学管理层、中介机构（如[[Technology Transfer|技术转让]]办公室）与外部资本形成的联结网络。
-> - **2013 — 微观经济学与商场模型深化（[[Argument_Stephan_2013_NBER|Stephan, 2013]]）** 科学经济学家[[Paula Stephan|保拉·斯蒂芬]]引入商场模型与[[Soft-Money Faculty Model|软钱教职模式]]，揭示战后美国大学如何反客为主倒逼政府承担薪资与间接成本，以及实验室将研究生作为边际廉价用工的微观组织理性。[[Argument_Stephan_2013_NBER|(Stephan, 2013, pp. 30–33)]]
-> - **2017 — 福利[[Varieties of Capitalism|资本主义多样性]]整合（Schulze-Cleven et al.）** 结合[[Varieties of Capitalism|资本主义多样性]]（VoC）框架，系统比较自由主义（美）、保守主义（德）与社会民主主义（挪）国家在学术资本主义推进中的差[[Alienation|异化]][[Path Dependence|路径依赖]]。[[Argument_Schulze-Cleven_2017_HE|(Schulze-Cleven et al., 2017, pp. 803–804)]]
+> - **2013 — 微观经济学与商场模型深化（[[Argument_Stephan_2013_NBER|Stephan, 2013]]）** 科学经济学家[[Paula Stephan|保拉·斯蒂芬]]引入商场模型与[[Soft-Money Faculty Model|软钱教职模式]]，揭示战后美国大学如何反向促使政府承担薪资与间接成本，以及实验室将研究生作为边际廉价用工的微观组织理性。[[Argument_Stephan_2013_NBER|(Stephan, 2013, pp. 30–33)]]
+> - **2017 — 福利[[Varieties of Capitalism|资本主义多样性]]整合（Schulze-Cleven et al.）** 结合[[Varieties of Capitalism|资本主义多样性]]（VoC）框架，系统比较自由主义（美）、保守主义（德）与社会民主主义（挪）国家在学术资本主义推进中的差异化[[Path Dependence|路径依赖]]。[[Argument_Schulze-Cleven_2017_HE|(Schulze-Cleven et al., 2017, pp. 803–804)]]
 > - **2026 — 学术资本主义危机的系统生态审议与基线资助倡导** [[Argument_Haubrock_2026_NHB|Haubrock et al. (2026)]] 针对全球高教过度竞争与量化锦标赛危机，系统审议了学术资本主义驱动下的四大系统性异化（青年[[Academic Precarity|学术零工化]]、[[Research Proposal|课题申报]]策略性从众、指标化合规博弈与学术造假蔓延），从生态韧性视角倡导扩充基线[[Block Grants|整笔拨款]]以遏止大学市场化异化。
 
 ---
 
-> [!entry-map] 关键概念与理论构件
+> [!theory-constructs] 关键概念与理论构件
 >
 > | 构件 | 类型 | 在理论中的功能 |
 > |:-----|:-----|:--------------|
@@ -148,7 +148,7 @@ updated: 2026-11-28
 
 ---
 
-> [!note] 福利资本主义体制下的[[Path Dependence|路径依赖]]差异
+> [!exegesis]- 福利资本主义体制下的[[Path Dependence|路径依赖]]差异
 > Schulze-Cleven & Olson 基于 Hall and Soskice（2001）的 [[Varieties of Capitalism]] 框架，比较了三种资本主义类型中学术资本主义的差异化表现：
 >
 > - **自由主义体制（以美国为代表）** 亲市场规制传统最深，高等教育市场化与金融化最为激进，营利性高校[[Emergence|涌现]]，软钱教职与商场化科研模型高度成熟。[[Argument_Schulze-Cleven_2017_HE|(Schulze-Cleven et al., 2017, pp. 803–804)]]
@@ -157,14 +157,16 @@ updated: 2026-11-28
 
 ---
 
-> [!warning] 理论局限与学术批评
-> - **准市场与价格机制的本质差异** 高等教育领域扩散的竞争主要围绕学术声望、同行认可与权威地位展开，并不遵循经典价格机制，将企业资本积累逻辑生搬硬套至大学可能遮蔽学术[[Champ|场域]]特有的[[Cultural Capital|文化资本]]再生产机制。[[Argument_Schulze-Cleven_2017_HE|(Schulze-Cleven et al., 2017, p. 797)]]
-> - **忽视高等教育公共效用的顽强韧性** 学术资本主义模型过度聚焦经济边际收益，可能低估了学者对探索真理、启蒙教学与知识公共基础设施的内在价值坚守。
-> - **单向经济[[Determinism|决定论]]风险** 容易将高校内部的一切官僚化或课题竞争简单化归因于资本逻辑，而忽略了[[Academic Oligarchy|学术寡头]]权力寻租、国家政治安全战略等非经济维度的独立塑造力量。[[Argument_Schulze-Cleven_2017_HE|(Schulze-Cleven et al., 2017, pp. 797–799)]]
+> [!theory-boundary] 局限性与适用边界
+> - **适合分析** 高等教育机构面对公共财政紧缩与外部竞争性资金扩张时，如何重构财务核算、软钱雇佣与准市场竞争激励（[[Argument_Schulze-Cleven_2017_HE|Schulze-Cleven et al., 2017, pp. 797–798]]）。
+> - **成立条件** 依赖于政府建立准市场竞争拨款、知识产权下放与绩效问责审计的制度环境；不同福利资本主义体制下的推进深度存在路径差异。
+> - **解释不足** 容易陷入单向经济[[Determinism|决定论]]，将高校内部的一切官僚化或课题竞争简单归因于资本积累逻辑，而忽略[[Academic Oligarchy|学术寡头]]权力寻租、国家政治安全战略及学者对真理探索与教学公共基础设施的内在坚守（[[Argument_Schulze-Cleven_2017_HE|Schulze-Cleven et al., 2017, pp. 797–799]]）。
+> - **转化困难** 高等教育竞争主要围绕学术声望、同行认可与[[Cultural Capital|文化资本]]再生产展开，并不遵循经典商品市场价格机制，企业财务逻辑难以直接机械套用（[[Argument_Schulze-Cleven_2017_HE|Schulze-Cleven et al., 2017, p. 797]]）。
+> - **不能直接推出** 存在外部竞争性资助或商业化营收不能直接推出大学已完全丧失学术自治或公共效用；评估高校转型仍需结合福利体制与组织实证档案。
 
 ---
 
-> [!evidence-grid-a|notitle] 相关研究索引
+> [!evidence-grid-a] 相关研究索引
 > - [[Argument_Haubrock_2026_NHB|Haubrock et al. (2026)]] — 系统批判全球高等教育由学术资本主义与新管理主义主导所诱发的青年教职零工化、选题策略性从众与计量造假危机，倡导以基线整笔拨款与多元同行评价重构学术生态。
 > - [[Argument_Schulze-Cleven_2017_HE|Schulze-Cleven et al. (2017)]] — 结合资本主义多样性（VoC）框架，比较自由主义、保守主义与社会民主主义福利体制下学术资本主义演进的差异化制度路径。
 > - [[Argument_Stephan_2013_NBER|Stephan (2013)]] — 运用科学经济学商场模型揭示美国研究型大学通过间接成本与软钱教职转嫁运营成本、系统性依赖廉价博士后劳动力的微观机制。

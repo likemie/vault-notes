@@ -1991,6 +1991,18 @@
     {
       "sentence": "**低值表象与课堂实态** 在数据基础本就较薄的背景下，复式教学仅测得 $d = 0.04$；细读哈蒂讨论可见，底层研究中绝大多数表面采取复式编班的教师并未真正组织跨年级混合学习，实质上仍在同一教室内各自开展按年级切分的分部教学（jahrgangsbezogener Abteilungsunterricht）。",
       "target": "wiki/concepts/instruction-pedagogy/Blended Learning.md"
+    },
+    {
+      "sentence": "**差异化布置的*家庭作业（Hausaufgaben）***",
+      "target": "wiki/concepts/educational-philosophy/Alienation.md"
+    },
+    {
+      "sentence": "**脚手架概念与词源来源** 在英语课堂研究中，搭建学习护栏通常使用最初带有建构主义色彩、如今已广泛通用的学习脚手架概念（Lerngerüst / *scaffold*；Dubs, 2009），该词在词源上与法语断头台 *Schafott* 同源。",
+      "target": "wiki/concepts/teacher-education/Lesson Study.md"
+    },
+    {
+      "sentence": "***formative assessment***（在学生作业过程中给予反馈，而不等到结束）",
+      "target": "wiki/concepts/instruction-pedagogy/Homework.md"
     }
   ],
   "wiki/concepts/instruction-pedagogy/Three Basic Forms of Instruction.md": [
@@ -2051,6 +2063,14 @@
     {
       "sentence": "在认知能力簇的可靠性与可信度条目中有明确表述。",
       "target": "wiki/concepts/research-methodology/Reliability.md"
+    },
+    {
+      "sentence": "**学术影响** 实证表明知识管理胜任力与科研管理实务紧密交织，学习赋能、促进协调与知识整合居于突出地位，而 RM Comp 仅以隐性且碎片化的方式体现部分能力；因此知识管理应被视为理解科研管理核心职能的概念透镜，而不仅是一项附加技能。",
+      "target": "wiki/theories/instruction-pedagogy/Knowledge Integration.md"
+    },
+    {
+      "sentence": "知识管理不应仅被看作科研管理者需要额外掌握的一项胜任力，而更应成为理解这一职业诸多核心活动的概念透镜；从这一视角出发，科研管理本身即可被视为一种嵌入复杂科研生态的组织知识协调形式，科研管理者在其中连接人员、项目、机构结构与利益相关者网络，同时促进组织学习与知识整合。",
+      "target": "wiki/theories/instruction-pedagogy/Knowledge Integration.md"
     }
   ],
   "wiki/concepts/instruction-pedagogy/Feedback.md": [

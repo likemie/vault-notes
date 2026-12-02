@@ -67,7 +67,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-07
-updated: 2026-11-15
+updated: 2026-12-03
 ---
 
 ---
@@ -80,7 +80,7 @@ updated: 2026-11-15
 > - **用途** 用于解释科学精英的累积优势与师承谱系，评估[[Individualised Instruction|个别化指导]]在复杂探究教学中的增益放大功能，以及解析高技术产业联合体如何通过工业导师制维系长期高层次工程人才蓄水池。
 > - **边界** 导师制超越单纯行政管理或题目答疑，必须包含深层的认知示范、价值引领、学术独立性培养或产业实践输入。
 
-> [!citation-card|notitle] 关键表述
+> [!citation-card|notitle] 导师制的培育定义与认知催化功能
 > 导师制是一个培育过程，其中更有技能或经验的人作为榜样，教授、赞助、鼓励、建议和陪伴经验较少的人，促进后者的专业与个人发展。（Anderson & Shannon, 1988; 引自 Sandrone, 2025, p. 2）
 >
 > 导师制在批判性思维教学中扮演着催化剂的功能；它能极其强劲地放大其他教学策略的效能，但若孤立实施则效果有限。[[Argument_Abrami_2015_RER|(Abrami et al., 2015, p. 298)]]
@@ -181,7 +181,7 @@ updated: 2026-11-15
 
 > [!dev-timeline] 概念演变
 > - **古希腊时期 — 荷马史诗起源** “Mentor”一词源于荷马史诗《奥德赛》中奥德修斯托付教导幼子特勒马科斯的忠诚导师门托尔，确立集长辈、顾问与智慧向导于一身的原型。
-> - **中世纪至近现代 — 行会学徒与牛剑导师制奠基** 中世纪大学与手工业行会确立师徒传帮带传统；19 世纪牛津大学和剑桥大学正式确立住宿制学院导师制（Oxbridge Tutorial System），开创双向研讨与品格熏陶典范。
+> - **中世纪至近现代 — 行会学徒与牛剑导师制确立** 中世纪大学与手工业行会确立师徒传帮带传统；19 世纪牛津大学和剑桥大学正式确立住宿制学院导师制（Oxbridge Tutorial System），开创双向研讨与品格熏陶典范。
 > - **1970s–1980s — 现代学术社会化与认知学徒制建构** 伴随柯林斯（Collins）等人提出[[Cognitive Apprenticeship|认知学徒制]]理论，导师制从技能传授升华为将高阶认知推理与[[Wicked Problem|劣构问题]]求解外显化的现代教育范式。
 > - **1980s–2010s — 产学协同与工业界导师网络扩展** [[Semiconductor Research Corporation|半导体研究公司]]（SRC）等产学联盟探索产业导师制（Industrial Mentorship），将导师网络延伸至高科技工程研发前沿与人才直聘。[[Argument_Logar_2014_Minerva|(Logar et al., 2014)]]
 > - **2020s 至今 — 科学计量反思与去名师化自主文化重构** 大规模科学学术树与履历计量分析（[[Argument_Sandrone_2025_MEO|Sandrone, 2025]]；[[Argument_Zhang_Zhao_2026_EDR|张娟和赵祥辉, 2026]]）揭示，导师指导从迷信名师光环与谱系特权，深化为对宽松包容实验室文化与受训者“知识独立性”的实证确认。
@@ -224,7 +224,7 @@ updated: 2026-11-15
 > |  |  | 真实性+对话+导师制（A+D+M） | Hedges' $g$ | 19 | <span class="mx-bar ef-bar" title="Hedges' g 0.57"><span class="b11"></span></span>0.57 | [0.38, 0.77] | — |
 > | [[Argument_Abrami_2015_RER\|Abrami et al. (2015)]] | 思维倾向培养 | 导师制干预对[[Critical Thinking Disposition\|批判性思维倾向]]的促进效应 | Hedges' $g$ | 5 | <span class="mx-bar ef-bar" title="Hedges' g 0.38"><span class="b8"></span></span>0.38 | — | 显著大于 0 |
 
-> [!ref-table]- 其他实证结果（无[[Effect Size|效应量]]）
+> [!ref-table]- 其他实证结果（无效应量）
 > <span class="concept-other-empirical-table-marker" aria-hidden="true"></span>
 >
 > | 研究 | 样本与情境 | 研究设计 | 变量或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
