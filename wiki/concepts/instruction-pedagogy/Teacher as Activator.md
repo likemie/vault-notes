@@ -69,7 +69,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-24
-updated: 2026-12-01
+updated: 2026-12-04
 ---
 
 > [!def] Teacher as Activator
@@ -158,6 +158,7 @@ updated: 2026-12-01
 > >
 > > - **John Hattie（2009, 2013）** 主张元分析证据客观表明显性直接教学具有最高效能，激活型教师是打破学业失败宿命、确保教育公平的最有力路径。[[Argument_Hattie_2005_ACER|(Hattie, 2005, pp. 14–16)]]
 > > - **[[Argument_Terhart_2014_HolyGrail|Terhart (2014)]]** 肯定该模型对放任式伪建构主义的清算作用，但指出这一模型将教学牢牢锚定在教师主导视界内，存在强化微观行为规训的技术主义风险。[[Argument_Terhart_2014_HolyGrail|(Terhart, 2014, pp. 22–23)]]
+> > - **[[Argument_Pant_2014_VisibleEvidence|Pant (2014)]]** 强调激活者与促进者指向不同教学行为模式（未必等同于固化教师类型），并指出哈蒂支撑该模型的两处统计漏洞：直接教学按原始研究数加权重算后由 $d = 0.59$ 跌至 $d = 0.39$（低于 $0.40$ 门槛），且促进者对照表中的[[Inductive Teaching|归纳教学]]（$d = 0.06$）无故排除了 Klauer and Phye (2008)（$d = 0.59$），人为拉大了两组落差。[[Argument_Pant_2014_VisibleEvidence|(Pant, 2014, pp. 140–144)]]
 
 > [!warning|limits] 适用局限
 > 激活型教师模型所依托的效应量数据主要来自标准化测验能够度量的认知与技能目标；在培养学生批判性反思意识、审美情趣以及面对不确定情境的[[Creative Problem Solving|创造性问题解决]]方面，高密度结构化指导的解释力存在显著边界（[[Argument_Terhart_2014_HolyGrail|Terhart, 2014, p. 21]]）。
@@ -199,3 +200,4 @@ updated: 2026-12-01
 > - [[Argument_Hattie_2005_ACER|Hattie (2005)]] — 论证高影响教师行为特征，阐发形成性评价与挑战性目标对认知进阶的驱动效应（pp. 11–18）。
 > - [[Argument_Kremers_2014_CooperativeLearning|Kremers (2014)]] — 阐明激活型教师在合作学习中的紧凑时限结构职责，以及在讲授教学中嵌入合作微策略的双轨路径（pp. 87–88）。
 > - [[Argument_VonOlberg_2014_GeneralDidactics|von Olberg (2014)]] — 解析哈蒂教师版关于教师从开课伊始扮演评估者与激活者（Auswerter und Aktivierer）的教学规程，并置入德语一般教学论对话（pp. 54–55）。
+> - [[Argument_Pant_2014_VisibleEvidence|Pant (2014)]] — 界定激活者与促进者属行为方式，并以直接教学加权重算（$d = 0.59 \to 0.39$）与归纳教学数值矛盾揭示该模型统计支撑的敏感性（pp. 140–144）。

@@ -177,6 +177,9 @@ updated: 2026-12-04
 > [!claim] Trautwein & Köller
 > **高频适度原则与课内跟进检查的促学机制** 德语区中学生的大规模纵向[[Cohort Study|追踪研究]]（Trautwein et al., 2002; Trautwein & Köller, 2003）证实，单纯延长作业时长并不带来成绩增益；作业发挥促学效能的关键在于遵循“频次高、题量适度”的设计原则，并且必须由任课教师在后续课堂中进行严格跟进检查与纠偏。脱离课内检查与反馈的过量作业不仅无法转化为学业进步，反而诱发敷衍抄袭与动机衰退。[[Argument_Koller_2014_WhatWorks|(Köller, 2014, pp. 31, 34)]]
 
+> [!claim] Trautwein et al. (2009); [[Argument_Pant_2014_VisibleEvidence|Pant (2014)]]
+> **双变量元分析简化与多层纵向分析的因果反转** [[Hans Anand Pant|汉斯·阿南德·潘特]]（Hans Anand Pant）对照 Cooper et al. (2006) 的家庭作业双变量元分析与 Trautwein et al. (2009) 在瑞士学制中开展的多层纵向分析指出，作业效应随分析层级发生根本分化：在班级层面，纳入瑞士学校轨道类型后，作业数量对学业成绩的正向效应消失，因为低轨道学生被系统性布置了更少作业；在学生层面，控制先前学业水平后，作业时长与后续学业增值呈现反向关联，基础薄弱学生耗时更长却进步更少。这证明单变量汇总极易忽视层级混淆与选择效应。[[Argument_Pant_2014_VisibleEvidence|(Pant, 2014, pp. 138–139)]]
+
 ---
 
 > [!concept-proposition] 命题三｜[[Meta-analysis|元分析]]无加权简单平均与[[Construct|构念]]异质拼盘制造出误导性的虚假数字繁荣

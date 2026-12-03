@@ -2115,6 +2115,10 @@
     {
       "sentence": "哈蒂《可见的学习》虽在战略层面唤起了国际教育界对投入产出的证据意识，但在二阶汇总中跳过元分析间异质性检验、忽略缺失标准误（Standard Error, SE）且未按原始研究数加权，使直接教学等支撑激活者模型的关键结论高度脆弱；学界须确立量化综合行业标准，打破元分析对教育证据的垄断。",
       "target": "wiki/concepts/higher-education/International Education.md"
+    },
+    {
+      "sentence": "评估《可见的学习》须分开看待其战略影响与方法质量：该书凭借明确教学理论、影响气压计与排行榜唤起全球证据意识，但在二阶汇总中跳过元分析间异质性检验、忽略缺失标准误且未按研究数加权，直接教学重算与归纳教学矛盾均证明其排名高度脆弱。",
+      "target": "wiki/concepts/educational-philosophy/Didaktik.md"
     }
   ]
 }
