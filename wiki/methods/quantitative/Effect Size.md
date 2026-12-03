@@ -132,7 +132,7 @@ related_instruments:
 confidence: high
 status: active
 created: '2026-05-01'
-updated: 2026-11-28
+updated: 2026-12-04
 ---
 
 ---
@@ -157,7 +157,7 @@ updated: 2026-11-28
 > - **知识观** 将经验证据视为可跨情境、跨测验量表相对度量的标准化数量关系；通过消除原始测量单位，追求实证干预效果在宏观层面的聚合与横向对比。
 > - **研究者角色** [[Quantitative Research|量化研究]]者在测验工具选取（研究者自编 vs 独立标准化统考）、对照条件设定（常规教学 vs 积极替代方案）、[[Covariate Adjustment|协变量调整]]以及设计类型抉择中具有高度裁量权，这些方法学判断直接塑造了效应量大小（[[Argument_Wolf_2020_JREE|Wolf et al., 2020]]; [[Argument_Kalmendal_2025_PsyArXiv|Kalmendal et al., 2025]]）。
 > - **有效性标准** [[Internal Validity|内部效度]]（组间初始[[Baseline Standardized Mean Difference|基线等效性]]）、[[Construct Validity|构念效度]]（测验工具与教学干预的对齐程度，防范自编测验虚增）、统计结论效度（避免除数混淆与[[Sampling Error|抽样误差]]造成的假性显著）。
-> - **不声称回答的问题** ① 效应量不等于[[Causality|因果关系]]，其因果推断效力完全受制于产生它的前置研究设计（实验、准实验或非实验；[[Argument_Allerup_2015_Paideia|Allerup, 2015]]）；② 效应量反映的是试验清晰度与信噪比，不直接等同于教育实质有效性（[[Argument_Simpson_2017_JEdPolicy|Simpson, 2017]], [[Argument_Simpson_2019_ERE|Simpson, 2019]]）；③ 效应量无法衡量学生在存在性时间中的长周期质性教化（[[Bildung]]）与终身能力转变，脱离具体情境的即时效应量快照容易导致将认识论指标混淆为存在论实体的[[Category Mistake|范畴错误]]（[[Argument_Larsen_2019_EducSci|Larsen, 2019, pp. 1–3, 10]]）。
+> - **不声称回答的问题** ① 效应量不等于[[Causality|因果关系]]，其因果推断效力完全受制于产生它的前置研究设计（实验、准实验或非实验；[[Argument_Allerup_2015_Paideia|Allerup, 2015]]）；② 效应量反映的是试验清晰度与信噪比，不直接等同于教育实质有效性（[[Argument_Simpson_2017_JEdPolicy|Simpson, 2017]], [[Argument_Simpson_2019_ERE|Simpson, 2019]]）；③ 元分析平均效应量只反映既成教学现状（Ist-Stand），不能测量某项教学措施自身蕴含而尚未发挥的[[Didaktik|教学论]]潜能（[[Argument_Meyer_2014_InterpretingData|Meyer, 2014, pp. 123–124]]）；④ 效应量无法衡量学生在存在性时间中的长周期质性教化（[[Bildung]]）与终身能力转变，脱离具体情境的即时效应量快照容易导致将认识论指标混淆为存在论实体的[[Category Mistake|范畴错误]]（[[Argument_Larsen_2019_EducSci|Larsen, 2019, pp. 1–3, 10]]）。
 
 > [!method-stack] 方法层级
 > - **研究设计** [[Randomised Controlled Trials|随机对照试验]]（RCT）、[[Quasi-Experimental Designs|准实验设计]]（QED）、前[[Pre-test and Post-test|后测]]实验、[[Correlational Research|相关性研究]]。
@@ -174,6 +174,7 @@ updated: 2026-11-28
 > - **2014** — [[Ewald Terhart|特哈特]]（[[Argument_Terhart_2014_HolyGrail|Terhart, 2014, pp. 12–13]]）厘清[[Statistical Significance|统计显著性]]（偶然性检验）与效应量 $d$（标准差差距度量）的实践分野，借助科恩身高类比（$d = 1.0$ 相当于 160 cm 与 183 cm 的差距，将受试者均值位移至未受训者的第 84 百分位数）直观阐释正态分布位移，并指出在 95% 教育因素均呈正向效应的前提下，$d = 0.40$ 仅代表常规教学的自然基准而非终极法则。
 > - **2014** — [[Olaf Köller|奥拉夫·科勒]]（[[Argument_Koller_2014_WhatWorks|Köller, 2014, pp. 25, 28, 35]]）基于德语区[[Cohort Study|追踪研究]]指出，效应量解释必须参照初中常态学年成长基准（$d = 0.30 \sim 0.50$）；二阶综合中[[Class Size|班级规模]]等宏观结构干预效应（$d = 0.10 \sim 0.20$）远低于常态成长，而深层形成性反馈（$d = 0.73$）展现显著加速效应。
 > - **2014** — 汉斯·布吕格尔曼（[[Argument_Brugelmann_2014_LocalPractice|Brügelmann, 2014, pp. 42, 44–45]]）审读哈蒂[[Meta-meta-analysis|二阶元分析]]时揭示，教学干预内部的效应方差离散度（Streuung）远超干预之间的均值差异；并指出指标谱系内部将开放教学列为平庸举措（$d = 0.01$）却将同属学生自主调节情境的非指导性教学列为高效因素（$d = 0.54$），暴露出评价标准自相矛盾。
+> - **2014** — [[Hilbert Meyer|希尔伯特·迈耶]]（[[Argument_Meyer_2014_InterpretingData|Meyer, 2014, pp. 119–120, 123–124, 131]]）提出“现状（Ist-Stand）不等于潜能（Potenzial）”的效应量解读准则，指出低效应量常源于配套条件与[[Scaffolding|学习脚手架]]未落实，不能从现行统计表现反向否定教学措施的潜在价值；并区分政策统筹与一线教师检验假说的双重读法。
 > - **2014–2019** — [[EEF Teaching and Learning Toolkit]] 创立“额外学习月数”转换，英国 [[Education Endowment Foundation|EEF]] 确立效应量与[[EEF Padlock Security Rating|挂锁安全评级]]双轨呈现机制（[[Argument_Edovald_Nevill_2021_ECNUROE|Edovald & Nevill, 2021]]）；[[Adrian Simpson]]（2017, 2019）提出匈牙利单词思想实验，论证效应量测量的是试验灵敏度而非教学有效性；戈洛夫钦（[[Argument_Golovchin_2019_ESC|Golovchin, 2019]]）检验《可见学习》133 项效应量数据集，证实全库变差系数超标（$V_\sigma = 56.87\% > 33\%$），击穿统计同质性前提。
 > - **2019** — 丹麦学者拉森（[[Argument_Larsen_2019_EducSci|Larsen, 2019]]）立足德意志教化传统与身体[[Phenomenology|现象学]]，深入解构可见学习[[Paradigm|范式]]将学习降维为即时效应量可见快照的[[Positivism|实证主义]]迷思，揭示其混淆认识论与存在论的范畴错误。
 > - **2023** — Kraft 建立基于 3,426 个教育 RCT 效应量的实证分布（中位数 0.10，36% 的效应量 $< 0.05$），提倡以因果评估经验基准与失败频率取代 Cohen 抽象法则（[[Argument_Kraft_2023_ER|Kraft, 2023]]）。
@@ -200,16 +201,24 @@ updated: 2026-11-28
 >
 > **数学直觉** $d = 0.5$ 表示实验组均值比对照组高出半个标准差。标准化消除了量纲约束，使不同测验工具的数值具备相对可比性（[[Argument_Wrigley_2019_ERE|Wrigley & McCusker, 2019, p. 118]]）。
 >
-> **结果怎么读** $d = 0$ 表示两组无差异；$d > 0$ 表示干预组表现更优；$d < 0$ 表示对照组表现更优或干预产生负向阻碍。
->
-> **注意事项** 依赖于正态性假设与方差齐性前提。若除数误将[[Standard Error|标准误]]（$\text{SE}$）当作标准差（$\text{SD}$），会导致效应量虚增 $\sqrt{n}$ 倍（如 Eisenstaedt 案例畸变十倍；[[Argument_Wecker_2016_ZfE|Wecker et al., 2016]]）。
+> > [!formula-reading] 结果解读与注意事项
+> > | 类型 | 要点 | 说明 |
+> > |---|---|---|
+> > | 读法 | 符号与幅值 | $d = 0$ 表示两组无差异，$d > 0$ 表示干预组优于对照组，$d < 0$ 表示对照组占优或干预起负向作用。 |
+> > | 注意 | 正态齐性与除数 | 依赖正态性与方差齐性假设；若将[[Standard Error\|标准误]]（$\text{SE}$）误作标准差（$\text{SD}$），效应量将虚增 $\sqrt{n}$ 倍（[[Argument_Wecker_2016_ZfE\|Wecker et al., 2016]]）。 |
 
 > [!formula-step] 公式步骤二　统计检验力与样本量的内在关联
 > $$t = d \times \sqrt{n}$$
 >
 > **这个公式在做什么** 表明推断统计中的 $t$ 检验统计量是由效应量 $d$ 与样本量平方根的乘积共同决定的。
 >
-> **数学直觉** 单个效应量 $d$ 无法直接反映[[Statistical Significance|统计显著性]]。在小样本（如 $n=25$）中，$d=0.40$ 恰好对应 $p \approx .05$；而在超大样本（$n > 10{,}000$）中，极微弱的效应量（如 $d=0.03$）亦可达到统计高度显著（[[Argument_Allerup_2015_Paideia|Allerup, 2015, pp. 45–48]]）。因此脱离样本量判定效应量缺乏统计稳健性。
+> **数学直觉** 单个效应量 $d$ 无法直接反映[[Statistical Significance|统计显著性]]。在小样本（如 $n=25$）中，$d=0.40$ 恰好对应 $p \approx .05$；而在超大样本（$n > 10{,}000$）中，极微弱的效应量（如 $d=0.03$）亦可达到统计高度显著（[[Argument_Allerup_2015_Paideia|Allerup, 2015, pp. 45–48]]）。
+>
+> > [!formula-reading] 结果解读与注意事项
+> > | 类型 | 要点 | 说明 |
+> > |---|---|---|
+> > | 读法 | 精度与显著性 | 同样效应量 $d$ 在大样本下更易显著，效应量反映差异幅度而非偶然性检验本身。[[Argument_Terhart_2014_HolyGrail\|(Terhart, 2014, pp. 12–13)]] |
+> > | 注意 | 脱离样本误判 | 脱离样本量与[[Confidence Interval\|置信区间]]单独解释点估计 $d$ 或 $p$ 值容易混淆差异实质大小与检验效力。 |
 
 > [!proc] 核心效应量族系与指标转换
 > 在[[Meta-analysis|元分析]]与证据合成中，不同研究设计报告的效应指标可通过标准数学公式统一换算：
@@ -237,8 +246,8 @@ updated: 2026-11-28
 
 > [!method-fit] 适用判断
 > - **适合使用** 评估因果实验干预对[[Academic Achievement|学业成就]]的相对改善幅度、为一阶[[Meta-analysis|元分析]]提供加权合并的标准化输入单元、在大规模 [[Randomised Controlled Trials|RCT]] 评估中对比不同干预方案的投入产出效能（[[Argument_Kraft_2023_ER|Kraft, 2023]]）。
-> - **谨慎使用** 跨不同研究设计（组间试验 vs 重复测量前[[Pre-test and Post-test|后测]]）的简单混装合并、使用开发者自编敏感测验的研究、以及未经[[Baseline Standardized Mean Difference|基线等效性]]校正的准实验数据（Slavin & Smith, 2009; [[Argument_Wolf_2020_JREE|Wolf et al., 2020]]）。
-> - **不适合使用** 无法量化的质性教育教化（[[Bildung]]）过程、长周期存在性生命体验转变（[[Argument_Larsen_2019_EducSci|Larsen, 2019]]）；不适合脱离[[Sample Size Determination|样本量]]、干预成本与实施环境孤立进行行政化“绩效排行榜”[[Coding in Qualitative Research|贴标签]]。
+> - **谨慎使用** 跨不同研究设计（组间试验 vs 重复测量前[[Pre-test and Post-test|后测]]）的简单混装合并、使用开发者自编敏感测验的研究，以及未经[[Baseline Standardized Mean Difference|基线等效性]]校正的准实验数据（Slavin & Smith, 2009; [[Argument_Wolf_2020_JREE|Wolf et al., 2020]]）。
+> - **不适合使用** 无法量化的质性教育教化（[[Bildung]]）过程、长周期存在性生命体验转变（[[Argument_Larsen_2019_EducSci|Larsen, 2019]]）；不适合脱离[[Sample Size Determination|样本量]]、干预成本与实施环境孤立进行行政化“绩效排行榜”[[Coding in Qualitative Research|贴标签]]，或充当一线教师死记硬背的课堂操作教条（[[Argument_Meyer_2014_InterpretingData|Meyer, 2014, pp. 119–120, 131]]）。
 
 ---
 
