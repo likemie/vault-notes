@@ -8568,6 +8568,8 @@
     "Feldt & Brennan, 1993": "Feldt & Brennan, 1993",
     "Felsenstein (1975)": "Felsenstein, 1975",
     "Felsenstein, 1975": "Felsenstein, 1975",
+    "Felten (2011)": "Felten, 2011",
+    "Felten, 2011": "Felten, 2011",
     "Feltovich (1993)": "Feltovich, 1993",
     "Feltovich, 1993": "Feltovich, 1993",
     "Feltz & Landers (1983)": "Feltz & Landers, 1983",
@@ -18386,8 +18388,6 @@
     "Michael Clemens, 2004": "Michael Clemens, 2004",
     "Michael Deacon (2013)": "Michael Deacon, 2013",
     "Michael Deacon, 2013": "Michael Deacon, 2013",
-    "Michael Felten (2011)": "Michael Felten, 2011",
-    "Michael Felten, 2011": "Michael Felten, 2011",
     "Michael Fullan (2010)": "Michael Fullan, 2010",
     "Michael Fullan, 2010": "Michael Fullan, 2010",
     "Michael Huberman (1994)": "Michael Huberman, 1994",
@@ -22347,8 +22347,6 @@
     "Richard Harker, 1995": "Richard Harker, 1995",
     "Richard Hycner (1985)": "Richard Hycner, 1985",
     "Richard Hycner, 1985": "Richard Hycner, 1985",
-    "Richard J. Shavelson (2007)": "Richard J. Shavelson, 2007",
-    "Richard J. Shavelson, 2007": "Richard J. Shavelson, 2007",
     "Richard L. Sklar (1976)": "Richard L. Sklar, 1976",
     "Richard L. Sklar, 1976": "Richard L. Sklar, 1976",
     "Richard Long (1998)": "Richard Long, 1998",
@@ -30557,8 +30555,6 @@
     "核心主张, 2015": "核心主张, 2015",
     "核心命题 (1992)": "核心命题, 1992",
     "核心命题, 1992": "核心命题, 1992",
-    "核查哈蒂 (2009)": "核查哈蒂, 2009",
-    "核查哈蒂, 2009": "核查哈蒂, 2009",
     "格拉斯与史密斯 (1979)": "格拉斯与史密斯, 1979",
     "格拉斯与史密斯, 1979": "格拉斯与史密斯, 1979",
     "格拉泽 (1962)": "格拉泽, 1962",
@@ -48163,7 +48159,7 @@
       "seen_in": [
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Pant_2014_VisibleEvidence.md"
       ],
-      "title": ""
+      "title": "Aktuelle Probleme und Strategien der Metaanalyse"
     },
     "Beelmann et al., 1994": {
       "aliases": [
@@ -50110,9 +50106,10 @@
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Pant_2014_VisibleEvidence.md",
         "wiki/arguments/journal-articles/Educational Researcher/Argument_Eisenhart_Towne_2003_ER.md",
         "wiki/arguments/journal-articles/European Educational Research Journal/Argument_Møller_2017_EERJ.md",
-        "wiki/concepts/research-methodology/Critique of Meta-analysis.md"
+        "wiki/concepts/research-methodology/Critique of Meta-analysis.md",
+        "wiki/concepts/research-methodology/Interaction Effect.md"
       ],
-      "title": ""
+      "title": "Comment: Educational research: The hardest science of all"
     },
     "Berliner, 2005": {
       "aliases": [
@@ -51647,7 +51644,7 @@
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Pant_2014_VisibleEvidence.md",
         "wiki/facts/global/Programme for the International Assessment of Adult Competencies.md"
       ],
-      "title": ""
+      "title": "Warum \"What works\" nicht funktioniert. Evidenzbasierte pädagogische Praxis und das Demokratiedefizit der Bildungsforschung"
     },
     "Biesta, 2013": {
       "aliases": [
@@ -54688,7 +54685,7 @@
         "wiki/concepts/research-methodology/Critique of Meta-meta-analysis.md",
         "wiki/persons/germany/Hans Anand Pant.md"
       ],
-      "title": ""
+      "title": "Comprehensive school reform and achievement: A meta-analysis"
     },
     "Borman et al., 2003b": {
       "aliases": [
@@ -63134,7 +63131,7 @@
       "seen_in": [
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Pant_2014_VisibleEvidence.md"
       ],
-      "title": ""
+      "title": "Using data to support educational improvement"
     },
     "Campbell & Stanley, 1963": {
       "aliases": [
@@ -73621,7 +73618,8 @@
       "seen_in": [
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Pant_2014_VisibleEvidence.md",
         "wiki/concepts/instruction-pedagogy/Homework.md",
-        "wiki/concepts/research-methodology/Critique of Meta-analysis.md"
+        "wiki/concepts/research-methodology/Critique of Meta-analysis.md",
+        "wiki/concepts/research-methodology/Interaction Effect.md"
       ],
       "title": "Does Homework Improve Academic Achievement? A Synthesis of Research 1987-2003"
     },
@@ -78212,7 +78210,6 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Pant_2014_VisibleEvidence.md",
         "wiki/concepts/research-methodology/Critique of Meta-analysis.md",
         "wiki/concepts/research-methodology/Critique of Randomized Controlled Trials.md"
       ],
@@ -93897,6 +93894,21 @@
         "wiki/concepts/ethics-of-technology/Hacker Ethic.md"
       ],
       "title": ""
+    },
+    "Felten, 2011": {
+      "aliases": [
+        "Felten, 2011",
+        "Felten (2011)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Felten, 2011"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Pant_2014_VisibleEvidence.md"
+      ],
+      "title": "Doch, er ist wichtig! Wie gut Kinder lernen, hängt vom Können ihrer Lehrer ab. Der Umbau von Schulstrukturen ist zweitrangig"
     },
     "Feltovich, 1993": {
       "aliases": [
@@ -126689,7 +126701,6 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Pant_2014_VisibleEvidence.md",
         "wiki/methods/quantitative/Omega-Squared.md"
       ],
       "title": ""
@@ -138742,7 +138753,7 @@
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Pant_2014_VisibleEvidence.md",
         "wiki/concepts/research-methodology/Critique of Meta-meta-analysis.md"
       ],
-      "title": ""
+      "title": "Inductive reasoning: A training approach"
     },
     "Klauer, 1984": {
       "aliases": [
@@ -165431,21 +165442,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Grey_2018_CE.md"
-      ],
-      "title": ""
-    },
-    "Michael Felten, 2011": {
-      "aliases": [
-        "Michael Felten, 2011",
-        "Michael Felten (2011)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Michael Felten, 2011"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Pant_2014_VisibleEvidence.md"
       ],
       "title": ""
     },
@@ -194674,21 +194670,6 @@
       ],
       "title": ""
     },
-    "Richard J. Shavelson, 2007": {
-      "aliases": [
-        "Richard J. Shavelson, 2007",
-        "Richard J. Shavelson (2007)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Richard J. Shavelson, 2007"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Pant_2014_VisibleEvidence.md"
-      ],
-      "title": ""
-    },
     "Richard L. Sklar, 1976": {
       "aliases": [
         "Richard L. Sklar, 1976",
@@ -200768,7 +200749,7 @@
       "seen_in": [
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Pant_2014_VisibleEvidence.md"
       ],
-      "title": ""
+      "title": "Using international study series and meta-analytic research syntheses to scope pedagogical development aimed at improving student attitude and achievement in school mathematics and science"
     },
     "Rutkowski & Rutkowski, 2016": {
       "aliases": [
@@ -205458,7 +205439,7 @@
       "seen_in": [
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Pant_2014_VisibleEvidence.md"
       ],
-      "title": ""
+      "title": "Editorial article for the special issue on data-based decision making around the world: From policy to practice to results"
     },
     "Schildkamp et al., 2016": {
       "aliases": [
@@ -214105,7 +214086,7 @@
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Pant_2014_VisibleEvidence.md",
         "wiki/persons/us/Robert Slavin.md"
       ],
-      "title": ""
+      "title": "Perspectives on evidence-based research in education: What works? Issues in synthesizing educational program evaluations"
     },
     "Slavin, 2009": {
       "aliases": [
@@ -229605,9 +229586,10 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Pant_2014_VisibleEvidence.md",
-        "wiki/concepts/research-methodology/Critique of Meta-analysis.md"
+        "wiki/concepts/research-methodology/Critique of Meta-analysis.md",
+        "wiki/concepts/research-methodology/Interaction Effect.md"
       ],
-      "title": ""
+      "title": "Chameleon effects in homework research: The homework-achievement association depends on the measures used and the level of analysis chosen"
     },
     "Travagin et al., 2015": {
       "aliases": [
@@ -254228,21 +254210,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/persons/us/Martin Carnoy.md"
-      ],
-      "title": ""
-    },
-    "核查哈蒂, 2009": {
-      "aliases": [
-        "核查哈蒂, 2009",
-        "核查哈蒂 (2009)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "核查哈蒂, 2009"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Pant_2014_VisibleEvidence.md"
       ],
       "title": ""
     },

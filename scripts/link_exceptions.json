@@ -2110,5 +2110,11 @@
       "sentence": "*Qualitative content analysis defines itself as an approach of empirical, methodological controlled analysis of texts within their context of communication, following content analytical rules and step by step models, without rash quantification.",
       "target": "wiki/facts/global/Skills Toward Employment and Productivity.md"
     }
+  ],
+  "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Pant_2014_VisibleEvidence.md": [
+    {
+      "sentence": "哈蒂《可见的学习》虽在战略层面唤起了国际教育界对投入产出的证据意识，但在二阶汇总中跳过元分析间异质性检验、忽略缺失标准误（Standard Error, SE）且未按原始研究数加权，使直接教学等支撑激活者模型的关键结论高度脆弱；学界须确立量化综合行业标准，打破元分析对教育证据的垄断。",
+      "target": "wiki/concepts/higher-education/International Education.md"
+    }
   ]
 }

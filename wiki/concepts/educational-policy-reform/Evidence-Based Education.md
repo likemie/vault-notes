@@ -190,7 +190,7 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-05-01'
-updated: 2026-11-25
+updated: 2026-12-04
 ---
 
 ---
@@ -494,6 +494,7 @@ updated: 2026-11-25
 > - [[Argument_Manitius_vanHolt_2019_BzS|Manitius & van Holt (2019)]] — 系统反思德语区新治理工具在学校基层的成效停滞，批判清算中心因果作用假设的贫困，主张构建教育科学作为转移科学（[[Transfer Science|Transferwissenschaft]]）。
 > - [[Argument_Wecker_2016_ZfE|Wecker et al. (2016)]] — 发表于《德国教育学杂志》，对在德语区广泛传播的可见学习循证神话进行数理与[[Meta-analysis|元分析]]取证解构，提出建立公共中央标准化证据库并转向一级直接[[Research Synthesis|证据综合]]的制度重构路径。
 > - [[Argument_Terhart_2011_JCS|Terhart (2011)]] — 依托德语教学论与教化传统反思可见学习与 EBE 体系，提出[[Stability vs. Variability Dilemma|稳定性与变异性假说]]双重困境以及修补金字塔隐喻。
+> - [[Argument_Pant_2014_VisibleEvidence|Pant (2014)]] — 对照生物医学与教育研究三重复杂性，界定严格随机对照证据仅适配高度标准化的窄域项目，呼吁确立量化综合行业标准并打破元分析的证据垄断（pp. 134–145）。
 
 ---
 
@@ -537,3 +538,4 @@ updated: 2026-11-25
 > - [[Argument_Sarbiewska_2019_KiW|Sarbiewska (2019)]] — 记录 EBE 与可见学习理念在澳新两国的政策采纳轨迹与[[Paradigm|范式]]争鸣。
 > - [[Argument_Zhao_2017_JEC|Zhao (2017)]] — 论证循证教育从医学借鉴了 RCT 却系统忽视了对干预[[Side Effects|副作用]]的检验。
 > - [[Argument_Brugelmann_2014_LocalPractice|Brügelmann (2014)]] — 批判循证教育对循证医学萨克特三维模型的窄化，论证大样本统计均值的极高离散度制约行政干预，确立一线教师在本土课堂的个案探究与反思性实验主体地位。
+> - [[Argument_Pant_2014_VisibleEvidence|Pant (2014)]] — 结合伯林纳三重复杂性界定教育元分析的描述与探索定位，通过家庭作业与直接教学案例揭示统计简化及二阶无加权敏感性，倡导打破元分析的证据垄断（pp. 134–145）。

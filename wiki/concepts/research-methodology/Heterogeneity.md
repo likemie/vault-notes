@@ -128,7 +128,7 @@ related_facts:
 confidence: high
 status: active
 created: 2026-06-08
-updated: 2026-11-25
+updated: 2026-12-04
 ---
 
 ---
@@ -389,6 +389,7 @@ updated: 2026-11-25
 > - [[Argument_Wiliam_2019_ERE|Wiliam (2019)]] — 援引反馈研究中高达 38% 的负效应实证数据，论证去情境化平均[[Effect Size|效应量]]的误导性。
 > - [[Argument_Terhart_2011_JCS|Terhart (2011)]] — 揭示[[John Hattie|哈蒂]]《[[Visible Learning|可见的学习]]》等[[Meta-meta-analysis|元-元分析]]在多级累加聚合中造成原始经验变异与控制参数的系统性损耗，解构缺乏质控门槛与年代滞后所掩盖的底层极端方法学异质性。
 > - [[Argument_Terhart_2014_HolyGrail|Terhart (2014)]] — 批判二阶元分析缺失文献准入质量评价标准，指出严谨干预实验与粗疏调查混杂导致底层数据异质性失控（p. 14）。
+> - [[Argument_Pant_2014_VisibleEvidence|Pant (2014)]] — 指出高方差下平均效应量无法代表真实效果而须开展调节分析，批评《可见的学习》在二阶层面省略元分析间异质性披露并抹平数据结构层级（pp. 138, 142–143）。
 > - [[Argument_Simpson_2017_JEdPolicy|Simpson (2017)]] — 实证揭示教育元分析中效应量异质性受制于测量工具有意/无意的人工设计偏差。
 > - [[Argument_Burns_Schuller_2022_BrokerageAgencies|Burns and Schuller (2022, pp. 60–61, 66)]] — 纵向考察全球 15 个标杆中介案例，阐明研究者、政策层与一线实践者在认知范式与时间周期上的内外部异质性，并提出元中介整合多源异质数据的前沿机制。
 > - [[Argument_Johnson_2023_CritEduc|Johnson and Janzen (2023)]] — 从数学取证与科学哲学视角解构二阶元分析抹平异质性的伪科学机制（家庭作业无权简单平均与班级规模曲线截尾），论证多变量课堂情境对捍卫[[Ecological Validity|生态效度]]的[[Ontology|本体论]]必要性。

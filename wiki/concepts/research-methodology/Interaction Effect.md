@@ -63,7 +63,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-07-12
-updated: 2026-11-11
+updated: 2026-12-04
 ---
 
 ---
@@ -144,6 +144,9 @@ updated: 2026-11-11
 > [!claim] Nielsen & Klitmøller
 > **消除调节变量与主效应排行榜的实践脱节** 循证证据合成若预先假定教学干预能独立产生特定的普适增益，将各个变量按孤立效应量大小排队，会系统性抹杀[[Feedback|教学反馈]]与[[Student-Teacher Relationship|师生关系]]、家庭[[Socioeconomic Status|社会经济地位]]及学生初始基础的交互效应。消除调节变量的单一因果处方在真实复杂的课堂情境中难以复现预期效果。[[Argument_Nielsen_2021_IRTP|(Nielsen & Klitmøller, 2021b, p. 80)]]
 
+> [!claim] Berliner (2002); [[Argument_Pant_2014_VisibleEvidence|Pant (2014)]]
+> **普遍交互作用与双变量元分析的层级混淆** 戴维·伯林纳（David Berliner）将普遍交互作用（ubiquity of interactions）列为教育研究区别于生物医学的核心特征，指出真实课堂中多因素交互织网阻断了单因素净效应的实验隔离（Berliner, 2002）。[[Hans Anand Pant|汉斯·阿南德·潘特]]（Hans Anand Pant）据此剖析家庭作业研究案例：Cooper et al. (2006) 的双变量元分析呈现一致正向关联，而 Trautwein et al. (2009) 的多层纵向分析在纳入瑞士学校轨道类型与先前成绩调节后，班级层面正向效应消失、学生层面关系反转，证实忽视交互与分析层级会诱发因果误判。[[Argument_Pant_2014_VisibleEvidence|(Pant, 2014, pp. 136, 138–139)]]
+
 ---
 
 > [!contrast-table] 所有命题归纳
@@ -201,3 +204,4 @@ updated: 2026-11-11
 > - [[Argument_DeJong_2023_ERR|De Jong et al. (2023)]] — 权威综述提出破除两派二元对立，强调基于学习者特征与时序交互整合教学。
 > - [[Argument_Nielsen_2021_IRTP|Nielsen and Klitmøller (2021b)]] — 批判《可见的学习》抹杀交互效应与家庭背景，将复杂教学降格为线性因果处方。
 > - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16|Cohen et al. (2011)]] — 系统阐述双因素方差分析中主效应与交互效应的数学关系与几何图示。
+> - [[Argument_Pant_2014_VisibleEvidence|Pant (2014)]] — 援引伯林纳普遍交互作用特征并对照家庭作业双变量元分析与多层纵向研究，揭示忽视学校轨道与先前成绩交互导致的因果误判（pp. 136, 138–139）。
