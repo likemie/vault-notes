@@ -51,7 +51,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-18
-updated: 2026-10-22
+updated: 2026-12-04
 ---
 
 ---
@@ -83,10 +83,19 @@ updated: 2026-10-22
 
 ---
 
-> [!thought-timeline] 思想发展阶段
-> - **第一阶段：[[Action Research\|行动研究]]与校本反思（1980–1990 年代）** 致力于将[[Qualitative Research\|质性研究]]方法与教师[[Reflexivity\|反思性]]实践相结合，强调一线教师是教育实践知识的生成者而非被动执行者。代表作：*Teachers Investigate Their Work: An introduction to the methods of action research*（Routledge, 1993）。
-> - **第二阶段：[[School Autonomy\|学校自主权]]与单校评估（1990 年代末–2000 年代初）** 转向制度分析，追踪德奥义务教育学校自主权改革，倡导引入学校发展规划（Schulprogramme）与校本自我评估。代表作：《校本发展与质量保障》（*Schulen evaluieren sich selbst*, 1998）。
-> - **第三阶段：教育治理与循证改革（2000 年代中期至今）** 面对全球[[Output-Oriented Governance\|产出导向治理]]转型，创立多层级[[Educational Governance Framework\|教育治理分析框架]]，深入研究国家标准、集中统考、新[[School Inspection\|学校督导]]与数据反馈在一线学校的[[Recontextualization|再情境化]]过程。代表作：《学校系统新治理手册》（*Handbuch Neue Steuerung im Schulsystem*, Springer VS, 2016）；*Schulleitungen und evidenzbasierte Bildungsreform im Schulwesen*（*ZfB*, 2019）。
+> [!thought-timeline] 思想发展
+> - **1980–1990 年代 — [[Action Research\|行动研究]]与校本反思阶段** 致力于将[[Qualitative Research\|质性研究]]方法与教师[[Reflexivity\|反思性]]实践相结合，将一线教师定位为教育实践知识的主动生成者。
+>   - **代表著作** *Teachers Investigate Their Work: An introduction to the methods of action research*（Routledge, 1993）。
+>   - **关键概念／方法** [[Action Research\|行动研究]]、[[Qualitative Research\|质性研究]]、[[Reflexivity\|反思性]]实践。
+>   - **阶段转向** 引入英国斯滕豪斯与埃利奥特的反思实践传统，推动教师研究从个人课堂反省转向可共享的校本探索规程。
+> - **1990 年代末–2000 年代初 — [[School Autonomy\|学校自主权]]与单校评估阶段** 追踪德奥义务教育学校自主权改革，探讨学校自我评估机制。
+>   - **代表著作** *Schulen evaluieren sich selbst*（《校本发展与质量保障》, 1998）。
+>   - **关键概念／方法** [[School Autonomy\|学校自主权]]、学校发展规划（Schulprogramme）。
+>   - **阶段转向** 研究焦点由教师个体与课题组课堂反思拓展到单校组织层面的质量保障与自主规划。
+> - **2000 年代中期至今 — 教育治理与循证改革阶段** 回应全球[[Output-Oriented Governance\|产出导向治理]]转型，分析国家标准、集中统考与数据反馈在一线学校的[[Recontextualization|再情境化]]。
+>   - **代表著作** *Handbuch Neue Steuerung im Schulsystem*（《学校系统新治理手册》, Springer VS, 2016）；*Schulleitungen und evidenzbasierte Bildungsreform im Schulwesen*（*ZfB*, 2019）。[[Argument_Altrichter_2019_ZfB\|(Altrichter et al., 2019)]]
+>   - **关键概念／方法** [[Educational Governance Framework\|教育治理理论]]、[[Output-Oriented Governance\|产出导向治理]]、[[School Inspection\|学校督导]]。
+>   - **阶段转向** 创立多层级行动者协调分析框架，系统阐明外部产出监控与校内微观教学领导之间的结构张力。
 
 ---
 
@@ -95,11 +104,14 @@ updated: 2026-10-22
 
 ---
 
-> [!entry-map] 关键理论与学术贡献
+> [!entry-map] 条目关联
 >
-> | 贡献领域 | 核心机制与分析工具 | 关联条目 |
-> |:---|:---|:---|
-> | **[[Educational Governance Framework\|教育治理理论]]** | 提炼多层级决策协调模型，阐明目标统一与路径自主原则（Autonomie der Wege）。 | [[Educational Governance Framework]], [[Output-Oriented Governance]] |
-> | **校长领导力转型** | 实证证实循证治理态度驱动校长缩减授课工时（近 14%）并转型为教育企业管理者。 | [[Evidence-Based School Development]], [[School Leadership]], [[Argument_Altrichter_2019_ZfB\|Altrichter et al., 2019]] |
-> | **新[[School Inspection\|学校督导]]评价** | 提出协商[[Dialogue in Education\|对话]]与目标协定型督导[[Paradigm\|范式]]，揭示外部督导对校本改进的间接中介效应。 | [[School Inspection]], [[Schulqualität Allgemeinbildung]] |
-> | **[[Action Research\|行动研究]]方法学** | 提供教师日常课堂反思、观察记录与微观行动改进的系统规程。 | [[Action Research]] |
+> | 条目 | 类型 | 贡献 |
+> |:-----|:-----|:-----|
+> | [[Educational Governance Framework]] | 理论 | 奠定德语区教育治理分析框架，提炼多层级决策协调模型与“目标统一、路径自主”原则（Autonomie der Wege）。 |
+> | [[Output-Oriented Governance]] | 概念 | 剖析产出导向治理转型下国家标准、统考与数据反馈在多层级学校系统中的再情境化机制。 |
+> | [[Evidence-Based School Development]] | 概念 | 基于奥地利 362 名校长样本证实循证治理态度驱动校长转型为教育企业管理者（[[Argument_Altrichter_2019_ZfB\|Altrichter et al., 2019]]）。 |
+> | [[School Leadership]] | 概念 | 揭示循证态度促使校长缩减授课工时（近 14%）并向协调型教学领导角色迁移的微观机制。 |
+> | [[School Inspection]] | 概念 | 提出协商[[Dialogue in Education\|对话]]与目标协定型督导[[Paradigm\|范式]]，揭示外部督导对校本改进的间接中介效应。 |
+> | [[Action Research]] | 方法 | 与彼得·波施（Peter Posch）合作将教师行动研究系统化为课堂反思与校本改进规程（[[Argument_Meyer_2014_InterpretingData\|Meyer, 2014, p. 130]]）。 |
+> | [[Schulqualität Allgemeinbildung]] | 事实 | 围绕奥地利普通教育学校质量框架检验新型督导与协商目标协定的治理效应。 |

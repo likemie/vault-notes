@@ -14,9 +14,9 @@ summary: "在更高层级汇总多个已发表元分析结果的统计综合方�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 134
-method_related_level: 13
-method_related_stars: "💎💎💎💎⭐"
+method_related_count: 140
+method_related_level: 14
+method_related_stars: "💎💎💎💎⭐⭐"
 method_related_color: "#dcfce7"
 cssclasses:
   - method-manual
@@ -81,9 +81,12 @@ related_concepts:
   - "[[Homophily]]"
   - "[[Operationalization]]"
   - "[[Implementation Fidelity]]"
+  - "[[History Didactics]]"
+  - "[[Subject Didactics]]"
   - "[[Critique of Meta-meta-analysis]]"
   - "[[Streetlight Effect]]"
   - "[[Effective Factor Bundle]]"
+  - "[[Problem Solving]]"
   - "[[Divergent Thinking]]"
   - "[[Flipped Classrooms]]"
   - "[[Self-Regulated Learning]]"
@@ -158,11 +161,14 @@ related_arguments:
   - "[[Argument_Bergeron_2017_MJE]]"
   - "[[Argument_Johnson_2023_CritEduc]]"
   - "[[Argument_OConnor_2020_AJLL]]"
+  - "[[Argument_Demantowsky_Waldis_2014_HistoryEducation]]"
   - "[[Argument_Snook_2009_NZJES]]"
   - "[[Argument_Wiliam_2019_ERE]]"
   - "[[Argument_Koller_2014_WhatWorks]]"
   - "[[Argument_Rolff_2014_SchoolStructure]]"
   - "[[Argument_Kremers_2014_CooperativeLearning]]"
+  - "[[Argument_Reiss_Bernhard_2014_MathematicsEducation]]"
+  - "[[Argument_Pant_2014_VisibleEvidence]]"
 related_persons:
   - "[[Ewald Terhart]]"
   - "[[John Hattie]]"
@@ -560,7 +566,7 @@ updated: 2026-12-04
 > 2. **偏倚逐级复合** 一阶元分析中的未加权、SE/SD 混淆与公式不可比性无法在二阶统计中被自动消除（[[Argument_Allerup_2015_Paideia\|Allerup, 2015]]; [[Argument_Bergeron_2017_MJE\|Bergeron & Rivard, 2017]]; [[Argument_Wecker_2016_ZfE\|Wecker et al., 2016]]）；
 > 3. **透明度与数据重构危机** 粗放元综合常存在数据提取不透明与证实偏差（[[Argument_Johnson_2023_CritEduc\|Johnson & Janzen, 2023]]; [[Argument_OConnor_2020_AJLL\|O'Connor, 2020]]）；
 > 4. **全库离散度超标与数理基准失效** 戈洛夫钦[[Argument_Golovchin_2019_ESC\|(Golovchin, 2019)]]采用变差系数对 133 项正值效应量进行系统检验，证实全库变差系数高达 $56.87\%$（远超 $33\%$ 安全同质性上限），各子领域（学生 $71.24\%$、学校 $65.97\%$、教师 $51.01\%$）全线超标；二阶综合在未经严格同质性控制下强行输出 $d=0.40$ 单一线性关节点缺乏数理稳健性；
-> 5. **因果机制距离与政策角色争议** 宏观抽象聚合远离了实在层面的因果机制，知识的局部性与临时性使其难以直接指导政策决策；[[Ewald Terhart|特哈特]]（[[Argument_Terhart_2011_JCS|Terhart, 2011]]; [[Argument_Terhart_2014_HolyGrail|Terhart, 2014, pp. 13–14]]）与汉斯·布吕格尔曼（[[Argument_Brugelmann_2014_LocalPractice|Brügelmann, 2014, pp. 42–45]]）指出底层文献年代跨代滞后（如计算机辅助教学过半文献早于 2000 年）、抹杀组内方差离散度以及缺乏[[Implementation Fidelity|实施保真度]]质控门槛导致证据库异质性失控且同类构念评价自相矛盾（开放教学 $d=0.01$ 对比非指导性教学 $d=0.54$）；德曼托夫斯基与瓦尔迪斯（[[Argument_Demantowsky_Waldis_2014_HistoryEducation|Demantowsky & Waldis, 2014, pp. 104–108]]）亦从历史教学论揭示，其 1985–2000 年英语国家主导证据库既代表性不足高绩效非英语学制、亦早于学科教学论实证转向，致使内容连贯性与学科典范性指标系统缺席；其货币比附谬误与稳定性/[[Stability vs. Variability Dilemma|变异性假说]]双重困境进一步表明，二阶粗放综合无法消除教育实践的复杂性与时效滞后（[[Argument_Snook_2009_NZJES|Snook et al., 2009]]; [[Argument_Wiliam_2019_ERE|Wiliam, 2019]]; [[Argument_Wrigley_2019_ERE|Wrigley & McCusker, 2019]]）。
+> 5. **因果机制距离与政策角色争议** 宏观抽象聚合远离了实在层面的因果机制，知识的局部性与临时性使其难以直接指导政策决策；[[Ewald Terhart|特哈特]]（[[Argument_Terhart_2011_JCS|Terhart, 2011]]; [[Argument_Terhart_2014_HolyGrail|Terhart, 2014, pp. 13–14]]）与汉斯·布吕格尔曼（[[Argument_Brugelmann_2014_LocalPractice|Brügelmann, 2014, pp. 42–45]]）指出底层文献年代跨代滞后（如计算机辅助教学过半文献早于 2000 年）、抹杀组内方差离散度以及缺乏[[Implementation Fidelity|实施保真度]]质控门槛导致证据库异质性失控且同类构念评价自相矛盾（开放教学 $d=0.01$ 对比非指导性教学 $d=0.54$）；德曼托夫斯基与瓦尔迪斯（[[Argument_Demantowsky_Waldis_2014_HistoryEducation|Demantowsky & Waldis, 2014, pp. 104–108]]）亦从[[History Didactics|历史教学论]]揭示，其 1985–2000 年英语国家主导证据库既代表性不足高绩效非英语学制、亦早于[[Subject Didactics|学科教学论]]实证转向，致使内容连贯性与学科典范性指标系统缺席；其货币比附谬误与稳定性/[[Stability vs. Variability Dilemma|变异性假说]]双重困境进一步表明，二阶粗放综合无法消除教育实践的复杂性与时效滞后（[[Argument_Snook_2009_NZJES|Snook et al., 2009]]; [[Argument_Wiliam_2019_ERE|Wiliam, 2019]]; [[Argument_Wrigley_2019_ERE|Wrigley & McCusker, 2019]]）。
 >
 > [!bias-audit] 商业学术出版体制对知识综合的三重结构性阻碍[[Argument_Wecker_2016_ZfE|(Wecker et al., 2016, pp. 34–35)]]
 > - **[[Publication Bias|发表偏倚]]与抽屉效应** 期刊倾向于发表统计上显著的结果，产生严重的发表偏倚（Publication Bias）与抽屉效应（File-drawer Problem），大量零效应或负效应被锁进抽屉，污染综合底册。
@@ -599,7 +605,7 @@ updated: 2026-12-04
 > - [[Argument_Koller_2014_WhatWorks|Köller (2014)]] — 结合德语区教学实证研究评估二阶元分析核心发现，论证学校宏观结构变量效应微弱而深层教学变量具有实质促学成效（pp. 24–37）。
 > - [[Argument_Rolff_2014_SchoolStructure|Rolff (2014)]] — 核查 Hattie (2009) 二阶元分析中九项学校结构因素的效应量（$d = 0.01\text{–}0.28$），指出英语国家综合制样本无法直接检验德国早期[[Tracking|分轨制]]，须结合 [[PISA]] 与 [[PIRLS]] 等本土及跨国调查研判（pp. 67–72）。
 > - [[Argument_Kremers_2014_CooperativeLearning|Kremers (2014)]] — 审读 Hattie (2013) 二阶元分析中[[Cooperative Learning|合作学习]]的显性效应量（$d = 0.41\text{–}0.59$），并借助[[Effective Factor Bundle|因子束]]视角剖析其与十二项高成效教学因子的协同机制（pp. 78–88）。
-> - [[Argument_Reiss_Bernhard_2014_MathematicsEducation|Reiss and Bernhard (2014)]] — 以数学问题解决剖析二阶元分析在关键词宽泛归类、算术平均抵消及英语国家样本外推上的方法局限（pp. 93–98）。
+> - [[Argument_Reiss_Bernhard_2014_MathematicsEducation|Reiss and Bernhard (2014)]] — 以数学[[Problem Solving|问题解决]]剖析二阶元分析在关键词宽泛归类、算术平均抵消及英语国家样本外推上的方法局限（pp. 93–98）。
 > - [[Argument_Demantowsky_Waldis_2014_HistoryEducation|Demantowsky and Waldis (2014)]] — 从历史教学论剖析《可见的学习》二阶元分析的英语文化偏倚、1985–2000 年数据滞后于学科教学论转向及学科内容因素空白（pp. 104–108）。
 > - [[Argument_Pant_2014_VisibleEvidence|Pant (2014)]] — 从异质性检验与研究数加权标准审视《可见的学习》二阶汇总，以[[Direct Instruction|直接教学]]重算（$d = 0.59 \to 0.39$）揭示未加权平均的敏感性（pp. 142–145）。
 > - [[Argument_Wecker_2016_ZfE|Wecker et al. (2016)]] — 对二阶元分析开展方法学与统计计算审计，揭露伪标准误与 SE/SD 混淆等数学违规，提出构建中央标准化数据库的一级直接综合替代方案（pp. 29–36）。

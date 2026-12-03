@@ -55,7 +55,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-18
-updated: 2026-11-14
+updated: 2026-12-04
 ---
 
 ---
@@ -91,13 +91,13 @@ updated: 2026-11-14
 
 ---
 
-> [!claim] 核心思想
-> 教育研究与教学实践之间的鸿沟并非源于科研产出不足，而是学术理论的生产逻辑与课堂教学的情境逻辑存在结构性脱节；唯有以经过严格因果检验的高质量[[Meta-analysis\|元分析]]为证据源头，通过跨学科专家团队实施标准化的通俗二次转译，并将成果精准嵌入教师教育者的培养网络与双向反馈机制中，方能打破线性转移的迷思，使循证原则实质性内化为教师专业思维的有机组成部分。
-
-> [!citation-card] 教学证据中介的核心功能界定
-> 清算机构作为独立的中间协调机构，通过其专业中介服务，系统降低教育实践者获取当前最佳可用科学证据的门槛；其核心任务在于消除专业科学门槛，将因果实证知识转化为非专业研究者亦能顺畅理解并迁移至专业行动中的实践工具。[[Argument_Knogler_2025_BB\|(Knogler et al., 2025, pp. 13–14)]]
+> [!person-thesis] 主张一｜以高标准元分析为源头、依托专业知识中介消解科研与实践的逻辑脱节
+> 教育研究与教学实践的鸿沟源于学术理论生产逻辑与课堂教学情境逻辑之间的结构性差异。只有以经过严格因果检验的高质量[[Meta-analysis\|元分析]]为证据源头，经由跨学科专家团队实施标准化的二次转译，并将成果嵌入教师教育者的培养网络与双向反馈机制之中，循证原则才能够内化为教师专业思维的组成部分。[[Argument_Knogler_2025_BB\|(Knogler et al., 2025, pp. 13–16)]]
 >
-> *[[Educational Evidence Clearinghouses\|Clearinghouse]]-Einrichtungen fungieren als unabhängige Vermittlungsinstanzen, die durch ihre Serviceleistungen den Zugang zur derzeit besten verfügbaren wissenschaftlichen Evidenz erleichtern... Die Inhalte werden von Expertinnen und Experten so aufbereitet, dass sie auch für Personen ohne fachwissenschaftliche Vorkenntnisse verständlich sind – und damit leichter in die professionelle [[Praxis]] übertragen werden können.*
+> > [!thesis-quote] 《教学研究清算中心：强化教师教育中科研—实践转化的创新路径》（2025，Knogler 等人论述）
+> > 清算机构作为独立的中间协调机构，通过其专业中介服务，系统降低教育实践者获取当前最佳可用科学证据的门槛；其核心任务在于消除专业科学门槛，将因果实证知识转化为非专业研究者亦能顺畅理解并迁移至专业行动中的实践工具。[[Argument_Knogler_2025_BB\|(Knogler et al., 2025, pp. 13–14)]]
+> >
+> > *[[Educational Evidence Clearinghouses\|Clearinghouse]]-Einrichtungen fungieren als unabhängige Vermittlungsinstanzen, die durch ihre Serviceleistungen den Zugang zur derzeit besten verfügbaren wissenschaftlichen Evidenz erleichtern... Die Inhalte werden von Expertinnen und Experten so aufbereitet, dass sie auch für Personen ohne fachwissenschaftliche Vorkenntnisse verständlich sind – und damit leichter in die professionelle [[Praxis]] übertragen werden können.*
 
 ---
 
@@ -110,8 +110,8 @@ updated: 2026-11-14
 ---
 
 > [!person-network] 关系网络
-> - **学术合作者** [[Richard J. Shavelson]] — 2005 年起在斯坦福大学展开紧密学术合作，共同发表[[Effective Teaching\|有效教学]]十年[[Meta-analysis\|元分析]]里程碑综述。
-> - **学术合作者与团队骨干** 马克西米利安·克诺格勒（Maximilian Knogler） — [[Clearing House Unterricht\|CHU]] 研发总监与学术协调人，共同主持元分析证据筛选与转译标准制定。
+> - **学术合作学者** [[Richard J. Shavelson]] — 2005 年起在斯坦福大学展开紧密学术合作，共同发表[[Effective Teaching\|有效教学]]十年[[Meta-analysis\|元分析]]里程碑综述。
+> - **团队骨干与合作学者** 马克西米利安·克诺格勒（Maximilian Knogler） — [[Clearing House Unterricht\|CHU]] 研发总监与学术协调人，共同主持元分析证据筛选与转译标准制定。
 
 ---
 
@@ -123,7 +123,7 @@ updated: 2026-11-14
 > | [[Educational Brokerage Agency]] | 概念 | 确立以教师教育者为核心乘数群体、以短评为载体的[[Knowledge Mediation\|知识中介]]运作机制。 |
 > | [[Evidence-Informed Practice]] | 概念 | 倡导将最佳实证证据与教师专业知觉、情境判断相融合的审慎循证[[Paradigm\|范式]]。 |
 > | [[Research-Practice Gap]] | 概念 | 揭示德国教育科研理论生产与课堂行动之间的转移难题并提供中介化解决方案。 |
-> | [[Clearing House Unterricht]] | 事实 | 作为创始人与首席科学家全面指导平台建设与标准研发。由其于 2017 年在慕尼黑工业大学创立并持续主持运营。
-> | [[Zentrum für internationale Bildungsvergleichsstudien]] | 组织 | 由其于 2017 年在慕尼黑工业大学创立并持续主持运营。
-> | [[Federal Ministry of Education and Research]] | 组织 | 为清算中心早期孵化提供关键国家科研与体制资助。
-> | [[Qualitätsoffensive Lehrerbildung]] | 项目 | 为清算中心早期孵化提供关键国家科研与体制资助。 |
+> | [[Clearing House Unterricht]] | 事实 | 作为创始人与首席科学家全面指导平台建设与标准研发，于 2017 年在慕尼黑工业大学创立并持续主持运营。 |
+> | [[Zentrum für internationale Bildungsvergleichsstudien]] | 事实 | 依托德国国际教育比较研究中心体系推进循证师资教育与实证评估协同。 |
+> | [[Federal Ministry of Education and Research]] | 事实 | 其科研项目资助体系为清算中心早期孵化提供了关键国家体制支持。 |
+> | [[Qualitätsoffensive Lehrerbildung]] | 事实 | 依托“教师教育质量攻坚计划”立项资助推动德语区教师教育循证平台建设。 |

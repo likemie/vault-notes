@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 28
+person_related_count: 27
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -35,7 +35,6 @@ related_concepts:
   - "[[Reform Pedagogy]]"
   - "[[Didaktik]]"
   - "[[Inquiry-Based Learning]]"
-  - "[[Variable]]"
   - "[[Construct]]"
   - "[[Teacher-as-Researcher]]"
   - "[[Document]]"
@@ -59,7 +58,7 @@ related_arguments:
 confidence: medium
 status: active
 created: '2026-05-05'
-updated: 2026-12-02
+updated: 2026-12-04
 ---
 
 > [!person-profile] 人物档案
@@ -78,7 +77,7 @@ updated: 2026-12-02
 
 ---
 
-> [!person-thesis] 主张一｜好教学取决于教师领导、清晰目标与学生参与等核心质量，而非单一固定教法
+> [!person-thesis] 主张一｜好教学取决于教师领导、清晰目标与学生参与等核心质量，有别于单一固定教法
 > 迈耶基于研究综合提出包含十项质量标准的好[[Framework for Teaching|教学框架]]，涵盖教师领导、照顾个别学生、清晰目标以及以学习为导向的课堂氛围等核心维度。迈耶与[[John Hattie|哈蒂]]、赫尔姆克在总体方向上高度一致，并且迈耶的综合在课堂操作层面比哈蒂的核心要点更为细致，共同指向促学关键在于基础教学质量，有别于固守某一种单一教学方法。[[Argument_Laursen_2015_Paideia|(Laursen, 2015, pp. 34–36)]]
 >
 > > [!thesis-quote] 劳尔森（[[Argument_Laursen_2015_Paideia|Laursen, 2015]]）转述
@@ -110,18 +109,19 @@ updated: 2026-12-02
 > - **教师教育与教研实践** 在奥尔登堡大学推动持续 18 年的团队研究及[[Inquiry-Based Learning|探究式学习]]改革，并在德语区倡议打通大学理论阶段与见习实习阶段的一体化师资培养。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, pp. 130–131)]]
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Meyer_2014_InterpretingData|Meyer (2014, pp. 117–133)]] — 在特哈特主编研讨文集中分析德语区哈蒂热成因，重排哈蒂表层与深层教学[[Variable|变量]]，提出三种基本形式脚手架表与四项教师行动反思路径。
+> - [[Argument_Laursen_2015_Paideia|Laursen (2015)]] — 检视丹麦本土有效教学实证研究并对照迈耶、哈蒂与赫尔姆克的质量综合，指出三者凝练的核心有效教学质量在丹麦教学情境中总体获得实证支持（pp. 34–40）。
 
 ---
 
-> [!warning] 争议与批评
-> - **跨国研究综合适用性争议** 彼得·福尔克·劳尔森（Peter Folkmar Laursen）在检视丹麦本土研究后指出，迈耶、哈蒂与赫尔姆克概括的核心有效教学质量在丹麦情境中总体获得实证支持，这构成国际有效教学综合原则可在丹麦适用的依据之一。[[Argument_Laursen_2015_Paideia|(Laursen, 2015, p. 40)]]
+> [!person-network] 关系网络
+> - **理论参照／同代教学论学者** [[Wolfgang Klafki]]（援引其 1959 年教学分析以补足实证综合的内容结构与教育理论依据）；[[Andreas Helmke]]（同在德语区与北欧有效教学研究综合谱系中并列参照，共同聚焦教学核心质量）；[[Ewald Terhart]]（《讨论中的哈蒂研究》主编，同场反思《可见的学习》对德语教学论与教师专业化的启示与局限）。
+> - **学术对话与批评对象** [[John Hattie]]（将其定性为实用主义改革教育学者与经验资料收集者，有别于教学论学者，肯定其实证支撑同时指出其教育理论缺口）。
 
 ---
 
 > [!entry-map] 条目关联
 >
-> | 条目 | 类型 | 关系 |
+> | 条目 | 类型 | 贡献 |
 > |:-----|:-----|:-----|
 > | [[Effective Teaching]] | 概念 | 迈耶提出好教学十项质量标准，构成了德语区有效教学研究综合的重要支柱。 |
 > | [[Three Basic Forms of Instruction]] | 概念 | 迈耶与瓦尔特-拉格尔界定的核心课堂组织[[Construct\|构念]]，提出三种基本形式的三分均等原则与配套学习脚手架矩阵。 |
@@ -129,4 +129,3 @@ updated: 2026-12-02
 > | [[Teacher Beliefs]] | 概念 | 迈耶提出好教学的个人理论，将其定位为教师信念中主导课堂感知与决策的实践核心。 |
 > | [[Teacher-as-Researcher]] | 概念 | 迈耶在奥尔登堡推动团队研究与教师行动研究，将评估教学影响落到一线合作探究之中。 |
 > | [[Research Synthesis]] | 方法 | 迈耶结合德语区教学研究综合[[Document\|文献]]，与哈蒂[[Meta-meta-analysis\|二阶元分析]]展开批判性对话。 |
-> | [[John Hattie]] | 人物 | 迈耶将其定性为实用主义改革教育学者与经验资料收集者（有别于教学论学者），肯定其实证支撑同时指出其教育理论缺口。 |

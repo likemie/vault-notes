@@ -7,9 +7,9 @@ aliases:
 summary: "由教师主动主导、以明确目标说明、分步示范、有指导练习、理解检查与即时反馈为核心的高结构化教学模式，在程序性知识与基础技能教学中成效显著，但在高阶思维培养中需与情境探究结合以避免教育副作用"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 84
-related_level: 8
-related_stars: "💎💎⭐⭐"
+related_count: 100
+related_level: 10
+related_stars: "💎💎💎⭐"
 related_color: "#ddd6fe"
 tags:
   - direct-instruction
@@ -20,6 +20,7 @@ tags:
   - metax
 related_concepts:
   - "[[Scaffolding]]"
+  - "[[Teacher as Activator]]"
   - "[[Inquiry-Based Learning]]"
   - "[[Discovery Learning]]"
   - "[[Creativity]]"
@@ -39,7 +40,14 @@ related_concepts:
   - "[[Success Criteria]]"
   - "[[Academic Achievement]]"
   - "[[Zone of Desired Effects]]"
+  - "[[Cognitive Activation]]"
   - "[[Teaching for Understanding]]"
+  - "[[Cooperative Learning]]"
+  - "[[Individualised Instruction]]"
+  - "[[Three Basic Forms of Instruction]]"
+  - "[[Formative Assessment]]"
+  - "[[Alienation]]"
+  - "[[Homework]]"
   - "[[Critical Thinking]]"
   - "[[Creativity Training]]"
   - "[[Divergent Thinking]]"
@@ -54,10 +62,10 @@ related_concepts:
   - "[[Category Mistake]]"
   - "[[Visible Learning]]"
   - "[[Worked Examples]]"
+  - "[[Spaced Practice]]"
   - "[[Effective Teaching]]"
   - "[[Scientific Explanation]]"
   - "[[Constructivist Paradigm]]"
-  - "[[Alienation]]"
   - "[[Open-Mindedness]]"
   - "[[Heterogeneity]]"
   - "[[Variable]]"
@@ -69,20 +77,26 @@ related_concepts:
 related_theories:
   - "[[Cognitive Load Theory]]"
   - "[[Knowledge Building Theory]]"
+  - "[[Developmental State]]"
 related_methods:
   - "[[Effect Size]]"
+  - "[[Meta-meta-analysis]]"
   - "[[Meta-analysis]]"
   - "[[Standard Error]]"
   - "[[Sample Size Determination]]"
   - "[[Research Synthesis]]"
   - "[[Pre-test and Post-test]]"
   - "[[Prediction Interval]]"
-  - "[[Meta-meta-analysis]]"
   - "[[Inverse-Variance Weighting]]"
-related_instruments: []
+  - "[[Questionnaire]]"
+  - "[[Classroom Observation]]"
+  - "[[Confirmatory Factor Analysis]]"
+related_instruments:
+  - "[[Framework for Teaching]]"
 related_persons:
   - "[[John Hattie]]"
   - "[[Olaf Köller]]"
+  - "[[Hilbert Meyer]]"
   - "[[Yong Zhao]]"
   - "[[Ewald Terhart]]"
   - "[[Christof Wecker]]"
@@ -103,9 +117,11 @@ related_arguments:
   - "[[Argument_DeJong_2023_ERR]]"
   - "[[Argument_Hogan_2013_ROE]]"
   - "[[Argument_Deng_2016_CE]]"
+  - "[[Argument_Meyer_2014_InterpretingData]]"
   - "[[Argument_Park_2026_TSC]]"
   - "[[Argument_Wecker_2016_ZfE]]"
   - "[[Argument_Gopinathan_2007_GSE]]"
+  - "[[Argument_Pant_2014_VisibleEvidence]]"
   - "[[Argument_Sahlgren_2015_CPS]]"
   - "[[Argument_Cole_2015_AJE]]"
   - "[[Argument_Terhart_2014_HolyGrail]]"
@@ -125,7 +141,7 @@ updated: 2026-12-04
 > 2. **广义的小写 di（direct instruction / explicit instruction）** 泛指以 Barak Rosenshine 的教学原则为代表的、以教师清晰讲解和显性结构为特征的一般性教学取向。在当代教育综合研究与循证改革实践中，多在此广义框架下探讨。[[Argument_Zhao_2017_JEC\|(Zhao, 2017, pp. 7–8)]]; [[Argument_Terhart_2011_JCS\|(Terhart, 2011, p. 433)]]; [[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, p. 24)]]
 
 > [!concept-lens|notitle] 概念透镜
-> - **含义** 强调教师作为[[Scaffolding\|认知脚手架]]的“主动激活者（Activator）”，通过将复杂认知过程外显化与结构化，降低学习者的外在认知负荷。
+> - **含义** 强调教师作为[[Scaffolding\|认知脚手架]]的“主动[[Teacher as Activator|激活者]]（Activator）”，通过将复杂认知过程外显化与结构化，降低学习者的外在认知负荷。
 > - **用途** 用于解释基础知识、程序性解题技能的高效掌握机制，并作为评价[[Inquiry-Based Learning\|探究式学习]]、[[Discovery Learning\|发现学习]]与微观课堂结构的基准参照。
 > - **边界** 区别于无互动的单一满堂灌单向讲授；同时在培养发散性[[Creativity\|创造力]]、深层批判性探究与学习自主性上面临明显的边际效用递减与教育[[Side Effects|副作用]]。
 
@@ -179,7 +195,7 @@ updated: 2026-12-04
 > **教师作为“激活者”的极高[[Effect Size\|效应量]]** 在可见学习综合体系中，直接教学的合并效应量达 $d = 0.59$（远超 $d = 0.40$ 的发展[[Zone of Desired Effects|铰接点]]），显著高于教师仅充当促进者（Facilitator，如非指导性[[Discovery Learning\|发现学习]] $d = 0.17$）的模式。这表明由教师主动设定目标、清晰示范并监控掌握进度的结构化行为具有强力实证支持。[[Argument_Terhart_2011_JCS\|(Terhart, 2011, p. 433)]]; [[Argument_Zhao_2017_JEC\|(Zhao, 2017, p. 7)]]
 
 > [!claim] [[Olaf Köller|Köller, O.]]
-> **目标透明与结构化引导对直接教学污名化的澄清** 奥拉夫·克勒指出，直接教学常因被误解为死板灌输而遭受不公正的贬损。二阶元分析证实直接教学具备卓越的促学效能（$d = 0.59$），其核心特征在于教师主导的结构化清晰性：教师在教学单元开始时明确学习目标并向学生充分透明化；在课堂中主动讲解核心内容，示范问题解决思路，全程敏锐监控学生的理解进展，并在课程结尾系统总结核心成果。直接教学构成了维系有效班级管理与支撑深层认知激活的关键引导机制。[[Argument_Koller_2014_WhatWorks|(Köller, 2014, pp. 34–35)]]
+> **目标透明与结构化引导对直接教学污名化的澄清** 奥拉夫·克勒指出，直接教学常因被误解为死板灌输而遭受不公正的贬损。[[Meta-meta-analysis|二阶元分析]]证实直接教学具备卓越的促学效能（$d = 0.59$），其核心特征在于教师主导的结构化清晰性：教师在教学单元开始时明确学习目标并向学生充分透明化；在课堂中主动讲解核心内容，示范问题解决思路，全程敏锐监控学生的理解进展，并在课程结尾系统总结核心成果。直接教学构成了维系有效班级管理与支撑深层[[Cognitive Activation|认知激活]]的关键引导机制。[[Argument_Koller_2014_WhatWorks|(Köller, 2014, pp. 34–35)]]
 
 > [!claim] Sweller, J., & Kirschner, P. A.
 > **[[Cognitive Load Theory\|认知负荷理论]]对显性直接指导的辩护** 初学者在面对新领域时缺乏长时记忆中的知识图式（Schemata）。若采用未加指导的自由探索，有限的工作记忆会瞬间被盲目搜寻的外在负荷挤爆；直接教学通过“专家示范 + 样例解析 + 指导练习”，将外部认知负荷降至最低，使认知资源完全聚焦于图式建构与技能自动化。[[Argument_DeJong_2023_ERR\|(De Jong et al., 2023, pp. 1–2)]]
@@ -188,7 +204,7 @@ updated: 2026-12-04
 > **高绩效系统中的主干规程与因果中介中枢** 新加坡中学课堂大规模实证表明，直接教学由示范、复习、新内容结构化、提问和反馈五项行为构成，在数学与英语课中均保持高频实施（均分 3.67 与 3.61）；结构方程模型证实直接教学是连接传统讲授与高阶[[Teaching for Understanding|理解性教学]]的必要中介中枢（相关度 .68 至 .75），构成了维系高水平学术成就的基石规程。[[Argument_Hogan_2013_ROE|(Hogan et al., 2013, pp. 69–73, 90–93)]]; [[Argument_Deng_2016_CE|(Deng & Gopinathan, 2016, pp. 458–460)]]
 
 > [!claim] [[Hilbert Meyer|Meyer, H.]]
-> **师资训练潜能开发、均等格局与六项深层脚手架** [[Hilbert Meyer|希尔伯特·迈耶]]（Hilbert Meyer）指出，直接教学很大程度上由传统讲授构成，而讲授长期占据各国教师教育训练的核心地位，因此其教学法与方法论潜能得到了相对充分的发挥。迈耶明确反驳将哈蒂数据误读为传统讲授教学（Frontalunterricht）全面优于开放式教学的媒体简化论（如 Feiten, 2010），重申直接教学应与[[Cooperative Learning|合作学习]]及[[Individualised Instruction|个别化教学]]共同构成[[Three Basic Forms of Instruction|教学三种基本形式]]的三分均等格局（Drittelparität，“混交林胜过单一林”），并在课堂落地时配套六项深层[[Scaffolding|脚手架]]：由教师明晰呈现贯穿全课的逻辑主线与过程结构（roter Faden）、持续性的[[Formative Assessment|形成性评价]]、赋予意义建构功能的小组或全班学生讨论、师生共同反思学习过程的元教学（Meta-Unterricht）、定位于学生能力上限的挑战性学习目标，以及差异化布置的[[Homework|家庭作业]]。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, pp. 117, 120, 124–127)]]
+> **师资训练潜能开发、均等格局与六项深层脚手架** [[Hilbert Meyer|希尔伯特·迈耶]]（Hilbert Meyer）指出，直接教学很大程度上由传统讲授构成，而讲授长期占据各国教师教育训练的核心地位，因此其教学法与方法论潜能得到了相对充分的发挥。迈耶明确反驳将哈蒂数据误读为传统讲授教学（Frontalunterricht）全面优于开放式教学的媒体简化论（如 Feiten, 2010），重申直接教学应与[[Cooperative Learning|合作学习]]及[[Individualised Instruction|个别化教学]]共同构成[[Three Basic Forms of Instruction|教学三种基本形式]]的三分均等格局（Drittelparität，“混交林胜过单一林”），并在课堂落地时配套六项深层[[Scaffolding|脚手架]]：由教师明晰呈现贯穿全课的逻辑主线与过程结构（roter Faden）、持续性的[[Formative Assessment|形成性评价]]、赋予意义建构功能的小组或全班学生讨论、师生共同反思学习过程的元教学（Meta-Unterricht）、定位于学生能力上限的挑战性学习目标，以及差[[Alienation|异化]]布置的[[Homework|家庭作业]]。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, pp. 117, 120, 124–127)]]
 
 ---
 
@@ -237,7 +253,7 @@ updated: 2026-12-04
 > [!citation-card] 直接教学作为宏观模式与微观干预的不可通约性（德甲联赛隐喻）
 > 哈蒂的排名有点像德甲联赛，拜仁慕尼黑和汉堡 SV 在好日子和坏日子里都有一席之地。值得怀疑的是，教师是否必须在直接教学和分布式练习之间做出抉择，有别于两者的最佳组合。像直接教学这样持续一整年的宏观综合方案，与在受控实验室中仅持续 1.5 小时的样例学习在时间尺度和对照基线上完全不同，强行将其排入单一排行榜在逻辑上是不成立的。[[Argument_Wecker_2016_ZfE|(Wecker et al., 2016, p. 34)]]
 >
-> *Hattie's ranking is somewhat reminiscent of the Bundesliga... It is questionable whether teachers have to choose between direct instruction and distributed practice, rather than the best combination of both.*
+> *Hattie's ranking is somewhat reminiscent of the Bundesliga... It is questionable whether teachers have to choose between direct instruction and [[Spaced Practice|distributed practice]], rather than the best combination of both.*
 
 ---
 
@@ -256,7 +272,7 @@ updated: 2026-12-04
 > - **1960–1970 年代 — 脚本化 DI 初创与 Follow Through 试验** Siegfried Engelmann 与 Wes Becker 开发高度脚本化的直接教学模式（DI），并在美国“追踪项目（Project Follow Through）”中横扫 20 余种教学法，确立了在弱势儿童基础学业补救中的实证基石。[[Argument_Zhao_2017_JEC\|(Zhao, 2017, p. 7)]]
 > - **1980 年代 — 显性教学原则提炼与普及** Barak Rosenshine 系统提炼出小步子示范、指导练习与即时反馈等 10 项显性教学原则，直接教学从专门补救课程扩展为通用[[Effective Teaching\|有效教学]][[Paradigm\|范式]]。
 > - **1990–2000 年代 — [[Cognitive Load Theory\|认知负荷理论]]支撑与 CSR 全校改革采纳** 认知负荷理论从[[Working Memory\|工作记忆]]局限性为显性指导提供认知[[Scientific Explanation\|科学解释]]；美国全面学校改革计划（Comprehensive School Reform, CSR）将 Direct Instruction 列为受联邦资助的标杆全校方案之一。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, p. 24)]]
-> - **2007 年 — 发展型国家高利害考试下的规程锁定批判** [[Argument_Gopinathan_2007_GSE|Gopinathan (2007)]] 考察新加坡课改指出，在高利害统一大考与绩效问责压力下，一线教师产生强烈的避险惯性，将政策倡导的创造力矮化为模块化解题技巧并机械嫁接于直接教学框架之上，揭示了直接讲授作为基础教学规程的制度韧性（pp. 61–62）。
+> - **2007 年 — [[Developmental State|发展型国家]]高利害考试下的规程锁定批判** [[Argument_Gopinathan_2007_GSE|Gopinathan (2007)]] 考察新加坡课改指出，在高利害统一大考与绩效问责压力下，一线教师产生强烈的避险惯性，将政策倡导的创造力矮化为模块化解题技巧并机械嫁接于直接[[Framework for Teaching|教学框架]]之上，揭示了直接讲授作为基础教学规程的制度韧性（pp. 61–62）。
 > - **2010 年代至今 — 可见学习综合、副作用反思与时序协同模型** Hattie（$d=0.59$）确立其教师激活地位；[[Argument_Abrami_2015_RER\|Abrami et al. (2015)]] 确立其在高阶[[Critical Thinking\|批判性思维]]中的显性混合模式；[[Hilbert Meyer|希尔伯特·迈耶]]（[[Argument_Meyer_2014_InterpretingData|Meyer, 2014, pp. 117, 120, 124–127]]）肯定直接教学在长期师资训练下潜能开发更充分、“名声高于实际所受指责”，同时批驳费滕（Feiten, 2010）等将哈蒂数据误读为传统讲授教学（Frontalunterricht）优于开放教学的观点，将其纳入[[Three Basic Forms of Instruction|教学三种基本形式]]三分均等格局并配套元教学与形成性评价脚手架；[[Argument_Zhao_2017_JEC\|Zhao (2017)]] 提出教育副作用理论；[[Argument_DeJong_2023_ERR\|De Jong et al. (2023)]] 系统反思直接教学绝对优越论，提出直接教学与[[Inquiry-Based Learning\|探究式学习]]的时序协同模型。
 > - **2016 年 — 宏观[[Research Synthesis|证据综合]]审计与[[Incommensurability|不可通约性]]批判** [[Argument_Wecker_2016_ZfE|Wecker et al. (2016)]] 揭露 Hattie 二级综合中伪造标准误导致 Haas (2005) 直接教学权重被削减 53.5%，并提出“[[Category Mistake|德甲联赛隐喻]]”，指出直接教学作为全学年宏观方案与瞬时微观实验不可[[Commensuration|通约]]，教师决策应聚焦于其与练习策略的最优组合而非机械非此即彼。
 > - **2016 年 — 高绩效系统制度主干与实证有效性确证** [[Argument_Deng_2016_CE|Deng and Gopinathan (2016)]] 结合新加坡大规模课堂编码（CRPP 数据；Hogan et al., 2013; Hogan, 2014），确证直接讲授作为高绩效系统制度主干的稳固地位，实证证实其对标准化测验学术表现具有最强预测效力，破除了西方咨询机构将高分归因于去情境化[[Constructivist Paradigm|建构主义]]改革的假设。
@@ -340,7 +356,7 @@ updated: 2026-12-04
 > | [[Argument_Sahlgren_2015_CPS\|Sahlgren (2015)]] | 芬兰基础教育课堂长期观察、[[TIMSS]]与PISA历史数据库及国际计量[[Document\|文献]] | 历史比较与教学法效应综合审查 | 教师主导直接教学对比学生中心探究教学对认知学业表现的影响 | 证实芬兰在国际测验中的历史高分与教师长期保留高结构直接教学密切相关；1990年代后期转向以学生为中心的探究发现法导致认知成绩系统性下降 | 跨国与跨期历史实证一致 | 提供了宏观国家教育系统因过早放弃直接教学而导致认知绩效滑坡的系统性案例 |
 > | [[Argument_DeJong_2023_ERR\|Dean & Kuhn (2007, cited in De Jong et al., 2023, p. 3)]] | 六年级学生 | [[Control of Variables Strategy\|变量控制策略]]教学：直接教学组 vs. 直接教学+探究组 vs. 纯探究组 | 13 周延迟保持测验成绩 | 直接教学组保持率 31%；直接+探究组保持率 83%；纯探究组保持率 78% | 组间差异显著（$p < .05$） | 纵向对比实验；证实直接教学若脱离自主探究练习，长效保持率发生显著退化 |
 > | [[Argument_DeJong_2023_ERR\|Strand-Cary & Klahr (2008, cited in De Jong et al., 2023, p. 3)]] | 小学三、四年级学生 | 变量控制策略教学：显性直接教学 vs. 探究式主动发现 | 即时掌握率与跨情境迁移测验 | 即时与延迟测验两组得分高度均等（Equivalence） | 差异无统计学显著性 | 受控实验；表明直接教学并未展现出压倒[[Inquiry-Based Learning\|探究式学习]]的绝对优势 |
-> | [[Argument_Hogan_2013_ROE\|Hogan et al. (2013)]] | 新加坡全国 39 所中学 101 个中三班级（英语 51 班，数学 50 班），918 位教师 | 大规模问卷调查、课堂观察与验证性因子分析 | 显性直接教学实施知觉均值及因子载荷 | 英语直接教学 $M = 3.47$ ($SD = 0.57$)，数学 $M = 3.60$ ($SD = 0.52$)；示范解题因子载荷 $\lambda = .868$–$.897$；模型拟合良好（RMSEA $= .047$, CFI $= .989$） | $p < .001$ | 确证直接教学在高绩效课堂中作为高频主干且连接传统讲授与理解探究的中介定位（pp. 77, 91–94） |
+> | [[Argument_Hogan_2013_ROE\|Hogan et al. (2013)]] | 新加坡全国 39 所中学 101 个中三班级（英语 51 班，数学 50 班），918 位教师 | 大规模[[Questionnaire\|问卷调查]]、[[Classroom Observation\|课堂观察]]与[[Confirmatory Factor Analysis\|验证性因子分析]] | 显性直接教学实施知觉均值及因子载荷 | 英语直接教学 $M = 3.47$ ($SD = 0.57$)，数学 $M = 3.60$ ($SD = 0.52$)；示范解题因子载荷 $\lambda = .868$–$.897$；模型拟合良好（RMSEA $= .047$, CFI $= .989$） | $p < .001$ | 确证直接教学在高绩效课堂中作为高频主干且连接传统讲授与理解探究的中介定位（pp. 77, 91–94） |
 
 ---
 

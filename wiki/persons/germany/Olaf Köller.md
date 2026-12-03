@@ -11,10 +11,10 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 37
-person_related_level: 3
-person_related_stars: "💎"
-person_related_color: "#ede9fe"
+person_related_count: 43
+person_related_level: 4
+person_related_stars: "💎⭐"
+person_related_color: "#fce7f3"
 born: "1963"
 died: ""
 lifespan: "1963–至今"
@@ -35,6 +35,8 @@ related_concepts:
   - "[[Homework]]"
   - "[[Empirische Unterrichtsforschung]]"
   - "[[Document]]"
+  - "[[Tracking]]"
+  - "[[Visible Learning]]"
   - "[[Concept Mapping]]"
   - "[[Reciprocal Teaching]]"
   - "[[Classroom Management]]"
@@ -55,6 +57,8 @@ related_persons:
   - "[[John Hattie]]"
   - "[[Ewald Terhart]]"
   - "[[Andreas Helmke]]"
+  - "[[Hans-Günter Rolff]]"
+  - "[[Hilbert Meyer]]"
 related_facts:
   - "[[TOSCA]]"
   - "[[Max Planck Institute for Human Development]]"
@@ -67,10 +71,12 @@ related_facts:
 related_arguments:
   - "[[Argument_Koller_2014_WhatWorks]]"
   - "[[Argument_Brugelmann_2014_LocalPractice]]"
+  - "[[Argument_Rolff_2014_SchoolStructure]]"
+  - "[[Argument_Meyer_2014_InterpretingData]]"
 confidence: high
 status: completed
 created: 2026-11-24
-updated: 2026-11-25
+updated: 2026-12-04
 ---
 
 ---
@@ -133,13 +139,14 @@ updated: 2026-11-25
 > - **项目协同** [[Ulrich Trautwein]] — 长期学术伙伴，共同研究[[Homework|家庭作业]]机制与大规模中学生追踪。
 > - **同行学者** [[Ewald Terhart]] — 研讨集主编，共同反思[[Empirische Unterrichtsforschung|实证教学研究]]与欧陆教学论的结合路径。
 > - **学术对话** [[John Hattie]] — 评析其二阶[[Meta-analysis|元分析]]数据，将其置于德语区经验研究与国际[[Evidence Network|证据网络]]中重新审视。
-> - **学术争鸣** [[Andreas Helmke]]、Hans Brügelmann、[[Hans-Günter Rolff]] — 前二者在引述哈蒂元分析评估开放教学成效上产生论辩；[[Hans-Günter Rolff|罗尔夫]]则质疑其依据哈蒂研究得出“学校外部条件与小班化基本无效”的论断脱离了德国多轨制与大班现实。
+> - **学术争鸣** [[Andreas Helmke]]、Hans Brügelmann、[[Hans-Günter Rolff]]、[[Hilbert Meyer]] — 前二者在引述哈蒂元分析评估开放教学成效上产生论辩；[[Hans-Günter Rolff|罗尔夫]]质疑其依据哈蒂研究得出“学校外部条件与小班化基本无效”的论断脱离了德国多轨制与大班现实；迈耶则批评其以哈蒂印证 [[COACTIV]]“[[Three Basic Dimensions of Teaching Quality|三大基准维度]]”的论证过于宽泛抽象。
 
 ---
 
 > [!critique] 批评索引
-> - [[Argument_Brugelmann_2014_LocalPractice|Brügelmann (2014)]] — 审读其关于开放教学缺乏实证成效的定性（Köller, 2012a），指出其单纯依据哈蒂元分析低均值而忽视了底层文献的历史陈旧滞后、组内方差离散度以及指标体系内部的自相矛盾（pp. 44–45）。
-> - [[Argument_Rolff_2014_SchoolStructure|Rolff (2014)]] — 质疑其援引哈蒂研究宣称分流制、经费投入与缩减班级规模基本无效（Köller, 2012, pp. 73, 77），指出哈蒂样本缺乏德国式早期分轨制与超 25 人大班数据，忽视了早期分轨的社会选择性与早期长期小班的补偿收益（pp. 67–69, 72–73）。
+> - [[Argument_Brugelmann_2014_LocalPractice|Brügelmann (2014)]] — 审读其关于开放教学缺乏实证成效的定性（Köller, 2012a），指出其单纯依据哈蒂元分析低均值而忽视了底层[[Document|文献]]的历史陈旧滞后、组内方差离散度以及指标体系内部的自相矛盾（pp. 44–45）。
+> - [[Argument_Rolff_2014_SchoolStructure|Rolff (2014)]] — 质疑其援引哈蒂研究宣称分流制、经费投入与缩减班级规模基本无效（Köller, 2012, pp. 73, 77），指出哈蒂样本缺乏德国式早期[[Tracking|分轨制]]与超 25 人大班数据，忽视了早期分轨的社会选择性与早期长期小班的补偿收益（pp. 67–69, 72–73）。
+> - [[Argument_Meyer_2014_InterpretingData|Meyer (2014)]] — 针对克勒援引《[[Visible Learning|可见的学习]]》印证 COACTIV“三大基准维度”的论断作出评析，指出二者之所以高度吻合，主要源于三大维度表述高度抽象，几乎涵盖了一切公认良好的教学特征，尚不足以具体刻画教学形式与内容结构的差异（p. 120）。
 
 ---
 

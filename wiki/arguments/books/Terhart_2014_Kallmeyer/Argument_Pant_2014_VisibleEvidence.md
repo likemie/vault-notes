@@ -7,10 +7,10 @@ title: "Argument_Pant_2014_VisibleEvidence"
 argument_key: "Argument_Pant_2014_VisibleEvidence"
 argument_display_title: "Visible Evidence? Eine methodisch orientierte Auseinandersetzung mit John Hatties Meta-Metaanalysen"
 argument_kind: "book-chapter"
-argument_related_count: 0
-argument_related_level: 0
-argument_related_stars: "☆"
-argument_related_color: "#fef3c7"
+argument_related_count: 53
+argument_related_level: 5
+argument_related_stars: "💎⭐⭐"
+argument_related_color: "#fecdd3"
 authors:
   - "[[Hans Anand Pant|Pant, H. A.]]"
 source_language: en
@@ -33,28 +33,86 @@ tags:
   - method/quantitative
   - theme/meta-analysis
   - region/germany
+related_concepts:
+  - "[[Evidence-Based Education]]"
+  - "[[Visible Learning]]"
+  - "[[Heterogeneity]]"
+  - "[[Interaction Effect]]"
+  - "[[Direct Instruction]]"
+  - "[[Variable]]"
+  - "[[Homework]]"
+  - "[[Epistemology]]"
+  - "[[Teacher as Activator]]"
+  - "[[Feedback]]"
+  - "[[Document]]"
+  - "[[Immigrant Status]]"
+  - "[[Inclusive Education]]"
+  - "[[Academic Achievement]]"
+  - "[[Homophily]]"
+  - "[[International Education]]"
+  - "[[Didaktik]]"
+  - "[[Class Size]]"
+  - "[[Reciprocal Teaching]]"
+  - "[[Inquiry-Based Learning]]"
+  - "[[Think-Aloud]]"
+  - "[[Metacognition]]"
+  - "[[Individualised Instruction]]"
+  - "[[Mastery Learning]]"
+  - "[[Web-Based Learning]]"
+  - "[[Whole Language]]"
+  - "[[Inductive Teaching]]"
+  - "[[Zone of Desired Effects]]"
+  - "[[Teacher Expectations]]"
+  - "[[Hypothesis]]"
+  - "[[Problem Solving]]"
+related_methods:
+  - "[[Meta-analysis]]"
+  - "[[Sample Size Determination]]"
+  - "[[Meta-meta-analysis]]"
+  - "[[Effect Size]]"
+  - "[[Quantitative Research]]"
+  - "[[Randomised Controlled Trials]]"
+  - "[[Standard Error]]"
+  - "[[Longitudinal Study]]"
+  - "[[Hierarchical Linear Model]]"
+related_persons:
+  - "[[John Hattie]]"
+  - "[[Tina Seidel]]"
+  - "[[Richard J. Shavelson]]"
+  - "[[Robert Slavin]]"
+  - "[[Hans Anand Pant]]"
+  - "[[Jacob Cohen]]"
+  - "[[Ulrich Trautwein]]"
+  - "[[Ivan Snook]]"
+related_facts:
+  - "[[Federal Ministry of Education and Research]]"
+related_arguments:
+  - "[[Argument_Snook_2009_NZJES]]"
+  - "[[Argument_Terhart_2011_JCS]]"
+  - "[[Argument_Terhart_2014_HolyGrail]]"
+  - "[[Argument_Brugelmann_2014_LocalPractice]]"
 status: active
 created: 2026-12-04
 updated: 2026-12-04
 ---
 
 > [!question]
-> 在循证教育治理热潮与德语区媒体广泛推崇《[[Visible Learning|可见的学习]]》的背景下，[[Meta-analysis|元分析]]在教育研究中的证据效力与生物医学领域有何根本差异？若以异质性检验与样本量加权等量化综合质量标准加以审视，[[John Hattie|约翰·哈蒂]]（John Hattie）的二阶[[Meta-meta-analysis|元-元分析]]存在哪些方法缺陷，其效应量排行榜又应如何审慎界定在政策与实践中的使用边界？（pp. 134–135）
+> 在[[Evidence-Based Education|循证教育]]治理热潮与德语区媒体广泛推崇《[[Visible Learning|可见的学习]]》的背景下，[[Meta-analysis|元分析]]在教育研究中的证据效力与生物医学领域有何根本差异？若以[[Heterogeneity|异质性]]检验与[[Sample Size Determination|样本量]]加权等量化综合质量标准加以审视，[[John Hattie|约翰·哈蒂]]（John Hattie）的二阶[[Meta-meta-analysis|元-元分析]]存在哪些方法缺陷，其[[Effect Size|效应量]]排行榜又应如何审慎界定在政策与实践中的使用边界？（pp. 134–135）
 
 > [!claim] 核心主张
-> 课堂教与学受多重情境因素、普遍交互作用与短半衰期制约，元分析在教育研究中的首要功能在于通过[[Moderator Analysis|调节分析]]提供描述性与探索性线索，充当情境讨论的起点。[[John Hattie|哈蒂]]《[[Visible Learning|可见的学习]]》虽在战略层面成功唤醒了教育界对投入产出的证据意识，但在二阶聚合操作中忽视各元分析间的[[Heterogeneity|异质性]]与原始研究数加权，致使[[Direct Instruction|直接教学]]等关键结论高度敏感，其效应量排行榜不宜未经方法学评注直接交付政策制定者与一线教师使用。（pp. 134–145）
+> 课堂教与学受多重情境因素、普遍[[Interaction Effect|交互作用]]与短半衰期制约，元分析在教育研究中的首要功能在于通过调节分析提供描述性与探索性线索，充当情境讨论的起点。[[John Hattie|哈蒂]]《[[Visible Learning|可见的学习]]》虽在战略层面成功唤醒了教育界对投入产出的证据意识，但在二阶聚合操作中忽视各元分析间的[[Heterogeneity|异质性]]与原始研究数加权，致使[[Direct Instruction|直接教学]]等关键结论高度敏感，其效应量排行榜不宜未经方法学评注直接交付政策制定者与一线教师使用。（pp. 134–145）
 
 > [!concept-lens] 阅读透镜
 > - **对象** [[Meta-analysis|元分析]]作为教育证据生产工具的方法论定位，以及 Hattie (2009, 2012, 2013) 二阶[[Meta-meta-analysis|元-元分析]]的数据汇总程序、影响气压计与效应量排行榜。
-> - **张力** 公共媒体与教育治理对单一、确定“什么有效（What works?）”数字定论的渴求，与教育教学多因素复杂情境、双变量汇总简化及二阶未加权算法高度敏感之间的冲突。
-> - **贡献** 清晰剥离《可见的学习》的战略唤醒价值与方法操作缺陷，通过[[Homework|家庭作业]]（Cooper et al., 2006 对比 Trautwein et al., 2009）与[[Direct Instruction|直接教学]]加权重算（$d = 0.59 \to 0.39$）两个实证案例，确立量化研究综合的方法学审查标尺并相对化元分析的证据霸权。
+> - **张力** 公共媒体与教育治理对单一、确定“什么有效（What works?）”数字定论的渴求，与教育教学多因素复杂情境、双[[Variable|变量]]汇总简化及二阶未加权算法高度敏感之间的冲突。
+> - **贡献** 清晰剥离《可见的学习》的战略唤醒价值与方法操作缺陷，通过[[Homework|家庭作业]]（Cooper et al., 2006 对比 Trautwein et al., 2009）与[[Direct Instruction|直接教学]]加权重算（$d = 0.59 \to 0.39$）两个实证案例，确立[[Quantitative Research|量化研究]]综合的方法学审查标尺并相对化元分析的证据霸权。
 
 ---
 
 > [!framework-table] 理论工具箱
 > | 理论工具 | 解释功能 |
 > |---|---|
-> | **教育研究三重复杂性特征**<br>Berliner (2002) | 提出多重情境效应、普遍交互作用与发现短半衰期三项特征，阐明教育领域的“什么有效”问题何以在认识论上区别于生物医学的单因素疗效验证。（pp. 135–136） |
+> | **教育研究三重复杂性特征**<br>Berliner (2002) | 提出多重情境效应、普遍交互作用与发现短半衰期三项特征，阐明教育领域的“什么有效”问题何以在[[Epistemology\|认识论]]上区别于生物医学的单因素疗效验证。（pp. 135–136） |
 > | **元分析调节与探索定位**<br>[[Tina Seidel\|Seidel]] & [[Richard J. Shavelson\|Shavelson]] (2007) | 界定教学效能元分析的核心任务在于捕捉情境与结果变异、报告细微区分的调节发现，以替代对单一“真实教学效应”的执着追寻。（p. 138） |
 > | **最佳证据综合（Best Evidence Synthesis）**<br>[[Robert Slavin\|Slavin]] (2008) | 强调将元分析汇总结论与方法严谨的高水平单篇实证研究交叉比对，借此规避双变量简化带来的因果误推。（p. 139） |
 > | **可见教学与激活者/促进者模型**<br>[[Visible Learning]] / [[Teacher as Activator]] | 作为哈蒂整理 138 项影响因素的解释框架，以师生双向视角转换与[[Feedback\|反馈]]为核心，将教师行为区分为激活者（activator）与促进者（facilitator）。（pp. 140–141） |
@@ -69,14 +127,14 @@ updated: 2026-12-04
 > |---|---|
 > | **跨领域方法论比较**<br>Cross-Disciplinary Methodological Comparison | 对比循证医学中基于[[Randomised Controlled Trials\|随机对照试验]]（Randomised Controlled Trials, RCT）的疗效验证与教育研究多因素课堂情境，界定元分析的认识论效度边界。（pp. 134–136） |
 > | **一阶元分析与多层研究对照**<br>Contrastive Case Analysis | 以[[Homework\|家庭作业]]为案例，对照 Cooper et al. (2006) 的双变量元分析结论与 Trautwein et al. (2009) 的多层纵向模型，揭示分析层级与调节变量对因果解释的逆转效应。（pp. 138–139） |
-> | **二阶元分析质量标准审计**<br>Second-Order Quality Audit | 依据异质性检验、调节分析披露、标准误计算透明度与原始研究数加权等规范，逐项核查 Hattie (2009) 正文、表 1、影响气压计及附录 A 的统计操作。（pp. 140–144） |
+> | **二阶元分析质量标准审计**<br>Second-Order Quality Audit | 依据异质性检验、调节分析披露、[[Standard Error\|标准误]]计算透明度与原始研究数加权等规范，逐项核查 Hattie (2009) 正文、表 1、影响气压计及附录 A 的统计操作。（pp. 140–144） |
 > | **直接教学加权敏感性重算**<br>Weighted Sensitivity Recalculation | 提取 Hattie (2009, p. 205) 直接教学项下 4 项一阶元分析及 Borman et al. (2003) 的原始研究数与效应量，对比无加权均值（$d = 0.59$）与按研究数加权均值（$d = 0.39$）。（pp. 143–144） |
 
 > [!sample-panel]- 样本与材料快照
 > | 样本层面 | 构成 |
 > |---|---|
 > | **核心评析文本** | Hattie (2009)《可见的学习》（涵盖 800 余项元分析与 138 项影响因素）、Hattie (2012) 教师版（150 项因素）及 Beywl 与 Zierer 译介的德文修订版 Hattie (2013)。（pp. 134, 140） |
-> | **方法对照文献** | Berliner (2002)、Beelmann and Bliesener (1994)、Cohen (1988)、Seidel and Shavelson (2007)、Slavin (2008)、Cooper et al. (2006)、Trautwein et al. (2009)、Borman et al. (2003)、Klauer and Phye (2008)、[[Argument_Snook_2009_NZJES\|Snook et al. (2009)]]。（pp. 135–146） |
+> | **方法对照[[Document\|文献]]** | Berliner (2002)、Beelmann and Bliesener (1994)、Cohen (1988)、Seidel and Shavelson (2007)、Slavin (2008)、Cooper et al. (2006)、Trautwein et al. (2009)、Borman et al. (2003)、Klauer and Phye (2008)、[[Argument_Snook_2009_NZJES\|Snook et al. (2009)]]。（pp. 135–146） |
 > | **文本来源说明** | 原稿为德国[[Federal Ministry of Education and Research\|联邦教育与研究部]]（Bundesministerium für Bildung und Forschung, BMBF）会议文集《教育研究 2020》撰写的文本，收录本卷时作了删节与修订。（p. 134, fn. 1） |
 
 ---
@@ -105,8 +163,8 @@ updated: 2026-12-04
 > 在新型教育治理理念推动下，教育系统各层级对经验性证据的需求持续攀升（Slavin, 2008; Campbell & Levin, 2009; Wiseman, 2010; Schildkamp et al., 2012），具体体现为四类现实决策追问（p. 135）：
 > - **课堂教学调整** 教师是否应转向个体化辅导，以使学业薄弱学生跟上学习群体水平？
 > - **方案遴选** 哪些经过检验的辅导方法与项目可供实践选用？
-> - **宏观语言政策** 州政府应全面推广何种语言辅导方案，以缩小移民背景儿童的学业差距？
-> - **特殊教育配置** [[Inclusive Education|全纳教育]]是否有利于具备特殊教育需求儿童的学业成绩提升？
+> - **宏观语言政策** 州政府应全面推广何种语言辅导方案，以缩小[[Immigrant Status|移民背景]]儿童的学业差距？
+> - **特殊教育配置** [[Inclusive Education|全纳教育]]是否有利于具备特殊教育需求儿童的[[Academic Achievement|学业成绩]]提升？
 
 > [!sub-claim] 2. 伯林纳三项结构特征阻断了教育领域对单因素因果效应的实验隔离
 
@@ -122,21 +180,21 @@ updated: 2026-12-04
 > [!claim|step] 论证步骤二　元分析的核心价值在于通过调节分析揭示情境变异，其双变量简化特性要求与精细原始研究交叉核验
 > 元分析通过标准化效应量与样本量加权高度浓缩文献证据，但在效应高度异质时，均值无法充当“真实效应”；更因双变量计算限制常迫使研究退回精细原始研究的分析深度以下，故必须结合调节分析与高水平单篇研究共同判读。（pp. 137–139）
 
-> [!sub-claim] 1. 效应量 $d$ 的统计合成依赖同质性前提，高异质性下须以调节分析取代对单一真实效应的追寻
+> [!sub-claim] 1. 效应量 $d$ 的统计合成依赖[[Homophily|同质性]]前提，高异质性下须以调节分析取代对单一真实效应的追寻
 
-元分析是指将针对特定问题的多项原始实证研究结果进行定量整合的方法（Beelmann & Bliesener, 1994, p. 211）。与传统叙事综述不同，元分析将使用不同测量工具获得的原始结果换算至统一标尺，产出高度浓缩的单一指标——[[Effect Size|效应量]]（Effect Size, ES）。其中最常见的是雅各布·科恩（Jacob Cohen, 1988）的 $d$ 指数，它衡量干预组与对照组在目标特征（哈蒂研究中为[[Academic Achievement|学业成绩]]）上的均值差异，同时计入组内离散程度：组间差异越大且组内异质性越小，$d$ 值越高。哈蒂设定的期望门槛 $d = 0.40$，意味着干预组学生的平均成绩高于对照组约三分之二的学生（p. 137）。
+元分析是指将针对特定问题的多项原始实证研究结果进行定量整合的方法（Beelmann & Bliesener, 1994, p. 211）。与传统叙事综述不同，元分析将使用不同测量工具获得的原始结果换算至统一标尺，产出高度浓缩的单一指标——[[Effect Size|效应量]]（Effect Size, ES）。其中最常见的是[[Jacob Cohen|雅各布·科恩]]（Jacob Cohen, 1988）的 $d$ 指数，它衡量干预组与对照组在目标特征（哈蒂研究中为[[Academic Achievement|学业成绩]]）上的均值差异，同时计入组内离散程度：组间差异越大且组内异质性越小，$d$ 值越高。哈蒂设定的期望门槛 $d = 0.40$，意味着干预组学生的平均成绩高于对照组约三分之二的学生（p. 137）。
 
 > [!warrant] 从样本量加权到异质性解释的分岔路径（pp. 137–138）
 > 规范的一阶元分析在合并各原始研究的 $d$ 值时，通常按样本量比例加权，因为基于大量观测的研究比小样本研究更能精确估计干预效果。汇总后的平均 $d$ 值如何解读，取决于研究间变异程度：
 > - **结果同质** 当纳入研究的 $d$ 值彼此接近时，平均 $d$ 值可视为该措施实际效应的可靠估计。
-> - **方差显著** 当各研究效应量存在实质性离散时，将平均 $d$ 值解释为干预的“真实”效应量既站不住脚也有失严谨；此时必须通过[[Moderator Analysis|调节分析]]（Moderatorenanalyse），从研究方法差异、干预定义与实施差异、研究年份地点及学生群体构成等边界条件中解释效应分化。
+> - **方差显著** 当各研究效应量存在实质性离散时，将平均 $d$ 值解释为干预的“真实”效应量既站不住脚也有失严谨；此时必须通过调节分析（Moderatorenanalyse），从研究方法差异、干预定义与实施差异、研究年份地点及学生群体构成等边界条件中解释效应分化。
 > - **方法学转向** 在伯林纳所述复杂教育结构中，元分析的首要功用正如蒂娜·赛德尔（Tina Seidel）与理查德·沙维尔森（Richard J. Shavelson, 2007, p. 485）所言，在于捕捉情境与结果变异，报告细微区分的教学效能发现，而非搜寻唯一的真实效应。
 
 > [!sub-claim] 2. 双变量汇总迫使元分析退回精细原始研究之后，家庭作业研究证实忽视层级与调节变量将诱发因果误判
 
 在多因素因果结构的教与学领域，元分析存在一项显著软肋：效应量 $d$ 通常仅捕捉单一作用因素（如语言辅导项目）对单一结果（如阅读能力）的双变量关系。为完成统计聚合，元分析往往被迫退回到方法设计更精细的原始研究之分化水平以下；许多高质量研究因未报告计算 $d$ 指数所需的简单双变量统计量，反而被排除在元分析之外（p. 138）。
 
-> [!contrast-table] 家庭作业效应的双变量元分析与多层纵向研究对照（pp. 138–139）
+> [!contrast-table] 家庭作业效应的双变量元分析与多层[[Longitudinal Study|纵向研究]]对照（pp. 138–139）
 > | 比较维度 | Cooper et al. (2006) 一阶元分析 | [[Ulrich Trautwein\|Trautwein]] et al. (2009) 多层纵向分析 |
 > |---|---|---|
 > | **分析设计** | 汇总多项原始研究的双变量关联（作业量与时长对学业成绩） | 专门针对家庭作业效应的纵向[[Hierarchical Linear Model\|多层线性分析]] |
@@ -151,9 +209,9 @@ updated: 2026-12-04
 
 > [!sub-claim] 1. 战略唤醒功能、激活者模型、影响气压计与排行榜共同促成哈蒂研究的国际热议
 
-在战略层面，《可见的学习》成功扮演了国际教育证据辩论的“警钟（Weckruf）”，将教育投入的有效性与效率推至核心议程（Hattie, 2009, p. 255；pp. 139–140）。除庞大信息量带来的学术敬畏外，其迅速广泛传播归功于三项呈现机制（p. 140）：
-1. **显性教学理论** 提出“可见教学—可见学习（visible teaching – visible learning）”核心构想，主张师生通过双向视角转换（教师从学生视角审视学习，学生承担学习责任并暂时成为自己的教师）实现高效学习，[[Feedback|反馈]]在其中居于关键位置（Hattie, 2009, p. 238）；
-2. **统一视觉评估工具** 为每项因素配备“[[Barometer of Achievement|影响气压计]]（Einflussbarometer）”，将二阶均值定位至四类效应区间；
+在战略层面，《可见的学习》成功扮演了[[International Education|国际教育]]证据辩论的“警钟（Weckruf）”，将教育投入的有效性与效率推至核心议程（Hattie, 2009, p. 255；pp. 139–140）。除庞大信息量带来的学术敬畏外，其迅速广泛传播归功于三项呈现机制（p. 140）：
+1. **显性[[Didaktik|教学理论]]** 提出“可见教学—可见学习（visible teaching – visible learning）”核心构想，主张师生通过双向视角转换（教师从学生视角审视学习，学生承担学习责任并暂时成为自己的教师）实现高效学习，反馈在其中居于关键位置（Hattie, 2009, p. 238）；
+2. **统一视觉评估工具** 为每项因素配备“影响气压计（Einflussbarometer）”，将二阶均值定位至四类效应区间；
 3. **直观排行榜呈现** 将 138 项潜在影响因素（2012 年教师版扩充至 150 项，部分 $d$ 值与位次略有变动，p. 140, fn. 2）按平均效应量排序。
 
 基于该理论框架，哈蒂在全书结尾构建了两组核心对照：一是“教师作为激活者（teacher as activator）”与“教师作为促进者（teacher as facilitator）”两类教学行为（强调属行为模式而未必是固定教师类型）的对比；二是贴近课堂教学的特征与外部结构组织特征（如缩小[[Class Size|班级规模]]、跨年级混龄学习、外部分流）的对比，由此断言优质课堂教学特征远比外部结构因素更具决定性（Hattie, 2009, pp. 243–244；pp. 140–141）。
@@ -162,13 +220,13 @@ updated: 2026-12-04
 > | 教师作为挑战者／激活者（Activator） | $d$ | 教师作为促进者／陪伴者（Facilitator） | $d$ |
 > |---|---|---|---|
 > | [[Reciprocal Teaching\|交互教学]]（Reziprokes Lehren） | 0.74 | 模拟与游戏（Simulationen und Spiele） | 0.32 |
-> | [[Feedback\|反馈]]（Feedback） | 0.72 | 探究学习（Forschendes Lernen） | 0.31 |
-> | 有声思维、自我言语化（Lautes Denken, Selbstverbalisierung） | 0.67 | 缩小[[Class Size\|班级规模]]（Reduktion der Klassengröße） | 0.21 |
-> | [[Metacognition\|元认知]]策略（metakognitive Strategien） | 0.67 | 个别化教学（Individualisierung） | 0.20 |
+> | [[Feedback\|反馈]]（Feedback） | 0.72 | [[Inquiry-Based Learning\|探究学习]]（Forschendes Lernen） | 0.31 |
+> | [[Think-Aloud\|有声思维]]、自我言语化（Lautes Denken, Selbstverbalisierung） | 0.67 | 缩小[[Class Size\|班级规模]]（Reduktion der Klassengröße） | 0.21 |
+> | [[Metacognition\|元认知]]策略（metakognitive Strategien） | 0.67 | [[Individualised Instruction\|个别化教学]]（Individualisierung） | 0.20 |
 > | [[Direct Instruction\|直接教学]]（Direkte Instruktion） | 0.59 | 问题导向教学（problemorientierter Unterricht） | 0.15 |
 > | [[Mastery Learning\|掌握学习]]（Mastery Learning） | 0.57 | 单性别教学（getrenntgeschlechtlicher Unterricht） | 0.12 |
-> | 挑战性目标（herausfordernde Ziele） | 0.56 | 网络学习（Netzbasiertes Lernen） | 0.09 |
-> | 学业测验频率（Taktung von Leistungstests） | 0.46 | 全语言阅读教学（ganzheitliches Lesenlernen） | 0.06 |
+> | 挑战性目标（herausfordernde Ziele） | 0.56 | [[Web-Based Learning\|网络学习]]（Netzbasiertes Lernen） | 0.09 |
+> | 学业测验频率（Taktung von Leistungstests） | 0.46 | [[Whole Language\|全语言]]阅读教学（ganzheitliches Lesenlernen） | 0.06 |
 > | 行为目标（Verhaltensziele） | 0.41 | [[Inductive Teaching\|归纳教学]]（induktiver Unterricht） | 0.06 |
 > | **平均效应量** | **0.60** | **平均效应量** | **0.17** |
 >
@@ -218,13 +276,13 @@ updated: 2026-12-04
 ---
 
 > [!finding-cards] 核心发现
-> 1. **教育与医学的证据分野** 多重情境效应、普遍交互作用与发现短半衰期决定了教育元分析无法照搬生物医学的单因素疗效验证逻辑，而应聚焦[[Moderator Analysis|调节分析]]与探索性描述。（pp. 135–138, 144–145）
+> 1. **教育与医学的证据分野** 多重情境效应、普遍交互作用与发现短半衰期决定了教育元分析无法照搬生物医学的单因素疗效验证逻辑，而应聚焦调节分析与探索性描述。（pp. 135–138, 144–145）
 > 2. **双变量汇总的简化代价** 效应量 $d$ 的双变量结构常迫使元分析排除更精细的多层纵向原始研究；家庭作业案例（Cooper et al., 2006 对比 Trautwein et al., 2009）证明忽视分析层级与学校类型、先前成绩等调节变量会导致因果误判。（pp. 138–139）
 > 3. **《可见的学习》二阶操作的质控断层** 哈蒂在二阶聚合中省略元分析间异质性披露与调节检验、采用无加权标准误并忽略缺失项，且未按原始研究数加权，致使[[Direct Instruction|直接教学]]加权重算后由 $d = 0.59$ 跌至 $d = 0.39$（低于 $d = 0.40$ 门槛），并存在归纳教学数值矛盾（$0.06$ 对比 $0.33$）。（pp. 141–144）
 > 4. **标准共识与破除证据霸权** 高度敏感的效应量排行榜不应未经方法评注直接交付政策与实践使用；教育界应确立量化综合行业标准，普及元分析边界意识并相对化其证据霸权。（pp. 144–145）
 
 > [!stat-cards]- 核心数据
-> - **d = 0.40** 哈蒂设定的期望效应门槛，意味着干预组平均成绩高于对照组约三分之二成员。（pp. 137, 141）
+> - **d = 0.40** 哈蒂设定的[[Teacher Expectations|期望效应]]门槛，意味着干预组平均成绩高于对照组约三分之二成员。（pp. 137, 141）
 > - **0.60 vs. 0.17** 表 1 中教师作为激活者与教师作为促进者两组行为的平均效应量对比。（p. 141）
 > - **0.59 → 0.39** 直接教学 4 项元分析无加权均值与按原始研究数加权均值之差，主要受 Borman et al. (2003)（$k = 232, d = 0.21$）拉低所致。（pp. 143–144）
 > - **0.06 vs. 0.33** 归纳教学在表 1（p. 243）与正文气压计（p. 208）中的效应量矛盾，因表 1 无故遗漏 Klauer and Phye (2008)（$d = 0.59$）。（p. 141, fn. 3）
@@ -236,10 +294,10 @@ updated: 2026-12-04
 >
 > *Instead of estimating and searching for the true effect of teaching on learning, the role of meta-analysis primarily would be to capture context and outcome variation in reporting nuanced findings of teaching effectiveness.*
 
-> [!citation-card] 斯努克等警示《可见的学习》的政策挪用与实践简化
+> [!citation-card] [[Ivan Snook|斯努克]]等警示《可见的学习》的政策挪用与实践简化
 > 我们担忧的是：（一）尽管哈蒂本人屡次发出警告，政治人物仍可能利用其研究为其本人既不赞同、其研究也未授权的政策辩护；（二）教师和教师教育者可能试图以简单化的方式运用这些发现，而未如哈蒂所愿将其当作“明智解决问题的假设”来源。（p. 144，转引自 [[Argument_Snook_2009_NZJES|Snook et al., 2009, pp. 104–105]]）
 >
-> *We are concerned, however, that: (i) Despite his own frequent warnings, politicians may use his work to justify policies which he does not endorse and his research does not sanction; (ii) Teachers and teacher educators might try to use the findings in a simplistic way and not, as Hattie wants, as a source for 'hypotheses for intelligent problem solving'.*
+> *We are concerned, however, that: (i) Despite his own frequent warnings, politicians may use his work to justify policies which he does not endorse and his research does not sanction; (ii) Teachers and teacher educators might try to use the findings in a simplistic way and not, as Hattie wants, as a source for '[[Hypothesis|hypotheses]] for intelligent [[Problem Solving|problem solving]]'.*
 
 > [!citation-card] 潘特论教育元分析的探索起点定位与口头承诺批判
 > 因此，元分析主要应发挥其描述性与探索性潜力，作为讨论和认识调节性情境因素的起点，而非终点。约翰·哈蒂的元-元分析《可见的学习》（2009）虽在多处表态重视对元分析结果的区分性考察，但其自身的方法操作却使这种表态更像一句口头承诺。（p. 145）

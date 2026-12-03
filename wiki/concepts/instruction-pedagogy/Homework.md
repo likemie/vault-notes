@@ -8,7 +8,7 @@ aliases:
 summary: "教师布置并在校外非教学时段由学生独立或在支持下完成的学习任务，其学业效果受学段认知发展高度调节，并在元分析构念聚合与比较基线不对等上面临方法学争议"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 70
+related_count: 71
 related_level: 7
 related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
@@ -85,10 +85,11 @@ related_arguments:
   - "[[Argument_Nielsen_2021_NordPsych]]"
   - "[[Argument_Sahlgren_2015_CPS]]"
   - "[[Argument_Deng_2016_CE]]"
+  - "[[Argument_Pant_2014_VisibleEvidence]]"
 related_persons:
   - "[[Steve Higgins]]"
-  - "[[John Hattie]]"
   - "[[Ewald Terhart]]"
+  - "[[John Hattie]]"
   - "[[Adrian Simpson]]"
   - "[[Herbert Walberg]]"
   - "[[Ivan Snook]]"
@@ -112,7 +113,7 @@ updated: 2026-12-04
 > [!citation-card] 希金斯论家庭作业元分析中的构念混淆
 > 把五岁儿童带回家的绘本共读、中学生备战统考的代数练习、单纯背诵单词的机械抄写以及在校内由助教辅导的作业俱乐部混为一谈，除了制造出一个看似科学实则毫无意义的抽象数值之外，根本无法指导具体的课堂实践。[[Argument_Higgins_2016_ROE|(Higgins, 2016, pp. 37–38)]]
 >
-> *Conflating a five-year-old sharing a picture book with parents, a secondary student practicing algebra for examinations, rote vocabulary copying, and an after-school homework club guided by [[Teaching Assistant|Teaching Assistants]] creates a meaningless aggregate number that offers zero guidance to authentic classroom practice.*
+> *Conflating a five-year-old sharing a picture book with parents, a secondary student practicing algebra for examinations, rote vocabulary copying, and an after-school homework club guided by [[Teaching Assistant|Teaching Assistants]] [[CREATES Project|creates]] a meaningless aggregate number that offers zero guidance to authentic classroom practice.*
 
 > [!boundary]- 概念边界与活动形态辨析
 > [[Steve Higgins|史蒂夫·希金斯]]（[[Argument_Higgins_2016_ROE|Higgins, 2016, pp. 37–38]]）系统指出了被笼统归类为“家庭作业”的各类异质性学习形态及其边界张力：
@@ -169,7 +170,7 @@ updated: 2026-12-04
 > **学习机制的反馈核心说与工作量悖论** 课外作业的促学机制取决于认知加工质量而非单纯延长工时，缺乏即时有效反馈的重复性做题往往固化错误概念；优化反馈流向是提升作业效能与减轻教师负担的关键路径。
 
 > [!claim] [[Argument_Edovald_Nevill_2021_ECNUROE|Edovald and Nevill (2021, p. 56)]]
-> **教师微观决策与批改反馈的因果解构** 切斯特·埃多瓦尔德（Chester Edovald）与克莱尔·内维尔（Claire Nevill）系统回顾 EEF 针对“[[Teacher Choices|教师选择]]（Teacher choices）”开展的因果研究试点，深刻解构了学校传统作业批改的无效神话：
+> **教师微观决策与批改反馈的因果解构** 切斯特·埃多瓦尔德（Chester Edovald）与克莱尔·内维尔（Claire Nevill）系统回顾 [[Education Endowment Foundation|EEF]] 针对“[[Teacher Choices|教师选择]]（Teacher choices）”开展的因果研究试点，深刻解构了学校传统作业批改的无效神话：
 > 1. **逐本批改的工作量陷阱** 传统学校文化普遍要求教师逐本逐页精细批改作业（Marking Books），被默认是保障教学质量的基石；然而教师[[Questionnaire|问卷]]与实证调查显示，海量的书面批改耗尽了教师备课与反思时间，但学生往往仅扫一眼分数即扔置一边，书面批语极少转化为实质性概念纠偏。
 > 2. **全班集中反馈的微型试验探索** 一线教师迫切需要解答：全班集中反馈（Whole-Class [[Feedback]]，即通览作业提取典型共性错误并在课上集中引导学生自我订正）是否比逐本耗时批改更能促进学习？为攻克此类日常微观决策难以开展经典昂贵 [[Randomised Controlled Trials|RCT]] 的瓶颈，EEF 于 2018 年启动新型试点，采用被试内设计（within-participant designs）与近端过程性指标，以短周期、小样本高灵敏度因果试验，直接为作业反馈策略的科学化与去官僚化提供证据支持。
 
@@ -181,12 +182,12 @@ updated: 2026-12-04
 > [!concept-proposition] 命题三｜[[Meta-analysis|元分析]]无加权简单平均与[[Construct|构念]]异质拼盘制造出误导性的虚假数字繁荣
 > **宏观合成的[[Construct|构念]]模糊性与算法不透明性** 将[[Heterogeneity|异质性]]极高的一级研究通过隐匿数学公式的简单算术平均粗暴合并，不仅掩盖了[[Sample Size Determination|样本量]]差异与学段鸿沟，更制造出缺乏实践指导意义的方法学泡沫。
 
-> [!claim] Johnson, R. & Janzen, M. D.; Higgins, S.; Terhart, E.; Nielsen, T. & Klitmøller, J.
+> [!claim] Johnson, R. & Janzen, M. D.; Higgins, S.; [[Ewald Terhart|Terhart, E.]]; Nielsen, T. & Klitmøller, J.
 > **总体合并均值的算法偏误与构念混淆** [[John Hattie|约翰·哈蒂]]（John Hattie）在其[[Visible Learning|可见的学习]][[Meta-meta-analysis|元综合]]中汇总多层作业研究得出处于“教师常态效应区”的低位合并排名，常被决策者援引为作业总体低效的实证依据；然而方法学核查与批判解构揭示了四重偏误：
 > 1. **隐匿公式与无加权简单算术平均** 哈蒂正文未披露元-元分析合成公式；核查附录总表可知其将研究数量和被试规模极其悬殊的多项一级作业元分析赋予完全相同的权重直接取算术平均，违背了方差反比加权的基本统计学规范（[[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023, pp. 25–27]]）。
 > 2. **单一均值抹杀学段与基准断层** 粗放均值抹杀了小学阶段微弱收益与高中阶段高效益之间的显著鸿沟（若将高中作业单列可跃居高效前列），且所谓“[[Zone of Desired Effects|期望效应区分水岭]]”纯粹源于全书影响因素的算术均值，缺乏独立测量学基准。
 > 3. **实质影响的微弱性与构念拼盘** [[Ewald Terhart|埃瓦尔德·特哈特]]（Ewald Terhart）将总体均值换算为日常班级增效概率后指出，大量原始研究呈中性或负向效应，引入作业仅在少数常态班级带来实质提升（[[Argument_Terhart_2011_JCS|Terhart, 2011, p. 427]]）；[[Steve Higgins|史蒂夫·希金斯]]（Steve Higgins）进一步批判将幼童亲子共读、备考刷题、机械[[Rote Learning|死记硬背]]与校内作业俱乐部混作一谈制造了无实践指导意义的“苹果与橙子”均值（[[Argument_Higgins_2016_ROE|Higgins, 2016, pp. 37–38]]）。
-> 4. **去情境治理的政策误杀** [[Argument_Nielsen_2021_NordPsych|Nielsen and Klitmøller (2021a, pp. 8–9)]] 记录丹麦多家教育机构直接采信“传统家庭作业效果微弱”论断并在全境学校废除作业（Carboni, 2013），揭示了抹杀学段、学业基础与学科属性（如数学自动化练习与人文[[Reflexivity|反思性]]写作）调节变量的决策盲动风险。
+> 4. **去情境治理的政策误杀** [[Argument_Nielsen_2021_NordPsych|Nielsen and Klitmøller (2021a, pp. 8–9)]] 记录丹麦多家教育机构直接采信“传统家庭作业效果微弱”论断并在全境学校废除作业（Carboni, 2013），揭示了抹杀学段、学业基础与学科属性（如数学自动化练习与人文[[Reflexivity|反思性]]写作）调节[[Variable|变量]]的决策盲动风险。
 
 > [!citation-card] 作业元分析中的无加权简单平均与样本量抹杀
 > [[John Hattie|哈蒂]]在附录中列出的 5 项作业元分析各自包含 15 到 77 项研究，但他在计算时却将包含 15 项研究的文献与包含 77 项研究的文献赋予了完全相同的权重。这种直接相加求平均（$d=0.29$）的算法不仅完全隐匿在正文之外，更彻底抹杀了小学生的低效应（$d=0.15$）与高中生的高效应（$d=0.64$）之间的真实分水岭。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, pp. 25–26)]]
@@ -214,7 +215,7 @@ updated: 2026-12-04
 > [!citation-card] 人工智能时代唯成品作业的效度瓦解
 > 当教育考评只奖励光鲜精美的最终成品，却让推导过程与论证辩护隐形不可见时，全盘委托技术便成为学生的理性选择。作业考核必须从静态成果转向全流程思维追踪与独立可恢复性测试，否则作业将彻底丧失其促进认知发展的育人功能。[[Argument_Du_Yuan_2026_AIS|(Du & Yuan, 2026, pp. 5–6)]]
 >
-> *When educational assessment rewards only polished final products while leaving the intermediate steps of reasoning and defense invisible, complete delegation to technology becomes the rational choice for students. Assessment must pivot from static outputs to full-process thinking tracking and independent recoverability.*
+> *When educational assessment rewards only polished final products while leaving the intermediate steps of reasoning and defense invisible, complete delegation to technology becomes the rational choice for students. Assessment must pivot from static outputs to full-process thinking [[Tracking|tracking]] and independent recoverability.*
 
 ---
 

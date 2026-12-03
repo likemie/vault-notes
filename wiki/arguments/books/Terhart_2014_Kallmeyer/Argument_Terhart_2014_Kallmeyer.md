@@ -7,10 +7,10 @@ title: "Argument_Terhart_2014_Kallmeyer"
 argument_key: "Argument_Terhart_2014_Kallmeyer"
 argument_display_title: "Die Hattie-Studie in der Diskussion: Probleme sichtbar machen"
 argument_kind: "edited-volume"
-argument_related_count: 42
-argument_related_level: 4
-argument_related_stars: "💎⭐"
-argument_related_color: "#e5e7eb"
+argument_related_count: 55
+argument_related_level: 5
+argument_related_stars: "💎⭐⭐"
+argument_related_color: "#fecdd3"
 authors: []
 editors:
   - "[[Ewald Terhart|Terhart, E.]]"
@@ -41,6 +41,15 @@ related_concepts:
   - "[[Effective Factor Bundle]]"
   - "[[Problem-Solving Teaching]]"
   - "[[Problem-Based Learning]]"
+  - "[[History Didactics]]"
+  - "[[Learning Strategies]]"
+  - "[[Grand Theory]]"
+  - "[[Three Basic Forms of Instruction]]"
+  - "[[Scaffolding]]"
+  - "[[Homework]]"
+  - "[[Heterogeneity]]"
+  - "[[Direct Instruction]]"
+  - "[[Inductive Teaching]]"
   - "[[Visible Learning]]"
 related_methods:
   - "[[Meta-meta-analysis]]"
@@ -54,6 +63,7 @@ related_persons:
   - "[[Geoff Petty]]"
   - "[[Hans-Günter Rolff]]"
   - "[[Hilbert Meyer]]"
+  - "[[Hans Anand Pant]]"
 related_theories:
   - "[[Process-Product Paradigm]]"
   - "[[Three Basic Dimensions of Teaching Quality]]"
@@ -66,6 +76,9 @@ related_arguments:
   - "[[Argument_Rolff_2014_SchoolStructure]]"
   - "[[Argument_Kremers_2014_CooperativeLearning]]"
   - "[[Argument_Reiss_Bernhard_2014_MathematicsEducation]]"
+  - "[[Argument_Demantowsky_Waldis_2014_HistoryEducation]]"
+  - "[[Argument_Meyer_2014_InterpretingData]]"
+  - "[[Argument_Pant_2014_VisibleEvidence]]"
 related_facts:
   - "[[Evidence-Based Teachers Network]]"
   - "[[PISA]]"
@@ -107,12 +120,12 @@ updated: 2026-12-04
 > - **第 5 篇，学校结构因素真的不重要吗** [[Argument_Rolff_2014_SchoolStructure|Sind schulische Strukturfaktoren wirklich nicht so wichtig? Hattie und das deutsche Schulsystem]]。[[Hans-Günter Rolff]]，pp. 67–77。指出哈蒂基于综合制英语国家的数据无法外推至早期分流的德国多轨制，结合 [[PISA]]、[[PIRLS|IGLU]] 与 STAR 实证论证外部学制决定机会均等及校内系统变革的必要性。[TXT](../../../../raw/Terhart_2014_Kallmeyer_txt/Ch05_Rolff_School_Structural_Factors.txt)。已完成解读。
 > - **第 6 篇，[[Cooperative Learning|合作学习]]对学习有多大作用** [[Argument_Kremers_2014_CooperativeLearning|Wie lernwirksam ist das Kooperative Lernen? Lernen in kooperativen Strukturen auf dem Prüfstand der Hattie-Studie]]。Thomas Kremers，pp. 78–88。驳斥德国教师室借哈蒂研究否定合作学习并复辟传统讲授的误读，结合五大心理基石与四组元分析显性效应（对比个体学习 $d = 0.59$），借助十二项高排名特征因子构成的“[[Effective Factor Bundle|强效因子束]]”论证合作学习的高成效及与激活型讲授结合的实践路径。[TXT](../../../../raw/Terhart_2014_Kallmeyer_txt/Ch06_Kremers_Cooperative_Learning.txt)。已完成解读。
 > - **第 7 篇，数学教学论中的可见学习与[[Problem Solving|问题解决]]** [[Argument_Reiss_Bernhard_2014_MathematicsEducation|Hatties Visible Learning im Kontext der Mathematikdidaktik: Das Beispiel Problemlösen]]。Kristina Reiss; Matthias Bernhard，pp. 89–100。以数学问题解决为例拆解“[[Problem-Solving Teaching|问题解决教学]]”（$d = 0.61$）与“[[Problem-Based Learning|问题本位学习]]”（$d = 0.15$）排名悬殊背后的关键词聚合与算术平均遮蔽机制，结合 [[PISA]]、[[TIMSS]] 与 [[KMK-Bildungsstandards]] 论证理论驱动元分析与国别制度校准的必要性。[TXT](../../../../raw/Terhart_2014_Kallmeyer_txt/Ch07_Reiss_Bernhard_Mathematics_Education.txt)。已完成解读。
-> - **第 8 篇，有效的学科教学，历史教学论的视角** [[Argument_Demantowsky_Waldis_2014_HistoryEducation|Wirksamer Fachunterricht: Visible Learning in geschichtsdidaktischer Perspektive]]。Marko Demantowsky; Monika Waldis，pp. 101–116。从[[History Didactics|历史教学论]]审视哈蒂二阶元分析的方法边界与文化样本偏倚，对教学领域 27 项高效因子按潜在学科性再分类以揭示实质学科指标缺席及 1985–2000 年数据滞后，并将可见性、教师专业化与学习策略转译为隐含历史观显性化、宏大叙事参照框架与情境化练习的研究议程。[TXT](../../../../raw/Terhart_2014_Kallmeyer_txt/Ch08_Demantowsky_Waldis_History_Education.txt)。已完成解读。
+> - **第 8 篇，有效的学科教学，[[History Didactics|历史教学论]]的视角** [[Argument_Demantowsky_Waldis_2014_HistoryEducation|Wirksamer Fachunterricht: Visible Learning in geschichtsdidaktischer Perspektive]]。Marko Demantowsky; Monika Waldis，pp. 101–116。从[[History Didactics|历史教学论]]审视哈蒂二阶元分析的方法边界与文化样本偏倚，对教学领域 27 项高效因子按潜在学科性再分类以揭示实质学科指标缺席及 1985–2000 年数据滞后，并将可见性、教师专业化与[[Learning Strategies|学习策略]]转译为隐含历史观显性化、[[Grand Theory|宏大叙事]]参照框架与情境化练习的研究议程。[TXT](../../../../raw/Terhart_2014_Kallmeyer_txt/Ch08_Demantowsky_Waldis_History_Education.txt)。已完成解读。
 
 > [!chapter-index] 篇章阅读入口
-> - **第 9 篇，关键在教学，学习解释哈蒂的数据** [[Argument_Meyer_2014_InterpretingData|Auf den Unterricht kommt es an! Hatties Daten deuten lernen]]。[[Hilbert Meyer]]，pp. 117–133。剖析德语区哈蒂热成因与选择性“罗夏测验”式挪用，确立实存现状（Ist-Stand）不等于教学潜能的解读准则，将哈蒂百余项变量重排为表层特征与高推论深层特征，提出[[Three Basic Forms of Instruction|教学三种基本形式]]三分均等与专属学习脚手架矩阵，并主张以[[Wolfgang Klafki|克拉夫基]]教学分析、教育重构模型与行动反思螺旋支撑教师专业自主。[TXT](../../../../raw/Terhart_2014_Kallmeyer_txt/Ch09_Meyer_Interpreting_Hatties_Data.txt)。已完成解读。
-> - **第 10 篇，可见的证据，对[[Meta-meta-analysis|元元分析]]的方法审视** [[Argument_Pant_2014_VisibleEvidence|Visible Evidence? Eine methodisch orientierte Auseinandersetzung mit John Hatties Meta-Metaanalysen]]。[[Hans Anand Pant]]，pp. 134–146。对照生物医学与教育研究三重复杂性，通过[[Homework|家庭作业]]双变量与多层研究对照界定元分析的调节与探索定位，并以二阶异质性披露与原始研究数加权标准审视哈蒂汇总，借[[Direct Instruction|直接教学]]重算（$d = 0.59 \to 0.39$）与归纳教学数值矛盾警示排行榜敏感性并主张确立行业综合标准。[TXT](../../../../raw/Terhart_2014_Kallmeyer_txt/Ch10_Pant_Visible_Evidence.txt)。已完成解读。
-> - **第 11 篇，从可见学习到让学习可见，翻译与修订说明** „Visible Learning“ wird zu „Lernen sichtbar machen“: Ein Kommentar zur Übersetzung und Überarbeitung der Hattie-Studie。Wolfgang Beywl; Klaus Zierer，pp. 147–162。[TXT](../../../../raw/Terhart_2014_Kallmeyer_txt/Ch11_Beywl_Zierer_Translation_and_Revision.txt)。待解读。
+> - **第 9 篇，关键在教学，学习解释哈蒂的数据** [[Argument_Meyer_2014_InterpretingData|Auf den Unterricht kommt es an! Hatties Daten deuten lernen]]。[[Hilbert Meyer]]，pp. 117–133。剖析德语区哈蒂热成因与选择性“罗夏测验”式挪用，确立实存现状（Ist-Stand）不等于教学潜能的解读准则，将哈蒂百余项变量重排为表层特征与高推论深层特征，提出[[Three Basic Forms of Instruction|教学三种基本形式]]三分均等与专属学习[[Scaffolding|脚手架]]矩阵，并主张以克拉夫基教学分析、教育重构模型与行动反思螺旋支撑教师专业自主。[TXT](../../../../raw/Terhart_2014_Kallmeyer_txt/Ch09_Meyer_Interpreting_Hatties_Data.txt)。已完成解读。
+> - **第 10 篇，可见的证据，对[[Meta-meta-analysis|元元分析]]的方法审视** [[Argument_Pant_2014_VisibleEvidence|Visible Evidence? Eine methodisch orientierte Auseinandersetzung mit John Hatties Meta-Metaanalysen]]。[[Hans Anand Pant]]，pp. 134–146。对照生物医学与教育研究三重复杂性，通过[[Homework|家庭作业]]双变量与多层研究对照界定元分析的调节与探索定位，并以二阶[[Heterogeneity|异质性]]披露与原始研究数加权标准审视哈蒂汇总，借[[Direct Instruction|直接教学]]重算（$d = 0.59 \to 0.39$）与[[Inductive Teaching|归纳教学]]数值矛盾警示排行榜敏感性并主张确立行业综合标准。[TXT](../../../../raw/Terhart_2014_Kallmeyer_txt/Ch10_Pant_Visible_Evidence.txt)。已完成解读。
+> - **第 11 篇，从可见学习到让学习可见，翻译与修订说明** „[[Visible Learning]]“ wird zu „Lernen sichtbar machen“: Ein Kommentar zur Übersetzung und Überarbeitung der Hattie-Studie。Wolfgang Beywl; Klaus Zierer，pp. 147–162。[TXT](../../../../raw/Terhart_2014_Kallmeyer_txt/Ch11_Beywl_Zierer_Translation_and_Revision.txt)。待解读。
 
 > [!volume-limits] 文本整理与引用边界
 > - **前置材料** 前言（pp. 6–9）与学者生平简介（pp. 163–165）并入第 1 篇，明确标为全书补充材料。

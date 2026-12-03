@@ -11,7 +11,7 @@ aliases:
 summary: "对元-元分析（二阶元分析）在认识论假设、试验清晰度混淆、偏倚逐级复合、方法论不透明及政策排名误用层面的系统性学术批判"
 type: concept
 domain: "research-methodology"
-related_count: 52
+related_count: 57
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -27,8 +27,12 @@ related_concepts:
   - "[[Epistemological Break]]"
   - "[[Metacognition]]"
   - "[[Research Tool]]"
-  - "[[Socioeconomic Status]]"
+  - "[[Heterogeneity]]"
   - "[[Variable]]"
+  - "[[Direct Instruction]]"
+  - "[[Inductive Teaching]]"
+  - "[[Teacher as Activator]]"
+  - "[[Socioeconomic Status]]"
   - "[[Cargo Cult Science]]"
   - "[[Homework]]"
   - "[[Class Size]]"
@@ -54,8 +58,8 @@ related_methods:
   - "[[Meta-analysis]]"
   - "[[Effect Size]]"
   - "[[Intervention Research]]"
-  - "[[Confidence Interval]]"
   - "[[Standard Error]]"
+  - "[[Confidence Interval]]"
   - "[[Research Synthesis]]"
   - "[[Fixed-Effect Model]]"
   - "[[Robust Variance Estimation]]"
@@ -71,6 +75,7 @@ related_arguments:
   - "[[Argument_Simpson_2017_JEdPolicy]]"
   - "[[Argument_Wiliam_2019_ERE]]"
   - "[[Argument_Simpson_2019_ERE]]"
+  - "[[Argument_Pant_2014_VisibleEvidence]]"
   - "[[Argument_Wecker_2016_ZfE]]"
   - "[[Argument_Allerup_2015_Paideia]]"
   - "[[Argument_Bergeron_2017_MJE]]"
@@ -109,7 +114,7 @@ updated: 2026-12-04
 > > [!axis] 维度二：技术方法论缺陷与数学模型违背
 > > 从统计学与数学模型基础揭示二阶简单聚合所产生的计算失真与前提假设崩溃。
 > >
-> > - **[[Argument_Pant_2014_VisibleEvidence\|Pant (2014)]]** 指出《可见的学习》违背元分析两项基本质量标准：其一，未在二阶层面检验并报告各元分析间的异质性与调节变量（如未比较 1980 年代与新近研究），屏蔽了数据结构的层级信息；其二，汇总一阶元分析时未按原始研究数加权，且对未报告标准误的元分析直接忽略（p. 143, fn. 4）。在[[Direct Instruction|直接教学]]案例中，四项元分析无加权均值为 $d = 0.59$，按原始研究数加权后因最大元分析（Borman et al., 2003，$k = 232, d = 0.21$）拉低而跌至 $d = 0.39$，落于 $d = 0.40$ 关节点之下；同时指出归纳教学在正文影响气压计中为 $d = 0.33$，而在激活者/促进者对比表中无故降至 $d = 0.06$（遗漏 Klauer & Phye, 2008，$d = 0.59$）。（pp. 141–144）
+> > - **[[Argument_Pant_2014_VisibleEvidence\|Pant (2014)]]** 指出《可见的学习》违背元分析两项基本质量标准：其一，未在二阶层面检验并报告各元分析间的[[Heterogeneity|异质性]]与调节[[Variable|变量]]（如未比较 1980 年代与新近研究），屏蔽了数据结构的层级信息；其二，汇总一阶元分析时未按原始研究数加权，且对未报告[[Standard Error|标准误]]的元分析直接忽略（p. 143, fn. 4）。在[[Direct Instruction|直接教学]]案例中，四项元分析无加权均值为 $d = 0.59$，按原始研究数加权后因最大元分析（Borman et al., 2003，$k = 232, d = 0.21$）拉低而跌至 $d = 0.39$，落于 $d = 0.40$ 关节点之下；同时指出[[Inductive Teaching|归纳教学]]在正文影响气压计中为 $d = 0.33$，而在[[Teacher as Activator|激活者]]/促进者对比表中无故降至 $d = 0.06$（遗漏 Klauer & Phye, 2008，$d = 0.59$）。（pp. 141–144）
 > > - **[[Argument_Wecker_2016_ZfE\|Wecker et al. (2016)]]** 推导二阶元分析必须满足的 6 项数学要求，证明《[[Visible Learning\|可见的学习]]》在效应量测度混合、SE/SD 混淆（如 Eisenstaedt 1990 中 SE=2.74 被当 SD 导致 $d$ 从 $-0.80 \to -8.29$）、未加权平均（正确加权后 $d$ 从 $0.59 \to 0.23$，排名从 #26 骤跌至 #98）等所有步骤均存在严重违背。（pp. 24–33）
 > > - **[[Argument_Allerup_2015_Paideia\|Allerup (2015)]]** 批评二阶排名未报告[[Confidence Interval\|置信区间]]与[[Standard Error\|标准误]]（$d=0.71$ 与 $0.72$ 的相邻排名差异可能只是误差），忽略正态分布前提（Cauchy 型厚尾分布使均值崩溃），且单一边际效应量易将未控制的[[Socioeconomic Status|社会经济背景]]第三[[Variable\|变量]]误读为干预效果（TIMSS 2011 丹麦数学教师资质未调整效应量 0.15，控制背景后降至 0.08 且不显著）。（pp. 45–51）
 > > - **[[Argument_Bergeron_2017_MJE\|Bergeron and Rivard (2017)]]** 证明组间比较、前后比较与相关转换三种公式对同一数据产生不可调和的矛盾排名，二阶未加校正的混合使用破坏了横向可比性。（pp. 241–245）
