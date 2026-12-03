@@ -233,7 +233,7 @@ related_instruments:
 confidence: medium
 status: active
 created: 2026-05-21
-updated: 2026-12-02
+updated: 2026-12-04
 ---
 
 > [!tip] 知识网络与批评条目维护分流指引
@@ -943,6 +943,7 @@ updated: 2026-12-02
 > - [[Argument_Reiss_Bernhard_2014_MathematicsEducation|Reiss and Bernhard (2014)]] — 数学教育审读：拆解“问题解决教学（$d=0.61$）”与“[[Problem-Based Learning|基于问题的学习]]（$d=0.15$）”排名反差背后的关键词聚合与算术平均掩盖机制（pp. 89–98）。
 > - [[Argument_Demantowsky_Waldis_2014_HistoryEducation|Demantowsky and Waldis (2014)]] — [[History Didactics|历史教学论]]审读：指出教学领域高效因子缺失实质学科特征，归因于教育心理学主导与 1985–2000 年数据滞后，并剖析学段、学科及文化外推局限（pp. 103–108）。
 > - [[Argument_Meyer_2014_InterpretingData|Meyer (2014)]] — 一般[[Didaktik|教学论]]审读：分析德语区哈蒂热成因与选择性挪用，揭示只测实然现状而未测教学潜能的方法边界，并指出内容结构、民主教育与师生关系理论缺口（pp. 117–128）。
+> - [[Argument_Pant_2014_VisibleEvidence|Pant (2014)]] — 方法论审读：揭示二阶聚合忽视元分析间异质性、未按研究数加权与标准误处理偏误，以[[Direct Instruction|直接教学]]重算（$d = 0.59 \to 0.39$）警示排行榜敏感性（pp. 134–145）。
 > - [[Argument_Allerup_2015_Paideia|Allerup (2015)]] — 统计学方法批判，推导 0.40 阈值与[[Sample Size Determination|样本量]]的统计依存性，揭示[[Confidence Interval|置信区间]]缺失及 [[TIMSS]] [[Variable|变量]]控制后边际效应崩溃。
 > - [[Argument_Qvortrup_2015_Paideia|Qvortrup (2015)]] — 支持者的概念反思，指出常模测验的表层技能偏向与[[Dependent Variable|因变量]][[Operationalization|操作化]]失焦。
 > - [[Argument_Wecker_2016_ZfE|Wecker et al. (2016)]] — 计量统计学 6 步严密审计，证实[[Fixed-Effect Model|固定效应]]假设违背、简单平均偏差与 93% 样本重叠，判定二阶元分析在科学上不可行。

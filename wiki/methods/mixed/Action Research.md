@@ -72,7 +72,7 @@ related_facts:
 confidence: high
 status: stable
 created: 2026-06-25
-updated: 2026-12-02
+updated: 2026-12-04
 ---
 
 ---
@@ -142,7 +142,7 @@ updated: 2026-12-02
 > - **实施的变异风险** 一线教师在缺乏严密方法学训练的情况下直接开展行动研究，易将复杂的因果干预原理曲解为繁琐的表面形式主义操作，导致教学改善受阻。[[Argument_Gorard_2020_ROE|(Gorard et al., 2020, pp. 594–596)]]
 > - **适用边界与制度合法性弱势** 对宏观社会制度结构的直接改造能力有限；在[[Technical Rationality|技术理性]]主导的量化循证政策体系中，行动研究容易因缺乏控制组而遭遇权威评定机构的合法性质疑。[[Argument_Edmondson_2005_EPAA|(Edmondson, 2005, p. 10)]]
 > - **误用风险** 以行动研究为借口规避研究严谨性，将缺乏系统数据与反思的日常琐碎教学经验包装为学术研究。
-> - **补救方式** 建立规范透明的数据收集与分析程序；构建多源证据链；坚持撰写反思日志并推进三重反思与反身性审计（Morrison, 1995a），同时引入外部同行审阅。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18|(Cohen et al., 2011, p. 359)]]
+> - **补救方式** 建立规范透明的数据收集与分析程序；构建多源证据链；坚持撰写反思日志并推进三重反思与反身性审计（Morrison, 1995a），同时引入外部同行审阅。在教师培养层面，可参照[[Herbert Altrichter|阿尔特里希特]]与波施的教师行动研究（Altrichter & Posch, 2007）及奥尔登堡大学持续开展的“奥尔登堡团队研究”（Fichten & Meyer, 2009），将高校师生共研日常难题的**反身性结构场所（Strukturorte der Reflexivität；Feindt, 2007）** 制度化嵌入教师教育，使个人教学理论在行动—反思螺旋中接受持续检验（[[Argument_Meyer_2014_InterpretingData|Meyer, 2014, pp. 129–130]]）。
 
 ---
 
@@ -169,6 +169,6 @@ updated: 2026-12-02
 > - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18|Cohen et al. (2011, Ch. 18, pp. 344–361)]] — 全面梳理行动研究的定义谱系、三分类型学、多模型螺旋程序、双重报告标准及反身性控制方法。
 > - [[Argument_Peterson_1987_OpenCourt_Ch02|Peterson (1987, Ch. 2)]]；[[Argument_Peterson_1987_OpenCourt_Ch04|Ch. 4]] — [[International Schools Examination Syndicate|国际学校考试辛迪加]]将[[International Baccalaureate|国际文凭]]项目组织为长期行动研究，检验课程可行性。
 > - [[Argument_Bangs_2022_PerspectivesOnResearch|Bangs et al. (2022)]] — 记录匈牙利小学与大学科研团队平等协作改进斯坦福[[Complex Instruction Programme|复合教学计划]]的高质量行动研究范例。
-> - [[Argument_Meyer_2014_InterpretingData|Meyer (2014, pp. 129–130)]] — 将[[Herbert Altrichter|阿尔特里希特]]与波施的教师行动研究（Altrichter & Posch, 2007）及奥尔登堡团队研究纳入“评估自身影响”专业化方案，强调在行动反思螺旋与大学“反思性结构场所”中检验教师个人教学理论。
+> - [[Argument_Meyer_2014_InterpretingData|Meyer (2014)]] — 将[[Herbert Altrichter|阿尔特里希特]]与波施的教师行动研究（Altrichter & Posch, 2007）及奥尔登堡团队研究纳入自我影响评估方案，强调在行动反思螺旋与反身性结构场所中检验个人教学理论（pp. 129–130）。
 > - [[Argument_Gorard_2020_ROE|Gorard et al. (2020)]]；See et al. (2016) — 评估英格兰 9 所小学教师围绕课堂反馈开展的行动研究循环，揭示教师方法学素养不足对干预成效的制约。
 > - [[Argument_Edmondson_2005_EPAA|Edmondson (2005)]] — 从批判[[Pluralism|多元主义]]与[[Subgovernment Theory|次政府理论]]切入，批判国家量化循证政策对教师行动研究的排挤。

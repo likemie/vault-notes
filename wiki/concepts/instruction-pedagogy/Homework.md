@@ -98,7 +98,7 @@ related_instruments:
 confidence: high
 status: active
 created: 2026-06-08
-updated: 2026-11-26
+updated: 2026-12-04
 ---
 
 > [!def] Homework
@@ -412,4 +412,5 @@ updated: 2026-11-26
 > - [[Argument_Sahlgren_2015_CPS|Sahlgren (2015)]] — 结合跨国实证文献与国际测验数据，反驳将芬兰少作业宽松课业视作学业奇迹原因的流行神话，证实家庭作业量与数理学业表现保持显著正向关联（p. 11）。
 > - [[Argument_Deng_2016_CE|Deng and Gopinathan (2016)]] — 分析新加坡“[[Teach Less, Learn More|少教多学]]”改革中引入专题作业与创新创业倡议的政策实践，揭示高利害升学分流大考对探究性作业实践的制度制约。
 > - [[Argument_Koller_2014_WhatWorks|Köller (2014)]] — 审读哈蒂家庭作业效应量（$d = 0.29$），结合 Trautwein et al. 德国本土纵向追踪，确立作业促学必须遵循高频次、适度题量与教师课内严格跟进检查原则（pp. 31, 34）。
+> - [[Argument_Pant_2014_VisibleEvidence|Pant (2014)]] — 对比 Cooper et al. (2006) 双变量元分析与 Trautwein et al. (2009) 多层纵向分析，揭示瑞士学校类型混淆与先前成绩控制后的效应反转（pp. 138–139）。
 

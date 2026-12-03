@@ -35021,6 +35021,15 @@
     ]
   },
   {
+    "title": "Hans Anand Pant",
+    "type": "person",
+    "path": "wiki/persons/germany/Hans Anand Pant.md",
+    "aliases": [
+      "汉斯·阿南德·潘特",
+      "H. A. Pant"
+    ]
+  },
+  {
     "title": "Hans-Georg Gadamer",
     "type": "person",
     "path": "wiki/persons/germany/Hans-Georg Gadamer.md",
@@ -57255,6 +57264,11 @@
     "title": "Argument_Meyer_2014_InterpretingData",
     "type": "argument",
     "path": "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Meyer_2014_InterpretingData.md"
+  },
+  {
+    "title": "Argument_Pant_2014_VisibleEvidence",
+    "type": "argument",
+    "path": "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Pant_2014_VisibleEvidence.md"
   },
   {
     "title": "Argument_Reiss_Bernhard_2014_MathematicsEducation",

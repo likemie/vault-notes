@@ -163,7 +163,7 @@ related_instruments:
 confidence: high
 status: active
 created: 2026-05-01
-updated: 2026-11-28
+updated: 2026-12-04
 ---
 
 ---
@@ -229,9 +229,11 @@ updated: 2026-11-28
 >
 > **数学直觉** 固定效应模型假定所有研究共享单一恒定真实效应；随机效应模型纳入研究间异质性方差 $\tau^2$，在统计学上实现权重的向中心再平衡，避免超大样本研究过度垄断合成结论（[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch17|Cohen et al., 2011, Ch. 17]]）。
 >
-> **结果怎么读** 合并效应量 95% [[Confidence Interval|置信区间]]不跨越 0 时，判定平均效应统计显著。随机效应模型在纳入研究较少时，正态近似的置信区间偏窄，宜改用 Hartung–Knapp–Sidik–Jonkman（HKSJ）校正 (IntHout et al., 2014)。
->
-> **注意事项** 必须严格遵循逆方差加权规则，严禁进行无加权简单算术平均（[[Argument_Wecker_2016_ZfE|Wecker et al., 2016]]；[[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023]]）。
+> > [!formula-reading] 结果解读与注意事项
+> > | 类型 | 要点 | 说明 |
+> > |---|---|---|
+> > | 读法 | 置信区间判准 | 合并效应量 95% [[Confidence Interval\|置信区间]]不跨越 0 时判定平均效应统计显著；纳入研究较少时宜改用 HKSJ 校正区间 (IntHout et al., 2014)。 |
+> > | 注意 | 严格逆方差权重 | 必须遵循逆方差加权规则，严禁使用无加权简单算术平均（[[Argument_Wecker_2016_ZfE\|Wecker et al., 2016]]；[[Argument_Johnson_2023_CritEduc\|Johnson & Janzen, 2023]]）。 |
 
 > [!formula-step] 公式步骤二　异质性检验（Cochran's Q 与 [[I-squared Statistic|I² 统计量]]）
 > $$Q = \sum_{i=1}^k w_i (y_i - \hat{\theta}_{FE})^2 \;\overset{H_0}{\sim}\; \chi^2(k-1), \quad I^2 = \max\left(0, \frac{Q - (k-1)}{Q}\right) \times 100\%$$
@@ -240,7 +242,13 @@ updated: 2026-11-28
 >
 > **这个公式在做什么** 推断统计检验初级研究真实效应量是否完全同质（$Q$ 检验），并量化真实异质性方差占总离散方差的相对百分比（$I^2$ 统计量）。
 >
-> **数学直觉** $Q$ 检验在研究数少时检验力低，常以 $p < .10$ 为界；$I^2$ 是相对比例，研究越精确（样本越大）$I^2$ 越高，因此不能当作异质性的绝对大小 (Borenstein et al., 2017)。报告时应同时给出 $\tau^2$（或 $\tau$）与 95% [[Prediction Interval|预测区间]]，再用亚组分析与[[Meta-regression|元回归]]解释变异来源 (Higgins & Thompson, 2002)。
+> **数学直觉** $Q$ 检验在研究数少时检验力低，常以 $p < .10$ 为界；$I^2$ 是相对比例，研究越精确（样本越大）$I^2$ 越高，因此不能当作异质性的绝对大小 (Borenstein et al., 2017)。
+>
+> > [!formula-reading] 结果解读与注意事项
+> > | 类型 | 要点 | 说明 |
+> > |---|---|---|
+> > | 读法 | 联合异质性指标 | 报告时应同时给出 $\tau^2$（或 $\tau$）与 95% [[Prediction Interval\|预测区间]]，并用亚组分析与[[Meta-regression\|元回归]]解释变异来源 (Higgins & Thompson, 2002)。 |
+> > | 注意 | 避免误读相对比例 | $I^2$ 受单项研究精度影响，高 $I^2$ 不单独代表真实效应离散的绝对幅度。 |
 
 > [!logic-map]- 元分析核心统计参数关系
 > ```mermaid
@@ -359,7 +367,7 @@ updated: 2026-11-28
 
 > [!method-limits] 方法局限
 > 1. **可比性（“苹果与橙子”）** 干预定义、测量工具、比较组与情境差异过大时，平均[[Effect Size|效应量]]缺乏明确含义 (Eysenck, 1978; [[Argument_Higgins_2016_ROE|Higgins, 2016]]; [[Argument_Simpson_2017_JEdPolicy|Simpson, 2017]])。
-> 2. **输入质量（“垃圾进，垃圾出”）** 合并有偏的初级研究得到的是更精确的有偏估计 (Eysenck, 1978; Slavin, 1984; [[Argument_Berk_2011_EvalRev|Berk, 2011]])。[[Ewald Terhart|特哈特]]（[[Argument_Terhart_2014_HolyGrail|Terhart, 2014, p. 14]]）指出，缺乏严格方法学准入质控门槛时，控制严谨的干[[Pilot Testing|预实验]]与宽泛粗疏的[[Questionnaire|问卷调查]]在计算中被一视同仁，导致底层证据库异质性失控。布吕格尔曼（[[Argument_Brugelmann_2014_LocalPractice|Brügelmann, 2014, pp. 42–44]]）进一步指出文献历史断代滞后（如计算机辅助教学底层文献过半早于 2000 年）与抽空微观课堂[[Implementation Fidelity|实施保真度]]会导致元分析表面标签与实际教学现实脱节。
+> 2. **输入质量（“垃圾进，垃圾出”）** 合并有偏的初级研究得到的是更精确的有偏估计 (Eysenck, 1978; Slavin, 1984; [[Argument_Berk_2011_EvalRev|Berk, 2011]])。[[Ewald Terhart|特哈特]]（[[Argument_Terhart_2014_HolyGrail|Terhart, 2014, p. 14]]）指出，缺乏严格方法学准入质控门槛时，控制严谨的干[[Pilot Testing|预实验]]与宽泛粗疏的[[Questionnaire|问卷调查]]在计算中被一视同仁，导致底层证据库异质性失控。布吕格尔曼（[[Argument_Brugelmann_2014_LocalPractice|Brügelmann, 2014, pp. 42–44]]）进一步指出文献历史断代滞后（如计算机辅助教学底层文献过半早于 2000 年）与抽空微观课堂[[Implementation Fidelity|实施保真度]]会导致元分析表面标签与实际教学现实脱节。迈耶（[[Argument_Meyer_2014_InterpretingData|Meyer, 2014, pp. 121–122]]）在审视对《可见的学习》的六项方法学批评时进一步指出，二阶合成需明确披露因方法缺陷被剔除的底层元分析，并承认系统排斥质性研究、偏重认知产出以及假设异质校情可比（Hartmann, 2012）属于实质限制，故需等待本土元分析积累以补齐跨体制空白。
 > 3. **证据库偏倚** [[Publication Bias|发表偏倚]]、选择性报告与数据提取错误会系统扭曲合并结果 ([[Argument_Wecker_2016_ZfE|Wecker et al., 2016]]; [[Argument_Kalmendal_2025_PsyArXiv|Kalmendal et al., 2025]])。
 > 4. **统计独立性** 同一研究的多个效应量相关，按独立处理会低估[[Standard Error|标准误]] (Cheung, 2014)。
 > 5. **平均效应掩盖[[Heterogeneity|异质性]]** 平均[[Effect Size|效应量]]不回答“对谁、在何种情境下有效”，Kluger and DeNisi (1996) 的反馈研究中约 38% 的效应为负 ([[Argument_Wiliam_2019_ERE|Wiliam, 2019]])。布吕格尔曼（[[Argument_Brugelmann_2014_LocalPractice|Brügelmann, 2014, pp. 44–45]]）强调教学方法内部的方差离散度远超方法之间的均值差异，且同质性分类标准的自相矛盾（如开放教学 $d = 0.01$ 对比非指导性教学 $d = 0.54$）进一步暴露宏观平均指标的局限。
@@ -389,26 +397,27 @@ updated: 2026-11-28
 
 
 > [!entry-map] 相关理论与方法
-> | 条目 | 类型 | 关系说明 |
+> | 条目 | 类型 | 关系 |
 > |---|---|---|
-> | [[Baseline Standardized Mean Difference]] | 前置质控方法 | 检验初级研究处理组与对照组[[Pre-test and Post-test\|前测]]可比性、确立 0.25 SD 准入门槛的核心指标 |
-> | [[What Works Clearinghouse]] | 证据评价标准 | 确立教育[[Causality\|因果推断]]、实验等效性（0.25 SD 门槛）与证据评级基准的旗舰清算中心 |
-> | [[Clearing House Unterricht]] | 证据中介平台 | 依托理科元分析开展受众适配加工、面向教师教育者转译高因果[[Reliability\|信度]]证据的欧陆清算平台 |
-> | [[Inverse-Variance Weighting]] | 核心算法 | 元分析中最基础的最优精度加权方法 |
-> | [[Fixed-Effect Model]] | 基础模型 | 假定单一恒定真实效应，按抽样方差倒数（$w_i = 1/v_i$）赋权的最优无偏估计范式。 |
-> | [[Random-Effects Model]] | 拓展模型 | 假定真实效应服从正态分布，同时分解研究内与研究间方差（$\tau^2$）的广义推断范式。 |
-> | [[Three-Level Meta-Analysis]] | 高阶扩展 | 处理研究内多重[[Effect Size\|效应量]]嵌套依赖的多层模型 |
-> | [[Meta-regression]] | 分析方法 | 检验连续型与类别型协[[Variable\|变量]][[Interaction Effect\|调节效应]]的技术 |
-> | [[Critique of Meta-analysis]] | 批判体系 | 元分析各项局限的完整论证、审计案例、支持者回应与方法学对策 |
 > | [[Meta-meta-analysis]] | 上位方法 | 汇总多个一阶元分析的二阶统计综合方法 |
-> | [[Forest Plot]] | 可视化工具 | 展示研究效应量点估计与[[Confidence Interval\|置信区间]]的标准图表 |
-> | [[Funnel Plot]] | 可视化工具 | 诊断[[Publication Bias\|发表偏倚]]与[[Small Study Effects\|小研究效应]]的散点图 |
-> | [[Critical Realism]] | [[Epistemology\|认识论]]基础 | 批判实在论对元分析[[Empiricism\|经验主义]]平均值假设的哲学批判 |
+> | [[Baseline Standardized Mean Difference]] | 前置方法 | 检验初级研究处理组与对照组[[Pre-test and Post-test\|前测]]可比性、确立 0.25 SD 准入门槛的核心指标 |
+> | [[Fixed-Effect Model]] | 变体 | 假定单一恒定真实效应，按抽样方差倒数（$w_i = 1/v_i$）赋权的最优无偏估计范式。 |
+> | [[Random-Effects Model]] | 变体 | 假定真实效应服从正态分布，同时分解研究内与研究间方差（$\tau^2$）的广义推断范式。 |
+> | [[Three-Level Meta-Analysis]] | 变体 | 处理研究内多重[[Effect Size\|效应量]]嵌套依赖的多层模型 |
+> | [[Inverse-Variance Weighting]] | 补充方法 | 元分析中最基础的最优精度加权方法 |
+> | [[Meta-regression]] | 补充方法 | 检验连续型与类别型协[[Variable\|变量]][[Interaction Effect\|调节效应]]的技术 |
+> | [[Forest Plot]] | 补充方法 | 展示研究效应量点估计与[[Confidence Interval\|置信区间]]的标准图表 |
+> | [[Funnel Plot]] | 补充方法 | 诊断[[Publication Bias\|发表偏倚]]与[[Small Study Effects\|小研究效应]]的散点图 |
+> | [[Critique of Meta-analysis]] | 概念 | 元分析各项局限的完整论证、审计案例、支持者回应与方法学对策 |
+> | [[Critical Realism]] | 理论 | 批判实在论对元分析[[Empiricism\|经验主义]]平均值假设的哲学批判 |
+> | [[What Works Clearinghouse]] | 事实 | 确立教育[[Causality\|因果推断]]、实验等效性（0.25 SD 门槛）与证据评级基准的旗舰清算中心 |
+> | [[Clearing House Unterricht]] | 事实 | 依托理科元分析开展受众适配加工、面向教师教育者转译高因果[[Reliability\|信度]]证据的欧陆清算平台 |
 
 ---
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Koller_2014_WhatWorks|Köller (2014)]] — 审读元分析证据库关于学校宏观变量与课堂深层过程的效应量分化，评析班级规模元分析（Glass & Smith, 1978; von Saldern, 2006）并确立深层互动过程的决定性地位（pp. 24–36）。
+> - [[Argument_Meyer_2014_InterpretingData|Meyer (2014)]] — 梳理《可见的学习》所面临的六项方法学批评，指出排斥质性研究、偏重认知测度及底层元分析剔除过程不透明的缺陷，并主张合编德语区本土元分析（pp. 121–122）。
 > - [[Argument_Brugelmann_2014_LocalPractice|Brügelmann (2014)]] — 批判元分析中忽视文献历史断代滞后、抽空微观实施保真度以及抹杀组内方差离散度的三大方法论缺陷，揭示指标内部评价自相矛盾（pp. 42–45）。
 > - [[Argument_Terhart_2014_HolyGrail|Terhart (2014)]] — 审查[[John Hattie|哈蒂]]《[[Visible Learning|可见的学习]]》所纳 800 余项元分析的年代构成与质控门槛，指出底层数据年代跨代滞后及缺乏准入质控导致证据库异质性失控的方法学缺陷（pp. 13–14）。
 > - [[Argument_Rolff_2014_SchoolStructure|Rolff (2014)]] — 检视 Hattie (2009) 中学校结构变量的元分析证据库，指出其几乎全采自实行[[Gesamtschule|综合中学]]体制的英语国家、缺乏早期分轨数据，论证跨体制外推元分析结论的制度边界（pp. 67–69）。

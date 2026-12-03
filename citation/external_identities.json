@@ -10261,6 +10261,14 @@
       ],
       "title": ""
     },
+    "Beelmann & Bliesener, 1994": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Pant_2014_VisibleEvidence.md"
+      ],
+      "title": ""
+    },
     "Beelmann et al., 1994": {
       "datasets": [
         "metax:S1004"
@@ -11394,8 +11402,10 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Pant_2014_VisibleEvidence.md",
         "wiki/arguments/journal-articles/Educational Researcher/Argument_Eisenhart_Towne_2003_ER.md",
-        "wiki/arguments/journal-articles/European Educational Research Journal/Argument_Møller_2017_EERJ.md"
+        "wiki/arguments/journal-articles/European Educational Research Journal/Argument_Møller_2017_EERJ.md",
+        "wiki/concepts/research-methodology/Critique of Meta-analysis.md"
       ],
       "title": ""
     },
@@ -14123,8 +14133,12 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Revai(Ed.)_2022_OECD/Argument_Burns_Schuller_2022_BrokerageAgencies.md",
+        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Pant_2014_VisibleEvidence.md",
         "wiki/concepts/educational-policy-reform/Cumulative Knowledge Base.md",
-        "wiki/concepts/educational-policy-reform/Educational Evidence Clearinghouses.md"
+        "wiki/concepts/educational-policy-reform/Educational Evidence Clearinghouses.md",
+        "wiki/concepts/instruction-pedagogy/Direct Instruction.md",
+        "wiki/concepts/research-methodology/Critique of Meta-meta-analysis.md",
+        "wiki/persons/germany/Hans Anand Pant.md"
       ],
       "title": ""
     },
@@ -19148,6 +19162,14 @@
         "wiki/methods/qualitative/Triangulation.md",
         "wiki/methods/quantitative/Multitrait-Multimethod Matrix.md",
         "wiki/theories/research-methodology/Campbellian Validity Framework.md"
+      ],
+      "title": ""
+    },
+    "Campbell & Levin, 2009": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Pant_2014_VisibleEvidence.md"
       ],
       "title": ""
     },
@@ -24362,6 +24384,7 @@
       "doi": "",
       "isbn": "9780805802832",
       "seen_in": [
+        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Pant_2014_VisibleEvidence.md",
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Terhart_2014_HolyGrail.md",
         "wiki/arguments/journal-articles/Review of Education/Argument_Hogan_2013_ROE.md",
         "wiki/arguments/journal-articles/Review of Educational Research/Argument_Lazonder_2016_RER.md",
@@ -25465,7 +25488,11 @@
       ],
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Pant_2014_VisibleEvidence.md",
+        "wiki/concepts/instruction-pedagogy/Homework.md",
+        "wiki/concepts/research-methodology/Critique of Meta-analysis.md"
+      ],
       "title": "Does Homework Improve Academic Achievement? A Synthesis of Research 1987-2003"
     },
     "Cooper et al., 2007": {
@@ -28183,6 +28210,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Pant_2014_VisibleEvidence.md",
+        "wiki/concepts/research-methodology/Critique of Meta-analysis.md",
         "wiki/concepts/research-methodology/Critique of Randomized Controlled Trials.md"
       ],
       "title": ""
@@ -37402,7 +37431,8 @@
       "seen_in": [
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Meyer_2014_InterpretingData.md",
         "wiki/concepts/research-methodology/Reflexivity.md",
-        "wiki/concepts/teacher-education/Teacher-as-Researcher.md"
+        "wiki/concepts/teacher-education/Teacher-as-Researcher.md",
+        "wiki/methods/mixed/Action Research.md"
       ],
       "title": "Studentische Forschung im Lehramtsstudium"
     },
@@ -37466,6 +37496,14 @@
       "seen_in": [
         "wiki/concepts/ethics-of-technology/Counterculture Computing.md",
         "wiki/concepts/ethics-of-technology/Hacker Ethic.md"
+      ],
+      "title": ""
+    },
+    "Felten, 2011": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Pant_2014_VisibleEvidence.md"
       ],
       "title": ""
     },
@@ -37817,7 +37855,8 @@
       "seen_in": [
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Meyer_2014_InterpretingData.md",
         "wiki/concepts/research-methodology/Reflexivity.md",
-        "wiki/concepts/teacher-education/Teacher-as-Researcher.md"
+        "wiki/concepts/teacher-education/Teacher-as-Researcher.md",
+        "wiki/methods/mixed/Action Research.md"
       ],
       "title": "Forschendes Lernen in der Lehrerbildung – das Oldenburger Modell"
     },
@@ -50197,7 +50236,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Meyer_2014_InterpretingData.md"
+        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Meyer_2014_InterpretingData.md",
+        "wiki/methods/quantitative/Meta-analysis.md"
       ],
       "title": "Die Hattie-Studie auf dem Prüfstand"
     },
@@ -50667,6 +50707,7 @@
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Demantowsky_Waldis_2014_HistoryEducation.md",
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Kremers_2014_CooperativeLearning.md",
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Meyer_2014_InterpretingData.md",
+        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Pant_2014_VisibleEvidence.md",
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Reiss_Bernhard_2014_MathematicsEducation.md",
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Rolff_2014_SchoolStructure.md",
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Terhart_2014_HolyGrail.md",
@@ -50702,8 +50743,7 @@
         "wiki/concepts/instruction-pedagogy/Classroom Management.md",
         "wiki/concepts/instruction-pedagogy/Concept Mapping.md",
         "wiki/concepts/instruction-pedagogy/Constructivist Instruction.md",
-        "wiki/concepts/instruction-pedagogy/Critiques of Visible Learning.md",
-        "wiki/concepts/instruction-pedagogy/Direct Instruction.md"
+        "wiki/concepts/instruction-pedagogy/Critiques of Visible Learning.md"
       ],
       "title": "Visible Learning: A Synthesis of Over 800 Meta-Analyses Relating to Achievement"
     },
@@ -50731,6 +50771,7 @@
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Koller_2014_WhatWorks.md",
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Kremers_2014_CooperativeLearning.md",
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Meyer_2014_InterpretingData.md",
+        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Pant_2014_VisibleEvidence.md",
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_VonOlberg_2014_GeneralDidactics.md",
         "wiki/arguments/journal-articles/Nordic Psychology/Argument_Nielsen_2021_NordPsych.md",
         "wiki/concepts/competency-and-assessment/Success Criteria.md",
@@ -50746,6 +50787,7 @@
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Demantowsky_Waldis_2014_HistoryEducation.md",
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Kremers_2014_CooperativeLearning.md",
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Meyer_2014_InterpretingData.md",
+        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Pant_2014_VisibleEvidence.md",
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Reiss_Bernhard_2014_MathematicsEducation.md",
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Terhart_2014_HolyGrail.md",
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_VonOlberg_2014_GeneralDidactics.md",
@@ -57060,6 +57102,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Pant_2014_VisibleEvidence.md",
         "wiki/methods/quantitative/Omega-Squared.md"
       ],
       "title": ""
@@ -58871,6 +58914,15 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Leadership and Policy in Schools/Argument_Brown_Greany_2018_LPS.md"
+      ],
+      "title": ""
+    },
+    "John Hatties Meta-Metaanalyse Visible Learning, 2009": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Pant_2014_VisibleEvidence.md",
+        "wiki/persons/germany/Hans Anand Pant.md"
       ],
       "title": ""
     },
@@ -64287,6 +64339,15 @@
       "isbn": "",
       "seen_in": [],
       "title": "Teachers' Self-Efficacy , Personality, and Teaching Effectiveness: A Meta-Analysis"
+    },
+    "Klauer & Phye, 2008": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Pant_2014_VisibleEvidence.md",
+        "wiki/concepts/research-methodology/Critique of Meta-meta-analysis.md"
+      ],
+      "title": ""
     },
     "Klauer, 1984": {
       "datasets": [
@@ -97818,6 +97879,14 @@
       ],
       "title": ""
     },
+    "Richard J. Shavelson, 2007": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Pant_2014_VisibleEvidence.md"
+      ],
+      "title": ""
+    },
     "Richard L. Sklar, 1976": {
       "doi": "",
       "isbn": "",
@@ -104180,6 +104249,14 @@
       ],
       "title": ""
     },
+    "Schildkamp et al., 2012": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Pant_2014_VisibleEvidence.md"
+      ],
+      "title": ""
+    },
     "Schildkamp et al., 2016": {
       "doi": "",
       "isbn": "",
@@ -106016,10 +106093,12 @@
       "seen_in": [
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Koller_2014_WhatWorks.md",
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Meyer_2014_InterpretingData.md",
+        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Pant_2014_VisibleEvidence.md",
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Reiss_Bernhard_2014_MathematicsEducation.md",
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_VonOlberg_2014_GeneralDidactics.md",
         "wiki/concepts/educational-policy-reform/Class Size.md",
         "wiki/concepts/instruction-pedagogy/Subject Didactics.md",
+        "wiki/concepts/research-methodology/Critique of Meta-analysis.md",
         "wiki/methods/quantitative/Meta-analysis.md",
         "wiki/persons/germany/Tina Seidel.md",
         "wiki/theories/instruction-pedagogy/Process-Product Paradigm.md"
@@ -109377,6 +109456,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Pant_2014_VisibleEvidence.md",
         "wiki/persons/us/Robert Slavin.md"
       ],
       "title": ""
@@ -118708,6 +118788,15 @@
       ],
       "title": "Do Homework Assignments Enhance Achievement? A Multilevel Analysis in 7th-Grade Mathematics"
     },
+    "Trautwein et al., 2009": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Pant_2014_VisibleEvidence.md",
+        "wiki/concepts/research-methodology/Critique of Meta-analysis.md"
+      ],
+      "title": ""
+    },
     "Travagin et al., 2015": {
       "datasets": [
         "metax:S1259"
@@ -126566,6 +126655,7 @@
       "doi": "10.3102/0091732X09350494",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Pant_2014_VisibleEvidence.md",
         "wiki/arguments/journal-articles/Global Education Outlook/Argument_Xie_Li_Huang_2021_GEO.md",
         "wiki/concepts/educational-policy-reform/Evidence-Based Policy-Making.md"
       ],
@@ -132282,6 +132372,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Koller_2014_WhatWorks.md",
+        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Pant_2014_VisibleEvidence.md",
         "wiki/arguments/journal-articles/Educational Philosophy and Theory/Argument_Rømer_2018_EPT.md",
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Terhart_2011_JCS.md",
         "wiki/arguments/journal-articles/Nordic Psychology/Argument_Nielsen_2021_NordPsych.md",

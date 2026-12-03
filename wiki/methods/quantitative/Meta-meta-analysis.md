@@ -169,7 +169,7 @@ related_persons:
 confidence: high
 status: active
 created: 2026-05-03
-updated: 2026-12-01
+updated: 2026-12-04
 ---
 
 ---
@@ -601,6 +601,7 @@ updated: 2026-12-01
 > - [[Argument_Kremers_2014_CooperativeLearning|Kremers (2014)]] — 审读 Hattie (2013) 二阶元分析中[[Cooperative Learning|合作学习]]的显性效应量（$d = 0.41\text{–}0.59$），并借助[[Effective Factor Bundle|因子束]]视角剖析其与十二项高成效教学因子的协同机制（pp. 78–88）。
 > - [[Argument_Reiss_Bernhard_2014_MathematicsEducation|Reiss and Bernhard (2014)]] — 以数学问题解决剖析二阶元分析在关键词宽泛归类、算术平均抵消及英语国家样本外推上的方法局限（pp. 93–98）。
 > - [[Argument_Demantowsky_Waldis_2014_HistoryEducation|Demantowsky and Waldis (2014)]] — 从历史教学论剖析《可见的学习》二阶元分析的英语文化偏倚、1985–2000 年数据滞后于学科教学论转向及学科内容因素空白（pp. 104–108）。
+> - [[Argument_Pant_2014_VisibleEvidence|Pant (2014)]] — 从异质性检验与研究数加权标准审视《可见的学习》二阶汇总，以[[Direct Instruction|直接教学]]重算（$d = 0.59 \to 0.39$）揭示未加权平均的敏感性（pp. 142–145）。
 > - [[Argument_Wecker_2016_ZfE|Wecker et al. (2016)]] — 对二阶元分析开展方法学与统计计算审计，揭露伪标准误与 SE/SD 混淆等数学违规，提出构建中央标准化数据库的一级直接综合替代方案（pp. 29–36）。
 > - [[Argument_Runco_2026_CRJ|Runco et al. (2026)]] — 运用多水平稳健二阶元分析（SOMA）综合关于创造力与[[Divergent Thinking|发散思维]]的元分析，采用 CHE 模型与 RVE 控制效应量依赖性（pp. 2–5）。
 > - [[Argument_Kalmendal_2025_PsyArXiv|Kalmendal et al. (2025)]] — 审计二阶元分析中跨研究设计聚合的数理有效性，实证检验组间与组内设计混杂带来的系统性参数扭曲。

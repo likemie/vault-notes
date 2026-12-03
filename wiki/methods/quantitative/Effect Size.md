@@ -262,68 +262,43 @@ updated: 2026-12-04
 >   3. **成果测度窄化与单因子叠加谬误** 宏观效应量聚焦可量化的学科认知成绩，难以涵盖合作教学等所培养的社交、沟通与方法能力；同时各教学因子在课堂实践中通过非加性相互强化构成“[[Effective Factor Bundle|强效因子束]]”，无法以孤立单因子效应量的算术累加加以估算（[[Argument_Kremers_2014_CooperativeLearning|Kremers, 2014, pp. 78–79, 82–84]]）。
 > - **误用风险与[[Category Mistake|范畴错误]]批判** 
 >   1. **[[Epistemology|认识论]]与存在论范畴错误** 将学习简化为可见的即时效应量快照，混淆了短期测验表现与长周期终身心智成长，演化为[[Cognitive Capitalism|认知资本主义]]对教师与学生的数字规训（[[Argument_Larsen_2019_EducSci|Larsen, 2019, pp. 1–4, 10]]；[[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023]]）。
-> - **补救方式** 采用[[EEF Padlock Security Rating|挂锁安全评级]]与效应量双轨呈现（[[Education Endowment Foundation|EEF]]）；采用因果 [[Randomised Controlled Trials|RCT]] 经验分布与失败频率作为政策解释基准（[[Argument_Kraft_2023_ER|Kraft, 2023]]）；选用高[[External Validity|外部效度]]、对接国家统考的标准化测验（[[Argument_Edovald_Nevill_2021_ECNUROE|Edovald & Nevill, 2021]]）；严格执行[[Baseline Standardized Mean Difference|基线等效性]]筛查（$|d_{\text{baseline}}| \le 0.25$）。
+>   2. **现状均值误读与处方化移植** 将高聚合效应量均值直接等同于既定教学发展潜能，或在缺乏本土检验与[[Subject Didactics|学科教学法]]转译的情况下当作直接操作配方照搬（[[Argument_Meyer_2014_InterpretingData|Meyer, 2014, pp. 119–120, 123–124, 131]]）。
+> - **补救方式** 采用[[EEF Padlock Security Rating|挂锁安全评级]]与效应量双轨呈现（[[Education Endowment Foundation|EEF]]）；采用因果 [[Randomised Controlled Trials|RCT]] 经验分布与失败频率作为政策解释基准（[[Argument_Kraft_2023_ER|Kraft, 2023]]）；选用高[[External Validity|外部效度]]、对接国家统考的标准化测验（[[Argument_Edovald_Nevill_2021_ECNUROE|Edovald & Nevill, 2021]]）；严格执行[[Baseline Standardized Mean Difference|基线等效性]]筛查（$|d_{\text{baseline}}| \le 0.25$）；在课堂层面向行动—反思螺旋导入宏观均值作为待检验的工作假设（[[Argument_Meyer_2014_InterpretingData|Meyer, 2014, pp. 120, 131]]）。
 
-> [!empirical-divider]
+> [!ref-table]- 参照基准与阈值
+> | 情境 | 参照值 | 来源 |
+> |---|---|---|
+> | 全球教育创新与教学干预二阶综合基准（Hattie 关节点；$M > 100, k > 50,000, N > 20,000,000$；90%–95% 为正） | Cohen's $d = 0.40$（$SD \approx 0.20$） | [[Argument_Hattie_2005_ACER\|Hattie (2005)]] |
+> | 《[[Visible Learning\|可见的学习]]》在“好课堂”传统中的历史现状（Ist-Stand）均值界定 | $d = 0.40$（关节点） | [[Argument_Meyer_2014_InterpretingData\|Meyer (2014, pp. 119–120, 123–124)]] |
+> | 《可见的学习》133 项正值效应量离散度审计（变差系数 $V_\sigma = 56.87\%$ 超出 $33\%$ 同质性上限） | 均值 $d = 0.408$（中位数 $0.390$，$SD = 0.232$） | [[Argument_Golovchin_2019_ESC\|Golovchin (2019)]] |
+> | 《可见的学习》816 项元分析汇编及六大影响领域整体均值（$k = 52,649, N = 83,033,433$） | 总均值 $d = 0.40$ | [[Argument_Terhart_2011_JCS\|Terhart (2011)]] |
+> | 影响因素分领域常模：教师 / 课程 / 教学法 / 学生 / 家庭 / 学校 | $0.49$ / $0.45$ / $0.42$ / $0.40$ / $0.31$ / $0.23$ | [[Argument_Terhart_2011_JCS\|Terhart (2011)]] |
+> | 美国 K-12 因果 [[Randomised Controlled Trials\|RCT]] 标准化[[Achievement and Aptitude Tests\|成就测验]]经验分布（$k = 3,426$；36% 低于 $0.05$） | 中位数 $\text{SMD} = 0.10$（30 百分位 $0.02$，70 百分位 $0.21$） | [[Argument_Kraft_2023_ER\|Kraft (2023)]] |
+> | 英美大规模独立现场 RCT（141 项 [[Education Endowment Foundation\|EEF]]/[[National Center for Education Evaluation and Regional Assistance\|NCEE]] 试验，1,222,024 名学生；77% 不显著） | 平均 Cohen's $d = 0.06$（95% CI $[-0.09, +0.21]$） | [[Argument_Ross_Morrison_2021_ECNUROE\|Ross and Morrison (2021)]]（引述 Lortie-Forgues & Inglis, 2019） |
+> | [[What Works Clearinghouse\|WWC]] 开发者研究与独立[[Evaluation Research\|评估研究]]效应量偏差（755 个效应量 / 169 项研究；未调均值 $0.309$ vs $0.168$） | ES 差 $+0.141$（独立 95% PI $[-0.45, +0.79]$，开发者 $[-0.31, +0.93]$） | [[Argument_Wolf_2020_JREE\|Wolf et al. (2020)]] |
+> | 新西兰 7 所极低 SES（Decile 1）小学读写[[Professional Learning Community\|专业学习共同体]]准实验干预 | Cohen's $d > 0.80$（两年年均进步达全国预期 2–3 倍） | [[Argument_Hattie_2005_ACER\|Hattie (2005)]]（引述 Timperley, 2004, 2005） |
+> | 田纳西州 STAR K–3 小班化现场 RCT（13–17 人 vs 22–25 人；79 校 11,600 名学生） | Cohen's $d = 0.62\text{–}0.66$（$p < .001$） | [[Argument_Snook_2009_NZJES\|Snook et al. (2009)]]（引述 Finn & Achilles, 1990） |
+> | 医学经典大规模 RCT 政策意义对照（低剂量阿司匹林预防心肌梗死；22,071 名医生） | Cohen's $d = 0.07$（每千人净预防 34 起死亡） | [[Argument_Snook_2009_NZJES\|Snook et al. (2009)]]（引述 Physicians' Health Study, 1988） |
+> | [[Homework\|家庭作业]] 5 项元分析整体及学段调节：整体 / 小学 / 高中（161 项研究） | Cohen's $d = 0.29$ / $0.15$ / $0.64$ | [[Argument_Snook_2009_NZJES\|Snook et al. (2009)]] |
+> | 家庭作业学科与学生能力亚组：数学 / 科学 / 高能力 / 低能力 | Cohen's $d = 0.32$ / $0.27$ / $0.37$ / $0.21$ | [[Argument_Snook_2009_NZJES\|Snook et al. (2009)]] |
 
-> [!effect-table]- 原始研究结果与干预效应量
-> <span class="concept-effect-table-marker" aria-hidden="true"></span>
->
-> | 研究 | 效应指标 | 效应值 | 显著性或不确定性 | 比较或干预 | [[Dependent Variable\|结果变量]] | 分析样本 | 组别统计 | 设计与解释边界 |
-> | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-> | [[Argument_Hattie_2005_ACER\|Hattie (2005)]]（引述 Timperley, 2004, 2005） | Cohen's $d$ | <span class="mx-bar ef-bar bound" title="Cohen's d &gt; 0.80；下界/上界值"><span class="b16"></span></span>> 0.80 | 统计显著 | 新西兰 7 所极低 SES（Decile 1）小学基于读写评估数据的教师[[Professional Learning Community\|专业学习共同体]]干预 | 阅读理解与读写达标成绩 | 7 所小学全体低年级学生（毛利与太平洋岛裔占多数） | 干预前读写达标率严重落后全国常模；干预后两年年均进步达全国预期 2–3 倍 | 准实验校本追踪；证实校本证据反馈可打破教师赤字归因与[[Learned Helplessness\|习得性无助]] |
-> | [[Argument_Wolf_2020_JREE\|Wolf et al. (2020)]] | ES 差（开发者 − 独立） | <span class="mx-bar ef-bar" title="ES +0.141"><span class="b3"></span></span>+0.141 | 95% PI 独立 $[-0.45, +0.79]$；开发者 $[-0.31, +0.93]$ | [[What Works Clearinghouse\|WWC]] 数据库中开发者研究 vs 独立[[Evaluation Research\|评估研究]] | [[Academic Achievement\|学业成就]]效应量 | 755 个效应量（169 项研究） | 开发者研究未调均值 0.309；独立评估未调均值 0.168 | [[Meta-regression\|元回归]]多层模型；证实开发者利益冲突与自编测验系统性推高效应量 |
-> | [[Argument_Ross_Morrison_2021_ECNUROE\|Ross and Morrison (2021)]]（引述 Lortie-Forgues & Inglis, 2019） | Cohen's $d$（平均） | <span class="mx-bar ef-bar" title="Cohen's d 0.06"><span class="b1"></span></span>0.06 | 平均 95% CI $[-0.09, +0.21]$ | 英美大型现场 [[Randomised Controlled Trials\|RCT]]（[[Education Endowment Foundation\|EEF]] 82 项 + [[National Center for Education Evaluation and Regional Assistance\|NCEE]] 59 项） | 标准化统考学业成就 | 141 项试验（涵盖 1,222,024 名学生） | 77% 的试验结果在统计上不显著 | 独立大规模现场 RCT；证实真实学校生态下微弱效应量属于常态 |
-> | [[Argument_Snook_2009_NZJES\|Snook et al. (2009)]]（引述 Finn & Achilles, 1990） | Cohen's $d$ | <span class="mx-bar ef-bar range" title="Cohen's d 0.62–0.66；取区间中点"><span class="b13"></span></span>0.62–0.66 | 统计显著（$p < .001$） | 田纳西州 STAR 项目（小班 13–17 人 vs 常规班 22–25 人） | K–3 年级阅读与数学标准化成就 | 79 所学校 11,600 名学生 | 小班组持续显著优于常规班；低收入与少数族裔学生获益最大 | 严格大样本现场 RCT；证实关键学段跨越门槛的小班化具有巨大因果效应 |
-> | [[Argument_Snook_2009_NZJES\|Snook et al. (2009)]]（引述 Physicians' Health Study, 1988） | Cohen's $d$ | <span class="mx-bar ef-bar" title="Cohen's d 0.07"><span class="b1"></span></span>0.07 | 极高度显著（提前终止试验以普及） | 低剂量阿司匹林预防心肌梗死 vs 安慰剂对照 | 心血管死亡与心肌梗死发病率 | 22,071 名男性内科医生 | 每 1,000 人中净预防 34 起心肌梗死死亡 | 经典医学 RCT；证实微小效应量在大样本中具有重大公共健康与社会政策价值 |
-
-> [!ma-table]- 一阶与[[Meta-meta-analysis|二阶元分析]]总体结果
-> <span class="concept-meta-analysis-table-marker" aria-hidden="true"></span>
->
-> | [[Meta-analysis\|元分析]] | 效应值 | 95% [[Confidence Interval\|CI]] | 效应指标与模型 | 证据规模 $M$ / $E$ / $k$ / $N$ | 当前概念角色与总体结果 | [[Heterogeneity\|异质性]]与 95% PI | 关键解释边界 |
-> | --- | --- | --- | --- | --- | --- | --- | --- |
-> | [[Argument_Hattie_2005_ACER\|Hattie (2005)]] | <span class="mx-bar ef-bar" title="Cohen's d 0.40"><span class="b8"></span></span>0.40 | — | Cohen's $d$（均值）/ 经验正态分布 | $M > 100$；$E > 500,000$；$k > 50,000$；$N > 20,000,000$ | 全球教育创新与教学干预总体综合效应 | 正态分布 $SD \approx 0.20$；90%–95% 效应量为正 | 宏观二阶元分析概括；确立 $d=0.40$ 关节点，但包含不同研究质量混合 |
-> | [[Argument_Snook_2009_NZJES\|Snook et al. (2009)]] | <span class="mx-bar ef-bar" title="Cohen's d 0.29"><span class="b6"></span></span>0.29 | — | Cohen's $d$ / 细分学段、学科与能力亚组比较 | 5 项元分析（涵盖 161 项研究） | 《[[Visible Learning\|可见的学习]]》[[Homework\|家庭作业]]元分析细分亚组[[Interaction Effect\|调节效应]] | 小学学段效应量跌入常规发展效应区（$<0.15$） | 实证证实单一平均效应量掩盖微观亚组异质性，导致对不同学段教师产生误导性指导 |
-> | [[Argument_Golovchin_2019_ESC\|Golovchin (2019)]] | <span class="mx-bar ef-bar" title="Cohen's d 0.408"><span class="b8"></span></span>0.408 | — | Cohen's $d$（均值）/ 变差系数（$V_\sigma$） | $k = 133$ 项正效应量指标（来自 800+ 项元分析汇总） | 《[[Visible Learning\|可见的学习]]》133 项正值效应量离散度与同质性检验 | 中位数 $0.390$；标准差 $\sigma = 0.232$；变差系数 $V_\sigma = 56.87\%$（超标 $33\%$ 同质性安全上限） | 实证证实全库效应量极度离散不均；学生与学校因素离散最高（$V_\sigma > 65\%$），单一 $d=0.40$ 关节点缺乏数理稳健性 |
-> | [[Argument_Kraft_2023_ER\|Kraft (2023)]] | <span class="mx-bar ef-bar" title="SMD 0.10"><span class="b2"></span></span>0.10 | — | 标准化均差（SMD，中位数） | $k = 3,426$ 个效应量（来自因果 RCT 研究） | 美国 K-12 教育干预因果试验经验分布 | 30 百分位 0.02，70 百分位 0.21；36% 的效应量 $< 0.05$ | 严格限定于因果评估与标准化[[Achievement and Aptitude Tests\|成就测验]]；剔除开发者自编测验偏倚 |
-> | [[Argument_Terhart_2011_JCS\|Terhart (2011)]] | <span class="mx-bar ef-bar" title="Cohen's d 0.40"><span class="b8"></span></span>0.40 | — | Cohen's $d$（均值）/ 二阶算术平均与分域汇编 | $M = 816$；$E = 146,626$；$k = 52,649$；$N = 83,033,433$ | 审计《可见学习》二阶元分析数据库与六大领域效应量分布 | 纳入文献时效严重滞后（集中于 1980–1990 年代）；未设质控门槛导致严格实验与松散调查混杂 | 揭示多级汇总导致原始情境参数系统性损耗（货币汇兑折损比喻），且教师有限方差（解释 8%–21%）与全能主导[[Discourse\|话语]]脱节 |
-
----
-
-> [!ma-table]- 亚组与调节分析
-> <span class="concept-subgroup-table-marker" aria-hidden="true"></span>
->
-> | 研究 | 调节变量 | 水平 | 效应指标 | $k$ | 效应值 | 95% CI | 显著性或组间检验 |
-> | --- | --- | --- | --- | --- | --- | --- | --- |
-> | [[Argument_Snook_2009_NZJES\|Snook et al. (2009)]] | 学段 | 小学 | Cohen's $d$ | — | <span class="mx-bar ef-bar" title="Cohen's d 0.15"><span class="b3"></span></span>0.15 | — | — |
-> |  |  | 高中 |  | — | <span class="mx-bar ef-bar" title="Cohen's d 0.64"><span class="b13"></span></span>0.64 | — | — |
-> |  | 学科 | 数学 |  | — | <span class="mx-bar ef-bar" title="Cohen's d 0.32"><span class="b6"></span></span>0.32 | — | — |
-> |  |  | 科学 |  | — | <span class="mx-bar ef-bar" title="Cohen's d 0.27"><span class="b5"></span></span>0.27 | — | — |
-> |  | 学生能力 | 高能力 |  | — | <span class="mx-bar ef-bar" title="Cohen's d 0.37"><span class="b7"></span></span>0.37 | — | — |
-> |  |  | 低能力 |  | — | <span class="mx-bar ef-bar" title="Cohen's d 0.21"><span class="b4"></span></span>0.21 | — | — |
-> | [[Argument_Terhart_2011_JCS\|Terhart (2011)]] | 影响因素领域 | 教师 | Cohen's $d$ | — | <span class="mx-bar ef-bar" title="Cohen's d 0.49"><span class="b10"></span></span>0.49 | — | — |
-> |  |  | 课程 |  | — | <span class="mx-bar ef-bar" title="Cohen's d 0.45"><span class="b9"></span></span>0.45 | — | — |
-> |  |  | 教学法 |  | — | <span class="mx-bar ef-bar" title="Cohen's d 0.42"><span class="b8"></span></span>0.42 | — | — |
-> |  |  | 学生 |  | — | <span class="mx-bar ef-bar" title="Cohen's d 0.40"><span class="b8"></span></span>0.40 | — | — |
-> |  |  | 家庭 |  | — | <span class="mx-bar ef-bar" title="Cohen's d 0.31"><span class="b6"></span></span>0.31 | — | — |
-> |  |  | 学校 |  | — | <span class="mx-bar ef-bar" title="Cohen's d 0.23"><span class="b5"></span></span>0.23 | — | — |
-
-> [!entry-map] 相关理论与方法
+> [!entry-map] 相关条目
 >
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
 > | [[Effect Size Conversion]] | 补充方法 | 解决跨研究设计与不同统计量（$d, g, r, OR, z$）之间的标准化数学换算。 |
-> | [[Meta-analysis]] | 宏观方法 | 效应量是元分析合成证据与估计合并效应量的核心统计单位。 |
+> | [[Meta-analysis]] | 上位方法 | 效应量是元分析合成证据与估计合并效应量的核心统计单位。 |
 > | [[Power Analysis]] | 前置方法 | 统计功效与最小可检测效应量构成试验[[Sample Size Determination\|样本量]]规划与检验精度的前置基础。 |
-> | [[Critique of Effect Size]] | 理论批评 | 深度剖析效应量跨研究聚合与政策排名中的方法学与[[Epistemology\|认识论]]争议。 |
-> | [[Visible Learning]] | 理论框架 | Hattie 采用效应量对各类教育与教学干预进行全球综合与关节点划定。 |
-> | [[EEF Teaching and Learning Toolkit]] | 政策工具 | 将效应量转换为“额外学习月数”并结合[[EEF Padlock Security Rating\|挂锁安全评级]]的循证决策工具。 |
+> | [[Critique of Effect Size]] | 概念 | 深度剖析效应量跨研究聚合与政策排名中的方法学与[[Epistemology\|认识论]]争议。 |
+> | [[Visible Learning]] | 理论 | Hattie 采用效应量对各类教育与教学干预进行全球综合与关节点划定。 |
+> | [[EEF Teaching and Learning Toolkit]] | 事实 | 将效应量转换为“额外学习月数”并结合[[EEF Padlock Security Rating\|挂锁安全评级]]的循证决策工具。 |
 
 ---
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Terhart_2014_HolyGrail|Terhart (2014)]] — 厘清统计显著性与效应量 $d$ 的度量分野，借助科恩身高类比阐释正态分布位移，并指出 95% 教育因素呈正向效应的前提下 $d = 0.40$ 仅代表常规教学的自然基准（pp. 12–13）。
 > - [[Argument_Koller_2014_WhatWorks|Köller (2014)]] — 结合德语区实证教育研究审视二阶元分析效应量分布，确立初中全学年常态成长基准（$d = 0.30 \sim 0.50$），并据此对比表层结构与深层互动变量的实质促学效能（pp. 25, 28, 35）。
+> - [[Argument_Meyer_2014_InterpretingData|Meyer (2014)]] — 界定效应量为特定历史条件下的现状均值（Ist-Stand），用以提示潜在问题域并服务课堂行动—反思螺旋中的假设检验（pp. 119–120, 123–124, 131）。
 > - [[Argument_Hogan_2013_ROE|Hogan et al. (2013)]] — 测度新加坡中三数学与英语课堂中四类教学策略之间的两两配对效应量（Cohen's $d = 0.03\sim 0.96$），实证揭示[[Direct Instruction|直接教学]]与[[Co-regulated Learning|共同调节学习]]之间高达 $d = 0.91\sim 0.96$ 的实施差距（pp. 95–96）。
 > - [[Argument_Hattie_2005_ACER|Hattie (2005)]] — 提倡将效应量直接作为学校与教师评估教学成效的通用工具，基于 100 余项[[Meta-analysis|元分析]]确立 $d=0.40$ 为判断干预增值的关节点基准，并揭示“零门槛谬误”。
 > - [[Argument_Kraft_2023_ER|Kraft (2023)]] — 基于 3,426 个教育 [[Randomised Controlled Trials|RCT]] 效应量构建经验分布，提出以实证分布与失败频率替代传统 Cohen 经验法则。

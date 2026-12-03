@@ -83,7 +83,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-08-24
-updated: 2026-11-11
+updated: 2026-12-04
 ---
 
 ---
@@ -109,6 +109,7 @@ updated: 2026-11-11
 > > [!axis] 维度二：技术方法论缺陷与数学模型违背
 > > 从统计学与数学模型基础揭示二阶简单聚合所产生的计算失真与前提假设崩溃。
 > >
+> > - **[[Argument_Pant_2014_VisibleEvidence\|Pant (2014)]]** 指出《可见的学习》违背元分析两项基本质量标准：其一，未在二阶层面检验并报告各元分析间的异质性与调节变量（如未比较 1980 年代与新近研究），屏蔽了数据结构的层级信息；其二，汇总一阶元分析时未按原始研究数加权，且对未报告标准误的元分析直接忽略（p. 143, fn. 4）。在[[Direct Instruction|直接教学]]案例中，四项元分析无加权均值为 $d = 0.59$，按原始研究数加权后因最大元分析（Borman et al., 2003，$k = 232, d = 0.21$）拉低而跌至 $d = 0.39$，落于 $d = 0.40$ 关节点之下；同时指出归纳教学在正文影响气压计中为 $d = 0.33$，而在激活者/促进者对比表中无故降至 $d = 0.06$（遗漏 Klauer & Phye, 2008，$d = 0.59$）。（pp. 141–144）
 > > - **[[Argument_Wecker_2016_ZfE\|Wecker et al. (2016)]]** 推导二阶元分析必须满足的 6 项数学要求，证明《[[Visible Learning\|可见的学习]]》在效应量测度混合、SE/SD 混淆（如 Eisenstaedt 1990 中 SE=2.74 被当 SD 导致 $d$ 从 $-0.80 \to -8.29$）、未加权平均（正确加权后 $d$ 从 $0.59 \to 0.23$，排名从 #26 骤跌至 #98）等所有步骤均存在严重违背。（pp. 24–33）
 > > - **[[Argument_Allerup_2015_Paideia\|Allerup (2015)]]** 批评二阶排名未报告[[Confidence Interval\|置信区间]]与[[Standard Error\|标准误]]（$d=0.71$ 与 $0.72$ 的相邻排名差异可能只是误差），忽略正态分布前提（Cauchy 型厚尾分布使均值崩溃），且单一边际效应量易将未控制的[[Socioeconomic Status|社会经济背景]]第三[[Variable\|变量]]误读为干预效果（TIMSS 2011 丹麦数学教师资质未调整效应量 0.15，控制背景后降至 0.08 且不显著）。（pp. 45–51）
 > > - **[[Argument_Bergeron_2017_MJE\|Bergeron and Rivard (2017)]]** 证明组间比较、前后比较与相关转换三种公式对同一数据产生不可调和的矛盾排名，二阶未加校正的混合使用破坏了横向可比性。（pp. 241–245）
@@ -117,9 +118,9 @@ updated: 2026-11-11
 > > [!axis] 维度三：透明度缺失、数据重构困难与[[Cargo Cult Science|草包族科学]]倾向
 > > 审查二阶综合在数据提取、附录公开及证据筛选上的不透明性与证实偏差。
 > >
-> > - **[[Argument_Johnson_2023_CritEduc\|Johnson and Janzen (2023)]]** 逐步重构[[Homework\|家庭作业]]（附录中 5 个隐藏值 0.36, 0.21, 0.39, 0.21, 0.28 算术平均为 0.29，声称的 161 项研究与 10 万学生并不构成计算基础）与[[Class Size\|班级规模]]效应量（Glass & Smith 1979 提取的 $d=0.09$ 并非原始报告值），指出方法论不透明阻碍了一线教育者验证，呈现伪科学特征。（pp. 25–26, 32–33）
+> > - **[[Argument_Johnson_2023_CritEduc\|Johnson and Janzen (2023)]]** 逐步重构[[Homework\|家庭作业]]（附录中 5 个隐藏值 0.36, 0.21, 0.39, 0.21, 0.28 算术平均为 0.29，声称的 161 项研究与 10 万学生并不构成计算基础）与[[Class Size\|班级规模]]效应量（Glass & Smith 1979 提取的 $d=0.09$ 与原始报告值不符），指出方法论不透明阻碍了一线教育者验证，呈现伪科学特征。（pp. 25–26, 32–33）
 > > - **[[Argument_Snook_2009_NZJES\|Snook et al. (2009)]]** 强调质量就是一切，指出 Evidence Informed [[Policy Network]] 明确要求[[Research Synthesis|研究综合]]必须具备质量标准；声称不关心纳入研究质量的做法违背了综合的基本定义，对政策具有破坏性。（p. 94）
-> > - **[[Argument_Kalmendal_2025_PsyArXiv\|Kalmendal et al. (2025)]]** 对《可见的学习》全库 322 个影响因素开展独立复现检验，发现仅 19% 满足 [[PICO Framework|PICO]] 纳入标准，301 项可查证因素中仅 2 项能够成功复现数据提取（<1% 复现率），44% 的效应量在原文中完全无法找到，以全量元科学实证揭示了底层数据链条的彻底崩溃。（pp. 14, 18–19）
+> > - **[[Argument_Kalmendal_2025_PsyArXiv\|Kalmendal et al. (2025)]]** 对《可见的学习》全库 322 个影响因素开展独立复现检验，发现仅 19% 满足 [[PICO Framework|PICO]] 纳入标准，301 项可查证因素中仅 2 项能够成功复现数据提取（<1% 复现率），44% 的效应量在所引原始文献中完全无法找到，以全量元科学实证揭示了底层数据链条的彻底崩溃。（pp. 14, 18–19）
 >
 > > [!axis] 维度四：[[Epistemology\|认识论]]困境与政策角色否定
 > > 从[[Theory of Knowledge\|知识论]]与循证政策哲学层面反思二阶聚合的合法性边界。
@@ -137,7 +138,7 @@ updated: 2026-11-11
 >    将 4 项[[Meta-analysis\|元分析]]结果简单相加除以 4（Stahl & Miller 0.09、Stahl et al. 0.15、Gee 0.65、Jeynes & Littell −0.65），得出 $d = 0.06$，未对[[Study Population and Sample\|研究样本]]量、方法学质量或精度进行任何方差加权。（p. 145）
 >
 > 2. **时代错误的概念混淆（Stahl & Miller）**
->    纳入包含 1960 年代[[Language Experience Approach\|语言经验法]]（Language Experience Approach）的早期研究（全语言运动尚未兴起），将语言经验法等同于全语言，忽略了作者本人后续承认时代错误并予以排减的声明。（pp. 144–145）
+>    纳入包含 1960 年代[[Language Experience Approach\|语言经验法]]（Language Experience Approach）的早期研究（全语言运动尚未兴起），将语言经验法等同于全语言，忽略了该元分析研究者本人后续承认时代错误并予以排减的声明。（pp. 144–145）
 >
 > 3. **未加审视的负向极端异常值（Jeynes & Littell $d = -0.65$）**
 >    该值为全书 800 多项元分析中仅有的两个低于 $-0.50$ 的离群值之一。Jeynes 报告中纯粹全语言子组效应量实为 $d = 0.83$；Krashen (2002) 重新计算证实[[Primary and Secondary Documents\|原始文献]]计算存在严重方向性错误（如 Hoffman 实际为 $+0.68$、Lamb 实际为 $+0.44$、Harris & Serwer 实际为 $+0.18$），且 Jeynes 具有显著福音派宗教与保守政治背景，但 Hattie 未做任何方法学审查。（pp. 146–148）
@@ -162,7 +163,7 @@ updated: 2026-11-11
 > 1. **[[Realist Evaluation\|实在论综合]]（Realist Synthesis）** Pawson (2006) 主张以“在何种情境下、对谁、通过何种机制产生何种结果”（CMOC 机制模型）替代单纯的数字平均，呈现效应的分布图景。[[Argument_Wrigley_2019_ERE\|(Wrigley & McCusker, 2019, pp. 119, 123)]]
 > 2. **中央标准化证据数据库** [[Argument_Wecker_2016_ZfE\|Wecker et al. (2016, p. 35)]] 主张建立中央证据库，以统一标准格式（Hedges' $g$）收集原始实证数据并公开完整矩阵，为高质量二阶合成奠定真实数据基础。
 > 3. **承认证据的临时性与质控透明度** [[Argument_Terhart_2011_JCS\|Terhart (2011, p. 436)]] 建议研究者明确公开质量筛选标准，承认宏观综合结论的局部性与阶段性，警惕时效滞后。
-> 4. **现代多水平稳健推断（RVE / 三明治估计量）** 针对 Wecker et al. 揭示的“[[Document|文献]]重叠导致经典方差崩溃与假阳性爆炸”缺陷，现代二阶元分析通过三明治估计量引入经验残差外积，自动吸收聚类相关与文献重叠，实现了推断[[Reliability\|可靠性]]的质的跃迁。[[Argument_Runco_2026_CRJ\|(Runco et al., 2026, p. 5)]]
+> 4. **现代多水平稳健推断（RVE / 三明治估计量）** 针对 Wecker et al. 揭示的“[[Document|文献]]重叠导致经典方差崩溃与假阳性爆炸”缺陷，现代二阶元分析通过三明治估计量引入经验残差外积，自动吸收聚类相关与文献重叠，大幅提升了推断[[Reliability\|可靠性]]。[[Argument_Runco_2026_CRJ\|(Runco et al., 2026, p. 5)]]
 
 ---
 

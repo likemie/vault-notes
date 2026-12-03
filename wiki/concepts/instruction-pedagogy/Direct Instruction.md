@@ -112,7 +112,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-04
-updated: 2026-12-02
+updated: 2026-12-04
 ---
 
 ---
@@ -336,6 +336,7 @@ updated: 2026-12-02
 > | [[Argument_Slavin_2019_EducPsychol\|Slavin (2019)]] | 美国全面学校改革计划（Comprehensive School Reform, CSR）及 [[Every Student Succeeds Act\|ESSA]] 项目库 | 联邦政策实证审查 | 达到联邦法定强/中[[Evidence Standards\|证据标准]]的全校与学科方案 | Direct Instruction 作为全美少数经受住长期实验检验的 [[Top Institute for Evidence-Based Education Research\|TIER]] 1 全班核心方案之一 | 经受住多轮独立审查 | 证实其在全美规模化推广中的因果有效性 |
 > | [[Argument_DeJong_2023_ERR\|De Jong et al. (2023, pp. 5–6)]]<br>（引述 PISA 2015 / Chen et al., 2017; Oliver et al., 2021） | [[PISA\|国际学生评估项目]]（PISA）2015 跨国大规模数据（数十万学生） | 多层非线性多项式回归分析 | 教师直接指导与学生探究对科学成绩的[[Interaction Effect\|交互作用]] | 教师直接指导与探究活动呈显著倒 U 型交互增益；单一孤立的超高强度直接讲授呈现收益递减甚至负向关联 | 跨国分析高度一致 | 证明直接教学的最优效能取决于其与探究实践的动态结合（Sweet Spot） |
 > | [[Argument_Wecker_2016_ZfE\|Wecker et al. (2016, pp. 29–30)]]<br>（审计 Haas, 2005 与 Hattie 数据库） | Haas (2005) 直接教学元分析（19 个效应量，$\text{SD} = 0.59$） | 统计审计与[[Inverse-Variance Weighting\|逆方差加权]]复核 | 二级元分析[[Standard Error\|标准误]]计算与权重分配 | Hattie 伪造标准误 $\text{SE} = 0.135$（$W = 54.9$），真实标准误 $\text{SE} = 0.092$（$W = 118.1$） | 权重被削减 53.5% | 揭示 Hattie 数据处理错误导致直接教学大样本高精度研究在总库中的权重被严重压低 |
+> | [[Argument_Pant_2014_VisibleEvidence\|Pant (2014, pp. 143–144)]]<br>（复核 Hattie, 2009 与 Borman et al., 2003） | Hattie (2009, p. 205) 直接教学 4 项元分析（304 项研究、597 个效应量、42,618 人） | 按原始研究数加权复算 | 二阶效应量加权敏感性与样本背景 | 无加权均值为 $d = 0.59$（第 26 位，SE = 0.096）；最大元分析 Borman et al. (2003) 含 232 项研究而效应量最低（$d = 0.21$）；按原始研究数加权后降至 $d = 0.39$ | 跌出 $d = 0.40$ 期望效应区 | 最大元分析底层研究多采自高比例社会弱势学生学校，揭示无加权二阶均值支撑“激活者”模型的敏感性 |
 > | [[Argument_Sahlgren_2015_CPS\|Sahlgren (2015)]] | 芬兰基础教育课堂长期观察、[[TIMSS]]与PISA历史数据库及国际计量[[Document\|文献]] | 历史比较与教学法效应综合审查 | 教师主导直接教学对比学生中心探究教学对认知学业表现的影响 | 证实芬兰在国际测验中的历史高分与教师长期保留高结构直接教学密切相关；1990年代后期转向以学生为中心的探究发现法导致认知成绩系统性下降 | 跨国与跨期历史实证一致 | 提供了宏观国家教育系统因过早放弃直接教学而导致认知绩效滑坡的系统性案例 |
 > | [[Argument_DeJong_2023_ERR\|Dean & Kuhn (2007, cited in De Jong et al., 2023, p. 3)]] | 六年级学生 | [[Control of Variables Strategy\|变量控制策略]]教学：直接教学组 vs. 直接教学+探究组 vs. 纯探究组 | 13 周延迟保持测验成绩 | 直接教学组保持率 31%；直接+探究组保持率 83%；纯探究组保持率 78% | 组间差异显著（$p < .05$） | 纵向对比实验；证实直接教学若脱离自主探究练习，长效保持率发生显著退化 |
 > | [[Argument_DeJong_2023_ERR\|Strand-Cary & Klahr (2008, cited in De Jong et al., 2023, p. 3)]] | 小学三、四年级学生 | 变量控制策略教学：显性直接教学 vs. 探究式主动发现 | 即时掌握率与跨情境迁移测验 | 即时与延迟测验两组得分高度均等（Equivalence） | 差异无统计学显著性 | 受控实验；表明直接教学并未展现出压倒[[Inquiry-Based Learning\|探究式学习]]的绝对优势 |
@@ -373,4 +374,5 @@ updated: 2026-12-02
 > - [[Argument_Hogan_2013_ROE|Hogan et al. (2013)]] — 运用高阶因子分析确立直接教学由示范、复习、内容结构化、提问与反馈构成的测量结构，并证明其作为传统与理解策略间因果中介的作用。
 > - [[Argument_Terhart_2014_HolyGrail|Terhart (2014)]] — 述评可见学习德译本中直接教学（$d = 0.59$）在激活者阵营中的核心地位，阐述高结构直接讲授对认知激活的经验支撑。
 > - [[Argument_Meyer_2014_InterpretingData|Meyer (2014, pp. 117, 120, 124–127)]] — 反驳将直接教学（$d = 0.59$）解读为复辟传统讲授教学的媒体误读，主张将其纳入三种基本形式三分均等格局并配备清晰结构、学生讨论与元教学脚手架。
+> - [[Argument_Pant_2014_VisibleEvidence|Pant (2014, pp. 143–144)]] — 复核 Hattie (2009) 直接教学 4 项元分析，指出按原始研究数加权后效应量因 Borman et al. (2003)（$k = 232, d = 0.21$）拉低而由 $d = 0.59$ 降至 $d = 0.39$。
 
