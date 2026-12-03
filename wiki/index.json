@@ -12101,6 +12101,16 @@
     ]
   },
   {
+    "title": "Projectification of Research",
+    "type": "concept",
+    "path": "wiki/concepts/higher-education/Projectification of Research.md",
+    "aliases": [
+      "科研项目化",
+      "研究项目化",
+      "research projectification"
+    ]
+  },
+  {
     "title": "Promising Student",
     "type": "concept",
     "path": "wiki/concepts/higher-education/Promising Student.md",
@@ -32669,6 +32679,16 @@
       "RLC Baseline Survey Questionnaire",
       "研究学习共同体项目基线调查问卷",
       "研究学习共同体基线问卷"
+    ]
+  },
+  {
+    "title": "Research Managers Knowledge Management Competences Survey",
+    "type": "instrument",
+    "path": "wiki/instruments/questionnaires/Research Managers Knowledge Management Competences Survey.md",
+    "aliases": [
+      "高校科研管理者知识管理胜任力调查问卷",
+      "科研管理者知识管理胜任力问卷",
+      "KM Competences in Research Management Survey"
     ]
   },
   {

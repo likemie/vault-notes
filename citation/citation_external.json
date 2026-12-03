@@ -349,6 +349,8 @@
     "Agnew (2003)": "Agnew, 2003",
     "Agnew, 1994": "Agnew, 1994",
     "Agnew, 2003": "Agnew, 2003",
+    "Agostinho et al. (2018)": "Agostinho et al., 2018",
+    "Agostinho et al., 2018": "Agostinho et al., 2018",
     "Agrawal et al. (2017)": "Agrawal et al., 2017",
     "Agrawal et al., 2017": "Agrawal et al., 2017",
     "Aguilera & Perales-Palacios (2018)": "Aguilera & Perales-Palacios, 2018",
@@ -8566,8 +8568,6 @@
     "Feldt & Brennan, 1993": "Feldt & Brennan, 1993",
     "Felsenstein (1975)": "Felsenstein, 1975",
     "Felsenstein, 1975": "Felsenstein, 1975",
-    "Felten (2011)": "Felten, 2011",
-    "Felten, 2011": "Felten, 2011",
     "Feltovich (1993)": "Feltovich, 1993",
     "Feltovich, 1993": "Feltovich, 1993",
     "Feltz & Landers (1983)": "Feltz & Landers, 1983",
@@ -18386,6 +18386,8 @@
     "Michael Clemens, 2004": "Michael Clemens, 2004",
     "Michael Deacon (2013)": "Michael Deacon, 2013",
     "Michael Deacon, 2013": "Michael Deacon, 2013",
+    "Michael Felten (2011)": "Michael Felten, 2011",
+    "Michael Felten, 2011": "Michael Felten, 2011",
     "Michael Fullan (2010)": "Michael Fullan, 2010",
     "Michael Fullan, 2010": "Michael Fullan, 2010",
     "Michael Huberman (1994)": "Michael Huberman, 1994",
@@ -23171,6 +23173,8 @@
     "Ruth Benedict, 1934": "Ruth Benedict, 1934",
     "Ruth Richardson (1990)": "Ruth Richardson, 1990",
     "Ruth Richardson, 1990": "Ruth Richardson, 1990",
+    "Ruthven (2011)": "Ruthven, 2011",
+    "Ruthven, 2011": "Ruthven, 2011",
     "Rutkowski & Rutkowski (2016)": "Rutkowski & Rutkowski, 2016",
     "Rutkowski & Rutkowski, 2016": "Rutkowski & Rutkowski, 2016",
     "Rutkowski (2007)": "Rutkowski, 2007",
@@ -30553,6 +30557,8 @@
     "核心主张, 2015": "核心主张, 2015",
     "核心命题 (1992)": "核心命题, 1992",
     "核心命题, 1992": "核心命题, 1992",
+    "核查哈蒂 (2009)": "核查哈蒂, 2009",
+    "核查哈蒂, 2009": "核查哈蒂, 2009",
     "格拉斯与史密斯 (1979)": "格拉斯与史密斯, 1979",
     "格拉斯与史密斯, 1979": "格拉斯与史密斯, 1979",
     "格拉泽 (1962)": "格拉泽, 1962",
@@ -33397,6 +33403,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Parreira do Amaral(Ed.)_2022_Springer/Argument_Parreira do Amaral_2022_geopolitics-knowledge.md"
+      ],
+      "title": ""
+    },
+    "Agostinho et al., 2018": {
+      "aliases": [
+        "Agostinho et al., 2018",
+        "Agostinho et al. (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Agostinho et al., 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/higher-education/Projectification of Research.md"
       ],
       "title": ""
     },
@@ -50743,7 +50764,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md"
+        "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md",
+        "wiki/concepts/higher-education/Projectification of Research.md"
       ],
       "title": "Forschungsorganisationen"
     },
@@ -51622,6 +51644,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Pant_2014_VisibleEvidence.md",
         "wiki/facts/global/Programme for the International Assessment of Adult Competencies.md"
       ],
       "title": ""
@@ -56917,7 +56940,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md"
+        "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md",
+        "wiki/instruments/questionnaires/Research Managers Knowledge Management Competences Survey.md"
       ],
       "title": "How to do empirische Sozialforschung: Eine Gebrauchsanleitung"
     },
@@ -58332,7 +58356,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md"
+        "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md",
+        "wiki/instruments/questionnaires/Research Managers Knowledge Management Competences Survey.md"
       ],
       "title": "Methoden der empirischen Kommunikationsforschung: eine Einführung"
     },
@@ -91336,7 +91361,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md"
+        "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md",
+        "wiki/concepts/higher-education/Projectification of Research.md"
       ],
       "title": "Innovation Lodestar: The entrepreneurial university in a stellar knowledge firmament"
     },
@@ -91595,6 +91621,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md",
+        "wiki/concepts/higher-education/Projectification of Research.md",
         "wiki/facts/eu/Horizon Europe Missions.md"
       ],
       "title": "Horizon Europe, budget: Horizon Europe - the most ambitious EU research & innovation programme ever"
@@ -93868,21 +93895,6 @@
       "seen_in": [
         "wiki/concepts/ethics-of-technology/Counterculture Computing.md",
         "wiki/concepts/ethics-of-technology/Hacker Ethic.md"
-      ],
-      "title": ""
-    },
-    "Felten, 2011": {
-      "aliases": [
-        "Felten, 2011",
-        "Felten (2011)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Felten, 2011"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Pant_2014_VisibleEvidence.md"
       ],
       "title": ""
     },
@@ -123126,7 +123138,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md"
+        "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md",
+        "wiki/concepts/higher-education/Projectification of Research.md"
       ],
       "title": "Die Organisation Universität"
     },
@@ -133740,7 +133753,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md",
-        "wiki/concepts/educational-leadership-administration/Knowledge Management.md"
+        "wiki/concepts/educational-leadership-administration/Knowledge Management.md",
+        "wiki/concepts/higher-education/Projectification of Research.md"
       ],
       "title": "Managing knowledge and knowledge competences in projects and project organisations"
     },
@@ -165420,6 +165434,21 @@
       ],
       "title": ""
     },
+    "Michael Felten, 2011": {
+      "aliases": [
+        "Michael Felten, 2011",
+        "Michael Felten (2011)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Michael Felten, 2011"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Pant_2014_VisibleEvidence.md"
+      ],
+      "title": ""
+    },
     "Michael Fullan, 2010": {
       "aliases": [
         "Michael Fullan, 2010",
@@ -167322,7 +167351,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md",
-        "wiki/concepts/educational-leadership-administration/Knowledge Management.md"
+        "wiki/concepts/educational-leadership-administration/Knowledge Management.md",
+        "wiki/instruments/questionnaires/Research Managers Knowledge Management Competences Survey.md"
       ],
       "title": "Gfwm Wissensmanagement-Kompetenzkatalog (Version 2.3)"
     },
@@ -176064,7 +176094,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md",
-        "wiki/concepts/educational-leadership-administration/Knowledge Management.md"
+        "wiki/concepts/educational-leadership-administration/Knowledge Management.md",
+        "wiki/concepts/higher-education/Projectification of Research.md"
       ],
       "title": "Knowledge Management: Value Creation Through Organizational Learning"
     },
@@ -193286,7 +193317,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md",
-        "wiki/concepts/educational-leadership-administration/Knowledge Management.md"
+        "wiki/concepts/educational-leadership-administration/Knowledge Management.md",
+        "wiki/concepts/higher-education/Projectification of Research.md"
       ],
       "title": "Barriers and Facilitators to Knowledge Management in University Research Centers: An Exploratory Study"
     },
@@ -200723,6 +200755,21 @@
       ],
       "title": ""
     },
+    "Ruthven, 2011": {
+      "aliases": [
+        "Ruthven, 2011",
+        "Ruthven (2011)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Ruthven, 2011"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Pant_2014_VisibleEvidence.md"
+      ],
+      "title": ""
+    },
     "Rutkowski & Rutkowski, 2016": {
       "aliases": [
         "Rutkowski & Rutkowski, 2016",
@@ -202342,7 +202389,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md",
-        "wiki/concepts/educational-leadership-administration/Knowledge Management.md"
+        "wiki/concepts/educational-leadership-administration/Knowledge Management.md",
+        "wiki/instruments/questionnaires/Research Managers Knowledge Management Competences Survey.md"
       ],
       "title": "Educating Knowledge Managers: A Competence-Based Approach"
     },
@@ -205515,7 +205563,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md",
-        "wiki/concepts/educational-leadership-administration/Knowledge Management.md"
+        "wiki/concepts/educational-leadership-administration/Knowledge Management.md",
+        "wiki/concepts/higher-education/Projectification of Research.md"
       ],
       "title": "Wissensmanagement in der Projektabwicklung: Grundlagen, Determinanten und Gestaltungskonzepte eines ganzheitlichen Projektwissensmanagements"
     },
@@ -207677,7 +207726,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md"
+        "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md",
+        "wiki/concepts/higher-education/Projectification of Research.md"
       ],
       "title": "University Research Management: An Exploratory Literature Review"
     },
@@ -215474,7 +215524,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md",
-        "wiki/concepts/educational-leadership-administration/Knowledge Management.md"
+        "wiki/concepts/educational-leadership-administration/Knowledge Management.md",
+        "wiki/concepts/higher-education/Projectification of Research.md"
       ],
       "title": "Importance of Knowledge Management Processes in a Project-based organization: A Case Study of Research Enterprise"
     },
@@ -223452,7 +223503,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md",
-        "wiki/concepts/educational-leadership-administration/Knowledge Management.md"
+        "wiki/concepts/educational-leadership-administration/Knowledge Management.md",
+        "wiki/instruments/questionnaires/Research Managers Knowledge Management Competences Survey.md"
       ],
       "title": "Skills for knowledge management: building a knowledge economy"
     },
@@ -227105,7 +227157,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md",
-        "wiki/concepts/educational-leadership-administration/Knowledge Management.md"
+        "wiki/concepts/educational-leadership-administration/Knowledge Management.md",
+        "wiki/concepts/higher-education/Projectification of Research.md"
       ],
       "title": "Knowledge management and knowledge creation in academia: a study based on surveys in a Japanese research university"
     },
@@ -228045,7 +228098,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md"
+        "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md",
+        "wiki/concepts/higher-education/Projectification of Research.md"
       ],
       "title": "New Public Management and Education"
     },
@@ -252021,7 +252075,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Koller_2014_WhatWorks.md",
-        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Pant_2014_VisibleEvidence.md",
         "wiki/arguments/journal-articles/Educational Philosophy and Theory/Argument_Rømer_2018_EPT.md",
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Terhart_2011_JCS.md",
         "wiki/arguments/journal-articles/Nordic Psychology/Argument_Nielsen_2021_NordPsych.md",
@@ -254175,6 +254228,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/persons/us/Martin Carnoy.md"
+      ],
+      "title": ""
+    },
+    "核查哈蒂, 2009": {
+      "aliases": [
+        "核查哈蒂, 2009",
+        "核查哈蒂 (2009)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "核查哈蒂, 2009"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Pant_2014_VisibleEvidence.md"
       ],
       "title": ""
     },

@@ -30,6 +30,7 @@ related_concepts:
   - "[[Entrepreneurial University]]"
   - "[[Mode 2 Knowledge Production]]"
   - "[[Third Mission]]"
+  - "[[Projectification of Research]]"
   - "[[VUCA]]"
   - "[[Knowledge Mobilisation]]"
   - "[[Variable]]"
@@ -82,7 +83,8 @@ related_methods:
   - "[[Sample Size Determination]]"
   - "[[Non-probability Sampling]]"
   - "[[Case Study]]"
-related_instruments: []
+related_instruments:
+  - "[[Research Managers Knowledge Management Competences Survey]]"
 related_persons:
   - "[[Celia Whitchurch]]"
 related_facts:
@@ -96,14 +98,14 @@ sources:
 part_of:
 status: draft
 created: 2026-12-02
-updated: 2026-12-03
+updated: 2026-12-04
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Hofinghoff_Oliveira_2026_JRMA"
 argument_key: "Argument_Hofinghoff_Oliveira_2026_JRMA"
 argument_display_title: "Knowledge management competences for research managers in European higher education: A mixed-methods study and alignment with RM Comp"
 argument_kind: "journal-article"
-argument_related_count: 65
+argument_related_count: 67
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -145,7 +147,7 @@ issuing_organization: ""
 > | **[[European Research Area\|欧洲研究区]]政策与胜任力标准治理** | 结合[[European Research Area\|欧洲研究区]]（European Research Area, ERA）一体化进程（Groeninx van Zoelen, 2023, p. 80）、2022–2024 年及 2025–2027 年 ERA 政策议程（Council of the European Union, 2020, p. 20; 2025, p. 21）、高校战略议程与框架计划扩张（European Commission, 2021, pp. 1–2; 2022, p. 1; Kerridge et al., 2023a, p. 1; Kerridge et al., 2023b, p. 802; Ritchie et al., 2023, p. 177; Labuschagne, 2024, p. 1）以及 RM Comp（European Commission, 2025; O'Regan & Zsár, 2024, pp. 3–8, 20–21, 25ff），揭示能力标准如何塑造职业承认与培训走向。 |
 
 > [!warrant]- 理论如何连接现实困境与研究设计
-> 在学术资本主义、新公共管理绩效问责与大学[[Third Mission|第三使命]]推进下，高校科研日益以临时性、跨学科、外部资助的项目组织运转，即所谓科研项目化（Schützenmeister, 2010, pp. 10–11; Besio, 2012, pp. 257–258）。项目制虽然增强了组织响应与协作弹性，却使科学知识与程序经验分散于孤立的短期团队与院系壁垒之间，周期结束或人员流动极易引发学习断层与知识流失（Kasvi et al., 2003, pp. 571–572; Sokhanvar et al., 2014, p. 1826; Kezar, 2005; Prelipcean & Bejinaru, 2016, pp. 469ff）。依据知识管理与学习型组织理论，大学必须依托跨项目机制维系在易变、不确定、复杂且模糊（Volatile, Uncertain, Complex, and Ambiguous, [[VUCA]]）环境下的组织记忆（Kidwell et al., 2000, pp. 31–33; Gourova et al., 2013; Galgotia & Lakshmi, 2022, p. 1）；但以往高教知识管理研究多聚焦专任教师、教学技术或图书馆员，较少关注科研支持群体（Quarchioni et al., 2020, pp. 304–305; Baptista Nunes et al., 2017, p. 6; Asiedu et al., 2022, p. 13; Hoq & Akter, 2012, pp. 92ff）。引入第三空间与边界跨越视角可见，科研管理者虽在成果转化与[[Knowledge Mobilisation|知识动员]]等领域已承担核心衔接职能（Santos & Poli, 2025, pp. 2–4; Zsár et al., 2024, pp. 23–24; Zsár et al., 2025），其日常工作在理论与框架层面仍未被纳入知识管理体系予以界定。将成熟的知识管理胜任力模型转化为高校科研管理工作清单，既可实证检验从业者对各类知识协调能力的优先排序，也能系统审视 RM Comp 是否赋予这套劳动以应有的概念可见度。
+> 在学术资本主义、新公共管理绩效问责与大学[[Third Mission|第三使命]]推进下，高校科研日益以临时性、跨学科、外部资助的项目组织运转，即所谓[[Projectification of Research|科研项目化]]（Schützenmeister, 2010, pp. 10–11; Besio, 2012, pp. 257–258）。项目制虽然增强了组织响应与协作弹性，却使科学知识与程序经验分散于孤立的短期团队与院系壁垒之间，周期结束或人员流动极易引发学习断层与知识流失（Kasvi et al., 2003, pp. 571–572; Sokhanvar et al., 2014, p. 1826; Kezar, 2005; Prelipcean & Bejinaru, 2016, pp. 469ff）。依据知识管理与学习型组织理论，大学必须依托跨项目机制维系在易变、不确定、复杂且模糊（Volatile, Uncertain, Complex, and Ambiguous, [[VUCA]]）环境下的组织记忆（Kidwell et al., 2000, pp. 31–33; Gourova et al., 2013; Galgotia & Lakshmi, 2022, p. 1）；但以往高教知识管理研究多聚焦专任教师、教学技术或图书馆员，较少关注科研支持群体（Quarchioni et al., 2020, pp. 304–305; Baptista Nunes et al., 2017, p. 6; Asiedu et al., 2022, p. 13; Hoq & Akter, 2012, pp. 92ff）。引入第三空间与边界跨越视角可见，科研管理者虽在成果转化与[[Knowledge Mobilisation|知识动员]]等领域已承担核心衔接职能（Santos & Poli, 2025, pp. 2–4; Zsár et al., 2024, pp. 23–24; Zsár et al., 2025），其日常工作在理论与框架层面仍未被纳入知识管理体系予以界定。将成熟的知识管理胜任力模型转化为高校科研管理工作清单，既可实证检验从业者对各类知识协调能力的优先排序，也能系统审视 RM Comp 是否赋予这套劳动以应有的概念可见度。
 
 ### 核心变量与操作化编码表
 
@@ -165,7 +167,7 @@ issuing_organization: ""
 > |---|---|
 > | **探索性序列混合方法设计**<br>[[Exploratory Sequential Design]] | 遵循 Creswell and Plano Clark (2017, pp. 10–14, 65–68) 与德语经验研究方法规程（Ebster & Stalzer, 2017, p. 152; Berger-Grabner, 2022, p. 126）依次推进三阶段整合：第一阶段定性分析三套知识管理胜任力框架，形成三大簇操作化矩阵并与 RM Comp 初对；第二阶段据此施测标准化[[Internet-based Survey\|网络调查]]并检验 H01–H03 及[[Hypothesis\|研究假设]]四（H04）；第三阶段综合定性与定量发现，将其映射至 RM Comp 定位表征缺口（H05）。 |
 > | **两阶段质性内容分析**<br>[[Qualitative Content Analysis]] | 第一阶段有目的选取三套在年代、地域与方法基础方面相互补充的知识管理胜任力框架（TFPL, 1999; Saito, 2007, pp. 55–56; Mittelmann et al., 2024），归纳得出三大胜任力簇及高校活动指标；第三阶段依据 Mayring (2022) [[Qualitative Content Analysis\|质性内容分析]]规程，将 20 项高分胜任力系统归入显性、隐性与缺失三类表征。 |
-> | **网络问卷设计与前测预试**<br>[[Internet-based Survey]] & [[Questionnaire]] | 采用标准化计算机辅助网络调查（Computer Assisted Web Interviewing, CAWI），部署于 SoSci Survey 平台（Leiner, 2025）；正式施测前邀请目标群体成员进行[[Pre-test and Post-test\|前测]]预试（Braunecker, 2023, pp. 137–138），改进题干清晰度与作答时长，并嵌入开放式填空题收集情境补充证据。 |
+> | **网络问卷设计与前测预试**<br>[[Internet-based Survey]] & [[Questionnaire]] | 自主研制[[Research Managers Knowledge Management Competences Survey\|高校科研管理者知识管理胜任力调查问卷]]。采用标准化计算机辅助网络调查（Computer Assisted Web Interviewing, CAWI），部署于 SoSci Survey 平台（Leiner, 2025）；正式施测前邀请目标群体成员进行[[Pre-test and Post-test\|前测]]预试（Braunecker, 2023, pp. 137–138），改进题干清晰度与作答时长，并嵌入开放式填空题收集情境补充证据。 |
 > | **跨国非概率抽样与伦理控制**<br>[[Purposeful Sampling]] & [[Snowball Sampling]] | 针对国际分布分散、角色命名混杂且无统一名录的科研管理群体，结合目的抽样与滚雪球抽样（Stratton, 2024, p. 121），于 2025 年 9 月 29 日至 11 月 2 日通过欧洲科研管理者与行政人员协会（European Association of Research Managers and Administrators, EARMA）、各国科研管理协会、专业邮件组、领英（LinkedIn）及个人职业网络发放问卷，持续五周；数据存入奥地利多瑙大学克雷姆斯安全云，依[[EU\|欧盟]]通用数据保护条例（General Data Protection Regulation, GDPR）不收集个人身份信息及网络协议地址，参与者均签署[[Informed Consent\|知情同意]]（因全程匿名不含个人数据而豁免正式伦理审查）。 |
 > | **非参数统计检验与开放科学存档**<br>Non-parametric Statistics | 运用社会科学统计软件包（Statistical Package for the Social Sciences, SPSS；IBM SPSS Statistics 31 版本）处理清洗数据。因数据未通过正态分布检验且包含序数尺度变量（Braunecker, 2023, pp. 164ff），全部采用非参数检验：以 Kruskal–Wallis 检验与 Mann–Whitney U 检验评估资历、位置、角色及规模组间差异（H01–H03），以 Friedman 检验与 Wilcoxon 符号秩检验比较三大胜任力簇差异（H04），并以克隆巴赫系数（Cronbach's α）检验聚合指数[[Internal Consistency\|内部一致性]]（Ebster & Stalzer, 2017, p. 170）。问卷、匿名数据集、编码本、操作化矩阵与映射附表公开存档于奥地利多瑙大学克雷姆斯机构知识库（DOI: `10.48341/5z71-v589`），配套硕士学位研究文本亦可公开检索（DOI: `10.48341/hfmv-f822`）。 |
 

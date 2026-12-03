@@ -4,16 +4,16 @@ aliases:
   - 赫伯特·阿尔特里希特
   - 阿尔特里希特
   - H. Altrichter
-summary: "奥地利教育学家、林茨大学荣休讲席教授，德语区教育治理研究与教师行动研究领域的先驱奠基人"
+summary: "奥地利教育学家、林茨大学荣休讲席教授，德语区教育治理研究与教师行动研究领域的早期开拓者与代表学者"
 type: person
 cssclasses:
   - person-page
 nationality: austria
 person_region: "austria"
-person_related_count: 19
-person_related_level: 1
-person_related_stars: "⭐"
-person_related_color: "#dbeafe"
+person_related_count: 20
+person_related_level: 2
+person_related_stars: "⭐⭐"
+person_related_color: "#e0e7ff"
 born: "1954"
 died: ""
 lifespan: "1954–至今"
@@ -48,6 +48,7 @@ related_facts:
   - "[[Schulqualität Allgemeinbildung]]"
 related_arguments:
   - "[[Argument_Altrichter_2019_ZfB]]"
+  - "[[Argument_Meyer_2014_InterpretingData]]"
 confidence: high
 status: draft
 created: 2026-09-18
@@ -57,7 +58,7 @@ updated: 2026-12-04
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 奥地利教育学家，约翰·开普勒林茨大学（Johannes Kepler Universität Linz, JKU）教育学与教育心理学荣休讲席教授，德语区教育治理（[[Educational Governance Framework\|Bildungsgovernance]]）学派奠基人。
+> - **身份位置** 奥地利教育学家，约翰·开普勒林茨大学（Johannes Kepler Universität Linz, JKU）教育学与教育心理学荣休讲席教授，德语区教育治理（[[Educational Governance Framework\|Bildungsgovernance]]）学派早期开创者。
 > - **核心角色** 推动德语区教育政策研究从传统科层行政法学向多层级治理分析转型，并将[[Action Research\|行动研究]]（Action Research）[[Paradigm\|范式]]系统引入教师教育与校本质量改进。
 > - **代表贡献**
 >   1. 奠定德语区[[Educational Governance Framework\|教育治理分析框架]]，主编权威巨著《学校系统新治理手册》（*Handbuch Neue Steuerung im Schulsystem*）；
@@ -65,7 +66,7 @@ updated: 2026-12-04
 >   3. 揭示[[Evidence-Based School Development\|循证学校发展]]背景下[[School Leadership\|学校领导]]者向教育企业管理者转型的微观因果机制。
 
 > [!citation-card] 教育治理研究的元范式确立
-> 教育治理视角不从全能中央调控主体出发，而是着眼于多层级系统中多元行动者的互动协商与行动协调……它为考察[[School Autonomy\|学校自主权]]与产出监控之间的结构张力提供了核心理论工具。[[Argument_Altrichter_2019_ZfB\|(Altrichter et al., 2019, p. 18)]]
+> 教育治理视角搁置单一全能中央调控主体的预设，聚焦于多层级系统中多元行动者的互动协商与行动协调……它为考察[[School Autonomy\|学校自主权]]与产出监控之间的结构张力提供了核心理论工具。[[Argument_Altrichter_2019_ZfB\|(Altrichter et al., 2019, p. 18)]]
 >
 > *Unter Governance wird hier das Zustandekommen und die Koordination von Handlungen und Entscheidungen in Mehrebenensystemen verstanden. In der Governance-Perspektive wird nicht von einem allmächtigen zentralen Steuerungsakteur ausgegangen...*
 

@@ -6,7 +6,7 @@ aliases:
   - 沙维尔森
   - Shavelson, R. J.
   - Richard Shavelson
-summary: "美国当代著名教育心理学家与心理测量学家，斯坦福大学教育学院名誉教授、前院长，AERA 前主席，概化理论奠基人之一，提出沙维尔森自我概念多层级模型，开创高等教育批判性思维评估并系统阐释教育知识中介理论。"
+summary: "美国当代著名教育心理学家与心理测量学家，斯坦福大学教育学院名誉教授、前院长，AERA 前主席，概化理论共同创立者之一，提出沙维尔森自我概念多层级模型，开创高等教育批判性思维评估并系统阐释教育知识中介理论。"
 type: person
 cssclasses:
   - person-page
@@ -80,7 +80,7 @@ updated: 2026-12-04
 
 > [!person-profile] 人物档案
 > - **身份位置** 美国当代著名教育心理学家、心理测量学家与统计学家，斯坦福大学教育学院名誉院长兼名誉讲席教授（I. James Quillen Dean Emeritus and Margaret Jacks Professor of Education Emeritus），美国教育研究协会（[[American Educational Research Association]], AERA）前主席（2007–2008）。
-> - **核心角色** 现代心理与教育测量理论、复杂能力[[Authentic Assessment\|表现性评价]]以及教育科学[[Knowledge Mediation\|知识中介]]理论的跨领域奠基者；在测量学界与李·克隆巴赫（Lee Cronbach）等人共同开创概化理论（[[External Validity\|generalizability]] Theory），在教育政策与实践领域系统论述学术研究与教学行动之间的异质逻辑及知识中介机制。
+> - **核心角色** 现代心理与教育测量理论、复杂能力[[Authentic Assessment\|表现性评价]]以及教育科学[[Knowledge Mediation\|知识中介]]理论的跨领域重要开拓者；在测量学界与李·克隆巴赫（Lee Cronbach）等人共同开创概化理论（[[External Validity\|generalizability]] Theory），在教育政策与实践领域系统论述学术研究与教学行动之间的异质逻辑及知识中介机制。
 > - **代表贡献** 提出经典的沙维尔森自我概念多层级模型（Shavelson et al., 1976）；奠定概化理论的测量误差方差分解框架（Shavelson & Webb, 1991）；主导研发大学学习评估测验（[[Collegiate Learning Assessment]], CLA）；在《教师教育杂志》与国际讲席中系统建构教育中介理论（Shavelson, 2020）。
 
 ---
@@ -123,7 +123,7 @@ updated: 2026-12-04
 > - **理论路径** 沙维尔森自我概念层级模型被广泛引用于发展心理学、教育心理学与[[Student Motivation|学业动机]]研究；其关于教育研究理论逻辑与实践逻辑差异的论断，成为国际[[Knowledge Transfer\|知识转移]]与教育中介理论的基石。
 > - **方法路径** 与李·克隆巴赫共同奠定的概化理论（G-Theory），成为心理测量学中超越[[Classical Test Theory\|经典测验理论]]（CTT）处理复杂评定者[[Reliability\|信度]]、题本[[Sampling Error\|抽样误差]]的标准分析工具；推动了[[Authentic Assessment\|表现性评价]]与情境测验的严格计量规范。
 > - **政策路径** 主持编撰美国[[National Research Council|国家研究委员会]]（NRC）《教育中的科学研究》（2002），直接为美国 2001 年《不让一个孩子掉队法》（[[No Child Left Behind Act 2001\|NCLB]]）与联邦[[Institute of Education Sciences\|教育科学研究院]]（IES）的因果[[Evidence Standards\|证据标准]]提供了权威界定。
-> - **跨国与跨领域传播** 长期与欧洲顶尖学者协同，直接启发并指导了德国慕尼黑工业大学团队创建教学研究清算中心（[[Clearing House Unterricht\|CHU]]），使[[Knowledge Mediation\|知识中介]]理论在欧陆[[Normal School\|师范教育]]体系中实现本土化制度沉淀。
+> - **跨国与跨领域传播** 长期与欧洲顶尖学者协同，直接启发并指导了德国慕尼黑工业大学团队创建教学研究清算中心（[[Clearing House Unterricht\|CHU]]），使[[Knowledge Mediation\|知识中介]]理论在欧陆[[Normal School\|师范教育]]体系中实现本土化制度运行。
 
 ---
 
