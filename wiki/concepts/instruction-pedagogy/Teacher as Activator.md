@@ -10,7 +10,7 @@ aliases:
 summary: "约翰·哈蒂在《可见的学习》中提出的有效教师行为构念，特指主动主导教学进程、设定高挑战目标、高频提供形成性反馈并透视学生认知进程的教师行为模式；与被动退隐的促进型教师相对立，其实证干预平均效应量达 d=0.60。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 45
+related_count: 46
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -62,6 +62,7 @@ related_persons:
   - "[[John Hattie]]"
   - "[[Ewald Terhart]]"
   - "[[Steven Pinker]]"
+  - "[[Hans Anand Pant]]"
 related_arguments:
   - "[[Argument_Terhart_2014_HolyGrail]]"
   - "[[Argument_Hattie_2005_ACER]]"
@@ -84,15 +85,15 @@ updated: 2026-12-04
 > - **用途** 帮助研究者透视[[Direct Instruction|直接教学]]与探究教学的实证成效差异，纠正[[Constructivist Paradigm|建构主义]]对教师主导角色的边缘化偏向。
 > - **边界** 聚焦微观课堂教学行为的效能差异，不代表传统威权式单向灌输，亦不否定学生自主建构认知的必要性。
 
-> [!citation-card] 特哈特论激活者与促进者教师角色的效应量分野
-> 哈蒂区分了教师作为激活者与作为促进者的两种截然不同的行为取向。德译本将其转译为挑战者（Herausforderer），旨在凸显主动发起认知冲突并提供支架的专业能动性。实证数据表明，排名前列的高效教学策略几乎全部属于激活者范畴。[[Argument_Terhart_2014_HolyGrail|(Terhart, 2014, pp. 18–19)]]
+> [!citation-card] [[Ewald Terhart|特哈特]]论挑战者与协助者教师角色的效能分野
+> [[Ewald Terhart|特哈特]]将[[John Hattie|哈蒂]]模型中的“激活者”（teacher as activator）与“促进者”（teacher as facilitator）对译为“挑战者”（Herausforderer）与“协助者”（Erleichterer），区别于德译本的“导演”与“主持人”；实证对照表明，将清晰要求、直接讲授与持续学习监控及结果反馈结合的主导型教学（平均 $d=0.60$），其成效远高于依赖归纳式问题解决并放任自主探索的协助型教学（平均 $d=0.17$）。[[Argument_Terhart_2014_HolyGrail|(Terhart, 2014, p. 19)]]
 >
-> *“Hattie models the role of the teacher as an activator rather than a facilitator. The activator role shows substantially higher effect sizes across multiple meta-analyses than the passive facilitator approach.”*
+> *Er stellt die Lehrperson als Herausforderer (teacher as activator) der Lehrperson als Erleichterer (teacher as facilitator) gegenüber [...] Die Ergebnisse zeigen, dass aktiver, gelenkter Unterricht, der die Lernenden in ein recht enges Korsett von klaren Anforderungen, direktivem Unterricht und ständiger Lernkontrolle bzw. Ergebnisrückmeldung einspannt, effektiver ist als ungeleiteter, erleichternder Unterricht, der auf induktive Problemlösungsprozesse setzt und eigenständige Lösungswege etc. zulässt.*
 
 > [!boundary]- 概念边界
-> - 不等于 专断威权灌输（Authoritarian Transmission） — 专断灌输以教师单向输出和机械服从为特征，激活型教师则强调基于学生已有认知起点提供高频双向反馈，教师始终将学生的学习进程置于注视中心（[[Argument_Terhart_2014_HolyGrail|Terhart, 2014, p. 23]]）。
-> - 不等于 旁观型学习陪伴者（Passive Facilitator） — 促进型或陪伴型角色主张教师退居幕后、仅提供开放式环境让学生自主摸索，其实证成效平均仅为 $d=0.17$；激活型教师则强调教师的主动介入与认知干预。
-> - 不等于 单一教学方法（Single Teaching Method） — 激活型教师属于整合多类高影响教学策略的角色模型，涵盖[[Reciprocal Teaching|交互式教学]]、[[Mastery Learning|掌握学习]]、显性指导与[[Metacognition|元认知]]策略训练等多元方法族群。
+> - **不等于专断威权灌输（Authoritarian Transmission）** 专断灌输以教师单向输出和机械服从为特征，激活型教师则基于学生已有认知起点提供高频双向反馈，始终将学生的学习进程置于注视中心（[[Argument_Terhart_2014_HolyGrail|Terhart, 2014, p. 23]]）。
+> - **不等于旁观型学习陪伴者（Passive Facilitator）** 促进型或陪伴型角色主张教师退居幕后、仅提供开放式环境让学生自主摸索，其实证成效平均仅为 $d=0.17$；激活型教师则强调教师的主动介入与认知干预。
+> - **不等于单一教学方法（Single Teaching Method）** 激活型教师属于整合多类高影响教学策略的角色模型，涵盖[[Reciprocal Teaching|交互式教学]]、[[Mastery Learning|掌握学习]]、显性指导与[[Metacognition|元认知]]策略训练等多元方法族群。
 
 ---
 
@@ -187,6 +188,8 @@ updated: 2026-12-04
 > | [[Visible Learning]] | 概念 | 激活型教师角色模型赖以提出的理论母体与实证综合体系。 |
 > | [[Direct Instruction]] | 概念 | 激活型教师在课堂实践中最具代表性的教学实施形态。 |
 > | [[Feedback]] | 概念 | 激活型教师用以驱动师生双向透视的核心交互机制。 |
+> | [[Inductive Teaching]] | 概念 | 促进者对照组内因遗漏 Klauer and Phye (2008)（$d=0.59$）而出现数值矛盾（$d=0.06$ 对 $0.33$）的关键对照因子（[[Argument_Pant_2014_VisibleEvidence\|Pant, 2014]]）。 |
+> | [[Euphemism Treadmill]] | 概念 | 解释德译本改用“导演/主持人”替代评价色彩较重的“挑战者/减轻者”之语言学机制（[[Argument_Beywl_Zierer_2014_TranslationAndRevision\|Beywl & Zierer, 2014]]）。 |
 > | [[Cooperative Learning]] | 概念 | 需依托激活型教师搭建工作结构与紧凑时间限制方能发挥成效的合作教学结构（[[Argument_Kremers_2014_CooperativeLearning\|Kremers, 2014, p. 87]]）。 |
 > | [[Lecturing]] | 概念 | 激活型教师通过嵌入合作微策略实现启发式改造的课堂讲授形态。 |
 > | [[Think-Pair-Share]] | 概念 | 嵌入讲授课堂以激活学生即时思考与配对交流的合作微策略。 |
@@ -195,6 +198,7 @@ updated: 2026-12-04
 > | [[Process-Product Paradigm]] | 理论 | 支撑激活型教师有效性测量的实证研究方法论范式。 |
 > | [[John Hattie]] | 人物 | 概念提出者，首倡可见学习与激活者教师模型。 |
 > | [[Ewald Terhart]] | 人物 | 德语普通教学论学者，对激活者模型开展系统文献审计与概念史辨析。 |
+> | [[Hans Anand Pant]] | 人物 | 揭示直接教学按研究数加权重算跌出阈值及归纳教学数值矛盾，动摇激活者统计基石的德国实证学者。 |
 
 ---
 

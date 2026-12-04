@@ -9,7 +9,7 @@ aliases:
 summary: "John Hattie 在《可见学习》中用于直观展示效应量区间的半圆形仪表盘图表，直接移植自其此前主导开发的 asTTle 行政全网监控软件，被批判为将工业泰勒制控制逻辑与全景监视物化为教学图腾的伪科学视觉修辞。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 48
+related_count: 49
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -34,10 +34,10 @@ related_concepts:
   - "[[Performativity]]"
   - "[[Mimesis]]"
   - "[[Learning Intentions]]"
-  - "[[Effective Factor Bundle]]"
-  - "[[PICO Framework]]"
-  - "[[Metascience]]"
   - "[[Direct Instruction]]"
+  - "[[PICO Framework]]"
+  - "[[Effective Factor Bundle]]"
+  - "[[Metascience]]"
   - "[[Evidence-Based Education]]"
   - "[[Cargo Cult Science]]"
   - "[[Causality]]"
@@ -74,6 +74,7 @@ related_arguments:
   - "[[Argument_Reiss_Bernhard_2014_MathematicsEducation]]"
   - "[[Argument_Nielsen_2021_NordPsych]]"
   - "[[Argument_Kalmendal_2025_PsyArXiv]]"
+  - "[[Argument_Beywl_Zierer_2014_TranslationAndRevision]]"
 confidence: high
 status: active
 created: "2026-10-16"
