@@ -11,10 +11,10 @@ aliases:
 summary: "在多元教育情境中对前人干预方案或实证发现进行独立重复检验的方法学机制，旨在克服小样本偏倚、开发者利益冲突与自编测验虚夸，确立研究成果的外部概化效度与实践可靠性"
 type: concept
 domain: "research-methodology"
-related_count: 27
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 30
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - replication
   - research-methodology
@@ -25,6 +25,7 @@ tags:
 related_concepts:
   - "[[External Validity]]"
   - "[[Evaluator Independence]]"
+  - "[[Teacher Expectations]]"
   - "[[Preregistration]]"
   - "[[Variable]]"
   - "[[Chain of Evidence]]"
@@ -52,10 +53,12 @@ related_persons:
   - "[[Mark Ginsburg]]"
 related_facts:
   - "[[Institute of Education Sciences]]"
+  - "[[National Institute of Education]]"
 related_arguments:
   - "[[Argument_Slavin_2019_EducPsychol]]"
   - "[[Argument_Ginsberg_2024_EducPolicy]]"
   - "[[Argument_Kalmendal_2025_PsyArXiv]]"
+  - "[[Argument_Berliner_2002_ER]]"
 confidence: high
 status: active
 created: '2026-09-17'
@@ -75,12 +78,12 @@ updated: 2026-12-05
 > [!citation-card] 概化力的本质是跨情境成功复现
 > 解决[[External Validity\|外部效度]]概化问题的唯一科学途径是在广泛多元的情境中成功复现。美国国家[[Institute of Education Sciences\|教育科学研究院]]（IES）设立了专门的资助流，支持在更广泛的学校与学区中对成功方案开展复现研究。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, p. 27)]]
 >
-> *The solution to generalization is successful replication in a wide variety of settings. A recent initiative announced by the Institute of Education Sciences proposed the creation of a new funding stream to support studies of replications of successful programs.*
+> *The solution to generalization is successful replication in a wide variety of settings. A recent initiative announced by the [[National Institute of Education|Institute of Education]] Sciences proposed the creation of a new funding stream to support studies of replications of successful programs.*
 
 ---
 
 > [!feature] 破解教育复现危机的四大方法学支柱
-> - **[[Evaluator Independence\|第三方独立评估]]（Evaluator Independence）** 彻底切断方案开发者与评估团队之间的利益关联，由无商业利益冲突的独立研究者[[Implementation and Process Evaluation\|实施评估]]，消除实验者期望效应与挑选性报告。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, p. 27)]]
+> - **[[Evaluator Independence\|第三方独立评估]]（Evaluator Independence）** 彻底切断方案开发者与评估团队之间的利益关联，由无商业利益冲突的独立研究者[[Implementation and Process Evaluation\|实施评估]]，消除实验者[[Teacher Expectations|期望效应]]与挑选性报告。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, p. 27)]]
 > - **大样本多中心聚类设计（Multi-Site [[Cluster Randomized Trials\|Cluster RCT]]）** 纳入 40–50 所跨区域学校进行整群[[Random Assignment\|随机分配]]，并在学校层级采用[[Hierarchical Linear Model\|多层线性模型]]（HLM）分析，平滑个别学校的背景异常。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, pp. 26–27)]]
 > - **强制采用独立标准化测验（Independent Standardized Tests）** 严格排除开发者自编的过度对齐测验，统一采用国家或全州统考测验，杜绝人为虚夸[[Effect Size\|效应量]]。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, pp. 24–25, 27)]]
 > - **研究设计与分析计划[[Preregistration\|预注册]]（Preregistration）** 在干预实施前公开假设与统计模型，防止事后数据挖掘（p-hacking）与假阳性结果发布。
@@ -142,7 +145,7 @@ updated: 2026-12-05
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Berliner_2002_ER\|Berliner (2002)]] — 援引“跟进”研究（House et al., 1978）及多项学校改革运动，指出地方情境力量导致项目内方差大于项目间方差，制约教育干预跨地点复现。
+> - [[Argument_Berliner_2002_ER|Berliner (2002)]] — 援引“跟进”研究（House et al., 1978）及多项学校改革运动，指出地方情境力量导致项目内方差大于项目间方差，制约教育干预跨地点复现。
 > - [[Argument_Slavin_2019_EducPsychol\|Slavin (2019)]] — 论述大样本独立复现研究（Multi-Site [[Cluster Randomized Trials|Cluster RCT]]）结合第三方评估与标准化测验，是破除教育干预[[External Validity|外部效度]]局限与开发者偏倚的唯一科学路径。
 > - [[Argument_Ginsberg_2024_EducPolicy\|Ginsberg et al. (2024)]] — 穿透式审计大型城市学区教育采办流水，指出单纯直接复现无法解决实践情境衰减，倡导开展系统改变受试群体与学段参数的“改良型复现”。
 > - [[Argument_Kalmendal_2025_PsyArXiv\|Kalmendal et al. (2025)]] — 将复现规程创新性应用于宏观[[Meta-meta-analysis|二阶元分析]]数据库的数据提取检验，实证揭示《[[Visible Learning|可见的学习]]》仅 0.66% 的灾难性复现率，确立了二阶[[Metascience|元科学]]复现审计[[Paradigm|范式]]。

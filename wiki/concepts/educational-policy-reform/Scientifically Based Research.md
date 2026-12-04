@@ -9,7 +9,7 @@ aliases:
 summary: "由 2001 年美国《不让一个孩子掉队法》（NCLB）与 2002 年《教育科学改革法》（ESRA）确立的联邦法定证据准入标准，强调运用严谨、系统与客观的实证程序（优先青睐实验与准实验设计）获取教育有效知识，后因缺乏操作化分级及对原则与评估的混淆，在 2015 年 ESSA 中被四级循证标准替代"
 type: concept
 domain: "educational-policy-reform"
-related_count: 61
+related_count: 64
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -61,6 +61,7 @@ related_persons:
   - "[[Keith Morrison]]"
   - "[[G. Reid Lyon]]"
   - "[[Richard J. Shavelson]]"
+  - "[[David Berliner]]"
 related_facts:
   - "[[Reading Excellence Act]]"
   - "[[No Child Left Behind Act 2001]]"
@@ -70,6 +71,7 @@ related_facts:
   - "[[Success for All]]"
   - "[[Higher Education Act of 1965]]"
   - "[[Institute of Education Sciences]]"
+  - "[[Recommendation-Based Graduate Admission System]]"
   - "[[Title I of the Elementary and Secondary Education Act]]"
   - "[[Education Innovation and Research]]"
   - "[[National Institute of Child Health and Human Development]]"
@@ -87,6 +89,7 @@ related_arguments:
   - "[[Argument_Serpell_2020_EducPsychol]]"
   - "[[Argument_Revai_2022_ChangingLandscape]]"
   - "[[Argument_Burns_Schuller_2022_BrokerageAgencies]]"
+  - "[[Argument_Berliner_2002_ER]]"
 confidence: high
 status: draft
 created: 2026-09-18
@@ -133,7 +136,7 @@ updated: 2026-12-05
 
 > [!feature] 核心要素
 > - **法定立法源流与术语演变（Statutory Lineage & Term Evolution）** 该标准的成文法表述源自 1998 年《[[Reading Excellence Act|卓越阅读法案]]》在国会参众两院的立法博弈：众议院初版曾试图推行更为狭隘的“可靠且可复制的研究”（Reliable, replicable research），后在参议院经专业组织游说与多方妥协，正式确立为“科学本位阅读研究”（Scientifically based reading research, SBRR），并为后续 [[No Child Left Behind Act 2001|NCLB]] 的通盘移植提供了标准法律文本模板。[[Argument_Edmondson_2005_EPAA|(Edmondson, 2005, pp. 4–5)]]
-> - **程序系统性与客观性（Rigorous & Objective Procedures）** 要求研究采用严密的经验证据收集与量化分析技术，确保研究结论具备可重复性与跨情境统计效度。[[Argument_Slavin_2002_ER\|(Slavin, 2002, p. 16)]]
+> - **程序系统性与客观性（Rigorous & Objective Procedures）** 要求研究采用严密的经验证据收集与量化分析技术，确[[Recommendation-Based Graduate Admission System|保研]]究结论具备可重复性与跨情境统计效度。[[Argument_Slavin_2002_ER\|(Slavin, 2002, p. 16)]]
 > - **实验[[Causality\|因果推断]]偏好（Preference for Experimental Designs）** 在法典中明确确立了因果推断方法学等级，优先资助和采纳采用[[Random Assignment\|随机分配]]实验与[[Pre-test and Post-test\|前测]]对照准实验的方案。[[Argument_Ross_Morrison_2021_ECNUROE\|(Ross & Morrison, 2021, p. 109)]]
 > - **联邦财政资助准入条件（Statutory Funding Leverage）** 将符合 SBR 标准作为学区获取 [[Title I of the Elementary and Secondary Education Act\|Title I]] 补偿教育资助、阅读优先计划（Reading First）等数百亿美元联邦专项拨款的法定义务。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, pp. 22–24)]]
 > - **抽象原理掩护漏洞（Theoretical Principle Shielding）** 因缺乏对具体方案的独立实证审查，厂商与开发者普遍借用流体力学式的基础心理学原理作为包装，导致低效方案轻易通过合规审查。[[Argument_Slavin_2002_ER\|(Slavin, 2002, pp. 18–19)]]

@@ -11466,22 +11466,6 @@
       ],
       "title": ""
     },
-    "Berliner, 2002": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Pant_2014_VisibleEvidence.md",
-        "wiki/arguments/journal-articles/Educational Researcher/Argument_Eisenhart_Towne_2003_ER.md",
-        "wiki/arguments/journal-articles/European Educational Research Journal/Argument_Møller_2017_EERJ.md",
-        "wiki/concepts/educational-policy-reform/What Works Movement.md",
-        "wiki/concepts/instruction-pedagogy/Inclusive Education.md",
-        "wiki/concepts/research-methodology/Critique of Meta-analysis.md",
-        "wiki/methods/quantitative/Moderator Analysis.md",
-        "wiki/methods/quantitative/Randomised Controlled Trials.md",
-        "wiki/persons/us/David Berliner.md"
-      ],
-      "title": "Comment: Educational research: The hardest science of all"
-    },
     "Berliner, 2005": {
       "doi": "",
       "isbn": "",
@@ -27447,7 +27431,9 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/concepts/research-methodology/Decade-by-Findings Interaction.md"
+        "wiki/concepts/research-methodology/Critique of Randomized Controlled Trials.md",
+        "wiki/concepts/research-methodology/Decade-by-Findings Interaction.md",
+        "wiki/concepts/research-methodology/Interaction Effect.md"
       ],
       "title": ""
     },
@@ -48158,6 +48144,14 @@
       ],
       "title": ""
     },
+    "H. A., 2014": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/research-methodology/Interaction Effect.md"
+      ],
+      "title": ""
+    },
     "H. Halsey et al., 1965": {
       "doi": "",
       "isbn": "",
@@ -54719,6 +54713,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Researcher/Argument_Berliner_2002_ER.md",
         "wiki/concepts/research-methodology/Replication in Education Research.md"
       ],
       "title": ""
@@ -56148,6 +56143,14 @@
         "wiki/theories/higher-education/Loosely Coupled Systems.md"
       ],
       "title": "Research on Actors and Groups of Actors at Higher Education Institutions"
+    },
+    "I admire Richard Feynman's, 1999": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Researcher/Argument_Berliner_2002_ER.md"
+      ],
+      "title": ""
     },
     "I. L., 1933": {
       "doi": "",
@@ -92124,6 +92127,14 @@
       ],
       "title": ""
     },
+    "Percy Bridgman, 1947": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Researcher/Argument_Berliner_2002_ER.md"
+      ],
+      "title": ""
+    },
     "Perdew-Burke-Ernzerhof, 1996": {
       "doi": "",
       "isbn": "",
@@ -98275,6 +98286,14 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Matthews(Ed.)_2018_Springer/Argument_Kelly_Licona_2018_EpistemicPractices.md"
+      ],
+      "title": ""
+    },
+    "Richard Feynman, 1999": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Researcher/Argument_Berliner_2002_ER.md"
       ],
       "title": ""
     },
@@ -110565,6 +110584,15 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Educational Change/Argument_Barrenechea_2023_JEC.md"
+      ],
+      "title": ""
+    },
+    "Snow et al., 1995": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Researcher/Argument_Berliner_2002_ER.md",
+        "wiki/concepts/research-methodology/Interaction Effect.md"
       ],
       "title": ""
     },
@@ -133273,6 +133301,14 @@
       ],
       "title": ""
     },
+    "布里奇曼, 1947": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Researcher/Argument_Berliner_2002_ER.md"
+      ],
+      "title": ""
+    },
     "布雷彻等, 2000": {
       "doi": "",
       "isbn": "",
@@ -135024,6 +135060,14 @@
       "isbn": "",
       "seen_in": [
         "wiki/persons/china/Fei Xiaotong.md"
+      ],
+      "title": ""
+    },
+    "费曼, 1999": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Researcher/Argument_Berliner_2002_ER.md"
       ],
       "title": ""
     },

@@ -2630,10 +2630,8 @@
     "Berland & McNeill, 2010": "Berland & McNeill, 2010",
     "Berliner & Biddle (1995)": "Berliner & Biddle, 1995",
     "Berliner & Biddle, 1995": "Berliner & Biddle, 1995",
-    "Berliner (2002)": "Berliner, 2002",
     "Berliner (2005)": "Berliner, 2005",
     "Berliner (2007)": "Berliner, 2007",
-    "Berliner, 2002": "Berliner, 2002",
     "Berliner, 2005": "Berliner, 2005",
     "Berliner, 2007": "Berliner, 2007",
     "Berlinski (2009)": "Berlinski, 2009",
@@ -10989,7 +10987,9 @@
     "Güzeller & Ustünel (2016)": "Güzeller & Ustünel, 2016",
     "Güzeller & Ustünel, 2016": "Güzeller & Ustünel, 2016",
     "H. A. (1983)": "H. A., 1983",
+    "H. A. (2014)": "H. A., 2014",
     "H. A., 1983": "H. A., 1983",
+    "H. A., 2014": "H. A., 2014",
     "H. Halsey et al. (1965)": "H. Halsey et al., 1965",
     "H. Halsey et al., 1965": "H. Halsey et al., 1965",
     "H. M. (1969)": "H. M., 1969",
@@ -12791,6 +12791,8 @@
     "Húsen, 1982": "Húsen, 1982",
     "Hüther & Krücken (2018)": "Hüther & Krücken, 2018",
     "Hüther & Krücken, 2018": "Hüther & Krücken, 2018",
+    "I admire Richard Feynman's (1999)": "I admire Richard Feynman's, 1999",
+    "I admire Richard Feynman's, 1999": "I admire Richard Feynman's, 1999",
     "I. L. (1933)": "I. L., 1933",
     "I. L., 1933": "I. L., 1933",
     "IAPMEI (2023)": "IAPMEI, 2023",
@@ -21023,7 +21025,9 @@
     "Perani & Cirillo (2015)": "Perani & Cirillo, 2015",
     "Perani & Cirillo, 2015": "Perani & Cirillo, 2015",
     "Percy Bridgman (1927)": "Percy Bridgman, 1927",
+    "Percy Bridgman (1947)": "Percy Bridgman, 1947",
     "Percy Bridgman, 1927": "Percy Bridgman, 1927",
+    "Percy Bridgman, 1947": "Percy Bridgman, 1947",
     "Perdew-Burke-Ernzerhof (1996)": "Perdew-Burke-Ernzerhof, 1996",
     "Perdew-Burke-Ernzerhof, 1996": "Perdew-Burke-Ernzerhof, 1996",
     "Perdue (2015)": "Perdue, 2015",
@@ -22430,6 +22434,8 @@
     "Richard Dawkins, 1996": "Richard Dawkins, 1996",
     "Richard Duschl (2008)": "Richard Duschl, 2008",
     "Richard Duschl, 2008": "Richard Duschl, 2008",
+    "Richard Feynman (1999)": "Richard Feynman, 1999",
+    "Richard Feynman, 1999": "Richard Feynman, 1999",
     "Richard Florida & Martin Kenney (1992)": "Richard Florida & Martin Kenney, 1992",
     "Richard Florida & Martin Kenney, 1992": "Richard Florida & Martin Kenney, 1992",
     "Richard Harker (1995)": "Richard Harker, 1995",
@@ -25240,7 +25246,9 @@
     "Snilstveit et al., 2016": "Snilstveit et al., 2016",
     "Snipes et al. (2002)": "Snipes et al., 2002",
     "Snipes et al., 2002": "Snipes et al., 2002",
+    "Snow et al. (1995)": "Snow et al., 1995",
     "Snow et al. (1998)": "Snow et al., 1998",
+    "Snow et al., 1995": "Snow et al., 1995",
     "Snow et al., 1998": "Snow et al., 1998",
     "Snyder & Sheehan (1983)": "Snyder & Sheehan, 1983",
     "Snyder & Sheehan, 1983": "Snyder & Sheehan, 1983",
@@ -30468,6 +30476,8 @@
     "布洛克, 2008": "布洛克, 2008",
     "布迪厄 (1999)": "布迪厄, 1999",
     "布迪厄, 1999": "布迪厄, 1999",
+    "布里奇曼 (1947)": "布里奇曼, 1947",
+    "布里奇曼, 1947": "布里奇曼, 1947",
     "布雷彻等 (2000)": "布雷彻等, 2000",
     "布雷彻等, 2000": "布雷彻等, 2000",
     "布鲁姆 (1987)": "布鲁姆, 1987",
@@ -30903,6 +30913,8 @@
     "贝雷迪, 1964": "贝雷迪, 1964",
     "费孝通 (1988)": "费孝通, 1988",
     "费孝通, 1988": "费孝通, 1988",
+    "费曼 (1999)": "费曼, 1999",
+    "费曼, 1999": "费曼, 1999",
     "资金规模 (2015)": "资金规模, 2015",
     "资金规模, 2015": "资金规模, 2015",
     "赖尔 (1949)": "赖尔, 1949",
@@ -50317,29 +50329,6 @@
         "wiki/facts/us/American Attraction to Japanese Education 1980s.md"
       ],
       "title": ""
-    },
-    "Berliner, 2002": {
-      "aliases": [
-        "Berliner, 2002",
-        "Berliner (2002)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Berliner, 2002"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Pant_2014_VisibleEvidence.md",
-        "wiki/arguments/journal-articles/Educational Researcher/Argument_Eisenhart_Towne_2003_ER.md",
-        "wiki/arguments/journal-articles/European Educational Research Journal/Argument_Møller_2017_EERJ.md",
-        "wiki/concepts/educational-policy-reform/What Works Movement.md",
-        "wiki/concepts/instruction-pedagogy/Inclusive Education.md",
-        "wiki/concepts/research-methodology/Critique of Meta-analysis.md",
-        "wiki/methods/quantitative/Moderator Analysis.md",
-        "wiki/methods/quantitative/Randomised Controlled Trials.md",
-        "wiki/persons/us/David Berliner.md"
-      ],
-      "title": "Comment: Educational research: The hardest science of all"
     },
     "Berliner, 2005": {
       "aliases": [
@@ -77001,7 +76990,9 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/concepts/research-methodology/Decade-by-Findings Interaction.md"
+        "wiki/concepts/research-methodology/Critique of Randomized Controlled Trials.md",
+        "wiki/concepts/research-methodology/Decade-by-Findings Interaction.md",
+        "wiki/concepts/research-methodology/Interaction Effect.md"
       ],
       "title": ""
     },
@@ -111744,6 +111735,21 @@
       ],
       "title": ""
     },
+    "H. A., 2014": {
+      "aliases": [
+        "H. A., 2014",
+        "H. A. (2014)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "H. A., 2014"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/research-methodology/Interaction Effect.md"
+      ],
+      "title": ""
+    },
     "H. Halsey et al., 1965": {
       "aliases": [
         "H. Halsey et al., 1965",
@@ -122775,6 +122781,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Researcher/Argument_Berliner_2002_ER.md",
         "wiki/concepts/research-methodology/Replication in Education Research.md"
       ],
       "title": ""
@@ -125132,6 +125139,21 @@
         "wiki/theories/higher-education/Loosely Coupled Systems.md"
       ],
       "title": "Research on Actors and Groups of Actors at Higher Education Institutions"
+    },
+    "I admire Richard Feynman's, 1999": {
+      "aliases": [
+        "I admire Richard Feynman's, 1999",
+        "I admire Richard Feynman's (1999)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "I admire Richard Feynman's, 1999"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Researcher/Argument_Berliner_2002_ER.md"
+      ],
+      "title": ""
     },
     "I. L., 1933": {
       "aliases": [
@@ -185081,6 +185103,21 @@
       ],
       "title": ""
     },
+    "Percy Bridgman, 1947": {
+      "aliases": [
+        "Percy Bridgman, 1947",
+        "Percy Bridgman (1947)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Percy Bridgman, 1947"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Researcher/Argument_Berliner_2002_ER.md"
+      ],
+      "title": ""
+    },
     "Perdew-Burke-Ernzerhof, 1996": {
       "aliases": [
         "Perdew-Burke-Ernzerhof, 1996",
@@ -195451,6 +195488,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Matthews(Ed.)_2018_Springer/Argument_Kelly_Licona_2018_EpistemicPractices.md"
+      ],
+      "title": ""
+    },
+    "Richard Feynman, 1999": {
+      "aliases": [
+        "Richard Feynman, 1999",
+        "Richard Feynman (1999)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Richard Feynman, 1999"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Researcher/Argument_Berliner_2002_ER.md"
       ],
       "title": ""
     },
@@ -216033,6 +216085,22 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Educational Change/Argument_Barrenechea_2023_JEC.md"
+      ],
+      "title": ""
+    },
+    "Snow et al., 1995": {
+      "aliases": [
+        "Snow et al., 1995",
+        "Snow et al. (1995)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Snow et al., 1995"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Researcher/Argument_Berliner_2002_ER.md",
+        "wiki/concepts/research-methodology/Interaction Effect.md"
       ],
       "title": ""
     },
@@ -253741,6 +253809,21 @@
       ],
       "title": ""
     },
+    "布里奇曼, 1947": {
+      "aliases": [
+        "布里奇曼, 1947",
+        "布里奇曼 (1947)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "布里奇曼, 1947"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Researcher/Argument_Berliner_2002_ER.md"
+      ],
+      "title": ""
+    },
     "布雷彻等, 2000": {
       "aliases": [
         "布雷彻等, 2000",
@@ -256997,6 +257080,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/persons/china/Fei Xiaotong.md"
+      ],
+      "title": ""
+    },
+    "费曼, 1999": {
+      "aliases": [
+        "费曼, 1999",
+        "费曼 (1999)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "费曼, 1999"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Researcher/Argument_Berliner_2002_ER.md"
       ],
       "title": ""
     },
