@@ -180,7 +180,7 @@ issuing_organization: ""
 > - **开放作答反映的一线诉求** 受访者在问卷开放补充栏位中集中补充了五类具体实务议题：促进科研成果社会价值转化、适配新兴数字与 AI 工具、将团队在项目实践中积累的经验[[Knowledge Integration|知识整合]]进机构长期学习流程、疏通跨单元行政协作堵点，以及在复杂网络中担任知识经纪人的具体挑战。
 > - **公开统计呈现边界** 公开报告中完整列出了三大胜任力簇均值、29 项实践活动[[Descriptive Analysis|描述统计]]明细与 20 项高分胜任力对齐编码表；至于各簇聚合指数的 Cronbach's α 精确系数及 Kruskal–Wallis、Mann–Whitney U、Friedman 与 Wilcoxon 检验的具体统计量与精确 $p$ 值，统一归档于克雷姆斯机构知识库开源数据集与配套学位[[Document|文献]]之中，公开正文主要呈报显著性判定结果与四级经验组中位数。
 
-> [!logic-map] 图 1 复刻：探索性序列混合方法研究设计总览
+> [!logic-map] 探索性序列混合方法研究设计流程
 > ```mermaid
 > flowchart LR
 >     P1["第一阶段：质性框架分析<br>内容分析 3 套 KM 胜任力框架<br>归纳 3 大能力簇 · 编制问卷条目"] --> P2["第二阶段：量化问卷调查<br>欧洲高校网调（N = 119）<br>评估重要度 · 检验 H01–H04"] --> P3["第三阶段：整合与 RM Comp 映射<br>整合定性与定量发现<br>对照 RM Comp 判别缺口 · 检验 H05"]
@@ -189,7 +189,7 @@ issuing_organization: ""
 >     P3 -.-> RQ23["回答 RQ2 与 RQ3"]
 > ```
 >
-> *图注：探索性序列混合方法研究设计三阶段流程与研究问题对应关系（复刻自 Figure 1: Overview of the Exploratory Sequential Mixed-Methods Research Design）。*
+> *图注：探索性序列混合方法研究设计三阶段流程与研究问题对应关系（Figure 1: Overview of the Exploratory Sequential Mixed-Methods Research Design）。*
 
 > [!phase] 图 1 三阶段实施细节与问题对应
 >
@@ -205,7 +205,7 @@ issuing_organization: ""
 >
 >   将定性归纳与定量调查结果加以整合综合，对照[[European Competence Framework for Research Managers|欧洲科研管理者胜任力框架]]（RM Comp）判别显性、隐性与缺失三类表征契合度及结构缺口，借此检验 H05 并回答第二个与第三个研究问题（RQ2 与 RQ3）。
 
-> [!figure]- 图1：探索性序列混合方法研究设计总览（原图）
+> [!figure]- 图1：探索性序列混合方法研究设计总览
 > ![](https://img.mylikemie.icu/sources/Hofinghoff_Oliveira_2026_JRMA/figures/Hofinghoff_Oliveira_2026_JRMA_Fig1_Exploratory_Sequential_Design.jpg)
 
 ---
@@ -266,7 +266,7 @@ issuing_organization: ""
 > - **3.58** 技术与内容簇均值（精确值 3.5768），虽相对最低仍显著高于中值 3.00
 > - **7 / 29** 全卷均值达到或超过 4.00 极高重要度阈值的核心活动条数
 
-> [!logic-map] 图 3 复刻：三大知识管理胜任力簇指数均值比较（$N = 119$）
+> [!logic-map] 图 3：三大知识管理胜任力簇指数均值比较（$N = 119$）
 > ```mermaid
 > xychart-beta
 >     title "Mean Importance of KM Competence Clusters (N = 119)"
@@ -281,7 +281,7 @@ issuing_organization: ""
 > | **战略与管理簇**<br>Strategic & Managerial | 10（Q5.1–Q5.10） | 3.7373 | 3.74 | 第 2 位 |
 > | **学习与文化促进簇**<br>Learning & Cultural Facilitation | 9（Q7.1–Q7.9） | 3.8969 | 3.90 | 第 1 位（显著居首） |
 >
-> *图注：五点李克特量表下的三类知识管理胜任力簇指数均值对比（$N = 119$；复刻自 Figure 3: Mean Importance Ratings of the Three KM Competence Cluster Indices）。Friedman 检验与 Wilcoxon 符号秩检验证实簇间差异达到统计学意义（H04 成立）。*
+> *图注：五点李克特量表下的三类知识管理胜任力簇指数均值对比（$N = 119$；Figure 3: Mean Importance Ratings of the Three KM Competence Cluster Indices）。Friedman 检验与 Wilcoxon 符号秩检验证实簇间差异达到统计学意义（H04 成立）。*
 
 > [!warrant]- 为何人际学习与协调促进在评价中显著高于技术系统运维
 > 该排序高度契合知识管理社会文化学派（Nonaka, 1991, pp. 96–98; Nonaka, 1994, pp. 15–17; Hansen et al., 1999, pp. 106ff; Lee & Choi, 2003, pp. 188ff）以及国际标准化组织（International Organization for Standardization, ISO）颁布的 ISO 30401:2018 标准（International Organization for Standardization, 2018, pp. 6–7）的核心观点：在学科壁垒深厚、高度分权自治的高等院校，决定知识跨边界流动的关键条件是人际信任、开放沟通、领导支持与制度化的集体学习机制，远重于单纯的技术基础设施（Tian et al., 2009, pp. 83–90; Rego et al., 2009, pp. 39–43; Tan, 2016, p. 525; Santos et al., 2024, pp. 2–12）。同时，高校内部存在清晰的职责分工：搭建数字系统（3.48）、更新仓储数据库（3.33）、数据迁移转化（3.24）与人工智能工具操作（3.31）等专门化技术任务，正越来越多由图书馆员、信息技术人员、数据管家或数字工具分担；唯有连接研究者、院系与外部伙伴的促进协调工作，构成科研管理者不可替代的核心职能。

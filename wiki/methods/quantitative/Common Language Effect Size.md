@@ -86,10 +86,10 @@ updated: 2026-12-05
 > - **变体与扩展** 针对非正态或序数数据提出基于 Mann-Whitney $U$ 检验统计量的非参数超越概率估计（等价于 ROC 曲线下面积），并可结合自助抽样（Bootstrap）估计[[Confidence Interval|置信区间]]。
 
 > [!dev-timeline] 方法演变
-> - **1992 — McGraw 与 Wong 确立普通语言效应量公理** 提出将连续分布标准化均值差转译为随机配对超越概率的参数映射模型，确立其值域严格受限于 $(0\%, 100\%)$ 的数学边界（[[Argument_Bergeron_2017_MJE|Bergeron & Rivard, 2017, p. 239]]）。
-> - **2009–2012 — 教育综合普及与附录计算失误曝光** [[John Hattie|约翰·哈蒂]]在《[[Visible Learning|可见的学习]]》中以通用语言效应量（CLE）向教育界普及研究结果，但 Topphol（2012）核查其二阶汇总附录时发现多个违背概率公理的负百分比与超过 $100\%$ 的错误数值（[[Argument_Bergeron_2017_MJE|Bergeron & Rivard, 2017, pp. 238–240]]）。
+> - **1992 — McGraw 与 Wong 确立普通语言效应量公理** 提出将连续分布标准化均值差转译为随机配对超越概率的参数映射模型，确立其值域严格受限于 $(0\%, 100\%)$ 的数学边界。
+> - **2009–2012 — 教育综合普及与附录计算失误曝光** [[John Hattie|约翰·哈蒂]]在《[[Visible Learning|可见的学习]]》中以通用语言效应量（CLE）向教育界普及研究结果，但 Topphol（2012）核查其二阶汇总附录时发现多个违背概率公理的负百分比与超过 $100\%$ 的错误数值（[[Argument_Bergeron_2017_MJE|Bergeron & Rivard, 2017, p. 239]]）。
 > - **2013–2014 — 德译修订版联合哈蒂全面重校 CLE 数值** 沃尔夫冈·贝伊夫尔（Wolfgang Beywl）与克劳斯·齐勒（Klaus Zierer）在编译修订德文版《[[German Translation of Visible Learning|让学习可见]]》期间，与哈蒂协作重新核对并修正了全书全部 CLES 数值，纠正英文初版的传递与计算偏差（[[Argument_Beywl_Zierer_2014_TranslationAndRevision|Beywl & Zierer, 2014, p. 156]]）。
-> - **2017 — 统计公理审计与比较基线批判** 伯杰龙与里瓦尔（Jean-François Bergeron & Pierre-Luc Rivard）系统梳理 CLES 对照基准与基线相对性问题，指出缺乏全程统计参与将导致事后修补困境（[[Argument_Bergeron_2017_MJE|Bergeron & Rivard, 2017, pp. 238–240]]）。
+> - **2017 — 统计公理审计与比较基线批判** 皮埃尔-热罗姆·伯杰龙（Pierre-Jérôme Bergeron）与莉桑娜·里瓦尔（Lysanne Rivard）系统梳理 CLES 对照基准与基线相对性问题，指出缺乏全程统计参与将导致事后修补困境（[[Argument_Bergeron_2017_MJE|Bergeron & Rivard, 2017, pp. 240, 245]]）。
 
 ---
 
@@ -216,11 +216,11 @@ updated: 2026-12-05
 > [!method-limits] 方法局限
 > - **测量与分布偏误** 参数映射严格依赖两组正态分布与方差齐性前提，显著偏态或方差不齐时将扭曲实际超越概率；且在缺乏严格[[Random Assignment|随机分配]]时无法保障[[Causality|因果推论]]成立。
 > - **可比边界** 数值大小与正负方向完全依附隐含比较基线，若对比基准组反转（例如将富裕对贫困反转为贫困对富裕），CLES 会由高胜出率骤变为低胜出率，跨研究比较必须核查参照组设定（[[Argument_Bergeron_2017_MJE|Bergeron & Rivard, 2017, p. 240]]）。
-> - **误用风险与极值压缩** 当 $d > 2.0$ 时 CLES 渐近逼近 $98\%–99\%$，对超高效应量之间的阶梯分化不敏感；同时缺乏全程统计质控与对照表核查时易出现违背概率公理的算术崩溃，例如《[[Visible Learning|可见的学习]]》英文初版汇总附录曾刊出负百分比与超过 $100\%$ 的无效概率（[[Argument_Bergeron_2017_MJE|Bergeron & Rivard, 2017, pp. 238–240]]）。
-> - **补救方式** 引入专业统计人员全程介入研究设计与核算以防范费希尔（Fisher, 1938）所警示的事后统计尸检困境，偏态数据时改用非参数 Mann-Whitney $U$ 估计量，并建立基准对照表强制复核值域（[[Argument_Bergeron_2017_MJE|Bergeron & Rivard, 2017, pp. 238–240]]）。例如德文版《[[German Translation of Visible Learning|让学习可见]]》编译修订团队在发现英文初版传抄与核算误差后，与[[John Hattie|哈蒂]]合作逐项重新校正了全书所有 CLE 数值（[[Argument_Beywl_Zierer_2014_TranslationAndRevision|Beywl & Zierer, 2014, p. 156]]）。
+> - **误用风险与极值压缩** 当 $d > 2.0$ 时 CLES 渐近逼近 $98\%–99\%$，对超高效应量之间的阶梯分化不敏感；同时缺乏全程统计质控与对照表核查时易出现违背概率公理的算术崩溃，例如《[[Visible Learning|可见的学习]]》英文初版汇总附录曾刊出负百分比与超过 $100\%$ 的无效概率（[[Argument_Bergeron_2017_MJE|Bergeron & Rivard, 2017, p. 239]]）。
+> - **补救方式** 引入专业统计人员全程介入研究设计与核算以防范罗纳德·费希尔（Ronald Fisher）所警示的事后统计尸检困境，偏态数据时改用非参数 Mann-Whitney $U$ 估计量，并建立基准对照表强制复核值域（[[Argument_Bergeron_2017_MJE|Bergeron & Rivard, 2017, p. 245]]）。例如德文版《[[German Translation of Visible Learning|让学习可见]]》编译修订团队在发现英文初版传抄与核算误差后，与[[John Hattie|哈蒂]]合作逐项重新校正了全书所有 CLE 数值（[[Argument_Beywl_Zierer_2014_TranslationAndRevision|Beywl & Zierer, 2014, p. 156]]）。
 
 > [!critique-method] 《可见的学习》CLE 初版计算失误与德文版联合修订记录
-> - **初版概率公理崩溃** 挪威方法学者托普霍尔（Topphol, 2012）审读《可见的学习》（2009）汇总附录时，查出多处负百分比及大于 $100\%$ 的不可能 CLE 概率，伯杰龙与里瓦尔据此指出此类初等算术失误暴露了研究流程缺乏统计专家把关（[[Argument_Bergeron_2017_MJE|Bergeron & Rivard, 2017, pp. 238–240]]）。
+> - **初版概率公理崩溃** 挪威方法学者托普霍尔（Topphol, 2012）审读《可见的学习》（2009）汇总附录时，查出多处负百分比及大于 $100\%$ 的不可能 CLE 概率，伯杰龙与里瓦尔据此指出此类初等算术失误暴露了研究流程缺乏统计专家把关（[[Argument_Bergeron_2017_MJE|Bergeron & Rivard, 2017, p. 239]]）。
 > - **德文版联合重校** 2013 年出版的德译修订本《让学习可见》针对英文原著的统计传递瑕疵开展全面修订，译校团队与哈蒂本人共同核对并修正了全书全部 CLE 数值，同时重绘 138 幅气压计图形以减轻误读（[[Argument_Beywl_Zierer_2014_TranslationAndRevision|Beywl & Zierer, 2014, pp. 156–157]]）。
 
 ---
