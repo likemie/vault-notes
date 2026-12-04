@@ -2,7 +2,7 @@
 title: Mastery Learning
 aliases:
   - 掌握学习
-summary: "Visible Learning MetaX 因素掌握学习的条目，归属教学策略 › 学习意图；目前只收录 MetaX 元分析汇总数据，概念界定待补充。"
+summary: "以明确学习目标、单元达标标准、形成性诊断测评与针对性补救教学为核心的结构化教学模式，旨在通过弹性学习时间与反馈纠错使绝大多数学生达到预定的学科掌握水平。"
 type: concept
 domain: "instruction-pedagogy"
 related_count: 0
@@ -12,6 +12,7 @@ related_color: "#e5e7eb"
 tags:
   - metax
   - eef
+  - subject/instruction
 related_concepts: []
 related_theories: []
 related_methods: []
@@ -20,9 +21,25 @@ related_persons: []
 related_facts: []
 related_arguments: []
 confidence: medium
-status: draft
+status: active
 created: 2026-10-22
-updated: 2026-10-26
+updated: 2026-12-04
+---
+
+---
+
+> [!def] Mastery Learning
+> **掌握学习（Mastery Learning）** 是一种以明确达标标准和反馈纠错为核心的结构化教学模式。它将课程内容划分为逻辑连贯的较小学习单元，要求学生在进入下一单元前达到预定的掌握标准；教师通过单元[[Formative Assessment|形成性评价]]识别未达标学生的理解缺口，提供针对性的补救讲解、同伴辅导或变式练习，同时为已达标学生安排拓展任务。在教育实证综合中，该范畴涵盖基于班级的群体掌握学习（Group-Based Mastery Learning）以及凯勒（Fred S. Keller）提出的个别化教学系统（Personalized System of Instruction, PSI）等变体。
+
+> [!concept-lens|notitle] 概念透镜
+> - **含义** 以达标标准恒定、学习时间与教学支持弹性的组织原则，替代固定教学进度下的自然学业分化。
+> - **用途** 适用于知识结构层层递进的学科教学（如数学、科学与基础读写），用于缩小班内学业差距并夯实前置知识基础。
+> - **边界** 依赖清晰的单元达标测验与及时的补救安排；若缺乏高质量的诊断反馈与差异化矫正材料，容易退化为反复刷题或拖慢全班整体进度。
+
+> [!boundary]- 概念边界
+> - **区别于[[Direct Instruction|直接教学]]** 直接教学强调教师主导的清晰示范、小步子讲解与高频练习；掌握学习虽常与显性讲解结合，但其核心特征在于以单元达标门槛和形成性诊断后的分级补救来控制学习推进节奏。
+> - **区别于放任式[[Individualised Instruction|个别化教学]]** 掌握学习在群体课堂中保持共同的课程目标与达标基准，依据诊断结果定向提供额外支持，而不会将学习路径完全交由学生自主摸索。
+
 ---
 
 > [!metax-divider]
@@ -149,3 +166,16 @@ updated: 2026-10-26
 > > [!eef-errata] 2 条
 > > - ∑ **自动核算 · 研究数不一致** 页面“How secure is the evidence?”一节称纳入 80 项研究；参考文献列表为 79 条效应量，来自 54 项研究，合并效应量据后者计算。
 > > - ∑ **自动核算 · 权重不闭合** 各研究权重合计 98.9%，应为 100%。
+
+---
+
+> [!entry-map] 条目关联
+>
+> | 条目 | 类型 | 关系 |
+> |:-----|:-----|:-----|
+> | [[Formative Assessment]] | 概念 | 掌握学习用于诊断学生单元达标状态并触发补救教学的核心环节。 |
+> | [[Direct Instruction]] | 概念 | 常与掌握学习配合使用的显性结构化教学策略。 |
+> | [[Individualised Instruction]] | 概念 | 与掌握学习同属差异化支持取向，但掌握学习维持共同的单元达标基准。 |
+> | [[Visible Learning]] | 概念 | 收录并汇总掌握学习多篇一阶元分析效应量的二阶综合框架。 |
+> | [[John Hattie]] | 人物 | 在《可见的学习》中将掌握学习归入激活型教师高成效策略的学者。 |
+> | [[Education Endowment Foundation]] | 事实 | 在教与学工具包中系统评估掌握学习学业增益、成本与证据强度的循证机构。 |

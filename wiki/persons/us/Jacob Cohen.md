@@ -3,7 +3,7 @@ title: Jacob Cohen
 aliases:
   - Cohen, J.
   - 雅各布·科恩
-summary: "美国心理学家与统计学家，行为科学统计功效分析与效应量标准化的奠基人，提出 Cohen d 指标与经验阈值框架（0.2/0.5/0.8），在强调效应量相对于单纯显著性检验重要性的同时，严厉警示不可将经验阈值教条化为跨情境绝对标准。"
+summary: "美国心理学家与统计学家，行为科学统计功效分析与效应量标准化的开创者，提出 Cohen d 指标与经验阈值框架（0.2/0.5/0.8），在强调效应量相对于单纯显著性检验重要性的同时，严厉警示不可将经验阈值教条化为跨情境绝对标准。"
 type: person
 cssclasses:
   - person-page
@@ -62,15 +62,15 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-05-05
-updated: 2026-11-15
+updated: 2026-12-04
 ---
 
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 美国著名定量心理学家与统计学家，纽约大学（New York University）心理学荣休教授，行为科学[[Power Analysis|统计功效分析]]（Statistical Power Analysis）与[[Effect Size|效应量]]（Effect Size）测量运动的奠基人。
+> - **身份位置** 美国著名定量心理学家与统计学家，纽约大学（New York University）心理学荣休教授，行为科学[[Power Analysis|统计功效分析]]（Statistical Power Analysis）与[[Effect Size|效应量]]（Effect Size）测量运动的开创者。
 > - **核心角色** 批判传统[[Null Hypothesis|虚无假设]][[Statistical Significance|显著性检验]]（NHST）对实证推论的垄断，开创性构建了以标准化均值差 Cohen's $d$ 为核心的效应量量化体系，并提出小/中/大（0.2 / 0.5 / 0.8）经验参考阈值，深刻改变了当代社会科学与教育研究的证据评价基准。[[Argument_Allerup_2015_Paideia|(Allerup, 2015, p. 43)]]
-> - **代表贡献** 奠基性专著《行为科学的统计功效分析》（*Statistical Power Analysis for the Behavioral Sciences*, 1969, 1988）；提出标准化均值差指标 Cohen's $d$；倡导摆脱 $p$ 值崇拜，转向[[Effect Size|效应量]]与[[Confidence Interval|置信区间]]的综合报告。
+> - **代表贡献** 代表性专著《行为科学的统计功效分析》（*Statistical Power Analysis for the Behavioral Sciences*, 1969, 1988）；提出标准化均值差指标 Cohen's $d$；倡导摆脱 $p$ 值崇拜，转向[[Effect Size|效应量]]与[[Confidence Interval|置信区间]]的综合报告。
 
 > [!citation-card] 雅各布·科恩的标准化差异语言
 > 在效应量教育研究传播史中，科恩的贡献主要体现在两个方面：提供标准化均值差的计算语言，并提出小/中/大（small/medium/large）的经验性解释框架。这一框架把不同量表下的差异转化为标准差单位，使异质研究得以在统一统计表达中比较。[[Argument_Allerup_2015_Paideia|(Allerup, 2015, p. 43)]]
@@ -99,18 +99,21 @@ updated: 2026-11-15
 
 ---
 
-> [!claim] 核心思想
-> [[Statistical Significance|统计显著性]]检验与[[Effect Size|效应量]]在[[Epistemology|认识论]]上回答完全不同的科学问题：显著性检验仅判断观测到的差异是否源于[[Sampling Error|抽样误差]]（是否拒绝[[Null Hypothesis|零假设]]），而[[Effect Size|效应量]]衡量现象或干预的实际大小与实质价值。科恩建构了标准化均值差指标 Cohen's $d$（采用两组总体方差齐性假设下的合并标准差作为除数），使不同测验与情境下的[[Variable|变量]]差异得以转换为以标准差为单位的通用尺度。科恩提出的经验分类（$0.2$ 为小，$0.5$ 为中，$0.8$ 为大）是在缺乏领域先验知识时的经验权宜之计，绝非跨领域通用的客观自然常数；将其教条化为教育干预优劣的机械分水岭，彻底违背了科恩的统计学初衷。[[Argument_Allerup_2015_Paideia|(Allerup, 2015, pp. 43–45)]]
-
-> [!citation-card] 效应量经验参照的相对性与情境约束
-> 科恩在 *Psychological Bulletin* 中重申了他对效应量大小解释的谨慎态度：小、中、大只是在没有更好估计基础时提供共同参照，而不是跨领域通用的固定实质标准。这些词相对于研究领域和具体内容而成立，绝不应被当作机械阈值。[[Argument_Allerup_2015_Paideia|(Allerup, 2015, p. 44)]]
+> [!person-thesis] 主张一｜统计显著性检验仅回答抽样偶然性，效应量才是度量实质差异的标准化语言
+> [[Statistical Significance|统计显著性]]检验与[[Effect Size|效应量]]在[[Epistemology|认识论]]上回答完全不同的科学问题：显著性检验仅判断观测到的差异是否源于[[Sampling Error|抽样误差]]（是否拒绝[[Null Hypothesis|零假设]]），而[[Effect Size|效应量]]衡量现象或干预的实际大小与实质价值。科恩建构了标准化均值差指标 Cohen's $d$（采用两组总体方差齐性假设下的合并标准差作为除数），使不同测验与情境下的[[Variable|变量]]差异得以转换为以标准差为单位的通用尺度。[[Argument_Allerup_2015_Paideia|(Allerup, 2015, pp. 43–45)]]
 >
-> *Small, medium, and large are relative to the research area and the specific content... they provide a common reference only in the absence of better estimates, not universal substantive criteria.*
+> > [!thesis-quote] [[Ewald Terhart|特哈特]]转述科恩身高差异隐喻（[[Argument_Terhart_2011_JCS|Terhart, 2011]]）
+> > 科恩曾用身高差异解释 $d = 1.0$ 的直观含义：若两组平均身高分别约为 160cm 和 183cm，这种差异在视觉上清晰可见。这一生动例子说明，科恩的 $d$ 本质上是一种描述总体分布重叠程度的标准化统计语言，有别于直接对应教育改进价值的优劣排序表。[[Argument_Terhart_2011_JCS|(Terhart, 2011, p. 427)]]
+> >
+> > *Cohen used height differences to explain the intuitive meaning of d=1.0: two groups with average heights of 160cm and 183cm show a difference visible to the naked eye. This demonstrates that Cohen's d was originally a standardized metric language, not a direct ranking of educational value.*
 
-> [!citation-card] 效应量作为标准化语言而非价值排序（身高差异隐喻）
-> [[Ewald Terhart|特哈特]]（Ewald Terhart）记录科恩曾用身高差异解释 $d = 1.0$ 的直观含义：若两组平均身高分别约为 160cm 和 183cm，这种差异在视觉上“肉眼可见”。这一生动例子说明，科恩的 $d$ 本质上是一种描述总体分布重叠程度的标准化统计语言，而不是直接对应教育改进价值的优劣排序表。[[Argument_Terhart_2011_JCS|(Terhart, 2011, p. 427)]]
+> [!person-thesis] 主张二｜小、中、大经验阈值仅为缺乏先验时的相对参照，严禁跨情境教条化
+> 科恩提出的经验分类（$0.2$ 为小，$0.5$ 为中，$0.8$ 为大）是在缺乏领域先验知识时的权宜参考，绝不能视作跨领域通用的客观自然常数；将其教条化为教育干预优劣的机械分水岭，违背了科恩设立效应量语言的初衷。[[Argument_Allerup_2015_Paideia|(Allerup, 2015, pp. 43–45)]]
 >
-> *Cohen used height differences to explain the intuitive meaning of d=1.0: two groups with average heights of 160cm and 183cm show a difference visible to the naked eye. This demonstrates that Cohen's d was originally a standardized metric language, not a direct ranking of educational value.*
+> > [!thesis-quote] 《功效入门》（*A Power Primer*, 1992，Allerup 转述）
+> > 小、中、大只是在没有更好估计基础时提供共同参照，有别于跨领域通用的固定实质标准。这些词相对于研究领域和具体内容而成立，绝不应被当作机械阈值。[[Argument_Allerup_2015_Paideia|(Allerup, 2015, p. 44)]]
+> >
+> > *Small, medium, and large are relative to the research area and the specific content... they provide a common reference only in the absence of better estimates, not universal substantive criteria.*
 
 ---
 
@@ -150,7 +153,7 @@ updated: 2026-11-15
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Allerup_2015_Paideia|Allerup (2015)]] — 详尽追溯科恩关于小/中/大[[Effect Size|效应量]]分类的语境条件，揭示 $d$ 与显著性检验依赖[[Sample Size Determination|样本量]]（$t = d\sqrt{n}$）的数理机制，批判面向政策实践的教条化误读（pp. 43–45）。
-> - [[Argument_Terhart_2011_JCS|Terhart (2011)]] — 记录科恩关于身高差异（160cm 对比 183cm）的直观隐喻，阐明 Cohen's $d$ 作为标准化差异语言而非价值排序的本质（p. 427）。
+> - [[Argument_Terhart_2011_JCS|Terhart (2011)]] — 记录科恩关于身高差异（160cm 对比 183cm）的直观隐喻，阐明 Cohen's $d$ 作为标准化差异语言的统计定位（p. 427）。
 
 ---
 
@@ -158,7 +161,7 @@ updated: 2026-11-15
 >
 > | 条目 | 类型 | 关联方向 | 贡献说明 |
 > |:-----|:-----|:---------|:---------|
-> | [[Effect Size]] | 方法 | 奠基提出 | 提出并系统推广标准化均值差 Cohen's $d$ 及小/中/大经验解释阈值。 |
+> | [[Effect Size]] | 方法 | 首创提出 | 提出并系统推广标准化均值差 Cohen's $d$ 及小/中/大经验解释阈值。 |
 > | [[Sample Size Determination]] | 方法 | 核心规程 | 建立依据目标统计功效与预期效应量反推抽样样本量的理论体系。 |
 > | [[Statistical Significance]] | 方法 | 批判厘清 | 严格界定效应量与统计显著性检验的区别，破除 $p < 0.05$ 崇拜。 |
 > | [[Meta-analysis]] | 方法 | 度量基础 | Cohen's $d$ 成为一阶元分析中衡量实验干预效应最核心的标准化语言之一。 |

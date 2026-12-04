@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import dotenv from 'dotenv';
-import express, { type NextFunction, type Request, type Response } from 'express';
+import express from 'express';
 import {
   deleteRemoteConversation,
   getRemoteConversation,
@@ -51,9 +51,13 @@ const PORT = Number(process.env.PORT || 3000);
 const GEMINI_API_KEY = process.env.GEMINI_API_KEY || '';
 const FILE_SEARCH_STORE_NAME =
   process.env.FILE_SEARCH_STORE_NAME || appConfig.fileSearchStoreName || '';
-const DEFAULT_MODEL =
-  process.env.GEMINI_MODEL || appConfig.defaultModel || 'gemini-3.8-flash';
-const ACCESS_PASSWORD = (process.env.VAULT_QA_PASSWORD || '').trim();
+const rawEnvModel = (process.env.GEMINI_MODEL || '').trim();
+const safeEnvModel = rawEnvModel && !/gemini-3\.8/i.test(rawEnvModel) ? rawEnvModel : '';
+const safeConfigModel =
+  appConfig.defaultModel && !/gemini-3\.8/i.test(appConfig.defaultModel)
+    ? appConfig.defaultModel
+    : '';
+const DEFAULT_MODEL = safeEnvModel || safeConfigModel || 'gemini-4-hydrogen';
 const QUARTZ_BASE_URL =
   process.env.QUARTZ_BASE_URL || appConfig.quartzBaseUrl || '';
 
@@ -71,22 +75,6 @@ console.log(
 const app = express();
 app.use(express.json({ limit: '1mb' }));
 
-function requirePassword(req: Request, res: Response, next: NextFunction) {
-  if (!ACCESS_PASSWORD) {
-    next();
-    return;
-  }
-  const provided =
-    req.header('x-access-password') ||
-    req.header('authorization')?.replace(/^Bearer\s+/i, '') ||
-    '';
-  if (provided !== ACCESS_PASSWORD) {
-    res.status(401).json({ error: '访问密码无效或缺失' });
-    return;
-  }
-  next();
-}
-
 app.get('/api/health', (_req, res) => {
   res.json({
     ok: true,
@@ -94,26 +82,17 @@ app.get('/api/health', (_req, res) => {
     typeCounts,
     storeConfigured: Boolean(FILE_SEARCH_STORE_NAME),
     apiKeyConfigured: Boolean(GEMINI_API_KEY),
-    authRequired: Boolean(ACCESS_PASSWORD),
+    authRequired: false,
     quartzBaseUrl: QUARTZ_BASE_URL || null,
     defaultModel: DEFAULT_MODEL,
   });
 });
 
-app.post('/api/auth/verify', (req, res) => {
-  if (!ACCESS_PASSWORD) {
-    res.json({ ok: true, authRequired: false });
-    return;
-  }
-  const password = String(req.body?.password ?? '');
-  if (password !== ACCESS_PASSWORD) {
-    res.status(401).json({ ok: false, error: '密码错误' });
-    return;
-  }
-  res.json({ ok: true, authRequired: true });
+app.post('/api/auth/verify', (_req, res) => {
+  res.json({ ok: true, authRequired: false });
 });
 
-app.get('/api/index/search', requirePassword, (req, res) => {
+app.get('/api/index/search', (req, res) => {
   const q = String(req.query.q ?? '');
   const type = typeof req.query.type === 'string' && req.query.type ? req.query.type : undefined;
   const limit = req.query.limit ? Number(req.query.limit) : 20;
@@ -124,7 +103,7 @@ app.get('/api/index/search', requirePassword, (req, res) => {
   res.json({ total: results.length, results });
 });
 
-app.get('/api/entry', requirePassword, (req, res) => {
+app.get('/api/entry', (req, res) => {
   const entryPath = String(req.query.path ?? '');
   const entry = wikiEntries.find((e) => e.path === entryPath);
   if (!entry) {
@@ -151,7 +130,7 @@ app.get('/api/entry', requirePassword, (req, res) => {
   });
 });
 
-app.post('/api/chat', requirePassword, async (req, res) => {
+app.post('/api/chat', async (req, res) => {
   if (!GEMINI_API_KEY) {
     res.status(500).json({ error: '服务端未配置 GEMINI_API_KEY' });
     return;
@@ -199,12 +178,12 @@ app.post('/api/chat', requirePassword, async (req, res) => {
   }
 });
 
-app.get('/api/conversations', requirePassword, async (_req, res) => {
+app.get('/api/conversations', async (_req, res) => {
   const result = await listRemoteConversations();
   res.json(result);
 });
 
-app.get('/api/conversations/:id', requirePassword, async (req, res) => {
+app.get('/api/conversations/:id', async (req, res) => {
   try {
     const conv = await getRemoteConversation(String(req.params.id));
     if (!conv) {
@@ -217,7 +196,7 @@ app.get('/api/conversations/:id', requirePassword, async (req, res) => {
   }
 });
 
-app.put('/api/conversations/:id', requirePassword, async (req, res) => {
+app.put('/api/conversations/:id', async (req, res) => {
   try {
     const id = String(req.params.id);
     const messages = Array.isArray(req.body?.messages) ? req.body.messages : [];
@@ -238,7 +217,7 @@ app.put('/api/conversations/:id', requirePassword, async (req, res) => {
   }
 });
 
-app.delete('/api/conversations/:id', requirePassword, async (req, res) => {
+app.delete('/api/conversations/:id', async (req, res) => {
   try {
     const result = await deleteRemoteConversation(String(req.params.id));
     res.json(result);

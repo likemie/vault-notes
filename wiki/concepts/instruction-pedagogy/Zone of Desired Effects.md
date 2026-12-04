@@ -98,7 +98,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-10-16"
-updated: 2026-12-01
+updated: 2026-12-04
 ---
 
 > [!def] Zone of Desired Effects
@@ -272,6 +272,7 @@ updated: 2026-12-01
 > | **规范反馈干预（FI）**<br>Kluger and DeNisi (1996) | $d = 0.38$ | 低于期望阈值 | 唯一符合严格反馈界定的[[Meta-analysis\|元分析]]，且 38% 的研究表现受损 | 处于 $0.40$ 阈值之下 | 因未达标促使哈蒂拼贴强化与即时亲和力等异质数据以虚构 $d = 0.73$ 虚假指标（[[Argument_Nielsen_2021_NordPsych\|Nielsen & Klitmøller, 2021a]]） |
 > | **澳大利亚 [[NAPLAN]] 年增幅对比**<br>[[Argument_Hattie_2015_Paideia\|Hattie (2015b)]] | $d = 0.40$（总） | — | 小学阶段年均增幅约 $0.55$；中学阶段年均增幅约 $0.25$ | 小学显著高于、中学低于 $0.40$ | 哈蒂本人后期据此说明 0.40 不可脱离学段与结果类型机械套用，例如网络学习综合 $d=0.18$ 应与同类比较 |
 > | **数学问题解决双因子反差**<br>[[Argument_Reiss_Bernhard_2014_MathematicsEducation\|Reiss and Bernhard (2014, pp. 93–96)]] | $0.61$ vs. $0.15$ | 第 20 位 vs. 第 118 位 | `problem-solving teaching`（$0.61$）依赖宽泛关键词聚合，`problem-based learning`（$0.15$）平均了深层大效应与浅层小效应 | 分别落入期望效应区与低效发展区 | 证明跨过 0.40 分界线与否高度受制于概念聚合粒度与算术平均掩盖，脱离理论模型易致误判 |
+> | **[[Direct Instruction\|直接教学]]按研究数加权重算**<br>[[Argument_Pant_2014_VisibleEvidence\|Pant (2014, pp. 143–144)]] | $0.59 \to 0.39$ | 原第 26 位 | 4 项元分析中最大规模的 Borman et al. (2003, $k = 232$) 效应量仅 $d = 0.21$；按原始研究数加权后降至 $0.39$ | 跌破 $d = 0.40$ 期望效应区门槛 | 证明二阶均值能否跨过 0.40 分水岭高度敏感于是否按研究规模加权，并动摇激活者模型的关键支柱 |
 
 ---
 
@@ -282,6 +283,7 @@ updated: 2026-12-01
 > | [[Visible Learning]] | 概念 | 理论母体，期望效应区是《可见的学习》影响气压计与教育改进排序的核心标准 |
 > | [[Barometer of Achievement]] | 概念 | 视觉载体，将 $d=0.40$ 关节点可视化为表盘绿色区的核心图表工具 |
 > | [[Effective Factor Bundle]] | 概念 | 榜单纠偏视角，说明低于 $0.40$ 的单项因素可在合作结构中形成互嵌增效，不可孤立裁撤 |
+> | [[Direct Instruction]] | 概念 | 算法敏感性案例，按原始研究数加权重算后由 $d = 0.59$ 跌至 $0.39$，跌出期望效应区（[[Argument_Pant_2014_VisibleEvidence\|Pant, 2014]]） |
 > | [[Class Size]] | 概念 | 批判实证，因效应量低于 $d=0.40$ 被贬为低效政策，基准反转后直接落入逆向有害区 |
 > | [[Socioeconomic Status]] | 概念 | 阶层遮蔽，单向报告正向效应量掩盖了贫困作为全书最大破坏因素（$-0.59$）的现实 |
 > | [[Homework]] | 概念 | 学段异质性，总体均值 $d=0.29$ 低于阈值，掩盖了高中作业 $d=0.64$ 的高效益 |
@@ -293,6 +295,7 @@ updated: 2026-12-01
 > | [[Ewald Terhart]] | 人物 | 教学论审视，批判 $d=0.40$ 铰接点作为无量纲合成人工制品对教育决策的误导 |
 > | [[Olaf Köller]] | 人物 | 实证支持，指出 $d=0.40$ 对应常态学科教学年增量并用于区隔深层教学质量 |
 > | [[Scott Eacott]] | 人物 | 管理批判，揭示 0.40 铰接点如何转化为校本投资回报账本与新泰勒主义规训工具 |
+> | [[Hans Anand Pant]] | 人物 | 算法敏感性审计，以直接教学加权重算跌破 $d = 0.40$ 门槛揭示未加权汇总的脆弱性 |
 
 ---
 
@@ -308,6 +311,7 @@ updated: 2026-12-01
 > - [[Argument_Koller_2014_WhatWorks|Köller (2014)]] — 结合德国[[Empirische Unterrichtsforschung|实证教学研究]]论证 $d=0.40$ 与常态学科教学年增长的对应关系，将其确立为甄别深层教学质量与表层组织干预的实践标尺（pp. 27–29）。
 > - [[Argument_Brugelmann_2014_LocalPractice|Brügelmann (2014)]] — 剖析二阶元分析抹杀测验格式与微观情境所导致的“均值陷阱”，实证揭示 0.40 刚性阈值对小学开放教学评价的内在排斥（pp. 38–47）。
 > - [[Argument_Reiss_Bernhard_2014_MathematicsEducation|Reiss and Bernhard (2014)]] — 以数学问题解决与问题本位学习效应量悬殊跨越 $0.40$ 门槛为例，揭示关键词聚合与平均化造成的判定假象（pp. 93–96）。
+> - [[Argument_Pant_2014_VisibleEvidence|Pant (2014)]] — 重算直接教学 4 项元分析按原始研究数加权后的效应量（$0.59 \to 0.39$），证实未加权算法决定了关键因素能否跨过 $d = 0.40$ 期望效应区（pp. 141–144）。
 > - [[Argument_Higgins_2016_ROE|Higgins (2016)]] — 追溯 $d=0.40$ 通用连续体溯自 1992 年元综合的演变脉络，指出反事实条件变化使跨时期效应阈值稳定性存疑。
 > - [[Argument_Simpson_2017_JEdPolicy|Simpson (2017)]] — 论证高效应量门槛实测试验清晰度与研究者操控自由度，不宜据此决定国家教育资源投放方向。
 > - [[Argument_Eacott_2017_SLM|Eacott (2017)]] — 剖析澳大利亚校长治理场景中 $d=0.40$ 如何被制度化为行政投资回报（ROI）账本与新泰勒主义规训工具。

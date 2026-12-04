@@ -255,23 +255,24 @@ function cleanSnippet(rawText?: string): string | undefined {
 export type OutputMode = 'qa' | 'synthesis' | 'report' | 'ppt';
 
 const OUTPUT_MODE_INSTRUCTIONS: Record<OutputMode, string> = {
-  qa: '输出模式：常规研究问答。先给出清楚的中心判断或问题结构，再围绕主张与根据展开，末尾列明参考条目与证据边界。',
+  qa: '输出模式：常规研究问答。开篇直接确立中心判断或核心议题脉络；正文严格按“明确主张 + 具体实证/文献证据与学理理由 + 适用边界”逐层展开完整学术段落，确保论点与论据严密对应、前后逻辑递进。',
   synthesis:
-    '输出模式：学术综合／论文写作底稿（按 vault-use.md 最高证据标准）。围绕“核心判断与根据”组织，不逐篇罗列“研究 A 认为……研究 B 认为……”；每一部分先立可讨论判断，再给直接证据、机制解释、竞争性研究比较、方法/样本/测量条件差异与局限；使用规范 APA 后引。',
+    '输出模式：学术综合／论文写作底稿（按 vault-use.md 最高证据标准）。围绕“核心判断与根据”组织，不逐篇罗列“研究 A 认为……研究 B 认为……”；每一部分先立可讨论主张，再给直接证据、因果/机制理由、竞争性研究比较、方法/样本/测量条件差异与局限；使用规范 APA 后引。',
   report:
     '输出模式：主题／政策报告。围绕现实问题形成有证据支持的结构化判断（可视证据结构采用问题界定、现状与变化、关键发现、机制解释、分化与风险、综合判断等），用 Fact 与政策材料描述现状，用 Argument 评估研究支持强度，政策建议须区分“证据支持的判断”与“基于现有材料的推论”。',
   ppt:
-    '输出模式：PPT 叙事结构与演讲底稿。按“提出问题 → 必要背景 → 矛盾或待解现象 → 核心证据 → 机制与差异 → 综合判断与含义”设计认知推进路线；每一部分给出表达判断的页面标题（不用“背景/理论/现状”等中性标签）与一句核心 message，并保留支撑证据与限定条件。',
+    '输出模式：PPT 叙事结构与演讲底稿。按“提出问题 → 必要背景 → 矛盾或待解现象 → 核心证据 → 机制与差异 → 综合判断与含义”设计认知推进路线；每一部分给出表达判断的页面标题（不用“背景/理论/现状”等中性标签）与一句核心主张，并明确配套证据、理由与限定条件。',
 };
 
 const ACADEMIC_WRITING_STYLE_RULES = [
-  '【学术段落论证与写作风格（强制执行）】',
-  '1. 严禁过度分点与大纲体罗列：正文必须以连贯、完整的学术段落（continuous prose）展开论证，禁止把主体写成“1. 大标题”下面挂“• **小标题**：一两句话”的碎点清单，也禁止用项目符号替代句间逻辑衔接。只有在文末列“参考条目”或确需跨维度对比时使用 Markdown 表格，其余部分一律写完整段落。',
-  '2. 坚持“主张 → 证据 → 推理 → 限定”的段落结构：每个自然段开头用一两句明确提出本段的核心判断（不使用“核心是：”“原因如下：”等空洞冒号前缀，也不以无回指对象的“值得注意的是”“由此可见”起段），随后展开支撑该判断的实证发现、机制链条、研究设计或政策事实，交代证据强度、反例与适用条件，并在句末用规范 APA 后引标明出处。',
-  '3. 图表规范：严禁手绘 ASCII 字符画框图。若问题确实需要结构或机制图示，请使用标准 ```mermaid 代码块（仅限 flowchart TD / flowchart LR / sequenceDiagram），且节点标签中含有括号或冒号时务必用双引号包裹，例如 `A["标签（说明）"]`。',
-  '4. 避免无信息量的否定转折（如“不是……而是……”“并非……而是……”），仅在文献中确实存在相互竞争的命题需要辨析时才使用。',
-  '5. 严禁使用商业与互联网套话（如“抓手”“具体抓手”“赋能”“闭环”“跃迁”“赛道”“痛点”“底层逻辑”“顶层设计”“颗粒度”“全链路”等）以及 AI 模板句（如“这不仅是……更是……”“为我们提供了全新视角”“具有重要理论与现实意义”）。',
-  '6. 避免无根据的评价词（“重要”“关键”“深刻”“卓越”“领先”）代替实质论证；不使用感叹号或反问句代替论证；同一概念保持译名稳定。',
+  '【学术段落论证、逻辑严密性与写作风格（强制执行）】',
+  '1. 严守“主张 + 证据/理由”的核心论证法则：全文每一部分及每一个自然段，必须围绕明确可辩护的主张展开，并紧扣检索材料提供具体的实证证据（样本、效应量、研究发现、政策条文等）与学理理由（为什么该证据能支持该主张的机制/逻辑链条）。严禁出现脱离材料支持的空洞口号，也严禁只罗列材料摘要却不提炼观点主张。',
+  '2. 严保句间与段间逻辑连贯（连续学术段落）：按“明确主张 → 实证/文献证据 → 机制/理由推理 → 边界或反例限定”组织完整段落，清晰交代前提如何推导出判断、材料之间是累积、机制、竞争还是条件关系，确保推理无跳跃、概念前后不矛盾。严禁写成“1. 大标题”下挂“• **小标题**：一两句话”的碎点清单，也禁止用项目符号代替逻辑过渡（仅跨维度对比时可使用 Markdown 表格）。',
+  '3. 段落开头直截了当：每段首句直接亮明本段核心主张（不使用“核心是：”“原因如下：”等空洞冒号前缀，也不以无回指对象的“值得注意的是”“由此可见”起段），并在句末或段末用规范 APA 后引标明出处。',
+  '4. 图表规范：严禁手绘 ASCII 字符画框图。若问题确实需要结构或机制图示，请使用标准 ```mermaid 代码块（仅限 flowchart TD / flowchart LR / sequenceDiagram），且节点标签中含有括号或冒号时务必用双引号包裹，例如 `A["标签（说明）"]`。',
+  '5. 避免无信息量的否定转折（如“不是……而是……”“并非……而是……”），仅在文献中确实存在相互竞争的命题需要辨析时才使用。',
+  '6. 严禁使用商业与互联网套话（如“抓手”“具体抓手”“赋能”“闭环”“跃迁”“赛道”“痛点”“底层逻辑”“顶层设计”“颗粒度”“全链路”等）以及 AI 模板句（如“这不仅是……更是……”“为我们提供了全新视角”“具有重要理论与现实意义”）。',
+  '7. 避免无根据的评价词（“重要”“关键”“深刻”“卓越”“领先”）代替实质论证；不使用感叹号或反问句代替论证；同一概念保持译名稳定。',
 ].join('\n');
 
 function buildVaultUseSystemInstruction(outputMode: OutputMode = 'qa'): string {
@@ -390,7 +391,7 @@ async function runFileSearchBatchWithRetry(
   for (let attempt = 1; attempt <= 2; attempt++) {
     try {
       return await ai.models.generateContent({
-        model: 'gemini-3.8-flash',
+        model: 'gemini-4-neon',
         contents: prompt,
         config: {
           tools: [
@@ -403,7 +404,6 @@ async function runFileSearchBatchWithRetry(
             },
           ],
           temperature: 0.1,
-          thinkingConfig: { thinkingBudget: 0 },
         },
       });
     } catch (err) {
@@ -439,8 +439,10 @@ export async function answerWithKnowledgeBase(
   },
 ): Promise<ChatResponsePayload> {
   const ai = new GoogleGenAI({ apiKey: config.apiKey });
-  const activeModel = params.model || config.defaultModel;
-  const plannerModel = 'gemini-3.8-flash';
+  const requestedModel =
+    params.model && !/gemini-3\.8/i.test(params.model) ? params.model : '';
+  const activeModel = requestedModel || config.defaultModel || 'gemini-4-hydrogen';
+  const plannerModel = 'gemini-4-neon';
   const searchDepth = Math.min(
     Math.max(Math.round(Number(params.searchDepth) || 10), 3),
     25,
@@ -628,6 +630,9 @@ export async function answerWithKnowledgeBase(
       dossierSections.length > 0
         ? dossierSections.join('\n\n')
         : '（本次 File Search 未召回额外正文片段，请谨慎说明当前知识库检索边界，切勿编造。）',
+      '',
+      '### 论证与逻辑构建要求',
+      '请严格按“明确主张 + 具体实证/文献证据与学理理由 + 适用边界/反例”展开：每个小节与自然段均先给出清晰可辩护的主张，再给出检索材料中的对应根据并显式说明推理理由，确保多条论证前后逻辑连贯、不跳跃、不互相矛盾。',
       '',
       '### 用户问题',
       params.message,

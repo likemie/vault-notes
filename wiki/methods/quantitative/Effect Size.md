@@ -259,7 +259,8 @@ updated: 2026-12-04
 > - **适用边界与微观[[Heterogeneity|异质性]]掩盖** 
 >   1. **亚组异质性被抹杀与机械门槛谬误** 单一宏观平均效应量掩盖微观情境差异，如[[Homework|家庭作业]][[Meta-analysis|元分析]]总体 $d = 0.29$，但按学段细分高中达 $0.64$ 而小学仅 $0.15$；此外，[[Class Size|班级规模]]微调效应微弱（$0.10–0.20$），而在关键学段跨越门槛（STAR 试验降至 13–17 人）则大幅提升至 $d = 0.62–0.66$；同样地，机械依据 $d = 0.40$ 门槛亦会误杀具有重大[[Public Value|公共价值]]的小效应量实践（如低剂量阿司匹林试验 $d = 0.07$ 每年每千人净挽救 34 条生命；[[Argument_Snook_2009_NZJES|Snook et al., 2009]]）；
 >   2. **同质性击穿** 《可见学习》133 项效应量变差系数高达 56.87%，极度离散数据集导致 $d = 0.40$ 关节点失去数理基准效力（[[Argument_Golovchin_2019_ESC|Golovchin, 2019]]）；
->   3. **成果测度窄化与单因子叠加谬误** 宏观效应量聚焦可量化的学科认知成绩，难以涵盖合作教学等所培养的社交、沟通与方法能力；同时各教学因子在课堂实践中通过非加性相互强化构成“[[Effective Factor Bundle|强效因子束]]”，无法以孤立单因子效应量的算术累加加以估算（[[Argument_Kremers_2014_CooperativeLearning|Kremers, 2014, pp. 78–79, 82–84]]）。
+>   3. **成果测度窄化与单因子叠加谬误** 宏观效应量聚焦可量化的学科认知成绩，难以涵盖合作教学等所培养的社交、沟通与方法能力；同时各教学因子在课堂实践中通过非加性相互强化构成“[[Effective Factor Bundle|强效因子束]]”，无法以孤立单因子效应量的算术累加加以估算（[[Argument_Kremers_2014_CooperativeLearning|Kremers, 2014, pp. 78–79, 82–84]]）；
+>   4. **双变量压缩与排除多层原始研究** 潘特（[[Argument_Pant_2014_VisibleEvidence|Pant, 2014, pp. 138–139]]）指出，效应量 $d$ 只能刻画单一自变量对单一因变量的双变量关联，导致许多采用多层纵向复杂建模的高水平研究因未报告双变量统计量而被元分析排除，如家庭作业领域在控制瑞士学校轨道与先前成绩后即发生效应消失与因果反转（Cooper et al., 2006 对比 Trautwein et al., 2009）。
 > - **误用风险与[[Category Mistake|范畴错误]]批判** 
 >   1. **[[Epistemology|认识论]]与存在论范畴错误** 将学习简化为可见的即时效应量快照，混淆了短期测验表现与长周期终身心智成长，演化为[[Cognitive Capitalism|认知资本主义]]对教师与学生的数字规训（[[Argument_Larsen_2019_EducSci|Larsen, 2019, pp. 1–4, 10]]；[[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023]]）。
 >   2. **现状均值误读与处方化移植** 将高聚合效应量均值直接等同于既定教学发展潜能，或在缺乏本土检验与[[Subject Didactics|学科教学法]]转译的情况下当作直接操作配方照搬（[[Argument_Meyer_2014_InterpretingData|Meyer, 2014, pp. 119–120, 123–124, 131]]）。
@@ -281,6 +282,7 @@ updated: 2026-12-04
 > | 医学经典大规模 RCT 政策意义对照（低剂量阿司匹林预防心肌梗死；22,071 名医生） | Cohen's $d = 0.07$（每千人净预防 34 起死亡） | [[Argument_Snook_2009_NZJES\|Snook et al. (2009)]]（引述 Physicians' Health Study, 1988） |
 > | [[Homework\|家庭作业]] 5 项元分析整体及学段调节：整体 / 小学 / 高中（161 项研究） | Cohen's $d = 0.29$ / $0.15$ / $0.64$ | [[Argument_Snook_2009_NZJES\|Snook et al. (2009)]] |
 > | 家庭作业学科与学生能力亚组：数学 / 科学 / 高能力 / 低能力 | Cohen's $d = 0.32$ / $0.27$ / $0.37$ / $0.21$ | [[Argument_Snook_2009_NZJES\|Snook et al. (2009)]] |
+> | [[Direct Instruction\|直接教学]] 4 项元分析无加权均值 vs. 按原始研究数加权重算（含 Borman et al., 2003, $k = 232, d = 0.21$） | Cohen's $d = 0.59 \to 0.39$（跌破 $0.40$ 门槛） | [[Argument_Pant_2014_VisibleEvidence\|Pant (2014, pp. 143–144)]] |
 
 > [!entry-map] 相关条目
 >
@@ -316,3 +318,4 @@ updated: 2026-12-04
 > - [[Argument_Rolff_2014_SchoolStructure|Rolff (2014)]] — 剖析孤立变量效应量（如能力分流 $d = 0.11$、班级规模 $d = 0.21$）在制度语境、教育公平后果、学段阈值与学校系统协同效应上的解释盲区（pp. 68–76）。
 > - [[Argument_Kremers_2014_CooperativeLearning|Kremers (2014)]] — 解析[[Cooperative Learning|合作学习]]效应量（$d = 0.41\text{–}0.59$）在成就测度窄化下的解释局限，并论证单一因子效应量不可简单算术相加，须置于非加性“强效因子束”交互机制中理解（pp. 78–79, 82–84）。
 > - [[Argument_Reiss_Bernhard_2014_MathematicsEducation|Reiss and Bernhard (2014)]] — 剖析算术平均汇总正负效应量如何掩盖问题本位学习在深层理解与浅层概念上的结果分化（pp. 90, 95–96）。
+> - [[Argument_Pant_2014_VisibleEvidence|Pant (2014)]] — 剖析双变量效应量 $d$ 排斥多层纵向研究的简化代价（Cooper et al., 2006 对比 Trautwein et al., 2009），并以直接教学加权重算（$0.59 \to 0.39$）揭示未加权均值敏感性（pp. 137–139, 143–144）。

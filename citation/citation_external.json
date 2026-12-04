@@ -50108,7 +50108,8 @@
         "wiki/arguments/journal-articles/European Educational Research Journal/Argument_Møller_2017_EERJ.md",
         "wiki/concepts/instruction-pedagogy/Inclusive Education.md",
         "wiki/concepts/research-methodology/Critique of Meta-analysis.md",
-        "wiki/concepts/research-methodology/Interaction Effect.md"
+        "wiki/concepts/research-methodology/Interaction Effect.md",
+        "wiki/methods/quantitative/Randomised Controlled Trials.md"
       ],
       "title": "Comment: Educational research: The hardest science of all"
     },
@@ -54684,6 +54685,7 @@
         "wiki/concepts/educational-policy-reform/Educational Evidence Clearinghouses.md",
         "wiki/concepts/instruction-pedagogy/Direct Instruction.md",
         "wiki/concepts/research-methodology/Critique of Meta-meta-analysis.md",
+        "wiki/methods/quantitative/Effect Size.md",
         "wiki/persons/germany/Hans Anand Pant.md"
       ],
       "title": "Comprehensive school reform and achievement: A meta-analysis"
@@ -73620,7 +73622,8 @@
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Pant_2014_VisibleEvidence.md",
         "wiki/concepts/instruction-pedagogy/Homework.md",
         "wiki/concepts/research-methodology/Critique of Meta-analysis.md",
-        "wiki/concepts/research-methodology/Interaction Effect.md"
+        "wiki/concepts/research-methodology/Interaction Effect.md",
+        "wiki/methods/quantitative/Longitudinal Study.md"
       ],
       "title": "Does Homework Improve Academic Achievement? A Synthesis of Research 1987-2003"
     },
@@ -214087,6 +214090,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Pant_2014_VisibleEvidence.md",
+        "wiki/methods/quantitative/Meta-analysis.md",
         "wiki/persons/us/Robert Slavin.md"
       ],
       "title": "Perspectives on evidence-based research in education: What works? Issues in synthesizing educational program evaluations"
@@ -229591,7 +229595,8 @@
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Pant_2014_VisibleEvidence.md",
         "wiki/concepts/instruction-pedagogy/Homework.md",
         "wiki/concepts/research-methodology/Critique of Meta-analysis.md",
-        "wiki/concepts/research-methodology/Interaction Effect.md"
+        "wiki/concepts/research-methodology/Interaction Effect.md",
+        "wiki/methods/quantitative/Longitudinal Study.md"
       ],
       "title": "Chameleon effects in homework research: The homework-achievement association depends on the measures used and the level of analysis chosen"
     },

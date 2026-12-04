@@ -53,7 +53,7 @@ related_facts:
 confidence: medium
 status: active
 created: 2026-07-09
-updated: 2026-12-02
+updated: 2026-12-04
 ---
 
 ---
@@ -117,7 +117,7 @@ updated: 2026-12-02
 ---
 
 > [!method-fit] 适用判断
-> - **适合使用** 需要建立[[Causality|因果关系]]与个体层面行为动态分析（Ruspini, 2002, p. 71）；需要观察时间序列上的[[Emergence|涌现]]模式、识别典型发展轨迹并区分真实变化与偶然事件；需要结合数值与质性数据构建复杂行为模型的研究。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch13|(Cohen et al., 2011, Ch. 13, pp. 268–272)]]
+> - **适合使用** 需要建立[[Causality|因果关系]]与个体层面行为动态分析（Ruspini, 2002, p. 71）；需要观察时间序列上的[[Emergence|涌现]]模式、识别典型发展轨迹并区分真实变化与偶然事件；需要结合数值与质性数据构建复杂行为模型，或通过控制先前成绩与学校分轨层级来检验双变量[[Meta-analysis|元分析]]可能掩盖的因果反转（[[Argument_Pant_2014_VisibleEvidence|Pant, 2014, pp. 138–139]]）。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch13|(Cohen et al., 2011, Ch. 13, pp. 268–272)]]
 > - **谨慎使用** 时间框架与预算有限的项目（纵向研究耗时且昂贵）；[[Attrition|样本流失]]风险极高的流动或弱势群体；需要快速产出结论的政策评估。
 > - **不适合使用** 仅需总体单一时刻快照的描述性研究（[[Cross-sectional Study|横截面研究]]更合适）；无法维持多轮连续追踪或测量标准在时间上难以保持一致的情境。
 
@@ -146,3 +146,4 @@ updated: 2026-12-02
 > - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch13|Cohen et al. (2011, Ch. 13)]] — 系统论述纵向研究的定义、前瞻性与回溯性分类、队列/面板/趋势比较及样本流失与记忆威胁。
 > - [[Argument_Trautwein_2007_CEP|Trautwein and Lüdtke (2007)]] — 采用两波前瞻性面板追踪，分离[[Epistemological Beliefs|认识论信念]]发展中的自我选择与[[Disciplinary Socialization|学科社会化]]效应。
 > - [[Argument_RoyalSociety_2026_ScienceForSociety_Ch01|The Royal Society (2026, Ch. 1)]]；[[Argument_RoyalSociety_2026_ScienceForSociety_Ch06|Ch. 6]] — 分别依托[[UK Science Education Tracker|SET]]多轮监测与三轮趋势调查追踪科学实验频率及[[Public Engagement with Science|公众科学参与]]变化。
+> - [[Argument_Pant_2014_VisibleEvidence|Pant (2014)]] — 以 Trautwein et al. (2009) 瑞士多层纵向研究对照 Cooper et al. (2006) 家庭作业元分析，证实控制学校轨道与先前成绩可揭示双变量汇总掩盖的层级混淆与因果反转（pp. 138–139）。

@@ -359,8 +359,8 @@ updated: 2026-12-04
 ---
 
 > [!method-fit] 适用判断
-> - **适合使用** 对针对同一实质[[Research Question|研究问题]]的多项定量因果评估或[[Correlational Research|相关性研究]]进行系统[[Research Synthesis|证据综合]]、量化干预措施的平均[[Effect Size|效应量]]、检验[[Construct|理论构念]]与情境[[Variable|变量]]的[[Interaction Effect|调节效应]]（[[Argument_Higgins_2016_ROE|Higgins, 2016]]；[[Argument_Abrami_2015_RER|Abrami et al., 2015]]）。
-> - **谨慎使用** 纳入文献存在高度测量工具[[Heterogeneity|异质性]]（自编 vs 标准化测验）、对照组条件差异巨大（活跃对照 vs [[Business as Usual|照常教学]]）、或底层文献高度重叠的二阶综合（[[Argument_Wecker_2016_ZfE|Wecker et al., 2016]]；[[Argument_Kalmendal_2025_PsyArXiv|Kalmendal et al., 2025]]）。
+> - **适合使用** 对针对同一实质[[Research Question|研究问题]]的多项定量因果评估或[[Correlational Research|相关性研究]]进行系统[[Research Synthesis|证据综合]]、量化干预措施的平均[[Effect Size|效应量]]、检验[[Construct|理论构念]]与情境[[Variable|变量]]的[[Interaction Effect|调节效应]]（[[Argument_Higgins_2016_ROE|Higgins, 2016]]；[[Argument_Abrami_2015_RER|Abrami et al., 2015]]）；在多重背景与普遍交互成为常态的教育领域，元分析尤其适合作为探索调节性情境条件的起点及破除缺乏实证支撑的政策迷思（[[Argument_Pant_2014_VisibleEvidence|Pant, 2014, pp. 138, 144–145]]）。
+> - **谨慎使用** 纳入文献存在高度测量工具[[Heterogeneity|异质性]]（自编 vs 标准化测验）、对照组条件差异巨大（活跃对照 vs [[Business as Usual|照常教学]]）、或底层文献高度重叠的二阶综合（[[Argument_Wecker_2016_ZfE|Wecker et al., 2016]]；[[Argument_Kalmendal_2025_PsyArXiv|Kalmendal et al., 2025]]）；严格仅纳随机对照试验的单因素疗效证实取向仅适用于界定清晰、范围狭窄且按统一标准推行的项目（如标准化阅读障碍辅导方案；[[Argument_Pant_2014_VisibleEvidence|Pant, 2014, pp. 144–145]]）。
 > - **不适合使用** [[Primary and Secondary Documents|原始文献]]数量稀少且质量低下（“垃圾进，垃圾出”；Eysenck, 1978; Slavin, 1984）、研究构念严重泛化不可[[Commensuration|通约]]、或企图以此直接取代对微观课堂教学机制的质性反思与个别化[[Professional Judgment|专业判断]]（[[Argument_Larsen_2019_EducSci|Larsen, 2019]]；[[Argument_Terhart_2011_JCS|Terhart, 2011]]）。
 
 ---
@@ -372,6 +372,7 @@ updated: 2026-12-04
 > 4. **统计独立性** 同一研究的多个效应量相关，按独立处理会低估[[Standard Error|标准误]] (Cheung, 2014)。
 > 5. **平均效应掩盖[[Heterogeneity|异质性]]** 平均[[Effect Size|效应量]]不回答“对谁、在何种情境下有效”，Kluger and DeNisi (1996) 的反馈研究中约 38% 的效应为负 ([[Argument_Wiliam_2019_ERE|Wiliam, 2019]])。布吕格尔曼（[[Argument_Brugelmann_2014_LocalPractice|Brügelmann, 2014, pp. 44–45]]）强调教学方法内部的方差离散度远超方法之间的均值差异，且同质性分类标准的自相矛盾（如开放教学 $d = 0.01$ 对比非指导性教学 $d = 0.54$）进一步暴露宏观平均指标的局限。
 > 6. **[[Policy Translation|政策转译]]** 效应量排行榜与二阶聚合会放大上述问题 ([[Argument_Terhart_2011_JCS|Terhart, 2011]]; [[Argument_Wrigley_2019_ERE|Wrigley & McCusker, 2019]])。
+> 7. **双变量简化与排斥高水平多变量研究** 潘特（[[Argument_Pant_2014_VisibleEvidence|Pant, 2014, pp. 138–139]]）指出，效应量 $d$ 只能刻画单一自变量对单一结果变量的双变量关系，致使许多采用多层纵向复杂建模的优质原始研究因未报告双变量统计量而被排除；家庭作业案例（Cooper et al., 2006 对比 Trautwein et al., 2009）证明，忽略学校轨道与先前成绩等多层调节变量会诱发因果反转，须结合 [[Best Evidence Synthesis|最佳证据综合]]（Slavin, 2008）与精细单篇研究交叉校验。
 >
 > 各项局限的论证、案例与支持者回应见 [[Critique of Meta-analysis]]；二阶综合特有的问题见 [[Critique of Meta-meta-analysis]]。
 
@@ -423,6 +424,7 @@ updated: 2026-12-04
 > - [[Argument_Rolff_2014_SchoolStructure|Rolff (2014)]] — 检视 Hattie (2009) 中学校结构变量的元分析证据库，指出其几乎全采自实行[[Gesamtschule|综合中学]]体制的英语国家、缺乏早期分轨数据，论证跨体制外推元分析结论的制度边界（pp. 67–69）。
 > - [[Argument_Kremers_2014_CooperativeLearning|Kremers (2014)]] — 审读《可见的学习》中[[Cooperative Learning|合作学习]]与小组学习元分析数据（如 4 项元分析对比个人学习 $d = 0.59$），指出单一成就测度盲区与因子非加性交互（[[Effective Factor Bundle|强效因子束]]）对元分析效应解读的制约（pp. 78–79, 82–84）。
 > - [[Argument_Reiss_Bernhard_2014_MathematicsEducation|Reiss and Bernhard (2014)]] — 批判单纯依赖文献关键词聚合的元分析盲区，对照 Seidel and Shavelson (2007) 论证理论模型驱动合成的解释优势（pp. 97–98）。
+> - [[Argument_Pant_2014_VisibleEvidence|Pant (2014)]] — 剖析双变量效应量排斥高水平多层原始研究的简化代价（家庭作业反例），界定教育元分析作为调节探索起点与破除迷思工具的适用边界（pp. 135–139, 144–145）。
 > - [[Argument_Knogler_2025_BB|Knogler et al. (2025)]] — 评析数字化数理教学元分析（$k = 92$），展示清算中心如何依据高信度元分析提炼决策参数并构建面向教师教育的循证中介转化范式。
 > - [[Argument_Zhao_2025_JIntell|Zhao et al. (2025)]] — 运用随机效应模型综合 29 项实验（$g = 0.609$），评估[[Generative Artificial Intelligence|生成式人工智能]]对[[Higher-Order Thinking Skills|高阶思维]]的促进效应并检验干预时长与学段调节效应。
 > - [[Argument_Chen_Cheung_2025_ERR|Chen and Cheung (2025)]] — 开展生成式人工智能[[Collaborative Learning|协作学习]]元分析（57 项实验），控制前测基线等效性评估综合效应并以剪补法校正发表偏倚。

@@ -4,7 +4,7 @@ aliases:
   - Slavin, R.
   - 罗伯特·斯莱文
   - 罗伯特·斯拉文
-summary: "美国著名教育心理学家、证据本位教育改革（EBR）奠基人与 Success for All 联合创始人，创立最佳证据百科（BEE），确立了严格实验评估、基线等效门槛与循证政策激励的现代范式。"
+summary: "美国著名教育心理学家、证据本位教育改革（EBR）开创者与 Success for All 联合创始人，创立最佳证据百科（BEE），确立了严格实验评估、基线等效门槛与循证政策激励的现代范式。"
 type: person
 cssclasses:
   - person-page
@@ -81,16 +81,14 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-05-01'
-updated: 2026-11-19
+updated: 2026-12-04
 ---
-
-（罗伯特·斯拉文）
 
 ---
 
 > [!person-profile] 人物档案
 > - **身份位置** 美国约翰霍普金斯大学（Johns Hopkins University）教育研究与改革中心（CRRE）主任，教育心理学家，2018 年美国心理学会（APA）第 15 分会 **E. L. Thorndike 终身成就奖** 获得者。
-> - **核心角色** 当代 **[[Evidence-Based Education\|证据本位教育]]改革（[[Evidence-Based Reform\|EBR]]）运动的最核心倡导者与奠基人**，[[Success for All]] 整体学校改革联合创始人；推动教育实证研究摆脱“主观时尚钟摆”，确立以医学[[Clinical Trial\|临床试验]]为蓝本的[[Causality\|因果推断]]、实验评估与[[Meta-analysis\|元分析]]标准体系。
+> - **核心角色** 当代 **[[Evidence-Based Education\|证据本位教育]]改革（[[Evidence-Based Reform\|EBR]]）运动的最核心倡导者与开创者**，[[Success for All]] 整体学校改革联合创始人；推动教育实证研究摆脱“主观时尚钟摆”，确立以医学[[Clinical Trial\|临床试验]]为蓝本的[[Causality\|因果推断]]、实验评估与[[Meta-analysis\|元分析]]标准体系。
 > - **代表贡献** 创立全美实施规模最大的循证[[Reading Programs|阅读项目]]之一 [[Success for All]]；创办[[Best Evidence Encyclopedia\|最佳证据百科全书]]（[[Best Evidence Encyclopedia\|BEE]]）与 [[Evidence for ESSA]] 平台；确立元分析方法学准入标准（[[Sample Size Determination\|样本量]] $\ge 15$、基线等效 $d < 0.25$、严禁自利性测验）（Slavin & Smith, 2009; Cheung & Slavin, 2013, 2016）；深远影响了包括 [[Argument_Chen_Cheung_2025_ERR\|Chen and Cheung (2025)]] 在内的新一代智能教育循证评价。
 
 > [!citation-card] 21 世纪教育研究的跨行业科学转型
@@ -103,9 +101,9 @@ updated: 2026-11-19
 > [!timeline] 生平与职涯
 > - **1970–1980 年代 — [[Cooperative Learning\|合作学习]]与 [[Success for All]] 创立** 获得约翰霍普金斯大学博士学位并任教；与妻子 [[Nancy Madden]] 共同创立 [[Success for All]]（SFA）整体学校改革模式，在全美推广合作学习与弱势儿童[[Early Reading Intervention\|早期阅读干预]]。
 > - **2002 — 提出“[[Evidence-Based Education\|证据本位教育]]改革”纲领** 在 [[American Educational Research Association\|AERA]] 发表 Dewitt Wallace-Reader's Digest 杰出讲座（[[Argument_Slavin_2002_ER\|Slavin, 2002]]），正式提出“[[Evidence-Based Reform\|证据本位改革]]”（EBR）概念，呼应美国《[[No Child Left Behind Act 2001\|不让一个孩子掉队法案]]》（[[No Child Left Behind Act 2001\|NCLB]]）与[[Institute of Education Sciences\|教育科学研究院]]（IES）建立的因果评估标准。
-> - **2007–2015 — 创立 [[Best Evidence Encyclopedia\|BEE]] 与深化方法学标准** 创办最佳证据百科全书（[[Best Evidence Encyclopedia\|BEE]]）；系统发布[[Meta-analysis\|元分析]]方法学规范（Slavin, 2008; Slavin & Smith, 2009），与长期合作者 [[Alan C. K. Cheung]] 联手发表一系列关于教育技术与中小学阅读/数学干预的大规模元分析。
+> - **2007–2015 — 创立 [[Best Evidence Encyclopedia\|BEE]] 与深化方法学标准** 创办最佳证据百科全书（[[Best Evidence Encyclopedia\|BEE]]）；系统发布[[Meta-analysis\|元分析]]方法学规范（Slavin, 2008; Slavin & Smith, 2009），与长期合作学者 [[Alan C. K. Cheung]] 联手发表一系列关于教育技术与中小学阅读/数学干预的大规模元分析。
 > - **2015–2018 — [[Every Student Succeeds Act\|ESSA]] 证据法治化与荣膺 Thorndike 终身成就奖** 深度参与《每个学生都成功法案》（ESSA）四级[[Evidence Standards\|证据标准]]的政策制定，创立 [[Evidence for ESSA]] 平台；2018 年荣获 APA 桑代克终身成就奖并发表总结性演讲（[[Argument_Slavin_2019_EducPsychol\|Slavin, 2019]]）。
-> - **2021 — 逝世与学术遗产的延续** 2021 年 4 月逝世。逝世前与张志强、[[Tengteng Zhuang\|庄腾腾]]联合在 *ECNU Review of Education* 发表特刊论文（[[Argument_Slavin_2021_ECNUROE\|Slavin et al., 2021]]），系统回应华语学界对[[Positivism\|实证主义]]的质疑；其确立的严格基线等效与元分析准入规程，持续作为后续学者（如 [[Argument_Chen_Cheung_2025_ERR\|Chen & Cheung, 2025]]）评估前沿 AI 教育干预的核心方法基准。
+> - **2021 — 逝世与学术遗产的延续** 2021 年 4 月逝世。逝世前与张志强、[[Tengteng Zhuang\|庄腾腾]]联合在 *ECNU Review of Education* 发表特刊文章（[[Argument_Slavin_2021_ECNUROE\|Slavin et al., 2021]]），系统回应华语学界对[[Positivism\|实证主义]]的质疑；其确立的严格基线等效与元分析准入规程，持续作为后续学者（如 [[Argument_Chen_Cheung_2025_ERR\|Chen & Cheung, 2025]]）评估前沿 AI 教育干预的核心方法基准。
 
 ---
 
@@ -115,7 +113,7 @@ updated: 2026-11-19
 >   - **代表著作** Slavin, R. E., & Madden, N. A. (2013). *[[Success for All]] at 27: New developments in whole-school reform*.
 >   - **关键概念／方法** [[Success for All]]、合作学习（Cooperative Learning）。
 >   - **阶段特征** 强调结构化、全校统整的课程干预与实验评估，在全美 48 个州超 1,500 所学校落地实施（$ES = +0.41$）。
-> - **2000–2015 年 — [[Evidence-Based Reform\|证据本位改革]]（EBR）体系奠基与方法学规范确立**
+> - **2000–2015 年 — [[Evidence-Based Reform\|证据本位改革]]（EBR）体系确立与方法学规范建构**
 >   - **核心问题** 克服教育研究中无休止的“理论主观辩难与时尚钟摆”，建立可验证、可复制的因果[[Chain of Evidence\|证据链]]条。
 >   - **代表著作** 
 >     - Slavin, R. E. (2002). [[Evidence-Based Education]] policies: Transforming educational practice and research. *Educational Researcher*, 31(7), 15–21. [[Argument_Slavin_2002_ER\|(Slavin, 2002)]]
@@ -132,17 +130,17 @@ updated: 2026-11-19
 >   - **关键概念／方法** ESSA 2015 [[Evidence Standards]]、三条件框架（有效项目、可信审查、政策激励）。
 >   - **阶段特征** 坚定捍卫证据本位教育对公共决策的治理价值，强调 RCT 虽非全部，但绝不可被虚无主义否定。
 > - **2021 至今 — 方法论规程的长期学术遗产**
->   - **核心影响** 其确立的 $d < 0.25$ 基线门槛和基准[[Effect Size\|效应量]]认知（教育真实干预效应通常收敛于 $0.20–0.40$），成为 [[Argument_Chen_Cheung_2025_ERR\|Chen and Cheung (2025)]] 破解生成式 AI 元分析虚高估计的方法学中流砥柱。[[Argument_Chen_Cheung_2025_ERR\|(Chen & Cheung, 2025, pp. 8, 15)]]
+>   - **核心影响** 其确立的 $d < 0.25$ 基线门槛和基准[[Effect Size\|效应量]]认知（教育真实干预效应通常集中在 $0.20–0.40$），成为 [[Argument_Chen_Cheung_2025_ERR\|Chen and Cheung (2025)]] 破解生成式 AI 元分析虚高估计的方法学中流砥柱。[[Argument_Chen_Cheung_2025_ERR\|(Chen & Cheung, 2025, pp. 8, 15)]]
 
 ---
 
-> [!claim] 核心思想
-> Slavin 的核心思想归结为教育改革的 **“循证累积[[Paradigm\|范式]]”** 教育要摆脱意识形态与未经检验的教学时尚钟摆，就必须像现代医学一样，建立在对**具体项目**（而非抽象原则）的**严谨实验比较（偏好[[Random Assignment\|随机分配]]与基线严格等价的准实验）** 基础之上；通过“大量验证项目、公信证据审查机构、法律与财政政策激励”三者合力，推动教育系统实现稳定、不可逆的持续进步。[[Argument_Slavin_2002_ER\|(Slavin, 2002)]]; [[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019)]]; [[Argument_Slavin_2021_ECNUROE\|(Slavin et al., 2021)]]
-
-> [!citation-card] 实验规模与不可逆教育进步
-> 只有当我们每年在教育实践的各个领域开展数十项或数百项经过随机化或严谨匹配的实验时，我们才能开始取得稳定、不可逆转的真正进步。在此之前，我们不过是在教育时尚的钟摆上随波逐流。[[Argument_Slavin_2002_ER\|(Slavin, 2002, p. 19)]]
+> [!person-thesis] 主张一｜以具体项目的严谨实验比较与三条件制度合力取代教育时尚钟摆
+> Slavin 的核心思想归结为教育改革的循证累积[[Paradigm\|范式]]：教育要摆脱意识形态与未经检验的教学时尚钟摆，必须像现代医学一样，建立在对具体项目（有别于抽象原则）的严谨实验比较（偏好[[Random Assignment\|随机分配]]与基线严格等价的准实验）基础之上；通过大量验证项目、公信证据审查机构、法律与财政政策激励三者合力，推动教育系统实现稳定、不可逆的持续进步。[[Argument_Slavin_2002_ER\|(Slavin, 2002)]]; [[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019)]]; [[Argument_Slavin_2021_ECNUROE\|(Slavin et al., 2021)]]
 >
-> *Once we have dozens or hundreds of randomized or carefully matched experiments going on each year on all aspects of educational practice, we will begin to make steady, irreversible progress. Until then, we are merely riding the pendulum of educational fashion.*
+> > [!thesis-quote] 《循证教育政策》（*Educational Researcher*, 2002）
+> > 只有当我们每年在教育实践的各个领域开展数十项或数百项经过随机化或严谨匹配的实验时，我们才能开始取得稳定、不可逆转的真正进步。在此之前，我们不过是在教育时尚的钟摆上随波逐流。[[Argument_Slavin_2002_ER\|(Slavin, 2002, p. 19)]]
+> >
+> > *Once we have dozens or hundreds of randomized or carefully matched experiments going on each year on all aspects of educational practice, we will begin to make steady, irreversible progress. Until then, we are merely riding the pendulum of educational fashion.*
 
 ---
 
@@ -150,16 +148,16 @@ updated: 2026-11-19
 > - **理论路径** 提出并完善[[Evidence-Based Education\|证据本位教育]]改革理论，确立三条件框架与渐进累积改良模型。
 > - **方法路径** 制定了一阶与[[Meta-meta-analysis\|二阶元分析]]的方法学筛查规范（强制剔除 $d \ge 0.25$ 基线不平衡、每组[[Sample Size Determination\|样本量]]必须 $\ge 15$、排除开发者自制测验以防高估），这一规范被美国 [[What Works Clearinghouse\|WWC]] 及新一代教育技术实证学者严格继承。
 > - **政策路径** 直接促成了美国联邦两代教育法案（NCLB 2001 的“科学本位研究”要求与 ESSA 2015 的四级证据层级绑定），使数十亿美元的 [[Title I of the Elementary and Secondary Education Act\|Title I]] 联邦学校改善拨款必须依据实证等级投放。
-> - **实践路径** 创办的 [[Success for All]] 惠及全美百万计的贫困与弱势学生；创建的 [[Best Evidence Encyclopedia\|BEE]] 与 [[Evidence for ESSA]] 成为全[[Philosophical Aesthetics|美学]]区学监与校长采购教学方案的首选指南。
+> - **实践路径** 创办的 [[Success for All]] 惠及全美百万计的贫困与弱势学生；创建的 [[Best Evidence Encyclopedia\|BEE]] 与 [[Evidence for ESSA]] 成为全美国学区学监与校长采购教学方案的首选指南。
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Chen_Cheung_2025_ERR\|Chen and Cheung (2025)]] — 合作者[[Alan C. K. Cheung\|张志强]]等严格沿用 Slavin 的样本量（$n \ge 15$）与基线等效（$d < 0.25$）准入规程开展生成式 AI [[Meta-analysis\|元分析]]，证实了教育技术在剔除虚假高估后的真实基准效应。
+> - [[Argument_Chen_Cheung_2025_ERR\|Chen and Cheung (2025)]] — 合作学者[[Alan C. K. Cheung\|张志强]]等严格沿用 Slavin 的样本量（$n \ge 15$）与基线等效（$d < 0.25$）准入规程开展生成式 AI [[Meta-analysis\|元分析]]，证实了教育技术在剔除虚假高估后的真实基准效应。
 
 ---
 
 > [!person-network] 关系网络
 > - **学术与事业终身伴侣** [[Nancy Madden\|Nancy A. Madden]] — 共同创立 [[Success for All]] 基金会与约翰霍普金斯大学 CRRE。
-> - **核心学术合作者** [[Alan C. K. Cheung]]（张志强） — 长期在 JHU CRRE 合作，共同发表大规模实验总结、教育技术[[Meta-analysis\|元分析]]，并联合推进全球循证改革国际对话。
+> - **核心学术合作学者** [[Alan C. K. Cheung]]（张志强） — 长期在 JHU CRRE 合作，共同发表大规模实验总结、教育技术[[Meta-analysis\|元分析]]，并联合推进全球循证改革国际对话。
 > - **学术论敌／批评学者** [[Gert Biesta]]（格特·比斯塔） — 欧洲人文主义教育哲学家，批评 Slavin 的[[Positivism\|实证主义]]将教育技术化、规训化，忽视了教育的目的与价值维度。
 > - **学术论敌／批评学者** [[Robert Cowen]] — 比较教育学者，批评[[Evidence-Based Reform\|证据本位改革]]沦为官僚机构控制学校的技术外衣。
 
@@ -196,4 +194,4 @@ updated: 2026-11-19
 > | [[Best Evidence Encyclopedia]] | 事实 | 创立并运营的免费独立教育实证研究系统评价平台。其创办的 BEE 则成为与之竞争并互补的独立学术清算中心。 |
 > | [[Baseline Standardized Mean Difference]] | 方法 | 确立为元分析准入与协变量校正的硬性方法学门槛（$d < 0.25$）。 |
 > | [[What Works Clearinghouse]] | 事实 | WWC 审查手册与标准体系的思想先驱与技术参与者。 |
-> | [[Alan C. K. Cheung]] | 人物 | 跨越数十年的核心学术合作者，共同推进教育技术[[Meta-analysis\|元分析]]与华语传播。 |
+> | [[Alan C. K. Cheung]] | 人物 | 跨越数十年的核心学术合作学者，共同推进教育技术[[Meta-analysis\|元分析]]与华语传播。 |

@@ -477,6 +477,7 @@ updated: 2026-12-04
 > - [[Argument_Reiss_Bernhard_2014_MathematicsEducation|Reiss & Bernhard, 2014]] — 德语区数学教学论审读：以问题解决为例剖析 `problem-solving teaching`（$d = 0.61$）与 `problem-based learning`（$d = 0.15$）排名悬殊背后的关键词宽泛归类与算术平均抵消机制，指出英语国家师培样本排名难以直接外推至德国（pp. 89–98）。
 > - [[Argument_Demantowsky_Waldis_2014_HistoryEducation|Demantowsky & Waldis, 2014]] — 德语区[[History Didactics|历史教学论]]审读：指出《可见的学习》在历史学科中的实证覆盖稀疏与学科[[Domain Specificity|领域特异性]]缺口，揭示可见性与反馈等一般原则须经历史学科化改造方可在历史课堂落地（pp. 101–116）。
 > - [[Argument_Meyer_2014_InterpretingData|Meyer, 2014]] — 德语一般教学论审读：将哈蒂定性为“实用主义改革教育学者”与资料收集者（Sammler），指出其排斥[[Qualitative Research|质性研究]]与底层剔除说明缺漏，批评其混淆现状均值（Ist-Stand）测度与教学潜能，并依托教学分析与学习脚手架补足内容结构与规范依据（pp. 117–128）。
+> - [[Argument_Pant_2014_VisibleEvidence|Pant, 2014]] — 德语教育实证方法学审读：区分《可见的学习》的战略警钟价值与二阶汇总缺陷，揭露其跳过元分析间异质性披露、忽略缺失标准误且未按原始研究数加权，以直接教学加权重算（$0.59 \to 0.39$，跌破 $0.40$ 门槛）与归纳教学数值矛盾（$0.06$ 对比 $0.33$）警示排行榜敏感性（pp. 134–145）。
 > - [[Argument_Allerup_2015_Paideia|Allerup, 2015]] — 效应量排名[[Sample Size Determination|样本量]]依赖、[[Confidence Interval|置信区间]]缺失与[[Socioeconomic Status|社会经济背景]]控制批评。
 > - [[Argument_Wecker_2016_ZfE|Wecker et al., 2016]] — 推导两级固定效应代数等价性定理与六步规程，以 Eisenstaedt（10倍虚增）、Haas（权重削减53%）及 Olson & Wisher（93%重叠致排名雪崩）实证解构超级元分析可行性。
 > - [[Argument_Bergeron_2017_MJE|Bergeron & Rivard, 2017]] — 统计学视角审查：CLES 负概率初等计算错误、基线反转致效应量解释颠覆、受控数值模拟证实三类有效公式排名彻底相反、相关向均值差换算极值爆炸（$r=0.196 \to d=0.40$ 仅解释 3.85% 方差）及伪科学定性。

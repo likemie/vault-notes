@@ -201,7 +201,7 @@ related_instruments:
 confidence: high
 status: active
 created: 2026-06-14
-updated: 2026-11-15
+updated: 2026-12-04
 ---
 
 > [!def] Randomised Controlled Trials
@@ -214,7 +214,7 @@ updated: 2026-11-15
 > - **输出形式** 标准化[[Effect Size|效应量]]估计、[[Statistical Significance|统计显著性]]检验结果、干预-对照比较。
 
 > [!dev-timeline] 历史演进与建制化历程
-> - **1904–1980s — 起源与医学奠基** 从流行病学随机分组萌芽到阿司匹林心脏病试验，医学循证试验的确立推动了[[Causality|因果推断]]规范化，为教育评估奠定[[Meta-analysis|元分析]]与效应量统计基础。
+> - **1904–1980s — 起源与医学确立** 从流行病学随机分组萌芽到阿司匹林心脏病试验，医学循证试验的确立推动了[[Causality|因果推断]]规范化，为教育评估奠定[[Meta-analysis|元分析]]与效应量统计基础。
 >
 >   *医学循证经验推动因果推断规范化与元分析计量基础的确立。*
 >
@@ -353,7 +353,7 @@ updated: 2026-11-15
 ---
 
 > [!method-fit] 适用判断
-> - **适合使用** 评估界定清晰、可标准化交付的教学干预、课程包、技术辅助工具或结构化辅导的因果效能；当[[Research Ethics\|研究伦理]]允许[[Random Assignment\|随机分配]]、[[Sample Size Determination\|样本量]]足以保证统计功效（MDES）、且能在班级或学校层面控制干预污染时（[[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald & Nevill, 2021, pp. 54–56]]; [[Argument_Kraft_2023_ER\|Kraft, 2023, p. 185]]）。
+> - **适合使用** 评估界定清晰、可标准化交付的教学干预、课程包、技术辅助工具或结构化辅导的因果效能（如面向阅读障碍儿童、按统一标准全国推行的窄域标准化阅读辅导方案；[[Argument_Pant_2014_VisibleEvidence\|Pant, 2014, pp. 144–145]]）；当[[Research Ethics\|研究伦理]]允许[[Random Assignment\|随机分配]]、[[Sample Size Determination\|样本量]]足以保证统计功效（MDES）、且能在班级或学校层面控制干预污染时（[[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald & Nevill, 2021, pp. 54–56]]; [[Argument_Kraft_2023_ER\|Kraft, 2023, p. 185]]）。
 > - **谨慎使用** 复杂组织变革或系统性政策评估（如学区重组、教师编制改革、高中排课作息调整），极易遭遇学校拒斥导致招募流产或高流失率；存在强同伴互动与溢出效应的微观课堂（违背 [[Stable Unit Treatment Value Assumption\|SUTVA]] 假设）；从高度受控的小规模[[Efficacy Trial\|效力试验]]向[[Business as Usual\|常态教学]]推广的大规模[[Effectiveness Trial\|实效试验]]阶段（需防范[[Effect Size\|效应量]]断崖式衰减与[[Implementation Fidelity\|实施保真度]]稀释）（[[Argument_Berk_2011_EvalRev\|Berk, 2011, p. 195]]; [[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald & Nevill, 2021, p. 57]]; [[Argument_Ginsberg_2024_EducPolicy\|Ginsberg et al., 2024, pp. 11–13]]）。
 > - **不适合使用** 探索性理论建构、深层意义诠释与质性文化生态研究；涉及剥夺基础受教育权益或已知救济措施的伦理禁区；宏观历史变迁、制度演化与政治经济结构性制约分析（如财政紧缩、种族隔离制度演变），将此类系统性问题强行降维为微观隔离[[Variable\|变量]]的 RCT 会造成严重的[[Epistemology\|认识论]]屏蔽（[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01\|Cohen et al., 2011, pp. 28–30]]; [[Argument_Steiner-Khamsi_2024_CE\|Steiner-Khamsi, Martens, et al., 2024, p. 548]]）。
 
@@ -382,7 +382,7 @@ updated: 2026-11-15
 
 > [!debates] 真实课堂复合干预 vs 纯净实验室 RCT 的效度论战
 > [[Cognitive Load Theory\|认知负荷理论]]学派（如 Zhang et al., 2022）指责支持探究教学的实证证据多为涵盖师训、技术工具等多重组件的宏观“项目式研究”（Program-based Studies），缺乏高度真空化的单变量实验室 RCT，并质疑常态教学（[[Business as Usual\|BAU]]）对照组的设计公平性。针对这一方法学争论，学习科学学者（[[Argument_DeJong_2023_ERR\|De Jong et al., 2023, pp. 4–6]]）展开了系统方法学辩护：
-> - **[[Meta-analysis\|元分析]]设计效应检验** Lazonder and Harmsen (2016) 对 72 项科学探究实验的元分析实证检验表明，**实验设计类型（严格 RCT vs 准实验 Quasi-experiment）对效应量大小没有统计学上的显著影响（did not influence the magnitude of the effect sizes, p. 4）**，确证探究教学增益在不同实验控制严格度下具有稳健的跨设计一致性；Alfieri et al. (2011) 基于 164 项对照研究的元分析同样证实了有指导探究优于[[Direct Instruction\|直接讲授]]。
+> - **[[Meta-analysis\|元分析]]设计效应检验** [[Argument_Lazonder_2016_RER|Lazonder and Harmsen (2016)]] 对 72 项科学探究实验的元分析实证检验表明，**实验设计类型（严格 RCT vs 准实验 Quasi-experiment）对效应量大小没有统计学上的显著影响（did not influence the magnitude of the effect sizes, p. 4）**，确证探究教学增益在不同实验控制严格度下具有稳健的跨设计一致性；Alfieri et al. (2011) 基于 164 项对照研究的元分析同样证实了有指导探究优于[[Direct Instruction\|直接讲授]]。
 > - **真实课堂严格单变量 RCT 的存在** Schuster et al. (2018) 在真实物理课堂针对完全同质的教学内容实施了严格控制的随机对照试验，直接证实在相同[[Knowledge Extent|知识范围]]与课时约束下，探究组在深层概念理解上显著超越直接讲授组。
 > - **复合干预的[[Ecological Validity\|生态效度]]辩护** 真实教育情境中的常规教学或直接讲授本身同样由示范、练习与即时反馈等复合组件构成，要求探究干预剔除技术支架与协同组件是方法学上的“双重标准”；全课程项目式研究在保持真实课堂情境的同时，提供了更高的生态效度与实践迁移力。
 
@@ -439,3 +439,4 @@ updated: 2026-11-15
 > - [[Argument_Legrand_2012_PolStud|Legrand (2012)]] — 考察英国新工党如何将以[[Random Assignment|随机分配]]为代表的美式量化评估规程成套引入“新政”福利改革，在[[Employment Retention and Advancement|就业留任与晋升]]（Employment Retention and Advancement, ERA）示范项目中实施大规模受控试验并由美方机构跨国落地。
 > - [[Argument_Wang_Barabasi_2021_Cambridge_Unit11|Wang & Barabási (2021)]] — 探讨科学学中利用随机对照试验检验学术合作成因（如哈佛医学院研讨会面对面交流将合作概率提升 75%）的因果推断范式，同时指出微观干[[Pilot Testing|预实验]]在确定性与外部效度之间的内在张力（pp. 248–251）。
 > - [[Argument_Liu_2023_NHB|Liu et al. (2023)]] — 评述科学学中通过实验室受控实验与实地随机对照试验检验机制假说的研究范式（如双盲简历实验检验性别偏误、物理空间随机匹配检验面对面交流对跨学科合作的因果促进），论证微观因果实验对确立科学学因果链条的关键价值（pp. 341–350）。
+> - [[Argument_Pant_2014_VisibleEvidence|Pant (2014)]] — 援引 Berliner (2002) 三重复杂性界分生物医学 RCT 疗效验证与教育情境，指出严格仅纳 RCT 的因果证实仅适用于极少数窄域标准化项目（如阅读障碍阅读辅导），绝大多数教育改革须依托调节探索（pp. 135–136, 144–145）。
