@@ -185,10 +185,20 @@ issuing_organization: ""
 > - **开放作答反映的一线诉求** 受访者在问卷开放补充栏位中集中补充了五类具体实务议题：促进科研成果社会价值转化、适配新兴数字与 AI 工具、将团队在项目实践中积累的经验知识整合进机构长期学习流程、疏通跨单元行政协作堵点，以及在复杂网络中担任知识经纪人的具体挑战。
 > - **公开统计呈现边界** 公开报告中完整列出了三大胜任力簇均值、29 项实践活动[[Descriptive Analysis|描述统计]]明细与 20 项高分胜任力对齐编码表；至于各簇聚合指数的 Cronbach's α 精确系数及 Kruskal–Wallis、Mann–Whitney U、Friedman 与 Wilcoxon 检验的具体统计量与精确 $p$ 值，统一归档于克雷姆斯机构知识库开源数据集与配套学位文献之中，公开正文主要呈报显著性判定结果与四级经验组中位数。
 
-> [!figure]- 图1：探索性序列混合方法研究设计总览
-> ![](https://img.mylikemie.icu/sources/Hofinghoff_Oliveira_2026_JRMA/figures/Hofinghoff_Oliveira_2026_JRMA_Fig1_Exploratory_Sequential_Design.jpg)
+> [!logic-map] 图 1 复刻：探索性序列混合方法研究设计总览
+> ```mermaid
+> flowchart LR
+>     P1["第一阶段：质性框架分析<br>Phase 1: Qualitative Framework Analysis<br>3 套 KM 胜任力框架内容分析<br>归纳 3 大能力簇 · 编制问卷条目"] --> P2["第二阶段：量化问卷调查<br>Phase 2: Quantitative Survey<br>面向欧洲高校科研管理者标准化网调<br>N = 119 · 评估重要度 · 检验 H01–H04"] --> P3["第三阶段：整合分析与 RM Comp 映射<br>Phase 3: Integration and RM Comp Mapping<br>定性与定量综合整合<br>对照 RM Comp 判别显隐缺口 · 检验 H05"]
+>     P1 -.-> RQ1["回应 RQ1"]
+>     P2 -.-> RQ1
+>     P3 -.-> RQ23["回答 RQ2 与 RQ3"]
+> ```
 >
-> *图注：三阶段探索性序列混合方法研究路线示意图。第一阶段基于三套知识管理胜任力框架开展[[Content Analysis|内容分析]]，提炼三大胜任力簇并研制高校调查操作化条目（服务第一个[[Research Question|研究问题]]）；第二阶段对 119 名欧洲高校科研管理者施测标准化问卷并检验 H01–H04（服务第一个研究问题）；第三阶段整合定性与定量发现，将高分能力映射至 RM Comp 以识别显性、隐性与缺失表征（检验 H05，回答第二、三个研究问题）。*
+> | 维度 | 第一阶段：质性框架分析<br>Phase 1: Qualitative Framework Analysis | 第二阶段：量化问卷调查<br>Phase 2: Quantitative Survey | 第三阶段：整合分析与 RM Comp 映射<br>Phase 3: Integration and RM Comp Mapping |
+> |---|---|---|---|
+> | **方法（Method）** | 对 3 套知识管理胜任力框架开展[[Content Analysis\|内容分析]] | 面向欧洲高等教育机构科研管理者开展标准化网络调查 | 定性与定量结果整合综合 |
+> | **核心环节与产出** | • 提炼 3 大 KM 胜任力簇：<br>  – 战略与管理（Strategic & Managerial）<br>  – 技术与内容（Technical & Content-related）<br>  – 学习与文化促进（Learning & Cultural Facilitation）<br>• 完成[[Research Managers Knowledge Management Competences Survey\|问卷]]操作化编制 | • 回收 $N = 119$ 名欧洲高校科研管理者样本<br>• 覆盖欧洲多国高等教育机构<br>• 评估各项 KM 胜任力的实践重要度<br>• 实施假设检验（H01–H04） | • 将整合实证发现对照 [[European Competence Framework for Research Managers\|RM Comp]]<br>• 识别契合与表征缺口（显性、隐性与缺失三档表征）<br>• 实施假设检验（H05） |
+> | **研究问题指向** | 服务第一个[[Research Question\|研究问题]]（RQ1） | 服务第一个研究问题（RQ1） | 回答第二个与第三个研究问题（RQ2、RQ3） |
 
 ---
 

@@ -8,7 +8,7 @@ aliases:
 summary: "教师与学生在教学活动前共同明确的核心认知理解与概念迁移目标；但在新泰勒主义问责与循证政策规训下，原本指向深层认知建构的学习意图容易异化为形式主义的白板打卡与管理监控指标。"
 type: concept
 domain: "curriculum"
-related_count: 44
+related_count: 47
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -56,6 +56,8 @@ related_methods: []
 related_instruments: []
 related_persons:
   - "[[John Hattie]]"
+  - "[[Hilbert Meyer]]"
+  - "[[Wolfgang Klafki]]"
 related_facts:
   - "[[Victorian HITS and Literacy Toolkit]]"
   - "[[NZ Curriculum Refresh 2021-2026]]"
@@ -65,6 +67,7 @@ related_arguments:
   - "[[Argument_Johnson_2023_CritEduc]]"
   - "[[Argument_Hattie_2005_ACER]]"
   - "[[Argument_VonOlberg_2014_GeneralDidactics]]"
+  - "[[Argument_Meyer_2014_InterpretingData]]"
   - "[[Argument_Knudsen_2017_NordSTEP]]"
   - "[[Argument_Nielsen_2021_IRTP]]"
   - "[[Argument_OConnor_2020_AJLL]]"
@@ -73,7 +76,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-16
-updated: 2026-12-01
+updated: 2026-12-04
 ---
 
 > [!def] Learning Intentions
@@ -154,8 +157,8 @@ updated: 2026-12-01
 > [!concept-proposition] 命题二｜学习意图构成了形成性诊断与教学动态调整的根本认知参照系
 > **[[Formative Assessment|形成性评价]]与反馈锚定功能** 阐明学习意图如何为教师的三核心反馈提问（“去向何方”、“身在何处”、“下一步如何走”）提供基准坐标。
 
-> [!claim] [[Argument_Hattie_2005_ACER|Hattie (2005)]]; von Olberg, H.-J.
-> **反馈循环锚点与教学准备五要素整合** 形成性评价的核心反馈提问完全建立在清晰的学习意图之上；缺乏学习意图，师生间的教学评价将退化为琐碎的纠错与等级打分（[[Argument_Hattie_2005_ACER|Hattie, 2005, pp. 15–17]]）。汉斯-约阿希姆·冯·奥尔贝格（Hans-Joachim von Olberg）在评述哈蒂 2012 年教师手册课堂五环节规程时指出，清晰设定教学意图与成功标准构成“教学准备”环节的核心，须同步嵌入适切挑战、自我目标引导与经验学情诊断；不过他同时警示，该体系偏重学习过程调控，对课程内容正当性论证仍缺乏一般教学论层面的充分交代。[[Argument_VonOlberg_2014_GeneralDidactics|(von Olberg, 2014, pp. 53–54, 62–65)]]
+> [!claim] [[Argument_Hattie_2005_ACER|Hattie (2005)]]; von Olberg, H.-J.; [[Hilbert Meyer|Meyer, H.]]
+> **反馈循环锚点与教学论内容结构补齐** 形成性评价的核心反馈提问完全建立在清晰的学习意图之上；缺乏学习意图，师生间的教学评价将退化为琐碎的纠错与等级打分（[[Argument_Hattie_2005_ACER|Hattie, 2005, pp. 15–17]]）。汉斯-约阿希姆·冯·奥尔贝格（Hans-Joachim von Olberg）在评述哈蒂 2012 年教师手册课堂五环节规程时指出，清晰设定教学意图与成功标准构成“教学准备”环节的核心，须同步嵌入适切挑战、自我目标引导与经验学情诊断；不过他同时警示，该体系偏重学习过程调控，对课程内容正当性论证仍缺乏一般教学论层面的充分交代（[[Argument_VonOlberg_2014_GeneralDidactics|von Olberg, 2014, pp. 53–54, 62–65]]）。[[Hilbert Meyer|希尔伯特·迈耶]]（Hilbert Meyer）进一步指出，《可见的学习：教师版》（Hattie, 2012, p. 35 ff.）提供的备课与评课指南单边聚焦于教学目标分析，将教学内容结构化置于边缘地位，主张引入[[Wolfgang Klafki|克拉夫基]]（Klafki, 1959）教学分析关于内容结构、范例性与当前和未来关联的设问以补全教学论根基（[[Argument_Meyer_2014_InterpretingData|Meyer, 2014, p. 128]]）。
 
 ---
 
@@ -242,4 +245,5 @@ updated: 2026-12-01
 > - [[Argument_Nielsen_2021_IRTP|Nielsen and Klitmøller (2021b)]] — 批判可见学习将教学目标封闭化与手段神圣化的[[Technical Rationality|技术理性]]逻辑，揭示其如何以心理学[[Variable|变量]]替换学生探索生活世界的[[Intentionality|主体意向性]]（pp. 86–89）。
 > - [[Argument_Knudsen_2017_NordSTEP|Knudsen (2017, pp. 256–257)]] — 记录哈蒂关于课堂教学中学习意图常被误用为低阶原子化任务的反思，指出孤立意图对求知欲的挫伤，并提出转向成功标准的纠偏主张。
 > - [[Argument_VonOlberg_2014_GeneralDidactics|von Olberg (2014)]] — 解析哈蒂教学准备环节设定教学意图与成功标准的五项要素，并从德语一般教学论指出其在课程内容合法化与制度分析上的局限（pp. 53–54, 62–65）。
+> - [[Argument_Meyer_2014_InterpretingData|Meyer (2014)]] — 指出《可见的学习：教师版》备课指南单边聚焦目标分析的局限，主张援引克拉夫基（Klafki, 1959）教学分析补足教学内容结构与范例性（p. 128）。
 > - [[Argument_Hattie_2015_SOTLP|Hattie (2015a)]] — 论证明确传达目标意图与成功标准须以教师评估自身影响的思维框架为前提，有别于孤立的方法操作清单。

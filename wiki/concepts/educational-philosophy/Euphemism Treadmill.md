@@ -34,7 +34,7 @@ updated: 2026-12-04
 ---
 
 > [!def] Euphemism Treadmill
-> **委婉语跑步机（Euphemism Treadmill，德语译作 Euphemismus-Tretmühle）** 由认知心理学家[[Steven Pinker|史蒂文·平克]]（Steven Pinker, 2003）提出，指人们为了以更成熟、开明或理性的方式指称带有强烈情感或价值张力的现实对象而引入新词，但新词在一段时期的流通后会再度承载原有的不可消解张力，并被迫由下一个替代词取而代之的循环过程。在教育学讨论与跨语际学术翻译中，该概念揭示出与学习者身份、家庭形态、族群或特殊教育相关的术语始终处于价值审视与周期性更替之中。[[Argument_Beywl_Zierer_2014_TranslationAndRevision|(Beywl & Zierer, 2014, pp. 151–152)]]
+> **委婉语跑步机（Euphemism Treadmill，德语译作 Euphemismus-Tretmühle）** 由认知心理学家[[Steven Pinker|史蒂文·平克]]（Steven Pinker）提出（Pinker, 2003），指人们为了以更成熟、开明或理性的方式指称带有强烈情感或价值张力的现实对象而引入新词，但新词在一段时期的流通后会再度承载原有的不可消解张力，并被迫由下一个替代词取而代之的循环过程。在教育学讨论与跨语际学术翻译中，该概念揭示出与学习者身份、家庭形态、族群或特殊教育相关的术语始终处于价值审视与周期性更替之中。[[Argument_Beywl_Zierer_2014_TranslationAndRevision|(Beywl & Zierer, 2014, pp. 151–152)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 指向价值敏感领域中语言替换无法根除底层现实张力的动态机制，表现为新造中性词不断被重新赋予评价或污名色彩。

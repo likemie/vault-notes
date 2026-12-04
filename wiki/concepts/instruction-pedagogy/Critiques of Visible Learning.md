@@ -7,7 +7,7 @@ aliases:
 summary: "围绕 John Hattie Visible Learning 展开的批评谱系，集中讨论效应量排名、元-元分析、教学理论、教育哲学、可见性政治和商业化政策扩张等争议。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 231
+related_count: 233
 related_level: 23
 related_stars: "💎💎💎💎💎💎💎⭐⭐"
 related_color: "#ddd6fe"
@@ -20,6 +20,8 @@ tags:
 related_concepts:
   - "[[Visible Learning]]"
   - "[[Neo-Taylorism]]"
+  - "[[Zone of Desired Effects]]"
+  - "[[Barometer of Achievement]]"
   - "[[Cargo Cult Science]]"
   - "[[Critique of Meta-meta-analysis]]"
   - "[[Critique of Meta-analysis]]"
@@ -61,7 +63,6 @@ related_concepts:
   - "[[Interaction Effect]]"
   - "[[Socioeconomic Status]]"
   - "[[Academic Achievement]]"
-  - "[[Zone of Desired Effects]]"
   - "[[Creativity]]"
   - "[[Self-reported Grades]]"
   - "[[Teacher Immediacy]]"
@@ -117,7 +118,6 @@ related_concepts:
   - "[[Reflexivity]]"
   - "[[Cult of the Guru]]"
   - "[[Cult of Efficiency]]"
-  - "[[Barometer of Achievement]]"
   - "[[Performance Pay]]"
   - "[[Peer-Supported Learning]]"
   - "[[Scapegoat Mechanism]]"
@@ -196,6 +196,7 @@ related_persons:
   - "[[Hilbert Meyer]]"
 related_facts:
   - "[[Visible Learning Branding and Global Influences]]"
+  - "[[Visible Learning Meta-X]]"
   - "[[EVIPNet]]"
   - "[[TIMSS]]"
   - "[[PISA]]"
@@ -252,6 +253,7 @@ related_arguments:
   - "[[Argument_VonOlberg_2014_GeneralDidactics]]"
   - "[[Argument_Kremers_2014_CooperativeLearning]]"
   - "[[Argument_Pant_2014_VisibleEvidence]]"
+  - "[[Argument_Jansen_2026_EPR]]"
 related_instruments:
   - "[[Assessment Tools for Teaching and Learning]]"
   - "[[Framework for Teaching]]"
@@ -262,7 +264,7 @@ updated: 2026-12-04
 ---
 
 > [!tip] 知识网络与批评条目维护分流指引
-> 本条目定位为 [[Visible Learning]] 外部学理批评的系统全景枢纽，系统涵盖方法论假性精确、教学论空洞、教育哲学偏狭、可见性规训、[[Neo-Taylorism|新泰勒主义]]监控与商业化扩张等六大批评脉络。在更新本条目时，必须注意与其他细分专用条目的分流与联动：宏观理论本体见 [[Visible Learning]]；商业化扩张与版税利益追踪见 [[Visible Learning Branding and Global Influences]]；哲学划界与[[Cargo Cult Science|货物崇拜科学]]深度批判见 [[Cargo Cult Science]]；二阶/三阶[[Meta-analysis|元分析]]方法学批判见 [[Critique of Meta-meta-analysis]]（通用一阶[[Critique of Meta-analysis|元分析批判]]见 [[Critique of Meta-analysis]]）。子条目维护分流矩阵详见文末“Critiques of Visible Learning 知识网络与子条目维护分流矩阵”。
+> 本条目定位为 [[Visible Learning]] 外部学理批评的系统全景枢纽，系统涵盖方法论假性精确、教学论空洞、教育哲学偏狭、可见性规训、[[Neo-Taylorism|新泰勒主义]]监控与商业化扩张等六大批评脉络。在更新本条目时，必须注意与其他细分专用条目的分流与联动：宏观理论本体见 [[Visible Learning]]；$d=0.40$ 门槛批判见 [[Zone of Desired Effects]]；仪表盘修辞批判见 [[Barometer of Achievement]]；商业化扩张与版税利益追踪见 [[Visible Learning Branding and Global Influences]]；底层数据库审计见 [[Visible Learning Meta-X]]；哲学划界与[[Cargo Cult Science|货物崇拜科学]]深度批判见 [[Cargo Cult Science]]；二阶/三阶[[Meta-analysis|元分析]]方法学批判见 [[Critique of Meta-meta-analysis]]（通用一阶[[Critique of Meta-analysis|元分析批判]]见 [[Critique of Meta-analysis]]）。子条目维护分流矩阵详见文末“Critiques of Visible Learning 知识网络与子条目维护分流矩阵”。
 
 ---
 
@@ -999,14 +1001,17 @@ updated: 2026-12-04
 ---
 
 > [!entry-map] Critiques of [[Visible Learning]] 知识网络与子条目维护分流矩阵
-> 本条目定位为 Visible Learning 外部学理批评的系统全景枢纽，系统涵盖方法论假性精确、教学论空洞、教育哲学偏狭、可见性规训、新泰勒制监控与商业化扩张等六大批评脉络。在更新相关批评知识时，**AI 助手与维护者必须依据下述 7 项核心分流边界执行，严禁将所有衍生细节堆砌在单一页面，亦勿将单个批评学者人物或泛化通用概念纳入矩阵**。
+> 本条目定位为 Visible Learning 外部学理批评的系统全景枢纽，系统涵盖方法论假性精确、教学论空洞、教育哲学偏狭、可见性规训、新泰勒制监控与商业化扩张等六大批评脉络。在更新相关批评知识时，**AI 助手与维护者必须依据下述 10 项核心分流边界执行，严禁将所有衍生细节堆砌在单一页面，亦勿将单个批评学者人物或泛化通用概念纳入矩阵**。
 >
 > | 知识模块 | 条目 | 类型 | 关系与维护定位（分流维护指引） |
 > |:---|:---|:---|:---|
 > | **二阶/三阶元分析批判** | [[Critique of Meta-meta-analysis]] | 概念 | 元-元分析方法论批判；承接二阶/三阶元分析在认识论假设、实验清晰度混淆、偏倚逐级复合与算法不透明维度的纯方法学批判。 |
+> | **期望阈值与截断批判** | [[Zone of Desired Effects]] | 概念 | 期望效应区批判；承接 $d=0.40$ 铰接点的数理换算虚增、基准反转、非加权漂移及学段异质遮蔽等阈值专项审查。 |
+> | **仪表盘视觉修辞批判** | [[Barometer of Achievement]] | 概念 | 成就气压计批判；承接半圆仪表盘源自 asTTle 行政监控软件、实验清晰度混淆与单维压缩批判。 |
 > | **科学哲学与划界批判** | [[Cargo Cult Science]] | 概念 | 货物崇拜科学；从费曼科学哲学视角解构 VL 具备复杂图表与庞大数字外壳、却缺乏可错论检验与回避学术[[Falsification\|证伪]]的伪科学特征。 |
 > | **劳动过程与全景监控** | [[Neo-Taylorism]] | 概念 | 新泰勒主义；承接将育人复杂劳动拆解为标准化清单、剥夺[[Teacher Professional Agency\|教师专业能动性]]并推行行政全景监控的劳动过程理论批判。 |
 > | **明星学术与权威盲从** | [[Cult of the Guru]] | 概念 | 大师崇拜；承接教育行政系统与专业协会对学术明星及其商业处方的盲目追捧与[[Epistemic Governance\|知识治理]]异化批判。 |
 > | **理论本体与核心构念枢纽** | [[Visible Learning]] | 概念 | 理论本体回链枢纽；维护二阶元分析正面主张、$d=0.40$ 门槛及子构念体系，与本条目构成“正面建构 vs 外部批判”对偶分界。 |
 > | **教学系统矛盾与理论困境** | [[Stability vs. Variability Dilemma]] | 理论 | 稳定性与变异性双重困境；承接标准化干预清单在应对复杂生动课堂情境时的核心理论悖论（Terhart 双重困境模型）。 |
+> | **底层数据库审计** | [[Visible Learning Meta-X]] | 事实 / 项目 | Meta-X 基础设施审计；承接原始录入偏离（[[Argument_Jansen_2026_EPR\|Jansen et al., 2026]]）、[[PICO Framework\|PICO]] 与复现危机（[[Argument_Kalmendal_2025_PsyArXiv\|Kalmendal et al., 2025]]）、均值稀释及加权算法争议。 |
 > | **商业化与政商利益网络** | [[Visible Learning Branding and Global Influences]] | 事实 / 事件 | 记录 VL 从学术成果异化为 VLplus 商业专营品牌、[[Corwin Press\|考文出版社]]收购、认证垄断、各国政策采纳及高额版税收益事实；**商业与政策扩散事实统一分流维护于此**。 |

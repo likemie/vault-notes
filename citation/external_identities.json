@@ -860,7 +860,7 @@
       "seen_in": [
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Beywl_Zierer_2014_TranslationAndRevision.md"
       ],
-      "title": ""
+      "title": "Altersdurchmischtes Lernen. Auf dem Weg zur individualisierenden Gemeinschaftsschule"
     },
     "Achieve, 2004": {
       "doi": "",
@@ -4175,14 +4175,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Steiner-Khamsi_2024_CE.md"
-      ],
-      "title": ""
-    },
-    "Andreas Helmke, 2012": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Beywl_Zierer_2014_TranslationAndRevision.md"
       ],
       "title": ""
     },
@@ -11973,7 +11965,7 @@
       "seen_in": [
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Beywl_Zierer_2014_TranslationAndRevision.md"
       ],
-      "title": ""
+      "title": "Das A-B-C der wirkungsorientierten Evaluation. Glossar – Deutsch Englisch – der wirkungsorientierten Evaluation"
     },
     "Beywl & Zierer, 2013": {
       "doi": "",
@@ -13651,7 +13643,7 @@
       "seen_in": [
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Beywl_Zierer_2014_TranslationAndRevision.md"
       ],
-      "title": ""
+      "title": "Binnendifferenzierung"
     },
     "Boice, 1990": {
       "doi": "",
@@ -15890,7 +15882,7 @@
       "seen_in": [
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Beywl_Zierer_2014_TranslationAndRevision.md"
       ],
-      "title": ""
+      "title": "Grundbegriffe der Erziehungswissenschaft. Analyse, Kritik, Vorschläge"
     },
     "Brian Holmes, 1965": {
       "doi": "",
@@ -17217,7 +17209,7 @@
       "seen_in": [
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Beywl_Zierer_2014_TranslationAndRevision.md"
       ],
-      "title": ""
+      "title": "Individualisierung und Differenzierung"
     },
     "Bubeck et al., 2023": {
       "doi": "",
@@ -36478,17 +36470,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Beywl_Zierer_2014_TranslationAndRevision.md",
         "wiki/theories/educational-philosophy/Popper's Three Worlds Theory.md",
         "wiki/theories/educational-philosophy/Radical Constructivism.md"
-      ],
-      "title": ""
-    },
-    "Ewald Terhart, 2012": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Beywl_Zierer_2014_TranslationAndRevision.md"
       ],
       "title": ""
     },
@@ -50584,6 +50567,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Education & Social Policy/Argument_Blass_2020_JESP.md",
         "wiki/concepts/instruction-pedagogy/Teacher as Activator.md",
+        "wiki/concepts/instruction-pedagogy/Visible Learning.md",
         "wiki/concepts/learning-science-cognitive-science/Spaced Practice.md",
         "wiki/facts/new-zealand/Visible Learning Meta-X.md",
         "wiki/persons/new-zealand/John Hattie.md"
@@ -50844,6 +50828,7 @@
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_VonOlberg_2014_GeneralDidactics.md",
         "wiki/arguments/journal-articles/Nordic Psychology/Argument_Nielsen_2021_NordPsych.md",
         "wiki/concepts/competency-and-assessment/Success Criteria.md",
+        "wiki/concepts/curriculum/Learning Intentions.md",
         "wiki/concepts/instruction-pedagogy/Multi-Grade Classes.md",
         "wiki/concepts/teacher-education/Teacher Beliefs.md"
       ],
@@ -50905,6 +50890,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Education & Social Policy/Argument_Blass_2020_JESP.md",
+        "wiki/concepts/instruction-pedagogy/Visible Learning.md",
         "wiki/persons/new-zealand/John Hattie.md"
       ],
       "title": ""
@@ -64281,7 +64267,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Meyer_2014_InterpretingData.md"
+        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Meyer_2014_InterpretingData.md",
+        "wiki/concepts/curriculum/Learning Intentions.md"
       ],
       "title": "Das pädagogische Problem des Elementaren und die Theorie der kategorialen Bildung"
     },
@@ -73798,14 +73785,6 @@
       "seen_in": [
         "wiki/arguments/books/Karp_Zamiska_2025_Technological_Republic/Argument_Karp_Zamiska_2025_Technological_Republic_Ch04.md",
         "wiki/persons/germany/Erich Ludendorff.md"
-      ],
-      "title": ""
-    },
-    "Ludger Brüning & Tobias Saum, 2010": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Beywl_Zierer_2014_TranslationAndRevision.md"
       ],
       "title": ""
     },
@@ -93411,9 +93390,11 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/concepts/educational-philosophy/Euphemism Treadmill.md"
+        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Beywl_Zierer_2014_TranslationAndRevision.md",
+        "wiki/concepts/educational-philosophy/Euphemism Treadmill.md",
+        "wiki/concepts/instruction-pedagogy/Teacher as Activator.md"
       ],
-      "title": ""
+      "title": "Das unbeschriebene Blatt. Die moderne Leugnung der menschlichen Natur"
     },
     "Pinker, 2011": {
       "doi": "",
@@ -112869,16 +112850,6 @@
       ],
       "title": ""
     },
-    "Steven Pinker, 2003": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Beywl_Zierer_2014_TranslationAndRevision.md",
-        "wiki/concepts/educational-philosophy/Euphemism Treadmill.md",
-        "wiki/concepts/instruction-pedagogy/Teacher as Activator.md"
-      ],
-      "title": ""
-    },
     "Steven Rose, 2005": {
       "doi": "",
       "isbn": "",
@@ -120018,7 +119989,7 @@
       "seen_in": [
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Beywl_Zierer_2014_TranslationAndRevision.md"
       ],
-      "title": ""
+      "title": "International standard classification of education (ISCED 2011)"
     },
     "UNESCO International José Martí Prize, 2009": {
       "doi": "",
@@ -127049,14 +127020,6 @@
       ],
       "title": ""
     },
-    "Wolfgang Brezinka, 1990": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Beywl_Zierer_2014_TranslationAndRevision.md"
-      ],
-      "title": ""
-    },
     "Wolfgang Mitter, 2009": {
       "doi": "",
       "isbn": "",
@@ -127416,7 +127379,7 @@
       "seen_in": [
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Beywl_Zierer_2014_TranslationAndRevision.md"
       ],
-      "title": ""
+      "title": "Child and adolescent development"
     },
     "Woolgar, 1991b": {
       "doi": "",
@@ -130765,7 +130728,7 @@
       "seen_in": [
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Beywl_Zierer_2014_TranslationAndRevision.md"
       ],
-      "title": ""
+      "title": "Hausaufgaben sind keineswegs sinnlos"
     },
     "Zierer, 2021": {
       "datasets": [

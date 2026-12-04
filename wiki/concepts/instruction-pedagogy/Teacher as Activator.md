@@ -123,7 +123,7 @@ updated: 2026-12-04
 
 ---
 
-> [!concept-proposition] 命题二｜认知建构的发生需要高强度教学干预而非教师权威退场
+> [!concept-proposition] 命题二｜认知建构的发生需要高强度教学干预，有别于教师权威退场
 > **认知理论与教学法的范畴厘清** 澄清建构主义属于说明人类如何理解世界的[[Epistemology|认识论]][[Paradigm|范式]]，不可直接推导为降低教学干预密度的行动指南。
 
 > [!claim] Terhart, E.
@@ -132,7 +132,7 @@ updated: 2026-12-04
 ---
 
 > [!concept-proposition] 命题三｜激活型教师通过时间结构掌控与微策略整合支撑[[Cooperative Learning|合作学习]]与[[Lecturing|讲授教学]]
-> **双轨课堂实践与拒绝独白讲授复辟** 阐明激活型教师在合作课堂中的结构职责，以及哈蒂肯定激活者角色为何指向嵌入激活元素的现代讲授，而非回到老式满堂灌。
+> **双轨课堂实践与拒绝独白讲授复辟** 阐明激活型教师在合作课堂中的结构职责，以及哈蒂肯定激活者角色旨在指向嵌入激活元素的现代讲授，有别于回到老式满堂灌。
 
 > [!claim] Kremers, T.
 > **时限结构引领与合作—讲授双轨激活路径** 托马斯·克雷默斯（Thomas Kremers）指出，教师作为激活者决定学习成效的关键在于能否以结构化、有纪律意识、紧扣学科的方式高效利用学习时间。在[[Cooperative Learning|合作学习]]中，激活型教师需搭建清晰的工作和学习结构、传授社交沟通与学科能力、维护积极的[[Student-Teacher Relationship|师生关系]]，并设定紧凑而切合实际的时间限制；反之，仅停留于表面方法操练而剥离心理学原则则会拉低教学成效。他同时援引斯皮瓦克（Spiewak, 2013, p. 4）说明，肯定激活型教师旨在区别于传统演讲式讲授名师（Studienrat）的单向课堂，要求在讲授教学（Frontalunterricht）中融入思考—配对—分享与[[Placemat|餐垫法]]等激活微策略，实现复杂合作学习与激活型讲授双轨并进。[[Argument_Kremers_2014_CooperativeLearning|(Kremers, 2014, pp. 87–88)]]
@@ -150,7 +150,7 @@ updated: 2026-12-04
 
 > [!dev-timeline] 概念演变
 > - **2009 — 概念确立与效应量分化** 哈蒂在《可见的学习》首版中正式提出 Activator 与 Facilitator 的对立二分模型，通过元分析数据确立激活型教师的量化优势。
-> - **2011–2014 — 德语世界引介与[[Discourse|话语]]商榷** 埃瓦尔德·特哈特（Ewald Terhart）主持德语专著讨论，剖析德语学界将 Activator 译为 Herausforderer（挑战者）所蕴含的普通教学论意涵；官方德译本译者沃尔夫冈·贝伊尔（Wolfgang Beywl）与克劳斯·齐勒（Klaus Zierer）则援引[[Steven Pinker|史蒂文·平克]]（Steven Pinker, 2003）的[[Euphemism Treadmill|委婉语跑步机]]隐喻说明，为避免“挑战者/减轻者”附带过多褒贬色彩，德译本最终采用“导演（Regisseur）”与“主持人（Moderator）”予以对译（[[Argument_Beywl_Zierer_2014_TranslationAndRevision|Beywl & Zierer, 2014, pp. 158–159]]）。
+> - **2011–2014 — 德语世界引介与[[Discourse|话语]]商榷** 埃瓦尔德·特哈特（Ewald Terhart）主持德语专著讨论，剖析德语学界将 Activator 译为 Herausforderer（挑战者）所蕴含的普通教学论意涵；官方德译本译者沃尔夫冈·贝伊尔（Wolfgang Beywl）与克劳斯·齐勒（Klaus Zierer）则援引[[Steven Pinker|史蒂文·平克]]（Steven Pinker）的[[Euphemism Treadmill|委婉语跑步机]]隐喻（Pinker, 2003）说明，为避免“挑战者/减轻者”附带过多褒贬色彩，德译本最终采用“导演（Regisseur）”与“主持人（Moderator）”予以对译（[[Argument_Beywl_Zierer_2014_TranslationAndRevision|Beywl & Zierer, 2014, pp. 158–159]]）。
 > - **2016 至今 — 三阶段整合与情境化校准** 哈蒂与多诺霍（Hattie & Donoghue, 2016）对早期两分法做出修正，承认表层知识获取阶段直接激活最为有效，而在深层迁移与概念整合阶段，促进式探究具有不可替代的互补价值。
 
 ---
@@ -176,7 +176,7 @@ updated: 2026-12-04
 >
 > | 二阶元分析 | 效应值 | 95% CI | 效应指标与模型 | 证据规模 $M$ / $E$ / $k$ / $N$ | 当前概念角色与总体结果 | 异质性与 95% PI | 关键解释边界 |
 > |---|---|---|---|---|---|---|---|
-> | [[Argument_Terhart_2011_JCS\|Hattie (2009) / Terhart (2011)]] | <span class="mx-bar ef-bar" title="Cohen's d 0.60"><span class="b12"></span></span>0.60 | — | Cohen's $d$ / 二阶均值 | — | 干预因素：教师作为“激活者”（[[Direct Instruction\|直接教学]]、交互教学、[[Feedback\|反馈]]等主动干预）对[[Academic Achievement\|学业成就]]的平均效应量 | — | 与“促进者”平均效应量 $d = 0.17$ 形成对比；底册多为 1980–1990 年代英语国家研究，未报告加权 CI 与去重 $k$ / $N$（pp. 428, 432–433） |
+> | [[Argument_Terhart_2011_JCS\|Hattie (2009) / Terhart (2011)]] | <span class="mx-bar ef-bar" title="Cohen's d 0.60"><span class="b12"></span></span>0.60 | — | Cohen's $d$ / 二阶均值 | — | 干预因素：教师作为“激活者”（[[Direct Instruction\|直接教学]]、交互教学、[[Feedback\|反馈]]等主动干预）对[[Academic Achievement\|学业成就]]的平均效应量 | — | 与“促进者”平均效应量 $d = 0.17$ 形成对比；底册多为 1980–1990 年代英语国家研究，未报告加权 CI 与去重 $k$ / $N$（pp. 428, 432–433）；[[Argument_Pant_2014_VisibleEvidence\|Pant (2014, pp. 140–144)]] 证实按研究数加权重算后[[Direct Instruction\|直接教学]]由 $0.59$ 跌至 $0.39$，且促进者组内[[Inductive Teaching\|归纳教学]]（$d = 0.06$）排除了 Klauer and Phye (2008)（$d = 0.59$） |
 
 ---
 

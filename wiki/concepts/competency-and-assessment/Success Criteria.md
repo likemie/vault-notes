@@ -61,7 +61,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-16
-updated: 2026-12-01
+updated: 2026-12-04
 ---
 
 > [!def] Success Criteria
@@ -81,6 +81,7 @@ updated: 2026-12-01
 > - 不等于 [[Learning Intentions|学习意图]]：学习意图界定“学什么（What is being learned）”；成功标准界定“何为学好的证据（What success looks like）”。
 > - 不等于 终结性[[Scoring Rubrics|评分量规]]（Summative Rubrics）：评分量规常用于期末定级与甄别；成功标准侧重于过程中的形成性自评、互评与教学微调。
 > - 不等于 表面格式规范：成功标准聚焦于逻辑严密性、证据相关性与解释深度，而非页面整洁或字数要求。
+> - 不等于 广义项目评估或公共政策“成功标准”：在研究方法论试验或科研政策战略报告中，“成功标准”常泛指项目结项或政策达成的检验尺度；本条目聚焦课堂形成性评价情境下师生共享的学习质量与进阶证据阶梯。
 
 ---
 

@@ -5,9 +5,9 @@ aliases:
 summary: "John Hattie 发起的教育证据综合与学校改进框架，主张通过汇总海量元分析建立 d=0.40 关节点相对有效性判准，将教师确立为成就变异的核心因果枢纽（30%），依托学业进阶、显性成功标准与形成性反馈重塑教学评价性判断。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 206
-related_level: 20
-related_stars: "💎💎💎💎💎💎⭐⭐"
+related_count: 212
+related_level: 21
+related_stars: "💎💎💎💎💎💎💎"
 related_color: "#ddd6fe"
 tags:
   - visible-learning
@@ -85,6 +85,8 @@ related_concepts:
   - "[[Streetlight Effect]]"
   - "[[Pure Evaluation]]"
   - "[[Policy Borrowing]]"
+  - "[[Project-Based Learning]]"
+  - "[[Inquiry-Based Learning]]"
   - "[[Automated Data Extraction]]"
   - "[[Chain of Evidence]]"
   - "[[Reliability]]"
@@ -161,6 +163,7 @@ related_persons:
   - "[[B. F. Skinner]]"
   - "[[Robert Glaser]]"
   - "[[Donald A. Schön]]"
+  - "[[Hilbert Meyer]]"
   - "[[Jürgen Habermas]]"
 related_facts:
   - "[[Visible Learning Branding and Global Influences]]"
@@ -202,11 +205,13 @@ related_arguments:
   - "[[Argument_Kelly_2025_ROE]]"
   - "[[Argument_Eacott_2019_IJLE]]"
   - "[[Argument_Kremers_2014_CooperativeLearning]]"
+  - "[[Argument_Meyer_2014_InterpretingData]]"
   - "[[Argument_Bergeron_2017_MJE]]"
   - "[[Argument_Terhart_2014_HolyGrail]]"
   - "[[Argument_Bates_2017_CognitionEducationTrust]]"
   - "[[Argument_Qvortrup_2019_NordSTEP]]"
   - "[[Argument_Rømer_2018_EPT]]"
+  - "[[Argument_Blass_2020_JESP]]"
   - "[[Argument_Jansen_2026_EPR]]"
   - "[[Argument_Qvortrup_2015_Paideia]]"
   - "[[Argument_Sarbiewska_2019_KiW]]"
@@ -225,6 +230,7 @@ related_arguments:
   - "[[Argument_Rolff_2014_SchoolStructure]]"
   - "[[Argument_Reiss_Bernhard_2014_MathematicsEducation]]"
   - "[[Argument_Demantowsky_Waldis_2014_HistoryEducation]]"
+  - "[[Argument_Pant_2014_VisibleEvidence]]"
   - "[[Argument_Eacott_2017_SLM]]"
   - "[[Argument_Nielsen_2021_IRTP]]"
 confidence: high
@@ -409,7 +415,7 @@ updated: 2026-12-04
 > - **2017 — 数理统计审计与伪科学纸牌屋定性** 加拿大统计学家伯杰龙与里瓦尔（[[Argument_Bergeron_2017_MJE|Bergeron & Rivard, 2017]]）在《麦吉尔教育学刊》发表系统审查，通过受控模拟证实三类合法公式对同一数据得出完全相反排名，揭示[[Common Language Effect Size|普通语言效应量]]负概率与相关换算数学爆炸（$r=0.196 \to d=0.40$ 仅解释 3.85% 方差），确立教育研究全流程必须引入独立专业统计咨询。
 > - **2018 — 教育哲学与教学论审查：[[Pure Evaluation|纯粹评价]]与[[Epistemology|认识论]][[Category Mistake|范畴错误]]** 丹麦学者罗默（[[Argument_Rømer_2018_EPT|Rømer, 2018]]）在《教育哲学与理论》（EPT）发表哲学批判，将可见学习定性为教育与教学完全屈从于简陋评价图式（纯粹评价）的产物；通过对反馈概念的[[Philosophical Analysis in Education|哲学分析]]，论证哈蒂将[[Feedback|教学反馈]]窄化为“缩小当前状态与目标差距”在逻辑上混淆了目的、手段与评估，构成范畴错误；并揭示哈蒂试图依托波普尔世界三理论确立客观证据基础，实质理论建构却滑向[[Radical Constructivism|激进建构主义]]与独我论，形成认识论自相矛盾。
 > - **2019 — 变差系数统计检验与本土制度陷阱警告** 俄罗斯学者戈洛夫钦（[[Argument_Golovchin_2019_ESC|Golovchin, 2019]]）首次使用变差系数（$V_\sigma = 56.87\%$）对 Hattie 效应量模型进行数理同质性检验，实证证实其数据集极端不均且缺乏质控，并结合俄教师生存困境（79% 受困于报表、仅 16% 职业声望）警示西方[[Policy Borrowing|政策借用]]可能引发的去专业化危机与制度陷阱。
-> - **2015–2020 — 教学论深化与批评反思潮** Hattie 进一步提炼八项教师思维框架、DIE 模型与高等教育六大高影响条件；同时斯堪的纳维亚学者提出“反馈文化”再诠释，批判学者发起关于[[Neo-Taylorism|新泰勒主义]]与知识形态窄化的深层学理争鸣。[[Argument_Hattie_2015_SOTLP|(Hattie, 2015a)]]; [[Argument_Fredens_2015_Paideia|(Fredens, 2015)]]; [[Argument_Eacott_2019_IJLE|(Eacott, 2019)]]
+> - **2015–2020 — 教学论深化、三阶段转向与批评反思潮** Hattie 进一步提炼八项教师思维框架、DIE 模型与高等教育六大高影响条件，并与 Donoghue (2016) 合作放弃单一线性排行榜、转向“三输入（技能/意愿/激情）—三阶段（表层/深层/迁移）”学习模型；[[Argument_Blass_2020_JESP|Blass (2020)]] 揭示政策建制仍将 1980–1990 年代历史数据当作抵制[[Project-Based Learning|项目式学习]]与[[Inquiry-Based Learning|探究式教学]]的借口，与哈蒂晚期肯定低风险失败探究与学习热情的立场产生显著滞后；同时斯堪的纳维亚学者提出“反馈文化”再诠释，批判学者发起关于[[Neo-Taylorism|新泰勒主义]]与知识形态窄化的深层学理争鸣。[[Argument_Hattie_2015_SOTLP|(Hattie, 2015a)]]; [[Argument_Fredens_2015_Paideia|(Fredens, 2015)]]; [[Argument_Eacott_2019_IJLE|(Eacott, 2019)]]; [[Argument_Blass_2020_JESP|(Blass, 2020)]]
 > - **2021–至今 — 欧洲跨国治理实证与[[Practitioner Enquiry|实践者探究]]校准** 欧洲实证研究（[[Argument_Kelly_2025_ROE|Kelly et al., 2025]]）揭示一线实践者在不同治理体制下对 VL 的差异化吸收：苏格兰依托“实践者探究”对其开展去魅与本土校准，德国作为校本教研参考，打破单一商业化崇拜迷思。
 > - **2021 — 思想史考证与理论根基的批判解构** 丹麦学者尼尔森与克利特默勒（[[Argument_Nielsen_2021_NordPsych|Nielsen & Klitmøller, 2021a]]）发表批判专文，打破哈蒂自诩的客观统计学家形象与[[Radical Constructivism|激进建构主义]]标签，思想史溯源证实其本质承袭自[[B. F. Skinner|斯金纳]]与[[Robert Glaser|格拉泽]]的[[Behaviorism|行为主义]]教学工程论；从舍恩[[Technical Rationality|技术理性]]视角揭示其剔除 [[Socioeconomic Status|SES]] [[Interaction Effect|调节效应]]制造阶级盲假象、自认 $0.40$ 为修辞性“故事”却一刀切抹平学段差异，并对覆盖 92% [[Sample Size Determination|样本量]]的核心反馈一阶元分析进行逐篇文献学细读，确证其底层数据存在严重的[[Construct|构念]]错位与异质拼贴。
 > - **2023 — 政治经济学与[[Cargo Cult Science|货物崇拜科学]]深度解构** 约翰逊与詹森（[[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023]]）从科学哲学与批判政策分析视角，系统揭露 VL 隐藏计算公式的简单算术平均、对 Glass and Smith (1979) [[Class Size|班级规模]]结论的失真提取、新泰勒制全景监控以及兼任商业咨询机构董事的高额版税链条，将其定性为服务于新自由主义财政紧缩的货物崇拜科学。
@@ -509,7 +515,7 @@ updated: 2026-12-04
 > | **效应量视觉修辞** | [[Barometer of Achievement]] | 概念 | 效应量气压计视觉修辞；维护半圆形仪表盘、四象限区间划分、[[Assessment Tools for Teaching and Learning\|asTTle]] 图示渊源与视觉修辞批判。 |
 > | **外部学理批判总揽** | [[Critiques of Visible Learning]] | 概念 | 外部学理批评全景枢纽；承接二阶元分析算法、欧陆及德语一般教学论（如 `Terhart (2014)` 编著）、新泰勒制与[[Ideology Critique\|意识形态批判]]，下辖细分批评子矩阵。 |
 > | **实证[[Data Infrastructure\|数据基础设施]]** | [[Visible Learning Meta-X]] | 事实 / 项目 | 底层数据库；承接 2,100+ 项一阶元分析收录、因素层加权计算口径及自动化提取质控。 |
-> | **商业化与全球政策扩散** | [[Visible Learning Branding and Global Influences]] | 事实 / 事件 | 全球商业化与跨国政策总枢纽；收口 VLplus 专营培训、考文收购、高额版税追踪与德国、北欧及俄语区跨国采纳（下辖 [[Hattie på dansk]]、[[Visible Learning in Sweden]]、[[Russian Translation of Visible Learning]] 与作为测量工具的 [[Visible Classroom]] 商业产品线）。 |
+> | **商业化与全球政策扩散** | [[Visible Learning Branding and Global Influences]] | 事实 / 事件 | 全球商业化与跨国政策总枢纽；收口 VLplus 专营培训、考文收购、高额版税追踪与德国、北欧及俄语区跨国采纳（下辖 [[Hattie på dansk]]、[[Visible Learning in Sweden]]、[[Russian Translation of Visible Learning]]，以及作为测量工具与视觉/商业原型的 [[Visible Classroom]]、[[Assessment Tools for Teaching and Learning\|asTTle]]）。 |
 > | **核心人物** | [[John Hattie]] | 人物 | 理论开创者与首席研究员；承接学者生平、学术转向、机构任职及学术声誉变迁。 |
 
 ---
@@ -541,6 +547,7 @@ updated: 2026-12-04
 > - [[Argument_Eacott_2019_IJLE|Eacott (2019)]] — 批判 VL 在行政与商业推广中异化为[[Neo-Taylorism|新泰勒主义]]控制与[[Cult of the Guru|大师崇拜]]的制度风险。
 > - [[Argument_Simpson_2019_ERE|Simpson (2019)]] — 通过匈牙利语 *oktatás* 思想实验论证高排名主要反映低噪声实验清晰度，澄清信噪比与真实教育影响力的范畴混淆。
 > - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 检视 EEF 与 VL 跨级均值对实验异质性与窄化证据的放大，警示其对教育民主讨论与多元课程目标的挤压。
+> - [[Argument_Blass_2020_JESP|Blass (2020)]] — 揭示澳大利亚政策建制仍援引 1980–1990 年代数据抵制探究教学，对照哈蒂（Hattie & Donoghue, 2016; Hattie, 2020）放弃排名并转向三阶段学习模型的晚期演变。
 > - [[Argument_Qvortrup_2015_Paideia|Qvortrup (2015)]] — 批判 VL 测量工具对表层技能的偏向，倡导建立区分知识层次的动态学习模型。
 > - [[Argument_Wecker_2016_ZfE|Wecker et al. (2016)]] — 推导两级[[Fixed-Effect Model|固定效应模型]]代数等价性定理，基于 Eisenstaedt、Haas 及 Olson & Wisher 等案例实证揭示[[Meta-meta-analysis|二级元分析]]在当前学术发表体制下的不可行性。
 > - [[Argument_Steiner-Khamsi_2024_CE|Steiner-Khamsi, Martens, et al. (2024)]] — 比较北欧五国课程改革引用链，实证揭示法定行政法令阶段对个体学术明星引文过滤超 95%（pp. 547–548）。
