@@ -83,7 +83,7 @@ updated: 2026-12-04
 > 学习意图（Learning Intentions，又称认知学习意图）指教师与学生在教学活动开始前共同明晰并共享的核心认知目标、深层概念理解与能力发展指向。它明确回答了“学生在认知层面应当理解什么、能够运用什么以及为何要学习这一内容”，旨在将课堂重心从表面化的“活动任务完成（Task Completion）”转向深层的“认知意义建构（Cognitive Construction）”（Clarke, Timperley, & Hattie, 2003；Hattie, 2005, p. 17）。然而，在当代循证政策的刚性推行中，学习意图亦面临被[[Alienation|异化]]为行政检查清单与白板打卡表演的制度风险（[[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023, p. 29]]）。
 
 > [!concept-lens] 概念透镜
-> - **含义** 指向[[Instructional Design|教学设计]]的认知实质与能力要求，界定学生思维需要达到的深度与广度，而非学生手头所做的具体操作步骤。
+> - **含义** 指向[[Instructional Design|教学设计]]的认知实质与能力要求，界定学生思维需要达到的深度与广度，有别于学生手头所做的具体操作步骤。
 > - **用途** 帮助教师克服“活动繁荣却无实质学习”的教学盲区，破除学生将“字迹工整、篇幅冗长、没有拼写错误”等形式特征误当作学业优秀的认知迷思。
 > - **边界** 学习意图本身不规定具体的达标评判证据与细化层级（后者由[[Success Criteria|成功标准]]承担），亦不应异化为上级行政人员用于课堂纪律巡视的机械打卡工具。
 
@@ -91,7 +91,7 @@ updated: 2026-12-04
 > - **不等于成功标准（Success Criteria）** 学习意图回答“我们今天旨在理解什么”，成功标准则回答“我们如何通过具体的质性证据知道自己已经达成了该理解”。
 > - **不等于[[Behaviorism|行为主义]]操作目标（Behavioral Objectives）** 行为目标通常将学习还原为可观察的外在肢体或机械动作（如“列举三条要点”）；学习意图聚焦于高阶认知图式的建构、[[Causality|因果关系]]的推导与概念迁移。
 > - **不等于课堂活动指令（Activity Instructions）** 活动指令告诉学生“翻开课本第 20 页完成填空”；学习意图阐明“通过该填空任务理解供求变动如何影响价格机制”。
-> - **不等于行政督导的打卡板书** 教学情境中的学习意图应当是动态生成、师生共享的认知契约，而非管理者在上课铃响前强行核验的白板静态标语。
+> - **不等于行政督导的打卡板书** 教学情境中的学习意图是动态生成、师生共享的认知契约，有别于管理者在上课铃响前强行核验的白板静态标语。
 
 > [!citation-card] [[John Hattie|哈蒂]]论学习意图与任务形式主义的脱节
 > 观察表明，绝大多数学生在进入课堂任务时并不清楚活动背后的实质认知目的，普遍将写得长、字迹整洁、拼写正确等外在形式误当作优秀的标志。唯有清晰阐明学习意图与[[Success Criteria|成功标准]]，才能使学生理解知识深层的因果机制与结构关系，克服做完活动却未发生学习的盲区。[[Argument_Hattie_2005_ACER|(Hattie, 2005, p. 17)]]
@@ -149,7 +149,7 @@ updated: 2026-12-04
 > [!concept-proposition] 命题一｜显性共享学习意图能够破除任务形式化误区并引导深层概念理解
 > **认知透明度与深层理解机制** 探讨学习意图如何改变学生的任务认知图式，将注意力从外部行为规范引导至概念结构与因果推理。
 
-> [!claim] Clarke, Timperley, and Hattie (2003)
+> [!claim] Clarke, S., Timperley, H., & Hattie, J.
 > **破除形式化伪装以激活深层认知** 当学习意图保持隐蔽时，学生倾向于采用表层应对策略，将字数、美观与按时提交作为评判自身表现的代理指标；一旦教师将学习意图显性化并与学生共同解构，学生便能够明确区分完成任务（Doing the task）与达成理解（Learning the concept）的本质差异，从而显著激活高阶认知加工并实现概念迁移。[[Argument_Hattie_2005_ACER|(Hattie, 2005, p. 17)]]
 
 ---
@@ -185,7 +185,7 @@ updated: 2026-12-04
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
 > | **命题一：认知透明与概念深化** | 显性共享学习意图能打破学生对任务外在形式的盲目依赖，激活深层因果理解 | 单元教学初始设计、探究任务解构 | Clarke, Timperley, & Hattie (2003) |
-> | **命题二：形成性反馈基准坐标** | 学习意图为识别[[Learning Gap\|学习差距]]与制定下一步教学行动提供首要参照基准 | [[Teacher Questioning\|课堂提问]]、练习诊断与形成性反馈循环 | [[Argument_Hattie_2005_ACER\|Hattie (2005)]]；Black and Wiliam (1998) |
+> | **命题二：形成性反馈基准坐标** | 学习意图为识别[[Learning Gap\|学习差距]]与制定下一步教学行动提供首要参照基准，须结合教学内容结构化补齐教学论根基 | [[Teacher Questioning\|课堂提问]]、备课目标分析与形成性反馈循环 | [[Argument_Hattie_2005_ACER\|Hattie (2005)]]；[[Argument_VonOlberg_2014_GeneralDidactics\|von Olberg (2014)]]；[[Argument_Meyer_2014_InterpretingData\|Meyer (2014)]] |
 > | **命题三：管理主义清单异化** | 政策刚性推行将学习意图降格为课前白板打卡，滋生表演性合规与专业[[Cognitive Deskilling\|去技能化]] | 维州 HITS 落地、新泰勒主义巡课、教师专业自主权批判 | [[Argument_Johnson_2023_CritEduc\|Johnson and Janzen (2023)]]；Lilley (2022) |
 > | **命题四：意向性置换与主体放逐** | 目标神圣化逻辑将学习窄化为机械控制，以心理学变量替换学生探索生活世界的主体意向 | 可见学习哲学批判、教育合法性危机反思 | [[Argument_Nielsen_2021_IRTP\|Nielsen and Klitmøller (2021b)]] |
 
@@ -195,8 +195,8 @@ updated: 2026-12-04
 > - **1990s — [[Formative Assessment|形成性评价]]理论深化** 布莱克与威廉（Black & Wiliam, 1998）指出清晰的目标界定是形成性评价有效运转的前提，确立了将目标从静态考卷转移到动态课堂的理论基础。
 > - **2003–2005 — 概念界定与可见学习吸纳** 克拉克、廷珀利与[[John Hattie|哈蒂]]（Clarke, Timperley, & Hattie, 2003; [[Argument_Hattie_2005_ACER|Hattie, 2005]]）在[[NZ Curriculum Refresh 2021-2026|新西兰课程改革]]中系统阐释 Learning Intentions，明确将其与任务完成区分开来，作为可见学习模型中“清晰教学”（[[Teacher Clarity]]）的关键实施路径。
 > - **2016–2019 — 商业培训与跨国扩张** 伴随 [[Corwin Press|Corwin]] 出版社对 [[Visible Learning Branding and Global Influences|Visible Learningplus]] 的推广，学习意图与[[Success Criteria|成功标准]]被打包为全球教师培训认证的标准操作程序（SOP），成为各国[[Evidence-Based Teaching|循证教学]]改革的通用术语。
-> - **2020–2023 — 政策制度化与批判性反思** 澳大利亚维州将学习意图作为 [[Victorian HITS and Literacy Toolkit|HITS]] 刚性指标后，基层遭遇白板打卡与行政扣分的形式主义困境；奥康纳（[[Argument_OConnor_2020_AJLL|O'Connor, 2020]]）与约翰逊与詹岑（[[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023]]）从统计学和政治经济学角度展开批判，揭露技术清单对教师[[Professional Judgment|专业判断]]的剥夺。
-> - **2021 — [[Technical Rationality|技术理性]]控制与学生[[Intentionality|意向性]]批判** 尼尔森与克利特默勒（[[Argument_Nielsen_2021_IRTP|Nielsen & Klitmøller, 2021b]]）深入教育哲学层面，指出哈蒂体系将学习意图作为不容置疑的封闭终点，以既定目标神圣化教学手段，用心理学操作[[Variable|变量]]（[[Self-Efficacy|自我效能感]]、自我动机等）置换了学生探问生活世界意义的主体意向性。
+> - **2020–2021 — 统计审查与[[Technical Rationality|技术理性]]哲学批判** 奥康纳（[[Argument_OConnor_2020_AJLL|O'Connor, 2020]]）从统计学角度揭示可见学习证据筛选偏倚；尼尔森与克利特默勒（[[Argument_Nielsen_2021_IRTP|Nielsen & Klitmøller, 2021b]]）深入教育哲学层面，指出哈蒂体系将学习意图作为不容置疑的封闭终点，以既定目标神圣化教学手段，用心理学操作[[Variable|变量]]（[[Self-Efficacy|自我效能感]]、自我动机等）置换了学生探问生活世界意义的主体[[Intentionality|意向性]]。
+> - **2022–2023 — 政策制度化困境与新泰勒主义批判** 澳大利亚维州将学习意图作为 [[Victorian HITS and Literacy Toolkit|HITS]] 刚性指标后，基层遭遇白板打卡与行政扣分的形式主义困境；约翰逊与詹岑（[[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023]]）综合一线实证（Lilley, 2022; Wescott, 2022）从政治经济学角度展开批判，揭露技术清单对教师[[Professional Judgment|专业判断]]的剥夺。
 
 ---
 

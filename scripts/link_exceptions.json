@@ -2142,5 +2142,43 @@
       "sentence": "4岁是一个绝对的 Hinge Point，4岁以下儿童觉得极度困难，而 4岁以上儿童则能轻易完成，体现了主动压制优势反应的抑制控制 (Cognitive Inhibition) 能力的跳跃。",
       "target": "wiki/concepts/instruction-pedagogy/Zone of Desired Effects.md"
     }
+  ],
+  "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Beywl_Zierer_2014_TranslationAndRevision.md": [
+    {
+      "sentence": "全书 11 章出现逾 160 次；德语同源词 Evidenz 在日常与哲学语境中易被理解为不言自明的直观显现，偏离可证伪实证数据本义。",
+      "target": "wiki/concepts/sociology-of-education/Doxa.md"
+    },
+    {
+      "sentence": "280），进而完成向历史形成的、具文化特异性的具体学校与课堂的创造性迁移（p.",
+      "target": "wiki/concepts/competency-and-assessment/Creativity.md"
+    },
+    {
+      "sentence": "瑞士西北应用科学大学师范学院与奥尔登堡大学六人团队历时约 100 天完成《可见的学习》德译本，围绕完整性、一致性与统计正确性修复原著多处瑕疵，并在核心术语、英语学制专名、性别公平语言与句法时态上确立系统规程（pp.",
+      "target": "wiki/concepts/teacher-education/Normal School.md"
+    },
+    {
+      "sentence": "瑞士西北应用科学大学师范学院与卡尔·冯·奥西茨基奥尔登堡大学 6 人团队（约 100 天），以及互动配套网站 `lernen-sichtbarmachen.net`（pp.",
+      "target": "wiki/concepts/teacher-education/Normal School.md"
+    },
+    {
+      "sentence": "**6 / ~100** 瑞士西北应用科学大学师范学院与奥尔登堡大学 6 人团队完成德译本翻译与修订，工期约 100 天（p.",
+      "target": "wiki/concepts/teacher-education/Normal School.md"
+    },
+    {
+      "sentence": "参照德语标准教学论著作（Dubs, 2009; Helmke, 2012）、英语教育心理学手册词表（Woolfolk & Perry, 2012）、教育资源信息中心（Education Resources Information Center, ERIC）新版在线叙词表、哈蒂书目原始文献及联合国教科文组织统计研究所（UNESCO Institute for Statistics, UIS）2012 年国际教育标准分类法（International Standard Classification of Education, ISCED）完成概念与学制映射（pp.",
+      "target": "wiki/concepts/higher-education/International Education.md"
+    },
+    {
+      "sentence": "**英语学制专名保留与 ISCED 映射** 英语国家的 `Middle School`、`High School` 等学制名称在本土语境中界定清晰；试图用德、奥、瑞三国自身亦未完全统一的学前、初等、中等、高等教育分阶加以置换未能成功，故保留英语原名以保持原始研究制度语境可见，同时在配套网站提供释义、外部链接及对照联合国教科文组织统计研究所（UNESCO Institute for Statistics, 2012）国际教育标准分类法（ISCED 2011）的映射表。",
+      "target": "wiki/concepts/higher-education/International Education.md"
+    },
+    {
+      "sentence": "**德语区相近的区分用法** 部分德语文献与哈蒂界定较为接近，例如托尔斯滕·博尔（Thorsten Bohl）将个性化与明确基于诊断需要（Bedarfe）展开的差异化（Differenzierung）相区分（Bohl, 2012）。",
+      "target": "wiki/concepts/educational-philosophy/Alienation.md"
+    },
+    {
+      "sentence": "**德语区宽泛的上位用法** 另一部分学者却把个性化当作近似个性化学习的上位总称，如路德格·布吕宁（Ludger Brüning）与托比亚斯·绍姆（Tobias Saum）将按兴趣差异化归入通过合作学习实现个性化与差异化的下位形式（Brüning & Saum, 2010）。",
+      "target": "wiki/concepts/educational-philosophy/Alienation.md"
+    }
   ]
 }

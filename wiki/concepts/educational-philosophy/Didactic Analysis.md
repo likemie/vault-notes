@@ -52,7 +52,7 @@ updated: 2026-12-04
 ---
 
 > [!def] Didactic Analysis
-> **教学分析（Didaktische Analyse）** 是德语一般[[Didaktik|教学论]]（Allgemeine Didaktik）传统中面向课程内容甄选与课堂教学准备的核心分析框架，由[[Wolfgang Klafki|沃尔夫冈·克拉夫基]]（Wolfgang Klafki）在范畴教化（[[Bildung]]）理论基础上确立（Klafki, 1958, 1959；转引自 [[Argument_Hopmann_2007_EERJ|Hopmann, 2007, p. 115]]；[[Argument_Meyer_2014_InterpretingData|Meyer, 2014, p. 128]]）。这一框架要求教师和课程研制者在确定教学方法前，先行审查拟教内容的内在结构、范例意义及其与学生当下生活和未来发展的教育学关联，从而为“教什么、为何教”提供规范性辩护。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, p. 128)]]; [[Argument_Terhart_2011_JCS|(Terhart, 2011, pp. 430–431)]]
+> **教学分析（Didaktische Analyse）** 是德语一般[[Didaktik|教学论]]（Allgemeine Didaktik）传统中面向课程内容甄选与课堂教学准备的核心分析框架，由[[Wolfgang Klafki|沃尔夫冈·克拉夫基]]（Wolfgang Klafki）在范畴教化（[[Bildung]]）理论基础上确立（Klafki, 1958, 1959；转引自 [[Argument_Hopmann_2007_EERJ|Hopmann, 2007, p. 115]]）。这一框架要求教师和课程研制者在确定教学方法前，先行审查拟教内容的内在结构、范例意义及其与学生当下生活和未来发展的教育学关联，从而为“教什么、为何教”提供规范性辩护。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, p. 128)]]; [[Argument_Terhart_2011_JCS|(Terhart, 2011, pp. 430–431)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 以教育学意义检验代替单纯操作清单，把预设学科内容转化为具有教化价值的课堂相遇媒介。
@@ -80,9 +80,9 @@ updated: 2026-12-04
 ---
 
 > [!feature] 核心要素
-> - **教学内容结构化审视** 备课须先行厘清拟授知识点内部的逻辑脉络、概念层级与学科特性，反对将教学内容视为理所当然的现成给定物。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, p. 128)]]
-> - **范例性追问** 检验具体教学材料究竟代表了哪一类更普遍的规律、现象或问题域，借助精选典型样例实现以简驭繁的范畴教化。[[Argument_Hopmann_2007_EERJ|(Hopmann, 2007, p. 115)]]; [[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, p. 128)]]
-> - **当下与未来关联** 评估该内容如何呼应学生此刻的生活世界体验，并为其理解尚待展开的未来社会及公共议题奠定洞察基础。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, p. 128)]]; [[Argument_Terhart_2011_JCS|(Terhart, 2011, pp. 430–431)]]
+> - **教学内容结构化审视** 备课须先行厘清拟授知识点内部的逻辑脉络、概念层级与学科特性，反对将教学内容视为理所当然的现成给定物。
+> - **范例性追问** 检验具体教学材料究竟代表了哪一类更普遍的规律、现象或问题域，借助精选典型样例实现以简驭繁的范畴教化。[[Argument_Hopmann_2007_EERJ|(Hopmann, 2007, p. 115)]]
+> - **当下与未来关联** 评估该内容如何呼应学生此刻的生活世界体验，并为其理解尚待展开的未来社会及公共议题奠定洞察基础（前三问引自克拉夫基 1959 年教学分析框架）。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, p. 128)]]; [[Argument_Terhart_2011_JCS|(Terhart, 2011, pp. 430–431)]]
 > - **内容（Inhalt）与意义（Gehalt）之分** 严格区分作为客观事实的教材材料（Matter）和在具体课堂相遇中向学生敞开的教育内涵（Meaning），评价关注意义生成而非单一事实复述。[[Argument_Hopmann_2007_EERJ|(Hopmann, 2007, pp. 116–117)]]
 
 ---
@@ -118,10 +118,10 @@ updated: 2026-12-04
 ---
 
 > [!dev-timeline] 概念演变
-> - **1958–1959 年 — 克拉夫基确立教学分析与范畴教化构念** 克拉夫基（Klafki, 1958, 1959）针对“实质教育”与“形式教育”的长期割裂提出范畴教学论，通过教学分析问题体系把内容结构、范例性与学生当下及未来意义联结为备课规范。[[Argument_Hopmann_2007_EERJ|(Hopmann, 2007, p. 115)]]; [[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, p. 128)]]
+> - **1958–1959 年 — 克拉夫基确立教学分析与范畴教化构念** 克拉夫基（Klafki, 1958, 1959）针对“实质教育”与“形式教育”的长期割裂提出范畴教学论，通过教学分析问题体系把内容结构、范例性与学生当下及未来意义联结为备课规范。[[Argument_Hopmann_2007_EERJ|(Hopmann, 2007, p. 115)]]
 > - **1960–1970 年代 — 成为西德各州教学大纲核心支柱** 在韦尼格、克拉夫基与布兰肯茨所代表的教育理论教学论推动下（Jank & Meyer, 1994），教学分析确立为各州教学大纲（Lehrpläne）的内容组织核心，确立“大纲定内容、教师定方法”的制度边界。[[Argument_Ertl_2006_ORE|(Ertl, 2006, pp. 624–625)]]
 > - **2000 年代初 — 后 PISA 能力范式冲突下的边缘化危机** 伴随德国引入产出导向的国家教育标准与[[Competence Clash|能力范式冲突]]，重产出测量的标准压缩了以学科内容深度推敲为要义的教学分析空间，部分废除大纲的联邦州甚至触发教师对商业教科书的被动依赖。[[Argument_Ertl_2006_ORE|(Ertl, 2006, pp. 627–629)]]
-> - **2011–2014 年 — 德语区关于《可见的学习》讨论中的再援引** 面对英美[[Evidence-Based Teaching|循证教学]]偏重心理调控与目标分析的“方面教学论”局限，特哈特（[[Argument_Terhart_2011_JCS|Terhart, 2011]]）与迈耶（[[Argument_Meyer_2014_InterpretingData|Meyer, 2014]]）先后重新启用克拉夫基教学分析，要求以内容结构化与规范性教化论证补齐实证效应汇总的上层短板。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, p. 128)]]
+> - **2011–2014 年 — 德语区关于《可见的学习》讨论中的再援引** 面对英美[[Evidence-Based Teaching|循证教学]]偏重心理调控与目标分析的“方面教学论”局限，特哈特（[[Argument_Terhart_2011_JCS|Terhart, 2011]]）与[[Hilbert Meyer|迈耶]]先后重新启用克拉夫基教学分析，要求以内容结构化与规范性教化论证补齐实证效应汇总的上层短板。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, p. 128)]]
 
 ---
 
@@ -141,7 +141,7 @@ updated: 2026-12-04
 > | [[Competence Clash]] | 概念 | 产出导向胜任力改革的范式冲击背景，揭示可测指标如何挤压传统教学分析空间。 |
 > | [[Subject Didactics]] | 概念 | 学科层面落地载体，教学分析须与具体学科结构结合方能防止备课空洞化。 |
 > | [[Visible Learning]] | 概念 | 英美实证综合代表框架，其备课指南因偏重目标分析而引发迈耶等人援引教学分析予以纠偏。 |
-> | [[Wolfgang Klafki]] | 人物 | 概念奠基者，提出范畴教化论与 1959 年教学分析问题框架，并推动其在德国教学大纲中制度化。 |
+> | [[Wolfgang Klafki]] | 人物 | 概念提出者，确立范畴教化论与 1959 年教学分析问题框架，并推动其在德国教学大纲中制度化。 |
 > | [[Hilbert Meyer]] | 人物 | 当代重申者，主张以克拉夫基教学分析的三道核心追问补足《可见的学习》在内容结构化上的缺失。 |
 
 ---
