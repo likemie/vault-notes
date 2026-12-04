@@ -8,7 +8,7 @@ aliases:
 summary: "沃尔夫冈·贝伊尔与克劳斯·齐勒在《可见的学习》德译修订版中提出、并由托马斯·克雷默斯系统运用于合作学习分析的教学概念，指具有内在结构关联的多个教学因素通过交互作用产生超越单项效应量机械累加的协同增效整体。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 35
+related_count: 37
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -27,6 +27,11 @@ related_concepts:
   - "[[Reciprocal Teaching]]"
   - "[[Concept Mapping]]"
   - "[[Variable]]"
+  - "[[Multi-Grade Classes]]"
+  - "[[Peer-Supported Learning]]"
+  - "[[Barometer of Achievement]]"
+  - "[[Problem Solving]]"
+  - "[[Class Size]]"
   - "[[Self-reported Grades]]"
   - "[[Feedback]]"
   - "[[Teacher Clarity]]"
@@ -35,13 +40,9 @@ related_concepts:
   - "[[Classroom Management]]"
   - "[[Decreasing Disruptive Behavior]]"
   - "[[Time on Task]]"
-  - "[[Peer-Supported Learning]]"
   - "[[Think-Aloud]]"
   - "[[Learning Strategies]]"
   - "[[Externalization]]"
-  - "[[Problem Solving]]"
-  - "[[Barometer of Achievement]]"
-  - "[[Class Size]]"
 related_theories: []
 related_methods:
   - "[[Effect Size]]"
@@ -50,19 +51,20 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[David W. Johnson]]"
-  - "[[John Hattie]]"
   - "[[Hans-Günter Rolff]]"
+  - "[[John Hattie]]"
 related_facts:
   - "[[Complex Instruction Programme]]"
 related_arguments:
   - "[[Argument_Kremers_2014_CooperativeLearning]]"
   - "[[Argument_Reiss_Bernhard_2014_MathematicsEducation]]"
+  - "[[Argument_Beywl_Zierer_2014_TranslationAndRevision]]"
   - "[[Argument_Rolff_2014_SchoolStructure]]"
   - "[[Argument_Terhart_2014_Kallmeyer]]"
 confidence: high
 status: active
 created: 2026-11-28
-updated: 2026-12-01
+updated: 2026-12-04
 ---
 
 ---
@@ -73,7 +75,7 @@ updated: 2026-12-01
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 揭示课堂教学中的干预因素始终嵌套在整体教学生态中协同起效，单因素在统计排名表上的孤立数值无法完整代表其嵌套运作时的真实教学潜力。
 > - **用途** 纠正脱离上下文孤立查榜误读《[[Visible Learning|可见的学习]]》的偏差，识别[[Cooperative Learning|合作学习]]与[[Co-Teaching|协同教学]]等复杂教学模式背后隐含的持久或情境增效机制。
-> - **边界** 强效因子束绝不等同于将几项高排名教法随意外挂拼凑；只有当被纳入因素的特质原本属于该主导教学模式的内在构成要件时，因子束才具备概念合法性与稳定效力。[[Argument_Kremers_2014_CooperativeLearning|(Kremers, 2014, p. 83)]]
+> - **边界** 强效因子束有别于将几项高排名教法随意外挂拼凑；只有当被纳入因素的特质原本属于该主导教学模式的内在构成要件时，因子束才具备概念合法性与稳定效力。[[Argument_Kremers_2014_CooperativeLearning|(Kremers, 2014, p. 83)]]
 
 > [!citation-card] 赖斯与伯恩哈德论气压计榜单脱离因素协同的局限
 > 光看气压表式的排名和平均效应量数字，既说明不了问题，也无法直接拿来指导学校和课堂教学。只有把目光放到多种教学因素的相互配合上，才能真正把教与学设计好。[[Argument_Reiss_Bernhard_2014_MathematicsEducation|(Reiss & Bernhard, 2014, pp. 97–98)]]
@@ -98,20 +100,7 @@ updated: 2026-12-01
 > [!feature] 核心要素
 > - **非加性交互增效（Non-Additive Interaction）** 课堂要素之间存在相互强化的反馈回路，因而整体作用无法通过单因素效应量做简单加法估算；一个单项排名平平的组织形态一旦与高互动伙伴因素结合，两者之一或双方都可能产生明显放大效能。
 > - **结构内生性约束（Intrinsic Structural Compatibility）** 组束因素必须发源于该主导教学方式自身的核心规则；例如[[David W. Johnson|戴维·约翰逊]]（David W. Johnson）团队将频繁反思与小组评价列为合作学习五大决定性基石之一，因此高排名自我评估与反馈机制在成熟合作课堂里属于内生构成成分。[[Argument_Kremers_2014_CooperativeLearning|(Kremers, 2014, p. 83)]]
-> - **持久与情境双层激活（Permanent vs. Situational Activation）** 克雷默斯在映射《[[Visible Learning|可见的学习]]》全表时将合作因子束区分为两类运转方式：持久作用因子伴随日常合作结构恒常生效，情境作用因子则按具体学习任务与单元阶段按需嵌入。[[Argument_Kremers_2014_CooperativeLearning|(Kremers, 2014, pp. 83–87)]]
-
-> [!ref-table] 合作学习强效因子束中的持久因子与情境因子映射（[[Argument_Kremers_2014_CooperativeLearning|Kremers, 2014, pp. 83–87]]）
-> | 激活层级 | 特征教学因素 | 哈蒂排名与 $d$（德译本） | 在合作课堂结构中的协同运作机制 |
-> |---|---|---|---|
-> | **持久作用因子** | [[Self-reported Grades\|学业水平自我评估]] | 排名 1，$d = 1.44$ | 依托频繁反思与小组评价持续校准学生对自身能力与掌握程度的判断误差 |
-> | **持久作用因子** | [[Feedback\|教学反馈]] | 排名 10，$d = 0.73$ | 教师即时调节指导配合同伴交流中的相互校验，形成双重反馈流 |
-> | **持久作用因子** | [[Teacher Clarity\|教师清晰度]] | 排名 8，$d = 0.75$ | 以清晰语言组织任务、讲解、示范与评价，防止小组合作沦为无序闲聊 |
-> | **持久作用因子** | [[Student-Teacher Relationship\|师生关系]] | 排名 11，$d = 0.72$ | 在合作开始前建立互信安全的[[Class Climate Effects\|班级氛围]]，作为互助对话运转的前置条件 |
-> | **持久作用因子** | [[Metacognition\|元认知]]策略 | 排名 13，$d = 0.69$ | 通过规划、监控与评估学习路径引导个体理解并提升后续合作深度 |
-> | **持久作用因子** | [[Classroom Management\|课堂管理]] | 排名 42，$d = 0.52$ | 兼具高主导性与高合作性的管理规则配合紧凑时间边界护航互动秩序 |
-> | **持久作用因子** | [[Decreasing Disruptive Behavior\|减少扰乱行为]] / [[Class Climate Effects\|班级凝聚力]] | 排名 6，$d = 0.80$ / 排名 39，$d = 0.53$ | 合作任务提升[[Time on Task\|课堂在轨时间]]与相互体谅，巩固积极同伴氛围 |
-> | **情境激活因子** | [[Reciprocal Teaching\|互惠教学]] / [[Concept Mapping\|概念图]] | 排名 9，$d = 0.74$ / 排名 24，$d = 0.60$ | 按任务需求调入互惠读解或独学图形表征，架设独学向深层互助过渡的桥梁 |
-> | **情境激活因子** | [[Peer-Supported Learning\|同伴辅导]] / [[Think-Aloud\|出声思考]] | 排名 36，$d = 0.55$ / 排名 18，$d = 0.64$ | 通过配对辅导与外显推理过程，在特定单元激活双向理解与认知可见度 |
+> - **持久与情境双层激活（Permanent vs. Situational Activation）** 克雷默斯在映射《[[Visible Learning|可见的学习]]》全表时将合作因子束区分为两类运转方式：持久作用因子伴随日常合作结构恒常生效，情境作用因子则按具体学习任务与单元阶段按需嵌入（具体因素排名与效应量见文末实证表）。[[Argument_Kremers_2014_CooperativeLearning|(Kremers, 2014, pp. 83–87)]]
 
 ---
 
@@ -119,7 +108,7 @@ updated: 2026-12-01
 > **因子交互机理与榜单误读纠偏** 该命题聚焦于如何正确解读元分析排行榜中的单一影响因素数值，指出课堂教学实践的多因素并存特征决定了各因子之间存在交互放大关系，难以脱离教学法生态做孤立评判。
 >
 > [!claim] Beywl, W. & Zierer, K.
-> **强效因子束突破单因素加性预设** 沃尔夫冈·贝伊尔（Wolfgang Beywl）与克劳斯·齐勒（Klaus Zierer）分析《[[Visible Learning|可见的学习]]》全表时强调，教师与研究者不应孤立地看待个别因素的[[Effect Size|效应量]]得分。课堂里极少出现单一因素孤军奋战的情境，当不同教学措施彼此配合时，它们无法按照简单算术加法规则机械叠加，各要素在交互作用中相互促发、使其中一项或多项因素释放出超出其单独实施时的增效幅度。[[Argument_Kremers_2014_CooperativeLearning|(Kremers, 2014, p. 83)]]
+> **强效因子束突破单因素加性预设** 沃尔夫冈·贝伊尔（Wolfgang Beywl）与克劳斯·齐勒（Klaus Zierer）在德译本导言及后续评述中强调，教师与研究者不应孤立地看待个别因素的[[Effect Size|效应量]]得分，也不应把低效应量因素直接判定为对学校与教学改进毫无用处。课堂中多种措施彼此配合时无法按简单算术加法估算，通过将单项效应微弱但可由教师或校长调控的组织框架（如[[Co-Teaching|协同教学]]或[[Multi-Grade Classes|混龄班]]）与高成效教学策略（如形成性教学评价或[[Peer-Supported Learning|同伴辅导]]）结合，或借助组织节流将节省的人力、校车与校舍成本投入更具成效的混龄学习方案，均可构成契合校本情境的强效因子束。[[Argument_Kremers_2014_CooperativeLearning|(Kremers, 2014, p. 83)]]; [[Argument_Beywl_Zierer_2014_TranslationAndRevision|(Beywl & Zierer, 2014, pp. 153–154)]]
 >
 > [!claim] Kremers, T.
 > **显性汇总以外的隐性协同增益** 托马斯·克雷默斯（Thomas Kremers）把上述因子束视角代入[[Cooperative Learning|合作学习]]评估中论证：部分读者仅依据单个因素排位断定某种综合教学模式效力平平或全靠讲授即可替代，往往忽略了该模式内部长年共时激活的多项高排名机制。合乎心理学准则的合作学习一方面具备直接对比证据支持，另一方面在持续运行中同时调动清晰指令、双向反馈、元认知监控与积极师生信任，因而能够通过结构内协同放大整体育人效果。[[Argument_Kremers_2014_CooperativeLearning|(Kremers, 2014, pp. 82–87)]]
@@ -153,8 +142,8 @@ updated: 2026-12-01
 
 ---
 
-> [!case] 协同教学与同伴辅导的交互增效例证
-> 贝伊尔与齐勒在导言中说明：在双师同堂的团队教学（[[Co-Teaching|协同教学]]，单因素效应量 $d = 0.19$）情境下，若两位教师未能分工激活生生交流，单独的配师增加提升极其有限；但当双师格局与结构化的同伴辅导（$d = 0.55$）深度整合，各自巡回引导小组对话与互评时，两者即合成强效因子束，通过互补互助释放超越单一数字算术叠加的教学效果。[[Argument_Kremers_2014_CooperativeLearning|(Kremers, 2014, p. 83)]]
+> [!case] 协同教学与混龄班的因子束及成本—收益组合例证
+> 贝伊尔与齐勒以两类低单因素效应量的组织形态阐明因子束思维：其一，团队教学（[[Co-Teaching|协同教学]]）单项效应量仅为 $d = 0.19$，在其余条件相同时单纯增加配师虽无害但增益微弱；若借用协同教学的组织形态引入单师课堂难以建构的形成性教学评价（$d = 0.90$）或[[Peer-Supported Learning|同伴辅导]]（$d = 0.55$），两者即组合成强效因子束，此时至少阶段性的协同教学极具价值乃至不可或缺。其二，[[Multi-Grade Classes|混龄班]]（Jahrgangsübergreifende Klassen）对学业成就的单项效应接近于零，但可直接节省人事经费及校车、校舍等间接成本，使学校得以将资源转投于实施门槛较高的混龄学习方案（altersdurchmischtes Lernen, Achermann & Gehrig, 2012）。[[Argument_Kremers_2014_CooperativeLearning|(Kremers, 2014, p. 83)]]; [[Argument_Beywl_Zierer_2014_TranslationAndRevision|(Beywl & Zierer, 2014, pp. 153–154)]]
 
 ---
 
@@ -168,6 +157,25 @@ updated: 2026-12-01
 
 > [!warning|limits] 适用局限
 > 目前文献对强效因子束的论证主要建立在单因素二阶[[Meta-analysis|元分析]]均值与教学心理学结构推理的结合之上；各项因素组合后的净交互效应量大小目前缺乏直接大规模因子实验或[[Meta-meta-analysis|二阶元分析]]调节模型加以精确量化，因此使用该概念时须严格警惕将无关技巧拼贴为伪因子束。[[Argument_Kremers_2014_CooperativeLearning|(Kremers, 2014, pp. 83, 87)]]
+
+---
+
+> [!empirical-divider]
+
+> [!ref-table]- 合作学习强效因子束中的持久因子与情境因子映射（[[Argument_Kremers_2014_CooperativeLearning|Kremers, 2014, pp. 83–87]]）
+> <span class="concept-other-empirical-table-marker" aria-hidden="true"></span>
+>
+> | 激活层级 | 特征教学因素 | 哈蒂排名与 $d$（德译本） | 在合作课堂结构中的协同运作机制 |
+> |---|---|---|---|
+> | **持久作用因子** | [[Self-reported Grades\|学业水平自我评估]] | 排名 1，$d = 1.44$ | 依托频繁反思与小组评价持续校准学生对自身能力与掌握程度的判断误差 |
+> | **持久作用因子** | [[Feedback\|教学反馈]] | 排名 10，$d = 0.73$ | 教师即时调节指导配合同伴交流中的相互校验，形成双重反馈流 |
+> | **持久作用因子** | [[Teacher Clarity\|教师清晰度]] | 排名 8，$d = 0.75$ | 以清晰语言组织任务、讲解、示范与评价，防止小组合作沦为无序闲聊 |
+> | **持久作用因子** | [[Student-Teacher Relationship\|师生关系]] | 排名 11，$d = 0.72$ | 在合作开始前建立互信安全的[[Class Climate Effects\|班级氛围]]，作为互助对话运转的前置条件 |
+> | **持久作用因子** | [[Metacognition\|元认知]]策略 | 排名 13，$d = 0.69$ | 通过规划、监控与评估学习路径引导个体理解并提升后续合作深度 |
+> | **持久作用因子** | [[Classroom Management\|课堂管理]] | 排名 42，$d = 0.52$ | 兼具高主导性与高合作性的管理规则配合紧凑时间边界护航互动秩序 |
+> | **持久作用因子** | [[Decreasing Disruptive Behavior\|减少扰乱行为]] / [[Class Climate Effects\|班级凝聚力]] | 排名 6，$d = 0.80$ / 排名 39，$d = 0.53$ | 合作任务提升[[Time on Task\|课堂在轨时间]]与相互体谅，巩固积极同伴氛围 |
+> | **情境激活因子** | [[Reciprocal Teaching\|互惠教学]] / [[Concept Mapping\|概念图]] | 排名 9，$d = 0.74$ / 排名 24，$d = 0.60$ | 按任务需求调入互惠读解或独学图形表征，架设独学向深层互助过渡的桥梁 |
+> | **情境激活因子** | [[Peer-Supported Learning\|同伴辅导]] / [[Think-Aloud\|出声思考]] | 排名 36，$d = 0.55$ / 排名 18，$d = 0.64$ | 通过配对辅导与外显推理过程，在特定单元激活双向理解与认知可见度 |
 
 ---
 
@@ -199,3 +207,4 @@ updated: 2026-12-01
 > - [[Argument_Reiss_Bernhard_2014_MathematicsEducation|Reiss and Bernhard (2014)]] — 批评孤立气压计排名的局限，论证数学教学设计须由理论模型统领并聚焦多因素交互配合（pp. 97–98）。
 > - [[Argument_Rolff_2014_SchoolStructure|Rolff (2014)]] — 指出孤立变量效应排行遮蔽校内教师协作、听课与中层管理协同，确立“人与结构协同作用”质量观（pp. 72–77）。
 > - [[Argument_Terhart_2014_Kallmeyer|Terhart (2014)]] — 编著全书导览中将贝伊尔与齐勒提出的强效因子束定位为穿透《可见的学习》合作学习篇章（第 6 篇）的分析线索。
+> - [[Argument_Beywl_Zierer_2014_TranslationAndRevision|Beywl and Zierer (2014)]] — 以协同教学配合形成性评价或同伴辅导以及混龄班资源节流为例，阐明低效应因素在情境化因子束中的教学与财政价值（pp. 153–154）。

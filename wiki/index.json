@@ -5869,6 +5869,16 @@
     ]
   },
   {
+    "title": "Euphemism Treadmill",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Euphemism Treadmill.md",
+    "aliases": [
+      "委婉语跑步机",
+      "Euphemismus-Tretmühle",
+      "委婉语踏车"
+    ]
+  },
+  {
     "title": "Examined Life",
     "type": "concept",
     "path": "wiki/concepts/educational-philosophy/Examined Life.md",
@@ -45190,6 +45200,18 @@
     "subtype": "event"
   },
   {
+    "title": "German Translation of Visible Learning",
+    "type": "fact",
+    "path": "wiki/facts/germany/German Translation of Visible Learning.md",
+    "aliases": [
+      "Lernen sichtbar machen",
+      "德文版可见的学习",
+      "《可见的学习》德译本",
+      "让学习可见"
+    ],
+    "subtype": "event"
+  },
+  {
     "title": "Jena Romantics",
     "type": "fact",
     "path": "wiki/facts/germany/Jena Romantics.md",
@@ -57259,6 +57281,11 @@
     "title": "Argument_Slethaug_2010_InternationalEducation",
     "type": "argument",
     "path": "wiki/arguments/books/Ryan(Ed.)_2010_HKUP/Argument_Slethaug_2010_InternationalEducation.md"
+  },
+  {
+    "title": "Argument_Beywl_Zierer_2014_TranslationAndRevision",
+    "type": "argument",
+    "path": "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Beywl_Zierer_2014_TranslationAndRevision.md"
   },
   {
     "title": "Argument_Brugelmann_2014_LocalPractice",

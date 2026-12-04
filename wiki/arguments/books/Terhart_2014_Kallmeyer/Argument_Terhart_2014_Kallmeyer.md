@@ -7,7 +7,7 @@ title: "Argument_Terhart_2014_Kallmeyer"
 argument_key: "Argument_Terhart_2014_Kallmeyer"
 argument_display_title: "Die Hattie-Studie in der Diskussion: Probleme sichtbar machen"
 argument_kind: "edited-volume"
-argument_related_count: 55
+argument_related_count: 58
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -50,7 +50,8 @@ related_concepts:
   - "[[Heterogeneity]]"
   - "[[Direct Instruction]]"
   - "[[Inductive Teaching]]"
-  - "[[Visible Learning]]"
+  - "[[Euphemism Treadmill]]"
+  - "[[Individualised Instruction]]"
 related_methods:
   - "[[Meta-meta-analysis]]"
   - "[[Meta-analysis]]"
@@ -79,12 +80,14 @@ related_arguments:
   - "[[Argument_Demantowsky_Waldis_2014_HistoryEducation]]"
   - "[[Argument_Meyer_2014_InterpretingData]]"
   - "[[Argument_Pant_2014_VisibleEvidence]]"
+  - "[[Argument_Beywl_Zierer_2014_TranslationAndRevision]]"
 related_facts:
   - "[[Evidence-Based Teachers Network]]"
   - "[[PISA]]"
   - "[[PIRLS]]"
   - "[[TIMSS]]"
   - "[[KMK-Bildungsstandards]]"
+  - "[[German Translation of Visible Learning]]"
 status: "draft"
 created: "2026-10-17"
 updated: 2026-12-04
@@ -108,7 +111,7 @@ updated: 2026-12-04
 > [!chapter-roadmap] 阅读进度
 > - **准备完成** 十一篇文章已分别转换为十一个 TXT，原有脚注与参考[[Document|文献]]随文章保留。
 > - **阅读顺序** 按目录从第 1 篇开始推进。
-> - **当前进度** 已完成第 1 篇论证页（[[Argument_Terhart_2014_HolyGrail]]）、第 2 篇论证页（[[Argument_Koller_2014_WhatWorks]]）、第 3 篇论证页（[[Argument_Brugelmann_2014_LocalPractice]]）、第 4 篇论证页（[[Argument_VonOlberg_2014_GeneralDidactics]]）、第 5 篇论证页（[[Argument_Rolff_2014_SchoolStructure]]）、第 6 篇论证页（[[Argument_Kremers_2014_CooperativeLearning]]）、第 7 篇论证页（[[Argument_Reiss_Bernhard_2014_MathematicsEducation]]）、第 8 篇论证页（[[Argument_Demantowsky_Waldis_2014_HistoryEducation]]）、第 9 篇论证页（[[Argument_Meyer_2014_InterpretingData]]）与第 10 篇论证页（[[Argument_Pant_2014_VisibleEvidence]]）；第 11 篇论证与跨篇综合留待继续推进。
+> - **当前进度** 全部十一篇论证页均已完成：第 1 篇（[[Argument_Terhart_2014_HolyGrail]]）、第 2 篇（[[Argument_Koller_2014_WhatWorks]]）、第 3 篇（[[Argument_Brugelmann_2014_LocalPractice]]）、第 4 篇（[[Argument_VonOlberg_2014_GeneralDidactics]]）、第 5 篇（[[Argument_Rolff_2014_SchoolStructure]]）、第 6 篇（[[Argument_Kremers_2014_CooperativeLearning]]）、第 7 篇（[[Argument_Reiss_Bernhard_2014_MathematicsEducation]]）、第 8 篇（[[Argument_Demantowsky_Waldis_2014_HistoryEducation]]）、第 9 篇（[[Argument_Meyer_2014_InterpretingData]]）、第 10 篇（[[Argument_Pant_2014_VisibleEvidence]]）与第 11 篇（[[Argument_Beywl_Zierer_2014_TranslationAndRevision]]）；跨篇综合留待后续推进。
 
 > [!chapter-index] 篇章阅读入口
 > - **第 1 篇，学校与教学研究的圣杯找到了吗** [[Argument_Terhart_2014_HolyGrail|Der Heilige Gral der Schul- und Unterrichtsforschung – gefunden? Eine Auseinandersetzung mit Visible Learning]]。[[Ewald Terhart]]，pp. 10–23。系统剖析二阶[[Meta-analysis|元分析]]的统计汇总方法、关键阈值与时效质控缺陷，解构激活型与促进型教师模型及对[[Constructivist Instruction|建构主义教学]]的批判，并从[[Process-Product Paradigm|过程-结果范式]]、[[Streetlight Effect|路灯效应]]、福柯式可见性规训与教育狂热修辞剖析其理论局限，终结终极圣杯神话。[TXT](../../../../raw/Terhart_2014_Kallmeyer_txt/Ch01_Terhart_Holy_Grail_of_Educational_Research.txt)。已完成解读。
@@ -125,7 +128,7 @@ updated: 2026-12-04
 > [!chapter-index] 篇章阅读入口
 > - **第 9 篇，关键在教学，学习解释哈蒂的数据** [[Argument_Meyer_2014_InterpretingData|Auf den Unterricht kommt es an! Hatties Daten deuten lernen]]。[[Hilbert Meyer]]，pp. 117–133。剖析德语区哈蒂热成因与选择性“罗夏测验”式挪用，确立实存现状（Ist-Stand）不等于教学潜能的解读准则，将哈蒂百余项变量重排为表层特征与高推论深层特征，提出[[Three Basic Forms of Instruction|教学三种基本形式]]三分均等与专属学习[[Scaffolding|脚手架]]矩阵，并主张以克拉夫基教学分析、教育重构模型与行动反思螺旋支撑教师专业自主。[TXT](../../../../raw/Terhart_2014_Kallmeyer_txt/Ch09_Meyer_Interpreting_Hatties_Data.txt)。已完成解读。
 > - **第 10 篇，可见的证据，对[[Meta-meta-analysis|元元分析]]的方法审视** [[Argument_Pant_2014_VisibleEvidence|Visible Evidence? Eine methodisch orientierte Auseinandersetzung mit John Hatties Meta-Metaanalysen]]。[[Hans Anand Pant]]，pp. 134–146。对照生物医学与教育研究三重复杂性，通过[[Homework|家庭作业]]双变量与多层研究对照界定元分析的调节与探索定位，并以二阶[[Heterogeneity|异质性]]披露与原始研究数加权标准审视哈蒂汇总，借[[Direct Instruction|直接教学]]重算（$d = 0.59 \to 0.39$）与[[Inductive Teaching|归纳教学]]数值矛盾警示排行榜敏感性并主张确立行业综合标准。[TXT](../../../../raw/Terhart_2014_Kallmeyer_txt/Ch10_Pant_Visible_Evidence.txt)。已完成解读。
-> - **第 11 篇，从可见学习到让学习可见，翻译与修订说明** „[[Visible Learning]]“ wird zu „Lernen sichtbar machen“: Ein Kommentar zur Übersetzung und Überarbeitung der Hattie-Studie。Wolfgang Beywl; Klaus Zierer，pp. 147–162。[TXT](../../../../raw/Terhart_2014_Kallmeyer_txt/Ch11_Beywl_Zierer_Translation_and_Revision.txt)。待解读。
+> - **第 11 篇，从可见学习到让学习可见，翻译与修订说明** [[Argument_Beywl_Zierer_2014_TranslationAndRevision|„Visible Learning“ wird zu „Lernen sichtbar machen“: Ein Kommentar zur Übersetzung und Überarbeitung der Hattie-Studie]]。Wolfgang Beywl; Klaus Zierer，pp. 147–162。基于[[German Translation of Visible Learning|德译修订本]]百日工作复盘，从德语学界英语阅读现实、一线实践入口与本土研究国际衔接论证翻译必要性，借家庭作业、暑期、协同教学与混龄班剖析“快餐式哈蒂”误读并重申[[Effective Factor Bundle|强效因子束]]，公开统计与 CLE 校勘及六组核心术语决策（含援引[[Euphemism Treadmill|委婉语跑步机]]将激活者/促进者改译导演/主持人），并借[[Individualised Instruction|个性化教学]]揭示德语术语史错位风险。[TXT](../../../../raw/Terhart_2014_Kallmeyer_txt/Ch11_Beywl_Zierer_Translation_and_Revision.txt)。已完成解读。
 
 > [!volume-limits] 文本整理与引用边界
 > - **前置材料** 前言（pp. 6–9）与学者生平简介（pp. 163–165）并入第 1 篇，明确标为全书补充材料。

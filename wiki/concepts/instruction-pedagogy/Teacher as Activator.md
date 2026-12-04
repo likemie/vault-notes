@@ -10,7 +10,7 @@ aliases:
 summary: "约翰·哈蒂在《可见的学习》中提出的有效教师行为构念，特指主动主导教学进程、设定高挑战目标、高频提供形成性反馈并透视学生认知进程的教师行为模式；与被动退隐的促进型教师相对立，其实证干预平均效应量达 d=0.60。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 41
+related_count: 45
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -44,13 +44,14 @@ related_concepts:
   - "[[Placemat]]"
   - "[[Instructional Design]]"
   - "[[Discourse]]"
+  - "[[Euphemism Treadmill]]"
   - "[[Progressive Education]]"
+  - "[[Inductive Teaching]]"
   - "[[Feedback]]"
   - "[[Academic Achievement]]"
   - "[[Think-Pair-Share]]"
   - "[[Constructivist Instruction]]"
 related_theories:
-  - "[[Radical Constructivism]]"
   - "[[Creative Problem Solving]]"
   - "[[Process-Product Paradigm]]"
 related_methods:
@@ -60,10 +61,13 @@ related_methods:
 related_persons:
   - "[[John Hattie]]"
   - "[[Ewald Terhart]]"
+  - "[[Steven Pinker]]"
 related_arguments:
   - "[[Argument_Terhart_2014_HolyGrail]]"
   - "[[Argument_Hattie_2005_ACER]]"
   - "[[Argument_Kremers_2014_CooperativeLearning]]"
+  - "[[Argument_Beywl_Zierer_2014_TranslationAndRevision]]"
+  - "[[Argument_Pant_2014_VisibleEvidence]]"
   - "[[Argument_Terhart_2011_JCS]]"
   - "[[Argument_VonOlberg_2014_GeneralDidactics]]"
 confidence: high
@@ -99,7 +103,7 @@ updated: 2026-12-04
 > | **认知假设** | 学习是建构过程，需要显性指导与外部示范引导 | 学习是自然展开过程，学生通过自主探究建构意义 |
 > | **代表策略** | 相互教学（0.74）、反馈（0.73）、直接教学（0.59） | 纯模拟（0.33）、[[Inquiry-Based Learning\|探究学习]]（0.31）、问题导向学习（0.15） |
 > | **综合效应** | 策略平均效应量高达 $d = 0.60$（强有效区） | 策略平均效应量仅为 $d = 0.17$（低发展区） |
-> | **德译争议** | 德译为挑战者（Herausforderer），突出认知激发 | 德译为促进者（Förderer），弱化了其在英语中的浪漫化色彩 |
+> | **德译争议** | 德语接受界曾建议译为挑战者（Herausforderer），官方德译本为淡化评价色彩改译为导演（Regisseur） | 德语接受界曾建议译为减轻者（Erleichterer）或促进者（Förderer），官方德译本改译为主持人（Moderator） |
 
 ---
 
@@ -146,7 +150,7 @@ updated: 2026-12-04
 
 > [!dev-timeline] 概念演变
 > - **2009 — 概念确立与效应量分化** 哈蒂在《可见的学习》首版中正式提出 Activator 与 Facilitator 的对立二分模型，通过元分析数据确立激活型教师的量化优势。
-> - **2011–2014 — 德语世界引介与[[Discourse|话语]]商榷** 埃瓦尔德·特哈特（Ewald Terhart）主持德语专著讨论，剖析德译本将 Activator 译为 Herausforderer（挑战者）所蕴含的普通教学论意涵，肯定其对[[Radical Constructivism|激进建构主义]]教学放任倾向的纠偏作用。
+> - **2011–2014 — 德语世界引介与[[Discourse|话语]]商榷** 埃瓦尔德·特哈特（Ewald Terhart）主持德语专著讨论，剖析德语学界将 Activator 译为 Herausforderer（挑战者）所蕴含的普通教学论意涵；官方德译本译者沃尔夫冈·贝伊尔（Wolfgang Beywl）与克劳斯·齐勒（Klaus Zierer）则援引[[Steven Pinker|史蒂文·平克]]（Steven Pinker, 2003）的[[Euphemism Treadmill|委婉语跑步机]]隐喻说明，为避免“挑战者/减轻者”附带过多褒贬色彩，德译本最终采用“导演（Regisseur）”与“主持人（Moderator）”予以对译（[[Argument_Beywl_Zierer_2014_TranslationAndRevision|Beywl & Zierer, 2014, pp. 158–159]]）。
 > - **2016 至今 — 三阶段整合与情境化校准** 哈蒂与多诺霍（Hattie & Donoghue, 2016）对早期两分法做出修正，承认表层知识获取阶段直接激活最为有效，而在深层迁移与概念整合阶段，促进式探究具有不可替代的互补价值。
 
 ---
@@ -201,3 +205,4 @@ updated: 2026-12-04
 > - [[Argument_Kremers_2014_CooperativeLearning|Kremers (2014)]] — 阐明激活型教师在合作学习中的紧凑时限结构职责，以及在讲授教学中嵌入合作微策略的双轨路径（pp. 87–88）。
 > - [[Argument_VonOlberg_2014_GeneralDidactics|von Olberg (2014)]] — 解析哈蒂教师版关于教师从开课伊始扮演评估者与激活者（Auswerter und Aktivierer）的教学规程，并置入德语一般教学论对话（pp. 54–55）。
 > - [[Argument_Pant_2014_VisibleEvidence|Pant (2014)]] — 界定激活者与促进者属行为方式，并以直接教学加权重算（$d = 0.59 \to 0.39$）与归纳教学数值矛盾揭示该模型统计支撑的敏感性（pp. 140–144）。
+> - [[Argument_Beywl_Zierer_2014_TranslationAndRevision|Beywl and Zierer (2014)]] — 援引平克委婉语跑步机说明德译本舍弃“挑战者/减轻者”而改译为“导演/主持人”以降低评价色彩的术语考量（pp. 158–159）。

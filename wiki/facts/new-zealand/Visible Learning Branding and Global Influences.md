@@ -10,9 +10,9 @@ subtype: event
 region: new-zealand
 fact_region: "new-zealand"
 fact_kind: "event"
-fact_related_count: 78
-fact_related_level: 7
-fact_related_stars: "💎💎⭐"
+fact_related_count: 83
+fact_related_level: 8
+fact_related_stars: "💎💎⭐⭐"
 fact_related_color: "#fecdd3"
 tags:
   - visible-learning
@@ -35,7 +35,8 @@ related_concepts:
   - "[[Class Size]]"
   - "[[Evidence-Based Teaching]]"
   - "[[Teacher Collaboration]]"
-  - "[[Didaktik]]"
+  - "[[History Didactics]]"
+  - "[[Cooperative Learning]]"
   - "[[Neoliberalism]]"
   - "[[Cult of the Guru]]"
   - "[[Neo-Taylorism]]"
@@ -45,6 +46,7 @@ related_concepts:
   - "[[Direct Instruction]]"
   - "[[Project-Based Learning]]"
   - "[[Inquiry-Based Learning]]"
+  - "[[Conceptual, Instrumental, and Symbolic Use of Research]]"
   - "[[Man-Computer Symbiosis]]"
   - "[[Paradigm]]"
   - "[[Grand Theory]]"
@@ -53,18 +55,13 @@ related_concepts:
   - "[[Policy Entrepreneur]]"
   - "[[Formative Assessment]]"
   - "[[Educational Management Organisation]]"
-  - "[[Streetlight Effect]]"
-  - "[[History Didactics]]"
-  - "[[Practitioner Enquiry]]"
 related_theories:
-  - "[[Legitimation Crisis]]"
   - "[[Panopticism]]"
-  - "[[Process-Product Paradigm]]"
 related_methods:
   - "[[Meta-analysis]]"
   - "[[Pilot Testing]]"
   - "[[Transcription in Qualitative Research]]"
-  - "[[Effect Size]]"
+  - "[[Practitioner Enquiry]]"
   - "[[Meta-meta-analysis]]"
   - "[[Intraclass Correlation Coefficient]]"
   - "[[Research Synthesis]]"
@@ -73,6 +70,9 @@ related_persons:
   - "[[Michael Fullan]]"
   - "[[Ewald Terhart]]"
   - "[[Olaf Köller]]"
+  - "[[Hans-Günter Rolff]]"
+  - "[[Hilbert Meyer]]"
+  - "[[Hans Anand Pant]]"
 related_facts:
   - "[[Corwin Press]]"
   - "[[Cognition Education]]"
@@ -95,25 +95,30 @@ related_arguments:
   - "[[Argument_Eacott_2017_SLM]]"
   - "[[Argument_ONeill_2012_NZJES]]"
   - "[[Argument_Sarbiewska_2019_KiW]]"
-  - "[[Argument_Nielsen_2021_IRTP]]"
   - "[[Argument_Qvortrup_2019_NordSTEP]]"
+  - "[[Argument_Nielsen_2021_IRTP]]"
+  - "[[Argument_Steiner-Khamsi_2024_CE]]"
+  - "[[Argument_Kelly_2025_ROE]]"
   - "[[Argument_Golovchin_2019_ESC]]"
   - "[[Argument_Terhart_2014_HolyGrail]]"
   - "[[Argument_Brugelmann_2014_LocalPractice]]"
   - "[[Argument_VonOlberg_2014_GeneralDidactics]]"
+  - "[[Argument_Rolff_2014_SchoolStructure]]"
+  - "[[Argument_Kremers_2014_CooperativeLearning]]"
   - "[[Argument_Demantowsky_Waldis_2014_HistoryEducation]]"
+  - "[[Argument_Meyer_2014_InterpretingData]]"
+  - "[[Argument_Pant_2014_VisibleEvidence]]"
   - "[[Argument_Eacott_2019_IJLE]]"
   - "[[Argument_Blass_2020_JESP]]"
-  - "[[Argument_Steiner-Khamsi_2024_CE]]"
-  - "[[Argument_Kelly_2025_ROE]]"
   - "[[Argument_Jansen_2026_EPR]]"
+  - "[[Argument_Hagevold_Forsstrom_Keles_2026_ERR]]"
 related_instruments:
   - "[[Assessment Tools for Teaching and Learning]]"
   - "[[Visible Classroom]]"
 confidence: high
 status: stable
 created: '2026-05-04'
-updated: 2026-12-01
+updated: 2026-12-04
 ---
 
 > [!claim] 核心定性
@@ -183,7 +188,7 @@ updated: 2026-12-01
 > - **瑞典 — “科学基础”下的学校改进重塑** 瑞典依据学校法对“科学基础与实证证据”的要求，将 VL 转译为聚焦课堂近端策略、同伴观察与[[Teacher Collaboration|教师协作]]的校本改进工作流程（详见 [[Visible Learning in Sweden]]）。
 > - **英国 — 领导层依托实践者探究的批判校准** [[Argument_Kelly_2025_ROE|Kelly et al. (2025, pp. 20–21)]] 对比英格兰、苏格兰与德国学校领导者的证据使用机制时指出，苏格兰校长在面对 VL 等外部流行循证标签时，依托“[[Practitioner Enquiry|实践者探究]]”开展校本检验与情境化调适，抵御了直接套用商业清单的倾向。
 > - **俄罗斯 — 译著传播、制度陷阱与“拒绝借用”** 2017 年国家出版集团（Prosveshchenie）推出俄文版并试图与俄罗斯联邦国家教育标准（FSES）对接；然而，以 [[Argument_Golovchin_2019_ESC|Golovchin (2019)]]为代表的本土学者通过变差系数（$V_\sigma = 56.87\%$）实测揭示其数据集极度不均匀，并结合俄罗斯教师社会地位偏低（仅 16% 认同职业声望）与 79% 教师受困于报表剧增的严峻现实，指出盲目推行基于可见学习的量化问责将使学校沦为行政全景监控车间并激化师资流失危机，因此明确向政策当局提出“拒绝采纳”该模式的理性审慎建议（详见 [[Russian Translation of Visible Learning]]）。[[Argument_Golovchin_2019_ESC|(Golovchin, 2019, pp. 230, 237–241)]]
-> - **德国 — 译著引进、研讨会热潮与学科教学论的体系化审视** 2013–2014 年 Kallmeyer 出版社推出德译本《Lernen sichtbar machen》（可见的学习）与教师版，迅速引发研讨会热潮，但随后遭遇以[[Ewald Terhart|特哈特]]（*Unter dem Mikroskop*）、克勒（[[Olaf Köller]]）、布吕格尔曼（Hans Brügelmann）与德曼托夫斯基（Marko Demantowsky）等学者为代表的体系化审读：学界揭示其历史数据时滞、一般教学论与[[History Didactics|历史教学论]]学科特征缺口以及套用“八项心智框架”的形式主义偏颇，有效抵御了国家级刚性政策采纳。[[Argument_Terhart_2014_HolyGrail|(Terhart, 2014, pp. 9–23)]]; [[Argument_Brugelmann_2014_LocalPractice|(Brügelmann, 2014, pp. 38–48)]]; [[Argument_VonOlberg_2014_GeneralDidactics|(von Olberg, 2014, pp. 51–65)]]; [[Argument_Demantowsky_Waldis_2014_HistoryEducation|(Demantowsky & Waldis, 2014, pp. 103–108)]]
+> - **德国 — 译著引进、研讨会热潮与学科教学论的体系化审视** 2013–2014 年 Kallmeyer 出版社推出德译本《Lernen sichtbar machen》（可见的学习）与教师版，迅速引发研讨会热潮，但随后遭遇以[[Ewald Terhart|特哈特]]（*Unter dem Mikroskop*）、克勒（[[Olaf Köller]]）、布吕格尔曼（Hans Brügelmann）、[[Hans-Günter Rolff|罗尔夫]]（Hans-Günter Rolff）、克雷默斯（Thomas Kremers）、冯·奥尔贝格（Hans-Joachim von Olberg）、[[Hilbert Meyer|迈耶]]（Hilbert Meyer）、潘特（[[Hans Anand Pant]]）与德曼托夫斯基（Marko Demantowsky）等学者为代表的体系化审读：学界不仅揭示其历史数据时滞、一般教学论与[[History Didactics|历史教学论]]学科特征缺口及“八项心智框架”形式主义偏颇，更深入剖析了德语区“哈蒂热”背后降低认知复杂性、渴望简单答案及舆论“罗夏测验”式各取所需的五重动因，澄清了教研室借榜单贬抑[[Cooperative Learning|合作学习]]的误读，从而有效抵御了国家级刚性政策采纳。[[Argument_Terhart_2014_HolyGrail|(Terhart, 2014, pp. 9–23)]]; [[Argument_Brugelmann_2014_LocalPractice|(Brügelmann, 2014, pp. 38–48)]]; [[Argument_VonOlberg_2014_GeneralDidactics|(von Olberg, 2014, pp. 51–65)]]; [[Argument_Rolff_2014_SchoolStructure|(Rolff, 2014, pp. 76–77)]]; [[Argument_Kremers_2014_CooperativeLearning|(Kremers, 2014, pp. 78–80)]]; [[Argument_Demantowsky_Waldis_2014_HistoryEducation|(Demantowsky & Waldis, 2014, pp. 103–108)]]; [[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, pp. 118–121)]]; [[Argument_Pant_2014_VisibleEvidence|(Pant, 2014, pp. 134–135)]]
 
 ---
 
@@ -207,6 +212,7 @@ updated: 2026-12-01
 > > - **政策口号化批判（[[Argument_ONeill_2012_NZJES|O'Neill, 2012]]）** 揭示政策制定者将源自大学生评教的“教学质量”偷换为中小学教师绩效问责工具，系统忽略 Hattie 本人关于“相关不等于因果”与“不代表日常课堂”的审慎警示。[[Argument_ONeill_2012_NZJES|(O'Neill, 2012, pp. 154–157)]]
 > > - **时效性与创新抑制（[[Argument_Blass_2020_JESP|Blass, 2020]]）** 指出 VL 汇总的数据多数来自 1980–1990 年代传统课堂，政策制定者却用其为[[Direct Instruction|直接教学]]辩护，成为抑制[[Project-Based Learning|项目式学习]]（PBL）与[[Inquiry-Based Learning|探究式教学]]的借口；而 Hattie 本人晚期已放弃单一排行榜并转向三阶段学习模型，政策应用与学术反思出现脱节。[[Argument_Blass_2020_JESP|(Blass, 2020, pp. 91–97)]]
 > > - **底层数据库质量的最新实证（[[Argument_Jansen_2026_EPR|Jansen et al., 2026]]）** 最新的[[Meta-meta-analysis|二阶元分析]]评测显示，[[Visible Learning]] 既有数据库历史录入与专家仲裁金标准相比存在 57 处单方偏离（[[Intraclass Correlation Coefficient|组内相关系数]] $\text{ICC} = 0.81$），实证揭示了早期人工录入的历史局限，呼吁在政策转化前进行严格的独立多源核验。[[Argument_Jansen_2026_EPR|(Jansen et al., 2026, pp. 16–18)]]
+> - **自上而下循证推行的象征性合规转向（[[Argument_Hagevold_Forsstrom_Keles_2026_ERR|Hagevold et al., 2026]]）** 跨国框架综合指出，在工具性问责压力下强制推进外生循证标准容易诱发学校层面的[[Conceptual, Instrumental, and Symbolic Use of Research|象征性使用]]与表层合规，亟须转向基于制度信任与对话协同的专业整合模式。
 
 ---
 
@@ -247,6 +253,7 @@ updated: 2026-12-01
 > | [[Critiques of Visible Learning]] | 概念 | 汇总学界对 VL 统计方法、[[Neo-Taylorism\|新泰勒主义]]与商业化利益冲突的系统性学术批判入口。 |
 > | [[John Hattie]] | 人物 | 《可见的学习》专著著者、商业品牌核心人物与[[Policy Entrepreneur\|政策创业者]]。 |
 > | [[Assessment Tools for Teaching and Learning]] | 测量工具 | Hattie 主持开发的新西兰国家[[Formative Assessment\|形成性评估]]工具，构成 VL 的技术原型与商业化试验案例。 |
+> | [[Visible Classroom]] | 测量工具 | Hattie 团队与 Ai-Media 联合研发、获 [[Education Endowment Foundation\|EEF]] 资助试点并按次收费的课堂实时转录编码产品线。 |
 > | [[Visible Learning Meta-X]] | 事实 | 支撑整个 Visible Learning 商业与学术体系的底层[[Meta-meta-analysis\|二阶元分析]]数据库（收录 2,100+ 项[[Meta-analysis\|元分析]]）。 |
 > | [[Cognition Education]] | 事实 | 早期负责 VLplus 全球教师培训、商标持有与商业运营的核心[[Educational Management Organisation\|教育管理组织]]（EMO）。 |
 > | [[Education Endowment Foundation]] | 事实 | 资助 [[Visible Classroom]] 试点并将其实证研究纳入循证工具包的英国权威机构。 |
@@ -275,8 +282,13 @@ updated: 2026-12-01
 > - [[Argument_Terhart_2014_HolyGrail|Terhart (2014)]] — 汇编德语专著审读可见学习引进热潮，指出过程-结果范式的路灯效应与数据滞后（pp. 9–23）。
 > - [[Argument_Brugelmann_2014_LocalPractice|Brügelmann (2014)]] — 揭示可见学习推广中的“均值陷阱”与德语区小学教学改革的实证抵制（pp. 38–48）。
 > - [[Argument_VonOlberg_2014_GeneralDidactics|von Olberg (2014)]] — 评析《可见的学习：教师版》行动框架与心智框架在德语传播中的简化与教学论缺口（pp. 51–65）。
+> - [[Argument_Rolff_2014_SchoolStructure|Rolff (2014)]] — 批判德国舆论与政策评论将可见学习数据当作投射预设的“罗夏测验”并忽视德国多轨制结构边界（pp. 76–77）。
+> - [[Argument_Kremers_2014_CooperativeLearning|Kremers (2014)]] — 剖析德国教研室借《可见的学习》贬抑合作学习并主张传统讲授复辟的流行误读机制（pp. 78–80）。
 > - [[Argument_Demantowsky_Waldis_2014_HistoryEducation|Demantowsky and Waldis (2014)]] — 从历史教学论揭示德国引入可见学习时的学科特征缺口与 1985–2000 数据滞后（pp. 103–108）。
+> - [[Argument_Meyer_2014_InterpretingData|Meyer (2014)]] — 剖析德语区“哈蒂热”降低认知复杂性、渴望简单答案与构筑威慑氛围的五重动因及选择性挪用（pp. 118–121）。
+> - [[Argument_Pant_2014_VisibleEvidence|Pant (2014)]] — 结合德语新型教育治理背景探讨哈蒂巡讲推动元分析进入公共政策辩论的战略警钟效应（pp. 134–135）。
 > - [[Argument_Johnson_2023_CritEduc|Johnson and Janzen (2023)]] — 从新自由主义全球教育改革运动（GERM）与 Corwin 收购出发批判商业变现与利益冲突（pp. 24–35）。
 > - [[Argument_Steiner-Khamsi_2024_CE|Steiner-Khamsi, Martens, et al. (2024)]] — 追踪北欧五国课改引文链，实证揭示法定行政法令对学术明星引文过滤超 95%（pp. 547–548）。
 > - [[Argument_Kelly_2025_ROE|Kelly et al. (2025)]] — 比较英格兰、苏格兰与德国校长证据使用，记录苏格兰依托实践者探究校准 VL 标签（pp. 20–21）。
 > - [[Argument_Jansen_2026_EPR|Jansen et al. (2026)]] — 评测 Meta-X 数据库历史录入偏离并确立人机协同验证范式（pp. 16–18）。
+> - [[Argument_Hagevold_Forsstrom_Keles_2026_ERR|Hagevold et al. (2026)]] — 综合 109 项研究揭示标准循证问责下的象征性合规风险，呼吁转向信任与协同参与模式。

@@ -10,9 +10,9 @@ subtype: program
 region: new-zealand
 fact_region: "new-zealand"
 fact_kind: "program"
-fact_related_count: 39
-fact_related_level: 3
-fact_related_stars: "💎"
+fact_related_count: 42
+fact_related_level: 4
+fact_related_stars: "💎⭐"
 fact_related_color: "#ede9fe"
 period: "2008–至今"
 initiator_organization: "[[John Hattie]]"
@@ -37,16 +37,18 @@ related_concepts:
   - "[[Metascience]]"
   - "[[PICO Framework]]"
   - "[[Commensuration]]"
+  - "[[Direct Instruction]]"
   - "[[Reliability]]"
   - "[[Primary and Secondary Documents]]"
   - "[[Zone of Desired Effects]]"
   - "[[Variable]]"
   - "[[Corporate R&D Labs]]"
+  - "[[Critiques of Visible Learning]]"
 related_theories: []
 related_methods:
+  - "[[Meta-meta-analysis]]"
   - "[[Meta-analysis]]"
   - "[[Effect Size]]"
-  - "[[Meta-meta-analysis]]"
   - "[[Random-Effects Model]]"
   - "[[Inverse-Variance Weighting]]"
   - "[[Standard Error]]"
@@ -69,12 +71,16 @@ related_arguments:
   - "[[Argument_Golovchin_2019_ESC]]"
   - "[[Argument_Reiss_Bernhard_2014_MathematicsEducation]]"
   - "[[Argument_Demantowsky_Waldis_2014_HistoryEducation]]"
+  - "[[Argument_Pant_2014_VisibleEvidence]]"
   - "[[Argument_Johnson_2023_CritEduc]]"
 confidence: medium
 status: active
 created: 2026-09-18
-updated: 2026-12-01
+updated: 2026-12-04
 ---
+
+> [!claim] 数据库定位
+> Visible Learning Meta-X 是[[Visible Learning|可见的学习]]框架的核心实证基础设施，即世界上规模最大的教育元分析汇聚数据库，系统收录一阶元分析的综合效应量（$d$）、纳入研究篇数（$k$）与参与者总人数（$N$），使研究者得以在单一结构化数据集上开展[[Meta-meta-analysis|二阶元分析]]（Second-Order Meta-Analysis, SOMA）比较。
 
 > [!program-context] 项目背景
 > - **立项时间 / 周期** 随[[John Hattie|约翰·哈蒂]]（John Hattie）2009 年出版《[[Visible Learning|可见的学习]]》（*Visible Learning: A Synthesis of Over 800 Meta-Analyses Relating to Achievement*）而建立，此后持续滚动更新，当前（2026 年）收录[[Meta-analysis|元分析]]总量已超过 2,100 项，处于常态化维护状态。
@@ -82,9 +88,6 @@ updated: 2026-12-01
 > - **覆盖范围与对象** 收录来自全球各学段（学前至大学）教育研究的一阶元分析全文，重点聚焦对学生[[Academic Achievement|学业成就]]具有影响的教育干预、教学方式与学校因素，覆盖超过 3 亿学生样本的间接证据。
 > - **核心问题导向** 回应教育政策与实践领域"哪些干预真正有效"的根本问题：通过汇聚全球元分析证据，建立以[[Effect Size|效应量]] $d = 0.40$ 为关节点的相对有效性判准，为学校改进与教学决策提供量化证据基础。
 > - **官方平台 / 访问形式** 官方在线门户为 [Visible Learning Meta-X](https://www.visiblelearningmetax.com/)（提供各教育影响因素综合效应量图谱与检索系统）；底层全量结构化数据限于合作[[Research Utilization|研究使用]]。
-
-> [!claim] 数据库定位
-> Visible Learning Meta-X 是[[Visible Learning|可见的学习]]框架的核心实证基础设施，即世界上规模最大的教育元分析汇聚数据库，系统收录一阶元分析的综合效应量（$d$）、纳入研究篇数（$k$）与参与者总人数（$N$），使研究者得以在单一结构化数据集上开展[[Meta-meta-analysis|二阶元分析]]（Second-Order Meta-Analysis, SOMA）比较。
 
 ---
 
@@ -873,6 +876,7 @@ updated: 2026-12-01
 > - [[Argument_Golovchin_2019_ESC|Golovchin (2019)]] — 运用变差系数检验（$V_\sigma = 56.87\%$）证实数据库各维度效应量呈极端离散分布，评估其作为教育决策基准的统计稳健性局限。
 > - [[Argument_Reiss_Bernhard_2014_MathematicsEducation|Reiss and Bernhard (2014)]] — 以数学问题解决为例拆解数据库关键词聚合与算术平均对不同概念及深浅效应的掩盖机制（pp. 93–96）。
 > - [[Argument_Demantowsky_Waldis_2014_HistoryEducation|Demantowsky and Waldis (2014)]] — 重排教学领域 27 项 $d \ge 0.40$ 因素，揭示 50,000 项原始研究集中于 1985 至 2000 年（早于学科教学论实证兴起）导致实质学科质量指标空白（pp. 105–108）。
+> - [[Argument_Pant_2014_VisibleEvidence|Pant (2014)]] — 审计《可见的学习》二阶汇总算法，揭示省略元分析间异质性披露、无加权忽略缺失标准误以及未按研究数加权导致[[Direct Instruction|直接教学]]跌破 $0.40$ 门槛（$0.59 \to 0.39$）（pp. 136–144）。
 > - [[Argument_Johnson_2023_CritEduc|Johnson and Janzen (2023)]] — 系统批判 Meta-X 的均值稀释效应、缺乏文献淘汰机制及课堂非人化研发实验室导向。
 
 ---
@@ -882,7 +886,7 @@ updated: 2026-12-01
 > > [!axis] 数据质量与原始录入[[Reliability|可靠性]]
 > > 数据库规模庞大，早期录入依赖单人人工抄录，各[[Meta-analysis|元分析]]的[[Effect Size|效应量]]提取口径不一，累积性录入失误已被实证揭示。
 > >
-> > - **实证依据** [[Argument_Jansen_2026_EPR|Jansen et al. (2026, pp. 16–18)]] 发现，既有数据库原始录入与仲裁金标准相比，[[Intraclass Correlation Coefficient|组内相关系数]]（$\text{ICC} = 0.81$，一致率 80%），存在 57 处独有偏离，单方偏离规模显著高于人类独立专家（$\text{ICC} = 0.95$）与三大前沿大语言模型（$\text{ICC} \in [0.96, 0.97]$，一致率 95%–97%）。进一步地，[[Argument_Kalmendal_2025_PsyArXiv|Kalmendal et al. (2025, pp. 14, 18–19)]] 对数据库全部 322 项影响因素（涵盖 1,369 篇一阶元分析）开展穷尽式[[Metascience|元科学]]审计，实证揭示仅 19% 符合 [[PICO Framework|PICO]] 纳入标准，301 项可核查因素中仅 2 项成功复现数据提取（复现率不足 1%），且 44% 的报告效应量在[[Primary and Secondary Documents|原始文献]]中根本无法查实。此外，[[Argument_Wecker_2016_ZfE|Wecker et al. (2016, pp. 26–27)]] 揭露数据库将标准误（SE）与标准差（SD）混为一谈（如 Eisenstaedt 案例中除数缩小导致效应量虚增逾 10 倍），并在缺乏重叠控制下导致直接教学法等经典干预的有效权重失真达 53.5%。
+> > - **实证依据** [[Argument_Jansen_2026_EPR|Jansen et al. (2026, pp. 16–18)]] 发现，既有数据库原始录入与仲裁金标准相比，[[Intraclass Correlation Coefficient|组内相关系数]]（$\text{ICC} = 0.81$，一致率 80%），存在 57 处独有偏离，单方偏离规模显著高于人类独立专家（$\text{ICC} = 0.95$）与三大前沿大语言模型（$\text{ICC} \in [0.96, 0.97]$，一致率 95%–97%）。进一步地，[[Argument_Kalmendal_2025_PsyArXiv|Kalmendal et al. (2025, pp. 14, 18–19)]] 对数据库全部 322 项影响因素（涵盖 1,369 篇一阶元分析）开展穷尽式[[Metascience|元科学]]审计，实证揭示仅 19% 符合 [[PICO Framework|PICO]] 纳入标准，301 项可核查因素中仅 2 项成功复现数据提取（复现率不足 1%），且 44% 的报告效应量在[[Primary and Secondary Documents|原始文献]]中根本无法查实。此外，[[Argument_Wecker_2016_ZfE|Wecker et al. (2016, pp. 26–27)]] 揭露数据库将标准误（SE）与标准差（SD）混为一谈（如 Eisenstaedt 案例中除数缩小导致效应量虚增逾 10 倍），并在缺乏重叠控制下导致直接教学法等经典干预的有效权重失真达 53.5%。[[Argument_Pant_2014_VisibleEvidence|Pant (2014, pp. 141–144)]] 亦指出早期《可见的学习》在汇总标准误时直接无加权平均并忽略缺失值（fn. 4），在归纳教学一项遗漏 Klauer and Phye (2008)（$d = 0.59$）导致表 1（$d = 0.06$）与前文气压计（$d = 0.33$）矛盾，且因未按研究数加权使[[Direct Instruction|直接教学]]由 $d = 0.59$ 高于重算值 $d = 0.39$（对比后期 Meta-X 增设 $\bar d_w = \sum k_i d_i / \sum k_i$ 加权与不加权双口径）。
 > > - **方法后果** 早期人工录入的历史局限使数据库存在显著误差，全量审计更证实其存在深层数据链断裂，后续[[Meta-meta-analysis|二阶元分析]]研究应优先建立独立核查机制。
 >
 > > [!axis] 商业化运营与学术中立性
@@ -897,6 +901,7 @@ updated: 2026-12-01
 > [!method-limits] 方法学与使用局限
 > - **访问限制与复现壁垒** 完整底层字段数据库不公开，仅限合作机构[[Research Utilization|研究使用]]，阻碍独立复现与[[Metascience|元科学]]检验；公开出版物与网站提供的汇总数据不包含细粒度原始提取字段。
 > - **效应量口径[[Heterogeneity|异质性]]** 数据库汇聚来自不同方法学规范下编制的元分析，各研究在效应量计算模型（[[Fixed-Effect Model|固定效应]] vs [[Random-Effects Model|随机效应]]）、样本纳入标准和测量工具的选取上存在实质性差异，限制了跨主题直接比较的效度。
+> - **二阶异质性与加权算法敏感性** 《可见的学习》早期二阶汇总省略了所合并一阶元分析之间的异质性披露与二阶调节检验，且未按原始研究数加权，使不同研究规模的一阶元分析在均值中占据等权；Meta-X 后期虽补充报告研究数加权均值 $\bar d_w$，但仍保留重叠研究重复加权结构（[[Argument_Pant_2014_VisibleEvidence|Pant, 2014, pp. 142–144]]）。
 > - **数据年代窗口滞后与学科性空白** 底层 50,000 项原始研究大多完成于 1985 至 2000 年之间，早于各学科教学论课堂实证研究的集中兴起；即使放宽标准重排教学领域 27 项 $d \ge 0.40$ 高效应因素（15 项一般教学质量特征与 12 项潜在学科性特征），内容连贯性、认知深度与典范性等实质学科指标仍然缺席（[[Argument_Demantowsky_Waldis_2014_HistoryEducation|Demantowsky & Waldis, 2014, pp. 105–108]]）。
 
 ---
@@ -915,10 +920,13 @@ updated: 2026-12-01
 
 > [!entry-map] 相关条目网络
 >
-> | 条目 | 类型 | 关联维度与知识脉络 |
-> |:-----|:-----|:-------------------|
+> | 条目 | 类型 | 关系 |
+> |:-----|:-----|:-----|
 > | [[Visible Learning]] | 概念 | 以 Meta-X 数据库为核心实证基石构建的教育有效性框架与 $d = 0.40$ 基准理论。 |
+> | [[Critiques of Visible Learning]] | 概念 | 汇集学界对数据库方法论、均值稀释与复现危机的系统批判总览。 |
+> | [[Zone of Desired Effects]] | 概念 | 数据库设定的 $d = 0.40$ 关节点判准及其随文献扩充而漂移的统计基准。 |
+> | [[Automated Data Extraction]] | 概念 | 以 Meta-X 数据库[[Random Sampling\|随机抽样]]样本为核心评测平台的 AI 辅助与自动化数据提取研究。 |
+> | [[PICO Framework]] | 概念 | Kalmendal et al. 用于检验 Meta-X 底层元分析纳入规范性的核心循证准入准则。 |
 > | [[Meta-meta-analysis]] | 方法 | 以 Meta-X 等[[Meta-analysis\|元分析]]汇聚数据库为主要数据来源的二阶定量合成方法学。 |
-> | [[Automated Data Extraction]] | 方法 | 以 Meta-X 数据库[[Random Sampling\|随机抽样]]样本为核心评测平台的 AI 辅助与自动化数据提取研究。 |
 > | [[John Hattie]] | 人物 | 数据库创建者与主持者，《可见的学习》系列著作撰写者与跨国推广核心行动者。 |
 > | [[Visible Learning Branding and Global Influences]] | 事实 | 数据库依托的商业授权生态、品牌化运作与跨国政策渗透历程。 |

@@ -9,9 +9,9 @@ aliases:
 summary: "John Hattie 在《可见学习》中设定的 d>=0.40 期望效应区阈值，将所有影响因素的简单算术均值假托为一年自然学业成长基准，被批判为缺乏物理实体基准与比率尺度属性的伪科学假象及政策规训工具。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 69
-related_level: 6
-related_stars: "💎💎"
+related_count: 75
+related_level: 7
+related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
 tags:
   - visible-learning
@@ -49,11 +49,14 @@ related_concepts:
   - "[[Construct]]"
   - "[[Effective Teaching]]"
   - "[[Ecological Validity]]"
+  - "[[Technical Rationality]]"
   - "[[Learner Autonomy]]"
+  - "[[Direct Instruction]]"
   - "[[Effective Factor Bundle]]"
   - "[[Neo-Taylorism]]"
   - "[[Empirische Unterrichtsforschung]]"
-related_theories: []
+related_theories:
+  - "[[Legitimation Crisis]]"
 related_methods:
   - "[[Effect Size]]"
   - "[[Meta-meta-analysis]]"
@@ -70,6 +73,7 @@ related_persons:
   - "[[Ewald Terhart]]"
   - "[[Pierre-Jérôme Bergeron]]"
   - "[[Olaf Köller]]"
+  - "[[Hans Anand Pant]]"
 related_facts:
   - "[[Cognition Education]]"
   - "[[Corwin Press]]"
@@ -93,6 +97,8 @@ related_arguments:
   - "[[Argument_Kalmendal_2025_PsyArXiv]]"
   - "[[Argument_Brugelmann_2014_LocalPractice]]"
   - "[[Argument_Golovchin_2019_ESC]]"
+  - "[[Argument_Nielsen_2021_IRTP]]"
+  - "[[Argument_Pant_2014_VisibleEvidence]]"
   - "[[Argument_Terhart_2011_JCS]]"
   - "[[Argument_Sarbiewska_2019_KiW]]"
 confidence: high
@@ -246,9 +252,9 @@ updated: 2026-12-04
 > > 争论能否依据单一[[Effect Size|效应量]]截断值指导全学段学校改革。
 > >
 > > - **[[Visible Learning]] 顾问网络** 认为期望效应区提供了普适的教学改进优先级，能够帮助学校聚焦高影响力策略。
-> > - **批判学者（[[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023]]）** 强调学生的学业差异约 80% 由校外环境（家庭贫困、健康营养、社会阶层）决定，期望效应区将校外因素系统性排除，并在校内以均值抹杀高中与小学的巨大差异，严重破坏了教育的[[Ecological Validity|生态效度]]。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, pp. 27–28)]]
+> > - **批判学者（[[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023]]；[[Argument_Nielsen_2021_IRTP|Nielsen & Klitmøller, 2021b]]）** 强调学生的学业差异约 80% 由校外环境（家庭贫困、健康营养、社会阶层）决定，期望效应区将校外因素系统性排除，并在校内以均值抹杀高中与小学的巨大差异，严重破坏了教育的[[Ecological Validity|生态效度]]（[[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023, pp. 27–28]]）；同时，将跨越 195 个干预类别的 $d = 0.40$ 设为通用截断准则，反映了行政体制依托[[Technical Rationality|技术理性]]承诺缓解[[Legitimation Crisis|合法化危机]]的治理需求，并在微观层面将师生关系还原为因果控制变量。
 
-> [!warning] 适用局限
+> [!warning|limits] 适用局限
 > - **非通用绝对标准** 效应量大小高度依赖测试工具的灵敏度、干预持续时间以及对比控制组的性质；脱离具体研究设计而孤立套用 $d \ge 0.40$ 会严重误判干预价值。
 > - **成本效益盲区** 期望效应区仅考察效应量绝对数值，未纳入经济成本与实施难度考量（如小班教学成本高但具备长远社会情感收益，而部分短期记忆应试策略效应量高但缺乏长效育人价值）。
 
@@ -307,6 +313,7 @@ updated: 2026-12-04
 > - [[Argument_Johnson_2023_CritEduc|Johnson and Janzen (2023)]] — 系统批判《可见学习》期望效应区与铰接点的统计学缺陷，揭示其作为[[Neo-Taylorism|新泰勒主义]]规训工具与财政紧缩借口的治理功能。
 > - [[Argument_Golovchin_2019_ESC|Golovchin (2019)]] — 运用变差系数数理检验证实 Hattie [[Effect Size|效应量]]总体（$V_\sigma = 56.87\%$）与各来源维度的极端不均匀性，实证解构了 $d = 0.40$ 期望效应区作为决策基准的科学有效性。
 > - [[Argument_Nielsen_2021_NordPsych|Nielsen and Klitmøller (2021a)]] — 引用[[John Hattie|哈蒂]]自白（[[Argument_Hattie_2010_NZJES|Hattie, 2010]]）与医学阿司匹林临床实证（[[Argument_Snook_2009_NZJES|Snook et al., 2009]]）批判 0.40 门槛的叙事修辞本质与证据扭曲后果。
+> - [[Argument_Nielsen_2021_IRTP|Nielsen and Klitmøller (2021b)]] — 结合[[Technical Rationality|技术理性]]与[[Legitimation Crisis|合法化危机]]剖析 $d = 0.40$ 通用截断标准跨 195 个类别推行的制度动因及师生原子化后果。
 > - [[Argument_Terhart_2014_HolyGrail|Terhart (2014)]] — 评析德语区对可见的学习 0.40 期望效应区分水岭的方法学审视，批判其作为无量纲合成人工制品对教育决策的误导。
 > - [[Argument_Koller_2014_WhatWorks|Köller (2014)]] — 结合德国[[Empirische Unterrichtsforschung|实证教学研究]]论证 $d=0.40$ 与常态学科教学年增长的对应关系，将其确立为甄别深层教学质量与表层组织干预的实践标尺（pp. 27–29）。
 > - [[Argument_Brugelmann_2014_LocalPractice|Brügelmann (2014)]] — 剖析二阶元分析抹杀测验格式与微观情境所导致的“均值陷阱”，实证揭示 0.40 刚性阈值对小学开放教学评价的内在排斥（pp. 38–47）。

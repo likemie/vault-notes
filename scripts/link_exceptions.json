@@ -2119,6 +2119,28 @@
     {
       "sentence": "评估《可见的学习》须分开看待其战略影响与方法质量：该书凭借明确教学理论、影响气压计与排行榜唤起全球证据意识，但在二阶汇总中跳过元分析间异质性检验、忽略缺失标准误且未按研究数加权，直接教学重算与归纳教学矛盾均证明其排名高度脆弱。",
       "target": "wiki/concepts/educational-philosophy/Didaktik.md"
+    },
+    {
+      "sentence": "汉斯·阿南德·潘特（Hans Anand Pant）的论证分三层推进：首先借助戴维·伯林纳（David Berliner）关于教育研究三重复杂性的论述（Berliner, 2002），破除将生物医学随机对照疗效标准直接套用到课堂教学的前提；其次结合雅各布·科恩（Jacob Cohen）的效应量定义（Cohen, 1988）、赛德尔与沙维尔森（Seidel & Shavelson, 2007）的调节分析定位及斯拉文（Slavin, 2008）的最佳证据综合思路，确立异质性调节分析与研究规模加权两项检验标准，并以家庭作业多层研究展示双变量汇总的简化代价；最后用这两项标准逐一审计《可见的学习》的二阶汇总程序、标准误计算与激活者模型，揭示其原则表态与统计实践之间的断层。",
+      "target": "wiki/facts/new-zealand/Best Evidence Synthesis.md"
+    }
+  ],
+  "wiki/arguments/journal-articles/Archives of Psychology/Argument_Bolton_2017_ArchPsych.md": [
+    {
+      "sentence": "步骤二：前运算阶段（2-7岁）——PFC结构 Hinge Point 与执行功能爆发",
+      "target": "wiki/concepts/instruction-pedagogy/Zone of Desired Effects.md"
+    },
+    {
+      "sentence": "新皮亚杰理论家将阶段转换点（例如凯斯 (Robbie Case)的关系阶段 (Inter-relational) 向维度阶段 (Dimensional) 转换，菲舍尔 (Kurt Fischer)的单一表征阶段 (Single Representations) 向表征映射阶段 (Representational Mapping) 转换）定位在 4–5 岁左右，这恰好与执行功能 (Executive Function, EF) 的第一个关键转折点 (Hinge Point) 和 PFC 脑结构的物理突变完全共振。",
+      "target": "wiki/concepts/instruction-pedagogy/Zone of Desired Effects.md"
+    },
+    {
+      "sentence": "**EF 三成分的 Hinge Point** 3–5 岁是执行功能（抑制、转换、更新）经历显著改善的关键时期。",
+      "target": "wiki/concepts/instruction-pedagogy/Zone of Desired Effects.md"
+    },
+    {
+      "sentence": "4岁是一个绝对的 Hinge Point，4岁以下儿童觉得极度困难，而 4岁以上儿童则能轻易完成，体现了主动压制优势反应的抑制控制 (Cognitive Inhibition) 能力的跳跃。",
+      "target": "wiki/concepts/instruction-pedagogy/Zone of Desired Effects.md"
     }
   ]
 }

@@ -1,6 +1,12 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { GoogleGenAI, Type, type Content, type FunctionDeclaration } from '@google/genai';
+import {
+  GoogleGenAI,
+  ThinkingLevel,
+  Type,
+  type Content,
+  type FunctionDeclaration,
+} from '@google/genai';
 import {
   buildQuartzUrl,
   expandRelatedEntries,
@@ -171,6 +177,7 @@ async function resolveIndexEntries(
         config: {
           systemInstruction: plannerPrompt,
           tools: [{ functionDeclarations: [LOOKUP_TOOL] }],
+          thinkingConfig: { thinkingLevel: ThinkingLevel.LOW },
           temperature: 0,
         },
       });
@@ -388,7 +395,7 @@ async function runFileSearchBatchWithRetry(
   topK: number,
 ) {
   let lastErr: unknown;
-  for (let attempt = 1; attempt <= 2; attempt++) {
+  for (let attempt = 1; attempt <= 3; attempt++) {
     try {
       return await ai.models.generateContent({
         model: 'gemini-4-neon',
@@ -403,19 +410,37 @@ async function runFileSearchBatchWithRetry(
               },
             },
           ],
+          thinkingConfig: { thinkingLevel: ThinkingLevel.LOW },
           temperature: 0.1,
         },
       });
     } catch (err) {
       lastErr = err;
       const msg = err instanceof Error ? err.message : String(err);
-      if (!/503|429|UNAVAILABLE|Deadline/i.test(msg) || attempt === 2) {
+      if (!/503|429|UNAVAILABLE|RESOURCE_EXHAUSTED|Deadline/i.test(msg) || attempt === 3) {
         throw err;
       }
-      await new Promise((r) => setTimeout(r, 1200));
+      await new Promise((r) => setTimeout(r, 1800 * attempt));
     }
   }
   throw lastErr;
+}
+
+async function runWithConcurrency<T>(
+  tasks: Array<() => Promise<T>>,
+  concurrency: number,
+): Promise<T[]> {
+  const results = new Array<T>(tasks.length);
+  let cursor = 0;
+  async function worker() {
+    while (cursor < tasks.length) {
+      const idx = cursor++;
+      results[idx] = await tasks[idx]();
+    }
+  }
+  const workers = Array.from({ length: Math.min(concurrency, tasks.length) }, () => worker());
+  await Promise.all(workers);
+  return results;
 }
 
 /**
@@ -479,34 +504,30 @@ export async function answerWithKnowledgeBase(
 
   // Primary cloud mode: batched File Search reading + final model synthesis
   if (config.fileSearchStoreName) {
-    const readTargets = expandedTargets.slice(0, Math.min(expandedTargets.length, searchDepth + 6));
-    const batches = chunkArray(readTargets, 5).slice(0, 6);
+    const readTargets = expandedTargets.slice(0, Math.min(expandedTargets.length, searchDepth + 4));
+    const batches = chunkArray(readTargets, 7).slice(0, 4);
 
-    const batchJobs: Array<{
-      label: string;
-      promise: Promise<{ label: string; text: string; chunks: any[] }>;
-    }> = batches.map((batch, idx) => {
-      const filter = batch
-        .map((t) => `title="${escapeMetadataValue(t.title)}"`)
-        .join(' OR ');
-      const targetNames = batch.map((t) => `[${t.type}] ${t.title}`).join('；');
-      const batchPrompt = [
-        `请针对研究问题：“${params.message}”，逐篇读取并提炼以下限定条目中的实质材料：${targetNames}。`,
-        '对于每篇命中的条目，尽量保留：',
-        '1. 核心界定、主张或实证发现；',
-        '2. 关键数据、时间、样本、测量工具或机制链条；',
-        '3. 原文记载的 APA 出处与页码 `(Author, Year, p. xx)` 以及局限/适用边界；',
-        '4. 只写检索片段实际记载的内容，用精炼学术笔记列出，不要遗漏任何一篇有召回内容的条目。',
-      ].join('\n');
+    const batchTasks: Array<() => Promise<{ label: string; text: string; chunks: any[] }>> =
+      batches.map((batch, idx) => () => {
+        const filter = batch
+          .map((t) => `title="${escapeMetadataValue(t.title)}"`)
+          .join(' OR ');
+        const targetNames = batch.map((t) => `[${t.type}] ${t.title}`).join('；');
+        const batchPrompt = [
+          `请针对研究问题：“${params.message}”，逐篇读取并提炼以下限定条目中的实质材料：${targetNames}。`,
+          '对于每篇命中的条目，尽量保留：',
+          '1. 核心界定、主张或实证发现；',
+          '2. 关键数据、时间、样本、测量工具或机制链条；',
+          '3. 原文记载的 APA 出处与页码 `(Author, Year, p. xx)` 以及局限/适用边界；',
+          '4. 只写检索片段实际记载的内容，用精炼学术笔记列出，不要遗漏任何一篇有召回内容的条目。',
+        ].join('\n');
 
-      return {
-        label: `批次 ${idx + 1} (${batch.map((b) => b.title).join(', ')})`,
-        promise: runFileSearchBatchWithRetry(
+        return runFileSearchBatchWithRetry(
           ai,
           config.fileSearchStoreName!,
           batchPrompt,
           filter,
-          16,
+          20,
         )
           .then((resp) => ({
             label: `批次 ${idx + 1}`,
@@ -519,11 +540,10 @@ export async function answerWithKnowledgeBase(
               err instanceof Error ? err.message : err,
             );
             return { label: `批次 ${idx + 1}`, text: '', chunks: [] };
-          }),
-      };
-    });
+          });
+      });
 
-    // Always include one unfiltered (or type-filtered) semantic discovery probe in parallel
+    // Always include one unfiltered (or type-filtered) semantic discovery probe
     // so unlinked entries or open-ended questions are also grounded.
     const broadFilter = params.typeFilter
       ? `type = "${escapeMetadataValue(params.typeFilter)}"`
@@ -531,11 +551,10 @@ export async function answerWithKnowledgeBase(
     const broadPrompt = [
       `围绕研究问题：“${params.message}”，从知识库全库语义召回最相关的核心条目与实证论证（Argument），提炼主张、数据、局限与原文 APA 出处。`,
     ].join('\n');
-    batchJobs.push({
-      label: '全库语义补充检索',
-      promise: runFileSearchBatchWithRetry(
+    batchTasks.push(() =>
+      runFileSearchBatchWithRetry(
         ai,
-        config.fileSearchStoreName,
+        config.fileSearchStoreName!,
         broadPrompt,
         broadFilter,
         readTargets.length === 0 ? 18 : 10,
@@ -552,9 +571,9 @@ export async function answerWithKnowledgeBase(
           );
           return { label: '全库语义补充检索', text: '', chunks: [] };
         }),
-    });
+    );
 
-    const batchResults = await Promise.all(batchJobs.map((j) => j.promise));
+    const batchResults = await runWithConcurrency(batchTasks, 2);
 
     const citations: CitationItem[] = [];
     const seen = new Set<string>();

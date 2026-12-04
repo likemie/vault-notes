@@ -1,4 +1,4 @@
-import { FormEvent, useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { MarkdownView } from './MarkdownView';
 
 interface HealthInfo {
@@ -7,7 +7,6 @@ interface HealthInfo {
   typeCounts: Record<string, number>;
   storeConfigured: boolean;
   apiKeyConfigured: boolean;
-  authRequired: boolean;
   quartzBaseUrl: string | null;
   defaultModel: string;
 }
@@ -103,9 +102,8 @@ const STARTER_PROMPTS = [
 ];
 
 const MODEL_OPTIONS = [
-  { value: 'gemini-3.8-flash', label: 'Gemini 3.8 Flash（快速低耗）' },
-  { value: 'gemini-4-neon', label: 'Gemini 4 Neon（最新均衡）' },
-  { value: 'gemini-4-hydrogen', label: 'Gemini 4 Hydrogen（深度推理）' },
+  { value: 'gemini-4-hydrogen', label: 'Gemini 4 Hydrogen（默认·深度推理）' },
+  { value: 'gemini-4-neon', label: 'Gemini 4 Neon（快速均衡）' },
 ];
 
 const OUTPUT_MODE_OPTIONS = [
@@ -225,9 +223,6 @@ function mergeTraceEntries(msg: ChatMessage): Array<{
 
 export default function App() {
   const [health, setHealth] = useState<HealthInfo | null>(null);
-  const [password, setPassword] = useState(() => localStorage.getItem('qa_password') || '');
-  const [unlocked, setUnlocked] = useState(false);
-  const [authError, setAuthError] = useState('');
 
   const [sidebarTab, setSidebarTab] = useState<'history' | 'settings'>('history');
   const [persistenceMode, setPersistenceMode] = useState<'firestore' | 'local' | 'checking'>(
@@ -239,7 +234,7 @@ export default function App() {
   const [activeCreatedAt, setActiveCreatedAt] = useState<string>(() => new Date().toISOString());
 
   const [typeFilter, setTypeFilter] = useState('');
-  const [model, setModel] = useState('gemini-3.8-flash');
+  const [model, setModel] = useState('gemini-4-hydrogen');
   const [outputMode, setOutputMode] = useState('qa');
   const [searchDepth, setSearchDepth] = useState(10);
   const [allowWebSearch, setAllowWebSearch] = useState(false);
@@ -266,22 +261,17 @@ export default function App() {
     el.style.height = `${Math.min(Math.max(el.scrollHeight, 84), 260)}px`;
   }, [input]);
 
-  function authHeaders(): Record<string, string> {
-    return password ? { 'x-access-password': password } : {};
-  }
-
   useEffect(() => {
+    localStorage.removeItem('qa_password');
     fetch('/api/health')
       .then((r) => r.json())
       .then((data: HealthInfo) => {
         setHealth(data);
-        if (data.defaultModel) setModel(data.defaultModel);
-        if (!data.authRequired) {
-          localStorage.removeItem('qa_password');
-          setPassword('');
-          setUnlocked(true);
-        } else if (password) {
-          verifyStoredPassword(password);
+        if (
+          data.defaultModel &&
+          MODEL_OPTIONS.some((opt) => opt.value === data.defaultModel)
+        ) {
+          setModel(data.defaultModel);
         }
       })
       .catch(() => {
@@ -289,15 +279,14 @@ export default function App() {
       });
   }, []);
 
-  // Load saved conversations once unlocked (Firestore primary, localStorage fallback)
+  // Load saved conversations on mount (Firestore primary, localStorage fallback)
   useEffect(() => {
-    if (!unlocked) return;
     let cancelled = false;
 
     async function loadHistory() {
       const localMap = readLocalConversations();
       try {
-        const res = await fetch('/api/conversations', { headers: authHeaders() });
+        const res = await fetch('/api/conversations');
         if (!res.ok) throw new Error('failed to load conversations');
         const data = (await res.json()) as {
           mode: 'firestore' | 'local';
@@ -346,32 +335,11 @@ export default function App() {
     return () => {
       cancelled = true;
     };
-  }, [unlocked]);
+  }, []);
 
   useEffect(() => {
     messagesEndRef.current?.scrollIntoView({ behavior: 'smooth' });
   }, [messages, sending]);
-
-  async function verifyStoredPassword(pw: string) {
-    const res = await fetch('/api/auth/verify', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ password: pw }),
-    });
-    if (res.ok) {
-      localStorage.setItem('qa_password', pw);
-      setUnlocked(true);
-      setAuthError('');
-    } else {
-      setUnlocked(false);
-      setAuthError('访问密码不正确');
-    }
-  }
-
-  async function handleUnlock(e: FormEvent) {
-    e.preventDefault();
-    await verifyStoredPassword(password);
-  }
 
   async function persistConversation(
     convId: string,
@@ -415,7 +383,6 @@ export default function App() {
         method: 'PUT',
         headers: {
           'Content-Type': 'application/json',
-          ...authHeaders(),
         },
         body: JSON.stringify(record),
       });
@@ -433,9 +400,7 @@ export default function App() {
     const mode = modeOverride ?? persistenceMode;
     if (mode === 'firestore') {
       try {
-        const res = await fetch(`/api/conversations/${encodeURIComponent(convId)}`, {
-          headers: authHeaders(),
-        });
+        const res = await fetch(`/api/conversations/${encodeURIComponent(convId)}`);
         if (res.ok) {
           const conv = (await res.json()) as StoredConversation;
           setActiveConvId(conv.id);
@@ -479,7 +444,6 @@ export default function App() {
     try {
       await fetch(`/api/conversations/${encodeURIComponent(convId)}`, {
         method: 'DELETE',
-        headers: authHeaders(),
       });
     } catch {
       // Ignore remote delete error
@@ -532,7 +496,6 @@ export default function App() {
   }
 
   useEffect(() => {
-    if (!unlocked) return;
     const trimmed = indexQuery.trim();
     if (!trimmed && !typeFilter) {
       setIndexResults([]);
@@ -543,9 +506,7 @@ export default function App() {
       try {
         const params = new URLSearchParams({ q: trimmed, limit: '20' });
         if (typeFilter) params.set('type', typeFilter);
-        const res = await fetch(`/api/index/search?${params.toString()}`, {
-          headers: authHeaders(),
-        });
+        const res = await fetch(`/api/index/search?${params.toString()}`);
         if (res.ok) {
           const data = await res.json();
           setIndexResults(data.results || []);
@@ -555,12 +516,10 @@ export default function App() {
       }
     }, 180);
     return () => clearTimeout(timer);
-  }, [indexQuery, typeFilter, unlocked]);
+  }, [indexQuery, typeFilter]);
 
   async function openEntryPreview(entryPath: string) {
-    const res = await fetch(`/api/entry?path=${encodeURIComponent(entryPath)}`, {
-      headers: authHeaders(),
-    });
+    const res = await fetch(`/api/entry?path=${encodeURIComponent(entryPath)}`);
     if (res.ok) {
       const data = await res.json();
       setPreviewEntry(data);
@@ -569,9 +528,7 @@ export default function App() {
 
   async function handleWikilinkClick(target: string) {
     const params = new URLSearchParams({ q: target, limit: '5' });
-    const res = await fetch(`/api/index/search?${params.toString()}`, {
-      headers: authHeaders(),
-    });
+    const res = await fetch(`/api/index/search?${params.toString()}`);
     if (res.ok) {
       const data = await res.json();
       const first = (data.results || [])[0] as IndexEntry | undefined;
@@ -611,7 +568,6 @@ export default function App() {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
-          ...authHeaders(),
         },
         body: JSON.stringify({
           message: trimmed,
@@ -660,27 +616,6 @@ export default function App() {
     } finally {
       setSending(false);
     }
-  }
-
-  if (health?.authRequired && !unlocked) {
-    return (
-      <div className="auth-shell">
-        <form className="auth-card" onSubmit={handleUnlock}>
-          <div className="auth-badge">学术研究知识库</div>
-          <h1>AI 问答与证据检索助手</h1>
-          <p>当前独立应用已启用访问密码保护，请输入密码以进入检索界面。</p>
-          <input
-            type="password"
-            placeholder="请输入访问密码"
-            value={password}
-            onChange={(e) => setPassword(e.target.value)}
-            autoFocus
-          />
-          {authError && <div className="error-text">{authError}</div>}
-          <button type="submit">验证并进入</button>
-        </form>
-      </div>
-    );
   }
 
   const currentModeLabel =
@@ -1078,7 +1013,7 @@ export default function App() {
                                   className={`ref-chip ${item.cited ? 'cited' : ''}`}
                                   onClick={() => {
                                     if (item.path) openEntryPreview(item.path);
-                                    else openWikilinkTarget(item.title);
+                                    else handleWikilinkClick(item.title);
                                   }}
                                   title={tipParts.join(' · ')}
                                 >
