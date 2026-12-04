@@ -178,6 +178,9 @@ updated: 2026-12-02
 > [!claim] [[Hilbert Meyer|Meyer, H.]]
 > **术语界定差异、教育学合理性辩护与六项专属脚手架** [[Hilbert Meyer|希尔伯特·迈耶]]（Hilbert Meyer）提醒学界审慎对待个别化教学在元分析汇总中排名靠后的表象：首先，英语文献中的“individualised instruction”与德语教学论体系中的概念界定存在显著差异（参见 Beywl & Zierer 评述）；其次，教育理论上合理的构想不会因当前实践落实欠佳而失效，恰恰反证其对实施条件要求极高，仍需大量课堂开发工作。比勒费尔德实验学校（Laborschule Bielefeld）、威斯巴登海伦·朗格学校（Helene-Lange-Schule Wiesbaden）及汉堡温特胡德改革学校（Reformschule Winterhude）等改革示范校的评估研究证实，将个别化教学纳入[[Three Basic Forms of Instruction|教学三种基本形式]]与[[Direct Instruction|直接教学]]、[[Cooperative Learning|合作学习]]实现三分均等（Drittelparität）切实可行且能取得优良学业成效。迈耶同时为个别化教学拟定了六项深层[[Scaffolding|脚手架]]：学习过程中即时嵌入的[[Formative Assessment|形成性评价]]、唤醒学生对自身学习策略的元认知觉察、依托教师陪伴指导的个体学习地图（Lernlandkarten）、生生互助的同伴辅导（Peer-Tutoring）、建立在清晰学情诊断之上的个性化支持方案（Förderpläne），以及过程性[[Learning Portfolio|学习档案袋]]作业。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, pp. 125–127)]]
 
+> [!claim] Beywl, W. & Zierer, K.
+> **跨语际术语史错位与德语区过度外推风险** 沃尔夫冈·贝伊尔（Wolfgang Beywl）与克劳斯·齐勒（Klaus Zierer）指出，德译本将英语 `individualized instruction` 译作个性化教学（Individualisierung），但该词在德语教育学内部存在互不兼容的多重用法：哈蒂汇总的元分析将其狭义界定为以学生兴趣和主观需求（Bedürfnisse）为导向的教学风格；博尔（Thorsten Bohl）采用相近界定，将其与基于明确诊断需要（Bedarfe）展开的差异化（Differenzierung）相区分（Bohl, 2012）；而布吕宁（Ludger Brüning）与绍姆（Tobias Saum）却将其作为近似个性化学习的上位总称，将按兴趣差异化归为通过合作学习实现个性化与差异化的下位形式（Brüning & Saum, 2010）。当读者把上位概念直接套用到哈蒂的狭义界定上时，哈蒂的经验发现便被不当过度外推，不仅制造概念迷雾，也挫伤一线教师研读专业文献的持久动力。[[Argument_Beywl_Zierer_2014_TranslationAndRevision|(Beywl & Zierer, 2014, pp. 160–161)]]
+
 ---
 
 > [!contrast-table] 所有命题归纳
@@ -253,6 +256,7 @@ updated: 2026-12-02
 > - [[Argument_Terhart_2014_HolyGrail|Terhart (2014)]] — 评析可见学习德译本中个别化教学（$d = 0.20$）归入协助者角色的低效成因，论证缺乏教师积极认知介入的个别化难以自发促进深层概念理解。
 > - [[Argument_Brugelmann_2014_LocalPractice|Brügelmann (2014, pp. 38–41)]] — 结合案例剖析大样本元分析效应量的平均数陷阱，论证宏观统计证据无法否定微观异质课堂实施个别化教学的实践必要性，确立教师专业判断对个别化方案的裁量权。
 > - [[Argument_Meyer_2014_InterpretingData|Meyer (2014, pp. 125–127)]] — 指出哈蒂中个别化教学（$d = 0.22$）与德语界定差异及操作高难度，援引德国改革示范校评估论证其与直接、合作教学三分均等的可行性并拟定六项专属脚手架。
+> - [[Argument_Beywl_Zierer_2014_TranslationAndRevision|Beywl and Zierer (2014)]] — 对照哈蒂狭义界定、Bohl (2012) 差异化区分与 Brüning and Saum (2010) 上位用法，揭示德语术语史错位导致的过度外推风险（pp. 160–161）。
 
 > [!metax-divider]
 

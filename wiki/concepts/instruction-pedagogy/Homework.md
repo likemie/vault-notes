@@ -164,6 +164,9 @@ updated: 2026-12-04
 > 1. **小学阶段效应微弱** 小学生[[Metacognition|元认知监控]]与[[Working Memory|工作记忆]]仍在发育，对作业的[[Academic Achievement|学业成绩]]促进效应微弱且证据安全性偏低。过早施加高强度课后作业往往难以提升认知掌握，反而因挤占自由玩耍与睡眠时间诱发焦虑与亲子冲突。
 > 2. **中学阶段效应显著** 在初高中阶段，随着前额叶[[Executive Function|执行功能]]、[[Metacognition|元认知调节]]与独立任务管理策略成熟，作业作为长时记忆提取练习与学科概念迁移的关键载体，对学业表现展现出中等偏大的稳健促进作用。[[Argument_Snook_2009_NZJES|(Snook et al., 2009, p. 97)]]
 
+> [!claim] Beywl, W. & Zierer, K.
+> **反驳取消作业的快餐式误读与非认知育人盲区** 沃尔夫冈·贝伊尔（Wolfgang Beywl）与克劳斯·齐勒（Klaus Zierer）针对德语区依据哈蒂家庭作业低位排名主张全面废除作业的倾向指出，作业整体效应仍属弱正向，贸然一夕取消反而可能导致学业表现下滑；同时，高年级中学（如德语区文理中学）设计良好的作业对数、语、理学科能力的促进远高于小学，而低年级定期作业虽在学科认知指标上增益有限，却有助于培养自我调节能力等方法、个人与社会能力，此类效应因哈蒂优先聚焦学科认知成就而大幅落出其统计视野（Zierer, 2013）。[[Argument_Beywl_Zierer_2014_TranslationAndRevision|(Beywl & Zierer, 2014, pp. 152–153)]]
+
 ---
 
 > [!concept-proposition] 命题二｜作业有效性取决于形成性反馈回路而非机械耗时，全班集中反馈打破教师工时内卷
@@ -417,4 +420,5 @@ updated: 2026-12-04
 > - [[Argument_Deng_2016_CE|Deng and Gopinathan (2016)]] — 分析新加坡“[[Teach Less, Learn More|少教多学]]”改革中引入专题作业与创新创业倡议的政策实践，揭示高利害升学分流大考对探究性作业实践的制度制约。
 > - [[Argument_Koller_2014_WhatWorks|Köller (2014)]] — 审读哈蒂家庭作业效应量（$d = 0.29$），结合 Trautwein et al. 德国本土纵向追踪，确立作业促学必须遵循高频次、适度题量与教师课内严格跟进检查原则（pp. 31, 34）。
 > - [[Argument_Pant_2014_VisibleEvidence|Pant (2014)]] — 对比 Cooper et al. (2006) 双变量元分析与 Trautwein et al. (2009) 多层纵向分析，揭示瑞士学校类型混淆与先前成绩控制后的效应反转（pp. 138–139）。
+> - [[Argument_Beywl_Zierer_2014_TranslationAndRevision|Beywl and Zierer (2014)]] — 反驳据哈蒂排名（第 88 位，$d = 0.29$）取消作业的快餐式误读，强调弱正向性质、高中高增益及低年级自我调节等非认知价值（pp. 152–153）。
 

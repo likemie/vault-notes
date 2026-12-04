@@ -7,9 +7,9 @@ title: "Argument_Terhart_2014_Kallmeyer"
 argument_key: "Argument_Terhart_2014_Kallmeyer"
 argument_display_title: "Die Hattie-Studie in der Diskussion: Probleme sichtbar machen"
 argument_kind: "edited-volume"
-argument_related_count: 58
-argument_related_level: 5
-argument_related_stars: "💎⭐⭐"
+argument_related_count: 61
+argument_related_level: 6
+argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
 authors: []
 editors:
@@ -50,11 +50,14 @@ related_concepts:
   - "[[Heterogeneity]]"
   - "[[Direct Instruction]]"
   - "[[Inductive Teaching]]"
+  - "[[Co-Teaching]]"
   - "[[Euphemism Treadmill]]"
+  - "[[Teacher as Activator]]"
   - "[[Individualised Instruction]]"
 related_methods:
   - "[[Meta-meta-analysis]]"
   - "[[Meta-analysis]]"
+  - "[[Common Language Effect Size]]"
 related_persons:
   - "[[John Hattie]]"
   - "[[Ewald Terhart]]"
@@ -128,7 +131,7 @@ updated: 2026-12-04
 > [!chapter-index] 篇章阅读入口
 > - **第 9 篇，关键在教学，学习解释哈蒂的数据** [[Argument_Meyer_2014_InterpretingData|Auf den Unterricht kommt es an! Hatties Daten deuten lernen]]。[[Hilbert Meyer]]，pp. 117–133。剖析德语区哈蒂热成因与选择性“罗夏测验”式挪用，确立实存现状（Ist-Stand）不等于教学潜能的解读准则，将哈蒂百余项变量重排为表层特征与高推论深层特征，提出[[Three Basic Forms of Instruction|教学三种基本形式]]三分均等与专属学习[[Scaffolding|脚手架]]矩阵，并主张以克拉夫基教学分析、教育重构模型与行动反思螺旋支撑教师专业自主。[TXT](../../../../raw/Terhart_2014_Kallmeyer_txt/Ch09_Meyer_Interpreting_Hatties_Data.txt)。已完成解读。
 > - **第 10 篇，可见的证据，对[[Meta-meta-analysis|元元分析]]的方法审视** [[Argument_Pant_2014_VisibleEvidence|Visible Evidence? Eine methodisch orientierte Auseinandersetzung mit John Hatties Meta-Metaanalysen]]。[[Hans Anand Pant]]，pp. 134–146。对照生物医学与教育研究三重复杂性，通过[[Homework|家庭作业]]双变量与多层研究对照界定元分析的调节与探索定位，并以二阶[[Heterogeneity|异质性]]披露与原始研究数加权标准审视哈蒂汇总，借[[Direct Instruction|直接教学]]重算（$d = 0.59 \to 0.39$）与[[Inductive Teaching|归纳教学]]数值矛盾警示排行榜敏感性并主张确立行业综合标准。[TXT](../../../../raw/Terhart_2014_Kallmeyer_txt/Ch10_Pant_Visible_Evidence.txt)。已完成解读。
-> - **第 11 篇，从可见学习到让学习可见，翻译与修订说明** [[Argument_Beywl_Zierer_2014_TranslationAndRevision|„Visible Learning“ wird zu „Lernen sichtbar machen“: Ein Kommentar zur Übersetzung und Überarbeitung der Hattie-Studie]]。Wolfgang Beywl; Klaus Zierer，pp. 147–162。基于[[German Translation of Visible Learning|德译修订本]]百日工作复盘，从德语学界英语阅读现实、一线实践入口与本土研究国际衔接论证翻译必要性，借家庭作业、暑期、协同教学与混龄班剖析“快餐式哈蒂”误读并重申[[Effective Factor Bundle|强效因子束]]，公开统计与 CLE 校勘及六组核心术语决策（含援引[[Euphemism Treadmill|委婉语跑步机]]将激活者/促进者改译导演/主持人），并借[[Individualised Instruction|个性化教学]]揭示德语术语史错位风险。[TXT](../../../../raw/Terhart_2014_Kallmeyer_txt/Ch11_Beywl_Zierer_Translation_and_Revision.txt)。已完成解读。
+> - **第 11 篇，从可见学习到[[German Translation of Visible Learning|让学习可见]]，翻译与修订说明** [[Argument_Beywl_Zierer_2014_TranslationAndRevision|„Visible Learning“ wird zu „Lernen sichtbar machen“: Ein Kommentar zur Übersetzung und Überarbeitung der Hattie-Studie]]。Wolfgang Beywl; Klaus Zierer，pp. 147–162。基于德译修订本百日工作复盘，从德语学界英语阅读现实、一线实践入口与本土研究国际衔接论证翻译必要性，借家庭作业、暑期、[[Co-Teaching|协同教学]]与混龄班剖析快餐式哈蒂误读并重申[[Effective Factor Bundle|强效因子束]]，公开统计与[[Common Language Effect Size|通用语言效应量]]校勘及六组核心术语决策（含援引[[Euphemism Treadmill|委婉语跑步机]]将[[Teacher as Activator|激活者]]与促进者改译导演与主持人），并借[[Individualised Instruction|个性化教学]]揭示德语术语史错位风险。[TXT](../../../../raw/Terhart_2014_Kallmeyer_txt/Ch11_Beywl_Zierer_Translation_and_Revision.txt)。已完成解读。
 
 > [!volume-limits] 文本整理与引用边界
 > - **前置材料** 前言（pp. 6–9）与学者生平简介（pp. 163–165）并入第 1 篇，明确标为全书补充材料。

@@ -1230,7 +1230,7 @@ Total entries: **2265**
 > - [[Classroom Management]] — 教师系统组织课堂学习环境的综合机制，涵盖时间在任务利用、积极行为预期、规则常规、非惩罚性重定向与支持性学习文化。
 > - [[Classroom Pets]] — Visible Learning MetaX 因素班级宠物的条目，归属教学策略 › 教学方法；目前只收录 MetaX 元分析汇总数据，概念界定待补充。
 > - [[Clear Goal Intentions]] — Visible Learning MetaX 因素明确的目标意图的条目，归属教学策略 › 学习意图；目前只收录 MetaX 元分析汇总数据，概念界定待补充。
-> - [[Co-Teaching]] — Visible Learning MetaX 因素合作／协同教学的条目，归属教学策略 › 教学方法；目前只收录 MetaX 元分析汇总数据，概念界定待补充。
+> - [[Co-Teaching]] — 两名或多名教师在同一课堂空间与时段共同规划、授课与支持学生的协作教学安排；单因素元分析整体学业效应偏弱，但在与形成性教学评价或同伴辅导组合构成强效因子束时具有显著协同价值。
 > - [[Cognitive Activation]] — 课堂教学中通过具有挑战性的任务设计、认知冲突激发与深层反思引导，促使学生主动建构知识并深化概念理解的教学互动过程。
 > - [[Cognitive Behavioral Programs]] — Visible Learning MetaX 因素认知行为项目的条目，归属教学策略 › 教学方法；目前只收录 MetaX 元分析汇总数据，概念界定待补充。
 > - [[Collaborative Learning]] — Visible Learning MetaX 因素协作学习的条目，归属教学策略 › 教学方法；目前只收录 MetaX 元分析汇总数据，概念界定待补充。

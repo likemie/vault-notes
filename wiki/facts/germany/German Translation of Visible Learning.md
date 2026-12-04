@@ -11,9 +11,9 @@ subtype: event
 region: germany
 fact_region: "germany"
 fact_kind: "event"
-fact_related_count: 9
-fact_related_level: 0
-fact_related_stars: "☆"
+fact_related_count: 19
+fact_related_level: 1
+fact_related_stars: "⭐"
 fact_related_color: "#fef3c7"
 tags:
   - visible-learning
@@ -22,17 +22,27 @@ tags:
   - theme/educational-research
 related_concepts:
   - "[[Visible Learning]]"
+  - "[[Normal School]]"
+  - "[[Document]]"
+  - "[[International Education]]"
+  - "[[Discourse]]"
+  - "[[Criterion-Referenced Test]]"
   - "[[Individualised Instruction]]"
   - "[[Teacher as Activator]]"
+  - "[[Doxa]]"
   - "[[Euphemism Treadmill]]"
 related_theories: []
 related_methods:
   - "[[Common Language Effect Size]]"
+  - "[[Effect Size]]"
+  - "[[Meta-analysis]]"
 related_instruments: []
 related_persons:
   - "[[John Hattie]]"
+  - "[[Christian Wolff]]"
 related_facts:
   - "[[UNESCO Institute for Statistics]]"
+  - "[[UNESCO]]"
   - "[[Russian Translation of Visible Learning]]"
 related_arguments:
   - "[[Argument_Beywl_Zierer_2014_TranslationAndRevision]]"
@@ -47,16 +57,16 @@ updated: 2026-12-04
 
 > [!event-context] 事件背景
 > - **时间跨度 / 空间地理** 翻译与修订工作历时约 100 天，德文版于 2013 年 4 月正式面世并在奥尔登堡举办发布会；后续纠错、再版及教师版出版延续至 2014 年，地理范围覆盖德国、奥地利与瑞士德语区。[[Argument_Beywl_Zierer_2014_TranslationAndRevision|(Beywl & Zierer, 2014, pp. 147–148, 156, 160)]]
-> - **核心当事主体** 译者与修订主持人沃尔夫冈·贝伊尔（Wolfgang Beywl）与克劳斯·齐勒（Klaus Zierer），瑞士西北应用科学大学师范学院（Pädagogische Hochschule FHNW）与卡尔·冯·奥西茨基奥尔登堡大学（Carl von Ossietzky Universität Oldenburg）组成的六人团队，原著者约翰·哈蒂，以及巴尔特曼斯韦勒施耐德·霍恩格伦出版社（Schneider Hohengehren）。[[Argument_Beywl_Zierer_2014_TranslationAndRevision|(Beywl & Zierer, 2014, pp. 147, 156, 162)]]
-> - **深层制度与学术背景** 德语教育学界长期以德语发表和阅读文献，对英语教育专业语言及盎格鲁-撒克逊教育体制的熟悉度有限（Zierer et al., 2013）；与此同时，近数十年德语区实证教育研究不断拓展，一线校长、教师、教育政策制定者与家长对经验证据的需求日益增长。[[Argument_Beywl_Zierer_2014_TranslationAndRevision|(Beywl & Zierer, 2014, pp. 147–149)]]
+> - **核心当事主体** 译者与修订主持人[[Christian Wolff|沃尔夫]]冈·贝伊尔（Wolfgang Beywl）与克劳斯·齐勒（Klaus Zierer），瑞士西北应用科学大学[[Normal School|师范学院]]与卡尔·冯·奥西茨基奥尔登堡大学组成的六人团队，原著者约翰·哈蒂，以及巴尔特曼斯韦勒施耐德·霍恩格伦出版社（Schneider Hohengehren）。[[Argument_Beywl_Zierer_2014_TranslationAndRevision|(Beywl & Zierer, 2014, pp. 147, 156, 162)]]
+> - **深层制度与学术背景** 德语教育学界长期以德语发表和阅读[[Document|文献]]，对英语教育专业语言及盎格鲁-撒克逊教育体制的熟悉度有限（Zierer et al., 2013）；与此同时，近数十年德语区实证教育研究不断拓展，一线校长、教师、教育政策制定者与家长对经验证据的需求日益增长。[[Argument_Beywl_Zierer_2014_TranslationAndRevision|(Beywl & Zierer, 2014, pp. 147–149)]]
 > - **直接动因** 英语原著在国际学界获得强烈反响，但在德语区出现脱离细读、仅凭排行榜与气压计做仓促推断的“快餐式哈蒂”（Fast-Food-Hattie）倾向，促使译者团队通过完整译本与配套网站为深入阅读与本土衔接提供文本基础。[[Argument_Beywl_Zierer_2014_TranslationAndRevision|(Beywl & Zierer, 2014, pp. 149–150, 154–155)]]
 
 ---
 
 > [!dev-timeline] 事件推进历程
-> - **2012–2013 年初 — 百日译校与系统修订** 瑞士西北应用科学大学师范学院与奥尔登堡大学六人团队在约 100 天内完成全书翻译，围绕完整性、一致性与统计正确性三项原则补充缺失因素说明（课堂行为，classroom behavioral）与气压计，统一全部 6 大领域与 138 项因素命名，并与哈蒂合作校正全书[[Common Language Effect Size|通用语言效应量]]（Common Language Effect Size, CLE）数值及第 11 章两张核心总结表。[[Argument_Beywl_Zierer_2014_TranslationAndRevision|(Beywl & Zierer, 2014, pp. 156–157)]]
+> - **2012–2013 年初 — 百日译校与系统修订** 瑞士西北应用科学大学师范学院与奥尔登堡大学六人团队在约 100 天内完成全书翻译，围绕完整性、一致性与统计正确性三项原则补充缺失因素说明（课堂行为，classroom behavioral）与气压计，统一全部 6 大领域与 138 项因素命名，并与哈蒂合作校正全书[[Common Language Effect Size|通用语言效应量]]（Common Language [[Effect Size]], CLE）数值及第 11 章两张核心总结表。[[Argument_Beywl_Zierer_2014_TranslationAndRevision|(Beywl & Zierer, 2014, pp. 156–157)]]
 > - **2013 年 4–5 月 — 奥尔登堡发布与德语区轰动** 2013 年 4 月哈蒂亲赴奥尔登堡大学出席《让学习可见》发布会，教师与全国媒体踊跃到场；德国、奥地利、瑞士主流日报、广播和电视密集报道。该书附带 120 页数据附录与大量统计指标，仍在短期内销量突破五位数，并于 2013 年 5 月初短暂进入德国非虚构类畅销书榜前 20 名。[[Argument_Beywl_Zierer_2014_TranslationAndRevision|(Beywl & Zierer, 2014, p. 147)]]
-> - **2013–2014 年 — 配套网站、勘误迭代与教师版推出** 译者同步上线互动网站（`lernen-sichtbarmachen.net`），提供术语表、可检索的哈蒂因素表、基于[[UNESCO Institute for Statistics|联合国教科文组织统计研究所]]（UNESCO Institute for Statistics, UIS）国际教育标准分类法（International Standard Classification of Education, ISCED）的学制对照表及勘误专栏；吸纳各领域专家反馈后于第一版重印及第二修订版持续修正，并于 2014 年推出涵盖约 900 项元分析与 150 项因素的《让学习可见：教师版》（*Lernen sichtbar machen für Lehrpersonen*）。[[Argument_Beywl_Zierer_2014_TranslationAndRevision|(Beywl & Zierer, 2014, pp. 148–149, 157–160)]]
+> - **2013–2014 年 — 配套网站、勘误迭代与教师版推出** 译者同步上线互动网站（`lernen-sichtbarmachen.net`），提供术语表、可检索的哈蒂因素表、基于[[UNESCO Institute for Statistics|联合国教科文组织统计研究所]]（[[UNESCO]] Institute for Statistics, UIS）[[International Education|国际教育]]标准分类法（International Standard Classification of Education, ISCED）的学制对照表及勘误专栏；吸纳各领域专家反馈后于第一版重印及第二修订版持续修正，并于 2014 年推出涵盖约 900 项[[Meta-analysis|元分析]]与 150 项因素的《让学习可见：教师版》（*Lernen sichtbar machen für Lehrpersonen*）。[[Argument_Beywl_Zierer_2014_TranslationAndRevision|(Beywl & Zierer, 2014, pp. 148–149, 157–160)]]
 
 ---
 
@@ -69,13 +79,13 @@ updated: 2026-12-04
 
 > [!indicators] 历史影响维度
 > - **实证教育研究的公共可见度** 一部包含密集统计指标与 120 页附录的学术专著在德语区达成五位数销量并跻身畅销书前 20，显示实证教育证据在学界之外的校长、教师、决策者与家长群体中获得广泛共鸣。[[Argument_Beywl_Zierer_2014_TranslationAndRevision|(Beywl & Zierer, 2014, pp. 147–148)]]
-> - **德语与英语教育学话语衔接** 翻译工作在英语日益占据全球科学主导语言的格局下，搭建起将德语区既有教育研究与哈蒂标准参照体系相衔接的接口。[[Argument_Beywl_Zierer_2014_TranslationAndRevision|(Beywl & Zierer, 2014, p. 149)]]
+> - **德语与英语教育学[[Discourse|话语]]衔接** 翻译工作在英语日益占据全球科学主导语言的格局下，搭建起将德语区既有教育研究与哈蒂[[Criterion-Referenced Test|标准参照]]体系相衔接的接口。[[Argument_Beywl_Zierer_2014_TranslationAndRevision|(Beywl & Zierer, 2014, p. 149)]]
 > - **本土术语张力显性化** 译本将英语教育研究中的核心因素名称带入德语教学论语境，使[[Individualised Instruction|个性化教学]]（Individualisierung）、[[Teacher as Activator|激活型教师]]（Regisseur / Herausforderer）等原本在德语区内部就存在多重用法的概念冲突凸显出来。[[Argument_Beywl_Zierer_2014_TranslationAndRevision|(Beywl & Zierer, 2014, pp. 158–161)]]
 
 > [!stat-cards]- 核心历史数据
 > - **6 / ~100** 瑞士西北应用科学大学师范学院与奥尔登堡大学翻译修订团队共 6 人，工作周期约 100 天。[[Argument_Beywl_Zierer_2014_TranslationAndRevision|(Beywl & Zierer, 2014, p. 156)]]
 > - **Top 20** 2013 年面世后短期内销量达到五位数，并于 2013 年 5 月 3 日跻身《德国书业报》非虚构类畅销书前 20 名。[[Argument_Beywl_Zierer_2014_TranslationAndRevision|(Beywl & Zierer, 2014, p. 147)]]
-> - **>160** 英文原著 11 章中 `evidence` 一词的出现次数，译者在关键位置将其译为“经验佐证”（empirische Belege）以区分德语中指代不言自明的日常词义。[[Argument_Beywl_Zierer_2014_TranslationAndRevision|(Beywl & Zierer, 2014, p. 157)]]
+> - **>160** 英文原著 11 章中 `evidence` 一词的出现次数，译者在关键位置将其译为经验佐证（empirische Belege）以区分德语中指代[[Doxa|不言自明]]的日常词义。[[Argument_Beywl_Zierer_2014_TranslationAndRevision|(Beywl & Zierer, 2014, p. 157)]]
 > - **>80** 截至译本付印前后累计在国际（40 余篇）与德语出版物（约 40 篇）发表的正式书评与详细评述总数，未计入网络评论。[[Argument_Beywl_Zierer_2014_TranslationAndRevision|(Beywl & Zierer, 2014, p. 150)]]
 
 ---
@@ -85,7 +95,7 @@ updated: 2026-12-04
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
 > | [[Visible Learning]] | Concept | 本次德语翻译、统计校正与术语本土化重构的核心原著体系。 |
-> | [[Teacher as Activator]] | Concept | 德译本将 activator 与 facilitator 译为“导演”（Regisseur）与“主持人”（Moderator），以淡化评价色彩（[[Argument_Beywl_Zierer_2014_TranslationAndRevision\|Beywl & Zierer, 2014, pp. 158–159]]）。 |
+> | [[Teacher as Activator]] | Concept | 德译本将 activator 与 facilitator 译为导演（Regisseur）与主持人（Moderator），以淡化评价色彩（[[Argument_Beywl_Zierer_2014_TranslationAndRevision\|Beywl & Zierer, 2014, pp. 158–159]]）。 |
 > | [[Individualised Instruction]] | Concept | 德语学界术语史差异导致哈蒂发现被过度外推的典型案例（[[Argument_Beywl_Zierer_2014_TranslationAndRevision\|Beywl & Zierer, 2014, pp. 160–161]]）。 |
 > | [[Euphemism Treadmill]] | Concept | 译者援引以说明教育价值敏感词持续更替并论证清晰界定术语的必要性（[[Argument_Beywl_Zierer_2014_TranslationAndRevision\|Beywl & Zierer, 2014, pp. 151–152]]）。 |
 > | [[Common Language Effect Size]] | Method | 德译团队与哈蒂合作对原著全部 CLE 数值进行系统校正（[[Argument_Beywl_Zierer_2014_TranslationAndRevision\|Beywl & Zierer, 2014, p. 156]]）。 |

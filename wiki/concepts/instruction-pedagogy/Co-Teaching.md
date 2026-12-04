@@ -2,7 +2,7 @@
 title: Co-Teaching
 aliases:
   - 协同教学
-summary: "Visible Learning MetaX 因素合作／协同教学的条目，归属教学策略 › 教学方法；目前只收录 MetaX 元分析汇总数据，概念界定待补充。"
+summary: "两名或多名教师在同一课堂空间与时段共同规划、授课与支持学生的协作教学安排；单因素元分析整体学业效应偏弱，但在与形成性教学评价或同伴辅导组合构成强效因子束时具有显著协同价值。"
 type: concept
 domain: "instruction-pedagogy"
 related_count: 13
@@ -32,9 +32,9 @@ related_facts: []
 related_arguments:
   - "[[Argument_Kremers_2014_CooperativeLearning]]"
 confidence: medium
-status: draft
+status: active
 created: 2026-10-22
-updated: 2026-11-28
+updated: 2026-12-04
 ---
 
 > [!def] Co-Teaching
@@ -51,7 +51,7 @@ updated: 2026-11-28
 > **因子束协同增效与交互机制** 教育干预各要素的效应无法脱离整体教学安排进行简单的算术相加，弱单项与强互动因子结合可产生彼此放大的协同效果。
 
 > [!claim] Beywl, W. & Zierer, K.; Kremers, T.
-> **强效因子束对单因素弱效应的放大机理** [[Christian Wolff|沃尔夫]]冈·贝夫尔与克劳斯·齐勒（Wolfgang Beywl & Klaus Zierer; Hattie, 2013, p. IX）及托马斯·克雷默斯（Thomas Kremers）警告，脱离课堂生态孤立地对照单个因素的[[Effect Size|效应量]]榜易误判其真实教学潜力。以协同教学为例，单独考察教师双师同堂时的平均学业增益相对微弱；然而当教师把协同教学与高度激活生生互动的同伴辅导（Peer-Tutoring）有机构成一个“强效因子束（wirkstarkes Faktorenbündel）”时，两种做法之间的功能互补会引发一方或双方的协同放大，产出超越各单项效应机械相加的教学效能。Kremers 强调，真正有价值的因子束要求所组合因素的特质本身成为该教学方案的内在构成要件，而非任意拼凑。[[Argument_Kremers_2014_CooperativeLearning|(Kremers, 2014, p. 83)]]
+> **强效因子束对单因素弱效应的放大机理** 沃尔夫冈·贝伊尔（Wolfgang Beywl）与克劳斯·齐勒（Klaus Zierer）及托马斯·克雷默斯（Thomas Kremers）指出，脱离课堂生态孤立对照单个因素的[[Effect Size|效应量]]榜易误判其真实教学潜力。以协同教学为例，若其余教学条件完全相同，增加配师虽无害但单独带来的学业增益有限且多增加成本；然而当学校借助协同教学的组织框架，引入单师课堂难以建构的形成性教学评价或[[Peer-Supported Learning|同伴辅导]]，便会合成[[Effective Factor Bundle|强效因子束]]，此时至少阶段性的协同教学极具价值乃至不可或缺。Kremers 进一步强调，真正有效的因子束要求所组合因素的特质原本即属主导教学方案的内在构成要件。[[Argument_Kremers_2014_CooperativeLearning|(Kremers, 2014, p. 83)]]; [[Argument_Beywl_Zierer_2014_TranslationAndRevision|(Beywl & Zierer, 2014, pp. 153–154)]]
 
 ---
 
@@ -62,8 +62,8 @@ updated: 2026-11-28
 
 ---
 
-> [!case] 协同教学 × 同伴辅导因子束的课堂组合路径
-> 在《[[Visible Learning|可见的学习]]》德译本导言中，Beywl and Zierer（Hattie, 2013, p. IX）专文以协同教学说明因子束原理：单独采用团队教学（Team-Teaching）的效应量仅为 $d = 0.19$，而高效实施同伴辅导的效应量为 $d = 0.55$；一旦在双师协同课堂中由两名教师分工巡回指导结构化生生同伴辅导与小组反思，协同教学得以释放对等互动潜能，使组合效能超越单一数值累加（[[Argument_Kremers_2014_CooperativeLearning|Kremers, 2014, p. 83]]）。
+> [!case] 协同教学配合形成性评价与同伴辅导的因子束路径
+> 贝伊尔与齐勒以团队教学（$d = 0.19$）为例阐明因子束思维：若其余教学条件完全相同，有无团队教学对学业成绩影响微弱且通常会增加成本；但若借双师格局引入单师课堂难以搭建的高效策略，如形成性教学评价（$d = 0.90$）或[[Peer-Supported Learning|同伴辅导]]（$d = 0.55$），双师分工巡回指导小组对话与即时诊断，便会合成[[Effective Factor Bundle|强效因子束]]，使至少阶段性的协同教学成为极具价值乃至不可或缺的组织条件（[[Argument_Kremers_2014_CooperativeLearning|Kremers, 2014, p. 83]]; [[Argument_Beywl_Zierer_2014_TranslationAndRevision|Beywl & Zierer, 2014, pp. 153–154]]）。
 
 ---
 
@@ -108,3 +108,4 @@ updated: 2026-11-28
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Kremers_2014_CooperativeLearning|Kremers (2014)]] — 援引 Beywl and Zierer（Hattie, 2013, p. IX）阐述协同教学与同伴辅导合成强效因子束、超越单一数字孤立评估的协同机理（p. 83）。
+> - [[Argument_Beywl_Zierer_2014_TranslationAndRevision|Beywl and Zierer (2014)]] — 以团队教学（$d = 0.19$）配合形成性教学评价（$d = 0.90$）或同伴辅导（$d = 0.55$）为例，论证阶段性协同教学的因子束价值（pp. 153–154）。

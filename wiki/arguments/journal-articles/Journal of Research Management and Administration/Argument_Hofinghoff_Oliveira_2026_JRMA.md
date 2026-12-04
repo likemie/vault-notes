@@ -23,7 +23,6 @@ related_concepts:
   - "[[Research Administrator]]"
   - "[[Knowledge Management]]"
   - "[[Boundary Spanner]]"
-  - "[[Document]]"
   - "[[Tacit Knowledge]]"
   - "[[Third Space Discourse]]"
   - "[[New Public Management]]"
@@ -41,17 +40,14 @@ related_concepts:
   - "[[Independent Variable]]"
   - "[[Hypothesis]]"
   - "[[Informed Consent]]"
-  - "[[Effective Sample Size]]"
+  - "[[Document]]"
   - "[[Research Question]]"
-  - "[[Academisation]]"
   - "[[Construct Validity]]"
-  - "[[Ontology]]"
-  - "[[Strategic Compliance]]"
+  - "[[Effective Sample Size]]"
   - "[[Creativity]]"
   - "[[Knowledge Mediation]]"
   - "[[Horizontal Coordination]]"
   - "[[Falsification]]"
-  - "[[Reliability]]"
   - "[[Reflexivity]]"
   - "[[Knowledge Exchange]]"
   - "[[Knowledge Transfer]]"
@@ -62,10 +58,10 @@ related_concepts:
   - "[[Heterogeneity]]"
   - "[[Technology Transfer]]"
 related_theories:
-  - "[[Knowledge Integration]]"
   - "[[Academic Capitalism]]"
   - "[[Triple Helix]]"
   - "[[Organizational Culture]]"
+  - "[[Knowledge Integration]]"
 related_methods:
   - "[[Mixed Methods Research]]"
   - "[[Exploratory Sequential Design]]"
@@ -74,7 +70,6 @@ related_methods:
   - "[[Cronbach's Alpha]]"
   - "[[Qualitative Content Analysis]]"
   - "[[Internet-based Survey]]"
-  - "[[Pre-test and Post-test]]"
   - "[[Purposeful Sampling]]"
   - "[[Snowball Sampling]]"
   - "[[Internal Consistency]]"
@@ -105,7 +100,7 @@ title: "Argument_Hofinghoff_Oliveira_2026_JRMA"
 argument_key: "Argument_Hofinghoff_Oliveira_2026_JRMA"
 argument_display_title: "Knowledge management competences for research managers in European higher education: A mixed-methods study and alignment with RM Comp"
 argument_kind: "journal-article"
-argument_related_count: 67
+argument_related_count: 62
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -126,13 +121,13 @@ issuing_organization: ""
 
 > [!concept-lens] 阅读透镜
 > - **对象** 欧洲高等教育机构（Higher Education Institutions, HEIs）的 119 名科研管理者（涵盖项目前支持、项目中后期管理、科研战略与成果转化等岗位），以及 2025 年[[European Commission|欧盟委员会]]发布的 RM Comp 框架（European Commission, 2025）。
-> - **张力** 现有知识管理胜任力模型主要源于企业或非欧洲场景，未贴合高校科研支持情境；而科研管理[[Document|文献]]与 RM Comp 虽高频涉及边界跨越与成果转化，却长期缺少知识管理概念框架的统整，造成实践重心与制度表述相互错位。
+> - **张力** 现有知识管理胜任力模型主要源于企业或非欧洲场景，未贴合高校科研支持情境；而科研管理文献与 RM Comp 虽高频涉及边界跨越与成果转化，却长期缺少知识管理概念框架的统整，造成实践重心与制度表述相互错位。
 > - **贡献** 将知识管理确立为透视科研管理核心职能的分析透镜，研制适用于高校科研管理的 29 项实践活动清单，并借助三阶段探索性序列[[Mixed Methods Research|混合方法]]指明 RM Comp 的修订路径。
 
 > [!quad-grid] 核心问题、路径与预期影响概览
 > - **研究新意** 高校日益依赖项目制科研团队，亟须知识协调、共享与动员能力，但科研管理工作背后的知识管理胜任力长期缺乏概念梳理与经验证据；通过经验调查检验该群体实际依赖的知识管理能力及其在 RM Comp 中的表征，正可填补这一空白。
 > - **研究路径** 运用[[Exploratory Sequential Design|探索性序列混合方法设计]]（Creswell & Plano Clark, 2017, pp. 65–68）：第一阶段定性分析三套知识管理胜任力框架，第二阶段转化为[[Questionnaire|问卷]]测查欧洲高校 119 名科研管理者对各项能力重要性的评价，第三阶段将整合发现与 RM Comp 逐项对照以定位契合与缺失之处。
-> - **学术影响** 实证表明知识管理胜任力与科研管理实务紧密交织，学习赋能、促进协调与[[Knowledge Integration|知识整合]]居于突出地位，而 RM Comp 仅以隐性且碎片化的方式体现部分能力；因此知识管理应被视为理解科研管理核心职能的概念透镜，而不仅是一项附加技能。
+> - **学术影响** 实证表明知识管理胜任力与科研管理实务紧密交织，学习赋能、促进协调与知识整合居于突出地位，而 RM Comp 仅以隐性且碎片化的方式体现部分能力；因此知识管理应被视为理解科研管理核心职能的概念透镜，而不仅是一项附加技能。
 > - **实践影响** 提示学界与管理部门围绕知识管理加强科研管理培训、职业发展通道与框架建设；在体制上承认科研管理者作为知识协调与组织学习关键行动者的角色，并在未来修订 RM Comp 时以更显性的方式纳入相关胜任力。
 
 ---
@@ -167,14 +162,14 @@ issuing_organization: ""
 > |---|---|
 > | **探索性序列混合方法设计**<br>[[Exploratory Sequential Design]] | 遵循 Creswell and Plano Clark (2017, pp. 10–14, 65–68) 与德语经验研究方法规程（Ebster & Stalzer, 2017, p. 152; Berger-Grabner, 2022, p. 126）依次推进三阶段整合：第一阶段定性分析三套知识管理胜任力框架，形成三大簇操作化矩阵并与 RM Comp 初对；第二阶段据此施测标准化[[Internet-based Survey\|网络调查]]并检验 H01–H03 及[[Hypothesis\|研究假设]]四（H04）；第三阶段综合定性与定量发现，将其映射至 RM Comp 定位表征缺口（H05）。 |
 > | **两阶段质性内容分析**<br>[[Qualitative Content Analysis]] | 第一阶段有目的选取三套在年代、地域与方法基础方面相互补充的知识管理胜任力框架（TFPL, 1999; Saito, 2007, pp. 55–56; Mittelmann et al., 2024），归纳得出三大胜任力簇及高校活动指标；第三阶段依据 Mayring (2022) [[Qualitative Content Analysis\|质性内容分析]]规程，将 20 项高分胜任力系统归入显性、隐性与缺失三类表征。 |
-> | **网络问卷设计与前测预试**<br>[[Internet-based Survey]] & [[Questionnaire]] | 自主研制[[Research Managers Knowledge Management Competences Survey\|高校科研管理者知识管理胜任力调查问卷]]。采用标准化计算机辅助网络调查（Computer Assisted Web Interviewing, CAWI），部署于 SoSci Survey 平台（Leiner, 2025）；正式施测前邀请目标群体成员进行[[Pre-test and Post-test\|前测]]预试（Braunecker, 2023, pp. 137–138），改进题干清晰度与作答时长，并嵌入开放式填空题收集情境补充证据。 |
+> | **网络问卷设计与前测预试**<br>[[Internet-based Survey]] & [[Questionnaire]] | 自主研制[[Research Managers Knowledge Management Competences Survey\|高校科研管理者知识管理胜任力调查问卷]]。采用标准化计算机辅助网络调查（Computer Assisted Web Interviewing, CAWI），部署于 SoSci Survey 平台（Leiner, 2025）；正式施测前邀请目标群体成员进行前测预试（Braunecker, 2023, pp. 137–138），改进题干清晰度与作答时长，并嵌入开放式填空题收集情境补充证据。 |
 > | **跨国非概率抽样与伦理控制**<br>[[Purposeful Sampling]] & [[Snowball Sampling]] | 针对国际分布分散、角色命名混杂且无统一名录的科研管理群体，结合目的抽样与滚雪球抽样（Stratton, 2024, p. 121），于 2025 年 9 月 29 日至 11 月 2 日通过欧洲科研管理者与行政人员协会（European Association of Research Managers and Administrators, EARMA）、各国科研管理协会、专业邮件组、领英（LinkedIn）及个人职业网络发放问卷，持续五周；数据存入奥地利多瑙大学克雷姆斯安全云，依[[EU\|欧盟]]通用数据保护条例（General Data Protection Regulation, GDPR）不收集个人身份信息及网络协议地址，参与者均签署[[Informed Consent\|知情同意]]（因全程匿名不含个人数据而豁免正式伦理审查）。 |
 > | **非参数统计检验与开放科学存档**<br>Non-parametric Statistics | 运用社会科学统计软件包（Statistical Package for the Social Sciences, SPSS；IBM SPSS Statistics 31 版本）处理清洗数据。因数据未通过正态分布检验且包含序数尺度变量（Braunecker, 2023, pp. 164ff），全部采用非参数检验：以 Kruskal–Wallis 检验与 Mann–Whitney U 检验评估资历、位置、角色及规模组间差异（H01–H03），以 Friedman 检验与 Wilcoxon 符号秩检验比较三大胜任力簇差异（H04），并以克隆巴赫系数（Cronbach's α）检验聚合指数[[Internal Consistency\|内部一致性]]（Ebster & Stalzer, 2017, p. 170）。问卷、匿名数据集、编码本、操作化矩阵与映射附表公开存档于奥地利多瑙大学克雷姆斯机构知识库（DOI: `10.48341/5z71-v589`），配套硕士学位研究文本亦可公开检索（DOI: `10.48341/hfmv-f822`）。 |
 
 > [!sample-panel]- 样本与材料快照
 > | 样本层面 | 构成与精确分布 |
 > |---|---|
-> | **最终[[Effective Sample Size\|有效样本规模]]** | 共回收来自欧洲高等教育机构的 $N = 119$ 名科研管理者完整有效问卷；地域覆盖[[EU\|欧盟 27 个成员国]]（European Union 27 Member States, EU-27，$n = 111$，占 93.3%）、欧洲经济区（European Economic Area, EEA）与欧洲自由贸易联盟（European Free Trade Association, EFTA）国家（$n = 3$）、欧盟候选国（$n = 3$）及英国（$n = 2$）。 |
+> | **最终有效样本规模** | 共回收来自欧洲高等教育机构的 $N = 119$ 名科研管理者完整有效问卷；地域覆盖[[EU\|欧盟 27 个成员国]]（European Union 27 Member States, EU-27，$n = 111$，占 93.3%）、欧洲经济区（European Economic Area, EEA）与欧洲自由贸易联盟（European Free Trade Association, EFTA）国家（$n = 3$）、欧盟候选国（$n = 3$）及英国（$n = 2$）。 |
 > | **性别结构** | 女性占 74.8%，男性占 21.0%，其余 4.2% 为非二元性别或不愿透露；这一女性主导构成与既有欧洲科研管理调查一致（Zsár et al., 2024, p. 8）。 |
 > | **职业经验与熟练度阶梯** | 科研管理从业年限介于 1 至 30 年之间（$M = 9.74, SD = 6.60$，中位数 9 年）：10–19 年群体占比最大（37.0%），5 年以下占 26.9%，5–9 年占 25.2%，20 年以上占 10.9%；按 RM Comp 经验水平描述符自评，约 76% 受访者处于高级或专家级。 |
 > | **机构性质与校内组织嵌合** | 公立高等教育机构占 91.6%，主要集中于中大型院校；校内组织定位呈现显著集中特征，73.1% 位于校级中心服务部门，11.8% 位于院部级单元，12.6% 位于学术系所。 |
@@ -182,8 +177,8 @@ issuing_organization: ""
 
 > [!case] 实证案例档案：欧洲高校一线调查协作网络与开放科研边界
 > - **跨国协作与制度研究场景** 实证工作依托奥地利克雷姆斯多瑙大学持续教育学院的工商管理硕士（Master of Business Administration, MBA）学位课题展开，并联合葡萄牙新里斯本大学信息管理学院信息管理研究中心（Centro de Investigação em Gestão de Informação, MagIC）推进（受葡萄牙科学技术基金会项目 `UID/04152/2025` 与下一代欧盟项目 `UID/PRR/04152/2025` 资助），同时借助欧盟资助的科研管理路线图项目（RM ROADMAP，资助协议号 `101058475`）与聚焦扩容国能力建设的 CITADELS 项目（资助协议号 `101217281`）触达欧洲各国科研管理社群。
-> - **开放作答反映的一线诉求** 受访者在问卷开放补充栏位中集中补充了五类具体实务议题：促进科研成果社会价值转化、适配新兴数字与 AI 工具、将团队在项目实践中积累的经验知识整合进机构长期学习流程、疏通跨单元行政协作堵点，以及在复杂网络中担任知识经纪人的具体挑战。
-> - **公开统计呈现边界** 公开报告中完整列出了三大胜任力簇均值、29 项实践活动[[Descriptive Analysis|描述统计]]明细与 20 项高分胜任力对齐编码表；至于各簇聚合指数的 Cronbach's α 精确系数及 Kruskal–Wallis、Mann–Whitney U、Friedman 与 Wilcoxon 检验的具体统计量与精确 $p$ 值，统一归档于克雷姆斯机构知识库开源数据集与配套学位文献之中，公开正文主要呈报显著性判定结果与四级经验组中位数。
+> - **开放作答反映的一线诉求** 受访者在问卷开放补充栏位中集中补充了五类具体实务议题：促进科研成果社会价值转化、适配新兴数字与 AI 工具、将团队在项目实践中积累的经验[[Knowledge Integration|知识整合]]进机构长期学习流程、疏通跨单元行政协作堵点，以及在复杂网络中担任知识经纪人的具体挑战。
+> - **公开统计呈现边界** 公开报告中完整列出了三大胜任力簇均值、29 项实践活动[[Descriptive Analysis|描述统计]]明细与 20 项高分胜任力对齐编码表；至于各簇聚合指数的 Cronbach's α 精确系数及 Kruskal–Wallis、Mann–Whitney U、Friedman 与 Wilcoxon 检验的具体统计量与精确 $p$ 值，统一归档于克雷姆斯机构知识库开源数据集与配套学位[[Document|文献]]之中，公开正文主要呈报显著性判定结果与四级经验组中位数。
 
 > [!logic-map] 图 1 复刻：探索性序列混合方法研究设计总览
 > ```mermaid
@@ -198,7 +193,9 @@ issuing_organization: ""
 > |---|---|---|---|
 > | **方法（Method）** | 对 3 套知识管理胜任力框架开展[[Content Analysis\|内容分析]] | 面向欧洲高等教育机构科研管理者开展标准化网络调查 | 定性与定量结果整合综合 |
 > | **核心环节与产出** | • 提炼 3 大 KM 胜任力簇：<br>  – 战略与管理（Strategic & Managerial）<br>  – 技术与内容（Technical & Content-related）<br>  – 学习与文化促进（Learning & Cultural Facilitation）<br>• 完成[[Research Managers Knowledge Management Competences Survey\|问卷]]操作化编制 | • 回收 $N = 119$ 名欧洲高校科研管理者样本<br>• 覆盖欧洲多国高等教育机构<br>• 评估各项 KM 胜任力的实践重要度<br>• 实施假设检验（H01–H04） | • 将整合实证发现对照 [[European Competence Framework for Research Managers\|RM Comp]]<br>• 识别契合与表征缺口（显性、隐性与缺失三档表征）<br>• 实施假设检验（H05） |
-> | **研究问题指向** | 服务第一个[[Research Question\|研究问题]]（RQ1） | 服务第一个研究问题（RQ1） | 回答第二个与第三个研究问题（RQ2、RQ3） |
+> | **[[Research Question\|研究问题]]指向** | 服务第一个[[Research Question\|研究问题]]（RQ1） | 服务第一个研究问题（RQ1） | 回答第二个与第三个研究问题（RQ2、RQ3） |
+>
+> *图注：探索性序列混合方法研究设计三阶段流程与研究问题对应关系（复刻自 Figure 1: Overview of the Exploratory Sequential Mixed-Methods Research Design）。*
 
 ---
 
@@ -227,14 +224,14 @@ issuing_organization: ""
 > | 比较维度 | TFPL 框架（TFPL, 1999） | Saito (2007) | 德国知识管理学会（Gesellschaft für Wissensmanagement, GfWM）胜任力目录（Mittelmann et al., 2024） |
 > |---|---|---|---|
 > | **时代与演进定位** | 知识管理学科早期形成阶段的经典实践导向框架，侧重早期企业职位剖析 | 2000 年代中期面向知识管理专门教育与课程培养的系统学术模型 | 面向数字转型与当代欧洲知识工作实践的新版能力目录 |
-> | **方法论与建构基础** | 依托知识管理真实职位描述与组织实践案例的实证归纳 | 在日本先端科学技术大学院大学学位研究中经过严格检验的[[Academisation\|学术化]]体系 | 由 GfWM 一线实务工作组集体研制而成 |
+> | **方法论与建构基础** | 依托知识管理真实职位描述与组织实践案例的实证归纳 | 在日本先端科学技术大学院大学学位研究中经过严格检验的学术化体系 | 由 GfWM 一线实务工作组集体研制而成 |
 > | **地域与制度视野** | 早期欧美企业界组织语境 | 立足东亚学术与科研语境，突破单一西方视野局限 | 扎根当代欧洲组织与专业社群实践，最贴近欧洲高校日常 |
 > | **框架互补贡献** | 提供核心职业技能与知识流程的基础术语体系 | 强化模型的[[Construct Validity\|构念效度]]与高等教育培养视角 | 补充人工智能等新兴数字工具、协作文化与当代实务需求 |
 >
 > **图表解读** 阶段一采用有目的的互补选样，有意跨越 1999 至 2024 年的时间跨度、横跨亚欧地域并兼顾学界验证与实务社群经验，使最终抽象出的胜任力框架既稳固于经典知识管理理论，又贴合当代欧洲大学支持岗位的工作现实。
 
 > [!sub-claim] 2. 从业者很少自称知识管理者，必须把抽象概念转译为日常工作活动
-> 如果问卷直接采用[[Ontology|本体论]]知识规划或超文本组织转化等高度抽象的学术概念发问，承担项目申报支持与经费合规审核的一线从业者往往难以准确对接自身职责。依据胜任力测量中以具体活动作为潜在能力可观察指标的方法原则（Erpenbeck et al., 2017, pp. XII–XIII），将抽象的胜任力、角色与活动三层结构改写为科研管理日常中的 29 项具体行为，才能保障测量效度并支持后续跨框架比较。
+> 如果问卷直接采用本体论知识规划或超文本组织转化等高度抽象的学术概念发问，承担项目申报支持与经费合规审核的一线从业者往往难以准确对接自身职责。依据胜任力测量中以具体活动作为潜在能力可观察指标的方法原则（Erpenbeck et al., 2017, pp. XII–XIII），将抽象的胜任力、角色与活动三层结构改写为科研管理日常中的 29 项具体行为，才能保障测量效度并支持后续跨框架比较。
 
 > [!feature] 三大知识管理胜任力簇及其高校对应工作
 > - **战略与管理簇（Strategic & Managerial, S&M，10 项）** 对接组织战略层知识管理（Probst et al., 2012, pp. 32–35; North & Kumta, 2018, pp. 38–39），操作化为研判外部资助趋势、识别部门能力短板、改进跨部门工作流程、平衡多方机构利益以及统筹推动工作变革。
@@ -258,10 +255,22 @@ issuing_organization: ""
 > - **3.58** 技术与内容簇均值（精确值 3.5768），虽相对最低仍显著高于中值 3.00
 > - **7 / 29** 全卷均值达到或超过 4.00 极高重要度阈值的核心活动条数
 
-> [!figure]- 图3：三大知识管理胜任力簇指数均值比较
-> ![](https://img.mylikemie.icu/sources/Hofinghoff_Oliveira_2026_JRMA/figures/Hofinghoff_Oliveira_2026_JRMA_Fig3_Competence_Cluster_Means.jpg)
+> [!logic-map] 图 3 复刻：三大知识管理胜任力簇指数均值比较（$N = 119$）
+> ```mermaid
+> xychart-beta
+>     title "Mean Importance of KM Competence Clusters (N = 119)"
+>     x-axis ["Technical & Content-related (T&C)", "Strategic & Managerial (S&M)", "Learning & Cultural Facilitation (L&C)"]
+>     y-axis "Mean Importance (1-5 Scale)" 1 --> 5
+>     bar [3.5768, 3.7373, 3.8969]
+> ```
 >
-> *图注：五点李克特量表下的三类知识管理胜任力均值对比柱状图（$N = 119$）。技术与内容簇（3.5768）、战略与管理簇（3.7373）与学习与文化促进簇（3.8969）依次递增，Friedman 检验与 Wilcoxon 符号秩检验证实簇间差异达到统计学意义（H04 成立）。*
+> | 胜任力簇（Competence Cluster） | 题项数 | 均值（图表精确值） | 均值（正文保留两位） | 排序与组间差异（H04） |
+> |---|---|---|---|---|
+> | **技术与内容簇**<br>Technical & Content-related | 10（Q6.1–Q6.10） | 3.5768 | 3.58 | 第 3 位（显著低于前两簇） |
+> | **战略与管理簇**<br>Strategic & Managerial | 10（Q5.1–Q5.10） | 3.7373 | 3.74 | 第 2 位 |
+> | **学习与文化促进簇**<br>Learning & Cultural Facilitation | 9（Q7.1–Q7.9） | 3.8969 | 3.90 | 第 1 位（显著居首） |
+>
+> *图注：五点李克特量表下的三类知识管理胜任力簇指数均值对比（$N = 119$；复刻自 Figure 3: Mean Importance Ratings of the Three KM Competence Cluster Indices）。Friedman 检验与 Wilcoxon 符号秩检验证实簇间差异达到统计学意义（H04 成立）。*
 
 > [!warrant]- 为何人际学习与协调促进在评价中显著高于技术系统运维
 > 该排序高度契合知识管理社会文化学派（Nonaka, 1991, pp. 96–98; Nonaka, 1994, pp. 15–17; Hansen et al., 1999, pp. 106ff; Lee & Choi, 2003, pp. 188ff）以及国际标准化组织（International Organization for Standardization, ISO）颁布的 ISO 30401:2018 标准（International Organization for Standardization, 2018, pp. 6–7）的核心观点：在学科壁垒深厚、高度分权自治的高等院校，决定知识跨边界流动的关键条件是人际信任、开放沟通、领导支持与制度化的集体学习机制，远重于单纯的技术基础设施（Tian et al., 2009, pp. 83–90; Rego et al., 2009, pp. 39–43; Tan, 2016, p. 525; Santos et al., 2024, pp. 2–12）。同时，高校内部存在清晰的职责分工：搭建数字系统（3.48）、更新仓储数据库（3.33）、数据迁移转化（3.24）与人工智能工具操作（3.31）等专门化技术任务，正越来越多由图书馆员、信息技术人员、数据管家或数字工具分担；唯有连接研究者、院系与外部伙伴的促进协调工作，构成科研管理者不可替代的核心职能。
@@ -296,7 +305,7 @@ issuing_organization: ""
 > |---|---|---|---|---|---|
 > | **Item 1** Understanding institutional knowledge and information processes<br>理解机构内部知识与信息是如何流转衔接的 | 119 | 1 | 5 | 4.53 | 0.734 |
 > | **Item 2** Applying basic knowledge management methods<br>运用基础的知识管理与整理共享方法 | 117 | 1 | 5 | 3.73 | 1.005 |
-> | **Item 10** Addressing ethical, legal, and [[Strategic Compliance\|compliance]] aspects<br>妥善应对知识使用中的伦理、法律与合规议题 | 119 | 1 | 5 | 3.71 | 1.231 |
+> | **Item 10** Addressing ethical, legal, and compliance aspects<br>妥善应对知识使用中的伦理、法律与合规议题 | 119 | 1 | 5 | 3.71 | 1.231 |
 > | **Item 6** Organizing institutional knowledge (policies, guidelines)<br>将学校政策文件、指南与操作规程梳理归类 | 116 | 1 | 5 | 3.66 | 1.202 |
 > | **Item 4** Capturing and preserving expertise<br>捕捉并保存团队骨干的专业经验，防范人才流失带来断层 | 117 | 1 | 5 | 3.62 | 1.252 |
 > | **Item 7** Setting up and maintaining digital systems<br>建立并日常维护数字化科研支持系统 | 117 | 1 | 5 | 3.48 | 1.134 |
@@ -304,7 +313,7 @@ issuing_organization: ""
 > | **Item 8** Using new technologies like AI-based applications<br>在工作中运用 AI 等新兴技术工具 | 118 | 1 | 5 | 3.31 | 1.145 |
 > | **Item 9** Migrating, contextualizing, and transforming data<br>开展跨平台数据迁移、语境化加工与格式转换 | 114 | 1 | 5 | 3.24 | 1.229 |
 > | **Item 3** Supporting publication and dissemination of research results<br>支持科研成果发表出版与对外传播推广 | 118 | 1 | 5 | 3.14 | 1.316 |
-> | **Valid N (listwise)** 整表完全有效样本量 | 113 | — | — | — | — |
+> | **Valid N (listwise)** 整表完全[[Effective Sample Size\|有效样本量]] | 113 | — | — | — | — |
 >
 > **图表解读** Item 1 以 4.53 分高居全卷榜首且标准差最小（0.734），说明掌握校内知识与信息的流通脉络是各类岗位的共同刚需；其余偏向底层运维的数字系统搭建、数据库维护、数据格式转换与发表传播支持均落在 3.14–3.48 之间，在科研管理核心职责顺位中明显靠后。
 
@@ -381,7 +390,7 @@ issuing_organization: ""
 > | **S&M 09** | **商业与组织情境意识**<br>Business and organisational context awareness | 理解并阐释影响知识相关决策的内外部组织背景 | 隐晦提及 | 跨领域能力；主要见于专业领域专长簇（科研、战略与政策制定）并由横向认知能力支撑。 |
 > | **S&M 10** | **制定知识管理战略**<br>Developing a KM strategy | 识别对组织有价值的知识资产并设计长期目标导向的管理方略 | 隐晦（无 KM 聚焦） | 跨领域能力且无 KM 聚焦；框架跨簇覆盖战略规划与部分知识活动，但未明确界定专门的知识管理战略制定。 |
 > | **S&M 11** | **战略前瞻思维**<br>Strategic thinking | 预判未来发展动态并使决策对齐组织长期目标 | 明确写出 | 在认知能力簇的战略规划条目中清晰界定。 |
-> | **S&M 12** | **责任与问责素养**<br>Responsibility & accountability | 可靠且合乎伦理地行动，依组织期望承担决策与结果责任 | 明确写出 | 在认知能力簇的[[Reliability\|可靠性]]与可信度条目中有明确表述。 |
+> | **S&M 12** | **责任与问责素养**<br>Responsibility & accountability | 可靠且合乎伦理地行动，依组织期望承担决策与结果责任 | 明确写出 | 在认知能力簇的可靠性与可信度条目中有明确表述。 |
 > | **S&M 13** | **应对组织内部政治格局**<br>Handling organizational politics | 驾驭复杂的组织利益格局、权力动态与非正式结构 | 隐晦提及 | 利益相关者参与与沟通簇涵盖了利益协商与对齐，但对非正式组织政治的处理仅隐含其中。 |
 > | **S&M 15** | **自信担当与适应力**<br>Self-confidence & adaptability | 自主自信行动，同时适应环境变化并对个人职业发展负责 | 隐晦（横向） | 横向技能；认知能力明确涵盖适应力，而自信与自主性仅隐含于直线管理与人才培养中。 |
 > | **T&C 02** | **知识管理基础概念与方法**<br>KM foundations and methods | 掌握系统性管理组织知识的核心概念与专门方法 | 完全缺失 | RM Comp 未对知识管理专项基础理论与方法作出明确界定。 |
@@ -452,7 +461,7 @@ issuing_organization: ""
 ---
 
 > [!citation-card] 将知识管理视为透视科研管理核心职能的概念透镜
-> 知识管理不应仅被看作科研管理者需要额外掌握的一项胜任力，而更应成为理解这一职业诸多核心活动的概念透镜；从这一视角出发，科研管理本身即可被视为一种嵌入复杂科研生态的组织知识协调形式，科研管理者在其中连接人员、项目、机构结构与利益相关者网络，同时促进组织学习与[[Knowledge Integration|知识整合]]。
+> 知识管理不应仅被看作科研管理者需要额外掌握的一项胜任力，而更应成为理解这一职业诸多核心活动的概念透镜；从这一视角出发，科研管理本身即可被视为一种嵌入复杂科研生态的组织知识协调形式，科研管理者在其中连接人员、项目、机构结构与利益相关者网络，同时促进组织学习与知识整合。
 >
 > *Knowledge management is not merely an additional competence required by research managers, but rather a conceptual lens through which many of the profession's core activities can be understood... From this perspective, research management itself can be viewed as a form of organisational knowledge coordination, in which research managers connect people, projects, institutional structures, and stakeholder networks while facilitating organisational learning and knowledge integration.*
 

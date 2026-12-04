@@ -170,6 +170,7 @@ updated: 2026-12-04
 > - **2003 年：** [[Assessment Tools for Teaching and Learning|asTTle]] 监控界面创立。[[John Hattie|哈蒂]]领导的研发团队为新西兰教育部推出 [[Assessment Tools for Teaching and Learning|asTTle]] 软件系统，首次在管理端界面引入半圆表盘，用于实时汇总和监控教师在各学科的测验运用数据。
 > - **2009 年：** 跨界移植至《可见学习》。《可见学习》将 asTTle 的管理表盘全面应用于正文排版，为 138 项教育影响因素逐一配备气压计插图，确立了以绿区（$d \ge 0.40$）为顶点的视觉标准。
 > - **2010–2018 年：** 商业化视觉品牌垄断。在 [[Cognition Education|认知教育]]与[[Corwin Press|考文出版社]]的商业化推广中，成就气压计被注册并印制在各类咨询手册、学校认证奖章及培训海报上，成为全球最具辨识度的[[Evidence-Based Education|循证教育]]商业符号之一。
+> - **2013 年：** 德译修订本图形校勘与快餐式读榜警示。[[Argument_Beywl_Zierer_2014_TranslationAndRevision|Beywl and Zierer (2014)]] 在德文版《让学习可见》中补齐原著遗漏的气压计（如课堂行为）、校正与附录 B 偏离的统计传递误差，并对全部 138 张气压计作图形修订以降低误读，同时警示脱离正文仅凭气压计与因素名做节日庆典式解读的快餐化倾向（pp. 154–157）。
 > - **2011–2017 年：** 教学论压缩批评、算法敏感性审计与“试验清晰度”解构。[[Argument_Terhart_2011_JCS|Terhart (2011)]] 与 [[Argument_Terhart_2014_HolyGrail|Terhart (2014)]] 指出气压计单维度压缩隐藏了情境差异并缺乏文献质量门槛；[[Argument_Pant_2014_VisibleEvidence|Pant (2014)]] 拆解气压计四区间并揭示其标准误无加权忽略缺失与归纳教学前后矛盾；[[Argument_Reiss_Bernhard_2014_MathematicsEducation|Reiss and Bernhard (2014)]] 主张超越气压计榜单而转向因素交互模型；[[Argument_Simpson_2017_JEdPolicy|Simpson (2017)]] 指出其摘要数值反映的实为实验操控敏感度，有别于真实教育影响力。
 > - **2021–2025 年：** 行政问责机制与元科学复现审计。[[Argument_Nielsen_2021_NordPsych|Nielsen and Klitmøller (2021a)]] 揭示气压计为教育行政体系提供量化问责与标准化控制手段；[[Argument_Johnson_2023_CritEduc|Johnson and Janzen (2023)]] 考证其源于行政监控软件的历史脉络；[[Argument_Kalmendal_2025_PsyArXiv|Kalmendal et al. (2025)]] 的全库审计进一步揭示底层 PICO 错配与数据提取复现危机，削弱了表盘读数的实证根基。
 
@@ -236,6 +237,7 @@ updated: 2026-12-04
 > - [[Argument_Terhart_2014_HolyGrail|Terhart (2014)]] — 在德语专著导论中解析影响气压计四级区间与整体研究分布，指出 815 项元分析年代滞后于 1980–1990 年代且缺乏质量筛选门槛（pp. 12–14）。
 > - [[Argument_Pant_2014_VisibleEvidence|Pant (2014)]] — 剖析气压计四区间判定规则与未加权平均的层级扁平化缺陷，揭示标准误忽略缺失（fn. 4）、直接教学重算跌出阈值（$0.59 \to 0.39$）及归纳教学数值矛盾（pp. 137–139, 141–144）。
 > - [[Argument_Reiss_Bernhard_2014_MathematicsEducation|Reiss and Bernhard (2014)]] — 以数学问题解决为例批评气压计排行与均值的教学论局限，论证应转向因素交互与理论驱动解释（pp. 97–98）。
+> - [[Argument_Beywl_Zierer_2014_TranslationAndRevision|Beywl and Zierer (2014)]] — 说明德译本补齐缺失气压计并图形化修订全部 138 张表盘以降低误读，警示脱离正文单看气压计的快餐式解读风险（pp. 154–157）。
 > - [[Argument_Simpson_2017_JEdPolicy|Simpson (2017)]] — 指出《可见的学习》影响气压计的数字摘要衡量的是实验敏感度而非教育影响力，反对将其作为教育预算配置指南。
 > - [[Argument_Nielsen_2021_NordPsych|Nielsen and Klitmøller (2021a)]] — 剖析效应量气压计如何被行政体制转化为标准化治理与绩效问责工具，挤压课堂对话空间。
 > - [[Argument_Kalmendal_2025_PsyArXiv|Kalmendal et al. (2025)]] — 对全库 322 项影响因素开展元科学审计，揭示仅 19% 符合 [[PICO Framework|PICO]] 标准及数据提取复现率不足 1%，从底层实证动摇气压计指针读数的可靠性。
