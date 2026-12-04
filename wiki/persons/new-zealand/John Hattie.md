@@ -246,7 +246,7 @@ related_instruments:
 confidence: high
 status: active
 created: '2026-05-02'
-updated: 2026-12-04
+updated: 2026-12-05
 ---
 
 ---
@@ -284,7 +284,7 @@ updated: 2026-12-04
 >
 > - **2011** 转任澳大利亚墨尔本大学教育研究生院教授兼研究所主任。
 >
-> - **2013–2014** 出任 1600 万澳元澳大利亚科学学习研究中心副主任；获任命为澳大利亚教学与[[School Leadership|学校领导力]]研究院（[[Australian Institute for Teaching and School Leadership|AITSL]]）董事会主席，其工作全面嵌入国家教师与校长专业标准。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, p. 50)]] 2013 年 3 月与 4 月 17 日赴德国奥尔登堡大学作专题演讲，回应德国学界关于男女学业差异（强调组内离散远大于组间微差）、[[Class Size|班级规模]]减至 15 人未见显著增效（教师仍沿用大班讲授且讲话更多）及学校结构效应区域修正的质询。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, pp. 122–123, fn. 5)]]
+> - **2013–2014** 出任 1600 万澳元澳大利亚科学学习研究中心副主任；获任命为澳大利亚教学与[[School Leadership|学校领导力]]研究院（[[Australian Institute for Teaching and School Leadership|AITSL]]）董事会主席，其工作全面嵌入国家教师与校长专业标准。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, p. 50)]] 2013 年 3 月与 4 月 17 日赴德国奥尔登堡大学作专题演讲并出席德文版《[[German Translation of Visible Learning|让学习可见]]》发布会，引发德、奥、瑞三国主流媒体广泛报道，该译本短暂跻身德国非虚构畅销榜前 20 名并迅速录得五位数销量；译校期间哈蒂与译者协作重新校正全书全部[[Common Language Effect Size|通用语言效应量]]（CLE）数值，并在 2013 年 7 月布里斯班首届国际可见学习大会上预告 2015 年将数据库扩充至逾 1,000 项元分析，同时回应德国学界关于男女学业差异、[[Class Size|班级规模]]减至 15 人未见显著增效及学校结构效应区域修正的质询。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, pp. 122–123, fn. 5)]]; [[Argument_Beywl_Zierer_2014_TranslationAndRevision|(Beywl & Zierer, 2014, pp. 147–148, 156–157)]]
 >
 > - **2015** 推出 [[Visible Classroom]] 应用，由英国[[Education Endowment Foundation|教育捐赠基金会]]（Education Endowment Foundation，EEF）资助 36 万英镑试点；培生集团发布其思想领导力文章，连接学术与商业跨国网络；[[Danish Public School Reform|丹麦公立学校改革]]引发《可见的学习》本土化激烈争辩。[[Argument_Fredens_2015_Paideia|(Fredens, 2015)]]
 >
@@ -350,6 +350,7 @@ updated: 2026-12-04
 > - **跨国／跨领域传播** 从学术专著演变为覆盖至少 35 个国家的跨国商业与[[Policy Brokerage|政策中介]]特许网络；依托[[Cognition Education|认知教育]]注册排他性跨国商标 [[Visible Learning Branding and Global Influences|Visible Learningplus]]，推出 16 个标准化教师培训工作坊与认证体系；联合科技企业开发按次收费的 [[Visible Classroom]] 软件并与跨国出版巨头深度合作，开辟了将公共科研成果转化为排他性知识产权的全链条政策创业路径；在斯堪的纳维亚半岛（挪威、丹麦、瑞典）被转译为推动学校组织变革与数据协作的支点，重塑[[Professional Judgment|专业判断]]与[[Knowledge Mobilisation|知识动员]]。[[Argument_Nordahl_2015_Paideia|(Nordahl, 2015, pp. 61–69)]]; [[Argument_ONeill_2016_Report|(O'Neill et al., 2016, pp. 65–70)]]；引发丹麦 2014 学校改革的激烈公共争议；在俄罗斯引发标准化课程应用论争；在跨国[[Governing by Numbers|数字治理]]实证中揭示出主权国家在硬性行政法令起草中对个体学术明星的断崖式过滤。[[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, pp. 547–548)]]
 
 > [!evidence-grid-a] 相关研究索引
+> - [[Argument_Beywl_Zierer_2014_TranslationAndRevision|Beywl and Zierer (2014)]] — 记述德译修订本《[[German Translation of Visible Learning|让学习可见]]》联合哈蒂重校全书 CLE 数值、审定术语并遏制快餐式误读的实践（pp. 147–161）。
 > - [[Argument_Hansen_2015_Paideia|Hansen et al. (2015)]] — 梳理北欧学界对哈蒂可见学习框架的接受谱系，将其核心定位于教师持续评估自身教学影响的专业姿态。
 > - [[Argument_Nordahl_2015_Paideia|Nordahl (2015)]] — 阐释斯堪的纳维亚学校如何将哈蒂框架转译为校本组织改进与[[Professional Judgment|专业判断]]协作的内部支点。
 > - [[Argument_Fredens_2015_Paideia|Fredens (2015)]] — 从脑科学与学习科学视角评析哈蒂教学原则在丹麦教育实践中的本土化转译。
@@ -401,7 +402,7 @@ updated: 2026-12-04
 
 > [!person-network] 关系网络
 > - **师承与学术合作关系** [[Herbert Walberg]]（合作综合 226 项[[Meta-analysis|元分析]]检验[[Walberg's Educational Productivity Model|教育生产力模型]]）；[[John Biggs]]（合作开展学习技能干预[[Meta-analysis|元分析]]）；Helen Timperley（合作发表反馈元分析）；Gregory Yates（合作撰写认知学习科学专著）；Tanja Jansen 与 Jens Möller 等（合作开展基于 Meta-X 数据库的大模型[[Automated Data Extraction|自动化数据提取]]评测）。
-> - **继承者与本土化转译者** [[Thomas Nordahl]]、Ane Qvortrup、Claus Nygaard（斯堪的纳维亚本土化引介与转译，运用系统论为可见学习辩护）；Deb Masters（[[Visible Learning]] 教师培训实施与全球实践案例库联合编著者）。
+> - **继承者与本土化转译者** [[Thomas Nordahl]]、Ane Qvortrup、Claus Nygaard（斯堪的纳维亚本土化引介与转译，运用系统论为可见学习辩护）；Deb Masters（[[Visible Learning]] 教师培训实施与全球实践案例库联合编著者）；沃尔夫冈·贝伊夫尔（Wolfgang Beywl）与克劳斯·齐勒（Klaus Zierer，德译修订本《[[German Translation of Visible Learning|让学习可见]]》译者，与哈蒂协作重校全书 CLE 数值并建配套互动网站）。
 > - **统计方法学审查者** [[Christof Wecker]] 等人（推导两级[[Fixed-Effect Model|固定效应]]代数等价性，实证判定[[Meta-meta-analysis|二阶元分析]]不可行）；[[Hans Anand Pant]]（揭露二阶聚合省略异质性检验与标准误无加权偏差，并以研究数加权重算直接教学至 $d = 0.39$ 及归纳教学矛盾动摇排名稳定性）；[[Pierre-Jérôme Bergeron]] 与 Lysanne Rivard（揭示 [[Common Language Effect Size|CLES]] 负概率、基线反转与公式颠倒，定性为伪科学纸牌屋）；Kalmendal et al.（针对 322 个因素开展[[Preregistration|预注册]][[Metascience|元科学]]审计，证实数据提取复现率仅 0.66%）。
 > - **新西兰论战与政策批判者** [[Ivan Snook]]、John Clark、[[John O'Neill]]、Roger Openshaw（新西兰论战首发批判团队，质询二阶元分析质控缺位、截断值武断性与生源归因偏误）；[[Gerald Grace]]（批判学者良知角色与技术辩护矛盾）；[[Scott Eacott]]、McKnight & Whitburn（批判澳大利亚[[School Leadership|学校领导力]]的[[Cult of the Guru|大师崇拜]]与[[Neo-Taylorism|新泰勒主义]]规训）。
 > - **教育哲学与教化传统反思者** [[Ewald Terhart]]（指出理论教化实质真空、双向可见性的福柯式全景规训与修补金字塔双重困境）；[[Olaf Köller]]（肯定深层教学质量划分，但依据 [[COACTIV]] 实证直接驳斥哈蒂低估教师学科专业知识的论断）；[[Hans-Joachim von Olberg]]（对照一般教学论与教学[[Knowledge Integration|知识整合]]图式将哈蒂定性为缺乏目标、制度与内容论证的方面教学论）；[[Hilbert Meyer]]（将哈蒂定性为“实用主义改革教育学者”与资料收集者，批判其仅测度现状均值而缺乏教学论内容建构，并重排其表深层变量与学习[[Scaffolding|脚手架]]）；Hans Brügelmann（从本土教学实践与方法论审读其抹杀组内方差离散度、[[Document|文献]]历史断代滞后及指标评价自相矛盾）；[[Steen Nepper Larsen]]（从[[Phenomenology|现象学]]自由批判观看盲视并主张 [[Bildung]] 替代）；[[Klaus Nielsen]] & Jørgen Klitmøller、[[Thomas Aastrup Rømer]]（从[[Jürgen Habermas|哈贝马斯]][[Critical Theory|批判理论]]揭示[[Technical Rationality|技术理性]]的[[Legitimation Crisis|合法化危机]]）。
@@ -524,6 +525,7 @@ updated: 2026-12-04
 > | [[Assessment Tools for Teaching and Learning]] | 测量工具 | 受新西兰教育部委托主导开发的标准化识字与算术诊断测评系统，后依托 [[Cognition Education]] 实现跨国商业化延展。 |
 > | [[Visible Learning Meta-X]] | 事实 | 亲自创建并持续维护的底层[[Meta-meta-analysis\|二阶元分析]]数据库（收录 2,100+ 项[[Meta-analysis\|元分析]]），为可见的学习提供实证基础设施。 |
 > | [[Visible Learning Branding and Global Influences]] | 事实 | 记录其学术研究成果转化为跨国商业品牌、授权网络与全球政策采纳的制度化演变。 |
+> | [[German Translation of Visible Learning]] | 事实 | 其代表作在德语区的完整翻译与联合修订版，触发德、奥、瑞三国广泛公共与学术争鸣（[[Argument_Beywl_Zierer_2014_TranslationAndRevision\|Beywl & Zierer, 2014]]）。 |
 > | [[Evidence for Learning]] | 事实 | 出任其学校专家咨询委员会主席，指导澳大利亚循证工具包与实践指南的本土化。 |
 > | [[Cognition Education]] | 事实 | 全球教师培训商业化特许运营商。 |
 > | [[Australian Institute for Teaching and School Leadership\|AITSL]] | 事实 | 担任董事会主席并推动嵌入国家专业标准。 |

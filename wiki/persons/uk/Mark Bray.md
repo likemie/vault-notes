@@ -30,9 +30,9 @@ related_persons: []
 related_facts: []
 related_arguments: []
 confidence: high
-status: draft
+status: active
 created: 2026-11-20
-updated: 2026-11-20
+updated: 2026-12-05
 ---
 
 ---
@@ -84,6 +84,9 @@ updated: 2026-11-20
 > - **方法路径** 提出的三维立体模型为比较案例研究、跨层级混合研究与[[Vertical Case Study|垂直个案研究]]提供了前置空间参照。
 > - **政策路径** 在联合国教科文组织 IIEP 任职期间，推动多国教育部建立校外补习规制政策与去中心化教育财政监测体系。
 
+> [!evidence-grid-a] 相关研究索引
+> - [[Argument_Vavrus_2006_CICE|Vavrus and Bartlett (2006)]] — 系统评估布雷-托马斯多层分析模型在打破单一国家尺度中的贡献，并指明其静态空间嵌套局限，以此论证垂直个案研究的认识论必要性。
+
 ---
 
 > [!person-network] 关系网络
@@ -95,7 +98,7 @@ updated: 2026-11-20
 
 > [!entry-map] 条目关联
 >
-> | 条目 | 类型 | 关系 |
+> | 条目 | 类型 | 贡献 |
 > |:-----|:-----|:-----|
 > | [[Multilevel Comparative Analysis]] | 方法 | 与托马斯联合提出并确立该方法的三维立方体分析架构。 |
 > | [[Vertical Case Study]] | 方法 | 垂直个案研究将布雷的多层空间分类推进为动态权力贯通的实地范式。 |
@@ -103,8 +106,3 @@ updated: 2026-11-20
 > | [[Decentering the Nation-State]] | 概念 | 布雷对国家以下亚层级的重视为解构民族国家中心主义提供了分析工具。 |
 > | [[UNESCO]] | 事实 | 曾出任联合国教科文组织国际教育规划研究所（IIEP）所长并主持规划工作。 |
 > | [[Comparative and International Education Society]] | 事实 | 曾担任 CIES 会长并长期参与学会学术治理与学科史反思。 |
-
----
-
-> [!evidence-grid-a] 相关研究索引
-> - [[Argument_Vavrus_2006_CICE|Vavrus and Bartlett (2006)]] — 系统评估布雷-托马斯多层分析模型在打破单一国家尺度中的贡献，并指明其静态空间嵌套局限，以此论证垂直个案研究的认识论必要性。
