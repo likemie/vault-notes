@@ -11,7 +11,7 @@ summary: "将两组连续分布标准化均值差转化为二项超越概率的�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 23
+method_related_count: 22
 method_related_level: 2
 method_related_stars: "⭐⭐"
 method_related_color: "#dcfce7"
@@ -19,6 +19,7 @@ cssclasses:
   - method-manual
 tags:
   - method/quantitative
+  - method/statistical
   - statistics/effect-size
   - theme/probability
   - field/research-methodology
@@ -30,7 +31,6 @@ related_concepts:
   - "[[Epistemology]]"
   - "[[Dependent Variable]]"
   - "[[Visible Learning]]"
-  - "[[Alienation]]"
   - "[[Discourse]]"
 related_methods:
   - "[[Effect Size]]"
@@ -48,25 +48,24 @@ related_persons:
   - "[[John Hattie]]"
 related_arguments:
   - "[[Argument_Bergeron_2017_MJE]]"
-  - "[[Argument_Wecker_2016_ZfE]]"
+  - "[[Argument_Beywl_Zierer_2014_TranslationAndRevision]]"
 confidence: high
-status: completed
+status: active
 created: '2026-10-18'
-updated: 2026-11-15
+updated: 2026-12-05
 ---
-
-（普通语言[[Effect Size|效应量]]）
 
 ---
 
 > [!def] Common Language Effect Size
-> **普通语言[[Effect Size|效应量]]（Common Language Effect Size, CLES）**，又称超越概率（Probability of Superiority, PS），指将两组连续型[[Variable|变量]]分布的标准化均值差（如 Cohen's $d$）映射为直观二项发生概率的标准化统计量。它度量从处理组（实验组）中随机抽取的一名受试者，其得分高于从对照组中随机抽取的一名受试者的客观概率。该方法旨在消除无量纲标准化指标的技术抽象性，为教育实践者与政策制定者提供通俗直观的概率解释。[[Argument_Bergeron_2017_MJE|(Bergeron & Rivard, 2017, p. 239)]]
+> **普通语言[[Effect Size|效应量]]（Common Language Effect Size, CLES）**，又称超越概率（Probability of Superiority, PS），是将两组连续型[[Variable|变量]]分布的标准化均值差（如 Cohen's $d$）映射为二项发生概率的标准化统计量。参数法以两组均值差及合并方差代入标准正态累积分布函数，非参数法直接计算所有配对观测中处理组胜出的比例，输出从实验组随机抽取一名个体得分高于对照组随机个体的客观概率，为教育实践者与政策制定者提供直观的概率化比较依据。[[Argument_Bergeron_2017_MJE|(Bergeron & Rivard, 2017, p. 239)]]
 
 > [!method-scope] 方法范围
-> - **研究对象** 实验组与对照组在连续[[Scale of Measurement|测量量表]]上的得分分布，或具有有序尺度的实证评价数据。
-> - **问题类型** 回答干预措施在多大程度上使目标个体相较于[[Business as Usual|常规对照组]]实现学业或认知优势，提供直观的概率化相对比较。
-> - **[[Unit of Analysis|分析单位]]** 独立[[Random Sampling|随机抽样]]所获取的配对个体得分观测值。
-> - **输出形式** 严格落于 $(0\%, 100\%)$ 区间的百分比概率值，当两组无差异时基线严格为 $50\%$。
+> - **测量或估计对象** 两组随机抽取个体在[[Academic Achievement|学业成就]]等连续[[Variable|变量]]或有序结果上的相对超越概率，与[[Effect Size|效应量]]共同刻画组间分布差距。
+> - **问题类型** 干预组与对照组相对优势的量化比较及面向非统计专业读者的概率化转译。
+> - **分析单位** 独立[[Random Sampling|随机抽样]]所获取的实验组与对照组配对个体得分观测值。
+> - **输入数据** 两组连续正态[[Dependent Variable|因变量]]的均值与标准差（或标准化均数差 $d$），或非参数情境下的两组原始个体观测样本。
+> - **输出形式** 参数估计严格落于 $(0\%, 100\%)$ 开区间内的百分比概率值（非参数估计可取 $[0\%, 100\%]$），两组无差异时基线严格等于 $50\%$。
 
 > [!citation-card] 概率映射公理与通俗解释初衷
 > 普通语言效应量统计量旨在将连续分布的标准化均值差翻译为普通人易于理解的日常语言：即从某一群体随机抽取的个体在特定测量指标上超过另一群体随机抽取个体的几率。根据数理统计公理，其理论值域严格受限于零至百分之百之间，当两组均值相等时该概率严格等于百分之五十。[[Argument_Bergeron_2017_MJE|(Bergeron & Rivard, 2017, p. 239)]]
@@ -75,134 +74,168 @@ updated: 2026-11-15
 
 ---
 
-> [!method-position] [[Epistemology|认识论]]与方法定位
-> - **知识观** 认为[[Effect Size|效应量]]的统计学价值不仅在于推断总体参数的显著性，更在于向公共领域清晰传递其实质效果的相对优势概率。
-> - **研究者角色** 要求研究者在正态性假设检验与非参数秩次转换之间作出严谨判定，审慎确立比较基线的方向。
-> - **有效性标准** 严格依循连续概率累积分布函数的公理边界；在两组方差齐性与正态假定满足时具有最高参数效率。
-> - **不声称回答的问题** 不能脱离特定研究情境断定干预的绝对绝对价值，其数值大小完全依附于对照组基线与[[Variable|变量]]测量工具的敏感度。
+> [!method-position] [[Epistemology|方法定位]]
+> - **构念效度** 将抽象标准差单位的均值差异转译为个体配对胜出概率，直观反映两组得分分布的重叠程度；但该概率仅度量相对分布位置，不包含绝对达标水平或知识掌握总量信息。
+> - **研究者判断** 需根据正态性与方差齐性诊断在参数正态映射与非参数秩次估计之间作出选择，并审慎界定对照基线与胜出方向（高分优胜或低分优胜）。
+> - **有效性标准** 严格满足累积概率值域公理（不得出现负值或超过 $100\%$ 的数值）；总体正态与方差齐性成立时参数估计效率最高，分布偏态或存在极端值时以受试者工作特征曲线下面积（Area Under Curve, AUC）等价的非参数估计保持稳健。
+> - **不声称回答的问题** 无法脱离对照组基线与[[Scale of Measurement|测量量表]]敏感度断定干预的绝对教育价值，亦不能在缺乏严格实验控制时将关联概率推断为[[Causality|因果关系]]。
 
 > [!method-stack] 方法层级
-> - **研究设计** 独立双样本[[Randomised Controlled Trials|随机对照试验]]（RCT）、[[Quasi-Experimental Designs|准实验设计]]或横截面分组比较。
-> - **数据要求** 连续型正态分布[[Dependent Variable|因变量]]，或可进行非参数秩次转化的有序变量。
-> - **核心指标** 正态分布累积映射统计量 $\Phi(d/\sqrt{2})$、Mann-Whitney $U$ 秩次非参数估计量。
-> - **配套工具** Cohen's $d$ 计算、标准正态分布累积积分函数、[[Confidence Interval|置信区间]]自助抽样法（Bootstrap）。
+> - **上位方法** 归属于[[Effect Size|效应量]]统计指标体系与[[Effect Size Conversion|效应量转换]]框架。
+> - **前置步骤** 独立双样本分组核验、标准化均值差 $d$ 计算、正态性与方差齐性诊断以及比较基线方向设定。
+> - **变体与扩展** 针对非正态或序数数据提出基于 Mann-Whitney $U$ 检验统计量的非参数超越概率估计（等价于 ROC 曲线下面积），并可结合自助抽样（Bootstrap）估计[[Confidence Interval|置信区间]]。
+
+> [!dev-timeline] 方法演变
+> - **1992 — McGraw 与 Wong 确立普通语言效应量公理** 提出将连续分布标准化均值差转译为随机配对超越概率的参数映射模型，确立其值域严格受限于 $(0\%, 100\%)$ 的数学边界（[[Argument_Bergeron_2017_MJE|Bergeron & Rivard, 2017, p. 239]]）。
+> - **2009–2012 — 教育综合普及与附录计算失误曝光** [[John Hattie|约翰·哈蒂]]在《[[Visible Learning|可见的学习]]》中以通用语言效应量（CLE）向教育界普及研究结果，但 Topphol（2012）核查其二阶汇总附录时发现多个违背概率公理的负百分比与超过 $100\%$ 的错误数值（[[Argument_Bergeron_2017_MJE|Bergeron & Rivard, 2017, pp. 238–240]]）。
+> - **2013–2014 — 德译修订版联合哈蒂全面重校 CLE 数值** 沃尔夫冈·贝伊夫尔（Wolfgang Beywl）与克劳斯·齐勒（Klaus Zierer）在编译修订德文版《[[German Translation of Visible Learning|让学习可见]]》期间，与哈蒂协作重新核对并修正了全书全部 CLES 数值，纠正英文初版的传递与计算偏差（[[Argument_Beywl_Zierer_2014_TranslationAndRevision|Beywl & Zierer, 2014, p. 156]]）。
+> - **2017 — 统计公理审计与比较基线批判** 伯杰龙与里瓦尔（Jean-François Bergeron & Pierre-Luc Rivard）系统梳理 CLES 对照基准与基线相对性问题，指出缺乏全程统计参与将导致事后修补困境（[[Argument_Bergeron_2017_MJE|Bergeron & Rivard, 2017, pp. 238–240]]）。
 
 ---
 
-> [!formula-step] 公式步骤　正态累积映射公式
+> [!formula-set]- 公式链总览
+> ```mermaid
+> flowchart LR
+>   A["两组观测数据或 d 值"] --> B{"正态且方差齐性?"}
+>   B -->|"是"| C["正态累积映射 Φ(d/√2)"]
+>   B -->|"否"| D["非参数秩次配对 U/(n₁n₂)"]
+>   C --> E["输出超越概率 (0%, 100%)"]
+>   D --> E
+>   E --> F["对照 50% 基线与反转检验"]
+> ```
+
+> [!formula-step] 公式步骤一　正态累积映射公式
 > $$\text{CLES} = P(X_E > X_C) = \Phi\left(\frac{\mu_E - \mu_C}{\sqrt{\sigma_E^2 + \sigma_C^2}}\right) \xrightarrow{\sigma_E = \sigma_C} \text{CLES} = \Phi\left(\frac{d}{\sqrt{2}}\right)$$
 >
-> **这个公式在做什么** 将两组独立正态总体的标准化均值差 $d$ 转化为单次随机配对抽取中实验组个体胜出的累积概率。
+> **这个公式在做什么** 将两组独立正态总体的标准化均值差 $d$ 转化为单次随机配对抽取中实验组个体得分高于对照组个体的累积概率（[[Argument_Bergeron_2017_MJE|Bergeron & Rivard, 2017, p. 239]]）。
 >
-> **符号说明** $X_E, X_C$ 分别为实验组与对照组个体的随机[[Variable|变量]]；$\mu_E, \mu_C$ 为两组均值；$d$ 为标准化均值差；$\Phi(\cdot)$ 为标准正态累积分布函数。
+> **符号说明**
+> - $X_E, X_C$ 分别为实验组与对照组个体的随机得分[[Variable|变量]]。
+> - $\mu_E, \mu_C$ 与 $\sigma_E, \sigma_C$ 分别为两组总体均值与标准差。
+> - $d$ 为标准化均值差；$\Phi(\cdot)$ 为标准正态累积分布函数。
 >
-> **数学直觉** 设差值随机变量 $D = X_E - X_C$。由于两独立正态变量的线性组合仍服从正态分布，差值变量的均值为 $\mu_D = \mu_E - \mu_C$，方差为 $\sigma_D^2 = \sigma_E^2 + \sigma_C^2$。对 $D > 0$ 进行标准化：
-> $$Z = \frac{0 - (\mu_E - \mu_C)}{\sqrt{\sigma_E^2 + \sigma_C^2}} = -\frac{\mu_E - \mu_C}{\sqrt{\sigma_E^2 + \sigma_C^2}}$$
-> 依据对称性，$P(D > 0) = 1 - \Phi(-Z) = \Phi(Z)$。当方差齐性时，分母为 $\sqrt{2}\sigma$，直接化简为 $\Phi(d/\sqrt{2})$。
+> **数学直觉** 设差值随机变量 $D = X_E - X_C$。由于两独立正态变量的线性组合仍服从正态分布，差值均值为 $\mu_D = \mu_E - \mu_C$，方差为 $\sigma_D^2 = \sigma_E^2 + \sigma_C^2$。对 $D > 0$ 标准化得 $Z = -(\mu_E - \mu_C)/\sqrt{\sigma_E^2 + \sigma_C^2}$，由对称性即得 $P(D > 0) = \Phi((\mu_E - \mu_C)/\sqrt{\sigma_E^2 + \sigma_C^2})$；当方差齐性时分母化简为 $\sqrt{2}\sigma$，直接得到 $\Phi(d/\sqrt{2})$。
 >
-> **结果怎么读**
-> - $d = 0.00 \Longleftrightarrow \text{CLES} = \Phi(0) = 50.0\%$（完全无差异，胜出概率与抛硬币相等）；
-> - $d = 0.20 \Longleftrightarrow \text{CLES} \approx 55.6\%$（小效应，胜出几率略高于均等）；
-> - $d = 0.40 \Longleftrightarrow \text{CLES} \approx 61.1\%$（中等效应/教育经验基准）；
-> - $d = 0.80 \Longleftrightarrow \text{CLES} \approx 71.4\%$（大效应）；
-> - $d = 1.40 \Longleftrightarrow \text{CLES} \approx 83.9\%$；
-> - $d = 3.00 \Longleftrightarrow \text{CLES} \approx 98.3\%$。
+> > [!example]- 手算示例
+> > （示例）设干预组与对照组的标准化均值差为教育研究常见基准 $d = 0.40$，且满足正态性与方差齐性假定。先将 $d$ 除以 $\sqrt{2} \approx 1.4142$，得 $z = 0.40 / 1.4142 \approx 0.2828$；查标准正态累积分布函数表得 $\Phi(0.2828) \approx 0.6114$，即随机配对中干预组个体得分高于对照组个体的概率约为 $61.1\%$（比无差异基线 $50.0\%$ 高出 $11.1$ 个百分点）。
 >
-> **注意事项** 标准正态累积分布函数的值域为严格开区间 $(0, 1)$，因此 CLES 的理论概率绝不可能低于 0% 或超过 100%。
+> > [!formula-reading] 结果解读与注意事项
+> > | 类型 | 要点 | 说明 |
+> > |---|---|---|
+> > | 读法 | 均等基线定位 | $d = 0$ 对应 $\text{CLES} = 50.0\%$，表示两组无差异且胜出概率等同于随机抛硬币（[[Argument_Bergeron_2017_MJE\|Bergeron & Rivard, 2017, p. 239]]）。 |
+> > | 读法 | 随效应非线性变化 | 在 $d = 0$ 附近随 $d$ 增大斜率最陡，$d = 0.20$ 约 $55.6\%$、$d = 0.80$ 约 $71.4\%$，当 $d > 1.50$ 后增速趋缓。 |
+> > | 注意 | 公理值域边界 | 标准正态累积分布函数的值域为严格开区间 $(0, 1)$，任何低于 $0\%$ 或超过 $100\%$ 的报告值均属计算错误（[[Argument_Bergeron_2017_MJE\|Bergeron & Rivard, 2017, p. 239]]）。 |
+> > | 注意 | 方差不齐偏误 | 若两组方差明显不等，直接使用简化式 $\Phi(d/\sqrt{2})$ 会产生系统偏差，须代入各自标准差 $\sqrt{\sigma_E^2 + \sigma_C^2}$。 |
 
----
-
-### 非参数秩次估计规程
-
-在总体分布偏态或存在极端值时，参数模型会产生估计偏倚。此时采用非参数统计量（Mann-Whitney $U$）进行稳健估计：
-
-> [!formula-step] 公式步骤　非参数概率优势估计
+> [!formula-step] 公式步骤二　非参数概率优势估计
 > $$\text{CLES}_{\text{nonparametric}} = \frac{U_E}{n_E \cdot n_C} = \frac{\sum_{i=1}^{n_E} \sum_{j=1}^{n_C} I(X_{Ei} > X_{Cj}) + 0.5 \cdot I(X_{Ei} = X_{Cj})}{n_E \cdot n_C}$$
 >
-> **这个公式在做什么** 直接统计所有可能的实验组与对照组被试两两配对中，实验组成绩高于对照组的实际对数比例。
+> **这个公式在做什么** 在总体分布偏态或存在极端值时，绕开正态参数假设，直接统计实验组与对照组全部可能个体配对中实验组胜出（平局计 $0.5$ 次）的实际比例。
 >
-> **符号说明** $U_E$ 为 Mann-Whitney 检验统计量；$n_E, n_C$ 为两组[[Sample Size Determination|样本量]]；$I(\cdot)$ 为指示函数。
+> **符号说明**
+> - $U_E$ 为 Mann-Whitney 检验统计量；$n_E, n_C$ 为两组[[Sample Size Determination|样本量]]。
+> - $X_{Ei}, X_{Cj}$ 分别为实验组第 $i$ 个与对照组第 $j$ 个观测值。
+> - $I(\cdot)$ 为示性函数，括号内条件成立时取 $1$，否则取 $0$。
 >
-> **数学直觉** 该估计量与受试者工作特征曲线下面积（Area Under Curve, AUC）完全等价，不依赖总体正态性或方差齐性假定，具有极强的分布稳健性。
-
----
-
-> [!ref-table] Cohen's d 与普通语言[[Effect Size|效应量]]（CLES）标准对照表
-> | Cohen's $d$ | 0.00 | 0.20 | 0.40 | 0.60 | 0.80 | 1.00 | 1.20 | 1.40 | 2.00 | 3.00 |
-> |---|---|---|---|---|---|---|---|---|---|---|
-> | **普通语言效应量（CLES）** | 50.0% | 55.6% | 61.1% | 66.4% | 71.4% | 76.0% | 80.2% | 83.9% | 92.1% | 98.3% |
-> | **解释方差比（$R^2$）** | 0.0% | 1.0% | 3.8% | 8.3% | 13.8% | 20.0% | 26.5% | 32.9% | 50.0% | 69.2% |
+> **数学直觉** 该估计量在数学上等价于受试者工作特征曲线下面积（Area Under Curve, AUC），仅利用观测值的相对秩次排序而不依赖正态分布与方差齐性前提，面对厚尾分布、双峰分布或天花板效应时依然稳健。
 >
-> **图表解读** CLES 随 $d$ 呈非线性 S 型增长；在 $d=0$ 附近变化最为敏锐，当 $d > 1.5$ 之后增长显著放缓并渐近收敛于 100%。
+> > [!example]- 手算示例
+> > （示例）设实验组 2 名学生得分为 $\{80, 90\}$，对照组 2 名学生得分为 $\{70, 85\}$，共构成 $2 \times 2 = 4$ 组可能配对：$(80, 70)$ 胜、$(80, 85)$ 负、$(90, 70)$ 胜、$(90, 85)$ 胜。实验组胜出次数 $U_E = 3$，因此 $\text{CLES}_{\text{nonparametric}} = 3 / 4 = 75.0\%$。
+>
+> > [!formula-reading] 结果解读与注意事项
+> > | 类型 | 要点 | 说明 |
+> > |---|---|---|
+> > | 读法 | 配对胜率直观含义 | 数值直接代表所有经验配对中实验组领先比例（平局折半计入），取值范围为闭区间 $[0\%, 100\%]$。 |
+> > | 注意 | 平局处理与离散性 | 样本量极小且存在大量并列分数时估计呈阶梯状跳跃，应同步报告样本量与自助法置信区间。 |
 
----
+> [!software-impl] 软件实现
+> - **数据要求** 参数法需要各组标准化均值差 $d$（或均值、标准差与样本量）；非参数法需要两组原始个体观测向量。
+> - **核心包或命令** R 语言使用 `stats::pnorm()`、`stats::wilcox.test()` 与 `effectsize` 包；Python 使用 `scipy.stats.norm.cdf` 与 `scipy.stats.mannwhitneyu`。
+> - **实现流程** 先检验数据分布正态性与方差齐性；符合假定时用 $\Phi(d/\sqrt{2})$（方差不齐时采用异方差分母），偏态或有序数据直接调用 Mann-Whitney $U$ 除以 $n_E \cdot n_C$，并输出自助法置信区间。
+> - **报告标准** 明确报告对照方向（何组为比较基准）、参数或非参数估计方法、对应样本量与估计区间，并核查结果严格处于 $0\%$ 至 $100\%$ 之间（[[Argument_Bergeron_2017_MJE|Bergeron & Rivard, 2017, pp. 239–240]]）。
 
-> [!critique-method] 违背概率公理与缺乏专业统计咨询的灾难案例（[[Argument_Bergeron_2017_MJE|Bergeron & Rivard, 2017, pp. 238–240]]）
-> - **不可能概率的数学崩溃** 在《[[Visible Learning|可见的学习]]》一书中，[[John Hattie|约翰·哈蒂]]试图将[[Effect Size Conversion|效应量转换]]为 CLES 向一线教育工作者普及成果，但在其二阶汇总附录中，竟汇报了负百分比与超过 100% 的荒谬概率（Topphol, 2012）。这一初等算术错误的长期存在，暴露了研究团队在数理逻辑与基础质控上的系统性匮乏。
-> - **事后统计尸检困境** 加拿大统计学者伯杰龙与里瓦尔援引罗纳德·费希尔（Ronald Fisher, 1938）的经典论断指出：在研究方案设计和执行中缺乏专业统计学家的深度参与，实验结束后再寻求咨询往往只是请统计学家做一场事后尸检——至多只能证明该分析究竟死于何种低级数学失误。
-> - **比较基线的相对性失省** [[Effect Size|效应量]]符号与 CLES 优势方向取决于隐性对照基线的设定。若基线选择反转（如从“富裕比贫困”反转为“贫困比富裕”），CLES 将从优势概率骤降为严重劣势概率。忽视基线相对性，容易使统计量[[Alienation|异化]]为主观裁剪政策结论的工具。
+> [!formula] R 与 Python 计算骨架
+> ```R
+> # 参数法：从 Cohen's d 转换 CLES（方差齐性假定）
+> d_to_cles <- function(d) {
+>   pnorm(d / sqrt(2))
+> }
+>
+> # 非参数法：从原始样本数据直接计算经验 CLES
+> empirical_cles <- function(group_e, group_c) {
+>   u_stat <- wilcox.test(group_e, group_c)$statistic
+>   cles <- u_stat / (length(group_e) * length(group_c))
+>   return(as.numeric(cles))
+> }
+>
+> # 验证基准
+> d_to_cles(0.40) # 输出 0.6114 (61.14%)
+> ```
+>
+> ```python
+> import numpy as np
+> from scipy.stats import norm, mannwhitneyu
+>
+> def parametric_cles(d: float) -> float:
+>     return float(norm.cdf(d / np.sqrt(2)))
+>
+> def nonparametric_cles(group_e: np.ndarray, group_c: np.ndarray) -> float:
+>     u_stat, _ = mannwhitneyu(group_e, group_c, alternative="greater")
+>     return float(u_stat / (len(group_e) * len(group_c)))
+>
+> # 验证基准
+> print(f"CLES for d=0.40: {parametric_cles(0.40):.4f}") # 0.6114
+> ```
 
----
-
-> [!software-impl] 统计软件实现代码
-> - **R 语言环境（参数计算与非参数 AUC 计算）**
->   ```R
->   # 参数法：从 Cohen's d 转换 CLES
->   d_to_cles <- function(d) {
->     pnorm(d / sqrt(2))
->   }
->   
->   # 非参数法：从原始样本数据直接计算经验 CLES
->   empirical_cles <- function(group_e, group_c) {
->     u_stat <- wilcox.test(group_e, group_c)$statistic
->     cles <- u_stat / (length(group_e) * length(group_c))
->     return(as.numeric(cles))
->   }
->   
->   # 验证基准
->   d_to_cles(0.40) # 产出 0.6114 (61.14%)
->   ```
-> - **Python 环境（`scipy.stats`）**
->   ```python
->   import numpy as np
->   from scipy.stats import norm, mannwhitneyu
->   
->   def parametric_cles(d: float) -> float:
->       return float(norm.cdf(d / np.sqrt(2)))
->   
->   def nonparametric_cles(group_e: np.ndarray, group_c: np.ndarray) -> float:
->       u_stat, _ = mannwhitneyu(group_e, group_c, alternative='greater')
->       return float(u_stat / (len(group_e) * len(group_c)))
->   
->   # 验证基准
->   print(f"CLES for d=0.40: {parametric_cles(0.40):.4f}") # 0.6114
->   ```
+> [!method-stack] 变量与诊断
+> - **数据结构** 独立双样本实验数据、[[Quasi-Experimental Designs|准实验设计]]分组测量数据，或元分析汇总的标准化均值差向量。
+> - **变量** 组别指示自变量（处理组 vs 对照组）与连续型或有序[[Dependent Variable|因变量]]得分。
+> - **识别假设** 两组观测彼此独立且服从各自总体随机抽样；参数映射假定组内得分正态分布且通常假定方差齐性。
+> - **诊断与检验** 核查正态性（Q-Q 图、Shapiro-Wilk 检验）与方差齐性（Levene 检验），校验比较基准方向一致，并执行值域公理检查以防算术错误（[[Argument_Bergeron_2017_MJE|Bergeron & Rivard, 2017, pp. 239–240]]）。
 
 ---
 
 > [!method-fit] 适用判断
-> - **适合使用** 需要向非统计学专业公众、一线中小学教师或教育行政决策者直观传达干预效果相对优劣的情境。
-> - **谨慎使用** 原始数据分布呈现极端双峰或显著厚尾偏态的情境；此时应优先使用基于秩次的非参数估计量，谨慎使用参数正态转换。
-> - **不适合使用** 试图度量绝对知识掌握量或学业水平绝对达标率的研究设计；CLES 本质上仅度量两组随机配对的相对优势概率，不包含绝对分数信息。
+> - **适合使用** 需要向非统计学专业公众、一线中小学教师或教育行政决策者直观传达两组相对优势概率的场景（[[Argument_Bergeron_2017_MJE|Bergeron & Rivard, 2017, p. 239]]）。
+> - **谨慎使用** 原始数据呈现极端双峰或显著厚尾偏态，或两组样本方差悬殊时，应改用非参数秩次估计或异方差分母替代标准正态简化公式。
+> - **不适合使用** 试图度量绝对知识掌握量或学业达标率的研究问题，或对未控制混淆变量的非实验数据直接作出因果宣称。
 
-> [!method-limits] 方法局限
-> - **概率计算高度依附总体正态假定** 参数法严格依赖两组总体正态分布与方差相等的理论假定，一旦方差极不均齐，转换公式将产生系统性偏差。
-> - **极值区间的敏感度压缩** 当 $d > 2.0$ 时，CLES 迅速逼近 $98\%–99\%$，无法敏锐反映超高[[Effect Size|效应量]]之间的细微阶梯差异。
-> - **缺乏因果保证** 若主要研究本身缺乏严格的[[Random Assignment|随机分配]]或实验控制，计算出的 CLES 仅反映观测样本间的关联概率，不能外推为干预措施带来的必然因果增益。
+> [!ref-table]- 参照基准与阈值
+> | 情境 | 参照值 | 来源 |
+> |---|---|---|
+> | 无差异基线（$d = 0.00$；解释方差 $R^2 = 0.0\%$） | $\text{CLES} = 50.0\%$ | [[Argument_Bergeron_2017_MJE\|Bergeron and Rivard (2017, pp. 239–240)]] |
+> | 小效应参照（$d = 0.20$；解释方差 $R^2 = 1.0\%$） | $\text{CLES} = 55.6\%$ | [[Argument_Bergeron_2017_MJE\|Bergeron and Rivard (2017, pp. 239–240)]] |
+> | 教育经验关节点参照（$d = 0.40$；解释方差 $R^2 = 3.8\%$） | $\text{CLES} = 61.1\%$ | [[Argument_Bergeron_2017_MJE\|Bergeron and Rivard (2017, pp. 239–240)]] |
+> | 中等偏上效应参照（$d = 0.60$；解释方差 $R^2 = 8.3\%$） | $\text{CLES} = 66.4\%$ | [[Argument_Bergeron_2017_MJE\|Bergeron and Rivard (2017, pp. 239–240)]] |
+> | 大效应参照（$d = 0.80$；解释方差 $R^2 = 13.8\%$） | $\text{CLES} = 71.4\%$ | [[Argument_Bergeron_2017_MJE\|Bergeron and Rivard (2017, pp. 239–240)]] |
+> | 高效应阶梯参照（$d = 1.00 / 1.20 / 1.40$；$R^2 = 20.0\% / 26.5\% / 32.9\%$） | $\text{CLES} = 76.0\% / 80.2\% / 83.9\%$ | [[Argument_Bergeron_2017_MJE\|Bergeron and Rivard (2017, pp. 239–240)]] |
+> | 极高效应渐近参照（$d = 2.00 / 3.00$；$R^2 = 50.0\% / 69.2\%$） | $\text{CLES} = 92.1\% / 98.3\%$ | [[Argument_Bergeron_2017_MJE\|Bergeron and Rivard (2017, pp. 239–240)]] |
 
 ---
 
-> [!entry-map] 相关理论与方法
+> [!method-limits] 方法局限
+> - **测量与分布偏误** 参数映射严格依赖两组正态分布与方差齐性前提，显著偏态或方差不齐时将扭曲实际超越概率；且在缺乏严格[[Random Assignment|随机分配]]时无法保障[[Causality|因果推论]]成立。
+> - **可比边界** 数值大小与正负方向完全依附隐含比较基线，若对比基准组反转（例如将富裕对贫困反转为贫困对富裕），CLES 会由高胜出率骤变为低胜出率，跨研究比较必须核查参照组设定（[[Argument_Bergeron_2017_MJE|Bergeron & Rivard, 2017, p. 240]]）。
+> - **误用风险与极值压缩** 当 $d > 2.0$ 时 CLES 渐近逼近 $98\%–99\%$，对超高效应量之间的阶梯分化不敏感；同时缺乏全程统计质控与对照表核查时易出现违背概率公理的算术崩溃，例如《[[Visible Learning|可见的学习]]》英文初版汇总附录曾刊出负百分比与超过 $100\%$ 的无效概率（[[Argument_Bergeron_2017_MJE|Bergeron & Rivard, 2017, pp. 238–240]]）。
+> - **补救方式** 引入专业统计人员全程介入研究设计与核算以防范费希尔（Fisher, 1938）所警示的事后统计尸检困境，偏态数据时改用非参数 Mann-Whitney $U$ 估计量，并建立基准对照表强制复核值域（[[Argument_Bergeron_2017_MJE|Bergeron & Rivard, 2017, pp. 238–240]]）。例如德文版《[[German Translation of Visible Learning|让学习可见]]》编译修订团队在发现英文初版传抄与核算误差后，与[[John Hattie|哈蒂]]合作逐项重新校正了全书所有 CLE 数值（[[Argument_Beywl_Zierer_2014_TranslationAndRevision|Beywl & Zierer, 2014, p. 156]]）。
+
+> [!critique-method] 《可见的学习》CLE 初版计算失误与德文版联合修订记录
+> - **初版概率公理崩溃** 挪威方法学者托普霍尔（Topphol, 2012）审读《可见的学习》（2009）汇总附录时，查出多处负百分比及大于 $100\%$ 的不可能 CLE 概率，伯杰龙与里瓦尔据此指出此类初等算术失误暴露了研究流程缺乏统计专家把关（[[Argument_Bergeron_2017_MJE|Bergeron & Rivard, 2017, pp. 238–240]]）。
+> - **德文版联合重校** 2013 年出版的德译修订本《让学习可见》针对英文原著的统计传递瑕疵开展全面修订，译校团队与哈蒂本人共同核对并修正了全书全部 CLE 数值，同时重绘 138 幅气压计图形以减轻误读（[[Argument_Beywl_Zierer_2014_TranslationAndRevision|Beywl & Zierer, 2014, pp. 156–157]]）。
+
+---
+
+> [!entry-map] 相关条目
 >
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
 > | [[Effect Size]] | 上位方法 | 普通语言效应量属于效应量家族中面向概率解释的核心派生测度。 |
 > | [[Effect Size Conversion]] | 支撑方法 | 提供标准化均值差、相关系数与 CLES 之间跨尺度换算的完整数学模型。 |
-> | [[Meta-analysis]] | 应用场景 | 二阶证据合成中将技术化统计量翻译为实践者通用[[Discourse\|话语]]的关键工具。 |
+> | [[Meta-analysis]] | 应用场景 | 二阶证据合成中将技术化统计量翻译为实践者通用[[Discourse\|话语]]的常用工具。 |
 > | [[Standard Error]] | 诊断检验 | 评估 CLES 估计精度的基础抽样离散指标。 |
 
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Bergeron_2017_MJE|Bergeron and Rivard (2017)]] — 通过对 CLES 理论值域的公理推导，实证揭露《[[Visible Learning|可见的学习]]》底层概率算法计算崩溃与伪科学特征。
-> - [[Argument_Wecker_2016_ZfE|Wecker et al. (2016)]] — 在[[Meta-meta-analysis|二级元分析]]技术审计中将 CLES 计算失误列为统计失范典型案例。
+> - [[Argument_Bergeron_2017_MJE|Bergeron and Rivard (2017)]] — 依托概率公理与比较基线理论，剖析《可见的学习》英文初版 CLES 计算崩溃与统计质控缺失（pp. 238–240）。
+> - [[Argument_Beywl_Zierer_2014_TranslationAndRevision|Beywl and Zierer (2014)]] — 记述《让学习可见》德译修订团队与哈蒂协作重新校正英文原著全部 CLE 数值的过程（pp. 156–157）。

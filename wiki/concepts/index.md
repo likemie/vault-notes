@@ -1363,7 +1363,7 @@ Total entries: **2267**
 > - [[Within-Class Grouping]] — Visible Learning MetaX 因素班内分组的条目，归属课堂 › 班级构成；目前只收录 MetaX 元分析汇总数据，概念界定待补充。
 > - [[Work-Based Learning]] — 职业技术教育学与教育政策的核心构念，由欧洲联盟委员会、欧洲职业培训发展中心（Cedefop）及比较职业教育学者系统界定。工作本位学习指将正规教育课程与真实企业工作场所的实际操作深度结合的教学与技能习得模式，涵盖双元制学徒制、在岗轮训与企业实习等不同组织形态；构念强调工作场所所特有的默会知识传授、真实生产环境浸润与劳动力市场快速过渡功能，被欧盟确立为提升职业教育吸引力与缓解青年失业的核心支柱。
 > - [[Worked Examples]] — Visible Learning MetaX 因素样例学习的条目，归属教学策略 › 学习意图；目前只收录 MetaX 元分析汇总数据，概念界定待补充。
-> - [[Zone of Desired Effects]] — John Hattie 在《可见学习》中设定的 d>=0.40 期望效应区阈值，将所有影响因素的简单算术均值假托为一年自然学业成长基准，被批判为缺乏物理实体基准与比率尺度属性的伪科学假象及政策规训工具。
+> - [[Zone of Desired Effects]] — John Hattie 在《可见的学习》中设定的 d>=0.40 期望效应区阈值，将所有影响因素的简单算术均值假托为一年自然学业成长基准，被批判为缺乏物理实体基准与比率尺度属性的伪科学假象及政策规训工具。
 
 > [!index-list]- Learning Science Cognitive Science (97)
 > - [[Aptitude-treatment Interactions]] — Visible Learning MetaX 因素能力与教学交互作用的条目，归属学生学习策略 › 学生导向干预；目前只收录 MetaX 元分析汇总数据，概念界定待补充。

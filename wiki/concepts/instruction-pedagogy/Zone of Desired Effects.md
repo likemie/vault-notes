@@ -6,7 +6,7 @@ aliases:
   - Hinge Point
   - 铰接点
   - d=0.40 分水岭
-summary: "John Hattie 在《可见学习》中设定的 d>=0.40 期望效应区阈值，将所有影响因素的简单算术均值假托为一年自然学业成长基准，被批判为缺乏物理实体基准与比率尺度属性的伪科学假象及政策规训工具。"
+summary: "John Hattie 在《可见的学习》中设定的 d>=0.40 期望效应区阈值，将所有影响因素的简单算术均值假托为一年自然学业成长基准，被批判为缺乏物理实体基准与比率尺度属性的伪科学假象及政策规训工具。"
 type: concept
 domain: "instruction-pedagogy"
 related_count: 75
@@ -104,7 +104,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-10-16"
-updated: 2026-12-04
+updated: 2026-12-05
 ---
 
 > [!def] Zone of Desired Effects
@@ -126,9 +126,9 @@ updated: 2026-12-04
 > *This cut was the average effect from 800-plus meta-analyses... It is a threshold to create a story (about what is common, above and below this effect) but it is not presented as a fixed cut-score below which one should ignore and above which one should cherish.*
 
 > [!boundary]- 概念边界
-> - 不等于 效应量（Effect Size） — 效应量是反映[[Variable|变量]]间关联强度或干预净效应的标准差无量纲统计指标，而期望效应区是人为设定的价值截断标准。
-> - 不等于基准测评标准（Standard Benchmark） — 标准基准通常建立在被试群体实测常模或课程目标掌握度之上，而期望效应区建立在不同[[Meta-analysis|元分析]][[Heterogeneity|异质性]]极高的二阶均值之上。
-> - 不适用于微观复杂人际互动 — 不能直接解释课堂内师生情感连接、道德养成或[[Critical Thinking|批判性思维]]等难以被标准化统考分数捕捉的人文育人维度。
+> - **不等于效应量（Effect Size）** 效应量是反映[[Variable|变量]]间关联强度或干预净效应的标准差无量纲统计指标，而期望效应区是人为设定的价值截断标准。
+> - **不等于基准测评标准（Standard Benchmark）** 标准基准通常建立在被试群体实测常模或课程目标掌握度之上，而期望效应区建立在不同[[Meta-analysis|元分析]][[Heterogeneity|异质性]]极高的二阶均值之上。
+> - **不适用于微观复杂人际互动** 不能直接解释课堂内师生情感连接、道德养成或[[Critical Thinking|批判性思维]]等难以被标准化统考分数捕捉的人文育人维度。
 
 ---
 
@@ -165,7 +165,7 @@ updated: 2026-12-04
 > **测量学基础与比率尺度批判** 探讨 $d=0.40$ 是否具备如同物理仪器般的绝对度量基准，以及其统计推导过程是否符合严谨的测量理论。
 
 > [!claim] Johnson & Janzen
-> **缺乏物理实体基准与均值漂移** [[John Hattie|哈蒂]]设定的 $d=0.40$ 铰接点在表面上被描绘为区分优秀教学与平庸教学的客观物理分度值，实际上该数值毫无客观实体物理基准，仅仅是其 2009 年第一版书中 138 个影响因素[[Effect Size|效应量]]的未加权简单算术均值。效应量属于无量纲统计指标，不具备比率尺度（ratio scale）属性，将不同[[Experimental Research|实验设计]]、不同测试工具的效应量求均值在统计学上已属可疑；更为致命的是，随着MetaX 数据库不断追加新[[Variable|变量]]（扩充至 350 项影响因素），总体均值必然发生变动。将一个随时随变量增减而变动的算术均值定格为永恒的科学铰接点，是典型的[[Scientism|科学主义]]虚饰。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, p. 26)]]
+> **缺乏物理实体基准与均值漂移** [[John Hattie|哈蒂]]设定的 $d=0.40$ 铰接点在表面上被描绘为区分优秀教学与平庸教学的客观物理分度值，实际上该数值毫无客观实体物理基准，仅仅是其 2009 年第一版书中 138 个影响因素[[Effect Size|效应量]]的未加权简单算术均值。效应量属于无量纲统计指标，不具备比率尺度（ratio scale）属性，将不同[[Experimental Research|实验设计]]、不同测试工具的效应量求均值在统计学上已属可疑；更为致命的是，随着 MetaX 数据库不断追加新[[Variable|变量]]（扩充至 350 项影响因素），总体均值必然发生变动。将一个随时随变量增减而变动的算术均值定格为永恒的科学铰接点，是典型的[[Scientism|科学主义]]虚饰。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, p. 26)]]
 
 ---
 
@@ -310,7 +310,7 @@ updated: 2026-12-04
 > - [[Argument_Hattie_2015_Paideia|Hattie (2015b)]] — 结合澳大利亚 NAPLAN 小学与中学自然增幅差异，修正将 $d=0.40$ 视为绝对戒律的解读，将其重新定位为比较讨论的起点。
 > - [[Argument_Terhart_2011_JCS|Terhart (2011)]] — 汇总《可见的学习》六大领域均值为 $d=0.40$ 的分布结构，并剖析气压计四级区间的单维度局限（pp. 432–433）。
 > - [[Argument_Bergeron_2017_MJE|Bergeron and Rivard (2017)]] — 数理审计揭示微弱相关（$r=0.196, R^2=3.85\%$）虚增至 $d=0.40$ 机制，并以基准反转证实期望效应区缺乏客观绝对分界性（pp. 240–242）。
-> - [[Argument_Johnson_2023_CritEduc|Johnson and Janzen (2023)]] — 系统批判《可见学习》期望效应区与铰接点的统计学缺陷，揭示其作为[[Neo-Taylorism|新泰勒主义]]规训工具与财政紧缩借口的治理功能。
+> - [[Argument_Johnson_2023_CritEduc|Johnson and Janzen (2023)]] — 系统批判《[[Visible Learning|可见的学习]]》期望效应区与铰接点的统计学缺陷，揭示其作为[[Neo-Taylorism|新泰勒主义]]规训工具与财政紧缩借口的治理功能。
 > - [[Argument_Golovchin_2019_ESC|Golovchin (2019)]] — 运用变差系数数理检验证实 Hattie [[Effect Size|效应量]]总体（$V_\sigma = 56.87\%$）与各来源维度的极端不均匀性，实证解构了 $d = 0.40$ 期望效应区作为决策基准的科学有效性。
 > - [[Argument_Nielsen_2021_NordPsych|Nielsen and Klitmøller (2021a)]] — 引用[[John Hattie|哈蒂]]自白（[[Argument_Hattie_2010_NZJES|Hattie, 2010]]）与医学阿司匹林临床实证（[[Argument_Snook_2009_NZJES|Snook et al., 2009]]）批判 0.40 门槛的叙事修辞本质与证据扭曲后果。
 > - [[Argument_Nielsen_2021_IRTP|Nielsen and Klitmøller (2021b)]] — 结合[[Technical Rationality|技术理性]]与[[Legitimation Crisis|合法化危机]]剖析 $d = 0.40$ 通用截断标准跨 195 个类别推行的制度动因及师生原子化后果。

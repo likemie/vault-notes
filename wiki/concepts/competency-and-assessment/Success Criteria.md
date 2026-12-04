@@ -61,7 +61,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-16
-updated: 2026-12-04
+updated: 2026-12-05
 ---
 
 > [!def] Success Criteria
@@ -80,7 +80,7 @@ updated: 2026-12-04
 > [!boundary]- 概念边界
 > - 不等于 [[Learning Intentions|学习意图]]：学习意图界定“学什么（What is being learned）”；成功标准界定“何为学好的证据（What success looks like）”。
 > - 不等于 终结性[[Scoring Rubrics|评分量规]]（Summative Rubrics）：评分量规常用于期末定级与甄别；成功标准侧重于过程中的形成性自评、互评与教学微调。
-> - 不等于 表面格式规范：成功标准聚焦于逻辑严密性、证据相关性与解释深度，而非页面整洁或字数要求。
+> - 不等于表面格式规范：成功标准聚焦于逻辑严密性、证据相关性与解释深度，有别于页面整洁或字数要求。
 > - 不等于 广义项目评估或公共政策“成功标准”：在研究方法论试验或科研政策战略报告中，“成功标准”常泛指项目结项或政策达成的检验尺度；本条目聚焦课堂形成性评价情境下师生共享的学习质量与进阶证据阶梯。
 
 ---
@@ -123,7 +123,7 @@ updated: 2026-12-04
 > [!concept-proposition] 命题一｜阶梯式分层成功标准能够将长周期认知任务转化为可见的自我调节支架
 > **[[Scaffolding|认知支架]]与自我监控机制** 探讨阶段性成功标准如何降低认知负荷，支持学生在复杂学习中保持持续的方向感与自我校准。
 
-> [!claim] Clarke, Timperley, & Hattie (2003)
+> [!claim] Clarke, S., Timperley, H., & Hattie, J.
 > **拆解进阶阶梯以促进自我调节** 在面对复杂的长周期高阶认知任务时，单一的终期目标容易引发学生的认知超载与挫败感；通过设立清晰的阶段性成功标准（如从中期趋势描述到终期因果解释），学生能够直观感知自身在 [[Learning Progression|学业进阶]] 轨迹上的确切位置，从而依托标准开展精准的自我监控与策略修正。[[Argument_Hattie_2005_ACER|(Hattie, 2005, p. 17)]]
 
 ---
@@ -211,11 +211,13 @@ updated: 2026-12-04
 >
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
+> | [[Visible Learning]] | 概念 | 理论母体：成功标准与学习意图共同构成可见学习课堂透明度的核心构件。 |
 > | [[Learning Intentions]] | 概念 | 配对要素：学习意图界定学什么，成功标准界定达成目标的质性证据。 |
 > | [[Formative Assessment]] | 概念 | 实践体系：成功标准为形成性评价中的自评、互评与反馈提供操作化参照。 |
 > | [[Scoring Rubrics]] | 概念 | 工具对照：区别于终结性打分量规，成功标准侧重于学习过程中的自我监控与进阶指引。 |
 > | [[Peer Assessment]] | 概念 | 实施载体：向学生公开并解析成功标准，是展开高质量同伴互评的前提基础。 |
 > | [[Higher-Order Thinking Skills]] | 概念 | 评价导向：因果证据链导向的成功标准能有效牵引高阶整合思维并抑制机械记忆。 |
+> | [[Assessment Tools for Teaching and Learning]] | 测量工具 | 原型系统：Clarke, Timperley 与 Hattie 将阶梯式成功标准整合入新西兰 asTTle 诊断评价平台。 |
 > | [[Visible Classroom]] | 测量工具 | 编码应用：英国试点观察准则第 16 项明确编码教师说明并重访教学目标与成功标准的课堂频次。 |
 > | [[Visible Learning Branding and Global Influences]] | 事实 | 全球扩散：成功标准作为可见学习核心模块随跨国培训网络嵌入多国学校改进流程。 |
 > | [[John Hattie]] | 人物 | 倡导将成功标准作为实现“[[Visible Learning\|可见的学习]]”与以学生为中心循证改进的关键学者。 |

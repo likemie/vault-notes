@@ -93,7 +93,7 @@ sources:
 part_of:
 status: draft
 created: 2026-12-02
-updated: 2026-12-04
+updated: 2026-12-05
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Hofinghoff_Oliveira_2026_JRMA"
@@ -193,15 +193,15 @@ issuing_organization: ""
 
 > [!phase] 图 1 三阶段实施细节与问题对应
 >
-> - **第一阶段：质性框架分析（Qualitative Framework Analysis）**
+> - **质性框架分析（Qualitative Framework Analysis）**
 >
 >   对 3 套知识管理胜任力框架开展[[Content Analysis|内容分析]]，从中归纳出战略与管理（Strategic & Managerial）、技术与内容（Technical & Content-related）以及学习与文化促进（Learning & Cultural Facilitation）三大胜任力簇，进而完成调查[[Research Managers Knowledge Management Competences Survey|问卷]]的操作化编制。该阶段旨在回应第一个[[Research Question|研究问题]]（RQ1）。
 >
-> - **第二阶段：量化问卷调查（Quantitative Survey）**
+> - **量化问卷调查（Quantitative Survey）**
 >
 >   面向欧洲多国高等教育机构科研管理者开展标准化网络调查，回收 $N = 119$ 份有效样本，测查各项知识管理胜任力在实务中的重要度并检验研究假设（H01–H04）。该阶段同样围绕第一个研究问题（RQ1）提供经验依据。
 >
-> - **第三阶段：整合分析与 RM Comp 映射（Integration and RM Comp Mapping）**
+> - **整合分析与 RM Comp 映射（Integration and RM Comp Mapping）**
 >
 >   将定性归纳与定量调查结果加以整合综合，对照[[European Competence Framework for Research Managers|欧洲科研管理者胜任力框架]]（RM Comp）判别显性、隐性与缺失三类表征契合度及结构缺口，借此检验 H05 并回答第二个与第三个研究问题（RQ2 与 RQ3）。
 

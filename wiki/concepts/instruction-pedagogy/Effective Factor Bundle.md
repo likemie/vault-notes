@@ -8,7 +8,7 @@ aliases:
 summary: "沃尔夫冈·贝伊尔与克劳斯·齐勒在《可见的学习》德译修订版中提出、并由托马斯·克雷默斯系统运用于合作学习分析的教学概念，指具有内在结构关联的多个教学因素通过交互作用产生超越单项效应量机械累加的协同增效整体。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 37
+related_count: 38
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -55,6 +55,7 @@ related_persons:
   - "[[John Hattie]]"
 related_facts:
   - "[[Complex Instruction Programme]]"
+  - "[[German Translation of Visible Learning]]"
 related_arguments:
   - "[[Argument_Kremers_2014_CooperativeLearning]]"
   - "[[Argument_Reiss_Bernhard_2014_MathematicsEducation]]"
@@ -64,7 +65,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-28
-updated: 2026-12-04
+updated: 2026-12-05
 ---
 
 ---
@@ -187,6 +188,7 @@ updated: 2026-12-04
 > | [[Barometer of Achievement]] | 概念 | 批评靶点：脱离因素配合规律而孤立展示单因子数值的气压计视觉排行形式。 |
 > | [[Cooperative Learning]] | 概念 | 核心分析载体：克雷默斯将其内部十二项高排名机制界定为持久与情境双层强效因子束。 |
 > | [[Co-Teaching]] | 概念 | 经典示范案例：单因素效应偏弱，需与同伴辅导结合构成交互放大的强效因子束。 |
+> | [[Multi-Grade Classes]] | 概念 | 资源协同案例：单项学业效应接近于零，但通过节流人力与校舍成本支撑混龄学习方案（[[Argument_Beywl_Zierer_2014_TranslationAndRevision\|Beywl & Zierer, 2014, p. 154]]）。 |
 > | [[Peer-Supported Learning]] | 概念 | 关键增效伙伴：与协同教学及合作结构组合以激发对等互动放大效应。 |
 > | [[Teacher Clarity]] | 概念 | 核心持久因子：为合作学习因子束中的高互动交流确立语言组织与示范前提。 |
 > | [[Student-Teacher Relationship]] | 概念 | 因果前置条件：构成合作学习及其他高互动因子束得以安全运行的信任基础。 |
@@ -197,8 +199,10 @@ updated: 2026-12-04
 > | [[Concept Mapping]] | 概念 | 核心情境因子：支持学习者在个体预备阶段[[Externalization\|外化]]知识结构并对接小组讨论。 |
 > | [[Think-Aloud]] | 概念 | 核心情境因子：在合作[[Problem Solving\|问题解决]]阶段外显推理路径，强化同伴互检与元认知共享。 |
 > | [[Class Size]] | 概念 | 系统协同例证：单一变量排行低估其作用，须放在早期长期配置与师培协同中评估（[[Argument_Rolff_2014_SchoolStructure\|Rolff, 2014, pp. 72–74]]）。 |
+> | [[German Translation of Visible Learning]] | 事实 | 概念首次刊布载体：贝伊尔与齐勒在 2013 年德文版导言中提出并阐释强效因子束。 |
 > | [[David W. Johnson]] | 人物 | 结构契合源头：其团队提出的合作五大基本要素为判断因素是否内生于合作束提供依据。 |
 > | [[Hans-Günter Rolff]] | 人物 | 学校系统协同论证者：提出学校质量属“人与结构共同作用”的系统属性，批判孤立变量归因。 |
+> | [[John Hattie]] | 人物 | 原始清单建构者：其《可见的学习》单项效应量排名表构成因子束分析法的重读与纠偏对象。 |
 
 ---
 

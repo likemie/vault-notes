@@ -76,7 +76,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-09-18
-updated: 2026-12-04
+updated: 2026-12-05
 ---
 
 > [!claim] 数据库定位
@@ -890,7 +890,7 @@ updated: 2026-12-04
 > > - **方法后果** 早期人工录入的历史局限使数据库存在显著误差，全量审计更证实其存在深层数据链断裂，后续[[Meta-meta-analysis|二阶元分析]]研究应优先建立独立核查机制。
 >
 > > [!axis] 商业化运营与学术中立性
-> > 数据库由商业培训平台 [[Visible Learning Branding and Global Influences|Visible Learningplus]]（[[Corwin Press|Corwin]] 授权）共同维护，研究者对其在商业激励下的筛选偏向、更新透明度及独立复现性存有质疑。参见品牌化与全球影响条目。
+> > 数据库由商业培训平台 [[Visible Learning Branding and Global Influences|Visible Learningplus]]（[[Corwin Press|Corwin]] 授权）共同维护，研究者对其在商业激励下的筛选偏向、更新透明度及独立复现性存有质疑。参见 [[Visible Learning Branding and Global Influences|品牌化与全球影响]]条目。
 >
 > > [!axis] 均值稀释效应与缺乏淘汰机制批判
 > > 数据库收录文献从最初的 800 余项暴增至 2,100+ 项，考察的影响因素从 138 项膨胀至 350+ 项。批判学者指出，由于采用无权简单算术平均，向庞大分母中追加新 $d$ 值产生的边际影响极速递减；极具[[Paradigm|范式]]突破性的前沿研究在庞大分母中被严重稀释，且数据库完全缺乏对陈旧、低质或已被学界推翻文献的淘汰机制，只是新旧数据不加甄别的机械堆积，导致作为客观基准的[[Zone of Desired Effects|期望效应区分水岭]]（$d = 0.40$）随[[Variable|变量]]增加而任意漂移。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, p. 27)]]
