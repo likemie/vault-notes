@@ -42,8 +42,8 @@ updated: 2026-12-05
 
 > [!program-context] 项目背景
 > - **立项时间 / 周期** 于 2015 年后全球教育议程筹备期运作，2013 年发布核心框架建议，并于 2016 年初在联合国达成[[UN Sustainable Development Goals|可持续发展目标]]（Sustainable Development Goals, SDG）协议后正式结束运作。
-> - **发起方与主导机构** 由[[UNESCO|联合国教科文组织]]（UNESCO）下属[[UNESCO Institute for Statistics|统计研究所]]（UIS）与布鲁金斯学会普及教育中心联合设立与统筹。
-> - **核心问题导向** 针对[[World Declaration on Education for All|全民教育]]（Education for All, EFA）长期偏重入学率与完成率，以及[[PISA]]等国际大规模评估过度聚焦少数可测学科和排名的局限，推动国际社会重新思考学生应当学习什么以及如何评估学习成效。[[Argument_Forestier_2017_Compare|(Forestier & Adamson, 2017)]]
+> - **发起方与主导机构** 由[[UNESCO|联合国教科文组织]]（United Nations Educational, Scientific and Cultural Organization, UNESCO）下属[[UNESCO Institute for Statistics|统计研究所]]（UIS）与布鲁金斯学会普及教育中心联合设立与统筹。
+> - **核心问题导向** 针对[[World Declaration on Education for All|全民教育]]（Education for All, EFA）长期偏重入学率与完成率，以及国际学生评估项目（Programme for International Student Assessment, [[PISA]]）等国际大规模评估过度聚焦少数可测学科和排名的局限，推动国际社会重新思考学生应当学习什么以及如何评估学习成效。[[Argument_Forestier_2017_Compare|(Forestier & Adamson, 2017)]]
 
 ---
 
@@ -51,8 +51,8 @@ updated: 2026-12-05
 > LMTF 主张由教育目的驱动测量设计，反对让可测内容反过来主导教育目标，通过七大跨学段学习领域将评估视野从读写与算术拓展至艺术文化、身心健康及工作与生活所需技能。[[Argument_Forestier_2017_Compare|(Forestier & Adamson, 2017)]]
 
 > [!policy-design] 七大全球学习领域框架
-> - **跨学段层级结构** 框架以同心半圆结构覆盖三个连续教育阶段，由内向外依次为早期儿童阶段（Early childhood）、初等教育阶段（Primary）与后初等教育阶段（Post-primary）。
-> - **七大学习领域** 涵盖身体健康（Physical well-being）、社会与情感（Social & emotional）、文化与艺术（Culture & the arts）、读写与沟通（Literacy & communication）、学习方式与认知（Learning approaches & cognition）、算术与数学（Numeracy & mathematics）以及科学与技术（Science & technology）。
+> - **跨学段层级结构** 框架以同心半圆结构覆盖三个连续教育阶段，由内向外依次为早期儿童阶段、初等教育阶段与后初等教育阶段。
+> - **七大学习领域** 涵盖身体健康、社会与情感、文化与艺术、读写与沟通、学习方式与认知、算术与数学以及科学与技术。
 > - **本土化治理取向** 强调全球监测在支持教育机会拓展与缩小公平差距的同时，必须结合地方情境并由本土主导，区域或国际机构主要提供技术支持。[[Argument_Forestier_2017_Compare|(Forestier & Adamson, 2017)]]
 
 > [!citation-card] 教育目的驱动测量的全球共识

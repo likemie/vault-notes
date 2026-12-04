@@ -8237,8 +8237,6 @@
     "Esser, 2001": "Esser, 2001",
     "Essien et al. (2024)": "Essien et al., 2024",
     "Essien et al., 2024": "Essien et al., 2024",
-    "Esther Ho (2014)": "Esther Ho, 2014",
-    "Esther Ho, 2014": "Esther Ho, 2014",
     "Estrella et al. (2018)": "Estrella et al., 2018",
     "Estrella et al., 2018": "Estrella et al., 2018",
     "Etienne Woo (2023)": "Etienne Woo, 2023",
@@ -11260,6 +11258,7 @@
     "Han & Ye, 2017": "Han & Ye, 2017",
     "Han (2009)": "Han, 2009",
     "Han (2010)": "Han, 2010",
+    "Han (2016)": "Han, 2016",
     "Han (2017)": "Han, 2017",
     "Han et al. (2011)": "Han et al., 2011",
     "Han et al. (2014)": "Han et al., 2014",
@@ -11269,6 +11268,7 @@
     "Han et al., 2023": "Han et al., 2023",
     "Han, 2009": "Han, 2009",
     "Han, 2010": "Han, 2010",
+    "Han, 2016": "Han, 2016",
     "Han, 2017": "Han, 2017",
     "Handscomb & MacBeath (2003)": "Handscomb & MacBeath, 2003",
     "Handscomb & MacBeath (2014)": "Handscomb & MacBeath, 2014",
@@ -12157,8 +12157,10 @@
     "Ho & Sum (2013)": "Ho & Sum, 2013",
     "Ho & Sum, 2013": "Ho & Sum, 2013",
     "Ho (2007)": "Ho, 2007",
+    "Ho (2014)": "Ho, 2014",
     "Ho (2019)": "Ho, 2019",
     "Ho, 2007": "Ho, 2007",
+    "Ho, 2014": "Ho, 2014",
     "Ho, 2019": "Ho, 2019",
     "HoC (2016)": "HoC, 2016",
     "HoC, 2016": "HoC, 2016",
@@ -15725,6 +15727,8 @@
     "Laudan, 1990": "Laudan, 1990",
     "Lauder (2007)": "Lauder, 2007",
     "Lauder (2015)": "Lauder, 2015",
+    "Lauder et al. (2006)": "Lauder et al., 2006",
+    "Lauder et al., 2006": "Lauder et al., 2006",
     "Lauder, 2007": "Lauder, 2007",
     "Lauder, 2015": "Lauder, 2015",
     "Lauen & Gaddis (2013)": "Lauen & Gaddis, 2013",
@@ -15886,8 +15890,6 @@
     "Leandro, 2018": "Leandro, 2018",
     "Learned et al. (2020)": "Learned et al., 2020",
     "Learned et al., 2020": "Learned et al., 2020",
-    "Learning Metrics Taskforce (2013)": "Learning Metrics Taskforce, 2013",
-    "Learning Metrics Taskforce, 2013": "Learning Metrics Taskforce, 2013",
     "Leary et al. (2013)": "Leary et al., 2013",
     "Leary et al., 2013": "Leary et al., 2013",
     "Leaver (2021)": "Leaver, 2021",
@@ -17500,6 +17502,8 @@
     "Mark Zuckerberg, 2010": "Mark Zuckerberg, 2010",
     "Markalousová (2023)": "Markalousová, 2023",
     "Markalousová, 2023": "Markalousová, 2023",
+    "Markauskaite et al. (2010)": "Markauskaite et al., 2010",
+    "Markauskaite et al., 2010": "Markauskaite et al., 2010",
     "Marker et al. (2018)": "Marker et al., 2018",
     "Marker et al., 2018": "Marker et al., 2018",
     "Markham & Baym (2008)": "Markham & Baym, 2008",
@@ -20135,9 +20139,9 @@
     "OECD, 2008": "OECD, 2008",
     "OECD, 2009": "OECD, 2009",
     "OECD, 2010": "OECD, 2010",
-    "OECD, 2011": "OECD, 2011a",
-    "OECD, 2011a": "OECD, 2011b",
-    "OECD, 2011b": "OECD, 2011c",
+    "OECD, 2011": "OECD, 2011c",
+    "OECD, 2011a": "OECD, 2011a",
+    "OECD, 2011b": "OECD, 2011b",
     "OECD, 2011c": "OECD, 2011c",
     "OECD, 2013": "OECD, 2013b",
     "OECD, 2013a": "OECD, 2013a",
@@ -22724,8 +22728,6 @@
     "Robertson, 2014": "Robertson, 2014",
     "Robertson, 2023": "Robertson, 2023",
     "Robin (2006)": "Robin, 2006",
-    "Robin Alexander (2012)": "Robin Alexander, 2012",
-    "Robin Alexander, 2012": "Robin Alexander, 2012",
     "Robin Peddie (2003)": "Robin Peddie, 2003",
     "Robin Peddie, 2003": "Robin Peddie, 2003",
     "Robin, 2006": "Robin, 2006",
@@ -23442,6 +23444,8 @@
     "Sahin, 2010a": "Sahin, 2010a",
     "Sahin, 2010b": "Sahin, 2010b",
     "Sahin, 2013": "Sahin, 2013",
+    "Sahlberg & Hargreaves (2015)": "Sahlberg & Hargreaves, 2015",
+    "Sahlberg & Hargreaves, 2015": "Sahlberg & Hargreaves, 2015",
     "Sahlberg (2012)": "Sahlberg, 2012",
     "Sahlberg (2015)": "Sahlberg, 2015",
     "Sahlberg (2023)": "Sahlberg, 2023",
@@ -25716,6 +25720,7 @@
     "Steiner-Khamsi (2003)": "Steiner-Khamsi, 2003",
     "Steiner-Khamsi (2004)": "Steiner-Khamsi, 2004",
     "Steiner-Khamsi (2006)": "Steiner-Khamsi, 2006",
+    "Steiner-Khamsi (2010)": "Steiner-Khamsi, 2010",
     "Steiner-Khamsi (2012)": "Steiner-Khamsi, 2012",
     "Steiner-Khamsi (2013)": "Steiner-Khamsi, 2013",
     "Steiner-Khamsi (2014)": "Steiner-Khamsi, 2014",
@@ -25735,6 +25740,7 @@
     "Steiner-Khamsi, 2003": "Steiner-Khamsi, 2003",
     "Steiner-Khamsi, 2004": "Steiner-Khamsi, 2004",
     "Steiner-Khamsi, 2006": "Steiner-Khamsi, 2006",
+    "Steiner-Khamsi, 2010": "Steiner-Khamsi, 2010",
     "Steiner-Khamsi, 2012": "Steiner-Khamsi, 2012",
     "Steiner-Khamsi, 2013": "Steiner-Khamsi, 2013",
     "Steiner-Khamsi, 2014": "Steiner-Khamsi, 2014",
@@ -25892,8 +25898,6 @@
     "Stewart (2012)": "Stewart, 2012",
     "Stewart (2017)": "Stewart, 2017",
     "Stewart (2022)": "Stewart, 2022",
-    "Stewart Fraser (1964)": "Stewart Fraser, 1964",
-    "Stewart Fraser, 1964": "Stewart Fraser, 1964",
     "Stewart et al. (2019)": "Stewart et al., 2019",
     "Stewart et al., 2019": "Stewart et al., 2019",
     "Stewart, 1990": "Stewart, 1990",
@@ -35184,6 +35188,7 @@
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch10.md",
         "wiki/arguments/journal-articles/Comparative Education/Argument_Deng_2016_CE.md",
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md",
         "wiki/concepts/comparative-education/Comparative Pedagogy.md",
         "wiki/concepts/comparative-education/Policy Learning.md"
       ],
@@ -35277,7 +35282,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
       ],
-      "title": ""
+      "title": "Moral Panic, Miracle Cures and Educational Policy: What Can We Really Learn from International Comparison?"
     },
     "Alexander, 2013": {
       "aliases": [
@@ -37557,7 +37562,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
       ],
-      "title": ""
+      "title": "The Lending Power of PISA: League Tables and Best Practice in International Education"
     },
     "Anders Ericsson et al., 1993": {
       "aliases": [
@@ -37789,7 +37794,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
       ],
-      "title": ""
+      "title": "The Sunset of the LMTF: Next Steps in Tracking Learning for the SDGs (Part 2)"
     },
     "Anderson et al., 2019": {
       "aliases": [
@@ -41389,7 +41394,7 @@
         "Auld & Morris, 2014",
         "Auld & Morris (2014)"
       ],
-      "doi": "",
+      "doi": "10.1080/03050068.2013.826497",
       "identity_keys": [
         "Auld & Morris, 2014"
       ],
@@ -41397,7 +41402,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
       ],
-      "title": ""
+      "title": "Comparative Education, the 'New Paradigm' and Policy Borrowing: Constructing Knowledge for Education Reform"
     },
     "Auld & Morris, 2016": {
       "aliases": [
@@ -46022,7 +46027,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
       ],
-      "title": ""
+      "title": "The Power and Politics of International Comparisons"
     },
     "Barrett & Prendergast, 2025": {
       "aliases": [
@@ -46052,7 +46057,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
       ],
-      "title": ""
+      "title": "Learning, Pedagogy and the Post-2015 Education and Development Agenda"
     },
     "Barrie et al., 2009": {
       "aliases": [
@@ -57266,7 +57271,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
       ],
-      "title": ""
+      "title": "Measurement Issues in Research on Shadow Education: Challenges and Pitfalls Encountered in TIMSS and PISA"
     },
     "Bray & Manzon, 2007": {
       "aliases": [
@@ -57354,7 +57359,7 @@
         "Breakspear, 2012",
         "Breakspear (2012)"
       ],
-      "doi": "",
+      "doi": "10.1787/5k9fdfqffr28-en",
       "identity_keys": [
         "Breakspear, 2012"
       ],
@@ -57362,7 +57367,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
       ],
-      "title": ""
+      "title": "The Policy Impact of PISA: An Exploration of the Normative Effects of International Benchmarking in School System Performance"
     },
     "Breakwell, 2000": {
       "aliases": [
@@ -60591,7 +60596,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
       ],
-      "title": ""
+      "title": "PISA – Leaning Tower or Architectural Marvel?"
     },
     "Burgess et al., 2018": {
       "aliases": [
@@ -65509,7 +65514,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
       ],
-      "title": ""
+      "title": "Seeing Education with One's Own Eyes and through PISA Lenses: Considerations of the Reception of PISA in European Countries"
     },
     "Carvalho et al., 2017": {
       "aliases": [
@@ -76134,7 +76139,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
       ],
-      "title": ""
+      "title": "Global League Tables, Big Data and the International Transfer of Educational Research Modalities"
     },
     "Crotty, 1998": {
       "aliases": [
@@ -77579,7 +77584,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
       ],
-      "title": ""
+      "title": "Keynote Address: Conjunctions of Power and Comparative Education"
     },
     "Dale, 2018": {
       "aliases": [
@@ -91570,21 +91575,6 @@
       ],
       "title": ""
     },
-    "Esther Ho, 2014": {
-      "aliases": [
-        "Esther Ho, 2014",
-        "Esther Ho (2014)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Esther Ho, 2014"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
-      ],
-      "title": ""
-    },
     "Estrella et al., 2018": {
       "aliases": [
         "Estrella et al., 2018",
@@ -98350,7 +98340,7 @@
         "wiki/facts/france/Revue encyclopédique.md",
         "wiki/persons/france/Marc-Antoine Jullien.md"
       ],
-      "title": ""
+      "title": "Jullien's Plan for Comparative Education, 1816–17"
     },
     "Fraser, 1997": {
       "aliases": [
@@ -102346,7 +102336,7 @@
         "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md",
         "wiki/facts/france/Esquisse d'un ouvrage sur l'éducation comparée.md"
       ],
-      "title": ""
+      "title": "Marc-Antoine Jullien ('Jullien De Paris') (1775–1848)"
     },
     "Gautschi, 2013": {
       "aliases": [
@@ -107511,7 +107501,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
       ],
-      "title": ""
+      "title": "Leaning Too Far? PISA, Policy and Australia's 'Top Five' Ambitions"
     },
     "Gorur, 2015": {
       "aliases": [
@@ -110134,7 +110124,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
       ],
-      "title": ""
+      "title": "The Education Gospel: The Economic Power of Schooling"
     },
     "Grubbs', 1950": {
       "aliases": [
@@ -113832,6 +113822,21 @@
       "seen_in": [],
       "title": "Does play make a difference? Effects of play intervention on at-risk preschoolers' vocabulary learning"
     },
+    "Han, 2016": {
+      "aliases": [
+        "Han, 2016",
+        "Han (2016)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Han, 2016"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
+      ],
+      "title": "External Policy Referencing in Education"
+    },
     "Han, 2017": {
       "aliases": [
         "Han, 2017",
@@ -114422,7 +114427,7 @@
         "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md",
         "wiki/arguments/journal-articles/Journal of Educational Change/Argument_Zhao_2020_JEC.md"
       ],
-      "title": ""
+      "title": "The High Cost of Low Educational Performance: The Long-Run Impact of Improving PISA Outcomes"
     },
     "Hanushek & Wößmann, 2006": {
       "aliases": [
@@ -120496,7 +120501,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
       ],
-      "title": ""
+      "title": "Conclusions and Implications"
     },
     "Ho, 2007": {
       "aliases": [
@@ -120510,6 +120515,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Cooperative learning: exploring its effectiveness in the physics classroom"
+    },
+    "Ho, 2014": {
+      "aliases": [
+        "Ho, 2014",
+        "Ho (2014)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Ho, 2014"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
+      ],
+      "title": "Quality and Equity Trends in Hong Kong Basic Education"
     },
     "Ho, 2019": {
       "aliases": [
@@ -125257,7 +125277,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
       ],
-      "title": ""
+      "title": "PIRLS 2011"
     },
     "IIEP Dakar, 2025": {
       "aliases": [
@@ -128803,7 +128823,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
       ],
-      "title": ""
+      "title": "Catching up: Learning from the Best School Systems in East Asia"
     },
     "Jensen, 1997": {
       "aliases": [
@@ -129016,7 +129036,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
       ],
-      "title": ""
+      "title": "England's 'Plummeting' PISA Test Scores between 2000 and 2009: Is the Performance of Our Secondary School Pupils Really in Relative Decline?"
     },
     "Jerrim, 2015": {
       "aliases": [
@@ -133031,7 +133051,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
       ],
-      "title": ""
+      "title": "A Maturing Global Testing Regime Meets the World Economy: Test Scores and Economic Growth, 1960–2012"
     },
     "Kamin, 1991": {
       "aliases": [
@@ -144464,7 +144484,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
       ],
-      "title": ""
+      "title": "Toward Universal Learning: Recommendations from the Learning Metrics Task Force"
     },
     "LNAT Consortium, 2004": {
       "aliases": [
@@ -146355,6 +146375,21 @@
       ],
       "title": ""
     },
+    "Lauder et al., 2006": {
+      "aliases": [
+        "Lauder et al., 2006",
+        "Lauder et al. (2006)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Lauder et al., 2006"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
+      ],
+      "title": "Education, Globalisation and Social Change"
+    },
     "Lauder, 2007": {
       "aliases": [
         "Lauder, 2007",
@@ -146383,7 +146418,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
       ],
-      "title": ""
+      "title": "Human Capital Theory, the Power of Transnational Companies and a Political Response in Relation to Education and Economic Development"
     },
     "Lauen & Gaddis, 2013": {
       "aliases": [
@@ -147558,21 +147593,6 @@
         "wiki/concepts/educational-policy-reform/Examination-Oriented Education.md",
         "wiki/concepts/educational-policy-reform/High-Stakes Testing.md",
         "wiki/concepts/sociology-of-education/Computerization of Education.md"
-      ],
-      "title": ""
-    },
-    "Learning Metrics Taskforce, 2013": {
-      "aliases": [
-        "Learning Metrics Taskforce, 2013",
-        "Learning Metrics Taskforce (2013)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Learning Metrics Taskforce, 2013"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
       ],
       "title": ""
     },
@@ -149336,7 +149356,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
       ],
-      "title": ""
+      "title": "What Can and Should We Learn from International Studies of Mathematics Achievement?"
     },
     "Leung, 2015": {
       "aliases": [
@@ -153064,7 +153084,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
       ],
-      "title": ""
+      "title": "International Large-Scale Assessments: Thermometers, Whips or Useful Policy Tools?"
     },
     "Lockton et al., 2022": {
       "aliases": [
@@ -159172,6 +159192,21 @@
       "seen_in": [],
       "title": "How Does Peer Socioeconomic Status Affect Academic Achievement? A Meta-Analysis"
     },
+    "Markauskaite et al., 2010": {
+      "aliases": [
+        "Markauskaite et al., 2010",
+        "Markauskaite et al. (2010)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Markauskaite et al., 2010"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
+      ],
+      "title": "Methodological Choice and Design: Scholarship, Policy and Practice in Social and Educational Research"
+    },
     "Marker et al., 2018": {
       "aliases": [
         "Marker et al., 2018",
@@ -159494,7 +159529,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
       ],
-      "title": ""
+      "title": "Curriculum: Alternative Approaches, Ongoing Issues"
     },
     "Marsh et al., 2021": {
       "aliases": [
@@ -161671,7 +161706,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
       ],
-      "title": ""
+      "title": "The Ecological Fallacy in Comparative and International Education Research: Discovering More from TIMSS through Multilevel Modeling"
     },
     "May, 2016": {
       "aliases": [
@@ -165565,7 +165600,7 @@
         "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md",
         "wiki/arguments/journal-articles/Global Social Policy/Argument_Niemann_Martens_2018_GSP.md"
       ],
-      "title": ""
+      "title": "PISA and the Globalization of Education Governance: Some Puzzles and Problems"
     },
     "Meyer & Hannan, 1979": {
       "aliases": [
@@ -165683,7 +165718,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
       ],
-      "title": ""
+      "title": "Gauging the Role of Non-Educational Effects in Large-Scale Assessments: Socio-Economic, Culture and PISA Outcomes"
     },
     "Meyer & Walter-Laager, 2012": {
       "aliases": [
@@ -169551,7 +169586,7 @@
         "wiki/concepts/curriculum/Curriculum Ideologies.md",
         "wiki/persons/uk/Paul Morris.md"
       ],
-      "title": ""
+      "title": "Curriculum, Schooling and Society in Hong Kong"
     },
     "Morris & DeShon, 2002": {
       "aliases": [
@@ -169702,7 +169737,7 @@
         "wiki/arguments/journal-articles/Journal of Educational Change/Argument_Barrenechea_2023_JEC.md",
         "wiki/facts/global/McKinsey Education Reports.md"
       ],
-      "title": ""
+      "title": "Comparative Education, PISA, Politics and Educational Reform: A Cautionary Note"
     },
     "Morris, 2019": {
       "aliases": [
@@ -170467,7 +170502,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
       ],
-      "title": ""
+      "title": "Epilogue"
     },
     "Moss, 2013": {
       "aliases": [
@@ -170680,7 +170715,7 @@
         "wiki/concepts/educational-policy-reform/Deliverology.md",
         "wiki/facts/global/McKinsey Education Reports.md"
       ],
-      "title": ""
+      "title": "How the World's Most Improved School Systems Keep Getting Better"
     },
     "Mourshed et al., 2011": {
       "aliases": [
@@ -178406,28 +178441,12 @@
         "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md",
         "wiki/arguments/journal-articles/Humanities and Social Sciences Communications/Argument_Li_2025_HSSC.md"
       ],
-      "title": ""
+      "title": "PISA 2009 Results: Learning Trends: Changes to Student Performance since 2000"
     },
     "OECD, 2011a": {
       "aliases": [
         "OECD, 2011a",
         "OECD (2011a)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "OECD, 2011"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md",
-        "wiki/arguments/journal-articles/Leadership and Policy in Schools/Argument_Brown_Greany_2018_LPS.md"
-      ],
-      "title": ""
-    },
-    "OECD, 2011b": {
-      "aliases": [
-        "OECD, 2011b",
-        "OECD (2011b)"
       ],
       "doi": "",
       "identity_keys": [
@@ -178439,10 +178458,10 @@
       ],
       "title": ""
     },
-    "OECD, 2011c": {
+    "OECD, 2011b": {
       "aliases": [
-        "OECD, 2011c",
-        "OECD (2011c)"
+        "OECD, 2011b",
+        "OECD (2011b)"
       ],
       "doi": "",
       "identity_keys": [
@@ -178454,6 +178473,22 @@
         "wiki/facts/global/Starting Strong.md"
       ],
       "title": ""
+    },
+    "OECD, 2011c": {
+      "aliases": [
+        "OECD, 2011c",
+        "OECD (2011c)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "OECD, 2011"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md",
+        "wiki/arguments/journal-articles/Leadership and Policy in Schools/Argument_Brown_Greany_2018_LPS.md"
+      ],
+      "title": "Lessons from PISA for the United States, Strong Performers and Successful Reformers in Education"
     },
     "OECD, 2013a": {
       "aliases": [
@@ -178949,7 +178984,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
       ],
-      "title": ""
+      "title": "Could Do Better: Using International Comparisons to Refine the National Curriculum in England"
     },
     "Oberle, 2004": {
       "aliases": [
@@ -184346,7 +184381,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
       ],
-      "title": ""
+      "title": "The Learning Curve Report"
     },
     "Peck & Theodore, 2010": {
       "aliases": [
@@ -185300,7 +185335,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
       ],
-      "title": ""
+      "title": "Understanding Educational Transfer: Theoretical Perspectives and Conceptual Frameworks"
     },
     "Perry, 1970": {
       "aliases": [
@@ -190259,7 +190294,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
       ],
-      "title": ""
+      "title": "Philosophy of Educational Research"
     },
     "Pritchard, 2009": {
       "aliases": [
@@ -192633,7 +192668,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
       ],
-      "title": ""
+      "title": "Student Achievement and National Economic Growth"
     },
     "Ramirez, 1997": {
       "aliases": [
@@ -192919,7 +192954,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
       ],
-      "title": ""
+      "title": "Reimagining Attracting and 'Borrowing' in Education – Introducing a Political Production Model"
     },
     "Rashotte, 2001": {
       "aliases": [
@@ -197593,21 +197628,6 @@
       ],
       "title": ""
     },
-    "Robin Alexander, 2012": {
-      "aliases": [
-        "Robin Alexander, 2012",
-        "Robin Alexander (2012)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Robin Alexander, 2012"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
-      ],
-      "title": ""
-    },
     "Robin Peddie, 2003": {
       "aliases": [
         "Robin Peddie, 2003",
@@ -201564,7 +201584,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
       ],
-      "title": ""
+      "title": "The OECD and the Local: PISA-Based Test for Schools in the USA"
     },
     "Rutstein & Johnson, 2004": {
       "aliases": [
@@ -202928,6 +202948,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "The effect of using metacognitive strategies for solving geometry problems on students' achievement and attitude"
+    },
+    "Sahlberg & Hargreaves, 2015": {
+      "aliases": [
+        "Sahlberg & Hargreaves, 2015",
+        "Sahlberg & Hargreaves (2015)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Sahlberg & Hargreaves, 2015"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
+      ],
+      "title": ""
     },
     "Sahlberg, 2012": {
       "aliases": [
@@ -206421,7 +206456,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
       ],
-      "title": ""
+      "title": "Can Competencies Assessed by PISA Be Considered the Fundamental School Knowledge 15-Year-Olds Should Possess?"
     },
     "Schleicher, 2011": {
       "aliases": [
@@ -209566,7 +209601,7 @@
         "wiki/concepts/educational-policy-reform/Smart Buys.md",
         "wiki/concepts/sociology-of-education/Epistemic Inequality.md"
       ],
-      "title": ""
+      "title": "The OECD and the Expansion of PISA: New Global Modes of Governance in Education"
     },
     "Sellar & Lingard, 2018": {
       "aliases": [
@@ -219594,6 +219629,21 @@
       ],
       "title": "The development turn in comparative education"
     },
+    "Steiner-Khamsi, 2010": {
+      "aliases": [
+        "Steiner-Khamsi, 2010",
+        "Steiner-Khamsi (2010)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Steiner-Khamsi, 2010"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
+      ],
+      "title": "The Politics and Economics of Comparison"
+    },
     "Steiner-Khamsi, 2012": {
       "aliases": [
         "Steiner-Khamsi, 2012",
@@ -220753,21 +220803,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/methods/quantitative/Internet-based Survey.md"
-      ],
-      "title": ""
-    },
-    "Stewart Fraser, 1964": {
-      "aliases": [
-        "Stewart Fraser, 1964",
-        "Stewart Fraser (1964)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Stewart Fraser, 1964"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
       ],
       "title": ""
     },
@@ -227420,7 +227455,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
       ],
-      "title": ""
+      "title": "Becoming-Topologies of Education: Deformations, Networks and the Database Effect"
     },
     "Thompson & Higgins, 2002": {
       "aliases": [
@@ -228196,7 +228231,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
       ],
-      "title": ""
+      "title": "What Works, for Whom, and in What Circumstances? Towards a Critical Realist Understanding of Learning in International and Comparative Education"
     },
     "Tillman, 2002": {
       "aliases": [
@@ -229692,7 +229727,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
       ],
-      "title": ""
+      "title": "Large-Scale Assessments: Challenges in Reporting and Potentials for Secondary Analysis"
     },
     "Torrance, 1972": {
       "aliases": [
@@ -230765,7 +230800,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
       ],
-      "title": ""
+      "title": "The Medicalization of Current Educational Research and Its Effects on Education Policy and School Reforms"
     },
     "Troltsch, 2005": {
       "aliases": [
@@ -243397,7 +243432,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
       ],
-      "title": ""
+      "title": "Can International Large-Scale Assessments Inform a Global Learning Goal? Insights from the Learning Metrics Task Force"
     },
     "Winthrop et al., 2015": {
       "aliases": [
@@ -243413,7 +243448,7 @@
         "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md",
         "wiki/facts/global/Learning Metrics Task Force.md"
       ],
-      "title": ""
+      "title": "A Review of Policy Debates around Learning in the Post-2015 Education and Development Agenda"
     },
     "Wirsich et al., 2016": {
       "aliases": [
@@ -247647,7 +247682,7 @@
         "You & Morris, 2015",
         "You & Morris (2015)"
       ],
-      "doi": "",
+      "doi": "10.1080/03057925.2015.1080115",
       "identity_keys": [
         "You & Morris, 2015"
       ],
@@ -247655,7 +247690,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
       ],
-      "title": ""
+      "title": "Imagining School Autonomy in High-Performing Education Systems: East Asia as a Source of Policy Referencing in England"
     },
     "You & Morris, 2016": {
       "aliases": [
@@ -249320,7 +249355,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
       ],
-      "title": ""
+      "title": "PISA in Shanghai: Context, Findings and Policy Implications"
     },
     "Zhang, 2015": {
       "aliases": [
