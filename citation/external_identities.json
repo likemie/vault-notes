@@ -11476,7 +11476,6 @@
         "wiki/concepts/educational-policy-reform/What Works Movement.md",
         "wiki/concepts/instruction-pedagogy/Inclusive Education.md",
         "wiki/concepts/research-methodology/Critique of Meta-analysis.md",
-        "wiki/concepts/research-methodology/Interaction Effect.md",
         "wiki/methods/quantitative/Moderator Analysis.md",
         "wiki/methods/quantitative/Randomised Controlled Trials.md",
         "wiki/persons/us/David Berliner.md"
@@ -27444,6 +27443,14 @@
       ],
       "title": ""
     },
+    "D. C., 2002": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/research-methodology/Decade-by-Findings Interaction.md"
+      ],
+      "title": ""
+    },
     "D. E., 1959": {
       "doi": "",
       "isbn": "",
@@ -28368,8 +28375,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/concepts/research-methodology/Critique of Meta-analysis.md",
-        "wiki/concepts/research-methodology/Critique of Randomized Controlled Trials.md"
+        "wiki/concepts/research-methodology/Critique of Meta-analysis.md"
       ],
       "title": ""
     },
@@ -54709,6 +54715,14 @@
       ],
       "title": ""
     },
+    "House et al., 1978": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/research-methodology/Replication in Education Research.md"
+      ],
+      "title": ""
+    },
     "House of Lords, 2000": {
       "doi": "",
       "isbn": "",
@@ -60832,7 +60846,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md",
+        "wiki/theories/political-economy-geopolitics/Human Capital Theory.md"
       ],
       "title": "A Maturing Global Testing Regime Meets the World Economy: Test Scores and Economic Growth, 1960–2012"
     },
@@ -68919,7 +68934,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md",
+        "wiki/theories/political-economy-geopolitics/Human Capital Theory.md"
       ],
       "title": "Human Capital Theory, the Power of Transnational Companies and a Political Response in Relation to Education and Economic Development"
     },
@@ -96603,7 +96619,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md",
+        "wiki/theories/political-economy-geopolitics/Human Capital Theory.md"
       ],
       "title": "Student Achievement and National Economic Growth"
     },
@@ -106649,7 +106666,8 @@
         "wiki/arguments/journal-articles/Global Social Policy/Argument_Niemann_Martens_2018_GSP.md",
         "wiki/concepts/comparative-education/High-Performing Education Systems.md",
         "wiki/concepts/political-economy-geopolitics/Media Logic.md",
-        "wiki/facts/global/Teaching and Learning International Survey.md"
+        "wiki/facts/global/Teaching and Learning International Survey.md",
+        "wiki/theories/political-economy-geopolitics/Human Capital Theory.md"
       ],
       "title": "Looking East: Shanghai, PISA 2009 and the Reconstitution of Reference Societies in the Global Education Policy Field"
     },

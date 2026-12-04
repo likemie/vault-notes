@@ -74,7 +74,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-24
-updated: 2026-12-04
+updated: 2026-12-05
 ---
 
 > [!def] Teacher as Activator
@@ -104,7 +104,7 @@ updated: 2026-12-04
 > | **认知假设** | 学习是建构过程，需要显性指导与外部示范引导 | 学习是自然展开过程，学生通过自主探究建构意义 |
 > | **代表策略** | 相互教学（0.74）、反馈（0.73）、直接教学（0.59） | 纯模拟（0.33）、[[Inquiry-Based Learning\|探究学习]]（0.31）、问题导向学习（0.15） |
 > | **综合效应** | 策略平均效应量高达 $d = 0.60$（强有效区） | 策略平均效应量仅为 $d = 0.17$（低发展区） |
-> | **德译争议** | 德语接受界曾建议译为挑战者（Herausforderer），官方德译本为淡化评价色彩改译为导演（Regisseur） | 德语接受界曾建议译为减轻者（Erleichterer）或促进者（Förderer），官方德译本改译为主持人（Moderator） |
+> | **德译争议** | 德语接受界曾建议译为挑战者（Herausforderer），官方德译本为淡化评价色彩改译为导演（Regisseur） | 德语接受界曾建议译为协助者（Erleichterer）或促进者（Förderer），官方德译本改译为引导者/主持人（Moderator） |
 
 ---
 
@@ -151,7 +151,7 @@ updated: 2026-12-04
 
 > [!dev-timeline] 概念演变
 > - **2009 — 概念确立与效应量分化** 哈蒂在《可见的学习》首版中正式提出 Activator 与 Facilitator 的对立二分模型，通过元分析数据确立激活型教师的量化优势。
-> - **2011–2014 — 德语世界引介与[[Discourse|话语]]商榷** 埃瓦尔德·特哈特（Ewald Terhart）主持德语专著讨论，剖析德语学界将 Activator 译为 Herausforderer（挑战者）所蕴含的普通教学论意涵；官方德译本译者沃尔夫冈·贝伊尔（Wolfgang Beywl）与克劳斯·齐勒（Klaus Zierer）则援引[[Steven Pinker|史蒂文·平克]]（Steven Pinker）的[[Euphemism Treadmill|委婉语跑步机]]隐喻（Pinker, 2003）说明，为避免“挑战者/减轻者”附带过多褒贬色彩，德译本最终采用“导演（Regisseur）”与“主持人（Moderator）”予以对译（[[Argument_Beywl_Zierer_2014_TranslationAndRevision|Beywl & Zierer, 2014, pp. 158–159]]）。
+> - **2011–2014 — 德语世界引介与[[Discourse|话语]]商榷** 埃瓦尔德·特哈特（Ewald Terhart）主持德语专著讨论，剖析德语学界将 Activator 译为 Herausforderer（挑战者）所蕴含的普通教学论意涵；官方德译本译者沃尔夫冈·贝伊尔（Wolfgang Beywl）与克劳斯·齐勒（Klaus Zierer）则援引[[Steven Pinker|史蒂文·平克]]（Steven Pinker）的[[Euphemism Treadmill|委婉语踏车]]隐喻（Pinker, 2003）说明，为避免“挑战者/协助者”附带过多褒贬色彩，德译本最终采用“导演（Regisseur）”与“引导者/主持人（Moderator）”予以对译（[[Argument_Beywl_Zierer_2014_TranslationAndRevision|Beywl & Zierer, 2014, pp. 158–159]]）。
 > - **2016 至今 — 三阶段整合与情境化校准** 哈蒂与多诺霍（Hattie & Donoghue, 2016）对早期两分法做出修正，承认表层知识获取阶段直接激活最为有效，而在深层迁移与概念整合阶段，促进式探究具有不可替代的互补价值。
 
 ---
@@ -189,7 +189,7 @@ updated: 2026-12-04
 > | [[Direct Instruction]] | 概念 | 激活型教师在课堂实践中最具代表性的教学实施形态。 |
 > | [[Feedback]] | 概念 | 激活型教师用以驱动师生双向透视的核心交互机制。 |
 > | [[Inductive Teaching]] | 概念 | 促进者对照组内因遗漏 Klauer and Phye (2008)（$d=0.59$）而出现数值矛盾（$d=0.06$ 对 $0.33$）的关键对照因子（[[Argument_Pant_2014_VisibleEvidence\|Pant, 2014]]）。 |
-> | [[Euphemism Treadmill]] | 概念 | 解释德译本改用“导演/主持人”替代评价色彩较重的“挑战者/减轻者”之语言学机制（[[Argument_Beywl_Zierer_2014_TranslationAndRevision\|Beywl & Zierer, 2014]]）。 |
+> | [[Euphemism Treadmill]] | 概念 | 解释德译本改用“导演/主持人”替代评价色彩较重的“挑战者/协助者”之语言学机制（[[Argument_Beywl_Zierer_2014_TranslationAndRevision\|Beywl & Zierer, 2014]]）。 |
 > | [[Cooperative Learning]] | 概念 | 需依托激活型教师搭建工作结构与紧凑时间限制方能发挥成效的合作教学结构（[[Argument_Kremers_2014_CooperativeLearning\|Kremers, 2014, p. 87]]）。 |
 > | [[Lecturing]] | 概念 | 激活型教师通过嵌入合作微策略实现启发式改造的课堂讲授形态。 |
 > | [[Think-Pair-Share]] | 概念 | 嵌入讲授课堂以激活学生即时思考与配对交流的合作微策略。 |
@@ -209,4 +209,4 @@ updated: 2026-12-04
 > - [[Argument_Kremers_2014_CooperativeLearning|Kremers (2014)]] — 阐明激活型教师在合作学习中的紧凑时限结构职责，以及在讲授教学中嵌入合作微策略的双轨路径（pp. 87–88）。
 > - [[Argument_VonOlberg_2014_GeneralDidactics|von Olberg (2014)]] — 解析哈蒂教师版关于教师从开课伊始扮演评估者与激活者（Auswerter und Aktivierer）的教学规程，并置入德语一般教学论对话（pp. 54–55）。
 > - [[Argument_Pant_2014_VisibleEvidence|Pant (2014)]] — 界定激活者与促进者属行为方式，并以直接教学加权重算（$d = 0.59 \to 0.39$）与归纳教学数值矛盾揭示该模型统计支撑的敏感性（pp. 140–144）。
-> - [[Argument_Beywl_Zierer_2014_TranslationAndRevision|Beywl and Zierer (2014)]] — 援引平克委婉语跑步机说明德译本舍弃“挑战者/减轻者”而改译为“导演/主持人”以降低评价色彩的术语考量（pp. 158–159）。
+> - [[Argument_Beywl_Zierer_2014_TranslationAndRevision|Beywl and Zierer (2014)]] — 援引平克委婉语踏车说明德译本舍弃“挑战者/协助者”而改译为“导演/主持人”以降低评价色彩的术语考量（pp. 158–159）。

@@ -90,7 +90,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-18
-updated: 2026-11-15
+updated: 2026-12-05
 ---
 
 ---
@@ -250,7 +250,7 @@ updated: 2026-11-15
 > > 争论国家法律是否有权预设[[Scientific Method|科学探究方法]]，抑或科学性只能由专业学术共同体评议确立。
 > >
 > > - **法定规制与预设标准立场（Castle, 2000; Sweet, 2003）** 主张国会必须在法案中明文界定可资助的研究方法标准，以行政规章约束科研资源配置并确保纳税人资金用于可靠研究。[[Argument_Eisenhart_Towne_2003_ER|(Eisenhart & Towne, 2003, pp. 32–33)]]
-> > - **学术共同体自主与方法契合立场（NRC, 2002; [[Argument_Eisenhart_Towne_2003_ER|Eisenhart & Towne, 2003]]）** 坚决反对将方法定义作为联邦强制法令，论证指出科学客观性与知识积累源于探究者共同体的持续审议与严格批判，国家科研机构应与学术领域协同确立质量原则，而非在法律中钦定狭隘方法。[[Argument_Eisenhart_Towne_2003_ER|(Eisenhart & Towne, 2003, pp. 33–34)]]
+> > - **学术共同体自主与方法契合立场（NRC, 2002; [[Argument_Berliner_2002_ER|Berliner, 2002]]; [[Argument_Eisenhart_Towne_2003_ER|Eisenhart & Towne, 2003]]）** 反对将单一方法定义为联邦强制法令：[[David Berliner|戴维·伯林纳]]（David C. Berliner）批评 NCLB 逾百次提及的“循证实践”与“科学研究”将随机实验等同于科学本身，混淆了科学方法与科学目标，主张政府应支持多元方法并资助学者小组展开不受约束的理性辩论；[[Argument_Eisenhart_Towne_2003_ER|Eisenhart and Towne (2003)]] 亦论证科学客观性源于探究者共同体的持续审议，国家科研机构应与学术领域协同确立质量原则。[[Argument_Berliner_2002_ER|(Berliner, 2002)]]; [[Argument_Eisenhart_Towne_2003_ER|(Eisenhart & Towne, 2003, pp. 33–34)]]
 
 ---
 

@@ -265,7 +265,7 @@ related_instruments:
 confidence: medium
 status: active
 created: 2026-05-21
-updated: 2026-12-04
+updated: 2026-12-05
 ---
 
 > [!tip] 知识网络与批评条目维护分流指引
@@ -878,7 +878,7 @@ updated: 2026-12-04
 > Qvortrup 提出核心理论辩护：教学干预与学习成果构成鲁曼（Luhmann, 1997）系统论所界定的[[Structural Coupling|结构耦合]]关系，属于相互独立的自操作系统。教师的教学干预必须经由学生内部的反思循环发挥作用；因此教师应当在[[Bounded Rationality|有限理性]]（Simon, 1969/1996）条件下运用[[Professional Judgment|专业判断]]，将可见学习的数据作为检验假设的线索，警惕将其误作照单全收的处方食谱。
 
 > [!logic-map] 论证四：德译修订本的快餐式读榜纠偏与[[Effective Factor Bundle|强效因子束]]辩护（[[Argument_Beywl_Zierer_2014_TranslationAndRevision|Beywl & Zierer, 2014, pp. 151–161]]）
-> 德文版译者沃尔夫冈·贝伊尔（Wolfgang Beywl）与克劳斯·齐勒（Klaus Zierer）在公开统计与气压计校勘的同时，主张大量流行批评瞄准的是脱离全书细读、忽视跨国学制差异与孤立查榜的“快餐式哈蒂”（Fast-Food-Hattie）误读。二人以[[Effective Factor Bundle|强效因子束]]（如协同教学与形成性评价或同伴辅导协同）与中性术语校勘（应对[[Euphemism Treadmill|委婉语跑步机]]）为原著辩护，但也承认德语教育学既有术语史错位（如[[Individualised Instruction|个性化教学]]）易引发过度外推。
+> 德文版译者沃尔夫冈·贝伊尔（Wolfgang Beywl）与克劳斯·齐勒（Klaus Zierer）在公开统计与气压计校勘的同时，主张大量流行批评瞄准的是脱离全书细读、忽视跨国学制差异与孤立查榜的“快餐式哈蒂解读”（Fast-Food-Hattie）误读。二人以[[Effective Factor Bundle|强效因子束]]（如协同教学与形成性评价或同伴辅导协同）与中性术语校勘（应对[[Euphemism Treadmill|委婉语踏车]]）为原著辩护，但也承认德语教育学既有术语史错位（如[[Individualised Instruction|个性化教学]]）易引发过度外推。
 
 #### 理论辩护与专营培训机械落地脱节及学界否定共识
 

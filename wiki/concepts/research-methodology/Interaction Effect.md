@@ -147,8 +147,8 @@ updated: 2026-12-05
 > [!claim] Nielsen & Klitmøller
 > **消除调节变量与主效应排行榜的实践脱节** 循证证据合成若预先假定教学干预能独立产生特定的普适增益，将各个变量按孤立效应量大小排队，会系统性抹杀[[Feedback|教学反馈]]与[[Student-Teacher Relationship|师生关系]]、家庭[[Socioeconomic Status|社会经济地位]]及学生初始基础的交互效应。消除调节变量的单一因果处方在真实复杂的课堂情境中难以复现预期效果。[[Argument_Nielsen_2021_IRTP|(Nielsen & Klitmøller, 2021b, p. 80)]]
 
-> [!claim] Berliner (2002); [[Argument_Pant_2014_VisibleEvidence|Pant (2014)]]
-> **普遍交互作用与双变量元分析的层级混淆** [[David Berliner|戴维·伯林纳]]（David Berliner）将普遍交互作用（ubiquity of interactions）列为教育研究区别于生物医学的核心特征，指出真实课堂中多因素交互织网阻断了单因素净效应的实验隔离（Berliner, 2002）。[[Hans Anand Pant|汉斯·阿南德·潘特]]（Hans Anand Pant）据此剖析家庭作业研究案例：Cooper et al. (2006) 的双变量元分析呈现一致正向关联，而 Trautwein et al. (2009) 的多层纵向分析在纳入瑞士学校轨道类型与先前成绩调节后，班级层面正向效应消失、学生层面关系反转，证实忽视交互与分析层级会诱发因果误判。[[Argument_Pant_2014_VisibleEvidence|(Pant, 2014, pp. 136, 138–139)]]
+> [!claim] [[Argument_Berliner_2002_ER|Berliner (2002)]]; [[Argument_Pant_2014_VisibleEvidence|Pant (2014)]]
+> **普遍交互作用与双变量元分析的层级混淆** [[David Berliner|戴维·伯林纳]]（David Berliner）将普遍交互作用（ubiquity of interactions）列为教育科学区别于物理与生物医学的核心特征，指出课堂教学研究面对的是 10 阶乃至 15 阶高阶交互（教学行为与学生特征、教师特征、课程材料、社区社会经济地位与同伴效应相互交织且常呈双向因果），如李·克隆巴赫（Lee Cronbach）所言令研究者步入“镜子迷宫”（hall of mirrors）；以安德烈亚斯·赫尔姆克（[[Andreas Helmke|Andreas Helmke]]）对 54 个小学班级与 39 个中学班级评价焦虑的研究为例（引自 Snow, Corno, & Jackson, 1995），跨班平均呈中等负相关，但 93 个课堂情境各自呈现不同模式，相关系数从 −0.80 延伸至 +0.45，且小学与中学的作用机制截然不同，单一平均结论掩盖了课堂特殊性。[[Argument_Berliner_2002_ER|(Berliner, 2002)]] [[Hans Anand Pant|汉斯·阿南德·潘特]]（Hans Anand Pant）据此剖析家庭作业研究案例：Cooper et al. (2006) 的双变量元分析呈现一致正向关联，而 Trautwein et al. (2009) 的多层纵向分析在纳入瑞士学校轨道类型与先前成绩调节后，班级层面正向效应消失、学生层面关系反转，证实忽视交互与分析层级会诱发因果误判。[[Argument_Pant_2014_VisibleEvidence|(Pant, 2014, pp. 136, 138–139)]]
 
 ---
 
@@ -208,3 +208,4 @@ updated: 2026-12-05
 > - [[Argument_Nielsen_2021_IRTP|Nielsen and Klitmøller (2021b)]] — 批判《可见的学习》抹杀交互效应与家庭背景，将复杂教学降格为线性因果处方。
 > - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16|Cohen et al. (2011)]] — 系统阐述双因素方差分析中主效应与交互效应的数学关系与几何图示。
 > - [[Argument_Pant_2014_VisibleEvidence|Pant (2014)]] — 援引伯林纳普遍交互作用特征并对照家庭作业双变量元分析与多层纵向研究，揭示忽视学校轨道与先前成绩交互导致的因果误判（pp. 136, 138–139）。
+> - [[Argument_Berliner_2002_ER|Berliner (2002)]] — 将普遍高阶交互作用与克隆巴赫“镜子迷宫”确立为教育科学核心难题，并以赫尔姆克 93 个班级评价焦虑研究揭示平均结论对课堂异质性的遮蔽。

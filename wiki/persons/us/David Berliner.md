@@ -106,19 +106,19 @@ updated: 2026-12-05
 > | 1975–1998（多版） | *Educational Psychology*（与 N. L. Gage 合著） | 系统整合教学心理、课堂管理与学习动机研究，成为北美师资培养经典教材。 | [[Time on Task]] |
 > | 1995 | *The Manufactured Crisis: Myths, Fraud, and the Attack on America's Public Schools*（与 B. J. Biddle 合著） | 以实证数据反驳美国公立教育全面衰败的危机修辞，剖析《[[A Nation at Risk 1983\|国家在危机中]]》后的改革狂热。 | [[Pre-Transfer Agency]] |
 > | 1996（合编） | *Handbook of Educational Psychology*（与 R. C. Calfee 合编） | 汇集当代教育心理学各分支实证综论，界定学科方法与研究前沿。 | — |
-> | 2002 | "Comment: Educational Research: The Hardest Science of All"（*Educational Researcher*, 31(8), 18–20） | 提出多重情境、普遍交互与短半衰期三项制约，划定教育研究区别于生物医学的科学边界。 | [[Critique of Randomized Controlled Trials]]；[[Critique of Meta-analysis]] |
+> | 2002 | "Comment: Educational Research: The Hardest Science of All"（*Educational Researcher*, 31(8), 18–20） | 提出多重情境、普遍交互与短半衰期三项制约，划定教育研究区别于生物医学的科学边界。 | [[Critique of Randomized Controlled Trials]]；[[Critique of Meta-analysis]]；[[Decade-by-Findings Interaction]] |
 > | 2007 | *Collateral Damage: How High-Stakes Testing Corrupts American Education*（与 S. L. Nichols 合著） | 实证记录《[[No Child Left Behind Act 2001\|不让一个孩子掉队法]]》与 [[Adequate Yearly Progress\|AYP]] 下考场舞弊、免考排斥与课程窄化代价。 | [[Side Effects]]；[[Academic Attrition]] |
 > | 2014 | *50 Myths and Lies that Threaten America's Public Schools*（与 [[Gene Glass\|G. V. Glass]] 等合著） | 针对私有化、择校券与教师问责的 50 项流行公共迷思展开逐项实证核查。 | — |
 
 ---
 
 > [!person-thesis] 主张一｜教育研究因多重情境、普遍交互作用与发现短半衰期而构成了最艰难的科学
-> 教育学界内部围绕“[[What Works Movement|什么有效]]”的追问与生物医学存在根本认识论差异。医学可通过[[Randomised Controlled Trials|随机对照试验]]（Randomised Controlled Trials, RCT）隔离特定药物的单一净效；真实学校课堂则由学生社会与族裔背景、教师专业胜任力、校长领导力、学校资源与行政支持交织成实验上难以控制的多层因果网络，加上制度与教学形态每隔数年即快速演变，使教育实证结论具有很短的“半衰期”。因此，受控实验与双变量[[Meta-analysis|元分析]]很难脱离局部情境得出普适定论，其首要功用在于借助调节分析辨明使干预在特定条件下奏效或受阻的情境边界。[[Argument_Pant_2014_VisibleEvidence|(Pant, 2014, pp. 135–136, 145)]]; [[Argument_Møller_2017_EERJ|(Møller, 2017, p. 379)]]
+> 教育学界内部围绕“[[What Works Movement|什么有效]]”的追问与物理及生物医学存在根本认识论差异。相比桥梁设计、电路工程或药物研发所依托的较易开展的科学，教育研究属于最难开展的科学：真实学校课堂深嵌于复杂变动的人际互动网络，面临情境力量、普遍高阶[[Interaction Effect|交互作用]]以及[[Decade-by-Findings Interaction|年代与发现的交互作用]]（短半衰期）三重约束，使跨情境推广与跨时代知识累积异常困难。将单一[[Randomised Controlled Trials|随机对照试验]]（Randomised Controlled Trials, RCT）等同于科学本身混淆了科学方法与科学目标，受控实验与双变量[[Meta-analysis|元分析]]难以脱离局部情境得出普适定论，其功用须与质性探究及多元方法共同服务于学术共同体的自由辩论。[[Argument_Berliner_2002_ER|(Berliner, 2002)]]; [[Argument_Pant_2014_VisibleEvidence|(Pant, 2014, pp. 135–136, 145)]]; [[Argument_Møller_2017_EERJ|(Møller, 2017, p. 379)]]
 >
-> > [!thesis-quote] Berliner (2002, p. 18；转引自 Møller, 2017, p. 379)
-> > 在教育领域从事科学研究是极其艰难的科学实践，研究者必须在物理科学家认为无法容忍的极端复杂条件下开展工作，应对限制结论外推的严苛地方条件。[[Argument_Møller_2017_EERJ|(Møller, 2017, p. 379)]]
+> > [!thesis-quote] [[Argument_Berliner_2002_ER|Berliner (2002)]]
+> > 物理科学家会认为我们从事科学研究的条件难以容忍。我们面临特殊难题，必须应对限制结论推广与理论建构的地方条件，这些难题有别于那些较易开展的科学所面对的问题。
 > >
-> > *Doing science in education is hard-to-do science... Doing science under conditions that physical scientists would find intolerable, dealing with local conditions that limit generalisation.*
+> > *We do our science under conditions that physical scientists find intolerable. We face particular problems and must deal with local conditions that limit generalizations and theory building—problems that are different from those faced by the easier-to-do sciences.*
 
 > [!person-thesis] 主张二｜高利害标准化问责将绩效指标异化为排斥弱势群体与破坏课程生态的制度性[[Side Effects|副作用]]
 > 当外部问责法案将单一标准化测验分数设定为学校重组、关闭或资金奖惩的硬性裁决指标时，测量工具就会沿着[[Goodhart's Law|古德哈特定律]]与坎贝尔定律发生系统性腐化。与 Nichols 合著的跨州调查证实，在《[[No Child Left Behind Act 2001|不让一个孩子掉队法]]》（NCLB）与[[Adequate Yearly Progress|年度充分进步]]（Adequate Yearly Progress, AYP）达标压力下，约一成一线教师与管理者承认存在修改答案等测验舞弊，学区更普遍采取将临界线后进生转入免考残障类别或施压使其转学弃学的排异策略，同时大幅削减音乐、体育、艺术与社会学科课时，导致[[Academic Attrition|学业流失]]与课程生态全面失衡。[[Argument_Zhao_2017_JEC|(Zhao, 2017, pp. 13–15)]]
@@ -155,6 +155,7 @@ updated: 2026-12-05
 > | [[Critique of Randomized Controlled Trials]] | 概念 | 奠定“教育作为最艰难科学”的方法论批评坐标，揭示地方情境与社会互动对实验等价性的限制。 |
 > | [[Critique of Meta-analysis]] | 概念 | 提供多重情境、普遍交互与短半衰期三重审视标尺，界定双变量统计合成与调节分析的适用边界。 |
 > | [[Interaction Effect]] | 概念 | 将普遍交互作用确立为教学因果网络的核心特征，阻断脱离情境的单因素净效应隔离。 |
+| [[Decade-by-Findings Interaction]] | 概念 | 提出教育研究发现的短半衰期概念，说明社会、文化与思想变迁如何使既有实证结论失效。 |
 > | [[Side Effects]] | 概念 | 与 Nichols 合著提供全美高利害问责诱导约一成舞弊与课程窄化的关键实证记录。 |
 > | [[Academic Attrition]] | 概念 | 揭示刚性达标考核下学校将临界学生移出考籍或劝退转学的排异流失机制。 |
 > | [[Time on Task]] | 概念 | 发展学业学习时间（ALT）四层漏斗模型，区分分配时间、在轨时间与实质认知投入。 |

@@ -5,7 +5,7 @@ aliases:
 summary: "John Hattie 发起的教育证据综合与学校改进框架，主张通过汇总海量元分析建立 d=0.40 关节点相对有效性判准，将教师确立为成就变异的核心因果枢纽（30%），依托学业进阶、显性成功标准与形成性反馈重塑教学评价性判断。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 231
+related_count: 232
 related_level: 23
 related_stars: "💎💎💎💎💎💎💎⭐⭐"
 related_color: "#ddd6fe"
@@ -226,6 +226,7 @@ related_arguments:
   - "[[Argument_Kremers_2014_CooperativeLearning]]"
   - "[[Argument_Meyer_2014_InterpretingData]]"
   - "[[Argument_Bergeron_2017_MJE]]"
+  - "[[Argument_Beywl_Zierer_2014_TranslationAndRevision]]"
   - "[[Argument_Terhart_2014_HolyGrail]]"
   - "[[Argument_Bates_2017_CognitionEducationTrust]]"
   - "[[Argument_Qvortrup_2019_NordSTEP]]"
@@ -255,7 +256,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-02
-updated: 2026-12-04
+updated: 2026-12-05
 ---
 
 > [!tip] 知识网络与子条目维护分流指引
@@ -522,7 +523,7 @@ updated: 2026-12-04
 ---
 
 > [!entry-map] Visible Learning 知识网络与子条目维护分流矩阵
-> 本条目定位为 Visible Learning [[Construct|理论构念]]、教学论主张与核心实证模型的中心枢纽，仅维护二阶元分析理论架构、30% 教师方差、形成性三提问与双向可见性教学论本体。关于细分教学机制、测量工具原型、商业化网络、学理批判与底层数据库的知识扩充，必须依据下述 11 项核心分流边界执行，严禁将衍生细节直接堆砌于母条目中。
+> 本条目定位为 Visible Learning [[Construct|理论构念]]、教学论主张与核心实证模型的中心枢纽，仅维护二阶元分析理论架构、30% 教师方差、形成性三提问与双向可见性教学论本体。关于细分教学机制、测量工具原型、商业化网络、学理批判与底层数据库的知识扩充，必须依据下述 10 项核心分流边界执行，严禁将衍生细节、单一榜单因素或已被二级枢纽收口的派生条目直接堆砌于母条目中。
 >
 > | 知识模块 | 条目 | 类型 | 核心关联与分流定位（分流维护指引） |
 > |:---|:---|:---|:---|
@@ -530,7 +531,6 @@ updated: 2026-12-04
 > | **核心理论与教学论** | [[Teacher as Activator]] | 概念 | 激活型教师角色构念；维护激活者 vs 促进者效应量分野（$d=0.60$ vs $d=0.17$）、直接教学实证印证与主动教学干预机制。 |
 > | **核心理论与教学论** | [[Learning Intentions]] | 概念 | 显性学习意图；维护课堂教学目标敞开机制、认知透明度与师生目标共享。 |
 > | **核心理论与教学论** | [[Success Criteria]] | 概念 | 显性成功标准；维护分阶成就阶梯、评价标准共享与学生自我调节评价机制。 |
-> | **因子交互与榜单纠偏** | [[Effective Factor Bundle]] | 概念 | 强效因子束；维护德语教学论对孤立单因素排位误读的纠偏与多因子协同增效机制。 |
 > | **效应量视觉修辞** | [[Barometer of Achievement]] | 概念 | 效应量气压计视觉修辞；维护半圆形仪表盘、四象限区间划分、[[Assessment Tools for Teaching and Learning\|asTTle]] 图示渊源与视觉修辞批判。 |
 > | **外部学理批判总揽** | [[Critiques of Visible Learning]] | 概念 | 外部学理批评全景枢纽；承接二阶元分析算法、欧陆及德语一般教学论（如 `Terhart (2014)` 编著）、新泰勒制与[[Ideology Critique\|意识形态批判]]，下辖细分批评子矩阵。 |
 > | **形成性测评原型** | [[Assessment Tools for Teaching and Learning]] | 测量工具 | 新西兰中小学读写与数学形成性测评与报告系统（asTTle）；承接诊断学情进阶原型、行政监控争议及与 VL 图示、测评逻辑的直接技术渊源。 |

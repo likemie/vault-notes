@@ -7,7 +7,7 @@ aliases:
 summary: "将教育与技能投资视为提升劳动生产率与驱动内生经济增长的核心生产性投资之经济学理论；二战后经舒尔茨与贝克尔奠定微观与宏观基础，在冷战地缘博弈中成为经合组织（OECD）推行人力规划与世界银行构建跨国放贷指标帝国的理论支柱；尼曼与马滕斯（2018）等实证揭示其在当代被转化为 PISA 量化硬事实以确立经合组织全球认知权威与软治理机制"
 type: theory
 theory_field: "political-economy-geopolitics"
-theory_related_count: 127
+theory_related_count: 129
 theory_related_level: 12
 theory_related_stars: "💎💎💎💎"
 theory_related_color: "#fef3c7"
@@ -91,6 +91,7 @@ related_concepts:
   - "[[Educational Meritocracy]]"
   - "[[Instrumental Rationality]]"
   - "[[Scientific Paradigm]]"
+  - "[[Curriculum Ideologies]]"
 related_theories:
   - "[[New Growth Theory]]"
   - "[[Panopticism]]"
@@ -150,13 +151,14 @@ related_arguments:
   - "[[Argument_Bown_2024_JEconPersp]]"
   - "[[Argument_Vavrus_2006_CICE]]"
   - "[[Argument_Legrand_2012_PolStud]]"
+  - "[[Argument_Forestier_2017_Compare]]"
   - "[[Argument_Li_2025_HSSC]]"
   - "[[Argument_Larsen_2019_EducSci]]"
   - "[[Argument_Dustmann_2017_EconJ]]"
 confidence: high
 status: completed
 created: 2026-09-08
-updated: 2026-11-21
+updated: 2026-12-05
 ---
 
 ---
@@ -408,6 +410,7 @@ updated: 2026-11-21
 > - **全球教育的经合组织化** [[Argument_Niemann_Martens_2018_GSP|Niemann and Martens (2018)]] 揭示经合组织依托 PISA 将人力资本范式转译为量化硬事实，在缺乏法定强制力下确立认知权威并行使跨国软治理，导致全球教育政策陷入单向度的“经合组织化”（OECD-fication）。
 > - **区位竞争工具化与人文教养瓦解** [[Argument_Munch_2014_TCR|Münch (2014)]] 揭示经合组织跨国专家网络以国家区位竞争为由将人力资本范式绝对化，将课程解构为短期通用技能模块，既瓦解了以全人发展为旨趣的文化教养底蕴，又加剧了弱势群体边缘化与师生过度负荷。
 > - **人力资本梯队规划的阶层分化与社会凝聚代价** [[Argument_Gopinathan_2007_GSE|Gopinathan (2007)]] 揭示，即使发展型国家能够通过精密行政规划成功定制各级人力资本以匹配外向型工业升级，但过度依赖[[Educational Meritocracy|唯才是用]]早期分流与人力资本[[Instrumental Rationality|工具理性]]，使得顶尖分流通道被优势阶层捕获，引发文凭主义恶性竞争与社会阶层固化，削弱了国家赖以维系社会凝聚的政治合法性基石（pp. 67–69）。
+> - **国际测评分数与国家人力资本存量的脱节** [[Argument_Forestier_2017_Compare|Forestier and Adamson (2017)]] 梳理针对 [[PISA]] 经济效率预设的批判研究指出，人力资本源自生理、心理、经济与社会等多重生活面向，超出正规学校单一产出（Sellar & Lingard, 2013）；东亚经济增长植根于复杂历史与制度因素，难以归结为劳动力测验成绩（Ramirez et al., 2006）。跨国企业在全球用工中同时寻求廉价劳动力与超越读、数、科的跨文化沟通才能（Lauder, 2015），且高学业成就须以学校技能契合经济结构与吸纳能力为前提（Kamens, 2015），动摇了以三科测验分数表征国家人力资本存量与经济竞争力的因果假设（pp. 363, 365–366）。
 
 ---
 
@@ -433,3 +436,4 @@ updated: 2026-11-21
 > - [[Argument_Zheng_2023_ShanghaiSanlian_Ch06|郑雅君 (2023)]] — 对比地位获得研究的人力资本假说与文化社会学范式，实证揭示名校寒门学子毕业出路劣势源于习性与场域错配的文化障碍，而非人力资本投资不足 (pp. 358–360)。
 > - [[Argument_Vavrus_2006_CICE|Vavrus and Bartlett (2006)]] — 结合坦桑尼亚中等教育与结构调整实证案例，批判世界银行将人力资本投资视为必然直接变现为经济增长的虚假假定，揭示宏观紧缩政策对地方劳动力吸纳能力的实质阻抑。
 > - [[Argument_Dustmann_2017_EconJ|Dustmann et al. (2017)]] — 基于德国小学升学入学截止日回归断点设计（[[Regression Discontinuity Design|RDD]]），检验早期分流与优势轨道对成人劳动力市场工资与人力资本积累的长期因果影响，揭示教育系统渗透性与潜在工作经验积累对早期轨道人力资本差异的动态补偿机制。
+> - [[Argument_Forestier_2017_Compare|Forestier and Adamson (2017)]] — 从[[Curriculum Ideologies|课程意识形态]]切入，将 [[PISA]] 界定为狭义社会经济效率取向的人力资本实践，并综合跨国企业用工与东亚增长研究，批判将三科测验分数等同于国家人力资本存量与未来经济竞争力的因果预设（pp. 361–366）。

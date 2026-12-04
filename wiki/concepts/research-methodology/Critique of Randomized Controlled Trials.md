@@ -188,8 +188,8 @@ updated: 2026-12-05
 > [!concept-proposition] 命题二｜真实教育情境中的主体交互、未测量变异与实施稀释使试验的内部与[[External Validity|外部效度]]面临结构性损耗
 > **真实学校生态的操作与效度困境** 该命题从实地实验的操作细节出发，系统梳理课堂与学校中违背计量模型假设、侵蚀统计推断基础的结构性偏误。
 
-> [!claim] Berliner, D. (2002) & Møller, J. (2017)
-> **教育作为难以完成的科学与本地条件限制** 伯利纳指出教育研究是“难以完成的科学”（hard-to-do-science），因为教育研究者必须处理限制推广的严苛本地条件。学校嵌套在复杂多变的社会关系中，学习过程永远不可能被完全控制，使得药物试验式的组间等价假设在学校中格外脆弱。[[Argument_Møller_2017_EERJ\|(Møller, 2017, p. 379; Berliner, 2002)]]
+> [!claim] [[Argument_Berliner_2002_ER|Berliner (2002)]] & [[Argument_Møller_2017_EERJ|Møller (2017)]]
+> **教育作为最难开展的科学与单一方法混淆** [[David Berliner|戴维·伯林纳]]（David C. Berliner）指出，《[[No Child Left Behind Act 2001|不让一个孩子掉队法]]》（NCLB）逾百次提及的“循证实践”与“科学研究”实为随机实验的代名词，把特定研究方法等同于科学本身混淆了科学方法与科学目标，且资助随机实验必然以牺牲理解的完整性来换取发现的清晰度。教育研究属于最难开展的科学（hard-to-do science），面临情境力量、普遍高阶[[Interaction Effect|交互作用]]以及[[Decade-by-Findings Interaction|年代与发现的交互作用]]三重制约，学校深嵌于复杂变动的社会互动网络之中，使药物试验式的控制与推广假设难以成立。[[Argument_Berliner_2002_ER|(Berliner, 2002)]]; [[Argument_Møller_2017_EERJ|(Møller, 2017, p. 379)]]
 
 > [!claim] Berk, R. (2011)
 > **集群[[Random Assignment\|随机化]]与稳定单元处理值假设（[[Stable Unit Treatment Value Assumption\|SUTVA]]）的系统性违背** 当随机分配单位为班级或学校而分析单位为个体时，学生间的互动不可避免地产生主体间干扰，导致稳定单元处理值假设（SUTVA）彻底破裂。在此情况下，单一恒定的因果效应不复存在，且当时尚无有效统计补救方法。此外集群单位数量往往严重不足，无法确保未测量混淆因素的平衡；因果估计若脱离发生机制，在外部迁移上几乎不具信息价值。[[Argument_Berk_2011_EvalRev\|(Berk, 2011, pp. 194–195)]]
@@ -241,7 +241,7 @@ updated: 2026-12-05
 >
 >   - 1986 — Paul Holland（1986）形式化提出“[[Fundamental Problem of Causal Inference\|因果推断的基本问题]]”，论证[[Counterfactual\|反事实]]永远无法在个体层面观察。
 >   - 2001 — Keith Morrison（2001）提出“被测量的只是历史”，抨击机械原子化对课堂共生性的剥离。
->   - 2002 — David Berliner（2002）发表著名论述，指出地方情境与复杂社会互动构成教育因果识别的刚性约束。
+>   - 2002 — [[Argument_Berliner_2002_ER|David Berliner (2002)]] 发表评论文章，批评 NCLB 将随机实验等同于科学本身，指出情境力量、普遍交互与发现短半衰期限制了教育因果推广。
 >
 > - **2010–2019 — 计量统计反思与实地效度破缺暴露** 随着英美大规模教育试验的铺开，计量学家与统计编辑从操作层面揭示 [[Stable Unit Treatment Value Assumption\|SUTVA]] 违背、教师质量混淆与[[Effect Size\|效应量]]断崖式衰减。
 >
@@ -292,6 +292,7 @@ updated: 2026-12-05
 ---
 
 > [!evidence-grid-a] 核心研究索引
+> - [[Argument_Berliner_2002_ER\|Berliner (2002)]] — 批评 NCLB 将随机实验等同于科学，以情境力量、普遍交互与短半衰期论证教育研究的独特复杂度，反对单一方法垄断。
 > - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01\|Cohen et al. (2011)]] — 第 1 章与第 4 章系统阐释[[Complexity Theory\|复杂性理论]]对受控实验的四大解构、Kuhn 五大公理与[[Unit of Analysis\|分析单位]]向生态网络的转向，详述概率因果、[[Counterfactual\|反事实]]、[[Screening Off\|筛选隔离]]及真实课堂复杂性对 [[Randomised Controlled Trials\|RCT]] 的方法论挑战。
 > - [[Argument_Berk_2011_EvalRev\|Berk (2011)]] — 基于 35 年主编经验揭示集群 RCT 对 [[Stable Unit Treatment Value Assumption\|SUTVA]] 假设的违背，提出[[Pragmatic Paradigm\|实用主义]]“铜标准”辩护。
 > - [[Argument_Wiliam_2019_ERE\|Wiliam (2019)]] — 揭示田纳西 STAR 实验[[Random Assignment\|随机化]]被家长转组与数据缺失破坏的机制，指出未测量教师质量的颠覆性混淆。

@@ -5895,9 +5895,9 @@
     "type": "concept",
     "path": "wiki/concepts/educational-philosophy/Euphemism Treadmill.md",
     "aliases": [
+      "委婉语踏车",
       "委婉语跑步机",
-      "Euphemismus-Tretmühle",
-      "委婉语踏车"
+      "Euphemismus-Tretmühle"
     ]
   },
   {
@@ -17930,6 +17930,18 @@
     "aliases": [
       "文化效度",
       "文化适切性"
+    ]
+  },
+  {
+    "title": "Decade-by-Findings Interaction",
+    "type": "concept",
+    "path": "wiki/concepts/research-methodology/Decade-by-Findings Interaction.md",
+    "aliases": [
+      "年代与发现的交互作用",
+      "年代-发现交互作用",
+      "发现短半衰期",
+      "decade by findings interactions",
+      "short half-life of findings"
     ]
   },
   {
