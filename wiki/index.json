@@ -3585,6 +3585,16 @@
     ]
   },
   {
+    "title": "Curriculum Ideologies",
+    "type": "concept",
+    "path": "wiki/concepts/curriculum/Curriculum Ideologies.md",
+    "aliases": [
+      "课程意识形态",
+      "课程意识形态取向",
+      "Curriculum Ideological Orientations"
+    ]
+  },
+  {
     "title": "Diversity Courses",
     "type": "concept",
     "path": "wiki/concepts/curriculum/Diversity Courses.md",
@@ -38790,6 +38800,22 @@
     ]
   },
   {
+    "title": "David Berliner",
+    "type": "person",
+    "path": "wiki/persons/us/David Berliner.md",
+    "aliases": [
+      "David C. Berliner",
+      "David Charles Berliner",
+      "Berliner, D.",
+      "Berliner, D. C.",
+      "戴维·伯林纳",
+      "大卫·伯利纳",
+      "戴维·柏林纳",
+      "大卫·伯林纳",
+      "伯林纳"
+    ]
+  },
+  {
     "title": "David C. Mowery",
     "type": "person",
     "path": "wiki/persons/us/David C. Mowery.md",
@@ -47682,6 +47708,17 @@
       "学习数据契约",
       "学习数据协定",
       "LDC"
+    ],
+    "subtype": "program"
+  },
+  {
+    "title": "Learning Metrics Task Force",
+    "type": "fact",
+    "path": "wiki/facts/global/Learning Metrics Task Force.md",
+    "aliases": [
+      "学习指标工作组",
+      "Learning Metrics Taskforce",
+      "LMTF"
     ],
     "subtype": "program"
   },
@@ -57656,6 +57693,11 @@
     "title": "Argument_McCormick_2012_CER",
     "type": "argument",
     "path": "wiki/arguments/journal-articles/Comparative Education Review/Argument_McCormick_2012_CER.md"
+  },
+  {
+    "title": "Argument_Forestier_2017_Compare",
+    "type": "argument",
+    "path": "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
   },
   {
     "title": "Argument_Li_2026_CEAI",

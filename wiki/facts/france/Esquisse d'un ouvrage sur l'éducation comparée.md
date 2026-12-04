@@ -65,17 +65,17 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-06
-updated: 2026-11-25
+updated: 2026-12-05
 ---
 
 ---
 
 ## 背景
 
-《[[Esquisse d'un ouvrage sur l'éducation comparée|关于比较教育的一项著作的计划与初步观点]]》（*Esquisse d'un ouvrage sur l'éducation comparée, et séries de questions sur l'éducation*，常简称《计划》或 *Esquisse*）是现代比较教育学与[[International Education|国际教育]]的奠基性[[Document|文献]]：
+《[[Esquisse d'un ouvrage sur l'éducation comparée|关于比较教育的一项著作的计划与初步观点]]》（*Esquisse d'un ouvrage sur l'éducation comparée, et séries de questions sur l'éducation*，常简称《计划》或 *Esquisse*）是现代比较教育学与[[International Education|国际教育]]的开山[[Document|文献]]：
 
 > [!policy-context] 政策与历史背景
-> - **发布时间 / 作者背景** 1816 年底至 1817 年初由法国启蒙自由主义学者、前雅各宾派国民公会战地记者[[Marc-Antoine Jullien\|马克-安托万·朱利安]]（Marc-Antoine Jullien de Paris, 1775–1848）在巴黎初等教育协会主办的《教育学报》（*Journal d'éducation*）上分期连载发表，并印发单行本独立发行。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings\|(Kaloyannaki & Kazamias, 2009, pp. 11, 13)]]
+> - **发布时间 / 撰写者背景** 1816 年底至 1817 年初由法国启蒙自由主义学者、前雅各宾派国民公会战地记者[[Marc-Antoine Jullien\|马克-安托万·朱利安]]（Marc-Antoine Jullien de Paris, 1775–1848）在巴黎初等教育协会主办的《教育学报》（*Journal d'éducation*）上分期连载发表，并印发单行本独立发行。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings\|(Kaloyannaki & Kazamias, 2009, pp. 11, 13)]]
 > - **适用地区 / 调查对象** 理论上辐射全欧洲所有文明国家，朱利安首期拟以瑞士联邦 22 个州作为第一阶段实地[[Questionnaire\|问卷]]调研与实证分类的试点区域。面向欧洲各国教育行政官员、学校创办人、师范教师以及启蒙知识精英。（pp. 14, 21; Fraser, 1964:45）
 > - **问题背景** 拿破仑战争的废墟与波旁复辟后的社会撕裂使欧洲深陷道德迷茫与政治动荡。朱利安痛感欧洲各国的初等与中等教育“残缺不全、彼此割裂、缺乏调和，与学生肉体、道德和智力发展的协调秩序脱节”；他认为频仍的流血革命与战争是道德败坏与教育缺陷的恶果，唯有通过科学系统的教育改良才能奠定真正的和平社会基石。（pp. 13–14, 19; Fraser, 1964:35）
 > - **制度位置与学科史定位** 比较教育学诞生的标志性界标；朱利安首次明确提出以[[Francis Bacon|培根]]经验归纳法与居维叶比较解剖学为典范的“准实证科学”（*science positive*）设想，设计了人类教育史上首套标准化跨国调查问卷，并最早勾勒出兼具国际常设机构与信息通报网络的国际教育治理机制。（pp. 11–14, 20–22）
@@ -115,7 +115,7 @@ updated: 2026-11-25
 
 ## 国际教育治理制度蓝图
 
-朱利安并未停留在纯粹的理论设想，而是为全欧教育协作设计了一整套常设机构蓝图：
+除理论设想外，朱利安还为全欧教育协作设计了一整套常设机构蓝图：
 
 > [!actor-grid] [[International Education\|国际教育]]三大支柱倡议
 > - **常设特别教育委员会（Special Education Commission）** 由少数德高望重、具有卓越判断力与高尚道德的跨国学术精英组成，各聘设通信院士，统筹[[Questionnaire\|问卷]]发放、数据核实与比较观察表的绘制。（[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings\|Kaloyannaki & Kazamias, 2009, p. 21]]; Fraser, 1964:36–37）
@@ -149,14 +149,19 @@ updated: 2026-11-25
 > > [!axis] [[Positivism\|实证主义]]科学性 vs 价值预设偏见
 > > 英美战后实证量化派学者从[[Scientific Method\|经验科学]]标准批评《计划》的[[Questionnaire\|问卷]]缺乏方法学严谨性与客观中立。
 > >
-> > - **Harold Noah and Max Eckstein (1969)** 批评朱利安的问卷体系过于臃肿复杂，且充斥着浓厚的个人先验主观价值预设（bias），多处采用诱导性提问（[[Leading Questions]]），其实质不是中立地记录“事实”，而是向受访者宣扬其自身的道德与儿童中心教学法主张。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings\|(Kaloyannaki & Kazamias, 2009, p. 16; Noah & Eckstein, 1969:29)]]
+> > - **Harold Noah and Max Eckstein (1969)** 批评朱利安的问卷体系过于臃肿复杂，且充斥着浓厚的个人先验主观价值预设（bias），多处采用诱导性提问（[[Leading Questions]]），其实质是在向受访者宣扬其自身的道德与儿童中心教学法主张，偏离了中立记录“事实”的初衷。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings\|(Kaloyannaki & Kazamias, 2009, p. 16; Noah & Eckstein, 1969:29)]]
 > > - **[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings\|Kaloyannaki and Kazamias (2009)]]** 指出朱利安在道德宗教与心智教育类目下的确频繁使用带有强烈赞赏色彩的修辞（如推崇[[Johann Heinrich Pestalozzi\|裴斯泰洛齐]]算法、批评死板教理问答），但将其完全判定为“不合格的科学”脱离了历史情境。（pp. 16–17）
 >
 > > [!axis] 自然实证科学 vs 欧洲大陆[[Geisteswissenschaften|精神科学]]（Human Sciences）
 > > 欧洲大陆人文主义与思想史学者强调不能用 20 世纪美国[[Behaviorism|行为主义]]量化实证观来机械裁剪朱利安的 19 世纪文本。
 > >
-> > - **R. R. Palmer (1993)** 考证指出，朱利安在其 1819 年《人类知识分类总表》中明确将教育学列入涉及心灵与道德经验的“二级精神科学（second order sciences）”；其所谓的“科学”指称一切[[The Sublime|崇高]]的人类理性反思，绝非狭隘的统计指标计算。（[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings\|Kaloyannaki & Kazamias, 2009, pp. 17–18]]; Palmer, 1993:176–178）
+> > - **R. R. Palmer (1993)** 考证指出，朱利安在其 1819 年《人类知识分类总表》中明确将教育学列入涉及心灵与道德经验的“二级精神科学（second order sciences）”；其所谓的“科学”指称一切[[The Sublime|崇高]]的人类理性反思，远远超出狭隘的统计指标计算。（[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings\|Kaloyannaki & Kazamias, 2009, pp. 17–18]]; Palmer, 1993:176–178）
 > > - **[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings\|Kaloyannaki and Kazamias (2009)]]** 论证朱利安追求的是一种“复调的人道世界（polyphonic human world）”，其核心驱动力是启蒙[[Cosmopolitanism|世界主义]]、儿童自然权利与欧洲和平秩序维系，是具有深厚人文关怀的现代性起点。（pp. 18–20）
+>
+> > [!axis] 当代课程比较参照：历史局限 vs 整全视野启发
+> > 在《计划》发表两百周年之际，学界将其与 [[PISA]] 等当代国际大规模评估并置对照，评估其对现代比较课程研究的方法论意义。
+> >
+> > - **[[Argument_Forestier_2017_Compare\|Forestier and Adamson (2017)]]** 指出《计划》虽同样带有[[Curriculum Ideologies|社会与经济效率]]取向，却构想了涵盖实用技能、体育卫生、艺术、道德与社会制度的宽泛发展性课程，其调查取向重在情境化并置理解（类似[[Robin Alexander|罗宾·亚历山大]]的多国小学比较研究），缺乏量化测量与统计分析基础，与 PISA 以经济竞争力为导向的评价性排名形成对照；该整全视野与[[Learning Metrics Task Force|学习指标工作组]]（LMTF）及联合国教科文组织评估目录的当代转向相呼应，但也须警惕脱离时代语境的无批判复古。
 
 > [!citation-card] 代表性学术评论：诺亚与埃克斯坦 vs 卡洛扬纳基与卡扎米亚斯
 > 诺亚与埃克斯坦认为朱利安最终关切的是传播教育革新知识：深受[[Jean-Jacques Rousseau\|卢梭]]与裴斯泰洛齐思想影响，他期望促进一种实用的、以儿童为中心的教学法，强调感官教育与融入社会生活的预备，一切均带有鲜明的人道主义色彩。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings\|(Kaloyannaki & Kazamias, 2009, p. 18)]]
@@ -169,13 +174,16 @@ updated: 2026-11-25
 >
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
-> | [[Marc-Antoine Jullien]] | 人物 | 本文献作者，比较教育学奠基人与[[International Education\|国际教育]]思想先驱。 |
-> | [[Scientific Method]] | 概念 | 本[[Document\|文献]]试图将培根归纳法与解剖学类比作为教育研究的实证方法论基石。 |
-> | [[Positivism]] | 概念 | 本文献确立了比较教育作为“准实证科学”的早期经验分类取向。 |
-> | [[Faculty Psychology]] | 概念 | 本文献[[Questionnaire\|问卷]]设计所依托的心灵官能自主生长心理学基础。 |
-> | [[Proto-Scientific Motif]] | 概念 | 本书是准科学母题的奠基文本，首创问卷表与比较观察表。 |
-| [[Educational Meliorism]] | 概念 | 本文献倡导通过系统收集客观事实与跨国比较来达成改良社会的终极宗旨。 |
-> | [[Questionnaire]] | 概念 | 本文献首创人类教育史上第一套标准化跨国调查问卷系统。 |
-> | [[International Education]] | 概念 | 本文献构想的特别教育委员会与通报网络是现代国际教育机构的组织雏形。 |
+> | [[Marc-Antoine Jullien]] | 人物 | 《计划》撰写者，比较教育学创始人与[[International Education\|国际教育]]思想先驱。 |
 > | [[Victor Cousin]] | 人物 | 将朱利安的学者自发跨国比较转化为由国家行政权力资助的官方调查[[Paradigm\|范式]]。 |
+> | [[Scientific Method]] | 概念 | 本[[Document\|文献]]试图将培根归纳法与解剖学类比作为教育研究的实证方法论基石。 |
+> | [[Positivism]] | 概念 | 《计划》确立了比较教育作为“准实证科学”的早期经验分类取向。 |
+> | [[Faculty Psychology]] | 概念 | 《计划》[[Questionnaire\|问卷]]设计所依托的心灵官能自主生长心理学基础。 |
+> | [[Proto-Scientific Motif]] | 概念 | 《计划》是准科学母题的开创文本，首创问卷表与比较观察表。 |
+> | [[Educational Meliorism]] | 概念 | 《计划》倡导通过系统收集客观事实与跨国比较来达成改良社会的终极宗旨。 |
+> | [[International Education]] | 概念 | 《计划》构想的特别教育委员会与通报网络是现代国际教育机构的组织雏形。 |
+> | [[Curriculum Ideologies]] | 概念 | 体现广义发展性的社会经济效率课程取向，超越古典学科与单一读写算术范围。 |
+> | [[Questionnaire]] | 概念 | 《计划》首创人类教育史上第一套标准化跨国调查问卷系统。 |
+> | [[PISA]] | 事实 | 当代比较课程研究常将《计划》的整全调查模式与 PISA 的窄化量化排名并置对照。 |
+> | [[Learning Metrics Task Force]] | 事实 | 其七大全球学习领域框架在 2015 年后议程中呼应了《计划》的多维全人比较视野。 |
 > 

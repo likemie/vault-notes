@@ -9,10 +9,10 @@ aliases:
 summary: "指多因子实验或观测研究中一个自变量对因变量的效应依赖于另一个变量或调节变量水平的非可加性现象。作为因果推断与条件异质性分析的核心，它揭示了教学干预在不同学习者认知特征与教学时序中的情境边界。"
 type: concept
 domain: "research-methodology"
-related_count: 37
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 40
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 concept_field: "research-methodology"
 tags:
   - subject/research-methodology
@@ -55,15 +55,18 @@ related_methods:
   - "[[Statistical Significance]]"
   - "[[Multi-Arm Trial]]"
 related_persons:
+  - "[[David Berliner]]"
+  - "[[Hans Anand Pant]]"
   - "[[Louis Cohen]]"
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16]]"
   - "[[Argument_DeJong_2023_ERR]]"
   - "[[Argument_Nielsen_2021_IRTP]]"
+  - "[[Argument_Pant_2014_VisibleEvidence]]"
 confidence: high
 status: active
 created: 2026-07-12
-updated: 2026-12-04
+updated: 2026-12-05
 ---
 
 ---
@@ -145,7 +148,7 @@ updated: 2026-12-04
 > **消除调节变量与主效应排行榜的实践脱节** 循证证据合成若预先假定教学干预能独立产生特定的普适增益，将各个变量按孤立效应量大小排队，会系统性抹杀[[Feedback|教学反馈]]与[[Student-Teacher Relationship|师生关系]]、家庭[[Socioeconomic Status|社会经济地位]]及学生初始基础的交互效应。消除调节变量的单一因果处方在真实复杂的课堂情境中难以复现预期效果。[[Argument_Nielsen_2021_IRTP|(Nielsen & Klitmøller, 2021b, p. 80)]]
 
 > [!claim] Berliner (2002); [[Argument_Pant_2014_VisibleEvidence|Pant (2014)]]
-> **普遍交互作用与双变量元分析的层级混淆** 戴维·伯林纳（David Berliner）将普遍交互作用（ubiquity of interactions）列为教育研究区别于生物医学的核心特征，指出真实课堂中多因素交互织网阻断了单因素净效应的实验隔离（Berliner, 2002）。[[Hans Anand Pant|汉斯·阿南德·潘特]]（Hans Anand Pant）据此剖析家庭作业研究案例：Cooper et al. (2006) 的双变量元分析呈现一致正向关联，而 Trautwein et al. (2009) 的多层纵向分析在纳入瑞士学校轨道类型与先前成绩调节后，班级层面正向效应消失、学生层面关系反转，证实忽视交互与分析层级会诱发因果误判。[[Argument_Pant_2014_VisibleEvidence|(Pant, 2014, pp. 136, 138–139)]]
+> **普遍交互作用与双变量元分析的层级混淆** [[David Berliner|戴维·伯林纳]]（David Berliner）将普遍交互作用（ubiquity of interactions）列为教育研究区别于生物医学的核心特征，指出真实课堂中多因素交互织网阻断了单因素净效应的实验隔离（Berliner, 2002）。[[Hans Anand Pant|汉斯·阿南德·潘特]]（Hans Anand Pant）据此剖析家庭作业研究案例：Cooper et al. (2006) 的双变量元分析呈现一致正向关联，而 Trautwein et al. (2009) 的多层纵向分析在纳入瑞士学校轨道类型与先前成绩调节后，班级层面正向效应消失、学生层面关系反转，证实忽视交互与分析层级会诱发因果误判。[[Argument_Pant_2014_VisibleEvidence|(Pant, 2014, pp. 136, 138–139)]]
 
 ---
 

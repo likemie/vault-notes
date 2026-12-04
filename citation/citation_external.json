@@ -577,6 +577,7 @@
     "Alexander (2008)": "Alexander, 2008",
     "Alexander (2010)": "Alexander, 2010",
     "Alexander (2011)": "Alexander, 2011",
+    "Alexander (2012)": "Alexander, 2012",
     "Alexander (2013)": "Alexander, 2013",
     "Alexander (2020)": "Alexander, 2020",
     "Alexander Astin (1984)": "Alexander Astin, 1984",
@@ -595,6 +596,7 @@
     "Alexander, 2008": "Alexander, 2008",
     "Alexander, 2010": "Alexander, 2010",
     "Alexander, 2011": "Alexander, 2011",
+    "Alexander, 2012": "Alexander, 2012",
     "Alexander, 2013": "Alexander, 2013",
     "Alexander, 2020": "Alexander, 2020",
     "Alexandra Wigdor (1998)": "Alexandra Wigdor, 1998",
@@ -907,6 +909,8 @@
     "Anastasiou et al., 2024": "Anastasiou et al., 2024",
     "Anderberg (1996)": "Anderberg, 1996",
     "Anderberg, 1996": "Anderberg, 1996",
+    "Andere (2008)": "Andere, 2008",
+    "Andere, 2008": "Andere, 2008",
     "Anders Ericsson (1993)": "Anders Ericsson, 1993",
     "Anders Ericsson et al. (1993)": "Anders Ericsson et al., 1993",
     "Anders Ericsson et al., 1993": "Anders Ericsson et al., 1993",
@@ -945,8 +949,10 @@
     "Anderson (2011)": "Anderson, 2011",
     "Anderson (2012)": "Anderson, 2012",
     "Anderson et al. (2003)": "Anderson et al., 2003",
+    "Anderson et al. (2016)": "Anderson et al., 2016",
     "Anderson et al. (2019)": "Anderson et al., 2019",
     "Anderson et al., 2003": "Anderson et al., 2003",
+    "Anderson et al., 2016": "Anderson et al., 2016",
     "Anderson et al., 2019": "Anderson et al., 2019",
     "Anderson, 1958": "Anderson, 1958",
     "Anderson, 1961": "Anderson, 1961",
@@ -1422,9 +1428,11 @@
     "August, 2002": "August, 2002",
     "August, 2003": "August, 2003",
     "August, 2006": "August, 2006",
+    "Auld & Morris (2014)": "Auld & Morris, 2014",
     "Auld & Morris (2016)": "Auld & Morris, 2016",
     "Auld & Morris (2019)": "Auld & Morris, 2019",
     "Auld & Morris (2023)": "Auld & Morris, 2023",
+    "Auld & Morris, 2014": "Auld & Morris, 2014",
     "Auld & Morris, 2016": "Auld & Morris, 2016",
     "Auld & Morris, 2019": "Auld & Morris, 2019",
     "Auld & Morris, 2023": "Auld & Morris, 2023",
@@ -2040,8 +2048,12 @@
     "Barrera-Osorio (2022)": "Barrera-Osorio, 2022",
     "Barrera-Osorio, 2017": "Barrera-Osorio, 2017",
     "Barrera-Osorio, 2022": "Barrera-Osorio, 2022",
+    "Barrett & Crossley (2015)": "Barrett & Crossley, 2015",
+    "Barrett & Crossley, 2015": "Barrett & Crossley, 2015",
     "Barrett & Prendergast (2025)": "Barrett & Prendergast, 2025",
     "Barrett & Prendergast, 2025": "Barrett & Prendergast, 2025",
+    "Barrett et al. (2015)": "Barrett et al., 2015",
+    "Barrett et al., 2015": "Barrett et al., 2015",
     "Barrie (2004)": "Barrie, 2004",
     "Barrie et al. (2009)": "Barrie et al., 2009",
     "Barrie et al., 2009": "Barrie et al., 2009",
@@ -3547,6 +3559,8 @@
     "Braxton et al. (1997)": "Braxton et al., 1997",
     "Braxton et al., 1997": "Braxton et al., 1997",
     "Braxton, 1998": "Braxton, 1998",
+    "Bray & Kobakhidze (2014)": "Bray & Kobakhidze, 2014",
+    "Bray & Kobakhidze, 2014": "Bray & Kobakhidze, 2014",
     "Bray & Manzon (2007)": "Bray & Manzon, 2007",
     "Bray & Manzon, 2007": "Bray & Manzon, 2007",
     "Bray & Thomas (1995)": "Bray & Thomas, 1995",
@@ -3557,6 +3571,8 @@
     "Bray, 2008": "Bray, 2008",
     "Brazziel & Terrell (1962)": "Brazziel & Terrell, 1962",
     "Brazziel & Terrell, 1962": "Brazziel & Terrell, 1962",
+    "Breakspear (2012)": "Breakspear, 2012",
+    "Breakspear, 2012": "Breakspear, 2012",
     "Breakwell (2000)": "Breakwell, 2000",
     "Breakwell, 2000": "Breakwell, 2000",
     "Brecher et al. (2000)": "Brecher et al., 2000",
@@ -3989,6 +4005,8 @@
     "Burde, 1990": "Burde, 1990",
     "Burden (1982)": "Burden, 1982",
     "Burden, 1982": "Burden, 1982",
+    "Burdett (2013)": "Burdett, 2013",
+    "Burdett, 2013": "Burdett, 2013",
     "Burgess (1989)": "Burgess, 1989",
     "Burgess (1993)": "Burgess, 1993",
     "Burgess et al. (2018)": "Burgess et al., 2018",
@@ -4642,6 +4660,8 @@
     "Cartwright, 1991": "Cartwright, 1991",
     "Cartwright, 2013": "Cartwright, 2013",
     "Cartwright, 2015": "Cartwright, 2015",
+    "Carvalho & Costa (2015)": "Carvalho & Costa, 2015",
+    "Carvalho & Costa, 2015": "Carvalho & Costa, 2015",
     "Carvalho (2014)": "Carvalho, 2014",
     "Carvalho et al. (2017)": "Carvalho et al., 2017",
     "Carvalho et al., 2017": "Carvalho et al., 2017",
@@ -6120,6 +6140,8 @@
     "Crosby, 2004": "Crosby, 2004",
     "Crossley & Vulliamy (1984)": "Crossley & Vulliamy, 1984",
     "Crossley & Vulliamy, 1984": "Crossley & Vulliamy, 1984",
+    "Crossley (2014)": "Crossley, 2014",
+    "Crossley, 2014": "Crossley, 2014",
     "Crotty (1998)": "Crotty, 1998",
     "Crotty (2016)": "Crotty, 2016",
     "Crotty, 1998": "Crotty, 1998",
@@ -6304,12 +6326,14 @@
     "Dale (2002)": "Dale, 2002",
     "Dale (2005)": "Dale, 2005",
     "Dale (2006)": "Dale, 2006",
+    "Dale (2015)": "Dale, 2015",
     "Dale (2018)": "Dale, 2018",
     "Dale, 1999": "Dale, 1999",
     "Dale, 2000": "Dale, 2000",
     "Dale, 2002": "Dale, 2002",
     "Dale, 2005": "Dale, 2005",
     "Dale, 2006": "Dale, 2006",
+    "Dale, 2015": "Dale, 2015",
     "Dale, 2018": "Dale, 2018",
     "Daley et al. (2014)": "Daley et al., 2014",
     "Daley et al., 2014": "Daley et al., 2014",
@@ -8213,6 +8237,8 @@
     "Esser, 2001": "Esser, 2001",
     "Essien et al. (2024)": "Essien et al., 2024",
     "Essien et al., 2024": "Essien et al., 2024",
+    "Esther Ho (2014)": "Esther Ho, 2014",
+    "Esther Ho, 2014": "Esther Ho, 2014",
     "Estrella et al. (2018)": "Estrella et al., 2018",
     "Estrella et al., 2018": "Estrella et al., 2018",
     "Etienne Woo (2023)": "Etienne Woo, 2023",
@@ -10384,6 +10410,8 @@
     "Gornitzka et al. (2017)": "Gornitzka et al., 2017",
     "Gornitzka et al., 2017": "Gornitzka et al., 2017",
     "Gornitzka, 2010": "Gornitzka, 2010",
+    "Gorur & Wu (2015)": "Gorur & Wu, 2015",
+    "Gorur & Wu, 2015": "Gorur & Wu, 2015",
     "Gorur (2015)": "Gorur, 2015",
     "Gorur, 2015": "Gorur, 2015",
     "Gosden (1981)": "Gosden, 1981",
@@ -10741,6 +10769,8 @@
     "Grover J. Whitehurst, 2009": "Grover J. Whitehurst, 2009",
     "Groves (2023)": "Groves, 2023",
     "Groves, 2023": "Groves, 2023",
+    "Grubb & Lazerson (2004)": "Grubb & Lazerson, 2004",
+    "Grubb & Lazerson, 2004": "Grubb & Lazerson, 2004",
     "Grubbs' (1950)": "Grubbs', 1950",
     "Grubbs', 1950": "Grubbs', 1950",
     "Gruber (2006)": "Gruber, 2006",
@@ -12124,6 +12154,8 @@
     "Hmelo-Silver, 2004": "Hmelo-Silver, 2004",
     "Ho & Reardon (2011)": "Ho & Reardon, 2011",
     "Ho & Reardon, 2011": "Ho & Reardon, 2011",
+    "Ho & Sum (2013)": "Ho & Sum, 2013",
+    "Ho & Sum, 2013": "Ho & Sum, 2013",
     "Ho (2007)": "Ho, 2007",
     "Ho (2019)": "Ho, 2019",
     "Ho, 2007": "Ho, 2007",
@@ -12776,6 +12808,9 @@
     "ICMJE (2017)": "ICMJE, 2017",
     "ICMJE, 2005": "ICMJE, 2005",
     "ICMJE, 2017": "ICMJE, 2017",
+    "IEA (2013)": "IEA, 2013",
+    "IEA, 2013": "IEA, 2013",
+    "IEA, 2013a": "IEA, 2013",
     "IIEP (2025)": "IIEP, 2025",
     "IIEP Dakar (2025)": "IIEP Dakar, 2025",
     "IIEP Dakar, 2025": "IIEP Dakar, 2025",
@@ -13263,7 +13298,9 @@
     "Jensen (2015a)": "Jensen, 2015a",
     "Jensen (2015b)": "Jensen, 2015b",
     "Jensen et al. (2007)": "Jensen et al., 2007",
+    "Jensen et al. (2012)": "Jensen et al., 2012",
     "Jensen et al., 2007": "Jensen et al., 2007",
+    "Jensen et al., 2012": "Jensen et al., 2012",
     "Jensen, 1997": "Jensen, 1997",
     "Jensen, 2012": "Jensen, 2012",
     "Jensen, 2015": "Jensen, 2015a",
@@ -13289,7 +13326,9 @@
     "Jerome Bruner, 1986": "Jerome Bruner, 1986",
     "Jerome E. Schnee (1978)": "Jerome E. Schnee, 1978",
     "Jerome E. Schnee, 1978": "Jerome E. Schnee, 1978",
+    "Jerrim (2011)": "Jerrim, 2011",
     "Jerrim (2015)": "Jerrim, 2015",
+    "Jerrim, 2011": "Jerrim, 2011",
     "Jerrim, 2015": "Jerrim, 2015",
     "Jerzy Neyman (1923)": "Jerzy Neyman, 1923",
     "Jerzy Neyman, 1923": "Jerzy Neyman, 1923",
@@ -13848,7 +13887,9 @@
     "Kamens & McNeely (2010)": "Kamens & McNeely, 2010",
     "Kamens & McNeely, 2010": "Kamens & McNeely, 2010",
     "Kamens (2014)": "Kamens, 2014",
+    "Kamens (2015)": "Kamens, 2015",
     "Kamens, 2014": "Kamens, 2014",
+    "Kamens, 2015": "Kamens, 2015",
     "Kamin (1991)": "Kamin, 1991",
     "Kamin, 1991": "Kamin, 1991",
     "Kammerer et al. (2015)": "Kammerer et al., 2015",
@@ -15428,6 +15469,8 @@
     "L'Hommedieu et al., 1990": "L'Hommedieu et al., 1990",
     "LGE (1970)": "LGE, 1970",
     "LGE, 1970": "LGE, 1970",
+    "LMTF (2013)": "LMTF, 2013",
+    "LMTF, 2013": "LMTF, 2013",
     "LNAT Consortium (2004)": "LNAT Consortium, 2004",
     "LNAT Consortium, 2004": "LNAT Consortium, 2004",
     "LOGSE (1990)": "LOGSE, 1990",
@@ -15681,7 +15724,9 @@
     "Laudan (1990)": "Laudan, 1990",
     "Laudan, 1990": "Laudan, 1990",
     "Lauder (2007)": "Lauder, 2007",
+    "Lauder (2015)": "Lauder, 2015",
     "Lauder, 2007": "Lauder, 2007",
+    "Lauder, 2015": "Lauder, 2015",
     "Lauen & Gaddis (2013)": "Lauen & Gaddis, 2013",
     "Lauen & Gaddis, 2013": "Lauen & Gaddis, 2013",
     "Lauer et al. (2004)": "Lauer et al., 2004",
@@ -15841,6 +15886,8 @@
     "Leandro, 2018": "Leandro, 2018",
     "Learned et al. (2020)": "Learned et al., 2020",
     "Learned et al., 2020": "Learned et al., 2020",
+    "Learning Metrics Taskforce (2013)": "Learning Metrics Taskforce, 2013",
+    "Learning Metrics Taskforce, 2013": "Learning Metrics Taskforce, 2013",
     "Leary et al. (2013)": "Leary et al., 2013",
     "Leary et al., 2013": "Leary et al., 2013",
     "Leaver (2021)": "Leaver, 2021",
@@ -16088,10 +16135,12 @@
     "Leu (2005)": "Leu, 2005",
     "Leu, 2005": "Leu, 2005",
     "Leung (2008)": "Leung, 2008",
+    "Leung (2014)": "Leung, 2014",
     "Leung (2015)": "Leung, 2015",
     "Leung (2019a)": "Leung, 2019a",
     "Leung (2019b)": "Leung, 2019b",
     "Leung, 2008": "Leung, 2008",
+    "Leung, 2014": "Leung, 2014",
     "Leung, 2015": "Leung, 2015",
     "Leung, 2019": "Leung, 2019b",
     "Leung, 2019a": "Leung, 2019a",
@@ -16608,6 +16657,8 @@
     "Locke et al. (2014)": "Locke et al., 2014",
     "Locke et al., 2014": "Locke et al., 2014",
     "Locke, 2015": "Locke, 2015",
+    "Lockheed & Wagemaker (2013)": "Lockheed & Wagemaker, 2013",
+    "Lockheed & Wagemaker, 2013": "Lockheed & Wagemaker, 2013",
     "Lockton et al. (2022)": "Lockton et al., 2022",
     "Lockton et al., 2022": "Lockton et al., 2022",
     "Loderer et al. (2020)": "Loderer et al., 2020",
@@ -17492,6 +17543,8 @@
     "Marris & Rein, 1967": "Marris & Rein, 1967",
     "Marschner et al. (2012)": "Marschner et al., 2012",
     "Marschner et al., 2012": "Marschner et al., 2012",
+    "Marsh & Willis (1995)": "Marsh & Willis, 1995",
+    "Marsh & Willis, 1995": "Marsh & Willis, 1995",
     "Marsh (1992)": "Marsh, 1992",
     "Marsh (2011)": "Marsh, 2011",
     "Marsh (2016)": "Marsh, 2016",
@@ -17792,6 +17845,8 @@
     "Maxwell, 2014b": "Maxwell, 2014b",
     "Maxwell, 2015": "Maxwell, 2015",
     "May (2016)": "May, 2016",
+    "May et al. (2003)": "May et al., 2003",
+    "May et al., 2003": "May et al., 2003",
     "May, 2016": "May, 2016",
     "Mayall (1999)": "Mayall, 1999",
     "Mayall, 1999": "Mayall, 1999",
@@ -18346,6 +18401,8 @@
     "Meyer & Rowan (2006)": "Meyer & Rowan, 2006",
     "Meyer & Rowan, 1977": "Meyer & Rowan, 1977",
     "Meyer & Rowan, 2006": "Meyer & Rowan, 2006",
+    "Meyer & Schiller (2013)": "Meyer & Schiller, 2013",
+    "Meyer & Schiller, 2013": "Meyer & Schiller, 2013",
     "Meyer & Walter-Laager (2012)": "Meyer & Walter-Laager, 2012",
     "Meyer & Walter-Laager, 2012": "Meyer & Walter-Laager, 2012",
     "Meyer (1970)": "Meyer, 1970",
@@ -18989,6 +19046,8 @@
     "Mosier et al. (1998)": "Mosier et al., 1998",
     "Mosier et al., 1992": "Mosier et al., 1992",
     "Mosier et al., 1998": "Mosier et al., 1998",
+    "Moss & Goldstein (2014)": "Moss & Goldstein, 2014",
+    "Moss & Goldstein, 2014": "Moss & Goldstein, 2014",
     "Moss (2013)": "Moss, 2013",
     "Moss, 2013": "Moss, 2013",
     "Moss-Racusin et al. (2012)": "Moss-Racusin et al., 2012",
@@ -20128,6 +20187,8 @@
     "Oakley, 1981": "Oakley, 1981",
     "Oakley, 1998": "Oakley, 1998",
     "Oakley, 2006": "Oakley, 2006",
+    "Oates (2010)": "Oates, 2010",
+    "Oates, 2010": "Oates, 2010",
     "Oberle (2004)": "Oberle, 2004",
     "Oberle, 2004": "Oberle, 2004",
     "Ocean & Dongwei (2020)": "Ocean & Dongwei, 2020",
@@ -20857,12 +20918,14 @@
     "Pearson & Hiebert, 2012": "Pearson & Hiebert, 2012",
     "Pearson (1904)": "Pearson, 1904",
     "Pearson (2009)": "Pearson, 2009",
+    "Pearson (2012)": "Pearson, 2012",
     "Pearson VUE (2004)": "Pearson VUE, 2004",
     "Pearson VUE, 2004": "Pearson VUE, 2004",
     "Pearson et al. (2005)": "Pearson et al., 2005",
     "Pearson et al., 2005": "Pearson et al., 2005",
     "Pearson, 1904": "Pearson, 1904",
     "Pearson, 2009": "Pearson, 2009",
+    "Pearson, 2012": "Pearson, 2012",
     "Peck & Theodore (2010)": "Peck & Theodore, 2010",
     "Peck & Theodore (2015)": "Peck & Theodore, 2015",
     "Peck & Theodore, 2010": "Peck & Theodore, 2010",
@@ -20991,6 +21054,8 @@
     "Perry & Morris, 2023": "Perry & Morris, 2023",
     "Perry & Southwell (2011)": "Perry & Southwell, 2011",
     "Perry & Southwell, 2011": "Perry & Southwell, 2011",
+    "Perry & Tor (2008)": "Perry & Tor, 2008",
+    "Perry & Tor, 2008": "Perry & Tor, 2008",
     "Perry (1970)": "Perry, 1970",
     "Perry (1999)": "Perry, 1999",
     "Perry, 1970": "Perry, 1970",
@@ -21656,7 +21721,9 @@
     "Princeton IAS Computer (1951)": "Princeton IAS Computer, 1951",
     "Princeton IAS Computer, 1951": "Princeton IAS Computer, 1951",
     "Pring (1984)": "Pring, 1984",
+    "Pring (2004)": "Pring, 2004",
     "Pring, 1984": "Pring, 1984",
+    "Pring, 2004": "Pring, 2004",
     "Pritchard (2009)": "Pritchard, 2009",
     "Pritchard (2014)": "Pritchard, 2014",
     "Pritchard, 2009": "Pritchard, 2009",
@@ -21982,6 +22049,8 @@
     "Ramirez (2013)": "Ramirez, 2013",
     "Ramirez Yee (2024)": "Ramirez Yee, 2024",
     "Ramirez Yee, 2024": "Ramirez Yee, 2024",
+    "Ramirez et al. (2006)": "Ramirez et al., 2006",
+    "Ramirez et al., 2006": "Ramirez et al., 2006",
     "Ramirez, 1997": "Ramirez, 1997",
     "Ramirez, 2006": "Ramirez, 2006",
     "Ramirez, 2013": "Ramirez, 2013",
@@ -22018,6 +22087,8 @@
     "Ransford-Kaldon, 2011": "Ransford-Kaldon, 2011",
     "Rapoport (1970)": "Rapoport, 1970",
     "Rapoport, 1970": "Rapoport, 1970",
+    "Rappleye (2012)": "Rappleye, 2012",
+    "Rappleye, 2012": "Rappleye, 2012",
     "Rashotte (2001)": "Rashotte, 2001",
     "Rashotte, 2001": "Rashotte, 2001",
     "Rasinski (2000)": "Rasinski, 2000",
@@ -22653,6 +22724,8 @@
     "Robertson, 2014": "Robertson, 2014",
     "Robertson, 2023": "Robertson, 2023",
     "Robin (2006)": "Robin, 2006",
+    "Robin Alexander (2012)": "Robin Alexander, 2012",
+    "Robin Alexander, 2012": "Robin Alexander, 2012",
     "Robin Peddie (2003)": "Robin Peddie, 2003",
     "Robin Peddie, 2003": "Robin Peddie, 2003",
     "Robin, 2006": "Robin, 2006",
@@ -23186,7 +23259,9 @@
     "Rutkowski & Rutkowski (2016)": "Rutkowski & Rutkowski, 2016",
     "Rutkowski & Rutkowski, 2016": "Rutkowski & Rutkowski, 2016",
     "Rutkowski (2007)": "Rutkowski, 2007",
+    "Rutkowski (2015)": "Rutkowski, 2015",
     "Rutkowski, 2007": "Rutkowski, 2007",
+    "Rutkowski, 2015": "Rutkowski, 2015",
     "Rutstein & Johnson (2004)": "Rutstein & Johnson, 2004",
     "Rutstein & Johnson, 2004": "Rutstein & Johnson, 2004",
     "Rutt (2014)": "Rutt, 2014",
@@ -23844,12 +23919,14 @@
     "Schirm et al., 2006": "Schirm et al., 2006",
     "Schissler & Soysal (2005)": "Schissler & Soysal, 2005",
     "Schissler & Soysal, 2005": "Schissler & Soysal, 2005",
+    "Schleicher (2007)": "Schleicher, 2007",
     "Schleicher (2011)": "Schleicher, 2011",
     "Schleicher (2012)": "Schleicher, 2012",
     "Schleicher (2017)": "Schleicher, 2017",
     "Schleicher (2018)": "Schleicher, 2018",
     "Schleicher et al. (2021)": "Schleicher et al., 2021",
     "Schleicher et al., 2021": "Schleicher et al., 2021",
+    "Schleicher, 2007": "Schleicher, 2007",
     "Schleicher, 2011": "Schleicher, 2011",
     "Schleicher, 2012": "Schleicher, 2012",
     "Schleicher, 2017": "Schleicher, 2017",
@@ -25815,6 +25892,8 @@
     "Stewart (2012)": "Stewart, 2012",
     "Stewart (2017)": "Stewart, 2017",
     "Stewart (2022)": "Stewart, 2022",
+    "Stewart Fraser (1964)": "Stewart Fraser, 1964",
+    "Stewart Fraser, 1964": "Stewart Fraser, 1964",
     "Stewart et al. (2019)": "Stewart et al., 2019",
     "Stewart et al., 2019": "Stewart et al., 2019",
     "Stewart, 1990": "Stewart, 1990",
@@ -26724,6 +26803,8 @@
     "Thomas, 2016": "Thomas, 2016",
     "Thomas’s (1928)": "Thomas’s, 1928",
     "Thomas’s, 1928": "Thomas’s, 1928",
+    "Thompson & Cook (2015)": "Thompson & Cook, 2015",
+    "Thompson & Cook, 2015": "Thompson & Cook, 2015",
     "Thompson & Higgins (2002)": "Thompson & Higgins, 2002",
     "Thompson & Higgins, 2002": "Thompson & Higgins, 2002",
     "Thompson & Parreira do Amaral (2022)": "Thompson & Parreira do Amaral, 2022",
@@ -26826,7 +26907,9 @@
     "Tijssen (2012)": "Tijssen, 2012",
     "Tijssen, 2012": "Tijssen, 2012",
     "Tikly (2004)": "Tikly, 2004",
+    "Tikly (2015)": "Tikly, 2015",
     "Tikly, 2004": "Tikly, 2004",
+    "Tikly, 2015": "Tikly, 2015",
     "Tillman (2002)": "Tillman, 2002",
     "Tillman, 2002": "Tillman, 2002",
     "Tillmann (2004)": "Tillmann, 2004",
@@ -27039,6 +27122,8 @@
     "Torgesen, 1999": "Torgesen, 1999",
     "Torgesen, 2006": "Torgesen, 2006",
     "Torgesen, 2009": "Torgesen, 2009",
+    "Torney-Purta & Amadeo (2013)": "Torney-Purta & Amadeo, 2013",
+    "Torney-Purta & Amadeo, 2013": "Torney-Purta & Amadeo, 2013",
     "Torrance (1972)": "Torrance, 1972",
     "Torrance (1974)": "Torrance, 1974",
     "Torrance (1981)": "Torrance, 1981",
@@ -27185,6 +27270,8 @@
     "Tripp, 1985": "Tripp, 1985",
     "Tripp, 1993": "Tripp, 1993",
     "Tripp, 2003": "Tripp, 2003",
+    "Trohler (2015)": "Trohler, 2015",
+    "Trohler, 2015": "Trohler, 2015",
     "Troltsch (2005)": "Troltsch, 2005",
     "Troltsch, 2005": "Troltsch, 2005",
     "Trotsky (1930)": "Trotsky, 1930",
@@ -28928,6 +29015,10 @@
     "Winters, 2006": "Winters, 2006",
     "Winters, 2012": "Winters, 2012",
     "Winters, 2014": "Winters, 2014",
+    "Winthrop & Anderson Simons (2013)": "Winthrop & Anderson Simons, 2013",
+    "Winthrop & Anderson Simons, 2013": "Winthrop & Anderson Simons, 2013",
+    "Winthrop et al. (2015)": "Winthrop et al., 2015",
+    "Winthrop et al., 2015": "Winthrop et al., 2015",
     "Wirsich et al. (2016)": "Wirsich et al., 2016",
     "Wirsich et al., 2016": "Wirsich et al., 2016",
     "Wirthwein et al. (2013)": "Wirthwein et al., 2013",
@@ -29522,7 +29613,9 @@
     "Yoshino, 2004": "Yoshino, 2004",
     "Yost et al. (2015)": "Yost et al., 2015",
     "Yost et al., 2015": "Yost et al., 2015",
+    "You & Morris (2015)": "You & Morris, 2015",
     "You & Morris (2016)": "You & Morris, 2016",
+    "You & Morris, 2015": "You & Morris, 2015",
     "You & Morris, 2016": "You & Morris, 2016",
     "You (2019)": "You, 2019",
     "You et al. (2023)": "You et al., 2023",
@@ -29730,6 +29823,7 @@
     "Zhang & Zhao (2026)": "Zhang & Zhao, 2026",
     "Zhang & Zhao, 2026": "Zhang & Zhao, 2026",
     "Zhang (2010)": "Zhang, 2010",
+    "Zhang (2011)": "Zhang, 2011",
     "Zhang (2015)": "Zhang, 2015",
     "Zhang (2017)": "Zhang, 2017",
     "Zhang (2018)": "Zhang, 2018",
@@ -29765,6 +29859,7 @@
     "Zhang et al., 2023b": "Zhang et al., 2023b",
     "Zhang et al., 2024": "Zhang et al., 2024",
     "Zhang, 2010": "Zhang, 2010",
+    "Zhang, 2011": "Zhang, 2011",
     "Zhang, 2015": "Zhang, 2015",
     "Zhang, 2017": "Zhang, 2017",
     "Zhang, 2018": "Zhang, 2018",
@@ -35169,6 +35264,21 @@
       ],
       "title": ""
     },
+    "Alexander, 2012": {
+      "aliases": [
+        "Alexander, 2012",
+        "Alexander (2012)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Alexander, 2012"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
+      ],
+      "title": ""
+    },
     "Alexander, 2013": {
       "aliases": [
         "Alexander, 2013",
@@ -37434,6 +37544,21 @@
       "seen_in": [],
       "title": "The effects of reciprocal teaching techniques on reading comprehension for limited English proficient students"
     },
+    "Andere, 2008": {
+      "aliases": [
+        "Andere, 2008",
+        "Andere (2008)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Andere, 2008"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
+      ],
+      "title": ""
+    },
     "Anders Ericsson et al., 1993": {
       "aliases": [
         "Anders Ericsson et al., 1993",
@@ -37648,6 +37773,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Education Policy/Argument_Simpson_2017_JEdPolicy.md"
+      ],
+      "title": ""
+    },
+    "Anderson et al., 2016": {
+      "aliases": [
+        "Anderson et al., 2016",
+        "Anderson et al. (2016)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Anderson et al., 2016"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
       ],
       "title": ""
     },
@@ -41243,6 +41383,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Can evidence-based prevention programs be sustained in community practice settings? The Early Risers’ advanced-stage effectiveness trial"
+    },
+    "Auld & Morris, 2014": {
+      "aliases": [
+        "Auld & Morris, 2014",
+        "Auld & Morris (2014)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Auld & Morris, 2014"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
+      ],
+      "title": ""
     },
     "Auld & Morris, 2016": {
       "aliases": [
@@ -45098,6 +45253,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Deng_2016_CE.md",
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md",
         "wiki/arguments/journal-articles/Journal of Educational Change/Argument_Barrenechea_2023_JEC.md",
         "wiki/concepts/comparative-education/High-Performing Education Systems.md",
         "wiki/concepts/comparative-education/Performative Turn.md",
@@ -45853,6 +46009,21 @@
       "seen_in": [],
       "title": "Heterogenous teacher effects of two incentive schemes  Evidence from a low-income country"
     },
+    "Barrett & Crossley, 2015": {
+      "aliases": [
+        "Barrett & Crossley, 2015",
+        "Barrett & Crossley (2015)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Barrett & Crossley, 2015"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
+      ],
+      "title": ""
+    },
     "Barrett & Prendergast, 2025": {
       "aliases": [
         "Barrett & Prendergast, 2025",
@@ -45865,6 +46036,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research Review/Argument_Hagevold_Forsstrom_Keles_2026_ERR.md"
+      ],
+      "title": ""
+    },
+    "Barrett et al., 2015": {
+      "aliases": [
+        "Barrett et al., 2015",
+        "Barrett et al. (2015)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Barrett et al., 2015"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
       ],
       "title": ""
     },
@@ -50140,7 +50326,8 @@
         "wiki/concepts/instruction-pedagogy/Inclusive Education.md",
         "wiki/concepts/research-methodology/Critique of Meta-analysis.md",
         "wiki/concepts/research-methodology/Interaction Effect.md",
-        "wiki/methods/quantitative/Randomised Controlled Trials.md"
+        "wiki/methods/quantitative/Randomised Controlled Trials.md",
+        "wiki/persons/us/David Berliner.md"
       ],
       "title": "Comment: Educational research: The hardest science of all"
     },
@@ -50171,7 +50358,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/educational-policy-reform/Performance Indicators.md",
-        "wiki/concepts/political-economy-geopolitics/Economic Fundamentalism.md"
+        "wiki/concepts/political-economy-geopolitics/Economic Fundamentalism.md",
+        "wiki/persons/us/David Berliner.md"
       ],
       "title": ""
     },
@@ -57065,6 +57253,21 @@
       "seen_in": [],
       "title": "The effects of a comprehensive early intervention program for at-risk students on self-esteem and academic performance variables"
     },
+    "Bray & Kobakhidze, 2014": {
+      "aliases": [
+        "Bray & Kobakhidze, 2014",
+        "Bray & Kobakhidze (2014)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Bray & Kobakhidze, 2014"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
+      ],
+      "title": ""
+    },
     "Bray & Manzon, 2007": {
       "aliases": [
         "Bray & Manzon, 2007",
@@ -57143,6 +57346,21 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Australian Journal of Language and Literacy/Argument_OConnor_2020_AJLL.md",
         "wiki/concepts/instruction-pedagogy/Language Experience Approach.md"
+      ],
+      "title": ""
+    },
+    "Breakspear, 2012": {
+      "aliases": [
+        "Breakspear, 2012",
+        "Breakspear (2012)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Breakspear, 2012"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
       ],
       "title": ""
     },
@@ -60359,6 +60577,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "The effects of differential kindergarten program length on achievement among developmentally ready and not-ready children"
+    },
+    "Burdett, 2013": {
+      "aliases": [
+        "Burdett, 2013",
+        "Burdett (2013)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Burdett, 2013"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
+      ],
+      "title": ""
     },
     "Burgess et al., 2018": {
       "aliases": [
@@ -65260,6 +65493,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/facts/uk/What Works Network.md"
+      ],
+      "title": ""
+    },
+    "Carvalho & Costa, 2015": {
+      "aliases": [
+        "Carvalho & Costa, 2015",
+        "Carvalho & Costa (2015)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Carvalho & Costa, 2015"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
       ],
       "title": ""
     },
@@ -75873,6 +76121,21 @@
       ],
       "title": "Case study research methods and comparative education"
     },
+    "Crossley, 2014": {
+      "aliases": [
+        "Crossley, 2014",
+        "Crossley (2014)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Crossley, 2014"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
+      ],
+      "title": ""
+    },
     "Crotty, 1998": {
       "aliases": [
         "Crotty, 1998",
@@ -77300,6 +77563,21 @@
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch13.md",
         "wiki/concepts/research-methodology/Self-report Bias.md",
         "wiki/methods/quantitative/Imputation Methods.md"
+      ],
+      "title": ""
+    },
+    "Dale, 2015": {
+      "aliases": [
+        "Dale, 2015",
+        "Dale (2015)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Dale, 2015"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
       ],
       "title": ""
     },
@@ -91292,6 +91570,21 @@
       ],
       "title": ""
     },
+    "Esther Ho, 2014": {
+      "aliases": [
+        "Esther Ho, 2014",
+        "Esther Ho (2014)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Esther Ho, 2014"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
+      ],
+      "title": ""
+    },
     "Estrella et al., 2018": {
       "aliases": [
         "Estrella et al., 2018",
@@ -98049,6 +98342,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cowen(Ed.)_2009_Springer/Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings.md",
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md",
         "wiki/concepts/comparative-education/Proto-Scientific Motif.md",
         "wiki/concepts/educational-psychology/Faculty Psychology.md",
         "wiki/concepts/teacher-education/Normal School.md",
@@ -102049,6 +102343,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md",
         "wiki/facts/france/Esquisse d'un ouvrage sur l'éducation comparée.md"
       ],
       "title": ""
@@ -107203,6 +107498,21 @@
       ],
       "title": ""
     },
+    "Gorur & Wu, 2015": {
+      "aliases": [
+        "Gorur & Wu, 2015",
+        "Gorur & Wu (2015)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Gorur & Wu, 2015"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
+      ],
+      "title": ""
+    },
     "Gorur, 2015": {
       "aliases": [
         "Gorur, 2015",
@@ -109808,6 +110118,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/reports-policy-documents/RoyalSociety_2026_ScienceForSociety/Argument_RoyalSociety_2026_ScienceForSociety_Ch04.md"
+      ],
+      "title": ""
+    },
+    "Grubb & Lazerson, 2004": {
+      "aliases": [
+        "Grubb & Lazerson, 2004",
+        "Grubb & Lazerson (2004)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Grubb & Lazerson, 2004"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
       ],
       "title": ""
     },
@@ -114094,6 +114419,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md",
         "wiki/arguments/journal-articles/Journal of Educational Change/Argument_Zhao_2020_JEC.md"
       ],
       "title": ""
@@ -120157,6 +120483,21 @@
       ],
       "title": ""
     },
+    "Ho & Sum, 2013": {
+      "aliases": [
+        "Ho & Sum, 2013",
+        "Ho & Sum (2013)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Ho & Sum, 2013"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
+      ],
+      "title": ""
+    },
     "Ho, 2007": {
       "aliases": [
         "Ho, 2007",
@@ -124903,6 +125244,21 @@
       ],
       "title": ""
     },
+    "IEA, 2013": {
+      "aliases": [
+        "IEA, 2013",
+        "IEA (2013)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "IEA, 2013a"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
+      ],
+      "title": ""
+    },
     "IIEP Dakar, 2025": {
       "aliases": [
         "IIEP Dakar, 2025",
@@ -128434,6 +128790,21 @@
       ],
       "title": ""
     },
+    "Jensen et al., 2012": {
+      "aliases": [
+        "Jensen et al., 2012",
+        "Jensen et al. (2012)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Jensen et al., 2012"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
+      ],
+      "title": ""
+    },
     "Jensen, 1997": {
       "aliases": [
         "Jensen, 1997",
@@ -128629,6 +129000,21 @@
       "seen_in": [
         "wiki/concepts/science-policy/Assured Demand.md",
         "wiki/facts/us/Bell Labs.md"
+      ],
+      "title": ""
+    },
+    "Jerrim, 2011": {
+      "aliases": [
+        "Jerrim, 2011",
+        "Jerrim (2011)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Jerrim, 2011"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
       ],
       "title": ""
     },
@@ -132629,6 +133015,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/comparative-education/High-Performing Education Systems.md"
+      ],
+      "title": ""
+    },
+    "Kamens, 2015": {
+      "aliases": [
+        "Kamens, 2015",
+        "Kamens (2015)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Kamens, 2015"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
       ],
       "title": ""
     },
@@ -144050,6 +144451,21 @@
       ],
       "title": ""
     },
+    "LMTF, 2013": {
+      "aliases": [
+        "LMTF, 2013",
+        "LMTF (2013)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "LMTF, 2013"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
+      ],
+      "title": ""
+    },
     "LNAT Consortium, 2004": {
       "aliases": [
         "LNAT Consortium, 2004",
@@ -145954,6 +146370,21 @@
       ],
       "title": ""
     },
+    "Lauder, 2015": {
+      "aliases": [
+        "Lauder, 2015",
+        "Lauder (2015)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Lauder, 2015"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
+      ],
+      "title": ""
+    },
     "Lauen & Gaddis, 2013": {
       "aliases": [
         "Lauen & Gaddis, 2013",
@@ -147127,6 +147558,21 @@
         "wiki/concepts/educational-policy-reform/Examination-Oriented Education.md",
         "wiki/concepts/educational-policy-reform/High-Stakes Testing.md",
         "wiki/concepts/sociology-of-education/Computerization of Education.md"
+      ],
+      "title": ""
+    },
+    "Learning Metrics Taskforce, 2013": {
+      "aliases": [
+        "Learning Metrics Taskforce, 2013",
+        "Learning Metrics Taskforce (2013)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Learning Metrics Taskforce, 2013"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
       ],
       "title": ""
     },
@@ -148876,6 +149322,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Preschoolers' Acquisition of Scientific Vocabulary through Repeated Read-Aloud Events, Retellings, and Hands-On Science Activities"
+    },
+    "Leung, 2014": {
+      "aliases": [
+        "Leung, 2014",
+        "Leung (2014)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Leung, 2014"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
+      ],
+      "title": ""
     },
     "Leung, 2015": {
       "aliases": [
@@ -152587,6 +153048,21 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_McKnight_2020_Discourse.md",
         "wiki/concepts/educational-policy-reform/Performativity of Measurement.md"
+      ],
+      "title": ""
+    },
+    "Lockheed & Wagemaker, 2013": {
+      "aliases": [
+        "Lockheed & Wagemaker, 2013",
+        "Lockheed & Wagemaker (2013)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Lockheed & Wagemaker, 2013"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
       ],
       "title": ""
     },
@@ -159005,6 +159481,21 @@
       ],
       "title": "Wie lässt sich die Experimentierstrategie-Nutzung fördern? Ein Vergleich verschieden gestalteter Prompts"
     },
+    "Marsh & Willis, 1995": {
+      "aliases": [
+        "Marsh & Willis, 1995",
+        "Marsh & Willis (1995)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Marsh & Willis, 1995"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
+      ],
+      "title": ""
+    },
     "Marsh et al., 2021": {
       "aliases": [
         "Marsh et al., 2021",
@@ -161166,6 +161657,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Oracy Curriculum, Culture and Assessment Toolkit  Evaluation report and Executive summary"
+    },
+    "May et al., 2003": {
+      "aliases": [
+        "May et al., 2003",
+        "May et al. (2003)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "May et al., 2003"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
+      ],
+      "title": ""
     },
     "May, 2016": {
       "aliases": [
@@ -165056,6 +165562,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md",
         "wiki/arguments/journal-articles/Global Social Policy/Argument_Niemann_Martens_2018_GSP.md"
       ],
       "title": ""
@@ -165162,6 +165669,21 @@
       "isbn": "978-0-7914-6916-3",
       "seen_in": [],
       "title": "New Institutionalism in Education"
+    },
+    "Meyer & Schiller, 2013": {
+      "aliases": [
+        "Meyer & Schiller, 2013",
+        "Meyer & Schiller (2013)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Meyer & Schiller, 2013"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
+      ],
+      "title": ""
     },
     "Meyer & Walter-Laager, 2012": {
       "aliases": [
@@ -169024,7 +169546,9 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md",
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Yan_2025_JCS.md",
+        "wiki/concepts/curriculum/Curriculum Ideologies.md",
         "wiki/persons/uk/Paul Morris.md"
       ],
       "title": ""
@@ -169132,7 +169656,9 @@
         "Morris, 2012"
       ],
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
+      ],
       "title": "Multiple-Component Remediation for Developmental Reading Disabilities  IQ, Socioeconomic Status, and Race as Factors in Remedial Outcome"
     },
     "Morris, 2013a": {
@@ -169172,6 +169698,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md",
         "wiki/arguments/journal-articles/Journal of Educational Change/Argument_Barrenechea_2023_JEC.md",
         "wiki/facts/global/McKinsey Education Reports.md"
       ],
@@ -169927,6 +170454,21 @@
       ],
       "title": ""
     },
+    "Moss & Goldstein, 2014": {
+      "aliases": [
+        "Moss & Goldstein, 2014",
+        "Moss & Goldstein (2014)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Moss & Goldstein, 2014"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
+      ],
+      "title": ""
+    },
     "Moss, 2013": {
       "aliases": [
         "Moss, 2013",
@@ -170132,6 +170674,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md",
         "wiki/arguments/journal-articles/Journal of Educational Change/Argument_Barrenechea_2023_JEC.md",
         "wiki/concepts/curriculum/Scripted Curriculum.md",
         "wiki/concepts/educational-policy-reform/Deliverology.md",
@@ -174790,7 +175333,8 @@
         "wiki/concepts/educational-policy-reform/Academic Attrition.md",
         "wiki/concepts/educational-policy-reform/Side Effects.md",
         "wiki/facts/us/Adequate Yearly Progress.md",
-        "wiki/facts/us/No Child Left Behind Act 2001.md"
+        "wiki/facts/us/No Child Left Behind Act 2001.md",
+        "wiki/persons/us/David Berliner.md"
       ],
       "title": ""
     },
@@ -177859,6 +178403,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md",
         "wiki/arguments/journal-articles/Humanities and Social Sciences Communications/Argument_Li_2025_HSSC.md"
       ],
       "title": ""
@@ -177874,6 +178419,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md",
         "wiki/arguments/journal-articles/Leadership and Policy in Schools/Argument_Brown_Greany_2018_LPS.md"
       ],
       "title": ""
@@ -177935,6 +178481,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md",
         "wiki/arguments/journal-articles/Global Social Policy/Argument_Niemann_Martens_2018_GSP.md",
         "wiki/arguments/journal-articles/Industry and Higher Education/Argument_Natario_2025_IndHE.md",
         "wiki/arguments/reports-policy-documents/Argument_Bouckaert_2023_OECD.md",
@@ -178386,6 +178933,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Edovald_Nevill_2021_ECNUROE.md"
+      ],
+      "title": ""
+    },
+    "Oates, 2010": {
+      "aliases": [
+        "Oates, 2010",
+        "Oates (2010)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Oates, 2010"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
       ],
       "title": ""
     },
@@ -183771,6 +184333,21 @@
       ],
       "title": ""
     },
+    "Pearson, 2012": {
+      "aliases": [
+        "Pearson, 2012",
+        "Pearson (2012)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Pearson, 2012"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
+      ],
+      "title": ""
+    },
     "Peck & Theodore, 2010": {
       "aliases": [
         "Peck & Theodore, 2010",
@@ -184707,6 +185284,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/reports-policy-documents/Argument_Bouckaert_2023_OECD.md"
+      ],
+      "title": ""
+    },
+    "Perry & Tor, 2008": {
+      "aliases": [
+        "Perry & Tor, 2008",
+        "Perry & Tor (2008)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Perry & Tor, 2008"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
       ],
       "title": ""
     },
@@ -189654,6 +190246,21 @@
       ],
       "title": ""
     },
+    "Pring, 2004": {
+      "aliases": [
+        "Pring, 2004",
+        "Pring (2004)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Pring, 2004"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
+      ],
+      "title": ""
+    },
     "Pritchard, 2009": {
       "aliases": [
         "Pritchard, 2009",
@@ -192013,6 +192620,21 @@
       ],
       "title": ""
     },
+    "Ramirez et al., 2006": {
+      "aliases": [
+        "Ramirez et al., 2006",
+        "Ramirez et al. (2006)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Ramirez et al., 2006"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
+      ],
+      "title": ""
+    },
     "Ramirez, 1997": {
       "aliases": [
         "Ramirez, 1997",
@@ -192283,6 +192905,21 @@
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18.md"
       ],
       "title": "Three dilemmas in action research"
+    },
+    "Rappleye, 2012": {
+      "aliases": [
+        "Rappleye, 2012",
+        "Rappleye (2012)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Rappleye, 2012"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
+      ],
+      "title": ""
     },
     "Rashotte, 2001": {
       "aliases": [
@@ -196956,6 +197593,21 @@
       ],
       "title": ""
     },
+    "Robin Alexander, 2012": {
+      "aliases": [
+        "Robin Alexander, 2012",
+        "Robin Alexander (2012)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Robin Alexander, 2012"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
+      ],
+      "title": ""
+    },
     "Robin Peddie, 2003": {
       "aliases": [
         "Robin Peddie, 2003",
@@ -200896,6 +201548,21 @@
         "wiki/arguments/books/Cowen(Ed.)_2009_Springer/Argument_Rizvi_Lingard_2009_OECDEducationPolicy.md",
         "wiki/facts/global/World Bank.md",
         "wiki/facts/global/World Education Indicators.md"
+      ],
+      "title": ""
+    },
+    "Rutkowski, 2015": {
+      "aliases": [
+        "Rutkowski, 2015",
+        "Rutkowski (2015)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Rutkowski, 2015"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
       ],
       "title": ""
     },
@@ -205741,6 +206408,21 @@
       ],
       "title": ""
     },
+    "Schleicher, 2007": {
+      "aliases": [
+        "Schleicher, 2007",
+        "Schleicher (2007)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Schleicher, 2007"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
+      ],
+      "title": ""
+    },
     "Schleicher, 2011": {
       "aliases": [
         "Schleicher, 2011",
@@ -208861,6 +209543,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Deng_2016_CE.md",
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md",
         "wiki/arguments/journal-articles/Global Social Policy/Argument_Niemann_Martens_2018_GSP.md",
         "wiki/concepts/comparative-education/High-Performing Education Systems.md",
         "wiki/concepts/political-economy-geopolitics/Media Logic.md",
@@ -208879,6 +209562,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md",
         "wiki/concepts/educational-policy-reform/Smart Buys.md",
         "wiki/concepts/sociology-of-education/Epistemic Inequality.md"
       ],
@@ -210162,7 +210846,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch03.md"
+        "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch03.md",
+        "wiki/persons/us/David Berliner.md"
       ],
       "title": ""
     },
@@ -220071,6 +220756,21 @@
       ],
       "title": ""
     },
+    "Stewart Fraser, 1964": {
+      "aliases": [
+        "Stewart Fraser, 1964",
+        "Stewart Fraser (1964)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Stewart Fraser, 1964"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
+      ],
+      "title": ""
+    },
     "Stewart et al., 2019": {
       "aliases": [
         "Stewart et al., 2019",
@@ -226707,6 +227407,21 @@
       ],
       "title": ""
     },
+    "Thompson & Cook, 2015": {
+      "aliases": [
+        "Thompson & Cook, 2015",
+        "Thompson & Cook (2015)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Thompson & Cook, 2015"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
+      ],
+      "title": ""
+    },
     "Thompson & Higgins, 2002": {
       "aliases": [
         "Thompson & Higgins, 2002",
@@ -227465,6 +228180,21 @@
       "seen_in": [
         "wiki/concepts/comparative-education/Development Turn in Comparative Education.md",
         "wiki/concepts/political-economy-geopolitics/Re-Westernisation.md"
+      ],
+      "title": ""
+    },
+    "Tikly, 2015": {
+      "aliases": [
+        "Tikly, 2015",
+        "Tikly (2015)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Tikly, 2015"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
       ],
       "title": ""
     },
@@ -228949,6 +229679,21 @@
       "seen_in": [],
       "title": "Computer assisted instruction to prevent early reading difficulties in students at risk for dyslexia  Outcomes from two instructional approaches"
     },
+    "Torney-Purta & Amadeo, 2013": {
+      "aliases": [
+        "Torney-Purta & Amadeo, 2013",
+        "Torney-Purta & Amadeo (2013)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Torney-Purta & Amadeo, 2013"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
+      ],
+      "title": ""
+    },
     "Torrance, 1972": {
       "aliases": [
         "Torrance, 1972",
@@ -230006,6 +230751,21 @@
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18.md"
       ],
       "title": "Action Inquiry"
+    },
+    "Trohler, 2015": {
+      "aliases": [
+        "Trohler, 2015",
+        "Trohler (2015)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Trohler, 2015"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
+      ],
+      "title": ""
     },
     "Troltsch, 2005": {
       "aliases": [
@@ -242624,6 +243384,37 @@
       "seen_in": [],
       "title": "The Effects of New York City's Test-Based Promotion Policy"
     },
+    "Winthrop & Anderson Simons, 2013": {
+      "aliases": [
+        "Winthrop & Anderson Simons, 2013",
+        "Winthrop & Anderson Simons (2013)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Winthrop & Anderson Simons, 2013"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
+      ],
+      "title": ""
+    },
+    "Winthrop et al., 2015": {
+      "aliases": [
+        "Winthrop et al., 2015",
+        "Winthrop et al. (2015)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Winthrop et al., 2015"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md",
+        "wiki/facts/global/Learning Metrics Task Force.md"
+      ],
+      "title": ""
+    },
     "Wirsich et al., 2016": {
       "aliases": [
         "Wirsich et al., 2016",
@@ -243747,6 +244538,7 @@
       ],
       "isbn": "978-0-415-44171-1",
       "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md",
         "wiki/arguments/journal-articles/Global Education Outlook/Argument_Xie_Li_Huang_2021_GEO.md",
         "wiki/arguments/journal-articles/Global Social Policy/Argument_Niemann_Martens_2018_GSP.md",
         "wiki/concepts/comparative-education/Inquisitive Mode of Governance.md",
@@ -246850,6 +247642,21 @@
       ],
       "title": ""
     },
+    "You & Morris, 2015": {
+      "aliases": [
+        "You & Morris, 2015",
+        "You & Morris (2015)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "You & Morris, 2015"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
+      ],
+      "title": ""
+    },
     "You & Morris, 2016": {
       "aliases": [
         "You & Morris, 2016",
@@ -248497,6 +249304,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Chinese Studies Journal/Argument_Velasco_2022_CSJ.md"
+      ],
+      "title": ""
+    },
+    "Zhang, 2011": {
+      "aliases": [
+        "Zhang, 2011",
+        "Zhang (2011)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Zhang, 2011"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
       ],
       "title": ""
     },

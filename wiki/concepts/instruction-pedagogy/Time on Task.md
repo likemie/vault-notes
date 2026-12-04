@@ -11,7 +11,7 @@ aliases:
 summary: "学习者在课堂教学过程中实际专注投入于教师所提供学习活动的时间总量或比例。作为有效教学与学业成就的基础性前置条件，它反映了潜在教学机会向实质学习经历的转化效率；在世界银行Teach等工具中，通过瞬时定格快照操作化为教师提供学习活动与学生在轨人数的客观状态判定，但实证研究一致表明单纯增加在轨时间若缺乏高推论教学质量支撑，无法自发带来深层认知与社会情感技能发展。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 30
+related_count: 31
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -53,6 +53,7 @@ related_instruments:
   - "[[Stallings Classroom Observation System]]"
 related_persons:
   - "[[Olaf Köller]]"
+  - "[[David Berliner]]"
 related_facts:
   - "[[World Bank]]"
 related_arguments:
@@ -62,7 +63,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-15
-updated: 2026-11-28
+updated: 2026-12-05
 ---
 
 > [!def] Time on Task
@@ -182,7 +183,7 @@ updated: 2026-11-28
 > [!dev-timeline] 概念演变
 > - **1963 — 学校学习时间模型提出** 约翰·卡罗尔（John Carroll）提出学校学习模型，指出学习程度是学生实际花费的时间（Time Spent）与掌握该任务所需时间（Time Needed）的函数比值，将时间利用引入学习科学核心。
 > - **1975–1980 — 课堂微观时间实证测量** 简·斯托林斯（Jane Stallings）开发[[Stallings Classroom Observation System|斯托林斯课堂观察系统]]，采用连续时段编码测量教师教学时间与互动类型，开启大规模实地在轨时间计量先河。
-> - **1990 — 学业学习时间（ALT）分层成熟** 戴维·伯利纳（David Berliner）系统提出学业学习时间理论，严格区分分配时间、教学时间、在轨时间与成功学业学习时间，确立时间四层递进漏斗模型。
+> - **1990 — 学业学习时间（ALT）分层成熟** [[David Berliner|戴维·伯利纳]]（David Berliner）系统提出学业学习时间理论，严格区分分配时间、教学时间、在轨时间与成功学业学习时间，确立时间四层递进漏斗模型。
 > - **2019 — 全球中低收入国家标准化双轨融合** [[World Bank|世界银行]]发布 Teach [[Classroom Observation|课堂观察]]系统，将任务在轨时间与高推论行为量规分离并重，确立基于 1–10 秒瞬时定格快照的低推论抽样技术，成为全球南方教育质量监测的标准度量衡。[[Argument_WorldBank_2019_Teach|(World Bank Group, 2019, pp. 2–5)]]
 
 ---

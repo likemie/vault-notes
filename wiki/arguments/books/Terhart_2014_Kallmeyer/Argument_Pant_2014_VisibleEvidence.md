@@ -7,7 +7,7 @@ title: "Argument_Pant_2014_VisibleEvidence"
 argument_key: "Argument_Pant_2014_VisibleEvidence"
 argument_display_title: "Visible Evidence? Eine methodisch orientierte Auseinandersetzung mit John Hatties Meta-Metaanalysen"
 argument_kind: "book-chapter"
-argument_related_count: 60
+argument_related_count: 61
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -88,6 +88,7 @@ related_persons:
   - "[[Richard J. Shavelson]]"
   - "[[Robert Slavin]]"
   - "[[Hans Anand Pant]]"
+  - "[[David Berliner]]"
   - "[[Ulrich Trautwein]]"
   - "[[Ivan Snook]]"
 related_facts:
@@ -100,7 +101,7 @@ related_arguments:
   - "[[Argument_Brugelmann_2014_LocalPractice]]"
 status: active
 created: 2026-12-04
-updated: 2026-12-04
+updated: 2026-12-05
 ---
 
 > [!question]
@@ -126,7 +127,7 @@ updated: 2026-12-04
 > | **可见教学与激活者/促进者模型**<br>[[Visible Learning]] / [[Teacher as Activator]] | 作为哈蒂整理 138 项影响因素的解释框架，以师生双向视角转换与[[Feedback\|反馈]]为核心，将教师行为区分为激活者（activator）与促进者（facilitator）。（pp. 140–141） |
 
 > [!warrant]- 理论如何支撑论证
-> [[Hans Anand Pant|汉斯·阿南德·潘特]]（Hans Anand Pant）的论证分三层推进：首先借助戴维·伯林纳（David Berliner）关于教育研究三重复杂性的论述（Berliner, 2002），破除将生物医学随机对照疗效标准直接套用到课堂教学的前提；其次结合雅各布·科恩（Jacob Cohen）的效应量定义（Cohen, 1988）、赛德尔与沙维尔森（Seidel & Shavelson, 2007）的调节分析定位及斯拉文（Slavin, 2008）的[[Best Evidence Synthesis|最佳证据综合]]思路，确立异质性调节分析与研究规模加权两项检验标准，并以家庭作业多层研究展示双变量汇总的简化代价；最后用这两项标准逐一审计《可见的学习》的二阶汇总程序、标准误计算与激活者模型，揭示其原则表态与统计实践之间的断层。（pp. 135–145）
+> [[Hans Anand Pant|汉斯·阿南德·潘特]]（Hans Anand Pant）的论证分三层推进：首先借助[[David Berliner|戴维·伯林纳]]（David Berliner）关于教育研究三重复杂性的论述（Berliner, 2002），破除将生物医学随机对照疗效标准直接套用到课堂教学的前提；其次结合雅各布·科恩（Jacob Cohen）的效应量定义（Cohen, 1988）、赛德尔与沙维尔森（Seidel & Shavelson, 2007）的调节分析定位及斯拉文（Slavin, 2008）的[[Best Evidence Synthesis|最佳证据综合]]思路，确立异质性调节分析与研究规模加权两项检验标准，并以家庭作业多层研究展示双变量汇总的简化代价；最后用这两项标准逐一审计《可见的学习》的二阶汇总程序、标准误计算与激活者模型，揭示其原则表态与统计实践之间的断层。（pp. 135–145）
 
 ---
 

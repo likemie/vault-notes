@@ -5,7 +5,7 @@ aliases:
 summary: "指将自由市场机制与经济效率上升为解释并裁决人类一切社会生活、制度安排与道德伦理的最高自明法则；在跨国教育政策中，将教育公平窄化为形式上的学校准入，将性别平权简化为盘活女性劳动力的减贫工具，将社会资本残余化为社会维稳手段，抽空了实质社会正义的批判核心。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 28
+related_count: 29
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -45,6 +45,7 @@ related_instruments: []
 related_persons:
   - "[[Fazal Rizvi]]"
   - "[[Bob Lingard]]"
+  - "[[David Berliner]]"
 related_facts:
   - "[[OECD]]"
   - "[[World Bank]]"
@@ -53,7 +54,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-14
-updated: 2026-11-19
+updated: 2026-12-05
 ---
 
 ---
@@ -120,7 +121,7 @@ updated: 2026-11-19
 > **公平概念窄化维度** 本类命题探讨教育公平在跨国政策中如何经历从追求社会实质平等向满足劳动力准入形式平等的转变。
 
 > [!claim] Berliner, D. C.
-> **量化技术对政治正义的遮蔽** 戴维·伯利纳（David C. Berliner, 2007）指出，在大规模跨国测评的技术框架下，关于公平的考察被严重简化为统计[[Variable|变量]]层面的形式入学机会与背景变量关联度分析，这种技术聚焦掩盖了国家内部及国家之间根深蒂固的贫困、种族与制度性剥夺等核心正义问题。
+> **量化技术对政治正义的遮蔽** [[David Berliner|戴维·伯利纳]]（David C. Berliner, 2007）指出，在大规模跨国测评的技术框架下，关于公平的考察被严重简化为统计[[Variable|变量]]层面的形式入学机会与背景变量关联度分析，这种技术聚焦掩盖了国家内部及国家之间根深蒂固的贫困、种族与制度性剥夺等核心正义问题。
 
 > [!claim] Rizvi, F. & Lingard, B.
 > **形式准入对实质不平等的掩饰** 里兹维与林加德（[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|Rizvi & Lingard, 2009]]）进一步论证，虽然经合组织声称重视教育机会均等，但其关切仅仅停留在“为所有人提供形式上的学校教育入口”，以保证劳动力供给的充足性；这一做法完全符合市场效率原则，却刻意回避了不同阶层在教育过程中所遭遇的[[Hegemony|文化霸权]]、课程排斥与毕业后不平等的社会结果，将追求实质正义的广泛民主事业矮化为单纯的资源输入管理。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, pp. 448–449)]]

@@ -10,7 +10,7 @@ subtype: program
 region: global
 fact_region: "global"
 fact_kind: "program"
-fact_related_count: 202
+fact_related_count: 203
 fact_related_level: 20
 fact_related_stars: "💎💎💎💎💎💎⭐⭐"
 fact_related_color: "#fecdd3"
@@ -145,6 +145,7 @@ related_persons:
   - "[[Fazal Rizvi]]"
   - "[[Bob Lingard]]"
   - "[[Steen Nepper Larsen]]"
+  - "[[David Berliner]]"
   - "[[Richard Münch]]"
   - "[[Pierre Bourdieu]]"
 related_facts:
@@ -235,7 +236,7 @@ related_theories:
 confidence: high
 status: active
 created: 2026-05-17
-updated: 2026-11-28
+updated: 2026-12-05
 ---
 
 ---
@@ -392,7 +393,7 @@ updated: 2026-11-28
 > > 跨国联赛排名的持续炒作强化了劳动力市场的文凭筛选预期，将教育从培育民主公民的公共福祉降解为争夺相对优势的[[Positional Good|位置性商品]]，不仅驱动了中产阶级家长对私立[[School Choice|择校]]与课外补习的军备竞赛，也诱发各国陷入追求相对位次提升的宏观内耗博弈。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, pp. 446, 451–452)]]
 >
 > > [!axis] 形式入学机会对实质教育正义的窄化
-> > 尽管 PISA 背景[[Questionnaire|问卷]]揭示了学生[[Socioeconomic Status|社会经济地位]]（SES）与[[Academic Achievement|学业成就]]之间的显著相关性，大卫·伯利纳（David Berliner, 2007）以及里兹维与林加德指出，PISA 将教育公平狭隘地界定为形式上的入学机会（formal access），回避了更深层的教育正义与结构性不平等问题，使公平议题沦为支撑[[Knowledge-Based Economy|知识经济]][[Social Imaginary|社会想象]]与[[Human Capital Theory|人力资本]]最大化的附属指标。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, pp. 448–449)]]
+> > 尽管 PISA 背景[[Questionnaire|问卷]]揭示了学生[[Socioeconomic Status|社会经济地位]]（SES）与[[Academic Achievement|学业成就]]之间的显著相关性，[[David Berliner|大卫·伯利纳]]（David Berliner, 2007）以及里兹维与林加德指出，PISA 将教育公平狭隘地界定为形式上的入学机会（formal access），回避了更深层的教育正义与结构性不平等问题，使公平议题沦为支撑[[Knowledge-Based Economy|知识经济]][[Social Imaginary|社会想象]]与[[Human Capital Theory|人力资本]]最大化的附属指标。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, pp. 448–449)]]
 >
 > > [!axis] 学科[[Epistemology|认识论]]矮化与教学因果误读
 > > 比较教育学者指出量化排名脱离历史文化语境，瓦解了战后比较教育倡导的超然[[Navigation Metaphor in Comparative Education|航海隐喻]]（[[Argument_Mitter_2009_Europe|Mitter, 2009, pp. 95–99]]）；同时，背景问卷的方法学缺陷引发了所谓“[[Inquiry-Based Learning|探究式教学]]与成绩负相关”的假象，误导了课堂教学[[Causality|因果推断]]（[[Argument_DeJong_2023_ERR|De Jong et al., 2023]]）。系统理论批判详见 [[Critique of PISA]]，国际学者联合公开抵制行动详见 [[2014 Open Letter on PISA]]。

@@ -5,7 +5,7 @@ aliases:
 summary: "围绕元分析方法论前提、证据库与操作程序、统计推断、聚合后的政策用途和认识论立场形成的批评体系，并对照各项批评的方法学回应与遗留问题"
 type: concept
 domain: "research-methodology"
-related_count: 87
+related_count: 88
 related_level: 8
 related_stars: "💎💎⭐⭐"
 related_color: "#ddd6fe"
@@ -107,11 +107,12 @@ related_theories:
   - "[[Critical Realism]]"
   - "[[Realist Evaluation]]"
 related_persons:
+  - "[[David Berliner]]"
   - "[[Hans Anand Pant]]"
 confidence: medium
 status: draft
 created: 2026-07-13
-updated: 2026-12-04
+updated: 2026-12-05
 ---
 
 ---
@@ -191,7 +192,7 @@ updated: 2026-12-04
 > **作为输入的 RCT 本身的局限** 元分析常把 [[Randomised Controlled Trials\|RCT]] 当作最佳输入，但 RCT 自身存在四类限制：为得到清晰的[[Causality|因果关系]]而缩小样本，结果难以推广 (Clarke & Dawson, 1999)；[[Random Assignment|随机化]]带来的伦理问题，如对照组被拒绝获得资源、[[Informed Consent\|知情同意]]使样本偏向志愿者 (Fitz-Gibbon & Morris, 1987)，以及在惩戒等情境中可能违背自然正义 (Wilkins, 1969)；[[Attrition\|样本流失]]破坏组间对等 (Campbell & Stanley, 1963)；情境随时间不可逆地变化，把时间与情境视为固定是对现实的简化 (Prigogine & Stengers, 1985)。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch17\|(Cohen et al., 2011, Ch. 17)]]
 
 > [!claim] Berliner (2002); [[Argument_Pant_2014_VisibleEvidence\|Pant (2014)]]
-> **多重情境、普遍交互、短半衰期与双变量简化代价** 戴维·伯林纳（David Berliner, 2002）提出教育研究之所以不同于生物医学，源于三项结构特征：真实教与学情境中多重背景因素的叠加影响（power of contexts）、无处不在的[[Interaction Effect|交互作用]]（ubiquity of interactions）以及实证发现随制度与实践变化迅速过时的短半衰期（half-life）。[[Hans Anand Pant|汉斯·阿南德·潘特]]（Hans Anand Pant）据此指出，[[Effect Size|效应量]] $d$ 通常仅捕捉单一[[Independent Variable|自变量]]对单一结果的双变量关系，迫使元分析退回到方法更精细的原始研究之分化水平以下，甚至无法纳入未报告简单双变量关系的优质多层[[Longitudinal Study|纵向研究]]；以[[Homework|家庭作业]]为例，Cooper et al. (2006) 的元分析呈现一致正向关联，而 Trautwein et al. (2009) 的多层纵向分析在控制瑞士学校类型与先前成绩后，班级层面的正向效应消失且学生层面出现反转。元分析在教育中的核心价值主要体现在借助调节分析识别情境变异（Seidel & Shavelson, 2007），充当探索性起点。[[Argument_Pant_2014_VisibleEvidence\|(Pant, 2014, pp. 135–139, 144–145)]]
+> **多重情境、普遍交互、短半衰期与双变量简化代价** [[David Berliner|戴维·伯林纳]]（David Berliner, 2002）提出教育研究之所以不同于生物医学，源于三项结构特征：真实教与学情境中多重背景因素的叠加影响（power of contexts）、无处不在的[[Interaction Effect|交互作用]]（ubiquity of interactions）以及实证发现随制度与实践变化迅速过时的短半衰期（half-life）。[[Hans Anand Pant|汉斯·阿南德·潘特]]（Hans Anand Pant）据此指出，[[Effect Size|效应量]] $d$ 通常仅捕捉单一[[Independent Variable|自变量]]对单一结果的双变量关系，迫使元分析退回到方法更精细的原始研究之分化水平以下，甚至无法纳入未报告简单双变量关系的优质多层[[Longitudinal Study|纵向研究]]；以[[Homework|家庭作业]]为例，Cooper et al. (2006) 的元分析呈现一致正向关联，而 Trautwein et al. (2009) 的多层纵向分析在控制瑞士学校类型与先前成绩后，班级层面的正向效应消失且学生层面出现反转。元分析在教育中的核心价值主要体现在借助调节分析识别情境变异（Seidel & Shavelson, 2007），充当探索性起点。[[Argument_Pant_2014_VisibleEvidence\|(Pant, 2014, pp. 135–139, 144–145)]]
 
 ---
 

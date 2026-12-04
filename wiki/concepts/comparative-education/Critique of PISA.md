@@ -121,7 +121,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-11
-updated: 2026-11-21
+updated: 2026-12-05
 ---
 
 ---
@@ -267,7 +267,7 @@ updated: 2026-11-21
 > - **2000–2004 — 技术争议与早期文化抵触** 首届 PISA 结果公布引发德日等国政策震荡；学者初期批评主要集中于跨语言翻译等价性、文化偏倚以及从正规课程知识向情境素养转移引发的学科体系担忧。
 > - **2008–2009 — 学科史危机反思与认识论批判深化** 比较教育与批判政策学者展开系统学理反思。沃尔夫冈·米特尔指出跨国大规模测验瓦解了比较教育学者的航海领航员隐喻；阿兰·德罗西埃、法扎尔·里兹维与鲍勃·林加德从公约社会学与[[Governmentality|治理术]]切入，深刻解构了 PISA 制造“统计等值空间”、以信度压倒效度以及通过“数字即政策”推行远处掌舵的治理本质。[[Argument_Mitter_2009_Europe|(Mitter, 2009)]]; [[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009)]]
 > - **2014 — 全球逾百名学者联名公开信与体制混杂化批判** 来自全球数十个国家的逾百名学者向施莱歇尔发表公开信（[[2014 Open Letter on PISA]]），强烈抗议 PISA 导致各成员国陷入无休止的短期测试排名焦虑、窄化课程内容、加剧师生心理压力并与跨国私营营利性教育公司深度绑定；理查德·明希（[[Argument_Munch_2014_TCR|Münch, 2014]]）从新制度主义社会学剖析跨国专家话语垄断，指出通用素养与德国深度分科教养传统严重错位，并在旧分流结构中催生功能失调的制度混杂体。
-> - **2017–2018 — 经济增长神话证伪与媒介化罗生门解构** Komatsu & Rappleye 实证证伪了 Hanushek 和 Woessmann 宣称提高测试分数带动宏观增长的因果预测模型；Grey & Morris 基于英格兰长程追踪，揭示政治精英如何借助媒体“标准下滑模板”策略性剪裁 PISA 数据强推争议性市场化私有化改革。[[Argument_Grey_2018_CE|(Grey & Morris, 2018)]]
+> - **2017–2018 — 经济增长神话证伪、历史方法论对照与媒介化罗生门解构** Forestier and Adamson 借《朱利安比较教育计划》发表两百周年契机，从[[Curriculum Ideologies|课程意识形态]]、结果效度（[[Consequential Validity]]）与城市经济体对比大国的抽样失真等维度审视 PISA，指出其窄化量化评价与二类咨询案头报告的局限，并以[[Learning Metrics Task Force|学习指标工作组]]七领域框架呼应整全比较传统[[Argument_Forestier_2017_Compare|(Forestier & Adamson, 2017)]]；Komatsu & Rappleye 实证证伪了 Hanushek 和 Woessmann 宣称提高测试分数带动宏观增长的因果预测模型；Grey & Morris 基于英格兰长程追踪，揭示政治精英如何借助媒体“标准下滑模板”策略性剪裁 PISA 数据强推争议性市场化私有化改革。[[Argument_Grey_2018_CE|(Grey & Morris, 2018)]]
 > - **2020 — 对二十年批评的系统综合与威权美化批判** 赵勇（Yong Zhao）发表综述，系统梳理近二十年对 PISA 的学术批判，从虚构的未来技能、单一西方中心主义教育观、狭隘经济主义扭曲、高分低趣低幸福感悖论以及美化威权教育的自我谴责机制五个维度展开全面批判，并指出批评未能阻止 PISA 商业帝国向幼童（[[Baby PISA]]）和全生命周期扩张的现实困境。[[Argument_Zhao_2020_JEC|(Zhao, 2020)]]
 > - **2023 — 心理测量偏差与微观教学论因果澄清** De Jong et al. 运用多层非线性建模澄清了 PISA 自评背景问卷中的测量局限，推翻了探究教学负相关假象，确立了教师指导式探究的普遍正向效能，从计量技术层面有力反驳了基于 PISA 浅层排名的片面教学论推论。[[Argument_DeJong_2023_ERR|(De Jong et al., 2023)]]
 
@@ -320,6 +320,7 @@ updated: 2026-11-21
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Munch_2014_TCR|Münch (2014)]] — 从新制度主义社会学批判 PISA 通用素养规制对德国深度学科分化与教养传统的侵蚀，揭示麦当劳化课程与功能失调的制度混杂体。
 > - [[Argument_Deng_2016_CE|Deng and Gopinathan (2016)]] — 从比较教育[[Historical Institutionalism|历史制度主义]]视角反思 PISA 作为教育系统质量首要标尺的局限，揭示纸笔测试的去情境化本质与经济主义教育窄化。
+> - [[Argument_Forestier_2017_Compare|Forestier and Adamson (2017)]] — 对比 PISA 与朱利安比较教育计划，从课程意识形态、结果效度与情境因素批判窄化量化评估，并以 LMTF 呼应整全比较视野。
 > - [[Argument_Xie_Li_Huang_2021_GEO|谢爱磊等 (2021)]] — 从教育政策社会学视角系统批判 PISA 作为新自由主义特洛伊木马的治理机制，提出改革指引与政策背书二元象限。
 > - [[Argument_Zhao_2020_JEC|Zhao (2020)]] — 系统梳理二十年对 PISA 的学术批判，从教育观、实施与解释维度解构其商业营销与威权美化本质。
 > - [[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|Rizvi and Lingard (2009)]] — 从批判政策社会学视角解构经合组织如何运用 PISA 制造全球等值空间与推行远处掌舵。
