@@ -9,7 +9,7 @@ aliases:
 summary: "20世纪末兴起于英美澳等国的公共治理与教育改革运动，主张以因果推断量化证据识别有效干预，依托法定知识中介组织转化证据，重塑公共财政配置与专业实践。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 62
+related_count: 67
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -48,6 +48,8 @@ related_concepts:
   - "[[Evidence Standards]]"
   - "[[Heterogeneity]]"
   - "[[Cognitive Deskilling]]"
+  - "[[Visible Learning]]"
+  - "[[Direct Instruction]]"
   - "[[Operationalization]]"
   - "[[Realism in International Relations]]"
   - "[[Teacher Professional Agency]]"
@@ -65,6 +67,7 @@ related_methods:
   - "[[Meta-meta-analysis]]"
   - "[[Multi-Arm Trial]]"
   - "[[Factorial Design]]"
+  - "[[Moderator Analysis]]"
 related_instruments:
   - "[[EEF Padlock Security Rating]]"
 related_facts:
@@ -83,15 +86,17 @@ related_facts:
   - "[[Department for Education]]"
 related_persons:
   - "[[Gert Biesta]]"
+  - "[[David Berliner]]"
 related_arguments:
   - "[[Argument_Edovald_Nevill_2021_ECNUROE]]"
   - "[[Argument_Skourdoumbis_2024_AER]]"
   - "[[Argument_Slavin_2019_EducPsychol]]"
   - "[[Argument_Wadhwa_2024_RER]]"
+  - "[[Argument_Pant_2014_VisibleEvidence]]"
 confidence: high
 status: active
 created: 2026-06-06
-updated: 2026-11-03
+updated: 2026-12-05
 ---
 
 ---
@@ -220,6 +225,7 @@ updated: 2026-11-03
 > - **私人慈善资本与商业机构的利益合谋** 批评者揭示，循证运动表面上崇尚客观中立，实际上常由大型跨国基金会、私人智库与教材出版商主导，演变为一种以“循证认证”为垄断工具的商业化寻租网络（[[Argument_Skourdoumbis_2024_AER\|Skourdoumbis & Rowe, 2024, pp. 4–6]]）。
 > - **教师专业裁量权的剥夺与技术官僚化** 预先标准化的循证干预套餐容易演化为机械规训，削弱教师根据班级动态与学生[[Heterogeneity\|异质性]]行使[[Professional Judgment\|专业判断]]的能动空间，造成教学实践的[[Cognitive Deskilling|去技能化]]（Deskilling）。
 > - **[[Business as Usual\|常态教学]]高基线下的微弱收益悖论** 当学校常态教学（BAU）本身已高度成熟且高效时，斥巨资研发的大规模商业干预往往只能取得微乎其微的附加效应（$d \approx 0.06$），引发关于大规模试验边际效用的成本效益拷问（[[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald & Nevill, 2021, pp. 55–56]]）。
+> - **教育三重复杂性与“什么最有效”二阶阈值对证据垄断的边界批判** 潘特（[[Argument_Pant_2014_VisibleEvidence|Pant, 2014]]）结合[[David Berliner|戴维·伯林纳]]（Berliner, 2002）提出的多重情境、普遍交互与短半衰期指出，严格仅纳 RCT 验证单因素“什么有效”仅适用于极少数界定清晰、高度标准化执行的窄域干预（如面向阅读障碍儿童的标准化阅读辅导），大多数教育与政策改革须依托调节分析探索条件边界；同时剖析《[[Visible Learning|可见的学习]]》将治理诉求由“什么有效”推向以 $d=0.40$ 为界的“什么最有效”（What works best?）时因省略异质性检验及未按研究数加权（致使[[Direct Instruction|直接教学]]重算后跌出门槛）而呈现的高度算法脆弱性，主张确立量化综合行业标准并打破元分析的证据垄断（pp. 134–136, 141–145）。
 
 ---
 
@@ -233,6 +239,8 @@ updated: 2026-11-03
 > | [[Evaluator Independence]] | 伦理与治理 | 评估者独立性是该运动破除研发者自利、捍卫公信力的核心制度安全阀。 |
 > | [[Realist Evaluation]] | 互补与超越 | [[Realism in International Relations\|现实主义]]评估为运动打破粗放黑箱试验、迈向机制深耕提供了方法论出口。 |
 > | [[Randomised Controlled Trials]] | 黄金评估方法 | RCT 作为[[Causality\|因果推断]]能力最高的设计，构成了该运动确立证据等级的技术基石。 |
+> | [[Moderator Analysis]] | 边界校验 | 区分严格 RCT 疗效证明与多情境探索性综合，界定“什么有效”推进至“什么最有效”时的调节分析条件（[[Argument_Pant_2014_VisibleEvidence\|Pant, 2014]]）。 |
+> | [[Visible Learning]] | 二阶综合案例 | 将“什么有效”推向 $d=0.40$“什么最有效”门槛的二阶元分析标志性框架，暴露未加权汇总与跳过异质性检验的算法脆弱性。 |
 
 ---
 
@@ -241,5 +249,6 @@ updated: 2026-11-03
 > - [[Argument_Skourdoumbis_2024_AER\|Skourdoumbis & Rowe, 2024]] — 深度审思澳大利亚 [[Australian Education Research Organisation\|AERO]] 与英美循证运动的技术治理逻辑，揭示私人资本合谋与[[Teacher Professional Agency\|教师专业自主权]]受抑的困境。
 > - [[Argument_Slavin_2019_EducPsychol\|Slavin, 2019]] — 梳理美国 [[Every Student Succeeds Act\|ESSA]] 时代[[Evidence Standards\|证据标准]]的建立过程，辩护循证改革对提升[[Whole-School Improvement|全校改进]]项目实证水平的驱动作用。
 > - [[Argument_Wadhwa_2024_RER\|Wadhwa et al., 2024]] — 元评估跨国循证清算中心在[[Evaluator Independence\|评估者独立性]]上的规范差异，揭示自评偏倚对循证推荐的扭曲。
+> - [[Argument_Pant_2014_VisibleEvidence|Pant (2014)]] — 区分生物医学疗效证实与教育多重情境探索，剖析《[[Visible Learning|可见的学习]]》从“什么有效”迈向“什么最有效”的算法脆弱性，呼吁打破元分析证据垄断（pp. 134–145）。
 
 

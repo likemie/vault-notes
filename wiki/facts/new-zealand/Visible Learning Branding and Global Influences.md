@@ -24,6 +24,7 @@ tags:
   - region/denmark
   - region/sweden
   - region/russia
+  - region/germany
   - region/international
 related_concepts:
   - "[[Visible Learning]]"
@@ -114,6 +115,7 @@ related_arguments:
   - "[[Argument_Steiner-Khamsi_2024_CE]]"
   - "[[Argument_Kelly_2025_ROE]]"
   - "[[Argument_Golovchin_2019_ESC]]"
+  - "[[Argument_Beywl_Zierer_2014_TranslationAndRevision]]"
   - "[[Argument_Terhart_2014_HolyGrail]]"
   - "[[Argument_Brugelmann_2014_LocalPractice]]"
   - "[[Argument_VonOlberg_2014_GeneralDidactics]]"
@@ -126,14 +128,13 @@ related_arguments:
   - "[[Argument_Blass_2020_JESP]]"
   - "[[Argument_Jansen_2026_EPR]]"
   - "[[Argument_Hagevold_Forsstrom_Keles_2026_ERR]]"
-  - "[[Argument_Beywl_Zierer_2014_TranslationAndRevision]]"
 related_instruments:
   - "[[Assessment Tools for Teaching and Learning]]"
   - "[[Visible Classroom]]"
 confidence: high
 status: stable
 created: '2026-05-04'
-updated: 2026-12-04
+updated: 2026-12-05
 ---
 
 > [!claim] 核心定性
@@ -203,7 +204,7 @@ updated: 2026-12-04
 > - **瑞典 — “科学基础”下的学校改进重塑** 瑞典依据学校法对“科学基础与实证证据”的要求，将 VL 转译为聚焦课堂近端策略、同伴观察与[[Teacher Collaboration|教师协作]]的校本改进工作流程（详见 [[Visible Learning in Sweden]]）。
 > - **英国 — 领导层依托[[Practitioner Enquiry|实践者探究]]的批判校准** [[Argument_Kelly_2025_ROE|Kelly et al. (2025, pp. 20–21)]] 对比英格兰、苏格兰与德国学校领导者的[[Research Utilization|证据使用]]机制时指出，苏格兰校长在面对 VL 等外部流行循证标签时，依托“[[Practitioner Enquiry|实践者探究]]”开展校本检验与情境化调适，抵御了直接套用商业清单的倾向。
 > - **俄罗斯 — 译著传播、制度陷阱与“拒绝借用”** 2017 年国家出版集团（Prosveshchenie）推出俄文版并试图与俄罗斯联邦国家教育标准（FSES）对接；然而，以 [[Argument_Golovchin_2019_ESC|Golovchin (2019)]]为代表的本土学者通过变差系数（$V_\sigma = 56.87\%$）实测揭示其数据集极度不均匀，并结合俄罗斯教师社会地位偏低（仅 16% 认同职业声望）与 79% 教师受困于报表剧增的严峻现实，指出盲目推行基于可见学习的量化问责将使学校沦为行政全景监控车间并激化师资流失危机，因此明确向政策当局提出“拒绝采纳”该模式的理性审慎建议（详见 [[Russian Translation of Visible Learning]]）。[[Argument_Golovchin_2019_ESC|(Golovchin, 2019, pp. 230, 237–241)]]
-> - **德国 — 译著引进、研讨会热潮与[[Subject Didactics|学科教学论]]的体系化审视** 2013–2014 年 Kallmeyer 出版社推出德译本《[[German Translation of Visible Learning|Lernen sichtbar machen]]》（可见的学习）与教师版，迅速引发研讨会热潮，但随后遭遇以[[Ewald Terhart|特哈特]]（*Unter dem Mikroskop*）、克勒（[[Olaf Köller]]）、布吕格尔曼（Hans Brügelmann）、[[Hans-Günter Rolff|罗尔夫]]（Hans-Günter Rolff）、克雷默斯（Thomas Kremers）、[[Hans-Joachim von Olberg|冯·奥尔贝格]]（Hans-Joachim von Olberg）、迈耶（[[Hilbert Meyer]]）、潘特（[[Hans Anand Pant]]）与德曼托夫斯基（Marko Demantowsky）等学者为代表的体系化审读：学界不仅揭示其历史数据时滞、一般教学论与[[History Didactics|历史教学论]]学科特征缺口及“八项心智框架”形式主义偏颇，更深入剖析了德语区“哈蒂热”背后降低认知复杂性、渴望简单答案及舆论“罗夏测验”式各取所需的五重动因，澄清了教研室借榜单贬抑[[Cooperative Learning|合作学习]]的误读，从而有效抵御了国家级刚性政策采纳。[[Argument_Terhart_2014_HolyGrail|(Terhart, 2014, pp. 9–23)]]; [[Argument_Brugelmann_2014_LocalPractice|(Brügelmann, 2014, pp. 38–48)]]; [[Argument_VonOlberg_2014_GeneralDidactics|(von Olberg, 2014, pp. 51–65)]]; [[Argument_Rolff_2014_SchoolStructure|(Rolff, 2014, pp. 76–77)]]; [[Argument_Kremers_2014_CooperativeLearning|(Kremers, 2014, pp. 78–80)]]; [[Argument_Demantowsky_Waldis_2014_HistoryEducation|(Demantowsky & Waldis, 2014, pp. 103–108)]]; [[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, pp. 118–121)]]; [[Argument_Pant_2014_VisibleEvidence|(Pant, 2014, pp. 134–135)]]
+> - **德国 — 译著引进、畅销热潮与[[Subject Didactics|学科教学论]]的体系化审视** 2013–2014 年施耐德·霍恩格伦出版社（Schneider Hohengehren）推出贝伊尔与齐勒译编的德译修订本《[[German Translation of Visible Learning|让学习可见]]》（*Lernen sichtbar machen*）及教师版，译校团队与哈蒂联合重校全书全部 CLE 数值并修订 138 张气压计，配套上线互动网站（`lernen-sichtbarmachen.net`）；2013 年 4 月奥尔登堡发布会引发德、奥、瑞三国主流媒体密集报道，该书在短期内销量突破五位数并跻身《德国书业报》非虚构类畅销榜前 20 名（[[Argument_Beywl_Zierer_2014_TranslationAndRevision|Beywl & Zierer, 2014, pp. 147–149, 156–157]]）。热潮随之引来以[[Ewald Terhart|特哈特]]、克勒（[[Olaf Köller]]）、布吕格尔曼（Hans Brügelmann）、[[Hans-Günter Rolff|罗尔夫]]（Hans-Günter Rolff）、克雷默斯（Thomas Kremers）、[[Hans-Joachim von Olberg|冯·奥尔贝格]]（Hans-Joachim von Olberg）、迈耶（[[Hilbert Meyer]]）、潘特（[[Hans Anand Pant]]）与德曼托夫斯基（Marko Demantowsky）等学者为代表的体系化审读：学界不仅揭示其历史数据时滞、一般教学论与[[History Didactics|历史教学论]]学科特征缺口及“八项心智框架”形式主义偏颇，更深入剖析了德语区“哈蒂热”背后降低认知复杂性、渴望简单答案及舆论“罗夏测验”式各取所需的五重动因，澄清了教研室借榜单贬抑[[Cooperative Learning|合作学习]]的误读，从而有效抵御了国家级刚性政策采纳。[[Argument_Terhart_2014_HolyGrail|(Terhart, 2014, pp. 9–23)]]; [[Argument_Brugelmann_2014_LocalPractice|(Brügelmann, 2014, pp. 38–48)]]; [[Argument_VonOlberg_2014_GeneralDidactics|(von Olberg, 2014, pp. 51–65)]]; [[Argument_Rolff_2014_SchoolStructure|(Rolff, 2014, pp. 76–77)]]; [[Argument_Kremers_2014_CooperativeLearning|(Kremers, 2014, pp. 78–80)]]; [[Argument_Demantowsky_Waldis_2014_HistoryEducation|(Demantowsky & Waldis, 2014, pp. 103–108)]]; [[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, pp. 118–121)]]; [[Argument_Pant_2014_VisibleEvidence|(Pant, 2014, pp. 134–135)]]
 
 ---
 
@@ -235,7 +236,7 @@ updated: 2026-12-04
 > - **1999–2005 — 技术前身与数据积累期** Hattie 受教育部资助主持开发 [[Assessment Tools for Teaching and Learning|asTTle]] 测试系统，确立了图表可视化呈现方式与形成性问责理论。
 > - **2006–2008 — 商标布局与机构筹备期** 奥克兰大学申请 VL 商标并创建实验室；Hattie 出任 [[Cognition Education|Multi Serve]]（后更名 Cognition Education）董事会董事。
 > - **2009–2010 — 著作问世与媒体爆发期** *[[Visible Learning]]* 出版引发全球热潮；新西兰媒体风暴爆发；Cognition Education 启动 VLplus 商业运营，集团收入达 6,900 万美元高点。
-> - **2011–2014 — 跨国扩张与政策标准嵌入期** 注册 Visible Learningplus 国际商标；Hattie 赴墨尔本大学并出任 [[Australian Institute for Teaching and School Leadership|AITSL]] 主席，将指标嵌入澳大利亚国家标准；丹麦议会通过引用 VL 的公立学校改革。
+> - **2011–2014 — 跨国扩张与政策标准嵌入期** 注册 Visible Learningplus 国际商标；Hattie 赴墨尔本大学并出任 [[Australian Institute for Teaching and School Leadership|AITSL]] 主席，将指标嵌入澳大利亚国家标准；2013 年德译修订本《[[German Translation of Visible Learning|让学习可见]]》出版并跻身德国非虚构畅销榜前 20 名，触发德语区密集学理审读；丹麦议会通过引用 VL 的公立学校改革。
 > - **2015–2017 — 衍生生态与制度化渗透期** e-asTTle 启动商业化招标；ACEL 与 [[Corwin Press|Corwin]] 建立深度合作推广联盟；推出 [[Visible Classroom]] 应用程序并在英国与北美推广；维多利亚州教育部官方背书；俄文版出版。
 > - **2018–2023 — 跨国集团收购与学术批判深化期** Corwin（Sage 集团）正式收购 Visible Learningplus；原书续作出版；遭遇批判学者关于利益冲突、伪科学与[[Neo-Taylorism|新泰勒主义]]的系统清算。
 > - **2024 至今 — 二阶数据库基础设施化与质量反思期** 底层数据库拓展为收录 2,100 余项[[Meta-analysis|元分析]]的 [[Visible Learning Meta-X]]；[[Argument_Jansen_2026_EPR|Jansen et al. (2026)]] 实证评测揭示早期历史录入偏离，推动向[[Man-Computer Symbiosis|人机协同]]验证[[Paradigm|范式]]演进。

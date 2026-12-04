@@ -10,9 +10,9 @@ subtype: program
 region: global
 fact_region: "global"
 fact_kind: "program"
-fact_related_count: 0
-fact_related_level: 0
-fact_related_stars: "☆"
+fact_related_count: 13
+fact_related_level: 1
+fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
 period: "2012–2016"
 initiator_organization: "UNESCO Institute for Statistics & Center for Universal Education at the Brookings Institution"
@@ -22,13 +22,26 @@ tags:
   - theme/curriculum
   - theme/education-for-all
   - policy/sdg4
-related_concepts: []
+related_concepts:
+  - "[[International Education]]"
+  - "[[International Large-Scale Assessments]]"
+  - "[[Critique of PISA]]"
 related_theories: []
 related_methods: []
 related_instruments: []
 related_persons: []
-related_facts: []
-related_arguments: []
+related_facts:
+  - "[[UNESCO Institute for Statistics]]"
+  - "[[UNESCO]]"
+  - "[[Brookings Institution]]"
+  - "[[Millennium Development Goals]]"
+  - "[[UN Sustainable Development Goals]]"
+  - "[[Education for All]]"
+  - "[[PISA]]"
+  - "[[Esquisse d'un ouvrage sur l'éducation comparée]]"
+  - "[[World Declaration on Education for All]]"
+related_arguments:
+  - "[[Argument_Forestier_2017_Compare]]"
 confidence: high
 status: draft
 created: 2026-12-05
@@ -38,12 +51,12 @@ updated: 2026-12-05
 ---
 
 > [!claim] 项目定位
-> 学习指标工作组（Learning Metrics Task Force, LMTF）由[[UNESCO Institute for Statistics|联合国教科文组织统计研究所]]（UNESCO Institute for Statistics, UIS）与布鲁金斯学会普及教育中心（Center for Universal Education at the Brookings Institution）联合发起，旨在制定覆盖全球的整全学习领域框架与评估建议，引导 2015 年后国际教育发展议程在千年发展目标（Millennium Development Goals, MDGs）基础上转向学习质量与公平监测。[[Argument_Forestier_2017_Compare|(Forestier & Adamson, 2017)]]
+> 学习指标工作组（Learning Metrics Task Force, LMTF）由[[UNESCO Institute for Statistics|联合国教科文组织统计研究所]]（[[UNESCO]] Institute for Statistics, UIS）与[[Brookings Institution|布鲁金斯学会]]普及教育中心（Center for Universal Education at the Brookings Institution）联合发起，旨在制定覆盖全球的整全学习领域框架与评估建议，引导 2015 年后[[International Education|国际教育]]发展议程在[[Millennium Development Goals|千年发展目标]]（Millennium Development Goals, MDGs）基础上转向学习质量与公平监测。[[Argument_Forestier_2017_Compare|(Forestier & Adamson, 2017)]]
 
 > [!program-context] 项目背景
 > - **立项时间 / 周期** 于 2015 年后全球教育议程筹备期运作，2013 年发布核心框架建议，并于 2016 年初在联合国达成[[UN Sustainable Development Goals|可持续发展目标]]（Sustainable Development Goals, SDG）协议后正式结束运作。
-> - **发起方与主导机构** 由[[UNESCO|联合国教科文组织]]（United Nations Educational, Scientific and Cultural Organization, UNESCO）下属[[UNESCO Institute for Statistics|统计研究所]]（UIS）与布鲁金斯学会普及教育中心联合设立与统筹。
-> - **核心问题导向** 针对[[World Declaration on Education for All|全民教育]]（Education for All, EFA）长期偏重入学率与完成率，以及国际学生评估项目（Programme for International Student Assessment, [[PISA]]）等国际大规模评估过度聚焦少数可测学科和排名的局限，推动国际社会重新思考学生应当学习什么以及如何评估学习成效。[[Argument_Forestier_2017_Compare|(Forestier & Adamson, 2017)]]
+> - **发起方与主导机构** 由[[UNESCO|联合国教科文组织]]（United Nations Educational, Scientific and Cultural Organization, UNESCO）下属统计研究所（UIS）与布鲁金斯学会普及教育中心联合设立与统筹。
+> - **核心问题导向** 针对[[Education for All|全民教育]]（Education for All, EFA）长期偏重入学率与完成率，以及[[PISA|国际学生评估项目]]（Programme for International Student Assessment, [[PISA]]）等[[International Large-Scale Assessments|国际大规模评估]]过度聚焦少数可测学科和排名的局限，推动国际社会重新思考学生应当学习什么以及如何评估学习成效。[[Argument_Forestier_2017_Compare|(Forestier & Adamson, 2017)]]
 
 ---
 

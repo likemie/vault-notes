@@ -2214,5 +2214,23 @@
       "sentence": "**>160** 英文原著 11 章中 `evidence` 一词的出现次数，译者在关键位置将其译为经验佐证（empirische Belege）以区分德语中指代不言自明的日常词义。",
       "target": "wiki/concepts/sociology-of-education/Doxa.md"
     }
+  ],
+  "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md": [
+    {
+      "sentence": "PISA 的优势集中在大规模量化数据的采集与分析，但与朱利安计划及 2015 年后兴起的整全性国际教育监测倡议相比，PISA 以狭义社会经济效率意识形态为主导，聚焦少数易测学科并忽视复杂校外情境，在抽样、语言翻译、比较单位与政策应用上均面临显著效度风险。",
+      "target": "wiki/concepts/higher-education/International Education.md"
+    },
+    {
+      "sentence": "PISA 的优势集中在大规模量化数据的采集与分析，但与朱利安计划及 2015 年后兴起的整全性国际教育监测倡议相比，PISA 以狭义社会经济效率意识形态为主导，聚焦少数易测学科并忽视复杂校外情境，在抽样、语言翻译、比较单位与政策应用上均面临显著效度风险。",
+      "target": "wiki/concepts/economics/Social Economy.md"
+    },
+    {
+      "sentence": "检验国际大规模测评的数据可信度及其在政治话语、媒体报道与政策制定中被使用或误用的实际后果（Moss & Goldstein, 2014; Torney-Purta & Amadeo, 2013）。",
+      "target": "wiki/concepts/research-methodology/Reliability.md"
+    },
+    {
+      "sentence": "把课程界定为正式教育情境中提供的学习经验，借助课程意识形态分类即可将相隔两百年的 PISA 与朱利安计划置于同一分析坐标，辨明两者虽同属社会经济效率取向却在课程广度上截然分化。",
+      "target": "wiki/concepts/economics/Social Economy.md"
+    }
   ]
 }
