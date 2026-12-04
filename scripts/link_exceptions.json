@@ -2231,6 +2231,14 @@
     {
       "sentence": "把课程界定为正式教育情境中提供的学习经验，借助课程意识形态分类即可将相隔两百年的 PISA 与朱利安计划置于同一分析坐标，辨明两者虽同属社会经济效率取向却在课程广度上截然分化。",
       "target": "wiki/concepts/economics/Social Economy.md"
+    },
+    {
+      "sentence": "**社会重建主义** 将学校视为改造社会的场域，教育旨在帮助学生具备应对毒品滥用、性别不平等与气候变化等现实社会问题的能力。",
+      "target": "wiki/concepts/sociology-of-education/Champ.md"
+    },
+    {
+      "sentence": "**基准改进与公共价值视角（支持与审慎肯定）** 安德烈亚斯·施莱歇尔（Andreas Schleicher）主张“没有数据，你的看法就只是又一条个人意见”，认为缺乏国际测评便无法识别系统优劣与标杆体系（Schleicher, 2007, 2009）。",
+      "target": "wiki/concepts/science-policy/Public Value.md"
     }
   ]
 }
