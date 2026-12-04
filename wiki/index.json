@@ -4898,7 +4898,9 @@
     "type": "concept",
     "path": "wiki/concepts/educational-leadership-administration/Summer Vacation Length.md",
     "aliases": [
-      "暑假长度"
+      "暑假长度",
+      "暑期长度",
+      "暑期"
     ]
   },
   {
@@ -5610,6 +5612,16 @@
       "educational dialogue",
       "dialogic teaching",
       "课堂对话"
+    ]
+  },
+  {
+    "title": "Didactic Analysis",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Didactic Analysis.md",
+    "aliases": [
+      "教学分析",
+      "Didaktische Analyse",
+      "教学论分析"
     ]
   },
   {
@@ -13733,6 +13745,18 @@
       "Fachdidaktik",
       "Fachdidaktiken",
       "Subject-Specific Didactics"
+    ]
+  },
+  {
+    "title": "Surface and Deep Structures of Instruction",
+    "type": "concept",
+    "path": "wiki/concepts/instruction-pedagogy/Surface and Deep Structures of Instruction.md",
+    "aliases": [
+      "教学的表层结构与深层结构",
+      "表层结构与深层结构",
+      "Sichtstrukturen und Tiefenstrukturen",
+      "Oberflächen- und Tiefenstrukturen",
+      "Surface and Deep Structure of Teaching"
     ]
   },
   {
@@ -26155,11 +26179,7 @@
       "Drei Basisdimensionen von Unterrichtsqualität",
       "Three Dimensions of Teaching Quality",
       "Three Basic Dimensions",
-      "Basic Dimensions of Instructional Quality",
-      "教学的表层结构与深层结构",
-      "表层结构与深层结构",
-      "Sichtstrukturen und Tiefenstrukturen",
-      "Surface and Deep Structure of Teaching"
+      "Basic Dimensions of Instructional Quality"
     ]
   },
   {

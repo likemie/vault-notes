@@ -12,7 +12,7 @@ aliases:
 summary: "涵盖学生间协同探究与教师间教研协作的双层互助学习范式；在学生层面通过认知外显与包容试错促进深度理解，在教师层面依托教研室信任文化与经验共享维系专业共同体，构成抵御新自由主义绩效工资零和竞争侵蚀的核心屏障。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 51
+related_count: 56
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -55,10 +55,12 @@ related_concepts:
   - "[[Problem Solving]]"
   - "[[Co-Teaching]]"
   - "[[Student-Teacher Relationship]]"
+  - "[[Multi-Grade Classes]]"
+  - "[[Individualised Instruction]]"
+  - "[[Scaffolding]]"
   - "[[Teacher Trust]]"
   - "[[Think-Pair-Share]]"
   - "[[Professional Learning Community]]"
-  - "[[Scaffolding]]"
   - "[[Mimesis]]"
   - "[[Cooperative Integrated Reading and Composition]]"
   - "[[Benevolence]]"
@@ -74,6 +76,7 @@ related_persons:
   - "[[John Hattie]]"
   - "[[Ivan Snook]]"
   - "[[Jin Li]]"
+  - "[[Hilbert Meyer]]"
   - "[[Robert Slavin]]"
 related_facts:
   - "[[The Scott Report]]"
@@ -82,10 +85,12 @@ related_arguments:
   - "[[Argument_Li_2012_Cambridge]]"
   - "[[Argument_Kremers_2014_CooperativeLearning]]"
   - "[[Argument_Snook_2009_NZJES]]"
+  - "[[Argument_Beywl_Zierer_2014_TranslationAndRevision]]"
+  - "[[Argument_Meyer_2014_InterpretingData]]"
 confidence: high
 status: active
 created: 2026-05-25
-updated: 2026-12-02
+updated: 2026-12-04
 ---
 
 > [!def] Peer-Supported Learning
@@ -144,7 +149,7 @@ updated: 2026-12-02
 > **元分析效应背后的组织与关系前提** 同伴互动对学习兴趣和[[Problem Solving|问题解决]]的促进效应依赖充分的同伴卷入、事前训练、策略支架与稳定的师生信任前置条件。
 
 > [!claim] Hattie, J.; Beywl, W. & Zierer, K.; Kremers, T.
-> **同伴权重、结构引导与因子束协同放大** [[Argument_Kremers_2014_CooperativeLearning|Kremers (2014, pp. 82–86)]] 梳理哈蒂[[Meta-meta-analysis|二阶元分析]]（Hattie, 2013, pp. 251–252）指出，无论是合作学习还是竞争学习均优于单纯个人学习，印证了同伴在学习进程中的决定性分量；当课堂具备高同伴卷入时，合作型同伴互动能优先拉升学生的学习兴趣与问题解决能力。而在高校小组学习元分析中（Hattie, 2013, p. 113），同伴互助只在学生具有小组训练或引导经验、应用专门合作策略且小组规模精干时才显现显著增益。贝夫尔与齐勒（Beywl & Zierer; Hattie, 2013, p. IX）更进一步提醒，同伴辅导（Peer-Tutoring）作为复杂合作安排的内在特征因子，若与单独作用偏弱的[[Co-Teaching|协同教学]]（Team-Teaching）等要素结合，能够形成超越单一效应相加的“强效因子束”，但这一互助机制仍须先有互信安全且积极赋能的[[Student-Teacher Relationship|师生关系]]打底才能顺利运转（pp. 83, 85–86）。
+> **同伴权重、结构引导与因子束协同放大** [[Argument_Kremers_2014_CooperativeLearning|Kremers (2014, pp. 82–86)]] 梳理哈蒂[[Meta-meta-analysis|二阶元分析]]（Hattie, 2013, pp. 251–252）指出，无论是合作学习还是竞争学习均优于单纯个人学习，印证了同伴在学习进程中的决定性分量；当课堂具备高同伴卷入时，合作型同伴互动能优先拉升学生的学习兴趣与问题解决能力。而在高校小组学习元分析中（Hattie, 2013, p. 113），同伴互助只在学生具有小组训练或引导经验、应用专门合作策略且小组规模精干时才显现显著增益。贝伊尔与齐勒（Beywl & Zierer）更进一步指出，同伴辅导（Peer-Tutoring）作为复杂合作安排的内在特征因子，若与单独作用偏弱的[[Co-Teaching|协同教学]]（Team-Teaching）等要素结合，能够形成超越单一效应相加的[[Effective Factor Bundle|强效因子束]]，但这一互助机制仍须先有互信安全且积极支持的[[Student-Teacher Relationship|师生关系]]打底才能顺利运转（[[Argument_Kremers_2014_CooperativeLearning|Kremers, 2014, pp. 83, 85–86]]; [[Argument_Beywl_Zierer_2014_TranslationAndRevision|Beywl & Zierer, 2014, pp. 153–154]]）。
 
 > [!claim] [[Hilbert Meyer|Meyer, H.]]
 > **[[Multi-Grade Classes|混龄课堂]]潜能释放条件与跨教学形式脚手架定位** [[Hilbert Meyer|希尔伯特·迈耶]]（Hilbert Meyer）在解读混龄教学（jahrgangsgemischter Unterricht）经验效用偏低的现象时指出，多数教师在名义上的混龄班级中依然沿用分年级讲解的“分部授课”（Abteilungsunterricht），未能激活真正有助于混龄教学的高效因素，其中即包括小组协作、反馈文化建设以及学生互助系统（Helfersysteme）的构建。单靠混龄教学形式的制度化设置尚待教学支持要素落地，唯有配套运作良好的学生互助系统方能兑现其潜在教育价值。在教学实践工具层，迈耶将“由学生互助承接教学任务”的[[Reciprocal Teaching|互惠教学]]（reziprokes Lernen）归入[[Cooperative Learning|合作学习]]的六项脚手架之一，同时将“生生同伴辅导与互助系统搭建”（Peer-Tutoring）确立为[[Individualised Instruction|个别化教学]]六项专属深层[[Scaffolding|脚手架]]的核心环节。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, pp. 123–124, 126–127)]]
@@ -454,3 +459,4 @@ updated: 2026-12-02
 > - [[Argument_Li_2012_Cambridge\|Li (2012)]] — 剖析东亚学校基于“同学”伦理的学生同伴互助机制、课代表制度与学习美德实践（pp. 200–208）。
 > - [[Argument_Kremers_2014_CooperativeLearning\|Kremers (2014)]] — 梳理哈蒂合作与高校小组元分析证据，说明高同伴卷入、配对引导及与协同教学的因子束联动机制（pp. 80, 82–86）。
 > - [[Argument_Meyer_2014_InterpretingData|Meyer (2014, pp. 123–127)]] — 阐明混龄课堂需依托学生互助系统方能兑现教学潜能，并将同伴辅导与互惠教学纳入跨教学基本形式的深层脚手架清单。
+> - [[Argument_Beywl_Zierer_2014_TranslationAndRevision|Beywl and Zierer (2014)]] — 以协同教学（$d = 0.19$）配合同伴辅导（$d = 0.55$）构成强效因子束为例，说明同伴互助在多因素协同中的放大功能（pp. 153–154）。

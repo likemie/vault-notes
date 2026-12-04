@@ -85,7 +85,6 @@ related_persons:
   - "[[Hans-Joachim von Olberg]]"
   - "[[Hilbert Meyer]]"
   - "[[Hans Anand Pant]]"
-  - "[[Charles Taylor]]"
 related_facts:
   - "[[Corwin Press]]"
   - "[[Cognition Education]]"
@@ -127,6 +126,7 @@ related_arguments:
   - "[[Argument_Blass_2020_JESP]]"
   - "[[Argument_Jansen_2026_EPR]]"
   - "[[Argument_Hagevold_Forsstrom_Keles_2026_ERR]]"
+  - "[[Argument_Beywl_Zierer_2014_TranslationAndRevision]]"
 related_instruments:
   - "[[Assessment Tools for Teaching and Learning]]"
   - "[[Visible Classroom]]"
@@ -289,7 +289,7 @@ updated: 2026-12-04
 > - [[Argument_Bates_2017_CognitionEducationTrust|Bates (2017)]] — 追踪新西兰公共教育服务中心转制为商业机构并推出 VLplus 模块化培训及版税机制（pp. 59–60）。
 > - [[Argument_Knudsen_2017_NordSTEP|Knudsen (2017)]] — 剖析 VLplus 23 国特许授权网络、逐字脚本规程与 Visible Classroom 商业数据反哺机制（pp. 254–260）。
 > - [[Argument_Eacott_2017_SLM|Eacott (2017)]] — 结合澳大利亚市场测试恐慌与衍生子品牌裂变，剖析教育领导力中的大师崇拜[[Path Dependence|锁定效应]]（p. 419）。
-> - [[Argument_Eacott_2019_IJLE|Eacott (2019)]] — 批判持续数据生产与期刊建制护航，揭示可见学习向新[[Charles Taylor|泰勒]]主义规训的制度转化（pp. 777–778）。
+> - [[Argument_Eacott_2019_IJLE|Eacott (2019)]] — 批判持续数据生产与期刊建制护航，揭示可见学习向[[Neo-Taylorism|新泰勒主义]]规训的制度转化（pp. 777–778）。
 > - [[Argument_Sarbiewska_2019_KiW|Sarbiewska (2019)]] — 记录可见学习在新西兰与澳大利亚专业标准中的制度嵌入以及在欧洲的课堂转译（pp. 126–128）。
 > - [[Argument_Qvortrup_2019_NordSTEP|Qvortrup (2019)]] — 从系统论视角回顾丹麦 2014 年公立学校改革引发的《丹麦语中的哈蒂》公共论战（pp. 3–5）。
 > - [[Argument_Golovchin_2019_ESC|Golovchin (2019)]] — 检验俄罗斯引进可见学习译著后的政策适用性与教师报表负担，明确提出拒斥采纳建议（pp. 229–241）。
@@ -303,6 +303,7 @@ updated: 2026-12-04
 > - [[Argument_Demantowsky_Waldis_2014_HistoryEducation|Demantowsky and Waldis (2014)]] — 从历史教学论揭示德国引入可见学习时的学科特征缺口与 1985–2000 数据滞后（pp. 103–108）。
 > - [[Argument_Meyer_2014_InterpretingData|Meyer (2014)]] — 剖析德语区“哈蒂热”降低认知复杂性、渴望简单答案与构筑威慑氛围的五重动因及选择性挪用（pp. 118–121）。
 > - [[Argument_Pant_2014_VisibleEvidence|Pant (2014)]] — 结合德语新型教育治理背景探讨哈蒂巡讲推动元分析进入公共政策辩论的战略警钟效应（pp. 134–135）。
+> - [[Argument_Beywl_Zierer_2014_TranslationAndRevision|Beywl and Zierer (2014)]] — 回顾德译修订本《让学习可见》2013 年跻身非虚构畅销榜前 20 名并突破五位数销量的传播过程，剖析德语区跨圈层接受与快餐式读榜误读（pp. 147–156）。
 > - [[Argument_Johnson_2023_CritEduc|Johnson and Janzen (2023)]] — 从新自由主义全球教育改革运动（GERM）与 Corwin 收购出发批判商业变现与利益冲突（pp. 24–35）。
 > - [[Argument_Steiner-Khamsi_2024_CE|Steiner-Khamsi, Martens, et al. (2024)]] — 追踪北欧五国课改引文链，实证揭示法定行政法令对学术明星引文过滤超 95%（pp. 547–548）。
 > - [[Argument_Kelly_2025_ROE|Kelly et al. (2025)]] — 比较英格兰、苏格兰与德国校长证据使用，记录苏格兰依托实践者探究校准 VL 标签（pp. 20–21）。

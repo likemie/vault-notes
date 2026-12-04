@@ -7,7 +7,7 @@ title: "Argument_Koller_2014_WhatWorks"
 argument_key: "Argument_Koller_2014_WhatWorks"
 argument_display_title: "What works best in school? Hatties Befunde zu Effekten von Schul- und Unterrichtsvariablen auf Schulleistungen"
 argument_kind: "book-chapter"
-argument_related_count: 51
+argument_related_count: 52
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -44,6 +44,7 @@ related_concepts:
   - "[[Constructive Support]]"
   - "[[Empirische Unterrichtsforschung]]"
   - "[[Teacher Expertise]]"
+  - "[[Surface and Deep Structures of Instruction]]"
   - "[[Teacher Subject Matter Knowledge]]"
   - "[[Time on Task]]"
   - "[[Direct Instruction]]"
@@ -92,7 +93,7 @@ related_facts:
   - "[[Institute for Educational Quality Improvement]]"
 status: completed
 created: 2026-11-24
-updated: 2026-11-25
+updated: 2026-12-04
 ---
 
 ---
@@ -116,7 +117,7 @@ updated: 2026-11-25
 > | 理论工具 | 解释功能 |
 > |---|---|
 > | **[[Three Basic Dimensions of Teaching Quality\|教学质量三大基准维度]]**<br>Three Basic Dimensions of Teaching Quality | 德语区[[Empirische Unterrichtsforschung\|实证教学研究]]提出的核心框架，将复杂教学活动划分为有效班级管理、[[Cognitive Activation\|认知激活]]与建设性支持三大功能互补的深层维度。 |
-> | **表层结构与深层结构理论**<br>Surface and Deep Structures of Teaching | 区分外部客观可辨的组织形态（表层结构）与师生互动中的认知加工和支持质量（深层结构），解释为何形式化教改难以提质。 |
+> | **[[Surface and Deep Structures of Instruction\|表层结构与深层结构理论]]**<br>Surface and Deep Structures of Teaching | 区分外部客观可辨的组织形态（表层结构）与师生互动中的认知加工和支持质量（深层结构），解释为何形式化教改难以提质。 |
 > | **教师专业胜任力模型**<br>Teacher Professional Competence Model | 确立[[Teacher Subject Matter Knowledge\|学科内容知识]]（Content Knowledge, CK）作为学科教学知识（Pedagogical Content Knowledge, PCK）的必要基础，解释[[Teacher Expertise\|教师专业素养]]驱动学业增值的因果链条。 |
 > | **课堂管理与时间利用理论**<br>Classroom Management Theory | 聚焦教学过渡平稳度、在任务学习时间（[[Time on Task]]）与干扰预防，确立有序学习环境的组织基石。 |
 

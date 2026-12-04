@@ -6,7 +6,7 @@ aliases:
 summary: "新西兰教育部委托奥克兰大学 John Hattie 团队开发的中小学读写与数学标准化形成性测评与报告系统，兼具诊断学情进阶与全网行政监控双重属性"
 type: instrument
 instrument_type: test
-instrument_related_count: 32
+instrument_related_count: 33
 instrument_related_level: 3
 instrument_related_stars: "💎"
 instrument_related_color: "#dbeafe"
@@ -52,6 +52,7 @@ related_methods:
   - "[[Time Series Design]]"
 related_facts:
   - "[[Cognition Education]]"
+  - "[[Visible Learning Branding and Global Influences]]"
 related_arguments:
   - "[[Argument_Hattie_2005_ACER]]"
   - "[[Argument_Johnson_2023_CritEduc]]"
@@ -66,7 +67,7 @@ related_persons:
 confidence: high
 status: completed
 created: 2026-09-16
-updated: 2026-11-28
+updated: 2026-12-04
 ---
 
 ---
@@ -74,10 +75,10 @@ updated: 2026-11-28
 > [!instrument-profile] 教学与学习评估工具（asTTle）
 > - **工具类型** 标准化计算机辅助[[Formative Assessment|形成性评价]]与诊断测评系统。
 > - **开发者与年份** Hattie et al. (2002)。由新西兰教育部资助委托奥克兰大学研发。
-> - **测量目的** 官方宣称为中小学教师提供关于学生[[Academic Achievement|学业成就]]与认知进阶的诊断性证据，支持课堂目标设定、学情归因研判、校本教研以及多时点[[Learning Gain|增值评价]]；批判视角则揭示其同时具备支持管理层全网追踪教师软件使用与推行泰勒制监控的行政规训功能（[[Argument_Hattie_2005_ACER|Hattie, 2005, pp. 11]], 15; [[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023, p. 28]]）。
+> - **测量目的** 官方宣称为中小学教师提供关于学生[[Academic Achievement|学业成就]]与认知进阶的诊断性证据，支持课堂目标设定、学情归因研判、校本教研以及多时点[[Learning Gain|增值评价]]；批判视角则揭示其同时具备支持管理层全网追踪教师软件使用与推行泰勒制监控的行政规训功能（[[Argument_Hattie_2005_ACER|Hattie, 2005, pp. 11, 15]]; [[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023, p. 28]]）。
 > - **实施方式** 基于[[Item Response Theory|项目反应理论]]（Item Response Theory, IRT）的自适应或标准化测评软件，支持教师自定义测试时长与考察模块，测试完成后系统即时自动生成多层级表现剖面图与气压计仪表盘。
 
-> [!citation-card] 赋权教师的形成性评价系统
+> [!citation-card] 哈蒂论 asTTle 形成性评价三核心问题
 > asTTle 模型围绕三个核心问题展开：目标通往何处？当前行进至何处？下一步走向何方？因此，目标设定至关重要，揭示当前与目标表现之间的差距以及教师如何为所有学生缩小该差距同样不可或缺。该系统使国家测评体系能够以即时方式向师生提供这些维度的证据，涵盖学生个人成就、班级表现、群组年级分布、全校分析，并与具有适当挑战性的课程材料直接链接。[[Argument_Hattie_2005_ACER|(Hattie, 2005, p. 15)]]
 >
 > *“The asTTle model is based around three major questions: Where are we going? How are we going? and Where to next? Thus, target setting is critical, as is evidence of the gap between current and targeted performance, and the manner in which teachers are going to reduce this gap for all students.”*
@@ -179,20 +180,27 @@ updated: 2026-11-28
 >
 > *Hattie has for a long time also acted as an influential policy advisor for the New Zealand Department of Education... This involved him deeply in educational policy struggles in New Zealand, where his ideas on performance-related pay for teachers were strongly rejected by the teachers’ unions... In this context, Hattie and his team developed the software program 'Assessment Tools for Teaching and Learning' (asTTle)... This software was heavily criticized by [[Argument_Snook_2010_NZJES|Snook et al. (2010)]] as well as by Smythe (2010), who both interpreted it as an instrument for the administrative monitoring of schools, linked to costly training programs.*
 
-> [!citation-card] [[Formative Assessment|形成性评价]]的三大核心问题
-> asTTle 模型围绕三个核心问题展开：目标通往何处？当前行进至何处？下一步走向何方？因此，目标设定至关重要，揭示当前与目标表现之间的差距以及教师如何为所有学生缩小该差距同样不可或缺。该系统使国家测评体系能够以即时方式向师生提供这些维度的证据，涵盖学生个人成就、班级表现、群组年级分布、全校分析，并与具有适当挑战性的课程材料直接链接。[[Argument_Hattie_2005_ACER|(Hattie, 2005, p. 15)]]
->
-> *“The asTTle model is based around three major questions: Where are we going? How are we going? and Where to next? Thus, target setting is critical, as is evidence of the gap between current and targeted performance, and the manner in which teachers are going to reduce this gap for all students.”*
-
-> [!citation-card] 管理者跨学科实时监控的网络化架构
-> 对于希望能够持续监控并报告全校趋势的管理者而言……预期 asTTle 第 4 版将实现完全网络化，从而允许管理人员对全校六个学科使用 asTTle 的情况进行行政监控。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, p. 28, citing Hattie et al., 2003, p. 775)]]
->
-> *“...for managers who want to be able to constantly monitor and report school-wide trends... It is anticipated that asTTle version 4 will be fully networked, permitting managerial monitoring of school-wide use of asTTle across the six subjects.”*
-
 > [!citation-card] [[Barometer of Achievement|气压计图表]]向《[[Visible Learning|可见的学习]]》的视觉移植
 > 如今在《可见的学习》中为人熟知的气压计图表正是直接从 asTTle 程序中移植而来的，伴随而来的还有同样的泰勒制伦理。[[John Hattie|哈蒂]]对教师的定位正如泰勒对待伯利恒钢铁公司的普通工人一样：愚钝且迟缓，必须接受上级的监督与管理。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, p. 28)]]
 >
 > *“The now familiar barometer graphic used in Visible Learning was imported from the asTTle program, and along with it came the same ethic of Taylorism. Hattie positions teachers just as Taylor did grunt workers at Bethlehem steel: ‘stupid’ and ‘phlegmatic’ (Taylor, 1911, p. 59), requiring surveillance and management by superiors.”*
+
+---
+
+> [!entry-map] 条目关联
+>
+> | 条目 | 类型 | 关系 |
+> |:-----|:-----|:-----|
+> | [[Visible Learning]] | 概念 | 理论延展：asTTle 的形成性三提问与诊断报告逻辑构成《可见的学习》的直接技术原型。 |
+> | [[Barometer of Achievement]] | 概念 | 视觉移植：可见学习中标志性的半圆形影响气压计图表直接移植自 asTTle 管理端界面。 |
+> | [[Zone of Desired Effects]] | 概念 | 基准承接：asTTle 仪表盘的期望区间划分延展为可见学习 $d \ge 0.40$ 的期望效应区标准。 |
+> | [[Formative Assessment]] | 概念 | 核心定位：asTTle 面向课堂教师的学情诊断、目标设定与教学调适应用范畴。 |
+> | [[SOLO Taxonomy]] | 概念 | 认知分级：用于刻画 asTTle 报告中个体与班级在学科知识点上的认知进阶深度。 |
+> | [[Panopticism]] | 理论 | 批判视角：揭示 asTTle v4 跨学科全网追踪架构所隐含的行政全景敞视监控逻辑。 |
+> | [[Item Response Theory]] | 方法 | 计量基础：支撑 asTTle 1,500+ 标准化题库参数标定与自适应抽题的核心心理测量模型。 |
+> | [[Cognition Education]] | 事实 | 外包运营：承接新西兰教育部 e-asTTle 日常维护与教师有偿培训的商业教育管理组织。 |
+> | [[Visible Learning Branding and Global Influences]] | 事实 | 商业化脉络：记录 asTTle/e-asTTle 商业化招标与 VL 全球咨询网络的制度交织。 |
+> | [[John Hattie]] | 人物 | 首席开发者：受新西兰教育部委托在奥克兰大学主持研发 asTTle 系统的核心学者。 |
 
 ---
 

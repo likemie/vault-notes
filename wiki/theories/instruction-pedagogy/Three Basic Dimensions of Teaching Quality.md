@@ -8,14 +8,10 @@ aliases:
   - Three Dimensions of Teaching Quality
   - Three Basic Dimensions
   - Basic Dimensions of Instructional Quality
-  - 教学的表层结构与深层结构
-  - 表层结构与深层结构
-  - Sichtstrukturen und Tiefenstrukturen
-  - Surface and Deep Structure of Teaching
 summary: "德语区实证教学研究提出的课堂教学分析框架，通过区隔外部可见的表层组织结构（Sichtstrukturen）与内在认知互动的深层结构（Tiefenstrukturen），将教学质量提炼为有效班级管理、认知激活与建设性支持三大功能互补的深层基准维度。"
 type: theory
 theory_field: "instruction-pedagogy"
-theory_related_count: 41
+theory_related_count: 44
 theory_related_level: 4
 theory_related_stars: "💎⭐"
 theory_related_color: "#fce7f3"
@@ -33,6 +29,7 @@ related_concepts:
   - "[[Constructive Support]]"
   - "[[Academic Achievement]]"
   - "[[Time Management]]"
+  - "[[Surface and Deep Structures of Instruction]]"
   - "[[Paradigm]]"
   - "[[Variable]]"
   - "[[Student-Teacher Relationship]]"
@@ -67,15 +64,17 @@ related_persons:
   - "[[Jean Piaget]]"
   - "[[Olaf Köller]]"
   - "[[John Hattie]]"
+  - "[[Hilbert Meyer]]"
 related_facts:
   - "[[TIMSS]]"
   - "[[COACTIV]]"
 related_arguments:
   - "[[Argument_Koller_2014_WhatWorks]]"
+  - "[[Argument_Meyer_2014_InterpretingData]]"
 confidence: high
 status: active
 created: 2026-11-24
-updated: 2026-12-03
+updated: 2026-12-04
 ---
 
 > [!theory-position] 理论定位
@@ -93,7 +92,7 @@ updated: 2026-12-03
 > - **提出者与原始文本** [[Eckhard Klieme|埃克哈德·克利梅]]（Eckhard Klieme）团队在第三次[[TIMSS|国际数学与科学趋势研究]]（Trends in International Mathematics and Science Study, TIMSS 1995）德国录像分析中初步奠定框架（Klieme et al., 2001）；随后[[Jürgen Baumert|尤尔根·鲍默特]]（Jürgen Baumert）与马赖克·孔特尔（Mareike Kunter）在教师专业胜任力认知激活[[Cohort Study|追踪研究]]（Professional Competence of Teachers, Cognitively Activating Instruction, and the Development of Students Mathematical Literacy, [[COACTIV]]）中完成系统化理论整合（Baumert & Kunter, 2006; Kunter et al., 2011）。[[Argument_Koller_2014_WhatWorks|(Köller, 2014, pp. 28, 35)]]
 > - **原初问题** 教学研究长期围绕特定教学法或宏观制度改革展开争论，但实证测量显示单纯缩减班级规模、实施分轨或推行开放教学未能稳定带来学业增益。
 > - **理论资源与材料** 理论吸收了库宁（Jacob Kounin）的课堂组织与[[Time Management|时间管理]]论断、[[Jean Piaget|皮亚杰]]与认知心理学关于认知冲突与知识建构的发现，以及人本主义心理学的情感支持原则；实证材料依托大规模课堂录像分析、高推论观察量表与多层线性建模。
-> - **形成路径** 研究团队在分析录像数据时严格区隔了外部客观可辨的“表层结构”（Sichtstrukturen）与内在认知情感过程的“深层结构”（Tiefenstrukturen），将深层结构提炼为管理、认知与支持三大基础维度。
+> - **形成路径** 研究团队在分析录像数据时严格区隔了外部客观可辨的[[Surface and Deep Structures of Instruction|表层结构与深层结构]]（Sicht- und Tiefenstrukturen），将深层结构提炼为管理、认知与支持三大基础维度。
 
 > [!dev-timeline] 理论版本与贡献
 > - **2001 — 框架提出** 克利梅团队结合 TIMSS 德国录像研究提出课堂教学质量三大基础维度，确立区分表层结构与深层结构的分析[[Paradigm|范式]]。
@@ -110,7 +109,7 @@ updated: 2026-12-03
 > | [[Classroom Management]] | 概念 | 维护平稳课堂秩序、减少干扰并最大化在任务学习时间的组织保障机制。 |
 > | [[Cognitive Activation]] | 概念 | 激发概念反思、引发认知冲突并促进深层理解的认知挑战机制。 |
 > | [[Constructive Support]] | 概念 | 提供定向反馈、鼓励自主尝试并维系心理安全的情感互动机制。 |
-> | 表层结构与深层结构（Sicht- und Tiefenstrukturen） | 分类 / 框架 | 区分客观可辨的外部形式与内在心理学互动过程的[[Epistemology\|认识论]]分类。 |
+> | [[Surface and Deep Structures of Instruction\|表层结构与深层结构]]（Sicht- und Tiefenstrukturen） | 概念 | 区分客观可辨的外部形式与内在心理学互动过程的[[Epistemology\|认识论]]分类。 |
 
 ---
 

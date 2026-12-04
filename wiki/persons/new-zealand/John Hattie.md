@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: new-zealand
 person_region: "new-zealand"
-person_related_count: 218
+person_related_count: 213
 person_related_level: 21
 person_related_stars: "💎💎💎💎💎💎💎"
 person_related_color: "#fef3c7"
@@ -73,9 +73,7 @@ related_concepts:
   - "[[Technical Rationality]]"
   - "[[Reliability]]"
   - "[[Neoliberalism]]"
-  - "[[Hypothesis]]"
   - "[[Critical Thinking]]"
-  - "[[Blind Spot in Observation]]"
   - "[[Pragmatic Paradigm]]"
   - "[[Reform Pedagogy]]"
   - "[[Variable]]"
@@ -91,6 +89,7 @@ related_concepts:
   - "[[Category Mistake]]"
   - "[[Homophily]]"
   - "[[PICO Framework]]"
+  - "[[Socioeconomic Status]]"
   - "[[Whole Language]]"
   - "[[Floor and Ceiling Effects]]"
   - "[[Developer-Made Measures]]"
@@ -107,8 +106,6 @@ related_concepts:
   - "[[Effective Factor Bundle]]"
   - "[[History Didactics]]"
   - "[[Domain Specificity]]"
-  - "[[Socioeconomic Status]]"
-  - "[[Critique of Evidence-Based Education]]"
   - "[[Democratic Education]]"
   - "[[Dependent Variable]]"
   - "[[Cargo Cult Science]]"
@@ -126,8 +123,8 @@ related_theories:
   - "[[Knowledge Integration]]"
   - "[[Phenomenology]]"
   - "[[Critical Theory]]"
-  - "[[Societies of Control]]"
   - "[[Process-Product Paradigm]]"
+  - "[[Critical Realism]]"
   - "[[Behaviorism]]"
 related_methods:
   - "[[Meta-meta-analysis]]"
@@ -170,7 +167,6 @@ related_persons:
   - "[[Klaus Nielsen]]"
   - "[[Thomas Aastrup Rømer]]"
   - "[[Jürgen Habermas]]"
-  - "[[Charles Taylor]]"
 related_arguments:
   - "[[Argument_Knudsen_2017_NordSTEP]]"
   - "[[Argument_Higgins_2016_ROE]]"
@@ -242,7 +238,6 @@ related_facts:
   - "[[No Child Left Behind Act 2001]]"
   - "[[Victorian HITS and Literacy Toolkit]]"
   - "[[Visible Learning Branding and Global Influences]]"
-  - "[[Dimensions]]"
   - "[[COACTIV]]"
   - "[[OECD]]"
 related_instruments:
@@ -390,12 +385,12 @@ updated: 2026-12-04
 > [!citation-card] 特哈特论终结教学圣杯神话与修补金字塔隐喻
 > 既然他的超级分析同时支持了[[Stability vs. Variability Dilemma|稳定性假说]]与变异性假说，显而易见的是，哈蒂事实上并没有找到研究学校、教学与教师的圣杯。与此相反，他正在极其辛劳地建造一座庞大的金字塔：一方面，它稳固矗立，已经具有相当的宽度与高度以及相对稳定的形态，自然无法被轻易搬移；但另一方面，这座金字塔的某些部分在不断被修复，而且最重要的是，在所有维度上不断被扩建。[[Argument_Terhart_2011_JCS|(Terhart, 2011, pp. 436–437)]]
 >
-> *Since his mega-analysis supports the stability and the variability [[Hypothesis|hypotheses]] as well, it is obvious that Hattie in fact has not found the Holy Grail of research on schooling, teaching, and teachers. Instead of this he intensely labours on a very large pyramid, which on the one hand is firmly placed, already has a considerable width and height and a rather stable form... However, on the other hand, the pyramid is constantly restored in some parts and—above all—constantly extended in all its [[Dimensions|dimensions]].*
+> *Since his mega-analysis supports the stability and the variability hypotheses as well, it is obvious that Hattie in fact has not found the Holy Grail of research on schooling, teaching, and teachers. Instead of this he intensely labours on a very large pyramid, which on the one hand is firmly placed, already has a considerable width and height and a rather stable form... However, on the other hand, the pyramid is constantly restored in some parts and—above all—constantly extended in all its dimensions.*
 
 > [!citation-card] 贝热隆与里瓦尔论脆弱纸牌屋与伪科学定性
 > 当以专业专家的眼光对《[[Visible Learning|可见的学习]]》展开必要的深入审视时，所见全无坚固城堡的结构，唯有一座迅速崩塌的脆弱纸牌屋。轻信哈蒂意味着在评估科学严谨性时存在[[Critical Thinking|批判性思维]]的盲点；推崇其工作不幸陷入了对伪科学的宣介；而在获知对其方法论的严肃批评后仍坚持为其辩护，则构成了蓄意的学术盲目。[[Argument_Bergeron_2017_MJE|(Bergeron & Rivard, 2017, pp. 238–239)]]
 >
-> *When taking the necessary in-depth look at Visible Learning with the eye of an expert, we find not a mighty castle but a fragile house of cards that quickly falls apart. To believe Hattie is to have a [[Blind Spot in Observation|blind spot]] in one's critical thinking when assessing scientific rigor. To promote his work is to unfortunately fall into the promotion of pseudoscience. Finally, to persist in defending Hattie after becoming aware of the serious critique of his methodology constitutes willful blindness.*
+> *When taking the necessary in-depth look at Visible Learning with the eye of an expert, we find not a mighty castle but a fragile house of cards that quickly falls apart. To believe Hattie is to have a blind spot in one's critical thinking when assessing scientific rigor. To promote his work is to unfortunately fall into the promotion of pseudoscience. Finally, to persist in defending Hattie after becoming aware of the serious critique of his methodology constitutes willful blindness.*
 
 > [!citation-card] 迈耶论哈蒂作为“[[Pragmatic Paradigm|实用主义]][[Reform Pedagogy|改革教育学]]者”与“收集者”
 > 在迈耶看来，哈蒂是一位实用主义取向的[[Reform Pedagogy|改革教育学]]者，其长处在于能够用实证为规范诉求提供保障，其短板在于教育理论上层建构仅被略作勾勒；同时，哈蒂是一位收集者，有别于系统建构的教学论学者，他呈现了超过 150 个单项[[Variable|变量]]的巨大采石场，却从中推导出缺乏进一步理论论证的教学论格言。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, pp. 117, 121)]]
@@ -446,7 +441,7 @@ updated: 2026-12-04
 > >   - *相关换算极值发散*：$r \to d$ 换算在 $r \to 1$ 时急剧发散，仅需 $r=0.196$（仅解释 3.85% 方差）即可虚增至 $d=0.40$ [[Zone of Desired Effects|期望效应区]]，将横向相关包装为因果干预。[[Argument_Bergeron_2017_MJE|(Bergeron & Rivard, 2017, pp. 237–246)]]
 > > - **Golovchin** 对 133 项正向效应量开展变差系数（$V_\sigma$）检验，发现总体变差系数高达 56.87%（学生特征 71.24%、学校环境 65.97%），证实效应量呈极端不均匀分布，$d=0.40$ 无法充当普遍有效的因果基准线。[[Argument_Golovchin_2019_ESC|(Golovchin, 2019, pp. 238–241)]]
 > > - **Kalmendal et al.** 开展针对全库 322 个影响因素的[[Preregistration|预注册]][[Metascience|元科学]]审计，证实仅 19% 满足 [[PICO Framework|PICO]] 纳入基准，仅 0.66%（2 项）可完全复现数据提取，44% 报告的效应量在所引文献中完全不存在，实证瓦解了聚合效应量的科学可[[Reliability|信度]]。[[Argument_Kalmendal_2025_PsyArXiv|(Kalmendal et al., 2025, pp. 1, 14–19)]]
-> > - **Allerup 与 O'Connor** 指出排名缺乏[[Statistical Significance|显著性检验]]且[[Societies of Control|控制社会]]背景后边际效应骤降，[[Whole Language|全语言]]案例审查揭示出分类错误与先验偏见驱动的单向修正。[[Argument_Allerup_2015_Paideia|(Allerup, 2015)]]; [[Argument_OConnor_2020_AJLL|(O'Connor, 2020)]]
+> > - **Allerup 与 O'Connor** 指出排名缺乏[[Statistical Significance|显著性检验]]且控制[[Socioeconomic Status|社会经济背景]]后边际效应骤降，[[Whole Language|全语言]]案例审查揭示出分类错误与先验偏见驱动的单向修正。[[Argument_Allerup_2015_Paideia|(Allerup, 2015)]]; [[Argument_OConnor_2020_AJLL|(O'Connor, 2020)]]
 > > - **Simpson 与 Wrigley** 从循证工具包与三级聚合机制批判元-元分析在零干预对照组设置、窄化人群范围限制（[[Floor and Ceiling Effects|range restriction]]）与[[Developer-Made Measures|开发者自编测验]]（效应估计约为第三方标准化测验两倍）上的系统性偏差，通过匈牙利语 *oktatás* 思想实验论证高居榜首的“反馈”与“元认知”主要反映低噪声受控实验的测量清晰度（experimental clarity），而非更大的真实课堂影响力，并指出三阶平均掩盖持续时间、年龄递减与课程复杂性。[[Argument_Simpson_2017_JEdPolicy|(Simpson, 2017)]]; [[Argument_Wrigley_2018_BERJ|(Wrigley, 2018)]]; [[Argument_Simpson_2019_ERE|(Simpson, 2019)]]; [[Argument_Wrigley_2019_ERE|(Wrigley & McCusker, 2019)]]
 > > - **Terhart 提出[[Stability vs. Variability Dilemma|双重困境模型]]** 针对二阶元分析的累加逻辑提出“稳定性假说与变异性假说”双重困境：[[Effective Teaching|有效教学]]因素仅能渐近逼近教科书已知常识而缺乏知识增量，特定关键领域又因文献陈旧被最新实证（如 [[COACTIV]] 证实教师专业知识关键性）推翻，论证巨型综合陷入了修补金字塔困境。[[Argument_Terhart_2011_JCS|(Terhart, 2011, pp. 436–437)]]
 >
@@ -484,8 +479,8 @@ updated: 2026-12-04
 > - [[Argument_Wecker_2016_ZfE|Wecker et al., 2016]] — 推导两级固定效应代数等价性定理与六步规程，以 Eisenstaedt（10倍虚增）、Haas（权重削减53%）及 Olson & Wisher（93%重叠致排名雪崩）实证解构超级元分析可行性。
 > - [[Argument_Bergeron_2017_MJE|Bergeron & Rivard, 2017]] — 统计学视角审查：CLES 负概率初等计算错误、基线反转致效应量解释颠覆、受控数值模拟证实三类有效公式排名彻底相反、相关向均值差换算极值爆炸（$r=0.196 \to d=0.40$ 仅解释 3.85% 方差）及伪科学定性。
 > - [[Argument_Simpson_2017_JEdPolicy|Simpson, 2017]] — 循证工具包偏差剖析：揭示零干预对照、窄化人群范围限制（[[Floor and Ceiling Effects|range restriction]]）与开发者自编测验（2 倍效应虚增）三大系统偏差。
-> - [[Argument_Eacott_2017_SLM|Eacott, 2017]] — 澳大利亚[[School Leadership|学校领导力]]屈从于大师崇拜与新[[Charles Taylor|泰勒]]主义批判。
-> - [[Argument_Wrigley_2018_BERJ|Wrigley, 2018]] — [[Critique of Evidence-Based Education|循证教育批判]]实在论审计：剖析从 [[Randomised Controlled Trials|RCT]]、元分析到元-元分析的三级统计简化与异质抹除，批判 0.40 关节点忽视时长与学龄差异。
+> - [[Argument_Eacott_2017_SLM|Eacott, 2017]] — 澳大利亚[[School Leadership|学校领导力]]屈从于大师崇拜与[[Neo-Taylorism|新泰勒主义]]批判。
+> - [[Argument_Wrigley_2018_BERJ|Wrigley, 2018]] — 循证教育[[Critical Realism|批判实在论]]审计：剖析从 [[Randomised Controlled Trials|RCT]]、元分析到元-元分析的三级统计简化与异质抹除，批判 0.40 关节点忽视时长与学龄差异。
 > - [[Argument_Simpson_2019_ERE|Simpson, 2019]] — 匈牙利语 *oktatás* 思想实验：论证榜首效应量反映低噪声实验清晰度，澄清信噪比与真实教育影响力的范畴混淆。
 > - [[Argument_Wrigley_2019_ERE|Wrigley & McCusker, 2019]] — 统计聚合跨级失真审查：追踪 EEF 与 VL 均值如何掩盖内部异质性并挤压多元课程与[[Democratic Education|民主教育]]讨论。
 > - [[Argument_Zhao_2017_JEC|Zhao, 2017]] — 直接教学（DI）效应量证据背后的创造力抑制与非生产性成功副作用。

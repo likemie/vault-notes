@@ -9587,6 +9587,7 @@
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Koller_2014_WhatWorks.md",
         "wiki/concepts/competency-and-assessment/Problem Solving.md",
         "wiki/concepts/instruction-pedagogy/Effective Teaching.md",
+        "wiki/concepts/instruction-pedagogy/Surface and Deep Structures of Instruction.md",
         "wiki/theories/instruction-pedagogy/Three Basic Dimensions of Teaching Quality.md"
       ],
       "title": "Stichwort: Professionelle Kompetenz von Lehrkräften"
@@ -11149,6 +11150,7 @@
         "wiki/arguments/journal-articles/Paideia/Argument_Qvortrup_2015_Paideia.md",
         "wiki/concepts/instruction-pedagogy/Critiques of Visible Learning.md",
         "wiki/concepts/instruction-pedagogy/Effective Teaching.md",
+        "wiki/concepts/instruction-pedagogy/Surface and Deep Structures of Instruction.md",
         "wiki/persons/canada/Carl Bereiter.md",
         "wiki/persons/uk/Karl Popper.md",
         "wiki/theories/educational-philosophy/Popper's Three Worlds Theory.md"
@@ -25508,7 +25510,9 @@
       ],
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/concepts/educational-leadership-administration/Summer Vacation Length.md"
+      ],
       "title": "The Effects of Summer Vacation on Achievement Test Scores: A Narrative and Meta-Analytic Review"
     },
     "Cooper et al., 2000": {
@@ -47066,7 +47070,8 @@
       "doi": "",
       "isbn": "9783893258901",
       "seen_in": [
-        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Koller_2014_WhatWorks.md"
+        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Koller_2014_WhatWorks.md",
+        "wiki/concepts/instruction-pedagogy/Surface and Deep Structures of Instruction.md"
       ],
       "title": "Unterricht und schulisches Lernen: Schüler als Quellen der Unterrichtsbeschreibung"
     },
@@ -57643,7 +57648,8 @@
       "doi": "",
       "isbn": "978-3-589-21010-7",
       "seen_in": [
-        "wiki/arguments/journal-articles/Oxford Review of Education/Argument_Ertl_2006_ORE.md"
+        "wiki/arguments/journal-articles/Oxford Review of Education/Argument_Ertl_2006_ORE.md",
+        "wiki/concepts/educational-philosophy/Didactic Analysis.md"
       ],
       "title": "Didaktische Modelle"
     },
@@ -64260,7 +64266,8 @@
       "doi": "",
       "isbn": "9780805829211",
       "seen_in": [
-        "wiki/arguments/journal-articles/European Educational Research Journal/Argument_Hopmann_2007_EERJ.md"
+        "wiki/arguments/journal-articles/European Educational Research Journal/Argument_Hopmann_2007_EERJ.md",
+        "wiki/concepts/educational-philosophy/Didactic Analysis.md"
       ],
       "title": "Didaktik Analysis as Core of Preparation of Instruction"
     },
@@ -64405,6 +64412,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Pant_2014_VisibleEvidence.md",
+        "wiki/concepts/instruction-pedagogy/Critiques of Visible Learning.md",
         "wiki/concepts/instruction-pedagogy/Inductive Teaching.md",
         "wiki/concepts/instruction-pedagogy/Teacher as Activator.md",
         "wiki/concepts/research-methodology/Critique of Meta-meta-analysis.md",
@@ -64581,6 +64589,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/concepts/instruction-pedagogy/Surface and Deep Structures of Instruction.md",
         "wiki/theories/instruction-pedagogy/Three Basic Dimensions of Teaching Quality.md"
       ],
       "title": ""
@@ -65508,6 +65517,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/educational-philosophy/Bildung.md",
+        "wiki/concepts/instruction-pedagogy/Critiques of Visible Learning.md",
         "wiki/persons/germany/Reinhart Koselleck.md"
       ],
       "title": ""
@@ -67075,6 +67085,7 @@
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Koller_2014_WhatWorks.md",
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Meyer_2014_InterpretingData.md",
         "wiki/concepts/instruction-pedagogy/Cognitive Activation.md",
+        "wiki/concepts/instruction-pedagogy/Surface and Deep Structures of Instruction.md",
         "wiki/concepts/teacher-education/Teacher Diagnostic Competence.md",
         "wiki/concepts/teacher-education/Teacher Subject Matter Knowledge.md",
         "wiki/facts/germany/COACTIV.md",
@@ -67466,6 +67477,7 @@
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Meyer_2014_InterpretingData.md",
         "wiki/concepts/instruction-pedagogy/Jigsaw.md",
         "wiki/concepts/instruction-pedagogy/Reciprocal Teaching.md",
+        "wiki/concepts/instruction-pedagogy/Surface and Deep Structures of Instruction.md",
         "wiki/concepts/learning-science-cognitive-science/Learning Strategies.md",
         "wiki/theories/instruction-pedagogy/Three Basic Dimensions of Teaching Quality.md"
       ],
@@ -109640,6 +109652,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Oxford Review of Education/Argument_Ertl_2006_ORE.md",
+        "wiki/concepts/educational-philosophy/Didactic Analysis.md",
         "wiki/concepts/educational-policy-reform/Competence Clash.md",
         "wiki/facts/germany/KMK-Bildungsstandards.md",
         "wiki/persons/germany/Eckhard Klieme.md"
@@ -116003,6 +116016,7 @@
       "seen_in": [
         "wiki/concepts/educational-leadership-administration/Neo-Taylorism.md",
         "wiki/concepts/educational-philosophy/Disciplina and Doctrina.md",
+        "wiki/concepts/instruction-pedagogy/Critiques of Visible Learning.md",
         "wiki/instruments/tests/Assessment Tools for Teaching and Learning.md"
       ],
       "title": ""
@@ -130728,6 +130742,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Beywl_Zierer_2014_TranslationAndRevision.md",
+        "wiki/concepts/educational-leadership-administration/Summer Vacation Length.md",
         "wiki/concepts/instruction-pedagogy/Homework.md"
       ],
       "title": "Hausaufgaben sind keineswegs sinnlos"
@@ -132125,14 +132140,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/facts/france/Loi Fillon 2005.md"
-      ],
-      "title": ""
-    },
-    "其与泰勒, 1911": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/instruction-pedagogy/Critiques of Visible Learning.md"
       ],
       "title": ""
     },
@@ -134079,14 +134086,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/facts/china/1904 Educational System.md"
-      ],
-      "title": ""
-    },
-    "科塞勒克, 2006": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/instruction-pedagogy/Critiques of Visible Learning.md"
       ],
       "title": ""
     },

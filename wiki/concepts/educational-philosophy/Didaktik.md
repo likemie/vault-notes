@@ -6,14 +6,16 @@ aliases:
 summary: "作为德语教学理论传统的欧陆教学论（Didaktik），关注课程内容的选择价值、人性的教化目的与教学判断，在教育研究中用于协调规训与生成、内容与规范之间的复杂张力。"
 type: concept
 domain: "educational-philosophy"
-related_count: 52
+related_count: 55
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
 related_concepts:
   - "[[Bildung]]"
   - "[[Discourse]]"
-  - "[[Knowledge Production]]"
+  - "[[Phenomenon-Based Learning]]"
+  - "[[Epochal Key Problems]]"
+  - "[[Neoliberalism]]"
   - "[[Disciplina and Doctrina]]"
   - "[[Effective Teaching]]"
   - "[[Visible Learning]]"
@@ -21,12 +23,10 @@ related_concepts:
   - "[[Epoché]]"
   - "[[Variable]]"
   - "[[Professional Judgment]]"
-  - "[[Phenomenon-Based Learning]]"
-  - "[[Epochal Key Problems]]"
-  - "[[Neoliberalism]]"
   - "[[Champ]]"
   - "[[Ontology]]"
   - "[[Critical Thinking]]"
+  - "[[Didactic Analysis]]"
   - "[[Restrained Teaching]]"
   - "[[Discipline-Based Theory]]"
   - "[[Positivism]]"
@@ -34,6 +34,7 @@ related_concepts:
   - "[[Pure Evaluation]]"
   - "[[Alienation]]"
   - "[[Central Phenomenon]]"
+  - "[[Knowledge Production]]"
   - "[[Evidence-Based Teaching]]"
   - "[[Empirische Unterrichtsforschung]]"
   - "[[Paradigm]]"
@@ -54,6 +55,7 @@ related_persons:
   - "[[Hans-Joachim von Olberg]]"
   - "[[Robert Marzano]]"
   - "[[Geoff Petty]]"
+  - "[[Hilbert Meyer]]"
   - "[[Johan Vilhelm Snellman]]"
   - "[[Alexander Oettl]]"
 related_facts:
@@ -66,12 +68,13 @@ related_arguments:
   - "[[Argument_Hopmann_2007_EERJ]]"
   - "[[Argument_Rømer_2018_EPT]]"
   - "[[Argument_VonOlberg_2014_GeneralDidactics]]"
+  - "[[Argument_Meyer_2014_InterpretingData]]"
   - "[[Argument_Ertl_2006_ORE]]"
   - "[[Argument_Terhart_2014_HolyGrail]]"
 confidence: medium
 status: active
 created: '2026-05-06'
-updated: 2026-12-02
+updated: 2026-12-04
 ---
 
 ---
@@ -121,7 +124,7 @@ updated: 2026-12-02
 > - **学科[[Ontology|本体论]]深度的保护** 澳大利亚教育学家莉萨·维拉汉（Leesa Wheelahan）的课程论强调学科知识拥有自身的内在结构与逻辑脉络，反对能力本位课程将系统知识拆散为细碎、可测量的技能包。[[Argument_Schaffar_2024_CogentEdu|Schaffar & Wolff, 2024, p. 5]]
 > - **培养反思、论证与共情** 教学论致力于促进学生的[[Critical Thinking|批判性思维]]、自我反思、论证水平与限制共情，与通过标准化问责管理已知知识的逻辑保持距离。[[Argument_Schaffar_2024_CogentEdu|Schaffar & Wolff, 2024, p. 10]]
 > - **[[Didactic Triangle|教学三角]]形（Didactic Triangle）的三元中介结构** 德语教学论传统确立了教师、学生与学科内容三者构成的教学三角形。教学由具有教育学价值的学科具体知识作为中介展开，反对将教学过程降维为脱离学科内容的二元人际互看或纯形式化技巧训练。[[Argument_Terhart_2011_JCS|(Terhart, 2011, pp. 430–431, 434)]]
-> - **教学分析与课程正当性辩护（Didaktische Analyse）** 以克拉夫基为代表的教学论将教学分析置于备课核心，深入追问具体学科内容如何向学生展现生活世界的意义，以及学生如何通过该内容获得对现实的洞察，要求备课必须完成课程内容选择的价值辩护。[[Argument_Terhart_2011_JCS|(Terhart, 2011, pp. 430–431)]]
+> - **[[Didactic Analysis|教学分析]]与课程正当性辩护（Didaktische Analyse）** 以克拉夫基为代表的教学论将教学分析置于备课核心，深入追问具体学科内容如何向学生展现生活世界的意义，以及学生如何通过该内容获得对现实的洞察，要求备课必须完成课程内容选择的价值辩护。[[Argument_Terhart_2011_JCS|(Terhart, 2011, pp. 430–431)]]
 > - **[[Restrained Teaching|克制型教学]]（[[Restrained Teaching]]）的共同核心** 教学论的核心行动准则在于通过审慎克制与最小必要介入，为学生自主精神成长留出空间。教学无法直接产出教化，其功能是通过精选文化材料促成学生自我建构。[[Argument_Hopmann_2007_EERJ|(Hopmann, 2007, pp. 109, 115)]]
 > - **客观内容与教育意义的教育学差异** 教学论根本性地区分了客观教授内容（Matter / Inhalt）与教育性内涵（Meaning / Gehalt）。任何教学事实皆非僵死给定的客观存在（factum brutum），二者的结合取决于课堂相遇的实质，教学评价关注教育性内涵的生成性敞开而非单一掌握度。[[Argument_Hopmann_2007_EERJ|(Hopmann, 2007, pp. 116–117)]]
 > - **教学法自由与大纲劳动分工** 教学论传统确立了国家教学大纲划定内容范围、基层教师享有具体方法裁量权的制度契约，确保教学免受微观行政指令与僵化题型操练的过度干预。[[Argument_Hopmann_2007_EERJ|(Hopmann, 2007, pp. 113–114)]]
@@ -217,6 +220,7 @@ updated: 2026-12-02
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
 > | [[Bildung]] | 概念 | 德语教学论的终极价值追求，教学由具有教化价值的学科内容作为中介展开。 |
+> | [[Didactic Analysis]] | 概念 | 克拉夫基确立的课程内容选材与备课核心框架，以内容结构与范例性审查回应目标本位盲区。 |
 > | [[Disciplina and Doctrina]] | 概念 | 构成教学论史中规训控制与探究生成良性张力的[[Central Phenomenon\|核心范畴]]对。 |
 > | [[Epochal Key Problems]] | 概念 | 克拉夫基批判建设性教学论组织跨学科课程与面对未知时代危机的核心组织主轴。 |
 > | [[Evidence-Based Teaching]] | 概念 | 源自英美效应量研究的课堂设计取向，在一般教学论谱系中因三重结构缺口而被定性为方面教学论。 |

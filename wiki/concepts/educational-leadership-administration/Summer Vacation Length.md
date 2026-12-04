@@ -2,27 +2,76 @@
 title: Summer Vacation Length
 aliases:
   - 暑假长度
-summary: "Visible Learning MetaX 因素暑假长度的条目，归属学校 › 学校类型；目前只收录 MetaX 元分析汇总数据，概念界定待补充。"
+  - 暑期长度
+  - 暑期
+summary: "学校学年中夏季长假持续时间对学生学科成绩的影响构念；二阶元分析汇总呈现微弱负向效应（d = -0.09），但教育学界警示各国假期长度悬殊且暑期承载家庭陪伴、同伴交往与自主休整等超越测验分数的育人价值，不可据此仓促压缩假期。"
 type: concept
 domain: "educational-leadership-administration"
-related_count: 0
+related_count: 5
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
 tags:
   - metax
-related_concepts: []
+  - visible-learning
+  - theme/educational-research
+related_concepts:
+  - "[[Visible Learning]]"
+  - "[[Homework]]"
+  - "[[Effective Factor Bundle]]"
 related_theories: []
-related_methods: []
+related_methods:
+  - "[[Meta-meta-analysis]]"
 related_instruments: []
 related_persons: []
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Beywl_Zierer_2014_TranslationAndRevision]]"
 confidence: medium
-status: draft
+status: active
 created: 2026-10-22
-updated: 2026-10-22
+updated: 2026-12-04
 ---
+
+> [!def] Summer Vacation Length
+> **暑假长度（Summer Vacation Length）** 指学校学年制度中夏季长假的持续时长及其对学生学业成就的影响因素。在《[[Visible Learning|可见的学习]]》二阶[[Meta-meta-analysis|元-元分析]]汇总中，漫长暑期对数学、阅读等学科测验成绩呈现微弱负向效应（$d = -0.09$），常被部分舆论视作暑期“有害学习”的量化依据；然而，教育研究者指出该指标高度受制于各国假期制度差异，且无法涵盖暑期在亲子相处、同伴交往与非认知成长方面的独立教育价值。[[Argument_Beywl_Zierer_2014_TranslationAndRevision|(Beywl & Zierer, 2014, p. 153)]]
+
+> [!concept-lens|notitle] 概念透镜
+> - **含义** 衡量学校夏季长假跨度与学生标准化测验成绩波动之间关联的学校制度时间变量。
+> - **用途** 检验长假期间学业知识遗忘效应，同时在循证教育讨论中充当警示“孤立单因素过度解读”与“跨国语境错置”的典型案例。
+> - **边界** 仅刻画长假对可测学科成绩的短期影响，不涵盖家庭陪伴、同伴交往、身心休整等超越标准化测验的教育价值，亦不可在未核对各国假期时长的前提下直接跨国套用。[[Argument_Beywl_Zierer_2014_TranslationAndRevision|(Beywl & Zierer, 2014, p. 153)]]
+
+---
+
+> [!concept-proposition] 命题一｜暑期对学科测验的微弱负效应受跨国制度差异制约，无法作为压缩假期或以应试练习填满假期的依据
+> **单因素过度解读与教育整全价值边界** 围绕《可见的学习》暑期效应量引发的政策争议，阐明为何不能由单一负值直接推导出延长学时或布置假期学习日志的结论。
+
+> [!claim] Beywl, W. & Zierer, K.
+> **跨国假期长度悬殊与测验之外的教化价值** 沃尔夫冈·贝伊尔（Wolfgang Beywl）与克劳斯·齐勒（Klaus Zierer）批评将漫长暑期微弱负效应直接解读为“现行暑期有害”、并主张用数语理练习题和假期学习日志填满假期的“快餐式哈蒂”做法。遵循哈蒂关于调控单一因素须置入相互作用网络的提醒，在由暑期数据推导任何政策前必须考量两项边界条件：其一，各国暑期长度悬殊，极端情况下长达三个月，不能将基于他国长假样本的结论直接套用于本国；其二，暑期能为儿童与青少年带来虽不直接服务于数学与语言测验分数、但对成长教化同等珍贵的积极收获，包括陪伴父母、与朋友相处乃至体验无聊的时间。教育绝不仅限于可测量的成绩增量，学校须警惕将自身职能窄化为单一功利指标（Zierer, 2013）。[[Argument_Beywl_Zierer_2014_TranslationAndRevision|(Beywl & Zierer, 2014, p. 153)]]
+
+---
+
+> [!contrast-table] 所有命题归纳
+> | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
+> |---|---|---|---|
+> | **跨国边界与整全教育价值** | 暑期微弱负效应受各国假期长度悬殊制约，且测验分数无法涵盖亲子陪伴、同伴交往等非认知成长价值 | 学年制度调整、假期作业政策审议与元分析榜单批判性解读 | [[Argument_Beywl_Zierer_2014_TranslationAndRevision\|Beywl and Zierer (2014)]]; Zierer (2013) |
+
+---
+
+> [!warning|limits] 适用局限
+> MetaX 所收录的暑期长度证据仅基于 1 项早期元分析（Cooper et al., 1996），稳健性评级极低（1 星），且不同国家与地区夏季长假制度差异极大，单独依据该合并点估计无法支持跨国通用的校历改革决策。[[Argument_Beywl_Zierer_2014_TranslationAndRevision|(Beywl & Zierer, 2014, p. 153)]]
+
+---
+
+---
+
+> [!entry-map] 条目关联
+>
+> | 条目 | 类型 | 关系 |
+> |:-----|:-----|:-----|
+> | [[Visible Learning]] | 概念 | 收录暑期长度效应量并成为德语区快餐式读榜争议的经典案例语境。 |
+> | [[Homework]] | 概念 | 与暑期长度同为被孤立查榜误读的代表性低排位/负值因素（[[Argument_Beywl_Zierer_2014_TranslationAndRevision\|Beywl & Zierer, 2014, pp. 152–153]]）。 |
+> | [[Effective Factor Bundle]] | 概念 | 提示单一因素调控须置入多因素交互网络与整全教育目标中权衡。 |
 
 > [!metax-divider]
 
@@ -37,3 +86,8 @@ updated: 2026-10-22
 > > | ref | var | k | n | m | d | e |
 > > | --- | --- | --- | --- | --- | --- | --- |
 > > | Cooper et al. (1996) | Summer vacation on achievement | 39 | NA | 62 | -0.09 |  |
+
+---
+
+> [!evidence-grid-a|notitle] 相关研究索引
+> - [[Argument_Beywl_Zierer_2014_TranslationAndRevision|Beywl and Zierer (2014)]] — 以暑期（$d = -0.09$）为例反驳用练习题与学习日志填满假期的过度解读，强调跨国假期长度差异与分数之外的成长价值（p. 153）。
