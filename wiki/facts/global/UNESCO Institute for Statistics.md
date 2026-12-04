@@ -68,7 +68,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-12
-updated: 2026-11-11
+updated: 2026-12-05
 ---
 
 ---
@@ -88,6 +88,7 @@ updated: 2026-11-11
 > [!dev-timeline] 组织发展历程
 > - **1999 年 — 响应 EFA 数据需求而成立** [[UNESCO|联合国教科文组织]]大会批准设立 UIS，弥补[[International Education|国际教育]]统计领域数据[[Reliability|可靠性]]不足的系统性缺口；初期重点工作为在全球南方推行统一的行政统计数据收集模板。
 > - **2000–2015 年 — EFA 全球监测数据权威** 成为《[[Global Education Monitoring Report|全民教育全球监测报告]]》（EFA GMR，即后来的 [[Global Education Monitoring Report|GEMR]]）不可替代的数据供应商；主导建立全球识字率、净入学率与学校完成率的标准化统计口径。
+> - **2013–2016 年 — 联合发起学习指标工作组（LMTF）与全球学习监测联盟（GAML）** 与[[Brookings Institution|布鲁金斯学会]]普及教育中心联合设立[[Learning Metrics Task Force|学习指标工作组]]（Learning Metrics Task Force, LMTF），推动后 2015 年教育议程从入学率转向覆盖七大领域的学习质量与公平；2016 年 LMTF 结项对接 [[UN Sustainable Development Goals|SDG 4]] 后，UIS 发起全球学习监测联盟（Global Alliance to Monitor Learning, GAML）统筹系统内外学习监测，并建立学习评估目录（Catalogue of Learning Assessments），汇集各类评估技术信息以协助各国建设本土评估系统。[[Argument_Forestier_2017_Compare|(Forestier & Adamson, 2017, pp. 369–370)]]
 > - **2015 年至今 — [[UN Sustainable Development Goals|SDG 4]] 法定数据中枢** 《2030 年可持续发展议程》正式通过，UIS 被联合国统计委员会指定为 [[UN Sustainable Development Goals|SDG 4]] 全部 11 项全球监测指标的法定托管数据机构（Custodian Agency），承担对各主权国数据的质量核查与全球汇总发布职责。[[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, pp. 541, 543)]]
 
 ---
@@ -106,7 +107,7 @@ updated: 2026-11-11
 
 > [!finding-cards] 核心产品与业务矩阵
 > - **统计标准体系** [[International Education|国际教育]]标准分类法（ISCED）——全球各国可比教育数据的分类母体基准，自 1976 年首版至 2011 年修订，确保从学前至博士全学段的跨国数据可比性。
-> - **数据库与监测平台** UIS Databank（全球官方教育统计权威数据库）；[[UN Sustainable Development Goals|SDG 4]] 监测指标时间序列库（覆盖近十项 SDG 4 全球监测指标）；全球教育流数据库（[[OECD]]/UIS 合作）。
+> - **数据库与监测平台** UIS Databank（全球官方教育统计权威数据库）；[[UN Sustainable Development Goals|SDG 4]] 监测指标时间序列库（覆盖近十项 SDG 4 全球监测指标）；全球教育流数据库（[[OECD]]/UIS 合作）；2016 年启动的全球学习监测联盟（GAML）与学习评估目录（Catalogue of Learning Assessments），用于共享评估技术信息并支持各国建设本土学习监测体系。[[Argument_Forestier_2017_Compare|(Forestier & Adamson, 2017, p. 370)]]
 > - **旗舰分析出版物** 与《[[Global Education Monitoring Report|全球教育监测报告]]》（GEMR）联合编制的全球数据附件；年度《教育数据快讯》（Education Data Digest）；专题研究报告（如[[Learning Crisis|学习贫困]]测算、教育不平等 GPI 系数分析等）。
 > - **技术援助** 向撒哈拉以南非洲和小岛屿国家提供数据系统能力建设支持，帮助其完善行政教育统计收集机制。[[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, p. 543)]]
 
@@ -168,6 +169,7 @@ updated: 2026-11-11
 > | [[International Institute for Educational Planning]] | 事实 (机构) | 同属 UNESCO 一类机构，与 UIS 在国别政策规划层面形成功能互补。 |
 > | [[UN Sustainable Development Goals]] | 事实 (政策) | UIS 是 SDG 4 全球监测指标的法定托管数据机构。 |
 > | [[Multiple Indicator Cluster Surveys]] | 事实 (项目) | [[UNICEF]] 的 MICS 是 UIS 填补最脆弱群体教育统计缺口的重要补充数据源。 |
+> | [[Learning Metrics Task Force]] | 事实 (项目) | UIS 与[[Brookings Institution\|布鲁金斯学会]]普及教育中心联合设立的后 2015 年七领域学习监测倡议，2016 年由 GAML 与学习评估目录承接。[[Argument_Forestier_2017_Compare\|(Forestier & Adamson, 2017, pp. 369–370)]] |
 > | [[Governing by Numbers]] | 概念 | UIS 提供的跨国可比数字构成全球教育[[Governing by Numbers\|数字治理]]的核心数据基础设施。 |
 > | [[International Large-Scale Assessments]] | 概念 | UIS 与 [[OECD]]、[[IEA]] 的大规模测评数据共同构成全球教育治理的量化证据体系。 |
 
@@ -178,3 +180,4 @@ updated: 2026-11-11
 > - [[Argument_Haubrock_2026_NHB|Haubrock et al. (2026)]] — 调用 UIS 2024 年度全职当量科研人员密度与各国研发支出占 GDP 比例全量指标，实证揭示全球北方对科研财力与人力资源的极端垄断对全球南方探索[[Paradigm|范式]]的边缘化冲击。
 > - [[Argument_Steiner-Khamsi_2024_UNESCO|Steiner-Khamsi, Faul, et al. (2024)]] — 战略审查实证确认 UIS 在全球经常调阅证据源中名列第 7，作为多边统计中枢支撑全球教育规划。
 > - [[Argument_Steiner-Khamsi_2024_CE|Steiner-Khamsi, Martens, et al. (2024)]] — 剖析 UIS 依托 ISCED 标准与 SDG 4 法定托管职能构建全球教育数字治理基础设施的演进历程。
+> - [[Argument_Forestier_2017_Compare|Forestier and Adamson (2017)]] — 梳理 UIS 联合发起 [[Learning Metrics Task Force|LMTF]]、并于 2016 年启动全球学习监测联盟（GAML）与学习评估目录支持本土评估建设的制度承接，指出其整全视野与信息共享初衷呼应 1817 年朱利安计划（pp. 369–370）。

@@ -485,3 +485,4 @@ updated: 2026-12-05
 > - [[Argument_Koller_2014_WhatWorks|Köller (2014)]] — 援引 PISA 2003 德国[[Grade Retention|留级]]追踪实证（Ehmke et al., 2010），证实同等起点的留级生在后续数理素养发展中显著滞后于正常升学同伴，反思外在淘汰机制（p. 28）。
 > - [[Argument_Rolff_2014_SchoolStructure|Rolff (2014)]] — 结合 PISA 2000 与 PISA 2009 德国数据反驳学制无关论，指出多轨制下社会背景与能力关联度仍居国际高位，且培养轨道可解释 43% 数学方差并造成同质学生间 49 分差距（pp. 70–72）。
 > - [[Argument_Reiss_Bernhard_2014_MathematicsEducation|Reiss and Bernhard (2014)]] — 援引 PISA 2000 数学素养框架及 PISA 2003 一般问题解决与数学潜相关（$r = 0.89$），论证数学问题解决的深层理解门槛（pp. 92, 96）。
+> - [[Argument_Forestier_2017_Compare|Forestier and Adamson (2017)]] — 以课程为分析单位，从课程意识形态、探究工具涵盖范围与质量指标三轴对照 PISA 与 1817 年朱利安计划，揭示 PISA 在抽样、翻译、经济效率窄化与校外情境上的局限（pp. 359–371）。
