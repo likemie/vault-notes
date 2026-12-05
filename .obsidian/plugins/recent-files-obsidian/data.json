@@ -1,8 +1,32 @@
 {
   "recentFiles": [
     {
+      "basename": "Common Language Effect Size",
+      "path": "wiki/methods/quantitative/Common Language Effect Size.md"
+    },
+    {
+      "basename": "Combined Weighting AHP-EWM",
+      "path": "wiki/methods/quantitative/Combined Weighting AHP-EWM.md"
+    },
+    {
+      "basename": "Combinatorial Novelty Measurement",
+      "path": "wiki/methods/quantitative/Combinatorial Novelty Measurement.md"
+    },
+    {
+      "basename": "Confidence Interval",
+      "path": "wiki/methods/quantitative/Confidence Interval.md"
+    },
+    {
+      "basename": "Correlated and Hierarchical Effects Model",
+      "path": "wiki/methods/quantitative/Correlated and Hierarchical Effects Model.md"
+    },
+    {
       "basename": "PISA",
       "path": "wiki/facts/global/PISA.md"
+    },
+    {
+      "basename": "PISA Glorifying Authoritarian Education",
+      "path": "wiki/concepts/educational-policy-reform/PISA Glorifying Authoritarian Education.md"
     },
     {
       "basename": "Argument_Forestier_2017_Compare",
@@ -141,10 +165,6 @@
       "path": "wiki/arguments/journal-articles/Current Issues in Comparative Education/Argument_Vavrus_2006_CICE.md"
     },
     {
-      "basename": "Combined Weighting AHP-EWM",
-      "path": "wiki/methods/quantitative/Combined Weighting AHP-EWM.md"
-    },
-    {
       "basename": "Argument_DeJong_2024_SHE",
       "path": "wiki/arguments/journal-articles/Studies in Higher Education/Argument_DeJong_2024_SHE.md"
     },
@@ -179,26 +199,6 @@
     {
       "basename": "Argument_VanderKloet_Campisi_2023_JHEPM",
       "path": "wiki/arguments/journal-articles/Journal of Higher Education Policy and Management/Argument_VanderKloet_Campisi_2023_JHEPM.md"
-    },
-    {
-      "basename": "Argument_Ryttberg_Geschwind_2021_TEM",
-      "path": "wiki/arguments/journal-articles/Tertiary Education and Management/Argument_Ryttberg_Geschwind_2021_TEM.md"
-    },
-    {
-      "basename": "Argument_DeJong_2026_SHE",
-      "path": "wiki/arguments/journal-articles/Studies in Higher Education/Argument_DeJong_2026_SHE.md"
-    },
-    {
-      "basename": "Argument_Brugelmann_2014_LocalPractice",
-      "path": "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Brugelmann_2014_LocalPractice.md"
-    },
-    {
-      "basename": "Argument_Terhart_2014_HolyGrail",
-      "path": "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Terhart_2014_HolyGrail.md"
-    },
-    {
-      "basename": "Professional Support Staff",
-      "path": "wiki/concepts/higher-education/Professional Support Staff.md"
     }
   ],
   "omittedPaths": [],

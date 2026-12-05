@@ -11,7 +11,7 @@ subtype: program
 region: global
 fact_region: "global"
 fact_kind: "program"
-fact_related_count: 22
+fact_related_count: 29
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Policy Translation]]"
   - "[[Grade Retention]]"
   - "[[Variable]]"
+  - "[[Communities of Practice]]"
   - "[[Learning Crisis]]"
   - "[[Neoliberalism]]"
   - "[[Policy Brokerage]]"
@@ -50,13 +51,19 @@ related_facts:
   - "[[Australian Council for Educational Research]]"
   - "[[Educational Testing Service]]"
   - "[[UNESCO Institute for Statistics]]"
+  - "[[PISA for Schools]]"
+  - "[[Baby PISA]]"
+  - "[[Programme for the International Assessment of Adult Competencies]]"
   - "[[Learning Data Compact]]"
 related_arguments:
   - "[[Argument_Steiner-Khamsi_2024_CE]]"
+  - "[[Argument_Steiner-Khamsi_2024_UNESCO]]"
+  - "[[Argument_Zhao_2020_JEC]]"
+  - "[[Argument_Niemann_Martens_2018_GSP]]"
 confidence: high
 status: active
 created: 2026-09-12
-updated: 2026-11-19
+updated: 2026-12-05
 ---
 
 > [!claim] 项目定位
@@ -101,7 +108,7 @@ updated: 2026-11-19
 > - **受试与受益对象** 9 个试点国处于全球教育边缘的底层在校与失学青少年群体及其教师和教育部门官员。
 
 > [!pathways] 实施路径与管理
-> - **纵向传导与支持** 巴黎总部派遣国际顾问常驻借测国，实施全流程“同侪学习与容量建设（Peer-to-Peer Capacity Building）”。
+> - **纵向传导与支持** 巴黎总部派遣国际顾问常驻借测国，实施全流程“同侪学习与容量建设（Peer-to-Peer Capacity Building）”；该同伴互学机制亦被后续联合国教科文组织全球合作倡议视为促进区域部委官员横向学习与培育[[Communities of Practice|实践共同体]]的参照案例。[[Argument_Steiner-Khamsi_2024_UNESCO|(Steiner-Khamsi, Faul, et al., 2024, p. 45)]]
 > - **横向跨部门协同** 与参与国财政部、规划部及地方省邦教育厅协同，将测评诊断深度接入国家减贫战略计划。
 > - **动态反馈与调整** 针对试点国电力供应不稳与技术设备短缺困境，果断推行高质量优化纸笔版本，规避硬件壁垒。
 
@@ -124,7 +131,7 @@ updated: 2026-11-19
 > > [!axis] [[Neoliberalism|新自由主义]]规制帝国向全球南方的扩张 vs 本土自主知识主权
 > > 后殖民主义学者与比较教育批判学界对[[OECD\|经合组织]]的全球南方战略提出严厉谴责。
 > >
-> > - **批判学者（Takayama et al., 2017; Auld & Morris, 2019）** 抨击 [[PISA]]-D 是经合组织在传统西方富国市场饱和后推行的新殖民主义扩张工具；它诱骗财政窘迫的发展中国家承担巨额测验成本，将西方式标准化能力框架强加于正饱受营养不良与战乱侵扰的脆弱教育系统，实质是争夺南方的[[Policy Brokerage\|政策中介]]霸权。
+> > - **批判学者（Takayama et al., 2017; Auld & Morris, 2019; [[Argument_Zhao_2020_JEC|Zhao, 2020]]）** 抨击 [[PISA]]-D 是经合组织在传统西方富国市场饱和后推行的新殖民主义扩张工具；与 [[PISA for Schools]]、[[Baby PISA]] 及 [[Programme for the International Assessment of Adult Competencies|PIAAC]] 共同构成覆盖全地域与全生命历程的测评产品线，诱导财政窘迫的发展中国家承担高额测验成本并重塑其教育质量监测范式（[[Argument_Niemann_Martens_2018_GSP|Niemann & Martens, 2018]]），实质是争夺南方的[[Policy Brokerage\|政策中介]]霸权。
 > > - **OECD 立场** 反驳称发展中国家绝不应在跨国知识网络中被降格或孤立；统一而平等的全球比较数据是低收入国家向国际捐助界证明资金成效、破除国内精英垄断的最强有力武器。
 >
 > > [!axis] 财政可持续性危机与援助依赖陷阱
@@ -149,3 +156,11 @@ updated: 2026-11-19
 > | [[UNESCO]] | 事实 (机构) | 拥有全球 [[UN Sustainable Development Goals\|SDG 4]] 法定监测权、与 OECD 展开指标数据权博弈的联合国机构。 |
 > | [[Development Turn in Comparative Education]] | 概念 | 刻画战后量化测评与国际多边干预向全球南方腹地转移的历史进程。 |
 > | [[Global Education Governing Complex]] | 概念 | PISA-D 扩张所深度卷入的跨国多边规制网络。 |
+
+---
+
+> [!evidence-grid-a] 相关研究索引
+> - [[Argument_Steiner-Khamsi_2024_CE|Steiner-Khamsi, Martens, et al. (2024)]] — 剖析经合组织借 PISA-D 向非成员国扩张引发五大教育国际组织在全球南方业务重叠与领地竞争（pp. 544–545）。
+> - [[Argument_Steiner-Khamsi_2024_UNESCO|Steiner-Khamsi, Faul, et al. (2024)]] — 将 PISA-D 同伴学习机制列为促进区域教育官员横向交流与培育实践共同体的参照经验（p. 45）。
+> - [[Argument_Niemann_Martens_2018_GSP|Niemann and Martens (2018)]] — 指出 PISA-D 构成经合组织向全球南方下沉测评网络、重塑发展中国家质量监测范式的关键一环。
+> - [[Argument_Zhao_2020_JEC|Zhao (2020)]] — 将 PISA-D 与学校版 PISA、幼儿版 PISA 及成人版 PIAAC 并置，揭示经合组织通过产品线扩张确立全球教育评判霸权。

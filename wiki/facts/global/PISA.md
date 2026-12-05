@@ -10,7 +10,7 @@ subtype: program
 region: global
 fact_region: "global"
 fact_kind: "program"
-fact_related_count: 203
+fact_related_count: 207
 fact_related_level: 20
 fact_related_stars: "💎💎💎💎💎💎⭐⭐"
 fact_related_color: "#fecdd3"
@@ -110,13 +110,12 @@ related_concepts:
   - "[[PISA Creative Thinking]]"
   - "[[Creativity Assessment]]"
   - "[[PISA Shock]]"
+  - "[[PISA Effect]]"
   - "[[PISA Made-up Claim]]"
   - "[[PISA Monolithic View of Education]]"
   - "[[PISA Distorted View of Education]]"
   - "[[PISA Score Negative Correlation]]"
   - "[[PISA Glorifying Authoritarian Education]]"
-  - "[[Center of Calculation]]"
-  - "[[Falling Standards Template]]"
   - "[[Direct Instruction]]"
   - "[[Hybrid Pedagogy]]"
   - "[[21st Century Skills and Competencies Discourse]]"
@@ -195,7 +194,11 @@ related_facts:
   - "[[2014 Open Letter on PISA]]"
   - "[[Gymnasium]]"
   - "[[Standing Conference of the Ministers of Education and Cultural Affairs]]"
-  - "[[Academy Programme in England]]"
+  - "[[PISA Shock in Norway]]"
+  - "[[PISA Shock in Sweden]]"
+  - "[[PISA Response in France]]"
+  - "[[PISA Response in Hungary]]"
+  - "[[PISA-Ländervergleich]]"
   - "[[European Commission]]"
   - "[[OECD AHELO Project]]"
 related_arguments:
@@ -225,6 +228,7 @@ related_arguments:
   - "[[Argument_Koller_2014_WhatWorks]]"
   - "[[Argument_Rolff_2014_SchoolStructure]]"
   - "[[Argument_Reiss_Bernhard_2014_MathematicsEducation]]"
+  - "[[Argument_Forestier_2017_Compare]]"
 related_theories:
   - "[[Human Capital Theory]]"
   - "[[Governing at a Distance]]"
@@ -422,39 +426,30 @@ updated: 2026-12-05
 
 ---
 
-> [!entry-map] 相关条目网络
+> [!entry-map] PISA 知识网络与子条目维护分流矩阵
+> 本条目定位为 PISA 项目定位、历轮演进、35 个典型教育系统治理矩阵与核心机制的中心枢纽。关于细分素养构念、衍生产品线、国别政策冲击与外部学理批判的知识扩充，须依据以下分流边界维护，避免将已被二级枢纽收口的细分论据与国别事件直接堆砌于母条目中。
 >
-> | 条目 | 类型 | 关系 |
-> |:-----|:-----|:-----|
-> | [[PISA Scientific Literacy]] | Concept | 科学素养测评构念、三维知识模型、试题样态与教学论争鸣。 |
-> | [[PISA Reading Literacy]] | Concept | 阅读素养测评构念、数字多源文本审视与批判性信度验证模型。 |
-> | [[PISA Mathematical Literacy]] | Concept | 数学素养测评构念、现实生活数学化建模循环与数理推理架构。 |
-> | [[PISA Literacy]] | Concept | 政策话语维度的“新学力”构念转译与阅读素养国家政策本土化。 |
-> | [[PISA Global Competence]] | Concept | 全球胜任力测评框架、审视全球议题与跨文化得体互动素养。 |
-> | [[PISA Creative Thinking]] | Concept | [[Creativity Assessment\|创造性思维测评]]构念、发散原创构想产生与日常创造力评估。 |
-> | [[PISA Shock]] | Concept | 跨国评估成绩低于国家自我预期时触发的系统性政策震荡与危机动员机制。 |
-> | [[Critique of PISA]] | Concept | 学术界对 PISA 构念拟制、认识论侵蚀、测量偏差与政治操弄的系统理论批判。 |
-> | [[PISA Made-up Claim]] | Concept | 揭示 OECD 拟制未来技能构念、将技能分数与宏观经济增长建立虚假因果关联的批判构念。 |
-> | [[PISA Monolithic View of Education]] | Concept | 揭示跨国统一测验以单一主义标尺抹杀本土文化历史脉络与多元教育生态的批判构念。 |
-> | [[PISA Distorted View of Education]] | Concept | 揭示将教育异化为狭隘经济主义工具、排斥全人素养与公民民主价值的批判构念。 |
-> | [[PISA Score Negative Correlation]] | Concept | 揭示 PISA 高分与学生主观幸福感、学习兴趣、自信心呈系统性负相关的实证悖论构念。 |
-> | [[PISA Glorifying Authoritarian Education]] | Concept | 揭示将剥夺学生自主权的高压应试与威权主义教育实践美化为高效卓越范式的批判构念。 |
-> | [[OECD]] | Fact (Organization) | PISA 的发起与常设运营主体，通过跨国评估实施全球教育软法治理。 |
-> | [[PISA Governing Board]] | Fact (Organization) | 直属经合组织教育委员会的最高政策治理与战略中枢。 |
-> | [[SIMCE]] | Fact (Program) | 智利国家大规模标准化统测，与 PISA 核心能力基准全面对标。 |
-> | [[Baby PISA]] | Fact (Program) | PISA 产品线向 5 岁早期儿童评估扩张的国际早期学习与儿童福祉研究（IELS）。 |
-> | [[PISA for Schools]] | Fact (Program) | 将跨国量化评估直接下沉至单所学校层面、提供微观国际对标诊断的校级工具。 |
-> | [[PISA for Development]] | Fact (Program) | 针对中低收入发展中国家能力水平量身定制的衍生工具（PISA-D）。 |
-> | [[Finnish PISA Miracle]] | Fact (Event) | 芬兰凭借综合基础学校与高度教师专业信任确立全球参考社会。 |
-> | [[PISA Shock in Germany]] | Fact (Event) | 德国危机动员、KMK 七大行动领域、[[Institute for Educational Quality Improvement\|IQB]] [[Center of Calculation\|计算中心]]与产出治理转型。 |
-> | [[PISA Shock in Japan]] | Fact (Event) | 日本告别宽松教育、确立扎实学力、恢复全国学力统测与指导要领修订。 |
-> | [[PISA Shock in the United States]] | Fact (Event) | 上海登顶触发“新卫星时刻”政策恐慌、推动各州采纳共同核心标准与力争上游改革。 |
-> | [[PISA Response in Spain]] | Fact (Event) | 西班牙中等综合学制平庸、17 个自治区激进分权推诿。 |
-> | [[PISA Response in England]] | Fact (Event) | 英国保守党政治精英与媒体共谋动员[[Falling Standards Template\|标准下滑模板]]、强推[[Academy Programme in England\|学院化改革]]。 |
-> | [[2014 Open Letter on PISA]] | Fact (Event) | 全球逾百名学者联名公开信，系统抨击 PISA 对全球基础教育的负外部性。 |
-> | [[Three-Level Mechanism Model of PISA's Impact on Education Policy]] | Theory | PISA 在超国家、国家与行动者层面对教育政策产生重构作用的三层机制模型。 |
-> | [[World Society Theory]] | Theory | 解释主权国家为何在理性主义世界文化扩散下主动接纳标准考试体系的世界社会理论。 |
-> | [[Andreas Schleicher]] | Person | 德国教育统计学家、OECD 教育与技能司司长兼 PISA 总设计师。 |
+> | 知识模块 | 条目 | 类型 | 核心关联与分流定位（分流维护指引） |
+> |:---|:---|:---|:---|
+> | **核心素养与创新测评** | [[PISA Reading Literacy]] | 概念 | 阅读素养测评构念、数字多源文本审视与批判性信度验证模型。 |
+> | **核心素养与创新测评** | [[PISA Mathematical Literacy]] | 概念 | 数学素养测评构念、现实生活数学化建模循环与数理推理架构。 |
+> | **核心素养与创新测评** | [[PISA Scientific Literacy]] | 概念 | 科学素养测评构念、三维知识模型、试题样态与教学论争鸣。 |
+> | **核心素养与创新测评** | [[PISA Global Competence]] | 概念 | 全球胜任力测评框架、全球议题审视与跨文化互动素养。 |
+> | **核心素养与创新测评** | [[PISA Creative Thinking]] | 概念 | [[Creativity Assessment\|创造性思维测评]]构念、发散原创构想与日常创造力评估。 |
+> | **核心素养与创新测评** | [[PISA Literacy]] | 概念 | 政策话语维度的“新学力”构念转译与阅读素养国家政策本土化。 |
+> | **政策冲击与治理效应** | [[PISA Shock]] | 概念 | 国别政策冲击二级枢纽；承接急性危机动员机制，下辖全部 10 个国别子条目（[[Finnish PISA Miracle]]、[[PISA Shock in Germany]]、[[PISA Shock in Japan]]、[[PISA Shock in the United States]]、[[PISA Shock in Norway]]、[[PISA Shock in Sweden]]、[[PISA Response in England]]、[[PISA Response in Spain]]、[[PISA Response in France]]、[[PISA Response in Hungary]]）。 |
+> | **政策冲击与治理效应** | [[PISA Effect]] | 概念 | 承接长周期数目化治理常态化、产出导向监测与国家数据基础设施装配效应。 |
+> | **外部学理批判总揽** | [[Critique of PISA]] | 概念 | 学理批判二级枢纽；承接认识论侵蚀、等值空间、数字治理与测量偏差批判，下辖 5 个批判子概念（[[PISA Made-up Claim]]、[[PISA Monolithic View of Education]]、[[PISA Distorted View of Education]]、[[PISA Score Negative Correlation]]、[[PISA Glorifying Authoritarian Education]]）与 [[2014 Open Letter on PISA]]。 |
+> | **政策冲击与治理效应** | [[Three-Level Mechanism Model of PISA's Impact on Education Policy]] | 理论 | 承接 PISA 在超国家、民族国家与国内行动者网络三层交互重构教育政策的机制模型。 |
+> | **政策冲击与治理效应** | [[World Society Theory]] | 理论 | 解释主权国家在理性主义世界文化与全球考试文化扩散下接纳标准测评的宏观理论。 |
+> | **治理中枢与核心人物** | [[OECD]] | 事实 / 机构 | PISA 的发起与常设运营主体，通过跨国评估实施全球教育软治理。 |
+> | **治理中枢与核心人物** | [[PISA Governing Board]] | 事实 / 机构 | 直属经合组织教育委员会的最高政策治理与战略中枢。 |
+> | **衍生测评产品线** | [[Programme for the International Assessment of Adult Competencies]] | 事实 / 项目 | 成人版 PISA（PIAAC）；承接 16–65 岁成年劳动力技能测评与终身学习治理延伸。 |
+> | **衍生测评产品线** | [[PISA for Schools]] | 事实 / 项目 | 学校版 PISA（PBTS）；承接单校微观国际对标诊断与绕开国家行政的商业化网络治理。 |
+> | **衍生测评产品线** | [[PISA for Development]] | 事实 / 项目 | 发展型 PISA（PISA-D）；承接中低收入国家低阶量表拓展、校外青少年抽样与全球南方组织竞争。 |
+> | **衍生测评产品线** | [[Baby PISA]] | 事实 / 项目 | 幼儿版 PISA（IELS）；承接 5 岁学前儿童标准化测评与全生命周期数据监控争议。 |
+> | **衍生测评产品线** | [[PISA-Ländervergleich]] | 事实 / 项目 | 德国州际拓展测评（PISA-E）；承接联邦制下跨州横向对比与国内教育监测制度化。 |
+> | **治理中枢与核心人物** | [[Andreas Schleicher]] | 人物 | 德国教育统计学家、OECD 教育与技能司司长兼 PISA 总设计师。 |
 
 ---
 

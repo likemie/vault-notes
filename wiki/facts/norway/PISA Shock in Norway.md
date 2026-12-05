@@ -6,7 +6,7 @@ aliases:
   - PISA-sjokket
   - Norwegian PISA Shock
   - PISA Shock in Norway 2001
-summary: "2001 年底首届 PISA 结果公布后在挪威政界与社会各界引爆的全国性教育政策危机；当时人均教育公共财政支出高居世界前列的挪威在各项成绩上仅达 OECD 平均线且课堂纪律垫底，击碎了北欧福利国家均质卓越的神话；该事件打破了长期以来禁止全国统考与排名的教育传统，直接催生了国家教育质量评估体系与全国统测（Nasjonale prøver），并倒逼议会出台战后最深刻的基础教育综合改革——2006 年《知识促进改革》（Kunnskapsløftet）"
+summary: "2001 年底首届 PISA 结果公布后在挪威政界与社会各界引爆的全国性教育政策危机；当时人均教育公共财政支出高居世界前列的挪威在各项成绩上仅达 OECD 平均线且课堂纪律垫底，击碎了北欧福利国家均质卓越的神话；该事件打破了长期以来禁止全国统考与排名的教育传统，直接催生了国家教育质量评估体系与全国统测（Nasjonale prøver），并推动议会出台战后最深刻的基础教育综合改革，即 2006 年《知识促进改革》（Kunnskapsløftet）"
 type: fact
 subtype: event
 region: norway
@@ -51,13 +51,13 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-27
-updated: 2026-11-21
+updated: 2026-12-05
 ---
 
 ---
 
 > [!claim] 核心定性
-> 挪威 [[PISA]] 震荡（PISA-sjokket, Norwegian [[PISA Shock]]）特指 2001 年底[[OECD|经合组织]]公布首届国际学生评估项目（PISA 2000）测试结果后在挪威社会、媒体与政界引发的剧烈教育合法性危机与深层改革动员。在比较教育政策社会学视阈下，该事件属于典型的**政策指引 × 范围广**（第一象限）全系统重塑案例：人均教育投入全球领先的挪威在测评中仅获平庸的 [[OECD]] 均线成绩，击碎了社会民主主义传统下高福利高投入天然带来卓越质量的神话；震荡直接打破了免试无竞争的北欧传统统一[[Gesamtschule|综合学校]]（Enhetsskolen）惯性，倒逼挪威政府出台战后最激进的全面系统改革，包括设立[[Nasjonale prøver|挪威国家测试]]（[[Nasjonale prøver]]）、创设直属中央的教育与培训局，并颁布以基础技能与产出问责为核心的 2006 年《知识促进改革》（*Kunnskapsløftet*, LK06）。[[Argument_Xie_Li_Huang_2021_GEO|(谢爱磊等, 2021, pp. 63–64)]]；[[Argument_Li_2025_HSSC|(Li et al., 2025)]]
+> 挪威 [[PISA]] 震荡（PISA-sjokket, Norwegian [[PISA Shock]]）特指 2001 年底[[OECD|经合组织]]公布首届国际学生评估项目（PISA 2000）测试结果后在挪威社会、媒体与政界引发的剧烈教育合法性危机与深层改革动员。在比较教育政策社会学视阈下，该事件属于典型的**政策指引 × 范围广**（第一象限）全系统重塑案例：人均教育投入全球领先的挪威在测评中仅获平庸的 [[OECD]] 均线成绩，击碎了社会民主主义传统下高福利高投入天然带来卓越质量的神话；震荡直接打破了免试无竞争的北欧传统统一[[Gesamtschule|综合学校]]（Enhetsskolen）惯性，促使挪威政府出台战后最激进的全面系统改革，包括设立[[Nasjonale prøver|挪威国家测试]]（[[Nasjonale prøver]]）、创设直属中央的教育与培训局，并颁布以基础技能与产出问责为核心的 2006 年《知识促进改革》（*Kunnskapsløftet*, LK06）。[[Argument_Xie_Li_Huang_2021_GEO|(谢爱磊等, 2021, pp. 63–64)]]；[[Argument_Li_2025_HSSC|(Li et al., 2025)]]
 
 > [!event-context] 事件背景
 > - **时间跨度 / 空间地理** 2001 年 12 月（PISA 2000 放榜）爆发，全国大论战与系统立法持续推进至 2006 年新课程改革全面落地，波及挪威王国本土全部基础教育学校。
@@ -115,12 +115,12 @@ updated: 2026-11-21
 >
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
-> | [[PISA]] | Fact (Global) | 引发挪威全社会教育信任危机与 PISA-sjokket 的跨国评估母体。 |
 > | [[PISA Shock]] | Concept | 解释挪威遭遇平庸成绩引发系统性政策动员的通用理论概念。 |
 > | [[PISA Effect]] | Concept | 挪威在震荡后常态化运行国家质量框架与中央[[Data Infrastructure\|数据基础设施]]的宏观机制。 |
-> | [[Nasjonale prøver]] | Fact (Norway) | 挪威政府在 PISA 震荡倒逼下创立的国家大规模学生学业标准化测评项目。 |
-> | [[Three-Level Mechanism Model of PISA's Impact on Education Policy]] | Theory | 将挪威政策反应定性为第一象限（政策指引 × 范围广）的理论模型。 |
 > | [[Output-Oriented Governance]] | Concept | 挪威《知识促进改革》全面吸收的教育产出导向与实证监测治理范式。 |
+> | [[Three-Level Mechanism Model of PISA's Impact on Education Policy]] | Theory | 将挪威政策反应定性为第一象限（政策指引 × 范围广）的理论模型。 |
+> | [[PISA]] | Fact (Program) | 引发挪威全社会教育信任危机与 PISA-sjokket 的跨国评估母体。 |
+> | [[Nasjonale prøver]] | Fact (Program) | 挪威政府在 PISA 震荡触发下创立的国家大规模学生学业标准化测评项目。 |
 
 ---
 

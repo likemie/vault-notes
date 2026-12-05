@@ -9,7 +9,7 @@ aliases:
 summary: "比较教育政策社会学中的核心分析构念，指经合组织国际学生评估项目（PISA）对主权国家教育体系产生的深层制度化重组与长效治理效应；区别于短期的急性 PISA 震荡危机，该构念阐明 PISA 作为多标度政策工具如何通过跨国等价空间构建、数目化治理常态化以及产出导向标准化改革，驱动全球教育政策在表层话语趋同与深层制度同构"
 type: concept
 domain: "comparative-education"
-related_count: 52
+related_count: 51
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -49,7 +49,6 @@ related_concepts:
   - "[[Lifelong Learning]]"
   - "[[Competitiveness]]"
   - "[[Global Testing Culture]]"
-  - "[[Document]]"
 related_theories:
   - "[[Human Capital Theory]]"
   - "[[Policy Instrumentation Theory]]"
@@ -81,7 +80,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-27
-updated: 2026-11-19
+updated: 2026-12-05
 ---
 
 ---
@@ -115,7 +114,7 @@ updated: 2026-11-19
 > [!feature] PISA 效应的四大制度支柱
 > - **跨国等价空间的通约化生产（[[Commensuration]]）** 剥离具体民族国家的历史文化、教学传统与语言背景，将复杂的课堂教学活动还原为人为建构的统一技能指标，确立全球可比的技术基准（[[Space of Equivalence]]）。[[Argument_Xie_Li_Huang_2021_GEO|(谢爱磊等, 2021, pp. 58–59)]]
 > - **数目化软治理（[[Governing by Numbers]]）的常态化** 经合组织依托[[Epistemic Governance|认知治理]]、规范治理与[[Peer Debriefing|同行审议]]，将跨国排位与差距数据转化为无可争议的客观硬事实，以此取代传统宪政辩论与立法协商（[[Argument_Grek_2009_JEdPolicy|Grek, 2009]]；Woodward, 2009）。
-> - **产出导向（Output-Orientation）与国家监测基建** 倒逼主权国家重构教育行政体系，在国家层面设立专门的[[Center of Calculation|计算中心]]（[[Center of Calculation]]，如德国 [[Institute for Educational Quality Improvement|IQB]]），常态化推行基于标准的学业质量监测。[[Argument_Hartong_2018_GSE|(Hartong, 2018, pp. 136–140)]]
+> - **产出导向（Output-Orientation）与国家监测基建** 推动主权国家重构教育行政体系，在国家层面设立专门的[[Center of Calculation|计算中心]]（[[Center of Calculation]]，如德国 [[Institute for Educational Quality Improvement|IQB]]），常态化推行基于标准的学业质量监测。[[Argument_Hartong_2018_GSE|(Hartong, 2018, pp. 136–140)]]
 > - **教育目的的人力资本化转型** 促成教育政策目标与经济增长（GDP 增长率）深度捆绑，将受教育者界定为全球[[Knowledge-Based Economy|知识经济]]竞争中的劳动力生产要素，挤压人文主义与[[Whole Person Education|全人教育]]的传统空间。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, pp. 440–445)]]
 
 ---
@@ -146,18 +145,18 @@ updated: 2026-11-19
 >
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
-> | [[PISA]] | Fact (Global) | 产生该长效治理效应的跨国大型学生评估项目母体。 |
 > | [[PISA Shock]] | Concept | 与 PISA 效应相对立的急性、短周期政治危机与舆论震荡概念。 |
 > | [[Global Testing Culture]] | Concept | 为 PISA 效应提供宏观制度正当性与现代性神话的全球文化环境。 |
 > | [[Governing by Numbers]] | Concept | 支撑 PISA 效应运转的数目化治理与计算理性核心机制。 |
-> | [[Three-Level Mechanism Model of PISA's Impact on Education Policy]] | Theory | 系统阐明 PISA 效应在超国家、国家与行动者网络间传导演化的理论模型。 |
 > | [[European Education Space]] | Concept | PISA 效应在欧洲多国教育治理中推动形成的新型跨国政策空间。 |
 > | [[Center of Calculation]] | Concept | 各国为制度化吸收 PISA 效应所设立的国家数据中枢（如 IQB）。 |
+> | [[Three-Level Mechanism Model of PISA's Impact on Education Policy]] | Theory | 系统阐明 PISA 效应在超国家、国家与行动者网络间传导演化的理论模型。 |
+> | [[PISA]] | Fact (Global) | 产生该长效治理效应的跨国大型学生评估项目母体。 |
 
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Grek_2009_JEdPolicy|Grek (2009)]] — 提出并系统论证 PISA 效应概念的奠基性[[Document|文献]]，深入分析其在欧洲教育空间重组中的数目化软治理运作机制。
+> - [[Argument_Grek_2009_JEdPolicy|Grek (2009)]] — 首次系统提出并论证 PISA 效应概念的核心研究，深入分析其在欧洲教育空间重组中的数目化软治理运作机制。
 > - [[Argument_Xie_Li_Huang_2021_GEO|谢爱磊等 (2021)]] — 全面解构 PISA 作为跨国规制工具的三大技术特征及各参测国的二维四象限政策回应机制。
 > - [[Argument_Hartong_2018_GSE|Hartong (2018)]] — 以德国为个案，实证追踪 PISA 效应如何通过国家计算中心（IQB）与跨尺度数据基础设施重组国家政策拓扑空间。
 > - [[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|Rizvi and Lingard (2009)]] — 阐述经合组织与 PISA 效应如何推动全球教育治理的新自由主义社会想象制度化。

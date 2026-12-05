@@ -13,7 +13,7 @@ subtype: program
 region: global
 fact_region: "global"
 fact_kind: "program"
-fact_related_count: 43
+fact_related_count: 42
 fact_related_level: 4
 fact_related_stars: "💎⭐"
 fact_related_color: "#ede9fe"
@@ -27,7 +27,6 @@ tags:
   - pisa
 related_concepts:
   - "[[Paradigm]]"
-  - "[[Champ]]"
   - "[[Return on Investment]]"
   - "[[Academic Achievement]]"
   - "[[Construct]]"
@@ -76,9 +75,9 @@ related_arguments:
   - "[[Argument_Zhao_2020_JEC]]"
   - "[[Argument_Grey_2018_CE]]"
 confidence: medium
-status: draft
+status: active
 created: 2026-06-06
-updated: 2026-11-11
+updated: 2026-12-05
 ---
 
 ---
@@ -87,7 +86,7 @@ updated: 2026-11-11
 > 国际早期学习和儿童福祉研究（International Early Learning and Child Well-being Study, IELS，学界通称“Baby [[PISA]]”）是由[[OECD\|经济合作与发展组织]]（[[OECD]]）主导发起的大型跨国标准化测评项目，旨在通过平板电脑直接测试与[[Questionnaire\|问卷调查]]，对 5 岁学前儿童的早期学习与发展进行跨国横向比较。该项目标志着由 [[PISA]] 奠定的全球数据治理[[Paradigm\|范式]]从 15 岁中学生与基础教育阶段，正式向早期儿童保育（ECEC）、家庭养育与学前教育生态的全面下沉与殖民扩张（[[Argument_Zhao_2020_JEC\|Zhao, 2020]]；[[Argument_Grey_2018_CE\|Grey & Morris, 2018]]）。
 
 > [!program-context] 项目背景
-> - **立项时间 / 周期** 2015 年由 OECD 正式动议立项，2017 年开展跨国先导测试（[[Champ\|field]] Trial），2018 年实施首期正式数据采集，2020 年正式公开发布首轮综合评估报告，目前处于常态化多周期演进阶段。
+> - **立项时间 / 周期** 2015 年由 OECD 正式动议立项，2017 年开展跨国先导测试（Field Trial），2018 年实施首期正式数据采集，2020 年正式公开发布首轮综合评估报告，目前处于常态化多周期演进阶段。
 > - **发起方与资助机制** 由 [[OECD]] 秘书处教育与技能司主导设计，联合[[Educational Testing Service\|美国教育考试服务中心]]（ETS）、[[Australian Council for Educational Research\|澳大利亚教育研究委员会]]（ACER）等跨国商业测评机构共同研制；项目经费由参与国政府财政专项拨款与国际组织配套预算共同承担。
 > - **覆盖范围与对象** 目标人群精准设定为 5 岁儿童（学前最后一年或初级学校入学阶段），配套采集家长、学前教育从业教师及园所管理者的背景调查问卷。
 > - **核心问题导向** 官方宣称旨在回应全球范围内对早期儿童[[Human Capital Theory\|人力资本]][[Return on Investment\|投资回报]]率的关注，提供跨国可比的学前发展实证基准以指导公共投资；然而学术界揭示，其深层动因源于跨国机构在旗舰品牌声誉巩固后，向全生命周期延伸测量工具、开拓全新治理市场的内生扩张诉求（[[Argument_Grey_2018_CE\|Grey & Morris, 2018, pp. 125–126]]）。
@@ -118,7 +117,7 @@ updated: 2026-11-11
 
 > [!dev-timeline] 项目推进历程
 > - **2015–2016 — 概念动议与国际争议酝酿** [[OECD]] 正式公布学前国际测评方案构想，立即在国际早期儿童教育学界激起前所未有的抵制浪潮。来自全球多国的学前教育学者联名发表公开信，警示将 [[PISA]] 模式机械复制至幼儿阶段将严重摧毁学前教育的多元游戏生态（Pence, 2016; Urban, 2017）。
-> - **2017 — 先导试验与主要国家抵制杯葛** OECD 开展跨国先导测试（[[Champ\|field]] Trial），对测验软件与题目反应模型（[[Rasch Measurement]]）进行技术标定。然而，包括瑞典、挪威、丹麦等北欧传统幼教强国，以及德国、新西兰等国官方和专业组织明确拒绝参与首轮试点，批评该项目推行盎格鲁-撒克逊式的狭隘标准化测验。
+> - **2017 — 先导试验与主要国家抵制杯葛** OECD 开展跨国先导测试（Field Trial），对测验软件与题目反应模型（[[Rasch Measurement]]）进行技术标定。然而，包括瑞典、挪威、丹麦等北欧传统幼教强国，以及德国、新西兰等国官方和专业组织明确拒绝参与首轮试点，批评该项目推行盎格鲁-撒克逊式的狭隘标准化测验。
 > - **2018–2019 — 首期实测推进与样本窄化** 最终仅有三个国家（英格兰、爱沙尼亚、美国）正式加入首轮实测。项目团队在上述三国抽取了数百所幼儿园所及数千名 5 岁儿童完成了正式数据采集（[[Argument_Zhao_2020_JEC\|Zhao, 2020]]）。
 > - **2020–至今 — 报告发布与全球产品线整合** 2020 年初正式发布首期研究报告。尽管参与国受限，OECD 仍积极将 IELS 成果打包为其“教育与技能全景体系”的关键基石，与针对 15 岁的 [[PISA]]、针对成人的 [[Programme for the International Assessment of Adult Competencies\|PIAAC]] 以及校级 PISA（[[PISA for Schools]]）共同构建起全生命历程的[[Human Capital Theory\|人力资本]]监测网络（[[Argument_Grey_2018_CE\|Grey & Morris, 2018, p. 126]]）。
 
@@ -132,7 +131,7 @@ updated: 2026-11-11
 
 > [!pathways] 实施路径与品牌扩张逻辑
 > - **品牌霸权驱动的产品线裂变** [[Argument_Grey_2018_CE\|Grey and Morris (2018)]]揭示，跨国机构的扩张本质依赖其品牌霸权的溢出效应。当 [[PISA]] 在全球政治辩论中确立了无可动摇的“质量黄金标准”声誉后，OECD 便顺理成章地利用该品牌影响力向下延伸出“Baby PISA”，以此占领此前未被量化治理完全穿透的学前教育领域。
-> - **象征性共谋与危机倒逼采纳** 各国执政者倾向于利用 PISA 制造“本土教育落后”的恐慌修辞，而 OECD 策略性纵容此类扭曲，换取全球政策[[Discourse|话语]]对自身量化公信力的依赖。这种机制制造出一种紧迫感：决策者认为若不从 5 岁开始建立量化追踪，国家将在未来的 PISA 跨国竞争中“输在起跑线上”，进而为采纳 Baby PISA 提供了强大的国内政治动能（[[Argument_Grey_2018_CE\|Grey & Morris, 2018, pp. 125–126]]；[[Argument_Zhao_2020_JEC\|Zhao, 2020]]）。
+> - **象征性共谋与危机驱动采纳** 各国执政者倾向于利用 PISA 制造“本土教育落后”的恐慌修辞，而 OECD 策略性纵容此类扭曲，换取全球政策[[Discourse|话语]]对自身量化公信力的依赖。这种机制制造出一种紧迫感：决策者认为若不从 5 岁开始建立量化追踪，国家将在未来的 PISA 跨国竞争中“输在起跑线上”，进而为采纳 Baby PISA 提供了强大的国内政治动能（[[Argument_Grey_2018_CE\|Grey & Morris, 2018, pp. 125–126]]；[[Argument_Zhao_2020_JEC\|Zhao, 2020]]）。
 
 ---
 
@@ -202,4 +201,5 @@ updated: 2026-11-11
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Grey_2018_CE|Grey and Morris (2018)]] — 剖析 OECD 利用品牌霸权向 Baby PISA 等新测量工具进行治理与市场扩张的关键文献。
+> - [[Argument_Grey_2018_CE|Grey and Morris (2018)]] — 剖析 OECD 利用品牌霸权向 Baby PISA 等新测量工具进行治理与市场扩张的关键文献（pp. 125–126）。
+> - [[Argument_Zhao_2020_JEC|Zhao (2020)]] — 批判经合组织将 PISA 评价体系向 5 岁学前儿童延伸，指出 Baby PISA 与 PIAAC 共同构成覆盖全生命历程的跨国教育监控网络（p. 21）。

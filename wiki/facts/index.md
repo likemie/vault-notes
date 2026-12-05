@@ -1107,7 +1107,7 @@ Total entries: **1282**
 ## Norway
 
 > [!index-list]- Event (1)
-> - [[PISA Shock in Norway]] — 2001 年底首届 PISA 结果公布后在挪威政界与社会各界引爆的全国性教育政策危机；当时人均教育公共财政支出高居世界前列的挪威在各项成绩上仅达 OECD 平均线且课堂纪律垫底，击碎了北欧福利国家均质卓越的神话；该事件打破了长期以来禁止全国统考与排名的教育传统，直接催生了国家教育质量评估体系与全国统测（Nasjonale prøver），并倒逼议会出台战后最深刻的基础教育综合改革——2006 年《知识促进改革》（Kunnskapsløftet）
+> - [[PISA Shock in Norway]] — 2001 年底首届 PISA 结果公布后在挪威政界与社会各界引爆的全国性教育政策危机；当时人均教育公共财政支出高居世界前列的挪威在各项成绩上仅达 OECD 平均线且课堂纪律垫底，击碎了北欧福利国家均质卓越的神话；该事件打破了长期以来禁止全国统考与排名的教育传统，直接催生了国家教育质量评估体系与全国统测（Nasjonale prøver），并推动议会出台战后最深刻的基础教育综合改革，即 2006 年《知识促进改革》（Kunnskapsløftet）
 
 > [!index-list]- Organization (3)
 > - [[Kunnskapssenter for utdanning]] — 挪威教育与研究部资助、设于斯塔万格大学的自治型教育知识中介与清算机构（Kunnskapssenter for utdanning / The Norwegian Knowledge Centre for Education），作为国际清算所代表性样本之一（Manitius & van Holt, 2019），开创吸纳教师参与的平行评审多元综合方法，平衡学术严谨性与实践智慧，但同样面临清算模式在底层转移模型与微观成效验证上的制度反思。

@@ -10,7 +10,7 @@ aliases:
 summary: "斯坦福学派新制度主义社会学理论，将全球大众教育和国家体制的跨国趋同阐释为世界文化模型扩散与模仿的产物。主张去中心化的世界社会依赖无私代理人的他者性机制输出进步与正义规范，同时该理论面临政治现实主义与批判政治经济学关于掩盖中心边缘依附剥削、实质不平等及微观抵制能动性的深刻批评。"
 type: theory
 theory_field: "comparative-education"
-theory_related_count: 50
+theory_related_count: 53
 theory_related_level: 5
 theory_related_stars: "💎⭐⭐"
 theory_related_color: "#ffedd5"
@@ -26,6 +26,7 @@ related_concepts:
   - "[[New Mythology]]"
   - "[[Geopolitics]]"
   - "[[Organizational Actorhood]]"
+  - "[[Global Testing Culture]]"
   - "[[Mimesis]]"
   - "[[Development Turn in Comparative Education]]"
   - "[[Lifelong Learning]]"
@@ -63,6 +64,7 @@ related_persons:
 related_facts:
   - "[[World Bank]]"
   - "[[UN Sustainable Development Goals]]"
+  - "[[PISA]]"
   - "[[Citizenship and Social Development]]"
   - "[[National Education]]"
   - "[[International Monetary Fund]]"
@@ -71,13 +73,14 @@ related_arguments:
   - "[[Argument_Zapp_2022_Springer]]"
   - "[[Argument_Amos_2022_Springer]]"
   - "[[Argument_Zapp_2017_IJED]]"
+  - "[[Argument_Xie_Li_Huang_2021_GEO]]"
   - "[[Argument_Yan_2025_JCS]]"
   - "[[Argument_Olmos_Torres_2009_StateTheories]]"
   - "[[Argument_Klerides_2023_CE]]"
 confidence: high
 status: active
 created: 2026-05-11
-updated: 2026-11-19
+updated: 2026-12-05
 ---
 
 ---
@@ -100,13 +103,13 @@ updated: 2026-11-19
 > - **形成路径与经典假想** 迈耶等人提出了著名的“孤岛思想实验”：假设在大洋深处新发现一个从未与现代世界接触的孤立海岛社会，只要它被纳入当代国际社会视野，它便会迅速按照世界文化的通行规范，制定宪法、设立议会、颁布人权保护法令，并建立标准化的正规学校体系。该假想生动阐明了[[Cultural Models|世界文化模型]]作为先验合法性脚本的强大规范力量。[[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, p. 103)]]
 
 > [!dev-timeline] 理论版本与贡献
-> - **1977年 — 制度化神话奠基** Meyer and Rowan (1977) 提出组织的正式结构反映的是制度环境中的“[[New Mythology|理性神话]]”和仪式，而非单纯的技术效率要求。
+> - **1977年 — 制度化神话提出** Meyer and Rowan (1977) 提出组织的正式结构反映的是制度环境中的“[[New Mythology|理性神话]]”和仪式，而非单纯的技术效率要求。
 > - **1987年 — 大众教育的政治建构** Ramirez and Boli (1987) 阐述欧洲大众教育的兴起是国家出于成员身份（membership）界定及应对[[Geopolitics|地缘政治]]竞争的防御性动员产物。[[Argument_Amos_2022_Springer|(Amos, 2022, pp. 54–55)]]
 > - **1997年 — 理论系统化** Meyer, Boli, Thomas and Ramirez (1997) 发表《世界社会与民族国家》，标志世界社会理论成熟，论证了国家主权形式在全球理性文化模型下的广泛趋同。[[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, pp. 101–104)]]
 > - **2000年 — 他者性机制** Meyer and Jepperson (2000) 提出 [[Otherhood]] 理论，阐明科学代言人与代理机构如何作为核心动力机制输出理性神话。[[Argument_Zapp_2022_Springer|(Zapp, 2022, p. 149)]]
 > - **2015年 — 组织能动性四维模型** Bromley and Meyer (2015) 提出 [[Organizational Actorhood]] 模型，剖析现代组织如何被建构成具备理性自主与社会责任的行动主体。
 > - **2017年 — 国际组织作为世界社会的理论家** [[Argument_Zapp_2017_IJED|Zapp (2017, p. 10)]] 结合世界社会理论的理性化与科学化传统，揭示[[World Bank|世界银行]]等国际组织不仅是政策协调者，更是扮演“理论家”角色的意义生成引擎，其专业技术官僚将实证科学证据制度化为全球普适政策模型。
-> - **2020–2022年 — 多边治理中的大学与知识活动** Frank and Meyer (2020) 阐明大学作为全球知识社会的关键支柱；[[Argument_Zapp_2022_Springer|Zapp (2022, pp. 148–154)]] 检验了大学通过 otherhood 机制嵌入[[UN Sustainable Development Goals|联合国可持续发展目标]]（SDGs）多边治理的四种具体知识活动。
+> - **2020–2022年 — 多边治理中的大学与跨国测评合法化** Frank and Meyer (2020) 阐明大学作为全球知识社会的关键支柱；[[Argument_Zapp_2022_Springer|Zapp (2022, pp. 148–154)]] 检验了大学通过 otherhood 机制嵌入[[UN Sustainable Development Goals|联合国可持续发展目标]]（SDGs）多边治理的四种具体知识活动；[[Argument_Xie_Li_Huang_2021_GEO|谢爱磊等 (2021)]] 运用世界社会理论解释[[Global Testing Culture|全球考试文化]]如何确立 [[PISA]] 的制度合法性，指出主权国家参与跨国测评成为彰显现代性的仪式性要求，并诱发政策修辞与学校实践间的制度脱耦。
 
 ---
 
@@ -243,3 +246,4 @@ updated: 2026-11-19
 > - [[Argument_Amos_2022_Springer|Amos (2022)]] — 梳理欧洲大众教育起源的历史脉络，论证大众教育源于主权国家确立成员身份与应对地缘竞争的防御性动员。
 > - [[Argument_Yan_2025_JCS|Yan and Morris (2025)]] — 检验香港通识科创立到废除的全周期演变，揭示全球趋同[[Discourse|话语]]在主权政治危机下的工具性与可逆性。
 > - [[Argument_Klerides_2023_CE|Klerides (2023)]] — 梳理比较教育三大国际关系传统，系统反思世界文化学派在[[Policy Borrowing|政策借用]]研究中的理论局限。
+> - [[Argument_Xie_Li_Huang_2021_GEO|谢爱磊等 (2021)]] — 结合世界社会理论与全球考试文化剖析主权国家仪式性采纳 [[PISA]] 及随之产生的政策修辞与学校实践脱耦。

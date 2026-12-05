@@ -148,7 +148,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-05-05
-updated: 2026-11-17
+updated: 2026-12-05
 ---
 
 ---
@@ -286,7 +286,7 @@ Miller 关于新任[[Grandes Ecoles|大学校]]长第一年经历的研究方案
 ---
 
 > [!method-fit] 适用判断
-> - **适合使用** 旨在深入理解教育情境中师生的微观行动机智、探索未经充分理论化的复杂社会过程、揭示参与者多元冲突的主观世界，或在研究早期构建实地[[Grounded Theory\|扎根理论]]的情境。([[Argument_Creswell_2022_SAGE\|Creswell & Creswell, 2022, p. 41]]；[[Argument_Brady_2023_EPR\|Brady et al., 2023, p. 5]])。在政策研究领域，质性研究是开展“沟通性政策研究”（Communicative Policy Research）的基石，通过[[Interpretive Paradigm|自然主义探究]]与[[Discourse|话语]]诠释，深入揭示政策制定与执行过程中各方行动者的主观理解、利益协商黑箱及微观抵抗机制（Shannon, 1991; Roller & Long, 2001; [[Argument_Edmondson_2005_EPAA\|Edmondson, 2005, pp. 11–12]]）。
+> - **适合使用** 旨在深入理解教育情境中师生的微观行动机智、探索未经充分理论化的复杂社会过程、揭示参与者多元冲突的主观世界，或在研究早期构建实地[[Grounded Theory\|扎根理论]]的情境。([[Argument_Creswell_2022_SAGE\|Creswell & Creswell, 2022, p. 41]]；[[Argument_Brady_2023_EPR\|Brady et al., 2023, p. 5]])。在政策研究领域，质性研究是开展“沟通性政策研究”（Communicative Policy Research）的基石，通过[[Interpretive Paradigm|自然主义探究]]与[[Discourse|话语]]诠释，深入揭示政策制定与执行过程中各方行动者的主观理解、利益协商黑箱及微观抵抗机制（Shannon, 1991; Roller & Long, 2001; [[Argument_Edmondson_2005_EPAA\|Edmondson, 2005, pp. 11–12]]）。此外，大卫·伯林纳（David C. Berliner）从教育情境的高度复杂性与高阶交互作用出发，指出地方情境力量决定了质性探究与地方性知识在理解教育创新成败及把握完整实践图景中的关键价值（[[Argument_Berliner_2002_ER|Berliner, 2002, pp. 19–20]]）。
 > - **谨慎使用** 涉及向宏观公共政策提出直接[[Recommendations for Practice\|实践建议]]（RFP）时；若建议暗含“改变 X 必然改善 Y”的因果干预逻辑，必须审慎说明其缺乏[[Counterfactual\|反事实]]因果控制的方法学边界。([[Argument_Brady_2023_EPR\|Brady et al., 2023, pp. 6-7]])
 > - **不适合使用** 旨在精确检验全国总体参数、评估大规模标准化干预的平均处理净效应，或对普适性假说进行严格统计[[Falsification\|证伪]]的研究。
 
@@ -338,3 +338,4 @@ Miller 关于新任[[Grandes Ecoles|大学校]]长第一年经历的研究方案
 > - [[Argument_Rust_2009_Reflections|Rust et al. (2009)]] — 在比较教育学方法论史综述中，引用斯塔克 (1995) 对量化/质性研究取向根本差异的经典界定，将其纳入学科从方法论单一性走向 26 种理论并存的[[Pluralism|多元主义]]演进叙事之中。
 > - [[Argument_Barrenechea_2023_JEC|Barrenechea et al. (2023)]] — 综合 43 项宏微观质性案例与[[Cohort Study|追踪研究]]，运用扎根编码提炼全系统持续提质的四大核心驱动要素（p. 5）。
 > - [[Argument_Zheng_2023_ShanghaiSanlian_Ch06|郑雅君 (2023)]] — 结合十余年名校寒门学子求学生活史与田野追踪，展示质性研究直面经验意外与概念[[Typification|类型化]]（[[Goal-Controlled Mode|目标掌控]]与[[Intuition-Dependent Mode|直觉依赖]]）的[[Epistemic Value|认识论价值]]，并反思回顾性叙事偏差等方法推论边界 (pp. 371–373)。
+> - [[Argument_Berliner_2002_ER|Berliner (2002)]] — 从地方情境力量与高阶交互作用的普遍性出发，论证质性探究与地方性知识对理解教育创新及弥补随机实验理解完整度不足的必要性（pp. 19–20）。

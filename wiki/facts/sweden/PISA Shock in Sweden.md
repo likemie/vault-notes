@@ -49,13 +49,13 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-27
-updated: 2026-11-19
+updated: 2026-12-05
 ---
 
 ---
 
 > [!claim] 核心定性
-> 瑞典 [[PISA]] 震荡（PISA-chocken, Swedish [[PISA Shock]]）特指 2012 年底与 2013 年初[[OECD|经合组织]]公布国际学生评估项目（PISA 2012）测试结果后在瑞典政界、媒体与公众舆论中引爆的全国性教育危机。在比较教育政策社会学视阈下，格雷与莫里斯（[[Argument_Grey_2018_CE|Grey & Morris, 2018]]）将瑞典定性为区别于英格兰媒介化“虚构危机”的**真实客观实证危机典型** 瑞典在 2000 至 2012 年间三科平均成绩暴跌逾 30 分，在所有发达经济体中跌幅居首且全线落入 [[OECD]] 均线以下；这一实证崩塌宣告了 1990 年代引以为傲的学券制与自由学校（Friskolor）极端市场化神话的破产，倒逼瑞典政府正式邀请经合组织进驻开展国家教育系统病理学审查，推动了公共教育治理的再国家化（Re-nationalisation）与国家监管回归。[[Argument_Grey_2018_CE|(Grey & Morris, 2018, pp. 113–116)]]；[[Argument_Xie_Li_Huang_2021_GEO|(谢爱磊等, 2021, pp. 65–67)]]
+> 瑞典 [[PISA]] 震荡（PISA-chocken, Swedish [[PISA Shock]]）特指 2012 年底与 2013 年初[[OECD|经合组织]]公布国际学生评估项目（PISA 2012）测试结果后在瑞典政界、媒体与公众舆论中引爆的全国性教育危机。在比较教育政策社会学视阈下，格雷与莫里斯（[[Argument_Grey_2018_CE|Grey & Morris, 2018]]）将瑞典定性为区别于英格兰媒介化“虚构危机”的**真实客观实证危机典型** 瑞典在 2000 至 2012 年间三科平均成绩暴跌逾 30 分，在所有发达经济体中跌幅居首且全线落入 [[OECD]] 均线以下；这一实证崩塌宣告了 1990 年代引以为傲的学券制与自由学校（Friskolor）极端市场化神话的破产，促使瑞典政府正式邀请经合组织进驻开展国家教育系统病理学审查，推动了公共教育治理的再国家化（Re-nationalisation）与国家监管回归。[[Argument_Grey_2018_CE|(Grey & Morris, 2018, pp. 113–116)]]；[[Argument_Xie_Li_Huang_2021_GEO|(谢爱磊等, 2021, pp. 65–67)]]
 
 > [!event-context] 事件背景
 > - **时间跨度 / 空间地理** 2013 年 12 月（PISA 2012 放榜）爆发，国家专项审查与立法重塑高潮持续至 2016 年前后，波及瑞典全国基础教育学校体系。
@@ -115,12 +115,12 @@ updated: 2026-11-19
 >
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
-> | [[PISA]] | Fact (Global) | 记录并暴露出瑞典学业成绩断崖式衰退的跨国评估母体。 |
 > | [[PISA Shock]] | Concept | 解释瑞典因成绩暴跌打破福利国家教育神话的通用理论概念。 |
 > | [[PISA Effect]] | Concept | 瑞典在震荡后邀请 OECD 审查并建立中央监控的长期制度化过程。 |
-> | [[Swedish Schools Inspectorate]] | Fact (Sweden) | 震荡后被瑞典议会显著扩权以严格监督和关停劣质营利学校的国家监管机构。 |
 > | [[School Choice]] | Concept | 瑞典 PISA 震荡中遭遇全社会反思与制度检视的核心机制。 |
 > | [[Three-Level Mechanism Model of PISA's Impact on Education Policy]] | Theory | 将瑞典政策反应归入第四象限（政策背书 × 范围小）的宏观理论模型。 |
+> | [[PISA]] | Fact (Program) | 记录并暴露出瑞典学业成绩断崖式衰退的跨国评估母体。 |
+> | [[Swedish Schools Inspectorate]] | Fact (Organization) | 震荡后被瑞典议会显著扩权以严格监督和关停劣质营利学校的国家监管机构。 |
 
 ---
 
