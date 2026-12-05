@@ -1,6 +1,18 @@
 {
   "recentFiles": [
     {
+      "basename": "PISA",
+      "path": "wiki/facts/global/PISA.md"
+    },
+    {
+      "basename": "Argument_Forestier_2017_Compare",
+      "path": "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
+    },
+    {
+      "basename": "Argument_Berliner_2002_ER",
+      "path": "wiki/arguments/journal-articles/Educational Researcher/Argument_Berliner_2002_ER.md"
+    },
+    {
       "basename": "Argument_Beywl_Zierer_2014_TranslationAndRevision",
       "path": "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Beywl_Zierer_2014_TranslationAndRevision.md"
     },
@@ -187,18 +199,6 @@
     {
       "basename": "Professional Support Staff",
       "path": "wiki/concepts/higher-education/Professional Support Staff.md"
-    },
-    {
-      "basename": "Enabling Bureaucracy",
-      "path": "wiki/concepts/higher-education/Enabling Bureaucracy.md"
-    },
-    {
-      "basename": "Argument_Kratsios_2026_OSTP",
-      "path": "wiki/arguments/reports-policy-documents/Argument_Kratsios_2026_OSTP.md"
-    },
-    {
-      "basename": "Argument_Hammermeister_2002_Cambridge_Ch02",
-      "path": "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch02.md"
     }
   ],
   "omittedPaths": [],
