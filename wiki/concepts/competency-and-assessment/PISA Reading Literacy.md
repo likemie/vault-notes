@@ -47,7 +47,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-21
-updated: 2026-11-03
+updated: 2026-12-06
 ---
 
 ---
@@ -63,7 +63,7 @@ updated: 2026-11-03
 > [!citation-card] 面向生活应用的阅读能力基准
 > 阅读素养是个体理解、运用、反思书面文本，以实现其目标、发展其知识与潜能，并参与社会生活的能力。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, p. 445)]]; [[Argument_Zhao_2020_JEC|(Zhao, 2020)]]
 >
-> *Reading literacy is understanding, using, and reflecting on written texts, in order to [[Achieve|achieve]] one’s goals, to develop one’s knowledge and potential, and to participate in society. (OECD 1999, p. 20; OECD 2000)*
+> *Reading literacy is understanding, using, and reflecting on written texts, in order to achieve one’s goals, to develop one’s knowledge and potential, and to participate in society. (OECD 1999, p. 20; OECD 2000)*
 
 > [!boundary]- 概念边界
 > - **不等于 基础识字解码（Decoding）** 机械认字与语音解码属于小学早期基本技能；PISA 阅读素养聚焦义务教育结束期学生在复杂文本情境中的高阶推理、信息整合与质询评价。
@@ -125,4 +125,24 @@ updated: 2026-11-03
 > **统计信度优先对本土文学本体效度的消解** 为构建跨国横向通用的[[Space of Equivalence|等值空间]]（Space of Equivalence），PISA 必须将所有试题经由多语言双向[[Back Translation|回译]]，剔除任何深植于特定民族语言修辞、历史典故或深层哲思的文本材料。这种测量技术使阅读评价被窄化为功利性、信息处理式的功能性技能（Functional literacy），虽然实现了跨国排名的统计[[Reliability|信度]]，却在实质上消解了母语教育中涵养文化认同、审美人格与历史厚度的深层[[Construct Validity|构念效度]]。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, pp. 446–448)]]
 
 ---
+
+> [!entry-map] 相关条目网络
+>
+> | 条目 | 类型 | 关系 |
+> |:---|:---|:---|
+> | [[Critical Thinking]] | 概念 | 数字多源文本审视与信息可信度辨析的核心高阶思维维度。 |
+> | [[Metacognition]] | 概念 | 评估与反思文本质量及处理信息冲突所依赖的认知监控机制。 |
+> | [[Space of Equivalence]] | 概念 | 揭示跨国统一阅读量表通过剥离本土文学语境制造可通约性的批判构念。 |
+> | [[Construct Validity]] | 概念 | 跨国统计信度与本土母语文化厚度之间产生张力的核心测量学概念。 |
+> | [[Critique of PISA]] | 概念 | 涵盖对阅读测评 Rasch 模型拟合不足、跨语言文本长度偏倚等系统批判。 |
+> | [[Back Translation]] | 方法 | 保障跨语种阅读试题表面对等但易过滤本土修辞细节的翻译质控方法。 |
+> | [[PISA]] | 事实 / 项目 | 立项、运营并周期性主测阅读素养的跨国评估母体项目。 |
+> | [[PIRLS]] | 事实 / 项目 | [[IEA]] 主导的小学四年级国际阅读素养进展研究，与 PISA 构成学段与理念对照。 |
+
+---
+
+> [!evidence-grid-a] 相关研究索引
+> - [[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|Rizvi and Lingard (2009)]] — 剖析 PISA 阅读素养框架如何确立跨国应用能力基准，并批判双向回译与等值空间对本土构念效度的消解（pp. 444–448）。
+> - [[Argument_Slethaug_2010_InternationalEducation|Slethaug (2010)]] — 梳理 PISA 阅读素养的核心认知过程维度及其面向真实生活情境的测评转向（pp. 6–8）。
+> - [[Argument_Zhao_2020_JEC|Zhao (2020)]] — 检视 PISA 阅读测评在性别偏差、德语与英语文本长度差异及 Rasch 模型拟合上的测量局限。
 

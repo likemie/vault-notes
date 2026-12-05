@@ -49,7 +49,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-21
-updated: 2026-11-03
+updated: 2026-12-06
 ---
 
 ---
@@ -86,7 +86,7 @@ updated: 2026-11-03
 ---
 
 > [!feature] 核心要素
-> - **数学化建模循环（The Modeling Cycle）** 构成评价动态操作的核心主干：① **表征与形式化（Formulate）** 从复杂杂乱的现实情境中识别数学结构、抽象[[Variable|变量]]并建立数学模型；② **运用与求解（Employ）** 应用数学概念、运算法则、图表转换与公理进行逻辑推理、计算与推导；③ **解释与评价（Interpret and Evaluate）** 将数学解反向置入原始现实背景中，检验其是否符合实际常识、边界条件与社会决策约束；④ **数理推理（[[Mathematical Reasoning Programme|Mathematical Reasoning]]）** 贯穿全过程的逻辑演绎、归纳、批判性质疑与策略选择（PISA 2022 进一步将其确立为最高位伞状支柱）。[[Argument_Slethaug_2010_InternationalEducation|(Slethaug, 2010, pp. 6–8)]]
+> - **数学化建模循环（The Modeling Cycle）** 构成评价动态操作的核心主干：① **表征与形式化（Formulate）** 从复杂杂乱的现实情境中识别数学结构、抽象[[Variable|变量]]并建立数学模型；② **运用与求解（Employ）** 应用数学概念、运算法则、图表转换与公理进行逻辑推理、计算与推导；③ **解释与评价（Interpret and Evaluate）** 将数学解反向置入原始现实背景中，检验其是否符合实际常识、边界条件与社会决策约束；④ **数理推理（Mathematical Reasoning）** 贯穿全过程的逻辑演绎、归纳、批判性质疑与策略选择（PISA 2022 进一步将其确立为最高位伞状支柱）。[[Argument_Slethaug_2010_InternationalEducation|(Slethaug, 2010, pp. 6–8)]]
 > - **四大宏观内容领域（Overarching Ideas）** 跨越传统分科壁垒的整合维度：① **变化与关系（Change and relationships）**（函数、增长模型、动态系统分析）；② **空间与形状（Space and shape）**（空间感知、透视投影、几何测量与地图导航）；③ **数量（Quantity）**（数值估算、比率与比例、单位换算、量化模式辨识）；④ **不确定性与数据（Uncertainty and data）**（概率事件、统计图表批判分析、抽样推断与风险评估）。
 > - **四大现实应用情境** 确保测评覆盖多样化的个体生活空间：① **个人情境**（家庭理财、购物比价、烹饪配料、个人健康与路线规划）；② **职业情境**（工程测量、库存调度、财务核算、质量控制指标监控）；③ **社会公共情境**（投票统计、国家经济指标分析、城市规划、公共政策数据解读）；④ **科学情境**（天气气候模拟、物理定律检验、医学试验数据分析、生态演变建模）。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, pp. 444–446)]]
 
@@ -126,4 +126,24 @@ updated: 2026-11-03
 > **情境化包装引发的构念污染与文化偏误** 由于 PISA 数学试题必须将任务嵌入长篇叙述的现实情境背景中，学生的数学表现往往与其阅读理解能力发生高度共线性；阅读障碍或非母语参测学生在未触及核心数学逻辑前就因题干过长而被筛选淘汰。同时，部分西方中产阶级所熟悉的生活消费情境（如信用卡分期、金融衍生品、特定体育规则），对非西方发展中国家或底层弱势学生构成额外的文化理解阻碍，使测评结果难以完全纯净地反映纯粹的数理推理潜能。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, pp. 446–448)]]; [[Argument_Zhao_2020_JEC|(Zhao, 2020)]]
 
 ---
+
+> [!entry-map] 相关条目网络
+>
+> | 条目 | 类型 | 关系 |
+> |:---|:---|:---|
+> | [[Computational Thinking]] | 概念 | 数字化时代与数学化建模循环紧密交织的算法与量化推理素养。 |
+> | [[Construct Validity]] | 概念 | 情境文本阅读负荷与文化熟悉度对数学构念纯净度构成的核心效度挑战。 |
+> | [[Governing by Numbers]] | 概念 | 跨国数学素养排名借以驱动各国修订数理课标的数目化治理机制。 |
+> | [[Critique of PISA]] | 概念 | 涵盖对数学测评文化偏倚及与传统课程测验高度重合的系统学理批判。 |
+> | [[Human Capital Theory]] | 理论 | 支撑经合组织将数学建模能力界定为知识经济核心劳动技能的理论基座。 |
+> | [[PISA]] | 事实 / 项目 | 立项、运营并周期性主测数学素养的跨国评估母体项目。 |
+> | [[TIMSS]] | 事实 / 项目 | 依据学校共同课程大纲测评数学成就的国际趋势研究，与 PISA 形成理念对照。 |
+
+---
+
+> [!evidence-grid-a] 相关研究索引
+> - [[Argument_Slethaug_2010_InternationalEducation|Slethaug (2010)]] — 概述 PISA 数学素养的建模循环框架及其摆脱符号记忆的应用能力转向（pp. 6–8）。
+> - [[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|Rizvi and Lingard (2009)]] — 剖析数学素养框架服务于知识经济人力资本基准的定位及跨文化测量的构念效度代价（pp. 444–448）。
+> - [[Argument_Zhao_2020_JEC|Zhao (2020)]] — 指出 PISA 数学成绩与 TIMSS 高度重合，并批判长篇生活情境包装对非西方与弱势学生造成的文化偏误。
+> - [[Argument_Li_2025_HSSC|Li et al. (2025)]] — 综述 PISA 数学素养标准如何推动参测国在微观层面修订数学课程大纲并强化数据分析与建模教学。
 

@@ -159,6 +159,7 @@ updated: 2026-12-05
 > [!dev-timeline] 概念演变
 > - **2009 — 概念确立与效应量分化** 哈蒂在《可见的学习》首版中正式提出 Activator 与 Facilitator 的对立二分模型，通过元分析数据确立激活型教师的量化优势。
 > - **2011–2014 — 德语世界引介与[[Discourse|话语]]商榷** 埃瓦尔德·特哈特（Ewald Terhart）主持德语专著讨论，剖析德语学界将 Activator 译为 Herausforderer（挑战者）所蕴含的普通教学论意涵；官方德译本译者[[Wolfgang Beywl|沃尔夫冈·贝伊尔]]（Wolfgang Beywl）与[[Klaus Zierer|克劳斯·齐勒]]（Klaus Zierer）则援引史蒂文·[[Steven Pinker|平克]]（Steven Pinker）的[[Euphemism Treadmill|委婉语踏车]]隐喻（Pinker, 2003）说明，为避免“挑战者/协助者”附带过多褒贬色彩，德译本最终采用“导演（Regisseur）”与“引导者/主持人（Moderator）”予以对译（[[Argument_Beywl_Zierer_2014_TranslationAndRevision|Beywl & Zierer, 2014, pp. 158–159]]）。
+> - **2015 — 导演角色的操作化与实证自助原则** 齐勒在政策报告中进一步展开导演（Regisseur）角色定位，将其锚定于九项[[Teacher Mindframes|教师思维框架]]，并以包含师生关系（$d = 0.72$）、纠错文化、双向反馈（$d = 0.73$）、教师清晰度（$d = 0.75$）、同伴学习、合作学习与直接教学（$d = 0.59$）的[[Effective Factor Bundle|强效因子束]]加以刻画，同时将“了解你的影响”界定为教师以证据自我检验教学效果的实证自助原则（[[Argument_Zierer_2015_KAS|Zierer, 2015, pp. 24–25]]）。
 > - **2016 至今 — 三阶段整合与情境化校准** 哈蒂与多诺霍（Hattie & Donoghue, 2016）对早期两分法做出修正，承认表层知识获取阶段直接激活最为有效，而在深层迁移与概念整合阶段，促进式探究具有不可替代的互补价值。
 
 ---
@@ -195,6 +196,8 @@ updated: 2026-12-05
 > | [[Visible Learning]] | 概念 | 激活型教师角色模型赖以提出的理论母体与实证综合体系。 |
 > | [[Direct Instruction]] | 概念 | 激活型教师在课堂实践中最具代表性的教学实施形态。 |
 > | [[Feedback]] | 概念 | 激活型教师用以驱动师生双向透视的核心交互机制。 |
+> | [[Teacher Mindframes]] | 概念 | 支撑导演型教师将教学视为持续评估与对话的核心认知取向（[[Argument_Zierer_2015_KAS\|Zierer, 2015, pp. 23–25]]）。 |
+> | [[Effective Factor Bundle]] | 概念 | 齐勒用以刻画导演型教师协同整合关系、反馈、清晰度与直接教学的组合框架（[[Argument_Zierer_2015_KAS\|Zierer, 2015, p. 24]]）。 |
 > | [[Inductive Teaching]] | 概念 | 促进者对照组内因遗漏 Klauer and Phye (2008)（$d=0.59$）而出现数值矛盾（$d=0.06$ 对 $0.33$）的关键对照因子（[[Argument_Pant_2014_VisibleEvidence\|Pant, 2014]]）。 |
 > | [[Euphemism Treadmill]] | 概念 | 解释德译本改用“导演/主持人”替代评价色彩较重的“挑战者/协助者”之语言学机制（[[Argument_Beywl_Zierer_2014_TranslationAndRevision\|Beywl & Zierer, 2014]]）。 |
 > | [[Cooperative Learning]] | 概念 | 需依托激活型教师搭建工作结构与紧凑时间限制方能发挥成效的合作教学结构（[[Argument_Kremers_2014_CooperativeLearning\|Kremers, 2014, p. 87]]）。 |
@@ -217,3 +220,4 @@ updated: 2026-12-05
 > - [[Argument_VonOlberg_2014_GeneralDidactics|von Olberg (2014)]] — 解析哈蒂教师版关于教师从开课伊始扮演评估者与激活者（Auswerter und Aktivierer）的教学规程，并置入德语一般教学论对话（pp. 54–55）。
 > - [[Argument_Pant_2014_VisibleEvidence|Pant (2014)]] — 界定激活者与促进者属行为方式，并以直接教学加权重算（$d = 0.59 \to 0.39$）与归纳教学数值矛盾揭示该模型统计支撑的敏感性（pp. 140–144）。
 > - [[Argument_Beywl_Zierer_2014_TranslationAndRevision|Beywl and Zierer (2014)]] — 援引平克委婉语踏车说明德译本舍弃“挑战者/协助者”而改译为“导演/主持人”以降低评价色彩的术语考量（pp. 158–159）。
+> - [[Argument_Zierer_2015_KAS|Zierer (2015)]] — 以九项教师思维框架、六要素强效因子束与“了解你的影响”实证自助原则操作化导演（Regisseur）教师角色（pp. 24–25）。

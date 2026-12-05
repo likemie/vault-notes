@@ -76,7 +76,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-28
-updated: 2026-12-05
+updated: 2026-12-06
 ---
 
 ---
@@ -151,6 +151,7 @@ updated: 2026-12-05
 > [!dev-timeline] 概念演变
 > - **2013 — 概念提出（《[[German Translation of Visible Learning|让学习可见]]》德译修订版导言）** 贝伊尔与齐勒在为[[John Hattie|哈蒂]]著述撰写的德文版导言中提出“强效因子束”（wirkstarkes Faktorenbündel），并以团队教学与同伴辅导组合为例批评孤立读榜误区。[[Argument_Kremers_2014_CooperativeLearning|(Kremers, 2014, p. 83)]]
 > - **2014 — 合作学习操作化与德语区跨领域汇流** 克雷默斯（Thomas Kremers）确立因子束的“结构内生性”标准并将合作学习特征因子区分为持久与情境两类维度；同期赖斯与伯恩哈德（[[Argument_Reiss_Bernhard_2014_MathematicsEducation|Reiss & Bernhard, 2014]]）及罗尔夫（[[Argument_Rolff_2014_SchoolStructure|Rolff, 2014]]）在[[Argument_Terhart_2014_Kallmeyer|特哈特主编文集]]中分别从数学问题解决与学校系统结构角度呼应转向“因素协同”分析。[[Argument_Kremers_2014_CooperativeLearning|(Kremers, 2014, pp. 83–87)]]
+> - **2015 — 延伸至激活型教师角色画像** 齐勒在康拉德·阿登纳基金会政策报告中将因子束框架用于刻画作为导演（[[Teacher as Activator|激活型教师]]）的课堂实践，将[[Student-Teacher Relationship|师生关系]]（$d = 0.72$）、信任导向的纠错文化、双向[[Feedback|反馈]]（$d = 0.73$）、[[Teacher Clarity|教师清晰度]]（$d = 0.75$）、同伴影响（$d = 0.53$）、[[Cooperative Learning|合作学习]]（$d = 0.41$）与基于学情调整的[[Direct Instruction|直接教学]]（$d = 0.59$）整合为协同发挥作用的整体组合。[[Argument_Zierer_2015_KAS|(Zierer, 2015, p. 24)]]
 
 ---
 
@@ -210,6 +211,7 @@ updated: 2026-12-05
 > | [[Concept Mapping]] | 概念 | 核心情境因子：支持学习者在个体预备阶段[[Externalization\|外化]]知识结构并对接小组讨论。 |
 > | [[Think-Aloud]] | 概念 | 核心情境因子：在合作[[Problem Solving\|问题解决]]阶段外显推理路径，强化同伴互检与元认知共享。 |
 > | [[Class Size]] | 概念 | 系统协同例证：单一变量排行低估其作用，须放在早期长期配置与师培协同中评估（[[Argument_Rolff_2014_SchoolStructure\|Rolff, 2014, pp. 72–74]]）。 |
+> | [[Teacher as Activator]] | 概念 | 角色整合载体：齐勒以师生关系、反馈、清晰度、同伴合作与直接教学构成因子束来刻画导演型教师实践（[[Argument_Zierer_2015_KAS\|Zierer, 2015, p. 24]]）。 |
 > | [[German Translation of Visible Learning]] | 事实 | 概念首次刊布载体：贝伊尔与齐勒在 2013 年德文版导言中提出并阐释强效因子束。 |
 > | [[David W. Johnson]] | 人物 | 结构契合源头：其团队提出的合作五大基本要素为判断因素是否内生于合作束提供依据。 |
 > | [[Hans-Günter Rolff]] | 人物 | 学校系统协同论证者：提出学校质量属“人与结构共同作用”的系统属性，批判孤立变量归因。 |
@@ -223,3 +225,4 @@ updated: 2026-12-05
 > - [[Argument_Rolff_2014_SchoolStructure|Rolff (2014)]] — 指出孤立变量效应排行遮蔽校内教师协作、听课与中层管理协同，确立“人与结构协同作用”质量观（pp. 72–77）。
 > - [[Argument_Terhart_2014_Kallmeyer|Terhart (2014)]] — 编著全书导览中将贝伊尔与齐勒提出的强效因子束定位为穿透《可见的学习》合作学习篇章（第 6 篇）的分析线索。
 > - [[Argument_Beywl_Zierer_2014_TranslationAndRevision|Beywl and Zierer (2014)]] — 以协同教学配合[[Formative Assessment|形成性评价]]或同伴辅导以及混龄班资源节流为例，阐明低效应因素在情境化因子束中的教学与财政价值（pp. 153–154）。
+> - [[Argument_Zierer_2015_KAS|Zierer (2015)]] — 将因子束框架延伸至导演型教师角色，整合师生关系、纠错文化、反馈、清晰度、同伴合作与直接教学说明课堂协同机制（p. 24）。

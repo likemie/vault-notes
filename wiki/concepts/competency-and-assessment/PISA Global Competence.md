@@ -57,9 +57,9 @@ related_persons: []
 related_arguments:
   - "[[Argument_Zhao_2020_JEC]]"
 confidence: high
-status: draft
+status: active
 created: 2026-10-21
-updated: 2026-11-15
+updated: 2026-12-06
 ---
 
 ---
@@ -118,10 +118,10 @@ updated: 2026-11-15
 > |:-----|:-----|:-----|
 > | [[Global Citizenship]] | 概念 | 全球胜任力所属的上位跨国公民身份理论与教育思想根基。 |
 > | [[21st Century Skills and Competencies Discourse]] | 概念 | 将全球胜任力纳入[[Knowledge-Based Economy\|知识经济]]关键生存能力的宏观政策[[Discourse\|话语]]。 |
-> | [[PISA]] | 事实 | 发起、研制并组织实施全球胜任力大规模跨国测评的母体工程。 |
 > | [[PISA Creative Thinking]] | 概念 | 同属 PISA 突破传统三大基础学科、开辟前沿素养测评的代表性[[Construct\|构念]]。 |
 > | [[Cross-cultural Validity]] | 概念 | 全球胜任力测评在跨国移植中面临的核心方法学检验挑战。 |
 > | [[Space of Equivalence]] | 概念 | 揭示将多元异质世界观压缩为统一量表排位之技术本质的[[Critical Theory\|批判理论]]。 |
+> | [[PISA]] | 事实 | 发起、研制并组织实施全球胜任力大规模跨国测评的母体工程。 |
 > | [[UNESCO]] | 事实 | 主导推进全球公民教育（GCED）与 [[UN Sustainable Development Goals\|SDG 4]].7 国际倡议的联合国核心机构。 |
 
 ---
