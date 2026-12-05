@@ -1,0 +1,16 @@
+Visualisierung Effektstärke CLES/PS — local Chinese layout adaptation
+
+Created with GeoGebra®, by Samuel Merk (GeoGebra user samuel.merk).
+Original activity: https://www.geogebra.org/m/FUDmaUrt
+Collection: Interaktive Visualisierungen, https://www.geogebra.org/m/a42h35u9
+Original file: https://www.geogebra.org/resource/Zt5GdF8j/K5qsvPwAWRWtCALC/material-Zt5GdF8j.ggb
+GeoGebra: https://www.geogebra.org/
+License: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 (CC BY-NC-SA 4.0).
+License text: https://creativecommons.org/licenses/by-nc-sa/4.0/
+Resource license basis: https://www.geogebra.org/tos (clauses 2–3, updated November 27, 2025).
+Retrieved: 2026-12-05
+Original file SHA-256: 4eb506edc8e7ff606ed440ab55d7ec4d40ab4d9a458e395c77372af0d773706b
+
+Local changes: translated axis titles, group labels, slider captions and the CLES formula text into Chinese/standard notation; added a colour legend; resized the view (2544 × 1284 → 720 × 520) and moved sliders and texts into the card viewport; narrowed slider ranges (shift −5…5 → −2…2, spread 0…5 → 0…1.2) so the points stay visible; counted tied pairs as 0.5 (tolerance 1e−9) and coloured them grey, matching the U-statistic definition used in the vault entry (the original counted ties as 0); fixed two segment colour bindings that referenced the wrong slope; rewrote the dynamic colours as 0–1 RGB values while keeping the original pink/blue scheme; thickened pair segments; added source attribution to construction metadata; removed the outdated thumbnail.
+Preserved: the original 2 + 5 demonstration observations, the point construction (shift and spread around each group mean), the slope-based comparison of all 10 pairs and the CLES = count / 10 rule. These observations are demonstration data, not empirical research data.
+The adapted .ggb file is distributed under CC BY-NC-SA 4.0.
