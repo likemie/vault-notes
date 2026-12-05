@@ -3141,6 +3141,8 @@
     "Bolat & Tas, 2022": "Bolat & Tas, 2022",
     "Bold et al. (2017)": "Bold et al., 2017",
     "Bold et al., 2017": "Bold et al., 2017",
+    "Boldebuck (2013)": "Boldebuck, 2013",
+    "Boldebuck, 2013": "Boldebuck, 2013",
     "Bollen (2014)": "Bollen, 2014",
     "Bollen, 2014": "Bollen, 2014",
     "Bolton & Heathcote (1999)": "Bolton & Heathcote, 1999",
@@ -6369,8 +6371,6 @@
     "Damiani, 2016": "Damiani, 2016",
     "Damon & Hart (1988)": "Damon & Hart, 1988",
     "Damon & Hart, 1988": "Damon & Hart, 1988",
-    "Damon (2005)": "Damon, 2005",
-    "Damon, 2005": "Damon, 2005",
     "Damsgaard (2020)": "Damsgaard, 2020",
     "Damsgaard, 2020": "Damsgaard, 2020",
     "Dan P. McAdams (1993)": "Dan P. McAdams, 1993",
@@ -9303,6 +9303,8 @@
     "Friedman, 1990": "Friedman, 1990",
     "Friedman, 2001": "Friedman, 2001",
     "Friedman, 2023": "Friedman, 2023",
+    "Friedmann (2013)": "Friedmann, 2013",
+    "Friedmann, 2013": "Friedmann, 2013",
     "Friedrich (1997)": "Friedrich, 1997",
     "Friedrich Schneider (1943)": "Friedrich Schneider, 1943",
     "Friedrich Schneider (1947)": "Friedrich Schneider, 1947",
@@ -9658,6 +9660,8 @@
     "Gardner (1998)": "Gardner, 1998",
     "Gardner (2003)": "Gardner, 2003",
     "Gardner (2013)": "Gardner, 2013",
+    "Gardner et al. (2005)": "Gardner et al., 2005",
+    "Gardner et al., 2005": "Gardner et al., 2005",
     "Gardner, 1978": "Gardner, 1978",
     "Gardner, 1983": "Gardner, 1983",
     "Gardner, 1993": "Gardner, 1993",
@@ -19753,6 +19757,8 @@
     "Nicol, 2010": "Nicol, 2010",
     "Nicolson (1999)": "Nicolson, 1999",
     "Nicolson, 1999": "Nicolson, 1999",
+    "Nida-Rümelin (2011)": "Nida-Rümelin, 2011",
+    "Nida-Rümelin, 2011": "Nida-Rümelin, 2011",
     "Nie & Wan (2021)": "Nie & Wan, 2021",
     "Nie & Wan, 2021": "Nie & Wan, 2021",
     "Niebert & Gropengiesser (2013)": "Niebert & Gropengiesser, 2013",
@@ -29996,7 +30002,7 @@
     "Zierer et al. (2013)": "Zierer et al., 2013",
     "Zierer et al., 2013": "Zierer et al., 2013",
     "Zierer, 2013": "Zierer, 2013b",
-    "Zierer, 2013a": "Zierer, 2013a",
+    "Zierer, 2013a": "Zierer, 2013b",
     "Zierer, 2013b": "Zierer, 2013a",
     "Zierer, 2021": "Zierer, 2021",
     "Zigler (2008)": "Zigler, 2008",
@@ -54155,6 +54161,21 @@
       ],
       "title": ""
     },
+    "Boldebuck, 2013": {
+      "aliases": [
+        "Boldebuck, 2013",
+        "Boldebuck (2013)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Boldebuck, 2013"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Zierer_2015_KAS.md"
+      ],
+      "title": "Der Harry Potter der Pädagogen"
+    },
     "Bollen, 2014": {
       "aliases": [
         "Bollen, 2014",
@@ -55324,9 +55345,10 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Zierer_2015_KAS.md",
         "wiki/facts/germany/Schulen im Team.md"
       ],
-      "title": ""
+      "title": "TIMSS 2011"
     },
     "Bos, 1990": {
       "aliases": [
@@ -77873,21 +77895,6 @@
       ],
       "title": ""
     },
-    "Damon, 2005": {
-      "aliases": [
-        "Damon, 2005",
-        "Damon (2005)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Damon, 2005"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/reports-policy-documents/Argument_Zierer_2015_KAS.md"
-      ],
-      "title": ""
-    },
     "Damsgaard, 2020": {
       "aliases": [
         "Damsgaard, 2020",
@@ -99508,6 +99515,21 @@
       ],
       "title": ""
     },
+    "Friedmann, 2013": {
+      "aliases": [
+        "Friedmann, 2013",
+        "Friedmann (2013)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Friedmann, 2013"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Zierer_2015_KAS.md"
+      ],
+      "title": "Zurück zum Kerngeschäft"
+    },
     "Friedrich Schneider, 1943": {
       "aliases": [
         "Friedrich Schneider, 1943",
@@ -101911,6 +101933,21 @@
       "seen_in": [],
       "title": "A Systematic Review of Meta-Analysis of Cyber-Victimization and Educational Outcomes for Adolescents"
     },
+    "Gardner et al., 2005": {
+      "aliases": [
+        "Gardner et al., 2005",
+        "Gardner et al. (2005)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Gardner et al., 2005"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Zierer_2015_KAS.md"
+      ],
+      "title": "Good Work!"
+    },
     "Gardner, 1978": {
       "aliases": [
         "Gardner, 1978",
@@ -101997,7 +102034,7 @@
       "seen_in": [
         "wiki/arguments/reports-policy-documents/Argument_Zierer_2015_KAS.md"
       ],
-      "title": ""
+      "title": "Intelligenzen"
     },
     "Garfield & Sher, 1963": {
       "aliases": [
@@ -116549,6 +116586,7 @@
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Reiss_Bernhard_2014_MathematicsEducation.md",
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Terhart_2014_HolyGrail.md",
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_VonOlberg_2014_GeneralDidactics.md",
+        "wiki/arguments/reports-policy-documents/Argument_Zierer_2015_KAS.md",
         "wiki/concepts/competency-and-assessment/Academic Achievement.md",
         "wiki/concepts/competency-and-assessment/Problem Solving.md",
         "wiki/concepts/educational-philosophy/Falsification.md",
@@ -116582,7 +116620,7 @@
         "wiki/arguments/reports-policy-documents/Argument_Zierer_2015_KAS.md",
         "wiki/concepts/instruction-pedagogy/Teacher Mindframes.md"
       ],
-      "title": ""
+      "title": "Lernen sichtbar machen für Lehrpersonen"
     },
     "Hattie, 2015": {
       "aliases": [
@@ -175696,6 +175734,21 @@
       "seen_in": [],
       "title": "Early reading intervention can be effective and cost-effective"
     },
+    "Nida-Rümelin, 2011": {
+      "aliases": [
+        "Nida-Rümelin, 2011",
+        "Nida-Rümelin (2011)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Nida-Rümelin, 2011"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Zierer_2015_KAS.md"
+      ],
+      "title": "Die Optimierungsfalle"
+    },
     "Nie & Wan, 2021": {
       "aliases": [
         "Nie & Wan, 2021",
@@ -190170,9 +190223,10 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Global Social Policy/Argument_Niemann_Martens_2018_GSP.md",
+        "wiki/arguments/reports-policy-documents/Argument_Zierer_2015_KAS.md",
         "wiki/facts/global/Starting Strong.md"
       ],
-      "title": ""
+      "title": "PISA 2012"
     },
     "Pressman & Wildavsky, 1975": {
       "aliases": [
@@ -242233,7 +242287,7 @@
       "seen_in": [
         "wiki/arguments/reports-policy-documents/Argument_Zierer_2015_KAS.md"
       ],
-      "title": ""
+      "title": "Eros, Kosmos, Logos – Eine Jahrtausend-Vision"
     },
     "Wilcox, 1997": {
       "aliases": [
@@ -250359,7 +250413,7 @@
       "seen_in": [
         "wiki/arguments/reports-policy-documents/Argument_Zierer_2015_KAS.md"
       ],
-      "title": ""
+      "title": "Auf die Qualität des Unterrichts kommt es an"
     },
     "Zierer, 2013b": {
       "aliases": [
@@ -250368,11 +250422,13 @@
       ],
       "doi": "",
       "identity_keys": [
-        "Zierer, 2013"
+        "Zierer, 2013",
+        "Zierer, 2013a"
       ],
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Beywl_Zierer_2014_TranslationAndRevision.md",
+        "wiki/arguments/reports-policy-documents/Argument_Zierer_2015_KAS.md",
         "wiki/concepts/educational-leadership-administration/Summer Vacation Length.md",
         "wiki/concepts/instruction-pedagogy/Homework.md"
       ],

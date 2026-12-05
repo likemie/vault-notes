@@ -349,6 +349,7 @@ updated: 2026-11-25
 > - **2000年代 — 批判认识论反抗与解构19世纪社会科学前提** [[Immanuel Wallerstein|沃勒斯坦]]（Wallerstein, 2000; [[Argument_Arnove_2009_WorldSystems|Arnove, 2009]]）提出[[World-Systems Theory|世界体系分析]]是对欺骗性认识论的智识反抗，主张超越 19 世纪[[Disciplinary Institutionalization|学科建制]]的分裂与[[Value Neutrality|价值中立]]假象，将追求真理与追求正义社会统一于批判认识论方案。
 > - **2000年代末 — [[Protean Episteme|普罗透斯式认识体系]]与[[Historical Amnesia|历史健忘症]]诊断** [[Andreas Kazamias|安德烈亚斯·卡扎米亚斯]]（[[Argument_Kazamias_2009_HistoricalReflections|Kazamias, 2009a]]）以两百年学科史为镜鉴，提出跨学科探究作为“[[Protean Episteme|普罗透斯式认识体系]]”的四重代际演进（启蒙准科学、历史哲学、经验实证与批判冲突），结合巴伯（Barber, 1973）批判唯方法论主义的技术拜物教，以期刊计量数据诊断出放逐历史导致的学科“历史健忘症”危机，确立历史学与社会科学综合纲领的现代认识论合法性。
 > - **2009年 — 跨国比较治理与评价认识论的效用转向** 索蒂里亚·格雷克（[[Argument_Grek_2009_JEdPolicy|Grek, 2009]]）阐明，经济合作与发展组织（OECD）的[[PISA]]测评确立了脱离国家具体课程、以应对未来生活挑战为核心的新型评价认识论，将有效知识判准界定为跨学科通用胜任力与[[Self-Efficacy|自我效能感]]等非认知自我规制倾向，为[[European Education Space|欧洲教育空间]]的量化治理提供了认识论基础（pp. 26–27, 35）。
+> - **2015年 — 四象限多维认识论在学校质量评估中的应用** 克劳斯·齐勒（[[Argument_Zierer_2015_KAS|Zierer, 2015]]）将肯·威尔伯借鉴波普尔与哈贝马斯构建的[[Wilber's Four-Quadrant Epistemological Model|四象限认识论模型]]引入实证教育讨论，区分客观真理、主观真诚、主体间文化适配与客体间功能适配四类有效性诉求，划定《可见的学习》与 PISA 等量化研究仅覆盖有效学校象限的认知边界（pp. 26–31）。
 > - **当代前沿 — [[Pragmatic Paradigm|实用主义]]整合与复杂适应** [[Mixed Methods Research|混合方法研究]]以实用主义认识论超越量质之争（Johnson et al., 2007）；[[Complexity Theory|复杂性理论]]进一步确立动态[[Emergence|涌现]]与生态反思的非线性认识论架构。
 > - **2024年 — 非西方关系认识论拓展与全球治理知识反思** [[Argument_Chou_Demiryol_2024_HE|Chou and Demiryol (2024)]] 依托“天下”本体与认识论框架（[[Tianxia Heuristic|Tianxia heuristic]]），提出突破主客二元对立与西方中心主义的非西方关系性认识论，论证全球知识体系中的等级制秩序与多中心网络化赋权能够在关系共生中并存，拓展了比较教育与全球[[Epistemic Governance|知识治理]]的认识论视域。
 > - **2025年 — 证据与背景共生的关系性认识论** [[Argument_Volmari_2025_CE|Volmari et al. (2025)]] 批判将民族国家背景视为外在静态物理容器的实证主义认识论假设，提出证据与大写背景（Context）在政策行动者、知识网络与跨国流动中动态共生的关系性认识论（Relational Epistemology；pp. 531, 542–544）。
@@ -412,6 +413,7 @@ updated: 2026-11-25
 > | [[Interpretive Paradigm]] | 概念 | 强调主观意义理解、社会建构与情境化诠释的质性认识论范式。 |
 > | [[The Nonidentical]] | 概念 | 阿多诺认识论批判中艺术形式所守护的抵抗概念同一化的真理维度。 |
 > | [[Critical Theory]] | 理论 | 致力于解构伪价值中立假象与权力控制、追求解放与正义的批判认识论框架。 |
+> | [[Wilber's Four-Quadrant Epistemological Model]] | 理论 | 区分客观、主观、主体间与客体间四类认识取向及有效性诉求，用于界定实证有效性的认知边界（[[Argument_Zierer_2015_KAS\|Zierer, 2015, pp. 26–31]]）。 |
 
 ---
 
@@ -433,4 +435,5 @@ updated: 2026-11-25
 > - [[Argument_Munch_2014_TCR|Münch (2014)]] — 剖析经合组织 PISA 通用基础素养（实用主义认识论）与德国本土人文教养（Bildung）及深度学科分化传统之间的认识论冲突，揭示外部标准化规制对本土知识生态的侵蚀（pp. 4–7）。
 > - [[Argument_Brugelmann_2014_LocalPractice|Brügelmann (2014)]] — 借用课程测不准原理剖析宏观实证概览与微观教学决策之间的认识论变焦张力，否定教学方法的客体中立性，确立一线教师作为探究主体、累积性个案研究作为检验宏观推论终极试金石的实践认识论转向（pp. 40–47）。
 > - [[Argument_VonOlberg_2014_GeneralDidactics|von Olberg (2014)]] — 批判循证教学的社会技术主义科学观，主张在教师职业成长中将日常、职业与科学三类知识整合为专业知识（pp. 63–64）。
+> - [[Argument_Zierer_2015_KAS|Zierer (2015)]] — 运用威尔伯四象限认识论模型划定《可见的学习》的实证有效性边界，将好学校拓展为有效、愉悦、文化适配与功能适配四维追问（pp. 26–31）。
 
