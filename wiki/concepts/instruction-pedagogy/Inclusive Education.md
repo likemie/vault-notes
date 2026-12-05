@@ -54,7 +54,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-22
-updated: 2026-12-04
+updated: 2026-12-05
 ---
 
 ---
@@ -141,7 +141,8 @@ updated: 2026-12-04
 > [!warning|limits] 适用局限
 > - **警惕无资源支持的伪融合（Dumping）** 推进融合教育需要配套专项财政与特教资源投入；若缺乏资源教室、特教助理与教师培训，普通教师将面临过重负荷，损害整体教学效能。
 > - **测量维度的学科局限性** 现有元分析指标大多聚焦于标准化读写与数学测验分数，对特需学生的社会情感发展、自尊建立及独立生活技能的测量相对欠缺。
-> - **实证证据的短半衰期** 汉斯·阿南德·潘特（[[Hans Anand Pant|Hans Anand Pant]]）援引 Berliner (2002) 指出，受制度扩张与教学理念快速演进影响，当前关于全纳与非全纳安置对特需儿童能力发展影响的实证证据可能在短短五年内因实践框架变化而基本失效。[[Argument_Pant_2014_VisibleEvidence|(Pant, 2014, p. 136)]]
+> - **实证证据的短半衰期** 汉斯·阿南德·潘特（[[Hans Anand Pant|Hans Anand Pant]]）援引 [[Argument_Berliner_2002_ER|Berliner (2002)]] 指出，受制度扩张与教学理念快速演进影响，当前关于全纳与非全纳安置对特需儿童能力发展影响的实证证据可能在短短五年内因实践框架变化而基本失效。[[Argument_Pant_2014_VisibleEvidence|(Pant, 2014, p. 136)]]
+> - **哈蒂二阶综合的年代与障碍类型局限** 克劳斯·齐勒（[[Klaus Zierer]]）核查《[[Visible Learning|可见的学习]]》参考文献指出，哈蒂关于融合教育的效应量（$d = 0.28$）仅依托 1980 至 1986 年间发表的 5 项早期元分析，且只涵盖少数障碍类型，难以直接套用于当代德国融合教育政策辩论。[[Argument_Zierer_2015_KAS|(Zierer, 2015, p. 16)]]
 
 ---
 
@@ -204,4 +205,5 @@ updated: 2026-12-04
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Koller_2014_WhatWorks|Köller (2014)]] — 结合德语区实证教育研究与哈蒂数据，阐明针对特殊教育需要学生的融合教育优于隔离安置（$d=0.28$），强调普通课堂认知激活的促学价值（p. 30）。
-> - [[Argument_Pant_2014_VisibleEvidence|Pant (2014)]] — 援引 Berliner (2002) 指出，随着全纳教育规模扩大与教学理念革新，当前关于全纳与非全纳安置效果的实证证据可能在五年后基本失效（p. 136）。
+> - [[Argument_Pant_2014_VisibleEvidence|Pant (2014)]] — 援引 [[Argument_Berliner_2002_ER|Berliner (2002)]] 指出，随着全纳教育规模扩大与教学理念革新，当前关于全纳与非全纳安置效果的实证证据可能在五年后基本失效（p. 136）。
+> - [[Argument_Zierer_2015_KAS|Zierer (2015)]] — 以融合教育（$d = 0.28$）为例说明三步防误读查法，揭示该值仅据 1980–1986 年 5 项窄口径早期元分析，不宜直接指导当代德国讨论（p. 16）。

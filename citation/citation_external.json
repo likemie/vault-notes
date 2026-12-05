@@ -10730,8 +10730,6 @@
     "Grindley (1988)": "Grindley, 1988",
     "Grindley, 1988": "Grindley, 1988",
     "Grindley, 1988b": "Grindley, 1988",
-    "Grisay et al. (2007)": "Grisay et al., 2007",
-    "Grisay et al., 2007": "Grisay et al., 2007",
     "Grissmer (1999)": "Grissmer, 1999",
     "Grissmer, 1999": "Grissmer, 1999",
     "Groeninx van Zoelen (2023)": "Groeninx van Zoelen, 2023",
@@ -24986,9 +24984,7 @@
     "Sjöwall (2017)": "Sjöwall, 2017",
     "Sjöwall, 2017": "Sjöwall, 2017",
     "Sjøberg (2007)": "Sjøberg, 2007",
-    "Sjøberg (2015)": "Sjøberg, 2015",
     "Sjøberg, 2007": "Sjøberg, 2007",
-    "Sjøberg, 2015": "Sjøberg, 2015",
     "Skedsmo & Møller (2016)": "Skedsmo & Møller, 2016",
     "Skedsmo & Møller, 2016": "Skedsmo & Møller, 2016",
     "Skeggs (2013)": "Skeggs, 2013",
@@ -29304,7 +29300,6 @@
     "Wu & Yu (2024)": "Wu & Yu, 2024",
     "Wu & Yu, 2024": "Wu & Yu, 2024",
     "Wu (2008)": "Wu, 2008",
-    "Wu (2009)": "Wu, 2009",
     "Wu (2018)": "Wu, 2018",
     "Wu (2019)": "Wu, 2019",
     "Wu (2024a)": "Wu, 2024a",
@@ -29321,7 +29316,6 @@
     "Wu et al., 2021b": "Wu et al., 2021a",
     "Wu et al., 2021c": "Wu et al., 2021c",
     "Wu, 2008": "Wu, 2008",
-    "Wu, 2009": "Wu, 2009",
     "Wu, 2018": "Wu, 2018",
     "Wu, 2019": "Wu, 2019",
     "Wu, 2019a": "Wu, 2019",
@@ -30938,9 +30932,7 @@
     "赫勒与艾森伯格, 1998": "赫勒与艾森伯格, 1998",
     "赵乃传 (1925)": "赵乃传, 1925",
     "赵乃传, 1925": "赵乃传, 1925",
-    "赵勇 (2012)": "赵勇, 2012",
     "赵勇 (2020)": "赵勇, 2020",
-    "赵勇, 2012": "赵勇, 2012",
     "赵勇, 2020": "赵勇, 2020",
     "赵春艳和刘志彪 (2025)": "赵春艳和刘志彪, 2025",
     "赵春艳和刘志彪, 2025": "赵春艳和刘志彪, 2025",
@@ -63752,8 +63744,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/concepts/comparative-education/Critique of PISA.md",
-        "wiki/concepts/educational-policy-reform/PISA Score Negative Correlation.md"
+        "wiki/concepts/comparative-education/Critique of PISA.md"
       ],
       "title": ""
     },
@@ -101944,7 +101935,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/reports-policy-documents/Argument_Zierer_2015_KAS.md"
+        "wiki/arguments/reports-policy-documents/Argument_Zierer_2015_KAS.md",
+        "wiki/concepts/instruction-pedagogy/Teacher Expertise.md"
       ],
       "title": "Good Work!"
     },
@@ -109883,21 +109875,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/facts/uk/Alvey Programme.md"
-      ],
-      "title": ""
-    },
-    "Grisay et al., 2007": {
-      "aliases": [
-        "Grisay et al., 2007",
-        "Grisay et al. (2007)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Grisay et al., 2007"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/educational-policy-reform/PISA Monolithic View of Education.md"
       ],
       "title": ""
     },
@@ -139177,8 +139154,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/comparative-education/Critique of PISA.md",
-        "wiki/concepts/competency-and-assessment/PISA Scientific Literacy.md",
-        "wiki/concepts/educational-policy-reform/PISA Score Negative Correlation.md"
+        "wiki/concepts/competency-and-assessment/PISA Scientific Literacy.md"
       ],
       "title": ""
     },
@@ -140911,7 +140887,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/comparative-education/Critique of PISA.md",
-        "wiki/concepts/educational-policy-reform/PISA Made-up Claim.md",
         "wiki/concepts/political-economy-geopolitics/Social Regime.md"
       ],
       "title": ""
@@ -178730,7 +178705,7 @@
         "wiki/arguments/journal-articles/Global Social Policy/Argument_Niemann_Martens_2018_GSP.md",
         "wiki/arguments/journal-articles/Industry and Higher Education/Argument_Natario_2025_IndHE.md",
         "wiki/arguments/reports-policy-documents/Argument_Bouckaert_2023_OECD.md",
-        "wiki/concepts/educational-policy-reform/PISA Glorifying Authoritarian Education.md",
+        "wiki/concepts/comparative-education/Critique of PISA.md",
         "wiki/concepts/university-industry-collaboration/Social Innovation Ecosystem.md"
       ],
       "title": "Regions and Innovation: Collaborating across Borders"
@@ -178777,8 +178752,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/concepts/comparative-education/Critique of PISA.md",
-        "wiki/concepts/educational-policy-reform/PISA Score Negative Correlation.md"
+        "wiki/concepts/comparative-education/Critique of PISA.md"
       ],
       "title": ""
     },
@@ -196279,7 +196253,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Educational Change/Argument_Zhao_2020_JEC.md",
-        "wiki/concepts/educational-policy-reform/PISA Made-up Claim.md",
         "wiki/concepts/research-methodology/Construct.md"
       ],
       "title": ""
@@ -212032,8 +212005,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/concepts/comparative-education/Critique of PISA.md",
-        "wiki/concepts/educational-policy-reform/PISA Score Negative Correlation.md"
+        "wiki/concepts/comparative-education/Critique of PISA.md"
       ],
       "title": ""
     },
@@ -214309,22 +214281,6 @@
         "wiki/concepts/comparative-education/Critique of PISA.md"
       ],
       "title": "PISA and Real Life Challenges: Mission Impossible?"
-    },
-    "Sjøberg, 2015": {
-      "aliases": [
-        "Sjøberg, 2015",
-        "Sjøberg (2015)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Sjøberg, 2015"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/educational-policy-reform/PISA Distorted View of Education.md",
-        "wiki/concepts/educational-policy-reform/PISA Monolithic View of Education.md"
-      ],
-      "title": ""
     },
     "Skedsmo & Møller, 2016": {
       "aliases": [
@@ -245653,21 +245609,6 @@
       "seen_in": [],
       "title": "Effect of Retention in First Grade on Children's Achievement Trajectories Over 4 Years  A Piecewise Growth Analysis Using Propensity Score Matching"
     },
-    "Wu, 2009": {
-      "aliases": [
-        "Wu, 2009",
-        "Wu (2009)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Wu, 2009"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/educational-policy-reform/PISA Made-up Claim.md"
-      ],
-      "title": ""
-    },
     "Wu, 2018": {
       "aliases": [
         "Wu, 2018",
@@ -257296,21 +257237,6 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Zhou_2024_CE.md",
         "wiki/concepts/educational-policy-reform/Scientific Attitude.md"
-      ],
-      "title": ""
-    },
-    "赵勇, 2012": {
-      "aliases": [
-        "赵勇, 2012",
-        "赵勇 (2012)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "赵勇, 2012"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/educational-policy-reform/PISA Score Negative Correlation.md"
       ],
       "title": ""
     },

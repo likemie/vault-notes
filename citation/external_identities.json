@@ -19466,8 +19466,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/concepts/comparative-education/Critique of PISA.md",
-        "wiki/concepts/educational-policy-reform/PISA Score Negative Correlation.md"
+        "wiki/concepts/comparative-education/Critique of PISA.md"
       ],
       "title": ""
     },
@@ -42259,7 +42258,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/reports-policy-documents/Argument_Zierer_2015_KAS.md"
+        "wiki/arguments/reports-policy-documents/Argument_Zierer_2015_KAS.md",
+        "wiki/concepts/instruction-pedagogy/Teacher Expertise.md"
       ],
       "title": "Good Work!"
     },
@@ -47002,14 +47002,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/facts/uk/Alvey Programme.md"
-      ],
-      "title": ""
-    },
-    "Grisay et al., 2007": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/educational-policy-reform/PISA Monolithic View of Education.md"
       ],
       "title": ""
     },
@@ -64515,8 +64507,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/comparative-education/Critique of PISA.md",
-        "wiki/concepts/competency-and-assessment/PISA Scientific Literacy.md",
-        "wiki/concepts/educational-policy-reform/PISA Score Negative Correlation.md"
+        "wiki/concepts/competency-and-assessment/PISA Scientific Literacy.md"
       ],
       "title": ""
     },
@@ -65545,7 +65536,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/comparative-education/Critique of PISA.md",
-        "wiki/concepts/educational-policy-reform/PISA Made-up Claim.md",
         "wiki/concepts/political-economy-geopolitics/Social Regime.md"
       ],
       "title": ""
@@ -88307,7 +88297,7 @@
         "wiki/arguments/journal-articles/Global Social Policy/Argument_Niemann_Martens_2018_GSP.md",
         "wiki/arguments/journal-articles/Industry and Higher Education/Argument_Natario_2025_IndHE.md",
         "wiki/arguments/reports-policy-documents/Argument_Bouckaert_2023_OECD.md",
-        "wiki/concepts/educational-policy-reform/PISA Glorifying Authoritarian Education.md",
+        "wiki/concepts/comparative-education/Critique of PISA.md",
         "wiki/concepts/university-industry-collaboration/Social Innovation Ecosystem.md"
       ],
       "title": "Regions and Innovation: Collaborating across Borders"
@@ -88341,8 +88331,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/concepts/comparative-education/Critique of PISA.md",
-        "wiki/concepts/educational-policy-reform/PISA Score Negative Correlation.md"
+        "wiki/concepts/comparative-education/Critique of PISA.md"
       ],
       "title": ""
     },
@@ -98741,7 +98730,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Educational Change/Argument_Zhao_2020_JEC.md",
-        "wiki/concepts/educational-policy-reform/PISA Made-up Claim.md",
         "wiki/concepts/research-methodology/Construct.md"
       ],
       "title": ""
@@ -108117,8 +108105,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/concepts/comparative-education/Critique of PISA.md",
-        "wiki/concepts/educational-policy-reform/PISA Score Negative Correlation.md"
+        "wiki/concepts/comparative-education/Critique of PISA.md"
       ],
       "title": ""
     },
@@ -109484,15 +109471,6 @@
         "wiki/concepts/comparative-education/Critique of PISA.md"
       ],
       "title": "PISA and Real Life Challenges: Mission Impossible?"
-    },
-    "Sjøberg, 2015": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/educational-policy-reform/PISA Distorted View of Education.md",
-        "wiki/concepts/educational-policy-reform/PISA Monolithic View of Education.md"
-      ],
-      "title": ""
     },
     "Skedsmo & Møller, 2016": {
       "doi": "",
@@ -128385,14 +128363,6 @@
       "seen_in": [],
       "title": "Effect of Retention in First Grade on Children's Achievement Trajectories Over 4 Years  A Piecewise Growth Analysis Using Propensity Score Matching"
     },
-    "Wu, 2009": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/educational-policy-reform/PISA Made-up Claim.md"
-      ],
-      "title": ""
-    },
     "Wu, 2018": {
       "datasets": [
         "eef:individualised-instruction"
@@ -135183,14 +135153,6 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Zhou_2024_CE.md",
         "wiki/concepts/educational-policy-reform/Scientific Attitude.md"
-      ],
-      "title": ""
-    },
-    "赵勇, 2012": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/educational-policy-reform/PISA Score Negative Correlation.md"
       ],
       "title": ""
     },

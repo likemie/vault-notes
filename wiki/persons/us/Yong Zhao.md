@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 16
+person_related_count: 12
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -25,11 +25,7 @@ tags:
 related_concepts:
   - "[[Side Effects]]"
   - "[[Direct Instruction]]"
-  - "[[PISA Made-up Claim]]"
-  - "[[PISA Monolithic View of Education]]"
-  - "[[PISA Distorted View of Education]]"
-  - "[[PISA Score Negative Correlation]]"
-  - "[[PISA Glorifying Authoritarian Education]]"
+  - "[[Critique of PISA]]"
   - "[[Attitude Towards Content Domains]]"
   - "[[Evidence-Based Education]]"
 related_theories: []
@@ -47,7 +43,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-05-04
-updated: 2026-10-30
+updated: 2026-12-05
 ---
 
 ---
@@ -82,15 +78,15 @@ updated: 2026-10-30
 ---
 
 > [!tip] PISA 系统性批评
-> 对 [[PISA]] 的批评涵盖三个根本缺陷([[Argument_Zhao_2020_JEC\|Zhao, 2020]])：
+> [[Critique of PISA|对 PISA 的系统性批评]]涵盖三个根本缺陷（[[Argument_Zhao_2020_JEC\|Zhao, 2020]]）：
 >
-> **[[PISA Made-up Claim|捏造的主张]]（[[PISA Made-up Claim]]）**。PISA 声称测量未来生活所需的基本技能，但没有任何实证依据，且与 [[TIMSS]] 等其他国际评估高度相关。
+> **捏造的主张（Made-up Claim）**。PISA 声称测量未来生活所需的基本技能，但没有任何实证依据，且与 [[TIMSS]] 等其他国际评估高度相关。
 >
-> **[[PISA Monolithic View of Education|单一教育观]]（[[PISA Monolithic View of Education]]）**。PISA 将 [[OECD]] 成员国的西方假设强加于全球近 200 个国家。
+> **单一教育观（Monolithic View of Education）**。PISA 将 [[OECD]] 成员国的西方假设强加于全球近 200 个国家。
 >
-> **[[PISA Distorted View of Education|扭曲的教育观]]（[[PISA Distorted View of Education]]）**。PISA 将经济增长作为教育唯一目的，忽视公民身份、好奇心、同理心等更广泛的教育目的。
+> **扭曲的教育观（Distorted View of Education）**。PISA 将经济增长作为教育唯一目的，忽视公民身份、好奇心、同理心等更广泛的教育目的。
 >
-> 此外，PISA 高分与学生兴趣、幸福感、创业信心之间存在负相关（[[PISA Score Negative Correlation]]），[[PISA Glorifying Authoritarian Education\|PISA 美化威权教育]]系统中的自我谴责特质（[[PISA Glorifying Authoritarian Education]]），以及 PISA 实施中存在抽样问题、评估偏差和 Rasch 模型适用性问题。
+> 此外，PISA 高分与学生兴趣、幸福感、创业信心之间存在负相关，PISA 美化威权教育系统中的自我谴责特质，以及 PISA 实施中存在抽样问题、评估偏差和 Rasch 模型适用性问题。
 
 ---
 
@@ -106,7 +102,7 @@ updated: 2026-10-30
 
 - 核心内容：从教育观、实施和解释三个维度揭示 [[PISA]] 的根本缺陷。
 - 思想发展：从副作用框架扩展到对国际评估系统的全面批评，指出 PISA 批评未能阻止其影响力扩大的困境。
-- 相关概念／理论：[[PISA Made-up Claim]]、[[PISA Monolithic View of Education]]、[[PISA Distorted View of Education]]、[[PISA Score Negative Correlation]]、[[PISA Glorifying Authoritarian Education]]。
+- 相关概念／理论：[[Critique of PISA]]。
 
 ---
 
@@ -120,6 +116,6 @@ updated: 2026-10-30
 > [!quote] 格言／关键表述
 > "The lack of impact is no reason to give up exposing PISA as a flawed business that has great power to misguide education."([[Argument_Zhao_2020_JEC\|Zhao, 2020]])
 >
-> 批评的无效并不是放弃揭露 PISA 作为一个具有误导教育的巨大力量的有缺陷企业的理由。
+> 批评的无效绝不构成放弃揭露 PISA 作为一个具有误导教育的巨大力量的有缺陷企业的理由。
 
 ---

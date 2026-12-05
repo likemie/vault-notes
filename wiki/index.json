@@ -4791,7 +4791,9 @@
     "type": "concept",
     "path": "wiki/concepts/educational-leadership-administration/School Finances.md",
     "aliases": [
-      "学校经费"
+      "学校经费",
+      "学校财政投入",
+      "教育经费投入"
     ]
   },
   {
@@ -8554,57 +8556,6 @@
       "说服性沟通策略",
       "说服性修辞",
       "Persuasive Communication"
-    ]
-  },
-  {
-    "title": "PISA Distorted View of Education",
-    "type": "concept",
-    "path": "wiki/concepts/educational-policy-reform/PISA Distorted View of Education.md",
-    "aliases": [
-      "PISA 扭曲的教育观",
-      "扭曲的教育观",
-      "PISA 经济化教育"
-    ]
-  },
-  {
-    "title": "PISA Glorifying Authoritarian Education",
-    "type": "concept",
-    "path": "wiki/concepts/educational-policy-reform/PISA Glorifying Authoritarian Education.md",
-    "aliases": [
-      "PISA 美化威权教育",
-      "美化威权教育",
-      "PISA 威权教育美化"
-    ]
-  },
-  {
-    "title": "PISA Made-up Claim",
-    "type": "concept",
-    "path": "wiki/concepts/educational-policy-reform/PISA Made-up Claim.md",
-    "aliases": [
-      "PISA 捏造的主张",
-      "捏造的主张",
-      "PISA 虚假主张"
-    ]
-  },
-  {
-    "title": "PISA Monolithic View of Education",
-    "type": "concept",
-    "path": "wiki/concepts/educational-policy-reform/PISA Monolithic View of Education.md",
-    "aliases": [
-      "PISA 单一教育观",
-      "单一教育观",
-      "PISA 西方中心主义"
-    ]
-  },
-  {
-    "title": "PISA Score Negative Correlation",
-    "type": "concept",
-    "path": "wiki/concepts/educational-policy-reform/PISA Score Negative Correlation.md",
-    "aliases": [
-      "PISA 分数负相关",
-      "分数负相关",
-      "PISA 高分低趣",
-      "PISA 幸福感悖论"
     ]
   },
   {

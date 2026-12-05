@@ -10,9 +10,9 @@ subtype: program
 region: global
 fact_region: "global"
 fact_kind: "program"
-fact_related_count: 211
-fact_related_level: 21
-fact_related_stars: "💎💎💎💎💎💎💎"
+fact_related_count: 206
+fact_related_level: 20
+fact_related_stars: "💎💎💎💎💎💎⭐⭐"
 fact_related_color: "#fecdd3"
 period: "2000–至今"
 initiator_organization: "[[OECD]]"
@@ -113,11 +113,6 @@ related_concepts:
   - "[[PISA Shock]]"
   - "[[PISA Effect]]"
   - "[[Data Infrastructure]]"
-  - "[[PISA Made-up Claim]]"
-  - "[[PISA Monolithic View of Education]]"
-  - "[[PISA Distorted View of Education]]"
-  - "[[PISA Score Negative Correlation]]"
-  - "[[PISA Glorifying Authoritarian Education]]"
   - "[[Global Testing Culture]]"
   - "[[Direct Instruction]]"
   - "[[Hybrid Pedagogy]]"
@@ -443,7 +438,7 @@ updated: 2026-12-05
 > | **核心素养与创新测评** | [[PISA Literacy]] | 概念 | 政策话语维度的“新学力”构念转译与阅读素养国家政策本土化。 |
 > | **政策冲击与治理效应** | [[PISA Shock]] | 概念 | 国别政策冲击二级枢纽；承接急性危机动员机制，下辖全部 10 个国别子条目（[[Finnish PISA Miracle]]、[[PISA Shock in Germany]]、[[PISA Shock in Japan]]、[[PISA Shock in the United States]]、[[PISA Shock in Norway]]、[[PISA Shock in Sweden]]、[[PISA Response in England]]、[[PISA Response in Spain]]、[[PISA Response in France]]、[[PISA Response in Hungary]]）。 |
 > | **政策冲击与治理效应** | [[PISA Effect]] | 概念 | 承接长周期数目化治理常态化、产出导向监测与国家[[Data Infrastructure\|数据基础设施]]装配效应。 |
-> | **外部学理批判总揽** | [[Critique of PISA]] | 概念 | 学理批判二级枢纽；承接认识论侵蚀、等值空间、数字治理与测量偏差批判，下辖 5 个批判子概念（[[PISA Made-up Claim]]、[[PISA Monolithic View of Education]]、[[PISA Distorted View of Education]]、[[PISA Score Negative Correlation]]、[[PISA Glorifying Authoritarian Education]]）与 [[2014 Open Letter on PISA]]。 |
+> | **外部学理批判总揽** | [[Critique of PISA]] | 概念 | 学理批判二级枢纽；承接构念拟制、单一与扭曲教育观、高分负相关、美化威权教育、认识论侵蚀、等值空间与数字治理批判，并关联标志性联署事件 [[2014 Open Letter on PISA]]。 |
 > | **政策冲击与治理效应** | [[Three-Level Mechanism Model of PISA's Impact on Education Policy]] | 理论 | 承接 PISA 在超国家、民族国家与国内行动者网络三层交互重构教育政策的机制模型。 |
 > | **政策冲击与治理效应** | [[World Society Theory]] | 理论 | 解释主权国家在理性主义世界文化与[[Global Testing Culture\|全球考试文化]]扩散下接纳标准测评的宏观理论。 |
 > | **治理中枢与核心人物** | [[OECD]] | 事实 / 机构 | PISA 的发起与常设运营主体，通过跨国评估实施全球教育软治理。 |
