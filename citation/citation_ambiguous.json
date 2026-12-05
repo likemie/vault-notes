@@ -207,6 +207,24 @@
           "year": "2024"
         }
       ]
+    },
+    "Zierer, 2015": {
+      "aliases": [
+        "Zierer, 2015",
+        "Zierer (2015)"
+      ],
+      "argument": "Argument_Zierer_2015_KAS",
+      "external": [
+        {
+          "apa": "Zierer & Sanders (2015)",
+          "authors": "Zierer & Sanders",
+          "id": "S0983",
+          "source": "metax",
+          "status": "collision",
+          "title": "Wie workcamp send dilemma-discussion (A Meta-Analysis on the Effectivity of Dilemma Discussions)",
+          "year": "2015"
+        }
+      ]
     }
   },
   "items": {

@@ -13859,6 +13859,17 @@
     ]
   },
   {
+    "title": "Teacher Mindframes",
+    "type": "concept",
+    "path": "wiki/concepts/instruction-pedagogy/Teacher Mindframes.md",
+    "aliases": [
+      "教师心智框架",
+      "教师态度框架",
+      "Mindframes",
+      "Haltungen der Lehrpersonen"
+    ]
+  },
+  {
     "title": "Teacher Questioning",
     "type": "concept",
     "path": "wiki/concepts/instruction-pedagogy/Teacher Questioning.md",
@@ -25347,6 +25358,17 @@
       "virtue reliabilism",
       "德性责任论",
       "德性可靠论"
+    ]
+  },
+  {
+    "title": "Wilber's Four-Quadrant Epistemological Model",
+    "type": "theory",
+    "path": "wiki/theories/educational-philosophy/Wilber's Four-Quadrant Epistemological Model.md",
+    "aliases": [
+      "威尔伯四象限认识论模型",
+      "四象限认识论模型",
+      "Ken Wilber's Four-Quadrant Model",
+      "Wilber's Four Quadrants"
     ]
   },
   {
@@ -45643,6 +45665,18 @@
     "subtype": "organization"
   },
   {
+    "title": "Konrad-Adenauer-Stiftung",
+    "type": "fact",
+    "path": "wiki/facts/germany/Konrad-Adenauer-Stiftung.md",
+    "aliases": [
+      "康拉德·阿登纳基金会",
+      "阿登纳基金会",
+      "Konrad-Adenauer-Stiftung e.V.",
+      "KAS"
+    ],
+    "subtype": "organization"
+  },
+  {
     "title": "Leibniz Institute for Educational Research and Educational Information",
     "type": "fact",
     "path": "wiki/facts/germany/Leibniz Institute for Educational Research and Educational Information.md",
@@ -58967,6 +59001,11 @@
     "title": "Argument_Bulfone_2024_IAI",
     "type": "argument",
     "path": "wiki/arguments/reports-policy-documents/Argument_Bulfone_2024_IAI.md"
+  },
+  {
+    "title": "Argument_Zierer_2015_KAS",
+    "type": "argument",
+    "path": "wiki/arguments/reports-policy-documents/Argument_Zierer_2015_KAS.md"
   },
   {
     "title": "Argument_ONeill_2016_Report",

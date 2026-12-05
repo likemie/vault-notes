@@ -13751,6 +13751,14 @@
       ],
       "title": ""
     },
+    "Boldebuck, 2013": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Zierer_2015_KAS.md"
+      ],
+      "title": ""
+    },
     "Bollen, 2014": {
       "doi": "",
       "isbn": "",
@@ -14451,6 +14459,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Zierer_2015_KAS.md",
         "wiki/facts/germany/Schulen im Team.md"
       ],
       "title": ""
@@ -27944,6 +27953,14 @@
       ],
       "title": ""
     },
+    "Damon, 2005": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Zierer_2015_KAS.md"
+      ],
+      "title": ""
+    },
     "Damsgaard, 2020": {
       "datasets": [
         "eef:physical-activity"
@@ -40761,6 +40778,14 @@
       ],
       "title": ""
     },
+    "Friedmann, 2013": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Zierer_2015_KAS.md"
+      ],
+      "title": ""
+    },
     "Friedrich Schneider, 1943": {
       "doi": "",
       "isbn": "",
@@ -42275,6 +42300,14 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch12.md"
+      ],
+      "title": ""
+    },
+    "Gardner, 2013": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Zierer_2015_KAS.md"
       ],
       "title": ""
     },
@@ -51025,6 +51058,14 @@
         "wiki/methods/quantitative/Meta-meta-analysis.md"
       ],
       "title": "Lernen sichtbar machen"
+    },
+    "Hattie, 2014": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/instruction-pedagogy/Teacher Mindframes.md"
+      ],
+      "title": ""
     },
     "Hattie, 2015": {
       "doi": "",
@@ -86466,6 +86507,14 @@
       "seen_in": [],
       "title": "Early reading intervention can be effective and cost-effective"
     },
+    "Nida-Rümelin, 2011": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Zierer_2015_KAS.md"
+      ],
+      "title": ""
+    },
     "Nie & Wan, 2021": {
       "datasets": [
         "metax:S2462"
@@ -95080,6 +95129,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Global Social Policy/Argument_Niemann_Martens_2018_GSP.md",
+        "wiki/arguments/reports-policy-documents/Argument_Zierer_2015_KAS.md",
         "wiki/facts/global/Starting Strong.md"
       ],
       "title": ""
@@ -110609,6 +110659,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Researcher/Argument_Berliner_2002_ER.md",
+        "wiki/concepts/research-methodology/Heterogeneity.md",
         "wiki/concepts/research-methodology/Interaction Effect.md"
       ],
       "title": "Individual differences in affective and conative functions"
@@ -111615,6 +111666,7 @@
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Brugelmann_2014_LocalPractice.md",
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Kremers_2014_CooperativeLearning.md",
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Rolff_2014_SchoolStructure.md",
+        "wiki/arguments/reports-policy-documents/Argument_Zierer_2015_KAS.md",
         "wiki/concepts/instruction-pedagogy/Teacher as Activator.md",
         "wiki/facts/germany/Gymnasium.md"
       ],
@@ -131228,6 +131280,14 @@
         "wiki/concepts/instruction-pedagogy/Homework.md"
       ],
       "title": "Hausaufgaben sind keineswegs sinnlos"
+    },
+    "Zierer, 2013b": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Zierer_2015_KAS.md"
+      ],
+      "title": ""
     },
     "Zierer, 2021": {
       "datasets": [

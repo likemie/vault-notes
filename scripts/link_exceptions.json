@@ -2239,6 +2239,10 @@
     {
       "sentence": "聚焦数学、科学、阅读素养与问题解决，辅以有限的社经与家庭背景问卷。",
       "target": "wiki/facts/us/FocusMath.md"
+    },
+    {
+      "sentence": "*The problem with the current debate is that all this arguing about whether (or not) the rankings are accurate overlooks a more significant point – they can never be meaningful.",
+      "target": "wiki/facts/uk/Times Higher Education World University Rankings.md"
     }
   ]
 }

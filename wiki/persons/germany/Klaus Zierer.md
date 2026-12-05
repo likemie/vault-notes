@@ -75,6 +75,7 @@ updated: 2026-12-05
 > - **2013 — *Lernen sichtbar machen*** 与[[Wolfgang Beywl|沃尔夫冈·贝伊尔]]联合译编[[John Hattie|约翰·哈蒂]]《[[Visible Learning|可见的学习]]》德译修订本（Baltmannsweiler: Schneider Hohengehren），历时约 100 天完成统计与[[Common Language Effect Size|通用语言效应量]]（Common Language [[Effect Size]], CLE）校勘、气压计视觉修订及 138 项因素命名统一，并配套上线互动网站 `lernen-sichtbarmachen.net`。[[Argument_Beywl_Zierer_2014_TranslationAndRevision|(Beywl & Zierer, 2014, pp. 147, 156–157, 162)]]
 > - **2013 — *Hausaufgaben sind keineswegs sinnlos*** 发表在《法兰克福汇报》（*Frankfurter Allgemeine Zeitung*）的公共评述，辨析家庭作业（$d = 0.29$）与暑期（$d = -0.09$）的学段[[Interaction Effect|调节效应]]与非认知育人价值，反驳德语舆论仅凭单因素排位主张取消作业或填满假期的简化推论。[[Argument_Beywl_Zierer_2014_TranslationAndRevision|(Beywl & Zierer, 2014, pp. 152–153, 162)]]
 > - **2014 — *„Visible Learning“ wird zu „Lernen sichtbar machen“*** 与贝伊尔合著的译介反思专章，收录于[[Ewald Terhart|埃瓦尔德·特哈特]]（Ewald Terhart）主编的《讨论中的哈蒂研究》，系统复盘百日修订准则、六组核心术语决策及德语本土术语史错位风险。[[Argument_Beywl_Zierer_2014_TranslationAndRevision|(Beywl & Zierer, 2014, pp. 147–162)]]
+> - **2015 — *Kernbotschaften aus John Hatties Visible Learning*** 应[[Konrad-Adenauer-Stiftung|康拉德·阿登纳基金会]]（Konrad-Adenauer-Stiftung, KAS）之邀出版的政策分析报告（第 2 修订版），提出三步防误读策略，将《可见的学习》提炼为协同合作、结构限度与[[Teacher Mindframes|教师心智框架]]三条核心要义，并援引[[Wilber's Four-Quadrant Epistemological Model|威尔伯四象限认识论模型]]界定“好学校”的四维判准。[[Argument_Zierer_2015_KAS|(Zierer, 2015, pp. 2, 5–7, 15–31)]]
 
 ---
 
@@ -93,6 +94,9 @@ updated: 2026-12-05
 > > 越是如此，就越有必要把各自所指尽可能清晰地界定出来，使关于教化与教育的对话建立在有助于相互理解、界定明晰的术语基础之上。[[Argument_Beywl_Zierer_2014_TranslationAndRevision|(Beywl & Zierer, 2014, p. 152)]]
 > >
 > > *Umso wichtiger ist es, das jeweils Gemeinte so eindeutig wie möglich zu definieren, damit der zu führende Dialog über [[Bildung]] und Erziehung eine die Verständigung förderliche geklärte terminologische Basis hat.*
+
+> [!person-thesis] 主张三｜好学校超越实证有效学校，须从客观、主观、主体间与客体间四维视角综合界定
+> 齐勒在 2015 年面向德国教育政策界的报告中进一步提出，防止“快餐式哈蒂解读”须依序审视因素概念的语际渊源、元分析数量与文献年代等核心指标，随后再结合原著评注解读效应量。在此基础上，他借[[Wilber's Four-Quadrant Epistemological Model|威尔伯四象限认识论模型]]指出，《可见的学习》主要聚焦可测认知产出的“有效学校”，完整回应“好学校”必须同步纳入师生情感体验的“愉悦学校”、经由公共商议确立课程内容的“文化适配学校”，以及衔接劳动力市场与社会系统的“功能适配学校”。[[Argument_Zierer_2015_KAS|(Zierer, 2015, pp. 15–16, 26–31)]]
 
 ---
 
@@ -120,8 +124,11 @@ updated: 2026-12-05
 > | 条目 | 类型 | 贡献 |
 > |:-----|:-----|:-----|
 > | [[German Translation of Visible Learning]] | 事实 | 与贝伊尔联合主持 2013 年德译修订本及配套网站建设的核心译编者。 |
+> | [[Konrad-Adenauer-Stiftung]] | 事实 | 受该基金会委托出版 2015 年《约翰·哈蒂〈可见的学习〉核心要义》政策分析报告。 |
 > | [[Effective Factor Bundle]] | 概念 | 在德译本导言与讨论章中提出，用以纠偏孤立查榜的快餐式读法。 |
 > | [[Visible Learning]] | 概念 | 推动该体系在德语区系统译介、统计校勘与本土教学论对接。 |
 > | [[Teacher as Activator]] | 概念 | 主张改译为评价色彩更低的“导演（Regisseur）”以规避情绪对立。 |
 > | [[Euphemism Treadmill]] | 概念 | 援引平克隐喻解释教育价值敏感词的翻译困境与定义优先原则。 |
+> | [[Teacher Mindframes]] | 概念 | 在 2015 年报告中以“教师态度”阐释哈蒂九项心智框架与导演型教师角色。 |
 > | [[Common Language Effect Size]] | 方法 | 与哈蒂协作校正原著全部 CLE 数值传递与换算误差。 |
+> | [[Wilber's Four-Quadrant Epistemological Model]] | 理论 | 借该模型将“好学校”拓展为有效、愉悦、文化适配与功能适配四个象限。 |

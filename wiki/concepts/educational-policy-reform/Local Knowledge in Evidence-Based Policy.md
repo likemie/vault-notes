@@ -61,7 +61,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: '2026-05-01'
-updated: 2026-11-20
+updated: 2026-12-05
 ---
 
 ---
@@ -153,6 +153,7 @@ updated: 2026-11-20
 > - **1984 — 政策修辞与实践断层揭示** 克罗斯利与武利亚米（Crossley & Vulliamy, 1984）指出个案研究的核心价值在于揭示官方政策修辞与基层实践之间的结构性脱节。
 > - **1990 年代 — [[Technical Rationality|技术理性]]的贬抑期** 早期循证政策倡导者推崇严格量化实验，将教师经验和地方知识视作缺乏科学依据的“轶事”或需要被纠正的偏见。[[Argument_Cowen_2015_CHESS|(Cowen et al., 2015, p. 14)]]
 > - **2000 年代中叶 — 实施科学的重新发现** 随着跨地区政策推广频频受挫，[[Systematic Review|系统综述]]表明缺乏本土数据和[[Tacit Knowledge|默会知识]]支撑的项目失败率居高不下，地方情境被重新纳入学界视野。[[Argument_Cowen_2015_CHESS|(Cowen et al., 2015, p. 12)]]
+> - **2002 — 教育作为最难开展的科学与地方知识的不可替代性** [[David Berliner|戴维·伯林纳]]（David C. Berliner）指出，与物理科学追求跨情境一般规律不同，教育科学受制于庞大的情境效应与校园互动网络，教育者迫切需要关于具体与地方的知识，这构成了质性探究在教育研究中愈发关键的认识论根源。[[Argument_Berliner_2002_ER|(Berliner, 2002)]]
 > - **2006 — 垂直案例研究与地方知识的认识论平权** 瓦夫鲁斯与巴特利特（[[Argument_Vavrus_2006_CICE|Vavrus & Bartlett, 2006]]）将基层行动者的地方知识置于与官方权威知识同等的认识论高度，通过多尺度调查揭示宏观政策在微观执行中的意外后果。
 > - **2010 年代至今 — 证据知情实践的互补共识** 政策学界转向[[Evidence-Informed Practice|证据知情实践]]，主张通用科研证据与专业情境判断深度整合，确立本地知识在政策转化链条中的合法地位。[[Argument_Wiliam_2019_ERE|(Wiliam, 2019, pp. 11–13)]]
 
@@ -190,3 +191,4 @@ updated: 2026-11-20
 > - [[Argument_Cowen_2015_CHESS|Cowen et al. (2015)]] — 结合实施研究综述，阐明从业者本地知识在学校改进政策落地与外部证据赋义中的必要支撑功能（pp. 12–14）。
 > - [[Argument_Ross_Morrison_2021_ECNUROE|Ross and Morrison (2021)]] — 以学区数字化转型改革为案例，展现不同利益主体如何依托本地关切对形成性评价证据展开差异化解读（pp. 120–123）。
 > - [[Argument_Vavrus_2006_CICE|Vavrus and Bartlett (2006)]] — 将基层本地知识置于与官方政策平等的认识论地位，揭示坦桑尼亚中等教育成本分担政策中修辞与实践的断层（pp. 96–97）。
+> - [[Argument_Berliner_2002_ER|Berliner (2002)]] — 以跟进研究与校园日常互动网络说明庞大情境效应，论证教育科学高度依赖地方知识与质性探究，难以照搬物理科学的普适外推模式。

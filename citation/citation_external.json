@@ -3141,6 +3141,8 @@
     "Bolat & Tas, 2022": "Bolat & Tas, 2022",
     "Bold et al. (2017)": "Bold et al., 2017",
     "Bold et al., 2017": "Bold et al., 2017",
+    "Boldebuck (2013)": "Boldebuck, 2013",
+    "Boldebuck, 2013": "Boldebuck, 2013",
     "Bollen (2014)": "Bollen, 2014",
     "Bollen, 2014": "Bollen, 2014",
     "Bolton & Heathcote (1999)": "Bolton & Heathcote, 1999",
@@ -6369,6 +6371,8 @@
     "Damiani, 2016": "Damiani, 2016",
     "Damon & Hart (1988)": "Damon & Hart, 1988",
     "Damon & Hart, 1988": "Damon & Hart, 1988",
+    "Damon (2005)": "Damon, 2005",
+    "Damon, 2005": "Damon, 2005",
     "Damsgaard (2020)": "Damsgaard, 2020",
     "Damsgaard, 2020": "Damsgaard, 2020",
     "Dan P. McAdams (1993)": "Dan P. McAdams, 1993",
@@ -9301,6 +9305,8 @@
     "Friedman, 1990": "Friedman, 1990",
     "Friedman, 2001": "Friedman, 2001",
     "Friedman, 2023": "Friedman, 2023",
+    "Friedmann (2013)": "Friedmann, 2013",
+    "Friedmann, 2013": "Friedmann, 2013",
     "Friedrich (1997)": "Friedrich, 1997",
     "Friedrich Schneider (1943)": "Friedrich Schneider, 1943",
     "Friedrich Schneider (1947)": "Friedrich Schneider, 1947",
@@ -9655,11 +9661,13 @@
     "Gardner (1993)": "Gardner, 1993",
     "Gardner (1998)": "Gardner, 1998",
     "Gardner (2003)": "Gardner, 2003",
+    "Gardner (2013)": "Gardner, 2013",
     "Gardner, 1978": "Gardner, 1978",
     "Gardner, 1983": "Gardner, 1983",
     "Gardner, 1993": "Gardner, 1993",
     "Gardner, 1998": "Gardner, 1998",
     "Gardner, 2003": "Gardner, 2003",
+    "Gardner, 2013": "Gardner, 2013",
     "Garfield & Sher (1963)": "Garfield & Sher, 1963",
     "Garfield & Sher, 1963": "Garfield & Sher, 1963",
     "Garfield (1955)": "Garfield, 1955",
@@ -11590,6 +11598,7 @@
     "Hattie (2011)": "Hattie, 2011",
     "Hattie (2012)": "Hattie, 2012",
     "Hattie (2013)": "Hattie, 2013",
+    "Hattie (2014)": "Hattie, 2014",
     "Hattie (2015)": "Hattie, 2015",
     "Hattie (2016)": "Hattie, 2016",
     "Hattie (2020)": "Hattie, 2020",
@@ -11617,6 +11626,7 @@
     "Hattie, 2011": "Hattie, 2011",
     "Hattie, 2012": "Hattie, 2012",
     "Hattie, 2013": "Hattie, 2013",
+    "Hattie, 2014": "Hattie, 2014",
     "Hattie, 2015": "Hattie, 2015",
     "Hattie, 2016": "Hattie, 2016",
     "Hattie, 2020": "Hattie, 2020",
@@ -19747,6 +19757,8 @@
     "Nicol, 2010": "Nicol, 2010",
     "Nicolson (1999)": "Nicolson, 1999",
     "Nicolson, 1999": "Nicolson, 1999",
+    "Nida-Rümelin (2011)": "Nida-Rümelin, 2011",
+    "Nida-Rümelin, 2011": "Nida-Rümelin, 2011",
     "Nie & Wan (2021)": "Nie & Wan, 2021",
     "Nie & Wan, 2021": "Nie & Wan, 2021",
     "Niebert & Gropengiesser (2013)": "Niebert & Gropengiesser, 2013",
@@ -29982,11 +29994,14 @@
     "Ziehe, 2003": "Ziehe, 2003",
     "Zierer & Sanders (2015)": "Zierer & Sanders, 2015",
     "Zierer & Sanders, 2015": "Zierer & Sanders, 2015",
-    "Zierer (2013)": "Zierer, 2013",
+    "Zierer (2013a)": "Zierer, 2013a",
+    "Zierer (2013b)": "Zierer, 2013b",
     "Zierer (2021)": "Zierer, 2021",
     "Zierer et al. (2013)": "Zierer et al., 2013",
     "Zierer et al., 2013": "Zierer et al., 2013",
-    "Zierer, 2013": "Zierer, 2013",
+    "Zierer, 2013": "Zierer, 2013b",
+    "Zierer, 2013a": "Zierer, 2013a",
+    "Zierer, 2013b": "Zierer, 2013a",
     "Zierer, 2021": "Zierer, 2021",
     "Zigler (2008)": "Zigler, 2008",
     "Zigler, 2008": "Zigler, 2008",
@@ -54144,6 +54159,21 @@
       ],
       "title": ""
     },
+    "Boldebuck, 2013": {
+      "aliases": [
+        "Boldebuck, 2013",
+        "Boldebuck (2013)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Boldebuck, 2013"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Zierer_2015_KAS.md"
+      ],
+      "title": ""
+    },
     "Bollen, 2014": {
       "aliases": [
         "Bollen, 2014",
@@ -55313,6 +55343,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Zierer_2015_KAS.md",
         "wiki/facts/germany/Schulen im Team.md"
       ],
       "title": ""
@@ -77861,6 +77892,21 @@
       ],
       "title": ""
     },
+    "Damon, 2005": {
+      "aliases": [
+        "Damon, 2005",
+        "Damon (2005)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Damon, 2005"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Zierer_2015_KAS.md"
+      ],
+      "title": ""
+    },
     "Damsgaard, 2020": {
       "aliases": [
         "Damsgaard, 2020",
@@ -99481,6 +99527,21 @@
       ],
       "title": ""
     },
+    "Friedmann, 2013": {
+      "aliases": [
+        "Friedmann, 2013",
+        "Friedmann (2013)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Friedmann, 2013"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Zierer_2015_KAS.md"
+      ],
+      "title": ""
+    },
     "Friedrich Schneider, 1943": {
       "aliases": [
         "Friedrich Schneider, 1943",
@@ -101954,6 +102015,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch12.md"
+      ],
+      "title": ""
+    },
+    "Gardner, 2013": {
+      "aliases": [
+        "Gardner, 2013",
+        "Gardner (2013)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Gardner, 2013"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Zierer_2015_KAS.md"
       ],
       "title": ""
     },
@@ -116525,6 +116601,21 @@
         "wiki/methods/quantitative/Meta-meta-analysis.md"
       ],
       "title": "Lernen sichtbar machen"
+    },
+    "Hattie, 2014": {
+      "aliases": [
+        "Hattie, 2014",
+        "Hattie (2014)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Hattie, 2014"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/instruction-pedagogy/Teacher Mindframes.md"
+      ],
+      "title": ""
     },
     "Hattie, 2015": {
       "aliases": [
@@ -175637,6 +175728,21 @@
       "seen_in": [],
       "title": "Early reading intervention can be effective and cost-effective"
     },
+    "Nida-Rümelin, 2011": {
+      "aliases": [
+        "Nida-Rümelin, 2011",
+        "Nida-Rümelin (2011)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Nida-Rümelin, 2011"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Zierer_2015_KAS.md"
+      ],
+      "title": ""
+    },
     "Nie & Wan, 2021": {
       "aliases": [
         "Nie & Wan, 2021",
@@ -190111,6 +190217,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Global Social Policy/Argument_Niemann_Martens_2018_GSP.md",
+        "wiki/arguments/reports-policy-documents/Argument_Zierer_2015_KAS.md",
         "wiki/facts/global/Starting Strong.md"
       ],
       "title": ""
@@ -216122,6 +216229,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Researcher/Argument_Berliner_2002_ER.md",
+        "wiki/concepts/research-methodology/Heterogeneity.md",
         "wiki/concepts/research-methodology/Interaction Effect.md"
       ],
       "title": "Individual differences in affective and conative functions"
@@ -217782,6 +217890,7 @@
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Brugelmann_2014_LocalPractice.md",
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Kremers_2014_CooperativeLearning.md",
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Rolff_2014_SchoolStructure.md",
+        "wiki/arguments/reports-policy-documents/Argument_Zierer_2015_KAS.md",
         "wiki/concepts/instruction-pedagogy/Teacher as Activator.md",
         "wiki/facts/germany/Gymnasium.md"
       ],
@@ -250269,10 +250378,25 @@
       ],
       "title": ""
     },
-    "Zierer, 2013": {
+    "Zierer, 2013a": {
       "aliases": [
-        "Zierer, 2013",
-        "Zierer (2013)"
+        "Zierer, 2013a",
+        "Zierer (2013a)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Zierer, 2013b"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Zierer_2015_KAS.md"
+      ],
+      "title": ""
+    },
+    "Zierer, 2013b": {
+      "aliases": [
+        "Zierer, 2013b",
+        "Zierer (2013b)"
       ],
       "doi": "",
       "identity_keys": [

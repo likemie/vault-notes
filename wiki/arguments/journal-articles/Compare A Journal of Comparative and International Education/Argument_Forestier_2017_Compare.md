@@ -81,7 +81,6 @@ related_facts:
   - "[[Brookings Institution]]"
   - "[[Education for All]]"
   - "[[Millennium Development Goals]]"
-  - "[[Times Higher Education World University Rankings]]"
 related_arguments: []
 sources:
   - "[[sources/Forestier_2017_Compare/Forestier_2017_Compare|Forestier_2017_Compare]]"
@@ -95,7 +94,7 @@ title: "Argument_Forestier_2017_Compare"
 argument_key: "Argument_Forestier_2017_Compare"
 argument_display_title: "A critique of PISA and what Jullien's plan might offer"
 argument_kind: "journal-article"
-argument_related_count: 57
+argument_related_count: 56
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -352,7 +351,7 @@ issuing_organization: ""
 > [!citation-card] 伯德特对国际排名意义缺失的警示
 > 眼下这场争论的症结在于，大家一味争辩排名准不准，反而忽略了更根本的一点：这类排名从来就没有实际意义。凭什么说一个教育体系比另一个好？这要看本国的实际需要，要看多方面的衡量标准，跟虚幻的国际竞赛毫无关系……假如我们被政治辞令牵着鼻子走，脱离本国的需求、愿景与现实，拿自己去跟毫不相干的他国情境简单攀比，最终只会招致真正的失败，甚至讽刺性地在所谓排名里一路下滑。（Burdett, 2013）
 >
-> *The problem with the current debate is that all this arguing about whether (or not) [[Times Higher Education World University Rankings|the rankings]] are accurate overlooks a more significant point – they can never be meaningful. How can you say if one education system is better than another? It depends on the needs of that country not some illusory competition and there are a lot of different measures …. If we get seduced by the political rhetoric and drawn into a mindset where we simplistically judge our system against contexts that bear no relation to the needs, aspirations or reality of our own education system then we will end up genuinely failing and, ironically, falling down the rankings (not that they exist!).* (Burdett, 2013)
+> *The problem with the current debate is that all this arguing about whether (or not) the rankings are accurate overlooks a more significant point – they can never be meaningful. How can you say if one education system is better than another? It depends on the needs of that country not some illusory competition and there are a lot of different measures …. If we get seduced by the political rhetoric and drawn into a mindset where we simplistically judge our system against contexts that bear no relation to the needs, aspirations or reality of our own education system then we will end up genuinely failing and, ironically, falling down the rankings (not that they exist!).* (Burdett, 2013)
 
 > [!citation-card] 温思罗普等论教育目的驱动测量的新兴共识
 > 国际社会正在形成一项共识：应当让教育目的来决定怎么测量，绝不能反过来让容易测量的东西绑架教育目标。（Winthrop et al., 2015, p. 303）
