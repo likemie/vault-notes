@@ -62,6 +62,8 @@ related_persons:
   - "[[Johann Heinrich Pestalozzi]]"
   - "[[Torsten Husén]]"
   - "[[Andreas Schleicher]]"
+  - "[[Pasi Sahlberg]]"
+  - "[[Bob Lingard]]"
   - "[[Robin Alexander]]"
 related_facts:
   - "[[OECD]]"
@@ -87,14 +89,14 @@ sources:
 part_of:
 status: draft
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Forestier_2017_Compare"
 argument_key: "Argument_Forestier_2017_Compare"
 argument_display_title: "A critique of PISA and what Jullien's plan might offer"
 argument_kind: "journal-article"
-argument_related_count: 56
+argument_related_count: 58
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -210,8 +212,8 @@ issuing_organization: ""
 > [!sub-claim] 3. PISA 虽提供政策参照，但常沦为各国本土政治工具
 
 > [!tension] PISA 全球治理效应的肯定立场与[[Analytical Stance|批判立场]]
-> - **基准改进与公共价值视角（支持与审慎肯定）** [[Andreas Schleicher|安德烈亚斯·施莱歇尔]]（Andreas Schleicher）主张“没有数据，你的看法就只是又一条个人意见”，认为缺乏国际测评便无法识别系统优劣与标杆体系（Schleicher, 2007, 2009）。教育经济学者以人力资本建模估算分数提升的巨额经济收益（Hanushek & Woessmann, 2010）；Sahlberg and Hargreaves (2015) 虽对排名方法存疑，仍肯定 PISA 打破了部分发达国家盲目自认全球最佳的幻觉。比较教育学者指出，PISA 在技术进步上作出重要概念贡献（Bray & Kobakhidze, 2014, p. 593），其趋势粗略信息有助于追踪课改与识别强弱项（Leung, 2014, p. 603）；若结合情境谨慎使用完整数据并引入学界参与，还可凸显不平等并促成教育目标共识（Alexander, 2012; Barrett & Crossley, 2015; Crossley, 2014）。
-> - **全球问责巨轮与政策议程垄断视角（批判与警惕）** Sellar and Lingard (2014, p. 931) 指出 OECD 借 PISA 的范围、规模与解释力扩张全球治理；Woodward (2009, p. 187) 称其已成全球教育统计首要供应者与政策议程塑造者（统筹 PISA、教育体系指标项目、《[[Education at a Glance|教育概览]]》与[[Lifelong Learning|终身学习]]政策）。因背靠 OECD 这一强势跨国倡导网络，PISA 与 IEA 共同塑造出新的跨国参照社会（Crossley, 2014; Perry & Tor, 2008; Sellar & Lingard, 2013; Steiner-Khamsi, 2010; Trohler, 2015），被视为全球问责巨轮的主要引擎（Meyer & Benavot, 2013, p. 10），广泛充当政策界、媒体与智库寻找有效良方的代理指标（Andere, 2008; Auld & Morris, 2014; Han, 2016），甚至通过学校版 PISA 将跨国对标延伸至单所学校（Rutkowski, 2015）。Morris (2015, p. 471) 揭示其权力源于应用[[Pragmatic Paradigm|实用主义]]及“非意识形态、循证、客观、全球且科学”的修辞包装，但批评者对其数据效度、人力资本预设与跨情境移植逻辑提出系统质疑（Kamens, 2015; Lauder, 2015; Moss & Goldstein, 2014）。
+> - **基准改进与公共价值视角（支持与审慎肯定）** [[Andreas Schleicher|安德烈亚斯·施莱歇尔]]（Andreas Schleicher）主张“没有数据，你的看法就只是又一条个人意见”，认为缺乏国际测评便无法识别系统优劣与标杆体系（Schleicher, 2007, 2009）。教育经济学者以人力资本建模估算分数提升的巨额经济收益（Hanushek & Woessmann, 2010）；[[Pasi Sahlberg|Sahlberg]] and [[Andy Hargreaves|Hargreaves]] (2015) 虽对排名方法存疑，仍肯定 PISA 打破了部分发达国家盲目自认全球最佳的幻觉。比较教育学者指出，PISA 在技术进步上作出重要概念贡献（Bray & Kobakhidze, 2014, p. 593），其趋势粗略信息有助于追踪课改与识别强弱项（Leung, 2014, p. 603）；若结合情境谨慎使用完整数据并引入学界参与，还可凸显不平等并促成教育目标共识（Alexander, 2012; Barrett & Crossley, 2015; Crossley, 2014）。
+> - **全球问责巨轮与政策议程垄断视角（批判与警惕）** [[Sam Sellar|Sellar]] and [[Bob Lingard|Lingard]] (2014, p. 931) 指出 OECD 借 PISA 的范围、规模与解释力扩张全球治理；Woodward (2009, p. 187) 称其已成全球教育统计首要供应者与政策议程塑造者（统筹 PISA、教育体系指标项目、《[[Education at a Glance|教育概览]]》与[[Lifelong Learning|终身学习]]政策）。因背靠 OECD 这一强势跨国倡导网络，PISA 与 IEA 共同塑造出新的跨国参照社会（Crossley, 2014; Perry & Tor, 2008; Sellar & Lingard, 2013; Steiner-Khamsi, 2010; Trohler, 2015），被视为全球问责巨轮的主要引擎（Meyer & Benavot, 2013, p. 10），广泛充当政策界、媒体与智库寻找有效良方的代理指标（Andere, 2008; Auld & Morris, 2014; Han, 2016），甚至通过学校版 PISA 将跨国对标延伸至单所学校（Rutkowski, 2015）。Morris (2015, p. 471) 揭示其权力源于应用[[Pragmatic Paradigm|实用主义]]及“非意识形态、循证、客观、全球且科学”的修辞包装，但批评者对其数据效度、人力资本预设与跨情境移植逻辑提出系统质疑（Kamens, 2015; Lauder, 2015; Moss & Goldstein, 2014）。
 
 > [!case] 国别与区域案例：香港、英格兰与欧洲六国的 PISA 政策接收
 > - **香港（课改成效追踪）** 在 OECD 委托的政策影响调查中，Breakspear (2012, p. 27) 发现多国视 PISA 为对标高绩效体系的有效工具，部分体系将 PISA 框架直接嵌入本国评估与课程框架，形成国际政策转移；香港则将 PISA 用于追踪自身教育改革的实施结果。
@@ -236,7 +238,7 @@ issuing_organization: ""
 > - **英格兰与跨周期趋势受限** OECD (2010) 自身提示须谨慎解读趋势，因数据局限将英格兰等数国排除出 2000–2009 年阅读[[Trend Study|趋势分析]]；由于测试工具演变，仅阅读素养可跨 2000–2009 全部四轮比较，数学须自 2003 年起、科学须自 2006 年起比较。
 > - **香港中文翻译偏移（七边形试题）** 香港 TIMSS 负责人梁贯成（Frederick Leung）指出，试题价值与含义随语境变化，例如英文“How many sides are there in a heptagon?”译成中文后意为“七边形有多少条边？”，词源结构直接提示了答案；此外，各国 15 岁学生经历的学校教育年限各不相同（Leung, 2014, p. 589）。
 > - **美国与俄罗斯对比香港、上海（城乡比较失真）** 政客与媒体常援引的榜单将美国、俄罗斯等大国与香港、上海等城市经济体并置排名；实际上美国仅马萨诸塞、康涅狄格和佛罗里达三州参与地区级比较且成绩悬殊。OECD (2010, p. 10) 自身发现美英等多国城市学生普遍优于农村学生，榜单前三甲皆为城市反映出显著的城乡结构优势。
-> - **澳大利亚（分州前五与完成率偏差）** Gorur and Wu (2015) 拆解澳大利亚 PISA 数据发现，若按州分析，部分州已跻身全球前五；全国均分受较低测验完成率拉低，反映出澳大利亚学生对大规模测试的应试动机弱于频繁考试成习的台湾与韩国学生。
+> - **澳大利亚（分州前五与完成率偏差）** [[Radhika Gorur|Gorur]] and Wu (2015) 拆解澳大利亚 PISA 数据发现，若按州分析，部分州已跻身全球前五；全国均分受较低测验完成率拉低，反映出澳大利亚学生对大规模测试的应试动机弱于频繁考试成习的台湾与韩国学生。
 
 > [!sub-claim] 2. 只考读数科三门课，无法代表真正的教育质量与经济实力
 
@@ -267,8 +269,8 @@ issuing_organization: ""
 > [!sub-claim] 2. 政客与跨国咨询报告把复杂教育简化成速效药方
 
 > [!critique-method] 排行榜政治化与二类咨询报告的方法论失范
-> - **测评内部人士的根本警示** 英国国家教育研究基金会（National Foundation for Educational Research, NFER）负责 PISA 与 TIMSS 事务的伯德特（N. Burdett）指出，争辩排名是否准确掩盖了更核心的症结：脱离本国需求、愿景与现实，在虚幻竞争中将自身体系与无关语境简单攀比，排名永远无法产生真正意义（Burdett, 2013）。
-> - **跨国咨询二手报告产业** 国际评估热潮催生出庞大的二手研究产业，麦肯锡（McKinsey）、培生（Pearson）、剑桥评估（Cambridge Assessment）、格拉顿研究所（Grattan Institute）及 OECD 自身产出大量高影响力报告，在英格兰等地深刻影响政策制定者，力图从高绩效体系提炼有效秘诀（Barber & Mourshed, 2007; Jensen et al., 2012; Mourshed et al., 2010; Oates, 2010; OECD, 2011; Pearson, 2012）。
+> - **测评内部人士的根本警示** [[National Foundation for Educational Research|英国国家教育研究基金会]]（National Foundation for Educational Research, NFER）负责 PISA 与 TIMSS 事务的伯德特（N. Burdett）指出，争辩排名是否准确掩盖了更核心的症结：脱离本国需求、愿景与现实，在虚幻竞争中将自身体系与无关语境简单攀比，排名永远无法产生真正意义（Burdett, 2013）。
+> - **跨国咨询二手报告产业** 国际评估热潮催生出庞大的二手研究产业，[[McKinsey & Company|麦肯锡]]（McKinsey）、培生（Pearson）、剑桥评估（Cambridge Assessment）、格拉顿研究所（Grattan Institute）及 OECD 自身产出大量高影响力报告，在英格兰等地深刻影响政策制定者，力图从高绩效体系提炼有效秘诀（Barber & Mourshed, 2007; Jensen et al., 2012; Mourshed et al., 2010; Oates, 2010; OECD, 2011; Pearson, 2012）。
 > - **新[[Paradigm|范式]]与二类案头综述的方法论缺陷** Auld and Morris (2014) 将此类报告界定为经验研究的新范式；Alexander (2012, p. 7) 援引[[National Academy of Sciences|美国国家科学院]][[National Research Council|国家研究委员会]]的分类，将其归为服务特定政策议题的二类研究（Type II studies），批评其多为构思欠佳、聚焦标准、课程、师训与[[School Leadership|学校领导]]的案头综述；Dale (2015) 警示所谓专家意见正以缺乏严谨学科解释的简化方案取代深入剖析，其忽视复杂情境并得出简单结论的做法遭到学界广泛批评（Morris, 2015; Trohler, 2015）。
 
 ---

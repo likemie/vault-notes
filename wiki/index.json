@@ -33449,6 +33449,22 @@
     ]
   },
   {
+    "title": "Radhika Gorur",
+    "type": "person",
+    "path": "wiki/persons/australia/Radhika Gorur.md",
+    "aliases": [
+      "拉迪卡·戈鲁尔"
+    ]
+  },
+  {
+    "title": "Sam Sellar",
+    "type": "person",
+    "path": "wiki/persons/australia/Sam Sellar.md",
+    "aliases": [
+      "萨姆·塞勒"
+    ]
+  },
+  {
     "title": "Scott Eacott",
     "type": "person",
     "path": "wiki/persons/australia/Scott Eacott.md",
@@ -36869,6 +36885,14 @@
       "安德鲁·肖恩菲尔德",
       "Sir Andrew Schonfield",
       "Andrew Akiba Schonfield"
+    ]
+  },
+  {
+    "title": "Andy Hargreaves",
+    "type": "person",
+    "path": "wiki/persons/uk/Andy Hargreaves.md",
+    "aliases": [
+      "安迪·哈格里夫斯"
     ]
   },
   {
@@ -51372,6 +51396,17 @@
     "subtype": "organization"
   },
   {
+    "title": "National Foundation for Educational Research",
+    "type": "fact",
+    "path": "wiki/facts/uk/National Foundation for Educational Research.md",
+    "aliases": [
+      "NFER",
+      "英国国家教育研究基金会",
+      "英国全国教育研究基金会"
+    ],
+    "subtype": "organization"
+  },
+  {
     "title": "National Institute for Health and Care Excellence",
     "type": "fact",
     "path": "wiki/facts/uk/National Institute for Health and Care Excellence.md",
@@ -54097,6 +54132,17 @@
       "康奈尔大学麦戈文孵化器",
       "McGovern Center",
       "McGovern Center for Venture Development in the Life Sciences"
+    ],
+    "subtype": "organization"
+  },
+  {
+    "title": "McKinsey & Company",
+    "type": "fact",
+    "path": "wiki/facts/us/McKinsey & Company.md",
+    "aliases": [
+      "麦肯锡",
+      "麦肯锡公司",
+      "McKinsey"
     ],
     "subtype": "organization"
   },

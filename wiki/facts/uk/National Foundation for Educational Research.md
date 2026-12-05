@@ -8,6 +8,12 @@ summary: "英国领先的独立教育研究与评估机构，既承担英国参�
 type: fact
 subtype: organization
 region: uk
+fact_region: "uk"
+fact_kind: "organization"
+fact_related_count: 12
+fact_related_level: 1
+fact_related_stars: "⭐"
+fact_related_color: "#dcfce7"
 org_type: independent-research-organization
 headquarters: 斯劳（英国）
 established: "1946"
@@ -17,13 +23,25 @@ tags:
   - theme/educational-assessment
   - theme/evidence-informed-practice
   - theme/randomised-controlled-trials
-related_concepts: []
+related_concepts:
+  - "[[Evidence-Informed Practice]]"
+  - "[[Knowledge Mobilisation]]"
 related_theories: []
-related_methods: []
+related_methods:
+  - "[[Multi-Arm Trial]]"
+  - "[[Randomised Controlled Trials]]"
 related_instruments: []
 related_persons: []
-related_facts: []
-related_arguments: []
+related_facts:
+  - "[[PISA]]"
+  - "[[TIMSS]]"
+  - "[[Education Endowment Foundation]]"
+  - "[[Literacy Octopus]]"
+related_arguments:
+  - "[[Argument_Forestier_2017_Compare]]"
+  - "[[Argument_Nelson_2017_EducRes]]"
+  - "[[Argument_Gough_2022_EvidenceOnEIPP]]"
+  - "[[Argument_Gorard_2020_ROE]]"
 confidence: high
 status: active
 created: 2026-12-06

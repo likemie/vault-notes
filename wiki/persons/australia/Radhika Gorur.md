@@ -1,0 +1,103 @@
+---
+title: Radhika Gorur
+aliases:
+  - 拉迪卡·戈鲁尔
+summary: "澳大利亚比较教育与教育政策社会学者，运用科学技术研究（STS）与测量社会学视角剖析 OECD 国际教育指标与 PISA 的生产机制，论证教育测量具有建构世界的施行性而非纯粹客观描述，并拆解澳大利亚 PISA 分州表现与测验完成率偏差。"
+type: person
+cssclasses:
+  - person-page
+nationality: australia
+person_region: "australia"
+person_related_count: 14
+person_related_level: 1
+person_related_stars: "⭐"
+person_related_color: "#dbeafe"
+born: "c. 1968"
+died: ""
+lifespan: "c. 1968–至今"
+tags:
+  - person
+  - region/australia
+  - theme/sociology-of-measurement
+  - theme/sts
+  - theme/pisa
+  - theme/comparative-education
+related_concepts:
+  - "[[Science and Technology Studies]]"
+  - "[[Performativity]]"
+  - "[[Causality]]"
+  - "[[Knowledge Co-production]]"
+related_theories:
+  - "[[Sociology of Measurement]]"
+related_methods: []
+related_instruments: []
+related_persons:
+  - "[[Norberto Bottani]]"
+  - "[[Stephen P. Heyneman]]"
+related_facts:
+  - "[[PISA]]"
+  - "[[OECD]]"
+  - "[[Education at a Glance]]"
+  - "[[International Indicators of Education Systems]]"
+  - "[[International Standard Classification of Education]]"
+related_arguments:
+  - "[[Argument_Gorur_2014_Discourse]]"
+  - "[[Argument_Forestier_2017_Compare]]"
+confidence: high
+status: active
+created: 2026-12-06
+updated: 2026-12-06
+---
+
+---
+
+> [!person-profile] 人物档案
+> - **身份位置** 澳大利亚比较教育与教育政策社会学者（迪肯大学），以[[Science and Technology Studies|科学技术研究]]（STS）和[[Sociology of Measurement|测量社会学]]框架研究跨国大规模教育评估与数据治理。
+> - **核心角色** 在国际教育指标与 [[PISA]] 批判网络中承担“测量施行性与指标生产史解构者”节点功能，将布鲁诺·拉图尔（Bruno Latour）的“行动中的科学”引入 [[OECD]] 教育指标研究。
+> - **代表贡献** 追溯《[[Education at a Glance|教育概览]]》（EAG）从难以推进到年度常规生产的制度化历程，论证教育测量的[[Performativity|施行性]]与“批判作为道德事业”；与吴敏（Margaret Wu）合著拆解澳大利亚 PISA 分州表现与完成率偏差。[[Argument_Gorur_2014_Discourse|(Gorur, 2014)]]; [[Argument_Forestier_2017_Compare|(Forestier & Adamson, 2017, pp. 364–365)]]
+
+---
+
+> [!work-line] 主要著作
+> - **2014 — *Producing calculable worlds: Education at a Glance*** 以 STS 与测量社会学框架追踪 [[OECD]] 教育指标（[[International Indicators of Education Systems|INES]] 与 [[Education at a Glance|EAG]]）数十年来的技术妥协、权力转移与常规化过程，论证指标生产具有制造“可计算世界”的施行效应。[[Argument_Gorur_2014_Discourse|(Gorur, 2014)]]
+> - **2015 — *Leaning Too Far? PISA, Policy and Australia's 'Top Five' Ambitions*（与 Margaret Wu 合著）** 拆解澳大利亚 PISA 国家均分背后的州际差异与测验完成率问题，指出部分州已跻身全球前五，全国均分拉低部分源于学生对低利害大规模测试的应试动机弱于东亚高测试文化体系。[[Argument_Forestier_2017_Compare|(Forestier & Adamson, 2017, pp. 364–365)]]
+
+---
+
+> [!person-thesis] 主张一｜国际教育指标生产具有建构世界的施行性，而非价值中立的现实镜像
+> 戈鲁尔（Radhika Gorur）追踪 [[OECD]] 的 [[International Indicators of Education Systems|INES]] 项目与《[[Education at a Glance|教育概览]]》发展史指出，国际教育指标在早期缺乏统一概念共识与可比数据，是在“不完美数据总比没有数据好”的实用主义妥协中逐步常规化的。1991 年卢加诺会议成为分水岭，政府官员与心理测量学家取代传统社会科学家掌握指标生产主导权；一旦指标通过程序化生成“机械客观性”并年度化发布，便通过[[Performativity|施行性]]重塑政策理解、固化非原始[[Causality|因果关系]]，并使未被纳入计算的教育领域失去可见性。因此，对教育测量的批判属于一项道德事业。[[Argument_Gorur_2014_Discourse|(Gorur, 2014)]]
+>
+> > [!thesis-quote] *Producing calculable worlds: Education at a Glance*（2014）
+> > 经合组织常规地、每年地发布如此一系列指标时所表现出的那种漫不经心和自信……掩盖了这些国际教育指标在开发过程中所经历的数十年的犹豫、实验、协商和努力。[[Argument_Gorur_2014_Discourse|(Gorur, 2014)]]
+> >
+> > *The insouciance and confidence with which the OECD routinely, annually, produces such a range of indicators … belies the decades of hesitation, experimentation, negotiation and effort that went into the development of these international education indicators.*
+
+> [!person-thesis] 主张二｜跨国均分掩盖了国内区域差异与文化应试动机的非均匀分布
+> 在针对澳大利亚“跻身 PISA 前五”政策雄心的实证分析中，戈鲁尔与吴敏揭示国家平均分将异质性极强的联邦各州压缩为单一数值：若按州拆解，澳大利亚部分州已位居全球前列；而澳大利亚全国均值偏低受到较低测验完成率的拖累，反映出不同社会中高频考试文化规范对学生作答投入度的系统性影响。这一发现直接挑战了将 PISA 国家排名当作学校课程质量直接代理指标的常规做法。[[Argument_Forestier_2017_Compare|(Forestier & Adamson, 2017, pp. 364–366)]]
+
+---
+
+> [!person-network] 关系网络
+> - **档案与思想对话对象** [[Norberto Bottani]] — 戈鲁尔 2014 年研究主要依据博塔尼 1992–2008 年间关于 INES 与 EAG 从乐观到幻灭的出版档案。
+> - **档案与思想对话对象** [[Stephen P. Heyneman]] — 其关于 [[International Standard Classification of Education|ISCED]] 的早期世界银行文献构成戈鲁尔重构国际指标史的关键史料。[[Argument_Gorur_2014_Discourse|(Gorur, 2014)]]
+
+---
+
+> [!entry-map] 条目关联
+>
+> | 条目 | 类型 | 贡献 |
+> |:---|:---|:---|
+> | [[Science and Technology Studies]] | 概念 | 将拉图尔“行动中的科学”引入国际教育指标生产史分析。 |
+> | [[Performativity]] | 概念 | 论证教育指标通过赋予“可计算性特征”主动制造并改变教育世界。 |
+> | [[Knowledge Co-production]] | 概念 | 运用科学与治理相互构成的共同生产框架解析跨国指标权力转移。 |
+> | [[Sociology of Measurement]] | 理论 | 系统运用测量社会学的工具主义与施行性视角解构 OECD 统计常规化。 |
+> | [[Education at a Glance]] | 事实 / 政策 | 深度追踪 EAG 从 1992 年创刊到年度化生产的妥协、政治化与制度锁定。 |
+> | [[International Indicators of Education Systems]] | 事实 / 项目 | 考证 INES 放弃普遍理论模型、转向实用主义经验指标的关键历史节点。 |
+> | [[PISA]] | 事实 / 项目 | 拆解澳大利亚 PISA 分州表现与测验完成率偏差，反思国家均分排名局限。 |
+> | [[OECD]] | 事实 / 机构 | 揭示 OECD 借助指标常规化与简化传播确立全球教育统计权威的微观机制。 |
+
+---
+
+> [!evidence-grid-a] 相关研究索引
+> - [[Argument_Gorur_2014_Discourse|Gorur (2014)]] — 代表作，以 STS 与测量社会学框架追溯 OECD《教育概览》指标生产史并提出“批判作为道德事业”。
+> - [[Argument_Forestier_2017_Compare|Forestier and Adamson (2017)]] — 援引 Gorur and Wu (2015) 对澳大利亚 PISA 分州成绩与测验完成率偏差的实证分析，论证跨国排名脱离本土情境的局限（pp. 364–366）。

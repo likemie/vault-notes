@@ -8,6 +8,12 @@ summary: "总部位于美国的跨国管理咨询公司，自 2000 年代后期�
 type: fact
 subtype: organization
 region: us
+fact_region: "us"
+fact_kind: "organization"
+fact_related_count: 20
+fact_related_level: 2
+fact_related_stars: "⭐⭐"
+fact_related_color: "#dcfce7"
 org_type: private-consultancy
 headquarters: 纽约（美国）
 established: "1926"
@@ -18,13 +24,33 @@ tags:
   - theme/educational-governance
   - theme/policy-borrowing
   - theme/new-public-management
-related_concepts: []
+related_concepts:
+  - "[[New Public Management]]"
+  - "[[Deliverology]]"
+  - "[[Scripted Curriculum]]"
+  - "[[Co-affiliation]]"
+  - "[[High-Performing Education Systems]]"
+  - "[[Policy Borrowing]]"
 related_theories: []
 related_methods: []
 related_instruments: []
-related_persons: []
-related_facts: []
-related_arguments: []
+related_persons:
+  - "[[Michael Barber]]"
+related_facts:
+  - "[[PISA]]"
+  - "[[Social Ventures Australia]]"
+  - "[[McKinsey Education Reports]]"
+  - "[[Education Endowment Foundation]]"
+  - "[[Australian Education Research Organisation]]"
+related_arguments:
+  - "[[Argument_Barrenechea_2023_JEC]]"
+  - "[[Argument_Rowe_2022_IJER]]"
+  - "[[Argument_Stone_2020_PolSoc]]"
+  - "[[Argument_Boccanfuso_Hall_2025_OrgStrategy]]"
+  - "[[Argument_Deng_2016_CE]]"
+  - "[[Argument_Forestier_2017_Compare]]"
+  - "[[Argument_Rowe_2023_ECNUROE]]"
+  - "[[Argument_Hoffman_2025_UI_Alliances_Consortia]]"
 confidence: high
 status: active
 created: 2026-12-06
@@ -38,7 +64,7 @@ updated: 2026-12-06
 
 > [!org-context] 机构背景
 > - **成立时间 / 创设背景** 创立于 1926 年，原本为企业提供战略与组织管理咨询；2000 年代伴随全球公共部门改革与跨国学生评估数据普及，其业务大规模延伸至教育系统改革与公共治理咨询领域。[[Argument_Stone_2020_PolSoc|(Stone, 2020)]]
-> - **总部地点 / 业务辐射** 总部位于美国纽约，咨询网络覆盖全球主要发达经济体与发展中国家政府、公立教育部门、高校商学院及跨国多边倡议。[[Argument_Boccanfuso_Hall_2025_OrgStrategy|(Boccanfuso & Hall, 2025)]]
+> - **总部地点 / 业务辐射** 总部位于美国纽约，咨询网络覆盖全球主要发达经济体与发展中国家政府、公立教育部门、高校商学院及跨国多边倡议。[[Argument_Boccanfuso_Hall_2025_OrgStrategy|(Boccanfuso & Hall, 2025b)]]
 > - **法人属性与经费基础** 营利性跨国私人管理咨询合伙机构，主要通过承接政府部门、国际组织、私营企业与慈善基金会的战略咨询及政策研究项目获取服务收入。
 > - **核心宗旨与治理角色** 在教育领域致力于从[[PISA]]等国际测评高绩效体系中提炼可迁移的“最佳实践”与阶段化改进路径，为各国决策者提供标准化系统改革处方。[[Argument_Deng_2016_CE|(Deng & Gopinathan, 2016)]]; [[Argument_Forestier_2017_Compare|(Forestier & Adamson, 2017, pp. 368–369)]]
 
