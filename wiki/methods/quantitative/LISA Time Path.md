@@ -156,7 +156,7 @@ updated: 2026-12-06
 > )
 > ```
 >
-> - **ArcGIS** 论文明确使用 ArcGIS 10.8 进行 RL、D、移动方向的空间分布图渲染（自然断点法）
+> - **ArcGIS** [[Argument_Fan_Song_Zhai_2024_RSEE|Fan et al. (2024)]]使用 ArcGIS 10.8 进行 RL、D、移动方向的空间分布图渲染（自然断点法）
 > - **R**`spdep` 包提供 `localmoran()` 函数，可配合 `ggplot2` 可视化
 
 ---

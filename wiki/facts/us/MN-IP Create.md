@@ -33,7 +33,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-06-03
-updated: 2026-10-22
+updated: 2026-12-06
 ---
 
 > [!info] 内容
@@ -56,5 +56,5 @@ updated: 2026-10-22
 - **选项 B** 保留了标准[[Sponsored Research Agreement|赞助研究协议]]（Sponsored Research Agreement, SRA）的最大灵活性，适合对 [[Foreground IP|FIP]] 前景不确定的合作
 - **选项 C** 在预付较低费用的同时获得了比标准条款更广的初始权利（商业非排他免版税许可（Non-Exclusive Royalty-Free, NERF）而非仅内部使用 NERF），适合希望在初期获得较广权利但暂时不需要排他性的企业
 
-项目还明确声明 [[Background IP|BIP]]"不自动包含，但大学将与赞助企业密切合作解决任何请求"，从而将[[Background IP|BIP]]这一最复杂的谈判议题与 FIP 权利定价解耦（p.283）。
+项目还明确声明 [[Background IP|BIP]]"不自动包含，但大学将与赞助企业密切合作解决任何请求"，从而将[[Background IP|BIP]]这一最复杂的谈判议题与 FIP 权利定价分开处理（p.283）。
 

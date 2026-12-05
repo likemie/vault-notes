@@ -84,7 +84,7 @@ updated: 2026-12-06
 > - **输出形式** 标准化因果效应量（Hedges' $g$、Cohen's $d$）、无偏回归系数、理想状态下的基线[[Implementation Fidelity\|实施保真度]]基准。
 
 > [!citation-card] 效力试验的机制可控性与特权支持属性（[[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald & Nevill, 2021]]）
-> 小样本的效力试验允许干预提供方对参试学校进行更密集的指导、监督与深层介入，从而使得整个实施过程保持高度的可控性。在这一阶段，方案原作者往往亲自下场驻场培训，确保了核心教学规程的高保真度落地。[[Argument_Edovald_Nevill_2021_ECNUROE\|(Edovald & Nevill, 2021, p. 57)]]
+> 小样本的效力试验允许干预提供方对参试学校进行更密集的指导、监督与深层介入，从而使得整个实施过程保持高度的可控性。在这一阶段，方案研发者往往亲自驻场培训，确保了核心教学规程的高保真度落地。[[Argument_Edovald_Nevill_2021_ECNUROE\|(Edovald & Nevill, 2021, p. 57)]]
 >
 > *“A smaller [[Study Population and Sample\|study sample]] allows for more intensive guidance, monitoring, and engagement by the intervention provider, thus maintaining control over the implementation process... Developers can directly deliver training and resolve classroom issues in real time.”*
 
@@ -155,7 +155,7 @@ updated: 2026-12-06
 
 > [!method-limits] 方法局限
 > - **偏误来源**
->   - **[[Hawthorne Effect\|霍桑效应]]与研发者狂热（[[Evaluator Independence\|developer bias]]）** 方案原作者的亲自下场往往带来极强的感染力与额外关注，使得即时效应中混合了不可复制的个人魅力与主观情绪提振。
+>   - **[[Hawthorne Effect\|霍桑效应]]与研发者狂热（[[Evaluator Independence\|developer bias]]）** 方案研发者的亲自参与往往带来极强的感染力与额外关注，使得即时效应中混合了不可复制的个人魅力与主观情绪提振。
 >   - **选择性志愿偏误** 参与效力试验的学校通常领导支持度高、校风积极，其经验难以直接外推至薄弱涣散学校。
 > - **适用边界** [[External Validity\|外部效度]]极低。在效力试验中获得成功的方案，走向全系统推广时极易遭遇[[Effectiveness Trial\|实效试验]]的断崖式衰退（Voltage Drop）。
 > - **补救方式** 必须将效力试验定位为研发管线中的“中间阶梯”而非“终极结论”；强制要求后续开展大规模独立实效试验。
@@ -163,7 +163,7 @@ updated: 2026-12-06
 ---
 
 > [!case] [[Thinking, Doing, Talking Science\|TDTS]] 科学教学效力试验（Hanley et al., 2015）
-> 在英国“思考、动手、对话科学”（TDTS）项目中，42 所小学的效力试验由牛津布鲁克斯大学原作者亲自提供 5 天面对面督导，五年级学生科学统考成绩显著提振 $+3$ 个月（$d = +0.22, p < .05$），弱势学生更达 $+8$ 个月（$d = +0.38$），以 4 把挂锁安全级别确立了卓越的因果效力。然而该项目在后续扩大至 205 所学校的[[Effectiveness Trial\|实效试验]]中效应降为零，成为证明效力试验不能替代实效试验的典型范例（[[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald & Nevill, 2021, p. 57]]）。
+> 在英国“思考、动手、对话科学”（TDTS）项目中，42 所小学的效力试验由牛津布鲁克斯大学原研发者亲自提供 5 天面对面督导，五年级学生科学统考成绩显著提振 $+3$ 个月（$d = +0.22, p < .05$），弱势学生更达 $+8$ 个月（$d = +0.38$），以 4 把挂锁安全级别确立了卓越的因果效力。然而该项目在后续扩大至 205 所学校的[[Effectiveness Trial\|实效试验]]中效应降为零，成为证明效力试验不能替代实效试验的典型范例（[[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald & Nevill, 2021, p. 57]]）。
 
 ---
 

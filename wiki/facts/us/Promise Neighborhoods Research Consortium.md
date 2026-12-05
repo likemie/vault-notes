@@ -55,7 +55,7 @@ updated: 2026-12-06
 > [!info] 机构定位与运营概况
 > **承诺社区研究联盟（Promise Neighborhoods Research Consortium, PNRC）** 是由美国国家药物滥用研究所（NIDA/[[National Institutes of Health|NIH]]）于 2009 年资助建立的多领域公共证据清算联合体，由俄勒冈研究所（ORI）牵头全美数十所大学学者共同组建([[Argument_Wadhwa_2024_RER\|Wadhwa et al., 2024, p. 7]])。
 >
-> PNRC 专注于高度贫困与高风险社区的青少年与儿童综合发展，覆盖教育促进、行为发展、身心健康与家庭经济等领域。当前处于**已停运 / 结项关闭（Defunct）** 状态：2012 年[[Congressional Earmarks|科研专项拨款]]周期结束后原网站正式下线，其开创的“培育环境（Nurturing Environments）”循证框架沉淀于学术期刊[[Document|文献]]中。
+> PNRC 专注于高度贫困与高风险社区的青少年与儿童综合发展，覆盖教育促进、行为发展、身心健康与家庭经济等领域。当前处于**已停运 / 结项关闭（Defunct）** 状态：2012 年[[Congressional Earmarks|科研专项拨款]]周期结束后原网站正式下线，其开创的“培育环境（Nurturing Environments）”循证框架保留于学术期刊[[Document|文献]]中。
 
 ---
 
@@ -75,7 +75,7 @@ updated: 2026-12-06
 
 ---
 
-> [!warning] 历史地位与经验沉淀
+> [!warning] 历史地位与经验积累
 > - **阶段性科研专项的典范** PNRC 展示了以短期联邦竞争性科研基金（Grant-Funded Consortium）形式运作的[[Educational Brokerage Agency\|证据中介机构]]的生命周期：在资助期内集中产出高质量[[Research Synthesis|证据综合]]，结项后则由学术共同体继承其理论遗产([[Argument_Wadhwa_2024_RER\|Wadhwa et al., 2024, p. 8]])。
 > - **培育环境理论影响** 其提出的最小化毒性应激、强化亲社会行为与支持性学业环境三大支柱，深刻影响了后来的学区与社区协同育人政策。
 

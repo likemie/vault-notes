@@ -30,7 +30,7 @@ related_arguments: []
 confidence: medium
 status: draft
 created: 2026-06-03
-updated: 2026-11-11
+updated: 2026-12-06
 ---
 
 > [!info] 定义
@@ -48,7 +48,7 @@ updated: 2026-11-11
 - **地点与资源考量** 当研究人员访问对方机构或使用对方设备时，访客协议（Visiting Scientist Agreement）可能覆盖由此产生的 IP 权利归属；[[University-Industry Collaboration|产学合作]]协议应明确这些情形下的所有权处理（p.280）
 
 > [!info] 所有权规则
-> 在美国[[University-Industry Collaboration\|产学合作]]实践中，FIP 的所有权通常遵循"发明人归属"原则：每位发明人或作者将其权利转让给雇主。因此（pp.279–280）：
+> 在美国[[University-Industry Collaboration\|产学合作]]实践中，FIP 的所有权通常遵循"发明人归属"原则：每位发明人或创作者将其权利转让给雇主。因此（pp.279–280）：
 
 - 完全由大学人员创造的 FIP → 大学单独所有
 - 完全由企业人员创造的 FIP → 企业单独所有

@@ -112,8 +112,8 @@ updated: 2026-12-06
 ---
 
 > [!finding-cards] 对全球[[Evidence-Based Education\|循证教育]]生态的颠覆性重构
-> - **彻底粉碎信息赤字假设** 识字八爪鱼试验以无可辩驳的高质量因果证据，彻底宣判了“单向学术推介（Research Push）”与单纯文本改写分发模式的失效。经验证实：单纯的信息可及性既不是实践变革的[[Necessary and Sufficient Conditions\|充分条件]]，甚至不是核心驱动力；寄送精美的手册无法自动转化为课堂生产力。[[Argument_Gorard_2020_ROE\|(Gorard et al., 2020, p. 588)]]
-> - **倒逼英格兰建立“[[Research Schools Network\|研究学校网络]]”** 面对单向推送全军覆没的实证结论，[[Education Endowment Foundation\|EEF]] 深刻意识到证据中介必须从“冷冰冰的材料邮寄”转向“有温度的专业人际陪伴”。这直接倒逼 EEF 于 2016 年正式出资筹建全英[[Research Schools Network\|研究学校网络]]（Research Schools Network, RSN），依托区域标杆学校设立常设研修中心，通过面对面的同侪教研、长期驻校教练与[[Action Research\|行动研究]]落地证据。
+> - **彻底粉碎信息赤字假设** 识字八爪鱼试验以无可辩驳的高质量因果证据，彻底宣判了“单向学术推介（Research Push）”与单纯文本改写分发模式的失效。经验证实，单纯的信息可及性既不足以构成实践变革的[[Necessary and Sufficient Conditions\|充分条件]]，也难以充当核心驱动力；寄送精美的手册无法自动转化为课堂生产力。[[Argument_Gorard_2020_ROE\|(Gorard et al., 2020, p. 588)]]
+> - **促使英格兰建立“[[Research Schools Network\|研究学校网络]]”** 面对单向推送失效的实证结论，[[Education Endowment Foundation\|EEF]] 深刻意识到证据中介必须从单向材料邮寄转向专业人际支持。这直接促使 EEF 于 2016 年正式出资筹建全英[[Research Schools Network\|研究学校网络]]（Research Schools Network, RSN），依托区域标杆学校设立常设研修中心，通过面对面的同侪教研、长期驻校教练与[[Action Research\|行动研究]]落地证据。
 > - **推动循证转化转向[[Engineered Evidence\|证据工程化]]** 戈拉德等学者依据该试验的零效应指出，单纯降低阅读门槛无法突破教师教学惯性，循证转化的微观出路在于“[[Engineered Evidence\|证据工程化]]”——将经过验证的因果规律直接封装为预制的脚本化教案与课堂工件，免除教师额外的统计与转译认知负荷。[[Argument_Gorard_2020_ROE\|(Gorard et al., 2020, pp. 596–598)]]
 > - **推动中介机制引入行为改变科学** 该试验促使[[International Education\|国际教育]]证据中介全面摒弃线性传播观，深度引入以行为改变轮（Behaviour Change Wheel）与 [[COM-B Model\|COM-B]] 模型（能力 Capability、机会 Opportunity、动机 Motivation 驱动行为 Behaviour）为核心的行为[[Scientific Paradigm\|科学范式]]，强调从学校组织问责生态与教师工作情境出发重构证据采纳机制。[[Argument_Gough_2022_EvidenceOnEIPP\|(Gough et al., 2022, pp. 152–153)]]
 

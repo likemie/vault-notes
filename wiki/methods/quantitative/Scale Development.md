@@ -221,9 +221,9 @@ updated: 2026-12-06
 >
 > **这个公式在做什么** 
 > - **一阶方程** 将观测题项向量 $\boldsymbol{X}$ 分解为由一阶潜变量 $\boldsymbol{\xi}$ 乘以因子载荷矩阵 $\boldsymbol{\Lambda}_x$ 加上测量残差 $\boldsymbol{\delta}$；
-> - **二阶方程** 将一阶因子向量 $\boldsymbol{\xi}$ 进一步回归到更高阶的统整潜变量 $\boldsymbol{\Xi}$ 上，由二阶载荷矩阵 $\boldsymbol{\Gamma}$ 统摄，残余变异为 $\boldsymbol{\zeta}$。
+> - **二阶方程** 将一阶因子向量 $\boldsymbol{\xi}$ 进一步回归到更高阶的统整潜变量 $\boldsymbol{\Xi}$ 上，以二阶载荷矩阵 $\boldsymbol{\Gamma}$ 刻画其载荷关系，残余变异为 $\boldsymbol{\zeta}$。
 >
-> **数学直觉** 二阶高阶模型检验各个一阶维度（如研究意识、[[Student Attitude|态度]]、技能、使用）是否均隶属于一个统摄性的全局构念（如总体“[[Research Literacy\|研究素养]]”）。二阶拟合良好为研究者在实践中直接计算量表总分提供了坚实的心理测量学合法性。
+> **数学直觉** 二阶高阶模型检验各个一阶维度（如研究意识、[[Student Attitude|态度]]、技能、使用）是否均隶属于一个更高阶的全局构念（如总体“[[Research Literacy\|研究素养]]”）。二阶拟合良好为研究者在实践中直接计算量表总分提供了坚实的心理测量学合法性。
 
 > [!feature] 阶段三核心指标与判定门槛
 > - **模型拟合优良标准** $\chi^2/df < 3.0$、$\text{RMSEA} < 0.08$、$\text{SRMR} < 0.08$、$\text{CFI} \ge 0.90$、$\text{TLI} \ge 0.90$。
@@ -314,8 +314,8 @@ updated: 2026-12-06
 >
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
-> | [[Classical Test Theory]] | 理论 | 为量表编制的真分数模型、方差分解与误差理论提供底层奠基。 |
-> | [[Construct Validity]] | 理论概念 | 量表编制追求的核心效度目标，统摄内容、结构、收敛与[[Convergent and Discriminant Validity\|区分效度]]。 |
+> | [[Classical Test Theory]] | 理论 | 为量表编制的真分数模型、方差分解与误差理论提供理论基础。 |
+> | [[Construct Validity]] | 理论概念 | 量表编制追求的核心效度目标，涵盖内容、结构、收敛与[[Convergent and Discriminant Validity\|区分效度]]。 |
 > | [[Content Validity Index]] | 工具/方法 | 阶段一用于量化同行专家对初始题池[[Content Validity\|内容效度]]评定的核心工具。 |
 > | [[Item Analysis]] | 前置方法 | 阶段二用于检验题项区分度与题总相关以净化题池的初筛方法。 |
 > | [[KMO and Bartlett's Test of Sphericity]] | 诊断方法 | 阶段二用于检验观测数据是否具备因子降维分解适宜性的前置诊断体系。 |

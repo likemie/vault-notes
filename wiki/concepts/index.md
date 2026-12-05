@@ -1305,7 +1305,7 @@ Total entries: **2268**
 > - [[Practical Inquiry in Science Education]] — 指学生通过亲自动手实验、野外考察和真实科学问题探究，体验知识生成过程、发展实证思维并加深对科学本质理解的教学实践
 > - [[Practice Testing and Retrieval]] — Visible Learning MetaX 因素测验效应、频繁测验、练习测验、提取练习的条目，归属教学策略 › 反馈；目前只收录 MetaX 元分析汇总数据，概念界定待补充。
 > - [[Problem-Based Learning]] — 以经过选择的问题组织目标、学习活动与评估的教学系统，强调先备知识激活、协作探究、知识应用、模型修正和自我监控。
-> - [[Problem-Solving Teaching]] — Visible Learning MetaX 因素问题解决教学的条目，归属教学策略 › 教学方法；目前只收录 MetaX 元分析汇总数据，概念界定待补充。
+> - [[Problem-Solving Teaching]] — 以定义问题空间、探索多种解法路径、监控策略执行并检验方案有效性的问题解决过程为核心的教学方法；在《可见的学习》中归属教学策略 › 教学方法（德语版附录 d = 0.61，MetaX 12 项元分析汇总 d = 0.61），在数学、科学应用题及认知灵活性训练中成效显著。
 > - [[Process-Oriented Guided Inquiry Learning]] — 源自大学化学教育并广泛扩散至 K-12 阶段的小组合作探究教学法，依托探索、概念形成与应用三阶段学习环，结合结构化团队角色分配与引导式活动材料，元分析证实其能显著降低课程挂科率并大幅提高学业通过优势比
 > - [[Project-Based Learning]] — 以真实驱动性问题为核心、以持续协作探究为路径、以生成并公开展示真实制品为导向的学生中心教学模式，能显著激发创造力与高阶思维，但高度依赖认知脚手架与自我调节能力。
 > - [[Reciprocal Peer Questioning]] — 由 Alison King 提出的一种基于高阶提问句干脚手架的同伴教学策略，引导学习者在结对互动中相互质询并进行认知精细加工
