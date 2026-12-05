@@ -63,7 +63,10 @@ related_persons:
   - "[[Torsten Husén]]"
   - "[[Andreas Schleicher]]"
   - "[[Pasi Sahlberg]]"
+  - "[[Andy Hargreaves]]"
+  - "[[Sam Sellar]]"
   - "[[Bob Lingard]]"
+  - "[[Radhika Gorur]]"
   - "[[Robin Alexander]]"
 related_facts:
   - "[[OECD]]"
@@ -76,6 +79,8 @@ related_facts:
   - "[[PIRLS]]"
   - "[[Education at a Glance]]"
   - "[[Cram Schools]]"
+  - "[[National Foundation for Educational Research]]"
+  - "[[McKinsey & Company]]"
   - "[[National Academy of Sciences]]"
   - "[[National Research Council]]"
   - "[[UNESCO]]"
@@ -96,9 +101,9 @@ title: "Argument_Forestier_2017_Compare"
 argument_key: "Argument_Forestier_2017_Compare"
 argument_display_title: "A critique of PISA and what Jullien's plan might offer"
 argument_kind: "journal-article"
-argument_related_count: 58
-argument_related_level: 5
-argument_related_stars: "💎⭐⭐"
+argument_related_count: 63
+argument_related_level: 6
+argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
 journal: "Compare: A Journal of Comparative and International Education"
 book_title: ""
@@ -179,7 +184,7 @@ issuing_organization: ""
 > [!term] 课程的多维界定与三组层次区分
 > - **总体界定** 课程涉及教育理念与目标、教学内容与过程、学习结果、评估方式以及校内外学习经验（Marsh & Willis, 1995; Morris & Adamson, 2010）。
 > - **计划课程与实施课程** 计划课程见于政策声明、教学大纲与教学进度表；实施课程指向学校、教师、学生与其他行动者交付学习经验的实际行动。
-> - **空无课程与[[Hidden Curriculum|隐性课程]]** 空无课程（null curriculum）指有意或无意遗漏的教学内容；[[Hidden Curriculum|隐性课程]]指通过权力关系与社会互动隐蔽传递的价值观。
+> - **[[Null Curriculum|空无课程]]与[[Hidden Curriculum|隐性课程]]** 空无课程（null curriculum）指有意或无意遗漏的教学内容；[[Hidden Curriculum|隐性课程]]指通过权力关系与社会互动隐蔽传递的价值观。
 > - **正式课程与非正式课程** 正式课程为编入学科课表的教学活动；非正式课程涵盖参观、讲座、社团等[[Extracurricular Activities|课外活动]]。
 > - **比较分析口径** 将课程界定为正式教育情境中提供的学习经验，现实学校课程通常兼容多种[[Curriculum Ideologies|课程意识形态]]，但多可辨识出一种主导取向。
 

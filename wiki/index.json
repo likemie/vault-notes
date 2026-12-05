@@ -3939,6 +3939,16 @@
     ]
   },
   {
+    "title": "Null Curriculum",
+    "type": "concept",
+    "path": "wiki/concepts/curriculum/Null Curriculum.md",
+    "aliases": [
+      "空无课程",
+      "虚无课程",
+      "缺席课程"
+    ]
+  },
+  {
     "title": "Official Knowledge",
     "type": "concept",
     "path": "wiki/concepts/curriculum/Official Knowledge.md",
