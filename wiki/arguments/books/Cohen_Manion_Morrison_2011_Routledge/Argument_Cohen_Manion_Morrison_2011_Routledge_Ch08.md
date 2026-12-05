@@ -11,7 +11,7 @@ title: "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch08"
 argument_key: "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch08"
 argument_display_title: "Research Methods in Education · Ch08"
 argument_kind: "book-chapter"
-argument_related_count: 64
+argument_related_count: 63
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -69,7 +69,6 @@ related_methods:
   - "[[Confidence Interval]]"
   - "[[Questionnaire]]"
   - "[[Standard Error]]"
-  - "[[Causal Modeling]]"
   - "[[Effect Size]]"
   - "[[Randomised Controlled Trials]]"
   - "[[Case Study]]"
@@ -101,7 +100,7 @@ sources:
 part_of: "[[Argument_Cohen_Manion_Morrison_2011_Routledge]]"
 status: draft
 created: 2026-06-21
-updated: 2026-10-30
+updated: 2026-12-06
 ---
 > [!logic-map]- 章节论证结构
 > ```mermaid
@@ -362,7 +361,7 @@ Borg and Gall（1979, p. 201）还提出了一种逆向使用相关系数显著�
 
 **均值的标准误（Standard Error of the Mean）** 是抽样误差的基本度量，即抽样分布的标准差：
 
-$$[[Causal Modeling|SEM]] = \frac{SD_{s}}{\sqrt{N}}$$
+$$SEM = \frac{SD_{s}}{\sqrt{N}}$$
 
 其中 $SD_{s}$ = 样本标准差（严格公式以 $SD_{pop}$ 为分母，但因总体标准差通常无法获取，故用样本标准差替代），$N$ = 样本量。
 

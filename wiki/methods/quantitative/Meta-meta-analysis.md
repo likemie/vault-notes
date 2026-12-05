@@ -14,9 +14,9 @@ summary: "在更高层级汇总多个已发表元分析结果的统计综合方�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 140
-method_related_level: 14
-method_related_stars: "💎💎💎💎⭐⭐"
+method_related_count: 139
+method_related_level: 13
+method_related_stars: "💎💎💎💎⭐"
 method_related_color: "#dcfce7"
 cssclasses:
   - method-manual
@@ -129,7 +129,6 @@ related_methods:
   - "[[Comparative Meta-synthesis]]"
   - "[[Transcription in Qualitative Research]]"
   - "[[Between-Study Variance]]"
-  - "[[Intraclass Correlation Coefficient]]"
   - "[[Effect Size Conversion]]"
 related_instruments:
   - "[[AMSTAR]]"
@@ -159,6 +158,7 @@ related_arguments:
   - "[[Argument_Simpson_2017_JEdPolicy]]"
   - "[[Argument_Allerup_2015_Paideia]]"
   - "[[Argument_Bergeron_2017_MJE]]"
+  - "[[Argument_Pant_2014_VisibleEvidence]]"
   - "[[Argument_Johnson_2023_CritEduc]]"
   - "[[Argument_OConnor_2020_AJLL]]"
   - "[[Argument_Demantowsky_Waldis_2014_HistoryEducation]]"
@@ -168,14 +168,13 @@ related_arguments:
   - "[[Argument_Rolff_2014_SchoolStructure]]"
   - "[[Argument_Kremers_2014_CooperativeLearning]]"
   - "[[Argument_Reiss_Bernhard_2014_MathematicsEducation]]"
-  - "[[Argument_Pant_2014_VisibleEvidence]]"
 related_persons:
   - "[[Ewald Terhart]]"
   - "[[John Hattie]]"
 confidence: high
 status: active
 created: 2026-05-03
-updated: 2026-12-04
+updated: 2026-12-06
 ---
 
 ---
@@ -546,7 +545,7 @@ updated: 2026-12-04
 > - **[[Cooperative Learning\|合作学习]]全领域二阶元分析** [[Argument_Gungor_2026_CP\|Güngör et al. (2026)]] 综合 15 项一阶元分析（403 项原始实证研究），在[[Umbrella Review\|伞状综述]]框架下采用单水平经典[[Inverse-Variance Weighting\|逆方差加权]][[Random-Effects Model\|随机效应模型]]（Cooper & Koenka $\le 25\%$ 重叠率准则）评估合作学习对[[Academic Achievement\|学业成就]]、[[Higher-Order Thinking Skills\|高阶思维]]与[[Affective Outcomes\|情感行为]]的综合促进效应（$ES = 0.71$），并检验教学技术、学科领域与研究设计的[[Interaction Effect\|调节效应]]。
 > - **[[Problem-Based Learning\|问题本位学习]]高等教育二阶元分析** [[Argument_Erdem_2026_SHE\|Erdem et al. (2026)]] 综合 20 项一阶元分析（469 项原始实证研究、47 个独立[[Effect Size\|效应量]]），在[[Random-Effects Model\|随机效应模型]]下采用经典[[Inverse-Variance Weighting\|逆方差加权法]]，依据 Cooper & Koenka $\le 25\%$ 重叠率准则与 R-[[AMSTAR]] 质量评级控制文献重叠与质量偏倚，报告问题本位学习对学生[[Theoretical Knowledge\|理论性知识]]、[[Clinical Skills\|临床技能]]、[[Critical Thinking\|批判性思维]]、[[Student Attitude|态度]]与满意度的总体效应（调整后 $ES = 0.60$），并检验结果类型、地域、抽样方法、质量、报告类型与年份的[[Interaction Effect\|调节效应]]。
 > - **AI 教育应用全领域二阶元分析** [[Argument_Unal_2026_JECR\|Ünal et al. (2026)]] 综合 19 项一阶元分析（58,702 名参与者），采用 [[GROOVE]] 宏的[[Corrected Covered Area\|校正覆盖面积]]（CCA）热力图排除 6 项重叠元分析，在[[Random-Effects Model\|随机效应模型]]下以经典[[Inverse-Variance Weighting\|逆方差加权法]]合并效应量，报告 AI 教育应用对学生[[Academic Achievement\|学业成就]]与[[Higher-Order Thinking Skills\|高阶思维技能]]的综合效应（$ES = 0.67$，95% CI = [.55, .78]），并识别教育阶段（K12 vs 混合）与学科领域（计算机科学 vs 数学）为显著调节来源。
-> - **大语言模型二阶元分析[[Automated Data Extraction\|自动化数据提取]]** [[Argument_Jansen_2026_EPR\|Jansen et al. (2026)]] 基于《[[Visible Learning\|可见的学习]]》证据库中的 156 项一阶教育元分析，通过专家仲裁校准确立金标准，系统评估了三大前沿大语言模型（Gemini 2.5 Pro、[[General Purpose Technology|GPT]]-4.1、GPT-o3）自动提取效应量、研究数与[[Sample Size Determination\|样本量]]的准确性（$\text{[[Intraclass Correlation Coefficient\|ICC]]} = 0.96–0.97$），确立大模型提取达到人类专家水准并为人机混合验证提供[[Paradigm\|范式]]。
+> - **大语言模型二阶元分析[[Automated Data Extraction\|自动化数据提取]]** [[Argument_Jansen_2026_EPR\|Jansen et al. (2026)]] 基于《[[Visible Learning\|可见的学习]]》证据库中的 156 项一阶教育元分析，通过专家仲裁校准确立金标准，系统评估了三大前沿大语言模型（Gemini 2.5 Pro、[[General Purpose Technology|GPT]]-4.1、GPT-o3）自动提取效应量、研究数与[[Sample Size Determination\|样本量]]的准确性（$\text{ICC} = 0.96–0.97$），确立大模型提取达到人类专家水准并为人机混合验证提供[[Paradigm\|范式]]。
 > - **[[Fixed-Effect Model|固定效应]]等价性推导与二阶元分析方法论批判** [[Argument_Wecker_2016_ZfE\|Wecker et al. (2016)]] 从两级固定效应数学模型严格推导等价性定理（$D = \bar{d}, v_D = v_{\bar{d}}$），确立六项方法论操作规范；通过实证案例（Eisenstaedt [[Standard Error|标准误]]混淆致效应量虚增十倍、Haas 伪造标准误削减权重 53.5%、Olson & Wisher 93.3% 重叠致[[Web-Based Learning|网络学习]]排名自第 26 位雪崩至第 98 位）揭示二阶粗放综合在当前发表体制下的不可行性，并提出建设中央标准化证据数据库。
 > - **二阶元分析全库[[Metascience|元科学]]质量与复现性审计** [[Argument_Kalmendal_2025_PsyArXiv\|Kalmendal et al. (2025)]] 依据 [[PICO Framework|PICO]] 与伞状综述规范，对《可见的学习》全库 322 个影响因素开展独立复现检验，发现仅 19% 满足 PICO 纳入标准，301 项中仅 2 项可复现数据提取（<1% 复现率），44% 报告效应量在原始报告中缺失，为二阶元分析方法学规范与质量控制提供了里程碑式全量审计实证。
 > - **二阶元综合效应量离散度与[[Homophily|同质性]]检验** [[Argument_Golovchin_2019_ESC\|Golovchin (2019)]] 采用变差系数（$V_\sigma = \frac{\sigma}{\bar{x}} \times 100\%$）对《可见的学习》133 项效应量展开统计测算，证实全库变差系数达 $56.87\%$（严重突破 $33\%$ 阈值），实证揭示第一代粗放二阶综合在未经同质性控制下输出单一线性均值与关节点的数理缺陷（pp. 238–241）。

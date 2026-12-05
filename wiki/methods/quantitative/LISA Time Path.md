@@ -8,7 +8,7 @@ summary: "一种将时间维度引入LISA局部空间自相关的探索性时空
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 6
+method_related_count: 5
 method_related_level: 0
 method_related_stars: "☆"
 method_related_color: "#dcfce7"
@@ -20,7 +20,6 @@ tags:
   - method/spatiotemporal
 related_concepts:
   - "[[Flow]]"
-  - "[[Cooperative Integrated Reading and Composition]]"
   - "[[Variable]]"
 related_theories: []
 related_methods:
@@ -33,7 +32,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-06-12
-updated: 2026-10-29
+updated: 2026-12-06
 ---
 
 ---
@@ -103,7 +102,7 @@ updated: 2026-10-29
 ---
 
 > [!line-a] 计算方式
-> 对每个单元计算起点到终点的向量 $\vec{v}_i = (z_{i,T} - z_{i,1}, Wz_{i,T} - Wz_{i,1})$，求其方向角 $\theta_i = \arctan2(\Delta Wz, \Delta z)$，$\theta_i \in [-180^\[[Cooperative Integrated Reading and Composition\|CIRC]], 180^\circ]$。[[Argument_Fan_Song_Zhai_2024_RSEE\|(Fan et al., 2024, p. 72)]]
+> 对每个单元计算起点到终点的向量 $\vec{v}_i = (z_{i,T} - z_{i,1}, Wz_{i,T} - Wz_{i,1})$，求其方向角 $\theta_i = \arctan2(\Delta Wz, \Delta z)$，$\theta_i \in [-180^\circ, 180^\circ]$。[[Argument_Fan_Song_Zhai_2024_RSEE\|(Fan et al., 2024, p. 72)]]
 
 > [!line-b] 解读
 > - $0^\circ$–$90^\circ$：自身与邻居协同正向增长（双方均进步）

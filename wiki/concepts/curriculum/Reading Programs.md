@@ -2,27 +2,56 @@
 title: Reading Programs
 aliases:
   - 阅读项目
-summary: "Visible Learning MetaX 因素综合阅读项目、高中综合阅读项目、亲子共读项目、音乐辅助阅读项目、阅读理解项目、特定群体阅读项目、重复阅读项目的条目，归属课程 › 读写与艺术；目前只收录 MetaX 元分析汇总数据，概念界定待补充。"
+summary: "围绕基础阅读流利度、阅读理解策略、跨学科读写整合及特定困难群体补救而设计的系统化课程干预项目的统称；在《可见的学习》课程领域呈现稳健正向加速效应（德语版附录“重复阅读” d = 0.67，MetaX 七类阅读项目汇总 d = 0.38–0.80）。"
 type: concept
 domain: "curriculum"
-related_count: 0
+related_count: 6
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
 tags:
   - metax
-related_concepts: []
+related_concepts:
+  - "[[Visible Learning]]"
+  - "[[Academic Achievement]]"
+  - "[[Phonics Instruction]]"
 related_theories: []
-related_methods: []
+related_methods:
+  - "[[Meta-analysis]]"
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[John Hattie]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Zierer_2015_KAS]]"
 confidence: medium
-status: draft
+status: active
 created: 2026-10-22
-updated: 2026-10-22
+updated: 2026-12-06
 ---
+
+---
+
+> [!def] Reading Programs
+> **阅读项目（Reading Programs）** 指围绕培养学生阅读流利度、文本理解策略、跨学科读写整合与阅读困难补救而设计的结构化课程与教学干预方案的统称。在[[John Hattie|约翰·哈蒂]]（John Hattie）《[[Visible Learning|可见的学习]]》课程领域分类中，德语版 138 项因素表收录重复阅读项目（*Wiederholendes Lesen*, $d = 0.67$）；MetaX 数据库进一步按干预类型与学段细分为七组子因素，包括综合阅读项目（$d = 0.57$）、高中综合阅读项目（$d = 0.61$）、亲子/联结阅读项目（$d = 0.46$）、音乐辅助阅读项目（$d = 0.38$）、阅读理解项目（$d = 0.56$）、特定群体阅读项目（$d = 0.72$）以及重复阅读项目（$d = 0.80$）。[[Argument_Zierer_2015_KAS|(Zierer, 2015, p. 35)]]
+
+> [!concept-lens|notitle] 概念透镜
+> - **含义** 涵盖从早期基础流利度训练（如重复阅读）到高年级理解策略教学与阅读障碍补救的系统化课程方案。
+> - **用途** 比较不同阅读干预取向（综合课程、理解策略、特定群体补救、重复阅读）对学生阅读成就与[[Academic Achievement|学业成就]]的促进幅度。
+> - **边界** 侧重成体系的阅读课程与专门干预项目，区别于聚焦字形—语音对应解码的[[Phonics Instruction|自然拼读教学]]或零散的课外自由阅读。
+
+> [!warning|limits] 适用局限
+> 如下方 MetaX 收录的七组[[Meta-analysis|元分析]]所示，不同阅读项目在目标群体、干预剂量与实施情境上的效应跨度极大：重复阅读（$d = 0.80$）与针对学习困难或情绪障碍学生的特定群体项目（$d = 0.72$）平均效应较高，而发展中国家大规模泛化阅读项目（McEwan, 2015, $d = 0.07$）及部分常规一层课堂阅读课程（Swanson, 2017, $d = 0.09$）效应微弱，实施成效高度依赖课程对齐与教学保真度。
+
+---
+
+> [!entry-map] 条目关联
+>
+> | 条目 | 类型 | 关系 |
+> |:-----|:-----|:-----|
+> | [[Visible Learning]] | 概念 | 将七类阅读项目及重复阅读归入课程领域读写与艺术维度开展元分析综合。 |
+> | [[Phonics Instruction]] | 概念 | 聚焦字音解码规则的早期阅读基础教学，与综合阅读及阅读理解项目前后衔接。 |
+> | [[Academic Achievement]] | 概念 | 检验各类阅读课程与补救干预有效性的核心学业产出指标。 |
 
 > [!metax-divider]
 
@@ -174,3 +203,8 @@ updated: 2026-10-22
 > > | Therrien (2004) | Repeated reading | 33 | NA | 18 | 0.65 |  |
 > > | Chard et al. (2002) | Repeated reading without a model | 21 | NA | 128 | 0.68 |  |
 > > | Lee & Yoon (2017) | Repeated reading | 18 | NA | 18 | 1.20 |  |
+
+---
+
+> [!evidence-grid-a|notitle] 相关研究索引
+> - [[Argument_Zierer_2015_KAS|Zierer (2015)]] — 在《可见的学习》138 项因素附录表的课程领域中收录重复阅读项目（*Wiederholendes Lesen*, $d = 0.67$）（p. 35）。

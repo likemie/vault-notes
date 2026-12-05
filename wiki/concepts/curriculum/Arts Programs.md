@@ -2,7 +2,7 @@
 title: Arts Programs
 aliases:
   - 艺术项目
-summary: "Visible Learning MetaX 因素艺术项目的条目，归属课程 › 读写与艺术；目前只收录 MetaX 元分析汇总数据，概念界定待补充。"
+summary: "学校在正式课程或课外拓展中组织的视觉艺术、音乐、戏剧与舞蹈等艺术教育与审美参与项目；在《可见的学习》（德语版 d = 0.35，MetaX 汇总 d = 0.23）与 EEF 教与学工具包（+3 个月，极低成本，中等证据）中均呈现小到中等正向学业迁移效应。"
 type: concept
 domain: "curriculum"
 related_count: 0
@@ -20,10 +20,23 @@ related_persons: []
 related_facts: []
 related_arguments: []
 confidence: medium
-status: draft
+status: active
 created: 2026-10-22
-updated: 2026-10-26
+updated: 2026-12-06
 ---
+
+---
+
+> [!def] Arts Programs
+> **艺术项目（Arts Programs，德译作 *Theater- und Kunstprogramme*，即戏剧与艺术项目）** 指学校通过音乐、美术、戏剧表演、舞蹈或跨艺术课程整合，培养学生审美表达、创造潜能与非认知素养并考察其对读写、数学等常规学科迁移影响的课程与参与方案。在[[John Hattie|约翰·哈蒂]]（John Hattie）《[[Visible Learning|可见的学习]]》课程领域中，德语版 138 项因素表报告效应量为 $d = 0.35$，MetaX 数据库汇总 3 项[[Meta-analysis|元分析]]报告综合效应 $d = 0.23$（未加权 $d_u = 0.32$）；英国教育捐赠基金会（Education Endowment Foundation, EEF）教与学工具包基于 75 项研究评估“艺术参与”带来平均 +3 个月学业进展（$smd = 0.24$），成本极低、证据中等。[[Argument_Zierer_2015_KAS|(Zierer, 2015, p. 35)]]
+
+> [!concept-lens|notitle] 概念透镜
+> - **含义** 涵盖戏剧、视觉艺术、音乐与跨门类艺术实践课程，既关注审美素养本身，也检验艺术参与向常规学科成绩的迁移效应。
+> - **用途** 评估在基础教育课程中配置低成本艺术项目对学生读写准备、[[Creativity|创造力]]及整体[[Academic Achievement|学业成就]]的综合回报。
+> - **边界** 艺术教育在学校育人中兼具独立的审美与文化价值，不宜仅以数学或阅读测验分数作为衡量其全部正当性的唯一标准。
+
+> [!warning|limits] 适用局限
+> 如下方 MetaX 与 EEF 工具包数据所示，艺术项目对学业产出的影响呈高度异质性（EEF $I^2 = 92\%$）：面向特定学科准备（如视觉艺术促进阅读准备，Berger & Winner, 2000, $d = 0.52$）或创造力（Moga et al., 2000, $d = 0.35$）效应较明显，而大样本一般学业成就汇总（Winner & Cooper, 2000, $d = 0.10$）效应偏弱，跨学科迁移机制仍有待精细辨析。
 
 > [!metax-divider]
 
@@ -136,3 +149,18 @@ updated: 2026-10-26
 > > [!eef-errata] 2 条
 > > - ∑ **自动核算 · 研究数不一致** 页面“How secure is the evidence?”一节称纳入 80 项研究；参考文献列表为 79 条效应量，来自 75 项研究，合并效应量据后者计算。
 > > - ∑ **自动核算 · 权重不闭合** 各研究权重合计 98.8%，应为 100%。
+
+---
+
+> [!entry-map] 条目关联
+>
+> | 条目 | 类型 | 关系 |
+> |:-----|:-----|:-----|
+> | [[Visible Learning]] | 概念 | 将戏剧与艺术项目纳入课程领域读写与艺术维度开展元分析综合。 |
+> | [[Creativity]] | 概念 | 艺术课程与审美实践直接激发学生发散思维与创造潜能的重要载体。 |
+> | [[Academic Achievement]] | 概念 | 评估艺术参与跨学科迁移效益时常用的常规读写与数学产出指标。 |
+
+---
+
+> [!evidence-grid-a|notitle] 相关研究索引
+> - [[Argument_Zierer_2015_KAS|Zierer (2015)]] — 在《可见的学习》138 项因素附录表的课程领域中收录戏剧与艺术项目（*Theater- und Kunstprogramme*, $d = 0.35$）（p. 35）。

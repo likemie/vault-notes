@@ -11,7 +11,7 @@ title: "Argument_Wadhwa_2024_RER"
 argument_key: "Argument_Wadhwa_2024_RER"
 argument_display_title: "How consistent are meanings of evidence-based? A comparative review of 12 clearinghouses that rate the effectiveness of educational programs"
 argument_kind: "journal-article"
-argument_related_count: 87
+argument_related_count: 86
 argument_related_level: 8
 argument_related_stars: "💎💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -54,7 +54,6 @@ related_concepts:
   - "[[Literature Search]]"
   - "[[Charter Schools]]"
   - "[[Direct Instruction]]"
-  - "[[Initial Teacher Training]]"
   - "[[Intelligent Tutoring Systems]]"
   - "[[Unit of Analysis]]"
   - "[[Attrition]]"
@@ -131,7 +130,7 @@ sources:
 part_of: ""
 status: active
 created: 2026-05-05
-updated: 2026-11-15
+updated: 2026-12-06
 ---
 ---
 
@@ -238,7 +237,7 @@ updated: 2026-11-15
 ---
 
 > [!claim] 步骤二：因果推断方法论标准与单项研究质量
-> 所有清算中心均视[[Randomised Controlled Trials\|随机对照试验]]（RCT）为[[Causality\|因果推断]]的黄金标准，但在 RCT 实施质量的技术检验（流失、基线等值、分析层次、[[Intent-to-Treat Analysis\|意向治疗分析]] [Intention-to-Treat, [[Initial Teacher Training\|ITT]]] 与[[Complier Average Causal Effect\|顺从者平均因果效应]]（CACE））以及对[[Quasi-Experimental Designs\|准实验设计]]（QED）、[[Regression Discontinuity Design\|断点回归设计]]（RDD）和中断时间序列（[[Intelligent Tutoring Systems\|ITS]]）的采纳程度上存在显著断层。
+> 所有清算中心均视[[Randomised Controlled Trials\|随机对照试验]]（RCT）为[[Causality\|因果推断]]的黄金标准，但在 RCT 实施质量的技术检验（流失、基线等值、分析层次、[[Intent-to-Treat Analysis\|意向治疗分析]] [Intention-to-Treat, ITT] 与[[Complier Average Causal Effect\|顺从者平均因果效应]]（CACE））以及对[[Quasi-Experimental Designs\|准实验设计]]（QED）、[[Regression Discontinuity Design\|断点回归设计]]（RDD）和中断时间序列（[[Intelligent Tutoring Systems\|ITS]]）的采纳程度上存在显著断层。
 
 > [!chain-link] 设计编码与实施细则
 > 作者将清算中心对四类因果设计的描述程度编码为 0–3 级（0=不提及；1=简要提及但无标准；2=描述设计但无专属实施标准；3=提供专属因果推断与实施质量标准）。

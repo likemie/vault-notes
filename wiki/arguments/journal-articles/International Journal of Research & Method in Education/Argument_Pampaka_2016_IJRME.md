@@ -24,7 +24,6 @@ tags:
 - level/higher-ed
 related_concepts:
   - "[[Research Question]]"
-  - "[[Initial Teacher Training]]"
   - "[[Knowledge Transfer]]"
   - "[[Strategic Compliance]]"
 related_theories: []
@@ -32,6 +31,7 @@ related_methods:
   - "[[Randomised Controlled Trials]]"
   - "[[Meta-analysis]]"
   - "[[Implementation and Process Evaluation]]"
+  - "[[Intent-to-Treat Analysis]]"
   - "[[Improvement Science]]"
   - "[[Systematic Review]]"
 related_persons: []
@@ -44,7 +44,7 @@ sources:
 part_of: ''
 status: draft
 created: '2026-05-02'
-updated: 2026-10-23
+updated: 2026-12-06
 year: 2016
 doi: ""
 citation_aliases:
@@ -63,7 +63,7 @@ citation_aliases:
 
 > [!example] 核心论证
 > 1. **前提** 尽管 [[Education Endowment Foundation\|EEF]]（£125M）和美国 [[Department of Energy|DOE]] 等大量资助 [[Randomised Controlled Trials\|RCT]]，"至今很少有显著正向的教育实践在大规模上出现"
-> 2. **方法论进展有限** Spybrook et al.展示 CRT 精度十年间有所提高；Schweig & Pane 提供部分嵌套设计中 [[Initial Teacher Training\|ITT]] 分析的建模方案——但这些技术改进未必能解决根本问题
+> 2. **方法论进展有限** Spybrook et al.展示 CRT 精度十年间有所提高；Schweig & Pane 提供部分嵌套设计中 [[Intent-to-Treat Analysis\|ITT]] 分析的建模方案——但这些技术改进未必能解决根本问题
 > 3. **整合路径** Hanley et al.反对将 RCT 称为"金标准"因其暗示其他方法低劣，主张将[[Implementation and Process Evaluation\|过程评估]]整合进 RCT 以了解"谁在什么情境下通过什么方式受益"；Peterson 提出"什么有效 2.0"整合实验科学与[[Improvement Science\|改进科学]]
 > 4. **知识传播问题** Anwaruddin 通过教师参与维基讨论揭示"[[Knowledge Transfer\|知识转移]]模型"的问题，呼吁将教师视角纳入研究；Green et al.提出"超越综合影响链"框架将利益相关者置于[[Systematic Review\|系统综述]]核心
 > 5. **根本分歧在 agency** 正统方法假定所有能动性在政策和项目手中，追求"教师-proof"干预；替代方法将能动性分配给教师和本地因素；但双方都未将学习者视为具有能动性
@@ -74,7 +74,7 @@ citation_aliases:
 > - CRT 设计精度在过去十年间有所提高（Spybrook et al.），但 RCT 领域弥漫"萎靡感（malaise）"
 > - [[Implementation and Process Evaluation\|过程评估]]与 RCT 的整合可产生"更整体和丰富解释力的研究"（Hanley et al.，p.234）
 > - 教师需要时间犯错和学习，第一年实施新实践效果可能"更差"，仅测量"硬学习结果"可能误导
-> - 非合规（non-[[Strategic Compliance|compliance]]）是教育 RCT 中实际重要问题：[[Initial Teacher Training\|ITT]] 估计仅反映干预可获得性而非实际接受效果（Schweig & Pane，p.233）
+> - 非合规（non-[[Strategic Compliance|compliance]]）是教育 RCT 中实际重要问题：[[Intent-to-Treat Analysis\|ITT]] 估计仅反映干预可获得性而非实际接受效果（Schweig & Pane，p.233）
 
 > [!quote] 关键引用
 > > "至今很少有显著正向的教育实践在大规模上出现"

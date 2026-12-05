@@ -10,7 +10,7 @@ summary: "通过随机分配和变量控制建立因果关系的实验设计，�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 175
+method_related_count: 174
 method_related_level: 17
 method_related_stars: "💎💎💎💎💎⭐⭐"
 method_related_color: "#dcfce7"
@@ -58,7 +58,6 @@ related_concepts:
   - "[[Learning Gain]]"
   - "[[Research Question]]"
   - "[[Attrition]]"
-  - "[[Initial Teacher Training]]"
   - "[[Dependent Variable]]"
   - "[[Type I and Type II Errors]]"
   - "[[Preregistration]]"
@@ -290,7 +289,7 @@ updated: 2026-12-06
 > 3. **基线测量（[[Pre-test and Post-test\|前测]]）** 在干预前收集两组基线数据，检验组间协[[Variable\|变量]]平衡性（[[Baseline Standardized Mean Difference\|Baseline Equivalence]]）。
 > 4. **实施干预与保真度监控** 干预组接受标准化干预，对照组维持常态；全程依托[[Implementation and Process Evaluation\|实施与过程评估]]（IPE）监控保真度、适应性调整与受试污染。
 > 5. **后测与结局数据收集** 收集预设结局指标数据，严格核查[[Attrition\|样本流失]]（损耗）的总体比率与两组差异比率。
-> 6. **计量建模与统计推断** 计算标准化[[Effect Size\|效应量]]，在[[Hierarchical Linear Model\|多水平模型]]下估计意向治疗效应（[[Initial Teacher Training\|ITT]]），必要时补充[[Complier Average Causal Effect\|顺从者平均因果效应]]（CACE）并检验[[Statistical Significance\|统计显著性]]。
+> 6. **计量建模与统计推断** 计算标准化[[Effect Size\|效应量]]，在[[Hierarchical Linear Model\|多水平模型]]下估计意向治疗效应（[[Intent-to-Treat Analysis\|ITT]]），必要时补充[[Complier Average Causal Effect\|顺从者平均因果效应]]（CACE）并检验[[Statistical Significance\|统计显著性]]。
 
 > [!design-notation] 经典前测后测随机对照实验设计
 > 参与者随机分配至实验组与对照组，两组均接受前测与后测，仅实验组接受教育干预（[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16\|Cohen et al., 2011, p. 322]]）：

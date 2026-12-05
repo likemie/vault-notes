@@ -10,10 +10,10 @@ aliases:
 summary: "让学业未达标学生重复就读同一年级的制度性筛选实践；大规模实证与二阶元分析一致表明其具有持续的负向学业阻碍效应，属于证据基础匮乏却制度惯性深厚的表层教育筛选机制。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 14
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 8
+related_level: 0
+related_stars: "☆"
+related_color: "#e5e7eb"
 tags:
   - theme/grade-retention
   - theme/equity
@@ -23,30 +23,24 @@ tags:
   - metax
   - eef
 related_concepts:
-  - "[[Evidence-Based Education]]"
+  - "[[Tracking]]"
   - "[[Socioeconomic Status]]"
   - "[[Academic Achievement]]"
-  - "[[Tracking]]"
-  - "[[Class Size]]"
+  - "[[Evidence-Based Education]]"
 related_theories: []
-related_methods:
-  - "[[Meta-analysis]]"
-  - "[[Meta-meta-analysis]]"
+related_methods: []
 related_instruments: []
 related_persons:
-  - "[[John Hattie]]"
   - "[[Olaf Köller]]"
 related_facts:
-  - "[[PISA]]"
-  - "[[Pact for Educational Excellence]]"
   - "[[Grade Retention in French-Speaking Belgium]]"
 related_arguments:
-  - "[[Argument_Dachet_2021_ECNUROE]]"
   - "[[Argument_Koller_2014_WhatWorks]]"
+  - "[[Argument_Dachet_2021_ECNUROE]]"
 confidence: medium
 status: active
 created: 2026-05-24
-updated: 2026-11-24
+updated: 2026-12-06
 ---
 
 ---
@@ -248,3 +242,22 @@ updated: 2026-11-24
 >
 > > [!eef-errata] 1 条
 > > - ∑ **自动核算 · 研究数不一致** 页面“How secure is the evidence?”一节称纳入 95 项研究；参考文献列表为 94 条效应量，来自 80 项研究，合并效应量据后者计算。
+
+---
+
+> [!entry-map] 条目关联
+>
+> | 条目 | 类型 | 关系 |
+> |:-----|:-----|:-----|
+> | [[Tracking]] | 概念 | 同属学校层化筛选机制，两者均与社会经济背景隔离及教育不平等紧密关联。 |
+> | [[Socioeconomic Status]] | 概念 | 处境不利家庭与移民后代在留级筛选中承受不成比例的滞留风险。 |
+> | [[Academic Achievement]] | 概念 | 留级制度未能实现预期学业补偿，二阶元分析与追踪研究一致显示其具负向阻碍效应。 |
+> | [[Evidence-Based Education]] | 概念 | 留级政策在确凿负面证据下仍长期存续，凸显循证研究与制度惯性之间的张力。 |
+> | [[Grade Retention in French-Speaking Belgium]] | 事实 | 比利时法语区高留级率与渐进减半改革的典型政策案例（[[Argument_Dachet_2021_ECNUROE\|Dachet & Baye, 2021]]）。 |
+> | [[Olaf Köller]] | 人物 | 结合二阶元分析与德国 PISA 追踪数据证伪留级补偿假设的代表学者（[[Argument_Koller_2014_WhatWorks\|Köller, 2014]]）。 |
+
+---
+
+> [!evidence-grid-a|notitle] 相关研究索引
+> - [[Argument_Koller_2014_WhatWorks|Köller (2014)]] — 结合哈蒂二阶元分析（$d = -0.16$）与德国 PISA 追踪（Ehmke et al., 2010），证实留级属于未改善深层教学的表层负效筛选（pp. 27–28）。
+> - [[Argument_Dachet_2021_ECNUROE|Dachet and Baye (2021)]] — 综述多国实证证据并剖析比利时法语区《教育卓越公约》留级减半折中方案，揭示循证改革遭遇的政治与文化阻力（pp. 165, 169–174）。

@@ -7,7 +7,7 @@ title: "Argument_Fan_Song_Zhai_2024_RSEE"
 argument_key: "Argument_Fan_Song_Zhai_2024_RSEE"
 argument_display_title: "Education, science and technology, and talent integrated development: Evidence from China"
 argument_kind: "journal-article"
-argument_related_count: 18
+argument_related_count: 17
 argument_related_level: 1
 argument_related_stars: "⭐"
 argument_related_color: "#dbeafe"
@@ -36,7 +36,6 @@ related_concepts:
   - "[[Spatial Sortings]]"
   - "[[Causality]]"
   - "[[Cumulative Innovation]]"
-  - "[[Cooperative Integrated Reading and Composition]]"
   - "[[Document]]"
 related_theories:
   - "[[Coupling Coordination Theory]]"
@@ -57,7 +56,7 @@ sources:
 part_of:
 status: draft
 created: 2026-06-12
-updated: 2026-11-15
+updated: 2026-12-06
 ---
 ---
 > [!question]
@@ -295,7 +294,7 @@ updated: 2026-11-15
 > **RL 与 D 的组合解读** 东部省份典型表现为低 RL + 低 D（稳定少动、方向一致）——"高质量稳态"；西部部分省份可能高 RL + 高 D（波动活跃、方向反复）——"低质量扰动"。两者的结合可以区分"稳健进步"和"无效波动"。
 
 > [!chain-link] 移动方向：协同增长与协同衰退的空间格局
-> 移动方向通过象限法划分：$0^\[[Cooperative Integrated Reading and Composition\|CIRC]]$–$90^\circ$ 为本地与邻域协同正向增长（自身进步 + 邻居进步）；$90^\circ$–$180^\circ$ 和 $270^\circ$–$360^\circ$ 为非协同增长（自身与邻居方向背离）；$180^\circ$–$270^\circ$ 为协同负向增长（自身退步 + 邻居退步）。30 个省份的 LISA 时空路径移动方向呈现清晰的三类分化：
+> 移动方向通过象限法划分：$0^\circ$–$90^\circ$ 为本地与邻域协同正向增长（自身进步 + 邻居进步）；$90^\circ$–$180^\circ$ 和 $270^\circ$–$360^\circ$ 为非协同增长（自身与邻居方向背离）；$180^\circ$–$270^\circ$ 为协同负向增长（自身退步 + 邻居退步）。30 个省份的 LISA 时空路径移动方向呈现清晰的三类分化：
 >
 > | 增长类型 | 象限范围 | 数量 | 省份 | 空间分布 |
 > |----------|----------|------|------|----------|

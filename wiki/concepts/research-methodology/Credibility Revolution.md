@@ -23,7 +23,6 @@ related_concepts:
   - "[[External Validity]]"
   - "[[Causality]]"
   - "[[Variable]]"
-  - "[[Initial Teacher Training]]"
   - "[[Reliability]]"
   - "[[Research Tool]]"
   - "[[Innovation Ecosystem]]"
@@ -42,6 +41,7 @@ related_methods:
   - "[[Random Assignment]]"
   - "[[Natural Experiment]]"
   - "[[Quasi-Experimental Designs]]"
+  - "[[Intent-to-Treat Analysis]]"
   - "[[Meta-regression]]"
   - "[[Instrumental Variables]]"
   - "[[Experimental Research]]"
@@ -62,7 +62,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-31
-updated: 2026-11-11
+updated: 2026-12-06
 ---
 
 ---
@@ -91,7 +91,7 @@ updated: 2026-11-11
 > |---|---|---|---|
 > | **外生性来源** | 假设控制所有可观测变量后误差项外生 | 由研究者通过物理或算法随机化强制分配 | 现实中外生政策截断、行政划线或自然偶发事件 |
 > | **混杂因素控制** | 仅能消除可观测变量，无法防范不可观测遗漏 | 理论上在组间平衡所有可观测与不可观测特征 | 在临界点或特定平行趋势假设下消除不可观测偏误 |
-> | **因果效应性质** | 条件相关系数，易受遗漏变量偏差污染 | 总体平均处理效应（Average Treatment Effect, [[Advanced Technological Education\|ATE]]）或意向治疗效应（Intention-to-Treat, [[Initial Teacher Training\|ITT]]） | 断点附近的局部平均处理效应（LATE） |
+> | **因果效应性质** | 条件相关系数，易受遗漏变量偏差污染 | 总体平均处理效应（Average Treatment Effect, [[Advanced Technological Education\|ATE]]）或意向治疗效应（Intention-to-Treat, [[Intent-to-Treat Analysis\|ITT]]） | 断点附近的局部平均处理效应（LATE） |
 > | **适用边界** | 样本易获取，涵盖范围广，但因果推断可[[Reliability\|信度]]弱 | 成本高昂且面临伦理法律限制，适用题域窄 | 依赖特定制度截断的存在，外部推广需审慎 |
 
 ---

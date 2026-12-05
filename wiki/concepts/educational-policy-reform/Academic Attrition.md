@@ -27,7 +27,6 @@ related_concepts:
   - "[[Grade Retention]]"
   - "[[Internal Validity]]"
   - "[[Causality]]"
-  - "[[Initial Teacher Training]]"
   - "[[Differentiated Instruction]]"
   - "[[Alienation]]"
   - "[[Academic Achievement]]"
@@ -44,6 +43,7 @@ related_theories:
   - "[[Human Capital Theory]]"
   - "[[Panopticism]]"
 related_methods:
+  - "[[Intent-to-Treat Analysis]]"
   - "[[Meta-analysis]]"
   - "[[Effect Size]]"
 related_instruments: []
@@ -75,7 +75,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-18
-updated: 2026-11-18
+updated: 2026-12-06
 ---
 
 ---
@@ -107,7 +107,7 @@ updated: 2026-11-18
 > | **分析对象** | 真实受教育者（在校中小学生 / 大学生） | 科学实验或追踪调查的样本被试（Subjects） | 达不到升学学术标准的在读学生 |
 > | **核心危机** | 受教育权实质剥夺、[[Human Capital Theory\|人力资本]]中断、社会司法卷入 | 组间随机基线失衡、[[Internal Validity\|内部效度]]破坏、因果偏误 | 污名化标签、自尊心受挫、长期辍学风险激增 |
 > | **典型诱因** | 排斥性管教、应试问责推挤、贫困与学业无力感 | 随访失联、搬迁、被试疲劳、干预负担过重 | 统考不及格、阅读达标红线（如三年级保级法） |
-> | **应对机制** | 恢复性实践、ABC 辍学预警干预、社会情感支持 | 意向性治疗分析（[[Initial Teacher Training\|ITT]]）、基线等值核验、插补法 | 早期精准辅导、[[Differentiated Instruction\|差异化教学]]、多级干预反应系统 |
+> | **应对机制** | 恢复性实践、ABC 辍学预警干预、社会情感支持 | 意向性治疗分析（[[Intent-to-Treat Analysis\|ITT]]）、基线等值核验、插补法 | 早期精准辅导、[[Differentiated Instruction\|差异化教学]]、多级干预反应系统 |
 
 ---
 

@@ -43,18 +43,17 @@ sources:
   - "[[sources/Sanders_2021_EEF/Sanders_2021_EEF|Sanders_2021_EEF]]"
 related_concepts:
   - "[[Free School Meals]]"
-  - "[[Initial Teacher Training]]"
   - "[[Variable]]"
 status: "active"
 created: "2026-10-28"
-updated: 2026-10-30
+updated: 2026-12-06
 subtype: "report"
 publication_type: "report"
 title: "Argument_Sanders_2021_EEF"
 argument_key: "Argument_Sanders_2021_EEF"
 argument_display_title: "Visible Classroom: Re-grant evaluation report"
 argument_kind: "report"
-argument_related_count: 16
+argument_related_count: 15
 argument_related_level: 1
 argument_related_stars: "⭐"
 argument_related_color: "#dcfce7"
@@ -75,7 +74,7 @@ issuing_organization: "[[Education Endowment Foundation]]"
 > | 方法 | 实施与解释 |
 > | --- | --- |
 > | [[Cluster Randomized Trials\|集群随机试验]]（Cluster Randomized Trial） | 学校随机进入干预或常规教学组；按校级免费校餐资格比例、2010—2011 年第一关键阶段成绩及名额准入方式分层，交付团队不参与分配。 |
-> | [[Intent-to-Treat Analysis\|意向治疗分析]]（Intention-to-Treat Analysis，[[Initial Teacher Training\|ITT]]） | [[Ordinary Least Squares\|普通最小二乘回归]]控制分层[[Variable\|变量]]和学生第一关键阶段成绩，[[Standard Error\|标准误]]按学校聚类；按入组年级分别估计，以调整后的回归系数和未调整总方差计算 Hedges g。 |
+> | [[Intent-to-Treat Analysis\|意向治疗分析]]（Intention-to-Treat Analysis，ITT） | [[Ordinary Least Squares\|普通最小二乘回归]]控制分层[[Variable\|变量]]和学生第一关键阶段成绩，[[Standard Error\|标准误]]按学校聚类；按入组年级分别估计，以调整后的回归系数和未调整总方差计算 Hedges g。 |
 > | 亚组与敏感性分析 | 免费校餐资格按[[National Pupil Database\|国家学生数据库]]（National Pupil Database，NPD）的 EVERFSM_6_P 指标界定；缺失基线按学校均值插补，再排除缺失基线学生复核。 |
 > | [[Complier Average Causal Effect\|顺从者平均因果效应]]（Complier Average Causal Effect，CACE） | 以[[Random Assignment\|随机分组]]为工具，用两阶段最小二乘估计依从效应；累计至少十次录课或第二年至少五次视为达标。 |
 > | [[Semi-structured Interview\|半结构化访谈]]（Semi-structured Interview） | 目的抽样覆盖教师和导师的不同角色与参与程度，逐行编码后组织主题，辅以培训观察及材料审阅。 |

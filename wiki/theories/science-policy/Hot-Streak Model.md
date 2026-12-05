@@ -8,7 +8,7 @@ aliases:
 summary: "由刘路（Lu Liu）与汪洋、Ludo Waltman、C. Lee Giles 与王大顺（Dashun Wang, 2018）提出的创造性职业生涯时序动力学理论；在平稳基线学术表现之上引入局部持续的高位激发状态，解释顶尖代表作在生涯序列中显著成簇出现（前后紧邻概率达随机预期的 1.57 倍）的经验事实，并与代表作在整体生命周期中的随机影响规律统一起来。"
 type: theory
 theory_field: "science-policy"
-theory_related_count: 29
+theory_related_count: 28
 theory_related_level: 2
 theory_related_stars: "⭐⭐"
 theory_related_color: "#e0e7ff"
@@ -23,7 +23,6 @@ related_concepts:
   - "[[Comparative Education as a Cross-Sectional Area]]"
   - "[[Hot Streak]]"
   - "[[Emergence]]"
-  - "[[Career Collective Impact]]"
   - "[[Variable]]"
   - "[[Exploration-Exploitation in Science]]"
   - "[[Research Question]]"
@@ -56,7 +55,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-30
-updated: 2026-11-11
+updated: 2026-12-06
 ---
 
 ---
@@ -108,7 +107,7 @@ updated: 2026-11-11
 
 > [!dev-timeline] 理论版本与贡献
 > - **2018 — 热手模型在《自然》正式确立** 刘路与王大顺等人证实爆发期现象在科研、美术与影视领域具有高度普遍性，揭示出约 90% 的个体经历至少一次爆发期，且大多具备终身唯一性，平均持续 4 至 5 年（科学领域约为 3.7 年）。[[Argument_Liu_2018_Nature|(Liu et al., 2018, pp. 396–399)]]
-> - **2018 — 与微观引文动力学结合推导长程累积影响力** 刘路等将爆发期双状态模型与 WSB 引文动力学模型结合，推导出个体学术影响力长程演化的闭式解析解 $[[Career Collective Impact|g(t)]] = g_0(t) + \Delta g(t)$，证实爆发期增量贡献项 $\Delta g(t)$ 解释了个体之间生涯累积影响力的绝大部分方差。[[Argument_Liu_2018_Nature|(Liu et al., 2018, pp. 398–399)]]
+> - **2018 — 与微观引文动力学结合推导长程累积影响力** 刘路等将爆发期双状态模型与 WSB 引文动力学模型结合，推导出个体学术影响力长程演化的闭式解析解 $g(t) = g_0(t) + \Delta g(t)$，证实爆发期增量贡献项 $\Delta g(t)$ 解释了个体之间生涯累积影响力的绝大部分方差。[[Argument_Liu_2018_Nature|(Liu et al., 2018, pp. 398–399)]]
 > - **2021 — 探索－利用机制的引入** 王大顺与[[Albert-László Barabási|巴拉巴西]]在专著中披露后续机制探索，指出跨学科广泛涉猎（Exploration）继之以特定方向深度聚焦（Exploitation）的组合策略，是预测学术爆发期开启的关键因果中介。[[Argument_Wang_Barabasi_2021_Cambridge_Unit03|(Wang & Barabási, 2021, pp. 77–78)]]
 > - **2021 — 科学资助与基金时序反思** 将热手模型应用于[[National Institutes of Health|美国国立卫生研究院]]（NIH）R01 资助审查，揭示基金往往滞后于爆发期而非诱发爆发期的体制性滞后特征。[[Argument_Wang_Barabasi_2021_Cambridge_Unit03|(Wang & Barabási, 2021, pp. 78–79)]]
 

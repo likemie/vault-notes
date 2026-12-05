@@ -2254,5 +2254,93 @@
       "sentence": "**“知晓你的影响”循证自助原则** 面对公共话语中日益泛化模糊的证据概念，哈蒂采取折中综合立场，将严格实验—对照组设计与教师反思性自我观察相结合，高度重视教师的经验自助：以“知晓你的影响！”",
       "target": "wiki/concepts/research-methodology/Discourse.md"
     }
+  ],
+  "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch08.md": [
+    {
+      "sentence": "$$SEM = \\frac{SD_{s}}{\\sqrt{N}}$$",
+      "target": "wiki/methods/quantitative/Causal Modeling.md"
+    }
+  ],
+  "wiki/arguments/journal-articles/Contemporary Educational Psychology/Argument_Trautwein_2007_CEP.md": [
+    {
+      "sentence": "模型自由估计了 3 道反向计分题的残差相关以控制方法因子，模型拟合优度极佳（卡方自由度比 $\\chi^2(115) = 478.47$，Tucker-Lewis 指数 $\\text{TLI} = .952$，近似误差均方根 Root Mean Square Error of Approximation $\\text{RMSEA} = .033$，标准化残差均方根 Standardized Root Mean Square Residual $\\text{SRMR} = .025$）。",
+      "target": "wiki/methods/quantitative/Model Fit Indices in SEM and CFA.md"
+    }
+  ],
+  "wiki/arguments/journal-articles/Regional Science and Environmental Economics/Argument_Fan_Song_Zhai_2024_RSEE.md": [
+    {
+      "sentence": "移动方向通过象限法划分：$0^\\circ$–$90^\\circ$ 为本地与邻域协同正向增长（自身进步 + 邻居进步）；$90^\\circ$–$180^\\circ$ 和 $270^\\circ$–$360^\\circ$ 为非协同增长（自身与邻居方向背离）；$180^\\circ$–$270^\\circ$ 为协同负向增长（自身退步 + 邻居退步）。",
+      "target": "wiki/concepts/instruction-pedagogy/Cooperative Integrated Reading and Composition.md"
+    }
+  ],
+  "wiki/concepts/research-methodology/Critique of Effect Size.md": [
+    {
+      "sentence": "$$d = \\frac{M_{\\text{后测}} - M_{\\text{前测}}}{SD_{\\text{变化}}}$$",
+      "target": "wiki/methods/quantitative/Pre-test and Post-test.md"
+    }
+  ],
+  "wiki/methods/quantitative/Fixed-Effect Model.md": [
+    {
+      "sentence": "$$D = \\frac{\\sum_{j=1}^m W_j d_j}{\\sum_{j=1}^m W_j}, \\quad W_j = \\frac{1}{v_{d_j}} = \\sum_{i=1}^{k_j} w_{ji} \\tag{二级跨层逆方差加权}$$",
+      "target": "wiki/methods/quantitative/Inverse-Variance Weighting.md"
+    }
+  ],
+  "wiki/methods/quantitative/LISA Time Path.md": [
+    {
+      "sentence": "对每个单元计算起点到终点的向量 $\\vec{v}_i = (z_{i,T} - z_{i,1}, Wz_{i,T} - Wz_{i,1})$，求其方向角 $\\theta_i = \\arctan2(\\Delta Wz, \\Delta z)$，$\\theta_i \\in [-180^\\circ, 180^\\circ]$。",
+      "target": "wiki/concepts/instruction-pedagogy/Cooperative Integrated Reading and Composition.md"
+    }
+  ],
+  "wiki/methods/quantitative/Measurement Invariance.md": [
+    {
+      "sentence": "$$\\Delta\\text{CFI} = \\text{CFI}_{\\text{restricted}} - \\text{CFI}_{\\text{base}}, \\quad \\Delta\\text{RMSEA} = \\text{RMSEA}_{\\text{restricted}} - \\text{RMSEA}_{\\text{base}}$$",
+      "target": "wiki/methods/quantitative/Model Fit Indices in SEM and CFA.md"
+    }
+  ],
+  "wiki/methods/quantitative/Scale Development.md": [
+    {
+      "sentence": "**独立样本 2 施测与验证性因子分析（CFA）** 收集独立样本 2（$N \\ge 200\\sim300$），拟合并对比单因子、一阶多因子与二阶因子模型，评估拟合指数（$\\chi^2/df, \\text{RMSEA}, \\text{CFI}$）。",
+      "target": "wiki/methods/quantitative/Model Fit Indices in SEM and CFA.md"
+    },
+    {
+      "sentence": "**等值性检验过度拒绝** 在大样本下避免仅依赖 $\\Delta\\chi^2$ 差异检验，应全面依据 $\\lvert\\Delta\\text{CFI}\\rvert \\le .010$ 与 $\\Delta\\text{RMSEA} \\le .015$ 进行稳健判据。",
+      "target": "wiki/methods/quantitative/Model Fit Indices in SEM and CFA.md"
+    }
+  ],
+  "wiki/methods/quantitative/Standard Error.md": [
+    {
+      "sentence": "$$\\text{SEM} = \\frac{\\text{SD}_s}{\\sqrt{N}}$$",
+      "target": "wiki/methods/quantitative/Causal Modeling.md"
+    }
+  ],
+  "wiki/arguments/journal-articles/SAGE Open/Argument_Kazanci_Tinmaz_Sezgin_2023_SO.md": [
+    {
+      "sentence": "**$\\chi^2/df = 1.94, \\text{CFI} = 0.94, \\text{RMSEA} = 0.060$** 一阶四因子修正模型的 CFA 拟合参数。",
+      "target": "wiki/methods/quantitative/Model Fit Indices in SEM and CFA.md"
+    }
+  ],
+  "wiki/concepts/science-policy/Citation Prediction Envelope.md": [
+    {
+      "sentence": "(2018) — 在跨学科科学家生涯累积引文轨迹 $g(t)$ 的理论拟合中，运用高斯噪声构建预测不确定性包络（Uncertainty Envelope），证实真实生涯轨迹覆盖比例峰值接近 1.0，全面超越平稳零模型。",
+      "target": "wiki/concepts/science-policy/Career Collective Impact.md"
+    }
+  ],
+  "wiki/instruments/rubrics/GROOVE.md": [
+    {
+      "sentence": "**运行 GROOVE 自动化宏程序** 启动 GROOVE 工具，自动计算整体 $CCA$ 与所有成对组合的 $CCA_{ij}$ 指数，并生成四色重叠热力图。",
+      "target": "wiki/methods/quantitative/Corrected Covered Area.md"
+    }
+  ],
+  "wiki/methods/quantitative/Meta-meta-analysis.md": [
+    {
+      "sentence": "(2026) 基于《可见的学习》证据库中的 156 项一阶教育元分析，通过专家仲裁校准确立金标准，系统评估了三大前沿大语言模型（Gemini 2.5 Pro、GPT-4.1、GPT-o3）自动提取效应量、研究数与样本量的准确性（$\\text{ICC} = 0.96–0.97$），确立大模型提取达到人类专家水准并为人机混合验证提供范式。",
+      "target": "wiki/methods/quantitative/Intraclass Correlation Coefficient.md"
+    }
+  ],
+  "wiki/theories/science-policy/Hot-Streak Model.md": [
+    {
+      "sentence": "**2018 — 与微观引文动力学结合推导长程累积影响力** 刘路等将爆发期双状态模型与 WSB 引文动力学模型结合，推导出个体学术影响力长程演化的闭式解析解 $g(t) = g_0(t) + \\Delta g(t)$，证实爆发期增量贡献项 $\\Delta g(t)$ 解释了个体之间生涯累积影响力的绝大部分方差。",
+      "target": "wiki/concepts/science-policy/Career Collective Impact.md"
+    }
   ]
 }

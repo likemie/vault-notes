@@ -5,7 +5,7 @@ aliases:
 summary: "在研究开始前公开登记研究设计、结果测量和分析计划的做法，用于减少事后调整、选择性报告和可疑研究实践。"
 type: concept
 domain: "research-methodology"
-related_count: 66
+related_count: 65
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -30,7 +30,6 @@ related_concepts:
   - "[[Counterfactual]]"
   - "[[Variable]]"
   - "[[External Validity]]"
-  - "[[Initial Teacher Training]]"
   - "[[Business as Usual]]"
   - "[[Implementation Fidelity]]"
   - "[[Replication in Education Research]]"
@@ -92,7 +91,7 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-05-02'
-updated: 2026-11-15
+updated: 2026-12-06
 ---
 
 ---
@@ -136,7 +135,7 @@ updated: 2026-11-15
 > [!feature] 预注册的核心要素体系
 > - **研究设计与[[Random Assignment\|随机化]]方案** 明确界定[[Experimental Research|实验设计]]（如[[Cluster Randomized Trials\|整群随机试验]]、阶梯楔形设计）、分配单位（学生、班级、学校）、随机化序列生成机制以及[[Sample Size Determination\|样本量]]与最小可测[[Effect Size\|效应量]]（MDES）规划。[[Argument_Wolf_2020_JREE\|(Wolf et al., 2020, pp. 443–444)]]; [[Argument_Edovald_Nevill_2021_ECNUROE\|(Edovald & Nevill, 2021, p. 51)]]
 > - **主要与次要结果[[Variable\|变量]]界定** 预先声明主要学业产出指标（强制要求具有高[[External Validity\|外部效度]]的独立标准化考试）与次要探索性指标，杜绝在多重测量中后验挑拣显著变量（cherry-picking）。[[Argument_Wolf_2020_JREE\|(Wolf et al., 2020, p. 443)]]; [[Argument_Edovald_Nevill_2021_ECNUROE\|(Edovald & Nevill, 2021, p. 54)]]
-> - **[[Statistical Analysis Plan\|统计分析计划]]（Statistical Analysis Plan，SAP）** 预先详述最终计量模型、[[Covariate Adjustment\|协变量控制]]准则、班级聚类效应调整（Demack, 2019）、缺失值多重插补或完全用例假定，以及[[Intent-to-Treat Analysis\|意向性分析]]（[[Intent-to-Treat Analysis]]，[[Initial Teacher Training\|ITT]]）规程。[[Argument_Edovald_Nevill_2021_ECNUROE\|(Edovald & Nevill, 2021, pp. 51–53)]]
+> - **[[Statistical Analysis Plan\|统计分析计划]]（Statistical Analysis Plan，SAP）** 预先详述最终计量模型、[[Covariate Adjustment\|协变量控制]]准则、班级聚类效应调整（Demack, 2019）、缺失值多重插补或完全用例假定，以及[[Intent-to-Treat Analysis\|意向性分析]]（[[Intent-to-Treat Analysis]]，ITT）规程。[[Argument_Edovald_Nevill_2021_ECNUROE\|(Edovald & Nevill, 2021, pp. 51–53)]]
 > - **[[Counterfactual\|反事实]]对照条件描述** 详尽阐述对照组的具体活动，明确对照组是纯粹[[Business as Usual\|常态教学]]（business as usual）还是接受替代干预，防止反事实模糊掩盖真实效应。[[Argument_Wolf_2020_JREE\|(Wolf et al., 2020, p. 444)]]
 > - **[[Implementation Fidelity\|实施保真度]]与过程测量计划** 预先设计[[Implementation and Process Evaluation\|实施与过程评估]]（IPE）框架，包括干预核心活性成分界定、干预剂量记录、出勤追踪、[[Classroom Observation|课堂观察]]编码及污染排查规程。[[Argument_Edovald_Nevill_2021_ECNUROE\|(Edovald & Nevill, 2021, pp. 53–54)]]
 

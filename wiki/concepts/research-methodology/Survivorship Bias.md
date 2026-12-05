@@ -9,7 +9,7 @@ aliases:
 summary: "在数据采集与统计推断中仅纳入经历筛选机制存留下来的成功样本，系统性忽略被淘汰或失败的样本，导致因果推断失真与反事实推断倒错的选择性偏倚"
 type: concept
 domain: "research-methodology"
-related_count: 24
+related_count: 23
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -24,7 +24,6 @@ related_concepts:
   - "[[Attrition]]"
   - "[[Counterfactual]]"
   - "[[Preregistration]]"
-  - "[[Initial Teacher Training]]"
   - "[[Early-Career Researchers]]"
   - "[[Variable]]"
 related_theories: []
@@ -51,7 +50,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-31
-updated: 2026-11-05
+updated: 2026-12-06
 ---
 
 ---
@@ -80,7 +79,7 @@ updated: 2026-11-05
 > |---|---|---|---|
 > | **数据生成机制** | 经历竞争或自然淘汰后仅可见成功存续者 | 期刊编辑与审稿人偏好接收统计显著的正面结果 | 追踪实验中部分受试者非随机退出导致组间失衡 |
 > | **样本遗漏类型** | 未返航战机、被拒资助申请、离开学术界的学者 | 零结果或负向效应的研究报告、未投递的手稿 | [[Pre-test and Post-test\|后测]]阶段失访的干预组或对照组受试对象 |
-> | **典型应对策略** | 采集全量申请档案并结合准实验[[Counterfactual\|反事实]]设计 | 建立试验[[Preregistration\|预注册]]库与[[Funnel Plot\|漏斗图]][[Trim and Fill Method\|剪补法]]校正 | [[Intent-to-Treat Analysis\|意向治疗分析]]（Intention-to-Treat, [[Initial Teacher Training\|ITT]]）与逆概率加权补齐 |
+> | **典型应对策略** | 采集全量申请档案并结合准实验[[Counterfactual\|反事实]]设计 | 建立试验[[Preregistration\|预注册]]库与[[Funnel Plot\|漏斗图]][[Trim and Fill Method\|剪补法]]校正 | [[Intent-to-Treat Analysis\|意向治疗分析]]（Intention-to-Treat, ITT）与逆概率加权补齐 |
 
 ---
 

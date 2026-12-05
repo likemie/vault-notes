@@ -43,7 +43,6 @@ related_concepts:
   - "[[Evidence-Based Education]]"
   - "[[International Education]]"
   - "[[Variable]]"
-  - "[[Initial Teacher Training]]"
   - "[[Educational Brokerage Agency]]"
 related_facts:
   - "[[The Royal Society]]"
@@ -59,10 +58,11 @@ related_methods:
   - "[[Multi-Arm Trial]]"
   - "[[Randomised Controlled Trials]]"
   - "[[Effect Size]]"
+  - "[[Intent-to-Treat Analysis]]"
 confidence: high
 status: completed
 created: 2026-08-22
-updated: 2026-11-03
+updated: 2026-12-06
 ---
 
 > [!def] Deficit Model of Science Communication
@@ -205,7 +205,7 @@ updated: 2026-11-03
 >
 > | 研究 | 样本与情境 | 研究设计 | [[Variable\|变量]]或指标 | 原始统计结果（无[[Effect Size\|效应量]]） | 不确定性或显著性 | 解释边界 |
 > |---|---|---|---|---|---|---|
-> | [[Argument_Gough_2022_EvidenceOnEIPP\|Gough et al. (2022)]] | 英格兰 800 余所小学、数千名教师与数万名学童（EEF 识字八爪鱼试验，Lord et al., 2017） | [[Multi-Arm Trial\|多臂随机对照试验]]（[[Randomised Controlled Trials\|RCT]]）与 [[Initial Teacher Training\|ITT]] 分析 | 纸质手册、电子通讯及专栏推送对 KS2 统考成绩的影响 | 各单向推送干预组与对照组学业产出差异为 0 | 不具统计学显著性（$p > .05$） | 证实脱离组织支持与深度互动的孤立信息传播无法转化为实践改进（p. 152） |
+> | [[Argument_Gough_2022_EvidenceOnEIPP\|Gough et al. (2022)]] | 英格兰 800 余所小学、数千名教师与数万名学童（EEF 识字八爪鱼试验，Lord et al., 2017） | [[Multi-Arm Trial\|多臂随机对照试验]]（[[Randomised Controlled Trials\|RCT]]）与 [[Intent-to-Treat Analysis\|ITT]] 分析 | 纸质手册、电子通讯及专栏推送对 KS2 统考成绩的影响 | 各单向推送干预组与对照组学业产出差异为 0 | 不具统计学显著性（$p > .05$） | 证实脱离组织支持与深度互动的孤立信息传播无法转化为实践改进（p. 152） |
 
 ---
 

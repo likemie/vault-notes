@@ -59,7 +59,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-08-28
-updated: 2026-11-11
+updated: 2026-12-06
 ---
 
 ---
@@ -116,7 +116,7 @@ updated: 2026-11-11
 > **数学直觉** 只有当两组的斜率（$\boldsymbol{\Lambda}_1 = \boldsymbol{\Lambda}_2$）与截距（$\boldsymbol{\tau}_1 = \boldsymbol{\tau}_2$）完全相同时，观测指标均值的差异（$\bar{\boldsymbol{x}}_1 - \bar{\boldsymbol{x}}_2$）才完全等于潜变量真实均值的差异（$\boldsymbol{\kappa}_1 - \boldsymbol{\kappa}_2$）。否则，观测得分的组间差异将被不同组别的截距偏倚（$\boldsymbol{\tau}_1 - \boldsymbol{\tau}_2$）严重污染。
 
 > [!formula-step] 公式步骤二　嵌套模型拟合改变量决策公式（Cheung & Rensvold 与 Chen 标准）
-> $$\Delta\text{[[Model Fit Indices in SEM and CFA\|CFI]]} = \text{CFI}_{\text{restricted}} - \text{CFI}_{\text{base}}, \quad \Delta\text{RMSEA} = \text{RMSEA}_{\text{restricted}} - \text{RMSEA}_{\text{base}}$$
+> $$\Delta\text{CFI} = \text{CFI}_{\text{restricted}} - \text{CFI}_{\text{base}}, \quad \Delta\text{RMSEA} = \text{RMSEA}_{\text{restricted}} - \text{RMSEA}_{\text{base}}$$
 >
 > **为什么不用传统卡方差（$\Delta\chi^2$）检验** 
 > 传统卡方差异检验对[[Sample Size Determination\|样本量]]极度敏感。在大样本（$N > 200$）下，哪怕参数仅存在微不足道的微弱差异，$\Delta\chi^2$ 也会呈统计学显著（$p < .05$），从而导致严重的过度拒绝（Type I 错误膨胀）。因此，现代心理测量学全面采用实际拟合指数的改变量作为稳健决策标准。

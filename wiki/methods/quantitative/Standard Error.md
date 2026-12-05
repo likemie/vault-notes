@@ -10,7 +10,7 @@ summary: "度量样本统计量抽样分布离散度与估计精度的核心统�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 30
+method_related_count: 31
 method_related_level: 3
 method_related_stars: "💎"
 method_related_color: "#dcfce7"
@@ -57,10 +57,11 @@ related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch08]]"
   - "[[Argument_Wecker_2016_ZfE]]"
   - "[[Argument_Chen_2025_HSSC]]"
+  - "[[Argument_Pant_2014_VisibleEvidence]]"
 confidence: high
 status: completed
 created: 2026-06-22
-updated: 2026-12-04
+updated: 2026-12-06
 ---
 
 ---
@@ -119,7 +120,7 @@ updated: 2026-12-04
 > ```
 
 > [!formula-step] 步骤一　单样本均值的标准误（SEM）与边际收益递减
-> $$\text{[[Causal Modeling|SEM]]} = \frac{\text{SD}_s}{\sqrt{N}}$$
+> $$\text{SEM} = \frac{\text{SD}_s}{\sqrt{N}}$$
 >
 > **这个公式在做什么** 接收样本数据的离散标准差 $\text{SD}_s$ 与[[Sample Size Determination|样本量]] $N$，计算样本均值[[Sampling Error|抽样分布]]的理论标准差，输出样本均值的估计精度。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch08|(Cohen et al., 2011, Ch. 8, pp. 150–151)]]
 >

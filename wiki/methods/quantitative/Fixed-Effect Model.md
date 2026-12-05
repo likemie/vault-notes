@@ -73,7 +73,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-06-08
-updated: 2026-11-11
+updated: 2026-12-06
 ---
 
 ---
@@ -151,7 +151,7 @@ updated: 2026-11-11
 
 > [!formula-step] 公式步骤　两级固定效应代数等价性证明
 > $$d_j = \frac{\sum_{i=1}^{k_j} w_{ji} d_{ji}}{\sum_{i=1}^{k_j} w_{ji}}, \quad v_{d_j} = \frac{1}{\sum_{i=1}^{k_j} w_{ji}} \tag{一级元分析内部加权}$$
-> $$D = \frac{\sum_{j=1}^m W_j d_j}{\sum_{j=1}^m W_j}, \quad W_j = \frac{1}{v_{d_j}} = \sum_{i=1}^{k_j} w_{ji} \tag{二级跨层[[Inverse-Variance Weighting|逆方差加权]]}$$
+> $$D = \frac{\sum_{j=1}^m W_j d_j}{\sum_{j=1}^m W_j}, \quad W_j = \frac{1}{v_{d_j}} = \sum_{i=1}^{k_j} w_{ji} \tag{二级跨层逆方差加权}$$
 >
 > 将一级效应量 $d_j$ 与二级权重 $W_j$ 代入二级公式，分子分母完美展开相约：
 > $$D = \frac{\sum_{j=1}^m \left(\sum_{i=1}^{k_j} w_{ji}\right) \left[\frac{\sum_{i=1}^{k_j} w_{ji} d_{ji}}{\sum_{i=1}^{k_j} w_{ji}}\right]}{\sum_{j=1}^m \left(\sum_{i=1}^{k_j} w_{ji}\right)} = \frac{\sum_{j=1}^m \sum_{i=1}^{k_j} w_{ji} d_{ji}}{\sum_{j=1}^m \sum_{i=1}^{k_j} w_{ji}} = \bar{d}$$

@@ -81,7 +81,7 @@ related_theories:
 related_persons: []
 status: draft
 created: 2026-08-26
-updated: 2026-11-15
+updated: 2026-12-06
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Kazanci_Tinmaz_Sezgin_2023_SO"
@@ -373,7 +373,7 @@ journal: "SAGE Open"
 > [!stat-cards]- 核心数据
 > - **$62.602\%$** EFA 4 因子解释的总方差（技能 $46.90\%$，态度 $7.20\%$，使用 $4.60\%$，意识 $3.80\%$）。
 > - **$\alpha = .94, \omega = .95$** 20 题 RLS 总量表的 [[Cronbach's Alpha\|Cronbach's α]] 与 [[McDonald's Omega\|McDonald's ω]] 复合[[Reliability\|信度]]。
-> - **$\chi^2/df = 1.94, \text{[[Model Fit Indices in SEM and CFA\|CFI]]} = 0.94, \text{RMSEA} = 0.060$** 一阶四因子修正模型的 [[Confirmatory Factor Analysis\|CFA]] 拟合参数。
+> - **$\chi^2/df = 1.94, \text{CFI} = 0.94, \text{RMSEA} = 0.060$** 一阶四因子修正模型的 [[Confirmatory Factor Analysis\|CFA]] 拟合参数。
 > - **$\Delta\text{CFI} \le .003, \Delta\text{RMSEA} \le .003$** 跨性别严格等值性检验指标。
 > - **$\eta^2 = .056$ / $\eta^2 = .046$** 开展科研对技能、追踪期刊对使用的最大[[Analysis of Variance\|方差分析]]主效应。
 

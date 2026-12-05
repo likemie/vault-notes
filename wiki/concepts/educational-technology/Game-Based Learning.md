@@ -3,7 +3,7 @@ title: Game-Based Learning
 aliases:
   - 基于游戏的学习
   - 游戏化学习
-summary: "Visible Learning MetaX 因素游戏化学习、英语二语游戏化学习、语言游戏化学习、数学游戏化学习、科学游戏化学习、电子游戏的条目，归属技术、学校与校外策略 › 游戏化；目前只收录 MetaX 元分析汇总数据，概念界定待补充。"
+summary: "将游戏机制、规则挑战或数字游戏环境融入学科教学与训练活动的教学取向；在《可见的学习》中呈现中等至显著加速效应（德语版附录 d = 0.50，MetaX 六组子因素汇总 d = 0.28–1.04），尤其在语言、科学与数学领域表现突出。"
 type: concept
 domain: "educational-technology"
 related_count: 0
@@ -20,10 +20,33 @@ related_persons: []
 related_facts: []
 related_arguments: []
 confidence: medium
-status: draft
+status: active
 created: 2026-10-22
-updated: 2026-10-22
+updated: 2026-12-06
 ---
+
+---
+
+> [!def] Game-Based Learning
+> **基于游戏的学习（Game-Based Learning，又称游戏化学习，德译作 *Spielförderung*）** 指将游戏机制、互动规则、情境模拟或数字电子游戏融入教学过程，以激发学习投入并促进知识掌握、问题解决与批判性思维发展的教学策略。在[[John Hattie|约翰·哈蒂]]（John Hattie）《[[Visible Learning|可见的学习]]》体系中，德语版 138 项因素表将其列于课程领域（$d = 0.50$）；MetaX 数据库则归入“技术、学校与校外策略 › 游戏化”类目，细分为综合游戏化学习（$d = 0.42$）、英语二语游戏化学习（$d = 0.45$）、语言游戏化学习（$d = 1.04$）、数学游戏化学习（$d = 0.51$）、科学游戏化学习（$d = 0.61$）以及一般电子游戏（$d = 0.28$）六组子因素。[[Argument_Zierer_2015_KAS|(Zierer, 2015, p. 35)]]
+
+> [!concept-lens|notitle] 概念透镜
+> - **含义** 依托游戏化任务结构、即时反馈与情境模拟驱动学习者主动参与认知加工的教学与技术整合路径。
+> - **用途** 比较不同学科（语言、数学、科学、英语二语）及不同技术载体（严肃游戏、课堂互动测验、电子游戏）对[[Academic Achievement|学业成就]]与高阶思维的促进效果。
+> - **边界** 教学导向的游戏化学习嵌入明确的学习目标与教学支架（如 Wouter & van Oostendorp, 2013），区别于缺乏教学引导的日常娱乐性电子游戏暴露（Ferguson, 2015, $d = -0.02$）。
+
+> [!warning|limits] 适用局限
+> 如下方 MetaX 收录的六组[[Meta-analysis|元分析]]所示，游戏化学习的效应量因学科、设计与教学支持而差异明显：语言（$d = 1.04$）与科学（$d = 0.61$）领域效应较高，而缺乏教学反思复盘（Cheng et al., 2014, $d = -0.01$）或单纯课外电子游戏暴露（Ferguson, 2015, $d = -0.02$）效果微弱乃至接近零，且综合游戏化列表中存在少量元分析重复收录条目，解读时须核对剔除重复后的基准值。
+
+---
+
+> [!entry-map] 条目关联
+>
+> | 条目 | 类型 | 关系 |
+> |:-----|:-----|:-----|
+> | [[Visible Learning]] | 概念 | 将游戏化学习及其分学科与电子游戏子因素纳入二阶元分析综合体系。 |
+> | [[Academic Achievement]] | 概念 | 检验游戏化学习与严肃游戏跨学科教学有效性的核心学业产出指标。 |
+> | [[Student Motivation]] | 概念 | 游戏化规则与即时反馈常通过增强学习动机与投入促进认知学习。 |
 
 > [!metax-divider]
 
@@ -156,3 +179,8 @@ updated: 2026-10-22
 > > | Sala et al. (2018) | Video game and non video game players | 63 | 3,286 | 359 | 0.33 |  |
 > > | Bediou et al. (2018) | Action video games | 116 | NA | 309 | 0.55 |  |
 > > | Ortiz-Ortiz (2018) | Video games | 9 | NA | 9 | 0.41 |  |
+
+---
+
+> [!evidence-grid-a|notitle] 相关研究索引
+> - [[Argument_Zierer_2015_KAS|Zierer (2015)]] — 在《可见的学习》138 项因素附录表的课程领域中收录游戏化学习项目（*Spielförderung*, $d = 0.50$）（p. 35）。

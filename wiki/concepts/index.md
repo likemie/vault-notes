@@ -318,12 +318,12 @@ Total entries: **2267**
 > - [[Advanced Placement Program]] — 由美国大学理事会建立的高中大学水平单科课程与考试体系，以外部评价支持大学分班或学分，并构成国际文凭进入北美高中的重要制度先例与比较对象。
 > - [[Approaches to Teaching and Learning]] — 国际文凭项目中的一套核心教学与学习方法，旨在通过培养思考、交流、研究等技能，支持核心组件的连贯性与跨学科学习。
 > - [[Areas of Knowledge]] — 知识论课程中用于比较不同学科与知识传统如何形成概念、证据、方法和判断标准的课程框架；其历史根源是以多种思维方式回应学科割裂，并逐步由早期知识形式主题发展为可比较的领域分类。
-> - [[Arts Programs]] — Visible Learning MetaX 因素艺术项目的条目，归属课程 › 读写与艺术；目前只收录 MetaX 元分析汇总数据，概念界定待补充。
+> - [[Arts Programs]] — 学校在正式课程或课外拓展中组织的视觉艺术、音乐、戏剧与舞蹈等艺术教育与审美参与项目；在《可见的学习》（德语版 d = 0.35，MetaX 汇总 d = 0.23）与 EEF 教与学工具包（+3 个月，极低成本，中等证据）中均呈现小到中等正向学业迁移效应。
 > - [[Atomisation of Knowledge and Skills]] — 在测量、问责和经济竞争逻辑下，教育内容被拆分为可评估、可比较和可交易的小单位，用于描述课程知识与技能的碎片化组织方式。
 > - [[Autism Program]] — Visible Learning MetaX 因素孤独症干预项目的条目，归属课程 › 资优生课程；目前只收录 MetaX 元分析汇总数据，概念界定待补充。
 > - [[Big Ideas]] — 课程设计中的核心概念或主题，用于组织学科知识并促进学生对学科本质的理解，在 UbD 框架和新西兰课程改革中被广泛使用。
 > - [[Bilingual Programs]] — Visible Learning MetaX 因素双语项目的条目，归属课程 › 其他课程项目；目前只收录 MetaX 元分析汇总数据，概念界定待补充。
-> - [[Career Interventions]] — Visible Learning MetaX 因素生涯干预的条目，归属课程 › 其他课程项目；目前只收录 MetaX 元分析汇总数据，概念界定待补充。
+> - [[Career Interventions]] — 面向青少年与在校生开展的职业探索、升学就业指导与生涯决策教育干预项目的统称；在《可见的学习》课程领域呈现小到中等正向效应（德语版附录 d = 0.38，MetaX 收录 3 项元分析汇总 d = 0.34），早期小样本综合效应偏高而大样本追踪效应趋于温和。
 > - [[Character and Positive Education Programs]] — Visible Learning MetaX 因素品格／积极教育项目的条目，归属课程 › 其他课程项目；目前只收录 MetaX 元分析汇总数据，概念界定待补充。
 > - [[Chess Instruction]] — Visible Learning MetaX 因素国际象棋教学的条目，归属课程 › 其他课程项目；目前只收录 MetaX 元分析汇总数据，概念界定待补充。
 > - [[Coding Education]] — Visible Learning MetaX 因素编程的条目，归属课程 › 数学与科学；目前只收录 MetaX 元分析汇总数据，概念界定待补充。
@@ -383,13 +383,13 @@ Total entries: **2267**
 > - [[Outdoor Adventure Education]] — Visible Learning MetaX 因素户外／探险项目的条目，归属课程 › 其他课程项目；目前只收录 MetaX 元分析汇总数据，概念界定待补充。
 > - [[Paradigmatic Learning]] — 一种以共同核心维持学科背景、以代表性问题承载深度研究的课程取舍原则，使有限课时用于形成学科思维，并为知识爆炸条件下的课程选择提供依据。
 > - [[Phonemic Awareness]] — Visible Learning MetaX 因素音素意识的条目，归属课程 › 读写与艺术；目前只收录 MetaX 元分析汇总数据，概念界定待补充。
-> - [[Phonics Instruction]] — Visible Learning MetaX 因素自然拼读教学的条目，归属课程 › 读写与艺术；目前只收录 MetaX 元分析汇总数据，概念界定待补充。
+> - [[Phonics Instruction]] — 通过系统教授字母或字母组合与语音音素之间的对应关系，训练学习者解码陌生词汇与拼写编码能力的早期阅读教学法；在《可见的学习》（德语版 d = 0.60，MetaX 汇总 d = 0.97）与 EEF 教与学工具包（+5 个月，极低成本，充分证据）中均获强实证支持。
 > - [[Phonological Awareness]] — Visible Learning MetaX 因素语音意识的条目，归属课程 › 读写与艺术；目前只收录 MetaX 元分析汇总数据，概念界定待补充。
 > - [[Physical Development Approaches]] — EEF 教与学工具包策略身体发展教学的条目；目前只收录 EEF 证据汇总数据，概念界定待补充。
 > - [[Play Programs]] — Visible Learning MetaX 因素游戏项目的条目，归属课程 › 其他课程项目；目前只收录 MetaX 元分析汇总数据，概念界定待补充。
 > - [[Powerful Knowledge]] — Young & Muller 提出的概念，指来自学科的、独立于知者的、具有独特禀赋的知识，能够使学生超越直接经验进行概括和理解
 > - [[Print Versus Digital Reading]] — Visible Learning MetaX 因素纸质与数字阅读的条目，归属课程 › 读写与艺术；目前只收录 MetaX 元分析汇总数据，概念界定待补充。
-> - [[Reading Programs]] — Visible Learning MetaX 因素综合阅读项目、高中综合阅读项目、亲子共读项目、音乐辅助阅读项目、阅读理解项目、特定群体阅读项目、重复阅读项目的条目，归属课程 › 读写与艺术；目前只收录 MetaX 元分析汇总数据，概念界定待补充。
+> - [[Reading Programs]] — 围绕基础阅读流利度、阅读理解策略、跨学科读写整合及特定困难群体补救而设计的系统化课程干预项目的统称；在《可见的学习》课程领域呈现稳健正向加速效应（德语版附录“重复阅读” d = 0.67，MetaX 七类阅读项目汇总 d = 0.38–0.80）。
 > - [[Reading Strategies]] — 读者在阅读过程中为促进文本理解、监控加工进程及克服理解障碍而自主调用的认知与元认知操作总和。以显性建模、元认知监控与真实语境应用为核心支架。
 > - [[Realistic Mathematics Education]] — 由荷兰数学家汉斯·弗赖登塔尔奠定的数学教育理论与课程范式，强调将数学视为一种人类动态活动，倡导从现实生活情境出发开展数学化建模；在跨国教育评估中，该范式被经合组织确立为 PISA 数学素养的核心构念模型
 > - [[Regulative and Instructional Discourse]] — 伯恩斯坦提出的课程构建双机制，规约性话语创造秩序、关系和身份，教学性话语包含所选知识及其组织，教学性话语嵌入更强的规约性话语之中
@@ -409,7 +409,7 @@ Total entries: **2267**
 > - [[Spatial Skills Training]] — Visible Learning MetaX 因素空间能力训练的条目，归属课程 › 其他课程项目；目前只收录 MetaX 元分析汇总数据，概念界定待补充。
 > - [[Spelling Programs]] — Visible Learning MetaX 因素拼写项目的条目，归属课程 › 读写与艺术；目前只收录 MetaX 元分析汇总数据，概念界定待补充。
 > - [[Sustainability Education]] — 指培养学生理解气候变化、生物多样性丧失与生态系统复杂性，掌握跨学科系统思维与绿色技能，并能在生活和职业中采取可持续行动的教育模式与综合素养
-> - [[Tactile Stimulation]] — Visible Learning MetaX 因素触觉刺激的条目，归属课程 › 其他课程项目；目前只收录 MetaX 元分析汇总数据，概念界定待补充。
+> - [[Tactile Stimulation]] — 通过有计划的触觉感官输入与动手操作刺激促进儿童早期认知与语言发展的课程干预方式；在《可见的学习》课程领域归属其他课程项目（德语版附录 d = 0.58，MetaX 收录 1 项 1987 年元分析报告 d = 0.36），实证证据规模有限且年代较早。
 > - [[Terminal Courses]] — 面向学生在某领域最后一次正式学习的课程设计，强调知识应用、持续兴趣和全人教育，而非预设后续专业学习。
 > - [[Theory of Knowledge]] — IB 文凭项目的跨学科核心必修课程，通过比较知识形成方式、证据标准与认识边界，连接学科学习、个人经验和批判性反思。
 > - [[Tyler Rationale]] — Tyler（1949）提出的课程开发四问框架，是现代主义、实证主义课程观的经典表达，将课程视为受控、有序、预定和可预测的过程。
@@ -1035,7 +1035,7 @@ Total entries: **2267**
 > - [[Epistemic Provocateur]] — 在人机协同探究中，生成式人工智能通过生成具有不完备性、拟人化修辞、逻辑跳跃或需辨析的暂定内容，主动激发学习者的认识论警觉与批判性核验本能，促使其从被动认知卸载转向深度审问与多源求证的教学中介角色。
 > - [[Extracurricular Activities]] — 学校正式课程大纲之外由学生参与的实践与社团活动体系；实证研究表明其对学业成就与社交发展具有微弱正向效应（d = 0.13），在高等教育中则成为大学生积累履历资本与形成出路分化的关键场域。
 > - [[FaceTime and Social Media]] — Visible Learning MetaX 因素视频通话与社交媒体的条目，归属技术、学校与校外策略 › 移动／触屏；目前只收录 MetaX 元分析汇总数据，概念界定待补充。
-> - [[Game-Based Learning]] — Visible Learning MetaX 因素游戏化学习、英语二语游戏化学习、语言游戏化学习、数学游戏化学习、科学游戏化学习、电子游戏的条目，归属技术、学校与校外策略 › 游戏化；目前只收录 MetaX 元分析汇总数据，概念界定待补充。
+> - [[Game-Based Learning]] — 将游戏机制、规则挑战或数字游戏环境融入学科教学与训练活动的教学取向；在《可见的学习》中呈现中等至显著加速效应（德语版附录 d = 0.50，MetaX 六组子因素汇总 d = 0.28–1.04），尤其在语言、科学与数学领域表现突出。
 > - [[Gamification]] — 将积分、徽章、排行榜与即时反馈等游戏机制应用于非游戏情境以激发参与和行为塑造的设计策略；在教育与治理中，一方面作为行为主义调节与商业黏性技术被广泛嵌入数字平台，另一方面在批判教育学视域下面临解构知识逻辑、异化师生评价与压缩深层教化反思空间的结构性危机。
 > - [[Generative AI Agent in Education]] — 基于大语言模型与多模态生成架构的自主教学交互系统，具备开放式情境推理、实时支架生成与多轮生成式对话能力，其促学成效高度取决于显性教学脚手架与反思约束。
 > - [[Generative Artificial Intelligence]] — 基于大语言模型与多模态生成架构的认知中介与通用目的技术；在教育中重构人机知识确证分工，其促学成效取决于教学脚手架、评价性判断的自主维系与生产性认识论摩擦；在国家战略与地缘竞争中涌现出通用人工智能火花并引发软硬件层级逆转，成为决定21世纪大国均势与算法威慑的核心软件中枢。

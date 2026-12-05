@@ -5,10 +5,10 @@ aliases:
 summary: "围绕效应量作为教育有效性指标的多维度批评体系，涵盖计算口径不可比、聚合失真、关节点争议、试验清晰度论证及政策排名风险"
 type: concept
 domain: "research-methodology"
-related_count: 60
-related_level: 6
-related_stars: "💎💎"
-related_color: "#ddd6fe"
+related_count: 59
+related_level: 5
+related_stars: "💎⭐⭐"
+related_color: "#fecdd3"
 tags:
   - effect-size
   - meta-analysis
@@ -49,7 +49,6 @@ related_methods:
   - "[[Standard Error]]"
   - "[[Random Assignment]]"
   - "[[Randomised Controlled Trials]]"
-  - "[[Pre-test and Post-test]]"
   - "[[Fixed-Effect Model]]"
   - "[[Intervention Research]]"
   - "[[Experimental Research]]"
@@ -83,7 +82,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-07-15
-updated: 2026-11-11
+updated: 2026-12-06
 ---
 
 ---
@@ -152,7 +151,7 @@ updated: 2026-11-11
 > **结果** 方法 0（对照）$d = 0.00$；方法 1 $d = 0.14$；方法 2 $d = 0.27$；方法 3 $d = 0.39$。排名：方法 3 > 2 > 1 > 0，与实际设定的梯度真相一致。
 
 > [!formula-step] 公式 (b)：前后比较（组内变化）
-> $$d = \frac{M_{\text{[[Pre-test and Post-test\|后测]]}} - M_{\text{前测}}}{SD_{\text{变化}}}$$
+> $$d = \frac{M_{\text{后测}} - M_{\text{前测}}}{SD_{\text{变化}}}$$
 >
 > **读法** 分母为每组内部成绩变化的标准差（[[Argument_Bergeron_2017_MJE\|Bergeron & Rivard, 2017, p.243, Table 2]]）。
 >

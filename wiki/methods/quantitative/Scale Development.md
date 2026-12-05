@@ -67,8 +67,8 @@ related_methods:
   - "[[Imputation Methods]]"
   - "[[Standard Error]]"
   - "[[Pilot Testing]]"
-  - "[[Model Fit Indices in SEM and CFA]]"
   - "[[KMO and Bartlett's Test of Sphericity]]"
+  - "[[Model Fit Indices in SEM and CFA]]"
   - "[[Cronbach's Alpha]]"
   - "[[Internal Consistency]]"
   - "[[McDonald's Omega]]"
@@ -87,7 +87,7 @@ related_facts:
 confidence: high
 status: draft
 created: 2026-08-26
-updated: 2026-11-28
+updated: 2026-12-06
 ---
 
 ---
@@ -128,7 +128,7 @@ updated: 2026-11-28
 > 3. **专家[[Content Validity\|内容效度]]评审与认知访谈** 邀请 5–10 位专家计算 [[Content Validity Index\|内容效度指数]]（CVI） 与 CVR，结合 10–20 位目标被试的[[Pilot Testing\|预测试]]完成题池初审。
 > 4. **样本 1 施测与[[Item Analysis\|项目分析]]初筛** 在样本 1（$N \ge 300$）中施测，计算矫正题总相关（剔除 $r < .30$），执行极端分组 $t$ 检验。
 > 5. **[[Exploratory Factor Analysis\|探索性因子分析]]（EFA）与维度提炼** 检验 KMO 与 Bartlett 球形检验，采用主轴因子提取法（PAF）与方差最大正交旋转，依据载荷 $> .32$ 且跨载荷差 $> .10$ 精简题项。
-> 6. **独立样本 2 施测与[[Confirmatory Factor Analysis\|验证性因子分析]]（CFA）** 收集独立样本 2（$N \ge 200\sim300$），拟合并对比单因子、一阶多因子与二阶因子模型，评估拟合指数（$\chi^2/df, \text{[[Model Fit Indices in SEM and CFA\|RMSEA]]}, \text{CFI}$）。
+> 6. **独立样本 2 施测与[[Confirmatory Factor Analysis\|验证性因子分析]]（CFA）** 收集独立样本 2（$N \ge 200\sim300$），拟合并对比单因子、一阶多因子与二阶因子模型，评估拟合指数（$\chi^2/df, \text{RMSEA}, \text{CFI}$）。
 > 7. **[[Construct Validity\|构念效度]]与[[Composite Reliability\|复合信度]]电池检验** 计算各因子的[[Average Variance Extracted\|平均方差抽取量]]（AVE $\ge .50$）与组合[[Reliability\|信度]]（CR $\ge .70$），验证 Fornell-Larcker [[Convergent and Discriminant Validity\|区分效度]]准则，报告 Cronbach's $\alpha$ 与 McDonald's $\omega$。
 > 8. **跨群体[[Measurement Invariance\|多组测量等值性]]检验与实证应用** 阶梯检验形态、弱、强与严格等值性（$|\Delta\text{CFI}| \le .010$），结合[[Analysis of Variance\|方差分析]]（[[Multivariate Analysis of Variance\|MANOVA]]）探索背景[[Variable\|变量]]的赋能效应。
 
@@ -306,7 +306,7 @@ updated: 2026-11-28
 > 1. **样本割裂与过拟合风险** 严禁在同一数据集上既跑 EFA 又跑 [[Confirmatory Factor Analysis\|CFA]]；若未采集独立新样本进行跨样本确证，提炼出的因子结构极易受到特定样本随机噪声的污染（Sample Overfitting）。
 > 2. **修正指数（MI）滥用风险** 严禁盲目依据修正指数释放无关题项的残差协方差（Error Covariance）以机械凑出优良拟合，任何协方差释放必须具有充分的理论依据或语义重叠支持。
 > 3. **同源方法变异（[[Common Method Variance\|CMV]]）** 自陈量表容易受社会赞许性、中心化趋势与共同方法偏差影响，建议在设计阶段采用匿名施测、反向题混排或多来源数据互证。
-> 4. **等值性检验过度拒绝** 在大样本下避免仅依赖 $\Delta\chi^2$ 差异检验，应全面依据 $|\Delta\text{[[Model Fit Indices in SEM and CFA\|CFI]]}| \le .010$ 与 $\Delta\text{RMSEA} \le .015$ 进行稳健判据。
+> 4. **等值性检验过度拒绝** 在大样本下避免仅依赖 $\Delta\chi^2$ 差异检验，应全面依据 $\lvert\Delta\text{CFI}\rvert \le .010$ 与 $\Delta\text{RMSEA} \le .015$ 进行稳健判据。
 
 ---
 
