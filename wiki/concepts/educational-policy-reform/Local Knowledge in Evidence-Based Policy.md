@@ -7,10 +7,10 @@ aliases:
 summary: "教育实践者基于特定时空情境、人际网络与组织约束形成的经验性理解与专业判断，是解释外部科学证据为何在特定学校情境中有效或失效的关键认识论基础，亦是揭示宏观政策修辞与基层实践断层的重要实证来源。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 34
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 46
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 tags:
   - evidence-based-policy
   - local-knowledge
@@ -22,6 +22,8 @@ related_concepts:
   - "[[Evidence-Based Policy-Making]]"
   - "[[Professional Judgment]]"
   - "[[Evidence-Based Education]]"
+  - "[[Official Knowledge]]"
+  - "[[Epistemic Resources]]"
   - "[[School Leadership]]"
   - "[[Evidence-Informed Practice]]"
   - "[[Empiricism]]"
@@ -31,13 +33,14 @@ related_concepts:
   - "[[Epistemology]]"
   - "[[Positivism]]"
   - "[[Causality]]"
+  - "[[Teacher Expectations]]"
   - "[[Home Environment]]"
   - "[[Variable]]"
   - "[[Formative Assessment]]"
   - "[[Technical Rationality]]"
   - "[[Tacit Knowledge]]"
-  - "[[Alienation]]"
   - "[[Structural Adjustment Programs]]"
+  - "[[Alienation]]"
 related_theories:
   - "[[Organizational Culture]]"
   - "[[Cartwright's Three-Stage Knowledge Framework]]"
@@ -46,28 +49,37 @@ related_methods:
   - "[[Randomised Controlled Trials]]"
   - "[[Meta-analysis]]"
   - "[[Effect Size]]"
+  - "[[Vertical Case Study]]"
+  - "[[Case Study]]"
   - "[[Systematic Review]]"
   - "[[Analytic Framework]]"
   - "[[Comparative Case Study]]"
 related_persons:
+  - "[[Michael Crossley]]"
+  - "[[Frances Vavrus]]"
+  - "[[Lesley Bartlett]]"
   - "[[Dylan Wiliam]]"
+  - "[[Joel Samoff]]"
+  - "[[David Berliner]]"
 related_facts:
   - "[[Students and Teachers Accessing Tomorrow]]"
+  - "[[Follow-Through Study]]"
 related_arguments:
+  - "[[Argument_Vavrus_2006_CICE]]"
   - "[[Argument_Cowen_2015_CHESS]]"
   - "[[Argument_Wiliam_2019_ERE]]"
   - "[[Argument_Ross_Morrison_2021_ECNUROE]]"
-  - "[[Argument_Vavrus_2006_CICE]]"
+  - "[[Argument_Berliner_2002_ER]]"
 confidence: medium
 status: draft
 created: '2026-05-01'
-updated: 2026-12-05
+updated: 2026-12-06
 ---
 
 ---
 
 > [!def] Local Knowledge in Evidence-Based Policy
-> **证据本位政策中的本地知识（Local Knowledge in [[Evidence-Based Policy-Making|Evidence-Based Policy]]）**，指一线教育从业者与社区成员通过直接实践经验、对本土情境的深入观察以及[[Professional Judgment|专业判断]]所形成的默会与显性知识体系。在[[Evidence-Based Education|循证教育]]（Evidence-Based Education, EBE）与政策实施研究中，本地知识构成外部通用研究证据与学校具体实践之间的转化中介。通用研究证据通常揭示干预措施在试验样本中的平均因果效力（“在某处有效”），而本地知识则负责回答该干预能否在具备独特资源约束、文化氛围和生源特征的具体学校中落实（“在这里有效”）。在比较教育与政策分析中，克罗斯利与武利亚米（Crossley & Vulliamy, 1984）及瓦夫鲁斯与巴特利特（[[Argument_Vavrus_2006_CICE|Vavrus & Bartlett, 2006]]）进一步将地方知识提升为与官方知识对等的认识论资源，用以揭示宏观政策修辞与基层实践之间的结构性断层。[[Argument_Cowen_2015_CHESS|(Cowen et al., 2015, pp. 12–14)]]; [[Argument_Wiliam_2019_ERE|(Wiliam, 2019, pp. 11–13)]]; [[Argument_Vavrus_2006_CICE|(Vavrus & Bartlett, 2006, p. 96)]]
+> **证据本位政策中的本地知识（Local Knowledge in [[Evidence-Based Policy-Making|Evidence-Based Policy]]）**，指一线教育从业者与社区成员通过直接实践经验、对本土情境的深入观察以及[[Professional Judgment|专业判断]]所形成的默会与显性知识体系。在[[Evidence-Based Education|循证教育]]（Evidence-Based Education, EBE）与政策实施研究中，本地知识构成外部通用研究证据与学校具体实践之间的转化中介。通用研究证据通常揭示干预措施在试验样本中的平均因果效力（“在某处有效”），而本地知识则负责回答该干预能否在具备独特资源约束、文化氛围和生源特征的具体学校中落实（“在这里有效”）。在比较教育与政策分析中，[[Michael Crossley|克罗斯利]]与武利亚米（Crossley & Vulliamy, 1984）及[[Frances Vavrus|瓦夫鲁斯]]与[[Lesley Bartlett|巴特利特]]（[[Argument_Vavrus_2006_CICE|Vavrus & Bartlett, 2006]]）进一步将地方知识提升为与[[Official Knowledge|官方知识]]对等的[[Epistemic Resources|认识论资源]]，用以揭示宏观政策修辞与基层实践之间的结构性断层。[[Argument_Cowen_2015_CHESS|(Cowen et al., 2015, pp. 12–14)]]; [[Argument_Wiliam_2019_ERE|(Wiliam, 2019, pp. 11–13)]]; [[Argument_Vavrus_2006_CICE|(Vavrus & Bartlett, 2006, p. 96)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 实践者与地方群体关于特定时空情境、人际网络与现实约束的经验性信息、情境脉络与行动知能。
@@ -86,12 +98,12 @@ updated: 2026-12-05
 ---
 
 > [!contrast-table] 本地知识与通用科学证据对比
-> | 比较维度 | 证据本位政策中的本地知识 | 通用科学证据（RCT / [[Meta-analysis|元分析]]） |
+> | 比较维度 | 证据本位政策中的本地知识 | 通用科学证据（RCT / [[Meta-analysis\|元分析]]） |
 > |---|---|---|
-> | **[[Epistemology|认识论]]基础** | 哈耶克“特定时空环境知识”与实践默会知能 | [[Positivism|实证主义]][[Causality|因果推断]]与统计聚合 |
+> | **[[Epistemology\|认识论]]基础** | 哈耶克“特定时空环境知识”与实践默会知能 | [[Positivism\|实证主义]][[Causality\|因果推断]]与统计聚合 |
 > | **核心回答问题** | “该方案在我们的学校与学生中能否行得通？” | “该干预在实验群体中平均是否起效？” |
 > | **信息承载主体** | 校长、一线教师、学区管理者与社区成员 | 独立政策研究者、学术团队与证据评级机构 |
-> | **政策应用方式** | 诊断本土阻碍、适配干预细节、调配在地资源 | 确立备选政策清单、设定基线期望效应值 |
+> | **政策应用方式** | 诊断本土阻碍、适配干预细节、调配在地资源 | 确立备选政策清单、设定基线[[Teacher Expectations\|期望效应]]值 |
 
 ---
 
@@ -136,7 +148,7 @@ updated: 2026-12-05
 > **修辞与实践断层揭示** 探讨微观行动者基于在地处境的认知主张如何解构宏观官方政策的推论假设。
 
 > [!claim] Vavrus, F. & Bartlett, L.
-> **垂直案例研究揭示的修辞与实践断层** 克罗斯利与武利亚米（Crossley & Vulliamy, 1984, p. 198）指出，教育个案研究的关键价值在于揭示政策领域中修辞与实践的断层；宏观政策修辞往往依赖忽视地方实践的研究，这类研究不加批判地描述官方政策宣称应当发生的状态。[[Argument_Vavrus_2006_CICE|Vavrus and Bartlett (2006)]] 承接萨莫夫（Samoff, 1999）对地方根基的强调，论证垂直案例研究必须将基层行动者的本地知识提升至与官方权威知识平等的认识论地位。在坦桑尼亚中等教育政策实施中，官方政策假设初等教育收益更高因而在中等教育推行成本分担；然而地方社区与家庭的本地知识表明，艾滋危机导致的贫困使学杂费成为沉重负担并迫使女童失学。本地知识因而成为穿透政策纸面预设、暴露自上而下推论盲区的关键证据来源。[[Argument_Vavrus_2006_CICE|(Vavrus & Bartlett, 2006, pp. 96–97)]]
+> **[[Vertical Case Study|垂直案例研究]]揭示的修辞与实践断层** 克罗斯利与武利亚米（Crossley & Vulliamy, 1984, p. 198）指出，教育[[Case Study|个案研究]]的关键价值在于揭示政策领域中修辞与实践的断层；宏观政策修辞往往依赖忽视地方实践的研究，这类研究不加批判地描述官方政策宣称应当发生的状态。[[Argument_Vavrus_2006_CICE|Vavrus and Bartlett (2006)]] 承接[[Joel Samoff|萨莫夫]]（Samoff, 1999）对地方根基的强调，论证垂直案例研究必须将基层行动者的本地知识提升至与官方权威知识平等的认识论地位。在坦桑尼亚中等教育政策实施中，官方政策假设初等教育收益更高因而在中等教育推行成本分担；然而地方社区与家庭的本地知识表明，艾滋危机导致的贫困使学杂费成为沉重负担并迫使女童失学。本地知识因而成为穿透政策纸面预设、暴露自上而下推论盲区的关键证据来源。[[Argument_Vavrus_2006_CICE|(Vavrus & Bartlett, 2006, pp. 96–97)]]
 
 ---
 
@@ -181,7 +193,7 @@ updated: 2026-12-05
 > | [[Professional Judgment]] | 概念 | 实践者运用本地知识权衡利弊并形成行动决断的专业知能。 |
 > | [[Tacit Knowledge]] | 概念 | 本地知识的核心构成形态，体现为不易言传的组织文化与直觉洞察。 |
 > | [[Structural Adjustment Programs]] | 概念 | 宏观政策推论与基层本地知识产生激烈碰撞和断层的典型政策情境。 |
-> | [[Cartwright's Three-Stage Knowledge Framework]] | 理论 | 为本地知识协助因果证据从一般效力推进到本土有效提供[[Analytic Framework|分析框架]]。 |
+> | [[Cartwright's Three-Stage Knowledge Framework]] | 理论 | 为本地知识协助因果证据从一般效力推进到本土有效提供[[Analytic Framework\|分析框架]]。 |
 > | [[Comparative Case Study]] | 方法 | 垂直案例研究将微观基层本地知识与宏观官方知识主张纳入多尺度对比分析。 |
 
 ---
@@ -189,6 +201,6 @@ updated: 2026-12-05
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Wiliam_2019_ERE|Wiliam (2019)]] — 引入哈耶克“特定时空环境知识”命题，论证地方知识是解答“在特定情境是否有效”的决定性依据（pp. 11–13）。
 > - [[Argument_Cowen_2015_CHESS|Cowen et al. (2015)]] — 结合实施研究综述，阐明从业者本地知识在学校改进政策落地与外部证据赋义中的必要支撑功能（pp. 12–14）。
-> - [[Argument_Ross_Morrison_2021_ECNUROE|Ross and Morrison (2021)]] — 以学区数字化转型改革为案例，展现不同利益主体如何依托本地关切对形成性评价证据展开差异化解读（pp. 120–123）。
+> - [[Argument_Ross_Morrison_2021_ECNUROE|Ross and Morrison (2021)]] — 以学区数字化转型改革为案例，展现不同利益主体如何依托本地关切对形成性评价证据展开差[[Alienation|异化]]解读（pp. 120–123）。
 > - [[Argument_Vavrus_2006_CICE|Vavrus and Bartlett (2006)]] — 将基层本地知识置于与官方政策平等的认识论地位，揭示坦桑尼亚中等教育成本分担政策中修辞与实践的断层（pp. 96–97）。
-> - [[Argument_Berliner_2002_ER|Berliner (2002)]] — 以跟进研究与校园日常互动网络说明庞大情境效应，论证教育科学高度依赖地方知识与质性探究，难以照搬物理科学的普适外推模式。
+> - [[Argument_Berliner_2002_ER|Berliner (2002)]] — 以[[Follow-Through Study|跟进研究]]与校园日常互动网络说明庞大情境效应，论证教育科学高度依赖地方知识与质性探究，难以照搬物理科学的普适外推模式。

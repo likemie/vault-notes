@@ -11,7 +11,7 @@ subtype: event
 region: germany
 fact_region: "germany"
 fact_kind: "event"
-fact_related_count: 44
+fact_related_count: 45
 fact_related_level: 4
 fact_related_stars: "💎⭐"
 fact_related_color: "#fef3c7"
@@ -55,6 +55,7 @@ related_facts:
   - "[[OECD]]"
   - "[[Standing Conference of the Ministers of Education and Cultural Affairs]]"
   - "[[Federal Ministry of Education and Research]]"
+  - "[[Gymnasium]]"
   - "[[Realschule]]"
   - "[[Hauptschule]]"
   - "[[SINUS]]"
@@ -76,7 +77,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-11
-updated: 2026-11-21
+updated: 2026-12-06
 ---
 
 ---
@@ -87,7 +88,7 @@ updated: 2026-11-21
 > [!event-context] 事件背景
 > - **时间跨度 / 空间地理** 2001 年 12 月 4 日 PISA 2000 结果正式公开起爆发，贯穿整个 2000 年代，波及德意志联邦共和国全部 16 个联邦州。[[Argument_Hartong_2018_GSE|(Hartong, 2018, pp. 135–136)]]
 > - **核心当事主体** 德意志联邦共和国[[Standing Conference of the Ministers of Education and Cultural Affairs|常设各州教育与文化部长会议]]（KMK）、联邦教育与研究部（[[Federal Ministry of Education and Research|BMBF]]）、主要政党、大众媒体以及教师工会。
-> - **深层制度与社会背景** 战后德国联邦宪制确立了严格的各州“文化高权”（Kulturhoheit der Länder），中央缺乏统筹权；传统分流中等学制（Gymnasium / [[Realschule]] / [[Hauptschule]]）的存废引发左右翼高度极化，社会坚信自身洪堡人文主义教育传统的优越性。[[Argument_Dedering_2009_EERJ|(Dedering, 2009, pp. 484–485)]]
+> - **深层制度与社会背景** 战后德国联邦宪制确立了严格的各州“文化高权”（Kulturhoheit der Länder），中央缺乏统筹权；传统分流中等学制（[[Gymnasium]] / [[Realschule]] / [[Hauptschule]]）的存废引发左右翼高度极化，社会坚信自身洪堡人文主义教育传统的优越性。[[Argument_Dedering_2009_EERJ|(Dedering, 2009, pp. 484–485)]]
 > - **直接导火索 / 触发事件** PISA 2000 测评显示德国 15 岁学生在阅读、数学与[[Scientific Literacy|科学素养]]上位列 OECD 均线之下（阅读排第 21 位），且[[Academic Achievement|学业成绩]]与家庭阶层的强挂钩程度居 OECD 全体成员国首位。[[Argument_Li_2025_HSSC|(Li et al., 2025)]]；[[Argument_Altrichter_2019_ZfB|(Altrichter et al., 2019, pp. 1–3)]]
 
 ---
@@ -149,7 +150,7 @@ updated: 2026-11-21
 > > 学界对 [[PISA]] 震荡究竟是推动了制度现代化还是导致了商业化[[Governing by Numbers|数字治理]]的争鸣。
 > >
 > > - **现代化学派（2018）** 肯定 PISA 震荡打破了联邦分权体制数十年的改革积压，实现了教育标准的历史性统一与公平性提升。[[Argument_Hartong_2018_GSE|(Hartong, 2018, pp. 135–138)]]
-> > - **批判社会学派（Pongratz, 2006; [[Argument_Grek_2009_JEdPolicy|Grek, 2009]]; [[Argument_Munch_2014_TCR|Münch, 2014]]）** 将震荡后的激进改革与 1960 年代“教育大灾难”危机叙事并置，指出测评数据本身不足以构成狂热改革的充分依据；[[Richard Münch|理查德·明希]]（[[Argument_Munch_2014_TCR|Münch, 2014]]）进一步揭示，以通用素养标准推行[[New Public Management|新公共管理]]外部评估与文法中学八年制（G8）学制压缩，强行嵌入三轨分流旧结构，导致主要中学（Hauptschule）沦为底层隔离的“剩余学校”，制造出功能失调的[[Institutional Hybridity|制度混杂]]体。
+> > - **批判社会学派（Pongratz, 2006; [[Argument_Grek_2009_JEdPolicy|Grek, 2009]]）** 将震荡后的激进改革与 1960 年代“教育大灾难”危机叙事并置，指出测评数据本身不足以构成狂热改革的充分依据；[[Richard Münch|理查德·明希]]（[[Argument_Munch_2014_TCR|Münch, 2014]]）进一步揭示，以通用素养标准推行[[New Public Management|新公共管理]]外部评估与文法中学八年制（G8）学制压缩，强行嵌入三轨分流旧结构，导致主要中学（Hauptschule）沦为底层隔离的“剩余学校”，制造出功能失调的[[Institutional Hybridity|制度混杂]]体。
 > > - **[[Critical Pedagogy|批判教育学]]派** 指责技术官僚主导的产出控制矮化了传统人文教养理想，导致学校教学窄化为应试技能训练。
 
 > [!citation-card] 代表性史学论著引言：[[Sigrid Hartong|哈通]]论德国[[Topological Spatialisation|拓扑治理]]装配

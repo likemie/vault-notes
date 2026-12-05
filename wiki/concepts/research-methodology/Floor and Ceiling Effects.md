@@ -10,7 +10,7 @@ aliases:
 summary: "测量工具因题项难度分布或量程受限导致得分在最高端或最低端过度聚集的数据截断缺陷，会导致方差缩减并人为低估干预的真实因果效应量，是导致教育试验微弱效应的关键测量学根源"
 type: concept
 domain: "research-methodology"
-related_count: 31
+related_count: 32
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -50,7 +50,8 @@ related_methods:
   - "[[Internal Consistency]]"
   - "[[Randomised Controlled Trials]]"
   - "[[Meta-analysis]]"
-related_persons: []
+related_persons:
+  - "[[Lee J. Cronbach]]"
 related_facts:
   - "[[Catch Up Numeracy]]"
   - "[[Education Endowment Foundation]]"
@@ -62,7 +63,7 @@ related_instruments: []
 confidence: high
 status: completed
 created: 2026-09-15
-updated: 2026-11-11
+updated: 2026-12-06
 ---
 
 ---
@@ -159,7 +160,7 @@ updated: 2026-11-11
 > > - **宽量程跨学段立场（[[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald & Nevill, 2021]]）** 强调在真实班级中，弱势学童与拔尖学生的能力分布跨度极其宽广；唯有包含充分难度冗余的宽量程测验，才能同时避免天花板与地板效应。
 
 > [!critique] 外部批评
-> - **商业测验技术透明度赤字** Allen et al. (2018) 批评指出，许多商业测验开发商在技术白皮书中刻意隐瞒极值区间的测量误差与[[Predictive Validity\|预测效度]]数据，仅提供全样本平均的[[Internal Consistency\|内部一致性]]克隆巴赫 $\alpha$，误导了试验评估团队。
+> - **商业测验技术透明度赤字** Allen et al. (2018) 批评指出，许多商业测验开发商在技术白皮书中刻意隐瞒极值区间的测量误差与[[Predictive Validity\|预测效度]]数据，仅提供全样本平均的[[Internal Consistency\|内部一致性]][[Lee J. Cronbach|克隆巴赫]] $\alpha$，误导了试验评估团队。
 
 > [!warning] 适用局限
 > 在自适应测试（[[Computerized Adaptive Testing]], CAT）或具备高低水平自动分支跳转的现代多阶段测验中，天花板与地板效应可通过算法动态派发适宜难度题目得到极大缓解。

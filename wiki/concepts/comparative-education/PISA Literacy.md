@@ -6,7 +6,7 @@ aliases:
 summary: "日本在 2004 年 PISA 2003 结果公布后纳入国家教育政策目标的学术能力概念，聚焦问题解决、知识应用等高阶能力，区别于传统知识记忆型学力"
 type: concept
 domain: "comparative-education"
-related_count: 11
+related_count: 15
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -23,8 +23,11 @@ related_concepts:
   - "[[Discourse]]"
   - "[[Academic Achievement]]"
   - "[[Active Learning]]"
+  - "[[Student Attitude]]"
   - "[[Soft Policy Transfer]]"
   - "[[Knowledge-Based Economy]]"
+  - "[[PISA Reading Literacy]]"
+  - "[[Construct]]"
 related_theories: []
 related_methods:
   - "[[Systematic Review]]"
@@ -33,6 +36,7 @@ related_persons: []
 related_facts:
   - "[[PISA]]"
   - "[[Yutori Education]]"
+  - "[[PISA Shock in Japan]]"
 related_arguments:
   - "[[Argument_Li_2025_HSSC]]"
 confidence: medium
@@ -49,7 +53,7 @@ updated: 2026-12-06
 > [!concept-lens] 概念透镜
 > - **含义** PISA 素养强调的不仅是学生对知识的掌握，更是将知识和技能应用于解决真实情境中相关问题的能力，与日本传统上以知识记忆和考试选拔为核心的学力概念形成鲜明对比。
 > - **用途** 用于分析国际评估（PISA）如何重塑国家对“学术能力”的定义和理解；日本从“[[Yutori Education|宽松教育]]”转向“PISA 素养”的过程，是全球教育政策[[Discourse|话语]]扩散和国家课程标准修订的典型案例。
-> - **边界** PISA 素养不等于 PISA 测试框架本身，而是日本在国家政策层面对 PISA 框架的本土化解读和应用；也不等于一般意义上的“素养”（literacy）概念，而是特指受 PISA 影响而形成的日本国家教育政策话语。
+> - **边界** 区别于 PISA 测试框架本身，特指日本在国家政策层面对该框架的本土化解读和应用；亦区别于一般意义上的“素养”（literacy）概念，专指受 PISA 影响而形成的日本国家教育政策话语。
 
 > [!citation-card] 二宫论 PISA 素养对日本学力观的重构
 > "PISA literacy brought a new concept of [[Academic Achievement]] to Japanese education with different meanings and achievements from the previous understanding of academic achievement."（Ninomiya, 2019，引自 [[Argument_Li_2025_HSSC\|Li et al., 2025]]）
@@ -67,7 +71,7 @@ updated: 2026-12-06
 
 > [!feature] 核心要素
 > - **高阶能力导向** [[PISA]] 素养聚焦[[Problem Solving\|问题解决]]、知识应用、[[Creativity\|创造性]]工作和知识回忆，区别于传统日本教育中强调知识记忆和应试训练的学力概念（Ninomiya, 2019）。
-> - **国家课程政策的制度化** PISA 素养于 2004 年被正式纳入日本国家教育政策的核心目标，直接影响了后续的课程修订。日本 2008 年新《国家学习课程》（学習指導要領）以三要素重新定义学力：扎实掌握基础知识和技能；培养思维、判断、表达及解决问题所需的能力；培养[[Active Learning\|主动学习]]态度和发展学生个性。
+> - **国家课程政策的制度化** PISA 素养于 2004 年被正式纳入日本国家教育政策的核心目标，直接影响了后续的课程修订。日本 2008 年新《国家学习课程》（学習指導要領）以三要素重新定义学力：扎实掌握基础知识和技能；培养思维、判断、表达及解决问题所需的能力；培养[[Active Learning\|主动学习]][[Student Attitude|态度]]和发展学生个性。
 > - **国际评估驱动的[[Soft Policy Transfer|概念转移]]** PISA 素养的形成路径展示了国际评估结果如何转化为国家政策概念：日本在 PISA 2003 排名下滑后，选择引入新概念来重新定义国家教育目标，通过理念重塑替代直接重构教育制度（[[Argument_Li_2025_HSSC|Li et al., 2025]]）。
 
 ---
@@ -92,7 +96,7 @@ updated: 2026-12-06
 >
 > | 条目 | 类型 | 关系 |
 > |:---|:---|:---|
-> | [[PISA Reading Literacy]] | 概念 | 日本本土转译“PISA 型読解力”所直接参照的跨国阅读素养测评构念。 |
+> | [[PISA Reading Literacy]] | 概念 | 日本本土转译“PISA 型読解力”所直接参照的跨国阅读素养测评[[Construct\|构念]]。 |
 > | [[Soft Policy Transfer]] | 概念 | 刻画日本通过吸纳国际素养话语而非照搬外部体制推进课程重构的转移机制。 |
 > | [[Active Learning]] | 概念 | 2008 年日本新学习指导要领中与 PISA 素养共同确立的学力三要素之一。 |
 > | [[PISA]] | 事实 / 项目 | 引发日本学力观重构与国家政策目标转向的跨国学生评估项目。 |

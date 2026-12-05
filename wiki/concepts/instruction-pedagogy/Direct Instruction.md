@@ -7,7 +7,7 @@ aliases:
 summary: "由教师主动主导、以明确目标说明、分步示范、有指导练习、理解检查与即时反馈为核心的高结构化教学模式，在程序性知识与基础技能教学中成效显著，但在高阶思维培养中需与情境探究结合以避免教育副作用"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 100
+related_count: 102
 related_level: 10
 related_stars: "💎💎💎⭐"
 related_color: "#ddd6fe"
@@ -100,9 +100,11 @@ related_persons:
   - "[[Yong Zhao]]"
   - "[[Ewald Terhart]]"
   - "[[Christof Wecker]]"
+  - "[[Hans Anand Pant]]"
   - "[[John Sweller]]"
   - "[[Deanna Kuhn]]"
 related_facts:
+  - "[[Follow-Through Study]]"
   - "[[Every Student Succeeds Act]]"
   - "[[Top Institute for Evidence-Based Education Research]]"
   - "[[PISA]]"
@@ -120,15 +122,15 @@ related_arguments:
   - "[[Argument_Meyer_2014_InterpretingData]]"
   - "[[Argument_Park_2026_TSC]]"
   - "[[Argument_Wecker_2016_ZfE]]"
-  - "[[Argument_Gopinathan_2007_GSE]]"
   - "[[Argument_Pant_2014_VisibleEvidence]]"
+  - "[[Argument_Gopinathan_2007_GSE]]"
   - "[[Argument_Sahlgren_2015_CPS]]"
   - "[[Argument_Cole_2015_AJE]]"
   - "[[Argument_Terhart_2014_HolyGrail]]"
 confidence: high
 status: active
 created: 2026-05-04
-updated: 2026-12-04
+updated: 2026-12-06
 ---
 
 ---
@@ -137,7 +139,7 @@ updated: 2026-12-04
 > 直接教学（Direct Instruction, DI）是指一种由教师主动规划、高度结构化且循序渐进的显性教学模式。其核心教学流程包括：明确阐述学习目标、小步子分步示范（Modeling）、提供有指导的练习（Guided Practice）、高频检查理解并给予即时矫正性反馈，最终过渡到学生的独立练习与自动化巩固。[[Argument_Zhao_2017_JEC\|(Zhao, 2017, p. 7)]]; [[Argument_Abrami_2015_RER\|(Abrami et al., 2015, pp. 280–281)]]
 >
 > 在学术传统中，直接教学存在广义与狭义之分：
-> 1. **狭义的大写 DI（Direct Instruction）** 专指 Siegfried Engelmann 与 Wes Becker 开发的高度脚本化（Scripted）、基于精细行为分析与快速口头响应的标准化课程补救项目（如美国 Project Follow Through 研究）；
+> 1. **狭义的大写 DI（Direct Instruction）** 专指 Siegfried Engelmann 与 Wes Becker 开发的高度脚本化（Scripted）、基于精细行为分析与快速口头响应的标准化课程补救项目（如美国 [[Follow-Through Study|Project Follow Through]] 研究）；
 > 2. **广义的小写 di（direct instruction / explicit instruction）** 泛指以 Barak Rosenshine 的教学原则为代表的、以教师清晰讲解和显性结构为特征的一般性教学取向。在当代教育综合研究与循证改革实践中，多在此广义框架下探讨。[[Argument_Zhao_2017_JEC\|(Zhao, 2017, pp. 7–8)]]; [[Argument_Terhart_2011_JCS\|(Terhart, 2011, p. 433)]]; [[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, p. 24)]]
 
 > [!concept-lens|notitle] 概念透镜
@@ -250,7 +252,7 @@ updated: 2026-12-04
 > [!claim] Wecker et al.
 > **伪造[[Standard Error|标准误]]导致高质量直接教学元分析权重腰斩过半** 韦克尔等人的实证审计揭示，哈蒂在汇总直接教学效应量时存在严重的低级计算错误。在处理哈斯（Haas, 2005）的直接教学元分析时，该研究报告了 19 个效应量（离散标准差 $\text{SD} = 0.59$），哈蒂未核查原始[[Sample Size Determination|样本量]]，直接拿标准差除以根号 19 拼凑伪标准误：$\text{SE} = 0.59 / \sqrt{19} \approx 0.135$。依据原始研究真实样本量计算的真实标准误应为 $0.092$。这一除数错误使哈斯直接教学元分析在总体加权中的逆方差权重从 $W = 1/(0.092)^2 \approx 118.1$ 骤降至 $W = 1/(0.135)^2 \approx 54.9$，其在大样本总分中的分量被人为削减了 53.5%，严重贬抑了高质量直接教学实证研究的统计贡献。[[Argument_Wecker_2016_ZfE|(Wecker et al., 2016, pp. 29–30)]]
 
-> [!claim] [[Hans Anand Pant|Pant, H. A.]]
+> [!claim] Pant, H. A.
 > **二阶无加权汇总与弱势学校样本背景遮蔽** [[Hans Anand Pant|汉斯·阿南德·潘特]]（Hans Anand Pant）指出，哈蒂在汇总直接教学相关一阶元分析时未按原始研究数加权，使规模悬殊的元分析占据相同权重。纳入规模最大的一阶元分析（Borman et al., 2003）同时呈现出最低的效应表现，且其底层研究大多采自社会弱势学生比例极高的学校；一旦改按原始研究数量加权核算，直接教学的合并效应便跌出期望效应区门槛，进而动摇其支撑激活型教师模型的稳健性。[[Argument_Pant_2014_VisibleEvidence|(Pant, 2014, pp. 143–144)]]
 
 > [!citation-card] 直接教学作为宏观模式与微观干预的不可通约性（德甲联赛隐喻）

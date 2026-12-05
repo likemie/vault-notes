@@ -7,7 +7,7 @@ aliases:
 summary: "OECD 国际学生评估项目（PISA）确立的面向现实生活情境的阅读胜任力评价框架，聚焦 15 岁学生理解、使用、评估、反思多源文本以及通过阅读实现个人目标与融入社会的能力，历经从印刷单文本检索向数字多源文本审视、信息可信度鉴别与批判性整合的范式演进。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 20
+related_count: 22
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -29,6 +29,8 @@ related_concepts:
   - "[[Commensuration]]"
   - "[[Construct Validity]]"
   - "[[Space of Equivalence]]"
+  - "[[Higher-Order Thinking Skills]]"
+  - "[[Critique of PISA]]"
 related_theories: []
 related_methods:
   - "[[Back Translation]]"
@@ -63,7 +65,7 @@ updated: 2026-12-06
 > [!citation-card] 面向生活应用的阅读能力基准
 > 阅读素养是个体理解、运用、反思书面文本，以实现其目标、发展其知识与潜能，并参与社会生活的能力。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, p. 445)]]; [[Argument_Zhao_2020_JEC|(Zhao, 2020)]]
 >
-> *Reading literacy is understanding, using, and reflecting on written texts, in order to achieve one’s goals, to develop one’s knowledge and potential, and to participate in society. (OECD 1999, p. 20; OECD 2000)*
+> *Reading literacy is understanding, using, and reflecting on written texts, in order to [[Achieve|achieve]] one’s goals, to develop one’s knowledge and potential, and to participate in society. (OECD 1999, p. 20; OECD 2000)*
 
 > [!boundary]- 概念边界
 > - **不等于 基础识字解码（Decoding）** 机械认字与语音解码属于小学早期基本技能；PISA 阅读素养聚焦义务教育结束期学生在复杂文本情境中的高阶推理、信息整合与质询评价。
@@ -130,7 +132,7 @@ updated: 2026-12-06
 >
 > | 条目 | 类型 | 关系 |
 > |:---|:---|:---|
-> | [[Critical Thinking]] | 概念 | 数字多源文本审视与信息可信度辨析的核心高阶思维维度。 |
+> | [[Critical Thinking]] | 概念 | 数字多源文本审视与信息可信度辨析的核心[[Higher-Order Thinking Skills\|高阶思维]]维度。 |
 > | [[Metacognition]] | 概念 | 评估与反思文本质量及处理信息冲突所依赖的认知监控机制。 |
 > | [[Space of Equivalence]] | 概念 | 揭示跨国统一阅读量表通过剥离本土文学语境制造可通约性的批判构念。 |
 > | [[Construct Validity]] | 概念 | 跨国统计信度与本土母语文化厚度之间产生张力的核心测量学概念。 |

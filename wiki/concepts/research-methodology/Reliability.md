@@ -8,7 +8,7 @@ aliases:
 summary: "研究工具、数据和发现在跨时间、跨工具和跨受访者群体上的一致性、可依赖性与可复制性，是效度的必要非充分条件。量化研究中体现为稳定性、等值性与内部一致性三种形式；质性研究中转化为对自然情境的忠实记录与多观察者解释的可依赖性。在跨国测评中，过度追求统计信度常对构念效度与本土教育本体论构成压制。"
 type: concept
 domain: "research-methodology"
-related_count: 71
+related_count: 77
 related_level: 7
 related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
@@ -49,6 +49,7 @@ related_concepts:
   - "[[Evidence-Based Policy-Making]]"
   - "[[Interpretivism]]"
   - "[[Interpretive Paradigm]]"
+  - "[[Analytical Stance]]"
   - "[[Evaluation Research]]"
   - "[[Trustworthiness]]"
   - "[[Kitwood's Paradox]]"
@@ -65,6 +66,7 @@ related_methods:
   - "[[Pre-test and Post-test]]"
   - "[[Questionnaire]]"
   - "[[Observation Method]]"
+  - "[[Thematic Analysis]]"
   - "[[Item Response Theory]]"
   - "[[Coding in Qualitative Research]]"
   - "[[Narrative Research]]"
@@ -72,6 +74,8 @@ related_methods:
   - "[[Parallel-Forms Reliability]]"
   - "[[Split-Half Reliability]]"
   - "[[Measurement Invariance]]"
+  - "[[Meta-meta-analysis]]"
+  - "[[Research Synthesis]]"
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch10]]"
   - "[[Argument_QiMei_2015_EducationalResearchMethods]]"
@@ -79,14 +83,16 @@ related_arguments:
   - "[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy]]"
   - "[[Argument_Xie_Li_Huang_2021_GEO]]"
   - "[[Argument_Rømer_2018_EPT]]"
+  - "[[Argument_Terhart_2014_HolyGrail]]"
 related_persons:
   - "[[Fazal Rizvi]]"
   - "[[Bob Lingard]]"
   - "[[Alain Desrosières]]"
   - "[[Thomas Aastrup Rømer]]"
   - "[[John Hattie]]"
+  - "[[Lee J. Cronbach]]"
+  - "[[Ewald Terhart]]"
 related_facts:
-  - "[[Recommendation-Based Graduate Admission System]]"
   - "[[OECD]]"
   - "[[PISA]]"
 related_theories:
@@ -95,7 +101,7 @@ related_theories:
 confidence: high
 status: active
 created: 2026-06-23
-updated: 2026-12-03
+updated: 2026-12-06
 ---
 
 ---
@@ -161,7 +167,7 @@ updated: 2026-12-03
 > - **对自然生活情境的忠实记录（Fidelity to Natural Context）** 质性研究的操作性信度体现为研究者记录的数据与被探究自然情境中实际发生内容的一致契合程度。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch10|(Cohen et al., 2011, Ch. 10, pp. 204–207)]]; Bogdan and Biklen (1992, p. 48)
 > - **自然主义情境中的要素可复现性** LeCompte and Preissle (1993, pp. 332–334) 指出，机械照搬量化变量控制假设会破坏现象的自然发生与[[Ecological Validity|生态效度]]；质性研究应努力在研究者角色位置、受访者选择条件、社会背景特征、分析[[Construct|构念]]设定以及资料收集规程五大维度保持透明，保障研究过程可被同行检验与追踪。同上
 > - **解释多元性与多视角互补** 质性信度承认社会现实的多层次属性。正如英国汽车制造厂的实证研究所示，不同学者基于不同[[Theoretical Standpoint|理论透镜]]分别揭示出[[Lean Production|精益生产]]的“灵活性合作”与“严密规训监控”两种真实状态（Wickens, 1987; Garrahan & Stewart, 1992），两类可靠解释并存展现了立体的社会生活全貌。同上
-> - **多分析者交叉盲审规程（Inter-coder Dependability）** 依托详尽透明的主题分析类目表，组织多名研究者对原始访谈与文本开展独立交叉编码与编码员间信度检验，能够在保留情境丰富性的同时消除个人认知偏误，确立跨案例分析的可依赖性。[[Argument_Liu_2025_IndHE|(Liu et al., 2025, p. 190)]]
+> - **多分析者交叉盲审规程（Inter-coder Dependability）** 依托详尽透明的[[Thematic Analysis|主题分析]]类目表，组织多名研究者对原始访谈与文本开展独立交叉编码与编码员间信度检验，能够在保留情境丰富性的同时消除个人认知偏误，确立跨案例分析的可依赖性。[[Argument_Liu_2025_IndHE|(Liu et al., 2025, p. 190)]]
 
 > [!logic-map]- 要素关系
 > ```mermaid
@@ -223,17 +229,17 @@ updated: 2026-12-03
 > |---|---|---|---|
 > | **跨国指标治理命题** | 跨国等值空间中信度优先压制构念效度与本土多样性，批判社会学转向超越纯技术话语 | 大规模跨国教育测评、全球政策规训与国家统考设计 | [[Argument_Rizvi_Lingard_2009_OECDEducationPolicy\|Rizvi and Lingard (2009)]]; [[Argument_Xie_Li_Huang_2021_GEO\|谢爱磊等 (2021)]] |
 > | **测量逻辑层级命题** | 信度构成效度的必要非充分条件，过度追求信度可能损及构念效度覆盖 | 量化与质性实证工具开发与效度论证 | [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch10\|Cohen et al. (2011)]]; [[Argument_QiMei_2015_EducationalResearchMethods\|齐梅 (2015)]] |
-> | **质性编码规程命题** | 多分析者盲审与编码员间信度检验保障质性归纳客观性与透明度 | 跨案例质性分析、[[Narrative Research|叙事研究]]与质性文本编码 | O'Connor and Joffe (2020); [[Argument_Liu_2025_IndHE\|Liu et al. (2025)]] |
-> | **封闭评价牢笼命题** | 评价语言内部循环互证虽产生高统计信度，但因割裂外部真实教学而沦为零效度牢笼 | [[Evidence-Based Education|循证教育]]指标审查、[[Meta-analysis|元分析]]评价模型与政策问责批判 | [[Argument_Rømer_2018_EPT\|Rømer (2018)]] |
+> | **质性编码规程命题** | 多分析者盲审与编码员间信度检验保障质性归纳客观性与透明度 | 跨案例质性分析、[[Narrative Research\|叙事研究]]与质性文本编码 | O'Connor and Joffe (2020); [[Argument_Liu_2025_IndHE\|Liu et al. (2025)]] |
+> | **封闭评价牢笼命题** | 评价语言内部循环互证虽产生高统计信度，但因割裂外部真实教学而沦为零效度牢笼 | [[Evidence-Based Education\|循证教育]]指标审查、[[Meta-analysis\|元分析]]评价模型与政策问责批判 | [[Argument_Rømer_2018_EPT\|Rømer (2018)]] |
 
 ---
 
 > [!dev-timeline] 信度概念与测量[[Paradigm|范式]]的演化脉络
 > - **1904 — [[Classical Test Theory|经典测验理论]]与量化信度确立** 斯皮尔曼（Charles Spearman）提出经典测验理论，区分真分数与测量误差，将信度界定为跨时间与跨测试的一致性，确立了[[Test-Retest Reliability|重测信度]]与[[Parallel-Forms Reliability|复本信度]]的方法论基石。
-> - **1951 — [[Internal Consistency|内部一致性]]系数标准化** 克隆巴赫（Lee Cronbach）提出 Cronbach $\alpha$ 系数，克服了[[Split-Half Reliability|折半信度]]随意分半的缺陷，将多项目量表的内部一致性测量标准化为单次施测的成熟规程。
+> - **1951 — [[Internal Consistency|内部一致性]]系数标准化** [[Lee J. Cronbach|克隆巴赫]]（Lee Cronbach）提出 Cronbach $\alpha$ 系数，克服了[[Split-Half Reliability|折半信度]]随意分半的缺陷，将多项目量表的内部一致性测量标准化为单次施测的成熟规程。
 > - **1985–1993 — 自然主义范式转向与质性可依赖性重构** 林肯与古巴（Lincoln & Guba, 1985）主张以“可依赖性”（dependability）重构[[Positivism|实证主义]]量化信度；莱康普特与普莱斯勒（LeCompte & Preissle, 1993）深入辨析质性研究的可复制性要素与[[Ecological Validity|生态效度]]权衡，反对将去情境化的量化标准生硬套用于自然主义情境。
 > - **2009 — 跨国等值空间与[[Governing by Numbers|数字治理]]信度优先批判** 法扎尔·里兹维与鲍勃·林加德批判经合组织与 PISA 测评，揭示技术官僚为构建跨国[[Commensuration|通约]]的等值空间，以高信度为由系统性剔除扎根于本土文化脉络的高阶思辨试题，造成实质构念效度滑坡。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, pp. 446–448)]]
-> - **2014 — 文献准入质控门槛与元分析结论可靠性审视** 特哈特（[[Argument_Terhart_2014_HolyGrail|Terhart, 2014, p. 14]]）指出，元分析结论的可靠性高度取决于文献准入标准的严格程度；缺失方法学门槛将导致宏观综合丧失可靠的证据基础。
+> - **2014 — 文献准入质控门槛与元分析结论可靠性审视** [[Ewald Terhart|特哈特]]（[[Argument_Terhart_2014_HolyGrail|Terhart, 2014, p. 14]]）指出，元分析结论的可靠性高度取决于文献准入标准的严格程度；缺失方法学门槛将导致宏观综合丧失可靠的证据基础。
 > - **2018 — 循环自指实证系统的封闭研究牢笼警示** 勒默尔深入剖析可见学习实证模型，指出在缺乏外部现实对应的情境下，极高统计信度反而掩盖了真实效度归零并沦为“研究牢笼”。[[Argument_Rømer_2018_EPT|(Rømer, 2018, p. 6)]]
 > - **2020–2025 — 质性主题分析与跨案例编码员信度规程化** 奥康纳与约菲（O'Connor and Joffe, 2020）及刘伟等学者系统规范了质性研究中的编码员间信度操作规程，通过多名独立研究者交叉比对与盲审提高跨案例综合的客观性与透明度。[[Argument_Liu_2025_IndHE|(Liu et al., 2025, p. 190)]]
 > - **2021 — 批判政策社会学超越信效度技术话语窠臼** 谢爱磊等学者系统梳理国际文献，提出超越单纯检验 PISA 测量信度与效度的狭隘框架，转向批判超国家量化治理背后的去背景化机制与意识形态规训。[[Argument_Xie_Li_Huang_2021_GEO|(谢爱磊等, 2021, pp. 74–75)]]
@@ -260,11 +266,11 @@ updated: 2026-12-03
 > > - **评价逻辑与元分析建模立场** 认为通过自[[Variable|变量]]（教学干预）与因变量（学习产出）的标准化互证，能够构建具有极高内部一致性、数据自洽性与统计信度的评价模型，从而提供跨越异质情境的稳健因果基准。
 > > - **批判教育哲学立场** 勒默尔尖锐指出，当因变量与自变量完全在评价语言系统内相互循环界定时，整个体系虽能展现出极高的统计信度，却因割裂了与外部真实教育实践与学科内容的对应而陷入实质效度危机，高信度成为构筑脱离外部世界之“研究牢笼”的技术外壳（[[Argument_Rømer_2018_EPT|Rømer, 2018, p. 6]]）。
 >
-> > [!axis] 二阶元分析宏观结论可靠性 vs 底层文献准入质控门槛
-> > 探讨宏观证据综合的结论可信度究竟来自海量数据的简单叠加，还是取决于严格的方法学准入筛选。
+> > [!axis] [[Meta-meta-analysis|二阶元分析]]宏观结论可靠性 vs 底层文献准入质控门槛
+> > 探讨宏观[[Research Synthesis|证据综合]]的结论可信度究竟来自海量数据的简单叠加，还是取决于严格的方法学准入筛选。
 > >
 > > - **海量数据汇总立场** 认为纳入数百项元分析和数万项初级研究能够通过大样本稀释偏倚，形成跨情境的稳健可靠结论。
-> > - **方法学门槛批判立场** [[Argument_Terhart_2014_HolyGrail|Terhart (2014, p. 14)]] 指出，元分析结论的可靠性高度取决于文献准入标准的严格程度；缺乏严格质控而将严谨实验与粗疏调查混为一谈，会导致底层证据可靠性瓦解，使宏观结论丧失判准。
+> > - **方法学门槛[[Analytical Stance|批判立场]]** [[Argument_Terhart_2014_HolyGrail|Terhart (2014, p. 14)]] 指出，元分析结论的可靠性高度取决于文献准入标准的严格程度；缺乏严格质控而将严谨实验与粗疏调查混为一谈，会导致底层证据可靠性瓦解，使宏观结论丧失判准。
 
 > [!warning|limits] 适用局限
 > - 信度仅是[[Evaluation Research|评价研究]]质量的维度之一，必须与构念效度协同考察；脱离效度保障的高信度测量在实践中缺乏科学推论价值。
@@ -279,9 +285,9 @@ updated: 2026-12-03
 > | [[Construct Validity]] | 概念 | 信度构成效度的必要非充分条件，两者存在动态权衡。 |
 > | [[Qualitative Reliability]] | 概念 | 质性范式下信度的重构形态，重在情境忠实性与分析可依赖性。 |
 > | [[Space of Equivalence]] | 概念 | 超国家指标治理依托统一统计信度构建跨国通约的等值空间。 |
-> | [[Research Cage]] | 概念 | 封闭实证评价模型中循环自指的高信度掩盖[[External Validity|外部效度]]丧失的研究牢笼。 |
+> | [[Research Cage]] | 概念 | 封闭实证评价模型中循环自指的高信度掩盖[[External Validity\|外部效度]]丧失的研究牢笼。 |
 > | [[Internal Consistency]] | 方法 | 信度作为内部一致性的具体实现形态，以 Cronbach $\alpha$ 与折半法为代表。 |
-> | [[Test-Retest Reliability]] | 方法 | 信度作为稳定性向度的具体[[Operationalization|操作化]]路径。 |
+> | [[Test-Retest Reliability]] | 方法 | 信度作为稳定性向度的具体[[Operationalization\|操作化]]路径。 |
 > | [[Inter-Rater Reliability]] | 方法 | 信度作为等值性向度在多观察者数据录入中的保障规程。 |
 
 ---

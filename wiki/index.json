@@ -6108,6 +6108,19 @@
     ]
   },
   {
+    "title": "Hard-to-Do Science",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Hard-to-Do Science.md",
+    "aliases": [
+      "难做的科学",
+      "难做科学",
+      "最难做的科学",
+      "Hard-to-Do vs. Easy-to-Do Science",
+      "难做科学与易做科学",
+      "The Hardest Science of All"
+    ]
+  },
+  {
     "title": "Hierarchy of the Arts",
     "type": "concept",
     "path": "wiki/concepts/educational-philosophy/Hierarchy of the Arts.md",
@@ -9428,7 +9441,11 @@
     "type": "concept",
     "path": "wiki/concepts/educational-psychology/Academic Anxiety.md",
     "aliases": [
-      "学业焦虑"
+      "学业焦虑",
+      "评价焦虑",
+      "考试焦虑",
+      "Evaluation Anxiety",
+      "Test Anxiety"
     ]
   },
   {
@@ -40290,6 +40307,17 @@
     ]
   },
   {
+    "title": "Lee J. Cronbach",
+    "type": "person",
+    "path": "wiki/persons/us/Lee J. Cronbach.md",
+    "aliases": [
+      "李·克隆巴赫",
+      "克隆巴赫",
+      "Lee Cronbach",
+      "Cronbach, L. J."
+    ]
+  },
+  {
     "title": "Leo Szilard",
     "type": "person",
     "path": "wiki/persons/us/Leo Szilard.md",
@@ -55727,6 +55755,19 @@
       "聚焦数学方案",
       "FocusMath Intervention",
       "Pearson FocusMath"
+    ],
+    "subtype": "program"
+  },
+  {
+    "title": "Follow-Through Study",
+    "type": "fact",
+    "path": "wiki/facts/us/Follow-Through Study.md",
+    "aliases": [
+      "跟进研究",
+      "持续推进计划评估",
+      "Project Follow Through",
+      "Follow Through Evaluation",
+      "跟进评估研究"
     ],
     "subtype": "program"
   },

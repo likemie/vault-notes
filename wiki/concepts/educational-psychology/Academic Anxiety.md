@@ -2,26 +2,67 @@
 title: Academic Anxiety
 aliases:
   - 学业焦虑
-summary: "Visible Learning MetaX 因素焦虑、数学／科学焦虑、减轻焦虑项目、考试焦虑的条目，归属学生 › 情绪；目前只收录 MetaX 元分析汇总数据，概念界定待补充。"
+  - 评价焦虑
+  - 考试焦虑
+  - Evaluation Anxiety
+  - Test Anxiety
+summary: "学生在学业学习、学科任务与测验评价情境中产生的紧张、担忧与生理唤醒反应，涵盖一般学业焦虑、数学与科学焦虑及考试/评价焦虑；元分析显示其总体与学业成就呈负相关，但赫尔姆克对 93 个中小学课堂的实证研究表明，逐班相关系数在 −0.80 至 +0.45 间剧烈分异且存在学段机制差异。"
 type: concept
 domain: "educational-psychology"
-related_count: 0
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 10
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - metax
-related_concepts: []
+related_concepts:
+  - "[[Academic Achievement]]"
+  - "[[Interaction Effect]]"
+  - "[[Heterogeneity]]"
+  - "[[Variable]]"
+  - "[[Student Motivation]]"
 related_theories: []
-related_methods: []
+related_methods:
+  - "[[Meta-analysis]]"
+  - "[[Questionnaire]]"
+  - "[[Effect Size]]"
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Andreas Helmke]]"
 related_facts: []
-related_arguments: []
-confidence: medium
-status: draft
+related_arguments:
+  - "[[Argument_Berliner_2002_ER]]"
+confidence: high
+status: active
 created: 2026-10-22
-updated: 2026-10-22
+updated: 2026-12-06
+---
+
+> [!def] Academic Anxiety
+> 学业焦虑（Academic Anxiety）指学生在学业学习、特定学科任务（如数学、科学、外语）以及测验与评价情境（评价焦虑、考试焦虑）中体验到的担忧、紧张与负性情绪唤醒。大规模[[Meta-analysis|元分析]]汇总表明，学业焦虑、数学与科学焦虑及考试焦虑总体上与学生[[Academic Achievement|学业成就]]呈负相关，而针对性的减轻焦虑项目呈现显著正向干预效果。同时，课堂层面的微观实证研究指出，评价焦虑与学业成绩的关系高度依赖具体课堂情境，在跨班平均值背后存在从严重削弱成绩到转化为积极动力的剧烈分异。[[Argument_Berliner_2002_ER|(Snow et al., 1995; 引自 Berliner, 2002, p. 19)]]
+
+> [!concept-lens] 概念透镜
+> - **含义** 刻画学生在面对学业挑战、能力评估与高利害测验时的情绪压力与认知干扰状态。
+> - **用途** 用于解释相同教学条件下学生成绩分化的情感机制、评估减轻焦虑干预的补偿效能，并作为检验课堂高阶[[Interaction Effect|交互作用]]与[[Heterogeneity|异质性]]的典型心理[[Variable|变量]]。
+> - **边界** 学业焦虑聚焦于与学习任务和学业评价直接关联的情境性情绪反应，区别于临床意义上的广泛性焦虑障碍，也不等同于单纯缺乏[[Student Motivation|学习动机]]。
+
+> [!boundary]- 概念边界
+> - 不等于 临床广泛性焦虑障碍 — 学业焦虑锚定于课堂学习、学科计算或测验评价等特定教育场景，随教学氛围、反馈方式与学段特征动态波动。
+> - 不等于 必然的学业破坏因素 — 尽管跨样本均值呈现负向关联，但在特定课堂生态中，适度评价焦虑可能转化为促使学生投入学习的积极动机力量。[[Argument_Berliner_2002_ER|(Berliner, 2002, p. 19)]]
+
+---
+
+> [!concept-proposition] 命题一｜评价焦虑与学业成就的总体负相关掩盖了极端的课堂情境[[Heterogeneity|异质性]]与学段机制分化
+> **课堂高阶交互与平均规律的遮蔽效应** 探讨以跨班平均相关概括学业焦虑效应时所遗漏的局部课堂复杂性与学段差异。
+
+> [!claim] [[Andreas Helmke|Helmke, A.]]
+> **93 个中小学课堂中的评价焦虑分异与学段机制差异** [[Andreas Helmke|安德烈亚斯·赫尔姆克]]（Andreas Helmke）在 54 个小学课堂与 39 个中学课堂（共 93 个课堂）中，将学生评价焦虑[[Questionnaire|问卷]]得分与[[Academic Achievement|学业成就]]测验成绩进行相关分析。总体平均结果确实呈现温和负相关（评价焦虑越高，测验得分越低），看似构成一条可推广的一般规律。然而，逐班拆解后发现，各课堂内的相关系数从约 −0.80 分布至 0，少数课堂甚至出现高达 +0.45 的正相关：部分课堂中评价焦虑严重削弱了学生表现，部分课堂中几乎无影响，而在少数课堂中评价焦虑反而转化为积极的动机力量并提升了学业成绩。此外，评价焦虑降低学业成绩的作用机制在小学课堂与中学课堂中也截然不同。[[Argument_Berliner_2002_ER|(Snow et al., 1995; 引自 Berliner, 2002, p. 19)]]
+
+---
+
+> [!warning] 适用局限
+> 依据大样本元分析或跨班平均相关系数推断学业焦虑对单一课堂的影响存在显著误判风险。由于教学互动、教师评价取向、同伴氛围与学生学段特征构成高阶交互，93 个课堂可能呈现出 93 种迥异的焦虑—成就关系模式，干预设计须结合地方课堂情境诊断。[[Argument_Berliner_2002_ER|(Berliner, 2002, p. 19)]]
+
 ---
 
 > [!metax-divider]
@@ -102,3 +143,29 @@ updated: 2026-10-22
 > > | Namung et al. (2019) | Test anxiety | 131 | NA | 478 | -0.72 |  |
 > > | Bak & Im (2010) | Test anxiety | 195 | NA | 1,538 | -0.24 |  |
 > > | Robson et al. (2023) | Test anxiety with achievement | 76 | 31,654 | 30 | -0.39 |  |
+
+> [!empirical-divider]
+
+> [!ref-table]- 其他实证结果（无[[Effect Size|效应量]]）
+> <span class="concept-other-empirical-table-marker" aria-hidden="true"></span>
+>
+> | 研究 | 样本与情境 | 研究设计 | 变量或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
+> |---|---|---|---|---|---|---|
+> | [[Andreas Helmke\|Helmke]]（引自 Snow et al., 1995；[[Argument_Berliner_2002_ER\|Berliner, 2002, p. 19]]） | 54 个小学课堂与 39 个中学课堂（共 93 个课堂） | 课堂层级相关分析（问卷与学业测验） | 学生评价焦虑得分与学业成就测验得分相关系数 | 总体平均呈温和负相关；逐班相关系数跨度为 −0.80 至 0，少数课堂达 +0.45；小学与中学负向作用机制存在差异 | 跨 93 个课堂的分布异质性证据 | 证实跨班平均相关掩盖局部课堂的极端异质性，凸显教育研究中的高阶交互与情境依赖 |
+
+---
+
+> [!entry-map] 条目关联
+>
+> | 条目 | 类型 | 关系 |
+> |:-----|:-----|:-----|
+> | [[Academic Achievement]] | 概念 | 核心结果变量，总体与学业焦虑呈负相关，但在具体课堂内可出现方向逆转。 |
+> | [[Interaction Effect]] | 概念 | 评价焦虑在 93 个课堂中的分异构成了课堂高阶交互作用的经典实证例证。 |
+> | [[Heterogeneity]] | 概念 | 揭示跨班均值掩盖 −0.80 至 +0.45 课堂级异质模式的方法学案例。 |
+> | [[Student Motivation]] | 概念 | 在少数课堂情境中，评价焦虑可转化为推动学业提升的积极动机力量。 |
+> | [[Andreas Helmke]] | 人物 | 开展 93 个中小学课堂评价焦虑实证研究的学者。 |
+
+---
+
+> [!evidence-grid-a] 相关研究索引
+> - [[Argument_Berliner_2002_ER|Berliner (2002)]] — 引述赫尔姆克 93 个中小学课堂的评价焦虑实证研究（Snow et al., 1995），以 −0.80 至 +0.45 的逐班相关分布与中小学机制分化论证课堂高阶交互的普遍性（p. 19）。

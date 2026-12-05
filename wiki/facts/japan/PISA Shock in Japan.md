@@ -11,7 +11,7 @@ subtype: event
 region: japan
 fact_region: "japan"
 fact_kind: "event"
-fact_related_count: 27
+fact_related_count: 28
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#fef3c7"
@@ -26,6 +26,7 @@ related_concepts:
   - "[[PISA Shock]]"
   - "[[Construct]]"
   - "[[Active Learning]]"
+  - "[[Student Attitude]]"
   - "[[PISA Literacy]]"
   - "[[Competitiveness]]"
   - "[[Student Motivation]]"
@@ -59,7 +60,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-11
-updated: 2026-10-30
+updated: 2026-12-06
 ---
 
 ---
@@ -83,7 +84,7 @@ updated: 2026-10-30
 >   - 日本政府启动一系列实质性纠偏措施：全面废除 2002 年新设的培养自主探究的“综合学习时间”核心板块；在公立中小学系统性恢复周六排课；缩短寒暑假期，大幅增加核心基础学科的教学时数与教科书容量（Takayama, 2007; [[Argument_Xie_Li_Huang_2021_GEO|谢爱磊等, 2021]]）。
 >   - 2007 年时隔 43 年正式恢复面向全国小学六年级与初中三年级学生的“全国学力·学习状况调查”，题目全面对标 PISA 分层架构。
 > - **2008 至今 — 新版《学习指导要领》与排位稳步回升**
->   - 2008 年颁布新版《学习指导要领》，确立新“扎实学力”三要素：基础知识技能、思维表达判断力、以及[[Active Learning|主动学习]]态度；在学校层面建立“评估—反馈—改进”实证循环。
+>   - 2008 年颁布新版《学习指导要领》，确立新“扎实学力”三要素：基础知识技能、思维表达判断力、以及[[Active Learning|主动学习]][[Student Attitude|态度]]；在学校层面建立“评估—反馈—改进”实证循环。
 >   - 后续 PISA 周期中日本各科成绩稳步回升，重返 [[OECD]] 顶尖阵营。
 
 ---
@@ -139,11 +140,11 @@ updated: 2026-10-30
 >
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
-> | [[PISA]] | Fact (Global) | 触发日本学力危机大辩论与政策转型的国际学生评估项目。 |
 > | [[PISA Shock]] | Concept | 解释日本在 2004 年因排位下滑引发全国性政策震荡的核心概念。 |
-> | [[Three-Level Mechanism Model of PISA's Impact on Education Policy]] | Theory | 将日本政策回应定性为“第三象限：政策背书 × 范围广”的理论模型。 |
 > | [[PISA Literacy]] | Concept | 文部科学省重塑国家扎实学力所直接吸纳的核心构念。 |
 > | [[Active Learning]] | Concept | 2008 年新指导要领针对震荡反思所确立的主动[[Inquiry-Based Learning\|探究学习]][[Paradigm\|范式]]。 |
+> | [[Three-Level Mechanism Model of PISA's Impact on Education Policy]] | Theory | 将日本政策回应定性为“第三象限：政策背书 × 范围广”的理论模型。 |
+> | [[PISA]] | Fact (Global) | 触发日本学力危机大辩论与政策转型的国际学生评估项目。 |
 
 ---
 

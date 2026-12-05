@@ -2,7 +2,7 @@
 title: Home Environment
 aliases:
   - 家庭环境
-summary: "Visible Learning MetaX 因素家庭环境的条目，归属家庭 › 家庭环境；目前只收录 MetaX 元分析汇总数据，概念界定待补充。"
+summary: "家庭为儿童提供的认知刺激、沟通支持、读写与数学学习资源及生活秩序等校外成长生态；在《可见的学习》中归属家庭领域（德语版附录“家庭刺激水平” d = 0.57，MetaX 8 项元分析汇总 d = 0.33），属于对学业成就影响显著但难以由学校单方面控制的外部背景因素。"
 type: concept
 domain: "sociology-of-education"
 related_count: 0
@@ -19,10 +19,33 @@ related_persons: []
 related_facts: []
 related_arguments: []
 confidence: medium
-status: draft
+status: active
 created: 2026-10-22
-updated: 2026-10-22
+updated: 2026-12-06
 ---
+
+---
+
+> [!def] Home Environment
+> **家庭环境（Home Environment，德译作 *Häusliches Anregungsniveau*，即家庭刺激水平）** 指家庭日常生活为儿童学习与成长提供的智力刺激、沟通支持、读写与数学活动条件以及生活秩序的综合质量。在[[John Hattie|约翰·哈蒂]]（John Hattie）《[[Visible Learning|可见的学习]]》六大影响领域中，家庭领域占效应量占比的 14%，德语版 138 项因素表报告家庭刺激水平效应量为 $d = 0.57$；MetaX 数据库汇总 8 项[[Meta-analysis|元分析]]（227 项研究、126,243 名被试）报告综合效应量 $d = 0.33$，涵盖家庭读写环境、家庭沟通支持、家庭数学环境与减少家庭混乱等维度。[[Argument_Zierer_2015_KAS|(Zierer, 2015, pp. 17, 33)]]
+
+> [!concept-lens|notitle] 概念透镜
+> - **含义** 聚焦家庭内部促进儿童认知与语言发展的互动质量、学习资源与稳定秩序，强调家庭在儿童成长中的首要育人角色。
+> - **用途** 解释校外背景差异对学生[[Academic Achievement|学业成就]]的持续影响，并为家校协同划定职责边界（如德国《基本法》确立父母承担首要教育责任，学校须与家庭合作而无法完全替代家庭）。[[Argument_Zierer_2015_KAS|(Zierer, 2015, pp. 17–18, 25)]]
+> - **边界** 归属《可见的学习》中难以由学校直接改动的红色领域，侧重家庭日常刺激与互动质量，区别于单纯的家庭经济收入或静态社会经济地位指标。
+
+> [!warning|limits] 适用局限
+> 如下方 MetaX 收录的 8 项一阶元分析所示，家庭环境各细分维度的效应跨度较大，其中早期综合家庭学习环境（Iverson & Walberg, 1982, $d = 0.80$）与家庭读写环境（Dong & Chow, 2022, $d = 0.68$）效应较高，而移民家庭的父母期望（Kaya & Selvitopu, 2023, $d = 0.06$）效应较弱；由于家庭因素主要源自观察性与相关研究，解释时须区分背景相关与学校可直接干预的因果效应。
+
+---
+
+> [!entry-map] 条目关联
+>
+> | 条目 | 类型 | 关系 |
+> |:-----|:-----|:-----|
+> | [[Visible Learning]] | 概念 | 将家庭环境及家庭领域（占比 14%）纳入影响学业成就的六大领域框架。 |
+> | [[Academic Achievement]] | 概念 | 家庭读写、沟通支持与秩序环境持续预测并影响学生的学业成就表现。 |
+> | [[Prior Achievement]] | 概念 | 与家庭环境同属红色校外背景因素，共同塑造学生带入课堂的学业起点。 |
 
 > [!metax-divider]
 
@@ -44,3 +67,8 @@ updated: 2026-10-22
 > > | Andrews et al. (2021) | Lack of home chaos | 35 | 15,850 | 36 | 0.32 |  |
 > > | Kaya & Selvitopu (2023) | Family relations with immigrants | 31 | 38,057 | 21 | 0.24 |  |
 > > | Kaya & Selvitopu (2023) | Parental expectations with immigrants | 31 | 38,057 | 13 | 0.06 |  |
+
+---
+
+> [!evidence-grid-a|notitle] 相关研究索引
+> - [[Argument_Zierer_2015_KAS|Zierer (2015)]] — 将家庭领域（占比 14%）归入学校难以直接改动的红色领域，援引《基本法》重申父母首要育人责任并在附录表中收录家庭刺激水平（$d = 0.57$）（pp. 17, 25, 33）。

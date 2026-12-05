@@ -12,7 +12,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 36
+person_related_count: 38
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -38,6 +38,7 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Construct]]"
   - "[[Evidence-Based Education]]"
+  - "[[Scientific Explanation]]"
   - "[[Educational Brokerage Agency]]"
   - "[[Student Motivation]]"
   - "[[Knowledge Transfer]]"
@@ -58,6 +59,7 @@ related_methods:
 related_instruments:
   - "[[Collegiate Learning Assessment]]"
 related_persons:
+  - "[[Lee J. Cronbach]]"
   - "[[Tina Seidel]]"
 related_facts:
   - "[[American Educational Research Association]]"
@@ -73,14 +75,14 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-18
-updated: 2026-12-04
+updated: 2026-12-06
 ---
 
 ---
 
 > [!person-profile] 人物档案
 > - **身份位置** 美国当代著名教育心理学家、心理测量学家与统计学家，斯坦福大学教育学院名誉院长兼名誉讲席教授（I. James Quillen Dean Emeritus and Margaret Jacks Professor of Education Emeritus），美国教育研究协会（[[American Educational Research Association]], AERA）前主席（2007–2008）。
-> - **核心角色** 现代心理与教育测量理论、复杂能力[[Authentic Assessment\|表现性评价]]以及教育科学[[Knowledge Mediation\|知识中介]]理论的跨领域重要开拓者；在测量学界与李·克隆巴赫（Lee Cronbach）等人共同开创概化理论（[[External Validity\|generalizability]] Theory），在教育政策与实践领域系统论述学术研究与教学行动之间的异质逻辑及知识中介机制。
+> - **核心角色** 现代心理与教育测量理论、复杂能力[[Authentic Assessment\|表现性评价]]以及教育科学[[Knowledge Mediation\|知识中介]]理论的跨领域重要开拓者；在测量学界与[[Lee J. Cronbach|李·克隆巴赫]]（Lee Cronbach）等人共同开创概化理论（[[External Validity\|generalizability]] Theory），在教育政策与实践领域系统论述学术研究与教学行动之间的异质逻辑及知识中介机制。
 > - **代表贡献** 提出经典的沙维尔森自我概念多层级模型（Shavelson et al., 1976）；奠定概化理论的测量误差方差分解框架（Shavelson & Webb, 1991）；主导研发大学学习评估测验（[[Collegiate Learning Assessment]], CLA）；在《教师教育杂志》与国际讲席中系统建构教育中介理论（Shavelson, 2020）。
 
 ---
@@ -110,7 +112,7 @@ updated: 2026-12-04
 ---
 
 > [!person-thesis] 主张一｜科研生产与教学实践的异质逻辑须借助专业知识中介来弥合
-> 教育研究致力于建立对真实人类认知、测量误差与实践情境的科学解释，其学术奖励机制优先激励假说检验与理论积累；一线教学决策则要求在高度时间压力与不确定性中迅速作出情境化行动。这种生产目标与行动情境的深层分化造成了长期的“转移阻滞”，因此需要设立兼具科学鉴别力与教学论转译能力的[[Educational Brokerage Agency\|知识中介机构]]，搭建连通科研界与师资培养者的双向桥梁。[[Argument_Knogler_2025_BB\|(Knogler et al., 2025, pp. 13–14)]]
+> 教育研究致力于建立对真实人类认知、测量误差与实践情境的[[Scientific Explanation|科学解释]]，其学术奖励机制优先激励假说检验与理论积累；一线教学决策则要求在高度时间压力与不确定性中迅速作出情境化行动。这种生产目标与行动情境的深层分化造成了长期的“转移阻滞”，因此需要设立兼具科学鉴别力与教学论转译能力的[[Educational Brokerage Agency\|知识中介机构]]，搭建连通科研界与师资培养者的双向桥梁。[[Argument_Knogler_2025_BB\|(Knogler et al., 2025, pp. 13–14)]]
 >
 > > [!thesis-quote] 《教学研究与教师教育：弥合鸿沟的中介机制》（2020，Knogler 等人引述）
 > > 教育研究往往优先致力于推动理论发展、建构解释模型与推进科学知识积累，有别于直接向教师提供具体的微观行动建议；这种学术生产导向直接决定了研究成果难以自发转变为对一线实践者即时可用的决策资源。[[Argument_Knogler_2025_BB\|(Knogler et al., 2025, p. 13)]]

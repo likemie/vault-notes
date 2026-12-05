@@ -112,7 +112,6 @@ related_concepts:
   - "[[Pedagogical Hybridity]]"
   - "[[Hybrid Pedagogy]]"
   - "[[Educational Meritocracy]]"
-  - "[[Soft Power]]"
   - "[[Public Value]]"
   - "[[Return on Investment]]"
   - "[[PISA Shock]]"
@@ -121,6 +120,7 @@ related_concepts:
   - "[[Rashomon Effect]]"
   - "[[Champ]]"
   - "[[Construct]]"
+  - "[[Soft Power]]"
   - "[[Social Economy]]"
   - "[[Output-Oriented Governance]]"
 related_theories:
@@ -241,7 +241,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-14
-updated: 2026-12-03
+updated: 2026-12-06
 ---
 
 > [!claim] 核心定位
@@ -472,14 +472,6 @@ updated: 2026-12-03
 >
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
-> | [[PISA]] | Fact (Program) | OECD 主导的全球最大规模基础教育[[Academic Achievement\|学业成就]]评估项目，其核心[[Governing at a Distance\|远处治理]]工具。 |
-> | [[OECD AHELO Project]] | Fact (Program) | OECD 启动的高等教育学习成果评估可行性研究，试图将指标治理拓展至大学教学质量领域。[[Argument_Morgan_Shahjahan_2014_CE\|(Morgan & Shahjahan, 2014)]] |
-> | [[PISA Governing Board]] | Fact (Organization) | OECD 内部统筹 PISA 测评生产、战略规划与优先事项的跨国政府代表委员会。[[Argument_Morgan_Shahjahan_2014_CE\|(Morgan & Shahjahan, 2014)]] |
-> | [[Economics of Education Movement]] | Fact (Event) | 战后在美国兴起、为 OECD 将教育重构为生产性资本投资奠定理论基石的历史运动。 |
-> | [[Sputnik Shock 1957]] | Fact (Event) | 触发美欧科技教育恐慌的里程碑事件，直接催化了 OECD 的教育治理干预职能。 |
-> | [[Comparative Education Center at Chicago 1958]] | Fact (Organization) | 配合美国冷战战略与 OECD 早期[[Human Capital Theory\|人力资本]]教育政策研究的重要学术智库中心。 |
-> | [[International Institute for Educational Planning]] | Fact (Organization) | 联合国教科文组织下属机构，冷战期与 OECD 共同作为教育规划[[Development Turn in Comparative Education\|发展转向]]的关键载体。 |
-> | [[Governing at a Distance]] | Theory | OECD 运用量化基准与同行[[Soft Power\|软实力]]压力调控主权国家教育政策的核心治理机制。 |
 > | [[Governing by Numbers]] | Concept | OECD 治理实践的本质机制，通过指标建构、跨国排行与统计技术实现行政合法性。 |
 > | [[Commensuration]] | Concept | OECD 通过 PISA 等测试制造跨国[[Space of Equivalence\|等值空间]]、使不同教育系统获得可比性的核心统计技术。 |
 > | [[Steering at a Distance]] | Concept | OECD 凭借跨国比较指标与排行榜恐慌在不具备强制主权的情况下远程调控各国内部政策的机制。 |
@@ -489,29 +481,37 @@ updated: 2026-12-03
 > | [[Development Turn in Comparative Education]] | Concept | OECD 早期推动的将比较教育研究重心从西方传统转向发展中国家人力规划的[[Paradigm\|范式]]演进。 |
 > | [[PISA Shock]] | Concept | OECD 测验数据公布后在各受测国内部因学业表现不及预期而激发的全国性教育危机。 |
 > | [[Reference Society]] | Concept | PISA 排名在跨国空间内自动塑就的教育改革样板社会，成为各国[[Policy Borrowing\|政策借用]]竞相模仿的对象。 |
-> | [[Human Capital Theory]] | Theory | OECD 将教育规划与经济增长全面挂钩的经济哲学基础与核心合法性渊源。 |
 > | [[Mediatised Governance]] | Concept | OECD 测评数据进入主权国家后，与本土政治修辞及[[Media Logic\|媒体逻辑]]深度交织形成的治理异化形态。 |
 > | [[Rashomon Effect]] | Concept | 解释同一批 OECD 评估数据被国际组织、本土政客与大众媒体赋予多重冲突真实的[[Epistemology\|认识论]]效应。 |
 > | [[Navigation Metaphor in Comparative Education]] | Concept | 战后比较教育坚持的超然政策咨询范式，后遭 OECD 经济主义与指标治理体系深度解构。 |
-> | [[Wolfgang Mitter]] | Person | 揭示 OECD 经济导向教育政策对欧洲比较教育学科自主性与认识论侵蚀的代表学者。 |
 > | [[Global Educational Policy Field]] | Concept | 经合组织依托测量资本与象征资本确立仲裁权威的跨国博弈[[Champ\|场域]]。 |
 > | [[South-South Cooperation]] | Concept | 经合组织发展援助委员会 2011 年釜山论坛确立合法性的南南互学互鉴与技术协作模式。 |
 > | [[Policy Ambassador]] | Concept | 穿梭于多边组织网络、打破经合组织单向政策转移预设的跨国政策使者。 |
 > | [[Technical Rationality]] | Concept | 经合组织[[Policy Transfer Framework\|政策转移框架]]所预设的纯粹工具理性与科学实证主义技术范式。 |
-> | [[Strengthening the Impact of Education Research Project]] | Fact (Program) | OECD CERI 启动的旗舰跨国调查项目，覆盖 29 国 37 个教育系统，系统摸排[[Knowledge Mobilisation\|知识动员]]与证据生态治理机制。 |
 > | [[Evidence Ecosystem]] | Concept | OECD 倡导的新一代知识治理核心[[Construct\|构念]]，超越线性传递与点状网络，强调全系统动态反馈与使能机制。 |
 > | [[National Innovation System]] | Concept | OECD 于 1990 年代官方采纳的科技政策新范式，超越单一研发投入指标，关注多主体互动学习。 |
-> | [[Chris Freeman]] | Person | [[Evolutionary Economics\|演化经济学]]家，受 OECD 委托撰写早期跨国研发统计报告，后推动 OECD 科技政策转向[[Innovation Policy Paradigms\|创新系统范式]]。 |
 > | [[Social Imaginary]] | Concept | OECD 自 1990 年代中期起围绕[[Knowledge-Based Economy\|知识经济]]建构并跨国传播的核心话语与规范图景。 |
+> | [[Global Educational Discourse]] | Concept | 经合组织与世行、教科文组织深度参与建构并捆绑推销的“信息时代”五大支柱全球标准化模型。[[Argument_Beech_2009_GlobalGarden\|(Beech, 2009b, pp. 348–349)]] |
+> | [[Governing at a Distance]] | Theory | OECD 运用量化基准与同行[[Soft Power\|软实力]]压力调控主权国家教育政策的核心治理机制。 |
+> | [[Human Capital Theory]] | Theory | OECD 将教育规划与经济增长全面挂钩的经济哲学基础与核心合法性渊源。 |
+> | [[Beech's Model of Discourse Circulation]] | Theory | 比奇构建的五位置流通模型，揭示经合组织等国际机构受紧迫实用主义驱动过度简化知识并参与话语中介。[[Argument_Beech_2009_GlobalGarden\|(Beech, 2009b, pp. 350–353)]] |
+> | [[Wolfgang Mitter]] | Person | 揭示 OECD 经济导向教育政策对欧洲比较教育学科自主性与认识论侵蚀的代表学者。 |
+> | [[Chris Freeman]] | Person | [[Evolutionary Economics\|演化经济学]]家，受 OECD 委托撰写早期跨国研发统计报告，后推动 OECD 科技政策转向[[Innovation Policy Paradigms\|创新系统范式]]。 |
 > | [[Fazal Rizvi]] | Person | 批判政策社会学家，深入剖析 OECD 知识经济社会想象与全球教育政策转向的代表学者。 |
 > | [[Bob Lingard]] | Person | 教育政策社会学家，揭示 OECD 数字治理、PISA 等值空间与远处治理机制的核心学者。 |
-> | [[Global Educational Discourse]] | Concept | 经合组织与世行、教科文组织深度参与建构并捆绑推销的“信息时代”五大支柱全球标准化模型。[[Argument_Beech_2009_GlobalGarden\|(Beech, 2009b, pp. 348–349)]] |
-> | [[Beech's Model of Discourse Circulation]] | Theory | 比奇构建的五位置流通模型，揭示经合组织等国际机构受紧迫实用主义驱动过度简化知识并参与话语中介。[[Argument_Beech_2009_GlobalGarden\|(Beech, 2009b, pp. 350–353)]] |
 > | [[Jason Beech]] | Person | 比较教育学者；实证剖析经合组织 1964 年拉美规划报告、五大支柱[[Discourse\|话语]]共谋及对[[UNESCO\|教科文组织]]领导权挤压的代表学者。 |
 > | [[Steen Nepper Larsen]] | Person | 批判经合组织[[Panopticism\|全景敞视]]式量化测评体制与存在性自由剥夺的丹麦批判哲学家。 |
 > | [[Andreas Schleicher]] | Person | 经合组织教育与技能司司长、PISA 项目核心主导者，在 2018 哥本哈根会议倡导[[Metacognition\|元认知]]反思思维。 |
-> | [[Millennium Development Goals]] | Fact (Policy) | 经合组织 DAC 1996 年报告确立的两项教育指标直接成为千年发展目标教育条款的蓝本。[[Argument_King_2007_CE\|(King, 2007, pp. 380–382)]] |
 > | [[Kenneth King]] | Person | 考证经合组织 DAC 确立国际开发目标并精简全球教育议程历史脉络的比较教育学者。 |
+> | [[PISA]] | Fact (Program) | OECD 主导的全球最大规模基础教育[[Academic Achievement\|学业成就]]评估项目，其核心[[Governing at a Distance\|远处治理]]工具。 |
+> | [[OECD AHELO Project]] | Fact (Program) | OECD 启动的高等教育学习成果评估可行性研究，试图将指标治理拓展至大学教学质量领域。[[Argument_Morgan_Shahjahan_2014_CE\|(Morgan & Shahjahan, 2014)]] |
+> | [[Strengthening the Impact of Education Research Project]] | Fact (Program) | OECD CERI 启动的旗舰跨国调查项目，覆盖 29 国 37 个教育系统，系统摸排[[Knowledge Mobilisation\|知识动员]]与证据生态治理机制。 |
+> | [[PISA Governing Board]] | Fact (Organization) | OECD 内部统筹 PISA 测评生产、战略规划与优先事项的跨国政府代表委员会。[[Argument_Morgan_Shahjahan_2014_CE\|(Morgan & Shahjahan, 2014)]] |
+> | [[Comparative Education Center at Chicago 1958]] | Fact (Organization) | 配合美国冷战战略与 OECD 早期[[Human Capital Theory\|人力资本]]教育政策研究的重要学术智库中心。 |
+> | [[International Institute for Educational Planning]] | Fact (Organization) | 联合国教科文组织下属机构，冷战期与 OECD 共同作为教育规划[[Development Turn in Comparative Education\|发展转向]]的关键载体。 |
+> | [[Millennium Development Goals]] | Fact (Policy) | 经合组织 DAC 1996 年报告确立的两项教育指标直接成为千年发展目标教育条款的蓝本。[[Argument_King_2007_CE\|(King, 2007, pp. 380–382)]] |
+> | [[Economics of Education Movement]] | Fact (Event) | 战后在美国兴起、为 OECD 将教育重构为生产性资本投资奠定理论基石的历史运动。 |
+> | [[Sputnik Shock 1957]] | Fact (Event) | 触发美欧科技教育恐慌的里程碑事件，直接催化了 OECD 的教育治理干预职能。 |
 
 ---
 

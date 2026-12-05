@@ -7,7 +7,7 @@ aliases:
 summary: "OECD 国际学生评估项目（PISA）确立的面向现实生活问题的数学胜任力评价框架，强调学生在复杂多样情境中将现实问题数学化、运用概念规律进行数理推理与计算，以及解释并评估数学结果在现实情境中合理性的完整建构过程。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 22
+related_count: 23
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Variable]]"
   - "[[Governing by Numbers]]"
   - "[[Construct Validity]]"
+  - "[[Critique of PISA]]"
 related_theories:
   - "[[Human Capital Theory]]"
 related_methods:
@@ -86,7 +87,7 @@ updated: 2026-12-06
 ---
 
 > [!feature] 核心要素
-> - **数学化建模循环（The Modeling Cycle）** 构成评价动态操作的核心主干：① **表征与形式化（Formulate）** 从复杂杂乱的现实情境中识别数学结构、抽象[[Variable|变量]]并建立数学模型；② **运用与求解（Employ）** 应用数学概念、运算法则、图表转换与公理进行逻辑推理、计算与推导；③ **解释与评价（Interpret and Evaluate）** 将数学解反向置入原始现实背景中，检验其是否符合实际常识、边界条件与社会决策约束；④ **数理推理（Mathematical Reasoning）** 贯穿全过程的逻辑演绎、归纳、批判性质疑与策略选择（PISA 2022 进一步将其确立为最高位伞状支柱）。[[Argument_Slethaug_2010_InternationalEducation|(Slethaug, 2010, pp. 6–8)]]
+> - **数学化建模循环（The Modeling Cycle）** 构成评价动态操作的核心主干：① **表征与形式化（Formulate）** 从复杂杂乱的现实情境中识别数学结构、抽象[[Variable|变量]]并建立数学模型；② **运用与求解（Employ）** 应用数学概念、运算法则、图表转换与公理进行逻辑推理、计算与推导；③ **解释与评价（Interpret and Evaluate）** 将数学解反向置入原始现实背景中，检验其是否符合实际常识、边界条件与社会决策约束；④ **数理推理（[[Mathematical Reasoning Programme|Mathematical Reasoning]]）** 贯穿全过程的逻辑演绎、归纳、批判性质疑与策略选择（PISA 2022 进一步将其确立为最高位伞状支柱）。[[Argument_Slethaug_2010_InternationalEducation|(Slethaug, 2010, pp. 6–8)]]
 > - **四大宏观内容领域（Overarching Ideas）** 跨越传统分科壁垒的整合维度：① **变化与关系（Change and relationships）**（函数、增长模型、动态系统分析）；② **空间与形状（Space and shape）**（空间感知、透视投影、几何测量与地图导航）；③ **数量（Quantity）**（数值估算、比率与比例、单位换算、量化模式辨识）；④ **不确定性与数据（Uncertainty and data）**（概率事件、统计图表批判分析、抽样推断与风险评估）。
 > - **四大现实应用情境** 确保测评覆盖多样化的个体生活空间：① **个人情境**（家庭理财、购物比价、烹饪配料、个人健康与路线规划）；② **职业情境**（工程测量、库存调度、财务核算、质量控制指标监控）；③ **社会公共情境**（投票统计、国家经济指标分析、城市规划、公共政策数据解读）；④ **科学情境**（天气气候模拟、物理定律检验、医学试验数据分析、生态演变建模）。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, pp. 444–446)]]
 

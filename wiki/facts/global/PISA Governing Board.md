@@ -12,7 +12,7 @@ subtype: organization
 region: global
 fact_region: "global"
 fact_kind: "organization"
-fact_related_count: 15
+fact_related_count: 14
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
@@ -33,7 +33,6 @@ related_concepts:
   - "[[Competitiveness]]"
   - "[[Performance Indicators]]"
   - "[[Transnational Education]]"
-  - "[[Document]]"
 related_theories: []
 related_methods:
   - "[[Back Translation]]"
@@ -50,7 +49,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-19
-updated: 2026-11-11
+updated: 2026-12-06
 ---
 
 ---
@@ -59,9 +58,9 @@ updated: 2026-11-11
 > [[PISA]] 管理委员会（PISA Governing Board, PGB，前身为参测国委员会 Board of Participating Countries, BPC）是[[OECD|经济合作与发展组织]]（OECD）设立的负责统筹监管[[PISA|国际学生评估项目]]的最高政府间决策机构，代表各参与国教育部确立跨国测评的战略优先项并监督实施。[[Argument_Morgan_Shahjahan_2014_CE|(Morgan & Shahjahan, 2014, p. 198)]]
 
 > [!org-context] 机构背景
-> - **成立时间 / 创设背景** 1997 年在 PISA 启动研发时由经合组织正式组建，初称参测国委员会（BPC），旨在为新兴的跨国大型学生测评确立官方治理与质控机制。[[Argument_Morgan_Shahjahan_2014_CE|(Morgan & Shahjahan, 2014, p. 198)]]
+> - **成立时间 / 创设背景** 1997 年在 PISA 启动研发时由经合组织正式组建，初称参测国委员会（BPC），旨在为新兴的跨国大型学生测评确立官方治理与质控机制。
 > - **总部地点 / 业务辐射** 设于法国巴黎经合组织秘书处，业务辐射全球全体 PISA 参测国家与伙伴经济体。
-> - **法人属性与经费基础** 隶属于经合组织教育治理框架下的政府间专门决策委员会；运行经费依托参测国缴纳的 PISA 项目专项分摊资金（Part II 预算）。[[Argument_Morgan_Shahjahan_2014_CE|(Morgan & Shahjahan, 2014, p. 198)]]
+> - **法人属性与经费基础** 隶属于经合组织教育治理框架下的政府间专门决策委员会；运行经费依托参测国缴纳的 PISA 项目专项分摊资金（Part II 预算）。
 > - **核心宗旨与法定职责** 确定 PISA 每轮测评的政策优先目标与评估领域重点，审议并通过各领域测验框架，选聘并全程监管技术总承包商，批准指标体系与最终国际报告的发布。[[Argument_Morgan_Shahjahan_2014_CE|(Morgan & Shahjahan, 2014, p. 198)]]
 
 ---
@@ -69,7 +68,7 @@ updated: 2026-11-11
 > [!org-evolution] 组织发展历程
 > - **1997–2004** **参测国委员会（BPC）创立与指标网络依托期**
 >
->   由负责《[[Education at a Glance|教育概览]]》学习结果指标的 [[International Indicators of Education Systems|INES]] 项目 Network A 成员组建，首任主席为美国代表尤金·欧文（Eugene Owen），主要职责为选拔技术总承包商并把控早期研发进度。[[Argument_Morgan_Shahjahan_2014_CE|(Morgan & Shahjahan, 2014, p. 198)]]
+>   由负责《[[Education at a Glance|教育概览]]》学习结果指标的 [[International Indicators of Education Systems|INES]] 项目 Network A 成员组建，首任主席为美国代表尤金·欧文（Eugene Owen），主要职责为选拔技术总承包商并把控早期研发进度。
 >
 >   - **1997** BPC 在巴黎召开首次全体会议，正式启动 [[PISA]] 2000 [[Test Production|试题研发]]招标规程。
 >   - **1998** BPC 审核并批准阅读、数学与科学三大领域的首套测评框架草案。
@@ -83,7 +82,7 @@ updated: 2026-11-11
 ---
 
 > [!actor-grid] 组织治理架构
-> - **决策中枢（PGB 代表大会）** 由全体参测国教育部任命的高级别政府代表与政策制定者组成，定期会商决定各轮测评的战略优先项。[[Argument_Morgan_Shahjahan_2014_CE|(Morgan & Shahjahan, 2014, p. 198)]]
+> - **决策中枢（PGB 代表大会）** 由全体参测国教育部任命的高级别政府代表与政策制定者组成，定期会商决定各轮测评的战略优先项。
 > - **执行协调机构（[[OECD|经合组织]]秘书处）** 由经合组织教育与技能司常设团队提供秘书处支持，负责日常行政协调、政策对话与成果发布统筹。[[Argument_Morgan_Shahjahan_2014_CE|(Morgan & Shahjahan, 2014, p. 198)]]
 > - **技术联合体与承包商监管** 负责选拔并监督由[[Australian Council for Educational Research|澳大利亚教育研究委员会]]（ACER）等机构组成的国际研发联合体。[[Argument_Morgan_Shahjahan_2014_CE|(Morgan & Shahjahan, 2014, pp. 197–198)]]
 > - **领域功能专家组（Subject Expert Groups）** 在阅读、数学、科学及创新领域设立专业顾问委员会，负责将 PGB 确立的政策诉求转化为具体的心理测量技术框架。[[Argument_Morgan_Shahjahan_2014_CE|(Morgan & Shahjahan, 2014, p. 197)]]
@@ -96,13 +95,13 @@ updated: 2026-11-11
 
 > [!finding-cards] 核心职责与治理产出
 > - **[[Test Production|测验生产]][[Total War|总体战]]略导向与框架审定** 审定发布三年一轮的 [[PISA]] 官方测评框架与技术规范标准。[[Argument_Morgan_Shahjahan_2014_CE|(Morgan & Shahjahan, 2014, pp. 197–198)]]
-> - **跨国承包财团聘任决议** 全程主持国际技术承包商招标，选拔顶尖心理测量机构负责试题研发与实施。[[Argument_Morgan_Shahjahan_2014_CE|(Morgan & Shahjahan, 2014, p. 198)]]
+> - **跨国承包财团聘任决议** 全程主持国际技术承包商招标，选拔顶尖心理测量机构负责试题研发与实施。
 > - **国际评估结果官方核准** 在每轮 PISA 数据公布前开展政府间最终审议，保障跨国比较结论的政策权威性。[[Argument_Morgan_Shahjahan_2014_CE|(Morgan & Shahjahan, 2014, p. 198)]]
 
 ---
 
 > [!indicators] 影响力维度与指标
-> - **参与国政策绑定深度** 从 1997 年首批 30 余国扩展至覆盖全球 80 余个国家和经济体的主流教育行政体系。[[Argument_Morgan_Shahjahan_2014_CE|(Morgan & Shahjahan, 2014, p. 198)]]
+> - **参与国政策绑定深度** 从 1997 年首批 30 余国扩展至覆盖全球 80 余个国家和经济体的主流教育行政体系。
 > - **国家教育优先项重塑** 推动各国教育部高级官员将本国课程改革与问责体系紧密对标 [[PISA]] 所界定的素养标准。[[Argument_Morgan_Shahjahan_2014_CE|(Morgan & Shahjahan, 2014, p. 198)]]
 
 > [!finding-cards] 关键成效与辐射影响
@@ -133,4 +132,4 @@ updated: 2026-11-11
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Morgan_Shahjahan_2014_CE|Morgan and Shahjahan (2014)]] — 系统考证 BPC 设立与升格为 PGB 的官僚行政架构演进及其合法性支撑机制的权威[[Document|文献]]。
+> - [[Argument_Morgan_Shahjahan_2014_CE|Morgan and Shahjahan (2014)]] — 系统考证 BPC 设立与升格为 PGB 的官僚行政架构演进及其合法性支撑机制。

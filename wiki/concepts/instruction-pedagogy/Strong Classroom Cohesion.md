@@ -2,7 +2,7 @@
 title: Strong Classroom Cohesion
 aliases:
   - 班级凝聚力
-summary: "班级内部同伴间与师生间所形成的团结归属感及支持性工作氛围，是维持积极课堂气候的关键因素。它在[[Cooperative Learning|合作学习]]与同伴互助中得到促进，但其学习效能的实现以先期建立良好的[[Student-Teacher Relationship|师生关系]]为前提条件。"
+summary: "班级内部同伴间与师生间所形成的团结归属感及支持性工作氛围，是维持积极课堂气候的关键因素。它在合作学习与同伴互助中得到促进，但其学习效能的实现以先期建立良好的师生关系为前提条件。"
 type: concept
 domain: "instruction-pedagogy"
 related_count: 0
@@ -22,7 +22,7 @@ related_arguments: []
 confidence: medium
 status: active
 created: 2026-10-22
-updated: 2026-11-27
+updated: 2026-12-06
 ---
 
 > [!def] Strong Classroom Cohesion
@@ -58,8 +58,6 @@ updated: 2026-11-27
 > [!warning|limits] 适用局限
 > 1. **不可倒置关系前提** 若尚未建立支持性的[[Student-Teacher Relationship\|师生关系]]，仅通过分组合作形式难以自发形成促进学业的班级凝聚力；
 > 2. **元分析证据时效与体量边界** MetaX 数据库目前仅收录两项聚焦“群体凝聚力（Group cohesion）”的早期元分析（1991 年与 1994 年），尚需更多近期课堂干预研究补充跨学段因果检验。
-
----
 
 ---
 

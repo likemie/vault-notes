@@ -12,7 +12,7 @@ summary: "经典测量理论下评估多题项量表内部一致性信度的基�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 22
+method_related_count: 23
 method_related_level: 2
 method_related_stars: "⭐⭐"
 method_related_color: "#dcfce7"
@@ -48,7 +48,8 @@ related_methods:
   - "[[McDonald's Omega]]"
 related_instruments:
   - "[[Research Literacy Scale for Teachers]]"
-related_persons: []
+related_persons:
+  - "[[Lee J. Cronbach]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Creswell_2022_SAGE]]"
@@ -56,13 +57,13 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-08-29
-updated: 2026-12-03
+updated: 2026-12-06
 ---
 
 ---
 
 > [!def] Cronbach's Alpha
-> **克隆巴赫 $\alpha$ 系数（Cronbach's Alpha）** 是[[Classical Test Theory\|经典测量理论]]（CTT）框架下评估多题项复合测量工具[[Internal Consistency\|内部一致性]][[Reliability\|信度]]（Internal Consistency Reliability）最通用的量化指标。它通过计算测验中所有可能折半[[Composite Reliability\|组合信度]]的均值，度量同一量表（或分量表）内各个题项在多大程度上共同测量同一个潜在[[Construct\|构念]]，从而估计由题项抽样变异所引起的测量误差比例。[[Argument_Creswell_2022_SAGE\|(Creswell & Creswell, 2022, pp. 310–312)]]
+> **[[Lee J. Cronbach|克隆巴赫]] $\alpha$ 系数（Cronbach's Alpha）** 是[[Classical Test Theory\|经典测量理论]]（CTT）框架下评估多题项复合测量工具[[Internal Consistency\|内部一致性]][[Reliability\|信度]]（Internal Consistency Reliability）最通用的量化指标。它通过计算测验中所有可能折半[[Composite Reliability\|组合信度]]的均值，度量同一量表（或分量表）内各个题项在多大程度上共同测量同一个潜在[[Construct\|构念]]，从而估计由题项抽样变异所引起的测量误差比例。[[Argument_Creswell_2022_SAGE\|(Creswell & Creswell, 2022, pp. 310–312)]]
 
 > [!method-scope] 方法范围
 > - **研究对象** 采用李克特多级计分（[[Likert Scale]]）、[[Semantic Differential\|语义差异量表]]或连续评分的多题项[[Questionnaire\|问卷]]与心理测验。

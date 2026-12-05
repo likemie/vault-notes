@@ -12,7 +12,7 @@ subtype: event
 region: uk
 fact_region: "uk"
 fact_kind: "event"
-fact_related_count: 27
+fact_related_count: 28
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#fef3c7"
@@ -41,6 +41,7 @@ related_concepts:
   - "[[Alienation]]"
   - "[[Heterogeneity]]"
   - "[[Governing by Numbers]]"
+  - "[[PISA Shock]]"
 related_theories: []
 related_methods: []
 related_instruments: []
@@ -60,7 +61,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-21
-updated: 2026-11-19
+updated: 2026-12-06
 ---
 
 ---
@@ -136,4 +137,25 @@ updated: 2026-11-19
 > > 索蒂里亚·格雷克（[[Argument_Grek_2009_JEdPolicy|Grek, 2009]]）从国家治理社会学视角指出，英格兰对 [[PISA]] 的狂热反映了威斯敏斯特中央集权体系对量化数字监控的病态依赖；而苏格兰之所以能够抵御这种危机狂热，得益于苏格兰总督学处（HMIE）对专业自评文化的长期捍卫，表明跨国大规模测验的影响深度完全由地方性科层传统与政治文化所中介。
 
 ---
+
+> [!entry-map] 相关条目网络
+>
+> | 条目 | 类型 | 关系 |
+> |:---|:---|:---|
+> | [[PISA Shock]] | 概念 | 刻画英格兰媒介化“人为危机”与德国、瑞典真实震荡之类型分流的上位枢纽。 |
+> | [[Mediatised Governance]] | 概念 | 政客与大众媒体共谋建构虚假衰退共识、规避民主审查的核心治理机制。 |
+> | [[Falling Standards Template]] | 概念 | 英国媒体与政客周期性动员“标准下滑”叙事的话语模板。 |
+> | [[Policy Avoidance]] | 概念 | 媒体聚焦耸动排位而放弃对争议性改革方案进行实质核查的行为机制。 |
+> | [[Rashomon Effect]] | 概念 | 刻画 PISA 数据网络被英格兰政治行动者选择性剪裁的修辞弹性。 |
+> | [[Michael Gove]] | 人物 | 主导借助 PISA 排名强推学院化与自由学校改革的时任英国教育大臣。 |
+> | [[Andreas Schleicher]] | 人物 | OECD 教育与技能司负责人，其双轨传播策略客观上助长了媒体危机叙事。 |
+> | [[PISA]] | 事实 / 项目 | 被英格兰保守党政府武器化为国内改革背书工具的跨国学生评估项目。 |
+> | [[Academy Programme in England]] | 事实 / 政策 | 依托 PISA 危机叙事加速扩张、脱离地方教育局管辖的学院制学校改革。 |
+> | [[Ofsted]] | 事实 / 机构 | 配合绩效问责体制实施高压外部督导的英格兰教育标准局。 |
+
+---
+
+> [!evidence-grid-a] 相关研究索引
+> - [[Argument_Grey_2018_CE|Grey and Morris (2018)]] — 系统剖析英格兰政客与媒体借“标准下滑模板”与“遗漏话语”建构人为 PISA 危机并强推学院化的媒介化治理机制（pp. 111–127）。
+> - [[Argument_Grek_2009_JEdPolicy|Grek (2009)]] — 比较英格兰对量化监控的狂热依赖与苏格兰总督学处对专业自评文化的捍卫，揭示联合王国境内的治理分流（pp. 30–32）。
 

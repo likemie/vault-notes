@@ -11,7 +11,7 @@ subtype: program
 region: uk
 fact_region: "uk"
 fact_kind: "program"
-fact_related_count: 35
+fact_related_count: 36
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#ede9fe"
@@ -63,6 +63,7 @@ related_instruments: []
 related_persons:
   - "[[Robert Slavin]]"
   - "[[Ben Levin]]"
+  - "[[Lee J. Cronbach]]"
 related_facts:
   - "[[Education Endowment Foundation]]"
   - "[[Every Student Succeeds Act]]"
@@ -72,7 +73,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-15
-updated: 2026-11-11
+updated: 2026-12-06
 ---
 
 ---
@@ -147,11 +148,11 @@ updated: 2026-11-11
 > > 争论焦点在于循证资助机构是否应盲目信奉市售商业测验的权威性。
 > >
 > > - **标准化测验偏好立场** 认为采用商业成熟测验能杜绝研发者自编测验的自吹自擂偏倚，具有更广泛的跨校可比性与政策公信力。
-> > - **心理计量审视立场（[[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald & Nevill, 2021]]）** 批评市售商业测验开发商通常仅公开[[Internal Consistency\|内部一致性]]（克隆巴赫 $lpha$），严重隐瞒[[Construct Validity\|构念效度]]与[[Predictive Validity\|预测效度]]数据；在面对补习干预的特定目标群体时极易因量程截断导致试验结论失真。
+> > - **心理计量审视立场（[[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald & Nevill, 2021]]）** 批评市售商业测验开发商通常仅公开[[Internal Consistency\|内部一致性]]（[[Lee J. Cronbach|克隆巴赫]] $lpha$），严重隐瞒[[Construct Validity\|构念效度]]与[[Predictive Validity\|预测效度]]数据；在面对补习干预的特定目标群体时极易因量程截断导致试验结论失真。
 
 > [!lessons] 经验教训与启示
 > - **前置测验工具实证预试** 在大规模试验启动前，评估团队必须对主要结局测量工具开展充分的先导预试（Pilot），严格检验其在特定受试亚群中的分数分布形态，防范量程截断风险。
-> - **倒逼国家级测量工具库建立** Catch Up Numeracy 的惨痛教训直接倒逼 [[Education Endowment Foundation\|EEF]] 启动全英[[Academic Achievement\|学业成就]]测验[[Systematic Review\|系统综述]]，建立权威的学业成就度量数据库（Attainment Measures Database），为全球循证资助机构树立了关键的方法学防范范本。
+> - **促使国家级测量工具库建立** Catch Up Numeracy 的惨痛教训直接促使 [[Education Endowment Foundation\|EEF]] 启动全英[[Academic Achievement\|学业成就]]测验[[Systematic Review\|系统综述]]，建立权威的学业成就度量数据库（Attainment Measures Database），为全球循证资助机构树立了关键的方法学防范范本。
 
 ---
 

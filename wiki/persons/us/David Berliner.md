@@ -16,7 +16,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 53
+person_related_count: 54
 person_related_level: 5
 person_related_stars: "💎⭐⭐"
 person_related_color: "#ffedd5"
@@ -39,6 +39,7 @@ related_concepts:
   - "[[Time on Task]]"
   - "[[Side Effects]]"
   - "[[Academic Attrition]]"
+  - "[[Hard-to-Do Science]]"
   - "[[Normal School]]"
   - "[[Document]]"
   - "[[Classroom Management]]"
@@ -93,7 +94,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-06
 ---
 
 > [!person-profile] 人物档案
@@ -104,7 +105,7 @@ updated: 2026-12-05
 > [!citation-card] 默勒转述伯林纳论教育科学在极端复杂条件下的研究困境
 > 在教育领域从事科学研究是极其艰难的科学实践，研究者必须在物理科学家在自身领域认为无法容忍的极端复杂条件下开展工作，并持续面对限制结论普遍化的严苛地方情境约束。（[[Argument_Møller_2017_EERJ|Møller, 2017, p. 379]]，引自 Berliner, 2002）
 >
-> *Doing science in education is hard-to-do science... Doing science under conditions that physical scientists would find intolerable, dealing with local conditions that limit generalisation.*
+> *Doing science in education is [[Hard-to-Do Science|hard-to-do science]]... Doing science under conditions that physical scientists would find intolerable, dealing with local conditions that limit generalisation.*
 
 ---
 

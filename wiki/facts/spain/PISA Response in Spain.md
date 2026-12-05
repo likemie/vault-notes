@@ -51,7 +51,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-11
-updated: 2026-11-15
+updated: 2026-12-06
 ---
 
 ---
@@ -139,3 +139,9 @@ updated: 2026-11-15
 > | [[Plaintive Comparison]] | Concept | 西班牙决策者面对评估落差时推脱专业治理责任的核心防御性修辞。 |
 > | [[Comprehensive Education]] | Concept | 西班牙 [[Organic Law on the General Organization of the Education System 1990\|LOGSE]] 与 [[Organic Law on Education 2006\|LOE]] 强行在初中推行均质不分流所引发争议的核心学制概念。 |
 > | [[Educational Decentralization]] | Concept | 造成西班牙 17 个自治区各自为政、缺乏全国统筹协调的制度机制。 |
+
+---
+
+> [!evidence-grid-a] 相关研究索引
+> - [[Argument_Garcia_Garrido_2009_SpainEU|García Garrido (2009)]] — 系统剖析西班牙激进分权形成的 17 个自治区割据、综合初中高失败率与留级率（14 岁 25%、16 岁 33%）以及政客借 PISA 展开的诉苦式比较（pp. 325–331）。
+> - [[Argument_Li_2025_HSSC|Li et al. (2025)]] — 将西班牙归入跨国测评政策回应谱系，记录其在 2006 年《教育组织法》（LOE）中引入核心能力要素与评估机制的改革路径。

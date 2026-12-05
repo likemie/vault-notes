@@ -64,7 +64,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-21
-updated: 2026-10-27
+updated: 2026-12-06
 ---
 
 ---
@@ -130,9 +130,9 @@ updated: 2026-10-27
 >
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
-> | [[PISA]] | Fact (Global) | 引发美国政策恐慌与新卫星时刻动员的跨国量化评估母体。 |
 > | [[PISA Shock]] | Concept | 刻画国际测评成绩低于预期时触发系统性国内危机动员的通用理论模型。 |
 > | [[Three-Level Mechanism Model of PISA's Impact on Education Policy]] | Theory | 将美国政策回应定性为“第四象限：政策背书 × 范围小”的理论模型。 |
+> | [[PISA]] | Fact (Global) | 引发美国政策恐慌与新卫星时刻动员的跨国量化评估母体。 |
 > | [[Common Core State Standards]] | Fact (US) | 美国政界在 PISA 震荡政策窗口下集中推动出台的全国统一学术标准。 |
 > | [[Race to the Top]] | Fact (US) | 联邦政府借助 PISA 危机动员强推各州采纳国家标准的 43.5 亿美元竞争性拨款机制。 |
 > | [[America COMPETES Act]] | Fact (US) | 2007 年援引 PISA 数据动员国家危机感以强化 STEM 竞争力的联邦标志性法案。 |

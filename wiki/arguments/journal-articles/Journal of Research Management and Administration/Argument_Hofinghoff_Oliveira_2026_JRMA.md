@@ -93,7 +93,7 @@ sources:
 part_of:
 status: draft
 created: 2026-12-02
-updated: 2026-12-05
+updated: 2026-12-06
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Hofinghoff_Oliveira_2026_JRMA"
@@ -189,13 +189,13 @@ issuing_organization: ""
 >     P3 -.-> RQ23["回答 RQ2 与 RQ3"]
 > ```
 >
-> *图注：探索性序列混合方法研究设计三阶段流程与研究问题对应关系（Figure 1: Overview of the Exploratory Sequential Mixed-Methods Research Design）。*
+> *图注：探索性序列混合方法研究设计三阶段流程与[[Research Question|研究问题]]对应关系（Figure 1: Overview of the Exploratory Sequential Mixed-Methods Research Design）。*
 
 > [!phase] 图 1 三阶段实施细节与问题对应
 >
 > - **质性框架分析（Qualitative Framework Analysis）**
 >
->   对 3 套知识管理胜任力框架开展[[Content Analysis|内容分析]]，从中归纳出战略与管理（Strategic & Managerial）、技术与内容（Technical & Content-related）以及学习与文化促进（Learning & Cultural Facilitation）三大胜任力簇，进而完成调查[[Research Managers Knowledge Management Competences Survey|问卷]]的操作化编制。该阶段旨在回应第一个[[Research Question|研究问题]]（RQ1）。
+>   对 3 套知识管理胜任力框架开展[[Content Analysis|内容分析]]，从中归纳出战略与管理（Strategic & Managerial）、技术与内容（Technical & Content-related）以及学习与文化促进（Learning & Cultural Facilitation）三大胜任力簇，进而完成调查问卷的操作化编制。该阶段旨在回应第一个[[Research Question|研究问题]]（RQ1）。
 >
 > - **量化问卷调查（Quantitative Survey）**
 >

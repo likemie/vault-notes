@@ -10,7 +10,7 @@ summary: "通过随机分配和变量控制建立因果关系的实验设计，�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 171
+method_related_count: 175
 method_related_level: 17
 method_related_stars: "💎💎💎💎💎⭐⭐"
 method_related_color: "#dcfce7"
@@ -24,6 +24,7 @@ related_concepts:
   - "[[Variable]]"
   - "[[Independent Variable]]"
   - "[[Evidence-Based Education]]"
+  - "[[Student Attitude]]"
   - "[[Interventionist Strategy]]"
   - "[[Unit of Analysis]]"
   - "[[Causality]]"
@@ -188,27 +189,30 @@ related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16]]"
   - "[[Argument_Pampaka_2016_IJRME]]"
   - "[[Argument_Peterson_2016_IJRME]]"
+  - "[[Argument_Pant_2014_VisibleEvidence]]"
   - "[[Argument_Berk_2011_EvalRev]]"
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01]]"
   - "[[Argument_Kalmendal_2025_PsyArXiv]]"
   - "[[Argument_Campbell_2026_JPCC]]"
   - "[[Argument_DeJong_2023_ERR]]"
+  - "[[Argument_Lazonder_2016_RER]]"
   - "[[Argument_Steiner-Khamsi_2024_UNESCO]]"
   - "[[Argument_Legrand_2012_PolStud]]"
   - "[[Argument_Liu_2023_NHB]]"
+  - "[[Argument_Berliner_2002_ER]]"
 related_instruments:
   - "[[Study Design and Implementation Assessment Device]]"
 confidence: high
 status: active
 created: 2026-06-14
-updated: 2026-12-04
+updated: 2026-12-06
 ---
 
 > [!def] Randomised Controlled Trials
 > 随机对照试验（Randomised Controlled Trials, RCT）是一种[[Experimental Research|实验设计]]方法，通过将参与者[[Random Assignment|随机分配]]到干预组和对照组，隔离和控制自[[Variable|变量]]，操纵一个[[Independent Variable|自变量]]观察其是否对结果产生差异，同时保持其他变量不变。如果操纵该自变量导致结果变化，则该变化可归因于该自变量——它成为原因（[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch04|Cohen et al., 2011, pp. 78, 81]]）。在[[Evidence-Based Education|证据本位教育]]中，RCT 被倡导为教育研究的黄金标准。该方法是从药物试验和医学其他领域直接借鉴至教育领域的（[[Argument_Wrigley_2019_ERE|Wrigley & McCusker, 2019, pp. 110, 114]]）。
 
 > [!method-scope] 方法范围
-> - **研究对象** 可被离散定义的教育干预及其效果，通常涉及学生成就、行为或态度等可测量结果。
+> - **研究对象** 可被离散定义的教育干预及其效果，通常涉及学生成就、行为或[[Student Attitude|态度]]等可测量结果。
 > - **问题类型** 适合回答因果识别问题——这项干预是否产生了效果？属于研究原因之效果（Effects of Causes）的[[Interventionist Strategy|干预主义策略]]（[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch04|Cohen et al., 2011, pp. 74, 79–82]]）。
 > - **[[Unit of Analysis|分析单位]]** 个体学生、班级或学校（集群随机化）。
 > - **输出形式** 标准化[[Effect Size|效应量]]估计、[[Statistical Significance|统计显著性]]检验结果、干预-对照比较。
@@ -439,4 +443,4 @@ updated: 2026-12-04
 > - [[Argument_Legrand_2012_PolStud|Legrand (2012)]] — 考察英国新工党如何将以[[Random Assignment|随机分配]]为代表的美式量化评估规程成套引入“新政”福利改革，在[[Employment Retention and Advancement|就业留任与晋升]]（Employment Retention and Advancement, ERA）示范项目中实施大规模受控试验并由美方机构跨国落地。
 > - [[Argument_Wang_Barabasi_2021_Cambridge_Unit11|Wang & Barabási (2021)]] — 探讨科学学中利用随机对照试验检验学术合作成因（如哈佛医学院研讨会面对面交流将合作概率提升 75%）的因果推断范式，同时指出微观干[[Pilot Testing|预实验]]在确定性与外部效度之间的内在张力（pp. 248–251）。
 > - [[Argument_Liu_2023_NHB|Liu et al. (2023)]] — 评述科学学中通过实验室受控实验与实地随机对照试验检验机制假说的研究范式（如双盲简历实验检验性别偏误、物理空间随机匹配检验面对面交流对跨学科合作的因果促进），论证微观因果实验对确立科学学因果链条的关键价值（pp. 341–350）。
-> - [[Argument_Pant_2014_VisibleEvidence|Pant (2014)]] — 援引 Berliner (2002) 三重复杂性界分生物医学 RCT 疗效验证与教育情境，指出严格仅纳 RCT 的因果证实仅适用于极少数窄域标准化项目（如阅读障碍阅读辅导），绝大多数教育改革须依托调节探索（pp. 135–136, 144–145）。
+> - [[Argument_Pant_2014_VisibleEvidence|Pant (2014)]] — 援引 [[Argument_Berliner_2002_ER|Berliner (2002)]] 三重复杂性界分生物医学 RCT 疗效验证与教育情境，指出严格仅纳 RCT 的因果证实仅适用于极少数窄域标准化项目（如阅读障碍阅读辅导），绝大多数教育改革须依托调节探索（pp. 135–136, 144–145）。

@@ -13,7 +13,7 @@ subtype: event
 region: france
 fact_region: "france"
 fact_kind: "event"
-fact_related_count: 28
+fact_related_count: 29
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#fef3c7"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Knowledge Production]]"
   - "[[Neoliberalism]]"
   - "[[Scientific Literacy]]"
+  - "[[Student Attitude]]"
   - "[[New Public Management]]"
   - "[[Discourse]]"
   - "[[Variable]]"
@@ -60,9 +61,9 @@ related_facts:
 related_arguments:
   - "[[Argument_Xie_Li_Huang_2021_GEO]]"
 confidence: high
-status: draft
+status: active
 created: 2026-10-27
-updated: 2026-11-19
+updated: 2026-12-06
 ---
 
 ---
@@ -81,12 +82,12 @@ updated: 2026-11-19
 > [!dev-timeline] 事件推进历程
 > - **2001–2004 — 左翼执政与行政精英的冷淡封锁期**
 >   - 在首届与第二届 PISA 周期内，法国左翼政府官员、国民教育部官僚与教师工会对测评数据采取系统性冷处理；
->   - 官方主流学术界援引“国家科学”权威，公开抨击 PISA 去背景化的[[Multiple-Choice Questions|多项选择题]]设计无法测查法国学生的深层思辨能力，指责其为英美新自由主义意识形态的技术渗透，排斥将国际排名引入政策辩论。[[Argument_Xie_Li_Huang_2021_GEO|(谢爱磊等, 2021, p. 68)]]
+>   - 官方主流学术界援引“国家科学”权威，公开抨击 PISA 去背景化的[[Multiple-Choice Questions|多项选择题]]设计无法测查法国学生的深层思辨能力，指责其为英美新自由主义意识形态的技术渗透，排斥将国际排名引入政策辩论。
 > - **2005–2006 — 适度吸纳与《[[Loi Fillon 2005|菲永法案]]》（[[Loi Fillon 2005]]）的确立**
 >   - 面向欧洲一体化与[[EU|欧盟]][[Lisbon Strategy|里斯本战略]]的现代性竞争，时任教育部长弗朗索瓦·菲永（François Fillon）主导颁布《学校未来方向与规划法》（Loi Fillon）；
 >   - 法案首次以法律形式在法国基础教育中确立“知识与技能共同基底”（Socle commun de connaissances et de compétences），在课程目标上适度对标 OECD 倡导的关键素养，展现出向国际通用技能语言的渐进靠拢。
 > - **2007–2012 — 萨科齐政府将 PISA 武器化与政治背书攻防**
->   - 2007 年中右翼总统萨科齐上台后，执政党打破此前对 PISA 的回避态度，频繁在公开施政演讲中援引法国落后的 PISA 排名；
+>   - 2007 年中右翼总统萨科齐上台后，执政党打破此前对 PISA 的回避[[Student Attitude|态度]]，频繁在公开施政演讲中援引法国落后的 PISA 排名；
 >   - 政府将成绩不佳作为国家公共教育系统“低效、臃肿与亟待整顿”的直接铁证，以此为武器力推激进[[New Public Management|新公共管理]]改革，包括每两位退休教师只补聘一人的裁撤编制政策（RGPP 改革）以及削减公立教育公共预算；
 >   - 教师工会与左翼学者发起全国性抗争与抗议，反向指责紧缩预算与裁员破坏了共和主义平等底线，双方各执 PISA 数据互相攻讦。[[Argument_Xie_Li_Huang_2021_GEO|(谢爱磊等, 2021, p. 68)]]
 > - **2013 至今 — [[Discourse|话语]]与实证脱节的常态化**
@@ -130,8 +131,8 @@ updated: 2026-11-19
 > | 条目 | 类型 | 关系 |
 > |:---|:---|:---|
 > | [[PISA Shock]] | Concept | 法国个案展示了与德国休克截然相反的低敏感度与制度抵制路径，丰富了震荡反应的类型学。 |
-> | [[Three-Level Mechanism Model of PISA's Impact on Education Policy]] | Theory | 法国属于该理论第四象限（政策背书 × 范围小）的最典型实证个案。 |
 > | [[Global Testing Culture]] | Concept | 法国个案揭示了具有强大“国家科学”底蕴的国家如何抵御全球考试文化的完全同构。 |
+> | [[Three-Level Mechanism Model of PISA's Impact on Education Policy]] | Theory | 法国属于该理论第四象限（政策背书 × 范围小）的最典型实证个案。 |
 > | [[Loi Fillon 2005]] | Fact (Policy) | 2005 年法国将 PISA 与欧盟[[21st Century Skills and Competencies Discourse\|关键能力]]标准融入国家法律《共同基底》的核心政策载体。 |
 > | [[PISA Shock in Germany]] | Fact (Event) | 与法国形成鲜明对照的第一象限全系统休克个案。 |
 > | [[PISA Response in England]] | Fact (Event) | 与法国形成鲜明对照的利用危机闪电推销私有化的英格兰个案。 |

@@ -2,7 +2,7 @@
 title: Self-reported Grades
 aliases:
   - 自我报告成绩
-summary: "Visible Learning MetaX 因素自我报告成绩的条目，归属学生 › 先备知识与背景；目前只收录 MetaX 元分析汇总数据，概念界定待补充。"
+summary: "学生基于过往学习经验、过程反思与教师标准参照对自身学业掌握水平及预期产出作出的现实自我评估；在《可见的学习》二阶元分析中位居影响因素前列（2009 版 d = 1.44，MetaX 更新汇总 d = 0.96），并在合作学习小组反思与高质量反馈中作为核心校准动力发挥作用。"
 type: concept
 domain: "educational-psychology"
 related_count: 15
@@ -34,9 +34,9 @@ related_facts:
 related_arguments:
   - "[[Argument_Kremers_2014_CooperativeLearning]]"
 confidence: medium
-status: draft
+status: active
 created: 2026-10-22
-updated: 2026-11-28
+updated: 2026-12-06
 ---
 
 > [!def] Self-reported Grades
@@ -70,9 +70,7 @@ updated: 2026-11-28
 ---
 
 > [!warning|limits] 适用局限
-> 如上方 MetaX 收录的 6 项一阶[[Meta-analysis|元分析]]所示（涵盖 Mabe & West, 1982; Falchikov & Boud, 1989; Yan et al., 2021 等），自我评估或自我报告成绩在不同的测量[[Construct|构念]]、学科（如二语测评与普通大学课程）及支架条件下效应跨度较大；缺乏参照标准与教师反馈的盲目自评难以自动转化为准确自我认知或学业增益。
-
----
+> 如下方 MetaX 收录的 6 项一阶[[Meta-analysis|元分析]]所示（涵盖 Mabe & West, 1982; Falchikov & Boud, 1989; Yan et al., 2021 等），自我评估或自我报告成绩在不同的测量[[Construct|构念]]、学科（如二语测评与普通大学课程）及支架条件下效应跨度较大；缺乏参照标准与教师反馈的盲目自评难以自动转化为准确自我认知或学业增益。
 
 ---
 

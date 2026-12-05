@@ -2,7 +2,7 @@
 title: Preschool Education Programs
 aliases:
   - 学前教育项目
-summary: "Visible Learning MetaX 因素早期干预类型、开端计划、学前项目、高风险儿童学前项目、学前教育与后续学习的条目，归属学校 › 学前干预；目前只收录 MetaX 元分析汇总数据，概念界定待补充。"
+summary: "面向入小学前儿童开展的制度化早期保教、课程强化与补偿性干预项目的统称，涵盖普通学前班、全日制幼儿园、开端计划及面向高风险儿童的早期干预；在《可见的学习》学习者与学校领域归属学前干预因素（德语版附录 d = 0.45，MetaX 各类学前项目汇总 d = 0.27–0.51）。"
 type: concept
 domain: "educational-leadership-administration"
 related_count: 0
@@ -19,10 +19,33 @@ related_persons: []
 related_facts: []
 related_arguments: []
 confidence: medium
-status: draft
+status: active
 created: 2026-10-22
-updated: 2026-10-26
+updated: 2026-12-06
 ---
+
+---
+
+> [!def] Preschool Education Programs
+> **学前教育项目（Preschool Education Programs，德译作 *Vorschulprogramme*）** 指面向进入小学前儿童开展的制度化早期保育、课程准备与补偿性教育干预项目的统称，涵盖常规学前班与全日制幼儿园、针对处境不利儿童的开端计划（Head Start）、早期读写与数感课程强化项目以及面向残障或发展迟缓高风险儿童的早期干预。在[[John Hattie|约翰·哈蒂]]（John Hattie）《[[Visible Learning|可见的学习]]》综合体系中，德语版 138 项因素表将其列于学习者领域（$d = 0.45$）；MetaX 数据库则进一步拆分为早期干预类型（$d = 0.27$）、开端计划（$d = 0.37$）、普通学前项目（$d = 0.33$）、高风险儿童学前项目（$d = 0.51$）以及学前教育与后续学习衔接（$d = 0.39$）五组子因素。[[Argument_Zierer_2015_KAS|(Zierer, 2015, p. 33)]]
+
+> [!concept-lens|notitle] 概念透镜
+> - **含义** 聚焦入学前阶段通过结构化早期课程、读写数感准备与补偿支持促进儿童入学准备与后续[[Academic Achievement|学业成就]]的制度安排。
+> - **用途** 比较不同学前供给形态（如半日制与全日制、家庭照护与机构托育）及针对高风险群体的补偿干预对儿童早期认知与后续学业的促进效果。
+> - **边界** 涵盖入学前的早期教育与补偿项目，区别于进入小学后的常态学科教学；不同子项目在目标群体、课程密度与持续时间上差异显著。
+
+> [!warning|limits] 适用局限
+> 如下方 MetaX 收录的五组[[Meta-analysis|元分析]]所示，学前教育项目的效应量受干预对象与课程内容高度调节：针对高风险或残障儿童的早期干预（$d = 0.51$）及早期读写与数感课程强化（Joo et al., 2019, $d = 0.66$–$0.93$）效应显著高于一般性环境评级或泛化托育比较，且部分追踪研究提示早期增益若缺乏后续小学环境衔接易出现衰减（Bailey et al., 2020, $d = 0.02$）。
+
+---
+
+> [!entry-map] 条目关联
+>
+> | 条目 | 类型 | 关系 |
+> |:-----|:-----|:-----|
+> | [[Visible Learning]] | 概念 | 在二阶元分析综合中将学前教育项目及五类早期干预子因素纳入跨研究效应量汇总。 |
+> | [[Academic Achievement]] | 概念 | 衡量学前教育项目及其后续衔接效果的核心学业产出指标。 |
+> | [[Prior Achievement]] | 概念 | 与学前教育衔接共同构成学生进入小学阶段的先备知识与能力起点。 |
 
 > [!metax-divider]
 
@@ -133,3 +156,8 @@ updated: 2026-10-26
 > > | Innocenti & White (1993) | Early intervention | 155 | NA | 797 | 0.60 |  |
 > > | Kim et al. (1996) | Early intervention | 80 | NA | 659 | 0.25 |  |
 > > | Mentore (1999) | Early interventions | 77 | 16,888 | 319 | 0.48 |  |
+
+---
+
+> [!evidence-grid-a|notitle] 相关研究索引
+> - [[Argument_Zierer_2015_KAS|Zierer (2015)]] — 在《可见的学习》138 项因素附录表中收录学习者领域“学前教育项目”（$d = 0.45$），作为学生带入学校的先备背景因素之一（p. 33）。

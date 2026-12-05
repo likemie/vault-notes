@@ -12,7 +12,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 22
+person_related_count: 23
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -49,6 +49,7 @@ related_persons:
 related_facts:
   - "[[Thomas B. Fordham Institute]]"
   - "[[Achieve]]"
+  - "[[Follow-Through Study]]"
   - "[[No Child Left Behind Act 2001]]"
   - "[[Victorian HITS and Literacy Toolkit]]"
   - "[[Every Student Succeeds Act]]"
@@ -57,7 +58,7 @@ related_arguments:
 confidence: high
 status: draft
 created: "2026-10-16"
-updated: 2026-12-01
+updated: 2026-12-06
 ---
 
 ---
@@ -75,7 +76,7 @@ updated: 2026-12-01
 ---
 
 > [!timeline] 生平与职涯
-> - **1970–1980 年代** 在俄勒冈大学与恩格尔曼密切合作，深度参与美国历史上规模最大的联邦教育对比追踪实验关注项目（Project Follow Through），奠定了[[Direct Instruction|直接教学]]法的实证优势地位。
+> - **1970–1980 年代** 在俄勒冈大学与恩格尔曼密切合作，深度参与美国历史上规模最大的联邦教育对比追踪实验关注项目（[[Follow-Through Study|Project Follow Through]]），奠定了[[Direct Instruction|直接教学]]法的实证优势地位。
 > - **1990 年代** 投身全美基础教育识字与数学标准改革，积极推动《不让一个孩子掉队》（[[No Child Left Behind Act 2001|NCLB]]）法案中[[Scientifically Based Research|基于科学研究]]的阅读教学立法。
 > - **2000 年** 受保守派智库[[Thomas B. Fordham Institute|福特汉姆基金会]]资助，发表极具轰动效应与争议性的报告《为什么教育专家抵制有效做法：怎样才能让教育更像医学》，系统提出医学模式改造教育的整套纲领。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, p. 28)]]
 > - **2009 年后** 其关于教学属于不成熟职业和抵制战地传闻的激进表述被[[John Hattie|哈蒂]]在《[[Visible Learning|可见的学习]]》正文中大篇幅引用，成为全球推行清单式教学策略（如 [[Victorian HITS and Literacy Toolkit|HITS]]）的重要理论武器。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, pp. 28–29)]]
