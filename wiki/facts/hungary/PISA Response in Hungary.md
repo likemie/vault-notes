@@ -12,7 +12,7 @@ subtype: event
 region: hungary
 fact_region: "hungary"
 fact_kind: "event"
-fact_related_count: 18
+fact_related_count: 19
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#fef3c7"
@@ -28,6 +28,7 @@ related_concepts:
   - "[[School Autonomy]]"
   - "[[Nationalism]]"
   - "[[Neoliberalism]]"
+  - "[[Student Attitude]]"
   - "[[Pragmatic Paradigm]]"
   - "[[21st Century Skills and Competencies Discourse]]"
   - "[[Soft Accountability]]"
@@ -70,7 +71,7 @@ updated: 2026-12-05
 
 > [!dev-timeline] 事件推进历程
 > - **2001–2002 — 右翼保守联盟的冷处理与信息封锁**
->   - 面对 PISA 2000 阅读成绩的平庸落后，欧尔班领导的 Fidesz 保守联合政府对测评报告采取了极度冷淡的封锁态度，完全不将其推向议会辩论与大众媒体；
+>   - 面对 PISA 2000 阅读成绩的平庸落后，欧尔班领导的 Fidesz 保守联合政府对测评报告采取了极度冷淡的封锁[[Student Attitude|态度]]，完全不将其推向议会辩论与大众媒体；
 >   - 保守派认为 PISA 所兜售的技能[[Pragmatic Paradigm|实用主义]]与劳动力市场导向严重破坏了传统中欧学科人文主义知识传统，力图阻断跨国评估对国内政策的渗透。
 > - **2002–2004 — 自由派政府将数据武器化与强推全国考评**
 >   - 2002 年政权更迭，自由民主战士联盟教育部长马贾尔上任后，迅速将尘封的 PISA 数据作为施政武器推向公共舆论中心；

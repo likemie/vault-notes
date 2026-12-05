@@ -13,7 +13,7 @@ subtype: program
 region: global
 fact_region: "global"
 fact_kind: "program"
-fact_related_count: 42
+fact_related_count: 46
 fact_related_level: 4
 fact_related_stars: "💎⭐"
 fact_related_color: "#ede9fe"
@@ -27,8 +27,10 @@ tags:
   - pisa
 related_concepts:
   - "[[Paradigm]]"
+  - "[[Champ]]"
   - "[[Return on Investment]]"
   - "[[Academic Achievement]]"
+  - "[[Social Economy]]"
   - "[[Construct]]"
   - "[[Phonological Awareness]]"
   - "[[Self-control]]"
@@ -43,6 +45,7 @@ related_concepts:
   - "[[Affective Outcomes]]"
   - "[[Homophily]]"
   - "[[Technical Rationality]]"
+  - "[[Cultural Mismatch]]"
   - "[[Document]]"
   - "[[Evaluation Research]]"
   - "[[Lifelong Learning]]"
@@ -50,6 +53,7 @@ related_concepts:
   - "[[Mediatised Governance]]"
   - "[[Rashomon Effect]]"
   - "[[Policy Borrowing]]"
+  - "[[Transnational Education]]"
 related_theories:
   - "[[Human Capital Theory]]"
 related_methods:
@@ -86,7 +90,7 @@ updated: 2026-12-05
 > 国际早期学习和儿童福祉研究（International Early Learning and Child Well-being Study, IELS，学界通称“Baby [[PISA]]”）是由[[OECD\|经济合作与发展组织]]（[[OECD]]）主导发起的大型跨国标准化测评项目，旨在通过平板电脑直接测试与[[Questionnaire\|问卷调查]]，对 5 岁学前儿童的早期学习与发展进行跨国横向比较。该项目标志着由 [[PISA]] 奠定的全球数据治理[[Paradigm\|范式]]从 15 岁中学生与基础教育阶段，正式向早期儿童保育（ECEC）、家庭养育与学前教育生态的全面下沉与殖民扩张（[[Argument_Zhao_2020_JEC\|Zhao, 2020]]；[[Argument_Grey_2018_CE\|Grey & Morris, 2018]]）。
 
 > [!program-context] 项目背景
-> - **立项时间 / 周期** 2015 年由 OECD 正式动议立项，2017 年开展跨国先导测试（Field Trial），2018 年实施首期正式数据采集，2020 年正式公开发布首轮综合评估报告，目前处于常态化多周期演进阶段。
+> - **立项时间 / 周期** 2015 年由 OECD 正式动议立项，2017 年开展跨国先导测试（[[Champ|Field]] Trial），2018 年实施首期正式数据采集，2020 年正式公开发布首轮综合评估报告，目前处于常态化多周期演进阶段。
 > - **发起方与资助机制** 由 [[OECD]] 秘书处教育与技能司主导设计，联合[[Educational Testing Service\|美国教育考试服务中心]]（ETS）、[[Australian Council for Educational Research\|澳大利亚教育研究委员会]]（ACER）等跨国商业测评机构共同研制；项目经费由参与国政府财政专项拨款与国际组织配套预算共同承担。
 > - **覆盖范围与对象** 目标人群精准设定为 5 岁儿童（学前最后一年或初级学校入学阶段），配套采集家长、学前教育从业教师及园所管理者的背景调查问卷。
 > - **核心问题导向** 官方宣称旨在回应全球范围内对早期儿童[[Human Capital Theory\|人力资本]][[Return on Investment\|投资回报]]率的关注，提供跨国可比的学前发展实证基准以指导公共投资；然而学术界揭示，其深层动因源于跨国机构在旗舰品牌声誉巩固后，向全生命周期延伸测量工具、开拓全新治理市场的内生扩张诉求（[[Argument_Grey_2018_CE\|Grey & Morris, 2018, pp. 125–126]]）。
@@ -97,7 +101,7 @@ updated: 2026-12-05
 > Baby [[PISA]] 建立在一种普遍主义[[Human Capital Theory\|人力资本]]假设之上：假定存在一套超越本土文化、语言情境与家庭形态的早期核心认知与非认知技能，且能够通过标准化数字互动测验直接在 5 岁幼儿身上实现跨国统一量化与排名（[[Argument_Zhao_2020_JEC\|Zhao, 2020]]）。
 
 > [!policy-design] 测评设计与实施控制
-> - **项目目标** 建立全球通用的 5 岁儿童发展测评基准，测量早期发展指标对个体未来[[Academic Achievement\|学业成就]]与社会经济福祉的预测效能。
+> - **项目目标** 建立全球通用的 5 岁儿童发展测评基准，测量早期发展指标对个体未来[[Academic Achievement\|学业成就]]与[[Social Economy|社会经济]]福祉的预测效能。
 > - **测评领域[[Construct\|构念]]** 设定四大核心发展支柱：
 >   - **早期读写能力（Emergent Literacy）** 包含口头表达、[[Phonological Awareness|语音意识]]与词汇理解；
 >   - **早期数理素养（Emergent Numeracy）** 包含计数、数字感知、形状识别与简单推理；
@@ -168,7 +172,7 @@ updated: 2026-12-05
 > > - **商业逻辑与品牌自我强化** [[Argument_Grey_2018_CE\|Grey and Morris (2018, pp. 125–126)]]进一步剖析指出，Baby PISA 的推出是 OECD 强化自身品牌垄断的商业与政治策略。数据的可塑性使得跨国测验能够迎合国内政客对危机的炒作，而这种危机感反过来为 Baby PISA 等新衍生产品的推销铺平了道路。
 
 > [!critique] 外部学术批评与体制反思
-> - **文化错配与西方中心主义偏见** 测评指标根植于欧美发达市场经济体的核心理念，以盎格鲁-撒克逊中产阶级的养育规范作为全球通用的“良好发展”标尺，严重贬抑了原住民社群及非西方文化中多元的儿童成长观（[[Argument_Zhao_2020_JEC\|Zhao, 2020]]）。
+> - **[[Cultural Mismatch|文化错配]]与西方中心主义偏见** 测评指标根植于欧美发达市场经济体的核心理念，以盎格鲁-撒克逊中产阶级的养育规范作为全球通用的“良好发展”标尺，严重贬抑了原住民社群及非西方文化中多元的儿童成长观（[[Argument_Zhao_2020_JEC\|Zhao, 2020]]）。
 > - **北欧诸国抵制所揭示的政治合法性缺陷** 传统上在儿童福祉与早期教育质量上享誉全球的北欧国家集体拒绝参与该项目，不仅形成了对 OECD 霸权的强力反弹，更证明了全球学前教育领域对抵制“一刀切”量化规制的学术与专业共识。
 
 > [!citation-card] 代表性批评[[Document|文献]]
@@ -202,4 +206,4 @@ updated: 2026-12-05
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Grey_2018_CE|Grey and Morris (2018)]] — 剖析 OECD 利用品牌霸权向 Baby PISA 等新测量工具进行治理与市场扩张的关键文献（pp. 125–126）。
-> - [[Argument_Zhao_2020_JEC|Zhao (2020)]] — 批判经合组织将 PISA 评价体系向 5 岁学前儿童延伸，指出 Baby PISA 与 PIAAC 共同构成覆盖全生命历程的跨国教育监控网络（p. 21）。
+> - [[Argument_Zhao_2020_JEC|Zhao (2020)]] — 批判经合组织将 PISA 评价体系向 5 岁学前儿童延伸，指出 Baby PISA 与 PIAAC 共同构成覆盖全生命历程的[[Transnational Education|跨国教育]]监控网络（p. 21）。

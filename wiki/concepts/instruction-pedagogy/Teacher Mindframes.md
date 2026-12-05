@@ -8,22 +8,36 @@ aliases:
 summary: "约翰·哈蒂提出并由克劳斯·齐勒在德语区阐发的核心教学构念，指教师关于学习本质、师生关系、挑战设定、反馈评估与自我影响力检验的九项内在态度取向，决定课堂教学策略的实施质量与激活型导演角色的发挥。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 0
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 14
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - concept/instruction
   - visible-learning
   - theme/teacher-quality
   - theme/effective-teaching
-related_concepts: []
+related_concepts:
+  - "[[Student Attitude]]"
+  - "[[Student-Teacher Relationship]]"
+  - "[[Feedback]]"
+  - "[[Class Size]]"
+  - "[[Teacher Clarity]]"
+  - "[[Teacher as Activator]]"
+  - "[[Cooperative Learning]]"
+  - "[[Direct Instruction]]"
+  - "[[Learning Gain]]"
+  - "[[Visible Learning]]"
+  - "[[Teacher Expertise]]"
 related_theories: []
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[John Hattie]]"
+  - "[[Klaus Zierer]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Zierer_2015_KAS]]"
 confidence: medium
 status: active
 created: 2026-12-05
@@ -33,7 +47,7 @@ updated: 2026-12-05
 ---
 
 > [!def] Teacher Mindframes
-> 教师心智框架（Teacher Mindframes，德语常译为 *Haltungen der Lehrpersonen*）是指教师持有的关于教学目的、学习过程、评价功能与自身专业角色的内在态度与思维取向。在约翰·哈蒂（[[John Hattie]]）与克劳斯·齐勒（[[Klaus Zierer]]）的框架中，决定课堂教学成效的核心在于教师“如何做”与“为何如此做”背后的心智框架，以及据此主动评估自身教学影响的专业自觉。[[Argument_Zierer_2015_KAS|(Zierer, 2015, pp. 7, 23–25)]]
+> 教师心智框架（Teacher Mindframes，德语常译为 *Haltungen der Lehrpersonen*）是指教师持有的关于教学目的、学习过程、评价功能与自身专业角色的内在[[Student Attitude|态度]]与思维取向。在[[John Hattie|约翰·哈蒂]]（[[John Hattie]]）与[[Klaus Zierer|克劳斯·齐勒]]（[[Klaus Zierer]]）的框架中，决定课堂教学成效的核心在于教师“如何做”与“为何如此做”背后的心智框架，以及据此主动评估自身教学影响的专业自觉。[[Argument_Zierer_2015_KAS|(Zierer, 2015, pp. 7, 23–25)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 指向支配教师课堂决策、师生互动与自我反思的深层专业态度集合，包含九项具体的心智取向。[[Argument_Zierer_2015_KAS|(Zierer, 2015, p. 23)]]
@@ -41,13 +55,13 @@ updated: 2026-12-05
 > - **边界** 区别于教龄长短、工时投入或单纯学科知识储备；心智框架本身须在师生对话与学校共同体协作中落地，不能孤立替代学生先备条件与家庭支持。[[Argument_Zierer_2015_KAS|(Zierer, 2015, pp. 22–25)]]
 
 > [!citation-card|notitle] 哈蒂九项教师心智框架
-> 我建立积极的师生关系；我将学习视为艰苦的工作；我设定富有挑战性的目标；评价是向你提供关于你自身的反馈；我向所有相关方传递学习的语言；我运用对话取代独白；我是变革推动者；我是评估者；我谈论学习与成长过程。（Hattie, 2014；引自 [[Argument_Zierer_2015_KAS|Zierer, 2015, p. 23]]）
+> 我建立积极的[[Student-Teacher Relationship|师生关系]]；我将学习视为艰苦的工作；我设定富有挑战性的目标；评价是向你提供关于你自身的反馈；我向所有相关方传递学习的语言；我运用对话取代独白；我是变革推动者；我是评估者；我谈论学习与成长过程。（Hattie, 2014；引自 [[Argument_Zierer_2015_KAS|Zierer, 2015, p. 23]]）
 >
-> *I develop positive relationship(s). I see learning as hard work. I set the challenge. Assessment is feedback to you about you. I inform all about the language of learning. I use dialogue not monologue. I am a change agent. I am an evaluator. I talk about learning not teaching.*
+> *I develop positive relationship(s). I see learning as hard work. I set the challenge. Assessment is [[Feedback|feedback]] to you about you. I inform all about the language of learning. I use dialogue not monologue. I am a change agent. I am an evaluator. I talk about learning not teaching.*
 
 > [!boundary]- 概念边界
 > - 区别于教龄与工时投入 — 教龄累积与延长工作时间无法自动转化为高水平教学，心智框架反映的是教师对学生学习进展的持续关注与专业激情。[[Argument_Zierer_2015_KAS|(Zierer, 2015, pp. 22–23)]]
-> - 区别于具体教学技法清单 — 相同教学方法或结构改革（如缩小班额）在不同心智框架下产出截然不同，心智框架决定教师是否真正借结构变化改善反馈与师生对话。[[Argument_Zierer_2015_KAS|(Zierer, 2015, pp. 21, 23)]]
+> - 区别于具体教学技法清单 — 相同教学方法或结构改革（如缩小[[Class Size|班额]]）在不同心智框架下产出截然不同，心智框架决定教师是否真正借结构变化改善反馈与师生对话。[[Argument_Zierer_2015_KAS|(Zierer, 2015, pp. 21, 23)]]
 
 ---
 
@@ -59,7 +73,7 @@ updated: 2026-12-05
 
 ---
 
-> [!concept-proposition] 命题一｜教师心智框架决定结构资源与教学方法能否转化为真实学习增益
+> [!concept-proposition] 命题一｜教师心智框架决定结构资源与教学方法能否转化为真实[[Learning Gain|学习增益]]
 > **态度中介机制** 教学方法与外部学校结构本身缺乏自动生效的机制，教师持有的心智框架构成了决定外部条件能否被激活的关键中介。
 
 > [!claim] Zierer, K.
@@ -68,7 +82,7 @@ updated: 2026-12-05
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Zierer_2015_KAS|Zierer (2015)]] — 将“关键在于教师的态度与心智框架”确立为《可见的学习》第三条核心要义，阐释哈蒂九项 mindframes、导演型教师角色及“知晓你的影响”循证自助原则（pp. 7, 22–25）。
+> - [[Argument_Zierer_2015_KAS|Zierer (2015)]] — 将“关键在于教师的态度与心智框架”确立为《[[Visible Learning|可见的学习]]》第三条核心要义，阐释哈蒂九项 mindframes、导演型教师角色及“知晓你的影响”循证自助原则（pp. 7, 22–25）。
 
 ---
 

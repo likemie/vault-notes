@@ -11,7 +11,7 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 35
+fact_related_count: 38
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#dcfce7"
@@ -49,8 +49,10 @@ related_theories: []
 related_methods:
   - "[[Research Synthesis]]"
   - "[[Knowledge Extent]]"
+  - "[[Peer Debriefing]]"
 related_instruments: []
 related_persons:
+  - "[[David Berliner]]"
   - "[[Andrew Porter]]"
 related_facts:
   - "[[National Academy of Sciences]]"
@@ -67,10 +69,11 @@ related_facts:
 related_arguments:
   - "[[Argument_McDonnell_2013_AmJE]]"
   - "[[Argument_Segerholm_Lindgren_Novak_2022_SJER]]"
+  - "[[Argument_Berliner_2002_ER]]"
 confidence: high
 status: active
 created: 2026-09-26
-updated: 2026-11-19
+updated: 2026-12-05
 ---
 
 ---
@@ -105,6 +108,7 @@ updated: 2026-11-19
 >
 >   在教育问责与循证公共政策中承担科学立论与[[Epistemology|认识论]]反思的双重引领角色。
 >
+>   - **2002** 发布《教育中的科学研究》（*Scientific Research in Education*），界定教育科学研究的规范原则与多元方法标准；[[David Berliner|大卫·伯林纳]]（David C. Berliner）评述并支持该报告仿照自然科学设立权威学术辩论专家组、通过公开审议凝聚教育研究共识的建议。[[Argument_Berliner_2002_ER|(Berliner, 2002, pp. 18, 20)]]
 >   - **2007–2008** 应北卡罗来纳州前州长詹姆斯·B·亨特（James B. Hunt Jr.）请求，NRC 连续主办两次高规格全国证据研讨会，产出《教育领导力蓝图》（*Blueprint for Education Leadership*）与《K-12 教育通用标准：考量实证证据》（2008），为 [[Common Core State Standards|CCSS]] 运动提供了学术立论基石。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, pp. 8–10)]]
 >   - **2012** 出版标志性综合报告《公共政策中的科学证据使用》（*Using Science as Evidence in Public Policy*），系统剖析科学证据在政策过程中的政治化、象征性挪用与学者面临的伦理焦虑。[[Argument_Segerholm_Lindgren_Novak_2022_SJER|(Segerholm et al., 2022, p. 654)]]
 
@@ -178,7 +182,7 @@ updated: 2026-11-19
 > |:-----|:-----|:-----|
 > | [[Common Core State Standards]] | 政策事实 | NRC 报告为其提供顶层循证合法性与学术论据支撑的旗舰课程改革。 |
 > | [[Swedish Schools Inspectorate]] | 组织机构 | 其督导中研究者面临被收编的困境鲜活印证了 NRC（2012）关于学者介入政策竞技场的两难论断。 |
-> | [[Hunt Institute]] | 智库机构 | 亨特州长通过该所主动商请 NRC 召开两次奠基性研讨会的跨界枢纽。 |
+> | [[Hunt Institute]] | 智库机构 | 亨特州长通过该所主动商请 NRC 召开两次开创性研讨会的跨界枢纽。 |
 > | [[National Assessment of Educational Progress]] | 评估事实 | NRC 研讨会深度动员并分析其跨州刻度映射数据的国家测评黄金公尺。 |
 > | [[National Governors Association]] | 组织机构 | 汲取 NRC 证据报告并联合发起全国学术标准的州长最高政治实体。 |
 > | [[Council of Chief State School Officers]] | 组织机构 | 根据 NRC 梳理的问责文献确立去政治化实证起草原则的官僚联盟。 |
@@ -190,3 +194,4 @@ updated: 2026-11-19
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_McDonnell_2013_AmJE|McDonnell and Weatherford (2013)]] — 详细记录 NRC 研讨会及 2008 年报告如何将实证[[Research Translation|研究转化]]为议程工具的研究。
 > - [[Argument_Segerholm_Lindgren_Novak_2022_SJER|Segerholm et al. (2022)]] — 援引 NRC（2012）论断，揭示瑞典学校督察局督导中学者经世致用与被政治收编的双重结构性两难。
+> - [[Argument_Berliner_2002_ER|Berliner (2002)]] — 回应 2002 年 NRC 教育科学研究报告，赞同其设立权威学术辩论专家组以通过公开[[Peer Debriefing|同行审议]]达成教育研究共识的制度建议（pp. 18, 20）。

@@ -3141,8 +3141,6 @@
     "Bolat & Tas, 2022": "Bolat & Tas, 2022",
     "Bold et al. (2017)": "Bold et al., 2017",
     "Bold et al., 2017": "Bold et al., 2017",
-    "Boldebuck (2013)": "Boldebuck, 2013",
-    "Boldebuck, 2013": "Boldebuck, 2013",
     "Bollen (2014)": "Bollen, 2014",
     "Bollen, 2014": "Bollen, 2014",
     "Bolton & Heathcote (1999)": "Bolton & Heathcote, 1999",
@@ -9305,8 +9303,6 @@
     "Friedman, 1990": "Friedman, 1990",
     "Friedman, 2001": "Friedman, 2001",
     "Friedman, 2023": "Friedman, 2023",
-    "Friedmann (2013)": "Friedmann, 2013",
-    "Friedmann, 2013": "Friedmann, 2013",
     "Friedrich (1997)": "Friedrich, 1997",
     "Friedrich Schneider (1943)": "Friedrich Schneider, 1943",
     "Friedrich Schneider (1947)": "Friedrich Schneider, 1947",
@@ -19757,8 +19753,6 @@
     "Nicol, 2010": "Nicol, 2010",
     "Nicolson (1999)": "Nicolson, 1999",
     "Nicolson, 1999": "Nicolson, 1999",
-    "Nida-Rümelin (2011)": "Nida-Rümelin, 2011",
-    "Nida-Rümelin, 2011": "Nida-Rümelin, 2011",
     "Nie & Wan (2021)": "Nie & Wan, 2021",
     "Nie & Wan, 2021": "Nie & Wan, 2021",
     "Niebert & Gropengiesser (2013)": "Niebert & Gropengiesser, 2013",
@@ -28856,6 +28850,8 @@
     "Wijekumar, 2014": "Wijekumar, 2014",
     "Wijekumar, 2017": "Wijekumar, 2017",
     "Wijekumar, 2019": "Wijekumar, 2019",
+    "Wilber (2002)": "Wilber, 2002",
+    "Wilber, 2002": "Wilber, 2002",
     "Wilcox (1997)": "Wilcox, 1997",
     "Wilcox, 1997": "Wilcox, 1997",
     "Wild (2009)": "Wild, 2009",
@@ -54159,21 +54155,6 @@
       ],
       "title": ""
     },
-    "Boldebuck, 2013": {
-      "aliases": [
-        "Boldebuck, 2013",
-        "Boldebuck (2013)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Boldebuck, 2013"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/reports-policy-documents/Argument_Zierer_2015_KAS.md"
-      ],
-      "title": ""
-    },
     "Bollen, 2014": {
       "aliases": [
         "Bollen, 2014",
@@ -55343,7 +55324,6 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/reports-policy-documents/Argument_Zierer_2015_KAS.md",
         "wiki/facts/germany/Schulen im Team.md"
       ],
       "title": ""
@@ -58030,7 +58010,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Researcher/Argument_Berliner_2002_ER.md",
-        "wiki/concepts/educational-philosophy/Scientific Method.md"
+        "wiki/concepts/educational-philosophy/Scientific Method.md",
+        "wiki/persons/us/Percy Williams Bridgman.md"
       ],
       "title": "New vistas for intelligence"
     },
@@ -99527,21 +99508,6 @@
       ],
       "title": ""
     },
-    "Friedmann, 2013": {
-      "aliases": [
-        "Friedmann, 2013",
-        "Friedmann (2013)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Friedmann, 2013"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/reports-policy-documents/Argument_Zierer_2015_KAS.md"
-      ],
-      "title": ""
-    },
     "Friedrich Schneider, 1943": {
       "aliases": [
         "Friedrich Schneider, 1943",
@@ -116613,6 +116579,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Zierer_2015_KAS.md",
         "wiki/concepts/instruction-pedagogy/Teacher Mindframes.md"
       ],
       "title": ""
@@ -175729,21 +175696,6 @@
       "seen_in": [],
       "title": "Early reading intervention can be effective and cost-effective"
     },
-    "Nida-Rümelin, 2011": {
-      "aliases": [
-        "Nida-Rümelin, 2011",
-        "Nida-Rümelin (2011)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Nida-Rümelin, 2011"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/reports-policy-documents/Argument_Zierer_2015_KAS.md"
-      ],
-      "title": ""
-    },
     "Nie & Wan, 2021": {
       "aliases": [
         "Nie & Wan, 2021",
@@ -190218,7 +190170,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Global Social Policy/Argument_Niemann_Martens_2018_GSP.md",
-        "wiki/arguments/reports-policy-documents/Argument_Zierer_2015_KAS.md",
         "wiki/facts/global/Starting Strong.md"
       ],
       "title": ""
@@ -216231,7 +216182,8 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Researcher/Argument_Berliner_2002_ER.md",
         "wiki/concepts/research-methodology/Heterogeneity.md",
-        "wiki/concepts/research-methodology/Interaction Effect.md"
+        "wiki/concepts/research-methodology/Interaction Effect.md",
+        "wiki/persons/germany/Andreas Helmke.md"
       ],
       "title": "Individual differences in affective and conative functions"
     },
@@ -242267,6 +242219,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Supplementing teacher knowledge using web‐based Intelligent Tutoring System for the Text Structure Strategy to improve content area reading comprehension with fourth‐ and fifth‐grade struggling readers"
+    },
+    "Wilber, 2002": {
+      "aliases": [
+        "Wilber, 2002",
+        "Wilber (2002)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Wilber, 2002"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Zierer_2015_KAS.md"
+      ],
+      "title": ""
     },
     "Wilcox, 1997": {
       "aliases": [

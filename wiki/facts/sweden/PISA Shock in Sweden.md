@@ -12,7 +12,7 @@ subtype: event
 region: sweden
 fact_region: "sweden"
 fact_kind: "event"
-fact_related_count: 16
+fact_related_count: 17
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#fef3c7"
@@ -26,6 +26,7 @@ tags:
 related_concepts:
   - "[[PISA Shock]]"
   - "[[Neoliberalism]]"
+  - "[[Evidence-Based Teaching]]"
   - "[[Effective Teaching]]"
   - "[[Academic Achievement]]"
   - "[[School Choice]]"
@@ -73,7 +74,7 @@ updated: 2026-12-05
 >   - 面对党派僵局与公信力赤字，瑞典教育大臣正式致信经合组织，请求启动独立国家审查；经合组织派出由[[Andreas Schleicher|安德烈亚斯·施莱歇尔]]（Andreas Schleicher）领衔的高级别专家团进驻瑞典。
 > - **2015 — 经合组织报告发布与国家调控政策出台**
 >   - OECD 正式发布专题诊断报告《改善瑞典学校：经合组织视角》（*Improving Schools in Sweden: An OECD Perspective*），指出学校系统缺乏中央统筹、教师薪资偏低且缺乏专业晋升通道、市场化选择加剧了弱势群体隔离。
->   - 瑞典政府采纳审查建议，设立每年数十亿瑞典克朗的“教师薪酬提升”（Lärarlönelyftet）国家专项转移支付基金，并成立瑞典教育研究学会（[[Swedish Institute for Educational Research]]）促进循证教学。
+>   - 瑞典政府采纳审查建议，设立每年数十亿瑞典克朗的“教师薪酬提升”（Lärarlönelyftet）国家专项转移支付基金，并成立瑞典教育研究学会（[[Swedish Institute for Educational Research]]）促进[[Evidence-Based Teaching|循证教学]]。
 > - **2016 至今 — 强化中央督察权威与学业水平逐步企稳**
 >   - 议会赋予[[Swedish Schools Inspectorate|瑞典学校督察局]]更严格的办学资质复查与直接关停劣质营利学校的行政强制权；全面落实新国家课标（Lgr11），扭转过度学生自主探究，重塑教师主导的结构化[[Effective Teaching|有效教学]]。
 >   - 在 PISA 2015 与 2018 年测评中，瑞典学生成绩实现 U 型反弹，逐步回归 OECD 均线以上。

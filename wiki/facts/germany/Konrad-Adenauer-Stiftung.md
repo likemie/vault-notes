@@ -11,7 +11,7 @@ subtype: organization
 region: germany
 fact_region: "germany"
 fact_kind: "organization"
-fact_related_count: 0
+fact_related_count: 6
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#dcfce7"
@@ -23,13 +23,19 @@ tags:
   - region/germany
   - theme/educational-policy
   - theme/teacher-education
-related_concepts: []
+related_concepts:
+  - "[[Visible Learning]]"
+  - "[[Research Translation]]"
 related_theories: []
 related_methods: []
 related_instruments: []
-related_persons: []
-related_facts: []
-related_arguments: []
+related_persons:
+  - "[[Klaus Zierer]]"
+  - "[[John Hattie]]"
+related_facts:
+  - "[[German Translation of Visible Learning]]"
+related_arguments:
+  - "[[Argument_Zierer_2015_KAS]]"
 confidence: medium
 status: active
 created: 2026-12-05
@@ -50,7 +56,7 @@ updated: 2026-12-05
 ---
 
 > [!finding-cards] 核心产品与业务矩阵
-> - **教育政策专题分析报告** 委托教育学者撰写面向政策界与公众的简明分析报告，如 2015 年再版克劳斯·齐勒（[[Klaus Zierer]]）撰写的《约翰·哈蒂〈可见的学习〉核心要义》（*Kernbotschaften aus John Hatties Visible Learning*），将大型实证研究转化为德国教育政策讨论的阅读指南。[[Argument_Zierer_2015_KAS|(Zierer, 2015, pp. 2, 5–7)]]
+> - **教育政策专题分析报告** 委托教育学者撰写面向政策界与公众的简明分析报告，如 2015 年再版[[Klaus Zierer|克劳斯·齐勒]]（[[Klaus Zierer]]）撰写的《[[John Hattie|约翰·哈蒂]]〈[[Visible Learning|可见的学习]]〉核心要义》（*Kernbotschaften aus John Hatties Visible Learning*），将大型实证[[Research Translation|研究转化]]为德国教育政策讨论的阅读指南。[[Argument_Zierer_2015_KAS|(Zierer, 2015, pp. 2, 5–7)]]
 
 > [!citation-card] 基金会教育政策出版旨趣
 > 康拉德·阿登纳基金会希望借出版克劳斯·齐勒的专题报告，在仍旧由结构争论主导的德国教育政策领域，将学校与教学质量问题推向更突出的位置。鉴于教学质量在很大程度上取决于受过卓越培养的教师，改善教师培养必须成为政治行动的重要目标。[[Argument_Zierer_2015_KAS|(Zierer, 2015, p. 7)]]

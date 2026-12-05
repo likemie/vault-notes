@@ -1,6 +1,7 @@
 ---
 citation: "Zierer, K. (2015). Kernbotschaften aus John Hatties Visible Learning (2., überarb. Aufl.). Konrad-Adenauer-Stiftung."
-extracted_to: []
+extracted_to:
+  - "[[Argument_Zierer_2015_KAS]]"
 processed_date: 2026-12-05
 ---
 

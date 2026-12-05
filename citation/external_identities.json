@@ -13751,14 +13751,6 @@
       ],
       "title": ""
     },
-    "Boldebuck, 2013": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/reports-policy-documents/Argument_Zierer_2015_KAS.md"
-      ],
-      "title": ""
-    },
     "Bollen, 2014": {
       "doi": "",
       "isbn": "",
@@ -14459,7 +14451,6 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/reports-policy-documents/Argument_Zierer_2015_KAS.md",
         "wiki/facts/germany/Schulen im Team.md"
       ],
       "title": ""
@@ -16073,7 +16064,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Researcher/Argument_Berliner_2002_ER.md",
-        "wiki/concepts/educational-philosophy/Scientific Method.md"
+        "wiki/concepts/educational-philosophy/Scientific Method.md",
+        "wiki/persons/us/Percy Williams Bridgman.md"
       ],
       "title": "New vistas for intelligence"
     },
@@ -40778,14 +40770,6 @@
       ],
       "title": ""
     },
-    "Friedmann, 2013": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/reports-policy-documents/Argument_Zierer_2015_KAS.md"
-      ],
-      "title": ""
-    },
     "Friedrich Schneider, 1943": {
       "doi": "",
       "isbn": "",
@@ -51063,6 +51047,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Zierer_2015_KAS.md",
         "wiki/concepts/instruction-pedagogy/Teacher Mindframes.md"
       ],
       "title": ""
@@ -86508,14 +86493,6 @@
       "seen_in": [],
       "title": "Early reading intervention can be effective and cost-effective"
     },
-    "Nida-Rümelin, 2011": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/reports-policy-documents/Argument_Zierer_2015_KAS.md"
-      ],
-      "title": ""
-    },
     "Nie & Wan, 2021": {
       "datasets": [
         "metax:S2462"
@@ -95130,7 +95107,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Global Social Policy/Argument_Niemann_Martens_2018_GSP.md",
-        "wiki/arguments/reports-policy-documents/Argument_Zierer_2015_KAS.md",
         "wiki/facts/global/Starting Strong.md"
       ],
       "title": ""
@@ -110661,7 +110637,8 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Researcher/Argument_Berliner_2002_ER.md",
         "wiki/concepts/research-methodology/Heterogeneity.md",
-        "wiki/concepts/research-methodology/Interaction Effect.md"
+        "wiki/concepts/research-methodology/Interaction Effect.md",
+        "wiki/persons/germany/Andreas Helmke.md"
       ],
       "title": "Individual differences in affective and conative functions"
     },
@@ -126368,6 +126345,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "Supplementing teacher knowledge using web‐based Intelligent Tutoring System for the Text Structure Strategy to improve content area reading comprehension with fourth‐ and fifth‐grade struggling readers"
+    },
+    "Wilber, 2002": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Zierer_2015_KAS.md"
+      ],
+      "title": ""
     },
     "Wilcox, 1997": {
       "doi": "",

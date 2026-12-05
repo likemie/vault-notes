@@ -11,9 +11,9 @@ subtype: program
 region: global
 fact_region: "global"
 fact_kind: "program"
-fact_related_count: 29
-fact_related_level: 2
-fact_related_stars: "⭐⭐"
+fact_related_count: 31
+fact_related_level: 3
+fact_related_stars: "💎"
 fact_related_color: "#ede9fe"
 period: "2014–至今"
 official_website: "https://www.oecd.org/pisa/pisa-for-development/"
@@ -31,8 +31,10 @@ related_concepts:
   - "[[Grade Retention]]"
   - "[[Variable]]"
   - "[[Communities of Practice]]"
+  - "[[Horizontal Coordination]]"
   - "[[Learning Crisis]]"
   - "[[Neoliberalism]]"
+  - "[[Paradigm]]"
   - "[[Policy Brokerage]]"
   - "[[Development Turn in Comparative Education]]"
   - "[[Global Education Governing Complex]]"
@@ -109,7 +111,7 @@ updated: 2026-12-05
 
 > [!pathways] 实施路径与管理
 > - **纵向传导与支持** 巴黎总部派遣国际顾问常驻借测国，实施全流程“同侪学习与容量建设（Peer-to-Peer Capacity Building）”；该同伴互学机制亦被后续联合国教科文组织全球合作倡议视为促进区域部委官员横向学习与培育[[Communities of Practice|实践共同体]]的参照案例。[[Argument_Steiner-Khamsi_2024_UNESCO|(Steiner-Khamsi, Faul, et al., 2024, p. 45)]]
-> - **横向跨部门协同** 与参与国财政部、规划部及地方省邦教育厅协同，将测评诊断深度接入国家减贫战略计划。
+> - **横向[[Horizontal Coordination|跨部门协同]]** 与参与国财政部、规划部及地方省邦教育厅协同，将测评诊断深度接入国家减贫战略计划。
 > - **动态反馈与调整** 针对试点国电力供应不稳与技术设备短缺困境，果断推行高质量优化纸笔版本，规避硬件壁垒。
 
 ---
@@ -131,7 +133,7 @@ updated: 2026-12-05
 > > [!axis] [[Neoliberalism|新自由主义]]规制帝国向全球南方的扩张 vs 本土自主知识主权
 > > 后殖民主义学者与比较教育批判学界对[[OECD\|经合组织]]的全球南方战略提出严厉谴责。
 > >
-> > - **批判学者（Takayama et al., 2017; Auld & Morris, 2019; [[Argument_Zhao_2020_JEC|Zhao, 2020]]）** 抨击 [[PISA]]-D 是经合组织在传统西方富国市场饱和后推行的新殖民主义扩张工具；与 [[PISA for Schools]]、[[Baby PISA]] 及 [[Programme for the International Assessment of Adult Competencies|PIAAC]] 共同构成覆盖全地域与全生命历程的测评产品线，诱导财政窘迫的发展中国家承担高额测验成本并重塑其教育质量监测范式（[[Argument_Niemann_Martens_2018_GSP|Niemann & Martens, 2018]]），实质是争夺南方的[[Policy Brokerage\|政策中介]]霸权。
+> > - **批判学者（Takayama et al., 2017; Auld & Morris, 2019; [[Argument_Zhao_2020_JEC|Zhao, 2020]]）** 抨击 [[PISA]]-D 是经合组织在传统西方富国市场饱和后推行的新殖民主义扩张工具；与 [[PISA for Schools]]、[[Baby PISA]] 及 [[Programme for the International Assessment of Adult Competencies|PIAAC]] 共同构成覆盖全地域与全生命历程的测评产品线，诱导财政窘迫的发展中国家承担高额测验成本并重塑其教育质量监测[[Paradigm|范式]]（[[Argument_Niemann_Martens_2018_GSP|Niemann & Martens, 2018]]），实质是争夺南方的[[Policy Brokerage\|政策中介]]霸权。
 > > - **OECD 立场** 反驳称发展中国家绝不应在跨国知识网络中被降格或孤立；统一而平等的全球比较数据是低收入国家向国际捐助界证明资金成效、破除国内精英垄断的最强有力武器。
 >
 > > [!axis] 财政可持续性危机与援助依赖陷阱

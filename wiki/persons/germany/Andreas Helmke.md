@@ -9,10 +9,10 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 14
-person_related_level: 1
-person_related_stars: "⭐"
-person_related_color: "#dbeafe"
+person_related_count: 32
+person_related_level: 3
+person_related_stars: "💎"
+person_related_color: "#ede9fe"
 born: "1945"
 died: ""
 lifespan: "1945–至今"
@@ -22,41 +22,59 @@ tags:
   - field/educational-psychology
   - region/germany
 related_concepts:
+  - "[[Empirische Unterrichtsforschung]]"
   - "[[Effective Teaching]]"
-  - "[[Critique of Evidence-Based Education]]"
-  - "[[Individualised Instruction]]"
-  - "[[Feedback]]"
+  - "[[Evidence-Based Education]]"
+  - "[[Alienation]]"
   - "[[Academic Achievement]]"
-  - "[[Creativity]]"
+  - "[[Visible Learning]]"
+  - "[[Open-Mindedness]]"
+  - "[[Differentiated Instruction]]"
+  - "[[Formative Assessment]]"
+  - "[[School Inspection]]"
+  - "[[Evidence-Based Teaching]]"
+  - "[[Multi-Grade Classes]]"
+  - "[[Individualised Instruction]]"
+  - "[[Critique of Evidence-Based Education]]"
   - "[[Professional Judgment]]"
   - "[[Classroom Management]]"
+  - "[[Feedback]]"
+  - "[[Student Motivation]]"
+  - "[[Interaction Effect]]"
 related_theories: []
 related_methods:
+  - "[[Classroom Observation]]"
+  - "[[Analytic Framework]]"
+  - "[[Meta-analysis]]"
+  - "[[Effect Size]]"
+  - "[[Meta-meta-analysis]]"
   - "[[Research Synthesis]]"
-  - "[[Evaluation Research]]"
 related_instruments: []
 related_persons:
+  - "[[Max Planck]]"
   - "[[John Hattie]]"
+  - "[[Hilbert Meyer]]"
   - "[[Olaf Köller]]"
 related_facts: []
 related_arguments:
-  - "[[Argument_Laursen_2015_Paideia]]"
   - "[[Argument_Brugelmann_2014_LocalPractice]]"
+  - "[[Argument_Berliner_2002_ER]]"
+  - "[[Argument_Laursen_2015_Paideia]]"
 confidence: high
 status: active
 created: '2026-05-05'
-updated: 2026-11-25
+updated: 2026-12-05
 ---
 
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 德国当代教育学者与教学心理学者，科布伦茨-兰道大学（Universität Koblenz-Landau）学校教育与发展心理学荣休教授，德语区实证教学研究（Unterrichtsforschung）与教学质量评估的代表学者。
-> - **核心角色** 提出教学供给-使用模型（Angebots-Nutzungs-Modell）与有效教学质量十项特征框架，系统综合德语区课堂教学实证证据；在循证教育论辩中提出“均值陷阱”（Durchschnittsfalle）理论，阐明宏观统计成果与微观教学决策的方法论边界。
+> - **身份位置** 德国当代教育学者与教学心理学者，科布伦茨-兰道大学（Universität Koblenz-Landau）学校教育与发展心理学荣休教授，德语区[[Empirische Unterrichtsforschung|实证教学研究]]（Unterrichtsforschung）与教学质量评估的代表学者。
+> - **核心角色** 提出教学供给-使用模型（Angebots-Nutzungs-Modell）与[[Effective Teaching|有效教学]]质量十项特征框架，系统综合德语区课堂教学实证证据；在[[Evidence-Based Education|循证教育]]论辩中提出“均值陷阱”（Durchschnittsfalle）理论，阐明宏观统计成果与微观教学决策的方法论边界。
 > - **代表贡献** 教学供给-使用模型；有效教学十项质量特征体系（Zehn Merkmale guten Unterrichts）；“均值陷阱”概念与基于专业举证责任的循证实践观。
 
 > [!citation-card] 赫尔姆克论统计证据的实践定位
-> 大样本统计成果至多提供一种专业举证参考（Beweislast），要求实践者在选择差异化方案时给出情境说明，不能充当剥夺一线教学探索的刚性禁令。[[Argument_Brugelmann_2014_LocalPractice|(Brügelmann, 2014, p. 40; 引述 Helmke, 2013)]]
+> 大样本统计成果至多提供一种专业举证参考（Beweislast），要求实践者在选择差[[Alienation|异化]]方案时给出情境说明，不能充当剥夺一线教学探索的刚性禁令。[[Argument_Brugelmann_2014_LocalPractice|(Brügelmann, 2014, p. 40; 引述 Helmke, 2013)]]
 >
 > *Statistische Befunde begründen allenfalls eine Beweislast, rechtfertigen aber kein dogmatisches Verbot pädagogischer Handlungsvarianten vor Ort.*
 
@@ -64,10 +82,10 @@ updated: 2026-11-25
 
 > [!timeline] 生平与职涯
 > - **1945** 出生于德国。
-> - **1980s–1990s** 长期致力于认知发展、学业成就与课堂师生互动实证研究，在马克斯·普朗克心理学研究所参与 SCHOLASTIK 纵向教学追踪项目。
-> - **1990s–2010** 出任科布伦茨-兰道大学教授，创立并主持实证教学与学校研究团队，研发基于录像与课堂观察的教学诊断反馈工具（EMU 工具包）。
+> - **1980s–1990s** 长期致力于认知发展、[[Academic Achievement|学业成就]]与课堂师生互动实证研究，在[[Max Planck|马克斯·普朗克]]心理学研究所参与 SCHOLASTIK 纵向教学追踪项目；其对 54 个小学课堂与 39 个中学课堂（共 93 个课堂）评价焦虑与学业成绩关联的实证研究显示，尽管总体平均呈温和负相关，但不同课堂内的相关系数在 −0.80、0 至 +0.45 之间剧烈波动，且中小学阶段呈现不同作用机制（Snow et al., 1995；引自 [[Argument_Berliner_2002_ER|Berliner, 2002, p. 19]]）。
+> - **1990s–2010** 出任科布伦茨-兰道大学教授，创立并主持实证教学与学校研究团队，研发基于录像与[[Classroom Observation|课堂观察]]的教学诊断反馈工具（EMU 工具包）。
 > - **2003/2012** 出版代表专著 *Unterrichtsqualität und Lehrerprofessionalität*，系统建构德语区课堂教学质量综合框架，成为德语国家教师教育与学校改进的核心参考。[[Argument_Laursen_2015_Paideia|(Laursen, 2015, pp. 34–35)]]
-> - **2012–2014** 深度介入德语区围绕哈蒂《可见的学习》的学术争鸣，警示学界切忌依据宏观低均值轻率否定开放教学，系统论述防范“均值陷阱”的方法论准则。[[Argument_Brugelmann_2014_LocalPractice|(Brügelmann, 2014, pp. 40, 44)]]
+> - **2012–2014** 深度介入德语区围绕[[John Hattie|哈蒂]]《[[Visible Learning|可见的学习]]》的学术争鸣，警示学界切忌依据宏观低均值轻率否定开放教学，系统论述防范“均值陷阱”的方法论准则。[[Argument_Brugelmann_2014_LocalPractice|(Brügelmann, 2014, pp. 40, 44)]]
 
 ---
 
@@ -78,7 +96,7 @@ updated: 2026-11-25
 ---
 
 > [!person-thesis] 主张一｜课堂教学成效应基于供给与使用的交互转化而非单向机械决定
-> 教学本身是教师向学生提供的学习机会（Angebot），其能否转化为实质的学业发展，取决于学生基于自身认知前提、动机倾向与文化背景的能动使用（Nutzung）。教学措施的效果因学生个体前提而异：基础较弱的学生在缺乏结构化反馈的松散情境中容易受挫，而具备良好自主调节能力的学生则能有效适应开放性学习情境。[[Argument_Laursen_2015_Paideia|(Laursen, 2015, p. 36)]]
+> 教学本身是教师向学生提供的学习机会（Angebot），其能否转化为实质的学业发展，取决于学生基于自身认知前提、动机倾向与文化背景的能动使用（Nutzung）。教学措施的效果因学生个体前提而异：基础较弱的学生在缺乏结构化反馈的松散情境中容易受挫，而具备良好自主调节能力的学生则能有效适应[[Open-Mindedness|开放性]]学习情境。[[Argument_Laursen_2015_Paideia|(Laursen, 2015, p. 36)]]
 >
 > > [!thesis-quote] 《教学质量与教师专业性》（2012）
 > > 学生先决条件不同，教学措施的效果也表现出差异：学科与语言基础较薄弱的学生在低结构、低反馈的环境中表现欠佳，基础扎实的学生则能较好适应开放学习。[[Argument_Laursen_2015_Paideia|(Laursen, 2015, p. 36)]]
@@ -86,7 +104,7 @@ updated: 2026-11-25
 > > *Die Wirkungen unterrichtlicher Maßnahmen variieren in Abhängigkeit von den Lernvoraussetzungen der Schülerinnen und Schüler.*
 
 > [!person-thesis] 主张二｜大样本统计均值不能直接推导为微观教学处方与行政禁令
-> 从大样本统计均值无法必然推出微观个案实践的有效性。将宏观概率规律直接硬化为课堂禁令，在逻辑上陷入了均值陷阱（Durchschnittsfalle）。统计上的平均优势至多建立起一种专业说明责任（Beweislast），要求实践者在采取偏离均值的本土差异化教学方案时提供情境性论证，绝不能成为剥夺一线实践者因地制宜开展教学探索的行政枷锁。[[Argument_Brugelmann_2014_LocalPractice|(Brügelmann, 2014, p. 40)]]
+> 从大样本统计均值无法必然推出微观个案实践的有效性。将宏观概率规律直接硬化为课堂禁令，在逻辑上陷入了均值陷阱（Durchschnittsfalle）。统计上的平均优势至多建立起一种专业说明责任（Beweislast），要求实践者在采取偏离均值的本土[[Differentiated Instruction|差异化教学]]方案时提供情境性论证，绝不能成为剥夺一线实践者因地制宜开展教学探索的行政枷锁。[[Argument_Brugelmann_2014_LocalPractice|(Brügelmann, 2014, p. 40)]]
 >
 > > [!thesis-quote] 《具备说明能力》（2013）
 > > 从大样本均值直接推导针对个别教师的指令构成了方法论上的均值陷阱。统计优势至多构成一种专业举证责任，要求教师对差异化选择给出合理的情境性说明。[[Argument_Brugelmann_2014_LocalPractice|(Brügelmann, 2014, p. 40; 引述 Helmke, 2013, pp. 12–13)]]
@@ -96,15 +114,15 @@ updated: 2026-11-25
 ---
 
 > [!influence-path] 影响路径
-> - **理论路径** 供给-使用模型（Angebots-Nutzungs-Modell）成为德语区教学心理学与教学质量评估的通用理论分析框架。
-> - **方法路径** 研制涵盖十项质量特征的课堂观察评估体系，推动将形成性评估与课堂录像分析引入教师日常反思培训。
-> - **政策路径** 深度影响德意志各联邦州教师教育标准研制与学校督导评估规程，其著作被多国翻译引介作为循证教学质量评估的指南。
+> - **理论路径** 供给-使用模型（Angebots-Nutzungs-Modell）成为德语区教学心理学与教学质量评估的通用[[Analytic Framework|理论分析框架]]。
+> - **方法路径** 研制涵盖十项质量特征的课堂观察评估体系，推动将[[Formative Assessment|形成性评估]]与课堂录像分析引入教师日常反思培训。
+> - **政策路径** 深度影响德意志各联邦州教师教育标准研制与[[School Inspection|学校督导]]评估规程，其著作被多国翻译引介作为[[Evidence-Based Teaching|循证教学]]质量评估的指南。
 
 ---
 
 > [!person-network] 关系网络
-> - **学术合作** Hilbert Meyer — 共同主导德语区优质教学特征研究，构建课堂质量评估标准。
-> - **学术对话** [[John Hattie]] — 深入评析其元分析证据库，补充动机、巩固与文化情境参数，警示不可轻率依据低效应量否定开放教学。
+> - **学术合作** [[Hilbert Meyer]] — 共同主导德语区优质教学特征研究，构建课堂质量评估标准。
+> - **学术对话** [[John Hattie]] — 深入评析其[[Meta-analysis|元分析]]证据库，补充动机、巩固与文化情境参数，警示不可轻率依据低[[Effect Size|效应量]]否定开放教学。
 > - **学术分歧** [[Olaf Köller]] — 在引述元分析指导实践上存在审慎取向分歧，反对依据宏观统计指标对开放教学下达否定性定性。
 
 ---
@@ -112,12 +130,12 @@ updated: 2026-11-25
 > [!debates] 学术争议
 >
 > > [!axis] 开放教学有效性与“均值陷阱”：宏观统计外推的实践边界
-> > 围绕德语区引述哈蒂元分析数据评价开放教学（offener Unterricht）与跨年级教学的政策辩论，学者在结论推演上产生分歧。
+> > 围绕德语区引述哈蒂元分析数据评价开放教学（offener Unterricht）与[[Multi-Grade Classes|跨年级教学]]的政策辩论，学者在结论推演上产生分歧。
 > >
 > > - **Andreas Helmke** 警示切忌据此推导出叫停开放教学的轻率结论，指出从大样本均值直接推导微观课堂处方违背了教育实践情境性，落入均值陷阱；大样本统计成果仅能构成专业举证责任。[[Argument_Brugelmann_2014_LocalPractice|(Brügelmann, 2014, pp. 40, 44)]]
-> > - **[[Olaf Köller]]** 依据二阶元分析报告的微弱效应量（$d = 0.01$），倾向于判定开放教学与跨年级教学缺乏显著的学业促学效果。[[Argument_Brugelmann_2014_LocalPractice|(Brügelmann, 2014, p. 44)]]
+> > - **[[Olaf Köller]]** 依据[[Meta-meta-analysis|二阶元分析]]报告的微弱效应量（$d = 0.01$），倾向于判定开放教学与跨年级教学缺乏显著的学业促学效果。[[Argument_Brugelmann_2014_LocalPractice|(Brügelmann, 2014, p. 44)]]
 >
-> > [!axis] 教学差异化实证效应与个别化教学适用条件
+> > [!axis] 教学差异化实证效应与[[Individualised Instruction|个别化教学]]适用条件
 > > 围绕课堂教学差异化能否直接提升学业成绩展开的经验证据论辩。
 > >
 > > - **Andreas Helmke** 倡导因材施教，但坦承支持教学差异化能直接提高学业成就的经验证据并不充分；指出不能将文化层面的高表现盲目归因于威权封闭的教学风格。[[Argument_Laursen_2015_Paideia|(Laursen, 2015, pp. 38–40)]]
@@ -133,6 +151,7 @@ updated: 2026-11-25
 > | [[Professional Judgment]] | 概念 | 强调一线教师专业反思与举证责任在调适教学方案中的决定性地位。 |
 > | [[Classroom Management]] | 概念 | 将清晰的班级管理与有效在任务时间列为有效教学的基础支柱。 |
 > | [[Individualised Instruction]] | 概念 | 辩证审视个别化与差异化教学对不同学生认知基础的差异化作用。 |
-> | [[Feedback]] | 概念 | 强调及时有效的反馈对学生学业动机与知识巩固的核心促进作用。 |
+> | [[Feedback]] | 概念 | 强调及时有效的反馈对学生[[Student Motivation\|学业动机]]与知识巩固的核心促进作用。 |
 > | [[Academic Achievement]] | 概念 | 结合大规模纵向实证追踪分析学业成绩增长的多重中介机制。 |
+> | [[Interaction Effect]] | 概念 | 93 个中小学课堂的评价焦虑实证研究揭示课堂级相关系数在 −0.80 至 +0.45 间剧烈分异，为教育研究高阶交互与异质性提供经典例证（[[Argument_Berliner_2002_ER\|Berliner, 2002, p. 19]]）。 |
 > | [[Research Synthesis]] | 方法 | 综合德语区与国际实证教学研究提炼教学质量特征体系。 |

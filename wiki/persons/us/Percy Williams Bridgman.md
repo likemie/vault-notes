@@ -12,10 +12,10 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 9
-person_related_level: 0
-person_related_stars: "☆"
-person_related_color: "#e5e7eb"
+person_related_count: 12
+person_related_level: 1
+person_related_stars: "⭐"
+person_related_color: "#dbeafe"
 born: "1882"
 died: "1961"
 lifespan: "1882–1961"
@@ -27,6 +27,8 @@ related_concepts:
   - "[[Objectivism]]"
   - "[[Epistemology]]"
   - "[[Technological Republic]]"
+  - "[[Scientific Method]]"
+  - "[[Creativity]]"
   - "[[Value Neutrality]]"
 related_theories: []
 related_methods: []
@@ -39,10 +41,11 @@ related_facts:
   - "[[Manhattan Project]]"
 related_arguments:
   - "[[Argument_Karp_Zamiska_2025_Technological_Republic]]"
+  - "[[Argument_Berliner_2002_ER]]"
 confidence: high
-status: draft
+status: active
 created: 2026-10-07
-updated: 2026-10-22
+updated: 2026-12-05
 ---
 
 ---
@@ -69,13 +72,21 @@ updated: 2026-10-22
 
 ---
 
-> [!claim] 核心思想
-> 科学的核心目标在于通过严密的操作与实验发现客观自然规律，科学活动本身位于道德与政治价值判断之外；科学家探索客观事实的纯粹性并不包含道德属性，因而不应将技术发明的外部政治或地缘使用后果强加为科研人员的原罪。
-
-> [!citation-card] 科学非道德论与现代硅谷工程师心态
-> 在布里奇曼的框架中，科学家并非不道德（Immoral），而是处于非道德（Amoral）状态，即存在于道德追问发生之前或之外。这种观点至今仍被硅谷各处的年轻工程师所持有：一代代程序员随时准备投入工作去满足资本主义文化的需求并使自己致富，却拒绝提出关于应当建造什么以及为何而造的更根本问题。[[Argument_Karp_Zamiska_2025_Technological_Republic|(Karp & Zamiska, 2025, p. 17)]]
+> [!person-thesis] 主张一｜科学探索以发现客观事实为目标，本身处于非道德领域
+> 科学的核心目标在于通过严密的操作与实验发现客观自然规律，科学活动本身位于道德与政治价值判断之外。科学家探索客观事实的纯粹性并不包含道德属性，因而不应将技术发明的外部政治或地缘使用后果强加为科研人员的原罪。[[Argument_Karp_Zamiska_2025_Technological_Republic|(Karp & Zamiska, 2025, p. 17)]]
 >
-> *The scientist, in this frame, is not immoral but rather amoral, existing outside or perhaps before the point of moral inquiry. It is a view still held by many young engineers across Silicon Valley today. A generation of programmers remains ready to dedicate their working lives to sating the needs of capitalist culture, and to enrich itself, but declines to ask more fundamental questions about what ought to be built and for what purpose.*
+> > [!thesis-quote] 《[[Technological Republic|技术共和国]]》转述（[[Argument_Karp_Zamiska_2025_Technological_Republic|Karp & Zamiska, 2025]]）
+> > 在布里奇曼的框架中，科学家处于道德追问发生之前或之外的非道德（Amoral）状态。这种观点至今仍被硅谷各处的年轻工程师所持有：一代代程序员随时准备投入工作去满足资本主义文化的需求并使自己致富，却拒绝提出关于应当建造什么以及为何而造的更根本问题。[[Argument_Karp_Zamiska_2025_Technological_Republic|(Karp & Zamiska, 2025, p. 17)]]
+> >
+> > *The scientist, in this frame, is not immoral but rather amoral, existing outside or perhaps before the point of moral inquiry. It is a view still held by many young engineers across Silicon Valley today. A generation of programmers remains ready to dedicate their working lives to sating the needs of capitalist culture, and to enrich itself, but declines to ask more fundamental questions about what ought to be built and for what purpose.*
+
+> [!person-thesis] 主张二｜[[Scientific Method|科学方法]]没有固定教条，其精髓在于不设限制地竭尽心智
+> 布里奇曼反对将科学探究狭隘等同于单一的标准化程序或固定步骤。他认为，只要有助于理解现象与解决问题，科学家便应当不受条框约束地充分运用理性与[[Creativity|创造力]]，避免将特定研究技术神圣化为唯一的科学判准。[[Argument_Berliner_2002_ER|(Bridgman, 1947, pp. 144–145; 引自 Berliner, 2002, p. 18)]]
+>
+> > [!thesis-quote] 《智力的新视野》（Bridgman, 1947；Berliner 转引）
+> > 科学方法就其作为方法而言，无非是不受任何条框限制地竭尽心智去思考。[[Argument_Berliner_2002_ER|(Bridgman, 1947, pp. 144–145; 引自 Berliner, 2002, p. 18)]]
+> >
+> > *The scientific method, as far as it is a method, is nothing more than doing one's damndest with one's mind, no holds barred.*
 
 ---
 
@@ -91,3 +102,4 @@ updated: 2026-10-22
 > |:-----|:-----|:-----|
 > | [[J. Robert Oppenheimer]] | 人物 | 布里奇曼的知名门生，二者构成了科学道德超然论与科学原罪论的经典思想对照。 |
 > | [[Technological Republic]] | 概念 | 布里奇曼的非道德论解释了技术共和国中工程师阶层为何容易陷入[[Value Neutrality\|价值中立]]与公共疏离。 |
+> | [[Scientific Method]] | 概念 | 提出“不受限制地竭尽心智”的科学方法观，被教育研究界引为反对方法教条主义的经典论断（[[Argument_Berliner_2002_ER\|Berliner, 2002, p. 18]]）。 |

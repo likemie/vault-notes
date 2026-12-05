@@ -8,7 +8,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 31
+person_related_count: 36
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -27,6 +27,7 @@ related_concepts:
   - "[[Homework]]"
   - "[[Summer Vacation Length]]"
   - "[[Interaction Effect]]"
+  - "[[Teacher Mindframes]]"
   - "[[Variable]]"
   - "[[Co-Teaching]]"
   - "[[Formative Assessment]]"
@@ -34,11 +35,13 @@ related_concepts:
   - "[[Individualised Instruction]]"
   - "[[Differentiated Instruction]]"
   - "[[Bildung]]"
+  - "[[Document]]"
   - "[[Cooperative Learning]]"
   - "[[Subject Didactics]]"
-  - "[[Document]]"
   - "[[Teacher as Activator]]"
-related_theories: []
+  - "[[Student Attitude]]"
+related_theories:
+  - "[[Wilber's Four-Quadrant Epistemological Model]]"
 related_methods:
   - "[[Meta-analysis]]"
   - "[[Common Language Effect Size]]"
@@ -51,9 +54,11 @@ related_persons:
   - "[[Steven Pinker]]"
 related_facts:
   - "[[German Translation of Visible Learning]]"
+  - "[[Konrad-Adenauer-Stiftung]]"
   - "[[International Standard Classification of Education]]"
 related_arguments:
   - "[[Argument_Beywl_Zierer_2014_TranslationAndRevision]]"
+  - "[[Argument_Zierer_2015_KAS]]"
   - "[[Argument_Kremers_2014_CooperativeLearning]]"
   - "[[Argument_VonOlberg_2014_GeneralDidactics]]"
   - "[[Argument_Demantowsky_Waldis_2014_HistoryEducation]]"
@@ -96,7 +101,7 @@ updated: 2026-12-05
 > > *Umso wichtiger ist es, das jeweils Gemeinte so eindeutig wie möglich zu definieren, damit der zu führende Dialog über [[Bildung]] und Erziehung eine die Verständigung förderliche geklärte terminologische Basis hat.*
 
 > [!person-thesis] 主张三｜好学校超越实证有效学校，须从客观、主观、主体间与客体间四维视角综合界定
-> 齐勒在 2015 年面向德国教育政策界的报告中进一步提出，防止“快餐式哈蒂解读”须依序审视因素概念的语际渊源、元分析数量与文献年代等核心指标，随后再结合原著评注解读效应量。在此基础上，他借[[Wilber's Four-Quadrant Epistemological Model|威尔伯四象限认识论模型]]指出，《可见的学习》主要聚焦可测认知产出的“有效学校”，完整回应“好学校”必须同步纳入师生情感体验的“愉悦学校”、经由公共商议确立课程内容的“文化适配学校”，以及衔接劳动力市场与社会系统的“功能适配学校”。[[Argument_Zierer_2015_KAS|(Zierer, 2015, pp. 15–16, 26–31)]]
+> 齐勒在 2015 年面向德国教育政策界的报告中进一步提出，防止“快餐式哈蒂解读”须依序审视因素概念的语际渊源、元分析数量与[[Document|文献]]年代等核心指标，随后再结合原著评注解读效应量。在此基础上，他借[[Wilber's Four-Quadrant Epistemological Model|威尔伯四象限认识论模型]]指出，《可见的学习》主要聚焦可测认知产出的“有效学校”，完整回应“好学校”必须同步纳入师生情感体验的“愉悦学校”、经由公共商议确立课程内容的“文化适配学校”，以及衔接劳动力市场与社会系统的“功能适配学校”。[[Argument_Zierer_2015_KAS|(Zierer, 2015, pp. 15–16, 26–31)]]
 
 ---
 
@@ -129,6 +134,6 @@ updated: 2026-12-05
 > | [[Visible Learning]] | 概念 | 推动该体系在德语区系统译介、统计校勘与本土教学论对接。 |
 > | [[Teacher as Activator]] | 概念 | 主张改译为评价色彩更低的“导演（Regisseur）”以规避情绪对立。 |
 > | [[Euphemism Treadmill]] | 概念 | 援引平克隐喻解释教育价值敏感词的翻译困境与定义优先原则。 |
-> | [[Teacher Mindframes]] | 概念 | 在 2015 年报告中以“教师态度”阐释哈蒂九项心智框架与导演型教师角色。 |
+> | [[Teacher Mindframes]] | 概念 | 在 2015 年报告中以“教师[[Student Attitude\|态度]]”阐释哈蒂九项心智框架与导演型教师角色。 |
 > | [[Common Language Effect Size]] | 方法 | 与哈蒂协作校正原著全部 CLE 数值传递与换算误差。 |
 > | [[Wilber's Four-Quadrant Epistemological Model]] | 理论 | 借该模型将“好学校”拓展为有效、愉悦、文化适配与功能适配四个象限。 |

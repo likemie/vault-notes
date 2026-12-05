@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 20
+person_related_count: 22
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -22,7 +22,6 @@ tags: [person/scientist, person/philosopher, field/immunology, field/philosophy-
 related_concepts:
   - "[[Research Question]]"
   - "[[Scientific Method]]"
-  - "[[The Sublime]]"
   - "[[Hypothesis]]"
   - "[[Praxis]]"
   - "[[Scientism]]"
@@ -30,35 +29,38 @@ related_concepts:
   - "[[Research Topic]]"
   - "[[Research Proposal]]"
   - "[[Problem Finding]]"
+  - "[[Document]]"
   - "[[Reflexivity]]"
   - "[[Falsification]]"
   - "[[Emergence]]"
 related_persons:
   - "[[Francis Bacon]]"
+  - "[[David Berliner]]"
   - "[[Karl Popper]]"
 related_facts:
   - "[[Nobel Prize in Physiology or Medicine]]"
   - "[[The Royal Society]]"
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01]]"
+  - "[[Argument_Berliner_2002_ER]]"
 related_methods:
   - "[[Experimental Research]]"
   - "[[Grounded Theory]]"
 confidence: high
-status: draft
+status: active
 created: 2026-09-09
-updated: 2026-11-14
+updated: 2026-12-05
 ---
 
 ---
 
 > [!person-profile] 人物档案
 > - **身份位置** 英国著名免疫学家、医学家与科学哲学家；1960 年[[Nobel Prize in Physiology or Medicine\|诺贝尔生理学或医学奖]]得主；曾任伯明翰大学动物学教授、伦敦大学学院动物学教授、英国国立医学研究院院长；[[The Royal Society|英国皇家学会]]会士。
-> - **核心角色** 实验免疫耐受学的奠基人，科学哲学与科学写作的大师级学者；在假说演绎检验、科学发现逻辑以及[[Research Question\|研究问题]]选择准则上为自然科学与社会[[Scientific Method\|科学方法]]论提供了深远启迪。
+> - **核心角色** 实验免疫耐受学的开创者，科学哲学与科学写作的代表性学者；在假说演绎检验、科学发现逻辑以及[[Research Question\|研究问题]]选择准则上为自然科学与社会[[Scientific Method\|科学方法]]论提供了深远启迪。
 > - **代表贡献** 实验证实获得性免疫耐受（荣获 [[Nobel Prize in Physiology or Medicine\|诺贝尔生理学或医学奖]]）；在《可解的艺术》（*The Art of the Soluble*）中系统提出科学是“可解的艺术”，确立了假说的想象性直觉先入与严格排除法检验机制。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01\|(Cohen et al., 2011, Ch. 1, p. 16)]]
 
 > [!citation-card] 科学作为可解的艺术与假说的先入之见
-> 假说是富有想象力的先入之见，是一种关于尚不可见的现象的直觉，是对尚未发生事物的合理预期……好的科学家绝非仅仅是事实的搜集者。科学方法始于意识并慎重地从给定情境的所有要素中进行选择；科学是一门‘可解的艺术’——科学家研究的不是那些最[[The Sublime|崇高]]或最诱人的形而上问题，而是那些在现有手段下能够被实际解决的问题。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01\|(Medawar, 1981 via Cohen et al., 2011, Ch. 1, p. 16)]]
+> 假说是富有想象力的先入之见，是一种关于尚不可见的现象的直觉，是对尚未发生事物的合理预期……好的科学家远远超出单纯的事实搜集者。科学方法始于有意识并慎重地从给定情境的所有要素中进行选择；科学是一门“可解的艺术”，科学家聚焦于在现有手段下能够被实际解决的重要问题，以解决问题为专业职责。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01\|(Medawar, 1981 via Cohen et al., 2011, Ch. 1, p. 16)]]
 >
 > *[[Hypothesis\|hypotheses]] are imaginative preconceptions of what might be true, an intuitive forewarning of what the phenomenon could be... Science is the art of the soluble. If politics is the art of the possible, research is surely the art of the soluble. Both are immensely practical-minded affairs. Good scientists study the most important problems they think they can solve. It is, after all, their professional business to solve problems, not merely to grapple with them.*
 
@@ -83,24 +85,28 @@ updated: 2026-11-14
 
 ---
 
-> [!claim] 核心思想
-> 梅达沃的科学哲学核心在于对“素朴经验归纳神话”的系统解构以及对“科学作为可解的艺术”的实践重塑。他坚信科学研究绝非盲目堆积事实的机械劳作，而是一场由“想象力假说”前行引路、并由“批判性反驳”严格筛查的智力历险；假说是科学研究中最核心的[[Creativity\|创造性]]构件，而成熟科学家的核心智慧在于挑选那些在现有手段下“可被有效解决的问题”，从而实现确定性的知识推进。
-
-> [!citation-card] 梅达沃论科学假说的四大法则
-> 假说的核心功能与运行机制体现在四个互锁的法则之中：
-> 1. 假说是富有想象力的先入之见（imaginative preconceptions），是对尚不可见现象的大胆预期，它走在观察事实之前；
-> 2. 假说的验证是一个批判性筛查与排除的过程（sifting and elimination），探究通过淘汰不成立的猜想而向前推进；
-> 3. 逻辑即时性（logical immediacy）：在探索性研究形成直觉后，必须立即构建明确假说并诉诸实证检验；
-> 4. 科学是可解的艺术（the art of the soluble）：科学家必须慎重挑选具有明确可操作解法的重要问题，而非在不具备解答条件的宏大形而上空谈中空耗精力。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01\|(Medawar, 1981 via Cohen et al., 2011, Ch. 1, p. 16)]]
+> [!person-thesis] 主张一｜科学是“可解的艺术”，假说是先于观察的想象性先入之见
+> 梅达沃系统解构了“素朴经验归纳神话”，重塑了“科学作为可解的艺术”的实践观。他主张科学研究是由“想象力假说”前行引路并由“批判性反驳”严格筛查的智力历险；假说是科学研究中最核心的[[Creativity\|创造性]]构件，成熟科学家的智慧在于挑选现有手段下可被有效解决的问题，从而实现确定性的知识推进。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01\|(Medawar, 1981 via Cohen et al., 2011, Ch. 1, p. 16)]]
 >
-> *The [[Hypothesis]]: 1 Hypotheses are imaginative preconceptions... 2 The process by which we arrive at hypotheses is a process of sifting and elimination... 3 Logical immediacy... 4 Science is the art of the soluble...*
+> > [!thesis-quote] 《可解的艺术》（Medawar, 1967/1981；Cohen et al. 转引）
+> > 假说的核心功能与运行机制体现在四个互锁法则之中：第一，假说是富有想象力的先入之见，是对尚不可见现象的大胆预期，走在观察事实之前；第二，假说的验证是批判性筛查与排除的过程，探究通过淘汰不成立的猜想而推进；第三，探索性研究形成直觉后须具逻辑即时性，迅速构建明确假说并诉诸实证检验；第四，科学是可解的艺术，科学家须慎重挑选具有明确可操作解法的重要问题。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01\|(Medawar, 1981 via Cohen et al., 2011, Ch. 1, p. 16)]]
+> >
+> > *The [[Hypothesis]]: 1 Hypotheses are imaginative preconceptions... 2 The process by which we arrive at hypotheses is a process of sifting and elimination... 3 Logical immediacy... 4 Science is the art of the soluble...*
+
+> [!person-thesis] 主张二｜流俗的科学方法论误表了科学家的实际探究工作
+> 梅达沃批判将科学活动僵化为固定方法步骤的教科书叙事，指出社会流传的“科学方法论”往往歪曲了科学家在真实探究中的思考与实践方式。这一洞见被[[David Berliner|大卫·伯林纳]]（David C. Berliner）引为反驳教育政策中将单一实验程序等同于“科学”的理论依据。[[Argument_Berliner_2002_ER|(Berliner, 2002, p. 18)]]
+>
+> > [!thesis-quote] 伯林纳转述梅达沃论科学方法论（[[Argument_Berliner_2002_ER|Berliner, 2002]]）
+> > 人们通常视作科学方法论的那套说法，实际上误表了科学家真正从事的工作。[[Argument_Berliner_2002_ER|(Berliner, 2002, p. 18)]]
+> >
+> > *What passes for scientific methodology is a misrepresentation of what scientists actually do.*
 
 ---
 
 > [!influence-path] 影响路径
 > - **[[Scientific Method\|科学方法]]论路径** 与[[Karl Popper\|卡尔·波普尔]]（[[Karl Popper]]）协同重塑了假说演绎法（hypothetico-deductive method）的当代声望，破除了培根以降对“中立无前见观察”的天真迷信。
 > - **教育[[Research Topic\|研究选题]]路径** 其“可解的艺术”准则被广泛引入社会与教育研究方法论，指导研究生与一线研究者在[[Research Proposal\|课题论证]]中精准聚焦可检验的真实问题（[[Problem Finding]]）。
-> - **学术写作与伦理反思** 其名篇《科学论文是一场骗局吗？》（*Is the Scientific Paper a Fraud?* 1963）深刻揭露了传统学术论文按照“观察-归纳-结论”虚构客观性的假象，推动了科学界对研究过程真实直觉与[[Reflexivity\|反思性]]的觉察。
+> - **学术写作与伦理反思** 其名篇《科学报告是一场骗局吗？》（*Is the Scientific Paper a Fraud?* 1963）深刻揭露了传统科学[[Document|文献]]按照“观察-归纳-结论”虚构客观性的假象，推动了科学界对研究过程真实直觉与[[Reflexivity\|反思性]]的觉察。
 
 ---
 

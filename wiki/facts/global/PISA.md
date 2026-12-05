@@ -10,9 +10,9 @@ subtype: program
 region: global
 fact_region: "global"
 fact_kind: "program"
-fact_related_count: 207
-fact_related_level: 20
-fact_related_stars: "💎💎💎💎💎💎⭐⭐"
+fact_related_count: 211
+fact_related_level: 21
+fact_related_stars: "💎💎💎💎💎💎💎"
 fact_related_color: "#fecdd3"
 period: "2000–至今"
 initiator_organization: "[[OECD]]"
@@ -106,24 +106,28 @@ related_concepts:
   - "[[Rote Learning]]"
   - "[[Analytical Stance]]"
   - "[[Institutional Hybridity]]"
+  - "[[21st Century Skills and Competencies Discourse]]"
   - "[[PISA Global Competence]]"
   - "[[PISA Creative Thinking]]"
   - "[[Creativity Assessment]]"
   - "[[PISA Shock]]"
   - "[[PISA Effect]]"
+  - "[[Data Infrastructure]]"
   - "[[PISA Made-up Claim]]"
   - "[[PISA Monolithic View of Education]]"
   - "[[PISA Distorted View of Education]]"
   - "[[PISA Score Negative Correlation]]"
   - "[[PISA Glorifying Authoritarian Education]]"
+  - "[[Global Testing Culture]]"
   - "[[Direct Instruction]]"
   - "[[Hybrid Pedagogy]]"
-  - "[[21st Century Skills and Competencies Discourse]]"
   - "[[European Education Space]]"
   - "[[Learnification]]"
   - "[[Document]]"
   - "[[Tripartite School System]]"
   - "[[Grade Retention]]"
+  - "[[Unit of Analysis]]"
+  - "[[Curriculum Ideologies]]"
 related_methods:
   - "[[Questionnaire]]"
   - "[[Random Sampling]]"
@@ -431,17 +435,17 @@ updated: 2026-12-05
 >
 > | 知识模块 | 条目 | 类型 | 核心关联与分流定位（分流维护指引） |
 > |:---|:---|:---|:---|
-> | **核心素养与创新测评** | [[PISA Reading Literacy]] | 概念 | 阅读素养测评构念、数字多源文本审视与批判性信度验证模型。 |
+> | **[[21st Century Skills and Competencies Discourse\|核心素养]]与创新测评** | [[PISA Reading Literacy]] | 概念 | 阅读素养测评构念、数字多源文本审视与批判性信度验证模型。 |
 > | **核心素养与创新测评** | [[PISA Mathematical Literacy]] | 概念 | 数学素养测评构念、现实生活数学化建模循环与数理推理架构。 |
 > | **核心素养与创新测评** | [[PISA Scientific Literacy]] | 概念 | 科学素养测评构念、三维知识模型、试题样态与教学论争鸣。 |
 > | **核心素养与创新测评** | [[PISA Global Competence]] | 概念 | 全球胜任力测评框架、全球议题审视与跨文化互动素养。 |
 > | **核心素养与创新测评** | [[PISA Creative Thinking]] | 概念 | [[Creativity Assessment\|创造性思维测评]]构念、发散原创构想与日常创造力评估。 |
 > | **核心素养与创新测评** | [[PISA Literacy]] | 概念 | 政策话语维度的“新学力”构念转译与阅读素养国家政策本土化。 |
 > | **政策冲击与治理效应** | [[PISA Shock]] | 概念 | 国别政策冲击二级枢纽；承接急性危机动员机制，下辖全部 10 个国别子条目（[[Finnish PISA Miracle]]、[[PISA Shock in Germany]]、[[PISA Shock in Japan]]、[[PISA Shock in the United States]]、[[PISA Shock in Norway]]、[[PISA Shock in Sweden]]、[[PISA Response in England]]、[[PISA Response in Spain]]、[[PISA Response in France]]、[[PISA Response in Hungary]]）。 |
-> | **政策冲击与治理效应** | [[PISA Effect]] | 概念 | 承接长周期数目化治理常态化、产出导向监测与国家数据基础设施装配效应。 |
+> | **政策冲击与治理效应** | [[PISA Effect]] | 概念 | 承接长周期数目化治理常态化、产出导向监测与国家[[Data Infrastructure\|数据基础设施]]装配效应。 |
 > | **外部学理批判总揽** | [[Critique of PISA]] | 概念 | 学理批判二级枢纽；承接认识论侵蚀、等值空间、数字治理与测量偏差批判，下辖 5 个批判子概念（[[PISA Made-up Claim]]、[[PISA Monolithic View of Education]]、[[PISA Distorted View of Education]]、[[PISA Score Negative Correlation]]、[[PISA Glorifying Authoritarian Education]]）与 [[2014 Open Letter on PISA]]。 |
 > | **政策冲击与治理效应** | [[Three-Level Mechanism Model of PISA's Impact on Education Policy]] | 理论 | 承接 PISA 在超国家、民族国家与国内行动者网络三层交互重构教育政策的机制模型。 |
-> | **政策冲击与治理效应** | [[World Society Theory]] | 理论 | 解释主权国家在理性主义世界文化与全球考试文化扩散下接纳标准测评的宏观理论。 |
+> | **政策冲击与治理效应** | [[World Society Theory]] | 理论 | 解释主权国家在理性主义世界文化与[[Global Testing Culture\|全球考试文化]]扩散下接纳标准测评的宏观理论。 |
 > | **治理中枢与核心人物** | [[OECD]] | 事实 / 机构 | PISA 的发起与常设运营主体，通过跨国评估实施全球教育软治理。 |
 > | **治理中枢与核心人物** | [[PISA Governing Board]] | 事实 / 机构 | 直属经合组织教育委员会的最高政策治理与战略中枢。 |
 > | **衍生测评产品线** | [[Programme for the International Assessment of Adult Competencies]] | 事实 / 项目 | 成人版 PISA（PIAAC）；承接 16–65 岁成年劳动力技能测评与终身学习治理延伸。 |
@@ -480,4 +484,4 @@ updated: 2026-12-05
 > - [[Argument_Koller_2014_WhatWorks|Köller (2014)]] — 援引 PISA 2003 德国[[Grade Retention|留级]]追踪实证（Ehmke et al., 2010），证实同等起点的留级生在后续数理素养发展中显著滞后于正常升学同伴，反思外在淘汰机制（p. 28）。
 > - [[Argument_Rolff_2014_SchoolStructure|Rolff (2014)]] — 结合 PISA 2000 与 PISA 2009 德国数据反驳学制无关论，指出多轨制下社会背景与能力关联度仍居国际高位，且培养轨道可解释 43% 数学方差并造成同质学生间 49 分差距（pp. 70–72）。
 > - [[Argument_Reiss_Bernhard_2014_MathematicsEducation|Reiss and Bernhard (2014)]] — 援引 PISA 2000 数学素养框架及 PISA 2003 一般问题解决与数学潜相关（$r = 0.89$），论证数学问题解决的深层理解门槛（pp. 92, 96）。
-> - [[Argument_Forestier_2017_Compare|Forestier and Adamson (2017)]] — 以课程为分析单位，从课程意识形态、探究工具涵盖范围与质量指标三轴对照 PISA 与 1817 年朱利安计划，揭示 PISA 在抽样、翻译、经济效率窄化与校外情境上的局限（pp. 359–371）。
+> - [[Argument_Forestier_2017_Compare|Forestier and Adamson (2017)]] — 以课程为[[Unit of Analysis|分析单位]]，从[[Curriculum Ideologies|课程意识形态]]、探究工具涵盖范围与质量指标三轴对照 PISA 与 1817 年朱利安计划，揭示 PISA 在抽样、翻译、经济效率窄化与校外情境上的局限（pp. 359–371）。
