@@ -2,7 +2,7 @@
 title: Advance Organizers
 aliases:
   - 先行组织者
-summary: "Visible Learning MetaX 因素先行组织者的条目，归属教学策略 › 学习意图；目前只收录 MetaX 元分析汇总数据，概念界定待补充。"
+summary: "由大卫·奥苏贝尔提出、在新知识讲授前呈现的上位概括性引导材料，旨在激活学习者既有认知结构中的固定点并架设新旧知识衔接桥梁；在《可见的学习》中归属教学策略 › 学习意图（德语版附录 d = 0.41，MetaX 10 项元分析汇总 d = 0.42）。"
 type: concept
 domain: "instruction-pedagogy"
 related_count: 0
@@ -19,10 +19,34 @@ related_persons: []
 related_facts: []
 related_arguments: []
 confidence: medium
-status: draft
+status: active
 created: 2026-10-22
-updated: 2026-10-22
+updated: 2026-12-06
 ---
+
+---
+
+> [!def] Advance Organizers
+> **先行组织者（Advance Organizers）** 由教育心理学家大卫·奥苏贝尔（David Ausubel）基于有意义学习理论提出，指在正式呈现具体新学习材料之前，预先向学习者提供的具有更高抽象性、概括性与包容性的引导性材料（如概念图景、类比框架或上位原理概述），用以激活学生长时记忆中相关的既有概念，为新知识的同化建立认知固定点（anchoring ideas）。在[[John Hattie|约翰·哈蒂]]（John Hattie）《[[Visible Learning|可见的学习]]》体系中，德语版 138 项因素表将其与行为目标合并列于教学领域（$d = 0.41$）；MetaX 数据库归入“教学策略 › 学习意图”类目，汇总 10 项[[Meta-analysis|元分析]]（901 项研究、2,191 个效应量）报告综合效应量 $d = 0.42$（未加权 $d_u = 0.46$）。[[Argument_Zierer_2015_KAS|(Zierer, 2015, p. 36)]]
+
+> [!concept-lens|notitle] 概念透镜
+> - **含义** 在新课展开前通过上位概括框架连接学习者先备经验与待学概念结构的认知桥梁。
+> - **用途** 降低初学者面对陌生复杂学科材料时的理解门槛，帮助教师从课程开端确立清晰的概念组织主线。
+> - **边界** 区别于仅罗列章节要点的内容提要或摘要（Summary）；先行组织者必须处于比后续具体材料更高的抽象包容层级，并与学习者的既有知识形成实质关联。
+
+> [!warning|limits] 适用局限
+> 如下方 MetaX 收录的 10 项早期元分析所示（主要发表于 1978–1992 年间），不同综合间存在明显效应离散：Kozlow & White (1978, $d = 0.89$) 与 Rolhelser-Bennett (1987, $d = 0.80$) 效应较高，而 Luiten et al. (1980, $d = 0.21$) 与纯行为目标（Asencio, 1984, $d = 0.12$）效应较低；当学生自身已具备丰富的领域先备知识时，外部先行组织者的边际增益通常会减弱。
+
+---
+
+> [!entry-map] 条目关联
+>
+> | 条目 | 类型 | 关系 |
+> |:-----|:-----|:-----|
+> | [[Visible Learning]] | 概念 | 将先行组织者归入教学策略 › 学习意图维度开展元分析综合（$d = 0.42$）。 |
+> | [[Teacher Clarity]] | 概念 | 教师在开课阶段通过先行组织者明晰概念结构，提升整体教学清晰度。 |
+> | [[Concept Mapping]] | 概念 | 同源有意义学习理论的可视化空间表征工具，常与先行组织者配合使用。 |
+> | [[Prior Achievement]] | 概念 | 先行组织者能否发挥桥梁作用，取决于其能否准确对接学习者的先备知识基线。 |
 
 > [!metax-divider]
 
@@ -46,3 +70,8 @@ updated: 2026-10-22
 > > | Rolhelser-Bennett (1987) | Advance organizers | 12 | 1,968 | 45 | 0.80 |  |
 > > | Mahar (1992) | Advance organizers | 50 | NA | 50 | 0.44 |  |
 > > | Catts (1992) | Intentional learning | 90 | NA | 1,065 | 0.35 |  |
+
+---
+
+> [!evidence-grid-a|notitle] 相关研究索引
+> - [[Argument_Zierer_2015_KAS|Zierer (2015)]] — 在《可见的学习》138 项因素附录表的教学领域中收录行为目标／先行组织者（$d = 0.41$）（p. 36）。

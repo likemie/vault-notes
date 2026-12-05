@@ -68,7 +68,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-11
-updated: 2026-12-05
+updated: 2026-12-06
 ---
 
 ---
@@ -78,7 +78,7 @@ updated: 2026-12-05
 
 > [!event-context] 事件背景
 > - **时间节点 / 传播阵地** 2014 年 5 月 6 日首发于英国主流严肃大报《卫报》（*The Guardian*），随后迅速被全球数十家主流媒体转载并在国际比较教育学界引发广泛震荡。
-> - **核心当事主体** 发起方为全球知名比较教育学家、教育社会学家与哲学家群体（代表人物包括 [[Stephen Ball]]、[[David Berliner]]、[[Noam Chomsky]]、[[Terry Wrigley]]、[[Paul Morris]]、[[Yong Zhao\|赵勇]]（Yong Zhao）、Svein Sjøberg、Peter Moss、Mathias Urban、Colin Lankshear 等）；直接受质询方为 OECD 教育与技能司总监安德烈亚斯·施莱歇尔（Andreas Schleicher）。
+> - **核心当事主体** 发起方为全球知名比较教育学家、教育社会学家与哲学家群体（代表人物包括 [[Stephen Ball]]、[[David Berliner]]、[[Robin Alexander]]、[[Noam Chomsky]]、戴安·拉维奇（Diane Ravitch）、[[Terry Wrigley]]、[[Paul Morris]]、[[Yong Zhao\|赵勇]]（Yong Zhao）、斯文·舍贝里（Svein Sjøberg）、Peter Moss、Mathias Urban、Colin Lankshear 等）；直接受质询方为 OECD 教育与技能司总监安德烈亚斯·施莱歇尔（Andreas Schleicher）。[[Argument_Sjøberg_2015_EJMSTE|(Sjøberg, 2015)]]
 > - **深层制度与社会背景** 2013 年底 [[PISA]] 2012 评估结果公布后，各国政客与媒体借由[[Media Logic\|媒介逻辑]]大肆渲染“排列表落后危机”，将教育简化为冷酷的[[Human Capital Theory\|人力资本]]军备竞赛；与此同时，OECD 进一步加速测评工具的市场化扩张，与跨国营利性出版巨头（培生集团 Pearson）展开深度技术与商业合作，引发学界对全球公共教育被商业资本与非民选官僚机构俘获的深度恐慌。
 > - **直接导火索 / 触发事件** PISA 2012 结果发布后引发的全球性政策狂热与短期功利主义应试修补，以及 OECD 筹备推行更具侵入性的新衍生产品（如针对幼儿阶段的 [[Baby PISA]] 与校级 PISA）。
 
@@ -172,5 +172,6 @@ updated: 2026-12-05
 ---
 
 > [!evidence-grid-a] 相关研究索引
+> - [[Argument_Sjøberg_2015_EJMSTE|Sjøberg (2015)]] — 记述 2014 年致施莱歇尔公开信获约 40 国逾 2,000 名学者联署，并联系培生合作及 PISA 衍生扩张分析学界抗议动因。
 > - [[Argument_Grey_2018_CE|Grey and Morris (2018)]] — 记录并高度评价 2014 年公开信作为后 PISA 2012 周期唯一实质性反思事件的核心[[Document|文献]]。
 > - [[Argument_Zhao_2020_JEC|Zhao (2020)]] — 援引 2014 年公开信深入论证全球批判 PISA 历史困境与教育学本质的综合文献。

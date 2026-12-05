@@ -1015,7 +1015,7 @@ Total entries: **2268**
 > - [[Alien Intelligence]] — 由 Braun & Meacham (2024) 提出并由 Smith (2026) 引入教育哲学的非拟人化技术本体论概念，指具备强大模式识别与符号输出能力但缺乏人类具身生活经验、情感共鸣与伦理关怀的非人类认知实体；在读写教学中作为打破算法权威、防范成长性认识不正义并引导批判性反思审问的核心教学防御防线。
 > - [[Artificial General Intelligence]] — 指具备在广泛领域内理解、学习并执行人类所能完成的任何智力任务的合成计算智能系统。2023年微软研究团队通过常识物理堆叠与独角兽绘图等实验提出大语言模型已展现出通用人工智能火花，标志着人工智能从专用弱AI向具备跨学科抽象推理与通用表征能力的范式演进，并引发关于机器意识、人机协同与地缘软件战争的深远讨论。
 > - [[Artificial Intelligence in Education]] — Visible Learning MetaX 因素人工智能的条目，归属技术、学校与校外策略 › 虚拟／增强现实；目前只收录 MetaX 元分析汇总数据，概念界定待补充。
-> - [[Audiovisual Instruction]] — Visible Learning MetaX 因素视听教学方法的条目，归属技术、学校与校外策略 › 其他信息技术；目前只收录 MetaX 元分析汇总数据，概念界定待补充。
+> - [[Audiovisual Instruction]] — 视听教学（Audiovisual Instruction）指在课堂教学与学习材料呈现中系统运用音频、图像、影片与多媒体可视化表征支持信息加工的教学方法。Visible Learning MetaX 综合 9 项元分析（487 个效应量）报告其平均效应量为 $d = 0.29$（★★★☆ 加速影响）。
 > - [[Augmented Reality]] — Visible Learning MetaX 因素增强现实的条目，归属技术、学校与校外策略 › 虚拟／增强现实；目前只收录 MetaX 元分析汇总数据，概念界定待补充。
 > - [[Automation Bias]] — 人机交互、认知心理学与人工智能伦理核心构念，指人类操作人员过度依赖自动化或人工智能决策支持系统的提示（或沉默），甚至在面对相左证据时仍放弃自主判断或忽视矛盾线索的系统性决策偏差。
 > - [[Avatar]] — 在数字虚拟世界与交互式学习环境中代表人类用户或人工智能系统的可配置拟人化数字表征；在质性研究中作为投射技术与身份实验媒介，在人机交互与智能探究中作为提供自适应脚手架与即时诊断的拟人教学导师。
@@ -1028,7 +1028,7 @@ Total entries: **2268**
 > - [[Data Behaviorism]] — Rouvroy 提出的概念，指算法系统通过实时运作绕过解释和符号化等意义建构过程，以行为数据关联取代主观理解的知识生产模式。
 > - [[Digital Optimum]] — 算法理性在持续优化评估环境中产生的理想学生参照形象，作为比较标准传递对学生表现的具体期望，并通过与数字自我的差异推动自我优化和算法治理。
 > - [[Digital Self]] — 通过 OSA 和学习分析把学生特征转化为一组可归因于个体的数字指标所建构的统计人造物，常作为算法治理、自我优化和风险预判的对象。
-> - [[Distance Education]] — Visible Learning MetaX 因素远程教育的条目，归属技术、学校与校外策略 › 远程／混合；目前只收录 MetaX 元分析汇总数据，概念界定待补充。
+> - [[Distance Education]] — 远程教育（Distance Education）指教师与学习者在物理空间上分离，依托印刷媒介、广播电视或互联网数字平台开展教学传递、学习交互与学业评价的教育形态。Visible Learning MetaX 综合 20 项元分析（1,178 个效应量）报告其平均效应量为 $d = 0.25$（★★☆☆ 正向影响）。
 > - [[Educational Robotics]] — 具备物理具身或外显虚拟实体的人工智能交互系统，通过语音、表情、手势与多模态感知，在语言伴读、程序演练与跨学科探究中提供示范、协作与情感激励。
 > - [[Educational Technology Across Learner Groups]] — Visible Learning MetaX 因素小组学习技术、大学生技术应用、小学生技术应用、中学生技术应用、特殊学习需要学生技术应用的条目，归属技术、学校与校外策略 › 特殊群体信息技术；目前只收录 MetaX 元分析汇总数据，概念界定待补充。
 > - [[Educational Technology Industry]] — 围绕数字平台、软件服务、数据基础设施和政策叙事形成的 EdTech 产业生态系统，通过利润、平等和专业发展等多重动机推动教育数字化、市场化和商业化。
@@ -1056,7 +1056,7 @@ Total entries: **2268**
 > - [[Online Education]] — Visible Learning MetaX 因素在线教育的条目，归属技术、学校与校外策略 › 远程／混合；目前只收录 MetaX 元分析汇总数据，概念界定待补充。
 > - [[Presence]] — 个体在虚拟环境中感受到身临其境（沉浸感）和与他人共享空间（共在感）的主观体验，是虚拟世界研究中用户参与的重要促进因素
 > - [[Presence of Mobile Phones]] — Visible Learning MetaX 因素手机在场的条目，归属技术、学校与校外策略 › 移动／触屏；目前只收录 MetaX 元分析汇总数据，概念界定待补充。
-> - [[Programmed Instruction]] — Visible Learning MetaX 因素程序教学的条目，归属技术、学校与校外策略 › 其他信息技术；目前只收录 MetaX 元分析汇总数据，概念界定待补充。
+> - [[Programmed Instruction]] — 程序教学（Programmed Instruction）将学习内容切分为按逻辑顺序排列的小步子单元，要求学习者主动反应并即时获得正误反馈，以此逐步塑造目标技能与知识掌握。Visible Learning MetaX 综合 7 项元分析（437 个效应量）报告其平均效应量为 $d = 0.24$（★★☆☆ 正向影响）。
 > - [[Screen Time]] — Visible Learning MetaX 因素屏幕时间的条目，归属技术、学校与校外策略 › 移动／触屏；目前只收录 MetaX 元分析汇总数据，概念界定待补充。
 > - [[Service Learning]] — Visible Learning MetaX 因素服务学习的条目，归属技术、学校与校外策略 › 校外；目前只收录 MetaX 元分析汇总数据，概念界定待补充。
 > - [[Shadow Programs]] — Visible Learning MetaX 因素跟岗体验项目的条目，归属技术、学校与校外策略 › 校外；目前只收录 MetaX 元分析汇总数据，概念界定待补充。
@@ -1209,7 +1209,7 @@ Total entries: **2268**
 > - [[Active Learning]] — 由批判教育学与实用主义提出的三环节课程模型，主张主动学习必须由批判性思维、对话与指向变革不公的实践成长（Praxis）共同构成
 > - [[ADHD Treatment with Drugs]] — Visible Learning MetaX 因素多动症药物治疗的条目，归属课堂 › 课堂管理；目前只收录 MetaX 元分析汇总数据，概念界定待补充。
 > - [[Adjunct Aids]] — Visible Learning MetaX 因素辅助材料的条目，归属教学策略 › 教学方法；目前只收录 MetaX 元分析汇总数据，概念界定待补充。
-> - [[Advance Organizers]] — Visible Learning MetaX 因素先行组织者的条目，归属教学策略 › 学习意图；目前只收录 MetaX 元分析汇总数据，概念界定待补充。
+> - [[Advance Organizers]] — 由大卫·奥苏贝尔提出、在新知识讲授前呈现的上位概括性引导材料，旨在激活学习者既有认知结构中的固定点并架设新旧知识衔接桥梁；在《可见的学习》中归属教学策略 › 学习意图（德语版附录 d = 0.41，MetaX 10 项元分析汇总 d = 0.42）。
 > - [[Alternative Assessment Methods]] — Visible Learning MetaX 因素替代性评价方法的条目，归属教学策略 › 反馈；目前只收录 MetaX 元分析汇总数据，概念界定待补充。
 > - [[Anchored Instruction]] — 由范德堡大学认知与技术小组（CTGV）开创的情境教学范式。通过向学生呈现嵌入真实数据与复杂情节的多媒体宏观情境故事作为认知锚点，引导学生自主发现并界定子问题，经历多步因果推论与建模以克服惰性知识，在真实性探究中培育批判性思维与高阶问题解决能力。
 > - [[Apprenticeship]] — 将技能习得深嵌于工作场所实践操作与长期师徒传承中的制度化技能形成机制。既是19世纪普鲁士工业赶超与芯片法案劳动力附加条件的制度纽带，也是微电子与先进制造中维系洁净室工艺知识、培育全谱系技师的关键支柱。
@@ -1346,7 +1346,7 @@ Total entries: **2268**
 > - [[Teacher Expertise]] — 哈蒂等学者界定的有效教学核心能力构念，通过 16 项典型特征打破教学能力依赖天赋的迷思，确立包括问题解决姿态、多维课堂知觉、形成性反馈与激发自律在内的可习得专业实践素养。
 > - [[Teacher Immediacy]] — 指教师在教学互动中通过眼神接触、微笑、开放姿态、幽默与直呼姓名等言语与非言语行为，缩短师生间物理与心理距离并增进人际亲和感、情感认同与感知学习效果的教学沟通构念
 > - [[Teacher Mindframes]] — 约翰·哈蒂提出并由克劳斯·齐勒在德语区阐发的核心教学构念，指教师关于学习本质、师生关系、挑战设定、反馈评估与自我影响力检验的九项内在态度取向，决定课堂教学策略的实施质量与激活型导演角色的发挥。
-> - [[Teacher Questioning]] — Visible Learning MetaX 因素提问的条目，归属教学策略 › 反馈；目前只收录 MetaX 元分析汇总数据，概念界定待补充。
+> - [[Teacher Questioning]] — 教师在课堂教学中通过口头或书面提问激发学生注意力、检验概念理解、引导高阶推理并获取学情反馈的教学策略；在《可见的学习》中归属教学策略 › 反馈（德语版附录 d = 0.46，MetaX 9 项元分析汇总 d = 0.49），高阶提问与应答卡等形式成效突出。
 > - [[Teacher Support for Students]] — Visible Learning MetaX 因素教师支持的条目，归属课堂 › 课堂氛围；目前只收录 MetaX 元分析汇总数据，概念界定待补充。
 > - [[Teacher-student Dependency]] — Visible Learning MetaX 因素师生依赖的条目，归属课堂 › 课堂氛围；目前只收录 MetaX 元分析汇总数据，概念界定待补充。
 > - [[Teaching and Learning Activities]] — 为促使学生开展目标认知行为而安排的教学与学习活动，可由教师、同伴或学生组织，是连接课程目标与学习结果的实施环节。

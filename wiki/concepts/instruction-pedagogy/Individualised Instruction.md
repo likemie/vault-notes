@@ -104,7 +104,7 @@ related_instruments:
 confidence: high
 status: active
 created: 2026-05-05
-updated: 2026-12-05
+updated: 2026-12-06
 ---
 
 ---
@@ -243,34 +243,6 @@ updated: 2026-12-05
 
 ---
 
-> [!entry-map] 条目关联
->
-> | 条目 | 类型 | 关系 |
-> |:-----|:-----|:-----|
-> | [[Class Size]] | 概念 | 小班额是落地密集、高频个别化指导的物理与组织必要条件。 |
-> | [[Interaction Effect]] | 概念 | 个别化教学与班额、专业发展之间存在强交互效应，否定了单变量孤立排名的有效性。 |
-> | [[Necessary and Sufficient Conditions]] | 概念 | 适切班额虽不单独构成提升学业的充分条件，却是个别化教学取得实效的必要支撑。 |
-> | [[Effective Teaching]] | 概念 | 个别化教学是高品质有效教学中适配学生认知起点的支架维度，需配合显性领导。 |
-> | [[Structured Teaching]] | 概念 | 结构化教学为个别化提供清晰目标框架与流程规范，防止个别化滑向无序放任。 |
-> | [[Direct Instruction]] | 概念 | 直接教学搭建学科基础概念支架，与后续的针对性个别化辅导构成有机链条。 |
-> | [[Feedback]] | 概念 | 形成性反馈是个别化教学的核心引擎，为不同进度的学生指明后续改进方向。 |
-> | [[Three Basic Forms of Instruction]] | 概念 | 个别化教学在三分均等格局中的支柱定位，与直接教学和合作学习形成混交林式协同。 |
-> | [[Picking Up the Pace]] | 事实 | 新西兰奥克兰通过压降班额成功落地微型小组个别化读写干预的标志性实证案例。 |
-> | [[Ewald Terhart]] | 人物 | 梳理个别化教学在促进者角色中低效应量（$d = 0.20$）及其教学论局限的德国学者。 |
-> | [[Hilbert Meyer]] | 人物 | 论证个别化教学的教育学合理性、三分均等可行性并提出学习地图等六项脚手架（[[Argument_Meyer_2014_InterpretingData\|Meyer, 2014]]）。 |
-
----
-
-> [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Snook_2009_NZJES|Snook et al. (2009)]] — 批判性政策审议与案例解构，证明小班额（15人）是个别化微型小组指导的必要条件，抨击单变量元分析割裂交互效应。
-> - [[Argument_Laursen_2015_Paideia|Laursen (2015)]] — 跨文化教学实证综合，指出个别化教学不等于教师甩包袱；弱势背景学生对显性结构高度依赖，过度开放的个别化反会拉大差距。
-> - [[Argument_Higgins_2016_ROE|Higgins (2016)]] — 循证干预[[Meta-meta-analysis|元综合]]评价，归纳个别化教学在纯统计排名中的低效应量（$d = 0.14$），反思自定步调独立学习的局限。
-> - [[Argument_Grek_2009_JEdPolicy|Grek (2009)]] — 政策社会学与跨国治理分析，剖析欧盟同伴学习活动如何将芬兰面向落后学生的早期个别化教学经验构造成兼顾卓越与公平的跨国通用政策处方。
-> - [[Argument_Terhart_2014_HolyGrail|Terhart (2014)]] — 评析可见学习德译本中个别化教学（$d = 0.20$）归入协助者角色的低效成因，论证缺乏教师积极认知介入的个别化难以自发促进深层概念理解。
-> - [[Argument_Brugelmann_2014_LocalPractice|Brügelmann (2014, pp. 38–41)]] — 结合案例剖析大样本元分析效应量的平均数陷阱，论证宏观统计证据无法否定微观异质课堂实施个别化教学的实践必要性，确立教师专业判断对个别化方案的裁量权。
-> - [[Argument_Meyer_2014_InterpretingData|Meyer (2014, pp. 125–127)]] — 指出哈蒂中个别化教学（$d = 0.22$）与德语界定差异及操作高难度，援引德国改革示范校评估论证其与直接、合作教学三分均等的可行性并拟定六项专属脚手架。
-> - [[Argument_Beywl_Zierer_2014_TranslationAndRevision|Beywl and Zierer (2014)]] — 以个性化教学为例对比哈蒂狭义界定与 Bohl (2012)、Brüning and Saum (2010) 德语用法，揭示术语史错位引发的过度外推风险（pp. 160–161）。
-
 > [!metax-divider]
 
 > [!metax] [个别化教学 · Individual instruction](https://www.visiblelearningmetax.com/influences/view/individual_instruction)
@@ -396,3 +368,33 @@ updated: 2026-12-05
 >
 > > [!eef-errata] 1 条
 > > - ∑ **自动核算 · 研究数不一致** 页面“How secure is the evidence?”一节称纳入 198 项研究；参考文献列表为 85 条效应量，来自 84 项研究，合并效应量据后者计算。
+
+---
+
+> [!entry-map] 条目关联
+>
+> | 条目 | 类型 | 关系 |
+> |:-----|:-----|:-----|
+> | [[Class Size]] | 概念 | 小班额是落地密集、高频个别化指导的物理与组织必要条件。 |
+> | [[Interaction Effect]] | 概念 | 个别化教学与班额、专业发展之间存在强交互效应，否定了单变量孤立排名的有效性。 |
+> | [[Necessary and Sufficient Conditions]] | 概念 | 适切班额虽不单独构成提升学业的充分条件，却是个别化教学取得实效的必要支撑。 |
+> | [[Effective Teaching]] | 概念 | 个别化教学是高品质有效教学中适配学生认知起点的支架维度，需配合显性领导。 |
+> | [[Structured Teaching]] | 概念 | 结构化教学为个别化提供清晰目标框架与流程规范，防止个别化滑向无序放任。 |
+> | [[Direct Instruction]] | 概念 | 直接教学搭建学科基础概念支架，与后续的针对性个别化辅导构成有机链条。 |
+> | [[Feedback]] | 概念 | 形成性反馈是个别化教学的核心引擎，为不同进度的学生指明后续改进方向。 |
+> | [[Three Basic Forms of Instruction]] | 概念 | 个别化教学在三分均等格局中的支柱定位，与直接教学和合作学习形成混交林式协同。 |
+> | [[Picking Up the Pace]] | 事实 | 新西兰奥克兰通过压降班额成功落地微型小组个别化读写干预的标志性实证案例。 |
+> | [[Ewald Terhart]] | 人物 | 梳理个别化教学在促进者角色中低效应量（$d = 0.20$）及其教学论局限的德国学者。 |
+> | [[Hilbert Meyer]] | 人物 | 论证个别化教学的教育学合理性、三分均等可行性并提出学习地图等六项脚手架（[[Argument_Meyer_2014_InterpretingData\|Meyer, 2014]]）。 |
+
+---
+
+> [!evidence-grid-a|notitle] 相关研究索引
+> - [[Argument_Snook_2009_NZJES|Snook et al. (2009)]] — 批判性政策审议与案例解构，证明小班额（15人）是个别化微型小组指导的必要条件，抨击单变量元分析割裂交互效应。
+> - [[Argument_Laursen_2015_Paideia|Laursen (2015)]] — 跨文化教学实证综合，指出个别化教学不等于教师甩包袱；弱势背景学生对显性结构高度依赖，过度开放的个别化反会拉大差距。
+> - [[Argument_Higgins_2016_ROE|Higgins (2016)]] — 循证干预[[Meta-meta-analysis|元综合]]评价，归纳个别化教学在纯统计排名中的低效应量（$d = 0.14$），反思自定步调独立学习的局限。
+> - [[Argument_Grek_2009_JEdPolicy|Grek (2009)]] — 政策社会学与跨国治理分析，剖析欧盟同伴学习活动如何将芬兰面向落后学生的早期个别化教学经验构造成兼顾卓越与公平的跨国通用政策处方。
+> - [[Argument_Terhart_2014_HolyGrail|Terhart (2014)]] — 评析可见学习德译本中个别化教学（$d = 0.20$）归入协助者角色的低效成因，论证缺乏教师积极认知介入的个别化难以自发促进深层概念理解。
+> - [[Argument_Brugelmann_2014_LocalPractice|Brügelmann (2014, pp. 38–41)]] — 结合案例剖析大样本元分析效应量的平均数陷阱，论证宏观统计证据无法否定微观异质课堂实施个别化教学的实践必要性，确立教师专业判断对个别化方案的裁量权。
+> - [[Argument_Meyer_2014_InterpretingData|Meyer (2014, pp. 125–127)]] — 指出哈蒂中个别化教学（$d = 0.22$）与德语界定差异及操作高难度，援引德国改革示范校评估论证其与直接、合作教学三分均等的可行性并拟定六项专属脚手架。
+> - [[Argument_Beywl_Zierer_2014_TranslationAndRevision|Beywl and Zierer (2014)]] — 以个性化教学为例对比哈蒂狭义界定与 Bohl (2012)、Brüning and Saum (2010) 德语用法，揭示术语史错位引发的过度外推风险（pp. 160–161）。

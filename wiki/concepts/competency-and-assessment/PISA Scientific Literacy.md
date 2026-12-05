@@ -136,16 +136,16 @@ updated: 2026-12-06
 > [!concept-proposition] 命题三｜高表现体系往往陷入高分低趣与职业抱负脱节的实证悖论
 > **认知成就与情感抱负的结构性张力** PISA 科学素养测量不仅关涉认知测试分数，其背景[[Questionnaire|问卷]]揭示出学业成就与学生科学兴趣之间的深刻矛盾。
 
-> [!claim] Kjærnsli & Lie (2011); [[Argument_RoyalSociety_2026_ScienceForSociety_Ch01|The Royal Society (2026)]]
-> **科学成就与内在动机的负相关悖论** 跨国评估数据一再暴露出令人担忧的情感悖论：部分在科学素养测试中位列全球榜首的高分国家和地区，其学生在学科内在兴趣、未来从事科学职业的抱负以及科学学习幸福感指标上，反而处于国际均线以下的低谷区间。这种反差表明，依赖高密度刷题与应试高压推高的纸笔分数，可能在微观课堂中侵蚀了学生对科学探索的原初好奇心，使得表面优异的测评排位难以有效转化为国家长远科技创新所需的人才蓄水池（[[Argument_RoyalSociety_2026_ScienceForSociety_Ch01|The Royal Society, 2026, p. 32]]）。
+> [!claim] Kjærnsli & Lie (2011); [[Argument_Sjøberg_2015_EJMSTE|Sjøberg (2015)]]; [[Argument_RoyalSociety_2026_ScienceForSociety_Ch01|The Royal Society (2026)]]
+> **科学成就与内在动机的负相关悖论** 跨国评估数据一再暴露出令人担忧的情感悖论：尽管 PISA 2006 对科学素养的官方定义纳入了“作为反思性公民参与科学议题的意愿”，但这一态度维度并未计入用于排名的 PISA 分数；在国家层面上，芬兰、日本等科学测试高居榜首的国家，其学生在科学兴趣、未来科学学习动机与未来从事科学职业倾向等维度上反而位列末尾（Bybee & McCrae, 2011; Kjærnsli & Lie, 2011）。斯文·舍贝里（Svein Sjøberg）同时提醒，此类负相关出现在国家层面分析中，而在各国内部个体学生层面上部分关系呈正相关，直接从群体差异推论个体关系构成[[Ecological Fallacy|生态谬误]]（[[Argument_Sjøberg_2015_EJMSTE|Sjøberg, 2015]]；[[Argument_RoyalSociety_2026_ScienceForSociety_Ch01|The Royal Society, 2026, p. 32]]）。
 
 ---
 
 > [!critique-method] 真实探究与纸笔/机考情境拟合的方法论差距
-> 科学教育学者批评指出，[[PISA]] 所谓的探究胜任力在很大程度上被还原为封闭式[[Multiple-Choice Questions|选择题]]与标准化的计算机虚拟控制[[Variable|变量]]操作。这种测评形式更考验学生的文本阅读能力与屏幕交互熟练度，无法完整测量[[Authentic Science Practices|真实科学实践]]中涉及的动手实验直觉、意外误差应对与长周期团队合作（Royal Society, 2026a）。
+> 科学教育学者批评指出，[[PISA]] 所谓的探究胜任力在很大程度上被还原为封闭式[[Multiple-Choice Questions|选择题]]与标准化的计算机虚拟控制[[Variable|变量]]操作。纸笔测评不仅难以评估学生在实验室、野外考察或自主提出问题与社会性科学议题讨论中获得的能力与热情，还带有沉重的长文本阅读负荷，导致其在科学与数学上的性别表现模式明显偏向女生；而在计算机科学评估（Computer-Based Assessment in Science, CBAS）版本中，男生反而在科学测试上超过女生，表明测评载体与情境深刻左右了最终结果（OECD, 2010b; [[Argument_Sjøberg_2015_EJMSTE|Sjøberg, 2015]]；Royal Society, 2026a）。
 
-> [!critique-logic] 文化背景对情境化试题的隐性干扰
-> 情境化试题极度依赖复杂的背景叙事（如特定地理环境、先进科技设备、西方生活方式），容易对非西方国家或[[Socioeconomic Status|社会经济地位]]偏弱的学生构成隐性文化壁垒，产生测量功能差异（[[Differential Item Functioning|DIF]]），从而削弱了跨国[[Scientific Literacy|科学素养]]排位的纯粹可比性。
+> [!critique-logic] 文化背景剔除导致的去情境化与课程背离
+> 为确保跨国心理测量公平性，PISA 在试题筛选中明确剔除具有文化偏倚、地方争议性、依赖本国课程或属于“学校科学”的题目（OECD, 2009）。这一统计筛选机制导致最终试卷与各国本土自然条件、产业现实及当前公共议题脱节，最终呈现的题目去情境化或情境人为虚构，与科学教育界及各国课程大力倡导的情境化科学、探究式科学教育（Inquiry-Based Science Education, IBSE）和本土化课程理念背道而驰（[[Argument_Sjøberg_2015_EJMSTE|Sjøberg, 2015]]）。此外，跨语言翻译中的语义失真与非西方社会背景差异亦容易引发测量功能差异（[[Differential Item Functioning|DIF]]），削弱了跨国[[Scientific Literacy|科学素养]]排位的纯粹可比性。
 
 ---
 
@@ -168,3 +168,10 @@ updated: 2026-12-06
 > | [[PISA]] | Fact | 宏观发起与常设运营主体；PISA [[Scientific Literacy\|科学素养]]为该评估三大核心轮换主测领域之一。 |
 > | [[Beyond 2000 Report]] | Fact | 1998 年科学教育里程碑文献，直接为 PISA 科学素养测评[[Construct\|构念]]提供了普惠公民导向的理论基石。 |
 > | [[Estonian STEM Education Model]] | Fact | 在 PISA 科学素养测评中展现极高成效与公平性的国家实践样本。 |
+
+---
+
+> [!evidence-grid-a] 相关研究索引
+> - [[Argument_Sjøberg_2015_EJMSTE|Sjøberg (2015)]] — 批判 PISA 科学素养测评因跨国公平筛选而去情境化，并剖析高分与科学兴趣、探究教学及信息技术使用负相关的深层矛盾。
+> - [[Argument_DeJong_2023_ERR|De Jong et al. (2023)]] — 通过多层非线性建模解构 PISA 科学素养与探究频次负相关的表象，证实教师指导式探究的正向效应。
+> - [[Argument_RoyalSociety_2026_ScienceForSociety_Ch01|The Royal Society (2026)]] — 梳理 PISA 科学素养框架从 2006 至 2025 年的演进及其确立普惠公民科学教育范式的政策影响。

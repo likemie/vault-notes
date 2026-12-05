@@ -57,7 +57,7 @@ related_facts:
 confidence: high
 status: active
 created: 2026-05-04
-updated: 2026-11-11
+updated: 2026-12-06
 ---
 
 （[[Niklas Luhmann|卢曼]]系统理论）
@@ -150,7 +150,7 @@ updated: 2026-11-11
 > 现代社会的高度功能分化确立了子系统之间的平行关系：科学系统依据“真/假”代码运转，政治系统依据“权力/合法性”代码运转，教育系统依据“可教/不可教”代码运转，没有任何单个子系统能够单向度指挥其他子系统。整体教育生态的行为源于各行动者在多层级反馈回路中的自发[[Emergence|涌现]]，超越了机械的自上而下工程操纵。[[Argument_Torres_2022_KMModels|(Torres, 2022b, pp. 35–37)]]
 
 > [!example|notitle]
-> 教育管理部门直接下达的“证据采纳”行政指令往往在基层学校遭遇形式主义应付；唯有当政策倡议被转译为符合学校教育系统自身改进逻辑与专业[[Discourse|话语]]时，自适应变革才能在生态网络中自发涌现。
+> 教育管理部门直接下达的“证据采纳”行政指令往往在基层学校遭遇形式主义应付；唯有当政策倡议被转译为符合学校教育系统自身改进逻辑与专业[[Discourse|话语]]时，自适应变革才能在生态网络中自发涌现。在跨系统接口层面，[[Argument_Zierer_2015_KAS|Zierer (2015, pp. 29–30)]] 援引卢曼子系统二元代码张力（政治追求权力、经济追求利润、宗教追求信仰、学校追求教化）解释教育系统的“功能适配”困境，指出德国主要中学虽在教学质量与校园氛围上表现良好，却因经济系统的雇主招聘偏好而失去向劳动力市场输送毕业生的接口基础。
 
 ---
 
@@ -205,3 +205,4 @@ updated: 2026-11-11
 > - [[Argument_Larsen_2019_EducSci|Larsen (2019)]] — 运用盲点（[[Blind Spot in Observation|Blinder Fleck]]）与社会-心理系统[[Incommensurability|不可通约性]]，对可见学习[[Paradigm|范式]]进行深刻的[[Epistemology|认识论]]哲学批判。
 > - [[Argument_Qvortrup_2019_NordSTEP|Qvortrup (2019)]] — 运用[[Structural Coupling|结构耦合]]与解释社群概念为[[Evidence-Based Education|循证教育]]辩护，论证外部实证数据如何通过教师[[Professional Judgment|专业判断]]转化为实践扰动。
 > - [[Argument_Torres_2022_KMModels|Torres (2022b)]] — 将系统论与复杂自适应系统并置，作为第三代自组织[[Evidence Ecosystem|证据生态系统]]的元理论分析支柱。
+> - [[Argument_Zierer_2015_KAS|Zierer (2015)]] — 借助卢曼子系统二元代码张力解释“功能适配”，说明德国主要中学因劳动力市场接口失配而丧失存续根基（pp. 29–30）。

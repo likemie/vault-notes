@@ -46926,6 +46926,17 @@
     "subtype": "organization"
   },
   {
+    "title": "Pearson Inc",
+    "type": "fact",
+    "path": "wiki/facts/global/Pearson Inc.md",
+    "aliases": [
+      "培生集团",
+      "培生教育",
+      "Pearson Inc."
+    ],
+    "subtype": "organization"
+  },
+  {
     "title": "PISA Governing Board",
     "type": "fact",
     "path": "wiki/facts/global/PISA Governing Board.md",
@@ -58103,6 +58114,11 @@
     "title": "Argument_Naeem_2026_Episteme",
     "type": "argument",
     "path": "wiki/arguments/journal-articles/Episteme/Argument_Naeem_2026_Episteme.md"
+  },
+  {
+    "title": "Argument_Sjøberg_2015_EJMSTE",
+    "type": "argument",
+    "path": "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
   },
   {
     "title": "Argument_Silova_2009_EE",

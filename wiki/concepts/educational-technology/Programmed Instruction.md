@@ -2,7 +2,7 @@
 title: Programmed Instruction
 aliases:
   - 程序教学
-summary: "Visible Learning MetaX 因素程序教学的条目，归属技术、学校与校外策略 › 其他信息技术；目前只收录 MetaX 元分析汇总数据，概念界定待补充。"
+summary: "程序教学（Programmed Instruction）将学习内容切分为按逻辑顺序排列的小步子单元，要求学习者主动反应并即时获得正误反馈，以此逐步塑造目标技能与知识掌握。Visible Learning MetaX 综合 7 项元分析（437 个效应量）报告其平均效应量为 $d = 0.24$（★★☆☆ 正向影响）。"
 type: concept
 domain: "educational-technology"
 related_count: 0
@@ -19,10 +19,38 @@ related_persons: []
 related_facts: []
 related_arguments: []
 confidence: medium
-status: draft
+status: active
 created: 2026-10-22
-updated: 2026-10-22
+updated: 2026-12-06
 ---
+
+> [!def] Programmed Instruction
+> **程序教学（Programmed Instruction）** 是以[[Behaviorism|行为主义]]操作性条件作用原理为基础的结构化教学设计取向，由[[B. F. Skinner|伯尔赫斯·弗雷德里克·斯金纳（B. F. Skinner）]]于 20 世纪 50 年代依托教学机器系统化推广。该模式将复杂学习材料切分为按由浅入深逻辑顺序排列的小步子呈现单元（frames），要求学习者在每个单元后主动做出外显作答反应，并即时核对标准答案以获得强化[[Feedback|反馈]]，待当前步骤掌握后再进入下一单元。依据学习路径控制方式，程序教学通常包含线性程序与分支程序两类基本形态。在教育实证综合体系中，[[Argument_Zierer_2015_KAS|Zierer (2015)]] 在其收录的 138 项影响学业成就的因素清单中将程序教学归入教学与媒体方法维度，报告其二阶综合效应量为 $d = 0.24$；Visible Learning MetaX 综合 7 项元分析（437 个效应量，335 项原始研究）亦报告其平均效应量为 $d = 0.24$（稳健性评级 ●●●○○，★★☆☆ 正向影响）。
+
+> [!concept-lens|notitle]
+> | 维度 | 核心特征 |
+> | :--- | :--- |
+> | **理论渊源** | [[Behaviorism|行为主义]]操作性条件作用、小步子强化与即时反馈原则 |
+> | **核心机制** | 内容切分（小步子）、外显主动反应、即时核对反馈、自定学习步调 |
+> | **主要分支** | 固定序列的线性程序（Linear Programming）与依据作答跳转的分支程序（Branching Programming） |
+> | **学业效应定位** | MetaX 综合 7 项元分析平均效应量 $d = 0.24$，属于较弱的正向教学效应 |
+
+> [!warning|limits] 概念边界与实证局限
+> - **效应量均值偏低且学段与学科分化明显** MetaX 收录的 7 项元分析显示，程序教学在高中数学或常规高中课堂中的早期综合效应量较低（如 Kulik et al., 1982a 报告 $d = 0.08$；Hartley, 1977 报告数学领域 $d = 0.11$），而在特定情境或后期研究中效应量可达 $0.40 \sim 0.43$（Boden et al., 2000; Schwalb et al., 1986）。
+> - **适用目标受限** 程序教学擅长训练规则明确、可分解的陈述性知识与基础程序技能，在培养开放性问题解决、高阶推理及社会性协作能力方面存在明显结构局限。
+> - **与现代自适应系统的承继差异** 传统纸质或早期教学机形态的程序教学预设静态路径；当代基于数字技术的自适应学习系统继承了其“小步子诊断 + 即时反馈”的骨架，同时引入了动态认知诊断模型。
+
+---
+
+> [!entry-map] 条目关联
+>
+> | 条目 | 类型 | 关系 |
+> | :--- | :--- | :--- |
+> | [[Behaviorism]] | 理论 | 理论根基：程序教学直接源于行为主义操作性条件作用与强化理论。 |
+> | [[B. F. Skinner]] | 人物 | 代表学者：提出线性程序教学原则与教学机器，推动结构化自定步调学习。 |
+> | [[Feedback]] | 概念 | 核心机制：每一步作答后的即时正误反馈构成程序教学维持学习动机的关键环节。 |
+> | [[Mastery Learning]] | 概念 | 邻近模式：同样强调单元分解与达标过关，但掌握学习侧重班级群体达标与补救教学循环。 |
+> | [[Direct Instruction]] | 概念 | 教学对照：两者均强调高度结构化的内容序列与高频练习反馈，直接教学由教师实时主导节奏。 |
 
 > [!metax-divider]
 
@@ -43,3 +71,8 @@ updated: 2026-10-22
 > > | Schwalb et al. (1986) | PI in Japan | 104 | NA | 39 | 0.43 |  |
 > > | Mitchell (1987a) | PI in mathematics | 29 | NA | 29 | 0.15 |  |
 > > | Boden et al. (2000) | PI in high schools | 30 | NA | 30 | 0.40 |  |
+
+---
+
+> [!evidence-grid-a|notitle] 相关研究索引
+> - [[Argument_Zierer_2015_KAS|Zierer (2015)]] — 在德语区《可见的学习》百余项影响学业成就的因素总表中收录程序教学，报告其二阶综合效应量为 $d = 0.24$。

@@ -2520,7 +2520,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
+        "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md",
+        "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
       ],
       "title": "Moral Panic, Miracle Cures and Educational Policy: What Can We Really Learn from International Comparison?"
     },
@@ -5251,6 +5252,22 @@
       ],
       "title": ""
     },
+    "Arffman, 2007": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
+      ],
+      "title": ""
+    },
+    "Arffman, 2010": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
+      ],
+      "title": ""
+    },
     "Argyris & Schon, 1978": {
       "doi": "",
       "isbn": "",
@@ -5823,7 +5840,9 @@
       ],
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/concepts/instruction-pedagogy/Advance Organizers.md"
+      ],
       "title": "Effects of Behavioral Objectives on Student Achievement: A Meta-Analysis of Findings"
     },
     "Ashby, 1956": {
@@ -7956,6 +7975,7 @@
       "isbn": "978-0-415-56740-4",
       "seen_in": [
         "wiki/arguments/books/Parreira do Amaral(Ed.)_2022_Springer/Argument_Rizvi_2022_Springer.md",
+        "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md",
         "wiki/arguments/journal-articles/Global Education Outlook/Argument_Xie_Li_Huang_2021_GEO.md",
         "wiki/arguments/journal-articles/Peking University Education Review/Argument_Xie_2017_PKUER.md",
         "wiki/arguments/reports-policy-documents/Argument_ONeill_2016_Report.md",
@@ -11374,6 +11394,15 @@
       "seen_in": [],
       "title": "Exploring the Impact of Social Class on Adjustment to College: Anna's Story"
     },
+    "Bergesen, 2006": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md",
+        "wiki/facts/norway/PISA Shock in Norway.md"
+      ],
+      "title": ""
+    },
     "Bergman, 2018": {
       "doi": "",
       "isbn": "",
@@ -11413,7 +11442,9 @@
       ],
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/concepts/instruction-pedagogy/Teacher Questioning.md"
+      ],
       "title": "Reading comprehension instruction for students with learning disabilities, 1995–2006: A meta-analysis"
     },
     "Berkeley, 2011": {
@@ -13547,7 +13578,9 @@
       ],
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/concepts/educational-technology/Programmed Instruction.md"
+      ],
       "title": "Programmed Instruction in Secondary Education: A meta-Analysis of the Impact of Class Sizes on its Effectiveness"
     },
     "Boden, 1998": {
@@ -18244,6 +18277,15 @@
       ],
       "title": ""
     },
+    "Bybee & McCrae, 2011": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md",
+        "wiki/concepts/competency-and-assessment/PISA Scientific Literacy.md"
+      ],
+      "title": ""
+    },
     "Byerly, 1994": {
       "datasets": [
         "eef:arts-participation"
@@ -19468,6 +19510,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md",
         "wiki/concepts/comparative-education/Critique of PISA.md"
       ],
       "title": ""
@@ -33499,6 +33542,14 @@
       ],
       "title": ""
     },
+    "EU, 2007": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
+      ],
+      "title": ""
+    },
     "EUA Trends, 2018": {
       "doi": "",
       "isbn": "",
@@ -47016,6 +47067,14 @@
       ],
       "title": ""
     },
+    "Grisay et al., 2007": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
+      ],
+      "title": ""
+    },
     "Grissmer, 1999": {
       "doi": "",
       "isbn": "",
@@ -49146,7 +49205,9 @@
       ],
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/concepts/instruction-pedagogy/Teacher Questioning.md"
+      ],
       "title": "The Effects of Adjunct Questions on Prose Learning"
     },
     "Hambleton, 1993": {
@@ -54561,6 +54622,14 @@
       ],
       "title": "A Teacher’s Guide to Classroom Research"
     },
+    "Hopmann et al., 2007": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
+      ],
+      "title": ""
+    },
     "Hopmann, 2008": {
       "doi": "10.1080/00220270801989818",
       "isbn": "",
@@ -58342,7 +58411,9 @@
       ],
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
+      ],
       "title": "The effects of using mental imagery as a comprehension strategy for middle school students reading Science expository texts"
     },
     "Jenkins, 2014": {
@@ -64526,8 +64597,17 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md",
         "wiki/concepts/comparative-education/Critique of PISA.md",
         "wiki/concepts/competency-and-assessment/PISA Scientific Literacy.md"
+      ],
+      "title": ""
+    },
+    "Kjærnsli et al., 2007": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
       ],
       "title": ""
     },
@@ -66366,6 +66446,15 @@
       "seen_in": [
         "wiki/arguments/journal-articles/New Zealand Journal of Educational Studies/Argument_ONeill_2012_NZJES.md",
         "wiki/concepts/educational-philosophy/Material Fallacies.md"
+      ],
+      "title": ""
+    },
+    "Kreiner & Christensen, 2013": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md",
+        "wiki/concepts/comparative-education/Critique of PISA.md"
       ],
       "title": ""
     },
@@ -69280,6 +69369,14 @@
       "seen_in": [
         "wiki/concepts/educational-policy-reform/Performativity of Measurement.md",
         "wiki/theories/research-methodology/Sociology of Measurement.md"
+      ],
+      "title": ""
+    },
+    "Lawn & Grek, 2012": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
       ],
       "title": ""
     },
@@ -73774,6 +73871,14 @@
       "seen_in": [],
       "title": "Meta-Analysis of Experimental Research Based on the Dunn and Dunn Model"
     },
+    "Loveless, 2009": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
+      ],
+      "title": ""
+    },
     "Loveless, 2012": {
       "doi": "",
       "isbn": "",
@@ -74333,6 +74438,14 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Intersect/Argument_Chan_2015_Intersect.md"
+      ],
+      "title": ""
+    },
+    "Lundgren, 2011": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
       ],
       "title": ""
     },
@@ -76940,7 +77053,9 @@
       ],
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/concepts/instruction-pedagogy/Teacher Questioning.md"
+      ],
       "title": "Updated Meta-Analysis of the Research on Response Cards."
     },
     "Marsh, 1992": {
@@ -80619,6 +80734,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md",
+        "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md",
         "wiki/arguments/journal-articles/Global Social Policy/Argument_Niemann_Martens_2018_GSP.md"
       ],
       "title": "PISA and the Globalization of Education Governance: Some Puzzles and Problems"
@@ -80745,6 +80861,14 @@
         "wiki/theories/comparative-education/Dialectic of the Global and the Local.md",
         "wiki/theories/comparative-education/Globalization from Below.md",
         "wiki/theories/sociology-of-education/Cultural Models.md"
+      ],
+      "title": ""
+    },
+    "Meyer et al., 2014": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
       ],
       "title": ""
     },
@@ -84598,6 +84722,14 @@
       ],
       "title": ""
     },
+    "Møller & Skedsmo, 2013": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
+      ],
+      "title": ""
+    },
     "Møller, 2007": {
       "doi": "",
       "isbn": "",
@@ -88199,6 +88331,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cowen(Ed.)_2009_Springer/Argument_Rizvi_Lingard_2009_OECDEducationPolicy.md",
+        "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md",
         "wiki/concepts/educational-philosophy/Disciplina and Doctrina.md",
         "wiki/concepts/educational-policy-reform/Performance Indicators.md",
         "wiki/concepts/political-economy-geopolitics/Governing by Numbers.md"
@@ -88218,6 +88351,7 @@
       "doi": "10.1787/9789264195905-en",
       "isbn": "9789264195905",
       "seen_in": [
+        "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md",
         "wiki/arguments/journal-articles/European Educational Research Journal/Argument_Hopmann_2007_EERJ.md",
         "wiki/arguments/journal-articles/Journal of Education Policy/Argument_Grek_2009_JEdPolicy.md"
       ],
@@ -88260,6 +88394,22 @@
       ],
       "title": ""
     },
+    "OECD, 2006a": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
+      ],
+      "title": ""
+    },
+    "OECD, 2006b": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
+      ],
+      "title": ""
+    },
     "OECD, 2007": {
       "doi": "10.1787/9789264040014-en",
       "isbn": "",
@@ -88274,11 +88424,28 @@
       ],
       "title": "PISA Results 2006: Science Competencies for Tomorrow's World"
     },
+    "OECD, 2007a": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
+      ],
+      "title": ""
+    },
+    "OECD, 2007b": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
+      ],
+      "title": ""
+    },
     "OECD, 2008": {
       "doi": "",
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Global Social Policy/Argument_Niemann_Martens_2018_GSP.md",
+        "wiki/facts/norway/PISA Shock in Norway.md",
         "wiki/persons/sweden/Jarl Bengtsson.md"
       ],
       "title": ""
@@ -88288,6 +88455,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Revai(Ed.)_2022_OECD/Argument_Burns_Schuller_2022_BrokerageAgencies.md",
+        "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md",
+        "wiki/concepts/competency-and-assessment/PISA Scientific Literacy.md",
         "wiki/concepts/educational-policy-reform/Educational Evidence Clearinghouses.md"
       ],
       "title": ""
@@ -88300,6 +88469,23 @@
         "wiki/arguments/journal-articles/Humanities and Social Sciences Communications/Argument_Li_2025_HSSC.md"
       ],
       "title": "PISA 2009 Results: Learning Trends: Changes to Student Performance since 2000"
+    },
+    "OECD, 2010a": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
+      ],
+      "title": ""
+    },
+    "OECD, 2010b": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md",
+        "wiki/concepts/competency-and-assessment/PISA Scientific Literacy.md"
+      ],
+      "title": ""
     },
     "OECD, 2011": {
       "doi": "",
@@ -88340,11 +88526,28 @@
       ],
       "title": "Regions and Innovation: Collaborating across Borders"
     },
+    "OECD, 2013a": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
+      ],
+      "title": ""
+    },
     "OECD, 2013b": {
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md",
         "wiki/concepts/sociology-of-education/Tracking.md"
+      ],
+      "title": ""
+    },
+    "OECD, 2013c": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
       ],
       "title": ""
     },
@@ -89555,6 +89758,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "Effect of Tutoring on Reading Achievement for Students with Cognitive Disabilities, Specific Learning Disabilities, and Students Receiving Title I Services"
+    },
+    "Osborne & Dillon, 2008": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
+      ],
+      "title": ""
     },
     "Osborne & Pimentel, 2023": {
       "doi": "",
@@ -92302,6 +92513,14 @@
       "seen_in": [],
       "title": "The relationship of trait emotional intelligence with academic performance: A meta-analytic review"
     },
+    "Pereyra et al., 2011": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
+      ],
+      "title": ""
+    },
     "Perez et al., 2013": {
       "datasets": [
         "metax:S2097"
@@ -94506,6 +94725,14 @@
       "isbn": "",
       "seen_in": [
         "wiki/theories/sociology-of-education/Lefebvre's Spatial Triad.md"
+      ],
+      "title": ""
+    },
+    "Popkewitz, 2011": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
       ],
       "title": ""
     },
@@ -97129,6 +97356,14 @@
       ],
       "title": ""
     },
+    "Ravitch, 2011": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
+      ],
+      "title": ""
+    },
     "Ravitch, 2013": {
       "doi": "",
       "isbn": "",
@@ -98787,6 +99022,14 @@
       "isbn": "",
       "seen_in": [
         "wiki/instruments/rubrics/Model-Evidence-Link Matrix.md"
+      ],
+      "title": ""
+    },
+    "Rinne, 2008": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
       ],
       "title": ""
     },
@@ -104942,6 +105185,14 @@
       ],
       "title": ""
     },
+    "Schleicher, 2013": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
+      ],
+      "title": ""
+    },
     "Schleicher, 2017": {
       "doi": "",
       "isbn": "",
@@ -105904,7 +106155,9 @@
       ],
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/concepts/educational-technology/Programmed Instruction.md"
+      ],
       "title": "Educational Technology in the Japanese Schools: A Meta-Analysis of Findings"
     },
     "Schwandt, 2014": {
@@ -109501,6 +109754,7 @@
       "isbn": "9783825809461",
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Deng_2016_CE.md",
+        "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md",
         "wiki/concepts/comparative-education/Critique of PISA.md"
       ],
       "title": "PISA and Real Life Challenges: Mission Impossible?"
@@ -112686,6 +112940,14 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Higher Education Research & Development/Argument_Biggs_1999_HERD.md",
         "wiki/concepts/educational-philosophy/Constructivist Paradigm.md"
+      ],
+      "title": ""
+    },
+    "Steffen & Hößle, 2014": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
       ],
       "title": ""
     },
@@ -117953,6 +118215,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "Meta-analysis of naturalistic developmental behavioral interventions for young children with autism spectrum disorder"
+    },
+    "Tienken, 2008": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
+      ],
+      "title": ""
     },
     "Tierney & Farmer, 2002": {
       "doi": "",
@@ -133352,6 +133622,14 @@
       "seen_in": [
         "wiki/concepts/instruction-pedagogy/Teacher Immediacy.md",
         "wiki/persons/us/Herbert Walberg.md"
+      ],
+      "title": ""
+    },
+    "尽管, 2009": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
       ],
       "title": ""
     },
