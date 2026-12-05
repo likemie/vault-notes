@@ -13,7 +13,7 @@ subtype: policy
 region: germany
 fact_region: "germany"
 fact_kind: "policy"
-fact_related_count: 31
+fact_related_count: 35
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#dbeafe"
@@ -44,13 +44,16 @@ related_concepts:
   - "[[Comprehensive Education]]"
   - "[[Selective Education]]"
   - "[[Academicity]]"
-related_theories: []
+  - "[[Socioeconomic Status]]"
+related_theories:
+  - "[[Luhmann's Systems Theory]]"
 related_methods: []
 related_instruments: []
 related_persons:
   - "[[Alexander Oettl]]"
   - "[[Hans-Günter Rolff]]"
   - "[[Richard Münch]]"
+  - "[[Niklas Luhmann]]"
 related_facts:
   - "[[Standing Conference of the Ministers of Education and Cultural Affairs]]"
   - "[[Gymnasium]]"
@@ -63,11 +66,12 @@ related_facts:
 related_arguments:
   - "[[Argument_Munch_2014_TCR]]"
   - "[[Argument_Ertl_2006_ORE]]"
+  - "[[Argument_Zierer_2015_KAS]]"
   - "[[Argument_Rolff_2014_SchoolStructure]]"
 confidence: high
 status: active
 created: 2026-11-21
-updated: 2026-11-26
+updated: 2026-12-06
 ---
 
 ---
@@ -129,6 +133,7 @@ updated: 2026-11-26
 > - **“残差学校”（Restschule）的污名与文凭贬值** 随着中产家庭逃离，主要中学在劳动力市场中被贴上“学业失败者收容所”的标签；企业雇主招募学徒时普遍优先选拔实科中学毕业生，导致其文凭就业[[Competitiveness|竞争力]]急剧下滑。
 > - **社会流动固化与阶层隔离** 早期刚性分流机制锁定了弱势家庭子女的向上通道，固化了阶层代际传递，成为 PISA 冲击暴露出的德国教育体系最大体制软肋。
 > - **全德范围的学制重组浪潮** 柏林、汉堡、不来梅、萨克森等多数联邦州相继取消单体主要中学，将其与实科中学整合为一体化综合初中（如 Stadtteilschule、Oberschule、Integrierte Sekundarschule）。
+> - **四象限诊断下的功能适配丧失** 齐勒（[[Argument_Zierer_2015_KAS|Zierer, 2015, pp. 29–30]]）援引威尔伯四象限模型与[[Luhmann's Systems Theory|卢曼系统理论]]指出，主要中学在学业成效（客观）、校园体验（主观）与多元文化育人（主体间）方面均具备优势，但因雇主在招聘中系统性偏好实科中学与文理中学毕业生，致使该校型在学校与经济系统的接口处丧失“功能适配”而走向撤并。
 
 ---
 
@@ -168,4 +173,5 @@ updated: 2026-11-26
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Ertl_2006_ORE|Ertl (2006)]] — 详析主要中学在后 PISA 改革中沦为底层隔离场所的实证数据，揭示各派维持三轨制不变的政治禁忌与国家标准的技术局限（pp. 620–621, 624–626）。
 > - [[Argument_Munch_2014_TCR|Münch (2014)]] — 运用制度社会学理论剖析主要中学演化为“残差学校”与惩罚性机构的社会病理（pp. 10–12）。
-> - [[Argument_Rolff_2014_SchoolStructure|Rolff (2014)]] — 援引 PISA 2000 证实控制相同认知能力与家庭社会经济地位后主要中学仍落后文法中学 49 分，并以主要中学为例论证人与结构共同决定学校质量（pp. 72, 77）。
+> - [[Argument_Rolff_2014_SchoolStructure|Rolff (2014)]] — 援引 PISA 2000 证实控制相同认知能力与家庭[[Socioeconomic Status|社会经济地位]]后主要中学仍落后文法中学 49 分，并以主要中学为例论证人与结构共同决定学校质量（pp. 72, 77）。
+> - [[Argument_Zierer_2015_KAS|Zierer (2015)]] — 从威尔伯四象限模型与[[Niklas Luhmann|卢曼]]系统代码冲突出发，解释主要中学虽在三个象限表现良好却因劳动力市场接口丧失功能适配而走向撤并的困境（pp. 29–30）。

@@ -11,9 +11,9 @@ subtype: event
 region: germany
 fact_region: "germany"
 fact_kind: "event"
-fact_related_count: 29
-fact_related_level: 2
-fact_related_stars: "⭐⭐"
+fact_related_count: 30
+fact_related_level: 3
+fact_related_stars: "💎"
 fact_related_color: "#fef3c7"
 tags:
   - visible-learning
@@ -56,10 +56,11 @@ related_arguments:
   - "[[Argument_Rolff_2014_SchoolStructure]]"
   - "[[Argument_Kremers_2014_CooperativeLearning]]"
   - "[[Argument_Pant_2014_VisibleEvidence]]"
+  - "[[Argument_Zierer_2015_KAS]]"
 confidence: high
 status: active
 created: 2026-12-04
-updated: 2026-12-05
+updated: 2026-12-06
 ---
 
 > [!claim] 核心定性
@@ -140,3 +141,4 @@ updated: 2026-12-05
 > - [[Argument_Kremers_2014_CooperativeLearning|Kremers (2014)]] — 澄清德国教研室借德译本榜单贬抑合作学习的误读，阐发德译本导言提出的强效因子束协同机制（pp. 78–80, 83）。
 > - [[Argument_Meyer_2014_InterpretingData|Meyer (2014)]] — 剖析德译本引发“哈蒂热”的五重心理与政治动因，辨析德语区对统计榜单的选择性挪用与教学论转化（pp. 118–121）。
 > - [[Argument_Pant_2014_VisibleEvidence|Pant (2014)]] — 结合德语新型教育治理背景肯定德译本与哈蒂巡讲推动实证元分析进入公共辩论的战略警钟价值（pp. 134–135）。
+> - [[Argument_Zierer_2015_KAS|Zierer (2015)]] — 梳理德译本面世后《时代周报》《明星》《明镜》等媒体的报道热潮与“快餐式哈蒂解读”现象，并记录 2014 年德文教师版扩展至 150 项因素的后续进展（pp. 5–7, 12–14）。

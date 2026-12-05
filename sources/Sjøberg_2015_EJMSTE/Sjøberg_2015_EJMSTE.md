@@ -1,6 +1,7 @@
 ---
 citation: "Sjøberg, S. (2015). PISA and global educational governance: A critique of the project, its uses and implications. *Eurasia Journal of Mathematics, Science & Technology Education*, *11*(1), 111–127. https://doi.org/10.12973/eurasia.2015.1310a"
-extracted_to: []
+extracted_to:
+  - "[[Argument_Sjøberg_2015_EJMSTE]]"
 processed_date: 2026-12-06
 ---
 

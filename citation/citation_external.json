@@ -20197,23 +20197,23 @@
     "OECD, 2006b": "OECD, 2006c",
     "OECD, 2006c": "OECD, 2006c",
     "OECD, 2007": "OECD, 2007c",
-    "OECD, 2007a": "OECD, 2007a",
-    "OECD, 2007b": "OECD, 2007b",
+    "OECD, 2007a": "OECD, 2007b",
+    "OECD, 2007b": "OECD, 2007a",
     "OECD, 2007c": "OECD, 2007c",
     "OECD, 2008": "OECD, 2008",
     "OECD, 2009": "OECD, 2009",
-    "OECD, 2010": "OECD, 2010c",
-    "OECD, 2010a": "OECD, 2010a",
-    "OECD, 2010b": "OECD, 2010b",
+    "OECD, 2010": "OECD, 2010a",
+    "OECD, 2010a": "OECD, 2010b",
+    "OECD, 2010b": "OECD, 2010c",
     "OECD, 2010c": "OECD, 2010c",
     "OECD, 2011": "OECD, 2011c",
     "OECD, 2011a": "OECD, 2011a",
     "OECD, 2011b": "OECD, 2011b",
     "OECD, 2011c": "OECD, 2011c",
     "OECD, 2013": "OECD, 2013d",
-    "OECD, 2013a": "OECD, 2013a",
-    "OECD, 2013b": "OECD, 2013b",
-    "OECD, 2013c": "OECD, 2013c",
+    "OECD, 2013a": "OECD, 2013b",
+    "OECD, 2013b": "OECD, 2013c",
+    "OECD, 2013c": "OECD, 2013a",
     "OECD, 2013d": "OECD, 2013d",
     "OECD, 2014": "OECD, 2014",
     "OECD, 2015": "OECD, 2015",
@@ -30538,8 +30538,6 @@
     "尼尔森等 (2021)": "尼尔森等, 2021",
     "尼尔森等, 2021": "尼尔森等, 2021",
     "尼尔森等, 2021a": "尼尔森等, 2021",
-    "尽管 (2009)": "尽管, 2009",
-    "尽管, 2009": "尽管, 2009",
     "尽管哈蒂 (2010)": "尽管哈蒂, 2010",
     "尽管哈蒂, 2010": "尽管哈蒂, 2010",
     "屈丽娟与代玉文 (2024)": "屈丽娟与代玉文, 2024",
@@ -39951,7 +39949,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
       ],
-      "title": ""
+      "title": "The problem of equivalence in translating texts in international reading literacy studies: A text analytic study of three English and Finnish texts used in the PISA 2000 reading test"
     },
     "Arffman, 2010": {
       "aliases": [
@@ -39966,7 +39964,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
       ],
-      "title": ""
+      "title": "Equivalence of translations in international reading literacy studies"
     },
     "Argyris & Schon, 1978": {
       "aliases": [
@@ -50298,7 +50296,7 @@
         "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md",
         "wiki/facts/norway/PISA Shock in Norway.md"
       ],
-      "title": ""
+      "title": "Kampen om kunnskapsskolen"
     },
     "Bergman, 2018": {
       "aliases": [
@@ -61802,7 +61800,7 @@
         "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md",
         "wiki/concepts/competency-and-assessment/PISA Scientific Literacy.md"
       ],
-      "title": ""
+      "title": "Scientific literacy and student attitudes: Perspectives from PISA 2006 science"
     },
     "Byerly, 1994": {
       "aliases": [
@@ -63886,7 +63884,7 @@
         "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md",
         "wiki/concepts/comparative-education/Critique of PISA.md"
       ],
-      "title": ""
+      "title": "West vs Asia education rankings are misleading"
     },
     "Campbell, 2014": {
       "aliases": [
@@ -87378,7 +87376,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
       ],
-      "title": ""
+      "title": "Science education now: A renewed pedagogy for the future of Europe"
     },
     "EUA Trends, 2018": {
       "aliases": [
@@ -110055,7 +110053,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
       ],
-      "title": ""
+      "title": "Translation equivalence across PISA countries"
     },
     "Grissmer, 1999": {
       "aliases": [
@@ -122700,7 +122698,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
       ],
-      "title": ""
+      "title": "PISA zufolge PISA – PISA according to PISA"
     },
     "Hopmann, 2008": {
       "aliases": [
@@ -139364,7 +139362,7 @@
         "wiki/concepts/comparative-education/Critique of PISA.md",
         "wiki/concepts/competency-and-assessment/PISA Scientific Literacy.md"
       ],
-      "title": ""
+      "title": "Students' preference for science careers: International comparisons based on PISA 2006"
     },
     "Kjærnsli et al., 2007": {
       "aliases": [
@@ -139379,7 +139377,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
       ],
-      "title": ""
+      "title": "Tid for tunge løft: Norske elevers kompetanse i naturfag, lesing og matematikk i PISA 2006"
     },
     "Klaauw, 2008": {
       "aliases": [
@@ -142427,7 +142425,7 @@
         "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md",
         "wiki/concepts/comparative-education/Critique of PISA.md"
       ],
-      "title": ""
+      "title": "Analyses of model fit and robustness: A new look at the PISA scaling model underlying ranking of countries according to reading literacy"
     },
     "Kreiner & Christensen, 2014": {
       "aliases": [
@@ -147271,7 +147269,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
       ],
-      "title": ""
+      "title": "Europeanizing education: Governing a new policy space"
     },
     "Lawn, 2006": {
       "aliases": [
@@ -154655,7 +154653,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
       ],
-      "title": ""
+      "title": "How well are American students learning? The Brown Center Report on American Education"
     },
     "Loveless, 2012": {
       "aliases": [
@@ -155591,7 +155589,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
       ],
-      "title": ""
+      "title": "PISA as a political instrument"
     },
     "Lundh et al., 2017": {
       "aliases": [
@@ -166299,7 +166297,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
       ],
-      "title": ""
+      "title": "Open letter to Andreas Schleicher on PISA"
     },
     "Meyer, 1970": {
       "aliases": [
@@ -172718,7 +172716,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
       ],
-      "title": ""
+      "title": "Modernising education: New Public Management reform in the Norwegian education system"
     },
     "Møller, 2007": {
       "aliases": [
@@ -178803,7 +178801,7 @@
         "wiki/concepts/educational-policy-reform/Performance Indicators.md",
         "wiki/concepts/political-economy-geopolitics/Governing by Numbers.md"
       ],
-      "title": ""
+      "title": "Measuring student knowledge and skills: A new framework for assessment"
     },
     "OECD, 2000": {
       "aliases": [
@@ -178916,7 +178914,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
       ],
-      "title": ""
+      "title": "Assessing scientific, reading and mathematical literacy: A framework for PISA 2006"
     },
     "OECD, 2006c": {
       "aliases": [
@@ -178931,27 +178929,12 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
       ],
-      "title": ""
+      "title": "Evolution of student interest in science and technology studies"
     },
     "OECD, 2007a": {
       "aliases": [
         "OECD, 2007a",
         "OECD (2007a)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "OECD, 2007a"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
-      ],
-      "title": ""
-    },
-    "OECD, 2007b": {
-      "aliases": [
-        "OECD, 2007b",
-        "OECD (2007b)"
       ],
       "doi": "",
       "identity_keys": [
@@ -178961,7 +178944,22 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
       ],
-      "title": ""
+      "title": "Education at a Glance"
+    },
+    "OECD, 2007b": {
+      "aliases": [
+        "OECD, 2007b",
+        "OECD (2007b)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "OECD, 2007a"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
+      ],
+      "title": "PISA 2006: Science competencies for tomorrow's world (Vol. 1: Analysis)"
     },
     "OECD, 2007c": {
       "aliases": [
@@ -178995,11 +178993,12 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md",
         "wiki/arguments/journal-articles/Global Social Policy/Argument_Niemann_Martens_2018_GSP.md",
         "wiki/facts/norway/PISA Shock in Norway.md",
         "wiki/persons/sweden/Jarl Bengtsson.md"
       ],
-      "title": ""
+      "title": "OECD Economic Surveys: Norway (Volume 2008/13)"
     },
     "OECD, 2009": {
       "aliases": [
@@ -179017,43 +179016,12 @@
         "wiki/concepts/competency-and-assessment/PISA Scientific Literacy.md",
         "wiki/concepts/educational-policy-reform/Educational Evidence Clearinghouses.md"
       ],
-      "title": ""
+      "title": "PISA 2006 Technical Report"
     },
     "OECD, 2010a": {
       "aliases": [
         "OECD, 2010a",
         "OECD (2010a)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "OECD, 2010a"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
-      ],
-      "title": ""
-    },
-    "OECD, 2010b": {
-      "aliases": [
-        "OECD, 2010b",
-        "OECD (2010b)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "OECD, 2010b"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md",
-        "wiki/concepts/competency-and-assessment/PISA Scientific Literacy.md"
-      ],
-      "title": ""
-    },
-    "OECD, 2010c": {
-      "aliases": [
-        "OECD, 2010c",
-        "OECD (2010c)"
       ],
       "doi": "",
       "identity_keys": [
@@ -179065,6 +179033,37 @@
         "wiki/arguments/journal-articles/Humanities and Social Sciences Communications/Argument_Li_2025_HSSC.md"
       ],
       "title": "PISA 2009 Results: Learning Trends: Changes to Student Performance since 2000"
+    },
+    "OECD, 2010b": {
+      "aliases": [
+        "OECD, 2010b",
+        "OECD (2010b)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "OECD, 2010a"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
+      ],
+      "title": "PISA 2009 Results: What makes a school successful? (Volume IV)"
+    },
+    "OECD, 2010c": {
+      "aliases": [
+        "OECD, 2010c",
+        "OECD (2010c)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "OECD, 2010b"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md",
+        "wiki/concepts/competency-and-assessment/PISA Scientific Literacy.md"
+      ],
+      "title": "PISA computer-based assessment of student skills in science"
     },
     "OECD, 2011a": {
       "aliases": [
@@ -179120,18 +179119,33 @@
       ],
       "doi": "",
       "identity_keys": [
+        "OECD, 2013c"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
+      ],
+      "title": "OECD Skills Outlook 2013: First results from the Survey of Adult Skills"
+    },
+    "OECD, 2013b": {
+      "aliases": [
+        "OECD, 2013b",
+        "OECD (2013b)"
+      ],
+      "doi": "",
+      "identity_keys": [
         "OECD, 2013a"
       ],
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
       ],
-      "title": ""
+      "title": "PISA 2012 Assessment and Analytical Framework: Mathematics, reading, science, problem solving and financial literacy"
     },
-    "OECD, 2013b": {
+    "OECD, 2013c": {
       "aliases": [
-        "OECD, 2013b",
-        "OECD (2013b)"
+        "OECD, 2013c",
+        "OECD (2013c)"
       ],
       "doi": "",
       "identity_keys": [
@@ -179142,22 +179156,7 @@
         "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md",
         "wiki/concepts/sociology-of-education/Tracking.md"
       ],
-      "title": ""
-    },
-    "OECD, 2013c": {
-      "aliases": [
-        "OECD, 2013c",
-        "OECD (2013c)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "OECD, 2013c"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
-      ],
-      "title": ""
+      "title": "PISA 2012 Results in Focus: What 15-year-olds know and what they can do with what they know"
     },
     "OECD, 2013d": {
       "aliases": [
@@ -181208,7 +181207,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
       ],
-      "title": ""
+      "title": "Science education in Europe: Critical reflections"
     },
     "Osborne & Pimentel, 2023": {
       "aliases": [
@@ -185837,7 +185836,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
       ],
-      "title": ""
+      "title": "PISA under examination: Changing knowledge, changing tests, and changing schools"
     },
     "Perez et al., 2013": {
       "aliases": [
@@ -189607,7 +189606,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
       ],
-      "title": ""
+      "title": "PISA: Numbers, standardizing conduct, and the alchemy of school subjects"
     },
     "Popma et al., 2019": {
       "aliases": [
@@ -194026,7 +194025,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
       ],
-      "title": ""
+      "title": "The death and life of the great American school system: How testing and choice are undermining education"
     },
     "Ravitch, 2013": {
       "aliases": [
@@ -196831,7 +196830,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
       ],
-      "title": ""
+      "title": "The growing supranational impacts of the OECD and the EU on national education policies and the case of Finland"
     },
     "Riopel et al., 2020": {
       "aliases": [
@@ -207235,7 +207234,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
       ],
-      "title": ""
+      "title": "Interview on PISA annual cost in Sydney Morning Herald (Nov 29, 2013)"
     },
     "Schleicher, 2017": {
       "aliases": [
@@ -220097,7 +220096,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
       ],
-      "title": ""
+      "title": "Decision-making competence in biology education: Implementation into German curricula in relation to international approaches"
     },
     "Steffens & Höfer, 2012": {
       "aliases": [
@@ -228901,7 +228900,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
       ],
-      "title": ""
+      "title": "Rankings of international achievement test performance and economic strength: Correlation or conjecture?"
     },
     "Tierney & Farmer, 2002": {
       "aliases": [
@@ -254401,21 +254400,6 @@
       "seen_in": [
         "wiki/concepts/instruction-pedagogy/Teacher Immediacy.md",
         "wiki/persons/us/Herbert Walberg.md"
-      ],
-      "title": ""
-    },
-    "尽管, 2009": {
-      "aliases": [
-        "尽管, 2009",
-        "尽管 (2009)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "尽管, 2009"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
       ],
       "title": ""
     },
