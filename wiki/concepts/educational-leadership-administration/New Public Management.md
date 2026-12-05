@@ -123,7 +123,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-02
-updated: 2026-11-24
+updated: 2026-12-06
 ---
 
 ---
@@ -280,6 +280,7 @@ updated: 2026-11-24
 > - **2000s–2010s — 审计文化与[[Governing by Numbers\|数字治理]]高潮** 大规模测验（如 [[PISA]]）与大学[[Research Excellence Framework\|研究卓越框架]]（REF）确立，绩效评估与经费拨款紧密挂钩，形成制度化马太效应。[[Argument_Schulze-Cleven_2017_HE\|(Schulze-Cleven et al., 2017, pp. 801–802)]]
 > - **2014 — 德国教育治理中的新公共管理规制与功能失调的制度混杂体** [[Argument_Munch_2014_TCR|Münch (2014)]] 剖析德国在 PISA 规制下引入以量化绩效、外部审计和委托代理为特征的新公共管理模式，如何以技术官僚外部监控取代传统科层法治与教师专业伦理，并在与三轨分流旧结构碰撞中催生功能失调的制度混杂体。
 > - **2010s 至今 — 证据异化与后 NPM 反思** 治理修辞演化为以科学证据与[[Randomised Controlled Trials\|随机对照试验]]（RCT）为包装的[[Rationalized Myth\|合理化神话]]；同时，创新政策与公共管理学界深刻反思 NPM 导致的组织[[Cognitive Deskilling|去技能化]]与“青蛙视角”，提出重塑[[Public Dynamic Capabilities|公共部门动态能力]]与[[Lead-and-Learn Paradigm|引领与学习范式]]以替代被动的 NPM 治理模式。[[Argument_Helgetun_2022_JEdPolicy|(Helgetun & Menter, 2022, pp. 90–93)]]; [[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, pp. 791–798)]]
+> - **2015 — [[PISA]] 作为新公共管理治理工具与挪威教师罢工** [[Argument_Sjøberg_2015_EJMSTE|Sjøberg (2015)]] 剖析经合组织借由 [[PISA]] 将成本效益核算与市场术语引入挪威等国公共教育体系，揭示 2008 年经合组织经济调查以每美元产出分数界定好学校并建议扩大班额与实施绩效工资，而模仿 PISA 分类的高利害国家测试与外部工时管控最终触发 2014 年秋挪威教师罢工。
 > - **2019 — 政体行政传统中介与 NPM 市场化国家治理轨迹解构** [[Argument_Verger_2019_Discourse|Verger et al. (2019)]] 基于 158 篇[[Document|文献]]的[[Systematic Review|系统综述]]，揭示了英美智等典型 NPM 市场化国家如何将数据密集型统考与[[School Choice|择校]]竞争、[[Performance Pay|绩效工资]]及刚性接管持续叠加，并通过外包测评服务催生商业利益同盟锁定治理体制。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, pp. 252–255, 259–260)]]
 > - **2025 — [[Education Export|教育出口]]政策中的可规模化产品封装** [[Argument_Kuortti_2025_JEdPolicy|Kuortti (2025)]] 揭示新公共管理逻辑在芬兰教育出口政策中的深化，通过将复杂教育实践解构并封装为模块化、可规模化的商业产品，消解了教育在社会福利网络中的情境嵌入性。[[Argument_Kuortti_2025_JEdPolicy|(Kuortti, 2025, p. 7)]]
 
@@ -362,6 +363,7 @@ updated: 2026-11-24
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Munch_2014_TCR|Münch (2014)]] — 剖析德国在 PISA 规制下引入以量化绩效、外部审计为核心的新公共管理治理模式，如何瓦解传统科层法治与专业伦理，并在与三轨制旧结构碰撞中催生功能失调的制度混杂体。
+> - [[Argument_Sjøberg_2015_EJMSTE|Sjøberg (2015)]] — 以挪威为案例剖析经合组织借 PISA 推行成本效益导向的新公共管理改革，并揭示其与 2014 年教师罢工的因果关联。
 > - [[Argument_Verger_2019_Discourse|Verger et al. (2019)]] — 结合[[Historical Institutionalism|历史制度主义]]与[[Policy Instrumentation Theory|政策工具社会学]]，系统解构 NPM 市场化国家如何将数据密集型评估与问责工具嵌入择校竞争，并催生商业测评同盟实现制度锁定。
 > - [[Argument_Kattel_Mazzucato_2018_ICC|Kattel and Mazzucato (2018)]] — 批判 NPM 改革导致的公共部门[[Cognitive Deskilling|去技能化]]、青蛙视角与对失败的零容忍，提出以[[Public Dynamic Capabilities|公共动态能力]]和[[Lead-and-Learn Paradigm|引领与学习范式]]重塑国家治理。
 > - [[Argument_Mazzucato_2018_ICC|Mazzucato (2018)]] — 批判 NPM 将政府局限于被动市场修补与外包监管的弊端，论证企业型国家的主动[[Market Shaping and Creating|市场塑造]]与共创能力。

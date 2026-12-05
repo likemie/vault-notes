@@ -134,7 +134,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-19
-updated: 2026-11-19
+updated: 2026-12-06
 ---
 
 ---
@@ -324,6 +324,9 @@ updated: 2026-11-19
 > [!claim] Brown et al. (1997); [[Fazal Rizvi|Rizvi, F.]] and [[Bob Lingard|Lingard, B.]] (2009)
 > **教育系统质量被建构为决定国家全球经济竞争力的本体前提** 布朗等人（Brown, Halsey, Lauder, & Stuart Wells, 1997）指出，在新自由主义全球化范式下，国家间经济竞争的基础发生了根本性转移：一个国家的经济繁荣与财富创造，被普遍假定为直接取决于其国家教育与培训系统的质量，且这种质量必须依据国际通行的客观标准加以衡量。法扎尔·里兹维（Fazal Rizvi）与鲍勃·灵格德（Bob Lingard）进一步论证，[[OECD|经合组织]]（OECD）正是这一社会想象的核心构建者与推动者；通过推行 [[PISA]] 国际联赛排位与“[[Education at a Glance|教育概览]]”指标体系，OECD 实施了高度精密的多边监测（[[Multilateral Surveillance]]）。这种机制迫使主权国家将自身教育成效置于全球横向对标之中，导致国家教育政策被全面重构为服务于全球经济竞争力的工具，深层挤压了教育在培养批判公民、促进社会公平与维系民主凝聚力方面的传统[[Public Value|公共价值]]。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, pp. 444–445, 447)]]
 
+> [!claim] [[Argument_Sjøberg_2015_EJMSTE|Sjøberg (2015)]]
+> **跨国学业排名预测国家经济竞争力的实证动摇** 斯文·舍贝里（Svein Sjøberg）指出，经合组织将 [[PISA]] 塑造成国家未来经济竞争力的晴雨表，但跨国实证并未支持这一常识假设：针对发达国家的长期检验显示，国际数学与科学趋势研究（[[TIMSS]]）及 [[PISA]] 排名与经济繁荣或竞争力指标缺乏可靠正相关（Tienken, 2008）；多国匹配分析进一步发现，[[PISA]] 成绩与全球创业观察（GEM）感知创业能力排名呈显著负相关（Campbell, 2013）。同时，西门子与挪威商业协会 Abelia 等高科技雇主调查表明，现代企业看重的跨界思考、战略视野与团队协作并未被闭卷纸笔测试覆盖，盲目追逐排名反而可能损害产业竞争力。[[Argument_Sjøberg_2015_EJMSTE|(Sjøberg, 2015)]]
+
 ---
 
 > [!contrast-table|notitle] 所有命题归纳
@@ -344,7 +347,7 @@ updated: 2026-11-19
 ---
 
 > [!dev-timeline] 概念演变
-> - **1945–1970s — 战后边疆契约与后发国家突围奠基** 范内瓦·布什确立线性科学模型；[[Lee Kuan Yew|李光耀]]在新加坡独立初期确立“面向千年期”的长程国家规划，通过重塑语言与[[Human Capital Theory|人力资本]]奠定突围基础。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch17|(Karp & Zamiska, 2025, pp. 194–197)]]
+> - **1945–1970s — 战后边疆契约与后发国家突围起步** 范内瓦·布什确立线性科学模型；[[Lee Kuan Yew|李光耀]]在新加坡独立初期确立“面向千年期”的长程国家规划，通过重塑语言与[[Human Capital Theory|人力资本]]奠定突围基础。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch17|(Karp & Zamiska, 2025, pp. 194–197)]]
 > - **1980s — 制造危机震荡与产学协同中心制度化** 日本先进制造崛起引发美国产业竞争力恐慌；1980 年《[[Bayh-Dole Act of 1980|拜杜法案]]》与 1984 年 [[Engineering Research Centers|NSF ERC]] 计划相继出台，国家竞争力被法定确立为大学工程科研与产学协同的核心支柱。[[Argument_Bozeman_2004_JTT|(Bozeman & Boardman, 2004, pp. 365, 367)]]
 > - **1990s — 产线组织学习与全员股权所有权创新** [[Competitive Semiconductor Manufacturing Program|CSM]] 项目实证确立一线组织学习对工程竞争力的核心作用（[[Argument_Macher_1998_CMR|Macher et al., 1998]]）；硅谷开创向全员授予股权的现代所有权模式；[[Sematech]] 与 [[EUV LLC]] 联合体探索前竞争共担机制。
 > - **1990s–2000s — [[Global Universities Rankings|全球大学排名]]基础设施化、跨国教育对标与欧洲流动性竞争** 英国开展 [[Research Excellence Framework|RAE]]/REF，德国推行卓越计划；[[EU|欧洲联盟]]启动[[Lisbon Strategy|里斯本战略]]，将提升欧洲整体竞争力与大学生的跨国流动能力绑定（Papatsiba, 2005; [[Argument_Sobe_Fischer_2009_MobilityMigration|Sobe & Fischer, 2009]]）；[[OECD|经合组织]]启动[[PISA]]，确立国家经济竞争力直接系于教育绩效跨国对标的新自由主义政策[[Paradigm|范式]]（Brown et al., 1997; [[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|Rizvi & Lingard, 2009]]）。
@@ -425,5 +428,6 @@ updated: 2026-11-19
 > - [[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|Pasias and Roussakis (2009)]] — 结合福柯全景敞视理论批判解构欧盟教育话语，揭示里斯本战略如何以全球竞争力为驱动，依托开放协调法与量化指标构筑超国家规训建筑（pp. 480, 486–487, 492–493）。
 > - [[Argument_Kuortti_2025_JEdPolicy|Kuortti (2025)]] — 揭示芬兰教育出口政策如何将公共教育质量窄化为国际竞争力与财政创收指标，将全球声誉转化为商业变现资本。
 > - [[Argument_Deng_2016_CE|Deng and Gopinathan (2016)]] — 批判以 OECD 与 PISA 国际测验为代表的经济主义治理取向，揭示将教育目标狭隘化为 21 世纪经济竞争力对国家认同与社会多元价值的排斥。
+> - [[Argument_Sjøberg_2015_EJMSTE|Sjøberg (2015)]] — 结合跨国经济检验与高科技雇主能力调查，证伪 PISA 排名预测国家经济竞争力的核心假设。
 > - [[Argument_Gopinathan_2007_GSE|Gopinathan (2007)]] — 剖析新加坡[[Developmental State|发展型国家]]如何将整个教育体系全方位嵌入全球经济竞争力诉求，并反思单纯追求经济竞争优势对公民与人文教育价值的挤出效应。
 
