@@ -9,7 +9,7 @@ aliases:
 summary: "指教师在宏观课程框架指引下，对教学法选择、探究实验设计、本土化课程开发与评价方式拥有充分的专业决策权与自主行动空间，并在遭遇新泰勒制规训与政策博弈时具备批判性审议与多阵线民主行动能力"
 type: concept
 domain: "teacher-education"
-related_count: 51
+related_count: 58
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -33,6 +33,9 @@ related_concepts:
   - "[[Open-Mindedness]]"
   - "[[Differentiated Instruction]]"
   - "[[Paradigm]]"
+  - "[[Curricular Form]]"
+  - "[[Social Economy]]"
+  - "[[Learning Outcomes]]"
   - "[[STEM Education]]"
   - "[[Research Utilization]]"
   - "[[Document]]"
@@ -48,6 +51,7 @@ related_concepts:
   - "[[Scientism]]"
   - "[[Critical Pedagogy]]"
   - "[[Student-Teacher Relationship]]"
+  - "[[Teacher-as-Researcher]]"
 related_theories:
   - "[[Critical Pluralism]]"
   - "[[Critical Theory]]"
@@ -68,11 +72,14 @@ related_arguments:
   - "[[Argument_RoyalSociety_2026_ScienceForSociety]]"
   - "[[Argument_Hagevold_Forsstrom_Keles_2026_ERR]]"
   - "[[Argument_Mausethagen_2025_ERR]]"
+  - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18]]"
 related_methods:
   - "[[Effect Size]]"
   - "[[Meta-analysis]]"
+  - "[[Action Research]]"
   - "[[Systematic Review]]"
 related_persons:
+  - "[[Charles Taylor]]"
   - "[[John Hattie]]"
   - "[[Henry Giroux]]"
   - "[[Paulo Freire]]"
@@ -80,13 +87,13 @@ related_persons:
 confidence: high
 status: active
 created: 2026-08-23
-updated: 2026-12-01
+updated: 2026-12-05
 ---
 
 ---
 
 > [!def] Teacher Professional Agency
-> 教师专业能动性（Teacher Professional Agency，又称教师专业自主权）是指一线教师在国家宏观课程框架指引下，在教学策略选择、实验探究设计、本土化课程开发与差异化评价上所拥有的专业决策权、[[Phronesis|实践智慧]]与自主行动空间。该概念确立教师作为[[Reflexivity|反思性]]实践者与课堂育人共同体建构者的主体地位，超越了机械执行死板清单的技术工定位；在遭遇不合理行政规制、新泰勒制监控与资本渗透时，教师具备开展批判性政策审议、制度缓冲与多阵线民主维权的能动实践能力。[[Argument_RoyalSociety_2026_ScienceForSociety_Ch01|(The Royal Society, 2026, p. 36)]]; [[Argument_Edmondson_2005_EPAA|(Edmondson, 2005, pp. 6, 11–14)]]; [[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, pp. 28–30)]]; [[Argument_Campbell_2026_JPCC|(Campbell et al., 2026, pp. 350–351)]]
+> 教师专业能动性（Teacher Professional Agency，又称教师专业自主权）是指一线教师在国家宏观课程框架指引下，在教学策略选择、实验探究设计、本土化课程开发与差[[Alienation|异化]]评价上所拥有的专业决策权、[[Phronesis|实践智慧]]与自主行动空间。该概念确立教师作为[[Reflexivity|反思性]]实践者与课堂育人共同体建构者的主体地位，超越了机械执行死板清单的技术工定位；在遭遇不合理行政规制、新[[Charles Taylor|泰勒]]制监控与资本渗透时，教师具备开展批判性政策审议、制度缓冲与多阵线民主维权的能动实践能力。[[Argument_RoyalSociety_2026_ScienceForSociety_Ch01|(The Royal Society, 2026, p. 36)]]; [[Argument_Edmondson_2005_EPAA|(Edmondson, 2005, pp. 6, 11–14)]]; [[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, pp. 28–30)]]; [[Argument_Campbell_2026_JPCC|(Campbell et al., 2026, pp. 350–351)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 确立教师作为[[Reflexivity|反思性]]实践者与课堂学习共同体建构者的主体地位，既涵盖具体班级中的情境敏锐度与道德承诺，也延伸至直面国家政策与资本规训时的批判审议与集体行动。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, p. 29)]]
@@ -156,10 +163,10 @@ updated: 2026-12-01
 ---
 
 > [!concept-proposition] 命题二｜宏观宽大纲与高度专业赋权是兼顾学术卓越与教育公平的国际成功[[Paradigm|范式]]
-> **国家课程形态与公平卓越兼顾** 探讨国家课程宏观包容度与教师专业赋权程度如何共同支撑高质量因材施教。
+> **国家[[Curricular Form|课程形态]]与公平卓越兼顾** 探讨国家课程宏观包容度与教师专业赋权程度如何共同支撑高质量因材施教。
 
 > [!claim] [[Argument_RoyalSociety_2026_ScienceForSociety|The Royal Society (2026)]]
-> **爱沙尼亚标杆经验** 爱沙尼亚在 [[PISA]] 科学测试中常年位居欧洲第一且社会经济公平度最高。该国国家课程仅设定宏观学习成果与素养目标，不设死板的周次进度与标准化教案清单，赋予一线教师在教学法选择、实验探究设计与多元评价上的充分决策权，为破除科学、技术、工程与数学（[[STEM Education|STEM]]）师资短缺、实现高水平普及化教育提供了国际典范。[[Argument_RoyalSociety_2026_ScienceForSociety_Ch01|(The Royal Society, 2026, pp. 31, 36)]]
+> **爱沙尼亚标杆经验** 爱沙尼亚在 [[PISA]] 科学测试中常年位居欧洲第一且[[Social Economy|社会经济]]公平度最高。该国国家课程仅设定宏观[[Learning Outcomes|学习成果]]与素养目标，不设死板的周次进度与标准化教案清单，赋予一线教师在教学法选择、实验探究设计与多元评价上的充分决策权，为破除科学、技术、工程与数学（[[STEM Education|STEM]]）师资短缺、实现高水平普及化教育提供了国际典范。[[Argument_RoyalSociety_2026_ScienceForSociety_Ch01|(The Royal Society, 2026, pp. 31, 36)]]
 
 ---
 
@@ -253,11 +260,11 @@ updated: 2026-12-01
 > > - **政策技术规训派** 主张建立强制性的最佳实践清单与问责检查，确保教学干预严格依循科学证据。
 > > - **领导缓冲与能动赋权派（[[Argument_Campbell_2026_JPCC|Campbell et al., 2026]]）** 强调外部清单往往带来去技能化风险，必须依靠学校领导作为缓冲屏障进行情境调试，为教师留足自主探索与因材施教的安全空间。
 >
-> > [!axis] 个体教师独立探究能动性 vs 批判行动研究的集体共同体要求
+> > [!axis] 个体教师独立探究能动性 vs 批判[[Action Research|行动研究]]的集体共同体要求
 > > 争论行动研究中的专业能动性是否必须以集体自我批判共同体为前提，还是允许单个教师在课堂现场独立开展反思探究。
 > >
 > > - **集体解放共同体派（Kemmis & McTaggart, 1992）** 坚称行动研究须以群体协作推进，担忧滑向个人主义会削弱批判动力。
-> > - **个体教师即研究者派（Stenhouse, 1975; Whitehead, 1985）** 批评过度推崇集体共同体反而贬低单个教师的探究自主权；即便集体派学者自身也反思过行动研究为何必须限定为群体过程。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18|(Cohen et al., 2011, pp. 348, 351)]]
+> > - **个体[[Teacher-as-Researcher|教师即研究者]]派（Stenhouse, 1975; Whitehead, 1985）** 批评过度推崇集体共同体反而贬低单个教师的探究自主权；即便集体派学者自身也反思过行动研究为何必须限定为群体过程。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18|(Cohen et al., 2011, pp. 348, 351)]]
 
 > [!critique] 外部批评：新泰勒制规训诱发的[[Performativity|表演性]]异化
 > 强推去情境化的高影响力教学策略清单（如维多利亚州 [[Victorian HITS and Literacy Toolkit|HITS]]）将教学异化为白板打卡与形式主义展示，教师为了免责被迫压制专业直觉，陷入学者[[Stephen Ball|斯蒂芬·鲍尔]]所揭示的[[Performativity|表演性]]危机，严重伤害了基层教师的专业认同与教学热情（[[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023, pp. 29–30]]）。
@@ -283,6 +290,6 @@ updated: 2026-12-01
 > - [[Argument_Campbell_2026_JPCC|Campbell et al. (2026)]] — 结合经合组织与联合国教科文组织案例，揭示自上而下政策清单对教师能动性的挤压，确立学校领导作为制度缓冲界面的保护作用（pp. 350–351）。
 > - [[Argument_Johnson_2023_CritEduc|Johnson and Janzen (2023)]] — 从新泰勒制监控、[[Cargo Cult Science|货物崇拜科学]]与澳大利亚 [[Victorian HITS and Literacy Toolkit|HITS]] 案例出发，解构清单化管理对教师专业智慧的贬抑（pp. 23–41）。
 > - [[Argument_RoyalSociety_2026_ScienceForSociety_Ch01|The Royal Society (2026)]] — 结合爱沙尼亚等国标杆经验，论证宽课程大纲与赋予教师专业自主权对破解科学师资短缺与提升课堂活力的关键作用（pp. 31, 36）。
-> - [[Argument_Hagevold_Forsstrom_Keles_2026_ERR|Hagevold et al. (2026)]] — 系统综述把专业能动性置于跨层治理机制中，揭示[[Institutional Distrust|制度性不信任]]对能动性的压制回路（pp. 16, 18）。
+> - [[Argument_Hagevold_Forsstrom_Keles_2026_ERR|Hagevold et al. (2026)]] — [[Systematic Review|系统综述]]把专业能动性置于跨层治理机制中，揭示[[Institutional Distrust|制度性不信任]]对能动性的压制回路（pp. 16, 18）。
 > - [[Argument_Edmondson_2005_EPAA|Edmondson (2005)]] — 剖析全美十万名教师对抗排他性阅读立法的抗争历程，构建涵盖地方拒止、公众结盟与伦理对质的批判性多元能动性框架（pp. 6, 11–14）。
 > - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18|Cohen et al. (2011)]] — 在行动研究方法论评述中呈现个体教师独立探究能动性与批判派集体共同体诉求之间的张力（pp. 348, 351）。

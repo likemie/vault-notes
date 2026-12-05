@@ -8,7 +8,7 @@ subtype: event
 region: uk
 fact_region: "uk"
 fact_kind: "event"
-fact_related_count: 13
+fact_related_count: 15
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#fef3c7"
@@ -22,6 +22,8 @@ tags:
 - level/k12
 related_concepts:
   - "[[Student Motivation]]"
+  - "[[Learning Outcomes]]"
+  - "[[Student Attitude]]"
   - "[[Evidence-Based Education]]"
   - "[[Document]]"
   - "[[School Leadership]]"
@@ -42,7 +44,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: '2026-05-01'
-updated: 2026-10-30
+updated: 2026-12-05
 ---
 
 > [!info] 背景
@@ -63,14 +65,14 @@ updated: 2026-10-30
 > > 例：学生在数学方面不是做抽象练习题，而是通过测量足球场尺寸、计算门票收入和商店销售额来学习数据操作和计算——这些活动对他们来说具有直接的意义和目的([[Argument_Wrigley_2019_ERE\|Wrigley & McCusker, 2019, p. 121]])。
 
 > [!success] 效果
-> Sharp et al. (2003) 的评估报告了显著的学习成果([[Argument_Wrigley_2019_ERE\|Wrigley & McCusker, 2019, p. 121]])：
+> Sharp et al. (2003) 的评估报告了显著的[[Learning Outcomes|学习成果]]([[Argument_Wrigley_2019_ERE\|Wrigley & McCusker, 2019, p. 121]])：
 >
 > - **阅读** 小学高年级学生平均进步 15 个月；初中低年级学生平均进步 8 个月
 > - **计算（Numeracy）** 部分群组的进步超过 20 个月
 > - **ICT 技能** 同样取得了显著进步（虽然数学进步最为突出）
 > - **对照组** 匹配的对照组学生通常**零进步**，进一步落后于其年龄预期水平
 >
-> 访谈显示学生此前在学校往往卡在基本概念上、失去信心并停止尝试。参与 Playing for Success 后，他们成为更成功的独立学习者，并主动使用资源满足个人学习需求。积极态度在一年后仍然持续（Sharp et al., 2003, pp. 113–120）。
+> 访谈显示学生此前在学校往往卡在基本概念上、失去信心并停止尝试。参与 Playing for Success 后，他们成为更成功的独立学习者，并主动使用资源满足个人学习需求。积极[[Student Attitude|态度]]在一年后仍然持续（Sharp et al., 2003, pp. 113–120）。
 
 > [!success] 在 [[Evidence-Based Education\|EBE]] 辩论中的意义
 > [[Argument_Wrigley_2019_ERE\|Wrigley and McCusker (2019, pp. 120–123)]] 将 Playing for Success 作为揭示 [[Education Endowment Foundation\|EEF]] Toolkit [[Meta-meta-analysis\|元-元分析]]程序缺陷的深度案例：

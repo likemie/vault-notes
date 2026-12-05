@@ -8,7 +8,7 @@ aliases:
 summary: "Li (2012) 通过母-子对话研究识别的两种文化社会化模式，欧裔母亲侧重心智-智力框架与兴趣-骄傲情感，台湾母亲侧重美德-品格框架与吃苦-坚持情感"
 type: concept
 domain: "sociology-of-education"
-related_count: 11
+related_count: 12
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -21,6 +21,7 @@ tags:
 related_concepts:
   - "[[Learning Virtues]]"
   - "[[Discourse]]"
+  - "[[Learning Outcomes]]"
   - "[[Pride in Learning]]"
   - "[[Cognitive Source]]"
   - "[[Heart and Mind for Wanting to Learn]]"
@@ -38,7 +39,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-05-25
-updated: 2026-11-17
+updated: 2026-12-05
 ---
 
 > [!info] 定义
@@ -55,7 +56,7 @@ updated: 2026-11-17
 - **典型[[Discourse|话语]]** "你知道这是聪明人做的事吗？""你用恐龙的名字来给一大类动物命名——不是只有恐龙！"
 
 **台湾母亲的认知社会化**聚焦于美德维度([[Argument_Li_2012_Cambridge|Li, 2012, p.259–265]])：
-- **美德来源** 母亲从"[[Learning Virtues|学习美德]]"这一文化资源中汲取合法性，引导孩子将学习成果与勤奋、坚持、专注、认真等美德关联起来
+- **美德来源** 母亲从"[[Learning Virtues|学习美德]]"这一文化资源中汲取合法性，引导孩子将[[Learning Outcomes|学习成果]]与勤奋、坚持、专注、认真等美德关联起来
 - **美德效力归因** 母亲构建的因果逻辑以持续练习和努力为核心环节。例如，孩子怕水但学会了游泳 → 有人教导技术 → 但掌握需要大量练习 → 练习越多进步越大 → 辛苦是学习的必然代价 → 任何事都不能懒惰
 - **典型话语** "你付出了努力才学会的""你已经练习了又练习""种瓜得瓜，种豆得豆"
 

@@ -6,7 +6,7 @@ aliases:
 summary: "一项研究对进行研究的文化环境的恰当程度，适用于研究全阶段，要求研究者在规划、实施和传播中对参与者文化和处境保持敏感"
 type: concept
 domain: "research-methodology"
-related_count: 21
+related_count: 23
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -21,12 +21,14 @@ related_concepts:
   - "[[Construct]]"
   - "[[Response Bias]]"
   - "[[Hawthorne Effect]]"
+  - "[[Student Attitude]]"
   - "[[Problem Finding]]"
   - "[[Gatekeepers]]"
   - "[[Epistemology]]"
   - "[[Humility]]"
   - "[[Research Question]]"
   - "[[Hard Policy Transfer]]"
+  - "[[Learning Outcomes]]"
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch10]]"
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge]]"
@@ -43,7 +45,7 @@ related_facts:
   - "[[OECD AHELO Project]]"
 status: draft
 created: 2026-06-23
-updated: 2026-11-03
+updated: 2026-12-05
 ---
 
 ---
@@ -68,7 +70,7 @@ updated: 2026-11-03
 ---
 
 > [!feature] 文化效度的关键实践维度
-> - **文化价值与态度尊重（Appreciation of Cultural Values）** 深刻理解目标文化对学术研究本身的态度，识别本土重要概念与生活习惯，避免以研究者自身文化先入为主。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch10|(Cohen et al., 2011, p. 187)]]
+> - **文化价值与[[Student Attitude|态度]]尊重（Appreciation of Cultural Values）** 深刻理解目标文化对学术研究本身的态度，识别本土重要概念与生活习惯，避免以研究者自身文化先入为主。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch10|(Cohen et al., 2011, p. 187)]]
 > - **全程文化敏感性（Full-Lifecycle Cultural Sensitivity）** 将文化适切性贯穿于[[Problem Finding|问题界定]]、理论选择、[[Gatekeepers|守门人]]沟通、工具采纳到结果解释与传播的全流程。
 > - **研究者文化滤镜反思（Awareness of Cultural Filters）** 研究者必须保持[[Epistemology|认识论]][[Humility|谦逊]]（epistemic humility），自觉审视自身嵌入的学术传统与价值偏好，防范对本土情境施加符号暴力。
 
@@ -110,7 +112,7 @@ updated: 2026-11-03
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
 > | **认识论反思命题** | 文化效度要求研究者反思文化滤镜并秉持认识论谦逊，防范符号暴力 | 跨文化研究设计、质性田野与质性数据解释 | Morgan; Cohen et al. |
-> | **工具移植危机命题** | 忽视文化效度直接照搬现成工具必然诱发跨文化水土不服与测量妥协 | 国际大规模测评研制、高教学习成果评估与跨国工具借用 | Morgan & Shahjahan |
+> | **工具移植危机命题** | 忽视文化效度直接照搬现成工具必然诱发跨文化水土不服与测量妥协 | 国际大规模测评研制、高教[[Learning Outcomes\|学习成果]]评估与跨国工具借用 | Morgan & Shahjahan |
 
 ---
 

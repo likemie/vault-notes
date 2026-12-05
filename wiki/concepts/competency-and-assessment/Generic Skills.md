@@ -7,7 +7,7 @@ aliases:
 summary: "指超越特定专业学科知识、可跨领域迁移的高阶认知与社会行为能力复合体，核心涵盖批判性思维、分析推理、劣构问题解决与书面沟通，已成为现代高等教育质量保障与跨国学习成效测量的关键构念与争议焦点。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 35
+related_count: 36
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -20,6 +20,7 @@ tags:
 related_concepts:
   - "[[Critical Thinking]]"
   - "[[Problem Solving]]"
+  - "[[Learning Outcomes]]"
   - "[[Construct]]"
   - "[[Higher-Order Thinking Skills]]"
   - "[[Commensuration]]"
@@ -62,13 +63,13 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-19
-updated: 2026-11-19
+updated: 2026-12-05
 ---
 
 ---
 
 > [!def] Generic Skills
-> 通用技能（Generic Skills）是指超越单一具体学科课程内容与专业知识体系、具有高度情境可迁移性的综合性高阶认知素养与实践行为能力复合体。其核心通常聚焦于[[Critical Thinking|批判性思维]]、分析性推理、复杂现实[[Problem Solving|问题解决]]、论证决策以及有效沟通。在当代全球高等教育治理与评价改革中，通用技能被广泛用作衡量大学毕业生[[Human Capital Theory|人力资本]]存量、机构教学质量增益以及跨国可比学习成果的核心度量[[Construct|构念]]。[[Argument_Morgan_Shahjahan_2014_CE|(Morgan & Shahjahan, 2014, pp. 200–202)]]; [[Argument_Bouckaert_2023_OECD|(Bouckaert, 2023, pp. 4–5, 21–26)]]
+> 通用技能（Generic Skills）是指超越单一具体学科课程内容与专业知识体系、具有高度情境可迁移性的综合性高阶认知素养与实践行为能力复合体。其核心通常聚焦于[[Critical Thinking|批判性思维]]、分析性推理、复杂现实[[Problem Solving|问题解决]]、论证决策以及有效沟通。在当代全球高等教育治理与评价改革中，通用技能被广泛用作衡量大学毕业生[[Human Capital Theory|人力资本]]存量、机构教学质量增益以及跨国可比[[Learning Outcomes|学习成果]]的核心度量[[Construct|构念]]。[[Argument_Morgan_Shahjahan_2014_CE|(Morgan & Shahjahan, 2014, pp. 200–202)]]; [[Argument_Bouckaert_2023_OECD|(Bouckaert, 2023, pp. 4–5, 21–26)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 指向脱离特定学术学科知识细节的普适性思维心智与分析策略，假定[[Higher-Order Thinking Skills|高阶思维]]能力能够作为独立特质被跨情境测量与评估。

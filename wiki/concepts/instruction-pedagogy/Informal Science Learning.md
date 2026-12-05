@@ -10,10 +10,10 @@ aliases:
 summary: "发生在传统学校课堂之外、具有自愿性与情境化的科学学习形态，涵盖科技馆、探索中心与公民科学。既是维系公民科学素养的文化基建，也是国家微电子等战略产业开展早期启蒙、破除认知盲区并培育多元人才池的先导阵地。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 39
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 40
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 tags:
   - field/pedagogy
   - theme/public-engagement
@@ -28,6 +28,7 @@ related_concepts:
   - "[[Homework]]"
   - "[[Knowledge Co-production]]"
   - "[[Dialogue in Education]]"
+  - "[[Learning Outcomes]]"
   - "[[Paradigm]]"
   - "[[Champ]]"
   - "[[Critical Thinking]]"
@@ -67,7 +68,7 @@ related_theories:
 confidence: high
 status: active
 created: 2026-08-23
-updated: 2026-11-19
+updated: 2026-12-05
 ---
 
 ---
@@ -93,7 +94,7 @@ updated: 2026-11-19
 > | **参与动机** | 法定必修大纲驱动、升学考试与文凭认证 | 个人内在兴趣、家庭亲子休闲、好奇心激发与社区环保行动驱动（p. 42） |
 > | **学习体验** | 结构化、学科分科、公式记忆与纸笔测验 | 具身动手探究、多感官沉浸、跨学科融合与开放社交[[Dialogue in Education\|对话]] |
 > | **受众跨度** | 5–18 岁在校中小学生 | 全年龄段公民（儿童、青年、在职成人与银发群体） |
-> | **评价机制** | 标准化考试分数与及格率指标 | 通用学习成果框架（Generic Learning Outcomes, GLOs）、体验反馈与长期科学认同追踪 |
+> | **评价机制** | 标准化考试分数与及格率指标 | 通用[[Learning Outcomes\|学习成果]]框架（Generic Learning Outcomes, GLOs）、体验反馈与长期科学认同追踪 |
 > | **社会定位** | 国家劳动力基础与[[Human Capital Theory\|人力资本]]管道构建 | **社会与文化基础设施**，赋能社区繁荣、公共健康与理性民主协商（p. 48） |
 
 ---

@@ -10,10 +10,10 @@ title: "Argument_RoyalSociety_2026_ScienceForSociety_Ch02"
 argument_key: "Argument_RoyalSociety_2026_ScienceForSociety_Ch02"
 argument_display_title: "Chapter two: Informal engagement with science"
 argument_kind: "book-chapter"
-argument_related_count: 48
-argument_related_level: 4
-argument_related_stars: "💎⭐"
-argument_related_color: "#fef3c7"
+argument_related_count: 51
+argument_related_level: 5
+argument_related_stars: "💎⭐⭐"
+argument_related_color: "#fecdd3"
 issuing_organization: "[[The Royal Society]]"
 year: 2026
 isbn: 978-1-78252-829-6
@@ -39,18 +39,21 @@ related_concepts:
   - "[[Lifelong Learning]]"
   - "[[STEM Education]]"
   - "[[Scientific Literacy]]"
+  - "[[Learning Outcomes]]"
   - "[[Scientific Attitude]]"
   - "[[Generative Artificial Intelligence]]"
   - "[[Cultural Capital]]"
   - "[[Deficit Model of Science Communication]]"
   - "[[Science Capital]]"
   - "[[Habitus]]"
+  - "[[Alienation]]"
   - "[[Socioeconomic Status]]"
   - "[[Creativity]]"
   - "[[Epistemology]]"
   - "[[Rich and Thick Description]]"
   - "[[Public Engagement with Science]]"
   - "[[Praxis]]"
+  - "[[Student Attitude]]"
 related_theories:
   - "[[Human Capital Theory]]"
   - "[[Path Dependence]]"
@@ -88,7 +91,7 @@ sources:
 part_of: "[[Argument_RoyalSociety_2026_ScienceForSociety]]"
 status: draft
 created: 2026-08-23
-updated: 2026-10-26
+updated: 2026-12-05
 ---
 ---
 
@@ -154,7 +157,7 @@ updated: 2026-10-26
 > | **参与动机** | 法定必修大纲驱动、升学考试与文凭认证 | 个人兴趣、家庭休闲、好奇心激发与社区行动驱动（p. 42） |
 > | **学习体验** | 结构化、学科分科、事实记忆与纸笔测验 | 具身动手探究、多感官沉浸、跨学科融合与社交对话 |
 > | **受众跨度** | 5–18 岁在校中小学生 | 全年龄段公众（儿童、青年、在职成人与银发群体） |
-> | **评价方式** | 标准化考试分数与及格率指标 | 通用学习成果框架（Generic Learning Outcomes, GLOs）、体验反馈、长期科学认同与社会资本积累 |
+> | **评价方式** | 标准化考试分数与及格率指标 | 通用[[Learning Outcomes\|学习成果]]框架（Generic Learning Outcomes, GLOs）、体验反馈、长期科学认同与社会资本积累 |
 > | **社会定位** | 国家劳动力基础与[[Human Capital Theory\|人力资本]]管道构建 | **社会与文化基础设施**，赋能社区繁荣、公共健康与理性对话（p. 48） |
 
 ---
@@ -199,7 +202,7 @@ updated: 2026-10-26
 > [!warrant]- 信息渴求与治理边缘化深层结构性断层的四大制度根源
 > - **1. [[Deficit Model of Science Communication\|赤字模型]]残余与单向说教的[[Path Dependence|路径依赖]]** 许多科研机构和政府决策部门仍潜意识地将公众视为缺乏科学知识的认知赤字群体，习惯于在方案敲定后进行单向宣传与公关解释，而非在研发初期开展平等对话。
 > - **2. 上游公众审议（Upstream Public Deliberation）的制度化机制缺失** 在人工智能伦理边界、基因编辑监管、绿色低碳基础设施选址等重大前沿科技决策中，缺乏常设性公民陪审团（Citizens' Juries）或公众协商程序，公众诉求无法实质性进入政策制定管道。
-> - **3. [[Science Capital\|科学资本]]阶层[[Habitus|惯习]]与自选受众壁垒（Self-Selecting Audiences）** 收费特展的高昂门槛与科学活动的学术精英化表达，导致校外科学参与往往沦为高[[Science Capital\|科学资本]]家庭的自选特权（Dawson, 2019），中下阶层与少数族裔群体在心理上形成科学与我们无关的文化疏离感。
+> - **3. [[Science Capital\|科学资本]]阶层[[Habitus|惯习]]与自选受众壁垒（Self-Selecting Audiences）** 收费特展的高昂门槛与科学活动的学术精英化表达，导致校外科学参与往往沦为高[[Science Capital\|科学资本]]家庭的自选特权（Dawson, 2019），中下阶层与少数族裔群体在心理上形成科学与我们无关的文化[[Alienation|疏离]]感。
 > - **4. 政府部门管辖割裂与非正式部门的资金贫困** 科学探索中心与校外参与网络处于英国科学、创新与技术部（Department for Science, Innovation and Technology, DSIT）、[[Department for Education|英国教育部]]（Department for Education, DfE）、英国文化、媒体与体育部（Department for Culture, Media and Sport, DCMS）与地方政府的四不管地带，导致这套支撑全民终身学习的关键社会基础设施长期缺乏法定财政兜底。（p. 48）
 
 ---
@@ -286,7 +289,7 @@ updated: 2026-10-26
 
 > [!dimension] 英国非正式科学参与的四级评估体系架构
 > - **项目与活动级评估（Project-Level Evaluation）** 针对特定展览、巡展或讲座进行即时客流、满意度、首次访客率与认知增量测评（如 Dippy on tour 评估）。（p. 51）
-> - **全国民意与态度监测（National Public Sentiment）** 开展定期宏观追踪，掌握公众对科学的信任度、信息需求与参与动向（如 PAS 调查、科学教育追踪调查（[[UK Science Education Tracker\|Science Education Tracker]], SET）、英国科学活动倡导组织（Campaign for Science and Engineering, CaSE）的探索十年追踪、Wellcome 全球监测）。
+> - **全国民意与[[Student Attitude|态度]]监测（National Public Sentiment）** 开展定期宏观追踪，掌握公众对科学的信任度、信息需求与参与动向（如 PAS 调查、科学教育追踪调查（[[UK Science Education Tracker\|Science Education Tracker]], SET）、英国科学活动倡导组织（Campaign for Science and Engineering, CaSE）的探索十年追踪、Wellcome 全球监测）。
 > - **区域经济与社会基建评估（Regional & Infrastructure Impact）** 评估科学文化活动对区域文旅经济拉动与社区社会资本积累的综合效益（如考文垂文化之城评估、英国国家学术院社会文化基建测量）。
 > - **长期队列纵向追踪（Long-Term Cohort Trial）** 跨越数年乃至数十年跟踪同一群体在多次正规与非正规科学遭遇后的科学资本与职业轨迹演变（如伦敦大学学院（University College London, UCL）ASPIRES 追踪、布拉德福德出生队列 Age of Wonder）。（pp. 51–52）
 

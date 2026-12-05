@@ -6,7 +6,7 @@ aliases:
 summary: "Biggs 提出的课程系统设计原则，以学生实际开展的学习活动为核心，并用同一组目标动词协调预期学习结果、教学／学习活动与标准参照评估；OECD报告进一步将其扩展为涵盖宏观资格框架、中观全课程整合与微观真实性评价的多层级治理工程。"
 type: concept
 domain: "curriculum"
-related_count: 41
+related_count: 43
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -19,6 +19,7 @@ tags:
   - level/k12
 related_concepts:
   - "[[Constructed Knowledge]]"
+  - "[[Learning Outcomes]]"
   - "[[Teaching and Learning Activities]]"
   - "[[Higher-Order Thinking Skills]]"
   - "[[Rote Learning]]"
@@ -28,6 +29,7 @@ related_concepts:
   - "[[Learning Portfolio]]"
   - "[[SOLO Taxonomy]]"
   - "[[Criterion-Referenced Test]]"
+  - "[[Instructional Design]]"
   - "[[Homework]]"
   - "[[Learning Strategies]]"
   - "[[Alienation]]"
@@ -68,13 +70,13 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-05-04
-updated: 2026-11-15
+updated: 2026-12-05
 ---
 
 ---
 
 > [!def] Constructive Alignment
-> 建构性对齐（Constructive Alignment）是 Biggs 提出的课程与评价系统设计原则。“建构性”指学习者通过主动开展认知与实践活动[[Constructed Knowledge\|建构知识]]意义；“对齐”指教育者围绕预期理解，在课程目标（Intended Learning Outcomes, ILOs）、教学／学习活动（[[Teaching and Learning Activities\|teaching/learning activities]], TLAs）与评估任务（Assessment Tasks, ATs）之间建立内在一致的建构性反馈回路。[[OECD]] 报告进一步将其拓展为涵盖宏观国家资格框架、中观专业全课程架构与微观课堂真实性考核的多层级对齐工程。[[Argument_Biggs_1999_HERD\|(Biggs, 1999, pp. 63–66)]]; [[Argument_Bouckaert_2023_OECD\|(Bouckaert, 2023, pp. 6–8)]]
+> 建构性对齐（Constructive Alignment）是 Biggs 提出的课程与评价系统设计原则。“建构性”指学习者通过主动开展认知与实践活动[[Constructed Knowledge\|建构知识]]意义；“对齐”指教育者围绕预期理解，在课程目标（Intended [[Learning Outcomes]], ILOs）、教学／学习活动（[[Teaching and Learning Activities\|teaching/learning activities]], TLAs）与评估任务（Assessment Tasks, ATs）之间建立内在一致的建构性反馈回路。[[OECD]] 报告进一步将其拓展为涵盖宏观国家资格框架、中观专业全课程架构与微观课堂真实性考核的多层级对齐工程。[[Argument_Biggs_1999_HERD\|(Biggs, 1999, pp. 63–66)]]; [[Argument_Bouckaert_2023_OECD\|(Bouckaert, 2023, pp. 6–8)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 建构性对齐把教育过程视为相互作用的生态系统，用同一组可观察的认知动词（如分析、评价、创新设计、批判假设）统整预期结果、学习经历与评价载体。
@@ -95,7 +97,7 @@ updated: 2026-11-15
 > | **分析对象** | 课程目标、学习活动与评估之间的系统关系 | 学习结果的结构复杂性阶梯 | 学生在具体任务中采用的学习方式 | 学生表现与预设质量标准之间的达标关系 |
 > | **核心问题** | 目标、教学与考核是否要求学生开展同一种认知活动 | 学生的理解处于何种结构层次 | 学生如何组织、提取和应用信息 | 学生是否达到目标，以及达到何种质量水平 |
 > | **在课程中的功能** | 统筹协调整个课程与评价系统 | 提供表述分层目标动词的阶梯工具 | 评估教学环境对学生心智加工方式的诱发效应 | 把目标动词转化为具体的评分准则与量规 |
-> | **边界局限** | 不能替代学科内容的价值选择 | 不能决定课程各部分是否系统一致 | 不能直接给出具体的教学设计方案 | 不能自动生成相匹配的学习活动 |
+> | **边界局限** | 不能替代学科内容的价值选择 | 不能决定课程各部分是否系统一致 | 不能直接给出具体的[[Instructional Design\|教学设计]]方案 | 不能自动生成相匹配的学习活动 |
 
 ---
 

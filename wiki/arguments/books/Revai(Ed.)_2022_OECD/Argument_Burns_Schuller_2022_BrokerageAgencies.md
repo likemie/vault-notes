@@ -7,9 +7,9 @@ title: "Argument_Burns_Schuller_2022_BrokerageAgencies"
 argument_key: "Argument_Burns_Schuller_2022_BrokerageAgencies"
 argument_display_title: "History and evolution of brokerage agencies in education"
 argument_kind: "book-chapter"
-argument_related_count: 96
-argument_related_level: 9
-argument_related_stars: "💎💎💎"
+argument_related_count: 100
+argument_related_level: 10
+argument_related_stars: "💎💎💎⭐"
 argument_related_color: "#fecdd3"
 authors:
   - "[[Tracey Burns|Burns, T.]]"
@@ -59,6 +59,7 @@ related_concepts:
   - "[[Metacognition]]"
   - "[[Primary and Secondary Documents]]"
   - "[[Teaching Assistant]]"
+  - "[[Teacher Qualifications]]"
   - "[[Policy Mobility]]"
   - "[[Internal Validity]]"
   - "[[Publication Bias]]"
@@ -76,6 +77,7 @@ related_concepts:
   - "[[Incubation]]"
   - "[[Emergence]]"
   - "[[Performance Indicators]]"
+  - "[[Learning Outcomes]]"
   - "[[Operationalization]]"
 related_theories:
   - "[[Complexity Theory]]"
@@ -116,6 +118,7 @@ related_facts:
   - "[[Education Media Centre]]"
   - "[[Centre for the Use of Research and Evidence in Education]]"
   - "[[EU]]"
+  - "[[European Education]]"
   - "[[Education in Europe]]"
   - "[[Department for Education]]"
   - "[[Sutton Trust]]"
@@ -133,6 +136,7 @@ related_facts:
   - "[[Centre for Educational Research and Innovation]]"
   - "[[Institute of Education Sciences]]"
   - "[[No Child Left Behind Act 2001]]"
+  - "[[National Institute of Education]]"
   - "[[European Commission]]"
   - "[[Skills Toward Employment and Productivity]]"
   - "[[Achieve]]"
@@ -141,7 +145,7 @@ sources:
   - "[[books/Revai(Ed.)_2022_OECD/Ch03_Burns_Schuller_2022|Ch03_Burns_Schuller_2022]]"
 status: draft
 created: 2026-09-12
-updated: 2026-11-15
+updated: 2026-12-05
 ---
 ---
 
@@ -269,7 +273,7 @@ updated: 2026-11-15
 >
 > - **2010–2011 年 — 欧洲协作网络的实践维度扩充**
 >
->   [[EU|欧洲联盟]]委员会最初资助的欧洲教育循证政策项目（Evidence Informed Policy in Education in Europe, EIPEE 2010–2011）完全针对政策制定；直到 2011 年正式扩充为涵盖实践维度的欧洲教育证据知情政策与实践网络（Evidence Informed Policy and Practice in [[Education in Europe]], [[EU Evidence-Informed Education Policy Initiatives\|EIPPEE]]），明确将教师实践确立为不可或缺的核心支柱。（Gough et al., 2011; pp. 57–58）
+>   [[EU|欧洲联盟]]委员会最初资助的[[European Education|欧洲教育]]循证政策项目（Evidence Informed Policy in Education in Europe, EIPEE 2010–2011）完全针对政策制定；直到 2011 年正式扩充为涵盖实践维度的欧洲教育证据知情政策与实践网络（Evidence Informed Policy and Practice in [[Education in Europe]], [[EU Evidence-Informed Education Policy Initiatives\|EIPPEE]]），明确将教师实践确立为不可或缺的核心支柱。（Gough et al., 2011; pp. 57–58）
 >
 > - **2011 年起 — 实践工具包的大范围普及与下沉**
 >
@@ -288,7 +292,7 @@ updated: 2026-11-15
 
 > [!tension] 基层实践下沉 vs 政策制定者“自我脱责”
 > - **基层实践承受过度压力** 政策部门将大量资金与期望集中倾斜于学校一线，要求教师严格依照实证依据改进教学，却往往忽视了基层教师普遍面临的时间匮乏与精力透支困境。
-> - **政策制定者的系统性脱责** 政策决策本身却逐渐脱离了循证审视的视野。实际上，政策部门掌握着全系统的调控方向、考核问责框架设计、教师资格认证与准入标准制定，以及科研经费配置等关键权力；如果政策决策本身不讲究证据支撑、未能自上而下提供制度保障，仅凭一线教师的单打独斗，绝不可能推动全系统的根本变革。（p. 58）
+> - **政策制定者的系统性脱责** 政策决策本身却逐渐脱离了循证审视的视野。实际上，政策部门掌握着全系统的调控方向、考核问责框架设计、[[Teacher Qualifications|教师资格]]认证与准入标准制定，以及科研经费配置等关键权力；如果政策决策本身不讲究证据支撑、未能自上而下提供制度保障，仅凭一线教师的单打独斗，绝不可能推动全系统的根本变革。（p. 58）
 
 > [!sub-claim] 3. 法规通胀与信息噪音引发实践主体防御性闭门，知识采纳依赖于以社会互动为核心的三维支柱
 
@@ -421,7 +425,7 @@ updated: 2026-11-15
 > | 机构名称与国别 | 创立背景与治理属性 | 2022 年存续状态 | 存续或夭折的核心制度根源 | 对中介长效治理的学理启示 |
 > |---|---|---|---|---|
 > | **美国有效干预清算中心（[[What Works Clearinghouse\|WWC]]）**<br>（美国） | 联邦[[Institute of Education Sciences\|教育科学研究院]]（Institute of Education Sciences, IES）设立，由专业研究机构竞标承包运营 | **持续活跃** | 依托《不让一个孩子掉队法》（[[No Child Left Behind Act 2001\|No Child Left Behind Act]], NCLB）及后续《每一个学生成功法》（Every Student Succeeds Act, ESSA）等联邦法案的法定授权与经常性强制预算，建立严格的随机对照试验准入审查标准。 | 法律强制授权与法定预算保障是抵御政党轮替冲击的根本制度护城河。 |
-> | **循证政策与实践信息协同中心（[[EPPI-Centre]]）**<br>（英国） | 伦敦大学学院教育研究院（University College London Institute of Education, UCL IoE）社会科学研究部下设学术中心 | **持续活跃** | 根植于顶尖[[Research Universities\|研究型大学]]的深厚学术共同体，采用多元竞争性研究课题基金与国际咨询委托模式，不单纯依附单一政府资助。 | 大学依托型实体具备更强的学术自治韧性与多元化资金对冲能力。 |
+> | **循证政策与实践信息协同中心（[[EPPI-Centre]]）**<br>（英国） | 伦敦大学学院教育研究院（University College London [[National Institute of Education\|Institute of Education]], UCL IoE）社会科学研究部下设学术中心 | **持续活跃** | 根植于顶尖[[Research Universities\|研究型大学]]的深厚学术共同体，采用多元竞争性研究课题基金与国际咨询委托模式，不单纯依附单一政府资助。 | 大学依托型实体具备更强的学术自治韧性与多元化资金对冲能力。 |
 > | **最佳证据综合（[[Best Evidence Synthesis\|BES]]）**<br>（新西兰） | 新西兰教育部内部直属设立并全额资助的常设项目处室 | **职能收缩** | 早期开创“手把手指导”的迭代综合模式；后因执政党更替与部委优先事项转移，官方彻底终止了对新证据综合报告的专项资助，现仅通过转化视频展示既有证据。 | 深度嵌入部委虽能保障政策对齐，但极易随部委领导层变更而被迅速边缘化。 |
 > | **[[Canadian Council on Learning\|加拿大终身学习委员会]]（CCL）**<br>（加拿大） | 联邦政府出资设立的全国性独立非营利机构，横跨联邦与各省 | **彻底关停** | 虽保持运营独立，但高度依赖联邦政府单一财政拨款；在经历联邦政党更迭及省际教育主权管辖权博弈后，联邦财政拨款被直接撤销导致解散。 | 联邦制国家跨行政区划中介机构若缺乏稳定的法定资金协议，极易在政党博弈中被抛弃。 |
 > | **丹麦教育研究清算中心（[[Danish Clearinghouse for Educational Research\|Danish Clearinghouse]]）**<br>（丹麦） | 丹麦教育部与奥胡斯大学合作设立的国家级证据清算枢纽 | **彻底关停（2017年）** | 长期依托政府 2–3 年期的短期专项合同拨款维持运营；2017 年新一届政府调整科研资助方向，未再续签资助合同，机构被迫关闭。 | 缺乏长期制度性预算承诺的短期财政资助模式，是中介机构夭折的核心体制杀手。 |
@@ -518,7 +522,7 @@ updated: 2026-11-15
 
 > [!warning] 自述局限
 > - **样本局限于[[OECD\|经合组织]]发达经济体** 经验材料主要植根于欧美成熟教育系统的演化样本，对广大非 OECD 成员国、转型期国家及全球南方系统在中介机构设立与[[Evidence-Informed Practice\|证据知情实践]]中的独特情境与体制挑战涉及不足。（p. 68）
-> - **中介影响力的系统评估指标仍显匮乏** 尽管对中介机构进行科学化成效评估至关重要，但当前学界关于如何精准测度中介机构对复杂政策议程及课堂长效学习成果的实质增值贡献，依然缺乏公认成熟的[[Operationalization\|操作化]]指标工具。（pp. 64–65, 68）
+> - **中介影响力的系统评估指标仍显匮乏** 尽管对中介机构进行科学化成效评估至关重要，但当前学界关于如何精准测度中介机构对复杂政策议程及课堂长效[[Learning Outcomes|学习成果]]的实质增值贡献，依然缺乏公认成熟的[[Operationalization\|操作化]]指标工具。（pp. 64–65, 68）
 > - **微观人际信任机制在宏观比较中难以穷尽** 知识采纳高度依赖人际网络、个性特征与情感信任，但宏观制度演进分析难以对微观现场复杂的非正式社会互动开展细致入微的[[Ethnography\|民族志]]刻画。（pp. 59–60）
 
 ---

@@ -10,7 +10,7 @@ subtype: policy
 region: australia
 fact_region: "australia"
 fact_kind: "policy"
-fact_related_count: 20
+fact_related_count: 21
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dbeafe"
@@ -23,6 +23,7 @@ tags:
   - theme/accountability
 related_concepts:
   - "[[Initial Teacher Training]]"
+  - "[[Learning Outcomes]]"
   - "[[School Leadership]]"
   - "[[Effective Teaching]]"
   - "[[Classroom Management]]"
@@ -51,7 +52,7 @@ related_instruments: []
 confidence: high
 status: completed
 created: 2026-06-06
-updated: 2026-11-19
+updated: 2026-12-05
 ---
 
 > [!policy-context] 政策背景
@@ -72,7 +73,7 @@ updated: 2026-11-19
 > - **约束方式** 标准化课程规范、毕业生教师标准（1.1和1.2）强制对齐，并与大学绩效资金拨付强制挂钩。([[Argument_Skourdoumbis_2024_AER\|Skourdoumbis & Rowe, 2024, pp. 5–6, p. 11]])
 
 > [!citation-card] 关键条文
-> “[[Australian Institute for Teaching and School Leadership\|澳大利亚教学与学校领导力协会]]将‘核心内容’作为附表添加到认证标准和程序中。该附表应描述初始教师教育项目应教授的内容和应达到的学习成果。”([[Argument_Skourdoumbis_2024_AER\|Skourdoumbis & Rowe, 2024, p. 5]])
+> “[[Australian Institute for Teaching and School Leadership\|澳大利亚教学与学校领导力协会]]将‘核心内容’作为附表添加到认证标准和程序中。该附表应描述初始教师教育项目应教授的内容和应达到的[[Learning Outcomes|学习成果]]。”([[Argument_Skourdoumbis_2024_AER\|Skourdoumbis & Rowe, 2024, p. 5]])
 > 
 > “The Australian Institute for Teaching and [[School Leadership]] to add ‘core content’ as a schedule to the Accreditation Standards and Procedures. The schedule should describe what initial teacher education programs should Teach and the learning outcomes that should be achieved.” (Australian Government, 2023, p. 17)
 

@@ -11,7 +11,7 @@ subtype: program
 region: global
 fact_region: "global"
 fact_kind: "program"
-fact_related_count: 25
+fact_related_count: 27
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
@@ -48,9 +48,11 @@ related_facts:
   - "[[EU]]"
   - "[[UNESCO Institute for Statistics]]"
   - "[[International Indicators of Education Systems]]"
+  - "[[International Standard Classification of Education]]"
   - "[[Lisbon Strategy]]"
   - "[[European Commission]]"
   - "[[UN Sustainable Development Goals]]"
+  - "[[Council of Europe]]"
   - "[[Education at a Glance]]"
   - "[[Global Education Monitoring Report]]"
   - "[[Eurydice]]"
@@ -59,7 +61,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-21
-updated: 2026-11-19
+updated: 2026-12-05
 ---
 
 ---
@@ -80,7 +82,7 @@ updated: 2026-11-19
 
 > [!policy-design] 方案设计
 > - **采集维度** 涵盖各学段入学人数、毕业生规模、按年龄与性别的在读人口分布、教职工数量、师生比及详细的公共与私人教育财政支出。
-> - **技术基准** 严格依循[[International Education|国际教育]]标准分类法（ISCED）进行学段映射，由三方联合编制发布《UOE 数据收集操作手册》（UOE Data Collection Manual）。
+> - **技术基准** 严格依循[[International Education|国际教育]]标准分类法（[[International Standard Classification of Education|ISCED]]）进行学段映射，由三方联合编制发布《UOE 数据收集操作手册》（UOE Data Collection Manual）。
 > - **数据流转机制** 各国国家统计局或教育部每年只需填写一套电子数据表格（UOE Questionnaires），经统一清洗校验后存入中央数据库供三方机构直接调用。[[Argument_Grek_2009_JEdPolicy|(Grek, 2009, pp. 32–33)]]
 
 > [!citation-card] 欧洲决策官员论 UOE 数据集在超国家治理中的核心支撑
@@ -103,7 +105,7 @@ updated: 2026-11-19
 > [!actor-grid] 实施协同矩阵
 > - **协调与技术处理方** 经合组织教育局（OECD INES 团队），主导技术规程研制、数据逻辑核查与数据库维护。[[Argument_Grek_2009_JEdPolicy|(Grek, 2009, p. 32)]]
 > - **全球监测应用方** 联合国教科文组织统计研究所（UIS），负责将非 OECD/非欧盟的发展中国家数据对齐至全球基准。
-> - **区域治理应用方** 欧盟统计局（Eurostat）与欧洲委员会教育文化总司，负责欧洲指标提取与成员国财政审计。[[Argument_Grek_2009_JEdPolicy|(Grek, 2009, pp. 32–33)]]
+> - **区域治理应用方** 欧盟统计局（Eurostat）与[[Council of Europe|欧洲委员会]]教育文化总司，负责欧洲指标提取与成员国财政审计。[[Argument_Grek_2009_JEdPolicy|(Grek, 2009, pp. 32–33)]]
 > - **数据报送方** 各国国家教育部统计处或国家统计局常设联络官。
 
 ---

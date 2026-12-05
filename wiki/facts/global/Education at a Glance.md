@@ -9,7 +9,7 @@ subtype: program
 region: global
 fact_region: "global"
 fact_kind: "program"
-fact_related_count: 32
+fact_related_count: 33
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#ede9fe"
@@ -48,6 +48,7 @@ related_persons:
 related_facts:
   - "[[OECD]]"
   - "[[International Indicators of Education Systems]]"
+  - "[[International Standard Classification of Education]]"
   - "[[IEA]]"
   - "[[PISA]]"
   - "[[International Adult Literacy Survey]]"
@@ -58,12 +59,12 @@ related_arguments:
   - "[[Argument_Gorur_2014_Discourse]]"
   - "[[Argument_Steiner-Khamsi_2024_CE]]"
   - "[[Argument_Grek_2009_JEdPolicy]]"
-  - "[[Argument_Morgan_Shahjahan_2014_CE]]"
   - "[[Argument_Ertl_2006_ORE]]"
+  - "[[Argument_Morgan_Shahjahan_2014_CE]]"
 confidence: high
 status: active
 created: 2026-05-01
-updated: 2026-11-21
+updated: 2026-12-05
 ---
 
 ---
@@ -90,7 +91,7 @@ updated: 2026-11-21
 >   - **维度 B：教育投入的财务与人力资源（Financial and Human Resources）** 教育支出占国内生产总值（GDP）比重、各学段生均公共与私人支出、教育经费来源与转移支付结构。
 >   - **维度 C：教育参与、入学与升学（Access, Participation and Progression）** 早期幼儿教育普及率、义务教育在读率、国际留[[Student Mobility|学生流动]]与跨学段留存率。
 >   - **维度 D：学习环境与学校组织（Learning Environment and Organisation）** 法定教学时间安排、教师法定与实际薪资水平、[[Class Size|班级规模]]与生师比、学校教学与管理自主权。[[Argument_Gorur_2014_Discourse|(Gorur, 2014, p. 9)]]
-> - **实施控制与口径统约** 依托[[International Education|国际教育]]标准分类（ISCED）对各国学制进行再编码，通过跨国数据核验与工作组同行质询，消除各国原始统计的口径偏差。
+> - **实施控制与口径统约** 依托[[International Education|国际教育]]标准分类（[[International Standard Classification of Education|ISCED]]）对各国学制进行再编码，通过跨国数据核验与工作组同行质询，消除各国原始统计的口径偏差。
 
 > [!citation-card] OECD 官方对《教育概览》权威定位的表述
 > 《教育概览》是获取关于全球教育现状精准、可靠与切合政策实际信息的最权威来源。[[Argument_Gorur_2014_Discourse|(OECD, 2012, cited in Gorur, 2014, p. 4)]]

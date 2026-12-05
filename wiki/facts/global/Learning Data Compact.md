@@ -10,9 +10,9 @@ subtype: program
 region: "global"
 fact_region: "global"
 fact_kind: "program"
-fact_related_count: 19
-fact_related_level: 1
-fact_related_stars: "⭐"
+fact_related_count: 20
+fact_related_level: 2
+fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
 period: "2021–至今"
 initiator_organization: "UNESCO, UNICEF & World Bank"
@@ -25,6 +25,7 @@ tags:
 related_concepts:
   - "[[Data Infrastructure]]"
   - "[[Learning Crisis]]"
+  - "[[Learning Outcomes]]"
   - "[[Commensuration]]"
   - "[[Governing by Numbers]]"
   - "[[Policy Brokerage]]"
@@ -51,7 +52,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-12
-updated: 2026-10-26
+updated: 2026-12-05
 ---
 
 ---
@@ -68,7 +69,7 @@ updated: 2026-10-26
 ---
 
 > [!claim] 核心干预／机制假说
-> 通过三大核心国际组织统筹资金、协调测验工具（如结合 [[Multiple Indicator Cluster Surveys\|MICS]]、[[PASEC]]、[[SACMEQ]] 及国家自主评估）并提供统一方法论技术规范，消除跨机构数据割裂，实现对全球南方所有学龄儿童学习成果的定期普查与跨国[[Commensuration\|通约]]。[[Argument_Steiner-Khamsi_2024_CE\|(Steiner-Khamsi, Martens, et al., 2024, p. 546)]]
+> 通过三大核心国际组织统筹资金、协调测验工具（如结合 [[Multiple Indicator Cluster Surveys\|MICS]]、[[PASEC]]、[[SACMEQ]] 及国家自主评估）并提供统一方法论技术规范，消除跨机构数据割裂，实现对全球南方所有学龄儿童[[Learning Outcomes|学习成果]]的定期普查与跨国[[Commensuration\|通约]]。[[Argument_Steiner-Khamsi_2024_CE\|(Steiner-Khamsi, Martens, et al., 2024, p. 546)]]
 
 > [!policy-design] 方案设计
 > - **项目目标** 确保到 2030 年所有低收入和中等收入国家至少开展两次具备国际可比性的大规模学生学业评估。

@@ -10,9 +10,9 @@ subtype: organization
 region: global
 fact_region: "global"
 fact_kind: "organization"
-fact_related_count: 107
-fact_related_level: 10
-fact_related_stars: "💎💎💎⭐"
+fact_related_count: 112
+fact_related_level: 11
+fact_related_stars: "💎💎💎⭐⭐"
 fact_related_color: "#fecdd3"
 org_type: specialized-un-agency
 headquarters: "巴黎（法国）"
@@ -36,6 +36,7 @@ related_concepts:
   - "[[Performance Indicators]]"
   - "[[Learning Crisis]]"
   - "[[Sustainability Education]]"
+  - "[[Inclusive Education]]"
   - "[[Generative Artificial Intelligence]]"
   - "[[Epistemic Agency]]"
   - "[[Output-Oriented Governance]]"
@@ -86,6 +87,8 @@ related_persons:
   - "[[David Coleman]]"
   - "[[Robert Arnove]]"
   - "[[Claudio de Moura Castro]]"
+  - "[[Frances Vavrus]]"
+  - "[[Lesley Bartlett]]"
   - "[[Fazal Rizvi]]"
   - "[[Bob Lingard]]"
   - "[[Carlos Alberto Torres]]"
@@ -115,7 +118,9 @@ related_facts:
   - "[[International Monetary Fund]]"
   - "[[Learning Data Compact]]"
   - "[[Global Education Cooperation Mechanism]]"
+  - "[[International Standard Classification of Education]]"
   - "[[International Baccalaureate Nutritional Science Course]]"
+  - "[[Organisations of the World of Work]]"
   - "[[1960 Bellagio Conference]]"
   - "[[SDG 4 High-Level Steering Committee]]"
   - "[[Global Partnership for Education]]"
@@ -141,7 +146,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-12
-updated: 2026-11-20
+updated: 2026-12-05
 ---
 
 > [!claim] 核心定位
@@ -192,7 +197,7 @@ updated: 2026-11-20
 >   教科文组织从全民教育监测者转为[[Sustainability Education|可持续发展教育]]目标的全球协调中枢，并推动全球教育治理的焦点从入学率转向实质性学习质量。[[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, pp. 541, 545)]]
 >
 >   - **2000** 4 月在达喀尔主持召开世界教育论坛，力图扭转经合组织 [[Development Assistance Committee|DAC]] 报告带来的议程收缩，通过《[[Dakar Framework for Action|达喀尔行动纲领]]》确立涵盖早期儿童保育、全纳优质初等教育、生活技能、成人识字率提升 50%、性别平等与教育质量的六大目标；但事实上被迫向经合组织 DAC 妥协，全盘吸纳了后者设立的 2015 年普及与 2005 年性别目标。数月后联合国千年峰会技术官僚闭门提炼 [[Millennium Development Goals|MDGs]] 时再次将达喀尔六大目标边缘化，退回经合组织的两项初等教育指标。[[Argument_King_2007_CE|(King, 2007, pp. 384–386)]]
->   - **2002** 为捍卫达喀尔六大目标的完整性，联合国教科文组织组建具备独立编辑权的团队推出旗舰年度出版物《[[Global Education Monitoring Report|全民教育全球监测报告]]》（*EFA Global Monitoring Report*，GMR），系统跟踪全球全纳教育进展，制衡世界银行同年度启动的、仅聚焦初等完成率与宏观基准的“快速通道倡议”（Fast Track Initiative，FTI）。[[Argument_King_2007_CE|(King, 2007, pp. 386–388)]]
+>   - **2002** 为捍卫达喀尔六大目标的完整性，联合国教科文组织组建具备独立编辑权的团队推出旗舰年度出版物《[[Global Education Monitoring Report|全民教育全球监测报告]]》（*EFA Global Monitoring Report*，GMR），系统跟踪全球[[Inclusive Education|全纳教育]]进展，制衡世界银行同年度启动的、仅聚焦初等完成率与宏观基准的“快速通道倡议”（Fast Track Initiative，FTI）。[[Argument_King_2007_CE|(King, 2007, pp. 386–388)]]
 >   - **2006** 《[[Global Education Monitoring Report|全民教育全球监测报告]]》（*EFA Global Monitoring Report 2006*）显示，多数依赖西方外援与[[International Monetary Fund|国际货币基金组织]]／世界银行结构调整贷款的发展中国家未能如期达成 2005 年性别均等与基础教育普及指标；不依赖西方外援、顶住私有化浪潮的古巴则凭借国家组织动员与人道主义优先保障率先实现优质普及基础教育，印证教育公共属性依赖于主权国家的实质政治承诺。[[Argument_Rust_2009_Reflections|(UNESCO, 2006, cited in Rust et al., 2009, p. 134)]]
 >   - **2013 / 2014** 全球监测报告《教学与学习：实现全员质量》首次系统界定全球学习危机：至少 2.5 亿学龄儿童在接受数年基础教育后仍无法读写简单句子或完成基础运算（其中 1.3 亿已完成四年小学学业），每年造成约 1,290 亿美元的教育财政浪费。报告指出入学普及若不伴随教学质量提升，弱势群体将面临在校却无所获的隐性失学，这也成为世界银行等机构研制 Teach 等[[Classroom Observation|课堂观察]]工具的宏观问题起点。[[Argument_WorldBank_2019_Teach|(World Bank Group, 2019, p. 2)]]
 >   - **2015** 仁川世界教育论坛通过《教育 2030 行动框架》，教科文组织被联合国大会指定为 SDG 4 的全球牵头与协调机构。[[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, p. 545)]]
@@ -217,7 +222,7 @@ updated: 2026-11-20
 > [!pathways] 业务运行机制
 > - **议程设置** 依托全球多边民主协商程序，确立涵盖“全民普及、性别平等、教师发展、绿色教育变革与高等教育文凭跨国互认”的综合发展议程。
 > - **研究与开发** 融合规范哲学思辨与实证统计，由 UIS 负责全球统计口径标准化，由 IIEP 负责国别政策诊断规划，由巴黎总部组织跨学科国际委员会起草战略宣言。
-> - **质量控制与透明度** 实行严谨的政府间条约草拟规程、国际教育标准分类（International Standard Classification of Education，ISCED）修订审定程序及内部监督服务处（Internal Oversight Service，IOS）全覆盖项目审查。
+> - **质量控制与透明度** 实行严谨的政府间条约草拟规程、[[International Standard Classification of Education|国际教育标准分类]]（International Standard Classification of Education，ISCED）修订审定程序及内部监督服务处（Internal Oversight Service，IOS）全覆盖项目审查。
 
 ---
 
@@ -303,12 +308,12 @@ updated: 2026-11-20
 > > 围绕达喀尔全民教育六大目标与联合国千年发展目标两项指标之间的理念张力与政治博弈。[[Argument_King_2007_CE|(King, 2007, pp. 384–388)]]
 > >
 > > - **教科文组织全纳人文主义视角** 坚守受教育权作为不可分割的普遍人权，主张涵盖早期保育、成人扫盲、生活技能与教育质量的整体生态；批评多边出资机构主导的 MDGs 将教育狭隘窄化为孤立的小学入学率，不仅割裂了教育与生产性经济增长的联系，更导致中高等教育严重失血。
-> > - **多边出资机构技术效率视角** 辩称资源稀缺情境下必须集中攻克最底层的普及初等教育与消除性别差距；极简的量化指标具有极强的国际政治号召力与审计可行性，便于动员官方发展援助（ODA）并开展跨国监督。
+> > - **多边出资机构技术效率视角** 辩称资源稀缺情境下必须集中攻克最底层的普及初等教育与消除性别差距；极简的量化指标具有极强的国际政治号召力与审计可行性，便于动员官方发展援助（[[Organisations of the World of Work|ODA]]）并开展跨国监督。
 >
 > > [!axis] 宏观统计跨国可比性预设 vs 地方扫盲实践与还原主义偏好
 > > 围绕教科文组织全球监测报告的宏观量化指标是否掩盖地方[[Heterogeneity|异质性]]的争论。
 > >
-> > - **批判与微观人类学视角（瓦夫鲁斯与巴特利特）** 指出教科文组织《全民教育全球监测报告》（2006）广泛宣示女性识字具有普适发展效应，但各国对识字的定义与测度标准差异巨大，单纯依赖宏观指标容易使用缺乏真实可比性的数据；统计研究所（UIS）官员亦承认，国际机构对还原主义统计的偏好构成了重视复杂地方情境的根本障碍。[[Argument_Vavrus_2006_CICE|(UNESCO, 2006; Vavrus & Bartlett, 2006, pp. 95–96, 99)]]
+> > - **批判与微观人类学视角（[[Frances Vavrus|瓦夫鲁斯]]与[[Lesley Bartlett|巴特利特]]）** 指出教科文组织《全民教育全球监测报告》（2006）广泛宣示女性识字具有普适发展效应，但各国对识字的定义与测度标准差异巨大，单纯依赖宏观指标容易使用缺乏真实可比性的数据；统计研究所（UIS）官员亦承认，国际机构对还原主义统计的偏好构成了重视复杂地方情境的根本障碍。[[Argument_Vavrus_2006_CICE|(UNESCO, 2006; Vavrus & Bartlett, 2006, pp. 95–96, 99)]]
 > > - **宏观多边监测立场** 辩称跨国宏观指标虽然存在粗略性，但为全球动员教育资源、追踪可持续发展目标提供了不可或缺的统一标尺与问责依据。
 >
 > > [!citation-card] 琼斯与科尔曼论《德洛尔报告》作为教科文组织应对南北夹击的地缘政治反击

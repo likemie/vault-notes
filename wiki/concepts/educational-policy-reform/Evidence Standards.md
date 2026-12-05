@@ -119,7 +119,7 @@ related_instruments:
 confidence: high
 status: draft
 created: 2026-09-13
-updated: 2026-11-15
+updated: 2026-12-05
 ---
 
 ---
@@ -277,7 +277,7 @@ updated: 2026-11-15
 ---
 
 > [!concept-proposition] 命题六｜分级证据框架通过将法定拨款与方法学层级深度锚定实现教育科研供给侧治理
-> **循证资助手段与分级证据标准架构** 探讨如何通过联邦法定证据分级与竞争性资助挂钩，倒逼教育干预研发者采用严谨因果设计，驱动教育科研从名义概念走向真实实践效用。
+> **循证资助手段与分级证据标准架构** 探讨如何通过联邦法定证据分级与竞争性资助挂钩，促使教育干预研发者采用严谨因果设计，驱动教育科研从名义概念走向真实实践效用。
 
 > [!claim] [[Robert Slavin\|Slavin, R.]] E.
 > **法定证据分级与资金手段驱动的科研供给侧改革** 美国《[[No Child Left Behind Act 2001\|不让一个孩子掉队法案]]》（NCLB 2001）虽 110 次提及“[[Scientifically Based Research\|基于科学的研究]]”，但因缺乏清晰法定定义与执行机制，导致大量未经严格检验的干预项目泛滥。相比之下，《[[Every Student Succeeds Act\|每个学生成功法]]案》（ESSA 2015）首次确立四级法定证据标准（TIER 1 强证据、Tier 2 中等证据、Tier 3 有前景、Tier 4 正在评估），并将[[Education Innovation and Research\|教育创新与研究计划]]（EIR/i3）及一类学校（[[Title I of the Elementary and Secondary Education Act\|Title I]]）改进资金直接与证据层级挂钩。这一分级标准结合独立标准化测验、至少 12 周周期、第三方评估等硬约束，有效终结了“研发者自编测验与短期实验虚高效应量”的乱象，推动教育实践建立在真正经受住因果检验的实证方案之上。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, pp. 22–26)]]
@@ -293,7 +293,7 @@ updated: 2026-11-15
 > | **多维卓越治理命题** | 走出单一因果控制迷思，以构件解构、成本核算、通用工具与社会公平重构标准 | 国家级科研资助导向与各级学区规模化循证采购 | [[Mark Schneider]]; [[Argument_Bangs_2022_PerspectivesOnResearch\|Bangs et al. (2022, pp. 206–209)]] |
 > | **测量独立与过程规范命题** | 严禁自编测验、锚定高利害国家统考、方案预注册并整合实施过程评估 | 国家级试验资助体系构建、防范研发者自评偏倚与效应量虚高 | [[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald and Nevill (2021)]] |
 > | **单兵研究去中心化与贝叶斯汇总命题** | 坚决否定单兵研究对政策的独立主导权，主张以贝叶斯[[Narrative Synthesis\|叙事综合]]整体证据库，杜绝统计检验机械门槛 | 国家教育科研资助与政策影响力评价改革 | [[Stephen Gorard]]; [[Argument_Gorard_2020_ROE\|Gorard et al. (2020, pp. 572–573)]] |
-> | **法定分级与资助锚定命题** | 将四级法定证据标准与竞争性资助深度绑定，以五大约束倒逼供给侧质量提升 | 联邦教育拨款、全校改革推广与 [[Evidence for ESSA]] 清算评审 | [[Robert Slavin\|罗伯特·斯莱文]]（Robert Slavin）; [[Argument_Slavin_2019_EducPsychol\|Slavin (2019)]] |
+> | **法定分级与资助锚定命题** | 将四级法定证据标准与竞争性资助深度绑定，以五大约束促使供给侧质量提升 | 联邦教育拨款、全校改革推广与 [[Evidence for ESSA]] 清算评审 | [[Robert Slavin\|罗伯特·斯莱文]]（Robert Slavin）; [[Argument_Slavin_2019_EducPsychol\|Slavin (2019)]] |
 
 ---
 
@@ -316,7 +316,7 @@ updated: 2026-11-15
 > > 争论聚焦于证据标准是否应当无条件捍卫以实验设计为核心的单一方法等级制。
 > >
 > > - **方法纯洁派（[[Argument_Slavin_2002_ER\|Slavin, 2002]]; WWC）** 坚持唯有[[Randomised Controlled Trials\|随机对照试验]]与严谨准实验才能排除因果混杂，标准妥协必然导致伪科学干预侵蚀公共教育财政。
-> > - **适切多元派（Biesta, 2007; Gorard, 2007; Gough, 2021; [[Argument_Eisenhart_Towne_2003_ER|Eisenhart & Towne, 2003]]）** 批判方法等级制的狭隘[[Epistemology\|认识论]]，强调不存在普适的最好方法，只有针对具体[[Research Question\|研究问题]]与决策风险的最适切方法；国家立法不应预设狭隘方法清单，证据标准应确立“设计与方法切合所提问题”的原则，且清算机构需吸纳质性实施过程与准实验方案。
+> > - **适切多元派（[[Argument_Berliner_2002_ER|Berliner, 2002]]; [[Argument_Eisenhart_Towne_2003_ER|Eisenhart & Towne, 2003]]; Biesta, 2007; Gorard, 2007; Gough, 2021）** 批判方法等级制的狭隘[[Epistemology\|认识论]]：[[Argument_Berliner_2002_ER|Berliner (2002)]] 指出 NCLB 逾百次用循证实践与科学研究指代随机实验，错将造桥与制药式的单一方法标准套用到受情境、高阶交互与短半衰期制约的教育科学中；其他学者进一步强调不存在普适的最好方法，只有针对具体[[Research Question\|研究问题]]与决策风险的最适切方法，国家立法应确立设计与方法切合所提问题的原则，清算机构需吸纳质性实施过程与准实验方案。
 >
 > > [!axis] 打包干预项目评级 vs 通用教学策略综合
 > > 争论围绕网络证据门户应当优先评定商业化打包方案还是提炼通用行动原则。
@@ -398,3 +398,4 @@ updated: 2026-11-15
 > - [[Argument_Slavin_2019_EducPsychol\|Slavin (2019)]] — 系统总结全美循证改革三十年经验，阐述《[[Every Student Succeeds Act\|每个学生成功法]]案》（ESSA 2015）四级法定证据标准的制度演进，提出防范[[Effect Size\|效应量]]虚高的五大方法学硬约束与 [[Evidence for ESSA]] 评价规程。
 > - [[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald and Nevill (2021)]] — 系统解构英国 [[Education Endowment Foundation\|EEF]] 前八年大规模学校 [[Randomised Controlled Trials\|RCT]] 的证据标准演进；深度剖析[[EEF Padlock Security Rating\|挂锁安全评级]]的沟通边界与统计不确定性争议，确立禁止自编测验、优先锚定国家统考（NPD）以及强制整合[[Implementation and Process Evaluation\|实施与过程评估]]（IPE）的循证标准体系。
 > - [[Argument_Eisenhart_Towne_2003_ER|Eisenhart and Towne (2003)]] — 系统辨析华盛顿成文法与国家清算平台证据标准的功能分野，深入考证卡斯尔草案、[[Education Sciences Reform Act 2002|ESRA 2002]] 与 [[What Works Clearinghouse|WWC]] 早期实施方案中的方法学博弈，揭示学术界公共质证如何推动证据标准从狭隘预设清单迈向“方法契合[[Research Question|研究问题]]”与吸纳准实验、过程[[Variable|变量]]的动态机制。
+> - [[Argument_Berliner_2002_ER|Berliner (2002)]] — 批评 NCLB 把随机实验等同于科学证据标准，以情境力量、普遍交互与短半衰期论证教育科学独特性，主张以多元方法与学者公开辩论替代单一标准。

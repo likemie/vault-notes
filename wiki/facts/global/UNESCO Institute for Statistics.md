@@ -11,7 +11,7 @@ subtype: organization
 region: global
 fact_region: "global"
 fact_kind: "organization"
-fact_related_count: 33
+fact_related_count: 38
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#dcfce7"
@@ -35,6 +35,7 @@ related_concepts:
   - "[[Commensuration]]"
   - "[[Educational Multilateralism]]"
   - "[[Religious Schools]]"
+  - "[[Learning Outcomes]]"
   - "[[International Large-Scale Assessments]]"
   - "[[Transnational Education]]"
   - "[[International Education Hubs]]"
@@ -50,7 +51,10 @@ related_facts:
   - "[[Education for All]]"
   - "[[World Bank]]"
   - "[[OECD]]"
+  - "[[International Standard Classification of Education]]"
   - "[[Global Education Monitoring Report]]"
+  - "[[Learning Metrics Task Force]]"
+  - "[[Brookings Institution]]"
   - "[[UNICEF]]"
   - "[[Multiple Indicator Cluster Surveys]]"
   - "[[Students and Teachers Accessing Tomorrow]]"
@@ -62,6 +66,7 @@ related_facts:
   - "[[IEA]]"
 related_arguments:
   - "[[Argument_Steiner-Khamsi_2024_CE]]"
+  - "[[Argument_Forestier_2017_Compare]]"
   - "[[Argument_Steiner-Khamsi_2024_UNESCO]]"
   - "[[Argument_Qu_2024_IJED]]"
   - "[[Argument_Haubrock_2026_NHB]]"
@@ -81,14 +86,14 @@ updated: 2026-12-05
 > - **官方平台与数据中心** 官方在线门户为 [UNESCO Institute for Statistics](https://uis.unesco.org/)（数据中心：[UIS Data Centre](https://data.uis.unesco.org/)），提供全球 200 余个国家和地区的教育宏观普查、教师配置及 SDG 4 指标全量公开检索。
 > - **总部地点 / 业务辐射** 总部设于加拿大蒙特利尔，为全球 200 余个国家和地区定期收集、核查并发布教育统计年报数据；UIS 数据库（UIS Databank）是联合国所有监测系统的官方统计权威来源。
 > - **法人属性与经费基础** 作为[[UNESCO|联合国教科文组织]]下设具有独立预算的一类专业统计研究所，经费由成员国缴款与多方捐助共同构成；与[[World Bank|世界银行]]、[[OECD|经合组织]]等建立数据共享与联合发布协议。
-> - **核心职责** 制定并维护[[International Education|国际教育]]标准分类法（International Standard Classification of Education，ISCED），为全球教育政策比较分析提供统一的分类口径基准，是国家间教育统计可比性的根本保障。[[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, p. 543)]]
+> - **核心职责** 制定并维护[[International Education|国际教育]]标准分类法（[[International Standard Classification of Education]]，ISCED），为全球教育政策比较分析提供统一的分类口径基准，是国家间教育统计可比性的根本保障。[[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, p. 543)]]
 
 ---
 
 > [!dev-timeline] 组织发展历程
 > - **1999 年 — 响应 EFA 数据需求而成立** [[UNESCO|联合国教科文组织]]大会批准设立 UIS，弥补[[International Education|国际教育]]统计领域数据[[Reliability|可靠性]]不足的系统性缺口；初期重点工作为在全球南方推行统一的行政统计数据收集模板。
 > - **2000–2015 年 — EFA 全球监测数据权威** 成为《[[Global Education Monitoring Report|全民教育全球监测报告]]》（EFA GMR，即后来的 [[Global Education Monitoring Report|GEMR]]）不可替代的数据供应商；主导建立全球识字率、净入学率与学校完成率的标准化统计口径。
-> - **2013–2016 年 — 联合发起学习指标工作组（LMTF）与全球学习监测联盟（GAML）** 与[[Brookings Institution|布鲁金斯学会]]普及教育中心联合设立[[Learning Metrics Task Force|学习指标工作组]]（Learning Metrics Task Force, LMTF），推动后 2015 年教育议程从入学率转向覆盖七大领域的学习质量与公平；2016 年 LMTF 结项对接 [[UN Sustainable Development Goals|SDG 4]] 后，UIS 发起全球学习监测联盟（Global Alliance to Monitor Learning, GAML）统筹系统内外学习监测，并建立学习评估目录（Catalogue of Learning Assessments），汇集各类评估技术信息以协助各国建设本土评估系统。[[Argument_Forestier_2017_Compare|(Forestier & Adamson, 2017, pp. 369–370)]]
+> - **2013–2016 年 — 联合发起[[Learning Metrics Task Force|学习指标工作组]]（LMTF）与全球学习监测联盟（GAML）** 与[[Brookings Institution|布鲁金斯学会]]普及教育中心联合设立[[Learning Metrics Task Force|学习指标工作组]]（Learning Metrics Task Force, LMTF），推动后 2015 年教育议程从入学率转向覆盖七大领域的学习质量与公平；2016 年 LMTF 结项对接 [[UN Sustainable Development Goals|SDG 4]] 后，UIS 发起全球学习监测联盟（Global Alliance to Monitor Learning, GAML）统筹系统内外学习监测，并建立学习评估目录（Catalogue of Learning Assessments），汇集各类评估技术信息以协助各国建设本土评估系统。[[Argument_Forestier_2017_Compare|(Forestier & Adamson, 2017, pp. 369–370)]]
 > - **2015 年至今 — [[UN Sustainable Development Goals|SDG 4]] 法定数据中枢** 《2030 年可持续发展议程》正式通过，UIS 被联合国统计委员会指定为 [[UN Sustainable Development Goals|SDG 4]] 全部 11 项全球监测指标的法定托管数据机构（Custodian Agency），承担对各主权国数据的质量核查与全球汇总发布职责。[[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, pp. 541, 543)]]
 
 ---
@@ -156,7 +161,7 @@ updated: 2026-12-05
 > > 官方行政普查难以穿透微观教学过程以衡量真实的认知获得。
 > >
 > > - **批评视角** UIS 传统指标偏重学校入学率、师生比与财政经费等宏观投入-产出维度，难以穿透微观课堂评估学生的实际读写算能力，催生了独立测评工具对“学习贫困”与学习危机的补充。
-> > - **统计机构应对** UIS 近年主导开发学习成果全球报告最低基准（Global Proficiency Framework），深度融合区域测评与大规模国际评估（如 [[PISA]]、[[TIMSS]]），推动行政统计向因果学习质量指标跨越。
+> > - **统计机构应对** UIS 近年主导开发[[Learning Outcomes|学习成果]]全球报告最低基准（Global Proficiency Framework），深度融合区域测评与大规模国际评估（如 [[PISA]]、[[TIMSS]]），推动行政统计向因果学习质量指标跨越。
 
 ---
 

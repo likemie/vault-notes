@@ -10,9 +10,9 @@ cssclasses:
   - person-page
 nationality: new-zealand
 person_region: "new-zealand"
-person_related_count: 213
-person_related_level: 21
-person_related_stars: "💎💎💎💎💎💎💎"
+person_related_count: 223
+person_related_level: 22
+person_related_stars: "💎💎💎💎💎💎💎⭐"
 person_related_color: "#fef3c7"
 born: "1950"
 died: ""
@@ -73,11 +73,14 @@ related_concepts:
   - "[[Technical Rationality]]"
   - "[[Reliability]]"
   - "[[Neoliberalism]]"
+  - "[[Hypothesis]]"
   - "[[Critical Thinking]]"
+  - "[[Blind Spot in Observation]]"
   - "[[Pragmatic Paradigm]]"
   - "[[Reform Pedagogy]]"
   - "[[Variable]]"
   - "[[Automated Data Extraction]]"
+  - "[[Inductive Teaching]]"
   - "[[Cult of the Guru]]"
   - "[[Scaffolding]]"
   - "[[Document]]"
@@ -106,6 +109,7 @@ related_concepts:
   - "[[Effective Factor Bundle]]"
   - "[[History Didactics]]"
   - "[[Domain Specificity]]"
+  - "[[Didactic Analysis]]"
   - "[[Democratic Education]]"
   - "[[Dependent Variable]]"
   - "[[Cargo Cult Science]]"
@@ -132,10 +136,10 @@ related_methods:
   - "[[Effect Size]]"
   - "[[Analytic Framework]]"
   - "[[Comparative Meta-synthesis]]"
+  - "[[Common Language Effect Size]]"
   - "[[In-depth Interview]]"
   - "[[Practitioner Enquiry]]"
   - "[[Fixed-Effect Model]]"
-  - "[[Common Language Effect Size]]"
   - "[[Standard Error]]"
   - "[[Random-Effects Model]]"
   - "[[Statistical Significance]]"
@@ -155,6 +159,9 @@ related_persons:
   - "[[Herbert Walberg]]"
   - "[[John Biggs]]"
   - "[[Thomas Nordahl]]"
+  - "[[Christian Wolff]]"
+  - "[[Wolfgang Beywl]]"
+  - "[[Klaus Zierer]]"
   - "[[Hans Anand Pant]]"
   - "[[Pierre-Jérôme Bergeron]]"
   - "[[Ivan Snook]]"
@@ -176,6 +183,7 @@ related_arguments:
   - "[[Argument_Hattie_2010_NZJES]]"
   - "[[Argument_Grace_2010_NZJES]]"
   - "[[Argument_Meyer_2014_InterpretingData]]"
+  - "[[Argument_Beywl_Zierer_2014_TranslationAndRevision]]"
   - "[[Argument_Fredens_2015_Paideia]]"
   - "[[Argument_Steiner-Khamsi_2024_CE]]"
   - "[[Argument_Kalmendal_2025_PsyArXiv]]"
@@ -231,6 +239,7 @@ related_facts:
   - "[[Australian Council for Educational Research]]"
   - "[[Cognition Education]]"
   - "[[New Zealand National Standards]]"
+  - "[[German Translation of Visible Learning]]"
   - "[[Education Endowment Foundation]]"
   - "[[Danish Public School Reform]]"
   - "[[Department for Education]]"
@@ -238,6 +247,7 @@ related_facts:
   - "[[No Child Left Behind Act 2001]]"
   - "[[Victorian HITS and Literacy Toolkit]]"
   - "[[Visible Learning Branding and Global Influences]]"
+  - "[[Dimensions]]"
   - "[[COACTIV]]"
   - "[[OECD]]"
 related_instruments:
@@ -386,12 +396,12 @@ updated: 2026-12-05
 > [!citation-card] 特哈特论终结教学圣杯神话与修补金字塔隐喻
 > 既然他的超级分析同时支持了[[Stability vs. Variability Dilemma|稳定性假说]]与变异性假说，显而易见的是，哈蒂事实上并没有找到研究学校、教学与教师的圣杯。与此相反，他正在极其辛劳地建造一座庞大的金字塔：一方面，它稳固矗立，已经具有相当的宽度与高度以及相对稳定的形态，自然无法被轻易搬移；但另一方面，这座金字塔的某些部分在不断被修复，而且最重要的是，在所有维度上不断被扩建。[[Argument_Terhart_2011_JCS|(Terhart, 2011, pp. 436–437)]]
 >
-> *Since his mega-analysis supports the stability and the variability hypotheses as well, it is obvious that Hattie in fact has not found the Holy Grail of research on schooling, teaching, and teachers. Instead of this he intensely labours on a very large pyramid, which on the one hand is firmly placed, already has a considerable width and height and a rather stable form... However, on the other hand, the pyramid is constantly restored in some parts and—above all—constantly extended in all its dimensions.*
+> *Since his mega-analysis supports the stability and the variability [[Hypothesis|hypotheses]] as well, it is obvious that Hattie in fact has not found the Holy Grail of research on schooling, teaching, and teachers. Instead of this he intensely labours on a very large pyramid, which on the one hand is firmly placed, already has a considerable width and height and a rather stable form... However, on the other hand, the pyramid is constantly restored in some parts and—above all—constantly extended in all its [[Dimensions|dimensions]].*
 
 > [!citation-card] 贝热隆与里瓦尔论脆弱纸牌屋与伪科学定性
 > 当以专业专家的眼光对《[[Visible Learning|可见的学习]]》展开必要的深入审视时，所见全无坚固城堡的结构，唯有一座迅速崩塌的脆弱纸牌屋。轻信哈蒂意味着在评估科学严谨性时存在[[Critical Thinking|批判性思维]]的盲点；推崇其工作不幸陷入了对伪科学的宣介；而在获知对其方法论的严肃批评后仍坚持为其辩护，则构成了蓄意的学术盲目。[[Argument_Bergeron_2017_MJE|(Bergeron & Rivard, 2017, pp. 238–239)]]
 >
-> *When taking the necessary in-depth look at Visible Learning with the eye of an expert, we find not a mighty castle but a fragile house of cards that quickly falls apart. To believe Hattie is to have a blind spot in one's critical thinking when assessing scientific rigor. To promote his work is to unfortunately fall into the promotion of pseudoscience. Finally, to persist in defending Hattie after becoming aware of the serious critique of his methodology constitutes willful blindness.*
+> *When taking the necessary in-depth look at Visible Learning with the eye of an expert, we find not a mighty castle but a fragile house of cards that quickly falls apart. To believe Hattie is to have a [[Blind Spot in Observation|blind spot]] in one's critical thinking when assessing scientific rigor. To promote his work is to unfortunately fall into the promotion of pseudoscience. Finally, to persist in defending Hattie after becoming aware of the serious critique of his methodology constitutes willful blindness.*
 
 > [!citation-card] 迈耶论哈蒂作为“[[Pragmatic Paradigm|实用主义]][[Reform Pedagogy|改革教育学]]者”与“收集者”
 > 在迈耶看来，哈蒂是一位实用主义取向的[[Reform Pedagogy|改革教育学]]者，其长处在于能够用实证为规范诉求提供保障，其短板在于教育理论上层建构仅被略作勾勒；同时，哈蒂是一位收集者，有别于系统建构的教学论学者，他呈现了超过 150 个单项[[Variable|变量]]的巨大采石场，却从中推导出缺乏进一步理论论证的教学论格言。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, pp. 117, 121)]]
@@ -402,8 +412,8 @@ updated: 2026-12-05
 
 > [!person-network] 关系网络
 > - **师承与学术合作关系** [[Herbert Walberg]]（合作综合 226 项[[Meta-analysis|元分析]]检验[[Walberg's Educational Productivity Model|教育生产力模型]]）；[[John Biggs]]（合作开展学习技能干预[[Meta-analysis|元分析]]）；Helen Timperley（合作发表反馈元分析）；Gregory Yates（合作撰写认知学习科学专著）；Tanja Jansen 与 Jens Möller 等（合作开展基于 Meta-X 数据库的大模型[[Automated Data Extraction|自动化数据提取]]评测）。
-> - **继承者与本土化转译者** [[Thomas Nordahl]]、Ane Qvortrup、Claus Nygaard（斯堪的纳维亚本土化引介与转译，运用系统论为可见学习辩护）；Deb Masters（[[Visible Learning]] 教师培训实施与全球实践案例库联合编著者）；沃尔夫冈·贝伊夫尔（Wolfgang Beywl）与克劳斯·齐勒（Klaus Zierer，德译修订本《[[German Translation of Visible Learning|让学习可见]]》译者，与哈蒂协作重校全书 CLE 数值并建配套互动网站）。
-> - **统计方法学审查者** [[Christof Wecker]] 等人（推导两级[[Fixed-Effect Model|固定效应]]代数等价性，实证判定[[Meta-meta-analysis|二阶元分析]]不可行）；[[Hans Anand Pant]]（揭露二阶聚合省略异质性检验与标准误无加权偏差，并以研究数加权重算直接教学至 $d = 0.39$ 及归纳教学矛盾动摇排名稳定性）；[[Pierre-Jérôme Bergeron]] 与 Lysanne Rivard（揭示 [[Common Language Effect Size|CLES]] 负概率、基线反转与公式颠倒，定性为伪科学纸牌屋）；Kalmendal et al.（针对 322 个因素开展[[Preregistration|预注册]][[Metascience|元科学]]审计，证实数据提取复现率仅 0.66%）。
+> - **继承者与本土化转译者** [[Thomas Nordahl]]、Ane Qvortrup、Claus Nygaard（斯堪的纳维亚本土化引介与转译，运用系统论为可见学习辩护）；Deb Masters（[[Visible Learning]] 教师培训实施与全球实践案例库联合编著者）；[[Christian Wolff|沃尔夫]]冈·贝伊夫尔（[[Wolfgang Beywl]]）与[[Klaus Zierer|克劳斯·齐勒]]（Klaus Zierer，德译修订本《[[German Translation of Visible Learning|让学习可见]]》译者，与哈蒂协作重校全书 CLE 数值并建配套互动网站）。
+> - **统计方法学审查者** [[Christof Wecker]] 等人（推导两级[[Fixed-Effect Model|固定效应]]代数等价性，实证判定[[Meta-meta-analysis|二阶元分析]]不可行）；[[Hans Anand Pant]]（揭露二阶聚合省略异质性检验与[[Standard Error|标准误]]无加权偏差，并以研究数加权重算直接教学至 $d = 0.39$ 及[[Inductive Teaching|归纳教学]]矛盾动摇排名稳定性）；[[Pierre-Jérôme Bergeron]] 与 Lysanne Rivard（揭示 [[Common Language Effect Size|CLES]] 负概率、基线反转与公式颠倒，定性为伪科学纸牌屋）；Kalmendal et al.（针对 322 个因素开展[[Preregistration|预注册]][[Metascience|元科学]]审计，证实数据提取复现率仅 0.66%）。
 > - **新西兰论战与政策批判者** [[Ivan Snook]]、John Clark、[[John O'Neill]]、Roger Openshaw（新西兰论战首发批判团队，质询二阶元分析质控缺位、截断值武断性与生源归因偏误）；[[Gerald Grace]]（批判学者良知角色与技术辩护矛盾）；[[Scott Eacott]]、McKnight & Whitburn（批判澳大利亚[[School Leadership|学校领导力]]的[[Cult of the Guru|大师崇拜]]与[[Neo-Taylorism|新泰勒主义]]规训）。
 > - **教育哲学与教化传统反思者** [[Ewald Terhart]]（指出理论教化实质真空、双向可见性的福柯式全景规训与修补金字塔双重困境）；[[Olaf Köller]]（肯定深层教学质量划分，但依据 [[COACTIV]] 实证直接驳斥哈蒂低估教师学科专业知识的论断）；[[Hans-Joachim von Olberg]]（对照一般教学论与教学[[Knowledge Integration|知识整合]]图式将哈蒂定性为缺乏目标、制度与内容论证的方面教学论）；[[Hilbert Meyer]]（将哈蒂定性为“实用主义改革教育学者”与资料收集者，批判其仅测度现状均值而缺乏教学论内容建构，并重排其表深层变量与学习[[Scaffolding|脚手架]]）；Hans Brügelmann（从本土教学实践与方法论审读其抹杀组内方差离散度、[[Document|文献]]历史断代滞后及指标评价自相矛盾）；[[Steen Nepper Larsen]]（从[[Phenomenology|现象学]]自由批判观看盲视并主张 [[Bildung]] 替代）；[[Klaus Nielsen]] & Jørgen Klitmøller、[[Thomas Aastrup Rømer]]（从[[Jürgen Habermas|哈贝马斯]][[Critical Theory|批判理论]]揭示[[Technical Rationality|技术理性]]的[[Legitimation Crisis|合法化危机]]）。
 
@@ -474,7 +484,7 @@ updated: 2026-12-05
 > - [[Argument_Kremers_2014_CooperativeLearning|Kremers, 2014]] — 德语区[[Cooperative Learning|合作学习]]教学论审读：澄清德国教师室借《可见的学习》贬抑[[Cooperative Learning|合作学习]]的误读，指出哈蒂侧重认知学业成绩导致的社交与沟通能力测度盲区及孤立因子效应量不可简单累加，并借助十二项高成效[[Effective Factor Bundle|因子束]]揭示合作课堂与激活型讲授并行的协同机制（pp. 78–88）。
 > - [[Argument_Reiss_Bernhard_2014_MathematicsEducation|Reiss & Bernhard, 2014]] — 德语区数学教学论审读：以问题解决为例剖析 `problem-solving teaching`（$d = 0.61$）与 `problem-based learning`（$d = 0.15$）排名悬殊背后的关键词宽泛归类与算术平均抵消机制，指出英语国家师培样本排名难以直接外推至德国（pp. 89–98）。
 > - [[Argument_Demantowsky_Waldis_2014_HistoryEducation|Demantowsky & Waldis, 2014]] — 德语区[[History Didactics|历史教学论]]审读：指出《可见的学习》在历史学科中的实证覆盖稀疏与学科[[Domain Specificity|领域特异性]]缺口，揭示可见性与反馈等一般原则须经历史学科化改造方可在历史课堂落地（pp. 101–116）。
-> - [[Argument_Meyer_2014_InterpretingData|Meyer, 2014]] — 德语一般教学论审读：将哈蒂定性为“实用主义改革教育学者”与资料收集者（Sammler），指出其排斥[[Qualitative Research|质性研究]]与底层剔除说明缺漏，批评其混淆现状均值（Ist-Stand）测度与教学潜能，并依托教学分析与学习脚手架补足内容结构与规范依据（pp. 117–128）。
+> - [[Argument_Meyer_2014_InterpretingData|Meyer, 2014]] — 德语一般教学论审读：将哈蒂定性为“实用主义改革教育学者”与资料收集者（Sammler），指出其排斥[[Qualitative Research|质性研究]]与底层剔除说明缺漏，批评其混淆现状均值（Ist-Stand）测度与教学潜能，并依托[[Didactic Analysis|教学分析]]与学习脚手架补足内容结构与规范依据（pp. 117–128）。
 > - [[Argument_Pant_2014_VisibleEvidence|Pant, 2014]] — 德语教育实证方法学审读：区分《可见的学习》的战略警钟价值与二阶汇总缺陷，揭露其跳过元分析间异质性披露、忽略缺失标准误且未按原始研究数加权，以直接教学加权重算（$0.59 \to 0.39$，跌破 $0.40$ 门槛）与归纳教学数值矛盾（$0.06$ 对比 $0.33$）警示排行榜敏感性（pp. 134–145）。
 > - [[Argument_Allerup_2015_Paideia|Allerup, 2015]] — 效应量排名[[Sample Size Determination|样本量]]依赖、[[Confidence Interval|置信区间]]缺失与[[Socioeconomic Status|社会经济背景]]控制批评。
 > - [[Argument_Wecker_2016_ZfE|Wecker et al., 2016]] — 推导两级固定效应代数等价性定理与六步规程，以 Eisenstaedt（10倍虚增）、Haas（权重削减53%）及 Olson & Wisher（93%重叠致排名雪崩）实证解构超级元分析可行性。

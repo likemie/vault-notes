@@ -7,9 +7,9 @@ aliases:
 summary: "以异质性小组为基本组织形式，依托积极互赖、面对面互动与个体责任协同促进学生学业成就、高阶思维与社会情感发展的社会建构主义教学范式；二阶元分析证实其对多维产出具有稳健促进效应（ES = 0.71），在高阶思维技能上的提升最为突出（ES = 0.76），并受具体技术与学科情境显著调节。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 64
-related_level: 6
-related_stars: "💎💎"
+related_count: 70
+related_level: 7
+related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
 tags:
   - "instruction/pedagogy"
@@ -49,6 +49,9 @@ related_concepts:
   - "[[Teacher Expertise]]"
   - "[[Scaffolding]]"
   - "[[Classroom Management]]"
+  - "[[Three Basic Forms of Instruction]]"
+  - "[[Direct Instruction]]"
+  - "[[Learning Portfolio]]"
   - "[[Evidence-Based Teaching]]"
   - "[[Sampling Error]]"
   - "[[21st Century Skills and Competencies Discourse]]"
@@ -58,6 +61,7 @@ related_concepts:
   - "[[Student Attitude]]"
   - "[[Critical Thinking]]"
   - "[[Creativity]]"
+  - "[[Learning Outcomes]]"
   - "[[Variable]]"
   - "[[Placemat]]"
   - "[[Cooperative, Competitive and Individualistic Learning]]"
@@ -79,6 +83,7 @@ related_methods:
   - "[[Confidence Interval]]"
 related_instruments: []
 related_persons:
+  - "[[Hilbert Meyer]]"
   - "[[Robert Slavin]]"
   - "[[John Hattie]]"
 related_facts:
@@ -87,10 +92,11 @@ related_arguments:
   - "[[Argument_Gungor_2026_CP]]"
   - "[[Argument_Kremers_2014_CooperativeLearning]]"
   - "[[Argument_Koller_2014_WhatWorks]]"
+  - "[[Argument_Meyer_2014_InterpretingData]]"
 confidence: high
 status: draft
 created: 2026-08-24
-updated: 2026-11-28
+updated: 2026-12-05
 ---
 
 > [!def] Cooperative Learning
@@ -318,7 +324,7 @@ updated: 2026-11-28
 >
 > | 二阶元分析 | 效应值 | 95% CI | 效应指标与模型 | 证据规模 $M$ / $E$ / $k$ / $N$ | 当前概念角色与总体结果 | 异质性与 95% PI | 关键解释边界 |
 > | --- | --- | --- | --- | --- | --- | --- | --- |
-> | [[Argument_Gungor_2026_CP\|Güngör et al. (2026)]] | <span class="mx-bar ef-bar" title="Cohen's d 0.71"><span class="b14"></span></span>0.71 | [0.55, 0.87] | Cohen's $d$ / 随机效应模型经典逆方差加权 | $M = 15$；$E = 23$；$k = 403$；$N = —$ | 干预因素：合作学习对学生总体学习结果（Learning Outcomes）的二阶干预效应 | $Q(22) = 349.48, p < .01, I^2 = 93.70\%, \tau^2 = 0.13$；95% PI 未报告 | 纳入 15 项一阶元分析，涵盖认知与情感多维产出，研究间异质性极高 |
+> | [[Argument_Gungor_2026_CP\|Güngör et al. (2026)]] | <span class="mx-bar ef-bar" title="Cohen's d 0.71"><span class="b14"></span></span>0.71 | [0.55, 0.87] | Cohen's $d$ / 随机效应模型经典逆方差加权 | $M = 15$；$E = 23$；$k = 403$；$N = —$ | 干预因素：合作学习对学生总体学习结果（[[Learning Outcomes]]）的二阶干预效应 | $Q(22) = 349.48, p < .01, I^2 = 93.70\%, \tau^2 = 0.13$；95% PI 未报告 | 纳入 15 项一阶元分析，涵盖认知与情感多维产出，研究间异质性极高 |
 > | [[Argument_Koller_2014_WhatWorks\|Köller (2014)]]，引自 [[Argument_Koller_2014_WhatWorks\|Köller (2014, p. 31)]] | <span class="mx-bar ef-bar" title="Cohen's d 0.41"><span class="b8"></span></span>0.41 | — | Cohen's $d$ / 二阶综合 | $M = —$；$E = —$；$k = —$；$N = —$ | 干预因素：结构化合作学习对学业成就的二阶干预效应 | — | 德语区实证审读；指出互惠教学（$d = 0.74$）为其高效代表形态，归入认知激活维度 |
 > | [[Argument_Kremers_2014_CooperativeLearning\|Kremers (2014)]]，引自 Hattie (2013, pp. 251–252) | <span class="mx-bar ef-bar" title="Cohen's d 0.41"><span class="b8"></span></span>0.41 | — | Cohen's $d$ / 二阶综合 | $M = 4$；$E = —$；$k = 774$；$N = —$ | 干预因素：合作学习对比异质班级的学业产出效应（对比个体学习 $d = 0.59$，对比竞争学习 $d = 0.54$） | — | 另报告 2 项高等教育小组元分析；高同伴参与、分组训练与小规模分组显著放大效果 |
 

@@ -12,9 +12,9 @@ subtype: event
 region: uk
 fact_region: "uk"
 fact_kind: "event"
-fact_related_count: 39
-fact_related_level: 3
-fact_related_stars: "💎"
+fact_related_count: 40
+fact_related_level: 4
+fact_related_stars: "💎⭐"
 fact_related_color: "#fef3c7"
 tags:
   - university-rankings
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Discourse]]"
   - "[[Research Impact]]"
   - "[[Knowledge Transfer]]"
+  - "[[Learning Outcomes]]"
   - "[[Learning Gain]]"
   - "[[Variable]]"
   - "[[Academic Inbreeding]]"
@@ -71,7 +72,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-19
-updated: 2026-11-15
+updated: 2026-12-05
 ---
 
 ---
@@ -98,7 +99,7 @@ updated: 2026-11-15
 ---
 
 > [!citation-card] [[OECD]] 启动 [[OECD AHELO Project|AHELO]] 对商业排名的批判定性
-> 经合组织公开批评泰晤士高等教育世界大学排名与[[Academic Ranking of World Universities|世界大学学术排名]]过度偏向科研投入与既得声誉，扭曲了大学本质，唯有高等教育学习成果评估能够提供聚焦教学质量与[[Learning Gain|增值评价]]的中立科学数据。[[Argument_Morgan_Shahjahan_2014_CE|(Morgan & Shahjahan, 2014, p. 199)]]
+> 经合组织公开批评泰晤士高等教育世界大学排名与[[Academic Ranking of World Universities|世界大学学术排名]]过度偏向科研投入与既得声誉，扭曲了大学本质，唯有高等教育[[Learning Outcomes|学习成果]]评估能够提供聚焦教学质量与[[Learning Gain|增值评价]]的中立科学数据。[[Argument_Morgan_Shahjahan_2014_CE|(Morgan & Shahjahan, 2014, p. 199)]]
 >
 > *OECD officials criticized commercial university [[Global Universities Rankings|league tables]] (such as the Times Higher Education and Shanghai rankings) for focusing on research reputational factors and institutional wealth rather than assessing actual undergraduate teaching quality and student learning gains.*
 

@@ -5,7 +5,7 @@ aliases:
 summary: "强调存在总是在与他者共同制造中生成的后人类主义概念，突出跨物种相互依存、协作生成和伦理回应关系"
 type: concept
 domain: "educational-philosophy"
-related_count: 12
+related_count: 14
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -19,11 +19,13 @@ related_concepts:
   - "[[Response-ability]]"
   - "[[Emergence]]"
   - "[[Open-Mindedness]]"
+  - "[[Poiesis]]"
   - "[[Ontology]]"
   - "[[Posthumanism]]"
   - "[[Haraway's SF]]"
   - "[[Humosity]]"
   - "[[Epoché]]"
+  - "[[Learning Outcomes]]"
 related_theories:
   - "[[Autopoiesis]]"
 related_methods: []
@@ -35,7 +37,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-05-08
-updated: 2026-10-22
+updated: 2026-12-05
 ---
 
 > [!info] 定义
@@ -51,7 +53,7 @@ updated: 2026-10-22
 >
 
 > [!abstract] 核心要素
-> - **"与-制造"而非"自-制造"** 制造（poiesis）的前缀从 auto-（自我）变为 sym-（共同），标志着[[Ontology\|本体论]]立场的根本转换——从独立存在到相互依存([[Argument_Amos_2022_Springer\|Amos, 2022, p.62]])
+> - **"与-制造"而非"自-制造"** 制造（[[Poiesis|poiesis]]）的前缀从 auto-（自我）变为 sym-（共同），标志着[[Ontology\|本体论]]立场的根本转换——从独立存在到相互依存([[Argument_Amos_2022_Springer\|Amos, 2022, p.62]])
 > - **[[Response-ability]]（回应-能力）** sympoiesis 的伦理维度。不仅是"责任"（responsibility），更是"回应的能力"（ability to respond）——对他者需求保持敏感并以行动回应。这一概念延伸至跨物种的伦理关系
 > - **跨物种联结** sympoiesis 不限于人类之间。"critters"（Haraway 对一切生物的称呼）——细菌、蜜蜂、算法、人类——都在 sympoietic 过程中参与世界的制造
 > - **"在稠密的当下好好生、好好死"（live and die well together in a thick present）** sympoiesis 的伦理姿态是彻底关注当下的、非乌托邦的——不确定有没有未来，但确定有一个丰富的此时此地需要共同照料
@@ -69,6 +71,6 @@ updated: 2026-10-22
 
 > [!warning] 争议与批评
 > - Amos 观察到 Haraway and Escobar 尽管在 sympoiesis/[[Autopoiesis]] 的侧重上有分歧，但"两种立场共同之处多于分歧"。两者都是后增长、怀疑全球化、寻找资本主义替代模型、彻底去中心人类——尤其是"其最突出的现代代表：白人欧洲或西方男性"([[Argument_Amos_2022_Springer\|Amos, 2022, pp.62–63]])
-> - sympoiesis 作为教育原则的可行性：如果教育不再围绕个体学习成果（分数、学位、技能认证）组织，而是围绕集体性的"共同制造"过程组织，现行的评估、认证和排名系统将全部失效——Amos 自己没有提出替代方案，只是呼吁"一种新教育理论"([[Argument_Amos_2022_Springer\|Amos, 2022, p.64]])
+> - sympoiesis 作为教育原则的可行性：如果教育不再围绕个体[[Learning Outcomes|学习成果]]（分数、学位、技能认证）组织，而是围绕集体性的"共同制造"过程组织，现行的评估、认证和排名系统将全部失效——Amos 自己没有提出替代方案，只是呼吁"一种新教育理论"([[Argument_Amos_2022_Springer\|Amos, 2022, p.64]])
 >
 

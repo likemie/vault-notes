@@ -6,7 +6,7 @@ aliases:
 summary: "Cole et al. (2015) 开发的半结构化课堂观察工具，用于记录 ToK 课堂中的批判性思维教学实践"
 type: instrument
 instrument_type: observation-tool
-instrument_related_count: 11
+instrument_related_count: 12
 instrument_related_level: 1
 instrument_related_stars: "⭐"
 instrument_related_color: "#cffafe"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Critical Thinking]]"
   - "[[Creativity]]"
   - "[[Metacognition]]"
+  - "[[Learning Outcomes]]"
   - "[[Reflexivity]]"
 related_theories: []
 related_methods:
@@ -45,7 +46,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-07-01
-updated: 2026-10-16
+updated: 2026-12-05
 ---
 
 ---
@@ -67,7 +68,7 @@ updated: 2026-10-16
 > | 批判性思维要素 | 2 | 课堂中应用的批判性思维要素、CT 被增强或未被增强的方式 | 田野笔记定性记录 |
 > | 教学有效性 | 3 | 影响教学法有效性的因素、教学法目的性与清晰度、小组动态运用 | 田野笔记定性记录 |
 > | 制度与[[Metacognition\|元认知]] | 2 | 学校政策/指示的提及、学生对自己 CT 提高的认知 | 田野笔记定性记录 |
-> | 学习成果 | 1 | 学生学到了什么 | 田野笔记定性记录 |
+> | [[Learning Outcomes\|学习成果]] | 1 | 学生学到了什么 | 田野笔记定性记录 |
 > | 情感维度 | 1 | 批判性思维相关的情感表现 | 田野笔记定性记录 |
 
 ---

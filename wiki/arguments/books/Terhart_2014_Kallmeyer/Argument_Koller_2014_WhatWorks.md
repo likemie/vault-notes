@@ -7,7 +7,7 @@ title: "Argument_Koller_2014_WhatWorks"
 argument_key: "Argument_Koller_2014_WhatWorks"
 argument_display_title: "What works best in school? Hatties Befunde zu Effekten von Schul- und Unterrichtsvariablen auf Schulleistungen"
 argument_kind: "book-chapter"
-argument_related_count: 52
+argument_related_count: 55
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -59,6 +59,8 @@ related_concepts:
   - "[[Feedback]]"
   - "[[Classroom Management]]"
   - "[[Document]]"
+  - "[[Subject Didactics]]"
+  - "[[Evidence-Based Teaching]]"
   - "[[Paradigm]]"
   - "[[Zone of Desired Effects]]"
   - "[[Scientific Literacy]]"
@@ -72,6 +74,7 @@ related_concepts:
   - "[[Homework]]"
   - "[[Effective Teaching]]"
   - "[[Formative Assessment]]"
+  - "[[Learning Outcomes]]"
   - "[[Success Criteria]]"
   - "[[Structured Teaching]]"
 related_theories:
@@ -93,7 +96,7 @@ related_facts:
   - "[[Institute for Educational Quality Improvement]]"
 status: completed
 created: 2026-11-24
-updated: 2026-12-04
+updated: 2026-12-05
 ---
 
 ---
@@ -149,7 +152,7 @@ updated: 2026-12-04
 > |---|---|
 > | **元分析证据库** | 2009 年版纳入 800 余项元分析、超 50,000 项初级实证研究、超 8,000 万名学生；2012 年版扩展至 931 项元分析、超 60,000 项研究、超 8,800 万名学生。 |
 > | **国家对比样本** | 涵盖德国 PISA 2003 留级追踪样本、COACTIV 教师专业胜任力数学班级追踪样本以及 IQB 各联邦州小学与初中监测数据。 |
-> | **[[Document\|文献]]情境** | 德文与英文文献相互校准，涵盖学校管理、班级教学组织、学科教学论与学习心理学跨学科成果。 |
+> | **[[Document\|文献]]情境** | 德文与英文文献相互校准，涵盖学校管理、班级教学组织、[[Subject Didactics\|学科教学论]]与学习心理学跨学科成果。 |
 
 ---
 
@@ -174,7 +177,7 @@ updated: 2026-12-04
 > [!evidence-grid] 印证高效教学特征的独立[[Document|文献]]与大型综述
 > - **Gruehn (2000)** 涵盖大样本中学生实证调查，证实课堂教学深层互动与学业成效之间存在紧密正向关联 (pp. 24–25)。
 > - **Kirschner (2006)** 系统检视极简指导模式的不足，确立结构化指导在长效事实与概念建构中的主导地位。
-> - **Meyer (2004)** 整合德语区优质教学十项特征，与国际循证教学指标呈现跨[[Paradigm|范式]]高度互证。
+> - **Meyer (2004)** 整合德语区优质教学十项特征，与国际[[Evidence-Based Teaching|循证教学]]指标呈现跨[[Paradigm|范式]]高度互证。
 > - **Walberg (2010)** 汇集教育产出实证研究，确立教师干预对学生学业增值的核心解释力。
 
 > [!sub-claim] 2. 教师与教学变量跨越实质促学效应阈值
@@ -284,7 +287,7 @@ updated: 2026-12-04
 > [!sub-claim] 2. 教师专业改进遵循以学生为中心的循证行动链条
 
 > [!proc] 以学生为中心的循证教学改进规程（Hattie, 2012; pp. 35–36）
-> 1. **界定学习目标** 教师在教学单元伊始清晰制定具体的预期学习成果与[[Success Criteria|成功标准]]。
+> 1. **界定学习目标** 教师在教学单元伊始清晰制定具体的预期[[Learning Outcomes|学习成果]]与[[Success Criteria|成功标准]]。
 > 2. **规划终结核验** 预先设计期末测量方式以确保目标与评估严格匹配。
 > 3. **形成性[[Pre-test and Post-test|前测]]诊断** 在教学展开前测查学生的先备知识基础与概念起点。
 > 4. **实施[[Structured Teaching|结构化教学]]** 在课堂中展开高认知激活与形成性反馈教学。
@@ -319,7 +322,7 @@ updated: 2026-12-04
 >
 > *Im Gegensatz zu vielen bildungspolitischen Diskussionen über Strukturreformen im Bildungssystem weist Hattie eindrucksvoll darauf hin, dass Reformbemühungen sich weniger auf Rahmenbedingungen von Schule, sondern auf die Verbesserung von Unterricht beziehen sollten.*
 
-> [!citation-card] [[Three Basic Dimensions of Teaching Quality|表层结构与深层结构]]的分野
+> [!citation-card] [[Surface and Deep Structures of Instruction|表层结构与深层结构]]的分野
 > 现代教学研究强调，所谓的表层结构（那些容易且客观被观察记录的结构）往往不适于预测[[Academic Achievement|学业成就]]。决定究竟学到多少的，反倒是那些评估难度更高的深层结构（例如：教学在多大程度上具备[[Cognitive Activation|认知激活]]力？）。（p. 28）
 >
 > *Dort wird bereits betont, dass sogenannte Sicht- bzw. Oberflächenstrukturen oftmals ungeeignet sind, Lernerfolg vorherzusagen. Vielmehr scheinen es aufwendiger zu beurteilende Tiefenstrukturen (zum Beispiel: wie kognitiv aktivierend ist der Unterricht?) zu sein, die darüber entscheiden, wie viel gelernt wird.*

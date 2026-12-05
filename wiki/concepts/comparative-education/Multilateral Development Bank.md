@@ -8,10 +8,10 @@ aliases:
 summary: "由多个主权国家共同创立持股的超国家开发性金融机构；其金融本质是依托发达出资国的最高信用评级在国际债券市场极低息筹集资金、以保本微利原则向发展中借款国发放长期优惠贷款的主权信用合作社；在教育治理中，其通过信贷资金注入、对等资金绑定、政策附加条件与技术建议施加深层影响，但深陷繁琐官僚报销与评估重投入轻产出的执行困境。"
 type: concept
 domain: "comparative-education"
-related_count: 27
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 34
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - concept/comparative-education
   - educational-finance
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Disbursement-Driven Evaluation]]"
   - "[[Academic Achievement]]"
   - "[[Development Education]]"
+  - "[[Learning Outcomes]]"
   - "[[Red Tape]]"
   - "[[Habitus]]"
   - "[[Knowledge Bank]]"
@@ -37,13 +38,18 @@ related_concepts:
   - "[[Performance Pay]]"
   - "[[Technical Rationality]]"
   - "[[Knowledge-Based Economy]]"
+  - "[[Regionness]]"
+  - "[[Context in Comparative Education]]"
   - "[[Washington Consensus]]"
   - "[[Structural Adjustment Programs]]"
-related_theories: []
+related_theories:
+  - "[[Situative Perspective]]"
 related_methods: []
 related_instruments: []
 related_persons:
   - "[[Claudio de Moura Castro]]"
+  - "[[Frances Vavrus]]"
+  - "[[Lesley Bartlett]]"
 related_facts:
   - "[[International Development Association]]"
   - "[[International Monetary Fund]]"
@@ -53,10 +59,11 @@ related_facts:
   - "[[Education for All]]"
 related_arguments:
   - "[[Argument_Castro_2009_MultilateralBanks]]"
+  - "[[Argument_Vavrus_2006_CICE]]"
 confidence: high
 status: active
 created: 2026-10-14
-updated: 2026-11-20
+updated: 2026-12-05
 ---
 
 ---
@@ -133,7 +140,7 @@ updated: 2026-11-20
 
 ---
 
-> [!concept-proposition] 命题三｜多边开发银行在项目设计层面具备组织学习能力而在执行与学习成果评估层面存在深刻的制度性失能
+> [!concept-proposition] 命题三｜多边开发银行在项目设计层面具备组织学习能力而在执行与[[Learning Outcomes|学习成果]]评估层面存在深刻的制度性失能
 > **组织学习的双重断裂与考核异化** 探讨多边开发银行在内部项目设计知识积累与基层实际执行管理之间存在的鲜明悖论，揭示其重投入轻产出的官僚激励机制。
 
 > [!claim] [[Argument_Castro_2009_MultilateralBanks|Castro (2009)]]
@@ -189,8 +196,8 @@ updated: 2026-11-20
 > > - **追逐政策风潮的摇摆反思（[[Argument_Castro_2009_MultilateralBanks|Castro, 2009]]）** 卡斯特罗直言，多边银行的政策导向往往随学术风潮发生剧烈反弹，类似政策风潮的起伏更替（甚至被讥讽为受制于女性时尚潮流般变幻莫测的规律）：早期多边银行大力投资高等教育；随后内部经济学家断言大学投资过度而基础教育深陷危机，长达十余年彻底冻结对高教的新贷款，并密集发文抨击大学投入；而在[[Knowledge-Based Economy|知识经济]]与全球创新竞争兴起后，银行再度 180 度大转弯将高等教育重新确立为核心资助领域。这种频繁的政策摇摆凸显了超国家专业机构受制于主流理论时尚的脆弱性。[[Argument_Castro_2009_MultilateralBanks|(Castro, 2009, p. 473)]]
 
 > [!warning] 适用局限
-> - **机构职能边界** 多边开发银行分析主要针对世界银行与美洲、亚洲、非洲等区域性多边主权放贷实体；[[International Monetary Fund|国际货币基金组织]]（IMF）由于不开展针对具体行业基础设施的项目投资贷款，其运行逻辑与本概念存在显著制度差异。
-> - **忽视微观基层的改革流产风险** 瓦夫鲁斯与巴特利特（[[Argument_Vavrus_2006_CICE|Vavrus & Bartlett, 2006, pp. 97–98]]，引述 Samoff, 1999）警示，由国际开发机构委托的短期咨询往往推销自上而下的去情境化“全球共识”；方案设计与实施若脱离地方土壤并忽视微观学生、教师与社区的广泛参与，此类教育改革极易沦为流产工程。
+> - **机构职能边界** 多边开发银行分析主要针对世界银行与美洲、亚洲、非洲等[[Regionness|区域性]]多边主权放贷实体；[[International Monetary Fund|国际货币基金组织]]（IMF）由于不开展针对具体行业基础设施的项目投资贷款，其运行逻辑与本概念存在显著制度差异。
+> - **忽视微观基层的改革流产风险** [[Frances Vavrus|瓦夫鲁斯]]与[[Lesley Bartlett|巴特利特]]（[[Argument_Vavrus_2006_CICE|Vavrus & Bartlett, 2006, pp. 97–98]]，引述 Samoff, 1999）警示，由国际开发机构委托的短期咨询往往推销自上而下的去情境化“全球共识”；方案设计与实施若脱离地方土壤并忽视微观学生、教师与社区的广泛参与，此类教育改革极易沦为流产工程。
 
 ---
 
@@ -202,7 +209,7 @@ updated: 2026-11-20
 > | [[Inter-American Development Bank]] | 事实 (机构) | 具有代表性的区域性多边开发银行，体现更偏重在地沟通与务实协商的组织风格。 |
 > | [[International Monetary Fund]] | 事实 (机构) | 与多边开发银行协同运作的国际金融中枢，其黑名单机制构成了多边贷款偿付的根本后盾。 |
 > | [[Claudio de Moura Castro]] | 人物 | 从圈内制度分析解构多边银行金融魔术与执行病理的高阶官员与学者。[[Argument_Castro_2009_MultilateralBanks\|(Castro, 2009, p. 455)]] |
-> | [[Context in Comparative Education]] | 概念 | 比较教育情境观，批判多边机构去情境化指标，强调微观情境对宏观改革的内在解释力。 |
+> | [[Context in Comparative Education]] | 概念 | 比较教育[[Situative Perspective\|情境观]]，批判多边机构去情境化指标，强调微观情境对宏观改革的内在解释力。 |
 > | [[Counterpart Funds]] | 概念 | 多边开发银行主权贷款中用于预算锁定与导致项目拖延的核心配套资金机制。[[Argument_Castro_2009_MultilateralBanks\|(Castro, 2009, p. 458)]] |
 > | [[Disbursement-Driven Evaluation]] | 概念 | 多边开发银行内部重资金拨付与硬件采购、轻学生学业成果的评估异化机制。[[Argument_Castro_2009_MultilateralBanks\|(Castro, 2009, pp. 470–471)]] |
 > | [[Education for All]] | 政策事实 | 1990 年宗滴恩大会上由世界银行主导确立全球教育量化治理霸权的标志性政策运动。[[Argument_Castro_2009_MultilateralBanks\|(Castro, 2009, pp. 466, 474)]] |

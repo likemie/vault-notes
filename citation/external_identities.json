@@ -12002,7 +12002,9 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Beywl_Zierer_2014_TranslationAndRevision.md"
+        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Beywl_Zierer_2014_TranslationAndRevision.md",
+        "wiki/concepts/competency-and-assessment/Learning Outcomes.md",
+        "wiki/persons/germany/Wolfgang Beywl.md"
       ],
       "title": "Das A-B-C der wirkungsorientierten Evaluation. Glossar – Deutsch Englisch – der wirkungsorientierten Evaluation"
     },
@@ -13680,7 +13682,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Beywl_Zierer_2014_TranslationAndRevision.md"
+        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Beywl_Zierer_2014_TranslationAndRevision.md",
+        "wiki/concepts/learning-science-cognitive-science/Differentiated Instruction.md"
       ],
       "title": "Binnendifferenzierung"
     },
@@ -16056,6 +16059,15 @@
       "seen_in": [],
       "title": "Effects of a joint book reading strategy on Even Start"
     },
+    "Bridgman, 1947": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Researcher/Argument_Berliner_2002_ER.md",
+        "wiki/concepts/educational-philosophy/Scientific Method.md"
+      ],
+      "title": "New vistas for intelligence"
+    },
     "Bridgstock, 2009": {
       "doi": "",
       "isbn": "",
@@ -17263,7 +17275,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Beywl_Zierer_2014_TranslationAndRevision.md",
-        "wiki/concepts/instruction-pedagogy/Individualised Instruction.md"
+        "wiki/concepts/instruction-pedagogy/Individualised Instruction.md",
+        "wiki/concepts/learning-science-cognitive-science/Differentiated Instruction.md"
       ],
       "title": "Individualisierung und Differenzierung"
     },
@@ -37993,6 +38006,15 @@
       ],
       "title": ""
     },
+    "Feynman, 1999": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Researcher/Argument_Berliner_2002_ER.md",
+        "wiki/concepts/educational-philosophy/Scientific Method.md"
+      ],
+      "title": "The pleasure of finding things out"
+    },
     "Fibkins, 1993": {
       "doi": "",
       "isbn": "",
@@ -54719,7 +54741,7 @@
         "wiki/arguments/journal-articles/Educational Researcher/Argument_Berliner_2002_ER.md",
         "wiki/concepts/research-methodology/Replication in Education Research.md"
       ],
-      "title": ""
+      "title": "No simple answer: Critique of follow through evaluation"
     },
     "House of Lords, 2000": {
       "doi": "",
@@ -98292,14 +98314,6 @@
       ],
       "title": ""
     },
-    "Richard Feynman, 1999": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Educational Researcher/Argument_Berliner_2002_ER.md"
-      ],
-      "title": ""
-    },
     "Richard Florida & Martin Kenney, 1992": {
       "doi": "",
       "isbn": "",
@@ -110597,7 +110611,7 @@
         "wiki/arguments/journal-articles/Educational Researcher/Argument_Berliner_2002_ER.md",
         "wiki/concepts/research-methodology/Interaction Effect.md"
       ],
-      "title": ""
+      "title": "Individual differences in affective and conative functions"
     },
     "Snow et al., 1998": {
       "doi": "",
@@ -133304,14 +133318,6 @@
       ],
       "title": ""
     },
-    "布里奇曼, 1947": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Educational Researcher/Argument_Berliner_2002_ER.md"
-      ],
-      "title": ""
-    },
     "布雷彻等, 2000": {
       "doi": "",
       "isbn": "",
@@ -135063,14 +135069,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/persons/china/Fei Xiaotong.md"
-      ],
-      "title": ""
-    },
-    "费曼, 1999": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Educational Researcher/Argument_Berliner_2002_ER.md"
       ],
       "title": ""
     },

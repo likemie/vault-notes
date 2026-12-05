@@ -5,9 +5,9 @@ aliases:
 summary: "涵盖个体关于知识和认知过程的所有显性或隐性信念与认知实践活动的总括性术语。是理解学习过程、批判性思维与情境适应的核心变量。"
 type: concept
 domain: "educational-psychology"
-related_count: 77
-related_level: 7
-related_stars: "💎💎⭐"
+related_count: 81
+related_level: 8
+related_stars: "💎💎⭐⭐"
 related_color: "#ddd6fe"
 tags:
   - metax
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Epistemic Resources]]"
   - "[[Domain Specificity]]"
   - "[[Cognitive Offloading]]"
+  - "[[Typicality]]"
   - "[[Determinism]]"
   - "[[Epistemic Virtues and Vices]]"
   - "[[Open-Mindedness]]"
@@ -40,6 +41,7 @@ related_concepts:
   - "[[Reliability]]"
   - "[[Academic Achievement]]"
   - "[[Measurement Alignment]]"
+  - "[[Theoretical Knowledge]]"
   - "[[Procedural Knowledge]]"
   - "[[Authentic Science Practices]]"
   - "[[Inquiry-Based Learning]]"
@@ -49,6 +51,7 @@ related_concepts:
   - "[[Construct Validity]]"
   - "[[Heterogeneity]]"
   - "[[Dependent Variable]]"
+  - "[[Learning Outcomes]]"
   - "[[Variable]]"
   - "[[Constructivist Paradigm]]"
   - "[[Fade-out Effect]]"
@@ -85,7 +88,8 @@ related_instruments:
 related_persons:
   - "[[William A. Sandoval]]"
   - "[[Clark A. Chinn]]"
-related_facts: []
+related_facts:
+  - "[[AIMS Programme]]"
 related_arguments:
   - "[[Argument_Wu_2025_ER]]"
   - "[[Argument_Chinn_2011_EducPsychol]]"
@@ -98,7 +102,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-08-17
-updated: 2026-11-03
+updated: 2026-12-05
 ---
 （[[Epistemology|认识论]]认知）
 
@@ -128,14 +132,14 @@ updated: 2026-11-03
 > 综合 [[Argument_Greene_2018_JEP\|Greene et al. (2018)]] 的历史梳理与当代最新进展，认识论认知的理论演进可划分为五种代表性[[Paradigm\|范式]]：
 > - **发展模型（Developmental Models）** 发端于 Perry (1970)。该流派认为认识论认知遵循严格的宏观阶段性演进：从早期的绝对主义（Absolutism，知识由权威赋予且简单确定），经历[[Pluralism|多元主义]]（Multiplism，知识皆为主观意见），最终走向成熟的评价主义（Evaluatism，知识是情境建构的，需基于证据进行客观评估）。其代表模型还包括 Kuhn (1991) 的论证发展模型，以及 King and Kitchener (1994) 的[[Reflective Judgment Model\|反思性判断模型]]。
 > - **多维模型（Multidimensional Models）** 以 Schommer (1990) 为开创者。该流派彻底打破了单向线性发展的假设，认为认识论是由若干相对独立、不必同步发展的信念维度组成的系统。[[Argument_Hofer_1997_RER\|Hofer and Pintrich (1997)]] 进一步将其经典化，划分为知识的性质（Nature of knowledge，如简单性、确定性）与认识的性质（Nature of knowing，如[[Source of Knowledge\|知识的来源]]、知识的证成）两大核心[[Construct\|构念]]簇。
-> - **哲学驱动模型（Philosophically Driven Models）** 旨在解决早期心理学模型缺乏分析认识论哲学根基的根本缺陷。以 [[Argument_Chinn_2011_EducPsychol\|Chinn et al. (2011)]] 及 Chinn, Rinehart and Buckland (2014) 提出的 [[AIR Model of Epistemic Cognition\|AIR]] 框架为代表，该流派将认识论认知拆解为微观网络：包含探究目标的[[Epistemic Aims\|认识论目标]]（Epistemic aims）、评估证据与模型的[[Epistemic Ideals\|认识论理想]]（Epistemic ideals）以及实现这些目标的[[Reliable Epistemic Processes\|可靠认识论过程]]（Reliable processes）。[[Argument_Duncan_2025_CI\|Duncan and Chinn (2025)]] 进一步将其拓展至科学论证与实践评估，指出认识论认知与学科实体知识、元[[Epistemological Understanding\|认识论理解]]及共同体[[Epistemic Agency\|认识主体性]]深度纠缠。
+> - **哲学驱动模型（Philosophically Driven Models）** 旨在解决早期心理学模型缺乏分析认识论哲学根基的根本缺陷。以 [[Argument_Chinn_2011_EducPsychol\|Chinn et al. (2011)]] 及 Chinn, Rinehart and Buckland (2014) 提出的 [[AIR Model of Epistemic Cognition\|AIR]] 框架为代表，该流派将认识论认知拆解为微观网络：包含探究目标的[[Epistemic Aims\|认识论目标]]（Epistemic [[AIMS Programme|aims]]）、评估证据与模型的[[Epistemic Ideals\|认识论理想]]（Epistemic ideals）以及实现这些目标的[[Reliable Epistemic Processes\|可靠认识论过程]]（Reliable processes）。[[Argument_Duncan_2025_CI\|Duncan and Chinn (2025)]] 进一步将其拓展至科学论证与实践评估，指出认识论认知与学科实体知识、元[[Epistemological Understanding\|认识论理解]]及共同体[[Epistemic Agency\|认识主体性]]深度纠缠。
 > - **学科/领域驱动模型（Discipline-Driven Models）** 受[[Situative Perspective\|情境认知]]（Situated cognition）理论深度启发，强调认识论高度依赖特定任务情境。例如，Elby and Hammer (2001) 提出的[[Epistemic Resources\|认识论资源]]模型明确指出，学生在分析历史史料与解决物理方程时，会瞬间动态激活完全不同的认识论预设；而 Muis et al. (2006) 则进一步系统化了这种[[Domain Specificity\|领域特异性]]的理论框架。
 > - **[[Man-Computer Symbiosis|人机共生]]适应性模型（Symbiotic & AI-Mediated Models）** 以 [[Argument_Wu_2025_ER\|Wu et al. (2025)]] 提出的共生[[Epistemic Stances\|适应性认识立场]]框架为代表。面对[[Generative Artificial Intelligence\|生成式人工智能]]环境中的海量生成与不确定性，该流派揭示认识论认知表现为学习者在人机交互中的[[Epistemic Stances\|适应性认识立场]]调适，阐明认识立场如何决定[[Cognitive Offloading\|认知卸载]]的性质分化，并论证通过技术提示词支架与教学法支架的双轨干预促进认识立场向评价主义演进。
 
 > [!feature] 认识论认知的微观构成
 > 根据 [[Argument_Chinn_2011_EducPsychol\|Chinn et al. (2011)]] 的整合框架，真正的认识论认知必须包含五个排他性微观组件：
 > - **认识目标与价值** 探究中追求真理或确证等目标。
-> - **知识结构** 包括普遍性与特殊性、[[Determinism\|决定论]]与随机性。
+> - **知识结构** 包括普遍性与[[Typicality|特殊性]]、[[Determinism\|决定论]]与随机性。
 > - **来源与确证** 涵盖感知、推理、证词及不同情境下的[[Justificatory Standards\|确证标准]]。
 > - **[[Epistemic Virtues and Vices\|认识论美德与恶习]]** [[Open-Mindedness|思想开放]]、理智勇气等性格倾向。
 > - **可靠与不可靠的过程** 涵盖产生信念的[[Causal Processes\|因果过程]]及其有效性判定。
@@ -160,7 +164,7 @@ updated: 2026-11-03
 > [!claim] Chinn, C.
 > **扩展五组件框架** 认识论认知是由五个高度情境化的组件构成的微观网络：
 > - **[[Epistemic Aims\|认识目标]]与价值** 探究中追求真理或最低限度确证等目标及其价值评估。
-> - **知识结构** 包括普遍性与特殊性、[[Determinism\|决定论]]与随机性及具体形式。
+> - **知识结构** 包括普遍性与[[Typicality|特殊性]]、[[Determinism\|决定论]]与随机性及具体形式。
 > - **来源与确证** 交互涵盖感知、推理、证词及不同情境下的确证标准。
 > - **[[Epistemic Virtues and Vices\|认识论美德与恶习]]** [[Open-Mindedness|思想开放]]、理智勇气等促进认识目标的性格倾向。
 > - **可靠与不可靠的过程** 涵盖产生信念的[[Causality\|因果推断]]与同行评审机制。[[Argument_Chinn_2011_EducPsychol\|(Chinn et al., 2011)]]
@@ -179,7 +183,7 @@ updated: 2026-11-03
 > [!claim] Greene, J.
 > **[[Measurement Alignment\|对齐法则]]与高阶认知强关联** 实证预测效力依赖于以下法则：
 > - **对齐法则（Alignment）** 只有当测量工具的特异性与成绩任务在层次上严格匹配时（如用学科[[Questionnaire\|问卷]]预测特定学科成绩，而非用通用问卷），预测效力才会大幅提升。
-> - **高阶认知强关联** [[Epistemological Beliefs\|认识论信念]]与高阶能力（如概念性知识与论证）的关联远超底层的陈述性或[[Procedural Knowledge\|程序性知识]]。[[Argument_Greene_2018_JEP\|(Greene et al., 2018)]]
+> - **高阶认知强关联** [[Epistemological Beliefs\|认识论信念]]与高阶能力（如[[Theoretical Knowledge|概念性知识]]与论证）的关联远超底层的陈述性或[[Procedural Knowledge\|程序性知识]]。[[Argument_Greene_2018_JEP\|(Greene et al., 2018)]]
 
 > [!claim] Greene, J.
 > **[[Reliability\|信度]]决定论与学段倒挂** 测量严谨度会暴露出不同于传统的实证规律：
@@ -269,7 +273,7 @@ updated: 2026-11-03
 > | --- | --- | --- | --- | --- | --- | --- | --- |
 > | [[Argument_Greene_2018_JEP\|Greene et al. (2018)]] | <span class="mx-bar ef-bar conv" title="r 0.162 → d ≈ 0.33（d = 2r / √(1 − r²)）"><span class="b7"></span></span>0.162 | [0.135, 0.189] | r；[[Random-Effects Model\|随机效应]] | I²=88.77%，Q=1335.22 | [[Academic Achievement\|学业成就]] | 151 / 55,418 | — |
 > | [[Argument_Cartiff_2021_JEP\|Cartiff et al. (2021)]] | <span class="mx-bar ef-bar" title="Cohen's d 0.509"><span class="b10"></span></span>0.509 | [0.326, 0.692] | Cohen's d；随机效应 | I²=92.72%，Q=370.964***；离群值缩尾至 2 SD | [[Academic Achievement\|学业成就]]（干预因果效应） | 28 / 4,373 | — |
-> | [[Argument_Song_Choi_2026_FPSYG\|Song and Choi (2026)]] | <span class="mx-bar ef-bar conv" title="r 0.191 → d ≈ 0.39（d = 2r / √(1 − r²)）"><span class="b8"></span></span>0.191 | [0.119, 0.261] | r；三层多层随机效应（REML） | I²=92.46%（L2: 35.82%, τ²=0.015; L3: 56.64%, τ²=0.024）, Q=6004.06*** | 学习成果（认知、动机、自我调节） | 512 / 6,312 | — |
+> | [[Argument_Song_Choi_2026_FPSYG\|Song and Choi (2026)]] | <span class="mx-bar ef-bar conv" title="r 0.191 → d ≈ 0.39（d = 2r / √(1 − r²)）"><span class="b8"></span></span>0.191 | [0.119, 0.261] | r；三层多层随机效应（REML） | I²=92.46%（L2: 35.82%, τ²=0.015; L3: 56.64%, τ²=0.024）, Q=6004.06*** | [[Learning Outcomes\|学习成果]]（认知、动机、自我调节） | 512 / 6,312 | — |
 
 > [!ma-table]- 亚组与调节分析
 > <span class="concept-subgroup-table-marker" aria-hidden="true"></span>

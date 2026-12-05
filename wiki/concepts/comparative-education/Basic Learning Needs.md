@@ -8,7 +8,7 @@ aliases:
 summary: "1990年《世界全民教育宣言》（宗滴恩宣言）确立的核心理念与奠基构念。由读写算与问题解决等基础学习工具，以及知识、技能、价值观与态度等基本学习内容构成，旨在赋予个体生存、全面发展与终身学习的潜能，区别于将受教育权窄化为正规小学学龄在册率的技术官僚取向。"
 type: concept
 domain: "comparative-education"
-related_count: 16
+related_count: 18
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -24,11 +24,13 @@ related_concepts:
   - "[[Alienation]]"
   - "[[Foundational Literacy and Numeracy]]"
   - "[[Problem Solving]]"
+  - "[[Student Attitude]]"
   - "[[Decodification]]"
   - "[[Lifelong Learning]]"
   - "[[Learner Autonomy]]"
   - "[[Policy Translation]]"
   - "[[Epoché]]"
+  - "[[Learning Outcomes]]"
 related_theories: []
 related_methods: []
 related_instruments: []
@@ -44,7 +46,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-06
-updated: 2026-11-15
+updated: 2026-12-05
 ---
 
 ---
@@ -58,7 +60,7 @@ updated: 2026-11-15
 > - **边界** 聚焦[[Foundational Literacy and Numeracy|基础学习]]阶段的赋能要素，不延伸为专业分化阶段的高阶学科训练或劳动力市场的特定职业资格准入。
 
 > [!citation-card] 基本学习需求的双维内涵与全纳向度
-> 每个人——儿童、青年与成人——都应当能够获益于旨在满足其基本学习需求的教育机会。这些需求既包括基本的学习工具（如读写、口语表达、算术与[[Problem Solving|问题解决]]），也包含人类为生存、充分发展潜能、有尊严地生活与工作、全面参与发展、改善生活质量、作出明智决定以及继续学习所必需的基本学习内容（如知识、技能、价值观与态度）。[[Argument_King_2007_CE|(King, 2007, pp. 379–380)]]
+> 每个人——儿童、青年与成人——都应当能够获益于旨在满足其基本学习需求的教育机会。这些需求既包括基本的学习工具（如读写、口语表达、算术与[[Problem Solving|问题解决]]），也包含人类为生存、充分发展潜能、有尊严地生活与工作、全面参与发展、改善生活质量、作出明智决定以及继续学习所必需的基本学习内容（如知识、技能、价值观与[[Student Attitude|态度]]）。[[Argument_King_2007_CE|(King, 2007, pp. 379–380)]]
 >
 > *Every person—child, youth and adult—shall be able to benefit from educational opportunities designed to meet their basic learning needs. These needs comprise both essential learning tools... and the basic learning content... required by human beings to be able to survive, to develop their full capacities, to live and work in dignity, to participate fully in development, to improve the quality of their lives, to make informed decisions, and to continue learning.*
 
@@ -109,7 +111,7 @@ updated: 2026-11-15
 > [!indicators] 评价指标
 > - **能力达成维度** 基础运算达标率、问题解决能力评测等级、实用生活技能掌握度。[[Argument_King_2007_CE|(King, 2007, p. 380)]]
 > - **供给多元维度** 早期儿童保育项目覆盖率、成人扫盲与青年职业培训参与率、社区教育供给网络密度。[[Argument_King_2007_CE|(King, 2007, pp. 380, 385)]]
-> - **规制偏离维度** 国际援助对非正规教育与技能项目的资金占比、多边监测框架中对学习成果质量的权重配置。[[Argument_King_2007_CE|(King, 2007, pp. 387–389)]]
+> - **规制偏离维度** 国际援助对非正规教育与技能项目的资金占比、多边监测框架中对[[Learning Outcomes|学习成果]]质量的权重配置。[[Argument_King_2007_CE|(King, 2007, pp. 387–389)]]
 
 ---
 

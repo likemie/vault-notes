@@ -6,16 +6,19 @@ aliases:
 summary: "由学习者选择、解释并反思学习证据的教学与评估安排，可使作品、反思、同伴协作和修订同时成为学习过程与达标证据。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 6
+related_count: 9
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
 tags: [learning-portfolio, portfolio-assessment, reflective-learning, level/higher-ed]
 related_concepts:
+  - "[[Learning Outcomes]]"
   - "[[Reflexivity]]"
   - "[[Professional Judgment]]"
   - "[[Assessment Backwash]]"
+  - "[[Teaching and Learning Activities]]"
   - "[[Constructive Alignment]]"
+  - "[[Curriculum Alignment]]"
 related_arguments:
   - "[[Argument_Biggs_1999_HERD]]"
 related_persons:
@@ -23,13 +26,13 @@ related_persons:
 confidence: medium
 status: draft
 created: 2026-07-28
-updated: 2026-12-03
+updated: 2026-12-05
 ---
 
 ---
 
 > [!def] Learning Portfolio
-> **学习档案袋（Learning Portfolio）** 要求学习者选择能够证明学习成果的作品，并说明这些证据如何体现自己已经达到课程目标。学生在准备档案袋的过程中，同时开展撰写反思日志、参与同伴讨论、接受形成性反馈并修改作品等活动，使其兼作教学活动与评估任务。[[Argument_Biggs_1999_HERD\|(Biggs, 1999, pp. 72–73)]]
+> **学习档案袋（Learning Portfolio）** 要求学习者选择能够证明[[Learning Outcomes|学习成果]]的作品，并说明这些证据如何体现自己已经达到课程目标。学生在准备档案袋的过程中，同时开展撰写反思日志、参与同伴讨论、接受形成性反馈并修改作品等活动，使其兼作教学活动与评估任务。[[Argument_Biggs_1999_HERD\|(Biggs, 1999, pp. 72–73)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 学习证据由作品及其[[Reflexivity\|反思性]]说明共同构成。
@@ -61,12 +64,12 @@ updated: 2026-12-03
 > **[[Assessment Backwash\|评估反拨]]的建设性使用** 当评估任务直接嵌入课程目标时，学生为准备证据而采取的活动就是课程希望他们练习的活动。
 
 > [!claim] [[John Biggs\|Biggs, J.]]
-> **围绕证据进行协商，逐步形成学习活动** 为了证明自己能够运用心理学知识反思课堂决策，在职教师逐步提出了学习日志、学习伙伴、同学科讨论组、简短讲解和试交等做法。评估要求由此反过来塑造了教学与学习活动，最终形成自下而上的[[Constructive Alignment\|建构性对齐]]。[[Argument_Biggs_1999_HERD\|(Biggs, 1999, pp. 72–73)]]
+> **围绕证据进行协商，逐步形成学习活动** 为了证明自己能够运用心理学知识反思课堂决策，在职教师逐步提出了学习日志、学习伙伴、同学科讨论组、简短讲解和试交等做法。评估要求由此反过来塑造了[[Teaching and Learning Activities|教学与学习活动]]，最终形成自下而上的[[Constructive Alignment\|建构性对齐]]。[[Argument_Biggs_1999_HERD\|(Biggs, 1999, pp. 72–73)]]
 
 ---
 
 > [!concept-proposition] 命题二｜对齐越充分，学习过程与评估证据越难分离
-> **活动与结果的重合** 学生通过执行目标任务来学习，也用同一任务的表现证明学习结果，过程与结果的重合源于课程对齐。
+> **活动与结果的重合** 学生通过执行目标任务来学习，也用同一任务的表现证明学习结果，过程与结果的重合源于[[Curriculum Alignment|课程对齐]]。
 
 > [!claim] [[John Biggs\|Biggs, J.]]
 > **档案袋兼具学习工具与评估证据功能** 反思日志在形成反思能力的同时成为反思证据，作品修订在改善表现的同时展示达标程度。由此，学习档案袋同时承担评估达标与持续组织学习活动的教学机制功能。[[Argument_Biggs_1999_HERD\|(Biggs, 1999, p. 73)]]

@@ -8,7 +8,7 @@ subtype: program
 region: finland
 fact_region: "finland"
 fact_kind: "program"
-fact_related_count: 18
+fact_related_count: 19
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Disciplina and Doctrina]]"
   - "[[Empiricism]]"
   - "[[Performance Indicators]]"
+  - "[[Learning Outcomes]]"
   - "[[Praxis]]"
 related_theories:
   - "[[Pragmatic Constructivism]]"
@@ -45,7 +46,7 @@ related_arguments:
 confidence: high
 status: draft
 created: '2026-05-06'
-updated: 2026-11-19
+updated: 2026-12-05
 ---
 
 ---
@@ -88,7 +89,7 @@ updated: 2026-11-19
 
 > [!tension] 争议焦点：质性探索 vs 经验测量
 > - **质性探索与自我转化（蓝方）** SveaSus 的价值在于证明现象本位学习是一场具身、情感与伦理交互的探究过程。真正的学习在于唤醒学生的 ethically conscious，反思自己与世界的关系，无法也无需被简单量化（[[Argument_Schaffar_2024_CogentEdu\|Schaffar & Wolff, 2024, pp. 4, 11]]）。
-> - **经验测量与[[Performance Indicators\|绩效指标]]（红方）** 对于关注宏观成效和国际比较的决策者而言，SveaSus 类的项目因缺乏系统性的对照实验与学习成果的量化测量，难以证明其作为一种“高效教学法”的有效性和可在其他学校大规模复制推广的经验正当性（[[Argument_Schaffar_2024_CogentEdu\|Schaffar & Wolff, 2024, pp. 2, 10–11]]）。
+> - **经验测量与[[Performance Indicators\|绩效指标]]（红方）** 对于关注宏观成效和国际比较的决策者而言，SveaSus 类的项目因缺乏系统性的对照实验与[[Learning Outcomes|学习成果]]的量化测量，难以证明其作为一种“高效教学法”的有效性和可在其他学校大规模复制推广的经验正当性（[[Argument_Schaffar_2024_CogentEdu\|Schaffar & Wolff, 2024, pp. 2, 10–11]]）。
 
 ---
 

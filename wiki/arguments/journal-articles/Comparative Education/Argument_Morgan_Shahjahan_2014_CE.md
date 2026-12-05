@@ -23,6 +23,7 @@ tags:
   - policy-transfer
 related_concepts:
   - "[[International Education]]"
+  - "[[Learning Outcomes]]"
   - "[[Test Production]]"
   - "[[Value Neutrality]]"
   - "[[Politics of Knowledge]]"
@@ -72,16 +73,16 @@ sources:
 part_of:
 status: completed
 created: 2026-10-19
-updated: 2026-10-29
+updated: 2026-12-05
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Morgan_Shahjahan_2014_CE"
 argument_key: "Argument_Morgan_Shahjahan_2014_CE"
 argument_display_title: "The legitimation of OECD's global educational governance: examining PISA and AHELO test production"
 argument_kind: "journal-article"
-argument_related_count: 39
-argument_related_level: 3
-argument_related_stars: "💎"
+argument_related_count: 40
+argument_related_level: 4
+argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
 journal: "Comparative Education"
 book_title: ""
@@ -92,7 +93,7 @@ issuing_organization: ""
 ---
 
 > [!question]
-> 既往[[International Education|国际教育]]治理研究多聚焦于评估工具发布后对主权国家政策的冲击，却忽略了评估工具本身的研发阶段。[[OECD|经济合作与发展组织]]（Organisation for Economic Co-operation and Development, OECD，简称经合组织）在缺乏法律强制力与金融约束手段的前提下，如何在[[PISA|国际学生评估项目]]（Programme for International Student Assessment, PISA）与[[OECD AHELO Project|高等教育学习成果评估]]（Assessment of Higher Education Learning Outcomes, AHELO）的[[Test Production|测验生产]]早期确立自身的专业威权并界定全球教育标准？
+> 既往[[International Education|国际教育]]治理研究多聚焦于评估工具发布后对主权国家政策的冲击，却忽略了评估工具本身的研发阶段。[[OECD|经济合作与发展组织]]（Organisation for Economic Co-operation and Development, OECD，简称经合组织）在缺乏法律强制力与金融约束手段的前提下，如何在[[PISA|国际学生评估项目]]（Programme for International Student Assessment, PISA）与[[OECD AHELO Project|高等教育学习成果评估]]（Assessment of Higher Education [[Learning Outcomes]], AHELO）的[[Test Production|测验生产]]早期确立自身的专业威权并界定全球教育标准？
 
 > [!claim] 核心主张
 > 跨国组织对全球教育治理的合法化与实施在[[Test Production|测验生产]]早期就已全面展开；经合组织依靠承袭既往成功、凝聚知识能力与调动官僚资源三重机制，将特定的测量技术与能力框架制度化，在测评工具成形阶段便已将跨国评价理念与具体的试题编制规程自上而下渗透并植入主权国家的教育实践中。

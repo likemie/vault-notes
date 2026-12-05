@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 26
+person_related_count: 28
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -22,12 +22,14 @@ tags:
   - behaviorism
   - assessment
 related_concepts:
+  - "[[Instructional Design]]"
   - "[[Programmed Instruction]]"
   - "[[Criterion-Referenced Test]]"
   - "[[Paradigm]]"
   - "[[Visible Learning]]"
   - "[[Didaktik]]"
   - "[[Technical Rationality]]"
+  - "[[Learning Outcomes]]"
   - "[[Epistemology]]"
   - "[[Evidence-Based Education]]"
   - "[[Positivism]]"
@@ -57,7 +59,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-17
-updated: 2026-11-15
+updated: 2026-12-05
 ---
 
 （罗伯特·格拉泽）
@@ -65,7 +67,7 @@ updated: 2026-11-15
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 美国当代著名教育心理学家、教学设计理论家，匹兹堡大学杰出教授，匹兹堡大学学习研究与发展中心（Learning Research and Development Center, LRDC）创办人。
+> - **身份位置** 美国当代著名教育心理学家、[[Instructional Design|教学设计]]理论家，匹兹堡大学杰出教授，匹兹堡大学学习研究与发展中心（Learning Research and Development Center, LRDC）创办人。
 > - **核心角色** 承袭[[Behaviorism|行为主义]]心理学与工程系统论传统，开创了个别化[[Programmed Instruction|程序教学]]模型与[[Criterion-Referenced Test|标准参照测验]]，是连接[[B. F. Skinner|斯金纳]]操作性条件反射与当代教学设计工程的关键理论枢纽；其系统控制模型直接启发了[[John Hattie|约翰·哈蒂]]（[[John Hattie]]）的早期教学论建模。
 > - **代表贡献** 首倡标准参照测验（Criterion-Referenced Measurement, CRM），确立以行为目标达成度替代常模群体排名的测评[[Paradigm|范式]]；构建包含起点行为评估、教学过程干预与矫正性反馈回路的四要素教学设计系统；作为早期理论源头深刻形塑了《[[Visible Learning|可见的学习]]》对教学效能与反馈机制的工程学界定。
 
@@ -93,7 +95,7 @@ updated: 2026-11-15
 > [!work-line] 主要著作
 > - **1960 — *Teaching Machines and Programmed Learning: A Source Book*** 系统梳理操作性条件反射原理在自动教学设备与分步程序教材中的应用，奠定行为工程学基础。[[Argument_Nielsen_2021_NordPsych|(Nielsen & Klitmøller, 2021a, p. 4)]]
 > - **1962 — *Training Research and Education*** 阐述教学系统设计模型，将教学划分为教学目标、起点行为、教学程序与表现评价四大相互衔接的闭合模块。
-> - **1963 — *Instructional Technology and the Measurement of Learning Outcomes: Some Questions*** 提出[[Criterion-Referenced Test|标准参照测验]]概念，主张评价应提供个体在特定知识技能标准上的绝对胜任度信息，而非相对于同伴的相对位次。
+> - **1963 — *Instructional Technology and the Measurement of [[Learning Outcomes]]: Some Questions*** 提出[[Criterion-Referenced Test|标准参照测验]]概念，主张评价应提供个体在特定知识技能标准上的绝对胜任度信息，而非相对于同伴的相对位次。
 > - **1976 — *Adaptive Education: Individual Diversity and Learning*** 探索适应性教育[[Paradigm|范式]]，论证教学应依据学生的初始认知状态动态调整外部刺激与支持环境。
 
 ---

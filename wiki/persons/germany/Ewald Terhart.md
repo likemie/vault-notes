@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: "germany"
 person_region: "germany"
-person_related_count: 30
+person_related_count: 35
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -35,35 +35,40 @@ related_concepts:
   - "[[Critique of Evidence-Based Education]]"
   - "[[Paradigm]]"
   - "[[Constructivist Paradigm]]"
-  - "[[Praxis]]"
-  - "[[Phronesis]]"
-  - "[[Bildung]]"
   - "[[Commensuration]]"
+  - "[[Bildung]]"
   - "[[Typicality]]"
-  - "[[Metascience]]"
+  - "[[Document]]"
   - "[[Streetlight Effect]]"
-  - "[[Zone of Desired Effects]]"
+  - "[[Reliability]]"
+  - "[[Metascience]]"
   - "[[Teacher Subject Matter Knowledge]]"
   - "[[Effective Teaching]]"
 related_theories:
   - "[[Stability vs. Variability Dilemma]]"
+  - "[[Process-Product Paradigm]]"
   - "[[Panopticism]]"
 related_methods:
   - "[[Meta-meta-analysis]]"
   - "[[Meta-analysis]]"
+  - "[[Intervention Research]]"
+  - "[[Questionnaire]]"
   - "[[Effect Size]]"
 related_instruments: []
 related_persons:
   - "[[John Hattie]]"
-related_facts: []
+  - "[[Christian Wolff]]"
+  - "[[Wolfgang Beywl]]"
+  - "[[Klaus Zierer]]"
+related_facts:
+  - "[[German Translation of Visible Learning]]"
 related_arguments:
   - "[[Argument_Terhart_2011_JCS]]"
-  - "[[Argument_Terhart_2014_Kallmeyer]]"
   - "[[Argument_Terhart_2014_HolyGrail]]"
 confidence: high
 status: active
 created: 2026-10-17
-updated: 2026-11-23
+updated: 2026-12-05
 ---
 
 ---
@@ -86,7 +91,7 @@ updated: 2026-11-23
 > - **1990s** 历任吕讷堡大学、图宾根大学教育学教授，深度介入两德统一后德国教师教育体系重构与教学论学科规范建设。
 > - **2002–2018** 担任明斯特大学学校教育学与普通教学论讲席教授，历任德国教育科学学会（DGfE）重要专业委员会委员，主持多项国家级教师职业研究课题。
 > - **2011** 在国际期刊《Journal of Curriculum Studies》发表针对[[John Hattie|约翰·哈蒂]]《[[Visible Learning|可见的学习]]》的长篇学术书评，奠定其在国际[[Critique of Evidence-Based Education|循证教育批判]]领域的权威地位。
-> - **2014** 主编出版学术讨论专集《哈蒂研究争鸣：让问题可见》（*Die Hattie-Studie in der Diskussion: Probleme sichtbar machen*），发表首章深入剖析二阶元分析的方法学缺陷与德语学界争鸣。
+> - **2014** 主编出版学术讨论专集《哈蒂研究争鸣：让问题可见》（*Die Hattie-Studie in der Diskussion: Probleme sichtbar machen*），发表首章深入剖析二阶[[Meta-analysis|元分析]]的方法学缺陷与德语学界争鸣。
 > - **2018–至今** 荣休后持续从事教学论思想史与教育政策评析工作。
 
 ---
@@ -98,7 +103,7 @@ updated: 2026-11-23
 
 ---
 
-> [!person-thesis] 主张一｜教学的本质是学科教化与复杂专业实践，不可被脱离内容的统计指标通约技术化
+> [!person-thesis] 主张一｜教学的本质是学科教化与复杂专业实践，不可被脱离内容的统计指标[[Commensuration|通约]]技术化
 > 特哈特明确主张教学的本质构成为学科知识正当性辩护、文化陶冶（[[Bildung]]）与动态师生交互交织的复杂专业实践，坚决反对脱离实质内容的抽象操作技术化倾向。任何试图通过粗放的统计二次[[Commensuration|通约]]消除教育情境[[Typicality|特殊性]]、以单一度量指针支配一线教师的“科学圣杯”，在[[Epistemology|认识论]]上均是脆弱的伪确定性表象。[[Argument_Terhart_2011_JCS|(Terhart, 2011, pp. 430–431, 436)]]
 >
 > > [!thesis-quote] 《课程研究杂志》（2011）
@@ -106,11 +111,11 @@ updated: 2026-11-23
 > >
 > > *“Through repeated cumulation the original detailed empirical information disappears. Of course, it is possible to accumulate money using different channels and to bring different currencies together, but can you do the same with research results from different projects, different methods? And if you do so, is this still reliable—or is the robustness of evidence reduced the more you cumulate even more things that have already been cumulated on lower levels of analysis?”*
 
-> [!person-thesis] 主张二｜二阶元分析缺乏文献质控准入门槛，可见性隐喻潜藏微观心理全景规训
-> 特哈特指出，哈蒂汇总的数百项元分析主要发表于 20 世纪 80 至 90 年代，初级研究更为陈旧，且未设立严谨的方法学质量准入门槛；过程-结果范式陷入了只在量化充分照明处搜寻线索的[[Streetlight Effect|路灯效应]]，排斥了难以度量的育人维度。同时，以大眼睛符号为表征的师生双向注视隐喻，在米歇尔·福柯权力哲学视角下构成了一种精致的现代自我规训技术，将传统的外部行政支配转化为内化的心理监控。[[Argument_Terhart_2014_HolyGrail|(Terhart, 2014, pp. 14, 20–22)]]
+> [!person-thesis] 主张二｜二阶元分析缺乏[[Document|文献]]质控准入门槛，可见性隐喻潜藏微观心理全景规训
+> 特哈特指出，哈蒂汇总的数百项元分析主要发表于 20 世纪 80 至 90 年代，初级研究更为陈旧，且未设立严谨的方法学质量准入门槛；[[Process-Product Paradigm|过程-结果范式]]陷入了只在量化充分照明处搜寻线索的[[Streetlight Effect|路灯效应]]，排斥了难以度量的育人维度。同时，以大眼睛符号为表征的师生双向注视隐喻，在米歇尔·福柯权力哲学视角下构成了一种精致的现代自我规训技术，将传统的外部行政支配转化为内化的心理监控。[[Argument_Terhart_2014_HolyGrail|(Terhart, 2014, pp. 14, 20–22)]]
 >
 > > [!thesis-quote] 《哈蒂研究争鸣：让问题可见》（2014）
-> > 哈蒂并未交代其筛选单项研究或元分析时所遵循的质量评价标准。元分析结论的可靠性高度取决于文献准入标准的严格程度；由于未设严密的方法学门槛，实验控制严谨的干预研究与宽泛粗疏的问卷调查在计算中被一视同仁。[[Argument_Terhart_2014_HolyGrail|(Terhart, 2014, p. 14)]]
+> > 哈蒂并未交代其筛选单项研究或元分析时所遵循的质量评价标准。元分析结论的[[Reliability|可靠性]]高度取决于文献准入标准的严格程度；由于未设严密的方法学门槛，实验控制严谨的[[Intervention Research|干预研究]]与宽泛粗疏的[[Questionnaire|问卷调查]]在计算中被一视同仁。[[Argument_Terhart_2014_HolyGrail|(Terhart, 2014, p. 14)]]
 > >
 > > *Hattie gibt die Kriterien, nach denen er einzelne Studien oder Meta-Analysen ausgewählt hat, nicht an. Die Verlässlichkeit einer Meta-Analyse hängt entscheidend von der Strenge der Einschlusskriterien ab.*
 
@@ -118,7 +123,7 @@ updated: 2026-11-23
 
 > [!influence-path] 影响路径
 > - **理论路径** 捍卫了欧陆古典教学论在英美量化循证大潮中的学理尊严，其建构的[[Stability vs. Variability Dilemma|稳定性与变异性双重困境]]模型成为国际[[Critical Pedagogy|批判教学论]]、教育哲学与[[Metascience|元科学]]审计的基石性框架。
-> - **方法路径** 揭示了二阶元分析中文献跨代断层、缺乏质量评价门槛以及将异质方法强行合并的统计学缺陷，推动了教育研究对效应量绝对排行榜的方法学审思。
+> - **方法路径** 揭示了二阶元分析中文献跨代断层、缺乏质量评价门槛以及将异质方法强行合并的统计学缺陷，推动了教育研究对[[Effect Size|效应量]]绝对排行榜的方法学审思。
 > - **政策与实践路径** 警示教育决策部门防范将可见学习或清算所排行榜物化为行政考核工具的危害，有力捍卫了教师在复杂课堂中的专业自主裁决权。
 
 > [!evidence-grid-a] 相关研究索引
@@ -129,7 +134,7 @@ updated: 2026-11-23
 
 > [!person-network] 关系网络
 > - **批评与对话对象** [[John Hattie]] — 针对其二阶元分析开展长达数年的学术审读，破除圣杯神话。
-> - **德译本争鸣对象** 沃尔夫冈·拜沃尔（Wolfgang Beywl）与克劳斯·齐尔勒（Klaus Zierer） — 评析其德译本《让学习可见》的书名转换意涵及“挑战者与促进者”在德语语境下的概念偏差。
+> - **德译本争鸣对象** [[Christian Wolff|沃尔夫]]冈·拜沃尔（[[Wolfgang Beywl]]）与克劳斯·齐尔勒（[[Klaus Zierer]]） — 评析其德译本《[[German Translation of Visible Learning|让学习可见]]》的书名转换意涵及“挑战者与促进者”在德语语境下的概念偏差。
 
 ---
 

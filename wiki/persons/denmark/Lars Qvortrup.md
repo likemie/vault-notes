@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: denmark
 person_region: "denmark"
-person_related_count: 37
+person_related_count: 38
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -37,6 +37,7 @@ related_concepts:
   - "[[Constructivist Paradigm]]"
   - "[[Positivism]]"
   - "[[Determinism]]"
+  - "[[Learning Outcomes]]"
   - "[[Construct]]"
   - "[[Paradigm Wars]]"
   - "[[Teacher Professional Development Programs]]"
@@ -68,7 +69,7 @@ related_arguments:
 confidence: low
 status: draft
 created: '2026-05-03'
-updated: 2026-11-15
+updated: 2026-12-05
 ---
 
 ---
@@ -122,7 +123,7 @@ updated: 2026-11-15
 ---
 
 > [!influence-path] 影响路径
-> - **理论路径** 将[[Niklas Luhmann|卢曼]]系统论的“结构联结”（系统结构联结）概念深度引入[[Evidence-Based Education|循证教育]]辩护，克服了朴素[[Positivism|实证主义]]的机械[[Determinism|因果决定论]]；提出[[Dynamic Knowledge and Learning Model|动态知识与学习模型]]，为反思与扩展[[John Hattie|哈蒂]]学习结果（Learning Outcomes）[[Construct|构念]]提供了系统论框架。
+> - **理论路径** 将[[Niklas Luhmann|卢曼]]系统论的“结构联结”（系统结构联结）概念深度引入[[Evidence-Based Education|循证教育]]辩护，克服了朴素[[Positivism|实证主义]]的机械[[Determinism|因果决定论]]；提出[[Dynamic Knowledge and Learning Model|动态知识与学习模型]]，为反思与扩展[[John Hattie|哈蒂]]学习结果（[[Learning Outcomes]]）[[Construct|构念]]提供了系统论框架。
 > - **方法路径** 倡导基于二阶控制论与系统观察论的“多透镜[[Epistemology|认识论]]”，主张不同研究方法代表不同的观察位置，为调和教育研究中的定性与定量方法论[[Paradigm Wars|范式之争]]提供了认识论方案。
 > - **政策与实践路径** 作为丹麦引入《[[Visible Learning|可见的学习]]》的关键学术推手，其撰写的导言与政策咨询报告直接影响了丹麦基础教育改革、[[Teacher Professional Development Programs|教师专业发展项目]]与[[School Effectiveness|学校效能]]评估政策的推进。
 > - **跨国传播与论辩** 其 2019 年在 NordSTEP 发表的辩护专论成为国际学术界关于《可见的学习》论争中罕见且具系统理论深度的支持方代表[[Document|文献]]，与北欧及国际批判学界展开长久对话。

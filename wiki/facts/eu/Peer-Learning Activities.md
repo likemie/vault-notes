@@ -11,7 +11,7 @@ subtype: program
 region: eu
 fact_region: "eu"
 fact_kind: "program"
-fact_related_count: 22
+fact_related_count: 24
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Scientific Method]]"
   - "[[Policy Borrowing]]"
   - "[[Evaluator Independence]]"
+  - "[[Learning Outcomes]]"
   - "[[Policy Network]]"
   - "[[Discourse]]"
   - "[[Mimesis]]"
@@ -45,6 +46,7 @@ related_persons:
   - "[[Sotiria Grek]]"
 related_facts:
   - "[[EU]]"
+  - "[[Council of Europe]]"
   - "[[Lisbon Strategy]]"
   - "[[Education and Training 2010]]"
   - "[[European Commission]]"
@@ -56,13 +58,13 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-21
-updated: 2026-11-18
+updated: 2026-12-05
 ---
 
 ---
 
 > [!claim] 项目定位
-> [[EU|欧盟]]同行学习活动（Peer-Learning Activities, PLAs）是欧洲委员会教育与文化总司在[[Lisbon Strategy|里斯本战略]]与[[Open Method of Coordination|开放协调法]]（OMC）框架下设立的常态化政策交流机制。该项目通过组织成员国教育专家赴高绩效国家开展实地考察与政策对话，旨在促进国家间“最佳实践”辨识与自下而上的[[Policy Learning|政策学习]]。[[Argument_Grek_2009_JEdPolicy|(Grek, 2009, pp. 33–34)]]
+> [[EU|欧盟]]同行学习活动（Peer-Learning Activities, PLAs）是[[Council of Europe|欧洲委员会]]教育与文化总司在[[Lisbon Strategy|里斯本战略]]与[[Open Method of Coordination|开放协调法]]（OMC）框架下设立的常态化政策交流机制。该项目通过组织成员国教育专家赴高绩效国家开展实地考察与政策对话，旨在促进国家间“最佳实践”辨识与自下而上的[[Policy Learning|政策学习]]。[[Argument_Grek_2009_JEdPolicy|(Grek, 2009, pp. 33–34)]]
 
 > [!program-context] 项目背景
 > - **立项时间 / 周期** 2005 年前后正式制度化启动，作为“[[Education and Training 2010|教育与培训 2010]]/2020”（ET 2010/2020）工作规划的核心实践机制并持续至今。
@@ -102,7 +104,7 @@ updated: 2026-11-18
 > - **主办与协调方** [[EU|欧盟]]委员会教育文化总司，负责拟定年度活动集群、挑选东道国并提供经费。
 > - **东道国接待方** 芬兰等具有突出政策成效的国家教育部，负责组织实地走访并展示政策实践。[[Argument_Grek_2009_JEdPolicy|(Grek, 2009, p. 33)]]
 > - **参与国同行专家** 各国选派的政策实务官员，带着本国改革痛点参与跨国对照研讨。
-> - **外部[[Evaluator Independence|独立评估者]]** 委托大学科研团队追踪同行学习成果在参与国内部的后续政策吸收转化率。
+> - **外部[[Evaluator Independence|独立评估者]]** 委托大学科研团队追踪同行[[Learning Outcomes|学习成果]]在参与国内部的后续政策吸收转化率。
 
 > [!pathways] 实施路径与管理
 > - **自愿参与机制** 成员国自主选择是否加入特定议题的同行学习活动，保障了国家政策自主权。

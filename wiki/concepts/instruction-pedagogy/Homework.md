@@ -8,7 +8,7 @@ aliases:
 summary: "教师布置并在校外非教学时段由学生独立或在支持下完成的学习任务，其学业效果受学段认知发展高度调节，并在元分析构念聚合与比较基线不对等上面临方法学争议"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 71
+related_count: 76
 related_level: 7
 related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
@@ -40,11 +40,11 @@ related_concepts:
   - "[[Cultural Capital]]"
   - "[[Generative Artificial Intelligence]]"
   - "[[Academic Achievement]]"
+  - "[[Variable]]"
   - "[[Visible Learning]]"
   - "[[Zone of Desired Effects]]"
   - "[[Rote Learning]]"
   - "[[Reflexivity]]"
-  - "[[Variable]]"
   - "[[Causality]]"
   - "[[Homophily]]"
   - "[[Independent Variable]]"
@@ -69,6 +69,7 @@ related_methods:
 related_facts:
   - "[[CREATES Project]]"
   - "[[EEF Teaching and Learning Toolkit]]"
+  - "[[Gymnasium]]"
   - "[[Education Endowment Foundation]]"
   - "[[Teacher Choices]]"
   - "[[Sputnik Shock 1957]]"
@@ -80,16 +81,20 @@ related_arguments:
   - "[[Argument_Snook_2009_NZJES]]"
   - "[[Argument_Johnson_2023_CritEduc]]"
   - "[[Argument_Du_Yuan_2026_AIS]]"
+  - "[[Argument_Beywl_Zierer_2014_TranslationAndRevision]]"
   - "[[Argument_Koller_2014_WhatWorks]]"
+  - "[[Argument_Pant_2014_VisibleEvidence]]"
   - "[[Argument_Terhart_2011_JCS]]"
   - "[[Argument_Nielsen_2021_NordPsych]]"
   - "[[Argument_Sahlgren_2015_CPS]]"
   - "[[Argument_Deng_2016_CE]]"
-  - "[[Argument_Pant_2014_VisibleEvidence]]"
 related_persons:
   - "[[Steve Higgins]]"
-  - "[[Ewald Terhart]]"
+  - "[[Wolfgang Beywl]]"
+  - "[[Klaus Zierer]]"
   - "[[John Hattie]]"
+  - "[[Hans Anand Pant]]"
+  - "[[Ewald Terhart]]"
   - "[[Adrian Simpson]]"
   - "[[Herbert Walberg]]"
   - "[[Ivan Snook]]"
@@ -99,7 +104,7 @@ related_instruments:
 confidence: high
 status: active
 created: 2026-06-08
-updated: 2026-12-04
+updated: 2026-12-05
 ---
 
 > [!def] Homework
@@ -165,7 +170,7 @@ updated: 2026-12-04
 > 2. **中学阶段效应显著** 在初高中阶段，随着前额叶[[Executive Function|执行功能]]、[[Metacognition|元认知调节]]与独立任务管理策略成熟，作业作为长时记忆提取练习与学科概念迁移的关键载体，对学业表现展现出中等偏大的稳健促进作用。[[Argument_Snook_2009_NZJES|(Snook et al., 2009, p. 97)]]
 
 > [!claim] Beywl, W. & Zierer, K.
-> **反驳取消作业的快餐式误读与非认知育人盲区** 沃尔夫冈·贝伊尔（Wolfgang Beywl）与克劳斯·齐勒（Klaus Zierer）针对德语区依据哈蒂家庭作业低位排名主张全面废除作业的倾向指出，作业整体效应仍属弱正向，贸然一夕取消反而可能导致学业表现下滑；同时，高年级中学（如德语区文理中学）设计良好的作业对数、语、理学科能力的促进远高于小学，而低年级定期作业虽在学科认知指标上增益有限，却有助于培养自我调节能力等方法、个人与社会能力，此类效应因哈蒂优先聚焦学科认知成就而大幅落出其统计视野（Zierer, 2013）。[[Argument_Beywl_Zierer_2014_TranslationAndRevision|(Beywl & Zierer, 2014, pp. 152–153)]]
+> **反驳取消作业的快餐式误读与非认知育人盲区** [[Wolfgang Beywl|沃尔夫冈·贝伊尔]]（Wolfgang Beywl）与[[Klaus Zierer|克劳斯·齐勒]]（Klaus Zierer）针对德语区依据[[John Hattie|哈蒂]]家庭作业低位排名主张全面废除作业的倾向指出，作业整体效应仍属弱正向，贸然一夕取消反而可能导致学业表现下滑；同时，高年级中学（如德语区[[Gymnasium|文理中学]]）设计良好的作业对数、语、理学科能力的促进远高于小学，而低年级定期作业虽在学科认知指标上增益有限，却有助于培养自我调节能力等方法、个人与社会能力，此类效应因哈蒂优先聚焦学科认知成就而大幅落出其统计视野（Zierer, 2013）。[[Argument_Beywl_Zierer_2014_TranslationAndRevision|(Beywl & Zierer, 2014, pp. 152–153)]]
 
 ---
 
@@ -181,7 +186,7 @@ updated: 2026-12-04
 > **高频适度原则与课内跟进检查的促学机制** 德语区中学生的大规模纵向[[Cohort Study|追踪研究]]（Trautwein et al., 2002; Trautwein & Köller, 2003）证实，单纯延长作业时长并不带来成绩增益；作业发挥促学效能的关键在于遵循“频次高、题量适度”的设计原则，并且必须由任课教师在后续课堂中进行严格跟进检查与纠偏。脱离课内检查与反馈的过量作业不仅无法转化为学业进步，反而诱发敷衍抄袭与动机衰退。[[Argument_Koller_2014_WhatWorks|(Köller, 2014, pp. 31, 34)]]
 
 > [!claim] Trautwein et al. (2009); [[Argument_Pant_2014_VisibleEvidence|Pant (2014)]]
-> **双变量元分析简化与多层纵向分析的因果反转** [[Hans Anand Pant|汉斯·阿南德·潘特]]（Hans Anand Pant）对照 Cooper et al. (2006) 的家庭作业双变量元分析与 Trautwein et al. (2009) 在瑞士学制中开展的多层纵向分析指出，作业效应随分析层级发生根本分化：在班级层面，纳入瑞士学校轨道类型后，作业数量对学业成绩的正向效应消失，因为低轨道学生被系统性布置了更少作业；在学生层面，控制先前学业水平后，作业时长与后续学业增值呈现反向关联，基础薄弱学生耗时更长却进步更少。这证明单变量汇总极易忽视层级混淆与选择效应。[[Argument_Pant_2014_VisibleEvidence|(Pant, 2014, pp. 138–139)]]
+> **双[[Variable|变量]]元分析简化与多层纵向分析的因果反转** [[Hans Anand Pant|汉斯·阿南德·潘特]]（Hans Anand Pant）对照 Cooper et al. (2006) 的家庭作业双变量元分析与 Trautwein et al. (2009) 在瑞士学制中开展的多层纵向分析指出，作业效应随分析层级发生根本分化：在班级层面，纳入瑞士学校轨道类型后，作业数量对学业成绩的正向效应消失，因为低轨道学生被系统性布置了更少作业；在学生层面，控制先前学业水平后，作业时长与后续学业增值呈现反向关联，基础薄弱学生耗时更长却进步更少。这证明单变量汇总极易忽视层级混淆与选择效应。[[Argument_Pant_2014_VisibleEvidence|(Pant, 2014, pp. 138–139)]]
 
 ---
 

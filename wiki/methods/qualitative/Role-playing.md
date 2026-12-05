@@ -15,7 +15,7 @@ summary: "一种让参与者在具身虚构情境或人机协同中扮演特定�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 47
+method_related_count: 48
 method_related_level: 4
 method_related_stars: "💎⭐"
 method_related_color: "#dbeafe"
@@ -32,6 +32,7 @@ tags:
 related_concepts:
   - "[[Authentic Instruction]]"
   - "[[Critical Thinking]]"
+  - "[[Student Attitude]]"
   - "[[Man-Computer Symbiosis]]"
   - "[[Generative Artificial Intelligence]]"
   - "[[Evaluativist]]"
@@ -39,6 +40,7 @@ related_concepts:
   - "[[Higher-Order Thinking Skills]]"
   - "[[Self-spectator]]"
   - "[[Epistemology]]"
+  - "[[Instructional Design]]"
   - "[[Epistemic Friction]]"
   - "[[Epistemic Agency]]"
   - "[[Classroom Debate]]"
@@ -65,7 +67,6 @@ related_methods:
   - "[[Triangulation]]"
   - "[[Coding in Qualitative Research]]"
   - "[[Meta-analysis]]"
-  - "[[Effect Size]]"
   - "[[Meta-meta-analysis]]"
 related_instruments: []
 related_persons:
@@ -86,7 +87,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-08-03
-updated: 2026-11-02
+updated: 2026-12-05
 ---
 
 ---
@@ -94,7 +95,7 @@ updated: 2026-11-02
 > [!def] Role-playing
 > **角色扮演（Role-playing）** 是一种让参与者在“仿佛”（as-if）的具身、社交或技术中介情境中有意识地代入特定角色并开展交往互动的活动方式（Sellers, 2002, p. 498；Johnstone, 1979/1981）。
 > - **作为教学策略（Pedagogy）** 属于[[Authentic Instruction|真实性教学]]的核心子类，通过创设利益与价值冲突情境，促使学生代入特定社会或学术角色展开论辩与协商，强力激发换位思考并促进[[Critical Thinking|批判性思维]]（[[Argument_Abrami_2015_RER|Abrami et al., 2015, p. 287]]）。
-> - **作为[[Qualitative Research|质性研究]]方法（Research Method）** 一种质性资料收集手段，研究者通过观察、录像与记录参与者在虚构情境中的即兴互动，探索难以通过[[Questionnaire|问卷]]直接触及的深层内隐态度、价值取向与决策机制（Bolton & Heathcote, 1999, p. 57；[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch26|Cohen et al., 2011, Ch. 26]]）。
+> - **作为[[Qualitative Research|质性研究]]方法（Research Method）** 一种质性资料收集手段，研究者通过观察、录像与记录参与者在虚构情境中的即兴互动，探索难以通过[[Questionnaire|问卷]]直接触及的深层内隐[[Student Attitude|态度]]、价值取向与决策机制（Bolton & Heathcote, 1999, p. 57；[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch26|Cohen et al., 2011, Ch. 26]]）。
 > - **作为[[Man-Computer Symbiosis|人机共生]]提示支架（AI Role-playing Prompting）** 在[[Generative Artificial Intelligence|生成式人工智能]]（Generative Artificial Intelligence, GenAI）学习情境中，指通过提示词指令大语言模型扮演特定认知角色（如[[Socrates|苏格拉底]]式启发者、挑剔的同行审稿人或反方辩友），形成认知对抗与求证张力，引导学生承担评价者角色并向[[Evaluativist|评价主义认识立场]]演进（[[Argument_Wu_2025_ER|Wu et al., 2025, pp. 363–366]]）。
 > - **作为即兴演剧与组织交往技术（Theatrical Improvisation & [[Status Transactions]]）** 源自剧作家与导演[[Keith Johnstone|基思·约翰斯通]]（[[Keith Johnstone]]）的即兴戏剧理论，揭示人类在任何情境中的语调、动作与眼神都蕴含着地位协商。角色扮演的核心力量在于实现自我本体地位与扮演地位的解耦（bifurcation of the status you are and the status you play），使地位从固化的等级特权转化为达成实战目标的工具性手段，赋能团队在动态复杂环境中实现即兴自适应协作（Johnstone, 1981；[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch11|Karp & Zamiska, 2025, pp. 122–126]]）。
 
@@ -104,7 +105,7 @@ updated: 2026-11-02
 > - **边界与控制** 必须配合明确的探究目标、地位分流意识与事后复盘（Debriefing）；若无结构化反思，教学易流于单纯娱乐表演，人机交互易陷入机械寒暄，组织交往则易蜕变为虚伪的等级表演。
 
 > [!citation-card] 人机共生中的角色设定支架与[[Epistemology|认识论]]互动
-> 在生成式人工智能教学设计中，通过提示词将大模型设定为具有明确方法约束的学术顾问或审稿人角色，不仅能约束模型的生成边界、规避盲目输出，更能有效倒逼学习者代入批判性研究者角色，对算法推论展开多源核验。[[Argument_Wu_2025_ER|(Wu et al., 2025, p. 364)]]
+> 在生成式人工智能[[Instructional Design|教学设计]]中，通过提示词将大模型设定为具有明确方法约束的学术顾问或审稿人角色，不仅能约束模型的生成边界、规避盲目输出，更能有效倒逼学习者代入批判性研究者角色，对算法推论展开多源核验。[[Argument_Wu_2025_ER|(Wu et al., 2025, p. 364)]]
 >
 > *Prompting GenAI to assume structured academic or review roles [[CREATES Project|CREATES]] productive [[Epistemic Friction]], empowering learners to adopt evaluative stances and maintain [[Epistemic Agency]].*
 

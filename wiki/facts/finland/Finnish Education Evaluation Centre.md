@@ -11,7 +11,7 @@ subtype: organization
 region: finland
 fact_region: "finland"
 fact_kind: "organization"
-fact_related_count: 25
+fact_related_count: 26
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dcfce7"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Lifelong Learning]]"
   - "[[Grandes Ecoles]]"
   - "[[School Choice]]"
+  - "[[Learning Outcomes]]"
   - "[[Discourse]]"
   - "[[Document]]"
   - "[[Academic Achievement]]"
@@ -58,7 +59,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-11-09
-updated: 2026-11-19
+updated: 2026-12-05
 ---
 
 ---
@@ -113,7 +114,7 @@ updated: 2026-11-19
 
 > [!finding-cards] 核心产品与业务矩阵
 > - **高等教育机构质量审核报告（Higher Education Audits）** 针对全芬大学与应用科学大学内部质量保障系统开展的六年一轮外部同行审核，审核通过者颁发具有国际公信力的质量认证铭牌。
-> - **全国基础教育核心学科抽样学力监测（National Learning Outcomes Assessments）** 周期性开展 9 年级学生在母语、数学、科学及外语领域的抽样测验与背景调查，监测课程大纲实施成效与社会公平指数。
+> - **全国基础教育核心学科抽样学力监测（National [[Learning Outcomes]] Assessments）** 周期性开展 9 年级学生在母语、数学、科学及外语领域的抽样测验与背景调查，监测课程大纲实施成效与社会公平指数。
 > - **教育出口质量认证标签（Quality Labels for Export）** 协同教育与文化部为参与出海的芬兰教育课程、培训项目及数字资源提供第三方权威质量背书，确保出口方案符合芬兰[[CORE Education|核心教育]]价值。[[Argument_Kuortti_2025_JEdPolicy|(Kuortti, 2025, p. 385)]]
 > - **国家重大教育改革专项追踪评估** 承担对 2016 年新核心课程大纲、“现象教学”落地情况及高中学制改革的独立第三方长期效果追踪。
 

@@ -7,10 +7,10 @@ title: "Argument_Torres_2022_KMModels"
 argument_key: "Argument_Torres_2022_KMModels"
 argument_display_title: "Louder than words: Review and comparative analysis of knowledge mobilisation models"
 argument_kind: "book-chapter"
-argument_related_count: 49
-argument_related_level: 4
-argument_related_stars: "💎⭐"
-argument_related_color: "#fef3c7"
+argument_related_count: 52
+argument_related_level: 5
+argument_related_stars: "💎⭐⭐"
+argument_related_color: "#fecdd3"
 authors:
   - "[[José Manuel Torres|Torres, J. M.]]"
 source_language: en
@@ -48,6 +48,7 @@ related_concepts:
   - "[[Knowledge Production]]"
   - "[[Technical Rationality]]"
   - "[[Professional Judgment]]"
+  - "[[Social Economy]]"
   - "[[Mutual Learning]]"
   - "[[Research Impact]]"
   - "[[Construct]]"
@@ -62,6 +63,7 @@ related_concepts:
   - "[[Theoretical Perspective]]"
   - "[[Problem Solving]]"
   - "[[The Sublime]]"
+  - "[[Learning Outcomes]]"
   - "[[Discourse]]"
   - "[[Research Scope]]"
 related_theories:
@@ -81,6 +83,7 @@ related_persons:
   - "[[José Manuel Torres]]"
   - "[[Roy Nash]]"
 related_facts:
+  - "[[European Education]]"
   - "[[What Works Network]]"
   - "[[Monash Q Project]]"
   - "[[OECD]]"
@@ -91,7 +94,7 @@ sources:
   - "[[books/Revai(Ed.)_2022_OECD/Ch02_Torres_2022|Ch02_Torres_2022]]"
 status: draft
 created: 2026-09-12
-updated: 2026-11-14
+updated: 2026-12-05
 ---
 ---
 
@@ -213,7 +216,7 @@ updated: 2026-11-14
 > [!claim|step] 论证步骤二　跨领域主流模型显现认识论深化：从单向信息包装演进为功能重叠与双层嵌套生态
 > 四大经典框架不仅映射了从卫生向教育领域的知识迁移，更展现了从行动者中介向功能重叠与生态双层嵌套的系统演进。（pp.37–46）
 
-为了实证检验理论演进轨迹，本项比较在公共卫生、社会经济政策与教育领域甄选了四组被广泛引用、经国际同行公认且开创了新视角的代表性主流模型，开展深度的个案剖析与横向比照。（pp.37–43）
+为了实证检验理论演进轨迹，本项比较在公共卫生、[[Social Economy|社会经济]]政策与教育领域甄选了四组被广泛引用、经国际同行公认且开创了新视角的代表性主流模型，开展深度的个案剖析与横向比照。（pp.37–43）
 
 > [!sub-claim] 1. Lavis 知识转移战略框架：以五问为核心的受众定制化组织模型
 
@@ -278,7 +281,7 @@ Gough et al. (2011, 2018, 2019) 历经近十年迭代，将教育知识动员推
 >
 > - **Panel A：证据生产-使用系统初构（Gough et al., 2011）**
 >
->   系统梳理欧洲教育决策中的证据利用，明确确立生产、中介与使用三元构件，并率先引入多元利益相关者参与、全系统协调及针对证据利用本身的元研究（Research on Evidence Production and Use）三大全新维度。（pp.41–42）
+>   系统梳理[[European Education|欧洲教育]]决策中的证据利用，明确确立生产、中介与使用三元构件，并率先引入多元利益相关者参与、全系统协调及针对证据利用本身的元研究（Research on Evidence Production and Use）三大全新维度。（pp.41–42）
 >
 > - **Panel B：左右倒置重塑推拉结构（Gough, Maidment, & Sharples, 2018）**
 >
@@ -436,7 +439,7 @@ Révai (2020) 在 [[OECD]] 工作论文中提出了教育生态中证据与创�
 面向未来模型的协同建构，实践演进路径主要包含四个方向：（pp.51–52）
 
 > [!pathways] 构建下一代教育证据生态系统模型的四大行动路径
-> - **确立学生与教师专业学习的终极目标基准** 突破纯技术中介指标，将改善学生学习成果与支持教育者专业学习置于不可动摇的显性价值地位，指引系统演进方向。
+> - **确立学生与教师专业学习的终极目标基准** 突破纯技术中介指标，将改善学生[[Learning Outcomes|学习成果]]与支持教育者专业学习置于不可动摇的显性价值地位，指引系统演进方向。
 > - **包容多元形态知识并推动证据与教育创新共生** 承认[[Phronesis\|实践智慧]]、默会经验与学术证据的对等合法性，将知识动员过程实质定位为面向教学难题解决的知识创生与创新扩散过程。
 > - **突破组织标签转向多维重叠的功能视角** 摒弃研究者-实践者二元割裂标签，以功能为轴心建模，为系统内行动者的跨界流动与复合职能履职提供制度空间。
 > - **构建全系统宏观协调机制与共享[[Discourse|话语]]体系** 搭建跨越政府、大学与中小学的常态化协商平台，在共同专业语言下消除隔阂，推动教育证据生态系统的高效自适应演化。（pp.51–52）

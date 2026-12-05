@@ -11,7 +11,7 @@ subtype: program
 region: global
 fact_region: "global"
 fact_kind: "program"
-fact_related_count: 21
+fact_related_count: 23
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
@@ -28,6 +28,7 @@ related_concepts:
   - "[[Normal School]]"
   - "[[Development Education]]"
   - "[[Paradigm]]"
+  - "[[Horizontal Coordination]]"
   - "[[Critical Thinking Disposition]]"
   - "[[Credential Inflation]]"
   - "[[21st Century Skills and Competencies Discourse]]"
@@ -46,6 +47,7 @@ related_facts:
   - "[[1960 Bellagio Conference]]"
   - "[[UNESCO]]"
   - "[[International Institute for Educational Planning]]"
+  - "[[International Standard Classification of Education]]"
   - "[[International Indicators of Education Systems]]"
   - "[[PISA]]"
   - "[[1961 Policy Conference on Economic Growth and Investment in Education]]"
@@ -54,7 +56,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-12
-updated: 2026-11-19
+updated: 2026-12-05
 ---
 
 > [!claim] 项目定位
@@ -99,14 +101,14 @@ updated: 2026-11-19
 
 > [!pathways] 实施路径与管理
 > - **纵向传导与支持** 巴黎总部提供标准化预测公式与参数校验工具箱，按季度开展六国规划官员联合研修班，确保国家小组严格依循统一方法学操作。
-> - **横向跨部门协同** 强制要求借贷国打破教育部与经济财政部的传统壁垒，由经济部产出预测直接决定教育部未来各学段招生指标。
+> - **横向[[Horizontal Coordination|跨部门协同]]** 强制要求借贷国打破教育部与经济财政部的传统壁垒，由经济部产出预测直接决定教育部未来各学段招生指标。
 > - **动态反馈与调整** 在实际执行中发现劳动生产率提升快于预期时，经合组织派遣专家组前往罗马、马德里等地进行参数微调。
 
 ---
 
 > [!indicators] 评估指标体系
 > - **投入指标** 教育支出占国民生产总值（GNP）比重（普遍要求提升至 4%–5%）、公立学校基础设施基建投资额。
-> - **过程与依从性指标** 职业分类编码与 ISCED 标准衔接完整率、各学段招生配额执行达标率。
+> - **过程与依从性指标** 职业分类编码与 [[International Standard Classification of Education|ISCED]] 标准衔接完整率、各学段招生配额执行达标率。
 > - **产出与结果指标** 中等教育普及率快速攀升、工程与技术类高等教育毕业生占比、劳动力文盲率降幅。
 
 > [!finding-cards] 核心实证结论

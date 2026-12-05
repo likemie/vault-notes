@@ -22,6 +22,7 @@ tags:
 related_concepts:
   - "[[Output-Oriented Governance]]"
   - "[[Gatekeepers]]"
+  - "[[Student Attitude]]"
   - "[[School Leadership]]"
   - "[[Academic Achievement]]"
   - "[[Heterogeneity]]"
@@ -34,6 +35,7 @@ related_concepts:
   - "[[Dependent Variable]]"
   - "[[School Inspection]]"
   - "[[Paradigm]]"
+  - "[[Learning Outcomes]]"
   - "[[School Autonomy]]"
   - "[[PISA Shock]]"
   - "[[Evidence-Based School Development]]"
@@ -45,6 +47,7 @@ related_concepts:
 related_theories:
   - "[[Educational Governance Framework]]"
   - "[[Organizational Culture]]"
+  - "[[Institutional Logics]]"
 related_methods:
   - "[[Cluster Analysis]]"
   - "[[Likert Scale]]"
@@ -63,22 +66,23 @@ related_persons:
 related_facts:
   - "[[PISA]]"
   - "[[Schulqualität Allgemeinbildung]]"
+  - "[[Independent Schools Initiative]]"
 related_arguments: []
 sources:
   - "[[sources/Altrichter_2019_ZfB/Altrichter_2019_ZfB|Altrichter_2019_ZfB]]"
 part_of:
 status: draft
 created: 2026-09-18
-updated: 2026-10-29
+updated: 2026-12-05
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Altrichter_2019_ZfB"
 argument_key: "Argument_Altrichter_2019_ZfB"
 argument_display_title: "Schulleitungen und evidenzbasierte Bildungsreform im Schulwesen"
 argument_kind: "journal-article"
-argument_related_count: 38
-argument_related_level: 3
-argument_related_stars: "💎"
+argument_related_count: 42
+argument_related_level: 4
+argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
 journal: "Zeitschrift für Bildungsforschung"
 book_title: ""
@@ -89,7 +93,7 @@ issuing_organization: ""
 ---
 
 > [!question]
-> 德语区国家（德国、奥地利、瑞士）的基础教育系统在过去二十年经历了深刻的治理转型，逐步从传统的投入导向科层规制转向强调国家标准设定、学业成效监测与数据诊断反馈的[[Output-Oriented Governance\|产出导向治理]]。在这一新型治理架构下，宏观政策对中小学校长提出了截然不同的角色期待——校长被赋予学校变革[[Gatekeepers\|把关人]]与教学质量管理者的核心职能。然而，基层学校长期习惯于传统的科层运行方式，一线校长在多大程度上真正认同并接纳这种循证治理理念？校长群体内部的治理态度是否存在系统性的群体分化？高度认同产出导向与循证工具的校长，在日常工作中是否开展了更多的学校改进活动？这种观念差异是否切实改变了校长的工作时间分配，并促成其领导角色的转变？
+> 德语区国家（德国、奥地利、瑞士）的基础教育系统在过去二十年经历了深刻的治理转型，逐步从传统的投入导向科层规制转向强调国家标准设定、学业成效监测与数据诊断反馈的[[Output-Oriented Governance\|产出导向治理]]。在这一新型治理架构下，宏观政策对中小学校长提出了截然不同的角色期待——校长被赋予学校变革[[Gatekeepers\|把关人]]与教学质量管理者的核心职能。然而，基层学校长期习惯于传统的科层运行方式，一线校长在多大程度上真正认同并接纳这种循证治理理念？校长群体内部的治理[[Student Attitude|态度]]是否存在系统性的群体分化？高度认同产出导向与循证工具的校长，在日常工作中是否开展了更多的学校改进活动？这种观念差异是否切实改变了校长的工作时间分配，并促成其领导角色的转变？
 
 > [!claim] 核心主张
 > 奥地利中小学校长对各类治理工具的价值认同呈现出三种截然不同的形态：真正高度认同产出导向与循证治理的校长仅占少数（27.5%），超过七成的校长仍寄希望于追加外部资源投入（37.5%）或对外部改革持消极观望态度（35.0%）。然而，实证检验表明，循证型校长在推动教学改进与教师协同上投入了显著更多的时间与精力；在时间分配上，他们将课堂直接授课时间大幅压缩了近 14 个百分点，转而显著增加了深入课堂听课、与教师开展教学研讨以及组织校本质量评估的时间，从而在实际行动中转型为具有专业经营意识的教育企业管理者。
@@ -163,10 +167,10 @@ issuing_organization: ""
 
 理解当前[[School Leadership|学校领导]]实践，必须首先考察教育治理模式的宏观转型。[[Herbert Altrichter|赫伯特·阿尔特里希特]]（Herbert Altrichter）等学者指出，德语区基础教育在过去数十年经历了从传统投入规制向产出导向[[Output-Oriented Governance|循证治理]]的深层[[Paradigm|范式]]转换：
 
-> [!contrast-table] 投入导向治理与产出导向治理的制度逻辑对比
+> [!contrast-table] 投入导向治理与产出导向治理的[[Institutional Logics|制度逻辑]]对比
 > | 制度维度 | 传统投入导向治理（Input-Steuerung） | 新型产出导向治理（Output-Steuerung） |
 > |---|---|---|
-> | **调控重心与手段** | 依赖严格的事前行政规制（法律法规、教学大纲、课时标准、统审教材、编制与经费划拨） | 聚焦教学实施后的实际学习成果，依托国家标准、统考监测、督导诊断与数据反馈 |
+> | **调控重心与手段** | 依赖严格的事前行政规制（法律法规、教学大纲、课时标准、统审教材、编制与经费划拨） | 聚焦教学实施后的实际[[Learning Outcomes\|学习成果]]，依托国家标准、统考监测、督导诊断与数据反馈 |
 > | **组织制度假设** | 依托信任与良好意愿逻辑（Meyer & Rowan, 1977）：假定投入合规与程序正确则教学自然达标 | 理性改进循环：设定标准 $\rightarrow$ 测评督导 $\rightarrow$ 诊断差距 $\rightarrow$ 反馈数据 $\rightarrow$ 循证决策 |
 > | **权力分配原则** | 行政集权统辖，对单校微观教学与组织运行实施详细控制 | 目标的统一设定与路径的自主探索原则（Heid, 2003），中央管目标、单校掌路径 |
 > | **学校领导角色** | 听命于上级行政指令的科层办事员与兼任行政的资深教师 | 协调校本循证改进的[[Gatekeepers\|把关人]]、组织变革中枢与教育企业管理者 |
@@ -305,7 +309,7 @@ issuing_organization: ""
 ---
 
 > [!citation-card] 治理转型的产出导向与行动者重构
-> 在这一阶段，用于推行产出导向的工具（通常也被称为[[Output-Oriented Governance\|循证治理]]）被系统开发出来并全面铺开，作为整个系统各层级开展决策与发展的核心要素。在行动者层面，基层学校的专业人员被要求将精力投入自主学校发展，但必须遵循路径自主而非目标自主的原则，紧密对齐既定的能力与过程目标；[[School Leadership\|学校领导]]者的重要性随之进一步凸显，他们必须动员、协调并支持教师关注目标、解读数据反馈并采取教学改进活动。
+> 在这一阶段，用于推行产出导向的工具（通常也被称为[[Output-Oriented Governance\|循证治理]]）被系统开发出来并全面铺开，作为整个系统各层级开展决策与发展的核心要素。在行动者层面，基层学校的专业人员被要求将精力投入[[Independent Schools Initiative|自主学校]]发展，但必须遵循路径自主而非目标自主的原则，紧密对齐既定的能力与过程目标；[[School Leadership\|学校领导]]者的重要性随之进一步凸显，他们必须动员、协调并支持教师关注目标、解读数据反馈并采取教学改进活动。
 >
 > *In dieser Phase werden also Instrumente zur Umsetzung von Outputorientierung (oft auch als evidenzbasierte Steuerung bezeichnet) ausgearbeitet, auf ganzer Breite bereitgestellt und als wesentliche Elemente des Entscheidens und Entwickelns auf allen Systemebenen postuliert... Die Berufstätigen in den Einzelschulen sollen weiterhin Energien in autonome Schulentwicklung kanalisieren, diese jedoch – in einer Autonomie der Wege, nicht der Ziele – stärker auf die vorgegebenen Kompetenz- und Prozessziele ausrichten. Schulleitungen werden noch bedeutsamer, weil sie – damit zielgerichtete und ergebnisorientierte Entwicklung geschieht – die Lehrpersonen zur Beachtung von Zielen, zur Interpretation von Datenfeedback und zu unterrichtsbezogenen Entwicklungshandlungen motivieren, koordinieren und unterstützen müssen.*
 

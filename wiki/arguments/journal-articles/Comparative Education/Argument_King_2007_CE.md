@@ -29,9 +29,12 @@ related_concepts:
   - "[[Document]]"
   - "[[Alienation]]"
   - "[[Further Education]]"
+  - "[[Learning Outcomes]]"
   - "[[Performance Indicators]]"
   - "[[Cultural Capital]]"
   - "[[Educational Level]]"
+  - "[[Social Economy]]"
+  - "[[Student Attitude]]"
 related_theories: []
 related_methods:
   - "[[Documentary Analysis]]"
@@ -59,16 +62,16 @@ sources:
 part_of: null
 status: draft
 created: 2026-11-05
-updated: 2026-11-15
+updated: 2026-12-05
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_King_2007_CE"
 argument_key: "Argument_King_2007_CE"
 argument_display_title: "Multilateral agencies in the construction of the global agenda on education"
 argument_kind: "journal-article"
-argument_related_count: 29
-argument_related_level: 2
-argument_related_stars: "⭐⭐"
+argument_related_count: 32
+argument_related_level: 3
+argument_related_stars: "💎"
 argument_related_color: "#dbeafe"
 journal: "Comparative Education"
 book_title: ""
@@ -223,7 +226,7 @@ issuing_organization: ""
 > - **青年与成人学习需求** 确保通过公平获得适当的学习与生活技能项目，满足所有青年和成人的学习需求。
 > - **成人识字率提升** 到 2015 年实现成人识字水平提高 50%（尤其是妇女），并确保所有成人享有公平接受基础与[[Further Education|继续教育]]的机会。
 > - **消除教育性别差距** 到 2005 年在初等和中等教育中消除性别差距，到 2015 年实现教育性别平等，重点确保女童完全平等地获得并达成优质基础教育。
-> - **全面提升教育质量** 全面改善教育质量的各个方面，追求卓越，确保所有人都能在识字、算术与必备生活技能方面取得公认且可测量的学习成果。
+> - **全面提升教育质量** 全面改善教育质量的各个方面，追求卓越，确保所有人都能在识字、算术与必备生活技能方面取得公认且可测量的[[Learning Outcomes|学习成果]]。
 
 > [!sub-claim] 2. 联合国官僚在峰会后闭门提炼指标，再次剔除了达喀尔的核心目标
 
@@ -251,7 +254,7 @@ issuing_organization: ""
 > [!factors] 决定学校入学率长期演化的核心因素（Clemens, 2004）
 > - **宏观经济增长基础** 持续的经济增长与家庭收入提升构成支撑儿童长期入学的物质前提。
 > - **代际[[Cultural Capital|文化资本]]积累** 父母[[Educational Level|受教育水平]]的缓慢提高对子女在学留存率具有决定性影响，其演变速度受制于历史周期。
-> - **短期政策干预局限** 外部援助机构短期设定的政策补贴与宣誓性时间表，在脱离社会经济基础时往往成效有限且容易反弹。
+> - **短期政策干预局限** 外部援助机构短期设定的政策补贴与宣誓性时间表，在脱离[[Social Economy|社会经济]]基础时往往成效有限且容易反弹。
 > - **频繁目标重置弊端** 国际多边机构不断设定与重设短周期硬性目标（如 2000 年推迟至 2015 年），容易导致受援国陷入疲于应付外部考核的形式主义。
 
 > [!sub-claim] 2. 孤立推进缺乏经济增长与生产能力支撑的社会指标无法长期维系
@@ -295,7 +298,7 @@ issuing_organization: ""
 ---
 
 > [!warning] 自述局限
-> 所展开的论证具有探索性与初步性特征（very provisional argument）。研究主要聚焦于多边机构的高层政策文本与公开决策过程，亟需在关键国际多边机构内部档案以及发展中国家中央规划部门和各部委规划司局中开展更深入的实地与档案实证研究，以进一步检验不同类型受援国对外部议程的真实态度。
+> 所展开的论证具有探索性与初步性特征（very provisional argument）。研究主要聚焦于多边机构的高层政策文本与公开决策过程，亟需在关键国际多边机构内部档案以及发展中国家中央规划部门和各部委规划司局中开展更深入的实地与档案实证研究，以进一步检验不同类型受援国对外部议程的真实[[Student Attitude|态度]]。
 
 ---
 

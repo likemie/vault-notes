@@ -6,9 +6,9 @@ aliases:
 summary: "以理由权衡、有目的的反思判断和自我调节为核心，整合认知技能、思维倾向、领域知识与情境标准；在教育研究中用于设计教学、界定学习结果并检验课程与评估的构念效度。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 129
-related_level: 12
-related_stars: "💎💎💎💎"
+related_count: 131
+related_level: 13
+related_stars: "💎💎💎💎⭐"
 related_color: "#ddd6fe"
 tags:
   - theme/critical-thinking
@@ -84,6 +84,7 @@ related_concepts:
   - "[[IB Diploma Programme]]"
   - "[[Extended Essay]]"
   - "[[21st Century Skills and Competencies Discourse]]"
+  - "[[Learning Outcomes]]"
   - "[[General Education]]"
   - "[[International Baccalaureate]]"
   - "[[Constructivist Paradigm]]"
@@ -120,6 +121,7 @@ related_persons:
   - "[[Aristotle]]"
 related_facts:
   - "[[World Bank]]"
+  - "[[Zhongkao]]"
   - "[[OECD]]"
   - "[[CRITHINKEDU Project]]"
   - "[[CALOHEE Project]]"
@@ -154,7 +156,7 @@ related_instruments:
 confidence: medium
 status: stable
 created: 2026-06-30
-updated: 2026-11-25
+updated: 2026-12-05
 ---
 
 > [!def] Critical Thinking
@@ -229,7 +231,7 @@ updated: 2026-11-25
 > - **分析性** 觉察潜在问题并重视理由与证据。
 > - **系统性** 有条理地处理复杂问题。
 > - **推理自信** 信任经审查的推理能力。
-> - **判断成熟度** 在不确定情境中考虑多种可能性和限制条件。[[Argument_Cole_2015_AJE|(Cole et al., 2015, pp. 251–252, 257–258)]]
+> - **判断成熟度** 在不确定情境[[Zhongkao|中考]]虑多种可能性和限制条件。[[Argument_Cole_2015_AJE|(Cole et al., 2015, pp. 251–252, 257–258)]]
 
 > [!index-table] Teach 课堂观察工具中的批判性思维三阶[[Operationalization|操作化]]规程与学科行为锚点
 > | 观察行为指标 | 低质量表现（Low: 1–2 分） | 中等质量表现（Medium: 3 分） | 高质量表现（High: 4–5 分） |
@@ -491,7 +493,7 @@ updated: 2026-11-25
 > | [[Argument_Bergeron_2015_TeachingTOK\|Bergeron and Rogers (2015)]] | $N = 960$ 名全球 [[IB Diploma Programme\|IBDP]] 教师 | [[Questionnaire\|问卷调查]]与开放编码 | 批判性思维在其他学科（441 次）、[[Extended Essay\|拓展文章]]（154 次）及大学学业（226 次）中的溢出频次 | 教师反馈批判性思维为显性探究课程中最高频溢出的[[21st Century Skills and Competencies Discourse\|核心素养]]；同时“评估批判性思维进展”列为首要教学痛点（$M = 3.56/5$） | — | 质性与频数证据，证实显性思维教学的可迁移性，但依赖自报数据 |
 > | Arum and Roksa (2011)，引自 [[Argument_Bouckaert_2023_OECD\|Bouckaert (2023)]] | $N = 2{,}322$ 名全美本科生（24 所高校） | 4 年纵向追踪（[[Collegiate Learning Assessment\|CLA]] 测验） | 批判性思维与复杂推理能力纵向增长率 | 45% 学生前两年无统计显著增益；36% 学生四年全周期无显著增益 | $p < .05$ 显著性判定 | 揭示大学本科阶段批判性思维增益匮乏的“学术漂泊”现象 |
 > | Loyalka et al. (2021)，引自同上 | $N > 30{,}000$ 名中、印、俄、美 STEM 本科生 | 跨国纵向追踪（[[ETS HEIghten Critical Thinking Assessment\|ETS HEIghten]] 测验） | 批判性思维技能跨学段增长轨迹 | 中俄学生大一入学生源测试显著高于美生，但就读四年间技能无明显增长或相对下滑，最终被美生反超 | 跨国组间差异显著 | 证实大学阶段教学法与批判性思维培养对高阶心智增长的决定性作用 |
-> | AAC and U (2016) 调查，引自同上 | $N = 325$ 所全美高校学术主管 | 宏观院校调查 | 全校通用成果标准与量规采纳率 | 85% 高校建立全校通用成果标准，其中 98% 包含批判性思维；开展累积评价的高校中 91% 使用评分量规，42% 采纳 [[VALUE Rubrics\|VALUE]] 量规 | — | 宏观管理实践数据，证实批判性思维已成为全校性核心学习成果 |
+> | AAC and U (2016) 调查，引自同上 | $N = 325$ 所全美高校学术主管 | 宏观院校调查 | 全校通用成果标准与量规采纳率 | 85% 高校建立全校通用成果标准，其中 98% 包含批判性思维；开展累积评价的高校中 91% 使用评分量规，42% 采纳 [[VALUE Rubrics\|VALUE]] 量规 | — | 宏观管理实践数据，证实批判性思维已成为全校性核心[[Learning Outcomes\|学习成果]] |
 > | EUA Trends (2018) 调查，引自同上 | $N = 303$ 所全欧大学（覆盖 43 国） | 宏观院校调查 | 预期学习成果与考核方式改革 | 76% 大学为所有课程设定预期成果，88% 大学据此调整了考核方式，但 66% 在考核对齐中遭遇制度阻碍 | — | 欧洲高等教育区大范围普查，揭示批判性思维教学与考核对齐的制度惯性 |
 > | [[CRITHINKEDU Project\|CRITHINKEDU]] (Dominguez, 2018)，引自同上 | $N = 53$ 名欧洲 9 国大学教师 | 深度[[Qualitative Interview\|质性访谈]] | 日常课程中批判性思维显性测评工具使用率 | 47 / 53 名任课教师在日常教学考核中完全没有使用任何特定工具或显性量规 | — | 揭示高校微观教学中显性[[Critical Thinking Assessment\|批判性思维测评]]工具与教师评价素养的严重匮乏 |
 > | [[Argument_Li_2026_CEAI\|Li et al. (2026)]] | $N = 67$ 项高等教育实证研究（涵盖 2022–2025 年全球高校样本） | [[Systematic Review\|系统综述]]与主题综合 | ChatGPT 对批判性思维（CT）影响的主题频数分布 | 促进维度：[[Metacognition\|元认知]]参与（27 项）、论证建构（22 项）、查错核验（19 项）、自我调节（17 项）、学科推理（15 项）；风险维度：过度依赖与心智惰性（21 项）、浅层参与（18 项）、论证退化（14 项）、元[[Cognitive Offloading\|认知卸载]]（12 项） | — | 质性主题证据，揭示[[Generative Artificial Intelligence\|生成式 AI]] 对批判性思维的促进高度依存于反思提示、结构化脚手架与 AI 素养 |

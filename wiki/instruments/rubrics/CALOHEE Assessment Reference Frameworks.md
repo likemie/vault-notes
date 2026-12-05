@@ -9,7 +9,7 @@ aliases:
 summary: "由欧盟委员会与Tuning学院研制的欧洲高等教育多维评价量规与参照框架体系，覆盖土木工程、教师教育、历史、护理和物理五大专业，将都柏林描述符解构为可测量的批判性思维与创造力学科化表现矩阵。"
 type: instrument
 instrument_type: rubric
-instrument_related_count: 25
+instrument_related_count: 26
 instrument_related_level: 2
 instrument_related_stars: "⭐⭐"
 instrument_related_color: "#ffedd5"
@@ -32,6 +32,7 @@ tags:
   - region/europe
 related_concepts:
   - "[[Authentic Assessment]]"
+  - "[[Learning Outcomes]]"
   - "[[Scoring Rubrics]]"
   - "[[Criterion-Referenced Test]]"
   - "[[Higher-Order Thinking Skills]]"
@@ -65,7 +66,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-08-28
-updated: 2026-10-26
+updated: 2026-12-05
 ---
 
 ---
@@ -73,7 +74,7 @@ updated: 2026-10-26
 > [!instrument-profile] [[CALOHEE Project\|CALOHEE]] 评价参照框架
 > - **工具类型** 学科化[[Authentic Assessment\|表现性评价]]量规与参照框架体系（Assessment Reference Frameworks）。
 > - **开发者与年份** Wagenaar, R. / Tuning 学院与格罗宁根大学（2018）。[[Argument_Bouckaert_2023_OECD\|(Bouckaert, 2023, p. 28)]]
-> - **测量目的** 为欧洲高等教育区高校提供兼具学科专业深度与国际可比性的学习成果评价标准，支撑课程设计、教学交付与专业层面质量保障。
+> - **测量目的** 为欧洲高等教育区高校提供兼具学科专业深度与国际可比性的[[Learning Outcomes|学习成果]]评价标准，支撑课程设计、教学交付与专业层面质量保障。
 > - **实施方式** 嵌入日常专业课程考核，采用多级[[Scoring Rubrics|评分量规]]（Rubrics）对真实性表现任务、项目设计、论文与临床实习进行[[Criterion-Referenced Test\|标准参照]]评定。
 
 > [!citation-card] 开发者愿景界定

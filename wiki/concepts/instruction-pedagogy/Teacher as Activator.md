@@ -10,10 +10,10 @@ aliases:
 summary: "约翰·哈蒂在《可见的学习》中提出的有效教师行为构念，特指主动主导教学进程、设定高挑战目标、高频提供形成性反馈并透视学生认知进程的教师行为模式；与被动退隐的促进型教师相对立，其实证干预平均效应量达 d=0.60。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 46
-related_level: 4
-related_stars: "💎⭐"
-related_color: "#fdba74"
+related_count: 53
+related_level: 5
+related_stars: "💎⭐⭐"
+related_color: "#fecdd3"
 tags:
   - teacher-as-activator
   - visible-learning
@@ -27,6 +27,7 @@ related_concepts:
   - "[[Scaffolding]]"
   - "[[Direct Instruction]]"
   - "[[Constructivist Paradigm]]"
+  - "[[Problem Solving]]"
   - "[[Reciprocal Teaching]]"
   - "[[Mastery Learning]]"
   - "[[Metacognition]]"
@@ -39,6 +40,7 @@ related_concepts:
   - "[[Individualised Instruction]]"
   - "[[Epistemology]]"
   - "[[Paradigm]]"
+  - "[[International Education]]"
   - "[[Cooperative Learning]]"
   - "[[Lecturing]]"
   - "[[Placemat]]"
@@ -47,10 +49,12 @@ related_concepts:
   - "[[Euphemism Treadmill]]"
   - "[[Progressive Education]]"
   - "[[Inductive Teaching]]"
+  - "[[Heterogeneity]]"
   - "[[Feedback]]"
   - "[[Academic Achievement]]"
   - "[[Think-Pair-Share]]"
   - "[[Constructivist Instruction]]"
+  - "[[Document]]"
 related_theories:
   - "[[Creative Problem Solving]]"
   - "[[Process-Product Paradigm]]"
@@ -58,9 +62,12 @@ related_methods:
   - "[[Meta-analysis]]"
   - "[[Effect Size]]"
   - "[[Classroom Observation]]"
+  - "[[Meta-meta-analysis]]"
 related_persons:
   - "[[John Hattie]]"
   - "[[Ewald Terhart]]"
+  - "[[Wolfgang Beywl]]"
+  - "[[Klaus Zierer]]"
   - "[[Steven Pinker]]"
   - "[[Hans Anand Pant]]"
 related_arguments:
@@ -86,7 +93,7 @@ updated: 2026-12-05
 > - **边界** 聚焦微观课堂教学行为的效能差异，不代表传统威权式单向灌输，亦不否定学生自主建构认知的必要性。
 
 > [!citation-card] [[Ewald Terhart|特哈特]]论挑战者与协助者教师角色的效能分野
-> [[Ewald Terhart|特哈特]]将[[John Hattie|哈蒂]]模型中的“激活者”（teacher as activator）与“促进者”（teacher as facilitator）对译为“挑战者”（Herausforderer）与“协助者”（Erleichterer），区别于德译本的“导演”与“主持人”；实证对照表明，将清晰要求、直接讲授与持续学习监控及结果反馈结合的主导型教学（平均 $d=0.60$），其成效远高于依赖归纳式问题解决并放任自主探索的协助型教学（平均 $d=0.17$）。[[Argument_Terhart_2014_HolyGrail|(Terhart, 2014, p. 19)]]
+> [[Ewald Terhart|特哈特]]将[[John Hattie|哈蒂]]模型中的“激活者”（teacher as activator）与“促进者”（teacher as facilitator）对译为“挑战者”（Herausforderer）与“协助者”（Erleichterer），区别于德译本的“导演”与“主持人”；实证对照表明，将清晰要求、直接讲授与持续学习监控及结果反馈结合的主导型教学（平均 $d=0.60$），其成效远高于依赖归纳式[[Problem Solving|问题解决]]并放任自主探索的协助型教学（平均 $d=0.17$）。[[Argument_Terhart_2014_HolyGrail|(Terhart, 2014, p. 19)]]
 >
 > *Er stellt die Lehrperson als Herausforderer (teacher as activator) der Lehrperson als Erleichterer (teacher as facilitator) gegenüber [...] Die Ergebnisse zeigen, dass aktiver, gelenkter Unterricht, der die Lernenden in ein recht enges Korsett von klaren Anforderungen, direktivem Unterricht und ständiger Lernkontrolle bzw. Ergebnisrückmeldung einspannt, effektiver ist als ungeleiteter, erleichternder Unterricht, der auf induktive Problemlösungsprozesse setzt und eigenständige Lösungswege etc. zulässt.*
 
@@ -128,7 +135,7 @@ updated: 2026-12-05
 > **认知理论与教学法的范畴厘清** 澄清建构主义属于说明人类如何理解世界的[[Epistemology|认识论]][[Paradigm|范式]]，不可直接推导为降低教学干预密度的行动指南。
 
 > [!claim] Terhart, E.
-> **建构主义认识论与直接教学的内在兼容** 针对国际教育学界借建构主义之名推行教师边缘化与课堂放任的思潮，特哈特引述哈蒂论断指出，学习在心智本质上确实是主动建构的，然而这种内在建构恰恰需要结构严整的外在讲授、概念支架与即时反馈作为催化条件。将建构主义误读为教师退隐的放任教学，混淆了心理学习机制与学校教学工程的逻辑界限。[[Argument_Terhart_2014_HolyGrail|(Terhart, 2014, p. 20)]]
+> **建构主义认识论与直接教学的内在兼容** 针对[[International Education|国际教育]]学界借建构主义之名推行教师边缘化与课堂放任的思潮，特哈特引述哈蒂论断指出，学习在心智本质上确实是主动建构的，然而这种内在建构恰恰需要结构严整的外在讲授、概念支架与即时反馈作为催化条件。将建构主义误读为教师退隐的放任教学，混淆了心理学习机制与学校教学工程的逻辑界限。[[Argument_Terhart_2014_HolyGrail|(Terhart, 2014, p. 20)]]
 
 ---
 
@@ -151,7 +158,7 @@ updated: 2026-12-05
 
 > [!dev-timeline] 概念演变
 > - **2009 — 概念确立与效应量分化** 哈蒂在《可见的学习》首版中正式提出 Activator 与 Facilitator 的对立二分模型，通过元分析数据确立激活型教师的量化优势。
-> - **2011–2014 — 德语世界引介与[[Discourse|话语]]商榷** 埃瓦尔德·特哈特（Ewald Terhart）主持德语专著讨论，剖析德语学界将 Activator 译为 Herausforderer（挑战者）所蕴含的普通教学论意涵；官方德译本译者沃尔夫冈·贝伊尔（Wolfgang Beywl）与克劳斯·齐勒（Klaus Zierer）则援引[[Steven Pinker|史蒂文·平克]]（Steven Pinker）的[[Euphemism Treadmill|委婉语踏车]]隐喻（Pinker, 2003）说明，为避免“挑战者/协助者”附带过多褒贬色彩，德译本最终采用“导演（Regisseur）”与“引导者/主持人（Moderator）”予以对译（[[Argument_Beywl_Zierer_2014_TranslationAndRevision|Beywl & Zierer, 2014, pp. 158–159]]）。
+> - **2011–2014 — 德语世界引介与[[Discourse|话语]]商榷** 埃瓦尔德·特哈特（Ewald Terhart）主持德语专著讨论，剖析德语学界将 Activator 译为 Herausforderer（挑战者）所蕴含的普通教学论意涵；官方德译本译者[[Wolfgang Beywl|沃尔夫冈·贝伊尔]]（Wolfgang Beywl）与[[Klaus Zierer|克劳斯·齐勒]]（Klaus Zierer）则援引史蒂文·[[Steven Pinker|平克]]（Steven Pinker）的[[Euphemism Treadmill|委婉语踏车]]隐喻（Pinker, 2003）说明，为避免“挑战者/协助者”附带过多褒贬色彩，德译本最终采用“导演（Regisseur）”与“引导者/主持人（Moderator）”予以对译（[[Argument_Beywl_Zierer_2014_TranslationAndRevision|Beywl & Zierer, 2014, pp. 158–159]]）。
 > - **2016 至今 — 三阶段整合与情境化校准** 哈蒂与多诺霍（Hattie & Donoghue, 2016）对早期两分法做出修正，承认表层知识获取阶段直接激活最为有效，而在深层迁移与概念整合阶段，促进式探究具有不可替代的互补价值。
 
 ---
@@ -172,10 +179,10 @@ updated: 2026-12-05
 
 > [!empirical-divider]
 
-> [!ma-table]- 二阶元分析结果
+> [!ma-table]- [[Meta-meta-analysis|二阶元分析]]结果
 > <span class="scrollable-table-marker concept-second-order-meta-table-marker" aria-hidden="true"></span>
 >
-> | 二阶元分析 | 效应值 | 95% CI | 效应指标与模型 | 证据规模 $M$ / $E$ / $k$ / $N$ | 当前概念角色与总体结果 | 异质性与 95% PI | 关键解释边界 |
+> | 二阶元分析 | 效应值 | 95% CI | 效应指标与模型 | 证据规模 $M$ / $E$ / $k$ / $N$ | 当前概念角色与总体结果 | [[Heterogeneity\|异质性]]与 95% PI | 关键解释边界 |
 > |---|---|---|---|---|---|---|---|
 > | [[Argument_Terhart_2011_JCS\|Hattie (2009) / Terhart (2011)]] | <span class="mx-bar ef-bar" title="Cohen's d 0.60"><span class="b12"></span></span>0.60 | — | Cohen's $d$ / 二阶均值 | — | 干预因素：教师作为“激活者”（[[Direct Instruction\|直接教学]]、交互教学、[[Feedback\|反馈]]等主动干预）对[[Academic Achievement\|学业成就]]的平均效应量 | — | 与“促进者”平均效应量 $d = 0.17$ 形成对比；底册多为 1980–1990 年代英语国家研究，未报告加权 CI 与去重 $k$ / $N$（pp. 428, 432–433）；[[Argument_Pant_2014_VisibleEvidence\|Pant (2014, pp. 140–144)]] 证实按研究数加权重算后[[Direct Instruction\|直接教学]]由 $0.59$ 跌至 $0.39$，且促进者组内[[Inductive Teaching\|归纳教学]]（$d = 0.06$）排除了 Klauer and Phye (2008)（$d = 0.59$） |
 
@@ -197,7 +204,7 @@ updated: 2026-12-05
 > | [[Constructivist Instruction]] | 概念 | 激活型教师批判并予以纠偏的对立教学论立场。 |
 > | [[Process-Product Paradigm]] | 理论 | 支撑激活型教师有效性测量的实证研究方法论范式。 |
 > | [[John Hattie]] | 人物 | 概念提出者，首倡可见学习与激活者教师模型。 |
-> | [[Ewald Terhart]] | 人物 | 德语普通教学论学者，对激活者模型开展系统文献审计与概念史辨析。 |
+> | [[Ewald Terhart]] | 人物 | 德语普通教学论学者，对激活者模型开展系统[[Document\|文献]]审计与概念史辨析。 |
 > | [[Hans Anand Pant]] | 人物 | 揭示直接教学按研究数加权重算跌出阈值及归纳教学数值矛盾，动摇激活者统计基石的德国实证学者。 |
 
 ---

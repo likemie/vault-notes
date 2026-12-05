@@ -7,10 +7,10 @@ aliases:
 summary: "个体在执行复杂认知任务时，用于短暂保持、动态操纵与更新信息的容量有限的认知加工系统，构成人类新异信息加工的瓶颈与高级思维的核心基石。"
 type: concept
 domain: "learning-science-cognitive-science"
-related_count: 38
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 42
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 tags:
   - working-memory
   - learning-science
@@ -28,10 +28,12 @@ related_concepts:
   - "[[Construct]]"
   - "[[Independent Knowing]]"
   - "[[Prefrontal Cortex]]"
+  - "[[Instructional Design]]"
   - "[[Inhibitory Control]]"
   - "[[Paradigm]]"
   - "[[Areas of Knowledge]]"
   - "[[Variable]]"
+  - "[[Learning Outcomes]]"
   - "[[Cognitive Offloading]]"
   - "[[Generative Artificial Intelligence]]"
   - "[[Epistemic Friction]]"
@@ -39,8 +41,9 @@ related_concepts:
   - "[[Evaluative Judgement]]"
   - "[[Direct Instruction]]"
   - "[[Business as Usual]]"
-  - "[[Epistemic Dependence]]"
   - "[[Concept Mapping]]"
+  - "[[Empirische Unterrichtsforschung]]"
+  - "[[Epistemic Dependence]]"
 related_theories:
   - "[[Cognitive Load Theory]]"
 related_methods:
@@ -60,12 +63,13 @@ related_arguments:
   - "[[Argument_Bolton_2017_ArchPsych]]"
   - "[[Argument_DeJong_2023_ERR]]"
   - "[[Argument_Fredens_2015_Paideia]]"
+  - "[[Argument_Lazonder_2016_RER]]"
   - "[[Argument_Du_Yuan_2026_AIS]]"
   - "[[Argument_Koller_2014_WhatWorks]]"
 confidence: high
 status: active
 created: 2026-05-04
-updated: 2026-11-28
+updated: 2026-12-05
 ---
 
 > [!def] Working Memory
@@ -99,7 +103,7 @@ updated: 2026-11-28
 > | **容量限制** | 极其狭窄（约 3–4 个[[Independent Knowing\|独立认知]]组块） | 有限（约 5–7 个离散感觉项目） | 理论上容量无限、网络化延展 | 资源有限，高强度聚焦约持续 10 分钟 |
 > | **保持时间** | 极短（数秒至约 20 秒，需持续注意维持） | 短暂（数秒至十余秒） | 终身或多年长效保持 | 随任务刺激与生理代谢动态波动 |
 > | **神经生理基础** | [[Prefrontal Cortex\|背外侧前额叶皮层]]（dlPFC）与顶叶协同 | 初级感觉皮层与颞叶局部回路 | 海马体巩固至全大脑皮层突触连接 | 前额叶网状激活系统与扣带回网络 |
-> | **教学设计意义** | 必须通过[[Scaffolding\|教学支架]]防止外部超载 | 提示重要术语的基本语音与表象 | 构建自动化图式以突破加工瓶颈 | 设计阶段性节点避免注意疲劳 |
+> | **[[Instructional Design\|教学设计]]意义** | 必须通过[[Scaffolding\|教学支架]]防止外部超载 | 提示重要术语的基本语音与表象 | 构建自动化图式以突破加工瓶颈 | 设计阶段性节点避免注意疲劳 |
 
 ---
 
@@ -152,7 +156,7 @@ updated: 2026-11-28
 > **支架卸载外在负荷与长时记忆图式的双轨解放机制** 脱离指导的自由探究常因工作记忆被过度塞满杂乱信息而陷入瘫痪（即所谓垃圾桶过载效应）。通过在探究中引入针对性的[[Scaffolding\|教学支架]]（如变量控制提示、状态看板、即时原理解释），能够将机械搜索与信息保持负担外包给学习环境，使有限的工作记忆容量完全集中于假设验证与证据协调。同时，长时记忆中积累的自动化图式能够将繁复的知识网络打包为单一复合单元调入工作记忆，彻底突破 3–4 组块的生理限制，为高水平自主探究创造认知空间。[[Argument_Fredens_2015_Paideia\|(Fredens, 2015, pp. 71–73)]]; [[Argument_DeJong_2023_ERR\|(De Jong et al., 2023, pp. 3, 8)]]
 
 > [!claim] [[Argument_Lazonder_2016_RER\|Lazonder and Harmsen (2016)]]
-> **减轻工作记忆负荷不必依赖高具体性指导** 针对数理探究学习的元分析回应了 Kirschner et al. (2006) 关于探究加重工作记忆负荷的批评：工作样例（属高具体性解释）与过程工作表（属中具体性启发线索）在学习活动与事后学习成果上收效相近，说明有效分担工作记忆负担的强指导无需等同于高具体性指令，指导的频率与持续时间等维度可能更为关键。[[Argument_Lazonder_2016_RER\|(Lazonder & Harmsen, 2016)]]
+> **减轻工作记忆负荷不必依赖高具体性指导** 针对数理探究学习的元分析回应了 Kirschner et al. (2006) 关于探究加重工作记忆负荷的批评：工作样例（属高具体性解释）与过程工作表（属中具体性启发线索）在学习活动与事后[[Learning Outcomes|学习成果]]上收效相近，说明有效分担工作记忆负担的强指导无需等同于高具体性指令，指导的频率与持续时间等维度可能更为关键。[[Argument_Lazonder_2016_RER\|(Lazonder & Harmsen, 2016)]]
 
 ---
 
@@ -271,7 +275,7 @@ updated: 2026-11-28
 > | [[Scaffolding]] | 概念 | 教学支架，外部支架通过接管表面操作，防止工作记忆出现过载崩溃 |
 > | [[Direct Instruction]] | 概念 | 教学[[Paradigm\|范式]]，直接教学主张通过全显性讲授将工作记忆外在负荷压制到最低 |
 > | [[Cognitive Load Theory]] | 理论 | 基础架构，提供内在负荷、外在负荷与相关负荷的理论解释框架 |
-> | [[Olaf Köller]] | 人物 | 德语区实证教学研究学者，论述概念图通过卸载工作记忆负担促进深层激活 |
+> | [[Olaf Köller]] | 人物 | 德语区[[Empirische Unterrichtsforschung\|实证教学研究]]学者，论述概念图通过卸载工作记忆负担促进深层激活 |
 
 ---
 

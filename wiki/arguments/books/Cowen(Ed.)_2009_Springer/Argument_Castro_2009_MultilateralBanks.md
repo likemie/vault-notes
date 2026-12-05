@@ -7,7 +7,7 @@ title: "Argument_Castro_2009_MultilateralBanks"
 argument_key: "Argument_Castro_2009_MultilateralBanks"
 argument_display_title: "Can multilateral banks educate the world?"
 argument_kind: "book-chapter"
-argument_related_count: 44
+argument_related_count: 46
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#fef3c7"
@@ -37,6 +37,7 @@ tags:
 related_concepts:
   - "[[Multilateral Development Bank]]"
   - "[[Neoliberalism]]"
+  - "[[Learning Outcomes]]"
   - "[[Counterpart Funds]]"
   - "[[Alienation]]"
   - "[[Disbursement-Driven Evaluation]]"
@@ -52,6 +53,7 @@ related_concepts:
   - "[[Discourse]]"
   - "[[Document]]"
   - "[[Refined Mastery]]"
+  - "[[Student Attitude]]"
   - "[[Transnational Education]]"
   - "[[Teacher Qualifications]]"
   - "[[Knowledge Bank]]"
@@ -89,12 +91,12 @@ sources:
   - "[[books/Cowen(Ed.)_2009_Springer/Ch29_Castro_2009|Ch29_Castro_2009]]"
 status: active
 created: 2026-10-14
-updated: 2026-11-19
+updated: 2026-12-05
 ---
 ---
 
 > [!question]
-> 超国家[[Multilateral Development Bank|多边开发银行]]（以[[World Bank|世界银行]]与[[Inter-American Development Bank|泛美开发银行]]为代表）究竟遵循何种财务与官僚运作逻辑？外界围绕其[[Neoliberalism|新自由主义意识形态]]霸权与掠夺性干预的激烈指控，是否准确击中了其体制运作的核心症结？为什么多边银行在项目文本设计中能够持续吸纳先进理念，却在基层借贷项目的实际落地、执行推进与实质性学习成果改善上面临深刻的体制性失能？
+> 超国家[[Multilateral Development Bank|多边开发银行]]（以[[World Bank|世界银行]]与[[Inter-American Development Bank|泛美开发银行]]为代表）究竟遵循何种财务与官僚运作逻辑？外界围绕其[[Neoliberalism|新自由主义意识形态]]霸权与掠夺性干预的激烈指控，是否准确击中了其体制运作的核心症结？为什么多边银行在项目文本设计中能够持续吸纳先进理念，却在基层借贷项目的实际落地、执行推进与实质性[[Learning Outcomes|学习成果]]改善上面临深刻的体制性失能？
 
 > [!claim] 核心主张
 > 多边开发银行的金融本质并非商业银行或无偿慈善机构，而是依托发达成员国高信用评级在国际金融市场低息发债筹资、以保本微利向发展中国家转贷的主权信用合作社；主权借贷契约与[[Counterpart Funds|对等配套资金]]虽能抵御借款国政客走马灯式更迭的短期破坏，但多边银行真正的阿喀琉斯之踵不在于外界夸大的意识形态霸权，而在于执行阶段繁琐僵化的报销审计对项目效率的窒息，以及只核查资金拨付与硬件采购、不问学生是否真正学到知识的重投入轻产出评估[[Alienation|异化]]。（pp. 455–457, 470–472, 474–475）
@@ -227,7 +229,7 @@ updated: 2026-11-19
 > |:---|:---|:---|
 > | **行动逻辑起点** | 携带预先撰写的典雅方案、深厚学术[[Document\|文献]]与规范模型主动开赴借款国。 | 深入借款国，直接询问部长本国面临哪些紧迫问题以及需要何种支持。 |
 > | **在地知识与语言** | 官员[[Refined Mastery\|精通]]宏观经济模型，但往往不熟悉借款国地方政治派系与微观官僚生态。 | 官员常年深耕拉美本土，深度熟悉在地官僚机构人事脉络，全部通晓当地语言。 |
-> | **谈判与政策态度** | 态度偏向规范指引甚至强硬推介，对方案的技术纯粹性与优雅性抱有执念。 | 谈判风格务实温和，高度尊重政治可行性，偏好渐进改良与利益妥协。 |
+> | **谈判与政策[[Student Attitude\|态度]]** | 态度偏向规范指引甚至强硬推介，对方案的技术纯粹性与优雅性抱有执念。 | 谈判风格务实温和，高度尊重政治可行性，偏好渐进改良与利益妥协。 |
 > | **项目推进结果形态** | 弱小国家屈服接受后往往在执行中停摆；唯有在面对强势且准备充分的借款国时，历经艰苦对质方能达成高成效合作。 | 项目更易平稳签约并落地执行，但容易滑向仅涵盖土建硬件的保守平庸方案，回避深层体制摩擦。 |
 
 然而，决定贷款成败的并不只有机构层面的宏观谈判风格，执行团队的微观领导力往往产生更具决定性的分流效应。（p. 465）

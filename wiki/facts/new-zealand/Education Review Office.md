@@ -10,7 +10,7 @@ subtype: organization
 region: new-zealand
 fact_region: "new-zealand"
 fact_kind: "organization"
-fact_related_count: 16
+fact_related_count: 18
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
@@ -26,9 +26,11 @@ tags:
 related_concepts:
   - "[[New Public Management]]"
   - "[[School Inspection]]"
+  - "[[Evidence-Based Teaching]]"
   - "[[Effective Teaching]]"
   - "[[Alienation]]"
   - "[[School Choice]]"
+  - "[[Learning Outcomes]]"
   - "[[Socioeconomic Status]]"
   - "[[Construct]]"
   - "[[Evidence-Based Education]]"
@@ -49,13 +51,13 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-10
-updated: 2026-11-15
+updated: 2026-12-05
 ---
 
 ---
 
 > [!claim] 核心定位
-> 新西兰依据 1989 年《明日学校》[[New Public Management|新公共管理]]改革设立的法定独立[[School Inspection|教育督导]]与评估机构，直接向新西兰议会负责，承担对全国中小学校及幼儿机构的外部审查、国家课程[[Implementation and Process Evaluation|实施评估]]及循证教学指南研制职能（[[Argument_Sarbiewska_2019_KiW|Sarbiewska, 2019, p. 124, 126]]）。
+> 新西兰依据 1989 年《明日学校》[[New Public Management|新公共管理]]改革设立的法定独立[[School Inspection|教育督导]]与评估机构，直接向新西兰议会负责，承担对全国中小学校及幼儿机构的外部审查、国家课程[[Implementation and Process Evaluation|实施评估]]及[[Evidence-Based Teaching|循证教学]]指南研制职能（[[Argument_Sarbiewska_2019_KiW|Sarbiewska, 2019, p. 124, 126]]）。
 
 > [!org-context] 机构背景
 > - **成立时间 / 创设背景** 1989 年伴随《1989年教育法》（Education Act 1989）及《明日学校》（[[Tomorrow's Schools Reforms|Tomorrow's Schools]]）分权改革正式创设，取代原集权式教育部学校督察团，确立对校本自治学校的外部独立绩效审计机制。
@@ -104,7 +106,7 @@ updated: 2026-11-15
 > - **学校与幼教机构审查报告（School Review Reports）** 针对具体学校教学质量、学生进步、身心健康与治理合规的周期性法定评估结论。
 > - **国家教学法评估指南** 包括《课堂里的有效教学》（*Effective Teaching*）、《保持儿童在阅读中的投入与成就》（*Keeping children engaged and achieving in reading*）等实操手册（[[Argument_Sarbiewska_2019_KiW|Sarbiewska, 2019, p. 124, 126]]）。
 > - **学校创新学习空间评估** 《引领新西兰学校创新学习》（*Leading Innovative Learning in New Zealand Schools*），总结未来导向的学习者素养与社区协同模式。
-> - **学校协作效能评估** 《通过协同改善学习成果》（*Collaboration to improve learner outcomes*），剖析校际合作促进教育改进的有效证据机制。
+> - **学校协作效能评估** 《通过协同改善[[Learning Outcomes|学习成果]]》（*Collaboration to improve learner outcomes*），剖析校际合作促进教育改进的有效证据机制。
 
 ---
 

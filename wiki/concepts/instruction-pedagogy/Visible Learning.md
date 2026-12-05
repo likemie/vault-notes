@@ -5,7 +5,7 @@ aliases:
 summary: "John Hattie 发起的教育证据综合与学校改进框架，主张通过汇总海量元分析建立 d=0.40 关节点相对有效性判准，将教师确立为成就变异的核心因果枢纽（30%），依托学业进阶、显性成功标准与形成性反馈重塑教学评价性判断。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 232
+related_count: 235
 related_level: 23
 related_stars: "💎💎💎💎💎💎💎⭐⭐"
 related_color: "#ddd6fe"
@@ -120,6 +120,7 @@ related_concepts:
   - "[[Teacher Immediacy]]"
   - "[[Data Infrastructure]]"
   - "[[Problematisation]]"
+  - "[[Surface and Deep Structures of Instruction]]"
   - "[[Teacher Subject Matter Knowledge]]"
   - "[[Problem Solving]]"
   - "[[History Didactics]]"
@@ -180,6 +181,8 @@ related_persons:
   - "[[Robert Glaser]]"
   - "[[Donald A. Schön]]"
   - "[[Christian Wolff]]"
+  - "[[Wolfgang Beywl]]"
+  - "[[Klaus Zierer]]"
   - "[[Hilbert Meyer]]"
   - "[[Charles Taylor]]"
   - "[[Jürgen Habermas]]"
@@ -407,7 +410,7 @@ updated: 2026-12-05
 > **[[Positivism|实证主义]][[Technical Rationality|技术理性]]、[[Behaviorism|行为主义]]工程论与学习者[[Intentionality|意向性]]消解** 尼尔森与克利特默勒（[[Argument_Nielsen_2021_NordPsych|Nielsen & Klitmøller, 2021a]]）从思想史与科学哲学维度揭示，哈蒂表面上自称为[[Constructivist Paradigm|建构主义]]者，其实质学理底色深深植根于[[B. F. Skinner|斯金纳]]（B.F. Skinner）操作性条件反射与[[Robert Glaser|格拉泽]]（Robert Glaser）[[Instructional Design|教学设计]]的行为主义工程学传统，遵循[[Donald A. Schön|唐纳德·舍恩]]（Donald Schön）所批判的[[Technical Rationality|技术理性]]（Technical Rationality）范式。该范式将复杂的师生互动还原为线性的“输入-产出”因果变量对应关系，试图将教学活动拆解为可量化、可预设的标准技术规程；其致命盲区在于彻底抽空了学习者的主观意向性（Intentionality）以及师生间的主体间性承认，把活生生的学生客体化为被动接受刺激的因果终端。这种将教育简化为原子化技术指标的架构，为自上而下的[[Neo-Taylorism|新泰勒主义]]管理与绩效控制提供了理论掩护。[[Argument_Nielsen_2021_NordPsych|(Nielsen & Klitmøller, 2021a, pp. 47–49, 56–58)]]
 
 > [!claim] Kremers, T.
-> **[[Effective Factor Bundle|强效因子束]]视角打破孤立排行误读与传统讲授复辟** 托马斯·克雷默斯（Thomas Kremers）结合德译修订版编者[[Christian Wolff|沃尔夫]]冈·贝伊尔（Wolfgang Beywl）与克劳斯·齐勒（Klaus Zierer）提出的强效因子束（wirkstarkes Faktorenbündel）构想指出，德国教师室借《可见的学习》宣称只需传统讲授、[[Cooperative Learning|合作学习]]无效，根源于脱离文本的孤立排位误读。在 VL 体系中评判一种教学模式，必须超越单一榜单条目去追踪协同运作且内嵌于该模式的高成效因子束；例如[[Cooperative Learning|合作学习]]既通过元分析直接证实有效，更在日常结构中持续调动反思评价、[[Teacher Clarity|教师清晰度]]、反馈与[[Student-Teacher Relationship|师生关系]]等多项高排名因素协同增效，同时哈蒂支持的[[Teacher as Activator|激活型教师]]（Activator）要求将启发式讲解与激活参与结合，拒斥老式独白满堂灌。[[Argument_Kremers_2014_CooperativeLearning|(Kremers, 2014, pp. 78, 83–88)]]
+> **[[Effective Factor Bundle|强效因子束]]视角打破孤立排行误读与传统讲授复辟** 托马斯·克雷默斯（Thomas Kremers）结合德译修订版编者[[Christian Wolff|沃尔夫]]冈·贝伊尔（[[Wolfgang Beywl]]）与[[Klaus Zierer|克劳斯·齐勒]]（Klaus Zierer）提出的强效因子束（wirkstarkes Faktorenbündel）构想指出，德国教师室借《可见的学习》宣称只需传统讲授、[[Cooperative Learning|合作学习]]无效，根源于脱离文本的孤立排位误读。在 VL 体系中评判一种教学模式，必须超越单一榜单条目去追踪协同运作且内嵌于该模式的高成效因子束；例如[[Cooperative Learning|合作学习]]既通过元分析直接证实有效，更在日常结构中持续调动反思评价、[[Teacher Clarity|教师清晰度]]、反馈与[[Student-Teacher Relationship|师生关系]]等多项高排名因素协同增效，同时哈蒂支持的[[Teacher as Activator|激活型教师]]（Activator）要求将启发式讲解与激活参与结合，拒斥老式独白满堂灌。[[Argument_Kremers_2014_CooperativeLearning|(Kremers, 2014, pp. 78, 83–88)]]
 
 > [!claim] [[Hilbert Meyer|Meyer, H.]]
 > **现状测查边界、实用取向改革立场与教学论上层建构** [[Hilbert Meyer|希尔伯特·迈耶]]（Hilbert Meyer）剖析德语区围绕《可见的学习》产生的选择性“罗夏测验”式误读，指出哈蒂表面呈现为追求[[Value Neutrality|价值中立]]的统计学者，实则是借助经验数据支撑规范诉求的实用方向[[Reform Pedagogy|改革教育学]]者，其短板在于教育理论上层建构仅作简略勾勒。鉴于二阶元分析只测查既成教学现状（Ist-Stand），不能由此直接推论某项措施缺乏教学潜能，亦不能从实然数据直接推导出规范应然；迈耶将哈蒂百余项变量重排为表层组织与高推论深层互动结构，主张保持基本形式均等并配置学习[[Scaffolding|脚手架]]，同时借助一般教学论补齐内容结构与[[Democratic Education|民主教育]]缺口。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, pp. 117–128)]]
@@ -550,7 +553,7 @@ updated: 2026-12-05
 > - [[Argument_ONeill_2016_Report|O'Neill et al. (2016)]] — 追踪公共研发与营利专营交织的政策创业网络，披露 2011–2015 年间累计超 86.9 万新西兰元第三方劳务报酬明细。
 > - [[Argument_Terhart_2011_JCS|Terhart (2011)]] — 从欧陆教学论与教化传统批判可见学习抽空学科实质内容与课程合法化反思的形式主义局限。
 > - [[Argument_Terhart_2014_HolyGrail|Terhart (2014)]] — 编撰德语学界对话专著，评注德译本《让学习可见》，从过程-结果范式与“路灯效应”揭示其对不可度量育人维度的排斥，借助福柯权力视角解构双向注视隐喻的微观规训风险，将其定性为反思工具而非操作药方。
-> - [[Argument_Koller_2014_WhatWorks|Köller (2014)]] — 立足德语区实证教育研究，区隔表层结构与深层结构，基于 [[COACTIV]] 等追踪数据直接驳斥哈蒂低估[[Teacher Subject Matter Knowledge|教师学科知识]]（$d=0.09$）的论断，提出以认知激活、有效班级管理与建设性支持为维度的循证教学改进规程。
+> - [[Argument_Koller_2014_WhatWorks|Köller (2014)]] — 立足德语区实证教育研究，区隔[[Surface and Deep Structures of Instruction|表层结构与深层结构]]，基于 [[COACTIV]] 等追踪数据直接驳斥哈蒂低估[[Teacher Subject Matter Knowledge|教师学科知识]]（$d=0.09$）的论断，提出以认知激活、有效班级管理与建设性支持为维度的循证教学改进规程。
 > - [[Argument_Brugelmann_2014_LocalPractice|Brügelmann (2014)]] — 结合德语区小学一线读写实验，剖析哈蒂数据体系所诱发的“均值陷阱”，揭示其二阶元分析在概念外延、成就测度、测试格式、实施保真度、历史断代与组内离散六个维度的系统性缺陷，指出开放教学与人本教学评价的内在矛盾（pp. 38–47）。
 > - [[Argument_VonOlberg_2014_GeneralDidactics|von Olberg (2014)]] — 审视《可见的学习：教师版》五步行动框架、八项心智框架与德语区简化误读，将其置于英美循证教学与一般教学论对话中定性为方面教学论（pp. 51–65）。
 > - [[Argument_Rolff_2014_SchoolStructure|Rolff (2014)]] — 指出《可见的学习》的综合制英语国家样本无法外推至早期分流的德国多轨制，批评德国舆论将其作“罗夏测验”式挪用并忽视学校系统属性（pp. 67–77）。

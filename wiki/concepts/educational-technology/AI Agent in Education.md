@@ -10,10 +10,10 @@ aliases:
 summary: "在教育环境中具备自主交互、自适应支架与即时反馈特征的智能计算系统，涵盖智能导师系统、教育机器人、生成式智能体与对话式智能体四种核心形态并对K-12认知技能与知识建构产生中等促进效应"
 type: concept
 domain: "educational-technology"
-related_count: 38
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 40
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 related_concepts:
   - "[[Generative Artificial Intelligence]]"
   - "[[Scaffolding]]"
@@ -21,6 +21,7 @@ related_concepts:
   - "[[Educational Robotics]]"
   - "[[Generative AI Agent in Education]]"
   - "[[Conversational AI in Education]]"
+  - "[[Instructional Design]]"
   - "[[Externalization]]"
   - "[[Procedural Skill]]"
   - "[[Higher-Order Thinking Skills]]"
@@ -42,6 +43,7 @@ related_concepts:
   - "[[Fade-out Effect]]"
   - "[[Dependent Variable]]"
   - "[[Dialogue in Education]]"
+  - "[[Learning Outcomes]]"
   - "[[Divergent Thinking]]"
 related_methods:
   - "[[Random-Effects Model]]"
@@ -65,7 +67,7 @@ tags:
   - cognition/learning-science
   - level/k-12
 created: 2026-08-25
-updated: 2026-11-03
+updated: 2026-12-05
 ---
 
 ---
@@ -75,7 +77,7 @@ updated: 2026-11-03
 
 > [!concept-lens] 概念透镜
 > - **含义** 在人机互动学习中扮演指导者、辅导者、评估者或反思同伴角色的自适应智能中介系统。
-> - **用途** 帮助教学设计者与研究者解析技术中介如何通过即时强化、自适应纠错与认知[[Externalization\|外化]]促进学生的知识习得、[[Procedural Skill\|程序技能]]与[[Higher-Order Thinking Skills\|高阶思维]]。
+> - **用途** 帮助[[Instructional Design|教学设计]]者与研究者解析技术中介如何通过即时强化、自适应纠错与认知[[Externalization\|外化]]促进学生的知识习得、[[Procedural Skill\|程序技能]]与[[Higher-Order Thinking Skills\|高阶思维]]。
 > - **边界** 教育智能体不等于被动呈现内容的静态多媒体课件，亦不能在缺乏教学法设计的情况下完全替代人类教师的育人与情感支持功能。
 
 > [!citation-card] 关键界定
@@ -219,7 +221,7 @@ updated: 2026-11-03
 >
 > | 一阶元分析 | 效应值 | 95% CI | 效应指标与模型 | $k$ / $N$ | 当前概念角色与总体结果 | [[Heterogeneity\|异质性]]与[[Prediction Interval\|预测区间]] | 关键解释边界 |
 > | --- | --- | --- | --- | --- | --- | --- | --- |
-> | [[Argument_Liu_2026_CHBR\|Liu et al. (2026)]] | <span class="mx-bar ef-bar" title="Hedges' g 0.404"><span class="b8"></span></span>0.404 | [0.242, 0.567] | Hedges' $g$ / 随机效应模型 | $k = 73$ / $N = 3{,}042$（34 项独立研究） | 干预因素：AI 智能体对 K-12 学生认知学习成果的总体促进效应 | $Q(72) = 813.56, p < .001, I^2 = 91.2\%, \tau^2 = 0.448$ | 仅纳入 2020–2025 年实验与准实验研究；67.65% 样本来自亚洲，未作个别研究偏倚风险工具质评 |
+> | [[Argument_Liu_2026_CHBR\|Liu et al. (2026)]] | <span class="mx-bar ef-bar" title="Hedges' g 0.404"><span class="b8"></span></span>0.404 | [0.242, 0.567] | Hedges' $g$ / 随机效应模型 | $k = 73$ / $N = 3{,}042$（34 项独立研究） | 干预因素：AI 智能体对 K-12 学生认知[[Learning Outcomes\|学习成果]]的总体促进效应 | $Q(72) = 813.56, p < .001, I^2 = 91.2\%, \tau^2 = 0.448$ | 仅纳入 2020–2025 年实验与准实验研究；67.65% 样本来自亚洲，未作个别研究偏倚风险工具质评 |
 
 > [!ma-table]- 亚组与调节分析
 > <span class="concept-subgroup-table-marker" aria-hidden="true"></span>

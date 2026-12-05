@@ -10,7 +10,7 @@ subtype: organization
 region: brazil
 fact_region: "brazil"
 fact_kind: "organization"
-fact_related_count: 7
+fact_related_count: 8
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#dcfce7"
@@ -25,6 +25,7 @@ tags:
 related_concepts:
   - "[[Academic Achievement]]"
   - "[[21st Century Skills and Competencies Discourse]]"
+  - "[[Learning Outcomes]]"
   - "[[Learning Gain]]"
 related_theories: []
 related_methods: []
@@ -39,7 +40,7 @@ related_arguments:
 confidence: low
 status: draft
 created: 2026-10-26
-updated: 2026-10-30
+updated: 2026-12-05
 ---
 
 ---
@@ -67,7 +68,7 @@ updated: 2026-10-30
 ---
 
 > [!finding-cards] 影响与评价
-> - **国家级学习成果统考的样本** [[OECD|经合组织]]报告把 ENADE 视为全球少数能持续多年实施国家级大学毕业学业成果统考的制度案例。[[Argument_Bouckaert_2023_OECD\|(Bouckaert, 2023, p. 16)]]
+> - **国家级[[Learning Outcomes|学习成果]]统考的样本** [[OECD|经合组织]]报告把 ENADE 视为全球少数能持续多年实施国家级大学毕业学业成果统考的制度案例。[[Argument_Bouckaert_2023_OECD\|(Bouckaert, 2023, p. 16)]]
 
 ---
 

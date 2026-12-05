@@ -9,10 +9,10 @@ aliases:
 summary: "指教师在教学互动中通过眼神接触、微笑、开放姿态、幽默与直呼姓名等言语与非言语行为，缩短师生间物理与心理距离并增进人际亲和感、情感认同与感知学习效果的教学沟通构念"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 25
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 30
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 concept_field: "instruction-pedagogy"
 tags:
   - teacher-immediacy
@@ -22,12 +22,17 @@ tags:
   - feedback-critique
   - metax
 related_concepts:
+  - "[[Alienation]]"
   - "[[Construct]]"
   - "[[Feedback]]"
+  - "[[Learning Outcomes]]"
   - "[[Visible Learning]]"
+  - "[[Learning Strategies]]"
+  - "[[Student Attitude]]"
   - "[[Problem Solving]]"
   - "[[Placement, Formative, Diagnostic, and Summative Testing]]"
   - "[[Affective Outcomes]]"
+  - "[[Instructional Design]]"
   - "[[Scaffolding]]"
   - "[[Primary and Secondary Documents]]"
   - "[[Operationalization]]"
@@ -56,7 +61,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-17
-updated: 2026-11-02
+updated: 2026-12-05
 ---
 
 （教师即时性 / 教师亲和力）
@@ -64,7 +69,7 @@ updated: 2026-11-02
 ---
 
 > [!def] Teacher Immediacy
-> 教师即时性（Teacher Immediacy）发端于传播心理学与教学沟通理论，指教师在课堂教学与人际交往中，通过言语（如直呼学生姓名、使用包容性代词“我们”、运用幽默、分享适度个人经验）与非言语（如保持目光接触、微笑、前倾姿态、走下讲台、生动面部表情与语调起伏）行为，系统减少师生之间的物理距离与心理疏离感，从而增进学生的情感认同、课堂投入与感知学习产出。该[[Construct|构念]]属于情感互动与人际沟通特质，有别于针对具体知识技能对错的[[Feedback|教学反馈]]。[[Argument_Nielsen_2021_NordPsych|(Nielsen & Klitmøller, 2021a, pp. 11–13)]]
+> 教师即时性（Teacher Immediacy）发端于传播心理学与教学沟通理论，指教师在课堂教学与人际交往中，通过言语（如直呼学生姓名、使用包容性代词“我们”、运用幽默、分享适度个人经验）与非言语（如保持目光接触、微笑、前倾姿态、走下讲台、生动面部表情与语调起伏）行为，系统减少师生之间的物理距离与心理[[Alienation|疏离]]感，从而增进学生的情感认同、课堂投入与感知学习产出。该[[Construct|构念]]属于情感互动与人际沟通特质，有别于针对具体知识技能对错的[[Feedback|教学反馈]]。[[Argument_Nielsen_2021_NordPsych|(Nielsen & Klitmøller, 2021a, pp. 11–13)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 教师通过微观言语与身体表征所展现出的人际温暖度、可接近性与心理亲密感。
@@ -72,7 +77,7 @@ updated: 2026-11-02
 > - **边界** 教师即时性提供的是情感支持与沟通氛围，本身并不承载关于学生具体学业任务正误的形成性指导信息；不能与“反馈呈现时间的及时性（Immediacy in time）”混为一谈。
 
 > [!citation-card] 教师亲和力与教学反馈的根本分野
-> 威特等人的[[Meta-analysis|元分析]]提供了关于教师言语与非言语即时性与学生情感、认知及感知学习成果之间关系的定量综合。文本关注的是人际亲和度，通篇未曾提及教学反馈。将教师微笑与目光接触包装为教学反馈的高[[Effect Size|效应量]]，反映了实证综合中严重的构念错位。[[Argument_Nielsen_2021_NordPsych|(Nielsen & Klitmøller, 2021a, pp. 12–13)]]
+> 威特等人的[[Meta-analysis|元分析]]提供了关于教师言语与非言语即时性与学生情感、认知及感知[[Learning Outcomes|学习成果]]之间关系的定量综合。文本关注的是人际亲和度，通篇未曾提及教学反馈。将教师微笑与目光接触包装为教学反馈的高[[Effect Size|效应量]]，反映了实证综合中严重的构念错位。[[Argument_Nielsen_2021_NordPsych|(Nielsen & Klitmøller, 2021a, pp. 12–13)]]
 >
 > *This meta-analysis provides a systematic quantitative summarization of the studies of verbal and nonverbal immediacy of teachers in relation to students' affective, cognitive, and perceived learning outcomes. The text does not mention feedback.*
 
@@ -85,9 +90,9 @@ updated: 2026-11-02
 > [!contrast-table] 教师即时性与[[Feedback|教学反馈]]及行为强化的多维辨析
 > | 维度 | 教师即时性（Teacher Immediacy） | 教学反馈（Instructional Feedback） | 行为强化（Reinforcement） |
 > |---|---|---|---|
-> | **核心机制** | 缩短人际心理距离，激发情感连接与安全感 | 揭示目标标准差距，引导认知策略修正 | 呈现后置刺激物，提高特定行为发射概率 |
+> | **核心机制** | 缩短人际心理距离，激发情感连接与安全感 | 揭示目标标准差距，引导[[Learning Strategies\|认知策略]]修正 | 呈现后置刺激物，提高特定行为发射概率 |
 > | **信息承载** | 微笑、目光接触、幽默、包容性称谓 | 具体错误定位、算法指导、概念澄清 | 代币、分数、泛化表扬、特权奖励 |
-> | **主要影响领域** | 情感学习、课程态度、对教师的喜爱度 | 概念理解深化、[[Problem Solving\|问题解决]]技能达标 | 任务持续在轨率、自动化动作熟练度 |
+> | **主要影响领域** | 情感学习、课程[[Student Attitude\|态度]]、对教师的喜爱度 | 概念理解深化、[[Problem Solving\|问题解决]]技能达标 | 任务持续在轨率、自动化动作熟练度 |
 > | **典型测量工具** | 教师即时性自陈量表（VBI / NVBI） | [[Placement, Formative, Diagnostic, and Summative Testing\|形成性测验]]增值、错题修正率 | 压杆/按键频数记录、课堂在轨观察规程 |
 
 ---
@@ -118,7 +123,7 @@ updated: 2026-11-02
 > 探讨人际亲和力如何强劲塑造学生的主观学习体验与自评满意度，但为何其转化为标准化测验分数的路径相对间接且效应温和。
 
 > [!claim] Witt, Wheeless, and Allen (2004)
-> **自评感知效应与客观认知效应的巨大落差** 威特等人的[[Meta-analysis|元分析]]汇总了 81 项研究与 24,474 名学生数据，发现教师即时性与学生的情感学习（Affective Learning, $r = .49$）及自评感知学习（Perceived Learning, $r = .51$）呈现极高相关（转化为[[Effect Size|效应量]]高达 $d = 1.15$）；然而当测量指标切换为客观标准化测试（Cognitive Learning）时，相关系数骤降至 $r = .14\text{–}.17$。这表明亲和力能够创造积极的课堂人际环境并让学生“感觉学到了很多”，但无法替代严谨的教学设计与[[Scaffolding|认知脚手架]]。[[Argument_Nielsen_2021_NordPsych|(Nielsen & Klitmøller, 2021a, pp. 11–13)]]
+> **自评感知效应与客观认知效应的巨大落差** 威特等人的[[Meta-analysis|元分析]]汇总了 81 项研究与 24,474 名学生数据，发现教师即时性与学生的情感学习（Affective Learning, $r = .49$）及自评感知学习（Perceived Learning, $r = .51$）呈现极高相关（转化为[[Effect Size|效应量]]高达 $d = 1.15$）；然而当测量指标切换为客观标准化测试（Cognitive Learning）时，相关系数骤降至 $r = .14\text{–}.17$。这表明亲和力能够创造积极的课堂人际环境并让学生“感觉学到了很多”，但无法替代严谨的[[Instructional Design|教学设计]]与[[Scaffolding|认知脚手架]]。[[Argument_Nielsen_2021_NordPsych|(Nielsen & Klitmøller, 2021a, pp. 11–13)]]
 
 ---
 

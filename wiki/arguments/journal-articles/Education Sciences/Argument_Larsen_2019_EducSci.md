@@ -9,7 +9,7 @@ title: "Argument_Larsen_2019_EducSci"
 argument_key: "Argument_Larsen_2019_EducSci"
 argument_display_title: "Blindness in seeing: A philosophical critique of the Visible Learning paradigm in education"
 argument_kind: "journal-article"
-argument_related_count: 60
+argument_related_count: 62
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -41,7 +41,9 @@ related_concepts:
   - "[[Ontology]]"
   - "[[Discourse]]"
   - "[[Neoliberalism]]"
+  - "[[Scale in Higher Education]]"
   - "[[Discipline-Based Theory]]"
+  - "[[Learning Outcomes]]"
   - "[[Lifelong Learning]]"
   - "[[Mind Mapping]]"
   - "[[Metacognition]]"
@@ -99,7 +101,7 @@ sources:
 part_of: ''
 status: stable
 created: '2026-05-04'
-updated: 2026-11-19
+updated: 2026-12-05
 ---
 ---
 
@@ -135,7 +137,7 @@ updated: 2026-11-19
 > |---|---|
 > | **哲学批判论文**<br>Philosophical Essay | 突破实证[[Meta-analysis\|元分析]][[Discourse\|话语]]霸权，立足欧陆[[Phenomenology\|现象学]]与[[Critical Theory\|批判理论]]展开个人学术随笔式深度学理剖析。 |
 > | **历史语义学与概念史考证**<br>Begriffsgeschichte | 追踪丹麦半个世纪以来学习（læring）概念从反专制教育学的解放旗帜演变为[[Neoliberalism\|新自由主义]]国家治理工具的语义衰变轨迹。 |
-> | **跨学科多尺度审思**<br>Interdisciplinary Scrutiny | 横跨脑神经生物学、微观突触网络、身体现象学中观生活世界与宏观天体物理尺度，审视认知测量的空间尺度错配。 |
+> | **跨学科多尺度审思**<br>Interdisciplinary Scrutiny | 横跨脑神经生物学、微观突触网络、身体现象学中观生活世界与宏观天体物理尺度，审视认知测量的[[Scale in Higher Education\|空间尺度]]错配。 |
 > | **二阶观察解构分析**<br>Second-Order Observation | 对[[John Hattie\|哈蒂]]实证元分析与可见学习理论文本展开自反性剖析，捕捉其[[Positivism\|实证主义]]自我辩护中的逻辑短路与盲点遮蔽。 |
 
 > [!sample-panel]- 样本与材料快照
@@ -171,7 +173,7 @@ updated: 2026-11-19
 > - **2014 年丹麦基础教育改革法案** 2014 年丹麦全国教改方案在各学科课程标准中生硬塞入了近 3,000 项细碎的“学习目标”（læringsmål）。在十年义务教育中，学生被要求逐一攻克这些预设指标并接受高频考核，使行政权力对儿童学习过程的干预达到前所未有的程度。
 > - **[[John Hattie|哈蒂]]理论的可见性悖论** 哈蒂致力于将不可见之物视觉化，却遮蔽了显而易见的事实：学校深嵌于国家政治制度之中；课堂互动远比单一的学习流程复杂；学生具有独立的思考与体验，包括白日梦、嬉戏、倦怠乃至对既定教学的消极抵触等日常表现。
 
-这种政策预设了学习能够被即时、透明地观察，然而从生命历程来看，课堂当下的测验切片根本无法反映真正的学习成果。
+这种政策预设了学习能够被即时、透明地观察，然而从生命历程来看，课堂当下的测验切片根本无法反映真正的[[Learning Outcomes|学习成果]]。
 
 > [!tension-table] 短期即时测验与[[Lifelong Learning|终身学习]]体验的对比
 > | 维度 | 评价[[Positivism\|实证主义]]的即时测度观（Hattie） | [[Phenomenology\|现象学]]存在论的生命时间观（Illeris / Larsen） |

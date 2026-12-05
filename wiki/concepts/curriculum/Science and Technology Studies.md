@@ -6,7 +6,7 @@ aliases:
 summary: "跨学科研究领域，主张科学知识与技术媒介是由异质性行动者网络、物质实践与制度权力共同生产的社会技术成就，核心关注知识如何被制造、动员、验证与施行，并在教育治理中表现为指标规程、特许脚本与数据库网络的物质建构。"
 type: concept
 domain: "curriculum"
-related_count: 37
+related_count: 38
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -47,6 +47,7 @@ related_methods:
 related_facts:
   - "[[OECD]]"
   - "[[Education at a Glance]]"
+  - "[[International Standard Classification of Education]]"
   - "[[European Standards and Guidelines]]"
   - "[[European Quality Assurance Register for Higher Education]]"
   - "[[European Tertiary Education Register]]"
@@ -61,7 +62,7 @@ related_persons:
 confidence: high
 status: active
 created: 2026-05-01
-updated: 2026-11-26
+updated: 2026-12-05
 ---
 
 ---
@@ -116,7 +117,7 @@ updated: 2026-11-26
 > **统计指标与国际比较的社会建构** 关注跨国组织如何借助统计指标的程序化生产掩盖底层妥协，生产出超越地方政治争议的机械客观性与治理效能。
 
 > [!claim] [[Argument_Gorur_2014_Discourse|Gorur (2014)]]
-> **指标制造中的程序妥协与客观性建构** [[OECD|经济合作与发展组织]]（OECD）的《[[Education at a Glance|教育概览]]》指标实质上是政策制定者与统计专家历经激烈博弈妥协所生成的“正在制造中的科学”；通过[[International Education|国际教育]]标准分类（ISCED）等排序操作抹杀各国体制独特性，以标准化公式替代专业个人判断，使指标获得程序产生的可[[Reliability|信度]]并成为跨国治理的关键支点。[[Argument_Gorur_2014_Discourse|(Gorur, 2014, pp. 5–16)]]
+> **指标制造中的程序妥协与客观性建构** [[OECD|经济合作与发展组织]]（OECD）的《[[Education at a Glance|教育概览]]》指标实质上是政策制定者与统计专家历经激烈博弈妥协所生成的“正在制造中的科学”；通过[[International Education|国际教育]]标准分类（[[International Standard Classification of Education|ISCED]]）等排序操作抹杀各国体制独特性，以标准化公式替代专业个人判断，使指标获得程序产生的可[[Reliability|信度]]并成为跨国治理的关键支点。[[Argument_Gorur_2014_Discourse|(Gorur, 2014, pp. 5–16)]]
 
 > [!claim] Porter (1995)
 > **量化程序化作为弱势专家的制度防御策略** 数字与严格量化规程备受公共政策青睐的根源，在于处于弱势地位的专业群体在面对外部政治质疑与信任危机时，借助机械客观性的非个人化规则构筑中立防护栏，以此抵御政治审查并维护权威。[[Argument_Gorur_2014_Discourse|(Gorur, 2014, p. 12; 引 Porter, 1995)]]

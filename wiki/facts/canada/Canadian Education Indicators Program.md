@@ -10,7 +10,7 @@ subtype: program
 region: canada
 fact_region: "canada"
 fact_kind: "program"
-fact_related_count: 11
+fact_related_count: 13
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -27,7 +27,9 @@ related_concepts:
   - "[[Performance Indicators]]"
   - "[[Evidence-Based Policy-Making]]"
   - "[[Scale of Measurement]]"
+  - "[[Learning Outcomes]]"
   - "[[Competitiveness]]"
+  - "[[Horizontal Coordination]]"
   - "[[Knowledge-Based Economy]]"
   - "[[Evidence-Based Education]]"
 related_theories:
@@ -44,7 +46,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-11
-updated: 2026-11-19
+updated: 2026-12-05
 ---
 
 ---
@@ -70,7 +72,7 @@ updated: 2026-11-19
 > - **实施控制** 统一抽样标准与统计规范，采用 OECD/PISA 心理[[Scale of Measurement|测量尺度]]对齐，保障跨省与跨国纵向纵深可比性。
 
 > [!citation-card] 核心方案条文／立项纲要
-> 加拿大[[Performance Indicators|教育指标]]计划旨在建立一套全面的全国可比指标体系，涵盖教育背景、财政与人力资源、学生参与度以及学习成果；该计划特别整合了经合组织的国际评估数据，将学生成就卓越度确立为衡量加拿大教育系统国际[[Competitiveness|竞争力]]和省际公平性的核心标尺。[[Argument_Li_2025_HSSC|(Li et al., 2025)]]；Baird et al. (2016)
+> 加拿大[[Performance Indicators|教育指标]]计划旨在建立一套全面的全国可比指标体系，涵盖教育背景、财政与人力资源、学生参与度以及[[Learning Outcomes|学习成果]]；该计划特别整合了经合组织的国际评估数据，将学生成就卓越度确立为衡量加拿大教育系统国际[[Competitiveness|竞争力]]和省际公平性的核心标尺。[[Argument_Li_2025_HSSC|(Li et al., 2025)]]；Baird et al. (2016)
 >
 > *The Canadian Education Indicators Program (CEIP) provides a set of statistical measures on education in Canada... It incorporates PISA-based indicators of student achievement excellence to assess system success across provinces without violating provincial jurisdiction.*
 
@@ -92,7 +94,7 @@ updated: 2026-11-19
 
 > [!pathways] 实施路径与管理
 > - **纵向传导与支持** 联邦统计部门不具备指令权，通过发布技术过硬的统计年报形成舆论与专业同行影响力。[[Argument_Li_2025_HSSC|(Li et al., 2025)]]
-> - **横向跨部门协同** 统计局、各省教育厅长代表团与高校教育学院定期召开联席会议，协调指标口径与师资改革重点。
+> - **横向[[Horizontal Coordination|跨部门协同]]** 统计局、各省教育厅长代表团与高校教育学院定期召开联席会议，协调指标口径与师资改革重点。
 > - **动态反馈与调整** 当指标显示部分省份理科高阶比例不足或教师文科配比失衡时，推动省厅调整教师培养方案（如 2012 年延长师资认证时长）。
 
 ---

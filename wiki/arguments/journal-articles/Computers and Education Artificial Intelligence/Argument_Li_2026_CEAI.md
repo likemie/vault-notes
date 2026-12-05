@@ -42,28 +42,29 @@ related_concepts:
   - "[[Problem Solving]]"
   - "[[Working Memory]]"
   - "[[Self-Regulated Learning]]"
-  - "[[Boundary Object]]"
-  - "[[Artefact]]"
-  - "[[AI Literacy]]"
-  - "[[Epistemological Vigilance]]"
   - "[[Educational Affordances]]"
+  - "[[Boundary Object]]"
   - "[[Illusion of Competence]]"
   - "[[Epistemic Friction]]"
+  - "[[Inclusive Education]]"
   - "[[General Purpose Technology]]"
   - "[[Central Question]]"
   - "[[General Education]]"
   - "[[Computational Thinking]]"
+  - "[[Learning Outcomes]]"
   - "[[Interaction Effect]]"
   - "[[Reflexivity]]"
   - "[[Classroom Debate]]"
   - "[[Scoring Rubrics]]"
   - "[[STEM Education]]"
+  - "[[AI Literacy]]"
   - "[[AI Hallucination]]"
   - "[[Paradigm]]"
   - "[[Homework]]"
   - "[[Literature Review]]"
   - "[[Argument Mapping]]"
   - "[[Epistemology]]"
+  - "[[Epistemological Vigilance]]"
   - "[[Strategy Monitoring]]"
   - "[[Brainstorming]]"
   - "[[Inquisitive Mode of Governance]]"
@@ -74,6 +75,8 @@ related_concepts:
   - "[[Primary and Secondary Documents]]"
   - "[[Feedback]]"
   - "[[Externalization]]"
+  - "[[Area Studies]]"
+  - "[[Instructional Design]]"
   - "[[Surface and Deep Learning]]"
   - "[[Publication Bias]]"
   - "[[AI Agent in Education]]"
@@ -118,14 +121,14 @@ sources:
 part_of: ""
 status: draft
 created: 2026-08-31
-updated: 2026-11-20
+updated: 2026-12-05
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Li_2026_CEAI"
 argument_key: "Argument_Li_2026_CEAI"
 argument_display_title: "The cognitive impact of ChatGPT in higher education: A systematic review of critical and creative thinking outcomes"
 argument_kind: "journal-article"
-argument_related_count: 86
+argument_related_count: 89
 argument_related_level: 8
 argument_related_stars: "💎💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -171,7 +174,7 @@ issuing_organization: ""
 > | **[[Educational Affordances\|教育技术可供性框架（Kirschner, 2004; Bower, 2008）]]**<br>[[Educational Affordances]] | 作为核心分析透镜，系统解构 ChatGPT 在批判性与[[Creativity\|创造性思维]]维度上的 10 大认知使能可供性与 10 大限制风险。 |
 
 > [!warrant]- 理论如何支撑论证
-> 论文通过整合认知加工（认知负荷理论与自我调节学习）、社会文化情境（[[Third Generation Activity Theory\|活动理论]]与边界对象）及网络技术（连通主义与分布式认知），构建了多层次解释体系。分布式认知与活动理论揭示了人类思维并非孤立发生在颅骨内部，而是延伸并中介于技术工具中；认知负荷理论精确刻画了外在负荷释放与有害认知卸载的生理界限；自我调节学习与 AI 素养则为学习者在算法流畅性与[[Illusion of Competence\|能力错觉]]面前维持“[[Epistemic Friction\|认识论摩擦]]”（Epistemic Friction）提供了主体性防线。这些理论工具的交织，使综述能够严密解释为什么相同的技术介入会在不同[[Scaffolding\|教学脚手架]]下分化出协同增益与认知侵蚀两种截然相反的心智后果。
+> 论文通过整合认知加工（认知负荷理论与自我调节学习）、社会文化情境（[[Third Generation Activity Theory\|活动理论]]与[[Boundary Object|边界对象]]）及网络技术（连通主义与分布式认知），构建了多层次解释体系。分布式认知与活动理论揭示了人类思维并非孤立发生在颅骨内部，而是延伸并中介于技术工具中；认知负荷理论精确刻画了外在负荷释放与有害认知卸载的生理界限；自我调节学习与 AI 素养则为学习者在算法流畅性与[[Illusion of Competence\|能力错觉]]面前维持“[[Epistemic Friction\|认识论摩擦]]”（Epistemic Friction）提供了主体性防线。这些理论工具的交织，使综述能够严密解释为什么相同的技术介入会在不同[[Scaffolding\|教学脚手架]]下分化出协同增益与认知侵蚀两种截然相反的心智后果。
 
 ---
 
@@ -189,7 +192,7 @@ issuing_organization: ""
 > | **高阶认知[[Construct\|构念]]（CCT）** | (`"Critical thinking"` OR `"Creative thinking"` OR `"Higher-order thinking"` OR `"Cognitive skills"` OR `"Problem-solving"` OR `"Creative problem-solving"` OR `"Divergent thinking"` OR `"Analytical thinking"` OR `"Innovation"`) |
 > | **高等教育情境** | (`"Higher education"` OR `"University students"` OR `"College students"` OR `"Postsecondary education"` OR `"Tertiary education"`) |
 
-> [!ref-table]- 表3：文献纳入与排除标准及设定依据（Inclusion Criteria for Article Selection）
+> [!ref-table]- 表3：文献纳入与排除标准及设定依据（[[Inclusive Education|Inclusion]] Criteria for Article Selection）
 > | 筛选维度（Category） | 纳入标准（Inclusion Criteria） | 设定依据与方法论理性（Rationale） |
 > |---|---|---|
 > | **技术聚焦（Focus）** | 明确聚焦于 ChatGPT 或其底层大语言模型（[[General Purpose Technology\|GPT]]-3, GPT-4）的研究 | 剥离泛化教育技术或传统聊天机器人干扰，精准锚定[[Generative Artificial Intelligence\|生成式 AI]] 的认知影响。 |
@@ -245,7 +248,7 @@ issuing_organization: ""
 > [!example] 图1：PRISMA 文献筛选流程图
 > ![](https://img.mylikemie.icu/sources/Li_2026_CEAI/figures/Li_2026_CEAI_Fig1_PRISMA_Flow_Diagram.jpg)
 >
-> **流程细节说明** 从 [[Web of Science]] (161)、[[Scopus]] (177) 与 [[Education Resources Information Center\|ERIC]] (71) 检索共获取 409 篇初始记录；经文献管理软件剔除 185 篇重复记录后，对 224 篇文献进行题目与摘要初筛；排除 128 篇不符合主题文献后，获取 96 篇全文本进入合格性深度审阅；依据预设标准排除 27 篇（6 项非实证、4 项非高校情境、9 项未评测学习成果、8 项缺乏高阶思维分析），再通过 MMAT 质量评价排除 2 项得分低于 60% 的研究，最终纳入 67 篇同行评议实证文献。
+> **流程细节说明** 从 [[Web of Science]] (161)、[[Scopus]] (177) 与 [[Education Resources Information Center\|ERIC]] (71) 检索共获取 409 篇初始记录；经文献管理软件剔除 185 篇重复记录后，对 224 篇文献进行题目与摘要初筛；排除 128 篇不符合主题文献后，获取 96 篇全文本进入合格性深度审阅；依据预设标准排除 27 篇（6 项非实证、4 项非高校情境、9 项未评测[[Learning Outcomes|学习成果]]、8 项缺乏高阶思维分析），再通过 MMAT 质量评价排除 2 项得分低于 60% 的研究，最终纳入 67 篇同行评议实证文献。
 
 ---
 
@@ -430,13 +433,13 @@ issuing_organization: ""
 > [!stat-cards]- 核心数据
 > - **67** （项） 纳入综述的实证研究总量（2022–2025 年）。
 > - **38.8% vs 29.9% vs 31.3%** 量化（26 项）、质性（20 项）与[[Mixed Methods Research\|混合方法]]（21 项）研究比例。
-> - **58.2%** 亚洲地区研究占比（39 项），欧洲占 17.9%，北美占 10.5%。
+> - **58.2%** 亚洲[[Area Studies|地区研究]]占比（39 项），欧洲占 17.9%，北美占 10.5%。
 > - **87%** 纳入研究在 [[Mixed Methods Appraisal Tool\|MMAT]] 质量评价中达到 80% 及以上高分（58 项）。
 > - **18** （项） 实现批判性与创造性思维双向协同增益的结构化实证案例。
 
 ---
 
-> [!citation-card] 教学设计决定认知走向
+> [!citation-card] [[Instructional Design|教学设计]]决定认知走向
 > 这些研究发现表明，ChatGPT 对学生认知的影响并非该工具自身所固有，而是依存于[[Framework for Teaching|教学框架]]、任务设计和[[Scaffolding\|教学脚手架]]。在缺乏教学支架的情境中，研究者观察到[[Creativity\|创造力]]优于[[Critical Thinking\|批判性思维]]的非对称模式以及双重认知侵蚀，二者往往都由[[Cognitive Offloading\|认知卸载]]所引发。
 >
 > *These divergent findings suggest that the influence of ChatGPT on student cognition is not intrinsic to the tool itself but contingent upon pedagogical framing, task design, and instructional scaffolding... unstructured implementation frequently led to asymmetrical or diminished cognitive engagement.*

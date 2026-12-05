@@ -9,10 +9,10 @@ aliases:
 summary: "学生在教育性活动中投入时间、精力与心智的综合构念，涵盖行为、情感、认知与认识论维度，受阶层文化习性制约，并作为连接教育环境与深层学业发展的核心中介机制。"
 type: concept
 domain: "higher-education"
-related_count: 38
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 46
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 tags:
   - theme/student-engagement
   - theme/higher-education
@@ -22,8 +22,11 @@ tags:
 related_concepts:
   - "[[Variable]]"
   - "[[Man-Computer Symbiosis]]"
+  - "[[Learning Strategies]]"
   - "[[Epistemology]]"
   - "[[Evaluative Judgement]]"
+  - "[[Goal-Controlled Mode]]"
+  - "[[Intuition-Dependent Mode]]"
   - "[[Illusion of Competence]]"
   - "[[Student Involvement]]"
   - "[[Operationalization]]"
@@ -34,56 +37,61 @@ related_concepts:
   - "[[Reflexivity]]"
   - "[[Extracurricular Activities]]"
   - "[[Directionality of Innovation]]"
+  - "[[Learning Outcomes]]"
   - "[[Critical Thinking]]"
   - "[[Habitus]]"
   - "[[Cultural Capital]]"
-  - "[[Goal-Controlled Mode]]"
-  - "[[Intuition-Dependent Mode]]"
+  - "[[First-Generation College Student]]"
   - "[[Homework]]"
+  - "[[Academic Engagement]]"
+  - "[[Social Engagement]]"
+  - "[[Employability]]"
   - "[[Scientific Uncertainty]]"
   - "[[Document]]"
   - "[[Time Management]]"
   - "[[Epistemic Friction]]"
-  - "[[Academic Engagement]]"
-  - "[[Social Engagement]]"
-  - "[[Generative Artificial Intelligence]]"
   - "[[Epistemic Agency]]"
+  - "[[Generative Artificial Intelligence]]"
 related_theories:
   - "[[Behaviorism]]"
+  - "[[College Process Model]]"
 related_methods:
   - "[[Longitudinal Study]]"
   - "[[Questionnaire]]"
   - "[[In-depth Interview]]"
   - "[[Analytic Framework]]"
 related_persons:
+  - "[[George Kuh]]"
   - "[[Yajun Zheng]]"
+  - "[[Alexander Astin]]"
 related_facts: []
 related_arguments:
-  - "[[Argument_Zheng_2023_ShanghaiSanlian]]"
   - "[[Argument_Zheng_2023_ShanghaiSanlian_Ch02]]"
   - "[[Argument_Du_Yuan_2026_AIS]]"
+  - "[[Argument_Zheng_2023_ShanghaiSanlian]]"
+  - "[[Argument_Zheng_2023_ShanghaiSanlian_Ch04]]"
 related_instruments:
   - "[[National Survey of Student Engagement]]"
 confidence: high
 status: active
 created: 2026-05-08
-updated: 2026-11-17
+updated: 2026-12-05
 ---
 
 ---
 
 > [!def] Student Engagement
-> 学生投入（Student Engagement）是指学生在高等教育及各类教学环境中，向具备明确教育目的的课内外实践活动（Educationally Purposeful Activities）所投入的时间、精力和深层心智关注。该概念由美国学者乔治·库（George Kuh, 1991）系统奠定，指出投入是连接学校制度环境与学生发展成果的核心中介[[Variable|变量]]。随着研究深化，学生投入从最初可观察的“行为性投入”拓展至“情感性投入”与“认知性投入”，并在当代研究中进一步延伸出区分资源配置的“方向性投入”以及[[Man-Computer Symbiosis|人机共生]]下的“认识性投入（Epistemic Engagement）”。[[Argument_Zheng_2023_ShanghaiSanlian_Ch02|(郑雅君, 2023, pp. 40–41, 47–48)]]; [[Argument_Du_Yuan_2026_AIS|(Du & Yuan, 2026, pp. 5–6)]]
+> 学生投入（Student Engagement）是指学生在高等教育及各类教学环境中，向具备明确教育目的的课内外实践活动（Educationally Purposeful Activities）所投入的时间、精力和深层心智关注。该概念由美国学者[[George Kuh|乔治·库]]（George Kuh, 1991）系统奠定，指出投入是连接学校制度环境与学生发展成果的核心中介[[Variable|变量]]。随着研究深化，学生投入从最初可观察的“行为性投入”拓展至“情感性投入”与“认知性投入”，并在当代研究中进一步延伸出区分资源配置的“方向性投入”以及[[Man-Computer Symbiosis|人机共生]]下的“认识性投入（Epistemic Engagement）”。[[Argument_Zheng_2023_ShanghaiSanlian_Ch02|(郑雅君, 2023, pp. 40–41, 47–48)]]; [[Argument_Du_Yuan_2026_AIS|(Du & Yuan, 2026, pp. 5–6)]]
 
 > [!concept-lens|notitle] 概念透镜
-> - **含义** 超越了静态的学业出勤率或单一的时间多寡，涵盖行为参与、情感归属、认知策略、生涯方向性组织及面对证据冲突时的[[Epistemology|认识论]]判断。
+> - **含义** 超越了静态的学业出勤率或单一的时间多寡，涵盖行为参与、情感归属、[[Learning Strategies|认知策略]]、生涯方向性组织及面对证据冲突时的[[Epistemology|认识论]]判断。
 > - **用途** 用于解释不同背景学生的就读经历如何转化为学术成就、社会资本与毕业出路差异，并作为诊断现代数字化与人工智能学习环境中“表层交互活跃”与“深层心智投入”脱节的核心分析工具。
 > - **边界** 严格区别于单纯的课时打卡、页面停留时长或算法交互频率；没有伴随思维加工与[[Evaluative Judgement|评价性判断]]的机械操作属于“伪投入”。
 
 > [!citation-card|notitle] 学生投入的本质：量、质与认识论深度
 > 学生的专注或投入（engagement）——往学校里的“教育性实践”活动中投入的时间和精力——越多，越可能产出积极的教育结果。学校提供发展机会，学生决定在多大程度上利用这些机会。[[Argument_Zheng_2023_ShanghaiSanlian_Ch02|(引 Kuh, 1991；引自 郑雅君, 2023, p. 40)]]
 >
-> 投入不仅有多寡之分（量），更有策略性方向的区别（质）。目标掌控者的投入围绕生涯目标进行方向明确的系统组织，直觉依赖者的投入则持续偏低且缺乏方向性。[[Argument_Zheng_2023_ShanghaiSanlian|(郑雅君, 2023, pp. 120–125)]]
+> 投入不仅有多寡之分（量），更有策略性方向的区别（质）。[[Goal-Controlled Mode|目标掌控]]者的投入围绕生涯目标进行方向明确的系统组织，[[Intuition-Dependent Mode|直觉依赖]]者的投入则持续偏低且缺乏方向性。[[Argument_Zheng_2023_ShanghaiSanlian|(郑雅君, 2023, pp. 120–125)]]
 >
 > 人工智能支持性语调与拟人化自适应反馈能够提升学生的参与兴趣并减少焦虑，这些具有积极教育价值；然而商业系统往往围绕使用时长与交互速度等参与度指标（engagement metrics）进行优化，其表层情感与行为投入极易掩盖深层认识性投入的缺失——当学生将辨析证据与评价论断的认知工作拱手交由算法代劳时，便形成了虚假的[[Illusion of Competence|能力错觉]]。[[Argument_Du_Yuan_2026_AIS|(Du & Yuan, 2026, pp. 5–6)]]
 
@@ -141,7 +149,7 @@ updated: 2026-11-17
 ---
 
 > [!concept-proposition] 命题一｜学生投入是连接大学环境与教育产出的核心中介机制
-> **院校影响力与学生能动性** 大学提供的资源与平台有别于自动转化为成长；唯有通过学生将精力和时间实质性投入教育性实践，才能产出积极的学习成果与能力发展。
+> **院校影响力与学生能动性** 大学提供的资源与平台有别于自动转化为成长；唯有通过学生将精力和时间实质性投入教育性实践，才能产出积极的[[Learning Outcomes|学习成果]]与能力发展。
 
 > [!claim] George Kuh; Pascarella & Terenzini
 > **投入的中介转化效应** 大量高等教育[[Longitudinal Study\|纵向研究]]证明，无论学生的入学成绩与前置基础如何，其在大学期间对学术研讨、深入阅读和师生互动的投入程度，均强力正向预测其认知发展、学业满意度、[[Critical Thinking\|批判性思维]]提升与毕业率（Pascarella & Terenzini, 2005; Kuh et al., 1991）。学校的核心使命在于优化制度设计以激发这种深层投入。[[Argument_Zheng_2023_ShanghaiSanlian\|(郑雅君, 2023, pp. 112–114)]]
@@ -152,10 +160,10 @@ updated: 2026-11-17
 > **投入的质性分化与社会学机制** 挑战传统“投入时间越长越好”的线性假设，揭示[[Cultural Capital\|文化资本]]与家庭习性如何决定学生对投入机会的认知与策略把握。
 
 > [!claim] [[Yajun Zheng\|郑雅君]]
-> **投入方向性与阶层习性制约** 投入是深刻折射出家庭背景所赋予的文化习性，有别于阶层中立的自由选择。优势背景学生往往展现出“[[Goal-Controlled Mode\|目标掌控模式]]”，能够提前规划、将时间精准投入到具有高长效回报的科研、名企实习与高质量社交中；而弱势背景的第一代大学生多呈现“[[Intuition-Dependent Mode\|直觉依赖模式]]”，其投入往往局限于琐碎事务或机械课程[[Homework\|作业]]，投入缺乏明确的方向性与策略协同，难以有效转化为生涯竞争优势。[[Argument_Zheng_2023_ShanghaiSanlian\|(郑雅君, 2023, pp. 120–128)]]
+> **投入方向性与阶层习性制约** 投入是深刻折射出家庭背景所赋予的文化习性，有别于阶层中立的自由选择。优势背景学生往往展现出“[[Goal-Controlled Mode\|目标掌控模式]]”，能够提前规划、将时间精准投入到具有高长效回报的科研、名企实习与高质量社交中；而弱势背景的[[First-Generation College Student|第一代大学生]]多呈现“[[Intuition-Dependent Mode\|直觉依赖模式]]”，其投入往往局限于琐碎事务或机械课程[[Homework\|作业]]，投入缺乏明确的方向性与策略协同，难以有效转化为生涯竞争优势。[[Argument_Zheng_2023_ShanghaiSanlian\|(郑雅君, 2023, pp. 120–128)]]
 
 > [!claim] [[Argument_Zheng_2023_ShanghaiSanlian_Ch04|Zheng, Y.]]
-> **双轨精力调控与生活模式转化机制** 郑雅君（[[Argument_Zheng_2023_ShanghaiSanlian_Ch04|2023, 第四章]]）进一步解构了学业投入与社会性投入维度的具体博弈策略：目标掌控者实行学业投入的边际效用管理（将绩点定位为初赛门槛并借助选课技巧控制成本，腾出80%精力用于课外实践）与社会性投入的相对就业力锻造；直觉依赖者则深陷学业投入认知偏差（大一绩点滑坡与及格线挣扎）以及社会性投入的三重文化壁垒（语言包不适配、本领恐慌与去求助倾向）。密集的社会性投入亦构成弱势学生突破原初习性、驱动生活组织形态转化的动力引擎。
+> **双轨精力调控与生活模式转化机制** 郑雅君（[[Argument_Zheng_2023_ShanghaiSanlian_Ch04|2023, 第四章]]）进一步解构了[[Academic Engagement|学业投入]]与[[Social Engagement|社会性投入]]维度的具体博弈策略：目标掌控者实行学业投入的边际效用管理（将绩点定位为初赛门槛并借助选课技巧控制成本，腾出80%精力用于课外实践）与社会性投入的相对[[Employability|就业力]]锻造；直觉依赖者则深陷学业投入认知偏差（大一绩点滑坡与及格线挣扎）以及社会性投入的三重文化壁垒（语言包不适配、本领恐慌与去求助倾向）。密集的社会性投入亦构成弱势学生突破原初习性、驱动生活组织形态转化的动力引擎。
 
 ---
 
@@ -177,7 +185,7 @@ updated: 2026-11-17
 ---
 
 > [!dev-timeline] 学生投入概念的理论演变
-> - **1984 — [[Student Involvement\|学生涉入]]理论奠基** 亚历山大·阿斯汀（Alexander Astin）提出涉入理论，聚焦个体生理与心理能量的全面投入，为“投入—成效”研究奠定假说基石。
+> - **1984 — [[Student Involvement\|学生涉入]]理论奠基** [[Alexander Astin|亚历山大·阿斯汀]]（Alexander Astin）提出涉入理论，聚焦个体生理与心理能量的全面投入，为“投入—成效”研究奠定假说基石。
 > - **1991 — 学生投入理论系统化** 乔治·库（George Kuh）出版 *Involving Colleges*，将投入[[Operationalization\|操作化]]为具体教育性实践的时间与精力测量，并首次将院校制度支持纳入分析。
 > - **2000 年代 — 全国常模与实证巩固** [[National Survey of Student Engagement\|全美学生投入调查]]（NSSE）广泛应用，Pascarella & Terenzini 等学者通过海量实证确立投入对认知增益的稳健促进作用。
 > - **2023 — 质性质态与方向性深化** [[Yajun Zheng\|郑雅君]]引入“投入方向性”与“文化习性”视角，超越“投入越多越好”的线性假设，揭示[[Goal-Controlled Mode\|目标掌控模式]]与[[Intuition-Dependent Mode\|直觉依赖模式]]的机制差异（[[Argument_Zheng_2023_ShanghaiSanlian_Ch02\|第二章]]），并解构学业投入边际管理与社会性投入壁垒的微观博弈（[[Argument_Zheng_2023_ShanghaiSanlian_Ch04\|第四章]]）。
@@ -261,6 +269,6 @@ updated: 2026-11-17
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Zheng_2023_ShanghaiSanlian\|郑雅君 (2023)]] — 将学生投入理论作为大学过程分析框架的核心操作化支柱（[[Argument_Zheng_2023_ShanghaiSanlian_Ch02\|第二章]]），并在[[Argument_Zheng_2023_ShanghaiSanlian_Ch04\|第四章]]实证解构学业投入边际管理、社会性投入相对就业力锻造与模式转换引擎。
+> - [[Argument_Zheng_2023_ShanghaiSanlian\|郑雅君 (2023)]] — 将学生投入理论作为大学过程[[Analytic Framework|分析框架]]的核心操作化支柱（[[Argument_Zheng_2023_ShanghaiSanlian_Ch02\|第二章]]），并在[[Argument_Zheng_2023_ShanghaiSanlian_Ch04\|第四章]]实证解构学业投入边际管理、社会性投入相对就业力锻造与模式转换引擎。
 > - [[Argument_Du_Yuan_2026_AIS\|Du and Yuan (2026)]] — 辨析[[Generative Artificial Intelligence\|生成式人工智能]]环境下表层行为与情感参与对深层“认识性投入”的遮蔽效应，提出重塑评价判断权与培育关系性主体性的实践方案。
 

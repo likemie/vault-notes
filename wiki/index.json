@@ -3010,6 +3010,14 @@
     ]
   },
   {
+    "title": "Learning Outcomes",
+    "type": "concept",
+    "path": "wiki/concepts/competency-and-assessment/Learning Outcomes.md",
+    "aliases": [
+      "学习成果"
+    ]
+  },
+  {
     "title": "Learning Portfolio",
     "type": "concept",
     "path": "wiki/concepts/competency-and-assessment/Learning Portfolio.md",
@@ -35326,6 +35334,14 @@
     ]
   },
   {
+    "title": "Klaus Zierer",
+    "type": "person",
+    "path": "wiki/persons/germany/Klaus Zierer.md",
+    "aliases": [
+      "克劳斯·齐勒"
+    ]
+  },
+  {
     "title": "Manfred Frank",
     "type": "person",
     "path": "wiki/persons/germany/Manfred Frank.md",
@@ -35612,6 +35628,15 @@
       "威廉·狄尔泰",
       "狄尔泰",
       "Dilthey, W."
+    ]
+  },
+  {
+    "title": "Wolfgang Beywl",
+    "type": "person",
+    "path": "wiki/persons/germany/Wolfgang Beywl.md",
+    "aliases": [
+      "沃尔夫冈·贝伊尔",
+      "沃尔夫冈·拜维尔"
     ]
   },
   {
@@ -47183,6 +47208,18 @@
       "国际开发目标",
       "国际发展目标",
       "OECD International Development Targets"
+    ],
+    "subtype": "policy"
+  },
+  {
+    "title": "International Standard Classification of Education",
+    "type": "fact",
+    "path": "wiki/facts/global/International Standard Classification of Education.md",
+    "aliases": [
+      "ISCED",
+      "国际教育标准分类法",
+      "国际教育标准分类",
+      "ISCED 2011"
     ],
     "subtype": "policy"
   },

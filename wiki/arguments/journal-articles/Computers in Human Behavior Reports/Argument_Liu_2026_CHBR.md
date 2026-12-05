@@ -7,7 +7,7 @@ title: "Argument_Liu_2026_CHBR"
 argument_key: "Argument_Liu_2026_CHBR"
 argument_display_title: "Meta-analysis on the influence of AI agents on K-12 student cognitive performance"
 argument_kind: "journal-article"
-argument_related_count: 73
+argument_related_count: 75
 argument_related_level: 7
 argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -37,6 +37,7 @@ related_concepts:
   - "[[Document]]"
   - "[[Procedural Skill]]"
   - "[[Higher-Order Thinking Skills]]"
+  - "[[Learning Outcomes]]"
   - "[[Variable]]"
   - "[[Zone of Proximal Development]]"
   - "[[Epistemology]]"
@@ -65,6 +66,7 @@ related_concepts:
   - "[[Dynamic Assessment]]"
   - "[[Problem Solving]]"
   - "[[Cognitive Offloading]]"
+  - "[[Scientific Reasoning]]"
   - "[[Task Structure]]"
   - "[[Causality]]"
   - "[[External Validity]]"
@@ -116,12 +118,12 @@ tags:
   - method/meta-analysis
   - method/quantitative
 created: 2026-08-25
-updated: 2026-11-15
+updated: 2026-12-05
 ---
 ---
 
 > [!question]
-> 随着人工智能（[[Generative Artificial Intelligence\|Artificial Intelligence]], AI）在教育中的迅速普及，[[Intelligent Tutoring Systems\|智能导师系统]]（Intelligent Tutoring Systems, ITS）、[[Educational Robotics\|教育机器人]]、生成式[[AI Agent in Education\|智能体]]及[[Conversational AI in Education\|对话式智能体]]等各类教育智能体（Artificial Intelligence Agents in Education, AI Agent）正加速融入基础教育（Kindergarten through Twelfth Grade, K-12）课堂。然而，现有实证[[Document|文献]]关于 AI 智能体能否有效提升学生认知表现仍存在显著争议与矛盾结论，且鲜有研究从知识识记、[[Procedural Skill\|程序技能]]与[[Higher-Order Thinking Skills\|高阶思维技能]]（Higher-Order Thinking Skills, HOTS）等细分认知领域系统检验其效能差异。需要通过定量[[Meta-analysis\|元分析]]回答：AI 智能体对 K-12 学生认知学习成果的总体干预成效如何？在不同认知类别（知识类、技能类、高阶思维）上的效果有何异同？智能体技术形态、学段层次、学科领域与干预周期等调节[[Variable\|变量]]如何影响这一效能？
+> 随着人工智能（[[Generative Artificial Intelligence\|Artificial Intelligence]], AI）在教育中的迅速普及，[[Intelligent Tutoring Systems\|智能导师系统]]（Intelligent Tutoring Systems, ITS）、[[Educational Robotics\|教育机器人]]、生成式[[AI Agent in Education\|智能体]]及[[Conversational AI in Education\|对话式智能体]]等各类教育智能体（Artificial Intelligence Agents in Education, AI Agent）正加速融入基础教育（Kindergarten through Twelfth Grade, K-12）课堂。然而，现有实证[[Document|文献]]关于 AI 智能体能否有效提升学生认知表现仍存在显著争议与矛盾结论，且鲜有研究从知识识记、[[Procedural Skill\|程序技能]]与[[Higher-Order Thinking Skills\|高阶思维技能]]（Higher-Order Thinking Skills, HOTS）等细分认知领域系统检验其效能差异。需要通过定量[[Meta-analysis\|元分析]]回答：AI 智能体对 K-12 学生认知[[Learning Outcomes|学习成果]]的总体干预成效如何？在不同认知类别（知识类、技能类、高阶思维）上的效果有何异同？智能体技术形态、学段层次、学科领域与干预周期等调节[[Variable\|变量]]如何影响这一效能？
 
 > [!claim] 核心主张
 > AI 智能体对 K-12 学生的认知学习成果具有统计学显著的中等正向促进效应（$g = 0.404, p < .001$）；在认知分类上，技能类结果（$g = 0.391, p < .001$）与知识类结果（$g = 0.344, p = .026$）获得稳定显著提升，而高阶思维技能效应量虽高但异质性极大且未达统计显著（$g = 0.540, p = .066$）；学段与学科在其中发挥显著调节作用，高小学段（$g = 0.877$）及语言读写（$g = 0.830$）和艺术创造学科（$g = 0.755$）展现出最强干预敏感度。
@@ -302,7 +304,7 @@ updated: 2026-11-15
 > - **技能类代表：人机双语伴读机器人（Feng & Wang, 2023）** 在中国小学开展的 24 周（120 课时）准实验显示，具身机器人通过即时纠正英语发音与阅读节奏，显著提升了学生的双语听说技能熟练度（$g = 0.76$）。
 > - **高阶思维分化对比案例（Fang et al., 2025 对比 Tong et al., 2025）**
 >   - *成功案例（Fang et al., 2025）*：在高中 Python 编程教学中，将[[Generative AI Agent in Education\|生成式智能体]]与显性反思量规结合，引导学生自主审查代码逻辑，显著提升了高阶[[Computational Thinking\|计算思维]]（$g = 0.40$）。
->   - *受挫案例（Tong et al., 2025）*：在高中物理探究中直接引入 AI 答疑，因缺乏结构化探究导引，学生过度依赖 AI 直接生成解答，导致独立科学推理能力[[Pre-test and Post-test\|后测]]表现弱于对照组（$g = -0.73$）。
+>   - *受挫案例（Tong et al., 2025）*：在高中物理探究中直接引入 AI 答疑，因缺乏结构化探究导引，学生过度依赖 AI 直接生成解答，导致独立[[Scientific Reasoning|科学推理能力]][[Pre-test and Post-test\|后测]]表现弱于对照组（$g = -0.73$）。
 
 ---
 

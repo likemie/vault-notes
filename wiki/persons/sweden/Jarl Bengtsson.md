@@ -8,10 +8,10 @@ cssclasses:
   - person-page
 nationality: "sweden"
 person_region: "sweden"
-person_related_count: 39
-person_related_level: 3
-person_related_stars: "💎"
-person_related_color: "#ede9fe"
+person_related_count: 41
+person_related_level: 4
+person_related_stars: "💎⭐"
+person_related_color: "#fce7f3"
 born: 1941
 died: ""
 lifespan: "1941–至今"
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Neoliberalism]]"
   - "[[Competitiveness]]"
   - "[[Performance Indicators]]"
+  - "[[Learning Outcomes]]"
   - "[[Governing by Numbers]]"
   - "[[Soft Power by Hard Facts]]"
   - "[[Knowledge Mediation]]"
@@ -61,6 +62,7 @@ related_facts:
   - "[[Gesamtschule]]"
   - "[[A Nation at Risk 1983]]"
   - "[[Education Innovation and Research]]"
+  - "[[International Standard Classification of Education]]"
   - "[[World Bank]]"
   - "[[EU]]"
   - "[[European Commission]]"
@@ -72,7 +74,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-12
-updated: 2026-11-21
+updated: 2026-12-05
 ---
 
 ---
@@ -111,7 +113,7 @@ updated: 2026-11-21
 > - **1980–1991 — 危机驱动下的指标转向与 [[International Indicators of Education Systems\|INES]] 架构奠定** 紧扣欧美各国对公立学校效率低下与国际[[Competitiveness|竞争力]]下滑的恐慌，以建立跨国可比[[Performance Indicators\|绩效指标]]为突破口，重新恢复 [[OECD]] 的核心政策影响力。
 >   - **代表著作** *The INES Project: Design and Operational Guidelines* (CERI, 1988)。
 >   - **关键概念／方法** [[Performance Indicators]]、[[International Indicators of Education Systems]]、[[Education at a Glance]]。
->   - **阶段转向** 从单纯收集投入产出统计指标，转向探索直接对学生认知产出（Learning Outcomes）进行跨国规模测量的可行性。
+>   - **阶段转向** 从单纯收集投入产出统计指标，转向探索直接对学生认知产出（[[Learning Outcomes]]）进行跨国规模测量的可行性。
 > - **1992–2002 — 成果导向与跨国评价帝国（[[PISA]]）的孵化** 坚信没有真实技能评估的指标体系是不完整的，力排众议将大规模跨国测评纳入 OECD 常态业务体系。
 >   - **代表著作** *[[Centre for Educational Research and Innovation\|CERI]]: Forty Years of Educational Innovation and Research* (OECD, 2008)。
 >   - **关键概念／方法** [[PISA]]、[[Governing by Numbers\|governance by numbers]]、[[Soft Power by Hard Facts]]。
@@ -131,7 +133,7 @@ updated: 2026-11-21
 
 > [!influence-path] 影响路径
 > - **理论路径** 实践并印证了[[Policy Instrumentation Theory|政策工具社会学]]与[[Soft Power by Hard Facts\|以硬事实施展软权力]]的核心假设，为后续拉德卡·戈鲁尔（Radhika Gorur）与索蒂里亚·格雷克（[[Sotiria Grek]]）等学者开创[[Performance Indicators\|教育指标]][[Sociology of Measurement\|测量社会学]]提供了活生生的机构样本。
-> - **方法路径** 奠定了当代跨国教育指标矩阵与网络工作法（NES Networks），开创了跨国教育统计指标标准化定义（ISCED 体系在 [[OECD]] 的应用与延展）。
+> - **方法路径** 奠定了当代跨国教育指标矩阵与网络工作法（NES Networks），开创了跨国教育统计指标标准化定义（[[International Standard Classification of Education|ISCED]] 体系在 [[OECD]] 的应用与延展）。
 > - **政策路径** 直接塑造了当代西方世界每逢教育改革必谈《[[Education at a Glance\|教育概览]]》指标与 [[PISA]] 排名的政治反射；将教育部门推向国家宏观[[Competitiveness|竞争力]]的战略核心。
 > - **跨国／跨领域传播** 其开创的指标开发治理[[Paradigm\|范式]]被[[World Bank\|世界银行]]、[[EU|欧盟]]委员会（[[European Commission|欧委会]]教育与培训监测框架）以及 [[UNESCO]] 统计研究所（[[UNESCO Institute for Statistics\|UIS]]）全面仿效。
 

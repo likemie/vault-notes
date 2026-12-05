@@ -9,9 +9,9 @@ subtype: program
 region: multi
 fact_region: "multi"
 fact_kind: "program"
-fact_related_count: 9
-fact_related_level: 0
-fact_related_stars: "☆"
+fact_related_count: 11
+fact_related_level: 1
+fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
 period: "2010–至今"
 initiator_organization: "[[ASEAN University Network]]"
@@ -24,11 +24,13 @@ tags:
 related_concepts:
   - "[[Student Mobility]]"
   - "[[Research Universities]]"
+  - "[[Learning Outcomes]]"
   - "[[Demonstration Effect]]"
 related_theories: []
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Chulalongkorn]]"
 related_facts:
   - "[[ASEAN]]"
   - "[[ASEAN University Network]]"
@@ -40,7 +42,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-29
-updated: 2026-10-30
+updated: 2026-12-05
 ---
 
 ---
@@ -51,13 +53,13 @@ updated: 2026-10-30
 > [!program-context] 项目背景
 > - **立项时间 / 周期** 2010 年左右由 AUN 组织研发并正式投入运行，依托在线系统常态化运营。[[Argument_Chou_2017_PolSoc|(Chou & Ravinet, 2017, p. 151)]]
 > - **发起方与资助机制** 由 AUN 秘书处主导设计与系统维护；运行依托各成员高校分摊的会费与校级自筹预算，交换期间双方高校互免学费。[[Argument_Chou_2017_PolSoc|(Chou & Ravinet, 2017, pp. 151, 153)]]
-> - **覆盖范围与对象** 严格限定于 AUN 内部 30 所顶尖旗舰大学（如朱拉隆功大学、新加坡国立大学、印度尼西亚大学、马来亚大学等）的注册师生。
+> - **覆盖范围与对象** 严格限定于 AUN 内部 30 所顶尖旗舰大学（如[[Chulalongkorn|朱拉隆功]]大学、新加坡国立大学、印度尼西亚大学、马来亚大学等）的注册师生。
 > - **核心问题导向** 解决东南亚各国重点高校学制跨度差异大、课程学时计算不一造成的跨国选课互认障碍，为区域学术精英培养提供畅通的校际流动渠道。
 
 ---
 
 > [!claim] 核心干预／机制假说
-> ACTS 假定通过将各校多样化的课程学分换算为基于学生学习量与学习成果的统一 ACTS 折算单位，并辅以线上全流程透明审核，能够在不触动各国教育主权和法定学制的前提下实现校际对等学分互认。[[Argument_Chou_2017_PolSoc|(Chou & Ravinet, 2017, pp. 151, 153)]]
+> ACTS 假定通过将各校多样化的课程学分换算为基于学生学习量与[[Learning Outcomes|学习成果]]的统一 ACTS 折算单位，并辅以线上全流程透明审核，能够在不触动各国教育主权和法定学制的前提下实现校际对等学分互认。[[Argument_Chou_2017_PolSoc|(Chou & Ravinet, 2017, pp. 151, 153)]]
 
 > [!policy-design] 方案设计
 > - **项目目标** 消除顶尖大学间学分转换的技术性障碍，推进跨国一至两学期的免学费互惠交换与重点学科合作。

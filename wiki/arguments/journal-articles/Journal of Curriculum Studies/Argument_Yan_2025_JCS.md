@@ -10,7 +10,7 @@ title: "Argument_Yan_2025_JCS"
 argument_key: "Argument_Yan_2025_JCS"
 argument_display_title: "The life and death of Liberal Studies: explaining curriculum change in post-handover Hong Kong"
 argument_kind: "journal-article"
-argument_related_count: 42
+argument_related_count: 44
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -34,6 +34,8 @@ related_concepts:
   - "[[Knowledge-Based Economy]]"
   - "[[Zhonghua Minzu]]"
   - "[[Document]]"
+  - "[[Learning Outcomes]]"
+  - "[[Academisation]]"
   - "[[Rote Learning]]"
   - "[[Constructivist Paradigm]]"
   - "[[Mimesis]]"
@@ -78,7 +80,7 @@ sources:
 part_of: ""
 status: draft
 created: 2026-05-01
-updated: 2026-11-19
+updated: 2026-12-05
 year: 2025
 doi: ""
 citation_aliases:
@@ -112,7 +114,7 @@ citation_aliases:
 > [!info] [[Historical Document Analysis of Curriculum\|历史文献分析]]
 > - **方法**[[Historical Document Analysis of Curriculum\|课程历史文献分析]]，对课程指引、政府出版物、媒体报道和既有学术[[Document|文献]]进行系统分析
 > - **数据来源** 《[[General Education\|通识教育]]科课程及评估指引》(2007)、《[[Citizenship and Social Development\|公民与社会发展科]]课程及评估指引》(2021)、历届《施政报告》、教育局通告与新闻稿、立法会记录、中国内地官媒文章（《人民日报》《北京日报》《中国青年报》《光明日报》《中国日报》）、香港本地媒体、以及围绕 LS 的学术文献
-> - **分析范围** 限定在"意图课程"（intended curriculum）层面，即国家定义的官方课程，不涉及课堂实施或学生学习成果
+> - **分析范围** 限定在"意图课程"（intended curriculum）层面，即国家定义的官方课程，不涉及课堂实施或学生[[Learning Outcomes|学习成果]]
 > - **时间跨度** 1997 年回归至 2021 年公民与社会发展科（CSD）实施，覆盖 LS 从酝酿到废除的全周期
 
 ---
@@ -156,7 +158,7 @@ LS 的设计恰好可以吸收这批教师。由于 LS 没有单一学科基础�
 
 **回应教育体制的长期弊病**
 
-LS 也被定位为解决香港教育体制长期痼疾的改革措施。教育委员会多年来在多份报告中反复指出的问题包括：过度学术化、以教师为中心的灌输式教学、过度依赖教科书和[[Rote Learning|死记硬背]](Morris & Adamson, 2010, 引自 p. 485)。
+LS 也被定位为解决香港教育体制长期痼疾的改革措施。教育委员会多年来在多份报告中反复指出的问题包括：过度[[Academisation|学术化]]、以教师为中心的灌输式教学、过度依赖教科书和[[Rote Learning|死记硬背]](Morris & Adamson, 2010, 引自 p. 485)。
 
 LS 的课程设计直接回应了这些批评。《[[General Education|通识教育]]科课程及评估指引》明确表述了[[Constructivist Paradigm|建构主义]]知识观：
 

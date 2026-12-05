@@ -11,7 +11,7 @@ subtype: event
 region: china
 fact_region: "china"
 fact_kind: "event"
-fact_related_count: 45
+fact_related_count: 46
 fact_related_level: 4
 fact_related_stars: "💎⭐"
 fact_related_color: "#fef3c7"
@@ -41,6 +41,7 @@ related_concepts:
   - "[[Critical Thinking]]"
   - "[[Cross-cultural Validity]]"
   - "[[Study Abroad]]"
+  - "[[Learning Outcomes]]"
   - "[[Student Mobility]]"
 related_theories:
   - "[[Academic Capitalism]]"
@@ -76,7 +77,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-11
-updated: 2026-11-15
+updated: 2026-12-05
 ---
 
 ---
@@ -188,7 +189,7 @@ updated: 2026-11-15
 > | [[Sociology of Valuation and Evaluation]] | Concept | 分析 ARWU 如何作为量化评价基础设施建构学术价值等级并重塑组织行为的理论框架。 |
 > | [[Champ]] | Concept | [[Pierre Bourdieu\|布迪厄]]社会学概念，ARWU 将大学评价从国家内部行政空间推向全球竞争资本争夺场域。 |
 > | [[Academic Capitalism]] | Theory | 解释大学在 ARWU 排名压力下追逐外部科研经费、高被引学术成果与市场声望的理论逻辑。 |
-> | [[OECD AHELO Project]] | Fact (Program) | 试图跳出 ARWU 硬科学文献计量逻辑、直接测量大学本科学习成果的跨国替代方案尝试。 |
+> | [[OECD AHELO Project]] | Fact (Program) | 试图跳出 ARWU 硬科学文献计量逻辑、直接测量大学本科[[Learning Outcomes\|学习成果]]的跨国替代方案尝试。 |
 > | [[CNRS]] | Fact (Organization) | 法国分立的国家级科研机构；由于科研产出脱离大学本土，在 ARWU 早期排名中导致法国综合大学处于劣势。 |
 > | [[National Science Foundation]] | Fact (Organization) | 美国战后科研竞争性资助基石机构；其同行评审模式是造就美国大学在 ARWU 压倒性优势的根源之一。 |
 > | [[Erasmus Programme]] | Fact | 欧盟旗舰[[Student Mobility\|学生流动]]计划；其在南欧的流动流向与 ARWU 学术声誉呈现结构性脱节。 |

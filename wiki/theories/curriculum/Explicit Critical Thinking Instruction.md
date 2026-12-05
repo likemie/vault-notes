@@ -8,7 +8,7 @@ aliases:
 summary: "主张批判性思维应通过独立的专门课程显性教授而非作为学科学习副产品隐性培养的教学理论，以元分析证据为支撑，强调教师培训和专门课程设计的关键作用。"
 type: theory
 theory_field: "curriculum"
-theory_related_count: 44
+theory_related_count: 46
 theory_related_level: 4
 theory_related_stars: "💎⭐"
 theory_related_color: "#fce7f3"
@@ -24,11 +24,13 @@ related_concepts:
   - "[[International Baccalaureate]]"
   - "[[Metacognition]]"
   - "[[Variable]]"
+  - "[[Teacher Subject Matter Knowledge]]"
   - "[[Authentic Instruction]]"
   - "[[Mentorship]]"
   - "[[Generic Skills]]"
   - "[[Scaffolding]]"
   - "[[Individualised Instruction]]"
+  - "[[Learning Outcomes]]"
   - "[[Creativity]]"
   - "[[School Leadership]]"
   - "[[IB Diploma Programme]]"
@@ -70,7 +72,7 @@ related_instruments:
 confidence: medium
 status: draft
 created: 2026-06-30
-updated: 2026-10-30
+updated: 2026-12-05
 ---
 
 ---
@@ -99,7 +101,7 @@ updated: 2026-10-30
 ---
 
 > [!proposition-chain] 核心命题一｜显性独立教学比隐性融入教学更能提升学生的[[Critical Thinking\|批判性思维]]技能
-> - **前提一** 批判性思维是一组可识别的、可教学的认知技能（澄清、分析、评估、推理、自我调节），不完全依赖于特定学科内容知识（Facione, 1990）。
+> - **前提一** 批判性思维是一组可识别的、可教学的认知技能（澄清、分析、评估、推理、自我调节），不完全依赖于特定[[Teacher Subject Matter Knowledge|学科内容知识]]（Facione, 1990）。
 > - **前提二** 大规模[[Meta-analysis\|元分析]]汇总 341 项标准化实验与准实验[[Effect Size\|效应量]]证实：显性教学与学科结合的混合模式（Mixed approach）干预效果最高（$g+ = 0.38$），而将批判性思维仅作为学科学习副产品（隐性沉浸）的条件效果最弱（$g+ = 0.23$）（[[Argument_Abrami_2015_RER\|Abrami et al., 2015]]）。
 >   > [!evidence-grid]- 证据
 >   > - **[[Argument_Abrami_2015_RER\|Abrami et al. (2015)]] 元分析** 341 项标准化实验与准实验[[Effect Size\|效应量]]。Ennis 课程模式检验显示，结合显性独立教学与学科融入的混合模式（Mixed approach）获得最高增益（$g+ = 0.38$）；同时，将[[Authentic Instruction\|真实性教学]]、对话与[[Mentorship\|导师制]]结合的三维复合干预产生最强效应（$g+ = 0.57$）。[[Argument_Abrami_2015_RER\|(Abrami et al., 2015, pp. 293–295)]]
@@ -115,7 +117,7 @@ updated: 2026-10-30
 > - **推导** 教师批判性思维教学法的知识和技能不足（前提二），而培训能显著提升教学效果（前提一），因此显性教学路径能否成功在很大程度上取决于教师培训的质量。缺乏培训支持的显性课程很可能名存实亡，沦为另一种形式的"隐性教学"。
 
 > [!proposition-chain] 核心命题三｜隐性融入路径在实践中有被边缘化的风险
-> - **前提一** 在以内容为本的传统课程占主导的教育体系中（如澳大利亚），批判性思维如果在各学科中仅作为隐性期望存在，则更可能在课程需求增加时被挤出，特别是当它不被定位为可测量的学习成果时（[[Argument_Cole_2015_AJE\|Cole et al., 2015, p. 249]]）。
+> - **前提一** 在以内容为本的传统课程占主导的教育体系中（如澳大利亚），批判性思维如果在各学科中仅作为隐性期望存在，则更可能在课程需求增加时被挤出，特别是当它不被定位为可测量的[[Learning Outcomes|学习成果]]时（[[Argument_Cole_2015_AJE\|Cole et al., 2015, p. 249]]）。
 > - **前提二** 教师倾向于将批判性思维视为仅与高成就学生相关的能力，尽管证据表明批判性思维对所有学生都有益（Dweck, 2002; Halpern, 2003; Zohar & Dori, 2003）。
 >   > [!evidence-grid]- 证据
 >   > - **新南威尔士州** 批判性思维主要通过资优班、选拔性学校和选拔性分流来提供，实际效果是将批判性思维教育保留给通过标准化测试被归类为高成就者的学生（[[Argument_Cole_2015_AJE\|Cole et al., 2015, p. 251]]）。

@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 27
+person_related_count: 28
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -27,6 +27,7 @@ related_concepts:
   - "[[Evaluation Research]]"
   - "[[Philosophical Aesthetics]]"
   - "[[Academic Achievement]]"
+  - "[[Learning Outcomes]]"
   - "[[Extracurricular Activities]]"
   - "[[Service Learning]]"
   - "[[Collaborative Learning]]"
@@ -59,7 +60,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-17
-updated: 2026-11-17
+updated: 2026-12-05
 ---
 
 ---
@@ -80,7 +81,7 @@ updated: 2026-11-17
 > - **1946** 出生于美国。
 > - **1968** 获[[Martin Luther|路德]]学院（Luther College）历史学学士学位。
 > - **1975** 获爱荷华大学（University of Iowa）高等教育学博士学位。
-> - **1976** 起长期执教于印第安纳大学布卢明顿分校，先后创立高等教育政策中心与国家学习成果评估研究所（NILOA）。
+> - **1976** 起长期执教于印第安纳大学布卢明顿分校，先后创立高等教育政策中心与国家[[Learning Outcomes|学习成果]]评估研究所（NILOA）。
 > - **1991** 出版专著《卷入的高校》（*Involving Colleges*），阐述全景式校园文化生态对学生成长的重要作用。
 > - **1999** 受皮尤慈善信托基金（Pew Charitable Trusts）资助创立全美学生投入度调查（NSSE），并在全球数百所高校推广。
 > - **2008** 发表里程碑研究报告《高影响力教育实践》（*High-Impact Educational Practices*），界定十类核心教学活动并证明其对弱势群体的补偿性增益。

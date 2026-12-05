@@ -26,7 +26,7 @@ title: "Argument_Brown_Greany_2018_LPS"
 argument_key: "Argument_Brown_Greany_2018_LPS"
 argument_display_title: "The evidence-informed school system in England: Where should school leaders be focusing their efforts? Leadership and Policy in Schools, 17(1), 115–137"
 argument_kind: "journal-article"
-argument_related_count: 58
+argument_related_count: 59
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -44,7 +44,6 @@ related_concepts:
   - "[[Research Utilization]]"
   - "[[Knowledge Mobilisation]]"
   - "[[Dialogue in Education]]"
-  - "[[Necessary and Sufficient Conditions]]"
   - "[[Construct]]"
   - "[[Operationalization]]"
   - "[[Variable]]"
@@ -56,6 +55,7 @@ related_concepts:
   - "[[Network Governance]]"
   - "[[Mutual Learning]]"
   - "[[Reflective Thinking]]"
+  - "[[Learning Outcomes]]"
   - "[[Face Validity]]"
   - "[[Construct Validity]]"
   - "[[Reliability]]"
@@ -63,6 +63,7 @@ related_concepts:
   - "[[Epistemology]]"
   - "[[Paradigm]]"
   - "[[Strategic Compliance]]"
+  - "[[Student Attitude]]"
   - "[[Placement, Formative, Diagnostic, and Summative Testing]]"
   - "[[Literature Review]]"
   - "[[Causality]]"
@@ -100,7 +101,7 @@ related_theories:
 confidence: high
 status: completed
 created: 2026-09-15
-updated: 2026-11-20
+updated: 2026-12-05
 ---
 ---
 
@@ -171,7 +172,7 @@ updated: 2026-11-20
 > - **工作坊探究运作机制** 工作坊由专业研究者促进者（researcher-facilitators）主持，聚焦各校共同关切的真实教学难题，引导学校代表经历三步[[Inquiry Cycle\|探究循环]]：
 >   1. 交互式研讨学术证据、测验数据与实践者默会经验；
 >   2. 构思针对本校痛点的具体探究方案，设计、检验并嵌入基于证据的教学新策略；
->   3. 运用多元视角系统评价新策略对学生学习成果与课堂体验的实际影响。
+>   3. 运用多元视角系统评价新策略对学生[[Learning Outcomes|学习成果]]与课堂体验的实际影响。
 > - **基线调查实施与严谨抽样** 在 2014 年 10 月 2 日至 19 日（干预正式开展前），研究团队与加州大学圣迭戈分校的[[Alan Daly\|阿兰·戴利]]（Alan Daly）教授合作开展基线[[Internet-based Survey\|网络调查]]。[[Questionnaire\|问卷]]经非项目小学教师试测以确保[[Face Validity\|表面效度]]与[[Construct Validity\|构念效度]]。由于调查嵌套于大规模[[Network Analysis\|社会网络分析]]（SNA），研究团队掌握每所学校全体教职工名单，能够精确计算各校个体应答率。为排除新入职教师对学校长期文化不了解的干扰，研究剔除了 2014 年 9 月之后入职的人员，最终锁定 696 份高[[Reliability\|信度]]有效样本。
 
 ---
@@ -261,7 +262,7 @@ updated: 2026-11-20
 
 > [!sub-claim] 1. 研究参与能力与结构系统资源划定了学校研究实践的可能边界
 
-能力维度是四类因素中最易被高估的一环。实践者对研究价值的态度认可绝不等于具备专业的使用能力，真正深度的研究参与需要三重递进素养。
+能力维度是四类因素中最易被高估的一环。实践者对研究价值的[[Student Attitude|态度]]认可绝不等于具备专业的使用能力，真正深度的研究参与需要三重递进素养。
 
 > [!feature] 参与研究并运用证据的三层核心能力素养
 > - **日常校本数据深度解读与问题诊断能力** 熟练解读学生[[Placement, Formative, Diagnostic, and Summative Testing\|形成性测验]]、出勤与课堂表现数据，从中精准定位真实的教学症结，而非停留于表面分数统计（Datnow et al., 2013; Schildkamp & Ehren, 2012）。

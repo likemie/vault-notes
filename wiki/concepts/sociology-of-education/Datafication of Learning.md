@@ -6,10 +6,10 @@ aliases:
 summary: "指在全球量化治理与新自由主义基于结果的规制驱动下，教育系统将关注焦点从教学转移到学习，并将复杂的育人过程与认知成长还原为可追踪、可量化、跨国可比的数字流、能力指标与数据库资产的认识论与社会技术过程。"
 type: concept
 domain: "sociology-of-education"
-related_count: 39
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 41
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 tags:
   - concept/sociology-of-education
   - theme/governance-by-numbers
@@ -17,6 +17,7 @@ tags:
   - theme/comparative-education
 related_concepts:
   - "[[New Public Management]]"
+  - "[[Student Attitude]]"
   - "[[Academic Achievement]]"
   - "[[Commensuration]]"
   - "[[Policy Borrowing]]"
@@ -31,6 +32,7 @@ related_concepts:
   - "[[Unit of Analysis]]"
   - "[[Discourse]]"
   - "[[Neoliberalism]]"
+  - "[[Learning Outcomes]]"
   - "[[Governing by Numbers]]"
   - "[[Algorithmic Bias]]"
   - "[[Cultural Capital]]"
@@ -64,13 +66,13 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-09-12'
-updated: 2026-11-19
+updated: 2026-12-05
 ---
 
 ---
 
 > [!def] Datafication of Learning
-> **学习数据化（Datafication of Learning）** 是指在全球教育治理量化转向与[[New Public Management\|新公共管理]]结果规制的影响下，教育系统通过将外部绩效问责逻辑内化并将其转译为从“教学”（Teaching）向“学习”（Learning）的重心转移，进而把学习者的认知发展、情感态度与[[Academic Achievement\|学业表现]]彻底转化为离散的数字编码、跨国基准与标准化测评数据的社会技术过程。这一过程将原本深植于课堂情境、人际互动与文化脉络中的复杂育人活动，剥离、提炼并[[Commensuration\|通约化]]为跨时空可比的指标流，使[[Governing at a Distance\|远处治理]]、算法审计与跨国[[Policy Borrowing\|政策借用]]成为可能。[[Argument_Steiner-Khamsi_2024_CE\|(Steiner-Khamsi, Martens, et al., 2024, p. 546)]]
+> **学习数据化（Datafication of Learning）** 是指在全球教育治理量化转向与[[New Public Management\|新公共管理]]结果规制的影响下，教育系统通过将外部绩效问责逻辑内化并将其转译为从“教学”（Teaching）向“学习”（Learning）的重心转移，进而把学习者的认知发展、情感[[Student Attitude|态度]]与[[Academic Achievement\|学业表现]]彻底转化为离散的数字编码、跨国基准与标准化测评数据的社会技术过程。这一过程将原本深植于课堂情境、人际互动与文化脉络中的复杂育人活动，剥离、提炼并[[Commensuration\|通约化]]为跨时空可比的指标流，使[[Governing at a Distance\|远处治理]]、算法审计与跨国[[Policy Borrowing\|政策借用]]成为可能。[[Argument_Steiner-Khamsi_2024_CE\|(Steiner-Khamsi, Martens, et al., 2024, p. 546)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 指向认知、反思与成长等活态教育经验被全面技术化还原为机器可读、可计算、可存储的数字表征与资产形态。
@@ -150,7 +152,7 @@ updated: 2026-11-19
 ---
 
 > [!dev-timeline] 概念演变
-> - **1990s — 质量保证运动与从教向学转移** 全球公共管理改革倡导“以学生产出为导向”，高等教育与基础教育界开始普及学习成果（Learning Outcomes）分类法。
+> - **1990s — 质量保证运动与从教向学转移** 全球公共管理改革倡导“以学生产出为导向”，高等教育与基础教育界开始普及[[Learning Outcomes|学习成果]]（Learning Outcomes）分类法。
 > - **2000–2010 — 跨国测评帝国与算法基准确立** [[PISA]]、[[TIMSS]] 等大规模学生评估普及，[[Item Response Theory\|IRT]] 与 Rasch 模型将复杂的跨国学生[[Academic Achievement\|学业表现]]压缩为单一数字标尺。
 > - **2014 — 《治理知识》专著确立批判议程** 芬威克、芒热与奥斯加（Fenwick, Mangez, & Ozga, 2014）系统剖析基于比较与知识技术的教育规制机制。
 > - **2018 — 学习数据化概念正式界定** 陶滕霍夫德（Ernst D. Thoutenhoofd, 2018）在《Studies in Philosophy and Education》发表奠基文章，系统阐发学习数据化的哲学反思。

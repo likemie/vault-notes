@@ -11,9 +11,9 @@ subtype: policy
 region: europe
 fact_region: "europe"
 fact_kind: "policy"
-fact_related_count: 9
-fact_related_level: 0
-fact_related_stars: "☆"
+fact_related_count: 10
+fact_related_level: 1
+fact_related_stars: "⭐"
 fact_related_color: "#dbeafe"
 issuing_organization: "联合质量倡议（Joint Quality Initiative）/ 博洛尼亚进程后继工作组"
 tags:
@@ -23,6 +23,7 @@ tags:
   - theme/higher-education-governance
   - level/higher-education
 related_concepts:
+  - "[[Learning Outcomes]]"
   - "[[Problem Solving]]"
   - "[[Wicked Problem]]"
   - "[[Critical Thinking]]"
@@ -41,7 +42,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-08-28
-updated: 2026-10-22
+updated: 2026-12-05
 ---
 
 ---
@@ -49,7 +50,7 @@ updated: 2026-10-22
 > [!policy-context] 政策背景
 > - **发布时间 / 研发主体** 2004 年由欧洲联合质量倡议（Joint Quality Initiative, JQI）非正式网络研制，并在 2005 年[[Bologna Process\|博洛尼亚进程]]卑尔根部长级会议（Bergen Communiqué）上正式采纳为[[European Qualifications Framework\|欧洲高等教育区资格框架]]（QF-EHEA）的核心基准。[[Argument_Bouckaert_2023_OECD\|(Bouckaert, 2023, pp. 12–14)]]
 > - **适用范围** 欧洲高等教育区（EHEA）49 个成员国的全部高等教育周期（Cycles）。
-> - **核心使命** 为博洛尼亚进程“学士-硕士-博士”三级学位架构提供统一、通用且成果本位（Learning Outcomes-Based）的跨国可比描述符，推动学分互认（ECTS）与质量保障。
+> - **核心使命** 为博洛尼亚进程“学士-硕士-博士”三级学位架构提供统一、通用且成果本位（[[Learning Outcomes]]-Based）的跨国可比描述符，推动学分互认（ECTS）与质量保障。
 
 ---
 

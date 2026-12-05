@@ -11,7 +11,7 @@ subtype: program
 region: india
 fact_region: "india"
 fact_kind: "program"
-fact_related_count: 15
+fact_related_count: 17
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -25,6 +25,7 @@ tags:
   - theme/epistemic-governance
   - theme/educational-finance
 related_concepts:
+  - "[[Learning Outcomes]]"
   - "[[School Autonomy]]"
   - "[[Alienation]]"
   - "[[Counterpart Funds]]"
@@ -43,13 +44,14 @@ related_facts:
   - "[[International Development Association]]"
   - "[[Science Media Centre]]"
   - "[[National Academy of Sciences]]"
+  - "[[AIMS Programme]]"
   - "[[Systems Approach for Better Education Results]]"
 related_arguments:
   - "[[Argument_Zapp_2017_IJED]]"
 confidence: high
 status: active
 created: 2026-10-23
-updated: 2026-11-19
+updated: 2026-12-05
 ---
 
 # Third Elementary Education Project in India
@@ -72,7 +74,7 @@ updated: 2026-11-19
 ## 方案设计与运行机制
 
 > [!claim] 核心机制假说
-> 该项目确立了“标准化度量与基层分权问责”的综合干预假说：通过将巨额资金拨付与国家级标准化学习成果监测、教师出勤数字化追踪以及学校管理委员会（[[Science Media Centre|SMC]]）自治权下放强制挂钩，能够克服庞大官僚体系的执行损耗，直接提升微观课堂的教学依从度与儿童基本学力。[[Argument_Zapp_2017_IJED|(Zapp, 2017, p. 9)]]
+> 该项目确立了“标准化度量与基层分权问责”的综合干预假说：通过将巨额资金拨付与国家级标准化[[Learning Outcomes|学习成果]]监测、教师出勤数字化追踪以及学校管理委员会（[[Science Media Centre|SMC]]）自治权下放强制挂钩，能够克服庞大官僚体系的执行损耗，直接提升微观课堂的教学依从度与儿童基本学力。[[Argument_Zapp_2017_IJED|(Zapp, 2017, p. 9)]]
 
 > [!policy-design] 方案设计
 > - **结果导向型贷款拨付机制** 将贷款资金与预先设定的支出关联指标（Disbursement-Linked Indicators, DLIs）直接绑定，在各邦达成特定制度改革节点（如出勤监控系统上线、学力评估发布）后分期注资。
@@ -83,7 +85,7 @@ updated: 2026-11-19
 > [!citation-card] [[World Bank|世行]]史上最大单笔教育贷款与社会科学实验场
 > 2014 年，世界银行执行董事会批准了印度第三期基础教育项目，贷款总额达 10 亿美元，创下世行教育投资历史上单笔金额最高、覆盖人口最多的历史纪录。在三年的实施周期中，该项目旨在直接惠及全印度 2 亿名适龄学童与 450 万名中小学教师。世行将巨额信贷注入国家层面的普及初等教育计划（SSA），强制嵌入学生学习成果标准化监测、教师出勤数字化追踪及学校管理委员会分权规程，使外部技术处方直接渗透为主权国家官僚系统的日常操作规范。[[Argument_Zapp_2017_IJED|(Zapp, 2017, p. 9)]]
 >
-> *In 2014, the Executive Board approved the Third Elementary Education Project in India with a lending volume of $1000 million, the largest single project in the history of the Bank's education lending... It aims to benefit 200 million children and 4.5 million teachers... coupled with the national Sarva Shiksha Abhiyan.*
+> *In 2014, the Executive Board approved the Third Elementary Education Project in India with a lending volume of $1000 million, the largest single project in the history of the Bank's education lending... It [[AIMS Programme|aims]] to benefit 200 million children and 4.5 million teachers... coupled with the national Sarva Shiksha Abhiyan.*
 
 ---
 

@@ -12,9 +12,9 @@ subtype: policy
 region: europe
 fact_region: "europe"
 fact_kind: "policy"
-fact_related_count: 64
-fact_related_level: 6
-fact_related_stars: "💎💎"
+fact_related_count: 71
+fact_related_level: 7
+fact_related_stars: "💎💎⭐"
 fact_related_color: "#fecdd3"
 issuing_organization: "European Ministers in charge of Higher Education"
 tags:
@@ -31,11 +31,13 @@ related_concepts:
   - "[[Subsidiarity Principle]]"
   - "[[Transnational Education]]"
   - "[[Competitiveness]]"
+  - "[[Learning Outcomes]]"
   - "[[Peer Pressure]]"
   - "[[Employability]]"
   - "[[Lifelong Learning]]"
   - "[[Epistemic Infrastructure]]"
   - "[[Geopolitics]]"
+  - "[[Alienation]]"
   - "[[State Educational Sovereignty]]"
   - "[[Academic Inbreeding]]"
   - "[[Regimes of Truth]]"
@@ -49,6 +51,7 @@ related_concepts:
   - "[[Policy Borrowing]]"
   - "[[Soft Power]]"
   - "[[Epistemology]]"
+  - "[[Mutual Learning]]"
   - "[[Commensuration]]"
   - "[[European Education Space]]"
   - "[[Geopolitics of Higher Education]]"
@@ -70,12 +73,15 @@ related_persons:
 related_facts:
   - "[[European Commission]]"
   - "[[Copenhagen Process]]"
+  - "[[European Education]]"
   - "[[EU]]"
   - "[[European Standards and Guidelines]]"
   - "[[Erasmus Programme]]"
+  - "[[Achieve]]"
   - "[[European University Association]]"
   - "[[Bologna Follow-Up Group]]"
   - "[[European Association for Quality Assurance in Higher Education]]"
+  - "[[Higher Education Act of 1965]]"
   - "[[European Quality Assurance Register for Higher Education]]"
   - "[[European Tertiary Education Register]]"
   - "[[Database of External Quality Assurance Results]]"
@@ -85,6 +91,7 @@ related_facts:
   - "[[ASEAN]]"
   - "[[Asia-Europe Meeting]]"
   - "[[SHARE Programme]]"
+  - "[[National Education]]"
 related_arguments:
   - "[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon]]"
   - "[[Argument_Yu_Xie_2025_JHE]]"
@@ -98,13 +105,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-29
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 ---
 
 > [!policy-context] 政策背景
-> - **发布时间 / 发布主体** 1999 年 6 月，欧洲 29 国教育部长在意大利博洛尼亚大学共同签署《博洛尼亚宣言》（Bologna Declaration），正式启动该进程；此前 1998 年由法、德、意、英四国教育部长签署的《索邦宣言》（Sorbonne Declaration）确立了建设[[Europe of Knowledge|知识欧洲]]的基调并构成直接先导；随后[[European Commission|欧盟委员会]]由最初的审慎转向积极介入，将博洛尼亚进程与面向普通教育的里斯本进程、面向职业培训的[[Copenhagen Process|哥本哈根进程]]并列为重塑欧洲教育版图的三大支柱。[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|(Pasias & Roussakis, 2009, pp. 480, 488–490)]]
+> - **发布时间 / 发布主体** 1999 年 6 月，欧洲 29 国教育部长在意大利博洛尼亚大学共同签署《博洛尼亚宣言》（Bologna Declaration），正式启动该进程；此前 1998 年由法、德、意、英四国教育部长签署的《索邦宣言》（Sorbonne Declaration）确立了建设[[Europe of Knowledge|知识欧洲]]的基调并构成直接先导；随后[[European Commission|欧盟委员会]]由最初的审慎转向积极介入，将博洛尼亚进程与面向普通教育的里斯本进程、面向职业培训的[[Copenhagen Process|哥本哈根进程]]并列为重塑[[European Education|欧洲教育]]版图的三大支柱。[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|(Pasias & Roussakis, 2009, pp. 480, 488–490)]]
 > - **适用地区 / 对象** 欧洲高等教育区 49 个成员国（覆盖[[EU|欧盟]]与非欧盟泛欧国家）、全境高等教育机构、研究人员与大学生群体。
 > - **问题背景** 冷战结束后欧洲经济与政治一体化迅猛推进，但各国高等教育体系高度封闭且充满[[Heterogeneity|异质性]]（学制长短不一、学位缺乏可比性、学分互不承认），构成了阻碍专业人才自由流动与劳动力市场一体化的核心制度壁垒；同时面对北美[[Research Universities|研究型大学]]的全球学术与科技竞争压力，欧洲迫切需要打破碎片化割裂格局、构建具备规模效应与国际吸引力的“欧洲高等教育区”（EHEA）。[[Argument_Yu_Xie_2025_JHE|(余婧然和谢爱磊, 2025, p. 11)]]
 > - **制度位置** 《欧洲联盟运作条约》第 165 条确立的教育[[Subsidiarity Principle|辅助性原则]]明确排除了超国家统一立法的可能性；博洛尼亚进程作为政府间自愿发起的柔性协调网络，为绕开立法禁区、实现[[Transnational Education|跨国高等教育]]趋同提供了关键战略通道。[[Argument_Beech_2009_GlobalGarden|(Beech, 2009b, p. 343)]]
@@ -119,7 +126,7 @@ updated: 2026-12-02
 > - **适用对象** 成员国教育部、公立与私立高校、外部质保评估机构、科研人员以及全体跨国流动学生。
 > - **政策工具**
 >   - **三级连续学位架构（Three-Cycle System）** 全面统一学制为“学士（3–4 年）— 硕士（1–2 年）— 博士（3–4 年）”三周期阶梯，替代传统欧陆长达 5–6 年的单一阶段文凭。
->   - **欧洲学分转换与累积系统（ECTS）** 以学生学习成果（Learning Outcomes）和工作负荷为基准（全日制每学年 60 ECTS），为跨校与跨国修课提供互认工具。
+>   - **欧洲学分转换与累积系统（ECTS）** 以学生[[Learning Outcomes|学习成果]]（Learning Outcomes）和工作负荷为基准（全日制每学年 60 ECTS），为跨校与跨国修课提供互认工具。
 >   - **欧洲文凭补充说明（Diploma Supplement）** 标准化双语说明所修课程等级与专业胜任力，提高文凭在全欧劳动力市场的透明度。
 >   - **跨国质量保障标准（[[European Standards and Guidelines|ESG]]）** 确立全欧质保元标准，推动建立由同行评议主导的独立外部评估认证体系。
 >   - **流动机制绑定** 消除师生跨境流动阻碍，深度绑定欧盟[[Erasmus Programme|伊拉斯谟计划]]。
@@ -128,7 +135,7 @@ updated: 2026-12-02
 > [!citation-card] 1999 年《博洛尼亚宣言》核心目标
 > 欧洲高等教育区是一项至关重要的战略，旨在促进欧洲公民的流动性与[[Employability|就业能力]]，并提升欧洲高等教育体系的国际竞争力和吸引力；各成员国承诺在 2010 年前建立一个清晰、易懂且相互可比的学位架构体系。[[Argument_Yu_Xie_2025_JHE|(余婧然和谢爱磊, 2025, p. 11)]]
 >
-> *The European Higher Education Area is a key way to promote the mobility and employability of citizens and the international competitiveness and attractiveness of European higher education; signatories commit to coordinating policies to achieve a system of easily readable and comparable degrees.*
+> *The European Higher Education Area is a key way to promote the mobility and employability of citizens and the international competitiveness and attractiveness of European higher education; signatories commit to coordinating policies to [[Achieve|achieve]] a system of easily readable and comparable degrees.*
 
 ---
 
@@ -151,7 +158,7 @@ updated: 2026-12-02
 
 > [!pathways] 实施路径
 > - **跨国议程设计** 通过每 2–3 年召开的部长级峰会发布联合公报，由 BFUG 常设协调执行。[[Argument_Grek_2024_EERJ|(Grek & Russell, 2024, pp. 221–222)]]
-> - **成员国法定转化** 各成员国通过修改国内高等教育法案，将三级学制架构与 ECTS 学分转化为国内法定规范。[[Argument_Garcia_Garrido_2009_SpainEU|(García Garrido, 2009, pp. 332–333)]]
+> - **成员国法定转化** 各成员国通过修改国内[[Higher Education Act of 1965|高等教育法]]案，将三级学制架构与 ECTS 学分转化为国内法定规范。[[Argument_Garcia_Garrido_2009_SpainEU|(García Garrido, 2009, pp. 332–333)]]
 > - **中介与高校落实** 高校修订教学计划并推行以学习成果为导向的培养方案，质保中介依据 ESG 实施外部评估与认证。[[Argument_Grek_2024_EERJ|(Grek & Russell, 2024, pp. 221, 223)]]
 
 ---
@@ -167,7 +174,7 @@ updated: 2026-12-02
 > - **从单一政策协调向复合[[Epistemic Infrastructure|认识论基础设施]]演变** 摆脱了最初仅依赖单一政策文件的局限，深化演进为由标准（ESG）、注册机构（[[European Quality Assurance Register for Higher Education|EQAR]]）、微观高校注册库（[[European Tertiary Education Register|ETER]]）与质保数据库（[[Database of External Quality Assurance Results|DEQAR]]）构成的多行动者、多标尺认识论基础设施；质量保障从最初的技术核验工具转化为驱动博洛尼亚深化与全欧高教一体化的核心引擎。[[Argument_Grek_2024_EERJ|(Grek & Russell, 2024, pp. 216, 230–232)]]
 > - **激发高校的[[Geopolitics|地缘政治]]能动性** 实证研究确证，高校能在多层级权力网络中展现出卓越能动性，超越国家政策与地缘政治动荡被动承受者的传统角色，通过跨国联盟、共同学位及空间布局直接参与塑造高等教育地缘秩序。[[Argument_Yu_Xie_2025_JHE|(余婧然和谢爱磊, 2025, p. 11)]]
 > - **推动欧洲大陆传统体制行政现代化** 促使德、法、意等传统中央集权或讲座制国家打破繁琐终身文凭体系，推动课程大纲向强调就业能力（[[Employability]]）与学习产出的模块化转型。
-> - **随堂考核差异化接口在德国历史师资培养中的失灵** 在德国高校历史师资培养中，博洛尼亚进程确立的随堂过程性考核（*studienbegleitende Prüfungen*）本可为按学习状态实施个体化差异评价提供重要制度接口；但现实中的学业评价长期收缩在狭窄分数区间内，强烈偏向统一评定“良好”（*gut*）等级，不及格仅见于极端例外，既不奖赏积极投入，也难以清晰标示能力短板以激发改进。[[Argument_Demantowsky_Waldis_2014_HistoryEducation|(Demantowsky & Waldis, 2014, p. 113)]]
+> - **随堂考核差[[Alienation|异化]]接口在德国历史师资培养中的失灵** 在德国高校历史师资培养中，博洛尼亚进程确立的随堂过程性考核（*studienbegleitende Prüfungen*）本可为按学习状态实施个体化差异评价提供重要制度接口；但现实中的学业评价长期收缩在狭窄分数区间内，强烈偏向统一评定“良好”（*gut*）等级，不及格仅见于极端例外，既不奖赏积极投入，也难以清晰标示能力短板以激发改进。[[Argument_Demantowsky_Waldis_2014_HistoryEducation|(Demantowsky & Waldis, 2014, p. 113)]]
 
 > [!effect-table]- 实施规模与跨国对标指标
 > <span class="fact-policy-eval-table-marker" aria-hidden="true"></span>
@@ -214,7 +221,7 @@ updated: 2026-12-02
 > > - **输出假说（Export Thesis）** 传统欧洲高等教育研究与新[[Comparative Regionalism|比较区域主义]]常预设博洛尼亚进程作为全球高等教育一体化的标准范本，主张其他地理区域主要通过政策借鉴、竞争或[[Mimesis|模仿]]吸收其经验。
 > > - **实证批判** [[Argument_Chou_2017_PolSoc|Chou and Ravinet (2017)]] 通过实地调研指出，东南亚等地区早在博洛尼亚进程之前已开展内生的高教政策合作；[[SEAMEO RIHED]]的区域测绘报告明确警惕博洛尼亚的大一统路径并建议规避；东南亚国家基于国家主权维护与[[ASEAN|东盟]]方式，自主选择了以大学结网与政府柔性协调并存的多元化路径，反驳了单向扩散预设。[[Argument_Chou_2017_PolSoc|(Chou & Ravinet, 2017, pp. 153–156)]]
 > > - **去殖民视角反思** [[Argument_Indrarajah_2026_NJCIE|Indrarajah (2026, pp. 4, 7–8)]] 进一步揭示，东盟在构建高等教育共同空间时试图复制博洛尼亚进程以促进[[Student Mobility|学生流动]]与学分互认，但这一跨国[[Policy Borrowing|政策借用]]将欧洲标准预设为理想范本，再生产了“前宗主国为高教专家、被剥削国必须模仿其机制与成果”的单向知识流动与新殖民性；加之欧盟外交官公开强调借助跨国教育合作施加[[Soft Power|软实力]]影响以巩固地缘利益，东南亚区域主义亟需引入[[Epistemology|认识论]]去殖民实践与本土原住民哲学以破除对博洛尼亚模式的技术迷信。
-> > - **双向互鉴与柔性协调反思** 邓（[[Argument_Dang_2017_ORE|Dang, 2017, pp. 6–13]]）指出，东盟官员与高教行动者在[[Asia-Europe Meeting|亚欧会议]]与[[SHARE Programme|SHARE 项目]]互动中明确拒绝克隆博洛尼亚模式，批评欧洲将协调视作推行统一规则的刚性拘束；东盟将协调界定为尊重多样性与寻求共同参照的交响乐团协奏与持续旅程，促使跨大洲合作从单向规范输出转向对等互学互鉴。[[European University Association|欧洲大学协会]]亦公开表明博洛尼亚进程不以消解或统一各成员国国民教育体系为目标，展现出区域模式在跨洲对话中的自我界限省思。[[Argument_Dang_2017_ORE|(Dang, 2017, pp. 11–13)]]
+> > - **双向互鉴与柔性协调反思** 邓（[[Argument_Dang_2017_ORE|Dang, 2017, pp. 6–13]]）指出，东盟官员与高教行动者在[[Asia-Europe Meeting|亚欧会议]]与[[SHARE Programme|SHARE 项目]]互动中明确拒绝克隆博洛尼亚模式，批评欧洲将协调视作推行统一规则的刚性拘束；东盟将协调界定为尊重多样性与寻求共同参照的交响乐团协奏与持续旅程，促使跨大洲合作从单向规范输出转向对等[[Mutual Learning|互学互鉴]]。[[European University Association|欧洲大学协会]]亦公开表明博洛尼亚进程不以消解或统一各成员国[[National Education|国民教育]]体系为目标，展现出区域模式在跨洲对话中的自我界限省思。[[Argument_Dang_2017_ORE|(Dang, 2017, pp. 11–13)]]
 >
 > > [!axis] 政府间博洛尼亚进程的动能衰竭与认识论基础设施转型
 > > 博洛尼亚进程的传统政府间协调模式是否已经耗尽政治动力？

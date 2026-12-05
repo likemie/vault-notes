@@ -10,7 +10,7 @@ subtype: program
 region: global
 fact_region: "global"
 fact_kind: "program"
-fact_related_count: 16
+fact_related_count: 18
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -27,6 +27,7 @@ related_concepts:
   - "[[Learning Crisis]]"
   - "[[Teacher Support for Students]]"
   - "[[Operationalization]]"
+  - "[[Learning Outcomes]]"
   - "[[Surplus of Evidence]]"
 related_theories: []
 related_methods:
@@ -40,6 +41,7 @@ related_facts:
   - "[[Research in Schools Evaluation]]"
   - "[[Bill & Melinda Gates Foundation]]"
   - "[[Center for Global Development]]"
+  - "[[AIMS Programme]]"
   - "[[Achieve]]"
   - "[[UNESCO]]"
   - "[[World Bank]]"
@@ -49,7 +51,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-23
-updated: 2026-10-26
+updated: 2026-12-05
 ---
 
 ---
@@ -75,9 +77,9 @@ updated: 2026-10-26
 > - **跨国实证对比与政策追踪** 依托实地[[Randomised Controlled Trials|随机对照试验]]、纵向追踪调查与行政数据挖掘，追踪政策改革在科层中逐级传导时的衰减机制。
 
 > [!citation-card] RISE项目的系统性诊断愿景
-> RISE 是一项致力于解决发展中国家儿童缺乏基础技能问题的全球研究计划，通过分析相关行动者之间的互动关系来达成该目标。通过识别教育系统未能产生良好学习成果的深层原因，该计划为政策制定者提供如何重组系统以改善学习成效的实证依据。RISE 开发了包括系统诊断在内的多种分析框架与工具，促进政府行动者与研究人员开展基于数据的深入沟通并采纳适切的改革方案。[[Argument_Steiner-Khamsi_2024_UNESCO|(Steiner-Khamsi, Faul, et al., 2024, p. 74)]]
+> RISE 是一项致力于解决发展中国家儿童缺乏基础技能问题的全球研究计划，通过分析相关行动者之间的互动关系来达成该目标。通过识别教育系统未能产生良好[[Learning Outcomes|学习成果]]的深层原因，该计划为政策制定者提供如何重组系统以改善学习成效的实证依据。RISE 开发了包括系统诊断在内的多种分析框架与工具，促进政府行动者与研究人员开展基于数据的深入沟通并采纳适切的改革方案。[[Argument_Steiner-Khamsi_2024_UNESCO|(Steiner-Khamsi, Faul, et al., 2024, p. 74)]]
 >
-> *RISE is a research programme that tackles the issue of children's lack of foundational skills in developing countries. It aims to [[Achieve|achieve]] this goal by analyzing interactions between relevant actors. The programme is a global venture involving research teams in multiple countries. By identifying reasons why education systems do not produce good learning outcomes, the programme is expected to inform policymakers of how to reorganize systems to improve learning outcomes. RISE has developed several frameworks and tools, such as the RISE system diagnostic, in which government actors and researchers can engage in communications based on the data and adopt appropriate reform options.*
+> *RISE is a research programme that tackles the issue of children's lack of foundational skills in developing countries. It [[AIMS Programme|aims]] to [[Achieve|achieve]] this goal by analyzing interactions between relevant actors. The programme is a global venture involving research teams in multiple countries. By identifying reasons why education systems do not produce good learning outcomes, the programme is expected to inform policymakers of how to reorganize systems to improve learning outcomes. RISE has developed several frameworks and tools, such as the RISE system diagnostic, in which government actors and researchers can engage in communications based on the data and adopt appropriate reform options.*
 
 ---
 

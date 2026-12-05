@@ -11,7 +11,7 @@ subtype: program
 region: new-zealand
 fact_region: "new-zealand"
 fact_kind: "program"
-fact_related_count: 34
+fact_related_count: 35
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#ede9fe"
@@ -34,6 +34,7 @@ related_concepts:
   - "[[International Education]]"
   - "[[Discourse]]"
   - "[[Evidence-Based Education]]"
+  - "[[Learning Outcomes]]"
   - "[[Flow]]"
   - "[[Knowledge Mobilisation]]"
   - "[[Educational Brokerage Agency]]"
@@ -67,7 +68,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-12
-updated: 2026-11-11
+updated: 2026-12-05
 ---
 
 ---
@@ -132,7 +133,7 @@ updated: 2026-11-11
 > [!stat-cards]- 标志性产出与规模指标
 > - **59%** Alton-Lee 测算的学业成就方差中归属于校内教师与班级质量差异的份额[[Argument_Sarbiewska_2019_KiW|(Sarbiewska, 2019, p. 121)]]
 > - **4** 国际公认的划时代教育迭代综合专著（部；优质教学、家校合作、教师发展、[[School Leadership\|学校领导力]]）
-> - **0.42** Robinson et al. 测算的教学型领导对学生学习成果的平均效应量（$d$）
+> - **0.42** Robinson et al. 测算的教学型领导对学生[[Learning Outcomes|学习成果]]的平均效应量（$d$）
 >
 > > [!feature] 数十
 > > “行动中的证据”课堂实景教学微视频与本土实践案例库（部）

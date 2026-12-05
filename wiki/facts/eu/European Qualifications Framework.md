@@ -12,9 +12,9 @@ subtype: policy
 region: eu
 fact_region: "eu"
 fact_kind: "policy"
-fact_related_count: 27
-fact_related_level: 2
-fact_related_stars: "⭐⭐"
+fact_related_count: 30
+fact_related_level: 3
+fact_related_stars: "💎"
 fact_related_color: "#dbeafe"
 issuing_organization: "欧洲议会与欧盟理事会（European Parliament and Council of the European Union）"
 tags:
@@ -25,6 +25,7 @@ tags:
   - comparative-education/european-dimension
 related_concepts:
   - "[[Lifelong Learning]]"
+  - "[[Learning Outcomes]]"
   - "[[Theoretical Knowledge]]"
   - "[[Wicked Problem]]"
   - "[[Subsidiarity Principle]]"
@@ -49,9 +50,11 @@ related_facts:
   - "[[European Commission]]"
   - "[[Bologna Process]]"
   - "[[ASEAN]]"
-  - "[[SHARE Programme]]"
   - "[[ASEAN Qualifications Reference Framework]]"
+  - "[[SHARE Programme]]"
   - "[[Comparative Education Society in Europe]]"
+  - "[[Council of Europe]]"
+  - "[[European Education]]"
 related_arguments:
   - "[[Argument_Bouckaert_2023_OECD]]"
   - "[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon]]"
@@ -60,7 +63,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-08-27
-updated: 2026-11-19
+updated: 2026-12-05
 ---
 
 > [!policy-context] 政策背景
@@ -72,7 +75,7 @@ updated: 2026-11-19
 ---
 
 > [!claim] 政策核心
-> 欧洲资格框架（European Qualifications Framework, EQF）确立了以“学习成果（Learning Outcomes）”为本位的 8 级阶梯式进阶架构，以知识、技能与自主责任三维指标界定资格层级，旨在消除成员国之间的学历资格壁垒，促进欧洲单一市场内[[Human Capital Theory|人力资本]]的自由流动与终身学习体系贯通。[[Argument_Bouckaert_2023_OECD|(Bouckaert, 2023, pp. 12–13)]]; [[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|(Pasias & Roussakis, 2009, p. 485)]]
+> 欧洲资格框架（European Qualifications Framework, EQF）确立了以“[[Learning Outcomes|学习成果]]（Learning Outcomes）”为本位的 8 级阶梯式进阶架构，以知识、技能与自主责任三维指标界定资格层级，旨在消除成员国之间的学历资格壁垒，促进欧洲单一市场内[[Human Capital Theory|人力资本]]的自由流动与终身学习体系贯通。[[Argument_Bouckaert_2023_OECD|(Bouckaert, 2023, pp. 12–13)]]; [[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|(Pasias & Roussakis, 2009, p. 485)]]
 
 > [!policy-design] 政策设计
 > - **政策目标** 确立透明度与可比性的跨国资格参照转换机制，打破职业教育与普通教育的制度壁垒，推动以学习成果为导向的教育培训现代化改革。[[Argument_Bouckaert_2023_OECD|(Bouckaert, 2023, p. 12)]]
@@ -123,7 +126,7 @@ updated: 2026-11-19
 > - **确立全欧以学习成果为本位的现代资格体系** 改变了以往以课时量和学制长短衡量文凭的旧体制，奠定了全欧以学习成果为导向的资格评价基础。[[Argument_Bouckaert_2023_OECD|(Bouckaert, 2023, p. 13)]]
 > - **推动高校课程大纲的能力导向重构** 促使欧洲大学各专业依据 EQF 描述符重新撰写教学大纲，明确将批判与创新动词嵌入考核标准中。
 > - **重构比较教育学界务实欧洲维度的经验载体** 米特（[[Argument_Mitter_2009_Europe|Mitter, 2009]]）指出，EQF 使欧洲比较教育学者告别了早年对“欧洲精神”或“欧洲维度”的形而上学哲学玄思，转而紧密追踪并批判性分析欧洲一体化进程中的具体政策工具及其引发的[[Policy Borrowing|政策借用]]与制度趋同。[[Argument_Mitter_2009_Europe|(Mitter, 2009, p. 98)]]
-> - **全球区域资格框架模板辐射** 成为全球区域资格框架（如[[ASEAN|东盟]] AQRF、太平洋 PQF）的重要参照模板。
+> - **全球区域资格框架模板辐射** 成为全球区域资格框架（如[[ASEAN|东盟]] [[ASEAN Qualifications Reference Framework|AQRF]]、太平洋 PQF）的重要参照模板。
 > - **跨区域对话中本土实效的反思** 随着 EQF 成为全球区域资格框架（如东盟资历参考框架 AQRF）的参照物，欧洲专家在跨大洲合作（如[[SHARE Programme|SHARE 项目]]）中亦反思了本土实效：在欧洲本土劳动力市场中，雇主与求职学生在招聘中很少将 EQF 视作硬性凭证；欧洲专家通过与东盟 AQRF 的比对协作，以区域间伙伴关系反观欧洲本土工具的实效与局限，使资格框架的跨区域互动由单向模板输出转向双向经验反思。[[Argument_Dang_2017_ORE|(Dang, 2017, p. 12)]]
 
 ---
@@ -149,7 +152,7 @@ updated: 2026-11-19
 > > - **双向互鉴与反思立场** 邓（[[Argument_Dang_2017_ORE|Dang, 2017]]）揭示，欧洲学者与技术专家在参与东盟高等教育支持项目（SHARE）时坦承，EQF 在欧洲本土面临劳动力市场认可度有限的现实困境；跨区域互动推动欧洲放弃居高临下的制度优越感，借道[[ASEAN Qualifications Reference Framework|东盟资历参考框架]]反思自身工具实效，促成平等技术协商。[[Argument_Dang_2017_ORE|(Dang, 2017, p. 12)]]
 
 > [!citation-card] 米特论欧洲资格框架与比较教育的“务实欧洲维度”
-> 米特指出，自 1990 年代[[Comparative Education Society in Europe|欧洲比较教育学会]]（CESE）哥本哈根会议（1994）至格拉纳达会议（2006），欧洲比较教育学界经历了一场深刻转向：学者们逐渐告别了早年对“欧洲精神”或“欧洲维度”的形而上学哲学玄思（如 Hans 或 Schneider 的经典论述），转而紧密追踪并批判性分析欧洲一体化进程中的具体政策工具。欧洲资格框架（EQF）与[[Bologna Process|博洛尼亚进程]]（Bologna Process）、欧洲委员会倡议一同，构成了这一“务实欧洲维度”（pragmatic European dimension）的核心分析载体。比较教育学者通过对 EQF 文本及其在各国落地引发的[[Policy Borrowing|政策借用]]与制度趋同进行实证比较，使该学科深度介入欧洲教育政策与治理秩序的重塑过程。[[Argument_Mitter_2009_Europe|(Mitter, 2009, p. 98)]]
+> 米特指出，自 1990 年代[[Comparative Education Society in Europe|欧洲比较教育学会]]（CESE）哥本哈根会议（1994）至格拉纳达会议（2006），欧洲比较教育学界经历了一场深刻转向：学者们逐渐告别了早年对“欧洲精神”或“欧洲维度”的形而上学哲学玄思（如 Hans 或 Schneider 的经典论述），转而紧密追踪并批判性分析欧洲一体化进程中的具体政策工具。欧洲资格框架（EQF）与[[Bologna Process|博洛尼亚进程]]（Bologna Process）、[[Council of Europe|欧洲委员会]]倡议一同，构成了这一“务实欧洲维度”（pragmatic European dimension）的核心分析载体。比较教育学者通过对 EQF 文本及其在各国落地引发的[[Policy Borrowing|政策借用]]与制度趋同进行实证比较，使该学科深度介入[[European Education|欧洲教育]]政策与治理秩序的重塑过程。[[Argument_Mitter_2009_Europe|(Mitter, 2009, p. 98)]]
 
 ---
 

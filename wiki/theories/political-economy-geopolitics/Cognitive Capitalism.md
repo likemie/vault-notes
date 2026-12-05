@@ -8,7 +8,7 @@ aliases:
 summary: "探讨后福特制时期资本积累逻辑向非物质劳动、知识与心智能力转移的批判政治经济学理论，揭示教育与学习如何被吸纳为劳动力交换价值增殖的润滑剂与发展主义强制工具。"
 type: theory
 theory_field: "political-economy-geopolitics"
-theory_related_count: 25
+theory_related_count: 28
 theory_related_level: 2
 theory_related_stars: "⭐⭐"
 theory_related_color: "#e0e7ff"
@@ -30,6 +30,8 @@ related_concepts:
   - "[[Learnification]]"
   - "[[Competitiveness]]"
   - "[[International Education]]"
+  - "[[Learning Outcomes]]"
+  - "[[Aesthetic Shock]]"
   - "[[Document]]"
   - "[[Grandes Ecoles]]"
   - "[[Learner Autonomy]]"
@@ -44,6 +46,7 @@ related_methods:
   - "[[Qualitative Interview]]"
 related_instruments: []
 related_persons:
+  - "[[Karl Marx]]"
   - "[[Steen Nepper Larsen]]"
 related_facts:
   - "[[OECD]]"
@@ -53,7 +56,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-18
-updated: 2026-11-15
+updated: 2026-12-05
 ---
 
 ---
@@ -62,7 +65,7 @@ updated: 2026-11-15
 > - **解释对象** [[Post-Fordism|后福特制]]信息社会中资本积累形态的质性重构，尤其是心智、知识、语言交往与生命主体性如何被直接整合入资本增殖链条。
 > - **理论问题** 传统工业资本主义以物质工厂、物理机器和手工劳动时间为核心的价值理论，在面对数字算法、创意劳动、无形资产与[[Lifelong Learning|终身学习]]时代时的解释力局限。
 > - **理论类型** 批判政治经济学理论、后福特制社会理论、知识社会学分析视角。
-> - **知识位置** 发端于法国调节学派与意大利后自主主义马克思主义脉络，代表学者包括扬·穆利耶·布唐（Yann Moulier Boutang）与卡洛·维切洛内（Carlo Vercellone）；[[Steen Nepper Larsen|斯滕·内珀·拉森]]（Steen Nepper Larsen）将其引入教育哲学批判。
+> - **知识位置** 发端于法国调节学派与意大利后自主主义[[Karl Marx|马克思]]主义脉络，代表学者包括扬·穆利耶·布唐（Yann Moulier Boutang）与卡洛·维切洛内（Carlo Vercellone）；[[Steen Nepper Larsen|斯滕·内珀·拉森]]（Steen Nepper Larsen）将其引入教育哲学批判。
 
 > [!claim] 核心判断
 > 在认知资本主义积累体系下，剩余价值与经济财富的决定性源泉已从物理机器与体力劳动转移至活生生的心智、知识储备与社会协同能力；教育因而从相对自足的精神陶成领域被全面吸纳为生产高弹性劳动力的战略基础设施，学习被[[Alienation|异化]]为劳动力交换价值增殖的润滑剂与全员生存竞争的[[Developmentalism|发展主义]]强制。[[Argument_Larsen_2019_EducSci|(Larsen, 2019, pp. 7–9)]]
@@ -100,11 +103,11 @@ updated: 2026-11-15
 > [!example|notitle]
 > 在 21 世纪以来的[[International Education|国际教育]]治理中，[[OECD]] 与[[World Bank|世界银行]]等跨国机构持续推行以技能匹配和劳动力灵活性为导向的宏观评估体系，促使各成员国将国家课程标准重构为成千上万项精确对齐劳动力市场技能的量化考核点。
 
-> [!theory-proposition] 命题二｜劳动力商品二重性造成学习成果在交换价值标签与存在性使用价值之间的深层分裂
+> [!theory-proposition] 命题二｜劳动力商品二重性造成[[Learning Outcomes|学习成果]]在交换价值标签与存在性使用价值之间的深层分裂
 > 马克思关于商品的二重性分析在认知资本主义下直接穿透至学习者个体的生命经验。个体所习得的知识、技能与反思力呈现双重面向：一方面，作为未来劳动力的潜在线索，学习成果被量化折算为学分绩点、职业资格证书与工资溢价标签，表现为雇主愿意支付的**交换价值**；另一方面，学习本身蕴含着促进生命健全成长、获得精神自由、发展审美批判与增进人类共同体福祉的**使用价值**。在量化问责与可见指标的主导下，交换价值对使用价值形成系统性压制。[[Argument_Larsen_2019_EducSci|(Larsen, 2019, pp. 7–8)]]
 
 > [!example|notitle]
-> 在中小学课堂中，学生将学习精力过度聚焦于能够在标准化考试中换取升学优势的表面做题技巧与测验表现，而对学科内容本身所蕴含的哲学惊奇、审美震撼与历史关怀逐渐钝化。
+> 在中小学课堂中，学生将学习精力过度聚焦于能够在标准化考试中换取升学优势的表面做题技巧与测验表现，而对学科内容本身所蕴含的哲学惊奇、[[Aesthetic Shock|审美震撼]]与历史关怀逐渐钝化。
 
 > [!theory-proposition] 命题三｜[[Developmentalism|发展主义]]强制与自我管理律令将受教育者从被动服从主体重塑为自负盈亏的高弹性学习代理人
 > 认知资本主义的治理艺术有别于传统福特制工厂的流水线外在肉体惩戒，它依赖将控制机制深度内化为主体的自发行动。通过发展主义意识形态，系统确立起“任何人均不可宣称自身已学全一切、必须终身处于持续更新”的绝对律令。受教育者主动戴上“雇员面具”，在无须外在强制命令的情境下自主寻找[[Document|文献]]、自主设计探究课题、自主诊断学习成效，被塑造为对自身[[Human Capital Theory|人力资本]]盈亏全权负责的理性经济人，丧失了停顿反思与抗拒异化的空间。[[Argument_Larsen_2019_EducSci|(Larsen, 2019, pp. 8–9)]]

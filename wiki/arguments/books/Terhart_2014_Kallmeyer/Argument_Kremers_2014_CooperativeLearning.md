@@ -7,7 +7,7 @@ title: "Argument_Kremers_2014_CooperativeLearning"
 argument_key: "Argument_Kremers_2014_CooperativeLearning"
 argument_display_title: "Wie lernwirksam ist das Kooperative Lernen? Lernen in kooperativen Strukturen auf dem Prüfstand der Hattie-Studie"
 argument_kind: "book-chapter"
-argument_related_count: 52
+argument_related_count: 53
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -46,6 +46,7 @@ related_concepts:
   - "[[Study Population and Sample]]"
   - "[[Empirische Unterrichtsforschung]]"
   - "[[Tracking]]"
+  - "[[Learning Outcomes]]"
   - "[[Learning Strategies]]"
   - "[[Democratic Education]]"
   - "[[Peer-Supported Learning]]"
@@ -93,7 +94,7 @@ sources:
   - "[[books/Terhart_2014_Kallmeyer/Ch06_Kremers_2014|Ch06_Kremers_2014]]"
 status: active
 created: 2026-11-26
-updated: 2026-11-28
+updated: 2026-12-05
 ---
 
 ---
@@ -158,7 +159,7 @@ updated: 2026-11-28
 > - **学制讨论中的生搬硬套** 与教师室口号如出一辙，社会上还常听到一种说法：既然哈蒂数据显示改变学校制度对成绩影响微乎其微，德国就没必要再争论学校[[Tracking|分轨制]]度。这种推论搞错了样本背景：哈蒂统计的英语国家大多实行一体化综合学制，在德国相当于[[Gesamtschule|综合中学]]（Gesamtschule），拿这套数据直接套用到德国多轨制身上难以成立（p. 79）。
 
 > [!sub-claim] 2. 哈蒂只测认知成绩，漏掉了合作学习的社交、沟通与方法能力
-> 哈蒂把研究重心明确放在学习成果与[[Academic Achievement|学业成绩]]上（Hattie, 2013, p. 36），统计上会把这种认知学习效果换算成[[Effect Size|效应量]] $d$（例如自我评估学习水平高达 $d = 1.44$，排在首位），以此为教学与学校改进提供实证依据（p. 79）。
+> 哈蒂把研究重心明确放在[[Learning Outcomes|学习成果]]与[[Academic Achievement|学业成绩]]上（Hattie, 2013, p. 36），统计上会把这种认知学习效果换算成[[Effect Size|效应量]] $d$（例如自我评估学习水平高达 $d = 1.44$，排在首位），以此为教学与学校改进提供实证依据（p. 79）。
 
 > [!quad-grid] 合作学习整合培养的四维能力与哈蒂测度分布（pp. 78–79, 81–82）
 > - **学科能力（Fachkompetenz）** 哈蒂研究重点测量的认知学业产出维度，合作学习在该维度上仍通过元分析证实取得积极效应。

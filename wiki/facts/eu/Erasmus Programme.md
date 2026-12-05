@@ -12,7 +12,7 @@ subtype: program
 region: eu
 fact_region: "eu"
 fact_kind: "program"
-fact_related_count: 35
+fact_related_count: 36
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#ede9fe"
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Teacher Mobility]]"
   - "[[Competitiveness]]"
   - "[[Early-Career Researchers]]"
+  - "[[Learning Outcomes]]"
   - "[[Discourse]]"
   - "[[Study Abroad]]"
   - "[[Heterogeneity]]"
@@ -69,7 +70,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-10
-updated: 2026-11-19
+updated: 2026-12-05
 ---
 
 ---
@@ -93,7 +94,7 @@ updated: 2026-11-19
 > - **覆盖对象** 欧洲高等教育区全境公立与私立高校在读大学生、[[Early-Career Researchers|青年学者]]及教学管理骨干。
 > - **干预措施**
 >   - **个人流动奖学金（Mobility Grants）** 专项补贴学生跨国生活与交通成本，免除接收校额外学杂费。
->   - **欧洲学分转换与累加系统（ECTS）** 统一设立每学年 60 ECTS 学分基准与以预期学习成果（Learning Outcomes）为核心的折算量规，保障派出校全额认定海外修读学分。
+>   - **欧洲学分转换与累加系统（ECTS）** 统一设立每学年 60 ECTS 学分基准与以预期[[Learning Outcomes|学习成果]]（Learning Outcomes）为核心的折算量规，保障派出校全额认定海外修读学分。
 >   - **伊拉斯谟大学宪章与机构间协议** 确立高校合作准入标准，规范课程匹配、学术互认与全过程学生服务支持。
 > - **实施控制** 依托成员国设立的“Erasmus 国家办事处”（National Agencies）实施合规审查、资金审计与周期性毕业生追踪调查。
 

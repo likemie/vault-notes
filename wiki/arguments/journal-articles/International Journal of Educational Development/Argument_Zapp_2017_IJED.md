@@ -48,6 +48,7 @@ related_concepts:
   - "[[Gamification]]"
   - "[[Neoliberalism]]"
   - "[[School Autonomy]]"
+  - "[[Learning Outcomes]]"
   - "[[Academic Achievement]]"
   - "[[Performance Indicators]]"
   - "[[Research Impact]]"
@@ -105,14 +106,14 @@ sources:
 part_of: ""
 status: active
 created: 2026-10-22
-updated: 2026-12-03
+updated: 2026-12-05
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Zapp_2017_IJED"
 argument_key: "Argument_Zapp_2017_IJED"
 argument_display_title: "The World Bank and education: Governing (through) knowledge"
 argument_kind: "journal-article"
-argument_related_count: 75
+argument_related_count: 76
 argument_related_level: 7
 argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -363,7 +364,7 @@ issuing_organization: ""
 > [!case] 案例一：[[Third Elementary Education Project in India|印度基础教育三期项目]]（10 亿美元巨额资助与 2 亿儿童覆盖）
 > - **项目背景与规模** 2014 年世界银行执行董事会正式批准总额达 10 亿美元的[[Third Elementary Education Project in India|印度第三期基础教育项目]]（Third Elementary Education Project in India），成为世界银行教育投资历史上单笔金额最大、覆盖人口最多的标志性项目。
 > - **覆盖广度与强度** 该项目在三年实施周期内直接服务于全印度 2 亿适龄学童与 450 万名中小学教师。在 2015 财年，世行在印度的活跃运营总额达 37.85 亿美元，分布于全国 2,271 个实施点推进 152 个项目，其中 44 个项目包含明确的教育构件。
-> - **认知治理落地机制** 世行将 10 亿美元主权借贷与国家层面的全民普及初等教育计划（Sarva Shiksha Abhiyan, SSA）深度挂钩，强制植入以学生标准化学习成果监测、教师出勤数字化追踪及学校管理委员会（School Management Committee, SMC）分权自治为核心的制度构件，使巨额贷款直接转化为重塑次大陆基础教育官僚日常行为的社会科学干预实验场。
+> - **认知治理落地机制** 世行将 10 亿美元主权借贷与国家层面的全民普及初等教育计划（Sarva Shiksha Abhiyan, SSA）深度挂钩，强制植入以学生标准化[[Learning Outcomes|学习成果]]监测、教师出勤数字化追踪及学校管理委员会（School Management Committee, SMC）分权自治为核心的制度构件，使巨额贷款直接转化为重塑次大陆基础教育官僚日常行为的社会科学干预实验场。
 
 > [!case] 案例二：罗马尼亚中等教育项目（2 亿欧元贷款与 80% 高中及 85% 大学转型干预）
 > - **项目背景与目标** 2015 年世界银行正式启动罗马尼亚中等教育项目（Romania Secondary Education Project, ROSE），由世行提供 2 亿欧元专属主权贷款，执行期为 2015 至 2022 年。

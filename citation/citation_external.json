@@ -3652,6 +3652,8 @@
     "Brickman, 1968": "Brickman, 1968",
     "Brickman, 1981": "Brickman, 1981",
     "Brickman, 2002": "Brickman, 2002",
+    "Bridgman (1947)": "Bridgman, 1947",
+    "Bridgman, 1947": "Bridgman, 1947",
     "Bridgstock (2009)": "Bridgstock, 2009",
     "Bridgstock, 2009": "Bridgstock, 2009",
     "Brierley (2022)": "Brierley, 2022",
@@ -8677,7 +8679,9 @@
     "Feyerabend (1975)": "Feyerabend, 1975",
     "Feyerabend, 1975": "Feyerabend, 1975",
     "Feynman (1974)": "Feynman, 1974",
+    "Feynman (1999)": "Feynman, 1999",
     "Feynman, 1974": "Feynman, 1974",
+    "Feynman, 1999": "Feynman, 1999",
     "Fibkins (1993)": "Fibkins, 1993",
     "Fibkins, 1993": "Fibkins, 1993",
     "Fichten & Meyer (2009)": "Fichten & Meyer, 2009",
@@ -22434,8 +22438,6 @@
     "Richard Dawkins, 1996": "Richard Dawkins, 1996",
     "Richard Duschl (2008)": "Richard Duschl, 2008",
     "Richard Duschl, 2008": "Richard Duschl, 2008",
-    "Richard Feynman (1999)": "Richard Feynman, 1999",
-    "Richard Feynman, 1999": "Richard Feynman, 1999",
     "Richard Florida & Martin Kenney (1992)": "Richard Florida & Martin Kenney, 1992",
     "Richard Florida & Martin Kenney, 1992": "Richard Florida & Martin Kenney, 1992",
     "Richard Harker (1995)": "Richard Harker, 1995",
@@ -30476,8 +30478,6 @@
     "布洛克, 2008": "布洛克, 2008",
     "布迪厄 (1999)": "布迪厄, 1999",
     "布迪厄, 1999": "布迪厄, 1999",
-    "布里奇曼 (1947)": "布里奇曼, 1947",
-    "布里奇曼, 1947": "布里奇曼, 1947",
     "布雷彻等 (2000)": "布雷彻等, 2000",
     "布雷彻等, 2000": "布雷彻等, 2000",
     "布鲁姆 (1987)": "布鲁姆, 1987",
@@ -30913,8 +30913,6 @@
     "贝雷迪, 1964": "贝雷迪, 1964",
     "费孝通 (1988)": "费孝通, 1988",
     "费孝通, 1988": "费孝通, 1988",
-    "费曼 (1999)": "费曼, 1999",
-    "费曼, 1999": "费曼, 1999",
     "资金规模 (2015)": "资金规模, 2015",
     "资金规模, 2015": "资金规模, 2015",
     "赖尔 (1949)": "赖尔, 1949",
@@ -51211,7 +51209,9 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Beywl_Zierer_2014_TranslationAndRevision.md"
+        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Beywl_Zierer_2014_TranslationAndRevision.md",
+        "wiki/concepts/competency-and-assessment/Learning Outcomes.md",
+        "wiki/persons/germany/Wolfgang Beywl.md"
       ],
       "title": "Das A-B-C der wirkungsorientierten Evaluation. Glossar – Deutsch Englisch – der wirkungsorientierten Evaluation"
     },
@@ -54032,7 +54032,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Beywl_Zierer_2014_TranslationAndRevision.md"
+        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Beywl_Zierer_2014_TranslationAndRevision.md",
+        "wiki/concepts/learning-science-cognitive-science/Differentiated Instruction.md"
       ],
       "title": "Binnendifferenzierung"
     },
@@ -57986,6 +57987,22 @@
       "seen_in": [],
       "title": "Effects of a joint book reading strategy on Even Start"
     },
+    "Bridgman, 1947": {
+      "aliases": [
+        "Bridgman, 1947",
+        "Bridgman (1947)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Bridgman, 1947"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Researcher/Argument_Berliner_2002_ER.md",
+        "wiki/concepts/educational-philosophy/Scientific Method.md"
+      ],
+      "title": "New vistas for intelligence"
+    },
     "Bridgstock, 2009": {
       "aliases": [
         "Bridgstock, 2009",
@@ -60048,7 +60065,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Beywl_Zierer_2014_TranslationAndRevision.md",
-        "wiki/concepts/instruction-pedagogy/Individualised Instruction.md"
+        "wiki/concepts/instruction-pedagogy/Individualised Instruction.md",
+        "wiki/concepts/learning-science-cognitive-science/Differentiated Instruction.md"
       ],
       "title": "Individualisierung und Differenzierung"
     },
@@ -94855,6 +94873,22 @@
       ],
       "title": ""
     },
+    "Feynman, 1999": {
+      "aliases": [
+        "Feynman, 1999",
+        "Feynman (1999)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Feynman, 1999"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Researcher/Argument_Berliner_2002_ER.md",
+        "wiki/concepts/educational-philosophy/Scientific Method.md"
+      ],
+      "title": "The pleasure of finding things out"
+    },
     "Fibkins, 1993": {
       "aliases": [
         "Fibkins, 1993",
@@ -122787,7 +122821,7 @@
         "wiki/arguments/journal-articles/Educational Researcher/Argument_Berliner_2002_ER.md",
         "wiki/concepts/research-methodology/Replication in Education Research.md"
       ],
-      "title": ""
+      "title": "No simple answer: Critique of follow through evaluation"
     },
     "House of Lords, 2000": {
       "aliases": [
@@ -195494,21 +195528,6 @@
       ],
       "title": ""
     },
-    "Richard Feynman, 1999": {
-      "aliases": [
-        "Richard Feynman, 1999",
-        "Richard Feynman (1999)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Richard Feynman, 1999"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Educational Researcher/Argument_Berliner_2002_ER.md"
-      ],
-      "title": ""
-    },
     "Richard Florida & Martin Kenney, 1992": {
       "aliases": [
         "Richard Florida & Martin Kenney, 1992",
@@ -216105,7 +216124,7 @@
         "wiki/arguments/journal-articles/Educational Researcher/Argument_Berliner_2002_ER.md",
         "wiki/concepts/research-methodology/Interaction Effect.md"
       ],
-      "title": ""
+      "title": "Individual differences in affective and conative functions"
     },
     "Snow et al., 1998": {
       "aliases": [
@@ -253812,21 +253831,6 @@
       ],
       "title": ""
     },
-    "布里奇曼, 1947": {
-      "aliases": [
-        "布里奇曼, 1947",
-        "布里奇曼 (1947)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "布里奇曼, 1947"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Educational Researcher/Argument_Berliner_2002_ER.md"
-      ],
-      "title": ""
-    },
     "布雷彻等, 2000": {
       "aliases": [
         "布雷彻等, 2000",
@@ -257083,21 +257087,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/persons/china/Fei Xiaotong.md"
-      ],
-      "title": ""
-    },
-    "费曼, 1999": {
-      "aliases": [
-        "费曼, 1999",
-        "费曼 (1999)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "费曼, 1999"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Educational Researcher/Argument_Berliner_2002_ER.md"
       ],
       "title": ""
     },

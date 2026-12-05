@@ -7,10 +7,10 @@ aliases:
 summary: "指将教学职业从技术性执行者重塑为以学术探究、循证审议与反思性实践为核心特征的高阶专业形态；主张教师必须具备对学术研究的批判性解读与情境化运用能力（Research Literacy），并通过职前教育、系统性持续专业发展（CPD）以及大学-学校伙伴关系的生态支持，将高质量研究证据内嵌于日常教学决策与专业身份认同之中。"
 type: concept
 domain: "teacher-education"
-related_count: 19
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 20
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - concept/teacher-education
   - theme/evidence-informed-practice
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Teacher-as-Researcher]]"
   - "[[Research-Engaged School]]"
   - "[[Unit of Analysis]]"
+  - "[[Learning Outcomes]]"
   - "[[Professional Capital]]"
   - "[[Evidence Ecosystem]]"
   - "[[Technical Rationality]]"
@@ -46,7 +47,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-09-18
-updated: 2026-11-03
+updated: 2026-12-05
 ---
 
 ---
@@ -75,7 +76,7 @@ updated: 2026-11-03
 > | 维度 | 研究充实型教学专业 | [[Teacher-as-Researcher\|教师即研究者]] | [[Research-Engaged School\|研究卷入学校]] |
 > |---|---|---|---|
 > | **分析层级** | 职业群体与宏观教师教育体系 | 教师个体行动者与微观课堂 | 中观学校组织与学校生态 |
-> | **核心知识基础** | 系统性学术研究证据与[[Phronesis\|实践智慧]]的深度融合 | 课堂现场生成的行动经验与微观探究知识 | 学校组织学习成果与集体实践共识 |
+> | **核心知识基础** | 系统性学术研究证据与[[Phronesis\|实践智慧]]的深度融合 | 课堂现场生成的行动经验与微观探究知识 | 学校组织[[Learning Outcomes\|学习成果]]与集体实践共识 |
 > | **典型实践载体** | 职前[[Research Literacy\|研究素养]]课程、进阶式 CPD 研训、全职业周期学习 | 课堂观察、校本课题、个人微型[[Action Research\|行动研究]] | 循证教研组、全校性反思文化、数据审议例会 |
 > | **外部支持体系** | 国家教师专业标准、大学-学区协同机制 | 备课组互助、个别高校指导学者 | 校长循证领导力、校内时间分配与资源保障 |
 

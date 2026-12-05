@@ -11,7 +11,7 @@ subtype: organization
 region: global
 fact_region: "global"
 fact_kind: "organization"
-fact_related_count: 31
+fact_related_count: 32
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#dcfce7"
@@ -38,6 +38,7 @@ related_concepts:
   - "[[Causality]]"
   - "[[Policy Conditionalities]]"
   - "[[Development Education]]"
+  - "[[Learning Outcomes]]"
   - "[[Paradigm]]"
   - "[[Positivism]]"
   - "[[Learning Crisis]]"
@@ -66,7 +67,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-12
-updated: 2026-11-19
+updated: 2026-12-05
 ---
 
 ---
@@ -108,7 +109,7 @@ updated: 2026-11-19
 > - **智慧型政策指南** 汇编全球教育“最佳投资（[[Start Making a Reader Today]] Buys）”政策清单，向[[Development Education|发展中国家教育]]部强力推介经 [[Randomised Controlled Trials\|RCT]] 验证的标准化教学干预包。
 
 > [!citation-card] 证据评估准则与成本效益考量
-> 发展中国家面临着严峻的财政约束，每一笔教育投入都必须建立在无可置疑的严格因果证据之上。工作组的使命是确立明确的标准，剔除缺乏严谨因果推断的研究，确保捐助方与受援国政府共同依靠经过实证检验的最佳方案来提高学习成果。(BE2, 2014)
+> 发展中国家面临着严峻的财政约束，每一笔教育投入都必须建立在无可置疑的严格因果证据之上。工作组的使命是确立明确的标准，剔除缺乏严谨因果推断的研究，确保捐助方与受援国政府共同依靠经过实证检验的最佳方案来提高[[Learning Outcomes|学习成果]]。(BE2, 2014)
 
 ---
 

@@ -22,11 +22,13 @@ tags:
 related_concepts:
   - "[[Generative Artificial Intelligence]]"
   - "[[Epistemic Cognition]]"
+  - "[[Learning Outcomes]]"
   - "[[Epistemology]]"
   - "[[Construct]]"
   - "[[Domain Specificity]]"
   - "[[Measurement Alignment]]"
   - "[[Examination-Oriented Education]]"
+  - "[[Document]]"
   - "[[Sampling Error]]"
   - "[[Epistemological Beliefs]]"
   - "[[Epistemic Aims]]"
@@ -39,6 +41,7 @@ related_concepts:
   - "[[Variable]]"
   - "[[Operationalization]]"
   - "[[Critical Thinking]]"
+  - "[[Student Attitude]]"
   - "[[Self-Efficacy]]"
   - "[[Scientific Attitude]]"
   - "[[Metacognition]]"
@@ -102,14 +105,14 @@ sources:
 part_of:
 status: draft
 created: 2026-08-20
-updated: 2026-12-01
+updated: 2026-12-05
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Song_Choi_2026_FPSYG"
 argument_key: "Argument_Song_Choi_2026_FPSYG"
 argument_display_title: "A three-level meta-analysis of the association between students’ epistemic cognition and learning outcomes in South Korea"
 argument_kind: "journal-article"
-argument_related_count: 71
+argument_related_count: 74
 argument_related_level: 7
 argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -122,14 +125,14 @@ issuing_organization: ""
 ---
 
 > [!question]
-> 在[[Generative Artificial Intelligence\|生成式人工智能]]（Generative Artificial Intelligence, GenAI）与海量数字化信息泛滥的时代，学生获取、理解、确证、修正与应用知识的[[Epistemic Cognition\|认识论认知]]（Epistemic Cognition）成为教育实践的核心枢纽。西方学界虽已建立起较为丰厚的实证基准（[[Argument_Greene_2018_JEP\|Greene et al., 2018]]），但认识论认知本质上具有深刻的社会文化嵌入性（Bang & Medin, 2010）。在普遍强调集体主义、高利害大学升学统考（大学修学能力考试，CSAT / Suneung / 修能）以及极度繁盛的课外补习（Shadow Education / Hagwon / [[Cram Schools\|补习班]]）文化的韩国基础教育情境中，中小学生的认识论认知与各类学习成果之间究竟存在怎样的关联？这种关联是否受到学段（小学、初中、高中）、[[Epistemology\|认识论]][[Construct\|构念]]维度（知识本质、认识本质、学习本质）、学科[[Domain Specificity\|领域特异性]]、[[Measurement Alignment\|测量对齐]]度、量表极性以及学习成果类型（高阶认知、低阶认知、动机/情感、自我调节）的系统调节？
+> 在[[Generative Artificial Intelligence\|生成式人工智能]]（Generative Artificial Intelligence, GenAI）与海量数字化信息泛滥的时代，学生获取、理解、确证、修正与应用知识的[[Epistemic Cognition\|认识论认知]]（Epistemic Cognition）成为教育实践的核心枢纽。西方学界虽已建立起较为丰厚的实证基准（[[Argument_Greene_2018_JEP\|Greene et al., 2018]]），但认识论认知本质上具有深刻的社会文化嵌入性（Bang & Medin, 2010）。在普遍强调集体主义、高利害大学升学统考（大学修学能力考试，CSAT / Suneung / 修能）以及极度繁盛的课外补习（[[Cram Schools|Shadow Education]] / Hagwon / [[Cram Schools\|补习班]]）文化的韩国基础教育情境中，中小学生的认识论认知与各类[[Learning Outcomes|学习成果]]之间究竟存在怎样的关联？这种关联是否受到学段（小学、初中、高中）、[[Epistemology\|认识论]][[Construct\|构念]]维度（知识本质、认识本质、学习本质）、学科[[Domain Specificity\|领域特异性]]、[[Measurement Alignment\|测量对齐]]度、量表极性以及学习成果类型（高阶认知、低阶认知、动机/情感、自我调节）的系统调节？
 
 > [!claim] 核心主张
 > 基于 [[PRISMA]] 规范对韩国 18 项实证研究中的 512 个[[Effect Size\|效应量]]（总样本 $N = 6,312$）进行[[Three-Level Meta-Analysis\|三层元分析]]（Three-Level [[Meta-analysis]]），证实学生的成熟认识论认知与各类学习成果呈统计显著的小到中等正相关（$r = 0.191, p < 0.001$）；学段和认识论认知构念是驱动效应量变异的核心调节变量——小学阶段的相关强度（$r = 0.375$）显著高于初中（$r = 0.142$）与高中（$r = 0.157$），反映出高学段应试升学与课外补习对探究性认识信念的制度性压制；学习本质与认识本质构念的预测力显著强于本体论维度的知识本质构念；领域特异性、测量对齐、量表极性与成果类型均未达显著调节水平，体现出东亚文化下将学习内化为整体性“自我修养与持续努力”所带来的全域性促进机制。
 
 > [!concept-lens] 阅读透镜
 > - **对象** 韩国 K-12 阶段（小学、初中、高中）中小学生群体及 18 项量化实证研究中的 512 个相关效应量，覆盖 6,312 名韩国学生。
-> - **张力** 普遍主义发展模型（认知成熟度随年龄与受教育阶段单调递增）与东亚[[Examination-Oriented Education\|应试教育]]生态（高学段高压应试与补习刷题阻断高阶认知转化）之间的现实张力；西方实证文献强调的“测量粒度对齐法则与高阶认知特异性”与东亚全域性“修养与努力文化”之间的跨文化张力。
+> - **张力** 普遍主义发展模型（认知成熟度随年龄与受教育阶段单调递增）与东亚[[Examination-Oriented Education\|应试教育]]生态（高学段高压应试与补习刷题阻断高阶认知转化）之间的现实张力；西方实证[[Document|文献]]强调的“测量粒度对齐法则与高阶认知特异性”与东亚全域性“修养与努力文化”之间的跨文化张力。
 > - **贡献** 首次在非西方/东亚特定文化背景下采用[[Three-Level Meta-Analysis\|三层元分析]]模型，彻底克服了单项研究报告多个效应量造成的统计依赖性；精确分解了[[Sampling Error\|抽样误差]]、研究内变异与研究间变异，不仅提供了东亚情境的元分析基准值，而且通过“学段倒挂”和“全成果类型均一促进”深化了认识论认知的文化情境理论。
 
 ---
@@ -164,7 +167,7 @@ issuing_organization: ""
 > | **总体认识论认知**<br>（Total EC） | 原研究仅报告认识论认知总分，或无法可靠拆分为上述子构念时使用的综合类别。 | 使用认识论认知、知识信念或学习信念总分；纳入 Chang (2022)、Kim (2015)、Kim et al. (2025)、Mun (2009) 等研究。 |
 > | **高阶认知成果**<br>（Higher-order cognitive outcome） | 需要分析、评价、整合、探究或复杂问题解决的学习表现。 | 以认知冲突、概念理解、[[Critical Thinking\|批判性思维]]、信息素养、数学问题解决、多文本使用及科学探究任务测量；纳入 Chang (2022)、Kang et al. (2007)、Kim and Yun (2009)、Yu (2020) 等研究。 |
 > | **低阶认知成果**<br>（Lower-order cognitive outcome） | 以学科内容掌握、事实知识或标准化成绩为主的学习表现。 | 采用总体及韩国语、数学、科学、社会学科标准化测验或进化论内容知识测验；纳入 Kim (2015)、Mun (2009)、Mun and Koh (2009)、Yu (2003) 等研究。 |
-> | **动机与情感成果**<br>（Motivation / affect） | 与学习目标、兴趣、自我信念、价值判断、压力及态度有关的心理结果。 | 采用成就目标、智力内隐观、情境兴趣、学习动机、数学效用、[[Self-Efficacy\|自我效能]]、压力、焦虑及[[Scientific Attitude\|科学态度]]量表；纳入 Bak and Chai (2006)、Choi (2019)、So (2013)、Yoo and Yum (2019) 等研究。 |
+> | **动机与情感成果**<br>（Motivation / affect） | 与学习目标、兴趣、自我信念、价值判断、压力及[[Student Attitude\|态度]]有关的心理结果。 | 采用成就目标、智力内隐观、情境兴趣、学习动机、数学效用、[[Self-Efficacy\|自我效能]]、压力、焦虑及[[Scientific Attitude\|科学态度]]量表；纳入 Bak and Chai (2006)、Choi (2019)、So (2013)、Yoo and Yum (2019) 等研究。 |
 > | **自我调节成果**<br>（Self-regulation） | 学习者对认知、策略、行为和情绪进行计划、监控与调节的过程。 | 采用[[Metacognition\|元认知]]、自我调节学习、深层／表层策略、学习风格、备考行为、情绪调节及提问频率量表；纳入 Choi and Kwon (2012)、Kim and Chung (2015)、Yoon et al. (2014) 等研究。 |
 >
 > **图表解读** 本表将认识论认知区分为知识本质、认识本质、学习本质及总体构念，并将学习成果划分为高阶认知、低阶认知、动机／情感与自我调节四类，为构念与成果类型的调节分析提供统一编码边界。

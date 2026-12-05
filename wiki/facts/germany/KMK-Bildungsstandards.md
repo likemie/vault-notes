@@ -15,7 +15,7 @@ subtype: policy
 region: germany
 fact_region: "germany"
 fact_kind: "policy"
-fact_related_count: 44
+fact_related_count: 46
 fact_related_level: 4
 fact_related_stars: "💎⭐"
 fact_related_color: "#dbeafe"
@@ -31,12 +31,14 @@ tags:
   - pisa
 related_concepts:
   - "[[Didaktik]]"
+  - "[[Learning Outcomes]]"
   - "[[Teaching and Learning Activities]]"
   - "[[Zone of Discretion]]"
   - "[[Business as Usual]]"
   - "[[Test Production]]"
   - "[[Success Criteria]]"
   - "[[Paradigm]]"
+  - "[[Didactic Analysis]]"
   - "[[Professional Judgment]]"
   - "[[Output-Oriented Governance]]"
   - "[[Competence Clash]]"
@@ -83,7 +85,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-21
-updated: 2026-11-27
+updated: 2026-12-05
 ---
 
 ---
@@ -100,7 +102,7 @@ updated: 2026-11-27
 > KMK 国家教育标准作为德国应对 PISA 冲击的制度中枢，以可测量的核心学科胜任力（Competences）全面取代了传统详细教学大纲对教学内容的微观规定，打破了各州文化主权各自为政的宪制僵局，确立了以中等难度要求（Regelstandards）与跨州统考监测为支柱的产出控制治理体系。[[Argument_Ertl_2006_ORE|(Ertl, 2006, pp. 621–623, 625)]]；[[Argument_Hartong_2018_GSE|(Hartong, 2018, p. 139)]]
 
 > [!policy-design] 政策设计
-> - **政策目标** 确立具有法律约束力的全国统一学习成果期待，引导学校教学聚焦关键学科核心能力；通过建立跨州横向对标监测体系保障教育质量底线并促进教育公平。[[Argument_Ertl_2006_ORE|(Ertl, 2006, p. 622)]]
+> - **政策目标** 确立具有法律约束力的全国统一[[Learning Outcomes|学习成果]]期待，引导学校教学聚焦关键学科核心能力；通过建立跨州横向对标监测体系保障教育质量底线并促进教育公平。[[Argument_Ertl_2006_ORE|(Ertl, 2006, p. 622)]]
 > - **适用对象与学科领域** 优先在德语、数学以及第一外语（英语/法语）三大工具性学科推行，随后延伸至生物、化学、物理等自然科学领域；覆盖初中结业与高中毕业所有学轨。
 > - **七大约束特征（KMK, 2005, p. 6; [[Argument_Ertl_2006_ORE|Ertl, 2006, p. 625]]）**
 >   1. 立足相关学科的基本原理与核心思想；
@@ -138,7 +140,7 @@ updated: 2026-11-27
 ---
 
 > [!indicators] 政策影响维度
-> - **课程大纲[[Paradigm|范式]]解构** 彻底改变了传统以教学论分析为依据的详尽大纲形态：巴符州引入“教育计划”（Bildungspläne，2/3 核心课时严格对标国家标准，1/3 赋予校本课程）；北威州以简短的“核心大纲”（Kernlehrpläne）取代旧大纲；莱法州更在 2003 年中小学法中激进规定不再制定新大纲，教师直接以国家标准作为教学规划依据。[[Argument_Ertl_2006_ORE|(Ertl, 2006, pp. 625–626)]]
+> - **课程大纲[[Paradigm|范式]]解构** 彻底改变了传统以[[Didactic Analysis|教学论分析]]为依据的详尽大纲形态：巴符州引入“教育计划”（Bildungspläne，2/3 核心课时严格对标国家标准，1/3 赋予校本课程）；北威州以简短的“核心大纲”（Kernlehrpläne）取代旧大纲；莱法州更在 2003 年中小学法中激进规定不再制定新大纲，教师直接以国家标准作为教学规划依据。[[Argument_Ertl_2006_ORE|(Ertl, 2006, pp. 625–626)]]
 > - **联邦宪制协同创新** 各州首次在不修订《基本法》的前提下自愿出让部分课程主权，建立起跨州联合标准与全国集中测试机构，重塑了战后联邦与各州教育权力平衡。
 > - **评价与教学论脱钩** 终结了德国教育界“评价不应干涉课程与教学[[Professional Judgment|专业判断]]”的历史信条，将外在标准化测验确立为规制课堂教学的合法治理手段。
 

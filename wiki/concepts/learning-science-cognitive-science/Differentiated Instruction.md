@@ -7,15 +7,16 @@ aliases:
 summary: "教师根据学生在准备度、兴趣和学习风格等维度的个体差异，主动调整教学内容、教学过程、学习成果及学习环境的教学框架（Tomlinson, 2001, 2014）；在班级异质性扩大的背景下被多国基础教育改革（如丹麦 2014 年综合学校改革）确立为兼顾卓越与公平的核心举措（Volmari et al., 2025），元分析显示其对整体学业成就具有加速效应（MetaX d = 0.58），但其实施成效高度依赖教师专业诊断能力与弹性分组机制。"
 type: concept
 domain: "learning-science-cognitive-science"
-related_count: 38
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 43
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 status: active
 related_concepts:
   - "[[Alienation]]"
   - "[[Metacognition]]"
   - "[[Heterogeneity]]"
+  - "[[Learning Outcomes]]"
   - "[[Theoretical Perspective]]"
   - "[[Constructivist Paradigm]]"
   - "[[Zone of Proximal Development]]"
@@ -27,9 +28,12 @@ related_concepts:
   - "[[Homework]]"
   - "[[Tracking]]"
   - "[[Individualised Instruction]]"
+  - "[[Cooperative Learning]]"
+  - "[[Visible Learning]]"
   - "[[Paradigm]]"
   - "[[Higher-Order Thinking Skills]]"
   - "[[Academic Achievement]]"
+  - "[[Instructional Design]]"
   - "[[Evidence-Based Education]]"
   - "[[Policy Translation]]"
   - "[[Scaffolding]]"
@@ -54,6 +58,7 @@ related_facts:
   - "[[Gesamtschule]]"
   - "[[Danish Evaluation Institute]]"
 related_arguments:
+  - "[[Argument_Beywl_Zierer_2014_TranslationAndRevision]]"
   - "[[Argument_Volmari_2025_CE]]"
 confidence: high
 tags:
@@ -63,13 +68,13 @@ tags:
   - theme/evidence-based-policy
   - metax
 created: 2026-10-22
-updated: 2026-11-21
+updated: 2026-12-05
 ---
 
 ## 概念定义
 
 > [!def] Differentiated Instruction
-> 差[[Alienation|异化]]教学是指教师在面对学生多[[Metacognition|元认知]]水平与[[Heterogeneity|异质性]]背景时，预先且持续规划的主动教学策略。教师依据对学生准备度（Readiness）、兴趣（Interest）和学习偏好（Learning Profile）的评估，在教学内容（Content）、学习过程（Process）、学习成果（Product）以及课堂学习环境（Learning Environment）四个核心维度实施动态调整，以确保每位学习者在适合自身的发展区内获得适切挑战（Tomlinson, 2001, 2014）。
+> 差[[Alienation|异化]]教学是指教师在面对学生多[[Metacognition|元认知]]水平与[[Heterogeneity|异质性]]背景时，预先且持续规划的主动教学策略。教师依据对学生准备度（Readiness）、兴趣（Interest）和学习偏好（Learning Profile）的评估，在教学内容（Content）、学习过程（Process）、[[Learning Outcomes|学习成果]]（Product）以及课堂学习环境（Learning Environment）四个核心维度实施动态调整，以确保每位学习者在适合自身的发展区内获得适切挑战（Tomlinson, 2001, 2014）。
 
 > [!concept-lens] [[Theoretical Perspective|理论视角]]
 > - **认知与[[Constructivist Paradigm|社会建构主义]]视角（Vygotsky, 1978）** 基于[[Zone of Proximal Development|最近发展区]]（Zone of Proximal Development, ZPD）理论，差异化教学强调教学介入应紧贴学生独立解决问题与在指导下解决问题之间的临界区间，通过弹性支架协助学习者跨越认知阶梯。
@@ -85,6 +90,7 @@ updated: 2026-11-21
 > [!boundary] 概念边界
 > - **包含边界** 依据形成性评价开展的弹性小班或小组教学；分层任务设计与多元[[Homework|作业]]选择；阶梯式学习支架与针对性课后辅导；混合能力教室内部的响应式教学调整。
 > - **排除边界** 基于标准化测验结果设立的刚性能力分轨与固定快慢班（[[Tracking]] / Streaming）；为每个学生单独编制互不相干教学计划的完全[[Individualised Instruction|个别化教学]]（Individualized Instruction）；放弃统一学科核心标准的放任式自由探索。
+> - **跨语际术语史边界（德语区）** 在德语教学论讨论中，部分学者（如 Bohl, 2012）将明确基于诊断需要（Bedarfe）展开的差异化（Differenzierung）与以学生主观兴趣和需求（Bedürfnisse）为导向的狭义[[Individualised Instruction|个性化教学]]（Individualisierung）严格区隔；但也有学者（如 Brüning & Saum, 2010）将按兴趣差异化纳入“通过[[Cooperative Learning|合作学习]]实现个性化与差异化”的下位形式，导致跨语际援引《[[Visible Learning|可见的学习]]》实证结论时易出现适用范围过度外推。[[Argument_Beywl_Zierer_2014_TranslationAndRevision|(Beywl & Zierer, 2014, pp. 160–161)]]
 
 > [!contrast-table] 差异化教学与相近教学[[Paradigm|范式]]辨析
 >
@@ -147,7 +153,7 @@ updated: 2026-11-21
 
 > [!dev-timeline] 发展脉络与演进节点
 > - **1985–1987 年** Oakes（1985）与 Slavin（1987）等学者相继发表里程碑研究，深刻揭露班级能力分流对弱势群体的长周期负面影响，呼吁在异质班级内寻求替代方案。
-> - **1999–2001 年** Tomlinson 发表系列开创性专著，系统构建差异化教学的理论支柱、操作流程与实践策略，确立其作为现代教学设计的核心[[Paradigm|范式]]。
+> - **1999–2001 年** Tomlinson 发表系列开创性专著，系统构建差异化教学的理论支柱、操作流程与实践策略，确立其作为现代[[Instructional Design|教学设计]]的核心[[Paradigm|范式]]。
 > - **2009–2018 年** Hattie（2009）及其后续 MetaX 项目系统综合多项元分析，证实其对各学科成绩的稳健正向效应，奠定其[[Evidence-Based Education|循证教育]]地位。
 > - **2014–2025 年** 以北欧（如丹麦 2014 改革）为代表的公共政策体系将差异化教学全面制度化，学界开始聚焦其[[Policy Translation|政策转译]]政治学与一线执行瓶颈（[[Argument_Volmari_2025_CE|Volmari et al., 2025]]）。
 
@@ -176,7 +182,7 @@ updated: 2026-11-21
 ---
 
 > [!entry-map] [[Concept Mapping|概念图]]谱
-> - 上位概念：教学法 · 教学设计 · 以学生为中心的学习
+> - 上位概念：教学法 · [[Instructional Design|教学设计]] · 以学生为中心的学习
 > - 核心维度：准备度 · 兴趣 · [[Learning Styles|学习风格]] · 内容调整 · 过程阶梯 · 成果多元
 > - 衍生与落地机制：[[Formative Assessment|形成性评价]] · 弹性分组 · 学习支架
 > - 批判/辨析概念：能力分轨 · [[Direct Instruction|直接教学]] · [[Individualised Instruction|个别化教学]]
@@ -209,3 +215,4 @@ updated: 2026-11-21
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Volmari_2025_CE|Volmari et al. (2025)]] — 考察丹麦 2014 年基础学校改革中差异化教学如何被政策制定者作为合法化核心工具引入，分析国家评估机构报告（[[Danish Evaluation Institute|EVA]]）在其中的证据背书功能。
+> - [[Argument_Beywl_Zierer_2014_TranslationAndRevision|Beywl and Zierer (2014)]] — 以德语区差异化（Differenzierung）与个性化（Individualisierung）在诊断需要与主观兴趣口径上的分歧为例，揭示跨语际术语史错位对《[[Visible Learning|可见的学习]]》实证外推的干扰（pp. 160–161）。

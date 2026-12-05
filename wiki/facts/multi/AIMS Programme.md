@@ -14,9 +14,9 @@ subtype: program
 region: multi
 fact_region: "multi"
 fact_kind: "program"
-fact_related_count: 18
-fact_related_level: 1
-fact_related_stars: "⭐"
+fact_related_count: 27
+fact_related_level: 2
+fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
 period: "2009–至今"
 initiator_organization: "[[SEAMEO RIHED]]"
@@ -29,9 +29,17 @@ tags:
   - region/southeast-asia
 related_concepts:
   - "[[Student Mobility]]"
+  - "[[Discourse]]"
+  - "[[Grandes Ecoles]]"
+  - "[[Curriculum Alignment]]"
+  - "[[Paradigm]]"
   - "[[Mosaic Harmonisation]]"
+  - "[[Study Abroad]]"
+  - "[[Epistemic Coloniality]]"
+  - "[[State Educational Sovereignty]]"
   - "[[ASEAN Way]]"
   - "[[Regionness]]"
+  - "[[Epistemology]]"
 related_theories:
   - "[[Decolonial Geopolitics of Knowledge]]"
   - "[[Comparative Regionalism]]"
@@ -39,12 +47,13 @@ related_methods: []
 related_instruments: []
 related_persons: []
 related_facts:
+  - "[[ASEAN]]"
   - "[[SEAMEO RIHED]]"
   - "[[Erasmus Programme]]"
   - "[[ASEAN Economic Community]]"
-  - "[[ASEAN Plus Three Working Group on Mobility and Quality Assurance of Higher Education]]"
   - "[[CAMPUS Asia]]"
   - "[[ASEAN University Network]]"
+  - "[[ASEAN Plus Three Working Group on Mobility and Quality Assurance of Higher Education]]"
   - "[[SEAMEO]]"
   - "[[ASEAN Qualifications Reference Framework]]"
   - "[[Southeast Asian Higher Education Common Space]]"
@@ -55,13 +64,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-29
-updated: 2026-11-19
+updated: 2026-12-05
 ---
 
 ---
 
 > [!claim] 项目定位
-> 亚洲国际[[Student Mobility|学生流动]]计划（Asian International Mobility for Students / ASEAN International Mobility for Students, AIMS）是由[[SEAMEO RIHED|东南亚教育部长组织高教中心]]主导发起并协调运营的区域多边学生流动旗舰项目；旨在通过政府间学分互认协议与配套资助支持，促进东南亚及东亚国家高校本科生开展学期制跨境学习，构成东南亚高教自愿政策协调与多边流动的代表性载体。[[Argument_Chou_2017_PolSoc|(Chou & Ravinet, 2017, pp. 151, 154)]]; [[Argument_Dang_2017_ORE|(Dang, 2017, pp. 424–426)]]
+> 亚洲国际[[Student Mobility|学生流动]]计划（Asian International Mobility for Students / [[ASEAN]] International Mobility for Students, AIMS）是由[[SEAMEO RIHED|东南亚教育部长组织高教中心]]主导发起并协调运营的区域多边学生流动旗舰项目；旨在通过政府间学分互认协议与配套资助支持，促进东南亚及东亚国家高校本科生开展学期制跨境学习，构成东南亚高教自愿政策协调与多边流动的代表性载体。[[Argument_Chou_2017_PolSoc|(Chou & Ravinet, 2017, pp. 151, 154)]]; [[Argument_Dang_2017_ORE|(Dang, 2017, pp. 424–426)]]
 
 > [!program-context] 项目背景
 > - **立项时间 / 周期** 启动于 2009 年（前身为马来西亚、印度尼西亚与泰国联合实施的 M-I-T 流动试点计划），2012 年正式更名为 AIMS 并实现全域扩容，目前常态化多边运行。[[Argument_Chou_2017_PolSoc|(Chou & Ravinet, 2017, p. 151)]]
@@ -80,8 +89,8 @@ updated: 2026-11-19
 > - **干预措施** 实行接收学校学费全免、学分双向对等认定；派出方政府或院校提供往返交通与生活补助；[[SEAMEO RIHED]] 提供统一的学分转换指南与跨国协调支持。
 > - **实施控制** 设立年度指导委员会会议（Steering Committee Meeting），监督各专业学科群的交换规模与质量；通过院校互访与同行评估保障教学大纲的契合度。
 
-> [!citation-card] 邓桂英论趋同协调话语与 AIMS 项目实践
-> 政策话语在政策过程中具有动员行动者的‘协调性’权力，而在公共领域中则具有向公众倡导政策必要性与合理性的‘沟通性’权力。趋同协调是一种将部委官员、大学校长与专家吸纳进区域政策制定、阐发与论证过程中的协调机制。在公共领域中，趋同协调具体呈现在标志性项目之中，例如截至 2015 年已连接超过 60 所大学的东盟国际学生流动项目（AIMS）、东盟质量保障网络以及东盟引文索引。[[Argument_Dang_2017_ORE|(Dang, 2017, pp. 424–425)]]
+> [!citation-card] 邓桂英论趋同协调[[Discourse|话语]]与 AIMS 项目实践
+> 政策话语在政策过程中具有动员行动者的‘协调性’权力，而在公共领域中则具有向公众倡导政策必要性与合理性的‘沟通性’权力。趋同协调是一种将部委官员、[[Grandes Ecoles|大学校]]长与专家吸纳进区域政策制定、阐发与论证过程中的协调机制。在公共领域中，趋同协调具体呈现在标志性项目之中，例如截至 2015 年已连接超过 60 所大学的东盟国际学生流动项目（AIMS）、东盟质量保障网络以及东盟引文索引。[[Argument_Dang_2017_ORE|(Dang, 2017, pp. 424–425)]]
 >
 > *In the policy process, discourse possesses a 'coordinative' power to engage policy actors in policy development, whilst in the public sphere, discourse has 'communicative' power to engage the public in promoting the necessity and appropriateness of such policies... Harmonisation is a coordinative mechanism to involve ministerial officials, university rectors, and experts... In the public sphere, harmonisation is presented in concrete projects, such as ASEAN International Mobility for Students (AIMS) among more than 60 universities as of 2015.*
 
@@ -93,14 +102,14 @@ updated: 2026-11-19
 > - **2012–2016 年 — 区域扩容与多边品牌定型**
 >   项目正式定名为 AIMS，越南、菲律宾、文莱相继加入，日本与韩国受邀成为伙伴国；确立十个重点合作学科领域，截至 2015 年覆盖院校突破 60 所，流动规模稳步扩展。[[Argument_Chou_2017_PolSoc|(Chou & Ravinet, 2017, p. 151)]]; [[Argument_Dang_2017_ORE|(Dang, 2017, p. 425)]]
 > - **2016 年–至今 — 跨区连通与共同空间深度嵌合**
->   依托[[ASEAN Plus Three Working Group on Mobility and Quality Assurance of Higher Education|东盟与中日韩流动与质保工作组]]，AIMS 与东亚[[CAMPUS Asia|亚洲校园]]及 [[ASEAN University Network|AUN]] 机制展开接口对接，打通碎片化流动通道；同时学界针对其排除老挝、缅甸等后发成员国的排斥倾向与内部生源失衡展开去殖民反思。[[Argument_Dang_2017_ORE|(Dang, 2017, p. 426)]]; [[Argument_Indrarajah_2026_NJCIE|(Indrarajah, 2026, pp. 6–7, 13–15)]]
+>   依托东盟与中日韩流动与质保工作组，AIMS 与东亚[[CAMPUS Asia|亚洲校园]]及 [[ASEAN University Network|AUN]] 机制展开接口对接，打通碎片化流动通道；同时学界针对其排除老挝、缅甸等后发成员国的排斥倾向与内部生源失衡展开去殖民反思。[[Argument_Dang_2017_ORE|(Dang, 2017, p. 426)]]; [[Argument_Indrarajah_2026_NJCIE|(Indrarajah, 2026, pp. 6–7, 13–15)]]
 
 ---
 
 > [!actor-grid] 实施协同矩阵
 > - **多边协调枢纽** [[SEAMEO RIHED]]承担项目秘书处职责，负责制定通用指南、组织年度指导会议及监督执行进度。[[Argument_Chou_2017_PolSoc|(Chou & Ravinet, 2017, p. 151)]]
 > - **国家教育行政部门** 各国教育部指定国家协调员，负责国内参与院校审核、政策法规协调及本国专项流动资金保障。
-> - **执行高校与院系** 参与大学设立专门联络处，负责对口专业课程对齐、学生学籍管理与成绩单转换。
+> - **执行高校与院系** 参与大学设立专门联络处，负责对口专业[[Curriculum Alignment|课程对齐]]、学生学籍管理与成绩单转换。
 > - **受试与受益对象** 经过严格选拔派遣至目标高校修读正规学分并获得本校全额学分认可的全日制本科生。
 
 > [!pathways] 实施路径与管理
@@ -116,9 +125,9 @@ updated: 2026-11-19
 > - **产出与结果指标** 跨国流动学生总人次、参与国别覆盖广度、回国后跨文化胜任力与就业率改善。
 
 > [!finding-cards] 核心实证结论
-> - **开创柔性多边流动治理范式** 证实无需构建欧洲式超国家中央管理架构，依托政府间信任与对口学科互认，亦能支撑高质量本科生跨境学分流动，是[[Mosaic Harmonisation|马赛克式协调]]的标志性成果。[[Argument_Chou_2017_PolSoc|(Chou & Ravinet, 2017, pp. 151–154)]]; [[Argument_Dang_2017_ORE|(Dang, 2017, pp. 424–425)]]
-> - **成为连接泛亚流动网络的关键纽带** 邓桂英（[[Argument_Dang_2017_ORE|Dang, 2017, p. 426]]）指出，在东亚“10+3”合作框架下，东盟与中日韩流动与质保工作组（APT-WG）致力于桥接分散的流动机制，将 AIMS、AUN 交换项目以及东北亚的[[CAMPUS Asia|亚洲校园]]相连通，有效促进了泛亚流动大网络的形成。
-> - **区域内部流动规模结构性受限** 尽管 AIMS 建立了多边互通渠道，但东盟区域整体学生流动仍面临严重不对称，区域内留学生互派比例仅占整体出境流动的约 10%，大量生源与奖学金资源仍被欧美及东亚大国单向虹吸。[[Argument_Indrarajah_2026_NJCIE|(Indrarajah, 2026, pp. 8, 14)]]
+> - **开创柔性多边流动治理[[Paradigm|范式]]** 证实无需构建欧洲式超国家中央管理架构，依托政府间信任与对口学科互认，亦能支撑高质量本科生跨境学分流动，是[[Mosaic Harmonisation|马赛克式协调]]的标志性成果。[[Argument_Chou_2017_PolSoc|(Chou & Ravinet, 2017, pp. 151–154)]]; [[Argument_Dang_2017_ORE|(Dang, 2017, pp. 424–425)]]
+> - **成为连接泛亚流动网络的关键纽带** 邓桂英（[[Argument_Dang_2017_ORE|Dang, 2017, p. 426]]）指出，在东亚“10+3”合作框架下，东盟与中日韩流动与质保工作组（[[ASEAN Plus Three Working Group on Mobility and Quality Assurance of Higher Education|APT-WG]]）致力于桥接分散的流动机制，将 AIMS、AUN 交换项目以及东北亚的[[CAMPUS Asia|亚洲校园]]相连通，有效促进了泛亚流动大网络的形成。
+> - **区域内部流动规模结构性受限** 尽管 AIMS 建立了多边互通渠道，但东盟区域整体学生流动仍面临严重不对称，区域内[[Study Abroad|留学]]生互派比例仅占整体出境流动的约 10%，大量生源与奖学金资源仍被欧美及东亚大国单向虹吸。[[Argument_Indrarajah_2026_NJCIE|(Indrarajah, 2026, pp. 8, 14)]]
 > - **后发成员国体制性边缘化** 自愿出资与对等匹配机制对财政基础薄弱的成员国构成隐性门槛，老挝、柬埔寨、缅甸等国在早期和中期网络中参与不足，形成区域流动成果向核心国倾斜的马太效应。[[Argument_Indrarajah_2026_NJCIE|(Indrarajah, 2026, pp. 6–7, 13)]]
 
 > [!stat-cards]- 关键实证数据
@@ -137,7 +146,7 @@ updated: 2026-11-19
 > > - **批评观点** 批评指出，由于成员国经济发展水平与财政投入差距明显，流动机会多集中于经济较发达国家及办学资源雄厚的知名高校，欠发达地区及经济困难学生参与率较低。
 > > - **辩护观点** 辩护强调，在缺乏超国家财政转移支付工具的东南亚地缘现实下，自愿匹配出资是维系项目长期运行且不侵犯国家教育财政主权的有效路径。[[Argument_Chou_2017_PolSoc|(Chou & Ravinet, 2017, pp. 151, 154)]]
 >
-> > [!axis] 认识论殖民性与成员国包容性壁垒
+> > [!axis] [[Epistemic Coloniality|认识论殖民性]]与成员国包容性壁垒
 > > 围绕 AIMS 是否实质上再生产了区域核心国家对边缘国家的排斥展开批判。
 > >
 > > - **去殖民批判视角** [[Argument_Indrarajah_2026_NJCIE|Indrarajah (2026, pp. 6–7, 13–15)]] 批评指出，AIMS 项目长期排除了老挝、缅甸等后发国家，未能触动区域内部的经济与知识层级；官方应取消单向资助学生流向东亚大国的奖学金，将公共资金集中投入区域内部高校的联合培养，建立全域无国别壁垒的包容性流动网络。
@@ -145,7 +154,7 @@ updated: 2026-11-19
 
 > [!lessons] 经验教训与启示
 > - **对等互换中的隐性壁垒防范** 证明在缺乏区域集中救助基金的前提下，单纯依靠院校对等免学费极易使经济脆弱家庭学生因生活成本被阻隔在外，未来需设立区域倾斜性生活补助机制。[[Argument_Indrarajah_2026_NJCIE|(Indrarajah, 2026, pp. 13–14)]]
-> - **以多边互信超越全域同构** 为全球南方教育合作提供了宝贵范本：无需牺牲国家教育主权推行强行立法，依托共同学科切入与成果导向折算，同样能达成实质性学分互认与深层交流。[[Argument_Chou_2017_PolSoc|(Chou & Ravinet, 2017, pp. 154–156)]]
+> - **以多边互信超越全域同构** 为全球南方教育合作提供了宝贵范本：无需牺牲[[State Educational Sovereignty|国家教育主权]]推行强行立法，依托共同学科切入与成果导向折算，同样能达成实质性学分互认与深层交流。[[Argument_Chou_2017_PolSoc|(Chou & Ravinet, 2017, pp. 154–156)]]
 
 ---
 
@@ -171,6 +180,6 @@ updated: 2026-11-19
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Indrarajah_2026_NJCIE|Indrarajah (2026)]] — 从认识论去殖民化视角批判 AIMS 排除老挝与缅甸等成员国的局限，揭示区域内部流动仅占 10% 的结构性依附（pp. 6–7, 13–15）。
+> - [[Argument_Indrarajah_2026_NJCIE|Indrarajah (2026)]] — 从[[Epistemology|认识论]]去殖民化视角批判 AIMS 排除老挝与缅甸等成员国的局限，揭示区域内部流动仅占 10% 的结构性依附（pp. 6–7, 13–15）。
 > - [[Argument_Chou_2017_PolSoc|Chou and Ravinet (2017)]] — 系统剖析 AIMS 项目在东南亚高等教育竞逐模式中的创设背景、运作逻辑与治理特征（pp. 151, 154）。
 > - [[Argument_Dang_2017_ORE|Dang (2017)]] — 实证阐发 AIMS 作为趋同协调话语在公共领域的具体呈现（连接逾 60 所大学），以及在东亚“10+3”框架下桥接各方机制的制度价值（pp. 424–426）。

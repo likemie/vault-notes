@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: australia
 person_region: "australia"
-person_related_count: 32
+person_related_count: 34
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -29,9 +29,11 @@ related_concepts:
   - "[[Policy Network]]"
   - "[[Venture Philanthropy]]"
   - "[[Deductible Gift Recipient]]"
+  - "[[Social Economy]]"
   - "[[Alienation]]"
   - "[[Curriculum Delivery Model]]"
   - "[[Quasi-market]]"
+  - "[[Learning Outcomes]]"
   - "[[Network Governance]]"
   - "[[Co-affiliation]]"
   - "[[Philanthrocapitalism]]"
@@ -65,7 +67,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-18
-updated: 2026-11-15
+updated: 2026-12-05
 ---
 
 ---
@@ -94,7 +96,7 @@ updated: 2026-11-15
 ---
 
 > [!work-line] 主要著作
-> - **2011 — *Review of Funding for Schooling: Final Report*（Gonski 1.0）** 确立资源分配公平基准，提出“学校资源标准”（Schooling Resource Standard，SRS）加弱势附加拨款模型，主张根据原住民、残疾、社会经济不利及偏远地理等指标实行差[[Alienation|异化]]补偿拨款，并建议设立公立学校民间慈善募捐机制。[[Argument_Keddie_2020_IJLE|(Keddie, MacDonald, Blackmore, Wilkinson, et al., 2020, p. 11)]]; [[Argument_Rowe_2023_ECNUROE|(Rowe, 2023, p. 530)]]
+> - **2011 — *Review of Funding for Schooling: Final Report*（Gonski 1.0）** 确立资源分配公平基准，提出“学校资源标准”（Schooling Resource Standard，SRS）加弱势附加拨款模型，主张根据原住民、残疾、[[Social Economy|社会经济]]不利及偏远地理等指标实行差[[Alienation|异化]]补偿拨款，并建议设立公立学校民间慈善募捐机制。[[Argument_Keddie_2020_IJLE|(Keddie, MacDonald, Blackmore, Wilkinson, et al., 2020, p. 11)]]; [[Argument_Rowe_2023_ECNUROE|(Rowe, 2023, p. 530)]]
 > - **2018 — *Through Growth to Achievement: Report of the Review to [[Achieve]] Educational Excellence in Australian Schools*（Gonski 2.0）** 战略重心由“经费投入平等”转向“教育成果增益与个性化成长”，倡导打破按年龄一刀切的[[Curriculum Delivery Model|年级课程交付模型]]；核心建议设立独立国家教育证据机构（Recommendation 23），统筹全国教育科研与因果证据转化。[[Argument_Rowe_2022_IJER|(Rowe, 2022, p. 3)]]; [[Argument_Sarbiewska_2019_KiW|(Sarbiewska, 2019, p. 129)]]
 
 ---
@@ -103,7 +105,7 @@ updated: 2026-11-15
 > 冈斯基的核心政策主张立足于自由主义功绩制与商业管理有效性的结合。在财政分配上，教育拨款必须精准锚定于可测量的个体处境不利性，通过需求本位基准确保各群体学生均具备充分发展的物质前提；在教育生产上，推崇将商业管理主义的绩效审计、因果证据工具与企业慈善资本引入公共教育系统，主张通过独立的[[Quasi-market|准市场]]化中介破除行政科层僵化，以个体年度学习成长增量替代统一标准交付。
 
 > [!citation-card] Gonski 2.0 第 23 条建议：设立独立国家证据机构
-> 审查委员会正式建议：澳大利亚政府应设立一个独立的国家机构，负责统筹战略性国家研究与证据基础的发展；通过搜集与生成原生研究，并综合、推广易于被基层获取和实施的教育实证，以显著改善学生的学习成果。[[Argument_Rowe_2022_IJER|(Rowe, 2022, p. 3)]]
+> 审查委员会正式建议：澳大利亚政府应设立一个独立的国家机构，负责统筹战略性国家研究与证据基础的发展；通过搜集与生成原生研究，并综合、推广易于被基层获取和实施的教育实证，以显著改善学生的[[Learning Outcomes|学习成果]]。[[Argument_Rowe_2022_IJER|(Rowe, 2022, p. 3)]]
 >
 > *Recommendation 23: [The Australian Government should]…establish an independent institution to coordinate the strategic development of a national research and evidence base through the Sourcing and generating of research, and the synthesising and promotion of educational evidence that can be easily accessed and implemented to improve student outcomes.*
 

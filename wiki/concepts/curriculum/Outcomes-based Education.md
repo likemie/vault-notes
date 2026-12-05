@@ -7,7 +7,7 @@ aliases:
 summary: "以学习结果为中心的课程设计范式，强调可测量的学习成果而非知识内容，在新西兰 2007 年课程和全球教育改革中广泛采用，近年受到社会实在论批评"
 type: concept
 domain: "curriculum"
-related_count: 18
+related_count: 19
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -18,6 +18,7 @@ tags:
   - metax
 related_concepts:
   - "[[Paradigm]]"
+  - "[[Learning Outcomes]]"
   - "[[Powerful Knowledge]]"
   - "[[Educated Identity]]"
   - "[[Academicity]]"
@@ -43,13 +44,13 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-06-06
-updated: 2026-11-25
+updated: 2026-12-05
 ---
 
 ---
 
 > [!info] 定义
-> [[Outcomes-based Education\|结果导向教育]]（Outcomes-based Education, OBE）是一种以学习结果为中心的课程设计[[Paradigm\|范式]]，强调可测量的学习成果而非知识内容本身。在过去三十年中，新西兰和许多国际管辖区的课程呈现出从明确的知识识别转向结果导向课程、通用能力和 21 世纪学习的趋势([[Argument_McPhail_2023_JCS\|McPhail et al., 2023]])。
+> [[Outcomes-based Education\|结果导向教育]]（Outcomes-based Education, OBE）是一种以学习结果为中心的课程设计[[Paradigm\|范式]]，强调可测量的[[Learning Outcomes|学习成果]]而非知识内容本身。在过去三十年中，新西兰和许多国际管辖区的课程呈现出从明确的知识识别转向结果导向课程、通用能力和 21 世纪学习的趋势([[Argument_McPhail_2023_JCS\|McPhail et al., 2023]])。
 
 > [!quote|notitle]
 > "The irony is that on this model of understanding in comparative education – measuring the results of schooling – comparative education is emptied of all forms of academic understanding and of all complexities except those of the technicalities of measurement: it becomes an adjunct to efficiency movements, a social thermometer indicating one measure of health while in practice reinforcing the politics of one definition of a proper world-order."([[Argument_Cowen_2023_CE\|Cowen, 2023, p.334]])

@@ -30,19 +30,16 @@ related_concepts:
   - "[[Academic Achievement]]"
   - "[[Reference Society]]"
   - "[[Policy Borrowing]]"
-  - "[[Social Economy]]"
   - "[[Variable]]"
   - "[[Hidden Curriculum]]"
   - "[[Extracurricular Activities]]"
   - "[[Student Attitude]]"
-  - "[[Champ]]"
+  - "[[Social Economy]]"
   - "[[Problem Solving]]"
   - "[[Knowledge-Based Economy]]"
   - "[[Analytical Stance]]"
-  - "[[Public Value]]"
   - "[[Lifelong Learning]]"
   - "[[Pragmatic Paradigm]]"
-  - "[[Alienation]]"
   - "[[School Autonomy]]"
   - "[[Educational Level]]"
   - "[[Causality]]"
@@ -80,7 +77,6 @@ related_facts:
   - "[[National Academy of Sciences]]"
   - "[[National Research Council]]"
   - "[[UNESCO]]"
-  - "[[FocusMath]]"
   - "[[UNESCO Institute for Statistics]]"
   - "[[Brookings Institution]]"
   - "[[Education for All]]"
@@ -99,9 +95,9 @@ title: "Argument_Forestier_2017_Compare"
 argument_key: "Argument_Forestier_2017_Compare"
 argument_display_title: "A critique of PISA and what Jullien's plan might offer"
 argument_kind: "journal-article"
-argument_related_count: 61
-argument_related_level: 6
-argument_related_stars: "💎💎"
+argument_related_count: 57
+argument_related_level: 5
+argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
 journal: "Compare: A Journal of Comparative and International Education"
 book_title: ""
@@ -134,7 +130,7 @@ issuing_organization: ""
 > | **参照社会与政策拓扑变形**<br>[[Reference Society]] / [[Policy Borrowing]] | 解释国际评估如何塑造芬兰、上海等新型参照社会，并揭示全球观测网格在引发政策拓扑变形的同时如何受本土结构转译控制（Carvalho & Costa, 2015; Thompson & Cook, 2015; Auld & Morris, 2014）。 |
 
 > [!warrant]- 理论如何支撑论证
-> 把课程界定为正式教育情境中提供的学习经验，借助课程意识形态分类即可将相隔两百年的 PISA 与朱利安计划置于同一分析坐标，辨明两者虽同属[[Social Economy|社会经济]]效率取向却在课程广度上截然分化。结果效度与参照社会视角进一步将抽样、翻译、城乡错配及校外[[Variable|变量]]等技术与情境问题连接到政策误用与咨询案头报告的简化归因，进而论证回归整全比较视野与后 2015 年七领域监测框架的必要性。
+> 把课程界定为正式教育情境中提供的学习经验，借助课程意识形态分类即可将相隔两百年的 PISA 与朱利安计划置于同一分析坐标，辨明两者虽同属社会经济效率取向却在课程广度上截然分化。结果效度与参照社会视角进一步将抽样、翻译、城乡错配及校外[[Variable|变量]]等技术与情境问题连接到政策误用与咨询案头报告的简化归因，进而论证回归整全比较视野与后 2015 年七领域监测框架的必要性。
 
 ---
 
@@ -188,8 +184,8 @@ issuing_organization: ""
 
 > [!feature] 六大课程意识形态取向（Morris & Adamson, 2010）
 > - **学术理性主义** 关注学生的智力发展，侧重传递源自成熟学科的知识、技能与[[Student Attitude|态度]]。
-> - **社会与经济效率** 属于[[Human Capital Theory|人力资本理论]]的具体形态，赋予学校培养未来劳动力与负责任公民的任务，使学生为社会经济运行作出贡献。
-> - **社会重建主义** 将学校视为改造社会的[[Champ|场域]]，教育旨在帮助学生具备应对毒品滥用、性别不平等与气候变化等现实社会问题的能力。
+> - **社会与经济效率** 属于[[Human Capital Theory|人力资本理论]]的具体形态，赋予学校培养未来劳动力与负责任公民的任务，使学生为[[Social Economy|社会经济]]运行作出贡献。
+> - **社会重建主义** 将学校视为改造社会的场域，教育旨在帮助学生具备应对毒品滥用、性别不平等与气候变化等现实社会问题的能力。
 > - **个人主义** 倡导以学生为中心的弹性课程，按个体需求、兴趣与能力量身定制学习经验，帮助其多方面实现潜能。
 > - **正统主义** 致力于向学生灌输特定的政治或宗教信念。
 > - **全球未来** 构想以技能为本的课程，向学生提供在快速变化社会中所需的横向技能或软技能。
@@ -215,13 +211,13 @@ issuing_organization: ""
 > [!sub-claim] 3. PISA 虽提供政策参照，但常沦为各国本土政治工具
 
 > [!tension] PISA 全球治理效应的肯定立场与[[Analytical Stance|批判立场]]
-> - **基准改进与[[Public Value|公共价值]]视角（支持与审慎肯定）** [[Andreas Schleicher|安德烈亚斯·施莱歇尔]]（Andreas Schleicher）主张“没有数据，你的看法就只是又一条个人意见”，认为缺乏国际测评便无法识别系统优劣与标杆体系（Schleicher, 2007, 2009）。教育经济学者以人力资本建模估算分数提升的巨额经济收益（Hanushek & Woessmann, 2010）；Sahlberg and Hargreaves (2015) 虽对排名方法存疑，仍肯定 PISA 打破了部分发达国家盲目自认全球最佳的幻觉。比较教育学者指出，PISA 在技术进步上作出重要概念贡献（Bray & Kobakhidze, 2014, p. 593），其趋势粗略信息有助于追踪课改与识别强弱项（Leung, 2014, p. 603）；若结合情境谨慎使用完整数据并引入学界参与，还可凸显不平等并促成教育目标共识（Alexander, 2012; Barrett & Crossley, 2015; Crossley, 2014）。
+> - **基准改进与公共价值视角（支持与审慎肯定）** [[Andreas Schleicher|安德烈亚斯·施莱歇尔]]（Andreas Schleicher）主张“没有数据，你的看法就只是又一条个人意见”，认为缺乏国际测评便无法识别系统优劣与标杆体系（Schleicher, 2007, 2009）。教育经济学者以人力资本建模估算分数提升的巨额经济收益（Hanushek & Woessmann, 2010）；Sahlberg and Hargreaves (2015) 虽对排名方法存疑，仍肯定 PISA 打破了部分发达国家盲目自认全球最佳的幻觉。比较教育学者指出，PISA 在技术进步上作出重要概念贡献（Bray & Kobakhidze, 2014, p. 593），其趋势粗略信息有助于追踪课改与识别强弱项（Leung, 2014, p. 603）；若结合情境谨慎使用完整数据并引入学界参与，还可凸显不平等并促成教育目标共识（Alexander, 2012; Barrett & Crossley, 2015; Crossley, 2014）。
 > - **全球问责巨轮与政策议程垄断视角（批判与警惕）** Sellar and Lingard (2014, p. 931) 指出 OECD 借 PISA 的范围、规模与解释力扩张全球治理；Woodward (2009, p. 187) 称其已成全球教育统计首要供应者与政策议程塑造者（统筹 PISA、教育体系指标项目、《[[Education at a Glance|教育概览]]》与[[Lifelong Learning|终身学习]]政策）。因背靠 OECD 这一强势跨国倡导网络，PISA 与 IEA 共同塑造出新的跨国参照社会（Crossley, 2014; Perry & Tor, 2008; Sellar & Lingard, 2013; Steiner-Khamsi, 2010; Trohler, 2015），被视为全球问责巨轮的主要引擎（Meyer & Benavot, 2013, p. 10），广泛充当政策界、媒体与智库寻找有效良方的代理指标（Andere, 2008; Auld & Morris, 2014; Han, 2016），甚至通过学校版 PISA 将跨国对标延伸至单所学校（Rutkowski, 2015）。Morris (2015, p. 471) 揭示其权力源于应用[[Pragmatic Paradigm|实用主义]]及“非意识形态、循证、客观、全球且科学”的修辞包装，但批评者对其数据效度、人力资本预设与跨情境移植逻辑提出系统质疑（Kamens, 2015; Lauder, 2015; Moss & Goldstein, 2014）。
 
 > [!case] 国别与区域案例：香港、英格兰与欧洲六国的 PISA 政策接收
 > - **香港（课改成效追踪）** 在 OECD 委托的政策影响调查中，Breakspear (2012, p. 27) 发现多国视 PISA 为对标高绩效体系的有效工具，部分体系将 PISA 框架直接嵌入本国评估与课程框架，形成国际政策转移；香港则将 PISA 用于追踪自身教育改革的实施结果。
 > - **英格兰（危机修辞与拼盘式改革背书）** 决策者倾向夸大 PISA 不佳表现，借危机话语抨击前任政府政绩，并顺势为早已筹划的拼盘式（pick-'n'-mix）改革特征寻找合法性（Morris, 2012; Rappleye, 2012）。
-> - **欧洲六国（议程设定与差[[Alienation|异化]]本土接收）** Carvalho and Costa (2015) 对六个欧洲国家的分析表明，PISA 的权力体现在规定决策者看哪里、看什么，将政策议程聚焦于[[School Autonomy|学校自主]]、问责、私有化、学校改进及芬兰与上海等新参照社会；然而各国对结果的解读与使用方式各不相同，未演变为单一政策趋同。
+> - **欧洲六国（议程设定与差异化本土接收）** Carvalho and Costa (2015) 对六个欧洲国家的分析表明，PISA 的权力体现在规定决策者看哪里、看什么，将政策议程聚焦于[[School Autonomy|学校自主]]、问责、私有化、学校改进及芬兰与上海等新参照社会；然而各国对结果的解读与使用方式各不相同，未演变为单一政策趋同。
 > - **全球观测网与拓扑变形** Thompson and Cook (2015, p. 745) 从拓扑学视角解释，国际数据库激增使国际与本土教育政策拓扑发生变形，全球政策趋同实为一种虚拟过程，本土拓扑结构借由张开一张把所有人都罩在其中的全球观测网，重新握住自身控制权。
 
 ---
@@ -304,7 +300,7 @@ issuing_organization: ""
 > | 比较维度 | [[PISA]]（当代量化评估主导范式） | [[Esquisse d'un ouvrage sur l'éducation comparée\|朱利安计划]]（1817 年历史比较框架） |
 > |---|---|---|
 > | **[[Curriculum Ideologies\|课程意识形态]]** | 狭义社会与经济效率取向，将读、数、科成绩直接与知识经济中的国家竞争力和金融繁荣绑定。 | 广义发展性社会与经济效率取向：拒绝学术理性主义下仅授古典科目的狭隘课程，亦未纳入社会重建主义的学生改造能动性、个人主义的个体差异或教条正统主义（仅保留非教条宗教道德引导），旨在培养适应各类生活境遇的社会成员，不与金融繁荣直接挂钩。 |
-> | **课程与要素范围** | [[FocusMath\|聚焦数学]]、科学、阅读素养与问题解决，辅以有限的社经与家庭背景问卷。 | 涵盖人文、实用科学、艺术、体育卫生、道德与宪法经济等宽泛学科，以及学校情境、课程设计、教与学过程、评估与学生体验。 |
+> | **课程与要素范围** | 聚焦数学、科学、阅读素养与问题解决，辅以有限的社经与家庭背景问卷。 | 涵盖人文、实用科学、艺术、体育卫生、道德与宪法经济等宽泛学科，以及学校情境、课程设计、教与学过程、评估与学生体验。 |
 > | **比较目的与功能** | 评价性与形成性，向决策者揭示系统强弱项并驱动对标改革。 | 探究性与并置性，查明特定情境下学校教育特征，供研究者经由横向并置自行归纳良法。 |
 > | **度量与分析方式** | 大规模标准化定量测验与多水平统计建模，生成跨国联赛排行榜。 | 无测量机制，主体为质性调查，虽可收集部分数据但缺乏统计分析基础；其整全情境化探究方式与 [[Robin Alexander\|Alexander (2000)]] 在法国、俄罗斯、印度、美国与英格兰开展的五国小学比较研究高度相似。 |
 

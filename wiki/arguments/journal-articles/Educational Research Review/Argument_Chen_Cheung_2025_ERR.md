@@ -20,6 +20,7 @@ tags:
   - theme/learning-outcomes
 related_concepts:
   - "[[Generative Artificial Intelligence]]"
+  - "[[Learning Outcomes]]"
   - "[[Academic Achievement]]"
   - "[[Affective Outcomes]]"
   - "[[Higher-Order Thinking Skills]]"
@@ -34,6 +35,7 @@ related_concepts:
   - "[[Conversational AI in Education]]"
   - "[[Self-Efficacy]]"
   - "[[Dialogue in Education]]"
+  - "[[Student Attitude]]"
   - "[[Marginal Gains Hypothesis]]"
   - "[[Metacognitive Laziness]]"
   - "[[STEM Education]]"
@@ -42,7 +44,6 @@ related_concepts:
   - "[[Determinism]]"
   - "[[Operationalization]]"
   - "[[Procedural Knowledge]]"
-  - "[[Student Attitude]]"
   - "[[Critical Thinking]]"
   - "[[Creativity]]"
   - "[[Divergent Thinking]]"
@@ -60,6 +61,7 @@ related_concepts:
   - "[[IB Learner Profile]]"
   - "[[Dependent Variable]]"
   - "[[Independent Variable]]"
+  - "[[Instructional Design]]"
   - "[[Literature Search]]"
   - "[[Study Population and Sample]]"
   - "[[Heterogeneity]]"
@@ -71,11 +73,14 @@ related_concepts:
   - "[[Fade-out Effect]]"
   - "[[Philosophical Aesthetics]]"
   - "[[Interaction Effect]]"
+  - "[[Evidence-Based Teaching]]"
   - "[[Differentiated Instruction]]"
   - "[[Man-Computer Symbiosis]]"
   - "[[Intercultural Education]]"
   - "[[Paradigm]]"
+  - "[[Inclusive Education]]"
   - "[[Learner Autonomy]]"
+  - "[[Habitus Hysteresis]]"
   - "[[Developer-Made Measures]]"
 related_theories:
   - "[[Third Generation Activity Theory]]"
@@ -126,16 +131,16 @@ sources:
 part_of:
 status: draft
 created: 2026-09-04
-updated: 2026-11-15
+updated: 2026-12-05
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Chen_Cheung_2025_ERR"
 argument_key: "Argument_Chen_Cheung_2025_ERR"
 argument_display_title: "Effect of generative artificial intelligence on university students learning outcomes: A systematic review and meta-analysis"
 argument_kind: "journal-article"
-argument_related_count: 96
-argument_related_level: 9
-argument_related_stars: "💎💎💎"
+argument_related_count: 101
+argument_related_level: 10
+argument_related_stars: "💎💎💎⭐"
 argument_related_color: "#fecdd3"
 journal: "Educational Research Review"
 book_title: ""
@@ -146,7 +151,7 @@ issuing_organization: ""
 
 
 > [!question]
-> [[Generative Artificial Intelligence\|生成式人工智能]]（Generative Artificial Intelligence, Gen-AI）在高等教育中的应用日益广泛，但学界关于其促学[[Effect Size\|效应量]]大小与作用机制尚未达成共识，既有[[Meta-analysis\|元分析]]常因未严格控制实验[[Pre-test and Post-test\|前测]][[Baseline Standardized Mean Difference\|基线等效性]]、忽视未发表研究或局限于语言与认知单项技能而可能高估效应量。核心探究问题在于：在控制基线等效性的方法学门槛下，生成式 AI 对大学生的多维学习成果（[[Academic Achievement\|学业成绩]]、[[Affective Outcomes\|情感动机]]、[[Higher-Order Thinking Skills\|高阶思维]]、[[Language Skills\|语言技能]]与[[Metacognition\|元认知]]）究竟具有多大效应？这些效应如何受到学习者特征、工具形态、AI 角色、干预规则以及社会文化情境等 17 项调节[[Variable\|变量]]的调节？
+> [[Generative Artificial Intelligence\|生成式人工智能]]（Generative Artificial Intelligence, Gen-AI）在高等教育中的应用日益广泛，但学界关于其促学[[Effect Size\|效应量]]大小与作用机制尚未达成共识，既有[[Meta-analysis\|元分析]]常因未严格控制实验[[Pre-test and Post-test\|前测]][[Baseline Standardized Mean Difference\|基线等效性]]、忽视未发表研究或局限于语言与认知单项技能而可能高估效应量。核心探究问题在于：在控制基线等效性的方法学门槛下，生成式 AI 对大学生的多维[[Learning Outcomes|学习成果]]（[[Academic Achievement\|学业成绩]]、[[Affective Outcomes\|情感动机]]、[[Higher-Order Thinking Skills\|高阶思维]]、[[Language Skills\|语言技能]]与[[Metacognition\|元认知]]）究竟具有多大效应？这些效应如何受到学习者特征、工具形态、AI 角色、干预规则以及社会文化情境等 17 项调节[[Variable\|变量]]的调节？
 
 > [!claim] 核心主张
 > 在严格控制基线等效性（基线组间差异标准化均数差 $d < 0.25$）的前提下，生成式 AI 对大学生的综合学习成果具有大效应量（$g^+ = 0.804$），在[[Language Skills\|语言技能]]、[[Academic Achievement\|学业成绩]]、[[Affective Outcomes\|情感动机]]和[[Higher-Order Thinking Skills\|高阶思维]]上均表现出显著促进，但对[[Metacognition\|元认知]]无统计显著效应；其促学效果受到学科领域、学段、测量工具、干预时长以及社会经济与权力距离等文化情境因素的显著调节，且在[[Trim and Fill Method\|剪补法]]校正[[Publication Bias\|发表偏倚]]后总体效应收敛至客观真实的基准水平（$g^+ = 0.321$）。
@@ -164,7 +169,7 @@ issuing_organization: ""
 > | **Deng et al. (2024)** | 2022.12–2024.04（$k=62$） | 基础教育（K-12）与高等教育；ChatGPT | 成绩、动机、高阶思维、[[Self-Efficacy\|自我效能]] | 未设基线门槛；$g_{\text{HE}} = 0.754$ |
 > | **Gökoğlu & Erdoğdu (2025)** | 2020–2024（$k=31$） | 基础教育（K-12）与高等教育；Gen-AI | 学习表现单一指标 | 未控基线；$g_{\text{HE}} = 0.641$ |
 > | **Laun and Wolff (2025)** | 2003–2024.05（$k=62$） | 全学段；[[Dialogue in Education\|对话]]机器人 | 学习成效与交互模式 | 跨 20 年技术演变；$g_{\text{overall}} = 0.76$ |
-> | **Sun and Zhou (2024)** | 2022.12–2024（$k=28$） | 高等教育；Gen-AI | 认知掌握与非认知态度 | 缺乏严格基线筛选；$g_{\text{HE}} = 0.533$ |
+> | **Sun and Zhou (2024)** | 2022.12–2024（$k=28$） | 高等教育；Gen-AI | 认知掌握与非认知[[Student Attitude\|态度]] | 缺乏严格基线筛选；$g_{\text{HE}} = 0.533$ |
 > | **Tlili et al. (2025)** | 2011–2024.01（$k=85$） | 全学段；AI 应用 | 学业成绩 | 未控发表偏倚；$g_{\text{HE}} = 1.15$ |
 > | **本研究（Chen & Cheung）** | **2022.12–2025.03（$k=57, m=97$）** | **专注高等教育大学本科生；Gen-AI** | **学业成绩、语言技能、情感动机、高阶思维、元认知（5 维）** | **严格控制基线等效（$d < 0.25$）；剪补前 $g^+ = 0.804$，剪补后 $g^+_{\text{adj}} = 0.321$；AT-MCSCL 17 项调节检验** |
 
@@ -219,7 +224,7 @@ issuing_organization: ""
 > | **方法学控制变量：基线等效门槛与测量工具** | 实验与准实验前测基线组间等效门槛（$d < 0.25$）及测量工具性质（自编测验 vs 标准化量表 vs 调查问卷）。 | 严格剔除 $d \ge 0.25$ 的研究；自编测验（$k=38, g^+=1.022$）因紧扣干预内容显著拉升效应量，标准化量表（$k=40, g^+=0.614$）测量更为客观稳健。 |
 >
 > **图表解读** 本表是理解[[Meta-analysis\|元分析]]变量架构的“操作化编码地图”，读表时需把握三层分析逻辑：
-> - **自上而下理清活动理论的三层变量映射** 第一层关注[[Dependent Variable\|因变量]]（五大产出维度），识别干预触达的是浅层语言符号还是深层元认知监控；第二层关注[[Independent Variable\|自变量]]（工具形态、模态、交互角色与干预时长），明确实验操纵的具体教学设计要素；第三层关注调节与控制变量（学段、学科、文化及基线门槛），确立后续解释跨情境差异的边界条件。
+> - **自上而下理清活动理论的三层变量映射** 第一层关注[[Dependent Variable\|因变量]]（五大产出维度），识别干预触达的是浅层语言符号还是深层元认知监控；第二层关注[[Independent Variable\|自变量]]（工具形态、模态、交互角色与干预时长），明确实验操纵的具体[[Instructional Design|教学设计]]要素；第三层关注调节与控制变量（学段、学科、文化及基线门槛），确立后续解释跨情境差异的边界条件。
 > - **重点审视操作化定义与测量工具的防伪标准** 读表时需区分初级研究采用的是“自编测验”还是“标准化量表”，并重点核查前测基线组间等效门槛（$d < 0.25$）——只有严格排除基线偏差的研究，其因果推断才具备方法学效度。
 > - **将表格类别作为后续亚组检验的寻宝索引** 本表右列每一个细分属性（如短期 vs 中期 vs 长期、同伴 vs 导师、高 vs 低权力距离），均直接对应步骤二调节分析中的分类编码，是定位不同情境促学成效优劣的对照基准。
 
@@ -385,7 +390,7 @@ issuing_organization: ""
 > - **对比校正前后效应量落差识别水分比例** 重点比对原始效应 $g^+_{\text{orig}}$ 与调整后效应 $g^+_{\text{adj}}$ 的缩减幅度。当总体效应从大效应（0.804）骤降至小到中等效应（0.321，降幅超 60%）时，警示读者切忌迷信未校正的超大效应估计，需剔除期刊筛选与自编测验带来的虚高水分。
 > - **看校正后置信区间是否依然大于零确证真实基本盘** 读表的最关键一步是审视调整后的 95% 置信区间下限：若在最苛刻的虚拟补齐后，**区间下限仍稳固高于零点**（如总体为 [0.132, 0.509]），且数值完全落入[[Evidence-Based Education\|循证教育]]学公认的常态区间（0.10–0.25），即可得出坚实结论——技术促学实效确凿无疑，但其实际作用是温和而理性的。
 
-> [!pathways] 高等教育生成式 AI 循证教学整合与政策治理路径
+> [!pathways] 高等教育生成式 AI [[Evidence-Based Teaching|循证教学]]整合与政策治理路径
 > - **学段与学科[[Differentiated Instruction|差异化教学]]适配** 重点加强对大一新生的过渡期 AI 赋能，文科重在[[Man-Computer Symbiosis|人机协同]]思辨与写作论证，理工医科需明确 AI 作为数据整理与编程辅助的工具边界，警惕虚假代答。
 > - **显性反思支架与元认知训练植入** 课程设计必须强制融入“生成内容批判性评价”、“提示词迭代反思”与“结构化自我监控表”，防范学生陷入不经思考的“元认知惰性”。
 > - **真实课堂的中周期模块化整合（4–12 周）** 避免单次孤立的演示实验，亦防范超长学期无序使用引发的技术脱敏；在 4–12 周的专题教学模块中设定明确的教学目标与评估节点。
@@ -407,7 +412,7 @@ issuing_organization: ""
 > [!citation-card] [[Baseline Standardized Mean Difference\|基线等效性]]与[[Meta-analysis\|元分析]]严谨性
 > 早期元分析往往采用了不够严格的纳入标准，导致对[[Effect Size\|效应量]]的高估，例如未能控制基线差异以及使用与实验干预内在绑定的测量工具。由于本研究采用了更为严格的标准，许多在其他综述中出现的文献未被纳入。在经过[[Trim and Fill Method\|剪补法]]调整后，总体效应量降至小幅度（$g^+ = 0.321$），这一数值与教育干预的基准效应高度吻合，表明生成式 AI 具有超越既往膨胀估计的真实教育价值。
 >
-> *Earlier meta-analyses might have adopted less stringent inclusion criteria, leading to inflated estimates of effect sizes, such as failing to control for baseline differences and using measures inherent to the experimental treatment... Moreover, the overall effect after applying the trim-and-fill procedure was reduced to a small magnitude ($g^+ = 0.321$). This effect size aligns with benchmarks in educational interventions, indicating that Gen-AI tools offer genuine educational VALUE beyond inflated estimates reported in prior reviews.*
+> *Earlier meta-analyses might have adopted less stringent [[Inclusive Education|inclusion]] criteria, leading to inflated estimates of effect sizes, such as failing to control for baseline differences and using measures inherent to the experimental treatment... Moreover, the overall effect after applying the trim-and-fill procedure was reduced to a small magnitude ($g^+ = 0.321$). This effect size aligns with benchmarks in educational interventions, indicating that Gen-AI tools offer genuine educational VALUE beyond inflated estimates reported in prior reviews.*
 
 > [!citation-card] 权力距离与人机交互自主赋能
 > 在以高权力距离为特征的教育情境中，学生更为依赖教师权威和自上而下的层级式教学。生成式 AI 在此类环境中的整合打破了这种传统动态，减少了学生对教师的依赖，提供了个性化和[[Learner Autonomy\|自主学习]]的机会。通过与 AI 工具的即时个性化交互，学生得以独立建构理解，从而推动教学模式从教师中心向学习者中心转变。
@@ -428,7 +433,7 @@ issuing_organization: ""
 
 > [!warning] 研究局限与未来方向
 > 1. **文献语种与未检索范围局限** [[Literature Search\|文献检索]]受限于英文公开发表与网络可获取的实证研究，未能涵盖非英语国家以本土语言发表的研究，可能存在一定的语言选择偏倚。
-> 2. **长期追踪与滞后效应数据匮乏** 纳入的实证研究绝大多数为一学期或数周内的短期干预，长期实施（$> 12$ 周）的研究数量较少（仅 9 项），难以充分评估生成式 AI 对高阶认知与习惯形成的深远滞后效应。
+> 2. **长期追踪与[[Habitus Hysteresis|滞后效应]]数据匮乏** 纳入的实证研究绝大多数为一学期或数周内的短期干预，长期实施（$> 12$ 周）的研究数量较少（仅 9 项），难以充分评估生成式 AI 对高阶认知与习惯形成的深远滞后效应。
 > 3. **部分亚组研究数量不平衡** 在学科分布（医学健康与混合学科偏少）、AI 工具类别（以 ChatGPT 为主，多模态与新兴开源大模型偏少）以及地理区域（非洲与拉美数据缺乏）上存在分布不均，限制了部分细分亚组结论的外推度。
 > 4. **测量工具质量差异** 部分初级研究依赖[[Developer-Made Measures\|研究者自编测验]]，可能存在对干预内容的顺应性测量偏差，未来研究需更多采用经过心理测量学检验的标准化跨情境工具。
 

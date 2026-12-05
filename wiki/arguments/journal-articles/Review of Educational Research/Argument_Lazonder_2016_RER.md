@@ -22,6 +22,7 @@ tags:
   - level/higher-education
 related_concepts:
   - "[[Inquiry-Based Learning]]"
+  - "[[Learning Outcomes]]"
   - "[[Scaffolding]]"
   - "[[Scientific Reasoning]]"
   - "[[Working Memory]]"
@@ -37,25 +38,20 @@ related_concepts:
   - "[[Computer Simulation]]"
   - "[[Direct Instruction]]"
   - "[[Lecturing]]"
-  - "[[Homework]]"
   - "[[Task Complexity]]"
   - "[[STEM Education]]"
-  - "[[Research Utilization]]"
   - "[[Document]]"
-  - "[[Reflexivity]]"
-  - "[[Experiential Learning]]"
+  - "[[Homework]]"
   - "[[Zone of Proximal Development]]"
   - "[[Doctoral Dissertation]]"
-  - "[[Homophily]]"
   - "[[Incommensurability]]"
   - "[[Heterogeneity]]"
+  - "[[Homophily]]"
   - "[[Interaction Effect]]"
   - "[[Worked Examples]]"
   - "[[Internal Validity]]"
   - "[[Authentic Science Practices]]"
   - "[[Epistemology]]"
-  - "[[Science Programs]]"
-  - "[[Familiarization]]"
   - "[[Publication Bias]]"
   - "[[Dependent Variable]]"
 related_theories:
@@ -65,13 +61,12 @@ related_methods:
   - "[[Experimental Research]]"
   - "[[Pre-test and Post-test]]"
   - "[[Meta-analysis]]"
-  - "[[Design-Based Research]]"
   - "[[Effect Size]]"
   - "[[Random-Effects Model]]"
   - "[[Fail-Safe N]]"
+  - "[[Design-Based Research]]"
   - "[[Random Assignment]]"
   - "[[Journal Impact Factor]]"
-  - "[[Accounts]]"
 related_instruments: []
 related_persons:
   - "[[Ton de Jong]]"
@@ -86,23 +81,22 @@ related_persons:
 related_facts:
   - "[[National Science Foundation]]"
   - "[[National Research Council]]"
-  - "[[Dimensions]]"
 related_arguments: []
 sources:
   - "[[sources/Lazonder_2016_RER|Lazonder_2016_RER]]"
 part_of:
 status: active
 created: 2026-11-28
-updated: 2026-11-28
+updated: 2026-12-05
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Lazonder_2016_RER"
 argument_key: "Argument_Lazonder_2016_RER"
 argument_display_title: "Meta-analysis of inquiry-based learning: Effects of guidance"
 argument_kind: "journal-article"
-argument_related_count: 61
-argument_related_level: 6
-argument_related_stars: "💎💎"
+argument_related_count: 55
+argument_related_level: 5
+argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
 journal: "Review of Educational Research"
 book_title: ""
@@ -114,7 +108,7 @@ issuing_organization: ""
 ---
 
 > [!question]
-> 在科学与数学教育中，[[Inquiry-Based Learning|探究式学习]]中的教学指导对学习活动、表现成功度与学习成果分别产生多大促学效应；该效应是否取决于指导的具体性类型；以及不同具体性类型的指导在儿童、少年与青少年群体间是否存在年龄适配差异？
+> 在科学与数学教育中，[[Inquiry-Based Learning|探究式学习]]中的教学指导对学习活动、表现成功度与[[Learning Outcomes|学习成果]]分别产生多大促学效应；该效应是否取决于指导的具体性类型；以及不同具体性类型的指导在儿童、少年与青少年群体间是否存在年龄适配差异？
 
 > [!claim] 核心主张
 > 教学指导对探究式学习的学习活动（$d = 0.66$）、表现成功度（$d = 0.71$）与事后学习成果（$d = 0.50$）均产生中等至较大的显著正向效应；指导具体性仅显著调节探究过程中的任务表现成功度（$r = .53$），撤除教学情境后在学习成果上归于等效；且六类指导的促学效能在儿童、少年与青少年间保持一致，表明充分指导无需等同于高具体性指导，教师选型亦无需受制于学生年龄。
@@ -142,7 +136,7 @@ issuing_organization: ""
 > [!coding-frame] 核心[[Variable|变量]][[Operationalization|操作化]]定义与编码规程
 > | [[Variable\|变量]]维度与分类 | [[Construct\|理论构念]]与操作化定义 | 核心教学规程、典型测量工具与纳入案例 |
 > |---|---|---|
-> | **学习活动（Learning Activities, LA）**<br>结果变量 | 学习者在探究过程中实际执行的技能操作，涵盖规划流程、生成假设、[[Design-Based Research\|设计实验]]与反思结果；成果焦点限于探究技能或调节技能。 | 依据实验观察记录、学习者口头或书面陈述、计算机日志文件计分；纳入 20 项研究（$N = 2{,}374$），代表案例见 Gijlers and De Jong (2009, 2013)、Hagemans et al. (2013)、Lorch et al. (2010, 2014)。 |
+> | **学习活动（Learning Activities, LA）**<br>结果变量 | 学习者在探究过程中实际执行的技能操作，涵盖规划流程、生成假设、设计实验与反思结果；成果焦点限于探究技能或调节技能。 | 依据实验观察记录、学习者口头或书面陈述、计算机日志文件计分；纳入 20 项研究（$N = 2{,}374$），代表案例见 Gijlers and De Jong (2009, 2013)、Hagemans et al. (2013)、Lorch et al. (2010, 2014)。 |
 > | **表现成功度（Performance Success, PS）**<br>结果变量 | 学习者在探究过程中实际达成的任务产出质量，成果焦点均指向学习者在任务中展现的领域知识。 | 典型指标包括有效推论数量、概念图质量、正确完成任务比例；纳入 17 项研究（$N = 1{,}019$），代表案例见 Davis (2000)、Manlove et al. (2006, 2007)、Mulder et al. (2011, 2012)。 |
 > | **学习成果（Learning Outcomes, LO）**<br>结果变量 | 探究结束后立即或短期内施测的习得结果，成果焦点涵盖探究技能、调节技能或领域知识。 | 采用后测、标准任务、访谈或问卷评估，优先使用增益分数计算效应量；纳入 60 项研究（$N = 5{,}629$），代表案例见 Chen and Klahr (1999)、Moreno (2004)、Zohar and Ben David (2008)。 |
 > | **指导类型：过程约束（Process Constraints）**<br>调节变量（具体性 1 级） | 具体性最低；不给显性操作指示，通过限制任务综合性将复杂探究拆分为可管理的子任务。 | 如模型递进（model progression）、分步增加待考察元素、仿真保真度或可控特征；案例见 Swaak et al. (1998)、Mulder et al. (2011, 2012)、Lazonder and Kamp (2012)。 |
@@ -236,7 +230,7 @@ issuing_organization: ""
 > | 综述／元分析 | 覆盖范围与比较基准 | 核心量化或定性发现 | 局限与未解缺口 |
 > |---|---|---|---|
 > | Bittinger (1968); Hermann (1969) | 早期发现／探究学习对比讲授法 | 探究在知识迁移上优势最显著（讲授法在保持上常占优）；实验室与常规课堂均有效，但常规课堂效应较弱；部分研究内比较显示适度指导优于低指导。 | 跨研究指导数量与类型差异极大，缺乏统计合成与类型划分。 |
-> | T. De Jong and Van Joolingen (1998) | 科学领域计算机模拟探究综述 | 附加教学措施的模拟优于无指导模拟；三类有效措施为探究中提供领域信息、提供结构化任务[[Homework\|作业]]、通过模型递进约束[[Task Complexity\|任务复杂度]]。 | 限于计算机模拟环境，未作量化效应合并。 |
+> | T. De Jong and Van Joolingen (1998) | 科学领域计算机模拟探究综述 | 附加教学措施的模拟优于无指导模拟；三类有效措施为探究中提供领域信息、提供结构化任务作业、通过模型递进约束[[Task Complexity\|任务复杂度]]。 | 限于计算机模拟环境，未作量化效应合并。 |
 > | T. De Jong et al. (2013) | 实体实验对比技术增强探究（模拟／在线实验室） | 在概念知识习得上，实体材料调查与计算机模拟或在线实验室调查具有同等有效性，提示模拟指导优势可推广至其他教学情境。 | 未检验不同具体性指导的相对效应。 |
 > | D’Angelo et al. (2014) | 科学、技术、工程与数学（Science, Technology, Engineering, and Mathematics, [[STEM Education\|STEM]]）模拟探究元分析 | 模拟优于非模拟教学（$d = 0.62$），但对学习活动无显著影响（$d = 0.26$）；附加指导促进学习成果（$d = 0.49$）与探究技能（$d = 0.41$），且独立于指导类型；五年级生未能从模拟指导中获益而年长者获益，且数学领域指导无效、科学领域显著有效。 | 非模拟组涵盖“其他某种教学处理”，易将模拟效应与教学法混淆；限于模拟环境且指导归类偏事后。 |
 > | Alfieri et al. (2011) | 跨领域无指导／指导发现对比显性教学 | 无指导或最小指导探究显著劣于显性教学（$d = -0.38$）；辅以充分指导的探究则显著优于显性教学（$d = 0.30$）。 | 聚焦探究与讲授的方法间对比，未按理论维度细分探究内部指导类型。 |
@@ -245,7 +239,7 @@ issuing_organization: ""
 
 > [!case] 既有实证研究中的术语混乱与跨龄单指导错配案例
 > - **重结果轻过程导致机制黑箱** 多数实证研究仅凭事后知识后测推断指导效果，极少像 Burns and Vollmeyer (2002)、Chinn and Malhotra (2002a)、Lazonder et al. (2010) 或 Toth et al. (2000) 那样同步测量探究过程与事后成果，难以直接检验指导是否按预期促进了推理活动。
-> - **异名同指与同名异指引发无谓争论** 部分[[Research Utilization|研究使用]]无法传达指导实质的名称，如系统科学教学（Samarapungavan et al., 2008）、信息小贴士（Hulshof & De Jong, 2006）与机制线索（Kaplan & Black, 2003）。同一项提醒学生使用变量控制策略的指导，在不同[[Document|文献]]中分别被称为机制线索（Kaplan & Black, 2003）、提示（Marschner et al., 2012）、启发法（Veermans et al., 2006）与暗示（Rey, 2011）。反过来，Puntambekar and Hubscher (2005) 指出脚手架一词被泛化用于缺乏持续诊断、动态校准与渐隐特征的支持工具，导致操作定义缺失并引发不必要的学术分歧（Klahr, 2013）。
+> - **异名同指与同名异指引发无谓争论** 部分研究使用无法传达指导实质的名称，如系统科学教学（Samarapungavan et al., 2008）、信息小贴士（Hulshof & De Jong, 2006）与机制线索（Kaplan & Black, 2003）。同一项提醒学生使用变量控制策略的指导，在不同[[Document|文献]]中分别被称为机制线索（Kaplan & Black, 2003）、提示（Marschner et al., 2012）、启发法（Veermans et al., 2006）与暗示（Rey, 2011）。反过来，Puntambekar and Hubscher (2005) 指出脚手架一词被泛化用于缺乏持续诊断、动态校准与渐隐特征的支持工具，导致操作定义缺失并引发不必要的学术分歧（Klahr, 2013）。
 > - **指导具体性选择独立于学习者年龄** 单项研究多限于单一指导与单一年龄组，且研究者选用高具体性或低具体性指导并未依循年龄规律：变量控制策略直接讲授既成功应用于儿童（Klahr & Nigam, 2004; Varma, 2014），也同样惠及年长学习者（Sao Pedro et al., 2009）；反之，低具体性的模型递进则在儿童（White, 1993）、少年（Wichmann & Timpe, 2013）与青少年（Mulder et al., 2011）中均显现促学效果。
 
 ---
@@ -266,7 +260,7 @@ issuing_organization: ""
 > [!sub-claim] 2. 检验年龄差异须按指导具体性高低重新分类
 
 > [!warrant]- 为何改用按具体性递增的指导分类
-> 既有文献常按探究活动划分指导，例如 T. De Jong (2006) 按[[Inquiry Cycle|探究循环]]阶段、Lazonder (2014) 按三类科学推理过程、Reid et al. (2003) 区分解释性／实验性／[[Reflexivity|反思性]]支持，以及 Quintana et al. (2004) 围绕意义建构、过程管理与表达反思提出软件支架原则。这些分类虽被广泛引用，却无法直接检验低龄低[[Experiential Learning|经验学习]]者是否需要更显性指导的发展假设，因此采用 T. De Jong and Lazonder (2014) 按具体性递增排列的六类指导框架。
+> 既有文献常按探究活动划分指导，例如 T. De Jong (2006) 按[[Inquiry Cycle|探究循环]]阶段、Lazonder (2014) 按三类科学推理过程、Reid et al. (2003) 区分解释性／实验性／反思性支持，以及 Quintana et al. (2004) 围绕意义建构、过程管理与表达反思提出软件支架原则。这些分类虽被广泛引用，却无法直接检验低龄低经验学习者是否需要更显性指导的发展假设，因此采用 T. De Jong and Lazonder (2014) 按具体性递增排列的六类指导框架。
 
 > [!spectrum] 探究学习指导具体性六级谱系（T. De Jong & Lazonder, 2014）
 > **← 最低具体性（学习者主导）**　·　**最高具体性（明确示范） →**
@@ -294,8 +288,8 @@ issuing_organization: ""
 > - **过程约束（无显性指令，拆解任务复杂度）** 通过将探究组织为一系列可管理的子任务降低认知负荷，例如逐步增加学习者需考察的变量元素数量（White, 1993）、逐步提高模拟学习环境的保真度（Alessi, 1995），或逐步开放学习者可操控的系统特征数量（Rieber & Parmley, 1995）。
 > - **状态概览（可视化状态，决策权全归学习者）** 在线协作探究中的参与度工具（Participation Tool）直观呈现小组各成员在在线讨论中的贡献量，是否据此调整参与行为完全由学生自行决定，实证表明该工具能促使沉默或低活跃学生提升参与度（Janssen et al., 2007）。
 > - **提示（定时提醒做什么，不告知怎么做）** 由教师口头给出或嵌入学习环境，在探究恰当时机触发线索，提醒学生执行特定操作（如检验变量或反思结论），但具体方法仍由学生自主调用。
-> - **启发线索（提醒做什么并建议怎么做）** 既可作为线索在预设探究节点弹出（Lee & Chen, 2009）或依学生操作自适应触发（Veermans et al., 2006），也可在探究开始前以一系列结构化任务作业或学生工作表上的过程指南形式完整提供（De Vries et al., 2008; Njoo & De Jong, 1993）。
-> - **脚手架（接管困难环节，短期探究可合理省略渐隐）** 呼应[[Lev Vygotsky|维果茨基]]（Vygotsky, 1978）的[[Zone of Proximal Development|最近发展区]]理念，通过专用工具解释、结构化或简化高难度操作；在短期探究中因探究技能发展缓慢，往往且合理地不设置渐隐环节。典型案例如 Go-Lab 在线实验室联邦环境（T. De Jong et al., 2014），针对小学、初中与高中学习者在提出研究问题、生成假设与设计实验等关键阶段分别内置专用支架应用。
+> - **启发线索（提醒做什么并建议怎么做）** 既可作为线索在预设探究节点弹出（Lee & Chen, 2009）或依学生操作自适应触发（Veermans et al., 2006），也可在探究开始前以一系列结构化任务[[Homework|作业]]或学生工作表上的过程指南形式完整提供（De Vries et al., 2008; Njoo & De Jong, 1993）。
+> - **脚手架（接管困难环节，短期探究可合理省略渐隐）** 呼应[[Lev Vygotsky|维果茨基]]（Vygotsky, 1978）的[[Zone of Proximal Development|最近发展区]]理念，通过专用工具解释、结构化或简化高难度操作；在短期探究中因探究技能发展缓慢，往往且合理地不设置渐隐环节。典型案例如 Go-Lab 在线实验室联邦环境（T. De Jong et al., 2014），针对小学、初中与高中学习者在提出研究问题、生成假设与[[Design-Based Research|设计实验]]等关键阶段分别内置专用支架应用。
 > - **解释（最具体，支持前置训练或即时嵌入）** 区别于其他五类指导，解释可在探究前作为简短准备性训练提供，也可在探究中即时提供。最具代表性的案例是克拉尔团队开发的[[Control of Variables Strategy|变量控制策略]]直接教学（Klahr & Li, 2005）：通过简短的教师示范讲解、样例剖析与引导练习，不仅大幅提升儿童设计无混淆实验的能力，且促学效果在教学后 3 年仍持续保持（Strand-Cary & Klahr, 2008）；该原理后续被转化为嵌入式软件导师，在学生探究过程中即时推送变量控制讲解（Siler et al., 2009）。
 
 ---
@@ -365,7 +359,7 @@ issuing_organization: ""
 > | **提示 vs. 状态概览与过程约束之和** | 0.25 | .401 | 效能无显著差异 |
 > | **状态概览 vs. 过程约束** | 2.01 | .023 | 状态概览显著弱于过程约束 |
 
-> [!result-reading]- 表现成功度结果解读与组内[[Homophily|同质性]]
+> [!result-reading]- 表现成功度结果解读与组内同质性
 > 17 项研究显示，有指导组在探究产出物质量上领先无指导组逾半个标准差（$z = 7.30, p < .001$；Rosenthal 失安全数 $N_{\text{fs}} = 753$）。经 Hochberg 多重比较校正后，发表类型与时长不显著，两项调节变量显著：随机实验效应量（$d = 0.94$）接近准实验（$d = 0.54$）的两倍（$I^2 = 83.08\%$，按 Higgins et al., 2003 属高真实变异），提示方法学质量是效应分化的重要来源；指导类型亦显著调节效应量（$I^2 = 65.13\%$，属中等真实变异），且更高具体性与更大效应呈显著正相关（$r = .53, p = .030$）。组内同质性检验不显著（$Q_w(11) = 15.42, p = .164$），说明同类指导对儿童、少年与青少年探究产出的促进效果一致。
 
 > [!sub-claim] 3. 六类指导在事后测验上效果相当，且更利于习得探究技能
@@ -415,7 +409,7 @@ issuing_organization: ""
 > [!sub-claim] 2. 各年龄段效果相近，或因实验已按年龄调低任务难度
 
 > [!tension] 为何儿童、少年与青少年从各类指导中的获益无显著差异
-> - **普遍适用解释（蓝方）** 除学习活动存在显著组内[[Heterogeneity|异质性]]但样本不足以确证外，表现成功度与学习成果的组内同质性检验均表明，不同年龄段从高、低具体性指导中获得的收益相近，低龄低技能学习者已能有效利用低具体性支持，年长高熟练学习者同样受益于脚手架与解释。
+> - **普遍适用解释（蓝方）** 除学习活动存在显著组内[[Heterogeneity|异质性]]但样本不足以确证外，表现成功度与学习成果的组内[[Homophily|同质性]]检验均表明，不同年龄段从高、低具体性指导中获得的收益相近，低龄低技能学习者已能有效利用低具体性支持，年长高熟练学习者同样受益于脚手架与解释。
 > - **任务难度适配混淆解释（红方）** 实证研究者在设计实验时通常会针对目标年龄组调整探究任务难度，使低龄学生面对较简单任务、高龄学生面对较复杂任务，从而在跨研究层面抵消了年龄间的推理能力差距。要剥离这一混淆，亟需开展跨年龄同任务随机实验，让不同年龄段参与者完成完全相同的探究任务并[[Random Assignment|随机分配]]至有指导或无指导条件（Penner & Klahr, 1996; Schauble, 1996; Tschirgi, 1980; Veenman et al., 2004）。
 
 > [!sub-claim] 3. 短期课也能测出真实效果，数学与期刊等级均不影响结论
@@ -441,7 +435,7 @@ issuing_organization: ""
 
 > [!example] 面向日常促学、竞赛展示与跨学段课堂的指导选型案例
 > - **日常数理课堂：以低具体性指导保留真实探究空间** 凡开展探究教学（不论单节微探究还是跨多课时的综合项目）均须提供指导，但日常促学不必事无巨细。例如，数学教师无需逐步指令学生完成数学建模的每一个环节，提供传达各阶段要点的启发线索通常即已足够；小学科学教师既可在探究前教授实验设计基础（解释），也可通过在探究中逐一引入待考察变量（过程约束）达到同等的技能促学效果。此类设计有助于构建贴近[[Authentic Science Practices|真实科学实践]]的学校探究任务（Chinn & Malhotra, 2002b），使低龄儿童也能理解科学调查的方法与[[Epistemology|认识论]]。
-> - **高表现目标场景：采用高具体性解释以最大化产出质量** 教学目标若要求学生产出高质量探究成果（例如面向家长的[[Science Programs|科学项目]]展示，或提交全国科学竞赛的学生作品），则宜采用高具体性指导；效应量模式提示，对尚未掌握的探究技能作完整解释，在提升即时任务产出质量上最具优势。
+> - **高表现目标场景：采用高具体性解释以最大化产出质量** 教学目标若要求学生产出高质量探究成果（例如面向家长的科学项目展示，或提交全国科学竞赛的学生作品），则宜采用高具体性指导；效应量模式提示，对尚未掌握的探究技能作完整解释，在提升即时任务产出质量上最具优势。
 > - **跨学段灵活选型：以先验知识与班级条件替代年龄标准** 由于儿童、少年与青少年间不存在一致的指导类型差异，教师无需以学生年龄决定具体性层级，而应依据主题先验知识、探究技能熟悉度与师生比综合权衡。因此，小学教师完全可向儿童提供简明提示而不必冗长讲解，初高中教师也可在探究伊始通过明确指令或微型讲授支持青少年。
 
 ---
@@ -474,12 +468,12 @@ issuing_organization: ""
 > [!citation-card] 强指导未必等于讲得越细越好
 > 工作样例属于解释，过程工作表属于启发线索，两者详略程度不同，却在学习成果和任务表现上都收效相近。这说明强指导未必等于讲得越细越好，指导的频率与持续时间等因素，或许才是减轻探究学习工作记忆负担的关键。
 >
-> *The results of the meta-analyses confirm that even though worked examples and process worksheets differ in specificity—they would be classified as explanations and heuristics, respectively—both would yield similar positive effects on learning and performance. This suggests that “strong guidance” does not necessarily mean “specific guidance;” other [[Dimensions|dimensions]] such as the frequency and duration of the guidance might be more imperative to help reduce the demands of inquiry-based learning on working memory.*
+> *The results of the meta-analyses confirm that even though worked examples and process worksheets differ in specificity—they would be classified as explanations and heuristics, respectively—both would yield similar positive effects on learning and performance. This suggests that “strong guidance” does not necessarily mean “specific guidance;” other dimensions such as the frequency and duration of the guidance might be more imperative to help reduce the demands of inquiry-based learning on working memory.*
 
 > [!citation-card] 挑选指导方式不必看学生年龄
 > 教师挑选指导方式时，不必把学生年龄当成硬杠杠。既然各年龄段的效果没有明显差别，教师更应根据学生对课题的已有知识、对探究技能的熟悉程度以及班级师生比来灵活选择。
 >
-> *Finally, teachers do not have to take the age of their students into [[Accounts|account]] in selecting a particular type of guidance. ... In absence of any consistent age-related differences, teachers can base their choice of guidance on other factors such as the learners’ topical knowledge or [[Familiarization|familiarity]] with the inquiry skills, and the teacher–student ratio.*
+> *Finally, teachers do not have to take the age of their students into account in selecting a particular type of guidance. ... In absence of any consistent age-related differences, teachers can base their choice of guidance on other factors such as the learners’ topical knowledge or familiarity with the inquiry skills, and the teacher–student ratio.*
 
 ---
 

@@ -9,7 +9,7 @@ aliases:
 summary: "指将脑科学与认知神经科学关于大脑运作机制的实验室假说、片断发现或微观物理过程，过度推论、简化或曲解为指导宏观教育政策、课堂教学干预与学习评价的伪科学观念与技术主义迷思。"
 type: concept
 domain: "learning-science-cognitive-science"
-related_count: 23
+related_count: 24
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -20,6 +20,7 @@ tags:
   - educational-philosophy
   - learning-sciences
 related_concepts:
+  - "[[Learning Outcomes]]"
   - "[[Positivism]]"
   - "[[Epistemology]]"
   - "[[Scientific Method]]"
@@ -52,7 +53,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-18
-updated: 2026-11-03
+updated: 2026-12-05
 ---
 
 ---
@@ -61,7 +62,7 @@ updated: 2026-11-03
 > **神经神话**指在教育理论、政策制定与教学实践中，通过对神经生物学和认知神经科学研究成果的过度推论、断章取义或技术主义包装，所形成的一系列缺乏可靠因果证据支撑的信念、干预方案与评价程序；其核心在于混淆了微观物理机制与生活世界存在体验的范畴界限，企图在神经元突触连接中确立能够完全解释并调控宏观复杂教育过程的单一公分母。[[Argument_Larsen_2019_EducSci|(Larsen, 2019, pp. 4–6)]]
 
 > [!concept-lens] 概念透镜
-> - **含义** 指向教育研究与政策中将微观脑神经生理数据直接等同于宏观学习成果的技术还原论谬误。
+> - **含义** 指向教育研究与政策中将微观脑神经生理数据直接等同于宏观[[Learning Outcomes|学习成果]]的技术还原论谬误。
 > - **用途** 帮助研究者识别商业炒作、伪科学脑开发项目，以及[[Positivism|实证主义范式]]中将复杂身心成长简化为神经数据指标的盲目倾向。
 > - **边界** 神经神话聚焦于无凭据的过度概括与[[Epistemology|认识论]]跨层级误推，并不否定严谨认知神经科学在揭示脑结构与感官神经基础上的[[Scientific Method|经验科学]]价值。
 

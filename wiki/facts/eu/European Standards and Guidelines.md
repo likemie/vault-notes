@@ -11,7 +11,7 @@ subtype: policy
 region: eu
 fact_region: "eu"
 fact_kind: "policy"
-fact_related_count: 24
+fact_related_count: 25
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dbeafe"
@@ -26,6 +26,7 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Professional Judgment]]"
   - "[[Peer Pressure]]"
+  - "[[Learning Outcomes]]"
   - "[[Feedback]]"
   - "[[Commensuration]]"
   - "[[Critical Thinking]]"
@@ -55,7 +56,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-08-27
-updated: 2026-11-02
+updated: 2026-12-05
 ---
 
 ---
@@ -81,7 +82,7 @@ updated: 2026-11-02
 > - **约束与转化机制** 采用“适度模糊性”（Studied Ambiguity）设计原则，设定宏观原则而不规定微观技术操作细节，允许各国保持体制多样性；同时借助准法律效力，外部机构是否合规由独立专家评估并经 EQAR 注册委员会审核，不合规者将被拒绝注册或移出名录，形成强大的[[Peer Pressure|同侪压力]]与声誉规制。[[Argument_Grek_2024_EERJ|(Grek & Russell, 2024, pp. 221–223)]]
 
 > [!citation-card] ESG 标准 1.3 论以学生为中心的教学与考核
-> 高校应确保课程交付能够激励学生在创造学习过程中发挥积极作用，且学生考核能切实反映这种取向。考核方法与评分准则必须事先公开；考核应全面检验预期学习成果的达成度，并为学生提供形成性反馈以支持后续学习。[[Argument_Bouckaert_2023_OECD|(Bouckaert, 2023, pp. 7–9)]]
+> 高校应确保课程交付能够激励学生在创造学习过程中发挥积极作用，且学生考核能切实反映这种取向。考核方法与评分准则必须事先公开；考核应全面检验预期[[Learning Outcomes|学习成果]]的达成度，并为学生提供形成性反馈以支持后续学习。[[Argument_Bouckaert_2023_OECD|(Bouckaert, 2023, pp. 7–9)]]
 >
 > *Institutions should ensure that the programmes are delivered in a way that encourages students to take an active role in creating the learning process, and that the assessment of students reflects this approach. Assessment criteria and methods are published in advance; assessment allows students to demonstrate the extent to which the intended learning outcomes have been achieved; students are given [[Feedback|feedback]] on their performance.*
 

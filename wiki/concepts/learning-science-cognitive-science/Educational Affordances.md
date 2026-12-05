@@ -10,7 +10,7 @@ aliases:
 summary: "源自生态心理学与教育技术学的核心构念，指技术工具在特定教学情境中与学习者及任务环境交互时所展现出的、可被感知并支持特定认知与教学行动的客观使能属性。"
 type: concept
 domain: "learning-science-cognitive-science"
-related_count: 40
+related_count: 42
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -24,6 +24,7 @@ related_concepts:
   - "[[Emergence]]"
   - "[[Metacognition]]"
   - "[[Construct]]"
+  - "[[Instructional Design]]"
   - "[[Creativity]]"
   - "[[Brainstorming]]"
   - "[[Divergent Thinking]]"
@@ -38,6 +39,7 @@ related_concepts:
   - "[[Determinism]]"
   - "[[Structured Teaching]]"
   - "[[Reflexivity]]"
+  - "[[Learning Outcomes]]"
   - "[[Epistemic Dependence]]"
   - "[[Epistemology]]"
   - "[[Evaluative Judgement]]"
@@ -69,7 +71,7 @@ related_facts:
 confidence: high
 status: active
 created: 2026-09-02
-updated: 2026-11-03
+updated: 2026-12-05
 ---
 
 （教育技术可供性 / 可供性）
@@ -81,7 +83,7 @@ updated: 2026-11-03
 
 > [!concept-lens] 概念透镜
 > - **含义** 可供性有别于技术工具孤立固有的物理属性，也是**工具、学习者与任务情境三者之间动态交互的关系性[[Construct\|构念]]**，有别于完全取决于使用者主观想象的心理产物。
-> - **用途** 为评估教育技术的有效性提供系统的[[Analytic Framework\|分析框架]]，解释为什么同一技术在不同教学设计与学生群体中会释放出截然不同的认知效果。
+> - **用途** 为评估教育技术的有效性提供系统的[[Analytic Framework\|分析框架]]，解释为什么同一技术在不同[[Instructional Design|教学设计]]与学生群体中会释放出截然不同的认知效果。
 > - **边界** 区分“潜在技术可供性（Potential Affordances）”与“实际实现的教学可供性（Realized Affordances）”——唯有在适切的教学法与任务支架匹配下，技术潜力才能转化为高阶心智增益。
 
 > [!citation-card] 可供性与限制的双重视角框架
@@ -159,7 +161,7 @@ updated: 2026-11-03
 > **教学干预与可供性兑现** 确立教学设计在转化技术可供性中的决定性地位。
 
 > [!claim] Bower (2008); [[Argument_Li_2026_CEAI\|Li et al. (2026)]]
-> **支架对可供性转化的决定作用** 潜在的技术可供性唯有在[[Structured Teaching\|结构化教学]]框架（如探究导向提示词设计、[[Reflexivity\|反思性]]日志、辩护答辩）的引导下，才能转化为促进批判性与创造性思维的实际学习成果；非结构化的工具主义使用则必然滑向[[Cognitive Offloading\|认知卸载]]与思维退化。[[Argument_Li_2026_CEAI\|(Bower, 2008; Li et al., 2026, pp. 10–13)]]
+> **支架对可供性转化的决定作用** 潜在的技术可供性唯有在[[Structured Teaching\|结构化教学]]框架（如探究导向提示词设计、[[Reflexivity\|反思性]]日志、辩护答辩）的引导下，才能转化为促进批判性与创造性思维的实际[[Learning Outcomes|学习成果]]；非结构化的工具主义使用则必然滑向[[Cognitive Offloading\|认知卸载]]与思维退化。[[Argument_Li_2026_CEAI\|(Bower, 2008; Li et al., 2026, pp. 10–13)]]
 
 ---
 

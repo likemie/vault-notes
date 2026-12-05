@@ -8,7 +8,7 @@ aliases:
 summary: "个体在目标导向活动中主动调节注意、情绪与冲动反应以实现长远目标的非认知心理能力。在学习科学中，它构成了元认知调节与社会情感能力的底层基础，表现为反应抑制、情绪稳定与任务切换，对学业持久性与课堂适应具有关键支撑作用。"
 type: concept
 domain: "learning-science-cognitive-science"
-related_count: 50
+related_count: 52
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -36,12 +36,14 @@ related_concepts:
   - "[[Working Memory]]"
   - "[[Cognitive Flexibility]]"
   - "[[Lifelong Learning]]"
+  - "[[Learning Outcomes]]"
   - "[[Higher-Order Thinking Skills]]"
   - "[[Predictive Validity]]"
   - "[[Hawthorne Effect]]"
   - "[[Construct Validity]]"
   - "[[Scientific Mobility]]"
   - "[[Scaffolding]]"
+  - "[[Instructional Design]]"
   - "[[Construct]]"
   - "[[Social-Emotional Learning]]"
   - "[[Cognitive Shifting]]"
@@ -80,7 +82,7 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-05-06'
-updated: 2026-11-19
+updated: 2026-12-05
 ---
 
 （自我控制）
@@ -156,7 +158,7 @@ updated: 2026-11-19
 ---
 
 > [!concept-proposition] 命题一｜自我控制是支撑[[Metacognition|元认知]]策略与高阶[[Academic Achievement|学业成就]]的非认知基石
-> **学习成果的非认知机制传导** 探讨自我控制如何从底层[[Inhibitory Control\|抑制控制]]与延迟满足出发，为高阶认知策略的调用与长周期学业成功提供不可或缺的心智保障。
+> **[[Learning Outcomes|学习成果]]的非认知机制传导** 探讨自我控制如何从底层[[Inhibitory Control\|抑制控制]]与延迟满足出发，为高阶认知策略的调用与长周期学业成功提供不可或缺的心智保障。
 
 > [!claim] [[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald and Nevill (2021, p. 54)]]; Higgins et al. (2015)
 > **非认知对学业增益的底层支撑** 自我控制是学生调用高阶[[Learning Strategies|学习策略]]的先决条件，有别于孤立的品格表现。在英国[[Education Endowment Foundation\|教育捐赠基金会]]（EEF）的实证证据体系中，自我控制与自我调节构成了教学与学习工具箱中“[[Metacognition\|元认知]]与自我调节”（Metacognition and Self-regulation）策略的核心基底，能够为中小学学童带来平均 7 个月的额外学业进展（$+7$ months progress）。当学生能够有效抵御即时诱惑并维持任务注意时，[[Higher-Order Thinking Skills\|高阶思维]]与探究活动才能在课堂中持续展开。
@@ -178,7 +180,7 @@ updated: 2026-11-19
 ---
 
 > [!concept-proposition] 命题三｜自我控制具备高度情境可塑性与习得性资源属性，其[[Scientific Mobility|学术迁移]]依赖显性[[Scaffolding|教学支架]]
-> **自控力的干预可塑性与生态化教学设计** 探讨自我控制究竟是固定的特质性人格倾向，还是可通过后天针对性支架教学进行系统培育的技能库。
+> **自控力的干预可塑性与生态化[[Instructional Design|教学设计]]** 探讨自我控制究竟是固定的特质性人格倾向，还是可通过后天针对性支架教学进行系统培育的技能库。
 
 > [!claim] [[Argument_Creswell_2022_SAGE\|Creswell and Creswell (2022, pp. 69–70)]]; Rosenbaum (1990)
 > **习得性资源感的可训练属性** 自我控制理论（Theory of Self-control）打破了将自律视为先天意志力的教条假说，将其确立为个体在后天互动中逐步积累的“习得性资源感”（Learned Resourcefulness）。这一[[Construct\|构念]]包含三大可习得技能：监控内部生理与情绪唤醒、运用认知重构平抑焦虑、以及通过自我对话与分步奖励维持长远目标。这意味着学校教学能够通过系统的策略训练有效提升学生的自我控制效能。

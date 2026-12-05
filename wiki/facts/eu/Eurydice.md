@@ -10,9 +10,9 @@ subtype: organization
 region: eu
 fact_region: "eu"
 fact_kind: "organization"
-fact_related_count: 29
-fact_related_level: 2
-fact_related_stars: "⭐⭐"
+fact_related_count: 32
+fact_related_level: 3
+fact_related_stars: "💎"
 fact_related_color: "#dcfce7"
 org_type: "超国家教育信息与政策分析网络"
 headquarters: "比利时布鲁塞尔"
@@ -46,13 +46,16 @@ related_instruments: []
 related_persons:
   - "[[Sotiria Grek]]"
 related_facts:
+  - "[[European Education]]"
   - "[[EU]]"
+  - "[[Council of Europe]]"
   - "[[Erasmus Programme]]"
   - "[[Lisbon Strategy]]"
   - "[[OECD]]"
   - "[[UOE Data Collection]]"
   - "[[International Indicators of Education Systems]]"
   - "[[European Commission]]"
+  - "[[International Standard Classification of Education]]"
   - "[[Education in Europe]]"
   - "[[PISA]]"
   - "[[UNESCO]]"
@@ -63,13 +66,13 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-21
-updated: 2026-11-11
+updated: 2026-12-05
 ---
 
 ---
 
 > [!claim] 核心定位
-> 欧洲教育信息网络（Eurydice Network）是[[EU|欧洲联盟]]（European Union, EU）于 1980 年设立的官方超国家教育合作网络与政策信息交换机制，由欧洲委员会教育、视听及文化执行署（EACEA）统筹协调，旨在为欧洲决策者提供成员国教育体系、政策法规与结构演变的权威比较证据。在超国家教育治理中，该网络坚持立足成员国体制的文化[[Heterogeneity|异质性]]与制度多样性，构成了抗衡单纯量化指标排名的重要制度屏障。[[Argument_Grek_2009_JEdPolicy|(Grek, 2009, pp. 32–34)]]; [[Argument_Pellegrini_2021_ECNUROE|(Pellegrini & Vivanet, 2021, pp. 26–31)]]
+> [[European Education|欧洲教育]]信息网络（Eurydice Network）是[[EU|欧洲联盟]]（European Union, EU）于 1980 年设立的官方超国家教育合作网络与政策信息交换机制，由[[Council of Europe|欧洲委员会]]教育、视听及文化执行署（EACEA）统筹协调，旨在为欧洲决策者提供成员国教育体系、政策法规与结构演变的权威比较证据。在超国家教育治理中，该网络坚持立足成员国体制的文化[[Heterogeneity|异质性]]与制度多样性，构成了抗衡单纯量化指标排名的重要制度屏障。[[Argument_Grek_2009_JEdPolicy|(Grek, 2009, pp. 32–34)]]; [[Argument_Pellegrini_2021_ECNUROE|(Pellegrini & Vivanet, 2021, pp. 26–31)]]
 
 > [!org-context] 机构背景
 > - **成立时间 / 创设背景** 1980 年由欧洲共同体成员国教育部长理事会决议设立，回应主权移交初期成员国增进彼此教育制度透明度与相互理解的需求。[[Argument_Pellegrini_2021_ECNUROE|(Pellegrini & Vivanet, 2021, p. 28)]]
@@ -111,7 +114,7 @@ updated: 2026-11-11
 > [!pathways] 业务运行机制
 > - **议程设置** 依据欧洲理事会战略决议及[[European Commission|欧盟委员会]]年度工作重点，经各成员国教育部协商确定跨国比较的优先专题。
 > - **研究与开发** 欧洲单元拟定标准化比较矩阵，由国家单元依据法定[[Document|文献]]与行政记录填报，经交互核对与定性交叉校验形成全欧报告。
-> - **质量控制与透明度** 所有比较术语与分类标准严格对接[[International Education|国际教育]]标准分类法（ISCED），报告草案须经各成员国政府官方代表逐条签字确证后方予发布。
+> - **质量控制与透明度** 所有比较术语与分类标准严格对接[[International Education|国际教育]]标准分类法（[[International Standard Classification of Education|ISCED]]），报告草案须经各成员国政府官方代表逐条签字确证后方予发布。
 
 ---
 

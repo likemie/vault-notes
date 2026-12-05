@@ -12,9 +12,9 @@ subtype: program
 region: global
 fact_region: "global"
 fact_kind: "program"
-fact_related_count: 28
-fact_related_level: 2
-fact_related_stars: "⭐⭐"
+fact_related_count: 30
+fact_related_level: 3
+fact_related_stars: "💎"
 fact_related_color: "#ede9fe"
 period: "1998–至今"
 initiator_organization: "World Bank"
@@ -28,7 +28,9 @@ tags:
 related_concepts:
   - "[[Transnational Education]]"
   - "[[Academic Achievement]]"
+  - "[[Regionness]]"
   - "[[Educational Level]]"
+  - "[[Learning Outcomes]]"
   - "[[Performance Indicators]]"
   - "[[Discourse]]"
   - "[[Heterogeneity]]"
@@ -63,7 +65,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-23
-updated: 2026-11-11
+updated: 2026-12-05
 ---
 
 # EdStats
@@ -90,8 +92,8 @@ updated: 2026-11-11
 > 该项目确立了“度量标准化与指标集约化”的数据治理假说：通过将分散异质的主权国家行政统计与多源学业测验折算进统一的技术量表，能够消解区域测验与国际测验之间的测量鸿沟，确立[[Transnational Education|跨国教育]]成就的全球统一度量衡，引导各国政策主动向国际量化基准对标。[[Argument_Zapp_2017_IJED|(Zapp, 2017, pp. 7–8)]]
 
 > [!policy-design] 方案设计
-> - **多源测验深度整合** 将高收入国家主导的国际大型测评（如[[PISA]]、[[TIMSS]]）与全球南方的区域性监测项目（如 [[SACMEQ]]、[[PASEC]]、[[LLECE]]/SERCE）进行指标编码与跨量表嫁接，打破传统区域评估的数据孤岛。[[Argument_Zapp_2017_IJED|(Zapp, 2017, p. 8)]]
-> - **五大维度指标图谱** 涵盖入学机会（Access）、教育完成（Completion）、[[Educational Level|受教育年限]]（Attainment）、学习成果（Learning）与教育公平（Equity）五大核心支柱，下辖 3,261 项具体测量参数。[[Argument_Zapp_2017_IJED|(Zapp, 2017, p. 7)]]
+> - **多源测验深度整合** 将高收入国家主导的国际大型测评（如[[PISA]]、[[TIMSS]]）与全球南方的[[Regionness|区域性]]监测项目（如 [[SACMEQ]]、[[PASEC]]、[[LLECE]]/SERCE）进行指标编码与跨量表嫁接，打破传统区域评估的数据孤岛。[[Argument_Zapp_2017_IJED|(Zapp, 2017, p. 8)]]
+> - **五大维度指标图谱** 涵盖入学机会（Access）、教育完成（Completion）、[[Educational Level|受教育年限]]（Attainment）、[[Learning Outcomes|学习成果]]（Learning）与教育公平（Equity）五大核心支柱，下辖 3,261 项具体测量参数。[[Argument_Zapp_2017_IJED|(Zapp, 2017, p. 7)]]
 > - **交互式数据建模与查询** 开发在线可视化仪表盘、学业预测模拟工具与政策雷达图，支持借款国官员自主开展跨期与跨国横向对标分析。
 > - **开放数据应用程序接口** 依循开放发展战略，提供通用 API 接口，实现与全球学术机构及各级政府管理信息系统的自动化数据交换。
 
@@ -106,7 +108,7 @@ updated: 2026-11-11
 
 > [!dev-timeline] 项目推进历程
 > - **1998–2005 — 数据库创设与基础统计汇编** 整合[[UNESCO Institute for Statistics|联合国教科文组织统计研究所]]（UIS）等传统行政数据源，建立涵盖百余国的宏观教育投入与入学率统计系统。
-> - **2005–2012 — 区域与国际学业测评大融合** 系统接入 [[PISA]]、[[TIMSS]] 等国际测验与非洲、拉美三大区域性学业评估数据，确立涵盖三千余项指标的综合实证档案。[[Argument_Zapp_2017_IJED|(Zapp, 2017, pp. 7–8)]]
+> - **2005–2012 — 区域与国际学业测评大融合** 系统接入 [[PISA]]、[[TIMSS]] 等国际测验与非洲、拉美三大[[Regionness|区域性]]学业评估数据，确立涵盖三千余项指标的综合实证档案。[[Argument_Zapp_2017_IJED|(Zapp, 2017, pp. 7–8)]]
 > - **2012–至今 — 开放数据战略与云端交互集成** 依托开放发展战略实现全库数据免费无条件开放，打通与[[Open Knowledge Repository|开放知识库]]及[[Systems Approach for Better Education Results|改善教育成果系统分析法]]（SABER）的底层数据通道。
 
 ---
@@ -130,7 +132,7 @@ updated: 2026-11-11
 
 > [!indicators] 评估指标体系
 > - **投入与覆盖指标** 收录国家与经济体总数、跟踪指标总量（3,261 项）、历史时间序列跨度（多达数十年）。
-> - **数据整合与跨平台度** 融汇国际与区域性学业测评系统数量、底层微观样本链接率。
+> - **数据整合与跨平台度** 融汇国际与[[Regionness|区域性]]学业测评系统数量、底层微观样本链接率。
 > - **全球引用与政策渗透度** 跨国学术期刊引用频次、在借贷国官方教育战略文本中的基准采纳率。
 
 > [!finding-cards] 核心实证结论

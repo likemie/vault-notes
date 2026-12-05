@@ -61,15 +61,17 @@ related_concepts:
   - "[[Homework]]"
   - "[[Primary and Secondary Documents]]"
   - "[[Critical Thinking]]"
+  - "[[Inclusive Education]]"
   - "[[Brainstorming]]"
   - "[[Science Capital]]"
   - "[[Socioeconomic Status]]"
   - "[[Authentic Science Practices]]"
   - "[[Free School Meals]]"
-  - "[[Seed Funding]]"
+  - "[[Scientific Reasoning]]"
   - "[[Knowledge-Based Economy]]"
   - "[[Alienation]]"
   - "[[Teacher Professional Agency]]"
+  - "[[Learning Outcomes]]"
   - "[[Academic Achievement]]"
   - "[[Computational Thinking]]"
   - "[[Communities of Practice]]"
@@ -91,8 +93,6 @@ related_facts:
   - "[[RAiSE Programme]]"
   - "[[Global Campaign for Education]]"
   - "[[CREST Awards]]"
-  - "[[Institute for Research in Schools]]"
-  - "[[CERN]]"
   - "[[The Royal Society]]"
   - "[[Teacher Choices]]"
   - "[[Estonian STEM Education Model]]"
@@ -105,7 +105,7 @@ sources:
 part_of: "[[Argument_RoyalSociety_2026_ScienceForSociety]]"
 status: draft
 created: 2026-08-22
-updated: 2026-11-15
+updated: 2026-12-05
 ---
 ---
 
@@ -196,7 +196,7 @@ updated: 2026-11-15
 > - **2. 全校协同育人范式（Whole-School Approaches）** 应对气候变化的多学科属性（Multidisciplinary Nature），超越传统单一课堂教学，通过校园低碳运行、校园生态实践区、跨学科绿色科技挑战赛，将生态文明与系统思维内化为全校育人文化。（p. 32）
 > - **3. 防范[[Cognitive Offloading\|认知外包]]的教学规制（Pedagogical Safeguards: Guarding against Cognitive Outsourcing）** 严格界定课堂与课后使用生成式 AI 的合理边界。坚决防止学生利用 LLMs 直接代写[[Homework\|作业]]而跳过对[[Primary and Secondary Documents\|一手文献]]与实验原始数据的深层研读，确保数字工具用于启发探索与反思检验，避免深层[[Critical Thinking\|批判性思维]]退化。
 > - **4. 测评体系效度重塑（Assessment Reform & Context-Based Tasks）** 针对生成式 AI 对传统纸笔记忆考试与常规作业公平性的颠覆性冲击，加快开发基于真实情境（Context-based）、多源证据评析、现场探究答辩与口头推理的综合测评方式，确保评估的信度与效度。
-> - **5. 循证数字包容与教师赋能（Evidence-Based Tech, SEND Inclusion & Teacher Capacity）** 优先引入经过严格教育实证检验的数字辅助工具，重点支持特殊教育需要与残障（Special Educational Needs and Disabilities, SEND）学生的包容性学习；依托国家教师进修网络，为教师提供前沿数据科学与 AI 教学法专项研修，夯实一线推进能力。（p. 34）
+> - **5. 循证数字包容与教师赋能（Evidence-Based Tech, SEND [[Inclusive Education|Inclusion]] & Teacher Capacity）** 优先引入经过严格教育实证检验的数字辅助工具，重点支持特殊教育需要与残障（Special Educational Needs and Disabilities, SEND）学生的包容性学习；依托国家教师进修网络，为教师提供前沿数据科学与 AI 教学法专项研修，夯实一线推进能力。（p. 34）
 
 > [!ref-table] 表1-2：数字与生态时代未来公民四大关键交叉素养框架与系统推进路径矩阵
 > | 交叉素养维度 | 核心概念内涵与认知目标 | 对应主干课程载体 | 系统推进机制与教学策略 | 典型应用与防范风险 |
@@ -241,11 +241,11 @@ updated: 2026-11-15
 
 > [!factors] 16 岁过早专门化分科的四大系统性弊端
 > - **国际体制孤立与学习宽度落差** 经合组织（OECD）绝大多数发达国家（如法国 Baccalauréat、德国 Abitur、美国高中体系及苏格兰 Highers）在 16–18 岁阶段普遍维持 5–7 门学科的学习宽度，确保数理、母语、外语、人文学科与艺术的均衡修读；而英格兰学生在 16 岁后通常仅修读 3 门 A-level，使英国成为国际基础教育体系中的显著孤例。（p. 34）
-> - **数理与人文双向知识割裂** 英格兰约 56% 的学生在 16 岁完成 GCSE 后便彻底脱离任何数学与科学学习，在数据智能时代导致超半数未来公民缺乏应对算法、公共卫生与气候议题所需的量化与科学思维；与此同时，理科方向学生过早脱离人文学科与写作训练，导致深层伦理反思、跨学科沟通与质性分析能力发育滞后。
+> - **数理与人文双向知识割裂** 英格兰约 56% 的学生在 16 岁完成 GCSE 后便彻底脱离任何数学与科学学习，在数据智能时代导致超半数未来公民缺乏应对算法、公共卫生与气候议题所需的量化与[[Scientific Reasoning|科学思维]]；与此同时，理科方向学生过早脱离人文学科与写作训练，导致深层伦理反思、跨学科沟通与质性分析能力发育滞后。
 > - **早期高风险分流与阶层流动受阻** 16 岁要求学生做出决定终身职业赛道的狭窄分科选择，在学生尚未具备成熟职业认知时过早关闭了未来转型通道；弱势家庭子女因缺乏早期科技资本与指导，在分科中往往过早脱离高收益 STEM 路径，加剧了教育与社会阶层固化。（p. 32）
 > - **智力灵活性缺失与劳动力技能错配** 狭窄专精模式培养的人才缺乏应对颠覆性技术变革的智力灵活性（Intellectual Flexibility），难以满足[[Knowledge-Based Economy\|知识经济]]与绿色转型对跨学科复合型人才的迫切需求。（p. 35）
 
-> [!policy-design] 皇家学会面向 18 岁全员宽口径跨学科教育改革蓝图
+> [!policy-design] [[The Royal Society|皇家学会]]面向 18 岁全员宽口径跨学科教育改革蓝图
 > - **十年政策演进脉络（Policy Trajectory）** 皇家学会依托《Vision》(2014)《Envision》(2022) 及《Mathematical Futures》(2023) 系列战略报告，持续倡导构建面向 18 岁所有学习者的宽口径跨学科文凭框架（Baccalaureate-style Framework），彻底打破 3 门 A-level 的狭隘传统。（pp. 34–35）
 > - **18 岁全员数理与科学核心贯通（Maths & Science for All to 18）** 确立所有学生在 18 岁前保持修读数学、数据与基础科学素养的必修机制，根据学术与技术不同发展方向提供差[[Alienation|异化]]、情境化的数理模块，支撑全民数字化决策能力。
 > - **跨学科模块广度（Interdisciplinary Breadth）** 推行涵盖自然科学、数学与计算、人文学科、现代语言与创意艺术的综合大纲，要求所有高中生修读至少 5 门学科模块，实现文理融通与复合素养储备。
@@ -270,7 +270,7 @@ updated: 2026-11-15
 > 物理、数学与计算机等学科专业师资的长期匮乏构成结构性瓶颈；必须通过增强[[Teacher Professional Agency\|教师专业自主权]]（Professional Agency）与建立贯穿职业全生命周期的学科专项持续专业发展（Continuing Professional Development, CPD）体系予以破局。（pp. 35–37）
 
 > [!warrant]- 师资短缺现状与专业赋权机制
-> - **43% 教师报告师资短缺损害学业** 2024 年科学教学调查显示，英格兰近半数科学教师明确指出专业对口师资匮乏已对学生学习成果造成直接损害。（p. 35）
+> - **43% 教师报告师资短缺损害学业** 2024 年科学教学调查显示，英格兰近半数科学教师明确指出专业对口师资匮乏已对学生[[Learning Outcomes|学习成果]]造成直接损害。（p. 35）
 > - **非专业对口授课与地域不均** 物理、计算机等学科大量由非本专业背景教师兼任，在低社会经济地位地区学校尤为严重，加剧了教育阶层不平等。
 > - **专业自主权（Professional Agency）是留任关键** 机械的自上而下考评与微观规制严重打击教师积极性；在宽广课程框架下赋予[[Teacher Choices\|教师选择]]教学法与[[Design-Based Research\|设计实验]]的自主权，能显著提升职业吸引力与留任率。（p. 36）
 

@@ -11,7 +11,7 @@ summary: "将两组连续分布标准化均值差转化为二项超越概率的�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 22
+method_related_count: 29
 method_related_level: 2
 method_related_stars: "⭐⭐"
 method_related_color: "#dcfce7"
@@ -25,30 +25,38 @@ tags:
   - field/research-methodology
 related_concepts:
   - "[[Variable]]"
-  - "[[Scale of Measurement]]"
-  - "[[Business as Usual]]"
+  - "[[Academic Achievement]]"
   - "[[Unit of Analysis]]"
-  - "[[Epistemology]]"
   - "[[Dependent Variable]]"
+  - "[[Construct Validity]]"
+  - "[[Scale of Measurement]]"
+  - "[[Causality]]"
   - "[[Visible Learning]]"
+  - "[[Floor and Ceiling Effects]]"
+  - "[[Independent Variable]]"
+  - "[[Research Question]]"
   - "[[Discourse]]"
 related_methods:
   - "[[Effect Size]]"
   - "[[Random Sampling]]"
-  - "[[Randomised Controlled Trials]]"
-  - "[[Quasi-Experimental Designs]]"
+  - "[[Effect Size Conversion]]"
   - "[[Confidence Interval]]"
   - "[[Sample Size Determination]]"
-  - "[[Effect Size Conversion]]"
-  - "[[Random Assignment]]"
+  - "[[Quasi-Experimental Designs]]"
   - "[[Meta-analysis]]"
+  - "[[Random Assignment]]"
   - "[[Standard Error]]"
-  - "[[Meta-meta-analysis]]"
 related_persons:
   - "[[John Hattie]]"
+  - "[[Christian Wolff]]"
+  - "[[Wolfgang Beywl]]"
+  - "[[Klaus Zierer]]"
+  - "[[Pierre-Jérôme Bergeron]]"
 related_arguments:
   - "[[Argument_Bergeron_2017_MJE]]"
   - "[[Argument_Beywl_Zierer_2014_TranslationAndRevision]]"
+related_facts:
+  - "[[German Translation of Visible Learning]]"
 confidence: high
 status: active
 created: '2026-10-18'
@@ -63,7 +71,7 @@ updated: 2026-12-05
 > [!method-scope] 方法范围
 > - **测量或估计对象** 两组随机抽取个体在[[Academic Achievement|学业成就]]等连续[[Variable|变量]]或有序结果上的相对超越概率，与[[Effect Size|效应量]]共同刻画组间分布差距。
 > - **问题类型** 干预组与对照组相对优势的量化比较及面向非统计专业读者的概率化转译。
-> - **分析单位** 独立[[Random Sampling|随机抽样]]所获取的实验组与对照组配对个体得分观测值。
+> - **[[Unit of Analysis|分析单位]]** 独立[[Random Sampling|随机抽样]]所获取的实验组与对照组配对个体得分观测值。
 > - **输入数据** 两组连续正态[[Dependent Variable|因变量]]的均值与标准差（或标准化均数差 $d$），或非参数情境下的两组原始个体观测样本。
 > - **输出形式** 参数估计严格落于 $(0\%, 100\%)$ 开区间内的百分比概率值（非参数估计可取 $[0\%, 100\%]$），两组无差异时基线严格等于 $50\%$。
 
@@ -74,8 +82,8 @@ updated: 2026-12-05
 
 ---
 
-> [!method-position] [[Epistemology|方法定位]]
-> - **构念效度** 将抽象标准差单位的均值差异转译为个体配对胜出概率，直观反映两组得分分布的重叠程度；但该概率仅度量相对分布位置，不包含绝对达标水平或知识掌握总量信息。
+> [!method-position] 方法定位
+> - **[[Construct Validity|构念效度]]** 将抽象标准差单位的均值差异转译为个体配对胜出概率，直观反映两组得分分布的重叠程度；但该概率仅度量相对分布位置，不包含绝对达标水平或知识掌握总量信息。
 > - **研究者判断** 需根据正态性与方差齐性诊断在参数正态映射与非参数秩次估计之间作出选择，并审慎界定对照基线与胜出方向（高分优胜或低分优胜）。
 > - **有效性标准** 严格满足累积概率值域公理（不得出现负值或超过 $100\%$ 的数值）；总体正态与方差齐性成立时参数估计效率最高，分布偏态或存在极端值时以受试者工作特征曲线下面积（Area Under Curve, AUC）等价的非参数估计保持稳健。
 > - **不声称回答的问题** 无法脱离对照组基线与[[Scale of Measurement|测量量表]]敏感度断定干预的绝对教育价值，亦不能在缺乏严格实验控制时将关联概率推断为[[Causality|因果关系]]。
@@ -88,8 +96,8 @@ updated: 2026-12-05
 > [!dev-timeline] 方法演变
 > - **1992 — McGraw 与 Wong 确立普通语言效应量公理** 提出将连续分布标准化均值差转译为随机配对超越概率的参数映射模型，确立其值域严格受限于 $(0\%, 100\%)$ 的数学边界。
 > - **2009–2012 — 教育综合普及与附录计算失误曝光** [[John Hattie|约翰·哈蒂]]在《[[Visible Learning|可见的学习]]》中以通用语言效应量（CLE）向教育界普及研究结果，但 Topphol（2012）核查其二阶汇总附录时发现多个违背概率公理的负百分比与超过 $100\%$ 的错误数值（[[Argument_Bergeron_2017_MJE|Bergeron & Rivard, 2017, p. 239]]）。
-> - **2013–2014 — 德译修订版联合哈蒂全面重校 CLE 数值** 沃尔夫冈·贝伊夫尔（Wolfgang Beywl）与克劳斯·齐勒（Klaus Zierer）在编译修订德文版《[[German Translation of Visible Learning|让学习可见]]》期间，与哈蒂协作重新核对并修正了全书全部 CLES 数值，纠正英文初版的传递与计算偏差（[[Argument_Beywl_Zierer_2014_TranslationAndRevision|Beywl & Zierer, 2014, p. 156]]）。
-> - **2017 — 统计公理审计与比较基线批判** 皮埃尔-热罗姆·伯杰龙（Pierre-Jérôme Bergeron）与莉桑娜·里瓦尔（Lysanne Rivard）系统梳理 CLES 对照基准与基线相对性问题，指出缺乏全程统计参与将导致事后修补困境（[[Argument_Bergeron_2017_MJE|Bergeron & Rivard, 2017, pp. 240, 245]]）。
+> - **2013–2014 — 德译修订版联合哈蒂全面重校 CLE 数值** [[Christian Wolff|沃尔夫]]冈·贝伊夫尔（[[Wolfgang Beywl]]）与[[Klaus Zierer|克劳斯·齐勒]]（Klaus Zierer）在编译修订德文版《[[German Translation of Visible Learning|让学习可见]]》期间，与哈蒂协作重新核对并修正了全书全部 CLES 数值，纠正英文初版的传递与计算偏差（[[Argument_Beywl_Zierer_2014_TranslationAndRevision|Beywl & Zierer, 2014, p. 156]]）。
+> - **2017 — 统计公理审计与比较基线批判** 皮埃尔-热罗姆·伯杰龙（[[Pierre-Jérôme Bergeron]]）与莉桑娜·里瓦尔（Lysanne Rivard）系统梳理 CLES 对照基准与基线相对性问题，指出缺乏全程统计参与将导致事后修补困境（[[Argument_Bergeron_2017_MJE|Bergeron & Rivard, 2017, pp. 240, 245]]）。
 
 ---
 
@@ -137,7 +145,7 @@ updated: 2026-12-05
 > - $X_{Ei}, X_{Cj}$ 分别为实验组第 $i$ 个与对照组第 $j$ 个观测值。
 > - $I(\cdot)$ 为示性函数，括号内条件成立时取 $1$，否则取 $0$。
 >
-> **数学直觉** 该估计量在数学上等价于受试者工作特征曲线下面积（Area Under Curve, AUC），仅利用观测值的相对秩次排序而不依赖正态分布与方差齐性前提，面对厚尾分布、双峰分布或天花板效应时依然稳健。
+> **数学直觉** 该估计量在数学上等价于受试者工作特征曲线下面积（Area Under Curve, AUC），仅利用观测值的相对秩次排序而不依赖正态分布与方差齐性前提，面对厚尾分布、双峰分布或[[Floor and Ceiling Effects|天花板效应]]时依然稳健。
 >
 > > [!example]- 手算示例
 > > （示例）设实验组 2 名学生得分为 $\{80, 90\}$，对照组 2 名学生得分为 $\{70, 85\}$，共构成 $2 \times 2 = 4$ 组可能配对：$(80, 70)$ 胜、$(80, 85)$ 负、$(90, 70)$ 胜、$(90, 85)$ 胜。实验组胜出次数 $U_E = 3$，因此 $\text{CLES}_{\text{nonparametric}} = 3 / 4 = 75.0\%$。
@@ -188,8 +196,8 @@ updated: 2026-12-05
 > ```
 
 > [!method-stack] 变量与诊断
-> - **数据结构** 独立双样本实验数据、[[Quasi-Experimental Designs|准实验设计]]分组测量数据，或元分析汇总的标准化均值差向量。
-> - **变量** 组别指示自变量（处理组 vs 对照组）与连续型或有序[[Dependent Variable|因变量]]得分。
+> - **数据结构** 独立双样本实验数据、[[Quasi-Experimental Designs|准实验设计]]分组测量数据，或[[Meta-analysis|元分析]]汇总的标准化均值差向量。
+> - **变量** 组别指示[[Independent Variable|自变量]]（处理组 vs 对照组）与连续型或有序[[Dependent Variable|因变量]]得分。
 > - **识别假设** 两组观测彼此独立且服从各自总体随机抽样；参数映射假定组内得分正态分布且通常假定方差齐性。
 > - **诊断与检验** 核查正态性（Q-Q 图、Shapiro-Wilk 检验）与方差齐性（Levene 检验），校验比较基准方向一致，并执行值域公理检查以防算术错误（[[Argument_Bergeron_2017_MJE|Bergeron & Rivard, 2017, pp. 239–240]]）。
 
@@ -198,7 +206,7 @@ updated: 2026-12-05
 > [!method-fit] 适用判断
 > - **适合使用** 需要向非统计学专业公众、一线中小学教师或教育行政决策者直观传达两组相对优势概率的场景（[[Argument_Bergeron_2017_MJE|Bergeron & Rivard, 2017, p. 239]]）。
 > - **谨慎使用** 原始数据呈现极端双峰或显著厚尾偏态，或两组样本方差悬殊时，应改用非参数秩次估计或异方差分母替代标准正态简化公式。
-> - **不适合使用** 试图度量绝对知识掌握量或学业达标率的研究问题，或对未控制混淆变量的非实验数据直接作出因果宣称。
+> - **不适合使用** 试图度量绝对知识掌握量或学业达标率的[[Research Question|研究问题]]，或对未控制混淆变量的非实验数据直接作出因果宣称。
 
 > [!ref-table]- 参照基准与阈值
 > | 情境 | 参照值 | 来源 |
@@ -214,7 +222,7 @@ updated: 2026-12-05
 ---
 
 > [!method-limits] 方法局限
-> - **测量与分布偏误** 参数映射严格依赖两组正态分布与方差齐性前提，显著偏态或方差不齐时将扭曲实际超越概率；且在缺乏严格[[Random Assignment|随机分配]]时无法保障[[Causality|因果推论]]成立。
+> - **测量与分布偏误** 参数映射严格依赖两组正态分布与方差齐性前提，显著偏态或方差不齐时将扭曲实际超越概率；且在缺乏严格[[Random Assignment|随机分配]]时无法保障因果推论成立。
 > - **可比边界** 数值大小与正负方向完全依附隐含比较基线，若对比基准组反转（例如将富裕对贫困反转为贫困对富裕），CLES 会由高胜出率骤变为低胜出率，跨研究比较必须核查参照组设定（[[Argument_Bergeron_2017_MJE|Bergeron & Rivard, 2017, p. 240]]）。
 > - **误用风险与极值压缩** 当 $d > 2.0$ 时 CLES 渐近逼近 $98\%–99\%$，对超高效应量之间的阶梯分化不敏感；同时缺乏全程统计质控与对照表核查时易出现违背概率公理的算术崩溃，例如《[[Visible Learning|可见的学习]]》英文初版汇总附录曾刊出负百分比与超过 $100\%$ 的无效概率（[[Argument_Bergeron_2017_MJE|Bergeron & Rivard, 2017, p. 239]]）。
 > - **补救方式** 引入专业统计人员全程介入研究设计与核算以防范罗纳德·费希尔（Ronald Fisher）所警示的事后统计尸检困境，偏态数据时改用非参数 Mann-Whitney $U$ 估计量，并建立基准对照表强制复核值域（[[Argument_Bergeron_2017_MJE|Bergeron & Rivard, 2017, p. 245]]）。例如德文版《[[German Translation of Visible Learning|让学习可见]]》编译修订团队在发现英文初版传抄与核算误差后，与[[John Hattie|哈蒂]]合作逐项重新校正了全书所有 CLE 数值（[[Argument_Beywl_Zierer_2014_TranslationAndRevision|Beywl & Zierer, 2014, p. 156]]）。

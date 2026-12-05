@@ -7,7 +7,7 @@ aliases:
 summary: "由格特·比斯塔提出的批判性哲学构念，用以诊断教育话语被以效果为中心的“学习”逻辑全面殖民的现象。该构念揭示：当教育被降维为无休止的学习过程、学习结果与效应量排名时，教师被降格为学习促进者，学生被重塑为需持续自我优化的学习客户，从而彻底遮蔽了关涉主体成人、民主公民与全人教化（Bildung）的崇高教育目的。"
 type: concept
 domain: "educational-philosophy"
-related_count: 53
+related_count: 55
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -20,6 +20,7 @@ tags:
   - theme/measurement-critique
 related_concepts:
   - "[[Discourse]]"
+  - "[[Learning Outcomes]]"
   - "[[Construct]]"
   - "[[Alienation]]"
   - "[[Neoliberalism]]"
@@ -33,6 +34,7 @@ related_concepts:
   - "[[Knowledge Production]]"
   - "[[Feedback]]"
   - "[[Bildung]]"
+  - "[[Instrumental Rationality]]"
   - "[[Pedagogical Subject]]"
   - "[[Externalization]]"
   - "[[Document]]"
@@ -80,13 +82,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-04
-updated: 2026-11-19
+updated: 2026-12-05
 ---
 
 ---
 
 > [!def] Learnification
-> **学习化（Learnification）** 是由当代荷兰教育哲学家[[Gert Biesta|格特·比斯塔]]（Gert Biesta）首创的批判性概念，指教育理论与实践[[Discourse|话语]]被以效果为中心、去价值负荷的“学习”（Learning）与“学习结果”（Learning Outcomes）逻辑全面侵蚀与重塑的现象。该[[Construct|构念]]揭示：传统教育中教师引领主体涉入客观文化传统的教育学关系，被[[Alienation|异化]]为以产出测量为中介的技术化交付过程；学生被编码为需对自身效能持续负责的学习消费者，消解了教育关涉主体成熟（Mündigkeit）、民主审议与道德解放的根本宗旨。[[Argument_Biesta_2010_SPE|(Biesta, 2010, pp. 15–20)]]; [[Argument_Larsen_2019_EducSci|(Larsen, 2019, pp. 1–3)]]
+> **学习化（Learnification）** 是由当代荷兰教育哲学家[[Gert Biesta|格特·比斯塔]]（Gert Biesta）首创的批判性概念，指教育理论与实践[[Discourse|话语]]被以效果为中心、去价值负荷的“学习”（Learning）与“学习结果”（[[Learning Outcomes]]）逻辑全面侵蚀与重塑的现象。该[[Construct|构念]]揭示：传统教育中教师引领主体涉入客观文化传统的教育学关系，被[[Alienation|异化]]为以产出测量为中介的技术化交付过程；学生被编码为需对自身效能持续负责的学习消费者，消解了教育关涉主体成熟（Mündigkeit）、民主审议与道德解放的根本宗旨。[[Argument_Biesta_2010_SPE|(Biesta, 2010, pp. 15–20)]]; [[Argument_Larsen_2019_EducSci|(Larsen, 2019, pp. 1–3)]]
 
 > [!concept-lens] 概念透镜
 > - **核心功能** 揭示当代教育改革表面上的“以学生为中心”修辞，实质上掩盖了[[Neoliberalism|新自由主义]]问责制与量化监控对教育[[The Sublime|崇高]]目的的抽离。
@@ -114,7 +116,7 @@ updated: 2026-11-19
 > | 比较维度 | 学习化（Learnification） | 传统教化（[[Bildung]]） | 可见学习（[[Visible Learning]]） | 证据为本教育（[[Evidence-Based Education\|EBE]]） |
 > |---|---|---|---|---|
 > | **本体假设** | 学习是普遍、去情境化且可量化的自适应认知活动 | 人通过融入人类精神与文化传统实现自由与成熟（Mündigkeit） | 优质教学是产生最大统计[[Effect Size\|效应量]]的透明干预方法集合 | 教育干预必须依循实证医学式的随机对照或[[Meta-analysis\|元分析]]因果证据 |
-> | **核心目的** | 最大化可测学习结果与劳动力[[Human Capital Theory\|人力资本]]效能 | 培育整全人格、道德审议力与社会文化担当 | 达成超越平均基准线（$d > 0.40$）的学业可见产出 | 寻求“什么在统计上有效”（what works）的实用工具理性 |
+> | **核心目的** | 最大化可测学习结果与劳动力[[Human Capital Theory\|人力资本]]效能 | 培育整全人格、道德审议力与社会文化担当 | 达成超越平均基准线（$d > 0.40$）的学业可见产出 | 寻求“什么在统计上有效”（what works）的实用[[Instrumental Rationality\|工具理性]] |
 > | **教师角色** | 学习促进者（Facilitator）、数据收集者与成效管理者 | 文化引路人、权威知识代表与精神对话主体 | 教学效果的评估者与干预策略校准者 | 科学实证证据的忠实执行者与干[[Pilot Testing\|预测试]]者 |
 > | **学生地位** | 需对自身效能持续负责的学习消费者与优化代理人 | 处于未成熟状态、渴望跨入文化传统的完整主体（[[Pedagogical Subject]]） | 需将思维过程完全[[Externalization\|外化]]并接受指标监控的受测客体 | 提供[[Pre-test and Post-test\|前测]]后测表现数据的试验对象 |
 > | **代表[[Document\|文献]]** | [[Argument_Biesta_2010_SPE\|Biesta (2010)]]; [[Argument_Larsen_2019_EducSci\|Larsen (2019)]] | 洪堡; 赫尔巴特; 施莱尔马赫; [[Wolfgang Klafki\|克拉夫基]] | [[John Hattie\|Hattie]] (2009, 2012); Hattie and Clarke (2019) | [[Argument_Slavin_2002_ER\|Slavin (2002)]]; Davies (1999); Goldacre (2013) |

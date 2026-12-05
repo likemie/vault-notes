@@ -23,6 +23,7 @@ related_concepts:
   - "[[Visible Learning]]"
   - "[[Bildung]]"
   - "[[Implementation Fidelity]]"
+  - "[[Teacher Effects]]"
   - "[[Evidence-Based Education]]"
   - "[[Science and Technology Studies]]"
   - "[[Transnational Education]]"
@@ -59,7 +60,6 @@ related_methods:
   - "[[Transcription in Qualitative Research]]"
   - "[[Effect Size]]"
   - "[[Classroom Observation]]"
-  - "[[Sample Size Determination]]"
   - "[[Fieldwork]]"
 related_persons:
   - "[[John Hattie]]"
@@ -79,7 +79,7 @@ related_instruments:
   - "[[Visible Classroom]]"
 status: stable
 created: '2026-05-07'
-updated: 2026-11-15
+updated: 2026-12-05
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Knudsen_2017_NordSTEP"
@@ -98,7 +98,7 @@ journal: "Nordic Journal of Studies in Educational Policy"
 > 在当代全球教育治理中，[[John Hattie|约翰·哈蒂]]（John Hattie）的《[[Visible Learning|可见的学习]]》（Visible Learning, VL）及配套商业项目 [[Visible Learning Branding and Global Influences|Visible Learningplus]] 扩散至 23 个国家，却在丹麦等具有深厚民主教养（[[Bildung]]）传统的国家遭遇持续抵制。针对这一现象，需要探究四个核心问题：第一，在跨文化跨国界传播中，项目方如何反思与处理在丹麦的本土化翻译与实施机制？第二，哈蒂如何定义可见性与学习等底层概念，这对课堂实践、儿童观与师生角色有何规范性预设？第三，在充斥海量实证研究的著述中为何极度缺乏教育理论，哈蒂如何理解证据与理论的关系？第四，在横跨学术、政策与跨国商业的复杂网络中，哈蒂如何自我界定其作为关键行动者的身份与权力界限？
 
 > [!claim] 核心主张
-> 哈蒂通过商业特许专营与高度脚本化的工作坊规程推行跨国规模化以确保[[Implementation Fidelity|实施忠实度]]，在辩白中坚持纯粹测量者与统计学家的自我定位以规避理论审查，但在概念界定与政策实践中实质依凭一套关于儿童认知进阶与教师影响的强固先验模型，折射出[[Evidence-Based Education|循证教育]]在商业扩张、技术控制与专业自主之间的深层张力。
+> 哈蒂通过商业特许专营与高度脚本化的工作坊规程推行跨国规模化以确保[[Implementation Fidelity|实施忠实度]]，在辩白中坚持纯粹测量者与统计学家的自我定位以规避理论审查，但在概念界定与政策实践中实质依凭一套关于儿童认知进阶与[[Teacher Effects|教师影响]]的强固先验模型，折射出[[Evidence-Based Education|循证教育]]在商业扩张、技术控制与专业自主之间的深层张力。
 
 > [!concept-lens] 阅读透镜
 > - **对象** 《可见的学习》跨国实施规程、核心概念、理论定位与多重职业角色，以及丹麦教育界对该项目的批判语境。

@@ -132,7 +132,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-06-13
-updated: 2026-12-01
+updated: 2026-12-05
 ---
 
 ---
@@ -221,6 +221,9 @@ updated: 2026-12-01
 
 > [!concept-proposition] 命题二｜科学探究的实践本质依赖于情境化多元方法与社会性论证建构
 > **方法[[Pluralism|多元主义]]与[[Practical Epistemology|实践认识论]]** 该维度消解“单一机械方法”的神话，将科学探究视作社会共同体内的动态建构、模型拟合与修辞论证过程。
+
+> [!claim] Berliner, D. C.
+> **科学独立于单一固定方法规程** [[David Berliner|戴维·伯林纳]]（David C. Berliner）援引理查德·费曼（Richard P. Feynman；Feynman, 1999, p. 187）、珀西·威廉斯·布里奇曼（[[Percy Williams Bridgman|Percy W. Bridgman]]；Bridgman, 1947, pp. 144–145）与彼得·梅达沃（[[Peter Medawar|Peter Medawar]]）的科学定义指出，科学活力源于不受束缚的权威质疑与放开手脚动脑筋的探究，根本不存在唯一固定的科学方法，把随机实验这一特定技术等同于科学本身混淆了科学方法与科学目标，属于背离科学精神的迷信思维；面对受情境、高阶交互与时代变迁制约的教育现象，民族志、个案研究、调查研究、时间序列、设计实验与行动研究等多元方法共同支撑学者共同体的自由辩论。[[Argument_Berliner_2002_ER|(Berliner, 2002)]]
 
 > [!claim] [[William A. Sandoval|Sandoval, W. A.]]
 > **方法多元性与[[Formal Epistemology|形式认识论]]对实践[[Epistemology|认识论]]的遮蔽** 科学探索不存在唯一且线性的标准化规程，不同领域的科学家根据对象特质综合运用实验、观察、建模与历史推演。学校科学长期将科学方法教条化为“一步步执行的实验室步骤”，这导致学生在测验中表现出极度幼稚的形式认识论，而严重遮蔽了他们在真实探究实践中所运用的复杂实践认识论决策与社会性论证能力。[[Argument_Sandoval_2005_SE|(Sandoval, 2005, pp. 634–642)]]
@@ -369,3 +372,4 @@ updated: 2026-12-01
 > - [[Argument_Wrigley_2018_BERJ|Wrigley (2018)]] — 反思[[School Effectiveness|学校效能]]研究与量化评价中过度借用实证科学方法的认识论陷阱，揭示指标驱动的评价模式对微观教育复杂性的遮蔽。
 > - [[Argument_Wecker_2016_ZfE|Wecker et al. (2016)]] — 从两级[[Fixed-Effect Model|固定效应]]数学公理推导出宏观[[Research Synthesis|证据综合]]的六项方法论要求，运用数据基础批判、内部合规批判与外部认识论批判三层次框架，实证解构《[[Visible Learning|可见的学习]]》借用科学方法外衣却违背基础计量规范引发的排名虚真，提出建设中央标准化证据数据库。
 > - [[Argument_Ertl_2006_ORE|Ertl (2006)]] — 剖析德国应对 PISA 冲击过程中，以量化可测胜任力为导向的经验科学研究对德意志人文学派普通教学论传统的范式替代历程。
+> - [[Argument_Berliner_2002_ER|Berliner (2002)]] — 援引费曼、布里奇曼与梅达沃界定科学独立于单一方法，批评 NCLB 将随机实验等同于科学，主张教育研究采用多元方法并开展自由辩论。

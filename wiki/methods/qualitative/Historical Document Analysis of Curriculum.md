@@ -7,7 +7,7 @@ summary: "通过系统分析课程文件、政府政策、媒体报道和学术�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 17
+method_related_count: 18
 method_related_level: 1
 method_related_stars: "⭐"
 method_related_color: "#dbeafe"
@@ -25,6 +25,7 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Lifelong Learning]]"
   - "[[Discourse]]"
+  - "[[Learning Outcomes]]"
   - "[[Causality]]"
   - "[[Externalization]]"
 related_theories:
@@ -45,7 +46,7 @@ related_facts:
 confidence: medium
 status: draft
 created: '2026-05-01'
-updated: 2026-10-30
+updated: 2026-12-05
 ---
 
 > [!info] 定义
@@ -77,7 +78,7 @@ updated: 2026-10-30
 > - 追踪**外部政治事件**（如抗议、法律变更）对课程的影响
 
 > [!warning] 局限性
-> - **仅限于"意图课程"** — 无法捕捉课堂实施和学生实际学习成果。[[Argument_Yan_2025_JCS\|Yan and Morris (2025)]] 承认他们的分析停留在"intended curriculum"层面（p. 491）。在 LS 案例中，这意味着论文揭示了政策制定层面的政治动力，但未能回答"LS 在 400+ 所香港中学中实际如何被教授"以及"[[Citizenship and Social Development\|CSD]] 在课堂中产生了什么教学行为"。
+> - **仅限于"意图课程"** — 无法捕捉课堂实施和学生实际[[Learning Outcomes|学习成果]]。[[Argument_Yan_2025_JCS\|Yan and Morris (2025)]] 承认他们的分析停留在"intended curriculum"层面（p. 491）。在 LS 案例中，这意味着论文揭示了政策制定层面的政治动力，但未能回答"LS 在 400+ 所香港中学中实际如何被教授"以及"[[Citizenship and Social Development\|CSD]] 在课堂中产生了什么教学行为"。
 > - **文件可及性偏差** — 当一方的声音（如教师工会）在特定时期被系统性压制时，文件记录偏向于当权者的叙述。在 LS 废除阶段，教协已被关闭、批评媒体受压，这使得废除阶段的文件证据主要由政府声明和官媒构成——"缺失的声音"本身是政治压制的结果而非方法的疏忽。
 > - **[[Causality\|因果推断]]受限** — 文件分析可以揭示叙事构建和政策论证的策略，但无法独立证明行动者的真实动机。例如：港府引用"全球化"论述推动 LS 创立——文件分析可以展示这种论述**如何被使用（[[Externalization\|外化]]策略）**，但无法确定决策者**是否真诚相信**全球化论述。动机推断需要补充访谈或[[Process Tracing|过程追踪]]方法。
 

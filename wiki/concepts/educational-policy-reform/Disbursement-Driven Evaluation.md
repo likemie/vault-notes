@@ -9,7 +9,7 @@ aliases:
 summary: "国际发展金融与超国家教育借贷中的组织评估异化机制；指多边开发银行内部将资金顺利拨付率与合同硬件投入（校舍修建、培训人数、教材分发）作为项目成功的核心乃至唯一考核指标，而系统性回避与淡化学生实际学业成果是否实质提升的制度惯性；该机制揭示了多边机构在方案设计端具备敏捷吸收前沿理念的学习能力，而在执行与评估端数十年来持续固化于合规账目核查与非学习状态的组织悖论。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 18
+related_count: 19
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -26,6 +26,7 @@ related_concepts:
   - "[[Academic Achievement]]"
   - "[[Absorptive Capacity]]"
   - "[[Bureaucracy]]"
+  - "[[Learning Outcomes]]"
   - "[[International Education]]"
   - "[[Paradigm]]"
   - "[[Learning Gain]]"
@@ -48,7 +49,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-15
-updated: 2026-11-15
+updated: 2026-12-05
 ---
 
 ---
@@ -67,7 +68,7 @@ updated: 2026-11-15
 > *Once the money is disbursed, there is a sigh of relief and few want to probe further. The next [[Skills Toward Employment and Productivity|step]], also formalized in the banks' rituals, is whether the money purchased what it was supposed to purchase. In other words, was the prescribed number of schools built? Were all the targeted teachers trained and the books purchased? This is part of the contract and is duly verified by accountants and auditors. But this is tantamount to measuring results by measuring inputs. The issue is not whether teachers have taken courses. But have they learned anything? Are the students benefiting from their increased skills? We often know that the purchased books were distributed... But are students learning more as a consequence? Loan officers and the bank [[Bureaucracy]] rarely, if ever, ask these questions. But ultimately, they are the truly relevant questions. Otherwise, why have loans if students do not benefit from them?*
 
 > [!boundary]- 概念边界
-> - **不等于 循证影响评估（Impact Evaluation / [[Randomised Controlled Trials|RCTs]]）** 影响评估旨在运用对照实验测定政策对微观学习成果的净因果效应；放贷驱动评估恰恰是规避因果检验、以行政报销单据代替成效测定的官僚惯性。[[Argument_Castro_2009_MultilateralBanks|(Castro, 2009, p. 471)]]
+> - **不等于 循证影响评估（Impact Evaluation / [[Randomised Controlled Trials|RCTs]]）** 影响评估旨在运用对照实验测定政策对微观[[Learning Outcomes|学习成果]]的净因果效应；放贷驱动评估恰恰是规避因果检验、以行政报销单据代替成效测定的官僚惯性。[[Argument_Castro_2009_MultilateralBanks|(Castro, 2009, p. 471)]]
 > - **不等于 纯粹的会计审计（Financial Auditing）** 会计审计的合法职责本就是防止贪腐与查验资金流向；放贷驱动评估的异化在于，银行管理层将这种财务合规直接偷换为对教育发展成效的终极判断。[[Argument_Castro_2009_MultilateralBanks|(Castro, 2009, p. 470)]]
 > - **不等于 绩效问责制（Accountability by Results）** 绩效问责以结果为导向；放贷驱动评估在实践中恰恰演变为“重投入、轻产出、无视学习成效”的形式主义流程。
 

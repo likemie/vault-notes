@@ -11,7 +11,7 @@ subtype: policy
 region: multi
 fact_region: "multi"
 fact_kind: "policy"
-fact_related_count: 43
+fact_related_count: 46
 fact_related_level: 4
 fact_related_stars: "💎⭐"
 fact_related_color: "#dbeafe"
@@ -28,9 +28,11 @@ related_concepts:
   - "[[Study Abroad]]"
   - "[[Scientific Mobility]]"
   - "[[ASEAN Way]]"
+  - "[[Principle of Non-Interference]]"
   - "[[Opportunistic Collaboration]]"
   - "[[Research Universities]]"
   - "[[Student Mobility]]"
+  - "[[Learning Outcomes]]"
   - "[[People-to-People Connectivity]]"
   - "[[State Educational Sovereignty]]"
   - "[[Multiplicity]]"
@@ -63,10 +65,11 @@ related_facts:
   - "[[ASEAN University Network]]"
   - "[[ASEAN Economic Community]]"
   - "[[ASEAN Credit Transfer System]]"
+  - "[[AIMS Programme]]"
+  - "[[ASEAN Qualifications Reference Framework]]"
   - "[[EU]]"
   - "[[SHARE Programme]]"
   - "[[ASEAN Education Ministers Meeting]]"
-  - "[[AIMS Programme]]"
   - "[[Bologna Process]]"
 related_arguments:
   - "[[Argument_Chou_2017_PolSoc]]"
@@ -75,7 +78,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-26
-updated: 2026-11-19
+updated: 2026-12-05
 ---
 
 ---
@@ -84,7 +87,7 @@ updated: 2026-11-19
 > - **发布时间 / 发布主体** 2008 年[[SEAMEO RIHED|东南亚教育部长组织高等教育与发展区域中心]]（[[SEAMEO]] RIHED）发布区域高教空间规划报告（Towards a Southeast Asian Higher Education Common Space），正式提出构建共同空间蓝图；2010 年代伴随[[ASEAN|东盟]]互联互通总体规划（[[Master Plan on ASEAN Connectivity]]）推进，该架构演进为包容既有分散项目的弹性平台；2024 年[[ASEAN|东南亚国家联盟]]（ASEAN）与东南亚教育部长组织（SEAMEO）正式联合签署《东南亚高等教育共同空间宣言》，将共同空间确立为区域层面的联合政策框架。[[Argument_Chou_2017_PolSoc|(Chou & Ravinet, 2017, pp. 152–154)]]；[[Argument_Yu_Xie_2025_JHE|(余婧然和谢爱磊, 2025, p. 3)]]；[[Argument_Indrarajah_2026_NJCIE|(Indrarajah, 2026, pp. 6–7)]]
 > - **适用地区 / 对象** 东南亚 11 个国家（东盟 10 国及东帝汶）的高等教育行政部门、公立与私立大学、质保中介机构（如 [[ASEAN University Network|AUN]]-QA、AQAN）及跨国流动师生群体。
 > - **问题背景** 东南亚各国高等教育体制具有显著的[[Heterogeneity|异质性]]，后殖民历史遗留导致多国体制互不兼容，长期缺乏全域通用的学位与学分互认体系；2007 年东盟峰会确立 2015 年建成[[ASEAN Economic Community|东盟经济共同体]]（AEC）的期限，横向倒逼社会文化支柱加快疏通高技能人才跨境流动与资历对接堵点；全球[[Geopolitics|地缘政治]]冲突加剧导致传统西方[[Study Abroad|留学]]目的地安全审查趋严，促使东南亚寻求构筑内生性的[[Scientific Mobility|学术流动]]走廊。[[Argument_Chou_2017_PolSoc|(Chou & Ravinet, 2017, p. 153)]]；[[Argument_Yu_Xie_2025_JHE|(余婧然和谢爱磊, 2025, p. 3)]]
-> - **制度位置** 东南亚共同空间植根于“[[ASEAN Way|东盟方式]]”（ASEAN Way）与不干涉内政原则；作为非强制性、去中心化的自愿协调网络，其制度定位在于连接并包容精英高校网络（[[ASEAN University Network|AUN]]）与政府部委平台（[[SEAMEO RIHED]]）已有的多元机制。[[Argument_Chou_2017_PolSoc|(Chou & Ravinet, 2017, pp. 152–154)]]
+> - **制度位置** 东南亚共同空间植根于“[[ASEAN Way|东盟方式]]”（ASEAN Way）与[[Principle of Non-Interference|不干涉内政原则]]；作为非强制性、去中心化的自愿协调网络，其制度定位在于连接并包容精英高校网络（[[ASEAN University Network|AUN]]）与政府部委平台（[[SEAMEO RIHED]]）已有的多元机制。[[Argument_Chou_2017_PolSoc|(Chou & Ravinet, 2017, pp. 152–154)]]
 
 ---
 
@@ -95,9 +98,9 @@ updated: 2026-11-19
 > - **政策目标** 在尊重各成员国宪制体制与教育自主权的前提下，促进区域内学历互认、学分互转与师生机动性，提升东南亚高等教育的区域自立能力与国际吸引力，服务于东盟经济与社会文化共同体建设。[[Argument_Chou_2017_PolSoc|(Chou & Ravinet, 2017, pp. 152–154)]]；[[Argument_Yu_Xie_2025_JHE|(余婧然和谢爱磊, 2025, p. 3)]]
 > - **适用对象** 成员国教育部、[[ASEAN University Network|东盟大学联盟]] 30 所[[Research Universities|研究型大学]]及区域内其他公私立院校、区域质保认证网络以及跨国流动学生。
 > - **政策工具**
->   - **弹性学分转换系统** 东盟大学联盟研制的[[ASEAN Credit Transfer System|东盟学分转移系统]]（ACTS）与 SEAMEO RIHED 主导的亚洲国际[[Student Mobility|学生流动]]计划（AIMS）并行推进，采用双边或多边自愿试点模式折算学分。
+>   - **弹性学分转换系统** 东盟大学联盟研制的[[ASEAN Credit Transfer System|东盟学分转移系统]]（ACTS）与 SEAMEO RIHED 主导的亚洲国际[[Student Mobility|学生流动]]计划（[[AIMS Programme|AIMS]]）并行推进，采用双边或多边自愿试点模式折算学分。
 >   - **分布式质量保障架构** 推广《AUN 质量保障指南》（AUN-QA）与东盟质量保障网络（AQAN）区域原则，侧重院校内部评估能力建设，规避强制性的超国家标准对齐。
->   - **东盟资历参考框架（AQRF）** 建立基于学习成果的跨国自愿对标平台，作为连接各国国家资格框架的跨国翻译参考。
+>   - **[[ASEAN Qualifications Reference Framework|东盟资历参考框架]]（AQRF）** 建立基于[[Learning Outcomes|学习成果]]的跨国自愿对标平台，作为连接各国国家资格框架的跨国翻译参考。
 >   - **人员互联互通计划** 依托东盟互联互通总体规划（[[People-to-People Connectivity]]），通过专项奖学金与交换项目促进次区域学术流动。
 > - **约束机制** 严格遵循不干涉内政与协商一致的东盟方式，不设具有法律效力的超国家强制制裁；依靠高层政治承诺、同行政策对话与机构自愿认领驱动，在维护[[State Educational Sovereignty|国家教育主权]]的前提下落实务实协作。[[Argument_Chou_2017_PolSoc|(Chou & Ravinet, 2017, pp. 152–154)]]
 

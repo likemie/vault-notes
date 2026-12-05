@@ -31,6 +31,7 @@ related_concepts:
   - "[[Document]]"
   - "[[Evidence-Based Policy-Making]]"
   - "[[Central Question]]"
+  - "[[Learning Outcomes]]"
   - "[[Publication Bias]]"
   - "[[Variable]]"
   - "[[Unit of Analysis]]"
@@ -48,6 +49,8 @@ related_concepts:
   - "[[AI Agent in Education]]"
   - "[[Champ]]"
   - "[[Primary and Secondary Documents]]"
+  - "[[Inclusive Education]]"
+  - "[[Student Attitude]]"
   - "[[Study Population and Sample]]"
   - "[[Heterogeneity]]"
   - "[[Determinism]]"
@@ -72,7 +75,6 @@ related_methods:
   - "[[Random-Effects Model]]"
   - "[[Confidence Interval]]"
   - "[[Inverse-Variance Weighting]]"
-  - "[[Coding in Qualitative Research]]"
   - "[[Corrected Covered Area]]"
   - "[[Funnel Plot]]"
   - "[[Trim and Fill Method]]"
@@ -87,14 +89,14 @@ related_methods:
   - "[[Second-Order Meta-Regression]]"
   - "[[Statistical Significance]]"
   - "[[Small Study Effects]]"
-  - "[[Intercoder Agreement]]"
 related_instruments:
-  - "[[PRISMA]]"
-  - "[[AMSTAR]]"
   - "[[GROOVE]]"
+  - "[[AMSTAR]]"
+  - "[[PRISMA]]"
 related_persons:
   - "[[Socrates]]"
 related_facts:
+  - "[[Recommendation-Based Graduate Admission System]]"
   - "[[Web of Science]]"
   - "[[Scopus]]"
   - "[[Education Resources Information Center]]"
@@ -106,14 +108,14 @@ sources:
   - "[[sources/Unal_2026_JECR/Unal_2026_JECR|Unal_2026_JECR]]"
 status: draft
 created: 2026-08-25
-updated: 2026-11-20
+updated: 2026-12-05
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Unal_2026_JECR"
 argument_key: "Argument_Unal_2026_JECR"
 argument_display_title: "A second-order meta-analysis on the effects of artificial intelligence applications on student outcomes"
 argument_kind: "journal-article"
-argument_related_count: 75
+argument_related_count: 77
 argument_related_level: 7
 argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -127,7 +129,7 @@ issuing_organization: ""
 
 > [!question]
 > 伴随[[Generative Artificial Intelligence\|生成式人工智能]]（Generative Artificial Intelligence, GenAI，如 ChatGPT）与智能导学系统（[[Intelligent Tutoring Systems]], ITS）在教育领域的爆发式增长，关于人工智能教育应用（[[Artificial Intelligence in Education]], AIEd）对学生[[Academic Achievement\|学业成就]]与[[Higher-Order Thinking Skills\|高阶思维技能]]（Higher-Order Thinking Skills, HOTS）影响的一阶[[Meta-analysis\|元分析]]（First-Order Meta-analyses, FOMs）大量[[Emergence\|涌现]]。然而，现有元分析结论高度矛盾，报告的综合[[Effect Size\|效应量]]（Effect Size, ES；以标准化均数差 Standardized Mean Difference, SMD 为测度，底层涵盖 Cohen's $d$ 与 Hedges' $g$）在 $ES = .32$（微弱正向）至 $ES = 1.36$（极强正向）之间大幅波动，且各元分析在[[Research Scope\|研究范围]]、学科界定、方法学质量及所纳入的初级研究之间存在严重的[[Document|文献]]重叠，使宏观[[Evidence-Based Policy-Making|循证决策]]陷入证据碎片化与不确定性困境。因此，需要采用[[Meta-meta-analysis\|二阶元分析]]（Second-Order Meta-Analysis, SOMA）方法，在系统剔除文献重叠与控制方法学质量的前提下，回答两个[[Central Question\|核心研究问题]]：
-> 1. 人工智能（Artificial Intelligence, AI）教育应用对学生的整体学习成果（包括学业成就与高阶思维技能）究竟产生多大程度的综合效应？
+> 1. 人工智能（Artificial Intelligence, AI）教育应用对学生的整体[[Learning Outcomes|学习成果]]（包括学业成就与高阶思维技能）究竟产生多大程度的综合效应？
 > 2. 这种教育干预效应是否在成果类型、AI 工具类型、教育阶段、学科领域、[[Publication Bias\|发表偏倚]]状态以及元分析方法学质量等调节[[Variable\|变量]]上呈现系统性差异？
 
 > [!claim] 核心主张
@@ -150,7 +152,7 @@ issuing_organization: ""
 > | **GROOVE 重叠分析与校正覆盖面积矩阵**<br>[[GROOVE]] · [[Corrected Covered Area]] | 运用[[GROOVE\|系统评价重叠图形表征工具]]（Graphical Representation of Overlap for OVErviews, GROOVE; Bracchiglione et al., 2022）计算[[Corrected Covered Area\|校正覆盖面积]]（Corrected Covered Area, CCA），设定 10% 重叠率排除阈值，解决一阶元分析因共享初级研究导致的双重计数与假阳性膨胀。 |
 
 > [!warrant]- 理论如何支撑论证
-> [[Bloom's Taxonomy\|布鲁姆教育目标分类学]]与五维高阶思维框架使本研究摆脱了将所有学生产出简单混同为单一成绩指标的粗放模式，将认知产出清晰区隔为基础事实掌握（[[Academic Achievement\|学业成就]]）与复杂探究能力（高阶思维），进而能够实证检验 AI 工具究竟是在取代人类低阶记忆还是真正赋能深层反思。在方法层面上，二阶元分析与 GROOVE 重叠矩阵构成了破除现有证据冲突的技术桥梁：现有 FOM 效应量离散的根源不仅在于实质教学情境差异，更在于文献重叠与质量参差；通过 CCA 矩阵剔除重叠率超过 10% 的冗余元分析，并引入 R-AMSTAR 质量评分与[[Publication Bias\|发表偏倚]]综合诊断，能够有效剥离方法学假象，提炼出真正反映 AI 教育干预效能的稳健证据。
+> [[Bloom's Taxonomy\|布鲁姆教育目标分类学]]与五维高阶思维框架使本研究摆脱了将所有学生产出简单混同为单一成绩指标的粗放模式，将认知产出清晰区隔为基础事实掌握（[[Academic Achievement\|学业成就]]）与复杂探究能力（高阶思维），进而能够实证检验 AI 工具究竟是在取代人类低阶记忆还是真正赋能深层反思。在方法层面上，二阶元分析与 GROOVE 重叠矩阵构成了破除现有证据冲突的技术桥梁：现有 FOM 效应量离散的根源不仅在于实质教学情境差异，更在于文献重叠与质量参差；通过 CCA 矩阵剔除重叠率超过 10% 的冗余元分析，并引入 R-[[AMSTAR]] 质量评分与[[Publication Bias\|发表偏倚]]综合诊断，能够有效剥离方法学假象，提炼出真正反映 AI 教育干预效能的稳健证据。
 
 ---
 
@@ -209,7 +211,7 @@ issuing_organization: ""
 
 ---
 
-> [!contrast-table] Table 1. Inclusion and Exclusion Criteria
+> [!contrast-table] Table 1. [[Inclusive Education|Inclusion]] and Exclusion Criteria
 > | 维度 | 纳入标准（Inclusion Criteria） | 排除标准（Exclusion Criteria） |
 > |---|---|---|
 > | **语言标准** | 一阶元分析研究必须以**英文**全文发表。 | 以非英语语言（如中文、西班牙语、德语等）发表的元分析予以排除。 |
@@ -217,7 +219,7 @@ issuing_organization: ""
 > | **干预目标** | 首要目标必须是识别针对学生**认知、情感或行为学习成果**的人工智能应用。 | 旨在预测或建模学生行为、课堂过程或非教学性管理预测的研究予以排除。 |
 > | **教学取向** | AI 应用与工具必须作为具备**明确教学法取向的教学技术**在教学过程中加以应用。 | 仅关注**人工智能知识本身的教学与教育（Teaching and Education of AI）** 的研究予以排除。 |
 > | **统计完整性** | FOM 必须报告充分且恰当的统计数据以生成通用效应量（如 Cohen's $d$、Hedges' $g$、置信区间上下限 LL/UL、标准误（Standard Error, SE）及方差值）。 | 未包含定量元分析合并矩阵的纯质性系统评价予以排除。 |
-> | **独立性与重叠控制** | FOM 必须独立开展以确保研究结论的真实有效性。 | 当重叠 FOM 之间的**校正覆盖面积（CCA）超过 10%** 时，[[Research Scope\|研究范围]]较窄或信息陈旧的 FOM 予以排除。 |
+> | **独立性与重叠控制** | FOM 必须独立开展以确[[Recommendation-Based Graduate Admission System\|保研]]究结论的真实有效性。 | 当重叠 FOM 之间的**校正覆盖面积（CCA）超过 10%** 时，[[Research Scope\|研究范围]]较窄或信息陈旧的 FOM 予以排除。 |
 >
 > **图表解读** 本标准体系在教学取向上严格区分了人工智能作为教学媒介（AI as medium）与作为学科教学内容（Teaching of AI），确保所有合成[[Effect Size\|效应量]]均代表学生在学科学习中借助 AI 获得的真实增益；在方法学上通过 10% 的 [[Corrected Covered Area\|CCA]] 覆盖率红线，彻底阻断了二阶[[Research Synthesis|证据综合]]中普遍存在的双重加权偏差。
 
@@ -239,12 +241,12 @@ issuing_organization: ""
 
 ---
 
-> [!claim|step] 论证步骤一　现有 FOM 证据分歧与检索筛选：二阶元分析的必要性与 PRISMA 流程
+> [!claim|step] 论证步骤一　现有 FOM 证据分歧与检索筛选：二阶元分析的必要性与 [[PRISMA]] 流程
 > 现有 AI 教育一阶[[Meta-analysis\|元分析]]由于[[Research Scope\|研究范围]]差异、学科聚焦局限及方法学决策不同，导致宏观[[Effect Size\|效应量]]在微弱正向（$ES = .32$）至极高正向（$ES = 1.36$）之间剧烈震荡；必须通过严密的 [[PRISMA]] 2020 流程进行系统检索与准入筛选，以建立高质量[[Meta-meta-analysis\|二阶元分析]]数据集。
 
 > [!chain-link] 证据到判断
 > - **证据一：检索规模与初步过滤** 五大数据库（[[Web of Science|WoS]]、[[Scopus]]、[[Education Resources Information Center\|ERIC]]、Academic Search Ultimate、ProQuest）双组关键词配对检索共获得 4,558 篇初始记录；在去除跨数据库重复文献（$n = 37$）并剔除 2 篇无法获取全文的付费墙文献后，依据 Table 1 标准初步确定 35 篇潜在 FOM 进行全文精读。
-> - **证据二：排除原因与证据流向** 进一步排除 16 篇不合格文献，具体排除原因为：考察 AI 使用影响因素而非学习成果（$n = 2$）、仅调查对 AI 的态度与焦虑压力（$n = 2$）、预测辍学风险（$n = 1$）、AI 知识本身的教学（$n = 2$）、测试 AI 答题准确率而非学生表现（$n = 3$），以及初级研究严重重叠（$n = 6$）。
+> - **证据二：排除原因与证据流向** 进一步排除 16 篇不合格文献，具体排除原因为：考察 AI 使用影响因素而非学习成果（$n = 2$）、仅调查对 AI 的[[Student Attitude|态度]]与焦虑压力（$n = 2$）、预测辍学风险（$n = 1$）、AI 知识本身的教学（$n = 2$）、测试 AI 答题准确率而非学生表现（$n = 3$），以及初级研究严重重叠（$n = 6$）。
 > - **证据三：最终数据集构成** 最终纳入 19 项独立一阶元分析，时间跨越 2020 至 2025 年，全面覆盖[[Academic Achievement\|学业成就]]与[[Higher-Order Thinking Skills\|高阶思维]]，奠定了宏观二阶综合的数据底座。
 
 > [!warrant]- 推理桥梁

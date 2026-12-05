@@ -12,7 +12,7 @@ subtype: program
 region: eu
 fact_region: "eu"
 fact_kind: "program"
-fact_related_count: 15
+fact_related_count: 16
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Lifelong Learning]]"
   - "[[Apprenticeship]]"
   - "[[Knowledge-Based Economy]]"
+  - "[[Learning Outcomes]]"
   - "[[Further Education]]"
   - "[[Open Method of Coordination]]"
   - "[[Employability]]"
@@ -50,7 +51,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-28
-updated: 2026-10-30
+updated: 2026-12-05
 ---
 
 ---
@@ -72,7 +73,7 @@ updated: 2026-10-30
 > [!policy-design] 方案设计
 > - **项目目标** 提升职业培训质量，促进跨国企业工作见习（work placements），推进职业技能与培训周期的跨国相互承认。[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|(Pasias & Roussakis, 2009, pp. 485, 489)]]
 > - **主要资助模式** 涵盖受训学徒跨国企业见习、职教教师与培训师跨国进修、跨国多边创新转化项目以及职业培训政策分析研究。[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|(Pasias & Roussakis, 2009, p. 485)]]
-> - **配套资历工具** 与欧洲统一技能护照（Europass）、学习成果认证以及后续的[[European Qualifications Framework|欧洲资格框架]]（EQF）相互衔接。[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|(Pasias & Roussakis, 2009, pp. 485, 489)]]
+> - **配套资历工具** 与欧洲统一技能护照（Europass）、[[Learning Outcomes|学习成果]]认证以及后续的[[European Qualifications Framework|欧洲资格框架]]（EQF）相互衔接。[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|(Pasias & Roussakis, 2009, pp. 485, 489)]]
 > - **治理协同机制** 实行共同体方法，由欧盟委员会发布招标指南，各成员国国家机构受理审核并实施过程监督。[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|(Pasias & Roussakis, 2009, p. 485)]]
 
 > [!citation-card] 核心方案条文／立项纲要

@@ -5,7 +5,7 @@ aliases:
 summary: "系统理论中的概念，指两个自我指涉系统在保持各自封闭性的同时通过稳定接口相互关联而非直接因果控制"
 type: concept
 domain: "educational-philosophy"
-related_count: 12
+related_count: 13
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -18,6 +18,7 @@ related_concepts:
   - "[[Professional Judgment]]"
   - "[[Ontology]]"
   - "[[Technology Deficit of Education]]"
+  - "[[Learning Outcomes]]"
   - "[[School Leadership]]"
   - "[[Paradigm]]"
   - "[[Visible Learning]]"
@@ -34,7 +35,7 @@ related_arguments:
 confidence: low
 status: draft
 created: '2026-05-03'
-updated: 2026-10-22
+updated: 2026-12-05
 ---
 
 > [!info] 定义
@@ -58,7 +59,7 @@ updated: 2026-10-22
 > - 与此相关的概念：技术赤字（[[Technology Deficit of Education\|Technology Deficit]]）——Luhmann & Schorr (1982a, p.11ff) 论证所有教师都在技术赤字的条件下工作，教育中不存在确定性的技术([[Argument_Qvortrup_2019_NordSTEP\|Qvortrup, 2019, p.6-7]])
 
 > [!success] 实证发现
-> - [[Argument_Qvortrup_2019_NordSTEP\|Qvortrup (2019, p.6)]]基于 Luhmann 的理论框架推断：可以识别统计概率（如 Hattie 的[[Effect Size\|效应量]]），但不能识别简单的、[[Causality\|因果性]]的教学干预与学习成果之间的机制。这一推断的实质意义在于：效应量作为概率信息具有实践价值，但不应被解释为因果知识。
+> - [[Argument_Qvortrup_2019_NordSTEP\|Qvortrup (2019, p.6)]]基于 Luhmann 的理论框架推断：可以识别统计概率（如 Hattie 的[[Effect Size\|效应量]]），但不能识别简单的、[[Causality\|因果性]]的教学干预与[[Learning Outcomes|学习成果]]之间的机制。这一推断的实质意义在于：效应量作为概率信息具有实践价值，但不应被解释为因果知识。
 
 > [!info] [[Argument_Larsen_2019_EducSci\|Larsen (2019)]] 的用法
 > [[Argument_Larsen_2019_EducSci\|Larsen (2019, p.4)]] 从 Luhmann 的[[Luhmann's Systems Theory\|社会系统理论]]出发，做出了与 Qvortrup 类似的论证但得出了相反的规范性结论：

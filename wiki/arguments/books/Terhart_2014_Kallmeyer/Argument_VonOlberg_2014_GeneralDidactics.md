@@ -7,10 +7,10 @@ title: "Argument_VonOlberg_2014_GeneralDidactics"
 argument_key: "Argument_VonOlberg_2014_GeneralDidactics"
 argument_display_title: "Evidence-Based Teaching: Hat John Hattie eine Allgemeine Didaktik entwickelt? In E"
 argument_kind: "book-chapter"
-argument_related_count: 48
-argument_related_level: 4
-argument_related_stars: "💎⭐"
-argument_related_color: "#fef3c7"
+argument_related_count: 52
+argument_related_level: 5
+argument_related_stars: "💎⭐⭐"
+argument_related_color: "#fecdd3"
 authors:
   - "[[Hans-Joachim von Olberg|von Olberg, H.-J.]]"
 source_language: en
@@ -60,6 +60,7 @@ related_concepts:
   - "[[Geisteswissenschaften]]"
   - "[[Paradigm]]"
   - "[[Discourse]]"
+  - "[[Subject Didactics]]"
   - "[[Wissensformen der Didaktik]]"
   - "[[Reflexivity]]"
   - "[[Scientific Method]]"
@@ -79,18 +80,21 @@ related_persons:
   - "[[Geoff Petty]]"
   - "[[Herbert Walberg]]"
   - "[[Wolfgang Klafki]]"
+  - "[[Wolfgang Beywl]]"
+  - "[[Klaus Zierer]]"
   - "[[John Dewey]]"
   - "[[Ewald Terhart]]"
   - "[[Christian Wolff]]"
 related_facts:
   - "[[Evidence-Based Teachers Network]]"
+  - "[[German Translation of Visible Learning]]"
   - "[[Zhongkao]]"
 related_arguments: []
 sources:
   - "[[books/Terhart_2014_Kallmeyer/Ch04_VonOlberg_2014|Ch04_VonOlberg_2014]]"
 status: active
 created: 2026-11-25
-updated: 2026-11-25
+updated: 2026-12-05
 ---
 
 ---
@@ -160,7 +164,7 @@ updated: 2026-11-25
 
 > [!sub-claim] 1. 哈蒂将外部评估转为课堂反馈，聚焦教师的教学能力
 > [!feature]
-> - **国际实践项目与德文版布局** 哈蒂依托个人网站（`visiblelearning.de`、`visiblelearningplus.com`）与教师手册（Hattie, 2012）推动官方及商业教师进修课程与哈蒂学校项目，已在英格兰、瑞典、挪威、澳大利亚与新西兰落地并筹备进入德国；沃尔夫冈·贝伊尔（Wolfgang Beywl）与克劳斯·齐勒（Klaus Zierer）翻译的《面向教师的让学习可见》亦计划于 2014 年 1 月在德国出版。
+> - **国际实践项目与德文版布局** 哈蒂依托个人网站（`visiblelearning.de`、`visiblelearningplus.com`）与教师手册（Hattie, 2012）推动官方及商业教师进修课程与哈蒂学校项目，已在英格兰、瑞典、挪威、澳大利亚与新西兰落地并筹备进入德国；[[Wolfgang Beywl|沃尔夫冈·贝伊尔]]（Wolfgang Beywl）与[[Klaus Zierer|克劳斯·齐勒]]（Klaus Zierer）翻译的《面向教师的[[German Translation of Visible Learning|让学习可见]]》亦计划于 2014 年 1 月在德国出版。
 > - **评价与反馈的同构联结** 哈蒂在巨型[[Meta-meta-analysis|二阶元分析]]中对实证[[Intervention Research|干预研究]]的总结性评估，在课堂[[Instructional Design|教学设计]]层面与他所倡导的形成性反馈文化形成结构呼应。（p. 52）
 > - **双重目光聚焦教学能力** 从教师行动方式对学生学习进步影响最大的分析命题出发，哈蒂推导出教学改进须以改变教师行动为起点。针对好教学全凭[[Teacher Personality|教师人格]]的常见误读，[[Hans-Joachim von Olberg|冯·奥尔贝格]]澄清哈蒂真正聚焦的是教师的教学能力（Unterrichtsbefähigungen），并要求教师兼顾科学效应证据与[[Student-Teacher Relationship|师生关系]]层面的学习过程可见性，践行双重目光（Doppelblick）。（pp. 52–53）
 
@@ -261,7 +265,7 @@ updated: 2026-11-25
 > | **第五级（最窄）** | 作为心理教与学理论应用的教学论 | **主要对应层级**（p. 62） |
 >
 > [!note] 学科分化与跨学科竞争下的方面教学论困境
-> 当代教学论[[Discourse|话语]]本身因过度分化为学科教学论、领域教学论以及五十余种只突出教与学某一侧面的流派教学论（Richtungs-Didaktiken，如适应性、教化理论、课程、对话、经验教学论等；Kron, 2008, pp. 65–66）而趋于轮廓模糊。雪上加霜的是，教育科学教学论长期存在显著的经验研究缺口（von Olberg, 2004），促使经验心理学取向的教与学研究（Kunter & Trautwein, 2013）与神经教学论（如脑适切学习，但关于如何教及教学方法的维度仍极度薄弱且与夸大宣传形成反差；Stern et al., 2007; G. Roth, 2011, pp. 253–313）竞相占据教学设计领域。在此格局下，哈蒂的[[Quantitative Research|定量研究]]固然可作为跨学科教学论的重要基础研究，神经科学亦能提供一般生理学基础，但将效应量总结包装为循证教学论，只会在五十余种既有流派中再添一种单向度的方面教学论，无助于澄清一般教学论的核心知识形态。（pp. 62–63）
+> 当代教学论[[Discourse|话语]]本身因过度分化为[[Subject Didactics|学科教学论]]、领域教学论以及五十余种只突出教与学某一侧面的流派教学论（Richtungs-Didaktiken，如适应性、教化理论、课程、对话、经验教学论等；Kron, 2008, pp. 65–66）而趋于轮廓模糊。雪上加霜的是，教育科学教学论长期存在显著的经验研究缺口（von Olberg, 2004），促使经验心理学取向的教与学研究（Kunter & Trautwein, 2013）与神经教学论（如脑适切学习，但关于如何教及教学方法的维度仍极度薄弱且与夸大宣传形成反差；Stern et al., 2007; G. Roth, 2011, pp. 253–313）竞相占据教学设计领域。在此格局下，哈蒂的[[Quantitative Research|定量研究]]固然可作为跨学科教学论的重要基础研究，神经科学亦能提供一般生理学基础，但将效应量总结包装为循证教学论，只会在五十余种既有流派中再添一种单向度的方面教学论，无助于澄清一般教学论的核心知识形态。（pp. 62–63）
 
 > [!sub-claim] 2. 教学专业知识需要在教师成长中融汇日常、职业与科学三类知识
 > 即使退一步把教学论界定为教学条件下的学习的多层级[[Wissensformen der Didaktik|教学论的知识形式]]（图 4-2），哈蒂的方案仍面临根本的[[Epistemology|认识论]]局限：（pp. 63–64）
@@ -327,7 +331,7 @@ updated: 2026-11-25
 > [!warning] 自述局限
 > - **方法论争议的刻意搁置** 对于“从实证[[Intervention Research|干预研究]][[Meta-analysis|元分析]]中提取有效教与学规律”的教育[[Scientific Method|科学方法]]论争议，[[Hans-Joachim von Olberg|冯·奥尔贝格]]未予展开，交由《讨论中的[[John Hattie|哈蒂]]研究》其他篇章专门辨析。
 > - **德语区受众的阶段性语境** 对《[[Visible Learning|可见的学习]]：教师版》的分析基于 2012 年英文原版，其德译本（由贝伊尔与齐勒译注）在成稿时预计于 2014 年 1 月出版，哈蒂学校项目在德国亦处于筹备阶段。（p. 52）
-> - **教学知识运用的实证空白** 关于各类教学知识形式在日常课堂中的实际运用，以及作为优质教学基础的教学专业知识如何在教师职业成长历程中生成，目前仍构成教学论研究中尚未填补的明显空白。（p. 64）
+> - **教学知识运用的实证空白** 关于各类[[Wissensformen der Didaktik|教学知识形式]]在日常课堂中的实际运用，以及作为优质教学基础的教学专业知识如何在教师职业成长历程中生成，目前仍构成教学论研究中尚未填补的明显空白。（p. 64）
 
 ---
 

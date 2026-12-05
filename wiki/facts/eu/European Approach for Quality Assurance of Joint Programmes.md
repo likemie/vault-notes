@@ -11,7 +11,7 @@ subtype: policy
 region: eu
 fact_region: "eu"
 fact_kind: "policy"
-fact_related_count: 12
+fact_related_count: 13
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dbeafe"
@@ -24,6 +24,7 @@ tags:
   - theme/joint-programmes
   - theme/bologna-process
 related_concepts:
+  - "[[Learning Outcomes]]"
   - "[[State Educational Sovereignty]]"
   - "[[Epistemic Infrastructure]]"
 related_theories: []
@@ -45,7 +46,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-28
-updated: 2026-10-30
+updated: 2026-12-05
 ---
 
 ---
@@ -90,7 +91,7 @@ updated: 2026-10-30
 
 > [!pathways] 实施路径
 > - **统一评估受理** 开展跨国联合办学的高校联合体自主选定一家在 EQAR 注册的质保机构提出申请。[[Argument_Grek_2024_EERJ|(Grek & Russell, 2024, pp. 229–230)]]
-> - **ESG 导向评审** 受理机构依据欧洲路径设定的办学资质、学习成果与内部质保标准组织跨国专家组展开整体审查。[[Argument_Grek_2024_EERJ|(Grek & Russell, 2024, pp. 229–230)]]
+> - **ESG 导向评审** 受理机构依据欧洲路径设定的办学资质、[[Learning Outcomes|学习成果]]与内部质保标准组织跨国专家组展开整体审查。[[Argument_Grek_2024_EERJ|(Grek & Russell, 2024, pp. 229–230)]]
 > - **跨国法定互认** 审查决议出具后直接在所有合作国产生法定效力，各成员国国家质保部门自动承认该结果，免除二次审核。[[Argument_Grek_2024_EERJ|(Grek & Russell, 2024, pp. 229–230)]]
 
 ---

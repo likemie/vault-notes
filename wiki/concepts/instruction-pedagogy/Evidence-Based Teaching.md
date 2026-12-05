@@ -7,10 +7,10 @@ aliases:
 summary: "源自英美实证教学研究的实践取向，主张依据元分析与效应量数据提炼通用教学原则与课堂行动步骤，但因缺乏目的论证、学校制度维度与课程内容关联而面临成为片面方面教学论的学理限制。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 29
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 31
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - theme/evidence-based-education
   - theme/teaching-quality
@@ -50,6 +50,8 @@ related_persons:
   - "[[Geoff Petty]]"
   - "[[Hans-Joachim von Olberg]]"
   - "[[Robert Marzano]]"
+  - "[[Wolfgang Beywl]]"
+  - "[[Klaus Zierer]]"
 related_facts:
   - "[[Evidence-Based Teachers Network]]"
 related_arguments:
@@ -57,7 +59,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-11-25
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 ---
@@ -94,7 +96,7 @@ updated: 2026-12-02
 > - **研究与设计的双重联结** 在[[John Hattie|约翰·哈蒂]]（John Hattie）的构想中，外部干预研究的总结性评估（Summative Evaluation）与课堂内部的形成性反馈文化（Formative [[Feedback]] Culture）彼此呼应；“教师行动对学习进步影响最大”的分析命题直接推导出实践改进必须从改变教师行动入手。[[Argument_VonOlberg_2014_GeneralDidactics|(von Olberg, 2014, pp. 52–53)]]
 > - **线性调控与关系互动的张力** 循证教学既包含依据定量效率指标进行线性因果调控的倾向，也要求教师在关系层面践行过程导向的交互对话，兼顾科学效应证据与师生学习过程可见性的“双重目光”。[[Argument_VonOlberg_2014_GeneralDidactics|(von Olberg, 2014, p. 53)]]
 > - **规范性教育伦理与隐喻的隐含支撑** 尽管标榜实证证据，哈蒂对教师热情、关爱与使命感（Mission）、双向可见性（Visibility）及共同旅程（Journey）等文学化隐喻的强调，实为超越分析科学的规范性预设与处方性构想。[[Argument_VonOlberg_2014_GeneralDidactics|(von Olberg, 2014, p. 57)]]
-> - **跨国专业协作网络** 马扎诺、哈蒂与[[Geoff Petty|杰夫·佩蒂]]（Geoff Petty）共同依托循证教师网络（[[Evidence-Based Teachers Network]], EBTN）开展协作，推动以效应量研究为基础的教学原则进入英美及欧洲多国的教师培训体系。[[Argument_VonOlberg_2014_GeneralDidactics|(von Olberg, 2014, pp. 52, 60–61)]]
+> - **跨国专业协作网络** 马扎诺、哈蒂与[[Geoff Petty|杰夫·佩蒂]]（Geoff Petty）共同依托[[Evidence-Based Teachers Network|循证教师网络]]（[[Evidence-Based Teachers Network]], EBTN）开展协作，推动以效应量研究为基础的教学原则进入英美及欧洲多国的教师培训体系。[[Argument_VonOlberg_2014_GeneralDidactics|(von Olberg, 2014, pp. 52, 60–61)]]
 
 ---
 
@@ -117,7 +119,7 @@ updated: 2026-12-02
 > [!dev-timeline] 概念演变
 > - **2006–2009 年 — 英国循证[[Framework for Teaching|教学框架]]成型** [[Geoff Petty|杰夫·佩蒂]]出版《循证教学》（*Evidence-Based Teaching*），综合马扎诺的元分析与哈蒂的阶段性报告，提出从效应量研究中提炼通用原则的 [[Participatory Action Research|PAR]] 模型。[[Argument_VonOlberg_2014_GeneralDidactics|(von Olberg, 2014, p. 60)]]
 > - **2007–2011 年 — 美国高效指令体系推广** 罗伯特·J. 马扎诺及其团队出版《教学的艺术与科学》（2007）及修订版《有效的课堂指令》（Dean, 2011），构建“课堂现状—研究理论—行动步骤”三段式实操手册。[[Argument_VonOlberg_2014_GeneralDidactics|(von Olberg, 2014, pp. 59–60)]]
-> - **2012–2014 年 — 《[[Visible Learning|可见的学习]]：教师版》发布与德语区学理审思** 哈蒂出版面向教师的行动手册（2012），沃尔夫冈·贝伊尔（Wolfgang Beywl）与克劳斯·齐勒（Klaus Zierer）将其译入德语界（2014）；冯·奥尔贝格随之系统评估其能否成立为一种一般教学论。[[Argument_VonOlberg_2014_GeneralDidactics|(von Olberg, 2014, pp. 51–52, 55)]]
+> - **2012–2014 年 — 《[[Visible Learning|可见的学习]]：教师版》发布与德语区学理审思** 哈蒂出版面向教师的行动手册（2012），[[Wolfgang Beywl|沃尔夫冈·贝伊尔]]（Wolfgang Beywl）与[[Klaus Zierer|克劳斯·齐勒]]（Klaus Zierer）将其译入德语界（2014）；冯·奥尔贝格随之系统评估其能否成立为一种一般教学论。[[Argument_VonOlberg_2014_GeneralDidactics|(von Olberg, 2014, pp. 51–52, 55)]]
 
 ---
 

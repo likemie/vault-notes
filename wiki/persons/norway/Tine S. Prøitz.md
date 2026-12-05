@@ -12,7 +12,7 @@ cssclasses:
   - person-page
 nationality: norway
 person_region: "norway"
-person_related_count: 35
+person_related_count: 36
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -34,6 +34,7 @@ related_concepts:
   - "[[Discourse]]"
   - "[[International Education]]"
   - "[[Paradigm]]"
+  - "[[Learning Outcomes]]"
   - "[[Cumulative Knowledge Base]]"
   - "[[New Public Management]]"
   - "[[Policy Borrowing]]"
@@ -72,7 +73,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-14
-updated: 2026-11-15
+updated: 2026-12-05
 ---
 
 ---
@@ -90,7 +91,7 @@ updated: 2026-11-15
 ---
 
 > [!timeline] 生平与职涯
-> - **2000–2010 年** 获奥斯陆大学（University of Oslo）教育科学博士学位，早期聚焦北欧“知识促进改革”（Knowledge Promotion / Kunnskapsløftet）中学习成果（Learning Outcomes / læringsutbytte）政策转移与学校课程标准的比较实证研究。
+> - **2000–2010 年** 获奥斯陆大学（University of Oslo）教育科学博士学位，早期聚焦北欧“知识促进改革”（Knowledge Promotion / Kunnskapsløftet）中[[Learning Outcomes|学习成果]]（Learning Outcomes / læringsutbytte）政策转移与学校课程标准的比较实证研究。
 > - **2010–2017 年** 任教于挪威东南大学，升任教育科学教授；主持多项挪威国家研究理事会（NFR）资助的教育政策评价、教师评价素养与地方教育治理纵向课题。
 > - **2017–2021 年** 受邀担任瑞典中央政府国家级五年战略工程——瑞典发展、学习与研究试点项目（ULF）的首席独立评估专家，领衔对全国 25 所设立教师教育的高校与 150 多个地方自治市镇展开全景式追踪评估。[[Argument_Bangs_2022_PerspectivesOnResearch\|(Bangs et al., 2022, pp. 216–217)]]
 > - **2021 年至今** 领衔撰写瑞典 ULF 国家评估专著报告；受邀参与[[OECD\|经合组织]]（OECD）[[Centre for Educational Research and Innovation\|教育研究与创新中心]]（CERI）跨国学术对话，在国际权威期刊发表多篇关于[[Third Space Discourse\|第三空间话语]]、实践本位科研制度化与全系统[[Cumulative Knowledge Base\|累积性知识库]]建构的前沿论著。[[Argument_Bangs_2022_PerspectivesOnResearch\|(Bangs et al., 2022, pp. 217–220)]]

@@ -12,7 +12,7 @@ title: "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch26"
 argument_key: "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch26"
 argument_display_title: "Research Methods in Education · Ch26"
 argument_kind: "book-chapter"
-argument_related_count: 56
+argument_related_count: 58
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -38,6 +38,7 @@ related_concepts:
   - "[[Self-spectator]]"
   - "[[Dramatic Tension]]"
   - "[[Creativity]]"
+  - "[[Student Attitude]]"
   - "[[Received Knowledge]]"
   - "[[Computer Simulation]]"
   - "[[Virtual World]]"
@@ -67,6 +68,7 @@ related_concepts:
   - "[[Rote Learning]]"
   - "[[First and Second Order Emotion]]"
   - "[[Informed Consent]]"
+  - "[[Learning Outcomes]]"
   - "[[Advance Organizers]]"
   - "[[Research Tool]]"
   - "[[Deception in Research]]"
@@ -98,7 +100,7 @@ related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch14]]"
 status: draft
 created: 2026-08-03
-updated: 2026-11-11
+updated: 2026-12-05
 ---
 ---
 
@@ -112,7 +114,7 @@ Carmel O'Sullivan 系统介绍[[Role-playing|角色扮演]]（role-playing）作
 > [!question] 核心问题
 >
 > - **什么是角色扮演？** 一种自发的、戏剧性的、[[Creativity\|创造性]]的教学与研究策略，参与者公开且有意识地承担他人角色，经由简报、表演、脱离角色三阶段运作
-> - **为何用于研究？** 虚构揭示真实，独特地联结情感与认知，让参与者在无惩罚区（no-penalty zone）内探索行为与态度，制造而非[[Received Knowledge\|接收知识]]
+> - **为何用于研究？** 虚构揭示真实，独特地联结情感与认知，让参与者在无惩罚区（no-penalty zone）内探索行为与[[Student Attitude|态度]]，制造而非[[Received Knowledge\|接收知识]]
 > - **需要注意什么？** 欺骗、隐性许可、角色面具等伦理风险，以[[Stanford Prison Experiment\|斯坦福监狱实验]]（Stanford Prison Experiment）为最极端教训
 > - **如何成功运作？** 戏剧张力、[[Self-spectator\|自观]]、保护入戏与保护入情感，加上八项设计原则与四项组织要点
 > - **证据是什么？** 三项实证研究分别检验角色扮演的效果、作为评估工具的有效性和录像回放对反思深度的作用
@@ -547,7 +549,7 @@ Ginsburg（1978）的批评针对的是支撑行为主义取向角色扮演的�
 > **理论要求** Sellers（2002, p. 499）指出，投入角色扮演活动要求学生了解护理理论和模型的要义，并展示护理理论与临床实践的相关性。这种主动学习方法强化了学生对一系列相关理论家对学科的历史贡献的意识。
 >
 > **核心发现**（经六次实施后）
-> - 学习成果满意达成
+> - [[Learning Outcomes|学习成果]]满意达成
 > - 学生承担协作责任和自我责任
 > - 学生进行大量课外阅读以应对角色活动的挑战
 > - 培养了对护理理论的积极态度

@@ -9,9 +9,9 @@ title: "Argument_Amos_2022_Springer"
 argument_key: "Argument_Amos_2022_Springer"
 argument_display_title: "Which vision of education for late modernity? In M"
 argument_kind: "book"
-argument_related_count: 59
-argument_related_level: 5
-argument_related_stars: "💎⭐⭐"
+argument_related_count: 62
+argument_related_level: 6
+argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
 book_title: "Geopolitical Transformations in Higher Education: Imagining, Fabricating and Contesting Innovation"
 citation: "Amos, S. K. (2022). Which vision of education for late modernity? In M. Parreira do Amaral & C. Thompson (Eds.), *Geopolitical transformations in higher education: Imagining, fabricating and contesting innovation* (pp. 53–65). Springer."
@@ -47,6 +47,7 @@ related_concepts:
   - "[[Learner Autonomy]]"
   - "[[Self-Directed Learning]]"
   - "[[Research Universities]]"
+  - "[[Instructional Design]]"
   - "[[Lecturing]]"
   - "[[Pluriverse]]"
   - "[[Wicked Problem]]"
@@ -54,12 +55,14 @@ related_concepts:
   - "[[Haraway's SF]]"
   - "[[Humosity]]"
   - "[[Mondialisation]]"
+  - "[[Learning Outcomes]]"
   - "[[Apprenticeship]]"
   - "[[Epoché]]"
   - "[[Ubuntu]]"
   - "[[Buen Vivir]]"
   - "[[New Public Management]]"
   - "[[Didaktik]]"
+  - "[[Student Attitude]]"
   - "[[Ontology]]"
 related_theories:
   - "[[Transitology]]"
@@ -93,7 +96,7 @@ sources:
 part_of: "[[Argument_Parreira do Amaral_2022_Springer]]"
 status: draft
 created: 2026-05-08
-updated: 2026-11-21
+updated: 2026-12-05
 year: 2022
 doi: ""
 citation_aliases:
@@ -206,7 +209,7 @@ citation_aliases:
 > - **教师的数字素养** 专业技能的分布极不均衡
 > - **学生的[[Learner Autonomy\|自主学习]]准备度** 低收入家庭的学生更依赖学校提供的结构和指导，数字化的"[[Self-Directed Learning\|自导学习]]"模式对他们更不友好
 >
-> > 例：两所同一城市的大学——一所富裕的[[Research Universities|研究型大学]]和一所资源紧张的社区学院——同时转向在线教学。前者投资了虚拟现实实验室、专业视频制作团队和教学设计师。后者用 Zoom 的免费版本，教师独自对着屏幕[[Lecturing|讲课]]。两所学校的学生的"在线学习体验"完全不同。数字化没有消除差距，它在数字化层面重新创造了差距。(p.58, 60–61)
+> > 例：两所同一城市的大学——一所富裕的[[Research Universities|研究型大学]]和一所资源紧张的社区学院——同时转向在线教学。前者投资了虚拟现实实验室、专业视频制作团队和[[Instructional Design|教学设计]]师。后者用 Zoom 的免费版本，教师独自对着屏幕[[Lecturing|讲课]]。两所学校的学生的"在线学习体验"完全不同。数字化没有消除差距，它在数字化层面重新创造了差距。(p.58, 60–61)
 >
 > 更根本的是，**教育的"成员身份创造"功能在弱化**。大型公立学校承担着最重要的社会化任务——把年轻人培养成公民、培养他们对"共同善"的担当。但如果未来教育变成了高度个性化的微证书和自导学习路径的拼贴，那么"共同经验"在哪里？民主社会需要公民共享的基础知识和公共叙事，而超个性化的教育对这一基础构成威胁。
 >
@@ -256,7 +259,7 @@ citation_aliases:
 >
 > 她给出两个相互加强的解释：第一，大众教育——无论是国家中心还是市场中心——是问题的**一部分**而非解决方案。它的 DNA 里编码了竞争、增长和"粗野个人主义"（rugged individualism），正是制造了 Haraway and Escobar 所批评的全球问题的那种心态。第二，他们似乎**把社会化视为理所当然**——教育会随着共同体的转型而自动发生(p.63)。
 >
-> > 例：Haraway 在 *Staying with the Trouble* 的最后一章设想的社区，以 SF 为核心活动——人们聚在一起讲故事、编织线绳图案、创造跨物种的关系叙事。但她没有讨论谁来教孩子识字、谁来评估学习成果、谁来认证技能。在某种程度上，她设想的学习是一种"[[Apprenticeship|学徒制]]"式的、嵌在日常生活和共同体关系中的过程——不是发生在称为"学校"的专门机构里。
+> > 例：Haraway 在 *Staying with the Trouble* 的最后一章设想的社区，以 SF 为核心活动——人们聚在一起讲故事、编织线绳图案、创造跨物种的关系叙事。但她没有讨论谁来教孩子识字、谁来评估[[Learning Outcomes|学习成果]]、谁来认证技能。在某种程度上，她设想的学习是一种"[[Apprenticeship|学徒制]]"式的、嵌在日常生活和共同体关系中的过程——不是发生在称为"学校"的专门机构里。
 >
 > Amos 指出，如果一定要为 Haraway 的愿景找一位教育理论家，那应该是 **[[John Dewey]]** 而非 Wilhelm von Humboldt 或 Maria Montessori。Dewey 强调教育与经验、与民主生活、与共同体的连续性——与 Haraway 的"在稠密的当下好好生、好好死"（live and die well together in a thick present）的伦理有相通之处。
 >
@@ -274,7 +277,7 @@ citation_aliases:
 >
 > > 例：想象两种替代方案：方案 A——所有教育变成私人事务，家庭各自购买教育服务，"教育公平"的讨论也随之消失，因为你不再有"公共教育"这个对象可以问责。方案 B——保留公共教育的问责性，但用后人类主义的组织原则重建它：不按学科切割知识、以 connectivity 和 response-ability 取代竞争作为组织逻辑、鼓励协作和非二元思维、关注物质和非物质的多元纠缠。Amos 呼吁的是方案 B——一条更难走，但更负责任的路。
 >
-> 她的最终立场可归结为一个研究和实践的议程：**我们需要一种新的教育理论**——不是关于"怎么教"（[[Didaktik]]）的技术理论，而是在更根本的层面回答"我们想怎样一起生活"（How do we want to live together?）的理论。这个理论的特征是：拒绝知识的区隔化组织、以 connectivity 和 response-ability 为组织原则、鼓励协作、对人类中心主义的意识形态持批判态度、提倡非二元思维和自我的非固化、关注物质和非物质的多元纠缠(pp.60, 64)。
+> 她的最终立场可归结为一个研究和实践的议程：**我们需要一种新的教育理论**——不是关于"怎么教"（[[Didaktik]]）的技术理论，而是在更根本的层面回答"我们想怎样一起生活"（How do we want to live together?）的理论。这个理论的特征是：拒绝知识的区隔化组织、以 connectivity 和 response-ability 为组织原则、鼓励协作、对人类中心主义的意识形态持批判[[Student Attitude|态度]]、提倡非二元思维和自我的非固化、关注物质和非物质的多元纠缠(pp.60, 64)。
 >
 
 > [!success] 主要发现

@@ -11,7 +11,7 @@ subtype: event
 region: germany
 fact_region: "germany"
 fact_kind: "event"
-fact_related_count: 25
+fact_related_count: 29
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#fef3c7"
@@ -23,6 +23,7 @@ tags:
 related_concepts:
   - "[[Visible Learning]]"
   - "[[Document]]"
+  - "[[Normal School]]"
   - "[[Discourse]]"
   - "[[Individualised Instruction]]"
   - "[[Teacher as Activator]]"
@@ -37,6 +38,8 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[John Hattie]]"
+  - "[[Wolfgang Beywl]]"
+  - "[[Klaus Zierer]]"
   - "[[Ewald Terhart]]"
   - "[[Hilbert Meyer]]"
   - "[[Hans-Günter Rolff]]"
@@ -44,6 +47,7 @@ related_persons:
 related_facts:
   - "[[UNESCO Institute for Statistics]]"
   - "[[UNESCO]]"
+  - "[[International Standard Classification of Education]]"
   - "[[Russian Translation of Visible Learning]]"
 related_arguments:
   - "[[Argument_Beywl_Zierer_2014_TranslationAndRevision]]"
@@ -63,16 +67,16 @@ updated: 2026-12-05
 
 > [!event-context] 事件背景
 > - **时间跨度 / 空间地理** 翻译与修订工作历时约 100 天，德文版于 2013 年 4 月正式面世并在奥尔登堡举办发布会；后续纠错、再版及教师版出版延续至 2014 年，地理范围覆盖德国、奥地利与瑞士德语区。[[Argument_Beywl_Zierer_2014_TranslationAndRevision|(Beywl & Zierer, 2014, pp. 147–148, 156, 160)]]
-> - **核心当事主体** 译者与修订主持人沃尔夫冈·贝伊尔（Wolfgang Beywl）与克劳斯·齐勒（Klaus Zierer），瑞士西北应用科学大学师范学院与卡尔·冯·奥西茨基奥尔登堡大学组成的六人团队，原著者约翰·哈蒂，以及巴尔特曼斯韦勒施耐德·霍恩格伦出版社（Schneider Hohengehren）。[[Argument_Beywl_Zierer_2014_TranslationAndRevision|(Beywl & Zierer, 2014, pp. 147, 156, 162)]]
+> - **核心当事主体** 译者与修订主持人[[Wolfgang Beywl|沃尔夫冈·贝伊尔]]（Wolfgang Beywl）与[[Klaus Zierer|克劳斯·齐勒]]（Klaus Zierer），瑞士西北应用科学大学师范学院与卡尔·冯·奥西茨基奥尔登堡大学组成的六人团队，原著者约翰·哈蒂，以及巴尔特曼斯韦勒施耐德·霍恩格伦出版社（Schneider Hohengehren）。[[Argument_Beywl_Zierer_2014_TranslationAndRevision|(Beywl & Zierer, 2014, pp. 147, 156, 162)]]
 > - **深层制度与学术背景** 德语教育学界长期以德语发表和阅读[[Document|文献]]，对英语教育专业语言及盎格鲁-撒克逊教育体制的熟悉度有限；与此同时，近数十年德语区实证教育研究不断拓展，一线校长、教师、教育政策制定者与家长对经验证据的需求日益增长。[[Argument_Beywl_Zierer_2014_TranslationAndRevision|(Beywl & Zierer, 2014, pp. 147–149)]]
 > - **直接动因** 英语原著在国际学界获得强烈反响，但在德语区出现脱离细读、仅凭排行榜与气压计做仓促推断的“快餐式哈蒂解读”（Fast-Food-Hattie）倾向，促使译者团队通过完整译本与配套网站为深入阅读与本土衔接提供文本基础。[[Argument_Beywl_Zierer_2014_TranslationAndRevision|(Beywl & Zierer, 2014, pp. 149–150, 154–155)]]
 
 ---
 
 > [!dev-timeline] 事件推进历程
-> - **2012–2013 年初 — 百日译校与系统修订** 瑞士西北应用科学大学师范学院与奥尔登堡大学六人团队在约 100 天内完成全书翻译，围绕完整性、一致性与统计正确性三项原则补充缺失因素说明（课堂行为，classroom behavioral）与气压计，统一全部 6 大领域与 138 项因素命名，并与哈蒂合作校正全书[[Common Language Effect Size|通用语言效应量]]（Common Language [[Effect Size]], CLE）数值及第 11 章两张核心总结表。[[Argument_Beywl_Zierer_2014_TranslationAndRevision|(Beywl & Zierer, 2014, pp. 156–157)]]
+> - **2012–2013 年初 — 百日译校与系统修订** 瑞士西北应用科学大学[[Normal School|师范学院]]与奥尔登堡大学六人团队在约 100 天内完成全书翻译，围绕完整性、一致性与统计正确性三项原则补充缺失因素说明（课堂行为，classroom behavioral）与气压计，统一全部 6 大领域与 138 项因素命名，并与哈蒂合作校正全书[[Common Language Effect Size|通用语言效应量]]（Common Language [[Effect Size]], CLE）数值及第 11 章两张核心总结表。[[Argument_Beywl_Zierer_2014_TranslationAndRevision|(Beywl & Zierer, 2014, pp. 156–157)]]
 > - **2013 年 4–5 月 — 奥尔登堡发布与德语区轰动** 2013 年 4 月哈蒂亲赴奥尔登堡大学出席《让学习可见》发布会，教师与全国媒体踊跃到场；德国、奥地利、瑞士主流日报、广播和电视密集报道。该书附带 120 页数据附录与大量统计指标，仍在短期内销量突破五位数，并于 2013 年 5 月初短暂进入德国非虚构类畅销书榜前 20 名。[[Argument_Beywl_Zierer_2014_TranslationAndRevision|(Beywl & Zierer, 2014, p. 147)]]
-> - **2013–2014 年 — 配套网站、勘误迭代与教师版推出** 译者同步上线互动网站（`lernen-sichtbarmachen.net`），提供术语表、可检索的哈蒂因素表、基于[[UNESCO Institute for Statistics|联合国教科文组织统计研究所]]（[[UNESCO]] Institute for Statistics, UIS）国际教育标准分类法（International Standard Classification of Education, ISCED）的学制对照表及勘误专栏；吸纳各领域专家反馈后于第一版重印及第二修订版持续修正，并于 2014 年推出涵盖约 900 项[[Meta-analysis|元分析]]与 150 项因素的《让学习可见：教师版》（*Lernen sichtbar machen für Lehrpersonen*）。[[Argument_Beywl_Zierer_2014_TranslationAndRevision|(Beywl & Zierer, 2014, pp. 148–149, 157–160)]]
+> - **2013–2014 年 — 配套网站、勘误迭代与教师版推出** 译者同步上线互动网站（`lernen-sichtbarmachen.net`），提供术语表、可检索的哈蒂因素表、基于[[UNESCO Institute for Statistics|联合国教科文组织统计研究所]]（[[UNESCO]] Institute for Statistics, UIS）[[International Standard Classification of Education|国际教育标准分类法]]（International Standard Classification of Education, ISCED）的学制对照表及勘误专栏；吸纳各领域专家反馈后于第一版重印及第二修订版持续修正，并于 2014 年推出涵盖约 900 项[[Meta-analysis|元分析]]与 150 项因素的《让学习可见：教师版》（*Lernen sichtbar machen für Lehrpersonen*）。[[Argument_Beywl_Zierer_2014_TranslationAndRevision|(Beywl & Zierer, 2014, pp. 148–149, 157–160)]]
 
 ---
 

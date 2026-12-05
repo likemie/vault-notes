@@ -7,7 +7,7 @@ aliases:
 summary: "指全球教育治理与比较教育政策研究从传统的入学机会、学制年限与公共财政投入等输入端指标，根本性转向将大规模标准化测评中的可度量学业产出确立为最高评判准则的范式演变，由法兹尔·里兹维与杰森·比奇等学者系统阐述。"
 type: concept
 domain: "comparative-education"
-related_count: 31
+related_count: 32
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -21,6 +21,7 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Construct]]"
   - "[[International Large-Scale Assessments]]"
+  - "[[Learning Outcomes]]"
   - "[[Document]]"
   - "[[Comparative Turn in Education Policy]]"
   - "[[Policy Borrowing]]"
@@ -57,13 +58,13 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-13
-updated: 2026-11-15
+updated: 2026-12-05
 ---
 
 ---
 
 > [!def] Performative Turn
-> 表现主义转向（Performative Turn），亦称行为绩效转向，指 20 世纪末至 21 世纪初全球教育政策与比较教育研究中发生的[[Epistemology|认识论]]与治理[[Paradigm|范式]]转变；该[[Construct|构念]]揭示了国家治理与跨国组织将政策重心从早期的入学机会普及、学校建筑设施供给及公共经费占国民生产总值比例等“输入与规模指标”，彻底转向以[[International Large-Scale Assessments|国际大规模学生评估]]（如 [[PISA]]、[[TIMSS]]）中可测量、可比较的认知学业产出（Measurable Student Learning Outcomes）作为评判教育体系效能与制度正当性的最高基准。[[Argument_Barrenechea_2023_JEC|(Barrenechea et al., 2023, p. 495)]]
+> 表现主义转向（Performative Turn），亦称行为绩效转向，指 20 世纪末至 21 世纪初全球教育政策与比较教育研究中发生的[[Epistemology|认识论]]与治理[[Paradigm|范式]]转变；该[[Construct|构念]]揭示了国家治理与跨国组织将政策重心从早期的入学机会普及、学校建筑设施供给及公共经费占国民生产总值比例等“输入与规模指标”，彻底转向以[[International Large-Scale Assessments|国际大规模学生评估]]（如 [[PISA]]、[[TIMSS]]）中可测量、可比较的认知学业产出（Measurable Student [[Learning Outcomes]]）作为评判教育体系效能与制度正当性的最高基准。[[Argument_Barrenechea_2023_JEC|(Barrenechea et al., 2023, p. 495)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 指向全球教育政策逻辑中以量化可比测验数据为唯一结果导向的价值重构机制。

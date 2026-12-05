@@ -11,7 +11,7 @@ subtype: organization
 region: global
 fact_region: "global"
 fact_kind: "organization"
-fact_related_count: 15
+fact_related_count: 16
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
@@ -42,6 +42,7 @@ related_facts:
   - "[[OECD]]"
   - "[[World Bank]]"
   - "[[World Development Indicators]]"
+  - "[[International Standard Classification of Education]]"
   - "[[Programme for the International Assessment of Adult Competencies]]"
   - "[[UN Sustainable Development Goals]]"
 related_arguments:
@@ -49,7 +50,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-12
-updated: 2026-11-19
+updated: 2026-12-05
 ---
 
 > [!claim] 核心定位
@@ -87,7 +88,7 @@ updated: 2026-11-19
 > [!finding-cards] 核心产品与业务矩阵
 > - **旗舰研究出版物** 《世界就业与社会展望》（World Employment and Social Outlook，WESO）；《全球工资报告》（Global Wage Report）；《体面劳动国家概况》（Decent Work Country Profiles）。
 > - **数据库** ILOSTAT——全球最全面的劳动力市场统计数据库，为[[OECD\|经合组织]]、[[World Bank\|世界银行]][[World Development Indicators\|世界发展指标库]]等提供底层劳动力数据。
-> - **职业培训与技能标准** 主持 ISCO（国际职业标准分类）修订与 TVET（技术与职业教育培训）国际政策指南制定，与[[UNESCO\|教科文组织]] ISCED 共同构成[[International Education\|国际教育]]—劳动力对接的分类桥梁。
+> - **职业培训与技能标准** 主持 ISCO（国际职业标准分类）修订与 TVET（技术与职业教育培训）国际政策指南制定，与[[UNESCO\|教科文组织]] [[International Standard Classification of Education|ISCED]] 共同构成[[International Education\|国际教育]]—劳动力对接的分类桥梁。
 > - **规范性公约旗舰** 第 111 号公约（就业与职业歧视）、第 138 号公约（最低就业年龄）、第 182 号公约（消除最恶劣形式童工）——与教育机会剥夺直接相关的核心公约。[[Argument_Steiner-Khamsi_2024_CE\|(Steiner-Khamsi, Martens, et al., 2024, p. 540)]]
 
 ---

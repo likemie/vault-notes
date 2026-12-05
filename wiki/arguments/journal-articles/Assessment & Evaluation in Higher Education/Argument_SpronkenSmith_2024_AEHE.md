@@ -11,7 +11,7 @@ title: "Argument_SpronkenSmith_2024_AEHE"
 argument_key: "Argument_SpronkenSmith_2024_AEHE"
 argument_display_title: "Perceptions of graduate attribute development and application in PhD graduates from US and NZ universities"
 argument_kind: "journal-article"
-argument_related_count: 23
+argument_related_count: 26
 argument_related_level: 2
 argument_related_stars: "⭐⭐"
 argument_related_color: "#dbeafe"
@@ -29,6 +29,8 @@ related_concepts:
   - "[[21st Century Skills and Competencies Discourse]]"
   - "[[Employability]]"
   - "[[Outcomes-based Education]]"
+  - "[[Learning Outcomes]]"
+  - "[[Academisation]]"
   - "[[Disciplinary Socialization]]"
   - "[[Higher-Order Thinking Skills]]"
   - "[[Language Skills]]"
@@ -38,6 +40,7 @@ related_concepts:
   - "[[Document]]"
   - "[[Creativity]]"
   - "[[Time Management]]"
+  - "[[Capacity for Change]]"
   - "[[Research Universities]]"
 related_theories: []
 related_methods:
@@ -57,7 +60,7 @@ sources:
 part_of: ''
 status: draft
 created: '2026-05-26'
-updated: 2026-10-30
+updated: 2026-12-05
 ---
 > [!question]
 > 针对高等教育机构面临的博士培养成效与质量认证压力，探讨不同国家和学科的博士毕业生，在多大程度上感知到博士阶段帮助其发展了[[Graduate Attributes\|毕业生特质]]，以及这些特质在职场中的实际应用程度，以识别博士培养中的系统性薄弱环节。
@@ -75,7 +78,7 @@ updated: 2026-10-30
 > | **毕业生特质**<br>[[Graduate Attributes]] | 大学社群达成共识，期望学生在学期间发展的品质、技能与理解力，这些特质不仅塑造其专业贡献，也塑造其作为公民的贡献。在此用于确定博士生应具备的多元、立体能力维度。 |
 > | **全球公民素养**<br>[[Global Citizenship]] | 包含跨媒介技术的数字素养（digital literacy）、同理并理解多元视角的文化素养（cultural literacy）、跨文化协商的社会沟通素养（socio-communicative literacy）以及关注可持续发展的环境素养（environmental literacy）。在此用于细化并测量博士生在研究相关技能之外的社会和伦理属性。 |
 > | **21世纪技能与胜任力话语**<br>[[21st Century Skills and Competencies Discourse]] | 关于毕业生应当具备可转移、跨情境的通用能力以应对复杂多变职场的全球性教育改革话语。在此用于呼应博士学位质量保证与提升[[Employability\|就业能力]]（employability）的现实背景。 |
-> | **结果导向教育**<br>[[Outcomes-based Education]] | 以学生学习成果（即毕业时所能获得的知识、能力与素养）为核心导向的教学质量保障与课程设计模式。在此用于分析高等教育机构面临的博士培养质量认证和成效评估压力。 |
+> | **结果导向教育**<br>[[Outcomes-based Education]] | 以学生[[Learning Outcomes\|学习成果]]（即毕业时所能获得的知识、能力与素养）为核心导向的教学质量保障与课程设计模式。在此用于分析高等教育机构面临的博士培养质量认证和成效评估压力。 |
 
 ---
 
@@ -151,7 +154,7 @@ updated: 2026-10-30
 > > | 学科领域 | 团队合作特征 | 沟通技能短板 |
 > > |---|---|---|
 > > | **科学学科** | 拥有天然的实验室协作环境，但缺乏正式的冲突管理与团队培训。 | 偏重学术圈内交流，向普通公众解释科学问题时语言“不可及”。 |
-> > | **人文与社会科学** | 秉持独立研究的学科规范，几乎完全缺乏团队工作与协作的机会。 | 习惯于学术化、长篇幅的书面表达，缺乏针对多元受众的转译能力。 |
+> > | **人文与社会科学** | 秉持独立研究的学科规范，几乎完全缺乏团队工作与协作的机会。 | 习惯于[[Academisation\|学术化]]、长篇幅的书面表达，缺乏针对多元受众的转译能力。 |
 
 ---
 
@@ -225,7 +228,7 @@ updated: 2026-10-30
 
 > [!finding-cards] 核心发现
 > 1. **能力发展存在显著的研究者偏向与通用技能差距** 博士阶段对研究技能（均值为 4.4）、分析技能（均值为 4.4）和学术严谨性（均值为 4.3）的训练极强，甚至高于职场的实际需求；但在团队合作（均值为 2.9）和环境素养（均值为 2.8）等协作与社会性特质上的培养水平极低。
-> 2. **职场应用需求与学校培养的系统性脱节** 对比发展与应用评分，职场对大部分[[Graduate Attributes\|毕业生素养]]的应用需求显著高于博士阶段的发展感知，其中团队合作的供给缺口最大（差值为 1.3），其次是自信心（差值为 0.9）、口头沟通与实施变革能力（差值均为 0.8），且这一差距在不同国家和课程制度的大学毕业生中表现高度一致。
+> 2. **职场应用需求与学校培养的系统性脱节** 对比发展与应用评分，职场对大部分[[Graduate Attributes\|毕业生素养]]的应用需求显著高于博士阶段的发展感知，其中团队合作的供给缺口最大（差值为 1.3），其次是自信心（差值为 0.9）、口头沟通与实施[[Capacity for Change|变革能力]]（差值均为 0.8），且这一差距在不同国家和课程制度的大学毕业生中表现高度一致。
 > 3. **院系导师文化对职业社会化渠道的限制** 在 136 名毕业生中仅有 2 人制定了个人发展计划，其职业准备的普遍缺失主要受制于院系“默认所有人进入学术界”的假设，非学术路径常被暗示为“次等选择”，导致非学术职业信息的严重匮乏。
 
 > [!stat-cards]- 核心数据

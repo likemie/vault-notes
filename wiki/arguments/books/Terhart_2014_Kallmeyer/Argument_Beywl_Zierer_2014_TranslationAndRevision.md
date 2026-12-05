@@ -7,9 +7,9 @@ title: "Argument_Beywl_Zierer_2014_TranslationAndRevision"
 argument_key: "Argument_Beywl_Zierer_2014_TranslationAndRevision"
 argument_display_title: "„Visible Learning“ wird zu „Lernen sichtbar machen“: Ein Kommentar zur Übersetzung und Überarbeitung der Hattie-Studie"
 argument_kind: "book-chapter"
-argument_related_count: 38
-argument_related_level: 3
-argument_related_stars: "💎"
+argument_related_count: 43
+argument_related_level: 4
+argument_related_stars: "💎⭐"
 argument_related_color: "#fef3c7"
 authors:
   - "Beywl, W."
@@ -37,6 +37,7 @@ related_concepts:
   - "[[Effective Factor Bundle]]"
   - "[[Barometer of Achievement]]"
   - "[[Homework]]"
+  - "[[Summer Vacation Length]]"
   - "[[Co-Teaching]]"
   - "[[Individualised Instruction]]"
   - "[[Euphemism Treadmill]]"
@@ -45,13 +46,12 @@ related_concepts:
   - "[[Academic Achievement]]"
   - "[[Student Attitude]]"
   - "[[Dialogue in Education]]"
-  - "[[Summer Vacation Length]]"
   - "[[Peer-Supported Learning]]"
   - "[[Multi-Grade Classes]]"
-  - "[[Creativity]]"
   - "[[Microteaching]]"
   - "[[Mastery Learning]]"
   - "[[Falsification]]"
+  - "[[Learning Outcomes]]"
   - "[[Primary and Secondary Documents]]"
   - "[[Problem-Based Learning]]"
   - "[[Direct Instruction]]"
@@ -67,14 +67,19 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[John Hattie]]"
+  - "[[Wolfgang Beywl]]"
+  - "[[Klaus Zierer]]"
   - "[[Steven Pinker]]"
   - "[[Ewald Terhart]]"
+  - "[[Christian Wolff]]"
+  - "[[Mark Bray]]"
   - "[[Andreas Helmke]]"
 related_facts:
   - "[[German Translation of Visible Learning]]"
   - "[[UNESCO Institute for Statistics]]"
   - "[[Gymnasium]]"
   - "[[Education Resources Information Center]]"
+  - "[[International Standard Classification of Education]]"
 related_arguments:
   - "[[Argument_Terhart_2011_JCS]]"
 sources:
@@ -91,9 +96,9 @@ updated: 2026-12-05
 > 德语教育学者使用英语写作和阅读的比例依然偏低，一线教师也急需便于上手的母语读本，加之德语区既有研究需要借助本土文本接入国际体系，推出[[German Translation of Visible Learning|《可见的学习》德译本]]具有现实必要性（pp. 148–149）。通过完整译本、配套网站与围绕完整性、一致性及统计正确性展开的百日修订，能够纠正脱离细读、忽视跨国差异与因素交互的快餐式哈蒂解读三类误读，将关注焦点从单一[[Effect Size|效应量]]排行榜拉回校本情境中的[[Effective Factor Bundle|强效因子束]]；面对德语教育学内部多重术语史造成的理解障碍与情绪对立，唯有坚持清晰界定术语，并将塔西佗格言不带愤怒与偏私（*sine ira et studio*）与教育热情相结合，才能推动持续的学术对话（pp. 152–161）。
 
 > [!concept-lens] 阅读透镜
-> - **对象** [[John Hattie|约翰·哈蒂]]（John Hattie）《[[Visible Learning|可见的学习]]》（2009）德语译修订本《让学习可见》（2013）的百日翻译修订实践、统计与图形校勘、核心术语决策及德语区公共与学术接受过程。
+> - **对象** [[Wolfgang Beywl|沃尔夫冈·贝伊尔]]（Wolfgang Beywl）与[[Klaus Zierer|克劳斯·齐勒]]（Klaus Zierer）主持[[John Hattie|约翰·哈蒂]]（John Hattie）《[[Visible Learning|可见的学习]]》（2009）德语译修订本《让学习可见》（2013）的百日翻译修订实践、统计与图形校勘、核心术语决策及德语区公共与学术接受过程。
 > - **张力** 一端是哈蒂排行榜与[[Barometer of Achievement|成就气压计]]带来的高度复杂性简化诱惑、宗教化情绪隐喻及德语教育学内部彼此划界的术语史；另一端是课堂教与学的多因素交互本质、跨国学制差异以及教育价值敏感词的持续语义更替。
-> - **贡献** 系统公开德译修订本的统计校正范围与六组关键概念译法理据，借[[Homework|家庭作业]]、暑期、[[Co-Teaching|协同教学]]与混龄班四项实证议题拆解快餐式哈蒂解读三类谬误，并以[[Individualised Instruction|个性化教学]]揭示跨语际术语史错位对实证发现外推的破坏机制。
+> - **贡献** 系统公开德译修订本的统计校正范围与六组关键概念译法理据，借[[Homework|家庭作业]]、[[Summer Vacation Length|暑期]]、[[Co-Teaching|协同教学]]与混龄班四项实证议题拆解快餐式哈蒂解读三类谬误，并以[[Individualised Instruction|个性化教学]]揭示跨语际术语史错位对实证发现外推的破坏机制。
 
 ---
 
@@ -107,7 +112,7 @@ updated: 2026-12-05
 > | **不带愤怒与偏私的对话伦理**<br>Sine ira et studio（Tacitus） | 将冷静客观的学术审视与哈蒂倡导的教育热情相结合，界定教育学界应对价值分歧与术语争议的长期实践规范（p. 161）。 |
 
 > [!warrant]- 理论如何支撑论证
-> 五项分析工具依次贯穿四个论证环节：[[Ewald Terhart|埃瓦尔德·特哈特]]（Ewald Terhart）的跨大西洋教学论史（Terhart, 2012）确立翻译必要性的历史坐标；沃尔夫冈·布雷钦卡（Wolfgang Brezinka）的隐喻批判（Brezinka, 1990）与史蒂文·平克（Steven Pinker）提出的[[Euphemism Treadmill|委婉语踏车]]（Pinker, 2003）解释情绪化赞誉与价值敏感词如何扭曲跨语际接受，并直接指导译本术语策略；[[Effective Factor Bundle|强效因子束]]把批判快餐式读榜落脚于可操作的课堂交互与财政配置逻辑；最终借塔西佗格言回应德语教育学术语史分歧引发的长期情绪张力。
+> 五项分析工具依次贯穿四个论证环节：[[Ewald Terhart|埃瓦尔德·特哈特]]（Ewald Terhart）的跨大西洋教学论史（Terhart, 2012）确立翻译必要性的历史坐标；[[Christian Wolff|沃尔夫]]冈·[[Mark Bray|布雷]]钦卡（Wolfgang Brezinka）的隐喻批判（Brezinka, 1990）与史蒂文·平克（Steven Pinker）提出的[[Euphemism Treadmill|委婉语踏车]]（Pinker, 2003）解释情绪化赞誉与价值敏感词如何扭曲跨语际接受，并直接指导译本术语策略；[[Effective Factor Bundle|强效因子束]]把批判快餐式读榜落脚于可操作的课堂交互与财政配置逻辑；最终借塔西佗格言回应德语教育学术语史分歧引发的长期情绪张力。
 
 ---
 
@@ -221,7 +226,7 @@ updated: 2026-12-05
 > - **现实后果：先入为主的推论经关系网络进入决策层酿成损害**
 >   当人脉广泛的倡议者把基于片面读榜、跨国盲目套用且无视交互与成本收益的成见推入决策机构时，便会导致取消作业、压缩暑期或全面否定协同教学与混龄班等实质损害（p. 154）。
 > - **纠偏路径：母语全译本与互动网站恢复理论深度与校本迁移条件**
->   出版德译全本并配建互动网站，能显著提升读者研读细微论证的概率，防止该书沦为转瞬即逝的统计数字秀，使实践者把握统计背后的核心理论（热忱娴熟教师聚焦学生对教学内容的认知投入，Hattie, 2013, p. 280），进而完成向历史形成的、具文化特异性的具体学校与课堂的[[Creativity|创造性]]迁移（p. 155）。
+>   出版德译全本并配建互动网站，能显著提升读者研读细微论证的概率，防止该书沦为转瞬即逝的统计数字秀，使实践者把握统计背后的核心理论（热忱娴熟教师聚焦学生对教学内容的认知投入，Hattie, 2013, p. 280），进而完成向历史形成的、具文化特异性的具体学校与课堂的创造性迁移（p. 155）。
 
 ---
 
@@ -249,7 +254,7 @@ updated: 2026-12-05
 > | **Evidence** | 全书 11 章出现逾 160 次；德语同源词 Evidenz 在日常与哲学语境中易被理解为不言自明的直观显现，偏离可[[Falsification\|证伪]]实证数据本义。 | 关键位置译作经验佐证（empirische Belege），明确其依托系统数据采集与分析、且原则上可被反驳的经验属性（p. 157）。 |
 > | **Contributions** | 贯穿 6 大领域 7 章主标题及正文多处；同时囊括因果影响（influences/effects）与仅属相关的联系或交互作用，读者极易将后者误作前者。 | 保留其兼含因果与相关的包容性，并在配套网站哈蒂表中提供按原因与交互作用分别检索的功能（pp. 157–158）。 |
 > | **Intervention** | 须与同样被视作具因果作用、却难以由学校直接改变的背景因素（如家庭结构）明确区分。 | 界定为被建模为因果起效、且可由教育系统行动者在中短期内调控强度或选择中止的塑造性影响因素（p. 158）。 |
-> | **Outcomes** | 原著在两类语境下混用：既指学习成就与习得能力（learning outcomes），又指代研究发现，容易引发歧义。 | 德译本专用于指称目标群体（多为中小学生或大学生）在知识、态度、技能或能力上出现的预期变化或稳定状态（Beywl & Niestroj, 2009）；同时说明原著虽承认方法、个人与社会能力均属成果，但系统评估仍主要限于读写数理等学科认知成绩（p. 158）。 |
+> | **[[Learning Outcomes\|Outcomes]]** | 原著在两类语境下混用：既指[[Learning Outcomes\|学习成果]]与习得能力（learning outcomes），又指代研究发现，容易引发歧义。 | 德译本专用于指称目标群体（多为中小学生或大学生）在知识、态度、技能或能力上出现的预期变化或稳定状态（Beywl & Niestroj, 2009）；同时说明原著虽承认方法、个人与社会能力均属成果，但系统评估仍主要限于读写数理等学科认知成绩（p. 158）。 |
 > | **Student** | 英语跨全学段通用，而德语 `Studierende` 仅适用于高等教育阶段。 | 统一采用跨学段中性的学习者（Lernende）；当同一句中出现动词 `lernen` 时，改用中小学生（Schülerinnen und Schüler）或视语境用大学生（Studierende）以避重复（p. 158）。 |
 > | **Activator / Facilitator** | 德语接受界曾提议译为带有鲜明褒贬色彩的挑战者（Herausforderer）与协助者（Erleichterer），易滑入[[Euphemism Treadmill\|委婉语踏车]]式情绪对立。 | 改译为评价色彩更低的导演（Regisseur）与引导者/主持人（Moderator），最大限度减少先入为主的价值暗示（pp. 158–159）。 |
 
@@ -257,7 +262,7 @@ updated: 2026-12-05
 
 > [!feature] 四项配套术语、学制与语言规范
 > - **多语权威工具书交叉核验** 广泛参照德语标准教学论著作（Dubs, 2009; Helmke, 2012）、英语教育心理学手册词表（Woolfolk & Perry, 2012）、[[Education Resources Information Center|教育资源信息中心]]（ERIC）新版在线叙词表、哈蒂书目中的大量[[Primary and Secondary Documents|原始文献]]及德语专业文献，逐项审定教育学术语。
-> - **英语学制专名保留与 ISCED 映射** 英语国家的 `Middle School`、`High School` 等学制名称在本土语境中界定清晰；试图用德、奥、瑞三国自身亦未完全统一的学前、初等、中等、高等教育分阶加以置换未能成功，故保留英语原名以保持原始研究制度语境可见，同时在配套网站提供释义、外部链接及对照[[UNESCO Institute for Statistics|联合国教科文组织统计研究所]]（UNESCO Institute for Statistics, 2012）国际教育标准分类法（ISCED 2011）的映射表。
+> - **英语学制专名保留与 [[International Standard Classification of Education|ISCED]] 映射** 英语国家的 `Middle School`、`High School` 等学制名称在本土语境中界定清晰；试图用德、奥、瑞三国自身亦未完全统一的学前、初等、中等、高等教育分阶加以置换未能成功，故保留英语原名以保持原始研究制度语境可见，同时在配套网站提供释义、外部链接及对照[[UNESCO Institute for Statistics|联合国教科文组织统计研究所]]（UNESCO Institute for Statistics, 2012）[[International Standard Classification of Education|国际教育标准分类法]]（ISCED 2011）的映射表。
 > - **性别公平语言与复数策略** 德语性别语法处理远较英语复杂；团队避免机械通篇使用阳性泛指或并列阴阳双性，优先选用通用中性称谓（如 `Lehrpersonen` 译 `teacher`、`Lernende` 译 `students`/`learners`），并在合理范围内将英语单数人物表述转为德语复数（p. 159）。
 > - **连缀长句切分与时态调整** 针对哈蒂偏爱连缀式长句的写作风格，在多处切分或重组句式以提升德语可读性，并在时态上偏离英语原著，优先使用现在时（pp. 159–160）。
 

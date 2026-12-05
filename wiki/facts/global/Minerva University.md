@@ -8,9 +8,9 @@ subtype: organization
 region: global
 fact_region: "global"
 fact_kind: "organization"
-fact_related_count: 19
-fact_related_level: 1
-fact_related_stars: "⭐"
+fact_related_count: 21
+fact_related_level: 2
+fact_related_stars: "⭐⭐"
 fact_related_color: "#dcfce7"
 tags:
 - minerva-university
@@ -21,6 +21,7 @@ tags:
 - level/higher-ed
 related_concepts:
   - "[[Grandes Ecoles]]"
+  - "[[Instructional Design]]"
   - "[[Flipped Classrooms]]"
   - "[[Homework]]"
   - "[[Critical Thinking]]"
@@ -28,6 +29,7 @@ related_concepts:
   - "[[Scientific Method]]"
   - "[[Active Learning]]"
   - "[[Global Citizenship]]"
+  - "[[Learning Outcomes]]"
   - "[[Discourse]]"
   - "[[Geopolitics of Knowledge]]"
   - "[[Champ]]"
@@ -47,7 +49,7 @@ related_arguments:
 confidence: low
 status: draft
 created: '2026-05-07'
-updated: 2026-10-30
+updated: 2026-12-05
 ---
 
 ## 背景
@@ -73,7 +75,7 @@ Minerva University 是一所全球性的营利性高等教育机构，由前 Sna
 
 ### 教学法：完全主动学习
 
-Minerva 的教学设计建立在对传统讲座的根本否定之上——讲座被定性为"教学上有害"。替代方案是"彻底[[Flipped Classrooms|翻转课堂]]"（fully flipped classroom）：所有讲座内容和[[Homework|作业]]在课前通过在线平台在家完成，课堂时间全部用于互动讨论。教授被要求每次发言不超过几分钟，主要角色是引导讨论而非讲授知识（Thompson & Parreira do Amaral, 2022, p.3）。
+Minerva 的[[Instructional Design|教学设计]]建立在对传统讲座的根本否定之上——讲座被定性为"教学上有害"。替代方案是"彻底[[Flipped Classrooms|翻转课堂]]"（fully flipped classroom）：所有讲座内容和[[Homework|作业]]在课前通过在线平台在家完成，课堂时间全部用于互动讨论。教授被要求每次发言不超过几分钟，主要角色是引导讨论而非讲授知识（Thompson & Parreira do Amaral, 2022, p.3）。
 
 这一模式声称基于"学习科学"（learning science）的发现：被动听讲的学习效果远低于主动参与。课堂以研讨会形式进行，每班不超过 20 名学生，以保证每个学生的充分参与([[Argument_Parreira do Amaral_2022_geopolitics-knowledge|Parreira do Amaral, 2022, pp.46–47]])。
 
@@ -116,7 +118,7 @@ Minerva 将其颠覆性模型建立在对传统高等教育四大问题的系统
 ## 制度特征
 
 - **去地方化（De-localization）** 没有校园、没有图书馆、没有教学楼。机构脱离特定物理空间，仅通过数字平台和全球城市轮换维系教学关系
-- **去学科化（De-disciplinarization）** 课程不围绕学科知识体系组织，而是以四项通用能力为核心——"[[Critical Thinking|批判性思维]]、[[Creativity|创造性]]思考、有效沟通、有效互动"，将学习成果从具体知识内容转变为可测量的技能指标
+- **去学科化（De-disciplinarization）** 课程不围绕学科知识体系组织，而是以四项通用能力为核心——"[[Critical Thinking|批判性思维]]、[[Creativity|创造性]]思考、有效沟通、有效互动"，将[[Learning Outcomes|学习成果]]从具体知识内容转变为可测量的技能指标
 - **全面技术监控** ALF 视频平台不仅用于教学互动，更系统性收集和分析学生参与度、发言频率、协作表现等行为数据，实现了教学过程的全面数据化
 - **可复制的商业模式** Minerva 不仅是一所大学——它将自己呈现为高等教育的可扩展、可转让的业务和运营模型。其出版物被定位为"元食谱书"（meta-recipe book），提供了"系统性逻辑、第一原理驱动的制度设计、以及不妥协的迭代过程，以此可以建立新的教育模型"（Nelson et al., 2018, p.377, cited in [[Argument_Parreira do Amaral_2022_geopolitics-knowledge|Parreira do Amaral, 2022, p.47]]）
 - **弥赛亚式使命[[Discourse|话语]]** Minerva 的公开出版物具有"接近弥赛亚式使命承诺"的性质，将自己定位为"为了世界的利益"（for the sake of the world, Nelson et al., 2018, p.377）而行动，并将自身模型视为未来大学的"蓝图"（Thompson & Parreira do Amaral, 2022, pp.2–3）

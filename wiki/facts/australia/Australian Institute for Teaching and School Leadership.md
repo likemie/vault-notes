@@ -10,7 +10,7 @@ subtype: organization
 region: australia
 fact_region: "australia"
 fact_kind: "organization"
-fact_related_count: 26
+fact_related_count: 29
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dcfce7"
@@ -31,6 +31,8 @@ related_concepts:
   - "[[Visible Learning]]"
   - "[[Output-Oriented Governance]]"
   - "[[Further Education]]"
+  - "[[Evidence-Based Teaching]]"
+  - "[[Learning Outcomes]]"
   - "[[Academic Freedom]]"
   - "[[Heterogeneity]]"
   - "[[Policy Network]]"
@@ -42,6 +44,7 @@ related_persons:
   - "[[John Hattie]]"
   - "[[Michael Fullan]]"
 related_facts:
+  - "[[Independent Schools Initiative]]"
   - "[[Educational Services Australia]]"
   - "[[Teacher Education Ministerial Advisory Group]]"
   - "[[Strong Beginnings Report]]"
@@ -58,7 +61,7 @@ related_instruments: []
 confidence: high
 status: completed
 created: 2026-06-06
-updated: 2026-11-11
+updated: 2026-12-05
 ---
 
 ---
@@ -68,7 +71,7 @@ updated: 2026-11-11
 
 > [!org-context] 机构背景
 > - **成立时间 / 创设背景** 2010 年由澳大利亚联邦政府注资成立（承接原 Teaching Australia 职能），旨在克服各州及领地[[Teacher Qualifications|教师资质]]互认壁垒，推进全国统一的教学与学校领导专业标准。[[Argument_Skourdoumbis_2024_AER|(Skourdoumbis & Rowe, 2024, p. 11)]]
-> - **总部地点 / 业务辐射** 总部位于澳大利亚墨尔本，业务覆盖全澳所有州与领地的公立、天主教与独立学校体系及高等教育[[Normal School|师范院校]]。
+> - **总部地点 / 业务辐射** 总部位于澳大利亚墨尔本，业务覆盖全澳所有州与领地的公立、天主教与[[Independent Schools Initiative|独立学校]]体系及高等教育[[Normal School|师范院校]]。
 > - **法人属性与经费基础** 依据《联邦公司法》设立的联邦政府全资公立公司（Commonwealth company），主要经费由联邦教育部拨款支持，底层数据系统与技术网络依托非营利公共机构[[Educational Services Australia|澳大利亚教育服务公司]]（ESA）运营。[[Argument_Skourdoumbis_2024_AER|(Skourdoumbis & Rowe, 2024, p. 8)]]
 > - **核心宗旨与法定职责** 官方宗旨在于通过提供严谨的国家标准、专业资质认证指南与循证实践资源，赋能高素质教师队伍与卓越[[School Leadership|学校领导力]]，进而促进全体澳大利亚学生学业素养的提升。[[Argument_Skourdoumbis_2024_AER|(Skourdoumbis & Rowe, 2024, pp. 5–6)]]
 
@@ -111,11 +114,11 @@ updated: 2026-11-11
 > [!finding-cards] 核心产品与业务矩阵
 > - **《澳大利亚教师专业标准》（APST）** 确立全澳教师从“毕业生”到“首席教师”的专业知识、实践与参与三维度七大核心能力框架。[[Argument_Skourdoumbis_2024_AER|(Skourdoumbis & Rowe, 2024, p. 11)]]
 > - **《澳大利亚校长专业标准》（APSP）** 界定[[School Leadership|学校领导]]者的三大核心领导要求（愿景、人际、行政）与五大实践领域。
-> - **《国家 [[Initial Teacher Training|ITE]] 项目认证标准与程序》** 包含强制性核心教学法大纲附表，规定师范生必须系统掌握的读写认知、课堂纪律与循证教学内容。[[Argument_Skourdoumbis_2024_AER|(Skourdoumbis & Rowe, 2024, pp. 5–6)]]
+> - **《国家 [[Initial Teacher Training|ITE]] 项目认证标准与程序》** 包含强制性核心教学法大纲附表，规定师范生必须系统掌握的读写认知、课堂纪律与[[Evidence-Based Teaching|循证教学]]内容。[[Argument_Skourdoumbis_2024_AER|(Skourdoumbis & Rowe, 2024, pp. 5–6)]]
 > - **全国教师劳动力与专业发展数据库** 追踪全澳教师职前入职流失率、专业发展参与度与领导力储备指标。
 
 > [!citation-card] [[Initial Teacher Training|ITE]] 强制认证附表要求
-> 澳大利亚教学与学校领导力研究院将‘核心内容’作为附表添加到认证标准和程序中。该附表应描述初始教师教育项目应教授的内容和应达到的学习成果。[[Argument_Skourdoumbis_2024_AER|(Skourdoumbis & Rowe, 2024, p. 5)]]
+> 澳大利亚教学与学校领导力研究院将‘核心内容’作为附表添加到认证标准和程序中。该附表应描述初始教师教育项目应教授的内容和应达到的[[Learning Outcomes|学习成果]]。[[Argument_Skourdoumbis_2024_AER|(Skourdoumbis & Rowe, 2024, p. 5)]]
 >
 > *The Australian Institute for Teaching and School Leadership to add ‘core content’ as a schedule to the Accreditation Standards and Procedures. The schedule should describe what initial teacher education programs should Teach and the learning outcomes that should be achieved.*
 

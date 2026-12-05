@@ -10,7 +10,7 @@ summary: "用于同时检验一个或多个分类自变量对两个或多个相�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 33
+method_related_count: 34
 method_related_level: 3
 method_related_stars: "💎"
 method_related_color: "#dcfce7"
@@ -38,6 +38,8 @@ related_concepts:
   - "[[Homophily]]"
   - "[[Hypothesis]]"
   - "[[Research Literacy]]"
+  - "[[Student Attitude]]"
+  - "[[Learning Outcomes]]"
   - "[[Reliability]]"
   - "[[Academic Achievement]]"
 related_theories:
@@ -52,7 +54,6 @@ related_methods:
   - "[[Quasi-Experimental Designs]]"
   - "[[Sample Size Determination]]"
   - "[[Analysis of Covariance]]"
-  - "[[Instrumental Variables]]"
   - "[[Confirmatory Factor Analysis]]"
 related_instruments: []
 related_persons: []
@@ -65,7 +66,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-08-29
-updated: 2026-11-11
+updated: 2026-12-05
 ---
 
 ---
@@ -206,7 +207,7 @@ updated: 2026-11-11
 
 > [!method-fit] 适用判断
 > - **适合使用**
->   1. **多维度[[Construct\|构念]]评估** 当[[Dependent Variable\|因变量]]是同一心理构念（如[[Research Literacy\|研究素养]]的意识、态度、技能、使用）或学习成果的多个紧密关联子维度时。[[Argument_Kazanci_Tinmaz_Sezgin_2023_SO\|(Kazancı Tınmaz & Sezgin, 2023, p. 12)]]
+>   1. **多维度[[Construct\|构念]]评估** 当[[Dependent Variable\|因变量]]是同一心理构念（如[[Research Literacy\|研究素养]]的意识、[[Student Attitude|态度]]、技能、使用）或[[Learning Outcomes|学习成果]]的多个紧密关联子维度时。[[Argument_Kazanci_Tinmaz_Sezgin_2023_SO\|(Kazancı Tınmaz & Sezgin, 2023, p. 12)]]
 >   2. **控制整体一类错误** 避免针对 $p$ 个因[[Variable\|变量]]分别做独立 [[Analysis of Variance\|ANOVA]] 导致名义假阳性率从 $\alpha$ 急剧膨胀为 $1 - (1-\alpha)^p$。
 >   3. **发现潜在协同效应** 两个组别在每个单项因变量上的微弱差异均未达显著性，但其在联合空间中的向量距离极其显著。[[Argument_Lodewyk_2007_EducPsych\|(Lodewyk, 2007, p. 318)]]
 > - **谨慎使用**

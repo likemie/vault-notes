@@ -9,10 +9,10 @@ aliases:
 summary: "按回答结构的复杂性区分五种理解水平的学习结果分类框架，以数量扩展与结构整合的质性转变为特征，用于将课程目标、等级标准与认知表现转化为可观察动词并指导认知进阶。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 26
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 31
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - solo-taxonomy
   - learning-outcomes
@@ -20,6 +20,7 @@ tags:
   - curriculum-design
   - level/higher-ed
 related_concepts:
+  - "[[Learning Outcomes]]"
   - "[[Constructive Alignment]]"
   - "[[Learning Progression]]"
   - "[[Authentic Assessment]]"
@@ -28,6 +29,9 @@ related_concepts:
   - "[[Abstract]]"
   - "[[Problem-Based Learning]]"
   - "[[Inquisitive Mode of Governance]]"
+  - "[[Curriculum Alignment]]"
+  - "[[Evidence-Based Teaching]]"
+  - "[[Instructional Design]]"
   - "[[Evidence-Based Education]]"
   - "[[Visible Learning]]"
   - "[[Learning Intentions]]"
@@ -36,6 +40,7 @@ related_concepts:
   - "[[Constructivist Paradigm]]"
   - "[[Wicked Problem]]"
   - "[[Heterogeneity]]"
+  - "[[Subject Didactics]]"
   - "[[Externalization]]"
 related_theories:
   - "[[Bloom's Taxonomy]]"
@@ -55,13 +60,13 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-07-28
-updated: 2026-11-03
+updated: 2026-12-05
 ---
 
 ---
 
 > [!def] SOLO Taxonomy
-> **可观察学习结果结构分类法（Structure of Observed Learning Outcomes, SOLO）** 是澳大利亚教育心理学家[[John Biggs|约翰·比格斯]]（John Biggs）与凯文·柯利斯（Kevin Collis）提出的学习结果与认知复杂性评估框架。该框架以学生在特定学习任务中所呈现回答或表现的内在结构复杂性来界定理解质量，依次划分为前结构、单点结构、多点结构、关联结构与拓展抽象五个层级。它既反映出相关信息从单一要点到多重要点的数量扩展，也揭示出从零散并列向结构整合、跨情境迁移与理论化的质性飞跃，构成了高等教育[[Constructive Alignment|建构性对齐]]与中小学[[Learning Progression|学业进阶]]设计的核心评价工具。[[Argument_Biggs_1999_HERD|(Biggs, 1999, pp. 66–67)]]; [[Argument_Knudsen_2017_NordSTEP|(Knudsen, 2017, p. 258)]]
+> **可观察学习结果结构分类法（Structure of Observed [[Learning Outcomes]], SOLO）** 是澳大利亚教育心理学家[[John Biggs|约翰·比格斯]]（John Biggs）与凯文·柯利斯（Kevin Collis）提出的学习结果与认知复杂性评估框架。该框架以学生在特定学习任务中所呈现回答或表现的内在结构复杂性来界定理解质量，依次划分为前结构、单点结构、多点结构、关联结构与拓展抽象五个层级。它既反映出相关信息从单一要点到多重要点的数量扩展，也揭示出从零散并列向结构整合、跨情境迁移与理论化的质性飞跃，构成了高等教育[[Constructive Alignment|建构性对齐]]与中小学[[Learning Progression|学业进阶]]设计的核心评价工具。[[Argument_Biggs_1999_HERD|(Biggs, 1999, pp. 66–67)]]; [[Argument_Knudsen_2017_NordSTEP|(Knudsen, 2017, p. 258)]]
 
 > [!concept-lens] 概念透镜
 > - **核心指向** 评估对象是特定任务中实际显现出的回答或表现结构，指向单次学习产出的质性状态，有别于评定学生固有的智力特质或固定能力等级。
@@ -151,14 +156,14 @@ updated: 2026-11-03
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
 > | **数量与质量阶段转换** | 学习结果由单点/多点的量性扩展转化为关联/拓展抽象的结构整合 | 理解质量判断、专业教育目标设定与进阶设计 | Biggs |
-> | **建构性对齐操作化** | 认知动词统一表征目标、教学活动与评价标准，维系课程一致性 | 课程开发、教学活动编排与[[Authentic Assessment\|表现性评价]]任务研制 | Biggs |
-> | **认知进阶依序性** | 高阶探究必须以表层知识为前提，过早介入打乱阶梯会导致效能滑坡 | 探究教学时机把握、PBL 实施诊断与循证教学设计 | Hattie; Knudsen |
+> | **建构性对齐操作化** | 认知动词统一表征目标、教学活动与评价标准，维系[[Curriculum Alignment\|课程一致性]] | 课程开发、教学活动编排与[[Authentic Assessment\|表现性评价]]任务研制 | Biggs |
+> | **认知进阶依序性** | 高阶探究必须以表层知识为前提，过早介入打乱阶梯会导致效能滑坡 | 探究教学时机把握、PBL 实施诊断与[[Evidence-Based Teaching\|循证教学]]设计 | Hattie; Knudsen |
 
 ---
 
 > [!dev-timeline] 概念演变
 > - **1982 — 理论创立与经典专著确立五级结构** [[John Biggs|约翰·比格斯]]与凯文·柯利斯出版《评估学习质量：SOLO 分类法》（*Evaluating the Quality of Learning: The SOLO Taxonomy*），开创性地提出超越[[Jean Piaget|皮亚杰]]静态认知发展阶段的质性评估工具，按回答结构复杂性确立五级层级。
-> - **1990 年代 — 高等教育教学论应用与[[Constructive Alignment|建构性对齐]]融合** 比格斯将 SOLO 深度融入高等教育教学设计，提出以行为认知动词驱动的[[Constructive Alignment|建构性对齐]]理论，将五级结构推广为国际高等教育界规范课程大纲与评估标准的通行语言。[[Argument_Biggs_1999_HERD|(Biggs, 1999, pp. 66–67)]]
+> - **1990 年代 — 高等教育教学论应用与[[Constructive Alignment|建构性对齐]]融合** 比格斯将 SOLO 深度融入高等教育[[Instructional Design|教学设计]]，提出以行为认知动词驱动的[[Constructive Alignment|建构性对齐]]理论，将五级结构推广为国际高等教育界规范课程大纲与评估标准的通行语言。[[Argument_Biggs_1999_HERD|(Biggs, 1999, pp. 66–67)]]
 > - **2000 年代–2010 年代 — [[Evidence-Based Education|循证教育]]与[[Learning Progression|学业进阶]]基础设施化** 《[[Visible Learning|可见的学习]]》框架将 SOLO 采纳为贯穿显性[[Learning Intentions|学习意图]]、[[Success Criteria|成功标准]]与学业进阶（Learning Progression）的核心认知支撑，广泛用于破除师生认知盲区并诊断教学干预的认知适切性。
 > - **2017 — 探究教学时机审视与程序错位批判** 克努森（[[Argument_Knudsen_2017_NordSTEP|Knudsen, 2017]]）记录了[[John Hattie|哈蒂]]对 SOLO 进阶规律的[[Epistemology|认识论]]辩护，指出 90% 违规提前推行 PBL 的学校因缺乏表层知识基础而打乱了 SOLO 上升规律，确立了 SOLO 作为研判探究教学介入时机的批判性标尺。
 
@@ -176,7 +181,7 @@ updated: 2026-11-03
 > > 围绕 SOLO 分类法的通用层级能否无差别适用于所有学科门类展开研讨。
 > >
 > > - **结构普适论（Biggs）** 认为无论在人文、社会科学还是自然科学领域，认知表现均呈现出从零散并列到系统整合的同构复杂性规律。[[Argument_Biggs_1999_HERD|(Biggs, 1999, pp. 66–67)]]
-> > - **学科教学论批判** 指出不同学科对“理解”的本质定义存在认识论鸿沟，例如艺术创作与哲学思辨中往往难以机械套用“数量增加到关系整合”的线性上升模型。
+> > - **[[Subject Didactics|学科教学论]]批判** 指出不同学科对“理解”的本质定义存在认识论鸿沟，例如艺术创作与哲学思辨中往往难以机械套用“数量增加到关系整合”的线性上升模型。
 
 > [!warning] 适用局限
 > SOLO 分类法依赖对学生显性[[Externalization|外化]]表现（文字、口头回答或操作产物）的质性分析，若任务设计本身仅允许[[Multiple-Choice Questions|选择题]]式表层识别，该工具便无法有效探测学生的深层关联与抽象迁移潜力。

@@ -9,7 +9,7 @@ title: "Argument_Cowen_2009_CE"
 argument_key: "Argument_Cowen_2009_CE"
 argument_display_title: "The transfer, translation and transformation of educational processes: and their shape‐shifting? Comparative Education, 45(3), 315–327"
 argument_kind: "journal-article"
-argument_related_count: 56
+argument_related_count: 59
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -47,6 +47,8 @@ related_concepts:
   - "[[Artefact]]"
   - "[[Religious Schools]]"
   - "[[Pragmatic Paradigm]]"
+  - "[[Middle Management in Schools]]"
+  - "[[Learning Outcomes]]"
   - "[[Doctoral Dissertation]]"
   - "[[Research Question]]"
   - "[[Literature Review]]"
@@ -76,6 +78,7 @@ related_persons:
 related_facts:
   - "[[Gesamtschule]]"
   - "[[Civil Service Examination]]"
+  - "[[International Standard Classification of Education]]"
   - "[[Research Excellence Framework]]"
   - "[[Gymnasium]]"
   - "[[Realschule]]"
@@ -87,7 +90,7 @@ sources:
 part_of: ''
 status: draft
 created: 2026-06-06
-updated: 2026-11-25
+updated: 2026-12-05
 year: 2009
 doi: ""
 citation_aliases:
@@ -200,7 +203,7 @@ citation_aliases:
 ### 第三步：形变问题，我们缺乏描述教育制度形状的词汇
 
 > [!claim] 步骤主张
-> 比较教育学严重缺乏能够精准刻画教育制度在时空中发生的形变（shape-shifting）及深层形态改变的学术词汇。传统的描述范畴（如国际教育标准分类（International Standard Classification of Education，ISCED）分类）或[[Academic Capitalism\|学术资本主义]]等粗糙术语，无法准确揭示出诸如现代英格兰大学在外治、内政、教学及科研四大配置维度上发生的根本性制度畸变。
+> 比较教育学严重缺乏能够精准刻画教育制度在时空中发生的形变（shape-shifting）及深层形态改变的学术词汇。传统的描述范畴（如[[International Standard Classification of Education|国际教育标准分类]]（International Standard Classification of Education，ISCED）分类）或[[Academic Capitalism\|学术资本主义]]等粗糙术语，无法准确揭示出诸如现代英格兰大学在外治、内政、教学及科研四大配置维度上发生的根本性制度畸变。
 
 > [!dimension] 英格兰大学[[Shape-Shifting\|形变]]的四大配置维度
 > - **外部治理的衰变**
@@ -208,9 +211,9 @@ citation_aliases:
 > **实体空间稀释** 被迫退化为以自我维持为导向的商业竞争实体，在由学生学费、政府科研项目及企业咨询合同构成的金融市场中求存。
 > - **内部治理的管理主义化**
 >   **共同体公司化** 大学从学术共同体蜕化为高度集权的管理主义公司，高层经理人（前学术人员）致力于度量并压榨学术人员的剩余价值以证明部门的盈利能力。  
-> **合规审计日常** 中层管理者推行行政合规，要求教学符合标准模板（如课程手册）、科研迎合量化指标（如引用指数），使记录保存（record-keeping）成为学术日常的核心任务，压制了长时段的学术探索与风险吸纳能力。
+> **合规审计日常** [[Middle Management in Schools|中层管理]]者推行行政合规，要求教学符合标准模板（如课程手册）、科研迎合量化指标（如引用指数），使记录保存（record-keeping）成为学术日常的核心任务，压制了长时段的学术探索与风险吸纳能力。
 > - **教学关系的官僚契约化**
->   **过程格式化与监控** 教学过程规则化，学习成果（learning outcomes）被定义为技术指标；日常教学辅导要求控制在一小时内，并必须生成备忘录存档以备审计；[[Doctoral Dissertation|博士论文]]在[[Research Question\|研究问题]]、[[Literature Review\|文献综述]]和字数上受到技术化管理。  
+>   **过程格式化与监控** 教学过程规则化，[[Learning Outcomes|学习成果]]（learning outcomes）被定义为技术指标；日常教学辅导要求控制在一小时内，并必须生成备忘录存档以备审计；[[Doctoral Dissertation|博士论文]]在[[Research Question\|研究问题]]、[[Literature Review\|文献综述]]和字数上受到技术化管理。  
 > **契约取代伦理** 准契约关系与[[New Professionalism\|新专业主义]]（new professionalism）彻底驱逐了传统的师生伦理纽带与职业承诺。
 > - **研究关系的功利化与降级**
 > **应用效能主导** 科研被锁定于实用与社会影响（impact）导向，唯有具备显著社会影响力的知识才能获取经费资助。

@@ -7,7 +7,7 @@ title: "Argument_Reiss_Bernhard_2014_MathematicsEducation"
 argument_key: "Argument_Reiss_Bernhard_2014_MathematicsEducation"
 argument_display_title: "Hatties Visible Learning im Kontext der Mathematikdidaktik: Das Beispiel Problemlösen"
 argument_kind: "book-chapter"
-argument_related_count: 42
+argument_related_count: 41
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#fef3c7"
@@ -40,6 +40,7 @@ related_concepts:
   - "[[Problem-Solving Teaching]]"
   - "[[Problem-Based Learning]]"
   - "[[Effective Teaching]]"
+  - "[[Subject Didactics]]"
   - "[[Variable]]"
   - "[[Surface and Deep Learning]]"
   - "[[Dependent Variable]]"
@@ -50,12 +51,11 @@ related_concepts:
   - "[[Formative Assessment]]"
   - "[[Reciprocal Teaching]]"
   - "[[Learning Strategies]]"
-  - "[[21st Century Skills and Competencies Discourse]]"
-  - "[[Research Topic]]"
   - "[[Learner Autonomy]]"
   - "[[Heterogeneity]]"
   - "[[Constructivist Instruction]]"
   - "[[Constructivist Paradigm]]"
+  - "[[Learning Outcomes]]"
   - "[[Student Motivation]]"
   - "[[Didaktik]]"
   - "[[Construct]]"
@@ -72,7 +72,6 @@ related_persons:
   - "[[Ewald Terhart]]"
   - "[[Tina Seidel]]"
   - "[[Richard J. Shavelson]]"
-  - "[[Georg Friedrich Meier]]"
 related_facts:
   - "[[Standing Conference of the Ministers of Education and Cultural Affairs]]"
   - "[[KMK-Bildungsstandards]]"
@@ -84,7 +83,7 @@ related_theories:
   - "[[Knowledge Building Theory]]"
 status: draft
 created: "2026-11-27"
-updated: "2026-11-28"
+updated: 2026-12-05
 ---
 
 ---
@@ -97,7 +96,7 @@ updated: "2026-11-28"
 
 > [!concept-lens] 阅读透镜
 > - **对象** 《可见的学习》中与数学学科及问题解决相关的二阶元分析因子（特别是 `problem-solving teaching` 与 `problem-based learning`），以及德国数学教育标准与国际测评数据。
-> - **张力** 通用教育学层面的跨学科效应量排序，与学科教学论所要求的严格概念界定、深层理解导向及国别制度敏感性之间的张力。
+> - **张力** 通用教育学层面的跨学科效应量排序，与[[Subject Didactics|学科教学论]]所要求的严格概念界定、深层理解导向及国别制度敏感性之间的张力。
 > - **贡献** 拆解问题解决双因子在编码口径、效应方向抵消与知识深度维度上的隐藏机制，提出以理论模型与跨国比较超越单一排名解读的学科评估路径。
 
 ---
@@ -108,7 +107,7 @@ updated: "2026-11-28"
 > | **可见的学习**<br>[[Visible Learning]] | 整合逾 800 项元分析、138 项[[Variable\|变量]]与六大领域，以“让教与学可见”为核心原则评估教学有效性。 |
 > | **问题解决**<br>[[Problem Solving]] | 依据舍恩菲尔德（Alan H. Schoenfeld）与波利亚（George Pólya）的四阶段框架，界定需经内容深度探索才能完成的目标转换过程。 |
 > | **问题解决教学与问题本位学习**<br>[[Problem-Solving Teaching]] / [[Problem-Based Learning]] | 对照哈蒂体系中同属教学领域却排名悬殊的两项问题取向因子，揭示概念聚合宽度对平均效应量的塑造作用。 |
-> | **表层与深层学习**<br>[[Surface and Deep Learning]] | 区分事实性表层知识获取与理解导向的深层[[Knowledge Building Theory\|知识建构]]，解释问题本位学习效应量在不同[[Dependent Variable\|结果变量]]上的分化。 |
+> | **表层与深层学习**<br>[[Surface and Deep Learning]] | 区分事实性表层知识获取与理解导向的深层知识建构，解释问题本位学习效应量在不同[[Dependent Variable\|结果变量]]上的分化。 |
 > | **元分析与效应量**<br>[[Meta-analysis]] / [[Effect Size]] | 借助科恩 $d$ 值基准与算术平均汇总规则，检验正负效应抵消及关键词归类对结论稳健性的影响。 |
 
 > [!warrant]- 理论如何支撑论证
@@ -161,7 +160,7 @@ updated: "2026-11-28"
 
 ---
 
-> [!claim|step] 论证步骤二　问题解决是数学教学的核心，也是高成绩学生的[[21st Century Skills and Competencies Discourse|关键能力]]
+> [!claim|step] 论证步骤二　问题解决是数学教学的核心，也是高成绩学生的关键能力
 > 在数学教育传统和实证测评中，问题解决都处于核心位置，它要求学生独立探索解法，与高水平数学成绩密切相关（pp. 92–93）。
 
 > [!sub-claim] 1. 数学问题解决需要独立寻找解法，已被写入德国教育标准
@@ -187,7 +186,7 @@ updated: "2026-11-28"
 
 > [!critique-method] 问题解决教学因子的编码宽泛与对照混杂
 > - **概念界定承袭波利亚框架** 哈蒂对 `problem-solving teaching` 的界定（Hattie, 2013, p. 248）显性承袭了乔治·波利亚（George Pólya, 1949）的经典框架，涵盖界定问题根源、识别并排序选择备选方案、多视角提出问题以拟定干预计划并评估结果等子过程（pp. 93–94）。
-> - **归类标准宽泛与德译简化** 回溯该因子纳入的一级元分析可见，其涵盖[[Research Topic|研究主题]]相当松散，既包含考察语言与图形思维灵活性的研究，也包含探讨问题解决能力与数学等学科基础知识关联的研究，还纳入了针对教师的启发式训练；德文版《可见的学习》甚至将此项因子名称直接译作问题解决（Problemlösen），以迁就其宽泛的覆盖范围。
+> - **归类标准宽泛与德译简化** 回溯该因子纳入的一级元分析可见，其涵盖研究主题相当松散，既包含考察语言与图形思维灵活性的研究，也包含探讨问题解决能力与数学等学科基础知识关联的研究，还纳入了针对教师的启发式训练；德文版《可见的学习》甚至将此项因子名称直接译作问题解决（Problemlösen），以迁就其宽泛的覆盖范围。
 > - **对照条件混杂** 纳入研究中有相当部分比较的是不同形态的问题导向教学，而非问题教学与非问题教学的纯粹对照，这进一步加大了直接据此推导课堂改进措施的难度（p. 94）。
 
 > [!proc] 哈蒂引自波利亚（George Pólya, 1949）的问题解决四阶段序列
@@ -208,7 +207,7 @@ updated: "2026-11-28"
 
 > [!tension] 表面矛盾 vs 深层调和：哈蒂排名与[[Constructivist Instruction|建构主义教学]]论的张力
 > - **表面矛盾（教师中心复归）** 哈蒂将通过问题开展教学置于高排名而将基于问题学习置于低排名，印证了[[Ewald Terhart|特哈特]]（[[Argument_Terhart_2011_JCS|Terhart, 2011, p. 289]]; 本书 p. 21）关于哈蒂“重塑教师中心视角”的判断，表面上与当代[[Constructivist Paradigm|建构主义]]学习观及学校实证相冲突。
-> - **深层调和（结果层级分化）** 一旦逐项核查所纳入研究的测量结果即可发现，两项因子的真实矛盾得以消解：当学习成果要求深层知识与理解时，问题导向干预表现出稳健的高效应；总体低分主要源自算术平均对正负异质结果的抹平（pp. 95–96）。
+> - **深层调和（结果层级分化）** 一旦逐项核查所纳入研究的测量结果即可发现，两项因子的真实矛盾得以消解：当[[Learning Outcomes|学习成果]]要求深层知识与理解时，问题导向干预表现出稳健的高效应；总体低分主要源自算术平均对正负异质结果的抹平（pp. 95–96）。
 
 > [!case] Gijbels et al. (2005) 与 PISA 2003 潜相关揭示的真问题门槛
 > 哈蒂对 `problem-based learning` 的界定依托 Gijbels et al. (2005)，后者明确列出了六项操作特征：以学生为中心、小组学习、导师参与、真实问题、以问题为媒介获取知识与问题解决能力，以及自主导向学习。然而该元分析内部的原始研究结果高度分化：在记忆孤立概念时，传统讲授往往优于问题本位学习；而在应用导向的深层理解任务中，问题本位学习则带来显著大效应。由于哈蒂在主榜中直接取算术平均，这些相反方向的结果彼此抵消，最终得出 $d = 0.15$ 的低均值（p. 95）。这与德语区数学教学论的标准高度契合——只有当任务要求学生深入钻研学科内容、且唯有通过这种钻研才能求得解答时，才构成真正的问题。实证上，PISA 2003 数据显示一般问题解决能力与数学素养的潜相关高达 $r = 0.89$，高于阅读（$r = 0.82$）与自然科学（$r = 0.80$）（Leutner et al., 2005）。同时，教学方式的选择还需受教育规范准则的引导：自主问题解决本身有助于培养数学兴趣与[[Student Motivation|学习动机]]，也是完整数学素养不可或缺的组成部分（p. 96）。
@@ -223,12 +222,12 @@ updated: "2026-11-28"
 > [!critique-method] 关键词聚合的元分析方法论盲区
 > - **关键词标签的[[Construct|构念]]异质性** 哈蒂高度依赖一手研究中标注的关键词进行归类，但同一关键词背后往往隐含截然不同的[[Operationalization|操作化]]界定与教学措施，导致合并解释力受限（Cooper & Hedges, 1994; Schiepe-Tiska et al., 2013, p. 97）。
 > - **气压表排名的实践局限** 单凭气压表式的排名位置与平均效应量数字，既无法充分说明作用机制，也难以直接指导学校和课堂的微观改进（p. 97）。
-> - **理论驱动元分析的替代路径** [[Tina Seidel|蒂娜·赛德尔]]（Tina Seidel）与[[Richard J. Shavelson|理查德·沙维尔森]]（Richard J. Shavelson）基于明确教与学理论模型开展的元分析（Seidel & Shavelson, 2007）更清晰地证实：以学科知识建构为目标、并由教师主动提供学习过程支持的教学，不仅显著提升[[Academic Achievement|学业成绩]]，还能有效激发内在学习动机与学科兴趣（pp. 97–98）。
+> - **理论驱动元分析的替代路径** [[Tina Seidel|蒂娜·赛德尔]]（Tina Seidel）与[[Richard J. Shavelson|理查德·沙维尔森]]（Richard J. Shavelson）基于明确教与学理论模型开展的元分析（Seidel & Shavelson, 2007）更清晰地证实：以学科[[Knowledge Building Theory|知识建构]]为目标、并由教师主动提供学习过程支持的教学，不仅显著提升[[Academic Achievement|学业成绩]]，还能有效激发内在学习动机与学科兴趣（pp. 97–98）。
 
 > [!sub-claim] 2. 哈蒂的数据主要来自英语国家，师资和学科能力排名不适用于德国
 
 > [!case] 学科专业能力（第 125 位）与教师教育（第 124 位）的跨国迁移失灵
-> 《可见的学习》所综合的一级元分析高度集中于美国及其他英语国家，致使部分变量的效应量排名深受特定国家制度结构的制约。例如，学科专业能力（第 125 位）与教师教育（第 124 位）在哈蒂榜单中处于末段，但 TEDS-M 2008（Blömeke et al., 2010）已经证实，德国与美国在中学数学师资培养的课程结构与学习机会上存在显著差异。哈蒂本人（Hattie, 2009）亦明确提示不宜将研究结论不加批判地照搬至非英语国家。因此，德国数学教学论在借鉴哈蒂研究、希尔伯特·[[Georg Friedrich Meier|迈尔]]（Hilbert Meyer, 2004）的好课特征总结以及 [[PISA]] 2012 课堂发现（Schiepe-Tiska et al., 2013）时，需着重考察多因素在真实课堂中的协同[[Interaction Effect|交互作用]]（Oser & Baeriswyl, 2001, pp. 97–98）。
+> 《可见的学习》所综合的一级元分析高度集中于美国及其他英语国家，致使部分变量的效应量排名深受特定国家制度结构的制约。例如，学科专业能力（第 125 位）与教师教育（第 124 位）在哈蒂榜单中处于末段，但 TEDS-M 2008（Blömeke et al., 2010）已经证实，德国与美国在中学数学师资培养的课程结构与学习机会上存在显著差异。哈蒂本人（Hattie, 2009）亦明确提示不宜将研究结论不加批判地照搬至非英语国家。因此，德国数学教学论在借鉴哈蒂研究、希尔伯特·迈尔（Hilbert Meyer, 2004）的好课特征总结以及 [[PISA]] 2012 课堂发现（Schiepe-Tiska et al., 2013）时，需着重考察多因素在真实课堂中的协同[[Interaction Effect|交互作用]]（Oser & Baeriswyl, 2001, pp. 97–98）。
 
 ---
 
