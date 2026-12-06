@@ -2994,6 +2994,9 @@
     "Blank, 1991": "Blank, 1991",
     "Blank, 1993": "Blank, 1993",
     "Blank, 2000": "Blank, 2000",
+    "Blase & Fixsen (2013)": "Blase & Fixsen, 2013",
+    "Blase & Fixsen, 2013": "Blase & Fixsen, 2013",
+    "Blase & Fixsen, 2013a": "Blase & Fixsen, 2013",
     "Blase (1989)": "Blase, 1989",
     "Blase, 1989": "Blase, 1989",
     "Blass (2001)": "Blass, 2001",
@@ -3105,7 +3108,9 @@
     "Boas, 2007": "Boas, 2007",
     "Boaz & Nutley (2019)": "Boaz & Nutley, 2019",
     "Boaz & Nutley, 2019": "Boaz & Nutley, 2019",
+    "Boaz et al. (2002)": "Boaz et al., 2002",
     "Boaz et al. (2019)": "Boaz et al., 2019",
+    "Boaz et al., 2002": "Boaz et al., 2002",
     "Boaz et al., 2019": "Boaz et al., 2019",
     "Bob Darwish (2009)": "Bob Darwish, 2009",
     "Bob Darwish, 2009": "Bob Darwish, 2009",
@@ -5866,6 +5871,8 @@
     "Cooke (2004)": "Cooke, 2004",
     "Cooke, 1992": "Cooke, 1992",
     "Cooke, 2004": "Cooke, 2004",
+    "Cookson (2005)": "Cookson, 2005",
+    "Cookson, 2005": "Cookson, 2005",
     "Cooley (1902)": "Cooley, 1902",
     "Cooley, 1902": "Cooley, 1902",
     "Cooley-Fruehwirth (2016)": "Cooley-Fruehwirth, 2016",
@@ -6028,6 +6035,7 @@
     "Cowen (2000)": "Cowen, 2000",
     "Cowen (2006)": "Cowen, 2006",
     "Cowen (2009)": "Cowen, 2009",
+    "Cowen (2012)": "Cowen, 2012",
     "Cowen (2018)": "Cowen, 2018",
     "Cowen 1996 (2000)": "Cowen 1996, 2000",
     "Cowen 1996, 2000": "Cowen 1996, 2000",
@@ -6036,6 +6044,7 @@
     "Cowen, 2000": "Cowen, 2000",
     "Cowen, 2006": "Cowen, 2006",
     "Cowen, 2009": "Cowen, 2009",
+    "Cowen, 2012": "Cowen, 2012",
     "Cowen, 2018": "Cowen, 2018",
     "Cox & Verbaan (2016)": "Cox & Verbaan, 2016",
     "Cox & Verbaan, 2016": "Cox & Verbaan, 2016",
@@ -8014,10 +8023,14 @@
     "Elliott, 1981": "Elliott, 1981",
     "Elliott, 1991": "Elliott, 1991",
     "Elliott, 2001": "Elliott, 2001",
+    "Ellis & Moss (2014)": "Ellis & Moss, 2014",
+    "Ellis & Moss, 2014": "Ellis & Moss, 2014",
     "Ellis (1996)": "Ellis, 1996",
     "Ellis (2004)": "Ellis, 2004",
+    "Ellis (2007)": "Ellis, 2007",
     "Ellis, 1996": "Ellis, 1996",
     "Ellis, 2004": "Ellis, 2004",
+    "Ellis, 2007": "Ellis, 2007",
     "Elmaadaway et al. (2025)": "Elmaadaway et al., 2025",
     "Elmaadaway et al., 2025": "Elmaadaway et al., 2025",
     "Elmali et al. (2023)": "Elmali et al., 2023",
@@ -9864,6 +9877,8 @@
     "Gelman & Imbens, 2019": "Gelman & Imbens, 2019",
     "Gelman & Loken (2014)": "Gelman & Loken, 2014",
     "Gelman & Loken, 2014": "Gelman & Loken, 2014",
+    "Gelman & Robert (2014)": "Gelman & Robert, 2014",
+    "Gelman & Robert, 2014": "Gelman & Robert, 2014",
     "Gene Glass (1976)": "Gene Glass, 1976",
     "Gene Glass (2000)": "Gene Glass, 2000",
     "Gene Glass, 1976": "Gene Glass, 1976",
@@ -11472,6 +11487,8 @@
     "Hardwig, 1991": "Hardwig, 1991",
     "Hare (1985)": "Hare, 1985",
     "Hare, 1985": "Hare, 1985",
+    "Harford (2014)": "Harford, 2014",
+    "Harford, 2014": "Harford, 2014",
     "Hargrave (2000)": "Hargrave, 2000",
     "Hargrave, 2000": "Hargrave, 2000",
     "Hargreaves & Fullan (2012)": "Hargreaves & Fullan, 2012",
@@ -12278,6 +12295,8 @@
     "Hobsbawm, 2002": "Hobsbawm, 2002",
     "Hochberg (1988)": "Hochberg, 1988",
     "Hochberg, 1988": "Hochberg, 1988",
+    "Hochschild (2009)": "Hochschild, 2009",
+    "Hochschild, 2009": "Hochschild, 2009",
     "Hockey & Allen-Collinson (2009)": "Hockey & Allen-Collinson, 2009",
     "Hockey & Allen-Collinson, 2009": "Hockey & Allen-Collinson, 2009",
     "Hodel & Ziegler (2011)": "Hodel & Ziegler, 2011",
@@ -12424,6 +12443,8 @@
     "Holmes (1989)": "Holmes, 1989",
     "Holmes (2013a)": "Holmes, 2013a",
     "Holmes (2013b)": "Holmes, 2013b",
+    "Holmes et al. (2006)": "Holmes et al., 2006",
+    "Holmes et al., 2006": "Holmes et al., 2006",
     "Holmes, 1965": "Holmes, 1965",
     "Holmes, 1969": "Holmes, 1969",
     "Holmes, 1981": "Holmes, 1981",
@@ -12564,6 +12585,8 @@
     "House of Lords, 2000": "House of Lords, 2000",
     "House of Representatives (2012)": "House of Representatives, 2012",
     "House of Representatives, 2012": "House of Representatives, 2012",
+    "Houser & Oman (2011)": "Houser & Oman, 2011",
+    "Houser & Oman, 2011": "Houser & Oman, 2011",
     "Hout (2012)": "Hout, 2012",
     "Hout, 2012": "Hout, 2012",
     "Houtveen (2007)": "Houtveen, 2007",
@@ -13680,6 +13703,7 @@
     "Johnson (1998)": "Johnson, 1998",
     "Johnson (2008)": "Johnson, 2008",
     "Johnson (2011)": "Johnson, 2011",
+    "Johnson (2013)": "Johnson, 2013",
     "Johnson (2017)": "Johnson, 2017",
     "Johnson (2018)": "Johnson, 2018",
     "Johnson (2021)": "Johnson, 2021",
@@ -13709,6 +13733,7 @@
     "Johnson, 1998": "Johnson, 1998",
     "Johnson, 2008": "Johnson, 2008",
     "Johnson, 2011": "Johnson, 2011",
+    "Johnson, 2013": "Johnson, 2013",
     "Johnson, 2017": "Johnson, 2017",
     "Johnson, 2018": "Johnson, 2018",
     "Johnson, 2021": "Johnson, 2021",
@@ -13855,6 +13880,8 @@
     "Julia Kwong, 2004": "Julia Kwong, 2004",
     "Julian Higgins & Simon Thompson (2002)": "Julian Higgins & Simon Thompson, 2002",
     "Julian Higgins & Simon Thompson, 2002": "Julian Higgins & Simon Thompson, 2002",
+    "Julian Nida-Rümelin (2011)": "Julian Nida-Rümelin, 2011",
+    "Julian Nida-Rümelin, 2011": "Julian Nida-Rümelin, 2011",
     "Julie Delpy (2004)": "Julie Delpy, 2004",
     "Julie Delpy, 2004": "Julie Delpy, 2004",
     "Julie E. Learned et al. (2020)": "Julie E. Learned et al., 2020",
@@ -20424,6 +20451,8 @@
     "Offenberg, 2004": "Offenberg, 2004",
     "Office of Scientific & Weapons Research (1986)": "Office of Scientific & Weapons Research, 1986",
     "Office of Scientific & Weapons Research, 1986": "Office of Scientific & Weapons Research, 1986",
+    "Ofsted (2010)": "Ofsted, 2010",
+    "Ofsted, 2010": "Ofsted, 2010",
     "Ogawa & Bossert (1995)": "Ogawa & Bossert, 1995",
     "Ogawa & Bossert, 1995": "Ogawa & Bossert, 1995",
     "Ogbu (1995)": "Ogbu, 1995",
@@ -20962,11 +20991,13 @@
     "Parsons (1964)": "Parsons, 1964",
     "Parsons (1991)": "Parsons, 1991",
     "Parsons (1992)": "Parsons, 1992",
+    "Parsons (2002)": "Parsons, 2002",
     "Parsons, 1947": "Parsons, 1947",
     "Parsons, 1951": "Parsons, 1951",
     "Parsons, 1964": "Parsons, 1964",
     "Parsons, 1991": "Parsons, 1991",
     "Parsons, 1992": "Parsons, 1992",
+    "Parsons, 2002": "Parsons, 2002",
     "Partanen (2015)": "Partanen, 2015",
     "Partanen (2019)": "Partanen, 2019",
     "Partanen, 2015": "Partanen, 2015",
@@ -21471,6 +21502,7 @@
     "Phillips (1998)": "Phillips, 1998",
     "Phillips (2000)": "Phillips, 2000",
     "Phillips (2004)": "Phillips, 2004",
+    "Phillips (2005)": "Phillips, 2005",
     "Phillips (2006)": "Phillips, 2006",
     "Phillips (2007)": "Phillips, 2007",
     "Phillips (2011)": "Phillips, 2011",
@@ -21491,6 +21523,7 @@
     "Phillips, 1998": "Phillips, 1998",
     "Phillips, 2000": "Phillips, 2000",
     "Phillips, 2004": "Phillips, 2004",
+    "Phillips, 2005": "Phillips, 2005",
     "Phillips, 2006": "Phillips, 2006",
     "Phillips, 2007": "Phillips, 2007",
     "Phillips, 2011": "Phillips, 2011",
@@ -24838,8 +24871,10 @@
     "Sheppard, 1980": "Sheppard, 1980",
     "Sheridan (1992)": "Sheridan, 1992",
     "Sheridan (2011)": "Sheridan, 2011",
+    "Sheridan (2013)": "Sheridan, 2013",
     "Sheridan, 1992": "Sheridan, 1992",
     "Sheridan, 2011": "Sheridan, 2011",
+    "Sheridan, 2013": "Sheridan, 2013",
     "Sherman (1986)": "Sherman, 1986",
     "Sherman (2007)": "Sherman, 2007",
     "Sherman, 1986": "Sherman, 1986",
@@ -25412,12 +25447,14 @@
     "Smith (2016)": "Smith, 2016",
     "Smith (2017)": "Smith, 2017",
     "Smith et al. (2000)": "Smith et al., 2000",
+    "Smith et al. (2001)": "Smith et al., 2001",
     "Smith et al. (2011)": "Smith et al., 2011",
     "Smith et al. (2013)": "Smith et al., 2013",
     "Smith et al. (2020a)": "Smith et al., 2020a",
     "Smith et al. (2020b)": "Smith et al., 2020b",
     "Smith et al. (2021)": "Smith et al., 2021",
     "Smith et al., 2000": "Smith et al., 2000",
+    "Smith et al., 2001": "Smith et al., 2001",
     "Smith et al., 2011": "Smith et al., 2011",
     "Smith et al., 2013": "Smith et al., 2013",
     "Smith et al., 2020": "Smith et al., 2020b",
@@ -29094,7 +29131,9 @@
     "Wiggins (1990)": "Wiggins, 1990",
     "Wiggins (1998)": "Wiggins, 1998",
     "Wiggins (2017)": "Wiggins, 2017",
+    "Wiggins et al. (2012)": "Wiggins et al., 2012",
     "Wiggins et al. (2019)": "Wiggins et al., 2019",
+    "Wiggins et al., 2012": "Wiggins et al., 2012",
     "Wiggins et al., 2019": "Wiggins et al., 2019",
     "Wiggins, 1990": "Wiggins, 1990",
     "Wiggins, 1998": "Wiggins, 1998",
@@ -29944,6 +29983,8 @@
     "Young (2018b)": "Young, 2018b",
     "Young (2018c)": "Young, 2018c",
     "Young (2020)": "Young, 2020",
+    "Young et al. (2002)": "Young et al., 2002",
+    "Young et al., 2002": "Young et al., 2002",
     "Young, 1971": "Young, 1971",
     "Young, 2000": "Young, 2000",
     "Young, 2008": "Young, 2008",
@@ -30280,6 +30321,8 @@
     "Zierer, 2021": "Zierer, 2021",
     "Zigler (2008)": "Zigler, 2008",
     "Zigler, 2008": "Zigler, 2008",
+    "Ziliak & McCloskey (2009)": "Ziliak & McCloskey, 2009",
+    "Ziliak & McCloskey, 2009": "Ziliak & McCloskey, 2009",
     "Ziller (1990)": "Ziller, 1990",
     "Ziller, 1990": "Ziller, 1990",
     "Zilversmit (1993)": "Zilversmit, 1993",
@@ -52291,7 +52334,7 @@
         "Biesta, 2007",
         "Biesta (2007)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1111/j.1741-5446.2006.00241.x",
       "identity_keys": [
         "Biesta, 2007"
       ],
@@ -52302,6 +52345,7 @@
         "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md",
         "wiki/arguments/journal-articles/Leadership and Policy in Schools/Argument_Brown_Greany_2018_LPS.md",
         "wiki/arguments/journal-articles/Review of Education/Argument_Kelly_2025_ROE.md",
+        "wiki/arguments/reports-policy-documents/Argument_Cowen_2015_CHESS.md",
         "wiki/concepts/educational-philosophy/Technical Rationality.md",
         "wiki/concepts/educational-policy-reform/Cumulative Knowledge Base.md",
         "wiki/concepts/educational-policy-reform/Evidence Standards.md",
@@ -52311,7 +52355,7 @@
         "wiki/concepts/teacher-education/Teacher Knowledge Base.md",
         "wiki/theories/educational-policy-reform/Research Utilization Models.md"
       ],
-      "title": ""
+      "title": "Why \"what works\" won't work: Evidence-based practice and the democratic deficit in educational research"
     },
     "Biesta, 2009": {
       "aliases": [
@@ -53314,6 +53358,21 @@
       "seen_in": [],
       "title": "A metacognitive learning cycle  A better warranty for student understanding?"
     },
+    "Blase & Fixsen, 2013": {
+      "aliases": [
+        "Blase & Fixsen, 2013",
+        "Blase & Fixsen (2013)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Blase & Fixsen, 2013a"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Cowen_2015_CHESS.md"
+      ],
+      "title": "ImpleMap: Exploring the Implementation Landscape"
+    },
     "Blase, 1989": {
       "aliases": [
         "Blase, 1989",
@@ -54139,6 +54198,21 @@
       ],
       "title": ""
     },
+    "Boaz et al., 2002": {
+      "aliases": [
+        "Boaz et al., 2002",
+        "Boaz et al. (2002)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Boaz et al., 2002"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Cowen_2015_CHESS.md"
+      ],
+      "title": "Systematic Reviews: What Have They Got to Offer Evidence Based Policy and Practice?"
+    },
     "Boaz et al., 2019": {
       "aliases": [
         "Boaz et al., 2019",
@@ -54840,19 +54914,20 @@
         "Bonell et al., 2012",
         "Bonell et al. (2012)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1016/j.socscimed.2012.08.032",
       "identity_keys": [
         "Bonell et al., 2012"
       ],
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Edovald_Nevill_2021_ECNUROE.md",
+        "wiki/arguments/reports-policy-documents/Argument_Cowen_2015_CHESS.md",
         "wiki/concepts/educational-policy-reform/What Works Movement.md",
         "wiki/methods/quantitative/Factorial Design.md",
         "wiki/theories/research-methodology/Cartwright's Three-Stage Knowledge Framework.md",
         "wiki/theories/research-methodology/Realist Evaluation.md"
       ],
-      "title": ""
+      "title": "Realist Randomised Controlled Trials: A New Approach to Evaluating Complex Public Health Interventions"
     },
     "Bonell et al., 2018": {
       "aliases": [
@@ -66058,9 +66133,10 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Cowen_2015_CHESS.md",
         "wiki/concepts/educational-policy-reform/Programme Fidelity vs Adaptation.md"
       ],
-      "title": ""
+      "title": "Making the Most of the Evidence in Education: A Guide for Working Out What Works .... Here and Now"
     },
     "Cartwright & Hardie, 2012": {
       "aliases": [
@@ -66075,6 +66151,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Peterson_2016_IJRME.md",
         "wiki/arguments/journal-articles/Studies in Philosophy and Education/Argument_Biesta_2010_SPE.md",
+        "wiki/arguments/reports-policy-documents/Argument_Cowen_2015_CHESS.md",
         "wiki/concepts/educational-policy-reform/Evidence-Based Education.md",
         "wiki/concepts/educational-policy-reform/Programme Fidelity vs Adaptation.md",
         "wiki/facts/us/California Class Size Reduction 1996.md",
@@ -66084,14 +66161,14 @@
         "wiki/persons/us/Amelia Peterson.md",
         "wiki/theories/educational-philosophy/Transactional Epistemology.md"
       ],
-      "title": ""
+      "title": "Evidence-Based Policy: A Practical Guide to Doing It Better"
     },
     "Cartwright & Munro, 2010": {
       "aliases": [
         "Cartwright & Munro, 2010",
         "Cartwright & Munro (2010)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1111/j.1365-2753.2010.01382.x",
       "identity_keys": [
         "Cartwright & Munro, 2010"
       ],
@@ -66101,7 +66178,7 @@
         "wiki/persons/uk/Nancy Cartwright.md",
         "wiki/theories/research-methodology/Cartwright's Three-Stage Knowledge Framework.md"
       ],
-      "title": ""
+      "title": "The Limitations of Randomized Controlled Trials in Predicting Effectiveness"
     },
     "Cartwright, 1972": {
       "aliases": [
@@ -74422,6 +74499,21 @@
       ],
       "title": ""
     },
+    "Cookson, 2005": {
+      "aliases": [
+        "Cookson, 2005",
+        "Cookson (2005)"
+      ],
+      "doi": "https://doi.org/10.1258/1355819053559083",
+      "identity_keys": [
+        "Cookson, 2005"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Cowen_2015_CHESS.md"
+      ],
+      "title": "Evidence-Based Policy Making in Health Care: What It Is and What It Isn't"
+    },
     "Cooley, 1902": {
       "aliases": [
         "Cooley, 1902",
@@ -75694,6 +75786,21 @@
         "wiki/concepts/educational-philosophy/Postpositivism.md"
       ],
       "title": ""
+    },
+    "Cowen, 2012": {
+      "aliases": [
+        "Cowen, 2012",
+        "Cowen (2012)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Cowen, 2012"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Cowen_2015_CHESS.md"
+      ],
+      "title": "Rehabilitating Drug Policy"
     },
     "Cowen, 2018": {
       "aliases": [
@@ -90228,6 +90335,21 @@
       ],
       "title": ""
     },
+    "Ellis & Moss, 2014": {
+      "aliases": [
+        "Ellis & Moss, 2014",
+        "Ellis & Moss (2014)"
+      ],
+      "doi": "https://doi.org/10.1002/berj.3039",
+      "identity_keys": [
+        "Ellis & Moss, 2014"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Cowen_2015_CHESS.md"
+      ],
+      "title": "Ethics, Education Policy and Research: The Phonics Question Reconsidered"
+    },
     "Ellis, 1996": {
       "aliases": [
         "Ellis, 1996",
@@ -90256,6 +90378,21 @@
         "wiki/methods/qualitative/Autoethnography.md"
       ],
       "title": ""
+    },
+    "Ellis, 2007": {
+      "aliases": [
+        "Ellis, 2007",
+        "Ellis (2007)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Ellis, 2007"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Cowen_2015_CHESS.md"
+      ],
+      "title": "Policy and Research: Lessons from the Clackmannanshire Synthetic Phonics Initiative"
     },
     "Elmaadaway et al., 2025": {
       "aliases": [
@@ -97022,9 +97159,10 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Cowen_2015_CHESS.md",
         "wiki/concepts/educational-policy-reform/Programme Fidelity vs Adaptation.md"
       ],
-      "title": ""
+      "title": "Implementation Research: A Synthesis of the Literature"
     },
     "Fizzano, 1999": {
       "aliases": [
@@ -103806,6 +103944,21 @@
       ],
       "title": ""
     },
+    "Gelman & Robert, 2014": {
+      "aliases": [
+        "Gelman & Robert, 2014",
+        "Gelman & Robert (2014)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Gelman & Robert, 2014"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Cowen_2015_CHESS.md"
+      ],
+      "title": "Revised Evidence for Statistical Standards"
+    },
     "Gene Glass, 1976": {
       "aliases": [
         "Gene Glass, 1976",
@@ -106874,10 +107027,11 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Cowen_2015_CHESS.md",
         "wiki/facts/uk/EEF Teaching and Learning Toolkit.md",
         "wiki/facts/uk/What Works Network.md"
       ],
-      "title": ""
+      "title": "Building Evidence into Education"
     },
     "Goldberg & Allinger, 1992": {
       "aliases": [
@@ -110272,18 +110426,19 @@
         "Greenhalgh et al., 2014",
         "Greenhalgh et al. (2014)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1136/bmj.g3725",
       "identity_keys": [
         "Greenhalgh et al., 2014"
       ],
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Revai(Ed.)_2022_OECD/Argument_Burns_Schuller_2022_BrokerageAgencies.md",
+        "wiki/arguments/reports-policy-documents/Argument_Cowen_2015_CHESS.md",
         "wiki/concepts/educational-policy-reform/Cumulative Knowledge Base.md",
         "wiki/concepts/educational-policy-reform/Educational Brokerage Agency.md",
         "wiki/concepts/educational-policy-reform/Professional Judgment.md"
       ],
-      "title": ""
+      "title": "Evidence Based Medicine: A Movement in Crisis?"
     },
     "Greenhalgh et al., 2025": {
       "aliases": [
@@ -115717,6 +115872,21 @@
       ],
       "title": ""
     },
+    "Harford, 2014": {
+      "aliases": [
+        "Harford, 2014",
+        "Harford (2014)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Harford, 2014"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Cowen_2015_CHESS.md"
+      ],
+      "title": "The Random Risks of Randomised Trials"
+    },
     "Hargrave, 2000": {
       "aliases": [
         "Hargrave, 2000",
@@ -118144,15 +118314,16 @@
         "Healy, 2001",
         "Healy (2001)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1192/apt.7.5.322",
       "identity_keys": [
         "Healy, 2001"
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch09.md"
+        "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch09.md",
+        "wiki/arguments/reports-policy-documents/Argument_Cowen_2015_CHESS.md"
       ],
-      "title": ""
+      "title": "The Dilemmas Posed by New and Fashionable Treatments"
     },
     "Heaney, 2005": {
       "aliases": [
@@ -121762,6 +121933,21 @@
       ],
       "title": "A sharper Bonferroni procedure for multiple tests of significance"
     },
+    "Hochschild, 2009": {
+      "aliases": [
+        "Hochschild, 2009",
+        "Hochschild (2009)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Hochschild, 2009"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Cowen_2015_CHESS.md"
+      ],
+      "title": "Conducting Intensive Interviews and Elite Interviews"
+    },
     "Hockey & Allen-Collinson, 2009": {
       "aliases": [
         "Hockey & Allen-Collinson, 2009",
@@ -122779,6 +122965,21 @@
       "seen_in": [],
       "title": "The Effects of Nonpromotion on Elementary and Junior High School Pupils: A Meta-Analysis"
     },
+    "Holmes et al., 2006": {
+      "aliases": [
+        "Holmes et al., 2006",
+        "Holmes et al. (2006)"
+      ],
+      "doi": "https://doi.org/10.1111/j.1479-6988.2006.00041.x",
+      "identity_keys": [
+        "Holmes et al., 2006"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Cowen_2015_CHESS.md"
+      ],
+      "title": "Deconstructing the Evidence-Based Discourse in Health Sciences: Truth, Power and Fascism"
+    },
     "Holmes, 1965": {
       "aliases": [
         "Holmes, 1965",
@@ -123174,7 +123375,7 @@
         "Honig & Coburn, 2007",
         "Honig & Coburn (2007)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1177/0895904807307067",
       "identity_keys": [
         "Honig & Coburn, 2007"
       ],
@@ -123182,7 +123383,7 @@
       "seen_in": [
         "wiki/arguments/reports-policy-documents/Argument_Cowen_2015_CHESS.md"
       ],
-      "title": ""
+      "title": "Evidence-Based Decision Making in School District Central Offices: Toward a Policy and Research Agenda"
     },
     "Honig & Coburn, 2008": {
       "aliases": [
@@ -123901,6 +124102,21 @@
         "wiki/facts/new-zealand/Treasury Briefing on Student-Teacher Ratios.md"
       ],
       "title": ""
+    },
+    "Houser & Oman, 2011": {
+      "aliases": [
+        "Houser & Oman, 2011",
+        "Houser & Oman (2011)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Houser & Oman, 2011"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Cowen_2015_CHESS.md"
+      ],
+      "title": "Evidence-Based Practice: An Implementation Guide for Healthcare Organizations"
     },
     "Hout, 2012": {
       "aliases": [
@@ -132095,6 +132311,21 @@
       "seen_in": [],
       "title": "The effect of peer-based instruction on rhythm reading achievement"
     },
+    "Johnson, 2013": {
+      "aliases": [
+        "Johnson, 2013",
+        "Johnson (2013)"
+      ],
+      "doi": "https://doi.org/10.1073/pnas.1313476110",
+      "identity_keys": [
+        "Johnson, 2013"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Cowen_2015_CHESS.md"
+      ],
+      "title": "Revised Standards for Statistical Evidence"
+    },
     "Johnson, 2017": {
       "aliases": [
         "Johnson, 2017",
@@ -133159,6 +133390,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/methods/quantitative/I-squared Statistic.md"
+      ],
+      "title": ""
+    },
+    "Julian Nida-Rümelin, 2011": {
+      "aliases": [
+        "Julian Nida-Rümelin, 2011",
+        "Julian Nida-Rümelin (2011)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Julian Nida-Rümelin, 2011"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/educational-philosophy/Optimization Trap.md"
       ],
       "title": ""
     },
@@ -154331,15 +154577,16 @@
         "Liverani et al., 2013",
         "Liverani et al. (2013)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1371/journal.pone.0077404",
       "identity_keys": [
         "Liverani et al., 2013"
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Cowen_2015_CHESS.md",
         "wiki/arguments/reports-policy-documents/Argument_Steiner-Khamsi_2024_UNESCO.md"
       ],
-      "title": ""
+      "title": "Political and Institutional Influences on the Use of Evidence in Public Health Policy. A Systematic Review"
     },
     "Livingstone, 1999": {
       "aliases": [
@@ -179033,10 +179280,11 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Psychologist/Argument_Serpell_2020_EducPsychol.md",
+        "wiki/arguments/reports-policy-documents/Argument_Cowen_2015_CHESS.md",
         "wiki/theories/educational-policy-reform/Navigational Framework for Educational Researchers.md",
         "wiki/theories/educational-policy-reform/Nutley's Four-Dimension Framework for Research Uptake.md"
       ],
-      "title": ""
+      "title": "Evidence Based Policy and Practice: Cross Sector Lessons from the UK"
     },
     "Nutley et al., 2007": {
       "aliases": [
@@ -181105,6 +181353,21 @@
       ],
       "title": ""
     },
+    "Ofsted, 2010": {
+      "aliases": [
+        "Ofsted, 2010",
+        "Ofsted (2010)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Ofsted, 2010"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Cowen_2015_CHESS.md"
+      ],
+      "title": "The National Strategies: A Review of Impact"
+    },
     "Ogawa & Bossert, 1995": {
       "aliases": [
         "Ogawa & Bossert, 1995",
@@ -181700,17 +181963,18 @@
         "Oliver et al., 2014",
         "Oliver et al. (2014)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1186/1472-6963-14-2",
       "identity_keys": [
         "Oliver et al., 2014"
       ],
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Revai(Ed.)_2022_OECD/Argument_Torres_2022_BarriersMechanisms.md",
+        "wiki/arguments/reports-policy-documents/Argument_Cowen_2015_CHESS.md",
         "wiki/concepts/educational-policy-reform/Research-Policy Gap.md",
         "wiki/theories/educational-policy-reform/Typology of Factors Influencing Research Use.md"
       ],
-      "title": ""
+      "title": "A Systematic Review of Barriers to and Facilitators of the Use of Evidence by Policymakers"
     },
     "Oliver et al., 2019": {
       "aliases": [
@@ -185039,6 +185303,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "A meta-analysis of learner control in computer-based learning environments."
+    },
+    "Parsons, 2002": {
+      "aliases": [
+        "Parsons, 2002",
+        "Parsons (2002)"
+      ],
+      "doi": "https://doi.org/10.1177/095207670201700304",
+      "identity_keys": [
+        "Parsons, 2002"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Cowen_2015_CHESS.md"
+      ],
+      "title": "From Muddling Through to Muddling Up - Evidence Based Policy Making and the Modernisation of British Government"
     },
     "Partanen, 2015": {
       "aliases": [
@@ -188859,6 +189138,21 @@
         "wiki/concepts/instruction-pedagogy/Work-Based Learning.md"
       ],
       "title": "Toward a theory of policy attraction in education"
+    },
+    "Phillips, 2005": {
+      "aliases": [
+        "Phillips, 2005",
+        "Phillips (2005)"
+      ],
+      "doi": "https://doi.org/10.1111/j.1467-9752.2005.00457.x",
+      "identity_keys": [
+        "Phillips, 2005"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Cowen_2015_CHESS.md"
+      ],
+      "title": "The Contested Nature of Empirical Educational Research (and Why Philosophy of Education Offers Little Help)"
     },
     "Phillips, 2006": {
       "aliases": [
@@ -213083,6 +213377,7 @@
         "wiki/arguments/books/Revai(Ed.)_2022_OECD/Argument_Revai_2022_ChangingLandscape.md",
         "wiki/arguments/journal-articles/Educational Research/Argument_Nelson_2017_EducRes.md",
         "wiki/arguments/journal-articles/Educational Research/Argument_Rickinson_2022_EducRes.md",
+        "wiki/arguments/reports-policy-documents/Argument_Cowen_2015_CHESS.md",
         "wiki/concepts/educational-policy-reform/Evidence Ecosystem.md",
         "wiki/concepts/educational-policy-reform/Evidence-Informed Practice.md",
         "wiki/concepts/educational-policy-reform/Professional Judgment.md",
@@ -213091,7 +213386,7 @@
         "wiki/concepts/teacher-education/Research Literacy.md",
         "wiki/persons/uk/Jonathan Sharples.md"
       ],
-      "title": ""
+      "title": "Evidence for the Frontline"
     },
     "Shaughnessy et al., 2003": {
       "aliases": [
@@ -213657,6 +213952,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "A randomized trial examining the effects of parent engagement on early language and literacy  The Getting Ready intervention"
+    },
+    "Sheridan, 2013": {
+      "aliases": [
+        "Sheridan, 2013",
+        "Sheridan (2013)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Sheridan, 2013"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Cowen_2015_CHESS.md"
+      ],
+      "title": "Medical Science in the 21st Century: Sunset or New Dawn?"
     },
     "Sherman, 1986": {
       "aliases": [
@@ -217546,6 +217856,21 @@
         "wiki/arguments/journal-articles/Science Education/Argument_Sandoval_2005_SE.md"
       ],
       "title": ""
+    },
+    "Smith et al., 2001": {
+      "aliases": [
+        "Smith et al., 2001",
+        "Smith et al. (2001)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Smith et al., 2001"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Cowen_2015_CHESS.md"
+      ],
+      "title": "How Policy Informs the Evidence"
     },
     "Smith et al., 2011": {
       "aliases": [
@@ -244404,6 +244729,21 @@
       ],
       "title": "Didaktik"
     },
+    "Wiggins et al., 2012": {
+      "aliases": [
+        "Wiggins et al., 2012",
+        "Wiggins et al. (2012)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Wiggins et al., 2012"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Cowen_2015_CHESS.md"
+      ],
+      "title": "Implementing Evidence-Based Programmes in Children's Services: Key Issues for Success"
+    },
     "Wiggins et al., 2019": {
       "aliases": [
         "Wiggins et al., 2019",
@@ -250468,6 +250808,21 @@
       "seen_in": [],
       "title": "Anxious for Answers: A Meta-Analysis of the Effects of Anxiety on African American K-12 Students' Mathematics Achievement."
     },
+    "Young et al., 2002": {
+      "aliases": [
+        "Young et al., 2002",
+        "Young et al. (2002)"
+      ],
+      "doi": "https://doi.org/10.1017/S1474746402003068",
+      "identity_keys": [
+        "Young et al., 2002"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Cowen_2015_CHESS.md"
+      ],
+      "title": "Social Science and the Evidence-Based Policy Movement"
+    },
     "Young, 1971": {
       "aliases": [
         "Young, 1971",
@@ -252870,6 +253225,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "The parents as teachers program and school success  A replication and extension"
+    },
+    "Ziliak & McCloskey, 2009": {
+      "aliases": [
+        "Ziliak & McCloskey, 2009",
+        "Ziliak & McCloskey (2009)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Ziliak & McCloskey, 2009"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Cowen_2015_CHESS.md"
+      ],
+      "title": "The Cult of Statistical Significance"
     },
     "Ziller, 1990": {
       "aliases": [

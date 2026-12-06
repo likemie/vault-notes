@@ -67,7 +67,7 @@ related_facts:
 confidence: high
 status: active
 created: 2026-05-31
-updated: 2026-10-30
+updated: 2026-12-07
 ---
 
 > [!def] Factorial Design
@@ -119,7 +119,7 @@ updated: 2026-10-30
 > 5. **中介路径与机制验证** 引入中间机制度量，量化验证特定要素如何通过路径变量向终极学业产出传导（Bonell et al., 2012；[[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald & Nevill, 2021, pp. 53–54]]）。
 
 > [!def] [[Interaction Effect\|交互效应]]
-> 当两个或多个自变量同时作用于因变量时，一个自变量的效应**依赖于**另一个自变量的水平。以性别 × 年龄对数学学习动机的影响为例：男女之间的动机差异不是恒定的，而是随年龄发生非线性变化。因子设计特别适合检验此类条件依存性，这是其区别于单因子实验的决定性优势（[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16\|Cohen et al., 2011, Ch16, p. 324]]）。
+> 当两个或多个自变量同时作用于因变量时，一个自变量的效应**依赖于**另一个自变量的水平。以性别 × 年龄对数学学习动机的影响为例：男女之间的动机差异会随年龄发生非线性变化。因子设计特别适合检验此类条件依存性，这是其区别于单因子实验的决定性优势（[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16\|Cohen et al., 2011, Ch16, p. 324]]）。
 
 ---
 
@@ -145,7 +145,7 @@ updated: 2026-10-30
 ---
 
 > [!case] 复杂干预组件剥离：从单维度黑箱走向多臂析因现场试验（[[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald & Nevill, 2021, pp. 53–54]]）
-> - **案例一：“[[Literacy Octopus\|识字八爪鱼]]”[[Multi-Arm Trial\|多臂试验]]（Literacy Octopus Trial）** 英国[[Education Endowment Foundation\|教育捐赠基金会]]（EEF）动员全英 800 余所小学开展多臂试验（Lord et al., 2017），设置多个正交实验臂系统比对了 4 种证据传播与教学支持策略（涵盖被动邮件与资料寄送、主动研讨会培训以及专家入校深度辅导）。试验最终证实，单向被动寄送循证材料对学生成绩的净效应完全为零，有力推翻了“只要把研究报告寄到学校就能改善教学”的经验假设，倒逼英格兰重构基于人际互动与校际协作的[[Research Schools Network\|研究学校网络]]。
+> - **案例一：“[[Literacy Octopus\|识字八爪鱼]]”[[Multi-Arm Trial\|多臂试验]]（Literacy Octopus Trial）** 英国[[Education Endowment Foundation\|教育捐赠基金会]]（EEF）动员全英 800 余所小学开展多臂试验（Lord et al., 2017），设置多个正交实验臂系统比对了 4 种证据传播与教学支持策略（涵盖被动邮件与资料寄送、主动研讨会培训以及专家入校深度辅导）。试验最终证实，单向被动寄送循证材料对学生成绩的净效应完全为零，有力推翻了“只要把研究报告寄到学校就能改善教学”的经验假设，促使英格兰重构基于人际互动与校际协作的[[Research Schools Network\|研究学校网络]]。
 > - **案例二：ABRA 在线阅读支持多臂析因试验** 在 ABRA 数字化阅读干预试验中（McNally et al., 2018），评估团队采用析因逻辑系统剥离了“教育软件[[Learner Autonomy\|自主学习]]”与“教师面对面辅导”两个核心要素，分别检验了单一软件处理、单一教师辅导以及两者结合的离散成效，精准揭示了技术工具必须与教师专业支架深度协同方能释放因果效能的交互机制。
 
 ---
@@ -168,4 +168,5 @@ updated: 2026-10-30
 > - [[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald and Nevill (2021)]] — 探讨多臂与析因设计在全英大规模复杂教育干预评估中的机制剥离价值，援引“[[Literacy Octopus\|识字八爪鱼]]”[[Multi-Arm Trial\|多臂试验]]与 ABRA 在线阅读试验。
 > - [[Argument_Creswell_2022_SAGE\|Creswell & Creswell (2022, Ch8)]] — 以 $2 \times 4$ 混合因子设计为例，系统示范因子间主效应与[[Interaction Effect\|交互效应]]的统计检验程序。
 > - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16\|Cohen et al. (2011, Ch16)]] — 系统阐释 $3 \times 3$ 因子设计的正交组合逻辑，并结合交互效应图示示范条件性[[Causality\|因果推断]]。
+> - [[Argument_Zhang_2022_EPR|L. Zhang et al. (2022)]] — 以教学方式与学习者专长水平的 2×2 析因实验检验[[Expertise Reversal Effect|专业知识反转效应]]为例，反驳受控实验无法处理多因素交互复杂性的政策质疑。
 

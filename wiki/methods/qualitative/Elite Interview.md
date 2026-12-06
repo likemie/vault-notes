@@ -81,7 +81,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-16
-updated: 2026-11-21
+updated: 2026-12-07
 ---
 
 ---
@@ -178,5 +178,6 @@ updated: 2026-11-21
 > - [[Argument_McDonnell_2013_AmJE\|McDonnell and Weatherford (2013)]] — 结构化访谈全美及四州 111 位政策制定者、标准起草者、工会领袖与批评者，结合档案做[[Process Tracing|过程追踪]]，阐明共同核心各阶段对研究证据与政治价值的整合。
 > - [[Argument_Legrand_2012_PolStud|Legrand (2012)]] — [[In-depth Interview|深度访谈]][[HM Treasury|英国财政部]]高级官员、教育与就业部（DfEE）高层主管、“新政”特别工作组成员及美国智库政策专家，揭示政策转移决策中官僚行动者采纳美国证据与评估技术的幕后考量（pp. 341–342）。
 > - [[Argument_Rohde-Liebenau_Graf_2024_EERJ|Rohde-Liebenau and Graf (2024)]] — 深度访谈 8 位主管欧洲与德大学徒制联盟事务的高级文官，探究平台制度演进轨迹与内部决策动因。
+> - [[Argument_Cowen_2015_CHESS|Cowen et al. (2015)]] — 通过社交媒体与滚雪球抽样招募英格兰 12 所学校的 22 位教师与校董开展精英访谈，剖析证据本位政策在课堂落地的知识鸿沟与制度障碍（pp. 17–18）。
 
 

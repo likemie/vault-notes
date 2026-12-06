@@ -204,7 +204,7 @@ related_instruments:
 confidence: high
 status: active
 created: 2026-06-14
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 > [!def] Randomised Controlled Trials
@@ -443,3 +443,4 @@ updated: 2026-12-06
 > - [[Argument_Wang_Barabasi_2021_Cambridge_Unit11|Wang & Barabási (2021)]] — 探讨科学学中利用随机对照试验检验学术合作成因（如哈佛医学院研讨会面对面交流将合作概率提升 75%）的因果推断范式，同时指出微观干[[Pilot Testing|预实验]]在确定性与外部效度之间的内在张力（pp. 248–251）。
 > - [[Argument_Liu_2023_NHB|Liu et al. (2023)]] — 评述科学学中通过实验室受控实验与实地随机对照试验检验机制假说的研究范式（如双盲简历实验检验性别偏误、物理空间随机匹配检验面对面交流对跨学科合作的因果促进），论证微观因果实验对确立科学学因果链条的关键价值（pp. 341–350）。
 > - [[Argument_Pant_2014_VisibleEvidence|Pant (2014)]] — 援引 [[Argument_Berliner_2002_ER|Berliner (2002)]] 三重复杂性界分生物医学 RCT 疗效验证与教育情境，指出严格仅纳 RCT 的因果证实仅适用于极少数窄域标准化项目（如阅读障碍阅读辅导），绝大多数教育改革须依托调节探索（pp. 135–136, 144–145）。
+> - [[Argument_Zhang_2022_EPR|L. Zhang et al. (2022)]] — 批评科学教育标准系统排斥 RCT 证据，澄清其只能脱离课堂或无法处理交互作用的误解，并界分 RCT 确立因果与情境实施检验的互补职责。

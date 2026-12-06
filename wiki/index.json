@@ -6619,6 +6619,15 @@
     ]
   },
   {
+    "title": "Optimization Trap",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Optimization Trap.md",
+    "aliases": [
+      "优化陷阱",
+      "Optimierungsfalle"
+    ]
+  },
+  {
     "title": "Paideia",
     "type": "concept",
     "path": "wiki/concepts/educational-philosophy/Paideia.md",
@@ -8157,6 +8166,16 @@
       "快慢车道模型",
       "Fast and Slow Lanes of Knowledge Governance",
       "三车道模型"
+    ]
+  },
+  {
+    "title": "Fast-Food-Hattie",
+    "type": "concept",
+    "path": "wiki/concepts/educational-policy-reform/Fast-Food-Hattie.md",
+    "aliases": [
+      "快餐式哈蒂解读",
+      "快餐式哈蒂",
+      "Hattie-Hype"
     ]
   },
   {

@@ -117,7 +117,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-04
-updated: 2026-11-21
+updated: 2026-12-07
 ---
 
 ---
@@ -275,6 +275,7 @@ updated: 2026-11-21
 > - **1960s–1990s — 欧陆母体学科依托与两德制度比较** 在欧洲比较教育[[Disciplinary Institutionalization|学科建制化]]过程中，安维勒与米特将教化（Bildung）及其母体学科[[Allgemeine Pädagogik|普通教育学]]（Allgemeine Pädagogik）确立为学科根基；通过将比较教育定义为横切历史与社会学的“[[Comparative Education as a Cross-Sectional Area\|交叉领域]]”，成功开展了跨越冷战意识形态对立的两德教化与教育制度宏大比较工程（Anweiler, 1990），确立了教化作为欧陆比较研究核心规范价值的地位。[[Argument_Mitter_2009_Europe\|(Mitter, 2009, pp. 96–98)]]
 > - **2006 — [[PISA]] 冲击与德国教育研究的“急剧经验转向”** [[Argument_Ertl_2006_ORE|Ertl (2006)]] 揭示德国在应对 PISA 冲击时以英美“素养”（Literacy）与能力标准（Bildungsstandards）全面取代传统以洪堡教化（*Bildung*）为导向的内容教学大纲（Lehrpläne），导致以精神科学为根基的德意志教学论（Didaktik）传统被边缘化，引发了从哲学教化向[[Experiential Learning|经验教育]]研究（[[Empirische Unterrichtsforschung|Empirische Bildungsforschung]]）的“急剧经验转向”（scharfe empirische Wende）。
 > - **2014 — 德国 PISA 规制下通用[[Foundational Literacy and Numeracy|基础素养]]对学科教化传统的解构与[[Institutional Hybridity|制度混杂]]危机** [[Argument_Munch_2014_TCR|Münch (2014)]] 揭示 PISA 规制推行浅层通用的标准化基础素养与人力资本[[Paradigm|范式]]，同德国注重深层学科分化的人文教养（Bildung）传统和达伦多夫（Dahrendorf, 1965）“教育即公民权”的民主基石形成深层认识论对立，并在与三轨分流体制的冲突中瓦解了本土教养生态。
+> - **2018 — 教化范式与[[Offer-Use Model|供给-使用模型]]的跨范式兼容性** [[Argument_Terhart_2018_AllgemeineDidaktik|Terhart (2018)]] 将围绕“教化”集结的取向归为德语区一般教学论的三大范式之一（代表如克拉夫基），重申“在普遍的媒介中向所有人开放一切”的教化使命，并论证供给-使用模型在摒弃机械因果观及接纳非成绩测验结果后，与教化理论主导的解放性教学观高度兼容（pp. 83–84, 93–95）。
 > - **21世纪初至今 — 抵抗数字化算法治理与技能原子化** 面临[[Learnification\|学习化]]（Learnification）、[[Visible Learning\|可见的学习]]（Hattie）及在线自我评估（[[Online Self-Assessment\|OSA]]）的算法挤压，学界重拾教化哲学以捍卫不可度量的生命体验与开放未来。[[Argument_Larsen_2019_EducSci\|(Larsen, 2019, p. 8)]]；[[Argument_Thompson_2022_Promising_Student\|(Thompson et al., 2022, p. 227)]]
 
 ---
@@ -350,5 +351,6 @@ updated: 2026-11-21
 > - [[Argument_Knudsen_2017_NordSTEP|Knudsen (2017)]] — 考察《可见的学习》商业项目在北欧的落地冲突，揭示丹麦格隆维全人教化与民主自治传统对特许专营与逐字脚本规训的本土抵抗。
 > - [[Argument_Hopmann_2007_EERJ|Hopmann (2007)]] — 论证教化无法由教学直接达成，确立克制型教学为教化展开的前提，并批判能力测评将教化贬为附带伤害。
 > - [[Argument_Ertl_2006_ORE|Ertl (2006)]] — 剖析德国 PISA 冲击后以国家能力标准替代传统教化（Bildung）导向教学大纲的“急剧经验转向”，揭示英美素养测评对欧陆精神科学教学论传统的系统性挤压与操作化真空。
+> - [[Argument_Terhart_2018_AllgemeineDidaktik|Terhart (2018)]] — 将教化范式定位为德语一般教学论三大范式之一，并论证供给-使用模型在放弃机械因果预设后与教化理论及对象—主体交织使命的兼容性（pp. 83–84, 93–95）。
 
 

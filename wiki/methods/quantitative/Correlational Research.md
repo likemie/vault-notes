@@ -105,7 +105,7 @@ related_facts:
 confidence: high
 status: active
 created: 2026-05-05
-updated: 2026-11-15
+updated: 2026-12-07
 ---
 
 ---
@@ -239,7 +239,7 @@ updated: 2026-11-15
 > - **遗漏[[Variable\|变量]]混杂偏误（Omitted Variable Bias, OVB）** 即使通过[[Multiple Regression\|多元回归]]控制了十数个可观测指标，隐藏在背后的未测量变量（如学生未被测量的隐性[[Grit|毅力]]、家长对教育的隐性支持、社区非正规资本）依然会造成严重伪相关。
 
 > [!critique] 相关向均值差强行换算的极值爆炸与因果伪科学包装（基于 Bergeron & Rivard, 2017）
-> - **换算公式的发散爆炸与弱相关虚增** 借助公式 $d = \frac{2r}{\sqrt{1-r^2}}$ 将双变量相关系数 $r$ 换算为 Cohen's $d$，在数学上存在极端敏感的非线性缺陷。当相关系数接近 1 时，分母收敛于 0 导致 $d$ 值发散至无穷大；更为严重的是，该公式对弱相关赋予了极高的[[Effect Size|效应量]]假象：仅需 $r = 0.196$ 的微弱关联，代入公式即可产出 $d = 0.40$（被[[John Hattie|哈蒂]]奉为代表一年教学进展的[[Zone of Desired Effects|期望效应区分水岭]]）。然而在一[[Meta-regression|元回归]]模型中，$r = 0.196$ 对应的决定系数仅为 $R^2 = 3.85\%$，剩余 $96.15\%$ 全属未解释的随机噪声。
+> - **换算公式的发散爆炸与弱相关虚增** 借助公式 $d = \frac{2r}{\sqrt{1-r^2}}$ 将双变量相关系数 $r$ 换算为 Cohen's $d$，在数学上存在极端敏感的非线性缺陷。当相关系数接近 1 时，分母趋近于 0，导致 $d$ 值发散至无穷大；更为严重的是，该公式对弱相关赋予了极高的[[Effect Size|效应量]]假象：仅需 $r = 0.196$ 的微弱关联，代入公式即可产出 $d = 0.40$（被[[John Hattie|哈蒂]]奉为代表一年教学进展的[[Zone of Desired Effects|期望效应区分水岭]]）。然而在一[[Meta-regression|元回归]]模型中，$r = 0.196$ 对应的决定系数仅为 $R^2 = 3.85\%$，剩余 $96.15\%$ 全属未解释的随机噪声。
 > - **横截面相关与预测自相关伪装为干预因果** 伯杰龙与里瓦尔审计指出，将相关性研究作为因果干预进行二阶综合，构成了混淆相关与因果的典型案例：
 >   1. **智商与[[Creativity|创造力]]的横向相关** 金（Kim, 2005）的[[Meta-analysis|元分析]]被包装为创造力对学业成就的强大干预效应，实质上仅度量了智商测验与创造力测验之间的横截面相关，完全缺乏任何干预教学或前[[Pre-test and Post-test|后测]]净增益。
 >   2. **[[Self-reported Grades|自我报告成绩]]的预测自相关** 全书排名第一的“学生自我报告成绩”（$d = 1.44$），实质上仅是学生对自身分数的预估与期末真实成绩之间的预测自相关，从未设计对照组或进行干预操纵。
@@ -247,7 +247,7 @@ updated: 2026-11-15
 
 > [!critique] 统计修辞挤压与[[Recommendations for Practice\|实践建议]]膨胀（基于 Brady et al., 2023）
 > - **因果挤压（Causal Squeeze）** 在教育心理学及相关实证研究中，研究者频繁使用“预测因子（predictors）”、“中介因子（mediators）”和“结局（outcomes）”等带有强烈因果色彩的模型语言，从而在无操纵数据的表述中“挤压”出貌似确凿的因果幻象。[[Argument_Brady_2023_EPR\|(Brady et al., 2023, p. 9)]]
-> - **实践建议急剧膨胀（RFP Inflation）** 纵向内容编码揭示，顶级教育心理学期刊中包含明确实践建议（Recommendations for Practice, RFP）的观察与相关研究论文比例，从 2000 年的 **41%** 激增至 2010 年的 **46%**，并于 2020 年进一步飙升至 **66%**。这种建议膨胀使得严重缺乏[[Internal Validity\|内部效度]]保障的相关发现被过度包装为一线教学处方，极大地超越了方法学原本的证据边界。[[Argument_Brady_2023_EPR\|(Brady et al., 2023, pp. 6–7)]]
+> - **实践建议急剧膨胀（RFP Inflation）** 纵向内容编码揭示，顶级教育心理学期刊中包含明确实践建议（Recommendations for Practice, RFP）的观察与相关研究文献比例，从 2000 年的 **41%** 激增至 2010 年的 **46%**，并于 2020 年进一步飙升至 **66%**。这种建议膨胀使得严重缺乏[[Internal Validity\|内部效度]]保障的相关发现被过度包装为一线教学处方，极大地超越了方法学原本的证据边界。[[Argument_Brady_2023_EPR\|(Brady et al., 2023, pp. 6–7)]]
 
 > [!critique] 二阶综合中的跨设计混淆与因果效度幻象（基于 Kalmendal et al., 2025）
 > - **观察相关与实验因果的违规平权** 在宏观[[Meta-meta-analysis|二阶元分析]]与证据排行榜中，观察性相关研究常被研究者无差别地与受控实验设计（[[Randomised Controlled Trials|RCT]] / [[Quasi-Experimental Designs|QED]]）直接算术平均。[[Argument_Kalmendal_2025_PsyArXiv\|Kalmendal et al. (2025)]] 对《可见的学习》全库 322 个影响因素开展审计发现，多达 **27%（$n = 82$）** 的因素违背统计学原理，将观察性相关研究与严格组间实验混杂求和；另有 **10%** 同时混杂组间、组内与相关研究。
@@ -281,3 +281,4 @@ updated: 2026-11-15
 > - [[Argument_Ginsberg_2024_EducPolicy\|Ginsberg et al. (2024)]] — 跨源检索四大公共证据库，揭示了依赖单项相关性研究达到 [[Every Student Succeeds Act\|ESSA]] Tier III 门槛给学区带来的公共教育资金配置合规漏洞。
 > - [[Argument_Lekhal_2015_Paideia\|Lekhal et al. (2015)]] — 运用大规模双信息源调查数据与分层[[Multiple Regression\|多元回归]]分析，检验学校人际关系与行为[[Variable\|变量]]对[[Gender Differences in Academic Achievement\|学业成就性别差异]]的解释路径。
 > - [[Argument_Kalmendal_2025_PsyArXiv|Kalmendal et al. (2025)]] — 针对教育宏观二阶证据库开展系统性质量审计，揭示相关性研究被普遍与[[Experimental Research|实验研究]]直接算术平均（27% 混杂实验与相关，10% 混杂三类设计），剖析了非操纵相关性对课堂因果干预建议造成的虚假确定性污染。
+> - [[Argument_Zhang_2022_EPR|L. Zhang et al. (2022)]] — 综合基于 [[PISA]] 与 [[TIMSS]] 的跨国相关研究证据，论证大样本多变量相关分析虽受限于自陈数据而无法确立因果，但能客观识别关键教学变量供受控试验检验，并指出科学教育政策忽视此类研究对探究教学的负向发现。

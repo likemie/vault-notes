@@ -2372,5 +2372,27 @@
       "sentence": "**工业国框架普适假设** PISA 专为富裕的 OECD 工业国设计，套用于 30 余个非 OECD 参与国时错配更为显著；同时，测评对象是综合学校末期的全体 15 岁同龄人，其中绝大多数将面向本土与国内生活现实，仅有少数进入全球化劳动力市场。",
       "target": "wiki/facts/germany/Gesamtschule.md"
     }
+  ],
+  "wiki/arguments/books/Benner(Ed.)_2018_Klinkhardt/Argument_Terhart_2018_AllgemeineDidaktik.md": [
+    {
+      "sentence": "教化范式的核心规范理念，将个体学习视为终身性的主体与经验世界交互作用，要求学校在普遍性的课程媒介中向所有人开放世界。",
+      "target": "wiki/concepts/research-methodology/Interaction Effect.md"
+    },
+    {
+      "sentence": "**张力** 一方面是围绕教学究竟是什么的密集哲学与理论辩论，另一方面是德国每日课堂实态描述性认知的匮乏，以及教育科学与心理学在科学观和实践观上的相互疏离。",
+      "target": "wiki/concepts/educational-philosophy/Alienation.md"
+    },
+    {
+      "sentence": "**纯解释分支与教学论旨趣的疏离** 不同范式对教学实践的指向强度不同；例如在互动范式中，许多理论建构与实证研究秉持纯粹的解释-重构旨趣，刻意拒绝充当旨在提升教师教学效能的指导性教学论。",
+      "target": "wiki/concepts/educational-philosophy/Alienation.md"
+    },
+    {
+      "sentence": "**学科史与文献综合**",
+      "target": "wiki/concepts/research-methodology/Document.md"
+    },
+    {
+      "sentence": "若暂且搁置局部细节并承认边界重叠，德语区关于一般教学论与教学理论的众多取向（包括经典教科书如 Jank & Meyer, 2002; Terhart, 2009; Kron et al., 2014; Porsch, 2015 及新近发展 Bohl & Zierer, 2013）可归整为三大范式；尽管三者对教学改善的态度截然不同，却均无法回避科学知识向日常教师实践转化的结构性张力（pp.",
+      "target": "wiki/concepts/educational-psychology/Student Attitude.md"
+    }
   ]
 }
