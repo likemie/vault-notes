@@ -2367,6 +2367,10 @@
     {
       "sentence": "哥本哈根大学生物医学统计教授斯文德·克莱纳（Svend Kreiner）论证，仅微调复杂统计模型中的部分参数，即可让丹麦的 PISA 排名在第 2 位与第 42 位之间大幅摆动，且官方仅以高度概括形式公开计算方法，阻碍了严谨的外部审计 (Kreiner & Christensen, 2013)。",
       "target": "wiki/methods/qualitative/External Auditor.md"
+    },
+    {
+      "sentence": "**工业国框架普适假设** PISA 专为富裕的 OECD 工业国设计，套用于 30 余个非 OECD 参与国时错配更为显著；同时，测评对象是综合学校末期的全体 15 岁同龄人，其中绝大多数将面向本土与国内生活现实，仅有少数进入全球化劳动力市场。",
+      "target": "wiki/facts/germany/Gesamtschule.md"
     }
   ]
 }
