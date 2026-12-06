@@ -107,6 +107,7 @@ export class HoverPanel {
   private rowButtons: HTMLButtonElement[] = [];
   private data: ViewData | null = null;
   private shown = LIMIT;
+  private reversed = false;
   private expanded = false;
   private closeTimer: number | null = null;
   private drag: { pointer: number; startY: number; center: number; moved: boolean } | null = null;
@@ -142,13 +143,27 @@ export class HoverPanel {
     this.body.setAttribute("aria-labelledby", title.id);
     handle.title = "沿右边移动两个入口";
     this.count = append(handle, "span", "ras-today");
+    const signal = this.events.signal;
+    if (options.id === "arguments") {
+      const sort = button(header, "ras-sort", "倒序排列");
+      const updateSort = () => {
+        sort.setAttribute("aria-pressed", String(this.reversed));
+        sort.title = this.reversed ? "切换为最新在前" : "切换为最早在前";
+        setIcon(sort, this.reversed ? "arrow-up-narrow-wide" : "arrow-down-wide-narrow");
+      };
+      updateSort();
+      sort.addEventListener("click", () => {
+        this.reversed = !this.reversed;
+        updateSort();
+        this.renderRows(false);
+      }, { signal });
+    }
     this.list = append(this.body, "ul", "ras-items");
     this.list.setAttribute("aria-label", options.listLabel);
     this.status = append(this.body, "p", "ras-status");
     this.status.setAttribute("role", "status");
     this.status.hidden = true;
 
-    const signal = this.events.signal;
     this.rail.addEventListener("click", () => this.toggle(true), { signal });
     this.rail.addEventListener("pointerenter", event => {
       if (event.pointerType !== "mouse") return;
@@ -207,7 +222,8 @@ export class HoverPanel {
       empty.textContent = data.empty;
       fragment.append(empty);
     }
-    for (const note of data.rows.slice(0, this.shown)) {
+    const rows = this.reversed ? [...data.rows].reverse() : data.rows;
+    for (const note of rows.slice(0, this.shown)) {
       const item = this.window.document.createElement("li");
       const date = displayDate(note, data.now);
       const control = button(item, "ras-row", note.title + "，" + date + (note.unread ? "，未读" : ""));

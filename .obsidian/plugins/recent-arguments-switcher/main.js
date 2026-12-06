@@ -303,6 +303,7 @@ var HoverPanel = class {
     this.rowButtons = [];
     this.data = null;
     this.shown = LIMIT;
+    this.reversed = false;
     this.expanded = false;
     this.closeTimer = null;
     this.drag = null;
@@ -327,12 +328,26 @@ var HoverPanel = class {
     this.body.setAttribute("aria-labelledby", title.id);
     handle.title = "\u6CBF\u53F3\u8FB9\u79FB\u52A8\u4E24\u4E2A\u5165\u53E3";
     this.count = append(handle, "span", "ras-today");
+    const signal = this.events.signal;
+    if (options.id === "arguments") {
+      const sort = button(header, "ras-sort", "\u5012\u5E8F\u6392\u5217");
+      const updateSort = () => {
+        sort.setAttribute("aria-pressed", String(this.reversed));
+        sort.title = this.reversed ? "\u5207\u6362\u4E3A\u6700\u65B0\u5728\u524D" : "\u5207\u6362\u4E3A\u6700\u65E9\u5728\u524D";
+        (0, import_obsidian2.setIcon)(sort, this.reversed ? "arrow-up-narrow-wide" : "arrow-down-wide-narrow");
+      };
+      updateSort();
+      sort.addEventListener("click", () => {
+        this.reversed = !this.reversed;
+        updateSort();
+        this.renderRows(false);
+      }, { signal });
+    }
     this.list = append(this.body, "ul", "ras-items");
     this.list.setAttribute("aria-label", options.listLabel);
     this.status = append(this.body, "p", "ras-status");
     this.status.setAttribute("role", "status");
     this.status.hidden = true;
-    const signal = this.events.signal;
     this.rail.addEventListener("click", () => this.toggle(true), { signal });
     this.rail.addEventListener("pointerenter", (event) => {
       if (event.pointerType !== "mouse") return;
@@ -390,7 +405,8 @@ var HoverPanel = class {
       empty.textContent = data.empty;
       fragment.append(empty);
     }
-    for (const note of data.rows.slice(0, this.shown)) {
+    const rows = this.reversed ? [...data.rows].reverse() : data.rows;
+    for (const note of rows.slice(0, this.shown)) {
       const item = this.window.document.createElement("li");
       const date = displayDate(note, data.now);
       const control = button(item, "ras-row", note.title + "\uFF0C" + date + (note.unread ? "\uFF0C\u672A\u8BFB" : ""));
