@@ -92,7 +92,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-05
-updated: 2026-11-27
+updated: 2026-12-07
 ---
 
 > [!def] Problem Solving
@@ -260,3 +260,4 @@ updated: 2026-11-27
 > - [[Argument_Kelly_Licona_2018_EpistemicPractices|Kelly and Licona (2018)]] — 从[[Epistemic Practices|认识论实践]]视角界定工程问题解决在多重约束权衡、原型设计迭代与数据决策中的独特规程。
 > - [[Argument_Kratsios_2026_OSTP|Kratsios (2026)]] — 白宫科技政策办公室战略报告，强调现场排障（Troubleshooting）手艺与默会[[Phronesis|实践智慧]]在现代科研与工程体系中的不可替代性。
 > - [[Argument_Deng_2016_CE|Deng and Gopinathan (2016)]] — 结合新加坡在 PISA 2012 复杂问题解决测评中位列全球第一的实证表现，阐释以[[Direct Instruction|直接讲授]]为基础、结合形成性反馈的[[Hybrid Pedagogy|混合教学模式]]对复杂问题解决能力的支撑作用。
+> - [[Argument_Zhang_2022_EPR|L. Zhang et al. (2022)]] — 依据[[Cognitive Load Theory|认知负荷理论]]指出自主问题解决会加重[[Working Memory|工作记忆]]负荷，质疑科学课程标准对通用问题解决技能自动迁移的预设，主张先显性讲授概念与程序内容。

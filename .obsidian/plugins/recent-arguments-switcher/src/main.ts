@@ -161,8 +161,8 @@ export default class RecentArgumentsSwitcher extends Plugin {
     if (!this.model || !this.panel) return;
     const now = Date.now();
     const active = this.app.workspace.getActiveFile()?.path ?? null;
-    const { checkpoint, rows, unread, today } = this.model.snapshot(now);
-    this.panel.render({ rows, badge: unread, count: "今日 " + today, countDescription: "今天创建 " + today + " 条论证",
+    const { checkpoint, rows, oldestRows, unread, today } = this.model.snapshot(now);
+    this.panel.render({ rows, oldestRows, badge: unread, count: "今日 " + today, countDescription: "今天创建 " + today + " 条论证",
       empty: "暂无论证", active, now });
     this.persist(checkpoint);
   }

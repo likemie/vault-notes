@@ -50,7 +50,7 @@ updated: 2026-12-07
 > - **发布时间 / 发布主体** 2012 年由美国[[National Research Council|国家研究委员会]]（National Research Council, NRC）发布指导框架，2013 年由新一代科学教育标准（Next Generation Science Standards, NGSS）牵头州（NGSS Lead States）正式颁布。
 > - **适用地区 / 对象** 面向美国中小学（K-12）科学课程与课堂教学，覆盖科学与工程实践、学科核心概念及跨学科概念三个维度。
 > - **问题背景** 旨在应对现代社会对[[Citizen Science|公民科学]]素养、科学探究能力与科学职业准备的更高要求。
-> - **制度位置** 承接 1996 年颁布的[[National Science Education Standards|国家科学教育标准]]（National Science Education Standards, NSES），将原本的探究术语替换为科学实践，继续将科学调查确立为课堂核心教学路径。[[Argument_Zhang_2022_EPR|(L. Zhang et al., 2022)]]
+> - **制度位置** 承接 1996 年颁布的国家科学教育标准（[[National Science Education Standards]], NSES），将原本的探究术语替换为科学实践，继续将科学调查确立为课堂核心教学路径。[[Argument_Zhang_2022_EPR|(L. Zhang et al., 2022)]]
 
 ---
 

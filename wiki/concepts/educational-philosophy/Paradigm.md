@@ -145,7 +145,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-13
-updated: 2026-11-25
+updated: 2026-12-07
 ---
 
 ---
@@ -285,6 +285,7 @@ updated: 2026-11-25
 > - **2018 — 团队规模在范式颠覆与深化中的功能分工确立** [[Argument_Fortunato_2018_Science|Fortunato et al. (2018)]] 系统量化跨学科成果，确立小团队颠覆既有范式、大团队深化主流成熟路径的功能生态位分工（pp. 3–4）。
 > - **2021 — 科学学引文网络与范式成果注意力极化** 王大顺与巴拉巴西基于跨越百年的物理学[[Document|文献]]追踪，量化证实了开辟新范式的顶尖 1% 成果在次年所占引文份额从 20% 稳步攀升至 35%，为库恩科学革命论提供了长周期经验文献计量证据。[[Argument_Wang_Barabasi_2021_Cambridge_Unit07|(Wang & Barabási, 2021, pp. 180–181)]]
 > - **2023 — [[SciSciNet|科学学数据湖]]对范式颠覆与[[Combinatorial Novelty|组合新颖性]]的实证度量（[[Argument_Lin_2023_SciData|Lin et al., 2023]]）** 林泽、尹亚楠、刘鲁与王大顺开源构建覆盖 1.34 亿篇跨学科文献的 SciSciNet 数据湖，大规模预计算 2,800 万篇颠覆性指数与 4,500 万篇组合新颖性测度，实证再现了小团队开辟新范式探索（颠覆性显著更高）与高引突破兼顾常规性基底与尾部新颖性的普遍规律，为宏观范式演进与知识拓扑重构提供了计算实证基底。
+> - **2018 — 德语一般教学论三大范式划分** [[Argument_Terhart_2018_AllgemeineDidaktik|Terhart (2018)]] 将当代德语区一般教学论整合为教化范式（Bildungsparadigma）、生产-效能激活范式（Produktions-/Effektivierungsparadigma）与互动范式（Interaktionsparadigma），并论证供给-使用模型在放弃机械因果预设后具备充当跨范式共同对话基础的潜力（pp. 83–85, 92–95）。
 > - **2020s 至今 — [[Geopolitics|地缘政治]]竞争中的范式对立与整合突破** 在[[Transnational Education|跨国高等教育]]与地缘[[Politics of Knowledge|知识政治]]研究中，现实主义[[Knowledge Power|知识权力]]范式与自由主义[[Knowledge Diplomacy|知识外交]]范式呈现出明显的解释张力；学者引入辩证整合框架（如[[Tianxia Heuristic|天下启发式]]体系），旨在超越单一范式的[[Incommensurability|不可通约性]]与认知盲区，解释开放大众化与精英排他性网络的双轨并存。[[Argument_Chou_Demiryol_2024_HE|(Chou & Demiryol, 2024, pp. 1702–1705)]]
 > - **2020s — [[Output-Oriented Governance|循证治理]]与教育审计中的单一范式锁定与反思** [[Argument_Segerholm_Lindgren_Novak_2022_SJER|Segerholm et al. (2022)]] 揭示国家质量审计机构通过在[[Literature Review|文献综述]]中定向锚定单一研究范式来消解学术争议、制造确定性幻觉；而受邀学者在审议研讨中通过揭示教学情境性与教师真实生存环境，打破了单一范式的规范性垄断（pp. 649–651）。
 > - **2025 — 库恩范式革命微观[[Operationalization|操作化]]与常规科学挤出效应** [[Argument_Chen_2025_HSSC|Chen et al. (2025)]] 基于 19,152 位经济学家全生命周期产出，以颠覆度指标实证操作化库恩科学革命（开启新轨迹）与常规解谜（巩固旧传统）分工，发现颠覆突破集中于[[Hot Streak|学术爆发期]]且峰值（入行 14–16 年）显著早于引文峰值，证实爆发期内追求常规高引论著对范式颠覆突破产生净挤出效应（边际贡献 −0.097）。
@@ -366,3 +367,4 @@ updated: 2026-11-25
 > - [[Argument_Vavrus_2006_CICE|Vavrus and Bartlett (2006)]] — 批判将范式争论降格为方法操作技术争端，构建贯通微观深描与宏观政治经济学的垂直案例研究多尺度比较范式（pp. 95–97）。
 > - [[Argument_Ertl_2006_ORE|Ertl (2006)]] — 系统剖析后 PISA 时代德语教育学界从人文学科思辨（普通教学论）向定量心理测量与实证[[Lesson Study|课堂研究]]的急剧经验范式转向（scharfe empirische Wende），揭示产出导向治理对传统陶冶范式的深层冲击（pp. 627–629）。
 > - [[Argument_Brugelmann_2014_LocalPractice|Brügelmann (2014)]] — 审读哈蒂二阶元分析所依凭的大样本标准化范式，批判从统计均值推导微观个案指令的均值陷阱，倡导确立教师即研究者与累积性个案检验的实践探究范式（pp. 38–47）。
+> - [[Argument_Terhart_2018_AllgemeineDidaktik|Terhart (2018)]] — 将德语一般教学论归整为教化、生产-效能激活与互动三大范式，剖析其交叠边界与实践转化困境，并论证供给-使用模型的跨范式对话潜力（pp. 83–85, 92–95）。

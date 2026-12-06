@@ -69,7 +69,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-04
-updated: 2026-12-05
+updated: 2026-12-07
 ---
 
 > [!def] Working Memory
@@ -286,4 +286,5 @@ updated: 2026-12-05
 > - [[Argument_Lazonder_2016_RER\|Lazonder and Harmsen (2016)]] — 通过 72 项探究学习元分析回应工作记忆负荷争论，指出工作样例与过程工作表促学等效，减轻工作记忆负担的强指导不必依赖高具体性指令。
 > - [[Argument_Du_Yuan_2026_AIS\|Du and Yuan (2026)]] — 提出人机中介学习中的[[Epistemic Dependence\|认识依赖]]与[[Cognitive Offloading\|认知卸载]][[Analytic Framework\|分析框架]]，阐明技术消除浪费性摩擦释放工作记忆资源与剥离生产性摩擦导致深层推理萎缩的深层机制。
 > - [[Argument_Koller_2014_WhatWorks|Köller (2014)]] — 结合德语区实证教学研究与元分析数据，阐明概念图（$d = 0.57$）等可视化工具通过减轻工作记忆负担促进深层理解的认知机制（p. 34）。
+> - [[Argument_Zhang_2022_EPR|L. Zhang et al. (2022)]] — 基于工作记忆容量与持续时间有限而长时记忆无限的认知架构，论证新手习得复杂科学新知时应优先接受显性[[Direct Instruction|直接教学]]而非自主探索。
 

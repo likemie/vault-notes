@@ -72,7 +72,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-07-12
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 ---
@@ -215,3 +215,4 @@ updated: 2026-12-06
 > - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16|Cohen et al. (2011)]] — 系统阐述双因素方差分析中主效应与交互效应的数学关系与几何图示。
 > - [[Argument_Pant_2014_VisibleEvidence|Pant (2014)]] — 援引伯林纳普遍交互作用特征并对照家庭作业双变量元分析与多层[[Longitudinal Study|纵向研究]]，揭示忽视学校轨道与先前成绩交互导致的因果误判（pp. 136, 138–139）。
 > - [[Argument_Berliner_2002_ER|Berliner (2002)]] — 将普遍高阶交互作用与克隆巴赫“镜子迷宫”确立为教育科学核心难题，并以赫尔姆克 93 个班级评价焦虑研究揭示平均结论对课堂异质性的遮蔽。
+> - [[Argument_Zhang_2022_EPR|L. Zhang et al. (2022)]] — 以 2×2 析因实验中的[[Expertise Reversal Effect|专业知识反转效应]]为例，反驳受控实验每次只改变单一变量便无法处理课堂多因素交互的政策偏见。

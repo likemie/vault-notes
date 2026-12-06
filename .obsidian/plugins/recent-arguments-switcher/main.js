@@ -147,7 +147,9 @@ var RecentStore = class {
     sorted.sort((a, b) => {
       return compareCreationDays(a.day, b.day) || b.note.firstSeen - a.note.firstSeen || PATH_ORDER.compare(a.note.path, b.note.path);
     });
-    const rows = sorted.slice(0, LIMIT).map(({ note }) => note);
+    const allRows = sorted.map(({ note }) => note);
+    const rows = allRows.slice(0, LIMIT);
+    const oldestRows = allRows.filter((note) => note.created).reverse().concat(allRows.filter((note) => !note.created));
     const checkpoint = {
       at: now,
       day,
@@ -156,6 +158,7 @@ var RecentStore = class {
     };
     return {
       rows,
+      oldestRows,
       unread: rows.filter((row) => row.unread).length,
       today: todayPaths.length,
       checkpoint
@@ -323,9 +326,9 @@ var HoverPanel = class {
     const header = append(this.body, "header", "ras-header");
     const handle = append(header, "div", "ras-handle");
     (0, import_obsidian2.setIcon)(append(handle, "span", "ras-grip"), "grip-horizontal");
-    const title = append(handle, "h2", "ras-heading", options.title);
-    title.id = "ras-heading-" + options.id;
-    this.body.setAttribute("aria-labelledby", title.id);
+    this.heading = append(handle, "h2", "ras-heading", options.title);
+    this.heading.id = "ras-heading-" + options.id;
+    this.body.setAttribute("aria-labelledby", this.heading.id);
     handle.title = "\u6CBF\u53F3\u8FB9\u79FB\u52A8\u4E24\u4E2A\u5165\u53E3";
     this.count = append(handle, "span", "ras-today");
     const signal = this.events.signal;
@@ -333,12 +336,13 @@ var HoverPanel = class {
       const sort = button(header, "ras-sort", "\u5012\u5E8F\u6392\u5217");
       const updateSort = () => {
         sort.setAttribute("aria-pressed", String(this.reversed));
-        sort.title = this.reversed ? "\u5207\u6362\u4E3A\u6700\u65B0\u5728\u524D" : "\u5207\u6362\u4E3A\u6700\u65E9\u5728\u524D";
+        sort.title = this.reversed ? "\u6700\u8FD1\u8BBA\u8BC1\uFF0C\u6700\u65B0\u5728\u524D" : "\u5168\u5E93\u8BBA\u8BC1\uFF0C\u6700\u65E9\u5728\u524D";
         (0, import_obsidian2.setIcon)(sort, this.reversed ? "arrow-up-narrow-wide" : "arrow-down-wide-narrow");
       };
       updateSort();
       sort.addEventListener("click", () => {
         this.reversed = !this.reversed;
+        this.shown = LIMIT;
         updateSort();
         this.renderRows(false);
       }, { signal });
@@ -383,8 +387,6 @@ var HoverPanel = class {
       }
     }
     this.data = data;
-    this.count.textContent = data.count;
-    this.count.title = data.countDescription ?? "";
     this.railCount.textContent = data.badge > 999 ? Math.floor(data.badge / 1e3) + "k+" : String(data.badge);
     this.updateRail();
     if (this.expanded) this.renderRows(samePage);
@@ -392,6 +394,11 @@ var HoverPanel = class {
   renderRows(preservePosition, focusMore = false) {
     const data = this.data;
     if (!data) return;
+    const rows = this.reversed ? data.oldestRows ?? data.rows : data.rows;
+    this.heading.textContent = this.reversed ? "\u5168\u5E93\u8BBA\u8BC1" : this.options.title;
+    this.count.textContent = this.reversed ? rows.length + " \u6761" : data.count;
+    this.count.title = this.reversed ? "\u5168\u5E93\u8BBA\u8BC1\u603B\u6570" : data.countDescription ?? "";
+    this.list.setAttribute("aria-label", this.reversed ? "\u5168\u5E93\u8BBA\u8BC1\uFF0C\u6700\u65E9\u5728\u524D" : this.options.listLabel);
     const activeElement = this.window.document.activeElement;
     const focusedRowBefore = this.rowButtons.find((control) => control === activeElement);
     const focused = preservePosition ? focusedRowBefore?.dataset.path : null;
@@ -399,13 +406,12 @@ var HoverPanel = class {
     const firstPath = this.rowButtons[Math.floor(oldScroll / ROW_HEIGHT)]?.dataset.path;
     const fragment = this.window.document.createDocumentFragment();
     this.rowButtons = [];
-    if (!data.rows.length) {
+    if (!rows.length) {
       const empty = this.window.document.createElement("li");
       empty.className = "ras-empty";
       empty.textContent = data.empty;
       fragment.append(empty);
     }
-    const rows = this.reversed ? [...data.rows].reverse() : data.rows;
     for (const note of rows.slice(0, this.shown)) {
       const item = this.window.document.createElement("li");
       const date = displayDate(note, data.now);
@@ -421,9 +427,10 @@ var HoverPanel = class {
       this.rowButtons.push(control);
       fragment.append(item);
     }
-    if (data.rows.length > this.shown) {
+    if (rows.length > this.shown) {
       const item = this.window.document.createElement("li");
-      button(item, "ras-more", "\u663E\u793A\u66F4\u591A\u94FE\u63A5").textContent = "\u663E\u793A\u66F4\u591A\u94FE\u63A5";
+      const label = this.options.id === "arguments" ? "\u663E\u793A\u66F4\u591A\u8BBA\u8BC1" : "\u663E\u793A\u66F4\u591A\u94FE\u63A5";
+      button(item, "ras-more", label).textContent = label;
       fragment.append(item);
     }
     this.list.replaceChildren(fragment);
@@ -707,9 +714,10 @@ var RecentArgumentsSwitcher = class extends import_obsidian3.Plugin {
     if (!this.model || !this.panel) return;
     const now = Date.now();
     const active = this.app.workspace.getActiveFile()?.path ?? null;
-    const { checkpoint, rows, unread, today } = this.model.snapshot(now);
+    const { checkpoint, rows, oldestRows, unread, today } = this.model.snapshot(now);
     this.panel.render({
       rows,
+      oldestRows,
       badge: unread,
       count: "\u4ECA\u65E5 " + today,
       countDescription: "\u4ECA\u5929\u521B\u5EFA " + today + " \u6761\u8BBA\u8BC1",

@@ -1,6 +1,14 @@
 {
   "recentFiles": [
     {
+      "basename": "Argument_Cowen_2015_CHESS",
+      "path": "wiki/arguments/reports-policy-documents/Argument_Cowen_2015_CHESS.md"
+    },
+    {
+      "basename": "Argument_Fortunato_2018_Science",
+      "path": "wiki/arguments/journal-articles/Science/Argument_Fortunato_2018_Science.md"
+    },
+    {
       "basename": "Argument_Terhart_2018_AllgemeineDidaktik",
       "path": "wiki/arguments/books/Benner(Ed.)_2018_Klinkhardt/Argument_Terhart_2018_AllgemeineDidaktik.md"
     },
@@ -191,14 +199,6 @@
     {
       "basename": "Argument_Maassen_Stensaker_2019_HEQ",
       "path": "wiki/arguments/journal-articles/Higher Education Quarterly/Argument_Maassen_Stensaker_2019_HEQ.md"
-    },
-    {
-      "basename": "Triple Helix",
-      "path": "wiki/theories/university-industry-collaboration/Triple Helix.md"
-    },
-    {
-      "basename": "De-coupled Bureaucracy",
-      "path": "wiki/concepts/higher-education/De-coupled Bureaucracy.md"
     }
   ],
   "omittedPaths": [],

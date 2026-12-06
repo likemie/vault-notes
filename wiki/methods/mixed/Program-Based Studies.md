@@ -91,7 +91,7 @@ updated: 2026-12-07
 > 儿童作为全球科学家（Kids as Global Scientists, KGS）项目以科学探究作为顶层[[Framework for Teaching|教学框架]]，通过比较学生前测与后测成绩发现科学概念与探究技能显著提高，并结合课堂观察和教师访谈记录课堂教学实例。但由于缺乏对照组，该结果仅反映项目整体实现预期目标的能力，无法证明探究教学法优于其他教学策略；研究者亦指出该研究无意论证 KGS 相对于其他干预或传统教学方法的优势（Songer et al., 2002, p. 137）。[[Argument_Zhang_2022_EPR|(L. Zhang et al., 2022)]]
 
 > [!case] 代表案例：LeTUS 项目（Geier et al., 2008）的多要素捆绑对照
-> 城市学校学习技术中心（Center for Learning Technologies in Urban Schools, LeTUS）将参与探究式科学课程的学生与接受[[Business as Usual|常规教学]]的未参与学生对比，报告参与组表现显著更优。由于项目同时整合了多种技术工具、密集教师专业发展工作坊与额外教学资源，其有利发现只能刻画整个项目的综合效应，无法将成绩提升单独归因于探究式教学法。[[Argument_Zhang_2022_EPR|(L. Zhang et al., 2022)]]
+> 城市学校学习技术中心（Center for Learning Technologies in Urban Schools, LeTUS）将参与探究式科学课程的学生与接受常规教学的未参与学生对比，报告参与组表现显著更优。由于项目同时整合了多种技术工具、密集教师专业发展工作坊与额外教学资源，其有利发现只能刻画整个项目的综合效应，无法将成绩提升单独归因于探究式教学法。[[Argument_Zhang_2022_EPR|(L. Zhang et al., 2022)]]
 
 ---
 

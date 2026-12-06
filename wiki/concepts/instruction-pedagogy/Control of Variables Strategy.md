@@ -52,7 +52,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-20
-updated: 2026-11-28
+updated: 2026-12-07
 ---
 
 ---
@@ -138,7 +138,7 @@ updated: 2026-11-28
 > > [!axis] [[Direct Instruction\|直接教学]]倡导者与[[Inquiry-Based Learning\|探究学习]]学派关于 CVS 习得机制的争论
 > > 直接教学派（如 Klahr et al. 早期研究）主张[[Variable\|变量]]控制策略是高度不透明的人为规则，儿童无法自发发现，必须由教师直接讲授并示范；而探究派与认知发展学者（如 Kuhn et al.）认为过早灌输规则会导致表层仪式性模仿，剥夺学生在认知冲突中进行[[Reflexivity\|反思性]]概括的机会。
 > >
-> > - **Klahr and Nigam (2004)** 主张直接教学在让儿童快速习得变量控制策略方面显著快于[[Discovery Learning\|纯发现学习]]，且能在后续设计中产生迁移。
+> > - **Klahr and Nigam (2004) / [[Argument_Zhang_2022_EPR|L. Zhang et al. (2022)]]** 主张直接教学在让儿童快速习得变量控制策略方面显著快于[[Discovery Learning\|纯发现学习]]且能产生迁移；[[Argument_Zhang_2022_EPR|L. Zhang et al. (2022)]] 亦援引 Schwichow et al. (2016) 的 72 项研究指出尚无证据表明探索型探究更有利于变量控制策略学习。
 > > - **[[Argument_DeJong_2023_ERR\|De Jong et al. (2023)]]** 指出 Klahr et al. 研究所采用的“直接教学”是包含了让学生主动设计、评估实验并获得针对性反馈的探究要素，有别于仅是单向讲读；大规模[[Meta-analysis\|元分析]]已证明显性规则教学并无普遍优越性。（p. 4）
 
 > [!warning] 适用局限
@@ -168,3 +168,4 @@ updated: 2026-11-28
 > [!evidence-grid-a] 相关研究索引
 > - **[[Argument_DeJong_2023_ERR\|De Jong et al. (2023)]]** 引用 Schwichow et al.（2016）的[[Meta-analysis|元分析]]反驳 [[Argument_Zhang_2022_SE|Zhang et al. (2022)]]：[[Variable\|变量]]控制策略的习得中，显性讲授（g = 0.58）与[[Inquiry-Based Learning\|探究式教学]]（g = 0.65）效果相当。
 > - [[Argument_Lazonder_2016_RER\|Lazonder and Harmsen (2016)]] — 将变量控制策略直接讲授与嵌入式软件导师归类为最高具体性解释类指导，指出其跨年龄段有效并梳理了相关提醒指导的术语混用问题。
+> - [[Argument_Zhang_2022_EPR|L. Zhang et al. (2022)]] — 援引 Schwichow et al. (2016) 对 72 项变量控制干预研究的综述及 Klahr and Nigam (2004) 实验，论证探索型探究并不优于显性直接教学。

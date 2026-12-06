@@ -47,7 +47,7 @@ related_persons:
   - "[[Gilbert Ryle]]"
 confidence: high
 created: 2026-08-15
-updated: 2026-11-11
+updated: 2026-12-07
 ---
 
 ---
@@ -138,7 +138,7 @@ updated: 2026-11-11
 > > 在数学与科学教学中，究竟应先教算理（概念优先）还是先练算法（程序优先）存在长期的教育学争议。
 > >
 > > - **概念优先倡导者** 认为缺乏概念理解的程序练习沦为[[Rote Learning\|死记硬背]]，无法形成长久知识留存。
-> > - **程序优先倡导者** 认为低龄学生抽象思维尚未发育成熟，先掌握固定程序能为后续概念领悟提供不可或缺的直觉[[Scaffolding\|脚手架]]。
+> > - **程序优先倡导者** 认为低龄学生抽象思维尚未发育成熟，先掌握固定程序能为后续概念领悟提供不可或缺的直觉[[Scaffolding\|脚手架]]；在科学教育领域，[[Argument_Zhang_2022_EPR\|L. Zhang et al. (2022)]] 亦主张科学调查技能与程序不会在探究活动中自动涌现，必须先经显性直接教授再在指导或开放情境中充分练习。
 
 ---
 
@@ -165,3 +165,4 @@ updated: 2026-11-11
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Hofer_1997_RER\|Hofer and Pintrich (1997)]] — 梳理 Belenky et al.（1986）的[[Women's Ways of Knowing\|女性认知方式]]模型，解析程序性[[Epistemology\|认识论]]阶段中分离型与连结型认知在证据评估中的机制。
 > - [[Argument_Cartiff_2021_JEP\|Cartiff et al. (2021)]] — [[Epistemic Cognition\|认识论认知]]因果干预[[Meta-analysis\|元分析]]，在[[Academic Achievement\|学业成就]]类型调节分析中实证揭示认识论干预对高阶论证和概念知识的显著促进，以及对程序性知识任务的效能脱节，确立了[[Construct\|构念]]的作用边界。
+> - [[Argument_Zhang_2022_EPR|L. Zhang et al. (2022)]] — 批评科学教育标准假设程序技能会在探究中自动涌现，论证特定领域的调查程序必须先经显性直接讲授并结合概念知识进行练习。

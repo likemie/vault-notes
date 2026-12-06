@@ -35,7 +35,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-08-25
-updated: 2026-11-18
+updated: 2026-12-07
 ---
 
 ---
@@ -181,3 +181,4 @@ updated: 2026-11-18
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Liu_2026_CHBR|Liu et al. (2026)]] — 在元分析中将程序性技能作为证据量最大的结果变量亚组（$k = 42, g = 0.391$），论证自适应即时反馈在分担外在认知负荷、加速产生式规则编译与技能自动化方面的稳固成效。
 > - [[Argument_Hogan_2013_ROE|Hogan et al. (2013)]] — 实证揭示东亚高绩效中学课堂中高密度演练程序性解题技能的制度逻辑，阐明其在支撑应试高分的同时对高阶探究与概念理解的挤压效应。
+> - [[Argument_Zhang_2022_EPR|L. Zhang et al. (2022)]] — 论证科学调查所需的程序技能不会在探究活动中自动习得，必须先经显性直接讲授再在指导或开放情境中充分练习。

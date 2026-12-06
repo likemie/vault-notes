@@ -37,8 +37,8 @@ related_concepts:
   - "[[Scientific Method]]"
   - "[[Research Question]]"
   - "[[Document]]"
-  - "[[Business as Usual]]"
   - "[[Academic Achievement]]"
+  - "[[Student Attitude]]"
   - "[[Causality]]"
   - "[[Student Motivation]]"
   - "[[Structured Teaching]]"
@@ -46,7 +46,6 @@ related_concepts:
   - "[[Emergence]]"
   - "[[Development of Knowledge]]"
   - "[[Procedural Skill]]"
-  - "[[Student Attitude]]"
   - "[[Control of Variables Strategy]]"
 related_theories:
   - "[[Cognitive Load Theory]]"
@@ -75,7 +74,6 @@ related_facts:
   - "[[Australian Curriculum]]"
   - "[[Australian Curriculum, Assessment and Reporting Authority]]"
   - "[[Sputnik Shock 1957]]"
-  - "[[Gaokao Repetition]]"
   - "[[OECD]]"
   - "[[Dimensions]]"
 related_arguments:
@@ -92,7 +90,7 @@ title: "Argument_Zhang_2022_EPR"
 argument_key: "Argument_Zhang_2022_EPR"
 argument_display_title: "There is an evidence crisis in science educational policy"
 argument_kind: "journal-article"
-argument_related_count: 53
+argument_related_count: 51
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -112,7 +110,7 @@ issuing_organization: ""
 > 科学教育政策正面临严重的证据危机。以美国课程标准为代表的政策文件几乎独家依赖容易产生[[Variable|变量]]混淆的[[Program-Based Studies|基于项目的研究]]（Program-Based Studies），同时将一致支持[[Direct Instruction|直接教学]]并质疑探索型调查教学的[[Randomised Controlled Trials|随机对照试验]]（Randomised Controlled Trial, RCT）与大样本相关研究排斥在外；科学教育标准的制定应当均衡整合三类研究方法的证据，承认显性直接教学在学生习得科学概念与[[Procedural Knowledge|程序知识]]中的基础性地位。
 
 > [!concept-lens] 阅读透镜
-> - **对象** 美国 1996 年[[National Science Education Standards|国家科学教育标准]]（National Science Education Standards, NSES）与 2013 年[[Next Generation Science Standards|新一代科学教育标准]]（Next Generation Science Standards, NGSS）等政策文本，以及支撑或质疑[[Inquiry-Based Learning|探究式学习]]的三类实证[[Paradigm|研究范式]]。
+> - **对象** 美国 1996 年国家科学教育标准（[[National Science Education Standards]], NSES）与 2013 年[[Next Generation Science Standards|新一代科学教育标准]]（Next Generation Science Standards, NGSS）等政策文本，以及支撑或质疑[[Inquiry-Based Learning|探究式学习]]的三类实证[[Paradigm|研究范式]]。
 > - **张力** 田野课程项目评估呈现的积极成效，与教育心理学受控实验及国际大型测评相关分析所揭示的负面或无效结果之间存在尖锐冲突。
 > - **贡献** 界定并区分三类研究方法在因果归因与政策推论上的能力边界，澄清对受控实验处理多因素[[Interaction Effect|交互作用]]的常见误解，提出科学概念与探究技能习得的教学整合原则。
 
@@ -201,7 +199,7 @@ issuing_organization: ""
 > - **归因局限** 缺乏对照组的设计只能说明该综合项目整体有效，无法证明探究教学法优于传统讲授或其他策略；KGS 研究团队亦指出，该研究原本就无意比较 KGS 与其他干预或传统教学方法的优劣（Songer et al., 2002, p. 137）。
 
 > [!case] 典型案例二：LeTUS 项目（Geier et al., 2008）的多要素捆绑与常规教学对照
-> - **项目设计** 城市学校学习技术中心（Center for Learning Technologies in Urban Schools, LeTUS）将参与探究式科学课程的学生与接受[[Business as Usual|常规教学]]的未参与学生进行对比。
+> - **项目设计** 城市学校学习技术中心（Center for Learning Technologies in Urban Schools, LeTUS）将参与探究式科学课程的学生与接受常规教学的未参与学生进行对比。
 > - **研究发现** 参与 LeTUS 项目的学生[[Academic Achievement|学业表现]]显著更优。
 > - **归因局限** 项目在实施探究框架的同时捆绑了多种技术工具、高强度教师专业发展工作坊与额外教学资源，其积极结果只能反映整套课程方案的综合效应，无法将成绩提升单独归因于探究式教学法。
 
@@ -214,11 +212,11 @@ issuing_organization: ""
 > [!row-contrast] 三类研究方法的设计特征、实证方向与推论边界比较
 > | 研究类别 | 核心设计特征 | 代表发现与实证方向 | 因果归因能力与主要局限 |
 > |---|---|---|---|
-> | **基于项目的研究**<br>[[Program-Based Studies]] | 田野发起，采用单组前后测或与常规教学对比，捆绑技术、师训与资源并结合[[Qualitative Observation\|质性观察]]访谈 | 报告参与项目学生在科学概念、知识拥有感、积极态度与实践技能上表现改善（Barton & Tan, 2010; Edelson & Reiser, 2006; Geier et al., 2008; Mistler-Jackson & Songer, 2000; Shaffer, 2004; Songer et al., 2002, 2003; Williams & Linn, 2002） | 变量严重混淆，无法剥离探究策略与附加资源的各自贡献；Minner et al. (2010) 显示约 78% 研究缺乏等效对照组 |
+> | **基于项目的研究**<br>[[Program-Based Studies]] | 田野发起，采用单组前后测或与常规教学对比，捆绑技术、师训与资源并结合[[Qualitative Observation\|质性观察]]访谈 | 报告参与项目学生在科学概念、知识拥有感、积极[[Student Attitude\|态度]]与实践技能上表现改善（Barton & Tan, 2010; Edelson & Reiser, 2006; Geier et al., 2008; Mistler-Jackson & Songer, 2000; Shaffer, 2004; Songer et al., 2002, 2003; Williams & Linn, 2002） | 变量严重混淆，无法剥离探究策略与附加资源的各自贡献；Minner et al. (2010) 显示约 78% 研究缺乏等效对照组 |
 > | **随机对照试验**<br>[[Randomised Controlled Trials]] | 采用[[Random Assignment\|随机分配]]确保组间概率等效（区别于简单匹配），每次仅操纵单一目标因素，并用析因设计检验交互作用 | 压倒性支持直接提供答案、文本阅读或观看示范等显性教学（Ashman et al., 2020; Hsu et al., 2015; Klahr & Nigam, 2004; Matlen & Klahr, 2013; Renken & Nunez, 2010; Stull & Mayer, 2007; Zhang, 2018, 2019）；Schwichow et al. (2016) 72 项变量控制研究与 Lazonder and Harmsen (2016) 综述均显示收益来自补充的直接解释，[[Worked Examples\|样例学习]]研究（Sweller et al., 2011, 2019; Carlson et al., 1992; Kyun et al., 2013; Mayer, 2004; Moreno, 2004; Rittle-Johnson, 2006; Roussel et al., 2017; Tuovinen & Sweller, 1999）亦支持显性指导 | 被视为确立教学因果关系的黄金标准（Whitehurst, 2002, 2003; Shavelson & Towne, 2002, p. 69; Mayer, 2003; [[Argument_Slavin_2002_ER\|Slavin, 2002]]），且大量实验已在真实课堂使用实际教材开展，但需跨情境重复验证（Campbell & Stanley, 1966; Hedges & Schauer, 2018） |
 > | **大规模相关研究**<br>[[Correlational Research]] | 依托 [[TIMSS]] 与 [[PISA]] 等大型国际调查数据，利用多变量统计模型控制共享方差，分离具体教学经验与成绩的关联 | 跨年份、跨国界一致发现学生主导探究调查频次越高，科学成绩越低，覆盖美国（Kaya & Rice, 2010; Zhang & Li, 2019）、芬兰（Lavonen & Laaksonen, 2009）、卡塔尔（Areepattamannil, 2012）、澳加新（McConney et al., 2014）、中国内蒙古（Gao et al., 2017）、英格兰（Jerrim et al., 2019）、挪威（Teig et al., 2018）、爱尔兰及英国等六国（Oliver et al., 2019）、54 国（Cairns & Areepattamannil, 2019）、10 个最高与最低表现国家（Aditomo & Klieme, 2020）、13 个同水平国家（Forbes et al., 2020）及中国台湾（Liou, 2020）以及 PISA 2015（OECD, 2016）；Martin et al. (2020) 调查 2000 余名中学生发现认知负荷减负教学（含显性教学）正向关联参与度与成绩 | 依赖学生自陈感知数据，无法直接确立[[Causality\|因果关系]]，但样本规模远超项目研究，适合识别关键影响因素供后续受控实验检验 |
 
-> [!sub-claim] 3. “受控实验太简单、不懂课堂复杂性”是对实验设计的误解
+> [!sub-claim] 3. “受控实验太简单、不懂课堂复杂性”是对[[Experimental Research|实验设计]]的误解
 
 > [!warrant] 反驳对随机对照试验的三大方法论质疑
 > 1. **“受控实验是二元对立且过度简化的实验室产物”** 受控实验旨在剥离干扰因素以检验单一目标程序的净效应，而非充当示范性课程。科学教育界在向学生传授科学方法时大力强调控制变量与公平检验，但在评估教学法时却排斥遵循同一科学逻辑的心理学受控实验；而且大量受控研究是在真实学校课堂中使用实际课程材料完成的。
@@ -290,7 +288,7 @@ issuing_organization: ""
 > [!citation-card] 科学实践与学生主导维度的负向关联
 > 由学生高度主导的探究活动，尤其是自行设计和开展调查的步骤，最难带来高水平的科学学业成绩。
 >
-> *Highly student-driven dimensions of inquiry, particularly procedural activities associated with investigation, are least frequently associated with high levels of student science achievement. (Forbes et al., 2020, p. 19)*
+> *Highly student-driven [[Dimensions|dimensions]] of inquiry, particularly procedural activities associated with investigation, are least frequently associated with high levels of student science achievement. (Forbes et al., 2020, p. 19)*
 
 > [!citation-card] 因果确立与情境实施的互补关系
 > 随机对照试验长期以来是确立因果关系唯一可靠的科学方法；同时，我们还需要检验这些因果关系在各地真实课堂中能否落地，以及哪些地方因素会影响实施效果。这两项工作缺一不可，谁也替代不了谁。

@@ -29,6 +29,7 @@ function button(parent: HTMLElement, className: string, label: string): HTMLButt
 
 interface ViewData {
   rows: (ArgumentNote & { firstSeen?: number; unread?: boolean })[];
+  oldestRows?: ViewData["rows"];
   badge: number;
   count: string;
   countDescription?: string;
@@ -100,6 +101,7 @@ export class HoverPanel {
   private readonly rail: HTMLButtonElement;
   private readonly railCount: HTMLElement;
   private readonly body: HTMLElement;
+  private readonly heading: HTMLElement;
   private readonly count: HTMLElement;
   private readonly list: HTMLElement;
   private readonly status: HTMLElement;
@@ -138,9 +140,9 @@ export class HoverPanel {
     const header = append(this.body, "header", "ras-header");
     const handle = append(header, "div", "ras-handle");
     setIcon(append(handle, "span", "ras-grip"), "grip-horizontal");
-    const title = append(handle, "h2", "ras-heading", options.title);
-    title.id = "ras-heading-" + options.id;
-    this.body.setAttribute("aria-labelledby", title.id);
+    this.heading = append(handle, "h2", "ras-heading", options.title);
+    this.heading.id = "ras-heading-" + options.id;
+    this.body.setAttribute("aria-labelledby", this.heading.id);
     handle.title = "沿右边移动两个入口";
     this.count = append(handle, "span", "ras-today");
     const signal = this.events.signal;
@@ -148,12 +150,13 @@ export class HoverPanel {
       const sort = button(header, "ras-sort", "倒序排列");
       const updateSort = () => {
         sort.setAttribute("aria-pressed", String(this.reversed));
-        sort.title = this.reversed ? "切换为最新在前" : "切换为最早在前";
+        sort.title = this.reversed ? "最近论证，最新在前" : "全库论证，最早在前";
         setIcon(sort, this.reversed ? "arrow-up-narrow-wide" : "arrow-down-wide-narrow");
       };
       updateSort();
       sort.addEventListener("click", () => {
         this.reversed = !this.reversed;
+        this.shown = LIMIT;
         updateSort();
         this.renderRows(false);
       }, { signal });
@@ -198,8 +201,6 @@ export class HoverPanel {
       }
     }
     this.data = data;
-    this.count.textContent = data.count;
-    this.count.title = data.countDescription ?? "";
     this.railCount.textContent = data.badge > 999 ? Math.floor(data.badge / 1000) + "k+" : String(data.badge);
     this.updateRail();
     if (this.expanded) this.renderRows(samePage);
@@ -208,6 +209,11 @@ export class HoverPanel {
   private renderRows(preservePosition: boolean, focusMore = false): void {
     const data = this.data;
     if (!data) return;
+    const rows = this.reversed ? data.oldestRows ?? data.rows : data.rows;
+    this.heading.textContent = this.reversed ? "全库论证" : this.options.title;
+    this.count.textContent = this.reversed ? rows.length + " 条" : data.count;
+    this.count.title = this.reversed ? "全库论证总数" : data.countDescription ?? "";
+    this.list.setAttribute("aria-label", this.reversed ? "全库论证，最早在前" : this.options.listLabel);
     const activeElement = this.window.document.activeElement;
     const focusedRowBefore = this.rowButtons.find(control => control === activeElement);
     const focused = preservePosition ? focusedRowBefore?.dataset.path : null;
@@ -216,13 +222,12 @@ export class HoverPanel {
 
     const fragment = this.window.document.createDocumentFragment();
     this.rowButtons = [];
-    if (!data.rows.length) {
+    if (!rows.length) {
       const empty = this.window.document.createElement("li");
       empty.className = "ras-empty";
       empty.textContent = data.empty;
       fragment.append(empty);
     }
-    const rows = this.reversed ? [...data.rows].reverse() : data.rows;
     for (const note of rows.slice(0, this.shown)) {
       const item = this.window.document.createElement("li");
       const date = displayDate(note, data.now);
@@ -238,9 +243,10 @@ export class HoverPanel {
       this.rowButtons.push(control);
       fragment.append(item);
     }
-    if (data.rows.length > this.shown) {
+    if (rows.length > this.shown) {
       const item = this.window.document.createElement("li");
-      button(item, "ras-more", "显示更多链接").textContent = "显示更多链接";
+      const label = this.options.id === "arguments" ? "显示更多论证" : "显示更多链接";
+      button(item, "ras-more", label).textContent = label;
       fragment.append(item);
     }
     this.list.replaceChildren(fragment);

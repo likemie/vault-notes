@@ -158,13 +158,15 @@ export class RecentStore {
       return compareCreationDays(a.day, b.day) || b.note.firstSeen - a.note.firstSeen ||
         PATH_ORDER.compare(a.note.path, b.note.path);
     });
-    const rows = sorted.slice(0, LIMIT).map(({ note }) => note);
+    const allRows = sorted.map(({ note }) => note);
+    const rows = allRows.slice(0, LIMIT);
+    const oldestRows = allRows.filter(note => note.created).reverse().concat(allRows.filter(note => !note.created));
     const checkpoint: Checkpoint = {
       at: now, day, dayPaths: todayPaths.length <= DAY_SNAPSHOT_LIMIT ? todayPaths : null,
       recent: rows.map(({ path, firstSeen, unread }) => ({ path, firstSeen, unread })),
     };
     return {
-      rows, unread: rows.filter(row => row.unread).length,
+      rows, oldestRows, unread: rows.filter(row => row.unread).length,
       today: todayPaths.length, checkpoint,
     };
   }
