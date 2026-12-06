@@ -55,12 +55,13 @@ related_concepts:
   - "[[Recommendations for Practice]]"
   - "[[Philosophical Aesthetics]]"
   - "[[Achievement and Aptitude Tests]]"
+  - "[[Determinism]]"
   - "[[Instructional Design]]"
   - "[[Student-Teacher Relationship]]"
   - "[[Affective Outcomes]]"
+  - "[[Opportunity Structure]]"
   - "[[Success Criteria]]"
   - "[[Learner Autonomy]]"
-  - "[[Opportunity Structure]]"
   - "[[Cognitive Activation]]"
 related_theories:
   - "[[Offer-Use Model]]"
@@ -69,7 +70,6 @@ related_instruments: []
 related_persons:
   - "[[Andreas Helmke]]"
   - "[[Wolfgang Klafki]]"
-  - "[[Christian Wolff]]"
   - "[[Eckhard Klieme]]"
   - "[[Gert Biesta]]"
 related_facts:
@@ -85,7 +85,7 @@ updated: 2026-12-07
 ---
 
 > [!question]
-> 在英美[[Empirische Unterrichtsforschung|实证教学研究]]兴起，以及2000年[[PISA|国际学生评估项目（Programme for International Student Assessment, PISA）]]之后国家教育标准与能力导向教学改革推进的背景下，德语区一般教学论（Allgemeine [[Didaktik]]）与课堂教学理论内部呈现出怎样的[[Paradigm|范式]]分化？该领域为何在理论繁盛的同时陷入边缘化与经验盲区，又能否通过整合性教学模型重建跨范式对话？
+> 在英美[[Empirische Unterrichtsforschung|实证教学研究]]兴起，以及2000年[[PISA|国际学生评估项目]]（Programme for International Student Assessment, PISA）之后国家教育标准与能力导向教学改革推进的背景下，德语区一般教学论（Allgemeine [[Didaktik]]）与课堂教学理论内部呈现出怎样的[[Paradigm|范式]]分化？该领域为何在理论繁盛的同时陷入边缘化与经验盲区，又能否通过整合性教学模型重建跨范式对话？
 
 > [!claim] 核心主张
 > 德语区一般教学论与教学理论可归整为教化范式、生产-效能激活范式与互动范式三大取向；三者虽在目标预设与实践观上存在显著分歧，却共同面临科学知识向一线教学转化的困境，且长期缺乏对日常课堂实态的广度经验认知，并受制于学校中心主义、[[Subject Didactics|学科教学论]]独立、与教学心理学“陌生的姐妹”隔阂以及国际辐射力退潮四重结构性问题。由[[Andreas Helmke|安德烈亚斯·赫尔姆克]]（Andreas Helmke）在德语区推广的[[Offer-Use Model|供给-使用模型]]（Angebots-Nutzungs-Modell）因其承认学习自主性、摒弃机械因果观并容纳超越[[Academic Achievement|学业成绩]]测验的多维后果，具备成为三大范式共同讨论基础的潜力。
@@ -209,7 +209,7 @@ updated: 2026-12-07
 > [!sub-claim] 3. 德国教学论国际影响减弱，但国际化不等于全面量化
 
 > [!warrant]- 德语教学论的国际处境与概念桥梁建设（pp. 89–90）
-> - **双向影响力的逆转** 当代德语一般教学论已失去昔日在北欧及中国、日本、韩国等亚洲国家的典范地位，目前东亚对德国教学论虽仍有一定兴趣，但评估基础较为狭窄且高度依赖个别学者联系（Meyer & Meyer, 2017）。相反，自 1960 年代经验转向及西德教育改革（1965–1975）以来，德语区教学论持续接受英美学习与课程研究的深刻影响（Terhart, 2015），1980 至 1990 年代起亦追随国际实证教与学研究范式（p. 90）。
+> - **双向影响力的逆转** 当代德语一般教学论已失去昔日在北欧及中国、日本、韩国等亚洲国家的典范地位，目前东亚对德国教学论虽仍有一定兴趣，但评估基础较为狭窄且高度依赖个别学者联系（Meyer & Meyer, 2017）。相反，自 1960 年代经验转向及西德教育改革（1965–1975）以来，德语区教学论持续接受英[[Philosophical Aesthetics|美学]]习与课程研究的深刻影响（Terhart, 2015），1980 至 1990 年代起亦追随国际实证教与学研究范式（p. 90）。
 > - **国际化与范式多元性** 德语学者若以英文（或其他语种）发表并对接国际标准即可获得引用，但将德语区本土模型融入国际教育科学共同体时，必须搭建精细的概念与语言桥梁（例如[[Gert Biesta|格特·比斯塔]]依托人文与文化批判教育哲学立场，在国际学界反对教育与教学论的心理学化，见 Biesta, 2012, 2015a, 2015b, 2017; Biesta & Stengel, 2016）。德语教育科学与教学论的国际化绝不等同于转向实证量化心理学研究或“美国化”，国际教育与教学研究同样并存着多元理论范式与方法论。
 
 ---
@@ -217,7 +217,7 @@ updated: 2026-12-07
 > [!claim|step] 论证步骤四　[[Offer-Use Model|供给-使用模型]]可以成为三大范式的共同对话基础
 > 由赫尔姆克（Helmke, 2009, p. 73）在德语区普及的[[Offer-Use Model|供给-使用模型]]虽植根于实证教学心理学（即第二范式），但其开放的形式架构、对机械因果律的摒弃以及对非[[Achievement and Aptitude Tests|成绩测验]]结果的接纳，使其有潜力充当理论与方法迥异的三大教学论范式的共同讨论与论证基础（pp. 92–95）。
 
-> [!sub-claim] 1. 供给-使用模型承认学生自主性，放弃教学机械决定论
+> [!sub-claim] 1. 供给-使用模型承认学生自主性，放弃教学机械[[Determinism|决定论]]
 
 > [!info] 供给-使用模型的学科渊源与形式架构（pp. 92–93）
 > 供给-使用模型具有悠久的英美与德语课程及教学研究渊源（Terhart, 2013b），被广泛用于教学研究、教学论、师资培养与教学改进（相关批评见 Brinkmann 的讨论）。该模型整合了学校与课堂的关键情境、行动者、过程与变量，其协同作用在个体与集体层面产生短期与长期后果，而参与学校教育的结果本身又构成继续参与这一社会制度的前提条件。
@@ -241,7 +241,7 @@ updated: 2026-12-07
 > | **第三列：学生期结果** | **学业成就**（分数、成绩单、考试、档案袋）；**身心健康**；**社会[[Affective Outcomes\|情感行为]]**；**社会能力与政治参与** | 将教学成效从单一学科测验扩展至全人健康、社会情感与公民素养。 |
 > | **第四列：成人期后果** | **健康**、**职业**、**家庭**、**公民参与** | 追踪学校教学经验在个体生命历程中的长期社会与生活后果。 |
 
-> [!implication] 超越测验模型的理论含义与教师机会结构使命（pp. 93–94）
+> [!implication] 超越测验模型的理论含义与教师[[Opportunity Structure|机会结构]]使命（pp. 93–94）
 > Capella et al.（2016, p. 250）在《教学研究手册》（Handbook of Research on Teaching）第五版中提出的上述模型，标志着研究范式向少机械性、审慎相关性且更具整体性的方向演进，不再将[[Success Criteria|成功标准]]局限于可测量的学科认知成绩（p. 93）。在该视野下，学生对教学成败与学习结果的共担责任早已蕴含于[[Learner Autonomy|自主学习]]观之中，但这绝不免除教师设计能够激励并切实被多数学生有效利用的学习环境的专业职责；教师的现实教学论使命依然是构建具备[[Opportunity Structure|机会结构]]特征的课堂，使这一取向与教化理论、认知理论及沟通理论主导的解放性教学观高度兼容（p. 94）。
 
 > [!proc] 欧洲教化与教学论传统下教师的核心任务（p. 95）
