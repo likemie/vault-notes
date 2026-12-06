@@ -1,6 +1,10 @@
 {
   "recentFiles": [
     {
+      "basename": "Confidence Interval",
+      "path": "wiki/methods/quantitative/Confidence Interval.md"
+    },
+    {
       "basename": "Composite Reliability",
       "path": "wiki/methods/quantitative/Composite Reliability.md"
     },
@@ -23,10 +27,6 @@
     {
       "basename": "Combinatorial Novelty Measurement",
       "path": "wiki/methods/quantitative/Combinatorial Novelty Measurement.md"
-    },
-    {
-      "basename": "Confidence Interval",
-      "path": "wiki/methods/quantitative/Confidence Interval.md"
     },
     {
       "basename": "Correlated and Hierarchical Effects Model",

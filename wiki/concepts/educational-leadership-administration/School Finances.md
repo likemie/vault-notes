@@ -79,7 +79,7 @@ updated: 2026-12-06
 > > [!metax-ma]- 4 项
 > > | ref | var | k | n | m | d | e |
 > > | --- | --- | --- | --- | --- | --- | --- |
-> > | Childs and Shakeshaft (1986) | Educational expenditure | 45 | 2,205,319 | 417 | 0.00 |  |
+> > | Childs & Shakeshaft (1986) | Educational expenditure | 45 | 2,205,319 | 417 | 0.00 |  |
 > > | Hedges et al. (1994) | Effect of $500 per student on achievement | 38 | NA | 38 | 0.70 |  |
 > > | Davis-Beggs (2013) | School resources | 20 | NA | 105 | 0.16 |  |
 > > | Greenwald et al. (1996) | Effect of $500 per student on achievement | 60 | NA | 180 | 0.14 |  |

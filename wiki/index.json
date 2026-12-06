@@ -26155,6 +26155,16 @@
     ]
   },
   {
+    "title": "Offer-Use Model",
+    "type": "theory",
+    "path": "wiki/theories/instruction-pedagogy/Offer-Use Model.md",
+    "aliases": [
+      "Angebots-Nutzungs-Modell",
+      "供给-使用模型",
+      "Offer-Use Model of Instruction"
+    ]
+  },
+  {
     "title": "Paul-Elder Critical Thinking Framework",
     "type": "theory",
     "path": "wiki/theories/instruction-pedagogy/Paul-Elder Critical Thinking Framework.md",
@@ -56769,6 +56779,16 @@
     "title": "Argument_Li_2012_Cambridge",
     "type": "argument",
     "path": "wiki/arguments/books/Argument_Li_2012_Cambridge.md"
+  },
+  {
+    "title": "Argument_Benner(Ed.)_2018_Klinkhardt",
+    "type": "argument",
+    "path": "wiki/arguments/books/Benner(Ed.)_2018_Klinkhardt/Argument_Benner(Ed.)_2018_Klinkhardt.md"
+  },
+  {
+    "title": "Argument_Terhart_2018_AllgemeineDidaktik",
+    "type": "argument",
+    "path": "wiki/arguments/books/Benner(Ed.)_2018_Klinkhardt/Argument_Terhart_2018_AllgemeineDidaktik.md"
   },
   {
     "title": "Argument_BrunoJofre_Schriewer_2012_Routledge",

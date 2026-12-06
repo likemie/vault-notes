@@ -74,7 +74,7 @@ related_arguments:
 confidence: medium
 status: active
 created: '2026-05-06'
-updated: 2026-12-04
+updated: 2026-12-06
 ---
 
 ---
@@ -193,6 +193,7 @@ updated: 2026-12-04
 > - **2014年 — 循证教学的“方面教学论”定性与知识层级批判** 冯·奥尔贝格（[[Argument_VonOlberg_2014_GeneralDidactics|von Olberg, 2014]]）将英美[[Evidence-Based Teaching|循证教学]]纳入跨大西洋教学论对话史，指出其虽对应克朗五级分类中的学习过程调控层级，但因缺少目标论证、学校理论与课程内容关联而难以成为完整的一般教学论，并提出四层教学知识整合框架。
 > - **2014年 — 一般教学论论证脉络、教育重构与个人教学论整合** [[Hilbert Meyer|希尔伯特·迈耶]]（[[Argument_Meyer_2014_InterpretingData|Meyer, 2014]]）强调[[Visible Learning|可见的学习]]缺少内容结构化、民主教育与师生关系理论阐明，主张引入“作为反思性实践的教学论”（Westbury et al., 2000）、克拉夫基教学分析与教育重构模型（Duit et al., 2012）建设性转译实证发现，并在师资专业化中经由发展任务（Hericks, 2006）培育“个人教学论”。
 > - **2014年 — 芬兰跨学科课程改革的理论整合** 教学论传统的时代危机意识与[[Phenomenon-Based Learning|现象本位学习]]取向融合，成为芬兰核心课程政策的哲学底色。[[Argument_Schaffar_2024_CogentEdu|Schaffar & Wolff, 2024, p. 7]]
+> - **2018年 — 德语一般教学论三大范式划分与四大结构性困境** 特哈特（[[Argument_Terhart_2018_AllgemeineDidaktik|Terhart, 2018]]）将当代德语区一般教学论整合为教化范式（Bildungsparadigma）、生产-效能激活范式（Produktions-/Effektivierungsparadigma）与互动范式（Interaktionsparadigma），指出其在学校中心主义、与[[Subject Didactics|学科教学论]]张力、与教学心理学“陌生的姐妹”关系及国际影响力有限四方面的结构性困境，并提出以[[Offer-Use Model|供给-使用模型]]作为跨范式对话基础（pp. 83–95）。
 
 ---
 
@@ -229,6 +230,7 @@ updated: 2026-12-04
 > | [[Professional Judgment]] | 概念 | 教学论视域下教师协调内容转化、教化目标与规范要求的核心专业品格。 |
 > | [[Restrained Teaching]] | 概念 | 德语及北欧欧陆教学论传统的共同核心，主张教学通过最小必要介入为教化生成敞开空间。 |
 > | [[Visible Learning]] | 概念 | 英美效能主义代表模型，因抽空学科实质内容与教学三角形而成为当代教学论的批判靶标。 |
+> | [[Offer-Use Model]] | 理论 | 在德语区兼具跨范式对话潜力的教学模型，用以沟通教化传统与实证教学研究。 |
 > | [[Hans-Joachim von Olberg]] | 人物 | 德国教学论学者，提出教学知识四层整合模型并系统评判循证教学的一般教学论地位。 |
 > | [[Hilbert Meyer]] | 人物 | 德国一般教学论学者，主张以教学分析与教育重构模型填补实证教学汇总的规范与内容缺口。 |
 
@@ -244,4 +246,5 @@ updated: 2026-12-04
 > - [[Argument_Meyer_2014_InterpretingData|Meyer (2014)]] — 主张借由克拉夫基教学分析与教育重构模型搭建一般教学论论证脉络，以建设性解释取代从实证均值直接推导规范指令（pp. 117–133）。
 > - [[Argument_Rømer_2018_EPT|Rømer (2018)]] — 从教学论与教化传统批判可见学习放逐教学论[[Central Phenomenon|核心范畴]]、以简陋评价图式瓦解三元教学三角形的理论危机。
 > - [[Argument_Hopmann_2007_EERJ|Hopmann (2007)]] — 考掘教学论历史演进，确立克制型教学为教学论诸学派共同基础，并反思标准化能力测评对教学法自由的挤压。
+> - [[Argument_Terhart_2018_AllgemeineDidaktik|Terhart (2018)]] — 划分德语一般教学论三大范式，剖析其四重结构性困境与课堂实态数据缺口，并论证供给-使用模型的跨范式对话潜力（pp. 83–97）。
 

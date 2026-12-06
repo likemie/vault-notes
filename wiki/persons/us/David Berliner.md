@@ -97,6 +97,8 @@ created: 2026-12-05
 updated: 2026-12-06
 ---
 
+---
+
 > [!person-profile] 人物档案
 > - **身份位置** 美国教育心理学家，亚利桑那州立大学（Arizona State University, ASU）荣休校董教授（1997–2001 年任教育学院院长），曾任美国教育研究协会（[[American Educational Research Association]], AERA）主席（1985–1986）、美国心理学会（APA）教育心理学分会主席，以及美国国家教育学院与[[International Education|国际教育]]学院院士。
 > - **核心角色** 在教育方法论、课堂时间利用研究与公共教育政策批判交汇处承担核心理论节点角色，通过刻画真实课堂的多重情境与交互复杂性界定实证教育研究的[[Epistemology|认识论]]边界，并依托跨州实证与公共写作对抗市场化改革及[[High-Stakes Testing|高利害测验]]问责神话。
@@ -172,7 +174,7 @@ updated: 2026-12-06
 > | [[Critique of Randomized Controlled Trials]] | 概念 | 奠定“教育作为最艰难科学”的方法论批评坐标，揭示地方情境与社会互动对实验等价性的限制。 |
 > | [[Critique of Meta-analysis]] | 概念 | 提供多重情境、普遍交互与短半衰期三重审视标尺，界定双变量统计合成与调节分析的适用边界。 |
 > | [[Interaction Effect]] | 概念 | 将普遍交互作用确立为教学因果网络的核心特征，阻断脱离情境的单因素净效应隔离。 |
-| [[Decade-by-Findings Interaction]] | 概念 | 提出教育研究发现的短半衰期概念，说明社会、文化与思想变迁如何使既有实证结论失效。 |
+> | [[Decade-by-Findings Interaction]] | 概念 | 提出教育研究发现的短半衰期概念，说明社会、文化与思想变迁如何使既有实证结论失效。 |
 > | [[Side Effects]] | 概念 | 与 Nichols 合著提供全美高利害问责诱导约一成舞弊与课程窄化的关键实证记录。 |
 > | [[Academic Attrition]] | 概念 | 揭示刚性达标考核下学校将临界学生移出考籍或劝退转学的排异流失机制。 |
 > | [[Time on Task]] | 概念 | 发展学业学习时间（ALT）四层漏斗模型，区分分配时间、在轨时间与实质认知投入。 |

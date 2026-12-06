@@ -3,7 +3,7 @@ title: Robin Alexander
 aliases:
   - 罗宾·亚历山大
   - Robin J. Alexander
-summary: "剑桥大学教育学教授、英国学术院院士，跨国课堂教学文化比较与比较教学论（Comparative Pedagogy）奠基人，著有英法印俄美五国初等教育里程碑研究《文化与教学》（2000），对话教学（Dialogic Teaching）理论开创者，英国《剑桥初等教育调查》领衔主持者。"
+summary: "剑桥大学教育学教授、英国学术院院士，跨国课堂教学文化比较与比较教学论（Comparative Pedagogy）开创者，著有英法印俄美五国初等教育里程碑研究《文化与教学》（2000），对话教学（Dialogic Teaching）理论开创者，英国《剑桥初等教育调查》领衔主持者。"
 type: person
 cssclasses:
   - person-page
@@ -74,7 +74,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-01
-updated: 2026-11-19
+updated: 2026-12-06
 ---
 
 ---
@@ -106,7 +106,7 @@ updated: 2026-11-19
 
 > [!work-line] 代表著作
 > - **1999 — *Learning from Comparing: New Directions in Comparative Educational Research* (Ed.)** 与[[Patricia Broadfoot|帕特丽夏·布罗德富特]]及[[David P. Phillips|戴维·菲利普斯]]合编，确立英国学派微观比较方法论转向。
-> - **2000 — *Culture and Pedagogy: International Comparisons in Primary Education*** 跨国课堂教学研究的奠基专著，系统构建解析微观师生互动与宏观文化价值的多维分析矩阵。
+> - **2000 — *Culture and Pedagogy: International Comparisons in Primary Education*** 跨国课堂教学研究的代表性专著，系统构建解析微观师生互动与宏观文化价值的多维分析矩阵。
 > - **2006 — *Towards Dialogic Teaching: Rethinking Classroom Talk*** 提炼对话教学的五大原则（集体性、互惠性、支持性、累积性、目的性），推动课堂[[Discourse|话语]]互动改革。
 > - **2010 — *Children, Their World, Their Education: Final Report and Recommendations of the Cambridge Primary Review*** 主笔全英初等教育综合调查终期报告，全方位重构初等教育目标、课程与评估框架。
 > - **2020 — *A Dialogic Teaching Companion*** 结合大规模[[Randomised Controlled Trials|随机对照试验]]实证证据，提炼可供一线教师操作的对话教学实践规程。
@@ -133,7 +133,7 @@ updated: 2026-11-19
 
 > [!influence-path] 影响路径
 > - **理论路径** 奠定[[Comparative Pedagogy|比较教学论]]学科架构，提炼出连接宏观文化观念与微观课堂互动的多层分析矩阵；开创[[Dialogue in Education|对话教学]]体系，为课堂互动分析提供了系统的规范与原则。
-> - **方法路径** 开创结合大规模跨国课堂录像、多层田野[[Ethnography|民族志]][[Rich and Thick Description|深描]]与话语微观分析的研究[[Paradigm|范式]]，突破了传统宏观制度比较的黑箱；后续主持全英《剑桥初等教育调查》（[[Committee of Permanent Representatives to ASEAN|CPR]]），树立了独立国家级教育审议的实证标准。
+> - **方法路径** 开创结合大规模跨国课堂录像、多层田野[[Ethnography|民族志]][[Rich and Thick Description|深描]]与话语微观分析的研究[[Paradigm|范式]]，突破了传统宏观制度比较的黑箱；后续主持全英《剑桥初等教育调查》（CPR），树立了独立国家级教育审议的实证标准。
 > - **政策路径** 作为《剑桥初等教育调查》领衔专家，直接介入英国国家初等教育课程改革、评估制度审议及教师专业标准制定；推动对话教学实践纳入英国教育标准局（[[Ofsted]]）评估视野与全英师训体系。
 > - **跨国／跨领域传播** 理论广泛影响欧洲、美洲与东亚，直接启发了[[National Institute of Education|新加坡国立教育学院]]（NIE）与初等教育研究中心（[[Centre for Research in Pedagogy and Practice|CRPP]]）关于课堂[[Pedagogical Hybridity|教学杂糅]]性（Pedagogical Hybridity）与教学常态的大规模实证研究。
 

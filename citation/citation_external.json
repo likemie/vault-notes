@@ -978,6 +978,8 @@
     "Andrade, 2008": "Andrade, 2008",
     "Andrea Mennicken (2019)": "Andrea Mennicken, 2019",
     "Andrea Mennicken, 2019": "Andrea Mennicken, 2019",
+    "Andreas Helmke (2009)": "Andreas Helmke, 2009",
+    "Andreas Helmke, 2009": "Andreas Helmke, 2009",
     "Andreas Kazamias (1961)": "Andreas Kazamias, 1961",
     "Andreas Kazamias (2009a)": "Andreas Kazamias, 2009a",
     "Andreas Kazamias (2009b)": "Andreas Kazamias, 2009b",
@@ -4484,6 +4486,8 @@
     "Capar & Tarim, 2015": "Capar & Tarim, 2015",
     "Capecchi (2008)": "Capecchi, 2008",
     "Capecchi, 2008": "Capecchi, 2008",
+    "Capella et al. (2016)": "Capella et al., 2016",
+    "Capella et al., 2016": "Capella et al., 2016",
     "Caplan (1976)": "Caplan, 1976",
     "Caplan (1979)": "Caplan, 1979",
     "Caplan (1982)": "Caplan, 1982",
@@ -11857,9 +11861,11 @@
     "Heller, 2013": "Heller, 2013",
     "Hellman (2007)": "Hellman, 2007",
     "Hellman, 2007": "Hellman, 2007",
+    "Helmke (2009)": "Helmke, 2009",
     "Helmke (2012)": "Helmke, 2012",
     "Helmke (2013)": "Helmke, 2013",
     "Helmke (2017)": "Helmke, 2017",
+    "Helmke, 2009": "Helmke, 2009",
     "Helmke, 2012": "Helmke, 2012",
     "Helmke, 2013": "Helmke, 2013",
     "Helmke, 2017": "Helmke, 2017",
@@ -27313,6 +27319,8 @@
     "Trapmann et al., 2007b": "Trapmann et al., 2007b",
     "Trassi et al. (2022)": "Trassi et al., 2022",
     "Trassi et al., 2022": "Trassi et al., 2022",
+    "Trautmann (2016)": "Trautmann, 2016",
+    "Trautmann, 2016": "Trautmann, 2016",
     "Trautwein & Köller (2003)": "Trautwein & Köller, 2003",
     "Trautwein & Köller, 2003": "Trautwein & Köller, 2003",
     "Trautwein et al. (2002)": "Trautwein et al., 2002",
@@ -38164,6 +38172,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Steiner-Khamsi_2024_CE.md"
+      ],
+      "title": ""
+    },
+    "Andreas Helmke, 2009": {
+      "aliases": [
+        "Andreas Helmke, 2009",
+        "Andreas Helmke (2009)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Andreas Helmke, 2009"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/theories/instruction-pedagogy/Offer-Use Model.md"
       ],
       "title": ""
     },
@@ -64252,6 +64275,22 @@
         "wiki/facts/us/NIH R01 Grant.md"
       ],
       "title": "Response"
+    },
+    "Capella et al., 2016": {
+      "aliases": [
+        "Capella et al., 2016",
+        "Capella et al. (2016)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Capella et al., 2016"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Benner(Ed.)_2018_Klinkhardt/Argument_Terhart_2018_AllgemeineDidaktik.md",
+        "wiki/theories/instruction-pedagogy/Offer-Use Model.md"
+      ],
+      "title": ""
     },
     "Caplan, 1976": {
       "aliases": [
@@ -118435,6 +118474,22 @@
       "seen_in": [],
       "title": "Implementing differentiated instruction in urban, Title I schools  Effects of facilitated support groups and program fidelity on student achievement"
     },
+    "Helmke, 2009": {
+      "aliases": [
+        "Helmke, 2009",
+        "Helmke (2009)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Helmke, 2009"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Benner(Ed.)_2018_Klinkhardt/Argument_Terhart_2018_AllgemeineDidaktik.md",
+        "wiki/theories/instruction-pedagogy/Offer-Use Model.md"
+      ],
+      "title": ""
+    },
     "Helmke, 2012": {
       "aliases": [
         "Helmke, 2012",
@@ -142425,7 +142480,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md",
-        "wiki/concepts/comparative-education/Critique of PISA.md"
+        "wiki/concepts/comparative-education/Critique of PISA.md",
+        "wiki/facts/global/PISA.md"
       ],
       "title": "Analyses of model fit and robustness: A new look at the PISA scaling model underlying ranking of countries according to reading literacy"
     },
@@ -178946,7 +179002,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md",
-        "wiki/concepts/educational-leadership-administration/School Finances.md"
+        "wiki/concepts/educational-leadership-administration/School Finances.md",
+        "wiki/facts/global/Education at a Glance.md"
       ],
       "title": "Education at a Glance"
     },
@@ -231238,6 +231295,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Mediating factors of Statistics Anxiety in university students: a systematic review and meta-analysis."
+    },
+    "Trautmann, 2016": {
+      "aliases": [
+        "Trautmann, 2016",
+        "Trautmann (2016)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Trautmann, 2016"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Benner(Ed.)_2018_Klinkhardt/Argument_Terhart_2018_AllgemeineDidaktik.md"
+      ],
+      "title": ""
     },
     "Trautwein & Köller, 2003": {
       "aliases": [

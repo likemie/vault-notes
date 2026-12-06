@@ -60,26 +60,60 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-08-28
-updated: 2026-10-30
+updated: 2026-12-06
 ---
 
 ---
 
 > [!def] Multiple-Choice Questions
-> 多项选择题（Multiple-Choice Questions, MCQ），亦称选择反应型试题（Selected-Response Items），是教育测量与心理学评估中最广泛应用的客观化量化题型。试题由呈现问题情境的“题干（[[STEM Education\|STEM]]）”和包含一个正确答案（Key）与若干干扰项（Distractors）的“选项集（Options）”构成；被试只需在预设选项中识别并选出正确答案。[[Argument_Bouckaert_2023_OECD\|(Bouckaert, 2023, pp. 23–25)]]
+> 多项选择题（Multiple-Choice Questions, MCQ），亦称选择反应型试题（Selected-Response Items），是教育测量与心理学评估中最广泛应用的客观化量化题型。试题由呈现问题情境的“题干（stem）”和包含一个正确答案（Key）与若干干扰项（Distractors）的“选项集（Options）”构成；被试只需在预设选项中识别并选出正确答案。[[Argument_Bouckaert_2023_OECD|(Bouckaert, 2023, pp. 23–25)]]
 
 > [!method-scope] 方法范围
 > - **研究与测量对象** 学习者对学科事实、概念原理、程序规则以及特定封闭情境下推理结论的掌握程度。
-> - **问题类型** 适合大规模标准化常模参照或[[Criterion-Referenced Test\|标准参照]]测评，回答“被试是否知晓某知识点”或“能否在封闭选项中识别正确推理”。
-> - **[[Unit of Analysis\|分析单位]]** 单个题项反应（Item Response）、试卷总分、[[Item Analysis\|项目难度]]（$p$ 值）、区分度（$D$ 值）及[[Item Response Theory\|项目反应理论]]（IRT）参数。
-> - **输出形式** 客观正误二分[[Variable\|变量]]（0/1 计分）、连续总分、标准化量表分与能力参数估计值（$	heta$）。
+> - **问题类型** 适合大规模标准化常模参照或[[Criterion-Referenced Test|标准参照]]测评，回答“被试是否知晓某知识点”或“能否在封闭选项中识别正确推理”。
+> - **[[Unit of Analysis|分析单位]]** 单个题项反应（Item Response）、试卷总分、[[Item Analysis|项目难度]]（$p$ 值）、区分度（$D$ 值）及[[Item Response Theory|项目反应理论]]（IRT）参数。
+> - **输出形式** 客观正误二分[[Variable|变量]]（0/1 计分）、连续总分、标准化量表分与能力参数估计值（$\theta$）。
 
 ---
 
-> [!method-position] [[Epistemology\|认识论]]与方法定位
+> [!method-position] [[Epistemology|认识论]]与方法定位
 > - **知识观** 假定目标知识或逻辑推理存在唯一确定、无歧义的标准答案；知识可被原子化拆解为离散的测试要点。
-> - **测量学优势** 具备绝对客观的机器评分[[Reliability\|信度]]（[[Inter-Rater Reliability]] = 1.0）、高抽样内容覆盖度（[[Content Validity\|content coverage]]）以及极高的大规模施测成本效益。[[Argument_Bouckaert_2023_OECD\|(Bouckaert, 2023, p. 24)]]
-> - **测量学局限与核心危机** 仅能测量“再认（Recognition）”而非“主动生成（Generation）”；测量高阶复杂[[Construct\|构念]]时极易引发严重的**构念代表性不足（Construct Underrepresentation）**。[[Argument_Bouckaert_2023_OECD\|(Frederiksen, 1984; Shepard, 2000; Bouckaert, 2023, pp. 24–25)]]
+> - **测量学优势** 具备绝对客观的机器评分[[Reliability|信度]]（[[Inter-Rater Reliability]] = 1.0）、高抽样内容覆盖度（[[Content Validity|content coverage]]）以及极高的大规模施测成本效益。[[Argument_Bouckaert_2023_OECD|(Bouckaert, 2023, p. 24)]]
+> - **测量学局限与核心危机** 仅能测量“再认（Recognition）”而非“主动生成（Generation）”；测量高阶复杂[[Construct|构念]]时极易引发严重的**构念代表性不足（Construct Underrepresentation）**。[[Argument_Bouckaert_2023_OECD|(Frederiksen, 1984; Shepard, 2000; Bouckaert, 2023, pp. 24–25)]]
+
+> [!method-stack] 方法层级
+> - **研究设计** 标准化测验编制、大规模常模参照或[[Criterion-Referenced Test|标准参照]]测评、准实验前后测。
+> - **数据收集** 纸笔客观题卷或计算机化施测系统收集的离散选择反应记录。
+> - **分析方法** 经典测验理论项目难度与区分度分析、干扰项功能分析、[[Item Response Theory|项目反应理论]]（IRT）标定与因子分析。
+> - **辅助技术** 双向细目表蓝图设计、认知访谈预试、题项偏差（DIF）检验与机器自动阅卷。
+
+---
+
+> [!proc] 通用程序
+> 1. **界定测量[[Construct|构念]]与命题蓝图** 明确所要测查的知识领域与认知层级，避免仅围绕易出题的事实性记忆命题。
+> 2. **编写题干与干扰项** 确保题干语义清晰、无诱导线索，并依据学生常见迷思概念设计具有诊断价值的干扰项。
+> 3. **预试与[[Item Analysis|项目分析]]** 检验题目难度、区分度及各干扰项的选择比例，剔除无效或存在猜测漏洞的题项。
+> 4. **正式施测与计分建模** 通过标准化流程施测并自动计分，必要时结合 IRT 模型校正猜测效应并输出量表分。
+
+> [!method-stack] 数据与变量
+> - **数据结构** 被试 × 题项的二分类（0/1）或多分类选项反应矩阵。
+> - **样本与单位** 个体被试或学校群体；单个题项反应与全卷总分。
+> - **变量或测量** 客观正误计分、总分、项目难度 $p$、区分度 $D$ 及 IRT 潜在特质参数 $\theta$。
+
+---
+
+> [!method-fit] 适用判断
+> - **适合使用** 大规模标准化测评中需要高评分信度、高内容抽样覆盖率与低边际施测成本的学科知识与封闭推理测查。[[Argument_Bouckaert_2023_OECD|(Bouckaert, 2023, p. 24)]]
+> - **谨慎使用** 测查分析、综合与论证等高阶认知能力时，需严格检验干扰项是否确实对应不同思维路径，并防范应试技巧干扰。
+> - **不适合使用** 测查开放情境下的[[Creativity|创造力]]、自主问题生成或真实[[Wicked Problem|劣构问题]]解决能力。[[Argument_Bouckaert_2023_OECD|(Bouckaert, 2023, pp. 24–25)]]
+
+---
+
+> [!method-limits] 方法局限
+> - **偏误来源** 应试技巧（Test-Wiseness）、选项排除与随机猜测会虚假推高分数。
+> - **适用边界** 仅能测查封闭选项中的再认能力，难以反映真实开放情境下的主动生成能力。
+> - **误用风险** 用多项选择题替代需要生成性产出的高阶思维评估，导致严重的构念代表性不足与课堂应试刷题反拨。[[Argument_Bouckaert_2023_OECD|(Bouckaert, 2023, pp. 24–27)]]
+> - **补救方式** 与建构反应型试题或真实性表现任务组合使用，或通过双向细目表与认知实验室预试提升题项效度。
 
 ---
 
@@ -103,14 +137,25 @@ updated: 2026-10-30
 
 ---
 
-> [!empirical-divider]
-
-> [!ref-table]- 选择题与其他题型效度与[[Reliability\|信度]]实证研究
-> <span class="concept-other-empirical-table-marker" aria-hidden="true"></span>
+> [!ref-table]- 选择题与其他题型效度与[[Reliability|信度]]实证研究
 >
-> | 研究[[Document\|文献]] | 考察对象与样本 | 研究设计 | 核心发现与统计结论 | 测量学解释边界 |
+> | 研究[[Document|文献]] | 考察对象与样本 | 研究设计 | 核心发现与统计结论 | 测量学解释边界 |
 > |---|---|---|---|---|
 > | Frederiksen (1984); Lane (2004)，引自 [[Argument_Bouckaert_2023_OECD\|Bouckaert (2023, pp. 24–25)]] | 高等教育与中等教育大规模测验数据 | 题型因子分析与认知[[Process Tracing\|过程追踪]] | 证实选择反应题与建构反应题在认知加工上加载于不同潜在特质因子，选择题无法有效预测开放情境下的[[Problem Solving\|问题解决]]生成力 | 确立了再认与生成在心理测量学上的质性差异 |
-> | Shavelson, Baxter and Pine (1991); Linn, Baker and Dunbar (1991)，引自 [[Argument_Bouckaert_2023_OECD\|Bouckaert (2023, p. 24)]] | 科学探究与[[Higher-Order Thinking Skills\|高阶思维]]表现测验 | 概化理论（[[External Validity\|generalizability]] Theory）方差分量分析 | 表现性任务跨任务情境变异大导致任务信度受限，而多项选择题虽具备高评分信度，但以牺牲任务的[[Ecological Validity\|生态效度]]为代价 | 揭示了信度（选择题优势）与效度（表现任务优势）之间的经典测量学张力 |
+> | Shavelson, Baxter and Pine (1991); Linn, Baker and Dunbar (1991)，引自 [[Argument_Bouckaert_2023_OECD\|Bouckaert (2023, p. 24)]] | 科学探究与[[Higher-Order Thinking Skills\|高阶思维]]表现测验 | 概化理论（Generalizability Theory）方差分量分析 | 表现性任务跨任务情境变异大导致任务信度受限，而多项选择题虽具备高评分信度，但以牺牲任务的[[Ecological Validity\|生态效度]]为代价 | 揭示了信度（选择题优势）与效度（表现任务优势）之间的经典测量学张力 |
 
 ---
+
+> [!entry-map] 相关理论与方法
+>
+> | 条目 | 类型 | 关系 |
+> |:-----|:-----|:-----|
+> | [[Item Analysis]] | 补充方法 | 用于检验选择题的难度、区分度与干扰项有效性。 |
+> | [[Item Response Theory]] | 补充方法 | 通过三参数模型等估计被试潜在能力并校正猜测参数。 |
+> | [[Inter-Rater Reliability]] | 关联概念 | 选择题依托客观标准答案实现极高的评分一致性。 |
+> | [[Construct]] | 关联概念 | 测查高阶思维时选择题易因构念代表性不足而产生效度威胁。 |
+
+---
+
+> [!evidence-grid-a] 相关研究索引
+> - [[Argument_Bouckaert_2023_OECD|Bouckaert (2023)]] — 系统辨析选择反应题与建构反应题、表现性任务在认知加工、信度与生态效度上的差异（pp. 23–27）。

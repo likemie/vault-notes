@@ -63,14 +63,14 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-05-05'
-updated: 2026-12-05
+updated: 2026-12-06
 ---
 
 ---
 
 > [!person-profile] 人物档案
 > - **身份位置** 德国当代教育学者与教学心理学者，科布伦茨-兰道大学（Universität Koblenz-Landau）学校教育与发展心理学荣休教授，德语区[[Empirische Unterrichtsforschung|实证教学研究]]（Unterrichtsforschung）与教学质量评估的代表学者。
-> - **核心角色** 提出教学供给-使用模型（Angebots-Nutzungs-Modell）与[[Effective Teaching|有效教学]]质量十项特征框架，系统综合德语区课堂教学实证证据；在[[Evidence-Based Education|循证教育]]论辩中提出“均值陷阱”（Durchschnittsfalle）理论，阐明宏观统计成果与微观教学决策的方法论边界。
+> - **核心角色** 提出[[Offer-Use Model|供给-使用模型]]（Angebots-Nutzungs-Modell）与[[Effective Teaching|有效教学]]质量十项特征框架，系统综合德语区课堂教学实证证据；在[[Evidence-Based Education|循证教育]]论辩中提出“均值陷阱”（Durchschnittsfalle）理论，阐明宏观统计成果与微观教学决策的方法论边界。
 > - **代表贡献** 教学供给-使用模型；有效教学十项质量特征体系（Zehn Merkmale guten Unterrichts）；“均值陷阱”概念与基于专业举证责任的循证实践观。
 
 > [!citation-card] 赫尔姆克论统计证据的实践定位
@@ -147,6 +147,7 @@ updated: 2026-12-05
 > | 条目 | 类型 | 贡献 |
 > |:-----|:-----|:-----|
 > | [[Effective Teaching]] | 概念 | 提出供给-使用模型与有效教学十项质量特征体系。 |
+| [[Offer-Use Model]] | 理论 | 在德语区系统推广供给-使用模型，建立沟通教学心理学与教学论的开放框架。 |
 > | [[Critique of Evidence-Based Education]] | 概念 | 提出均值陷阱理论，阐明宏观统计数据在微观课堂决策中的适用边界。 |
 > | [[Professional Judgment]] | 概念 | 强调一线教师专业反思与举证责任在调适教学方案中的决定性地位。 |
 > | [[Classroom Management]] | 概念 | 将清晰的班级管理与有效在任务时间列为有效教学的基础支柱。 |

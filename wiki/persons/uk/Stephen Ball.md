@@ -95,7 +95,7 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-05-05'
-updated: 2026-11-19
+updated: 2026-12-06
 ---
 
 ---
@@ -131,18 +131,21 @@ updated: 2026-11-19
 
 ---
 
-> [!claim] 核心思想
-> 教育政策是在多重复杂语境中不断生产与[[Recontextualization|再脉络化]]的[[Discourse|话语]]博弈[[Champ|场域]]。新自由主义治理通过审计文化与[[Governing by Numbers|以数字治理]]等绩效考核技术全面侵蚀公立教育，利用[[Evidence-Based Education|循证教育]]中[[Value Neutrality|价值中立]]的修辞规避深层价值审议，借助[[Performativity|表演性]]规训迫使教师不断自证合规，剥夺教师的专业反思与伦理判断力，并将公立教育推向内生与外生私有化，在市场化外衣下掩盖阶级特权的排他性代际再生产。
-
-> [!citation-card] 鲍尔论表演性：规训、度量与灵魂的深度重塑
-> 表演性是一种规训、控制与归位的技术，它将判断、对比和展示作为控制、消耗与改造手段。个体或组织在这些展示中的表现充当了价值或质量的度量……表演性涉及对教师灵魂的殖民——一种关于教师应是什么、应相信什么以及如何思考自身的深刻[[Ontology|本体论]]重塑。[[Argument_Johnson_2023_CritEduc|(Ball, 2003, cited in Johnson & Janzen, 2023, p. 29)]]
+> [!person-thesis] 主张一｜教育政策是在多重语境中不断再脉络化的话语博弈，表演性与私有化技术正重塑教师主体性并再生产阶级特权
+> 教育政策是在多重复杂语境中不断生产与[[Recontextualization|再脉络化]]的[[Discourse|话语]]博弈[[Champ|场域]]。新自由主义治理通过审计文化与[[Governing by Numbers|以数字治理]]等绩效考核技术全面侵蚀公立教育，利用[[Evidence-Based Education|循证教育]]中[[Value Neutrality|价值中立]]的修辞规避深层价值审议，借助[[Performativity|表演性]]规训迫使教师不断自证合规，剥夺教师的专业反思与伦理判断力，并将公立教育推向内生与外生私有化，在市场化外衣下掩盖阶级特权的排他性代际再生产。[[Argument_Johnson_2023_CritEduc|(Ball, 2003, cited in Johnson & Janzen, 2023, p. 29)]]; [[Argument_Olmos_Torres_2009_StateTheories|(Ball, 1993, cited in Olmos & Torres, 2009, pp. 79–80)]]
 >
-> *“Performativity is a technology, a culture and a mode of regulation that employs judgements and comparisons and displays of ‘output’ as means of control, [[Attrition]] and change. The performances (of individual subjects or of organizations) serve as measures of productivity or output, or displays of ‘quality’... It involves the colonisation of the teacher’s soul – a profound ontological reshaping of what it means to be a teacher.”*
+> > [!thesis-quote] *The teacher's soul and the terrors of Performativity*（2003）
+> > 表演性是一种规训、控制与归位的技术，它将判断、对比和展示作为控制、消耗与改造手段。个体或组织在这些展示中的表现充当了价值或质量的度量……表演性涉及对教师灵魂的殖民——一种关于教师应是什么、应相信什么以及如何思考自身的深刻[[Ontology|本体论]]重塑。[[Argument_Johnson_2023_CritEduc|(Ball, 2003, cited in Johnson & Janzen, 2023, p. 29)]]
+> >
+> > *Performativity is a technology, a culture and a mode of regulation that employs judgements and comparisons and displays of 'output' as means of control, [[Attrition]] and change. The performances (of individual subjects or of organizations) serve as measures of productivity or output, or displays of 'quality'... It involves the colonisation of the teacher's soul – a profound ontological reshaping of what it means to be a teacher.*
 
-> [!citation-card] 鲍尔论学术研究向合同[[Categorical Funding|委托研究]]异化与知识降维
-> 斯蒂芬·鲍尔尖锐批评英国国家教育研究论坛（NERF）等官方机构推行的委托科研机制。他指出，在高校面临创收压力的背景下，学术研究正被迫服从于短期、功利性合同委托研究的逻辑，破坏了大学基础探究的自主性，导致学术机构面临严重的智力降维与知识平庸化。[[Argument_Beech_2009_GlobalGarden|(Ball, 2001, cited in Beech, 2009b, pp. 355–356)]]
+> [!person-thesis] 主张二｜短期合同委托研究逻辑正侵蚀大学基础研究的自主性
+> 在高校面临创收压力的背景下，官方机构推行的分类委托科研机制迫使学术研究服从短期、功利性的合同委托逻辑，破坏了大学基础探究的自主空间，导致学术机构面临知识降维与平庸化风险。[[Argument_Beech_2009_GlobalGarden|(Ball, 2001, cited in Beech, 2009b, pp. 355–356)]]
 >
-> *“With the pressures that academics have to generate income for their institutions and/or for themselves through contract research, the logic of Basic Research and of academic space might be changing... Dumbing down the academy.”*
+> > [!thesis-quote] *'You've been NERFed!' Dumbing down the academy*（2001）
+> > 随着学者面临通过合同研究为所在机构或自身创收的压力，基础研究与学术空间的逻辑可能正在发生改变……导致学术降维。[[Argument_Beech_2009_GlobalGarden|(Ball, 2001, cited in Beech, 2009b, pp. 355–356)]]
+> >
+> > *With the pressures that academics have to generate income for their institutions and/or for themselves through contract research, the logic of Basic Research and of academic space might be changing... Dumbing down the academy.*
 
 ---
 
@@ -216,6 +219,6 @@ updated: 2026-11-19
 > | [[Governing by Numbers]] | 概念 | 批判分析；揭示数目化指标如何将复杂学校重构为可审计客体并赋能远距治理。 |
 > | [[Critical Policy Analysis]] | 方法 | 范式开创；提出政策驱动力—推进工具—价值三维视角，超越技术理性[[Policy Science in Comparative Education\|政策科学]]。 |
 > | [[School Choice]] | 概念 | 阶级策略剖析；揭示市场择校实质是优势中产阶层锁定优质教育资源的特权机制。 |
-> | [[Conditioned State Theory]] | 理论 | 理论引申；其私有化阶级策略被拉[[Philosophical Aesthetics\|美学]]者运用于剖析受限国家的新自由主义转型。 |
+> | [[Conditioned State Theory]] | 理论 | 理论引申；其私有化阶级策略被拉美学者运用于剖析受限国家的新自由主义转型。 |
 > | 伦敦大学学院教育学院（IOE） | 组织 | 批判性教育政策社会学研究的学术大本营。 |
 > | 伦敦大学国王学院 | 组织 | 批判性教育政策社会学研究的学术大本营。 |

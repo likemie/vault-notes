@@ -43,7 +43,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-12-02
-updated: 2026-12-03
+updated: 2026-12-06
 ---
 
 ---
@@ -121,6 +121,7 @@ updated: 2026-12-03
 > - **1985–2000 — 教育心理学主导的实证教学窗口** 英美教师效能研究主要由教育心理学推动，高校学校学科母体很少介入教学质量实证讨论，形成了日后二阶元分析的数据基础（[[Argument_Demantowsky_Waldis_2014_HistoryEducation|Demantowsky & Waldis, 2014, pp. 107–108]]）。
 > - **1995 年以后 — 领域特异性转向与学科教学论实证兴起** 伴随发展心理学确立领域特异性转向（Sodian, 1995），德语区[[History Didactics|历史教学论]]与数学教学论等学科教学论分支逐步推进围绕学科思维、能力阶梯与教师专业化的实证研究（[[Argument_Demantowsky_Waldis_2014_HistoryEducation|Demantowsky & Waldis, 2014, pp. 107–108, 111–112]]）。
 > - **2008–2014 — 借国际比对与《可见的学习》讨论深化制度反思** 依托 TEDS-M 2008 等国际师资比较发现德美数学师培课程显著有别（[[Argument_Reiss_Bernhard_2014_MathematicsEducation|Reiss & Bernhard, 2014, p. 98]]），并借助哈蒂研究德语译本引发一般教学论与各门学科教学论关于学科质量指标、因素交互、内容结构化缺口与教师专业研习的系统对话（[[Argument_VonOlberg_2014_GeneralDidactics|von Olberg, 2014, pp. 62–63]]；[[Argument_Demantowsky_Waldis_2014_HistoryEducation|Demantowsky & Waldis, 2014, pp. 101–114]]；[[Argument_Meyer_2014_InterpretingData|Meyer, 2014, pp. 128–129]]）。
+> - **2018 — 学科教学论脱离一般教学论与“一般学科教学论”构想** 特哈特（[[Argument_Terhart_2018_AllgemeineDidaktik|Terhart, 2018]]）指出，各门学科教学论在理论与研究方法上日益脱离一般教学论，并与心理学的教与学研究及课程论密切结合；部分学者由此提出从各门学科教学论中提炼共性以构建“一般学科教学论”（Allgemeine Fachdidaktik），这一取向与法语学界的比较教学论（didactique comparative）形成呼应（pp. 88–89）。
 
 ---
 
@@ -152,3 +153,4 @@ updated: 2026-12-03
 > - [[Argument_Reiss_Bernhard_2014_MathematicsEducation|Reiss and Bernhard (2014)]] — 立足数学教学论拆解《可见的学习》问题解决类因子的统计归类假象，论证理论驱动与国别师培校准确定的必要性（pp. 89–98）。
 > - [[Argument_VonOlberg_2014_GeneralDidactics|von Olberg (2014)]] — 在当代教学论知识形式谱系中厘清一般教学论、领域教学论与学科教学论的分化及实证接口（pp. 62–63）。
 > - [[Argument_Meyer_2014_InterpretingData|Meyer (2014)]] — 指出《可见的学习》欠缺一般与学科教学论框架及内容结构化维度，并将持续研读学科教学论列为教师理解学生学习的日常路径（pp. 128–129）。
+> - [[Argument_Terhart_2018_AllgemeineDidaktik|Terhart (2018)]] — 剖析学科教学论在理论与方法上逐步脱离一般教学论的趋势，指出“一般学科教学论”与法语比较教学论的兴起（pp. 88–89）。

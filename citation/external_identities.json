@@ -4204,6 +4204,14 @@
       ],
       "title": ""
     },
+    "Andreas Helmke, 2009": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/theories/instruction-pedagogy/Offer-Use Model.md"
+      ],
+      "title": ""
+    },
     "Andreas Kazamias, 1961": {
       "doi": "",
       "isbn": "",
@@ -19733,6 +19741,15 @@
         "wiki/facts/us/NIH R01 Grant.md"
       ],
       "title": "Response"
+    },
+    "Capella et al., 2016": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Benner(Ed.)_2018_Klinkhardt/Argument_Terhart_2018_AllgemeineDidaktik.md",
+        "wiki/theories/instruction-pedagogy/Offer-Use Model.md"
+      ],
+      "title": ""
     },
     "Caplan, 1976": {
       "doi": "",
@@ -52110,6 +52127,15 @@
       "seen_in": [],
       "title": "Implementing differentiated instruction in urban, Title I schools  Effects of facilitated support groups and program fidelity on student achievement"
     },
+    "Helmke, 2009": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Benner(Ed.)_2018_Klinkhardt/Argument_Terhart_2018_AllgemeineDidaktik.md",
+        "wiki/theories/instruction-pedagogy/Offer-Use Model.md"
+      ],
+      "title": ""
+    },
     "Helmke, 2012": {
       "doi": "",
       "isbn": "",
@@ -66456,7 +66482,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md",
-        "wiki/concepts/comparative-education/Critique of PISA.md"
+        "wiki/concepts/comparative-education/Critique of PISA.md",
+        "wiki/facts/global/PISA.md"
       ],
       "title": "Analyses of model fit and robustness: A new look at the PISA scaling model underlying ranking of countries according to reading literacy"
     },
@@ -88440,7 +88467,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md",
-        "wiki/concepts/educational-leadership-administration/School Finances.md"
+        "wiki/concepts/educational-leadership-administration/School Finances.md",
+        "wiki/facts/global/Education at a Glance.md"
       ],
       "title": "Education at a Glance"
     },
@@ -119661,6 +119689,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "Mediating factors of Statistics Anxiety in university students: a systematic review and meta-analysis."
+    },
+    "Trautmann, 2016": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Benner(Ed.)_2018_Klinkhardt/Argument_Terhart_2018_AllgemeineDidaktik.md"
+      ],
+      "title": ""
     },
     "Trautwein & Köller, 2003": {
       "doi": "https://doi.org/10.1023/A:1026040401438",

@@ -68,7 +68,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-17
-updated: 2026-12-05
+updated: 2026-12-06
 ---
 
 ---
@@ -100,6 +100,7 @@ updated: 2026-12-05
 > - **2003 — *Constructivism and teaching: a new [[Paradigm]] in general didactics?*** 探讨[[Constructivist Paradigm|建构主义]]作为心理学学习理论与具体课堂教学指导形式之间的范式张力。
 > - **2011 — *Has [[John Hattie]] really found the holy grail of research on teaching? An extended review of [[Visible Learning]]*** 提出[[Stability vs. Variability Dilemma|稳定性与变异性双重困境]]，全面解构[[Meta-meta-analysis|二阶元分析]]的经验信息损失与全景规训机制。[[Argument_Terhart_2011_JCS|(Terhart, 2011)]]
 > - **2014 — *Die Hattie-Studie in der Diskussion: Probleme sichtbar machen*（编著）** 主编讨论集并撰写首章，系统剖析《可见的学习》方法学缺陷、时效质控短板、挑战者与促进者教师建模以及福柯式可见性规训。[[Argument_Terhart_2014_HolyGrail|(Terhart, 2014)]]
+- **2018 — *Allgemeine Didaktik und Unterrichtstheorie im deutschsprachigen Raum: Beobachtungen und Einordnungen*** 划分德语区一般教学论的三大范式，诊断其面临的四重结构性困境与课堂实态研究缺口，并论证[[Offer-Use Model|供给-使用模型]]作为跨范式对话基础的潜力。[[Argument_Terhart_2018_AllgemeineDidaktik|(Terhart, 2018)]]
 
 ---
 
@@ -129,6 +130,7 @@ updated: 2026-12-05
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Terhart_2011_JCS|Terhart (2011)]] — 提出稳定性与变异性假说双重困境，全面解构二阶元分析的经验信息损失、教化内容抽空与全景规训机制（pp. 425–438）。
 > - [[Argument_Terhart_2014_HolyGrail|Terhart (2014)]] — 深入审查《可见的学习》816 项元分析的年代跨代滞后与质控门槛缺失，剖析挑战者与促进者教师模型的经验边界，揭示路灯效应与双向注视隐喻的微观规训风险（pp. 10–23）。
+- [[Argument_Terhart_2018_AllgemeineDidaktik|Terhart (2018)]] — 划分德语一般教学论三大范式，诊断四重结构性困境与课堂实态数据缺口，并论证供给-使用模型的跨范式对话潜力（pp. 83–97）。
 
 ---
 
