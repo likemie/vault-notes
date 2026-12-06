@@ -1,6 +1,10 @@
 {
   "recentFiles": [
     {
+      "basename": "Argument_Terhart_2018_AllgemeineDidaktik",
+      "path": "wiki/arguments/books/Benner(Ed.)_2018_Klinkhardt/Argument_Terhart_2018_AllgemeineDidaktik.md"
+    },
+    {
       "basename": "Confidence Interval",
       "path": "wiki/methods/quantitative/Confidence Interval.md"
     },
@@ -195,10 +199,6 @@
     {
       "basename": "De-coupled Bureaucracy",
       "path": "wiki/concepts/higher-education/De-coupled Bureaucracy.md"
-    },
-    {
-      "basename": "Complete Organisation",
-      "path": "wiki/concepts/higher-education/Complete Organisation.md"
     }
   ],
   "omittedPaths": [],
