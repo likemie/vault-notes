@@ -28,7 +28,7 @@ Total entries: **496**
 
 > [!index-list]- Benner(Ed.)_2018_Klinkhardt (2)
 > - [[Argument_Benner(Ed.)_2018_Klinkhardt]] — 中德教学论对话编著的篇章概览，汇集2015年奥尔登堡第二届中德教学论对话研讨会成果，聚焦德语区一般教学论、教化传统与实证教学研究的当代定位。
-> - [[Argument_Terhart_2018_AllgemeineDidaktik]] — 从德语区教学论与教育科学双重视角出发，将当代一般教学论划分为教化、生产-效能激活与互动三大范式，诊断其课堂实态研究缺口与四重结构性困境，并论证供给-使用模型作为跨范式对话基础的理论潜力。
+> - [[Argument_Terhart_2018_AllgemeineDidaktik]] — 从德语区教学论与教育科学双重视角出发，将当代一般教学论划分为教化、生产-效能激活与互动三大范式，诊断课堂实态“地籍册”缺失及学校中心、学科独立、心理学隔阂与国际退潮四重结构困境，并论证供给-使用模型在超越机械因果观与单一测验结果后成为跨范式对话基础的潜力。
 
 > [!index-list]- BrunoJofre_Schriewer_2012_Routledge (1)
 > - [[Argument_BrunoJofre_Schriewer_2012_Routledge]] — 杜威思想全球接受史编著的分章阅读入口，按导论、四个地域部分与后记整理原文和阅读进度。

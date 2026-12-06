@@ -1,6 +1,7 @@
 ---
 citation: "Terhart, E. (2018). Allgemeine Didaktik und Unterrichtstheorie im deutschsprachigen Raum: Beobachtungen und Einordnungen. In D. Benner, H. Meyer, Z. Peng, & Z. Li (Eds.), Beiträge zum chinesisch-deutschen Didaktik-Dialog (pp. 83–97). Klinkhardt."
-extracted_to: []
+extracted_to:
+  - "[[Argument_Terhart_2018_AllgemeineDidaktik]]"
 processed_date: 2026-12-06
 part_of: "[[Benner(Ed.)_2018_Klinkhardt]]"
 ---

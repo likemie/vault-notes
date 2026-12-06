@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 32
+person_related_count: 34
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -27,6 +27,7 @@ related_concepts:
   - "[[Evidence-Based Education]]"
   - "[[Alienation]]"
   - "[[Academic Achievement]]"
+  - "[[Academic Anxiety]]"
   - "[[Visible Learning]]"
   - "[[Open-Mindedness]]"
   - "[[Differentiated Instruction]]"
@@ -41,7 +42,8 @@ related_concepts:
   - "[[Feedback]]"
   - "[[Student Motivation]]"
   - "[[Interaction Effect]]"
-related_theories: []
+related_theories:
+  - "[[Offer-Use Model]]"
 related_methods:
   - "[[Classroom Observation]]"
   - "[[Analytic Framework]]"
@@ -82,7 +84,7 @@ updated: 2026-12-06
 
 > [!timeline] 生平与职涯
 > - **1945** 出生于德国。
-> - **1980s–1990s** 长期致力于认知发展、[[Academic Achievement|学业成就]]与课堂师生互动实证研究，在[[Max Planck|马克斯·普朗克]]心理学研究所参与 SCHOLASTIK 纵向教学追踪项目；其对 54 个小学课堂与 39 个中学课堂（共 93 个课堂）评价焦虑与学业成绩关联的实证研究显示，尽管总体平均呈温和负相关，但不同课堂内的相关系数在 −0.80、0 至 +0.45 之间剧烈波动，且中小学阶段呈现不同作用机制（Snow et al., 1995；引自 [[Argument_Berliner_2002_ER|Berliner, 2002, p. 19]]）。
+> - **1980s–1990s** 长期致力于认知发展、[[Academic Achievement|学业成就]]与课堂师生互动实证研究，在[[Max Planck|马克斯·普朗克]]心理学研究所参与 SCHOLASTIK 纵向教学追踪项目；其对 54 个小学课堂与 39 个中学课堂（共 93 个课堂）[[Academic Anxiety|评价焦虑]]与学业成绩关联的实证研究显示，尽管总体平均呈温和负相关，但不同课堂内的相关系数在 −0.80、0 至 +0.45 之间剧烈波动，且中小学阶段呈现不同作用机制（Snow et al., 1995；引自 [[Argument_Berliner_2002_ER|Berliner, 2002, p. 19]]）。
 > - **1990s–2010** 出任科布伦茨-兰道大学教授，创立并主持实证教学与学校研究团队，研发基于录像与[[Classroom Observation|课堂观察]]的教学诊断反馈工具（EMU 工具包）。
 > - **2003/2012** 出版代表专著 *Unterrichtsqualität und Lehrerprofessionalität*，系统建构德语区课堂教学质量综合框架，成为德语国家教师教育与学校改进的核心参考。[[Argument_Laursen_2015_Paideia|(Laursen, 2015, pp. 34–35)]]
 > - **2012–2014** 深度介入德语区围绕[[John Hattie|哈蒂]]《[[Visible Learning|可见的学习]]》的学术争鸣，警示学界切忌依据宏观低均值轻率否定开放教学，系统论述防范“均值陷阱”的方法论准则。[[Argument_Brugelmann_2014_LocalPractice|(Brügelmann, 2014, pp. 40, 44)]]

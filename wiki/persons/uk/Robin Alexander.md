@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 40
+person_related_count: 42
 person_related_level: 4
 person_related_stars: "💎⭐"
 person_related_color: "#fce7f3"
@@ -52,6 +52,7 @@ related_methods:
   - "[[Fieldwork]]"
 related_instruments: []
 related_persons:
+  - "[[Christian Wolff]]"
   - "[[Patricia Broadfoot]]"
   - "[[David P. Phillips]]"
   - "[[Lev Vygotsky]]"
@@ -66,6 +67,7 @@ related_facts:
   - "[[National Institute of Education]]"
   - "[[Centre for Research in Pedagogy and Practice]]"
   - "[[OECD]]"
+  - "[[McKinsey & Company]]"
   - "[[PISA]]"
   - "[[World Bank]]"
 related_arguments:
@@ -100,7 +102,7 @@ updated: 2026-12-06
 > - **2000** 出版著作《文化与教学：初等教育的国际比较》（*Culture and Pedagogy*），系统确立[[Comparative Pedagogy|比较教学论]]学科[[Paradigm|范式]]。
 > - **2004** 当选英国学术院院士（FBA）。
 > - **2006–2010** 出任剑桥初等教育调查（Cambridge Primary Review）主任兼主席，主持撰写全英初等教育综合独立调查报告。
-> - **2010–至今** 担任剑桥大学沃尔夫森学院荣誉院士与教育系兼任教授，持续推进全英与全球[[Dialogue in Education|对话教学]]实践网络。
+> - **2010–至今** 担任剑桥大学[[Christian Wolff|沃尔夫]]森学院荣誉院士与教育系兼任教授，持续推进全英与全球[[Dialogue in Education|对话教学]]实践网络。
 
 ---
 
@@ -133,12 +135,12 @@ updated: 2026-12-06
 
 > [!influence-path] 影响路径
 > - **理论路径** 奠定[[Comparative Pedagogy|比较教学论]]学科架构，提炼出连接宏观文化观念与微观课堂互动的多层分析矩阵；开创[[Dialogue in Education|对话教学]]体系，为课堂互动分析提供了系统的规范与原则。
-> - **方法路径** 开创结合大规模跨国课堂录像、多层田野[[Ethnography|民族志]][[Rich and Thick Description|深描]]与话语微观分析的研究[[Paradigm|范式]]，突破了传统宏观制度比较的黑箱；后续主持全英《剑桥初等教育调查》（CPR），树立了独立国家级教育审议的实证标准。
+> - **方法路径** 开创结合大规模跨国课堂录像、多层田野[[Ethnography|民族志]][[Rich and Thick Description|深描]]与话语微观分析的研究[[Paradigm|范式]]，突破了传统宏观制度比较的黑箱；后续主持全英《剑桥初等教育调查》（[[Committee of Permanent Representatives to ASEAN|CPR]]），树立了独立国家级教育审议的实证标准。
 > - **政策路径** 作为《剑桥初等教育调查》领衔专家，直接介入英国国家初等教育课程改革、评估制度审议及教师专业标准制定；推动对话教学实践纳入英国教育标准局（[[Ofsted]]）评估视野与全英师训体系。
 > - **跨国／跨领域传播** 理论广泛影响欧洲、美洲与东亚，直接启发了[[National Institute of Education|新加坡国立教育学院]]（NIE）与初等教育研究中心（[[Centre for Research in Pedagogy and Practice|CRPP]]）关于课堂[[Pedagogical Hybridity|教学杂糅]]性（Pedagogical Hybridity）与教学常态的大规模实证研究。
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Deng_2016_CE|Deng and Gopinathan (2016)]] — 深度援引亚历山大关于“教学法深嵌于文化与制度之中”的理论核心，解构[[OECD|经合组织]]（OECD）与麦肯锡报告的去情境化[[Policy Borrowing|政策借用]]假设，论证新加坡教学模式与本土制度文化的共生性。
+> - [[Argument_Deng_2016_CE|Deng and Gopinathan (2016)]] — 深度援引亚历山大关于“教学法深嵌于文化与制度之中”的理论核心，解构[[OECD|经合组织]]（OECD）与[[McKinsey & Company|麦肯锡]]报告的去情境化[[Policy Borrowing|政策借用]]假设，论证新加坡教学模式与本土制度文化的共生性。
 > - [[Argument_Kazamias_2009_HistoricalReflections|Kazamias (2009a)]] — 权威评述亚历山大倡导的比较教学论在英国比较教育抵御经济主义短视中的里程碑意义。
 
 ---

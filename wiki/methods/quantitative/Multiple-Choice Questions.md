@@ -12,7 +12,7 @@ summary: "教育测量与心理测验中最经典的客观量化题型，由题�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 24
+method_related_count: 28
 method_related_level: 2
 method_related_stars: "⭐⭐"
 method_related_color: "#dcfce7"
@@ -35,22 +35,26 @@ related_concepts:
   - "[[Reliability]]"
   - "[[Content Validity]]"
   - "[[Construct]]"
+  - "[[Areas of Knowledge]]"
   - "[[Creativity]]"
+  - "[[Wicked Problem]]"
+  - "[[Higher-Order Thinking Skills]]"
   - "[[Critical Thinking]]"
   - "[[Rote Learning]]"
-  - "[[Higher-Order Thinking Skills]]"
-  - "[[Wicked Problem]]"
   - "[[Open-Mindedness]]"
   - "[[Constructive Alignment]]"
   - "[[Document]]"
   - "[[Problem Solving]]"
   - "[[External Validity]]"
   - "[[Ecological Validity]]"
-related_theories: []
+related_theories:
+  - "[[Classical Test Theory]]"
 related_methods:
   - "[[Item Analysis]]"
   - "[[Item Response Theory]]"
   - "[[Inter-Rater Reliability]]"
+  - "[[Pre-test and Post-test]]"
+  - "[[Differential Item Functioning]]"
   - "[[Process Tracing]]"
 related_instruments: []
 related_persons: []
@@ -66,7 +70,7 @@ updated: 2026-12-06
 ---
 
 > [!def] Multiple-Choice Questions
-> 多项选择题（Multiple-Choice Questions, MCQ），亦称选择反应型试题（Selected-Response Items），是教育测量与心理学评估中最广泛应用的客观化量化题型。试题由呈现问题情境的“题干（stem）”和包含一个正确答案（Key）与若干干扰项（Distractors）的“选项集（Options）”构成；被试只需在预设选项中识别并选出正确答案。[[Argument_Bouckaert_2023_OECD|(Bouckaert, 2023, pp. 23–25)]]
+> 多项选择题（Multiple-Choice Questions, MCQ），亦称选择反应型试题（Selected-Response Items），是教育测量与心理学评估中最广泛应用的客观化量化题型。试题由呈现问题情境的“题干（[[STEM Education|stem]]）”和包含一个正确答案（Key）与若干干扰项（Distractors）的“选项集（Options）”构成；被试只需在预设选项中识别并选出正确答案。[[Argument_Bouckaert_2023_OECD|(Bouckaert, 2023, pp. 23–25)]]
 
 > [!method-scope] 方法范围
 > - **研究与测量对象** 学习者对学科事实、概念原理、程序规则以及特定封闭情境下推理结论的掌握程度。
@@ -82,15 +86,15 @@ updated: 2026-12-06
 > - **测量学局限与核心危机** 仅能测量“再认（Recognition）”而非“主动生成（Generation）”；测量高阶复杂[[Construct|构念]]时极易引发严重的**构念代表性不足（Construct Underrepresentation）**。[[Argument_Bouckaert_2023_OECD|(Frederiksen, 1984; Shepard, 2000; Bouckaert, 2023, pp. 24–25)]]
 
 > [!method-stack] 方法层级
-> - **研究设计** 标准化测验编制、大规模常模参照或[[Criterion-Referenced Test|标准参照]]测评、准实验前后测。
+> - **研究设计** 标准化测验编制、大规模常模参照或[[Criterion-Referenced Test|标准参照]]测评、准实验前[[Pre-test and Post-test|后测]]。
 > - **数据收集** 纸笔客观题卷或计算机化施测系统收集的离散选择反应记录。
-> - **分析方法** 经典测验理论项目难度与区分度分析、干扰项功能分析、[[Item Response Theory|项目反应理论]]（IRT）标定与因子分析。
-> - **辅助技术** 双向细目表蓝图设计、认知访谈预试、题项偏差（DIF）检验与机器自动阅卷。
+> - **分析方法** [[Classical Test Theory|经典测验理论]]项目难度与区分度分析、干扰项功能分析、[[Item Response Theory|项目反应理论]]（IRT）标定与因子分析。
+> - **辅助技术** 双向细目表蓝图设计、认知访谈预试、题项偏差（[[Differential Item Functioning|DIF]]）检验与机器自动阅卷。
 
 ---
 
 > [!proc] 通用程序
-> 1. **界定测量[[Construct|构念]]与命题蓝图** 明确所要测查的知识领域与认知层级，避免仅围绕易出题的事实性记忆命题。
+> 1. **界定测量[[Construct|构念]]与命题蓝图** 明确所要测查的[[Areas of Knowledge|知识领域]]与认知层级，避免仅围绕易出题的事实性记忆命题。
 > 2. **编写题干与干扰项** 确保题干语义清晰、无诱导线索，并依据学生常见迷思概念设计具有诊断价值的干扰项。
 > 3. **预试与[[Item Analysis|项目分析]]** 检验题目难度、区分度及各干扰项的选择比例，剔除无效或存在猜测漏洞的题项。
 > 4. **正式施测与计分建模** 通过标准化流程施测并自动计分，必要时结合 IRT 模型校正猜测效应并输出量表分。
@@ -112,7 +116,7 @@ updated: 2026-12-06
 > [!method-limits] 方法局限
 > - **偏误来源** 应试技巧（Test-Wiseness）、选项排除与随机猜测会虚假推高分数。
 > - **适用边界** 仅能测查封闭选项中的再认能力，难以反映真实开放情境下的主动生成能力。
-> - **误用风险** 用多项选择题替代需要生成性产出的高阶思维评估，导致严重的构念代表性不足与课堂应试刷题反拨。[[Argument_Bouckaert_2023_OECD|(Bouckaert, 2023, pp. 24–27)]]
+> - **误用风险** 用多项选择题替代需要生成性产出的[[Higher-Order Thinking Skills|高阶思维]]评估，导致严重的构念代表性不足与课堂应试刷题反拨。[[Argument_Bouckaert_2023_OECD|(Bouckaert, 2023, pp. 24–27)]]
 > - **补救方式** 与建构反应型试题或真实性表现任务组合使用，或通过双向细目表与认知实验室预试提升题项效度。
 
 ---
@@ -139,10 +143,10 @@ updated: 2026-12-06
 
 > [!ref-table]- 选择题与其他题型效度与[[Reliability|信度]]实证研究
 >
-> | 研究[[Document|文献]] | 考察对象与样本 | 研究设计 | 核心发现与统计结论 | 测量学解释边界 |
+> | 研究[[Document\|文献]] | 考察对象与样本 | 研究设计 | 核心发现与统计结论 | 测量学解释边界 |
 > |---|---|---|---|---|
 > | Frederiksen (1984); Lane (2004)，引自 [[Argument_Bouckaert_2023_OECD\|Bouckaert (2023, pp. 24–25)]] | 高等教育与中等教育大规模测验数据 | 题型因子分析与认知[[Process Tracing\|过程追踪]] | 证实选择反应题与建构反应题在认知加工上加载于不同潜在特质因子，选择题无法有效预测开放情境下的[[Problem Solving\|问题解决]]生成力 | 确立了再认与生成在心理测量学上的质性差异 |
-> | Shavelson, Baxter and Pine (1991); Linn, Baker and Dunbar (1991)，引自 [[Argument_Bouckaert_2023_OECD\|Bouckaert (2023, p. 24)]] | 科学探究与[[Higher-Order Thinking Skills\|高阶思维]]表现测验 | 概化理论（Generalizability Theory）方差分量分析 | 表现性任务跨任务情境变异大导致任务信度受限，而多项选择题虽具备高评分信度，但以牺牲任务的[[Ecological Validity\|生态效度]]为代价 | 揭示了信度（选择题优势）与效度（表现任务优势）之间的经典测量学张力 |
+> | Shavelson, Baxter and Pine (1991); Linn, Baker and Dunbar (1991)，引自 [[Argument_Bouckaert_2023_OECD\|Bouckaert (2023, p. 24)]] | 科学探究与[[Higher-Order Thinking Skills\|高阶思维]]表现测验 | 概化理论（[[External Validity\|Generalizability]] Theory）方差分量分析 | 表现性任务跨任务情境变异大导致任务信度受限，而多项选择题虽具备高评分信度，但以牺牲任务的[[Ecological Validity\|生态效度]]为代价 | 揭示了信度（选择题优势）与效度（表现任务优势）之间的经典测量学张力 |
 
 ---
 

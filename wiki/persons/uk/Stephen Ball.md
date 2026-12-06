@@ -139,7 +139,7 @@ updated: 2026-12-06
 > >
 > > *Performativity is a technology, a culture and a mode of regulation that employs judgements and comparisons and displays of 'output' as means of control, [[Attrition]] and change. The performances (of individual subjects or of organizations) serve as measures of productivity or output, or displays of 'quality'... It involves the colonisation of the teacher's soul – a profound ontological reshaping of what it means to be a teacher.*
 
-> [!person-thesis] 主张二｜短期合同委托研究逻辑正侵蚀大学基础研究的自主性
+> [!person-thesis] 主张二｜短期合同[[Categorical Funding|委托研究]]逻辑正侵蚀大学基础研究的自主性
 > 在高校面临创收压力的背景下，官方机构推行的分类委托科研机制迫使学术研究服从短期、功利性的合同委托逻辑，破坏了大学基础探究的自主空间，导致学术机构面临知识降维与平庸化风险。[[Argument_Beech_2009_GlobalGarden|(Ball, 2001, cited in Beech, 2009b, pp. 355–356)]]
 >
 > > [!thesis-quote] *'You've been NERFed!' Dumbing down the academy*（2001）
@@ -219,6 +219,6 @@ updated: 2026-12-06
 > | [[Governing by Numbers]] | 概念 | 批判分析；揭示数目化指标如何将复杂学校重构为可审计客体并赋能远距治理。 |
 > | [[Critical Policy Analysis]] | 方法 | 范式开创；提出政策驱动力—推进工具—价值三维视角，超越技术理性[[Policy Science in Comparative Education\|政策科学]]。 |
 > | [[School Choice]] | 概念 | 阶级策略剖析；揭示市场择校实质是优势中产阶层锁定优质教育资源的特权机制。 |
-> | [[Conditioned State Theory]] | 理论 | 理论引申；其私有化阶级策略被拉美学者运用于剖析受限国家的新自由主义转型。 |
+> | [[Conditioned State Theory]] | 理论 | 理论引申；其私有化阶级策略被拉[[Philosophical Aesthetics\|美学]]者运用于剖析受限国家的新自由主义转型。 |
 > | 伦敦大学学院教育学院（IOE） | 组织 | 批判性教育政策社会学研究的学术大本营。 |
 > | 伦敦大学国王学院 | 组织 | 批判性教育政策社会学研究的学术大本营。 |

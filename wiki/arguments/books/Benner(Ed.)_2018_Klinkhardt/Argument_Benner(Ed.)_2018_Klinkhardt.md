@@ -7,13 +7,13 @@ title: "Argument_Benner(Ed.)_2018_Klinkhardt"
 argument_key: "Argument_Benner(Ed.)_2018_Klinkhardt"
 argument_display_title: "Beiträge zum chinesisch-deutschen Didaktik-Dialog"
 argument_kind: "edited-volume"
-argument_related_count: 0
-argument_related_level: 0
-argument_related_stars: "☆"
+argument_related_count: 13
+argument_related_level: 1
+argument_related_stars: "⭐"
 argument_related_color: "#e5e7eb"
 authors: []
 editors:
-  - "Benner, D."
+  - "[[Dietrich Benner|Benner, D.]]"
   - "[[Hilbert Meyer|Meyer, H.]]"
   - "Peng, Z."
   - "Li, Z."
@@ -30,13 +30,26 @@ tags:
   - theme/educational-research
   - theme/book-reading
   - region/germany
-related_concepts: []
-related_theories: []
+related_concepts:
+  - "[[Didaktik]]"
+  - "[[Empirische Unterrichtsforschung]]"
+  - "[[Subject Didactics]]"
+  - "[[International Education]]"
+  - "[[Paradigm]]"
+  - "[[Theoretical Perspective]]"
+  - "[[Bildung]]"
+  - "[[Research Problem]]"
+  - "[[Discourse]]"
+  - "[[Document]]"
+related_theories:
+  - "[[Offer-Use Model]]"
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Ewald Terhart]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Terhart_2018_AllgemeineDidaktik]]"
 sources:
   - "[[books/Benner(Ed.)_2018_Klinkhardt/Benner(Ed.)_2018_Klinkhardt|Benner(Ed.)_2018_Klinkhardt]]"
 part_of:
@@ -48,32 +61,32 @@ updated: 2026-12-06
 ---
 
 > [!volume-profile] 编著档案
-> - **核心议题** 围绕中德教学论对话，探讨德语区[[Didaktik|一般教学论]]、课堂教学理论与实证教学研究之间的历史演进、学科边界与跨文化交流。
+> - **核心议题** 围绕中德教学论对话，探讨德语区一般教学论、课堂[[Didaktik|教学理论]]与[[Empirische Unterrichtsforschung|实证教学研究]]之间的历史演进、学科边界与跨文化交流。
 > - **编者对话对象** 源于 2015 年 11 月 13 至 15 日在德国奥尔登堡大学（Universität Oldenburg）举办的“第二届中德教学论对话”（Second Sino-German Didactics Dialogue）学术研讨会，回应德语区教学论在国际实证教育研究浪潮下的自我定位问题。
-> - **章节关系** 属于研讨会主题汇编，各章围绕教学论、教学理论与学科教学论的不同侧面展开独立论证。
+> - **章节关系** 属于研讨会主题汇编，各章围绕教学论、教学理论与[[Subject Didactics|学科教学论]]的不同侧面展开独立论证。
 > - **使用方式** 作为该编著的结构导航入口，索引已入库章节的独立论证，不替代单章的学术主张与证据。
 
 ---
 
 > [!question] 编者问题
-> 面对英美实证教学研究兴起与教育标准化改革，德语区一般教学论如何界定自身与学科教学论、教学心理学及国际教育研究界的关系，并在中德教育学术对话中厘清教学理论的核心关切。（目前仅依据已入库章节整理，前言与导言文本待补充。）
+> 面对英美实证教学研究兴起与教育标准化改革，德语区一般教学论如何界定自身与学科教学论、教学心理学及[[International Education|国际教育]]研究界的关系，并在中德教育学术对话中厘清教学理论的核心关切。（目前仅依据已入库章节整理，前言与导言文本待补充。）
 
 > [!volume-argument] 编者组织主张
-> - **共同问题** 汇编中德学者围绕教学论（Didaktik）核心概念、范式分化与教学实践转化展开的专题讨论。
-> - **组织逻辑** 汇集研讨会报告的修订文本，呈现德语区教学论内部的不同理论取向与实证研究对话路径。
+> - **共同问题** 汇编中德学者围绕教学论（Didaktik）核心概念、[[Paradigm|范式]]分化与教学实践转化展开的专题讨论。
+> - **组织逻辑** 汇集研讨会报告的修订文本，呈现德语区教学论内部的不同[[Theoretical Perspective|理论取向]]与实证研究对话路径。
 > - **整体贡献** 为东亚（中国）与德语区教育学界搭建教学论概念与研究范式的跨文化比较平台。
 
 ---
 
 > [!volume-tools] 理论与方法工具箱
-> - **[[Didaktik|一般教学论（Allgemeine Didaktik）]]** 全书核心讨论对象，涵盖以教化（[[Bildung]]）为核心的人文传统及当代教学理论变体。
+> - **一般教学论（Allgemeine Didaktik）** 全书核心讨论对象，涵盖以教化（[[Bildung]]）为核心的人文传统及当代教学理论变体。
 > - **[[Empirische Unterrichtsforschung|实证教学研究]]** 与教学论形成对话与张力的经验社会科学及教学心理学取向。
-> - **[[Offer-Use Model|供给-使用模型（Angebots-Nutzungs-Modell）]]** 在当代德语区尝试沟通不同教学研究范式的整合性教学模型。
+> - **[[Offer-Use Model|供给-使用模型]]（Angebots-Nutzungs-Modell）** 在当代德语区尝试沟通不同教学研究范式的整合性教学模型。
 
 ---
 
 > [!cross-chapter] 跨章主题线索
-> - **德语一般教学论的范式分化与国际定位** 特哈特（[[Ewald Terhart]]）系统梳理了一般教学论的三大范式（教化范式、生产-效能激活范式、互动范式）与四大结构性困境，并提出以供给-使用模型作为跨范式对话基础。
+> - **德语一般教学论的范式分化与国际定位** [[Ewald Terhart|特哈特]]（[[Ewald Terhart]]）系统梳理了一般教学论的三大范式（教化范式、生产-效能激活范式、互动范式）与四大结构性困境，并提出以供给-使用模型作为跨范式对话基础。
 >   - **相关章节** [[Argument_Terhart_2018_AllgemeineDidaktik]]。
 >   - **阅读价值** 为理解全书中德教学论对话提供德语区学科史与研究范式的宏观坐标系。
 
@@ -92,8 +105,8 @@ updated: 2026-12-06
 ---
 
 > [!volume-contribution] 整体贡献
-> - **研究议题贡献** 集中呈现德语区教学论学者在跨文化对话语境下对一般教学论学科现状、结构危机与理论出路的自我诊断。
-> - **资料价值** 适合作为追踪当代德语教学论与中德教育学对话的重要文献入口。
+> - **[[Research Problem|研究议题]]贡献** 集中呈现德语区教学论学者在跨文化对[[Discourse|话语]]境下对一般教学论学科现状、结构危机与理论出路的自我诊断。
+> - **资料价值** 适合作为追踪当代德语教学论与中德教育学对话的重要[[Document|文献]]入口。
 
 > [!volume-limits] 使用边界
 > - **不能直接代表单章观点** 本页仅记录编著结构与已入库章节索引，具体论证与引文须回到对应章节 Argument。

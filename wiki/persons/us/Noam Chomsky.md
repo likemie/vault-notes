@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 11
+person_related_count: 10
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -25,7 +25,6 @@ tags:
 related_concepts:
   - "[[Empiricism]]"
   - "[[Epistemology]]"
-  - "[[Mind and Its Wonders]]"
   - "[[Language Skills]]"
   - "[[Counterfactual]]"
   - "[[Artificial General Intelligence]]"
@@ -56,7 +55,7 @@ updated: 2026-12-06
 > [!citation-card] 乔姆斯基论大语言模型的认知演化停滞
 > 乔姆斯基批评当代对大语言模型的迷恋，指出此类程序困在了人类认知演化的前人类或非人类阶段。大模型最深层的缺陷在于其无法做出关于什么为假的判断，而能够区分什么存在、什么不存在、什么是可能的以及什么是不可能的模态认知能力，恰恰位于人类心智全部力量的核心。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch02|(Karp & Zamiska, 2025, p. 24)]]
 >
-> *Noam Chomsky has similarly dismissed the collective focus on and fascination with the rise of the models, arguing that "such programs are stuck in a prehuman or nonhuman phase of cognitive evolution." The claim made by Chomsky and others is that the mere fact that these models seem to be capable of making probabilistic statements about what might be true says little or nothing about their ability to approximate the human capacity for stating what is and, importantly, is not true—a capacity that sits at the center of the full force and power of the [[Mind and Its Wonders|human intellect]].*
+> *Noam Chomsky has similarly dismissed the collective focus on and fascination with the [[Research in Schools Evaluation|rise]] of the models, arguing that "such programs are stuck in a prehuman or nonhuman phase of cognitive evolution." The claim made by Chomsky and others is that the mere fact that these models seem to be capable of making probabilistic statements about what might be true says little or nothing about their ability to approximate the human capacity for stating what is and, importantly, is not true—a capacity that sits at the center of the full force and power of the human intellect.*
 
 ---
 
@@ -70,7 +69,7 @@ updated: 2026-12-06
 
 ---
 
-> [!person-thesis] 主张一｜人类语言能力依赖先天认知结构，纯统计概率模型缺乏模态真假判断与因果解释力
+> [!person-thesis] 主张一｜人类[[Language Skills|语言能力]]依赖先天认知结构，纯统计概率模型缺乏模态真假判断与因果解释力
 > 人类[[Language Skills|语言能力]]依赖于生物演化所赋予的先天认知结构（普遍文法），能够以有限的语法规则生成无限的合乎句法与语义的句子，并在极少数据下形成深层解释与[[Counterfactual|反事实]]推演；而依赖海量数据统计相关性的大语言模型只能对可能为真的陈述进行概率拟合，无法判断什么为假，因而缺乏因果解释能力与模态认知能力。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch02|(Karp & Zamiska, 2025, p. 24)]]
 >
 > > [!thesis-quote] *The False Promise of ChatGPT*（2023，引自 [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch02|Karp & Zamiska, 2025, p. 24]]）

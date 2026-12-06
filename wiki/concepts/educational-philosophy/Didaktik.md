@@ -6,11 +6,12 @@ aliases:
 summary: "作为德语教学理论传统的欧陆教学论（Didaktik），关注课程内容的选择价值、人性的教化目的与教学判断，在教育研究中用于协调规训与生成、内容与规范之间的复杂张力。"
 type: concept
 domain: "educational-philosophy"
-related_count: 55
-related_level: 5
-related_stars: "💎⭐⭐"
-related_color: "#fecdd3"
+related_count: 67
+related_level: 6
+related_stars: "💎💎"
+related_color: "#ddd6fe"
 related_concepts:
+  - "[[Instructional Design]]"
   - "[[Bildung]]"
   - "[[Discourse]]"
   - "[[Phenomenon-Based Learning]]"
@@ -36,14 +37,23 @@ related_concepts:
   - "[[Central Phenomenon]]"
   - "[[Knowledge Production]]"
   - "[[Evidence-Based Teaching]]"
+  - "[[Reflexivity]]"
+  - "[[Democratic Education]]"
+  - "[[Student-Teacher Relationship]]"
   - "[[Empirische Unterrichtsforschung]]"
   - "[[Paradigm]]"
+  - "[[Subject Didactics]]"
+  - "[[Constructivist Paradigm]]"
   - "[[Streetlight Effect]]"
-  - "[[Instructional Design]]"
+  - "[[Curriculum Ideologies]]"
+  - "[[Lesson Design]]"
 related_theories:
   - "[[Didactic Triangle]]"
   - "[[Radical Constructivism]]"
   - "[[Panopticism]]"
+  - "[[Knowledge Integration]]"
+  - "[[Process-Product Paradigm]]"
+  - "[[Offer-Use Model]]"
   - "[[Behaviorism]]"
 related_methods:
   - "[[Effect Size]]"
@@ -56,6 +66,7 @@ related_persons:
   - "[[Robert Marzano]]"
   - "[[Geoff Petty]]"
   - "[[Hilbert Meyer]]"
+  - "[[Christian Wolff]]"
   - "[[Johan Vilhelm Snellman]]"
   - "[[Alexander Oettl]]"
 related_facts:
@@ -71,6 +82,7 @@ related_arguments:
   - "[[Argument_Meyer_2014_InterpretingData]]"
   - "[[Argument_Ertl_2006_ORE]]"
   - "[[Argument_Terhart_2014_HolyGrail]]"
+  - "[[Argument_Terhart_2018_AllgemeineDidaktik]]"
 confidence: medium
 status: active
 created: '2026-05-06'
@@ -82,7 +94,7 @@ updated: 2026-12-06
 > [!def] Didaktik
 > 教学论（Didaktik）是德语教育传统中的教学理论与教学论传统，关注什么知识值得教、为什么教、以及如何教，旨在连接课程内容选择、教育目的和教师的教学判断。[[Argument_Schaffar_2024_CogentEdu|Schaffar & Wolff, 2024, p. 2]]
 > 
-> 在德国教育学家安德烈亚斯·格鲁施卡（Andreas Gruschka）于 2019 年提出的框架中，教学设计是由教学论（Didaktik）、教化（[[Bildung]]） 与规范教育（Erziehung）三者共同构成的整合性星座（Integrated case of constellation）。教学论在此指教师决定哪部分知识在什么时间点、以什么数量以及如何向学生呈现的具体安排方式。[[Argument_Jornitz_2022_Bildung_algorithmic|Jornitz & Klinge, 2022, pp. 238–239]]
+> 在德国教育学家安德烈亚斯·格鲁施卡（Andreas Gruschka）于 2019 年提出的框架中，[[Instructional Design|教学设计]]是由教学论（Didaktik）、教化（[[Bildung]]） 与规范教育（Erziehung）三者共同构成的整合性星座（Integrated case of constellation）。教学论在此指教师决定哪部分知识在什么时间点、以什么数量以及如何向学生呈现的具体安排方式。[[Argument_Jornitz_2022_Bildung_algorithmic|Jornitz & Klinge, 2022, pp. 238–239]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 该概念指向对知识内容的教学性转化，强调课程内容的选择必须服务于教化目的，帮助个体形成批判自治的人格。
@@ -164,10 +176,10 @@ updated: 2026-12-06
 > **克制型教学与内容意义的生成性相遇** 斯特凡·霍普曼（[[Argument_Hopmann_2007_EERJ|Hopmann, 2007]]）论证，教学论各学派共同秉持[[Restrained Teaching|克制型教学]]（Restrained Teaching）原则。教学行动的核心专业判断体现于区分客观教学内容（Inhalt）与教育性内涵（Gehalt），通过审慎节制外部干预，在具体课堂相遇中为学生个体精神的世界性敞开提供可能。评价教学质量的准绳是教育意义的动态生成，而非标准化测试所测查的封闭掌握度。[[Argument_Hopmann_2007_EERJ|(Hopmann, 2007, pp. 115–117)]]
 
 > [!claim] [[Hans-Joachim von Olberg|von Olberg, H.-J.]]
-> **一般教学论的四层知识整合与循证教学论的方面局限** 汉斯-约阿希姆·冯·奥尔贝格（[[Hans-Joachim von Olberg]]）将教学论界定为研究“教的条件下的学习”的多层级知识形态。对照弗里德里希·W. 克朗（Friedrich W. Kron）2008 年的教学论五级范围谱系，以[[John Hattie|约翰·哈蒂]]（John Hattie）、罗伯特·J. 马扎诺（[[Robert Marzano|Robert J. Marzano]]）与[[Geoff Petty|杰夫·佩蒂]]（Geoff Petty）为代表的[[Evidence-Based Teaching|循证教学]]仅对应“学习过程调控理论”与“心理教学理论应用”两个较窄层级，且在目标论证、学校制度情境及课程内容关联上存在结构缺口，因此只构成一种单向度的方面教学论（Aspekt-Didaktik）。健全的专业教学要求教师在职业成长中将日常知识（Alltagswissen）、职业规则知识（Berufswissen）与系统科学知识（Wissenschaftliches Wissen）整合为专业知识（Professionswissen）。[[Argument_VonOlberg_2014_GeneralDidactics|(von Olberg, 2014, pp. 51, 61–65)]]
+> **一般教学论的四层[[Knowledge Integration|知识整合]]与[[Evidence-Based Teaching|循证教学论]]的方面局限** 汉斯-约阿希姆·冯·奥尔贝格（[[Hans-Joachim von Olberg]]）将教学论界定为研究“教的条件下的学习”的多层级知识形态。对照弗里德里希·W. 克朗（Friedrich W. Kron）2008 年的教学论五级范围谱系，以[[John Hattie|约翰·哈蒂]]（John Hattie）、罗伯特·J. 马扎诺（[[Robert Marzano|Robert J. Marzano]]）与[[Geoff Petty|杰夫·佩蒂]]（Geoff Petty）为代表的[[Evidence-Based Teaching|循证教学]]仅对应“学习过程调控理论”与“心理教学理论应用”两个较窄层级，且在目标论证、学校制度情境及课程内容关联上存在结构缺口，因此只构成一种单向度的方面教学论（Aspekt-Didaktik）。健全的专业教学要求教师在职业成长中将日常知识（Alltagswissen）、职业规则知识（Berufswissen）与系统科学知识（Wissenschaftliches Wissen）整合为专业知识（Professionswissen）。[[Argument_VonOlberg_2014_GeneralDidactics|(von Olberg, 2014, pp. 51, 61–65)]]
 
 > [!claim] [[Hilbert Meyer|Meyer, H.]]
-> **以教育理论论证脉络与反思性实践重塑实证数据的教学论归属** 希尔伯特·迈耶（[[Hilbert Meyer]]）指出，哈蒂作为“收集者”汇总了 150 余项教学变量却缺少教育理论（bildungstheoretisch）上层建构，无法从实证测得的现状（Sein）直接推导出规范性的教学应然（Sollen）。要将实证发现转化为课堂行动，必须引入德语一般教学论作为“反思性实践”（Westbury et al., 2000）的传统资源，包括借助[[Wolfgang Klafki|克拉夫基]] 1959 年的教学分析（Didaktische Analyse）追问内容结构、范例意义与当下及未来关切，借鉴卡特曼（Ulrich Kattmann）团队的教育重构模型（Modell der Didaktischen Rekonstruktion；Duit et al., 2012）通过受方法控制的建设性解释转化实证结论，并依托一般教学论补齐民主教育与师生关系方面的理论空白。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, pp. 117–118, 121, 128)]]
+> **以教育理论论证脉络与[[Reflexivity|反思性]]实践重塑实证数据的教学论归属** 希尔伯特·迈耶（[[Hilbert Meyer]]）指出，哈蒂作为“收集者”汇总了 150 余项教学变量却缺少教育理论（bildungstheoretisch）上层建构，无法从实证测得的现状（Sein）直接推导出规范性的教学应然（Sollen）。要将实证发现转化为课堂行动，必须引入德语一般教学论作为“反思性实践”（Westbury et al., 2000）的传统资源，包括借助克拉夫基 1959 年的教学分析（Didaktische Analyse）追问内容结构、范例意义与当下及未来关切，借鉴卡特曼（Ulrich Kattmann）团队的教育重构模型（Modell der Didaktischen Rekonstruktion；Duit et al., 2012）通过受方法控制的建设性解释转化实证结论，并依托一般教学论补齐[[Democratic Education|民主教育]]与[[Student-Teacher Relationship|师生关系]]方面的理论空白。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, pp. 117–118, 121, 128)]]
 
 ---
 
@@ -175,7 +187,7 @@ updated: 2026-12-06
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
 > | **课程内容选择的教化正当性** | 关注知识选择的本体论深度与时代关切度，确立学科深度的正当性 | 批判原子化技能课程，指导跨学科现象本位设计 | 莉萨·维拉汉; 沃尔夫冈·克拉夫基; 埃瓦尔德·特哈特; 托马斯·奥斯特鲁普·罗默 |
-> | **教学判断与行动机制的分野** | 关注教师在规训/生成、内容/教化/规范之间的复杂[[Professional Judgment\|专业判断]] | 剖析数字化背景下的绩效主义、双向监控以及标准化教学评估 | 安德烈亚斯·格鲁施卡; 比尔吉特·沙法尔; 莉莉-安·沃尔夫; 埃瓦尔德·特哈特; 斯特凡·霍普曼; 汉斯-约阿希姆·冯·奥尔贝格; 希尔伯特·迈耶 |
+> | **教学判断与行动机制的分野** | 关注教师在规训/生成、内容/教化/规范之间的复杂[[Professional Judgment\|专业判断]] | 剖析数字化背景下的绩效主义、双向监控以及标准化教学评估 | 安德烈亚斯·格鲁施卡; 比尔吉特·沙法尔; 莉莉-安·[[Christian Wolff\|沃尔夫]]; 埃瓦尔德·特哈特; 斯特凡·霍普曼; 汉斯-约阿希姆·冯·奥尔贝格; 希尔伯特·迈耶 |
 
 ---
 
@@ -189,7 +201,7 @@ updated: 2026-12-06
 > - **20世纪末 — 批判建设性教学论转向** 克拉夫基提出[[Epochal Key Problems|时代关键问题]]假说，旨在通过重组课程结构，使教育直面社会的全球性正义与危机。
 > - **2006年 — 后 [[PISA]] 实证转型与普通教学论危机** [[Alexander Oettl|厄特尔]]（[[Argument_Ertl_2006_ORE|Ertl, 2006]]）系统剖析德意志教学大纲与教学论传统的历史遭遇：传统大纲深受实质教学论影响，将教学分析置于核心并坚守评价不进课程的传统信念；PISA 震荡后国家推行产出导向胜任力标准，引发教育科学界普通教学论与[[Empirische Unterrichtsforschung|实证教学研究]]的学科[[Paradigm|范式]]冲突与基层备课真空（pp. 623–624, 627–629）。
 > - **2007年 — 霍普曼提炼克制型教学共同核心** 霍普曼系统考掘欧陆教学论的共同基石为克制型教学，从内容与意义差异及教与学自主性视阈，批判能力本位测试对教学法自由与教化追求的制度瓦解。[[Argument_Hopmann_2007_EERJ|(Hopmann, 2007, pp. 109, 118–121)]]
-> - **2014年 — 德语区学科教学论对话与“圣杯神话”去魅** 特哈特主持编撰《讨论中的哈蒂研究》（[[Argument_Terhart_2014_HolyGrail|Terhart, 2014]]），厘清建构主义属于认知理论而非放任教学模式，从过程-结果范式的[[Streetlight Effect|路灯效应]]批判标准化测验对道德判断、审美陶冶与文化反思等教学论核心维度的遮蔽，将巨型综合定性为启发教学反思的经验矿藏。
+> - **2014年 — 德语区[[Subject Didactics|学科教学论]]对话与“圣杯神话”去魅** 特哈特主持编撰《讨论中的哈蒂研究》（[[Argument_Terhart_2014_HolyGrail|Terhart, 2014]]），厘清[[Constructivist Paradigm|建构主义]]属于认知理论而非放任教学模式，从[[Process-Product Paradigm|过程-结果范式]]的[[Streetlight Effect|路灯效应]]批判标准化测验对道德判断、审美陶冶与文化反思等教学论核心维度的遮蔽，将巨型综合定性为启发教学反思的经验矿藏。
 > - **2014年 — 循证教学的“方面教学论”定性与知识层级批判** 冯·奥尔贝格（[[Argument_VonOlberg_2014_GeneralDidactics|von Olberg, 2014]]）将英美[[Evidence-Based Teaching|循证教学]]纳入跨大西洋教学论对话史，指出其虽对应克朗五级分类中的学习过程调控层级，但因缺少目标论证、学校理论与课程内容关联而难以成为完整的一般教学论，并提出四层教学知识整合框架。
 > - **2014年 — 一般教学论论证脉络、教育重构与个人教学论整合** [[Hilbert Meyer|希尔伯特·迈耶]]（[[Argument_Meyer_2014_InterpretingData|Meyer, 2014]]）强调[[Visible Learning|可见的学习]]缺少内容结构化、民主教育与师生关系理论阐明，主张引入“作为反思性实践的教学论”（Westbury et al., 2000）、克拉夫基教学分析与教育重构模型（Duit et al., 2012）建设性转译实证发现，并在师资专业化中经由发展任务（Hericks, 2006）培育“个人教学论”。
 > - **2014年 — 芬兰跨学科课程改革的理论整合** 教学论传统的时代危机意识与[[Phenomenon-Based Learning|现象本位学习]]取向融合，成为芬兰核心课程政策的哲学底色。[[Argument_Schaffar_2024_CogentEdu|Schaffar & Wolff, 2024, p. 7]]
@@ -202,7 +214,7 @@ updated: 2026-12-06
 > > [!axis] 精英保守工具与社会政治解放之争
 > > 教学论在历史实践中常被批评容易沦为强化国家民族认同和维持精英阶级排他性的保守控制工具。但克拉夫基论证，经典的教学论与教化传统在本质上具有激进的社会政治解放性，旨在通过重组课程结构，推动人与人之间的正义、自由与共同责任。[[Argument_Schaffar_2024_CogentEdu|Schaffar & Wolff, 2024, p. 6]]
 >
-> > [!axis] 国家课程意识形态的简化风险
+> > [!axis] 国家[[Curriculum Ideologies|课程意识形态]]的简化风险
 > > 教学论若被简化为国家课程意识形态的传递工具，其设计的知识结构易流于精英保守主义，削弱其本应具备的个体解放与自我实现功能。
 >
 > > [!axis] 实质教学论反思与形式化效能技术主义之争
@@ -224,7 +236,7 @@ updated: 2026-12-06
 > | [[Didactic Analysis]] | 概念 | 克拉夫基确立的课程内容选材与备课核心框架，以内容结构与范例性审查回应目标本位盲区。 |
 > | [[Disciplina and Doctrina]] | 概念 | 构成教学论史中规训控制与探究生成良性张力的[[Central Phenomenon\|核心范畴]]对。 |
 > | [[Epochal Key Problems]] | 概念 | 克拉夫基批判建设性教学论组织跨学科课程与面对未知时代危机的核心组织主轴。 |
-> | [[Evidence-Based Teaching]] | 概念 | 源自英美效应量研究的课堂设计取向，在一般教学论谱系中因三重结构缺口而被定性为方面教学论。 |
+> | [[Evidence-Based Teaching]] | 概念 | 源自英美效应量研究的[[Lesson Design\|课堂设计]]取向，在一般教学论谱系中因三重结构缺口而被定性为方面教学论。 |
 > | [[Instructional Design]] | 概念 | 英语世界以学习心理学为根基的教学设计传统，在跨大西洋教育学史中与教学论构成并行对话关系。 |
 > | [[Phenomenon-Based Learning]] | 概念 | 芬兰跨学科核心课程将欧洲教学论传统转化为现代探究教学的实践形态。 |
 > | [[Professional Judgment]] | 概念 | 教学论视域下教师协调内容转化、教化目标与规范要求的核心专业品格。 |
