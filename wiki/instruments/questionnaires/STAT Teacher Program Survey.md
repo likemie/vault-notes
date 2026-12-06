@@ -11,7 +11,7 @@ instrument_related_stars: "☆"
 instrument_related_color: "#fef3c7"
 part_of: ""
 developers:
-  - "Baltimore County Public Schools"
+  - "巴尔的摩郡公立学校（Baltimore County Public Schools）"
 original_year: ""
 languages:
   - en

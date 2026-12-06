@@ -138,7 +138,7 @@ related_facts:
 confidence: high
 status: active
 created: 2026-06-08
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 ---
@@ -408,3 +408,4 @@ updated: 2026-12-06
 > - [[Argument_Grek_2009_JEdPolicy|Grek (2009)]] — 比较英格兰、苏格兰、德国与芬兰对 OECD PISA 测评结果的相异反应，阐明统一跨国量化等值尺度无法消解国家历史制度文化与政策行动的深层异质性（pp. 28–29）。
 > - [[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|Pasias and Roussakis (2009)]] — 阐明[[EU|欧盟]]成员国间历史文化传统的深层异质性如何导致[[Open Method of Coordination|开放协调法]]指标在落地时遭遇在地诠释分歧与执行赤字（pp. 491–492）。
 > - [[Argument_Berliner_2002_ER|Berliner (2002)]] — 援引[[Follow-Through Study|跟进研究]]（项目内方差大于项目间方差）与赫尔姆克 93 班评价焦虑研究（相关系数 −0.80 至 +0.45），论证均值结论对课堂异质性的遮蔽。
+> - [[Argument_Cowen_2015_CHESS|Cowen et al. (2015, pp. 5–6, 15–16)]] — 指出同一干预在不同亚群间可能呈现从正向到负向的相反效果，并批评 EEF 工具包仅报告平均效应量而缺乏离散度指标。

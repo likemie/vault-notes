@@ -2405,6 +2405,18 @@
     {
       "sentence": "**跨学科研究旨趣格局** 教学与教师工作分别在哲学、教育科学、教学与学习心理学、微社会学、语言学及各领域学科教学论中得到考察，分别追踪哲学与分析理论旨趣（Breidenstein, 2010; Bühler et al., 2010; Gellert & Sertl, 2012; Meseth et al., 2011; Pazzini et al., 2010; Koller et al., 2012; Geier & Pollmanns, 2016; Trautmann, 2016）、量化/质性/混合的经验分析旨趣，以及在纯粹教学理论中较为少见的实践建构旨趣，三者均为一般教学论的合法认知来源。",
       "target": "wiki/concepts/educational-psychology/Cognitive Source.md"
+    },
+    {
+      "sentence": "德语区一般教学论的边缘化源于深层且持续的结构性约束：对内，“一般性”宣称被学校场域与学科教学论的独立运动所挤压；对外，它与教学心理学陷入“陌生的姐妹”式互相指责，并在国际教育研究版图中失去昔日的输出典范地位（pp.",
+      "target": "wiki/concepts/sociology-of-education/Champ.md"
+    },
+    {
+      "sentence": "德语区一般教学论的边缘化源于深层且持续的结构性约束：对内，“一般性”宣称被学校场域与学科教学论的独立运动所挤压；对外，它与教学心理学陷入“陌生的姐妹”式互相指责，并在国际教育研究版图中失去昔日的输出典范地位（pp.",
+      "target": "wiki/concepts/higher-education/International Education.md"
+    },
+    {
+      "sentence": "学习心理学导向的教与学研究与学科教学论紧密结合，对一般教学论构成强劲挑战；部分学科教学论学者主张从各门具体学科出发提炼共性，自下而上建构“一般学科教学论”（Allgemeine Fachdidaktik）（Terhart, 2010; Bayrhuber et al., 2011; Bayrhuber et al., 2017; Geiss et al., 2016），这一动向与法语学界推进的比较教学论（didactique comparative）（Hudson & Meyer, 2011; Ligozat & Leutenegger, 2012; Ligozat et al., 2015）形成呼应。",
+      "target": "wiki/concepts/comparative-education/Comparative Pedagogy.md"
     }
   ],
   "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Zhang_2022_EPR.md": [
@@ -2421,6 +2433,14 @@
     {
       "sentence": "**张力** 集中化证据清算中心（Educational Evidence Clearinghouses）提供的跨样本平均效应量（在某处有效）与学校高度异质化的社会经济情境（对我们有效）之间存在因果推断鸿沟，而严格实施忠实度与情境化调适（项目忠实性与适应）在实践中形成持续张力（pp.",
       "target": "wiki/concepts/economics/Social Economy.md"
+    },
+    {
+      "sentence": "在英国，EEF 教学与学习工具包（由杜伦大学学者开发）免费整合了逾 5,500 项教育研究摘要，但在结构呈现与实用转化上仍存在显性与隐性落差（pp.",
+      "target": "wiki/concepts/academic-writing/Abstract.md"
+    },
+    {
+      "sentence": "访谈显示学校极少原封不动地执行证据本位方案，新研究证据以不可预测的方式与既有知识和实践互动，教师通过校内治理辩论、创造性迁移、本地社会经济条件权衡及回溯原始理论来转化证据（pp.",
+      "target": "wiki/concepts/competency-and-assessment/Creativity.md"
     }
   ]
 }

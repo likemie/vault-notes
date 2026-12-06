@@ -104,7 +104,7 @@ related_instruments:
 confidence: high
 status: active
 created: 2026-06-08
-updated: 2026-12-05
+updated: 2026-12-07
 ---
 
 > [!def] Homework
@@ -426,4 +426,5 @@ updated: 2026-12-05
 > - [[Argument_Koller_2014_WhatWorks|Köller (2014)]] — 审读哈蒂家庭作业效应量（$d = 0.29$），结合 Trautwein et al. 德国本土纵向追踪，确立作业促学必须遵循高频次、适度题量与教师课内严格跟进检查原则（pp. 31, 34）。
 > - [[Argument_Pant_2014_VisibleEvidence|Pant (2014)]] — 对比 Cooper et al. (2006) 双变量元分析与 Trautwein et al. (2009) 多层纵向分析，揭示瑞士学校类型混淆与先前成绩控制后的效应反转（pp. 138–139）。
 > - [[Argument_Beywl_Zierer_2014_TranslationAndRevision|Beywl and Zierer (2014)]] — 反驳据哈蒂排名（第 88 位，$d = 0.29$）取消作业的快餐式误读，强调弱正向性质、高中高增益及低年级自我调节等非认知价值（pp. 152–153）。
+> - [[Argument_Cowen_2015_CHESS|Cowen et al. (2015, pp. 22–23, 25)]] — 结合英国学校访谈指出，当学生缺乏安全安静的家庭学习空间时，校方对高评级的家庭作业干预持审慎态度，或以课后作业俱乐部作为功能替代（亦引述 Cartwright & Cowen, 2014）。
 

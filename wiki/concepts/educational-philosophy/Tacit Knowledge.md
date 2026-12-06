@@ -86,7 +86,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-14
-updated: 2026-12-03
+updated: 2026-12-07
 ---
 
 ---
@@ -228,3 +228,4 @@ updated: 2026-12-03
 > - [[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|Rizvi and Lingard (2009, pp. 445–447)]] — 阐释[[Knowledge-Based Economy|知识经济]]如何依托默会知识与编码知识的二分，将全球教育目标重塑为实用技能与[[Lifelong Learning|终身学习]]能力。
 > - [[Argument_Chou_Demiryol_2024_HE|Chou and Demiryol (2024, p. 1697)]] — 在跨国高等教育与[[Knowledge Diplomacy|知识外交]]分析中，揭示非正式网络规范与制度性隐性知识在全球[[Knowledge Power|知识权力]]配置与跨国政策动员中的关键中介作用。
 > - [[Argument_Barrenechea_2023_JEC|Barrenechea et al. (2023)]] — 结合威尔士教育改革案例，阐明专业学习社群依托同行反思与相互监督实现默会知识共享，从而稳步改善一线教学实践（p. 5）。
+> - [[Argument_Cowen_2015_CHESS|Cowen et al. (2015, p. 7)]] — 援引 145 项循证政策实施研究指出，逾三分之一的研究强调地方数据与默会知识等非正式证据在政策落地中的作用。
