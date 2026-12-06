@@ -1,8 +1,8 @@
 {
   "recentFiles": [
     {
-      "basename": "Argument_Forestier_2017_Compare",
-      "path": "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
+      "basename": "Composite Reliability",
+      "path": "wiki/methods/quantitative/Composite Reliability.md"
     },
     {
       "basename": "Complier Average Causal Effect",
@@ -11,6 +11,10 @@
     {
       "basename": "Common Language Effect Size",
       "path": "wiki/methods/quantitative/Common Language Effect Size.md"
+    },
+    {
+      "basename": "Argument_Forestier_2017_Compare",
+      "path": "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
     },
     {
       "basename": "Combined Weighting AHP-EWM",
@@ -195,10 +199,6 @@
     {
       "basename": "Complete Organisation",
       "path": "wiki/concepts/higher-education/Complete Organisation.md"
-    },
-    {
-      "basename": "Argument_VanderKloet_Campisi_2023_JHEPM",
-      "path": "wiki/arguments/journal-articles/Journal of Higher Education Policy and Management/Argument_VanderKloet_Campisi_2023_JHEPM.md"
     }
   ],
   "omittedPaths": [],

@@ -2358,5 +2358,15 @@
       "sentence": "**2018 — 与微观引文动力学结合推导长程累积影响力** 刘路等将爆发期双状态模型与 WSB 引文动力学模型结合，推导出个体学术影响力长程演化的闭式解析解 $g(t) = g_0(t) + \\Delta g(t)$，证实爆发期增量贡献项 $\\Delta g(t)$ 解释了个体之间生涯累积影响力的绝大部分方差。",
       "target": "wiki/concepts/science-policy/Career Collective Impact.md"
     }
+  ],
+  "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md": [
+    {
+      "sentence": "挪威据此建立模仿 PISA 分类的高利害国家测试与新课程，私立学校、自由择校与私营测试咨询随之扩张 (Møller & Skedsmo, 2013)。",
+      "target": "wiki/concepts/educational-philosophy/Mimesis.md"
+    },
+    {
+      "sentence": "哥本哈根大学生物医学统计教授斯文德·克莱纳（Svend Kreiner）论证，仅微调复杂统计模型中的部分参数，即可让丹麦的 PISA 排名在第 2 位与第 42 位之间大幅摆动，且官方仅以高度概括形式公开计算方法，阻碍了严谨的外部审计 (Kreiner & Christensen, 2013)。",
+      "target": "wiki/methods/qualitative/External Auditor.md"
+    }
   ]
 }

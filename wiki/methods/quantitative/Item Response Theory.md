@@ -191,6 +191,7 @@ updated: 2026-11-02
 > - **严苛的模型数学假设依赖** 单维性与局部独立性假设在真实复杂教学情境中常难以绝对满足；若题目间存在上下文阅读材料依赖或题组效应（Testlet Effects），会导致[[Standard Error\|标准误]]被严重低估。
 > - **大样本门槛与计算复杂度** 2PL 与 3PL 模型通常要求 500 至 1000 人以上的有效样本方能稳定收敛，研发与维护标定题库的财务与技术成本高昂。
 > - **认知过程的黑箱化简化** IRT 聚焦于终局性的作答对错概率，无法直接捕捉学生解题过程中的即时思维停顿、直觉顿悟或概念误区，需结合认知诊断模型（CDM）或眼动追踪等微观方法加以补充。
+- **跨国测评中的参数敏感性与透明度不足** 在 [[PISA]] 等采用题本旋转与 IRT 及拉什建模标定国家均分的大规模测评中，从原始作答到公开排名的统计路径高度复杂；微调统计模型参数即可使丹麦的 [[PISA]] 排名在第 2 位与第 42 位之间大幅摆动，而官方仅以高度概括形式公开计算方法，阻碍了严谨的独立外部核验。[[Argument_Sjøberg_2015_EJMSTE|(Sjøberg, 2015, pp. 121–122)]]
 
 ---
 
@@ -200,7 +201,7 @@ updated: 2026-11-02
 > |:-----|:-----|:-----|
 > | [[Classical Test Theory]] | 理论 | IRT 的前身与参照系，两者形成现代心理测量学的两大[[Paradigm\|范式]]对照。 |
 > | [[Rasch Measurement]] | 方法 | IRT 中最经典的一参数客观测验模型，强调模型支配数据的测量哲学。 |
-> | [[Computerized Adaptive Testing]] | 概念 | IRT 为自适应测评提供了[[Item Analysis\|题目难度]]与能力即时匹配的核心算法底座。 |
+> | [[Computerized Adaptive Testing]] | 概念 | IRT 为自适应测评提供了[[Item Analysis\|题目难度]]与能力即时匹配的核心算法基础。 |
 > | [[Item Analysis]] | 方法 | IRT 参数标定是高级题目分析的核心方法。 |
 > | [[Confirmatory Factor Analysis]] | 方法 | 用于检验 IRT 建模前置条件中的单维性假设。 |
 > | [[Commensuration]] | 概念 | IRT 是教育治理中将异质学生表现通约为一维连续量尺的技术机器。 |
@@ -211,4 +212,5 @@ updated: 2026-11-02
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch24\|Cohen et al. (2011)]] — 系统阐释 IRT 基本原理、潜在特质假设、题目属性与样本独立性、Rasch 模型及 CAT 算法。
-> - [[Argument_Hartong_2018_GSE\|Hartong (2018)]] — 追踪德国 [[Institute for Educational Quality Improvement\|IQB]] 如何运用 IRT 算法将 16 州异质考试转化为统一 5 级能力模型，并运营全国 [[Vergleichsarbeiten\|VERA]] 题库平台实现政策[[Topological Spatialisation\|拓扑重组]]。
+> - [[Argument_Hartong_2018_GSE|Hartong (2018)]] — 追踪德国 [[Institute for Educational Quality Improvement|IQB]] 如何运用 IRT 算法将 16 州异质考试转化为统一 5 级能力模型，并运营全国 [[Vergleichsarbeiten|VERA]] 题库平台实现政策[[Topological Spatialisation|拓扑重组]]。
+- [[Argument_Sjøberg_2015_EJMSTE|Sjøberg (2015)]] — 剖析 [[PISA]] 依赖题本旋转、IRT 与拉什建模生成国家排名时的模型参数敏感性（丹麦排名可从第 2 位摆动至第 42 位）及计算过程透明度不足问题（pp. 121–122）。

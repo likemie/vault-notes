@@ -114,7 +114,7 @@ related_arguments:
 confidence: high
 status: completed
 created: '2026-05-03'
-updated: 2026-12-02
+updated: 2026-12-06
 ---
 
 > [!def] Class Size
@@ -305,6 +305,7 @@ updated: 2026-12-02
 > [!critique] 外部批评与政策[[Alienation|异化]]
 > - **分析单元混淆与反向选择假象** 许多学校策略性地将学业落后生编入小班，造成观察数据中“小班成绩反而更差”的反向选择假象；约翰逊与简森指出，[[John Hattie|哈蒂]]从格拉斯元分析中提取出非原研究认定的 $d = 0.09$，反映出元分析二次引述中的语境漂移现象。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, pp. 31–33)]]
 > - **政府财政紧缩的选择性修辞** 新西兰财政部简报（[[Treasury Briefing on Student-Teacher Ratios]]）曾援引哈蒂“教师质量是最大校内影响变量”的论断，提议提高生师比以腾挪财政资金。奥尼尔尖锐指出该建议犯下多重[[Material Fallacies|实质谬误]]：故意忽略哈蒂关于“增加班级规模是灾难性糟糕政策”的警告，并且掩盖了新西兰生师比本已显著高于 [[OECD]] 均值的事实。[[Argument_ONeill_2012_NZJES|(O'Neill, 2012, pp. 153–159)]]
+> - **经合组织基于 PISA 数据的纯统计扩班建议** [[Argument_Sjøberg_2015_EJMSTE|Sjøberg (2015)]] 指出，国际学生评估项目（[[PISA]]）成绩与班级及学校规模呈微弱负相关，经合组织在 2008 年挪威经济调查中据此提出扩大班额与合并小校以提高成本效益的建议（OECD, 2008）；此类纯统计推算完全忽视地理人口分布以及区域与社会政策需求。
 > - **[[Socioeconomic Status|阶级盲教学思维]]的技术遮蔽** 尼尔森与克利特默勒强调，哈蒂将社会阶层变量排除在[[Moderator Analysis|调节效应分析]]之外，构建了一套假定所有学生均质化的纯技术方案，在客观上掩盖了贫困儿童在结构性劣势下的真实学习困难。[[Argument_Nielsen_2021_NordPsych|(Nielsen & Klitmøller, 2021a, pp. 6–7)]]
 
 > [!warning|limits] 适用局限
@@ -324,13 +325,13 @@ updated: 2026-12-02
 > > [!metax-ma]- 9 项
 > > | ref | var | k | n | m | d | e |
 > > | --- | --- | --- | --- | --- | --- | --- |
-> > | Glass & Smith (1979) | Class size | 77 | 520,899 | 725 | 0.09 |  |
+> > | Glass and Smith (1979) | Class size | 77 | 520,899 | 725 | 0.09 |  |
 > > | McGiverin et al. (1989) | Class size | 10 | NA | 24 | 0.34 |  |
 > > | Goldstein et al. (2000) | Class size | 9 | 29,440 | 36 | 0.20 |  |
 > > | Bowne et al. (2017) | Class size in early childhood | 38 | NA | 328 | 0.31 |  |
-> > | Leuven & Oosterbeek (2018) | Reducing class size by 10 | 16 | NA | 16 | 0.10 |  |
+> > | Leuven and Oosterbeek (2018) | Reducing class size by 10 | 16 | NA | 16 | 0.10 |  |
 > > | Filges et al. (2018) | Class size | 6 | NA | 9 | 0.11 |  |
-> > | Shin & Chung (2009) | Class size | 17 | NA | 17 | 0.20 |  |
+> > | Shin and Chung (2009) | Class size | 17 | NA | 17 | 0.20 |  |
 > > | Dalgaard et al. (2022) | Class size in early childhood | 3 | 14,625 | 12 | -0.04 |  |
 > > | Opatrny et al. (2023) | Class size | 62 | NA | 1,767 | 0.08 |  |
 
@@ -519,6 +520,7 @@ updated: 2026-12-02
 > - [[Argument_Rolff_2014_SchoolStructure|Rolff (2014)]] — 指出哈蒂的班级规模研究排除 25 人以上大班，并援引 STAR 证实早期长期小班对弱势学生及课堂互动氛围的促进作用（pp. 72–73）。
 > - [[Argument_Meyer_2014_InterpretingData|Meyer (2014)]] — 转述哈蒂 2013 年奥尔登堡演讲对小班低效应（$d = 0.21$）的现场解释，揭示大班惯性教师在 25 人缩减至 15 人后反而讲得更多，论证现状值不代表缩班潜能（p. 123）。
 > - [[Argument_Zierer_2015_KAS|Zierer (2015)]] — 印证德语区本土研究与哈蒂 $d = 0.21$ 一致，指出缩班未自动改变教师反馈与对话行为，同时警示既不能否定微弱正效应，也不能反推扩大班额（p. 21）。
+> - [[Argument_Sjøberg_2015_EJMSTE|Sjøberg (2015)]] — 批判经合组织依据 PISA 微弱负相关向挪威提出扩班并校的纯统计成本效益建议，指出其忽视地理人口分布与区域社会政策。
 > - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch17|Cohen et al. (2011, Ch. 17)]] — 详尽解析 Glass & Smith 开拓性元分析案例，阐释控制质量如何系统性重塑班级规模效应曲线的形态与斜率。
 > - [[Argument_WorldBank_2019_Teach|World Bank Group (2019)]] — 全球[[Classroom Observation|课堂观察]]手册 Teach，在发展中国家超 1,000 间小学计量模型中确立控制班级规模后微观实践的增值预测力，并指出 60–100 人超大班额对时间快照测量的挑战。
 > - [[Argument_Pellegrini_2021_ECNUROE|Pellegrini and Vivanet (2021)]] — 综合 Campbell 协作网多项元分析，基于法国缩班政策论证缩减班额的高成本与有限边际收益。

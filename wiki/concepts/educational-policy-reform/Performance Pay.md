@@ -81,7 +81,9 @@ related_instruments:
 confidence: high
 status: completed
 created: '2026-05-03'
-updated: 2026-11-19
+updated: 2026-12-06
+---
+
 ---
 
 > [!def] Performance Pay
@@ -333,7 +335,24 @@ updated: 2026-11-19
 
 ---
 
-> [!evidence-grid-a] 相关研究索引
+> [!entry-map] 条目关联
+>
+> | 条目 | 类型 | 关系 |
+> |:-----|:-----|:-----|
+> | [[New Public Management]] | 概念 | 绩效工资是新公共管理将市场激励与产出问责引入教师薪酬分配的代表工具。 |
+> | [[Intrinsic vs Extrinsic Motivation]] | 概念 | 揭示外部金钱刺激对教师内在专业自尊与利他动机的挤出与伦理排异机制。 |
+> | [[Mediatised Governance]] | 概念 | 剖析政治精英借助媒介与遗漏话语将跨国评估裁剪为绩效工资改革依据的机制。 |
+> | [[Professional Capital]] | 概念 | 强调信任、协作与同行互助的系统改进路径，与个体竞争性绩效奖金形成对立。 |
+> | [[Human Capital Theory]] | 理论 | 为将教师劳动视作可由外在经济激励驱动的产出函数提供经济学假设基础。 |
+> | [[Randomised Controlled Trials]] | 方法 | 英格兰 ICR 现场随机化奖金试验在招募阶段因伦理抵制流产，划定实验应用边界。 |
+> | [[Assessment Tools for Teaching and Learning]] | 测量工具 | 新西兰测评工具 asTTle 在政策争议中被指责异化为衡量教师绩效的行政监控手段。 |
+> | [[Incentivised Pay and Coaching Trial]] | 事实 / 项目 | 英国教育捐赠基金会资助的教师奖金随机试验，因教师工会抵制与招募不足终止。 |
+> | [[The Scott Report]] | 事实 / 政策 | 新西兰 1986 年议会报告，承认教师绩效测量极其复杂并搁置早期功绩工资方案。 |
+> | [[John Hattie]] | 人物 | 支持审慎探索专业水平差异付酬，但在新西兰因政策咨询与 asTTle 争议卷入绩效工资论战。 |
+
+---
+
+> [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Snook_2009_NZJES\|Snook et al. (2009)]] — 从 [[Visible Learning\|可见的学习]] [[Theoretical Perspective\|理论视角]]出发，系统批判绩效工资对学校休息室[[Peer-Supported Learning|同伴文化]]、容错反思与教学协作生态的破坏。
 > - [[Argument_Hattie_2010_NZJES\|Hattie (2010)]] — 澄清其对于教师表现评价的学理立场，指出专业水平报酬探索的正当性，同时承认客观测量工具开发的极端复杂性。
 > - [[Argument_Terhart_2011_JCS\|Terhart (2011)]] — 评析新西兰依据可见学习推行绩效工资与 [[Assessment Tools for Teaching and Learning|asTTle]] 行政化监控引发的政策争议，揭示技术官僚问责对教师专业文化的制度冲击。
