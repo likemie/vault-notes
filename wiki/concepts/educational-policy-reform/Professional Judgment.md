@@ -129,7 +129,7 @@ related_instruments:
 confidence: high
 status: completed
 created: 2026-05-03
-updated: 2026-12-03
+updated: 2026-12-07
 ---
 
 ---
@@ -189,6 +189,7 @@ updated: 2026-12-03
 > 3. **宏观课程标准研制中的实证补位与可行性审查** 在美国州[[Common Core State Standards|共同核心标准]]（CCSS）研制中，面对高中数学高阶内容与文本复杂度等缺乏因果实证的领域，起草组依托菲尔·达罗（Phil Daro）、威廉·麦卡勒姆（William McCallum）与贾森·津巴（Jason Zimba）等数学家的学科逻辑演绎确定[[Epistemic Ascent|概念进阶]]，并由全美教师联合会（[[American Federation of Teachers]], AFT）一线教师通过为期 2 天的逐条打印、剪贴并上墙比对进行实际教学可行性检验；最终 29 位跨学科验证委员会成员中有 25 位签名认可，其依据是对起草过程中系统审慎运用专业判断的同行互信，突破了每项标准必须依赖现成 [[Randomised Controlled Trials|RCT]] 数据的限制。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, pp. 14–16, 19)]]
 > 4. **高推论[[Classroom Observation|课堂观察]]中的全局质性综合与算法规避** 在[[Teach Classroom Observation Tool|世界银行课堂观察工具]] Teach（[[Argument_WorldBank_2019_Teach|World Bank Group, 2019]]）中，手册明确禁止通过离散行为指标的机械算术加权平均来推导 1 至 5 分的要素总分；评分者必须行使知情专业判断（Informed Professional Judgment），对照全局质性描述量规，权衡整个 15 分钟教学片段呈现的实质证据。同时，通过“4 天培训 + 现场试评 + 8/10 视频考核通过线”建立严格的观察员校准规程与偏误防御体系，揭示了在高推论教育测量中，专业判断在抵御算法自动化冲击的同时，直接构成了保障深层质性[[Evaluative Validity|评价效度]]与跨文化[[Inter-Rater Reliability|评分者间信度]]的核心枢纽。[[Argument_WorldBank_2019_Teach|(World Bank Group, 2019, pp. 17–19)]]
 > 5. **国家督导审计中践行智慧对制度裂隙的微观缝合** 在[[Swedish Schools Inspectorate|瑞典学校督察局]]的督导规程研制与质量审计闭门研讨中，面对抽象法条引发的技术官僚瘫痪与审计硬真理幻想，资深督导员将其默会经验注入评估指标，受邀学者则立足一线教师生存境遇与课程文本缺陷据理力争；各方通过行使未被官方正式承认的践行智慧（[[Embodied, Inscribed and Enacted Knowledge|enacted knowledge]]）与专业判断，有效缝合了自上而下量规与学校微观现实之间的制度裂隙。[[Argument_Segerholm_Lindgren_Novak_2022_SJER|(Segerholm et al., 2022, pp. 648, 650, 654)]]
+> 6. **英格兰中小学对工具包建议的情境反转与创造性迁移** 在英格兰 12 所学校的教师访谈中，高免费校餐比例学校依托弱势生源专项经费将工具包标为“高成本中等影响”的一对一辅导转化为核心策略，同时因学生缺乏安全家庭环境而审慎对待家庭作业；特殊教育学校教师则将工具包的学生反馈原则迁移至教师课堂录像同行反思。[[Argument_Cowen_2015_CHESS|(Cowen et al., 2015, pp. 19, 22–23)]]
 
 > [!logic-map]- 要素关系
 > ```mermaid
@@ -428,3 +429,4 @@ updated: 2026-12-03
 > - [[Argument_Verger_2019_Discourse|Verger et al. (2019)]] — 基于全球 158 篇[[Document|文献]]系统综述，揭示[[National Large-Scale Assessments|国家大规模评估]]与测验问责如何通过赋权测评官僚边缘化教师专业判断，并考察不同行政传统下教师维护专业自主权的抵制轨迹。
 > - [[Argument_Steiner-Khamsi_2024_UNESCO|Steiner-Khamsi, Faul, et al. (2024)]] — 跨领域对比公共卫生与教育的政策循证演进，剖析过度套用[[Clinical Trial|临床试验]]与单一[[Variable|变量]]因果阶梯对医师及教师专业判断的边缘化危害，论证实践者专业判断与复杂系统模型在证据转化中的不可替代性。
 > - [[Argument_Brugelmann_2014_LocalPractice|Brügelmann (2014)]] — 重溯循证医学临床专长、最佳证据与患者价值三维对等平衡模型，确立大样本统计指标仅能充当专业举证责任而非一刀切行政禁令，倡导确立教师即研究者与微观个案检验的实践探究主体地位（pp. 40, 45–47）。
+> - [[Argument_Cowen_2015_CHESS|Cowen et al. (2015)]] — 基于英格兰 12 校 22 位教师访谈，论证循证政策无法化约为标准操作指令，依赖教师结合本地校情与因果机制行使专业判断（pp. 10, 18–25, 35–36）。

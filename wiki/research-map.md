@@ -18,7 +18,7 @@ related_methods: []
     <a href="/bases/persons"><span>人物</span><strong>823</strong></a>
     <a href="/bases/theories"><span>理论</span><strong>332</strong></a>
     <a href="/bases/methods"><span>方法</span><strong>394</strong></a>
-    <a href="/bases/instruments"><span>测量工具</span><strong>84</strong></a>
+    <a href="/bases/instruments"><span>测量工具</span><strong>86</strong></a>
   </div>
 
   <div class="research-map-grid">

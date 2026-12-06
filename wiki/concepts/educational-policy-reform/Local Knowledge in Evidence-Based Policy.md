@@ -73,7 +73,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: '2026-05-01'
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 ---
@@ -87,7 +87,7 @@ updated: 2026-12-06
 > - **边界** 聚焦辅助证据落地与揭示实施机制的专业洞察，区别于脱离实证依据的个人盲目偏见或无反思的传统习惯。
 
 > [!citation-card] 本地知识作为[[Evidence-Informed Practice|证据知情实践]]的必要构成（[[Argument_Cowen_2015_CHESS|Cowen et al., 2015]]）
-> 本地知识对于培育和维系学校改进工作至关重要。此外，从业者知识能够通过赋予信息以实践意义并提出可行的行动方案，协助学校利用更具正式性[[Qualitative Research|质的研究]]证据。[[Argument_Cowen_2015_CHESS|(Cowen et al., 2015, p. 14)]]
+> 本地知识对于培育和维系学校改进工作至关重要。此外，从业者知识能够赋予信息以实践意义并提出可行的行动方案，协助学校更好地运用正式研究证据（Honig & Coburn, 2007, p. 601）。[[Argument_Cowen_2015_CHESS|(Cowen et al., 2015, p. 9)]]
 >
 > *Local knowledge... may be essential to growing and sustaining school improvement efforts. Furthermore, practitioner knowledge may help... use the more formal types of evidence... by giving meaning to information and suggesting viable courses of action.*
 
@@ -108,7 +108,7 @@ updated: 2026-12-06
 ---
 
 > [!feature] 本地知识的核心构成
-> - **情境诊断知能** 评估本土群体需求、[[Organizational Culture|组织文化]]、[[Home Environment|家庭环境]]与制度约束，确立政策干预要解决的真实痛点。[[Argument_Cowen_2015_CHESS|(Cowen et al., 2015, pp. 23–28)]]
+> - **情境诊断知能** 评估本土群体需求、[[Organizational Culture|组织文化]]、[[Home Environment|家庭环境]]与制度约束，确立政策干预要解决的真实痛点；例如高免费校餐比例学校依据生源专项经费与家庭学习环境反转一对一辅导和家庭作业的优先级，特教教师则需排查教室风扇噪音等感官干扰。[[Argument_Cowen_2015_CHESS|(Cowen et al., 2015, pp. 21–23)]]
 > - **证据转译与赋义能力** 将抽象的均值[[Effect Size|效应量]]或指南指引，结合本校师资水平、课程节奏与设备条件进行可行性解构。[[Argument_Wiliam_2019_ERE|(Wiliam, 2019, pp. 12–13)]]
 > - **实施约束与采购洞察** 掌握产品运维负荷、教师培训时间成本与社区接受度等隐藏实施[[Variable|变量]]，规避纸面有效但落地失败的风险。[[Argument_Ross_Morrison_2021_ECNUROE|(Ross & Morrison, 2021, pp. 120–121)]]
 > - **政策断层反思知能** 识别官方自上而下政策推论与学校日常运作之间的裂隙，为宏观政策调整提供底层实证反馈。[[Argument_Vavrus_2006_CICE|(Vavrus & Bartlett, 2006, p. 96)]]
@@ -200,7 +200,7 @@ updated: 2026-12-06
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Wiliam_2019_ERE|Wiliam (2019)]] — 引入哈耶克“特定时空环境知识”命题，论证地方知识是解答“在特定情境是否有效”的决定性依据（pp. 11–13）。
-> - [[Argument_Cowen_2015_CHESS|Cowen et al. (2015)]] — 结合实施研究综述，阐明从业者本地知识在学校改进政策落地与外部证据赋义中的必要支撑功能（pp. 12–14）。
+> - [[Argument_Cowen_2015_CHESS|Cowen et al. (2015)]] — 结合实施研究综述与英格兰 12 校 22 位教师访谈，阐明本地知识与家庭、感官等情境因素在学校改进政策落地中的支撑功能（pp. 9, 21–23）。
 > - [[Argument_Ross_Morrison_2021_ECNUROE|Ross and Morrison (2021)]] — 以学区数字化转型改革为案例，展现不同利益主体如何依托本地关切对形成性评价证据展开差[[Alienation|异化]]解读（pp. 120–123）。
 > - [[Argument_Vavrus_2006_CICE|Vavrus and Bartlett (2006)]] — 将基层本地知识置于与官方政策平等的认识论地位，揭示坦桑尼亚中等教育成本分担政策中修辞与实践的断层（pp. 96–97）。
 > - [[Argument_Berliner_2002_ER|Berliner (2002)]] — 以[[Follow-Through Study|跟进研究]]与校园日常互动网络说明庞大情境效应，论证教育科学高度依赖地方知识与质性探究，难以照搬物理科学的普适外推模式。

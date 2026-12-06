@@ -172,7 +172,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-06-17
-updated: 2026-11-15
+updated: 2026-12-07
 ---
 
 ---
@@ -516,4 +516,5 @@ updated: 2026-11-15
 > - [[Argument_Segerholm_Lindgren_Novak_2022_SJER|Segerholm et al. (2022)]] — 以[[Swedish Schools Inspectorate|瑞典学校督察局]]为个案，追踪研究如何被选择、转译为常规督导评估领域，在质量审计中被协商并于定稿前被重写，揭示组织权力与规程文本化。
 > - [[Argument_Steiner-Khamsi_2024_UNESCO|Steiner-Khamsi, Faul, et al. (2024)]] — 针对[[UN Sustainable Development Goals|可持续发展目标]] 4 提出产品型、关系型与系统型三条证据利用变革路径，借助公共卫生对照揭示研究与决策、全球与本土之间的双重反馈回路断裂，并确立区域枢纽治理架构。
 > - [[Argument_Campbell_2026_JPCC|Campbell et al. (2026)]] — 运用解释性政策分析（IPA）剖析经合组织、联合国教科文组织与世界银行官方政策文本，解构超国家证据使用话语的修辞隐喻、认知等级与个体化倾向，重构包容性证据生态模型。
+> - [[Argument_Cowen_2015_CHESS|Cowen et al. (2015)]] — 基于英格兰 12 校 22 位教师访谈，揭示研究证据在校园中被流动性重构的形态，以及课时挤压与外部督导对证据使用的制度性扭曲（pp. 18–20, 32–38）。
 

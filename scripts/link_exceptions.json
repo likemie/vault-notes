@@ -2393,6 +2393,34 @@
     {
       "sentence": "若暂且搁置局部细节并承认边界重叠，德语区关于一般教学论与教学理论的众多取向（包括经典教科书如 Jank & Meyer, 2002; Terhart, 2009; Kron et al., 2014; Porsch, 2015 及新近发展 Bohl & Zierer, 2013）可归整为三大范式；尽管三者对教学改善的态度截然不同，却均无法回避科学知识向日常教师实践转化的结构性张力（pp.",
       "target": "wiki/concepts/educational-psychology/Student Attitude.md"
+    },
+    {
+      "sentence": "**重叠区域与边缘立场** 三大范式的划分具有开放性，存在宽窄不一的交叠地带，以及处于三者边缘甚至之外的独立立场。",
+      "target": "wiki/concepts/educational-psychology/Open-Mindedness.md"
+    },
+    {
+      "sentence": "**学科整合前景的开放性** 面对教育学内部各分支的分化，“教育科学”（Bildungswissenschaften）一词最终能否充当整合各研究领域的统一框架，仍有待进一步观察（p.",
+      "target": "wiki/concepts/educational-psychology/Open-Mindedness.md"
+    },
+    {
+      "sentence": "**跨学科研究旨趣格局** 教学与教师工作分别在哲学、教育科学、教学与学习心理学、微社会学、语言学及各领域学科教学论中得到考察，分别追踪哲学与分析理论旨趣（Breidenstein, 2010; Bühler et al., 2010; Gellert & Sertl, 2012; Meseth et al., 2011; Pazzini et al., 2010; Koller et al., 2012; Geier & Pollmanns, 2016; Trautmann, 2016）、量化/质性/混合的经验分析旨趣，以及在纯粹教学理论中较为少见的实践建构旨趣，三者均为一般教学论的合法认知来源。",
+      "target": "wiki/concepts/educational-psychology/Cognitive Source.md"
+    }
+  ],
+  "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Zhang_2022_EPR.md": [
+    {
+      "sentence": "**项目设计** 儿童作为全球科学家（Kids as Global Scientists, KGS）项目以科学探究作为顶层教学框架，采用单组前测与后测对比，并辅以课堂观察和教师访谈记录教学过程。",
+      "target": "wiki/instruments/observation-tools/Framework for Teaching.md"
+    },
+    {
+      "sentence": "**Abrahams and Millar (2008)** 在实证观察中同样发现，倡导探究的课堂常常省略概念导入环节，教师误以为科学概念与观念会从调查活动本身自动涌现。",
+      "target": "wiki/concepts/educational-philosophy/Emergence.md"
+    }
+  ],
+  "wiki/arguments/reports-policy-documents/Argument_Cowen_2015_CHESS.md": [
+    {
+      "sentence": "**张力** 集中化证据清算中心（Educational Evidence Clearinghouses）提供的跨样本平均效应量（在某处有效）与学校高度异质化的社会经济情境（对我们有效）之间存在因果推断鸿沟，而严格实施忠实度与情境化调适（项目忠实性与适应）在实践中形成持续张力（pp.",
+      "target": "wiki/concepts/economics/Social Economy.md"
     }
   ]
 }

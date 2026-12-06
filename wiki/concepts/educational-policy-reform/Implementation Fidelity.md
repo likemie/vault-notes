@@ -84,7 +84,7 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-05-23'
-updated: 2026-11-25
+updated: 2026-12-07
 ---
 
 ---
@@ -232,7 +232,7 @@ updated: 2026-11-25
 > > 争论干预在推广时究竟应保持绝对原汁原味，还是允许基层教师根据具体学情进行适度改造。
 > >
 > > - **干预开发者与早期循证主义者** 强调对方案每个操作步骤的忠实执行，认为任何偏离都是降低干预纯洁性的“致命突变”（lethal mutation）。
-> > - **组织变革学者与质性评估者** 强调教育现场的高度[[Heterogeneity\|异质性]]，指出缺乏校本微调的刚性方案会导致一线排异反应，良性调试（benign adaptation）是干预扎根的生命线。[[Argument_Ross_Morrison_2021_ECNUROE\|(Ross & Morrison, 2021, pp. 111–113)]]
+> > - **组织变革学者与质性评估者** 强调教育现场的高度[[Heterogeneity\|异质性]]，指出缺乏校本微调的刚性方案会导致一线排异反应，良性调试（benign adaptation）是干预扎根的生命线；[[Argument_Cowen_2015_CHESS\|Cowen et al. (2015)]] 亦表明学校很少原封不动执行研究方案，往往依托“流动性”调适与支持因素替代实现本地落地（pp. 12–13, 35–36）。[[Argument_Ross_Morrison_2021_ECNUROE\|(Ross & Morrison, 2021, pp. 111–113)]]
 >
 > > [!axis] 统计功效大样本诉求 vs 现场实施保真度稀释的内在张力
 > > 争论评估设计是否应该为了降低最小可测[[Effect Size\|效应量]]（MDES）而无限制扩大入组学校数量。
@@ -263,3 +263,4 @@ updated: 2026-11-25
 > - [[Argument_Ross_Morrison_2021_ECNUROE\|Ross and Morrison (2021)]] — 针对美国学校教育技术采购与 [[Every Student Succeeds Act\|ESSA]] [[Evidence Standards\|证据标准]]的批判性分析，系统阐述了实施保真度、使用剂量、用户满意度与成本信息对解释因果成效不可或缺的实践价值。
 > - [[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald and Nevill (2021)]] — 系统梳理了英国[[Education Endowment Foundation\|教育捐赠基金会]]（EEF）在大规模学校现场试验中推进[[Implementation and Process Evaluation\|实施与过程评估]]（IPE）规范化的制度演进，深入剖析了规模化扩张引发的培训稀释、大样本功效诉求与现场保真度的张力，以及应对实施妥协的方法学规程。
 > - [[Argument_Brugelmann_2014_LocalPractice|Brügelmann (2014)]] — 从二阶元分析对实施遵循程度（Konzepttreue）的系统忽视切入，批判哈蒂数据体系将劣质低保真度操作造成的低效应错误归因于教学方法本身无效的方法论缺陷（p. 43）。
+> - [[Argument_Cowen_2015_CHESS|Cowen et al. (2015)]] — 结合加州缩班失败案例与英格兰 22 位教师访谈，揭示支持因素缺失时忠实执行的局限，提出以“流动性”替代机械忠实度（pp. 11–13, 24, 35–36）。

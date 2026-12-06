@@ -32609,6 +32609,15 @@
     ]
   },
   {
+    "title": "Observation of Active Student Instruction in Schools of the 21st Century",
+    "type": "instrument",
+    "path": "wiki/instruments/observation-tools/Observation of Active Student Instruction in Schools of the 21st Century.md",
+    "aliases": [
+      "21世纪学校主动学生教学观察工具",
+      "STAT课堂观察工具"
+    ]
+  },
+  {
     "title": "OPERA Classroom Observation Tool",
     "type": "instrument",
     "path": "wiki/instruments/observation-tools/OPERA Classroom Observation Tool.md",
@@ -32807,6 +32816,14 @@
       "Modified Epistemological Questionnaire",
       "中学生认识论问卷",
       "中学生认识论信念量表"
+    ]
+  },
+  {
+    "title": "STAT Teacher Program Survey",
+    "type": "instrument",
+    "path": "wiki/instruments/questionnaires/STAT Teacher Program Survey.md",
+    "aliases": [
+      "STAT教师项目调查问卷"
     ]
   },
   {

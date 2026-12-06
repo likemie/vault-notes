@@ -193,7 +193,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-05
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 ---
@@ -431,7 +431,7 @@ updated: 2026-12-06
 > - **底层转移模型与因果作用假设的理论化匮乏** 德语区及国际清算平台建设普遍将工作重心置于将实证[[Meta-analysis|元分析]]提炼为通俗简评，却普遍缺乏对底层转移模型、中介策略与因果作用假设（Wirkannahmen）的学术反省；且此类机构能否切实达成预期的实践改进目标，国际范围内的实证成效证据依然极度匮乏([[Argument_Manitius_vanHolt_2019_BzS|Manitius & van Holt, 2019, p. 10]])。
 > - **[[Construct Validity|构念效度]]危机** 清算中心评级高度依附于特定机构审查细则，“基于证据”缺乏跨平台的一致涵义，难以作为无偏的客观特质([[Argument_Wadhwa_2024_RER|Wadhwa et al., 2024, p. 26]])。
 > - **商业营销挪用与“自利操纵者”崛起** “证据知情”沦为商业教育科技企业与咨询机构推销产品的公关护身符，客观公正的中介面临被自利操纵者（Spinners）挤压排挤的危机([[Argument_Burns_Schuller_2022_BrokerageAgencies\|Burns & Schuller, 2022, p. 60]])。
-> - **实践采购信息缺失** 评级页面高度浓缩于抽象统计指标，未提供成本预算、教师培训负担与本地生源适配等实施关键信息([[Argument_Ross_Morrison_2021_ECNUROE\|Ross & Morrison, 2021, p. 121]])。
+> - **实践采购信息缺失** 评级页面高度浓缩于抽象统计指标，未提供成本预算、教师培训负担与本地生源适配等实施关键信息([[Argument_Ross_Morrison_2021_ECNUROE\|Ross & Morrison, 2021, p. 121]])；在英国 [[EEF Teaching and Learning Toolkit\|EEF 工具包]]的应用中，一线教师亦指出平台缺少效应量离散度、研究国别来源、非学业间接收益以及连接外部证据与本地情境的实施支持机制([[Argument_Cowen_2015_CHESS\|Cowen et al., 2015, pp. 14–17, 40]])。
 > - **算法规则削弱教师临床[[Professional Judgment\|专业判断]]** 借鉴循证医学危机镜鉴，警惕将教学拆解（Unbundling）为标准化离散任务和自动化提示，防止教师职业发生[[Cognitive Deskilling|去技能化]]（Deskilling；[[Argument_Burns_Schuller_2022_BrokerageAgencies\|Burns & Schuller, 2022, pp. 65–67]]）。
 
 > [!warning] 适用局限
@@ -468,5 +468,6 @@ updated: 2026-12-06
 > - [[Argument_Pellegrini_2021_ECNUROE\|Pellegrini and Vivanet (2021)]] — 考察英国[[Education Endowment Foundation\|教育捐赠基金会]]（EEF）及其工具箱在欧洲[[Evidence-Based Education\|循证教育]]治理中的制度化角色与转化机制。
 > - [[Argument_Hitchcock_2015_JBE\|Hitchcock et al. (2015)]] — 详细解析 WWC 在组间实验与[[Single-Subject Design\|单一被试设计]]（[[Single-Case Design\|SCD]]）中采用的[[Internal Validity\|内部效度]]门控规程与 5-3-20 证据综合门槛。
 > - [[Argument_Slavin_2019_EducPsychol\|Slavin (2019)]] — 从循证教育改革实践者视角，对[[What Works Clearinghouse\|WWC]]、[[Best Evidence Encyclopedia\|BEE]]、[[Evidence for ESSA]] 三大美国平台的目标受众、审查取向与更新响应周期作出功能性比较，并系统论证以 ESSA 强证据方案填充[[Response to Proven Instruction\|循证干预反应]]（RTPI）三层谱系的改革路径。
+> - [[Argument_Cowen_2015_CHESS|Cowen et al. (2015)]] — 结合英格兰 22 位教师访谈剖析 [[EEF Teaching and Learning Toolkit|EEF 工具包]]在效应方差、学生特征披露与本地实施指导上的信息缺口（pp. 14–17, 35–40）。
 
 ---

@@ -43,9 +43,9 @@ related_concepts:
   - "[[Student Motivation]]"
   - "[[Structured Teaching]]"
   - "[[Learning Gain]]"
-  - "[[Emergence]]"
   - "[[Development of Knowledge]]"
   - "[[Procedural Skill]]"
+  - "[[Emergence]]"
   - "[[Control of Variables Strategy]]"
 related_theories:
   - "[[Cognitive Load Theory]]"
@@ -62,8 +62,7 @@ related_methods:
   - "[[Experimental Research]]"
   - "[[Meta-analysis]]"
   - "[[Intervention Research]]"
-related_instruments:
-  - "[[Framework for Teaching]]"
+related_instruments: []
 related_persons: []
 related_facts:
   - "[[National Science Education Standards]]"
@@ -90,7 +89,7 @@ title: "Argument_Zhang_2022_EPR"
 argument_key: "Argument_Zhang_2022_EPR"
 argument_display_title: "There is an evidence crisis in science educational policy"
 argument_kind: "journal-article"
-argument_related_count: 51
+argument_related_count: 50
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -194,7 +193,7 @@ issuing_organization: ""
 > [!sub-claim] 1. 整体项目研究把多种资源捆绑在一起，证明不了探究教学本身有效
 
 > [!case] 典型案例一：KGS 项目（Songer et al., 2002）的无对照组前[[Pre-test and Post-test|后测]]设计
-> - **项目设计** 儿童作为全球科学家（Kids as Global Scientists, KGS）项目以科学探究作为顶层[[Framework for Teaching|教学框架]]，采用单组前测与后测对比，并辅以[[Classroom Observation|课堂观察]]和教师访谈记录教学过程。
+> - **项目设计** 儿童作为全球科学家（Kids as Global Scientists, KGS）项目以科学探究作为顶层教学框架，采用单组前测与后测对比，并辅以[[Classroom Observation|课堂观察]]和教师访谈记录教学过程。
 > - **研究发现** 参与学生在科学概念理解与探究技能上取得显著进步。
 > - **归因局限** 缺乏对照组的设计只能说明该综合项目整体有效，无法证明探究教学法优于传统讲授或其他策略；KGS 研究团队亦指出，该研究原本就无意比较 KGS 与其他干预或传统教学方法的优劣（Songer et al., 2002, p. 137）。
 
@@ -255,11 +254,11 @@ issuing_organization: ""
 
 > [!case] 课堂观察证据：教师刻意隐瞒概念与程序（Furtak, 2006; Abrahams & Millar, 2008）
 > - **Furtak (2006)** 在观察采用调查教学的科学课堂时发现，由于标准与政策报告长期回避直接讲授的作用，教师为了优先保证调查流程而故意向学生隐瞒核心概念与程序步骤。
-> - **Abrahams and Millar (2008)** 在实证观察中同样发现，倡导探究的课堂常常省略概念导入环节，教师误以为科学概念与观念会从调查活动本身自动[[Emergence|涌现]]。
+> - **Abrahams and Millar (2008)** 在实证观察中同样发现，倡导探究的课堂常常省略概念导入环节，教师误以为科学概念与观念会从调查活动本身自动涌现。
 
 > [!feature] 面向科学教育政策的三项核心主张
 > - **概念知识习得** 学生科学概念[[Development of Knowledge|知识的发展]]难以通过以探索性调查为主的活动达到最优效果。
-> - **[[Procedural Skill|程序技能]]教学** 特定科学领域的调查技能与方法不会在学生参与调查活动时自动涌现，而必须先经过显性直接教授，再在指导或开放情境中充分练习；对于标准所强调的跨学科通用问题解决技能，学生同样必须先掌握相应的概念与程序内容才能有效开展调查。
+> - **[[Procedural Skill|程序技能]]教学** 特定科学领域的调查技能与方法不会在学生参与调查活动时自动[[Emergence|涌现]]，而必须先经过显性直接教授，再在指导或开放情境中充分练习；对于标准所强调的跨学科通用问题解决技能，学生同样必须先掌握相应的概念与程序内容才能有效开展调查。
 > - **学习目标权衡** 培养科学兴趣与[[Student Attitude|态度]]等多元目标具有重要价值，但发展这些目标不应以牺牲科学概念与程序知识的学习为代价，因为缺乏必要概念理解的科学兴趣难以稳固。
 
 > [!pathways] 科学教育研究的协同实施路径
