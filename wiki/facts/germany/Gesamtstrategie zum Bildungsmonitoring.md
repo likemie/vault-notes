@@ -11,7 +11,7 @@ subtype: policy
 region: germany
 fact_region: "germany"
 fact_kind: "policy"
-fact_related_count: 36
+fact_related_count: 37
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#dbeafe"
@@ -62,6 +62,7 @@ related_facts:
   - "[[IQB-Bildungstrend]]"
   - "[[Federal Ministry of Education and Research]]"
   - "[[Leibniz Institute for Educational Research and Educational Information]]"
+  - "[[Leibniz Institute for Science and Mathematics Education]]"
   - "[[German State Educational Institutes and Quality Agencies]]"
 related_arguments:
   - "[[Argument_Dedering_2009_EERJ]]"
@@ -70,16 +71,16 @@ related_arguments:
 confidence: high
 status: stable
 created: 2026-09-18
-updated: 2026-11-14
+updated: 2026-12-07
 ---
 
 ---
 
 > [!policy-context] 政策背景
 > - **发布时间 / 发布主体** 2006 年由德意志联邦共和国[[Standing Conference of the Ministers of Education and Cultural Affairs\|常设各州教育与文化部长会议]]（Standing Conference of the Ministers of Education and Cultural Affairs, KMK / 德语：Ständige Konferenz der Kultusminister der Länder in der Bundesrepublik Deutschland）在 16 个联邦州全会共识基础上正式颁布，并于 2015 年表决通过全面升级修订案。[[Argument_Dedering_2009_EERJ\|(Dedering, 2009, p. 484)]]; [[Argument_Hartong_2018_GSE\|(Hartong, 2018, pp. 139–141)]]
-> - **适用地区 / 对象** 覆盖全德 16 个联邦州的学前教育、初等教育、中等基础教育及职业学校教育体系，直接规约各州教育部、下属教研督导机构、测评院所与基层中小学校。
+> - **适用地区 / 对象** 覆盖全德 16 个联邦州的学前教育、初等教育、中等基础教育及职业学校教育体系，直接规范各州教育部、下属教研督导机构、测评院所与基层中小学校。
 > - **问题背景** 传统德国教育治理依托文化主权在州（Kulturhoheit der Länder）原则，长期偏重教学大纲（Lehrpläne）与行政法规等输入端控制；2000 年首轮[[OECD\|经济合作与发展组织]]（Organisation for Economic Co-operation and Development, OECD）[[PISA\|国际学生评估项目]]（Programme for International Student Assessment, PISA）结果显示德国学生[[Foundational Literacy and Numeracy|基础素养]]显著低于国际均值且阶层不平等严重（PISA 震荡），彻底动摇了传统体制自信，迫使联邦与各州转向基于实证产出监测的经验治理。[[Argument_Dedering_2009_EERJ\|(Dedering, 2009, pp. 484–485)]]; [[Argument_Hartong_2018_GSE\|(Hartong, 2018, pp. 139–140)]]
-> - **制度位置** 构成了当代德国基础教育循证改革的最高统摄性纲领，确立了跨尺度[[Data Infrastructure\|数据基础设施]]、全国教育标准对等互认与多层级绩效评价的法定基石。
+> - **制度位置** 构成了当代德国基础教育循证改革的最高统筹性纲领，确立了跨尺度[[Data Infrastructure\|数据基础设施]]、全国教育标准对等互认与多层级绩效评价的法定基石。
 
 ---
 
@@ -103,10 +104,10 @@ updated: 2026-11-14
 ---
 
 > [!dev-timeline] 推进与修订历程
-> - **2001–2002 — 应急响应与七大行动领域** [[PISA]] 2000 震荡后，[[Standing Conference of the Ministers of Education and Cultural Affairs\|KMK]] 迅速确立学前语言促进、基础读写与数理能力、移民群体靶向支持等七大优先行动领域，并决议扩充 PISA 德国样本至 4 万人以上以支持跨州横向比对。[[Argument_Dedering_2009_EERJ\|(Dedering, 2009, pp. 488, 491)]]
+> - **2001–2002 — 应急响应与七大行动领域** [[PISA]] 2000 震荡后，[[Standing Conference of the Ministers of Education and Cultural Affairs\|KMK]] 迅速确立学前语言促进、基础读写与数理能力、移民群体定向支持等七大优先行动领域，并决议扩充 PISA 德国样本至 4 万人以上以支持跨州横向比对。[[Argument_Dedering_2009_EERJ\|(Dedering, 2009, pp. 488, 491)]]
 > - **2004 — 创设国家质量中枢 [[Institute for Educational Quality Improvement\|IQB]]** 各州在柏林洪堡大学联合创设教育质量发展研究所（IQB），确立国家教育标准研发与命题校准的专业学术实体与国家[[Center of Calculation\|计算中心]]。[[Argument_Hartong_2018_GSE\|(Hartong, 2018, p. 140)]]
 > - **2006 — 正式通过[[Total War|总体战]]略决议** KMK 全会全票通过《国家教育监测总体战略》，四大支柱全面法定化，各州相继完成配套立法。[[Argument_Dedering_2009_EERJ\|(Dedering, 2009, p. 484)]]
-> - **2010 — 联合创设国际比较研究中心 [[Zentrum für internationale Bildungsvergleichsstudien\|ZIB]]** KMK 协同 [[Federal Ministry of Education and Research\|BMBF]] 在慕尼黑工业大学创设 ZIB（联合 [[Leibniz Institute for Educational Research and Educational Information\|DIPF]] 与 IPN），将国际测评的实施常设化与专业化。[[Argument_Hartong_2018_GSE\|(Hartong, 2018, p. 141)]]
+> - **2010 — 联合创设国际比较研究中心 [[Zentrum für internationale Bildungsvergleichsstudien\|ZIB]]** KMK 协同 [[Federal Ministry of Education and Research\|BMBF]] 在慕尼黑工业大学创设 ZIB（联合 [[Leibniz Institute for Educational Research and Educational Information\|DIPF]] 与 [[Leibniz Institute for Science and Mathematics Education|IPN]]），将国际测评的实施常设化与专业化。[[Argument_Hartong_2018_GSE\|(Hartong, 2018, p. 141)]]
 > - **2015 — 总体战略升级修订与[[Knowledge Transfer|知识转移]]赋权** [[Standing Conference of the Ministers of Education and Cultural Affairs|KMK]] 表决通过修订版战略，不仅将数字素养、全日制学校扩展、幼小初高衔接贯通以及持续追踪机制正式纳入总体监测体系（[[Argument_Hartong_2018_GSE|(Hartong, 2018, p. 139)]]），更专门增设“为教育政策与教育实践提供更多应用导向知识”章节，法定要求对改革实施过程进行科学追踪以总结成效条件，确保治理相关知识切实服务于整个教育系统与各单体学校的内涵发展，并正式将各州立研训与质量机构（[[German State Educational Institutes and Quality Agencies|Landesinstitute]]）确立为知识转移的核心法定行动者。[[Argument_Manitius_vanHolt_2019_BzS|(Manitius & van Holt, 2019, p. 10)]]
 
 ---
@@ -122,7 +123,7 @@ updated: 2026-11-14
 ---
 
 > [!finding-cards] 体系影响
-> - **推动科层治理常规化** 终结了德国教育行政长期停留于主观经验与口头修辞的状态；各州官员在多轮监测周期中演化出以假设检验为特征的前置认知图式，使[[Output-Oriented Governance\|循证治理]]实质性沉淀为日常行政常规。[[Argument_Dedering_2009_EERJ\|(Dedering, 2009, pp. 490–495)]]
+> - **推动科层治理常规化** 终结了德国教育行政长期停留于主观经验与口头修辞的状态；各州官员在多轮监测周期中演化出以假设检验为特征的前置认知图式，使[[Output-Oriented Governance\|循证治理]]实质性转化为日常行政常规。[[Argument_Dedering_2009_EERJ\|(Dedering, 2009, pp. 490–495)]]
 > - **促进国家教育标准统一与跨州[[Commensuration\|通约]]** 打破了德国各州中学毕业考试（Abitur）与文凭资格各自为政、难以横向互认的百年藩篱。
 > - **重构联邦教育政策的[[Topological Spatialisation\|拓扑空间]]** 在法律严格禁止公开发布学校排名榜与维护各州文化主权的约束下，依托跨尺度[[Data Infrastructure\|数据基础设施]]实现了国家对基层学校的[[Topological Spatialisation\|拓扑空间化]]连通与[[Governing at a Distance\|远处治理]]。[[Argument_Hartong_2018_GSE\|(Hartong, 2018, pp. 144–146)]]
 
@@ -134,7 +135,7 @@ updated: 2026-11-14
 > > 探讨[[Total War|总体战]]略建立的庞大[[Data Infrastructure|数据基础设施]]与单体学校微观改进之间的断裂。
 > >
 > > - **成效缺失困境** 总体战略虽然构建了涵盖国际、州际与校际的宏观数据网络，但实证检验表明，将外部测评数据单纯回传至单体学校在促进教学改进与提升[[Academic Achievement|学业表现]]上面临普遍的“成效缺失”（mangelnde Effekte auf Einzelschulebene；Demski, 2017；Manitius & van Holt, 2019, p. 9）。自上而下的数据供给预设未能自动转化为微观学校内涵发展，重现了经典的理论与实践脱节困境。
-> > - **制度中介转译倒逼** 这一治理挫折倒逼 [[Standing Conference of the Ministers of Education and Cultural Affairs|KMK]] 在 2015 年修订案中紧急增设[[Knowledge Transfer|知识转移]]专章，将各州立研训与质量机构（[[German State Educational Institutes and Quality Agencies\|Landesinstitute]]）确立为法定转化中介，促发学界将教育科学构建为[[Transfer Science|转移科学]]以解剖中层界面的学术转向（[[Argument_Manitius_vanHolt_2019_BzS|Manitius & van Holt, 2019, pp. 10–12]]）。
+> > - **制度中介转译推动** 这一治理挫折促使 [[Standing Conference of the Ministers of Education and Cultural Affairs|KMK]] 在 2015 年修订案中紧急增设[[Knowledge Transfer|知识转移]]专章，将各州立研训与质量机构（[[German State Educational Institutes and Quality Agencies\|Landesinstitute]]）确立为法定转化中介，促发学界将教育科学构建为[[Transfer Science|转移科学]]以解剖中层界面的学术转向（[[Argument_Manitius_vanHolt_2019_BzS|Manitius & van Holt, 2019, pp. 10–12]]）。
 >
 > > [!axis] 密集测评引发的行政过载与横向跨库整合瓶颈
 > > 探讨高频密集的国家战略施测对地方行政体系造成的运转负荷。

@@ -14,9 +14,9 @@ subtype: program
 region: germany
 fact_region: "germany"
 fact_kind: "program"
-fact_related_count: 38
-fact_related_level: 3
-fact_related_stars: "💎"
+fact_related_count: 40
+fact_related_level: 4
+fact_related_stars: "💎⭐"
 fact_related_color: "#ede9fe"
 period: "2002–2005"
 initiator_organization: "[[Standing Conference of the Ministers of Education and Cultural Affairs]]"
@@ -60,9 +60,11 @@ related_facts:
   - "[[PISA]]"
   - "[[OECD]]"
   - "[[Federal Ministry of Education and Research]]"
+  - "[[Leibniz Institute for Science and Mathematics Education]]"
   - "[[Leibniz Institute for Educational Research and Educational Information]]"
   - "[[Hauptschule]]"
   - "[[Realschule]]"
+  - "[[Gymnasium]]"
   - "[[Gesamtschule]]"
   - "[[IQB-Bildungstrend]]"
   - "[[PIRLS]]"
@@ -75,7 +77,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-21
-updated: 2026-11-21
+updated: 2026-12-07
 ---
 
 ---
@@ -85,8 +87,8 @@ updated: 2026-11-21
 
 > [!program-context] 项目背景
 > - **立项时间 / 周期** 依托首轮 PISA 2000 与次轮 PISA 2003 国际测评周期同步立项扩展样本，分别于 2002 年 10 月与 2005 年 6 月正式发布全国各州比较报告（PISA-E 2000 与 PISA-E 2003）。[[Argument_Ertl_2006_ORE|(Ertl, 2006, p. 630)]]
-> - **发起方与资助机制** 由 KMK 统筹 16 个联邦州教育文教部联合全额资助，联邦教育与研究部（[[Federal Ministry of Education and Research|BMBF]]）予以科研配套经费支持；由马普人类发展所、基尔大学 IPN 研究所与法兰克福 [[Leibniz Institute for Educational Research and Educational Information|DIPF]] 组成的跨学科国家财团联合研发执行。
-> - **覆盖范围与对象** 覆盖全德全部 16 个联邦州 15 岁适龄在校初中学生（涵盖[[Hauptschule|主要中学]]、[[Realschule|实科中学]]、文理中学与[[Gesamtschule|综合中学]]），首期测试抽样规模达 50,000 余人。
+> - **发起方与资助机制** 由 KMK 统筹 16 个联邦州教育文教部联合全额资助，联邦教育与研究部（[[Federal Ministry of Education and Research|BMBF]]）予以科研配套经费支持；由马普人类发展所、基尔大学 [[Leibniz Institute for Science and Mathematics Education|IPN]] 研究所与法兰克福 [[Leibniz Institute for Educational Research and Educational Information|DIPF]] 组成的跨学科国家财团联合研发执行。
+> - **覆盖范围与对象** 覆盖全德全部 16 个联邦州 15 岁适龄在校初中学生（涵盖[[Hauptschule|主要中学]]、[[Realschule|实科中学]]、[[Gymnasium|文理中学]]与[[Gesamtschule|综合中学]]），首期测试抽样规模达 50,000 余人。
 > - **核心问题导向** PISA 2000 国际排名的惨败将德国整体学业不振暴露在公众面前，但各州文教部长期以《基本法》赋予的各州文化主权（Kulturhoheit der Länder）为盾牌，相互指责并否认自身治理短板；KMK 亟需在联邦内部建立横向可比的客观数据标尺，以厘清各州在基础学科素养与教育机会均等上的真实表现。
 
 ---

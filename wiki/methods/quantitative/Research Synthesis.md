@@ -8,9 +8,9 @@ summary: "研究综合是系统检索、严格评估并整合针对特定研究�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 47
-method_related_level: 4
-method_related_stars: "💎⭐"
+method_related_count: 52
+method_related_level: 5
+method_related_stars: "💎⭐⭐"
 method_related_color: "#dcfce7"
 cssclasses:
   - method-manual
@@ -21,6 +21,7 @@ tags:
   - meta-analysis
 related_concepts:
   - "[[Research Question]]"
+  - "[[Document]]"
   - "[[Unit of Analysis]]"
   - "[[Policy Network]]"
   - "[[Epistemology]]"
@@ -34,6 +35,8 @@ related_concepts:
   - "[[Preregistration]]"
   - "[[Study Population and Sample]]"
   - "[[Interaction Effect]]"
+  - "[[Variable]]"
+  - "[[Dependent Variable]]"
   - "[[Policy Window]]"
   - "[[Operationalization]]"
   - "[[Paradigm]]"
@@ -58,6 +61,8 @@ related_methods:
   - "[[Network Analysis]]"
   - "[[Narrative Synthesis]]"
   - "[[Funnel Plot]]"
+  - "[[Standard Error]]"
+  - "[[Sample Size Determination]]"
   - "[[Statistical Significance]]"
   - "[[Trim and Fill Method]]"
   - "[[Weight of Evidence Framework]]"
@@ -76,7 +81,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-17
-updated: 2026-12-02
+updated: 2026-12-07
 ---
 
 ---
@@ -85,7 +90,7 @@ updated: 2026-12-02
 > 研究综合（Research Synthesis，亦称证据综合 Evidence Synthesis）是一个涵盖性方法家族与学术伞式术语，指运用系统、显式且可复现的方法，对针对特定[[Research Question|研究问题]]或公共政策议题的多项独立原始实证研究进行全面检索、方法学质量严格审查、信息提取与智力整合，旨在形成超越单一研究局限的高阶科学证据或决策咨询报告。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch17|(Cohen et al., 2011, Ch17, p. 384)]]
 
 > [!method-scope] 方法范围
-> - **研究对象** 针对特定主题公开发表或未发表的原始实证研究文献（期刊成果、硕博学位成果、学术专著、评估报告、预印本等）。
+> - **研究对象** 针对特定主题公开发表或未发表的原始实证研究[[Document|文献]]（期刊成果、硕博学位成果、学术专著、评估报告、预印本等）。
 > - **问题类型** 因果效应检验（干预措施是否有效）、[[Phenomenology|现象学]]解释（参与者体验与机制理解）、综合评价（政策方案比较）与证据基础诊断。
 > - **[[Unit of Analysis|分析单位]]** 独立的初级研究（Primary Study）或独立的[[Effect Size|效应量]]估计值（Effect Size）。
 > - **输出形式** 综合效应量估计与[[Confidence Interval|置信区间]]（量化[[Meta-analysis|元分析]]）、质性主题框架（元[[Ethnography|民族志]]/质性元整合）、证据图谱（Evidence Map）或结构化政策简报。
@@ -119,10 +124,10 @@ updated: 2026-12-02
 > 5. **证据整合与[[Heterogeneity|异质性]]检验** 依据数据性质选择量化效应合并或质性综合，严格进行亚组分析、[[Interaction Effect|调节效应]]检验与敏感性分析。
 > 6. **偏倚诊断与结论解释** 检验[[Publication Bias|发表偏倚]]与小样本效应，结合实践生态条件审慎形成政策启示与局限反思。
 
-> [!method-stack] 数据与变量
-> - **数据结构** 跨独立初级研究的汇总统计量数据库（效应量、标准误、样本量）或嵌套于研究内的多效应量多层结构。
+> [!method-stack] 数据与[[Variable|变量]]
+> - **数据结构** 跨独立初级研究的汇总统计量数据库（效应量、[[Standard Error|标准误]]、[[Sample Size Determination|样本量]]）或嵌套于研究内的多效应量多层结构。
 > - **样本与单位** 经筛选纳入的初级研究库（或二阶综合中的元分析集合），分析单位为独立研究或独立效应量。
-> - **变量或测量** 因变量为标准化效应量（如 Cohen's $d$、Hedges' $g$）；调节变量包括学段、学科、干预时长、样本背景与方法学质量评级。
+> - **变量或测量** [[Dependent Variable|因变量]]为标准化效应量（如 Cohen's $d$、Hedges' $g$）；调节变量包括学段、学科、干预时长、样本背景与方法学质量评级。
 
 ---
 

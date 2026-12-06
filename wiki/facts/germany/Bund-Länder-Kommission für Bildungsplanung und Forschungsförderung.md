@@ -12,9 +12,9 @@ subtype: organization
 region: germany
 fact_region: "germany"
 fact_kind: "organization"
-fact_related_count: 19
-fact_related_level: 1
-fact_related_stars: "⭐"
+fact_related_count: 21
+fact_related_level: 2
+fact_related_stars: "⭐⭐"
 fact_related_color: "#dcfce7"
 org_type: intergovernmental-joint-coordination-commission
 headquarters: "Bonn, Germany"
@@ -28,6 +28,7 @@ tags:
 related_concepts:
   - "[[Comprehensive Education]]"
   - "[[Immigrant Status]]"
+  - "[[Subject Didactics]]"
   - "[[Teacher Beliefs]]"
   - "[[Paradigm]]"
   - "[[Knowledge Transfer]]"
@@ -47,6 +48,7 @@ related_facts:
   - "[[Chemie im Kontext]]"
   - "[[Kooperationsverbot]]"
   - "[[Federal Ministry of Education and Research]]"
+  - "[[Leibniz Institute for Science and Mathematics Education]]"
   - "[[Standing Conference of the Ministers of Education and Cultural Affairs]]"
 related_arguments:
   - "[[Argument_Manitius_vanHolt_2019_BzS]]"
@@ -54,7 +56,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-27
-updated: 2026-11-21
+updated: 2026-12-07
 ---
 
 ---
@@ -83,7 +85,7 @@ updated: 2026-11-21
 > - **部长级全会（Plenum）** 由联邦教育与科研部（[[Federal Ministry of Education and Research|BMBF]]）部长、联邦财政部代表与 16 个联邦州的文教部长及财政部长组成最高决策机构。
 > - **教育规划常设委员会（Ausschuss Bildungsplanung）** 负责起草学制结构改革方案、学段衔接规程与模型试验资助指南。
 > - **科研资助常设委员会（Ausschuss Forschungsförderung）** 负责核算非大学科研机构的联邦-州预算配额与联合科研专项资助。
-> - **模型试验伴随专家组（Gutachtergruppen Modellversuche）** 汇聚全德顶尖教育学、心理学与学科教学论专家，对申报项目的科学品质、实施方案与转移机制开展独立同行评审。
+> - **模型试验伴随专家组（Gutachtergruppen Modellversuche）** 汇聚全德顶尖教育学、心理学与[[Subject Didactics|学科教学论]]专家，对申报项目的科学品质、实施方案与转移机制开展独立同行评审。
 > - **表决机制与权力制衡** 实行双轨制表决：联邦代表合计拥有一半投票权重，各州代表共享另一半投票权重；重大决议与资助规划必须达成四分之三绝对多数同意方能通过，体现了高度协商的协同治理逻辑。
 
 > [!pathways] 业务运行机制
@@ -99,7 +101,7 @@ updated: 2026-11-21
 > - **教育体系模型试验计划（Modellversuche im Bildungswesen）** 
 >   历经 37 年资助数千项探索性教改项目，涵盖全日制学校建设、综合高中试点、现代职业技术教育衔接及学科教学法革新，构成德语区最早的教育政策孵化器与制度试验场。[[Argument_Manitius_vanHolt_2019_BzS|(Manitius & van Holt, 2019, pp. 9, 11)]]
 > - **数理教学增效工程（[[SINUS]] 与 SINUS-Transfer）** 
->   为直面第三次国际数学与科学研测暴露的中学生理科危机（[[TIMSS]] 震荡），BLK 于 1998 年统筹创设“提高数理教学效率联合改革试验”，由基尔大学 IPN 研究所牵头学术研发，开创了跨校同侪教研网络与 11 个模块化改进支架，成为德语区规模最大的学科教学网络化转移工程。[[Argument_Ertl_2006_ORE|(Ertl, 2006, p. 622)]]
+>   为直面第三次国际数学与科学研测暴露的中学生理科危机（[[TIMSS]] 震荡），BLK 于 1998 年统筹创设“提高数理教学效率联合改革试验”，由基尔大学 [[Leibniz Institute for Science and Mathematics Education|IPN]] 研究所牵头学术研发，开创了跨校同侪教研网络与 11 个模块化改进支架，成为德语区规模最大的学科教学网络化转移工程。[[Argument_Ertl_2006_ORE|(Ertl, 2006, p. 622)]]
 > - **情境化化学教学创新扩散工程（[[Chemie im Kontext|CHiK]]）** 
 >   在 SINUS 经验启发下专项立项资助化学情境化教学大纲创新扩散工程，探索打破孤立公式灌输、依托生活情境激发探究动机，并对[[Teacher Beliefs|教师信念]]转变与校本教研组运作进行实证追踪。
 > - **“阅读在德国”（Lesen in Deutschland, LiD）与移民教育扶助计划** 

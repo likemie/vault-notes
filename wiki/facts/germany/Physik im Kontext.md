@@ -10,7 +10,7 @@ subtype: program
 region: germany
 fact_region: "germany"
 fact_kind: "program"
-fact_related_count: 22
+fact_related_count: 24
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
@@ -42,6 +42,8 @@ related_persons:
 related_facts:
   - "[[Federal Ministry of Education and Research]]"
   - "[[PISA]]"
+  - "[[Leibniz Institute for Science and Mathematics Education]]"
+  - "[[Gymnasium]]"
   - "[[Realschule]]"
   - "[[Gesamtschule]]"
   - "[[Chemie im Kontext]]"
@@ -55,18 +57,18 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-21
-updated: 2026-11-21
+updated: 2026-12-07
 ---
 
 ---
 
 > [!claim] 项目定位
-> “语境中的物理”（Physik im Kontext, piko）是[[Federal Ministry of Education and Research|德国联邦教育与研究部]]（BMBF）在首届[[PISA|国际学生评估项目]]（[[PISA]]）引发全国震荡后，于 2001 年委托基尔大学[[Gottfried Wilhelm Leibniz|莱布尼茨]]科学与数学教育研究所（IPN）牵头立项的全国性中学物理课程与教学改革项目。该项目旨在革新传统以抽象公式推导为中心的物理教学，培养契合[[Knowledge-Based Economy|知识经济]]需求的跨学科[[Scientific Literacy|科学素养]]。[[Argument_Grek_2009_JEdPolicy|(Grek, 2009, pp. 29–30)]]
+> “语境中的物理”（Physik im Kontext, piko）是[[Federal Ministry of Education and Research|德国联邦教育与研究部]]（BMBF）在首届[[PISA|国际学生评估项目]]（[[PISA]]）引发全国震荡后，于 2001 年委托基尔大学[[Gottfried Wilhelm Leibniz|莱布尼茨]]科学与数学教育研究所（[[Leibniz Institute for Science and Mathematics Education|IPN]]）牵头立项的全国性中学物理课程与教学改革项目。该项目旨在革新传统以抽象公式推导为中心的物理教学，培养契合[[Knowledge-Based Economy|知识经济]]需求的跨学科[[Scientific Literacy|科学素养]]。[[Argument_Grek_2009_JEdPolicy|(Grek, 2009, pp. 29–30)]]
 
 > [!program-context] 项目背景
 > - **立项时间 / 周期** 2001 年底紧急立项，2002 年全面推进，历经两期试点至 2008 年结项。
 > - **发起方与资助机制** 由[[Federal Ministry of Education and Research|德国联邦教育与研究部]]（BMBF）全额出资设立重大科研专项，基尔大学 IPN 研究所联合不来梅大学、柏林自由大学等高校专家团队共同研发实施。[[Argument_Grek_2009_JEdPolicy|(Grek, 2009, p. 29)]]
-> - **覆盖范围与对象** 辐射德国 14 个联邦州的完全中学（Gymnasium）、[[Realschule|实科中学]]与[[Gesamtschule|综合中学]]物理教研组及数万名中学生。
+> - **覆盖范围与对象** 辐射德国 14 个联邦州的完全中学（[[Gymnasium]]）、[[Realschule|实科中学]]与[[Gesamtschule|综合中学]]物理教研组及数万名中学生。
 > - **核心问题导向** 直面 PISA 2000 中德国学生在科学素养与[[Problem Solving|问题解决能力]]排名位列第 20 位的落后局面，化解学生对物理学科普遍存在的“高难度、低兴趣、脱离现实”的畏难与[[Alienation|疏离]]危机。[[Argument_Grek_2009_JEdPolicy|(Grek, 2009, pp. 29–30)]]
 
 ---

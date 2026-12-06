@@ -10,9 +10,9 @@ subtype: program
 region: germany
 fact_region: "germany"
 fact_kind: "program"
-fact_related_count: 27
-fact_related_level: 2
-fact_related_stars: "⭐⭐"
+fact_related_count: 30
+fact_related_level: 3
+fact_related_stars: "💎"
 fact_related_color: "#ede9fe"
 period: "2001–2007"
 initiator_organization: "Bund-Länder-Kommission für Bildungsplanung und Forschungsförderung (BLK)"
@@ -24,6 +24,7 @@ tags:
   - theme/knowledge-transfer
   - blk
 related_concepts:
+  - "[[Subject Didactics]]"
   - "[[Scientific Literacy]]"
   - "[[Spirals of Inquiry]]"
   - "[[Teacher Collaboration]]"
@@ -52,7 +53,9 @@ related_facts:
   - "[[Federal Ministry of Education and Research]]"
   - "[[Physik im Kontext]]"
   - "[[Hauptschule]]"
+  - "[[Gymnasium]]"
   - "[[Realschule]]"
+  - "[[Leibniz Institute for Science and Mathematics Education]]"
   - "[[PISA Shock in Germany]]"
 related_arguments:
   - "[[Argument_Manitius_vanHolt_2019_BzS]]"
@@ -60,13 +63,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-27
-updated: 2026-11-21
+updated: 2026-12-07
 ---
 
 ---
 
 > [!claim] 项目定位
-> “情境中的化学”（Chemie im Kontext, CHiK）是由德国[[Bund-Länder-Kommission für Bildungsplanung und Forschungsförderung|联邦与各州教育规划与科研促进委员会]]（BLK）于 2001 年立项资助的国家级化学教学改革与创新转移示范工程。在延续并拓展 [[SINUS]] 项目理念的背景下，该项目联合多所大学学科教学论团队，直面传统化学教学抽象脱离生活、实验流于机械验证以及学生（尤其是女学生）理科兴趣低迷的困境，探索兼顾概念认知深度与生活情境关联的现代化学教学论转移模式。[[Argument_Manitius_vanHolt_2019_BzS|(Manitius & van Holt, 2019, pp. 11, 14)]]
+> “情境中的化学”（Chemie im Kontext, CHiK）是由德国[[Bund-Länder-Kommission für Bildungsplanung und Forschungsförderung|联邦与各州教育规划与科研促进委员会]]（BLK）于 2001 年立项资助的国家级化学教学改革与创新转移示范工程。在延续并拓展 [[SINUS]] 项目理念的背景下，该项目联合多所大学[[Subject Didactics|学科教学论]]团队，直面传统化学教学抽象脱离生活、实验流于机械验证以及学生（尤其是女学生）理科兴趣低迷的困境，探索兼顾概念认知深度与生活情境关联的现代化学教学论转移模式。[[Argument_Manitius_vanHolt_2019_BzS|(Manitius & van Holt, 2019, pp. 11, 14)]]
 
 > [!program-context] 项目背景
 > - **立项时间 / 周期** 2001 年作为 BLK 模型试验正式立项（2001–2005 年）；后扩展为全国性可持续扩散转移阶段（2005–2007 年），成为全德化学教学论研究的标志性工程。
@@ -81,7 +84,7 @@ updated: 2026-11-21
 
 > [!policy-design] 方案设计
 > - **项目目标** 破除抽象[[Rote Learning|死记硬背]]，通过真实情境激发学习兴趣，帮助学生建立连贯的化学学科基本概念网络，提升[[Scientific Literacy|科学素养]]。
-> - **覆盖对象** 参与试点的十余个联邦州[[Hauptschule|普通中学]]（Gymnasium 与 [[Realschule]]）化学任课教师与受试班级学生。
+> - **覆盖对象** 参与试点的十余个联邦州[[Hauptschule|普通中学]]（[[Gymnasium]] 与 [[Realschule]]）化学任课教师与受试班级学生。
 > - **情境化教学四阶段模型（Vier-Phasen-Modell）**
 >   - **接触与情境相遇（Begegnung）** 从真实生活情境（如汽车尾气催化、可降解塑料、运动饮料电解质）出发，激发学生的好奇心与认知冲突。
 >   - **好奇与问题拆解（Neugier und Fragen）** 引导学生将日常生活疑虑转化为具有可探究性的化学专业问题。
@@ -105,7 +108,7 @@ updated: 2026-11-21
 
 > [!actor-grid] 实施协同矩阵
 > - **发起与资助方（BLK & BMBF & 各州教育部）** 负责宏观政策审批、跨州财政 50:50 配比与 PISA 冲击后的专项科研资助追加。[[Argument_Grek_2009_JEdPolicy|(Grek, 2009, p. 29)]]
-> - **科学研发与高校联盟** 多特蒙德大学、伍珀塔尔大学、弗伦斯堡大学与基尔大学[[Gottfried Wilhelm Leibniz|莱布尼茨]]科学教育研究所（IPN）联合组成专家组，负责情境模块设计与伴随评估。
+> - **科学研发与高校联盟** 多特蒙德大学、伍珀塔尔大学、弗伦斯堡大学与基尔大学[[Gottfried Wilhelm Leibniz|莱布尼茨]]科学教育研究所（[[Leibniz Institute for Science and Mathematics Education|IPN]]）联合组成专家组，负责情境模块设计与伴随评估。
 > - **一线教研协作网（Set）** 跨校教师协作组与各州教研员协同开展单元试用、磨课研讨与同侪互访。
 > - **受试与受益对象** 参与情境单元实验教学的中学生，尤其在实验探究与科学反思中获益。
 

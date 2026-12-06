@@ -9,7 +9,7 @@ summary: "起源于循证公共卫生治理、后被跨部门引入教育政策�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 25
+method_related_count: 26
 method_related_level: 2
 method_related_stars: "⭐⭐"
 method_related_color: "#dbeafe"
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Variable]]"
   - "[[Document]]"
   - "[[Phronesis]]"
+  - "[[Student Attitude]]"
   - "[[Open-Mindedness]]"
   - "[[Performance Pay]]"
   - "[[Evidence-Informed Decision-Making]]"
@@ -56,7 +57,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-23
-updated: 2026-10-30
+updated: 2026-12-07
 ---
 
 ---
@@ -103,7 +104,7 @@ updated: 2026-10-30
 > [!contrast-table] 方法辨析
 > | 维度 | 本方法（审议性政策对话） | [[Focus Group\|焦点小组访谈（Focus Group）]] | 传统政策听证会（Public Hearing） |
 > |---|---|---|---|
-> | **核心目的** | 促进实证与[[Phronesis\|实践智慧]]协商，达成行动方案共识 | 探索特定群体对某主题的感知、态度与观点分布 | 履行法定程序，公开听取社会公众与利益团体的抗辩 |
+> | **核心目的** | 促进实证与[[Phronesis\|实践智慧]]协商，达成行动方案共识 | 探索特定群体对某主题的感知、[[Student Attitude\|态度]]与观点分布 | 履行法定程序，公开听取社会公众与利益团体的抗辩 |
 > | **前置基础** | 必须依托同侪评议的政策证据简报作为讨论锚点 | 仅需[[Open-Mindedness\|开放性]][[Interview Protocol\|访谈提纲]]，不预设严密证据读本 | 通常由提案方提供单向法案草案 |
 > | **环境属性** | 闭门非公开，严格执行避风港原则（Safe Haven） | 研究者受控环境，对过程进行录音与[[Coding in Qualitative Research\|质性编码]] | 全程公开透明，媒体介入且言论公开归属发言者 |
 > | **互动形态** | 平等深度审议，学者与官员处于同等对等席位 | 调查者主导提问，受访者回答，偏向信息采集 | 辩论质询与立场宣示，常伴随党派与利益对峙 |

@@ -39057,6 +39057,17 @@
     ]
   },
   {
+    "title": "Diane Ravitch",
+    "type": "person",
+    "path": "wiki/persons/us/Diane Ravitch.md",
+    "aliases": [
+      "戴安·拉维奇",
+      "拉维奇",
+      "Diane Silvers Ravitch",
+      "Ravitch, D."
+    ]
+  },
+  {
     "title": "Don R. Swanson",
     "type": "person",
     "path": "wiki/persons/us/Don R. Swanson.md",
@@ -45711,6 +45722,20 @@
       "Leibniz-Institut für Bildungsforschung und Bildungsinformation",
       "Deutsches Institut für Internationale Pädagogische Forschung",
       "DIPF-Kompass"
+    ],
+    "subtype": "organization"
+  },
+  {
+    "title": "Leibniz Institute for Science and Mathematics Education",
+    "type": "fact",
+    "path": "wiki/facts/germany/Leibniz Institute for Science and Mathematics Education.md",
+    "aliases": [
+      "IPN",
+      "莱布尼茨科学与数学教育研究所",
+      "基尔大学莱布尼茨科学与数学教育研究所",
+      "德国国家科学教育研究所",
+      "Leibniz-Institut für die Pädagogik der Naturwissenschaften und Mathematik",
+      "Institut für die Pädagogik der Naturwissenschaften"
     ],
     "subtype": "organization"
   },

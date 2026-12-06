@@ -15,7 +15,7 @@ subtype: organization
 region: germany
 fact_region: "germany"
 fact_kind: "organization"
-fact_related_count: 40
+fact_related_count: 44
 fact_related_level: 4
 fact_related_stars: "💎⭐"
 fact_related_color: "#dcfce7"
@@ -37,13 +37,15 @@ related_concepts:
   - "[[Test-Based Accountability]]"
   - "[[Experiential Learning]]"
   - "[[Document]]"
+  - "[[Total War]]"
   - "[[Bildung]]"
   - "[[Further Education]]"
   - "[[Computerized Adaptive Testing]]"
   - "[[Data Infrastructure]]"
+  - "[[Knowledge Production]]"
+  - "[[Literature Search]]"
   - "[[Lifelong Learning]]"
   - "[[Commensuration]]"
-  - "[[Early-Career Researchers]]"
   - "[[Heterogeneity]]"
   - "[[Variable]]"
   - "[[Socioeconomic Status]]"
@@ -64,8 +66,10 @@ related_facts:
   - "[[Max Planck Institute for Human Development]]"
   - "[[Standing Conference of the Ministers of Education and Cultural Affairs]]"
   - "[[Federal Ministry of Education and Research]]"
+  - "[[Leibniz Institute for Science and Mathematics Education]]"
   - "[[Zentrum für internationale Bildungsvergleichsstudien]]"
   - "[[EU]]"
+  - "[[European Education]]"
   - "[[PISA]]"
   - "[[Gesamtstrategie zum Bildungsmonitoring]]"
   - "[[Programme for the International Assessment of Adult Competencies]]"
@@ -76,18 +80,18 @@ related_arguments:
   - "[[Argument_Mitter_2009_Europe]]"
   - "[[Argument_Hartong_2018_GSE]]"
   - "[[Argument_Knogler_2025_BB]]"
-  - "[[Argument_Dedering_2009_EERJ]]"
   - "[[Argument_Silova_2009_EE]]"
+  - "[[Argument_Dedering_2009_EERJ]]"
 confidence: high
 status: active
 created: 2026-09-18
-updated: 2026-11-20
+updated: 2026-12-07
 ---
 
 ---
 
 > [!claim] 核心定位
-> [[Gottfried Wilhelm Leibniz|莱布尼茨]]教育研究与教育信息研究所（德语：Leibniz-Institut für Bildungsforschung und Bildungsinformation, 缩写为 DIPF；曾用名：德国[[International Education|国际教育]]研究所 German Institute for International Educational Research）是德意志联邦共和国历史最悠久、规模最大的国家级非大学实证教育研究与教育信息基础设施中枢。米特（[[Wolfgang Mitter]]）指出，DIPF 与[[Max Planck Institute for Human Development|柏林马克斯·普朗克教育研究所]]共同构成了战后西德大学体系之外的两大国家级比较教育实体研究支柱。研究所作为莱布尼茨学会（Leibniz Association）核心成员，受[[Standing Conference of the Ministers of Education and Cultural Affairs|常设各州教育与文化部长会议]]（KMK）与[[Federal Ministry of Education and Research|德国联邦教育与研究部]]（BMBF）联合资助与委托，主导编撰德国国家[[Comprehensive Education|综合教育]]报告（Bildungsbericht）、研发技术支持测评（[[Test-Based Accountability|TBA]]），并协同慕尼黑工业大学（TUM）与基尔莱布尼茨科学与数学教育研究所（IPN）共同组建[[Zentrum für internationale Bildungsvergleichsstudien|德国国际教育比较研究中心]]（ZIB）。[[Argument_Mitter_2009_Europe|(Mitter, 2009, pp. 89–90)]]；[[Argument_Hartong_2018_GSE|(Hartong, 2018, pp. 140–145)]]；[[Argument_Knogler_2025_BB|(Knogler et al., 2025, p. 14)]]
+> [[Gottfried Wilhelm Leibniz|莱布尼茨]]教育研究与教育信息研究所（德语：Leibniz-Institut für Bildungsforschung und Bildungsinformation, 缩写为 DIPF；曾用名：德国[[International Education|国际教育]]研究所 German Institute for International Educational Research）是德意志联邦共和国历史最悠久、规模最大的国家级非大学实证教育研究与教育信息基础设施中枢。米特（[[Wolfgang Mitter]]）指出，DIPF 与[[Max Planck Institute for Human Development|柏林马克斯·普朗克教育研究所]]共同构成了战后西德大学体系之外的两大国家级比较教育实体研究支柱。研究所作为莱布尼茨学会（Leibniz Association）核心成员，受[[Standing Conference of the Ministers of Education and Cultural Affairs|常设各州教育与文化部长会议]]（KMK）与[[Federal Ministry of Education and Research|德国联邦教育与研究部]]（BMBF）联合资助与委托，主导编撰德国国家[[Comprehensive Education|综合教育]]报告（Bildungsbericht）、研发技术支持测评（[[Test-Based Accountability|TBA]]），并协同慕尼黑工业大学（TUM）与基尔[[Leibniz Institute for Science and Mathematics Education|莱布尼茨科学与数学教育研究所]]（IPN）共同组建[[Zentrum für internationale Bildungsvergleichsstudien|德国国际教育比较研究中心]]（ZIB）。[[Argument_Mitter_2009_Europe|(Mitter, 2009, pp. 89–90)]]；[[Argument_Hartong_2018_GSE|(Hartong, 2018, pp. 140–145)]]；[[Argument_Knogler_2025_BB|(Knogler et al., 2025, p. 14)]]
 
 > [!org-context] 机构背景
 > - **成立时间 / 创设背景** 1951 年创设于美占区法兰克福（初名国际教育研究高等学校 Hochschule für Internationale Pädagogische Forschung），旨在战后引入现代[[Experiential Learning|经验教育]]科学与跨国比较方法重建德国教育学术；1964 年转制为跨州联合资助的德国国际教育研究所（DIPF）；2018 年正式更名为莱布尼茨教育研究与教育信息研究所，强化其数字时代教育信息学与基础设施职能。
@@ -110,7 +114,7 @@ updated: 2026-11-20
 >   1964 年签署跨州协定转制为公法研究所，更名为德国[[International Education|国际教育]]研究所（DIPF），成为各州文教部长会议（[[Standing Conference of the Ministers of Education and Cultural Affairs|KMK]]）重要的实证咨询智库。在此期间，DIPF 在舒尔策（Walter Schultze）与米特主持下设立了专门的比较教育研究实体与学术教席，与柏林[[Max Planck|马克斯·普朗克]]研究所共同成为战后德国大学之外的两大比较教育国家学术支柱。[[Argument_Mitter_2009_Europe|(Mitter, 2009, pp. 89–90)]]
 >
 >   - **1964** 签署跨州协议更名为德国国际教育研究所（DIPF），确立跨州共同资助机制。
->   - **1969** 瓦尔特·舒尔策（Walter Schultze）代表 DIPF 受邀出任国际期刊《西欧教育》（后《欧洲教育》）首届顾问编委会核心成员，为英语学界提供西德学制改革实证调查与德英比较教育术语对照框架。[[Argument_Silova_2009_EE|(Silova, 2009, p. 22)]]
+>   - **1969** 瓦尔特·舒尔策（Walter Schultze）代表 DIPF 受邀出任国际期刊《[[European Education|西欧教育]]》（后《欧洲教育》）首届顾问编委会核心成员，为英语学界提供西德学制改革实证调查与德英比较教育术语对照框架。[[Argument_Silova_2009_EE|(Silova, 2009, p. 22)]]
 >
 > - **1977–2000** **纳入国家联合资助体系与柏林园区拓展**
 >
@@ -119,7 +123,7 @@ updated: 2026-11-20
 >   - **1977** 纳入联邦与各州共同资助的蓝名单科研机构名录。
 >   - **1992** 接收原东德科学院教育史文献遗产，柏林德国教育史研究图书馆正式并入 DIPF。
 >
-> - **2001–2009** **[[PISA]] 震荡响应与国家监测总体战略支柱确立**
+> - **2001–2009** **[[PISA]] 震荡响应与国家监测[[Total War|总体战]]略支柱确立**
 >
 >   2000 年首轮 [[PISA]] 危机后，DIPF 深度参与 [[Gesamtstrategie zum Bildungsmonitoring|国家教育监测总体战略]]（Gesamtstrategie zum Bildungsmonitoring）设计，受 KMK 与 [[Federal Ministry of Education and Research|BMBF]] 委托牵头成立国家教育报告联合体，并于 2006 年正式发布首部《德国教育报告》（*[[Bildung]] in Deutschland*）。[[Argument_Dedering_2009_EERJ|(Dedering, 2009, pp. 484–485)]]
 >
@@ -171,7 +175,7 @@ updated: 2026-11-20
 
 > [!indicators] 影响力维度与指标
 > - **资源与网络规模** 拥有法兰克福主园区与柏林教育史研究图书馆两大研究基地，雇佣逾 300 名研究与信息技术专业人员，年度经常性预算由联邦与各州财政按各 50% 联合全额保障。
-> - **学术与知识生产** 运营全德最大的教育研究数据中心（FDZ Bildung）与教育学文献检索网络（Fachportal Pädagogik），每两年发布国家综合教育报告并为 PISA、PIAAC 测评研制数字化工具。
+> - **学术与[[Knowledge Production|知识生产]]** 运营全德最大的教育研究数据中心（FDZ Bildung）与教育学[[Literature Search|文献检索]]网络（Fachportal Pädagogik），每两年发布国家综合教育报告并为 PISA、PIAAC 测评研制数字化工具。
 > - **政策与制度渗透** 作为国家教育监测总体战略第四支柱牵头方，主导编撰的《德国教育报告》成为联邦与各州议会审议教育财政预算、学制分流改革及教育公平治理的法定实证依据。
 
 > [!finding-cards] 关键成效与辐射影响
@@ -202,7 +206,7 @@ updated: 2026-11-20
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
 > | [[Gesamtstrategie zum Bildungsmonitoring]] | Fact (Policy) | 国家教育监测总体战略第四支柱：DIPF 牵头编撰的国家教育报告是其制度化支柱之一。 |
-> | [[Zentrum für internationale Bildungsvergleichsstudien]] | Fact (Organization) | DIPF 作为核心三方联合创设单位之一，全权承担计算机测评（TBA）与[[Questionnaire|问卷]]研发。 |
+> | [[Zentrum für internationale Bildungsvergleichsstudien]] | Fact (Organization) | DIPF 作为核心三方联合创设单位之一，全权承担计算机测评（TBA）与[[Questionnaire\|问卷]]研发。 |
 > | [[Institute for Educational Quality Improvement]] | Fact (Organization) | 国家兄弟研究机构：IQB 统筹国家标准与题库，DIPF 统筹宏观教育报告与信息基础设施。 |
 > | [[Standing Conference of the Ministers of Education and Cultural Affairs]] | Fact (Organization) | DIPF 的核心出资方、指导部委与教育报告法定委托机构。 |
 > | [[Federal Ministry of Education and Research]] | Fact (Organization) | 联邦出资监管部委，联合资助国家教育报告与数字基础设施项目。 |

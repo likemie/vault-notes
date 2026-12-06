@@ -11,9 +11,9 @@ subtype: program
 region: germany
 fact_region: "germany"
 fact_kind: "program"
-fact_related_count: 38
-fact_related_level: 3
-fact_related_stars: "💎"
+fact_related_count: 42
+fact_related_level: 4
+fact_related_stars: "💎⭐"
 fact_related_color: "#ede9fe"
 period: "1998–2007"
 initiator_organization: "联邦与各州教育规划与科研促进委员会（Bund-Länder-Kommission für Bildungsplanung und Forschungsförderung, BLK）"
@@ -28,6 +28,7 @@ tags:
 related_concepts:
   - "[[Teacher Collaboration]]"
   - "[[Paradigm]]"
+  - "[[Cognitive Activation]]"
   - "[[Business as Usual]]"
   - "[[Recontextualization]]"
   - "[[Habitus]]"
@@ -35,6 +36,7 @@ related_concepts:
   - "[[Metacognition]]"
   - "[[Alienation]]"
   - "[[Transfer Science]]"
+  - "[[Instructional Design]]"
   - "[[School Autonomy]]"
   - "[[Problem Solving]]"
   - "[[Self-Efficacy]]"
@@ -58,7 +60,9 @@ related_facts:
   - "[[Bund-Länder-Kommission für Bildungsplanung und Forschungsförderung]]"
   - "[[TIMSS]]"
   - "[[PISA]]"
+  - "[[Leibniz Institute for Science and Mathematics Education]]"
   - "[[Federal Ministry of Education and Research]]"
+  - "[[Gymnasium]]"
   - "[[Realschule]]"
   - "[[Gesamtschule]]"
   - "[[German State Educational Institutes and Quality Agencies]]"
@@ -73,19 +77,19 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-27
-updated: 2026-11-21
+updated: 2026-12-07
 ---
 
 ---
 
 > [!claim] 项目定位
-> “提高数理教学效率联合改革试验”（Steigerung der Effizienz des mathematisch-naturwissenschaftlichen Unterrichts, SINUS）是由德国[[Bund-Länder-Kommission für Bildungsplanung und Forschungsförderung|联邦与各州教育规划与科研促进委员会]]（BLK）于 1998 年设立的国家级大型教学改革与转移试验项目。该项目直面德国在 1997 年第三次国际数学与科学研测（[[TIMSS]]）及后续 [[PISA]] 中暴露的理科素养低迷危机，依托基尔大学[[Gottfried Wilhelm Leibniz|莱布尼茨]]科学与数学教育研究所（IPN）统筹学术研发，开创了通过跨校[[Teacher Collaboration|教师协作]]网络与校本模块化实践推动学科教学改进的新[[Paradigm|范式]]。[[Argument_Manitius_vanHolt_2019_BzS|(Manitius & van Holt, 2019, pp. 9, 11)]]
+> “提高数理教学效率联合改革试验”（Steigerung der Effizienz des mathematisch-naturwissenschaftlichen Unterrichts, SINUS）是由德国[[Bund-Länder-Kommission für Bildungsplanung und Forschungsförderung|联邦与各州教育规划与科研促进委员会]]（BLK）于 1998 年设立的国家级大型教学改革与转移试验项目。该项目直面德国在 1997 年第三次国际数学与科学研测（[[TIMSS]]）及后续 [[PISA]] 中暴露的理科素养低迷危机，依托基尔大学[[Gottfried Wilhelm Leibniz|莱布尼茨]]科学与数学教育研究所（[[Leibniz Institute for Science and Mathematics Education|IPN]]）统筹学术研发，开创了通过跨校[[Teacher Collaboration|教师协作]]网络与校本模块化实践推动学科教学改进的新[[Paradigm|范式]]。[[Argument_Manitius_vanHolt_2019_BzS|(Manitius & van Holt, 2019, pp. 9, 11)]]
 
 > [!program-context] 项目背景
 > - **立项时间 / 周期** 1998 年正式立项启动先导试验（1998–2003 年）；因成效显著，随后扩展为面向全德的规模化推广计划“SINUS-Transfer”（2003–2007 年），并进一步延伸至小学阶段（2009–2013 年）。
 > - **发起方与资助机制** 由 BLK 统筹确立联邦-州联合资助架构，由联邦教育与研究部（[[Federal Ministry of Education and Research|BMBF]]）与各参与联邦州财政共同注资配比；在 PISA 震荡后，BMBF 追加专项研究资助支持其全德扩张，基尔大学 IPN 研究所牵头学术研发与效果评估。[[Argument_Grek_2009_JEdPolicy|(Grek, 2009, pp. 29–30)]]
 > - **覆盖范围与对象** 首期试点覆盖全德 180 所中学，至 SINUS-Transfer 阶段扩展至数千所学校与上万名数理教师，形成了辐射全德的多层级教研网络。
-> - **核心问题导向** 破除德国传统数理课堂中过度依赖孤立计算、缺乏认知激活、排斥错误探索以及各校教师闭门单打独斗的体制弊端，探索如何将前沿教学实证发现转化为广大中小学可吸收的[[Business as Usual|常态教学]]行为。
+> - **核心问题导向** 破除德国传统数理课堂中过度依赖孤立计算、缺乏[[Cognitive Activation|认知激活]]、排斥错误探索以及各校教师闭门单打独斗的体制弊端，探索如何将前沿教学实证发现转化为广大中小学可吸收的[[Business as Usual|常态教学]]行为。
 
 ---
 
@@ -94,7 +98,7 @@ updated: 2026-11-21
 
 > [!policy-design] 方案设计
 > - **项目目标** 提升中小学数理教学效率与学生[[Higher-Order Thinking Skills|高阶思维]]，培育以问题为导向、接纳错误与注重探究的新型课堂教学文化。
-> - **覆盖对象** 全德文理中学、[[Realschule|实科中学]]与[[Gesamtschule|综合中学]]的数学、物理、化学、生物任课教师与受试学生。
+> - **覆盖对象** 全德[[Gymnasium|文理中学]]、[[Realschule|实科中学]]与[[Gesamtschule|综合中学]]的数学、物理、化学、生物任课教师与受试学生。
 > - **十一大教学发展模块（Elf Module）** 项目提炼出 11 个具有明确认知心理学与教学论支撑的主题模块，包括：题目文化的重塑（Aufgabenkultur）、以错误为契机的反馈文化（Fehlerkultur）、自主探究与[[Metacognition|元认知]]学习（Selbstbestimmtes Lernen）、跨学科实践与实验探究（Forschendes Lernen）、认知激活与差[[Alienation|异化]]分层教学（Differenzierung）等。各校可根据自身校情灵活选取 2–3 个模块作为阶段攻坚焦点。
 > - **跨校教研网络（Schulnetzwerke）** 打破单体学校孤立状态，由地理位置相邻的 2–4 所学校结成基层教研联合体（Set）。每个联合体由学科教研组长和骨干教师组成，定期展开协同备课、互访听课与案例剖析。
 > - **区域协调员与专业支架** 设立区域教研协调员，由各州立研训与质量机构（[[German State Educational Institutes and Quality Agencies|Landesinstitute]]）会同大学学科专家，为协调员提供常态化的理论研修与咨询支架。
@@ -118,7 +122,7 @@ updated: 2026-11-21
 > - **顶层领导与资助方（BLK & BMBF & 各州教育部）** 负责宏观政策背书、跨州财政统筹与组织制度协调，确保项目享有合法的改革试验自主权与可持续经费。[[Argument_Grek_2009_JEdPolicy|(Grek, 2009, pp. 29–30)]]
 > - **科学研发与评估中枢（IPN Kiel）** 由曼弗雷德·普伦策尔（Manfred Prenzel）领衔，负责教学模块开发、评估[[Scale Development|量表编制]]、多轮实证成效追踪与全国协调员研修。
 > - **中层研训与行政中介（各州立研训与质量机构）** 各州立研究所（[[German State Educational Institutes and Quality Agencies|Landesinstitute]]）充当政策与基层的制度界面，负责区域协调员的日常管理与在职进修保障。
-> - **基层执行与实践网络（中小学校长与学科教研组）** 校长保障校内排课与研讨资源，一线数理教师在跨校网络中具体开展创新教学设计、课堂试错与反思迭代。
+> - **基层执行与实践网络（中小学校长与学科教研组）** 校长保障校内排课与研讨资源，一线数理教师在跨校网络中具体开展创新[[Instructional Design|教学设计]]、课堂试错与反思迭代。
 
 > [!pathways] 实施路径与管理
 > - **纵向专业支架与研修** 大学研究团队与州立机构定期向区域协调员提供最新认知心理学与教学论支架，避免一线探索偏离科学前沿。

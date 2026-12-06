@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 43
+person_related_count: 44
 person_related_level: 4
 person_related_stars: "💎⭐"
 person_related_color: "#fce7f3"
@@ -60,6 +60,7 @@ related_persons:
   - "[[Hans-Günter Rolff]]"
   - "[[Hilbert Meyer]]"
 related_facts:
+  - "[[Leibniz Institute for Science and Mathematics Education]]"
   - "[[TOSCA]]"
   - "[[Max Planck Institute for Human Development]]"
   - "[[Institute for Educational Quality Improvement]]"
@@ -76,13 +77,13 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-11-24
-updated: 2026-12-04
+updated: 2026-12-07
 ---
 
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 德国当代实证教育研究与教育心理学者，基尔大学教育学教授，基尔[[Gottfried Wilhelm Leibniz|莱布尼茨]]科学与数学教育研究所（IPN）执行所长，常设科学委员会（SWK）成员。
+> - **身份位置** 德国当代实证教育研究与教育心理学者，基尔大学教育学教授，基尔[[Gottfried Wilhelm Leibniz|莱布尼茨]]科学与数学教育研究所（[[Leibniz Institute for Science and Mathematics Education|IPN]]）执行所长，常设科学委员会（SWK）成员。
 > - **核心角色** 德语区大规模[[Academic Achievement|学业成就]]评估、国家教育标准监测与教师专业胜任力实证模型的核心领导者。
 > - **代表贡献** 联合主持 [[TOSCA]] 追踪项目，领导建构各联邦州国家教育标准监测体系，推动德国课堂教学深层结构与[[Three Basic Dimensions of Teaching Quality|三大基准维度]]的实证验证。
 

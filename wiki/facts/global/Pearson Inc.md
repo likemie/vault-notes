@@ -10,9 +10,9 @@ subtype: organization
 region: global
 fact_region: "global"
 fact_kind: "organization"
-fact_related_count: 0
-fact_related_level: 0
-fact_related_stars: "☆"
+fact_related_count: 10
+fact_related_level: 1
+fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
 org_type: "commercial-education-company"
 headquarters: ""
@@ -24,23 +24,33 @@ tags:
   - theme/standardized-testing
   - theme/marketization
   - theme/pisa
-related_concepts: []
+related_concepts:
+  - "[[International Large-Scale Assessments]]"
+  - "[[Global Education Industry]]"
+  - "[[Critique of PISA]]"
 related_theories: []
 related_methods: []
 related_instruments: []
-related_persons: []
-related_facts: []
-related_arguments: []
+related_persons:
+  - "[[Diane Ravitch]]"
+  - "[[Andreas Schleicher]]"
+related_facts:
+  - "[[OECD]]"
+  - "[[PISA]]"
+  - "[[PISA for Schools]]"
+  - "[[2014 Open Letter on PISA]]"
+related_arguments:
+  - "[[Argument_Sjøberg_2015_EJMSTE]]"
 confidence: medium
 status: active
 created: 2026-12-06
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 ---
 
 > [!claim] 核心定位
-> 培生集团（Pearson Inc.）是全球规模最大的教育测试与教育项目跨国商业公司。该公司通过中标并深度参与经济合作与发展组织（Organisation for Economic Co-operation and Development, [[OECD]]）国际学生评估项目（Programme for International Student Assessment, [[PISA]]）的核心测验开发，成为全球教育测试市场扩张与教育商业化进程中的关键私营行动者。[[Argument_Sjøberg_2015_EJMSTE|(Sjøberg, 2015)]]
+> 培生集团（Pearson Inc.）是全球规模最大的教育测试与教育项目跨国商业公司。该公司通过中标并深度参与[[OECD|经济合作与发展组织]]（Organisation for Economic Co-operation and Development, [[OECD]]）[[PISA|国际学生评估项目]]（Programme for International Student Assessment, [[PISA]]）的核心测验开发，成为全球教育测试市场扩张与教育商业化进程中的关键私营行动者。[[Argument_Sjøberg_2015_EJMSTE|(Sjøberg, 2015)]]
 
 > [!org-context] 机构背景
 > - **业务辐射与规模** 业务覆盖超过 80 个国家和地区，雇员规模约 40,000 人，已成为全球最大的教育测试与课程项目企业。
@@ -63,9 +73,9 @@ updated: 2026-12-06
 > [!debates] 核心争议交锋
 >
 > > [!axis] 公共教育定义权与商业利益冲突争议
-> > 批评者质疑将国际大规模教育评估的核心开发与运营委托给跨国营利性公司，是否导致公共教育的知识定义权与学校问责机制向商业资本倾斜。
+> > 批评者质疑将[[International Large-Scale Assessments|国际大规模教育评估]]的核心开发与运营委托给跨国营利性公司，是否导致公共教育的知识定义权与学校问责机制向商业资本倾斜。
 > >
-> > - **学术界与公共教育批评立场** 美国前助理教育部长、教育史与教育哲学教授戴安·拉维奇（Diane Ravitch）公开警告培生集团与 [[OECD]] 的深度绑定将威胁公共教育自主性，2014 年致施莱歇尔公开信（[[2014 Open Letter on PISA]]）亦将 PISA 与跨国营利性教育公司的合作列为核心抗议议题。[[Argument_Sjøberg_2015_EJMSTE|(Sjøberg, 2015)]]
+> > - **学术界与公共教育批评立场** 美国前助理教育部长、教育史与教育哲学教授[[Diane Ravitch|戴安·拉维奇]]（Diane Ravitch）公开警告培生集团与 [[OECD]] 的深度绑定将威胁公共教育自主性，2014 年致[[Andreas Schleicher|施莱歇尔]]公开信（[[2014 Open Letter on PISA]]）亦将 PISA 与跨国营利性教育公司的合作列为核心抗议议题。[[Argument_Sjøberg_2015_EJMSTE|(Sjøberg, 2015)]]
 
 > [!citation-card] 戴安·拉维奇（Diane Ravitch）对培生集团介入公共教育的警示
 > 我们是否准备好把我们的孩子、我们的教师以及我们对知识的定义权拱手交给培生集团？[[Argument_Sjøberg_2015_EJMSTE|(Ravitch, 2012, 引自 Sjøberg, 2015)]]

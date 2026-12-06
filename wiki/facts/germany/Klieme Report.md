@@ -12,7 +12,7 @@ subtype: policy
 region: germany
 fact_region: "germany"
 fact_kind: "policy"
-fact_related_count: 37
+fact_related_count: 39
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#dbeafe"
@@ -59,8 +59,10 @@ related_facts:
   - "[[Vergleichsarbeiten]]"
   - "[[TIMSS]]"
   - "[[IQB-Bildungstrend]]"
+  - "[[Leibniz Institute for Science and Mathematics Education]]"
   - "[[Hauptschule]]"
   - "[[Realschule]]"
+  - "[[Gymnasium]]"
   - "[[PISA Shock in Germany]]"
 related_arguments:
   - "[[Argument_Niemann_Martens_2018_GSP]]"
@@ -71,7 +73,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-27
-updated: 2026-11-21
+updated: 2026-12-07
 ---
 
 ---
@@ -110,7 +112,7 @@ updated: 2026-11-21
 ---
 
 > [!actor-grid] 权力—立场矩阵
-> - **科学论证主导方 / 实证教育学专家网络** 埃克哈德·克利姆及 DIPF、IPN 等专业研究所专家。将心理测量学与胜任力模型确立为克服政治僵局的技术权威基础。
+> - **科学论证主导方 / 实证教育学专家网络** 埃克哈德·克利姆及 DIPF、[[Leibniz Institute for Science and Mathematics Education|IPN]] 等专业研究所专家。将心理测量学与胜任力模型确立为克服政治僵局的技术权威基础。
 > - **政策决策与采纳方 / BMBF 联邦政府与 KMK 各州文教部** 联邦教研部依托专项资金注入与跨州协调机制，推动各州文教部长借助外部危机打破文化主权否决壁垒，全票达成国家标准共识。
 > - **人文哲学反思方 / 传统大学教育学者与哲学家** 担忧基于技能指标的胜任力构念会窄化德国深厚的教养（[[Bildung]]）哲学，批评量化测评将学校[[Alienation|异化]]为应试工厂。
 > - **基层执行与专业群体 / 中小学教师与教师联合会** 欢迎清晰的学业期待与诊断工具，但强烈警惕统一测试演变为公开排名与针对教师个人的惩罚性问责工具。
@@ -130,7 +132,7 @@ updated: 2026-11-21
 > - **实现治理范式历史性翻转** 终结了德国教育界长期偏重行政教学大纲（Lehrpläne）的输入控制惯性，开启了基于证据的产出监测（[[Output-Oriented Governance|Output-Orientierung]]）时代。
 > - **确立经验实证教育科学的主导地位** 推动德国教育学界整体完成了从思辨哲学向经验实证研究（[[Empirische Unterrichtsforschung|Empirische Bildungsforschung]]）的体制转移，实证专家网络成为国家教育决策的核心智囊。
 > - **构建[[Topological Spatialisation|拓扑空间化]]新型规训体系** 在严格恪守宪法禁止公开学校排名的法律底线下，依托克利姆报告构想的 IQB [[Data Infrastructure|数据基础设施]]，在微观学校现场与宏观国家标准之间架设了远距离的隐蔽监控回路。[[Argument_Hartong_2018_GSE|(Hartong, 2018)]]
-> - **技术标准与三轨分流禁忌的政治共谋** 克利姆报告聚焦于[[Hauptschule|主要中学]]与[[Realschule|实科中学]]的胜任力层级研发，刻意回避对文法中学及早期[[Tracking|分轨制]]结构的制度反思，使技术标准的引入兼顾了各派政治势力维持三轨体系不变的政治共识（[[Argument_Ertl_2006_ORE|Ertl, 2006, pp. 625–626]]）。
+> - **技术标准与三轨分流禁忌的政治共谋** 克利姆报告聚焦于[[Hauptschule|主要中学]]与[[Realschule|实科中学]]的胜任力层级研发，刻意回避对[[Gymnasium|文法中学]]及早期[[Tracking|分轨制]]结构的制度反思，使技术标准的引入兼顾了各派政治势力维持三轨体系不变的政治共识（[[Argument_Ertl_2006_ORE|Ertl, 2006, pp. 625–626]]）。
 
 ---
 

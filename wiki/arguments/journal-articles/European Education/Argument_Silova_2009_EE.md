@@ -80,6 +80,7 @@ related_facts:
   - "[[Gesamtschule]]"
   - "[[Realschule]]"
   - "[[Grammar School]]"
+  - "[[Leibniz Institute for Science and Mathematics Education]]"
   - "[[Max Planck Institute for Human Development]]"
   - "[[International Institute for Educational Planning]]"
   - "[[Leibniz Institute for Educational Research and Educational Information]]"
@@ -93,14 +94,14 @@ sources:
 part_of:
 status: draft
 created: 2026-11-19
-updated: 2026-11-21
+updated: 2026-12-07
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Silova_2009_EE"
 argument_key: "Argument_Silova_2009_EE"
 argument_display_title: "The changing frontiers of comparative education: A forty-year retrospective on European Education"
 argument_kind: "journal-article"
-argument_related_count: 63
+argument_related_count: 64
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -278,7 +279,7 @@ issuing_organization: ""
 > | **布赖恩·霍姆斯**<br>（[[Brian Holmes]]） | 伦敦大学教育学院（英国） | 比较教育学讲席教授，假说演绎[[Problem Approach\|问题法]]开创者。 | 强化欧洲批判理性主义视角，倡导结合政策问题开展多国体制对质。 |
 > | **托斯滕·胡森**<br>（[[Torsten Husén]]） | 斯德哥尔摩大学（瑞典） | 国际教育评价权威，IEA 首任理事会主席，瑞典综合学校架构师。 | 引入北欧民主化综合教育改革蓝图，兼顾跨国量化数据与政策文脉考量。 |
 > | **[[Philip J. Idenburg\|菲利普·J·伊登堡]]**<br>（Philip J. Idenburg） | 阿姆斯特丹大学（荷兰） | 著名统计学家、教育社会学家，荷兰中央统计局前局长。 | 倡导打破国家自足封闭倾向，确立期刊作为通向世界知识门户的跨国地位。 |
-> | **约瑟夫·马约**<br>（Joseph Majault） | 国家教育研究院（Institut Pédagogique National, IPN，法国） | 法国中央教育科研管理中枢核心负责人、课程改革专家。 | 打通法国国家教育改革官方白皮书与一手课程法令的系统英译通道。 |
+> | **约瑟夫·马约**<br>（Joseph Majault） | 国家教育研究院（Institut Pédagogique National, [[Leibniz Institute for Science and Mathematics Education\|IPN]]，法国） | 法国中央教育科研管理中枢核心负责人、课程改革专家。 | 打通法国国家教育改革官方白皮书与一手课程法令的系统英译通道。 |
 > | **R. L. 普朗克**<br>（R. L. Plancke） | 根特大学（比利时） | 著名教育史学家，欧洲教育史文献学权威学者。 | 强化低地国家及双语地区的史料整理规范，守护一手档案文献学传统。 |
 > | **索尔·B·罗宾逊**<br>（Saul B. Robinsohn） | [[Max Planck Institute for Human Development\|马克斯·普朗克人类发展研究所]]（西德） | 柏林马普所教育研究中心主任，[[International Institute for Educational Planning\|联合国教科文组织国际教育规划研究所]]（International Institute for Educational Planning, IIEP）前所长。 | 组织西德课程改革与教学法实验成果跨国传播，搭建英德双向学术网络。 |
 > | **瓦尔特·舒尔策**<br>（Walter Schultze） | [[Leibniz Institute for Educational Research and Educational Information\|德国国际教育研究所]]（Deutsches Institut für Internationale Pädagogische Forschung, DIPF，西德） | 法兰克福 DIPF 资深比较教育专家，欧洲学校体制比较学者。 | 提供西德各州教育重建的一手实证报告，协助构建德英比较术语表。 |

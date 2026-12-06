@@ -12,7 +12,7 @@ cssclasses:
   - person-page
 nationality: "germany"
 person_region: "germany"
-person_related_count: 42
+person_related_count: 46
 person_related_level: 4
 person_related_stars: "💎⭐"
 person_related_color: "#fce7f3"
@@ -30,6 +30,8 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Tripartite School System]]"
   - "[[Academic Achievement]]"
+  - "[[Cognitive Activation]]"
+  - "[[Teacher Subject Matter Knowledge]]"
   - "[[Effective Teaching]]"
   - "[[Bildung]]"
   - "[[Construct]]"
@@ -64,6 +66,8 @@ related_facts:
   - "[[COACTIV]]"
   - "[[TIMSS]]"
   - "[[TOSCA]]"
+  - "[[Gymnasium]]"
+  - "[[Leibniz Institute for Science and Mathematics Education]]"
   - "[[Standing Conference of the Ministers of Education and Cultural Affairs]]"
   - "[[OECD]]"
   - "[[Hauptschule]]"
@@ -76,7 +80,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-21
-updated: 2026-11-21
+updated: 2026-12-07
 ---
 
 ---
@@ -87,7 +91,7 @@ updated: 2026-11-21
 > - **代表贡献** 主持首届德国 PISA 2000 国际测评与各州横向比照（[[PISA-Ländervergleich]]），实证测定并揭示德国教育体系中[[Socioeconomic Status|家庭社会经济背景]]及[[Immigrant Status|移民身份]]对学业晋升的强效束缚；与马蕾克·昆特（Mareike Kunter）共同开创 [[COACTIV]] 教师专业胜任力模型；主持德国 [[TIMSS]] 与 [[TOSCA]] 纵向追踪项目，奠定了现代德语区实证教育研究的心理测量学[[Paradigm|范式]]。
 
 > [!citation-card] 鲍默特论德国分轨教育中社会选拔对学业选拔的替代（Baumert et al., 2003）
-> 德国[[Tripartite School System|三轨学制]]原本以基于[[Academic Achievement|学业成就]]的能力选拔为制度法理，但在实际运行中高度受制于家庭社会阶层背景与移民身份所决定的社会分选机制。管理层家庭子女升入文法中学的几率达到非技术劳工家庭子女的约五倍。(Baumert & Schümer, 2001, p. 355; Baumert et al., 2003; 引自 [[Argument_Ertl_2006_ORE|Ertl, 2006, p. 620]])
+> 德国[[Tripartite School System|三轨学制]]原本以基于[[Academic Achievement|学业成就]]的能力选拔为制度法理，但在实际运行中高度受制于家庭社会阶层背景与移民身份所决定的社会分选机制。管理层家庭子女升入[[Gymnasium|文法中学]]的几率达到非技术劳工家庭子女的约五倍。(Baumert & Schümer, 2001, p. 355; Baumert et al., 2003; 引自 [[Argument_Ertl_2006_ORE|Ertl, 2006, p. 620]])
 >
 > *“Im gegliederten Schulwesen überlagert die Sozialselektion die Leistungsselektion in erheblichem Maße: Kinder aus oberen Dienstklassen haben eine fünfmal höhere Chance auf den Besuch eines Gymnasiums als Kinder ungelernter Arbeiter.”*
 
@@ -97,7 +101,7 @@ updated: 2026-11-21
 > - **1941** 出生于德国。
 > - **1960s–1970s** 在汉堡大学和图宾根大学攻读古典语文学、哲学与心理学，取得博士学位。
 > - **1982** 通过心理学教授资格评审（Habilitation）。
-> - **1991–1996** 担任基尔大学[[Gottfried Wilhelm Leibniz|莱布尼茨]]科学与数学教育研究所（IPN）所长，主持德国参与国际数学与科学[[Trend Study|趋势研究]]（TIMSS）的全国测验与扩展研究。
+> - **1991–1996** 担任基尔大学[[Gottfried Wilhelm Leibniz|莱布尼茨]]科学与数学教育研究所（[[Leibniz Institute for Science and Mathematics Education|IPN]]）所长，主持德国参与国际数学与科学[[Trend Study|趋势研究]]（TIMSS）的全国测验与扩展研究。
 > - **1996–2010** 担任柏林马克斯·[[Max Planck|普朗克]]人类发展研究所（MPIB）所长兼教育学与教育系统中心主任，开创全德规模最大的实证教育研究学术重镇。
 > - **2000–2003** 出任德国 PISA 研究联合体（Deutsches PISA-Konsortium）发言人与首席科学家，主持发布引发“PISA 震荡”的德国国家报告《PISA 2000：学生基本素养国际比较》以及 2002 年首届各州比较报告。(Baumert et al., 2002)
 > - **2003–2010** 联合马蕾克·昆特启动并主持著名的 COACTIV 纵向追踪课题，建立了当代教师专业知识与课堂教学质量研究的基础[[Analytic Framework|分析框架]]。
@@ -110,7 +114,7 @@ updated: 2026-11-21
 > - **1997 — *TIMSS/Mathematisch-naturwissenschaftlicher Unterricht im internationalen Vergleich: Deskriptive Befunde*** 主持发布德国 TIMSS 首份国家报告，首次用国际横向经验数据揭示德国理科中等教育的质量短板。
 > - **2001 — *PISA 2000: Basiskompetenzen von Schülerinnen und Schülern im internationalen Vergleich*** 确立德国后 PISA 改革的实证基石，系统揭示阶层背景与移民身份对学业成就与学制分流的支配性影响。(Baumert & Schümer, 2001)
 > - **2002 — *PISA 2000: Die Länder der Bundesrepublik Deutschland im Vergleich*** 首次系统测定全德十六个联邦州之间的学业成就鸿沟，直接推动了各州文教部长联席会议（[[Standing Conference of the Ministers of Education and Cultural Affairs|KMK]]）国家监测框架的诞生。(Baumert et al., 2002)
-> - **2013 — *Cognitive Activation in the Mathematics Classroom and Professional Competence of Teachers: Results from the COACTIV Project* (with Mareike Kunter et al.)** 系统实证检验教师学科教学知识（PCK）与课堂认知激活对中学生数学学业增值的独特预测作用。
+> - **2013 — *[[Cognitive Activation]] in the Mathematics Classroom and Professional Competence of Teachers: Results from the COACTIV Project* (with Mareike Kunter et al.)** 系统实证检验教师学科教学知识（PCK）与课堂认知激活对中学生数学学业增值的独特预测作用。
 
 ---
 
@@ -122,7 +126,7 @@ updated: 2026-11-21
 > >
 > > *“Die Kopplung von sozialer Herkunft und Schulerfolg ist in Deutschland ungewöhnlich eng. Auch bei gleicher kognitiver Grundfähigkeit und gleicher Lesekompetenz haben Kinder aus oberen Sozialschichten eine deutlich höhere Chance, ein Gymnasium zu besuchen.”*
 
-> [!person-thesis] 主张二｜教师专业胜任力以学科内容知识与学科教学知识为核心，构成了课堂深度认知激活的关键因果支撑
+> [!person-thesis] 主张二｜教师专业胜任力以[[Teacher Subject Matter Knowledge|学科内容知识]]与学科教学知识为核心，构成了课堂深度认知激活的关键因果支撑
 > 鲍默特与昆特在 COACTIV 研究中构建了教师专业胜任力整合模型，强调教师的[[Effective Teaching|有效教学]]能力由学科知识（Content Knowledge, CK）、学科教学知识（Pedagogical Content Knowledge, PCK）和一般教学法知识（Pedagogical Knowledge, PK）共同决定。经验研究证实，教师的学科教学知识对学生数学学业进展具有直接的正向解释力，该效应通过课堂教学的“认知激活”（kognitive Aktivierung）与支持性任务设计发挥中介作用。教学专业性具有清晰的学科特定性，不可被泛化的通用教学策略所替代。
 >
 > > [!thesis-quote] 《COACTIV 项目研究结果》（2013）

@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 20
+person_related_count: 24
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -28,15 +28,18 @@ tags:
 related_concepts:
   - "[[Effective Teaching]]"
   - "[[Knowledge Mediation]]"
+  - "[[Didactic Analysis]]"
   - "[[Bildung]]"
   - "[[Praxis]]"
   - "[[Knowledge Transfer]]"
   - "[[Paradigm]]"
   - "[[Educational Evidence Clearinghouses]]"
   - "[[Classroom Management]]"
+  - "[[Cognitive Activation]]"
   - "[[Educational Brokerage Agency]]"
   - "[[Evidence-Informed Practice]]"
   - "[[Research-Practice Gap]]"
+  - "[[International Education]]"
 related_theories: []
 related_methods:
   - "[[Meta-analysis]]"
@@ -47,6 +50,7 @@ related_persons:
   - "[[Richard J. Shavelson]]"
 related_facts:
   - "[[Clearing House Unterricht]]"
+  - "[[Leibniz Institute for Science and Mathematics Education]]"
   - "[[Federal Ministry of Education and Research]]"
   - "[[Qualitätsoffensive Lehrerbildung]]"
   - "[[Zentrum für internationale Bildungsvergleichsstudien]]"
@@ -55,7 +59,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-18
-updated: 2026-12-04
+updated: 2026-12-07
 ---
 
 ---
@@ -70,7 +74,7 @@ updated: 2026-12-04
 > [!timeline] 生平与职涯
 > - **1974** 出生于德国巴伐利亚州。
 > - **1994–2000** 于雷根斯堡大学与慕尼黑大学攻读心理学与教育学，获心理学硕士学位。
-> - **2000–2003** 进入基尔大学[[Gottfried Wilhelm Leibniz|莱布尼茨]]科学与数学教育研究所（IPN），参与德国视频教学分析重大专项，获心理学博士学位。
+> - **2000–2003** 进入基尔大学[[Gottfried Wilhelm Leibniz|莱布尼茨]]科学与数学教育研究所（[[Leibniz Institute for Science and Mathematics Education|IPN]]），参与德国视频[[Didactic Analysis|教学分析]]重大专项，获心理学博士学位。
 > - **2005–2006** 赴美国斯坦福大学教育学院担任访问学者，与[[Richard J. Shavelson\|理查德·沙维尔森]]（Richard J. Shavelson）展开深度学术合作，系统梳理国际[[Effective Teaching\|有效教学]][[Meta-analysis\|元分析]]。
 > - **2007** 在国际权威期刊 *Review of Educational Research* 发表有效教学十年元分析综述，奠定在教学有效性综合领域的国际学术声誉。
 > - **2007–2009** 担任耶拿大学教育心理学教授。
@@ -102,7 +106,7 @@ updated: 2026-12-04
 ---
 
 > [!influence-path] 影响路径
-> - **理论路径** 推进了[[Effective Teaching\|有效教学]]研究与学习科学理论的交叉整合；与[[Richard J. Shavelson\|沙维尔森]]共同提出的成分模型澄清了不同教学维度（[[Classroom Management\|课堂管理]]、支持性教学氛围、认知激活）与学习产出之间的复杂中介机制。
+> - **理论路径** 推进了[[Effective Teaching\|有效教学]]研究与学习科学理论的交叉整合；与[[Richard J. Shavelson\|沙维尔森]]共同提出的成分模型澄清了不同教学维度（[[Classroom Management\|课堂管理]]、支持性教学氛围、[[Cognitive Activation|认知激活]]）与学习产出之间的复杂中介机制。
 > - **方法路径** 引领了课堂视频分析技术在教师评价中的应用，开发了标准化的 Observer 教学视频评估规程；确立了面向教育实践的 11 步[[Meta-analysis\|元分析]]二次加工转译标准。
 > - **政策路径** 作为首席专家参与德国联邦与各州重大教育改革政策咨询，推动设立国家级教师教育循证标准与数字化能力框架。
 > - **跨国与跨领域传播** 创设德语区首个教育证据清算平台，填补了欧洲大陆在教育循证中介机构建设上的制度空白，为奥地利、瑞士等德语国家的教师教育改革提供了可复制样本。
@@ -124,6 +128,6 @@ updated: 2026-12-04
 > | [[Evidence-Informed Practice]] | 概念 | 倡导将最佳实证证据与教师专业知觉、情境判断相融合的审慎循证[[Paradigm\|范式]]。 |
 > | [[Research-Practice Gap]] | 概念 | 揭示德国教育科研理论生产与课堂行动之间的转移难题并提供中介化解决方案。 |
 > | [[Clearing House Unterricht]] | 事实 | 作为创始人与首席科学家全面指导平台建设与标准研发，于 2017 年在慕尼黑工业大学创立并持续主持运营。 |
-> | [[Zentrum für internationale Bildungsvergleichsstudien]] | 事实 | 依托德国国际教育比较研究中心体系推进循证师资教育与实证评估协同。 |
+> | [[Zentrum für internationale Bildungsvergleichsstudien]] | 事实 | 依托德国[[International Education\|国际教育]]比较研究中心体系推进循证师资教育与实证评估协同。 |
 > | [[Federal Ministry of Education and Research]] | 事实 | 其科研项目资助体系为清算中心早期孵化提供了关键国家体制支持。 |
 > | [[Qualitätsoffensive Lehrerbildung]] | 事实 | 依托“教师教育质量攻坚计划”立项资助推动德语区教师教育循证平台建设。 |

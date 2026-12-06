@@ -10,7 +10,7 @@ subtype: organization
 region: germany
 fact_region: "germany"
 fact_kind: "organization"
-fact_related_count: 48
+fact_related_count: 49
 fact_related_level: 4
 fact_related_stars: "💎⭐"
 fact_related_color: "#dcfce7"
@@ -38,6 +38,7 @@ related_concepts:
   - "[[Self-Regulated Learning]]"
   - "[[Game-Based Learning]]"
   - "[[Didaktik]]"
+  - "[[Subject Didactics]]"
   - "[[Effective Teaching]]"
   - "[[Flipped Classrooms]]"
   - "[[Generative Artificial Intelligence]]"
@@ -83,7 +84,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-18
-updated: 2026-11-25
+updated: 2026-12-07
 ---
 
 > [!claim] 核心定位
@@ -107,7 +108,7 @@ updated: 2026-11-25
 
 > [!actor-grid] 组织治理架构
 > - **学术与项目主持** 由慕尼黑工业大学教育心理学讲席教授[[Tina Seidel\|蒂娜·赛德尔]]（Tina Seidel）与研究主管马克西米利安·克诺格勒（Maximilian Knogler）领衔，统筹学术标准研制与证据中介生态建设。
-> - **跨学科专职研发团队** 汇聚来自教育心理学、一般教学论（Allgemeine [[Didaktik]]）、学科教学论（Fachdidaktik）与媒体教育学领域的跨学科研究人员，承担高阶实证文献综合与数字交互资源开发。
+> - **跨学科专职研发团队** 汇聚来自教育心理学、一般教学论（Allgemeine [[Didaktik]]）、[[Subject Didactics|学科教学论]]（Fachdidaktik）与媒体教育学领域的跨学科研究人员，承担高阶实证文献综合与数字交互资源开发。
 > - **外部资助与协同网络** 早期依托 [[Federal Ministry of Education and Research\|BMBF]] 与 [[Qualitätsoffensive Lehrerbildung\|QLB]] 国家公法资助，当前依托威廉·施特默基金会长效公益资助，横向联结全德各州师资进修学院、[[Fraunhofer Society Model|弗劳恩霍夫学会]]相关项目以及国际比较中心（[[Zentrum für internationale Bildungsvergleichsstudien\|ZIB]]）。[[Argument_Knogler_2025_BB\|(Knogler et al., 2025, pp. 14, 16)]]
 
 > [!pathways] 业务运行机制

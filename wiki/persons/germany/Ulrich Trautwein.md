@@ -9,10 +9,10 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 19
-person_related_level: 1
-person_related_stars: "⭐"
-person_related_color: "#dbeafe"
+person_related_count: 24
+person_related_level: 2
+person_related_stars: "⭐⭐"
+person_related_color: "#e0e7ff"
 born: "1972"
 died: ""
 lifespan: "1972–至今"
@@ -26,6 +26,7 @@ related_concepts:
   - "[[Disciplinary Socialization]]"
   - "[[Homework]]"
   - "[[Variable]]"
+  - "[[Instructional Design]]"
   - "[[Student Engagement]]"
   - "[[Reflexivity]]"
   - "[[Certainty of Knowledge]]"
@@ -38,9 +39,13 @@ related_instruments:
   - "[[Global Certainty Scale]]"
 related_persons:
   - "[[Jürgen Baumert]]"
+  - "[[Olaf Köller]]"
 related_facts:
+  - "[[Institute of Education Sciences]]"
   - "[[Max Planck Institute for Human Development]]"
   - "[[TOSCA]]"
+  - "[[Gymnasium]]"
+  - "[[Leibniz Institute for Science and Mathematics Education]]"
   - "[[PISA]]"
 related_arguments:
   - "[[Argument_Trautwein_2007_CEP]]"
@@ -49,13 +54,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-08-19
-updated: 2026-12-04
+updated: 2026-12-07
 ---
 
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 德国当代教育心理学家、图宾根大学 Hector 教育科学与心理学研究所（Hector Research Institute of Education Sciences and Psychology）所长、原柏林[[Max Planck Institute for Human Development|马克斯·普朗克人类发展研究所]]（MPIB）核心研究员。
+> - **身份位置** 德国当代教育心理学家、图宾根大学 Hector 教育科学与心理学研究所（Hector Research [[Institute of Education Sciences]] and Psychology）所长、原柏林[[Max Planck Institute for Human Development|马克斯·普朗克人类发展研究所]]（MPIB）核心研究员。
 > - **核心角色** 德国实证教育研究（Empirical Educational Research）学派代表人物，主导多项大型国家与州级教育追踪项目（如 [[TOSCA]]）。
 > - **代表贡献** 推动将[[Epistemological Beliefs\|认识论信念]]与非认知心理特质纳入大规模[[Academic Achievement\|学业成就]]因果模型；确立大学专业分流中的[[Disciplinary Socialization\|学科社会化]]与自我选择机制；运用多层[[Longitudinal Study|纵向研究]]拆解[[Homework|家庭作业]]在班级轨道与学生先前成绩层面的因果分化。
 
@@ -63,16 +68,16 @@ updated: 2026-12-04
 
 > [!timeline] 生平与职涯
 > - **1972 年** 出生于德国。
-> - **2000–2008 年** 任职于柏林[[Max Planck Institute for Human Development|马克斯·普朗克人类发展研究所]]（MPIB）教育研究中心，与 [[Jürgen Baumert]]、Olaf Köller et al. 共同设计并主持 [[TOSCA]] 大型纵向追踪项目。
+> - **2000–2008 年** 任职于柏林[[Max Planck Institute for Human Development|马克斯·普朗克人类发展研究所]]（MPIB）教育研究中心，与 [[Jürgen Baumert]]、[[Olaf Köller]] et al. 共同设计并主持 [[TOSCA]] 大型纵向追踪项目。
 > - **2008 年至今** 担任图宾根大学教育科学与心理学全职教授，创办并领导 Hector 教育科学与心理学研究所，成为欧洲实证教育心理学研究重镇。
 
 ---
 
 > [!work-line] 主要著作
-> - **2004 — *Wege zur Hochschulreife in Baden-Württemberg ([[TOSCA]])*** 确立巴登-符腾堡州文理中学转型与大学升学[[Cohort Study\|追踪研究]]的实证框架。[[Argument_Trautwein_2007_CEP\|(Köller, Watermann, Trautwein, & Lüdtke, 2004, 引自 Trautwein & Lüdtke, 2007)]]
+> - **2004 — *Wege zur Hochschulreife in Baden-Württemberg ([[TOSCA]])*** 确立巴登-符腾堡州[[Gymnasium|文理中学]]转型与大学升学[[Cohort Study\|追踪研究]]的实证框架。[[Argument_Trautwein_2007_CEP\|(Köller, Watermann, Trautwein, & Lüdtke, 2004, 引自 Trautwein & Lüdtke, 2007)]]
 > - **2007 — *[[Epistemological Beliefs]], school achievement, and college major*** 运用潜[[Variable\|变量]]结构方程模型确立确定性信念对[[Academic Achievement\|学业成绩]]的净负向预测力及[[Disciplinary Socialization\|学科社会化]]机制。[[Argument_Trautwein_2007_CEP\|(Trautwein & Lüdtke, 2007)]]
 > - **2009 — *Predicting homework motivation and homework effort in six school subjects* (with O. Lüdtke et al.)** 针对瑞士学校系统开展[[Homework|家庭作业]]多层纵向分析，证实控制中学分轨类型后班级层面的作业量正向效应消失，控制先前成绩后学生层面的作业耗时与后续成绩增值呈负相关，揭示双变量[[Meta-analysis|元分析]]的简化代价。[[Argument_Pant_2014_VisibleEvidence|(Pant, 2014, pp. 138–139)]]
-> - **2013 — *Psychologie des Unterrichts* (with Mareike Kunter)** 系统阐述经验心理学取向的教与学研究，在德国教育科学教学论存在经验研究缺口的背景下，主张以经验教与学心理学研究为课堂教学设计提供依据。[[Argument_VonOlberg_2014_GeneralDidactics|(von Olberg, 2014, p. 63)]]
+> - **2013 — *Psychologie des Unterrichts* (with Mareike Kunter)** 系统阐述经验心理学取向的教与学研究，在德国教育科学教学论存在经验研究缺口的背景下，主张以经验教与学心理学研究为课堂[[Instructional Design|教学设计]]提供依据。[[Argument_VonOlberg_2014_GeneralDidactics|(von Olberg, 2014, p. 63)]]
 
 ---
 
@@ -88,7 +93,7 @@ updated: 2026-12-04
 
 > [!person-network] 关系网络
 > - **研究伙伴** Oliver Lüdtke — 长期方法论与统计建模合作同事。
-> - **研究伙伴** Olaf Köller — [[Max Planck Institute for Human Development|MPIB]] / IPN 资深合作同事，共同主持 [[TOSCA]]。
+> - **研究伙伴** Olaf Köller — [[Max Planck Institute for Human Development|MPIB]] / [[Leibniz Institute for Science and Mathematics Education|IPN]] 资深合作同事，共同主持 [[TOSCA]]。
 > - **研究伙伴** Jürgen Baumert — MPIB 教育研究中心主任、[[PISA]] 德国首席科学家。
 
 ---

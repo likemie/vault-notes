@@ -10,7 +10,7 @@ subtype: organization
 region: germany
 fact_region: "germany"
 fact_kind: "organization"
-fact_related_count: 31
+fact_related_count: 34
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#dcfce7"
@@ -37,9 +37,11 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[School Inspection]]"
   - "[[Causality]]"
+  - "[[Immigrant Status]]"
   - "[[Cultural Capital]]"
   - "[[Interaction Effect]]"
   - "[[21st Century Skills and Competencies Discourse]]"
+  - "[[Evidence-Based Teaching]]"
   - "[[Critical Thinking]]"
   - "[[Educational Evidence Clearinghouses]]"
   - "[[Data Infrastructure]]"
@@ -58,6 +60,7 @@ related_facts:
   - "[[OECD]]"
   - "[[PISA]]"
   - "[[Leibniz Institute for Educational Research and Educational Information]]"
+  - "[[Leibniz Institute for Science and Mathematics Education]]"
   - "[[Clearing House Unterricht]]"
   - "[[Gesamtstrategie zum Bildungsmonitoring]]"
   - "[[Institute for Educational Quality Improvement]]"
@@ -68,7 +71,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-18
-updated: 2026-11-14
+updated: 2026-12-07
 ---
 
 ---
@@ -78,14 +81,14 @@ updated: 2026-11-14
 
 > [!org-context] 机构背景
 > - **成立时间 / 创设背景** 创设于 2010 年，立项契机在于 2000 年“PISA 震荡”（[[PISA Shock\|PISA-Schock]]）后，德国亟需建立常设化、高水准的国家学术基础设施，以摆脱以往每届大型国际测评临时组建大学科研团队竞标带来的碎片化与方法断层。
-> - **总部地点与三方联合架构** 实体总部设于慕尼黑工业大学（TUM 社会科学与技术学院教育系）；由三大权威科研实体组成紧密联合体：慕尼黑工业大学（TUM，牵头主持机构）、[[Leibniz Institute for Educational Research and Educational Information\|莱布尼茨教育研究与教育信息研究所]]（DIPF，法兰克福/柏林）以及[[Gottfried Wilhelm Leibniz|莱布尼茨]]科学与数学教育研究所（IPN，基尔）。
+> - **总部地点与三方联合架构** 实体总部设于慕尼黑工业大学（TUM 社会科学与技术学院教育系）；由三大权威科研实体组成紧密联合体：慕尼黑工业大学（TUM，牵头主持机构）、[[Leibniz Institute for Educational Research and Educational Information\|莱布尼茨教育研究与教育信息研究所]]（DIPF，法兰克福/柏林）以及[[Gottfried Wilhelm Leibniz|莱布尼茨]]科学与数学教育研究所（[[Leibniz Institute for Science and Mathematics Education|IPN]]，基尔）。
 > - **法人属性与经费保障** 由联邦公共财政（BMBF）与 16 个联邦州（通过 KMK）按协议长期各半联合资助，具备官方特许的国家科研与测评法定职能。
 > - **核心宗旨与服务对象** 宗旨是长期追踪德国学生在数学、阅读与科学领域的素养水平及变动趋势，揭示[[Socioeconomic Status|家庭社会经济背景]]对教育机会的制约机制；直接服务于联邦与各州教育行政部门、中小学校长、教师培训机构以及教育实证学者。
 
 ---
 
 > [!dev-timeline] 组织发展历程
-> - **2010–2012 — 机构创建与体制化奠基** [[Federal Ministry of Education and Research\|BMBF]] 与 [[Standing Conference of the Ministers of Education and Cultural Affairs\|KMK]] 签署共建协议，选址慕尼黑工业大学设立 [[Zentrum für internationale Bildungsvergleichsstudien|ZIB]] 实体；汇聚克里斯蒂娜·赖斯（Kristina Reiss）等知名学者，正式承接 [[PISA]] 2012 德国国家测评的研发与实施任务。
+> - **2010–2012 — 机构创建与体制化确立** [[Federal Ministry of Education and Research\|BMBF]] 与 [[Standing Conference of the Ministers of Education and Cultural Affairs\|KMK]] 签署共建协议，选址慕尼黑工业大学设立 [[Zentrum für internationale Bildungsvergleichsstudien|ZIB]] 实体；汇聚克里斯蒂娜·赖斯（Kristina Reiss）等知名学者，正式承接 [[PISA]] 2012 德国国家测评的研发与实施任务。
 > - **2013–2019 — 周期性国家测评深化与周期扩展** 连续主导完成 PISA 2015（聚焦[[Scientific Literacy\|科学素养]]）与 PISA 2018（聚焦阅读素养）的德国国家报告；开创将国际标准化测验与德国各州课程标准微观比对的方法体系。
 > - **2020–至今 — 跨机构证据协同与“[[Clearing House Unterricht\|CHU]] x ZIB”双轨模式** 统筹发布经历新冠疫情冲击的 PISA 2022 报告；与同设于慕尼黑工业大学的[[Clearing House Unterricht\|德国教学研究清算中心]]（CHU）正式建立深度战略合作机制（CHU x ZIB），探索将宏观国家监测与微观教学效能证据相融通的新型[[Knowledge Mediation\|知识中介]][[Paradigm\|范式]]。
 
@@ -99,7 +102,7 @@ updated: 2026-11-14
 
 > [!pathways] 业务运行机制
 > - **国际标准化测验实施规程** 严谨遵循 [[OECD]] [[PISA]] 国际操作规范，统筹全德 16 个联邦州数以百计代表性中学的抽样抽班、计算机化考试与保密题库管理。
-> - **背景问卷与社会阶层梯度建模** 深度采集学生、家长、教师及校长的全套背景问卷，运用复杂[[Hierarchical Linear Model\|多水平模型]]（HLM）剥离学校类型、移民背景与家庭社会[[Cultural Capital\|文化资本]]（ESCS）的[[Interaction Effect\|交互效应]]。
+> - **背景问卷与社会阶层梯度建模** 深度采集学生、家长、教师及校长的全套背景问卷，运用复杂[[Hierarchical Linear Model\|多水平模型]]（HLM）剥离学校类型、[[Immigrant Status|移民背景]]与家庭社会[[Cultural Capital\|文化资本]]（ESCS）的[[Interaction Effect\|交互效应]]。
 > - **政策报告与公众转译发布** 协同 KMK 与 BMBF 在柏林同步召开国家发布会，出版长篇国家研究专著，出具面向各州教育改革的政策建议案。
 
 ---
@@ -124,7 +127,7 @@ updated: 2026-11-14
 > [!finding-cards] 关键成效与辐射影响
 > 1. **终结国家测评动荡，确立常设学术重镇** 彻底解决了德国以往由单一大学教授团队短期竞标承接 [[PISA]] 导致的队伍解散与标准断层，成为德国教育实证监测不可动摇的国家支柱。
 > 2. **深刻重塑德国基础教育立法与课标改革** 其揭示的德国教育成就与家庭背景高度绑定的实证数据，直接促成全德推进全日制学校建设（Ganztagsschulen）、国家教育标准设立及学前语言筛查改革。
-> 3. **架设“从监测到干预”的转化立交桥** 依托 [[Clearing House Unterricht\|CHU]] x [[Zentrum für internationale Bildungsvergleichsstudien|ZIB]] 协同平台，打破了宏观政策官员与微观课堂教师的语系鸿沟，使大规模测评不仅停留在国际排名的“照镜子”，而是成为催生具体循证教学法的引擎。
+> 3. **架设“从监测到干预”的转化立交桥** 依托 [[Clearing House Unterricht\|CHU]] x [[Zentrum für internationale Bildungsvergleichsstudien|ZIB]] 协同平台，打破了宏观政策官员与微观课堂教师的语系鸿沟，使大规模测评既提供国际排名的参照镜鉴，更成为催生具体[[Evidence-Based Teaching|循证教学]]法的引擎。
 
 ---
 
@@ -134,7 +137,7 @@ updated: 2026-11-14
 > > 德国传统教育哲学界与部分教师工会长期批评 [[Zentrum für internationale Bildungsvergleichsstudien|ZIB]] 协助推广的 [[OECD]] 标准化测评过分偏重实用技能与经济主义导向，削弱了德国传统涵养教育（Bildung）中注重个体[[Critical Thinking\|批判性思维]]、审美素养与全人体格培养的核心宗旨。
 > >
 > > - **传统人文派观点** 担忧大规模测验引发“为考而教”（Teaching to the test）与中小学课程工具化。
-> > - **ZIB 学术回应** 强调实证数据并非替代教育哲学，而是揭露社会不公与基础认知短板的前提，科学测量恰恰是捍卫公平教育权的基石。
+> > - **ZIB 学术回应** 强调实证数据与教育哲学形成互补，为揭露社会不公与基础认知短板提供前提，科学测量恰恰是捍卫公平教育权的基石。
 
 ---
 

@@ -11,7 +11,7 @@ subtype: organization
 region: germany
 fact_region: "germany"
 fact_kind: "organization"
-fact_related_count: 56
+fact_related_count: 57
 fact_related_level: 5
 fact_related_stars: "💎⭐⭐"
 fact_related_color: "#fecdd3"
@@ -37,6 +37,7 @@ related_concepts:
   - "[[Research Security]]"
   - "[[Paradigm]]"
   - "[[Evidence-Based Education]]"
+  - "[[Subject Didactics]]"
   - "[[Champ]]"
   - "[[Positivism]]"
   - "[[Allgemeine Pädagogik]]"
@@ -92,7 +93,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-18
-updated: 2026-11-21
+updated: 2026-12-07
 ---
 
 ---
@@ -173,7 +174,7 @@ updated: 2026-11-21
 
 > [!finding-cards] 关键成效与辐射影响
 > - **突破分权宪法束缚的协同治理[[Paradigm\|范式]]** 依托宪法第 91b 条修正案确立的联邦-州合作机制，在尊重地方教育自主权的同时，成功将全国性科研质量标准与证据驱动理念导入各州高等教育与师范体系。
-> - **制度化催生德语区[[Evidence-Based Education\|循证教育]]中介** 通过专项孵化 [[Clearing House Unterricht\|CHU]]，促成了德国顶尖高校教育心理学、学科教学论学者与一线实践界的结构性接轨，推动了 Kurzreviews 与在线进修学院等中介工具在全德推广。[[Argument_Knogler_2025_BB\|(Knogler et al., 2025, pp. 13–16)]]
+> - **制度化催生德语区[[Evidence-Based Education\|循证教育]]中介** 通过专项孵化 [[Clearing House Unterricht\|CHU]]，促成了德国顶尖高校教育心理学、[[Subject Didactics|学科教学论]]学者与一线实践界的结构性接轨，推动了 Kurzreviews 与在线进修学院等中介工具在全德推广。[[Argument_Knogler_2025_BB\|(Knogler et al., 2025, pp. 13–16)]]
 > - **职业教育与应用转化的现代转型** 强化了[[German Dual Education System\|双元制]]职业教育中的科技创新与数字技能研发，为应用型技术大学与职业学校师资提供持续专业化支撑。
 
 ---
