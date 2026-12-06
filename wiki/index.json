@@ -14270,6 +14270,15 @@
     ]
   },
   {
+    "title": "Expertise Reversal Effect",
+    "type": "concept",
+    "path": "wiki/concepts/learning-science-cognitive-science/Expertise Reversal Effect.md",
+    "aliases": [
+      "专业知识反转效应",
+      "专长反转效应"
+    ]
+  },
+  {
     "title": "Flocking Behavior",
     "type": "concept",
     "path": "wiki/concepts/learning-science-cognitive-science/Flocking Behavior.md",
@@ -28258,6 +28267,16 @@
     "path": "wiki/methods/mixed/Parallel Mixed Methods Sampling.md",
     "aliases": [
       "平行混合方法抽样"
+    ]
+  },
+  {
+    "title": "Program-Based Studies",
+    "type": "method",
+    "path": "wiki/methods/mixed/Program-Based Studies.md",
+    "aliases": [
+      "基于项目的研究",
+      "项目本位研究",
+      "课程项目研究"
     ]
   },
   {
@@ -55182,6 +55201,17 @@
     "subtype": "policy"
   },
   {
+    "title": "National Science Education Standards",
+    "type": "fact",
+    "path": "wiki/facts/us/National Science Education Standards.md",
+    "aliases": [
+      "NSES",
+      "美国国家科学教育标准",
+      "1996 NSES"
+    ],
+    "subtype": "policy"
+  },
+  {
     "title": "National Strategy on Microelectronics Research",
     "type": "fact",
     "path": "wiki/facts/us/National Strategy on Microelectronics Research.md",
@@ -55200,6 +55230,17 @@
       "OSTP Nelson Memorandum",
       "Nelson Memorandum 2022",
       "纳尔逊备忘录"
+    ],
+    "subtype": "policy"
+  },
+  {
+    "title": "Next Generation Science Standards",
+    "type": "fact",
+    "path": "wiki/facts/us/Next Generation Science Standards.md",
+    "aliases": [
+      "NGSS",
+      "新一代科学教育标准",
+      "美国新一代科学教育标准"
     ],
     "subtype": "policy"
   },
@@ -58064,6 +58105,11 @@
     "title": "Argument_Jansen_2026_EPR",
     "type": "argument",
     "path": "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Jansen_2026_EPR.md"
+  },
+  {
+    "title": "Argument_Zhang_2022_EPR",
+    "type": "argument",
+    "path": "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Zhang_2022_EPR.md"
   },
   {
     "title": "Argument_Brown_2017_EducRes",

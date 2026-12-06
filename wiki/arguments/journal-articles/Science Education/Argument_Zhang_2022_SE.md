@@ -11,8 +11,8 @@ citation: "Zhang, J., Tian, Y., Yuan, G., & Tao, D. (2022). Epistemic agency for
 year: 2022
 doi: "10.1002/sce.21717"
 citation_aliases:
-  - "Zhang et al., 2022"
-  - "Zhang et al. (2022)"
+  - "J. Zhang et al., 2022"
+  - "J. Zhang et al. (2022)"
 isbn: ""
 tags:
   - theme/epistemic-agency

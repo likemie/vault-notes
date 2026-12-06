@@ -8,6 +8,12 @@ summary: "美国国家研究委员会于 1996 年发布的科学教育标准，�
 type: fact
 subtype: policy
 region: us
+fact_region: "us"
+fact_kind: "policy"
+fact_related_count: 0
+fact_related_level: 0
+fact_related_stars: "☆"
+fact_related_color: "#dbeafe"
 issuing_organization: National Research Council
 tags:
   - policy/curriculum-standards
@@ -57,7 +63,7 @@ updated: 2026-12-07
 > > [!axis] 政策立论的实证依据问题
 > > 学界对 NSES 倡导探究教学法的证据充分性存在批评。
 > >
-> > - **Zhang et al.（2022）** 指出 NSES 用以支撑科学探究教学主张的参考文献大多属于包装在概念性文章中的理论构想，缺乏严格的实证证据支持。[[Argument_Zhang_2022_EPR|(Zhang et al., 2022)]]
+> > - **[[Argument_Zhang_2022_EPR|L. Zhang et al. (2022)]]** 指出 NSES 用以支撑科学探究教学主张的参考文献大多属于包装在概念性文章中的理论构想，缺乏严格的实证证据支持。
 
 ---
 

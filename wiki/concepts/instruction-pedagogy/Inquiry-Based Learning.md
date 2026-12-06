@@ -111,7 +111,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-20
-updated: 2026-12-05
+updated: 2026-12-07
 ---
 
 > [!def] Inquiry-Based Learning
@@ -352,6 +352,7 @@ updated: 2026-12-05
 > - [[Argument_Gopinathan_2007_GSE|Gopinathan (2007)]] — 分析新加坡能力导向课改中探究式教学的制度困境，指出高利害升学统考与绩效指标促使基层教师避险，导致探究实践退化为解题套路并受制于传统讲授规程（pp. 60–63）。
 > - [[Argument_Deng_2016_CE|Deng and Gopinathan (2016)]] — 考察新加坡高表现教育系统中探究式教学改革的制度现实，揭示跨国借用者将 PISA 高分误归因于探究式课改的修辞陷阱，实证表明常态课堂仍以高度结构化的直接教学为主导，探究活动多停留在表层或边缘。
 > - [[Argument_DeJong_2023_ERR|De Jong et al. (2023)]] — 反驳 [[Argument_Zhang_2022_SE|Zhang et al. (2022)]] 的[[Direct Instruction|直接教学]]优越论，整合受控实验、[[PISA]] 与课程级证据，确立指导式探究在深层理解上的优势及两者的协同模型。
+> - [[Argument_Zhang_2022_EPR|L. Zhang et al. (2022)]] — 批评科学教育政策过度依赖[[Program-Based Studies|基于项目的研究]]推广探究教学而排斥受控试验与相关研究，引发证据危机。
 > - [[Argument_Lazonder_2016_RER|Lazonder and Harmsen (2016)]] — 综合 72 项理科与数学研究开展元分析，证实教学指导显著提升探究活动、任务表现与学习成果，具体性仅调节任务表现，且跨年龄段效应一致。
 > - [[Argument_Cartiff_2021_JEP|Cartiff et al. (2021)]] — 针对 26 项实验与准实验[[Intervention Research|干预研究]]开展[[Meta-analysis|元分析]]，证实指导式探究（$d = 0.808$）是促进[[Epistemic Cognition|认识论认知]]发展与提升[[Academic Achievement|学业成就]]最有效的[[Framework for Teaching|教学框架]]，显著优于缺乏显性支架的问题驱动学习（$d = 0.340$）与开放辩论（$d = 0.134$）。
 > - [[Argument_Wecker_2016_ZfE|Wecker et al. (2016)]] — 德国学者对《[[Visible Learning|可见的学习]]》中探究式教学量化综合的计算审计，揭露通过对子研究[[Standard Error|标准误]]取简单算术平均得出伪标准误（$SE = 0.092$）的严重方法学缺陷（p. 30）。

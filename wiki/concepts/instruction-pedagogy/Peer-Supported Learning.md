@@ -90,7 +90,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-25
-updated: 2026-12-04
+updated: 2026-12-07
 ---
 
 > [!def] Peer-Supported Learning
@@ -243,7 +243,7 @@ updated: 2026-12-04
 > > | Jo et al. (2021) | Peer teaching | 61 | NA | 61 | 0.52 |  |
 > > | Rees et al. (2016) | Peer vs faculty teaching | 10 | NA | 10 | 0.07 |  |
 > > | Öz (2023) | Peer instruction | 43 | NA | 43 | 0.92 |  |
-> > | Zhang, Liao, et al. (2022) | Peer teaching on nurses | 33 | 872 | 33 | 0.10 |  |
+> > | Zhang et al. (2022) | Peer teaching on nurses | 33 | 872 | 33 | 0.10 |  |
 
 > [!metax] [同伴辅导（受辅者） · Peer tutoring on Tutee](https://www.visiblelearningmetax.com/influences/view/peer_tutoring_on_tutee)
 > 学生学习策略 › 学生学习观

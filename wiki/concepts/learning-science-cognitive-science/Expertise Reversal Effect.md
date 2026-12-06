@@ -5,6 +5,11 @@ aliases:
   - 专长反转效应
 summary: "在认知负荷理论中，随着学习者领域专业知识水平提升，样例学习等高指导教学法的优势逐渐减弱、消失并最终反转为问题解决占优的交互效应。"
 type: concept
+domain: "learning-science-cognitive-science"
+related_count: 0
+related_level: 0
+related_stars: "☆"
+related_color: "#e5e7eb"
 tags:
   - concept/cognitive-science
   - theory/learning-science

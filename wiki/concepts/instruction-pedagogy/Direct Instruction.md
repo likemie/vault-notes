@@ -130,7 +130,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-04
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 ---
@@ -300,7 +300,7 @@ updated: 2026-12-06
 > > [!axis] 绝对普遍优越论 vs 领域与时序协同论
 > > 争论直接教学是否全面优于[[Inquiry-Based Learning\|探究学习]]，抑或二者属于互补的教学时序要素。
 > >
-> > - **认知负荷派（Sweller, Kirschner, Clark, Zhang）** 主张基于[[Working Memory\|工作记忆]]瓶颈，显性直接教学在任何科学教学领域都必须占据绝对主导地位。[[Argument_DeJong_2023_ERR\|(De Jong et al., 2023, pp. 1–2)]]
+> > - **认知负荷派（Sweller, Kirschner, Clark, Zhang）** 主张基于[[Working Memory\|工作记忆]]瓶颈，显性直接教学在任何科学教学领域都必须占据绝对主导地位。[[Argument_Zhang_2022_EPR\|(L. Zhang et al., 2022)]]; [[Argument_DeJong_2023_ERR\|(De Jong et al., 2023, pp. 1–2)]]
 > > - **学习科学派（De Jong, Hmelo-Silver, Chinn）** 批驳直接教学绝对优越论，指出直接教学对于抽象概念理解与长效保持具有天然局限，必须将其作为支架有机嵌入探究进程。[[Argument_DeJong_2023_ERR\|(De Jong et al., 2023, pp. 8–10)]]
 >
 > > [!axis] 宏观全学年教学方案 vs 微观瞬时实验干预的[[Incommensurability|不可通约性]]（[[Category Mistake|德甲联赛隐喻]]）
@@ -388,6 +388,7 @@ updated: 2026-12-06
 > - [[Argument_Cole_2015_AJE|Cole et al. (2015)]] — 比较[[Australian Curriculum|澳大利亚课程]]体系中显性教学与隐性期望对批判性思维的差异化影响。
 > - [[Argument_Slavin_2019_EducPsychol|Slavin (2019)]] — 梳理 Direct Instruction 在联邦 CSR 计划与 [[Every Student Succeeds Act|ESSA]] TIER 1 核心通用教学中的实证定位。
 > - [[Argument_DeJong_2023_ERR|De Jong et al. (2023)]] — 系统检视直接教学在科学教育中的适用边界，指出脱离探究练习的单一直接讲授无法保障长效保持与迁移，主张将直接教学适时嵌入探究全周期。
+> - [[Argument_Zhang_2022_EPR|L. Zhang et al. (2022)]] — 综合受控实验、国际测评相关研究与认知负荷机制，论证科学概念与程序技能习得必须依托显性直接教学，批评课程标准将其边缘化。
 > - [[Argument_Sahlgren_2015_CPS|Sahlgren (2015)]] — 历史实证考证芬兰保留教师主导直接教学对国际测验高分的因果贡献，揭示转向学生中心探究法诱发学业滑坡（pp. 38–48, 58–62）。
 > - [[Argument_Wecker_2016_ZfE|Wecker et al. (2016)]] — 系统审计 Hattie 直接教学元分析汇总，揭露 Haas (2005) [[Standard Error|标准误]]伪造导致权重缩水 53.5% 的计算缺陷，并提出[[Category Mistake|德甲联赛隐喻]]论证全学年直接教学与瞬时实验的[[Incommensurability|不可通约性]]。
 > - [[Argument_Deng_2016_CE|Deng and Gopinathan (2016)]] — 结合新加坡实证[[Lesson Study|课堂研究]]（CRPP 数据；Hogan et al., 2013; Hogan, 2014），确证直接讲授在大纲知识覆盖与应试解题中的支柱功能，揭示以直接教学为主干的混合规程造就高绩效系统国际测验高分的机理。

@@ -79,7 +79,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-06
-updated: 2026-12-01
+updated: 2026-12-07
 ---
 
 ---
@@ -200,7 +200,7 @@ updated: 2026-12-01
 > > [!axis] [[Direct Instruction\|显性直接教学]]绝对论 vs [[Inquiry-Based Learning\|指导式探究]]的负荷协同论
 > > 学界对初学者是否在任何情况下都不适宜开展探究式学习存在长期对立。
 > >
-> > - **认知负荷派（Sweller, Kirschner, Clark, Zhang）** 坚称人类[[Working Memory\|工作记忆]]瓶颈决定了任何缺乏显性示范的教学都是低效的，指责倡导探究的政策制定者引发了教育实证危机。[[Argument_DeJong_2023_ERR\|(De Jong et al., 2023, pp. 1–2)]]
+> > - **认知负荷派（Sweller, Kirschner, Clark, Zhang）** 坚称人类[[Working Memory\|工作记忆]]瓶颈决定了任何缺乏显性示范的教学都是低效的，指责倡导探究的政策制定者引发了教育实证危机。[[Argument_Zhang_2022_EPR\|(L. Zhang et al., 2022)]]; [[Argument_DeJong_2023_ERR\|(De Jong et al., 2023, pp. 1–2)]]
 > > - **学习科学与探究派（De Jong, Hmelo-Silver, Chinn）** 指出 Sweller 制造了纯发现假想敌；配备有效支架的指导式探究不仅不会超载，反而在深层概念建构、[[Scientific Reasoning|科学思维]]与长期记忆保持上显著超越单一直接教学；二者最优[[Paradigm\|范式]]在于时序互补（如[[Productive Failure\|生产性失败]]）。[[Argument_DeJong_2023_ERR\|(De Jong et al., 2023, pp. 2–6)]]
 >
 > > [!axis] 智能工具[[Cognitive Offloading\|认知卸载]]：是释放心智资源还是切除深度反思？
@@ -223,6 +223,7 @@ updated: 2026-12-01
 
 > [!evidence-grid-a] 相关研究索引
 > - **[[Argument_DeJong_2023_ERR\|De Jong et al. (2023)]]** — 检验并修正认知负荷理论在科学教育中的推论，确立辅以支架的[[Inquiry-Based Learning\|指导式探究]]能够有效管理[[Working Memory\|工作记忆]]负荷，并提出探究与[[Direct Instruction\|直接教学]]时序协同的动态整合模型。
+> - **[[Argument_Zhang_2022_EPR|L. Zhang et al. (2022)]]** — 依据人类进化获取信息偏好与[[Working Memory|工作记忆]]容量限制，论证复杂科学概念与程序知识不能依赖无显性指导的探究活动习得。
 > - **[[Argument_Lazonder_2016_RER\|Lazonder and Harmsen (2016)]]** — [[Meta-analysis|元分析]]发现高具体性工作样例与中具体性过程工作表均能有效促学，提示减轻[[Working Memory\|工作记忆]]负荷未必依赖高具体性指导。
 > - **[[Argument_Li_2026_CEAI\|Li et al. (2026)]]** — 将认知负荷理论拓展至生成式 AI 时代，系统揭示大语言模型在[[Structured Teaching\|结构化教学]]中释放外在负荷、在非结构化使用中切除关联负荷（[[Epistemic Friction\|认识论摩擦]]）的双向分化机制。
 > - **[[Argument_Lei_Ding_Chiu_2026_ERR\|Lei et al. (2026)]]** — 依托认知负荷理论[[Argument Mapping\|论证图]]形组织器如何通过空间拓扑[[Externalization\|外化]]概念关系、降低瞬时工作记忆负荷，并证实其对[[Higher-Order Thinking Skills\|高阶思维]]的大[[Effect Size\|效应量]]促进（$g = 0.778$）。

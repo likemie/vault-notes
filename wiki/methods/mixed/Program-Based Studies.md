@@ -7,6 +7,11 @@ aliases:
 summary: "在真实教育场景中对整套课程或教学改革项目进行整体成效评估的混合研究范式，常因同时捆绑多种教学要素而难以归因于单一教学策略。"
 type: method
 method_type: mixed
+method_family: "mixed"
+method_related_count: 0
+method_related_level: 0
+method_related_stars: "☆"
+method_related_color: "#fef3c7"
 cssclasses:
   - method-manual
 tags:

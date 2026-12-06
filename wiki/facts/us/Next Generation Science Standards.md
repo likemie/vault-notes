@@ -8,6 +8,12 @@ summary: "美国于 2013 年发布的 K-12 国家科学教育标准，以科学�
 type: fact
 subtype: policy
 region: us
+fact_region: "us"
+fact_kind: "policy"
+fact_related_count: 0
+fact_related_level: 0
+fact_related_stars: "☆"
+fact_related_color: "#dbeafe"
 issuing_organization: National Research Council
 tags:
   - policy/curriculum-standards
@@ -65,7 +71,7 @@ updated: 2026-12-07
 > > [!axis] 证据基础与教学法偏向
 > > 学界围绕 NGSS 是否过度依赖特定研究范式而系统排斥教育心理学实验证据存在持续分歧。
 > >
-> > - **Zhang et al.（2022）** NGSS 几乎完全依赖[[Program-Based Studies|基于项目的研究]]作为政策依据，将[[Randomised Controlled Trials|随机对照试验]]（Randomised Controlled Trial, RCT）等受控研究排除在外，忽视了直接教学在概念与程序习得上的优势。[[Argument_Zhang_2022_EPR|(Zhang et al., 2022)]]
+> > - **[[Argument_Zhang_2022_EPR|L. Zhang et al. (2022)]]** NGSS 几乎完全依赖[[Program-Based Studies|基于项目的研究]]作为政策依据，将[[Randomised Controlled Trials|随机对照试验]]（Randomised Controlled Trial, RCT）等受控研究排除在外，忽视了直接教学在概念与程序习得上的优势。
 > > - **National Research Council（2012）** 认为在受控条件下孤立单一因素的心理学研究过于简化课堂复杂性，主张通过整合三维度的持续科学调查来达成更广泛的科学学习目标。[[Argument_Zhang_2022_EPR|(Zhang et al., 2022)]]
 
 ---
