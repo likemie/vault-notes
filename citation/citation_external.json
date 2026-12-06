@@ -978,8 +978,6 @@
     "Andrade, 2008": "Andrade, 2008",
     "Andrea Mennicken (2019)": "Andrea Mennicken, 2019",
     "Andrea Mennicken, 2019": "Andrea Mennicken, 2019",
-    "Andreas Helmke (2009)": "Andreas Helmke, 2009",
-    "Andreas Helmke, 2009": "Andreas Helmke, 2009",
     "Andreas Kazamias (1961)": "Andreas Kazamias, 1961",
     "Andreas Kazamias (2009a)": "Andreas Kazamias, 2009a",
     "Andreas Kazamias (2009b)": "Andreas Kazamias, 2009b",
@@ -2267,7 +2265,9 @@
     "Bayraktar (2002)": "Bayraktar, 2002",
     "Bayraktar, 2002": "Bayraktar, 2002",
     "Bayrhuber et al. (2011)": "Bayrhuber et al., 2011",
+    "Bayrhuber et al. (2017)": "Bayrhuber et al., 2017",
     "Bayrhuber et al., 2011": "Bayrhuber et al., 2011",
+    "Bayrhuber et al., 2017": "Bayrhuber et al., 2017",
     "Bazeley (2006)": "Bazeley, 2006",
     "Bazeley, 2006": "Bazeley, 2006",
     "Bazerman (1988)": "Bazerman, 1988",
@@ -4201,6 +4201,8 @@
     "Bøg, 2019": "Bøg, 2019",
     "Bücker et al. (2018)": "Bücker et al., 2018",
     "Bücker et al., 2018": "Bücker et al., 2018",
+    "Bühler et al. (2010)": "Bühler et al., 2010",
+    "Bühler et al., 2010": "Bühler et al., 2010",
     "Bürger (1990)": "Bürger, 1990",
     "Bürger, 1990": "Bürger, 1990",
     "C & A Guide (2021)": "C & A Guide, 2021",
@@ -9804,12 +9806,16 @@
     "Gehlen, 1986": "Gehlen, 1986",
     "Gehring et al. (2005)": "Gehring et al., 2005",
     "Gehring et al., 2005": "Gehring et al., 2005",
+    "Geier & Pollmanns (2016)": "Geier & Pollmanns, 2016",
+    "Geier & Pollmanns, 2016": "Geier & Pollmanns, 2016",
     "Geiger (2004)": "Geiger, 2004",
     "Geiger, 2004": "Geiger, 2004",
     "Geiss et al. (2016)": "Geiss et al., 2016",
     "Geiss et al., 2016": "Geiss et al., 2016",
     "Geißler (2004)": "Geißler, 2004",
     "Geißler, 2004": "Geißler, 2004",
+    "Gellert & Sertl (2012)": "Gellert & Sertl, 2012",
+    "Gellert & Sertl, 2012": "Gellert & Sertl, 2012",
     "Gellin (2003)": "Gellin, 2003",
     "Gellin, 2003": "Gellin, 2003",
     "Gellner (1975)": "Gellner, 1975",
@@ -11129,6 +11135,8 @@
     "Hagborg, 1991": "Hagborg, 1991",
     "Hage & Meeker (1988)": "Hage & Meeker, 1988",
     "Hage & Meeker, 1988": "Hage & Meeker, 1988",
+    "Hage et al. (1985)": "Hage et al., 1985",
+    "Hage et al., 1985": "Hage et al., 1985",
     "Hagedorn (2026)": "Hagedorn, 2026",
     "Hagedorn, 2026": "Hagedorn, 2026",
     "Hagemans et al. (2013)": "Hagemans et al., 2013",
@@ -21021,6 +21029,8 @@
     "Payne et al., 1980": "Payne et al., 1980",
     "Payne et al., 2007": "Payne et al., 2007",
     "Payne, 1992": "Payne, 1992",
+    "Pazzini et al. (2010)": "Pazzini et al., 2010",
+    "Pazzini et al., 2010": "Pazzini et al., 2010",
     "Paçaci (2022)": "Paçaci, 2022",
     "Paçaci, 2022": "Paçaci, 2022",
     "Peacock (2022)": "Peacock, 2022",
@@ -26802,6 +26812,8 @@
     "Terhart (2013a)": "Terhart, 2013a",
     "Terhart (2013b)": "Terhart, 2013b",
     "Terhart (2015)": "Terhart, 2015",
+    "Terhart et al. (2010)": "Terhart et al., 2010",
+    "Terhart et al., 2010": "Terhart et al., 2010",
     "Terhart, 2003": "Terhart, 2003",
     "Terhart, 2009": "Terhart, 2009",
     "Terhart, 2010": "Terhart, 2010",
@@ -38231,21 +38243,6 @@
       ],
       "title": ""
     },
-    "Andreas Helmke, 2009": {
-      "aliases": [
-        "Andreas Helmke, 2009",
-        "Andreas Helmke (2009)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Andreas Helmke, 2009"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/theories/instruction-pedagogy/Offer-Use Model.md"
-      ],
-      "title": ""
-    },
     "Andreas Kazamias, 1961": {
       "aliases": [
         "Andreas Kazamias, 1961",
@@ -47778,6 +47775,21 @@
       "doi": "",
       "identity_keys": [
         "Bayrhuber et al., 2011"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Benner(Ed.)_2018_Klinkhardt/Argument_Terhart_2018_AllgemeineDidaktik.md"
+      ],
+      "title": ""
+    },
+    "Bayrhuber et al., 2017": {
+      "aliases": [
+        "Bayrhuber et al., 2017",
+        "Bayrhuber et al. (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Bayrhuber et al., 2017"
       ],
       "isbn": "",
       "seen_in": [
@@ -62202,6 +62214,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Subjective well-being and academic achievement: A meta-analysis"
+    },
+    "Bühler et al., 2010": {
+      "aliases": [
+        "Bühler et al., 2010",
+        "Bühler et al. (2010)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Bühler et al., 2010"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Benner(Ed.)_2018_Klinkhardt/Argument_Terhart_2018_AllgemeineDidaktik.md"
+      ],
+      "title": ""
     },
     "Bürger, 1990": {
       "aliases": [
@@ -103194,6 +103221,21 @@
       ],
       "title": ""
     },
+    "Geier & Pollmanns, 2016": {
+      "aliases": [
+        "Geier & Pollmanns, 2016",
+        "Geier & Pollmanns (2016)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Geier & Pollmanns, 2016"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Benner(Ed.)_2018_Klinkhardt/Argument_Terhart_2018_AllgemeineDidaktik.md"
+      ],
+      "title": ""
+    },
     "Geiger, 2004": {
       "aliases": [
         "Geiger, 2004",
@@ -103239,6 +103281,21 @@
         "wiki/arguments/journal-articles/Oxford Review of Education/Argument_Ertl_2006_ORE.md"
       ],
       "title": "Die Metamorphose der Arbeitertochter zum Migrantensohn: Zum Wandel der Chancenstrukturen im Bildungssystem nach Schicht, Geschlecht und ethnischer Herkunft"
+    },
+    "Gellert & Sertl, 2012": {
+      "aliases": [
+        "Gellert & Sertl, 2012",
+        "Gellert & Sertl (2012)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Gellert & Sertl, 2012"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Benner(Ed.)_2018_Klinkhardt/Argument_Terhart_2018_AllgemeineDidaktik.md"
+      ],
+      "title": ""
     },
     "Gellin, 2003": {
       "aliases": [
@@ -112970,6 +113027,21 @@
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16.md",
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch23.md",
         "wiki/methods/qualitative/Observation Method.md"
+      ],
+      "title": ""
+    },
+    "Hage et al., 1985": {
+      "aliases": [
+        "Hage et al., 1985",
+        "Hage et al. (1985)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Hage et al., 1985"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Benner(Ed.)_2018_Klinkhardt/Argument_Terhart_2018_AllgemeineDidaktik.md"
       ],
       "title": ""
     },
@@ -185288,6 +185360,21 @@
       "seen_in": [],
       "title": "Basal reader instruction  Effects of comprehension monitoring training on reading comprehension, strategy use and attitude"
     },
+    "Pazzini et al., 2010": {
+      "aliases": [
+        "Pazzini et al., 2010",
+        "Pazzini et al. (2010)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Pazzini et al., 2010"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Benner(Ed.)_2018_Klinkhardt/Argument_Terhart_2018_AllgemeineDidaktik.md"
+      ],
+      "title": ""
+    },
     "Paçaci, 2022": {
       "aliases": [
         "Paçaci, 2022",
@@ -227567,6 +227654,21 @@
         "wiki/arguments/journal-articles/Oxford Review of Education/Argument_Dang_2017_ORE.md"
       ],
       "title": "Constructing an ‘East Asian’ concept and growing regional identity: From EAEC to ASEAN+3"
+    },
+    "Terhart et al., 2010": {
+      "aliases": [
+        "Terhart et al., 2010",
+        "Terhart et al. (2010)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Terhart et al., 2010"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Benner(Ed.)_2018_Klinkhardt/Argument_Terhart_2018_AllgemeineDidaktik.md"
+      ],
+      "title": ""
     },
     "Terhart, 2003": {
       "aliases": [
