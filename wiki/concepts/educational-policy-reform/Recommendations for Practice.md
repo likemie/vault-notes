@@ -38,7 +38,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: "2026-05-05"
-updated: 2026-11-26
+updated: 2026-12-07
 ---
 
 ---
@@ -117,6 +117,12 @@ updated: 2026-11-26
 > >
 > > - **审慎限制立场（Robinson et al., 2013）** 主张即便单篇经验研究也不宜轻易给出实践建议，[[Systematic Review|系统综述]]与多项实验的累积证据方足以为行动处方提供可靠支撑。[[Argument_Brady_2023_EPR|(Brady et al., 2023, p. 4)]]
 > > - **扎根保留立场（Alexander, 2013; Harris, 2013）** 认为完全取消实践建议有悖教育心理学改善教学的学科宗旨，主张在明确证据边界与限定适用范围的前提下保留建议，并将其用于指引后续[[Experimental Research|实验研究]]。[[Argument_Brady_2023_EPR|(Brady et al., 2023, pp. 4, 9)]]
+>
+> > [!axis] 德语教学论与教学心理学对实践建议的范式分歧
+> > 在德语区教育研究中，不同教学论范式及心理学阵营围绕是否应产出行动处方以及实践建议的性质存在显著张力。[[Argument_Terhart_2018_AllgemeineDidaktik|(Terhart, 2018, pp. 84–85, 91)]]
+> >
+> > - **生产-效能激活范式与教学心理学** 致力于将实证教学研究发现转化为教师行动建议（Handlungsempfehlungen），同时批评教育哲学导向的一般教学论所给出的实践建议过于含糊或未经充分实证检验（pp. 84, 91）。
+> > - **互动范式与一般教学论** 互动范式明确拒绝向教师提供具体设计建议，将严格目标导向的优化视为不确定的干预；一般教学论则批评教学心理学的变量分解取向最终流于技术官僚式的应用建议（pp. 85, 91）。
 
 > [!warning|limits] 适用局限
 > 若实证研究在局限部分承认自身属于非干预设计而无法确立因果联系，却在讨论部分给出脱离[[Study Population and Sample|研究样本]]且缺乏限定词的强实践建议，极易误导一线教育者与政策读者将相关线索误作可靠因果干预方案。[[Argument_Brady_2023_EPR|(Brady et al., 2023, pp. 3–4, 9)]]
@@ -150,3 +156,4 @@ updated: 2026-11-26
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Brady_2023_EPR|Brady et al. (2023)]] — 编码分析 2020 年 5 本教育心理学期刊 255 篇实证文献，揭示约三分之二非干预研究提出实践建议的错配趋势（pp. 3–9）。
+> - [[Argument_Terhart_2018_AllgemeineDidaktik|Terhart (2018)]] — 对比德语区一般教学论三大范式及教学心理学在“是否及如何提供教师实践建议”上的认识论分歧与互相批评（pp. 84–85, 91）。

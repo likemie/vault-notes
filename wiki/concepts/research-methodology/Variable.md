@@ -80,7 +80,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-05-31
-updated: 2026-11-23
+updated: 2026-12-07
 ---
 
 ---
@@ -253,6 +253,7 @@ updated: 2026-11-23
 > - **陷入方法论主义的技术偏执** 过度追求变量统计模型的复杂性与拟合优度，忽略[[Research Question|研究问题]]本身的社会价值、人文目的与实践意义。
 > - **抽离校外社会变量的政策合谋** [[Gerald Grace|杰拉尔德·格雷斯]]（[[Argument_Grace_2010_NZJES|Grace, 2010, p. 91]]）指出，学业差距模型若抽离家庭[[Cultural Capital|文化资本]]与经济贫困等校外社会变量，会制造单凭校内教学干预即可消除不平等的虚幻错觉，使变量分析沦为迎合政客回避根源性社会改革的技术掩护。
 > - **过程-结果范式下的测量路灯效应** [[Ewald Terhart|埃瓦尔德·特哈特]]（[[Argument_Terhart_2014_HolyGrail|Terhart, 2014, p. 20]]）指出，实证教学研究的过程-结果范式聚焦于能够在标准化测验上表现为成绩增长的特定变量，将无法被量化指标捕获的道德判断、审美陶冶与文化反思等育人维度系统性排除在外，形成了典型的“[[Streetlight Effect|路灯效应]]”。
+> - **教学研究中的变量分解还原论** 在德语区教学论与教学心理学的“陌生的姐妹”争论中，教育科学取向的一般教学论批评教学心理学采取简化论、以变量分解对象（in Variablen gegliedertes Gegenstandsverständnis）的研究视角，认为其将复杂的课堂教学缩减为可量化变量关系并导向技术官僚式应用建议；相对地，[[Offer-Use Model|供给-使用模型]]尝试以开放的形式框架整合学校、教师、学生中介与多维后果变量，以期沟通不同研究范式。[[Argument_Terhart_2018_AllgemeineDidaktik|(Terhart, 2018, pp. 91, 93)]]
 
 > [!warning|limits] 适用局限
 > 变量分析适用于能够进行维度解构、客观测量或统计控制的实证研究设计；在面对深层历史积淀、独特民族精神与不可[[Commensuration|通约]]的具身体验时，强行变量化存在削足适履与抽离社会价值目的的理论局限。
@@ -299,3 +300,4 @@ updated: 2026-11-23
 > - [[Argument_Grace_2010_NZJES|Grace (2010)]] — 强调在学业差距分析中必须纳入家庭[[Cultural Capital|文化资本]]与经济阶级等校外社会变量，批判抽离非学校变量的校内还原模型及其政治误导（p. 91）。
 > - [[Argument_Wang_Barabasi_2021_Cambridge_Unit07|Wang & Barabási (2021)]] — 引入相对无量纲化变量 $c_f = c/c_0$ 消除跨学科与跨年代基线差异，实证揭示引文分布的尺度不变性（Ch. 7, pp. 169–174）。
 > - [[Argument_Deng_2016_CE|Deng and Gopinathan (2016)]] — 基于大规模课堂实证数据的多变量回归分析，证实直接讲授、大纲知识覆盖与系统备考变量对学生测验表现具有稳健正向预测力。
+> - [[Argument_Terhart_2018_AllgemeineDidaktik|Terhart (2018)]] — 梳理一般教学论对教学心理学“变量分解对象观”的简化论批评，并分析供给-使用模型整合课堂变量以沟通跨范式对话的潜力（pp. 91, 93）。
