@@ -47,7 +47,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
@@ -61,7 +61,7 @@ updated: 2026-12-07
 > - **边界** 不等同于对教师实施正常的在职培训或同行专业支持；只有当外部规范取代而非服务于教师的情境判断、并伴随批评压制与顺从惩罚时，才构成去专业化（[[Argument_Lilley_2022_TeacherExpertise|Lilley, 2022, pp. 45, 48, 54]]）。
 
 > [!citation-card|notitle] 循证监控下的教师顺从与自主权丧失
-> 在《[[Visible Learning|可见的学习]]》的监控之下，教师除非信奉《可见的学习》，否则就不被视为专家；他们不再拥有自主权，而必须服从，而非形成自己的判断；贯彻执行比专业关切更为重要。[[Argument_Lilley_2022_TeacherExpertise|(McKnight & Whitburn, 2018, p. 13; 引自 Lilley, 2022, p. 47)]]
+> 在《[[Visible Learning|可见的学习]]》的监控之下，教师除非信奉《可见的学习》，否则就不被视为专家；他们不再拥有自主权，而必须服从，而非形成自己的判断；贯彻执行比专业关切更为重要。[[Argument_McKnight_2020_Discourse|(McKnight & Whitburn, 2020, p. 38)]]; [[Argument_Lilley_2022_TeacherExpertise|(亦引自 Lilley, 2022, p. 47)]]
 >
 > *Under the surveillance of Visible Learning, teachers are not experts unless they subscribe to Visible Learning; they are no longer autonomous, but must comply rather than form their own judgements, and implementation is more important than concern.*
 
@@ -102,10 +102,19 @@ updated: 2026-12-07
 
 ---
 
+> [!concept-proposition] 命题二｜女性化教学职业中的知识商品化与多平台资本主义将教师重塑为顺从消费者
+> > **性别化劳动贬值与知识回售机制** 从文化政治与女性主义视角看，去专业化不仅表现为行政规训，更通过将教师实践智慧抽离、品牌化并高价回售给教师，使女性化职业中的从业者丧失知识生产主体地位。
+>
+> > [!claim] [[Argument_McKnight_2020_Discourse|McKnight and Whitburn (2020)]]
+> > **多平台资本主义与脚本化培训下的身体与话语规训** 麦克奈特（Lucinda McKnight）与惠特伯恩（Ben Whitburn）指出，《可见的学习》借助元分析提取教师在课堂中积累的智慧，将其加工为受商标保护的书籍、视频与培训项目后作为外部专家指令卖回给教师，将教师建构为知识匮乏的顺从消费者。该培训体系严格按脚本逐字执行，考核通过率仅为五分之一，并禁止教师分享课堂故事；同时在实习学校中强制规定职前教师一进教室便须走向黑板写下学习意图，直接规训了教师的课堂身体与教学想象。[[Argument_McKnight_2020_Discourse|(McKnight & Whitburn, 2020, pp. 34–40)]]
+
+---
+
 > [!contrast-table] 所有命题归纳
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
 > | **循证工具主义的去专业化效应** | 单一证据垄断与清单化管理如何剥夺教师裁量权并制造职业[[Alienation\|异化]] | 推行强制教学模型与[[High-Stakes Testing\|高利害测验]]问责的基础教育体系 | Biesta, G.; Lilley, G.; Larsen, S. N. |
+> | **女性化劳动中的知识商品化** | 多平台资本主义抽离并回售教师智慧，以脚本化培训与身体规训压制专业自主 | 商业化循证品牌主导的教师培训与实习学校规训 | [[Argument_McKnight_2020_Discourse\|McKnight and Whitburn (2020)]] |
 
 ---
 
@@ -122,3 +131,4 @@ updated: 2026-12-07
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Lilley_2022_TeacherExpertise|Lilley (2022)]] — 结合 1980–2022 年维多利亚州公立学校从教经历与多国批判[[Document|文献]]，系统追踪狭义循证话语如何导致教师去专业化与专业能动性衰落（pp. 43–57）。
+> - [[Argument_McKnight_2020_Discourse|McKnight and Whitburn (2020)]] — 揭示《[[Visible Learning|可见的学习]]》在女性化教学职业中通过多平台资本主义抽离并回售教师智慧、以脚本化培训压制异议的去专业化机制（pp. 34–40）。

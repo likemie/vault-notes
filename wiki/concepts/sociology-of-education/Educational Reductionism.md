@@ -52,7 +52,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-18
-updated: 2026-11-19
+updated: 2026-12-08
 ---
 
 ---
@@ -169,3 +169,4 @@ updated: 2026-11-19
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Grace_2010_NZJES|Grace (2010)]] — 正式界定教育还原主义的理论机制，揭示排除非学校[[Variable|变量]]背后的政治免责后果。
 > - [[Argument_Snook_2009_NZJES|Snook et al. (2009)]] — 依据 70%–80% 方差分解基线，批评[[Meta-meta-analysis|二阶元分析]]模型将结构性不平等化约为教师个人绩效。
+> - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 援引 Sayer (2010) 与 Rose (2005) 批判将复杂教育过程简化为低层级实验与代理分数的还原论谬误（pp. 112–114）。

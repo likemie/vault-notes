@@ -217,6 +217,14 @@
       ],
       "title": ""
     },
+    "AMA, 2017": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md"
+      ],
+      "title": ""
+    },
     "AMI, 1966": {
       "doi": "",
       "isbn": "",
@@ -8245,6 +8253,14 @@
         "wiki/theories/sociology-of-education/Mimetic Theory.md"
       ],
       "title": "Self-efficacy: Toward a unifying theory of behavioral change"
+    },
+    "Bandura, 1987": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md"
+      ],
+      "title": ""
     },
     "Bandura, 1993": {
       "doi": "",
@@ -25101,6 +25117,7 @@
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md",
         "wiki/arguments/journal-articles/Review of Education/Argument_Hogan_2013_ROE.md",
         "wiki/arguments/journal-articles/Review of Educational Research/Argument_Lazonder_2016_RER.md",
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md",
         "wiki/concepts/instruction-pedagogy/Folk Pedagogy.md",
         "wiki/methods/quantitative/Effect Size Conversion.md",
         "wiki/methods/quantitative/Meta-analysis.md",
@@ -29970,7 +29987,8 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md",
         "wiki/concepts/research-methodology/External Validity.md",
-        "wiki/methods/quantitative/Meta-analysis.md"
+        "wiki/methods/quantitative/Meta-analysis.md",
+        "wiki/persons/uk/Nancy Cartwright.md"
       ],
       "title": "Understanding and misunderstanding randomized controlled trials"
     },
@@ -37543,6 +37561,14 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/political-economy-geopolitics/Scientific Autarky.md"
+      ],
+      "title": ""
+    },
+    "FAA, 2016": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md"
       ],
       "title": ""
     },
@@ -51969,7 +51995,9 @@
       ],
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md"
+      ],
       "title": "Personality and intelligence: What relationship with achievement?"
     },
     "Hattie & Hansford, 1983": {
@@ -52026,6 +52054,14 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/instruction-pedagogy/Critiques of Visible Learning.md"
+      ],
+      "title": ""
+    },
+    "Hattie & Zierer, 2018": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md"
       ],
       "title": ""
     },
@@ -58792,6 +58828,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md",
         "wiki/methods/quantitative/Omega-Squared.md"
       ],
       "title": ""
@@ -94149,7 +94186,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md",
+        "wiki/concepts/political-economy-geopolitics/Competition State.md"
       ],
       "title": "Konkurrencestaten [The competitive state]"
     },
@@ -103179,6 +103217,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md",
         "wiki/concepts/educational-philosophy/Biologism.md",
+        "wiki/concepts/sociology-of-education/Educational Reductionism.md",
         "wiki/persons/uk/Steven Rose.md"
       ],
       "title": "Lifelines: Life beyond the gene"
@@ -104823,7 +104862,8 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md",
         "wiki/concepts/educational-philosophy/Bildung.md",
-        "wiki/concepts/educational-philosophy/Research Cage.md"
+        "wiki/concepts/educational-philosophy/Research Cage.md",
+        "wiki/concepts/political-economy-geopolitics/Competition State.md"
       ],
       "title": "The relationship between education and evidence"
     },
@@ -106743,6 +106783,7 @@
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md",
         "wiki/concepts/educational-philosophy/Biologism.md",
         "wiki/concepts/educational-philosophy/Folk-View of Science.md",
+        "wiki/concepts/sociology-of-education/Educational Reductionism.md",
         "wiki/persons/uk/Andrew Sayer.md"
       ],
       "title": "Reductionism in social science"
@@ -123959,6 +124000,14 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/comparative-education/Nomadic Education.md"
+      ],
+      "title": ""
+    },
+    "Umney, 2018": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/educational-leadership-administration/Neo-Taylorism.md"
       ],
       "title": ""
     },

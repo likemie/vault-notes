@@ -35,7 +35,7 @@ related_arguments:
   - "[[Argument_Wang_Barabasi_2021_Cambridge_Unit01]]"
 status: draft
 created: 2026-05-31
-updated: 2026-10-30
+updated: 2026-12-08
 ---
 
 > [!def] Blinding
@@ -102,3 +102,4 @@ updated: 2026-10-30
 > - [[Argument_Creswell_2022_SAGE|Creswell & Creswell (2022, Ch8)]] — 系统阐述量化实验设计中单盲与双盲的控制机制、操作规程与对内部效度的保护功能。
 > - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16|Cohen et al. (2011, Ch16, p. 315)]] — 探讨教育实验中由于教学法干预的物理可见性导致盲法难以实施时的替代控制策略。
 > - [[Argument_Wang_Barabasi_2021_Cambridge_Unit01|Wang & Barabási (2021, pp. 30–32)]] — 综述 WSDM 会议与 AER 期刊的随机双盲评审实验，量化检验盲法对消除学术声望偏见与正向歧视的因果控制效力。
+> - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 对比医学与教育 RCT 指出教育现场无法对师生实施严格双盲，易引发期望与霍桑效应（pp. 114–115）。

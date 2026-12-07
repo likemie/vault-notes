@@ -287,6 +287,10 @@
   },
   "active": "3c7fdd40ac6be6aa",
   "lastOpenFiles": [
+    "output/related-updates/Argument_Qvortrup_2019_NordSTEP-v2/batch-002/result.json",
+    "output/related-updates/Argument_McKnight_2020_Discourse-f8eafb4a/batch-005/result.json",
+    "output/related-updates/Argument_Cowen_2019_ERE-f95d6fbf/batch-013/result.json",
+    "output/related-updates/Argument_Qvortrup_2019_NordSTEP-v2/batch-001/result.json",
     "output/related-updates/Argument_Qvortrup_2019_NordSTEP-v2/batch-013/prompt.md",
     "output/related-updates/Argument_Qvortrup_2019_NordSTEP-v2/batch-013/batch-result.schema.json",
     "output/related-updates/Argument_Qvortrup_2019_NordSTEP-v2/batch-012/batch-result.schema.json",
@@ -302,11 +306,8 @@
     "output/related-updates/Argument_Qvortrup_2019_NordSTEP-v2/batch-007/prompt.md",
     "output/related-updates/Argument_Qvortrup_2019_NordSTEP-v2/batch-007/batch-result.schema.json",
     "output/related-updates/Argument_Qvortrup_2019_NordSTEP-v2/batch-006/prompt.md",
-    "output/related-updates/Argument_Qvortrup_2019_NordSTEP-v2/batch-006/batch-result.schema.json",
-    "output/related-updates/Argument_Qvortrup_2019_NordSTEP-v2/batch-003/batch-result.schema.json",
     "output/related-updates/Argument_Qvortrup_2019_NordSTEP-v2/batch-003/prompt.md",
     "output/related-updates/Argument_Qvortrup_2019_NordSTEP-v2/batch-004/prompt.md",
-    "output/related-updates/Argument_Qvortrup_2019_NordSTEP-v2/batch-004/batch-result.schema.json",
     "output/related-updates/Argument_Qvortrup_2019_NordSTEP-v2/batch-005/prompt.md",
     "output/related-updates/Argument_Qvortrup_2019_NordSTEP-v2/batch-002/prompt.md",
     "output/related-updates/Argument_Qvortrup_2019_NordSTEP-v2/batch-001/prompt.md",
@@ -332,7 +333,6 @@
     "output/可见的学习课题和案例/_to_delete/w0.png",
     "output/可见的学习课题和案例/_to_delete/v1.png",
     "output/可见的学习课题和案例/_to_delete/v0.png",
-    "output/可见的学习课题和案例/_to_delete/litreview_after.md",
     "未命名.canvas"
   ]
 }

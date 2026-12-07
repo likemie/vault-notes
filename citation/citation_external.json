@@ -54,6 +54,8 @@
     "AITSL (2021)": "AITSL, 2021",
     "AITSL, 2017": "AITSL, 2017",
     "AITSL, 2021": "AITSL, 2021",
+    "AMA (2017)": "AMA, 2017",
+    "AMA, 2017": "AMA, 2017",
     "AMI (1966)": "AMI, 1966",
     "AMI, 1966": "AMI, 1966",
     "AMRC (2025)": "AMRC, 2025",
@@ -1889,10 +1891,12 @@
     "Bandura & Walters, 1963": "Bandura & Walters, 1963",
     "Bandura (1971)": "Bandura, 1971",
     "Bandura (1977)": "Bandura, 1977",
+    "Bandura (1987)": "Bandura, 1987",
     "Bandura (1993)": "Bandura, 1993",
     "Bandura (1997)": "Bandura, 1997",
     "Bandura, 1971": "Bandura, 1971",
     "Bandura, 1977": "Bandura, 1977",
+    "Bandura, 1987": "Bandura, 1987",
     "Bandura, 1993": "Bandura, 1993",
     "Bandura, 1997": "Bandura, 1997",
     "Bandyopadhyay (2019)": "Bandyopadhyay, 2019",
@@ -8575,6 +8579,8 @@
     "F. N., 1986": "F. N., 1986",
     "F. R. Sagasti (1976)": "F. R. Sagasti, 1976",
     "F. R. Sagasti, 1976": "F. R. Sagasti, 1976",
+    "FAA (2016)": "FAA, 2016",
+    "FAA, 2016": "FAA, 2016",
     "FAZ (1998)": "FAZ, 1998",
     "FAZ, 1998": "FAZ, 1998",
     "FFT Education Datalab (2018)": "FFT Education Datalab, 2018",
@@ -11851,7 +11857,9 @@
     "Hattie & Yates (2014)": "Hattie & Yates, 2014",
     "Hattie & Yates, 2014": "Hattie & Yates, 2014",
     "Hattie & Zierer (2017)": "Hattie & Zierer, 2017",
+    "Hattie & Zierer (2018)": "Hattie & Zierer, 2018",
     "Hattie & Zierer, 2017": "Hattie & Zierer, 2017",
+    "Hattie & Zierer, 2018": "Hattie & Zierer, 2018",
     "Hattie (1987)": "Hattie, 1987",
     "Hattie (1992)": "Hattie, 1992",
     "Hattie (1999)": "Hattie, 1999",
@@ -28283,6 +28291,8 @@
     "Umapathy & Ritzhaupt, 2017": "Umapathy & Ritzhaupt, 2017",
     "Umar & Tahir (2000)": "Umar & Tahir, 2000",
     "Umar & Tahir, 2000": "Umar & Tahir, 2000",
+    "Umney (2018)": "Umney, 2018",
+    "Umney, 2018": "Umney, 2018",
     "Unauthored (1982)": "Unauthored, 1982",
     "Unauthored, 1982": "Unauthored, 1982",
     "Underwood (1957)": "Underwood, 1957",
@@ -32141,6 +32151,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Australian Educational Researcher/Argument_Skourdoumbis_2024_AER.md"
+      ],
+      "title": ""
+    },
+    "AMA, 2017": {
+      "aliases": [
+        "AMA, 2017",
+        "AMA (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "AMA, 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md"
       ],
       "title": ""
     },
@@ -45644,6 +45669,21 @@
         "wiki/theories/sociology-of-education/Mimetic Theory.md"
       ],
       "title": "Self-efficacy: Toward a unifying theory of behavioral change"
+    },
+    "Bandura, 1987": {
+      "aliases": [
+        "Bandura, 1987",
+        "Bandura (1987)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Bandura, 1987"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md"
+      ],
+      "title": ""
     },
     "Bandura, 1993": {
       "aliases": [
@@ -73916,6 +73956,7 @@
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md",
         "wiki/arguments/journal-articles/Review of Education/Argument_Hogan_2013_ROE.md",
         "wiki/arguments/journal-articles/Review of Educational Research/Argument_Lazonder_2016_RER.md",
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md",
         "wiki/concepts/instruction-pedagogy/Folk Pedagogy.md",
         "wiki/methods/quantitative/Effect Size Conversion.md",
         "wiki/methods/quantitative/Meta-analysis.md",
@@ -82139,7 +82180,8 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md",
         "wiki/concepts/research-methodology/External Validity.md",
-        "wiki/methods/quantitative/Meta-analysis.md"
+        "wiki/methods/quantitative/Meta-analysis.md",
+        "wiki/persons/uk/Nancy Cartwright.md"
       ],
       "title": "Understanding and misunderstanding randomized controlled trials"
     },
@@ -94932,6 +94974,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/political-economy-geopolitics/Scientific Autarky.md"
+      ],
+      "title": ""
+    },
+    "FAA, 2016": {
+      "aliases": [
+        "FAA, 2016",
+        "FAA (2016)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "FAA, 2016"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md"
       ],
       "title": ""
     },
@@ -119016,7 +119073,9 @@
         "Hattie & Hansford, 1982"
       ],
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md"
+      ],
       "title": "Personality and intelligence: What relationship with achievement?"
     },
     "Hattie & Hansford, 1983": {
@@ -119112,6 +119171,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/instruction-pedagogy/Critiques of Visible Learning.md"
+      ],
+      "title": ""
+    },
+    "Hattie & Zierer, 2018": {
+      "aliases": [
+        "Hattie & Zierer, 2018",
+        "Hattie & Zierer (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Hattie & Zierer, 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md"
       ],
       "title": ""
     },
@@ -130534,6 +130608,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md",
         "wiki/methods/quantitative/Omega-Squared.md"
       ],
       "title": ""
@@ -189438,7 +189513,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md",
+        "wiki/concepts/political-economy-geopolitics/Competition State.md"
       ],
       "title": "Konkurrencestaten [The competitive state]"
     },
@@ -204667,6 +204743,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md",
         "wiki/concepts/educational-philosophy/Biologism.md",
+        "wiki/concepts/sociology-of-education/Educational Reductionism.md",
         "wiki/persons/uk/Steven Rose.md"
       ],
       "title": "Lifelines: Life beyond the gene"
@@ -207484,7 +207561,8 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md",
         "wiki/concepts/educational-philosophy/Bildung.md",
-        "wiki/concepts/educational-philosophy/Research Cage.md"
+        "wiki/concepts/educational-philosophy/Research Cage.md",
+        "wiki/concepts/political-economy-geopolitics/Competition State.md"
       ],
       "title": "The relationship between education and evidence"
     },
@@ -210729,6 +210807,7 @@
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md",
         "wiki/concepts/educational-philosophy/Biologism.md",
         "wiki/concepts/educational-philosophy/Folk-View of Science.md",
+        "wiki/concepts/sociology-of-education/Educational Reductionism.md",
         "wiki/persons/uk/Andrew Sayer.md"
       ],
       "title": "Reductionism in social science"
@@ -239407,6 +239486,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/comparative-education/Nomadic Education.md"
+      ],
+      "title": ""
+    },
+    "Umney, 2018": {
+      "aliases": [
+        "Umney, 2018",
+        "Umney (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Umney, 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/educational-leadership-administration/Neo-Taylorism.md"
       ],
       "title": ""
     },

@@ -55,7 +55,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-10
-updated: 2026-11-19
+updated: 2026-12-08
 ---
 
 ---
@@ -170,3 +170,4 @@ updated: 2026-11-19
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Kuortti_2025_JEdPolicy|Kuortti (2025)]] — 追踪芬兰 2010–2020 年间教育出口政策，论证竞争国家理性如何将异质教育学段串联为知识社会基础生产，并依托法规松绑与微专业培训将公立学校转化为私营产业的测试平台。
+> - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 援引 Pedersen (2011) 与 Rømer (2014) 指出循证排名将学校首要任务从民主公民培养转向国家间竞争（p. 124）。
