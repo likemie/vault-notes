@@ -112,6 +112,8 @@
     "Abadzi, 1984": "Abadzi, 1984",
     "Abbondanza (2013)": "Abbondanza, 2013",
     "Abbondanza, 2013": "Abbondanza, 2013",
+    "Abbot (1998)": "Abbot, 1998",
+    "Abbot, 1998": "Abbot, 1998",
     "Abbott (1988)": "Abbott, 1988",
     "Abbott (1997)": "Abbott, 1997",
     "Abbott (1998)": "Abbott, 1998",
@@ -10492,6 +10494,7 @@
     "Gorard (2002)": "Gorard, 2002",
     "Gorard (2003)": "Gorard, 2003",
     "Gorard (2007)": "Gorard, 2007",
+    "Gorard (2013)": "Gorard, 2013",
     "Gorard (2014a)": "Gorard, 2014a",
     "Gorard (2014b)": "Gorard, 2014b",
     "Gorard (2014c)": "Gorard, 2014c",
@@ -10501,11 +10504,9 @@
     "Gorard (2020)": "Gorard, 2020",
     "Gorard et al. (2004)": "Gorard et al., 2004",
     "Gorard et al. (2015)": "Gorard et al., 2015",
-    "Gorard et al. (2016)": "Gorard et al., 2016",
     "Gorard et al. (2021)": "Gorard et al., 2021",
     "Gorard et al., 2004": "Gorard et al., 2004",
     "Gorard et al., 2015": "Gorard et al., 2015",
-    "Gorard et al., 2016": "Gorard et al., 2016",
     "Gorard et al., 2021": "Gorard et al., 2021",
     "Gorard, 2001": "Gorard, 2001a",
     "Gorard, 2001a": "Gorard, 2001b",
@@ -10514,6 +10515,7 @@
     "Gorard, 2002": "Gorard, 2002",
     "Gorard, 2003": "Gorard, 2003",
     "Gorard, 2007": "Gorard, 2007",
+    "Gorard, 2013": "Gorard, 2013",
     "Gorard, 2014": "Gorard, 2014a",
     "Gorard, 2014a": "Gorard, 2014c",
     "Gorard, 2014b": "Gorard, 2014b",
@@ -12199,6 +12201,7 @@
     "Higgins et al. (2005a)": "Higgins et al., 2005a",
     "Higgins et al. (2005b)": "Higgins et al., 2005b",
     "Higgins et al. (2009)": "Higgins et al., 2009",
+    "Higgins et al. (2012)": "Higgins et al., 2012",
     "Higgins et al. (2013)": "Higgins et al., 2013",
     "Higgins et al. (2014)": "Higgins et al., 2014",
     "Higgins et al. (2015)": "Higgins et al., 2015",
@@ -12209,6 +12212,7 @@
     "Higgins et al., 2005a": "Higgins et al., 2005b",
     "Higgins et al., 2005b": "Higgins et al., 2005b",
     "Higgins et al., 2009": "Higgins et al., 2009",
+    "Higgins et al., 2012": "Higgins et al., 2012",
     "Higgins et al., 2013": "Higgins et al., 2013",
     "Higgins et al., 2014": "Higgins et al., 2014",
     "Higgins et al., 2015": "Higgins et al., 2015",
@@ -24708,9 +24712,7 @@
     "Sedgwick, 1990": "Sedgwick, 1990",
     "Sedlmeier et al. (2012)": "Sedlmeier et al., 2012",
     "Sedlmeier et al., 2012": "Sedlmeier et al., 2012",
-    "See (2013)": "See, 2013",
     "See (2018)": "See, 2018",
-    "See, 2013": "See, 2013",
     "See, 2018": "See, 2018",
     "Seeber et al. (2015)": "Seeber et al., 2015",
     "Seeber et al., 2015": "Seeber et al., 2015",
@@ -28079,8 +28081,6 @@
     "Umapathy & Ritzhaupt, 2017": "Umapathy & Ritzhaupt, 2017",
     "Umar & Tahir (2000)": "Umar & Tahir, 2000",
     "Umar & Tahir, 2000": "Umar & Tahir, 2000",
-    "Umney (2018)": "Umney, 2018",
-    "Umney, 2018": "Umney, 2018",
     "Unauthored (1982)": "Unauthored, 1982",
     "Unauthored, 1982": "Unauthored, 1982",
     "Underwood (1957)": "Underwood, 1957",
@@ -30614,8 +30614,6 @@
     "cit. in Rizvi, 2022": "cit. in Rizvi, 2022",
     "citing Doolan & Blackmore (2018)": "citing Doolan & Blackmore, 2018",
     "citing Doolan & Blackmore, 2018": "citing Doolan & Blackmore, 2018",
-    "citing Scriven (2008)": "citing Scriven, 2008",
-    "citing Scriven, 2008": "citing Scriven, 2008",
     "da Costa (2000)": "da Costa, 2000",
     "da Costa (2001)": "da Costa, 2001",
     "da Costa, 2000": "da Costa, 2000",
@@ -30678,8 +30676,6 @@
     "metaphor contrasts sharply with Orland’s, 2009": "metaphor contrasts sharply with Orland’s, 2009",
     "noted by Smith (2000)": "noted by Smith, 2000",
     "noted by Smith, 2000": "noted by Smith, 2000",
-    "quoting Gorard (2013)": "quoting Gorard, 2013",
-    "quoting Gorard, 2013": "quoting Gorard, 2013",
     "ter Beek (2019)": "ter Beek, 2019",
     "ter Beek, 2019": "ter Beek, 2019",
     "van Ackeren (2003)": "van Ackeren, 2003",
@@ -32335,6 +32331,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Assessing the Effectiveness of Peer-Assisted Learning Strategies (PALS) Reading Program on Sixth-Grade Students Comprehension, Fluency, and Attitude Toward Reading, with Nonfiction Texts"
+    },
+    "Abbot, 1998": {
+      "aliases": [
+        "Abbot, 1998",
+        "Abbot (1998)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Abbot, 1998"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
+      ],
+      "title": ""
     },
     "Abbott et al., 2017": {
       "aliases": [
@@ -60058,6 +60069,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md",
         "wiki/concepts/higher-education/Economy of Experience.md",
         "wiki/concepts/higher-education/Employability.md"
       ],
@@ -88211,6 +88223,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Edovald_Nevill_2021_ECNUROE.md",
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md",
         "wiki/concepts/research-methodology/Model Dependency.md",
         "wiki/concepts/research-methodology/Preregistration.md",
         "wiki/concepts/research-methodology/Statistical Analysis Plan.md",
@@ -108739,21 +108752,6 @@
       ],
       "title": ""
     },
-    "Gorard et al., 2016": {
-      "aliases": [
-        "Gorard et al., 2016",
-        "Gorard et al. (2016)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Gorard et al., 2016"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
-      ],
-      "title": ""
-    },
     "Gorard et al., 2021": {
       "aliases": [
         "Gorard et al., 2021",
@@ -108864,6 +108862,21 @@
       "seen_in": [
         "wiki/concepts/educational-policy-reform/Educational Brokerage Agency.md",
         "wiki/concepts/educational-policy-reform/Evidence Standards.md"
+      ],
+      "title": ""
+    },
+    "Gorard, 2013": {
+      "aliases": [
+        "Gorard, 2013",
+        "Gorard (2013)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Gorard, 2013"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
       ],
       "title": ""
     },
@@ -121502,6 +121515,21 @@
       "seen_in": [
         "wiki/methods/quantitative/Meta-analysis.md",
         "wiki/methods/quantitative/Prediction Interval.md"
+      ],
+      "title": ""
+    },
+    "Higgins et al., 2012": {
+      "aliases": [
+        "Higgins et al., 2012",
+        "Higgins et al. (2012)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Higgins et al., 2012"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
       ],
       "title": ""
     },
@@ -212780,6 +212808,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md",
         "wiki/persons/uk/Gary Thomas.md"
       ],
       "title": ""
@@ -213017,21 +213046,6 @@
       "isbn": "",
       "seen_in": [],
       "title": "The psychological effects of meditation: a meta-analysis"
-    },
-    "See, 2013": {
-      "aliases": [
-        "See, 2013",
-        "See (2013)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "See, 2013"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
-      ],
-      "title": ""
     },
     "See, 2018": {
       "aliases": [
@@ -237536,21 +237550,6 @@
       ],
       "title": ""
     },
-    "Umney, 2018": {
-      "aliases": [
-        "Umney, 2018",
-        "Umney (2018)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Umney, 2018"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
-      ],
-      "title": ""
-    },
     "Unauthored, 1982": {
       "aliases": [
         "Unauthored, 1982",
@@ -255722,21 +255721,6 @@
       ],
       "title": ""
     },
-    "citing Scriven, 2008": {
-      "aliases": [
-        "citing Scriven, 2008",
-        "citing Scriven (2008)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "citing Scriven, 2008"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
-      ],
-      "title": ""
-    },
     "da Costa, 2000": {
       "aliases": [
         "da Costa, 2000",
@@ -256152,21 +256136,6 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Scandinavian Journal of Educational Research/Argument_Segerholm_Lindgren_Novak_2022_SJER.md",
         "wiki/concepts/educational-policy-reform/Forensic Style of Inspection.md"
-      ],
-      "title": ""
-    },
-    "quoting Gorard, 2013": {
-      "aliases": [
-        "quoting Gorard, 2013",
-        "quoting Gorard (2013)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "quoting Gorard, 2013"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
       ],
       "title": ""
     },

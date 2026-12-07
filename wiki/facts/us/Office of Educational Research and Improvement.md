@@ -52,15 +52,15 @@ related_arguments:
   - "[[Argument_Eisenhart_Towne_2003_ER]]"
   - "[[Argument_Bangs_2022_PerspectivesOnResearch]]"
 confidence: high
-status: draft
+status: active
 created: 2026-09-28
-updated: 2026-11-14
+updated: 2026-12-07
 ---
 
 ---
 
 > [!claim] 核心定位
-> **教育研究与改进办公室（Office of Educational Research and Improvement, OERI）** 是 1979 年至 2002 年间[[United States Department of Education|美国联邦教育部]]下辖的[[CORE Education|核心教育]]科研、数据统计与信息传播官方机构，统筹管理国家教育统计中心（NCES）、[[Education Resources Information Center|教育资源信息中心]]（ERIC）、区域教育实验室网络与国家研发中心，并在 2002 年资助设立[[What Works Clearinghouse|有效干预清算中心]]（WWC），其职能于 2002 年底被新设立的独立法定科研机构——[[Institute of Education Sciences|教育科学研究院]]（IES）正式取代。[[Argument_Eisenhart_Towne_2003_ER|(Eisenhart & Towne, 2003, pp. 32–34)]]; [[Argument_Bangs_2022_PerspectivesOnResearch|(Bangs et al., 2022, p. 206)]]
+> **教育研究与改进办公室（Office of Educational Research and Improvement, OERI）** 是 1979 年至 2002 年间[[United States Department of Education|美国联邦教育部]]下辖的核心教育科研、数据统计与信息传播官方机构，统筹管理国家教育统计中心（NCES）、[[Education Resources Information Center|教育资源信息中心]]（ERIC）、区域教育实验室网络与国家研发中心，并在 2002 年资助设立[[What Works Clearinghouse|有效干预清算中心]]（WWC），其职能于 2002 年底被新设立的独立法定科研机构——[[Institute of Education Sciences|教育科学研究院]]（IES）正式取代。[[Argument_Eisenhart_Towne_2003_ER|(Eisenhart & Towne, 2003, pp. 32–34)]]; [[Argument_Bangs_2022_PerspectivesOnResearch|(Bangs et al., 2022, p. 206)]]
 
 > [!org-context] 机构背景
 > - **成立时间与创设背景** 1979 年依据美国联邦《教育部组织法》（Department of Education Organization Act of 1979, P.L. 96-88）创设，取代原有的国家教育研究所（National Institute of Education, NIE），旨在整合原本分散在各行政署的教育研究、统计与信息传播职能。
@@ -73,8 +73,8 @@ updated: 2026-11-14
 > [!dev-timeline] 组织发展与改革历程
 > - **1979–1980 — 机构创设与职能整合** 联邦教育部设立后，OERI 正式承接原国家教育研究所（NIE）的科研项目及全国教育统计中心的统计职责，建立起以助理部长为行政核心的集权式科研管理架构。
 > - **1980–1994 — 业务体系扩张与实验室网络确立** 逐步确立四大业务支柱：资助高校及非营利智库设立国家教育研发中心（National R&D Centers）、维持 10 所区域教育实验室（Regional Educational Laboratories, RELs）、建设运营[[Education Resources Information Center|教育资源信息中心]]（ERIC）网络，并定期发布国家教育进展评估（[[National Assessment of Educational Progress|NAEP]]）报告。
-> - **1994–2000 — 引入外部治理与学界对话机制** 1994 年国会通过《2000 年目标：教育美国法》（Goals 2000: Educate America Act）对 OERI 进行重新授权，在机构内设立具有广泛代表性的咨询监督机构——国家教育研究政策与优先事项委员会（National Educational Research Policy and Priorities Board, NERPPB）。2000 年，NERPPB 主席羽田宪治（Kenji Hakuta）正式委托美国[[National Research Council|国家研究委员会]]（NRC）组建由[[Richard J. Shavelson|理查德·沙维尔森]]（Richard J. Shavelson）主持的科学原则委员会，以化解立法界对 OERI 科研质量的严厉批评。[[Argument_Eisenhart_Towne_2003_ER|(Eisenhart & Towne, 2003, pp. 31–32)]]
-> - **2000–2002 — 资助设立 [[What Works Clearinghouse|WWC]] 与制度终结改组** 2000 年众议院议员迈克尔·卡斯尔（Michael Castle）提出 H.R. 4875 法案启动 OERI 重组。2002 年 8 月，OERI 出资 1850 万美元正式授予合同建立有效干预清算中心（[[What Works Clearinghouse|WWC]]）。同年 11 月，美国总统签署《[[Education Sciences Reform Act 2002|教育科学改革法]]》（ESRA），正式废除 OERI 并撤销助理部长行政管理体系，全面改组设立具有高度科学独立性与同行评议机制的[[Institute of Education Sciences|教育科学研究院]]（IES）。[[Argument_Eisenhart_Towne_2003_ER|(Eisenhart & Towne, 2003, pp. 32–34)]]
+> - **1994–2000 — 引入外部治理与克林顿时期研发扩容** 1994 年国会通过《2000 年目标：教育美国法》（Goals 2000: Educate America Act）对 OERI 进行重新授权，在机构内设立具有广泛代表性的咨询监督机构——国家教育研究政策与优先事项委员会（NERPPB）。克林顿政府时期，OERI 主任肯特·麦圭尔（Kent McGuire）说服国会配合[[Comprehensive School Reform Program|综合学校改革项目]]（CSR）大幅增加教育研发预算，启动一系列能力建设、项目开发与评估工程，推动具严格实效证据的项目进入数千所处境不利学校（[[Argument_Slavin_2002_ER|Slavin, 2002, p. 15]]）。2000 年，NERPPB 主席羽田宪治（Kenji Hakuta）委托美国[[National Research Council|国家研究委员会]]（NRC）组建由[[Richard J. Shavelson|理查德·沙维尔森]]（Richard J. Shavelson）主持的科学原则委员会，以化解立法界对 OERI 科研质量的严厉批评。[[Argument_Eisenhart_Towne_2003_ER|(Eisenhart & Towne, 2003, pp. 31–32)]]
+> - **2000–2002 — 随机评估转向、设立 [[What Works Clearinghouse|WWC]] 与制度终结改组** 2000 年众议院议员迈克尔·卡斯尔（Michael Castle）提出 H.R. 4875 法案启动 OERI 重组。2002 年，布什政府 OERI 主任[[Grover Whitehurst|格罗弗·怀特赫斯特]]（Grover Whitehurst）大力推动随机实验，发布早期儿童教育项目第三方随机评估招标文件，并在 2002–2007 年战略规划中预期到 2004 年将 OERI 资助因果研究中采用随机分配的比例从不足 5% 提高至 75%（[[Argument_Slavin_2002_ER|Slavin, 2002, pp. 15–16]]）。2002 年 8 月，OERI 出资 1850 万美元授予合同建立有效干预清算中心（[[What Works Clearinghouse|WWC]]）；同年 11 月，总统签署《[[Education Sciences Reform Act 2002|教育科学改革法]]》（ESRA），正式废除 OERI 并撤销助理部长行政管理体系，全面改组设立[[Institute of Education Sciences|教育科学研究院]]（IES）。[[Argument_Eisenhart_Towne_2003_ER|(Eisenhart & Towne, 2003, pp. 32–34)]]
 
 ---
 
@@ -92,8 +92,8 @@ updated: 2026-11-14
 
 > [!finding-cards] 核心业务矩阵与代表性产出
 > - **[[What Works Clearinghouse|有效干预清算中心]]（WWC）创设** 2002 年 8 月投入 1850 万美元设立 WWC，委托独立评估机构梳理全美教育干预的因果证据，制定初版[[Study Design and Implementation Assessment Device|研究设计与实施评估规程]]（Study DIAD），开启全美官方证据清算新纪元。[[Argument_Eisenhart_Towne_2003_ER|(Eisenhart & Towne, 2003, pp. 34–36)]]
-> - **国家教育统计与 [[National Assessment of Educational Progress|NAEP]] 测评** 长期维持对全[[Philosophical Aesthetics|美学]]区、高校与成人教育的数据追踪，主导发布被誉为“国家成绩单”的国家教育进展评估（National Assessment of Educational Progress, NAEP）。
-> - **[[Education Resources Information Center|教育资源信息中心]]（ERIC）** 建立并维持全球最大规模的开放获取教育文献题录与全文数据库体系，奠定教育知识传播的数字化基础设施。
+> - **国家教育统计与 [[National Assessment of Educational Progress|NAEP]] 测评** 长期维持对全美学区、高校与成人教育的数据追踪，主导发布被誉为“国家成绩单”的国家教育进展评估（National Assessment of Educational Progress, NAEP）。
+> - **[[Education Resources Information Center|教育资源信息中心]]（ERIC）** 建立并维持全球最大规模的开放获取教育文献题录与全文数据库体系，建成教育知识传播的数字化基础设施。
 > - **国家研发中心网络** 在全美重点大学资助设立多个国家级教育研究中心（如阅读、数学、学生学习与学校组织等领域）。
 
 ---
@@ -101,7 +101,7 @@ updated: 2026-11-14
 > [!finding-cards] 关键历史影响与制度成效
 > - **确立联邦教育科学研究的官方建制** 在长达 23 年的存续期内，OERI 将原本零散脆弱的联邦教育科研整合为由统计中心、文献数据库与区域实验室组成的制度化国家网络。
 > - **催生国家教育科学原则与规范标准** 面对自身面临的公信力危机，OERI 下属 NERPPB 的主动委托直接促成了 NRC 划时代报告《教育科学研究》（SRE, 2002）的诞生，确立了六大核心科学原则。[[Argument_Eisenhart_Towne_2003_ER|(Eisenhart & Towne, 2003, pp. 31–33)]]
-> - **为独立循证时代的到来奠定组织与经验基础** OERI 晚期对 [[What Works Clearinghouse|WWC]] 的出资设立与方法学探索，为后续 [[Institute of Education Sciences|IES]] 时代的[[Evidence-Based Education|循证教育]]立法与实证证据阶梯奠定了不可或缺的制度雏形。
+> - **为独立循证时代建立组织与经验基础** OERI 晚期由麦圭尔与怀特赫斯特推进的研发扩容、早期儿童第三方随机评估招标，以及对 [[What Works Clearinghouse|WWC]] 的出资设立，为后续 [[Institute of Education Sciences|IES]] 时代的[[Evidence-Based Education|循证教育]]立法与实证证据阶梯提供了直接的制度雏形。[[Argument_Slavin_2002_ER|(Slavin, 2002, pp. 15–16)]]
 
 > [!stat-cards]- 核心规模数据
 > - **23 yr** OERI 作为美国联邦最高教育科研管理机构的存续历史（1979–2002）。
@@ -114,19 +114,26 @@ updated: 2026-11-14
 > 在 1990 年代至 2000 年代初的国会听证与学界反思中，OERI 屡遭立法界与主流科学界的激烈批评：
 > 1. **行政随意性与党派意识形态偏向** 国会资深幕僚与学者普遍指出，OERI 的项目资助往往被教育部行政官僚把持，缺乏如同国家科学基金会（[[National Science Foundation|NSF]]）或国立卫生研究院（[[National Institutes of Health|NIH]]）那般严密、公正且由专业共同体主导的同行盲审机制；
 > 2. **研究碎片化与累积性因果证据匮乏** 资助的研究多局限于描述性报告或短期政策迎合，无法回答“何种干预对何种学生在何种条件下真正有效”的因果核心问题，致使联邦教育投资长期被质疑为“纳税人资金的浪费”；
-> 3. **改革诉求与向 [[Institute of Education Sciences|IES]] 的制度跨越** 正是由于对 OERI 行政体制的普遍失望，才促使国会议员迈克尔·卡斯尔与两党立法者下定决心通过《[[Education Sciences Reform Act 2002|教育科学改革法]]》（ESRA 2002）彻底取缔 OERI，改组设立局长享有 6 年固定法定任期、脱离短期政党政治干预的教育科学研究院（IES）。[[Argument_Eisenhart_Towne_2003_ER|(Eisenhart & Towne, 2003, pp. 32–34)]]; [[Argument_Bangs_2022_PerspectivesOnResearch|(Bangs et al., 2022, p. 206)]]
+> 3. **改革诉求与向 [[Institute of Education Sciences|IES]] 的制度跨越** 正是由于对 OERI 行政体制的普遍失望，促使国会议员迈克尔·卡斯尔与两党立法者通过《[[Education Sciences Reform Act 2002|教育科学改革法]]》（ESRA 2002）取缔 OERI，改组设立局长享有 6 年固定法定任期、脱离短期政党政治干预的教育科学研究院（IES）。[[Argument_Eisenhart_Towne_2003_ER|(Eisenhart & Towne, 2003, pp. 32–34)]]; [[Argument_Bangs_2022_PerspectivesOnResearch|(Bangs et al., 2022, p. 206)]] [[Argument_Slavin_2002_ER|Slavin (2002, p. 17)]] 亦指出，在政策界多年对实验研究冷漠之后，OERI 晚期越过严格匹配实验直接要求随机实验虽值得欢迎却略显反讽。
 
 ---
 
 > [!entry-map] 机构关联网络
-> - **前身与后继机构** [[Institute of Education Sciences]]（后继独立科学机构，于 2002 年取代 OERI）。
-> - **立法与改组依据** [[Education Sciences Reform Act 2002]]（废除 OERI 并创立 IES 的联邦成文法案）；[[No Child Left Behind Act 2001]]（强化实证证据要求的联邦服务法案）。
-> - **下设与衍生机构** [[What Works Clearinghouse]]（由 OERI 于 2002 年出资 1850 万美元创设的证据清算旗舰）。
-> - **关键治理与咨询主体** [[National Research Council]]（受托研制 SRE 报告的学术权威机构）；[[House Committee on Education and the Workforce]]（发起 OERI 重组审查与听证的国会委员会）。
-> - **相关人物** [[Richard J. Shavelson]]（主持起草 SRE 科学原则报告的委员会主席）。
+>
+> | 条目 | 类型 | 关系 |
+> |:-----|:-----|:-----|
+> | [[Education Sciences Reform Act 2002]] | Fact (Policy) | 废除 OERI 并创立 IES 的联邦成文法案。 |
+> | [[No Child Left Behind Act 2001]] | Fact (Policy) | 强化实证证据要求并推动 OERI 改组的联邦法案。 |
+> | [[Institute of Education Sciences]] | Fact (Organization) | 2002 年取代 OERI 的后继独立联邦教育科学机构。 |
+> | [[What Works Clearinghouse]] | Fact (Organization) | OERI 于 2002 年出资 1850 万美元创设的证据清算平台。 |
+> | [[National Research Council]] | Fact (Organization) | 受托研制 SRE 报告的学术权威机构。 |
+> | [[House Committee on Education and the Workforce]] | Fact (Organization) | 发起 OERI 重组审查与听证的国会委员会。 |
+> | [[Grover Whitehurst]] | Person | 2002 年任 OERI 主任并推动第三方随机评估招标及 75% 随机分配目标的关键人物（[[Argument_Slavin_2002_ER\|Slavin, 2002]]）。 |
+> | [[Richard J. Shavelson]] | Person | 主持起草 SRE 科学原则报告的委员会主席。 |
 
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Eisenhart_Towne_2003_ER|Eisenhart and Towne (2003)]] — 考证 OERI 重新授权与 WWC 初创期规程演进
-> - [[Argument_Bangs_2022_PerspectivesOnResearch|Bangs et al. (2022)]] — 回顾 OERI 时代向 IES 独立治理转型的历史制度背景
+> - [[Argument_Slavin_2002_ER|Slavin (2002)]] — 梳理克林顿政府麦圭尔研发扩容、布什政府怀特赫斯特 2002 年第三方随机评估招标及 2004 年 75% 随机分配战略目标，指出 OERI 跳越匹配实验直推随机实验的方法论张力（pp. 15–17）。
+> - [[Argument_Eisenhart_Towne_2003_ER|Eisenhart and Towne (2003)]] — 考证 OERI 重新授权与 WWC 初创期规程演进（pp. 31–36）。
+> - [[Argument_Bangs_2022_PerspectivesOnResearch|Bangs et al. (2022)]] — 回顾 OERI 时代向 IES 独立治理转型的历史制度背景（p. 206）。

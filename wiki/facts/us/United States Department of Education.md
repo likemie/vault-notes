@@ -47,9 +47,9 @@ related_arguments:
   - "[[Argument_Ginsberg_2024_EducPolicy]]"
   - "[[Argument_Bouckaert_2023_OECD]]"
 confidence: medium
-status: draft
+status: active
 created: 2026-10-26
-updated: 2026-10-26
+updated: 2026-12-07
 ---
 
 ---
@@ -64,17 +64,18 @@ updated: 2026-10-26
 
 ---
 
-> [!feature] 核心职能与代表性产出
-> - **有效干预清算中心** 累计向有效干预清算中心（What Works [[Educational Evidence Clearinghouses|Clearinghouse]], WWC）投入逾 1 亿美元，支撑常设技术审查委员会与持续迭代的技术手册。[[Argument_Wadhwa_2024_RER\|(Wadhwa et al., 2024)]]
-> - **战略规划中的[[Random Assignment|随机分配]]目标** 2002–2007 年战略规划提出到 2004 年 75% 因果研究采用随机分配。[[Argument_Eisenhart_Towne_2003_ER\|(Eisenhart & Towne, 2003)]]
+> [!finding-cards] 核心职能与代表性产出
+> - **综合学校改革（CSR）与《ESEA》证据指南** 1999 年在 CSR 指南中将“经证实”界定为基于标准测验的实验-对照比较；2002 年 6 月更新草案收紧了“经证实”与“综合”界定，但评审提案的州官员仍保留广泛自由裁量权。[[Argument_Slavin_2002_ER|(Slavin, 2002, p. 15)]]
+> - **早期儿童随机评估招标与 75% 随机分配战略规划** 2002 年教育部下属 OERI 发布革新性招标书，邀请学前项目接受第三方采集数据的随机评估；同年《2002–2007 年战略规划》设定到 2004 年将 75% 因果研究的资助转为随机分配（2002 年当时不足 5%）。[[Argument_Slavin_2002_ER|(Slavin, 2002, pp. 15–16)]]; [[Argument_Eisenhart_Towne_2003_ER|(Eisenhart & Towne, 2003)]]
+> - **有效干预清算中心** 累计向有效干预清算中心（What Works [[Educational Evidence Clearinghouses|Clearinghouse]], WWC）投入逾 1 亿美元，支撑常设技术审查委员会与持续迭代的技术手册。[[Argument_Wadhwa_2024_RER|(Wadhwa et al., 2024)]]
 > - **[[Every Student Succeeds Act|ESSA]] 证据指南** 2016 年发布关于全量证据体的非约束性指南。[[Argument_Ginsberg_2024_EducPolicy\|(Ginsberg et al., 2024)]]
 > - **高等教育问责** 2006 年《[[Spellings Report|斯佩林斯报告]]》推动全美建立[[Voluntary System of Accountability|自愿问责体系]]。[[Argument_Bouckaert_2023_OECD\|(Bouckaert, 2023)]]
 
 ---
 
-> [!timeline] 发展历程
+> [!dev-timeline] 发展历程
 > - **1980** 联邦教育部开始运行。
-> - **2002** 组建 IES 并启动 WWC，部内战略规划设定随机分配目标。[[Argument_Eisenhart_Towne_2003_ER\|(Eisenhart & Towne, 2003)]]
+> - **1999–2002** 发布 CSR 证据指南并推进学前项目第三方随机评估招标，在《2002–2007 年战略规划》中将 2004 年因果研究随机分配占比目标定为 75%；同年组建 IES 并启动 WWC。[[Argument_Slavin_2002_ER|(Slavin, 2002, pp. 15–16)]]; [[Argument_Eisenhart_Towne_2003_ER|(Eisenhart & Towne, 2003)]]
 > - **2006** 发布《斯佩林斯报告》。[[Argument_Bouckaert_2023_OECD\|(Bouckaert, 2023)]]
 > - **2016** 发布 ESSA [[Research Utilization|证据使用]]指南。[[Argument_Ginsberg_2024_EducPolicy\|(Ginsberg et al., 2024)]]
 
@@ -88,10 +89,22 @@ updated: 2026-10-26
 ---
 
 > [!entry-map] 相关条目网络
+>
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
-> | [[Institute of Education Sciences]] | 事实 | 联邦教育部下设的官方科学研究机构。 |
-> | [[What Works Clearinghouse]] | 事实 | 联邦教育部长期资助的教育证据清算中心。 |
-> | [[Every Student Succeeds Act]] | 事实 | 联邦教育部负责实施并发布证据指南的基础教育法。 |
-> | [[Spellings Report]] | 事实 | 联邦教育部高等教育未来委员会 2006 年报告。 |
-> | [[Office of Educational Research and Improvement]] | 事实 | IES 成立前联邦教育部的研究与改进办公室。 |
+> | [[Every Student Succeeds Act]] | Fact (Policy) | 联邦教育部负责实施并发布证据指南的基础教育法。 |
+> | [[Spellings Report]] | Fact (Policy) | 联邦教育部高等教育未来委员会 2006 年报告。 |
+> | [[Office of Educational Research and Improvement]] | Fact (Organization) | IES 成立前联邦教育部的研究与改进办公室。 |
+> | [[Institute of Education Sciences]] | Fact (Organization) | 联邦教育部下设的官方科学研究机构。 |
+> | [[What Works Clearinghouse]] | Fact (Organization) | 联邦教育部长期资助的教育证据清算中心。 |
+> | [[Grover Whitehurst]] | Person | 主持推出 2002 年第三方随机评估招标及 2002–2007 年战略规划随机化目标的官员（[[Argument_Slavin_2002_ER\|Slavin, 2002]]）。 |
+
+---
+
+> [!evidence-grid-a] 相关研究索引
+> - [[Argument_Slavin_2002_ER|Slavin (2002)]] — 评述 1999 至 2002 年教育部在 CSR 指南、学前第三方随机评估招标与 2002–2007 年战略规划中的循证转向（pp. 15–16）。
+> - [[Argument_Eisenhart_Towne_2003_ER|Eisenhart and Towne (2003)]] — 考察教育部 2002–2007 年战略规划随机分配目标与 ESRA 立法博弈。
+> - [[Argument_Bangs_2022_PerspectivesOnResearch|Bangs et al. (2022)]] — 论述教育部下属 IES 的定位与 SEER 标准推动。
+> - [[Argument_Bouckaert_2023_OECD|Bouckaert (2023)]] — 分析《斯佩林斯报告》与高等教育问责体系构建。
+> - [[Argument_Ginsberg_2024_EducPolicy|Ginsberg et al. (2024)]] — 审计 2016 年 ESSA 指南与地方学区联邦拨款使用现实。
+> - [[Argument_Wadhwa_2024_RER|Wadhwa et al. (2024)]] — 评估教育部对 WWC 的长期资助与清算体系建设。

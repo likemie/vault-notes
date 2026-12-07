@@ -450,6 +450,14 @@
       "seen_in": [],
       "title": "Assessing the Effectiveness of Peer-Assisted Learning Strategies (PALS) Reading Program on Sixth-Grade Students Comprehension, Fluency, and Attitude Toward Reading, with Nonfiction Texts"
     },
+    "Abbot, 1998": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
+      ],
+      "title": ""
+    },
     "Abbott et al., 2017": {
       "doi": "",
       "isbn": "",
@@ -16959,6 +16967,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md",
         "wiki/concepts/higher-education/Economy of Experience.md",
         "wiki/concepts/higher-education/Employability.md"
       ],
@@ -33755,6 +33764,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Edovald_Nevill_2021_ECNUROE.md",
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md",
         "wiki/concepts/research-methodology/Model Dependency.md",
         "wiki/concepts/research-methodology/Preregistration.md",
         "wiki/concepts/research-methodology/Statistical Analysis Plan.md",
@@ -45963,14 +45973,6 @@
       ],
       "title": ""
     },
-    "Gorard et al., 2016": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
-      ],
-      "title": ""
-    },
     "Gorard et al., 2021": {
       "doi": "",
       "isbn": "",
@@ -46032,6 +46034,14 @@
       "seen_in": [
         "wiki/concepts/educational-policy-reform/Educational Brokerage Agency.md",
         "wiki/concepts/educational-policy-reform/Evidence Standards.md"
+      ],
+      "title": ""
+    },
+    "Gorard, 2013": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
       ],
       "title": ""
     },
@@ -53602,6 +53612,14 @@
       "seen_in": [
         "wiki/methods/quantitative/Meta-analysis.md",
         "wiki/methods/quantitative/Prediction Interval.md"
+      ],
+      "title": ""
+    },
+    "Higgins et al., 2012": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
       ],
       "title": ""
     },
@@ -108133,6 +108151,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md",
         "wiki/persons/uk/Gary Thomas.md"
       ],
       "title": ""
@@ -108273,14 +108292,6 @@
       "isbn": "",
       "seen_in": [],
       "title": "The psychological effects of meditation: a meta-analysis"
-    },
-    "See, 2013": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
-      ],
-      "title": ""
     },
     "See, 2018": {
       "datasets": [
@@ -122997,14 +123008,6 @@
       ],
       "title": ""
     },
-    "Umney, 2018": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
-      ],
-      "title": ""
-    },
     "Unauthored, 1982": {
       "doi": "",
       "isbn": "",
@@ -134019,14 +134022,6 @@
       ],
       "title": ""
     },
-    "citing Scriven, 2008": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
-      ],
-      "title": ""
-    },
     "da Costa, 2000": {
       "datasets": [
         "eef-ey:extra-hours"
@@ -134294,14 +134289,6 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Scandinavian Journal of Educational Research/Argument_Segerholm_Lindgren_Novak_2022_SJER.md",
         "wiki/concepts/educational-policy-reform/Forensic Style of Inspection.md"
-      ],
-      "title": ""
-    },
-    "quoting Gorard, 2013": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
       ],
       "title": ""
     },
