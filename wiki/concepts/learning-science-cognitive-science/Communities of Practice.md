@@ -50,7 +50,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-05
-updated: 2026-12-03
+updated: 2026-12-07
 ---
 
 ---
@@ -172,3 +172,4 @@ updated: 2026-12-03
 > - [[Argument_Murphy_2026_JTS|Murphy Jr. et al. (2026)]]：实证检验依托情境学习与 [[Design-Based Research|DBR]] 的系列工作坊如何在研究型大学中孵化半导体跨学科实践共同体，强调面对面交互与边缘参与空间。
 > - [[Argument_Sandoval_2016_RRE|Sandoval et al. (2016)]]：将实践共同体作为[[Epistemic Cognition|认识论认知]]社会文化研究的[[Unit of Analysis|分析单位]]，探讨共同体[[Discourse|话语]]如何塑造[[Evidence Standards|证据标准]]与探究规范。
 > - [[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff and Oliveira (2026)]]：调查欧洲高校 119 名科研管理者，证实培育实践共同体与学习网络属于学习文化簇重要活动（$M = 3.71$），并倡议将其制度化嵌入高校。
+> - [[Argument_Cowen_2015_CHESS|Cowen et al. (2015, pp. 26–28)]]：基于英格兰教师访谈揭示，面对部分学科合格师资短缺，教师依托社交媒体、博客、文献研读小组与草根教师会议形成独立于行政体制的实践社群以批判性审视研究证据。

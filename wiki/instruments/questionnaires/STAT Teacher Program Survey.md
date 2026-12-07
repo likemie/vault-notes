@@ -5,7 +5,7 @@ aliases:
 summary: "由巴尔的摩郡公立学校开发的教师调查问卷，包含10道封闭式四点量表题与3道开放题，用于测量STAT技术教练的可及性、支持力度及专业发展效用。"
 type: instrument
 instrument_type: questionnaire
-instrument_related_count: 0
+instrument_related_count: 9
 instrument_related_level: 0
 instrument_related_stars: "☆"
 instrument_related_color: "#fef3c7"
@@ -23,13 +23,22 @@ tags:
   - theme/educational-technology
   - theme/program-evaluation
   - region/us
-related_concepts: []
+related_concepts:
+  - "[[Teacher Professional Development Programs]]"
+  - "[[Learner Autonomy]]"
+  - "[[Feedback]]"
+  - "[[Technology Infusion]]"
 related_theories: []
-related_methods: []
+related_methods:
+  - "[[Questionnaire]]"
+  - "[[Likert Scale]]"
+  - "[[Formative Program Evaluation]]"
 related_instruments: []
 related_persons: []
-related_facts: []
-related_arguments: []
+related_facts:
+  - "[[Students and Teachers Accessing Tomorrow]]"
+related_arguments:
+  - "[[Argument_Ross_Morrison_2021_ECNUROE]]"
 confidence: medium
 status: draft
 created: 2026-12-07
@@ -38,8 +47,8 @@ updated: 2026-12-07
 
 ---
 
-> [!instrument-profile] STAT Teacher Program Survey
-> - **工具类型** 教师项目实施反馈调查问卷（questionnaire）。
+> [!instrument-profile] [[Students and Teachers Accessing Tomorrow|STAT]] Teacher Program Survey
+> - **工具类型** 教师项目实施反馈调查[[Questionnaire|问卷]]（questionnaire）。
 > - **开发者与年份** 巴尔的摩郡公立学校（Baltimore County Public Schools, BCPS）开发，年份未单独报告（[[Argument_Ross_Morrison_2021_ECNUROE|Ross & Morrison, 2021]]）。
 > - **测量目的** 收集一线课堂教师对校内 STAT 技术教练（STAT teacher）的可及性、日常支持落实情况及各类专业发展活动帮助程度的评价。
 > - **实施方式** 教师自陈式年度秋季调查。
@@ -51,9 +60,9 @@ updated: 2026-12-07
 >
 > | 维度 | 题项数 | 测量内容 | 计分方式 |
 > |---|---|---|---|
-> | 专业发展方式效用（Helpfulness of Professional Development Modes） | 封闭题组 | 教师对小组培训、大组培训、一对一辅导及自主学习等专业发展形式帮助程度的评定 | 4 点李克特量表（1 = 完全无帮助，4 = 非常有帮助） |
+> | 专业发展方式效用（Helpfulness of Professional Development Modes） | 封闭题组 | 教师对小组培训、大组培训、一对一辅导及[[Learner Autonomy\|自主学习]]等专业发展形式帮助程度的评定 | 4 点[[Likert Scale\|李克特量表]]（1 = 完全无帮助，4 = 非常有帮助） |
 > | STAT 教练可及性与支持（Accessibility and Support of STAT Teacher） | 封闭题组 | 教师对校内 STAT 教练响应速度与跟进支持情况的认同度 | 4 点李克特量表（1 = 强烈不同意，4 = 强烈同意） |
-> | 开放式项目反馈（Open-Ended Feedback） | 3 题 | 教师对 STAT 项目支持与专业发展的补充意见 | 质性文本作答 |
+> | 开放式项目反馈（Open-Ended [[Feedback]]） | 3 题 | 教师对 STAT 项目支持与专业发展的补充意见 | 质性文本作答 |
 
 ---
 

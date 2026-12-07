@@ -147,3 +147,4 @@ updated: 2026-12-05
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_VonOlberg_2014_GeneralDidactics|von Olberg (2014)]] — 从德语一般教学论传统审视哈蒂、马扎诺与佩蒂的循证教学构想，指出其在知识层级整合、目标论证、学校制度及课程内容维度的结构性缺口。
+> - [[Argument_Cowen_2015_CHESS|Cowen et al. (2015, pp. 19–21, 35–38)]] — 结合英格兰教师访谈指出，高课时负荷挤压以及薪酬晋升偏重行政管理而轻视深耕课堂的激励错位，在制度层面制约教师践行循证教学。

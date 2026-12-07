@@ -2417,6 +2417,18 @@
     {
       "sentence": "学习心理学导向的教与学研究与学科教学论紧密结合，对一般教学论构成强劲挑战；部分学科教学论学者主张从各门具体学科出发提炼共性，自下而上建构“一般学科教学论”（Allgemeine Fachdidaktik）（Terhart, 2010; Bayrhuber et al., 2011; Bayrhuber et al., 2017; Geiss et al., 2016），这一动向与法语学界推进的比较教学论（didactique comparative）（Hudson & Meyer, 2011; Ligozat & Leutenegger, 2012; Ligozat et al., 2015）形成呼应。",
       "target": "wiki/concepts/comparative-education/Comparative Pedagogy.md"
+    },
+    {
+      "sentence": "**学业成就**（分数、成绩单、考试、档案袋）；**身心健康**；**社会情感行为**；**社会能力与政治参与**",
+      "target": "wiki/concepts/educational-psychology/Affective Outcomes.md"
+    },
+    {
+      "sentence": "250）在《教学研究手册》（Handbook of Research on Teaching）第五版中提出的上述模型，标志着研究范式向少机械性、审慎相关性且更具整体性的方向演进，不再将成功标准局限于可测量的学科认知成绩（p.",
+      "target": "wiki/concepts/competency-and-assessment/Success Criteria.md"
+    },
+    {
+      "sentence": "在该视野下，学生对教学成败与学习结果的共担责任早已蕴含于自主学习观之中，但这绝不免除教师设计能够激励并切实被多数学生有效利用的学习环境的专业职责；教师的现实教学论使命依然是构建具备机会结构特征的课堂，使这一取向与教化理论、认知理论及沟通理论主导的解放性教学观高度兼容（p.",
+      "target": "wiki/concepts/sociology-of-education/Opportunity Structure.md"
     }
   ],
   "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Zhang_2022_EPR.md": [
@@ -2441,6 +2453,14 @@
     {
       "sentence": "访谈显示学校极少原封不动地执行证据本位方案，新研究证据以不可预测的方式与既有知识和实践互动，教师通过校内治理辩论、创造性迁移、本地社会经济条件权衡及回溯原始理论来转化证据（pp.",
       "target": "wiki/concepts/competency-and-assessment/Creativity.md"
+    },
+    {
+      "sentence": "**高免费校餐比例学校反转工具包性价比排序案** 某高免费校餐（Free School Meals, FSM）比例学校因获得巨额弱势生源专项经费（Pupil Premium），在本地情境中颠覆了工具包结论：工具包将一对一辅导标为高成本中等影响，该校却凭借充足经费将其转化为高成本高影响核心策略，将 FSM 与非 FSM 学生的学业差距缩窄至 5% 以内；与此同时，因该校儿童缺乏安全的家庭学习环境，校方对工具包高度评价的家庭作业采取极度审慎态度（pp.",
+      "target": "wiki/concepts/educational-psychology/Student Attitude.md"
+    },
+    {
+      "sentence": "feature] 超越摘要工具的四类多元知识来源",
+      "target": "wiki/concepts/educational-psychology/Source of Knowledge.md"
     }
   ]
 }

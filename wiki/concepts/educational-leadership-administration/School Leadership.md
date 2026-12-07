@@ -6,9 +6,9 @@ aliases:
 summary: "围绕学校方向设定、人员发展、组织改进与信任建立展开的教育实践，在证据知情视域下依托榜样示范与制度化排程促成高质量研究使用与学校变革。"
 type: concept
 domain: "educational-leadership-administration"
-related_count: 63
-related_level: 6
-related_stars: "💎💎"
+related_count: 71
+related_level: 7
+related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
 tags:
   - field/educational-leadership-administration
@@ -17,6 +17,7 @@ tags:
   - theme/school-improvement
   - metax
 related_concepts:
+  - "[[Middle Management in Schools]]"
   - "[[Evidence-Informed Practice]]"
   - "[[Alienation]]"
   - "[[New Public Management]]"
@@ -38,6 +39,7 @@ related_concepts:
   - "[[Variable]]"
   - "[[Visible Learning]]"
   - "[[Educational Decentralization]]"
+  - "[[Evidence-Based Teaching]]"
   - "[[Performance Indicators]]"
   - "[[Instructional Leadership]]"
   - "[[Distributed Leadership]]"
@@ -45,6 +47,7 @@ related_concepts:
   - "[[Discourse]]"
   - "[[Dependent Variable]]"
   - "[[Neo-Taylorism]]"
+  - "[[Teacher Collaboration]]"
   - "[[Test-Based Accountability]]"
   - "[[Doxa]]"
   - "[[Cult of Efficiency]]"
@@ -62,9 +65,13 @@ related_arguments:
   - "[[Argument_Golovchin_2019_ESC]]"
   - "[[Argument_Eacott_2017_SLM]]"
   - "[[Argument_Deng_2016_CE]]"
+  - "[[Argument_Koller_2014_WhatWorks]]"
+  - "[[Argument_Rolff_2014_SchoolStructure]]"
+  - "[[Argument_Cowen_2015_CHESS]]"
 related_facts:
   - "[[OECD]]"
   - "[[Monash Q Project]]"
+  - "[[Education Endowment Foundation]]"
 related_methods:
   - "[[Qualitative Research]]"
   - "[[Framework Synthesis]]"
@@ -84,15 +91,16 @@ related_persons:
   - "[[Mark Rickinson]]"
   - "[[Herbert Altrichter]]"
   - "[[Roy Nash]]"
+  - "[[Olaf Köller]]"
   - "[[John Hattie]]"
 confidence: high
 status: draft
 created: 2026-05-02
-updated: 2026-11-25
+updated: 2026-12-07
 ---
 
 > [!def] School Leadership
-> **学校领导力（School Leadership）** 指教育领导者（涵盖校长、中层管理者及分布式领导团队）通过确立学校发展愿景、促进教职员工专业成长、重构[[Organizational Culture\|组织文化]]架构与维系深度人际信任，从而对学生学业成功与学校整体改进产生关键塑造作用的专业实践（[[Argument_Møller_2017_EERJ\|Møller, 2017, p. 376]]）。领导力深具情境特异性（Context-specific），不存在放之四海而皆准的通用卓越处方。在[[Evidence-Informed Practice\|证据知情实践]]与[[Quality Use of Research Evidence Framework\|高质量研究使用]]视域下，学校领导力进一步超越传统的行政管辖与指令下达，确立为以身作则、言行一致（*walk the talk and model its implementation*）示范研究在课堂中的具体转化，并通过制度化排程为教师提供研讨工时与试错心理安全的组织使能手段。[[Argument_Møller_2017_EERJ\|(Møller, 2017, pp. 376, 380)]]；[[Argument_Rickinson_2022_UsingResearchWell\|(Rickinson, Walsh, et al., 2022, pp. 187–188, 191–192)]]
+> **学校领导力（School Leadership）** 指教育领导者（涵盖校长、[[Middle Management in Schools|中层管理]]者及分布式领导团队）通过确立学校发展愿景、促进教职员工专业成长、重构[[Organizational Culture\|组织文化]]架构与维系深度人际信任，从而对学生学业成功与学校整体改进产生关键塑造作用的专业实践（[[Argument_Møller_2017_EERJ\|Møller, 2017, p. 376]]）。领导力深具情境特异性（Context-specific），不存在放之四海而皆准的通用卓越处方。在[[Evidence-Informed Practice\|证据知情实践]]与[[Quality Use of Research Evidence Framework\|高质量研究使用]]视域下，学校领导力进一步超越传统的行政管辖与指令下达，确立为以身作则、言行一致（*walk the talk and model its implementation*）示范研究在课堂中的具体转化，并通过制度化排程为教师提供研讨工时与试错心理安全的组织使能手段。[[Argument_Møller_2017_EERJ\|(Møller, 2017, pp. 376, 380)]]；[[Argument_Rickinson_2022_UsingResearchWell\|(Rickinson, Walsh, et al., 2022, pp. 187–188, 191–192)]]
 
 > [!concept-lens] 概念透镜
 > - **核心指向** 学校微观组织改进、人员发展、专业信任与证据转化的协同引领机制。
@@ -199,7 +207,7 @@ updated: 2026-11-25
 > |---|---|---|---|
 > | **情境与权力嵌入** | 领导实践深嵌于具体社会学情与宏观权力结构，反对去情境普适论 | 多元文化、薄弱校与社会公平变革 | [[Argument_Møller_2017_EERJ\|Møller (2017)]]; [[Argument_Eacott_2011_JEAH\|Eacott (2011)]] |
 > | **管理主义双重绑定** | 市场化自主权将校长异化为绩效交付者，引发伦理妥协与目标置换 | 基础[[Educational Decentralization\|教育分权]]改革与标准化问责体制 | Eacott; Keddie et al. (2020) |
-> | **循证使能与榜样示范** | 领导亲身示范与制度化排程是促进证据使用的中枢，但在高压问责下亦具象征性应付与门禁风险 | 学校循证教学改进与专业学习共同体建设 | [[Argument_Rickinson_2022_UsingResearchWell\|Rickinson, Walsh, et al. (2022)]]; [[Argument_Hagevold_Forsstrom_Keles_2026_ERR\|Hagevold et al. (2026)]] |
+> | **循证使能与榜样示范** | 领导亲身示范与制度化排程是促进证据使用的中枢，但在高压问责下亦具象征性应付与门禁风险 | 学校[[Evidence-Based Teaching\|循证教学]]改进与专业学习共同体建设 | [[Argument_Rickinson_2022_UsingResearchWell\|Rickinson, Walsh, et al. (2022)]]; [[Argument_Hagevold_Forsstrom_Keles_2026_ERR\|Hagevold et al. (2026)]] |
 > | **工时重置与角色转型** | 治理理念促使校长削减直接授课并增加听课研讨，向教育企业管理者转型 | 学校管理专业化、领导力工时配置与组织再造 | [[Argument_Altrichter_2019_ZfB\|Altrichter et al. (2019)]] |
 > | **高位组织使能支柱** | 专家评审获评高分，作为系统孵化与保障微观课堂教学的高位手段 | 学校整体改进规划、循证治理系统设计 | [[Argument_Kalmendal_2025_PsyArXiv\|Kalmendal et al. (2025)]] |
 > | **官僚异化治理风险** | 追逐领导力[[Performance Indicators\|绩效指标]]异化为持续生产数据，加剧行政官僚化与教师流失 | 循证政策行政转译、教师工作负荷与师资留任危机 | [[Argument_Golovchin_2019_ESC\|Golovchin (2019)]]; [[Argument_Eacott_2017_SLM\|Eacott (2017)]] |
@@ -328,7 +336,7 @@ updated: 2026-11-25
 > | [[Jorunn Møller]] | 人物 | 代表学者，主持 ISSPP 跨国成功学校校长项目，阐明领导力的情境特异性 |
 > | [[Scott Eacott]] | 人物 | 代表学者，运用[[Pierre Bourdieu\|布迪厄]][[Champ\|场域]]理论深度批判学校领导力的管理主义与[[Neo-Taylorism\|新泰勒主义]]异化 |
 > | [[Herbert Altrichter]] | 人物 | 代表学者，实证揭示[[Output-Oriented Governance\|产出导向治理]]下校长工时重置与向教育企业管理者转型 |
-> | [[Olaf Köller]] | 人物 | 代表学者，论证校长通过教学创新与教师协作间接驱动课堂因材施教的路径模型 |
+> | [[Olaf Köller]] | 人物 | 代表学者，论证校长通过教学创新与[[Teacher Collaboration\|教师协作]]间接驱动课堂因材施教的路径模型 |
 
 ---
 
@@ -344,3 +352,4 @@ updated: 2026-11-25
 > - [[Argument_Hagevold_Forsstrom_Keles_2026_ERR|Hagevold et al. (2026)]] — [[Systematic Review|系统综述]] 109 项实证研究，揭示学校领导者在研究使用治理中兼具赋权示范催化剂与合规门禁阻断者的双重角色（pp. 15, 17）。
 > - [[Argument_Koller_2014_WhatWorks|Köller (2014)]] — 结合实证教育研究与邦森等路径模型，阐明学校领导（$d = 0.36$）通过促进教学创新与同侪协作间接驱动课堂因材施教（pp. 29–31）。
 > - [[Argument_Rolff_2014_SchoolStructure|Rolff (2014)]] — 论证校内质量依赖校长协调中层管理（年级与学科组发言人）及专业学习共同体协同推进（pp. 74–76）。
+> - [[Argument_Cowen_2015_CHESS|Cowen et al. (2015, p. 18)]] — 呈现英格兰学校领导结合哈蒂研究与 [[Education Endowment Foundation|EEF]] 工具包打破家长对一对一专属助教预期并重组学科专职助教的治理个案。

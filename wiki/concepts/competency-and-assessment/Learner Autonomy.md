@@ -84,7 +84,7 @@ related_instruments:
 confidence: high
 status: active
 created: 2026-07-02
-updated: 2026-11-25
+updated: 2026-12-07
 ---
 
 ---
@@ -189,6 +189,7 @@ updated: 2026-11-25
 > - **2010s — 国际文凭跨学科素养与认识论深化** [[Argument_Lakhani_2012_AKUIED|Lakhani (2012)]] 与 [[Argument_Cole_2015_AJE|Cole et al. (2015)]] 将自主性拓展为现代教育的[[21st Century Skills and Competencies Discourse|核心素养]]，依托 IB 知识论课程揭示认识论严谨性与元认知自信对培养自主思考者的决定性价值。
 > - **2015 — 激进自主学习转型的宏观滑坡审查** 萨尔格伦（[[Argument_Sahlgren_2015_CPS|Sahlgren, 2015, p. 47]]）结合瑞典教育统计局微观调查，揭示 1990 年代瑞典自主学习课时比例激增（26% 增至 41%）直接伴随其国际测验成绩的断崖式暴跌，从经验时序上反驳了激进自主化自发促成卓越的假设。
 > - **2018 — 大规模现场因果试验对自主学习的实证解构** [[Education Endowment Foundation|EEF]] 在全英小学开展 ABRA 在线阅读多臂集群 RCT（McNally et al., 2018; [[Argument_Edovald_Nevill_2021_ECNUROE|Edovald & Nevill, 2021]]），运用析因设计将技术软件支持的自主学习与教师课堂辅导进行实验性剥离。
+> - **2018 — 供给-使用模型中的自主学习与教师机会结构责任** [[Argument_Terhart_2018_AllgemeineDidaktik|Terhart (2018)]] 从德语区[[Offer-Use Model|供给-使用模型]]出发，指出将学习视为学习者必须独立完成的主体行动，并不免除教师精心设计激励性学习环境（机会结构）的专业责任，自主学习与教化及沟通理论主导的教学观高度兼容（pp. 93–94）。
 > - **2020s — 智能[[Technology Infusion|技术整合]]与认识论自主** 伴随生成式 AI 普及，自主性研究转向探讨如何在算法便利诱惑下维持[[Epistemological Vigilance|认识论警觉]]，防范认知卸载，构建自适应专业特长（[[Argument_Li_2026_CEAI|Li et al., 2026]]）。
 
 ---
@@ -248,6 +249,7 @@ updated: 2026-11-25
 > - [[Argument_Brugelmann_2014_LocalPractice|Brügelmann (2014, pp. 44–45)]] — 批判将自主学习表面标签化的倾向，指出哈蒂数据同样证实优秀教师课堂中广泛存在学生发起与调节的开放学习情境，强调任务结构与师生对话质量是决定自主学习成败的实质机理。
 > - [[Argument_Sahlgren_2015_CPS|Sahlgren (2015)]] — 结合瑞典全国调查数据，揭示自主学习时间激增（26% 增至 41%）与国际测验断崖式滑坡的时序因果关联（p. 47）。
 > - [[Argument_Lakhani_2012_AKUIED|Lakhani (2012)]] — 质性剖析 IB 知识论课程如何通过认识论批判反思与元认知自信建设双轨路径培育实质性学习者自主。
+> - [[Argument_Terhart_2018_AllgemeineDidaktik|Terhart (2018)]] — 基于[[Offer-Use Model|供给-使用模型]]阐明承认学习自主性并不免除教师设计激励性学习环境的专业职责（pp. 93–94）。
 > - [[Argument_Cole_2015_AJE|Cole et al. (2015)]] — 量化评估 IB 课程对学生批判性思维与独立探究能力的长期因果促进效应。
 > - [[Argument_Edovald_Nevill_2021_ECNUROE|Edovald and Nevill (2021)]] — 总结 EEF 多臂析因试验经验，实证解构技术软件自主学习与教师主导辅导的独立效应与交互机制。
 > - [[Argument_Gopinathan_2007_GSE|Gopinathan (2007)]] — 考察新加坡在[[Knowledge-Based Economy|知识经济]]转型中通过“思考型学校”倡议培育学生自主学习与探究能力的政策实践，剖析国家主导的自主性诉求与高度选拔性分流考试之间的制度摩擦（pp. 58–60）。

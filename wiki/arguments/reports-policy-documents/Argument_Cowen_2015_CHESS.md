@@ -12,7 +12,7 @@ title: "Argument_Cowen_2015_CHESS"
 argument_key: "Argument_Cowen_2015_CHESS"
 argument_display_title: "Making the most of the evidence: Evidence-based policy in the classroom"
 argument_kind: "report"
-argument_related_count: 67
+argument_related_count: 64
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -33,7 +33,6 @@ related_concepts:
   - "[[Professional Judgment]]"
   - "[[Document]]"
   - "[[Educational Evidence Clearinghouses]]"
-  - "[[Social Economy]]"
   - "[[Causality]]"
   - "[[Implementation Fidelity]]"
   - "[[Programme Fidelity vs Adaptation]]"
@@ -50,14 +49,12 @@ related_concepts:
   - "[[Tacit Knowledge]]"
   - "[[Research Question]]"
   - "[[Homework]]"
-  - "[[Abstract]]"
   - "[[Academic Achievement]]"
-  - "[[Creativity]]"
+  - "[[Social Economy]]"
   - "[[Performance Pay]]"
   - "[[School Leadership]]"
+  - "[[Creativity]]"
   - "[[Free School Meals]]"
-  - "[[Student Attitude]]"
-  - "[[Source of Knowledge]]"
   - "[[Formative Assessment]]"
   - "[[SOLO Taxonomy]]"
   - "[[Communities of Practice]]"
@@ -126,7 +123,7 @@ source_language: en
 
 > [!concept-lens] 阅读透镜
 > - **对象** 涵盖医学与教育领域的 EBP 实施[[Document|文献]]（含[[Systematic Review|系统综述]]与美国实践指南）、EEF 工具包内容，以及英格兰 12 所中小学 22 位教师与学校管理人员的[[Elite Interview|精英访谈]]资料（pp. 3–18）。
-> - **张力** 集中化[[Educational Evidence Clearinghouses|证据清算中心]]（Educational Evidence Clearinghouses）提供的跨样本平均效应量（在某处有效）与学校高度异质化的[[Social Economy|社会经济]]情境（对我们有效）之间存在[[Causality|因果推断]]鸿沟，而严格[[Implementation Fidelity|实施忠实度]]与情境化调适（[[Programme Fidelity vs Adaptation|项目忠实性与适应]]）在实践中形成持续张力（pp. 5–6, 11–13, 35–36）。
+> - **张力** 集中化[[Educational Evidence Clearinghouses|证据清算中心]]（Educational Evidence Clearinghouses）提供的跨样本平均效应量（在某处有效）与学校高度异质化的社会经济情境（对我们有效）之间存在[[Causality|因果推断]]鸿沟，而严格[[Implementation Fidelity|实施忠实度]]与情境化调适（[[Programme Fidelity vs Adaptation|项目忠实性与适应]]）在实践中形成持续张力（pp. 5–6, 11–13, 35–36）。
 > - **贡献** 结合哲学因果推理与一线教师访谈，揭示标准化测试指标与教育标准办公室（[[Ofsted|Office for Standards in Education, Children's Services and Skills]], Ofsted）问责制对[[Research Utilization|证据使用]]的制度性扭曲，并提出以流动性（fluidity）替代机械忠实度（fidelity）的实施视角及具体政策建议（pp. 35–40）。
 
 ---
@@ -248,7 +245,7 @@ source_language: en
 > [!sub-claim] 2. EEF 工具包能筛除无效做法却缺少本地实施指南
 
 > [!info] 跨国实施指南的局限与 EEF 工具包定位
-> 尽管 IES、美国国家实施研究网络（National Implementation Research Network, NIRN）及 Iris 中心等机构提供了部分实施指南 (Blase & Fixsen, 2013a, 2013b; Houser & Oman, 2011)，但主要聚焦美国体制且较少指导如何在忠实与调适之间做权衡（pp. 10–13）。在英国，EEF 教学与学习工具包（由杜伦大学学者开发）免费整合了逾 5,500 项教育[[Abstract|研究摘要]]，但在结构呈现与实用转化上仍存在显性与隐性落差（pp. 14–17）。
+> 尽管 IES、美国国家实施研究网络（National Implementation Research Network, NIRN）及 Iris 中心等机构提供了部分实施指南 (Blase & Fixsen, 2013a, 2013b; Houser & Oman, 2011)，但主要聚焦美国体制且较少指导如何在忠实与调适之间做权衡（pp. 10–13）。在英国，EEF 教学与学习工具包（由杜伦大学学者开发）免费整合了逾 5,500 项教育研究摘要，但在结构呈现与实用转化上仍存在显性与隐性落差（pp. 14–17）。
 
 > [!contrast-table] EEF 教学与学习工具包的显性优势与隐性信息缺口
 > | 比较维度 | 现行工具包优势与功能 | 既有局限与改进空间 |
@@ -261,14 +258,14 @@ source_language: en
 ---
 
 > [!claim|step] 论证步骤三　一线教师往往按校情灵活改写研究证据
-> 访谈显示学校极少原封不动地执行证据本位方案，新研究证据以不可预测的方式与既有知识和实践互动，教师通过校内治理辩论、[[Creativity|创造性]]迁移、本地社会经济条件权衡及回溯原始理论来转化证据（pp. 18–28, 35–36）。
+> 访谈显示学校极少原封不动地执行证据本位方案，新研究证据以不可预测的方式与既有知识和实践互动，教师通过校内治理辩论、创造性迁移、本地[[Social Economy|社会经济]]条件权衡及回溯原始理论来转化证据（pp. 18–28, 35–36）。
 
 > [!sub-claim] 1. 学校常把证据用作内部改革与创意迁移的起点
 
 > [!case] 校内治理与实践迁移的三则学校实证案例
 > - **治理重锤与学科专职助教改革案** 多位受访者利用 EEF 工具包影响管理层与学校理事会决策：有教师在部门会议中援引工具包否决 8–9 年级按能力分班与[[Performance Pay|绩效工资]]提案；一位资深[[School Leadership|学校领导]]结合[[John Hattie|约翰·哈蒂]]（John Hattie）研究与 [[Sutton Trust]] 工具包，直面助教投入产出比不高、甚至可能拉低学生成绩的棘手结论，打破部分家长对特殊教育支持方案配备一对一专属助教的固守预期，重申教师对全班学生负首要责任，将助教改组为长期驻守科学等学科、熟悉学科课程并服务全班的学科专职助教（p. 18）。
-> - **学生反馈向教师视频观察迁移案** 一位特殊教育学校教师在工具包中看到反馈高居榜首，将其原理创造性地迁移至教师表现管理：该校两名员工发起[[Action Research|行动研究]]项目，考察并引入闭路监控与课堂录像系统，使教师能将课堂表现片段展示给自闭症等领域的专家，通过两点肯定加一条建议获取正向反思反馈；从经典忠实执行视角看此类做法超出了原有实证数据的直接支持范围，但作为假设生成与专业审议工具则颇具启发（pp. 19, 35–36）。
-> - **高[[Free School Meals|免费校餐]]比例学校反转工具包性价比排序案** 某高免费校餐（Free School Meals, FSM）比例学校因获得巨额弱势生源专项经费（[[Pupil Premium]]），在本地情境中颠覆了工具包结论：工具包将一对一辅导标为高成本中等影响，该校却凭借充足经费将其转化为高成本高影响核心策略，将 FSM 与非 FSM 学生的学业差距缩窄至 5% 以内；与此同时，因该校儿童缺乏安全的家庭学习环境，校方对工具包高度评价的家庭作业采取极度审慎[[Student Attitude|态度]]（pp. 22–23）。
+> - **学生反馈向教师视频观察迁移案** 一位特殊教育学校教师在工具包中看到反馈高居榜首，将其原理[[Creativity|创造性]]地迁移至教师表现管理：该校两名员工发起[[Action Research|行动研究]]项目，考察并引入闭路监控与课堂录像系统，使教师能将课堂表现片段展示给自闭症等领域的专家，通过两点肯定加一条建议获取正向反思反馈；从经典忠实执行视角看此类做法超出了原有实证数据的直接支持范围，但作为假设生成与专业审议工具则颇具启发（pp. 19, 35–36）。
+> - **高[[Free School Meals|免费校餐]]比例学校反转工具包性价比排序案** 某高免费校餐（Free School Meals, FSM）比例学校因获得巨额弱势生源专项经费（[[Pupil Premium]]），在本地情境中颠覆了工具包结论：工具包将一对一辅导标为高成本中等影响，该校却凭借充足经费将其转化为高成本高影响核心策略，将 FSM 与非 FSM 学生的学业差距缩窄至 5% 以内；与此同时，因该校儿童缺乏安全的家庭学习环境，校方对工具包高度评价的家庭作业采取极度审慎态度（pp. 22–23）。
 
 > [!sub-claim] 2. 教师会依据生源、课堂环境与中间指标检验干预效果
 
@@ -280,7 +277,7 @@ source_language: en
 
 > [!sub-claim] 3. 摘要工具不足以指导教学，教师还需理论素养与同行社群
 
-> [!feature] 超越摘要工具的四类多元[[Source of Knowledge|知识来源]]
+> [!feature] 超越摘要工具的四类多元知识来源
 > - **回溯一手实证研究** EEF 工具包与荟萃分析（如哈蒂将中小学家庭作业合并计算单一效应量）只提供入门线索，不足以直接设计课堂反馈政策，实践者须回溯一手研究以理解底层原理，警惕将其当作脱离前提的速成产品（pp. 19, 25, 35）。
 > - **教育与认知理论素养** 受访者主张培养作为学者的教师以兼备研究方法与教育理论功底，例如结合[[Dylan Wiliam|迪伦·威廉]]（Dylan Wiliam）的促进学习评估、Paul Black 的[[Formative Assessment|形成性评价]]、丹尼尔·卡尼曼（Daniel Kahneman）的认知心理学、[[Abraham Maslow|马斯洛]]需求层次、布卢姆与 [[SOLO Taxonomy|SOLO]] 分类法，以及对 Willingham 与 Hirsch 等观点的折中取舍（pp. 25–26）。
 > - **草根[[Communities of Practice|实践社群]]与社交媒体** 由于约四分之一的学校缺少特定学科的合格教师，Twitter 被视作世界上最大的教研室，并衍生出个人博客、JStor 文献研读小组、校内小规模试行，以及独立于校方与政府机构之外的草根教师会议，构成批判性审视证据的[[Communities of Practice|实践社群]]（pp. 26–28）。

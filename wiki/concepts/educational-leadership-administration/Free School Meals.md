@@ -9,7 +9,7 @@ aliases:
 summary: "国家或学区向公立学校适龄儿童免费提供日常营养餐食的公共福利制度与教育补偿干预。既作为保障学生营养摄入、出勤与平等的社会安全网底色，又在英美等国政策研究中作为识别处境不利家庭社会经济地位（SES）的核心代理指标；在国家形象建构中被作为展现人本温度与平等制度的微观叙事载体。"
 type: concept
 domain: "educational-leadership-administration"
-related_count: 15
+related_count: 19
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -21,6 +21,8 @@ tags:
 related_concepts:
   - "[[Variable]]"
   - "[[Nation Branding]]"
+  - "[[Social Economy]]"
+  - "[[Inclusive Education]]"
   - "[[Academic Achievement]]"
   - "[[Heterogeneity]]"
   - "[[Document]]"
@@ -30,6 +32,7 @@ related_concepts:
   - "[[Social Support]]"
   - "[[Dependent Variable]]"
 related_theories:
+  - "[[Institutional Logics]]"
   - "[[Integrated Marketing Communications Theory]]"
 related_methods:
   - "[[Quantitative Research]]"
@@ -40,10 +43,11 @@ related_facts:
   - "[[This is Finland]]"
 related_arguments:
   - "[[Argument_Yang_2023_ICE]]"
+  - "[[Argument_Cowen_2015_CHESS]]"
 confidence: high
 status: completed
 created: 2026-10-22
-updated: 2026-11-11
+updated: 2026-12-07
 ---
 
 ---
@@ -54,7 +58,7 @@ updated: 2026-11-11
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 指向以公共财政将基本营养摄入从家庭私人购买范畴转变为公民普遍享有的公共服务权利的制度性干预。
 > - **用途** 帮助研究者透视福利国家如何通过去商品化的微观日常生活安排托底教育公平；在[[Quantitative Research|量化研究]]中充当测度弱势背景的代理[[Variable|变量]]；在[[Nation Branding|国家品牌]]研究中透视微观制度故事如何赋能国家形象。
-> - **边界** 普惠型全员免费校餐（Universal FSM）与基于家庭收入资格审查的补偿型定向免费校餐（Means-Tested FSM）在制度逻辑与排斥污名效应上存在根本分界。
+> - **边界** 普惠型全员免费校餐（Universal FSM）与基于家庭收入资格审查的补偿型定向免费校餐（Means-Tested FSM）在[[Institutional Logics|制度逻辑]]与排斥污名效应上存在根本分界。
 
 > [!citation-card|notitle] 关键表述：免费校餐作为福利平等与人本形象的微观叙事
 > 芬兰自 1948 年立法确立并持续运行超过七十年的中小学免费午餐计划，被定性为全球运行历史最悠久的社会平等保障范例。在国家形象与教育品牌跨国传播中，官方推出《学校供餐——芬兰的成功故事》等专题，以生动的人文关怀细节具象化了芬兰教育品牌的温度与信任底色。[[Argument_Yang_2023_ICE|(杨明全和邓丽, 2023, p. 7)]]
@@ -78,7 +82,7 @@ updated: 2026-11-11
 > [!feature] 核心要素
 > - **公共财政全额托底与法律确权** 通过国家立法确立受教育儿童享有免费营养校餐的法定权利，将其纳入义务教育基础保障包而非临时救济。[[Argument_Yang_2023_ICE|(杨明全和邓丽, 2023, p. 7)]]
 > - **营养均衡与健康行为养成** 严格规定热量搭配、蔬果比例与低盐少糖标准，将校餐从单纯填饱肚子升格为培养终身健康饮食素养的实践课程。
-> - **处境不利学生的社会经济代理标识** 在英国与美国实证政策研究中，是否享有免费校餐资格长期充当度量学生家庭社会经济贫困与衡量校际资源公平性的核心标准。
+> - **处境不利学生的[[Social Economy|社会经济]]代理标识** 在英国与美国实证政策研究中，是否享有免费校餐资格长期充当度量学生家庭社会经济贫困与衡量校际资源公平性的核心标准。
 > - **国家教育品牌的人本微观故事载体** 将延续数十年的免费供餐历史转化为生动的图文叙事，在国际传播中具象化国家品牌的平等与温暖特质。[[Argument_Yang_2023_ICE|(杨明全和邓丽, 2023, p. 7)]]
 
 > [!logic-map]- 要素关系
@@ -94,7 +98,7 @@ updated: 2026-11-11
 
 ---
 
-> [!concept-proposition] 命题一｜普惠型免费校餐通过消除阶层身份污名筑牢全纳教育的底线公平
+> [!concept-proposition] 命题一｜普惠型免费校餐通过消除阶层身份污名筑牢[[Inclusive Education|全纳教育]]的底线公平
 > **普遍主义福利与阶层平权机制** 探讨全员无差别覆盖的免费校餐如何破除贫困儿童在校就餐的心理创伤与身份标签，维系校园共同体的平等归属感。
 > 
 > > [!claim] [[Argument_Yang_2023_ICE|杨明全和邓丽 (2023)]]
@@ -167,3 +171,4 @@ updated: 2026-11-11
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Yang_2023_ICE|杨明全和邓丽 (2023)]] — 结合芬兰 1948 年以来的普遍主义供餐立法，解构《学校供餐——芬兰的成功故事》如何充当国家教育品牌的微观人本个性叙事（pp. 7–8）。
+> - [[Argument_Cowen_2015_CHESS|Cowen et al. (2015, pp. 22–23)]] — 记录英格兰高免费校餐比例学校依托弱势生源专项经费将一对一辅导转化为核心策略，将 FSM 与非 FSM 成绩差距缩窄至 5% 以内的情境案例。
