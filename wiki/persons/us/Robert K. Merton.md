@@ -49,7 +49,7 @@ related_arguments:
 confidence: high
 status: completed
 created: "2026-10-29"
-updated: 2026-11-21
+updated: 2026-12-08
 ---
 
 ---
@@ -101,9 +101,11 @@ updated: 2026-11-21
 > - **理论路径** 马太效应理论成为科学学、经济学与社会学解析优势累积与不平等再生产的基石理论，直接启发了复杂网络科学中优先连接机制的构建。
 > - **方法路径** 推动[[Sociometry|社会计量学]]将科学引文网络、手稿评议记录与同行声望分层转化为可量化分析的拓扑结构。
 > - **政策路径** 促使学术界深刻反思单盲同行评审中的声望偏见，推动强制双盲审稿与开放评议等学术治理机制的建立。
+> - **专业社会学与教育实践路径** 其关于现代专业实践具备帮助（伦理准则）、执行（方法论原则）与认知（研究知识）三维度的界定（Merton, 1982），被引入教育循证研究，用以说明研究证据只是专业行动的原料之一，须经教师[[Professional Judgment|专业判断]]转译（[[Argument_Qvortrup_2019_NordSTEP|Qvortrup, 2019]]）。
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Wang_Barabasi_2021_Cambridge_Unit01|Wang & Barabási (2021)]] — 将默顿 1968 年马太效应假说作为学术声望偏倚与连环成功因果检验的核心理论源头。
+> - [[Argument_Qvortrup_2019_NordSTEP|Qvortrup (2019)]] — 援引默顿（Merton, 1982）区分专业实践与非专业活动的帮助、执行与认知三维度，论证研究知识须经由教师[[Professional Judgment|专业判断]]方能转化为课堂行动。
 
 ---
 

@@ -76,7 +76,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-01
-updated: 2026-12-06
+updated: 2026-12-08
 ---
 
 ---
@@ -142,6 +142,7 @@ updated: 2026-12-06
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Deng_2016_CE|Deng and Gopinathan (2016)]] — 深度援引亚历山大关于“教学法深嵌于文化与制度之中”的理论核心，解构[[OECD|经合组织]]（OECD）与[[McKinsey & Company|麦肯锡]]报告的去情境化[[Policy Borrowing|政策借用]]假设，论证新加坡教学模式与本土制度文化的共生性。
 > - [[Argument_Kazamias_2009_HistoricalReflections|Kazamias (2009a)]] — 权威评述亚历山大倡导的比较教学论在英国比较教育抵御经济主义短视中的里程碑意义。
+> - [[Argument_Qvortrup_2019_NordSTEP|Qvortrup (2019)]] — 借用亚历山大（2011）提出的二分法与嘲弄等批判性政策[[Discourse|话语]]分类，剖析丹麦教育学界批判[[Visible Learning|可见的学习]]的修辞策略。
 
 ---
 

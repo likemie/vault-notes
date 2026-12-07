@@ -69,7 +69,7 @@ related_arguments:
 confidence: low
 status: draft
 created: '2026-05-03'
-updated: 2026-12-05
+updated: 2026-12-08
 ---
 
 ---
@@ -97,7 +97,7 @@ updated: 2026-12-05
 ---
 
 > [!thought-timeline] 思想发展
-> - **1980s–2005 — 传播学、超复杂社会与[[Niklas Luhmann|卢曼]]系统论奠基** 将[[Luhmann's Systems Theory|卢曼社会系统理论]]引入丹麦，研究复杂分化社会中的信息、知识与交往。
+> - **1980s–2005 — 传播学、超复杂社会与[[Niklas Luhmann|卢曼]]系统论引入** 将[[Luhmann's Systems Theory|卢曼社会系统理论]]引入丹麦，研究复杂分化社会中的信息、知识与交往。
 >   - **代表著作** *Det hyperkomplekse samfund* (1998); *Det vidende samfund* (2001).
 >   - **关键概念／方法** 社会系统论、操作封闭、自组织系统、二阶观察
 >   - **阶段转向** 奠定系统论分析[[Paradigm|范式]]，将教育理解为现代功能分化社会中独立且自足的操作封闭子系统。
@@ -130,6 +130,7 @@ updated: 2026-12-05
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Rømer_2018_EPT|Rømer (2018)]] — 丹麦哲学家罗默系统批判克沃特鲁普的医学化类比与原始数据库存设想，指出其导致的“衰变序列”。
+> - [[Argument_Qvortrup_2019_NordSTEP|Qvortrup (2019)]] — 克沃特鲁普本人回应丹麦批评阵营，提出以[[Professional Judgment|专业判断]]为缺失环节，并运用观察透镜[[Epistemology|认识论]]与[[Structural Coupling|结构耦合]]为可见的学习辩护。
 
 ---
 

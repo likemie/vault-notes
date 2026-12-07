@@ -69,7 +69,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-05-04
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
@@ -145,6 +145,7 @@ updated: 2026-12-07
 > - [[Argument_Steiner-Khamsi_2024_CE|Steiner-Khamsi, Martens, et al. (2024)]] — 结合卢曼与肖尔（1979）的[[Technology Deficit of Education|教育技术赤字]]论，揭示教育因果逃逸当下检验如何制造制度焦虑并促成政策中介的繁荣；并依托卢曼（1995）的外化命题，阐释跨国比较数据如何被国内执政者转译为准外部合法化权威。
 > - [[Argument_Grek_2009_JEdPolicy|Grek (2009, pp. 34–35)]] — 运用卢曼与肖尔（1979）的外在化理论，实证剖析德国等欧洲国家在面临 [[PISA]] 测评排位震荡时，如何将跨国数据建构为外部科学权威与准外部参照点，以平息国内改革争议并为既定政策议程辩护。
 > - [[Argument_Xie_Li_Huang_2021_GEO|谢爱磊等 (2021)]] — 结合卢曼（Luhmann, 1990）的自我参照系统理论，阐释主权国家公共政策系统在面临国内财政紧缩与合法性困境时，如何通过外部化（Externalization）战略将 PISA 转化为打破政治僵局的借用工具（pp. 382–383, 474）。
+> - [[Argument_Qvortrup_2019_NordSTEP|Qvortrup (2019)]] — 运用卢曼的真理沟通媒介观、[[Structural Coupling|结构耦合]]与教育技术赤字理论，论证[[Visible Learning|可见的学习]]通过教师专业判断与反馈发挥概率支撑作用。
 
 ---
 

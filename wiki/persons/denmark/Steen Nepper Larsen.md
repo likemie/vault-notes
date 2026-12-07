@@ -62,7 +62,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: '2026-05-04'
-updated: 2026-11-19
+updated: 2026-12-08
 ---
 
 ---
@@ -133,7 +133,12 @@ updated: 2026-11-19
 > [!person-network] 关系网络
 > - **思想渊源** [[Niklas Luhmann|尼克拉斯·卢曼]] — 汲取二阶观察与盲点概念；[[Thomas Fuchs]] — 借鉴生态大脑与身体[[Phenomenology|现象学]]；威廉·冯·洪堡（Wilhelm von Humboldt）、赫尔德与[[Georg Wilhelm Friedrich Hegel|黑格尔]] — 继承古典德国教化（[[Bildung]]）哲学传统。
 > - **学术同道** [[Gert Biesta|格特·比斯塔]]（Gert Biesta） — 共享抵抗教育[[Learnification|学习化]]（Learnification）的批判阵线；[[Thomas Aastrup Rømer]] — 丹麦教育学院同事，共同发起对丹麦学校[[Positivism|实证主义]]转向的学术反思。
-> - **学术论敌** [[John Hattie|约翰·哈蒂]]（John Hattie） — 可见学习[[Paradigm|范式]]开创者，2018 年哥本哈根公开辩论的直接交锋对象。
+> - **学术论敌** [[John Hattie|约翰·哈蒂]]（John Hattie） — 可见学习[[Paradigm|范式]]开创者，2018 年哥本哈根公开辩论的直接交锋对象；[[Lars Qvortrup|拉尔斯·克沃特鲁普]]（Lars Qvortrup） — 丹麦可见的学习引介者与辩护者，在 2019 年论战文章中直接批评拉森的修辞策略。
+
+---
+
+> [!critique] 批评索引
+> - **二分法与嘲弄话语批评** [[Argument_Qvortrup_2019_NordSTEP|Qvortrup (2019)]] 援引[[Robin Alexander|罗宾·亚历山大]]（Robin Alexander）的话语分类（Alexander, 2011）指出，拉森（Larsen, 2015; Bjerre et al., 2017）对哈蒂的批判采用二分法与嘲弄修辞，将统计学与关注独特学生强行对立，并把现代条件化[[Behaviorism|行为主义]]误读为台球碰撞式的古典机械因果论，使学术探讨滑向文化战争。
 
 ---
 

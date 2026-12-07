@@ -5,7 +5,7 @@ subtype: report
 publication_type: report
 title: "Argument_Hattie_Hamilton_2020_Corwin"
 argument_key: "Argument_Hattie_Hamilton_2020_Corwin"
-argument_display_title: "Real gold vs"
+argument_display_title: "Real gold versus fool's gold: The Visible Learning methodology for finding what works best in education"
 argument_kind: "report"
 argument_related_count: 77
 argument_related_level: 7
@@ -15,7 +15,7 @@ authors:
   - "[[John Hattie|Hattie, J.]]"
   - "[[Alexander Hamilton|Hamilton, A.]]"
 source_language: en
-citation: "Hattie, J., & Hamilton, A. (2020). Real gold vs. fool's gold: The Visible Learning methodology for finding what works best in education. Corwin."
+citation: "Hattie, J., & Hamilton, A. (2020). Real gold versus fool's gold: The Visible Learning methodology for finding what works best in education. Corwin."
 year: 2020
 doi: ""
 citation_aliases:
