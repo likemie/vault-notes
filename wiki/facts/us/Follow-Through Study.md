@@ -12,7 +12,7 @@ subtype: program
 region: us
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 11
+fact_related_count: 16
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -34,14 +34,19 @@ related_concepts:
   - "[[Local Knowledge in Evidence-Based Policy]]"
 related_theories: []
 related_methods:
+  - "[[Experimental Research]]"
   - "[[Qualitative Research]]"
 related_instruments: []
 related_persons:
   - "[[Gene Glass]]"
+  - "[[Diana Crane]]"
   - "[[David Berliner]]"
-related_facts: []
+  - "[[Robert Slavin]]"
+related_facts:
+  - "[[Office of Educational Research and Improvement]]"
 related_arguments:
   - "[[Argument_Berliner_2002_ER]]"
+  - "[[Argument_Slavin_2002_ER]]"
 confidence: high
 status: active
 created: 2026-12-06
@@ -54,7 +59,7 @@ updated: 2026-12-07
 > 跟进研究（Follow-Through Study）是美国在早期儿童教育领域开展的大规模多站点纵向干预评估项目，长期在多个地点并行测试十余种哲学取向各异的教学模型，旨在检验不同教育干预方案对学生[[Academic Achievement|学业成就]]的跨站点推广效果。[[Argument_Berliner_2002_ER|(House et al., 1978; 引自 Berliner, 2002, p. 19)]]
 
 > [!program-context] 项目背景
-> - **立项时间 / 周期** 始于 20 世纪 60 年代末并持续实施较长周期，1978 年由欧内斯特·豪斯（Ernest R. House）、[[Gene Glass|吉恩·格拉斯]]（Gene V. Glass）、莱斯利·麦克莱恩（Leslie D. McLean）与德克尔·沃克（Decker F. Walker）在《哈佛教育评论》（*Harvard Educational Review*）发表经典评估批判报告。[[Argument_Berliner_2002_ER|(House et al., 1978; 引自 Berliner, 2002, pp. 19–20)]]
+> - **立项时间 / 周期** 始于 20 世纪 60 年代末并持续实施较长周期，1978 年由欧内斯特·豪斯（Ernest R. House）、[[Gene Glass|吉恩·格拉斯]]（Gene V. Glass）、莱斯利·麦[[Diana Crane|克莱恩]]（Leslie D. McLean）与德克尔·沃克（Decker F. Walker）在《哈佛教育评论》（*Harvard Educational Review*）发表经典评估批判报告。[[Argument_Berliner_2002_ER|(House et al., 1978; 引自 Berliner, 2002, pp. 19–20)]]
 > - **覆盖范围与对象** 覆盖美国多个不同地区的学校站点，面向早期儿童教育阶段学生，同步纳入十余种不同教育哲学流派的教学模型。
 > - **核心问题导向** 试图通过跨站点大规模实证比较，识别在提升弱势与早期儿童学业表现方面最具一致性与可复制性的教学干预模型。[[Argument_Berliner_2002_ER|(Berliner, 2002, p. 19)]]
 
@@ -63,7 +68,7 @@ updated: 2026-12-07
 > [!policy-design] 方案设计
 > - **项目目标** 在真实多样的地方学校环境中系统比较不同早期儿童教学模式的长期学业产出。
 > - **干预措施** 同时部署十余种教育理念与教学结构迥异的早期儿童教学模型，并在多个异质站点持续推进较长时期。
-> - **评估方式** 在多个异质站点持续部署十余种教育理念与教学结构迥异的早期儿童模型，以统一测量指标和严格实验设计评估具有大规模复制潜力的项目（Rhine, 1981；[[Argument_Slavin_2002_ER|Slavin, 2002, p. 15]]）；随后 House 等人通过方差分解，比较同一项目内部不同站点间的学业成绩方差与不同项目间的方差（[[Argument_Berliner_2002_ER|House et al., 1978; 引自 Berliner, 2002, p. 19]]）。
+> - **评估方式** 在多个异质站点持续部署十余种教育理念与教学结构迥异的早期儿童模型，以统一测量指标和严格[[Experimental Research|实验设计]]评估具有大规模复制潜力的项目（Rhine, 1981；[[Argument_Slavin_2002_ER|Slavin, 2002, p. 15]]）；随后 House 等人通过方差分解，比较同一项目内部不同站点间的学业成绩方差与不同项目间的方差（[[Argument_Berliner_2002_ER|House et al., 1978; 引自 Berliner, 2002, p. 19]]）。
 
 ---
 
@@ -79,7 +84,7 @@ updated: 2026-12-07
 > > [!axis] 全美统一实验标杆 vs 站点情境方差主导
 > > 围绕跟进研究在教育评估史上应当被视为严格大规模实验设计的先例，还是证实干预跨站点不可复制的情境反例，学界存在鲜明对照。
 > >
-> > - **实验评估先例取向（[[Argument_Slavin_2002_ER|Slavin, 2002]]）** 援引 Rhine (1981) 指出，自 1970 年代跟进研究计划变异试验（Follow Through Planned Variation studies）以来，直到 2002 年 OERI 启动学前教育第三方随机评估招标，联邦研究才再次以统一测量指标和严格实验设计评估具备大规模复制潜力的项目（p. 15）。
+> > - **实验评估先例取向（[[Argument_Slavin_2002_ER|Slavin, 2002]]）** 援引 Rhine (1981) 指出，自 1970 年代跟进研究计划变异试验（Follow Through Planned Variation studies）以来，直到 2002 年 [[Office of Educational Research and Improvement|OERI]] 启动学前教育第三方随机评估招标，联邦研究才再次以统一测量指标和严格实验设计评估具备大规模复制潜力的项目（p. 15）。
 > > - **情境力量批判取向（[[Argument_Berliner_2002_ER|Berliner, 2002]]）** 援引 House、Glass、McLean 与 Walker（1978）的评估报告强调，同一模型内部不同站点的学业成绩方差大于模型间方差，证明地方人员素质、领导力与社区条件的主导作用，难以通过跨站点平均效应简单复制（pp. 19–20）。
 
 > [!lessons] 经验教训与启示
