@@ -275,3 +275,4 @@ updated: 2026-12-07
 > - [[Argument_Vavrus_2006_CICE|Vavrus and Bartlett (2006)]] — 提出垂直案例研究（Vertical Case Study），将个案研究设计从封闭的单一边界系统拓展为贯通微观行动、国家政策与跨国治理的多尺度比较分析[[Paradigm|范式]]。
 > - [[Argument_Brugelmann_2014_LocalPractice|Brügelmann (2014)]] — 确立扎根具体情境的累积性个案研究是检验大样本统计概率假说的终极试金石，打破个案研究仅作为宏观科学研究前置预备阶段的从属地位（p. 46）。
 > - [[Argument_Handley_2021_JFDL|Handley and Hastings (2021)]] — 回溯以哈蒂四项学校可控领域为编码框架开展特许中学质性单案例研究（Hasting & Handley, 2019）的设计迭代与研究者角色反思。
+> - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 以 EEF 工具包“体育参与”条目为案例，从顶层进步月数逆向追踪至技术附录、三篇元分析及原始报告以核查证据失真（pp. 120–122）。

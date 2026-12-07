@@ -147,3 +147,4 @@ updated: 2026-12-07
 > - [[Argument_Creswell_2022_SAGE\|Creswell & Creswell, 2022]] — 介绍了米勒（Miller）于 1992 年在关于四年制学院新校长第一年经历的[[Ethnography\|民族志研究]]中，对校长行政内阁会议和日常活动进行系统现场观察的案例。
 > - [[Argument_Wrigley_2018_BERJ\|Wrigley, 2018]] — 指出在教育开放系统与复杂背景下探索因果[[Emergence\|涌现]]，必须引入质性观察以配合多元改进和方法论实在论。
 > - [[Argument_DeJong_2024_SHE|de Jong and del Junco (2024)]] — 针对高校专业支持人员研究偏重访谈自述的局限，提出在支持部门开展工作场景互动观察，以追踪日常制度工作与[[Cycle of Credit|信用循环]]介入（pp. 1057–1058）。
+> - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 基于批判实在论开放系统观，援引 Lingenfelter (2016) 论证质性观察应参与假说形成与概念界定，而非仅从统计相关推论因果（p. 117）。

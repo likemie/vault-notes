@@ -446,6 +446,7 @@ updated: 2026-12-07
 > [!critique] 外部批评
 > - **[[Deficit Framing|赤字框架]]与[[Methodological Individualism|方法论个体主义]]批判** [[Argument_Mausethagen_2025_ERR|Mausethagen et al. (2025)]]批判 30 年来的研究使用文献普遍预设教师存在知识与技能“赤字”，忽视了组织生态与制度支持的系统制约，陷入推论循环。[[Argument_Mausethagen_2025_ERR|(Mausethagen et al., 2025, pp. 4–5)]]
 > - **证据应用的“交易型”病理机制批判** [[Argument_Hill_2022_FacilitatingActors|Hill (2022)]]批判现行教育治理将证据利用降格为短视的买方逻辑：决策官员把研究者视作现成方案的供应商，仅在遇到技术障碍时采买数据作为闭门背书，逃避在多元利益攸关者之间开展深度民主审议与政治交锋，使循证运动异化为去政治化的行政修补。[[Argument_Hill_2022_FacilitatingActors|(Hill, 2022, pp. 95–96)]]
+> - **高保真执行预设与证据生产议程垄断** [[Argument_Cowen_2019_ERE|Cowen (2019)]] 指出，以行政问责为导向的循证体系预设教师高保真照搬实验方案，但有经验的教师实际上把研究视作启发新想法的素材并透过自身理论透镜转译运用（[[Argument_Cowen_2015_CHESS|Cowen et al., 2015]], 2017）；同时政策制定者通过界定何种研究值得生产，使微观课堂研究压倒宏观结构议题。
 
 > [!warning] 适用局限
 > 1. **调查视角的[[Self-report Bias|自陈偏差]]（[[Self-report Bias]]）** 大量研究使用实证数据依托教师或部委官员[[Questionnaire|问卷]]自陈，极易受社会期望影响导致对循证理念与重要性评价的虚假偏高（如部委理念自陈达 4.46 分），掩盖了微观教学一线与地方学区的真实阻力，且缺乏微观课堂互动与纵向行为追踪证据。[[Argument_Hill_2022_FacilitatingActors|(Hill, 2022, pp. 77, 80)]]; [[Argument_Kazanci_Tinmaz_Sezgin_2023_SO|(Kazancı Tınmaz & Sezgin, 2023, p. 15)]]; [[Argument_Mausethagen_2025_ERR|(Mausethagen et al., 2025, p. 3)]]
@@ -520,5 +521,6 @@ updated: 2026-12-07
 > - [[Argument_Steiner-Khamsi_2024_UNESCO|Steiner-Khamsi, Faul, et al. (2024)]] — 针对[[UN Sustainable Development Goals|可持续发展目标]] 4 提出产品型、关系型与系统型三条证据利用变革路径，借助公共卫生对照揭示研究与决策、全球与本土之间的双重反馈回路断裂，并确立区域枢纽治理架构。
 > - [[Argument_Campbell_2026_JPCC|Campbell et al. (2026)]] — 运用解释性政策分析（IPA）剖析经合组织、联合国教科文组织与世界银行官方政策文本，解构超国家证据使用话语的修辞隐喻、认知等级与个体化倾向，重构包容性证据生态模型。
 > - [[Argument_Cowen_2015_CHESS|Cowen et al. (2015)]] — 基于英格兰 12 校 22 位教师访谈，揭示研究证据在校园中被流动性重构的形态，以及课时挤压与外部督导对证据使用的制度性扭曲（pp. 18–20, 32–38）。
+> - [[Argument_Cowen_2019_ERE|Cowen (2019)]] — 剖析决策者对研究证据的选择性使用与生产议程界定，并指出一线教师通过自身理论透镜创造性转译而非高保真照搬实验结论。
 > - [[Argument_Ross_Morrison_2021_ECNUROE|Ross and Morrison (2021)]] — 揭示学区采购者转向同伴推荐与本地试点的四重正式证据障碍，并以 STAT 案例说明价值排序与组织吸收能力如何塑造证据解读。
 

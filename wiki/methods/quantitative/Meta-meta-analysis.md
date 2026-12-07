@@ -615,3 +615,4 @@ updated: 2026-12-07
 > - [[Argument_Erdem_2026_SHE|Erdem and Baş (2026)]] — 采用二阶元分析综合[[Flipped Classrooms|翻转课堂]]在高等教育中的学业成效，系统检验学科与学段调节效应。
 > - [[Argument_Unal_2026_JECR|Ünal et al. (2026)]] — 运用二阶元分析综合网络化学习环境中的[[Self-Regulated Learning|自主调节学习]]成效，评估方法学质量对合并效应的调节作用。
 > - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 批判 [[EEF Teaching and Learning Toolkit|EEF 工具包]]将二阶元分析效应量换算为“进步月数”时掩盖研究离散度、构念混杂与因果机制（pp. 114–123）。
+> - [[Argument_Wiliam_2019_ERE|Wiliam (2019)]] — 明确断言元-元分析在教育政策制定中毫无作用，并将 Wrigley 与 McCusker 的批判转化为审查单篇元分析可信度的十一项核查清单。

@@ -242,4 +242,5 @@ updated: 2026-12-07
 > - [[Argument_Legrand_2012_PolStud|Legrand (2012)]] — 详尽剖析英国就业与养老金部（DWP）如何跨国引入美国 [[MDRC]] 研发的随机分配技术，并开展英国社会政策史上最大规模的就业保留与晋升（ERA）随机对照评估（pp. 342–343）。
 > - [[Argument_Wang_Barabasi_2021_Cambridge_Unit11|Wang & Barabási (2021)]] — 评述哈佛医学院研讨会利用随机分组分配面对面研讨，严格平衡科学家未观测混杂特征并证实合作概率相对净增 75% 的实地实验设计（pp. 249–250）。
 > - [[Argument_Liu_2023_NHB|Liu et al. (2023)]] — 综述科学学中以双盲简历实验检验招聘性别偏见、以田野 RCT（Boudreau et al., 2017）和部分随机化资助评估科研机制成效的因果实验[[Paradigm|范式]]（pp. 333–350）。
+> - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 对比医学与教育实验指出，学校班级多为预先编成且无法剔除学生多元背景，真正的个体随机分配在教育现场罕见（pp. 113–114）。
 

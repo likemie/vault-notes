@@ -7,10 +7,10 @@ aliases:
 summary: "研究结果能够推广到更广泛总体、案例、情境、时间或环境的程度，在量化研究中关乎从样本到总体的统计推广，在质性研究中转化为可比较性和可迁移性"
 type: concept
 domain: "research-methodology"
-related_count: 57
-related_level: 5
-related_stars: "💎⭐⭐"
-related_color: "#fecdd3"
+related_count: 60
+related_level: 6
+related_stars: "💎💎"
+related_color: "#ddd6fe"
 tags:
   - method/research-methods
   - theme/validity
@@ -58,6 +58,7 @@ related_methods:
   - "[[Research Synthesis]]"
   - "[[Meta-analysis]]"
   - "[[Systematic Review]]"
+  - "[[Convenience Sampling]]"
   - "[[Case Study]]"
   - "[[Action Research]]"
 related_arguments:
@@ -68,6 +69,7 @@ related_arguments:
   - "[[Argument_Higgins_2016_ROE]]"
   - "[[Argument_Edovald_Nevill_2021_ECNUROE]]"
   - "[[Argument_Wiliam_2019_ERE]]"
+  - "[[Argument_Cowen_2019_ERE]]"
   - "[[Argument_Ginsberg_2024_EducPolicy]]"
   - "[[Argument_Cowen_2015_CHESS]]"
 related_facts:
@@ -75,6 +77,7 @@ related_facts:
   - "[[EEF Teaching and Learning Toolkit]]"
 related_theories: []
 related_persons:
+  - "[[Nick Cowen]]"
   - "[[Yvonna S. Lincoln]]"
   - "[[Egon G. Guba]]"
 status: active
@@ -171,8 +174,8 @@ updated: 2026-12-07
 > [!claim] Shadish, W. R.; [[Argument_Edovald_Nevill_2021_ECNUROE|Edovald and Nevill (2021)]]
 > **[[Meta-analysis|元分析]]与[[Systematic Review|系统综述]]平抑单项抽样偏倚** 沙迪什等（Shadish et al., 2002）论证，任何单项随机试验无论设计多么严密，其外部效度天然受制于特定的抽样时间、地点与人群边界，单项结果仅反映特定条件下的历史成效。唯有通过对多情境、多群体试验开展大规模元分析与系统综述（如英国[[Education Endowment Foundation|教育捐赠基金会]]（EEF）[[EEF Teaching and Learning Toolkit|教学与学习工具包]]对数以万计试验的综合），才能平抑单项试验的偶然误差与局部偏倚，提炼出具备稳健外部效度的通则性指引。[[Argument_Edovald_Nevill_2021_ECNUROE|(Edovald & Nevill, 2021, p. 54)]]
 
-> [!claim] [[Argument_Cowen_2019_ERE|Cowen (2019)]]
-> **脱离因果机制理论时，元分析仍受制于便利抽样与归纳谬误** 考恩（[[Argument_Cowen_2019_ERE|Cowen, 2019]]）援引迪顿与卡特赖特（Deaton & Cartwright, 2018）指出，即便汇总大量高质量 RCT，元分析在缺乏干预作用机制理论时依然无法解决外部效度难题：一方面潜在影响因素组合无限，另一方面能够配合长期随机试验的学校往往具备特定资源与信任基础，构成便利样本而非随机样本（Fortin et al., 2006），使推广失利时难以区分执行走样还是干预失效。[[Argument_Cowen_2019_ERE|(Cowen, 2019)]]
+> [!claim] [[Nick Cowen|Cowen, N.]]
+> **脱离因果机制理论时，元分析仍受制于[[Convenience Sampling|便利抽样]]与归纳谬误** 考恩援引迪顿与卡特赖特（Deaton & Cartwright, 2018）指出，即便汇总大量高质量 RCT，元分析在缺乏干预作用机制理论时依然无法解决外部效度难题：一方面潜在影响因素组合无限，另一方面能够配合长期随机试验的学校往往具备特定资源与信任基础，构成便利样本而非随机样本（Fortin et al., 2006），使推广失利时难以区分执行走样还是干预失效。[[Argument_Cowen_2019_ERE|(Cowen, 2019)]]
 
 ---
 

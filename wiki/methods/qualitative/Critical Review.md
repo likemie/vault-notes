@@ -58,7 +58,7 @@ related_facts:
 confidence: high
 status: draft
 created: 2026-08-26
-updated: 2026-10-30
+updated: 2026-12-07
 ---
 
 ---
@@ -148,3 +148,4 @@ updated: 2026-10-30
 > - [[Argument_Du_Yuan_2026_AIS|Du and Yuan (2026)]] — 运用批判整合性综述界定[[Epistemic Dependence|认识依赖]][[Construct|构念]]，提出六维诊断标准与四条社会技术路径以确立关系性[[Epistemic Agency|认识主体性]]规范内涵（pp. 1–15）。
 > - [[Argument_DeJong_2023_ERR|De Jong et al. (2023)]] — 运用批判性综述反驳关于[[Direct Instruction|直接教学]]全面优于探究的主张，确立[[Inquiry-Based Learning|指导式探究]]的循证效能与两者[[Co-Teaching|协同教学]]模型。
 > - [[Argument_VanDerHeijden_2011_Politics|Van der Heijden (2011)]] — 运用定性批判性综述审视 60 年间 166 篇文献，系统梳理[[Institutional Layering|制度分层]]演进传统并厘清其与制度再生产的理论边界（pp. 9–14）。
+> - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 综合生物学还原论、实验效度核查、效应量解构与新自由主义治理批判，剖析医学循证范式移植教育时的机制失真（pp. 110–125）。

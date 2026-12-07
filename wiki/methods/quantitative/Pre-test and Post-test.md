@@ -165,3 +165,4 @@ updated: 2026-12-07
 > - [[Argument_Slavin_2002_ER|Slavin (2002)]] — 区分学校或教师层面控制前测的去偏效力与学生层面仅凭前测匹配遗漏动机和家庭支持的局限，并排除无对照组的单组前后测设计（pp. 17–18）。
 > - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16|Cohen et al. (2011)]] — 详述前后测在[[Experimental Research|实验设计]]中的双重差分计算逻辑、前测敏感化局限以及后测时机选择带来的因果解释困境（Ch. 16, pp. 314, 334–336）。
 > - [[Argument_Koller_2014_WhatWorks|Köller (2014)]] — 在以学生为中心的循证教学改进规程中，将形成性前测把脉起点（第 3 步）与标准化测验评估增值（第 5 步）确立为专业教学反思的[[Chain of Evidence|证据链]]条（p. 35）。
+> - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 揭示部分教育元分析在同一汇总中混用组间控制效应量与组内前后测效应量，造成统计口径不可比（p. 119）。

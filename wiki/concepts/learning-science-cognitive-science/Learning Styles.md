@@ -279,4 +279,5 @@ updated: 2026-12-07
 > - [[Argument_Snook_2009_NZJES|Snook et al. (2009)]] — 援引[[John Hattie|哈蒂]]对学习风格报告 $d = 0.41$ 却断然否定的反例，揭露[[Meta-meta-analysis|二阶元分析]]放弃底层研究质控并设定绝对门槛的深层矛盾。
 > - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 记录英国 [[ResearchED]] 运动中一线教师对学习风格这一典型“教育时尚与神话”的自发抵制与严厉批驳。
 > - [[Argument_Cowen_2015_CHESS|Cowen et al. (2015, pp. 1, 20–21, 39)]] — 揭示入职新教师面对同事教案仍沿用 VAK 学习风格理论时的资历话语困境，并建议政府督导机构停止在官方指引中背书已被证伪的个体化学习风格做法。
+> - [[Argument_Cowen_2019_ERE|Cowen (2019)]] — 以英国学校事务大臣尼克·吉布批评教师相信学习风格却回避文法学校分化证据的争议为切入点，揭示实验证据可测性如何导致政治上的选择性问责。
 
