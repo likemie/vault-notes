@@ -118,7 +118,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-05-30
-updated: 2026-11-15
+updated: 2026-12-08
 ---
 
 ---
@@ -150,7 +150,7 @@ updated: 2026-11-15
 ---
 
 > [!method-position] [[Epistemology\|认识论]]与方法定位
-> - **知识观** 根植于[[Critical Realism\|批判实在论]]与[[Postpositivism\|后实证主义]]。世界存在独立于研究者意识的客观规律，但人类一切经验观察皆具推测性与误差；[[Karl Popper\|卡尔·波普尔]]（[[Karl Popper]]）的[[Falsification\|证伪主义]]确立了推测性知识观，量化探究不声称绝对“证明”假设，而仅指出在特定显著性水平下未能拒绝[[Null Hypothesis|原假设]]。
+> - **知识观** 根植于[[Critical Realism\|批判实在论]]与[[Postpositivism\|后实证主义]]。世界存在独立于研究者意识的客观规律，但人类一切经验观察皆具推测性与误差；[[Karl Popper\|卡尔·波普尔]]（[[Karl Popper]]）的[[Falsification\|证伪主义]]确立了推测性知识观，量化探究不声称绝对“证明”假设，而仅指出在特定显著性水平下未能拒绝[[Null Hypothesis|原假设]]。从观察系统认识论来看，量化分析是以统计概率透镜回应社会互动独特性的观察方式，在共同效度与信度准则下与现象学观察形成互补。[[Argument_Qvortrup_2019_NordSTEP|(Qvortrup, 2019)]]
 > - **研究者角色** 追求外在客观性与[[Value Neutrality\|价值中立]]。研究者作为独立于客体的观测者，通过预设研究设计、[[Blinding\|盲法]]控制、标准化[[Questionnaire\|问卷]]和既定算法规程最大限度约束主观价值卷入。
 > - **有效性标准** Campbell & Stanley 四大效度体系：[[Internal Validity\|内部效度]]（排除混杂干扰确立[[Causality\|因果推断]]的可[[Reliability\|信度]]）、[[External Validity\|外部效度]]（跨样本、情境与时间的可推广性）、[[Construct Validity\|构念效度]]（测量指标与理论概念的吻合度）、统计结论效度（统计检验功效与误差控制），以及测量[[Reliability\|信度]]（[[Internal Consistency\|内部一致性]]、[[Test-Retest Reliability\|重测信度]]与[[Parallel-Forms Reliability\|复本信度]]）。
 > - **不声称回答的问题** 无法直接探究行动者在微观互动中主观赋予世界的流动意义与前诠释结构；无法捕捉逃逸于标准化指标缝隙的情境机智与偶发突变；不能脱离实质理论将纯粹的统计相关直接等同于现实因果机制。
@@ -224,3 +224,4 @@ updated: 2026-11-15
 > - [[Argument_Brady_2023_EPR\|Brady et al. (2023)]] — 追踪教育心理学顶级期刊中量化[[Intervention Research\|干预研究]]与[[Non-intervention Research\|非干预研究]]的方法学分布与演进轨迹。
 > - [[Argument_Snook_2009_NZJES\|Snook et al. (2009)]] — 警示量化实证研究脱离伦理审视时沦为政治宣传与绩效控制工具的方法论风险。
 > - [[Argument_Rust_2009_Reflections|Rust et al. (2009)]] — 在比较教育学方法论史综述中，引用斯塔克 (1995) 对量化研究致力于“解释与控制”取向的经典界定，反思实证科学化追求与比较教育自然情境、非同质文化单位之间的认识论张力。
+> - [[Argument_Qvortrup_2019_NordSTEP|Qvortrup (2019)]] — 以观察位置认识论回应定量与定性方法冲突，论证统计概率回应了课堂互动独特性并与质性研究形成互补。

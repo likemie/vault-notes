@@ -9,9 +9,9 @@ aliases:
 summary: "主张心理学与学习科学应聚焦于可观察、可测量的外显行为及其与环境刺激的函数关系，通过强化排程、程序化教学与矫正性反馈控制行为习得，构成了当代实证主义技术理性教学工程与输入—输出评价体系的深层心理学源流"
 type: theory
 theory_field: "learning-science-cognitive-science"
-theory_related_count: 65
-theory_related_level: 6
-theory_related_stars: "💎💎"
+theory_related_count: 70
+theory_related_level: 7
+theory_related_stars: "💎💎⭐"
 theory_related_color: "#fef3c7"
 tags:
   - behaviorism
@@ -57,6 +57,9 @@ related_concepts:
   - "[[Metacognition]]"
   - "[[Bildung]]"
   - "[[Didactic Analysis]]"
+  - "[[Evidence-Based Education]]"
+  - "[[Causality]]"
+  - "[[Self-Efficacy]]"
   - "[[Reform Pedagogy]]"
   - "[[Analytical Stance]]"
 related_theories:
@@ -72,6 +75,7 @@ related_methods:
   - "[[Transcription in Qualitative Research]]"
   - "[[Pre-test and Post-test]]"
   - "[[Prediction Interval]]"
+  - "[[Quantitative Research]]"
 related_instruments: []
 related_persons:
   - "[[B. F. Skinner]]"
@@ -90,6 +94,7 @@ related_arguments:
   - "[[Argument_Ertl_2006_ORE]]"
   - "[[Argument_Jornitz_2022_Bildung_algorithmic]]"
   - "[[Argument_Terhart_2014_HolyGrail]]"
+  - "[[Argument_Qvortrup_2019_NordSTEP]]"
   - "[[Argument_Nielsen_2021_IRTP]]"
   - "[[Argument_Wrigley_2019_ERE]]"
 confidence: high
@@ -285,8 +290,8 @@ updated: 2026-12-08
 > > [!axis] 古典输入—输出行为主义 vs 现代认知社会行为主义
 > > 争论以统计关联识别教育影响因素的当代[[Evidence-Based Education|循证教育]]研究（如 [[Visible Learning]]），究竟属于机械因果决定论的复归，还是建基于条件化循环的现代行为科学。
 > >
-> > - **机械行为主义指控立场（Larsen, in Bjerre et al., 2017, p. 104）** 将 [[Visible Learning]] 对教学干预与学业成就统计关联的分析类比为台球游戏或机械清洁系统，指责其把教学还原为线性的刺激—反应因果关系。
-> > - **现代条件化循环辩护立场（[[Argument_Qvortrup_2019_NordSTEP|Qvortrup, 2019]]; Qvortrup, 2013）** 区分 20 世纪初的古典行为主义与受认知、社会科学滋养的现代行为主义：后者以心理因素与社会环境条件中介外部刺激（如 Bandura, 1977 的[[Self-Efficacy|自我效能感]]理论与 Hattie & Timperley, 2008 的[[Feedback|反馈]]机制），因而量化研究只能报告统计概率而非简单因果律（Hattie, 2009, p. 3）。
+> > - **机械行为主义指控立场（Larsen, in Bjerre et al., 2017, p. 104）** 将 [[Visible Learning]] 对教学干预与学业成就统计关联的分析类比为台球游戏或机械清洁系统，指责其把教学还原为线性的刺激—反应[[Causality|因果关系]]。
+> > - **现代条件化循环辩护立场（[[Argument_Qvortrup_2019_NordSTEP|Qvortrup, 2019]]; Qvortrup, 2013）** 区分 20 世纪初的古典行为主义与受认知、社会科学滋养的现代行为主义：后者以心理因素与社会环境条件中介外部刺激（如 Bandura, 1977 的[[Self-Efficacy|自我效能感]]理论与 Hattie & Timperley, 2008 的反馈机制），因而[[Quantitative Research|量化研究]]只能报告统计概率而非简单因果律（Hattie, 2009, p. 3）。
 
 > [!critique] 批评索引
 > - [[Argument_Nielsen_2021_NordPsych|Nielsen and Klitmøller (2021a)]] — 系统解构可见学习底层的斯金纳—[[Robert Glaser|格拉泽]]行为主义谱系，揭示其如何通过[[Construct|构念]]混淆拼凑虚高反馈效应，并将复杂育人实践异化为[[Neo-Taylorism|新泰勒主义]]控制工具。
