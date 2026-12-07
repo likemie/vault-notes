@@ -47,7 +47,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-22
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 > [!claim] 项目定位
@@ -105,6 +105,7 @@ updated: 2026-11-19
 > - **[[Assemblage|政策装配]]与治理模式重构** 经验研究表明，NAPLAN 数据构成了一种新型“政策装配”（policy assemblage），促成了联邦政府、州官僚机构、媒体与资本市场的联动运作。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 259)]]
 > - **课程窄化与[[Performativity|表演性]]应试** 统考的常态化导致学校普遍削减艺术、科学和体育课时，大量开展模拟考题操练，诱发了广泛的教育表演主义与师生心理压力。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, pp. 256, 259)]]
 > - **次国家级问责的非对称加码** 地方各州在运用数据时展现出差[[Alienation|异化]]的规制强度，部分州采取温和支持，而另一些州则引入刚性校长合同考核，展现出分权政体下的治理[[Heterogeneity|异质性]]。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 259)]]
+> - **一线教师的专业失调与道德疏离** 昆士兰州的实证研究记录显示，在狭隘聚焦 NAPLAN 分数的高压问责下，部分教师感到士气低落且专业价值被贬损，陷入心存抵触却被迫照做（doing without believing）的道德疏离与专业失调状态（Daliri-Ngametua & Hardy, 2022；引自 [[Argument_Lilley_2022_TeacherExpertise|Lilley, 2022, p. 49]]）。
 
 ---
 
@@ -113,8 +114,8 @@ updated: 2026-11-19
 > > [!axis] 全国学业透明度 vs 应试锦标赛异化
 > > 围绕 NAPLAN 的高利害化倾向，澳大利亚社会展开长期论战。
 > >
-> > - **官方管理主义立场** 坚持 NAPLAN 首次赋予了家长知情权与纳税人监督权，能够及时识别落后群体并为精准教育拨款提供科学证据。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 259)]]
-> > - **教师工会与批判学界** 抨击公开排名彻底将测试异化为校际声誉锦标赛，加剧了[[School Choice|择校]]极化与社会不平等，强烈呼吁回归抽样监测或取消全员排名。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, pp. 259, 260)]]
+> > - **官方管理主义立场** 坚持 NAPLAN 首次赋予了家长知情权与纳税人监督权，能够及时识别落后群体并为精准教育拨款提供科学证据；澳大利亚前联邦教育部长艾伦·塔奇（Alan Tudge）亦公开表态必须捍卫 NAPLAN 制度，拒绝减少问责的呼吁（[[Argument_Verger_2019_Discourse|Verger et al., 2019, p. 259]]；Tudge, 2021）。
+> > - **教师工会与批判学界** 抨击公开排名彻底将测试异化为校际声誉锦标赛，加剧了[[School Choice|择校]]极化与社会不平等，强烈呼吁回归抽样监测或取消全员排名；艾伦·里德（Alan Reid）与吉姆·拉德威格（Jim Ladwig）进一步指出 NAPLAN 大量试题缺乏效度，是中央以最低成本推行新自由主义问责、削弱教师专业判断的工具（[[Argument_Verger_2019_Discourse|Verger et al., 2019, pp. 259–260]]；Reid, 2019; Ladwig, 2019；引自 [[Argument_Lilley_2022_TeacherExpertise|Lilley, 2022, p. 49]]）。
 
 ---
 

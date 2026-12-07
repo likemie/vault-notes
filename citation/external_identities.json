@@ -163,6 +163,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md",
+        "wiki/facts/australia/Australian Curriculum.md",
         "wiki/facts/australia/Australian Education Union.md"
       ],
       "title": "School curriculum development, implementation, and review policy"
@@ -2202,14 +2203,6 @@
       ],
       "title": ""
     },
-    "Albert Bandura, 1977": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md"
-      ],
-      "title": ""
-    },
     "Albert Hirschman, 1958": {
       "doi": "",
       "isbn": "",
@@ -2571,7 +2564,7 @@
         "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md",
         "wiki/concepts/instruction-pedagogy/Critiques of Visible Learning.md"
       ],
-      "title": ""
+      "title": "Evidence, rhetoric and collateral damage: The problematic pursuit of 'world class' standards"
     },
     "Alexander, 2012": {
       "doi": "",
@@ -8226,6 +8219,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md",
         "wiki/concepts/competency-and-assessment/Creative Self-Efficacy.md",
         "wiki/concepts/science-policy/Institutionalising Social Learning.md",
         "wiki/persons/france/René Girard.md",
@@ -8233,7 +8227,7 @@
         "wiki/theories/educational-psychology/Social Learning Theory.md",
         "wiki/theories/sociology-of-education/Mimetic Theory.md"
       ],
-      "title": ""
+      "title": "Self-efficacy: Toward a unifying theory of behavioral change"
     },
     "Bandura, 1993": {
       "doi": "",
@@ -13025,7 +13019,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md"
       ],
-      "title": ""
+      "title": "Hattie på dansk. Evidenstænkningen i et kritisk og konstruktivt perspektiv"
     },
     "Bjork et al., 2013": {
       "doi": "",
@@ -28450,7 +28444,8 @@
       "doi": "10.14507/epaa.30.6174",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md"
+        "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md",
+        "wiki/facts/australia/NAPLAN.md"
       ],
       "title": "The devalued demoralized and disappearing teacher: The nature and effects of datafication and performativity in schools"
     },
@@ -32275,14 +32270,6 @@
       "isbn": "",
       "seen_in": [],
       "title": "Neuropsychological instruction  A process related approach in early reading skill development"
-    },
-    "Donald A. Schön, 1983": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md"
-      ],
-      "title": ""
     },
     "Donald Cruickshank, 1985": {
       "doi": "",
@@ -40085,7 +40072,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md"
       ],
-      "title": ""
+      "title": "Observing systems"
     },
     "Fogarty, 2014": {
       "datasets": [
@@ -51996,7 +51983,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md"
       ],
-      "title": ""
+      "title": "The power of feedback"
     },
     "Hattie & Yates, 2014": {
       "doi": "",
@@ -52008,7 +51995,7 @@
         "wiki/concepts/learning-science-cognitive-science/Working Memory.md",
         "wiki/persons/new-zealand/John Hattie.md"
       ],
-      "title": ""
+      "title": "Visible learning and the science of how we learn"
     },
     "Hattie & Zierer, 2017": {
       "doi": "",
@@ -53066,14 +53053,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Parreira do Amaral(Ed.)_2022_Springer/Argument_Jornitz_2022_Bildung_algorithmic.md"
-      ],
-      "title": ""
-    },
-    "Heinz von Foerster, 1984": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md"
       ],
       "title": ""
     },
@@ -63004,14 +62983,6 @@
       ],
       "title": ""
     },
-    "Karl Popper, 1968": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md"
-      ],
-      "title": ""
-    },
     "Karlsson & Ryttberg, 2016": {
       "doi": "10.3402/nstep.v2.31537",
       "isbn": "",
@@ -69676,7 +69647,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md"
+        "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md",
+        "wiki/facts/australia/NAPLAN.md"
       ],
       "title": "Put professional judgement of teachers first or we’ll never get the systemic education improvements we all want"
     },
@@ -70363,6 +70335,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md",
+        "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md",
         "wiki/concepts/educational-philosophy/Research Cage.md"
       ],
       "title": "Know thy impact—Blind spots in John Hattie’s evidence credo"
@@ -76004,7 +75977,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md"
       ],
-      "title": ""
+      "title": "Das Technologiedefizit der Erziehung und die Pädagogik"
     },
     "Luhmann, 1984": {
       "doi": "",
@@ -76045,7 +76018,7 @@
         "wiki/persons/germany/Niklas Luhmann.md",
         "wiki/theories/educational-philosophy/Luhmann's Systems Theory.md"
       ],
-      "title": ""
+      "title": "Die Gesellschaft der Gesellschaft"
     },
     "Lui & Lee, 2005": {
       "doi": "",
@@ -82327,7 +82300,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md"
       ],
-      "title": ""
+      "title": "Social research and the practicing professions"
     },
     "Mesch, 1986": {
       "datasets": [
@@ -88775,14 +88748,6 @@
       ],
       "title": ""
     },
-    "Niklas Luhmann, 1997": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md"
-      ],
-      "title": ""
-    },
     "Nikolaidis, 2021": {
       "doi": "",
       "isbn": "",
@@ -91196,14 +91161,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/persons/france/Auguste Comte.md"
-      ],
-      "title": ""
-    },
-    "Ole Thyssen, 2012": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md"
       ],
       "title": ""
     },
@@ -96916,13 +96873,14 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01.md",
+        "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md",
         "wiki/concepts/educational-philosophy/Empiricism.md",
         "wiki/concepts/educational-philosophy/Positivism.md",
         "wiki/concepts/educational-philosophy/Postpositivism.md",
         "wiki/concepts/educational-philosophy/Scientific Method.md",
         "wiki/persons/uk/Karl Popper.md"
       ],
-      "title": ""
+      "title": "The logic of scientific discovery"
     },
     "Popper, 1972": {
       "doi": "",
@@ -98553,7 +98511,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md"
       ],
-      "title": ""
+      "title": "Behavioristiske læringsteorier"
     },
     "Qvortrup, 2018": {
       "doi": "",
@@ -98561,7 +98519,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md"
       ],
-      "title": ""
+      "title": "Hvad er sand, brugbar viden? Bemærkninger til uddannelsesforskningens gyldighed og relevans"
     },
     "R Core Team, 2018": {
       "doi": "",
@@ -100084,7 +100042,8 @@
       "doi": "",
       "isbn": "9781760875206",
       "seen_in": [
-        "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md"
+        "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md",
+        "wiki/facts/australia/NAPLAN.md"
       ],
       "title": "Changing Australian education: How policy is taking us backwards and what can be done about it"
     },
@@ -101782,14 +101741,6 @@
       ],
       "title": ""
     },
-    "Robert K. Merton, 1982": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md"
-      ],
-      "title": ""
-    },
     "Robert L. Gilmore, 1964": {
       "doi": "",
       "isbn": "",
@@ -102159,14 +102110,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/comparative-education/Promissory Legitimacy.md"
-      ],
-      "title": ""
-    },
-    "Robin Alexander, 2011": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md"
       ],
       "title": ""
     },
@@ -108737,6 +108680,7 @@
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18.md",
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Meyer_2014_InterpretingData.md",
+        "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md",
         "wiki/arguments/journal-articles/Nordic Psychology/Argument_Nielsen_2021_NordPsych.md",
         "wiki/concepts/educational-philosophy/Positivism.md",
         "wiki/concepts/educational-philosophy/Technical Rationality.md",
@@ -115215,7 +115159,6 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md",
         "wiki/concepts/educational-philosophy/Aesthetic Idea.md",
         "wiki/concepts/science-communication/Interpretation Community.md"
       ],
@@ -115415,14 +115358,6 @@
       "isbn": "",
       "seen_in": [],
       "title": "The nature of procrastination: a meta-analytic and theoretical review of quintessential self-regulatory failure."
-    },
-    "Steen Nepper Larsen, 2015": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md"
-      ],
-      "title": ""
     },
     "Steen Nepper Larsen, 2019": {
       "doi": "",
@@ -120835,9 +120770,10 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md",
         "wiki/concepts/instruction-pedagogy/Critiques of Visible Learning.md"
       ],
-      "title": ""
+      "title": "Det filosofiske blik"
     },
     "Tian & Lowe, 2018": {
       "doi": "",
@@ -122941,7 +122877,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md"
+        "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md",
+        "wiki/facts/australia/NAPLAN.md"
       ],
       "title": "Ministers speech"
     },

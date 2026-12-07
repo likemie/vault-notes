@@ -147,7 +147,7 @@ citation_aliases: []
 
 > [!pathways] 实施路径与[[Alienation|异化]]表象
 > - **顶层行政设计与指令下达** 维州教育部将 10 项策略定位为“每一间教室都应发生的高质量教学”，通过全州校长研讨会与区域培训网络进行自上而下的政策渗透。
-> - **基层执行中的打卡清单化** 为满足行政检查的客观可视化要求，学校管理层将原本灵活的教学原则转化为生硬的机械打卡指标。最典型的实践要求是：任课教师必须在上课铃响前，在白板上端正书写当堂课题与明确的[[Learning Intentions|学习意图]]（Learning Intentions），否则在教学常规检查中便会被扣分（[[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023, p. 29]]）。
+> - **基层执行中的打卡清单化** 为满足行政检查的客观可视化要求，维州教育部门将 10 项 HITS 嵌入维多利亚州教与学模型（Victorian Teaching and Learning Model, VTLM）并配套课堂观察与年度问卷问责，在部分学校演变为取消原有的跨学科年末教师示范课、改由教职工按单一教案格式汇报 HITS 使用情况；同时要求任课教师必须在上课铃响前在白板上端正书写当堂学习目标，否则即便课堂演算与学生投入均良好，仍可能被判定课堂评估不合格（[[Argument_Lilley_2022_TeacherExpertise|Lilley, 2022, pp. 45–46, 54]]；[[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023, p. 29]]）。
 > - **读写教学中的技术主义收紧** 在每日固定开展的读写课（Literacy Hour）上，教师被硬性要求严格依照工具包指定的阅读实操步骤进行教学，过度强化单一[[Decodification|解码]]拼读法，排挤了儿童对阅读文本的整体性文化理解（[[Argument_OConnor_2020_AJLL|O'Connor, 2020, p. 149]]）。
 
 ---
@@ -182,7 +182,7 @@ citation_aliases: []
 
 > [!finding-cards] 效果与评价
 > - **伪科学数据驱动的政策偏误（奥康纳审查）** 奥康纳（[[Argument_OConnor_2020_AJLL|O'Connor, 2020]]）深入拆解[[John Hattie|哈蒂]][[Whole Language|全语言]]与语音教学[[Meta-analysis|元分析]]后发现，哈蒂不仅混淆了研究属性、犯下致命的样本加总错误，而且存在选择性剔除支持全语言研究的严重先验偏见。维州教育部在未经二次同行评审的情况下直接将充满瑕疵的[[Effect Size|效应量]]转化为政策刚性指导，导致公立学校过激压缩全语言阅读空间，损害了儿童整体性阅读能力的发展。
-> - **形式主义表演与专业自主性萎缩** 实地调研（[[Argument_Lilley_2022_TeacherExpertise|Lilley, 2022]]; Wescott, 2022; [[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023]]）表明，将 HITS 刚性化的制度设计直接催生了严重的[[Performativity|表演性]]困境：教师被迫将大量精力用于应付上课前在白板上端正书写学习意图等琐碎外在动作，同行间的真诚研讨被流水线教案对标取代，教师对职业的热爱与[[Professional Judgment|专业判断力]]遭到严重侵蚀。
+> - **形式主义表演与专业自主性萎缩** 实地调研（[[Argument_Lilley_2022_TeacherExpertise|Lilley, 2022, pp. 46–47, 54]]; Wescott, 2022; [[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023]]）表明，将 HITS 刚性化的制度设计直接催生了严重的[[Performativity|表演性]]困境：教师被迫将大量精力用于应付课前白板抄写学习目标等外在动作，2017 年前促进跨学科交流的校内示范课被单一教案对标取代，甚至耗资设立的中年段读写与算术支持倡议（MYLNS）集中培训也因脱离学科教学细节而难以回应一线教师的实际课堂难题，导致教师职业热情与[[Professional Judgment|专业判断力]]遭到侵蚀。
 > - **育人关系的物化与特许加盟化** 约翰逊与詹岑（[[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023]]）指出，HITS 的制度遗产在于将公立学校重塑为由外部清单统一管制的商业加盟店，教师退化为缺乏裁量权的操作技工，学生则沦为单纯生产测验分数的指标载体。
 
 ---
