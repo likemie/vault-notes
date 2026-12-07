@@ -25351,8 +25351,11 @@
     "Simpson & Tuson (2003)": "Simpson & Tuson, 2003",
     "Simpson & Tuson, 2003": "Simpson & Tuson, 2003",
     "Simpson (2018)": "Simpson, 2018",
+    "Simpson (2019)": "Simpson, 2019",
     "Simpson (2021)": "Simpson, 2021",
     "Simpson, 2018": "Simpson, 2018",
+    "Simpson, 2019": "Simpson, 2019",
+    "Simpson, 2019a": "Simpson, 2019",
     "Simpson, 2021": "Simpson, 2021",
     "Sims (2003)": "Sims, 2003",
     "Sims (2009)": "Sims, 2009",
@@ -29409,8 +29412,10 @@
     "Wiliam & Bartholomew (2004)": "Wiliam & Bartholomew, 2004",
     "Wiliam & Bartholomew, 2004": "Wiliam & Bartholomew, 2004",
     "Wiliam (2007)": "Wiliam, 2007",
+    "Wiliam (2014)": "Wiliam, 2014",
     "Wiliam (2016)": "Wiliam, 2016",
     "Wiliam, 2007": "Wiliam, 2007",
+    "Wiliam, 2014": "Wiliam, 2014",
     "Wiliam, 2016": "Wiliam, 2016",
     "Wilkens-King (1984)": "Wilkens-King, 1984",
     "Wilkens-King, 1984": "Wilkens-King, 1984",
@@ -30964,13 +30969,9 @@
     "周茜 (2022)": "周茜, 2022",
     "周茜, 2022": "周茜, 2022",
     "哈蒂 (1987)": "哈蒂, 1987",
-    "哈蒂 (2003)": "哈蒂, 2003",
-    "哈蒂 (2005)": "哈蒂, 2005",
     "哈蒂 (2009)": "哈蒂, 2009",
     "哈蒂 (2012)": "哈蒂, 2012",
     "哈蒂, 1987": "哈蒂, 1987",
-    "哈蒂, 2003": "哈蒂, 2003",
-    "哈蒂, 2005": "哈蒂, 2005",
     "哈蒂, 2009": "哈蒂, 2009",
     "哈蒂, 2012": "哈蒂, 2012",
     "哈蒂与耶茨 (2013)": "哈蒂与耶茨, 2013",
@@ -31017,8 +31018,6 @@
     "大阪, 1931": "大阪, 1931",
     "委员会与进步主义决策者 (1994)": "委员会与进步主义决策者, 1994",
     "委员会与进步主义决策者, 1994": "委员会与进步主义决策者, 1994",
-    "威廉 (2014)": "威廉, 2014",
-    "威廉, 2014": "威廉, 2014",
     "学生用书 (2003)": "学生用书, 2003",
     "学生用书, 2003": "学生用书, 2003",
     "学生用书, 2003b": "学生用书, 2003",
@@ -31447,8 +31446,6 @@
     "范皑皑和杨钋, 2015": "范皑皑和杨钋, 2015",
     "范达默 (2022)": "范达默, 2022",
     "范达默, 2022": "范达默, 2022",
-    "萨尔伯格和鲍尔 (2015)": "萨尔伯格和鲍尔, 2015",
-    "萨尔伯格和鲍尔, 2015": "萨尔伯格和鲍尔, 2015",
     "萨德勒 (1964)": "萨德勒, 1964",
     "萨德勒, 1964": "萨德勒, 1964",
     "葛拉德等 (2016)": "葛拉德等, 2016",
@@ -31868,9 +31865,10 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md",
         "wiki/facts/australia/Australian Education Union.md"
       ],
-      "title": ""
+      "title": "School curriculum development, implementation, and review policy"
     },
     "AFD, 2013": {
       "aliases": [
@@ -52713,7 +52711,7 @@
         "Biesta et al., 2020",
         "Biesta et al. (2020)"
       ],
-      "doi": "",
+      "doi": "10.1080/1359866X.2020.1818485",
       "identity_keys": [
         "Biesta et al., 2020"
       ],
@@ -52721,7 +52719,7 @@
       "seen_in": [
         "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md"
       ],
-      "title": ""
+      "title": "Teacher education between principle, politics and practice: A statement from the new editors of the Asia-Pacific journal of teacher education"
     },
     "Biesta, 2005": {
       "aliases": [
@@ -52837,7 +52835,7 @@
         "Biesta, 2015",
         "Biesta (2015)"
       ],
-      "doi": "",
+      "doi": "10.1111/ejed.12109",
       "identity_keys": [
         "Biesta, 2015"
       ],
@@ -52850,7 +52848,7 @@
         "wiki/facts/denmark/Danish Public School Reform.md",
         "wiki/theories/educational-philosophy/Critical Theory.md"
       ],
-      "title": ""
+      "title": "What is education for? On good education, teacher judgement, and educational professionalism"
     },
     "Biesta, 2017": {
       "aliases": [
@@ -78997,7 +78995,7 @@
         "Daliri-Ngametua & Hardy, 2022",
         "Daliri-Ngametua & Hardy (2022)"
       ],
-      "doi": "",
+      "doi": "10.14507/epaa.30.6174",
       "identity_keys": [
         "Daliri-Ngametua & Hardy, 2022"
       ],
@@ -79005,7 +79003,7 @@
       "seen_in": [
         "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md"
       ],
-      "title": ""
+      "title": "The devalued demoralized and disappearing teacher: The nature and effects of datafication and performativity in schools"
     },
     "Dall'Alba & Tse, 1996": {
       "aliases": [
@@ -93922,7 +93920,7 @@
         "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md",
         "wiki/arguments/journal-articles/International Review of Theoretical Psychologies/Argument_Nielsen_2021_IRTP.md"
       ],
-      "title": ""
+      "title": "He’s not the Messiah. Interview with John Hattie"
     },
     "Evans, 2014": {
       "aliases": [
@@ -107804,7 +107802,7 @@
       "seen_in": [
         "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md"
       ],
-      "title": ""
+      "title": "I think you’ll find it’s a bit more complicated than that"
     },
     "Goldberg & Allinger, 1992": {
       "aliases": [
@@ -118124,7 +118122,7 @@
       "seen_in": [
         "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md"
       ],
-      "title": ""
+      "title": "Real gold vs, fool’s gold"
     },
     "Hattie & Hansford, 1982": {
       "aliases": [
@@ -118362,7 +118360,7 @@
         "wiki/concepts/curriculum/Learning Intentions.md",
         "wiki/concepts/instruction-pedagogy/Teacher Expertise.md"
       ],
-      "title": ""
+      "title": "Teachers make a difference: What is the research evidence?"
     },
     "Hattie, 2006": {
       "aliases": [
@@ -118584,7 +118582,7 @@
         "wiki/methods/quantitative/Moderator Analysis.md",
         "wiki/persons/australia/John Biggs.md"
       ],
-      "title": ""
+      "title": "What does not work in education: The politics of distraction"
     },
     "Hattie, 2016": {
       "aliases": [
@@ -128203,7 +128201,7 @@
       "seen_in": [
         "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md"
       ],
-      "title": ""
+      "title": "Hattie fever in Norwegian politics"
     },
     "Inel & Sezer, 2017": {
       "aliases": [
@@ -147549,7 +147547,7 @@
       "seen_in": [
         "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md"
       ],
-      "title": ""
+      "title": "Put professional judgement of teachers first or we’ll never get the systemic education improvements we all want"
     },
     "Lag & Saele, 2019": {
       "aliases": [
@@ -148711,7 +148709,7 @@
         "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md",
         "wiki/concepts/educational-philosophy/Research Cage.md"
       ],
-      "title": ""
+      "title": "Know thy impact—Blind spots in John Hattie’s evidence credo"
     },
     "Larsen, 2020": {
       "aliases": [
@@ -157285,7 +157283,7 @@
       "seen_in": [
         "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md"
       ],
-      "title": ""
+      "title": "Interview with Aaron Peters on “Why students don’t ask for help when they need it.”"
     },
     "Lovett, 1996": {
       "aliases": [
@@ -160638,7 +160636,7 @@
       "seen_in": [
         "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md"
       ],
-      "title": ""
+      "title": "Podcasts: Vehicles for professional growth and system flipping"
     },
     "Malcolm Ashmore, 1989": {
       "aliases": [
@@ -166544,7 +166542,7 @@
         "McKnight & Whitburn, 2018",
         "McKnight & Whitburn (2018)"
       ],
-      "doi": "",
+      "doi": "10.1080/01596306.2018.1480474",
       "identity_keys": [
         "McKnight & Whitburn, 2018"
       ],
@@ -166552,7 +166550,7 @@
       "seen_in": [
         "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md"
       ],
-      "title": ""
+      "title": "Seven reasons to question the hegemony of visible learning"
     },
     "McKnight, 2016": {
       "aliases": [
@@ -178988,7 +178986,7 @@
         "Nielsen & Klitmøller, 2017",
         "Nielsen & Klitmøller (2017)"
       ],
-      "doi": "",
+      "doi": "10.18261/issn.1891-5949-2017-01-02",
       "identity_keys": [
         "Nielsen & Klitmøller, 2017"
       ],
@@ -178997,7 +178995,7 @@
         "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md",
         "wiki/arguments/journal-articles/International Review of Theoretical Psychologies/Argument_Nielsen_2021_IRTP.md"
       ],
-      "title": ""
+      "title": "Blind spots in visible learning—Critical comments on the “Hattie revolution”"
     },
     "Nielsen & Klitmøller, 2021": {
       "aliases": [
@@ -198119,11 +198117,11 @@
       "identity_keys": [
         "Reid, 2019"
       ],
-      "isbn": "",
+      "isbn": "9781760875206",
       "seen_in": [
         "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md"
       ],
-      "title": ""
+      "title": "Changing Australian education: How policy is taking us backwards and what can be done about it"
     },
     "Reifman et al., 2001": {
       "aliases": [
@@ -203057,7 +203055,7 @@
       "seen_in": [
         "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md"
       ],
-      "title": ""
+      "title": "Putting evidence to work: How can we help new teachers use research evidence to inform their teaching?"
     },
     "Rose & Lin, 1984a": {
       "aliases": [
@@ -207064,7 +207062,7 @@
       "seen_in": [
         "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md"
       ],
-      "title": ""
+      "title": "For the love of learning: MYTH: You can do more with less"
     },
     "Sahlberg, 2012": {
       "aliases": [
@@ -217854,6 +217852,21 @@
       ],
       "title": ""
     },
+    "Simpson, 2019": {
+      "aliases": [
+        "Simpson, 2019",
+        "Simpson (2019)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Simpson, 2019a"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md"
+      ],
+      "title": ""
+    },
     "Simpson, 2021": {
       "aliases": [
         "Simpson, 2021",
@@ -219336,7 +219349,7 @@
       "seen_in": [
         "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md"
       ],
-      "title": ""
+      "title": "John Hattie is wrong?"
     },
     "Slavin, 2020": {
       "aliases": [
@@ -236204,7 +236217,7 @@
       "seen_in": [
         "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md"
       ],
-      "title": ""
+      "title": "Ministers speech"
     },
     "Tufanaru et al., 2017": {
       "aliases": [
@@ -245567,7 +245580,7 @@
         "Wescott, 2022",
         "Wescott (2022)"
       ],
-      "doi": "",
+      "doi": "10.14507/epaa.30.6178",
       "identity_keys": [
         "Wescott, 2022"
       ],
@@ -245580,7 +245593,7 @@
         "wiki/concepts/instruction-pedagogy/Critiques of Visible Learning.md",
         "wiki/facts/australia/Victorian HITS and Literacy Toolkit.md"
       ],
-      "title": ""
+      "title": "The post-truth tyrannies of an evidence-based hegemony"
     },
     "Wesley Salmon, 1998": {
       "aliases": [
@@ -247227,6 +247240,21 @@
       ],
       "title": "Keeping learning on track: Classroom learning and the regulation of assessment"
     },
+    "Wiliam, 2014": {
+      "aliases": [
+        "Wiliam, 2014",
+        "Wiliam (2014)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Wiliam, 2014"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md"
+      ],
+      "title": "Why teaching will never be a research based profession"
+    },
     "Wiliam, 2016": {
       "aliases": [
         "Wiliam, 2016",
@@ -247959,7 +247987,7 @@
       "seen_in": [
         "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md"
       ],
-      "title": ""
+      "title": "When can we trust the experts"
     },
     "Willis, 1977": {
       "aliases": [
@@ -258330,36 +258358,6 @@
       ],
       "title": ""
     },
-    "哈蒂, 2003": {
-      "aliases": [
-        "哈蒂, 2003",
-        "哈蒂 (2003)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "哈蒂, 2003"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md"
-      ],
-      "title": ""
-    },
-    "哈蒂, 2005": {
-      "aliases": [
-        "哈蒂, 2005",
-        "哈蒂 (2005)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "哈蒂, 2005"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md"
-      ],
-      "title": ""
-    },
     "哈蒂, 2009": {
       "aliases": [
         "哈蒂, 2009",
@@ -258724,21 +258722,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/facts/finland/Finnish National Board of Education.md"
-      ],
-      "title": ""
-    },
-    "威廉, 2014": {
-      "aliases": [
-        "威廉, 2014",
-        "威廉 (2014)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "威廉, 2014"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md"
       ],
       "title": ""
     },
@@ -261924,21 +261907,6 @@
       "seen_in": [
         "wiki/persons/belgium/Dirk Van Damme.md",
         "wiki/persons/us/Vivian Tseng.md"
-      ],
-      "title": ""
-    },
-    "萨尔伯格和鲍尔, 2015": {
-      "aliases": [
-        "萨尔伯格和鲍尔, 2015",
-        "萨尔伯格和鲍尔 (2015)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "萨尔伯格和鲍尔, 2015"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md"
       ],
       "title": ""
     },
