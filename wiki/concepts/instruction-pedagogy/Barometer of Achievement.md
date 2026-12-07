@@ -78,7 +78,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-10-16"
-updated: 2026-12-04
+updated: 2026-12-07
 ---
 
 > [!def] Barometer of Achievement
@@ -151,7 +151,7 @@ updated: 2026-12-04
 > **单维度量化压缩与底层数据危机** 阐明气压计如何将方法异质的元分析与动态因素协同简化为单一刻度，且因底层筛选门槛缺失与提取错误而削弱指针读数的实证依据。
 
 > [!claim] [[Ewald Terhart|Terhart, E.]]; [[Hans Anand Pant|Pant, H. A.]]; Reiss, K. & Bernhard, M.
-> **异质经验参数丢失、算法隐蔽与因素协同遮蔽** [[Ewald Terhart|埃瓦尔德·特哈特]]（Ewald Terhart）在分析四级气压计区间时指出，尽管表盘视觉呈现直观，却将迥异的研究方法、测量工具与教学情境强行压缩至单一度量刻度，制造出客观确定性的量化假象并抹杀了具体的经验参数（[[Argument_Terhart_2011_JCS|Terhart, 2011, p. 433]]）；其在德语专著导论中进一步指出，底层 815 项元分析大多发表于 1980 至 1990 年代且未交代纳入质量标准，严谨的干预实验与粗疏的问卷调查在合并计算中被同等对待（[[Argument_Terhart_2014_HolyGrail|Terhart, 2014, pp. 12–14]]）。[[Hans Anand Pant|汉斯-阿南德·潘特]]（Hans Anand Pant）拆解气压计呈现的四区间判定规则（将 $d = 0.40$ 阐释为高于对照组约三分之二成员）并进一步揭示，气压计所列单一均值与未作阐释的标准误掩盖了底层元分析间的巨大离散——哈蒂仅对有报告标准误的元分析直接作无加权平均并忽略缺失值（fn. 4），按研究数加权重算后[[Direct Instruction|直接教学]]即由气压计标称的 $0.59$ 跌至 $0.39$，且全书正文气压计与表 1 对归纳教学给出的数值亦存在 $0.33$ 对 $0.06$ 的前后矛盾（[[Argument_Pant_2014_VisibleEvidence|Pant, 2014, pp. 137–139, 141–144]]）。克里斯蒂娜·赖斯与马蒂亚斯·伯恩哈德（Kristina Reiss & Matthias Bernhard）在数学问题解决研究中补充说明，脱离理论框架孤立阅读气压计式的排名与平均效应量，既无法揭示因素之间的配合规律，也难以为课堂教学设计提供可靠指引（[[Argument_Reiss_Bernhard_2014_MathematicsEducation|Reiss & Bernhard, 2014, pp. 97–98]]）。
+> **异质经验参数丢失、算法隐蔽与因素协同遮蔽** [[Ewald Terhart|埃瓦尔德·特哈特]]（Ewald Terhart）在分析四级气压计区间时指出，尽管表盘视觉呈现直观，却将迥异的研究方法、测量工具与教学情境强行压缩至单一度量刻度，制造出客观确定性的量化假象并抹杀了具体的经验参数（[[Argument_Terhart_2011_JCS|Terhart, 2011, p. 433]]）；其在德语专著导论中进一步指出，底层 815 项元分析大多发表于 1980 至 1990 年代且未交代纳入质量标准，严谨的干预实验与粗疏的问卷调查在合并计算中被同等对待（[[Argument_Terhart_2014_HolyGrail|Terhart, 2014, pp. 12–14]]）。[[Hans Anand Pant|汉斯-阿南德·潘特]]（Hans Anand Pant）拆解气压计呈现的四区间判定规则（将 $d = 0.40$ 阐释为高于对照组约三分之二成员）并进一步揭示，气压计所列单一均值与未作阐释的标准误掩盖了底层元分析间的巨大离散，哈蒂仅对有报告标准误的元分析直接作无加权平均并忽略缺失值（fn. 4），按研究数加权重算后[[Direct Instruction|直接教学]]即由气压计标称的 $0.59$ 跌至 $0.39$，且全书正文气压计与表 1 对归纳教学给出的数值亦存在 $0.33$ 对 $0.06$ 的前后矛盾（[[Argument_Pant_2014_VisibleEvidence|Pant, 2014, pp. 137–139, 141–144]]）。克里斯蒂娜·赖斯与马蒂亚斯·伯恩哈德（Kristina Reiss & Matthias Bernhard）在数学问题解决研究中补充说明，脱离理论框架孤立阅读气压计式的排名与平均效应量，既无法揭示因素之间的配合规律，也难以为课堂教学设计提供可靠指引（[[Argument_Reiss_Bernhard_2014_MathematicsEducation|Reiss & Bernhard, 2014, pp. 97–98]]）。
 
 > [!claim] [[Adrian Simpson|Simpson, A.]]; Nielsen, K. & Klitmøller, J.; Kalmendal, A. et al.
 > **试验清晰度混淆与底层提取复现崩溃** [[Adrian Simpson|阿德里安·辛普森]]（Adrian Simpson）批判指出，用于构建影响气压计的数字摘要测量的实际上是研究设计的敏感度与“试验清晰度”（experimental clarity），有别于真实的教育影响力，不能据此指导国家教育资源分配。克劳斯·尼尔森与雅各布·克利特默勒（Klaus Nielsen & Jacob Klitmøller）论证，效应量气压计与相关干预清单为教育行政部门提供了可携带的量化问责技术，在实际推广中挤压了课堂对话与师生意向性探索的空间。此外，卡尔门达尔等人（Kalmendal et al.）对全库 322 项影响因素的预注册元科学审计发现，仅 19% 满足 [[PICO Framework|PICO]] 纳入标准，301 项可核查因素中仅有 2 项能够成功复现数据提取（44% 的报告效应量在一阶元分析中无法查实），从实证底层动摇了气压计表盘指针的权威性。[[Argument_Simpson_2017_JEdPolicy|(Simpson, 2017)]]; [[Argument_Nielsen_2021_NordPsych|(Nielsen & Klitmøller, 2021a)]]; [[Argument_Kalmendal_2025_PsyArXiv|(Kalmendal et al., 2025)]]

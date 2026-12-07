@@ -353,32 +353,6 @@ updated: 2026-12-07
 
 ---
 
-> [!influence-path] 影响路径
-> - **理论路径** 撼动了 1970–1990 年代以学生为中心的[[Radical Constructivism|激进建构主义]]教学浪漫主义，重新确立了[[Direct Instruction|直接教学]]、显性教学与[[Mastery Learning|掌握学习]]在教学论中的正当性；推动将师生认知互动、[[Metacognition|元认知监控]]与反馈循环整合为统一的课堂[[Effective Teaching|有效教学]]模型；晚期提出的三阶段学习模型推动了[[Surface and Deep Learning|表层学习]]到深层概念迁移的[[Epistemology|认识论]]建构。
-> - **方法路径** 开创并普及了教育领域的大规模[[Meta-meta-analysis|元综合]]方法论，将跨越数十年、涉及数千万样本的[[Heterogeneity|异质性]]研究统一置于以标准差为基准的通用连续体（$d$ 指标）上；首创[[Effect Size|效应量]]“关节点”（$d=0.40$）与影响气压计可视化工具，成为全球循证政策与智库证据工具箱（如英国 [[Education Endowment Foundation|EEF]] Toolkit）的标准参考框架。
-> - **政策路径** 深度嵌入盎格鲁-撒克逊国家的国家教育标准制定：成为[[New Zealand National Standards|新西兰国家标准]]和教师评估工具（[[Assessment Tools for Teaching and Learning|asTTle]]）的基石；直接主导澳大利亚教学与[[School Leadership|学校领导力]]研究院（[[Australian Institute for Teaching and School Leadership|AITSL]]）的国家专业标准制定；成为澳大利亚维多利亚州高影响教学策略（[[Victorian HITS and Literacy Toolkit|HITS]]）的核心蓝本；被英国教育部 Coldwell et al.（2017）列为官方认可证据来源。[[Argument_Bainbridge_2022_ROE|(Bainbridge et al., 2022, p. 4)]]
-> - **跨国／跨领域传播** 从学术专著演变为覆盖至少 35 个国家的跨国商业与[[Policy Brokerage|政策中介]]特许网络；依托[[Cognition Education|认知教育]]注册排他性跨国商标 [[Visible Learning Branding and Global Influences|Visible Learningplus]]，推出 16 个标准化教师培训工作坊与认证体系；联合科技企业开发按次收费的 [[Visible Classroom]] 软件并与跨国出版巨头深度合作，开辟了将公共科研成果转化为排他性知识产权的全链条政策创业路径；在斯堪的纳维亚半岛（挪威、丹麦、瑞典）被转译为推动学校组织变革与数据协作的支点，重塑[[Professional Judgment|专业判断]]与[[Knowledge Mobilisation|知识动员]]。[[Argument_Nordahl_2015_Paideia|(Nordahl, 2015, pp. 61–69)]]; [[Argument_ONeill_2016_Report|(O'Neill et al., 2016, pp. 65–70)]]；引发丹麦 2014 学校改革的激烈公共争议；在俄罗斯引发标准化课程应用论争；在跨国[[Governing by Numbers|数字治理]]实证中揭示出主权国家在硬性行政法令起草中对个体学术明星的断崖式过滤。[[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, pp. 547–548)]]
-
-> [!evidence-grid-a] 相关研究索引
-> - [[Argument_Beywl_Zierer_2014_TranslationAndRevision|Beywl and Zierer (2014)]] — 记述德译修订本《[[German Translation of Visible Learning|让学习可见]]》联合哈蒂重校全书 CLE 数值、审定术语并遏制快餐式误读的实践（pp. 147–161）。
-> - [[Argument_Hansen_2015_Paideia|Hansen et al. (2015)]] — 梳理北欧学界对哈蒂可见学习框架的接受谱系，将其核心定位于教师持续评估自身教学影响的专业姿态。
-> - [[Argument_Nordahl_2015_Paideia|Nordahl (2015)]] — 阐释斯堪的纳维亚学校如何将哈蒂框架转译为校本组织改进与[[Professional Judgment|专业判断]]协作的内部支点。
-> - [[Argument_Fredens_2015_Paideia|Fredens (2015)]] — 从脑科学与学习科学视角评析哈蒂教学原则在丹麦教育实践中的本土化转译。
-> - [[Argument_Qvortrup_2015_Paideia|Qvortrup (2015)]] — 运用动态知识学习模型回应丹麦对哈蒂的批评，重建多维学习结果概念。
-> - [[Argument_Laursen_2015_Paideia|Laursen (2015)]] — 评估哈蒂《可见的学习》核心综合在[[Danish Public School Reform|丹麦公立学校改革]]中的总体适用性。
-> - [[Argument_Skipp_Tanner_2015_EEF|Skipp and Tanner (2015)]] — 评估 EEF 资助的 [[Visible Classroom]] 试点，追踪实时转写与 16 项教学编码反馈在英国小学的实施条件。
-> - [[Argument_Knudsen_2017_NordSTEP|Knudsen (2017)]] — [[In-depth Interview|深度访谈]]剖析哈蒂关于实证、翻译、理论主导以及反思“结果的暴政”的学术自白。
-> - [[Argument_Sarbiewska_2019_KiW|Sarbiewska (2019)]] — 系统记录哈蒂《[[Visible Learning|可见的学习]]》在新西兰、澳大利亚的制度采纳与欧洲教学论转译。
-> - [[Argument_Qvortrup_2019_NordSTEP|Qvortrup (2019)]] — 从[[Niklas Luhmann|卢曼]]系统论与[[Structural Coupling|结构耦合]]视角为哈蒂框架辩护并剖析丹麦批评社群。
-> - [[Argument_Golovchin_2019_ESC|Golovchin (2019)]] — 运用变差系数（56.87%）检验哈蒂数据集离散度，警示机械排名在俄罗斯造成的行政负荷与离职风险。
-> - [[Argument_Bainbridge_2022_ROE|Bainbridge et al. (2022)]] — 审视英国教育政策将哈蒂列为官方认可证据来源的[[Output-Oriented Governance|循证治理]]效应。
-> - [[Argument_Nielsen_2021_IRTP|Nielsen and Klitmøller (2021b)]] — 剖析哈蒂理论中的[[Technical Rationality|技术理性]]为何在丹麦改革中成为化解[[Legitimation Crisis|合法化危机]]的治理工具。
-> - [[Argument_Steiner-Khamsi_2024_CE|Steiner-Khamsi, Martens, et al. (2024)]] — 揭示北欧五国政策咨询网络在法定规制阶段对哈蒂引文的断崖式过滤（pp. 547–548）。
-> - [[Argument_Kelly_2025_ROE|Kelly et al. (2025)]] — 比较英格兰、苏格兰与德国学校领导者对流行循证标签的调适，记录苏格兰依托[[Practitioner Enquiry|实践者探究]]的校准（pp. 20–21）。
-> - [[Argument_Handley_2021_JFDL|Handley and Hastings (2021)]] — 反思将哈蒂四项学校可控领域转化为形成性观察透镜以开展特许中学质性单案例研究的设计迭代与实践经验。
-
----
-
 > [!citation-card] 奥尼尔等人论政策创业与公共/商业利益的无缝融合
 > Hattie 如今的全球社交网络方式可以被合理地描述为公共福利、非营利和营利性政策创业与倡导的无缝融合。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, pp. viii–ix)]]
 >
@@ -411,9 +385,35 @@ updated: 2026-12-07
 
 ---
 
+> [!influence-path] 影响路径
+> - **理论路径** 撼动了 1970–1990 年代以学生为中心的[[Radical Constructivism|激进建构主义]]教学浪漫主义，重新确立了[[Direct Instruction|直接教学]]、显性教学与[[Mastery Learning|掌握学习]]在教学论中的正当性；推动将师生认知互动、[[Metacognition|元认知监控]]与反馈循环整合为统一的课堂[[Effective Teaching|有效教学]]模型；晚期提出的三阶段学习模型推动了[[Surface and Deep Learning|表层学习]]到深层概念迁移的[[Epistemology|认识论]]建构。
+> - **方法路径** 开创并普及了教育领域的大规模[[Meta-meta-analysis|元综合]]方法论，将跨越数十年、涉及数千万样本的[[Heterogeneity|异质性]]研究统一置于以标准差为基准的通用连续体（$d$ 指标）上；首创[[Effect Size|效应量]]“关节点”（$d=0.40$）与影响气压计可视化工具，成为全球循证政策与智库证据工具箱（如英国 [[Education Endowment Foundation|EEF]] Toolkit）的标准参考框架。
+> - **政策路径** 深度嵌入盎格鲁-撒克逊国家的国家教育标准制定：成为[[New Zealand National Standards|新西兰国家标准]]和教师评估工具（[[Assessment Tools for Teaching and Learning|asTTle]]）的基石；直接主导澳大利亚教学与[[School Leadership|学校领导力]]研究院（[[Australian Institute for Teaching and School Leadership|AITSL]]）的国家专业标准制定；成为澳大利亚维多利亚州高影响教学策略（[[Victorian HITS and Literacy Toolkit|HITS]]）的核心蓝本；被英国教育部 Coldwell et al.（2017）列为官方认可证据来源。[[Argument_Bainbridge_2022_ROE|(Bainbridge et al., 2022, p. 4)]]
+> - **跨国／跨领域传播** 从学术专著演变为覆盖至少 35 个国家的跨国商业与[[Policy Brokerage|政策中介]]特许网络；依托[[Cognition Education|认知教育]]注册排他性跨国商标 [[Visible Learning Branding and Global Influences|Visible Learningplus]]，推出 16 个标准化教师培训工作坊与认证体系；联合科技企业开发按次收费的 [[Visible Classroom]] 软件并与跨国出版巨头深度合作，开辟了将公共科研成果转化为排他性知识产权的全链条政策创业路径；在斯堪的纳维亚半岛（挪威、丹麦、瑞典）被转译为推动学校组织变革与数据协作的支点，重塑[[Professional Judgment|专业判断]]与[[Knowledge Mobilisation|知识动员]]。[[Argument_Nordahl_2015_Paideia|(Nordahl, 2015, pp. 61–69)]]; [[Argument_ONeill_2016_Report|(O'Neill et al., 2016, pp. 65–70)]]；引发丹麦 2014 学校改革的激烈公共争议；在俄罗斯引发标准化课程应用论争；在跨国[[Governing by Numbers|数字治理]]实证中揭示出主权国家在硬性行政法令起草中对个体学术明星的断崖式过滤。[[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, pp. 547–548)]]
+
+> [!evidence-grid-a] 相关研究索引
+> - [[Argument_Beywl_Zierer_2014_TranslationAndRevision|Beywl and Zierer (2014)]] — 记述德译修订本《[[German Translation of Visible Learning|让学习可见]]》联合哈蒂重校全书 CLE 数值、审定术语并遏制快餐式误读的实践（pp. 147–161）。
+> - [[Argument_Hansen_2015_Paideia|Hansen et al. (2015)]] — 梳理北欧学界对哈蒂可见学习框架的接受谱系，将其核心定位于教师持续评估自身教学影响的专业姿态。
+> - [[Argument_Nordahl_2015_Paideia|Nordahl (2015)]] — 阐释斯堪的纳维亚学校如何将哈蒂框架转译为校本组织改进与[[Professional Judgment|专业判断]]协作的内部支点。
+> - [[Argument_Fredens_2015_Paideia|Fredens (2015)]] — 从脑科学与学习科学视角评析哈蒂教学原则在丹麦教育实践中的本土化转译。
+> - [[Argument_Qvortrup_2015_Paideia|Qvortrup (2015)]] — 运用动态知识学习模型回应丹麦对哈蒂的批评，重建多维学习结果概念。
+> - [[Argument_Laursen_2015_Paideia|Laursen (2015)]] — 评估哈蒂《可见的学习》核心综合在[[Danish Public School Reform|丹麦公立学校改革]]中的总体适用性。
+> - [[Argument_Skipp_Tanner_2015_EEF|Skipp and Tanner (2015)]] — 评估 EEF 资助的 [[Visible Classroom]] 试点，追踪实时转写与 16 项教学编码反馈在英国小学的实施条件。
+> - [[Argument_Knudsen_2017_NordSTEP|Knudsen (2017)]] — [[In-depth Interview|深度访谈]]剖析哈蒂关于实证、翻译、理论主导以及反思“结果的暴政”的学术自白。
+> - [[Argument_Sarbiewska_2019_KiW|Sarbiewska (2019)]] — 系统记录哈蒂《[[Visible Learning|可见的学习]]》在新西兰、澳大利亚的制度采纳与欧洲教学论转译。
+> - [[Argument_Qvortrup_2019_NordSTEP|Qvortrup (2019)]] — 从[[Niklas Luhmann|卢曼]]系统论与[[Structural Coupling|结构耦合]]视角为哈蒂框架辩护并剖析丹麦批评社群。
+> - [[Argument_Golovchin_2019_ESC|Golovchin (2019)]] — 运用变差系数（56.87%）检验哈蒂数据集离散度，警示机械排名在俄罗斯造成的行政负荷与离职风险。
+> - [[Argument_Bainbridge_2022_ROE|Bainbridge et al. (2022)]] — 审视英国教育政策将哈蒂列为官方认可证据来源的[[Output-Oriented Governance|循证治理]]效应。
+> - [[Argument_Nielsen_2021_IRTP|Nielsen and Klitmøller (2021b)]] — 剖析哈蒂理论中的[[Technical Rationality|技术理性]]为何在丹麦改革中成为化解[[Legitimation Crisis|合法化危机]]的治理工具。
+> - [[Argument_Steiner-Khamsi_2024_CE|Steiner-Khamsi, Martens, et al. (2024)]] — 揭示北欧五国政策咨询网络在法定规制阶段对哈蒂引文的断崖式过滤（pp. 547–548）。
+> - [[Argument_Kelly_2025_ROE|Kelly et al. (2025)]] — 比较英格兰、苏格兰与德国学校领导者对流行循证标签的调适，记录苏格兰依托[[Practitioner Enquiry|实践者探究]]的校准（pp. 20–21）。
+> - [[Argument_Handley_2021_JFDL|Handley and Hastings (2021)]] — 反思将哈蒂四项学校可控领域转化为形成性观察透镜以开展特许中学质性单案例研究的设计迭代与实践经验。
+
+---
+
 > [!person-network] 关系网络
 > - **师承与学术合作关系** [[Herbert Walberg]]（合作综合 226 项[[Meta-analysis|元分析]]检验[[Walberg's Educational Productivity Model|教育生产力模型]]）；[[John Biggs]]（合作开展学习技能干预[[Meta-analysis|元分析]]）；Helen Timperley（合作发表反馈元分析）；Gregory Yates（合作撰写认知学习科学专著）；Tanja Jansen 与 Jens Möller 等（合作开展基于 Meta-X 数据库的大模型[[Automated Data Extraction|自动化数据提取]]评测）。
-> - **继承者与本土化转译者** [[Thomas Nordahl]]、Ane Qvortrup、Claus Nygaard（斯堪的纳维亚本土化引介与转译，运用系统论为可见学习辩护）；Deb Masters（[[Visible Learning]] 教师培训实施与全球实践案例库联合编著者）；[[Christian Wolff|沃尔夫]]冈·贝伊夫尔（[[Wolfgang Beywl]]）与[[Klaus Zierer|克劳斯·齐勒]]（Klaus Zierer，德译修订本《[[German Translation of Visible Learning|让学习可见]]》译者，与哈蒂协作重校全书 CLE 数值并建配套互动网站）。
+> - **继承者与本土化转译者** [[Thomas Nordahl]]、Ane Qvortrup、Claus Nygaard（斯堪的纳维亚本土化引介与转译，运用系统论为可见学习辩护）；Deb Masters（[[Visible Learning]] 教师培训实施与全球实践案例库联合编著者）；沃尔夫冈·贝伊夫尔（[[Wolfgang Beywl]]）与[[Klaus Zierer|克劳斯·齐勒]]（Klaus Zierer，德译修订本《[[German Translation of Visible Learning|让学习可见]]》译者，与哈蒂协作重校全书 CLE 数值并建配套互动网站）。
 > - **统计方法学审查者** [[Christof Wecker]] 等人（推导两级[[Fixed-Effect Model|固定效应]]代数等价性，实证判定[[Meta-meta-analysis|二阶元分析]]不可行）；[[Hans Anand Pant]]（揭露二阶聚合省略异质性检验与[[Standard Error|标准误]]无加权偏差，并以研究数加权重算直接教学至 $d = 0.39$ 及[[Inductive Teaching|归纳教学]]矛盾动摇排名稳定性）；[[Pierre-Jérôme Bergeron]] 与 Lysanne Rivard（揭示 [[Common Language Effect Size|CLES]] 负概率、基线反转与公式颠倒，定性为伪科学纸牌屋）；Kalmendal et al.（针对 322 个因素开展[[Preregistration|预注册]][[Metascience|元科学]]审计，证实数据提取复现率仅 0.66%）。
 > - **新西兰论战与政策批判者** [[Ivan Snook]]、John Clark、[[John O'Neill]]、Roger Openshaw（新西兰论战首发批判团队，质询二阶元分析质控缺位、截断值武断性与生源归因偏误）；[[Gerald Grace]]（批判学者良知角色与技术辩护矛盾）；[[Scott Eacott]]、McKnight & Whitburn（批判澳大利亚[[School Leadership|学校领导力]]的[[Cult of the Guru|大师崇拜]]与[[Neo-Taylorism|新泰勒主义]]规训）。
 > - **教育哲学与教化传统反思者** [[Ewald Terhart]]（指出理论教化实质真空、双向可见性的福柯式全景规训与修补金字塔双重困境）；[[Olaf Köller]]（肯定深层教学质量划分，但依据 [[COACTIV]] 实证直接驳斥哈蒂低估教师学科专业知识的论断）；[[Hans-Joachim von Olberg]]（对照一般教学论与教学[[Knowledge Integration|知识整合]]图式将哈蒂定性为缺乏目标、制度与内容论证的方面教学论）；[[Hilbert Meyer]]（将哈蒂定性为“实用主义改革教育学者”与资料收集者，批判其仅测度现状均值而缺乏教学论内容建构，并重排其表深层变量与学习[[Scaffolding|脚手架]]）；Hans Brügelmann（从本土教学实践与方法论审读其抹杀组内方差离散度、[[Document|文献]]历史断代滞后及指标评价自相矛盾）；[[Steen Nepper Larsen]]（从[[Phenomenology|现象学]]自由批判观看盲视并主张 [[Bildung]] 替代）；[[Klaus Nielsen]] & Jørgen Klitmøller、[[Thomas Aastrup Rømer]]（从[[Jürgen Habermas|哈贝马斯]][[Critical Theory|批判理论]]揭示[[Technical Rationality|技术理性]]的[[Legitimation Crisis|合法化危机]]）。
