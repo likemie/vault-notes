@@ -154,7 +154,6 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md",
         "wiki/facts/australia/Australian Education Union.md"
       ],
       "title": ""
@@ -12543,6 +12542,14 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Australian Educational Researcher/Argument_Skourdoumbis_2024_AER.md"
+      ],
+      "title": ""
+    },
+    "Biesta et al., 2020": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md"
       ],
       "title": ""
     },
@@ -45380,6 +45387,14 @@
       ],
       "title": "Building Evidence into Education"
     },
+    "Goldacre, 2016": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md"
+      ],
+      "title": ""
+    },
     "Goldberg & Allinger, 1992": {
       "datasets": [
         "metax:S0280"
@@ -75083,6 +75098,14 @@
       ],
       "title": ""
     },
+    "Lovell, 2019": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md"
+      ],
+      "title": ""
+    },
     "Lovett, 1996": {
       "datasets": [
         "eef:oral-language-interventions"
@@ -77081,6 +77104,14 @@
         "wiki/arguments/journal-articles/The Economic Journal/Argument_Dustmann_2017_EconJ.md"
       ],
       "title": "School Tracking and Access to Higher Education among Disadvantaged Groups"
+    },
+    "Malcher, 2018": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md"
+      ],
+      "title": ""
     },
     "Malcolm Ashmore, 1989": {
       "doi": "",
@@ -112078,6 +112109,14 @@
       ],
       "title": ""
     },
+    "Slavin, 2018": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md"
+      ],
+      "title": ""
+    },
     "Slavin, 2020": {
       "doi": "",
       "isbn": "",
@@ -122197,6 +122236,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "The cognitive consequences of collaborative problem solving with and without feedback"
+    },
+    "Tudge, 2021": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md"
+      ],
+      "title": ""
     },
     "Tufanaru et al., 2017": {
       "doi": "",
@@ -135564,6 +135611,14 @@
       ],
       "title": ""
     },
+    "哈蒂, 2005": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md"
+      ],
+      "title": ""
+    },
     "哈蒂, 2009": {
       "doi": "",
       "isbn": "",
@@ -136721,14 +136776,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/facts/china/ECNU Declaration on Evidence-Based Research.md"
-      ],
-      "title": ""
-    },
-    "柯林斯, 2017": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md"
       ],
       "title": ""
     },

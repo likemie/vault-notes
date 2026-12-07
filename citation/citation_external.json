@@ -2876,7 +2876,9 @@
     "Biesta (2015)": "Biesta, 2015",
     "Biesta (2017)": "Biesta, 2017",
     "Biesta et al. (2015)": "Biesta et al., 2015",
+    "Biesta et al. (2020)": "Biesta et al., 2020",
     "Biesta et al., 2015": "Biesta et al., 2015",
+    "Biesta et al., 2020": "Biesta et al., 2020",
     "Biesta, 2005": "Biesta, 2005",
     "Biesta, 2007": "Biesta, 2007",
     "Biesta, 2009": "Biesta, 2009",
@@ -10352,9 +10354,11 @@
     "Gold, 1958": "Gold, 1958",
     "Goldacre (2013a)": "Goldacre, 2013a",
     "Goldacre (2013b)": "Goldacre, 2013b",
+    "Goldacre (2016)": "Goldacre, 2016",
     "Goldacre, 2013": "Goldacre, 2013a",
     "Goldacre, 2013a": "Goldacre, 2013a",
     "Goldacre, 2013b": "Goldacre, 2013b",
+    "Goldacre, 2016": "Goldacre, 2016",
     "Goldberg & Allinger (1992)": "Goldberg & Allinger, 1992",
     "Goldberg & Allinger, 1992": "Goldberg & Allinger, 1992",
     "Goldberg et al. (2003)": "Goldberg et al., 2003",
@@ -17128,6 +17132,8 @@
     "Loveless (2012)": "Loveless, 2012",
     "Loveless, 2009": "Loveless, 2009",
     "Loveless, 2012": "Loveless, 2012",
+    "Lovell (2019)": "Lovell, 2019",
+    "Lovell, 2019": "Lovell, 2019",
     "Lovett (1996)": "Lovett, 1996",
     "Lovett (2012)": "Lovett, 2012",
     "Lovett (2017)": "Lovett, 2017",
@@ -17589,6 +17595,8 @@
     "Malakhov, 2018": "Malakhov, 2018",
     "Malamud & Pop-Eleches (2011)": "Malamud & Pop-Eleches, 2011",
     "Malamud & Pop-Eleches, 2011": "Malamud & Pop-Eleches, 2011",
+    "Malcher (2018)": "Malcher, 2018",
+    "Malcher, 2018": "Malcher, 2018",
     "Malcolm Ashmore (1989)": "Malcolm Ashmore, 1989",
     "Malcolm Ashmore, 1989": "Malcolm Ashmore, 1989",
     "Malerba (1985)": "Malerba, 1985",
@@ -25526,6 +25534,7 @@
     "Slavin (2008)": "Slavin, 2008",
     "Slavin (2009)": "Slavin, 2009",
     "Slavin (2014)": "Slavin, 2014",
+    "Slavin (2018)": "Slavin, 2018",
     "Slavin (2020)": "Slavin, 2020",
     "Slavin et al. (2007)": "Slavin et al., 2007",
     "Slavin et al. (2008)": "Slavin et al., 2008",
@@ -25574,6 +25583,7 @@
     "Slavin, 2008": "Slavin, 2008",
     "Slavin, 2009": "Slavin, 2009",
     "Slavin, 2014": "Slavin, 2014",
+    "Slavin, 2018": "Slavin, 2018",
     "Slavin, 2020": "Slavin, 2020",
     "Sledge & Vargas (2018)": "Sledge & Vargas, 2018",
     "Sledge & Vargas, 2018": "Sledge & Vargas, 2018",
@@ -27888,7 +27898,9 @@
     "Tuckman (1972)": "Tuckman, 1972",
     "Tuckman, 1972": "Tuckman, 1972",
     "Tudge (1996)": "Tudge, 1996",
+    "Tudge (2021)": "Tudge, 2021",
     "Tudge, 1996": "Tudge, 1996",
+    "Tudge, 2021": "Tudge, 2021",
     "Tufanaru et al. (2017)": "Tufanaru et al., 2017",
     "Tufanaru et al., 2017": "Tufanaru et al., 2017",
     "Tukey (1962)": "Tukey, 1962",
@@ -30967,10 +30979,12 @@
     "周茜, 2022": "周茜, 2022",
     "哈蒂 (1987)": "哈蒂, 1987",
     "哈蒂 (2003)": "哈蒂, 2003",
+    "哈蒂 (2005)": "哈蒂, 2005",
     "哈蒂 (2009)": "哈蒂, 2009",
     "哈蒂 (2012)": "哈蒂, 2012",
     "哈蒂, 1987": "哈蒂, 1987",
     "哈蒂, 2003": "哈蒂, 2003",
+    "哈蒂, 2005": "哈蒂, 2005",
     "哈蒂, 2009": "哈蒂, 2009",
     "哈蒂, 2012": "哈蒂, 2012",
     "哈蒂与耶茨 (2013)": "哈蒂与耶茨, 2013",
@@ -31259,8 +31273,6 @@
     "杨小微等, 2019": "杨小微等, 2019",
     "杨振东等 (2019)": "杨振东等, 2019",
     "杨振东等, 2019": "杨振东等, 2019",
-    "柯林斯 (2017)": "柯林斯, 2017",
-    "柯林斯, 2017": "柯林斯, 2017",
     "核心主张 (2015)": "核心主张, 2015",
     "核心主张, 2015": "核心主张, 2015",
     "核心命题 (1992)": "核心命题, 1992",
@@ -31870,7 +31882,6 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md",
         "wiki/facts/australia/Australian Education Union.md"
       ],
       "title": ""
@@ -52708,6 +52719,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Australian Educational Researcher/Argument_Skourdoumbis_2024_AER.md"
+      ],
+      "title": ""
+    },
+    "Biesta et al., 2020": {
+      "aliases": [
+        "Biesta et al., 2020",
+        "Biesta et al. (2020)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Biesta et al., 2020"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md"
       ],
       "title": ""
     },
@@ -107824,6 +107850,21 @@
       ],
       "title": "Building Evidence into Education"
     },
+    "Goldacre, 2016": {
+      "aliases": [
+        "Goldacre, 2016",
+        "Goldacre (2016)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Goldacre, 2016"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md"
+      ],
+      "title": ""
+    },
     "Goldberg & Allinger, 1992": {
       "aliases": [
         "Goldberg & Allinger, 1992",
@@ -157318,6 +157359,21 @@
       ],
       "title": ""
     },
+    "Lovell, 2019": {
+      "aliases": [
+        "Lovell, 2019",
+        "Lovell (2019)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Lovell, 2019"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md"
+      ],
+      "title": ""
+    },
     "Lovett, 1996": {
       "aliases": [
         "Lovett, 1996",
@@ -160655,6 +160711,21 @@
         "wiki/arguments/journal-articles/The Economic Journal/Argument_Dustmann_2017_EconJ.md"
       ],
       "title": "School Tracking and Access to Higher Education among Disadvantaged Groups"
+    },
+    "Malcher, 2018": {
+      "aliases": [
+        "Malcher, 2018",
+        "Malcher (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Malcher, 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md"
+      ],
+      "title": ""
     },
     "Malcolm Ashmore, 1989": {
       "aliases": [
@@ -219380,6 +219451,21 @@
       ],
       "title": ""
     },
+    "Slavin, 2018": {
+      "aliases": [
+        "Slavin, 2018",
+        "Slavin (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Slavin, 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md"
+      ],
+      "title": ""
+    },
     "Slavin, 2020": {
       "aliases": [
         "Slavin, 2020",
@@ -236217,6 +236303,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "The cognitive consequences of collaborative problem solving with and without feedback"
+    },
+    "Tudge, 2021": {
+      "aliases": [
+        "Tudge, 2021",
+        "Tudge (2021)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Tudge, 2021"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md"
+      ],
+      "title": ""
     },
     "Tufanaru et al., 2017": {
       "aliases": [
@@ -258357,6 +258458,21 @@
       ],
       "title": ""
     },
+    "哈蒂, 2005": {
+      "aliases": [
+        "哈蒂, 2005",
+        "哈蒂 (2005)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "哈蒂, 2005"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md"
+      ],
+      "title": ""
+    },
     "哈蒂, 2009": {
       "aliases": [
         "哈蒂, 2009",
@@ -260508,21 +260624,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/facts/china/ECNU Declaration on Evidence-Based Research.md"
-      ],
-      "title": ""
-    },
-    "柯林斯, 2017": {
-      "aliases": [
-        "柯林斯, 2017",
-        "柯林斯 (2017)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "柯林斯, 2017"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md"
       ],
       "title": ""
     },

@@ -129,7 +129,7 @@ Total entries: **500**
 
 > [!index-list]- Heggart_Kolber_2022_Springer (2)
 > - [[Argument_Heggart_Kolber_2022_Springer]] — 编者把教师参与学校与教育公共事务的机会，同青少年在学校练习民主参与的机会联系起来。全书以澳大利亚经验为主，在导论与结语之间安排五个主题，涵盖教师面临的限制、课堂民主实践、教师集体发声、专业支持及校外参与。
-> - [[Argument_Lilley_2022_TeacherExpertise]] — 结合维多利亚州公立学校四十年从教经验与批判文献，剖析以约翰·哈蒂和循证教育为代表的话语如何通过标准化清单与高利害问责削弱教师专长与能动性，并提出工会倡议与草根专业网络等反制路径。
+> - [[Argument_Lilley_2022_TeacherExpertise]] — 结合维多利亚州公立学校四十年从教经验与五十余篇批判文献，剖析约翰·哈蒂和循证教育话语如何借由 HITS、VTLM、NAPLAN 等标准化清单与高利害问责削弱教师专长与能动性，并提出工会政策夺权、批判方法论培训与草根共读网络等反制路径。
 
 > [!index-list]- Karp_Zamiska_2025_Technological_Republic (19)
 > - [[Argument_Karp_Zamiska_2025_Technological_Republic]] — 剖析西方科技精英撤退至消费应用与公共部门沦为创新荒漠的制度及文化根源，结合冷战科技史、组织实验、司法判例与帕兰提尔实战经验，论证以软件硬实力、工程思维、创始人长程托管及公民仪式重铸技术共和国的路径。
