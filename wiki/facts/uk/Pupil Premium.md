@@ -11,9 +11,9 @@ subtype: policy
 region: "uk"
 fact_region: "uk"
 fact_kind: "policy"
-fact_related_count: 37
-fact_related_level: 3
-fact_related_stars: "💎"
+fact_related_count: 40
+fact_related_level: 4
+fact_related_stars: "💎⭐"
 fact_related_color: "#dbeafe"
 issuing_organization: "[[Department for Education]]"
 tags:
@@ -39,6 +39,7 @@ related_concepts:
   - "[[What Works Movement]]"
   - "[[Interactional Expertise]]"
   - "[[Evidence-Based Education]]"
+  - "[[Knowledge Questions]]"
 related_theories:
   - "[[Growth Mindset]]"
 related_methods:
@@ -66,6 +67,8 @@ related_arguments:
   - "[[Argument_Grey_2018_CE]]"
   - "[[Argument_Kelly_2025_ROE]]"
   - "[[Argument_Cowen_2015_CHESS]]"
+  - "[[Argument_Wiliam_2019_ERE]]"
+  - "[[Argument_Cowen_2019_ERE]]"
 confidence: high
 status: completed
 created: 2026-09-14
@@ -202,3 +205,4 @@ updated: 2026-12-07
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Cowen_2015_CHESS|Cowen et al. (2015, pp. 22–23)]] — 记录英格兰一所高免费校餐比例学校依托巨额学生津贴将 EEF 工具包标为高成本中等影响的一对一辅导转化为高影响核心策略，将 FSM 与非 FSM 学生学业差距缩窄至 5% 以内的地方调适案例。
+> - [[Argument_Wiliam_2019_ERE|Wiliam (2019)]]：引述 [[Argument_Cowen_2019_ERE|Cowen (2019)]] 阐明 2010 年联合政府通过《学生津贴工具包》“核准菜单”缓解“官僚[[Knowledge Questions|知识问题]]”并监督学校资金落实的政治逻辑。

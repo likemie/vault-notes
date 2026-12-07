@@ -6,9 +6,9 @@ aliases:
 summary: "教师在复杂、非线性的教学情境中整合研究证据、伦理标准、教育学原则与实践经验做出决策的核心专业能力，是 EIP 多源整合的枢纽与抵御技术官僚主义去专业化的关键防线。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 105
-related_level: 10
-related_stars: "💎💎💎⭐"
+related_count: 119
+related_level: 11
+related_stars: "💎💎💎⭐⭐"
 related_color: "#ddd6fe"
 tags:
   - professional-judgment
@@ -23,6 +23,7 @@ related_concepts:
   - "[[Empiricism]]"
   - "[[Commensuration]]"
   - "[[Professional Capital]]"
+  - "[[Instructional Design]]"
   - "[[Bildung]]"
   - "[[Alienation]]"
   - "[[Evaluation Research]]"
@@ -31,11 +32,17 @@ related_concepts:
   - "[[Formative Assessment]]"
   - "[[Epistemic Ascent]]"
   - "[[Evaluative Validity]]"
+  - "[[Creativity]]"
+  - "[[Free School Meals]]"
+  - "[[Home Environment]]"
+  - "[[Homework]]"
+  - "[[Teacher as Activator]]"
   - "[[Pragmatic Paradigm]]"
   - "[[Epistemology]]"
   - "[[Hypothesis]]"
   - "[[Problem Solving]]"
-  - "[[Creativity]]"
+  - "[[Evidence-Based Medicine]]"
+  - "[[Teacher-as-Researcher]]"
   - "[[Neoliberalism]]"
   - "[[Governing by Numbers]]"
   - "[[Discourse]]"
@@ -60,8 +67,10 @@ related_concepts:
   - "[[School Inspection]]"
   - "[[Paradigm]]"
   - "[[Didaktik]]"
+  - "[[Operationalization]]"
   - "[[Evidence-Based Education]]"
   - "[[Appropriate Research]]"
+  - "[[Teacher Effects]]"
   - "[[Reliability]]"
   - "[[Critical Pedagogy]]"
   - "[[Ecological Validity]]"
@@ -78,6 +87,7 @@ related_theories:
   - "[[Realist Evaluation]]"
   - "[[Bounded Rationality]]"
   - "[[Governing by Inspection]]"
+  - "[[Behaviorism]]"
 related_methods:
   - "[[Triangulation]]"
   - "[[Effect Size]]"
@@ -86,14 +96,16 @@ related_methods:
   - "[[Inter-Rater Reliability]]"
   - "[[Quantitative Research]]"
   - "[[Meta-analysis]]"
-  - "[[Systematic Review]]"
   - "[[Meta-meta-analysis]]"
+  - "[[Systematic Review]]"
   - "[[In-depth Interview]]"
 related_persons:
   - "[[John Dewey]]"
+  - "[[John Hattie]]"
+  - "[[Andreas Helmke]]"
   - "[[Ivan Snook]]"
   - "[[Charles Taylor]]"
-  - "[[John Hattie]]"
+  - "[[Aristotle]]"
 related_facts:
   - "[[Students and Teachers Accessing Tomorrow]]"
   - "[[Common Core State Standards]]"
@@ -103,6 +115,7 @@ related_facts:
   - "[[The Scott Report]]"
   - "[[Victorian HITS and Literacy Toolkit]]"
   - "[[UNESCO]]"
+  - "[[PISA]]"
   - "[[Social Ventures Australia]]"
 related_arguments:
   - "[[Argument_Nelson_2017_EducRes]]"
@@ -122,6 +135,7 @@ related_arguments:
   - "[[Argument_Rowe_2023_ECNUROE]]"
   - "[[Argument_Verger_2019_Discourse]]"
   - "[[Argument_Steiner-Khamsi_2024_UNESCO]]"
+  - "[[Argument_McKnight_2020_Discourse]]"
   - "[[Argument_Hagevold_Forsstrom_Keles_2026_ERR]]"
   - "[[Argument_Ertl_2006_ORE]]"
 related_instruments:
@@ -173,7 +187,7 @@ updated: 2026-12-07
 
 > [!feature] 专业判断的核心构成维度
 > - **认知与知识维度（Knowing Dimension）** 实践由研究知识提供信息。教师主动获取、理解并批判性评估相关的概率性研究证据，将其作为决策的重要外生知识源。[[Argument_Qvortrup_2019_NordSTEP|(Qvortrup, 2019, p. 6)]]
-> - **方法与执行维度（Doing Dimension）** 基于教育学方法论的明确实践。教师熟练运用教育学原理与教学策略，结合本土学情将外部科研结论能动转化为具体微观教学设计（Spencer et al., 2012）。
+> - **方法与执行维度（Doing Dimension）** 基于教育学方法论的明确实践。教师熟练运用教育学原理与教学策略，结合本土学情将外部科研结论能动转化为具体微观[[Instructional Design|教学设计]]（Spencer et al., 2012）。
 > - **伦理与价值维度（Helping / Ethical Dimension）** 基于伦理标准与全人发展的实践。专业人员在决策时始终关照学生作为人的发展（[[Bildung]]）与公平正义，而非单维追求测试分数。
 > - **反思实践循环（Reflective Practice Dimension）** 涵盖行动中反思（Reflection-in-Action）与行动后反思（Reflection-on-Action），将上述三个维度在具体教学互动与同伴协作中协调融合。
 > - **宏观政策与课程研制维度（Policy & Curriculum Dimension）** 在教育政策与课程标准研制中，专业判断表现为学科专家的公理化演绎推导（Disciplinary Deduction）、一线实践者的可行性物理检验（Feasibility Testing）以及同行学者的审慎共识背书（Peer Consensus）。当经验实证不足以直接生成具体政策细则时，系统应用的专业判断为政策方案提供科学性、可实施性与专业合法性。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, pp. 14–16, 19)]]
@@ -191,7 +205,7 @@ updated: 2026-12-07
 > 3. **宏观课程标准研制中的实证补位与可行性审查** 在美国州[[Common Core State Standards|共同核心标准]]（CCSS）研制中，面对高中数学高阶内容与文本复杂度等缺乏因果实证的领域，起草组依托菲尔·达罗（Phil Daro）、威廉·麦卡勒姆（William McCallum）与贾森·津巴（Jason Zimba）等数学家的学科逻辑演绎确定[[Epistemic Ascent|概念进阶]]，并由全美教师联合会（[[American Federation of Teachers]], AFT）一线教师通过为期 2 天的逐条打印、剪贴并上墙比对进行实际教学可行性检验；最终 29 位跨学科验证委员会成员中有 25 位签名认可，其依据是对起草过程中系统审慎运用专业判断的同行互信，突破了每项标准必须依赖现成 [[Randomised Controlled Trials|RCT]] 数据的限制。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, pp. 14–16, 19)]]
 > 4. **高推论[[Classroom Observation|课堂观察]]中的全局质性综合与算法规避** 在[[Teach Classroom Observation Tool|世界银行课堂观察工具]] Teach（[[Argument_WorldBank_2019_Teach|World Bank Group, 2019]]）中，手册明确禁止通过离散行为指标的机械算术加权平均来推导 1 至 5 分的要素总分；评分者必须行使知情专业判断（Informed Professional Judgment），对照全局质性描述量规，权衡整个 15 分钟教学片段呈现的实质证据。同时，通过“4 天培训 + 现场试评 + 8/10 视频考核通过线”建立严格的观察员校准规程与偏误防御体系，揭示了在高推论教育测量中，专业判断在抵御算法自动化冲击的同时，直接构成了保障深层质性[[Evaluative Validity|评价效度]]与跨文化[[Inter-Rater Reliability|评分者间信度]]的核心枢纽。[[Argument_WorldBank_2019_Teach|(World Bank Group, 2019, pp. 17–19)]]
 > 5. **国家督导审计中践行智慧对制度裂隙的微观缝合** 在[[Swedish Schools Inspectorate|瑞典学校督察局]]的督导规程研制与质量审计闭门研讨中，面对抽象法条引发的技术官僚瘫痪与审计硬真理幻想，资深督导员将其默会经验注入评估指标，受邀学者则立足一线教师生存境遇与课程文本缺陷据理力争；各方通过行使未被官方正式承认的践行智慧（[[Embodied, Inscribed and Enacted Knowledge|enacted knowledge]]）与专业判断，有效缝合了自上而下量规与学校微观现实之间的制度裂隙。[[Argument_Segerholm_Lindgren_Novak_2022_SJER|(Segerholm et al., 2022, pp. 648, 650, 654)]]
-> 6. **英格兰中小学对工具包建议的情境反转与创造性迁移** 在英格兰 12 所学校的教师访谈中，高免费校餐比例学校依托弱势生源专项经费将工具包标为“高成本中等影响”的一对一辅导转化为核心策略，同时因学生缺乏安全家庭环境而审慎对待家庭作业；特殊教育学校教师则将工具包的学生反馈原则迁移至教师课堂录像同行反思。[[Argument_Cowen_2015_CHESS|(Cowen et al., 2015, pp. 19, 22–23)]]
+> 6. **英格兰中小学对工具包建议的情境反转与[[Creativity|创造性]]迁移** 在英格兰 12 所学校的教师访谈中，高[[Free School Meals|免费校餐]]比例学校依托弱势生源专项经费将工具包标为“高成本中等影响”的一对一辅导转化为核心策略，同时因学生缺乏安全[[Home Environment|家庭环境]]而审慎对待[[Homework|家庭作业]]；特殊教育学校教师则将工具包的学生反馈原则迁移至教师课堂录像同行反思。[[Argument_Cowen_2015_CHESS|(Cowen et al., 2015, pp. 19, 22–23)]]
 
 > [!logic-map]- 要素关系
 > ```mermaid
@@ -223,7 +237,7 @@ updated: 2026-12-07
 ---
 
 > [!concept-proposition] 命题一｜研究证据是开放系统中的概率性资源，须经专业判断转化为情境化行动
-> **证据本体与情境转化** 从实在论与复杂系统视角，论证量化统计证据为何不能直接规定微观教学，确立专业判断作为因果机制激活者的中介地位。
+> **证据本体与情境转化** 从实在论与复杂系统视角，论证量化统计证据为何不能直接规定微观教学，确立专业判断作为因果机制[[Teacher as Activator|激活者]]的中介地位。
 
 > [!claim] [[Argument_Wrigley_2018_BERJ\|Wrigley (2018)]]; Pawson (2006)
 > **开放系统与概率性资源定位** 教育实践是由符号、意义、主体能动性与复杂制度脉络构成的开放系统。在开放系统中，干预效果深度依赖具体背景；[[Quantitative Research\|量化研究]]或[[Meta-analysis\|元分析]]提供的平均[[Effect Size\|效应量]]只是概率分布，无法直接推论出特定班级和具体学生的确定性因果结论。依据[[Critical Realism\|批判实在论]]与[[Realist Evaluation\|实在论评估]]，干预成效取决于受试者在特定情境中对资源进行的能动推理；教师必须运用专业判断权衡情境特征，激活有益的因果机制。[[Argument_Wrigley_2018_BERJ\|(Wrigley, 2018, pp. 7, 12, 16)]]
@@ -232,7 +246,7 @@ updated: 2026-12-07
 > **证据作为探究假设与不可约简的价值权衡** 依据[[John Dewey|杜威]]（Dewey, 1929）的[[Pragmatic Paradigm|实用主义]][[Epistemology|认识论]]，实证研究证据绝不为教师提供直接指导课堂操作的行动规则（Rules for Action），而仅仅为明智地解决问题和反思教育目的提供假设（[[Hypothesis|hypotheses]] for Intelligent [[Problem Solving]]）。任何教学决策都内嵌着不可约简的伦理与价值权衡成分（Irreducible Value Component）：教师在采纳高效应量干预时，不仅要评估其经济与精力成本是否匹配收益，更必须权衡该收益是否伴随着不可逆的负面附带损害（例如单纯通过强化测验提分的手段，极易扼杀学生的[[Creativity|创造力]]并损伤同伴交往能力）。因此，研究知识必须与教师的个人信念、专业伦理及现场情境相整合；脱离专业判断的机械技术套用不仅无法实现优质教学，更会直接破坏教育生态。[[Argument_Snook_2009_NZJES|(Snook et al., 2009, pp. 93, 104)]]
 
 > [!claim] Brügelmann
-> **统计均值的举证责任属性与临床决策三要素平衡** 汉斯·布吕格尔曼（Hans Brügelmann）在审读哈蒂二阶元分析时强调，从大样本均值直接推导个案操作禁令在认识论上违背了教育实践的情境特异性。借用安德烈亚斯·赫尔姆克提出的“均值陷阱”概念，布吕格尔曼指出大样本统计成果至多提供一种专业举证参考（Beweislast），即要求教师在选择差异化方案时给出情境化合理解释，绝不能充当剥夺一线教学探索的刚性行政指令。重溯戴维·萨克特（Sackett et al., 2000）关于循证医学的经典原则，现场权衡与决策的主体始终是一线实践者，其临床专业专长（Clinical Expertise）与患者个体价值在地位上与外部科研证据平起平坐。结合劳伦斯·斯滕豪斯（Stenhouse, 1975）的“教师即研究者”构想，教师必须将外部研究假说置于本土复杂课堂中开展反思性检验，培育一线情境下的感知与解读胜任力（Wahrnehmungs- und Deutungskompetenz vor Ort），将微观个案经验确立为裁决宏观理论的终极试金石。[[Argument_Brugelmann_2014_LocalPractice|(Brügelmann, 2014, pp. 40, 45–47)]]
+> **统计均值的举证责任属性与临床决策三要素平衡** 汉斯·布吕格尔曼（Hans Brügelmann）在审读[[John Hattie|哈蒂]][[Meta-meta-analysis|二阶元分析]]时强调，从大样本均值直接推导个案操作禁令在认识论上违背了教育实践的情境特异性。借用[[Andreas Helmke|安德烈亚斯·赫尔姆克]]提出的“均值陷阱”概念，布吕格尔曼指出大样本统计成果至多提供一种专业举证参考（Beweislast），即要求教师在选择差异化方案时给出情境化合理解释，绝不能充当剥夺一线教学探索的刚性行政指令。重溯戴维·萨克特（Sackett et al., 2000）关于[[Evidence-Based Medicine|循证医学]]的经典原则，现场权衡与决策的主体始终是一线实践者，其临床专业专长（Clinical Expertise）与患者个体价值在地位上与外部科研证据平起平坐。结合劳伦斯·斯滕豪斯（Stenhouse, 1975）的“[[Teacher-as-Researcher|教师即研究者]]”构想，教师必须将外部研究假说置于本土复杂课堂中开展反思性检验，培育一线情境下的感知与解读胜任力（Wahrnehmungs- und Deutungskompetenz vor Ort），将微观个案经验确立为裁决宏观理论的终极试金石。[[Argument_Brugelmann_2014_LocalPractice|(Brügelmann, 2014, pp. 40, 45–47)]]
 
 ---
 
@@ -259,6 +273,9 @@ updated: 2026-12-07
 >
 > [!claim] [[Argument_Steiner-Khamsi_2024_UNESCO|Steiner-Khamsi, Faul, et al. (2024)]]
 > **循证医学阶梯迷信对专业判断的侵蚀与复杂系统反思** [[UNESCO|联合国教科文组织]]全球教育[[Research Utilization|研究利用]]报告跨领域梳理公共卫生循证演进指出，早期循证医学过度尊崇以[[Randomised Controlled Trials|随机对照试验]]（RCT）与定量元分析为顶端的因果证据金字塔，直接造成了一线临床医师的专业判断与伦理关怀遭到系统性边缘化，并加剧了对深层健康社会决定因素的漠视。当公共卫生学界在危机应对中反思生物医学局限、转向包容多元经验与一线洞察的复杂系统模型时，教育政策界的部分评级机构与智库近年来却在机械套用已被医学界反思的严苛因果阶梯，将学校制度与课堂生态简化为单一[[Variable|变量]]干预，粗暴排斥教师的专业判断与[[Phronesis|实践智慧]]，加剧了政策规划与教学实际的脱节。[[Argument_Steiner-Khamsi_2024_UNESCO|(Steiner-Khamsi, Faul, et al., 2024, pp. 28–29, 32–33, 38)]]
+>
+> [!claim] [[Argument_McKnight_2020_Discourse|McKnight and Whitburn (2020)]]
+> **脚本化培训与多平台资本主义对民主专业判断的剥夺** 麦克奈特（Lucinda McKnight）与惠特伯恩（Ben Whitburn）指出，[[Visible Learning|可见的学习]]通过元分析提取教师实践智慧并商标化回售，将教师定位为知识匮乏、自主权受限于数据的顺从消费者。其培训体系严格按脚本逐字执行，仅五分之一受训者可通过考核，且明确禁止教师分享个人课堂“战争故事”，由此以外部指令取代了建立在专业专长、自主判断与利他关怀之上的民主专业主义。[[Argument_McKnight_2020_Discourse|(McKnight & Whitburn, 2020, pp. 37–39)]]
 
 ---
 
@@ -266,7 +283,7 @@ updated: 2026-12-07
 > **[[Evidence-Informed Practice|EIP]] 整合机制与专业能动性** 论述在 EIP 与 [[Quality Use of Research Evidence Framework|QURE]] 框架中，专业判断如何统领多源信息，以及严谨证据与严谨判断的共生关系。
 
 > [!claim] [[Argument_Nelson_2017_EducRes|Nelson and Campbell (2017)]]; Campbell (2016); Evers and Kneyber (2015)
-> **四源整合枢纽与翻转系统** 证据知情实践（EIP）定义为专业判断、系统层面数据、课堂数据与研究证据的整合，专业判断是多源信息汇聚与审议的决定性枢纽。成为证据知情既需要严谨的证据，也需要严谨的专业判断过程；翻转系统（Flip the System）运动倡导以教师专业判断引领教育变革、抗衡自上而下的行政技术问责，使证据在教师主动批判、实施与改编的肥沃土壤中发挥效能。该文献同时转述库珀等人（Cooper et al.）针对小学教师开展的大规模调查与深度访谈指出，在日常课堂评估实践中，教师获取评估信息的首要渠道仍然是同行专业网络中的其他一线教师。[[Argument_Nelson_2017_EducRes|(Nelson & Campbell, 2017, pp. 127–130, 132)]]
+> **四源整合枢纽与翻转系统** 证据知情实践（EIP）定义为专业判断、系统层面数据、课堂数据与研究证据的整合，专业判断是多源信息汇聚与审议的决定性枢纽。成为证据知情既需要严谨的证据，也需要严谨的专业判断过程；翻转系统（Flip the System）运动倡导以教师专业判断引领教育变革、抗衡自上而下的行政技术问责，使证据在教师主动批判、实施与改编的肥沃土壤中发挥效能。该文献同时转述库珀等人（Cooper et al.）针对小学教师开展的大规模调查与[[In-depth Interview|深度访谈]]指出，在日常课堂评估实践中，教师获取评估信息的首要渠道仍然是同行专业网络中的其他一线教师。[[Argument_Nelson_2017_EducRes|(Nelson & Campbell, 2017, pp. 127–130, 132)]]
 
 > [!claim] [[Argument_Rickinson_2022_EducRes|Rickinson, Cirkony, et al. (2022)]]; Boaz et al. (2019); Sharples (2013)
 > **跨领域[[Epistemology|认识论]]转向与双核融合** 跨越卫生、社会关照、教育与公共政策四大领域的[[Research Utilization|证据使用]][[Systematic Review|系统综述]]证实，各领域正经历由“证据本位（evidence-based）”向“证据知情（evidence-informed）”的深刻认识论转向（Boaz et al., 2019）。该转向的核心在于确立研究证据对专业知识是支持与补充（complementing）而非替代（replacing）关系。在 QURE 框架中，审慎参与和实施（[[Thoughtful Engagement]] and Implementation）要求教育者打破“证据自行发声”的被动迷思，通过批判研读与集体审议，将来自研究的最佳外生证据与实践者的现场专业判断及默会经验深度融通（Sharples, 2013; Spencer et al., 2012）。[[Argument_Rickinson_2022_EducRes|(Rickinson, Cirkony, et al., 2022, pp. 139–141)]]
@@ -307,7 +324,7 @@ updated: 2026-12-07
 > - **1982 — 技术赤字与反思必要性** Luhmann & Schorr 提出教学系统存在固有的技术赤字（Deficit of Technology），即教育因果链条不可完全预测，要求教师必须具备[[Reflexivity|反思性]]判断力。
 > - **1983 — 反思实践者[[Paradigm|范式]]确立** Schön 提出行动中的反思（Reflection-in-Action），系统确立专业人员应对不确定性情境的非[[Technical Rationality|技术理性]]决策模型。
 > - **1986 — 官方报告对评价复杂性与专业工具缺位的承认** 新西兰议会《[[The Scott Report|斯科特报告]]》虽然原则上赞同能力评估，但审慎承认客观衡量优秀教师教学表现面临极高技术困难，建议在大学设立专门研究机构花费多年攻关工具，警示不可草率推行绩效考核破坏教学专业性。
-> - **2006 — 德国教学论传统与产出标准实施危机** [[Argument_Ertl_2006_ORE|Ertl (2006)]] 考证德国实质教学论（[[Didaktik]]）传统将评价与教学法全权委托给教师专业判断；后 PISA 激进推行可测量的国家教育标准却缺乏微观操作化指南，导致一线教师陷入指导真空，迫使专业判断异化为对商业教科书的被动依附。[[Argument_Ertl_2006_ORE|(Ertl, 2006, pp. 622–624)]]
+> - **2006 — 德国教学论传统与产出标准实施危机** [[Argument_Ertl_2006_ORE|Ertl (2006)]] 考证德国实质教学论（[[Didaktik]]）传统将评价与教学法全权委托给教师专业判断；后 [[PISA]] 激进推行可测量的国家教育标准却缺乏微观[[Operationalization|操作化]]指南，导致一线教师陷入指导真空，迫使专业判断异化为对商业教科书的被动依附。[[Argument_Ertl_2006_ORE|(Ertl, 2006, pp. 622–624)]]
 > - **2009 — [[Pragmatic Paradigm|实用主义]]探究假说论与不可约简的价值权衡** [[Argument_Snook_2009_NZJES|Snook et al. (2009)]] 援引[[John Dewey|杜威]]论断批判[[Meta-meta-analysis|二阶元分析]]的技术主义政策外推，确立实证证据作为“探究假设”而非“行动规则”的[[Epistemology|认识论]]界限，强调教学决策必须依托专业判断权衡干预成本与非认知附带损害（如应试训练扼杀[[Creativity|创造力]]），并批判以[[Performance Pay|绩效工资]]瓦解教研共同体互信的企图（pp. 93, 103–104）。
 > - **2010 — 从有效性向育人目的的价值回归** [[Argument_Biesta_2010_SPE|Biesta (2010)]] 批判[[Evidence-Based Education|证据本位教育]]的技术官僚主义倾向，指出教育实践本质关乎伦理与民主价值，专业判断必须以终极目的为依归。
 > - **2013 — 宏观标准研制中的知识补位与同行互信** [[Argument_McDonnell_2013_AmJE|McDonnell and Weatherford (2013)]] 将专业判断从微观课堂教学扩展至宏观国家课程标准研制，论证在因果实证供给不足时，专业判断充当学科演绎、一线可行性论证与同行互信代理的决定性支柱。
@@ -335,7 +352,7 @@ updated: 2026-12-07
 > > 强循证学者担忧，若过度拔高专业判断而缺乏严谨证据和方法论约束，判断极易沦为捍卫落后教学习惯的主观遮羞布；因此必须维持严谨证据与严谨判断的动态张力。[[Argument_Ross_Morrison_2021_ECNUROE|(Ross & Morrison, 2021, p. 123)]]; [[Argument_Nelson_2017_EducRes|(Nelson & Campbell, 2017, p. 132)]]
 >
 > > [!axis] [[Performance Pay|绩效工资]]与[[Meta-meta-analysis|二阶元分析]]外推对教师专业信任生态的侵蚀
-> > 探讨依据宏观[[Meta-analysis|元分析]][[Effect Size|效应量]]强推教师绩效工资是否合乎教育专业伦理。政策倡导者试图借用“校内教师影响最大”推行绩效考核奖惩；[[Argument_Snook_2009_NZJES|Snook et al. (2009)]] 结合新西兰《[[The Scott Report|斯科特报告]]》的历史教训反驳指出，客观衡量教学极其复杂，缺乏[[Reliability|信度]]的量化考核将同事重构为争夺有限奖金的零和博弈对手，彻底毒化了教师坦诚交流与反思试错的组织土壤，摧毁了维系专业判断所必需的同行信任。
+> > 探讨依据宏观[[Meta-analysis|元分析]][[Effect Size|效应量]]强推教师绩效工资是否合乎教育专业伦理。政策倡导者试图借用“校内[[Teacher Effects|教师影响]]最大”推行绩效考核奖惩；[[Argument_Snook_2009_NZJES|Snook et al. (2009)]] 结合新西兰《[[The Scott Report|斯科特报告]]》的历史教训反驳指出，客观衡量教学极其复杂，缺乏[[Reliability|信度]]的量化考核将同事重构为争夺有限奖金的零和博弈对手，彻底毒化了教师坦诚交流与反思试错的组织土壤，摧毁了维系专业判断所必需的同行信任。
 >
 > > [!axis] 工业核查清单与全景监控 vs 育人现场的复杂关系审议
 > > 探讨将教学比附为外科手术或高山救援、依赖标准化清单与监控软件是否优于教师的现场专业判断。
@@ -392,8 +409,8 @@ updated: 2026-12-07
 > | [[Teacher Professional Agency]] | 概念 | 教师专业能动性是行使反思性专业判断、抵御技术官僚去专业化规训的主体基础。 |
 > | [[Reflexivity]] | 概念 | 专业判断要求超越个人经验直觉与机械依从，在不确定情境中展开反思性批判。 |
 > | [[Professional Capital]] | 概念 | 教师专业资本构成了支撑高水平现场专业判断的个体与集体知识底蕴。 |
-> | [[Phronesis]] | 概念 | 亚里士多德实践智慧，构成了专业判断在育人伦理与现场价值审议中的哲学渊源。 |
-> | [[Didaktik]] | 概念 | 欧陆教学论传统将教学方法与评价完全委托给教师专业判断，与行为主义产出标准形成对照。 |
+> | [[Phronesis]] | 概念 | [[Aristotle\|亚里士多德]]实践智慧，构成了专业判断在育人伦理与现场价值审议中的哲学渊源。 |
+> | [[Didaktik]] | 概念 | 欧陆教学论传统将教学方法与评价完全委托给教师专业判断，与[[Behaviorism\|行为主义]]产出标准形成对照。 |
 > | [[Governing by Numbers]] | 概念 | 数字化量化治理试图以算法与排行榜取代教师专业判断，构成专业性侵蚀的主要机制。 |
 > | [[Cognitive Deskilling]] | 概念 | 剥夺教师在备课与评价中的专业裁量权，易诱发基层教师认知去技能化的职业退化。 |
 > | [[Performativity]] | 概念 | 外部高利害问责迫使教师放弃深层育人专业判断，转而迎合量规展开虚假表演。 |
@@ -432,3 +449,4 @@ updated: 2026-12-07
 > - [[Argument_Steiner-Khamsi_2024_UNESCO|Steiner-Khamsi, Faul, et al. (2024)]] — 跨领域对比公共卫生与教育的政策循证演进，剖析过度套用[[Clinical Trial|临床试验]]与单一[[Variable|变量]]因果阶梯对医师及教师专业判断的边缘化危害，论证实践者专业判断与复杂系统模型在证据转化中的不可替代性。
 > - [[Argument_Brugelmann_2014_LocalPractice|Brügelmann (2014)]] — 重溯循证医学临床专长、最佳证据与患者价值三维对等平衡模型，确立大样本统计指标仅能充当专业举证责任而非一刀切行政禁令，倡导确立教师即研究者与微观个案检验的实践探究主体地位（pp. 40, 45–47）。
 > - [[Argument_Cowen_2015_CHESS|Cowen et al. (2015)]] — 基于英格兰 12 校 22 位教师访谈，论证循证政策无法化约为标准操作指令，依赖教师结合本地校情与因果机制行使专业判断（pp. 10, 18–25, 35–36）。
+> - [[Argument_McKnight_2020_Discourse|McKnight and Whitburn (2020)]] — 揭示 VL 以逐字脚本化培训（禁止分享课堂故事）与多平台资本主义抽离教师智慧，以外部顺从取代民主专业判断（pp. 37–39）。

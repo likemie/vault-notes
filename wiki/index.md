@@ -5447,7 +5447,7 @@ Total entries: **5722**
 > - [[Areopagitica]] — Milton 向英国议会发表的反对出版许可令演说，提出寻求、接收和传递信息的三重权利，成为西方言论自由奠基性文本，Partaken 以其为审查批判的规范性基准
 > - [[BERA-RSA Inquiry into the Role of Research in Teacher Education]] — 由英国教育研究学会（BERA）与英国皇家艺术学会（RSA）于 2013–2014 年联合开展的里程碑式国家调查，正式确立教师研究素养是教师专业效能与自我完善教育系统的核心基石。
 > - [[Founding of Atlantic College]] — 1950年代后期至1962年间在南威尔士形成的国际学校创办事件，以跨国招生、共同服务和宽广课程把战后和解理想转化为制度实验。
-> - [[Hargreaves 1996 TTA Lecture]] — David Hargreaves 在 TTA 年度讲座中将教育研究与医学进行不利比较，标志着英国 EBE 运动的政策起点
+> - [[Hargreaves 1996 TTA Lecture]] — 大卫·哈格里夫斯 1996 年在英国师资培训署年度讲座中将教育与医学对照，批评教育研究与实践脱节并呼吁建立更有成效的研教关联，成为英国循证教育运动的重要政策起点
 > - [[Oxford UIDP Summit 2019]] — 2019 年牛津大学与 UIDP 联合举办的首届产学合作高层峰会，汇集 149 名英国、美国、欧洲及其他地区的大学、企业和政府代表，围绕十大关键议题产出峰会报告 Developing University-Industry Partnerships Fit for the Future
 > - [[PISA Response in England]] — 2010 年英国保守党—自民党联合政府执政后在英格兰呈现的独特政策应对轨迹；时任教育大臣戈夫等政治精英与大众媒体紧密共振，借助“水平下降模板”将英格兰历时平稳的 PISA 排位策略性虚构为国家教育危机，以此绕开民主审议并压制专业异议，强推自由学校、加速公立学校学院化、引入绩效工资与恢复传统学科大纲等激进新自由主义改革。
 > - [[Playing for Success]] — 英国依托足球俱乐部场地设立的学习支持中心项目，结合体育吸引力与课外辅导实践，后续成为教育证据聚合争议中的重要案例
@@ -6650,7 +6650,7 @@ Total entries: **5722**
 
 > [!index-list]- Nordic Journal of Studies in Educational Policy (2)
 > - [[Argument_Knudsen_2017_NordSTEP]] — 围绕 Visible Learning 的跨国特许专营与丹麦本土争议，借助科学技术研究视角审视 John Hattie 的深度论述，剖析其依托商业授权与逐字脚本强制推行教学标准化的机制，揭示其以统计测量者自居规避理论审查、实质推行强固教学模型并获取全球实践数据的多重角色张力。
-> - [[Argument_Qvortrup_2019_NordSTEP]] — VL 支持者立场讨论论文：以解释社群、观察透镜认识论和结构耦合三线论证为 Hattie VL 辩护，提出专业判断为“缺失环节
+> - [[Argument_Qvortrup_2019_NordSTEP]] — 从解释社群、观察位置认识论与系统论结构耦合三条路径为 Hattie 可见的学习辩护，将专业判断确立为教学干预与学习成果之间的缺失环节。
 
 > [!index-list]- Nordic Psychology (1)
 > - [[Argument_Nielsen_2021_NordPsych]] — 系统剖析 John Hattie 在《可见的学习》中自诩客观统计学家而隐匿技术理性与行为主义理论预设，揭示其孤立因果归因、阶级盲视角与叙事性截断值偏误，并对覆盖 92% 样本的五大最重反馈元分析进行逐项文献学细读，指出其将行为强化、教师亲和力与动态测验机械混杂导致的证据失真与新泰勒主义规训本质

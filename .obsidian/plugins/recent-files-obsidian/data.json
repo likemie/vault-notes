@@ -1,6 +1,90 @@
 {
   "recentFiles": [
     {
+      "basename": "Argument_Johnson_2023_CritEduc",
+      "path": "wiki/arguments/journal-articles/Critical Education/Argument_Johnson_2023_CritEduc.md"
+    },
+    {
+      "basename": "Argument_Larsen_2019_EducSci",
+      "path": "wiki/arguments/journal-articles/Education Sciences/Argument_Larsen_2019_EducSci.md"
+    },
+    {
+      "basename": "Argument_Simpson_2017_JEdPolicy",
+      "path": "wiki/arguments/journal-articles/Journal of Education Policy/Argument_Simpson_2017_JEdPolicy.md"
+    },
+    {
+      "basename": "Argument_Zhao_2017_JEC",
+      "path": "wiki/arguments/journal-articles/Journal of Educational Change/Argument_Zhao_2017_JEC.md"
+    },
+    {
+      "basename": "Argument_Nielsen_2021_NordPsych",
+      "path": "wiki/arguments/journal-articles/Nordic Psychology/Argument_Nielsen_2021_NordPsych.md"
+    },
+    {
+      "basename": "Argument_Hattie_2015_SOTLP",
+      "path": "wiki/arguments/journal-articles/Scholarship of Teaching and Learning in Psychology/Argument_Hattie_2015_SOTLP.md"
+    },
+    {
+      "basename": "Argument_Downey_2016_SoE",
+      "path": "wiki/arguments/journal-articles/Sociology of Education/Argument_Downey_2016_SoE.md"
+    },
+    {
+      "basename": "Argument_ONeill_2016_Report",
+      "path": "wiki/arguments/reports-policy-documents/Argument_ONeill_2016_Report.md"
+    },
+    {
+      "basename": "Argument_OConnor_2020_AJLL",
+      "path": "wiki/arguments/journal-articles/Australian Journal of Language and Literacy/Argument_OConnor_2020_AJLL.md"
+    },
+    {
+      "basename": "Argument_Rømer_2018_EPT",
+      "path": "wiki/arguments/journal-articles/Educational Philosophy and Theory/Argument_Rømer_2018_EPT.md"
+    },
+    {
+      "basename": "Argument_Simpson_2019_ERE",
+      "path": "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Simpson_2019_ERE.md"
+    },
+    {
+      "basename": "Argument_Berk_2011_EvalRev",
+      "path": "wiki/arguments/journal-articles/Evaluation Review/Argument_Berk_2011_EvalRev.md"
+    },
+    {
+      "basename": "Argument_Eacott_2019_IJLE",
+      "path": "wiki/arguments/journal-articles/International Journal of Leadership in Education/Argument_Eacott_2019_IJLE.md"
+    },
+    {
+      "basename": "Argument_Keddie_2020_IJLE",
+      "path": "wiki/arguments/journal-articles/International Journal of Leadership in Education/Argument_Keddie_2020_IJLE.md"
+    },
+    {
+      "basename": "Argument_Nielsen_2021_IRTP",
+      "path": "wiki/arguments/journal-articles/International Review of Theoretical Psychologies/Argument_Nielsen_2021_IRTP.md"
+    },
+    {
+      "basename": "Argument_Terhart_2011_JCS",
+      "path": "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Terhart_2011_JCS.md"
+    },
+    {
+      "basename": "Argument_Bergeron_2017_MJE",
+      "path": "wiki/arguments/journal-articles/McGill Journal of Education/Argument_Bergeron_2017_MJE.md"
+    },
+    {
+      "basename": "Argument_Snook_2009_NZJES",
+      "path": "wiki/arguments/journal-articles/New Zealand Journal of Educational Studies/Argument_Snook_2009_NZJES.md"
+    },
+    {
+      "basename": "Argument_Qvortrup_2019_NordSTEP",
+      "path": "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md"
+    },
+    {
+      "basename": "Argument_Eacott_2017_SLM",
+      "path": "wiki/arguments/journal-articles/School Leadership & Management/Argument_Eacott_2017_SLM.md"
+    },
+    {
+      "basename": "Argument_Wecker_2016_ZfE",
+      "path": "wiki/arguments/journal-articles/Zeitschrift für Erziehungswissenschaft/Argument_Wecker_2016_ZfE.md"
+    },
+    {
       "basename": "Argument_McKnight_2020_Discourse",
       "path": "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_McKnight_2020_Discourse.md"
     },
@@ -115,90 +199,6 @@
     {
       "basename": "Argument_Rizvi_Lingard_2009_OECDEducationPolicy",
       "path": "wiki/arguments/books/Cowen(Ed.)_2009_Springer/Argument_Rizvi_Lingard_2009_OECDEducationPolicy.md"
-    },
-    {
-      "basename": "Confirmatory Factor Analysis",
-      "path": "wiki/methods/quantitative/Confirmatory Factor Analysis.md"
-    },
-    {
-      "basename": "Confidence Interval",
-      "path": "wiki/methods/quantitative/Confidence Interval.md"
-    },
-    {
-      "basename": "Composite Reliability",
-      "path": "wiki/methods/quantitative/Composite Reliability.md"
-    },
-    {
-      "basename": "Complier Average Causal Effect",
-      "path": "wiki/methods/quantitative/Complier Average Causal Effect.md"
-    },
-    {
-      "basename": "Common Language Effect Size",
-      "path": "wiki/methods/quantitative/Common Language Effect Size.md"
-    },
-    {
-      "basename": "Combinatorial Novelty Measurement",
-      "path": "wiki/methods/quantitative/Combinatorial Novelty Measurement.md"
-    },
-    {
-      "basename": "Collective Credit Allocation Algorithm",
-      "path": "wiki/methods/quantitative/Collective Credit Allocation Algorithm.md"
-    },
-    {
-      "basename": "Cluster Randomized Trials",
-      "path": "wiki/methods/quantitative/Cluster Randomized Trials.md"
-    },
-    {
-      "basename": "Clique Percolation Method",
-      "path": "wiki/methods/quantitative/Clique Percolation Method.md"
-    },
-    {
-      "basename": "Cochran's Q Test",
-      "path": "wiki/methods/quantitative/Cochran's Q Test.md"
-    },
-    {
-      "basename": "Co-relational Study",
-      "path": "wiki/methods/quantitative/Co-relational Study.md"
-    },
-    {
-      "basename": "Cohort Study",
-      "path": "wiki/methods/quantitative/Cohort Study.md"
-    },
-    {
-      "basename": "Content Validity Index",
-      "path": "wiki/methods/quantitative/Content Validity Index.md"
-    },
-    {
-      "basename": "Combined Weighting AHP-EWM",
-      "path": "wiki/methods/quantitative/Combined Weighting AHP-EWM.md"
-    },
-    {
-      "basename": "Contemporary h-Index",
-      "path": "wiki/methods/quantitative/Contemporary h-Index.md"
-    },
-    {
-      "basename": "03-outline",
-      "path": "output/制度适配如何塑造教育科技人才/03-outline.md"
-    },
-    {
-      "basename": "Argument_Hofinghoff_Oliveira_2026_JRMA",
-      "path": "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md"
-    },
-    {
-      "basename": "PISA",
-      "path": "wiki/facts/global/PISA.md"
-    },
-    {
-      "basename": "Education Endowment Foundation",
-      "path": "wiki/facts/uk/Education Endowment Foundation.md"
-    },
-    {
-      "basename": "Argument_Ball_2008_SR",
-      "path": "wiki/arguments/journal-articles/The Sociological Review/Argument_Ball_2008_SR.md"
-    },
-    {
-      "basename": "Argument_Ross_Morrison_2021_ECNUROE",
-      "path": "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Ross_Morrison_2021_ECNUROE.md"
     }
   ],
   "omittedPaths": [],

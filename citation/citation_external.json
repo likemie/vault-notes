@@ -521,6 +521,8 @@
     "Albats et al., 2018": "Albats et al., 2018",
     "Albergaria-Almeida (2011)": "Albergaria-Almeida, 2011",
     "Albergaria-Almeida, 2011": "Albergaria-Almeida, 2011",
+    "Albert Bandura (1977)": "Albert Bandura, 1977",
+    "Albert Bandura, 1977": "Albert Bandura, 1977",
     "Albert Hirschman (1958)": "Albert Hirschman, 1958",
     "Albert Hirschman, 1958": "Albert Hirschman, 1958",
     "Albert Motivans (2006)": "Albert Motivans, 2006",
@@ -2976,6 +2978,8 @@
     "Bisra et al., 2018": "Bisra et al., 2018",
     "Bittinger (1968)": "Bittinger, 1968",
     "Bittinger, 1968": "Bittinger, 1968",
+    "Bjerre et al. (2017)": "Bjerre et al., 2017",
+    "Bjerre et al., 2017": "Bjerre et al., 2017",
     "Bjork et al. (2013)": "Bjork et al., 2013",
     "Bjork et al., 2013": "Bjork et al., 2013",
     "Bjørgen (2000)": "Bjørgen, 2000",
@@ -7362,6 +7366,8 @@
     "Don et al., 2020": "Don et al., 2020",
     "Donahue (2011)": "Donahue, 2011",
     "Donahue, 2011": "Donahue, 2011",
+    "Donald A. Schön (1983)": "Donald A. Schön, 1983",
+    "Donald A. Schön, 1983": "Donald A. Schön, 1983",
     "Donald Cruickshank (1985)": "Donald Cruickshank, 1985",
     "Donald Cruickshank, 1985": "Donald Cruickshank, 1985",
     "Donald E. Stokes (1997)": "Donald E. Stokes, 1997",
@@ -9144,7 +9150,9 @@
     "Fodor (1983)": "Fodor, 1983",
     "Fodor, 1983": "Fodor, 1983",
     "Foerster (1981)": "Foerster, 1981",
+    "Foerster (1984)": "Foerster, 1984",
     "Foerster, 1981": "Foerster, 1981",
+    "Foerster, 1984": "Foerster, 1984",
     "Fogarty (2014)": "Fogarty, 2014",
     "Fogarty, 2014": "Fogarty, 2014",
     "Fogelman (1978)": "Fogelman, 1978",
@@ -12066,6 +12074,8 @@
     "Heinrich & Streblow, 2019": "Heinrich & Streblow, 2019",
     "Heintz (2010)": "Heintz, 2010",
     "Heintz, 2010": "Heintz, 2010",
+    "Heinz von Foerster (1984)": "Heinz von Foerster, 1984",
+    "Heinz von Foerster, 1984": "Heinz von Foerster, 1984",
     "Heinze & Fuchs (2022)": "Heinze & Fuchs, 2022",
     "Heinze & Fuchs, 2022": "Heinze & Fuchs, 2022",
     "Heinze et al. (2007)": "Heinze et al., 2007",
@@ -14368,8 +14378,10 @@
     "Karl Pearson, 1904": "Karl Pearson, 1904",
     "Karl Popper (1945)": "Karl Popper, 1945",
     "Karl Popper (1965)": "Karl Popper, 1965",
+    "Karl Popper (1968)": "Karl Popper, 1968",
     "Karl Popper, 1945": "Karl Popper, 1945",
     "Karl Popper, 1965": "Karl Popper, 1965",
+    "Karl Popper, 1968": "Karl Popper, 1968",
     "Karlsson & Ryttberg (2016)": "Karlsson & Ryttberg, 2016",
     "Karlsson & Ryttberg, 2016": "Karlsson & Ryttberg, 2016",
     "Karmel et al. (1973)": "Karmel et al., 1973",
@@ -17321,10 +17333,11 @@
     "Luftig (2003)": "Luftig, 2003",
     "Luftig, 2003": "Luftig, 2003",
     "Luhmann & Schorr (1979)": "Luhmann & Schorr, 1979",
-    "Luhmann & Schorr (1982)": "Luhmann & Schorr, 1982",
+    "Luhmann & Schorr (1982a)": "Luhmann & Schorr, 1982a",
+    "Luhmann & Schorr (1982b)": "Luhmann & Schorr, 1982b",
     "Luhmann & Schorr, 1979": "Luhmann & Schorr, 1979",
-    "Luhmann & Schorr, 1982": "Luhmann & Schorr, 1982",
-    "Luhmann & Schorr, 1982a": "Luhmann & Schorr, 1982",
+    "Luhmann & Schorr, 1982a": "Luhmann & Schorr, 1982a",
+    "Luhmann & Schorr, 1982b": "Luhmann & Schorr, 1982b",
     "Luhmann (1984)": "Luhmann, 1984",
     "Luhmann (1990)": "Luhmann, 1990",
     "Luhmann (1995)": "Luhmann, 1995",
@@ -18775,13 +18788,11 @@
     "Merton (1948)": "Merton, 1948",
     "Merton (1949)": "Merton, 1949",
     "Merton (1968)": "Merton, 1968",
-    "Merton (1982)": "Merton, 1982",
     "Merton et al. (1956)": "Merton et al., 1956",
     "Merton et al., 1956": "Merton et al., 1956",
     "Merton, 1948": "Merton, 1948",
     "Merton, 1949": "Merton, 1949",
     "Merton, 1968": "Merton, 1968",
-    "Merton, 1982": "Merton, 1982",
     "Mesch (1986)": "Mesch, 1986",
     "Mesch (1988)": "Mesch, 1988",
     "Mesch, 1986": "Mesch, 1986",
@@ -20248,6 +20259,8 @@
     "Nightingale & Scott, 2007": "Nightingale & Scott, 2007",
     "Nijstad et al. (2010)": "Nijstad et al., 2010",
     "Nijstad et al., 2010": "Nijstad et al., 2010",
+    "Niklas Luhmann (1997)": "Niklas Luhmann, 1997",
+    "Niklas Luhmann, 1997": "Niklas Luhmann, 1997",
     "Nikolaidis (2021)": "Nikolaidis, 2021",
     "Nikolaidis, 2021": "Nikolaidis, 2021",
     "Nikolaos Zahariadis (2003)": "Nikolaos Zahariadis, 2003",
@@ -20787,6 +20800,8 @@
     "Olasen, 2020": "Olasen, 2020",
     "Oldroyd (1986)": "Oldroyd, 1986",
     "Oldroyd, 1986": "Oldroyd, 1986",
+    "Ole Thyssen (2012)": "Ole Thyssen, 2012",
+    "Ole Thyssen, 2012": "Ole Thyssen, 2012",
     "Olechnicka et al. (2019)": "Olechnicka et al., 2019",
     "Olechnicka et al., 2019": "Olechnicka et al., 2019",
     "Olesen (2000)": "Olesen, 2000",
@@ -22468,6 +22483,8 @@
     "Quintana et al., 2004": "Quintana et al., 2004",
     "Quílez-Robres et al. (2021)": "Quílez-Robres et al., 2021",
     "Quílez-Robres et al., 2021": "Quílez-Robres et al., 2021",
+    "Qvortrup (2013)": "Qvortrup, 2013",
+    "Qvortrup, 2013": "Qvortrup, 2013",
     "R Core Team (2018)": "R Core Team, 2018",
     "R Core Team, 2018": "R Core Team, 2018",
     "R. A. W. Rhodes (1996)": "R. A. W. Rhodes, 1996",
@@ -23203,8 +23220,10 @@
     "Robert J. Gordon, 2016": "Robert J. Gordon, 2016",
     "Robert K. Merton (1968)": "Robert K. Merton, 1968",
     "Robert K. Merton (1972)": "Robert K. Merton, 1972",
+    "Robert K. Merton (1982)": "Robert K. Merton, 1982",
     "Robert K. Merton, 1968": "Robert K. Merton, 1968",
     "Robert K. Merton, 1972": "Robert K. Merton, 1972",
+    "Robert K. Merton, 1982": "Robert K. Merton, 1982",
     "Robert L. Gilmore (1964)": "Robert L. Gilmore, 1964",
     "Robert L. Gilmore, 1964": "Robert L. Gilmore, 1964",
     "Robert Lieberman (2006)": "Robert Lieberman, 2006",
@@ -23292,6 +23311,8 @@
     "Robertson, 2014": "Robertson, 2014",
     "Robertson, 2023": "Robertson, 2023",
     "Robin (2006)": "Robin, 2006",
+    "Robin Alexander (2011)": "Robin Alexander, 2011",
+    "Robin Alexander, 2011": "Robin Alexander, 2011",
     "Robin Peddie (2003)": "Robin Peddie, 2003",
     "Robin Peddie, 2003": "Robin Peddie, 2003",
     "Robin, 2006": "Robin, 2006",
@@ -25490,10 +25511,8 @@
     "Simpkins, 2009": "Simpkins, 2009",
     "Simpson & Tuson (2003)": "Simpson & Tuson, 2003",
     "Simpson & Tuson, 2003": "Simpson & Tuson, 2003",
-    "Simpson (2018)": "Simpson, 2018",
     "Simpson (2019)": "Simpson, 2019",
     "Simpson (2021)": "Simpson, 2021",
-    "Simpson, 2018": "Simpson, 2018",
     "Simpson, 2019": "Simpson, 2019",
     "Simpson, 2019a": "Simpson, 2019",
     "Simpson, 2021": "Simpson, 2021",
@@ -26311,7 +26330,9 @@
     "Steedman, 2001": "Steedman, 2001",
     "Steel (2007)": "Steel, 2007",
     "Steel, 2007": "Steel, 2007",
+    "Steen Nepper Larsen (2015)": "Steen Nepper Larsen, 2015",
     "Steen Nepper Larsen (2019)": "Steen Nepper Larsen, 2019",
+    "Steen Nepper Larsen, 2015": "Steen Nepper Larsen, 2015",
     "Steen Nepper Larsen, 2019": "Steen Nepper Larsen, 2019",
     "Steenbergen-Hu & Cooper (1991)": "Steenbergen-Hu & Cooper, 1991",
     "Steenbergen-Hu & Cooper (2013)": "Steenbergen-Hu & Cooper, 2013",
@@ -31266,8 +31287,6 @@
     "德里瓦斯等, 2017": "德里瓦斯等, 2017",
     "思想先声 (1925)": "思想先声, 1925",
     "思想先声, 1925": "思想先声, 1925",
-    "思想实验与防御策略分析 (2019)": "思想实验与防御策略分析, 2019",
-    "思想实验与防御策略分析, 2019": "思想实验与防御策略分析, 2019",
     "恩克鲁玛 (1965)": "恩克鲁玛, 1965",
     "恩克鲁玛, 1965": "恩克鲁玛, 1965",
     "情报 (2006)": "情报, 2006",
@@ -35463,6 +35482,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Thinking Skills and Creativity/Argument_Park_2026_TSC.md"
+      ],
+      "title": ""
+    },
+    "Albert Bandura, 1977": {
+      "aliases": [
+        "Albert Bandura, 1977",
+        "Albert Bandura (1977)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Albert Bandura, 1977"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md"
       ],
       "title": ""
     },
@@ -51376,8 +51410,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/concepts/research-methodology/Critique of Effect Size.md",
-        "wiki/persons/uk/Adrian Simpson.md"
+        "wiki/concepts/research-methodology/Critique of Effect Size.md"
       ],
       "title": ""
     },
@@ -53655,6 +53688,21 @@
         "wiki/arguments/journal-articles/Review of Educational Research/Argument_Lazonder_2016_RER.md"
       ],
       "title": "A review of discovery"
+    },
+    "Bjerre et al., 2017": {
+      "aliases": [
+        "Bjerre et al., 2017",
+        "Bjerre et al. (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Bjerre et al., 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md"
+      ],
+      "title": ""
     },
     "Bjork et al., 2013": {
       "aliases": [
@@ -85953,6 +86001,21 @@
       "seen_in": [],
       "title": "Neuropsychological instruction  A process related approach in early reading skill development"
     },
+    "Donald A. Schön, 1983": {
+      "aliases": [
+        "Donald A. Schön, 1983",
+        "Donald A. Schön (1983)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Donald A. Schön, 1983"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md"
+      ],
+      "title": ""
+    },
     "Donald Cruickshank, 1985": {
       "aliases": [
         "Donald Cruickshank, 1985",
@@ -98023,6 +98086,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Hammermeister_2002_Cambridge/Argument_Hammermeister_2002_Cambridge_Ch02.md",
+        "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md",
         "wiki/concepts/instruction-pedagogy/Critiques of Visible Learning.md"
       ],
       "title": ""
@@ -99082,6 +99146,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/educational-philosophy/Blind Spot in Observation.md"
+      ],
+      "title": ""
+    },
+    "Foerster, 1984": {
+      "aliases": [
+        "Foerster, 1984",
+        "Foerster (1984)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Foerster, 1984"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md"
       ],
       "title": ""
     },
@@ -109516,7 +109595,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md",
+        "wiki/persons/uk/Stephen Gorard.md"
       ],
       "title": "Overcoming disadvantage in education"
     },
@@ -117564,6 +117644,7 @@
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md",
         "wiki/arguments/journal-articles/Educational Research/Argument_Nelson_2017_EducRes.md",
         "wiki/concepts/educational-policy-reform/Evidence-Informed Practice.md",
+        "wiki/facts/uk/Hargreaves 1996 TTA Lecture.md",
         "wiki/theories/educational-policy-reform/Research Utilization Models.md"
       ],
       "title": "Teaching as a research-based profession: Possibilities and prospects"
@@ -118994,6 +119075,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md",
         "wiki/arguments/journal-articles/Nordic Psychology/Argument_Nielsen_2021_NordPsych.md",
         "wiki/arguments/journal-articles/Paideia/Argument_Qvortrup_2015_Paideia.md",
         "wiki/concepts/learning-science-cognitive-science/Working Memory.md",
@@ -120746,6 +120828,21 @@
       ],
       "title": ""
     },
+    "Heinz von Foerster, 1984": {
+      "aliases": [
+        "Heinz von Foerster, 1984",
+        "Heinz von Foerster (1984)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Heinz von Foerster, 1984"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md"
+      ],
+      "title": ""
+    },
     "Heinze & Fuchs, 2022": {
       "aliases": [
         "Heinze & Fuchs, 2022",
@@ -122408,8 +122505,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/concepts/research-methodology/Critique of Effect Size.md",
-        "wiki/persons/uk/Adrian Simpson.md"
+        "wiki/concepts/research-methodology/Critique of Effect Size.md"
       ],
       "title": ""
     },
@@ -137472,6 +137568,21 @@
       ],
       "title": ""
     },
+    "Karl Popper, 1968": {
+      "aliases": [
+        "Karl Popper, 1968",
+        "Karl Popper (1968)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Karl Popper, 1968"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md"
+      ],
+      "title": ""
+    },
     "Karlsson & Ryttberg, 2016": {
       "aliases": [
         "Karlsson & Ryttberg, 2016",
@@ -149643,6 +149754,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md",
+        "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md",
         "wiki/concepts/educational-philosophy/Research Cage.md"
       ],
       "title": "Know thy impact—Blind spots in John Hattie’s evidence credo"
@@ -156069,8 +156181,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/concepts/research-methodology/Critique of Effect Size.md",
-        "wiki/persons/uk/Adrian Simpson.md"
+        "wiki/concepts/research-methodology/Critique of Effect Size.md"
       ],
       "title": ""
     },
@@ -158904,10 +159015,10 @@
       ],
       "title": ""
     },
-    "Luhmann & Schorr, 1982": {
+    "Luhmann & Schorr, 1982a": {
       "aliases": [
-        "Luhmann & Schorr, 1982",
-        "Luhmann & Schorr (1982)"
+        "Luhmann & Schorr, 1982a",
+        "Luhmann & Schorr (1982a)"
       ],
       "doi": "",
       "identity_keys": [
@@ -158917,6 +159028,21 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md",
         "wiki/concepts/educational-philosophy/Structural Coupling.md"
+      ],
+      "title": ""
+    },
+    "Luhmann & Schorr, 1982b": {
+      "aliases": [
+        "Luhmann & Schorr, 1982b",
+        "Luhmann & Schorr (1982b)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Luhmann & Schorr, 1982b"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md"
       ],
       "title": ""
     },
@@ -158947,6 +159073,7 @@
       "isbn": "978-0-231-06757-7",
       "seen_in": [
         "wiki/arguments/journal-articles/Global Education Outlook/Argument_Xie_Li_Huang_2021_GEO.md",
+        "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md",
         "wiki/concepts/comparative-education/PISA Shock.md",
         "wiki/persons/germany/Niklas Luhmann.md",
         "wiki/theories/comparative-education/Three-Level Mechanism Model of PISA's Impact on Education Policy.md"
@@ -158979,6 +159106,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md",
         "wiki/concepts/educational-philosophy/Blind Spot in Observation.md",
         "wiki/concepts/educational-philosophy/Structural Coupling.md",
         "wiki/concepts/instruction-pedagogy/Critiques of Visible Learning.md",
@@ -169493,21 +169621,6 @@
         "wiki/concepts/science-policy/Peer Effects in Science.md"
       ],
       "title": "The Matthew Effect in Science"
-    },
-    "Merton, 1982": {
-      "aliases": [
-        "Merton, 1982",
-        "Merton (1982)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Merton, 1982"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md"
-      ],
-      "title": ""
     },
     "Mesch, 1986": {
       "aliases": [
@@ -180309,6 +180422,21 @@
       ],
       "title": ""
     },
+    "Niklas Luhmann, 1997": {
+      "aliases": [
+        "Niklas Luhmann, 1997",
+        "Niklas Luhmann (1997)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Niklas Luhmann, 1997"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md"
+      ],
+      "title": ""
+    },
     "Nikolaidis, 2021": {
       "aliases": [
         "Nikolaidis, 2021",
@@ -184342,6 +184470,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/persons/france/Auguste Comte.md"
+      ],
+      "title": ""
+    },
+    "Ole Thyssen, 2012": {
+      "aliases": [
+        "Ole Thyssen, 2012",
+        "Ole Thyssen (2012)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Ole Thyssen, 2012"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md"
       ],
       "title": ""
     },
@@ -196756,6 +196899,21 @@
       "seen_in": [],
       "title": "Motivational, Emotional, and Social Factors Explain Academic Achievement in Children Aged 6–12 Years: A Meta-Analysis."
     },
+    "Qvortrup, 2013": {
+      "aliases": [
+        "Qvortrup, 2013",
+        "Qvortrup (2013)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Qvortrup, 2013"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md"
+      ],
+      "title": ""
+    },
     "R Core Team, 2018": {
       "aliases": [
         "R Core Team, 2018",
@@ -202172,6 +202330,21 @@
       ],
       "title": ""
     },
+    "Robert K. Merton, 1982": {
+      "aliases": [
+        "Robert K. Merton, 1982",
+        "Robert K. Merton (1982)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Robert K. Merton, 1982"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md"
+      ],
+      "title": ""
+    },
     "Robert L. Gilmore, 1964": {
       "aliases": [
         "Robert L. Gilmore, 1964",
@@ -202815,6 +202988,21 @@
       ],
       "title": ""
     },
+    "Robin Alexander, 2011": {
+      "aliases": [
+        "Robin Alexander, 2011",
+        "Robin Alexander (2011)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Robin Alexander, 2011"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md"
+      ],
+      "title": ""
+    },
     "Robin Peddie, 2003": {
       "aliases": [
         "Robin Peddie, 2003",
@@ -203048,7 +203236,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch17.md",
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md",
+        "wiki/persons/us/Gene Glass.md"
       ],
       "title": "An interview with Gene V. Glass"
     },
@@ -213868,7 +214057,6 @@
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18.md",
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Meyer_2014_InterpretingData.md",
-        "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md",
         "wiki/arguments/journal-articles/Nordic Psychology/Argument_Nielsen_2021_NordPsych.md",
         "wiki/concepts/educational-philosophy/Positivism.md",
         "wiki/concepts/educational-philosophy/Technical Rationality.md",
@@ -219064,21 +219252,6 @@
       ],
       "title": ""
     },
-    "Simpson, 2018": {
-      "aliases": [
-        "Simpson, 2018",
-        "Simpson (2018)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Simpson, 2018"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/persons/uk/Adrian Simpson.md"
-      ],
-      "title": ""
-    },
     "Simpson, 2019": {
       "aliases": [
         "Simpson, 2019",
@@ -219105,7 +219278,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Researcher/Argument_Kraft_2023_ER.md"
+        "wiki/arguments/journal-articles/Educational Researcher/Argument_Kraft_2023_ER.md",
+        "wiki/persons/uk/Adrian Simpson.md"
       ],
       "title": ""
     },
@@ -224954,6 +225128,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "The nature of procrastination: a meta-analytic and theoretical review of quintessential self-regulatory failure."
+    },
+    "Steen Nepper Larsen, 2015": {
+      "aliases": [
+        "Steen Nepper Larsen, 2015",
+        "Steen Nepper Larsen (2015)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Steen Nepper Larsen, 2015"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md"
+      ],
+      "title": ""
     },
     "Steen Nepper Larsen, 2019": {
       "aliases": [
@@ -260742,21 +260931,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/facts/switzerland/Founding of the International Baccalaureate.md"
-      ],
-      "title": ""
-    },
-    "思想实验与防御策略分析, 2019": {
-      "aliases": [
-        "思想实验与防御策略分析, 2019",
-        "思想实验与防御策略分析 (2019)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "思想实验与防御策略分析, 2019"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/persons/uk/Adrian Simpson.md"
       ],
       "title": ""
     },

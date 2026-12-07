@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: new-zealand
 person_region: "new-zealand"
-person_related_count: 223
+person_related_count: 228
 person_related_level: 22
 person_related_stars: "💎💎💎💎💎💎💎⭐"
 person_related_color: "#fef3c7"
@@ -61,6 +61,14 @@ related_concepts:
   - "[[Theoretical Standpoint]]"
   - "[[Problem Solving]]"
   - "[[Causality]]"
+  - "[[Reliability]]"
+  - "[[Neoliberalism]]"
+  - "[[Hypothesis]]"
+  - "[[Critical Thinking]]"
+  - "[[Blind Spot in Observation]]"
+  - "[[Pragmatic Paradigm]]"
+  - "[[Reform Pedagogy]]"
+  - "[[Variable]]"
   - "[[Direct Instruction]]"
   - "[[Mastery Learning]]"
   - "[[Effective Teaching]]"
@@ -71,14 +79,6 @@ related_concepts:
   - "[[Governing by Numbers]]"
   - "[[Output-Oriented Governance]]"
   - "[[Technical Rationality]]"
-  - "[[Reliability]]"
-  - "[[Neoliberalism]]"
-  - "[[Hypothesis]]"
-  - "[[Critical Thinking]]"
-  - "[[Blind Spot in Observation]]"
-  - "[[Pragmatic Paradigm]]"
-  - "[[Reform Pedagogy]]"
-  - "[[Variable]]"
   - "[[Automated Data Extraction]]"
   - "[[Inductive Teaching]]"
   - "[[Cult of the Guru]]"
@@ -112,6 +112,7 @@ related_concepts:
   - "[[Didactic Analysis]]"
   - "[[Democratic Education]]"
   - "[[Dependent Variable]]"
+  - "[[Discourse]]"
   - "[[Cargo Cult Science]]"
   - "[[Research Utilization]]"
   - "[[Third Voice]]"
@@ -121,9 +122,9 @@ related_concepts:
 related_theories:
   - "[[Walberg's Educational Productivity Model]]"
   - "[[Knowledge Building Theory]]"
+  - "[[Stability vs. Variability Dilemma]]"
   - "[[Radical Constructivism]]"
   - "[[Legitimation Crisis]]"
-  - "[[Stability vs. Variability Dilemma]]"
   - "[[Knowledge Integration]]"
   - "[[Phenomenology]]"
   - "[[Critical Theory]]"
@@ -139,6 +140,7 @@ related_methods:
   - "[[Common Language Effect Size]]"
   - "[[In-depth Interview]]"
   - "[[Practitioner Enquiry]]"
+  - "[[Case Study]]"
   - "[[Fixed-Effect Model]]"
   - "[[Standard Error]]"
   - "[[Random-Effects Model]]"
@@ -153,9 +155,9 @@ related_methods:
   - "[[Transcription in Qualitative Research]]"
 related_persons:
   - "[[Gerald Grace]]"
-  - "[[Niklas Luhmann]]"
   - "[[Christof Wecker]]"
   - "[[Ewald Terhart]]"
+  - "[[Niklas Luhmann]]"
   - "[[Herbert Walberg]]"
   - "[[John Biggs]]"
   - "[[Thomas Nordahl]]"
@@ -193,6 +195,8 @@ related_arguments:
   - "[[Argument_Hattie_2015_Paideia]]"
   - "[[Argument_Blass_2020_JESP]]"
   - "[[Argument_McKnight_2020_Discourse]]"
+  - "[[Argument_Wecker_2016_ZfE]]"
+  - "[[Argument_Bergeron_2017_MJE]]"
   - "[[Argument_Bainbridge_2022_ROE]]"
   - "[[Argument_Nordahl_2015_Paideia]]"
   - "[[Argument_Hansen_2015_Paideia]]"
@@ -204,8 +208,7 @@ related_arguments:
   - "[[Argument_Golovchin_2019_ESC]]"
   - "[[Argument_Nielsen_2021_IRTP]]"
   - "[[Argument_Kelly_2025_ROE]]"
-  - "[[Argument_Wecker_2016_ZfE]]"
-  - "[[Argument_Bergeron_2017_MJE]]"
+  - "[[Argument_Handley_2021_JFDL]]"
   - "[[Argument_Snook_2010_NZJES]]"
   - "[[Argument_Allerup_2015_Paideia]]"
   - "[[Argument_OConnor_2020_AJLL]]"
@@ -230,6 +233,7 @@ related_arguments:
   - "[[Argument_Demantowsky_Waldis_2014_HistoryEducation]]"
   - "[[Argument_Pant_2014_VisibleEvidence]]"
   - "[[Argument_Nielsen_2021_NordPsych]]"
+  - "[[Argument_Lilley_2022_TeacherExpertise]]"
   - "[[Argument_Hagevold_Forsstrom_Keles_2026_ERR]]"
   - "[[Argument_Hattie_2017_SLM]]"
 related_facts:
@@ -241,13 +245,14 @@ related_facts:
   - "[[New Zealand National Standards]]"
   - "[[German Translation of Visible Learning]]"
   - "[[Education Endowment Foundation]]"
+  - "[[Pearson Inc]]"
   - "[[Danish Public School Reform]]"
   - "[[Department for Education]]"
   - "[[EEF Teaching and Learning Toolkit]]"
   - "[[No Child Left Behind Act 2001]]"
   - "[[Victorian HITS and Literacy Toolkit]]"
-  - "[[Visible Learning Branding and Global Influences]]"
   - "[[Dimensions]]"
+  - "[[Visible Learning Branding and Global Influences]]"
   - "[[COACTIV]]"
   - "[[OECD]]"
 related_instruments:
@@ -296,7 +301,7 @@ updated: 2026-12-07
 >
 > - **2013–2014** 出任 1600 万澳元澳大利亚科学学习研究中心副主任；获任命为澳大利亚教学与[[School Leadership|学校领导力]]研究院（[[Australian Institute for Teaching and School Leadership|AITSL]]）董事会主席，其工作全面嵌入国家教师与校长专业标准。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, p. 50)]] 2013 年 3 月与 4 月 17 日赴德国奥尔登堡大学作专题演讲并出席德文版《[[German Translation of Visible Learning|让学习可见]]》发布会，引发德、奥、瑞三国主流媒体广泛报道，该译本短暂跻身德国非虚构畅销榜前 20 名并迅速录得五位数销量；译校期间哈蒂与译者协作重新校正全书全部[[Common Language Effect Size|通用语言效应量]]（CLE）数值，并在 2013 年 7 月布里斯班首届国际可见学习大会上预告 2015 年将数据库扩充至逾 1,000 项元分析，同时回应德国学界关于男女学业差异、[[Class Size|班级规模]]减至 15 人未见显著增效及学校结构效应区域修正的质询。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, pp. 122–123, fn. 5)]]; [[Argument_Beywl_Zierer_2014_TranslationAndRevision|(Beywl & Zierer, 2014, pp. 147–148, 156–157)]]
 >
-> - **2015** 推出 [[Visible Classroom]] 应用，由英国[[Education Endowment Foundation|教育捐赠基金会]]（Education Endowment Foundation，EEF）资助 36 万英镑试点；培生集团发布其思想领导力文章，连接学术与商业跨国网络；[[Danish Public School Reform|丹麦公立学校改革]]引发《可见的学习》本土化激烈争辩。[[Argument_Fredens_2015_Paideia|(Fredens, 2015)]]
+> - **2015** 推出 [[Visible Classroom]] 应用，由英国[[Education Endowment Foundation|教育捐赠基金会]]（Education Endowment Foundation，EEF）资助 36 万英镑试点；[[Pearson Inc|培生集团]]发布其思想领导力文章，连接学术与商业跨国网络；[[Danish Public School Reform|丹麦公立学校改革]]引发《可见的学习》本土化激烈争辩。[[Argument_Fredens_2015_Paideia|(Fredens, 2015)]]
 >
 > - **2016–2023** [[Department for Education|英国教育部]] Coldwell et al. 报告将其列为官方认可证据来源；接受丹麦学者克努森（[[Argument_Knudsen_2017_NordSTEP|Knudsen, 2017]]）跨国质询，坦承自居统计测量人员以规避理论审查的说辞，明确指出“理论主导并统治证据解释”，揭示其每年为特许运营商 Cognition Education 提供 30 天差旅以换取 23 国数万名一线师生实践数据独家分析权的商业反哺治理机制，并以班级规模[[Determinism|决定论]]作为可见学习模型的波普尔式[[Falsification|证伪]]判据；出任澳大利亚[[Educational Brokerage Agency|证据中介机构]][[Evidence for Learning]]（E4L）学校专家咨询委员会（Schools Expert Reference Council）主席，为澳大利亚版《[[EEF Teaching and Learning Toolkit|教学与学习工具包]]》及指导指南的本土化研发提供核心专家指导；澳大利亚广播公司（Australian Broadcasting Corporation，ABC）纪录片《革命学校》将其描绘为公共教育拯救者；在学术界遭遇伪科学与[[Neo-Taylorism|新泰勒主义]]系统批判的同时，转向三阶段学习模型并反思“结果的暴政”；北欧政策咨询网络实证揭示其研究在法定行政法令起草中遭遇断崖式引文清洗。[[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, pp. 547–548)]]
 >
@@ -407,13 +412,13 @@ updated: 2026-12-07
 > - [[Argument_Nielsen_2021_IRTP|Nielsen and Klitmøller (2021b)]] — 剖析哈蒂理论中的[[Technical Rationality|技术理性]]为何在丹麦改革中成为化解[[Legitimation Crisis|合法化危机]]的治理工具。
 > - [[Argument_Steiner-Khamsi_2024_CE|Steiner-Khamsi, Martens, et al. (2024)]] — 揭示北欧五国政策咨询网络在法定规制阶段对哈蒂引文的断崖式过滤（pp. 547–548）。
 > - [[Argument_Kelly_2025_ROE|Kelly et al. (2025)]] — 比较英格兰、苏格兰与德国学校领导者对流行循证标签的调适，记录苏格兰依托[[Practitioner Enquiry|实践者探究]]的校准（pp. 20–21）。
-> - [[Argument_Handley_2021_JFDL|Handley and Hastings (2021)]] — 反思将哈蒂四项学校可控领域转化为形成性观察透镜以开展特许中学质性单案例研究的设计迭代与实践经验。
+> - [[Argument_Handley_2021_JFDL|Handley and Hastings (2021)]] — 反思将哈蒂四项学校可控领域转化为形成性观察透镜以开展特许中学质性单[[Case Study|案例研究]]的设计迭代与实践经验。
 
 ---
 
 > [!person-network] 关系网络
 > - **师承与学术合作关系** [[Herbert Walberg]]（合作综合 226 项[[Meta-analysis|元分析]]检验[[Walberg's Educational Productivity Model|教育生产力模型]]）；[[John Biggs]]（合作开展学习技能干预[[Meta-analysis|元分析]]）；Helen Timperley（合作发表反馈元分析）；Gregory Yates（合作撰写认知学习科学专著）；Tanja Jansen 与 Jens Möller 等（合作开展基于 Meta-X 数据库的大模型[[Automated Data Extraction|自动化数据提取]]评测）。
-> - **继承者与本土化转译者** [[Thomas Nordahl]]、Ane Qvortrup、Claus Nygaard（斯堪的纳维亚本土化引介与转译，运用系统论为可见学习辩护）；Deb Masters（[[Visible Learning]] 教师培训实施与全球实践案例库联合编著者）；沃尔夫冈·贝伊夫尔（[[Wolfgang Beywl]]）与[[Klaus Zierer|克劳斯·齐勒]]（Klaus Zierer，德译修订本《[[German Translation of Visible Learning|让学习可见]]》译者，与哈蒂协作重校全书 CLE 数值并建配套互动网站）。
+> - **继承者与本土化转译者** [[Thomas Nordahl]]、Ane Qvortrup、Claus Nygaard（斯堪的纳维亚本土化引介与转译，运用系统论为可见学习辩护）；Deb Masters（[[Visible Learning]] 教师培训实施与全球实践案例库联合编著者）；[[Christian Wolff|沃尔夫]]冈·贝伊夫尔（[[Wolfgang Beywl]]）与[[Klaus Zierer|克劳斯·齐勒]]（Klaus Zierer，德译修订本《[[German Translation of Visible Learning|让学习可见]]》译者，与哈蒂协作重校全书 CLE 数值并建配套互动网站）。
 > - **统计方法学审查者** [[Christof Wecker]] 等人（推导两级[[Fixed-Effect Model|固定效应]]代数等价性，实证判定[[Meta-meta-analysis|二阶元分析]]不可行）；[[Hans Anand Pant]]（揭露二阶聚合省略异质性检验与[[Standard Error|标准误]]无加权偏差，并以研究数加权重算直接教学至 $d = 0.39$ 及[[Inductive Teaching|归纳教学]]矛盾动摇排名稳定性）；[[Pierre-Jérôme Bergeron]] 与 Lysanne Rivard（揭示 [[Common Language Effect Size|CLES]] 负概率、基线反转与公式颠倒，定性为伪科学纸牌屋）；Kalmendal et al.（针对 322 个因素开展[[Preregistration|预注册]][[Metascience|元科学]]审计，证实数据提取复现率仅 0.66%）。
 > - **新西兰论战与政策批判者** [[Ivan Snook]]、John Clark、[[John O'Neill]]、Roger Openshaw（新西兰论战首发批判团队，质询二阶元分析质控缺位、截断值武断性与生源归因偏误）；[[Gerald Grace]]（批判学者良知角色与技术辩护矛盾）；[[Scott Eacott]]、McKnight & Whitburn（批判澳大利亚[[School Leadership|学校领导力]]的[[Cult of the Guru|大师崇拜]]与[[Neo-Taylorism|新泰勒主义]]规训）。
 > - **教育哲学与教化传统反思者** [[Ewald Terhart]]（指出理论教化实质真空、双向可见性的福柯式全景规训与修补金字塔双重困境）；[[Olaf Köller]]（肯定深层教学质量划分，但依据 [[COACTIV]] 实证直接驳斥哈蒂低估教师学科专业知识的论断）；[[Hans-Joachim von Olberg]]（对照一般教学论与教学[[Knowledge Integration|知识整合]]图式将哈蒂定性为缺乏目标、制度与内容论证的方面教学论）；[[Hilbert Meyer]]（将哈蒂定性为“实用主义改革教育学者”与资料收集者，批判其仅测度现状均值而缺乏教学论内容建构，并重排其表深层变量与学习[[Scaffolding|脚手架]]）；Hans Brügelmann（从本土教学实践与方法论审读其抹杀组内方差离散度、[[Document|文献]]历史断代滞后及指标评价自相矛盾）；[[Steen Nepper Larsen]]（从[[Phenomenology|现象学]]自由批判观看盲视并主张 [[Bildung]] 替代）；[[Klaus Nielsen]] & Jørgen Klitmøller、[[Thomas Aastrup Rømer]]（从[[Jürgen Habermas|哈贝马斯]][[Critical Theory|批判理论]]揭示[[Technical Rationality|技术理性]]的[[Legitimation Crisis|合法化危机]]）。
@@ -503,6 +508,7 @@ updated: 2026-12-07
 > - [[Argument_McKnight_2020_Discourse|McKnight & Whitburn, 2020]] — 女性主义与能力批判视角下的文化政治七点批判。
 > - [[Argument_Nielsen_2021_IRTP|Nielsen & Klitmøller, 2021b]] — 哈贝马斯合法化危机视角：技术理性核心满足政治合法化需求。
 > - [[Argument_Nielsen_2021_NordPsych|Nielsen & Klitmøller, 2021a]] — [[Behaviorism|行为主义]]理论谱系审查：反馈效应核心元分析概念偷换。
+> - [[Argument_Lilley_2022_TeacherExpertise|Lilley, 2022]] — 结合澳大利亚维州四十年一线从教经验，批判其[[Discourse|话语]]将教师经验贬斥为“轶事”并借 HITS/VTLM 与 30% 方差图将系统责任转嫁给普通教师（pp. 44–54）。
 > - [[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023]] — [[Cargo Cult Science|货物崇拜科学]]批判：方法不透明与新自由主义私有化循环。
 > - [[Argument_Steiner-Khamsi_2024_CE|Steiner-Khamsi, Martens, et al., 2024]] — 跨国政策中介分析：法定行政法令起草阶段对个体学术明星引文的断崖式过滤。
 > - [[Argument_Kelly_2025_ROE|Kelly et al., 2025]] — 欧洲多国学校实证对比：苏格兰与德国学校领导者以[[Practitioner Enquiry|实践者探究]]抵制将 Hattie 理论当作教条处方，将其降维校准为对话提示（pp. 13–14, 20–21）。

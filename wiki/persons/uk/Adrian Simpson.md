@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 26
+person_related_count: 23
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -26,130 +26,119 @@ tags:
 - region/uk
 related_concepts:
   - "[[Evidence-Based Education]]"
+  - "[[Epistemology]]"
   - "[[Category Mistake]]"
   - "[[Critique of Effect Size]]"
-  - "[[Epistemology]]"
-  - "[[Visible Learning]]"
   - "[[Metacognition]]"
   - "[[Extending School Time]]"
-  - "[[Document]]"
-  - "[[Unit of Analysis]]"
+  - "[[Cumulative Innovation]]"
+  - "[[Falsification]]"
+  - "[[Visible Learning]]"
   - "[[Whole Language]]"
-  - "[[Heterogeneity]]"
 related_theories: []
 related_methods:
   - "[[Effect Size]]"
   - "[[Meta-analysis]]"
   - "[[Sample Size Determination]]"
-  - "[[Experimental Research]]"
   - "[[Multiple-Choice Questions]]"
   - "[[Meta-meta-analysis]]"
 related_persons: []
 related_arguments:
   - "[[Argument_Simpson_2017_JEdPolicy]]"
   - "[[Argument_Simpson_2019_ERE]]"
-  - "[[Argument_Kraft_2023_ER]]"
   - "[[Argument_Wrigley_2019_ERE]]"
-  - "[[Argument_Hattie_2017_SLM]]"
+  - "[[Argument_Kraft_2023_ER]]"
   - "[[Argument_Wiliam_2019_ERE]]"
+  - "[[Argument_Hattie_2017_SLM]]"
   - "[[Argument_OConnor_2020_AJLL]]"
 related_facts:
   - "[[EEF Teaching and Learning Toolkit]]"
-  - "[[Education Endowment Foundation]]"
 confidence: high
 status: draft
 created: '2026-05-01'
-updated: 2026-11-11
+updated: 2026-12-07
+---
+
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** Adrian Simpson 是英国杜伦大学（Durham University）数学教育教授、Josephine Butler College 院长。他的研究兴趣横跨数学教育（推理与证明、中学到大学的过渡）和教育研究方法论（人们如何使用证据），但以对[[Effect Size\|效应量]]概念在[[Evidence-Based Education\|证据本位教育]]中应用的**系统技术批判**而获得最广泛的学术影响([[Argument_Simpson_2017_JEdPolicy\|Simpson, 2017, p.15]]; [[Argument_Simpson_2019_ERE\|Simpson, 2019, p.109]])。 > "Adrian Simpson is Professor of Mathematics Education and the Principal of Josephine Butler College, one of the constituent colleges of Durham University. His research interests include reasoning and proof, the transition from school to university and how people make use of evidence."
+> - **身份位置** 英国杜伦大学（Durham University）数学教育教授、Josephine Butler College 院长。[[Argument_Simpson_2017_JEdPolicy|(Simpson, 2017, p. 15)]]
+> - **核心角色** 数学教育与教育研究方法论批评者，以对[[Effect Size|效应量]]在[[Evidence-Based Education|循证教育]]中误用的系统技术与[[Epistemology|认识论]]批判著称。[[Argument_Simpson_2019_ERE|(Simpson, 2019, p. 109)]]
+> - **代表贡献** 揭示效应量受制于比较组不对等、范围限制与测量设计三大系统性偏差，提出将效应量定性为“试验清晰度”（effect clarity）并将效应量排名误用界定为类别错误，并系统分析循证支持者的六种防御策略。
 
-> [!note-] 生平与职涯
-> - **现任** — 杜伦大学（Durham University）数学教育教授、Josephine Butler College 院长（Principal）([[Argument_Simpson_2017_JEdPolicy\|Simpson, 2017, p.15]])
-> - **2017** — 在 *Journal of Education Policy* 发表"The misdirection of public policy"，通过农场肥料思想实验和真实教育研究案例系统论证[[Effect Size\|效应量]]的三大系统性偏差，奠定其效应量技术批判的方法论基础([[Argument_Simpson_2017_JEdPolicy\|Simpson, 2017]])
-> - **2018** — 在 *British Educational Research Journal* 发表"Princesses are bigger than elephants"，将效应量误用定性为**类别错误（[[Category Mistake|Category Error]]）（Simpson, 2018; 引自 Wrigley & McCusker, 2019, p.126）**
-> - **2019** — 在 *Educational Research and Evaluation* 特刊发表"Separating arguments from conclusions"，以"教一个匈牙利单词"思想实验和 [[Evidence-Based Education\|EBE]] 支持者防御策略分析，将[[Critique of Effect Size\|效应量批判]]推进为完整的[[Epistemology\|认识论]]论证([[Argument_Simpson_2019_ERE\|Simpson, 2019]])
-> - **2021** — 以技术评论"Benchmarking a Misnomer"批评 Kraft（2020）的效应量基准，核心批评包括跨研究效应量本质不可比、经验基准过低；[[Argument_Kraft_2023_ER\|Kraft (2023)]]回应称两人共同警惕按效应量强弱制作教育干预"联盟表"，但仍在基准是否有政策解释价值上存在分歧([[Argument_Kraft_2023_ER\|Kraft, 2023, p.184]])
+---
 
-> [!abstract] 主要著作
-> - Simpson, A. (2017). The misdirection of public policy: Comparing and combining standardised effect sizes. *Journal of Education Policy*, 32(4), 450–466. — 通过农场肥料思想实验和真实研究案例，系统论证[[Effect Size\|效应量]]三大系统性偏差（比较组不对等、范围限制、测量设计）使[[Meta-analysis\|元分析]]联盟表成为"研究设计操纵开放程度的等级"而非教育有效性排名。详见 [[Argument_Simpson_2017_JEdPolicy|Simpson (2017)]]。
-> - Simpson, A. (2018). Princesses are bigger than elephants: Effect size as a [[Category Mistake|Category Error]] in [[Evidence-Based Education]]. *British Educational Research Journal*, 44(5), 897–913. — 论证将效应量视为干预有效性的测量是一个**类别错误**——类似于将图片中公主比大象大的尺寸差异误认为所指对象实际大小的差异([[Argument_Wrigley_2019_ERE\|Wrigley & McCusker, 2019, p.126]])。
-> - Simpson, A. (2019). Separating arguments from conclusions: The mistaken role of effect size in educational policy research. *Educational Research and Evaluation*, 25(1-2), 99–109. — 以"教一个匈牙利单词"思想实验系统证明效应量是**试验清晰度（experimental clarity）** 而非教育有效性的测量；以 Corncrake 寓言开篇说明论证有效性与结论正确性必须被区分；运用 Freedman (2009) 框架分析 EBE 支持者对批评的六种防御策略。详见 Argument_Simpson_2019_ERE。
+> [!timeline] 生平与职涯
+> - **现任** 杜伦大学数学教育教授、Josephine Butler College 院长（Principal）。[[Argument_Simpson_2017_JEdPolicy|(Simpson, 2017, p. 15)]]
+> - **2017** 在 *Journal of Education Policy* 发表 *The misdirection of public policy*，通过农场肥料思想实验和真实教育研究案例系统论证[[Effect Size|效应量]]的三大系统性偏差。[[Argument_Simpson_2017_JEdPolicy|(Simpson, 2017)]]
+> - **2018** 在 *British Educational Research Journal* 发表 *Princesses are bigger than elephants*，将效应量误用定性为类别错误（[[Category Mistake|Category Error]]）。[[Argument_Wrigley_2019_ERE|(Wrigley & McCusker, 2019, p. 126)]]
+> - **2019** 在 *Educational Research and Evaluation* 特刊发表 *Separating arguments from conclusions*，以“教一个匈牙利单词”思想实验和防御策略分析将[[Critique of Effect Size|效应量批判]]推进为完整认识论论证。[[Argument_Simpson_2019_ERE|(Simpson, 2019)]]
+> - **2021** 发表技术评论 *Benchmarking a Misnomer* 批评 Kraft（2020）的效应量基准，与 [[Argument_Kraft_2023_ER|Kraft (2023)]] 围绕“联盟表”警觉与经验基准政策价值展开对话（p. 184）。
 
-> [!info] 核心思想
-> Simpson 的[[Effect Size\|效应量]]批判在 2017–2019 年间经历了从技术论证到[[Epistemology\|认识论]]论证的演进，以下按时序呈现。
+---
 
+> [!work-line] 主要著作
+> - **2017 — *The misdirection of public policy: Comparing and combining standardised effect sizes***（*Journal of Education Policy*, 32(4), 450–466）通过农场肥料思想实验与教育[[Meta-analysis|元分析]]案例论证三大系统性偏差，揭示联盟表实为“研究设计操纵开放程度的等级”。[[Argument_Simpson_2017_JEdPolicy|(Simpson, 2017, pp. 4–15)]]
+> - **2018 — *Princesses are bigger than elephants: Effect size as a category error in evidence-based education***（*British Educational Research Journal*, 44(5), 897–913）论证将效应量视为干预有效性测量属于类别错误，如同将画作中公主与大象的尺寸差误认为现实物体大小之差。[[Argument_Wrigley_2019_ERE|(Wrigley & McCusker, 2019, p. 126)]]
+> - **2019 — *Separating arguments from conclusions: The mistaken role of effect size in educational policy research***（*Educational Research and Evaluation*, 25(1–2), 99–109）以“教一个匈牙利单词”证明效应量测量试验清晰度，并依托 Freedman（2009）框架剖析支持者的六种防御策略。[[Argument_Simpson_2019_ERE|(Simpson, 2019, pp. 99–109)]]
 
-> [!info] 三大系统性偏差：效应量是试验灵敏度而非有效性（2017）
-> [[Argument_Simpson_2017_JEdPolicy\|Simpson (2017)]]的核心论证是：效应量不是干预有效性的测量，而是"试验设计得如何使效应可见"的指标。这一区分对EBT方法论基础构成根本性挑战——如果效应量测量的是研究设计特征而非干预效果，那么基于效应量比较的整个证据等级体系（Hattie 的 [[Visible Learning]]、[[EEF Teaching and Learning Toolkit]]）就失去了有效性基础([[Argument_Simpson_2017_JEdPolicy\|Simpson, 2017, pp.5, 14–15]])。
->
-> > "Good experimenters legitimately manipulate d (as they might manipulate [[Sample Size Determination\|sample size]]) to enhance the sensitivity of their experiments to the impact of the interventions, but their freedom to do so varies between educational contexts." ([[Argument_Simpson_2017_JEdPolicy\|Simpson, 2017, p.5]])
->
-> Simpson 通过一系列逐步复杂化的农场肥料思想实验（非教育情境中的简化类比）和真实教育研究案例，详细论证了三个系统性偏差来源：
->
-> **比较组的不对等性([[Argument_Simpson_2017_JEdPolicy\|Simpson, 2017, pp.5–7]])** 两位农民比较同一肥料但使用不同对照（无肥料 vs 粪肥）→ 不同效应量——不是因为肥料效果不同，而是因为比较基线不同。教育中同一[[Meta-analysis\|元分析]]（Graham, Hebert & Harris, 2015）合并了图形反馈 vs 长度反馈、同伴反馈 vs 教师拼写反馈、课程本位评估 vs 标准目标设定的研究——这些"反馈"概念完全不同。关键洞察：某些元分析的**实验条件**在另一些元分析中是对照条件。
->
-> **范围限制([[Argument_Simpson_2017_JEdPolicy\|Simpson, 2017, pp.7–11]])** 第一位农民从豆子长度均匀的植株中选择（限制范围），第二位随机选择 → 相同肥料下第一位效应量更大，因为限制范围减小方差（分母）。10,000 次模拟显示中等能力组效应量膨胀约 40%（Figure 1）；英国 14 岁数学与 16 岁 GCSE r≈0.85 时效应量膨胀 50–75%（Figure 2）。
->
-> **测量设计——聚焦度与精确度([[Argument_Simpson_2017_JEdPolicy\|Simpson, 2017, pp.11–14]])** 聚焦度——假设肥料仅对阳光下豆子有效，测量阳光下的豆子 → 更大效应量。精确度——选 5 颗 vs 10 颗豆子测量 → 后者效应量可达前者的 140%。教育中非标准化测试平均比标准化测试高约 40%（[[Education Endowment Foundation\|EEF]] Toolkit 14 项元分析）；对 α=0.75 的测试，20 题使效应量翻倍以上（Figure 3）。
->
-> **核心洞察** 好的实验者**合法地操纵 d** 来增强实验灵敏度——这是良好[[Experimental Research|实验设计]]的体现。但操纵自由度因教育领域而异：反馈和[[Metacognition\|元认知]]研究可限制样本、设计聚焦测试、选择无干预比较；[[Extending School Time|延长学校日]]或校服研究无法如此。"联盟表"排名较高的领域仅是研究者**更容易设计敏感试验**的领域，而非干预更有效的领域。
->
-> **效应量应更名为"效应清晰度"([[Argument_Simpson_2017_JEdPolicy\|Simpson, 2017, p.14]])** 效应量"名字起得不好"——应称为 effect clarity。大 d 表示差异"非常清晰"，但并不意味着差异大、重要或具有教育显著性。研究者通过减少干预以外来源的方差来放大效应量——正如 Lipsey and Hurley (2009) 推荐的最小化组内变异——但这与干预的教育价值无关。
->
-> 详见 [[Effect Size#Simpson (2017) 的三大系统性偏差：原始论证]]、[[Argument_Simpson_2017_JEdPolicy|Simpson (2017)]]。
+---
 
+> [!person-thesis] 主张一｜效应量测量的是“试验清晰度”与设计灵敏度，存在三大系统性偏差
+> [[Argument_Simpson_2017_JEdPolicy|Simpson（2017）]]指出，标准化效应量度量的是“试验设计使效应可见的清晰度”（effect clarity），受制于三项因研究领域而异的系统性操纵自由度：比较组不对等性（同一元分析混并不同对照基线，如 Graham, Hebert & Harris, 2015）、范围限制（如限制能力范围使方差缩小，10,000 次模拟显示效应量膨胀约 40%，英国 14 至 16 岁数学相关 $r \approx 0.85$ 时膨胀 50%–75%），以及测量设计聚焦度与精确度（[[EEF Teaching and Learning Toolkit|EEF Toolkit]] 中非标准化测试平均比标准化测试高约 40%，$\alpha = 0.75$ 下 20 题可使效应量翻倍以上）。因此，基于效应量排序的证据阶梯反映的是研究者设计敏感试验的难易程度（如反馈与[[Metacognition|元认知]]相对易操纵，而[[Extending School Time|延长学校日]]与校服研究难以操纵）。[[Argument_Simpson_2017_JEdPolicy|(Simpson, 2017, pp. 2, 5–15)]]
+>
+> > [!thesis-quote] *The misdirection of public policy*（2017）
+> > 优秀的实验者合理地操纵 $d$（如同操纵[[Sample Size Determination|样本量]]）以增强实验对干预影响的灵敏度，但他们这样做的自由度在不同教育情境之间存在差异。[[Argument_Simpson_2017_JEdPolicy|(Simpson, 2017, p. 5)]]
+> >
+> > *Good experimenters legitimately manipulate d (as they might manipulate [[Sample Size Determination|sample size]]) to enhance the sensitivity of their experiments to the impact of the interventions, but their freedom to do so varies between educational contexts.*
 
-> [!info] 效应量作为类别错误（2018）
-> Simpson（2018）在 *British Educational Research Journal* 上将 2017 年的技术论证推进为概念层面的定性：将效应量视为干预有效性的测量是一个**类别错误（[[Category Mistake|Category Error]]）**——类似于将"公主比大象大"中图片尺寸的差异误认为是所指对象实际大小的差异([[Argument_Wrigley_2019_ERE\|Wrigley & McCusker, 2019, p.126]])。
+> [!person-thesis] 主张二｜将效应量等同于教育有效性属于类别错误，需区分论证有效性与结论正确性
+> 延续 2018 年的类别错误定性，[[Argument_Simpson_2019_ERE|Simpson（2019）]]以“教一个匈牙利单词”（*oktatás* = education）思想实验证明：同一教育干预仅通过调整测试范围、题型（开放式对比[[Multiple-Choice Questions|选择题]]）与题数，即可使效应量从 0 变化至 0.4、0.6、4 乃至趋近无穷大（pp. 100–102）。效应量在实证研究中的合法技术用途在于向[[Cumulative Innovation|后续研究]]者提示可预期的噪声水平以规划样本量（p. 104），而跨研究合并仅在干预、样本、对照、测量、设计与统计分析完全相同的极端条件下才有意义（p. 106）。他以 Corncrake 教授的寓言（“1,031 是质数”）阐明论证有效性与结论正确性必须分离，并援引 Freedman（2009）剖析 EBE 支持者在统计前提被揭露后的防御策略（如仅列举假设而不检验、诉诸“无法[[Falsification|证伪]]”或反问“有什么危害”）。[[Argument_Simpson_2019_ERE|(Simpson, 2019, pp. 99–108)]]
 >
-> 这一概念化使后续的 2019 年思想实验论证获得了清晰的认识论定位：问题不在于效应量测量得不精确（可以改进），而在于它**测量的是另一个东西**（试验灵敏度），却被当作教育有效性的代理使用。
+> > [!thesis-quote] *Separating arguments from conclusions*（2019）
+> > 某些干预形式被推广为更有效，而事实上证据仅表明这些是更容易开展清晰研究的领域；这种误认正在引导政策、驱动稀缺资源配置并导致教学方法的重大改变，这正是危害所在。[[Argument_Simpson_2019_ERE|(Simpson, 2019, p. 108)]]
+> >
+> > *Forms of intervention are promoted as more effective when in fact the evidence only suggests they are areas in which clearer studies are easier to conduct. This misidentification is guiding policy, driving the use of scarce resources and leading to major changes in teaching approaches. That is the harm.*
 
+---
 
-> [!info] 思想实验与防御策略分析（2019）
-> [[Argument_Simpson_2019_ERE\|Simpson (2019)]]以"教一个匈牙利单词"的思想实验提供了[[Critique of Effect Size\|效应量批判]]中最具说服力的论证工具。该实验证明：完全相同的教育干预（教 *oktatás* = "education"），仅改变测试设计（是否包含该词、开放式 vs. [[Multiple-Choice Questions\|选择题]]、题目数量），效应量可以从 0 变化到 0.4、0.6、4、乃至无穷大([[Argument_Simpson_2019_ERE\|Simpson, 2019, pp.100–102]])。
->
-> > 例：如果测试恰好包含 *oktatás* 且其他词无人认识，实验组均分 1、对照组均分 0、标准差极小 → d ≈ ∞。按 Hattie 标准，这使"教一个匈牙利单词"成为有史以来最强的教育干预([[Argument_Simpson_2019_ERE\|Simpson, 2019, p.101]])。
->
-> 核心论点（详见 [[Effect Size#Simpson (2019) 的思想实验：教一个匈牙利单词]]、Argument_Simpson_2019_ERE）：
-> - 效应量不是干预有效性的测量，而是**试验清晰度（experimental clarity）**——即信噪比([[Argument_Simpson_2019_ERE\|Simpson, 2019, pp.103–104]])
-> - 将效应量视为教育有效性的代理是**范畴错误**（延续 2018 年的概念化）：教育有效性是情境绑定的概念，效应量取决于研究者设计选择（p.105）
-> - 但效应量有合法技术用途：告知未来研究者在类似条件下可以预期的噪声水平，以调整样本量等设计参数（p.104）
-> - 效应量有意义的合并仅在极端条件下：**同一干预、相同样本、相同控制活动、相同测量、相同研究设计和相同统计分析**——"当然，在现实中，这种直接复制和比较并不会发生，也不是'证据本位政策'的基础"([[Argument_Simpson_2019_ERE\|Simpson, 2019, p.106]])
->
-> Simpson 以教授 Corncrake 的寓言（"1,031 是质数：31 是质数，加上 1,000 不会改变任何东西"）开篇，说明**论证的有效性和结论的正确性必须被区分**——效应量的结论可能碰巧正确，但推导它们的论证是无效的([[Argument_Simpson_2019_ERE\|Simpson, 2019, p.99]])。
->
-> **支持者的防御策略分析([[Argument_Simpson_2019_ERE\|Simpson, 2019, pp.106–108]])** Simpson 贡献了 [[Evidence-Based Education\|EBE]] 批判[[Document|文献]]中一个此前未被充分发展的分析维度——EBE 支持者对批评的防御策略。他引用 Freedman（2009）识别的统计论证被揭露缺陷后的九种防御形式，并展示了它们在效应量文献中的具体表现：
->
-> | 防御策略 | 效应量文献中的表现 |
-> |---------|-----------------|
-> | 列举假设（但不检验） | Schneider and Preckel (2017) 和 Higgins and Katsipataki (2016) 列出假设但不检验——Berk (2007, p.264) 描述为"列举假设本身似乎就使元分析免于建模错误" |
-> | 你不能证明假设是错的 | [[Argument_Hattie_2017_SLM\|Hattie (2017)]] 辩称其"大胆推测"尚未被证伪——但"我们能够注意到他所使用的无效论证形式不允许得出这些结论"（p.108） |
-> | 有什么危害？ | "干预形式被推广为更有效，而事实上证据仅表明这些是更容易进行清晰研究的领域。这种误认正在引导政策、驱动稀缺资源的使用并导致教学方法的重大改变。**这就是危害。**"（p.108） |
+> [!influence-path] 影响路径
+> - **理论路径** 将效应量批判从单一统计误差修正推进为“试验清晰度 vs 教育有效性”的类别错误诊断与论证修辞分析。
+> - **方法路径** 揭示[[Meta-analysis|元分析]]可比较性与可合并性前提在教育情境中的系统性违背，为审慎界定效应量在样本量规划中的技术用途提供依据。
+> - **政策路径** 直接质疑 [[Visible Learning]] 与 [[EEF Teaching and Learning Toolkit]] 效应量“联盟表”的政策合法性，[[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019, p. 118)]] 将其三大系统性偏差整合入三级失真框架，[[Argument_Wiliam_2019_ERE|Wiliam (2019, p. 11)]] 亦援引其论证否定[[Meta-meta-analysis|二阶元分析]]的政策角色。
 
-> [!success] 主要贡献
-> - [[Effect Size]] — 提供了[[Critique of Effect Size\|效应量批判]]的技术核心：效应量不是有效性的测量而是试验灵敏度（effect clarity）的指标（[[Argument_Simpson_2017_JEdPolicy\|Simpson, 2017]], 2019）
-> - [[Evidence-Based Education]] — 对 EBE 方法论的核心分析工具（效应量和[[Meta-analysis\|元分析]]）提供最详细的技术批判
-> - [[Meta-analysis]] — 论证元分析的两项核心假设（可比较性、可合并性）被系统性地违背，且偏差随研究领域变化而非随机([[Argument_Simpson_2017_JEdPolicy\|Simpson, 2017, pp.4–5]])
-> - [[Meta-meta-analysis]] — 论证效应量排名表是"对研究设计操纵开放程度的等级"而非教育有效性排名，以这些排名驱动公共政策是"误导"([[Argument_Simpson_2017_JEdPolicy\|Simpson, 2017, p.15]])
-> - [[EEF Teaching and Learning Toolkit]] — 论证 Toolkit 以效应量为基本[[Unit of Analysis\|分析单位]]，而效应量本身已被证明不可靠
-> - [[Visible Learning]] — 论证 Hattie 的"影响气压计"排名反映的是各领域研究者设计敏感试验的难易程度([[Argument_Simpson_2017_JEdPolicy\|Simpson, 2017, p.2]])
+---
 
-> [!note-] 思想发展与影响
-> **思想的内部演进（2017→2018→2019）** Simpson 的[[Effect Size\|效应量]]批判经历了从技术到概念的逐级深化。2017 年 JEP 论文以思想实验和案例识别了**三大技术偏差**及其系统性；2018 年 BERJ 论文将其定性为**类别错误**——不仅效度量得不好，它测量的是另一个东西；2019 年 ERE 论文以"教一个匈牙利单词"将论证精炼为**最简思想实验**，并开创性地分析了 [[Evidence-Based Education\|EBE]] 支持者的**防御策略**——使批判从前提到方法论再到论证修辞形成闭环（[[Argument_Simpson_2017_JEdPolicy\|Simpson, 2017]], 2018, 2019）。
+> [!debates] 学术争议
 >
-> **对[[Critique of Effect Size\|效应量批判]]文献的影响** Simpson 的论证被后续 EBE 批判广泛引用，构成方法论批判的技术支柱：
->
-> - [[Argument_Wrigley_2019_ERE\|Wrigley and McCusker (2019, p.118)]]将 Simpson 的三大系统性偏差总结为效应量批判的核心构件，并整合进其三级失真框架——详见 [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]]
-> - [[Argument_Wiliam_2019_ERE\|Wiliam (2019, p.11)]]明确引用 Simpson 的论证作为其"[[Meta-meta-analysis\|元-元分析]]在教育政策中绝对没有任何角色"断言的方法论基础，同时肯定 Simpson 并非"把婴儿和洗澡水一起倒掉"——"Simpson is careful not to throw the baby out with the bathwater"——详见 Argument_Wiliam_2019_ERE
-> - [[Argument_OConnor_2020_AJLL\|O'Connor (2020)]]在[[Whole Language\|全语言]]案例的细读审查中运用 Simpson 效应量不可比性的论证，揭示 VL 中分类错误和选择性排除的模式——详见 [[Argument_OConnor_2020_AJLL|O'Connor (2020)]]
->
-> **对政策工具的直接影响** Simpson 的批判直接适用于 [[EEF Teaching and Learning Toolkit]] 和 [[Visible Learning]]——两者都以效应量为基本[[Unit of Analysis\|分析单位]]，而效应量本身已被论证为不可靠的测量指标。他的论证从技术层面支持了 Wrigley 的方法论批判和 Biesta 的哲学批判，使 EBE 批判形成了哲学-方法论-制度的完整框架。
+> > [!axis] 效应量作为政策基准的合法性与“无害论”辩护
+> > 围绕效应量在存在设计敏感性偏差的前提下，是否仍可用于跨研究政策比较与经验基准设定。
+> >
+> > - **EBE 支持者的防御策略（[[Argument_Hattie_2017_SLM|Hattie, 2017]]; Schneider & Preckel, 2017）** 主张“大胆推测尚未被证伪”或列出假设前提后仍可作政策参考，并反问使用不完美指标指导实践“有什么危害”。
+> > - **[[Argument_Simpson_2019_ERE|Simpson (2019, pp. 106–108)]]** 指出误将试验清晰度当作有效性会扭曲稀缺资源分配与教学改革方向；同时强调自身反对的是跨研究效应量排名，保留效应量在相似条件下的噪声预估与[[Sample Size Determination|样本量]]规划用途（p. 104）。
+> > - **[[Argument_Kraft_2023_ER|Kraft (2023, p. 184)]]** 回应辛普森 *Benchmarking a Misnomer* 对经验基准的批评，赞同警惕教育干预“联盟表”，但在经验基准是否具备相对政策解释价值上保持分歧。
 
-> [!warning] 争议与批评
-> Simpson 的工作本身构成对[[Evidence-Based Education\|证据本位教育]]方法论的**系统性批判**，而非被批评的对象。相关的方法论争议围绕其核心主张展开：
+---
+
+> [!entry-map] 条目关联
 >
-> - **EBE 支持者的"有什么危害"回应**[[Argument_Simpson_2019_ERE\|Simpson (2019, pp.107–108)]]记录了 EBE 支持者的典型回应——即使[[Effect Size\|效应量]]不完美，使用它来指导政策"有什么危害？"Simpson 的回答是：干预形式被推广为更有效，而事实上证据仅表明这些是更容易进行清晰研究的领域——这种误认正在引导政策、驱动稀缺资源的使用并导致教学方法的重大改变
-> - **效应的合法用途**[[Argument_Wiliam_2019_ERE\|Wiliam (2019, p.11)]]指出 Simpson 的立场是审慎而非全盘否定——他不"把婴儿和洗澡水一起倒掉"。Simpson 承认效应量在以下情况中有合法技术用途：告知未来研究者在类似测试、样本和控制活动下可以预期的噪声水平，以便调整[[Sample Size Determination\|样本量]]、减少样本[[Heterogeneity\|异质性]]、选择和修改测量工具等([[Argument_Simpson_2019_ERE\|Simpson, 2019, p.104]])
-> - **从批判到建设** Simpson 的贡献主要在诊断层面——识别效应量比较和合并的前提假设如何被违背。建设性替代方案（如 Wecker et al. 2016 的中央证据数据库、Pawson 2006 的实在论综合）由其他学者提出，Simpson 本人未在已处理论文中提出替代方法论框架
+> | 条目 | 类型 | 贡献 |
+> |:-----|:-----|:-----|
+> | [[Effect Size]] | 方法 | 揭示效应量测量试验清晰度（effect clarity）的三项系统性偏差。 |
+> | [[Meta-analysis]] | 方法 | 论证可比较性与可合并性前提在教育领域受到系统性破坏。 |
+> | [[Meta-meta-analysis]] | 方法 | 批判二阶效应量排名表反映研究设计可操纵性。 |
+> | [[Critique of Effect Size]] | 概念 | 提供“教一个匈牙利单词”思想实验与类别错误哲学定性。 |
+> | [[Category Mistake]] | 概念 | 将效应量误用作有效性排名界定为典型的类别错误。 |
+> | [[Evidence-Based Education]] | 概念 | 解构循证政策工具“联盟表”的认识论与方法论基础。 |
+> | [[Visible Learning]] | 概念 | 其“影响气压计”排位被诊断为反映各领域试验敏感度差异。 |
+> | [[EEF Teaching and Learning Toolkit]] | 事实 | 其效应量排序机制面临 Simpson 三项偏差的直接挑战。 |
+
+---
+
+> [!evidence-grid-a] 相关研究索引
+> - [[Argument_Simpson_2017_JEdPolicy|Simpson (2017)]] — 提出比较组不对等、范围限制与测量设计三项系统性偏差，主张将效应量更名为试验清晰度（pp. 2–15）。
+> - [[Argument_Simpson_2019_ERE|Simpson (2019)]] — 以“教一个匈牙利单词”思想实验剖析类别错误，并依托 Freedman 框架归纳 EBE 支持者的防御策略（pp. 99–109）。
+> - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 将 Simpson 的三项统计偏差与类别错误定性整合入教育效应量三级失真批判框架（pp. 118, 126）。
+> - [[Argument_Wiliam_2019_ERE|Wiliam (2019)]] — 援引 Simpson 论证否定二阶元分析的政策角色，同时肯定其对效应量技术用途的审慎保留（p. 11）。
+> - [[Argument_OConnor_2020_AJLL|O'Connor (2020)]] — 运用 Simpson 效应量不可比性论证审查[[Whole Language|全语言]]教学元分析中的分类与排除偏差。
+> - [[Argument_Kraft_2023_ER|Kraft (2023)]] — 回应 Simpson (2021) 对效应量基准的批评，讨论“联盟表”风险与经验分布基准的政策解释边界（p. 184）。

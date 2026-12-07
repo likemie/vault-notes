@@ -1319,7 +1319,7 @@ Total entries: **1299**
 > - [[Areopagitica]] — Milton 向英国议会发表的反对出版许可令演说，提出寻求、接收和传递信息的三重权利，成为西方言论自由奠基性文本，Partaken 以其为审查批判的规范性基准
 > - [[BERA-RSA Inquiry into the Role of Research in Teacher Education]] — 由英国教育研究学会（BERA）与英国皇家艺术学会（RSA）于 2013–2014 年联合开展的里程碑式国家调查，正式确立教师研究素养是教师专业效能与自我完善教育系统的核心基石。
 > - [[Founding of Atlantic College]] — 1950年代后期至1962年间在南威尔士形成的国际学校创办事件，以跨国招生、共同服务和宽广课程把战后和解理想转化为制度实验。
-> - [[Hargreaves 1996 TTA Lecture]] — David Hargreaves 在 TTA 年度讲座中将教育研究与医学进行不利比较，标志着英国 EBE 运动的政策起点
+> - [[Hargreaves 1996 TTA Lecture]] — 大卫·哈格里夫斯 1996 年在英国师资培训署年度讲座中将教育与医学对照，批评教育研究与实践脱节并呼吁建立更有成效的研教关联，成为英国循证教育运动的重要政策起点
 > - [[Oxford UIDP Summit 2019]] — 2019 年牛津大学与 UIDP 联合举办的首届产学合作高层峰会，汇集 149 名英国、美国、欧洲及其他地区的大学、企业和政府代表，围绕十大关键议题产出峰会报告 Developing University-Industry Partnerships Fit for the Future
 > - [[PISA Response in England]] — 2010 年英国保守党—自民党联合政府执政后在英格兰呈现的独特政策应对轨迹；时任教育大臣戈夫等政治精英与大众媒体紧密共振，借助“水平下降模板”将英格兰历时平稳的 PISA 排位策略性虚构为国家教育危机，以此绕开民主审议并压制专业异议，强推自由学校、加速公立学校学院化、引入绩效工资与恢复传统学科大纲等激进新自由主义改革。
 > - [[Playing for Success]] — 英国依托足球俱乐部场地设立的学习支持中心项目，结合体育吸引力与课外辅导实践，后续成为教育证据聚合争议中的重要案例
