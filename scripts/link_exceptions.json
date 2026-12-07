@@ -2515,6 +2515,10 @@
     {
       "sentence": "在社会政策干预中极难实现三盲、安慰剂对照与意向性治疗分析，混杂因素几乎不可避免；而判定哪些因素可以安全忽略本身就依赖理论假设。",
       "target": "wiki/concepts/educational-philosophy/Intentionality.md"
+    },
+    {
+      "sentence": "*On my account, EBE could become substantially more useful if this link with administrative accountability was severed, or at least loosened, along with the reliance on experimental evidence.",
+      "target": "wiki/methods/qualitative/Accounts.md"
     }
   ],
   "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md": [
@@ -2535,6 +2539,10 @@
     {
       "sentence": "由于专业任务复杂度超出教师个体能力且师生系统各自封闭，研究证据无法自动转化为教学行动，必须经由教师的专业判断与持续反馈修正来实现连接。",
       "target": "wiki/concepts/instruction-pedagogy/Task Complexity.md"
+    },
+    {
+      "sentence": "5）：“Hattie 如同一位骄傲笃定的统计学之王，端出令人目眩的 2.4 亿次数据分析；但敏锐的读者不难发现，他骨子里仍是一位呼吁每位教师关注独特学生的实践者与思考者。”",
+      "target": "wiki/concepts/chinese-philosophy/Pride in Learning.md"
     }
   ]
 }

@@ -76,7 +76,7 @@ updated: 2026-12-08
 
 > [!person-profile] 人物档案
 > - **身份位置** 英国哲学家，[[Critical Realism|批判实在论]]（Critical Realism）运动的创始人。
-> - **核心角色** 批判实在论科学哲学的开创者，在人文与社会科学[[Ontology|本体论]]重构、反[[Empiricism|经验主义]]方法论论辩中承担核心哲学奠基者的节点角色。
+> - **核心角色** 批判实在论科学哲学的开创者，在人文与社会科学[[Ontology|本体论]]重构、反[[Empiricism|经验主义]]方法论论辩中承担核心哲学创立者的节点角色。
 > - **代表贡献** 创立 [[Critical Realism|批判实在论]] 哲学体系、提出三层本体论、区分开放与封闭系统，奠定[[Explanatory Critique|解释性批判]]（Explanatory Critique）规范批判方法。
 
 > [!citation-card] 批判实在论的科学哲学定位
