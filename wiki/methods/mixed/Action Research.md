@@ -72,7 +72,7 @@ related_facts:
 confidence: high
 status: stable
 created: 2026-06-25
-updated: 2026-12-04
+updated: 2026-12-07
 ---
 
 ---
@@ -172,3 +172,4 @@ updated: 2026-12-04
 > - [[Argument_Meyer_2014_InterpretingData|Meyer (2014)]] — 将[[Herbert Altrichter|阿尔特里希特]]与波施的教师行动研究（Altrichter & Posch, 2007）及奥尔登堡团队研究纳入自我影响评估方案，强调在行动反思螺旋与反身性结构场所中检验个人教学理论（pp. 129–130）。
 > - [[Argument_Gorard_2020_ROE|Gorard et al. (2020)]]；See et al. (2016) — 评估英格兰 9 所小学教师围绕课堂反馈开展的行动研究循环，揭示教师方法学素养不足对干预成效的制约。
 > - [[Argument_Edmondson_2005_EPAA|Edmondson (2005)]] — 从批判[[Pluralism|多元主义]]与[[Subgovernment Theory|次政府理论]]切入，批判国家量化循证政策对教师行动研究的排挤。
+> - [[Argument_Cowen_2015_CHESS|Cowen et al. (2015, pp. 19, 33–36)]] — 记录英格兰学校以每周固定校内行动研究替代传统外部灌输式在职培训，以及特教学校借行动研究将学生反馈原理迁移至教师课堂录像反馈的实践案例。

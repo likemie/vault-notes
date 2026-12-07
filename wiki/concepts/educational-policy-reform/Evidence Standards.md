@@ -119,7 +119,7 @@ related_instruments:
 confidence: high
 status: draft
 created: 2026-09-13
-updated: 2026-12-05
+updated: 2026-12-07
 ---
 
 ---
@@ -348,6 +348,7 @@ updated: 2026-12-05
 > [!critique] 外部批评
 > - **负面效应与干预伤害评估的系统性忽视** 现有绝大多数证据门户与清算标准的评分量表仅关注干预带来的正向学业增益，极少对潜在的师生心理压力、资源挤占或次生负面后果设定淘汰性否决指标（Allen, 2018; Gough & White, 2018）。
 > - **二级汇聚数据库的多源标准交叉污染** 类似 Results First 等综合性清算库直接聚合来自不同机构的评级结果，由于底层评价口径迥异，导致同名项目在库内出现评级冲突，严重扰乱政策采购判断。
+> - **反事实强度、实施保真度与决策实用信息缺席** 现行审查标准高度严审实验内部效度，却普遍忽略对照组本身是否具备证据支持或使用强度、未区分效能试验与实效试验中的实施保真度，并遗漏成本、实施要求与用户体验；加之通过审查即近乎获得终身认证的机制，易使陈旧研究与当代测验和政策脱节，促使学区转向同伴推荐与本地试点（[[Argument_Ross_Morrison_2021_ECNUROE|Ross & Morrison, 2021, pp. 111–112, 120–122]]）。
 
 > [!warning] 适用局限
 > 高严谨度的证据标准无法独立解决教育系统的资源匮乏与接纳环境迟滞。若缺乏基层教师的研讨工时保障与[[Professional Judgment\|专业判断]]支持，机械强化外部证据标准往往会沦为教育[[Bureaucracy|官僚制]]推卸决策责任的技术护身符。
@@ -399,3 +400,4 @@ updated: 2026-12-05
 > - [[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald and Nevill (2021)]] — 系统解构英国 [[Education Endowment Foundation\|EEF]] 前八年大规模学校 [[Randomised Controlled Trials\|RCT]] 的证据标准演进；深度剖析[[EEF Padlock Security Rating\|挂锁安全评级]]的沟通边界与统计不确定性争议，确立禁止自编测验、优先锚定国家统考（NPD）以及强制整合[[Implementation and Process Evaluation\|实施与过程评估]]（IPE）的循证标准体系。
 > - [[Argument_Eisenhart_Towne_2003_ER|Eisenhart and Towne (2003)]] — 系统辨析华盛顿成文法与国家清算平台证据标准的功能分野，深入考证卡斯尔草案、[[Education Sciences Reform Act 2002|ESRA 2002]] 与 [[What Works Clearinghouse|WWC]] 早期实施方案中的方法学博弈，揭示学术界公共质证如何推动证据标准从狭隘预设清单迈向“方法契合[[Research Question|研究问题]]”与吸纳准实验、过程[[Variable|变量]]的动态机制。
 > - [[Argument_Berliner_2002_ER|Berliner (2002)]] — 批评 NCLB 把随机实验等同于科学证据标准，以情境力量、普遍交互与短半衰期论证教育科学独特性，主张以多元方法与学者公开辩论替代单一标准。
+> - [[Argument_Ross_Morrison_2021_ECNUROE|Ross and Morrison (2021)]] — 剖析 ESSA 与 WWC 证据标准在反事实强度、实施保真度、时效性与决策实用信息上的盲点，提出五项审查改革建议。

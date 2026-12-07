@@ -72,7 +72,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-15
-updated: 2026-10-30
+updated: 2026-12-07
 ---
 
 ---
@@ -144,7 +144,7 @@ updated: 2026-10-30
 >
 > **结果怎么读** 指导试验招募计划：切忌盲目平均分配样本；合理倾斜对照组能显著提升试验整体统计功效。
 >
-> **注意事项** 若核心[[Research Purpose\|研究目的]]并非“各处理组与对照组比较”，而是“处理组之间两两互比”，则最优分配比例重新退回 1:1:1...。
+> **注意事项** 若核心[[Research Purpose\|研究目的]]聚焦“处理组之间两两互比”，则最优分配比例重新退回 1:1:1...。
 
 > [!formula-step] 公式步骤　多重检验族系误差率（FWER）与 Dunnett 校正
 > $$\alpha_{\text{FWER}} = 1 - (1 - \alpha_{\text{per-comparison}})^K \approx K \cdot \alpha$$
@@ -235,3 +235,4 @@ updated: 2026-10-30
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald and Nevill (2021)]] — 阐述了英国 [[Education Endowment Foundation\|EEF]] 通过多臂试验与[[Factorial Design\|析因设计]]打开复杂教育干预黑箱的演进历程，重点评述了“[[Literacy Octopus\|识字八爪鱼]]”多臂试验与 ABRA 在线阅读多臂试验的方法学价值。
 > - [[Argument_Gough_2022_EvidenceOnEIPP\|Gough et al. (2022)]] — 详析了“识字八爪鱼”大规模多臂 [[Randomised Controlled Trials\|RCT]] 的因果结论，证明单纯单向推送实证成果对改善学生终考成绩毫无[[Statistical Significance\|统计显著性]]。
+> - [[Argument_Cowen_2015_CHESS\|Cowen et al. (2015, p. 6)]] — 评述实在主义随机对照试验尝试通过多臂与析因设计识别因果机制，并指出该路径受限于高昂成本、庞大样本需求与部分情境因素的不可试验观测性。

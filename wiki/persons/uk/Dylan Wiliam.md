@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 15
+person_related_count: 16
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -17,11 +17,11 @@ born: "1955"
 died: ""
 lifespan: "1955–至今"
 tags:
-- dylan-wiliam
-- educational-assessment
-- evidence-based-education
-- formative-assessment
-- region/uk
+  - dylan-wiliam
+  - educational-assessment
+  - evidence-based-education
+  - formative-assessment
+  - region/uk
 related_concepts:
   - "[[Formative Assessment]]"
   - "[[Evidence-Based Education]]"
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Validity as Inferences]]"
   - "[[Epistemology]]"
   - "[[Epistemic Stances]]"
+  - "[[Local Knowledge in Evidence-Based Policy]]"
 related_theories: []
 related_methods:
   - "[[Meta-meta-analysis]]"
@@ -44,43 +45,71 @@ related_arguments:
 related_facts:
   - "[[Education Endowment Foundation]]"
 confidence: medium
-status: draft
+status: active
 created: '2026-05-01'
-updated: 2026-10-22
+updated: 2026-12-07
+---
+
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** Dylan Wiliam，英国教育评估和[[Formative Assessment\|形成性评价]]领域的重要研究者，UCL 教育研究院（Institute of Education, University College London）教授。其研究涵盖课堂评估、教师质量和[[Evidence-Based Education\|证据本位教育]]的方法论批判。
+> - **身份位置** 迪伦·威廉（Dylan Wiliam），英国教育评估与[[Formative Assessment|形成性评价]]领域代表学者，伦敦大学学院教育研究院（Institute of Education, University College London）荣休教授。
+> - **核心角色** 在教育评价、教师专业发展与[[Evidence-Based Education|循证教育]]方法论批判网络中承担关键理论枢纽角色，将分析[[Epistemology|认识论]]中的区分理论与效度推论传统引入对“什么有效”范式的系统反思。
+> - **代表贡献** [[Formative Assessment|形成性评价]]（Assessment for Learning）、[[Validity as Inferences|效度作为推论属性]]、[[Evidence-Based Education|循证教育]]局部知识论批判。[[Argument_Wiliam_2019_ERE|(Wiliam, 2019, pp. 392–404)]]
 
-> [!info] 核心思想
-> **教育知识是局部且临时的**运用 Goldman (1976) 的区分理论（Discrimination [[Theory of Knowledge]]），Wiliam 论证教育研究的知识主张（如"[[Tracking\|能力分组]]降低成就"）随着新证据的[[Emergence\|涌现]]而可能在后续被质疑——这不是因为原始研究质量不足，而是因为新证据揭示此前无法区分的替代状态。知识的地位取决于是否存在相关的替代状态而我们知道者能否区分之。([[Argument_Wiliam_2019_ERE\|Wiliam, 2019, pp.9–10]])
->
-> > 例：Wiliam 以自身的能力分组研究为例：Boaler, Wiliam, & Brown (2000) 和 Wiliam and Bartholomew (2004) 使用差异中差法发现能力分组降低成就。但后来关于教师质量变异性的证据（Hanushek & Rivkin, 2010）揭示：教师间一标准差差异对应学生成就 0.15 SD 的差异——远大于能力分组安排的效应。这意味着原来观察到的"能力分组效应"可能是"教师分配效应"，而研究当时未收集教师质量数据，因此无法区分这两种状态。([[Argument_Wiliam_2019_ERE\|Wiliam, 2019, p.8]])
->
-> **"什么有效"是错误的问题** 几乎任何事情在某个地方有效，但没有事情在所有地方有效。正确的问题是"在什么条件下这个干预有效？"使用研究改进教育不能通过奴隶式遵循"主权者"指定的配方来实现——利益相关者必须成为批判性教育研究消费者。([[Argument_Wiliam_2019_ERE\|Wiliam, 2019, p.11]])
->
-> **效度是推论的属性**Wiliam 继承 Cronbach (1971) 和 Messick (1989) 的传统，主张效度不是实验或测试的属性，而是从数据中得出推论的属性。验证是一个永无止境的证据汇总过程——一方面支持首选解释，另一方面证明替代解释较不合理。
->
-> **四个决策问题框架** 评估教育优先事项时应问：(1) 这解决我们面临的问题吗？(2) 我们能获得多少改进？(3) 成本多少？(4) 它在这里有效吗？其中第四个问题只有拥有 Hayek (1945) 所谓"特定时间和地点环境的知识"的人才能回答。([[Argument_Wiliam_2019_ERE\|Wiliam, 2019, pp.11–12]])
->
-> **对[[Meta-meta-analysis\|元-元分析]]的彻底否定** Wiliam 断言元-[[Meta-analysis\|元分析]]（如 Hattie 的 [[Visible Learning]] 和 [[Education Endowment Foundation\|EEF]] Toolkit）在教育政策制定中"绝对没有任何角色"——尽管 Simpson 较为节制地指出在某些条件下合并[[Effect Size\|效应量]]可能是适当的。
+---
 
-> [!success] 主要贡献
-> - [[Evidence-Based Education]] — 以 Goldman 区分理论和四个决策问题框架提供对 EBE 的系统反思，论证 EBE 整个项目"永远不会成功"
-> - [[Validity as Inferences]] — 继承并推广效度作为推论属性（而非测试属性）的教育研究方法论立场
-> - [[Formative Assessment\|形成性评价]]（formative assessment）研究 — 在课堂评估和反馈领域的广泛贡献（本文仅简要涉及）
+> [!work-line] 主要著作
+> - **2000 — *Students' experiences of ability grouping***（Boaler, Wiliam, & Brown, *British Educational Research Journal*, 26(5), 631–648）发现[[Tracking|能力分组]]降低学生成就，后续因教师质量变异性新证据而成为其反思教育知识局部性的实证起点。[[Argument_Wiliam_2019_ERE|(Wiliam, 2019, p. 8)]]
+> - **2004 — *It's not which school but which set you're in that matters***（Wiliam & Bartholomew, *British Educational Research Journal*, 30(2), 279–293）采用双重差分设计考察能力分组安排对学生学业进步的影响。
+> - **2016 — *Leadership for teacher learning: Creating a culture where all teachers improve so that all learners succeed***（Learning Sciences International）聚焦教师专业发展与[[Formative Assessment|形成性评价]]的学校文化建设。
+> - **2019 — *Some reflections on the role of evidence in improving education***（*Educational Research and Evaluation*, 25(7–8), 392–404）系统提出教育知识局部且临时、“什么有效”是错误问题、四个决策问题框架以及对[[Meta-meta-analysis|元-元分析]]政策角色的批判。[[Argument_Wiliam_2019_ERE|(Wiliam, 2019, pp. 392–404)]]
 
-> [!abstract] 主要著作
-> - Wiliam, D. (2016). *Leadership for teacher learning: Creating a culture where all teachers improve so that all learners succeed*. Learning Sciences International. — 聚焦教师专业发展和[[Formative Assessment\|形成性评价]]的实践应用
-> - Wiliam, D. (2019). Some reflections on the role of evidence in improving education. *Educational Research and Evaluation*, 25(7–8), 392–404. — 对 [[Evidence-Based Education\|EBE]] 的方法论反思：教育知识局部且临时，"什么有效"是错误问题
-> - Boaler, J., Wiliam, D., & Brown, M. L. (2000). Students' experiences of [[Tracking\|ability grouping]]. *British Educational Research Journal*, 26(5), 631–648. — 发现能力分组降低学生成就，但后来因教师质量新证据而结论不再明确
-> - Wiliam, D., & Bartholomew, H. (2004). It's not which school but which set you're in that matters. *British Educational Research Journal*, 30(2), 279–293. — 关于能力分组安排对学生进步影响的差异中差研究
+---
 
-> [!note-] 思想发展与影响
-> - 继承 Cronbach (1971) 和 Messick (1989) 的效度理论传统，将其从教育测量领域延伸至教育研究方法和证据本位政策领域
-> - 运用 Goldman (1976) 的分析[[Epistemology\|认识论]]框架，为教育研究中"知识何时是知识"提供了更精确的哲学判定标准
-> - 其自身研究经历（[[Tracking\|能力分组]]研究的结论被新证据质疑）成为其[[Epistemic Stances\|认识论立场]]的部分来源
+> [!person-thesis] 主张一｜教育知识具有局部性与临时性，新证据会揭示此前无法区分的替代解释
+> 运用高德曼（Goldman, 1976）的区分理论（Discrimination [[Theory of Knowledge|Theory of Knowledge]]），威廉论证教育研究的知识主张随着新证据的[[Emergence|涌现]]会在后续受到挑战；这源于新证据揭示了原始研究当时未能区分的替代因果状态，知识地位取决于相关替代状态是否存在以及研究者能否予以区分。以自身能力分组研究为例，早期双重差分分析显示[[Tracking|能力分组]]降低学业成就，但随后关于教师质量变异性的证据（Hanushek & Rivkin, 2010）表明教师间 1 个标准差对应学生成就 0.15 SD 差异，由此揭示早期测得的“能力分组效应”可能混杂了“教师分配效应”。[[Argument_Wiliam_2019_ERE|(Wiliam, 2019, pp. 8–10)]]
 
-> [!warning] 争议与批评
-> - Wiliam 对 [[Evidence-Based Education\|EBE]] 的批判虽然系统，但未充分回应 [[Argument_Cowen_2019_ERE|Cowen (2019)]] 关于 EBE 官僚功能的论证——即使 EBE 的[[Epistemology\|认识论]]基础有问题，其在制度层面可能仍然是官僚委托-代理问题的最优可行解
-> - 四个决策问题框架虽提供实用启发，但未解决信息不完整和不确定性下的操作性决策困境
+> [!person-thesis] 主张二｜教育改进应追问“在什么条件下有效”，并依托局部情境知识作决策
+> 几乎任何干预都在某个地方有效，但没有干预在所有地方有效，因此追问“什么有效”具有误导性，正确的问题是“在什么条件下这一干预有效”。改进教育要求利益相关者成为批判性的研究消费者，评估教育优先事项须依次回答四个问题：（1）是否解决当前面临的问题；（2）能获得多少改进；（3）成本几何；（4）在本地是否有效；其中第四问唯有掌握哈耶克（Hayek, 1945）所言“特定时间和地点环境的[[Local Knowledge in Evidence-Based Policy|地方知识]]”的一线人员方能回答。[[Argument_Wiliam_2019_ERE|(Wiliam, 2019, pp. 11–12)]]
+
+> [!person-thesis] 主张三｜效度属于推论属性而非工具固有属性，元-元分析不适合直接充当教育政策处方
+> 继承克朗巴赫（Cronbach, 1971）与梅西克（Messick, 1989）的效度传统，威廉指出[[Validity as Inferences|效度]]属于从数据得出推论的属性，验证是持续汇集证据以支持首选解释并排除替代解释的过程。基于此，他断言如[[Visible Learning|可见的学习]]与[[Education Endowment Foundation|教育捐赠基金会]]（EEF）工具包这类[[Meta-meta-analysis|元-元分析]]均值排名在教育政策制定中不应承担直接决策角色。[[Argument_Wiliam_2019_ERE|(Wiliam, 2019, pp. 10–12)]]
+
+---
+
+> [!influence-path] 影响路径
+> - **理论路径** 将高德曼（Goldman, 1976）分析[[Epistemology|认识论]]与克朗巴赫—梅西克效度理论延伸至教育政策与[[Evidence-Based Education|循证教育]]方法论反思，阐明教育知识局部性、临时性与情境依赖性（[[Argument_Wiliam_2019_ERE|Wiliam, 2019]]）。
+> - **方法路径** 通过重审自身能力分组研究揭示遗漏关键协变量对因果归因的影响，警示脱离条件与基线合并[[Effect Size|效应量]]及[[Meta-analysis|元分析]]的局限。
+> - **政策与实践路径** 与保罗·布莱克（Paul Black）等共同推动英国及国际[[Formative Assessment|形成性评价]]（Assessment for Learning）实践，主张以教师批判性研究消费与地方判断替代盲从配方。
+
+> [!evidence-grid-a] 相关研究索引
+> - [[Argument_Wiliam_2019_ERE|Wiliam (2019)]] — 以其《教育研究与评价》长文为蓝本，系统梳理其教育知识局部性理论、四个决策问题框架及对元-元分析政策用途的批判。
+> - [[Argument_Cowen_2019_ERE|Cowen (2019)]] — 评述并回应威廉对循证教育的认识论批判，论证在官僚委托-代理约束下循证体制仍具有制度韧性。
+
+---
+
+> [!debates] 学术争议
+>
+> > [!axis] 认识论局部性批判 vs 官僚委托-代理可行性
+> > 争论在承认教育知识局部性与外推困境的前提下，宏观循证证据工具是否仍在教育治理中具有制度合理性。
+> >
+> > - **[[Argument_Wiliam_2019_ERE|Wiliam (2019)]]** 主张任何干预都受本地条件制约，元-元分析在教育政策制定中不应充当直接依据。
+> > - **[[Argument_Cowen_2019_ERE|Cowen (2019)]]** 指出威廉的认识论批判未能充分回应循证体制的官僚治理功能，在委托-代理信息不对称下循证工具仍是次优可行解。
+
+> [!warning] 未解问题与边界
+> 四个决策问题框架为校本决策提供了清晰启发，但在时间挤压、信息不完整与高度不确定性下，一线教育者如何系统操作化“本地是否有效”的判断仍留待进一步方法设计。[[Argument_Wiliam_2019_ERE|(Wiliam, 2019, pp. 11–12)]]
+
+---
+
+> [!entry-map] 条目关联
+>
+> | 条目 | 类型 | 贡献 |
+> |:-----|:-----|:-----|
+> | [[Formative Assessment]] | 概念 | 英国及国际形成性评价（Assessment for Learning）核心倡导与理论推进者。 |
+> | [[Evidence-Based Education]] | 概念 | 运用分析认识论与四问决策框架系统质疑“什么有效”循证范式（[[Argument_Wiliam_2019_ERE\|Wiliam, 2019]]）。 |
+> | [[Validity as Inferences]] | 概念 | 继承并推广效度属于数据推论属性而非测量工具固有属性的方法论立场。 |
+> | [[Epistemic Stances]] | 概念 | 基于自身能力分组研究反思形成教育知识局部且临时的认识论立场。 |
+> | [[Tracking]] | 概念 | 早期开展能力分组双重差分研究，后据教师质量证据反思混杂归因（[[Argument_Wiliam_2019_ERE\|Wiliam, 2019, p. 8]]）。 |
+> | [[Meta-meta-analysis]] | 方法 | 明确否定二阶元分析排名在教育政策制定中的直接处方角色。 |
+> | [[Education Endowment Foundation]] | 政策 | 批评 EEF 工具包等汇总排名无法替代本地情境与因果条件判断。 |

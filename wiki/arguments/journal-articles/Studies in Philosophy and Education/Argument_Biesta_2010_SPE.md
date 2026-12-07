@@ -1,199 +1,274 @@
 ---
-authors:
-  - "Biesta, G. J. J."
-summary: "从认识论、存在论、实践论三维度识别证据本位教育的三重缺陷（知识缺陷、效力缺陷、应用缺陷），提出价值本位教育作为替代"
+summary: "从认识论、本体论与实践论三个维度剖析证据本位教育的知识缺陷、效力缺陷与应用缺陷，并基于教育的目的性特征论证价值本位教育的规范基础。"
 type: argument
+authors:
+  - "[[Gert Biesta|Biesta, G. J. J.]]"
+source_language: en
+citation: "Biesta, G. J. J. (2010). Why 'what works' still won't work: From evidence-based education to value-based education. Studies in Philosophy and Education, 29(5), 491–503. https://doi.org/10.1007/s11217-010-9191-x"
+year: 2010
+doi: "10.1007/s11217-010-9191-x"
+citation_aliases:
+  - "Biesta, 2010"
+  - "Biesta (2010)"
+isbn: ""
+tags:
+  - theme/evidence-based-education
+  - theme/value-based-education
+  - theme/epistemology
+  - theme/ontology
+  - paradigm/critical
+  - region/global
+related_concepts: []
+related_theories: []
+related_methods: []
+related_instruments: []
+related_persons: []
+related_facts: []
+related_arguments: []
+sources:
+  - "[[sources/Biesta_2010_SPE|Biesta_2010_SPE]]"
+part_of: ""
+status: active
+created: '2026-05-01'
+updated: 2026-12-07
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Biesta_2010_SPE"
 argument_key: "Argument_Biesta_2010_SPE"
 argument_display_title: "Why 'what works' still won't work: From evidence-based education to value-based education"
 argument_kind: "journal-article"
-argument_related_count: 20
-argument_related_level: 2
-argument_related_stars: "⭐⭐"
+argument_related_count: 0
+argument_related_level: 0
+argument_related_stars: "☆"
 argument_related_color: "#dbeafe"
 journal: Studies in Philosophy and Education
-citation: "Biesta, G. J. J. (2010). Why 'what works' still won't work: From evidence-based education to value-based education. Studies in Philosophy and Education, 29(5), 491–503."
-tags:
-- evidence-based-education
-- value-based-education
-- epistemology
-- ontology
-- dewey
-- latour
-- paradigm/critical
-- region/global
-related_concepts:
-  - "[[Research Question]]"
-  - "[[Evidence-Based Education]]"
-  - "[[Epistemology]]"
-  - "[[Determinism]]"
-  - "[[Document]]"
-  - "[[Deficit Framing]]"
-  - "[[Ontology]]"
-  - "[[Causality]]"
-  - "[[Reflexivity]]"
-  - "[[Research Utilization]]"
-  - "[[Academic Achievement]]"
-  - "[[Complexity Reduction]]"
-  - "[[Value-Based Education]]"
-  - "[[Evidence-Based Policy-Making]]"
-  - "[[Phronesis]]"
-  - "[[Open-Mindedness]]"
-related_theories:
-  - "[[Transactional Epistemology]]"
-related_methods:
-  - "[[Experimental Research]]"
-  - "[[Philosophical Analysis in Education]]"
-  - "[[Randomised Controlled Trials]]"
-related_persons: []
-related_facts: []
-related_arguments: []
-sources:
-  - "[[sources/Biesta_2010_SPE|Biesta_2010_SPE]]"
-part_of: ''
-status: draft
-created: '2026-05-01'
-updated: 2026-10-30
-year: 2010
-doi: ""
-citation_aliases:
-  - "Biesta, 2010"
-  - "Biesta (2010)"
+book_title: ""
+publication_place: ""
+publisher: ""
+issuing_organization: ""
 ---
-> [!info] [[Research Question\|研究问题]]
-> [[Evidence-Based Education\|证据本位教育]]（Evidence-Based Education）的设想——专业实践（如教育）应以科学研究证据为基础——在何种意义上是可行的？它对证据的期待在[[Epistemology\|认识论]]、存在论和实践论三个维度上存在什么结构性缺陷？如果证据本位不可行，什么应该取而代之？
->
-> > “因此，重要的问题不在于证据在专业行动中是否应该发挥作用，而在于它应该发挥什么样的作用。”
-> ("The important question, therefore, is not whether or not there should be a role for evidence in professional action, but what kind of role it should play.")
 
-> [!abstract] 理论框架
-> - **Dewey 的交易[[Epistemology\|认识论]]（[[Transactional Epistemology]]）** — 替代表象认识论（representational epistemology），论证[[Experimental Research\|实验研究]]无法产生未来确定性的知识
-> - **系统理论（Systems Theory）** — 封闭/开放/递归/符号系统的区分，论证社会领域的非[[Determinism\|决定论]]特征
-> - **Latour 的计量学（Metrology）** — 论证"科学成就"并非知识应用到世界，而是世界被改造为实验室条件
-> - **教育的 teleological 特征** — 教育是目的性（telos-driven）实践，价值先于效果
->
-> 论文的方法论立场：概念分析 + 哲学论证，属于教育哲学的分析传统。
+---
 
-> [!info] 研究方法
-> - **方法**[[Philosophical Analysis in Education]] — 以三个维度（[[Epistemology\|认识论]]、存在论、实践论）为框架，逐一展开概念分析和逻辑论证
-> - **论证结构** 每个维度先区分两种"解读"（representational vs. transactional / closed vs. open / application vs. incorporation），再识别一个"缺陷"
-> - **数据来源** 哲学[[Document|文献]]（Dewey、Latour）、系统理论、教育研究方法论文献
+> [!question]
+> 专业实践（尤其是教育）应当建立在科学研究证据之上或受其指导的设想在何种意义上可行？循证实践围绕“什么有效”所形成的认识论、本体论与实践论假设存在哪些结构性缺陷？既然证据无法独自支撑教育实践，何种规范性框架应当确立教育行动的方向？
 
-> [!example] 核心论证
-> ### 三重[[Deficit Framing\|缺陷框架]]
->
-> Biesta 在[[Epistemology\|认识论]]、存在论和实践论三个维度逐一拆解[[Evidence-Based Education\|证据本位教育]]的前提假设。
->
-> **第一重：知识缺陷（Knowledge Deficit）——认识论维度**
->
-> - 证据本位教育隐含着**表象认识论** 知识是对世界的准确再现，因此通过实验获得的"真知识"可以预测未来
-> - 但实验方法本身要求**介入**世界（而非旁观），这恰好与表象认识论矛盾
-> - 出路是转向 **Dewey 的交易认识论** 实验产生的知识是**关于过去行动与后果关系的知识**——它只能告诉我们"什么曾经有效"（what has worked），而非"什么将会有效"（what will work）
-> - 因此存在结构性的知识缺口：研究证据只能提供**可能性**，无法提供**确定性**
->
-> > “一种交互性认识论允许我们对过去什么曾经有效做出有保证的断言，但不能对未来什么将会有效做出断言。”
-> ("A [[Transactional Epistemology]] allows us to make warranted assertions about what has worked in the past but not about what will work in the future.")
->
-> **第二重：效力缺陷（Efficacy Deficit）——存在论维度**
->
-> - "什么有效"的讨论假设了**机械论存在论（mechanistic [[Ontology]]）** 在封闭的[[Determinism\|决定论]]系统中，[[Causality\|因果关系]]是线性的、可预测的
-> - 但教育是**开放的、递归的、符号的系统**
->   - 开放：与外部环境互动
->   - 递归：学生和教师基于自己的理解和解释行动（[[Reflexivity\|反思性]]）
->   - 符号：互动基础是意义和解释，而非物理推拉
-> - 因此，干预与效果之间的联系**至多是概率性的、非线性的**——这与医学或农业的因果逻辑截然不同
->
-> > “许多关于‘什么有效’的谈论都是在机械论本体论的假设下运作的，而这在人类互动领域实际上是个例外，并非寻常状态。”
-> ("Much talk about 'what works' operates on the assumption of a mechanistic ontology that is actually the exception, not the norm in the domain of human interaction.")
->
-> **第三重：应用缺陷（Application Deficit）——实践论维度**
->
-> - 证据本位教育的叙事假设医学的进步来自"科学知识的应用"
-> - 但 **Latour** 在《法国的巴斯德化》(1988)中论证了相反的因果：巴斯德的疫苗技术能在法国农村"起作用"，不是因为知识被"应用"到农村——而是因为法国农村**先被改造**为类实验室条件
-> - Latour 将此称为 **计量学（metrology）** 创造"着陆跑道"让事实和机器可以"旅行"
-> - 因此，"应用知识"的叙事隐藏了实际发生的巨大改造工作——以及其中的**权力运作**
->
-> > “从来没有人见过实验室事实走到外面，除非首先把实验室运用到‘外部’情境中，并将该情境进行转化，使其符合实验室的规定。”
-> ("No one has ever seen a laboratory fact move outside unless the lab is first brought to bear on an 'outside' situation and that situation is transformed so that it fits laboratory prescriptions.") (Latour, 1983, p. 166, p. 499)
->
-> ### 从证据本位到价值本位
->
-> 三重缺陷共同否定了证据可以作为教育实践的唯一或主要基础。但更根本的论证来自**教育的 teleological 特征**
->
-> - 教育是目的性实践——由 *telos*（目的）框定
-> - "什么有效"的问题永远**从属于**"我们想要达成什么"的问题
-> - 证据始终在**手段层面**运作；教育的方向来自**价值判断**
-> - 因此，**价值优先于证据**——这不是在否认证据，而是将其定位为从属角色
->
-> > “关于‘什么有效’的问题——也就是关于教育行动有效性的问题——总是次于关于目的的问题。”
-> ("Questions about 'what works' — that is questions about the effectiveness of educational actions — are always secondary to questions of purpose.")
->
-> ### 两种价值判断
->
-> Biesta 区分了教育中对[[Research Utilization\|证据使用]]的两种价值判断：
->
-> 1. **一般价值判断** 即使我们有最强证据表明某手段有效，我们仍可能基于伦理决定不使用它（例如：为了[[Academic Achievement\|学业成绩]]把儿童带离家庭，虽然在技术上有据可循但在伦理上不可接受）
-> 2. **教育价值判断** 教育中手段与目的存在**内在关系**——手段不仅达成目的，还**教会学生关于手段本身的东西（例如：使用惩罚可能在技术上有效，但它教会学生"以暴力实现意志是允许的"——Carr, 1992, p. 249）**
+> [!claim] 核心主张
+> [[Evidence-Based Education|证据本位教育]]在认识论、本体论与实践论三个维度上分别面临结构性的知识缺陷、效力缺陷与应用缺陷，这些缺陷凸显了规范性、权力与价值在教育中的核心地位；由于教育是一项由目的（telos）框定的实践，价值构成教育实践得以存在的前提，应当以[[Value-Based Education|价值本位教育]]替代证据本位教育，使证据始终从属于关于教育目的与手段正当性的价值判断。
 
-> [!success] 主要发现
-> 1. **三重缺陷分别挑战了[[Evidence-Based Education\|证据本位教育]]的不同前提** 知识缺陷挑战了"研究能提供确定性"的假设；效力缺陷挑战了"社会因果可被确定"的假设；应用缺陷挑战了"进步来自知识应用"的假设
->
-> 2. **证据本位教育实际上是一个价值真空的项目** 如果证据是唯一基础，教育实践将"完全没有方向"
->
-> 3. **复杂性化简作为权力运作** 使事物"可工作"的过程——在学校通过时间表、课程、评估等方式减少可能性空间——本质上是**政治行为**，涉及谁有权为谁减少选择
->
-> 4. **价值构成教育实践的存在条件** 没有规范性取向和目的表述，教育实践就不存在——至少不作为**教育**实践存在
+> [!concept-lens] 阅读透镜
+> - **对象** 全球范围内兴起的循证实践与[[Evidence-Based Education|证据本位教育]]话语，重点剖析政策制定者对“什么有效”及[[Randomised Controlled Trials|随机对照试验]]（Randomised Controlled Trial, RCT）的过度期待。
+> - **张力** 实验介入的知识生成方式与表象认识论的确定性诉求之间的冲突、封闭机械因果假设与教育开放符号系统之间的冲突，以及“知识应用”叙事与技术科学网络改造现实之间的冲突。
+> - **贡献** 在既有“民主缺陷”批判之外，系统建构认识论、本体论与实践论三重缺陷分析框架，引入[[Complexity Reduction|复杂性化简]]与[[Latour's Metrology|拉图尔计量学]]解释干预起效的政治机制，并提出以价值为优先的[[Value-Based Education|价值本位教育]]替代方案。
 
-> [!quote] 关键引用
-> > “总而言之，这些缺陷不仅对循证实践的理念本身提出了一些重要问题，而且还凸显了规范性、权力和价值观的作用。”
-> ("Taken together these deficits not only raise some important questions about the very idea of evidence-based practice but also highlight the role of normativity, power and values.")
->
-> > “教育系统通常是开放系统……干预与效果之间的联系是非线性的，并且最多只是概率性的。”
-> ("Educational systems are generally open systems... the connections between intervention and effect are non-linear and, at most, probabilistic.")
->
-> > “因此，化简复杂性应当被理解为一种政治行为。”
-> ("[[Complexity Reduction]] should therefore be understood as a political act.")
->
-> > “如果没有规范性的导向，没有关于什么是教育上可取之物的决策，没有对教育实践最终目的（telos）的阐明，这些实践根本就不存在——或者至少它们不会作为教育实践而存在。”
-> ("Without normative orientations, without decisions about what is educationally desirable, without an articulation of the telos of educational practices, these practices simply do not exist — or at least they do not exist as educational practices.")
->
-> > “如果证据是教育实践的唯一基础，教育实践将完全失去方向。这就是为什么在教育中，价值观必须放在首位的一个原因。”
-> ("If evidence were the only base for educational practice, educational practice would be entirely without direction. This is one reason why, in education, values come first.")
+---
 
-> [!warning] 局限性与批评
-> ### 哲学论证的实操距离
+> [!framework-table] 理论工具箱
+> | 理论工具 | 解释功能 |
+> |----------|----------|
+> | **交易认识论**<br>[[Transactional Epistemology]] | 源自约翰·杜威（[[John Dewey]]）实用主义哲学，把实验产出的知识界定为过去行动与后果之间的关系记录，用于揭示表象认识论与实验方法论的矛盾及“知识缺陷”。 |
+> | **系统理论与复杂性化简**<br>[[Complexity Reduction]] | 区分封闭、开放、递归与符号系统，将教育定位为开放递归符号系统，阐明干预效果的非线性与概率性特征（“效力缺陷”），并把学校制度解释为具有政治属性的复杂性化简。 |
+> | **拉图尔计量学**<br>[[Latour's Metrology]] | 借用布鲁诺·拉图尔（[[Bruno Latour]]）对技术科学的剖析，说明实验室事实外移依赖外部环境向实验室条件的转化与网络纳入，从而解构循证实践的“知识应用”假设（“应用缺陷”）。 |
+> | **教育目的论与价值本位框架**<br>[[Value-Based Education]] | 将教育界定为目的性实践（teleological practice），区分一般价值判断与教育价值判断，论证手段与目的的内在联系以及价值对证据的规范性优先地位。 |
+
+> [!warrant]- 理论如何支撑论证
+> 四项理论工具依次承担“解构前提”与“重构基础”的双重任务：杜威的[[Transactional Epistemology|交易认识论]]、系统理论与[[Latour's Metrology|拉图尔计量学]]分别对应认识论、本体论与实践论三个层面，逐层拆解“实验能提供未来确定性”“教育因果呈机械线性”“科学进步源于知识直接应用”三项隐含前提；由此暴露的权力运作与规范选择问题，再由教育目的论框架承接，推出价值构成教育实践存在条件的最终判断。
+
+---
+
+> [!method-panel] 研究设计
+> | 模块 | 材料与处理方式 |
+> |------|----------------|
+> | **概念与词源剖析**<br>Conceptual Analysis | 以《牛津英语词典》对“证据”的界定及认识论中“经辩护的真信念”定义为起点，辨析证据、知识、真值判断与专业行动之间的逻辑关系。 |
+> | **三维对偶解读与缺陷识别**<br>[[Philosophical Analysis in Education]] | 围绕[[Epistemology|认识论]]、[[Ontology|本体论]]与实践论三个维度，在每个维度建立两种竞争性解读（表象对交易、封闭对开放、应用对纳入），据此识别知识缺陷、效力缺陷与应用缺陷。 |
+> | **跨学科理论综合与规范建构**<br>Normative Reconstruction | 整合杜威实用主义认识论、社会系统理论、拉图尔科学技术学文献及教育哲学关于手段-目的关系的论述，辅以医学、农业、商业组织与学校教育实例，论证[[Value-Based Education|价值本位教育]]的规范结构。 |
+
+---
+
+> [!logic-map]- 核心论证逻辑链
+> ```mermaid
+> flowchart LR
+>     A["循证实践窄化证据为RCT真知识"]
+>     B["认识论：表象 vs 交易 -> 知识缺陷"]
+>     C["本体论：封闭 vs 开放 -> 效力缺陷与复杂性化简"]
+>     D["实践论：应用 vs 纳入 -> 应用缺陷与计量学"]
+>     E["暴露规范性、权力与价值问题"]
+>     F["教育作为目的性实践：价值本位教育"]
 >
-> **批评内容** Biesta 的论证停留在哲学层面（[[Epistemology\|认识论]]、存在论、实践论的概念分析），未提供[[Value-Based Education\|价值本位教育]]如何在教师教育和课堂实践层面具体操作的路线图。Cartwright and Hardie (2012) 在 *[[Evidence-Based Policy-Making|Evidence-Based Policy]]: A Practical Guide to Doing It Better* 中提供了从交易认识论视角进行政策评估的操作性建议，部分回应了这一批评——但 Biesta 本人未进行这一层面的工作。
+>     A --> B
+>     A --> C
+>     A --> D
+>     B --> E
+>     C --> E
+>     D --> E
+>     E --> F
+> ```
+
+---
+
+> [!claim|step] 论证步骤一　循证实践将宽泛的“证据”窄化为实验科学关于“什么有效”的真知识，进而引发对专业实践的不当期待
+> 证据在概念上服务于信念辩护并要求专业判断，但在政策与循证实践中常被缩减为随机对照试验产出的科学知识，导致政策层面对证据寄予难以实现的期待，甚至威胁专业自主与民主审议。
+
+> [!sub-claim] 1. 证据的本义指向信念辩护与权衡判断，循证实践却将其收窄为实验科学知识
+
+专业工作宣称拥有对人类生活有价值的专门知识与技能（Freidson, 1994, p. 167），且以增进人类福祉为导向，因此让证据在专业行动中发挥作用具有直观吸引力。该理念自 20 世纪 90 年代初兴起于医学（Guyatt et al., 1992），随后经由社会工作与指导服务，乃至图书情报实践延伸至教育领域（Wiseman, 2010）。
+
+按照《牛津袖珍现代英语词典》（2009）的定义，证据是“表明某一信念或命题为真或有效的既有事实或信息集合”。若将知识界定为“经辩护的真信念”（尽管 Gettier, 1963 对此提出过反例），真假归属的是信念本身，证据则用于为信念提供辩护理由。这一区分说明两层含义：证据的范围可以宽于严格意义上的真知识（如法庭上的证词与目击报告），且证据与真理之间需要人对不同证据的相对权重作出判断，而缺乏机械对应关系。
+
+实际讨论中（参见 Hammersley, 2009），“证据”往往被粗略地限定在认知层面，等同于真知识，继而被进一步压缩为科学研究知识，最终聚焦于[[Experimental Research|实验研究]]尤其是[[Randomised Controlled Trials|随机对照试验]]（RCT），视之为生产“什么有效”有效知识的唯一可靠途径。专业实践通常通过发起干预以促成更理想的状态，“什么有效”由此占据中心位置。
+
+> [!sub-claim] 2. 对证据的过度期待会挤压专业判断，甚至演变为排斥无证据支撑行动的极权倾向
+
+> [!warrant] 反思证据“能发挥何种作用”的紧迫性
+> 探讨证据应当在专业行动中扮演何种角色，必须同步反思证据能够扮演何种角色，避免对证据抱有无法实现的期待（Otto et al., 2009）。政策制定者在吸纳循证理念时往往对证据期待过高（Weiss et al., 2008）。当政策立场主张专业人员只被允许采取已有正面研究证据支持的做法时，便构成 Holmes et al. (2006) 所指认的极权主义乃至“微观法西斯主义”倾向。既有讨论已揭示这种证据运用方式给教育带来的“民主缺陷”，即以技术证据取代[[Professional Judgment|专业判断]]与关于教育目的的公共民主审议（Biesta, 2007）；学界围绕医学模式是否适用于教育也持续存在分歧（Hammersley, 2005; Smeyers & Depaepe, 2006; Cornish & Gillespie, 2009; St. Clair, 2009; Prenzel, 2009）。
+
+---
+
+> [!claim|step] 论证步骤二　认识论维度存在结构性“知识缺陷”：实验介入只能产生关于过去行动与后果关系的可能性知识，无法提供面向未来的行动规则
+> 循证实践隐含的表象认识论与它所推崇的实验方法论存在内在张力；转向杜威的交易认识论后，实验知识只能对过去何种做法曾经有效作出有依据的断言，知识与当下行动情境之间始终存在结构性缺口。
+
+> [!sub-claim] 1. 表象认识论把实验介入视为对客观世界的扭曲，唯有交易认识论能自洽地容纳实验方法
+
+循证实践的常规辩护依赖表象认识论（representational epistemology），假定真知识是对独立于认知者的外部世界的准确再现。依此逻辑，一旦积累足够研究以穷尽教育现实的全部要素，人们便能确定地预言“只要实施 A，B 必然发生”，目前缺乏完美证据库便只被视作资源统筹不足的实践问题（Prenzel, 2009）。
+
+表象认识论与实验方法论之间潜藏着根本矛盾。杜威（Dewey, 1929）将表象认识论称为“旁观者知识观”（spectator view of knowledge），它假定世界静止且不受观察者影响；实验却必然是对世界的介入。在旁观者视角下，任何介入都只能被视为对现实的扭曲（量子物理的阐释也面临类似困境）。化解这一矛盾的路径，在于沿用杜威（Dewey, 1929; Biesta & Burbules, 2003）确立的[[Transactional Epistemology|交易认识论]]，考察介入式实验对知识性质的真正含义。
+
+> [!contrast-table] 表象认识论与交易认识论的根本分歧
+> | 比较维度 | 表象认识论（旁观者知识观） | [[Transactional Epistemology\|交易认识论]]（参与者知识观） |
+> |---|---|---|
+> | 知识本质 | 对独立于认知者的静态外部世界的准确再现 | 人类行动与其后果之间的关系知识，呈现为随介入而显现的世界 |
+> | 认知者与实验角色 | 认知者为旁观者，实验介入构成对现实的扭曲 | 认知者为演化宇宙的参与者，实验介入是获取知识的必要条件 |
+> | 客观性与完整性 | 假定可通过充分研究逼近完整、客观的知识库 | 超越传统主客观二分，因介入会改变世界，完整静态知识不可得（区别于卡尔·波普尔（Karl Popper）的主观逼近论） |
+> | 时间指向与确定性 | 延伸至未来，承诺跨情境的确定性预测 | 限定于过去，仅能提供“过去什么曾有效”的有依据断言（warranted assertions） |
+> | 对专业行动的功能 | 充当行动规则乃至指令的依据 | 提供理解当下问题的新视角与解题假设，使行动更明智（more intelligent） |
+
+> [!sub-claim] 2. 交易认识论揭示知识与行动情境之间存在结构性而非暂时性的知识缺陷
+
+> [!warrant] 知识缺陷的结构性含义
+> 在[[Transactional Epistemology|交易认识论]]下，实验研究聚焦行动与后果的关系，确实能够说明“过去什么曾有效”，却无法保证过去成立的关系在未来必然重演。关于过往有效性的知识在当下极具价值，因为它能启发专业人员以新视角理解眼前处境并形成问题解决假设；但它无法产出行动规则，更无法产出行动指令。实验所能生成的知识与该知识在具体情境中的使用方式之间，存在永久且结构性的**知识缺陷（knowledge deficit）**，“知识基础”对于实践而言永远无法自足。
+
+---
+
+> [!claim|step] 论证步骤三　本体论维度存在结构性“效力缺陷”：教育属于开放、递归且以意义为媒介的符号系统，规律性来自作为政治行为的复杂性化简
+> “什么有效”的常规表述假定了封闭决定论的机械因果观，而教育互动运行于开放、递归且依赖意义诠释的符号系统之中；教育情境里之所以仍能出现稳定秩序，依靠的是通过缩减行动选项实现的复杂性化简。
+
+> [!sub-claim] 1. 教育作为开放递归符号系统，使干预与效果的联系呈非线性且至多为概率性
+
+“什么有效”的常见设想把干预视为原因、把结果视为必然产物，假定在最优条件下原因必然触发结果。这种“魔弹式”[[Causality|因果观]]在系统理论语境中仅适用于与环境隔绝的封闭决定论系统（closed deterministic systems），在人类互动领域属于例外情形，构成机械论[[Ontology|本体论]]（mechanistic ontology）假设。因此，罗伯特·斯莱文（[[Robert Slavin]]）以医学和农业领域的进步类比教育，主张教育实践者应接受以 RCT 为核心的证据基础（[[Argument_Slavin_2002_ER|Slavin, 2002, p. 16]]），忽视了教育动态机制与马铃薯种植或化学反应的根本差异。
+
+> [!feature] 教育系统的三重本体论特征
+> - **开放系统（open system）** 教育过程持续与外部环境发生互动，无法像实验室封闭系统那样隔绝外界变量，因此至多以概率方式运作。
+> - **递归系统（recursive system）** 系统由具备思考能力的人构成，教师与学生会依据自身的理解与诠释调整行动，系统行为源于外部因素与内部动态的叠加。
+> - **符号系统（semiotic system）** 师生之间的互动媒介是意义与诠释，而非物理推拉作用力。
+
+由于社会与教育领域在结构上属于开放、非决定论的递归符号系统，干预与效果之间的联系呈非线性且至多具有概率性，这构成了循证实践的**效力缺陷（efficacy deficit）**。
+
+> [!sub-claim] 2. 教育中的可预测秩序源于缩减行动选项的复杂性化简，本质上是行使权力的政治行为
+
+在面临效力缺陷的开放系统中，事物得以“运作”并显现规律性的关键机制在于[[Complexity Reduction|复杂性化简]]（Osberg & Biesta, 2010），即减少系统内各要素可用的行动选项数量。在商业组织中，快餐店大幅压缩顾客与员工的选项以换取流畅快捷的运转，呼叫中心则通过话术规程确保流程按利于接线员的顺序全面覆盖。学校制度同样以层层化简运作，使开放系统趋近于较少开放的系统。
+
+> [!feature] 学校制度中的复杂性化简机制
+> - **空间与制度隔离** 现代学校教育通过赋予人类学习专门的社会位置，并借助校舍建筑把学习从日常生活中隔离开来。
+> - **时间边界规制** 学年、课程表与教学大纲为学习划定明确的时间框架。
+> - **人群与内容约束** 将年龄、能力或学业水平相近的学生编入同组，通过分阶段课程使其接触统一内容。
+> - **评价与考试筛选** 通过评估与考试制度，从学校教育可能产生的海量结果中仅挑选出被认定为有价值的少数结果。
+
+由此形成的输入-输出规律属于社会建构，而非自然生成的法则。复杂性化简本身并无先验好坏，既可能促成有益秩序，也可能带来压抑限制；但凡试图缩减系统内行动者可用选项的举措，均涉及权力的行使，核心关切在于究竟由谁有权为谁缩减选择。复杂性化简因此必须被理解为一种政治行为。
+
+---
+
+> [!claim|step] 论证步骤四　实践论维度存在“应用缺陷”：现代科学在外部世界起效依靠拉图尔计量学式的网络纳入，而非孤立知识的直接应用
+> 援引医学和农业的成功来论证循证教育，依赖“科学知识直接应用于实践”的叙事；拉图尔的科学社会学研究表明，实验室成果得以在外起效，前提是外部世界先被改造为符合实验室规定的条件并纳入技术科学网络。
+
+> [!sub-claim] 1. 拉图尔计量学揭示，科学事实外移依靠改造外部情境与建造着陆跑道
+
+主张教育转向循证实践的常见理据，是将医学和农业的巨大进步归功于实践者把以 RCT 为代表的科学证据作为实践基础（[[Argument_Slavin_2002_ER|Slavin, 2002, p. 16]]）。布鲁诺·拉图尔（[[Bruno Latour]]）在《行动中的科学》（Latour, 1987）与《法国的巴斯德化》（Latour, 1988）中批判了这种把现代技术科学影响力理解为“实验室产出事实与机器，再分发并应用于外部世界”的认识论解释。
+
+> [!tension] 现代技术科学影响社会的两种实践解读
+> - **应用视角（Application）** 假定实验室产出的知识具有特殊真理性，可直接从实验室分发并应用于既有的外部实践，实践进步即源于对这些科学知识的采纳。
+> - **纳入视角（Incorporation）** 实验室事实唯有在外部情境先被改造以符合实验室规定时才能外移（Latour, 1983, p. 166）。巴斯德的疫苗技术能在法国乡村奏效，前提是法国农场的关键环节先行接受改造并遵守有限的实验室规程（Latour, 1983, p. 152; 1988）。拉图尔将把外部改造成供事实和机器存活之世界的工程称为[[Latour's Metrology|计量学]]（metrology，Latour, 1987, p. 251），即铺设使事实无阻力流转的“着陆跑道”（Latour, 1987, p. 253），本质上是把社会纳入狭长的技术科学网络（Latour, 1983, p. 167）。
+
+医学领域最直观地展现了这一纳入过程。部分医学技术依靠个体自行营造条件（如服药禁酒或避免驾车），更多技术则只能在严格受控的医院环境中生效。医院因此充当实验室与日常生活之间的“半途之家”（halfway house）。
+
+> [!sub-claim] 2. “知识应用”叙事遮蔽了改造实践的权力网络，并压缩人们以其他方式思考与行动的空间
+
+> [!warrant] 应用缺陷的隐形化与意识形态效应
+> 医院、照护机构与全科医生的普及虽然带来诸多益处，却同时嵌于庞大的医疗-制药复合体（medico-pharmaceutical complex），汇集众多人员与器物并牵连资金、职业路径与利益网络，使人们极难就健康与医疗另辟蹊径。“替代医学”（alternative medicine）这一称谓本身便凸显了“正常”范式的支配力量。将现代科学的社会影响表述为“科学知识的应用”，不仅遗漏了改造外部世界以使知识可应用所需的庞大工作，甚至可能发挥意识形态功能，令实践被纳入特定技术网络的过程隐形化。这一盲区构成循证实践的**应用缺陷（application deficit）**，并直接引向规范性、权力与价值问题。
+
+---
+
+> [!claim|step] 论证步骤五　教育的目的性特征与手段-目的内在联系确立了价值优先地位，使价值本位教育成为证据本位教育的规范替代
+> 教育是由目的框定的规范性实践，缺乏价值判断便会完全丧失方向；无论是证据本位实践还是弱化的证据知情实践，任何证据的采用都必须接受一般价值判断与教育价值判断的双重过滤，价值由此构成教育实践得以存在的根本条件。
+
+> [!sub-claim] 1. 教育的目的性特征决定了“什么有效”始终从属于“我们想要达成什么”
+
+三重缺陷与[[Complexity Reduction|复杂性化简]]共同表明，任何有意识缩减复杂性的举措都表达着关于“什么是可取的”规范偏好。这一特征在教育中尤为关键：教育是**目的性实践（teleological practice）**，始终由 *telos*（目的或旨归）所框定，教育行动与制度安排的决策必须着眼于其预期促成之结果的可取性。
+
+因此，关于“什么有效”即教育行动有效性的问题，永远次于关于目的的问题。唯有先回答希望达成什么，才能在充分顾及上述三重局限的前提下探讨实现路径。证据至多提供行动与后果之间可能联系的信息，完全位于教育的**手段层面**。若证据成为教育实践的唯一基础，教育实践将彻底失去方向，这正是教育中价值居于首位的核心理由（参见 Ax & Ponte, 2010）。
+
+> [!sub-claim] 2. 即使采用弱化的证据知情实践，证据运用仍须经过一般价值判断与教育价值判断的双重过滤
+
+即便支持者退一步主张[[Evidence-Informed Practice|证据知情实践]]（evidence-informed practice），每当专业人员考虑是否采用某项关于行动与后果关系的知识时，仍须作出价值判断（Smith, 2006; Biesta, 2009）。这种价值判断包含两个层面。
+
+> [!contrast-table] 教育中运用证据时的两种价值判断
+> | 维度 | 一般价值判断（General Value Judgement） | 教育价值判断（Educational Value Judgement） |
+> |---|---|---|
+> | 判断焦点 | 即使某手段被证明最有效，在伦理与整体福祉上是否应当采用 | 手段本身向学生传递了何种教育意涵 |
+> | 理论依据 | 效率无法替代对干预与不干预之潜在收益和伤害的综合伦理权衡 | 教育中手段与目的存在**内在关系**，教学方式对目的具有非中立性，本身也在教导学生 |
+> | 代表例证 | 强证据表明家庭环境影响学业成就，但多数情形下社会不会仅为提高学业机会就把儿童带离父母；即便在极少数情形下采取带离，依据也是复杂的伦理权衡而非效率知识 | 惩罚或许有充分证据表明有效且利大于弊，但教育者仍可能拒绝使用，因为它会教导儿童“在最终关头以暴力强行贯彻意志是恰当或被允许的”（Carr, 1992, p. 249）；奖励的使用同理 |
+
+> [!sub-claim] 3. 价值构成教育实践的存在条件，循证实践工程亟需在承认局限的基础上重构
+
+价值不仅是教育实践的组成要素，更是其**构成性条件** 缺少规范性导向、关于何为教育上可取之物的决策以及对教育目的（telos）的阐明，这些实践便不复存在，至少不再作为教育实践而存在。唯有在明确教育目的的前提下，证据与有效性问题才开始具备意义；否则连应当生成或收集何种证据都无从谈起。而且，即便目的业已确立，证据也无法接管决策，仍须经由“何为教育上可取”的判断持续过滤。将[[Value-Based Education|价值本位教育]]确立为替代方案，旨在把证据置于从属于教育价值的位置，同时结合知识的边界、社会互动的开放性、权力运作以及医学和农业进步其实缺乏“单纯应用科学证据”之实证支持的事实，对整个循证实践工程进行根本重思。
+
+---
+
+> [!finding-cards] 核心发现
+> 1. **三重结构性缺陷解构循证前提** 证据本位实践在认识论上受限于只能记录过往可能性的“知识缺陷”，在本体论上受限于开放递归符号系统的“效力缺陷”，在实践论上受限于遮蔽网络改造与权力运作的“应用缺陷”。
+> 2. **复杂性化简与计量学揭示“有效”的政治本质** 教育与医疗领域中干预之所以能产生稳定效果，依靠的是通过校舍、课表、考试或医院等机制缩减行动选项并将外部情境纳入技术科学网络，此类秩序建构本质上是权力与政治行为。
+> 3. **价值优先于证据并构成教育实践的存在条件** 教育的目的性特征与手段-目的内在联系决定了“什么有效”始终从属于目的追问；证据处于手段层面，其采用必须经过一般价值判断与教育价值判断的双重过滤。
+> 4. **价值本位教育重新定位证据的从属角色** 提出价值本位教育旨在为教育者提供抵御不当政策期待和干预的哲学理据，将证据从实践基础重新定位为受规范性目的引导的辅助资源。
+
+---
+
+> [!citation-card] 证据在专业行动中应扮演何种角色
+> 因此，重要的问题在于证据应当在专业行动中发挥何种作用，而不在于它是否应当发挥作用。
 >
-> **影响** 此局限使得 Biesta 的论文更多被用作批判武器（"为什么 [[Evidence-Based Education\|EBE]] 不可行"），而非建设性方案（"如何实施价值本位教育"）。其在教师群体中的直接影响力有限。
+> *The important question, therefore, is not whether or not there should be a role for evidence in professional action, but what kind of role it should play.*
+
+> [!citation-card] 交易认识论与知识的时间边界
+> 交易认识论允许我们对过去什么曾经有效作出有依据的断言，但无法对未来什么将会有效作出断言。
 >
-> **目前状态** Biesta 在后续著作（*Good Education in an Age of Measurement*, 2010a）中对教育目的论进行了更充分的阐述，但操作性路线图仍然缺失。
+> *A transactional epistemology allows us to make warranted assertions about what has worked in the past but not about what will work in the future.*
+
+> [!citation-card] 机械论本体论在人类互动领域的例外性
+> 许多关于“什么有效”的谈论都运作于机械论本体论的假设之上，而这种假设在人类互动领域其实是例外，远非常态。
 >
-> ### "价值"的界定问题：谁的价值观？
+> *Much talk about 'what works' operates on the assumption of a mechanistic ontology that is actually the exception, not the norm in the domain of human interaction.*
+
+> [!citation-card] 复杂性化简的政治属性
+> 复杂性化简因此应当被理解为一种政治行为。
 >
-> **批评内容** Biesta 将教育定义为 teleological practice（目的性实践），但未充分展开回答一个关键政治问题：在多元社会中，教育的目的（telos）由谁来决定？如何处理不同群体之间的价值冲突（如宗教群体 vs. 世俗群体对性教育的目的分歧）？
+> *Complexity reduction should therefore be understood as a political act.*
+
+> [!citation-card] 价值构成教育实践的存在条件
+> 如果没有规范性导向，没有关于何为教育上可取之物的决策，也没有对教育实践目的（telos）的阐明，这些实践便根本不存在，至少不再作为教育实践而存在。
 >
-> **Biesta 可能的回应** Biesta 强调教育目的需要通过民主协商来确定——这暗示价值判断不是技术官僚或研究者的特权，而是民主公共领域的事务。但这更多是方向性指引，而非具体的冲突解决机制。
+> *Without normative orientations, without decisions about what is educationally desirable, without an articulation of the telos of educational practices, these practices simply do not exist—or at least they do not exist as educational practices.*
+
+> [!citation-card] 价值在教育中居于首位
+> 如果证据是教育实践的唯一基础，教育实践将完全失去方向。这正是教育中价值必须居于首位的理由之一。
 >
-> **目前状态** 此批评在教育政治哲学领域持续。Gutmann & Thompson 的审议民主（deliberative democracy）框架可能为价值冲突问题提供补充资源，但 Biesta 在本文中未进行这一对接。
->
-> ### 证据角色的精确定位不明确
->
-> **批评内容** Biesta 反复强调证据在价值本位教育中"从属但仍有角色"，但这个角色的边界未得到系统阐述。在什么条件下证据应该主导决策？在什么条件下应该让位给价值判断？两者之间的权重如何确定？
->
-> **影响** 这一模糊性使得 Biesta 的框架容易被误解为"反证据"或"证据无关紧要"——尽管 Biesta 明确否认这一解读。在政策辩论中，支持 EBE 的一方可以轻易地将 Biesta 的立场描绘为"放弃对有效性的追求"。
->
-> **目前状态** 此边界问题在实践中可能无法被"解决"——它属于 Aristotelian [[Phronesis]]（实践智慧）的领域，即需要基于具体情境进行判断，而非通过一般性规则预先规定。
->
-> ### 对量化方法的可能过度排斥
->
-> **批评内容** 批评者（如 Slavin, 2019）可能指出 Biesta 低估了在特定条件下——如强控制的学校情境（高复杂性化简情境）——量化证据的实际效用。当学校已通过时间表、课程、评估等方式大幅减少了系统的[[Open-Mindedness|开放性]]后，[[Randomised Controlled Trials\|RCT]] 产生的[[Causality\|因果推断]]在类似条件下的可迁移性可能比 Biesta 承认的更高。
->
-> **Biesta 的回应线索** Biesta 会回应说，高度化简的学校情境恰恰依赖权力运作来维持其"封闭性"——这不是自然的因果规律，而是政治建构——因此"有效"既是技术问题也是政治问题。但这一回应可能承认了在给定的化简条件下量化证据具有一定的局部效用。
->
-> **目前状态** 此张力是 EBE 辩论中认识论与政治经济学的核心交汇点之一——量化证据在何种条件下有效，与其说是方法论问题，不如说是制度条件问题（参见 Cowen, 2019 对 EBE 官僚功能的制度分析）。
+> *If evidence were the only base for educational practice, educational practice would be entirely without direction. This is one reason why, in education, values come first.*
+
+---
+
+> [!warning] 自述局限
+> - **复杂性化简的反向效应未展开** 缩减复杂性的举措在多大程度上会同时增加系统的复杂性，因篇幅限制未作深入分析，可参见 Rasmussen (2010) 基于尼克拉斯·卢曼（Niklas Luhmann）系统理论的相关探讨。
+> - **认识论立场的限定性** 对[[Transactional Epistemology|交易认识论]]的援引不以主张其具有一般哲学优越性为前提，也未介入“完全或客观知识是否可能”的抽象争论，仅聚焦于化解循证实践支持者所推崇的实验方法论与其隐含的表象认识论之间的内在矛盾。
+> - **论证定位偏向批判与辩护** 整体分析主要面向教育者及其他专业人员，旨在提供抵御政策制定者对证据的不当期待与不当实践干预的哲学理据，未提供课堂层面的操作性实施规程。
+
+---
 
 ## 来源
 
