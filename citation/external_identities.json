@@ -43796,6 +43796,14 @@
       "seen_in": [],
       "title": "Meta-analysis of the effects of type and combination of feedback on children's discrimination learning."
     },
+    "Gettier, 1963": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Studies in Philosophy and Education/Argument_Biesta_2010_SPE.md"
+      ],
+      "title": "Is justified true belief knowledge?"
+    },
     "Gettinger, 1993": {
       "datasets": [
         "eef:feedback"
@@ -62041,6 +62049,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Zhang_2022_EPR.md",
         "wiki/concepts/learning-science-cognitive-science/Productive Failure.md"
       ],
       "title": ""
@@ -74140,7 +74149,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Zhang_2022_EPR.md"
+        "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Zhang_2022_EPR.md",
+        "wiki/concepts/learning-science-cognitive-science/Productive Failure.md"
       ],
       "title": "Towards a theory of when and how problem solving followed by instruction supports learning"
     },
@@ -127688,9 +127698,7 @@
     "Whitehurst, 2002": {
       "doi": "",
       "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Zhang_2022_EPR.md"
-      ],
+      "seen_in": [],
       "title": "Evidence-based education"
     },
     "Whitehurst, 2009": {

@@ -10004,6 +10004,8 @@
     "Gethmann-Siefert, 1996": "Gethmann-Siefert, 1996",
     "Getsie et al. (1985)": "Getsie et al., 1985",
     "Getsie et al., 1985": "Getsie et al., 1985",
+    "Gettier (1963)": "Gettier, 1963",
+    "Gettier, 1963": "Gettier, 1963",
     "Gettinger (1993)": "Gettinger, 1993",
     "Gettinger (2008)": "Gettinger, 2008",
     "Gettinger, 1993": "Gettinger, 1993",
@@ -42427,7 +42429,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Philosophy and Education/Argument_Biesta_2010_SPE.md"
       ],
-      "title": ""
+      "title": "Moral issues in educational praxis: A perspective from pedagogiek and didactiek as human sciences in continental Europe"
     },
     "Axelrod, 1997": {
       "aliases": [
@@ -51432,7 +51434,7 @@
         "wiki/arguments/journal-articles/Studies in Philosophy and Education/Argument_Biesta_2010_SPE.md",
         "wiki/theories/educational-philosophy/Critical Theory.md"
       ],
-      "title": ""
+      "title": "Beyond objectivism and relativism: Science, hermeneutics, and praxis"
     },
     "Bernstein, 1990": {
       "aliases": [
@@ -52466,7 +52468,7 @@
         "wiki/arguments/journal-articles/Studies in Philosophy and Education/Argument_Biesta_2010_SPE.md",
         "wiki/theories/educational-philosophy/Transactional Epistemology.md"
       ],
-      "title": ""
+      "title": "Pragmatism and educational research"
     },
     "Biesta & Stengel, 2016": {
       "aliases": [
@@ -52512,7 +52514,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Philosophy and Education/Argument_Biesta_2010_SPE.md"
       ],
-      "title": ""
+      "title": "What can critical pedagogy learn from postmodernism? Further reflections on the impossible future of critical pedagogy"
     },
     "Biesta, 2007": {
       "aliases": [
@@ -66056,7 +66058,7 @@
         "wiki/arguments/journal-articles/Studies in Philosophy and Education/Argument_Biesta_2010_SPE.md",
         "wiki/concepts/educational-philosophy/Value-Based Education.md"
       ],
-      "title": ""
+      "title": "Practical enquiry, values and the problem of educational theory"
     },
     "Carr, 1995": {
       "aliases": [
@@ -75455,7 +75457,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Philosophy and Education/Argument_Biesta_2010_SPE.md"
       ],
-      "title": ""
+      "title": "A pragmatist approach to the problem of knowledge in health psychology"
     },
     "Cornwall & Brock, 2006": {
       "aliases": [
@@ -83071,7 +83073,7 @@
         "wiki/concepts/educational-policy-reform/Professional Judgment.md",
         "wiki/persons/us/John Dewey.md"
       ],
-      "title": ""
+      "title": "The quest for certainty"
     },
     "Dewey, 1938": {
       "aliases": [
@@ -100156,7 +100158,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Philosophy and Education/Argument_Biesta_2010_SPE.md"
       ],
-      "title": ""
+      "title": "Professionalism reborn: Theory, prophecy and policy"
     },
     "Freire & Baptista, 2019": {
       "aliases": [
@@ -105004,6 +105006,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Meta-analysis of the effects of type and combination of feedback on children's discrimination learning."
+    },
+    "Gettier, 1963": {
+      "aliases": [
+        "Gettier, 1963",
+        "Gettier (1963)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Gettier, 1963"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Studies in Philosophy and Education/Argument_Biesta_2010_SPE.md"
+      ],
+      "title": "Is justified true belief knowledge?"
     },
     "Gettinger, 1993": {
       "aliases": [
@@ -112948,7 +112965,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Philosophy and Education/Argument_Biesta_2010_SPE.md"
       ],
-      "title": ""
+      "title": "Evidence-based medicine: A new approach to teaching the practice of medicine"
     },
     "Guyer, 1996": {
       "aliases": [
@@ -115101,7 +115118,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Philosophy and Education/Argument_Biesta_2010_SPE.md"
       ],
-      "title": ""
+      "title": "The myth of research-based practice: The critical case of educational inquiry"
     },
     "Hammersley, 2006": {
       "aliases": [
@@ -115153,7 +115170,7 @@
         "wiki/concepts/research-methodology/Institutional Review Board.md",
         "wiki/concepts/research-methodology/Research Ethics.md"
       ],
-      "title": ""
+      "title": "What is evidence for evidence-based practice?"
     },
     "Hammersley, 2015": {
       "aliases": [
@@ -135602,6 +135619,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Zhang_2022_EPR.md",
         "wiki/concepts/learning-science-cognitive-science/Productive Failure.md"
       ],
       "title": ""
@@ -148380,7 +148398,7 @@
         "wiki/arguments/journal-articles/Studies in Philosophy and Education/Argument_Biesta_2010_SPE.md",
         "wiki/concepts/educational-philosophy/Latour's Metrology.md"
       ],
-      "title": ""
+      "title": "Give me a laboratory and I will raise the world"
     },
     "Latour, 1987": {
       "aliases": [
@@ -148422,7 +148440,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Philosophy and Education/Argument_Biesta_2010_SPE.md"
       ],
-      "title": ""
+      "title": "The pasteurization of France"
     },
     "Latour, 1999": {
       "aliases": [
@@ -155619,7 +155637,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Zhang_2022_EPR.md"
+        "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Zhang_2022_EPR.md",
+        "wiki/concepts/learning-science-cognitive-science/Productive Failure.md"
       ],
       "title": "Towards a theory of when and how problem solving followed by instruction supports learning"
     },
@@ -183325,7 +183344,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Philosophy and Education/Argument_Biesta_2010_SPE.md"
       ],
-      "title": ""
+      "title": "Complexity theory and the politics of education"
     },
     "Osborn, 1953": {
       "aliases": [
@@ -183755,7 +183774,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Philosophy and Education/Argument_Biesta_2010_SPE.md"
       ],
-      "title": ""
+      "title": "A second generation of evidence-based practice: Reflexive professionalism and causal impact in social work"
     },
     "Otto et al., 2019": {
       "aliases": [
@@ -193013,7 +193032,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Philosophy and Education/Argument_Biesta_2010_SPE.md"
       ],
-      "title": ""
+      "title": "Challenges facing the educational system"
     },
     "Pressman & Wildavsky, 1975": {
       "aliases": [
@@ -196023,7 +196042,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Philosophy and Education/Argument_Biesta_2010_SPE.md"
       ],
-      "title": ""
+      "title": "Increasing complexity by reducing complexity: A Luhmannian approach to learning"
     },
     "Rasmussen, 2021": {
       "aliases": [
@@ -218547,7 +218566,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Philosophy and Education/Argument_Biesta_2010_SPE.md"
       ],
-      "title": ""
+      "title": "Educational research: Why 'what works' doesn't work"
     },
     "Smith & Blankenship, 1991": {
       "aliases": [
@@ -219062,7 +219081,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Philosophy and Education/Argument_Biesta_2010_SPE.md"
       ],
-      "title": ""
+      "title": "Technical difficulties: The workings of practical judgement"
     },
     "Smith, 2008": {
       "aliases": [
@@ -221753,7 +221772,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Philosophy and Education/Argument_Biesta_2010_SPE.md"
       ],
-      "title": ""
+      "title": "Education science: Critical perspectives"
     },
     "St. Pierre, 2002": {
       "aliases": [
@@ -243792,7 +243811,7 @@
         "wiki/concepts/educational-philosophy/Value Neutrality.md",
         "wiki/persons/us/Carol Weiss.md"
       ],
-      "title": ""
+      "title": "The fairy godmother—and her warts: Making the dream of evidence-based policy come true"
     },
     "Weiss, 1977": {
       "aliases": [
@@ -245109,9 +245128,7 @@
         "Whitehurst, 2002"
       ],
       "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Zhang_2022_EPR.md"
-      ],
+      "seen_in": [],
       "title": "Evidence-based education"
     },
     "Whitehurst, 2009": {
