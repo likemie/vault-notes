@@ -2576,5 +2576,19 @@
       "sentence": "《西雅图邮报》主编伊拉斯图斯·布雷纳德趁势宣称西雅图是通往育空的唯一门户，成功吸引逾 7 万名淘金者涌入。",
       "target": "wiki/persons/uk/Mark Bray.md"
     }
+  ],
+  "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md": [
+    {
+      "sentence": "源自 Feynman (1974) 对南太平洋塔纳岛民模仿盟军仪式的类比，用于批判只模仿有效教育表象、却回避检验真实学生影响与反面证据的教育产品与干预。",
+      "target": "wiki/concepts/educational-philosophy/Mimesis.md"
+    },
+    {
+      "sentence": "**投入总额与成绩脱钩** 经购买力平价（Purchasing Power Parity, PPP）调整后，各国教育总投入与国际学生评估项目（Programme for International Student Assessment, PISA）成绩之间并无必然正相关，决定成效的关键在于资金的具体投向（p.",
+      "target": "wiki/concepts/educational-policy-reform/Public-Private Partnership.md"
+    },
+    {
+      "sentence": "**行为经济学实证发现（红方）** 1970 至 1980 年代，阿莫斯·特沃斯基（Amos Tversky）、丹尼尔·卡尼曼（Daniel Kahneman）、赫伯特·西蒙（Herbert Simon）、理查德·塞勒（Richard Thaler）与卡斯·桑斯坦（Cass Sunstein）等学者推翻了该假定，指出只有受过专门训练的经济学家才接近理性计算模式，绝大多数人在信息有限时即时决策，并在事后通过认知失调合理化错误选择。",
+      "target": "wiki/concepts/curriculum/Creativity, Action, Service.md"
+    }
   ]
 }

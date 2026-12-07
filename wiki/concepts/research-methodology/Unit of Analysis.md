@@ -145,7 +145,7 @@ related_arguments:
 confidence: high
 status: stable
 created: 2026-09-08
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
@@ -481,3 +481,4 @@ updated: 2026-12-07
 > - [[Argument_Creswell_2022_SAGE|Creswell and Creswell (2022)]] — 规范[[Qualitative Research|质性研究]]与[[Mixed Methods Research|混合方法]]设计中分析单位的选择，强调避免在不同分析阶段混淆个体与群体聚合单位（Ch. 9, 10）。
 > - [[Argument_Barrenechea_2023_JEC|Barrenechea et al. (2023)]] — 梳理系统改进研究历程，阐明全国统测如何推动分析单位从单体学校拓展至以学区和国家为独立分析单元的纵向实证追踪。
 > - [[Argument_Vavrus_2006_CICE|Vavrus and Bartlett (2006)]] — 汲取 Bray and Thomas (1995) 与 Marginson and Mollis (2001) 理论，批判将民族国家作为孤立基本分析单位的局限，确立贯通微观地方经验与宏观全球权力的垂直案例多尺度分析单位（pp. 95–97）。
+> - [[Argument_Hattie_Hamilton_2018_Corwin|Hattie and Hamilton (2018)]] — 援引 McGaw (2008) 指出学习成果的最大变异存在于同校不同教师之间，主张以教师作为教育改进的核心分析单位（p. 38）。

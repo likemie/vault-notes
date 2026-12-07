@@ -100,7 +100,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-13
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
@@ -309,6 +309,7 @@ updated: 2026-12-07
 > - [[Argument_Kratsios_2026_OSTP|Kratsios (2026)]] — 白宫科技战略报告，提出在元科学时代强制实施黄金标准科学、设立专职复现与证伪奖金、以及构建 AI 自动化形式化验证基础设施。
 > - [[Argument_Kalmendal_2025_PsyArXiv|Kalmendal et al. (2025)]] — 针对《可见的学习》开展预注册全样本复核审计，通过严苛经验证伪揭示宏观循证知识库底层仅 0.66% 纯净可重复且 44% 查无实据，展示二阶元科学证伪对教育决策的纠偏力量。
 > - [[Argument_Knudsen_2017_NordSTEP|Knudsen (2017)]] — [[Qualitative Interview|质性访谈]]揭示哈蒂援引波普尔可证伪性原则为其可见学习模型辩护，将持续搜集反例与将缩减[[Class Size|班级规模]]高效益作为理论整体证伪的经验判准。
+> - [[Argument_Hattie_Hamilton_2018_Corwin|Hattie and Hamilton (2018)]] — 借彭罗斯四象限科学理论分类坦承《可见的学习》尚属暂定理论，指出其亟待提炼更明确的理论公设并接受严格证伪检验（p. 26）。
 > - [[Argument_Barrenechea_2023_JEC|Barrenechea et al. (2023)]] — 结合教育改革因果推断框架，指出研究设计通过[[Causal Processes|因果过程]]追踪与竞争性假设对照，对宏观政策干预机制实施经验证伪（pp. 3–5）。
 > - [[Argument_Brugelmann_2014_LocalPractice|Brügelmann (2014)]] — 结合跨年级小学班级在汉堡书写测试中取得的 PR 82 经验数据，从实证上反驳并证伪了开放教学与由写促读法必然导致学业落后的断言，论证微观个案经验才是裁决宏观理论假说的试金石（pp. 39, 46）。
 > - [[Argument_Demantowsky_Waldis_2014_HistoryEducation|Demantowsky and Waldis (2014)]] — 从历史教学论出发指出，跨学科二阶元分析论断须经各学科差异化操作化与实证检验方能兑现其可证伪性（pp. 108–109）。

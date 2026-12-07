@@ -197,5 +197,6 @@ updated: 2026-12-08
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Terhart_2011_JCS|Terhart (2011)]] — 在全面述评可见学习时梳理教师效能核心因素表，证实微格教学以 $d = 0.88$ 居教师实践首位。
 > - [[Argument_Terhart_2014_HolyGrail|Terhart (2014)]] — 结合可见学习德译本再次评析微格教学（$d = 0.88$）作为教师专业技能训练核心实践的高回报实证定位。
+> - [[Argument_Hattie_Hamilton_2018_Corwin|Hattie and Hamilton (2018)]] — 肯定课堂录像与同伴研讨对教师专业发展的效用，但指出将其直接用于教师绩效评估会削弱教研安全感（p. 34）。
 > - [[Argument_Hattie_Hamilton_2020_AsGoodAsGold|Hattie and Hamilton (2020a)]] — 肯定微格教学录像与同伴研讨对教师专业发展的价值，但界定其不能单独作为产品或教师绩效评估的终局依据（pp. 14–15）。
 

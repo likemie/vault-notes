@@ -23,7 +23,7 @@ related_facts: []
 related_arguments: []
 status: draft
 created: 2026-06-23
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
@@ -110,6 +110,7 @@ updated: 2026-12-07
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16|Cohen et al. (2011, Ch. 16, pp. 314–315)]] — 阐明霍桑效应作为实验内外部效度共同威胁的机制，并讨论以伦理受限的“误导策略”保护自然实验条件；[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch10|Ch. 10]] 另述及评估情境告知学生引发的反应性干扰。
 > - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 指出教育随机对照试验无法如药物试验般实施双盲控制，师生对实践改变的察觉使其极易受期望效应与霍桑效应影响（pp. 114–115）。
+> - [[Argument_Hattie_Hamilton_2018_Corwin|Hattie and Hamilton (2018)]] — 将霍桑效应与安慰剂及观察者期望效应归为一类自我实现预言机制，主张优先采用兼具真实实证成效与正向预期加成的教育干预（p. 20）。
 
 ---
 

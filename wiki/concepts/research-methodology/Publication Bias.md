@@ -249,4 +249,5 @@ updated: 2026-12-08
 > - [[Argument_Wang_Barabasi_2021_Cambridge_Unit10|Wang & Barabási (2021)]] — 阐释正结果偏好对前沿空白探索的扭曲，并在[[Argument_Wang_Barabasi_2021_Cambridge_Unit11|第 23 章]]指出科学学依赖发表数据陷入[[Survivorship Bias|幸存者偏差]]，主张打通专利与基金全量申请底表以还原完整科研管线。
 > - [[Argument_Barrenechea_2023_JEC|Barrenechea et al. (2023)]] — 系统性综述反思文献语种局限与发表偏倚，指出仅依赖国际英文数据库可能遗漏非英语国家未翻译的本土实证改革经验（p. 5）。
 > - [[Argument_Cowen_2019_ERE|Cowen (2019)]] — 指出常规显著性检验下 1/20 的假阳性无偏估计会借发表偏倚存留于文献，且 RCT 与系统综述仍受研究者假设与对照组选择偏倚影响。
+> - [[Argument_Hattie_Hamilton_2018_Corwin|Hattie and Hamilton (2018)]] — 指出期刊偏好显著正向结果导致教育元分析易产生假阳性，主张建立研究预注册库并以 $d > 0.40$ 过滤噪声（pp. 47–48）。
 > - [[Argument_Hattie_Hamilton_2020_AsGoodAsGold|Hattie and Hamilton (2020a)]] — 承认文件抽屉问题是《[[Visible Learning|可见的学习]]》将显著门槛设在 $d > 0.40$ 以过滤假阳性的重要原因，并呼吁建立类似医学界的全球教育研究预注册库（p. 18）。

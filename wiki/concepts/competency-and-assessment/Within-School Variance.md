@@ -140,4 +140,5 @@ updated: 2026-12-08
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Sarbiewska_2019_KiW|Sarbiewska (2019)]] — 结合 PISA 与新西兰 BES 实证数据，论证学生成绩差距主要源自校内班级方差而非校际方差，为将教育改革责任锁定至微观课堂提供实证基石。
+> - [[Argument_Hattie_Hamilton_2018_Corwin|Hattie and Hamilton (2018)]] — 援引 McGaw (2008) 指出同校教师间变异大于校际变异，并将现阶段元分析推论边界限定于校间方差远小于校内方差的发达国家情境（pp. 38, 48）。
 > - [[Argument_Hattie_Hamilton_2020_AsGoodAsGold|Hattie and Hamilton (2020a)]] — 援引 McGaw (2008) 指出同校教师间差异大于校际差异，并明确将现阶段元分析推论约束于校间方差远小于校内方差的发达国家情境（pp. 15, 18）。

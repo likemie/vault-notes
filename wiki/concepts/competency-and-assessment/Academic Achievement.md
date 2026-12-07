@@ -225,7 +225,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-08-15
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
@@ -629,3 +629,4 @@ updated: 2026-12-07
 > - [[Argument_Deng_2016_CE|Deng and Gopinathan (2016)]] — 结合新加坡课堂编码与[[Multiple Regression|多元回归]]分析，揭示以直接讲授与应试操练为主干的混合教学规程对 PISA 与 TIMSS 等国际测评学业成绩具有最强预测效力，打破将高分归因于纯建构主义探究的政策借用迷思。
 > - [[Argument_Kremers_2014_CooperativeLearning|Kremers (2014)]] — 辨析《可见的学习》聚焦认知学业产出的测度边界，指出学科成绩统计无法完整反映合作学习的社会、沟通与方法三维育人成效（pp. 78–79, 81–82）。
 > - [[Argument_Meyer_2014_InterpretingData|Meyer (2014, pp. 121–124)]] — 批评《可见的学习》过度聚焦认知学习进步并边缘化情感、社会与民主学习，区分学业成效实态值与潜在教学空间。
+> - [[Argument_Hattie_Hamilton_2018_Corwin|Hattie and Hamilton (2018)]] — 指出教育学已积累逾 1,500 项聚焦学业成就的一级元分析，但结果指标过于单一，尚待整合动机、情绪、健康与学习投入等多元结果（pp. 45–46, 50）。

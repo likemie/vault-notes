@@ -147,7 +147,7 @@ updated: 2026-12-08
 ---
 
 > [!dev-timeline] 光环效应概念演变
-> - **1920 年 — 理论奠基** 爱德华·桑代克（Edward Thorndike）发表《恒常心理误差的实证研究》（A Constant Error in Psychological Ratings），首次通过军官对士兵身体、智力与领导力的评定实验，正式提出“光环效应”（Halo Effect），揭示整体印象对特质评定的系统性偏倚。
+> - **1920 年 — 概念提出** 爱德华·桑代克（Edward Thorndike）发表《恒常心理误差的实证研究》（A Constant Error in Psychological Ratings），首次通过军官对士兵身体、智力与领导力的评定实验，正式提出“光环效应”（Halo Effect），揭示整体印象对特质评定的系统性偏倚。
 > - **1970–1980 年代 — 教育测评与测验评分应用** 教育测量学家（如 Cunningham, Airasian）将光环效应引入考试与学业测验评分领域，揭示学生过往名声、字体美观度及先验印象对主观题评卷的污染，推动了匿名评卷与分题流水阅卷制度的普及。
 > - **1990 年代 — [[Qualitative Research|质性研究]]与自然主义反思** 柯恩（Cohen）、曼尼恩（Manion）与[[Keith Morrison|莫里森]]（Morrison）在自然主义与[[Ethnography|民族志研究]]中，将光环效应与牛角效应（Horns Effect）界定为威胁研究真实性与质性资料解释[[Reliability|信度]]的十大内在困难之一，提出依赖[[Triangulation|三角验证]]与同行复核加以抵御。[[Argument_Cohen_Manion_Morrison_2011_Routledge|(Cohen et al., 2011, p. 452)]]
 > - **2019 年 — 高推论微观[[Classroom Observation|课堂观察]]的偏误防御工程** [[World Bank|世界银行]]发布《Teach 观察员手册》（[[Argument_WorldBank_2019_Teach|World Bank Group, 2019]]），针对[[Development Education|发展中国家教育]]观察中突发事件过度权衡、要素[[Construct|构念]]溢出、片段记忆结转等典型光环偏误，建立了一整套涵盖“双段切分、事实笔记留痕、锚点视频校准与 80% 考核认证”的实操防御[[Paradigm|范式]]。
@@ -176,6 +176,7 @@ updated: 2026-12-08
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Cohen_Manion_Morrison_2011_Routledge|Cohen et al. (2011)]] — 教育研究方法权威著作；在第 10 章系统界定数据分析与测验评分中的光环效应、评分漂移机制及其对[[Reliability|信度]]与[[Internal Consistency|内部一致性]]的破坏路径；并在第 11 章将光环效应与牛角效应（Horns Effect）阐明为自然主义与[[Ethnography|民族志研究]]解释可信度的十大内在威胁之一。
 > - [[Argument_WorldBank_2019_Teach|World Bank Group (2019)]] — 全球[[Classroom Observation|课堂观察]]手册 Teach，系统总结观察员面临的首因事件权衡、经验投影、要素[[Construct|构念]]粘连等光环偏误谱系，提出独立片段切分与事实笔记[[Chain of Evidence|证据链]]防御工程。
+> - [[Argument_Hattie_Hamilton_2018_Corwin|Hattie and Hamilton (2018)]] — 指出教育支持机构易将单一领域专长外推为全面胜任，并在 MET 课堂观察中发现正向初始印象会在教师表现下滑后持续偏高评分（pp. 21, 33）。
 
 ---
 
