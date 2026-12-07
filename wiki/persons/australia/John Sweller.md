@@ -8,7 +8,7 @@ cssclasses:
   - person-page
 nationality: australia
 person_region: "australia"
-person_related_count: 33
+person_related_count: 38
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -23,6 +23,7 @@ tags:
 related_concepts:
   - "[[Paradigm]]"
   - "[[Working Memory]]"
+  - "[[Instructional Design]]"
   - "[[Direct Instruction]]"
   - "[[Constructivist Paradigm]]"
   - "[[Discovery Learning]]"
@@ -30,14 +31,18 @@ related_concepts:
   - "[[Problem Solving]]"
   - "[[Initial Teacher Training]]"
   - "[[Document]]"
+  - "[[Expertise Reversal Effect]]"
   - "[[Evidence Standards]]"
   - "[[Policy Network]]"
+  - "[[Human Cognitive Architecture]]"
   - "[[Surface and Deep Learning]]"
   - "[[Presence]]"
   - "[[Worked Examples]]"
   - "[[Evidence-Based Education]]"
   - "[[Progressive Education]]"
   - "[[Control of Variables Strategy]]"
+  - "[[Scientific Reasoning]]"
+  - "[[Teacher Qualifications]]"
   - "[[Productive Failure]]"
   - "[[Source of Knowledge]]"
 related_theories:
@@ -62,14 +67,14 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-16
-updated: 2026-10-30
+updated: 2026-12-07
 ---
 
 ---
 
 > [!person-profile] 人物档案
 > - **身份位置** 澳大利亚认知心理学家与教育心理学家，新南威尔士大学（University of New South Wales, UNSW）教育学院名誉教授。当代[[Cognitive Load Theory\|认知负荷理论]]与进化教育心理学的代表性开创者。
-> - **核心角色** 20 世纪末至 21 世纪初教育认知心理学核心[[Paradigm\|范式]]的确立者。从人类[[Working Memory\|工作记忆]]狭窄性出发，系统构建了针对教学设计、解题教学与多媒体学习的微观干预法则；在国际教学论战中作为显性[[Direct Instruction\|直接教学]]的领军旗手，对[[Constructivist Paradigm\|建构主义]]、[[Discovery Learning\|发现学习]]与[[Inquiry-Based Learning\|探究式学习]]发起持续数十年的理论与实证批判。
+> - **核心角色** 20 世纪末至 21 世纪初教育认知心理学核心[[Paradigm\|范式]]的确立者。从人类[[Working Memory\|工作记忆]]狭窄性出发，系统构建了针对[[Instructional Design|教学设计]]、解题教学与多媒体学习的微观干预法则；在国际教学论战中作为显性[[Direct Instruction\|直接教学]]的领军旗手，对[[Constructivist Paradigm\|建构主义]]、[[Discovery Learning\|发现学习]]与[[Inquiry-Based Learning\|探究式学习]]发起持续数十年的理论与实证批判。
 > - **代表贡献** 创立[[Cognitive Load Theory\|认知负荷理论]]（Cognitive Load Theory, CLT）；发现并系统验证样例效应（Worked Example Effect）；提出生物初级知识与生物次级知识获取的进化心理学分野；深度介入当代澳大利亚与英国教育政策及职前教师培训标准。
 
 > [!citation-card] 人物定位的关键来源
@@ -98,7 +103,7 @@ updated: 2026-10-30
 >   - **阶段转向** 从纯粹实验认知心理学的问题解决转向系统指导微观教学设计。
 > - **2000–2010 年代 — 进化认知整合与最小指导批判阶段** 引入进化心理学视角，将知识区分为无需正规教学的生物初级知识（如母语口语与面孔识别）与必须依赖显性教学的生物次级知识（如科学、数学与读写）。发起针对极简指导教学的全面批判。
 >   - **代表著作** *Why minimal guidance during instruction does not work: An analysis of the failure of constructivist, discovery, problem-based, experiential, and inquiry-based teaching* (2006); *Cognitive Load Theory* (2011, 与 P. Ayres & S. Kalyuga 合著).
->   - **关键概念／方法** 生物初级与次级知识、极简指导批判、[[Direct Instruction\|显性直接教学]]、专长逆转效应（Expertise Reversal Effect）。
+>   - **关键概念／方法** 生物初级与次级知识、极简指导批判、[[Direct Instruction\|显性直接教学]]、专长逆转效应（[[Expertise Reversal Effect]]）。
 >   - **阶段转向** 走出认知实验室，正面参与教学哲学与课程[[Paradigm\|范式]]的宏观争论。
 > - **2020 年代至今 — 教育政策介入与循证科学教学论战阶段** 将理论武器直接投放于国家教育政策与教师认证体系，联合保守智库批判科学教育中的[[Inquiry-Based Learning\|探究式学习]]，引发全球学习科学界对其文献选择、[[Meta-analysis\|元分析]]解读与[[Evidence Standards\|证据标准]]的深度质疑。
 >   - **代表著作** *Why inquiry-based approaches harm students' learning* (2021); *There is an evidence crisis in science educational policy* (2022).
@@ -108,7 +113,7 @@ updated: 2026-10-30
 ---
 
 > [!claim] 核心思想
-> 人类认知架构的基本特征在于极其狭窄的[[Working Memory\|工作记忆]]（Working Memory）容量与近乎无限的长时记忆（Long-Term Memory）知识库。在学习全新信息时，人类缺乏长时记忆中的成熟图式支持，此时让学习者自主探索或探究，会迫使工作记忆在庞大的问题空间中盲目搜索与试误，诱发沉重的外在认知负荷，导致[[Surface and Deep Learning\|深层学习]]停滞。因此，最符合人类认知规律的教学[[Paradigm\|范式]]必然是由教师进行完全显性的示范、展示解题工作样例、开展高结构指导练习的[[Direct Instruction\|直接教学]]。
+> [[Human Cognitive Architecture|人类认知架构]]的基本特征在于极其狭窄的[[Working Memory\|工作记忆]]（Working Memory）容量与近乎无限的长时记忆（Long-Term Memory）知识库。在学习全新信息时，人类缺乏长时记忆中的成熟图式支持，此时让学习者自主探索或探究，会迫使工作记忆在庞大的问题空间中盲目搜索与试误，诱发沉重的外在认知负荷，导致[[Surface and Deep Learning\|深层学习]]停滞。因此，最符合人类认知规律的教学[[Paradigm\|范式]]必然是由教师进行完全显性的示范、展示解题工作样例、开展高结构指导练习的[[Direct Instruction\|直接教学]]。
 
 > [!citation-card] 工作记忆受限与显性指导的必然性
 > 当面对全新信息时，学生无法依靠长时记忆指导搜寻，极简指导的自主探究势必导致认知超载，而显性指导则是唯一符合人类认知架构的教学路径。[[Argument_DeJong_2023_ERR\|(De Jong et al., 2023, pp. 1–2)]]
@@ -153,12 +158,12 @@ updated: 2026-10-30
 > > 争论科学教学是否应当由直接教学全面主导，还是应当以辅以支架的指导式探究为主导。
 > >
 > > - **Sweller 阵营（Sweller, Kirschner, Clark, Zhang）** 坚称人类[[Working Memory\|工作记忆]]瓶颈决定了任何缺乏显性讲授与样例示范的教学都是低效的，指责倡导探究学习的政策制定者引发了教育实证危机。[[Argument_DeJong_2023_ERR\|(De Jong et al., 2023, pp. 1–2)]]
-> > - **学习科学阵营（De Jong, Hmelo-Silver, Chinn）** 指出 Sweller 故意将现代结构化探究矮化为极简指导与纯发现；实证[[Meta-analysis\|元分析]]与受控实验一致证实，配备支架的指导式探究不仅不会超载，反而在深层概念理解、科学思维与长周期保持上显著胜过单一直接教学。[[Argument_DeJong_2023_ERR\|(De Jong et al., 2023, pp. 2–6)]]
+> > - **学习科学阵营（De Jong, Hmelo-Silver, Chinn）** 指出 Sweller 故意将现代结构化探究矮化为极简指导与纯发现；实证[[Meta-analysis\|元分析]]与受控实验一致证实，配备支架的指导式探究不仅不会超载，反而在深层概念理解、[[Scientific Reasoning|科学思维]]与长周期保持上显著胜过单一直接教学。[[Argument_DeJong_2023_ERR\|(De Jong et al., 2023, pp. 2–6)]]
 >
 > > [!axis] 心理学约化论 vs 社会文化与批判教育论
 > > 探讨认知科学模型是否足以统摄复杂的课堂生态与公共教师教育。
 > >
-> > - **实证认知主义立场（Sweller）** 坚信脑部信息加工规律具有普适性，实证心理学量化实验应当成为指导一切教学法与教师资格准入的唯一最高法庭。
+> > - **实证认知主义立场（Sweller）** 坚信脑部信息加工规律具有普适性，实证心理学量化实验应当成为指导一切教学法与[[Teacher Qualifications|教师资格]]准入的唯一最高法庭。
 > > - **批判政策社会学立场（Skourdoumbis & Rowe）** 批评其理论将生动的社会化学习约化为机械的心理测量数据，其非同行评审的智库报告被[[Policy Network\|政策网络]]强制推销为法定必修，侵蚀了专业教师的审慎自主权。[[Argument_Skourdoumbis_2024_AER\|(Skourdoumbis & Rowe, 2024, pp. 8–11)]]
 
 > [!critique] 批评索引

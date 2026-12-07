@@ -7,7 +7,7 @@ title: "Argument_Gorard_2020_ROE"
 argument_key: "Argument_Gorard_2020_ROE"
 argument_display_title: "What is the evidence on the best way to get evidence into use in education? Review of Education, 8(2), 570–610"
 argument_kind: "journal-article"
-argument_related_count: 84
+argument_related_count: 88
 argument_related_level: 8
 argument_related_stars: "💎💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -20,6 +20,7 @@ related_concepts:
   - "[[Document]]"
   - "[[Evidence-Based Education]]"
   - "[[Paradigm]]"
+  - "[[Student Attitude]]"
   - "[[Counterfactual]]"
   - "[[Causality]]"
   - "[[Reliability]]"
@@ -45,6 +46,7 @@ related_concepts:
   - "[[Teacher Questioning]]"
   - "[[Homework]]"
   - "[[Initial Teacher Training]]"
+  - "[[Continuing Professional Development]]"
   - "[[Research Literacy]]"
   - "[[Structured Teaching]]"
   - "[[Evaluation Research]]"
@@ -87,10 +89,12 @@ related_facts:
   - "[[What Works Clearinghouse]]"
   - "[[Education Endowment Foundation]]"
   - "[[Institute of Education Sciences]]"
+  - "[[National Institute of Education]]"
   - "[[Economic and Social Research Council]]"
   - "[[Research Excellence Framework]]"
   - "[[Researchfish]]"
   - "[[Literacy Octopus]]"
+  - "[[National Foundation for Educational Research]]"
   - "[[Research in Schools Evaluation]]"
   - "[[Research Learning Communities]]"
   - "[[Using Data Intervention]]"
@@ -102,7 +106,7 @@ related_facts:
   - "[[Strategic School Improvement Fund]]"
 status: completed
 created: 2026-09-15
-updated: 2026-11-15
+updated: 2026-12-07
 journal: Review of Education
 citation: "Gorard, S., See, B. H., & Siddiqui, N. (2020). What is the evidence on the best way to get evidence into use in education? Review of Education, 8(2), 570–610."
 authors:
@@ -161,7 +165,7 @@ sources:
 > - **传递互动强度**
 >   从仅仅将材料置于网站或邮寄分发的单向静止状态（被动传递），到组织研讨、对话与中介宣讲（参与传递），再到实践者深度介入[[Action Research\|行动研究]]、共同生产或持续双向反馈（交互传递）。
 > - **因果结局层级**
->   严格区分低阶产出（使用者主观认知、态度或兴趣的变化）、中阶产出（教师课堂教学或决策行为的客观改变），以及高阶终端产出（服务对象如学生统考成绩、学业差距或患者健康的客观改善）。
+>   严格区分低阶产出（使用者主观认知、[[Student Attitude|态度]]或兴趣的变化）、中阶产出（教师课堂教学或决策行为的客观改变），以及高阶终端产出（服务对象如学生统考成绩、学业差距或患者健康的客观改善）。
 
 ---
 
@@ -230,7 +234,7 @@ sources:
 
 教育循证运动在前端证据生产中已建立起庞大的量化评估标准，但在后端如何促成[[Research Utilization|证据使用]]上却陷入了严重的实证赤字与方法学断崖。
 
-在过去二十年间，英格兰 [[Education Endowment Foundation|EEF]] 与美国[[Institute of Education Sciences|教育科学研究院]]（Institute of Education Sciences, IES）资助了数百项严格的 [[Randomised Controlled Trials|RCT]]。这些研究的一大关键价值在于证明何者无效，有效防止了巨额公共财政被浪费在缺乏实效的流行神话上。然而，当研究焦点转向如何让这些被证实的证据投入使用时，学术界的研究水准却发生了断崖式暴跌。
+在过去二十年间，英格兰 [[Education Endowment Foundation|EEF]] 与美国[[Institute of Education Sciences|教育科学研究院]]（[[National Institute of Education|Institute of Education]] Sciences, IES）资助了数百项严格的 [[Randomised Controlled Trials|RCT]]。这些研究的一大关键价值在于证明何者无效，有效防止了巨额公共财政被浪费在缺乏实效的流行神话上。然而，当研究焦点转向如何让这些被证实的证据投入使用时，学术界的研究水准却发生了断崖式暴跌。
 
 > [!critique-method] 证据利用领域的实证质量全景审查
 > - **近 90% 文献为无因果价值的 0 级研究** 在初筛得到的 323 篇核心报告中，仅有 33 篇（10.2%）具备最基本的[[Counterfactual\|反事实]]对照设计（评级 1–4 级）。绝大多数文献完全由毫无对照的[[Qualitative Interview\|质性访谈]]、横断面调查与主观感知汇报构成，仅仅是在询问实践者如何看待证据以及自述面临哪些阻碍。
@@ -289,7 +293,7 @@ sources:
 上述汇总清晰表明：改写证据至多能在低阶维度改变使用者的短期知识记忆，但在中阶实践行为与高阶终端成效上呈现出高度一致的无效性。
 
 > [!case] NFER (2017) 读写章鱼项目（The Literacy Octopus）大型因果试验
-> - **试验规模与反事实设计** 该试验受 EEF 资助开展（英国国家教育研究基金会评估，评级 4 级），旨在直接检验被动分发改写证据对一线学校的实际影响。试验覆盖英格兰数百所小学，随机分入单纯寄送证据包组、附带轻度协助组以及常态对照组。
+> - **试验规模与反事实设计** 该试验受 EEF 资助开展（[[National Foundation for Educational Research|英国国家教育研究基金会]]评估，评级 4 级），旨在直接检验被动分发改写证据对一线学校的实际影响。试验覆盖英格兰数百所小学，随机分入单纯寄送证据包组、附带轻度协助组以及常态对照组。
 > - **干预内容与材料交付** 干预组小学在两年内持续接收改写的读写教学实证摘要、教学资源包及在线指南，部分学校配备轻触式外部专家电话支持。
 > - **双重归零的实证结果** 跟踪评估两年后，在教师专业行为层面的 6 项量化使用指标上，干预组与对照组完全没有统计学可测量的差异；更具决定性的是，在英国国家统考关键学段 2（Key Stage 2, KS2）英语统考成绩上，干预组学生的[[Academic Achievement\|学业表现]]与对照组毫无二致。
 > - **方法学与政策警示** 这是全球教育领域极少数直接以学生终端成绩检验证据传播的大规模实证研究。它无情击碎了循证中介机构的幻想：仅仅将改写后的研究成果推送到学校，绝不可能转化为一线教学变革或学生成就提升。
@@ -312,7 +316,7 @@ sources:
 > | Abdullah et al. (2014) | 2 级（★★） | — | 不确切 | — | 证据共享委员会由于缺乏管理层支持，未能改善政策实践。 |
 > | Wyatt et al. (1998) | 2 级（★★） | — | 负向 / 中性 | — | 临床指南的纸质与电子主动推送未能改变医生开药行为。 |
 > | Yost et al. (2015) | 2 级（★★） | — | 负向 / 中性 | — | 针对护士的循证知识普及研讨未能改变日常护理规程。 |
-> | Lewis et al. (2005) | 2 级（★★） | 负向 / 中性 | 负向 / 中性 | — | 证据宣传会议未能改善决策者态度与采购行为。 |
+> | Lewis et al. (2005) | 2 级（★★） | 负向 / 中性 | 负向 / 中性 | — | 证据宣传会议未能改善决策者[[Student Attitude\|态度]]与采购行为。 |
 > | Davis and Taylor-Vaisey (1997) | 1 级（★） | 正向提升 | 负向 / 中性 | — | 55 项研究综述证实单次短训与邮寄材料可改变认知，但对实际行为毫无影响。 |
 > | Gülmezoglu et al. (2007) | 1 级（★） | 正向提升 | 负向 / 中性 | — | 生殖健康临床研讨改善了知识，但分娩处理操作零改变。 |
 > | Thompson et al. (2007) | 1 级（★） | — | 不确切 | — | 证据宣传倡导对护理实践的改变缺乏稳固证据支持。 |
@@ -454,7 +458,7 @@ sources:
 > [!pathways] 宏观制度工程化的实施路径与硬约束
 > - **联邦立法与证据等级挂钩（ESSA 与 i3 模式）** 借鉴美国《每个学生成功法案》（Every Student Succeeds Act, ESSA）与[[Investing in Innovation Program\|创新投资项目]]（Investing in Innovation, i3）的法定制度，联邦政府将数十亿美元级学校改进资金严格限定于通过高等级独立因果检验（第一级强证据、第二级中度证据）的干预项目，在法律层面剥夺未经实证检验的商业包装项目的准投资格。
 > - **英国反面案例警示与财政伦理底线（[[Strategic School Improvement Fund\|SSIF]] 批判）** 英国[[Strategic School Improvement Fund\|战略学校改进基金]]（SSIF）向薄弱学校拨付数千万英镑资金，却完全未设立科学证据准入门槛，导致公款被未经实证检验的项目滥用，遭到下议院公共账目委员会严厉质询。纳税人与慈善机构托付给公共教育的紧缺资金负有极高伦理责任，政府必须坚决立法阻断将公共资金用于未获独立因果证实的教育项目。
-> - **师资培养与专业发展的实证资质认证** 改革职前教师培训（[[Initial Teacher Training]], ITT）与持续专业发展（Continuing Professional Development, CPD）体系，强制要求各类师培项目必须由具备严格因果[[Research Literacy\|研究素养]]的专家主导，将具有扎实因果依据的工程化教学工件列为师资准入考核标准，彻底清除无证据的教学玄学。
+> - **师资培养与专业发展的实证资质认证** 改革职前教师培训（[[Initial Teacher Training]], ITT）与[[Continuing Professional Development|持续专业发展]]（Continuing Professional Development, CPD）体系，强制要求各类师培项目必须由具备严格因果[[Research Literacy\|研究素养]]的专家主导，将具有扎实因果依据的工程化教学工件列为师资准入考核标准，彻底清除无证据的教学玄学。
 
 > [!warrant]- 论证逻辑收束：证据工程化与制度规制的实证转化新[[Paradigm\|范式]]
 > 证据转化的有效路径在于彻底摒弃要求教师个体承担复杂统计审计的“宣教说服”模式，转向微观[[Structured Teaching\|结构化教学]]工件（Doabler et al., 2014）与宏观法定财政硬约束（[[Every Student Succeeds Act\|ESSA]] / i3 证据分级）的双重工程化治理。这一范式既保护了公共教育财政免受教学神话侵蚀，又以最高保真度将因果证据隐形固化于日常教学，成为教育证据利用唯一具备稳健因果支撑的转化路径。

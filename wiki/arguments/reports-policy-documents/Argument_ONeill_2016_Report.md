@@ -11,7 +11,7 @@ title: "Argument_ONeill_2016_Report"
 argument_key: "Argument_ONeill_2016_Report"
 argument_display_title: "Charities, philanthropists, policy entrepreneurs, international companies and state schooling in Aotearoa New Zealand"
 argument_kind: "report"
-argument_related_count: 55
+argument_related_count: 58
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -45,6 +45,7 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Dual-Entity Legal Structure]]"
   - "[[Visible Learning]]"
+  - "[[Teacher Qualifications]]"
   - "[[Education Export]]"
   - "[[New Pedagogies for Deep Learning]]"
   - "[[Informationalization]]"
@@ -78,8 +79,10 @@ related_facts:
   - "[[New Zealand Initiative]]"
   - "[[Visible Learning Branding and Global Influences]]"
   - "[[Business Roundtable]]"
+  - "[[Pearson Inc]]"
   - "[[Foundation North Māori and Pasifika Education Initiative]]"
   - "[[NEXT Foundation]]"
+  - "[[McKinsey & Company]]"
   - "[[Springboard Trust]]"
 related_arguments: []
 sources:
@@ -90,7 +93,7 @@ related_instruments:
   - "[[Visible Classroom]]"
 status: active
 created: '2026-05-04'
-updated: 2026-11-15
+updated: 2026-12-07
 year: 2016
 doi: ""
 citation_aliases:
@@ -280,7 +283,7 @@ citation_aliases:
 [[Policy Network|政策网络]]不仅运作商业培训，还深度介入教育政策制定。以由[[Business Roundtable|商业圆桌会]]议演变而来、汇聚数十家跨国企业资助的亲市场智库[[New Zealand Initiative|新西兰倡议]]（NZI），以及引进美英模式的新西兰先行者教育（TFNZ）为例，这些实体高度依赖跨界董事与企业资本网络推动政策突破与立法游说。（pp.52–55, 70–74）
 
 > [!person-network] 新西兰先行者教育（TFNZ）治理网络的四大关键节点
-> - **政府行政网络** 前教育部教师队伍总经理（Fiona McTavish），协调政策准入与教师资格认证支持。（p.74）
+> - **政府行政网络** 前教育部教师队伍总经理（Fiona McTavish），协调政策准入与[[Teacher Qualifications|教师资格]]认证支持。（p.74）
 > - **金融资本网络** 海外对冲基金创始人兼合伙人（Alistair Nicholson），主导商业化运营与财务结构设计。（p.74）
 > - **商业营销网络** 跨国广告公司前首席执行官（David Glover），负责公共品牌传播与企业募资筹划。（p.73）
 > - **地方协调网络** [[COMET Auckland|奥克兰社区教育信托]]前首席执行官（Bernadine Vester），协助开拓薄弱学校生源网络。（p.73）
@@ -320,7 +323,7 @@ citation_aliases:
 > | **[[COMET Auckland]]** | 地方政府控制机构（CCO）暨注册慈善信托 | 教育政策倡导、南区技能提升、跨界合作网络构建 | 财政拨款与项目营收约 NZD 89 万 | 几无资金留存；以 20 万议会基础拨款带动 180 万外部政府与慈善配套资助 | 奥克兰市议会、工会代表、毛利部族机构、企业雇主联盟 |
 > | **[[KidsCan]]** | 创始人发起的民间注册慈善信托 | 贫困学区雨衣、鞋袜、食品与卫生用品直供 | 依靠大众募捐与企业赞助，年营收 NZD 1248 万 | 净资产从 0 增至 455 万；高额公关营销与全职管理雇员（58人） | 商业媒体（TV3）、大型零售财团、食品饮料巨头 |
 
-> [!sub-claim] 1. 培生集团通过实效标准与智库研究输出政策主张
+> [!sub-claim] 1. [[Pearson Inc|培生集团]]通过实效标准与智库研究输出政策主张
 
 培生集团展现了全球性教育跨国企业在本地代理机构与全球政策议程设置中的双重角色。
 
@@ -404,7 +407,7 @@ citation_aliases:
 > [!case] 案例四：[[Foundation North]]——巨额资本留存、永久增殖偏好与社会投资试验
 > - **资本长期留存导向** 基金会确立了资产跑赢通胀与代际永久长存的投资方针，将巨额资产委托给金融市场。其总净资产从 2010 年的 10.1 亿新西兰元攀升至 2015 年的 12.15 亿新西兰元。
 > - **偏低的当期资助比率** 2010–2015 年间，该集团累计获得投资收益 6.323 亿新西兰元（年均 1.054 亿），但六年间累计发放的对外赠款总额仅为 1.47 亿，平均每年仅将[[Return on Investment|投资回报]]的 23.3% 转化为实际公益资助，其余 76.7% 被留存用于资本自我增殖。
-> - **风险慈善与社会投资项目** 设立全资咨询子公司新西兰社会影响力中心（Centre for Social Impact NZ Ltd），向政府及其他信托输出量化评估技术；设立 2000 万专项毛利与太平洋岛裔教育倡议（Māori and Pasifika Education Initiative, [[Foundation North Māori and Pasifika Education Initiative|MPEI]]），资助并开展具有严格量化考核要求的干预项目。（pp.104–115）与北方基金会追求资本长存的传统模式相对照，新西兰战略风险慈善生态中还[[Emergence|涌现]]出采取“十年散尽本金”激进策略的[[NEXT Foundation|内克斯特基金会]]（NEXT Foundation），其全额资助由前麦肯锡合伙人发起的[[Springboard Trust|跳板信托]]（Springboard Trust），将私营企业高管作为能力伙伴派驻薄弱学校辅导校长制定商业战略规划，标志着金融化管理逻辑对公立学校内部治理的深度介入。（pp.36–38, 54–57）
+> - **风险慈善与社会投资项目** 设立全资咨询子公司新西兰社会影响力中心（Centre for Social Impact NZ Ltd），向政府及其他信托输出量化评估技术；设立 2000 万专项毛利与太平洋岛裔教育倡议（Māori and Pasifika Education Initiative, [[Foundation North Māori and Pasifika Education Initiative|MPEI]]），资助并开展具有严格量化考核要求的干预项目。（pp.104–115）与北方基金会追求资本长存的传统模式相对照，新西兰战略风险慈善生态中还[[Emergence|涌现]]出采取“十年散尽本金”激进策略的[[NEXT Foundation|内克斯特基金会]]（NEXT Foundation），其全额资助由前[[McKinsey & Company|麦肯锡]]合伙人发起的[[Springboard Trust|跳板信托]]（Springboard Trust），将私营企业高管作为能力伙伴派驻薄弱学校辅导校长制定商业战略规划，标志着金融化管理逻辑对公立学校内部治理的深度介入。（pp.36–38, 54–57）
 
 > [!sub-claim] 5. 奥克兰社区教育信托充当地方政府的政策外包支点
 

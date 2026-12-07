@@ -7,7 +7,7 @@ aliases:
 summary: "教师在真实课堂情境中协同分享、测试、实施与改进教学实践的双向互动过程，由 Fielding 与 Sebba 等提出并成为英格兰国家学校领导力学院的核心范式，旨在彻底超越传统单向线性移植的优秀实践转移模型，构成专业学习共同体与证据知情学校微观落地的核心机制"
 type: concept
 domain: "teacher-education"
-related_count: 40
+related_count: 43
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -21,6 +21,7 @@ related_concepts:
   - "[[Evidence-Informed Practice]]"
   - "[[Paradigm]]"
   - "[[Mutual Learning]]"
+  - "[[Continuing Professional Development]]"
   - "[[Professional Learning Community]]"
   - "[[Operationalization]]"
   - "[[Lesson Study]]"
@@ -30,6 +31,7 @@ related_concepts:
   - "[[Champ]]"
   - "[[Activity Traps]]"
   - "[[Reflexivity]]"
+  - "[[Instructional Design]]"
   - "[[Microteaching]]"
   - "[[Technical Rationality]]"
   - "[[Student-Teacher Relationship]]"
@@ -56,6 +58,7 @@ related_persons:
   - "[[David Hargreaves]]"
   - "[[Chris Brown]]"
   - "[[Toby Greany]]"
+  - "[[Andy Hargreaves]]"
   - "[[Nancy Cartwright]]"
 related_facts:
   - "[[Research Learning Communities]]"
@@ -66,7 +69,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-16
-updated: 2026-11-15
+updated: 2026-12-07
 ---
 
 ---
@@ -79,7 +82,7 @@ updated: 2026-11-15
 > [!concept-lens] 概念透镜
 > - **核心功能** 充当连接外部科学研究证据、校本探究数据与微观常态课堂教学的转化与共创中枢。
 > - **理论用途** 解释为何单纯向学校下发研究简报或优秀教案无法促成实质改进，揭示以同伴[[Mutual Learning|相互学习]]与[[Classroom Observation|课堂观察]]为特征的情境化专业学习机理。
-> - **制度边界** 区别于自上而下的外包式教师在职培训（CPD），也区别于仅停留在会议室口头研讨的非情境化交流。
+> - **制度边界** 区别于自上而下的外包式教师在职培训（[[Continuing Professional Development|CPD]]），也区别于仅停留在会议室口头研讨的非情境化交流。
 
 > [!citation-card] 联合实践发展作为证据在课堂测试与微调的操作平台
 > 学校必须具备与[[Professional Learning Community\|专业学习共同体]]学习过程相协调的研究运用[[Operationalization\|操作化]]系统；换言之，需要建立正式的制度化系统，支持教师共同协作，对旨在改进教学实践的新方案进行课堂测试、实施与微调。这一机制最佳的实现途径即为联合实践发展（以及[[Lesson Study\|课例研究]]、随堂走课等相关途径）（Sebba, Tregenza, & Kent, 2012，转引自 [[Argument_Brown_Greany_2018_LPS\|Brown & Greany, 2018, p. 125]]）。
@@ -111,7 +114,7 @@ updated: 2026-11-15
 > - **迭代微调与长期巩固（Iterative Testing and Refinement）** 实践改良遵循“提出方案→课堂试错→收集学情→集体复盘→修改重测”的迭代循环，直至新实践稳定内化为教师的专业本能。
 
 > [!taxonomy] 联合实践发展的典型[[Operationalization\|操作化]]载体（Sebba et al., 2012; [[Argument_Brown_Greany_2018_LPS\|Brown & Greany, 2018, p. 125]]）
-> - **[[Lesson Study\|课例研究]]（Lesson Study）** JPD 最核心、最成熟的操作机制。教师团队围绕特定学生理解难点共同研讨教学设计，由一人授课、其他人分组观察指定焦点学生的即时反应，课后结合客观证据复盘并重构课例。
+> - **[[Lesson Study\|课例研究]]（Lesson Study）** JPD 最核心、最成熟的操作机制。教师团队围绕特定学生理解难点共同研讨[[Instructional Design|教学设计]]，由一人授课、其他人分组观察指定焦点学生的即时反应，课后结合客观证据复盘并重构课例。
 > - **随堂听课与专业对话（Learning Walks & Structured Dialogue）** 教师同侪以非评价性（Non-evaluative）的视角结伴观察特定教学策略的落地形态，并在课后展开基于证据的专业研讨。
 > - **微格联合探究（[[Microteaching|Micro-Teaching]] Triads）** 三名教师组成探究小组，轮流承担授课者、数据记录者与反思引导者角色，高频迭代优化微观教学技能。
 > - **校际同侪网络互助（Cross-School Peer Review）** 如[[Research Learning Communities\|研究学习共同体]]（RLCs）中的跨校教师团队，围绕共享的实证议题跨校开展课堂联合观摩与联合实践开发。
@@ -180,7 +183,7 @@ updated: 2026-11-15
 > > 探讨行政权力介入推广 JPD 时，协作究竟体现为教师自驱的专业探究，还是沦为管理主义控制的表演。
 > >
 > > - **自发自驱立场** JPD 唯有在高度心理安全与横向平等信赖的文化中才能生存；若无免受行政考核评级惩罚的安全空间，教师绝不敢在同伴面前暴露真实课堂困境。
-> > - **批判社会学立场** 哈格里夫斯（Andy Hargreaves）指出，当学校管理层将 JPD 规定为强制性例会和打卡任务时，极易退化为“虚假合意”（Contrived Collegiality），教师在公开课例中排练表演，彻底丧失批判审思功能。
+> > - **批判社会学立场** 哈格里夫斯（[[Andy Hargreaves]]）指出，当学校管理层将 JPD 规定为强制性例会和打卡任务时，极易退化为“虚假合意”（Contrived Collegiality），教师在公开课例中排练表演，彻底丧失批判审思功能。
 >
 > > [!axis] 深度探究效益 vs 教师时间负荷的不可持续性
 > > 探讨在日常繁重的日常备课批改与督导问责下，高成本的 JPD 是否具有制度可行性。

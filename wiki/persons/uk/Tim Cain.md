@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 30
+person_related_count: 32
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -25,6 +25,7 @@ tags:
 related_concepts:
   - "[[Evidence-Based Education]]"
   - "[[Research Utilization]]"
+  - "[[Evidence-Based Teaching]]"
   - "[[Technical Rationality]]"
   - "[[Paradigm]]"
   - "[[Third Voice]]"
@@ -32,6 +33,7 @@ related_concepts:
   - "[[Thoughtful Engagement]]"
   - "[[Document]]"
   - "[[Research-Informed Teaching Practice]]"
+  - "[[Continuing Professional Development]]"
   - "[[Engagement in and with Research]]"
   - "[[Phronesis]]"
   - "[[Reflexivity]]"
@@ -62,14 +64,14 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-07
-updated: 2026-11-15
+updated: 2026-12-07
 ---
 
 ---
 
 > [!person-profile] 人物档案
 > - **身份位置** 英国教育学者，知名的教师专业发展与[[Evidence-Based Education|循证教育]]研究者，历任英国 Edge Hill 大学教育学教授、巴斯斯巴大学（Bath Spa University）教师教育教授。
-> - **核心角色** 教师[[Research Utilization|研究使用]]（Teachers' Use of Research）经验研究领域的重要开拓者，系统反思并突破了将循证教学窄化为工具性操作规训的[[Technical Rationality|技术理性]][[Paradigm|范式]]。
+> - **核心角色** 教师[[Research Utilization|研究使用]]（Teachers' Use of Research）经验研究领域的重要开拓者，系统反思并突破了将[[Evidence-Based Teaching|循证教学]]窄化为工具性操作规训的[[Technical Rationality|技术理性]][[Paradigm|范式]]。
 > - **代表贡献** 提出教学专业审议中的[[Third Voice|第三声音]]（Third Voice）理论，构建教师面对研究文本的五类能动反应模型，系统刻画教师对学术研究的阻抗类型学（否认、反对与拒绝）。
 
 > [!citation-card] 专业审议中的第三声音论断
@@ -83,7 +85,7 @@ updated: 2026-11-15
 > - **2000s** 长期深耕英国中小学教师教育与课堂教学一线，关注教师如何在[[Action Research|行动研究]]与日常教研中接触学术[[Document|文献]]。
 > - **2015** 在《教育教学杂志》（*Journal of Education for Teaching*）发表代表性实证研究，正式提出教师与研究文本互动中的“三种声音”理论与五类能动反应模式。[[Argument_Torres_2022_KMModels|(Torres, 2022b, pp. 47–49)]]
 > - **2017** 在《英国教育研究杂志》（*British Educational Research Journal*）发表专文，系统剖析教师对研究证据的负向反应机制（否认、反对、拒绝），深化对循证阻碍的制度根源分析。[[Argument_Hagevold_Forsstrom_Keles_2026_ERR|(Hagevold et al., 2026, pp. 10–11)]]
-> - **2020s** 持续推动[[Research-Informed Teaching Practice|研究知情教学实践]]（Research-Informed Teaching Practice）在英国教育政策与教师持续专业发展中的机制化落地。
+> - **2020s** 持续推动[[Research-Informed Teaching Practice|研究知情教学实践]]（Research-Informed Teaching Practice）在英国教育政策与[[Continuing Professional Development|教师持续专业发展]]中的机制化落地。
 
 ---
 

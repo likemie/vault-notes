@@ -7,7 +7,7 @@ aliases:
 summary: "由 John Sweller 于 1988 年创立的经典学习与教学设计理论，以人类工作记忆容量有限与长时记忆图式无限为核心架构，解构内在负荷、外在负荷与关联负荷，主张通过减少外在负荷、优化内在负荷以促进图式建构和自动化。"
 type: theory
 theory_field: "learning-science-cognitive-science"
-theory_related_count: 54
+theory_related_count: 58
 theory_related_level: 5
 theory_related_stars: "💎⭐⭐"
 theory_related_color: "#ffedd5"
@@ -17,6 +17,7 @@ tags:
   - theory/instructional-design
   - field/educational-technology
 related_concepts:
+  - "[[Human Cognitive Architecture]]"
   - "[[Task Structure]]"
   - "[[Working Memory]]"
   - "[[Instructional Design]]"
@@ -30,6 +31,7 @@ related_concepts:
   - "[[Worked Examples]]"
   - "[[Document]]"
   - "[[Modality Effect]]"
+  - "[[Expertise Reversal Effect]]"
   - "[[Constructivist Paradigm]]"
   - "[[Inquiry-Based Learning]]"
   - "[[Direct Instruction]]"
@@ -53,6 +55,7 @@ related_concepts:
   - "[[Positivism]]"
   - "[[Initial Teacher Training]]"
   - "[[Policy Network]]"
+  - "[[Procedural Knowledge]]"
   - "[[Structured Teaching]]"
   - "[[AI Agent in Education]]"
   - "[[Procedural Skill]]"
@@ -73,6 +76,7 @@ related_arguments:
   - "[[Argument_Li_2026_CEAI]]"
   - "[[Argument_DeJong_2023_ERR]]"
   - "[[Argument_Lei_Ding_Chiu_2026_ERR]]"
+  - "[[Argument_Zhang_2022_EPR]]"
   - "[[Argument_Skourdoumbis_2024_AER]]"
   - "[[Argument_Lazonder_2016_RER]]"
   - "[[Argument_Liu_2026_CHBR]]"
@@ -85,7 +89,7 @@ updated: 2026-12-07
 ---
 
 > [!theory-position] 理论定位
-> - **解释对象** 人类认知架构在处理新信息与复杂任务时的心智负荷分配机制，以及教学信息呈现与[[Task Structure\|任务结构]]对知识内化效能的影响。
+> - **解释对象** [[Human Cognitive Architecture|人类认知架构]]在处理新信息与复杂任务时的心智负荷分配机制，以及教学信息呈现与[[Task Structure\|任务结构]]对知识内化效能的影响。
 > - **理论问题** 传统教学往往忽视人类[[Working Memory\|工作记忆]]的物理容量限制，导致学习者面临认知超载（Cognitive Overload）；探究式自由探索如何影响初学者的认知建构；智能生成技术如何重塑心智负荷再分配。
 > - **理论类型** 认知心理学解释理论、学习科学机制模型与微观[[Instructional Design|教学设计]]规范框架。
 > - **知识位置** 由澳大利亚认知心理学家 [[John Sweller]] 于 1988 年创立，后与 Fred Paas、Jeroen van Merriënboer 及 [[Richard E. Mayer]] 的多媒体学习理论深度融合，并在当代[[Generative Artificial Intelligence\|生成式人工智能]]（Artificial Intelligence, AI）[[Man-Computer Symbiosis|人机协同]]（[[Argument_Li_2026_CEAI\|Li et al., 2026]]）与科学探究教学论辩（[[Argument_DeJong_2023_ERR\|De Jong et al., 2023]]）中获得持续检验与理论拓展。
@@ -109,7 +113,7 @@ updated: 2026-12-07
 > [!dev-timeline] 理论版本与贡献
 > - **1988 — 理论提出与初创阶段** Sweller 提出手段—目的分析引发工作记忆超载，确立工作样例效应优于盲目解题的实验范式。
 > - **1990 年代 — 三维负荷模型与主观测量标准化** Paas 与 van Merriënboer 提出内在负荷（Intrinsic）、外在负荷（Extraneous）与关联负荷（Germane）的三维负荷结构，并开发 9 点李克特主观心智负荷量表。
-> - **1998 — 经典综合与教学效应群确立** Sweller、van Merriënboer 与 Paas 联合发表经典[[Document|文献]]，系统总结分心效应、[[Modality Effect|通道效应]]、冗余效应与专业反转效应（Expertise Reversal Effect）。
+> - **1998 — 经典综合与教学效应群确立** Sweller、van Merriënboer 与 Paas 联合发表经典[[Document|文献]]，系统总结分心效应、[[Modality Effect|通道效应]]、冗余效应与专业反转效应（[[Expertise Reversal Effect]]）。
 > - **2006 — 最小指导批判与教学论争** Kirschner、Sweller 与 Clark 发表争议文章，断言未加指导的[[Constructivist Paradigm\|建构主义]]与[[Inquiry-Based Learning\|探究学习]]因引发工作记忆超载而彻底无效，主张回归[[Direct Instruction\|显性直接教学]]（Direct Instruction, DI）。
 > - **2011 — 进化心理学基础整合** Sweller 结合 David C. Geary 进化心理学，提出生物初级知识与生物次级知识划分，论证次级学科知识必须依赖显性指导教学。
 > - **2023 — 学习科学边界审视与时序协同拓展** [[Argument_DeJong_2023_ERR\|De Jong et al. (2023)]] 系统反驳将探究等同于极简指导的狭隘解读，指出辅以支架的指导式探究能有效管理认知负荷，且探究前置（如[[Productive Failure\|生产性失败]]）能激活图式、提高后续讲授的认知接受度。
@@ -137,7 +141,7 @@ updated: 2026-12-07
 
 ---
 
-> [!theory-proposition] 命题一｜人类认知架构的狭窄[[Working Memory\|工作记忆]]容量直接决定了新知识习得必须依赖图式建构与自动化
+> [!theory-proposition] 命题一｜[[Human Cognitive Architecture|人类认知架构]]的狭窄[[Working Memory\|工作记忆]]容量直接决定了新知识习得必须依赖图式建构与自动化
 > 新信息的意识加工必须经过工作记忆通道，而工作记忆的瞬时注意力资源极其受限，在无先验图式支持时只能处理极少离散元素；长时记忆则通过构建图式将多重复杂信息压缩打包为一个心理单元，一旦达到自动化提取，在执行时几乎不占用工作记忆资源。因此，[[Instructional Design|教学设计]]的首要使命是防范初学者在图式建构前遭遇工作记忆超载。（Sweller, 1988, 1998）
 
 > [!example|notitle]
@@ -223,7 +227,7 @@ updated: 2026-12-07
 
 > [!evidence-grid-a] 相关研究索引
 > - **[[Argument_DeJong_2023_ERR\|De Jong et al. (2023)]]** — 检验并修正认知负荷理论在科学教育中的推论，确立辅以支架的[[Inquiry-Based Learning\|指导式探究]]能够有效管理[[Working Memory\|工作记忆]]负荷，并提出探究与[[Direct Instruction\|直接教学]]时序协同的动态整合模型。
-> - **[[Argument_Zhang_2022_EPR|L. Zhang et al. (2022)]]** — 依据人类进化获取信息偏好与[[Working Memory|工作记忆]]容量限制，论证复杂科学概念与程序知识不能依赖无显性指导的探究活动习得。
+> - **[[Argument_Zhang_2022_EPR|L. Zhang et al. (2022)]]** — 依据人类进化获取信息偏好与[[Working Memory|工作记忆]]容量限制，论证复杂科学概念与[[Procedural Knowledge|程序知识]]不能依赖无显性指导的探究活动习得。
 > - **[[Argument_Lazonder_2016_RER\|Lazonder and Harmsen (2016)]]** — [[Meta-analysis|元分析]]发现高具体性工作样例与中具体性过程工作表均能有效促学，提示减轻[[Working Memory\|工作记忆]]负荷未必依赖高具体性指导。
 > - **[[Argument_Li_2026_CEAI\|Li et al. (2026)]]** — 将认知负荷理论拓展至生成式 AI 时代，系统揭示大语言模型在[[Structured Teaching\|结构化教学]]中释放外在负荷、在非结构化使用中切除关联负荷（[[Epistemic Friction\|认识论摩擦]]）的双向分化机制。
 > - **[[Argument_Lei_Ding_Chiu_2026_ERR\|Lei et al. (2026)]]** — 依托认知负荷理论[[Argument Mapping\|论证图]]形组织器如何通过空间拓扑[[Externalization\|外化]]概念关系、降低瞬时工作记忆负荷，并证实其对[[Higher-Order Thinking Skills\|高阶思维]]的大[[Effect Size\|效应量]]促进（$g = 0.778$）。

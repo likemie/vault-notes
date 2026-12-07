@@ -7,7 +7,7 @@ aliases:
 summary: "由教师主动主导、以明确目标说明、分步示范、有指导练习、理解检查与即时反馈为核心的高结构化教学模式，在程序性知识与基础技能教学中成效显著，但在高阶思维培养中需与情境探究结合以避免教育副作用"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 102
+related_count: 104
 related_level: 10
 related_stars: "💎💎💎⭐"
 related_color: "#ddd6fe"
@@ -38,6 +38,7 @@ related_concepts:
   - "[[Metacognition]]"
   - "[[Higher-Order Thinking Skills]]"
   - "[[Success Criteria]]"
+  - "[[Human Cognitive Architecture]]"
   - "[[Academic Achievement]]"
   - "[[Zone of Desired Effects]]"
   - "[[Cognitive Activation]]"
@@ -124,6 +125,7 @@ related_arguments:
   - "[[Argument_Wecker_2016_ZfE]]"
   - "[[Argument_Pant_2014_VisibleEvidence]]"
   - "[[Argument_Gopinathan_2007_GSE]]"
+  - "[[Argument_Zhang_2022_EPR]]"
   - "[[Argument_Sahlgren_2015_CPS]]"
   - "[[Argument_Cole_2015_AJE]]"
   - "[[Argument_Terhart_2014_HolyGrail]]"
@@ -191,7 +193,7 @@ updated: 2026-12-07
 ---
 
 > [!concept-proposition] 命题一｜直接教学通过优化认知负荷在良构知识与[[Procedural Skill|程序性技能]]教学中展现极高效能
-> **认知架构与技能自动化** 探讨直接教学如何通过匹配人类认知架构（有限[[Working Memory\|工作记忆]]与庞大长时记忆）实现基础学科通用[[Academic Achievement\|学业成就]]的高效提升。
+> **认知架构与技能自动化** 探讨直接教学如何通过匹配[[Human Cognitive Architecture|人类认知架构]]（有限[[Working Memory\|工作记忆]]与庞大长时记忆）实现基础学科通用[[Academic Achievement\|学业成就]]的高效提升。
 
 > [!claim] [[John Hattie\|Hattie, J.]]
 > **教师作为“激活者”的极高[[Effect Size\|效应量]]** 在可见学习综合体系中，直接教学的合并效应量达 $d = 0.59$（远超 $d = 0.40$ 的发展[[Zone of Desired Effects|铰接点]]），显著高于教师仅充当促进者（Facilitator，如非指导性[[Discovery Learning\|发现学习]] $d = 0.17$）的模式。这表明由教师主动设定目标、清晰示范并监控掌握进度的结构化行为具有强力实证支持。[[Argument_Terhart_2011_JCS\|(Terhart, 2011, p. 433)]]; [[Argument_Zhao_2017_JEC\|(Zhao, 2017, p. 7)]]

@@ -9,7 +9,7 @@ aliases:
 summary: "以儿童发展与经验学习为核心的教育改革运动，在跨国传播中演化出民主参与、社会主义改造、实用主义提分与修辞合法化等多重再脉络化形态"
 type: concept
 domain: "educational-philosophy"
-related_count: 52
+related_count: 55
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Epistemology]]"
   - "[[Learner-Centred Education]]"
   - "[[Direct Instruction]]"
+  - "[[Human Cognitive Architecture]]"
   - "[[Dialogue in Education]]"
   - "[[Scaffolding]]"
   - "[[Learner Autonomy]]"
@@ -47,6 +48,7 @@ related_concepts:
   - "[[General Education]]"
   - "[[Decodification]]"
   - "[[Inquiry-Based Learning]]"
+  - "[[Instructional Design]]"
   - "[[Learning by Doing]]"
   - "[[Reflexivity]]"
   - "[[International Education]]"
@@ -68,6 +70,7 @@ related_persons:
   - "[[Confucius]]"
   - "[[Jean-Jacques Rousseau]]"
 related_facts:
+  - "[[Gymnasium]]"
   - "[[European Education]]"
   - "[[Gesamtschule]]"
 related_arguments:
@@ -81,7 +84,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-08
-updated: 2026-11-21
+updated: 2026-12-07
 ---
 
 ---
@@ -100,7 +103,7 @@ updated: 2026-11-21
 > *"progressive educational reform's goal as the replace of the strict academic style of teaching that stressed obedience into an educational system that was more focused on the child's development"*
 
 > [!boundary]- 概念边界
-> - 不等于 传统服从式[[Lecturing|讲授法]]（Traditional Gymnasium Style） — 旧式教学以教师为中心、分配阅读与背诵检查，进步教育旨在从根本上替代这种服从式体系。[[Argument_Ryabyy_2024_Maneto\|(Ryabyy, 2024, p. 103)]]
+> - 不等于 传统服从式[[Lecturing|讲授法]]（Traditional [[Gymnasium]] Style） — 旧式教学以教师为中心、分配阅读与背诵检查，进步教育旨在从根本上替代这种服从式体系。[[Argument_Ryabyy_2024_Maneto\|(Ryabyy, 2024, p. 103)]]
 > - 不等于 自由放任教学 — 进步教育强调教师作为设计者、促进者（facilitator）与探究支架提供者，而非放弃教学引导。
 > - 不等于 [[Constructivist Paradigm\|建构主义]] — 建构主义是其[[Epistemology\|认识论]]基础之一，而进步教育涵盖更广泛的社会政治目标、课程结构与民主育人愿景。
 
@@ -109,7 +112,7 @@ updated: 2026-11-21
 > [!contrast-table|notitle] 概念辨析
 > | 维度 | 进步主义教育（Progressive Education） | 传统服从式讲授法（Traditional Gymnasium Style） | [[Learner-Centred Education\|以学生为中心教育（LCE）]] | [[Direct Instruction\|直接教学]]法 / 认知负荷取向（Direct Instruction） |
 > |---|---|---|---|---|
-> | **分析重点** | 以[[Experiential Learning\|经验学习]]与民主育人为核心的社会教育运动 | 以教师权威、纪律服从与文本背诵为核心的旧式体系 | 强调学生认知参与、自主探究与对话互动的教学[[Paradigm\|范式]] | 基于人类认知架构、强调清晰讲解与引导练习的教学法 |
+> | **分析重点** | 以[[Experiential Learning\|经验学习]]与民主育人为核心的社会教育运动 | 以教师权威、纪律服从与文本背诵为核心的旧式体系 | 强调学生认知参与、自主探究与对话互动的教学[[Paradigm\|范式]] | 基于[[Human Cognitive Architecture\|人类认知架构]]、强调清晰讲解与引导练习的教学法 |
 > | **核心机制** | 项目活动课程、经验建构、民主合作与社会参与 | 统一分配阅读、轮流朗读、教师提问与背诵抽查 | 诊断引导、[[Dialogue in Education\|对话]]教学、提分效率与高阶思维解构 | 显性讲解、架构支撑（[[Scaffolding]]）、自动化练习 |
 > | **教育目标** | 培养能参与和塑造民主社会的积极公民 | 培养服从规则、掌握标准知识的社会成员 | 提升学生[[Learner Autonomy\|自主学习]]效能与高压考试环境下的吸收率 | 减轻[[Working Memory\|工作记忆]]负荷、高效率掌握基础知识与技能 |
 > | **知识与教师观** | 知识在经验活动中建构；教师为促进者与活动设计者 | 知识为确定性权威符号；教师为统治者与检查者 | 知识在对话中深化；教师为促进者与提分架构师 | 知识为系统性认知结构；教师为专家指导者 |
@@ -216,7 +219,7 @@ updated: 2026-11-21
 > > - **[[Argument_Schulte_2009_EncuentrosEducacion\|Schulte (2009)]]** 展示了杜威思想被本土政策议程选择性提取与功利利用的机制。[[Argument_Schulte_2009_EncuentrosEducacion\|(Schulte, 2009, p. 93)]]
 
 > [!warning|limits] 适用局限
-> 进步主义教育高度依赖师资在教学设计、情境创设与过程性评价上的专业素养，以及富有弹性的课程考核框架。在高度依赖统考分流、生师比悬殊或教师缺乏专业自主权的紧缩体制中，激进推行去结构化探究往往导致知识体系碎片化与学业差距拉大，甚至诱发向机械直接教学的反向回弹。[[Argument_Wang_2025_CE\|(Wang & McLaughlin, 2025, pp. 601–603)]]
+> 进步主义教育高度依赖师资在[[Instructional Design|教学设计]]、情境创设与过程性评价上的专业素养，以及富有弹性的课程考核框架。在高度依赖统考分流、生师比悬殊或教师缺乏专业自主权的紧缩体制中，激进推行去结构化探究往往导致知识体系碎片化与学业差距拉大，甚至诱发向机械直接教学的反向回弹。[[Argument_Wang_2025_CE\|(Wang & McLaughlin, 2025, pp. 601–603)]]
 
 ---
 

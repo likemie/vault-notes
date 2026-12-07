@@ -10,7 +10,7 @@ subtype: policy
 region: uk
 fact_region: "uk"
 fact_kind: "policy"
-fact_related_count: 5
+fact_related_count: 6
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#dbeafe"
@@ -22,6 +22,7 @@ tags:
   - level/secondary-education
 related_concepts:
   - "[[STEM Education]]"
+  - "[[Continuing Professional Development]]"
   - "[[Science Capital]]"
   - "[[Teacher Professional Agency]]"
 related_arguments:
@@ -32,7 +33,7 @@ related_facts:
 confidence: high
 status: draft
 created: 2026-08-23
-updated: 2026-10-26
+updated: 2026-12-07
 ---
 
 ---
@@ -61,7 +62,7 @@ updated: 2026-10-26
 ---
 
 > [!finding-cards] 实证效能
-> - **赋能学科教师打通职业通道** 特别是基准四推动科学教师在学科进修（CPD）中掌握将前沿科研、绿色产业转型与日常教学相结合的能力。[[Argument_RoyalSociety_2026_ScienceForSociety_Ch01\|(The Royal Society, 2026, p. 36)]]
+> - **赋能学科教师打通职业通道** 特别是基准四推动科学教师在学科进修（[[Continuing Professional Development|CPD]]）中掌握将前沿科研、绿色产业转型与日常教学相结合的能力。[[Argument_RoyalSociety_2026_ScienceForSociety_Ch01\|(The Royal Society, 2026, p. 36)]]
 > - **扩充学生[[Science Capital\|科学资本]]** 为弱势学生提供接触真实职场与专业榜样的平等机会，打破职业抱负的阶层局限。
 
 ---

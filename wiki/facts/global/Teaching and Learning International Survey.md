@@ -11,7 +11,7 @@ subtype: program
 region: global
 fact_region: "global"
 fact_kind: "program"
-fact_related_count: 40
+fact_related_count: 41
 fact_related_level: 4
 fact_related_stars: "💎⭐"
 fact_related_color: "#ede9fe"
@@ -26,6 +26,7 @@ tags:
 related_concepts:
   - "[[School Leadership]]"
   - "[[New Public Management]]"
+  - "[[Continuing Professional Development]]"
   - "[[Alienation]]"
   - "[[Knowledge Mediation]]"
   - "[[Policy Brokerage]]"
@@ -73,7 +74,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-12
-updated: 2026-12-05
+updated: 2026-12-07
 ---
 
 > [!claim] 项目定位
@@ -88,7 +89,7 @@ updated: 2026-12-05
 ---
 
 > [!claim] 核心干预／机制假说
-> TALIS 的核心假说认为：学生优异的学业素养产出与公平取决于高质量的学校教学微观过程；通过国际标准化的自陈[[Questionnaire\|问卷]]，对教师教学策略、专业协作、校长分布式领导与持续专业发展（CPD）进行多维画像，能够为国家重构教师评价与师资激励政策提供跨国对等审议基准。[[Argument_Steiner-Khamsi_2024_CE\|(Steiner-Khamsi, Martens, et al., 2024, p. 544)]]
+> TALIS 的核心假说认为：学生优异的学业素养产出与公平取决于高质量的学校教学微观过程；通过国际标准化的自陈[[Questionnaire\|问卷]]，对教师教学策略、专业协作、校长分布式领导与[[Continuing Professional Development|持续专业发展]]（CPD）进行多维画像，能够为国家重构教师评价与师资激励政策提供跨国对等审议基准。[[Argument_Steiner-Khamsi_2024_CE\|(Steiner-Khamsi, Martens, et al., 2024, p. 544)]]
 
 > [!policy-design] 方案设计
 > - **项目目标** 帮助各国审视并开发能够提升教学效能、促进教师职业吸引力并优化学校管理生态的系统性政策工具。

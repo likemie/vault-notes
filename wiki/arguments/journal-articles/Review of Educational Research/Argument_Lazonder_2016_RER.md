@@ -38,6 +38,7 @@ related_concepts:
   - "[[Computer Simulation]]"
   - "[[Direct Instruction]]"
   - "[[Lecturing]]"
+  - "[[Human Cognitive Architecture]]"
   - "[[Task Complexity]]"
   - "[[STEM Education]]"
   - "[[Document]]"
@@ -87,14 +88,14 @@ sources:
 part_of:
 status: active
 created: 2026-11-28
-updated: 2026-12-05
+updated: 2026-12-07
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Lazonder_2016_RER"
 argument_key: "Argument_Lazonder_2016_RER"
 argument_display_title: "Meta-analysis of inquiry-based learning: Effects of guidance"
 argument_kind: "journal-article"
-argument_related_count: 55
+argument_related_count: 56
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -221,7 +222,7 @@ issuing_organization: ""
 > [!sub-claim] 2. 学术争论已转向探究学习如何获得有效指导
 
 > [!tension] 探究式学习有效性的跨世纪理论对立
-> - **[[Direct Instruction|直接讲授]]与认知负荷派（蓝方）** 大卫·奥苏贝尔（David Ausubel）认为探究仅适合具体运算阶段学习者，一旦进入形式运算阶段，通过[[Lecturing|讲授法]]直接传授抽象原理更有效且更高效（Ausubel, 1962）。保罗·基尔施纳（Paul A. Kirschner）、[[John Sweller|约翰·斯威勒]]（John Sweller）与理查德·克拉克（Richard E. Clark）进一步从人类认知架构出发指出，探究操作本身消耗了绝大部分有限的工作记忆容量，几乎不留余量将新知编码存入长时记忆，因而无指导或最小指导的探究难以奏效（Kirschner et al., 2006）。
+> - **[[Direct Instruction|直接讲授]]与认知负荷派（蓝方）** 大卫·奥苏贝尔（David Ausubel）认为探究仅适合具体运算阶段学习者，一旦进入形式运算阶段，通过[[Lecturing|讲授法]]直接传授抽象原理更有效且更高效（Ausubel, 1962）。保罗·基尔施纳（Paul A. Kirschner）、[[John Sweller|约翰·斯威勒]]（John Sweller）与理查德·克拉克（Richard E. Clark）进一步从[[Human Cognitive Architecture|人类认知架构]]出发指出，探究操作本身消耗了绝大部分有限的工作记忆容量，几乎不留余量将新知编码存入长时记忆，因而无指导或最小指导的探究难以奏效（Kirschner et al., 2006）。
 > - **认知过程与脚手架探究派（红方）** [[Hilda Taba|希尔达·塔巴]]（Hilda Taba）虽承认不可能也不宜用探究教授全部主题，但强调探究能强化学生的认知过程能力，并主张探明使探究有效的教学策略条件（Taba, 1963）。[[Cindy E. Hmelo-Silver|辛迪·赫梅洛-西尔弗]]（Cindy E. Hmelo-Silver）、拉维特·戈兰·邓肯（Ravit Golan Duncan）与[[Clark A. Chinn|克拉克·钦]]恩（Clark A. Chinn）反驳指出，当代探究式教学普遍部署了广泛的脚手架支持，属于强有力的有效学习模式（Hmelo-Silver et al., 2007）。
 
 > [!sub-claim] 3. 既有研究忽视探究过程且混用指导名称

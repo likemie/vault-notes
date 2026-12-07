@@ -7,7 +7,7 @@ title: "Argument_Hagevold_Forsstrom_Keles_2026_ERR"
 argument_key: "Argument_Hagevold_Forsstrom_Keles_2026_ERR"
 argument_display_title: "Research on research use in schools: A systematic review with a framework synthesis"
 argument_kind: "journal-article"
-argument_related_count: 92
+argument_related_count: 94
 argument_related_level: 9
 argument_related_stars: "💎💎💎"
 argument_related_color: "#fecdd3"
@@ -42,6 +42,7 @@ related_concepts:
   - "[[Document]]"
   - "[[Research Utilization]]"
   - "[[School Leadership]]"
+  - "[[Student Attitude]]"
   - "[[Paradigm]]"
   - "[[Research Integration]]"
   - "[[Teacher Professional Agency]]"
@@ -63,6 +64,7 @@ related_concepts:
   - "[[Semi-Permeable Culture]]"
   - "[[Open-Mindedness]]"
   - "[[Tacit Knowledge]]"
+  - "[[Continuing Professional Development]]"
   - "[[Research-Practice Gap]]"
   - "[[Communities of Practice]]"
   - "[[Class Size]]"
@@ -134,7 +136,7 @@ sources:
 part_of:
 status: completed
 created: 2026-08-25
-updated: 2026-11-15
+updated: 2026-12-07
 ---
 
 ---
@@ -149,7 +151,7 @@ updated: 2026-11-15
 > - **阻碍瓶颈与深层机制** 一线教师与[[School Leadership|学校领导]]者在研究使用中面临哪些普遍障碍与促成条件，背后的深层治理机制究竟为何？
 
 > [!claim] 核心主张
-> 学校中的研究使用深受宏观系统性制度条件的制约，但既有实证研究严重局限于个体归因的缺陷框定，将问题狭隘归咎于教师个人的技能缺乏与态度消极。事实上，最顽固的障碍与最关键的促成条件均横向穿透个体、组织与系统三个层级，由信任、技能发展、可持续结构与关系四类相互强化的跨层治理机制协同塑造。因此，学校研究使用无法依靠自上而下的行政指令强制落地，必须实现[[Paradigm|范式]]转型：从外推方案的工具性实施（implementation）转向扎根专业实践的研究整合（[[Research Integration|research integration]]），依托制度化的可持续结构培育[[Teacher Professional Agency|教师专业能动性]]，使研究证据作为平等的[[Third Voice|第三声音]]融入集体研讨与[[Professional Judgment|专业判断]]。
+> 学校中的研究使用深受宏观系统性制度条件的制约，但既有实证研究严重局限于个体归因的缺陷框定，将问题狭隘归咎于教师个人的技能缺乏与[[Student Attitude|态度]]消极。事实上，最顽固的障碍与最关键的促成条件均横向穿透个体、组织与系统三个层级，由信任、技能发展、可持续结构与关系四类相互强化的跨层治理机制协同塑造。因此，学校研究使用无法依靠自上而下的行政指令强制落地，必须实现[[Paradigm|范式]]转型：从外推方案的工具性实施（implementation）转向扎根专业实践的研究整合（[[Research Integration|research integration]]），依托制度化的可持续结构培育[[Teacher Professional Agency|教师专业能动性]]，使研究证据作为平等的[[Third Voice|第三声音]]融入集体研讨与[[Professional Judgment|专业判断]]。
 
 > [!concept-lens] 阅读透镜
 > - **对象** 2025 年 1 月在 [[Scopus]]、[[Web of Science]] 与[[Education Resources Information Center|教育资源信息中心]]（Education Resources Information Center, ERIC）三大数据库规范检索，历经两轮独立双盲筛选后纳入的 109 项关于中小学教师与学校领导者研究使用的同行评议实证研究（涵盖 28 个国家，横跨定量、质性与[[Mixed Methods Research|混合方法]]设计）。
@@ -282,7 +284,7 @@ updated: 2026-11-15
 > | 层级维度 | 阻碍因素（k） | 实证文献经验表现与机制说明 |
 > |---|---|---|
 > | **系统层面** | 外部高利害问责（k = 11） | 统考指挥棒与应试绩效评估占据学校战略核心，强力挤占教职工专业研读学术证据的时间与精力（Baildon & Ong, 2022）；行政问责直接侵害教师的专业自主探索空间（Brown et al., 2022）；严苛体制诱发行政数据与科学证据的严重混同，学校更倾向于将外部视导结论奉为圭臬，排斥经过严谨同行评议的学术成果（Cain, 2017）；低表现学校由于防御性规避惩戒风险，表现出极度僵化保守的合规取向（Barrett & Prendergast, 2025）。 |
-> |  | 职前与职后培训匮乏（k = 12） | 传统职前教师教育课程严重脱离科研实践，缺乏严谨的实证研究方法学训练（Agbenyega et al., 2023; Ashur & Bagadood, 2022）；入职后的持续专业发展（Continuing Professional Development, CPD）项目碎片化严重，少有实质性的循证探究能力建设计划（Cooper et al., 2017; Kowalczuk-Walędziak et al., 2024）。 |
+> |  | 职前与职后培训匮乏（k = 12） | 传统职前教师教育课程严重脱离科研实践，缺乏严谨的实证研究方法学训练（Agbenyega et al., 2023; Ashur & Bagadood, 2022）；入职后的[[Continuing Professional Development\|持续专业发展]]（Continuing Professional Development, CPD）项目碎片化严重，少有实质性的循证探究能力建设计划（Cooper et al., 2017; Kowalczuk-Walędziak et al., 2024）。 |
 > |  | 恶劣工作条件与负荷（k = 16） | 极端超负荷的日常教学与行政杂务使教师深陷救火式被动应付；大班额与日益复杂的学生特殊教育需求消耗了全部精力，偏低的待遇与低迷的职业士气进一步摧毁了钻研学术文献的内在驱动（Ahmed & Pervin, 2015）。 |
 > |  | [[Research-Practice Gap\|研究-实践鸿沟]]（k = 13） | 大学研究人员与中小学实践者被普遍描述为运转在不同轨道的平行世界（Hartmann & Decristan, 2018）或难以逾越的认知深渊（Davidson & Nowicki, 2012）；双方学术术语不互通且诉求脱节，彼此缺乏深入对话的意愿与渠道（Gaussel et al., 2021）。 |
 > | **组织层面** | 时间绝对匮乏（k = 46） | 贯穿所有文献中被引用频次最高的绝对阻碍；学校缺乏专门划拨、排入法定作息并受到严格保护的专业教研时间，导致研究研读只能违规占用教师微薄的私人业余时间。 |

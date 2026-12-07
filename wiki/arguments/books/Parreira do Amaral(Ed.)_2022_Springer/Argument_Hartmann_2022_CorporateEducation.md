@@ -9,7 +9,7 @@ title: "Argument_Hartmann_2022_CorporateEducation"
 argument_key: "Argument_Hartmann_2022_CorporateEducation"
 argument_display_title: "The internationalisation of further education: Between geoeconomics and geopolitics"
 argument_kind: "book"
-argument_related_count: 20
+argument_related_count: 21
 argument_related_level: 2
 argument_related_stars: "⭐⭐"
 argument_related_color: "#ede9fe"
@@ -27,6 +27,7 @@ related_concepts:
   - "[[Alienation]]"
   - "[[Mimesis]]"
   - "[[Corporate University]]"
+  - "[[Continuing Professional Development]]"
   - "[[Document]]"
   - "[[Further Education]]"
   - "[[Soft Power]]"
@@ -52,7 +53,7 @@ sources:
 part_of: "[[Argument_Parreira do Amaral_2022_Springer]]"
 status: draft
 created: 2026-05-18
-updated: 2026-11-25
+updated: 2026-12-07
 year: 2022
 doi: ""
 citation_aliases:
@@ -94,7 +95,7 @@ Meyer and Rowan(1977)进一步指出：科学、法律和规则本身并不自�
 
 **规范型同构（Normative Isomorphism）：因为专业规范要求你这样做。** 不同专业群体（医生、律师、HR 专家）各自定义"什么算专业"，胜出的规范成为行业标准。
 
-> 例：企业培训项目寻求英国 CPD Certification Service 的认证——不是因为政府强制要求，而是因为获得"CPD 认证"这个标签让培训显得更"专业"(p.189)。
+> 例：企业培训项目寻求英国 [[Continuing Professional Development|CPD]] Certification Service 的认证——不是因为政府强制要求，而是因为获得"CPD 认证"这个标签让培训显得更"专业"(p.189)。
 
 ### Berger & Luckmann：知识先于价值
 

@@ -10,7 +10,7 @@ title: "Argument_RoyalSociety_2026_ScienceForSociety_Ch01"
 argument_key: "Argument_RoyalSociety_2026_ScienceForSociety_Ch01"
 argument_display_title: "Chapter one: Education"
 argument_kind: "book-chapter"
-argument_related_count: 65
+argument_related_count: 66
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -71,6 +71,7 @@ related_concepts:
   - "[[Knowledge-Based Economy]]"
   - "[[Alienation]]"
   - "[[Teacher Professional Agency]]"
+  - "[[Continuing Professional Development]]"
   - "[[Learning Outcomes]]"
   - "[[Academic Achievement]]"
   - "[[Computational Thinking]]"
@@ -105,7 +106,7 @@ sources:
 part_of: "[[Argument_RoyalSociety_2026_ScienceForSociety]]"
 status: draft
 created: 2026-08-22
-updated: 2026-12-05
+updated: 2026-12-07
 ---
 ---
 
@@ -267,7 +268,7 @@ updated: 2026-12-05
 优质科学教师是支撑全民科学素养与科技强国大厦的最核心决定力量。（pp. 35–37）
 
 > [!claim|lead] 步骤五核心主张
-> 物理、数学与计算机等学科专业师资的长期匮乏构成结构性瓶颈；必须通过增强[[Teacher Professional Agency\|教师专业自主权]]（Professional Agency）与建立贯穿职业全生命周期的学科专项持续专业发展（Continuing Professional Development, CPD）体系予以破局。（pp. 35–37）
+> 物理、数学与计算机等学科专业师资的长期匮乏构成结构性瓶颈；必须通过增强[[Teacher Professional Agency\|教师专业自主权]]（Professional Agency）与建立贯穿职业全生命周期的学科专项[[Continuing Professional Development|持续专业发展]]（Continuing Professional Development, CPD）体系予以破局。（pp. 35–37）
 
 > [!warrant]- 师资短缺现状与专业赋权机制
 > - **43% 教师报告师资短缺损害学业** 2024 年科学教学调查显示，英格兰近半数科学教师明确指出专业对口师资匮乏已对学生[[Learning Outcomes|学习成果]]造成直接损害。（p. 35）

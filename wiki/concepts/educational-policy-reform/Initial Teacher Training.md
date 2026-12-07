@@ -8,7 +8,7 @@ aliases:
 summary: "指个体在正式获得合格教师资格（QTS）并独立执教前所接受的系统性专业职前准备阶段，涵盖大学本位培养、校本学徒制及混合临床实践模式"
 type: concept
 domain: "educational-policy-reform"
-related_count: 24
+related_count: 27
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -18,8 +18,10 @@ tags:
   - governance
   - metax
 related_concepts:
+  - "[[Teacher Qualifications]]"
   - "[[Lifelong Learning]]"
   - "[[Paradigm]]"
+  - "[[Continuing Professional Development]]"
   - "[[Discourse]]"
   - "[[Reflexivity]]"
   - "[[Policy Framing]]"
@@ -29,9 +31,9 @@ related_concepts:
   - "[[Paradigm Wars]]"
   - "[[Research Literacy]]"
   - "[[New Public Management]]"
+  - "[[Mimesis]]"
   - "[[Evidence Era]]"
   - "[[Rationalized Myth]]"
-  - "[[Teacher Qualifications]]"
   - "[[Technical Rationality]]"
   - "[[Document]]"
 related_theories: []
@@ -42,6 +44,7 @@ related_persons:
   - "[[Ian Menter]]"
 related_facts:
   - "[[Initial Teacher Training Core Content Framework]]"
+  - "[[Teach First]]"
   - "[[Carter Review of Initial Teacher Training]]"
   - "[[Committee for the Accreditation of Teacher Education]]"
   - "[[Teacher Training Agency]]"
@@ -51,18 +54,18 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-17
-updated: 2026-11-03
+updated: 2026-12-07
 ---
 
 ---
 
 > [!def] Initial Teacher Training
-> 初始教师培训（Initial Teacher Training, ITT）指准教师在正式获得法定执教资质（如英格兰合格教师资格 Qualified Teacher Status, QTS）并独立承担班级教学前所经历的系统性职前专业准备程序。ITT 构成了教师专业[[Lifelong Learning\|终身学习]]与职业阶梯的第一阶段，其核心机制在于整合学科知识、教学法原理、儿童认知发展规律与学校现场教学实践，通过大学教育学院、校本培训实体（SCITT）或公私伙伴网络，将受训者塑造为具备法定执教能力的专业人员。[[Argument_Helgetun_2022_JEdPolicy\|(Helgetun & Menter, 2022, pp. 88–90)]]
+> 初始教师培训（Initial Teacher Training, ITT）指准教师在正式获得法定执教资质（如英格兰合格[[Teacher Qualifications|教师资格]] Qualified Teacher Status, QTS）并独立承担班级教学前所经历的系统性职前专业准备程序。ITT 构成了教师专业[[Lifelong Learning\|终身学习]]与职业阶梯的第一阶段，其核心机制在于整合学科知识、教学法原理、儿童认知发展规律与学校现场教学实践，通过大学教育学院、校本培训实体（SCITT）或公私伙伴网络，将受训者塑造为具备法定执教能力的专业人员。[[Argument_Helgetun_2022_JEdPolicy\|(Helgetun & Menter, 2022, pp. 88–90)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 揭示教师职前准入的制度安排、知识[[Paradigm\|范式]]、权力分配与专业控制机制。
 > - **用途** 帮助透视国家行政当局、高等教育机构与一线中小学在教师培养主导权上的制度博弈，以及循证政策如何重塑职前培训课程。
-> - **边界** 聚焦于职前准入与资质认证阶段，不包含教师入职后的持续专业发展（Continuing Professional Development, CPD）与高级领导力研修。
+> - **边界** 聚焦于职前准入与资质认证阶段，不包含教师入职后的[[Continuing Professional Development|持续专业发展]]（Continuing Professional Development, CPD）与高级领导力研修。
 
 > [!citation-card] 教师教育政策的演进与概念分野
 > 政策[[Discourse|话语]]从早期强调[[Reflexivity\|反思性]]与学科探究的初始教师教育（ITE）转向突出实用技能与操作合规的初始教师培训（ITT），折射出英格兰治理体系对教师专业性内涵的重塑。[[Argument_Helgetun_2022_JEdPolicy\|(Helgetun & Menter, 2022, pp. 89–91)]]
@@ -86,7 +89,7 @@ updated: 2026-11-03
 ---
 
 > [!feature] 核心要素
-> - **多元培养路径（Training Routes）** 涵盖大学主导的教育学研究生证书（PGCE）、学校主导的校本培训（SCITT）、学校直通车（School Direct）以及针对优秀毕业生的直接入职计划（Teach First）。[[Argument_Helgetun_2022_JEdPolicy\|(Helgetun & Menter, 2022, pp. 89–90)]]
+> - **多元培养路径（Training Routes）** 涵盖大学主导的教育学研究生证书（PGCE）、学校主导的校本培训（SCITT）、学校直通车（School Direct）以及针对优秀毕业生的直接入职计划（[[Teach First]]）。[[Argument_Helgetun_2022_JEdPolicy\|(Helgetun & Menter, 2022, pp. 89–90)]]
 > - **法定标准与课程规程（Statutory Standards）** 国家制定的教师专业标准与核心内容框架（[[Initial Teacher Training Core Content Framework\|CCF]]），严格规定职前阶段必须掌握的认知科学理论与实践技能。[[Argument_Helgetun_2022_JEdPolicy\|(Helgetun & Menter, 2022, p. 90)]]
 > - **临床实践整合（Clinical Practice Integration）** 将大学[[Discipline-Based Theory\|学科理论]]与中小学沉浸式实习深度交织的实践教学机制，强调导师带教、现场观察与教学微格反思。[[Argument_Helgetun_2022_JEdPolicy\|(Helgetun & Menter, 2022, p. 92)]]
 > - **国家督导与资质认证（Accreditation & Inspection）** 由英国皇家教育标准局实施严格的拉网式质量评估，并由中央政府授予合格教师资格（QTS）。[[Argument_Helgetun_2022_JEdPolicy\|(Helgetun & Menter, 2022, p. 91)]]
@@ -109,7 +112,7 @@ updated: 2026-11-03
 > **培养阵地与专业[[Paradigm Wars\|范式之争]]** 探讨教师职前准备究竟应当以大学学术研究为根基，还是以中小学校本学徒实践为核心。
 
 > [!claim] Menter et al.
-> **大学教育与校本学徒的[[Paradigm\|范式]]张力** 教师培养长期存在两种范式冲突：一方主张大学是培育批判性反思、[[Research Literacy\|研究素养]]与专业自主权的必要摇篮；另一方（由[[New Public Management\|新公共管理]]与保守党政策推动）则将教学定义为可以在现场模仿习得的手艺（craft），主张将培训重心全盘转移至中小学现场，削弱高等教育机构的中间盘剥。[[Argument_Helgetun_2022_JEdPolicy\|(Helgetun & Menter, 2022, pp. 89–90)]]
+> **大学教育与校本学徒的[[Paradigm\|范式]]张力** 教师培养长期存在两种范式冲突：一方主张大学是培育批判性反思、[[Research Literacy\|研究素养]]与专业自主权的必要摇篮；另一方（由[[New Public Management\|新公共管理]]与保守党政策推动）则将教学定义为可以在现场[[Mimesis|模仿]]习得的手艺（craft），主张将培训重心全盘转移至中小学现场，削弱高等教育机构的中间盘剥。[[Argument_Helgetun_2022_JEdPolicy\|(Helgetun & Menter, 2022, pp. 89–90)]]
 
 ---
 

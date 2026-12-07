@@ -9,7 +9,7 @@ subtype: organization
 region: "new-zealand"
 fact_region: "new-zealand"
 fact_kind: "organization"
-fact_related_count: 15
+fact_related_count: 16
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
@@ -36,6 +36,7 @@ related_methods:
 related_instruments: []
 related_persons: []
 related_facts:
+  - "[[McKinsey & Company]]"
   - "[[NEXT Foundation]]"
   - "[[New Zealand Council for Educational Research]]"
   - "[[Education Review Office]]"
@@ -46,7 +47,7 @@ related_arguments:
   - "[[Argument_ONeill_2016_Report]]"
 status: active
 created: '2026-10-16'
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---
@@ -55,7 +56,7 @@ updated: 2026-11-19
 > 跳板信托（Springboard Trust）是一家总部设于奥克兰的专业教育慈善信托，开创了由私营跨国工商业界资深高管作为“能力伙伴”（Capacity Partners）一对一派驻辅导薄弱公立中小学校长制定三年商业战略规划的咨询式办学支持模式。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, p. 38)]]
 
 > [!org-context] 机构背景
-> - **成立时间 / 创设背景** 2007 年创立。由麦肯锡公司（McKinsey & Company）前高级合伙人兼澳大利亚联邦银行（[[Cost-Benefit Analysis|CBA]]）首席执行官伊恩·纳列夫（Ian Narev）发起创设，旨在将商业管理咨询领域的战略规划工具嫁接至基础教育。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, p. 38)]]
+> - **成立时间 / 创设背景** 2007 年创立。由[[McKinsey & Company|麦肯锡公司]]（McKinsey & Company）前高级合伙人兼澳大利亚联邦银行（[[Cost-Benefit Analysis|CBA]]）首席执行官伊恩·纳列夫（Ian Narev）发起创设，旨在将商业管理咨询领域的战略规划工具嫁接至基础教育。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, p. 38)]]
 > - **总部地点 / 业务辐射** 总部位于新西兰奥克兰，项目覆盖新西兰全国各低经济水平学区（Decile 1–3 公立中小学）。
 > - **法人属性与经费基础** 依据新西兰法律注册的教育慈善信托；依托战略[[Venture Philanthropy|风险慈善]]（如 [[NEXT Foundation|内克斯特基金会]]）资助与私营企业高管志愿服务运行，参与学校无需支付高额辅导费。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, p. 38)]]
 > - **核心宗旨与法定职责** 致力于通过提升学校校长的企业化战略领导力与规划技能，改善公立学校管理效能，缩小弱势族裔与贫困学生的学业差距。

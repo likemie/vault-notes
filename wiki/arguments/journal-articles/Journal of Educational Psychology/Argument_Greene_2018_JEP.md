@@ -38,14 +38,17 @@ related_concepts:
   - "[[Knowledge Production]]"
   - "[[Trust Calibration]]"
   - "[[Measurement Alignment]]"
+  - "[[Typicality]]"
   - "[[Higher-Order Thinking Skills]]"
   - "[[Metacognition]]"
   - "[[Rote Learning]]"
   - "[[Dependent Variable]]"
   - "[[Alienation]]"
+  - "[[Theoretical Knowledge]]"
   - "[[Procedural Knowledge]]"
   - "[[Educational Level]]"
   - "[[Chain of Evidence]]"
+  - "[[Human Cognitive Architecture]]"
   - "[[Open-Mindedness]]"
   - "[[Justificatory Standards]]"
   - "[[Surface and Deep Learning]]"
@@ -87,7 +90,8 @@ related_methods:
   - "[[Internal Consistency]]"
 related_instruments: []
 related_persons: []
-related_facts: []
+related_facts:
+  - "[[AIMS Programme]]"
 related_arguments:
   - "[[Argument_Hofer_1997_RER]]"
   - "[[Argument_Sandoval_2016_RRE]]"
@@ -95,14 +99,14 @@ sources:
   - "[[sources/Greene_2018_JEP/Greene_2018_JEP|Greene_2018_JEP]]"
 status: draft
 created: 2026-08-19
-updated: 2026-11-15
+updated: 2026-12-07
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Greene_2018_JEP"
 argument_key: "Argument_Greene_2018_JEP"
 argument_display_title: "A meta-analytic review of the relationship between epistemic cognition and academic achievement"
 argument_kind: "journal-article"
-argument_related_count: 70
+argument_related_count: 74
 argument_related_level: 7
 argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -133,7 +137,7 @@ issuing_organization: ""
 > - **多维模型 (Multidimensional Models)**
 >   发端于 Schommer (1990)。认为[[Epistemology\|认识论]]是由若干相对独立的“信念维度”组成，而非整体式的阶段。[[Argument_Hofer_1997_RER\|Hofer and Pintrich (1997)]] 将其经典化，划分为**知识的性质**（简单性、确定性）与**认识的性质（[[Source of Knowledge\|知识的来源]]、知识的证成）** 两大核心簇。
 > - **哲学驱动模型 (Philosophically Driven Models)**
->   旨在解决早期心理学模型缺乏“分析认识论”根基的问题。以 Chinn, Buckland, & Samarapungavan (2011) 的 [[AIR Model of Epistemic Cognition\|AIR]] 模型为首，将其拆解为：**[[Epistemic Aims\|认识论目标]]（Epistemic aims，如追求理解或真理）**、**[[Epistemic Ideals\|认识论理想]]（Ideals，评价真理的标准）** 以及 **[[Reliable Epistemic Processes\|可靠过程]]（Reliable processes，实现目标的程序）**。
+>   旨在解决早期心理学模型缺乏“分析认识论”根基的问题。以 Chinn, Buckland, & Samarapungavan (2011) 的 [[AIR Model of Epistemic Cognition\|AIR]] 模型为首，将其拆解为：**[[Epistemic Aims\|认识论目标]]（Epistemic [[AIMS Programme|aims]]，如追求理解或真理）**、**[[Epistemic Ideals\|认识论理想]]（Ideals，评价真理的标准）** 以及 **[[Reliable Epistemic Processes\|可靠过程]]（Reliable processes，实现目标的程序）**。
 > - **学科/领域驱动模型 (Discipline-Driven Models)**
 >   受[[Situative Perspective\|情境认知]]（situated cognition）启发，强调认识论高度依赖特定任务情境。如 Elby and Hammer (2001) 的“[[Epistemic Resources\|认识论资源]]”模型指出，学生会在分析史料时动态激活不同的认识论预设；而 Muis, Bendixen, & Haerle (2006) 则进一步系统化了[[Domain Specificity\|领域特异性]]的理论框架。
 
@@ -308,7 +312,7 @@ issuing_organization: ""
 > - **双重对齐的红利**
 >   - 在**颗粒度完全对齐**的研究中，效应量（$r = .176$）显著高于颗粒度错配的混合使用（$r = .130$）。
 >   - 在**学科领域完全对齐**的研究中，效应量（$r = .179$）同样压倒了未对齐的研究（$r = .111$）。
-> - **科学学科的特殊性** 在跨学科对比中，科学（$r = .199$）和数学（$r = .157$）领域的效应最为稳健，这可能因为这些学科对知识的确证规则有着更为明确的界定。
+> - **科学学科的[[Typicality|特殊性]]** 在跨学科对比中，科学（$r = .199$）和数学（$r = .157$）领域的效应最为稳健，这可能因为这些学科对知识的确证规则有着更为明确的界定。
 
 > [!ma-table]- 表 8：学术领域调节变量分析
 > | 学术领域 | k | 效应量 (ES) | 95% CI |
@@ -346,7 +350,7 @@ issuing_organization: ""
 
 > [!concept-lens] 认知加工层级与任务特异性
 > 过去的研究常把学业成就作为一个同质的[[Dependent Variable\|因变量]]，掩盖了认识论认知在不同认知层次任务中的差[[Alienation|异化]]表现。本研究依据认知心理学对学业成就的加工层级进行了精细化解构：
-> - **高阶加工任务（Higher-Order Processing）** 包含**概念性知识（Conceptual Knowledge）** 与**论证表现（Argumentation）**，要求协调多源信息、评估证据权重并重构直觉图式。
+> - **高阶加工任务（Higher-Order Processing）** 包含 **[[Theoretical Knowledge|概念性知识]]（Conceptual Knowledge）** 与**论证表现（Argumentation）**，要求协调多源信息、评估证据权重并重构直觉图式。
 > - **低阶记忆任务（Lower-Order Processing）** 包含**陈述性知识（Declarative Knowledge）** 与 **[[Procedural Knowledge\|程序性知识]]（[[Procedural Knowledge]]）**，主要考核封闭性事实的复述与算法规则的套用。
 
 > [!chain-link] 证据到判断
@@ -384,7 +388,7 @@ issuing_organization: ""
 > | 研究生 (Graduate) | 4 | .164 | [.031, .291] | 3.724 |
 
 > [!warrant]- 深度理论推理与机制辨析：认识论认知何以成为高阶思维的元认知内核？
-> 这一实证断层为认识论认知在人类认知架构中的定位提供了决定性的理论确证：
+> 这一实证断层为认识论认知在[[Human Cognitive Architecture|人类认知架构]]中的定位提供了决定性的理论确证：
 > - **机制一：任务闭合性与认识论冗余（为什么低阶记忆与认识论脱节？）**
 >   - 陈述性与程序性知识考核具有高度的闭合性与确定性，预设了静态、唯一的标准答案。
 >   - 持有“朴素二元论”（认为知识是由权威直接给定的事实集合）的学生，通过死记硬背与模式化套用算法，在机械考试中反而能够取得极高分数；

@@ -11865,6 +11865,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch02.md",
+        "wiki/arguments/journal-articles/Studies in Philosophy and Education/Argument_Biesta_2010_SPE.md",
         "wiki/theories/educational-philosophy/Critical Theory.md"
       ],
       "title": ""
@@ -12502,6 +12503,14 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Australian Educational Researcher/Argument_Skourdoumbis_2024_AER.md"
+      ],
+      "title": ""
+    },
+    "Biesta, 2005": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Studies in Philosophy and Education/Argument_Biesta_2010_SPE.md"
       ],
       "title": ""
     },
@@ -43288,6 +43297,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Zhang_2022_EPR.md",
+        "wiki/facts/us/Center for Learning Technologies in Urban Schools.md",
         "wiki/methods/mixed/Program-Based Studies.md"
       ],
       "title": "Standardized test outcomes for students engaged in inquiry-based science curricula in the context of urban reform"
@@ -112692,6 +112702,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Zhang_2022_EPR.md",
+        "wiki/facts/us/Kids as Global Scientists.md",
         "wiki/methods/mixed/Program-Based Studies.md"
       ],
       "title": "Technology-rich inquiry science in urban classrooms: What are the barriers to inquiry pedagogy?"

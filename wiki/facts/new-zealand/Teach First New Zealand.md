@@ -11,7 +11,7 @@ subtype: program
 region: new-zealand
 fact_region: "new-zealand"
 fact_kind: "program"
-fact_related_count: 30
+fact_related_count: 32
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#ede9fe"
@@ -34,6 +34,7 @@ related_concepts:
   - "[[STEM Education]]"
   - "[[Venture Philanthropy]]"
   - "[[Neoliberalism]]"
+  - "[[Summer Vacation Length]]"
   - "[[Teacher Qualifications]]"
   - "[[Educational Privatisation]]"
   - "[[Charter Schools]]"
@@ -51,6 +52,7 @@ related_persons:
   - "[[Andreas Schleicher]]"
   - "[[John O'Neill]]"
 related_facts:
+  - "[[Teach First]]"
   - "[[OECD]]"
   - "[[Grammar School]]"
   - "[[COMET Auckland]]"
@@ -63,13 +65,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-04
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---
 
 > [!claim] 核心定位
-> 新西兰先行者教育（Teach First New Zealand Ako Mātātupu, TFNZ）是 2011 年成立的独立注册教育慈善信托，作为全球先行者网络（Teach for All, TFA）的新西兰本土化实体，面向高[[Academic Achievement|学业表现]]的顶尖大学毕业生与职业转变专业人士，推行为期两年的基于就业的初级教师教育（[[Initial Teacher Training|Initial Teacher Education]], ITE）与领导力培养方案，专向低[[Socioeconomic Status|社会经济地位]]的公立学校输送师资。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, pp. 10, 53)]]
+> 新西兰先行者教育（[[Teach First]] New Zealand Ako Mātātupu, TFNZ）是 2011 年成立的独立注册教育慈善信托，作为全球先行者网络（Teach for All, TFA）的新西兰本土化实体，面向高[[Academic Achievement|学业表现]]的顶尖大学毕业生与职业转变专业人士，推行为期两年的基于就业的初级教师教育（[[Initial Teacher Training|Initial Teacher Education]], ITE）与领导力培养方案，专向低[[Socioeconomic Status|社会经济地位]]的公立学校输送师资。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, pp. 10, 53)]]
 
 > [!org-context] 机构背景
 > - **创设时间与发起方** 2010 年启动可行性研究，2011 年正式登记为慈善信托，2013 年迎来首批学员。由在英国接受过教师培训的教育企业家肖恩·萨顿（Shaun Sutton）与新西兰政商界人士联合发起。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, pp. 28, 54)]]
@@ -109,7 +111,7 @@ updated: 2026-11-19
 > - **学术顾问与政府联络** 奥克兰大学教育学院前院长、[[Cognition Education|认知教育]]受托人兼[[NEXT Foundation|内克斯特基金会]]（NEXT Foundation）顾问玛格丽特·本德尔（Margaret Bendall）出任资深顾问，承担大学学分认证与政府政策协调职能。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, pp. 54–55)]]
 
 > [!pathways] 业务运行与培养流程
-> - **严苛选拔与快速启动（Summer Institute）** 针对名校顶尖应届生进行多轮领导力情境测试，通过后进入为期仅 6 至 8 周的暑期强化集训营，迅速讲授基础教学法与班级管理技巧。
+> - **严苛选拔与快速启动（Summer Institute）** 针对名校顶尖应届生进行多轮领导力情境测试，通过后进入为期仅 6 至 8 周的[[Summer Vacation Length|暑期]]强化集训营，迅速讲授基础教学法与班级管理技巧。
 > - **全职岗位带薪浸润** 学员直接以“未培训教师”（Untrained Teacher）身份被派往 40 所薄弱中学任教，全额承担常规教学负荷并按未培训教师标准领取国家财政发放的工资。
 > - **边学边教与学位授予** 在两年的教学周期内，学员通过晚间和假期修读奥克兰大学教育学研究生文凭课程，考核合格后取得正式注册[[Teacher Qualifications|教师资格]]。
 

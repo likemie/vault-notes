@@ -2479,6 +2479,10 @@
     {
       "sentence": "**对象** 美国联邦循证教育政策下的正式证据审查机制，以及马里兰州巴尔的摩郡公立学校（Baltimore County Public Schools, BCPS）全学区技术整合项目师生共赴未来（Students and Teachers Accessing Tomorrow, STAT）五年纵向形成性评价案例。",
       "target": "wiki/concepts/competency-and-assessment/Formative Assessment.md"
+    },
+    {
+      "sentence": "收集灯塔学校与非灯塔学校的出勤及停学行为数据，以及马里兰州大学与职业准备评估联盟测验（Partnership for Assessment of Readiness for College and Careers, PARCC）阅读与数学分类熟练度比例，在灯塔学校、学区其他学校与州内可比学区间开展描述性趋势对比。",
+      "target": "wiki/concepts/curriculum/College and Career Readiness.md"
     }
   ]
 }

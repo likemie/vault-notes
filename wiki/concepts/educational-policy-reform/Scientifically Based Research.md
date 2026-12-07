@@ -93,7 +93,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-18
-updated: 2026-12-05
+updated: 2026-12-07
 ---
 
 ---
@@ -193,8 +193,8 @@ updated: 2026-12-05
 > [!concept-proposition] 命题四｜从二元准入口号走向多级操作化是证据治理的制度进化必然
 > **政策工具演化维度** 阐述早期粗放的“是/否”二[[Metascience|元科学]]界定如何因制度失灵而被迫转型为分级梯度化、更具弹性的操作化证据体系。
 
-> [!claim] Ross, S. M. & Morrison, G. J.
-> **证据层级重构与操作化治理转型** 罗斯与[[Keith Morrison\|莫里森]]（[[Argument_Ross_Morrison_2021_ECNUROE\|Ross & Morrison, 2021]]）考证指出，SBR 由于缺乏分级划分，在实践中极易沦为非黑即白的僵硬壁垒或无实质约束的官僚免责标签；2015 年通过的 [[Every Student Succeeds Act\|ESSA]] 吸取教训，彻底废除了 SBR 这一过于笼统的概念，代之以四级操作化分级框架（Tier 1 强证据、Tier 2 中等证据、Tier 3 有希望证据、Tier 4 理论依据）。这一转型使得各州与学区能够根据本地改革阶段与资源条件灵活选用不同层级的证据方案，标志着国家证据政策由机械的实证规制走向务实的操作化证据治理。[[Argument_Ross_Morrison_2021_ECNUROE\|(Ross & Morrison, 2021, p. 109)]]
+> [!claim] Ross, S. M. & Morrison, J. R.
+> **证据层级重构与操作化治理转型** 史蒂文·M·罗斯（Steven M. Ross）与詹妮弗·R·[[Keith Morrison|莫里森]]（Jennifer R. Morrison）考证指出，NCLB 在 SBR 界定中明确偏好随机对照实验，但由于缺乏分级架构与实质核验机制，SBR 在实践中极易沦为非黑即白的僵硬壁垒或缺乏约束力的行政标签；2015 年通过的 [[Every Student Succeeds Act\|ESSA]] 废除了 SBR 这一笼统表述，代之以四级有序证据标准（Tier 1 强证据、Tier 2 中等证据、Tier 3 有希望证据、Tier 4 理论依据）。这一转型使联邦拨款资助项目得以经由州与学区的正式证据审查落地，各州与学区也能够根据本地改革阶段与资源条件选用相应层级的证据方案。[[Argument_Ross_Morrison_2021_ECNUROE\|(Ross & Morrison, 2021, p. 109)]]
 
 ---
 

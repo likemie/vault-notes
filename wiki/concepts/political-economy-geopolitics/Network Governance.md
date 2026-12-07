@@ -8,9 +8,9 @@ aliases:
 summary: "以多元行动者横向协作、关系协调与异层结构替代垂直科层或纯粹市场的公共治理方式；在批判教育政策与演化科技政策中，阐明国家积极运用特许赋权、资助中介并缔造市场以充当异层担保人，并通过去中心化探索网络引领使命导向的跨部门创新。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 100
-related_level: 10
-related_stars: "💎💎💎⭐"
+related_count: 99
+related_level: 9
+related_stars: "💎💎💎"
 related_color: "#ddd6fe"
 tags:
   - subject/policy-studies
@@ -93,7 +93,6 @@ related_persons:
   - "[[Mariana Mazzucato]]"
   - "[[Erica Fuchs]]"
   - "[[Walter J. M. Kickert]]"
-  - "[[Gary Rhoades]]"
   - "[[Stephen Ball]]"
 related_facts:
   - "[[DARPA]]"
@@ -132,7 +131,7 @@ related_arguments:
 confidence: high
 status: stable
 created: 2026-05-04
-updated: 2026-11-28
+updated: 2026-12-07
 ---
 
 ---
@@ -306,7 +305,7 @@ updated: 2026-11-28
 ---
 
 > [!dev-timeline] 概念演变
-> - **1990s — 组织社会学起源与[[New Public Management|新公共管理]]（NPM）反思** 汤普森（Grahame Thompson, 1991）、鲍威尔（Walter W. Powell, 1990）与[[Gary Rhoades|罗兹]]（R. A. W. Rhodes, 1996）提出将网络视作区别于市场与科层的第三种组织形态，界定其核心为信任、互赖与非层级协商；基克特（[[Argument_Kickert_1995_Governance|Kickert, 1995]]）结合荷兰高教改革系统确立“远距离操纵”与组织间网络自组织[[Paradigm|范式]]。
+> - **1990s — 组织社会学起源与[[New Public Management|新公共管理]]（NPM）反思** 汤普森（Grahame Thompson, 1991）、鲍威尔（Walter W. Powell, 1990）与罗兹（R. A. W. Rhodes, 1996）提出将网络视作区别于市场与科层的第三种组织形态，界定其核心为信任、互赖与非层级协商；基克特（[[Argument_Kickert_1995_Governance|Kickert, 1995]]）结合荷兰高教改革系统确立“远距离操纵”与组织间网络自组织[[Paradigm|范式]]。
 > - **2000s — 全球教育[[Policy Network|政策网络]]与私有化浪潮** [[Stephen Ball|斯蒂芬·鲍尔]]（Stephen J. Ball）将网络治理正式引入[[Critical Pedagogy|批判教育学]]研究，指出新自由主义推进了公立教育的异质层级（Heterarchy）转型，新公共治理表现为国家借助商业资本与政策网络推行企业化运作的技术。
 > - **2010 — [[Embedded Network Governance|嵌入型网络治理]]与网络架构重塑** [[Erica Fuchs|埃丽卡·福克斯]]提出[[Embedded Network Governance|嵌入型网络治理]]，基于对 [[DARPA]] 长期资助半导体关键材料的扎根[[Case Study|案例研究]]，揭示公共代理人如何主动运用[[Network Plasticity|网络可塑性]]重塑研发者社会网络以引导国家战略[[Technological Trajectories|技术轨道]]。[[Argument_Fuchs_2010_RP|(Fuchs, 2010, pp. 1133–1135)]]
 > - **2010–2019 — 超国家指标化与国家制度杂合实证** [[EU|欧盟]]与[[OECD|经合组织]]将[[Performance Indicators|绩效指标]]转化为远程规训网络；奥尼尔等（[[Argument_ONeill_2016_Report|O'Neill et al., 2016]]）解构了新西兰九大公私混合治理工程，兰布拉（[[Argument_Rambla_2022_Springer|Rambla, 2022]]）实证揭示了欧洲大陆官僚科层与网络化治理的制度杂合形态与选择性机制。

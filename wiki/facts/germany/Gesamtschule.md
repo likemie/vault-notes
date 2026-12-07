@@ -13,9 +13,9 @@ subtype: policy
 region: germany
 fact_region: "germany"
 fact_kind: "policy"
-fact_related_count: 26
-fact_related_level: 2
-fact_related_stars: "⭐⭐"
+fact_related_count: 38
+fact_related_level: 3
+fact_related_stars: "💎"
 fact_related_color: "#dbeafe"
 period: "1960年代末–至今"
 issuing_organization: "常设各州教育与文化部长会议（KMK）及各联邦州教育部"
@@ -36,34 +36,46 @@ related_concepts:
   - "[[Heterogeneity]]"
   - "[[Immigrant Status]]"
   - "[[School Choice]]"
+  - "[[Variable]]"
   - "[[Tracking]]"
   - "[[Selective Education]]"
   - "[[Opportunity Structure]]"
   - "[[Cross-National Attraction]]"
   - "[[PISA Shock]]"
+  - "[[Document]]"
+  - "[[Visible Learning]]"
 related_theories:
   - "[[Human Capital Theory]]"
 related_methods:
+  - "[[Meta-analysis]]"
+  - "[[Effect Size]]"
   - "[[Comparative Policy Analysis]]"
 related_instruments: []
 related_persons:
   - "[[Andreas Schleicher]]"
+  - "[[John Hattie]]"
+  - "[[Hans-Günter Rolff]]"
 related_facts:
   - "[[Standing Conference of the Ministers of Education and Cultural Affairs]]"
+  - "[[Gymnasium]]"
   - "[[Realschule]]"
   - "[[Hauptschule]]"
   - "[[PISA]]"
+  - "[[Kids as Global Scientists]]"
   - "[[Investitionsprogramm Zukunft Bildung und Betreuung]]"
   - "[[PISA Shock in Germany]]"
   - "[[G8 Reform in Germany]]"
+  - "[[PIRLS]]"
 related_arguments:
   - "[[Argument_Cowen_2009_CE]]"
   - "[[Argument_Ertl_2006_ORE]]"
   - "[[Argument_Brugelmann_2014_LocalPractice]]"
+  - "[[Argument_Rolff_2014_SchoolStructure]]"
+  - "[[Argument_Kremers_2014_CooperativeLearning]]"
 confidence: high
 status: active
 created: 2026-11-21
-updated: 2026-11-27
+updated: 2026-12-07
 ---
 
 ---
@@ -71,7 +83,7 @@ updated: 2026-11-27
 > [!policy-context] 政策背景
 > - **发布时间 / 发布主体** 1960 年代末由联邦德国社会民主党（SPD）主政联邦州及德国教育委员会（Deutscher Bildungsrat）积极倡导设立；[[Standing Conference of the Ministers of Education and Cultural Affairs|常设各州教育与文化部长会议]]（[[Standing Conference of the Ministers of Education and Cultural Affairs|KMK]]）于 1969 年出台综合学校实验协定，正式允许各州在自愿基础上开展非分流试点。[[Argument_Cowen_2009_CE|(Cowen, 2009b, p. 228)]]
 > - **适用地区 / 对象** 覆盖联邦德国部分主张教育民主化的联邦州（如黑森州、北威州、柏林、汉堡等）完成初等小学教育（通常为 10 岁或 12 岁）的所有适龄青少年。
-> - **问题背景** 战后西德工业繁荣与社会民主思潮要求破除传统三轨制（Gymnasium、[[Realschule]]、[[Hauptschule]]）造成的严重阶级再生产与工薪阶层受教育权剥夺，试图通过延迟分流建立一体化的大众中等教育通道。
+> - **问题背景** 战后西德工业繁荣与社会民主思潮要求破除传统三轨制（[[Gymnasium]]、[[Realschule]]、[[Hauptschule]]）造成的严重阶级再生产与工薪阶层受教育权剥夺，试图通过延迟分流建立一体化的大众中等教育通道。
 > - **制度位置** 作为与传统[[Tripartite School System|三轨学制]]并行的非选择性学校形态存在；在 2003/04 学年全德 16,992 所中学中仅有 759 所，长期在保守派主政联邦州（如巴伐利亚州、巴符州）受到严格的制度性限制。[[Argument_Ertl_2006_ORE|(Ertl, 2006, p. 632)]]
 
 ---
@@ -82,7 +94,7 @@ updated: 2026-11-27
 > [!policy-design] 政策设计
 > - **政策目标** 消除小学毕业后 10 岁过早分流对学生学业潜质的固化判定，推迟职业与学术分流年限，促进不同社会背景群体的阶层融合与学业潜能充分释放。[[Argument_Ertl_2006_ORE|(Ertl, 2006, p. 630)]]
 > - **适用对象** 小学毕业生，不设排他性[[Academic Achievement|学业成绩]]准入门槛，实行混合能力编班或区域统筹招录。
-> - **组织形态** 主要细分为两类：一体化综合中学（Integrierte Gesamtschule, IGS，学生全体混编并在核心科目按能力实行分层走班授课）与合作型综合中学（Kooperative Gesamtschule, KGS，物理同校但校内保持文理、实科、主要三轨并列运作并设立内部通道）。
+> - **组织形态** 主要细分为两类：一体化综合中学（Integrierte Gesamtschule, IGS，学生全体混编并在核心科目按能力实行分层走班授课）与合作型综合中学（Kooperative Gesamtschule, [[Kids as Global Scientists|KGS]]，物理同校但校内保持文理、实科、主要三轨并列运作并设立内部通道）。
 > - **文凭授予** 具备全谱系升学通道，学生根据初中结业表现，既可获取主要中学毕业证书（Hauptschulabschluss）或实科中学结业证书（Mittlerer Schulabschluss），亦可升入高级部参加全州会考考取文理高中毕业文凭（Abitur）。
 
 > [!citation-card] 格鲁伯与埃尔特论综合中学作为德国教育政策辩论的最大禁忌
@@ -149,10 +161,10 @@ updated: 2026-11-27
 > > - **批判制度视角** 认为不触动三轨骨架的产出治理只是“治标不治本”，标准与测评不仅未消除不平等，反而加剧了小学阶段的[[School Choice|择校]]升学焦虑。[[Argument_Ertl_2006_ORE|(Ertl, 2006, pp. 630–631)]]
 > > - **务实改良视角** 认为在各州文教宪制阻力下，推行统一质量标准能够促使底层学校明确底线要求，是避免全国陷入政治内耗的唯一现实方案。
 >
-> > [!axis] 循证视野下的学制虚无论与结构制约之辩（哈蒂效应推论 vs 德语区早期分流实态）
-> > 围绕国际循证研究（如哈蒂元分析中宏观学校结构效应微弱）是否证明综合学制与多轨分流的制度差异无足轻重展开的论辩。
+> > [!axis] 循证视野下的学制虚无论与结构制约之辩（[[John Hattie|哈蒂]]效应推论 vs 德语区早期分流实态）
+> > 围绕国际循证研究（如哈蒂[[Meta-analysis|元分析]]中宏观学校结构效应微弱）是否证明综合学制与多轨分流的制度差异无足轻重展开的论辩。
 > >
-> > - **学制虚无论** 部分学者与政策评论者援引哈蒂元分析中宏观学校变量的低效应量（$d=0.23$），主张学制改革劳民伤财，教师课堂教学才是决定性因素，以此为维持传统分流、拒绝综合中学改革提供循证辩护。
+> > - **学制虚无论** 部分学者与政策评论者援引哈蒂元分析中宏观学校[[Variable|变量]]的低[[Effect Size|效应量]]（$d=0.23$），主张学制改革劳民伤财，教师课堂教学才是决定性因素，以此为维持传统分流、拒绝综合中学改革提供循证辩护。
 > > - **结构制约论（[[Argument_Brugelmann_2014_LocalPractice|Brügelmann, 2014]]; [[Argument_Rolff_2014_SchoolStructure|Rolff, 2014]]; [[Argument_Kremers_2014_CooperativeLearning|Kremers, 2014]]; Lind, 2013）** 汉斯·布吕格尔曼（[[Argument_Brugelmann_2014_LocalPractice|Brügelmann, 2014, pp. 47–48]]）、[[Hans-Günter Rolff|罗尔夫]]（[[Argument_Rolff_2014_SchoolStructure|Rolff, 2014, pp. 67–69]]）与克雷默斯（[[Argument_Kremers_2014_CooperativeLearning|Kremers, 2014, p. 79]]）均指出，哈蒂数据底层主要来自早已普及一体化综合学制（在德国对应综合中学）的英语国家，其能力分流研究更接近德国合作型综合中学内部分层，缺乏九年级前早期校际分流样本，因此不能据此判定德国学校结构争论多余或否定学制改革的必要性。德语区四年级升学统考分流（如巴伐利亚州的小学升学考）对微观师生的教学节奏造成了直接的行政支配与心理压力，宏观组织学制直接制约并塑造了优质教学能够施展的实践空间。
 
 ---
@@ -182,6 +194,6 @@ updated: 2026-11-27
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Cowen_2009_CE|Cowen (2009b)]] — 考证战后西德保守精英如何粉碎美式综合中学试验、强力维系欧式传统三轨制（p. 228）。
 > - [[Argument_Ertl_2006_ORE|Ertl (2006)]] — 系统揭示德国决策层在 PISA 震荡后如何将综合中学列为政治禁忌，以质量标准与全日制学校回避分轨弊端的治理逻辑（pp. 620, 630–632）。
-> - [[Argument_Brugelmann_2014_LocalPractice|Brügelmann (2014)]] — 驳斥依据哈蒂元分析低均值否认综合学制价值的学制虚无论，揭示底层文献基于英语国家综合中学的背景局限，论证德语区三轨早期分流对微观课堂施加的结构性支配与空间挤压（pp. 47–48）。
-> - [[Argument_Rolff_2014_SchoolStructure|Rolff (2014)]] — 指出 Hattie (2009) 关于九项结构因素与能力分流的元分析几乎全采自实行综合中学体制的英语国家，缺乏九年级前早期分轨样本，论证德国多轨制评估须依赖 PISA 与 IGLU 等实证（pp. 67–72）。
-> - [[Argument_Kremers_2014_CooperativeLearning|Kremers (2014)]] — 审读《可见的学习》在德国引发的学制误读，指出英语国家底层样本多接近德国综合中学的一体化体系，不能直接援引其学校结构低效应量否定德国学制讨论（p. 79）。
+> - [[Argument_Brugelmann_2014_LocalPractice|Brügelmann (2014)]] — 驳斥依据哈蒂元分析低均值否认综合学制价值的学制虚无论，揭示底层[[Document|文献]]基于英语国家综合中学的背景局限，论证德语区三轨早期分流对微观课堂施加的结构性支配与空间挤压（pp. 47–48）。
+> - [[Argument_Rolff_2014_SchoolStructure|Rolff (2014)]] — 指出 Hattie (2009) 关于九项结构因素与能力分流的元分析几乎全采自实行综合中学体制的英语国家，缺乏九年级前早期分轨样本，论证德国多轨制评估须依赖 PISA 与 [[PIRLS|IGLU]] 等实证（pp. 67–72）。
+> - [[Argument_Kremers_2014_CooperativeLearning|Kremers (2014)]] — 审读《[[Visible Learning|可见的学习]]》在德国引发的学制误读，指出英语国家底层样本多接近德国综合中学的一体化体系，不能直接援引其学校结构低效应量否定德国学制讨论（p. 79）。

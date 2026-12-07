@@ -10,7 +10,7 @@ aliases:
 summary: "国际大规模学业评估中名列前茅的教育系统总称。新自由主义全球治理常将其构建为可供跨国政策借用的最佳实践典范，通过将成功归因于教师资质与问责机制等去情境化输入要素，掩盖了深层制度传统与本土课堂教学规程的复杂性。"
 type: concept
 domain: "comparative-education"
-related_count: 23
+related_count: 26
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -29,7 +29,9 @@ related_concepts:
   - "[[Global Universities Rankings]]"
   - "[[Reference Society]]"
   - "[[Geopolitics]]"
+  - "[[Continuing Professional Development]]"
   - "[[School Leadership]]"
+  - "[[Evidence-Based Teaching]]"
   - "[[Higher-Order Thinking Skills]]"
   - "[[Inquiry-Based Learning]]"
   - "[[Variable]]"
@@ -44,13 +46,14 @@ related_methods:
 related_facts:
   - "[[OECD]]"
   - "[[PISA]]"
+  - "[[McKinsey & Company]]"
 related_arguments:
   - "[[Argument_Deng_2016_CE]]"
   - "[[Argument_Hogan_2013_ROE]]"
 confidence: medium
 status: draft
 created: 2026-11-17
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---
@@ -84,8 +87,8 @@ updated: 2026-11-19
 ---
 
 > [!feature] 核心要素
-> - **高标准师资队伍建设** HPES文献普遍将严格的教师职前选拔、顶尖师资培训与持续专业发展视为成就高绩效的首要支柱。[[Argument_Deng_2016_CE|(Deng & Gopinathan, 2016, p. 451)]]
-> - **教学型[[School Leadership|学校领导力]]** 强调校长作为教学领航者，深入课堂听评课并协调校内教研，引领循证教学改进。[[Argument_Deng_2016_CE|(Deng & Gopinathan, 2016, p. 451)]]
+> - **高标准师资队伍建设** HPES文献普遍将严格的教师职前选拔、顶尖师资培训与[[Continuing Professional Development|持续专业发展]]视为成就高绩效的首要支柱。[[Argument_Deng_2016_CE|(Deng & Gopinathan, 2016, p. 451)]]
+> - **教学型[[School Leadership|学校领导力]]** 强调校长作为教学领航者，深入课堂听评课并协调校内教研，引领[[Evidence-Based Teaching|循证教学]]改进。[[Argument_Deng_2016_CE|(Deng & Gopinathan, 2016, p. 451)]]
 > - **高学术标准与严格问责体系** 依托清晰的国家课程目标、集中统一的标准评估与多层级问责，确保教育质量的一致性。[[Argument_Deng_2016_CE|(Deng & Gopinathan, 2016, p. 451)]]
 > - **以学生为中心的教学变革倡议** 官方政策话语积极倡导信息技术深度整合、[[Higher-Order Thinking Skills|高阶思维]]发展与[[Inquiry-Based Learning|探究式学习]]改革。[[Argument_Deng_2016_CE|(Deng & Gopinathan, 2016, p. 451)]]
 
@@ -135,7 +138,7 @@ updated: 2026-11-19
 
 > [!dev-timeline] 概念演变
 > - **2000–2006 — PISA联赛榜单确立** 随着OECD发布前两轮PISA数据，芬兰、加拿大等国确立为第一代全球教育基准社会。
-> - **2007–2010 — HPES成功学文献兴起** 麦肯锡咨询公司相继发布《顶尖学校体系如何脱颖而出》（Barber & Mourshed, 2007）等里程碑报告，明确使用HPES概念并提炼普适要素。
+> - **2007–2010 — HPES成功学文献兴起** [[McKinsey & Company|麦肯锡]]咨询公司相继发布《顶尖学校体系如何脱颖而出》（Barber & Mourshed, 2007）等里程碑报告，明确使用HPES概念并提炼普适要素。
 > - **2012–2016 — 批判性制度主义反思** 学界开始质疑HPES成功神话，指出高分背后东亚传统教学规程、应试文化与高压补习的决定性作用，解构去情境化政策借用（[[Argument_Deng_2016_CE|Deng & Gopinathan, 2016]]）。
 
 ---

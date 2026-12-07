@@ -14331,6 +14331,14 @@
     ]
   },
   {
+    "title": "Human Cognitive Architecture",
+    "type": "concept",
+    "path": "wiki/concepts/learning-science-cognitive-science/Human Cognitive Architecture.md",
+    "aliases": [
+      "人类认知架构"
+    ]
+  },
+  {
     "title": "Ideal Learner",
     "type": "concept",
     "path": "wiki/concepts/learning-science-cognitive-science/Ideal Learner.md",
@@ -22738,6 +22746,18 @@
     "path": "wiki/concepts/teacher-education/Collective Teacher Efficacy.md",
     "aliases": [
       "教师集体效能"
+    ]
+  },
+  {
+    "title": "Continuing Professional Development",
+    "type": "concept",
+    "path": "wiki/concepts/teacher-education/Continuing Professional Development.md",
+    "aliases": [
+      "持续专业发展",
+      "教师持续专业发展",
+      "CPD",
+      "INSET",
+      "校内持续专业发展"
     ]
   },
   {
@@ -52701,6 +52721,16 @@
     "subtype": "program"
   },
   {
+    "title": "Teach First",
+    "type": "fact",
+    "path": "wiki/facts/uk/Teach First.md",
+    "aliases": [
+      "先行者教师项目",
+      "Teach First 教师培养项目"
+    ],
+    "subtype": "program"
+  },
+  {
     "title": "Teacher Choices",
     "type": "fact",
     "path": "wiki/facts/uk/Teacher Choices.md",
@@ -55732,6 +55762,16 @@
     "subtype": "program"
   },
   {
+    "title": "Center for Learning Technologies in Urban Schools",
+    "type": "fact",
+    "path": "wiki/facts/us/Center for Learning Technologies in Urban Schools.md",
+    "aliases": [
+      "LeTUS",
+      "城市学校学习技术中心"
+    ],
+    "subtype": "program"
+  },
+  {
     "title": "Clinical Trials Transformation Initiative",
     "type": "fact",
     "path": "wiki/facts/us/Clinical Trials Transformation Initiative.md",
@@ -56092,6 +56132,16 @@
       "可汗学院智能导师",
       "Khanmigo AI",
       "Khan Academy Khanmigo"
+    ],
+    "subtype": "program"
+  },
+  {
+    "title": "Kids as Global Scientists",
+    "type": "fact",
+    "path": "wiki/facts/us/Kids as Global Scientists.md",
+    "aliases": [
+      "KGS",
+      "儿童作为全球科学家"
     ],
     "subtype": "program"
   },

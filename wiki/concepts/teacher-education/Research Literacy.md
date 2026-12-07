@@ -6,7 +6,7 @@ aliases:
 summary: "指专业从业者（教师与公职决策者）以维护专业实践完整性与批判思维的方式理解、审视与整合多元方法论研究的能力与德性；不仅是在有效性与适切性之间进行专业判断的中介素养，更是抵御后真相算法操纵、捍卫作为基本民主权利的科学素养的制度基石"
 type: concept
 domain: "teacher-education"
-related_count: 63
+related_count: 66
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -22,6 +22,7 @@ related_concepts:
   - "[[Scientific Literacy]]"
   - "[[Areas of Knowledge]]"
   - "[[Thoughtful Engagement]]"
+  - "[[Student Attitude]]"
   - "[[Appropriate Research]]"
   - "[[Professional Judgment]]"
   - "[[Phronesis]]"
@@ -41,6 +42,7 @@ related_concepts:
   - "[[School Leadership]]"
   - "[[Recontextualization]]"
   - "[[Creativity]]"
+  - "[[Continuing Professional Development]]"
   - "[[Normal School]]"
   - "[[Scaffolding]]"
   - "[[Deficit Framing]]"
@@ -85,10 +87,11 @@ related_facts:
   - "[[Research Learning Communities]]"
   - "[[General Teaching Council for Scotland]]"
   - "[[OECD]]"
+  - "[[Zhongkao]]"
 confidence: high
 status: active
 created: 2026-08-25
-updated: 2026-11-15
+updated: 2026-12-07
 ---
 
 ---
@@ -112,7 +115,7 @@ updated: 2026-11-15
 > *And lastly, we must design teacher education and public servant training to hone the capacity to critically engage with and use research of various kinds and from multiple methodologies. This is an essential [[Skills Toward Employment and Productivity|step]] in defending scientific literacy as a basic democratic right (Chalmers et al., 2018), key to asserting the importance of and trust in science and the scientific process in education and beyond.*
 
 > [!citation-card] Rickinson et al. 论研究素养与深思熟虑参与的个体使能
-> [[British Educational Research Association\|英国教育研究协会]]（BERA, 2014）与埃文斯等（Evans et al., 2017）指出，建立教师的研究素养是促进实践与研究融合的基石。在 [[Quality Use of Research Evidence Framework\|QURE]] 框架中，研究素养被明确界定为支撑“深思熟虑参与”（[[Thoughtful Engagement]]）的核心个体使能构件（技能网络与态度价值观），它要求教师教育与专业发展打破孤立的技能操练，促使专业人员在特定情境中对[[Appropriate Research|适切证据]]展开审慎权衡与批判吸纳。[[Argument_Rickinson_2022_EducRes\|(Rickinson, Cirkony, et al., 2022, pp. 142–143)]]
+> [[British Educational Research Association\|英国教育研究协会]]（BERA, 2014）与埃文斯等（Evans et al., 2017）指出，建立教师的研究素养是促进实践与研究融合的基石。在 [[Quality Use of Research Evidence Framework\|QURE]] 框架中，研究素养被明确界定为支撑“深思熟虑参与”（[[Thoughtful Engagement]]）的核心个体使能构件（技能网络与[[Student Attitude|态度]]价值观），它要求教师教育与专业发展打破孤立的技能操练，促使专业人员在特定情境中对[[Appropriate Research|适切证据]]展开审慎权衡与批判吸纳。[[Argument_Rickinson_2022_EducRes\|(Rickinson, Cirkony, et al., 2022, pp. 142–143)]]
 >
 > *Building teachers' research literacy involves integrating practice and research... In developing thoughtful engagement with and implementation of appropriate research evidence, research literacy forms a core individual enabler that connects practitioner skillsets and mindsets with [[Organizational Culture\|organisational culture]].*
 
@@ -183,7 +186,7 @@ updated: 2026-11-15
 
 ---
 
-> [!concept-proposition] 命题二｜研究素养的培养依赖初始教育与持续专业发展，属于跨层技能发展机制的一部分
+> [!concept-proposition] 命题二｜研究素养的培养依赖初始教育与[[Continuing Professional Development|持续专业发展]]，属于跨层技能发展机制的一部分
 > **培养途径与系统支持责任** 研究素养不只是教师个人的天赋或私事，其养成高度依赖职前教师教育与职后教研体系的系统支持。
 
 > [!claim] [[Argument_Hagevold_Forsstrom_Keles_2026_ERR\|Hagevold et al. (2026)]]
@@ -268,7 +271,7 @@ updated: 2026-11-15
 > [!debates] 学术争议
 >
 > > [!axis] 个体技能测度 vs 专业德性与[[Knowledge Integration\|知识整合]]
-> > 传统实证研究往往将研究素养简化为可通过标准化测试或培训提升的个体技能，并将其作为诊断教师能力缺陷的指标；批判学者与 [[Quality Use of Research Evidence Framework\|QURE]] 框架则主张研究素养是一种实践德性与个体使能，必须置于学校生态与知识整合中考量。
+> > 传统实证研究往往将研究素养简化为可通过标准化测试或培训提升的个体技能，并将其作为诊断教师能力缺陷的指标；批判学者与 [[Quality Use of Research Evidence Framework\|QURE]] 框架则主张研究素养是一种实践德性与个体使能，必须置于学校生态与知识整合[[Zhongkao|中考]]量。
 > >
 > > - **Williams and Coles (2007); Brown and Zhang (2016)** 侧重测量个体教师的信息素养与研究态度。
 > > - **[[Argument_Kazanci_Tinmaz_Sezgin_2023_SO\|Kazancı Tınmaz & Sezgin (2023)]]** 主张将意识、态度、知觉技能与外显使用统整建模，通过[[Theory of Planned Behavior\|计划行为理论]]解释态度向行为转化的知觉控制中介机制。

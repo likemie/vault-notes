@@ -11,9 +11,9 @@ subtype: policy
 region: singapore
 fact_region: "singapore"
 fact_kind: "policy"
-fact_related_count: 28
-fact_related_level: 2
-fact_related_stars: "⭐⭐"
+fact_related_count: 30
+fact_related_level: 3
+fact_related_stars: "💎"
 fact_related_color: "#dbeafe"
 issuing_organization: "[[Singapore Ministry of Education]]"
 tags:
@@ -25,6 +25,7 @@ tags:
   - theme/educational-governance
 related_concepts:
   - "[[Rote Learning]]"
+  - "[[Student Attitude]]"
   - "[[Creativity]]"
   - "[[Knowledge-Based Economy]]"
   - "[[21st Century Skills and Competencies Discourse]]"
@@ -54,6 +55,7 @@ related_facts:
   - "[[Thinking Schools, Learning Nation]]"
   - "[[School Excellence Model]]"
   - "[[Department of Energy]]"
+  - "[[AIMS Programme]]"
   - "[[Complex Instruction Programme]]"
   - "[[Primary School Leaving Examination]]"
 related_arguments:
@@ -61,7 +63,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---
@@ -69,7 +71,7 @@ updated: 2026-11-19
 > [!policy-context] 政策背景
 > - **发布时间 / 发布主体** 1997 年由[[Singapore Ministry of Education|新加坡教育部]]（Ministry of Education, [[Ministry of Education of the People's Republic of China|MOE]]）伴随“[[Thinking Schools, Learning Nation|思考型学校，学习型国家]]”（TSLN）愿景正式确立并向全岛学校公布。[[Argument_Gopinathan_2007_GSE|(Gopinathan, 2007, pp. 60–61)]]
 > - **适用地区 / 对象** 新加坡全国公立初等教育、中等教育、大学先修教育及高等教育全学段学童与青年。
-> - **问题背景** 历史上新加坡教育长期受唯学术分数与应试指标驱策，教学聚焦于知识点[[Rote Learning|死记硬背]]与统考达标，忽视了情感态度、同理心、领导力及[[Creativity|创造性]]解决问题等综合品格的塑造，难以应对[[Knowledge-Based Economy|知识经济]]时代的复杂综合竞争。
+> - **问题背景** 历史上新加坡教育长期受唯学术分数与应试指标驱策，教学聚焦于知识点[[Rote Learning|死记硬背]]与统考达标，忽视了情感[[Student Attitude|态度]]、同理心、领导力及[[Creativity|创造性]]解决问题等综合品格的塑造，难以应对[[Knowledge-Based Economy|知识经济]]时代的复杂综合竞争。
 > - **制度位置** 属于新加坡国家课程体系的宪章性育人纲领，上承国家经济与社会发展愿景，下接各学科教学大纲设计与[[School Excellence Model|学校卓越成就模型]]（[[Causal Modeling|SEM]]）考核标准。
 
 ---
@@ -86,7 +88,7 @@ updated: 2026-11-19
 > [!citation-card] 全人教育意图与能力驱动课程的对接
 > [[Saravanan Gopinathan|高平纳坦]]论述，思考型学校，学习型国家的目标在于实现[[Educational Expectations|教育期望]]成果（[[Department of Energy|DOE]]）。教育期望成果试图对全人教育的目标作出界定，并在教育周期的不同阶段对学生应当掌握的价值观、技能与态度进行系统分类。这不仅是对整全儿童发展需求的有力重申，更体现了对学生所拥有的广泛天赋、能力、倾向与技能的正式确认。为了推进实现教育期望成果，必须开发出更具弹性、更能包容学生能力与才干差异的能力驱动型课程。[[Argument_Gopinathan_2007_GSE|(Gopinathan, 2007, pp. 60–61)]]
 >
-> *'Thinking Schools Learning Nation' and its goal the 'Desired Outcomes of Education'. The DOE was an attempt to define the aims of holistic education and in categorising the values, skills and attitudes that Singaporean students should attain at different stages of the education cycle. It was a strong restatement of the need to develop the whole child, and recognition of the wide range of talents, abilities, aptitudes and skills that students possess. An ability driven curriculum was to be developed which would be more flexible and accommodating of variability...*
+> *'Thinking Schools Learning Nation' and its goal the 'Desired Outcomes of Education'. The DOE was an attempt to define the [[AIMS Programme|aims]] of holistic education and in categorising the values, skills and attitudes that Singaporean students should attain at different stages of the education cycle. It was a strong restatement of the need to develop the whole child, and recognition of the wide range of talents, abilities, aptitudes and skills that students possess. An ability driven curriculum was to be developed which would be more flexible and accommodating of variability...*
 
 ---
 

@@ -10,9 +10,9 @@ subtype: program
 region: "singapore"
 fact_region: "singapore"
 fact_kind: "program"
-fact_related_count: 18
-fact_related_level: 1
-fact_related_stars: "⭐"
+fact_related_count: 20
+fact_related_level: 2
+fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
 period: "2006–至今"
 initiator_organization: "Singapore Ministry of Education"
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Assertiveness]]"
   - "[[Critical Thinking]]"
   - "[[Adjunct Aids]]"
+  - "[[Horizontal Coordination]]"
   - "[[Flow]]"
   - "[[Lifelong Learning]]"
 related_theories:
@@ -43,13 +44,14 @@ related_facts:
   - "[[Ministry of Education of the People's Republic of China]]"
   - "[[National Institute of Education]]"
   - "[[Primary School Leaving Examination]]"
+  - "[[AIMS Programme]]"
   - "[[Cram Schools]]"
 related_arguments:
   - "[[Argument_Chua_2011_CILP]]"
 confidence: high
 status: active
 created: 2026-11-18
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---
@@ -80,7 +82,7 @@ updated: 2026-11-19
 > [!citation-card] 新加坡教育部论 STELLAR 改革愿景
 > STELLAR 致力于让每一个孩子热爱阅读，并发展用英语清晰、[[Assertiveness|自信表达]]思想的能力；通过为学生提供丰富而真实的语言学习体验，使英语学习充满乐趣，并奠定终身读写的基础。[[Argument_Chua_2011_CILP|(MOE, 2008; cited in Chua, 2011, p. 136)]]
 >
-> *STELLAR aims to strengthen both the reading and the speaking skills of pupils in primary schools... The programme moves away from traditional rote learning and aims to foster a love for reading while developing [[Critical Thinking|critical thinking]].*
+> *STELLAR [[AIMS Programme|aims]] to strengthen both the reading and the speaking skills of pupils in primary schools... The programme moves away from traditional rote learning and aims to foster a love for reading while developing [[Critical Thinking|critical thinking]].*
 
 ---
 
@@ -99,7 +101,7 @@ updated: 2026-11-19
 
 > [!pathways] 实施路径与管理
 > - **纵向传导与支持** 教育部向每所小学派发整套官方审定大书读本、多媒体[[Adjunct Aids|辅助材料]]与分步实施手册，确保微观教学实践与顶层大纲严格对齐。[[Argument_Chua_2011_CILP|(Chua, 2011, p. 128)]]
-> - **横向跨部门协同** 协同国家图书馆与社区资源，提供配套的分级阅读课外读物，强化校内外语言暴露一致性。
+> - **横向[[Horizontal Coordination|跨部门协同]]** 协同国家图书馆与社区资源，提供配套的分级阅读课外读物，强化校内外语言暴露一致性。
 > - **动态反馈与调整** 高年级逐步加入引导式阅读和语篇分析模块，打通低年级兴趣阅读与高年级应试能力要求的过渡链条。[[Argument_Chua_2011_CILP|(Chua, 2011, p. 136)]]
 
 ---

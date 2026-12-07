@@ -10,7 +10,7 @@ subtype: organization
 region: singapore
 fact_region: "singapore"
 fact_kind: "organization"
-fact_related_count: 48
+fact_related_count: 49
 fact_related_level: 4
 fact_related_stars: "💎⭐"
 fact_related_color: "#dcfce7"
@@ -71,6 +71,7 @@ related_facts:
   - "[[PISA]]"
   - "[[TIMSS]]"
   - "[[Primary School Leaving Examination]]"
+  - "[[Zhongkao]]"
 related_arguments:
   - "[[Argument_Gopinathan_2007_GSE]]"
   - "[[Argument_Deng_2016_CE]]"
@@ -80,7 +81,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---
@@ -183,7 +184,7 @@ updated: 2026-11-19
 > > 教育部倡导的创新思维改革与严格的统考问责机制存在深层制度性摩擦。
 > >
 > > - **教学实证研究发现** 尽管教育部在“少教多学”中号召探究教学，全岛公立课堂由于[[Primary School Leaving Examination|小学离校考试]]（PSLE）与中学会考的刚性排名约束，依然普遍固守[[Direct Instruction|直接讲授]]与机械刷题策略。[[Argument_Deng_2016_CE|(Deng & Gopinathan, 2016, pp. 460–462)]]
-> > - **督导与管理应对** 教育部近年来通过取消部分年级期中考、推行非等级化积分制与科目编班改革，逐步降低早期考试的[[Zero-Sum Competition|排他性竞争]]利害。
+> > - **督导与管理应对** 教育部近年来通过取消部分年级期[[Zhongkao|中考]]、推行非等级化积分制与科目编班改革，逐步降低早期考试的[[Zero-Sum Competition|排他性竞争]]利害。
 
 > [!citation-card] 代表性批评[[Document|文献]]
 > 在倡导唯才是用原则的新加坡高度分层社会中，由[[Curricular Form|课程形态]]差异所滋生的精英身份认同，进一步巩固了统治精英政治权力的合法性，使得建立在客观学术才能之上的唯才分配制度实质上成为维系社会不平等的合法化工具。[[Argument_Lim_2015_CurricInq|(Lim & Apple, 2015, p. 486)]]

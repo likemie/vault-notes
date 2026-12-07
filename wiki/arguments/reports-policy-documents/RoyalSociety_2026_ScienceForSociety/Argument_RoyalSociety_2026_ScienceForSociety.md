@@ -10,7 +10,7 @@ title: "Argument_RoyalSociety_2026_ScienceForSociety"
 argument_key: "Argument_RoyalSociety_2026_ScienceForSociety"
 argument_display_title: "Science for society: How society and science shape each other"
 argument_kind: "report"
-argument_related_count: 57
+argument_related_count: 58
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -30,9 +30,11 @@ tags:
   - theme/science-policy
   - region/uk
 related_concepts:
+  - "[[Social Economy]]"
   - "[[Evidence-Based Policy-Making]]"
   - "[[Paradigm]]"
   - "[[Evaluation Research]]"
+  - "[[Student Attitude]]"
   - "[[Central Question]]"
   - "[[Research Question]]"
   - "[[Deficit Model of Science Communication]]"
@@ -59,7 +61,6 @@ related_concepts:
   - "[[Flow]]"
   - "[[Science Journalism]]"
   - "[[Causality]]"
-  - "[[STEM Education]]"
   - "[[Research Scope]]"
   - "[[Scale of Measurement]]"
 related_theories:
@@ -98,14 +99,14 @@ sources:
 part_of:
 status: draft
 created: 2026-08-22
-updated: 2026-11-14
+updated: 2026-12-07
 ---
 ---
 
 > [!monograph-profile] 报告档案
-> - **核心对象** 英国科学与社会互动的宏观生态体系，横跨中小学科学教育、校外非正式学习、大众传媒与算法虚假信息治理、产业研发与第三部门、政府[[Evidence-Based Policy-Making|循证决策]]咨询以及学术科研共同体的制度激励机制。
+> - **核心对象** 英国科学与社会互动的宏观生态体系，横跨中小学科学教育、校外非正式学习、大众传媒与算法虚假信息治理、产业研发与[[Social Economy|第三部门]]、政府[[Evidence-Based Policy-Making|循证决策]]咨询以及学术科研共同体的制度激励机制。
 > - **领导架构** 由[[Walter Bodmer\|瓦尔特·博德默尔]]爵士（Sir [[Walter Bodmer]]）撰写前言回顾自 1985 年《公众理解科学》（PUS）报告以来的 40 年[[Paradigm\|范式]]演进，由天体物理学家[[Carlos Frenk\|卡洛斯·弗伦克]]教授与物理学家[[Sheila Rowan\|希拉·罗文]]教授共同担任指导委员会联席主席，统领教育、非正式参与、大众传媒、产业、政策及学术界六大专家工作组开展全书研制。
-> - **论证类型** 宏观国家科技战略与公共政策[[Evaluation Research\|评估研究]]，综合全国代表性公众态度调查（PAS 2025）、科研人员二十年纵向追踪调查（2006 vs 2015 vs 2024）、中小学科学教育监测数据（SET 2016–2023）与跨部门前沿案例分析。
+> - **论证类型** 宏观国家科技战略与公共政策[[Evaluation Research\|评估研究]]，综合全国代表性公众[[Student Attitude|态度]]调查（PAS 2025）、科研人员二十年纵向追踪调查（2006 vs 2015 vs 2024）、中小学科学教育监测数据（SET 2016–2023）与跨部门前沿案例分析。
 > - **处理粒度** `chapter-arguments`。本篇为全报告总览页（Overview Argument），系统提炼全书核心主张、历史范式演进、六章逻辑架构、跨章理论综合与量化指标矩阵；第一至六章的细化论证步骤、实证数据表与案例分析由独立的章节 Argument 深度承载。
 > - **材料边界** 完整覆盖报告前言、序言、导论、执行摘要（pp. 1–15）及已全部完成深度处理的六大主体章节（第一章教育 pp. 29–40、第二章非正式参与 pp. 41–54、第三章大众传媒 pp. 55–66、第四章产业与第三部门 pp. 67–78、第五章政策 pp. 79–90、第六章学术科研共同体 pp. 91–106）。
 

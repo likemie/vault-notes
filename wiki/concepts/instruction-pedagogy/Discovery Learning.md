@@ -10,7 +10,7 @@ aliases:
 summary: "认知心理学与教学设计中的自主建构范式，由杰罗姆·布鲁纳系统提出，主张让学生通过自主探究概念例证领悟学科基本结构；经 Alfieri et al. 元分析解构，确立无指导纯发现成效低下而辅以支架的增强型引导式发现优于传统直接讲授"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 31
+related_count: 36
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -23,9 +23,11 @@ tags:
   - direct-instruction
   - metax
 related_concepts:
+  - "[[Instructional Design]]"
   - "[[Constructivist Paradigm]]"
   - "[[Paradigm]]"
   - "[[Scaffolding]]"
+  - "[[Scientific Reasoning]]"
   - "[[Problem Solving]]"
   - "[[Epistemic Agency]]"
   - "[[Falsification]]"
@@ -36,11 +38,13 @@ related_concepts:
   - "[[Variable]]"
   - "[[Procedural Skill]]"
   - "[[Effective Teaching]]"
+  - "[[Human Cognitive Architecture]]"
   - "[[Control of Variables Strategy]]"
   - "[[Alienation]]"
-  - "[[Heterogeneity]]"
+  - "[[Expertise Reversal Effect]]"
   - "[[Learned Helplessness]]"
   - "[[Class Size]]"
+  - "[[Heterogeneity]]"
   - "[[Computer Simulation]]"
 related_theories:
   - "[[Cognitive Load Theory]]"
@@ -49,34 +53,35 @@ related_theories:
 related_methods:
   - "[[Meta-analysis]]"
   - "[[Effect Size]]"
+  - "[[Experimental Research]]"
   - "[[Prediction Interval]]"
   - "[[Pre-test and Post-test]]"
-  - "[[Experimental Research]]"
 related_instruments: []
 related_persons:
   - "[[Richard E. Mayer]]"
   - "[[Ton de Jong]]"
   - "[[Deanna Kuhn]]"
+  - "[[David Klahr]]"
 related_facts: []
 related_arguments:
   - "[[Argument_DeJong_2023_ERR]]"
 confidence: high
 status: active
 created: 2026-09-21
-updated: 2026-11-28
+updated: 2026-12-07
 ---
 
 ---
 
 > [!def] Discovery Learning
-> **发现学习（Discovery Learning）** 是认知心理学与现代教学设计中的[[Constructivist Paradigm|建构主义]]教学取向，由认知心理学家杰罗姆·布鲁纳（Jerome S. Bruner）在 1960 年代系统提出。该取向主张学习者通过自主操纵材料、探索案例、提出假设与反思归纳，自发领悟概念规律或学科基本结构，认为深刻的内化源于学习者运用归纳推理自主发现概念的过程，区别于被动接受外界讲授。经半个多世纪的理论论争与实验检验，学界将其严格区分为两类[[Paradigm|范式]]：
+> **发现学习（Discovery Learning）** 是认知心理学与现代[[Instructional Design|教学设计]]中的[[Constructivist Paradigm|建构主义]]教学取向，由认知心理学家杰罗姆·布鲁纳（Jerome S. Bruner）在 1960 年代系统提出。该取向主张学习者通过自主操纵材料、探索案例、提出假设与反思归纳，自发领悟概念规律或学科基本结构，认为深刻的内化源于学习者运用归纳推理自主发现概念的过程，区别于被动接受外界讲授。经半个多世纪的理论论争与实验检验，学界将其严格区分为两类[[Paradigm|范式]]：
 > 1. **无指导纯发现学习（Unassisted / Pure Discovery Learning）** 教师不提供外部提示、解释或程序约束，放任学生在开放情境中自发试错摸索；
 > 2. **增强型引导式发现（Assisted / Guided Discovery Learning）** 教师或教学系统提供结构化情境、[[Scaffolding|脚手架]]提示与关键解释，引导学生在约束边界内经历自主归纳与验证（Alfieri et al., 2011；[[Argument_DeJong_2023_ERR|De Jong et al., 2023, pp. 4–5]]）。
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 指向由例及理的归纳式意义建构过程，核心特征在于结论由学生主体自主生成，区别于教师直接呈示结论。
-> - **用途** 培养学生的高阶科学推理能力、[[Problem Solving|问题解决]]策略与[[Epistemic Agency|认识能动性]]，增进学科深层结构的长期保持力。
-> - **边界** 纯发现学习已在实证认知心理学中被广泛[[Falsification|证伪]]；现代教学设计所主张的发现学习，在实践中等同于配备脚手架的[[Inquiry-Based Learning|引导式探究]]（guided inquiry）。
+> - **用途** 培养学生的高阶[[Scientific Reasoning|科学推理能力]]、[[Problem Solving|问题解决]]策略与[[Epistemic Agency|认识能动性]]，增进学科深层结构的长期保持力。
+> - **边界** 纯发现学习已在实证认知心理学中被广泛[[Falsification|证伪]]；现代教学设计所主张的发现学习，在实践中等同于配备脚手架的引导式探究（[[Inquiry-Based Learning|guided inquiry]]）。
 
 > [!citation-card] 阿尔菲里等论发现学习形式对教学成效的分化
 > [[Meta-analysis|元分析]]结果表明，无指导的纯发现学习显著不如显性[[Direct Instruction|直接讲授]]有效；然而，配备了脚手架支持的引导式发现学习，其教学效果显著超越了传统的显性讲授。学界讨论的重心应转向如何在课堂中精准落实脚手架与针对性反馈，告别围绕无指导发现的旧争论。（Alfieri et al., 2011；引自 [[Argument_DeJong_2023_ERR|De Jong et al., 2023, pp. 4, 10]]）
@@ -126,7 +131,7 @@ updated: 2026-11-28
 > **纯发现学习的三击出局假说** 认知心理学长期实证研究表明，纯粹无指导的发现学习在科学与计算教学中反复失败。面对复杂问题时，缺少外部指导的学生往往盲目搜索问题空间，导致[[Working Memory|工作记忆]]被冗余的外在认知负荷占满。学生难以自主发现目标原理，反而容易固化先入为主的错误直觉。将纯发现作为[[Effective Teaching|有效教学]]模式的构想在实证检验中早已三击出局。（Mayer, 2004；引自 [[Argument_DeJong_2023_ERR|De Jong et al., 2023, p. 5]]）
 
 > [!claim] Kirschner, P. A., Sweller, J., & Clark, R. E.
-> **最小指导教学违背人类认知架构** 初学者在长时记忆中缺乏相关知识图式，无法在无指导发现过程中辨明本质线索。最小指导教学（Minimally Guided Instruction）将领域专家的研究模式直接等同于初学者的教学模式，造成严重的教学效率损失。（Kirschner et al., 2006；引自 [[Argument_DeJong_2023_ERR|De Jong et al., 2023, p. 2]]）
+> **最小指导教学违背[[Human Cognitive Architecture|人类认知架构]]** 初学者在长时记忆中缺乏相关知识图式，无法在无指导发现过程中辨明本质线索。最小指导教学（Minimally Guided Instruction）将领域专家的研究模式直接等同于初学者的教学模式，造成严重的教学效率损失。（Kirschner et al., 2006；引自 [[Argument_DeJong_2023_ERR|De Jong et al., 2023, p. 2]]）
 
 ---
 
@@ -147,7 +152,7 @@ updated: 2026-11-28
 > [!claim] Dean, D. & [[Deanna Kuhn|Kuhn, D.]]
 > **长周期追踪确立发现内化的长期保持优势** 在[[Control of Variables Strategy|控制变量策略]]（CVS）的对照追踪实验中，直接讲授组在干预当期表现优异，但在延迟测验中出现明显遗忘；经历引导式发现试错并自主领悟策略的学生，在延迟测验中展现出远高于单纯直接讲授组的长期保持率。自主发现建构的知识具有更高的认知稳固性，更不易随时间衰退。（Dean & Kuhn, 2007；引自 [[Argument_DeJong_2023_ERR|De Jong et al., 2023, p. 4]]）
 
-> [!claim] Klahr, D. & Nigam, M.
+> [!claim] [[David Klahr|Klahr, D.]] & Nigam, M.
 > **短期掌握速度与掌握后近迁移表现的分化** 小学科学课堂实验对比了直接讲授控制[[Variable|变量]]规则与发现学习在科学[[Experimental Research|实验设计]]质量与近迁移上的表现。直接讲授组短期掌握更快，而发现学习组中通过试错达成掌握的学生在近迁移表现上与直接讲授组相当；同时，后续分析指出该实验中的直接教学包含了动手设计与即时纠错反馈等探究互动要素，表明两类路径均可通向精熟，但各自在短期效率与深层卷入上各有侧重。（Klahr & Nigam, 2004；引自 [[Argument_DeJong_2023_ERR|De Jong et al., 2023, pp. 4–5]]）
 
 ---
@@ -178,7 +183,7 @@ updated: 2026-11-28
 > > - **直接教学学派（Sweller, 2021；Zhang et al., 2022）** 坚称直接讲授结合例题操练在任何阶段都是最经济高效的认知路径，视发现过程中的试错为冗余消耗。
 > > - **学习科学派（[[Argument_DeJong_2023_ERR|De Jong et al., 2023]]）** 指出直接讲授常制造即时理解的表象，缺少发现探索所激活的先验图式，导致知识在延迟情境中容易衰退。
 >
-> > [!axis] 先验知识的门槛效应（Expertise Reversal Effect）
+> > [!axis] 先验知识的门槛效应（[[Expertise Reversal Effect]]）
 > > 探讨发现学习是否仅对高能力、高先验学生有效。
 > >
 > > - **高门槛论** 认为低先验学生难以在发现学习中识别关键[[Variable|变量]]，容易产生[[Learned Helplessness|习得性无助]]。

@@ -9,7 +9,7 @@ aliases:
 summary: "指教育研究与学校实践之间的系统性脱节：研究者与实践者常被形容为在两个分离的世界里工作，既是系统层面的常见障碍，也是贯穿各层级的跨层关系机制"
 type: concept
 domain: "educational-policy-reform"
-related_count: 31
+related_count: 32
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Research-Practice Partnership]]"
   - "[[Educational Brokerage Agency]]"
   - "[[Ontology]]"
+  - "[[Continuing Professional Development]]"
   - "[[Knowledge Mediation]]"
   - "[[Knowledge Transfer]]"
   - "[[Educational Evidence Clearinghouses]]"
@@ -59,7 +60,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-08-26
-updated: 2026-11-14
+updated: 2026-12-07
 ---
 
 ---
@@ -117,7 +118,7 @@ updated: 2026-11-14
 > **关系性弥合机制** 探讨如何通过组织机制与社会关系网络打破研究界与实践界的隔离壁垒，论证自上而下单向传递模式的失效与互惠合作的必要性。
 
 > [!claim] Hagevold, C. G., et al.
-> **互惠伙伴与开放对话** 依靠科研成果出版后的单向扩散无法消除深层鸿沟；通过正式课程、持续专业发展以及[[Research-Practice Partnership\|研究-实践伙伴关系]]（RPP）等互惠制度安排，在尊重彼此专业管辖权、基于信任与好奇的开放对话中共同界定问题，是缩小或弥合鸿沟的核心关系性前提。[[Argument_Hagevold_Forsstrom_Keles_2026_ERR\|(Hagevold et al., 2026, p. 17)]]
+> **互惠伙伴与开放对话** 依靠科研成果出版后的单向扩散无法消除深层鸿沟；通过正式课程、[[Continuing Professional Development|持续专业发展]]以及[[Research-Practice Partnership\|研究-实践伙伴关系]]（RPP）等互惠制度安排，在尊重彼此专业管辖权、基于信任与好奇的开放对话中共同界定问题，是缩小或弥合鸿沟的核心关系性前提。[[Argument_Hagevold_Forsstrom_Keles_2026_ERR\|(Hagevold et al., 2026, p. 17)]]
 
 ---
 

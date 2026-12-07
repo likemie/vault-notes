@@ -10,9 +10,9 @@ subtype: organization
 region: uk
 fact_region: "uk"
 fact_kind: "organization"
-fact_related_count: 38
-fact_related_level: 3
-fact_related_stars: "💎"
+fact_related_count: 41
+fact_related_level: 4
+fact_related_stars: "💎⭐"
 fact_related_color: "#dcfce7"
 org_type: "全国性分布式校际知识中介网络"
 headquarters: "英国伦敦与约克（London & York, UK）"
@@ -28,7 +28,10 @@ related_concepts:
   - "[[Knowledge Mediation]]"
   - "[[Communities of Practice]]"
   - "[[Abstract]]"
+  - "[[Evidence-Based Teaching]]"
+  - "[[Area Studies]]"
   - "[[Metacognition]]"
+  - "[[Continuing Professional Development]]"
   - "[[Self-Efficacy]]"
   - "[[Paradigm]]"
   - "[[Alienation]]"
@@ -70,7 +73,7 @@ related_arguments:
 confidence: high
 status: draft
 created: '2026-09-13'
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 > [!claim] 核心定位
@@ -80,7 +83,7 @@ updated: 2026-11-19
 > - **设立年份与发起方** 2016 年由 EEF 与 IEE 联合启动试点，首批确立 5 所领头学校；后在[[Department for Education|英国教育部]]（DfE）专项“机会区”（Opportunity Areas）资金支持下迅速扩展至全英近 40 所学校网络。[[Argument_Burns_Schuller_2022_BrokerageAgencies\|(Burns & Schuller, 2022, p. 62)]]
 > - **创设痛点与治理契机** EEF 在成立初期研发了著名的《[[EEF Teaching and Learning Toolkit\|教学与学习工具包]]》（Teaching and Learning Toolkit），并在英格兰中学管理层取得了 70% 的高知晓率；然而，大规模多臂因果[[Randomised Controlled Trials\|随机对照试验]]（如 800 所公立小学参与的“识字八爪鱼”试验；Lord et al., 2017）实证裁决，单纯依靠纸质手册或网站单向传播[[Abstract\|研究摘要]]，在改变教师课堂教学行为与提升学童标准化考试成绩上[[Effect Size\|效应量]]接近于 0。纸面证据无法跨越中央发布与课堂实践之间的鸿沟，偏远与薄弱学校难以自主消化抽象实证结论。为了打通证据落地的“最后一公里”，EEF 决定转向需求驱动的落地实施，联合 IEE 创设扎根区域的校际同伴中介网络。[[Argument_Gough_2022_EvidenceOnEIPP\|(Gough et al., 2022, pp. 149–152)]]
 > - **法人属性与经费基础** 作为 EEF 资助与行业指导下的网络化协作联盟，各研究学校依托其自身作为公立学校或多学院信托（MAT）的独立法人资格运作，每年获得专项运营经费以支持专职中介教师（Research Leads）的工作量减免与跨校活动开支。
-> - **核心使命** 彻底打破“大学研究人员向中小学教师单向推介”的传统模式，由经受严格实证培训的一线骨干教师兼任“实证大使（Evidence Champions）”，通过校际合作共同体带领同行批判性审议证据，推动循证教学策略在英格兰弱势学校实现常态化扎根。[[Argument_Gough_2022_EvidenceOnEIPP\|(Gough et al., 2022, pp. 149–150)]]
+> - **核心使命** 彻底打破“大学研究人员向中小学教师单向推介”的传统模式，由经受严格实证培训的一线骨干教师兼任“实证大使（Evidence Champions）”，通过校际合作共同体带领同行批判性审议证据，推动[[Evidence-Based Teaching|循证教学]]策略在英格兰弱势学校实现常态化扎根。[[Argument_Gough_2022_EvidenceOnEIPP\|(Gough et al., 2022, pp. 149–150)]]
 
 ---
 
@@ -93,12 +96,12 @@ updated: 2026-11-19
 
 > [!actor-grid] 组织治理架构
 > - **全国协调中心（[[Education Endowment Foundation\|EEF]] / [[Institute for Effective Education\|IEE]] 核心团队）** 负责制定全国统一的研究学校资质认证规程、培训课程大纲、实施质量监测及第三方跨校影响评估。
-> - **区域研究学校（Designated Research Schools）** 各校设立专职“研究主任”（Director of Research School），负责统筹本校循证实践展示，并与周边数十所结对学校（Associate Schools）建立常态化教研伙伴关系。
+> - **[[Area Studies|区域研究]]学校（Designated Research Schools）** 各校设立专职“研究主任”（Director of Research School），负责统筹本校循证实践展示，并与周边数十所结对学校（Associate Schools）建立常态化教研伙伴关系。
 > - **教育证据带头人网络（Evidence Leads in Education, ELEs / Evidence Champions）** 由经过系统循证素养培训的一线骨干教师组成，深入周边薄弱学校开展入校诊断、同侪观摩与伴随式教学教练辅导。[[Argument_Burns_Schuller_2022_BrokerageAgencies\|(Burns & Schuller, 2022, p. 62)]]; [[Argument_Gough_2022_EvidenceOnEIPP\|(Gough et al., 2022, p. 150)]]
 
 > [!pathways] 业务运行机制与实施路径
 > - **同伴示范与校际开放日** 举办公开示范活动，让周边学校校长与教师现场观摩基于 EEF 实证证据（如[[Metacognition\|元认知]]训练、结构化同伴辅导、支架式提问教学）的课堂真实教学场景。
-> - **阶梯式持续专业发展（Multi-day Stepped CPD）** 开展为期数月的阶梯式研修项目，指导教师系统掌握“诊断校本问题 $\rightarrow$ 检索匹配证据 $\rightarrow$ 制定实施计划 $\rightarrow$ 监测评估成效”的完整循证循环。[[Argument_Gough_2022_EvidenceOnEIPP\|(Gough et al., 2022, p. 150)]]
+> - **阶梯式[[Continuing Professional Development|持续专业发展]]（Multi-day Stepped CPD）** 开展为期数月的阶梯式研修项目，指导教师系统掌握“诊断校本问题 $\rightarrow$ 检索匹配证据 $\rightarrow$ 制定实施计划 $\rightarrow$ 监测评估成效”的完整循证循环。[[Argument_Gough_2022_EvidenceOnEIPP\|(Gough et al., 2022, p. 150)]]
 > - **定制化入校辅导与资源规划教练** 派出证据带头人深入薄弱学校，协助管理层科学规划“[[Pupil Premium\|学生津贴]]”（Pupil Premium）预算投向，确保公共资源精准投向经过严谨因果验证的干预措施。
 > - **四阶段实施科学规程（Explore-Prepare-Deliver-Sustain）** 指导学校告别盲目跟风引入外部新项目的做法，按照探索（严谨诊断需求）、准备（制定方案与调整排课）、交付（微观课堂实践支持）与维持（长效机制制度化）四个阶段扎实推进教改。[[Argument_Burns_Schuller_2022_BrokerageAgencies\|(Burns & Schuller, 2022, p. 62)]]
 

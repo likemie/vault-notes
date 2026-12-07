@@ -8,10 +8,10 @@ aliases:
 summary: "教育实证研究向实践转化的最高介入形态，指将因果证据直接封装进高结构化教学工件（如预制教案与软件规程）或法定制度要求（拨款门槛），免除一线教师自行检索解读统计证据的认知负荷"
 type: concept
 domain: "educational-policy-reform"
-related_count: 29
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 32
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - evidence-based-education
   - knowledge-mobilisation
@@ -30,9 +30,11 @@ related_concepts:
   - "[[Effective Teaching]]"
   - "[[Implementation Fidelity]]"
   - "[[Initial Teacher Training]]"
+  - "[[Continuing Professional Development]]"
   - "[[Causality]]"
   - "[[Chain of Evidence]]"
   - "[[School Leadership]]"
+  - "[[Student Attitude]]"
 related_methods:
   - "[[Randomised Controlled Trials]]"
   - "[[Effect Size]]"
@@ -47,6 +49,7 @@ related_facts:
   - "[[Investing in Innovation Program]]"
   - "[[Every Student Succeeds Act]]"
   - "[[Education Endowment Foundation]]"
+  - "[[National Foundation for Educational Research]]"
   - "[[Research Learning Communities]]"
   - "[[Research in Schools Evaluation]]"
 related_arguments:
@@ -54,7 +57,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-15
-updated: 2026-10-30
+updated: 2026-12-07
 ---
 
 （工程化证据）
@@ -108,7 +111,7 @@ updated: 2026-10-30
 > - **中观组织支持与实施支架层（Implementation Scaffolds）**
 >   配套建立专家技术支持热线、标准化服务台与高保真度操作规程，为使用工程化工件的学校提供实时技术援助，确保教学工件在跨情境落地时维持极高的[[Implementation Fidelity\|实施保真度]]（Implementation Fidelity）。[[Argument_Gorard_2020_ROE\|(Gorard et al., 2020, p. 578)]]
 > - **宏观法定治理与财政约束层（Macro-statutory Governance）**
->   通过国家立法确立公共教育财政拨款与高等级独立因果证据的硬性挂钩机制（如美国 [[Every Student Succeeds Act\|ESSA]] 与 i3 计划），将未经实证检验的商业教学项目排除在公共资助之外；同时在职前教师培训（[[Initial Teacher Training]], ITT）与持续专业发展（Continuing Professional Development, CPD）中确立以经过因果验证的工程化工件为核心的资质认证。[[Argument_Gorard_2020_ROE\|(Gorard et al., 2020, pp. 598–601)]]
+>   通过国家立法确立公共教育财政拨款与高等级独立因果证据的硬性挂钩机制（如美国 [[Every Student Succeeds Act\|ESSA]] 与 i3 计划），将未经实证检验的商业教学项目排除在公共资助之外；同时在职前教师培训（[[Initial Teacher Training]], ITT）与[[Continuing Professional Development|持续专业发展]]（Continuing Professional Development, CPD）中确立以经过因果验证的工程化工件为核心的资质认证。[[Argument_Gorard_2020_ROE\|(Gorard et al., 2020, pp. 598–601)]]
 
 ---
 
@@ -124,9 +127,9 @@ updated: 2026-10-30
 ---
 
 > [!ref-table]- 证据转化形态与互动模式实证评估汇总表（基于 Gorard et al., 2020 纳入之因果研究）
-> | 评估文献与年份 | 转化模式类别 | 研究设计质评评级 | 知识与态度改变 | 行为与实践改变 | 终端成效（学生/患者产出） |
+> | 评估文献与年份 | 转化模式类别 | 研究设计质评评级 | 知识与[[Student Attitude\|态度]]改变 | 行为与实践改变 | 终端成效（学生/患者产出） |
 > |:---|:---|:---|:---|:---|:---|
-> | 英国国家教育研究基金会（NFER）(2017) | 改写证据被动传递（工具包分发） | 4 级（★★★★） | — | 负向 / 中性（行为指标无变） | 负向 / 中性（KS2 成绩零提升） |
+> | [[National Foundation for Educational Research\|英国国家教育研究基金会]]（NFER）(2017) | 改写证据被动传递（工具包分发） | 4 级（★★★★） | — | 负向 / 中性（行为指标无变） | 负向 / 中性（KS2 成绩零提升） |
 > | Rohwer et al. (2017) | 改写证据在线学习（e-learning） | 3 级（★★★） | 正向显著提升 | 负向 / 中性（临床行为无变） | — |
 > | Cavalluzzo et al. (2014) | 传递服务深度介入（数据使用干预） | 4 级（★★★★） | 正向显著提升 | 正向显著提升（$ES = 0.69 \sim 0.76$） | 负向 / 中性（数学统考增益 $ES = 0.02$） |
 > | 布里斯托大学[[Research Learning Communities\|研究学习共同体]]（RLC）(2017) | 跨校研究学习网络 | 3 级（★★★） | 正向显著提升（研究兴趣） | — | 负向 / 中性（5,462 名小学生阅读 $ES = -0.03$） |

@@ -11,7 +11,7 @@ subtype: policy
 region: uk
 fact_region: "uk"
 fact_kind: "policy"
-fact_related_count: 56
+fact_related_count: 58
 fact_related_level: 5
 fact_related_stars: "💎⭐⭐"
 fact_related_color: "#fecdd3"
@@ -29,11 +29,13 @@ related_concepts:
   - "[[School Leadership]]"
   - "[[Educational Evidence Clearinghouses]]"
   - "[[Output-Oriented Governance]]"
+  - "[[Social Economy]]"
   - "[[Heterogeneity]]"
   - "[[Paradigm]]"
   - "[[Evidence Standards]]"
   - "[[Scientific Method]]"
   - "[[Implementation Fidelity]]"
+  - "[[Continuing Professional Development]]"
   - "[[Recommendations for Practice]]"
   - "[[Knowledge Mobilisation]]"
   - "[[Discourse]]"
@@ -87,7 +89,7 @@ related_instruments:
 confidence: high
 status: draft
 created: 2026-05-01
-updated: 2026-11-15
+updated: 2026-12-07
 ---
 
 ---
@@ -144,7 +146,7 @@ updated: 2026-11-15
 > | | **国家卫生与临床优化研究所**<br>（NICE, National Institute for Health and Care Excellence） | 临床医疗、公共卫生与成人社会关怀；临床医师、医疗管理者与国家卫生体系决策者（专业与政策端） | 法定非部委公共机构（NDPB）；接受英国卫生与社会保障部业务指导并由国家财政法定持续拨款 | 研制具有法律与准入效力的国家临床指南（Clinical Guidelines）、技术评估规程与质量标准；设立药物与疗法经济学评价门槛 | 历史最悠久、法律效力最强的有效性中心；依托高度严格的[[Systematic Review\|系统综述]]与成本效用门槛，但其标准化临床路径若机械移植至教育社科易引发去情境化争议（pp. 147, 150） |
 > | | **早期干预基金会**<br>（EIF, Early Intervention Foundation） | 儿童早期发展、青少年心理健康与家庭支持政策；地方政府公共服务主管与社会关怀采购人员（地方决策端） | 独立慈善非营利机构；接受教育、卫生、内政等多部委项目委托资助（2023 年并入 Foundations） | 编制《EIF 指南手册》（EIF Guidebook），系统评定百余项儿童早期打包干预项目的因果证据等级与成本效益 | 代表典型的打包项目评级路径；高度依赖 1–2 项高质量因果试验给出推荐，凸显了中介机构在证据体量与真实生态迁移上的潜在效度风险（pp. 149, 154–155） |
 > | | **警务学院犯罪减少有效性中心**<br>（College of Policing / What Works Centre for Crime Reduction） | 警务治安、犯罪预防与刑事司法；各级警务长官、一线巡警与内政部决策者（专业实践与政策端） | 专业行业法定监管机构；由英国内政部法定资助与警务行业专业自律相结合 | 研发《犯罪减少工具包》（Crime Reduction Toolkit）、警务系统综述证据图谱与执法行动实务指南 | 首创并推行 EMMIE 评价框架（Effect, Mechanism, Moderator, Implementation, Economics），将机制解释与情境条件置于核心，为社会科学中介提供严密典范（p. 150） |
-> | | **国家福祉有效性中心**<br>（What Works Centre for Wellbeing） | 主观福祉、社区活力、职场心理健康与文化体育；跨部门宏观政策制定者、企业雇主与第三部门组织（政策与社会端） | 独立跨界合作网络与大学科研联合体；由多个中央部委与[[Economic and Social Research Council\|英国经济与社会研究理事会]]（ESRC）联合出资 | 发布系列职场与社区福祉[[Systematic Review\|系统综述]]、开发国家主观福祉测度指标与地方评估工具包 | 面对跨学科概念[[Heterogeneity\|异质性]]极高且缺乏统一硬指标的复杂议题，探索了以通用策略为主轴的质性与量化多元证据综合[[Paradigm\|范式]]（pp. 149–150） |
+> | | **国家福祉有效性中心**<br>（What Works Centre for Wellbeing） | 主观福祉、社区活力、职场心理健康与文化体育；跨部门宏观政策制定者、企业雇主与[[Social Economy\|第三部门]]组织（政策与社会端） | 独立跨界合作网络与大学科研联合体；由多个中央部委与[[Economic and Social Research Council\|英国经济与社会研究理事会]]（ESRC）联合出资 | 发布系列职场与社区福祉[[Systematic Review\|系统综述]]、开发国家主观福祉测度指标与地方评估工具包 | 面对跨学科概念[[Heterogeneity\|异质性]]极高且缺乏统一硬指标的复杂议题，探索了以通用策略为主轴的质性与量化多元证据综合[[Paradigm\|范式]]（pp. 149–150） |
 > | | **老龄优化中心**<br>（Centre for Ageing Better） | 健康老龄化、长者体面就业与适老社区建设；中央与地方政策制定者、住房规划师与雇主（政策与系统端） | 独立慈善留本基金会；由英国国家彩票社区基金注资 5000 万英镑设立独立运作留本基金 | 老龄政策证据审查、适老化住房改造与职场反年龄歧视行动指南、地方战略转型示范项目 | 留本基金赋予其长达数十年的长期变革视野；不以单一商业产品分级为主，而着力推动地方社会与制度结构的深层系统对齐（pp. 149–150） |
 > | | **无家可归治理影响中心**<br>（Centre for Homelessness Impact, CHI） | 流浪无家可归救助、临时庇护与永久住房保障；地方议会住房管理部门、慈善庇护所一线社会工作者（地方实践端） | 独立慈善机构；由地方政府联合会及住房部支持，[[EPPI-Centre]] 等专业研究中心提供方法学支撑 | 研制《无家可归证据与差距图谱》（EGMs）、有效干预工具包（Homelessness Toolkit）与地方循证行动方案 | 与 Gough and White (2018) 深度绑定；率先全面确立以系统综述为基础的干预策略评级，坚决规避对单一项目孤立研究的采纳，成为[[Evidence Standards\|证据标准]]规范化的先锋（pp. 149, 154） |
 > | | **地方经济增长有效性中心**<br>（What Works Centre for Local Economic Growth, WWG） | 区域经济增长、产业集聚、就业培训与地方基建投资；地方政府经济官员与商业决策者（地方政策端） | 大学依托型研究联盟；由伦敦政治经济学院（LSE）、奥雅纳工程顾问（Arup）与萨塞克斯大学 SPRU 联合组建，ESRC 等资助 | 发布地方经济政策工具箱（Policy Toolkits）、因果实证数据库，对全球数以万计政策评估报告展开方法学筛查 | 坚持马里兰[[Scientific Method\|科学方法]]量表（SMS，要求 3 级及以上）严苛因果标准，剔除大量无严密对照组的本土经验；突显了方法学纯洁性与一线政策可用证据匮乏之间的张力（p. 150） |
@@ -154,7 +156,7 @@ updated: 2026-11-15
 > [!pathways] 实施路径与战略转向
 > - **从单向文献综合向扎根区域生态的深度护航转向**
 >   有效性中心在创设初期多将资源集中于证据综合与信息发布（七大初期核心目标分布：初级研究、科研共创、证据综合、打通渠道、支持采纳、循证指南、落地护航）。实践表明单纯提供证据摘要难以驱动系统性变革，促使各中心探索扎根区域生态的深度实施与行为动员机制：
->   1. **EEF 研究学校网络（Research Schools Network, RSN）** EEF 联合有效性教育研究所（[[Institute for Effective Education\|IEE]]）在全英格兰分批遴选数十所高绩效学校设立区域网络，由一线骨干教师兼任“实证大使”，通过校际共同体向周边数百所薄弱校提供阶梯式专业发展（CPD）与长效陪伴（Gu et al., 2020; [[Argument_Gough_2022_EvidenceOnEIPP\|Gough et al., 2022]]）。
+>   1. **EEF 研究学校网络（Research Schools Network, RSN）** EEF 联合有效性教育研究所（[[Institute for Effective Education\|IEE]]）在全英格兰分批遴选数十所高绩效学校设立区域网络，由一线骨干教师兼任“实证大使”，通过校际共同体向周边数百所薄弱校提供阶梯式专业发展（[[Continuing Professional Development|CPD]]）与长效陪伴（Gu et al., 2020; [[Argument_Gough_2022_EvidenceOnEIPP\|Gough et al., 2022]]）。
 >   2. **EEF 助教（TAs）循证配置指南的区域规模化推广** 针对英格兰每年投入巨额资金雇佣 38 万助教却因使用不当导致学困生学业落后的痛点，EEF 提炼 7 项[[Recommendations for Practice\|实践建议]]并深入南约克郡与西约克郡开展区域动员，系统再造学校排课机制与师徒协同规程，并通过独立因果试验证实达成显著学业增益（Maxwell et al., 2019; Sibieta & Sianesi, 2019）。
 >   3. **早期干预基金会（EIF）行为科学[[Knowledge Mobilisation\|知识动员]]项目** 深入地方政府诊断官员信息超载与预算周期心理，运用选择架构（Choice Architecture）护航决策（Waddell & Sharples, 2020）。
 > - **两大治理战略范式的实践分化（[[Argument_Gough_2022_EvidenceOnEIPP\|Gough et al., 2022, p. 151]]）**

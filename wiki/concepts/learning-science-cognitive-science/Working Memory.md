@@ -7,7 +7,7 @@ aliases:
 summary: "个体在执行复杂认知任务时，用于短暂保持、动态操纵与更新信息的容量有限的认知加工系统，构成人类新异信息加工的瓶颈与高级思维的核心基石。"
 type: concept
 domain: "learning-science-cognitive-science"
-related_count: 42
+related_count: 44
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -22,6 +22,7 @@ related_concepts:
   - "[[Problem Solving]]"
   - "[[Executive Function]]"
   - "[[Updating and Monitoring]]"
+  - "[[Human Cognitive Architecture]]"
   - "[[Scaffolding]]"
   - "[[Discovery Learning]]"
   - "[[Inquiry-Based Learning]]"
@@ -66,6 +67,7 @@ related_arguments:
   - "[[Argument_Lazonder_2016_RER]]"
   - "[[Argument_Du_Yuan_2026_AIS]]"
   - "[[Argument_Koller_2014_WhatWorks]]"
+  - "[[Argument_Zhang_2022_EPR]]"
 confidence: high
 status: active
 created: 2026-05-04
@@ -73,7 +75,7 @@ updated: 2026-12-07
 ---
 
 > [!def] Working Memory
-> 工作记忆（Working Memory）是个体在执行理解、推理、[[Problem Solving\|问题解决]]等复杂认知任务过程中，用于对任务相关信息进行短暂动态保持、符号操纵与实时监控的容量受限的认知系统。在认知心理学与神经科学中，工作记忆既是[[Executive Function\|执行功能]]（Executive Function, EF）的核心成分（表现为信息的[[Updating and Monitoring\|更新与监控]]），也是人类认知架构中处理新异信息时最狭窄的瓶颈：未经复述的信息仅能保持数秒至二十秒，且同时容纳的独立信息单元极其有限。[[Argument_Bolton_2017_ArchPsych\|(Bolton & Hattie, 2017, pp. 4–5)]]; [[Argument_DeJong_2023_ERR\|(De Jong et al., 2023, p. 3)]]
+> 工作记忆（Working Memory）是个体在执行理解、推理、[[Problem Solving\|问题解决]]等复杂认知任务过程中，用于对任务相关信息进行短暂动态保持、符号操纵与实时监控的容量受限的认知系统。在认知心理学与神经科学中，工作记忆既是[[Executive Function\|执行功能]]（Executive Function, EF）的核心成分（表现为信息的[[Updating and Monitoring\|更新与监控]]），也是[[Human Cognitive Architecture|人类认知架构]]中处理新异信息时最狭窄的瓶颈：未经复述的信息仅能保持数秒至二十秒，且同时容纳的独立信息单元极其有限。[[Argument_Bolton_2017_ArchPsych\|(Bolton & Hattie, 2017, pp. 4–5)]]; [[Argument_DeJong_2023_ERR\|(De Jong et al., 2023, p. 3)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 是高度依赖注意力聚焦与心理操作的动态心智工作台，有别于静态的信息存储仓库。

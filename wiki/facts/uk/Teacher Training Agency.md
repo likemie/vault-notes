@@ -12,7 +12,7 @@ subtype: organization
 region: uk
 fact_region: "uk"
 fact_kind: "organization"
-fact_related_count: 17
+fact_related_count: 19
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
@@ -26,6 +26,8 @@ tags:
 related_concepts:
   - "[[Initial Teacher Training]]"
   - "[[New Public Management]]"
+  - "[[Teacher Qualifications]]"
+  - "[[Continuing Professional Development]]"
   - "[[Apprenticeship]]"
   - "[[Academic Freedom]]"
   - "[[Policy Network]]"
@@ -50,7 +52,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-17
-updated: 2026-11-11
+updated: 2026-12-07
 ---
 
 ---
@@ -62,13 +64,13 @@ updated: 2026-11-11
 > - **成立时间 / 创设背景** 1994 年由梅杰保守党政府推动设立，旨在承接并强化 1984 年[[Committee for the Accreditation of Teacher Education\|教师教育认证委员会]]（CATE）的职能，打破大学教育学院在教师培养上的垄断，引入[[New Public Management\|新公共管理]]（NPM）问责机制。[[Argument_Helgetun_2022_JEdPolicy\|(Helgetun & Menter, 2022, p. 90)]]
 > - **总部地点 / 业务辐射** 英国伦敦，业务全面覆盖英格兰全境所有大学教育学院、校本初始教师培训联合体（SCITT）及中小学教师队伍。
 > - **法人属性与经费基础** 法定半官方准政府机构，直接接受[[Department for Education|英国教育部]]财政专项划拨，独立行使教师教育拨款与标准审查权。
-> - **核心宗旨与法定职责** 确保国家教师劳动力充足供给，提高教师队伍专业质量，制定实施全国初始教师培训国家课程大纲与合格教师资格（QTS）标准。
+> - **核心宗旨与法定职责** 确保国家教师劳动力充足供给，提高教师队伍专业质量，制定实施全国初始教师培训国家课程大纲与合格[[Teacher Qualifications|教师资格]]（QTS）标准。
 
 ---
 
 > [!dev-timeline] 组织发展历程
-> - **1994–2005 年 — 创设与奠基期（TTA 时代）** 依据《1994 年教育法》正式设立，全面接管原由[[Higher Education Funding Council for England\|英格兰高等教育拨款委员会]]（HEFCE）掌握的 [[Initial Teacher Training\|ITT]] 资金分配权；1996 年[[David Hargreaves|戴维·哈格里夫斯]]（David Hargreaves）在 TTA 年度演说中尖锐批判传统教育学研究与课堂脱节，倡导教学效仿循证医学转型为证据本位专业，由此引爆了英国关于教学究竟属于经验技艺还是实证研究本位专业的广泛争鸣；1998 年颁布第 4/98 号通令（Circular 4/98），首次强制推行国家 ITT 课程大纲，大力扶持校本培训（SCITT）与研究生教师计划（GTP）。
-> - **2005–2012 年 — 职能扩张与更名（TDA 时代）** 依据《2005 年教育法》重组并更名为学校培训与发展署（TDA），职能由职前培训扩展至全校教育劳动力的终身持续专业发展（CPD）及辅助教职人员培训。
+> - **1994–2005 年 — 创设与奠基期（TTA 时代）** 依据《1994 年教育法》正式设立，全面接管原由[[Higher Education Funding Council for England\|英格兰高等教育拨款委员会]]（HEFCE）掌握的 ITT 资金分配权；1996 年[[David Hargreaves|戴维·哈格里夫斯]]（David Hargreaves）在 TTA 年度演说中尖锐批判传统教育学研究与课堂脱节，倡导教学效仿循证医学转型为证据本位专业，由此引爆了英国关于教学究竟属于经验技艺还是实证研究本位专业的广泛争鸣；1998 年颁布第 4/98 号通令（Circular 4/98），首次强制推行国家 ITT 课程大纲，大力扶持校本培训（SCITT）与研究生教师计划（GTP）。
+> - **2005–2012 年 — 职能扩张与更名（TDA 时代）** 依据《2005 年教育法》重组并更名为学校培训与发展署（TDA），职能由职前培训扩展至全校教育劳动力的终身[[Continuing Professional Development|持续专业发展]]（CPD）及辅助教职人员培训。
 > - **2012 年 — 撤销与职能回归教育部** 联合政府时期教育大臣[[Michael Gove\|迈克尔·戈夫]]（Michael Gove）推行小政府改革，撤销大量准政府机构（Quangos），TDA 被正式解散；其职能先并入国家教学与领导力学院（NCTL），后彻底回收至英国教育部（DfE）内设司局直接管理。[[Argument_Helgetun_2022_JEdPolicy\|(Helgetun & Menter, 2022, pp. 90–91)]]
 
 ---
@@ -86,7 +88,7 @@ updated: 2026-11-11
 ---
 
 > [!finding-cards] 核心产品与业务矩阵
-> - **国家 [[Initial Teacher Training\|ITT]] 课程大纲（Circular 4/98）** 1998 年颁布的里程碑式法定通令，首次由国家详尽规定职前英语、数学、科学及 ICT 教学的必修内容。
+> - **国家 ITT 课程大纲（Circular 4/98）** 1998 年颁布的里程碑式法定通令，首次由国家详尽规定职前英语、数学、科学及 ICT 教学的必修内容。
 > - **合格教师资格（QTS）标准体系** 研制并多轮迭代英格兰 QTS 专业标准，作为衡量新教师能否独立上岗的全国唯一法定门槛。
 > - **校本学徒路径开创（SCITT & GTP）** 绕过传统大学教育学院，开创校本初始教师培训与带薪[[Apprenticeship|学徒制]]，奠定了后续“学校主导”改革的制度土壤。
 

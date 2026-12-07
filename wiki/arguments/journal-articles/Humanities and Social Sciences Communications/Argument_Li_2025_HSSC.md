@@ -44,12 +44,15 @@ related_concepts:
   - "[[Evidence-Based Education]]"
   - "[[Evidence-Based Policy-Making]]"
   - "[[School Autonomy]]"
+  - "[[Continuing Professional Development]]"
   - "[[Performance Indicators]]"
   - "[[Academic Achievement]]"
   - "[[Scientific Literacy]]"
+  - "[[Social Economy]]"
   - "[[Learning Strategies]]"
   - "[[Personalized Learning]]"
   - "[[Active Learning]]"
+  - "[[Student Attitude]]"
   - "[[Interaction Effect]]"
   - "[[Epistemic Community]]"
   - "[[Knowledge-Based Economy]]"
@@ -84,6 +87,7 @@ related_facts:
   - "[[Scopus]]"
   - "[[EU]]"
   - "[[European Commission]]"
+  - "[[European Education]]"
   - "[[PISA Shock in Germany]]"
   - "[[PISA Shock in Japan]]"
   - "[[Yutori Education]]"
@@ -104,16 +108,16 @@ sources:
 part_of:
 status: draft
 created: 2026-07-05
-updated: 2026-11-19
+updated: 2026-12-07
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Li_2025_HSSC"
 argument_key: "Argument_Li_2025_HSSC"
 argument_display_title: "The effects of PISA on global basic education reform: A systematic literature review"
 argument_kind: "journal-article"
-argument_related_count: 69
-argument_related_level: 6
-argument_related_stars: "💎💎"
+argument_related_count: 73
+argument_related_level: 7
+argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
 journal: "Humanities and Social Sciences Communications"
 book_title: ""
@@ -208,7 +212,7 @@ issuing_organization: ""
 
 > [!warrant]- 推理桥梁
 > 区域集中性与三个因素有关：
-> - [[OECD]] 与[[European Commission|欧盟委员会]]长期共享相似政策议程。OECD 定义和收集的欧洲教育体系数据与欧盟数据交叉，共同创建了 **[[European Education Space\|欧洲教育空间]]（European Education Space）**。
+> - [[OECD]] 与[[European Commission|欧盟委员会]]长期共享相似政策议程。OECD 定义和收集的[[European Education|欧洲教育]]体系数据与欧盟数据交叉，共同创建了 **[[European Education Space\|欧洲教育空间]]（European Education Space）**。
 > - PISA 自首轮结果发布即塑造了欧洲教育网络的运作方式，政策领域自那时起就受到欧洲学者的广泛关注（[[Argument_Grek_2009_JEdPolicy|Grek, 2009]]）。
 > - 欧洲代表了 OECD 世界的重要部分。
 
@@ -250,7 +254,7 @@ issuing_organization: ""
 
 > [!dimension] 中观决策层面的三种表现
 > - **改善教师教育**
->   约旦和法国通过建立大学内的[[National Institute of Education|教师教育学院]]来加强教师职前教育和持续专业发展。加拿大延长了教师培训时长（2012 年），同时削减了许多文科和人文学科教师的培训（Baird et al., 2016）。
+>   约旦和法国通过建立大学内的[[National Institute of Education|教师教育学院]]来加强教师职前教育和[[Continuing Professional Development|持续专业发展]]。加拿大延长了教师培训时长（2012 年），同时削减了许多文科和人文学科教师的培训（Baird et al., 2016）。
 > - **对接 PISA 的全国性评估与教学标准审查**
 >   - **瑞士 [[HarmoS]]（Interkantonale Vereinbarung über die Harmonisierung der obligatorischen Schule，州际义务教育协调协议，2006 年）** 引入国家教育标准，标志着从投入导向基本原则向以效率和产出控制为目标的治理范式转变（Bieber & Martens, 2011）。
 >   - **[[Canadian Education Indicators Program|加拿大教育指标计划]]（Canadian [[Performance Indicators|education indicators]] Program, CEIP）** 引入与 OECD 报告相同的区域统一指标，包括基于 PISA 的学生成就卓越度（Student Achievement Excellence）指标，PISA 结果成为判断加拿大教育水平是否卓越、政策是否成功的依据（Baird et al., 2016）。
@@ -275,7 +279,7 @@ issuing_organization: ""
 > - **促进弱势群体在科技领域的平等机会**
 >   法国 **Fillon 法案（[[Loi Fillon 2005|Loi Fillon]]，全称 Loi d'orientation et de programme pour l'avenir de l'école，学校未来方向与规划法）** 引入了推动机会均等和学校民主化的密集改革措施，包括将低收入家庭本科学位毕业生人数提高 20%、将科技领域女性人数提高 15%（Dobbins & Martens, 2012）。
 > - **增加全日制学校数量和规模**
->   PISA 对德国教育公平和包容政策的影响包括：推动学生早期进步（特别是社会经济处境不利学生）、改善学生基础技能、加强学前机构与小学合作、质量保证措施、高级教师培训以及扩建全日制学校（Niemann et al., 2017）。
+>   PISA 对德国教育公平和包容政策的影响包括：推动学生早期进步（特别是[[Social Economy|社会经济]]处境不利学生）、改善学生基础技能、加强学前机构与小学合作、质量保证措施、高级教师培训以及扩建全日制学校（Niemann et al., 2017）。
 
 > [!dimension] 过程公平
 > 回应 PISA 对学生学习过程（动机、自我认知、[[Learning Strategies|学习策略]]）的关注（OECD, 2010），各国政策主要包括：
@@ -292,7 +296,7 @@ issuing_organization: ""
 > PISA 通过比较学生在阅读、数学、科学和问题解决等领域的知识和技能来评估他们是否具备充分参与社会所需的能力（OECD, 2010）。各国回应 PISA 教育公平框架要求时，通常采用基于 PISA 能力要求的政策回应，强调教育质量的符合性（conformity of educational quality）而非仅仅数量公平。典型例子是日本 2008 年新《国家学习课程》（学習指導要領, Gakushū Shidō Yōryō, 又称 National Learning Curriculum / Course of Study）：保留了 1998 年课程中提出的生存力（生きる力, ikiru chikara, 又称 zest for living / passion for life）概念，但提供了新的学力定义，包含三要素：
 > - 扎实掌握基础知识和技能。
 > - 培养思维、判断、表达及其他解决问题所需的能力。
-> - 培养[[Active Learning\|主动学习]]态度和发展学生个性（Ninomiya, 2019）。
+> - 培养[[Active Learning\|主动学习]][[Student Attitude|态度]]和发展学生个性（Ninomiya, 2019）。
 
 ---
 

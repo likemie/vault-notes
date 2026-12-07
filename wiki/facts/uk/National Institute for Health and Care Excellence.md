@@ -11,7 +11,7 @@ subtype: organization
 region: uk
 fact_region: "uk"
 fact_kind: "organization"
-fact_related_count: 22
+fact_related_count: 23
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dcfce7"
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Conflict of Interest in Research]]"
   - "[[Public Engagement with Science]]"
   - "[[Educational Brokerage Agency]]"
+  - "[[Continuing Professional Development]]"
   - "[[Technical Rationality]]"
   - "[[Evidence Standards]]"
   - "[[Heterogeneity]]"
@@ -57,7 +58,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-13
-updated: 2026-11-15
+updated: 2026-12-07
 ---
 
 ---
@@ -128,7 +129,7 @@ updated: 2026-11-15
 > > 探讨[[Educational Brokerage Agency\|知识中介机构]]究竟应依托高度协调的宏观系统实行紧凑化运作，还是在分散系统中自建实施网络下沉。
 > >
 > > - **NICE 紧凑聚焦范式（Focused & Integrated Remit）** [[Argument_Gough_2022_EvidenceOnEIPP\|Gough et al. (2022, pp. 150, 152)]]深入剖析指出，NICE 之所以能够保持精干的组织边界，原因在于其深深植根于高度中心化、法定统筹的 NHS 体制之中。宏观卫生系统拥有强制执行力与成熟的区域医院管辖链，因此 NICE 只需专注生产最高质量的[[Systematic Review\|系统综述]]与成本效用指南，无需自行投入海量预算建立全国性医院推广网络。
-> > - **EEF 广泛拓展下沉范式（Broad Remit）的对比** 与 NICE 形成鲜明对照的是，英国教育捐赠基金会（EEF）坐落于分散自主、受 [[Ofsted]] 高利害惩罚性督导主导的教育大系统之中；由于宏观教育行政体制缺乏法定采纳机制，EEF 被迫承担了远超研究中介职责的繁重协调任务——不得不自建庞大的[[Research Schools Network\|研究学校网络]]（RSN）、雇佣实证大使进校培训，甚至承担持续专业发展（CPD）职能，造成极高的组织运营成本与边界膨胀风险。
+> > - **EEF 广泛拓展下沉范式（Broad Remit）的对比** 与 NICE 形成鲜明对照的是，英国教育捐赠基金会（EEF）坐落于分散自主、受 [[Ofsted]] 高利害惩罚性督导主导的教育大系统之中；由于宏观教育行政体制缺乏法定采纳机制，EEF 被迫承担了远超研究中介职责的繁重协调任务——不得不自建庞大的[[Research Schools Network\|研究学校网络]]（RSN）、雇佣实证大使进校培训，甚至承担[[Continuing Professional Development|持续专业发展]]（CPD）职能，造成极高的组织运营成本与边界膨胀风险。
 >
 > > [!axis] 功利主义成本效用门槛 vs 生命伦理争议（QALY 门槛与抗癌药物准入）
 > > 探讨将人的生命质量折算为冰冷货币门槛是否合乎人道主义伦理。

@@ -9,7 +9,7 @@ title: "Argument_Blass_2020_JESP"
 argument_key: "Argument_Blass_2020_JESP"
 argument_display_title: "Debunking Hattie: Evaluating the contribution of academic studies to policy development and implementation in Australia"
 argument_kind: "journal-article"
-argument_related_count: 15
+argument_related_count: 16
 argument_related_level: 1
 argument_related_stars: "⭐"
 argument_related_color: "#dbeafe"
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Doctoral Dissertation]]"
   - "[[Surface and Deep Learning]]"
   - "[[Causality]]"
+  - "[[Continuing Professional Development]]"
   - "[[Direct Instruction]]"
 related_theories: []
 related_methods:
@@ -46,7 +47,7 @@ sources:
 part_of: ''
 status: draft
 created: '2026-05-05'
-updated: 2026-11-11
+updated: 2026-12-07
 year: 2020
 doi: ""
 citation_aliases:
@@ -104,7 +105,7 @@ citation_aliases:
 > - VL 在澳大利亚被用作"不改变的好借口"，以来自上世纪的研究证据为当前课堂行为辩护——但这很可能不是 Hattie 的本意
 > - 2020 年 COVID 封锁会议中 Hattie 的演讲表明他的立场已显著演变：他谈到课程差异不大（70% 教师提问仅需三词或更少回答）、询问"我们真的需要学生每天坐在教师面前吗？"、承认失败是最好的朋友但仅低风险时如此、指出"通过失败学习是 PBL 的一部分、通过[[Inquiry-Based Learning\|探究式学习]]恢复"。他现在倡导的学习模型恰恰最适合 PBL 和探究式教学法
 > - **五项评估框架**可推广至任何政策情境：在采纳学术研究以制定政策之前，须评估其方法论、情境、假设、领导力和时效性
-> - 澳大利亚教师培训奖励 regulation 和 standardisation 而非创新；教师注册委员会要求持续专业发展时数而非创新发展时数——"想象一下如果每位教师每年必须有 5 小时创新实践的证据，现在的课堂教育可能已经在哪里了！"
+> - 澳大利亚教师培训奖励 regulation 和 standardisation 而非创新；教师注册委员会要求[[Continuing Professional Development|持续专业发展]]时数而非创新发展时数——"想象一下如果每位教师每年必须有 5 小时创新实践的证据，现在的课堂教育可能已经在哪里了！"
 
 > [!quote] 关键引用
 > > “‘可见的学习’是一项了不起的研究；它是一项卓越的统计分析成果；它也是一张很好的地图，展示了在教室中技术的应用和可能性变得无处不在之前的 1980-1990 年代左右，教学实践是如何影响学习成果的。”

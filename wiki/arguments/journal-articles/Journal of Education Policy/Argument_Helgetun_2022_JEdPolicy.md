@@ -24,6 +24,7 @@ related_concepts:
   - "[[Discourse]]"
   - "[[Rationalized Myth]]"
   - "[[Evidence Era]]"
+  - "[[Academisation]]"
   - "[[New Public Management]]"
   - "[[Policy-Based Evidence-Making]]"
   - "[[Champ]]"
@@ -31,6 +32,7 @@ related_concepts:
   - "[[Document]]"
   - "[[Policy Network]]"
   - "[[Initial Teacher Training]]"
+  - "[[Evidence-Based Teaching]]"
   - "[[Paradigm]]"
   - "[[Mimesis]]"
   - "[[Heterogeneity]]"
@@ -45,6 +47,7 @@ related_concepts:
   - "[[Policy Brokerage]]"
   - "[[Doxa]]"
   - "[[Construct]]"
+  - "[[Typicality]]"
   - "[[Cumulative Innovation]]"
 related_theories:
   - "[[Institutional Isomorphism]]"
@@ -79,17 +82,17 @@ sources:
 part_of: ""
 status: draft
 created: 2026-09-16
-updated: 2026-11-15
+updated: 2026-12-07
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Helgetun_2022_JEdPolicy"
 argument_key: "Argument_Helgetun_2022_JEdPolicy"
 argument_display_title: "From an age of measurement to an evidence era? Policy-making in teacher education in England"
 argument_kind: "journal-article"
-argument_related_count: 48
-argument_related_level: 4
-argument_related_stars: "💎⭐"
-argument_related_color: "#dbeafe"
+argument_related_count: 51
+argument_related_level: 5
+argument_related_stars: "💎⭐⭐"
+argument_related_color: "#fecdd3"
 journal: Journal of Education Policy
 book_title: ""
 publication_place: ""
@@ -102,7 +105,7 @@ issuing_organization: ""
 > 2010 年英国保守党与自由民主党联合政府上台后，英格兰教师教育政策制定中的[[Research Utilization\|证据使用]]模式发生了何种根本性转变？不同形式的研究证据在政策过程中如何被各方行动者调动、转译与重塑？新媒体与权力网络如何影响了政策的合法化机制？
 
 > [!claim] 核心主张
-> 英格兰教师教育政策[[Discourse|话语]]已从以审计与量化指标为中心的测量时代，演进为以证据作为主导性[[Rationalized Myth\|合理化神话]]的[[Evidence Era\|证据时代]]；然而，白皮书中激增的学术化引文与国际借用并未促成纯粹理性的科学决策，反而深嵌于[[New Public Management\|新公共管理]]（New Public Management, NPM）的适宜性逻辑中，演化为受政府把关支配的[[Policy-Based Evidence-Making\|基于政策的证据制造]]（Policy-Based Evidence-Making, PBEM）。
+> 英格兰教师教育政策[[Discourse|话语]]已从以审计与量化指标为中心的测量时代，演进为以证据作为主导性[[Rationalized Myth\|合理化神话]]的[[Evidence Era\|证据时代]]；然而，白皮书中激增的[[Academisation|学术化]]引文与国际借用并未促成纯粹理性的科学决策，反而深嵌于[[New Public Management\|新公共管理]]（New Public Management, NPM）的适宜性逻辑中，演化为受政府把关支配的[[Policy-Based Evidence-Making\|基于政策的证据制造]]（Policy-Based Evidence-Making, PBEM）。
 
 > [!concept-lens] 阅读透镜
 > - **对象** 1983 至 2019 年间英格兰教师教育领域的 46 份核心政策文本、白皮书及 20 位政策高层知情人的[[Elite Interview\|精英访谈]]。
@@ -149,7 +152,7 @@ issuing_organization: ""
 > | **A7** | [[Department for Education\|英国教育部]]（Department for Education, DfE）高级公务员 | 政策制定核心官员，掌握白皮书起草与引文决策机制 |
 > | **A8** | 国家教育事务公职人员 | 负责教育政策统计与执行监督 |
 > | **A9** | 教育利益组织雇员 | 专业团体政策倡导与意见反馈中介 |
-> | **A10** | 教育学研究者 | 关注循证教学与实证研究方法应用 |
+> | **A10** | 教育学研究者 | 关注[[Evidence-Based Teaching\|循证教学]]与实证研究方法应用 |
 > | **A11** | 多学院信托（Multi-Academy Trust, MAT）与 SCITT 负责人 | 深度参与[[Teaching Schools\|教学学校联盟]]实践 |
 > | **A12** | 英国教育部高级公务员、前培训与发展署（Training and Development Agency for Schools, TDA）官员 | 政策透明度与白皮书学术化引证的推动者 |
 > | **A13** | 英国教育部高级公务员、前 TDA 官员 | 长期见证英国教师培训官僚机构重组与职能演变 |
@@ -303,7 +306,7 @@ issuing_organization: ""
 ---
 
 > [!warning] 自述局限
-> - **领域制度序列的特殊性** 研究结论主要植根于英格兰教师教育政策的特定历史发展脉络（其早在 1984 年即通过 CATE 和视导要求开启了显性证据准入，早于普通中小学的 1988 年集中化改革）；向其他公共政策领域外推时必须审慎评估具体制度情境。
+> - **领域制度序列的[[Typicality|特殊性]]** 研究结论主要植根于英格兰教师教育政策的特定历史发展脉络（其早在 1984 年即通过 CATE 和视导要求开启了显性证据准入，早于普通中小学的 1988 年集中化改革）；向其他公共政策领域外推时必须审慎评估具体制度情境。
 > - **新媒体与中介效应的探索性** 对社交媒体和非正式中介在[[Policy Network\|政策网络]]中影响机制的考察主要依托[[Qualitative Interview\|质性访谈]]知情人的主观叙述，关于新媒体具体网络拓扑结构与传播效能的全面刻画仍有待[[Cumulative Innovation|后续研究]]拓展。
 
 ---

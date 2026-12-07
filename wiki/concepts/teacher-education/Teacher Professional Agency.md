@@ -9,7 +9,7 @@ aliases:
 summary: "指教师在宏观课程框架指引下，对教学法选择、探究实验设计、本土化课程开发与评价方式拥有充分的专业决策权与自主行动空间，并在遭遇新泰勒制规训与政策博弈时具备批判性审议与多阵线民主行动能力"
 type: concept
 domain: "teacher-education"
-related_count: 58
+related_count: 59
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -25,6 +25,7 @@ related_concepts:
   - "[[Phronesis]]"
   - "[[Reflexivity]]"
   - "[[School Leadership]]"
+  - "[[Continuing Professional Development]]"
   - "[[Visible Learning]]"
   - "[[Collective Intelligence]]"
   - "[[Technical Rationality]]"
@@ -87,7 +88,7 @@ related_persons:
 confidence: high
 status: active
 created: 2026-08-23
-updated: 2026-12-05
+updated: 2026-12-07
 ---
 
 ---
@@ -98,7 +99,7 @@ updated: 2026-12-05
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 确立教师作为[[Reflexivity|反思性]]实践者与课堂学习共同体建构者的主体地位，既涵盖具体班级中的情境敏锐度与道德承诺，也延伸至直面国家政策与资本规训时的批判审议与集体行动。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, p. 29)]]
 > - **用途** 破除自上而下的微观行政规制、新泰勒制监控与过度问责，依托[[School Leadership|学校领导]]的制度缓冲与证据二次开发，为缓解师资短缺与职业倦怠提供深层治理支点。[[Argument_Campbell_2026_JPCC|(Campbell et al., 2026, pp. 350–351)]]
-> - **边界** 赋权立足于明确的育人素养导向与高水平持续专业发展，依托专业信任支持因材施教，防范脱离国家质量底线的随意放任。
+> - **边界** 赋权立足于明确的育人素养导向与高水平[[Continuing Professional Development|持续专业发展]]，依托专业信任支持因材施教，防范脱离国家质量底线的随意放任。
 
 > [!citation-card] 约翰逊与詹岑论教学作为人际学习共同体与专业能动性
 > "在《[[Visible Learning|可见的学习]]》中，[[John Hattie|哈蒂]]将外科手术和高山救援作为教学应当效仿的科学职业……然而，教学的核心关注点在于在具体的社区、特定的学校和充满差异的班级中，认真负责地建设一个学习共同体，而非执行机械核查清单或标准操作程序。这是一项复杂的、充满关系性的挑战，需要广阔的人文与专业技能，这与医学核查清单、缝合伤口或打绳结毫无共同之处。任何错置的医学研究术语、统计筛选或一厢情愿的空想都无法改变这一事实。"[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, p. 29)]]

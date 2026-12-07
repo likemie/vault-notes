@@ -28,6 +28,7 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Interaction Effect]]"
   - "[[Working Memory]]"
+  - "[[Human Cognitive Architecture]]"
   - "[[Problem Solving]]"
   - "[[Worked Examples]]"
   - "[[Expertise Reversal Effect]]"
@@ -73,6 +74,8 @@ related_facts:
   - "[[Australian Curriculum]]"
   - "[[Australian Curriculum, Assessment and Reporting Authority]]"
   - "[[Sputnik Shock 1957]]"
+  - "[[Kids as Global Scientists]]"
+  - "[[Center for Learning Technologies in Urban Schools]]"
   - "[[OECD]]"
 related_arguments:
   - "[[Argument_Slavin_2002_ER]]"
@@ -88,10 +91,10 @@ title: "Argument_Zhang_2022_EPR"
 argument_key: "Argument_Zhang_2022_EPR"
 argument_display_title: "There is an evidence crisis in science educational policy"
 argument_kind: "journal-article"
-argument_related_count: 49
-argument_related_level: 4
-argument_related_stars: "💎⭐"
-argument_related_color: "#dbeafe"
+argument_related_count: 52
+argument_related_level: 5
+argument_related_stars: "💎⭐⭐"
+argument_related_color: "#fecdd3"
 journal: "Educational Psychology Review"
 book_title: ""
 publication_place: ""
@@ -117,7 +120,7 @@ issuing_organization: ""
 > [!framework-table] 理论工具箱
 > | 理论工具 | 解释功能 |
 > |----------|----------|
-> | **认知负荷理论**<br>[[Cognitive Load Theory]] | 基于[[Working Memory\|工作记忆]]容量与持续时间有限、长时记忆无限的人类认知架构，解释为何初学者通过无指导[[Problem Solving\|问题解决]]获取新知会造成工作记忆超载，而从他人处直接获取信息更为高效。 |
+> | **认知负荷理论**<br>[[Cognitive Load Theory]] | 基于[[Working Memory\|工作记忆]]容量与持续时间有限、长时记忆无限的[[Human Cognitive Architecture\|人类认知架构]]，解释为何初学者通过无指导[[Problem Solving\|问题解决]]获取新知会造成工作记忆超载，而从他人处直接获取信息更为高效。 |
 > | **样例效应**<br>[[Worked Examples]] | 说明新手学习者在复杂领域研习完整示范样例比独立求解等价问题能获得更优的学习迁移与概念掌握表现。 |
 > | **专业知识反转效应**<br>[[Expertise Reversal Effect]] | 揭示教学策略效果随学习者专业水平提升而发生的交互反转规律，用于证明受控[[Factorial Design\|析因实验]]足以处理课堂多因素交互复杂度。 |
 
@@ -191,13 +194,13 @@ issuing_organization: ""
 
 > [!sub-claim] 1. 整体项目研究把多种资源捆绑在一起，证明不了探究教学本身有效
 
-> [!case] 典型案例一：KGS 项目（Songer et al., 2002）的无对照组前[[Pre-test and Post-test|后测]]设计
-> - **项目设计** 儿童作为全球科学家（Kids as Global Scientists, KGS）项目以科学探究作为顶层教学框架，采用单组前测与后测对比，并辅以[[Classroom Observation|课堂观察]]和教师访谈记录教学过程。
+> [!case] 典型案例一：[[Kids as Global Scientists|KGS]] 项目（Songer et al., 2002）的无对照组前[[Pre-test and Post-test|后测]]设计
+> - **项目设计** [[Kids as Global Scientists|儿童作为全球科学家]]（Kids as Global Scientists, KGS）项目以科学探究作为顶层教学框架，采用单组前测与后测对比，并辅以[[Classroom Observation|课堂观察]]和教师访谈记录教学过程。
 > - **研究发现** 参与学生在科学概念理解与探究技能上取得显著进步。
 > - **归因局限** 缺乏对照组的设计只能说明该综合项目整体有效，无法证明探究教学法优于传统讲授或其他策略；KGS 研究团队亦指出，该研究原本就无意比较 KGS 与其他干预或传统教学方法的优劣（Songer et al., 2002, p. 137）。
 
-> [!case] 典型案例二：LeTUS 项目（Geier et al., 2008）的多要素捆绑与常规教学对照
-> - **项目设计** 城市学校学习技术中心（Center for Learning Technologies in Urban Schools, LeTUS）将参与探究式科学课程的学生与接受常规教学的未参与学生进行对比。
+> [!case] 典型案例二：[[Center for Learning Technologies in Urban Schools|LeTUS]] 项目（Geier et al., 2008）的多要素捆绑与常规教学对照
+> - **项目设计** [[Center for Learning Technologies in Urban Schools|城市学校学习技术中心]]（Center for Learning Technologies in Urban Schools, LeTUS）将参与探究式科学课程的学生与接受常规教学的未参与学生进行对比。
 > - **研究发现** 参与 LeTUS 项目的学生[[Academic Achievement|学业表现]]显著更优。
 > - **归因局限** 项目在实施探究框架的同时捆绑了多种技术工具、高强度教师专业发展工作坊与额外教学资源，其积极结果只能反映整套课程方案的综合效应，无法将成绩提升单独归因于探究式教学法。
 

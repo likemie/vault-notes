@@ -12,9 +12,9 @@ title: "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18"
 argument_key: "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18"
 argument_display_title: "Research Methods in Education · Ch18"
 argument_kind: "book-chapter"
-argument_related_count: 75
-argument_related_level: 7
-argument_related_stars: "💎💎⭐"
+argument_related_count: 68
+argument_related_level: 6
+argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
 book_title: Research Methods in Education
 publication_place: London
@@ -45,33 +45,26 @@ related_concepts:
   - "[[Positivism]]"
   - "[[Problem Solving]]"
   - "[[Interpretive Validity]]"
-  - "[[Champ]]"
   - "[[Lecturing]]"
   - "[[Learning Strategies]]"
   - "[[Student Attitude]]"
-  - "[[Typification]]"
+  - "[[Continuing Professional Development]]"
   - "[[Peer-Supported Learning]]"
-  - "[[Reflective Thinking]]"
   - "[[Discourse]]"
-  - "[[Didaktik]]"
   - "[[Scientific Method]]"
   - "[[Paradigm]]"
-  - "[[Problem Finding]]"
-  - "[[Homework]]"
-  - "[[Concurrency of Learning]]"
   - "[[Teacher-as-Researcher]]"
   - "[[Epistemology]]"
   - "[[Alienation]]"
   - "[[Praxis]]"
   - "[[Research Problem]]"
-  - "[[Critical Thinking Disposition]]"
-  - "[[Humility]]"
+  - "[[Typification]]"
   - "[[Theoretical Perspective]]"
   - "[[Epistemic Inequality]]"
   - "[[Interpretive Paradigm]]"
   - "[[Formative Assessment]]"
-  - "[[Success Criteria]]"
   - "[[Brainstorming]]"
+  - "[[Success Criteria]]"
   - "[[Document]]"
   - "[[Recommendations for Practice]]"
   - "[[Causality]]"
@@ -79,13 +72,13 @@ related_concepts:
   - "[[Literature Review]]"
   - "[[Research Ethics]]"
   - "[[Consequential Validity]]"
+  - "[[Champ]]"
   - "[[Informed Consent]]"
   - "[[Effective Teaching]]"
 related_theories:
   - "[[Critical Theory]]"
   - "[[Complexity Theory]]"
   - "[[Theory of Change]]"
-  - "[[Knowledge Building Theory]]"
 related_methods:
   - "[[Action Research]]"
   - "[[Participatory Action Research]]"
@@ -114,10 +107,10 @@ related_persons:
   - "[[Donald A. Schön]]"
 related_instruments: []
 related_facts:
-  - "[[AIMS Programme]]"
+  - "[[Recommendation-Based Graduate Admission System]]"
 status: draft
 created: 2026-07-18
-updated: 2026-12-01
+updated: 2026-12-07
 ---
 
 ---
@@ -208,7 +201,7 @@ updated: 2026-12-01
 > [!case] 起源初衷与三类实施主体（p. 344）
 > 行动研究有时被称为实践者主导研究（McNiff, 2002, p. 6），核心价值在于帮助一线人员在本地现场解决实际问题并推动改进。
 > - **改变弱势群体处境的起点** 创始人之一勒温最初开展行动研究，明确旨在改善弱势群体在住房、就业、偏见、社会化与职业培训方面的生活机会。
-> - **广泛的适用[[Champ|场域]]** 只要现场存在涉及人员、任务与流程且亟待破解的难题，或者改变某些特征就能带来更理想的结果，即可采用行动研究（Bassey, 1998）。
+> - **广泛的适用场域** 只要现场存在涉及人员、任务与流程且亟待破解的难题，或者改变某些特征就能带来更理想的结果，即可采用行动研究（Bassey, 1998）。
 > - **灵活多样的参与组合** 既可由个体教师独立承担，也可由同校教师结组协作，还可以由教师与外部研究者建立长期合作关系，并由顾问、大学系所与资助方在外围提供支持（Holly & Whitehead, 1986）。
 
 > [!taxonomy] 行动研究在学校中的七大应用领域（p. 344）
@@ -216,11 +209,11 @@ updated: 2026-12-01
 > - **[[Learning Strategies|学习策略]]** 推行跨学科整合学习，取代单科割裂的教与学
 > - **评价程序** 改进日常持续性评价的方法
 > - **[[Student Attitude|态度]]与价值观** 培养更积极的学习与工作态度，或引导学生在特定生活议题上调整价值观念
-> - **教师持续专业发展** 提升教学技能、开发新学法、增强问题分析能力并提高自我觉察
+> - **[[Continuing Professional Development|教师持续专业发展]]** 提升教学技能、开发新学法、增强问题分析能力并提高自我觉察
 > - **管理与控制** 循序渐进地引入行为矫正技术
 > - **行政管理** 提升学校某一行政环节的运转效率
 
-> [!warning] 避免将行动研究简单[[Typification|类型化]]（p. 344）
+> [!warning] 避免将行动研究简单类型化（p. 344）
 > 上述场景并不意味着行动研究可以被简单归类，否则会扭曲其复杂多面的特质。[[Stephen Kemmis|斯蒂芬·凯米斯]]（Stephen Kemmis）指出行动研究包含多个学派，而维系不同构想的共同基础，是凭借严谨的数据与研究证据链去改进实践（Kemmis, 1997）。
 
 > [!warrant]- 为什么一线教师适合开展行动研究？（Ferrance, 2000, p. 1; p. 344）
@@ -247,7 +240,7 @@ updated: 2026-12-01
 >
 > - **哲学反思与社会正义**
 >
->   - **哈贝马斯式自我反思** 参与者开展自我[[Reflective Thinking|反思探究]]，旨在加深情境理解并最大化社会正义（Carr & Kemmis, 1986, p. 162）。
+>   - **哈贝马斯式自我反思** 参与者开展自我反思探究，旨在加深情境理解并最大化社会正义（Carr & Kemmis, 1986, p. 162）。
 >   - **自主塑造身份** 琼·麦克尼夫（Jean McNiff）主张人有能力塑造自身身份，且应当允许他人同样自主塑造身份（McNiff, 2002, p. 17）。
 >   - **改善社会生活条件** 着眼于改善人们的现实社会生活条件（Grundy, 1987, p. 142）。
 >   - **个体与文化双重改造** 既改造个体，也同等关注改造个体所属群体、机构与社会的文化，包括语言与[[Discourse|话语]]、活动与实践、社会关系与组织（Kemmis & McTaggart, 1992, p. 16）。
@@ -255,7 +248,7 @@ updated: 2026-12-01
 > - **桥接理论与集体全纳**
 >
 >   - **弥合研究与实践鸿沟** 克服传统学术研究长期未能有效影响一线实践的困境（Somekh, 1995, p. 340; Rapoport, 1970, p. 499; McCormick & James, 1988, p. 339）。
->   - **贡献可共享的教学理论** 劳伦斯·斯滕豪斯（Lawrence Stenhouse）与约翰·埃利奥特（John Elliott）指出，行动研究既改进实践，又产出可供其他教师借鉴的教育与[[Didaktik|教学理论]]，增强教育实践的反思性（Stenhouse, 1979; Elliott, 1991, p. 54）。
+>   - **贡献可共享的教学理论** 劳伦斯·斯滕豪斯（Lawrence Stenhouse）与约翰·埃利奥特（John Elliott）指出，行动研究既改进实践，又产出可供其他教师借鉴的教育与教学理论，增强教育实践的反思性（Stenhouse, 1979; Elliott, 1991, p. 54）。
 >   - **自我导向的诊断与革新** 融诊断、行动与反思于一体，聚焦参与者识别且可改变的实际问题（Elliott, 1978, pp. 355–356）；研究者以自身为研究对象（McNiff, 2002, pp. 6, 15），奥特伦·祖伯-斯凯里特（Ortrun Zuber-Skerritt）概括其目标为推动实践改进、创新、变革与自我理解（Zuber-Skerritt, 1996b, p. 83）。
 >   - **集体全纳界定** 唯有协作开展的集体自我反思探究才构成行动研究，且群体探究经由个体成员行动的批判审视得以实现（Kemmis & McTaggart, 1988, p. 5）。
 
@@ -288,12 +281,12 @@ updated: 2026-12-01
 >   - **追踪系统变革过程** 关注社会系统内部变革的发生与演变机制
 >   - **频繁采用[[Case Study|案例研究]]** 常借助案例研究深入呈现情境变化
 >   - **回避孤立控变量** 倾向避开抽离控制[[Variable|变量]]的实验室[[Paradigm|范式]]
->   - **过程形成性演进** [[Problem Finding|问题界定]]、目标与方法会随研究推进动态调整
+>   - **过程形成性演进** 问题界定、目标与方法会随研究推进动态调整
 >   - **内嵌评价与反思** 将评价与反思贯穿研究全过程
 >   - **方法论兼收并蓄（methodologically eclectic）** 依研究需要灵活组合多样化工具
 > - **关系与共享特点**
 >   - **增强参与者胜任力** 在参与过程中提升实践与分析能力
->   - **协作推进** 强调多方协同[[Homework|作业]]
+>   - **协作推进** 强调多方协同作业
 >   - **共守伦理框架** 在事先商定的伦理规范内开展研究
 >   - **聚焦一线当下关切** 锁定实践者直接面临的紧迫问题
 >   - **高度参与性** 让受影响的人真正介入研究进程
@@ -324,7 +317,7 @@ updated: 2026-12-01
 >   - **对实践进行理论化** 追问自身生活中环境、行动与后果的关联，提炼实践理论
 >   - **以证据检验假设** 收集有说服力的证据，检验既有做法、观念与制度预设是否失当
 >   - **宽口径看证据** 既准确记录客观发生的事情，也收集并分析自身的判断、反应与印象
->   - **坚持写个人日志** 同步记录两套[[Concurrency of Learning|并行学习]]：对所研究实践的领悟，以及对研究过程本身的体会
+>   - **坚持写个人日志** 同步记录两套并行学习：对所研究实践的领悟，以及对研究过程本身的体会
 > - **共同体与政治批判**
 >   - **亲身参与** 人们借研究首先改进自身实践，仅在次要意义上涉及他人实践
 >   - **责任共担** 将对行动负有责任的人纳入改进过程
@@ -447,8 +440,8 @@ updated: 2026-12-01
 > - **批判理论派（Carr & Kemmis）** 将行动研究纳入改造教育、学校制度乃至整个社会的宏观议程；赋权意味着在公正平等的民主社会中掌控自身生活。在全球资本主义压倒平等主义的现实面前，批判派改造宏观结构的宣称缺乏实证支撑，甚至被质疑借机劫持了行动研究议程，将原本属于一线实践者的工具转交给了学院理论家。
 
 > [!critique-logic] 概念与逻辑自相矛盾（4项；Gibson, 1985; Morrison, 1995a, 1995b; Somekh, 1995; Melrose, 1996; Grundy, 1996; Weiskopf & Laske, 1996; Webb, 1996; McTaggart, 1996; Kemmis, 1997; p. 351）
-> - **三分类型化站不住脚** 将行动研究机械切分为技术、实践与解放三类缺乏稳固依据。
-> - **缺乏自我批判且自相矛盾** 标榜[[Critical Thinking Disposition|批判精神]]，却拒绝以同等标准审视自身预设。
+> - **三分[[Typification|类型化]]站不住脚** 将行动研究机械切分为技术、实践与解放三类缺乏稳固依据。
+> - **缺乏自我批判且自相矛盾** 标榜批判精神，却拒绝以同等标准审视自身预设。
 > - **假定无差别的行动研究观** 将多元流派与实践形态铁板一块化，忽视内在差异。
 > - **殖民并重定向行动研究** 试图以批判理论吞并行动研究，硬性扭转其原本的实践方向。
 
@@ -457,7 +450,7 @@ updated: 2026-12-01
 > - **高估共识导向的可取性** 过度推崇共识目标，遮蔽了现实权力博弈的复杂性。
 > - **权力难以仅凭理性重排** 结构性权力不平等无法单纯靠理性辩论加以消解或重新分配。
 > - **对群体运作理解天真** 盲目颂扬群体而轻视个体，且偏袒圈内人而冷落圈外人。
-> - **特权化自身科学观** 排斥客观性标准却缺乏方法论[[Humility|谦逊]]，以自身标准取代他者。
+> - **特权化自身科学观** 排斥客观性标准却缺乏方法论谦逊，以自身标准取代他者。
 > - **特权化批判理论权威** 用批判理论压倒其他[[Theoretical Perspective|理论视角]]，制造新的[[Epistemic Inequality|认识论不平等]]。
 
 > [!critique] 实践可行性匮乏与学院精英化后果（7项；p. 351）
@@ -543,7 +536,7 @@ updated: 2026-12-01
 >
 >    教师、研究者、顾问与资助方坐下来磋商，拟出初步方案。提案可纳入待解核心问题，例如：“在何种条件下课程改革最见效？”“有效课改的限制因素有哪些？”“行动研究的哪些优势可用于推动课改？”外部研究者充当顾问或发起人，借专业知识帮助聚焦问题、排查成因或建议替代路线。这一步直接决定成败：若各方对目标、意图与预设含糊其辞，且未明确反馈等关键环节的作用，项目极易中途流产。
 >
-> 3. **查阅同类[[Document|文献]]取经**
+> 3. **查阅同类文献取经**
 >
 >    视情况回顾相关研究，借鉴同类项目的目标设定、操作程序与所遇难题。
 >
@@ -553,7 +546,7 @@ updated: 2026-12-01
 >
 > 5. **挑定研究程序与内嵌设计**
 >
->    敲定抽样、管理、教学材料、教法、资源分配与人员部署。行动研究构成开放框架，内部可灵活嵌入干预前后测调查、实验或[[Quasi-Experimental Designs|准实验设计]]、干预周期内的[[Longitudinal Study|纵向研究]]、参与式与[[Non-participant Observation|非参与式观察]]、访谈与[[Field Notes|田野笔记]]、单案例或多案例研究、参与者档案文献及[[Questionnaire|问卷]]数据。
+>    敲定抽样、管理、教学材料、教法、资源分配与人员部署。行动研究构成开放框架，内部可灵活嵌入干预前后测调查、实验或[[Quasi-Experimental Designs|准实验设计]]、干预周期内的[[Longitudinal Study|纵向研究]]、参与式与[[Non-participant Observation|非参与式观察]]、访谈与[[Field Notes|田野笔记]]、单案例或多案例研究、参与者档案[[Document|文献]]及[[Questionnaire|问卷]]数据。
 >
 > 6. **确立持续评价办法**
 >
@@ -579,7 +572,7 @@ updated: 2026-12-01
 > - **警惕粉饰太平的圆满结局** 不遮掩负面发现，同时保持对组织政治议题的敏感。
 > - **预先设定[[Success Criteria|成功标准]]**（McNiff, 2002, p. 98）没有标尺便无从判断成败深浅，动手前务必追问“我们凭什么知道自己是否成功？”。
 
-> [!tip] 凯米斯与麦克塔格特的17项启动[[Recommendations for Practice|实践建议]]（Kemmis & McTaggart, 1992, pp. 25–27; pp. 356–357）
+> [!tip] 凯米斯与麦克塔格特的17项启动实践建议（Kemmis & McTaggart, 1992, pp. 25–27; pp. 356–357）
 > - **组队与起步** 组建小组并亲自参与成为学习榜样；甘于从小团队、小切口起步；做好组织分工并建立时间线。
 > - **过程护航** 定期安排支持性的进展讨论；保持包容与支持，预期大家在试错中学习；坚持持续监测；为改课堂、改学校结构做好长期准备；尽量让参与行动的人同步参与研究，共担全流程责任。
 > - **认知、传播与写作** 铭记需要改变的不只是手头做法，还包括塑造行动的思维方式与语言；既向小组汇报，也向全体教职员和相关方通报进展；必要时邀请外部顾问开展外部背书环节（legitimizing rituals）；在整个项目周期中持续留出写作时间；通过进展报告明确呈现阶段收获。
@@ -640,7 +633,7 @@ updated: 2026-12-01
 > 反思贯穿行动研究始终，分为行动中反思、行动后反思与批判性反思。再进一步则是[[Reflexivity|反身性]]：行动研究者本身就是局中人与实践者，身处自己所研究的社会世界之中。
 
 > [!claim] 反身性的两条认识论基石（Hall, 1996, p. 29; p. 359）
-> 反身性之所以是解放性行动研究的构成要素与认识论根基，是因为它认定[[Knowledge Building Theory|知识建构]]必须守住两点：
+> 反身性之所以是解放性行动研究的构成要素与认识论根基，是因为它认定知识建构必须守住两点：
 > 1. **数据忠于真实** 数据如实反映全体参与者的亲身经历。
 > 2. **关系民主平等** 参与者之间处于民主平等关系，研究者负载理论的看法并不比普通参与者的看法享有优先权。
 
@@ -655,7 +648,7 @@ updated: 2026-12-01
 ---
 
 > [!claim|step] 论证步骤五　学校科层体制、内部抵制与数据解释缺位制约行动研究的现实落地
-> 尽管行动研究在理念上高举民主、平等与情境回应的旗帜，但真正进入学校组织后，仍须直面四重硬约束：官僚科层体制与同侪合作文化的错位、学者与教师职业取向及同事内部的抵制、义务教育场域下的伦理灰色地带，以及长期悬而未决的数据解释方法论缺位（pp. 359–361）。
+> 尽管行动研究在理念上高举民主、平等与情境回应的旗帜，但真正进入学校组织后，仍须直面四重硬约束：官僚科层体制与同侪合作文化的错位、学者与教师职业取向及同事内部的抵制、义务教育[[Champ|场域]]下的伦理灰色地带，以及长期悬而未决的数据解释方法论缺位（pp. 359–361）。
 
 > [!sub-claim] 1. 官僚科层学校与平等合作文化结构错位，叠加四大组织障碍与现实考题
 
@@ -709,7 +702,7 @@ updated: 2026-12-01
 > 1. **行动研究融合六重理念，但内在张力挥之不去** 行动研究集简明行动循环、反思性实践、政治解放、批判理论、教师专业发展与参与式实践者研究六重理念于一身，既灵活回应情境、提供严谨性与真实声音，也在实用改良与政治解放之间持续承压（pp. 344–351, 361）。
 > 2. **解放性转向拓展了理论深度，却遭遇十七项系统反驳** 借力哈贝马斯知识兴趣与理想言说情境，解放性行动研究试图直击制度压迫，但因低估现实权力不对等、排斥个体教师能动性与学院精英化倾向，招致了学界猛烈质疑（pp. 349–351）。
 > 3. **多套循环模型与群体共识技术构成实用操作体系** 行动研究与复杂性理论高度互补，通过勒温螺旋、综合八步法、多样内嵌设计以及 NGT 与德尔菲技术，为一线实践者提供了兼顾发散、聚敛与平等发声的实操路径（pp. 351–358）。
-> 4. **组织体制、反身性偏倚与解释准则缺位制约落地成效** 科层学校与同侪合作文化的错位、利益驱动的汇报偏倚、义务教育伦理灰色地带以及数据解释方法论缺位，共同抛出悬而未决的追问：行动研究究竟是确保研究改进实践的乐观出路，还是两头落空的折中拼盘（recessive hybrid）（pp. 358–361）？
+> 4. **组织体制、反身性偏倚与解释准则缺位制约落地成效** 科层学校与同侪合作文化的错位、利益驱动的汇报偏倚、义务教育伦理灰色地带以及数据解释方法论缺位，共同抛出悬而未决的追问：行动研究究竟是确[[Recommendation-Based Graduate Admission System|保研]]究改进实践的乐观出路，还是两头落空的折中拼盘（recessive hybrid）（pp. 358–361）？
 
 ---
 
@@ -736,7 +729,7 @@ updated: 2026-12-01
 > [!citation-card] Zuber-Skerritt 论解放性行动研究的系统变革与对称沟通
 > 当行动研究不仅追求技术和实践改进、加深参与者理解并在既有边界与条件下推动变化，而且致力于改造系统本身或扫除阻碍系统与组织改进的条件时，它便具有了解放性……其中没有层级，只有开放与对称沟通。（Zuber-Skerritt, 1996a, p. 5; p. 350）
 >
-> *Action research is emancipatory when it [[AIMS Programme|aims]] not only at technical and practical improvement and the participants' better understanding, along with transformation and change within the existing boundaries and conditions, but also at changing the system itself or those conditions which impede desired improvement in the system/organization.... There is no hierarchy, but open and 'symmetrical communication'.*
+> *Action research is emancipatory when it aims not only at technical and practical improvement and the participants' better understanding, along with transformation and change within the existing boundaries and conditions, but also at changing the system itself or those conditions which impede desired improvement in the system/organization.... There is no hierarchy, but open and 'symmetrical communication'.*
 
 > [!citation-card] Melrose 论批判性研究的价值立场与变革议程
 > 批判性研究本身就带有价值立场，它放弃中立，怀有明确的社会议程，打着审视特定情境中价值观、伦理、道德和政治的幌子，实质上旨在改造现状。（Melrose, 1996, p. 52; p. 351）

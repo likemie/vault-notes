@@ -9,7 +9,7 @@ aliases:
 summary: "由苏珊·米奇等提出的行为系统理论模型，认为行为改变是能力（身体与心理）、机会（物理与社会）和动机（反思与自发）交互作用的产物；在教育政策与知识动员中，它被用于解释为何单纯信息推送无法改变实践，并为循证中介机构设计多维支持体系提供行为科学基石"
 type: theory
 theory_field: "educational-policy-reform"
-theory_related_count: 36
+theory_related_count: 38
 theory_related_level: 3
 theory_related_stars: "💎"
 theory_related_color: "#ede9fe"
@@ -34,6 +34,8 @@ related_concepts:
   - "[[Evidence-Based Policy-Making]]"
   - "[[Educational Brokerage Agency]]"
   - "[[Research Translation]]"
+  - "[[Continuing Professional Development]]"
+  - "[[Instructional Design]]"
   - "[[Peer-Supported Learning]]"
   - "[[Determinism]]"
   - "[[Evidence-Based Education]]"
@@ -65,7 +67,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-13
-updated: 2026-11-02
+updated: 2026-12-07
 ---
 
 ---
@@ -142,7 +144,7 @@ updated: 2026-11-02
 > [!exegesis]- 教育研究例子
 > - **[[Research Schools Network\|英国研究学校网络]]（RSN）的 COM-B 实践转化**
 >   [[Research Schools Network]]（RSN）的运行机制完美体现了 COM-B 模型的应用：
->   1. **能力重构（C）** 由教育证据带头人（ELEs）提供阶梯式持续专业发展（CPD），不仅教授效应量与挂锁评级的阅读，更针对具体学科（如早期读写）提供手把手教学设计辅导；
+>   1. **能力重构（C）** 由教育证据带头人（ELEs）提供阶梯式[[Continuing Professional Development|持续专业发展]]（CPD），不仅教授效应量与挂锁评级的阅读，更针对具体学科（如早期读写）提供手把手[[Instructional Design|教学设计]]辅导；
 >   2. **机会供给（O）** 为薄弱学校提供校际访问开放日，校长层级协商腾挪出专门的循证教研工时（解决物理机会匮乏），并在校际联盟中确立[[Peer-Supported Learning\|同伴互助]]规范（解决社会孤立）；
 >   3. **动机激发（M）** 通过同侪示范打破教师对“外部专家高高在上”的抵触情绪，通过微小课堂成效的即时反馈建立教师的专业[[Self-Efficacy\|自我效能感]]，最终促成课堂日常教学策略的深度转型。
 > - **[[Early Intervention Foundation\|英国早期干预基金会]]（EIF）的行为动员项目（Waddell & Sharples, 2020）**

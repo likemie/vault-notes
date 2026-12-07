@@ -10,7 +10,7 @@ subtype: organization
 region: uk
 fact_region: "uk"
 fact_kind: "organization"
-fact_related_count: 40
+fact_related_count: 43
 fact_related_level: 4
 fact_related_stars: "💎⭐"
 fact_related_color: "#dcfce7"
@@ -30,8 +30,10 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Effective Teaching]]"
   - "[[Knowledge Mobilisation]]"
+  - "[[Continuing Professional Development]]"
   - "[[Ecological Validity]]"
   - "[[Research Translation]]"
+  - "[[Academisation]]"
   - "[[Research Utilization]]"
   - "[[Lesson Study]]"
   - "[[Formative Assessment]]"
@@ -60,6 +62,7 @@ related_methods:
 related_persons: []
 related_facts:
   - "[[OECD]]"
+  - "[[European Education]]"
   - "[[EU Evidence-Informed Education Policy Initiatives]]"
   - "[[EPPI-Centre]]"
   - "[[What Works Clearinghouse]]"
@@ -73,7 +76,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-23
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---
@@ -83,14 +86,14 @@ updated: 2026-11-19
 
 > [!org-context] 机构背景
 > - **成立时间 / 创设背景** 1997 年创立于英国考文垂，旨在破除传统大学象牙塔式研究与中小学日常教研之间的鸿沟，致力于将严谨学术证据直接转化为一线教师能用、想用且好用的实践工具。
-> - **总部地点 / 业务辐射** 英国考文垂（Coventry）；业务深度辐射英格兰中小学体系、地方教育局，并作为国际中介先驱深度参与经合组织（OECD）、欧洲教育证据知情政策与实践网络（[[EU Evidence-Informed Education Policy Initiatives\|EIPPEE]]）及英联邦国家教育咨询。
+> - **总部地点 / 业务辐射** 英国考文垂（Coventry）；业务深度辐射英格兰中小学体系、地方教育局，并作为国际中介先驱深度参与经合组织（OECD）、[[European Education|欧洲教育]]证据知情政策与实践网络（[[EU Evidence-Informed Education Policy Initiatives\|EIPPEE]]）及英联邦国家教育咨询。
 > - **法人属性与经费依托** 独立专业研究与咨询中介法人；经费主要来自学校专业发展服务采购、政府教育部门专项评估课题、国家教师培训机构委托以及欧洲国际合作项目，不依附于单一行政预算拨款。
 > - **核心宗旨与法定职责** 并非单纯开展原始实验，而是专注于关于[[Effective Teaching\|有效教学]]（Effective Teaching）与教师学习的实证综合与[[Knowledge Mobilisation\|知识动员]]（Knowledge Mobilisation）；通过教练指导（Coaching and Mentoring）与[[Action Research\|行动研究]]支持，赋能教师成为具有反思能力的实践研究者。
 
 ---
 
 > [!dev-timeline] 组织发展与中介演进历程
-> - **1990 年代末 — 创设与教师学习专注** 菲莉帕·科丁利组建 CUREE，在英国普遍聚焦宏观政策证据的时代，独树一帜地将工作重心锚定在“教师在职专业发展”（CPD）与课堂教学法上。
+> - **1990 年代末 — 创设与教师学习专注** 菲莉帕·科丁利组建 CUREE，在英国普遍聚焦宏观政策证据的时代，独树一帜地将工作重心锚定在“教师在职专业发展”（[[Continuing Professional Development|CPD]]）与课堂教学法上。
 > - **2003–2005 — 协作型 CPD [[Systematic Review\|系统综述]]奠基** 联合大学学者开展划时代的教师专业发展系统综述（Cordingley et al., 2003），实证证实“协作型同行专业学习（Collaborative CPD）”相较于传统的单向灌输培训，对改善学生学业与改变教师行为具有决定性优势。
 > - **2007 — [[OECD]] 报告确立为微观实践先驱** 经合组织 2007 年首份报告指出，当时英国 [[EPPI-Centre]]、美国 [[What Works Clearinghouse\|WWC]] 与新西兰 BES 整体严重偏向宏观政策决策，而 CUREE 是极少数专精于学校微观实践的独立中介标杆([[Argument_Burns_Schuller_2022_BrokerageAgencies\|Burns & Schuller, 2022, p. 57]])。
 > - **2011 — 实践者参与研究里程碑调查** 受英国综合教师委员会（GTCE）委托发布系统综述，揭示教师参与研究对学校改进具有显著效益，但由于缺乏常态化制度支持，其从个人尝试走向全校文化依然进展缓慢([[Argument_Nelson_2017_EducRes\|Nelson & Campbell, 2017, p. 130]])。
@@ -105,7 +108,7 @@ updated: 2026-11-19
 > - **政策与外部评估委托方** 承接教育部、慈善信托及各学区的独立第三方政策执行效果审计与教师发展项目评价。
 
 > [!pathways] 知识动员与微观转译机制
-> - **去学术化转译** 剔除统计学术黑话，将厚重的[[Meta-analysis\|元分析]]与因果综述解构为模块化的实践提示、核心发现摘编与反思提问。
+> - **去[[Academisation|学术化]]转译** 剔除统计学术黑话，将厚重的[[Meta-analysis\|元分析]]与因果综述解构为模块化的实践提示、核心发现摘编与反思提问。
 > - **研究路线图（Research Route Maps）导航** 为学校管理者设计类似地铁交通图的交互式决策指南，引导教师根据特定班级难题（如阅读障碍、数学思维脱节）沿路线查找对应实证工具。
 > - **教练与同行辅导嵌入** 将[[Research Utilization\|证据使用]]与校本教研（[[Lesson Study]]）、同伴观课与互助辅导（Coaching）绑定，杜绝证据在图书馆孤立沉睡。
 

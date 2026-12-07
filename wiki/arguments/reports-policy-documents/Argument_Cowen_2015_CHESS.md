@@ -62,11 +62,10 @@ related_concepts:
   - "[[Teaching Test Taking and Coaching]]"
   - "[[Student Engagement]]"
   - "[[Progressive Education]]"
+  - "[[Continuing Professional Development]]"
   - "[[Evidence-Based Teaching]]"
   - "[[Falsification]]"
   - "[[Learning Styles]]"
-  - "[[Decodification]]"
-  - "[[Translational Research]]"
   - "[[Literature Search]]"
 related_theories:
   - "[[Cartwright's Three-Stage Knowledge Framework]]"
@@ -93,6 +92,7 @@ related_facts:
   - "[[Education Endowment Foundation]]"
   - "[[EEF Teaching and Learning Toolkit]]"
   - "[[Ofsted]]"
+  - "[[Teach First]]"
   - "[[Department for Education]]"
   - "[[Institute of Education Sciences]]"
   - "[[Sutton Trust]]"
@@ -152,7 +152,7 @@ source_language: en
 > [!sample-panel]- 样本与材料快照
 > | 样本层面 | 构成 |
 > |---|---|
-> | **访谈样本** | 22 位教师与学校管理人员，来自英格兰 12 所地理位置与生源特征各异的学校（包括社区中小学、学院制学校与自由学校），涵盖新任教师（含教育研究生证书（Postgraduate Certificate in Education, PGCE）与先行者教师项目（Teach First）路径）、资深教师、[[Middle Management in Schools\|中层管理]]者、副校长、校长及学校理事；中学学科涉及科学、历史、英语、设计与技术及信息通信技术（p. 18）。 |
+> | **访谈样本** | 22 位教师与学校管理人员，来自英格兰 12 所地理位置与生源特征各异的学校（包括社区中小学、学院制学校与自由学校），涵盖新任教师（含教育研究生证书（Postgraduate Certificate in Education, PGCE）与先行者教师项目（[[Teach First]]）路径）、资深教师、[[Middle Management in Schools\|中层管理]]者、副校长、校长及学校理事；中学学科涉及科学、历史、英语、设计与技术及信息通信技术（p. 18）。 |
 > | **抽样倾向** | 样本有意偏向高度参与 EBP 实践与辩论的群体，不追求统计代表性（p. 17）。 |
 > | **文献材料** | 医学与公共卫生 EBP 学术文献、3 项主要系统综述 (Oliver et al., 2014; Liverani et al., 2013; Honig & Coburn, 2007)、[[Department for Education\|英国教育部]]（Department for Education, DfE）委托综述 (Wiggins et al., 2012)、美国教育科学研究所（[[Institute of Education Sciences]], IES）实施指南及覆盖逾 5,500 项研究的 EEF 工具包（pp. 3–17）。 |
 
@@ -300,9 +300,9 @@ source_language: en
 
 > [!sub-claim] 2. 课时过重与低效外包培训挤占了教师教研时间
 
-> [!case] 课时挤压与校内每周固定 CPD 改革案例
+> [!case] 课时挤压与校内每周固定 [[Continuing Professional Development|CPD]] 改革案例
 > - **90% 课时挤压与管理阶梯激励错位案** 一线教师普遍面临时间匮乏，常规课堂教学占比可达 90%（且含备课负担），一位教师坦言仅因转为兼职才获得阅读教学文献的机会；同时学校薪酬与晋升只激励走上行政管理阶梯，对深耕[[Evidence-Based Teaching|循证教学]]缺乏回报，部分入职第一年的新教师因资历所限，即便看到同事教案仍在沿用已被[[Falsification|证伪]]的视觉—听觉—动觉（Visual, Auditory and Kinaesthetic, VAK）[[Learning Styles|学习风格]]理论也难有话语权（pp. 19–21）。
-> - **每周固定校内教研替代 5 天内部在职培训（INSET）案** 教师批评每年 5 天、由外部顾问单向灌输的传统持续专业发展（Continuing Professional Development, CPD）属于缺乏巩固时间的被动接受模式，更有机构兜售违背教学规律的 20 分钟课堂进步神话；多所受访学校已转向校内高频教研改革，例如某新建校将每周 30 节常规课缩减为 29 节以腾出 2 小时校内行动研究与难题研讨，另一学校每周固定一天提前送走学生以开展 1.5 小时的校内专业发展（pp. 33–34）。
+> - **每周固定校内教研替代 5 天内部在职培训（INSET）案** 教师批评每年 5 天、由外部顾问单向灌输的传统[[Continuing Professional Development|持续专业发展]]（Continuing Professional Development, CPD）属于缺乏巩固时间的被动接受模式，更有机构兜售违背教学规律的 20 分钟课堂进步神话；多所受访学校已转向校内高频教研改革，例如某新建校将每周 30 节常规课缩减为 29 节以腾出 2 小时校内行动研究与难题研讨，另一学校每周固定一天提前送走学生以开展 1.5 小时的校内专业发展（pp. 33–34）。
 
 > [!sub-claim] 3. Ofsted 督导让弱势学校更不敢尝试循证创新
 
@@ -327,7 +327,7 @@ source_language: en
 > [!pathways] 四项政策改进行动路径
 > - **以师资增量换取每周教研时间** 相比耗资巨大但平均收效有限的全面缩班政策，可测试将新增教师编制用于扩充在职教师的备课、研发与校内 CPD 时段；同时决策者应削减挤占正规 CPD 时间的行政文书负担（p. 39，p. 1）。
 > - **消除政府机构间的矛盾信号** Ofsted 等官方机构不必强制与 EEF 保持绝对同步，但应避免发布与 EEF 证据相悖的政策要求，尤其应停止在官方指引中继续支持已被充分研究证伪的做法（如个体化学习风格），以免挫伤一线教师结合校情审视教学实践的积极性（p. 39，p. 1）。
-> - **强化职前教师研究方法训练** 针对 PGCE 及其他师资培养路径普遍缺少教育研究训练的现状，应向准教师提供研究方法、统计结果解读与因果机制分析课程，使教学专业人员具备批判性[[Decodification|解码]]科学文献并将其转化为本地实践的能力（pp. 39–40）。
+> - **强化职前教师研究方法训练** 针对 PGCE 及其他师资培养路径普遍缺少教育研究训练的现状，应向准教师提供研究方法、统计结果解读与因果机制分析课程，使教学专业人员具备批判性解码科学文献并将其转化为本地实践的能力（pp. 39–40）。
 > - **设立实施专项经费与互动平台** 仅提供信息汇总而无实施指导的资源无法实现物有所值，极易沦为静态信息库；应在 EEF 等机构设立专门的实施支持团队、资助校际同伴经验分享与本地培训，并在证据网站增设教师互动与实践反馈发布功能（p. 40）。
 
 ---
@@ -342,7 +342,7 @@ source_language: en
 > - **22** 受访英格兰教师与学校管理人员人数，分布于 12 所地理位置与生源特征各异的学校（p. 18）。
 > - **5,500+** EEF 教学与学习工具包所汇总的教育研究数量（p. 14）。
 > - **145** Oliver et al. (2014) 系统综述纳入的 EBP 实施障碍与促进因素研究数量，其中 33 项涉及系统综述（p. 7）。
-> - **90%** 一位受访教师估算的日常课堂教学时间占比，凸显研读与[[Translational Research|转化研究]]证据的时间挤压（p. 20）。
+> - **90%** 一位受访教师估算的日常课堂教学时间占比，凸显研读与转化研究证据的时间挤压（p. 20）。
 
 ---
 

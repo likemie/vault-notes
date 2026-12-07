@@ -11,9 +11,9 @@ subtype: organization
 region: finland
 fact_region: "finland"
 fact_kind: "organization"
-fact_related_count: 19
-fact_related_level: 1
-fact_related_stars: "⭐"
+fact_related_count: 20
+fact_related_level: 2
+fact_related_stars: "⭐⭐"
 fact_related_color: "#dcfce7"
 org_type: trade-union
 headquarters: Helsinki, Finland
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Class Size]]"
   - "[[Education Export]]"
   - "[[Transnational Education]]"
+  - "[[Continuing Professional Development]]"
   - "[[Global Education Reform Movement]]"
   - "[[School Choice]]"
   - "[[Constructivist Paradigm]]"
@@ -54,7 +55,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-11-08
-updated: 2026-11-25
+updated: 2026-12-07
 ---
 
 ---
@@ -106,7 +107,7 @@ updated: 2026-11-25
 > - **工会中央理事会** 领导全国各学科专业分会，主导跨党派政策游说，向议会教育文化委员会提供强制咨询意见。
 > - **市镇地方雇主协会（KT）** 工会劳资谈判的法宝对家，共同制定地方公立学校教师的基础教学时数与课外指导报酬标尺。
 > - **基层学校工会代表（Luottamusmies）** 监督各校校长是否遵循集体协议，保障教师免受不当行政指令或超额无偿加班干涉。
-> - **广大一线教师会员** 享有法律援助、罢工基金与持续专业发展支持，形成极高的职业向心力与集体认同。
+> - **广大一线教师会员** 享有法律援助、罢工基金与[[Continuing Professional Development|持续专业发展]]支持，形成极高的职业向心力与集体认同。
 
 ---
 

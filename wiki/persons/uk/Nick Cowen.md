@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 25
+person_related_count: 27
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -29,16 +29,18 @@ related_concepts:
   - "[[Evidence-Based Education]]"
   - "[[Epistemology]]"
   - "[[Creativity]]"
+  - "[[Local Knowledge in Evidence-Based Policy]]"
   - "[[Knowledge Questions]]"
   - "[[Paradigm]]"
-  - "[[Local Knowledge in Evidence-Based Policy]]"
   - "[[Programme Fidelity vs Adaptation]]"
   - "[[Causality]]"
   - "[[External Validity]]"
   - "[[Evidence-Based Policy-Making]]"
   - "[[Literature Review]]"
+  - "[[Continuing Professional Development]]"
   - "[[Document]]"
 related_theories:
+  - "[[Institutional Logics]]"
   - "[[Tullock's Bureaucracy Theory]]"
   - "[[Cartwright's Three-Stage Knowledge Framework]]"
 related_methods:
@@ -58,11 +60,11 @@ related_facts:
 confidence: high
 status: draft
 created: '2026-05-01'
-updated: 2026-10-30
+updated: 2026-12-07
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** Nick Cowen 是英国政治科学家，任职于林肯大学（University of Lincoln）社会与政治科学学院，亦为纽约大学法学院古典自由主义研究所（Classical Liberal Institute, NYU School of Law）研究员。他将公共选择理论（特别是 Tullock 的[[Bureaucracy|官僚制]]模型）应用于教育政策分析，为[[Evidence-Based Education\|证据本位教育]]（EBE）的批判提供了**制度逻辑**层面的解释。此外，Cowen 与科学哲学家 [[Nancy Cartwright]] 合作，从政策实施角度研究了 EBE 证据在课堂层面应用的实践挑战。
+> - **身份位置** Nick Cowen 是英国政治科学家，任职于林肯大学（University of Lincoln）社会与政治科学学院，亦为纽约大学法学院古典自由主义研究所（Classical Liberal Institute, NYU School of Law）研究员。他将公共选择理论（特别是 Tullock 的[[Bureaucracy|官僚制]]模型）应用于教育政策分析，为[[Evidence-Based Education\|证据本位教育]]（EBE）的批判提供了 **[[Institutional Logics|制度逻辑]]** 层面的解释。此外，Cowen 与科学哲学家 [[Nancy Cartwright]] 合作，从政策实施角度研究了 EBE 证据在课堂层面应用的实践挑战。
 
 > [!info] 核心思想
 > Cowen 的学术贡献集中在**将公共选择理论和科学哲学引入教育政策分析**，持续在两个维度上做出贡献：
@@ -75,7 +77,7 @@ updated: 2026-10-30
 >
 > 1. **证据实施的"流动性"** 学校不是"开箱即用"地应用证据本位方案。证据与已有知识、实践和价值观以不可预测的方式互动——既可用于克服制度惯性，也可用于[[Creativity\|创造性]]偏离。([[Argument_Cowen_2015_CHESS\|Cowen et al., 2015, p.40-41]])
 >
-> 2. **本地知识的不可或缺性** 教师的本地知识（学生特征、社区环境、学校文化）是证据成功实施的必要前提，而非需要被科学证据取代的"轶事"。([[Argument_Cowen_2015_CHESS\|Cowen et al., 2015, p.14, 27-28]])
+> 2. **[[Local Knowledge in Evidence-Based Policy|本地知识]]的不可或缺性** 教师的本地知识（学生特征、社区环境、学校文化）是证据成功实施的必要前提，而非需要被科学证据取代的"轶事"。([[Argument_Cowen_2015_CHESS\|Cowen et al., 2015, p.14, 27-28]])
 >
 > 3. **理解因果机制的重要性** 教师普遍需要理解干预措施背后的底层原理（underlying rationale），仅凭 [[Education Endowment Foundation\|EEF]] Toolkit 的摘要统计不足以指导课堂决策。([[Argument_Cowen_2015_CHESS\|Cowen et al., 2015, p.30-31]])
 >
@@ -104,4 +106,4 @@ updated: 2026-10-30
 > [!warning] 学术批评
 > - **"为什么是现在"的解释有限**[[Argument_Cowen_2019_ERE\|Cowen (2019)]] 坦承 Tullock 模型只能对 [[Evidence-Based Education\|EBE]] 的历史时机提供尝试性假说——其优势在于解释制度功能（EBE 解决了什么官僚问题），劣势在于解释历史时机（为什么是 21 世纪初）。
 > - **实证样本的偏差**[[Argument_Cowen_2015_CHESS\|Cowen et al. (2015)]] 的教师访谈样本有意偏向已积极关注证据的教师群体，不能代表全体教师，结论的推广需谨慎。
-> - **政策建议未经验证**Cowen et al. 提出的政策建议（如增加 CPD 时间、改革教师培训）是基于访谈和[[Document|文献]]的推断，尚未经过实证检验。
+> - **政策建议未经验证**Cowen et al. 提出的政策建议（如增加 [[Continuing Professional Development|CPD]] 时间、改革教师培训）是基于访谈和[[Document|文献]]的推断，尚未经过实证检验。

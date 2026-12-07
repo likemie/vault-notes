@@ -7,7 +7,7 @@ title: "Argument_Gough_2022_EvidenceOnEIPP"
 argument_key: "Argument_Gough_2022_EvidenceOnEIPP"
 argument_display_title: "Evidence on evidence-informed policy and practice"
 argument_kind: "book-chapter"
-argument_related_count: 80
+argument_related_count: 85
 argument_related_level: 8
 argument_related_stars: "💎💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -67,6 +67,7 @@ related_concepts:
   - "[[Research Utilization]]"
   - "[[School Leadership]]"
   - "[[Variable]]"
+  - "[[Social Economy]]"
   - "[[Heterogeneity]]"
   - "[[Paradigm]]"
   - "[[Scientific Method]]"
@@ -75,6 +76,8 @@ related_concepts:
   - "[[Metacognition]]"
   - "[[Reflexivity]]"
   - "[[Conceptual, Instrumental, and Symbolic Use of Research]]"
+  - "[[Area Studies]]"
+  - "[[Continuing Professional Development]]"
   - "[[Teaching Assistant]]"
   - "[[Recommendations for Practice]]"
   - "[[Scaffolding]]"
@@ -83,12 +86,12 @@ related_concepts:
   - "[[Discourse]]"
   - "[[School Inspection]]"
   - "[[Construct]]"
+  - "[[Alienation]]"
   - "[[Deficit Model of Science Communication]]"
   - "[[Self-Efficacy]]"
   - "[[Necessary and Sufficient Conditions]]"
   - "[[Operationalization]]"
   - "[[Reliability]]"
-  - "[[Alienation]]"
   - "[[Internal Validity]]"
   - "[[Classroom Management]]"
   - "[[Sage]]"
@@ -107,6 +110,7 @@ related_facts:
   - "[[Economic and Social Research Council]]"
   - "[[EPPI-Centre]]"
   - "[[Department for Education]]"
+  - "[[National Institute of Education]]"
   - "[[Campbell Collaboration]]"
   - "[[Department of Defense]]"
   - "[[What Works Clearinghouse]]"
@@ -115,6 +119,7 @@ related_facts:
   - "[[Institute for Effective Education]]"
   - "[[Ofsted]]"
   - "[[Literacy Octopus]]"
+  - "[[National Foundation for Educational Research]]"
   - "[[National Pupil Database]]"
   - "[[Scientific Advisory Group for Emergencies]]"
   - "[[Schulen im Team]]"
@@ -123,7 +128,7 @@ related_instruments:
   - "[[EMMIE Framework]]"
 status: draft
 created: 2026-09-13
-updated: 2026-12-06
+updated: 2026-12-07
 sources:
   - "[[books/Revai(Ed.)_2022_OECD/Ch07_Gough_2022|Ch07_Gough_2022]]"
 ---
@@ -170,12 +175,12 @@ sources:
 > | | **[[National Institute for Health and Care Excellence\|国家卫生与临床优化研究所]]**<br>（NICE, National Institute for Health and Care Excellence） | 临床医疗、公共卫生与成人社会关怀；临床医师、医疗管理者与国家卫生体系决策者（专业与政策端） | 法定非部委公共机构（Non-Departmental Public Body, NDPB）；接受英国卫生与社会保障部业务指导并由国家财政法定持续拨款 | 研制具有法律与准入效力的国家临床指南（Clinical Guidelines）、技术评估规程与质量标准；设立药物与疗法经济学评价门槛 | 历史最悠久、法律效力最强的有效性中心；依托高度严格的[[Systematic Review\|系统综述]]与成本效用门槛，但其标准化临床路径若机械移植至教育社科易引发去情境化争议（pp. 147, 150） |
 > | | **[[Early Intervention Foundation\|早期干预基金会]]**<br>（EIF, Early Intervention Foundation） | 儿童早期发展、青少年心理健康与家庭支持政策；地方政府公共服务主管与社会关怀采购人员（地方决策端） | 独立慈善非营利机构；接受教育、卫生、内政等多部委项目委托资助（2023 年并入 Foundations） | 编制《EIF 指南手册》（EIF Guidebook），系统评定百余项儿童早期打包干预项目的因果证据等级与成本效益 | 代表典型的打包项目评级路径；高度依赖 1–2 项高质量因果试验给出推荐，凸显了中介机构在证据体量与真实生态迁移上的潜在效度风险（pp. 149, 154–155） |
 > | | **警务学院犯罪减少有效性中心**<br>（College of Policing / What Works Centre for Crime Reduction） | 警务治安、犯罪预防与刑事司法；各级警务长官、一线巡警与内政部决策者（专业实践与政策端） | 专业行业法定监管机构；由英国内政部法定资助与警务行业专业自律相结合 | 研发《犯罪减少工具包》（Crime Reduction Toolkit）、警务系统综述证据图谱与执法行动实务指南 | 首创并推行[[EMMIE Framework\|EMMIE 评价框架]]（Effect, Mechanism, Moderator, Implementation, Economics，即效应、机制、调节[[Variable\|变量]]、实施与经济学评价），将机制解释与情境条件置于核心，为社会科学中介提供严密典范（p. 150） |
-> | | **国家福祉有效性中心**<br>（What Works Centre for Wellbeing） | 主观福祉、社区活力、职场心理健康与文化体育；跨部门宏观政策制定者、企业雇主与第三部门组织（政策与社会端） | 独立跨界合作网络与大学科研联合体；由多个中央部委与[[Economic and Social Research Council\|英国经济与社会研究理事会]]（Economic and Social Research Council, ESRC）联合出资 | 发布系列职场与社区福祉[[Systematic Review\|系统综述]]、开发国家主观福祉测度指标与地方评估工具包 | 面对跨学科概念[[Heterogeneity\|异质性]]极高且缺乏统一硬指标的复杂议题，探索了以通用策略为主轴的质性与量化多元证据综合[[Paradigm\|范式]]（pp. 149–150） |
+> | | **国家福祉有效性中心**<br>（What Works Centre for Wellbeing） | 主观福祉、社区活力、职场心理健康与文化体育；跨部门宏观政策制定者、企业雇主与[[Social Economy\|第三部门]]组织（政策与社会端） | 独立跨界合作网络与大学科研联合体；由多个中央部委与[[Economic and Social Research Council\|英国经济与社会研究理事会]]（Economic and Social Research Council, ESRC）联合出资 | 发布系列职场与社区福祉[[Systematic Review\|系统综述]]、开发国家主观福祉测度指标与地方评估工具包 | 面对跨学科概念[[Heterogeneity\|异质性]]极高且缺乏统一硬指标的复杂议题，探索了以通用策略为主轴的质性与量化多元证据综合[[Paradigm\|范式]]（pp. 149–150） |
 > | | **老龄优化中心**<br>（Centre for Ageing Better） | 健康老龄化、长者体面就业与适老社区建设；中央与地方政策制定者、住房规划师与雇主（政策与系统端） | 独立慈善留本基金会；由英国国家彩票社区基金注资 5000 万英镑设立独立运作留本基金 | 老龄政策证据审查、适老化住房改造与职场反年龄歧视行动指南、地方战略转型示范项目 | 留本基金赋予其长达数十年的长期变革视野；不以单一商业产品分级为主，而着力推动地方社会与制度结构的深层系统对齐（pp. 149–150） |
 > | | **无家可归治理影响中心**<br>（Centre for Homelessness Impact, CHI） | 流浪无家可归救助、临时庇护与永久住房保障；地方议会住房管理部门、慈善庇护所一线社会工作者（地方实践端） | 独立慈善机构；由地方政府联合会及住房部支持，[[EPPI-Centre]] 等专业研究中心提供方法学支撑 | 研制《无家可归证据与差距图谱》（Evidence and Gap Maps, EGMs）、有效干预工具包（Homelessness Toolkit）与地方循证行动方案 | 与 Gough and White (2018) 深度绑定；率先全面确立以系统综述为基础的干预策略评级，坚决规避对单一项目孤立研究的采纳，成为[[Evidence Standards\|证据标准]]规范化的先锋（pp. 149, 154） |
 > | | **地方经济增长有效性中心**<br>（What Works Centre for Local Economic Growth, WWG） | 区域经济增长、产业集聚、就业培训与地方基建投资；地方政府经济官员与商业决策者（地方政策端） | 大学依托型研究联盟；由伦敦政治经济学院（London School of Economics and Political Science, LSE）、奥雅纳工程顾问（Arup）与萨塞克斯大学科学政策研究所（Science Policy Research Unit, SPRU）联合组建，ESRC 等资助 | 发布地方经济政策工具箱（Policy Toolkits）、因果实证数据库，对全球数以万计政策评估报告展开方法学筛查 | 坚持马里兰[[Scientific Method\|科学方法]]量表（Maryland Scientific Methods Scale, SMS，要求 3 级及以上）严苛因果标准，剔除大量无严密对照组的本土经验；突显了方法学纯洁性与一线政策可用证据匮乏之间的张力（p. 150） |
 > | | **儿童社会关怀有效性中心**<br>（What Works for Children's Social Care, WWCSC） | 脆弱儿童保护、家庭寄养与地方社会工作；地方政府儿童服务部、司法法庭与一线社工（一线实践端） | 由[[Department for Education\|英国教育部]]出资委托、英国国家科技艺术基金会（National Endowment for Science, Technology and the Arts, Nesta）智库孵化后独立的慈善法人（现合并重组为 Foundations） | 建立社会关怀实践证据工具包、资助地方当局开展家庭保障模式多中心因果试验、发布实务标准 | 深入高行政阻力与伦理争议的高风险领域，强调证据标准中的[[Implementation Fidelity\|实施保真度]]，弥补纯效果测度的不足（pp. 149–150） |
-> | **观察员与关联中介组织** | **国际公共政策观察站**<br>（IPPO, International Public Policy Observatory） | 重大突发公共卫生危机、社会不平等、后疫情期教育与经济复苏；联合王国四方政府高层决策者与智库（国家宏观决策端） | 大学牵头跨国研究观察站；由伦敦大学学院教育研究院（UCL Institute of Education, UCL IOE）牵头联合多所顶尖高校组建，ESRC 资助设立 | 开辟 2–4 周极速系统综述（Rapid Evidence Syntheses）响应通道、组织四方政府高层闭门证据圆桌会与跨国政策数据库 | 在重大危机中探索即时响应与科学严谨性的平衡，突破传统中介漫长综述周期的局限，构建敏捷[[Knowledge Mediation\|知识中介]]元架构（pp. 147, 150） |
+> | **观察员与关联中介组织** | **国际公共政策观察站**<br>（IPPO, International Public Policy Observatory） | 重大突发公共卫生危机、社会不平等、后疫情期教育与经济复苏；联合王国四方政府高层决策者与智库（国家宏观决策端） | 大学牵头跨国研究观察站；由伦敦大学学院教育研究院（UCL [[National Institute of Education\|Institute of Education]], UCL IOE）牵头联合多所顶尖高校组建，ESRC 资助设立 | 开辟 2–4 周极速系统综述（Rapid Evidence Syntheses）响应通道、组织四方政府高层闭门证据圆桌会与跨国政策数据库 | 在重大危机中探索即时响应与科学严谨性的平衡，突破传统中介漫长综述周期的局限，构建敏捷[[Knowledge Mediation\|知识中介]]元架构（pp. 147, 150） |
 
 > [!row-contrast] 考察样本二：国际 15 个网络证据门户跨案例调查样本表（Gough & White, 2018）
 > | 门户类型 | 证据门户全称与简称 | 所属国别与主办机构 | 评价聚焦领域与核心产出 | 评级依据的方法学标准 | 评价特征与风险启示 |
@@ -317,7 +322,7 @@ sources:
 > 英国有效性中心在创设初期多将资源集中于证据综合与信息发布，但实践表明单纯提供证据摘要难以驱动系统性变革，促使各中心探索扎根区域生态的深度实施与行为动员机制：
 > - **[[Education Endowment Foundation\|EEF]] [[Research Schools Network\|研究学校网络]]（Research Schools Network, RSN；Gu et al., 2020）**
 >   - **背景与痛点** 英国教育捐赠基金会（EEF）尽管通过《[[EEF Teaching and Learning Toolkit\|教学与学习工具包]]》（Teaching and Learning Toolkit）在中小学管理层建立了极高知名度，但纸面证据无法跨越中央发布与课堂实践之间的鸿沟，偏远与薄弱学校难以自主消化抽象的实证结论。
->   - **干预机制** EEF 联合“有效性教育研究所”（[[Institute for Effective Education]], IEE）在全英格兰分批遴选数十所高绩效学校设立区域研究学校网络。该网络由经受严格循证培训的本地一线骨干教师兼任“实证大使（Evidence Champions）”，代替外部科研人员直接介入；通过建立校际合作共同体，面向周边数百所薄弱校提供基于证据的阶梯式专业发展（CPD）、同侪进校诊断与长效实施陪伴，畅通了循证方案从中央平台向地方学校落地的实施路径。
+>   - **干预机制** EEF 联合“有效性教育研究所”（[[Institute for Effective Education]], IEE）在全英格兰分批遴选数十所高绩效学校设立[[Area Studies|区域研究]]学校网络。该网络由经受严格循证培训的本地一线骨干教师兼任“实证大使（Evidence Champions）”，代替外部科研人员直接介入；通过建立校际合作共同体，面向周边数百所薄弱校提供基于证据的阶梯式专业发展（[[Continuing Professional Development|CPD]]）、同侪进校诊断与长效实施陪伴，畅通了循证方案从中央平台向地方学校落地的实施路径。
 > - **EEF 助教（[[Teaching Assistant|Teaching Assistants]], TAs）循证配置指南的区域规模化推广（Maxwell et al., 2019; Sibieta & Sianesi, 2019）**
 >   - **背景与痛点** 英格兰中小学每年投入巨额公共经费雇佣逾 38 万名助教，但实证研究证实常规配置下助教往往被消极用作学困生的“低成本隔离看护者”，导致接受助教辅导越多的学生学业进步反而越慢。
 >   - **干预机制** EEF 提炼出 7 项核心[[Recommendations for Practice\|实践建议]]，在发布指南报告之外，还在南约克郡、西约克郡等地区启动大规模区域动员活动。中介团队联合地方教育局与示范学校，深入重塑学校排课机制、保障主辅教师课前协同备课时间、推行阶梯支架式提问教学（[[Scaffolding]]）及经过验证的结构化小班干预方案，并配套开展跨区域因果评估，推动助教资源实现结构性优化。
@@ -371,7 +376,7 @@ sources:
 > |---|---|---|
 > | **外部接纳环境** | 外部是否存在接纳中介机构工作的制度化基础设施？中介机构与该基础设施是何种关系？ | 脱离现实闭门编写指南，漠视一线学校根本缺乏消化证据的时间与机制条件。 |
 > | **全系统统筹归属** | 究竟由谁负责为中介工作打造良好的接纳性环境？谁负责统筹整个证据生态与外部大系统？ | 治理权责真空，政府部门与中介组织相互推卸系统协调责任。 |
-> | **政学互动关系** | 证据生态内行动者与外部权力主体（如中央政府部门）的关系质量如何？ | 陷入完全依附沦为政策合理化包装工具，或彻底疏离导致循证建议沦为废纸。 |
+> | **政学互动关系** | 证据生态内行动者与外部权力主体（如中央政府部门）的关系质量如何？ | 陷入完全依附沦为政策合理化包装工具，或彻底[[Alienation\|疏离]]导致循证建议沦为废纸。 |
 
 ---
 
@@ -383,7 +388,7 @@ sources:
 向潜在使用者发布研究成果摘要是支持用户参与和决策的传统默认进路（Davies, Powell, & Nutley, 2015）。然而来自关于研究应用的研究的大量经验证据表明，单纯传播研究发现与实际利用之间没有任何必然联系（Langer, Tripney, & Gough, 2016）：
 
 > [!case] 实证案例：EEF [[Literacy Octopus\|识字八爪鱼试验]]多臂 [[Randomised Controlled Trials\|RCT]] 裁决单向传播的无效性（Lord et al., 2017, p. 152）
-> 英国教育捐赠基金会（EEF）针对向小学教师传播实证识字教学成果，资助开展了大规模[[Multi-Arm Trial\|多臂随机对照试验]]（Multi-armed RCT，代号“识字八爪鱼” Literacy Octopus Trial），该试验由英国全国教育研究基金会（National Foundation for Educational Research, NFER；Lord, Rabiasz, & Styles, 2017）独立实施，构成全球知识传播领域最具代表性的因果检验标杆：
+> 英国教育捐赠基金会（EEF）针对向小学教师传播实证识字教学成果，资助开展了大规模[[Multi-Arm Trial\|多臂随机对照试验]]（Multi-armed RCT，代号“识字八爪鱼” Literacy Octopus Trial），该试验由[[National Foundation for Educational Research|英国全国教育研究基金会]]（National Foundation for Educational Research, NFER；Lord, Rabiasz, & Styles, 2017）独立实施，构成全球知识传播领域最具代表性的因果检验标杆：
 > - **试验规模与样本覆盖**
 >   试验覆盖全英格兰 800 余所公立小学，直接涉及数千名五年级与六年级语文教师及数万名学童，旨在严格检验各种被动与轻量级知识传播手段对课堂教学与学生学业的真实因果影响。
 > - **多臂干预设计与多元传播样态测试**

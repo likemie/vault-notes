@@ -7,7 +7,7 @@ title: "Argument_Ross_Morrison_2021_ECNUROE"
 argument_key: "Argument_Ross_Morrison_2021_ECNUROE"
 argument_display_title: "Achieving better educational practices through research evidence: A critical analysis and case illustration of benefits and challenges"
 argument_kind: "journal-article"
-argument_related_count: 68
+argument_related_count: 67
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -35,14 +35,13 @@ related_concepts:
   - "[[Logic Model]]"
   - "[[Evidence-Based Education]]"
   - "[[Technology Infusion]]"
-  - "[[Formative Assessment]]"
   - "[[Evidence Standards]]"
   - "[[Academic Achievement]]"
   - "[[Research Utilization]]"
   - "[[Construct]]"
+  - "[[Formative Assessment]]"
   - "[[Literature Review]]"
   - "[[Educational Evidence Clearinghouses]]"
-  - "[[College and Career Readiness]]"
   - "[[Scientifically Based Research]]"
   - "[[Personalized Learning]]"
   - "[[Operationalization]]"
@@ -122,7 +121,7 @@ updated: 2026-12-07
 > 教育项目有效性证据的生成与使用同时受研究设计属性（时效性、严谨性、[[Quasi-Experimental Designs|反事实可行性]]、实施质量与测量指标）及复杂教育系统中关键利益相关者的意识形态、优先事项与[[Absorptive Capacity|组织吸收能力]]塑造。正式证据审查须补充实施要求、成本、情境特征与用户经验等决策信息，外部评价者亦须超越常规实验执行，通过共建[[Logic Model|逻辑模型]]、提供阶段性形成性反馈与方法沟通来支撑改革的实施质量与长期存续。
 
 > [!concept-lens] 阅读透镜
-> - **对象** 美国联邦[[Evidence-Based Education|循证教育]]政策下的正式证据审查机制，以及马里兰州巴尔的摩郡公立学校（Baltimore County Public Schools, BCPS）全学区[[Technology Infusion|技术整合]]项目师生共赴未来（[[Students and Teachers Accessing Tomorrow]], STAT）五年纵向[[Formative Assessment|形成性评价]]案例。
+> - **对象** 美国联邦[[Evidence-Based Education|循证教育]]政策下的正式证据审查机制，以及马里兰州巴尔的摩郡公立学校（Baltimore County Public Schools, BCPS）全学区[[Technology Infusion|技术整合]]项目师生共赴未来（[[Students and Teachers Accessing Tomorrow]], STAT）五年纵向形成性评价案例。
 > - **张力** 正式[[Evidence Standards|证据标准]]将有效窄化为严格实验中的统计显著[[Academic Achievement|学业成就]]增益，而学区实践者在真实采购与治理中急需实施要求、成本、用户满意度、本地适配性及多元非认知目标的综合信息。
 > - **贡献** 将教育[[Research Utilization|证据使用]]障碍从单一方法学严谨度推进至复杂组织系统内的解释学与治理问题，为正式证据清算平台的内容改革与外部评价者的非传统角色提供了可操作路径。
 
@@ -137,7 +136,7 @@ updated: 2026-12-07
 > | **[[Logic Model\|逻辑模型]]**<br>Logic Model | 将改革投入、即时课堂变化、中期学生参与及长期学业成就组织为双向反馈结构，用于对齐多元利益相关者对不同实施阶段预期成果的共识。 |
 
 > [!warrant]- 理论如何支撑论证
-> 循证教育框架确立了以严格研究筛选项目的规范前提；复杂教育系统视角揭示了该前提在多目标、多行动者学区组织中遭遇的非线性约束与解释分歧；逻辑模型与吸收能力则共同解释了多源形成性评价何以在缺乏纯净因果证明的条件下依然促进改革实施质量与基层存续。
+> 循证教育框架确立了以严格研究筛选项目的规范前提；复杂教育系统视角揭示了该前提在多目标、多行动者学区组织中遭遇的非线性约束与解释分歧；逻辑模型与吸收能力则共同解释了多源[[Formative Assessment|形成性评价]]何以在缺乏纯净因果证明的条件下依然促进改革实施质量与基层存续。
 
 ---
 
@@ -147,7 +146,7 @@ updated: 2026-12-07
 > | **文献批评综述**<br>[[Literature Review\|Literature Review]] | 系统梳理美国联邦证据问责政策演进、[[Educational Evidence Clearinghouses\|教育证据清算中心]]的审查盲点及学区采购者的证据偏好研究，剖析制约正式证据使用的研究属性与组织因素。 |
 > | **纵向多源形成性评价案例**<br>[[Formative Program Evaluation\|Formative Program Evaluation]] | 以 BCPS 全学区 STAT 技术整合项目为说明性案例，依托双向反馈[[Logic Model\|逻辑模型]]，在 2014–2015 至 2018–2019 五个学年内持续追踪项目投入、实施过程与阶段性产出。 |
 > | **主客观混合数据收集**<br>[[Questionnaire\|Survey]], [[Focus Group\|Focus Group]] & [[Classroom Observation\|Observation]] | 综合运用 [[STAT Teacher Program Survey]] 年度教师问卷、学生与一线教师焦点小组、校长与 STAT 教练电话访谈，以及 [[Observation of Active Student Instruction in Schools of the 21st Century]] 课堂观察规程，交叉采集感知与课堂行为证据。 |
-> | **描述性学业趋势与行为追踪**<br>Descriptive Trend Analysis | 收集灯塔学校与非灯塔学校的出勤及停学行为数据，以及马里兰州[[College and Career Readiness\|大学与职业准备]]评估联盟测验（Partnership for Assessment of Readiness for College and Careers, PARCC）阅读与数学分类熟练度比例，在灯塔学校、学区其他学校与州内可比学区间开展描述性趋势对比。 |
+> | **描述性学业趋势与行为追踪**<br>Descriptive Trend Analysis | 收集灯塔学校与非灯塔学校的出勤及停学行为数据，以及马里兰州大学与职业准备评估联盟测验（Partnership for Assessment of Readiness for College and Careers, PARCC）阅读与数学分类熟练度比例，在灯塔学校、学区其他学校与州内可比学区间开展描述性趋势对比。 |
 
 > [!sample-panel]- 样本与材料快照
 > | 样本层面 | 构成 |
