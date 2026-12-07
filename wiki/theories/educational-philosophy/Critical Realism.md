@@ -5,7 +5,7 @@ aliases:
 summary: "罗伊·巴斯卡（Roy Bhaskar）创立的科学哲学与社会科学方法论框架。主张实在界、实际界与经验界的分层本体论，将因果关系确立为开放系统中潜在因果机制的激活或阻断；在教育研究与政策分析中，既用于解构循证教育与随机对照试验的均值黑箱，又通过“解释性批判”穿透表层修辞、揭示教育作为大国地缘博弈与意识形态推进工具的深层因果机制。"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 61
+theory_related_count: 62
 theory_related_level: 6
 theory_related_stars: "💎💎"
 theory_related_color: "#fef3c7"
@@ -37,6 +37,7 @@ related_concepts:
   - "[[Cultural Capital]]"
   - "[[Interaction Effect]]"
   - "[[Class Size]]"
+  - "[[Student Attitude]]"
   - "[[Teaching Assistant]]"
   - "[[People-to-People Connectivity]]"
   - "[[National Rejuvenation Narrative]]"
@@ -87,7 +88,7 @@ related_arguments:
 confidence: high
 status: draft
 created: '2026-05-01'
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---
@@ -120,7 +121,7 @@ updated: 2026-11-19
 
 ---
 
-> [!entry-map] 关键构件
+> [!theory-constructs] 关键概念与理论构件
 >
 > | 构件 | 类型 | 在理论中的功能 |
 > |:-----|:-----|:--------------|
@@ -145,7 +146,7 @@ updated: 2026-11-19
 > 一项经过[[Randomised Controlled Trials|随机对照试验]]验证的“结构化阅读辅导法”，在师资充裕、生源稳定的 A 校取得了显著进展，但在[[Class Size|班额]]过大、生源流动频繁且存在严重校园霸凌的 B 校实施时却彻底失效。平均数法则无法解释这种落差，唯有辨识情境如何阻断了教学干预的深层因果机制，方能洞察成败根源。
 
 > [!theory-proposition] 命题三｜社会结构拥有超越个体意志的[[Emergence|涌现]]因果力并制约主体能动实践
-> 批判实在论确立了结构与能动性的双重实在性。社会结构由历史积淀的客观制度关系构成，先于特定个体的进入而存在，拥有自身独特的结构因果力（如阶级壁垒、管理科层、语言权力）；虽然结构必须依赖个体行动者的日常实践才能得以维系或再生产，但结构绝不能被还原为个体心理态度或行为的简单算术加总。行动者始终在既定结构脉络中展开权衡与推理。[[Argument_Wrigley_2018_BERJ|(Wrigley, 2018, p. 15)]]
+> 批判实在论确立了结构与能动性的双重实在性。社会结构由历史积淀的客观制度关系构成，先于特定个体的进入而存在，拥有自身独特的结构因果力（如阶级壁垒、管理科层、语言权力）；虽然结构必须依赖个体行动者的日常实践才能得以维系或再生产，但结构绝不能被还原为个体心理[[Student Attitude|态度]]或行为的简单算术加总。行动者始终在既定结构脉络中展开权衡与推理。[[Argument_Wrigley_2018_BERJ|(Wrigley, 2018, p. 15)]]
 
 > [!example|notitle]
 > 学校管理层解雇[[Teaching Assistant|教学助理]]（TA）往往依据“TA 辅助下学生成绩无显著提升”的粗糙统计报告；然而深入分析揭示，真正制约效果的是学校未设立集体备课时间、并系统性将薄弱学生排斥给无正式编制人员的层级管理结构。是管理结构的涌现力量阻碍了教学成效，而非辅助人员个人的工作能力缺陷。

@@ -9,10 +9,10 @@ aliases:
 summary: "主张心理学与学习科学应聚焦于可观察、可测量的外显行为及其与环境刺激的函数关系，通过强化排程、程序化教学与矫正性反馈控制行为习得，构成了当代实证主义技术理性教学工程与输入—输出评价体系的深层心理学源流"
 type: theory
 theory_field: "learning-science-cognitive-science"
-theory_related_count: 58
-theory_related_level: 5
-theory_related_stars: "💎⭐⭐"
-theory_related_color: "#ffedd5"
+theory_related_count: 65
+theory_related_level: 6
+theory_related_stars: "💎💎"
+theory_related_color: "#fef3c7"
 tags:
   - behaviorism
   - learning-theory
@@ -30,7 +30,9 @@ related_concepts:
   - "[[Alienation]]"
   - "[[Student Motivation]]"
   - "[[Paradigm]]"
+  - "[[Instructional Design]]"
   - "[[Feedback]]"
+  - "[[Evidence-Based Teaching]]"
   - "[[Didaktik]]"
   - "[[Competence Clash]]"
   - "[[Technical Rationality]]"
@@ -54,6 +56,9 @@ related_concepts:
   - "[[Climatic Determinism]]"
   - "[[Metacognition]]"
   - "[[Bildung]]"
+  - "[[Didactic Analysis]]"
+  - "[[Reform Pedagogy]]"
+  - "[[Analytical Stance]]"
 related_theories:
   - "[[Critical Theory]]"
   - "[[Legitimation Crisis]]"
@@ -75,8 +80,9 @@ related_persons:
   - "[[Herbert Walberg]]"
   - "[[Carl Rogers]]"
   - "[[Axel Honneth]]"
-  - "[[Charles Taylor]]"
   - "[[Jürgen Habermas]]"
+  - "[[Lev Vygotsky]]"
+  - "[[Charles Taylor]]"
 related_facts:
   - "[[PISA]]"
 related_arguments:
@@ -85,6 +91,7 @@ related_arguments:
   - "[[Argument_Jornitz_2022_Bildung_algorithmic]]"
   - "[[Argument_Terhart_2014_HolyGrail]]"
   - "[[Argument_Nielsen_2021_IRTP]]"
+  - "[[Argument_Wrigley_2019_ERE]]"
 confidence: high
 status: completed
 created: 2026-10-17
@@ -113,10 +120,10 @@ updated: 2026-12-07
 > [!dev-timeline] 理论演变历程
 > - **1913 — 华生经典行为主义创立** 确立刺激—反应（S-R）的客观观察原则，主张摒弃意识、灵魂与心理状态等无法经验测量的形而上学概念。
 > - **1938/1954 — 斯金纳确立操作性行为体系与教学机器** 提出三项偶联模型（前因刺激—反应行为—后继结果），强调正强化优于惩罚，发明初代机械式教学机器，确立自定步调学习[[Paradigm|范式]]。
-> - **1960/1962 — [[Robert Glaser|格拉泽]]开创系统教学设计工程** 罗伯特·格拉泽（[[Robert Glaser]]）与卢姆斯丹（A. A. Lumsdaine）联合主编《教学机器与程序化学习》，并提出包含教学目标、起点行为、教学程序与表现评价的四要素系统模型，将行为强化推进为工程化教学设计。[[Argument_Nielsen_2021_NordPsych|(Nielsen & Klitmøller, 2021a, p. 4)]]
+> - **1960/1962 — [[Robert Glaser|格拉泽]]开创系统[[Instructional Design|教学设计]]工程** 罗伯特·格拉泽（[[Robert Glaser]]）与卢姆斯丹（A. A. Lumsdaine）联合主编《教学机器与程序化学习》，并提出包含教学目标、起点行为、教学程序与表现评价的四要素系统模型，将行为强化推进为工程化教学设计。[[Argument_Nielsen_2021_NordPsych|(Nielsen & Klitmøller, 2021a, p. 4)]]
 > - **1963 — 格拉泽创立[[Criterion-Referenced Test|标准参照测验]]** 提出以行为表现是否达到绝对胜任标准为判准的标准参照测验（CRM），取代依据常模群体排名的相对评价，奠定现代课程标准胜任力评价基础。
 > - **1980/1982 — [[Herbert Walberg|沃尔伯格]]学派对强化技术的[[Meta-analysis|元分析]]综合** 莱萨科夫斯基与沃尔伯格（Lysakowski & Walberg, 1980, 1982）针对课堂强化与矫正性线索展开大规模一阶元分析，分别录得 $d = 1.17$ 与 $d = 0.97$ 的超高[[Effect Size|效应量]]，为行为控制技术提供了大[[Sample Size Determination|样本量]]化证据支撑。
-> - **1987/2009 — [[John Hattie|哈蒂]]将行为控制模型植入可见学习** 约翰·哈蒂（[[John Hattie]]）在 1987 年学生学习模型中明确依凭格拉泽理论，在《[[Visible Learning|可见的学习]]》中将[[Feedback|教学反馈]]狭义界定为修正偏差的后置刺激（$d = 0.73$），使行为主义控制逻辑成为循证教学评价的核心理论基石。[[Argument_Nielsen_2021_NordPsych|(Nielsen & Klitmøller, 2021a, pp. 4–5)]]
+> - **1987/2009 — [[John Hattie|哈蒂]]将行为控制模型植入可见学习** 约翰·哈蒂（[[John Hattie]]）在 1987 年学生学习模型中明确依凭格拉泽理论，在《[[Visible Learning|可见的学习]]》中将[[Feedback|教学反馈]]狭义界定为修正偏差的后置刺激（$d = 0.73$），使行为主义控制逻辑成为[[Evidence-Based Teaching|循证教学]]评价的核心理论基石。[[Argument_Nielsen_2021_NordPsych|(Nielsen & Klitmøller, 2021a, pp. 4–5)]]
 > - **2006 — 德国 [[PISA]] 改革中行为主义能力指标与[[Didaktik|欧陆教学论]]的冲突** [[Argument_Ertl_2006_ORE|Ertl (2006)]] 揭示德国在应对 PISA 冲击时外部引进以可测量行为指标为基底的能力标准与产出测评，与本土强调长周期育人陶冶、教学输入保障与师生反思对话的德意志教学论（[[Didaktik]]）及行动胜任力（Handlungskompetenz）传统爆发剧烈冲突（[[Competence Clash|胜任力冲突]]，Competence Clash），导致真实教学生成过程被推入黑箱。
 > - **2021 — [[Critical Theory|批判理论]]对行为主义[[Technical Rationality|技术理性]]的系统解构** 尼尔森与克利特默勒（[[Argument_Nielsen_2021_NordPsych|Nielsen & Klitmøller, 2021a]]）确凿证实哈蒂实证综合的思想底色属于斯金纳—格拉泽行为主义谱系与[[Technical Rationality|技术理性]]，揭示其抽离师生[[Intentionality|主体意向性]]并演化为[[Neo-Taylorism|新泰勒主义]]规训工具的机制。
 
@@ -273,20 +280,22 @@ updated: 2026-12-07
 > > 争论课程与学业标准应当以可测量的外显行为胜任力为导向，还是以复杂知识的教育价值与长周期人文陶冶（[[Bildung]]）为核心。
 > >
 > > - **行为主义产出测评导向（英美国家标准模式）** 聚焦终端考试产出与可测量行为指标，将真实的教学生成与认知互动置于黑箱之中。
-> > - **欧陆教学论与行动陶冶传统（[[Argument_Ertl_2006_ORE|Ertl, 2006]]; [[Argument_Terhart_2014_HolyGrail|Terhart, 2014, p. 21]]）** 强调教学内容的选择与教学分析、师生反思对话及自主探索空间，坚决抵制将教育降格为去情境化的外显行为指标与生产主义量化框架，批判其抑制了学生的创造性与审美体验。
+> > - **欧陆教学论与行动陶冶传统（[[Argument_Ertl_2006_ORE|Ertl, 2006]]; [[Argument_Terhart_2014_HolyGrail|Terhart, 2014, p. 21]]）** 强调教学内容的选择与[[Didactic Analysis|教学分析]]、师生反思对话及自主探索空间，坚决抵制将教育降格为去情境化的外显行为指标与生产主义量化框架，批判其抑制了学生的创造性与审美体验。
 
 > [!critique] 批评索引
-> - [[Argument_Nielsen_2021_NordPsych|Nielsen and Klitmøller (2021a)]] — 系统解构可见学习底层的斯金纳—[[Robert Glaser|格拉泽]]行为主义谱系，揭示其如何通过[[Construct|构念]]混淆拼凑虚高反馈效应，并将复杂育人实践异化为新[[Charles Taylor|泰勒]]主义控制工具。
+> - [[Argument_Nielsen_2021_NordPsych|Nielsen and Klitmøller (2021a)]] — 系统解构可见学习底层的斯金纳—[[Robert Glaser|格拉泽]]行为主义谱系，揭示其如何通过[[Construct|构念]]混淆拼凑虚高反馈效应，并将复杂育人实践异化为[[Neo-Taylorism|新泰勒主义]]控制工具。
 > - [[Argument_Nielsen_2021_IRTP|Nielsen and Klitmøller (2021b)]] — 运用[[Jürgen Habermas|哈贝马斯]]生活世界理论与舍恩技术理性批判，指出行为主义教育心理学将充满意向性的鲜活师生客体化为因果[[Variable|变量]]，充当官僚系统应对[[Legitimation Crisis|合法化危机]]的技术掩体。
 > - [[Argument_Jornitz_2022_Bildung_algorithmic|Jornitz and Klinge (2022)]] — 批判当代算法教学与[[Gamification|游戏化]]教育平台对斯金纳操作反射排程的机械复活，揭示其以行为规训替代内在教养（[[Bildung]]）的异化风险。
 > - [[Argument_Ertl_2006_ORE|Ertl (2006)]] — 批判德国引进的英美行为主义能力测度标准片面紧盯终端考试产出，揭示其与德意志欧陆教学论（Didaktik）和全人教化（Bildung）传统的不可调和性。
-> - [[Argument_Terhart_2014_HolyGrail|Terhart (2014)]] — 结合德语区改革教学论（Reformpädagogik）与教学论传统，批判以可见学习为代表的行为主义与生产主义教学量化框架，指出其排斥了非认知育人维度并抑制了学生的自主创造空间（pp. 20–21）。
+> - [[Argument_Terhart_2014_HolyGrail|Terhart (2014)]] — 结合德语区改革教学论（[[Reform Pedagogy|Reformpädagogik]]）与教学论传统，批判以可见学习为代表的行为主义与生产主义教学量化框架，指出其排斥了非认知育人维度并抑制了学生的自主创造空间（pp. 20–21）。
+> - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 批判巴甫洛夫与斯金纳行为主义将圈养动物学习等同于自由人类学习，以机械奖惩取代[[Lev Vygotsky|维果茨基]]式语言与文化工具中介并导致[[Alienation|异化]]学习（p. 118）。
 
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Terhart_2014_HolyGrail|Terhart (2014)]] — 提炼欧陆经验界对行为主义与生产主义教学量化框架的批判立场，指出高频测试与外显指令教学抑制了学生的自主探索与审美体验空间（pp. 20–21）。
+> - [[Argument_Terhart_2014_HolyGrail|Terhart (2014)]] — 提炼欧陆经验界对行为主义与生产主义教学量化框架的[[Analytical Stance|批判立场]]，指出高频测试与外显指令教学抑制了学生的自主探索与审美体验空间（pp. 20–21）。
 > - [[Argument_Nielsen_2021_NordPsych|Nielsen and Klitmøller (2021a)]] — 追溯当代实证教学评价自 Skinner 到 Glaser 再到 Hattie 的理论传承链，以[[Technical Rationality|技术理性]]解构行为控制逻辑与反馈[[Meta-analysis|元分析]]的数据失真。
 > - [[Argument_Nielsen_2021_IRTP|Nielsen and Klitmøller (2021b)]] — 剖析行为主义心理学工程如何放逐师生[[Intentionality|主体意向性]]与生活世界价值，服务于官僚机构的技术治理。
 > - [[Argument_Jornitz_2022_Bildung_algorithmic|Jornitz and Klinge (2022)]] — 考察算法教育与数字化学习平台如何复活[[B. F. Skinner|斯金纳]]操作条件反射，指出其以行为控制消解深层理解的教学弊端。
 > - [[Argument_Ertl_2006_ORE|Ertl (2006)]] — 剖析德国 PISA 冲击后外部引进的能力测试行为主义取向对德意志本土欧陆教学论（Didaktik）和全人教化（Bildung）传统的系统性冲击与范式冲突。
+> - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 指出行为主义以动物条件反射与机械奖惩替代文化符号中介，与[[Charles Taylor|泰勒]]制科学管理共同生产出[[Alienation|异化]]学习（p. 118）。
