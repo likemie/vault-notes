@@ -177,7 +177,7 @@ related_instruments: []
 confidence: high
 status: active
 created: 2026-06-13
-updated: 2026-11-25
+updated: 2026-12-07
 ---
 
 ---
@@ -232,6 +232,7 @@ updated: 2026-11-25
 > - **[[Aesthetic Truth|审美真理]]事件与命题正确性之分（Truth-Event vs. Propositional Correctness）** [[Martin Heidegger|马丁·海德格尔]]（Martin Heidegger）将艺术界定为先行敞开语义与存在视域的原初真理事件，科学仅能在此已敞开领域内追求派生的命题正确性（*Richtigkeit*）；[[Hans-Georg Gadamer|汉斯-格奥尔格·伽达默尔]]（Hans-Georg Gadamer）则批判[[Immanuel Kant|康德]]将认知狭隘化为自然科学方法论，以[[Philosophical Hermeneutics|哲学诠释学]]重建“艺术即认知”的地位。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 178, 186–190)]]
 > - **[[The Nonidentical|非同一性]]真理与客体顺应的认识论修正（Nonidentical Truth & Object-Affinity）** [[Theodor Adorno|西奥多·阿多诺]]（Theodor W. Adorno）批判唯心论概念思维强行以主体的概念同一性吞噬具体客体，将[[Kunstformen|艺术形式]]与前概念[[Mimesis|摹仿]]顺应确立为抵御概念暴力、弥补抽象思维缺陷的独特真理器官；并以此警示[[Philosophical Aesthetics|美学]]若彻底切断与认识论、形而上学和真理的关联，必将陷入日常生活感官化或绝对自律虚无的死胡同。[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 194–197, 203–205, 214–216)]]
 > - **实用主义基础素养与人文教养传统的认识论冲突（Pragmatic Competency vs. Humanist Bildung Epistemology）** [[Argument_Munch_2014_TCR|Münch (2014)]] 揭示经合组织 PISA 规制与大陆法系教育传统之间的深层认识论对立：英美实用主义认识论将有效知识窄化为即时、通用且可量化通约的基础应用技能（如说明书信息提取、情境化算术），而德国人文主义认识论则将知识确立为严密学科演绎推理（微积分、欧氏几何）与文化传统深层内化（古典文学精读）。将浅层通用技能强行奉为普世科学基准，在认识论上剥夺了本土学科深度与文化教养自决的合法性（pp. 4–7）。
+> - **表象认识论与[[Transactional Epistemology|交易认识论]]的分歧及知识缺陷（Representational vs. Transactional Epistemology）** [[Gert Biesta|格特·比斯塔]]（[[Argument_Biesta_2010_SPE|Biesta, 2010, pp. 494–496]]）指出，循证实践隐含的表象认识论（旁观者知识观）把实验介入视作对静态现实的扭曲，与其推崇的实验方法论自相矛盾；转向约翰·杜威的交易认识论后，实验知识仅记录过去行动与后果之间的关系，只能提供当下解题假设而无法担保未来确定性，由此形成结构性的知识缺陷（knowledge deficit）。
 
 > [!logic-map]- 认识论的双重视角与谱系映射
 > ```mermaid
@@ -413,6 +414,7 @@ updated: 2026-11-25
 > | [[Interpretive Paradigm]] | 概念 | 强调主观意义理解、社会建构与情境化诠释的质性认识论范式。 |
 > | [[The Nonidentical]] | 概念 | 阿多诺认识论批判中艺术形式所守护的抵抗概念同一化的真理维度。 |
 > | [[Critical Theory]] | 理论 | 致力于解构伪价值中立假象与权力控制、追求解放与正义的批判认识论框架。 |
+> | [[Transactional Epistemology]] | 理论 | 杜威实用主义知识观，把实验知识界定为过往行动与后果的关系记录，揭示循证实践的结构性知识缺陷（[[Argument_Biesta_2010_SPE\|Biesta, 2010, pp. 494–496]]）。 |
 > | [[Wilber's Four-Quadrant Epistemological Model]] | 理论 | 区分客观、主观、主体间与客体间四类认识取向及有效性诉求，用于界定实证有效性的认知边界（[[Argument_Zierer_2015_KAS\|Zierer, 2015, pp. 26–31]]）。 |
 
 ---
@@ -436,4 +438,5 @@ updated: 2026-11-25
 > - [[Argument_Brugelmann_2014_LocalPractice|Brügelmann (2014)]] — 借用课程测不准原理剖析宏观实证概览与微观教学决策之间的认识论变焦张力，否定教学方法的客体中立性，确立一线教师作为探究主体、累积性个案研究作为检验宏观推论终极试金石的实践认识论转向（pp. 40–47）。
 > - [[Argument_VonOlberg_2014_GeneralDidactics|von Olberg (2014)]] — 批判循证教学的社会技术主义科学观，主张在教师职业成长中将日常、职业与科学三类知识整合为专业知识（pp. 63–64）。
 > - [[Argument_Zierer_2015_KAS|Zierer (2015)]] — 运用威尔伯四象限认识论模型划定《可见的学习》的实证有效性边界，将好学校拓展为有效、愉悦、文化适配与功能适配四维追问（pp. 26–31）。
+> - [[Argument_Biesta_2010_SPE|Biesta (2010)]] — 对照表象认识论与杜威[[Transactional Epistemology|交易认识论]]，揭示实验方法与旁观者知识观的内在矛盾及循证教育的结构性知识缺陷（pp. 494–496）。
 

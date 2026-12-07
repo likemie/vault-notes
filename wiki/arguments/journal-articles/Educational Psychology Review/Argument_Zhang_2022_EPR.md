@@ -170,7 +170,7 @@ issuing_organization: ""
 
 > [!feature] 跨国政策趋同与争议实例
 > - **[[Australian Curriculum|澳大利亚课程]]争议** [[Australian Curriculum, Assessment and Reporting Authority|澳大利亚课程评估与报告局]]（Australian Curriculum Assessment and Reporting Authority, 2018）修订十年级课程，强调学生运用[[Scientific Method|科学探究方法]]开展调查；此后发布的各学科课程草案因过度强调探究式学习引发广泛公众争议，目前正处于修订之中。
-> - **荷兰课程改革** 荷兰近年来推行的《我们的教育 2032》（Platform Onderwijs2032, 2016）以及 curriculum.now（Coördinatiegroep curriculum.nu, 2019）两轮课程改革均将探究学习置于核心位置。
+> - **荷兰课程改革** 荷兰近年来推行的《我们的教育 2032》（[[Platform Onderwijs2032]], 2016）以及 curriculum.now（Coördinatiegroep curriculum.nu, 2019）两轮课程改革均将探究学习置于核心位置。
 > - **加拿大不列颠哥伦比亚省** 该省依据探究过程模型重构科学课程（British Columbia Ministry of Education, 2015），鼓励学生通过科学探索与调查自行提出并追问问题。
 
 > [!sub-claim] 2. 美国标准从 NSES 到 NGSS 只换了说法，照旧用调查取代讲授

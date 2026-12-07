@@ -12522,12 +12522,12 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_McKnight_2020_Discourse.md",
         "wiki/arguments/journal-articles/Educational Research/Argument_Brown_2017_EducRes.md",
-        "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md",
         "wiki/arguments/journal-articles/Leadership and Policy in Schools/Argument_Brown_Greany_2018_LPS.md",
         "wiki/arguments/journal-articles/Review of Education/Argument_Kelly_2025_ROE.md",
         "wiki/arguments/journal-articles/Studies in Philosophy and Education/Argument_Biesta_2010_SPE.md",
         "wiki/arguments/reports-policy-documents/Argument_Cowen_2015_CHESS.md",
         "wiki/concepts/educational-philosophy/Technical Rationality.md",
+        "wiki/concepts/educational-philosophy/Value-Based Education.md",
         "wiki/concepts/educational-policy-reform/Cumulative Knowledge Base.md",
         "wiki/concepts/educational-policy-reform/Evidence Standards.md",
         "wiki/concepts/educational-policy-reform/What Works Movement.md",
@@ -14390,6 +14390,14 @@
       "seen_in": [],
       "title": "Title I and Student Achievement: A Meta-Analysis of Federal Evaluation Results"
     },
+    "Borman et al., 2001": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md"
+      ],
+      "title": ""
+    },
     "Borman et al., 2003": {
       "doi": "",
       "isbn": "",
@@ -14600,6 +14608,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch10.md",
+        "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md",
         "wiki/concepts/research-methodology/Type I and Type II Errors.md"
       ],
       "title": ""
@@ -31831,6 +31840,14 @@
       ],
       "title": ""
     },
+    "Doll, 1998": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md"
+      ],
+      "title": ""
+    },
     "Dollinger & Lodge, 2020": {
       "doi": "10.1080/1360080x.2019.1663681",
       "isbn": "",
@@ -40233,6 +40250,14 @@
       "seen_in": [],
       "title": "The effects of preparation and practice homework on student achievement in tenth-grade American History"
     },
+    "Fraker & Maynard, 1987": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md"
+      ],
+      "title": ""
+    },
     "France, 1993": {
       "datasets": [
         "eef:one-to-one-tuition"
@@ -41131,6 +41156,14 @@
         "wiki/arguments/journal-articles/Studies in Philosophy and Education/Argument_Smith_2026_SPE.md",
         "wiki/persons/uk/Miranda Fricker.md",
         "wiki/theories/educational-philosophy/Formative Epistemic Injustice.md"
+      ],
+      "title": ""
+    },
+    "Friedlander & Robins, 1995": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md"
       ],
       "title": ""
     },
@@ -42375,6 +42408,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "Effect of a 20-week physical activity intervention on selective attention and academic performance in children living in disadvantaged neighborhoods  A cluster randomized control trial"
+    },
+    "Gallagher, 2002": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md"
+      ],
+      "title": ""
     },
     "Galland et al., 2015": {
       "datasets": [
@@ -53077,6 +53118,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md",
         "wiki/facts/us/Comprehensive School Reform Program.md"
       ],
       "title": ""
@@ -57466,6 +57508,14 @@
       ],
       "title": ""
     },
+    "Ioannidis et al., 2001": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md"
+      ],
+      "title": ""
+    },
     "Ioannidis et al., 2014": {
       "doi": "",
       "isbn": "",
@@ -61429,6 +61479,14 @@
       "isbn": "",
       "seen_in": [
         "wiki/persons/germany/Max Weber.md"
+      ],
+      "title": ""
+    },
+    "Kaestle, 1993": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md"
       ],
       "title": ""
     },
@@ -68930,6 +68988,14 @@
       "seen_in": [],
       "title": "Does the flipped classroom improve student learning and satisfaction? A systematic review and meta-analysis"
     },
+    "Lagemann, 2002": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md"
+      ],
+      "title": ""
+    },
     "Lai & Schildkamp, 2013": {
       "doi": "",
       "isbn": "",
@@ -71793,6 +71859,14 @@
       ],
       "title": ""
     },
+    "Levin & Levin, 1990": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md"
+      ],
+      "title": ""
+    },
     "Levin & O'Donnell, 1999": {
       "doi": "",
       "isbn": "",
@@ -73296,6 +73370,14 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/political-economy-geopolitics/Anaconda in the Chandelier.md"
+      ],
+      "title": ""
+    },
+    "Linn & Haug, 2002": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md"
       ],
       "title": ""
     },
@@ -84689,6 +84771,14 @@
       ],
       "title": ""
     },
+    "Mosteller & Boruch, 2002": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md"
+      ],
+      "title": ""
+    },
     "Mosteller et al., 1996": {
       "datasets": [
         "metax:S0669"
@@ -86463,6 +86553,14 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Humanities and Social Sciences Communications/Argument_Li_2025_HSSC.md",
         "wiki/concepts/comparative-education/PISA Literacy.md"
+      ],
+      "title": ""
+    },
+    "National Reading Panel, 1999": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md"
       ],
       "title": ""
     },
@@ -95364,7 +95462,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Zhang_2022_EPR.md"
+        "wiki/facts/netherlands/Platform Onderwijs2032.md"
       ],
       "title": "Ons Onderwijs2032: Eindadvies [Our Education2032: Final advice]"
     },
@@ -99585,6 +99683,14 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Research Policy/Argument_Schnee_1978_RP.md"
+      ],
+      "title": ""
+    },
+    "Rhine, 1981": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md"
       ],
       "title": ""
     },
@@ -109062,7 +109168,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Zhang_2022_EPR.md"
+        "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Zhang_2022_EPR.md",
+        "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md"
       ],
       "title": "Scientific Research in Education"
     },
@@ -111263,6 +111370,14 @@
       "seen_in": [],
       "title": "Effective programs in elementary mathematics: A best-evidence synthesis"
     },
+    "Slavin & Madden, 2001": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md"
+      ],
+      "title": ""
+    },
     "Slavin & Smith, 2009": {
       "doi": "",
       "isbn": "",
@@ -111502,6 +111617,14 @@
       "seen_in": [],
       "title": "Mastery learning reconsidered"
     },
+    "Slavin, 1989": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md"
+      ],
+      "title": ""
+    },
     "Slavin, 1990": {
       "datasets": [
         "metax:S0665"
@@ -111518,6 +111641,22 @@
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch17.md",
         "wiki/concepts/instruction-pedagogy/Cooperative Integrated Reading and Composition.md",
         "wiki/concepts/instruction-pedagogy/Teams-Games-Tournament.md"
+      ],
+      "title": ""
+    },
+    "Slavin, 1997": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md"
+      ],
+      "title": ""
+    },
+    "Slavin, 2003": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md"
       ],
       "title": ""
     },
@@ -112233,6 +112372,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md",
         "wiki/facts/us/National Reading Panel.md",
         "wiki/facts/us/Reading Excellence Act.md"
       ],
@@ -112947,6 +113087,14 @@
         "wiki/arguments/books/Cowen(Ed.)_2009_Springer/Argument_Beech_2009_GlobalGarden.md",
         "wiki/concepts/educational-philosophy/Technical Rationality.md",
         "wiki/facts/global/OECD.md"
+      ],
+      "title": ""
+    },
+    "Southwest Educational Research Laboratory, 2002": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md"
       ],
       "title": ""
     },
@@ -122133,9 +122281,42 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Ross_Morrison_2021_ECNUROE.md",
+        "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md",
         "wiki/facts/us/No Child Left Behind Act 2001.md"
       ],
       "title": "No Child Left Behind Act of 2001"
+    },
+    "U.S. Department of Education, 1999": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md"
+      ],
+      "title": ""
+    },
+    "U.S. Department of Education, 2002a": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md"
+      ],
+      "title": ""
+    },
+    "U.S. Department of Education, 2002b": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md"
+      ],
+      "title": ""
+    },
+    "U.S. Department of Education, 2002c": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md"
+      ],
+      "title": ""
     },
     "U.S. Department of Education’s, 2016": {
       "doi": "",
@@ -127712,7 +127893,9 @@
     "Whitehurst, 2002": {
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md"
+      ],
       "title": "Evidence-based education"
     },
     "Whitehurst, 2009": {

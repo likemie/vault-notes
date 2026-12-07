@@ -328,7 +328,7 @@ updated: 2026-12-07
 > **[[Ontology|本体论]]错位与实践中介约束维度** 该类命题立足[[Critical Realism|批判实在论]]与教育哲学，论证教育实践具有情境依赖、主体反思与价值规范特征，揭示实验平均效应在向微观异质课堂外推时面临的深层[[Epistemology|认识论]]障碍。
 
 > [!claim] [[Gert Biesta|格特·比斯塔]]（Gert Biesta）
-> **证据本位教育的三重内在缺陷解构** 证据本位运动将教育简化为手段目的技术装置，在哲学上面临三重根本缺陷：在[[Theory of Knowledge|知识论]]上混淆了历史记录与未来处方（知识缺陷）；在本体论上忽视了教育是开放的、非线性的符号交往系统，无法实现物理实验般的封闭控制（效力缺陷）；在实践论上压制了关于教育终极价值与道德目的的民主追问，消解了教师的专业[[Phronesis|实践智慧]]（应用缺陷）。[[Argument_Biesta_2010_SPE|(Biesta, 2010, pp. 496–500)]]
+> **证据本位教育的三重结构性缺陷与价值优先** 证据本位实践在三个维度面临结构性缺陷：在认识论上依托表象认识论却推崇介入式实验，转向杜威[[Transactional Epistemology|交易认识论]]后可见实验知识只能说明过去什么有效、无法产出未来行动规则（知识缺陷）；在本体论上套用封闭决定论的机械因果观，忽视教育属于开放递归符号系统、课堂秩序源于政治性的[[Complexity Reduction|复杂性化简]]（效力缺陷）；在实践论上沿用知识直接应用叙事，遮蔽了[[Latour's Metrology|拉图尔计量学]]所揭示的外部改造与网络纳入工作（应用缺陷）。由于教育是由目的框定的实践且手段与目的具有内在联系，价值优先于证据并构成教育实践的存在条件。[[Argument_Biesta_2010_SPE|(Biesta, 2010, pp. 494–501)]]
 
 > [!claim] [[Nancy Cartwright|南希·卡特赖特]]（Nancy Cartwright）
 > **因果外推的情境支撑因素假定** 实验证据证实的是干预在特定样本和实验情境中发挥作用（It worked there），绝不自动等同于其在其他异质学校中必然有效（It will work here）。从实验室到具体学校的外推，严格受制于本地是否具备支撑因果链条运作的辅助因素，忽视本地支撑条件的机械推广必然导致政策失败。[[Argument_Cowen_2015_CHESS|(Cowen et al., 2015, pp. 40–41)]]
@@ -381,7 +381,7 @@ updated: 2026-12-07
 > - **2002年 — 美国设立 [[What Works Clearinghouse|WWC]] 与支持者纲领系统确立** [[United States Department of Education|美国教育部]]创建有效工作清算所（What Works [[Educational Evidence Clearinghouses|Clearinghouse]], WWC）；怀特赫斯特（Whitehurst）推动因果研究全面转向[[Random Assignment|随机分配]]设计；斯拉文（[[Argument_Slavin_2002_ER|Slavin, 2002]]）发表 [[American Educational Research Association|AERA]] 纲领性演讲，奠定 EBE 政策支持阵营的完整理论体系。
 > - **2007年 — OECD 强化什么有效议程与 Biesta 哲学批判发轫** OECD 发布《教育中的证据》力推以 RCT 作为最佳因果识别工具；比斯塔（[[Gert Biesta]]）发表文章《为什么什么有效行不通》，首次提出 EBE 的民主缺陷概念。
 > - **2009年 — 德意志各州教育行政纳入循证监测** 德国在 [[PISA]] 震荡后逐步将外部督导、全州统一测试（[[Vergleichsarbeiten|VERA]]）与循证监测纳入日常行政常规（[[Argument_Dedering_2009_EERJ|Dedering, 2009]]）；[[EU|欧盟]] [[Education and Training 2020|ET 2020]] 将进展监测确立为政策基础。
-> - **2010年 — Biesta 三重缺陷理论确立与 WWC 纳入 [[Single-Case Design|SCD]] 标准** 比斯塔发表专著章节，正式确立知识、效力与应用三重[[Deficit Framing|缺陷框架]]；WWC 发布单一个案设计（SCD）试点标准，将其确立为 RCT 之外的第二类实验因果证据。
+> - **2010年 — Biesta 三重缺陷理论确立与 WWC 纳入 [[Single-Case Design|SCD]] 标准** 比斯塔在 *Studies in Philosophy and Education* 发表专题研究，正式确立知识、效力与应用三重缺陷框架并提出[[Value-Based Education|价值本位教育]]替代方案（[[Argument_Biesta_2010_SPE|Biesta, 2010, pp. 491–503]]）；WWC 发布单一个案设计（SCD）试点标准，将其确立为 RCT 之外的第二类实验因果证据。
 > - **2011年 — 宏大二阶综合崛起、Terhart [[Epistemology|认识论]]解构与英国 [[Education Endowment Foundation|EEF]] 建立** [[John Hattie|约翰·哈蒂]]（John Hattie）出版《[[Visible Learning|可见的学习]]》掀起全球[[Meta-meta-analysis|二阶元分析]]热潮；[[Ewald Terhart|特哈特]]（[[Argument_Terhart_2011_JCS|Terhart, 2011]]）发表长篇书评，从[[Didaktik|欧陆教学论]]、福柯权力论与科学哲学认识论诊断 EBE 陷入[[Stability vs. Variability Dilemma|稳定性与变异性假说]]双重困境；英国设立教育捐赠基金会（EEF），推出 [[Pupil Premium]] 与《[[EEF Teaching and Learning Toolkit|教学与学习工具包]]》。
 > - **2013年 — 英国 [[What Works Network]] 建立与草根运动收编** 英国建立跨部门 What Works Network；[[ResearchED]] 草根教师循证交流运动兴起并迅速被官方政策[[Discourse|话语]]收编背书。
 > - **2014年 — 循证医学三维模型反思与个案试金石界定** 汉斯·布吕格尔曼（[[Argument_Brugelmann_2014_LocalPractice|Brügelmann, 2014]]）指出教育循证窄化了循证医学经典三维平衡模型，强调宏观统计均值因巨大方差无法替代微观临床专长与个体价值，论证一线教师在本土课堂开展的累积性个案检验与反思性实验才是检验宏观推论的最终试金石。

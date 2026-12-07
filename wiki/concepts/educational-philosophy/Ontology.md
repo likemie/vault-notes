@@ -63,7 +63,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-13
-updated: 2026-12-03
+updated: 2026-12-07
 ---
 
 ---
@@ -108,6 +108,7 @@ updated: 2026-12-03
 > - **大写背景的关系性本体论（Relational Ontology of Context）** 比较教育与政策知识社会学确立背景不仅是包含政策实施的外部容器或给定的物理地理疆域（小写 context），更是由政策行动者、知识[[Evidence Network|证据网络]]与跨国流动[[Discourse|话语]]相互装配并纠缠生成的动态社会实在（大写 Context；Volmari et al., 2025）。
 > - **审美判断的本体论悬空与主体化（Ontological Subjectivization of Beauty）** [[Immanuel Kant|伊曼努尔·康德]]（Immanuel Kant）在《判断力批判》中未回答艺术品的本体论追问，将美定性为想象力与知性自由游戏所伴随的愉悦主观状态；所谓“美在观者眼中”在此具有本体论意义，世间并无优美客体，唯有能唤起审美愉悦回应的事物，这反过来引发了“主观快感如何区分艺术与非艺术”的理论难题。[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, pp. 39–40)]]
 > - **艺术体验先于物性本体论与存在增量（Art-First Ontology & Increase of Being）** 针对实体—偶性、感性杂多与质料—形式三类传统物性学说无法区分事物与艺术品的困境，[[Martin Heidegger|马丁·海德格尔]]（Martin Heidegger）逆转提问次序，主张人须经由艺术作品才能认识器具性与物性；[[Hans-Georg Gadamer|汉斯-格奥尔格·伽达默尔]]（Hans-Georg Gadamer）则以“游戏”和存在增量（increase of true existence）反转[[Plato|柏拉图]]对艺术的本体论贬低。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 175–178, 190–192)]]
+> - **机械论本体论与教育开放递归符号系统（Mechanistic vs. Social Ontology）** [[Gert Biesta|格特·比斯塔]]（[[Argument_Biesta_2010_SPE|Biesta, 2010, pp. 496–498]]）指出，循证教育围绕“什么有效”所预设的封闭决定论机械因果观在人类互动领域属于例外；教育系统在结构上属于开放、递归且依赖意义诠释的符号系统，干预与效果之间至多存在非线性概率联系（效力缺陷），而学校秩序源于作为政治行为的[[Complexity Reduction|复杂性化简]]。
 
 > [!logic-map]- 本体论假设的光谱展开与方法论映射
 > ```mermaid
@@ -236,4 +237,5 @@ updated: 2026-12-03
 > - [[Argument_Chou_Demiryol_2024_HE|Chou and Demiryol (2024)]] — 引入源自古代中国哲学的“天下”概念构建开放空间本体论，超越主权国家领土二元对立，为解释跨国高等教育枢纽与知识[[Network Governance|网络治理]]提供全新的本体论支撑（pp. 1703–1705）。
 > - [[Argument_Volmari_2025_CE|Volmari et al. (2025)]] — 确立比较教育中关系性大写背景（Context）的生成本体论，揭示背景是由政策行动者、知识证据网络与跨国流动话语相互装配与纠缠而生成的动态实在（pp. 531, 542–544）。
 > - [[Argument_Hammermeister_2002_Cambridge_Ch02|Hammermeister (2002)]] — 第 2 章析康德未答艺术本体论而将美主观化（pp. 39–40）；[[Argument_Hammermeister_2002_Cambridge_Ch09|第 9 章]]析海德格尔逆转本体论与美学次序及伽达默尔以游戏与存在增量重构艺术本体论（pp. 175–184, 190–192）。
+> - [[Argument_Biesta_2010_SPE|Biesta (2010)]] — 批判循证教育的机械论本体论预设，将教育界定为开放递归符号系统并揭示效力缺陷与[[Complexity Reduction|复杂性化简]]的政治属性（pp. 496–498）。
 

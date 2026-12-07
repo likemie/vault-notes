@@ -49526,6 +49526,16 @@
     "subtype": "organization"
   },
   {
+    "title": "Platform Onderwijs2032",
+    "type": "fact",
+    "path": "wiki/facts/netherlands/Platform Onderwijs2032.md",
+    "aliases": [
+      "Onderwijs2032",
+      "荷兰教育2032平台"
+    ],
+    "subtype": "organization"
+  },
+  {
     "title": "Top Institute for Evidence-Based Education Research",
     "type": "fact",
     "path": "wiki/facts/netherlands/Top Institute for Evidence-Based Education Research.md",
