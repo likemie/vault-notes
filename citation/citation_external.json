@@ -52598,6 +52598,7 @@
         "wiki/concepts/research-methodology/Counterfactual.md",
         "wiki/concepts/sociology-of-education/Interactional Expertise.md",
         "wiki/concepts/teacher-education/Teacher Knowledge Base.md",
+        "wiki/theories/educational-philosophy/Transactional Epistemology.md",
         "wiki/theories/educational-policy-reform/Research Utilization Models.md"
       ],
       "title": "Why \"what works\" won't work: Evidence-based practice and the democratic deficit in educational research"
@@ -55746,7 +55747,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md",
-        "wiki/concepts/educational-leadership-administration/Summer School.md"
+        "wiki/concepts/educational-leadership-administration/Summer School.md",
+        "wiki/methods/quantitative/Random Assignment.md"
       ],
       "title": "Randomized evaluation of a multi-year summer program: Teach Baltimore"
     },
@@ -99148,7 +99150,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md"
+        "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md",
+        "wiki/methods/quantitative/Quasi-Experimental Designs.md"
       ],
       "title": "The adequacy of comparison group designs for evaluations of employment-related programs"
     },
@@ -100706,7 +100709,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md"
+        "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md",
+        "wiki/methods/quantitative/Quasi-Experimental Designs.md"
       ],
       "title": "Evaluating program evaluations: New evidence on commonly used nonexperimental methods"
     },
@@ -128095,7 +128099,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md"
+        "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md",
+        "wiki/methods/quantitative/Quasi-Experimental Designs.md"
       ],
       "title": "Comparison of evidence of treatment effects in randomized and nonrandomized studies"
     },
@@ -151955,7 +151960,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md",
-        "wiki/concepts/learning-science-cognitive-science/Mnemonic Strategies.md"
+        "wiki/concepts/learning-science-cognitive-science/Mnemonic Strategies.md",
+        "wiki/methods/quantitative/Experimental Research.md"
       ],
       "title": "Scientific mnemonics: Methods for maximizing more than memory"
     },
@@ -164343,7 +164349,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16.md"
+        "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16.md",
+        "wiki/theories/educational-philosophy/Transactional Epistemology.md"
       ],
       "title": ""
     },
@@ -213433,6 +213440,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research/Argument_Rickinson_2022_EducRes.md",
         "wiki/arguments/journal-articles/Journal of Formative Design in Learning/Argument_Handley_2021_JFDL.md",
+        "wiki/concepts/educational-leadership-administration/Learning Organization.md",
         "wiki/concepts/educational-policy-reform/Evidence Ecosystem.md"
       ],
       "title": "Schools that learn: A fifth discipline fieldbook for educators, parents, and everyone who cares about education"
@@ -213464,7 +213472,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Formative Design in Learning/Argument_Handley_2021_JFDL.md"
+        "wiki/arguments/journal-articles/Journal of Formative Design in Learning/Argument_Handley_2021_JFDL.md",
+        "wiki/concepts/educational-leadership-administration/Learning Organization.md"
       ],
       "title": "Creating schools for the future, not the past for all students"
     },
@@ -238641,7 +238650,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Formative Design in Learning/Argument_Handley_2021_JFDL.md"
+        "wiki/arguments/journal-articles/Journal of Formative Design in Learning/Argument_Handley_2021_JFDL.md",
+        "wiki/methods/mixed/Human Performance Technology.md"
       ],
       "title": "Fundamentals of performance improvement: Optimizing results through people, process, and organizations"
     },

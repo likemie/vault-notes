@@ -93,7 +93,7 @@ issuing_organization: ""
 > [[John Hattie|约翰·哈蒂]]（John Hattie）的[[Visible Learning|可见的学习]]（Visible Learning, VL）通常被用于总结性地识别影响[[Academic Achievement|学业成就]]的关键因素。若将其六大领域中属于学校可控范围的四个维度转化为过程性的形成性观察透镜，如何借此向学校反馈学生学习状况并构建有效学习环境，同时推动研究者在设计迭代、角色自律与方法论选择上的自我反思？
 
 > [!claim] 核心主张
-> 哈蒂的[[Meta-meta-analysis|二阶元分析]]领域框架不仅可作终点评价的总结性标尺，还能[[Creativity|创造性]]地转化为质性[[Case Study|个案研究]]的形成性护目镜，使研究者与实践者在教育过程中持续检视学校运行并作出动态调整；对三轮设计迭代、研究者选手兼教练角色压抑以及[[Meta-analysis|元分析]]学理争议的回溯，构成了连接既有实证证据与未来超验[[Phenomenology|现象学]]探索的起点。
+> 哈蒂的[[Meta-meta-analysis|二阶元分析]]领域框架不仅可作终点评价的总结性标尺，还能[[Creativity|创造性]]地转化为质性[[Case Study|个案研究]]的形成性观察透镜，使研究者与实践者在教育过程中持续检视学校运行并作出动态调整；对三轮设计迭代、研究者选手兼教练角色压抑以及[[Meta-analysis|元分析]]学理争议的回溯，构成了连接既有实证证据与未来超验[[Phenomenology|现象学]]探索的起点。
 
 > [!concept-lens] 阅读透镜
 > - **对象** 美国佛罗里达州西部一所特许中学的形成性质性单案例研究（Hasting & Handley, 2019）及其背后的六维反思历程。
@@ -108,8 +108,8 @@ issuing_organization: ""
 > | 理论工具 | 解释功能 |
 > |----------|----------|
 > | **哈蒂六大影响领域**<br>[[Visible Learning]] | 将 800 余项[[Meta-analysis\|元分析]]与 138 项影响因素归入家庭、学生、学校、教师、课程与教学六大领域（Hattie, 2009），其中后四项学校可控领域被提取为[[Case Study\|案例研究]]的先验编码框架与形成性观察透镜。 |
-> | **学习型组织与第五项修炼**<br>Learning Organization | 彼得·圣吉（Peter Senge）等人主张学校应成为具备健康系统思考的学习型组织，整合共同愿景、心智模式、团队学习、自我超越与系统思考五项工具（Senge, 2012; Senge et al., 2012），将终点评价与过程性形成性调整结合起来。 |
-> | **人类绩效技术**<br>人类绩效技术（Human Performance Technology, HPT） | 范·蒂姆等人提出的绩效、差距与成因分析模型（Van Tiem et al., 2012），提供线性与迭代并行的结构化干预路径，在研究设计第一轮中被纳入[[Action Research\|行动研究]]构想。 |
+> | **学习型组织与第五项修炼**<br>[[Learning Organization]] | 彼得·圣吉（Peter Senge）等人主张学校应成为具备健康系统思考的学习型组织，整合共同愿景、心智模式、团队学习、自我超越与系统思考五项工具（Senge, 2012; Senge et al., 2012），将终点评价与过程性形成性调整结合起来。 |
+> | **人类绩效技术**<br>[[Human Performance Technology\|人类绩效技术（Human Performance Technology, HPT）]] | 范·蒂姆等人提出的绩效、差距与成因分析模型（Van Tiem et al., 2012），提供线性与迭代并行的结构化干预路径，在研究设计第一轮中被纳入[[Action Research\|行动研究]]构想。 |
 > | **校长领导力 21 项职责**<br>[[School Leadership]] | [[Robert Marzano\|罗伯特·马扎诺]]（Robert Marzano）等人基于 69 项研究与逾 650 名校长调查提炼的领导力模型（Marzano et al., 2005），在研究设计第二轮中被拟定用于识别学校管理层的最佳实践。 |
 > | **超验现象学**<br>[[Phenomenology]] | 格罗斯阐释[[Alfred Schutz\|阿尔弗雷德·舒茨]]（Alfred Schutz）的解释社会科学传统与前科学主体性（pre-scientific subjectivity）（Gros, 2017），为未来将观察者与参与者的生活经验纳入[[John Hattie\|哈蒂]]领域研究提供方法论延伸。 |
 
@@ -143,7 +143,7 @@ issuing_organization: ""
 > [!logic-map]- 核心论证逻辑链
 > ```mermaid
 > flowchart LR
->     A["教育实践盲从流行<br>(Kozol, 2005)"] --> B["水下护目镜隐喻<br>哈蒂四领域形成性转化"]
+>     A["教育实践盲从流行<br>(Kozol, 2005)"] --> B["水下泳镜隐喻<br>哈蒂四领域形成性转化"]
 >     B --> C["三轮设计迭代<br>HPT -> 双框架 -> 单案例"]
 >     C --> D["佛州特许中学实证<br>9教师+4行政/三大主题"]
 >     D --> E["角色压抑与过程反思<br>皮划艇隐喻/超验现象学"]
@@ -159,15 +159,15 @@ issuing_organization: ""
 > [!warrant]- 科佐尔批判与形成性追问的提出
 > 科佐尔（Kozol, 2005）在《国家的耻辱：美国隔离学校的复辟》（*The Shame of a Nation: The Restoration of Apartheid Schooling in America*）中尖锐指出，美国教育体制屡屡因为某项做法流行而仓促采纳，却缺乏科学实证支撑，导致在课堂、形成性设计、评价、系统乃至国家政策各层面失准。基于此，2017 年研究启动时聚焦两个核心追问：视角转换如何为学生学习提供反馈；哈蒂（Hattie, 2009）的[[Meta-analysis|元分析]]能否作为形成性透镜，用于构建高效的学习环境。
 
-> [!sub-claim] 2. 哈蒂四领域能像潜泳护目镜一样帮学校看清教学实况
-> [!example] 水下观察的四重视角与护目镜隐喻
+> [!sub-claim] 2. 哈蒂四领域能像潜泳镜一样帮学校看清教学实况
+> [!example] 水下观察的四重视角与泳镜隐喻
 > 涉水者观察水下世界存在四种截然不同的视角，唯有整合四者才能看清复杂实况：
 > - **水上俯瞰** 用肉眼或偏光镜从水面上方观察。
 > - **贴水远眺** 游泳者贴近水面时的平视视角。
 > - **水下裸眼** 在水中睁开双眼看到的模糊影像。
-> - **佩戴护目镜** 潜水时借助护目镜或面罩获得的清晰视野。
+> - **佩戴泳镜** 潜水时借助泳镜或面罩获得的清晰视野。
 >
-> 教育研究同样需要整合多重视角并投入[[Reflexivity|反思性]]循环：哈蒂（Hattie, 2009）的领域框架充当了一副形成性护目镜，过滤掉流行术语与主观臆测，让研究者与实践者在教学推进中随时自问：“目前做得怎样，还能如何改进？”
+> 教育研究同样需要整合多重视角并投入[[Reflexivity|反思性]]循环：哈蒂（Hattie, 2009）的领域框架充当了形成性观察透镜，过滤掉流行术语与主观臆测，让研究者与实践者在教学推进中随时自问：“目前做得怎样，还能如何改进？”
 
 > [!sub-claim] 3. 把总结性数据用于过程调整能让科学规程与[[Creativity|创造性]]并存
 > [!feature] 圣吉第五项修炼在形成性研究中的转化
@@ -242,7 +242,7 @@ issuing_organization: ""
 ## 主要发现
 
 > [!finding-cards] 核心发现
-> 1. **观察透镜决定研究可用性** 将[[John Hattie|哈蒂]]（Hattie, 2009）的学校可控四领域用作形成性护目镜，能够绕开流行口号，以结构化视角识别特许中学灵活性、[[Individualised Instruction|个性化教学]]与高期望文化三大核心实践。
+> 1. **观察透镜决定研究可用性** 将[[John Hattie|哈蒂]]（Hattie, 2009）的学校可控四领域用作形成性观察透镜，能够绕开流行口号，以结构化视角识别特许中学灵活性、[[Individualised Instruction|个性化教学]]与高期望文化三大核心实践。
 > 2. **既有数据不排斥[[Creativity|创造性]]转化** 总结性[[Meta-analysis|元分析]]结果同样能够与圣吉（Senge et al., 2012）的学习型组织工具结合，服务于过程性的形成性设计与一线学校动态调整。
 > 3. **项目结题只是搭好球网的开场** 如同搭好羽毛球网与球拍架只是正式开赛、开展局中战术调整的前提，单[[Case Study|案例研究]]及其多轮修订不仅是个人韧性的历练，更构成未来结合超验[[Phenomenology|现象学]]开展持续探究的起点。
 
@@ -258,8 +258,8 @@ issuing_organization: ""
 
 ## 关键引用
 
-> [!citation-card] [[John Hattie|哈蒂]]领域作为形成性观察护目镜
-> 哈蒂的[[Meta-analysis|元分析]]在研究中充当了一副形成性护目镜，帮我们看清什么才是真正的成功与良好表现；而这套领域视角也促成了研究者与一线实践者的深度协作。
+> [!citation-card] [[John Hattie|哈蒂]]领域作为形成性观察透镜
+> 哈蒂的[[Meta-analysis|元分析]]在研究中就像一副帮人看清过程实况的潜泳镜，澄清了成功与良好表现的内涵；而这套领域视角也促成了研究者与一线实践者的深度协作。
 >
 > *Hattie’s meta-analysis was used as a lens, or as (i.e., a set of formative goggles), to clarify the idea of success and performance. The lens of Hattie’s domains became a catalyst to the collaboration between this researcher and the practitioner.*
 

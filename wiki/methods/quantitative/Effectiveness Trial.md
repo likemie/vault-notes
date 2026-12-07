@@ -65,7 +65,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-15
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 ---
@@ -139,6 +139,14 @@ updated: 2026-12-06
 
 ---
 
+> [!method-limits] 方法局限
+> - **偏误来源** 多层级级联培训稀释、常态教学（BAU）高基线吸收与未依从流失容易压低意向治疗效应（[[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald & Nevill, 2021, p. 57]]）。
+> - **适用边界** 在常规学校生态中，微弱或负向干预效应可能源于实践者未能准确、完整地执行项目，而不代表项目理论无效；若证据清算中心仅报告显著性与平均效应量而略去[[Implementation Fidelity\|实施保真度]]、师资培训强度与使用剂量，将误导学校采购者的实践判断（[[Argument_Ross_Morrison_2021_ECNUROE\|Ross & Morrison, 2021, p. 112]]）。
+> - **误用风险** 将大样本实效试验的零结果简单等同于核心理论失败，或忽视效力试验与实效试验之间支持条件的巨大落差。
+> - **补救方式** 强制配套 [[Implementation and Process Evaluation\|IPE]] 过程评估并同时报告 ITT 与 CACE 估计量，透明披露实施保真度与对照生态条件。
+
+---
+
 > [!case] [[Thinking, Doing, Talking Science\|TDTS]] 科学教学试验的规模化破灭（Kitmitto et al., 2018）
 > 在英国“思考、动手、对话科学”（TDTS）项目中，[[Efficacy Trial\|效力试验]]（42 所学校）曾取得 $+3$ 个月学业进展（$d = +0.22$）；然而当资助方急剧将规模扩大至全英 205 所学校的大规模实效试验时，由于培训转为中介级联模式且对照组常态科学教学基线普遍提升，最终全样本统考[[Effect Size\|效应量]]净值归零（$d = 0.00$）。实效试验明确指出该方案在大规模推广时缺乏额外成本效益，有效阻断了数百万公共财政资金在缺乏实效保障项目上的浪费（[[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald & Nevill, 2021, p. 57]]）。
 
@@ -160,3 +168,4 @@ updated: 2026-12-06
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald and Nevill (2021)]] — 深度反思全英大规模实效试验中高频出现的效应归零现象，提出在规模化进程中统筹管理统计功效诉求与[[Implementation Fidelity\|实施保真度]]稀释的制度框架。
+> - [[Argument_Ross_Morrison_2021_ECNUROE\|Ross and Morrison (2021)]] — 指出证据审查常忽视实效试验中的实施保真度缺失，导致难以区分实践执行偏差与项目本身无效（p. 112）。

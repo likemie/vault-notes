@@ -162,8 +162,8 @@ updated: 2026-12-07
 ---
 
 > [!method-fit] 适用判断
-> - **适合使用** 适合用于评估明确的干预因果效应、验证认知与学习理论假设、测试新型数字教学软件或心理干预的净增益（[[Argument_Creswell_2022_SAGE|Creswell & Creswell, 2022, 第 8 章]]）。
-> - **谨慎使用** 在真实学校与课堂中开展研究时，因行政阻力往往难以实现完全[[Random Assignment|随机分配]]，需退而采用[[Quasi-Experimental Designs|准实验设计]]并警惕选择偏差。
+> - **适合使用** 适合用于评估明确的干预因果效应、验证认知与学习理论假设、测试新型数字教学软件或心理干预的净增益（[[Argument_Creswell_2022_SAGE|Creswell & Creswell, 2022, 第 8 章]]）；在教育改革中，面向持续整学年及以上的可复制项目开展规模化随机或严格匹配实验，能够通过小步累积推动稳步改进（[[Argument_Slavin_2002_ER|Slavin, 2002, pp. 16, 19–20]]）。
+> - **谨慎使用** 在真实学校与课堂中开展研究时，因行政阻力往往难以实现完全[[Random Assignment|随机分配]]，需按选择偏差层级区分策略：学生层面自选择几乎必须随机分配，学校或教师层面可在控制前测后以事前周密规划的严格匹配设计补充，但须摒弃事后对照与单组前后测（[[Argument_Slavin_2002_ER|Slavin, 2002, pp. 17–18]]）。
 > - **不适合使用** 不适合用于探索复杂的社会文化意义建构、宏观历史制度演进，以及因伦理限制无法人为施加伤害性操纵的议题（如贫困或心理虐待研究）。
 
 ---
@@ -172,7 +172,8 @@ updated: 2026-12-07
 > - **[[Ecological Validity|生态效度]]欠缺** 实验室高度控制的情境往往抽离了复杂的人际互动与真实社会脉络，导致实验结论在自然生态中难以完全复刻。
 > - **伦理审查与操作边界约束** 现代[[Institutional Review Board|机构审查委员会]]（IRB）对涉及人类受试者的实验设置了严格的伦理门槛，高强度的情境施压或情绪操纵受到严厉限制。
 > - **需求特征与[[Hawthorne Effect|霍桑效应]]** 受试者在感知到自己被观察与测试时，往往主动猜测实验意图并改变自然行为反应，从而污染真实[[Causality|因果推断]]。
-> - **复杂教育系统中的[[Variable|变量]]分离困境与因果交互掩盖** 真实课堂具有高度[[Open-Mindedness|开放性]]与情境嵌套性，有别于医学临床实验中可严格隔离药物 A 与药物 B 的封闭受控环境。教育干预中的核心变量（如[[Class Size|班级规模]]、教学技术、教师专业发展）具有极强的[[Interaction Effect|交互效应]]；孤立操纵单一变量的实验室思维极易在生态情境中失效，而对底层实验研究缺乏质控的粗糙[[Meta-analysis|元分析]]更会诱发严重的“垃圾进，垃圾出”（Garbage in, garbage out）政策误导。[[Argument_Snook_2009_NZJES|(Snook et al., 2009, pp. 97, 102–103)]]
+> - **短时实验室实验与整学年项目评估的鸿沟** 教育研究虽不乏面向大学生的短时、人工、理论导向实验（如记忆术短时实验；Levin & Levin, 1990），却极少对持续整学年及以上的可复制实用项目开展严格实验评估；缺乏面向政策的大规模应用评估是教育研究陷入经费低迷下降螺旋的关键症结（[[Argument_Slavin_2002_ER|Slavin, 2002, pp. 16–17]]）。
+> - **复杂教育系统中的[[Variable|变量]]分离困境与因果交互掩盖** 真实课堂具有高度开放性与情境嵌套性，有别于医学临床实验中可严格隔离药物 A 与药物 B 的封闭受控环境。教育干预中的核心变量（如[[Class Size|班级规模]]、教学技术、教师专业发展）具有极强的[[Interaction Effect|交互效应]]；孤立操纵单一变量的实验室思维极易在生态情境中失效，而对底层实验研究缺乏质控的粗糙[[Meta-analysis|元分析]]更会诱发严重的“垃圾进，垃圾出”（Garbage in, garbage out）政策误导。[[Argument_Snook_2009_NZJES|(Snook et al., 2009, pp. 97, 102–103)]]
 > - **实验证据向学区采购转化的结构性落差** 正式[[Educational Evidence Clearinghouses|教育证据清算中心]]虽以严格实验为筛选门槛，但周均使用数小时的补充性教育技术产品在常规样本规模下极难显现统计显著的成就增益；对 141 项大型教育 RCT 的汇总显示，学业成就平均[[Effect Size|效应量]]仅为 $0.06$ 个标准差且仅 23% 显著大于零（Lortie-Forgues & Inglis, 2019）。同时，仅报告内部效度与显著性的实验综述往往遗漏实施要求、成本、对照组强度与用户体验，促使学区决策者转向同伴推荐与本地试点。[[Argument_Ross_Morrison_2021_ECNUROE|(Ross & Morrison, 2021, pp. 110–113, 120–122)]]
 
 ---
@@ -184,7 +185,7 @@ updated: 2026-12-07
 > | [[Postpositivism\|后实证主义]] | 理论 | 为实验研究提供[[Objectivism\|客观主义]]、[[Determinism\|因果决定论]]与假设[[Falsification\|证伪]]的[[Epistemology\|认识论]]哲学基石。 |
 > | [[Randomised Controlled Trials\|随机对照试验]] | 方法 | 实验研究在临床医学、[[Evidence-Based Education\|循证教育]]学与公共政策评估领域的最高标准工程化落地形态。 |
 > | [[Tennessee STAR Project 1985-1989]] | 事实 | 教育史上罕见的、在全州范围内严格开展的大规模真实验研究经典标本。 |
-> | [[John Dewey]] | 人物 | 确立实验因果证据仅作为解决问题的探究假设而非行动规程的[[Pragmatic Paradigm\|实用主义]]认识论。 |
+> | [[John Dewey]] | 人物 | 确立实验因果证据作为解决问题的探究假设、区别于直接行动规程的[[Pragmatic Paradigm\|实用主义]]认识论。 |
 > | [[Quasi-Experimental Designs\|准实验设计]] | 替代方法 | 当现场研究无法满足完全[[Random Assignment\|随机分配]]时采用的替代设计，需辅以统计控制。 |
 > | [[Single-Subject Design\|单受试者设计]] | 补充方法 | 针对小样本或特殊个体的重复干预与撤销观测设计，用于行为矫正与特教评估。 |
 > | [[Deception in Research\|研究中的欺骗]] | 辅助技术 | 实验研究中用于控制需求特征、揭示人类深层真实心理反应的重要掩饰手段。 |
@@ -197,6 +198,7 @@ updated: 2026-12-07
 > - [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch12|Karp & Zamiska (2025, Ch. 12, pp. 130–136)]] — 深入反思 1950 年代[[Asch Conformity Experiment|阿施从众实验]]与 1960 年代[[Stanley Milgram|米尔格拉姆]]权威服从实验如何运用严密控制与实验欺骗揭示从众本能与[[Banality of Evil|平庸之恶]]。
 > - [[Argument_Creswell_2022_SAGE|Creswell & Creswell (2022, 第 8 章)]] — 系统阐述实验研究的[[Variable|变量]]操纵、[[Random Assignment|随机分配]]、[[Factorial Design|因子设计]]模型、效度威胁与统计分析指南。
 > - [[Argument_Snook_2009_NZJES|Snook et al. (2009, pp. 99–104)]] — 结合田纳西 STAR 项目与 Smith and Glass (1980) 经典对照实验[[Meta-analysis|元分析]]，系统审查量化实验研究在教育政策转化中的[[Epistemology|认识论]]边界，揭示变量[[Interaction Effect|交互效应]]与底层实验质控对因果推论的决定性制约。
+> - [[Argument_Slavin_2002_ER|Slavin (2002, pp. 16–20)]] — 剖析短时实验室实验与整学年可复制项目评估的鸿沟，按选择偏差层级界定随机实验与严格匹配实验分工，论证每年大规模实验的小步累积改进路径。
 > - [[Argument_Ross_Morrison_2021_ECNUROE|Ross and Morrison (2021, pp. 110–113, 120–122)]] — 剖析严格实验证据难以转化为学区采购实践的原因，指出补充性教育技术的检出力困境、大型教育 RCT 微弱平均效应及实施成本信息缺口。
 
 

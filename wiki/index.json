@@ -4646,6 +4646,14 @@
     ]
   },
   {
+    "title": "Learning Organization",
+    "type": "concept",
+    "path": "wiki/concepts/educational-leadership-administration/Learning Organization.md",
+    "aliases": [
+      "学习型组织"
+    ]
+  },
+  {
     "title": "Magnet Schools",
     "type": "concept",
     "path": "wiki/concepts/educational-leadership-administration/Magnet Schools.md",
@@ -28203,6 +28211,15 @@
     "path": "wiki/methods/mixed/Gating Procedure.md",
     "aliases": [
       "闸门程序"
+    ]
+  },
+  {
+    "title": "Human Performance Technology",
+    "type": "method",
+    "path": "wiki/methods/mixed/Human Performance Technology.md",
+    "aliases": [
+      "人类绩效技术",
+      "HPT"
     ]
   },
   {
@@ -55611,7 +55628,8 @@
     "type": "fact",
     "path": "wiki/facts/us/Students and Teachers Accessing Tomorrow.md",
     "aliases": [
-      "STAT"
+      "STAT",
+      "师生共赴未来"
     ],
     "subtype": "policy"
   },

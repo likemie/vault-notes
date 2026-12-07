@@ -209,6 +209,8 @@ created: 2026-06-14
 updated: 2026-12-07
 ---
 
+---
+
 > [!def] Randomised Controlled Trials
 > 随机对照试验（Randomised Controlled Trials, RCT）是一种[[Experimental Research|实验设计]]方法，通过将参与者[[Random Assignment|随机分配]]到干预组和对照组，隔离和控制自[[Variable|变量]]，操纵一个[[Independent Variable|自变量]]观察其是否对结果产生差异，同时保持其他变量不变。如果操纵该自变量导致结果变化，则该变化可归因于该自变量——它成为原因（[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch04|Cohen et al., 2011, pp. 78, 81]]）。在[[Evidence-Based Education|证据本位教育]]中，RCT 被倡导为教育研究的黄金标准。该方法是从药物试验和医学其他领域直接借鉴至教育领域的（[[Argument_Wrigley_2019_ERE|Wrigley & McCusker, 2019, pp. 110, 114]]）。
 
@@ -219,23 +221,23 @@ updated: 2026-12-07
 > - **输出形式** 标准化[[Effect Size|效应量]]估计、[[Statistical Significance|统计显著性]]检验结果、干预-对照比较。
 
 > [!dev-timeline] 历史演进与建制化历程
-> - **1904–1980s — 起源与医学确立** 从流行病学随机分组萌芽到阿司匹林心脏病试验，医学循证试验的确立推动了[[Causality|因果推断]]规范化，为教育评估奠定[[Meta-analysis|元分析]]与效应量统计基础。
+> - **1904–1980s — 起源与医学确立** 从流行病学随机分组萌芽到阿司匹林心脏病试验，医学循证试验的确立推动了[[Causality|因果推断]]规范化，为教育评估确立[[Meta-analysis|元分析]]与效应量统计基础。
 >
 >   *医学循证经验推动因果推断规范化与元分析计量基础的确立。*
 >
 >   - 1904 — [[Karl Pearson|卡尔·皮尔逊]]（Karl Pearson）在伤寒疫苗分析中提出隔位接种试验方案，预见了 RCT 的随机化发展方向（[[Argument_Higgins_2016_ROE|Higgins, 2016, p. 33]]）。
 >   - 1940s–1960s — 英国医学界通过阿司匹林预防心肌梗死等试验确立大规模受控试验标准，推动了[[Meta-analysis|元分析]]技术的兴起。
->   - 1980s — Richard Peto 推广[[Fixed-Effect Model|固定效应模型]]；Larry Hedges（1983）倡导[[Random-Effects Model|随机效应模型]]与小样本偏差校正，奠定元分析方法学基石（[[Argument_Higgins_2016_ROE|Higgins, 2016, pp. 38–39]]）。
+>   - 1980s — Richard Peto 推广[[Fixed-Effect Model|固定效应模型]]；Larry Hedges（1983）倡导[[Random-Effects Model|随机效应模型]]与小样本偏差校正，确立元分析方法学基石（[[Argument_Higgins_2016_ROE|Higgins, 2016, pp. 38–39]]）。
 >
 > - **1983–2002 — 教育领域的兴起与黄金期** 教育实证研究全面引入受控实验设计，大规模实地政策试验与[[Educational Evidence Clearinghouses|证据清算中心]]的成立将 RCT 推至证据金字塔顶端。
 >
->   *大规模政策试验展开与清算所评级制度化奠定黄金标准地位。*
+>   *大规模政策试验展开与清算所评级制度化确立黄金标准地位。*
 >
 >   - 1983 — 教育心理学经验期刊中近半数实证研究采用随机分配实验（[[Argument_Brady_2023_EPR|Brady et al., 2023, pp. 6–7]]）。
 >   - 1985–1989 — 田纳西星级[[Class Size|班级规模]]实验（[[Tennessee STAR Project 1985-1989]]）实施，成为全美教育干预因果评估的里程碑。
 >   - 2000 — 教育经验文章中[[Intervention Research|干预研究]]占比达 40%，受控实验仍占据核心主导地位。
 >   - 2001 — [[United States Congress|美国国会]]通过《不让一个孩子掉队法》（[[No Child Left Behind Act 2001|NCLB]]），成文法全文 110 次提及“[[Scientifically Based Research|科学本位研究]]”，明确写入“优先青睐随机分配实验”，以财政拨款机制强推 RCT 门槛（[[Argument_Eisenhart_Towne_2003_ER|Eisenhart & Towne, 2003, p. 34]]）。
->   - 2002 — 联邦教育部成立有效教育清算所（[[What Works Clearinghouse|WWC]]）并由 [[Office of Educational Research and Improvement|OERI]] 拨付 1850 万美元初始合同，以医学[[Clinical Trial|临床试验]]为原型启动审查；[[United States Department of Education|美国教育部]] 2002–2007 战略规划要求至 2004 年 75% 的因果资助必须采用随机设计，且 [[Institute of Education Sciences|IES]] 在 2002 财年资助的因果项目 100% 采用随机实验（[[Argument_Eisenhart_Towne_2003_ER|Eisenhart & Towne, 2003, pp. 34–35]]）。
+>   - 2002 — 联邦教育部成立有效教育清算所（[[What Works Clearinghouse|WWC]]）并由 [[Office of Educational Research and Improvement|OERI]] 拨付 1850 万美元初始合同，以医学[[Clinical Trial|临床试验]]为原型启动审查；[[United States Department of Education|美国教育部]] 2002–2007 战略规划要求至 2004 年 75% 的因果资助必须采用随机设计（当时不足 5%），且 [[Institute of Education Sciences|IES]] 在 2002 财年资助的因果项目 100% 采用随机实验（[[Argument_Eisenhart_Towne_2003_ER|Eisenhart & Towne, 2003, pp. 34–35]]；[[Argument_Slavin_2002_ER|Slavin, 2002, p. 16]]）。同年，[[Argument_Slavin_2002_ER|Slavin (2002)]] 以约翰斯·霍普金斯大学四项随机实验（含 [[Success for All|人人成功]] 60 校免费供给与校内学段对照设计、以及学前、课后辅导和暑期学校三项延迟处理对照组试验）论证学校现场 RCT 的实操可行性，同时主张短期优先以 RCT 挽回教育研究声誉、长期维持 RCT 与严格匹配实验的混合配置（[[Argument_Slavin_2002_ER|Slavin, 2002, pp. 17–18]]）。
 >   - 2002–2003 — 国会通过《[[Education Sciences Reform Act 2002|教育科学改革法]]》（ESRA 2002），在[[National Research Council|国家研究委员会]]（NRC）科学原则报告与[[Richard J. Shavelson|理查德·沙维尔森]]（Richard J. Shavelson）等学者质证推动下，打破对单一 RCT 的立法预设，确立非随机设计亦可合法检验因果主张；随后 WWC 根据 47 条公众评议修正初版 [[Study Design and Implementation Assessment Device|Study DIAD]]，将[[Regression Discontinuity Design|断点回归]]与准实验列为独立审查模块（[[Argument_Eisenhart_Towne_2003_ER|Eisenhart & Towne, 2003, pp. 34–36]]）。
 >   - 2007 — Dynarski et al. 完成 [[Institute of Education Sciences|IES]] 资助的全美大规模教育软件 RCT，揭示整体零显著差异与强烈的情境[[Heterogeneity|异质性]]（班级规模、师生比与教师整合能力），有力破除实验净效应可脱离情境普遍复制的迷思（[[Argument_Serpell_2020_EducPsychol|Serpell, 2020, p. 42]]）。
 >   - 2009–2010 — [[Argument_Snook_2009_NZJES|Snook et al. (2009)]] 与 [[Argument_Hattie_2010_NZJES|Hattie (2010)]] 围绕田纳西 STAR 等黄金标准 RCT 证据与[[Meta-meta-analysis|二阶元分析]]汇总的张力展开论战，探讨初级因果试验在宏观政策证据池中被稀释的方法论机制与教学适配边界。
@@ -246,7 +248,7 @@ updated: 2026-12-07
 >
 >   - 2011 — 英国[[Education Endowment Foundation|教育捐赠基金会]]（EEF）成立，累计资助超 200 项涉及百万学生的大规模试验，通过翻倍[[Effective Sample Size|有效样本量]]显著提升统计功效（[[Argument_Edovald_Nevill_2021_ECNUROE|Edovald & Nevill, 2021, p. 50]]）。
 >   - 2018 — 《[[Foundations for Evidence-Based Policymaking Act of 2018|2018年循证决策基础法案]]》颁布，推动循证标准从对孤立 RCT 的机械崇拜拓展至跨部门微观行政数据开放共享与综合数据治理（[[Argument_Serpell_2020_EducPsychol|Serpell, 2020, pp. 42–43]]）。
->   - 2018 — 雷纳·卡特尔（[[Rainer Kattel]]）与[[Mariana Mazzucato|玛丽安娜·马祖卡托]]（Mariana Mazzucato）指出，公共部门在推进第三代使命导向政策（应对气候与老龄化等[[Wicked Problem|复杂社会难题]]）时，开始吸纳 RCT 与敏捷原型试验，但强调必须超越传统[[New Public Management|新公共管理]]（NPM）静态的“支持并测量”成本效益合规，将试验嵌入动态赋能的[[Lead-and-Learn Paradigm|引领与学习范式]]中（[[Argument_Kattel_Mazzucato_2018_ICC|Kattel & Mazzucato, 2018, pp. 796–798]]）。
+>   - 2018 — 雷纳·卡特尔（[[Rainer Kattel]]）与[[Mariana Mazzucato|玛丽安娜·马祖卡托]]（Mariana Mazzucato）指出，公共部门在推进第三代使命导向政策（应对气候与老龄化等[[Wicked Problem|复杂社会难题]]）时，开始吸纳 RCT 与敏捷原型试验，但强调必须超越传统[[New Public Management|新公共管理]]（NPM）静态的“支持并测量”成本效益合规，将试验嵌入动态支持的[[Lead-and-Learn Paradigm|引领与学习范式]]中（[[Argument_Kattel_Mazzucato_2018_ICC|Kattel & Mazzucato, 2018, pp. 796–798]]）。
 >   - 2019 — Lortie-Forgues and Inglis (2019) 元再分析 141 项英美大规模教育 RCT（涵盖 122 万学生），揭示其平均效应量仅为 0.06 SD 且[[Confidence Interval|置信区间]]宽达 0.30 SD，引发试验信息量与“效力向实效效应衰减”的大讨论（[[Argument_Edovald_Nevill_2021_ECNUROE|Edovald & Nevill, 2021, pp. 56–57]]）。
 >   - 2020 — 经验期刊中随机实验比例进一步回落至 20%，[[Paradigm|研究范式]]呈现方法多元化（[[Argument_Brady_2023_EPR|Brady et al., 2023, p. 8]]）。
 >   - 2020 — Serpell 批判将 RCT 奉为宏观政策唯一金标准的制度性脱节，指出十年前置实验周期导致研究在出炉时即已技术过时，并结合劳登布什（Stephen Raudenbush, 2015）论证孤立因果效应无法指导宏观系统性治理（[[Argument_Serpell_2020_EducPsychol|Serpell, 2020, pp. 41–42]]）。
@@ -274,7 +276,7 @@ updated: 2026-12-07
 > [!method-position] [[Epistemology\|认识论]]与方法定位
 > - **知识观** RCT 隐含[[Empiricism\|经验主义]]和[[Positivism\|实证主义]]认识论：假设通过人为创造封闭系统（稳定干预以外的所有[[Variable\|变量]]），可以隔离单一干预的因果效应。这一假设在教育等开放系统中受到[[Critical Realism\|批判实在论]]的挑战——多重因果力量在开放系统中同时作用（相互矛盾或加强），人造封闭条件无法忠实反映真实教育情境中的[[Causal Processes\|因果过程]]（[[Argument_Wrigley_2019_ERE\|Wrigley & McCusker, 2019, pp. 112–115]]）。
 > - **研究者角色** [[Random Assignment\|随机分配]]和变量控制旨在消除潜在混杂并追求客观中立，但其实验操作本身涉及对受试者的严格控制与变量操纵——“研究者是国王或女王，参与者是臣民”([[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch04\|Cohen et al., 2011, p. 78]])。
-> - **有效性标准** [[Internal Validity\|内部效度]]优先（通过随机分配消除混淆），但[[External Validity\|外部效度]]常被牺牲。[[Argument_Wiliam_2019_ERE\|Wiliam (2019, p. 9)]] 从效度理论角度补充：继承 Lee Cronbach (1971) 和 Samuel Messick (1989)，效度是推论的属性而非实验或测试的属性——即使是设计良好的 RCT，其推论的效度也取决于排除替代解释的能力，而这种能力随着新证据的[[Emergence\|涌现]]而持续演变。
+> - **有效性标准** [[Internal Validity|内部效度]]优先（通过随机分配消除混淆），但[[External Validity|外部效度]]常被牺牲。[[Argument_Wiliam_2019_ERE|Wiliam (2019, p. 9)]] 从效度理论角度补充：继承 Lee Cronbach (1971) 和 Samuel Messick (1989)，效度属于推论的属性，独立于实验或测试工具本身；即使是设计良好的 RCT，其推论的效度也取决于排除替代解释的能力，而这种能力随着新证据的[[Emergence|涌现]]而持续演变。
 > - **不声称回答的问题** RCT 只能告诉我们"在已被测试的条件下已测试过的干预的效果"（[[Argument_Wiliam_2019_ERE\|Wiliam, 2019, p. 7]]），不能直接回答干预为什么有效、如何在其他情境中起作用、或未来是否仍然有效；亦无法直接回答宏观系统性治理与组织权力联动命题——如劳登布什（Stephen Raudenbush, 2015）指出，即使精细实验给出了特定因果答案，但若依据[[Learning Gain\|增值评价]]直接赋权学区辞退教师，是否会摧毁校长的治校权威？孤立因果效应无法涵盖宏观政策的治理连带反应（[[Argument_Serpell_2020_EducPsychol\|Serpell, 2020, p. 42]]）。
 
 > [!method-stack] 方法层级
@@ -329,21 +331,21 @@ updated: 2026-12-07
 > [!method-stack] [[Cluster Randomized Trials\|集群随机试验]]（CRT）与精度改进
 > CRT 已成为教育 RCT 的标准实践，因为干预通常在班级或学校层面实施。Spybrook, Shi and Kelcey (2016) 比较了美国国家教育研究中心（National Center for Education Research，NCER）资助的早期 CRT 与近期 CRT，发现精度有所提高的证据（[[Argument_Pampaka_2016_IJRME\|Pampaka et al., 2016, p. 233]]）。精度通过最小可检测[[Effect Size\|效应量]]（Minimum Detectable Effect Size，MDES）衡量——指在给定统计功效下可检测的最小效应量。该研究同时提供了两级和三级 CRT 的 MDES 计算公式，拓展了相关方法论工具。
 
-> [!method-stack] 部分嵌套 RCT 与[[Intent-to-Treat Analysis\|意向治疗分析]]（ITT）
-> Schweig and Pane (2016) 关注部分嵌套 RCT——一个实验臂为集群、另一实验臂为非集群的设计。核心问题是**非合规（non-[[Strategic Compliance|compliance]]）**。当存在非合规时，传统[[Hierarchical Linear Model\|多水平模型]]不再估计纯粹的处理效应，转为提供 ITT 估计——反映干预可获得性而非实际接受的效果。这对政策有重要意义，因为政策制定者通常只控制干预的可获得性而非其接受（[[Argument_Pampaka_2016_IJRME\|Pampaka et al., 2016, p. 233]]）。
+> [!method-stack] 部分嵌套 RCT 与[[Intent-to-Treat Analysis|意向治疗分析]]（ITT）
+> Schweig and Pane (2016) 关注部分嵌套 RCT（一个实验臂为集群、另一实验臂为非集群的设计）。核心问题是**非合规（non-[[Strategic Compliance|compliance]]）**。当存在非合规时，传统[[Hierarchical Linear Model|多水平模型]]不再估计纯粹的处理效应，转为提供 ITT 估计，用以反映干预可获得性的效果。这对政策有重要意义，因为政策制定者通常只控制干预的可获得性，难以强制决定实际接受程度（[[Argument_Pampaka_2016_IJRME|Pampaka et al., 2016, p. 233]]）。
 
-> [!method-stack] [[School Choice\|学校选择]]与[[Teacher Choices\|教师选择]]：突破传统 RCT 适用瓶颈的新设计
-> 大规模学校水平[[Random Assignment\|随机化]]在回答一线关切的实践问题时存在局限（[[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald & Nevill, 2021, pp. 54–56]]）：
-> - **学校选择（[[Researching School Choices]]）** 某些学校层面的根本决策无法获得学校的随机分配配合（例如混合能力分组对比分层教学因学校拒斥而招募流产，高中推迟上课时间试验亦因组织排课冲突而失败；Roy et al., 2014；Robinson, 2016）。[[Education Endowment Foundation\|EEF]] 开辟“学校选择”资助渠道，放弃硬性随机化，转而利用教育系统现存的自然变异，依托严格的[[Quasi-Experimental Designs\|准实验设计]]（QED）评估学校组织决策的因果效应，同时保持[[Preregistration\|预注册]]透明度。
-> - **教师选择（Teacher Choices）** 一线教师的核心关切多为日常微观教学决策（如[[Homework\|作业]]是全班讲评还是逐本精批、电话家访能否改善课堂行为、最有效的全班朗读组织形式等），而非外部商业化包装项目。针对此类问题，EEF 探索小样本、短周期的敏捷设计，采用被试内设计（within-participant designs）和近端测量（proximal outcomes），大幅压缩试验周期与学校动员成本。
+> [!method-stack] [[School Choice|学校选择]]与[[Teacher Choices|教师选择]]：突破传统 RCT 适用瓶颈的新设计
+> 大规模学校水平[[Random Assignment|随机化]]在回答一线关切的实践问题时存在局限（[[Argument_Edovald_Nevill_2021_ECNUROE|Edovald & Nevill, 2021, pp. 54–56]]）：
+> - **学校选择（[[Researching School Choices]]）** 某些学校层面的根本决策无法获得学校的随机分配配合（例如混合能力分组对比分层教学因学校拒斥而招募流产，高中推迟上课时间试验亦因组织排课冲突而失败；Roy et al., 2014；Robinson, 2016）。[[Education Endowment Foundation|EEF]] 开辟“学校选择”资助渠道，放弃硬性随机化，转而利用教育系统现存的自然变异，依托严格的[[Quasi-Experimental Designs|准实验设计]]（QED）评估学校组织决策的因果效应，同时保持[[Preregistration|预注册]]透明度。
+> - **教师选择（Teacher Choices）** 一线教师的核心关切多为日常微观教学决策（如[[Homework|作业]]是全班讲评还是逐本精批、电话家访能否改善课堂行为、最有效的全班朗读组织形式等），有别于外部商业化包装项目。针对此类问题，EEF 探索小样本、短周期的敏捷设计，采用被试内设计（within-participant designs）和近端测量（proximal outcomes），大幅压缩试验周期与学校动员成本。
 
-> [!tension] [[Efficacy Trial\|效力试验]]向[[Effectiveness Trial\|实效试验]]的规模化[[Fade-out Effect\|效应衰减]]（Efficacy to Effectiveness Drop）
-> 追求更高统计功效而盲目扩大试验[[Sample Size Determination\|样本量]]，常与高保真度实施产生直接冲突（[[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald & Nevill, 2021, p. 57]]；Nevill, 2019b）：
-> - **小规模效力试验（Efficacy Trials）** 样本量较小，干预提供者能够提供密集的人力指导、密切跟进与严格监控，[[Implementation Fidelity\|实施保真度]]极高，易在理想条件下产生积极的因果效应（例如 Hanley et al., 2015 的国际象棋试验）。
-> - **大规模实效试验（Effectiveness Trials）** 当项目在数百所学校规模化推广时，培训模式被迫稀释，外部监督减退，不同学校的[[Business as Usual\|常态教学]]（business as usual）存在强烈的[[Heterogeneity\|异质性]]高基线，导致在效力阶段显著的干预在实效阶段无法被成功复制（如 Kitmitto et al., 2018 针对象棋的实效评估未见显著提升）。大规模推广需要建立梯次递进的扩展试点机制（Scale-up Pilots）。
+> [!tension] [[Efficacy Trial|效力试验]]向[[Effectiveness Trial|实效试验]]的规模化[[Fade-out Effect|效应衰减]]（Efficacy to Effectiveness Drop）
+> 追求更高统计功效而盲目扩大试验[[Sample Size Determination|样本量]]，常与高保真度实施产生直接冲突（[[Argument_Edovald_Nevill_2021_ECNUROE|Edovald & Nevill, 2021, p. 57]]；Nevill, 2019b）：
+> - **小规模效力试验（Efficacy Trials）** 样本量较小，干预提供者能够提供密集的人力指导、密切跟进与严格监控，[[Implementation Fidelity|实施保真度]]极高，易在理想条件下产生积极的因果效应（例如 Hanley et al., 2015 的国际象棋试验）。
+> - **大规模实效试验（Effectiveness Trials）** 当项目在数百所学校规模化推广时，培训模式被迫稀释，外部监督减退，不同学校的[[Business as Usual|常态教学]]（business as usual）存在强烈的[[Heterogeneity|异质性]]高基线，导致在效力阶段显著的干预在实效阶段无法被成功复制（如 Kitmitto et al., 2018 针对象棋的实效评估未见显著提升）。大规模推广需要建立梯次递进的扩展试点机制（Scale-up Pilots）。
 
-> [!contrast-table] 黑箱 RCT vs [[Mechanism Experiments\|机制实验]]
-> [[Argument_Peterson_2016_IJRME\|Peterson (2016)]] 区分了 RCT 在教育中的两种设计取向。**黑箱 RCT（[[Black Box RCTs]]）** 仅输出效应量估计，不提供关于干预如何、为什么或在什么条件下产生效果的信息——它将教师视为"向学生受试者成功交付项目设计的管道"（p. 301）。**机制实验（Mechanism Experiments）** 测试可迁移的特定因果机制而非完整项目包，核心创新是鼓励设计（Imai, Tingley, & Yamamoto, 2013）：受试者被随机分配接受"鼓励"以采取更高值的中介[[Variable\|变量]]，从而隔离特定机制的独立因果贡献（[[Argument_Peterson_2016_IJRME\|Peterson, 2016, p. 304]]）。
+> [!contrast-table] 黑箱 RCT vs [[Mechanism Experiments|机制实验]]
+> [[Argument_Peterson_2016_IJRME|Peterson (2016)]] 区分了 RCT 在教育中的两种设计取向。**黑箱 RCT（[[Black Box RCTs]]）** 仅输出效应量估计，不提供关于干预如何、为什么或在什么条件下产生效果的信息，将教师视为“向学生受试者成功交付项目设计的管道”（p. 301）。**机制实验（Mechanism Experiments）** 专门测试可迁移的特定因果机制，有别于打包测试完整项目，其核心创新是鼓励设计（Imai, Tingley, & Yamamoto, 2013）：受试者被随机分配接受“鼓励”以采取更高值的中介[[Variable|变量]]，从而隔离特定机制的独立因果贡献（[[Argument_Peterson_2016_IJRME|Peterson, 2016, p. 304]]）。
 >
 > | 比较维度 | 黑箱 RCT | 机制实验 |
 > |:---|:---|:---|
@@ -358,7 +360,7 @@ updated: 2026-12-07
 ---
 
 > [!method-fit] 适用判断
-> - **适合使用** 评估界定清晰、可标准化交付的教学干预、课程包、技术辅助工具或结构化辅导的因果效能（如面向阅读障碍儿童、按统一标准全国推行的窄域标准化阅读辅导方案；[[Argument_Pant_2014_VisibleEvidence\|Pant, 2014, pp. 144–145]]）；当[[Research Ethics\|研究伦理]]允许[[Random Assignment\|随机分配]]、[[Sample Size Determination\|样本量]]足以保证统计功效（MDES）、且能在班级或学校层面控制干预污染时（[[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald & Nevill, 2021, pp. 54–56]]; [[Argument_Kraft_2023_ER\|Kraft, 2023, p. 185]]）。
+> - **适合使用** 评估界定清晰、可标准化交付的教学干预、课程包、技术辅助工具或结构化辅导的因果效能（如面向阅读障碍儿童、按统一标准全国推行的窄域标准化阅读辅导方案；[[Argument_Pant_2014_VisibleEvidence|Pant, 2014, pp. 144–145]]）；尤其在课后辅导、暑期学校、资优教育等存在严重学生个体自选择偏差的项目中，从符合条件的候选池实施随机分配几乎没有替代方案，借助免费供给与延迟处理对照组可有效克服招募阻力（[[Argument_Slavin_2002_ER|Slavin, 2002, pp. 17–18]]）；当[[Research Ethics|研究伦理]]允许[[Random Assignment|随机分配]]、[[Sample Size Determination|样本量]]足以保证统计功效（MDES）、且能在班级或学校层面控制干预污染时（[[Argument_Edovald_Nevill_2021_ECNUROE|Edovald & Nevill, 2021, pp. 54–56]]; [[Argument_Kraft_2023_ER|Kraft, 2023, p. 185]]）。
 > - **谨慎使用** 复杂组织变革或系统性政策评估（如学区重组、教师编制改革、高中排课作息调整），极易遭遇学校拒斥导致招募流产或高流失率；存在强同伴互动与溢出效应的微观课堂（违背 [[Stable Unit Treatment Value Assumption\|SUTVA]] 假设）；从高度受控的小规模[[Efficacy Trial\|效力试验]]向[[Business as Usual\|常态教学]]推广的大规模[[Effectiveness Trial\|实效试验]]阶段（需防范[[Effect Size\|效应量]]断崖式衰减与[[Implementation Fidelity\|实施保真度]]稀释）（[[Argument_Berk_2011_EvalRev\|Berk, 2011, p. 195]]; [[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald & Nevill, 2021, p. 57]]; [[Argument_Ginsberg_2024_EducPolicy\|Ginsberg et al., 2024, pp. 11–13]]）。
 > - **不适合使用** 探索性理论建构、深层意义诠释与质性文化生态研究；涉及剥夺基础受教育权益或已知救济措施的伦理禁区；宏观历史变迁、制度演化与政治经济结构性制约分析（如财政紧缩、种族隔离制度演变），将此类系统性问题强行降维为微观隔离[[Variable\|变量]]的 RCT 会造成严重的[[Epistemology\|认识论]]屏蔽（[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01\|Cohen et al., 2011, pp. 28–30]]; [[Argument_Steiner-Khamsi_2024_CE\|Steiner-Khamsi, Martens, et al., 2024, p. 548]]）。
 
@@ -402,7 +404,7 @@ updated: 2026-12-07
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
 > | [[Three Generations of Mission-Oriented Policy]] | 理论 | 将试验与敏捷原型定位为第三代使命导向政策应对重大社会挑战的核心治理工具。 |
-> | [[Lead-and-Learn Paradigm]] | 概念 | 指导公共部门将实验评估从[[New Public Management\|新公共管理]]的静态合规转向动态赋能与反思学习的管理[[Paradigm\|范式]]。 |
+> | [[Lead-and-Learn Paradigm]] | 概念 | 指导公共部门将实验评估从[[New Public Management\|新公共管理]]的静态合规转向动态支持与反思学习的管理[[Paradigm\|范式]]。 |
 > | [[Critical Realism]] | 理论 | 提供对 RCT 经验主义假设的最系统哲学批判：强调开放系统、[[Emergence\|涌现]]性与深层因果机制。 |
 > | [[Complexity Theory]] | 理论 | 从非线性、涌现、整体协同和自组织角度根本性质疑 RCT 封闭系统与控制[[Variable\|变量]]假设。 |
 > | [[Critique of Randomized Controlled Trials]] | 概念 | 系统批判 RCT 黄金标准的神话，涵盖[[Ontology\|本体论]]解构、效度困境与政策异化。 |
@@ -442,7 +444,8 @@ updated: 2026-12-07
 > - [[Argument_Snook_2009_NZJES|Snook et al. (2009)]] — 详尽剖析田纳西 STAR 实验作为大样本师生双重随机对照试验在揭示特定学段强因果效应上的方法学权威性，批判[[Meta-meta-analysis|二阶元分析]]将优质 RCT 与弱设计混杂合并导致因果证据稀释的宏观治理困境。
 > - [[Argument_Hattie_2010_NZJES|Hattie (2010)]] — 辨析受控实验干预（如[[Class Size|班级规模]]缩减）与真实教学法调适的关系，论证孤立的物理条件随机化若缺乏教学实践协同则难以在宏观系统层面达成理想的成本效益。
 > - [[Argument_Legrand_2012_PolStud|Legrand (2012)]] — 考察英国新工党如何将以[[Random Assignment|随机分配]]为代表的美式量化评估规程成套引入“新政”福利改革，在[[Employment Retention and Advancement|就业留任与晋升]]（Employment Retention and Advancement, ERA）示范项目中实施大规模受控试验并由美方机构跨国落地。
-> - [[Argument_Wang_Barabasi_2021_Cambridge_Unit11|Wang & Barabási (2021)]] — 探讨科学学中利用随机对照试验检验学术合作成因（如哈佛医学院研讨会面对面交流将合作概率提升 75%）的因果推断范式，同时指出微观干[[Pilot Testing|预实验]]在确定性与外部效度之间的内在张力（pp. 248–251）。
+> - [[Argument_Slavin_2002_ER|Slavin (2002)]] — 按学生层面与学校/教师层面选择偏差界定 RCT 不可替代性，以四项约翰斯·霍普金斯大学随机实验展示免费供给与延迟处理对照组的可行路径，并论证应用 RCT 拉动全领域科研资助的上升螺旋（pp. 16–20）。
+> - [[Argument_Wang_Barabasi_2021_Cambridge_Unit11|Wang & Barabási (2021)]] — 探讨科学学中利用随机对照试验检验学术合作成因（如哈佛医学院研讨会面对面交流将合作概率提升 75%）的因果推断范式，同时指出微观干预实验在确定性与外部效度之间的内在张力（pp. 248–251）。
 > - [[Argument_Liu_2023_NHB|Liu et al. (2023)]] — 评述科学学中通过实验室受控实验与实地随机对照试验检验机制假说的研究范式（如双盲简历实验检验性别偏误、物理空间随机匹配检验面对面交流对跨学科合作的因果促进），论证微观因果实验对确立科学学因果链条的关键价值（pp. 341–350）。
 > - [[Argument_Pant_2014_VisibleEvidence|Pant (2014)]] — 援引 [[Argument_Berliner_2002_ER|Berliner (2002)]] 三重复杂性界分生物医学 RCT 疗效验证与教育情境，指出严格仅纳 RCT 的因果证实仅适用于极少数窄域标准化项目（如阅读障碍阅读辅导），绝大多数教育改革须依托调节探索（pp. 135–136, 144–145）。
 > - [[Argument_Zhang_2022_EPR|L. Zhang et al. (2022)]] — 批评科学教育标准系统排斥 RCT 证据，澄清其只能脱离课堂或无法处理交互作用的误解，并界分 RCT 确立因果与情境实施检验的互补职责。

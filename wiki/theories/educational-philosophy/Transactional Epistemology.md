@@ -2,19 +2,19 @@
 title: Transactional Epistemology
 aliases:
   - 交互认识论
-summary: "Dewey 的知识观：实验产生的知识是关于过去行动与后果关系的记录，提供可能性而非确定性"
+summary: "杜威的实用主义知识观：实验产生的知识是认知者介入世界后关于过去行动与后果关系的记录，仅能提供可能性与工作假设，不能提供未来的确定性或行动指令。"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 23
+theory_related_count: 25
 theory_related_level: 2
 theory_related_stars: "⭐⭐"
 theory_related_color: "#e0e7ff"
 tags:
-- transactional-epistemology
-- dewey
-- pragmatism
-- epistemology
-- paradigm/pragmatist
+  - transactional-epistemology
+  - dewey
+  - pragmatism
+  - epistemology
+  - paradigm/pragmatist
 related_concepts:
   - "[[Epistemology]]"
   - "[[Peer Assessment]]"
@@ -23,6 +23,7 @@ related_concepts:
   - "[[Academic Achievement]]"
   - "[[Problem Solving]]"
   - "[[Objectivism]]"
+  - "[[Subjectivism]]"
   - "[[Evidence-Based Education]]"
   - "[[Deficit Framing]]"
   - "[[Paradigm]]"
@@ -40,80 +41,123 @@ related_methods:
   - "[[Mixed Methods Research]]"
 related_persons:
   - "[[John Dewey]]"
+  - "[[Gert Biesta]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Biesta_2010_SPE]]"
   - "[[Argument_Slavin_2019_EducPsychol]]"
-confidence: medium
-status: draft
-created: '2026-05-01'
-updated: 2026-10-30
+confidence: high
+status: active
+created: "2026-05-01"
+updated: 2026-12-07
 ---
 
-> [!info] 核心主张
-> 交易[[Epistemology\|认识论]]（Transactional Epistemology）是 [[John Dewey]] 提出的知识观，主旨是：知识不是对外部静态现实的"准确再现"（旁观者知识观），而是在我们与世界的**互动与介入**中产生的、关于**行动与后果关系**的理解。
+---
+
+> [!theory-position] 理论定位
+> - **解释对象** 科学知识的性质、实验介入在求知中的认知角色，以及实证研究证据与教育实践行动之间的关系。
+> - **理论问题** 回应西方哲学将知识视为外部静态现实准确再现的“旁观者知识观”（spectator view of knowledge），解释若实验必然改变被观察对象，科学知识究竟如何成立及其时间与效力边界。
+> - **理论类型** [[Pragmatic Paradigm|实用主义]][[Epistemology|认识论]]与教育科学哲学框架。
+> - **知识位置** 由[[John Dewey|约翰·杜威]]（John Dewey）创立，在定位上既超脱传统[[Objectivism|客观主义]]（因认知者参与知识生产），也超脱[[Subjectivism|主观主义]]（因知识源于与现实的真实交互）；在当代教育哲学中经[[Gert Biesta|格特·比斯塔]]（Gert Biesta）发展为剖析[[Evidence-Based Education|证据本位教育]]“知识缺陷”的核心理论支柱。[[Argument_Biesta_2010_SPE|(Biesta, 2010, pp. 493–495)]]
+
+> [!claim] 核心判断
+> 知识是对我们与世界互动和介入过程中产生的“行动与后果关系”的理解。实验获得的知识只记录过去行动与后果的关联，提供“有依据的断言”（warranted assertions）与当下[[Problem Solving|问题解决]]的假设，使实践行动更明智，却无法担保未来确定性或发布行动指令。[[Argument_Biesta_2010_SPE|(Biesta, 2010, pp. 494–495)]]
+
+> [!citation-card] 杜威论实验知识作为行动与后果的关系记录
+> 如果我们在理解知识是什么以及如何获取知识时认真对待实验，就必须放弃旁观者知识观，转而承认通过实验获得的知识是关于关系的知识，更具体地说，是关于我们的行动与其后果之间关系的知识。[[Argument_Biesta_2010_SPE|(Biesta, 2010, p. 494)]]
 >
-> > "If we take experimentation seriously in our understanding of what knowledge is and how we can get it, we have to give up the spectator view of knowledge... and rather have to concede that the knowledge we can gain through experimentation is knowledge about relationships and, more specifically, about relationships between (our) actions and (their) consequences." ([[Argument_Biesta_2010_SPE\|Biesta, 2010, p. 494]])
+> *If we take experimentation seriously in our understanding of what knowledge is and how we can get it, we have to give up the spectator view of knowledge... and rather have to concede that the knowledge we can gain through experimentation is knowledge about relationships and, more specifically, about relationships between (our) actions and (their) consequences.*
 
-> [!abstract] 对比：表象[[Epistemology\|认识论]] vs. 交易认识论
-> | 维度 | 表象认识论 | 交易认识论 |
-> |------|----------|----------|
-> | 知识是什么 | 外部世界的精确反映 | 行动与后果的关系 |
-> | 认知者角色 | 旁观者 | 参与者 |
-> | 实验的角色 | 对现实的扭曲 | 认识现实的必要手段 |
-> | 知识的时间性 | 延伸到未来（确定性） | 限定于过去（可能性） |
-> | 对"什么有效"的含义 | 过去有效的未来也有效 | 过去有效的**可能**未来有效 |
+---
 
+> [!theory-origin] 提出者如何形成理论
+> - **提出者与原始文本** [[John Dewey|约翰·杜威]]在《确定性的寻求》（*The Quest for Certainty*, 1929）中系统提出交互认识论（亦译交易认识论），批评西方哲学对永恒确定性的追求。[[Argument_Biesta_2010_SPE|(Biesta, 2010, pp. 493–494)]]
+> - **原初问题** 传统认识论假定知识必须精确反映独立于观察者的静态现实，因而把实验介入视作对现实的扭曲，无法说明实验科学为何有效。
+> - **理论资源与材料** 杜威结合现代物理学进展（特别是海森堡测不准关系所揭示的“观察过程必然改变被观察对象”）与实验科学实践展开哲学重构。[[Argument_Biesta_2010_SPE|(Biesta, 2010, p. 494)]]
+> - **形成路径** 通过放弃旁观者隐喻、确立参与者知识观，杜威将实验从认识的干扰因素重新定位为获取知识的必要条件，同时将知识的有效范围严格限定于过往经验的行动-后果关系。
 
-> [!abstract] 关键推论
-> 1. **知识的结构性不完整** 因为我们通过介入来认识世界，而介入会改变世界——完整的、静态的"世界本身"永远不可知
+> [!dev-timeline] 理论版本与贡献
+> - **1929 — 原始理论提出** 杜威在 *The Quest for Certainty* 中批判“确定性追求”与旁观者知识观，确立以行动-后果关系为核心的交互认识论。
+> - **1983 — 超越客观与相对二元** Bernstein 在 *Beyond [[Objectivism]] and Relativism* 中重新阐释杜威认识论，挑战客观主义与相对主义的二元对立。
+> - **2003 — 引入教育研究方法论** Biesta 与 Burbules 在 *Pragmatism and Educational Research* 中系统阐述交易认识论对教育研究的意义。
+> - **2007–2010 — 应用于循证教育批判** [[Gert Biesta|比斯塔]]（Biesta, 2007; [[Argument_Biesta_2010_SPE|Biesta, 2010, pp. 493–495]]）将交易认识论确立为三重[[Deficit Framing|缺陷框架]]的认识论支柱，揭示循证教育隐含的表象认识论与实验方法论之间的内在矛盾。
+
+---
+
+> [!theory-constructs] 关键概念与理论构件
 >
-> > 例：教师无法通过"不介入"来了解一个班级的学习状态——一旦开始教学（介入），学生的反应就已经是在教师影响下的反应了。教师永远不会知道这个班级"本来"是什么样子，只能知道"在我的教学下"学生如何反应。（基于 Biesta, 2010, pp. 494–495 对实验介入的认识论分析）
-> 2. **确定性不可能** 交易认识论能提供"有依据的断言"（warranted assertions）而非"确定性"（certainty）
+> | 构件 | 类型 | 在理论中的功能 |
+> |:-----|:-----|:--------------|
+> | 旁观者 vs 参与者知识观 | 分类 | 区分将认知者视作外部被动观察者与主动介入世界的行动者。 |
+> | 有依据的断言（Warranted Assertions） | 概念 | 界定经严谨实验验证的过往关系记录，区别于超越情境的绝对确定性。 |
+> | [[Hypothesis\|工作假设]]（Working Hypothesis） | 机制 | 说明过往知识在当下新情境中的转化方式，用于引导探索而非机械执行。 |
+
+---
+
+> [!theory-proposition] 命题一｜实验介入是认识现实的必要条件，同时决定了静态世界本身不可完全获知
+> 在交互认识论下，我们只有通过主动介入世界才能认识世界，而介入本身会改变被观察的对象。实验因此成为获取知识的必要途径，但也正因如此，独立于一切介入的完整静态现实永远无法被旁观式地把握，知识在结构上始终处于不完整与持续生成之中。[[Argument_Biesta_2010_SPE|(Biesta, 2010, pp. 494–495)]]
+
+> [!example|notitle]
+> 教师无法通过“完全不介入”来了解一个班级的学习状态；一旦开始教学（介入），学生的反应便已经成为教师影响下的反应。教师无法得知这个班级脱离教学互动“原本”是什么样子，只能掌握“在特定教学介入下”学生如何回应。（基于 [[Argument_Biesta_2010_SPE|Biesta, 2010, pp. 494–495]] 对实验介入的分析）
+
+> [!theory-proposition] 命题二｜实验知识仅提供关于过去的“有依据的断言”，无法担保未来的确定性
+> 通过实验获得的知识本质上记录了特定条件下行动与后果曾经发生过的联系，它在认识论上构成“有依据的断言”（warranted assertions），有别于放之四海而皆准的绝对确定性（certainty）。过去有效仅证明某项做法曾经有效，而不能担保它在未来的新情境中必然继续有效。[[Argument_Biesta_2010_SPE|(Biesta, 2010, pp. 494–495)]]
+
+> [!example|notitle]
+> 一位教师去年采用[[Peer Assessment|同伴互评]]有效提升了学生的写作能力，但这只构成“有依据的断言”，说明该方法在去年的具体条件下产生过相应结果。面对今年的新学生群体，该知识无法提供确定性保证，而只能作为有待验证的[[Hypothesis|假设]]。（基于 [[Argument_Biesta_2010_SPE|Biesta, 2010, pp. 494–495]]）
+
+> [!theory-proposition] 命题三｜过往知识能够使当下行动更明智，但无法提供行动规则或指令
+> 关于过去什么有效的知识极其重要，它能够为当下的[[Problem Solving|问题解决]]提供新视角与假设，从而如杜威所言使人类行动与问题解决“更明智”（more intelligent）。然而，经实验生成的证据无法提供行动规则，更无法发布行动指令；是否采纳某项已知有效手段仍取决于实践者的价值权衡。[[Argument_Biesta_2010_SPE|(Biesta, 2010, pp. 495, 499)]]
+
+> [!example|notitle]
+> [[Argument_Biesta_2010_SPE|Biesta (2010, p. 499)]] 指出，大量研究证据表明[[Home Environment|家庭环境]]显著影响儿童[[Academic Achievement|学业成就]]，但这一知识并不指令社会将儿童带离父母身边以提升学业成绩；是否干预取决于对分离伤害与潜在收益的复杂价值权衡。
+
+---
+
+> [!theory-use] 框架入口
+> - **研究问题** 适合分析“研究证据究竟能向教育实践提供什么”、“为何实验有效不能直接推导教学指令”等[[Epistemology|认识论]]与方法论问题。
+> - **分析对象与单位** 科研话语对因果证据的宣称、政策与实践者对“什么有效”的解读方式。
+> - **需要的材料** 研究方法文献、循证政策指南、实验研究结论的实践转化话语。
+> - **解释目标** 识别研究宣称中隐含的“旁观者知识观”预设，将其还原为具情境边界的工作假设与价值审议起点。
+
+> [!theory-framework] 表象认识论与交互认识论分析对照
 >
-> > 例：一位教师去年用"[[Peer Assessment|同伴互评]]法"有效提高了学生的写作能力，但她不能因此断言该方法"确定有效"——去年有效只是提供了"有依据的断言"（warranted assertion），表明该方法在过去的情境下产生过这种关系。今年面对不同的学生群体，这一知识提供的是假设（[[Hypothesis]]），而非确定性。（基于 Biesta, 2010, pp. 494–495 关于 warranted assertions 与 certainty 的区分）
-> 3. **知识提供可能性而非规则** 知识可以使行动"更明智"（more intelligent），但不能提供行动的规则或命令
+> | 理论维度 | 表象认识论（旁观者知识观） | 交互认识论（参与者知识观） | 判读线索与边界 |
+> |:---------|:-------------------------|:-------------------------|:--------------|
+> | **知识本质** | 对独立外部现实的精确反映 | 行动与后果之间关系的记录 | 检验研究结论是否声称揭示了永恒不变的客观法则。 |
+> | **认知者角色** | 脱离世界之外的旁观者 | 主动介入并改变世界的参与者 | 识别研究者在实验中是否忽视了自身介入对现场的重塑。 |
+> | **实验的角色** | 对现实的扭曲，威胁客观真知 | 获取关于现实之知识的必要条件 | 将实验视作条件性关系探索，不因存在介入而否定研究价值。 |
+> | **知识时间性** | 延伸至未来，追求确定性 | 限定于过去，提供可能性 | 凡将过往“有效”直接外推为未来“必然有效”，均属越界推论。 |
+> | **实践功用** | 充当行动规则乃至行动指令的依据 | 提供问题解决假设，使行动更明智 | 证据属于手段信息，不能替代目的与伦理层面的[[Value-Based Education\|价值本位教育]]判断。 |
+
+---
+
+> [!theory-boundary] 局限性与适用边界
+> - **适合分析** 澄清实验研究、[[Randomised Controlled Trials|随机对照试验]]与[[Evidence-Based Education|证据本位教育]]的认识论限度，说明证据与实践决策的非指令关系。
+> - **成立条件** 要求分析者放弃“知识即静态世界镜像”的预设，在经验探究中持续追踪情境条件与行动后果的交互变化。
+> - **解释不足** 理论重心停留在哲学认识论重构，未直接提供关于“如何具体设计或调整实证研究方法”的操作细则；如 [[Argument_Biesta_2010_SPE|Biesta (2010)]] 对此主要主张“继续做研究但改变对结果的解读”。
+> - **不能直接推出** 不能据此推导出所有经验研究同等有效或放弃因果检验标准；“有依据的断言”仍以实验过程的严谨性与公开可检验性为前提。
+
+---
+
+> [!debates] 理论争议
 >
-> > 例：[[Argument_Biesta_2010_SPE\|Biesta (2010, p. 499)]] 指出，研究证据表明[[Home Environment|家庭环境]]对[[Academic Achievement\|学业成就]]具有显著影响——但这一知识并不"命令"我们将孩子从家庭中带走以提高其成绩。即使我们知道某种干预"在过去有效"，是否采用它仍取决于复杂的价值判断（对孩子与父母分离的潜在伤害 vs. 学业提升的潜在收益）。知识使决策"更明智"，但不替代决策。
+> > [!axis] 情境依赖的关系记录是否滑向相对主义
+> > 争论若知识只是特定情境下“行动-后果关系的记录”，是否会消解区分“好证据”与“坏证据”的跨情境标准。
+> >
+> > - **因果标准派（[[Argument_Slavin_2019_EducPsychol|Slavin, 2019]]）** 担忧过度强调情境依赖会削弱[[Randomised Controlled Trials|随机对照试验]]相对于普通[[Observation Method|观察研究]]的方法论优势，动摇因果推论根基。
+> > - **实用主义回应（[[Argument_Biesta_2010_SPE|Biesta, 2010, pp. 494–495]]）** 强调“有依据的断言”之“依据”（warrant）正来自实验过程的严谨性与公开可检验性，承认未来不确定性有别于否定证据质量差异。
+> > - **[[Mixed Methods Research|混合方法]]调和派（Ercikan & Roth, 2006; Maxwell, 2004）** 承认知识的交互属性，同时保留跨情境比较与因果机制分析的互补路径。
 >
-> > "Knowledge about what has worked in the past is, of course, tremendously important... it can provide us with hypotheses for [[Problem Solving]] in the present. It can make, in Dewey's words, our action and problem solving more intelligent. But what evidence generated through experimentation cannot do... is provide us with rules for action and even less with dictates for action." ([[Argument_Biesta_2010_SPE\|Biesta, 2010, p. 495]])
+> > [!axis] 哲学精确性与实践启发式之间的张力
+> > 批评者指出，即便交互认识论在哲学上成立，教师与科学家在日常决策中仍习惯采用“研究显示 X 有效”的表象语言，哲学精确性与实践所需的简洁启发式之间存在持久张力。
 
-> [!note-] 发展脉络
-> - **1929** — Dewey 在 *The Quest for Certainty* 中批判西方哲学的"确定性追求"，提出"旁观者知识观"概念
-> - **1983** — Bernstein 在 *Beyond [[Objectivism]] and Relativism* 中重新阐释 Dewey 的[[Epistemology\|认识论]]，挑战客观主义/相对主义的二元对立
-> - **2003** — Biesta & Burbules 在 *pragmatism and Educational Research* 中系统阐述交易认识论对教育研究的意义
-> - **2007** — Biesta 在 "Why 'What Works' Won't Work" 中首次将交易认识论应用于对[[Evidence-Based Education\|证据本位教育]]的批判
-> - **2010** — 本文将交易认识论确立为三重[[Deficit Framing\|缺陷框架]]的认识论支柱
+> [!critique] 批评索引
+> - Cartwright and Hardie (2012) — 指出单纯哲学层面的认识论澄清缺乏实操指引，并在 *[[Evidence-Based Policy-Making|Evidence-Based Policy]]: A Practical Guide to Doing It Better* 中补充了评估政策跨情境适用性的具体步骤。
 
-> [!info] 研究[[Paradigm\|范式]]
-> - **[[Epistemology\|认识论]]立场** [[Pragmatic Paradigm\|实用主义]] —— 超越现实主义/[[Constructivist Paradigm\|建构主义]]的二元对立，既不主张知识是对客观现实的反映，也不主张知识是纯粹的主观建构
-> - **常用方法**[[Philosophical Analysis in Education\|哲学分析]]、概念分析
+---
 
-> [!warning] 相对主义指控
-> 如果知识只是"行动-后果关系的记录"([[Argument_Biesta_2010_SPE\|Biesta, 2010, p. 495]])，那么是否任何知识都没有比其他知识更"真"？交易[[Epistemology\|认识论]]是否削弱了区分"好证据"和"坏证据"的基础？
->
-> - **批评立场** 若所有知识都是情境依赖的"关系记录"，则失去了判断不同研究质量高低的跨情境标准。这可能导致对 [[Randomised Controlled Trials\|RCT]] 和[[Observation Method\|观察研究]]"同样有效"的等同处理——[[Argument_Slavin_2019_EducPsychol\|Slavin (2019)]] 会认为这放弃了因果推论的核心要求。
-> - **Dewey/Biesta 的回应** 交易认识论不是相对主义——"warranted assertions"的"依据"（warrant）来自实验过程的严谨性和公开可检验性。区别在于它承认这些断言的情境限制和未来不确定性，而非否定证据的价值。([[Argument_Biesta_2010_SPE\|Biesta, 2010, pp. 494–495]])
->
-> **目前状态** 此哲学争议在教育研究领域持续；Ercikan and Roth (2006) 以及 Maxwell (2004) 在[[Mixed Methods Research\|混合方法]][[Document|文献]]中提供了折中方案——承认知识的交易性但不放弃跨情境比较。
-
-
-> [!warning] 对科学实践的描述是否准确
-> 批评者指出，即使交易认识论在哲学上成立，科学家和教师在实践决策中实质上使用"表象认识论思维"——他们会说"研究显示 X 有效"，而不是"研究显示 X 过去在这种情况下产生过这种关系"。
->
-> **目前状态** 此张力指出了[[Philosophical Analysis in Education\|哲学分析]]和实践决策之间的不匹配——哲学家（如 Biesta）追求概念精确性，实践者（如教师）需要可操作的启发式——两者可能永远无法完全对齐。
-
-
-> [!warning] 实操意义不明
-> 交易认识论对教育研究的具体方法论指引不够清晰：是否仍应进行实验？如果是，应如何不同地设计和解读实验？Biesta 在本文中的回答停留在哲学层面（"继续做研究但改变你的解读"），未提供方法论层面的操作指南。
->
-> **目前状态**Cartwright and Hardie (2012) 在 *[[Evidence-Based Policy-Making|Evidence-Based Policy]]: A Practical Guide to Doing It Better* 中提供了交易认识论视角下如何进行政策评估的操作性建议，部分回应了这一批评。
-
-> [!example] 相关研究
-> - [[Argument_Biesta_2010_SPE\|Biesta (2010)]] — 将交易[[Epistemology\|认识论]]应用于批判[[Evidence-Based Education\|证据本位教育]]的[[Theory of Knowledge\|知识论]]前提
-> - Biesta and Burbules (2003) — 全面阐述交易认识论对教育研究的意义
-
-> [!success] 应用领域
-> - [[Evidence-Based Education]] — 交易[[Epistemology\|认识论]]是挑战证据本位教育的主要哲学武器之一
-> - [[Value-Based Education]] — 交易认识论证明证据只能提供可能性，因此价值判断变得不可或缺
-
+> [!evidence-grid-a] 相关研究索引
+> - [[Argument_Biesta_2010_SPE|Biesta (2010)]] — 将杜威交易认识论确立为批判[[Evidence-Based Education|证据本位教育]]知识论前提的核心武器，阐明“知识缺陷”的哲学根源（pp. 493–495, 499）。
+> - Biesta and Burbules (2003) — 系统阐述杜威实用主义与交易认识论对教育研究方法论的哲学意涵。
+> - Cartwright and Hardie (2012) — 从政策评估实操层面回应“有依据的断言如何迁移至新情境”的方法论难题。

@@ -96,12 +96,13 @@ updated: 2026-12-07
 
 ---
 
-> [!entry-map] 关键概念与理论构件
+> [!theory-constructs] 关键概念与理论构件
 >
 > | 构件 | 类型 | 在理论中的功能 |
 > |:-----|:-----|:--------------|
 > | [[Autopoiesis\|自创生]]（Autopoiesis） | 机制 | 定义社会系统的再生产方式：系统只能通过自身的沟通操作不断生产出下一次沟通操作，运作具有内在自指性。 |
 > | [[Structural Coupling\|结构耦合]]（Structural Coupling） | 机制 | 解释操作封闭系统之间如何实现非[[Causality\|因果性]]的结构关联；外部事件只能作为环境扰动被系统依据自身代码翻译吸收。 |
+> | [[Complexity Reduction\|复杂性化简]]（Complexity Reduction） | 机制 | 减少开放、递归、符号系统内各要素的可用行动选项，降低系统开放度以营造可预测的秩序与规律（[[Argument_Biesta_2010_SPE\|Biesta, 2010, pp. 496–497]]）。 |
 > | [[Blind Spot in Observation\|观察盲点]]与二阶观察 | 概念/方法 | 确立观察的[[Epistemology\|认识论]]界限：任何观察都必须建立某种二元区分，而观察者在此刻必然无法看见自身赖以区分的基准盲区。 |
 > | 心理系统 vs. 社会系统 | 分类 | 将意识运作（内在思考）与社会运作（符号沟通）严格隔离，否定心理对社会或社会对心理的直接因果决定。 |
 > | [[Evidence Ecosystem\|复杂自适应系统]]（CAS） | 框架 | 在现代[[Epistemic Governance\|知识治理]]与[[Policy Network\|政策网络]]中，将教育与科学研究视作多层级嵌套、非线性[[Emergence\|涌现]]与自组织演化的生态网络。 |
@@ -135,7 +136,7 @@ updated: 2026-12-07
 > [!example|notitle]
 > 课堂教学中教师发出的言语指令属于社会系统的沟通事件；学生的注意力与理解属于心理系统的内在意识运作。教师无法强行将特定理解输入学生大脑，教学效果完全依赖学生心理系统根据自身既有经验展开的意义重构。
 
-> [!theory-proposition] 命题二｜系统之间的互动属于[[Structural Coupling|结构耦合]]而非线性因果输入
+> [!theory-proposition] 命题二｜系统之间的互动属于[[Structural Coupling|结构耦合]]，有别于线性因果输入
 > [[Autopoiesis|自创生]]系统缺乏外部因果输入端，外部世界发生的变化无法直接注入系统内部。环境事件只能作为一种外部扰动（perturbation）激发系统响应，系统依据自身的内部结构与特有二元代码自主决定是否感知以及如何吸收该扰动。教学行为与学习结果之间是典型的结构耦合关联，排除了直接的因果传输机制。[[Argument_Qvortrup_2019_NordSTEP|(Qvortrup, 2019, p. 5)]]
 
 > [!example|notitle]
@@ -202,7 +203,8 @@ updated: 2026-12-07
 
 ---
 
-> [!evidence-grid] 相关研究索引
+> [!evidence-grid-a] 相关研究索引
+> - [[Argument_Biesta_2010_SPE|Biesta (2010)]] — 借鉴社会系统理论将教育界定为开放、递归与符号系统，揭示循证实践“效力缺陷”的本体论根源，并阐明学校如何依托[[Complexity Reduction|复杂性化简]]营造秩序（pp. 495–497）。
 > - [[Argument_Larsen_2019_EducSci|Larsen (2019)]] — 运用盲点（[[Blind Spot in Observation|Blinder Fleck]]）与社会-心理系统[[Incommensurability|不可通约性]]，对可见学习[[Paradigm|范式]]进行深刻的[[Epistemology|认识论]]哲学批判。
 > - [[Argument_Qvortrup_2019_NordSTEP|Qvortrup (2019)]] — 运用[[Structural Coupling|结构耦合]]与解释社群概念为[[Evidence-Based Education|循证教育]]辩护，论证外部实证数据如何通过教师[[Professional Judgment|专业判断]]转化为实践扰动。
 > - [[Argument_Torres_2022_KMModels|Torres (2022b)]] — 将系统论与复杂自适应系统并置，作为第三代自组织[[Evidence Ecosystem|证据生态系统]]的元理论分析支柱。
