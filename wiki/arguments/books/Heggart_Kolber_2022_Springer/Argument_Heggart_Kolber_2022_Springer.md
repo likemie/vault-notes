@@ -75,7 +75,7 @@ updated: 2026-12-07
 > - **Ch. 03 · The Profession That Eats Itself: Addressing Teacher Infighting**（pp.29–42）[PDF](../../../../books/Heggart_Kolber_2022_Springer/Ch03_West_2022.pdf) · [TXT](../../../../output/Heggart_Kolber_2022_Springer/Ch03_West_2022.txt)  
 >   梳理学校内部、不同教育系统之间以及网络空间中的教师分歧。 `Argument_West_2022_TeacherInfighting` 待解读。
 > - **Ch. 04 · The Demise of Teacher Expertise and Agency by the “Evidence-Based Discourse”**（pp.43–59）[PDF](../../../../books/Heggart_Kolber_2022_Springer/Ch04_Lilley_2022.pdf) · [TXT](../../../../output/Heggart_Kolber_2022_Springer/Ch04_Lilley_2022.txt)  
->   结合维多利亚州公立教育的从教经验，考察循证话语对教师专长与能动性的影响。 `Argument_Lilley_2022_TeacherExpertise` 待解读。
+>   结合维多利亚州公立教育的从教经验，考察循证话语对教师专长与能动性的影响。[[Argument_Lilley_2022_TeacherExpertise]]
 > - **Ch. 05 · Challenges and Possibilities for Global Teacher Empowerment**（pp.61–78）[PDF](../../../../books/Heggart_Kolber_2022_Springer/Ch05_Kolber_2022.pdf) · [TXT](../../../../output/Heggart_Kolber_2022_Springer/Ch05_Kolber_2022.txt)  
 >   讨论新自由主义政策对教师招聘和留任的影响，并考察跨国教师参与的可能性。 `Argument_Kolber_2022_GlobalTeacherEmpowerment` 待解读。
 > - **Ch. 06 · Teachers as Changemakers in an Age of Uncertainty**（pp.81–100）[PDF](../../../../books/Heggart_Kolber_2022_Springer/Ch06_Burridge_Buchanan_2022.pdf) · [TXT](../../../../output/Heggart_Kolber_2022_Springer/Ch06_Burridge_Buchanan_2022.txt)  

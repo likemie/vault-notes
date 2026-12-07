@@ -128,6 +128,7 @@ updated: 2026-12-07
 > - **目标论证缺口（Defizit der Zielbegründung）** 以马扎诺、佩蒂和哈蒂为代表的循证教学论未能充分反思教学情境中教育意图与目的的正当性问题，倾向于预设既有成就目标而不加追问。[[Argument_VonOlberg_2014_GeneralDidactics|(von Olberg, 2014, pp. 51, 64)]]
 > - **学校理论缺口（schultheoretisches Defizit）** 循证教学论因判定学校资源与结构投资效应量较低，对学校制度框架条件与教学生态之间的[[Interaction Effect|交互作用]]采取回避[[Student Attitude|态度]]，相关论述单薄。[[Argument_VonOlberg_2014_GeneralDidactics|(von Olberg, 2014, pp. 54–55, 64)]]
 > - **课程内容缺口（Defizit des Curriculumbezugs）** 循证教学论几乎完全抽离了学习对象与学科实质内容在教学构成中的核心地位，忽视了内容选择对学习意义的基础性作用。[[Argument_VonOlberg_2014_GeneralDidactics|(von Olberg, 2014, pp. 51, 64–65)]]
+> - **民间科学观与开放系统还原论批判** 循证教学倡导者借用科学与迷信的二元修辞将科学窄化为受控实验确证阶段，把非实验研究贬为占星术或塔罗牌，忽视了教育作为开放、递归与符号系统的多重目的，并通过数值效应量排挤难以量化的价值目标。[[Argument_Wrigley_2019_ERE|(Wrigley & McCusker, 2019, pp. 110–116, 123–124)]]
 
 ---
 
@@ -149,3 +150,4 @@ updated: 2026-12-07
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_VonOlberg_2014_GeneralDidactics|von Olberg (2014)]] — 从德语一般教学论传统审视哈蒂、马扎诺与佩蒂的循证教学构想，指出其在知识层级整合、目标论证、学校制度及课程内容维度的结构性缺口。
 > - [[Argument_Cowen_2015_CHESS|Cowen et al. (2015, pp. 19–21, 35–38)]] — 结合英格兰教师访谈指出，高课时负荷挤压以及薪酬晋升偏重行政管理而轻视深耕课堂的激励错位，在制度层面制约教师践行循证教学。
+> - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 从批判实在论与科学哲学剖析循证教学的民间科学观，并以 EEF 体育参与条目揭示三级统计聚合对因果机制的剔除。

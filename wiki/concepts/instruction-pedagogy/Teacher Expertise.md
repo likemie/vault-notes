@@ -164,4 +164,5 @@ updated: 2026-12-07
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Sarbiewska_2019_KiW|Sarbiewska (2019)]] — 结合哈蒂 16 项专家特征与汉努舍克效能增量测算，阐明澳新两国如何围绕教师专业素养重塑微观课堂实践支持生态。
+> - [[Argument_Lilley_2022_TeacherExpertise|Lilley (2022)]] — 从维州一线从教经验出发，批判狭义循证话语将教师经验贬斥为“偏见”或“轶事”，并论证重建教师专业判断与专长自主权的必要性（pp. 43–57）。
 > - [[Argument_Zierer_2015_KAS|Zierer (2015)]] — 结合 3E 素养观与九项[[Teacher Mindframes|教师心智框架]]界定专家型教师，驳斥十年经验法则、年资定级与工时迷思，突出高挑战迁移任务设计（pp. 22–24）。

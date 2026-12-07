@@ -269,7 +269,7 @@ related_instruments:
 confidence: medium
 status: active
 created: 2026-05-21
-updated: 2026-12-05
+updated: 2026-12-07
 ---
 
 > [!tip] 知识网络与批评条目维护分流指引
@@ -808,7 +808,7 @@ updated: 2026-12-05
 > [!case] 维多利亚州推行高影响力教学策略的实践异化（[[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023, pp. 29–30]]）
 > 澳大利亚维多利亚州依据可见学习强制推行高影响力教学策略（[[Victorian HITS and Literacy Toolkit|HITS]]），产生严重的表演性危机：
 > - **形式主义板书打卡** 教师被硬性规定在上课铃响前必须在白板上端正写出当堂课题与学习意图，否则在常规行政检查中便会被扣分问责。
-> - **专业自主权萎缩与职业倦怠** 僵化的核查清单压制了教师根据现场氛围灵活施教的专业直觉，同行间的合作信任和教学热情显著下降（Lilley, 2022; Wescott, 2022）。
+> - **专业自主权萎缩与职业倦怠** 僵化的核查清单压制了教师根据现场氛围灵活施教的专业直觉，同行间的合作信任和教学热情显著下降（[[Argument_Lilley_2022_TeacherExpertise|Lilley, 2022]]; Wescott, 2022）。
 
 > [!critique-logic] 全景监视生态与持续数据生产导致的组织病理（[[Argument_Golovchin_2019_ESC|Golovchin, 2019, pp. 237–238, 240–241]]）
 > - **人人互相监督的全景监视生态** McKnight 与 Whitburn 以及 Golovchin（2019）指出，可见学习将教育规训引向一种全景式的监视生态，强迫教师从内部专业反思转向外在绩效问责与迎检自证，学校退化为流水线监控机器。
@@ -1007,6 +1007,7 @@ updated: 2026-12-05
 > - [[Argument_OConnor_2020_AJLL|O'Connor (2020)]] — 引文溯源核验，通过[[Whole Language|全语言]]案例揭露主观镜头凌驾于数据之上、选择性删除文献以压低效应量的先验审查偏倚。
 > - [[Argument_Nielsen_2021_NordPsych|Nielsen and Klitmøller (2021a)]] — 概念同质性实证解剖，逐项核验标志性高排名反馈效应最大贡献文献，证实其建立在混淆强化、即时性与考官提示的概念标签[[Heterogeneity|异质性]]之上。
 > - [[Argument_Nielsen_2021_IRTP|Nielsen and Klitmøller (2021b)]] — [[Critical Theory|批判理论]]与制度合法化分析，结合丹麦改革揭示[[Technical Rationality|技术理性]]如何以控制承诺填补现代学校的[[Legitimation Crisis|合法化危机]]。
+> - [[Argument_Lilley_2022_TeacherExpertise|Lilley (2022)]] — 澳大利亚维州一线教师结合四十年从教观察与五十余篇批判文献，揭示 HITS 实施后校内示范课被取消、方差归因缺乏文献依据及“自我报告成绩”在课堂失效等问题（pp. 45–54）。
 > - [[Argument_Johnson_2023_CritEduc|Johnson and Janzen (2023)]] — 费曼科学哲学与政治经济学批判，从[[Cargo Cult Science|货物崇拜科学]]、简单平均无加权、[[Assessment Tools for Teaching and Learning|asTTle]] 监控原型与政商旋转门实施四位一体系统解构。
 > - [[Argument_Kelly_2025_ROE|Kelly et al. (2025)]] — 欧洲多国实证比较：记录苏格兰与德国一线[[School Leadership|学校领导]]者凭借[[Practitioner Enquiry|实践者探究]]与教研协同对 VL 等外部流行标签展开去魅与情境化校准（pp. 13–14, 20–21）。
 > - [[Argument_Kalmendal_2025_PsyArXiv|Kalmendal et al. (2025)]] — [[Preregistration|预注册]]全量[[Metascience|元科学]]系统审计，以 19% [[PICO Framework|PICO]] 合规率与不足 1% 的数据复现率在实证上彻底确立不可作为决策依据的定论。

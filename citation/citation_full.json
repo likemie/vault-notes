@@ -7203,6 +7203,40 @@
       "title": "Argument_Li_2012_Cambridge",
       "year": "2012"
     },
+    "Lilley (2022)": {
+      "aliases": [
+        "Lilley, 2022",
+        "Lilley (2022)"
+      ],
+      "argument": "Argument_Lilley_2022_TeacherExpertise",
+      "authors": [
+        "Lilley, G."
+      ],
+      "citation": "Lilley, G. (2022). The demise of teacher expertise and agency by the “evidence-based discourse”. In K. Heggart & S. Kolber (Eds.), Empowering teachers and democratising schooling: Perspectives from Australia (pp. 43–59). Springer. https://doi.org/10.1007/978-981-19-4464-2_4",
+      "doi": "10.1007/978-981-19-4464-2_4",
+      "isbn": "978-981-19-4464-2",
+      "path": "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md",
+      "source_language": "en",
+      "title": "Argument_Lilley_2022_TeacherExpertise",
+      "year": "2022"
+    },
+    "Lilley, 2022": {
+      "aliases": [
+        "Lilley, 2022",
+        "Lilley (2022)"
+      ],
+      "argument": "Argument_Lilley_2022_TeacherExpertise",
+      "authors": [
+        "Lilley, G."
+      ],
+      "citation": "Lilley, G. (2022). The demise of teacher expertise and agency by the “evidence-based discourse”. In K. Heggart & S. Kolber (Eds.), Empowering teachers and democratising schooling: Perspectives from Australia (pp. 43–59). Springer. https://doi.org/10.1007/978-981-19-4464-2_4",
+      "doi": "10.1007/978-981-19-4464-2_4",
+      "isbn": "978-981-19-4464-2",
+      "path": "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md",
+      "source_language": "en",
+      "title": "Argument_Lilley_2022_TeacherExpertise",
+      "year": "2022"
+    },
     "Lim & Apple, 2015": {
       "aliases": [
         "Lim & Apple, 2015",
@@ -12709,7 +12743,7 @@
         "[[Dylan Wiliam|Wiliam, D.]]"
       ],
       "citation": "Wiliam, D. (2019). Some reflections on the role of evidence in improving education. Educational Research and Evaluation, 25(7–8), 392–404. https://doi.org/10.1080/13803611.2019.1617993",
-      "doi": "",
+      "doi": "10.1080/13803611.2019.1617993",
       "isbn": "",
       "path": "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md",
       "source_language": "en",
@@ -12726,7 +12760,7 @@
         "[[Dylan Wiliam|Wiliam, D.]]"
       ],
       "citation": "Wiliam, D. (2019). Some reflections on the role of evidence in improving education. Educational Research and Evaluation, 25(7–8), 392–404. https://doi.org/10.1080/13803611.2019.1617993",
-      "doi": "",
+      "doi": "10.1080/13803611.2019.1617993",
       "isbn": "",
       "path": "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md",
       "source_language": "en",

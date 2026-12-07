@@ -38,6 +38,8 @@
     "AERO, 2021a": "AERO, 2021b",
     "AERO, 2021b": "AERO, 2021b",
     "AERO, 2022": "AERO, 2022",
+    "AEU (2019)": "AEU, 2019",
+    "AEU, 2019": "AEU, 2019",
     "AFD (2013)": "AFD, 2013",
     "AFD (2015)": "AFD, 2015",
     "AFD, 2013": "AFD, 2013",
@@ -835,6 +837,8 @@
     "Alves, 2008": "Alves, 2008",
     "Alvesson & Sandberg (2011)": "Alvesson & Sandberg, 2011",
     "Alvesson & Sandberg, 2011": "Alvesson & Sandberg, 2011",
+    "Alvin Goldman (1976)": "Alvin Goldman, 1976",
+    "Alvin Goldman, 1976": "Alvin Goldman, 1976",
     "Alvin Weinberg (1961)": "Alvin Weinberg, 1961",
     "Alvin Weinberg (1967)": "Alvin Weinberg, 1967",
     "Alvin Weinberg, 1961": "Alvin Weinberg, 1961",
@@ -3116,6 +3120,8 @@
     "Blunkett, 2000": "Blunkett, 2000",
     "Blömeke et al. (2010)": "Blömeke et al., 2010",
     "Blömeke et al., 2010": "Blömeke et al., 2010",
+    "Boaler et al. (2000)": "Boaler et al., 2000",
+    "Boaler et al., 2000": "Boaler et al., 2000",
     "Boardman & Woodruff (2004)": "Boardman & Woodruff, 2004",
     "Boardman & Woodruff, 2004": "Boardman & Woodruff, 2004",
     "Boardman et al. (2018)": "Boardman et al., 2018",
@@ -6428,6 +6434,8 @@
     "Daley et al., 2014": "Daley et al., 2014",
     "Dalgaard et al. (2022)": "Dalgaard et al., 2022",
     "Dalgaard et al., 2022": "Dalgaard et al., 2022",
+    "Daliri-Ngametua & Hardy (2022)": "Daliri-Ngametua & Hardy, 2022",
+    "Daliri-Ngametua & Hardy, 2022": "Daliri-Ngametua & Hardy, 2022",
     "Dall'Alba & Tse (1996)": "Dall'Alba & Tse, 1996",
     "Dall'Alba & Tse, 1996": "Dall'Alba & Tse, 1996",
     "Dallasheh-Khatib (2014)": "Dallasheh-Khatib, 2014",
@@ -8037,6 +8045,8 @@
     "Elleman, 2017": "Elleman, 2017a",
     "Elleman, 2017a": "Elleman, 2017b",
     "Elleman, 2017b": "Elleman, 2017b",
+    "Ellen Condliffe Lagemann (2000)": "Ellen Condliffe Lagemann, 2000",
+    "Ellen Condliffe Lagemann, 2000": "Ellen Condliffe Lagemann, 2000",
     "Ellen et al. (2011)": "Ellen et al., 2011",
     "Ellen et al., 2011": "Ellen et al., 2011",
     "Ellers (2009)": "Ellers, 2009",
@@ -9421,6 +9431,8 @@
     "Friedmann (2013)": "Friedmann, 2013",
     "Friedmann, 2013": "Friedmann, 2013",
     "Friedrich (1997)": "Friedrich, 1997",
+    "Friedrich Hayek (1945)": "Friedrich Hayek, 1945",
+    "Friedrich Hayek, 1945": "Friedrich Hayek, 1945",
     "Friedrich Schneider (1943)": "Friedrich Schneider, 1943",
     "Friedrich Schneider (1947)": "Friedrich Schneider, 1947",
     "Friedrich Schneider, 1943": "Friedrich Schneider, 1943",
@@ -10873,6 +10885,8 @@
     "Grindley, 1988b": "Grindley, 1988",
     "Grisay et al. (2007)": "Grisay et al., 2007",
     "Grisay et al., 2007": "Grisay et al., 2007",
+    "Grissmer (1999)": "Grissmer, 1999",
+    "Grissmer, 1999": "Grissmer, 1999",
     "Groeninx van Zoelen (2023)": "Groeninx van Zoelen, 2023",
     "Groeninx van Zoelen, 2023": "Groeninx van Zoelen, 2023",
     "Grolig (2020)": "Grolig, 2020",
@@ -11728,6 +11742,8 @@
     "Hattie & Donoghue, 2016": "Hattie & Donoghue, 2016a",
     "Hattie & Donoghue, 2016a": "Hattie & Donoghue, 2016b",
     "Hattie & Donoghue, 2016b": "Hattie & Donoghue, 2016b",
+    "Hattie & Hamilton (2020)": "Hattie & Hamilton, 2020",
+    "Hattie & Hamilton, 2020": "Hattie & Hamilton, 2020",
     "Hattie & Hansford (1982)": "Hattie & Hansford, 1982",
     "Hattie & Hansford (1983)": "Hattie & Hansford, 1983",
     "Hattie & Hansford, 1982": "Hattie & Hansford, 1982",
@@ -13090,6 +13106,8 @@
     "Imbens, 2004": "Imbens, 2004",
     "Immergut (1992)": "Immergut, 1992",
     "Immergut, 1992": "Immergut, 1992",
+    "Imsen (2011)": "Imsen, 2011",
+    "Imsen, 2011": "Imsen, 2011",
     "Inel & Sezer (2017)": "Inel & Sezer, 2017",
     "Inel & Sezer, 2017": "Inel & Sezer, 2017",
     "Inglis (2002)": "Inglis, 2002",
@@ -13533,6 +13551,8 @@
     "Jeong-Hwa & Byung-gee, 2019": "Jeong-Hwa & Byung-gee, 2019",
     "Jepsen & Rivkin (2002)": "Jepsen & Rivkin, 2002",
     "Jepsen & Rivkin, 2002": "Jepsen & Rivkin, 2002",
+    "Jeremy Hardie (2012)": "Jeremy Hardie, 2012",
+    "Jeremy Hardie, 2012": "Jeremy Hardie, 2012",
     "Jeroen van der Heijden (2011)": "Jeroen van der Heijden, 2011",
     "Jeroen van der Heijden, 2011": "Jeroen van der Heijden, 2011",
     "Jerome Bruner (1986)": "Jerome Bruner, 1986",
@@ -15762,6 +15782,8 @@
     "Lackner, 2015": "Lackner, 2015",
     "Ladson-Billings (2000)": "Ladson-Billings, 2000",
     "Ladson-Billings, 2000": "Ladson-Billings, 2000",
+    "Ladwig (2019)": "Ladwig, 2019",
+    "Ladwig, 2019": "Ladwig, 2019",
     "Lag & Saele (2019)": "Lag & Saele, 2019",
     "Lag & Saele, 2019": "Lag & Saele, 2019",
     "Lagemann (2002)": "Lagemann, 2002",
@@ -16057,7 +16079,9 @@
     "Lawrence Herson (1961)": "Lawrence Herson, 1961",
     "Lawrence Herson, 1961": "Lawrence Herson, 1961",
     "Lawrence Stenhouse (1975)": "Lawrence Stenhouse, 1975",
+    "Lawrence Stenhouse (1980)": "Lawrence Stenhouse, 1980",
     "Lawrence Stenhouse, 1975": "Lawrence Stenhouse, 1975",
+    "Lawrence Stenhouse, 1980": "Lawrence Stenhouse, 1980",
     "Lawrence et al. (2009)": "Lawrence et al., 2009",
     "Lawrence et al. (2013)": "Lawrence et al., 2013",
     "Lawrence et al., 2009": "Lawrence et al., 2009",
@@ -16668,9 +16692,7 @@
     "Likert (1932)": "Likert, 1932",
     "Likert, 1932": "Likert, 1932",
     "Lilley (2016)": "Lilley, 2016",
-    "Lilley (2022)": "Lilley, 2022",
     "Lilley, 2016": "Lilley, 2016",
-    "Lilley, 2022": "Lilley, 2022",
     "Lim & Kwek (2006)": "Lim & Kwek, 2006",
     "Lim & Kwek, 2006": "Lim & Kwek, 2006",
     "Lim & Renandya (2020)": "Lim & Renandya, 2020",
@@ -18376,6 +18398,8 @@
     "McKinsey & Company (2010)": "McKinsey & Company, 2010",
     "McKinsey & Company, 2007": "McKinsey & Company, 2007",
     "McKinsey & Company, 2010": "McKinsey & Company, 2010",
+    "McKnight & Whitburn (2018)": "McKnight & Whitburn, 2018",
+    "McKnight & Whitburn, 2018": "McKnight & Whitburn, 2018",
     "McKnight (2016)": "McKnight, 2016",
     "McKnight (2017)": "McKnight, 2017",
     "McKnight, 2016": "McKnight, 2016",
@@ -19113,6 +19137,8 @@
     "Molnar (1998)": "Molnar, 1998",
     "Molnar (1999)": "Molnar, 1999",
     "Molnar (2001)": "Molnar, 2001",
+    "Molnar et al. (1999)": "Molnar et al., 1999",
+    "Molnar et al., 1999": "Molnar et al., 1999",
     "Molnar, 1998": "Molnar, 1998",
     "Molnar, 1999": "Molnar, 1999",
     "Molnar, 2001": "Molnar, 2001",
@@ -22192,6 +22218,8 @@
     "Puntambekar, 2021": "Puntambekar, 2021",
     "Punyasavatsut (2013)": "Punyasavatsut, 2013",
     "Punyasavatsut, 2013": "Punyasavatsut, 2013",
+    "Pupil Premium Toolkit (2011)": "Pupil Premium Toolkit, 2011",
+    "Pupil Premium Toolkit, 2011": "Pupil Premium Toolkit, 2011",
     "Puranik (2017)": "Puranik, 2017",
     "Puranik (2018)": "Puranik, 2018",
     "Puranik, 2017": "Puranik, 2017",
@@ -22647,10 +22675,12 @@
     "Reichenberg, 2021": "Reichenberg, 2021",
     "Reid (1992)": "Reid, 1992",
     "Reid (2009)": "Reid, 2009",
+    "Reid (2019)": "Reid, 2019",
     "Reid et al. (2003)": "Reid et al., 2003",
     "Reid et al., 2003": "Reid et al., 2003",
     "Reid, 1992": "Reid, 1992",
     "Reid, 2009": "Reid, 2009",
+    "Reid, 2019": "Reid, 2019",
     "Reifman et al. (2001)": "Reifman et al., 2001",
     "Reifman et al., 2001": "Reifman et al., 2001",
     "Reilly et al. (2015)": "Reilly et al., 2015",
@@ -23047,6 +23077,8 @@
     "Robert Linn, 2003": "Robert Linn, 2003",
     "Robert Lucas (1988)": "Robert Lucas, 1988",
     "Robert Lucas, 1988": "Robert Lucas, 1988",
+    "Robert Marzano (1998)": "Robert Marzano, 1998",
+    "Robert Marzano, 1998": "Robert Marzano, 1998",
     "Robert Nola (2011)": "Robert Nola, 2011",
     "Robert Nola, 2011": "Robert Nola, 2011",
     "Robert Putnam (1988)": "Robert Putnam, 1988",
@@ -23055,10 +23087,12 @@
     "Robert Putnam, 2000": "Robert Putnam, 2000",
     "Robert Slavin (1978)": "Robert Slavin, 1978",
     "Robert Slavin (1986)": "Robert Slavin, 1986",
+    "Robert Slavin (1987)": "Robert Slavin, 1987",
     "Robert Slavin (2014)": "Robert Slavin, 2014",
     "Robert Slavin (2019)": "Robert Slavin, 2019",
     "Robert Slavin, 1978": "Robert Slavin, 1978",
     "Robert Slavin, 1986": "Robert Slavin, 1986",
+    "Robert Slavin, 1987": "Robert Slavin, 1987",
     "Robert Slavin, 2014": "Robert Slavin, 2014",
     "Robert Slavin, 2019": "Robert Slavin, 2019",
     "Robert Solow (1957)": "Robert Solow, 1957",
@@ -23089,6 +23123,7 @@
     "Roberts (2010)": "Roberts, 2010",
     "Roberts (2011)": "Roberts, 2011",
     "Roberts (2015)": "Roberts, 2015",
+    "Roberts (2016)": "Roberts, 2016",
     "Roberts (2018)": "Roberts, 2018",
     "Roberts et al. (2012)": "Roberts et al., 2012",
     "Roberts et al. (2021)": "Roberts et al., 2021",
@@ -23102,6 +23137,7 @@
     "Roberts, 2010": "Roberts, 2010",
     "Roberts, 2011": "Roberts, 2011",
     "Roberts, 2015": "Roberts, 2015",
+    "Roberts, 2016": "Roberts, 2016",
     "Roberts, 2018": "Roberts, 2018",
     "Robertson & Beech (2023)": "Robertson & Beech, 2023",
     "Robertson & Beech, 2023": "Robertson & Beech, 2023",
@@ -23320,6 +23356,8 @@
     "Rosamond, 2000": "Rosamond, 2000",
     "Rosbach et al. (2025)": "Rosbach et al., 2025",
     "Rosbach et al., 2025": "Rosbach et al., 2025",
+    "Rose & Eriksson-Lee (2017)": "Rose & Eriksson-Lee, 2017",
+    "Rose & Eriksson-Lee, 2017": "Rose & Eriksson-Lee, 2017",
     "Rose & Lin (1984a)": "Rose & Lin, 1984a",
     "Rose & Lin (1984b)": "Rose & Lin, 1984b",
     "Rose & Lin, 1984": "Rose & Lin, 1984a",
@@ -23850,6 +23888,8 @@
     "Sahin, 2010a": "Sahin, 2010a",
     "Sahin, 2010b": "Sahin, 2010b",
     "Sahin, 2013": "Sahin, 2013",
+    "Sahlberg & Bower (2015)": "Sahlberg & Bower, 2015",
+    "Sahlberg & Bower, 2015": "Sahlberg & Bower, 2015",
     "Sahlberg (2012)": "Sahlberg, 2012",
     "Sahlberg (2015)": "Sahlberg, 2015",
     "Sahlberg (2023)": "Sahlberg, 2023",
@@ -25429,6 +25469,8 @@
     "Slater & Steed, 2000": "Slater & Steed, 2000",
     "Slater (1964)": "Slater, 1964",
     "Slater (2004)": "Slater, 2004",
+    "Slater et al. (2012)": "Slater et al., 2012",
+    "Slater et al., 2012": "Slater et al., 2012",
     "Slater, 1964": "Slater, 1964",
     "Slater, 2004": "Slater, 2004",
     "Slaughter & Gary Rhoades (2004)": "Slaughter & Gary Rhoades, 2004",
@@ -26112,6 +26154,8 @@
     "Statistisches Bundesamt, 2006": "Statistisches Bundesamt, 2006",
     "Staunton (2003)": "Staunton, 2003",
     "Staunton, 2003": "Staunton, 2003",
+    "Stecher & Bohrnstedt (2002)": "Stecher & Bohrnstedt, 2002",
+    "Stecher & Bohrnstedt, 2002": "Stecher & Bohrnstedt, 2002",
     "Stecher et al. (1998)": "Stecher et al., 1998",
     "Stecher et al. (2019)": "Stecher et al., 2019",
     "Stecher et al., 1998": "Stecher et al., 1998",
@@ -28588,9 +28632,11 @@
     "WIOA, 2014": "WIOA, 2014",
     "WTO (2020)": "WTO, 2020",
     "WTO, 2020": "WTO, 2020",
+    "WWC (2011)": "WWC, 2011",
     "WWC (2013)": "WWC, 2013",
     "WWC (2017)": "WWC, 2017",
     "WWC (2022)": "WWC, 2022",
+    "WWC, 2011": "WWC, 2011",
     "WWC, 2013": "WWC, 2013",
     "WWC, 2017": "WWC, 2017",
     "WWC, 2022": "WWC, 2022",
@@ -29276,7 +29322,9 @@
     "Wichter & Busch, 2006": "Wichter & Busch, 2006",
     "Wickens (1987)": "Wickens, 1987",
     "Wickens, 1987": "Wickens, 1987",
+    "Wickline (1971)": "Wickline, 1971",
     "Wickline (2003)": "Wickline, 2003",
+    "Wickline, 1971": "Wickline, 1971",
     "Wickline, 2003": "Wickline, 2003",
     "Wickman & Östman (2002)": "Wickman & Östman, 2002",
     "Wickman & Östman, 2002": "Wickman & Östman, 2002",
@@ -29357,7 +29405,9 @@
     "Wiliam & Bartholomew (2004)": "Wiliam & Bartholomew, 2004",
     "Wiliam & Bartholomew, 2004": "Wiliam & Bartholomew, 2004",
     "Wiliam (2007)": "Wiliam, 2007",
+    "Wiliam (2016)": "Wiliam, 2016",
     "Wiliam, 2007": "Wiliam, 2007",
+    "Wiliam, 2016": "Wiliam, 2016",
     "Wilkens-King (1984)": "Wilkens-King, 1984",
     "Wilkens-King, 1984": "Wilkens-King, 1984",
     "Wilkes & Stark (2022)": "Wilkes & Stark, 2022",
@@ -29454,7 +29504,9 @@
     "Willig (1985)": "Willig, 1985",
     "Willig, 1985": "Willig, 1985",
     "Willingham (2007)": "Willingham, 2007",
+    "Willingham (2018)": "Willingham, 2018",
     "Willingham, 2007": "Willingham, 2007",
+    "Willingham, 2018": "Willingham, 2018",
     "Willis (1977)": "Willis, 1977",
     "Willis, 1977": "Willis, 1977",
     "Willmott (2011)": "Willmott, 2011",
@@ -30030,6 +30082,8 @@
     "Yee (2016)": "Yee, 2016",
     "Yee, 2016": "Yee, 2016",
     "Yeh (2013)": "Yeh, 2013",
+    "Yeh et al. (2018)": "Yeh et al., 2018",
+    "Yeh et al., 2018": "Yeh et al., 2018",
     "Yeh, 2013": "Yeh, 2013",
     "Yeniad et al. (2013)": "Yeniad et al., 2013",
     "Yeniad et al., 2013": "Yeniad et al., 2013",
@@ -30304,6 +30358,8 @@
     "Zeiger, 2020": "Zeiger, 2020",
     "Zeldin (1980)": "Zeldin, 1980",
     "Zeldin, 1980": "Zeldin, 1980",
+    "Zenderland (1998)": "Zenderland, 1998",
+    "Zenderland, 1998": "Zenderland, 1998",
     "Zeneli (2018)": "Zeneli, 2018",
     "Zeneli et al. (2016)": "Zeneli et al., 2016",
     "Zeneli et al., 2016": "Zeneli et al., 2016",
@@ -30904,9 +30960,11 @@
     "周茜 (2022)": "周茜, 2022",
     "周茜, 2022": "周茜, 2022",
     "哈蒂 (1987)": "哈蒂, 1987",
+    "哈蒂 (2003)": "哈蒂, 2003",
     "哈蒂 (2009)": "哈蒂, 2009",
     "哈蒂 (2012)": "哈蒂, 2012",
     "哈蒂, 1987": "哈蒂, 1987",
+    "哈蒂, 2003": "哈蒂, 2003",
     "哈蒂, 2009": "哈蒂, 2009",
     "哈蒂, 2012": "哈蒂, 2012",
     "哈蒂与耶茨 (2013)": "哈蒂与耶茨, 2013",
@@ -30953,6 +31011,8 @@
     "大阪, 1931": "大阪, 1931",
     "委员会与进步主义决策者 (1994)": "委员会与进步主义决策者, 1994",
     "委员会与进步主义决策者, 1994": "委员会与进步主义决策者, 1994",
+    "威廉 (2014)": "威廉, 2014",
+    "威廉, 2014": "威廉, 2014",
     "学生用书 (2003)": "学生用书, 2003",
     "学生用书, 2003": "学生用书, 2003",
     "学生用书, 2003b": "学生用书, 2003",
@@ -31193,6 +31253,8 @@
     "杨小微等, 2019": "杨小微等, 2019",
     "杨振东等 (2019)": "杨振东等, 2019",
     "杨振东等, 2019": "杨振东等, 2019",
+    "柯林斯 (2017)": "柯林斯, 2017",
+    "柯林斯, 2017": "柯林斯, 2017",
     "核心主张 (2015)": "核心主张, 2015",
     "核心主张, 2015": "核心主张, 2015",
     "核心命题 (1992)": "核心命题, 1992",
@@ -31381,6 +31443,8 @@
     "范皑皑和杨钋, 2015": "范皑皑和杨钋, 2015",
     "范达默 (2022)": "范达默, 2022",
     "范达默, 2022": "范达默, 2022",
+    "萨尔伯格和鲍尔 (2015)": "萨尔伯格和鲍尔, 2015",
+    "萨尔伯格和鲍尔, 2015": "萨尔伯格和鲍尔, 2015",
     "萨德勒 (1964)": "萨德勒, 1964",
     "萨德勒, 1964": "萨德勒, 1964",
     "葛拉德等 (2016)": "葛拉德等, 2016",
@@ -31786,6 +31850,22 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Australian Educational Researcher/Argument_Skourdoumbis_2024_AER.md"
+      ],
+      "title": ""
+    },
+    "AEU, 2019": {
+      "aliases": [
+        "AEU, 2019",
+        "AEU (2019)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "AEU, 2019"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md",
+        "wiki/facts/australia/Australian Education Union.md"
       ],
       "title": ""
     },
@@ -37547,6 +37627,21 @@
       ],
       "title": ""
     },
+    "Alvin Goldman, 1976": {
+      "aliases": [
+        "Alvin Goldman, 1976",
+        "Alvin Goldman (1976)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Alvin Goldman, 1976"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md"
+      ],
+      "title": ""
+    },
     "Alvin Weinberg, 1961": {
       "aliases": [
         "Alvin Weinberg, 1961",
@@ -40946,6 +41041,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md",
         "wiki/facts/uk/Hargreaves 1996 TTA Lecture.md"
       ],
       "title": ""
@@ -41670,6 +41766,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md",
         "wiki/facts/uk/Hargreaves 1996 TTA Lecture.md"
       ],
       "title": ""
@@ -52728,6 +52825,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md",
         "wiki/arguments/journal-articles/International Review of Theoretical Psychologies/Argument_Nielsen_2021_IRTP.md",
         "wiki/concepts/educational-leadership-administration/Neo-Taylorism.md",
         "wiki/concepts/educational-philosophy/Learnification.md",
@@ -54443,6 +54541,21 @@
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Reiss_Bernhard_2014_MathematicsEducation.md"
       ],
       "title": "Lerngelegenheiten angehender Mathematiklehrkräfte für die Sekundarstufe I im internationalen Vergleich"
+    },
+    "Boaler et al., 2000": {
+      "aliases": [
+        "Boaler et al., 2000",
+        "Boaler et al. (2000)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Boaler et al., 2000"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md"
+      ],
+      "title": ""
     },
     "Boardman & Woodruff, 2004": {
       "aliases": [
@@ -66526,6 +66639,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md",
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Peterson_2016_IJRME.md",
         "wiki/arguments/reports-policy-documents/Argument_Cowen_2015_CHESS.md",
         "wiki/concepts/educational-policy-reform/Evidence-Based Education.md",
@@ -78859,6 +78973,21 @@
       "seen_in": [],
       "title": "Adult/child ratio and group size in early childhood education or care to promote the development of children aged 0–5 years: A systematic review."
     },
+    "Daliri-Ngametua & Hardy, 2022": {
+      "aliases": [
+        "Daliri-Ngametua & Hardy, 2022",
+        "Daliri-Ngametua & Hardy (2022)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Daliri-Ngametua & Hardy, 2022"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md"
+      ],
+      "title": ""
+    },
     "Dall'Alba & Tse, 1996": {
       "aliases": [
         "Dall'Alba & Tse, 1996",
@@ -88196,6 +88325,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Edovald_Nevill_2021_ECNUROE.md",
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md",
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md",
         "wiki/concepts/research-methodology/Model Dependency.md",
         "wiki/concepts/research-methodology/Preregistration.md",
@@ -88224,6 +88354,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Revai(Ed.)_2022_OECD/Argument_Revai_2022_ChangingLandscape.md",
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md",
         "wiki/arguments/journal-articles/Educational Research/Argument_Rickinson_2022_EducRes.md",
         "wiki/concepts/educational-policy-reform/Evidence Ecosystem.md"
       ],
@@ -90650,6 +90781,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Examining the impact of inference instruction on the literal and inferential comprehension of skilled and less skilled readers: A meta-analytic review"
+    },
+    "Ellen Condliffe Lagemann, 2000": {
+      "aliases": [
+        "Ellen Condliffe Lagemann, 2000",
+        "Ellen Condliffe Lagemann (2000)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Ellen Condliffe Lagemann, 2000"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md"
+      ],
+      "title": ""
     },
     "Ellen et al., 2011": {
       "aliases": [
@@ -93754,6 +93900,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md",
         "wiki/arguments/journal-articles/International Review of Theoretical Psychologies/Argument_Nielsen_2021_IRTP.md"
       ],
       "title": ""
@@ -99961,6 +100108,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md",
         "wiki/facts/us/Coleman Report 1966.md",
         "wiki/facts/us/Tennessee STAR Project 1985-1989.md"
       ],
@@ -100938,6 +101086,21 @@
         "wiki/arguments/reports-policy-documents/Argument_Zierer_2015_KAS.md"
       ],
       "title": "Zurück zum Kerngeschäft"
+    },
+    "Friedrich Hayek, 1945": {
+      "aliases": [
+        "Friedrich Hayek, 1945",
+        "Friedrich Hayek (1945)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Friedrich Hayek, 1945"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md"
+      ],
+      "title": ""
     },
     "Friedrich Schneider, 1943": {
       "aliases": [
@@ -105935,6 +106098,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md",
         "wiki/facts/uk/Hargreaves 1996 TTA Lecture.md"
       ],
       "title": ""
@@ -107799,7 +107963,6 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md",
         "wiki/concepts/research-methodology/Validity as Inferences.md",
         "wiki/persons/uk/Dylan Wiliam.md",
         "wiki/theories/educational-philosophy/Goldman's Discrimination Theory of Knowledge.md"
@@ -111516,6 +111679,21 @@
         "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
       ],
       "title": "Translation equivalence across PISA countries"
+    },
+    "Grissmer, 1999": {
+      "aliases": [
+        "Grissmer, 1999",
+        "Grissmer (1999)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Grissmer, 1999"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md"
+      ],
+      "title": ""
     },
     "Groeninx van Zoelen, 2023": {
       "aliases": [
@@ -116228,6 +116406,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md",
         "wiki/arguments/reports-policy-documents/Argument_WorldBank_2019_Teach.md",
         "wiki/concepts/research-methodology/Validity as Inferences.md",
         "wiki/persons/uk/Dylan Wiliam.md"
@@ -116323,6 +116502,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md",
         "wiki/facts/us/California Class Size Reduction 1996.md",
         "wiki/facts/us/Tennessee STAR Project 1985-1989.md"
       ],
@@ -117896,6 +118076,21 @@
       "seen_in": [],
       "title": "Learning strategies: A synthesis and conceptual model"
     },
+    "Hattie & Hamilton, 2020": {
+      "aliases": [
+        "Hattie & Hamilton, 2020",
+        "Hattie & Hamilton (2020)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Hattie & Hamilton, 2020"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md"
+      ],
+      "title": ""
+    },
     "Hattie & Hansford, 1982": {
       "aliases": [
         "Hattie & Hansford, 1982",
@@ -118125,6 +118320,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md",
         "wiki/arguments/journal-articles/Kultura i Wychowanie/Argument_Sarbiewska_2019_KiW.md",
         "wiki/concepts/competency-and-assessment/Success Criteria.md",
         "wiki/concepts/curriculum/Learning Intentions.md",
@@ -118197,6 +118393,7 @@
       ],
       "isbn": "9780415479783",
       "seen_in": [
+        "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md",
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Beywl_Zierer_2014_TranslationAndRevision.md",
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Demantowsky_Waldis_2014_HistoryEducation.md",
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Kremers_2014_CooperativeLearning.md",
@@ -118210,6 +118407,7 @@
         "wiki/arguments/journal-articles/Comparative Education/Argument_Deng_2016_CE.md",
         "wiki/arguments/journal-articles/Critical Education/Argument_Johnson_2023_CritEduc.md",
         "wiki/arguments/journal-articles/Educational Philosophy and Theory/Argument_Rømer_2018_EPT.md",
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md",
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md",
         "wiki/arguments/journal-articles/Journal of Education & Social Policy/Argument_Blass_2020_JESP.md",
         "wiki/arguments/journal-articles/Journal of Education Policy/Argument_Simpson_2017_JEdPolicy.md",
@@ -118234,9 +118432,7 @@
         "wiki/concepts/educational-philosophy/Scientism.md",
         "wiki/concepts/educational-policy-reform/Class Size.md",
         "wiki/concepts/educational-policy-reform/Evidence-Based Education.md",
-        "wiki/concepts/educational-technology/Extracurricular Activities.md",
-        "wiki/concepts/instruction-pedagogy/Barometer of Achievement.md",
-        "wiki/concepts/instruction-pedagogy/Classroom Management.md"
+        "wiki/concepts/educational-technology/Extracurricular Activities.md"
       ],
       "title": "Visible Learning: A Synthesis of Over 800 Meta-Analyses Relating to Achievement"
     },
@@ -118345,6 +118541,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md",
         "wiki/arguments/journal-articles/Journal of Educational Psychology/Argument_Cartiff_2021_JEP.md",
         "wiki/concepts/educational-policy-reform/Class Size.md",
         "wiki/concepts/instruction-pedagogy/Feedback.md",
@@ -118653,6 +118850,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md",
         "wiki/concepts/educational-policy-reform/Local Knowledge in Evidence-Based Policy.md",
         "wiki/persons/uk/Dylan Wiliam.md",
         "wiki/theories/political-economy-geopolitics/Tullock's Bureaucracy Theory.md"
@@ -127956,6 +128154,21 @@
       ],
       "title": ""
     },
+    "Imsen, 2011": {
+      "aliases": [
+        "Imsen, 2011",
+        "Imsen (2011)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Imsen, 2011"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md"
+      ],
+      "title": ""
+    },
     "Inel & Sezer, 2017": {
       "aliases": [
         "Inel & Sezer, 2017",
@@ -129313,6 +129526,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md",
         "wiki/methods/quantitative/Omega-Squared.md"
       ],
       "title": ""
@@ -131183,7 +131397,23 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md",
         "wiki/facts/us/California Class Size Reduction 1996.md"
+      ],
+      "title": ""
+    },
+    "Jeremy Hardie, 2012": {
+      "aliases": [
+        "Jeremy Hardie, 2012",
+        "Jeremy Hardie (2012)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Jeremy Hardie, 2012"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md"
       ],
       "title": ""
     },
@@ -132428,6 +132658,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Education Sciences/Argument_Larsen_2019_EducSci.md",
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md",
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Terhart_2011_JCS.md",
         "wiki/concepts/educational-philosophy/Research Cage.md",
         "wiki/facts/finland/Framework Curriculum 1994.md",
@@ -147298,6 +147529,21 @@
       ],
       "title": ""
     },
+    "Ladwig, 2019": {
+      "aliases": [
+        "Ladwig, 2019",
+        "Ladwig (2019)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Ladwig, 2019"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md"
+      ],
+      "title": ""
+    },
     "Lag & Saele, 2019": {
       "aliases": [
         "Lag & Saele, 2019",
@@ -148440,6 +148686,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md",
         "wiki/concepts/educational-philosophy/Research Cage.md"
       ],
       "title": ""
@@ -149507,6 +149754,21 @@
         "wiki/arguments/books/Darwish_2009_Queens/Argument_Darwish_2009_Queens.md",
         "wiki/concepts/curriculum/Curriculum as Process.md",
         "wiki/concepts/teacher-education/Teacher-as-Researcher.md"
+      ],
+      "title": ""
+    },
+    "Lawrence Stenhouse, 1980": {
+      "aliases": [
+        "Lawrence Stenhouse, 1980",
+        "Lawrence Stenhouse (1980)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Lawrence Stenhouse, 1980"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md"
       ],
       "title": ""
     },
@@ -150582,6 +150844,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md",
         "wiki/concepts/research-methodology/Validity as Inferences.md",
         "wiki/methods/quantitative/Randomised Controlled Trials.md"
       ],
@@ -152124,6 +152387,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md",
         "wiki/facts/us/California Class Size Reduction 1996.md",
         "wiki/facts/us/Tennessee STAR Project 1985-1989.md"
       ],
@@ -153847,24 +154111,6 @@
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
       ],
       "title": "Peer reviews of Hattie's Visible Learning (VL)"
-    },
-    "Lilley, 2022": {
-      "aliases": [
-        "Lilley, 2022",
-        "Lilley (2022)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Lilley, 2022"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/curriculum/Learning Intentions.md",
-        "wiki/concepts/educational-policy-reform/Performativity of Measurement.md",
-        "wiki/concepts/instruction-pedagogy/Critiques of Visible Learning.md",
-        "wiki/facts/australia/Victorian HITS and Literacy Toolkit.md"
-      ],
-      "title": ""
     },
     "Lim & Kwek, 2006": {
       "aliases": [
@@ -163277,7 +163523,9 @@
         "Marzano et al., 2001"
       ],
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md"
+      ],
       "title": "Classroom instruction that works: Research-based strategies for increasing student achievement"
     },
     "Marzano et al., 2004": {
@@ -166266,6 +166514,21 @@
       ],
       "title": ""
     },
+    "McKnight & Whitburn, 2018": {
+      "aliases": [
+        "McKnight & Whitburn, 2018",
+        "McKnight & Whitburn (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "McKnight & Whitburn, 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md"
+      ],
+      "title": ""
+    },
     "McKnight, 2016": {
       "aliases": [
         "McKnight, 2016",
@@ -168241,6 +168504,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md",
         "wiki/concepts/research-methodology/Criterion-related Validity.md",
         "wiki/concepts/research-methodology/Validity as Inferences.md",
         "wiki/persons/uk/Dylan Wiliam.md"
@@ -171645,6 +171909,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/educational-technology/Generative Artificial Intelligence.md"
+      ],
+      "title": ""
+    },
+    "Molnar et al., 1999": {
+      "aliases": [
+        "Molnar et al., 1999",
+        "Molnar et al. (1999)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Molnar et al., 1999"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md"
       ],
       "title": ""
     },
@@ -176638,7 +176917,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md"
+        "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md",
+        "wiki/facts/us/Reading First.md"
       ],
       "title": "Teaching children to read"
     },
@@ -178688,6 +178968,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md",
         "wiki/arguments/journal-articles/International Review of Theoretical Psychologies/Argument_Nielsen_2021_IRTP.md"
       ],
       "title": ""
@@ -194459,6 +194740,21 @@
       ],
       "title": "Thailand: Issues in Education"
     },
+    "Pupil Premium Toolkit, 2011": {
+      "aliases": [
+        "Pupil Premium Toolkit, 2011",
+        "Pupil Premium Toolkit (2011)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Pupil Premium Toolkit, 2011"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md"
+      ],
+      "title": ""
+    },
     "Puranik, 2017": {
       "aliases": [
         "Puranik, 2017",
@@ -196433,6 +196729,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md",
         "wiki/facts/us/California Class Size Reduction 1996.md"
       ],
       "title": ""
@@ -197803,6 +198100,21 @@
       ],
       "title": ""
     },
+    "Reid, 2019": {
+      "aliases": [
+        "Reid, 2019",
+        "Reid (2019)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Reid, 2019"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md"
+      ],
+      "title": ""
+    },
     "Reifman et al., 2001": {
       "aliases": [
         "Reifman et al., 2001",
@@ -198572,6 +198884,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md",
         "wiki/facts/uk/Hargreaves 1996 TTA Lecture.md"
       ],
       "title": ""
@@ -200715,6 +201028,21 @@
       ],
       "title": ""
     },
+    "Robert Marzano, 1998": {
+      "aliases": [
+        "Robert Marzano, 1998",
+        "Robert Marzano (1998)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Robert Marzano, 1998"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md"
+      ],
+      "title": ""
+    },
     "Robert Nola, 2011": {
       "aliases": [
         "Robert Nola, 2011",
@@ -200789,6 +201117,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/instruction-pedagogy/Jigsaw.md"
+      ],
+      "title": ""
+    },
+    "Robert Slavin, 1987": {
+      "aliases": [
+        "Robert Slavin, 1987",
+        "Robert Slavin (1987)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Robert Slavin, 1987"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md"
       ],
       "title": ""
     },
@@ -201109,6 +201452,21 @@
         "wiki/arguments/journal-articles/Educational Research/Argument_Nelson_2017_EducRes.md",
         "wiki/arguments/journal-articles/Leadership and Policy in Schools/Argument_Brown_Greany_2018_LPS.md",
         "wiki/concepts/educational-policy-reform/Research-Engaged School.md"
+      ],
+      "title": ""
+    },
+    "Roberts, 2016": {
+      "aliases": [
+        "Roberts, 2016",
+        "Roberts (2016)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Roberts, 2016"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md"
       ],
       "title": ""
     },
@@ -202703,6 +203061,21 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Philosophy & Technology/Argument_Jovchevski_2026_PT.md",
         "wiki/concepts/educational-technology/Trust Calibration.md"
+      ],
+      "title": ""
+    },
+    "Rose & Eriksson-Lee, 2017": {
+      "aliases": [
+        "Rose & Eriksson-Lee, 2017",
+        "Rose & Eriksson-Lee (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Rose & Eriksson-Lee, 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md"
       ],
       "title": ""
     },
@@ -206683,6 +207056,21 @@
       "seen_in": [],
       "title": "The effect of using metacognitive strategies for solving geometry problems on students' achievement and attitude"
     },
+    "Sahlberg & Bower, 2015": {
+      "aliases": [
+        "Sahlberg & Bower, 2015",
+        "Sahlberg & Bower (2015)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Sahlberg & Bower, 2015"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md"
+      ],
+      "title": ""
+    },
     "Sahlberg, 2012": {
       "aliases": [
         "Sahlberg, 2012",
@@ -207563,6 +207951,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md",
         "wiki/concepts/research-methodology/Validity as Inferences.md",
         "wiki/methods/quantitative/Randomised Controlled Trials.md"
       ],
@@ -214754,6 +215143,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Zhang_2022_EPR.md",
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md",
         "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md"
       ],
       "title": "Scientific Research in Education"
@@ -218270,6 +218660,21 @@
       ],
       "title": ""
     },
+    "Slater et al., 2012": {
+      "aliases": [
+        "Slater et al., 2012",
+        "Slater et al. (2012)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Slater et al., 2012"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md"
+      ],
+      "title": ""
+    },
     "Slater, 1964": {
       "aliases": [
         "Slater, 1964",
@@ -220332,6 +220737,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md",
         "wiki/facts/us/California Class Size Reduction 1996.md",
         "wiki/facts/us/Tennessee STAR Project 1985-1989.md"
       ],
@@ -223194,6 +223600,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "A meta-analysis of adventure therapy program outcomes."
+    },
+    "Stecher & Bohrnstedt, 2002": {
+      "aliases": [
+        "Stecher & Bohrnstedt, 2002",
+        "Stecher & Bohrnstedt (2002)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Stecher & Bohrnstedt, 2002"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md"
+      ],
+      "title": ""
     },
     "Stecher et al., 1998": {
       "aliases": [
@@ -241145,6 +241566,21 @@
       ],
       "title": ""
     },
+    "WWC, 2011": {
+      "aliases": [
+        "WWC, 2011",
+        "WWC (2011)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "WWC, 2011"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md"
+      ],
+      "title": ""
+    },
     "WWC, 2013": {
       "aliases": [
         "WWC, 2013",
@@ -245097,6 +245533,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md",
         "wiki/arguments/journal-articles/Australian Educational Researcher/Argument_Skourdoumbis_2024_AER.md",
         "wiki/arguments/journal-articles/Educational Research Review/Argument_Hagevold_Forsstrom_Keles_2026_ERR.md",
         "wiki/concepts/curriculum/Learning Intentions.md",
@@ -246138,6 +246575,21 @@
       ],
       "title": ""
     },
+    "Wickline, 1971": {
+      "aliases": [
+        "Wickline, 1971",
+        "Wickline (1971)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Wickline, 1971"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md"
+      ],
+      "title": ""
+    },
     "Wickline, 2003": {
       "aliases": [
         "Wickline, 2003",
@@ -246734,6 +247186,21 @@
         "wiki/arguments/journal-articles/Review of Education/Argument_Hogan_2013_ROE.md"
       ],
       "title": "Keeping learning on track: Classroom learning and the regulation of assessment"
+    },
+    "Wiliam, 2016": {
+      "aliases": [
+        "Wiliam, 2016",
+        "Wiliam (2016)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Wiliam, 2016"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md"
+      ],
+      "title": ""
     },
     "Wilkens-King, 1984": {
       "aliases": [
@@ -247436,6 +247903,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/theories/curriculum/Explicit Critical Thinking Instruction.md"
+      ],
+      "title": ""
+    },
+    "Willingham, 2018": {
+      "aliases": [
+        "Willingham, 2018",
+        "Willingham (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Willingham, 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md"
       ],
       "title": ""
     },
@@ -251557,6 +252039,21 @@
       ],
       "title": "The Unwritten Rules of Engagement: Social Class Differences in Undergraduates' Academic Strategies"
     },
+    "Yeh et al., 2018": {
+      "aliases": [
+        "Yeh et al., 2018",
+        "Yeh et al. (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Yeh et al., 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md"
+      ],
+      "title": ""
+    },
     "Yeh, 2013": {
       "aliases": [
         "Yeh, 2013",
@@ -253525,6 +254022,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Peterson_1987_OpenCourt/Argument_Peterson_1987_OpenCourt_Ch08.md"
+      ],
+      "title": ""
+    },
+    "Zenderland, 1998": {
+      "aliases": [
+        "Zenderland, 1998",
+        "Zenderland (1998)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Zenderland, 1998"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md"
       ],
       "title": ""
     },
@@ -257778,6 +258290,21 @@
       ],
       "title": ""
     },
+    "哈蒂, 2003": {
+      "aliases": [
+        "哈蒂, 2003",
+        "哈蒂 (2003)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "哈蒂, 2003"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md"
+      ],
+      "title": ""
+    },
     "哈蒂, 2009": {
       "aliases": [
         "哈蒂, 2009",
@@ -257789,6 +258316,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md",
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Koller_2014_WhatWorks.md",
         "wiki/arguments/journal-articles/Educational Philosophy and Theory/Argument_Rømer_2018_EPT.md",
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Terhart_2011_JCS.md",
@@ -258141,6 +258669,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/facts/finland/Finnish National Board of Education.md"
+      ],
+      "title": ""
+    },
+    "威廉, 2014": {
+      "aliases": [
+        "威廉, 2014",
+        "威廉 (2014)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "威廉, 2014"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md"
       ],
       "title": ""
     },
@@ -259916,6 +260459,21 @@
       ],
       "title": ""
     },
+    "柯林斯, 2017": {
+      "aliases": [
+        "柯林斯, 2017",
+        "柯林斯 (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "柯林斯, 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md"
+      ],
+      "title": ""
+    },
     "核心主张, 2015": {
       "aliases": [
         "核心主张, 2015",
@@ -261326,6 +261884,21 @@
       "seen_in": [
         "wiki/persons/belgium/Dirk Van Damme.md",
         "wiki/persons/us/Vivian Tseng.md"
+      ],
+      "title": ""
+    },
+    "萨尔伯格和鲍尔, 2015": {
+      "aliases": [
+        "萨尔伯格和鲍尔, 2015",
+        "萨尔伯格和鲍尔 (2015)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "萨尔伯格和鲍尔, 2015"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md"
       ],
       "title": ""
     },
