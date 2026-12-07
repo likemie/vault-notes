@@ -539,6 +539,7 @@ updated: 2026-12-07
 
 > [!evidence-grid] 使用此方法的核心代表研究
 > - **[[Visible Learning]]** Hattie (2009) 综合 800 多项[[Meta-analysis|元分析]]的开创性巨型综合项目。[[Argument_Terhart_2011_JCS|(Terhart, 2011)]]
+> - **Visible Learning 方法论更新与批评回应** [[Argument_Hattie_Hamilton_2020_Corwin|Hattie and Hamilton (2020)]] 将数据库扩展至 1,600 余项元分析（9.6 万项研究、逾 3 亿名学生、273 项影响因素），取消排名并改按七大领域与三十二个子领域组织，结合 2009–2019 年效应量演变回应七类元分析批评与七类体系批评（pp. 1–25）。
 > - **二阶综合[[Epistemology|认识论]]审计与修补金字塔批判** [[Argument_Terhart_2011_JCS|Terhart (2011)]] 与 [[Argument_Terhart_2014_HolyGrail|Terhart (2014)]] 对《可见的学习》816 项元分析开展方法学审读与认识论解构，剖析底层文献 10–20 年时滞脱节与质控标准缺位，指出粗放累加导致的经验信息损耗，并论证巨型综合筑起的是需无休止局部修补的庞大金字塔，破除终极圣杯神话。
 > - **[[EEF Teaching and Learning Toolkit]]** 英国[[Education Endowment Foundation|教育捐赠基金会]]以[[Effect Size|效应量]]与额外学习月数排名 30+ 类教育干预的循证政策工具。[[Argument_Wrigley_2019_ERE|(Wrigley & McCusker, 2019)]]
 > - **[[Creativity\|创造力]]全领域二阶元分析** [[Argument_Runco_2026_CRJ\|Runco et al. (2026)]] 综合 52 项一阶元分析（2,609 项原始研究、124 万被试），运用 [[Correlated and Hierarchical Effects Model\|CHE]] 与 [[Robust Variance Estimation\|RVE]] 确立创造力[[Predictive Validity\|预测效度]]与教育干预效应。
@@ -616,3 +617,4 @@ updated: 2026-12-07
 > - [[Argument_Unal_2026_JECR|Ünal et al. (2026)]] — 运用二阶元分析综合网络化学习环境中的[[Self-Regulated Learning|自主调节学习]]成效，评估方法学质量对合并效应的调节作用。
 > - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 批判 [[EEF Teaching and Learning Toolkit|EEF 工具包]]将二阶元分析效应量换算为“进步月数”时掩盖研究离散度、构念混杂与因果机制（pp. 114–123）。
 > - [[Argument_Wiliam_2019_ERE|Wiliam (2019)]] — 明确断言元-元分析在教育政策制定中毫无作用，并将 Wrigley 与 McCusker 的批判转化为审查单篇元分析可信度的十一项核查清单。
+> - [[Argument_Hattie_Hamilton_2020_Corwin|Hattie and Hamilton (2020)]] — 基于 1,600 余项元分析系统回应二阶元分析方法论争议，以“教育版 TripAdvisor”隐喻界定概率性证据边界并取消效应量排名（pp. 7–21）。

@@ -51,7 +51,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-12
-updated: 2026-11-03
+updated: 2026-12-07
 ---
 
 ---
@@ -111,6 +111,9 @@ updated: 2026-11-03
 > [!claim] [[Niklas Luhmann\|Luhmann, N.]] & Schorr, K.-E.
 > **因果技术的先天赤字** 教育系统宣称以人为加工对象并试图塑造其个性与未来，但由于心灵系统与心理过程对于外部交流具有操作封闭性，教育者永远无法精确预测或控制学生的内在认知反应；教育所宣称的长期育人功效必须推迟至未知的未来世界才能显现，这导致教育在本质上缺乏一种能确保投入必然产出预期成果的因果技术，构成了永久性的技术赤字。（Luhmann & Schorr, 1979）
 
+> [!claim] [[Lars Qvortrup|Qvortrup, L.]]
+> **微观教学中的情境相对因果计划与反馈修正** [[Lars Qvortrup|拉尔斯·克沃特鲁普]]（Lars Qvortrup）将卢曼与舍尔（Luhmann & Schorr, 1982a, 1982b）的教育技术赤字理论引入微观课堂教学与[[Visible Learning|可见的学习]]辩护，指出所有教师均在面向结果的努力效果无法完全预测的条件下工作。教师无法依赖机械的输入输出因果规则，而必须行使[[Professional Judgment|专业判断]]，依据“最可能有效”的统计概率知识制定情境相对的因果计划，主要面向事后可变因素调整行动，并将[[Feedback|反馈]]作为持续修正机制。[[Argument_Qvortrup_2019_NordSTEP|(Qvortrup, 2019)]]
+
 ---
 
 > [!concept-proposition] 命题二｜[[Ontology|本体论]]层面的不确定性催生了对量化硬事实与政策行动方案的代偿性依赖
@@ -165,3 +168,4 @@ updated: 2026-11-03
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Steiner-Khamsi_2024_CE\|Steiner-Khamsi, Martens, et al. (2024)]] — 结合数字化时代的信息过载环境，将教育的技术赤字作为揭示主权国家何以持续向国际组织购买[[Policy Brokerage\|政策中介]]工具的核心生态机制。
+> - [[Argument_Qvortrup_2019_NordSTEP|Qvortrup (2019)]] — 将教育技术赤字应用于微观课堂教学，论证教师须借助专业判断、情境相对因果计划与持续反馈来应对成效不可预测性。

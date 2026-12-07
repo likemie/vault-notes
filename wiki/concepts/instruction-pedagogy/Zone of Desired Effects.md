@@ -104,7 +104,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-10-16"
-updated: 2026-12-05
+updated: 2026-12-07
 ---
 
 > [!def] Zone of Desired Effects
@@ -308,6 +308,7 @@ updated: 2026-12-05
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Hattie_2005_ACER|Hattie (2005)]] — 奠定 $d=0.40$ 关节点“相对有效性”判准的系统阐述，主张高于该阈值的干预方具有超越常规教学的增值意义（pp. 16–19）。
 > - [[Argument_Hattie_2015_Paideia|Hattie (2015b)]] — 结合澳大利亚 NAPLAN 小学与中学自然增幅差异，修正将 $d=0.40$ 视为绝对戒律的解读，将其重新定位为比较讨论的起点。
+> - [[Argument_Hattie_Hamilton_2020_Corwin|Hattie and Hamilton (2020)]] — 确认 1,600 余项元分析均值仍为 $d=0.40$，但警示不可脱离结果广度、干预成本与实施难度机械套用，仅将其作为相对零假设的基准（pp. 13–14）。
 > - [[Argument_Terhart_2011_JCS|Terhart (2011)]] — 汇总《可见的学习》六大领域均值为 $d=0.40$ 的分布结构，并剖析气压计四级区间的单维度局限（pp. 432–433）。
 > - [[Argument_Bergeron_2017_MJE|Bergeron and Rivard (2017)]] — 数理审计揭示微弱相关（$r=0.196, R^2=3.85\%$）虚增至 $d=0.40$ 机制，并以基准反转证实期望效应区缺乏客观绝对分界性（pp. 240–242）。
 > - [[Argument_Johnson_2023_CritEduc|Johnson and Janzen (2023)]] — 系统批判《[[Visible Learning|可见的学习]]》期望效应区与铰接点的统计学缺陷，揭示其作为[[Neo-Taylorism|新泰勒主义]]规训工具与财政紧缩借口的治理功能。

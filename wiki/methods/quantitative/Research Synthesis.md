@@ -142,6 +142,7 @@ updated: 2026-12-07
 > - **“粗糙输入导致荒谬输出”（Garbage In, Garbage Out, GIGO）** 统计模型无法纠正底层实证研究在抽样偏差、测量误差与因果识别上的根本缺陷；如果放弃对[[Primary and Secondary Documents|原始文献]]的质量筛选，汇聚出的庞大数据库只会生产具有假性精确感的误导性数字。
 > - **[[Publication Bias|发表偏倚]]（Publication Bias）侵蚀** 学术发表与商业项目倾向于发表具有[[Statistical Significance|统计显著性]]或正向效应的成果，未发表的零结果或负结果被系统性遗漏，导致研究综合计算出的[[Effect Size|效应量]]天然偏高。
 > - **去情境化的平均数陷阱** 将学前、小学、中学乃至成人教育，或不同学科领域的干预强行压缩为一个宏观平均数，极易导致“[[Ecological Fallacy|生态学谬误]]”，抹杀特定群体（如弱势儿童）起效的关键机制。
+> - **便利样本偏差与官僚过滤张力** 现实中有条件参与长期随机试验的学校往往具备更强的配合意愿、资源与研究者信任基础，使大规模研究综合实际汇总的样本仍接近[[Convenience Sampling|便利样本]]而非目标总体的[[Random Sampling|随机样本]]，且缺乏因果机制理论支撑时仍难克服归纳外推困境；在集中化教育官僚体系中，简化的效应量综合虽降低了高层审查专家的监督成本，却以牺牲一线实践关联性为代价 [[Argument_Cowen_2019_ERE|(Cowen, 2019)]]。
 > - **补救与防范方式** 设立前置质量门槛与准入规程，运用[[Funnel Plot|漏斗图]]与[[Trim and Fill Method|剪补法]]诊断发表偏倚，开展严格的学段与学科亚组分析，并在报告结论时遵循[[Pragmatic Paradigm|实用主义]]原则，将证据定位于反思探究假设而非刚性行政指令。
 
 ---
@@ -164,3 +165,4 @@ updated: 2026-12-07
 > - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch17|Cohen et al. (2011, Ch17)]] — 将研究综合界定为整合多篇实证成果以为政策和实践提供高质量证据基础的方法家族。
 > - [[Argument_Steiner-Khamsi_2024_UNESCO|Steiner-Khamsi, Faul, et al. (2024)]] — 阐述乌干达[[Center for Rapid Evidence Synthesis|快速证据综合中心]]（ACRES）在数周内产出政策实证简报的治理机制。
 > - [[Argument_Wadhwa_2024_RER|Wadhwa et al. (2024)]] — 在跨国阅读与数学教育干预综述中阐明研究综合的证据评级与方法学筛选标准。
+> - [[Argument_Cowen_2019_ERE|Cowen (2019)]] — 揭示大规模实验研究综合仍受限于便利样本偏差与归纳外推困境，并从图洛克官僚制模型解释简化效应量综合为何在政策治理中得以维系。

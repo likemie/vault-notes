@@ -5329,6 +5329,15 @@
     ]
   },
   {
+    "title": "Biologism",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Biologism.md",
+    "aliases": [
+      "生物主义",
+      "生物学还原论"
+    ]
+  },
+  {
     "title": "Blind Spot in Observation",
     "type": "concept",
     "path": "wiki/concepts/educational-philosophy/Blind Spot in Observation.md",
@@ -6016,6 +6025,16 @@
       "第一级与第二级情感",
       "第一级情感与第二级情感",
       "first-order and second-order emotion"
+    ]
+  },
+  {
+    "title": "Folk-View of Science",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Folk-View of Science.md",
+    "aliases": [
+      "民间科学观",
+      "folk view of science",
+      "民间观点"
     ]
   },
   {
@@ -19477,7 +19496,8 @@
     "type": "concept",
     "path": "wiki/concepts/science-communication/Interpretation Community.md",
     "aliases": [
-      "解释共同体"
+      "解释共同体",
+      "解释社群"
     ]
   },
   {
@@ -29168,6 +29188,15 @@
     "aliases": [
       "深度访谈",
       "in-depth interviews"
+    ]
+  },
+  {
+    "title": "Inference to the Best Explanation",
+    "type": "method",
+    "path": "wiki/methods/qualitative/Inference to the Best Explanation.md",
+    "aliases": [
+      "最佳解释推理",
+      "IBE"
     ]
   },
   {

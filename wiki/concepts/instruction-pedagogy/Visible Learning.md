@@ -567,6 +567,7 @@ updated: 2026-12-07
 > - [[Argument_Hattie_2005_ACER|Hattie (2005)]] — 奠定 VL 理论与统计框架，提出 $d=0.40$ 关节点、30% 教师方差贡献、[[Assessment Tools for Teaching and Learning|asTTle]] 形成性三提问与[[Learning Progression|学业进阶]]共享语言。
 > - [[Argument_Hattie_2015_SOTLP|Hattie (2015a)]] — 提炼八项教师思维框架、DIE 教学循环及高等教育情境下的六项高影响条件。
 > - [[Argument_Hattie_2015_Paideia|Hattie (2015b)]] — 回应方法学与学习层次质疑，阐明 $d=0.40$ 作为比较起点的语境条件、Rowland 测试反馈分化（$d=0.03$ 至 $0.73$）与三项民主[[Problematisation|问题化]]追问。
+> - [[Argument_Hattie_Hamilton_2020_Corwin|Hattie and Hamilton (2020)]] — 综合 1,600 余项元分析与 273 项影响因素系统回应方法论批评，取消排名改按七大领域排序，提出“教育版 TripAdvisor”隐喻与 DIIE 实施框架（pp. 1–25）。
 > - [[Argument_Hansen_2015_Paideia|Hansen et al. (2015)]] — 梳理北欧学界接受谱系，将 VL 核心压缩为教师持续评估自身教学影响的专业姿态。
 > - [[Argument_Laursen_2015_Paideia|Laursen (2015)]] — 对照丹麦本土实证与国际教学综合，发现学生社会背景解释力显著强于国家文化，并指出频繁测试边际效应与反馈问项口径偏差。
 > - [[Argument_ONeill_2012_NZJES|O'Neill (2012)]] — 解剖新西兰财政部 2011 年简报如何过滤原著警示，借混淆师生比与大学评教“教学质量”为削减教育投入辩护。
