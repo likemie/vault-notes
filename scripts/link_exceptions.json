@@ -2495,6 +2495,14 @@
     {
       "sentence": "六类追踪数据同时盯住教师支持、课堂实景与州统考趋势",
       "target": "wiki/concepts/instruction-pedagogy/Teacher Support for Students.md"
+    },
+    {
+      "sentence": "全学区综合性改革涉及多维目标且缺乏共识性成功标准，同一组混合证据会在不同利益相关者的政治议程、既有立场与个人经验过滤下分化为相反的成败裁决。",
+      "target": "wiki/concepts/competency-and-assessment/Success Criteria.md"
+    },
+    {
+      "sentence": "**关键分歧** 在缺乏共识性成功标准的综合改革中，数据本身无法自动产出决策结论；利益相关者对何种结果最重要的价值排序直接决定了同一组证据被解读为成功证明还是失败铁证。",
+      "target": "wiki/concepts/competency-and-assessment/Success Criteria.md"
     }
   ]
 }

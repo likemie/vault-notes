@@ -6,7 +6,7 @@ aliases:
 summary: "通过减少系统中的可用选项数量使社会情境变得更可预测的过程，常用于分析权力如何组织选择空间。"
 type: concept
 domain: "educational-philosophy"
-related_count: 13
+related_count: 19
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -21,10 +21,16 @@ related_concepts:
   - "[[Determinism]]"
   - "[[Atomisation of Knowledge and Skills]]"
   - "[[Evidence-Based Education]]"
+  - "[[Academic Achievement]]"
   - "[[Latour's Metrology]]"
-  - "[[Professional Judgment]]"
-  - "[[Value-Based Education]]"
+  - "[[Ontology]]"
   - "[[Tracking]]"
+  - "[[Test-Based Accountability]]"
+  - "[[Verschulung]]"
+  - "[[Critique of Evidence-Based Education]]"
+  - "[[Professional Judgment]]"
+  - "[[Operationalization]]"
+  - "[[Value-Based Education]]"
 related_theories:
   - "[[Complexity Theory]]"
 related_methods:
@@ -46,7 +52,7 @@ updated: 2026-12-07
 ---
 
 > [!def] Complexity Reduction
-> 复杂性化简（Complexity Reduction）是由格特·比斯塔（[[Gert Biesta]]）引入教育哲学的核心概念，指通过减少系统内各要素可用的行动选项数量，使原本作为开放、递归、符号系统的社会情境变得更具规律性与可预测性（[[Argument_Biesta_2010_SPE|Biesta, 2010, pp. 497–498]]）。该概念解释了为何在非[[Determinism|决定论]]的社会领域中某些干预仍能运转并呈现秩序，同时揭示这种秩序建构伴随权力行使与政治选择。
+> 复杂性化简（Complexity Reduction）是由[[Gert Biesta|格特·比斯塔]]（[[Gert Biesta]]）引入教育哲学的核心概念，指通过减少系统内各要素可用的行动选项数量，使原本作为开放、递归、符号系统的社会情境变得更具规律性与可预测性（[[Argument_Biesta_2010_SPE|Biesta, 2010, pp. 497–498]]）。该概念解释了为何在非[[Determinism|决定论]]的社会领域中某些干预仍能运转并呈现秩序，同时揭示这种秩序建构伴随权力行使与政治选择。
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 开放递归系统内部通过缩减行动者可用选项来减少输入与输出之间的可能组合，使规律与结构得以浮现的过程。
@@ -76,8 +82,8 @@ updated: 2026-12-07
 
 > [!feature] 核心要素
 > - **社会定位与物理隔离** 学校作为专门社会制度赋予人类学习特定社会位置，校舍建筑将学习从日常生活情境中隔离出来（[[Argument_Biesta_2010_SPE|Biesta, 2010, pp. 497–498]]）。
-> - **时间边界规制** 学年、课程表与教学大纲把学习活动置于明确的时间框架之内（[[Argument_Biesta_2010_SPE|Biesta, 2010, p. 498]]）。
-> - **人群编组与分阶段课程** 按年龄、能力或学业成就将学生编组，并通过分阶段课程使其接触统一内容，减少互动的随机性（[[Argument_Biesta_2010_SPE|Biesta, 2010, p. 498]]）。
+> - **时间边界规制** 学年、课程表与教学大纲把学习活动置于明确的时间框架之内。
+> - **人群编组与分阶段课程** 按年龄、能力或[[Academic Achievement|学业成就]]将学生编组，并通过分阶段课程使其接触统一内容，减少互动的随机性。
 > - **评估与考试筛选** 通过评估和考试制度，从学校教育海量可能结果中挑选出被认定为有价值的少数结果（[[Argument_Biesta_2010_SPE|Biesta, 2010, p. 498]]）。
 > - **商业组织参照** 快餐店同时缩减顾客与员工选项以实现快捷运转；呼叫中心通过话术规程确保全面覆盖便利接线员的处理顺序（[[Argument_Biesta_2010_SPE|Biesta, 2010, p. 497]]）。
 
@@ -108,11 +114,11 @@ updated: 2026-12-07
 
 ---
 
-> [!concept-proposition] 命题三｜复杂性化简为拉图尔计量学在教育现场落地提供了具体制度机制
+> [!concept-proposition] 命题三｜复杂性化简为[[Latour's Metrology|拉图尔计量学]]在教育现场落地提供了具体制度机制
 > **与实践论应用缺陷的衔接** 该命题说明循证教育干预之所以能在特定课堂奏效，依靠的是先行将课堂化简为接近实验室的受控环境。
 
 > [!claim] Biesta, G. J. J.
-> **教室中的着陆跑道建造** 复杂性化简将本体论维度的开放系统分析与实践维度的[[Latour's Metrology|拉图尔计量学]]连接起来。以一项在每日固定 45 分钟、按能力分组条件下证实有效的 [[Randomised Controlled Trials|RCT]] 阅读干预为例，学校若要实施该证据，须先行通过课表锁定时间、拆分班级分组与统一教学步骤完成三重化简，使课堂逼近实验室条件，这正是建造使科学事实得以流转的“着陆跑道”。[[Argument_Biesta_2010_SPE|(Biesta, 2010, pp. 497–499)]]
+> **教室中的着陆跑道建造** 复杂性化简将[[Ontology|本体论]]维度的开放系统分析与实践维度的[[Latour's Metrology|拉图尔计量学]]连接起来。以一项在每日固定 45 分钟、按[[Tracking|能力分组]]条件下证实有效的 [[Randomised Controlled Trials|RCT]] 阅读干预为例，学校若要实施该证据，须先行通过课表锁定时间、拆分班级分组与统一教学步骤完成三重化简，使课堂逼近实验室条件，这正是建造使科学事实得以流转的“着陆跑道”。[[Argument_Biesta_2010_SPE|(Biesta, 2010, pp. 497–499)]]
 
 ---
 
@@ -120,15 +126,15 @@ updated: 2026-12-07
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
 > | **社会秩序的生成机制** | 揭示开放系统如何通过缩减选项营造输入-输出规律 | 学校制度结构分析、商业流程组织比较 | Gert Biesta |
-> | **规范与权力维度** | 阐明规律属于社会建构，缩减选择本质上是行使权力的政治行为 | 课程统编、考试问责与教育治理权力分析 | Gert Biesta |
-> | **与实践论应用缺陷的衔接** | 说明学校化简机制充当实验室事实进入课堂的着陆跑道 | 循证干预实施条件与本土改造批判 | Gert Biesta |
+> | **规范与权力维度** | 阐明规律属于社会建构，缩减选择本质上是行使权力的政治行为 | 课程统编、[[Test-Based Accountability\|考试问责]]与教育治理权力分析 | Gert Biesta |
+> | **与实践论应用缺陷的衔接** | 说明[[Verschulung\|学校化]]简机制充当实验室事实进入课堂的着陆跑道 | 循证干预实施条件与本土改造批判 | Gert Biesta |
 
 ---
 
 > [!dev-timeline] 概念演变
 > - **系统理论渊源** 依托系统理论关于封闭系统、开放系统、递归系统与符号系统的划分，确立社会互动的非决定论本体定位（[[Argument_Biesta_2010_SPE|Biesta, 2010, pp. 496–497]]）。
-> - **2010 — 引入教育哲学与循证教育批判** 比斯塔在 *Studies in Philosophy and Education* 引入复杂性化简概念，解释教育系统的可预测性来源，并揭示其作为政治行为的本质（[[Argument_Biesta_2010_SPE|Biesta, 2010, pp. 497–498]]）。
-> - **2010b — 复杂性理论与教育政治拓展** 比斯塔在 *[[Complexity Theory]] and the Politics of Education*（Osberg & Biesta, 2010）中进一步展开复杂性化简的政治维度（引自 [[Argument_Biesta_2010_SPE|Biesta, 2010, p. 497]]）。
+> - **2010 — 引入教育哲学与[[Critique of Evidence-Based Education|循证教育批判]]** 比斯塔在 *Studies in Philosophy and Education* 引入复杂性化简概念，解释教育系统的可预测性来源，并揭示其作为政治行为的本质（[[Argument_Biesta_2010_SPE|Biesta, 2010, pp. 497–498]]）。
+> - **2010b — [[Complexity Theory|复杂性理论]]与教育政治拓展** 比斯塔在 *[[Complexity Theory]] and the Politics of Education*（Osberg & Biesta, 2010）中进一步展开复杂性化简的政治维度（引自 [[Argument_Biesta_2010_SPE|Biesta, 2010, p. 497]]）。
 
 ---
 
@@ -144,7 +150,7 @@ updated: 2026-12-07
 > > 争论将学校建筑、时间表、分组、课程与评估均纳入复杂性化简是否会削弱概念的区分力。
 > >
 > > - **宏观机制视角** 广度恰恰揭示了[[Latour's Metrology|拉图尔计量学]]在教育中的完整社会技术图景（[[Argument_Biesta_2010_SPE|Biesta, 2010, pp. 497–499]]）。
-> > - **操作化批评** 过于包容可能使概念更接近宏观隐喻，在实证研究中作为操作性[[Analytic Framework|分析框架]]的应用仍较有限。
+> > - **[[Operationalization|操作化]]批评** 过于包容可能使概念更接近宏观隐喻，在实证研究中作为操作性[[Analytic Framework|分析框架]]的应用仍较有限。
 
 > [!warning|limits] 适用局限
 > 缩减复杂性的举措在多大程度上会同时增加系统自身的复杂性，在既有哲学论证中未作深入展开（Rasmussen, 2010；引自 [[Argument_Biesta_2010_SPE|Biesta, 2010, p. 498]]）。此外，该概念重在揭示权力运作与社会建构属性，需配合具体教育目的论与[[Value-Based Education|价值本位教育]]判断以确立实践方向。

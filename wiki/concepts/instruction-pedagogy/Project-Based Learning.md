@@ -63,7 +63,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-09-05
-updated: 2026-11-03
+updated: 2026-12-07
 ---
 
 > [!def] Project-Based Learning
@@ -80,7 +80,7 @@ updated: 2026-11-03
 > - 不等于 **无指导[[Discovery Learning\|发现学习]]（Pure Discovery Learning）** — 项目式学习是需要严密的[[Task Structure\|任务结构]]设计、阶段性里程碑检查（Milestones）、[[Peer Assessment|同伴互评]]与教师认知脚手架，有别于任由学生盲目尝试。
 
 > [!citation-card] 项目式学习的定义与认知定位
-> 项目式学习强调以学习者为中心、探究驱动的活动，学生通过参与现实世界的项目来[[Constructed Knowledge\|建构知识]]。在此情境下，生成式人工智能可充当有价值的认知伙伴，提供多元资源与多维视角，赋能学生自主探索和解决复杂问题。[[Argument_Zhao_2025_JIntell\|(Zhao et al., 2025, p. 16)]]
+> 项目式学习强调以学习者为中心、探究驱动的活动，学生通过参与现实世界的项目来[[Constructed Knowledge\|建构知识]]。在此情境下，生成式人工智能可充当有价值的认知伙伴，提供多元资源与多维视角，支持学生自主探索和解决复杂问题。[[Argument_Zhao_2025_JIntell\|(Zhao et al., 2025, p. 16)]]
 >
 > *PBL emphasizes learner-centered, inquiry-driven activities, where students engage in real-world projects to [[Construct]] knowledge. In this context, Gen-AI [[ASEAN Credit Transfer System|acts]] as a valuable cognitive partner, offering diverse resources and perspectives, and enabling students to explore and solve complex problems autonomously.*
 
@@ -108,7 +108,7 @@ updated: 2026-11-03
 > ```mermaid
 > flowchart LR
 >     A["驱动性问题<br>（现实真实情境）"] --> B["自主规划与<br>协作探究"]
->     B --> C["认知支架与<br>智能工具赋能"]
+>     B --> C["认知支架与<br>智能工具支持"]
 >     C --> D["原型设计与<br>物化制品制作"]
 >     D --> E["反思复盘与<br>多轮迭代修正"]
 >     E --> F["公开展示与<br>高阶思维升华"]
@@ -120,7 +120,7 @@ updated: 2026-11-03
 > **真实情境与高阶认知参与** 探究驱动型任务如何通过打破被动听讲模式，将认知负荷转化为促进深层理解的生成性投入，从而全面激活学习者的[[Divergent Thinking\|发散思维]]、[[Critical Thinking\|批判性思维]]与综合[[Creativity\|创造力]]。
 
 > [!claim] Zhao et al.
-> **探究驱动与[[Higher-Order Thinking Skills\|高阶思维]]的深度赋能机制** 项目式学习强调以学习者为中心的探究活动，学生通过投身现实世界项目来[[Constructed Knowledge\|建构知识]]体系。相较于传统被动灌输式的课堂组织，项目式学习要求学生综合运用多学科概念以应对复杂挑战，这种深度的认知投入促使学生跳出线性思维定式，在方案设计中持续进行方案发散与批判性审思，显著激发了学生的高阶思维潜能。[[Argument_Zhao_2025_JIntell\|(Zhao et al., 2025, pp. 11–12, 16)]]
+> **探究驱动对[[Higher-Order Thinking Skills\|高阶思维]]的促进机制** 项目式学习强调以学习者为中心的探究活动，学生通过投身现实世界项目来[[Constructed Knowledge\|建构知识]]体系。相较于传统被动灌输式的课堂组织，项目式学习要求学生综合运用多学科概念以应对复杂挑战，这种深度的认知投入促使学生跳出线性思维定式，在方案设计中持续进行方案发散与批判性审思，显著激发了学生的高阶思维潜能。[[Argument_Zhao_2025_JIntell\|(Zhao et al., 2025, pp. 11–12, 16)]]
 
 ---
 
@@ -128,7 +128,7 @@ updated: 2026-11-03
 > **智能认知伙伴与探究[[Scaffolding\|脚手架]]协同** 探讨[[Generative Artificial Intelligence\|生成式人工智能]]等前沿技术在复杂项目式任务中如何超越信息源角色，演化为多维认知脚手架与协作探究伙伴，实现[[Educational Affordances\|技术可供性]]与教学法的高阶协同。
 
 > [!claim] Zhao et al.
-> **智能认知伙伴与自主探究协同机制** 在项目式学习情境中，生成式人工智能能够充当有价值的认知伙伴，为处于复杂探究过程中的学生提供多元化的资源支撑与多重视角启发，赋能学生自主探索并解决复杂问题。当技术工具与探究驱动型教学深度融合时，技术的生成潜能与教学模式的高交互特质产生乘数效应，能够更有力地支撑高阶思维的发展。[[Argument_Zhao_2025_JIntell\|(Zhao et al., 2025, p. 16)]]
+> **智能认知伙伴与自主探究协同机制** 在项目式学习情境中，生成式人工智能能够充当有价值的认知伙伴，为处于复杂探究过程中的学生提供多元化的资源支撑与多重视角启发，支持学生自主探索并解决复杂问题。当技术工具与探究驱动型教学深度融合时，技术的生成潜能与教学模式的高交互特质产生乘数效应，能够更有力地支撑高阶思维的发展。[[Argument_Zhao_2025_JIntell\|(Zhao et al., 2025, p. 16)]]
 
 ---
 
@@ -136,12 +136,12 @@ updated: 2026-11-03
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
 > | **真实情境与高阶认知激活** | 驱动性问题与制品导向将认知投入转化为发散与批判能力 | 探究型课程设计、跨学科实践、创新能力培养 | Zhao et al. |
-> | **智能认知伙伴与探究协同** | 生成式技术作为多重视角伙伴放大项目探究效能 | 人工智能赋能课堂、复杂工程设计、[[Collaborative Learning\|协作学习]]情境 | Zhao et al. |
+> | **智能认知伙伴与探究协同** | 生成式技术作为多重视角伙伴放大项目探究效能 | 人工智能辅助课堂、复杂工程设计、[[Collaborative Learning\|协作学习]]情境 | Zhao et al. |
 
 ---
 
 > [!dev-timeline] 项目式学习的历史演进
-> - **1918 — 设计教学法奠基** 克伯屈（William H. Kilpatrick）发表经典文章《设计教学法》（*The Project Method*），将[[John Dewey\|杜威]]（John Dewey）的[[Pragmatic Paradigm\|实用主义]]教育哲学和“[[Learning by Doing\|从做中学]]”（Learning by Doing）理念具象化为以学生有目的活动为核心的教学形态。
+> - **1918 — 设计教学法确立** 克伯屈（William H. Kilpatrick）发表经典文章《设计教学法》（*The Project Method*），将[[John Dewey\|杜威]]（John Dewey）的[[Pragmatic Paradigm\|实用主义]]教育哲学和“[[Learning by Doing\|从做中学]]”（Learning by Doing）理念具象化为以学生有目的活动为核心的教学形态。
 > - **1990s–2000s — 认知科学与[[Constructivist Paradigm\|建构主义]]重塑** 随着学习科学的发展，项目式学习被重新定义为强调核心[[Knowledge Building Theory|知识建构]]、深层探究和[[Metacognition\|元认知监控]]的高阶教学模式。巴克教育研究所（Buck Institute for Education / PBLWorks）系统确立了“黄金标准项目式学习”（Gold Standard PBL）框架。
 > - **2020s — 智能[[Technology Infusion\|技术整合]]与认知协同拓展** [[Generative Artificial Intelligence\|生成式人工智能]]与智能化[[Scaffolding\|脚手架]]深度融入项目式学习，智能工具转型为学习者的认知伙伴，大幅降低了原型迭代与信息综合的门槛，进一步释放了复杂探究的育人价值。[[Argument_Zhao_2025_JIntell\|(Zhao et al., 2025, pp. 11–12, 16)]]
 
@@ -163,6 +163,8 @@ updated: 2026-11-03
 
 > [!warning] 实施局限与边界条件
 > 项目式学习的有效落地高度依赖学生的[[Self-Regulated Learning\|自我调节学习]]（SRL）能力与教师的[[Scaffolding\|脚手架]]设计。如果缺乏清晰的阶段性反馈与认知引导，学生在复杂探究情境中极易出现迷航、认知超载或低质互动。[[Argument_Zhao_2025_JIntell\|(Zhao et al., 2025, p. 16)]]
+>
+> 在常态公立学校课程实施中，项目式学习还面临显著的课时与课标覆盖上限约束。美国巴尔的摩郡公立学校（BCPS）全学区 STAT 技术整合项目的五年纵向观察（1,162 次课堂观摩）发现，即便教学形态显著转向学生中心并广泛使用数字设备，项目式学习与[[Inquiry-Based Learning\|探究式学习]]等高阶策略在历年课堂中出现频率依然偏低；评价者指出，在不忽视州与学区课程标准要求的基础知识与技能前提下，单节教案可容纳的高耗时高阶策略存在实践上限，教师往往优先选用耗时更少、覆盖宽广课程更高效的[[Direct Instruction\|直接讲授]]与个别化学习。[[Argument_Ross_Morrison_2021_ECNUROE\|(Ross & Morrison, 2021, pp. 118–119)]]
 
 > [!metax-divider]
 
@@ -189,4 +191,5 @@ updated: 2026-11-03
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Zhao_2025_JIntell\|Zhao et al. (2025)]] — 在关于[[Generative Artificial Intelligence\|生成式人工智能]]对[[Higher-Order Thinking Skills\|高阶思维]]影响的一阶[[Meta-analysis\|元分析]]中，将项目式学习作为核心教学模式调节[[Variable\|变量]]，检验发现其在各类教学形态中表现出最高的显著促进效应，并证实了 AI 作为认知伙伴在探究情境中的协同价值。
+> - [[Argument_Ross_Morrison_2021_ECNUROE\|Ross and Morrison (2021)]] — 基于巴尔的摩郡公立学校 STAT 技术整合项目五年 1,162 次课堂观察，发现项目式学习在常态课堂中的出现频率偏低，揭示州与学区课程标准覆盖要求对高耗时高阶策略构成实践上限（pp. 118–119）。
 
