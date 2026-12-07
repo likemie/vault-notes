@@ -95,7 +95,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-13
-updated: 2026-11-25
+updated: 2026-12-07
 ---
 
 ---
@@ -201,6 +201,9 @@ updated: 2026-11-25
 
 > [!claim] Morrison (2011) & Kuhn (2002)
 > **控制变量恒常在涌现世界中属于逻辑悖论** 受控实验假定可以隔离单一[[Independent Variable|自变量]]而保持环境条件恒常不变。然而在持续涌现的开放生态中，“保持变量恒定”在本体论上不仅无法达成，更极具误导性，孤立识别因果效应的努力背离了实在的复杂性本质。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01|(Cohen et al., 2011, pp. 28, 30)]]
+>
+> [!claim] [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]]
+> **社会结构涌现与封闭实验的失效** 人类作为具有语义、反思与社会重构能力的行动者，衍生出超越生物层级的涌现性质；社会结构拥有无法还原为个体行动总和的因果力量（“军队不只是士兵的复数”），且总是预先存在，加上人的意志、习惯与意义互动，使人工稳定变量以制造封闭系统的教育随机对照试验难以成立。[[Argument_Wrigley_2019_ERE|(Wrigley & McCusker, 2019, p. 113)]]
 
 ---
 
@@ -291,3 +294,4 @@ updated: 2026-11-25
 > - [[Argument_Creswell_2022_SAGE|Creswell and Creswell (2022)]] — 在质性研究设计框架中规范阐述[[Emergent Design|涌现式设计]]与数据分析主题生发规程。
 > - [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch02|Karp & Zamiska (2025)]] — 详尽解构头部大模型在万亿参数高维隐空间中常识物理推理与概念具象化能力的自组织涌现，探讨[[Artificial General Intelligence|通用人工智能]]火花的哲学与战略意涵。
 > - [[Argument_Haubrock_2026_NHB|Haubrock et al. (2026)]] — 将科学创造力界定为依托支持性学术生态系统的系统涌现属性，论证宏观资助分配与长周期评价对微观创造力涌现的决定性作用。
+> - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 依据批判实在论论证社会结构与人类能动性的涌现特征，说明教育开放系统为何无法通过封闭实验隔离单一因果变量（p. 113）。

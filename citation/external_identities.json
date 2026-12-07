@@ -3589,14 +3589,6 @@
       ],
       "title": ""
     },
-    "Alvin Goldman, 1976": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md"
-      ],
-      "title": ""
-    },
     "Alvin Weinberg, 1961": {
       "doi": "",
       "isbn": "",
@@ -4489,6 +4481,14 @@
         "wiki/concepts/research-methodology/Internal Validity.md"
       ],
       "title": ""
+    },
+    "Angrist & Pischke, 2015": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md"
+      ],
+      "title": "Mastering 'metrics: The path from cause to effect"
     },
     "Angrist et al., 2002": {
       "doi": "",
@@ -5616,7 +5616,7 @@
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md",
         "wiki/facts/uk/Hargreaves 1996 TTA Lecture.md"
       ],
-      "title": ""
+      "title": "Recent research on gender and educational performance"
     },
     "Arnove & Torres, 2007": {
       "doi": "",
@@ -6047,7 +6047,7 @@
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md",
         "wiki/facts/uk/Hargreaves 1996 TTA Lecture.md"
       ],
-      "title": ""
+      "title": "Recent research in mathematics education 5-16"
     },
     "Asmussen & Creswell, 1995": {
       "doi": "",
@@ -13640,12 +13640,12 @@
       "title": "Lerngelegenheiten angehender Mathematiklehrkräfte für die Sekundarstufe I im internationalen Vergleich"
     },
     "Boaler et al., 2000": {
-      "doi": "",
+      "doi": "https://doi.org/10.1080/713651583",
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md"
       ],
-      "title": ""
+      "title": "Students' experiences of ability grouping – Disaffection, polarisation and the construction of failure"
     },
     "Boardman & Woodruff, 2004": {
       "doi": "",
@@ -24913,6 +24913,7 @@
       "seen_in": [
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Pant_2014_VisibleEvidence.md",
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Terhart_2014_HolyGrail.md",
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md",
         "wiki/arguments/journal-articles/Review of Education/Argument_Hogan_2013_ROE.md",
         "wiki/arguments/journal-articles/Review of Educational Research/Argument_Lazonder_2016_RER.md",
         "wiki/concepts/instruction-pedagogy/Folk Pedagogy.md",
@@ -27305,7 +27306,7 @@
         "wiki/concepts/research-methodology/Validity as Inferences.md",
         "wiki/persons/uk/Dylan Wiliam.md"
       ],
-      "title": ""
+      "title": "Test validation"
     },
     "Cronin, 2001": {
       "doi": "",
@@ -32994,12 +32995,12 @@
       "title": "Peer Effects, Teacher Incentives, and the Impact of Tracking: Evidence from a Randomized Evaluation in Kenya"
     },
     "Duflo et al., 2012": {
-      "doi": "",
+      "doi": "https://doi.org/10.1257/aer.102.4.1241",
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md"
       ],
-      "title": ""
+      "title": "Incentives work: Getting teachers to come to school"
     },
     "Duflo, 2011": {
       "datasets": [
@@ -33834,7 +33835,7 @@
         "wiki/arguments/journal-articles/Educational Research/Argument_Rickinson_2022_EducRes.md",
         "wiki/concepts/educational-policy-reform/Evidence Ecosystem.md"
       ],
-      "title": ""
+      "title": "Student grouping study"
     },
     "EEF, 2019a": {
       "doi": "",
@@ -35238,14 +35239,6 @@
       "seen_in": [],
       "title": "Examining the impact of inference instruction on the literal and inferential comprehension of skilled and less skilled readers: A meta-analytic review"
     },
-    "Ellen Condliffe Lagemann, 2000": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md"
-      ],
-      "title": ""
-    },
     "Ellen et al., 2011": {
       "doi": "",
       "isbn": "",
@@ -36071,14 +36064,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/facts/finland/1979 Finnish Teacher Education Reform.md"
-      ],
-      "title": ""
-    },
-    "Eric Hanushek, 1971": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md"
       ],
       "title": ""
     },
@@ -40789,7 +40774,6 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md",
         "wiki/facts/us/Coleman Report 1966.md",
         "wiki/facts/us/Tennessee STAR Project 1985-1989.md"
       ],
@@ -41366,14 +41350,6 @@
         "wiki/arguments/reports-policy-documents/Argument_Zierer_2015_KAS.md"
       ],
       "title": "Zurück zum Kerngeschäft"
-    },
-    "Friedrich Hayek, 1945": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md"
-      ],
-      "title": ""
     },
     "Friedrich Schneider, 1943": {
       "doi": "",
@@ -44386,7 +44362,7 @@
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md",
         "wiki/facts/uk/Hargreaves 1996 TTA Lecture.md"
       ],
-      "title": ""
+      "title": "Recent research on the achievements of ethnic minority pupils"
     },
     "Gillborn, 2016": {
       "doi": "",
@@ -45504,7 +45480,7 @@
       "title": "A meta-analytical review of students' out-of-class communication and learning effects"
     },
     "Goldman, 1976": {
-      "doi": "",
+      "doi": "https://doi.org/10.2307/2025679",
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md",
@@ -45512,7 +45488,7 @@
         "wiki/persons/uk/Dylan Wiliam.md",
         "wiki/theories/educational-philosophy/Goldman's Discrimination Theory of Knowledge.md"
       ],
-      "title": ""
+      "title": "Discrimination and perceptual knowledge"
     },
     "Goldman, 1983": {
       "doi": "",
@@ -47735,12 +47711,12 @@
       "title": "Translation equivalence across PISA countries"
     },
     "Grissmer, 1999": {
-      "doi": "",
+      "doi": "https://doi.org/10.3102/01623737021002093",
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md"
       ],
-      "title": ""
+      "title": "Introduction"
     },
     "Groeninx van Zoelen, 2023": {
       "doi": "https://doi.org/10.1108/978-1-80382-701-820231008",
@@ -50563,7 +50539,7 @@
       "title": ""
     },
     "Hanushek & Rivkin, 2010": {
-      "doi": "",
+      "doi": "https://doi.org/10.1257/aer.100.2.267",
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md",
@@ -50571,7 +50547,7 @@
         "wiki/concepts/research-methodology/Validity as Inferences.md",
         "wiki/persons/uk/Dylan Wiliam.md"
       ],
-      "title": ""
+      "title": "Generalizations about using value-added measures of teacher quality"
     },
     "Hanushek & Woessmann, 2010": {
       "doi": "",
@@ -50606,6 +50582,14 @@
       ],
       "title": ""
     },
+    "Hanushek, 1971": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md"
+      ],
+      "title": "Teacher characteristics and gains in student achievement: Estimation using micro data"
+    },
     "Hanushek, 1992": {
       "doi": "",
       "isbn": "",
@@ -50617,14 +50601,14 @@
       "title": ""
     },
     "Hanushek, 1999": {
-      "doi": "",
+      "doi": "https://doi.org/10.3102/01623737021002143",
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md",
         "wiki/facts/us/California Class Size Reduction 1996.md",
         "wiki/facts/us/Tennessee STAR Project 1985-1989.md"
       ],
-      "title": ""
+      "title": "Some findings from an independent investigation of the Tennessee STAR experiment and from other investigations of class size effects"
     },
     "Hanushek, 2005": {
       "doi": "",
@@ -50769,11 +50753,12 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md",
         "wiki/arguments/journal-articles/Educational Research/Argument_Nelson_2017_EducRes.md",
         "wiki/concepts/educational-policy-reform/Evidence-Informed Practice.md",
         "wiki/theories/educational-policy-reform/Research Utilization Models.md"
       ],
-      "title": ""
+      "title": "Teaching as a research-based profession: Possibilities and prospects"
     },
     "Hargrove & Nietfeld, 2015": {
       "doi": "",
@@ -51699,9 +51684,10 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md",
         "wiki/concepts/research-methodology/Critique of Meta-analysis.md"
       ],
-      "title": ""
+      "title": "Influences on student learning (Inaugural Professorial Address)"
     },
     "Hattie, 2003": {
       "doi": "",
@@ -52059,7 +52045,7 @@
         "wiki/persons/uk/Dylan Wiliam.md",
         "wiki/theories/political-economy-geopolitics/Tullock's Bureaucracy Theory.md"
       ],
-      "title": ""
+      "title": "The use of knowledge in society"
     },
     "Hayes, 1998": {
       "datasets": [
@@ -58349,7 +58335,6 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md",
         "wiki/methods/quantitative/Omega-Squared.md"
       ],
       "title": ""
@@ -59459,15 +59444,7 @@
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md",
         "wiki/facts/us/California Class Size Reduction 1996.md"
       ],
-      "title": ""
-    },
-    "Jeremy Hardie, 2012": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md"
-      ],
-      "title": ""
+      "title": "What is the tradeoff between smaller classes and teacher quality? (NBER Working Paper No. 9205)"
     },
     "Jeroen van der Heijden, 2011": {
       "doi": "",
@@ -60219,7 +60196,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Education Sciences/Argument_Larsen_2019_EducSci.md",
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md",
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Terhart_2011_JCS.md",
         "wiki/concepts/educational-philosophy/Research Cage.md",
         "wiki/facts/finland/Framework Curriculum 1994.md",
@@ -66117,7 +66093,7 @@
       "title": "A meta-analysis on general online activity and learning outcome within digital learning environments."
     },
     "Kluger & DeNisi, 1996": {
-      "doi": "",
+      "doi": "https://doi.org/10.1037/0033-2909.119.2.254",
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md",
@@ -66135,7 +66111,7 @@
         "wiki/theories/learning-science-cognitive-science/Behaviorism.md",
         "wiki/theories/learning-science-cognitive-science/Feedback Intervention Theory.md"
       ],
-      "title": ""
+      "title": "The effects of feedback interventions on performance: A historical review, a meta-analysis, and a preliminary feedback intervention theory"
     },
     "Kluger & DeNisi, 1996a": {
       "datasets": [
@@ -69225,7 +69201,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md"
       ],
-      "title": ""
+      "title": "An elusive science: The troubling history of education research"
     },
     "Lagemann, 2002": {
       "doi": "",
@@ -70530,14 +70506,6 @@
       ],
       "title": ""
     },
-    "Lawrence Stenhouse, 1980": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md"
-      ],
-      "title": ""
-    },
     "Lawrence et al., 2009": {
       "doi": "",
       "isbn": "",
@@ -71184,7 +71152,6 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md",
         "wiki/concepts/research-methodology/Validity as Inferences.md",
         "wiki/methods/quantitative/Randomised Controlled Trials.md"
       ],
@@ -72142,7 +72109,7 @@
         "wiki/facts/us/California Class Size Reduction 1996.md",
         "wiki/facts/us/Tennessee STAR Project 1985-1989.md"
       ],
-      "title": ""
+      "title": "The costs and benefits of an excellent education for all of America's children"
     },
     "Levin, 1982": {
       "doi": "",
@@ -78840,12 +78807,13 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md",
         "wiki/arguments/journal-articles/Journal of Education Policy/Argument_Simpson_2017_JEdPolicy.md",
         "wiki/arguments/journal-articles/Review of Education/Argument_Higgins_2016_ROE.md",
         "wiki/methods/qualitative/Comparative Meta-synthesis.md",
         "wiki/methods/quantitative/Meta-meta-analysis.md"
       ],
-      "title": ""
+      "title": "A theory-based meta-analysis of research on instruction"
     },
     "Marzano, 1998a": {
       "datasets": [
@@ -81844,7 +81812,7 @@
         "wiki/concepts/research-methodology/Validity as Inferences.md",
         "wiki/persons/uk/Dylan Wiliam.md"
       ],
-      "title": ""
+      "title": "Validity"
     },
     "Metcalf, 1995": {
       "datasets": [
@@ -83877,12 +83845,12 @@
       "title": ""
     },
     "Molnar et al., 1999": {
-      "doi": "",
+      "doi": "https://doi.org/10.3102/01623737021002165",
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md"
       ],
-      "title": ""
+      "title": "Evaluating the SAGE Program: A pilot program in targeted pupil-teacher reduction in Wisconsin"
     },
     "Molnar, 1998": {
       "datasets": [
@@ -85094,12 +85062,13 @@
       "title": "Sustained inquiry in education: Lessons from skill grouping and class size"
     },
     "Mosteller, 1995": {
-      "doi": "",
+      "doi": "https://doi.org/10.2307/1602360",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md",
         "wiki/facts/us/Tennessee STAR Project 1985-1989.md"
       ],
-      "title": ""
+      "title": "The Tennessee study of class size in the early school grades"
     },
     "Mostow, 2003": {
       "datasets": [
@@ -97440,14 +97409,6 @@
       ],
       "title": "Thailand: Issues in Education"
     },
-    "Pupil Premium Toolkit, 2011": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md"
-      ],
-      "title": ""
-    },
     "Puranik, 2017": {
       "datasets": [
         "eef:peer-tutoring"
@@ -98623,7 +98584,6 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md",
         "wiki/facts/us/California Class Size Reduction 1996.md"
       ],
       "title": ""
@@ -99923,7 +99883,7 @@
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md",
         "wiki/facts/uk/Hargreaves 1996 TTA Lecture.md"
       ],
-      "title": ""
+      "title": "Worlds apart? A review of international surveys of educational achievement involving England"
     },
     "Reynolds & Gutman, 1988": {
       "doi": "",
@@ -101179,14 +101139,6 @@
       ],
       "title": ""
     },
-    "Robert Marzano, 1998": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md"
-      ],
-      "title": ""
-    },
     "Robert Nola, 2011": {
       "doi": "",
       "isbn": "",
@@ -101226,14 +101178,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/instruction-pedagogy/Jigsaw.md"
-      ],
-      "title": ""
-    },
-    "Robert Slavin, 1987": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md"
       ],
       "title": ""
     },
@@ -101426,6 +101370,14 @@
         "wiki/concepts/educational-policy-reform/Research-Engaged School.md"
       ],
       "title": ""
+    },
+    "Roberts, 2016": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md"
+      ],
+      "title": "James Heckman on facts, evidence, and the state of econometrics"
     },
     "Roberts, 2018": {
       "datasets": [
@@ -102932,6 +102884,14 @@
       "seen_in": [],
       "title": "Self-Assessment in Second Language Testing: A Meta-Analysis and Analysis of Experiential Factors"
     },
+    "Ross, 1999": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md"
+      ],
+      "title": "How class-size reduction harms kids in poor neighborhoods"
+    },
     "Ross, 2002": {
       "datasets": [
         "eef:collaborative-learning-approaches"
@@ -103712,14 +103672,6 @@
         "wiki/concepts/research-methodology/Pre-test Sensitisation.md",
         "wiki/methods/quantitative/Cohort Study.md",
         "wiki/methods/quantitative/Longitudinal Study.md"
-      ],
-      "title": ""
-    },
-    "Russ Roberts, 2016": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md"
       ],
       "title": ""
     },
@@ -105269,7 +105221,6 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md",
         "wiki/concepts/research-methodology/Validity as Inferences.md",
         "wiki/methods/quantitative/Randomised Controlled Trials.md"
       ],
@@ -111690,12 +111641,12 @@
       "title": ""
     },
     "Slater et al., 2012": {
-      "doi": "",
+      "doi": "https://doi.org/10.1111/j.1468-0084.2011.00666.x",
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md"
       ],
-      "title": ""
+      "title": "Do teachers matter? Measuring the variation in teacher effectiveness in England"
     },
     "Slater, 1964": {
       "doi": "",
@@ -112014,9 +111965,10 @@
       "datasets": [
         "metax:S0664"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.3102/00346543057003347",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md",
         "wiki/concepts/learning-science-cognitive-science/Differentiated Instruction.md"
       ],
       "title": "Ability grouping and student achievement in elementary schools: A best-evidence synthesis."
@@ -112970,7 +112922,7 @@
         "wiki/facts/us/California Class Size Reduction 1996.md",
         "wiki/facts/us/Tennessee STAR Project 1985-1989.md"
       ],
-      "title": ""
+      "title": "Nonrobustness of the carryover effects of small classes in Project STAR"
     },
     "Soja, 1996": {
       "doi": "",
@@ -114703,7 +114655,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md"
       ],
-      "title": ""
+      "title": "Class size reduction in California: Findings from 1999-00 and 2000-01"
     },
     "Stecher et al., 1998": {
       "doi": "",
@@ -115183,6 +115135,14 @@
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18.md"
       ],
       "title": "What is Action Research?"
+    },
+    "Stenhouse, 1980": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md"
+      ],
+      "title": "Product or process? A reply to Brian Crittenden"
     },
     "Stentoft, 2017": {
       "doi": "",
@@ -125506,7 +125466,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md"
       ],
-      "title": ""
+      "title": "Procedures and standards handbook (Version 2.1)"
     },
     "WWC, 2013": {
       "doi": "",
@@ -128539,7 +128499,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md"
       ],
-      "title": ""
+      "title": "Educational accountability"
     },
     "Wickline, 2003": {
       "datasets": [
@@ -128886,13 +128846,13 @@
       "title": ""
     },
     "Wiliam & Bartholomew, 2004": {
-      "doi": "",
+      "doi": "https://doi.org/10.1080/0141192042000195245",
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md",
         "wiki/concepts/research-methodology/Validity as Inferences.md"
       ],
-      "title": ""
+      "title": "It's not which school but which set you're in that matters: The influence of ability grouping practices on student progress in mathematics"
     },
     "Wiliam, 2007": {
       "doi": "",
@@ -128908,7 +128868,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md"
       ],
-      "title": ""
+      "title": "Leadership for teacher learning: Creating a culture where all teachers improve so that all learners succeed"
     },
     "Wilkens-King, 1984": {
       "datasets": [
@@ -131827,12 +131787,12 @@
       "title": "The Unwritten Rules of Engagement: Social Class Differences in Undergraduates' Academic Strategies"
     },
     "Yeh et al., 2018": {
-      "doi": "",
+      "doi": "https://doi.org/10.1136/bmj.k5094",
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md"
       ],
-      "title": ""
+      "title": "Parachute use to prevent death and major trauma when jumping from aircraft: Randomized controlled trial"
     },
     "Yeh, 2013": {
       "doi": "",
@@ -133031,7 +132991,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md"
       ],
-      "title": ""
+      "title": "Measuring minds: Henry Herbert Goddard and the origins of American intelligence testing"
     },
     "Zeneli et al., 2016": {
       "datasets": [
