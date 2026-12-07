@@ -10912,6 +10912,8 @@
     "Grove et al., 2017": "Grove et al., 2017",
     "Grover J. Whitehurst (2009)": "Grover J. Whitehurst, 2009",
     "Grover J. Whitehurst, 2009": "Grover J. Whitehurst, 2009",
+    "Grover Whitehurst (2002)": "Grover Whitehurst, 2002",
+    "Grover Whitehurst, 2002": "Grover Whitehurst, 2002",
     "Groves (2023)": "Groves, 2023",
     "Groves, 2023": "Groves, 2023",
     "Grubb & Lazerson (2004)": "Grubb & Lazerson, 2004",
@@ -13682,7 +13684,9 @@
     "John Bangs (2020)": "John Bangs, 2020",
     "John Bangs, 2020": "John Bangs, 2020",
     "John Dewey (1922)": "John Dewey, 1922",
+    "John Dewey (1929)": "John Dewey, 1929",
     "John Dewey, 1922": "John Dewey, 1922",
+    "John Dewey, 1929": "John Dewey, 1929",
     "John E. Tilton (1971)": "John E. Tilton, 1971",
     "John E. Tilton, 1971": "John E. Tilton, 1971",
     "John Elliott (1991)": "John Elliott, 1991",
@@ -51489,6 +51493,7 @@
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch02.md",
         "wiki/arguments/journal-articles/Studies in Philosophy and Education/Argument_Biesta_2010_SPE.md",
+        "wiki/concepts/educational-philosophy/Representational Epistemology.md",
         "wiki/theories/educational-philosophy/Critical Theory.md"
       ],
       "title": "Beyond objectivism and relativism: Science, hermeneutics, and praxis"
@@ -52523,6 +52528,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Philosophy and Education/Argument_Biesta_2010_SPE.md",
+        "wiki/concepts/educational-philosophy/Representational Epistemology.md",
         "wiki/theories/educational-philosophy/Transactional Epistemology.md"
       ],
       "title": "Pragmatism and educational research"
@@ -83147,6 +83153,7 @@
         "wiki/arguments/books/Darwish_2009_Queens/Argument_Darwish_2009_Queens.md",
         "wiki/arguments/journal-articles/Studies in Philosophy and Education/Argument_Biesta_2010_SPE.md",
         "wiki/concepts/educational-philosophy/Pragmatic Paradigm.md",
+        "wiki/concepts/educational-philosophy/Representational Epistemology.md",
         "wiki/concepts/educational-policy-reform/Professional Judgment.md",
         "wiki/persons/us/John Dewey.md"
       ],
@@ -111770,6 +111777,21 @@
       ],
       "title": ""
     },
+    "Grover Whitehurst, 2002": {
+      "aliases": [
+        "Grover Whitehurst, 2002",
+        "Grover Whitehurst (2002)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Grover Whitehurst, 2002"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/persons/us/Grover Whitehurst.md"
+      ],
+      "title": ""
+    },
     "Groves, 2023": {
       "aliases": [
         "Groves, 2023",
@@ -132181,6 +132203,21 @@
         "wiki/concepts/competency-and-assessment/Critical Thinking Disposition.md"
       ],
       "title": ""
+    },
+    "John Dewey, 1929": {
+      "aliases": [
+        "John Dewey, 1929",
+        "John Dewey (1929)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "John Dewey, 1929"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/educational-philosophy/Representational Epistemology.md"
+      ],
+      "title": "The Quest for Certainty"
     },
     "John E. Tilton, 1971": {
       "aliases": [
@@ -193372,7 +193409,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Studies in Philosophy and Education/Argument_Biesta_2010_SPE.md"
+        "wiki/arguments/journal-articles/Studies in Philosophy and Education/Argument_Biesta_2010_SPE.md",
+        "wiki/concepts/educational-philosophy/Representational Epistemology.md"
       ],
       "title": "Challenges facing the educational system"
     },
@@ -236386,7 +236424,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md"
+        "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md",
+        "wiki/persons/us/Grover Whitehurst.md"
       ],
       "title": "2002 application for new grants: Preschool curriculum evaluation research grant program"
     },
@@ -245648,7 +245687,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md"
+        "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md",
+        "wiki/persons/us/Grover Whitehurst.md"
       ],
       "title": "Evidence-based education"
     },

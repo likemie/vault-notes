@@ -111,25 +111,25 @@ updated: 2026-12-07
 >   - **核心问题** 如何切实提高弱势家庭儿童（At-Risk Students）的早期读写能力与学业留存率。
 >   - **代表著作** Slavin, R. E., & Madden, N. A. (2013). *[[Success for All]] at 27: New developments in whole-school reform*.
 >   - **关键概念／方法** [[Success for All]]、合作学习（Cooperative Learning）。
->   - **阶段特征** 强调结构化、全校统整的课程干预与实验评估，在全美 48 个州超 1,500 所学校落地实施（$ES = +0.41$）。
+>   - **阶段转向** 针对当时教育研究中“只做短时实验室研究、少做整学年项目评估”的断层，以[[Success for All]]在全美 48 个州逾 1,500 所学校的规模化实践验证结构化干预效果（$ES = +0.41$）。
 > - **2000–2015 年 — [[Evidence-Based Reform\|证据本位改革]]（EBR）体系确立与方法学规范建构**
->   - **核心问题** 克服教育研究中无休止的“理论主观辩难与时尚钟摆”，建立可验证、可复制的因果[[Chain of Evidence\|证据链]]条。
->   - **代表著作** 
->     - Slavin, R. E. (2002). [[Evidence-Based Education]] policies: Transforming educational practice and research. *Educational Researcher*, 31(7), 15–21. [[Argument_Slavin_2002_ER\|(Slavin, 2002)]]
+>   - **代表著作**
+>     - Slavin, R. E. (2002). Evidence-based education policies: Transforming educational practice and research. *Educational Researcher*, 31(7), 15–21. [[Argument_Slavin_2002_ER\|(Slavin, 2002)]]
 >     - Slavin, R. E. (2008). Evidence-based reform in education: Which evidence matters? *Educational Researcher*, 37(1), 47–50.
 >     - Slavin, R. E., & Smith, D. (2009). The prospective principal investigator's guide to [[What Works Clearinghouse]].
 >     - [[Alan C. K. Cheung\|Cheung, A. C. K.]], & Slavin, R. E. (2013). The effectiveness of educational technology applications for enhancing mathematics achievement in K-12 classrooms.
 >   - **关键概念／方法** [[Evidence-Based Reform]]、[[Randomised Controlled Trials]]、[[Baseline Standardized Mean Difference]]、[[Best Evidence Encyclopedia]]。
->   - **阶段特征** 提出“开发 $\to$ 严格评估 $\to$ 复制 $\to$ 推广”[[Paradigm\|范式]]；提出[[Meta-analysis\|元分析]]五大质控规则：排除[[Developer-Made Measures\|研究者自编测验]]、要求[[Sample Size Determination\|样本量]] $\ge 15$、控制基线差异（$d < 0.25$）。
+>   - **阶段转向** 回应教育研究中长期存在的理论争论与风尚钟摆，提出“开发 $\to$ 严格评估 $\to$ 复制 $\to$ 推广”[[Paradigm\|范式]]；系统区分学生与学校层面选择偏差、立法中“基于科学研究”与“经严格评估”的界线，并制定[[Meta-analysis\|元分析]]质控规则（排除[[Developer-Made Measures\|研究者自编测验]]、要求[[Sample Size Determination\|样本量]] $\ge 15$、控制基线差异 $d < 0.25$）。
 > - **2016–2021 年 — [[Every Student Succeeds Act\|ESSA]] 证据法治化与全球多元对话**
->   - **核心问题** 推动联邦政策与教育资助同严格证据法定绑定，回应国际学界（特别是欧洲人文主义与中国学者）对[[Positivism\|实证主义]]的批判。
->   - **代表著作** 
+>   - **代表著作**
 >     - Slavin, R. E. (2019). How evidence-based reform will transform research and practice in education. *Educational Psychologist*, 55(1), 1–13. [[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019)]]
 >     - Slavin, R. E., Cheung, A. C. K., & Zhuang, T. (2021). How could evidence-based reform advance education? *ECNU Review of Education*, 4(1), 7–24. [[Argument_Slavin_2021_ECNUROE\|(Slavin et al., 2021)]]
 >   - **关键概念／方法** ESSA 2015 [[Evidence Standards]]、三条件框架（有效项目、可信审查、政策激励）。
->   - **阶段特征** 坚定捍卫证据本位教育对公共决策的治理价值，强调 RCT 虽非全部，但绝不可被虚无主义否定。
+>   - **阶段转向** 从方法论倡议转向推动联邦政策与教育资助同四级法定证据绑定，并正面回应欧洲人文主义与中国学界对[[Positivism\|实证主义]]的批判。
 > - **2021 至今 — 方法论规程的长期学术遗产**
->   - **核心影响** 其确立的 $d < 0.25$ 基线门槛和基准[[Effect Size\|效应量]]认知（教育真实干预效应通常集中在 $0.20–0.40$），成为 [[Argument_Chen_Cheung_2025_ERR\|Chen and Cheung (2025)]] 破解生成式 AI 元分析虚高估计的方法学中流砥柱。[[Argument_Chen_Cheung_2025_ERR\|(Chen & Cheung, 2025, pp. 8, 15)]]
+>   - **代表著作** 后续实证综合（如 [[Argument_Chen_Cheung_2025_ERR|Chen & Cheung, 2025]]）对其元分析准入规范的继承与运用。
+>   - **关键概念／方法** [[Baseline Standardized Mean Difference]]、[[Effect Size]]。
+>   - **阶段转向** 其确立的 $d < 0.25$ 基线门槛和基准[[Effect Size\|效应量]]认知（教育真实干预效应通常集中在 $0.20–0.40$），持续作为破解生成式 AI 元分析虚高估计的方法基准。[[Argument_Chen_Cheung_2025_ERR\|(Chen & Cheung, 2025, pp. 8, 15)]]
 
 ---
 
@@ -140,6 +140,16 @@ updated: 2026-12-07
 > > 只有当我们每年在教育实践的各个领域开展数十项或数百项经过随机化或严谨匹配的实验时，我们才能开始取得稳定、不可逆转的真正进步。在此之前，我们不过是在教育时尚的钟摆上随波逐流。[[Argument_Slavin_2002_ER\|(Slavin, 2002, p. 19)]]
 > >
 > > *Once we have dozens or hundreds of randomized or carefully matched experiments going on each year on all aspects of educational practice, we will begin to make steady, irreversible progress. Until then, we are merely riding the pendulum of educational fashion.*
+
+---
+
+> [!person-thesis] 主张二｜循证改革必须区分“经严格评估”与“基于科学研究”，并以应用信誉拉动全领域资助
+> 在政策制定层面，Slavin 指出《不让一个孩子掉队法案》110 次采用的“基于科学研究”标准存在双重局限：几乎任何项目都能找到支持其部分理念的研究，而原理科学的项目在现实课堂中仍可能因实施繁难或师训匮乏而失效；同时，教育实践改进依托类似福特 T 型车和外科手术演进的小步累积，应用实验赢得政策信誉后将开启科研资助的上升螺旋，让相关、描述与[[Ethnography|民族志]]研究共同受益。[[Argument_Slavin_2002_ER|(Slavin, 2002, pp. 18–20)]]
+>
+> > [!thesis-quote] 《循证教育政策》（*Educational Researcher*, 2002）
+> > 在莱特兄弟之前，许多发明家放飞的飞机所依据的航空科学研究，与莱特兄弟在基蒂霍克使用的完全相同，但其他飞机从未飞离地面。[[Argument_Slavin_2002_ER|(Slavin, 2002, p. 19)]]
+> >
+> > *Before the Wright brothers, many inventors launched airplanes that were based on exactly the same scientifically based aviation research as the Wright brothers used at Kitty Hawk, but the other airplanes never got off the ground.*
 
 ---
 
@@ -190,10 +200,10 @@ updated: 2026-12-07
 >
 > | 条目 | 类型 | 贡献 |
 > |:-----|:-----|:-----|
-> | [[Evidence-Based Reform]] | 概念 | 2002 年正式奠定并推动写入美国联邦法律的核心政策理论。 |
+> | [[Evidence-Based Reform]] | 概念 | 2002 年正式提出并持续推动写入美国联邦法律的核心政策框架。 |
 > | [[Evidence-Based Education]] | 概念 | 终身倡导与践行的现代教育科学[[Paradigm\|范式]]。 |
-> | [[Success for All]] | 事实 | 与 Nancy Madden 共同创立的全美旗舰级[[Comprehensive School Reform Program\|综合学校改革项目]]。 |
-> | [[Best Evidence Encyclopedia]] | 事实 | 创立并运营的免费独立教育实证研究系统评价平台。其创办的 BEE 则成为与之竞争并互补的独立学术清算中心。 |
 > | [[Baseline Standardized Mean Difference]] | 方法 | 确立为元分析准入与协变量校正的硬性方法学门槛（$d < 0.25$）。 |
-> | [[What Works Clearinghouse]] | 事实 | WWC 审查手册与标准体系的思想先驱与技术参与者。 |
 > | [[Alan C. K. Cheung]] | 人物 | 跨越数十年的核心学术合作学者，共同推进教育技术[[Meta-analysis\|元分析]]与华语传播。 |
+> | [[Success for All]] | 事实 | 与 Nancy Madden 共同创立的全美旗舰级[[Comprehensive School Reform Program\|综合学校改革项目]]。 |
+> | [[Best Evidence Encyclopedia]] | 事实 | 创立并运营的免费独立教育实证研究系统评价平台，与联邦清算机制形成互补。 |
+> | [[What Works Clearinghouse]] | 事实 | 审查手册与标准体系的思想先驱与方法论对话者。 |

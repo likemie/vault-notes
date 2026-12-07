@@ -11869,6 +11869,7 @@
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch02.md",
         "wiki/arguments/journal-articles/Studies in Philosophy and Education/Argument_Biesta_2010_SPE.md",
+        "wiki/concepts/educational-philosophy/Representational Epistemology.md",
         "wiki/theories/educational-philosophy/Critical Theory.md"
       ],
       "title": "Beyond objectivism and relativism: Science, hermeneutics, and praxis"
@@ -12488,6 +12489,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Philosophy and Education/Argument_Biesta_2010_SPE.md",
+        "wiki/concepts/educational-philosophy/Representational Epistemology.md",
         "wiki/theories/educational-philosophy/Transactional Epistemology.md"
       ],
       "title": "Pragmatism and educational research"
@@ -30745,6 +30747,7 @@
         "wiki/arguments/books/Darwish_2009_Queens/Argument_Darwish_2009_Queens.md",
         "wiki/arguments/journal-articles/Studies in Philosophy and Education/Argument_Biesta_2010_SPE.md",
         "wiki/concepts/educational-philosophy/Pragmatic Paradigm.md",
+        "wiki/concepts/educational-philosophy/Representational Epistemology.md",
         "wiki/concepts/educational-policy-reform/Professional Judgment.md",
         "wiki/persons/us/John Dewey.md"
       ],
@@ -47807,6 +47810,14 @@
       ],
       "title": ""
     },
+    "Grover Whitehurst, 2002": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/persons/us/Grover Whitehurst.md"
+      ],
+      "title": ""
+    },
     "Groves, 2023": {
       "doi": "",
       "isbn": "",
@@ -59967,6 +59978,14 @@
         "wiki/concepts/competency-and-assessment/Critical Thinking Disposition.md"
       ],
       "title": ""
+    },
+    "John Dewey, 1929": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/educational-philosophy/Representational Epistemology.md"
+      ],
+      "title": "The Quest for Certainty"
     },
     "John E. Tilton, 1971": {
       "doi": "",
@@ -96637,7 +96656,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Studies in Philosophy and Education/Argument_Biesta_2010_SPE.md"
+        "wiki/arguments/journal-articles/Studies in Philosophy and Education/Argument_Biesta_2010_SPE.md",
+        "wiki/concepts/educational-philosophy/Representational Epistemology.md"
       ],
       "title": "Challenges facing the educational system"
     },
@@ -122361,7 +122381,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md"
+        "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md",
+        "wiki/persons/us/Grover Whitehurst.md"
       ],
       "title": "2002 application for new grants: Preschool curriculum evaluation research grant program"
     },
@@ -127966,7 +127987,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md"
+        "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md",
+        "wiki/persons/us/Grover Whitehurst.md"
       ],
       "title": "Evidence-based education"
     },

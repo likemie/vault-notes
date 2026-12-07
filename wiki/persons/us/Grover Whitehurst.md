@@ -43,32 +43,73 @@ related_facts:
   - "[[What Works Clearinghouse]]"
   - "[[American Educational Research Association]]"
 confidence: medium
-status: draft
+status: active
 created: '2026-05-01'
-updated: 2026-10-22
+updated: 2026-12-07
+---
+
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** Grover "Russ" Whitehurst 是 Bush 政府时期（2001–2009）[[Office of Educational Research and Improvement|美国教育部教育研究与改进办公室]]（OERI, Office of Educational Research and Improvement）主任，后任教育科学研究所（[[Institute of Education Sciences\|IES]], Institute of Education Sciences）首任所长。他是将 **[[Randomised Controlled Trials\|随机对照试验]]（RCT）** 确立为联邦教育研究黄金标准的**关键政策执行者**。
+> - **身份位置** 美国教育心理学家与教育研究管理者，布什政府时期先后担任美国教育部[[Office of Educational Research and Improvement|教育研究与改进办公室]]（Office of Educational Research and Improvement, OERI）主任及[[Institute of Education Sciences|教育科学研究院]]（Institute of Education Sciences, IES）首任院长。
+> - **核心角色** 在美国联邦教育研究管理机构中推动[[Randomised Controlled Trials|随机对照试验]]（Randomised Controlled Trial, RCT）与[[Random Assignment|随机分配]]制度化的关键政策执行者。
+> - **代表贡献** 发布早期儿童教育项目第三方随机评估招标文件，制定 2002–2007 年战略规划中因果研究 75% 采用随机分配的目标，主持组建 [[Institute of Education Sciences|IES]] 并启动[[What Works Clearinghouse|有效干预清算中心]]（What Works Clearinghouse, WWC）。[[Argument_Slavin_2002_ER|(Slavin, 2002, pp. 15–17)]]
 
-> [!info] 核心思想
-> Whitehurst 在任期内将[[Random Assignment\|随机化]]实验从方法论偏好转变为**联邦教育研究的制度性要求**
+> [!citation-card] Slavin 论怀特赫斯特推动第三方随机评估转向
+> 布什政府时期的 OERI 主任格罗弗·怀特赫斯特是随机实验的坚定支持者（Whitehurst, 2002）。在一份本身即具革新意义的招标文件中，OERI 邀请早期儿童教育项目接受由第三方评估机构采集数据的随机评估，其他领域的同类招标也在推进之中。这是自 1970 年代跟进研究计划变异试验以来，首次以统一测量指标对具备大规模复制潜力的项目施加严格实验设计。[[Argument_Slavin_2002_ER|(Slavin, 2002, p. 15)]]
 >
-> 1. **随机化实验的强力倡导** Whitehurst 将 [[Randomised Controlled Trials\|RCT]] 定位为评估教育干预的优先方法，主张"非随机化实验不可接受"。[[Argument_Slavin_2002_ER\|Slavin (2002, p. 17)]] 将此描述为"具有讽刺意味"——在政策多年对任何类型实验都漠不关心之后，[[Office of Educational Research and Improvement|OERI]] 直接跳过了严格匹配实验，要求随机化实验。
->
-> 2. **早期儿童项目随机化评估的 RFP** Whitehurst 发布了一份被 [[Argument_Slavin_2002_ER\|Slavin (2002, p. 15)]] 称为"本身就是一份革命性文件"的征求建议书（RFP），邀请早期儿童项目接受由第三方评估者收集数据的随机化评估。
->
-> 3. **战略计划 2002–2007** 制定了到 2004 年 75% 的 OERI 资助的因果[[Research Utilization\|研究使用]][[Random Assignment\|随机分配]]设计的目标——当时该比例估计不足 5%。
->
-> > Whitehurst 的行动标志着联邦教育研究政策的分水岭——从宽松的"方法多元"[[Paradigm\|范式]]转向以 RCT 为中心的严格证据等级制。
+> *Grover Whitehurst, the Bush Administration's OERI director, has taken a strong line in support of randomized experiments (Whitehurst, 2002). In a request for proposals that is a revolutionary document in its own right, OERI invited early childhood programs to subject themselves to randomized evaluations in which data would be collected by third-party evaluators (U.S. Department of Education, 2002a).*
 
-> [!success] 主要贡献
-> - **教育科学研究所（[[Institute of Education Sciences\|IES]]）的建立** Whitehurst 领导了将 [[Office of Educational Research and Improvement|OERI]] 重组为 IES 的过程，后者以医学 [[National Institutes of Health|NIH]] 为模型建立了更严格的资助和研究标准
-> - **[[What Works Clearinghouse]]（[[What Works Clearinghouse\|WWC]]）** 在其领导下启动，成为美国教育项目有效性审查的核心机构
-> - **学前课程[[Evaluation Research\|评估研究]]拨款项目** 首个大规模要求[[Random Assignment\|随机化]]评估的联邦教育研究拨款
+---
 
-> [!abstract] 主要著作
-> - Whitehurst, G. (2002). Charting a new course for the U.S. [[Office of Educational Research and Improvement]]. Paper presented at [[American Educational Research Association\|AERA]] annual meeting, New Orleans.
+> [!timeline] 生平与职涯
+> - **2002 年 — 执掌 OERI 并启动第三方随机评估招标** 担任美国教育部 OERI 主任，力推随机实验作为项目评估基准，发布早期儿童教育第三方随机评估招标，并在教育部 2002–2007 年战略规划中设定到 2004 年将 OERI 资助因果研究的随机分配比例从不足 5% 提升至 75% 的目标。[[Argument_Slavin_2002_ER|(Slavin, 2002, pp. 15–17)]]
+> - **2002 年起 — 改组机构并出任 IES 首任院长** 伴随《教育科学改革法》对 OERI 的重组，出任教育科学研究院（IES）首任院长，主持设立并推动有效干预清算中心（WWC）的因果证据审查体系建设。[[Argument_McDonnell_2013_AmJE|(McDonnell, 2013)]]；[[Argument_Zhang_2022_EPR|(L. Zhang et al., 2022)]]
+> - **2009 年 — 实证质疑州级课程标准对成绩的拉动** 与布鲁金斯学会学者协作提出统计证据，指出各州过往课程标准的严格程度与学生统考成绩之间几乎不存在统计相关性（$r \approx 0$）。[[Argument_McDonnell_2013_AmJE|(McDonnell, 2013)]]
 
-> [!note-] 思想发展与影响
-> Whitehurst 的政策行动与 Slavin 的学术倡导形成**互补但独立的推动力** Slavin 从学术和项目开发者立场论证[[Evidence-Based Reform\|证据本位改革]]的必要性，Whitehurst 从联邦研究资助机构的制度权力出发将其付诸实施。两者的合力在 2000 年代初期创造了[[Evidence-Based Education\|证据本位教育]]政策的"[[Policy Window|政策窗口]]"。
+---
+
+> [!work-line] 主要著作
+> - **2002 — *Charting a new course for the U.S. Office of Educational Research and Improvement*** 美国教育研究协会（AERA）年会报告，系统阐述 OERI 转向随机实验评估、提升政策相关性与重构教育研究公信力的方向。[[Argument_Slavin_2002_ER|(Slavin, 2002, pp. 15, 17)]]
+> - **2002–2003 — 教学因果研究方法论倡导文献** 在联邦科研改革语境下将随机对照试验确立为检验教学因果关系的黄金标准。[[Argument_Zhang_2022_EPR|(L. Zhang et al., 2022)]]
+> - **2009 — 州课程标准严格度与学业成绩实证分析** 报告各州课程标准严格度与学生统考成绩之间相关性接近于零的统计发现。[[Argument_McDonnell_2013_AmJE|(McDonnell, 2013)]]
+
+---
+
+> [!person-thesis] 主张一｜项目与政策因果评估必须以随机分配实验为底线标准
+> Whitehurst 主张教育干预与政策的因果评估应当依托随机实验而非未经随机化的对比研究，借助第三方独立数据采集和大幅提高联邦因果研究的随机分配比例，使教育研究能够回答面向大规模可复制项目的真实效果问题，进而扭转教育研究在政策制定者眼中长期存在的公信力危机。[[Argument_Slavin_2002_ER|(Slavin, 2002, pp. 15–17)]]; [[Argument_Zhang_2022_EPR|(L. Zhang et al., 2022)]]
+>
+> > [!thesis-quote] [[Argument_Slavin_2002_ER|Slavin (2002)]] 转述 Whitehurst (2002) 的联邦评估底线主张
+> > 近期，OERI 主任格罗弗·怀特赫斯特（2002）及其他教育研究者一直在论证：对于教育干预和政策的评估，唯有随机实验才足够充分。[[Argument_Slavin_2002_ER|(Slavin, 2002, p. 17)]]
+> >
+> > *Recently, OERI's director, Grover Whitehurst (2002) and other educational researchers (see, for example, Mosteller & Boruch, 2002) have been arguing that nothing less than randomized experiments will do for evaluations of educational interventions and policies.*
+
+---
+
+> [!influence-path] 影响路径
+> - **方法路径** 将随机对照试验与第三方独立数据采集制度化嵌入联邦项目评估资助招标，推动教育因果评估由机构内部或开发者自评转向独立随机化检验。[[Argument_Slavin_2002_ER|(Slavin, 2002, p. 15)]]
+> - **政策路径** 主导 OERI 向教育科学研究院（IES）的改组及 2002–2007 年战略规划落地，并以有效干预清算中心（WWC）为平台将实验证据等级融入联邦教育经费审查，与学者倡导的[[Evidence-Based Reform|证据本位改革]]共同构成 2000 年代初的[[Policy Window|政策窗口]]。[[Argument_Slavin_2002_ER|(Slavin, 2002, pp. 15–16)]]
+
+---
+
+> [!person-network] 关系网络
+> - **同期政策与学术共振者** [[Robert Slavin]] — 从学术研发与政策评估立场呼应 Whitehurst 的随机实验改革，肯定早期儿童随机评估招标的历史意义，同时指出 OERI 跳过严格匹配实验直推随机实验的反讽处境及两者长期互补的必要性。[[Argument_Slavin_2002_ER|(Slavin, 2002, pp. 15, 17–18)]]
+
+---
+
+> [!warning] 未解问题与边界
+> [[Argument_Slavin_2002_ER|Slavin (2002, p. 17)]] 指出，在政策界多年对任何类型实验都保持冷漠之后，Whitehurst 领导下的 OERI 直接越过严格匹配准实验要求开展随机实验，虽值得欢迎却带有一定反讽意味；在全校或全班干预昂贵或难以实施随机化的场景下，如何协调单一随机实验底线与多地重复严格匹配实验及多元[[Evaluation Research|评估研究]]生态之间的张力，仍属持续的方法学争议。
+
+---
+
+> [!entry-map] 条目关联
+>
+> | 条目 | 类型 | 贡献 |
+> |:-----|:-----|:-----|
+> | [[Evidence-Based Education]] | 概念 | 通过联邦研究机构改组与资助标准调整推动循证教育原则进入联邦治理实践。 |
+> | [[Evidence-Based Reform]] | 概念 | 借助联邦随机评估招标与清算平台为证据本位改革提供制度与财政支撑。 |
+> | [[Randomised Controlled Trials]] | 方法 | 在联邦科研管理层确立其作为教育干预因果评估优先与基准方法的地位。 |
+> | [[Random Assignment]] | 方法 | 在 2002–2007 年战略规划中设定到 2004 年将因果研究随机分配占比升至 75% 的目标。 |
+> | [[Office of Educational Research and Improvement]] | 事实 | 2002 年担任该办公室主任期间推出早期儿童第三方随机评估招标。 |
+> | [[Institute of Education Sciences]] | 事实 | 在 OERI 改组后担任首任院长，按严格因果标准重塑联邦教育研究资助规范。 |
+> | [[What Works Clearinghouse]] | 事实 | 主持推动启动的联邦官方教育干预证据审查与清算平台。 |
