@@ -56,9 +56,9 @@ related_arguments:
   - "[[Argument_Slavin_2002_ER]]"
   - "[[Argument_Slavin_2019_EducPsychol]]"
 confidence: high
-status: draft
+status: active
 created: 2026-05-01
-updated: 2026-12-01
+updated: 2026-12-07
 ---
 
 ---
@@ -93,8 +93,8 @@ updated: 2026-12-01
 > [!dev-timeline] 项目推进历程
 > - **1997 年 — 政策倡导与立法动议** [[Robert Slavin]] 在 *Educational Researcher* 发表《设计竞赛》（Design Competitions），提出将实证[[Evidence Standards\|证据标准]]作为联邦教育资助核心准绳；众议员 Obey 与 Porter 将其转化为跨党派立法修正案。[[Argument_Slavin_2002_ER\|(Slavin, 2002, p. 15)]]
 > - **1998 年 — 项目启动与首批拨款** 联邦设立每年 1.5 亿美元专项拨款，CSR 示范项目（CSRD）正式启动，在全美掀起全校改革模型采纳热潮。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, p. 24)]]
-> - **1999 年 — [[AIR Model of Epistemic Cognition\|AIR]] 权威模式独立审查发布** 美国研究院（American Institutes for Research, AIR）发布针对 24 个主流全校改革模式的独立研究审查（Herman, 1999），首次依据因果严谨性将模式划分为强证据（如 [[Success for All\|SFA]]、DI）、有希望、边际、混合及无研究等层级。
-> - **2001–2002 年 — [[No Child Left Behind Act 2001\|NCLB]] 重新授权与拨款峰值** 资助规模增至每年 3.1 亿美元，被正式编入 NCLB 第 I 部分 F 分部；然而，[[Implementation and Process Evaluation\|过程评估]]揭示仅约 20% 资金流向强证据方案。[[Argument_Slavin_2002_ER\|(Slavin, 2002, p. 16)]]
+> - **1999 年 — 美国研究院（AIR）权威模式独立审查发布** 美国研究院（American Institutes for Research, AIR）发布针对 24 个主流全校改革模式的独立研究审查（Herman, 1999），首次依据因果严谨性将模式划分为强证据（如 [[Success for All|SFA]]、DI）、有前景、边缘、混合、微弱、无效果及无研究等层级。
+> - **2001–2002 年 — [[No Child Left Behind Act 2001|NCLB]] 重新授权与拨款峰值** 资助规模增至每年 3.1 亿美元，被正式编入 NCLB 第 I 部分 F 分部；新授权的 [[Elementary and Secondary Education Act of 1965|ESEA]] 收紧了“经证实”与“综合”的界定，但西南教育研究实验室（SEDL, 2002）的拨款追踪表明仅 20.8% 资金流向强证据方案，负责评审提案的州级官员仍握有广泛自由裁量权，可以继续淡化或忽视项目研究基础。[[Argument_Slavin_2002_ER|(Slavin, 2002, pp. 15–16)]]
 > - **2009 年至今 — 制度遗产延续与 i3/[[Every Student Succeeds Act\|ESSA]] 承继** CSR 确立的“拨款与证据挂钩”机制为联邦[[Investing in Innovation Program\|创新投资项目]]（i3）及 2015 年《让每个学生都成功法案》（ESSA）分层证据框架提供了直接制度范本。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, pp. 24–25)]]
 
 ---
@@ -119,16 +119,16 @@ updated: 2026-12-01
 
 > [!finding-cards] 核心实证结论
 > - **撬动数百所薄弱学校成功转型** 实证评估表明，当高贫困学校高保真度采纳 [[Success for All\|SFA]]、[[Direct Instruction]] 等强证据全校方案时，学生阅读和数学成绩展现出稳健的正向增益，证实全校综合重构的有效性。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, p. 24)]]
-> - **严重的“政策意图与执行落地鸿沟”** 尽管立法旨在推广“经过验证”的模型，但全国统计显示，在 1998–2002 年发放的 2,665 笔资助中，仅 **20.8%** 的资金真正流向了具备强有效性证据的项目，高达 **63.2%** 的资金流向了证据混合、毫无研究支持或学校自编拼凑的模型。[[Argument_Slavin_2002_ER\|(Slavin, 2002, p. 15)]]
-> - **确立了循证财政激励的有效性先例** CSR 证明了只要联邦提供明确资金支持，数以千计的学校会主动申请并采纳外部严谨方案，为后来的 i3 与 [[Every Student Succeeds Act\|ESSA]] 机制奠定了政治与制度可行性。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, p. 25)]]
+> - **严重的“政策意图与执行落地鸿沟”** 尽管立法旨在推广“经过验证”的模型，但全国统计显示，在 1998–2002 年发放的 2,665 笔资助中，仅 **20.8%** 的资金真正流向了具备强有效性证据的项目，**16.0%** 流向有前景或边缘效果项目，高达 **63.2%** 的资金流向了证据混合、微弱、无效果、未经研究或未纳入 AIR 评级的全国与自创模型（包含大量仅为套取经费而临时拼凑的所谓项目）。[[Argument_Slavin_2002_ER|(Slavin, 2002, p. 15)]]
+> - **确立了循证财政激励的有效性先例** CSR 证明了只要联邦提供明确资金支持，数以千计的学校会主动申请并采纳外部严谨方案，为后来的 i3 与 [[Every Student Succeeds Act|ESSA]] 机制提供了政治与制度可行性。[[Argument_Slavin_2019_EducPsychol|(Slavin, 2019, p. 25)]]
 
 > [!effect-table]- 项目干预评估实证数据
 > <span class="fact-program-eval-table-marker" aria-hidden="true"></span>
 >
-> | [[Evaluation Research\|评估研究]] / 审查报告 | 样本规模与情境 | 研究设计与评估方法 | 核心评估[[Variable\|变量]] / 资金分布 | 主要统计结果与发现 | 证据等级与解释边界 |
+> | [[Evaluation Research|评估研究]] / 审查报告 | 样本规模与情境 | 研究设计与评估方法 | 核心评估[[Variable|变量]] / 资金分布 | 主要统计结果与发现 | 证据等级与解释边界 |
 > |---|---|---|---|---|---|
-> | Herman et al. (1999, [[AIR Model of Epistemic Cognition\|AIR]] 综合审查) | 全美 24 个主流全校改革模型 | 系统性因果证据质量审查（对照组设计、[[Sample Size Determination\|样本量]]、复现性） | [[Academic Achievement\|学业成就]]因果证据分级 | 仅 3 个模型（SFA、Direct Instruction、High/Scope）达到“强有效性证据”评级；多数模型证据薄弱或缺失 | 奠定了全美全校改革模型有效性的权威分类基准 |
-> | SEDL (2002) / [[Argument_Slavin_2002_ER\|Slavin (2002)]] | 全美 1998–2002 年间 2,665 笔 CSR 联邦拨款 | 全国拨款数据库统计与方案研究基础匹配分析 | 拨款流向的证据层级分布 | 强证据项目占 **20.8%**；有希望项目占 16.0%；证据混合/无研究/自创模型占 **63.2%** | 揭示出缺乏国家级独立审查机制时地方自由裁量权对[[Evidence Standards\|证据标准]]的稀释 |
+> | Herman (1999, AIR 综合审查) | 全美 24 个主流全校改革模型 | 系统性因果证据质量审查（对照组设计、[[Sample Size Determination|样本量]]、复现性） | [[Academic Achievement|学业成就]]因果证据分级 | 仅 3 个模型（SFA、Direct Instruction、High/Scope）达到“强有效性证据”评级；其余分为有前景/边缘、混合/微弱/无效果或无研究 | 确立了全美全校改革模型有效性的权威分类基准 |
+> | SEDL (2002) / [[Argument_Slavin_2002_ER\|Slavin (2002)]] | 全美 1998–2002 年间 2,665 笔 CSR 联邦拨款（覆盖逾 2,600 所大多为高贫困学校） | 全国拨款数据库统计与方案研究基础匹配分析 | 拨款流向的证据层级分布 | 强证据项目占 **20.8%**；有前景或边缘效果占 **16.0%**；混合/微弱/无效果/无研究及未评级全国/自创模型占 **63.2%** | 揭示缺乏国家级独立审查机制时地方自由裁量权对[[Evidence Standards|证据标准]]的稀释 |
 > | [[Argument_Slavin_2019_EducPsychol\|Slavin (2019)]] | CSR 政策纵向回顾与 ESSA 项目库比较（跨越 20 年） | 政策演进分析与[[Best Evidence Synthesis\|最佳证据综合]] | 财政激励机制有效性与方案长期存续 | 每年 2 亿美元资金成功带动全美数百所学校采纳高保真循证方案；直接催生后续 i3 与 ESSA 分层资助立法 | 确立了联邦财政激励在驱动循证学校改革中的先导地位 |
 
 ---
@@ -159,11 +159,11 @@ updated: 2026-12-01
 > |:-----|:-----|:-----|
 > | [[Evidence-Based Reform]] | Concept | CSR 是[[Evidence-Based Education\|证据本位教育]]改革在美国联邦政策层面进行制度化试验的开山之作。 |
 > | [[Evidence Standards]] | Concept | CSR 立法首次将实验与准实验证据标准写入联邦教育拨款条件。 |
-> | [[Success for All]] | Fact (Program) | CSR 计划中获益并被评为“强证据”的核心标杆全校改革方案。 |
-> | [[Direct Instruction]] | Concept | CSR 审查中与 SFA 并列获得 [[AIR Model of Epistemic Cognition\|AIR]] 最高强证据评级的基础教学模式。 |
+> | [[Direct Instruction]] | Concept | CSR 审查中与 SFA 并列获得美国研究院（AIR）最高强证据评级的基础教学模式。 |
 > | [[No Child Left Behind Act 2001]] | Fact (Policy) | 将 CSR 项目正式纳入联邦法定拨款体系并强化[[Scientifically Based Research\|科学本位研究]]要求的母法。 |
-> | [[Investing in Innovation Program]] | Fact (Program) | 承继 CSR 经验教训、建立严格[[Evaluator Independence\|第三方独立评估]]分层资助管线的联邦后续项目。 |
 > | [[Every Student Succeeds Act]] | Fact (Policy) | 汲取 CSR 执行落差经验，设立[[Operationalization\|操作化]]四级证据标准的当代联邦基础教育法。 |
-> | [[What Works Clearinghouse]] | Fact (Organization) | 联邦为解决 CSR 时代缺乏统一权威证据审查平台痛点而设立的国家证据清算机构。 |
+> | [[Success for All]] | Fact (Program) | CSR 计划中获益并被评为“强证据”的核心标杆全校改革方案。 |
+> | [[Investing in Innovation Program]] | Fact (Program) | 承继 CSR 经验教训、建立严格[[Evaluator Independence\|第三方独立评估]]分层资助管线的联邦后续项目。 |
+> | [[What Works Clearinghouse]] | Fact (Organization) | 联邦为解决 CSR 时代缺乏统一权威证据审查平台短板而设立的国家证据清算机构。 |
 
 

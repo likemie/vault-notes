@@ -329,6 +329,8 @@
     "Adorno, 1997": "Adorno, 1997",
     "Adrian Raftery & Michael Hout (1993)": "Adrian Raftery & Michael Hout, 1993",
     "Adrian Raftery & Michael Hout, 1993": "Adrian Raftery & Michael Hout, 1993",
+    "Adrian Simpson (2017)": "Adrian Simpson, 2017",
+    "Adrian Simpson, 2017": "Adrian Simpson, 2017",
     "Aeon et al. (2021)": "Aeon et al., 2021",
     "Aeon et al., 2021": "Aeon et al., 2021",
     "Against Learning (2004)": "Against Learning, 2004",
@@ -999,7 +1001,9 @@
     "Andrew Collier (1994)": "Andrew Collier, 1994",
     "Andrew Collier, 1994": "Andrew Collier, 1994",
     "Andrew Sayer (1992)": "Andrew Sayer, 1992",
+    "Andrew Sayer (2010)": "Andrew Sayer, 2010",
     "Andrew Sayer, 1992": "Andrew Sayer, 1992",
+    "Andrew Sayer, 2010": "Andrew Sayer, 2010",
     "Andrew Schonfield (1966)": "Andrew Schonfield, 1966",
     "Andrew Schonfield, 1966": "Andrew Schonfield, 1966",
     "Andrew, 1985": "Andrew, 1985",
@@ -2549,12 +2553,14 @@
     "Bennett (1976)": "Bennett, 1976",
     "Bennett (1982)": "Bennett, 1982",
     "Bennett (1987)": "Bennett, 1987",
+    "Bennett (2013)": "Bennett, 2013",
     "Bennett (2015)": "Bennett, 2015",
     "Bennett et al. (2018)": "Bennett et al., 2018",
     "Bennett et al., 2018": "Bennett et al., 2018",
     "Bennett, 1976": "Bennett, 1976",
     "Bennett, 1982": "Bennett, 1982",
     "Bennett, 1987": "Bennett, 1987",
+    "Bennett, 2013": "Bennett, 2013",
     "Bennett, 2015": "Bennett, 2015",
     "Benneworth (2018)": "Benneworth, 2018",
     "Benneworth, 2018": "Benneworth, 2018",
@@ -2794,11 +2800,9 @@
     "Bharadwaj et al. (2021)": "Bharadwaj et al., 2021",
     "Bharadwaj et al., 2021": "Bharadwaj et al., 2021",
     "Bhaskar (1978)": "Bhaskar, 1978",
-    "Bhaskar (1979)": "Bhaskar, 1979",
     "Bhaskar (1986)": "Bhaskar, 1986",
     "Bhaskar (2013)": "Bhaskar, 2013",
     "Bhaskar, 1978": "Bhaskar, 1978",
-    "Bhaskar, 1979": "Bhaskar, 1979",
     "Bhaskar, 1986": "Bhaskar, 1986",
     "Bhaskar, 2013": "Bhaskar, 2013",
     "Bhatta et al. (2024)": "Bhatta et al., 2024",
@@ -2971,6 +2975,7 @@
     "Black (1998)": "Black, 1998",
     "Black (2008a)": "Black, 2008a",
     "Black (2008b)": "Black, 2008b",
+    "Black (2018)": "Black, 2018",
     "Black et al. (2003)": "Black et al., 2003",
     "Black et al. (2011)": "Black et al., 2011",
     "Black et al., 2003": "Black et al., 2003",
@@ -2980,6 +2985,7 @@
     "Black, 2008": "Black, 2008a",
     "Black, 2008a": "Black, 2008b",
     "Black, 2008b": "Black, 2008b",
+    "Black, 2018": "Black, 2018",
     "Blackburn (2007)": "Blackburn, 2007",
     "Blackburn, 2007": "Blackburn, 2007",
     "Blackmore (2010)": "Blackmore, 2010",
@@ -9817,6 +9823,8 @@
     "Gary Marks, 1993": "Gary Marks, 1993",
     "Gary S. Becker (1964)": "Gary S. Becker, 1964",
     "Gary S. Becker, 1964": "Gary S. Becker, 1964",
+    "Gary Thomas (2004)": "Gary Thomas, 2004",
+    "Gary Thomas, 2004": "Gary Thomas, 2004",
     "Gary-Bobo (2016)": "Gary-Bobo, 2016",
     "Gary-Bobo, 2016": "Gary-Bobo, 2016",
     "Garza et al. (2004)": "Garza et al., 2004",
@@ -10484,7 +10492,6 @@
     "Gorard (2002)": "Gorard, 2002",
     "Gorard (2003)": "Gorard, 2003",
     "Gorard (2007)": "Gorard, 2007",
-    "Gorard (2013)": "Gorard, 2013",
     "Gorard (2014a)": "Gorard, 2014a",
     "Gorard (2014b)": "Gorard, 2014b",
     "Gorard (2014c)": "Gorard, 2014c",
@@ -10494,9 +10501,11 @@
     "Gorard (2020)": "Gorard, 2020",
     "Gorard et al. (2004)": "Gorard et al., 2004",
     "Gorard et al. (2015)": "Gorard et al., 2015",
+    "Gorard et al. (2016)": "Gorard et al., 2016",
     "Gorard et al. (2021)": "Gorard et al., 2021",
     "Gorard et al., 2004": "Gorard et al., 2004",
     "Gorard et al., 2015": "Gorard et al., 2015",
+    "Gorard et al., 2016": "Gorard et al., 2016",
     "Gorard et al., 2021": "Gorard et al., 2021",
     "Gorard, 2001": "Gorard, 2001a",
     "Gorard, 2001a": "Gorard, 2001b",
@@ -10505,7 +10514,6 @@
     "Gorard, 2002": "Gorard, 2002",
     "Gorard, 2003": "Gorard, 2003",
     "Gorard, 2007": "Gorard, 2007",
-    "Gorard, 2013": "Gorard, 2013",
     "Gorard, 2014": "Gorard, 2014a",
     "Gorard, 2014a": "Gorard, 2014c",
     "Gorard, 2014b": "Gorard, 2014b",
@@ -15781,7 +15789,9 @@
     "Lakatos (1970)": "Lakatos, 1970",
     "Lakatos, 1970": "Lakatos, 1970",
     "Lakoff & Johnson (1980)": "Lakoff & Johnson, 1980",
+    "Lakoff & Johnson (2003)": "Lakoff & Johnson, 2003",
     "Lakoff & Johnson, 1980": "Lakoff & Johnson, 1980",
+    "Lakoff & Johnson, 2003": "Lakoff & Johnson, 2003",
     "Lakomski (1999)": "Lakomski, 1999",
     "Lakomski, 1999": "Lakomski, 1999",
     "Laksov et al. (2017)": "Laksov et al., 2017",
@@ -16657,7 +16667,9 @@
     "Lijphart, 1968": "Lijphart, 1968",
     "Likert (1932)": "Likert, 1932",
     "Likert, 1932": "Likert, 1932",
+    "Lilley (2016)": "Lilley, 2016",
     "Lilley (2022)": "Lilley, 2022",
+    "Lilley, 2016": "Lilley, 2016",
     "Lilley, 2022": "Lilley, 2022",
     "Lim & Kwek (2006)": "Lim & Kwek, 2006",
     "Lim & Kwek, 2006": "Lim & Kwek, 2006",
@@ -20712,6 +20724,8 @@
     "Oppezzo & Schwartz, 2014": "Oppezzo & Schwartz, 2014",
     "Orakci (2023)": "Orakci, 2023",
     "Orakci, 2023": "Orakci, 2023",
+    "Orange (2014)": "Orange, 2014",
+    "Orange, 2014": "Orange, 2014",
     "Orben & Przybylski (2020)": "Orben & Przybylski, 2020",
     "Orben & Przybylski, 2020": "Orben & Przybylski, 2020",
     "Orhan (2019)": "Orhan, 2019",
@@ -21288,6 +21302,8 @@
     "Peck & Theodore, 2015": "Peck & Theodore, 2015",
     "Pedaste et al. (2015)": "Pedaste et al., 2015",
     "Pedaste et al., 2015": "Pedaste et al., 2015",
+    "Pedersen (2011)": "Pedersen, 2011",
+    "Pedersen, 2011": "Pedersen, 2011",
     "Peek (2005)": "Peek, 2005",
     "Peek, 2005": "Peek, 2005",
     "Peeples (1996)": "Peeples, 1996",
@@ -23502,9 +23518,11 @@
     "Roy (2019)": "Roy, 2019",
     "Roy (2020)": "Roy, 2020",
     "Roy Bhaskar (1975)": "Roy Bhaskar, 1975",
+    "Roy Bhaskar (1978)": "Roy Bhaskar, 1978",
     "Roy Bhaskar (1979)": "Roy Bhaskar, 1979",
     "Roy Bhaskar (1986)": "Roy Bhaskar, 1986",
     "Roy Bhaskar, 1975": "Roy Bhaskar, 1975",
+    "Roy Bhaskar, 1978": "Roy Bhaskar, 1978",
     "Roy Bhaskar, 1979": "Roy Bhaskar, 1979",
     "Roy Bhaskar, 1986": "Roy Bhaskar, 1986",
     "Roy Nash (2003)": "Roy Nash, 2003",
@@ -24690,7 +24708,9 @@
     "Sedgwick, 1990": "Sedgwick, 1990",
     "Sedlmeier et al. (2012)": "Sedlmeier et al., 2012",
     "Sedlmeier et al., 2012": "Sedlmeier et al., 2012",
+    "See (2013)": "See, 2013",
     "See (2018)": "See, 2018",
+    "See, 2013": "See, 2013",
     "See, 2018": "See, 2018",
     "Seeber et al. (2015)": "Seeber et al., 2015",
     "Seeber et al., 2015": "Seeber et al., 2015",
@@ -27484,6 +27504,8 @@
     "Tollefson, 2019": "Tollefson, 2019",
     "Tolofari (2005)": "Tolofari, 2005",
     "Tolofari, 2005": "Tolofari, 2005",
+    "Tom Bennett (2013)": "Tom Bennett, 2013",
+    "Tom Bennett, 2013": "Tom Bennett, 2013",
     "Tom Loveless (2012)": "Tom Loveless, 2012",
     "Tom Loveless, 2012": "Tom Loveless, 2012",
     "Tom Nairn (1977)": "Tom Nairn, 1977",
@@ -28057,6 +28079,8 @@
     "Umapathy & Ritzhaupt, 2017": "Umapathy & Ritzhaupt, 2017",
     "Umar & Tahir (2000)": "Umar & Tahir, 2000",
     "Umar & Tahir, 2000": "Umar & Tahir, 2000",
+    "Umney (2018)": "Umney, 2018",
+    "Umney, 2018": "Umney, 2018",
     "Unauthored (1982)": "Unauthored, 1982",
     "Unauthored, 1982": "Unauthored, 1982",
     "Underwood (1957)": "Underwood, 1957",
@@ -30590,6 +30614,8 @@
     "cit. in Rizvi, 2022": "cit. in Rizvi, 2022",
     "citing Doolan & Blackmore (2018)": "citing Doolan & Blackmore, 2018",
     "citing Doolan & Blackmore, 2018": "citing Doolan & Blackmore, 2018",
+    "citing Scriven (2008)": "citing Scriven, 2008",
+    "citing Scriven, 2008": "citing Scriven, 2008",
     "da Costa (2000)": "da Costa, 2000",
     "da Costa (2001)": "da Costa, 2001",
     "da Costa, 2000": "da Costa, 2000",
@@ -30652,6 +30678,8 @@
     "metaphor contrasts sharply with Orland’s, 2009": "metaphor contrasts sharply with Orland’s, 2009",
     "noted by Smith (2000)": "noted by Smith, 2000",
     "noted by Smith, 2000": "noted by Smith, 2000",
+    "quoting Gorard (2013)": "quoting Gorard, 2013",
+    "quoting Gorard, 2013": "quoting Gorard, 2013",
     "ter Beek (2019)": "ter Beek, 2019",
     "ter Beek, 2019": "ter Beek, 2019",
     "van Ackeren (2003)": "van Ackeren, 2003",
@@ -33877,6 +33905,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/theories/sociology-of-education/Modernization Theory.md"
+      ],
+      "title": ""
+    },
+    "Adrian Simpson, 2017": {
+      "aliases": [
+        "Adrian Simpson, 2017",
+        "Adrian Simpson (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Adrian Simpson, 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
       ],
       "title": ""
     },
@@ -38743,6 +38786,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/research-methodology/Retroduction.md"
+      ],
+      "title": ""
+    },
+    "Andrew Sayer, 2010": {
+      "aliases": [
+        "Andrew Sayer, 2010",
+        "Andrew Sayer (2010)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Andrew Sayer, 2010"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
       ],
       "title": ""
     },
@@ -50262,6 +50320,21 @@
       "seen_in": [],
       "title": "The search for the effective primary school teachers"
     },
+    "Bennett, 2013": {
+      "aliases": [
+        "Bennett, 2013",
+        "Bennett (2013)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Bennett, 2013"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
+      ],
+      "title": ""
+    },
     "Bennett, 2015": {
       "aliases": [
         "Bennett, 2015",
@@ -52080,21 +52153,6 @@
       ],
       "title": ""
     },
-    "Bhaskar, 1979": {
-      "aliases": [
-        "Bhaskar, 1979",
-        "Bhaskar (1979)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Bhaskar, 1979"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
-      ],
-      "title": ""
-    },
     "Bhaskar, 1986": {
       "aliases": [
         "Bhaskar, 1986",
@@ -53434,6 +53492,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "The evaluation of enhanced academic instruction in after-school programs  Findings after the first year of implementation. NCEE 2008-4021."
+    },
+    "Black, 2018": {
+      "aliases": [
+        "Black, 2018",
+        "Black (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Black, 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
+      ],
+      "title": ""
     },
     "Blackburn, 2007": {
       "aliases": [
@@ -103695,6 +103768,21 @@
       ],
       "title": ""
     },
+    "Gary Thomas, 2004": {
+      "aliases": [
+        "Gary Thomas, 2004",
+        "Gary Thomas (2004)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Gary Thomas, 2004"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
+      ],
+      "title": ""
+    },
     "Gary-Bobo, 2016": {
       "aliases": [
         "Gary-Bobo, 2016",
@@ -108651,6 +108739,21 @@
       ],
       "title": ""
     },
+    "Gorard et al., 2016": {
+      "aliases": [
+        "Gorard et al., 2016",
+        "Gorard et al. (2016)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Gorard et al., 2016"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
+      ],
+      "title": ""
+    },
     "Gorard et al., 2021": {
       "aliases": [
         "Gorard et al., 2021",
@@ -108761,21 +108864,6 @@
       "seen_in": [
         "wiki/concepts/educational-policy-reform/Educational Brokerage Agency.md",
         "wiki/concepts/educational-policy-reform/Evidence Standards.md"
-      ],
-      "title": ""
-    },
-    "Gorard, 2013": {
-      "aliases": [
-        "Gorard, 2013",
-        "Gorard (2013)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Gorard, 2013"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
       ],
       "title": ""
     },
@@ -118151,6 +118239,7 @@
         "wiki/arguments/journal-articles/Comparative Education/Argument_Deng_2016_CE.md",
         "wiki/arguments/journal-articles/Critical Education/Argument_Johnson_2023_CritEduc.md",
         "wiki/arguments/journal-articles/Educational Philosophy and Theory/Argument_Rømer_2018_EPT.md",
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md",
         "wiki/arguments/journal-articles/Journal of Education & Social Policy/Argument_Blass_2020_JESP.md",
         "wiki/arguments/journal-articles/Journal of Education Policy/Argument_Simpson_2017_JEdPolicy.md",
         "wiki/arguments/journal-articles/Journal of Formative Design in Learning/Argument_Handley_2021_JFDL.md",
@@ -118176,8 +118265,7 @@
         "wiki/concepts/educational-policy-reform/Evidence-Based Education.md",
         "wiki/concepts/educational-technology/Extracurricular Activities.md",
         "wiki/concepts/instruction-pedagogy/Barometer of Achievement.md",
-        "wiki/concepts/instruction-pedagogy/Classroom Management.md",
-        "wiki/concepts/instruction-pedagogy/Concept Mapping.md"
+        "wiki/concepts/instruction-pedagogy/Classroom Management.md"
       ],
       "title": "Visible Learning: A Synthesis of Over 800 Meta-Analyses Relating to Achievement"
     },
@@ -147427,6 +147515,21 @@
       ],
       "title": ""
     },
+    "Lakoff & Johnson, 2003": {
+      "aliases": [
+        "Lakoff & Johnson, 2003",
+        "Lakoff & Johnson (2003)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Lakoff & Johnson, 2003"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
+      ],
+      "title": ""
+    },
     "Lakomski, 1999": {
       "aliases": [
         "Lakomski, 1999",
@@ -153744,6 +153847,21 @@
       ],
       "title": ""
     },
+    "Lilley, 2016": {
+      "aliases": [
+        "Lilley, 2016",
+        "Lilley (2016)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Lilley, 2016"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
+      ],
+      "title": ""
+    },
     "Lilley, 2022": {
       "aliases": [
         "Lilley, 2022",
@@ -154463,7 +154581,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/British Educational Research Journal/Argument_Wrigley_2018_BERJ.md"
+        "wiki/arguments/journal-articles/British Educational Research Journal/Argument_Wrigley_2018_BERJ.md",
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
       ],
       "title": ""
     },
@@ -183497,6 +183616,21 @@
       ],
       "title": ""
     },
+    "Orange, 2014": {
+      "aliases": [
+        "Orange, 2014",
+        "Orange (2014)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Orange, 2014"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
+      ],
+      "title": ""
+    },
     "Orben & Przybylski, 2020": {
       "aliases": [
         "Orben & Przybylski, 2020",
@@ -187734,6 +187868,21 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research Review/Argument_DeJong_2023_ERR.md",
         "wiki/theories/instruction-pedagogy/Inquiry Cycle.md"
+      ],
+      "title": ""
+    },
+    "Pedersen, 2011": {
+      "aliases": [
+        "Pedersen, 2011",
+        "Pedersen (2011)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Pedersen, 2011"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
       ],
       "title": ""
     },
@@ -196877,6 +197026,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md",
         "wiki/concepts/research-methodology/Critique of Randomized Controlled Trials.md"
       ],
       "title": ""
@@ -198623,7 +198773,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md"
+        "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md",
+        "wiki/facts/us/Follow-Through Study.md"
       ],
       "title": "Making schools more effective: New directions from Follow Through"
     },
@@ -202629,6 +202780,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Australian Educational Researcher/Argument_Skourdoumbis_2024_AER.md",
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md",
         "wiki/concepts/learning-science-cognitive-science/Educational Neuroscience.md",
         "wiki/persons/russia/Lev Vygotsky.md"
       ],
@@ -204012,6 +204164,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/research-methodology/Retroduction.md"
+      ],
+      "title": ""
+    },
+    "Roy Bhaskar, 1978": {
+      "aliases": [
+        "Roy Bhaskar, 1978",
+        "Roy Bhaskar (1978)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Roy Bhaskar, 1978"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
       ],
       "title": ""
     },
@@ -205597,6 +205764,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md",
         "wiki/concepts/educational-philosophy/Research Cage.md"
       ],
       "title": ""
@@ -212850,6 +213018,21 @@
       "seen_in": [],
       "title": "The psychological effects of meditation: a meta-analysis"
     },
+    "See, 2013": {
+      "aliases": [
+        "See, 2013",
+        "See (2013)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "See, 2013"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
+      ],
+      "title": ""
+    },
     "See, 2018": {
       "aliases": [
         "See, 2018",
@@ -214435,6 +214618,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md",
         "wiki/facts/uk/Playing for Success.md"
       ],
       "title": ""
@@ -218296,6 +218480,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md",
+        "wiki/facts/us/Success for All.md",
         "wiki/theories/instruction-pedagogy/Process-Product Paradigm.md"
       ],
       "title": "One million children: Success for All"
@@ -231613,6 +231798,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md",
         "wiki/persons/uk/Gary Thomas.md"
       ],
       "title": ""
@@ -233189,6 +233375,21 @@
         "wiki/concepts/higher-education/Projectification of Research.md"
       ],
       "title": "New Public Management and Education"
+    },
+    "Tom Bennett, 2013": {
+      "aliases": [
+        "Tom Bennett, 2013",
+        "Tom Bennett (2013)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Tom Bennett, 2013"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
+      ],
+      "title": ""
     },
     "Tom Loveless, 2012": {
       "aliases": [
@@ -237332,6 +237533,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/comparative-education/Nomadic Education.md"
+      ],
+      "title": ""
+    },
+    "Umney, 2018": {
+      "aliases": [
+        "Umney, 2018",
+        "Umney (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Umney, 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
       ],
       "title": ""
     },
@@ -255506,6 +255722,21 @@
       ],
       "title": ""
     },
+    "citing Scriven, 2008": {
+      "aliases": [
+        "citing Scriven, 2008",
+        "citing Scriven (2008)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "citing Scriven, 2008"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
+      ],
+      "title": ""
+    },
     "da Costa, 2000": {
       "aliases": [
         "da Costa, 2000",
@@ -255921,6 +256152,21 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Scandinavian Journal of Educational Research/Argument_Segerholm_Lindgren_Novak_2022_SJER.md",
         "wiki/concepts/educational-policy-reform/Forensic Style of Inspection.md"
+      ],
+      "title": ""
+    },
+    "quoting Gorard, 2013": {
+      "aliases": [
+        "quoting Gorard, 2013",
+        "quoting Gorard (2013)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "quoting Gorard, 2013"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
       ],
       "title": ""
     },

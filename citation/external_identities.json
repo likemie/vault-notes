@@ -1383,6 +1383,14 @@
       ],
       "title": ""
     },
+    "Adrian Simpson, 2017": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
+      ],
+      "title": ""
+    },
     "Aeon et al., 2021": {
       "datasets": [
         "metax:S1310"
@@ -4288,6 +4296,14 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/research-methodology/Retroduction.md"
+      ],
+      "title": ""
+    },
+    "Andrew Sayer, 2010": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
       ],
       "title": ""
     },
@@ -11137,6 +11153,14 @@
       "seen_in": [],
       "title": "The search for the effective primary school teachers"
     },
+    "Bennett, 2013": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
+      ],
+      "title": ""
+    },
     "Bennett, 2015": {
       "doi": "",
       "isbn": "",
@@ -12216,14 +12240,6 @@
       ],
       "title": ""
     },
-    "Bhaskar, 1979": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
-      ],
-      "title": ""
-    },
     "Bhaskar, 1986": {
       "doi": "",
       "isbn": "",
@@ -13028,6 +13044,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "The evaluation of enhanced academic instruction in after-school programs  Findings after the first year of implementation. NCEE 2008-4021."
+    },
+    "Black, 2018": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
+      ],
+      "title": ""
     },
     "Blackburn, 2007": {
       "datasets": [
@@ -42983,6 +43007,14 @@
       ],
       "title": ""
     },
+    "Gary Thomas, 2004": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
+      ],
+      "title": ""
+    },
     "Gary-Bobo, 2016": {
       "datasets": [
         "eef:repeating-a-year"
@@ -45931,6 +45963,14 @@
       ],
       "title": ""
     },
+    "Gorard et al., 2016": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
+      ],
+      "title": ""
+    },
     "Gorard et al., 2021": {
       "doi": "",
       "isbn": "",
@@ -45992,14 +46032,6 @@
       "seen_in": [
         "wiki/concepts/educational-policy-reform/Educational Brokerage Agency.md",
         "wiki/concepts/educational-policy-reform/Evidence Standards.md"
-      ],
-      "title": ""
-    },
-    "Gorard, 2013": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
       ],
       "title": ""
     },
@@ -51625,6 +51657,7 @@
         "wiki/arguments/journal-articles/Comparative Education/Argument_Deng_2016_CE.md",
         "wiki/arguments/journal-articles/Critical Education/Argument_Johnson_2023_CritEduc.md",
         "wiki/arguments/journal-articles/Educational Philosophy and Theory/Argument_Rømer_2018_EPT.md",
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md",
         "wiki/arguments/journal-articles/Journal of Education & Social Policy/Argument_Blass_2020_JESP.md",
         "wiki/arguments/journal-articles/Journal of Education Policy/Argument_Simpson_2017_JEdPolicy.md",
         "wiki/arguments/journal-articles/Journal of Formative Design in Learning/Argument_Handley_2021_JFDL.md",
@@ -51650,8 +51683,7 @@
         "wiki/concepts/educational-policy-reform/Evidence-Based Education.md",
         "wiki/concepts/educational-technology/Extracurricular Activities.md",
         "wiki/concepts/instruction-pedagogy/Barometer of Achievement.md",
-        "wiki/concepts/instruction-pedagogy/Classroom Management.md",
-        "wiki/concepts/instruction-pedagogy/Concept Mapping.md"
+        "wiki/concepts/instruction-pedagogy/Classroom Management.md"
       ],
       "title": "Visible Learning: A Synthesis of Over 800 Meta-Analyses Relating to Achievement"
     },
@@ -69162,6 +69194,14 @@
       ],
       "title": ""
     },
+    "Lakoff & Johnson, 2003": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
+      ],
+      "title": ""
+    },
     "Lakomski, 1999": {
       "doi": "",
       "isbn": "",
@@ -72974,6 +73014,14 @@
       ],
       "title": ""
     },
+    "Lilley, 2016": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
+      ],
+      "title": ""
+    },
     "Lilley, 2022": {
       "doi": "",
       "isbn": "",
@@ -73415,7 +73463,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/British Educational Research Journal/Argument_Wrigley_2018_BERJ.md"
+        "wiki/arguments/journal-articles/British Educational Research Journal/Argument_Wrigley_2018_BERJ.md",
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
       ],
       "title": ""
     },
@@ -90794,6 +90843,14 @@
       ],
       "title": ""
     },
+    "Orange, 2014": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
+      ],
+      "title": ""
+    },
     "Orben & Przybylski, 2020": {
       "doi": "",
       "isbn": "",
@@ -93310,6 +93367,14 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research Review/Argument_DeJong_2023_ERR.md",
         "wiki/theories/instruction-pedagogy/Inquiry Cycle.md"
+      ],
+      "title": ""
+    },
+    "Pedersen, 2011": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
       ],
       "title": ""
     },
@@ -98712,6 +98777,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md",
         "wiki/concepts/research-methodology/Critique of Randomized Controlled Trials.md"
       ],
       "title": ""
@@ -99767,7 +99833,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md"
+        "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md",
+        "wiki/facts/us/Follow-Through Study.md"
       ],
       "title": "Making schools more effective: New directions from Follow Through"
     },
@@ -102143,6 +102210,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Australian Educational Researcher/Argument_Skourdoumbis_2024_AER.md",
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md",
         "wiki/concepts/learning-science-cognitive-science/Educational Neuroscience.md",
         "wiki/persons/russia/Lev Vygotsky.md"
       ],
@@ -102963,6 +103031,14 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/research-methodology/Retroduction.md"
+      ],
+      "title": ""
+    },
+    "Roy Bhaskar, 1978": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
       ],
       "title": ""
     },
@@ -103878,6 +103954,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md",
         "wiki/concepts/educational-philosophy/Research Cage.md"
       ],
       "title": ""
@@ -108197,6 +108274,14 @@
       "seen_in": [],
       "title": "The psychological effects of meditation: a meta-analysis"
     },
+    "See, 2013": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
+      ],
+      "title": ""
+    },
     "See, 2018": {
       "datasets": [
         "eef:one-to-one-tuition"
@@ -109150,6 +109235,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md",
         "wiki/facts/uk/Playing for Success.md"
       ],
       "title": ""
@@ -111464,6 +111550,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md",
+        "wiki/facts/us/Success for All.md",
         "wiki/theories/instruction-pedagogy/Process-Product Paradigm.md"
       ],
       "title": "One million children: Success for All"
@@ -119473,6 +119560,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md",
         "wiki/persons/uk/Gary Thomas.md"
       ],
       "title": ""
@@ -120420,6 +120508,14 @@
         "wiki/concepts/higher-education/Projectification of Research.md"
       ],
       "title": "New Public Management and Education"
+    },
+    "Tom Bennett, 2013": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
+      ],
+      "title": ""
     },
     "Tom Loveless, 2012": {
       "doi": "",
@@ -122898,6 +122994,14 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/comparative-education/Nomadic Education.md"
+      ],
+      "title": ""
+    },
+    "Umney, 2018": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
       ],
       "title": ""
     },
@@ -133915,6 +134019,14 @@
       ],
       "title": ""
     },
+    "citing Scriven, 2008": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
+      ],
+      "title": ""
+    },
     "da Costa, 2000": {
       "datasets": [
         "eef-ey:extra-hours"
@@ -134182,6 +134294,14 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Scandinavian Journal of Educational Research/Argument_Segerholm_Lindgren_Novak_2022_SJER.md",
         "wiki/concepts/educational-policy-reform/Forensic Style of Inspection.md"
+      ],
+      "title": ""
+    },
+    "quoting Gorard, 2013": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
       ],
       "title": ""
     },

@@ -85,7 +85,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-05
-updated: 2026-11-15
+updated: 2026-12-07
 ---
 
 ---
@@ -95,9 +95,9 @@ updated: 2026-11-15
 
 > [!program-context] 项目背景
 > - **立项时间 / 周期** 1987 年在巴尔的摩公立学校启动原型实验，经过全面学校改革计划（CSR）与[[Investing in Innovation Program\|创新投资项目]]（Investing in Innovation, i3）资助持续推广，至今在全美保持常态化运行。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, pp. 24–25)]]
-> - **发起方与资助机制** 约翰霍普金斯大学教育研究与改革中心（CRRE）联合非营利组织“人人成功基金会（Success for All Foundation）”研发运营；依托联邦 CSR 专项拨款、i3 放[[China Integrated Circuit Industry Investment Fund|大基金]]及学区 [[Title I of the Elementary and Secondary Education Act\|Title I]] 补偿经费资助。
-> - **覆盖范围与对象** 累计覆盖全美 48 个州超过 1,500 所公立小学（目前仍有约 1,000 所学校常态化运行），受惠弱势学生超百万人，并辐射至英国、荷兰、澳大利亚等国。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, p. 25)]]
-> - **核心问题导向** 针对城市与贫困农村薄弱学校处境不利儿童早期读写危机，打破“先等待学生失败再提供特殊教育”的被动补救[[Paradigm\|范式]]，建立全员预防性的因果干预体系。
+> - **发起方与资助机制** 约翰斯·霍普金斯大学教育研究与改革中心（CRRE）联合非营利组织“人人成功基金会（Success for All Foundation）”研发运营；依托联邦 CSR 专项拨款、[[Investing in Innovation Program|i3]] 规模化资助及学区 [[Title I of the Elementary and Secondary Education Act|Title I]] 补偿经费资助。
+> - **覆盖范围与对象** 累计覆盖全美 48 个州超过 1,500 所公立小学（目前仍有约 1,000 所学校常态化运行），受惠弱势学生超百万人，并辐射至英国、荷兰、澳大利亚等国。[[Argument_Slavin_2019_EducPsychol|(Slavin, 2019, p. 25)]]
+> - **核心问题导向** 针对城市与贫困农村薄弱学校处境不利儿童早期读写危机，打破“先等待学生失败再提供特殊教育”的被动补救[[Paradigm|范式]]，建立全员预防性的因果干预体系；其教学构件研发大量吸纳了 1970 至 1980 年代的[[Process-Product Paradigm|过程-结果范式]]相关与描述研究（Slavin & Madden, 2001；[[Argument_Slavin_2002_ER|Slavin, 2002, p. 18]]）。
 
 ---
 
@@ -108,7 +108,7 @@ updated: 2026-11-15
 > - **项目目标** 消除小学 K–2 年级阅读障碍，使 80% 以上弱势儿童无需进入特殊教育即可达到标准化学业阅读水平。
 > - **覆盖对象** K–5 年级全体学生，重点聚焦 [[Title I of the Elementary and Secondary Education Act\|Title I]] 资助的高贫困率、高少数族裔比例公立小学。
 > - **核心教学干预体系（RTPI 三层架构）**
->   - **TIER 1（全班核心教学）** 每日 90 分钟高度结构化的读写课程，整合[[Cooperative Integrated Reading and Composition\|合作整合阅读与写作]]（CIRC）、显性自然拼读、[[Phonemic Awareness|音素意识]]与[[Metacognition\|元认知]]阅读理解策略；
+>   - **Tier 1（全班核心教学）** 每日 90 分钟高度结构化的读写课程，整合[[Cooperative Integrated Reading and Composition|合作整合阅读与写作]]（CIRC）、显性自然拼读、[[Phonemic Awareness|音素意识]]与[[Metacognition|元认知]]阅读理解策略；
 >   - **Tier 2（小组定向辅导）** 针对全班教学中跟进困难的学生，由经认证的教学助教（[[Teaching Assistant]], TA）提供每日 20 分钟的小组（1:2–6）针对性强化（如 [[Lightning Squad]] 计算机辅助协作阅读）；
 >   - **Tier 3（密集个别化辅导与家庭支持）** 针对严重阅读困难学生提供专业教师 1 对 1 辅导（如 [[Reading Recovery]] / [[Reading Rescue]]），并由全校“家庭支持团队（Family Support Team）”介入解决出勤、健康与社会情感困境。
 > - **实施控制机制** 严格实行干预方案标准化配置、季度性学习进度监测与动态重组走班制。
@@ -121,17 +121,17 @@ updated: 2026-11-15
 ---
 
 > [!dev-timeline] 项目推进历程
-> - **1987–1996 — 原型研发与巴尔的摩试点试验期** 斯[[Ben Levin|莱文]]与马登在巴尔的摩一所极度贫困的小学开发 SFA 原型，通过实验组与对照组追踪证实早期读写干预能显著缩小贫困儿童学业差距，并逐步建立 [[Cooperative Integrated Reading and Composition\|CIRC]] 与早期阅读拼读模块。[[Argument_Slavin_2002_ER\|(Slavin, 2002, p. 18)]]
-> - **1997–2008 — 联邦 CSR 法案扶持与全国多中心 [[Randomised Controlled Trials\|RCT]] 验证期** 联邦国会通过全面学校改革计划（CSR），每年拨款 2 亿美元支持薄弱学校采纳实证全校方案；SFA 迅速扩展至全美千余所学校，并在 35 所学校开展全美最大规模的多中心[[Cluster Randomized Trials\|集群随机对照试验]]（Cluster RCT, Borman et al., 2007）。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, p. 24)]]
-> - **2009–2015 — 联邦 i3 基金注资与方案数字化迭代期** 荣获美国联邦[[Investing in Innovation Program\|创新投资项目]]（i3）最高额度的“规模化放大（Scale-up）”资助，推动计算机辅助协作辅导（如 [[Lightning Squad]]）与西英双语过渡方案研发。
-> - **2015–至今 — [[Every Student Succeeds Act\|ESSA]] 强证据认证与常态化运行期** 在《每一个学生成功法》（ESSA）四级证据框架下被评定为 TIER 1 强证据方案，成为学区使用 [[Title I of the Elementary and Secondary Education Act\|Title I]] 专项改善拨款采购全校改革方案的首选标杆。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, p. 25)]]
+> - **1987–1996 — 原型研发与巴尔的摩试点试验期** [[Robert Slavin|Slavin]] 与 [[Nancy Madden|Madden]] 在巴尔的摩一所极度贫困的小学开发 SFA 原型，通过实验组与对照组追踪证实早期读写干预能显著缩小贫困儿童学业差距，并逐步建立 [[Cooperative Integrated Reading and Composition|CIRC]] 与早期阅读拼读模块。[[Argument_Slavin_2002_ER|(Slavin, 2002, p. 18)]]
+> - **1997–2008 — 联邦 CSR 扶持与 60 校三年随机评估重构期** 联邦国会通过全面学校改革计划（CSR）支持薄弱学校采纳实证全校方案。2002 年约翰斯·霍普金斯大学联合第三方机构芝加哥大学国家民意研究中心（NORC）推进 60 所学校的三年随机对照评估：初期向每所愿意接受随机分配的学校提供 3 万美元现金激励（总激励额 180 万美元），却因学校既不愿冒险连续三年落入对照组、又无力承担超出 3 万美元的项目费用而几乎无人响应；2002 年春研究团队将方案重构为向志愿学校免费提供项目（研究方单校成本升至约 7 万美元）并随机分配在 K–2 或 3–5 年级实施（两学段互为对照），最终签足 60 校样本（[[Argument_Slavin_2002_ER|Slavin, 2002, pp. 17–18]]）。随后 Borman et al. (2007) 在 35 所学校完成大规模多中心[[Cluster Randomized Trials|集群随机对照试验]]（[[Argument_Slavin_2019_EducPsychol|Slavin, 2019, p. 24]]）。
+> - **2009–2015 — 联邦 i3 基金注资与方案数字化迭代期** 荣获美国联邦[[Investing in Innovation Program|创新投资项目]]（i3）最高额度的规模化放大（Scale-up）资助，推动计算机辅助协作辅导（如 [[Lightning Squad]]）与西英双语过渡方案研发。
+> - **2015–至今 — [[Every Student Succeeds Act|ESSA]] 强证据认证与常态化运行期** 在《每一个学生成功法》（ESSA）四级证据框架下被评定为 Tier 1 强证据方案，成为学区使用 [[Title I of the Elementary and Secondary Education Act|Title I]] 专项改善拨款采购全校改革方案的标杆。[[Argument_Slavin_2019_EducPsychol|(Slavin, 2019, p. 25)]]
 
 ---
 
 > [!actor-grid] 实施协同矩阵
 > - **研发与督导方（JHU CRRE / SFA 基金会）** 负责教材教具编制、全国实证数据追踪及派遣全职驻校教练（Coaches）开展常态化磨课。
 > - **学校管理层与全校教师** 全员参与每年多轮专业培训；在 80% 民主投票赞成后全面重组课表，严格执行每日 90 分钟读写大块时间。
-> - **教学助教与辅导师** 经考核认证后执行 TIER 2 与 Tier 3 的小组/个别化辅导，每日记录学生诊断数据并动态向主讲教师反馈。
+> - **教学助教与辅导师** 经考核认证后执行 Tier 2 与 Tier 3 的小组/个别化辅导，每日记录学生诊断数据并动态向主讲教师反馈。
 > - **家庭支持团队与社区** 协调家长参与家庭阅读计划，跟踪解决长期缺勤与处境不利儿童的家庭社会性支持。
 
 > [!pathways] 实施路径与管理机制
@@ -167,6 +167,7 @@ updated: 2026-11-15
 > - **+0.41** 5 项独立大规模试验加权平均效应量（ESSA 强证据）[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, p. 24)]]
 > - **+0.29** BEE 元分析合成 23 项研究所得的基础方案加权平均效应量（$p < .001$）
 > - **+0.25–+0.33** Borman et al. (2007) 全国 35 校多中心集群 RCT 获得的效应量区间
+> - **60 / \$70K** 与 NORC 合作的三年随机评估学校数（所）及改案免费供给后的单校研究成本（美元；初始 3 万美元现金激励招募受阻，改案为校内 K–2 与 3–5 学段随机互为对照）[[Argument_Slavin_2002_ER|(Slavin, 2002, pp. 17–18)]]
 
 ---
 
@@ -183,25 +184,26 @@ updated: 2026-11-15
 > >
 > > - **第三方元评估结论** [[Argument_Wadhwa_2024_RER\|Wadhwa et al. (2024)]] 系统核查表明，SFA 在 [[What Works Clearinghouse\|WWC]]、[[Blueprints for Healthy Youth Development\|Blueprints]]、[[Social Programs That Work\|SPTW]]、[[Clearinghouse for Military Family Readiness Continuum of Evidence\|CMFR]]、[[California Evidence Based Clearinghouse for Child Social and Economic Welfare\|CEBC]] 等五家完全独立的第三方清算中心中均获得了极高的独立实证认证，证实其卓越效能具有跨机构的客观公信力。
 
-> [!lessons] SFA 案型揭示的四大循证综合机制
-> [[Argument_Wadhwa_2024_RER\|Wadhwa et al. (2024, p. 23)]] 指出，SFA 案例深刻展示了即使在全机构一致正向推荐的情境下，[[Research Synthesis|证据综合]]规则如何塑造评级形态：
-> - **合格证据池规模的极端剪刀差** Blueprints 仅认证 1 项 [[Randomised Controlled Trials\|RCT]]（Borman et al., 2007），而 BEE 合成了 23 项研究，两者文献量相差达 23 倍；
-> - **对同一标杆 RCT 的质量审视分歧** SPTW 完全认可 Borman (2007) 的基线等值性，而 Blueprints 则挑出其缺乏长期随访与族裔基线失衡；
-> - **WWC 细分结果域穿透对项目形象的解构** WWC 拆分发现其语音拼读极强（Positive），但阅读理解为 Mixed，难以向校长传递单一强推荐信号；
-> - **[[Effect Size\|效应量]]阈值对项目变体的刚性排序** BEE 严格依据 $ES \ge +0.20$ 门槛将基础版评为 Strong，而将双语过渡版（$ES = +0.16$）降为 Modest。
+> [!lessons] SFA 案型揭示的循证评估与综合机制
+> - **全校随机评估需破解招募成本与对照组风险障碍** SFA 60 校三年随机评估证实，向高成本全校项目提供现金激励（每校 3 万美元、总计 180 万美元）往往不足以打消学校落入长期对照组的顾虑；改为免费提供项目并设置校内学段互为对照（K–2 vs. 3–5）虽将研究方单校成本推升至约 7 万美元，却能签足样本完成随机试验，同时说明多地点重复严格匹配研究在经费与可行性上具有不可替代的补充价值（[[Argument_Slavin_2002_ER|Slavin, 2002, pp. 17–18]]）。
+> - **[[Research Synthesis|证据综合]]规则对全机构正向评级的影响（[[Argument_Wadhwa_2024_RER|Wadhwa et al., 2024, p. 23]]）** 即使在全机构一致正向推荐的情境下，不同清算机构仍呈现显著机制分化：
+>   - **合格证据池规模的极端剪刀差** Blueprints 仅认证 1 项 [[Randomised Controlled Trials|RCT]]（Borman et al., 2007），而 BEE 合成了 23 项研究，两者文献量相差达 23 倍；
+>   - **对同一标杆 RCT 的质量审视分歧** SPTW 完全认可 Borman (2007) 的基线等值性，而 Blueprints 则挑出其缺乏长期随访与族裔基线失衡；
+>   - **WWC 细分结果域穿透对项目形象的解构** WWC 拆分发现其语音拼读极强（Positive），但阅读理解为 Mixed，难以向校长传递单一强推荐信号；
+>   - **[[Effect Size|效应量]]阈值对项目变体的刚性排序** BEE 严格依据 $ES \ge +0.20$ 门槛将基础版评为 Strong，而将双语过渡版（$ES = +0.16$）降为 Modest。
 
 ---
 
 > [!entry-map] 相关条目网络
 >
 > | 条目 | 类型 | 关系 |
-> |:---|:---|:---|
-> | [[Robert Slavin]] | 关键人物 | SFA 的联合创立者与学术灵魂，主导了数十项 SFA 实验评估。 |
-> | [[Evidence-Based Reform]] | 核心概念 | SFA 是[[Evidence-Based Education\|循证教育]]改革运动中最具代表性的实证全校改革标杆方案。 |
-> | [[Cooperative Integrated Reading and Composition]] | 教学模式 | SFA 全班读写教学（[[Top Institute for Evidence-Based Education Research\|TIER]] 1）所采用的核心[[Cooperative Learning\|合作学习]]技术模式。 |
-> | [[Response to Intervention]] | [[Didaktik\|教学理论]] | SFA 构建了以预防为导向的三层循证干预金字塔（[[Response to Proven Instruction\|RTPI]]）。 |
-> | [[Comprehensive School Reform Program]] | 联邦政策 | 1990 年代末联邦 CSR 拨款直接推动了 SFA 在全美数千所薄弱校的铺开。 |
-> | [[Educational Evidence Clearinghouses]] | 核心概念 | SFA 是检验多机构评价一致性、文献池差异与变体分层的代表案例。 |
-> | [[What Works Clearinghouse]] | 评价机构 | 对 SFA 开展微观分域审查，揭示了不同技能层面的差[[Alienation\|异化]]反应。 |
-> | [[Best Evidence Encyclopedia]] | 评价机构 | SFA 创立团队依托 JHU 设立的清算平台，将 SFA 列为强证据标杆。 |
+> |:-----|:-----|:-----|
+> | [[Evidence-Based Reform]] | Concept | SFA 是[[Evidence-Based Education\|循证教育]]改革运动中具代表性的实证全校改革标杆方案。 |
+> | [[Educational Evidence Clearinghouses]] | Concept | SFA 是检验多机构评价一致性、文献池差异与变体分层的代表案例。 |
+> | [[Cooperative Integrated Reading and Composition]] | Concept | SFA 全班读写教学（Tier 1）所采用的核心[[Cooperative Learning\|合作学习]]技术模式。 |
+> | [[Response to Intervention]] | Concept | SFA 构建了以预防为导向的三层循证干预金字塔（[[Response to Proven Instruction\|RTPI]]）。 |
+> | [[Comprehensive School Reform Program]] | Fact (Policy) | 1990 年代末联邦 CSR 拨款直接推动了 SFA 在全美多所薄弱校的铺开。 |
+> | [[What Works Clearinghouse]] | Fact (Organization) | 对 SFA 开展微观分域审查，揭示了不同技能层面的差异化反应。 |
+> | [[Best Evidence Encyclopedia]] | Fact (Organization) | SFA 创立团队依托 JHU 设立的清算平台，将 SFA 列为强证据标杆。 |
+> | [[Robert Slavin]] | Person | SFA 的联合创立者与主要设计者，主导了多项 SFA 实验评估（[[Argument_Slavin_2002_ER\|Slavin, 2002]]）。 |
 

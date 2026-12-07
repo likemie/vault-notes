@@ -6399,7 +6399,7 @@ Total entries: **5716**
 > - [[Argument_Cowen_2019_ERE]] — 以 Tullock 官僚制理论解释 EBE 的持续影响力：RCT/系统综述作为对主权者透明的过滤机制，以牺牲一线关联性为代价
 > - [[Argument_Simpson_2019_ERE]] — 以“教一个匈牙利单词“思想实验证明效应量是试验清晰度而非教育有效性的测量，系统论证 EBE 支持者的六种防御策略
 > - [[Argument_Wiliam_2019_ERE]] — ERE 特刊闭幕反思：以 Goldman 区分理论综合各文论点，论证教育知识局部且临时、EBE 永远不会成功、“什么有效“是错误问题，提出四个决策问题框架
-> - [[Argument_Wrigley_2019_ERE]] — 以批判实在论和 EEF 体育参与案例追踪，论证 EBT 倡导者对“科学“的诉诸依赖于过分简化的民间科学观，揭示元-元分析的三级统计失真
+> - [[Argument_Wrigley_2019_ERE]] — 从批判实在论与科学哲学出发，剖析循证教学的民间科学观及随机对照试验、元分析与元-元分析的简化机制，并追踪教育捐赠基金会体育参与条目以揭示三级聚合失真。
 
 > [!index-list]- Educational Research Review (5)
 > - [[Argument_Chen_Cheung_2025_ERR]] — 基于活动理论移动计算机支持协作学习（Activity Theory-Mobile Computer-Supported Collaborative Learning, AT-MCSCL）框架对57项实验与准实验研究实施元分析，在控制基线等效性下证实生成式AI对大学生成果具有显著促进效应，但效果随学科、学段、测量工具与文化情境高度分化且对元认知无显著促进。
