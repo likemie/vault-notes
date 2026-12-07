@@ -1,0 +1,780 @@
+[p. 111]
+
+Democracy Starts in the Classroom
+
+Jemina Kolber
+
+
+
+
+Abstract The narrowing of teacher work has occurred across many fronts. This
+chapter examines the ways that literacy, and a focus on it and numeracy, has changed
+expectations of teachers. The datafication that supports this focus on literacy and
+numeracy has spawned an overt focus on a battery of standardised tests. This chapter
+presents an alternative vision to this instrumentalised approach to teaching and
+learning that recognises the important of teacher agency, and places that within
+the context of a data-rich schooling environment. By reconceptualising the nature
+of teaching, and the purpose of schooling, it is possible to act as both a democratic
+teacher, and appease the expectations of a data-centric agenda. One way of doing
+so is by developing greater fluency with dialogic approaches to education. As an
+example, one way of doing this is via the methodology of the ‘socratic circle’. This
+approach is outlined, with guidance on its origins, its aims and the way that educa-
+tors can apply it to a range of learning settings. A further discussion explains the
+atmosphere intended to be achieved, the learning learning outcomes and protocols to
+support student development via this approach. Socratic circles hold great promise
+for both teachers as it allows them to practice democratic ways of being, and also
+for students, as a mechanism to experience and learn the possibilities of democratic
+collaboration within their classroom.
+
+
+
+1 Introduction
+
+Democracy in education is critical for the sake of teachers, but also for the sake of a
+vibrant and healthy democratic society. Yet it is often overlooked within the education
+system. Even the most basic requirement of democracy—representation—is missing
+for teachers representation at many levels of policy and decision-making, including
+
+Anyone interested in pursuing the Socratic circle approach within their own classroom is welcome
+to contact me for support and resources.
+
+J. Kolber (B)
+Victorian Department of Education, Melbourne, VIC, Australia
+e-mail: jem.e.kolber@gmail.com
+
+© The Author(s), under exclusive license to Springer Nature Singapore Pte Ltd. 2022         111
+K. Heggart and S. Kolber (eds.), Empowering Teachers and Democratising Schooling,
+https://doi.org/10.1007/978-981-19-4464-2_8
+
+[p. 112]
+
+112                                                                            J. Kolber
+
+in organisations like the Australian Institute for Teaching and School Leadership
+(AITSL). And teachers also struggle to provide opportunities for their students to
+engage in democratic processes in their classrooms, too, for many reasons, including a
+lack of time, knowledge and an increasingly demanding agenda from policy-makers.
+These two facets are related: as active educators, we ought to practise a little of what
+we preach, creating the spaces we would like to inhabit within our own classrooms.
+This chapter discusses the ways in which I strive to make my classroom a more
+democratic space through the use of a teaching method called ‘Socratic circles’. I will
+begin by outlining the context within which I work, at the system, state and classroom
+level, avoiding discussion of my school site, which remains largely ordinary. The
+hope with this approach is that I will be able to establish both the context and the
+ways that my teaching approach is a response to my context and also my recognition
+of those elements most lacking in that environment. This is because I believe that
+the approach of proposing teaching strategies without exploring context, or personal
+values benefits no one, as there is no such thing as ‘one size fits all’ in education
+(as much as we would love it to!) As a result, I will outline my own beliefs about
+pedagogy and the context that informs this approach, so that practitioners and policy-
+makers may consider whether these ideas are relevant, or practicable within their
+own practice. Once this has been established, I will outline practical approaches to
+implementing this teaching method, before finally concluding with ways that this
+method could be used and the value it has for empowering teachers and students.
+
+
+
+2 The Victorian Teaching Context: NAPLAN, VCE
+  and Accountability
+
+I teach within the state of Victoria (our car number plates bear the moniker: ‘the
+education state’, highlighting the state government’s commitment to education—
+although perhaps not to education workers) as part of the Department of Education
+and Training in an inner-city, public, Government secondary school. At the system
+level, more broadly, I’m a member of the ‘accountability generation’ (Heffernan,
+2018), which means that I began my career amid the NAPLAN (National Assessment
+Program—Literacy and Numeracy) paradigm; many of my actions have been shaped
+and informed by this fact. These are standardized tests in Literacy and Numeracy
+that all Australian students undertake every two years. The results are used to rank
+schools against each over via a publically available website. I teach towards the
+Victorian Certificate of Education (VCE), which involves a heavily weighted focus
+on assessment via examination to calculate a score towards an Australian Tertiary
+Admissions Rank (ATAR).
+    I relate to Rebecca Cody, an Australian school leader, who used the metaphor of
+riding two wild horses to describe my experiences in education: in this metaphor,
+one horse is my commitment to holistic education (i.e. Educating the whole child)
+and the other horse is the demand of rigorous academic achievement (Cody, 2018,
+
+[p. 113]
+
+Democracy Starts in the Classroom                                                   113
+
+p. 198). Within my literacy middle leadership roles I am most like a spy (Grice,
+2019), working between the leadership team, the teaching staff and in the grey space
+between these two ‘wild horses’ within the broader systemic culture. The focus on
+competitive educational data and the chasing of success via international rankings
+began with the Gillard Government setting ambitious—and unlikely educational
+targets (Gorur & Wu, 2015; Thomson, 2019) and has now been renewed and revived
+by Education Minister, Alan Tudge (Hare, 2021). Gillard’s goal was for Australia
+‘to be ranked as a top-five country in reading, mathematics and science by 2025’
+(Gorur & Wu, 2015; Thomson, 2019). In contrast, Tudge merely claimed that he is
+setting a goal for ‘Australia to again being among the top group of nations in school
+education performance’ (Hare, 2021).
+    While these are high level statements by federal politicians, they nevertheless lead
+to expectations about my work. This takes the form of a systemic focus on improving
+students’ literacy and numeracy as part of a broader ‘back to basics’ narrative (Parkin,
+1984). Within this narrative, there is little discussion of science literacy, despite it
+being tested within PISA (Thomson et al., 2019) which speaks to the confusing
+policy and practice considerations present. Indeed, recent successes of Australian
+students in Mathematics (Baker & Chrysanthos, 2020) on this test have done little
+to tamp down this back-to-basics narrative, showing that the focus is lesson student
+achievement, and more about scapegoating and ‘gaslighting’ teachers, as part of a
+broader disempowerment agenda.
+    The underlying factor in all discussions about literacy, pedagogy and English
+within Victoria is that they are heavily influenced by the NAPLAN test and the VCE
+examinations. Importantly, the VCE English examination consists of three hours of
+writing and is assessed via extensive human marking (McGaw, Louden & Wyatt-
+Smith, 2020). By contrast, the NAPLAN writing test is something that is marked to a
+rubric and has been much derided in the media for its limited scope and understanding
+of what good writing is (Kolber & McKnight, 2020). The VCE English examination
+structure is written language-centric, with oral presentations being performed only
+twice in the final two years of schooling. Students are not assessed on their listening
+skills at all, unlike, by contrast, the EAL (English as an Additional Language)
+curriculum. This makes for surprising and interesting commentary about what is
+important to our education system and final assessment policy.
+
+
+
+3 The Influence of COVID-19
+
+As a response to COVID-19, Victoria was placed in the strictest lockdowns in
+Australia. This involved four separate phases of remote, emergency online delivery
+of instruction at the secondary level. This is crucial context for me, as my role as
+a Literacy Improvement Teacher within the state-wide Middle Years Literacy and
+Numeracy initiative (MYLNS) (DET, 2019b) is where I aim to address the inequity
+that is prevalent within our system, and because these phases of modified instruction
+further marginalised the groups that I work with most closely (Eacott et al., 2020).
+
+[p. 114]
+
+114                                                                             J. Kolber
+
+These students are assigned to me based on the fact that they are below the national
+minimum standard in reading, but are in actuality drawn from a range of groups
+including, low-literacy, indigenous, disabled, disengaged and EAL students. The
+years that were affected by COVID have further highlighted the different approaches
+taken to supporting those students most ‘behind’ or ‘underachieving’.
+    One approach to this has been the state’s tutoring initiative (DET, 2021) that aims
+to redress perceived learning loss as a result of COVID-19. This is despite the fact that
+emerging research suggests that there has been no, or minimal, impact upon primary
+school students in NSW schools (albeit a shorter lockdown), running counter to this
+dominant fear-mongering narrative (Gore et al., 2021). Hattie (2016) suggests that
+an ever increasing number of non-teacher adults within schools and classrooms, as
+opposed to teachers, has had little positive impact on learning outcomes, suggesting
+that an increase in this number only serves as a distraction. I have found that
+while this may be true, the question of who is empowered by these processes is
+also important. For example, the MYLNS initiative (DET, 2019b) empowers highly
+skilled educators, and funds them properly to support students found wanting in their
+literacy outcomes across NAPLAN tests. By contrast, the post-COVID-19 recovery
+attempt of Tutoring demonstrates a move towards temporary, short-term contracts for
+teachers, for a limited time only, to support students who are feared to have suffered
+learning loss. This shows that programmes themselves can often represent either
+empowerment by recognising the value of a highly skilled teaching workforce—or
+they can simply add more non-teacher adults into schools in ineffective ways.
+    Through this programme and other, similar ones, my work as a teacher often
+means acting in response to the increased presence of—and demands for—large-
+scale testing. These demands encourage certain approaches and pedagogies, and
+often devalue or ‘crowd out’ forms of pedagogy that are more holistic, or perhaps
+more progressive (Spina et al, 2019, p. 43) replacing them with test-centric responses.
+By focusing my practice on holistic education, student-focussed approaches, I am
+often seen as rebellious.
+
+
+
+4 Education and Social Justice
+
+As a teacher, especially an English and literacy teacher, my practice of teaching is
+informed by my own experiences as a reader, writer, speaker and listener. For me, the
+process of improvement is partly one of locating inconsistencies between my beliefs
+and my practice.
+   As a middle leader (Day & Grice, 2019; Grice, 2019; Lipscombe et al., 2020), I
+seek to practice democratic professionalism rather than managerial professionalism
+(Sachs, 2001), enacting leadership that is inclusive and allows others a voice, rather
+than curtailing their rights for the benefit of a simplistic view of leadership.
+   We teach in a system, especially in secondary school, that does not teach, or value,
+students who think and question effectively. I have been a Year 12 teacher (English
+and Media) for many years of my 14 year teaching career. I, too, have fallen into
+
+[p. 115]
+
+Democracy Starts in the Classroom                                                   115
+
+the trap of thinking that due to the crowded VCE curriculum, there is not enough
+time to teach my students important life skills. Instead I have relied on lecturing
+my students in the lead up to their School Assessed Coursework (SACs) and Exams
+with the expectation that my students will then regurgitate the things I have told
+them and that will henceforth lead to a good grade. To some extent, the system does
+reward regurgitation of ideas and knowledge for the vast majority of students, where
+creativity and freedom of expression are most highly rewarded, it’s often thought
+that not all students can reach this standard, which explains the approach of lecturing
+and formulaic writing in VCE (McKnight, 2020, 2021).
+    My work with literacy and numeracy, and my teaching more broadly, is an act
+of social justice; my classroom is a manifestation of social justice action and social
+cohesion. This means that I have a focus on class as the determining factor that instils
+inequity within our schools and an awareness of the systemic challenges that cause
+this. Despite these challenges, I nevertheless work optimistically to resolve them. A
+recent Monash University report (Wilkinson et al., 2018) examined social cohesion
+in Victorian public schools by surveying principals and assistant principals. Cyber-
+bullying represented the top social issue identified by school leaders as negatively
+affecting the student community (60% of school leaders placed this in their top three
+issues); followed by racism (22%), mental health (20%) and poverty (20%). Rodd
+and Sanders (2018) notes that social class has dropped off the academic agenda
+for social cohesion within Australian education (p. 35) linking neoliberalism within
+education with a tendency towards reproducing the middle class.
+    The leaders, when asked about supporting social cohesion, reported that the DET
+funded ‘Respectful Relationships’ initiative was the resource or programme most
+commonly accessed by schools (86%), followed by ‘Amplify: Empowering students
+through voice, agency and leadership’ (76%) (DET, 2019a). I’ve engaged with each
+of these initiatives directly within my middle leadership (Day & Grice, 2019; Grice,
+2019; Lipscombe, et al., 2020) and the principles of student voice present in these
+programmes infuse my classroom practices.
+    I suggest that in some small way, these forms of open discussion, informed by
+students’ own beliefs can go some ways towards addressing racism and normal-
+ising discussions of mental health among young people—both of which have been
+maturely and respectfully discussed by my students. Freire (1970) places the role of
+education as humanisation and liberation, imbuing students with a capacity to read
+the world and their own place in it critically and consciously. As Rodd and Sanders
+(2018, p. 52) notes, ‘Everything done in school—literacy and numeracy—must be
+connected meaningfully to the broader social context’. Therefore, I construct my
+classroom as a microcosm of our society and attempt to improve it by creating a place
+where, ‘trust and openness are valued and celebrated and where all who participate
+in it see themselves as members of a decent and civil society’ (Groundwater-Smith,
+2009, p. 1). This is of course an ambitious goal, but something that is important to me
+personally and professionally. It is also a particularly challenging goal in the current
+climate.
+
+[p. 116]
+
+116                                                                             J. Kolber
+
+5 Democracy on the Decline Among Young People?
+
+There has been commentary recently suggesting that the very concept of democ-
+racy is under threat, especially among young people. According to a recent report,
+while support for democracy is stable, with 65% of Australians saying, ‘democ-
+racy is preferable to any other kind of government’, one in five (22%) say that
+‘in some circumstances, a non-democratic government can be preferable’ (Kassam,
+2019). These statistics are constant across collections of this survey, spanning across
+decades and common across other liberal democracies, not just Australia’s (Heggart
+et al., 2019). They do emphasise the importance of truly diverse and democratically
+functioning schools and the role that teachers play in those schools, too. These statis-
+tics highlight the complex work of teachers, schools and educational institutions as
+models for active democracy. This is something that needs to be practised by all
+teachers, at a classroom level, and not just at an institutional or policy level. Here, I
+describe how I do this, moving from theory to practice. I will outline my approach to
+instilling democratic approaches within my students’ thinking and the interactions
+within my classroom. I do this not only to allow them freedom to participate in
+democratic ways, but also to develop the skills necessary to be informed and enact
+democratic actions both during and after their schooling lives.
+    This means making the classroom not a place for moral development, or of
+becoming a ‘good citizen’, nor a space to prepare for future engagements with
+democracy, as ‘citizens in waiting’ (Biesta, 2010, p. 1; Heggart, 2020, p. 8), but
+rather to allow them spaces to engage with freedom of thought and expression.
+According to Hannah Arendt the appearance of freedom ‘ depends upon a partic-
+ular way of being together, namely “being-together-in-plurality”’ (Arendt in Biesta,
+2010, p. 558). I seek to create ‘opportunities for political existence inside and outside
+schools’ (Biesta, 2010, p. 557), primarily through linking close readings of core and
+additional texts to students’ out-of-school worlds and their beliefs as a means to ‘build
+a more positive and participative model of teachers and students working together’
+(Groundwater-Smith, 2009, p. 4).
+    I consider myself an active and empowered teacher and unionist teaching students
+how to be active citizens. It is important that I model and display these qualities to
+my students: ‘Representative democracy privileges those who are already politically
+mature’ (Fielding, 2011, p. 66) so ‘unless young people experience participatory
+engagement in a rich way at school, when they leave they are likely to avoid oppor-
+tunities for participation and public responsibility, not seek them’ (Fielding, 2011,
+p. 66). In light of the movement away from democracy, or an engagement with the
+process while at school, this is of even greater importance.
+
+[p. 117]
+
+Democracy Starts in the Classroom                                                     117
+
+6 The Shift to Using Socratic Circles
+
+Some of us are naturally talented in skills of speaking and listening. Most of us,
+however, need to be explicitly taught these skills—and school is the place where
+that should be done. Personally, I was not particularly talented in these areas. I’m
+a product of a reasonably traditional schooling. I was a shy student. Teaching and
+presenting is a skill I’ve taught myself. I hated it in school and at university. Funnily
+enough I chose a career which requires me to present every working day of my life. It
+wasn’t until university that I was asked to share my interpretations of a variety of texts
+and ideas and my first thought was ‘what do you mean that there is more than one
+interpretation?’. I wasn’t really taught to think critically and question until university
+despite having some wonderfully passionate teachers who were the inspiration for
+me to take up teaching.
+   Being a teacher, teacher advocate, and unionist where I am communicating with
+and having dialogues with hundreds of people a day. I am, of course, an excellent
+communicator and presenter. I have had lots of practice. I am a leader at my school
+where my voice is listened to more than others but I probably still do not speak up
+as much as other leaders which can be problematic when others view leadership
+as being very verbal. I have had a principal who kept a tally of how many times
+his leaders contribute in a meeting—talk about pressure! This is the kind of work
+where adult professional teachers are treated like students and through this process
+are disempowered. I believe that if we can empower students to share without fear
+of recourse, or checking over their shoulder for the teacher’s response, we may be
+able to do the same for our colleagues. We can teach these skills through Socratic
+circles.
+   Over my teaching career, I have realised that I was not preparing my students to
+participate in a democratic society. To participate fully, one needs to be able to have
+the skill of literacy, questioning and speaking and listening. Indeed Dobson (2012)
+has suggested that refocusing on listening can help to redress the democratic practice
+deficit. I decided to commit to fully using the teaching method of Socratic circles to
+address this three years ago.
+
+
+
+7 Socratic Circles
+
+A Socratic circle is a protocol for an inclusive classroom discussion where all partic-
+ipants are active: speaking or listening; observing and notetaking by turns. Students
+sit in concentric circles with the inner circle discussing the text and the outer circle
+observing the discussion and taking notes on the ideas shared (Brown, 2016). Students
+experience both circles during the protocol. I have married the work of two United
+States educators to develop my own Socratic circle protocol and process: Kelly
+Gallagher, with his article of the week protocol (Gallagher, 2009) and Matt Copeland,
+with his discussion protocols and observation/reflection sheets (Copeland, 2005).
+
+[p. 118]
+
+118                                                                            J. Kolber
+
+7.1 History of Socratic Circles
+
+Although I am not an historian, I understand that the teaching strategy, Socratic
+circles, was named after the ancient Greek philosopher, Socrates. Socrates believed
+that there was a better way to teach students than by lecturing at them. Our students
+do not come to us as empty vessels that we then fill with knowledge. Rather, within
+each student is an untapped wealth of knowledge and understanding. While education
+seems obsessed with answers, it is questioning that drives the human mind in critical
+thought (Copeland, 2005). And that questioning sometimes doesn’t lead to answers—
+it might lead to more questions and then more and that leads to deep understanding.
+Another interesting fact about Socrates is that he was executed for questioning the
+status quo.
+
+
+
+7.2 Why Socratic Circles?
+
+In committing to Socratic circles, I have created a time and space in my classroom
+where my students’ voices are as important as mine. Monologic talk (Wells, 1999) is
+talk in the classroom that is controlled and instigated by the teacher, one directional
+and where the teacher acts as the giver of all information. It has also been known
+as IRE sequencing thanks to the work of Courtney B. Cazden, an US educator and
+professor (Cazden, 1988). That is, the teacher ‘Initiates’ a question, the student,
+usually the same one, ‘Responds’, and then the teacher ‘Evaluates’ what the student
+has said. It is also used universally as Robin Alexander and his colleagues discovered
+in their ‘Five Nations Study’ (2005), Alexander studied this and other techniques in
+classrooms in the UK, India, US, France and Russia. IRE is used in English and non-
+English speaking classrooms and across all curriculum areas and year levels. Many
+teachers reading this chapter will likely be starting to reflect on their own discussion
+methods in the classroom and realise that they would use IRE a lot—I do too! We are
+so time poor that we often overlook the planning of our classroom discussions. Likely
+we also experienced a lot of IRE in our own schooling. It is our default questioning
+technique when under pressure according to Cazden’s work and even when we try
+other methods, it is one we return to time and time again (Cazden, 1988). There
+are certainly times when IRE is appropriate to use in the classroom. It becomes
+problematic when IRE is the only classroom discussion method. Researchers over
+the decades agree that IRE severely limits student talk and ensures that only the
+loudest voices are heard and valued (Nuthall, 2007) and can lead to the perception
+that learning is either ‘wrong’ or ‘right’ (Edwards-Groves et al., 2014). In fact, IRE
+is in no way how we talk to each other in any other space in our lives. As educators
+we should be aspiring to use dialogic talk (Alexander, 2005) as much as possible in
+the classroom. Dialogic talk uses structured questioning and discussion and leads to
+enhanced learning (Alexander, 2005). This dialogic method, using Socratic circles,
+gives every student in the classroom a voice.
+
+[p. 119]
+
+Democracy Starts in the Classroom                                                                           119
+
+    Through Socratic circles, I am explicitly teaching them the skills of questioning
+and speaking and listening. The Alice Springs (Mparntwe) declaration notes that our
+system should create ‘successful lifelong learners who…have the essential skills in
+literacy and numeracy as the foundation for learning…[and who] engage in respectful
+debate on a diverse range of views’ (Education Council 2019, p. 7). These are life
+skills. I am teaching my students that a deeper understanding of something is possible
+without a teacher feeding them the answer. My students come to some really creative
+and beautiful understandings and ideas without me interrupting, or asking them
+leading questions. They can do this deep thinking together without me telling them
+what to think.
+
+
+
+7.3 Socratic Circle Protocol
+
+Essentially, this is my version of a Socratic Circle discussion:
+
+    Students read and annotate and interact with a chosen text (usually teacher choice) prior to coming to
+    class to prepare for the discussion (after teacher modelling and explicit teaching of annotation and
+    reading strategies) (Gallagher, 2009).
+
+
+    Students form two groups - inner and outer (we usually choose these groups randomly). The inner
+    circle sits in a circle in the middle of the room. The outer is seated behind the inner circle. The circles
+    are important - they need to be able to face and see their peers.
+
+
+    Facilitator (teacher) reminds both circles of their agreed upon norms.
+
+
+    The inner circle reads the text aloud to focus the class and remind everyone what they are discussing.
+
+
+    The inner circle discusses the text for 10 mins after being given an initiating question (Copeland, 2005)
+    from the facilitator (we progress to students asking their own initiating questions after explicit teaching
+    and modelling of good questioning) - I do not interrupt at all unless absolutely necessary (only if
+    getting way off track).
+
+[p. 120]
+
+120                                                                                                   J. Kolber
+
+
+      The outer circle is observing the content and the speaking and listening skills of the inner circle. They
+
+
+
+
+      After approximately 10 mins when there is a lull I interrupt the inner circle and ask them to summarise
+      their discussion.
+
+
+      The outer circle then debriefs on the inner circle based on their notes. They appraise how the inner
+      circle performed, they problem solve for them, they provide suggestions for improvement and they set a
+      goal for their own inner circle time. This is all facilitated by the teacher who does not provide them
+      with solutions.
+
+
+      The circles swap. Repeat protocol.
+
+
+      Then there is reflection and evaluation time in the end either formally via a reflection form or a written
+      response to a few questions written on the board.
+
+
+
+
+      the text and any literary techniques used.
+
+   Note. The whole protocol probably takes about a double period at my school—
+100 mins. I facilitate a Socratic circle once a month during class time.
+   This strategy only requires an investment of time. Time to choose a text, model
+annotation, but most importantly taking the risk to step aside from didactic lecturing
+and do something counter to your colleagues and the dominant approach to educa-
+tion. I acknowledge that time is always a challenge in education, with our competing
+educational priorities, initiatives and crowded curriculum. However, every minute
+spent in a Socratic circle with my students has been well worth the time. It is
+energising for me and my students.
+   What I love about Socratic Circles is that you can do it in any subject area on
+any text. I have facilitated them in English, Literacy and Media Studies. I know of
+other colleagues who have used the method in Mathematics, Humanities and Science
+classrooms. It is perhaps a strategy that seems most at home within a philosophy class,
+but I believe it is suitable for all subjects from middle primary school upwards.
+
+
+
+7.4 The Role of the Teacher in a Socratic Circle
+
+For a teacher running a Socratic circle their role is shifted, they are no longer the ‘sage
+on the stage’, but rather the ‘guide on the side’, they are a facilitator, tapping into
+andragogical principles. Allowing the generation of new ideas and possibilities. The
+teacher is most active during the debrief, guiding and shaping students’ responses and
+discussions with one another. They are timekeepers, models for annotation, creator
+of initiating questions and the leader who helps the outer circle problem solve and
+
+[p. 121]
+
+Democracy Starts in the Classroom                                                     121
+
+set goals for future discussions. Perhaps the most difficult part of this strategy as a
+teacher is creating an atmosphere within the room and a culture within the classroom
+where a Socratic circle can fruitfully occur. It means explicitly teaching the skills
+of listening (Conti & Smith, 2019), something that is rarely considered important,
+due to the broader climate of our education system. Gannon and Davies (2007) note
+that the role of ‘English Teacher’ is invariably linked to being a reader, and it has
+been suggested that focusing on the teaching of, and practice of writing is far less
+common (Kolber, 2020).
+   Importantly, engaging with the strategy of Socratic circles means more than just
+trying a strategy that fits within the broader vision of English or literacy education.
+Instead it means engaging with aspects of teaching that are no longer openly, or
+popularly discussed. Part of the impact of the VCE assessment, NAPLAN tests
+predominance and PISA goal-setting, is that writing is very much in the ascendancy,
+with formulaic writing being predominant (McKnight, 2020). It means engaging
+with annotation, in close detail (Jewitt, et al, 2005), not only for its own benefits,
+but to promote reading comprehension (Gallagher, 2009; O’Donnell, 2004) and for
+deeper exploration of the ideas within the text. Engaging with listening is something
+that is rarely covered within mainstream English classes, usually kept as knowledge
+limited to language and EAL (Conti & Smith, 2019; Palmer, 2014).While these skills
+are seen as important, and are common to the role of teacher, they are rarely ever
+given centre stage, or become the focus of teacher professional learning. I have found
+engaging with these less common elements of my teaching curriculums both exciting
+and professionally challenging.
+
+
+
+7.5 Creating the Atmosphere and Culture for a Socratic
+    Circle
+
+The culture of a class is something that I work hard to cultivate, creating a space
+where voices are heard equally and where voices are neither silenced nor spoken
+over. The process of creating this culture is of course more art than science and every
+teachers approach to this will differ, but I would suggest the following as useful:
+   Creating an atmosphere for a Socratic circle lesson is something I’ve experimented
+with. I have found it important to indicate to students that this lesson will be different
+to the usual lesson structure. I’ve experimented with a range of tools to do this,
+including LED candles, mood lighting, a fire or beach view displayed on the screen
+and ensuring that the protocols are followed closely. Inspired in part by Thornburg’s
+(2004) seminal piece ‘Campfires in cyberspace’, focused on classroom spaces, I
+am seeking to create a watering hole, a place where conversations are shared and
+ideas discussed. Amusingly, as part of this process I often display a campfire on
+the projector to give students the sense of entering a new and different space. My
+students really enjoy these changes to their usual learning spaces.
+
+[p. 122]
+
+122                                                                           J. Kolber
+
+7.6 Data Collection and Formative Assessment Within
+    a Socratic Circle
+
+It’s important to me that this work is rigorous and produces information and delivers
+data to me as the teacher. As such, I have students complete pre and post surveys
+before and following a process of Socratic circles (often across a term, semester or
+year). Students reflect on the process both verbally and in writing and I am able to
+formatively assess them on how they felt about their contributions and those of the
+group. This sounds good in theory, but actually involves me considering the needs
+of shyer students and making changes to support them as well as building them up
+when they contribute in new ways that extend them beyond their own comfort zone.
+    The tendency to record, grade or assess this task is strong, because the work that
+students produce is genuinely impressive, however, I’ve come to realise that this
+task is most valuable when it is low, or no-stakes. I have considered, but not yet
+moved towards, a graded Socratic circle in VCE Media, assessing their annotations
+and reflections rather than the discussion itself. You can imagine a discussion where
+each participant is seeking to score points, or marks and is therefore listening less
+and looking for spaces to speak instead. For this reason, separating this aspect from
+grading has been crucial to my approach (Kohn, 2011).
+
+
+
+7.7 Socratic Circles and Remote Learning
+
+This teaching practice can be completed via video conferencing software when neces-
+sary and indeed even with masks being worn due to COVID-19. Indeed my class,
+during the recent (2020) emergency remote learning, said that they wanted to trial a
+Socratic circle. We did one and then they asked for another!
+   The thing that is most different about online delivery, however, is the way that
+there is no way for me to check their engagement levels. It is too easy for them to
+switch off or become distracted when they are online. Face to face really does make
+them more accountable to the learning activity.
+
+
+
+8 Benefits for Students
+
+My students love Socratic circles. Participating in Socratic circles with me for a
+year in my classroom, they tell me (taken from verbally and written feedback and
+evaluations):
+• They like speaking in class more and that they are better at it
+• They become better at posing questions
+• They become better readers
+
+[p. 123]
+
+Democracy Starts in the Classroom                                                 123
+
+• They know how to draw quieter classmates into the discussion (they are really
+  conscious of dominating voices—what a wonderful skill to develop as a teenager!)
+• That they know how to challenge someone’s point of view in a respectful way
+• They are more confident at speaking and sharing their views with others
+   When I asked them explicitly what they think they learned from our year of doing
+Socratic circles, specifically about themselves, others, or the texts/issues that were
+discussed, one student stated that they, ‘learnt that talking to others and listening
+to others is a great way to learn’. Another student stated that they ‘learnt different
+ways to get people to contribute and the different types of questions you can ask to
+encourage more discussion’ and that they like to have their ‘opinion heard by the
+group in discussions’ (Kolber, 2019).
+   When I asked them what skills they think they developed over the year one student
+stated that they ‘learnt how a single text/image can be perceived in many different
+ways (in English + Media)’. Another student stated they learned skills such as
+‘communication skills, how to ask more open ended questions to encourage discus-
+sion, how to read social cues such as when someone wants to contribute but is shy
+or if someone is uncomfortable’, whereas another student said that they learnt ‘the
+skill of including EVERYONE’—what important life skills! If only certain people
+we come across in our own adult lives had learned these skills!
+   Lastly, when I asked them for advice to give future students of mine before we
+embark on another Socratic circle journey together, one student stated, ‘make sure you
+give it a go, once you speak once it makes it much easier to contribute again…Also
+do not be afraid to ask for clarification or to challenge a view, in a respectful way,
+because it can create more discussion and give you more insight into someone’s
+views’. While another student who truly learned the value of participatory learning
+shared, ‘Just give it a try, nothing is a wrong answer’.
+
+
+
+9 Conclusion
+
+I look to many of our world’s leaders and decision-makers and see their confidence.
+These are people who are confident speakers. They know how to present and speak
+in front of groups of people. But many have no substance, no ideas or deep thinking
+of their own going on behind the facade.
+    Then I look at the students sitting in my classroom. I think about the beautiful,
+deep thinkers that we all have in our classrooms. I want these students to be full
+of confidence and equipped to enter the adult world being able to share their deep,
+creative thoughts with others. To be able to respectfully challenge the status quo. I
+want these kinds of people to be the ones to make decisions and policies in education
+and other important areas rather than some of the puppets we see currently.
+    This is where I am at in my journey so far in making my classroom a more
+democratic space and I’ll be honest—I am still a dictator for much of the time!
+
+[p. 124]
+
+124                                                                                      J. Kolber
+
+   We need much more democracy in education than we currently have. Many
+teachers feel voiceless when it comes to the decisions made about their day to day
+and that is just unacceptable. But I think we also need to be modelling this in our
+classrooms as educators. Giving my students more opportunity to express their own
+democratic freedoms has yet to backfire on me. It has only made me more confident
+that I am on the right path with what I believe an Australian education should be for
+teachers and for our students.
+
+
+
+References
+
+Alexander, R. (2005, July 10–14). Culture, dialogue and learning: Notes on an emerging pedagogy.
+  Paper delivered at the conference of the International Association for Cognitive Education and
+  Psychology, University of Durham, UK.
+Baker, J., & Chrysanthos, N. (2020, December 8). NSW lifts Australian high school students
+  to world’s top 10 in maths, science. Sydney Morning Herald. Retrieved on 18 April 2021,
+  retrieved from https://www.smh.com.au/education/nsw-lifts-australian-high-school-students-to-
+  world-s-top-10-in-maths-science-20201208-p56lpw.html
+Biesta, G. (2010). How to exist politically and learn from it: Hannah Arendt and the problem of
+  democratic education. Teachers College Record, 112(2), 556–575.
+Brown, A. C. (2016). Classroom community and discourse: How argumentation emerges during a
+  Socratic circle. Dialogic Pedagogy: An International Online Journal, 4.
+Cazden, C. (1988). Classroom discourse: The language of teaching and learning. Heinemann.
+Cody, R. (2018). Riding two wild horses: leading Australian schools in an era of accountability. In
+  D. M. Netolicky, J. Andrews, & C. Paterson (Eds.), Flip the system Australia: What matters in
+  education. Routledge.
+Conti, G., & Smith, S. P. (2019). Breaking the sound barrier: Teaching language learners how to
+  listen.
+Copeland, M. (2005). Socratic circles: Fostering critical and creative thinking in middle and high
+  school. Stenhouse Publishers.
+Day, C., & Grice, C. (2019). Investigating the influence and impact of leading from the middle: A
+  school-based strategy for middle leaders in schools. The University of Sydney.
+Department of Education and Training(DET). (2019a). Amplify: Empowering students through
+  voice, agency and leadership. Accessed on 15 April 2021, available from https://www.education.
+  vic.gov.au/Documents/school/teachers/teachingresources/practice/Amplify.pdf
+Department of Education and Training (DET). (2019b). Middle years literacy and numeracy support
+  initiative (ref 118). Accessed on 18 April 2020, retrieved from https://www.education.vic.gov.
+  au/school/teachers/management/finance/Pages/srpref118.aspx
+Department of Education and Training (DET). (2021). Tutor Learning Initiative 2021. Accessed
+  on 18 April 2021, retrieved via https://www2.education.vic.gov.au/pal/tutor-learning-initiative-
+  2021/policy
+Dobson, A. (2012). Listening: The new democratic deficit. Political Studies, 60(4), 843–859.
+Eacott, S., MacDonald, K., Keddie, A., Blackmore, J., Wilkinson, J., Niesche, R., … & Fernandez,
+  I. (2020). COVID19-19 and inequities in Australian education–Insights on federalism, autonomy,
+  and access. CCEAM, 6.
+Education Council. (2019). Alice springs (Mparntwe) education declaration. Carlton South,
+  Victoria: Education Services Australia.
+Edwards-Groves, C., Anstey, M., & Bull, G. (2014). Classroom talk: Understanding dialogue,
+  pedagogy and practice (1st ed.). Primary English Teaching Association.
+
+[p. 125]
+
+Democracy Starts in the Classroom                                                                125
+
+Fielding, M. (2011). Patterns of partnership: Student voice, intergenerational learning and demo-
+  cratic fellowship. In Rethinking educational practice through reflexive inquiry (pp. 61–75).
+  Dordrecht.
+Freire, P. (1970). Pedagogy of the oppressed. Bloomsbury.
+Gallagher, K. (2009). Readicide: How schools are killing reading and what you can do about it.
+  Stenhouse Publishers.
+Gannon, S., & Davies, C. (2007). For love of the word: English teaching, affect and writing.
+  Changing English, 14(1), 87–98.
+Gore, J., Fray, L., Miller, A., Harris, J., & Taggart, W. (2021). The impact of COVID19-19 on student
+  learning in New South Wales primary schools: an empirical study. The Australian Educational
+  Researcher, 1–33.
+Gorur, R., & Wu, M. (2015). Leaning too far? PISA, policy and Australia’s ‘top five’ ambitions.
+  Discourse: Studies in the Cultural Politics of Education, 36(5), 647–664.
+Grice, C. (2019). 007 Spies, surveillance and pedagogical middle leadership: For the good of the
+  empire of education. Journal of Educational Administration and History, 51(2), 165–181.
+Groundwater-Smith, S. (2009). Consulting young people: An untapped resource for school
+  improvement.
+Groundwater-Smith, S., & Mockler, N. (2009). Teacher professional learning in an age of
+  compliance: Mind the gap (Vol. 2). Springer Science & Business Media.
+Hare, J. (2021). How Tudge can get students back to the top of OECD rankings. Australian Financial
+  Review. Accessed on 16 April 2021, retrieved from: https://www.afr.com/work-and-careers/edu
+  cation/how-tudge-can-get-kids-back-to-the-top-of-the-class-20210411-p57i8m
+Hattie, J. (2016). What doesn’t work in education: The politics of distraction. British Columbia
+  Teachers’ Federation.
+Heffernan, A. (2018). The accountability generation: Exploring an emerging leadership paradigm
+  for beginning principals. Discourse: Studies in the Cultural Politics of Education, 39(4), 509–520.
+Heggart, K. (2020). Activist citizenship education: A framework for creating justice citizens.
+Heggart, K., Arvanitakis, J., & Matthews, I. (2019). Civics and citizenship education: What have
+  we learned and what does it mean for the future of Australian democracy? Education, Citizenship
+  and Social Justice, 14(2), 101–117.
+Jewitt, D. C., Jones, P. K., & Kress, P. G. (2005). English in classrooms: Only write down what you
+  need to know: Annotation for what? English in Education, 39(1), 5–18.
+Kassam, N. (2019). Lowy Institute Poll 2019. Accessed on 27 May 2021. Retrieved from https://
+  poll.lowyinstitute.org/charts/democracy/
+Kohn, A. (2011). The case against grades. Educational Leadership, 69(3), 28–33.
+Kolber, J. (2019). Classroom notes, Google forms.
+Kolber, S. (2020). A message from a student: Teacher as writer. Idiom, 56(3), 7–8.
+Kolber, S., & McKnight, L. (2020). What’s wrong with the NAPLAN writing test and what to do
+  about it... or not. Idiom, 56(3), 15.
+Lipscombe, K., Grice, C., Tindall-Ford, S., & De-Nobile, J. (2020). Middle leading in Australian
+  schools: Professional standards, positions, and professional development. School Leadership &
+  Management, 1–19.
+McGaw, B., Louden, W., & Wyatt-Smith, C. (2020). NAPLAN Review Final Report. State of New
+  South Wales (Department of Education), State of Queensland (Department of Education), State
+  of Victoria (Department of Education and Training), and Australian Capital Territory.
+McKnight, L. (2020). Teaching writing by formula: empowerment or exclusion? International
+  Journal of Inclusive Education, 1–15.
+McKnight, L. (2021). Since feeling is first: The art of teaching to write paragraphs. English in
+  Education, 55(1), 37–52.
+Nuthall, G. (2007). The hidden lives of learners. NZCER Press.
+Palmer, E. (2014). Teaching the core skills of listening and speaking. ASCD.
+Parkin, A. (1984). ‘Back to basics’ and the politics of education: Competency testing in Australia
+  and the United States. Politics, 19(2), 54–70.
+
+[p. 126]
+
+126                                                                                      J. Kolber
+
+Porter-O’Donnell, C. (2004). Beyond the yellow highlighter: Teaching annotation skills to improve
+  reading comprehension. English Journal, 82–89.
+Riddle, S., & Apple, M. W. (Eds.). (2019). Re-imagining education for democracy. Routledge.
+Rodd, P., & Sanders, K. (2018). The imperative of critical pedagogy in times of cultural austerity:
+  A case study of the capacity to reimagine education as a tool for emancipation. New Zealand
+  Sociology, 33(3), 33–55.
+Sachs, J. (2000). The activist professional. Journal of Educational Change, 1(1), 77–94.
+Sachs, J. (2001). Teacher professional identity: Competing discourses, competing outcomes. Journal
+  of Education Policy, 16(2), 149–161.
+Spina, N., Harris, J., Carrington, S., & Ainscow, M. (2019). Resisting governance by numbers. In
+  Re-imagining education for democracy.
+Thornburg, D. D. (2004). Campfires in cyberspace. International Journal of Instructional Tech-
+  nology and Distance Learning, 1(10), 3–10.
+Thomson, S. (2019). Latest tests show PM’s 2025 education goal is in doubt. The Conversation.
+  Accessed on 16 April 2021. Retrieved from: https://theconversation.com/latest-tests-show-pms-
+  2025-education-goal-is-in-doubt-11292
+Thomson, S., De Bortoli, L., Underwood, C., & Schmid, M. (2019). PISA 2018: Reporting
+  Australia’s results. Volume I student performance.
+Wells, G. (1999). Dialogic inquiry: Towards a sociocultural practice and theory of education.
+  Cambridge University Press.
+Wilkinson, J., Walsh, L., Keddie, A., Howie, L., Sum, N., & Longmuir, F. (2018). Leading for
+  social cohesion: How principals respond to ‘challenging conversations’ about social and political
+  volatilities and disharmonies.
+
+
+
+Jemina Kolber is a proud career teacher and leader of 14 years within Victorian public secondary
+schools, teaching English, Media Studies and Literacy. She has extensive leadership experience in
+literacy improvement, pedagogy and student management. She served as a president of ‘Teachers
+Across Borders Australia’ and has travelled to Cambodia numerous times to work with Khmer
+teachers to improve student learning. As an elected Australian Education Union (Victoria) Branch
+councillor, Jemina regularly represents her colleagues in state and national news pieces. Funda-
+mentally, Jemina believes in the power of unionism to engender desperately needed equity within
+the Australian broken schools funding model.

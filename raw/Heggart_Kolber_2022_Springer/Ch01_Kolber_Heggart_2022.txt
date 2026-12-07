@@ -1,0 +1,794 @@
+[p. 1]
+
+Introduction
+
+Steven Kolber and Keith Heggart
+
+
+
+
+Abstract This introductory chapter sets out the scope and mean ideas present within
+the rest of the book. Drawing on the combined narrative of the editors, from both
+a teaching and academic perspective, the chapter begins by explaining the origins
+of this book, before seeking to situate it within wider debates about empowering
+teachers and the need for democratic education, both for schools and its role in
+wider society. As part of this, the innovative nature of the book—as a combination
+of the voices of teachers and researchers—is explained. For international readers, a
+brief description of the Australian education system is provided, as well as a useful
+summary of key terms from within the system.
+
+
+
+1 The Beginning of an Idea
+
+This book is the culmination of an educational and scholarly journey that has
+embraced the full gamut of technologies in order to realise the ideas within: most
+clearly the printing press in the form of this book (if you are holding a physical
+copy); the internet to facilitate online teach meets and to leverage connections made
+via social media; and online video streaming to make it accessible to an audience. It
+began as a planned conference session that then transformed into an online streamed
+event, before finally resolving into this book. The ideas that are presented here were
+originally conceived of as a presentation for the 2020 ‘Second Summit on Education
+for Democracy’, organised by Stewart Riddle, Amanda Heffernan and David Bright
+(who kindly agreed to write the foreword). When this conference did not go ahead
+as planned due to COVID-19, we suggested instead using the emerging concept of
+an online Teach Meet as an alternative.
+
+
+
+S. Kolber
+Victorian Department of Education, Melbourne, Australia
+K. Heggart (B)
+Faculty of Arts and Social Sciences, University of Technology Sydney, Ultimo, Australia
+e-mail: keith.heggart@uts.edu.au
+
+© The Author(s), under exclusive license to Springer Nature Singapore Pte Ltd. 2022       1
+K. Heggart and S. Kolber (eds.), Empowering Teachers and Democratising Schooling,
+https://doi.org/10.1007/978-981-19-4464-2_1
+
+[p. 2]
+
+2                                                                S. Kolber and K. Heggart
+
+    Amid the COVID reality of 2020, face-to-face Teach Meets (Curwood &
+Biddoplh, 2017) had moved online, and we quickly recognised the advantages of
+this medium in terms of reach and scale. We organised an event and called for
+participants. The number of responses took us by surprise! The Teach Meet became
+‘Challenging teacher bashing: The role of democracy in Australian schools’ and
+it was by far the most successful event of its kind. Unlike previous Teach Meets,
+this event touched on ideas not shared elsewhere, and moved beyond considerations
+of resources, practices or even pedagogies, and instead inquired into structures and
+underlying factors that influence teaching and the lives of teachers and their students.
+This Teach Meet was broader than the details of teaching Mathematics or English.
+It spoke to issues about the system, and the purpose of education as a whole, and the
+role of teachers within that system. At the conclusion of the Teach Meet, energised
+by the dynamism and determination demonstrated by the teachers and others in the
+presentations, we were inspired to keep the conversations alive, and to share them
+more widely: the end result of this is the book which you are now reading. While
+this book draws mainly from the perspectives of Australian teachers and academics,
+it has relevance far beyond Australia’s shores. The issues that teachers, schools and
+other educational institutions are dealing with in Australia are mirrored in countries
+like Canada, the United States, the United Kingdom and many others. The research
+conducted by academics will be pertinent in these jurisdictions, and the accounts
+provided by teachers—of the struggles they face and their attempts to overcome
+them—will be recognisable to all educators. Through both of these aspects emerge
+the main themes of this book: empowering teachers and democratising schooling. To
+us, they are intrinsically linked. Schools are essential to the healthy functioning of
+democracies. That is hardly new. But in order for young people to learn to participate
+and even to lead in their society, it is necessary for teachers to be empowered and
+respected—and that is something that is endangered (or worse) in many jurisdictions
+today. Below, we discuss their relevance to the book as a whole.
+
+
+
+2 Empowering Teachers
+
+Discussions about the need to empower teachers is not new. This usually takes the
+form of an academic seminar far removed from the practice of teaching, and the
+schools and sites where it takes place. Many edu-gurus, edu-celebrities and academics
+speak of the need to empower teachers—although sometimes what is meant by that
+term is not clear. In contrast, universities, unions and professional organisations are
+comparatively reluctant to make these claims, as they have significant costs associated
+with them. By contrast, the aforementioned speakers and thinkers can provide this
+idea as a fait accompli, as easy to achieve, as it is to say out loud. In short, the idea
+is not uncommon, but on almost all occasions, the teachers are oddly absent from
+these discussions. Teachers are often talked about, but rarely are they talked with.
+   Part of this is caused by the constant appetite for new ideas. In education, this is
+often called ‘faddism’, and its effect upon educational practices has been decidedly
+
+[p. 3]
+
+Introduction                                                                          3
+
+unhelpful. It is characterised by the constant search for new voices and perspectives
+often from other fields. Within education, this invitation to new voices is rarely
+extended to teachers themselves. To us, as researchers and teachers, this seems a rather
+strange oversight. A simple example illustrates this: ‘Teacher Voice’ is constantly
+written about, but not often by teachers (Cohn & Kottkamp, 1993).
+   In putting together this edited collection, we made a conscious decision to include
+the voices of teachers, and we were inspired by pieces of writing and scholarship that
+had done similar work. In addition, in a small way, we see that by including these
+teachers in this book, we are undertaking to empower them through the process of
+them being written and published. For this reason, we greatly appreciate the work of
+our superb teacher and academic authors who have proven willing to engage with a
+process that, for some, was unfamiliar.
+
+
+
+3 Empowered Scholarship
+
+However, perhaps the absence of teachers from these discussions is beginning to
+change. While this book is certainly part of it, it is part of a wider corpus of recent
+scholarship which does give primacy to teachers’ voices as well as researchers inter-
+ested in supporting their work and empowerment. The following examples provide a
+means to explore publications of a similar theme that features teachers’ voices, and
+notes how they sit alongside this volume.
+   The closest example, and one which will be explored further, is the ‘Flip the
+System’ series of books (Kneyber & Evers, 2014, 2015; Netolicky, Andrews &
+Paterson, 2018; Dutaut & Rycroft-Smith, 2018; Soskil, 2021). With a focus on
+promoting teachers into leadership positions, this series brought together a range
+of voices, including many teachers as first-time authors. Importantly, these books
+foregrounded the voices of teachers, and were written in a way that was meant to
+be accessible for teachers. In many ways, these books were ‘teachers talking to
+teachers about teaching’—and they have much to recommend them. This book has a
+similar approach, but we recognise that change will not be solely the responsibility
+of teachers and school leaders; rather it must include the wider community, and that
+means education academics, initial teacher education providers, parents and others.
+We have sought to include all of these voices.
+   Another approach has been to seek to empower teachers by enhancing their prac-
+tice and sharing those good practices more widely. This is difficult—after all, the
+saying goes that in education, ‘everything works somewhere, and nothing works
+everywhere’! Perhaps one of the most notable proponents of this has been Ron
+Ritchart’s trio of books: ‘Creating Cultures of Thinking’ (2015); ‘Making Thinking
+Visible’ (2011); and ‘The power of making thinking visible: Practices to engage and
+empower all learners’ (2020). Each of these explores teaching strategies, through
+providing vignettes of, and space for, teachers applying these strategies to outline
+their work. It foregrounds teachers’ voices—but in a way that is mediated through
+an academic and practical voice. This filtering serves a purpose in Ritchart’s work,
+
+[p. 4]
+
+4                                                               S. Kolber and K. Heggart
+
+but we believe that the frustration and annoyance of teachers’ experience is as much
+a part of understanding what is required to empower teachers as their practice, and
+hence we’ve sought to present teachers’ voices in an unvarnished fashion.
+    Other volumes have examined teachers as leaders within education settings. For
+example, Barnett Berry, (‘Teacherpreneurs: innovative teachers that lead, but don’t
+leave’, 2011 and ‘Teaching 2030: What we must do for our students’, 2013) outlines
+the approaches of superb teachers and leaders by providing an overview of the policies
+that support them; he has also been able to give them voice, through writing, and
+showcased their excellence.
+    Specific people who manage to balance teaching roles with academic and non-
+academic outputs (including those within this book) are a rare breed, and serve as
+part of inspiration for this book. Notable examples include Armand Doucet (Doucet,
+et al., 2018; Hollweck & Doucet, 2020) and Deborah Netolicky (2019, 2020),
+among others. Doucet’s, ‘Teaching in the Fourth Industrial Revolution: Standing
+at the Precipice’ (Doucet, 2018) is a book entirely authored by teachers and teacher-
+leaders within education. We, the editors, have closely followed, and indeed, worked
+on research in line with the ideas of pracademia. This idea is not new, but is less
+commonly discussed within education. We find great possibility in this idea as a way
+to build upon the idea of the teacherpreneur (Berry, 2013) as a model of teachers that
+teach, lead beyond their schools, and also engage with policy and research. We take
+note of the complex ask that this idea entails, and do not shy away from the need
+to recognise the significant changes in working conditions that would be required to
+make possible for more than a small number of practitioners. In order to examine
+these ideas more closely, our book has chapters exploring the role of unions and their
+role in the (hopefully) continued and growing empowerment of teachers.
+    Of particular note are the ‘Empowering Educators’ series of books (Darling-
+Hammond et al., 2017), which critique education and the impact of the dominant,
+competitive, market-driven logic of neoliberal thinking. The series provides vignettes
+from ‘high-performing schools’ around the world, including Finland (Hammerness,
+et al., 2017), Canada (Campbell, et al., 2017), Singapore (Goodwin, et al., 2017) and,
+most relevant, Australia (Burns & McIntyre, 2017) noting how each system shapes
+high-quality teaching. We don’t disagree with the idea of raising teacher quality,
+or indeed making systems more ‘high-performing’, but rather we are interested in
+the roles of individuals as well as systems. As a teacher, working with students,
+you are asked to raise students’ results, improve their learning, and indeed welcome
+their thinking into the classroom in a way akin to intellectual equals. All of these
+are noble aims, but as Polly Dunning outlines in Chapter 2, the constant striving
+for improvement of students and the ‘learnification’ (Biesta, 2010) of the teaching
+profession leaves the many professional and committed individuals that make up
+the system strangely overlooked and above all, disempowered. While we support
+changes in policy, and shifts in leadership constructs, this book also recognises these
+shifts as complex, long-lagging indicators, and most of all, beyond the realm of most
+teachers. Working alongside structural changes, we must also look for teachers to
+become empowered in a way that might support these actions, and make them more
+possible, but also prove successful if these changes do not occur.
+
+[p. 5]
+
+Introduction                                                                         5
+
+4 Combining Different Voices
+
+The original conference session looked to combine the voices of teachers and
+academics. This idea was further developed through the use of social media and
+mobile technologies in the online Teach Meet. That event, in part because of the
+fact that it was online and easily accessible, attracted Australia’s leading education
+commentator and author, Jane Caro, as well as former New South Wales Minister for
+Education Adrian Piccoli and academics like Deborah Netolicky and Marc Pruyn—
+many of whom might never have been able to attend the original conference. And,
+of course, it included the voices of many, many teachers, who would have faced
+significant challenges should they have wished to attend the conference. There was
+also the audience who watched the presentations and engaged in the discussions; this
+audience was orders of magnitude larger than that which would have been present
+at the conference.
+    The combination of teachers’ and academics’ voices is worth noting, too: while
+this may not sound outlandish or even unusual, the inclusion of teachers on the
+same platform and at the same status as academics is simply something that does
+not happen often within Australia’s educational arenas. There are very few events
+that place teachers in the same domain as those who hold sway over the education
+space within which teachers work: in many ways, teachers are excluded from the
+control and direction of their own profession. In this book, we have sought to remedy
+this. Teachers’ voices are provided beyond merely being survey-takers, actors in
+vignettes, de-identified data points or recipients of research findings. We position
+teachers as change agents and active and powerful voices within and beyond their
+‘natural habitat’ of the classroom. By doing this, we model one aspect and approach
+to empowering teachers and through the teacher chapters, it is possible to explore
+many more.
+    The democratic technology of social media made these connections possible and
+was crucial in their assembly, though we are mindful that these technologies many
+not always be as ‘social’ as they claim, and indeed, possess the possibility of doing
+the opposite (Torphy, et al., 2020). The concept of a Teach Meet is perhaps the most
+democratic of technologies, featuring short presentations and equality of voices as its
+core elements. The media of a live video stream, produced entirely through free and
+replicable approaches, made accessibility to a broad audience possible. Each of these
+technologies existed against the backdrop of COVID and lockdowns within some
+states of Australia, making these tools not just desirable but essential for an event
+to occur. Arguably, this event occurred at a crucial time in the education landscape,
+where there was much to discuss, including the fact that the dominant ‘teacher-
+bashing’ narrative had been overturned due to the pandemic and teachers were being
+briefly venerated for their stoicism during lockdown. It was also before ‘zoom fatigue’
+had fully taken hold of the public imagination and there was a sense of novelty and
+excitement involved in bringing together diverse voices.
+
+[p. 6]
+
+6                                                                S. Kolber and K. Heggart
+
+    The shift from this context to a book precluded a number of tweaks. Most obvi-
+ously, the purposefully incendiary title became the more positively framed ‘Empow-
+ering Teachers and Democratising Schooling: Perspectives from Australia’. While we
+felt that a provocative title was suitable for a Teach Meet, we wanted to frame the chap-
+ters within this book in a more positive light; hence the name change. Some speakers
+were unable to participate in the project and others were invited—or requested to join
+the project. However, one element that persists is the different perspectives and the
+differences in the way each of these is delivered. Within this volume, you will notice
+an uneven tone, and differing levels of ‘academiciness’ among the chapters, which
+reflects the different groups represented within this book. As they say in software
+development, ‘This is not a bug. It’s a feature’. Our intention in presenting these
+different voices is to try to bridge the gap that exists between practice and academia;
+in this instance, we are seeking to find a shared language of discussion, rather than a
+retreat into ‘teacher talk’ and ‘academic-ese’, with no connection between the two.
+    We believe the authors presenting their ideas here are examples of empowered
+teachers (even should they not be in a classroom), able to find spaces within existing
+policies and practices to develop their own ideas. Indeed, one could make the argu-
+ment (and we do) that the process of writing for this book is both an example of
+empowerment, and a mechanism for that empowerment. Yet, such empowerment
+does not come without struggle. We propose that these teachers are empowered
+almost in spite of the system that often seems to actively work against their empow-
+erment and realisation as full-fledged professionals. We see in these individuals
+some examples of the excellence that already exist within our system—not merely
+as proposed future manifestations for improvements, but the voices of the futures
+of schooling, actively contributing to it as they speak and share their ideas through
+writing. The teacher authors in this book are the vanguard of a new group of teachers,
+academics and leaders, who will shape and continue to contribute to the education
+system that they all value so highly.
+    It is important to note that, while a worthwhile goal, teacher empowerment is
+hardly the end point. Indeed, it is more correctly the mechanism by which we will
+achieve the ultimate goal we are seeking—a more democratic schooling experience,
+and through that, a more democratic society, founded on principles of justice and
+equality. Of course, these are very bold goals, and are perhaps not achievable within
+current socio-political contexts. Nevertheless, they are hardly new, either. The history
+between education and the fostering of democratic culture has a long history, and
+within Australia, there has been a role for civics and citizenship education since
+before Federation. It has long been recognised that democracy is fragile and tenuous;
+it must be protected, and the best way to protect it is through careful and ongoing
+education, especially among young people. Yet, for much of this discussion about
+what is variously termed civics and citizenship education, democratic education or
+something else, the focus has been on topics like student agency, student voice,
+the mechanisms of government and other forms of political education. There have
+been many books written about the value of different pedagogical approaches (see
+Heggart, 2021, for example), yet what is often overlooked is the need for teachers to
+
+[p. 7]
+
+Introduction                                                                            7
+
+be agents of democratic education as well. That is, teachers need to be engaged and
+empowered in order to realise the democratic potential of schooling.
+    There is, in teaching, a risk of insularity that calls for empowerment, that calls for
+teachers to look beyond their classroom. As Hallinger (2005) noted: ‘despite 25 years
+of research and focus on instructional leadership, the classroom doors appear to
+remain as impermeable as a boundary line for 2005 as in 1980’ (p. 231). This quote
+is drawn from leadership research, but across all settings, there appears a sense of the
+‘retreating to the classroom’, of ineffective and ignored leadership that leads teachers
+to focus solely upon ‘their students, in their classroom’. This is, in many ways,
+an understandable outcome for a deprofessionalised and disempowered profession,
+but is also something, perhaps the core thing, that needs to be overcome on the
+path to teacher empowerment. As a result of this sensation, there is also a sense of
+disengagement with academia, consultancy and many other pathways for new ideas
+to be injected into schools. This academic-practitioner divide is so significant, and
+so fraught with problems that it is worthy of further study, exploring the intricacies
+and relational power dynamics that make this a reality, but that is beyond the bounds
+of this particular project.
+
+
+
+5 Democratising Schools
+
+The second theme of this book is about the role that schools play as nurseries of demo-
+cratic thought, action and, most importantly, citizens. This idea can be traced back to
+John Dewey’s work (1916), and indeed, Classical times and, as stated above, civics
+and citizenship education has been a central concern for educational policymakers
+in Australia for more than one hundred years. This is particularly clear in the Alice
+Spring (Mparntwe) Declaration (2019), which states that one of the fundamental
+goals of Australian Schooling is the development of active and informed members
+of the community. Yet, the nature of this civics and citizenship education, and the
+best way to teach it, remains a contested space and one that is becoming increas-
+ingly urgent as democracy appears to be under attack in many different settings,
+including the rise of populist figures, the development of what John Keane describes
+as The New Despotism (Keane, 2020) and perhaps most concerningly, suggestions
+of increasing apathy towards democracy and active citizenship among young people
+(Foa & Mounk, 2016).
+    International scholarship has suggested possible avenues to remedy this. Princi-
+pally, young people that are involved in community activities (and activism) are more
+likely to exhibit greater civic literacy and also are more likely to be active members
+of their community. In other words, one of the best ways to engender not only a
+knowledge of democratic and civil society but also a willingness to contribute to it
+is through providing and nurturing opportunities for young people to practise these
+skills—and clearly the school has a significant role to play in this (Heggart, 2021).
+
+[p. 8]
+
+8                                                                  S. Kolber and K. Heggart
+
+    This is the ideal, but the reality is increasingly challenging, in Australia and inter-
+nationally. Schools and schooling have become increasingly market-driven and top-
+down. There are increased demands about what and how teachers should teach, strip-
+ping away professionalism and leaving instrumentality. In some cases, teachers are
+increasingly being replaced by books of instructions or mobile devices that suppos-
+edly anybody can use to teach. These strictures meant that opportunities to explore
+contextual, democratic-facing activities are becoming less common for both teachers
+and students. We consider the challenges posed by a lack of experience with the
+process of democracy within these formative moments that represent a significant
+part of young people’s life experiences.
+    Holloway and Hedegaard (2021, p. 7) capture this central concept, noting that
+within Danish schools (Folkeskolen), the logic followed is, ‘if the school was to
+democratise pupils, then it needed to be democratic itself’. This is an idea we
+support within this book, contrasting the neoliberal and business ideas that continue
+to encroach and take root within the psyche and practices of schools. For every school
+that views their leadership as ‘line managers’, invoking Taylorist ideas and business
+logics, there is a swing away from teachers as craftspeople, tradespeople and their
+work as for the ‘common good’. We posit that the way around this persistent assault
+upon schools and schooling is not to ‘flip the system’ (Kneyber, 2014; Netolicky
+et al., 2018, etc.), by upending or revolutionising it, necessarily but rather equip
+generations of teachers to be aware of these trends, and through their own empow-
+erment change their role within the system and, so doing, advocate for the changes
+they want as active agents therewith.
+    In modern, populist educational discourse, there remains the indelible false
+dichotomy of the ‘traditional’ and the ‘progressive’ approaches to education. We
+note the many flaws within this distinction, including the way it pits teachers against
+one another, something we expressly avoid, but also for the manner that each classi-
+fication contains so many concepts. For example, a progressive approach, which we
+favour, contains elements of the technological, flipped learning, online instruction
+and remote teaching, as these terms have been co-opted by big Ed-Tech. What we
+propose here is a vision for progressive education system that focuses on democratic
+ideals as its north star. We propose that the other dichotomy worthy of exploration
+is neoliberalism versus democracy, equity and collective divide (as exemplified by
+Public schools, but not only them). More simply wrought, the idea of the individual
+as predominant, or the collective. We seek a progressive, democratic education as
+inclusive and valuing of students from all backgrounds and experiences—as these
+enrich the discussion, centred around students rather than teachers ‘right or wrong’
+assumptions and understandings of knowledge.
+
+
+
+6 Australian Perspectives
+
+This book is populated with reflections from Australian teachers and academics. This
+is hardly surprising. The Teach Meet which stimulated this book was an Australian
+
+[p. 9]
+
+Introduction                                                                            9
+
+affair, and that is the space in which we, as educators and researchers, feel most
+comfortable. It is for this reason that the book’s subtitle includes the words Australian
+Perspectives. Having said that, the context of these reflections and the insights within
+the chapters have importance internationally. Of course, every education system
+has its own peculiarities and complexities. Even in Australia, there are significant
+and often frustrating differences between states and territories and between public
+and non-government schools. A forensic examination of these differences is not
+the intention of this book; rather, we have chosen to elide discussion of the differ-
+ences and instead focus on the commonalities. We do this confident in the idea
+that these commonalities—time and workload pressures, the status of teachers, the
+challenges of leadership and professional learning—are relevant in all Australian
+contexts, and well beyond Australia’s shores. A brief survey of recent international
+research supports this: for example, teacher workload is an issue in the UK (Jerrim &
+Sims, 2021), teacher status is of significant concern in the US (Garcia & Weiss, 2019)
+and the role of leaders in professional learning is being actively studied in South
+Korea, Singapore and Japan (Kim & Lee, 2020).
+   More broadly speaking, Holloway and Hedegaard (2021) outline the challenges
+to the Australian and Danish systems, they note: datafication; standardisation; and
+marketisation as key features, these forces are dominant as part of the Global Educa-
+tion Reform Movement (Ravitch, 2020; Sahlberg, 2020, 2021) that seeks to stan-
+dardise and homogenise education worldwide. Global actors such as the Organisa-
+tion of Economic Co-operation and Development (OECD), and the World Bank are
+able to apply significant influence in this respect. This homogenisation is something
+that we feel has been overblown, in its importance, but something that proves useful
+for books of this type.
+   While some of the acronyms and nomenclature may be different, the forces that
+guide the levers of policy and teaching practice will be very familiar to an international
+audience—and the suggestions contained within this book will be applicable in all of
+these settings. Nevertheless, in order to familiarise international readers with some
+of the particulars of Australian education, a brief summary is provided below.
+
+
+
+7 A brief introduction to the Australian Education System
+
+Even to educators working within it, The Australian education system is notoriously
+complex. Ostensibly, each state or territory is responsible for the administration of
+their own education system, but increasingly the federal government is intervening,
+either through funding arrangements, or through the development and implemen-
+tation of a national curriculum. Although the Australian Curriculum was agreed to
+by all states, the larger states like New South Wale and Victoria have adapted the
+curriculum to their needs, while other states have adopted it completely.
+    Within each state, there are a mix of different education providers. There are
+both government and privately run early childhood centres and pre-schools, primary
+schools, secondary schools, and tertiary and further education providers, which
+
+[p. 10]
+
+10                                                               S. Kolber and K. Heggart
+
+include universities, registered training organisations (RTOs) and trade schools (often
+called TAFEs for Technical and Further Education). Schools can be either selective
+(i.e. catering to academically or otherwise gifted students), single-sex or standard. In
+addition, there are public schools (largely funded by the state government), and non-
+government schools (which receive significant monies from the federal government
+but also charge parents fees for students to attend). These cater for diverse religious
+groups, most notably Catholics, Anglicans, Muslims and Jews, as well as parents
+seeking the opportunities provided by these schools. Funding of these schools is a
+contentious issue.
+    Schooling is compulsory in Australia until the age of 15 or 16 (it depends on
+the jurisdiction). At that point, students can choose to leave school, or to continue
+further education with a view to entering university. Most universities in Australia
+are publicly funded, although there are a number of private universities, too. Students
+that leave often attend a TAFE or other RTOs to develop a trade.
+    Teachers in Australia are required to undertake at least a Bachelor’s degree. For
+primary school teachers, this is often a Bachelor of Education. For high school
+teachers, they might have a degree in another subject, and then undertake a Master’s
+of Education or Master’s of Teaching. In order to qualify as a teacher, pre-service
+teachers must meet the Australian Professional Standards for Teachers (APSTs) at
+a graduate level, and then, within a certain time period, compile a portfolio demon-
+strating that they have met the APSTs at a higher level—that of proficient. There are
+further levels of accreditation, but these are voluntary. Recently, teachers have been
+required to continue to demonstrate that they have maintained their proficiency in
+the form of ongoing professional development. Again, the details differ from state
+to state, but essentially teachers need to show that they have undertaken 20 h of
+professional development each year, some of which must be through a registered
+provider.
+    Arguments about the divisions and the complexity within the Australian education
+system are well-rehearsed, and we don’t intend to repeat them here. However, we do
+want to note that, as stated by some of the authors in this volume, education itself is
+in a constant state of flux, with review after interminable review being announced. In
+addition, teachers themselves are often considered to be ‘low-status’ and excluded
+from these conversations. And Australian education is characterised by pockets of
+excellence as well as significant areas of concern. Such has characterised concern
+about Australia’s performance in international tests. According to one 2000 report
+into PISA, Australia’s education system is best characterised as ‘high quality but low
+equity’.
+
+
+
+8 COVID-19 and its Effects
+
+This book is both a product of COVID, and also consciously puts it to one side. In
+many ways, the book was only made possible by the upheaval and reconfiguration
+brought about by the pandemic. On a purely structural level, for teachers in lockdown,
+
+[p. 11]
+
+Introduction                                                                         11
+
+and unable to travel, the pull of contributing to the academic literature was especially
+compelling, while it also, conversely, pushed out timelines and made the publication
+of this volume more complex.
+    In terms of its effects upon the educational landscape, COVID has threatened, and
+continues to threaten, teachers’ well-being (Shirley et al., 2020; Waters et al., 2021;
+White & McCallum, 2021), while simultaneously testing and reinforcing the role
+of schooling. Certainly, many parents found a new respect for teachers after their
+experiences with remote online learning. Another effect of COVID that is noted
+by a number of the authors in this volume, is that COVID-19 brought teachers
+and educators much closer to the influence of the media. Not surprisingly, within
+a media climate that shuns teachers and relies on lazy tropes of types of teachers, this
+had a further disempowering and stress-inducing impact (Baroutsis, 2018; Shine,
+2018, 2020; Shine & Rogers, 2021). As a result, there is a clear theme of media
+representation within those chapters written by teachers. In one way, teachers saw
+this book as an opportunity to speak back to the dominant teacher-critical voices that
+were present in much of the media before and during the pandemic.
+    The pandemic also highlighted the efforts of many teachers who exhibited similar
+traits to those featured in this book, in particular, teachers who leverage networks,
+social media platforms and a myriad range of approaches to lead and influence beyond
+their schools. The traditional vision of a teacher or leader deeply contextualised
+and knowledgeable within their own setting—and ignorant beyond it—seems even
+further challenged by the types of social disruption wrought by the pandemic.
+    Despite the disruption caused by the pandemic, some of the authors have chosen to
+not directly address COVID. This makes sense: vision of teacher empowerment was
+in many respects put to one side as ‘too hard’ amid the unprecedented changes and
+new demands placed on teachers by the pandemic. In these cases, these chapters allow
+teachers to refocus and reiterate the goal of teacher empowerment and democratising
+schooling upon the ‘ending’ and cessation of COVID-related turmoil.
+    As Zhao & Watteron (2021) noted, ‘The COVID-19 pandemic has caused both
+unprecedented disruptions and massive changes to education. However, as schools
+return, these changes may disappear’ (p. 1). This is something that we feel has
+occurred, supported by the earlier predictions of Sahlberg (2020), we feel changes
+occur best when reached through logic and strategy rather than as knee-jerk responses
+to evolving crises. We echo Sahlberg’s (2021) titular question: ‘Does the pandemic
+help us make education more equitable?’ adding perhaps: is there space for a more
+democratic education system? In this volume, we seek to outline how this is possible
+and why it is important.
+
+[p. 12]
+
+12                                                                S. Kolber and K. Heggart
+
+9 Not More, but Different: Locating this Volume Within
+  the Field
+
+The proposals and potential solutions we propose here may seem at points ‘high-
+falutin’, or obtuse, but the idea is not merely an endless addition of new concepts
+into teaching. Rather, we propose that within the time allowable and accessible
+for teachers that they connect with others and reflect on their own practice. For
+this reason, the base conditions of these possibilities outlined above are important.
+Within the connection with others and the reflection, we trust teachers will come to
+include democratic processes within their teaching and dealings with other teacher
+stakeholders. This vision of empowered teachers involves aspects of Sachs (2000)
+‘activist professionalism’ and ‘democratic professionalism’ which involve collabo-
+ration and engaging with multiple stakeholders, including academics. However, it
+notes that for the majority of teachers, development of confidence and empowerment
+within their own schools, online, at union events, or at subject association gatherings
+will often be required first. Simply put, teachers are disempowered and overlooked
+to such an extent beyond the level of schooling that they need to be developed and
+encouraged by any who would engage with this work. The proposal of this book is
+to do things differently, not to simply do more.
+    We propose that teachers, driven by a common and collective purpose, when led
+well, are able to exist in non-hierarchical structures, engage in more level, even and
+flat, democratic structures. But that this is difficult while they work within layers and
+layers of hierarchical systems, byzantine administrations and departments.
+    We propose that currently empowered teachers who are able to exceed the bound-
+aries and restrictions of their systems are the exception rather than the rule, existing
+within the gaps or margins between policies (Reid, 2011), rather than being trusted
+to enact, or freed by, policies. We are glad to showcase many teachers of this type
+within this volume, bringing together the ways in which they craft niches from within
+these gaps and margins.
+
+
+
+10 Silences with this Narrative
+
+Within this volume, there are notable absences that might be expected to be included,
+and indeed that we would have liked to have included. While we have made efforts
+to include a diverse range of voices within this book, we acknowledge that some
+voices have not been included.
+   We have not explicitly included the voice of parents within this volume, though
+many of our authors hold the dual role of both teachers and parents. We propose, after
+the process of teacher empowerment continues apace, that the inclusion explicitly
+of parents and parents’ voice will become more common. The ongoing process
+of empowerment for teachers within education flows naturally into the realm of
+parents and students, but perhaps it is too early for that. As part of this, we anticipate
+
+[p. 13]
+
+Introduction                                                                        13
+
+displacing the narrative that often places teachers and parents as adversaries and
+instead suggesting a more collaborative approach.
+    This book does not include the voices of students. Again, this is an omission
+that is necessary to remedy; this volume cannot do everything! Rather, this volume
+is the first step in broadening discourse about education to include teachers; future
+iterations and similar works should, and we hope, will, include the voices of students.
+Broadly speaking, this shift is already occurring: from the focus upon the principal
+and principalship, moving down towards middle leaders, and within this volume, and
+the others outlined above, the focus appears to be including the lived experience of
+classroom teachers. The next step should be the inclusion of student voices.
+    As an Australian-centric volume, we note Australia’s fraught colonial history
+and the ongoing process of post-colonial dispossession of Indigenous Australians.
+During the Teach Meet, Indigenous perspectives were presented, but upon the pivot
+to this book, we were unable to retain these voices, despite our best efforts. Indeed,
+the Teach Meet was explicitly called out by an individual for the ‘whiteness’ (or in
+this case whiteness, and ‘white passing’) makeup of the panel, and we recognise the
+validity of this criticism. This was acknowledged and we invited and encouraged
+Indigenous voices to contribute to the volume; unfortunately, we were not able to
+achieve this. This is a failing of the book, and also a challenge to those who publish
+to heed our call for greater inclusion of the above voices.
+
+
+
+11 A Note on Acronyms
+
+The seemingly ever-increasing complexity and intensifying work of teachers and
+teaching has meant that acronyms now dictate the lives of workers within the educa-
+tion space. Engaging with international education, and Australian education specif-
+ically, cannot be done without leveraging a range of acronyms. For clarity for our
+readers, we have provided a glossary of acronyms and to what they refer, this will
+be especially useful for those readers not familiar with Australian education and the
+nuances of policies and practices within.
+Tests
+PISA -         Programme for International Student Assessment
+PISA-D -       Programme for International Student Assessment for Development
+NAPLAN -       National Assessment Program - Literacy and Numeracy
+TIMSS -        Trends in Mathematics and Science Study
+Policies
+APST - Australian Professional Standards for Teachers
+HALT - Highly Accomplished Lead Teacher programme
+Organisations
+AITSL -        Australian Institute for Teacher and School Leadership
+
+[p. 14]
+
+14                                                                     S. Kolber and K. Heggart
+
+OECD -         Organisation for Economic Co-operation and Development
+UNESCO -       The United Nations Educational, Scientific and Cultural Organization
+NCEE -         National Commission on Excellence in Education
+VIT -          Victorian Institute of Teaching
+NESA -         New South Wales Education Standards Authority
+AEU -          Australian Education Union
+NSWTF -        New South Wales Teachers Federation
+IEU -          Independent Education Union
+NBCT -         National Board-Certified Teachers
+CTQ -          Centre for Teaching Quality
+ACARA -        Australian Curriculum, Assessment and Reporting Authority
+School-Leaving Certificates
+HSC - High School Certificate
+VCE - Victorian Certificate of Education
+ATAR - Australian Tertiary Admissions Ranking
+Common Acronyms
+ITE -         Initial Teacher education
+MYLNS -       Middle Years Literacy and Numeracy Support initiative
+LGBTI -       Lesbian Gay Bisexual Trans Intersex
+PEP -         Professional Experience Programs
+PSTs -        Pre-service Teachers
+ECTs -        Early Career Teachers
+QILTS -       The Quality Indicators for Learning and Teaching Survey
+SES -         Student Experience Surveys
+PD -          Professional Development
+PL -          Professional Learning
+SAMR -        Substitution Augmentation Modification Redefinition
+STEM -        Science, Technology, Engineering and Mathematics
+
+
+
+
+References
+
+Baroutsis, A. (2018). Mapping the field of education research and media. In Education Research
+  and the Media, pp. 1–24. Routledge.
+Berry, B. (Ed.). (2011). Teaching 2030: What we must do for our students and our public schools:
+  Now and in the future. Teachers College Press.
+Berry, B., Byrd, A., & Wieder, A. (2013). Teacherpreneurs: Innovative teachers who lead but don’t
+  leave. John Wiley & Sons.
+Biesta, G. J. (2010). Why ‘what works’ still won’t work: From evidence-based education to value-
+  based education. Studies in Philosophy and Education, 29(5), 491–503.
+Burns, D., & McIntyre, A. (2017). Empowered educators in Australia: How high-performing
+  systems shape teaching quality. John Wiley & Sons.
+
+[p. 15]
+
+Introduction                                                                                        15
+
+Campbell, C., Zeichner, K., Lieberman, A., & Osmond-Johnson, P. (2017). Empowered educators
+  in Canada: How high-performing systems shape teaching quality. John Wiley & Sons.
+Cohn, M. M., & Kottkamp, R. B. (1993). Teachers: The missing voice in education. SUNY Press.
+Curwood, J. S., & Biddolph, C. (2017). Understanding Twitter as a networked field site: Implications
+  for research on teacher professional learning.
+Darling-Hammond, L., Burns, D., Campbell, C., Goodwin, A. L., Hammerness, K., Low, E. L.,
+  Mclntyre, A., Sato, M., & Zeichner, K. (2017). Empowered educators: How high-performing
+  systems shape teaching quality around the world. John Wiley & Sons.
+Dewey, J. (1916) 2007. Democracy and education. Echo Library.
+Doucet, A., Evers, J., Guerra, E., Lopez, N., Soskil, M., & Timmers, K. (2018). Teaching in the
+  fourth industrial revolution: Standing at the precipice. Routledge.
+Dutaut, J. L., & Rycroft-Smith, L. (Eds.). (2018). Flip The System UK: A Teacher’s Manifesto.
+  Routledge.
+Evers, J., & Kneyber, R. (Eds.). (2015). Flip the system: Changing education from the ground up.
+  Routledge.
+Foa, R. S., & Mounk, Y. (2016). The danger of deconsolidation: The democratic disconnect. Journal
+  of Democracy, 27(3), 5–17.
+García, E., & Weiss, E. (2019). US schools struggle to hire and retain teachers. The second report.
+  In The Perfect Storm in the Teacher Labor Market Series. Economic policy institute.
+Goodwin, A. L., Low, E. L., & Darling-Hammond, L. (2017). Empowered educators in Singapore:
+  How high-performing systems shape teaching quality. John Wiley & Sons.
+Hallinger, P. (2005). Instructional leadership and the school principal: A passing fancy that refuses
+  to fade away. Leadership and Policy in Schools, 4(3), 221–239.
+Hammerness, K., Ahtiainen, R., & Sahlberg, P. (2017). Empowered educators in Finland: How
+  high-performing systems shape teaching quality. John Wiley & Sons.
+Heggart, K. (2021). Activist citizenship education: A framework for creating justice citizens.
+  Springer Nature.
+Hollweck, T., & Doucet, A. (2020). Pracademics in the pandemic: pedagogies and professionalism.
+  Journal of Professional Capital and Community.
+Holloway, J., & Larsen Hedegaard, M. L. (2021). Democracy and teachers: The im/possibilities for
+  pluralisation in evidence-based practice. Journal of Education Policy, 1–20. https://doi.org/10.
+  1080/02680939.2021.2014571
+Jerrim, J., & Sims, S. (2021). When is high workload bad for teacher wellbeing? Accounting for the
+  non-linear contribution of specific teaching tasks. Teaching and Teacher Education, 105, 103395.
+Keane, J. (2020). The new despotism. Harvard University Press.
+Kim, T., & Lee, Y. (2020). Principal instructional leadership for teacher participation in professional
+  development: Evidence from Japan, Singapore, and South Korea. Asia Pacific Education Review,
+  21(2), 261–278.
+Kneyber, R., & Evers, J. (Eds.). (2014). Het alternatief: weg met de afrekencultuur in het onderwijs!.
+Netolicky, D. M., Andrews, J., & Paterson, C. (Eds.). (2018). Flip the system Australia: What
+  matters in education. Routledge.
+Netolicky, D. M. (2019). Transformational professional learning: Making a difference in schools.
+  Routledge.
+Netolicky, D. M. (2020). Being, becoming and questioning the school leader: An autoethnographic
+  exploration of a woman in the middle. In Theorising Identity and Subjectivity in Educational
+  Leadership Research, pp. 111–125. Routledge.
+Ravitch, D. (2020). Slaying Goliath: The passionate resistance to privatization and the fight to save
+  America’s public schools. Knopf.
+Reid, A. (2011). Policy borrowing will not ‘close the achievement gap.’ Social Alternatives, 30(4),
+  5–9.
+Ritchhart, R. (2015). Creating cultures of thinking: The 8 forces we must master to truly transform
+  our schools. John Wiley & Sons.
+Ritchhart, R., Church, M., & Morrison, K. (2011). Making thinking visible: How to promote
+  engagement, understanding, and independence for all learners. John Wiley & Sons.
+
+[p. 16]
+
+16                                                                       S. Kolber and K. Heggart
+
+Ritchhart, R., & Church, M. (2020). The power of making thinking visible: Practices to engage and
+  empower all learners. John Wiley & Sons.
+Sachs, J. (2000). The activist professional. Journal of Educational Change, 1(1), 77–94.
+Sahlberg, P. (2020). Will the pandemic change schools?. Journal of Professional Capital and
+  Community.
+Sahlberg, P. (2021). Does the pandemic help us make education more equitable? Educational
+  Research for Policy and Practice, 20(1), 11–18.
+Shine, K. (2018). Reporting education: How can we do it better? Asia Pacific Media Educator,
+  28(2), 223–236.
+Shine, K. (2020). ‘Everything is negative’: Schoolteachers’ perceptions of news coverage of
+  education. Journalism, 21(11), 1694–1709.
+Shine, K., & Rogers, S. L. (2021). Parents and teachers’ perceptions of the tone and emotional
+  impact of education news coverage. Journalism and Media, 2(2), 193–207.
+Shirley, D., Hargreaves, A., & Washington-Wangia, S. (2020). The sustainability and unsustain-
+  ability of teachers’ and leaders’ well-being. Teaching and Teacher Education, 92, 1–12.
+Soskil, M. (2021). Flip the system U.S.: How teachers can transform education and save democracy.
+  Routledge.
+Torphy, K. T., Brandon, D. L., Daly, A. J., Frank, K. A., Greenhow, C., Hua, S., & Rehm, M. (2020).
+  Social media, education, and digital democratization. Teachers College Record, 122(6), 1–7.
+Waters, L., Cameron, K., Nelson-Coffey, S. K., Crone, D. L., Kern, M. L., Lomas, T., Oades, L.,
+  Owens, R. L., Pawelski, J. O., Rashid, T., Warren, M. A., & Williams, P. (2021). Collective well-
+  being and posttraumatic growth during COVID-19: How positive psychology can help families,
+  schools, workplaces and marginalized communities. The Journal of Positive Psychology, 1–29.
+White, M. A., & McCallum, F. (2021). Crisis or catalyst? Examining COVID-19’s implications
+  for wellbeing and resilience education. Wellbeing and Resilience Education: COVID-19 and Its
+  Impact on Education, 1–17.
+Zhao, Y., & Watterston, J. (2021). The changes we need: Education post COVID-19. Journal of
+  Educational Change, 22(1), 3–12.
+
+
+
+Steven Kolber is a proud Public-school teacher who has been teaching English, History and
+English as an additional language for 12 years. He was recently named to the top 50 of the Varkey
+Foundation’s Global Teacher prize. He is passionate about teacher collaboration which he supports
+through organising Teach Meets, running #edureading (an online academic reading group) and
+supporting Khmer teachers by leading teacher development workshops in Cambodia.
+    He leverages technology to share teaching ideas through the ‘Teachers Educational Review’
+podcast and his own YouTube channel ‘Mr Kolber’s Teaching’. He is especially interested in
+the future of Education and the role for democracy within emerging technological futures. His
+writing has been published in The Age, by Education International, Australian Teacher Maga-
+zine, EducationHQ, The Educator Australia, in Professional Educator, Professional Voice, the
+Flipped Learning Review magazine, ACER’s Teacher, ACEL’s Research in Action series and the
+Australian Educator Magazine.
+
+Keith Heggart is an early career researcher with a focus on learning and instructional design,
+educational technology and civics and citizenship education. He is currently exploring the way
+that online learning platforms can assist in the formation of active citizenship among Australian
+youth.
+    Keith is a former high school teacher, having worked as a school leader in Australia and over-
+seas, in government and non-government sectors. In addition, he has worked as an Organiser for
+the Independent Education Union of Australia, and as an independent Learning Designer for a
+range of organisations.

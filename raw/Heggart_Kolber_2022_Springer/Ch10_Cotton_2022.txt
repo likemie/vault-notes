@@ -1,0 +1,766 @@
+[p. 143]
+
+Finding Teachers’ Voices
+
+Amy Cotton
+
+
+
+
+Abstract The need to find, promote and sustain the voices of teachers is essential
+to teacher empowerment. This chapter describes the ways that this process was
+developed within a union context. The chapter analyses the successes and failures
+of various initiatives employed within the context of teaching union professional
+learning, highlighting key themes including: creating connections across contexts,
+supporting specific groups that are otherwise marginalised, and the challenges of
+the generational divide when working within well-established organisations. The
+idea of renewal is not unique to unions, carrying relevance to schools, professional
+associations and academic faculties, but here a case study of how best to navigate this
+challenge is explored. The specific strategies discussed take the form of: TeachMeets;
+a young members’ initiative; educational debates; and a book club. From all of these
+strategies, a clear message emerges: finding teachers’ voices means engaging them as
+more than instruments of the curriculum. Instead, it requires engaging with teachers
+and the professional as fully rounded humans with agency and capacity of their own.
+
+
+
+1 Introduction
+
+It was frustration with the public debate about teachers, teaching and education
+policy that led me from the high school classroom to the world of education policy.
+Previously, I had taught in a variety of government and non-government schools
+and been active in my subject teaching association, the New South Wales English
+Teachers Association (ETA NSW). The association and its members had been my
+training ground for understanding the ways policy interacted with practice. It had
+given me a glimpse into the uphill effort that the teacher members put into trying to
+secure audiences with government bodies and politicians. The sheer quantity of hours
+put into consulting with membership and researching before providing a lengthy,
+teacher practice informed submission paper was staggering. In my heart, I began to
+suspect that the resultant meetings were fleeting and perfunctory, the submissions
+
+A. Cotton (B)
+Cotton Education Services, Kogarah, NSW, Australia
+e-mail: amy.cotton@outlook.com.au
+
+© The Author(s), under exclusive license to Springer Nature Singapore Pte Ltd. 2022   143
+K. Heggart and S. Kolber (eds.), Empowering Teachers and Democratising Schooling,
+https://doi.org/10.1007/978-981-19-4464-2_10
+
+[p. 144]
+
+144                                                                               A. Cotton
+
+noted but not, ultimately, influencing policy revision. This awareness was in no way
+a criticism of the work of the association but rather an observation that those writing
+the policy were not responding to teachers’ voices.
+    My eventual move from classroom to policy work started with a role within the
+New South Wales Institute of Teachers (NSWIT), where I worked specifically in
+professional development policy design, negotiation and implementation. The idea
+of the Institute was idealistically stated to be ‘an institute to represent the professional
+interests of teachers [that] will have both significant and positive impacts on the
+profession, and most importantly on the quality of learning for our children’ (New
+South Wales, Institute of Teachers Bill Second Reading, Legislative Council, 29 June
+2004, 10416). The first part of that sentence was inspiring to me—the idea that, like
+other professions, teachers would have an independent body that would represent
+their professional interests was powerful. The sting in the sentence starts with ‘most
+importantly’, however, and while I certainly agree that the quality of learning to
+which children have access is of vital importance, it highlights that the interests of
+the teachers are always subservient to, or of secondary importance to, a separate
+group of people. It’s a difficult line to negotiate—teachers choose to teach because
+they value children’s education and will often undertake that role, task and duty in
+subpar conditions and enduring much adversity to fulfil it. They will often place
+children’s education above their own needs. Children, however, have many bodies
+that represent them well, so the question is—do teachers deserve a body that puts
+them first?
+    While working within policy development at the Institute, I observed a pattern
+in the way that teachers, and policy regarding teachers or the act of teaching, are
+discussed. It is often framed as what can teachers do to improve the data around
+student achievement, or what can teachers do to better serve the needs of the State
+by eradicating wider societal problems like poverty, inequity and exclusion (Anyon,
+2014; Aronson et al., 2021). It was rarely talked about in terms of what can be done
+to improve the professional interests of teachers, or how the profession could be
+positively impacted. Rarely was the idea of how to make things easier for a teacher
+floated, instead the focus would be on how to create metrics that would measure
+teacher performance, and whether that could be linked to student achievement data.
+When political debates or media storms rose about teachers, their status, or profes-
+sionalism, it was rare for the Institute to advocate on behalf of teachers, that is, to
+point out how their status as professionals was already impressive.
+    Taking a role as a professional officer at the Independent Education Union of
+Australia, New South Wales/Australian Capital Territory Branch (IEU), I welcomed
+the opportunity to work for an organisation whose purpose was the representation
+of its members (teachers and support staff in non-government schools and teachers
+in early childhood centres). My primary interest was in the idea of teacher voice,
+and how it could be supported, amplified and find a place in the vigorous education
+debates that occur in politics, policy creation and media.
+    When education, schools, curriculum, assessment or teaching is discussed in the
+media, it is usually done by education commentators who haven’t a teaching degree
+and lack experience in the field excepting that they once attended a school and may
+
+[p. 145]
+
+Finding Teachers’ Voices                                                             145
+
+have personally known children whom went to school. Their evidence was anecdotal,
+their understanding and ideas very focused through the lens by which they had
+experienced education. Often their ideas were antiquated or based on research that
+was disproven decades previous. Sometimes the ideas were actively exclusionary
+or unfeasible. Politicians with education briefs were often the same—their ideas
+reactionary to sensational media frenzy or to data pulled from questionable surveys
+or dubious standardised testing regimes.
+    After being denigrated for decades by politicians and the media in a closed loop
+dialogue that excludes any voice from actual professionals in the field, it is little
+wonder that teachers often choose to stay quiet. The media hasn’t shown sustained
+interest in amplifying their voices, or even fact checking their sensationalist education
+headlines. Politicians use teacher bashing as a headline grabber and a sure way to get
+to every voter’s heart. Everyone has an opinion on schooling—having been a student
+gives people a feeling of proprietary authority over the institution. Couple this with
+the way teachers are portrayed in film and television (either as bumbling idiots with
+hearts of gold or saviours with a one trick cure-all) and teachers aren’t starting from
+a position of strength to advocate against common cultural stereotypes and myths.
+The lack of respect or space for teachers’ voice in debates about their profession and
+education is what Ladson-Billings (2014) describes as ‘…a transformation of the
+teacher from hero to scapegoat in the society’.
+    This chapter will begin with examining the challenges as to finding teachers voices
+(plural, not monolith), eliciting them to engage and speak, and building their skills
+and confidence to speak loudly. It details a series of trial programmes in growing
+teacher voice and capacity to represent their profession. It will look at practical ways
+that were used in attempts to spark interest, form communities, grow voice and give
+platforms to diverse voices from within the teaching profession.
+
+
+
+2 Recognising the Challenges
+
+In any consideration of the challenges that are faced in eliciting voice, the demo-
+graphics of the workforce are key. The 31 000 strong membership (at 2018) of the
+IEU was approximately 71% women and 28% men with a further 1% choosing not
+to be identified in a binary gender normative manner. Consistently, the members who
+acted as spokespeople for the IEU were men, usually white, often from the Catholic
+schooling sector, and more likely to be from high schools. Our team realised that
+the speakers did not accurately represent the breadth of the membership. We had
+no data on cultural background of our members but there was a noticeable lack
+of women’s voices (consistent with a general lack of women’s voices in educa-
+tion research and policy generally—Bailey & Graves, 2016; Galman & Mallozzi,
+2012), excepting those on early childhood teaching matters, under representation
+from schools beyond the Catholic sector and often silence from the primary sector
+(where fewer men work). This is not a problem unique to the IEU, for many groups
+of workers comprised mainly of women often lack voice and representation, but it is
+
+[p. 146]
+
+146                                                                            A. Cotton
+
+a significant challenge—how does one encourage the voices of women in a culture
+that, in practice, has not listened to them? Further, how does one encourage voice
+from schools beyond the Catholic sector, where the IEU typically had less success
+in recruiting members?
+    There is also a group of teachers in the membership who faced risk of termination
+if they spoke out. A person of the LGBTQI+ community, or even a visible ally of the
+community, at time of writing lacks protection from termination by a religious insti-
+tution acting as an employer under anti-discrimination law and the listed exemptions
+(Albeck-Ripka, 2018; Karp, 2018; Vincent & Kewley, 2021). As the union repre-
+senting these members, it meant that we had a responsibility to not endanger their
+current employment or future employability by placing an LBGTQI+ member in a
+forum where they could be identified, and their employer could be informed. This,
+regrettably, meant that the IEU lacked voices from this group and its allies on issues
+pertaining to the education and well-being of LBGTQI+ students (whom do have
+protection in any school in NSW), and it also silenced the voices of these members
+when it came to their own diminished rights as employees in Australia.
+
+
+
+3 Employment Conditional to Silence
+
+While the LGBTQI+ members of the IEU lacked protection under the Anti-
+Discrimination Act 1977 (NSW), universally, teachers often face employment rami-
+fications for their act of exercising voice. Teachers in government schools are public
+servants by extension and the High Court of Australia (HCA) recently ruled that these
+employees do not have a protected freedom of speech in Comcare v Banerji (2018)
+HCA 23. The judgement rested on the existence of an employer Code of Conduct
+which called for employees to uphold the “values”, “integrity” and “good reputation”
+of the employer (HCA, 2019). The judgement sent a shockwave through many areas
+of public service, but it also silenced many teachers in the government sector who
+may have been critical of the Department of Education and Training previously, or
+at least questioned its education policies, processes and teaching methodologies.
+    In 2016, several teachers and doctors made unauthorised public statements about
+the conditions of children held in detention on Nauru and Papua New Guinea’s
+Manus Island by the Australian Government as they were processed regarding their
+refugee rights or asylum seeking claims. The teachers involved risked prosecution for
+breaking the secrecy provision of the Border Force Act (Cth), but their commitment
+to their duty of care to children overrode their personal need for legal safety and they
+spoke out (Farrell et al., 2016; Farrell & Wall, 2016). Health professionals were later
+excluded from the provision (Hall, 2016), but teachers were not. That teachers were
+not included in this change speaks to the lack of seriousness that their professional
+needs are given by lawmakers. It was a chilling warning to all teachers that speaking
+out, even when it was in accordance with a professional requirement and an ethically
+clear action to take, was employability wise quite dangerous.
+
+[p. 147]
+
+Finding Teachers’ Voices                                                             147
+
+    The Australian Professional Standards for Teachers (APST) includes Standard
+Descriptor 7.1 at Proficient level (the mandatory level required for ongoing teacher
+registration in Australia). The Descriptor reads ‘Meet code of ethics and conduct
+established by regulatory authorities, systems and schools’ (Australian Institute for
+Teaching and School Leadership [AITSL], 2011, p. 22). 7.2 Proficient states ‘Under-
+stand the implications of and comply with relevant legislative, administrative, organi-
+sational and professional requirements, policies and processes’ (AITSL, 2011, p. 22).
+When written, it was likely envisaged that Standard descriptors would be used in posi-
+tive ways to uphold the profession of teaching, with little consideration given to the
+ways they could be applied industrially to a teacher’s employment and/or registration.
+The sweeping breadth of the statements, purposefully vague, mean that employers
+and teacher registration bodies could write codes of conduct that include ‘no talking’
+provisions, in practice only applied if the body took offence to what the teacher said.
+    An example is the Australian Capital Territory’s Teacher Quality Institute’s (ACT
+TQI) Code of Professional Practice and Conduct, which includes the three elements
+of ‘integrity – personal and professional integrity’, ‘respect – respect for others’ and
+‘responsibility – acceptance of responsibility for our contribution to the professional
+and through it to the community’ (TQI, n.d.). Under integrity, the TQI expands to say,
+‘We demonstrate integrity by…maintaining standards of professional and personal
+conduct consistent with community expectations and complying with this Code and
+other professional codes’ and under responsibility it nebulously states, ‘We demon-
+strate responsibility by…behaving at all times lawfully, courteously and in ways that
+enhance the standing of the teaching profession’. The vagueness of the statements is
+where the danger lies—it seems like this should mean that teachers conduct them-
+selves accordingly while on duty as teachers, but it implies that if teachers have
+a professional qualm with a mandated thing, for example, the implementation of
+NAPLAN standardised testing, then that might be considered as contrary to ‘commu-
+nity expectations’ or ‘the standing of the teaching profession’. If a teacher expresses
+their discomfort with NAPLAN, to continue the example, in the manner of an offhand,
+exasperated foul language Tweet, is this ‘courteous’ behaviour and is the idea of a
+teacher swearing ‘consistent with community expectations’? Similarly, does a teacher
+who publicly expresses frustration with the discrepancies between state/territory and
+federal policies within the National Disability Insurance Scheme (NDIS) breach the
+Standards, or does one who questions the efficacy of online schooling for additional
+needs students during COVID-19 lockdowns bring the professional into disrepute?
+    Teachers are in a tough spot—do they continue to practice their duty of care to
+children, explore new ideas in education theory and practice and challenge dominant
+discourse in education policy and implementation, or do they do what their employer
+tells them? For if a teacher is let go due to a breach of the Standards, the employer
+must tell the teacher registration body, which will make a note on their professional
+file and may even suspend/revoke their registration for a period of time, particularly
+if a court case has proven that a teacher broke a code of conduct, contract or law as
+in the case of the Border Force Act.
+    What is the tenor, then, of teacher voice? If so restricted by laws, codes of conduct
+and concerns about future employability, how can a union ask its members to speak
+
+[p. 148]
+
+148                                                                         A. Cotton
+
+out about practice, policy and theory? What were the ways in which we could safely
+elicit and collect their true, practice informed ideas and thoughts, and what was the
+union’s role in protecting the member, collating those thoughts and representing
+them? Simultaneously, how could we find and locate unique voices who were repre-
+sentative of diverse communities and offer them training and opportunities to speak
+as themselves publicly? For while we were aware that at times the union would need
+to speak on behalf of the teacher members on controversial topics which could affect
+their employment/future employability, there were ‘safe’ topics to which teachers
+could comfortably speak which their employers would be pleased.
+
+
+
+4 Creating Teacher Voice and Agency
+
+It is a complex time for teacher voice and agency worldwide. One of the few profes-
+sions that is traditionally well unionised, it has often sat uncomfortably between a
+trade and profession in the way governments, the media and the public has talked
+about it and not to it (Frostenson, 2015). In some countries, teacher unionism is
+holding strong and is often one of the few union movements to be retaining or growing
+membership, and in other countries unionism is facing increasingly restrictive oper-
+ating modes and even lack the right to collective bargaining (e.g. South Carolina
+and North Carolina in the United States). The question as to whether teachers even
+have workers’ rights has an impact on the confidence they have to speak further.
+Bottery and Wright (2000) suggest that ‘teachers need to feel that they are part of
+an empowering professionalism, in which their work has an effect on the abilities
+of students, and where they play a valuable role in shaping the direction of future
+society’. This idea was important to the IEU as it developed its approach—how can
+we make teachers feel valued, and that they have an effect?
+    The answer we reached across all these challenges was to redesign the IEU’s
+professional development programme. The wording of ‘professional development’
+was purposefully selected to sound innocuous, non-challenging and almost cheerfully
+helpful—for what employer or registration body could object to opportunities for
+teachers to meet up and talk about professional practice? At its core, the programme
+would be faithfully that—a well-crafted professional development programme which
+would give all participants a chance to learn something new, consider its applica-
+bility to their students in their context and prompt reflection on their practice and
+what changes they could make to it. Altruistically, the programme would do that
+for all participants—it was the primary objective. A secondary objective, however,
+was to find likely voices from within the membership through this new pathway of
+interaction with the union. We were specifically looking for voices that had not been
+heard before, ones from minority communities, and from diverse genders and ages.
+    The IEU committed to a period of experimentation with its professional develop-
+ment (PD) programme. Into the ongoing programme Dr Keith Heggart, Marie-Claude
+Guilbault and I would insert specifically crafted member engagement opportunities.
+The four programmes were TeachMeets, a Young Members Initiative, Education
+
+[p. 149]
+
+Finding Teachers’ Voices                                                          149
+
+Debates and the Book Club. Each was calibrated in a slightly different way to seek
+particular groups of members, and each brought its own challenges and different
+successes. Importantly, we were prepared to fail in any or all these programmes,
+but we were committed to attempting multiple events within each category, working
+specifically to fix implementation problems with the hopes of increasing rates of
+success over time. We were cognisant that there was a significant culture build
+involved in this work too, as we were seeking not only to implement four different
+types of PD, but to engage quiet members and meaningfully sustain their engagement
+with a union from which they were used to receiving information, not inputting into
+it.
+    The work described was planned in 2018 and took place largely within 2019. It
+would prove to be one of the most challenging, exciting and productive periods of
+activity. The remainder of the chapter will be part narrative and part analysis of the
+strategies we tried, often without research references as we were truly experimenting
+to see what might work, what could be engaging and what results were produced.
+The way we changed event structures between instances of implementation meant
+we weren’t truly collecting data that could be analysed rigorously (our intention was
+not to invite academic analysis but to encourage a cultural change), but the results
+achieved were interesting and encouraging.
+
+
+
+5 IEU’s 2019 Professional Development Programme
+
+In this section, I will outline the four experimental programmes (TeachMeets, a
+Young Members Initiative, Education Debates and the Book Club) run alongside
+the IEU’s usual professional development programme, which had been in existence
+since 2010. In 2018, the programme consisted of roughly two online events a school
+week held via Adobe Connect where up to 100 participants from around New South
+Wales and the Australian Capital Territory met to hear from experts, text chat to each
+other and answer questions/offer ideas for particularly teaching strategies/policy
+implementation ideas. At times, NSW/ACT members were joined by members in
+affiliate unions from South Australia, Western Australia, Victoria, Tasmania and
+Queensland.
+    By 2019, the membership of NSW/ACT, as well as guests from other states in
+Australia, were used to the online format the IEU had crafted of using an online
+host to introduce and provide hospitality to the members, plus a topic speaker who
+would present the content, with ongoing chat and activities happening on screen
+simultaneously to keep the engagement of participants high. Etiquette and technical
+difficulties were rarely a problem as the membership was well used to the rhythm
+of sessions and the technologies involved. This is an important consideration, as
+we did not take the membership from zero skills/engagement to seeking their voice
+in one step—the preparatory work had been done between 2016 and 2018 (most
+intensely in the last year). In a COVID-19 world where we are now well used to
+online meeting technologies, the process of onboarding members to a programme
+
+[p. 150]
+
+150                                                                          A. Cotton
+
+and etiquette structure may seem trivial, but it was a process of many years’ hard,
+thoughtful and purposeful work for the IEU to take its membership from zero online
+engagement to enthusiastic chattiness between members and the union.
+   In selecting union members who would be involved in the activities below, we were
+mindful to actively seek marginalised voices of peoples of colour, diverse genders and
+sexualities, multiple religious groups, peoples with additional needs (who may not be
+able to attend in person events), those with family care responsibilities (who may be
+caring for someone and participating simultaneously) and the geographically isolated
+(including rural and regional members in ACT and NSW but also those isolated within
+Sydney’s vast and difficult to commute metropolis). In providing opportunities for
+development of voice, we wanted to be sure that we weren’t amplifying only one
+segment of society or perpetuating an existing cultural barrier.
+   To find these diverse voices, we used different approaches specific to each
+programme.
+
+
+
+5.1 Programme 1—TeachMeets
+
+The IEU TeachMeets structure was based on innovative professional learning design
+by several Australian-based teachers including Matthew Esterman and Simon Harper,
+and based on a Scottish idea for informal, quick professional discussion between
+teachers (TeachMeet NSW, n.d.).
+    The general structure of an IEU TeachMeet is that a topic for discussion is adver-
+tised and speakers will volunteer to speak for a 7 minute period. The IEU would
+work with the presenters beforehand as they developed their presentation, including
+assisting with feedback as to structure and PowerPoint (if used). A practice session
+with each presenter was organised, for twin reasons—to ensure there were no tech-
+nical problems preventing their presentation going ahead on the night, but also to
+coach the presenter on their pacing, technique and build their confidence. This gentle
+coaching was an integral part of building their voice, as often the members were first
+time presenters in any public forum.
+    On the night of the event, the evening was introduced by the host who would act
+as master of ceremony (MC) thereafter. Four presentations by members would occur,
+followed by a panel session with the four members and the MC where participants
+would ask questions and the panellists would answer questions. The event was hosted
+in a manner that left no volunteer presenter hanging on a difficult question, although
+they were given a chance to answer them. The importance was placed on collegial,
+positive engagement strategies that would build a presenter’s confidence ensuring
+that it was a beneficial experience for them, the participants and for the growth of
+knowledge between all.
+    While the presenters engaged in the two-fold process of engaging the members
+(i.e. presenting to them and then answering their questions), IEU staff were looking
+for specific characters within the presenters—experience informed teaching strate-
+gies, the ability to communicate these in an engaging and warm manner, the narrative
+
+[p. 151]
+
+Finding Teachers’ Voices                                                            151
+
+ability to take participants on a clear and useful learning journey, and the ability to
+answer questions well and with inclusive language. Importantly, we were also looking
+for the way they engaged with other voices—that is, were they respectful, considerate
+and allowing diverse speakers their time?
+    The first TeachMeet we ran was a starting point, and we had to, admittedly, tap a
+few members on the shoulder to ask them to present. However, at the end of this first
+session we advertised the second and encouraged people in the moment to volunteer
+by either staying back online or emailing an IEU organiser directly. We followed this
+with social media posts on Facebook and Twitter, and two emails out to all previous
+participants in IEU PD. It worked—we had volunteers immediately, drawn in by the
+friendly atmosphere and the clarity of what was expected of them.
+    When we had more volunteer names, we were careful to choose people from
+diverse backgrounds, which we defined in this case as teaching at schools/early
+childhood centres beyond the Catholic system. We purposefully looked at age groups
+to ensure there was a spectrum being represented, rather than the usual 50-year-old
+plus group that typically volunteered for IEU events. Geographical placement of
+speakers was considered, with an attempt to even up representation from both regional
+areas and metropolitan. Finally, we considered their submission paragraphs as to
+the topics they wanted to address at the TeachMeet, looking to specifically include
+marginalised student groups, unusual teaching strategies/policy implementation and
+challenging behaviour topics. Of course, no action was taken to exclude teachers from
+our most prolific area of volunteers (male, Catholic systemic high school teachers),
+but concerted effort was taken to include those from outside that demographic.
+    The following TeachMeets began to showcase members that the IEU had not
+heard from much. These were the passive members, the silent ones who supported
+the union but often did not engage in its discussions. The faces and voices on screen
+grew more diverse with each subsequent event, and members would say that they
+volunteered because they had a friend who had done it and found it to be a positive
+experience, or because, importantly, they saw someone that looked like them on
+screen and thought that the union was receptive to their voice too. In short: if you
+make the space for more voices and actively seek to support them in speaking, they
+will come, and it won’t take long.
+    We encouraged members to join specific Facebook groups of interest where they
+could continue the conversation between like-minded members. The team started a
+spreadsheet where we noted the speakers and their topics of interest. When oppor-
+tunities arose such as the need for a writer in a publication (either an internal IEU
+publication or with an external journalist), the team nominated speakers from within
+the group we were coaching. Publications by lines and photographs began to look a
+little more diverse, younger and evenly spread across the genders.
+    In this way, we took a series of professional development events and used them to
+find, coach and encourage members to gain, hone and speak their voices in increas-
+ingly more public arenas. The added benefit was that it was always enjoyable—for
+the members and staff alike. These were easily replicable, a little labour intensive but
+thoroughly motivating and substantially result worthy events that lead to immediate
+
+[p. 152]
+
+152                                                                            A. Cotton
+
+voice growth. It was also a reminder to the membership that the union is a collec-
+tive voice that supports and grows all members, and that the union was receptive to
+hearing from all.
+
+
+
+5.2 Programme 2—Young Members Initiative
+
+The Young Members Initiative was a small, targeted programme operated on an
+invitation basis. The IEU team would identify a member under 40 years of age who
+had impressed them with their knowledge, ideas, courage or collective spirit and
+thinking. They need not have done anything in particular to gain an invitation—this
+was a place for people who may have had only one interaction with the union so
+far but had said/done something that indicated they would have capacity as future
+leaders. This statement is nebulous—as a writer I acknowledge that—but it truly
+might have been something as simple as the member saying, ‘I saw XYZ happen
+and it wasn’t right – no one should be treated that way’. This sort of sentiment was
+enough to see a potential union activist, and the act of talking to the union at all was
+considered their first exercise of voice.
+   The Initiative ran from a closed and private Facebook group. Upon selection,
+members were emailed/called and asked if they want to join, and upon deciding to,
+they were added to the Facebook group. They were introduced to others in there,
+who would welcome them and begin chatting.
+   The purpose of the group was to build the skills of the age group to engage in
+policy discussions at state and federal levels (Ellison et al., 2018). The IEU was
+aware of its ageing demographic and its need to build younger members’ capacity to
+read, understand and respond to policy. The need was specific—the IEU needed to
+ensure that its future leaders were informed and experienced policy negotiators.
+   The programme started simply—the members of the Initiative would have access
+to a series of specific professional development events regarding education policy
+response writing. These were free and offered synchronously online. Before the
+session the participants received a copy of a draft policy document the state or federal
+government had produced, or one of their agencies, e.g. NSW Education Standards
+Authority (NESA) or AITSL. They would also be provided with the old policy the
+new draft sought to replace. An email would explain the background, the reason the
+government/agency sought changes and gave a list of specific things to look at within
+the document. On the night of the PD, the presenter was an IEU policy expert (quite
+often me) who would speak to the policy, the changes and then ask the participants
+what they thought.
+   The benefits were two-fold—as the person who would write the draft response
+for the IEU, I was hearing directly from the voices of the teachers the policy would
+impact for the majority of their careers. It gave me a chance to understand their
+varying contexts, and to ask questions to which they knew the answers about prac-
+tice and implementation, rather than me writing from a series of suppositions on
+teachers’ behalf (informed suppositions, yes, but it could not be escaped that I was
+
+[p. 153]
+
+Finding Teachers’ Voices                                                           153
+
+not currently a practising teacher). The other benefits were for the participants. They
+practiced using policy words precisely, with gentle redirections and corrections from
+an experienced policy person when their phrasing or words weren’t specific or accu-
+rate enough. They were also able to test ideas with a policy person, who could say
+why or why not the ideas would work, talking to other policies and legislation, or
+just from a larger viewpoint that saw implications across school systems beyond a
+members’ specific school context. They benefited from the policy person’s experi-
+ence and precision of language and thought, and the policy person was challenged in
+their thinking and forced to justify or even change positions when confronted with
+fresh ideas.
+    The group’s efforts led to seven responses to government agency policy drafts.
+Several members tried writing paragraphs for the submissions which were work-
+shopped with feedback from the policy person and then included in the union’s
+official response. They were practising important written skills in a disciplinary
+language not required in their jobs in schools. Their voices, unique and context
+driven, were being honed into clear, unapologetic, unrelenting advocates for their
+profession, professional needs and professional stances.
+    In addition to this, members were offered the opportunity to observe union branch
+and council events, so that they could see the way unions were run. As democratic
+structures, unions have visible processes for elections and clear constitutions for how
+things are run, but often these aren’t made clear to younger generation members. It is
+mystifying to them, obscured by tradition and the feeling that the people who go to
+union events have known each other for thirty plus years, which is many more years
+than most young members have been alive. The purpose of opening the events to
+observation by the younger members was simply show them that it was a room full of
+people thinking about issues upon which young people also had valid viewpoints, and
+to expose them to the procedures, ceremonial language and diplomacy of councillors
+and branch representatives of the union.
+    Following this, several nominated for and succeeded in becoming branch repre-
+sentatives, some moving on to become councillors. Four nominated for executive
+council positions and three succeeded. The voice of the structures that ran the union
+were now including a younger demographic than before, and, importantly, the three
+that succeeded were women. The ratio of men to women at the top end of the union
+shifted to look more like the ratio of gender in general membership. Voices were
+being represented.
+
+
+
+5.3 Programme 3—Education Debates
+
+The education debates were designed to be events that showcased a teacher’s voice
+and practice in contrast to an academic’s research. The topics might be on issues of
+practice or about the philosophies behind teaching itself. Through trial and error, it
+was decided that the term ‘debate’ wasn’t conducive as often the teacher practitioner
+and researcher weren’t in opposition regarding theory or practice but simply delighted
+
+[p. 154]
+
+154                                                                          A. Cotton
+
+to have a conversation about what each was doing. A new name, however, wasn’t
+allocated because the programme ended due to a staffing cut, a regrettable loss as it
+had been extremely effective.
+   An individual event was run in person and online simultaneously, in effect live
+streamed to an online audience similar to the Australian Broadcasting Corporation’s
+(ABC) Q&A. A host introduced the topic and the speakers, and they would each be
+given time to introduce their topics, time to respond to what each other presented,
+and then it was over to the audience for questions from both in the room and online.
+   From the audience, the IEU identified future speakers in the debates, but also for
+TeachMeets, the Young Members’ Initiative and the Book Club. The interesting thing
+was, however, is that the debates more than any other PD event drew an entirely new
+segment of the union membership in to the union building for the very first time.
+Among the practising teachers were bureaucrats, policy officers and executive from
+regional school offices and NESA. There was also a surprise group of attendees—
+teachers from the quiet union schools, the schools whose membership was smaller
+because their conditions were largely amply rewarded and weren’t typically hot spots
+of union activism or dispute. A new voice was emerging through these events—
+teacher members in unusual positions, different from the usual vocal demographic
+in a way that surprised our team. And while it might not have been a sought-after
+result, it was a deeply appreciated one because this was the first time many of these
+members had spoken to the union as well, and their voices were also important to
+the IEU.
+
+
+
+5.4 Programme 4—Book Clubs
+
+The book club was probably the easiest of the programmes to run due to the
+sheer enthusiasm that members had for it. They were excited about the idea of
+independently reading academic texts on teaching and getting together to discuss it.
+    The book club started with one event where we hosted a chat with an author
+regarding their text. Although the event went well, the team re-wrote the structure of
+the book club afterwards as we thought it could be more effective than it had been
+as a pure ‘meet the author’ event.
+    The second iteration involved a meet the author online event at the beginning of a
+school term. This was where the book was introduced, the author talked about their
+reasonings for writing it, and then we called for volunteers to read the book and come
+back for a second online meeting in the last week of term to talk about what they
+thought about the ideas/techniques presented within it.
+    Enthusiasm for the book club multiplied. The IEU bought five copies of each
+book and distributed it to volunteers who agreed to speak at a second event about the
+book for five minutes about how the text impacted (or didn’t!) their practice. They
+could use a PowerPoint to present if they wanted, a bit like the TeachMeet. They
+would then join a panel where they helped answer participants’ reactions/questions
+in the chat window. Typically, we’d lose one or two presenters over the term, but the
+
+[p. 155]
+
+Finding Teachers’ Voices                                                             155
+
+second book club meeting ran well enough with three points of view on the text (plus
+participants).
+    The effect the book club had on the morale of the participating membership was
+uplifting. Whether it was the unthreatening nature of the terminology of a ‘book club’,
+the shared joy in reading and discussion, or just the sense that this was a place for
+colleagues who were friendly rather than a serious union professional development
+event is unknown to me and wasn’t surveyed at the time, but it seemed that these
+events were just seen as more accessible. Members who didn’t feel confident enough
+that their voice was ‘good enough’ for a TeachMeet or Education Debate, did feel that
+they could contribute to reading a book and chatting about it in relation to themselves.
+This, then, was where we found another group of voices—the shy professionals who
+didn’t see themselves (yet) as the union did, that is as valuable, reflective and welcome
+contributors to the collective voice of the union. The book club’s job, therefore, with
+its affable and developmental host Dr Keith Heggart found and nourished a whole
+other grouping of voices. From these, we built them either as reviewers of books
+for the union’s publications, future book club presenters, TeachMeet presenters,
+Education debaters or even Young Members Initiative members.
+
+
+
+6 What We Learned About Creating Space for Teacher
+  Voice
+
+Through trial and error, a spirit of experimentation and a willingness to simply try,
+our team discovered many things, most of which were positive.
+• That creating opportunities for voice development needs strategic planning and
+  mindful implementation. Our team, although small, were extremely experienced
+  event coordinators, hosts and technicians across multiple media, programmes
+  and instruments. We had an effective and tight project management system that
+  allowed for few mistakes and errors. All of us could operate well across camera,
+  lighting, sound and live streaming technology. Each event required three of us
+  being completely focused and able to take over at a moment’s notice, which
+  happened on occasion due to medical emergencies or presenters not showing up
+  on time. Without these rounded, well-honed skills, as well as the team’s capacity
+  to operate without ego tripping each other up, the members would not have expe-
+  rienced a seamless series of events that left them feeling like there was space for
+  their voices, and that everyone running the event was calm enough to hear them.
+• These opportunities to elicit voice need not be cost prohibitive nor elaborate. Once
+  the technology is bought/subscribed to, these events don’t have massive overheads
+  apart from a commitment to staffing them with experts.
+• It is the responsibility of the organiser of an event to seek and encourage diverse
+  voices, and to balance programmes so that they are inclusive of a range of speakers
+  and don’t prioritise one group or message over another.
+
+[p. 156]
+
+156                                                                                   A. Cotton
+
+• If you give teachers the opportunity to speak, they will take it. Although shy at
+  first, if the experience is fun, supportive and inclusive, more will volunteer the
+  second time. A single event should not be indicative of success or failure, and
+  instead organisers must hold steady through a series of events until a culture of
+  safety is built, encouraging others to volunteer their voices.
+• Professional development can be used to interest teachers, and to bring them to
+  the conversation, and within those experiences you can identify dialogues they
+  are having, voices that are speaking up to represent a group’s point of view and
+  identify potential activists.
+• Once engaged, teachers will rapidly build their voices, and both seek and take
+  opportunities to express them in the wider public sphere.
+• If empowered by knowledge of how policy documents are negotiated and written,
+  teachers will use their voices to lobby government bodies for change. They just
+  need to know the format so that they can contribute in a meaningful manner and
+  with confidence that their voice is useful, productive and taken seriously.
+• If empowered, teachers will stand for election in key representative bodies,
+  become the voice of many of their colleagues and be change makers.
+
+
+7 Conclusion
+
+My final thought is about the challenges our team faced within the IEU to this
+programme. Resistance to new voices comes mostly from the established voices in
+the space. Unfortunately, most of the scepticism and negative reactions to the four
+programmes above came from union employees and already elected members. It
+wasn’t most of the employees or the elected, but it was noticeable that the resistance
+came from this area. With hindsight, it’s not surprising that the people who would be
+disquieted by new voices arising would be those that are already in power. It might
+have felt like a criticism of their efforts, or perhaps that their voices were being
+superseded by others.
+   My personal view is that when one looks to create opportunity for diverse, under-
+represented groups to gain power, one must share power for others to have it, which
+is an uncomfortable feeling if one has always been in power. An alternative way
+to express this is that if you want to hear voices from diverse communities, from
+teachers who are practising, then one must be quiet long enough to listen, and to
+remain quiet while they explain it again and exercise their new power. Voice isn’t
+just about speaking; it is about knowing how to respectfully listen.
+
+
+
+References
+
+Albeck-Ripka, L. (2018, October 18). In some Australian schools, teachers can be fired for being
+  gay. The New York Times. https://www.nytimes.com/2018/10/18/world/australia/gay-schools-tea
+  chers-religion.html
+
+[p. 157]
+
+Finding Teachers’ Voices                                                                         157
+
+Anyon, J. (2014). Radical possibilities: Public policy, urban education, and a new social
+  movement (2nd ed.). Routledge.
+Aronson, B., Anderson, A. B., Ellison, S., Barczak, K., & Bennett-Kinne, A. (2021). “The last
+  refuge of the incompetent”: Urban teacher perceptions of their positions in public discourse.
+  Educational Studies (Ames), 57(1), 21–36. https://doi.org/10.1080/00131946.2020.1863804
+Australian Institute for Teaching and School Leadership. (2011). Australian professional standards
+  for teachers. AITSL.
+Bailey, L. E., & Graves, K. (2016). Gender and education. Review of Research in Education, 40(1),
+  682–722. https://doi.org/10.3102/0091732X16680193
+Bottery, M., & Wright, N. (2000). Teachers and the state: Towards a directed profession. Routledge.
+  https://doi.org/10.4324/9780203461372
+Comcare v Michaela Banerji (2018) HCA 23.
+Ellison, S., Anderson, A. B., Aronson, B., & Clausen, C. (2018). From objects to subjects: Repo-
+  sitioning teachers as policy actors doing policy work. Teaching and Teacher Education, 74,
+  157–169. https://doi.org/10.1016/j.tate.2018.05.001
+Farrell, P., Evershed, N., & Davidson, H. (2016, August 11). The Nauru files: Cache of
+  2,000 leaked reports reveal scale of abuse of children in Australian offshore detention.
+  The Guardian. https://www.theguardian.com/australia-news/2016/aug/10/the-nauru-files-2000-
+  leaked-reports-reveal-scale-of-abuse-of-children-in-australian-offshore-detention
+Farrell, P., & Wall, J. (2016, August 11). Nauru teachers speak out for children: ‘We don’t have to
+  torture them’. The Guardian. https://www.theguardian.com/news/2016/aug/11/nauru-teachers-
+  speak-out-for-children-we-dont-have-to-torture-them
+Frostenson, M. (2015). Three forms of professional autonomy: De-professionalisation of teachers
+  in a new light. Nordic Journal of Studies in Educational Policy, 2015(2), 28464. https://doi.org/
+  10.3402/nstep.v1.28464
+Galman, S. C., & Mallozzi, C. A. (2012). She’s not there: Women and gender as disappearing
+  foci in U.S. research on the elementary school teacher, 1995–present. Review of Educational
+  Research, 82(3), 243–295. https://doi.org/10.3102/0034654312453343
+Hall, B. (2016, October 20). ‘A huge win for doctors’: Turnbull government backs down on gag
+  laws for doctors on Nauru and Manus. The Sydney Morning Herald. https://www.smh.com.au/
+  politics/federal/a-huge-win-for-doctors-turnbull-government-backs-down-on-gag-laws-for-doc
+  tors-on-nauru-and-manus-20161020-gs6ecs.html
+High Court of Australia. (2019). Judgement summary Comcare v Michaela Banerji. HCA 23. https://
+  cdn.hcourt.gov.au/assets/publications/judgment-summaries/2019/hca-23-2019-08-07.pdf
+Karp, P. (2018, January 7). Labor has ‘no plans’ to change law allowing religious schools to fire gay
+  teachers. The Guardian. https://www.theguardian.com/australia-news/2018/jan/07/labor-has-no-
+  plans-to-change-law-allowing-religious-schools-to-fire-gay-teachers
+Ladson-Billings, G. (2014). Race, research, and urban education. In H. R. Milner IV & K. Lomotey
+  (Eds.), Handbook of urban education (pp. 433–450). Routledge.
+New South Wales. (2004, June 29). Institute of Teachers Bill Second Reading. Legislative Council,
+  10416
+Teacher Quality Institute. (n.d.). TQI code of professional practice and conduct. https://www.tqi.
+  act.edu.au/professional-standards/code-of-conduct#:~:text=The%20purpose%20of%20this%
+  20Code,confidence%20in%20the%20teaching%20profession.
+TeachMeet NSW. (n.d.). A little about TeachMeet. https://www.teachmeetnsw.net/about-us.html
+Vincent, M., & Kewley, L. (2021, April 8). Karen Pack was praised as an ‘excellent’ educator,
+  but she says she was sacked by her employer Morling College for being gay—But the college
+  disputes this. ABC News. https://www.abc.net.au/news/2021-04-08/openly-gay-teacher-karen-
+  pack-sacked-morling-college-email/100055422
+
+[p. 158]
+
+158                                                                                    A. Cotton
+
+Amy Cotton is a learning designer currently working with a university to redesign its courses
+to become rich online experiences, with a focus on the needs of graduate research students and
+Ph.D. candidates in remote settings. She currently sits on the University of Melbourne’s Children
+and Disasters Advisory Committee.
+    Previously, Amy was a Policy Officer for the Independent Education Union of Australia
+and the NSW Institute of Teachers. Her role encompassed policy negotiation, campaigning and
+responses, with a focus on advocating for teachers’ rights, professional respect and recogni-
+tion and better conditions. She also led the design and delivery of a professional development
+programme across four states to more than 50, 000 teachers. Amy is a former high school teacher,
+having worked in government and non-government schools and was a director of the NSW English
+Teachers Association.
+    In 2016, Amy was awarded the NSW Leadership Award by the Australian Council for
+Education Leaders and the Outstanding Professional Service Award by the Professional Teachers
+Council NSW.

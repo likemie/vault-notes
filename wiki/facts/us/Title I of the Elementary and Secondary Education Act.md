@@ -55,9 +55,9 @@ related_arguments:
   - "[[Argument_Slavin_2019_EducPsychol]]"
   - "[[Argument_Gorard_2020_ROE]]"
 confidence: high
-status: stable
+status: active
 created: 2026-09-17
-updated: 2026-11-14
+updated: 2026-12-07
 ---
 
 ---
@@ -65,8 +65,8 @@ updated: 2026-11-14
 > [!policy-context] 政策背景
 > - **发布时间 / 发布主体** 1965 年由林登·约翰逊（Lyndon B. Johnson）总统签署《[[Elementary and Secondary Education Act of 1965\|初等与中等教育法]]（Elementary and Secondary Education Act of 1965, ESEA）》设立，后续历经 2001 年《[[No Child Left Behind Act 2001\|不让一个孩子掉队法案]]（No Child Left Behind Act, NCLB）》与 2015 年《[[Every Student Succeeds Act\|每一个学生成功法]]（Every Student Succeeds Act, ESSA）》再授权，由[[United States Department of Education|美国联邦教育部]]（U.S. Department of Education）主导实施。[[Argument_Ginsberg_2024_EducPolicy\|(Ginsberg et al., 2024, p. 162)]]
 > - **适用地区 / 对象** 全美各州教育厅（State Educational Agency, SEA）、地方教育机构（Local Educational Agency, LEA）及贫困生比例较高的公立中小学校与低收入家庭学龄儿童。
-> - **问题背景** 作为向贫困宣战（War on Poverty）的[[CORE Education|核心教育]]支柱，政策旨在通过联邦补充性转移支付，打破贫困与低[[Academic Achievement\|学业成就]]之间的代际循环，弥合处境不利儿童与同龄人之间的教育机会与学业鸿沟。[[Argument_Ginsberg_2024_EducPolicy\|(Ginsberg et al., 2024, pp. 164–165)]]
-> - **制度位置** 属于美国联邦基础教育资助体量最大的专项拨款（[[Categorical Funding]]），年度资助规模达 140 亿至 165 亿美元以上，是联邦教育政策介入地方学区办学行为最核心的财政杠杆。[[Argument_Ginsberg_2024_EducPolicy\|(Ginsberg et al., 2024, pp. 162, 164)]]
+> - **问题背景** 作为向贫困宣战（War on Poverty）的核心教育支柱，政策旨在通过联邦补充性转移支付，打破贫困与低[[Academic Achievement|学业成就]]之间的代际循环，弥合处境不利儿童与同龄人之间的教育机会与学业鸿沟。[[Argument_Ginsberg_2024_EducPolicy|(Ginsberg et al., 2024, pp. 164–165)]]
+> - **制度位置** Title I 是美国联邦基础教育中规模最大的专项拨款（[[Categorical Funding]]）。全国支出从 2010 年的 145 亿美元增至 2019 年的 159 亿美元，2021 财年拨款为 165 亿美元。ESSA 强调将 Title I 资金用于有证据支持的教育活动。[[Argument_Ginsberg_2024_EducPolicy\|(Ginsberg et al., 2024, pp. 162–164)]]
 
 ---
 
@@ -90,7 +90,7 @@ updated: 2026-11-14
 > - 1965 年 约翰逊总统签署《[[Elementary and Secondary Education Act of 1965\|初等与中等教育法]]》，正式设立 Title I 专项补偿拨款。
 > - 2001 年 布什总统签署《[[No Child Left Behind Act 2001\|不让一个孩子掉队法案]]》（NCLB），强化以标准化测验与[[Adequate Yearly Progress|适度年度进展]]（Adequate Yearly Progress, AYP）为导向的惩罚性行政问责。
 > - 2015 年 奥巴马总统签署《[[Every Student Succeeds Act\|每一个学生成功法]]》（ESSA），废除惩罚性问责，首次确立四级法定[[Evidence Standards\|证据标准]]（Tier 1–4），并将 Title I 学校改进专项拨款与循证实践采纳刚性绑定。[[Argument_Ginsberg_2024_EducPolicy\|(Ginsberg et al., 2024, p. 162)]]
-> - 2017 年 2017–2018 学年全[[Philosophical Aesthetics|美学]]区开始正式执行 ESSA 证据要求。[[Argument_Ginsberg_2024_EducPolicy\|(Ginsberg et al., 2024, p. 175)]]
+> - 2017 年 2017–2018 学年全美学区开始正式执行 ESSA 证据要求。[[Argument_Ginsberg_2024_EducPolicy|(Ginsberg et al., 2024, p. 175)]]
 
 ---
 
@@ -159,13 +159,13 @@ updated: 2026-11-14
 >
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
-> | [[Every Student Succeeds Act]] | 授权母法 | 2015 年再授权法案，确立四级[[Evidence Standards\|证据标准]]并与 Title I 学校改进资金硬性绑定 |
-> | [[No Child Left Behind Act 2001]] | 前身法案 | 2001 年再授权法案，确立[[Adequate Yearly Progress\|适度年度进展]]（AYP）与惩罚性行政问责 |
-> | [[Categorical Funding]] | 财政属性 | 联邦针对贫困弱势学生群体设立的体量最大的专项转移支付 |
-> | [[Evidence Standards]] | 规约标准 | ESSA 框架下规范 Title I 资金采纳项目的因果证据层级与质量门槛 |
-> | [[Evidence-Based Education]] | 改革[[Paradigm\|范式]] | 推动公共教育财政从行政惯性向实证因果成效驱动转型的核心理念 |
-> | [[What Works Clearinghouse]] | 官方清算所 | 美国教育部下属评估与认证符合法定证据标准干预的权威官方平台 |
-> | [[Evidence for ESSA]] | 评审门户 | 约翰斯·霍普金斯大学建立的专为 Title I 学校改进方案提供证据评级的非营利门户 |
+> | [[Categorical Funding]] | 概念 | 联邦针对贫困弱势学生群体设立的体量最大的专项转移支付。 |
+> | [[Evidence Standards]] | 概念 | ESSA 框架下规范 Title I 资金采纳项目的因果证据层级与质量门槛。 |
+> | [[Evidence-Based Education]] | 概念 | 推动公共教育财政从行政惯性向实证因果成效驱动转型的核心理念。 |
+> | [[Every Student Succeeds Act]] | 政策 | 2015 年再授权法案，确立四级[[Evidence Standards\|证据标准]]并与 Title I 学校改进资金硬性绑定。 |
+> | [[No Child Left Behind Act 2001]] | 政策 | 2001 年再授权法案，确立[[Adequate Yearly Progress\|适度年度进展]]（AYP）与惩罚性行政问责。 |
+> | [[What Works Clearinghouse]] | 机构 | 美国教育部下属评估与认证符合法定证据标准干预的官方平台。 |
+> | [[Evidence for ESSA]] | 机构 | 约翰斯·霍普金斯大学建立的专为 Title I 学校改进方案提供证据评级的非营利门户。 |
 
 ---
 

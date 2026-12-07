@@ -1,0 +1,691 @@
+[p. 159]
+
+Raising Teachers’ Voices: How Teacher
+Unions Build Grassroots Intellectualism
+to Resist Neoliberal Education Reform
+
+Mihajla Gavin
+
+
+
+
+Abstract Neoliberal policy agendas in education have threatened to undermine the
+democratic foundations of public schooling and weaken education unions as the
+democratic organisations representing teachers’ collective interests. While schol-
+arship is growing around understanding the implications of neoliberal reform on
+teachers’ work and pedagogy, surprisingly little attention has been afforded to under-
+standing how teacher unions globally may influence, and potentially resist, neoliberal
+agendas. In a case study of union renewal, this chapter examines innovative strategies
+of internal revitalisation and organising deployed by the NSW Teachers’ Federa-
+tion—the teacher union in the Australian state with the largest teaching body—over
+recent decades to foster grassroots activism, engage a new generation of activist
+teachers and empower teachers to resist neoliberalism. In doing so, I examine how
+a democratically-led organisation has successfully fostered ‘grassroots intellectu-
+alism’ within its teacher-members through various renewal strategies to actively
+resist neoliberal ideas in education and inspire action towards a more democratic
+future.
+
+
+
+1 Introduction
+
+Over the last 40 years, school education at a global level has been transformed under
+the neoliberal, marketised agendas of successive governments. To address perceived
+decline in teaching quality and standards, education systems have been opened up to
+increased privatisation and marketisation. The imposition of externally-determined
+standards and shaping of pedagogy by education ‘experts’ serve to harness control
+over what teachers teach and how they carry out their work (Bascia & Stevenson,
+2017). Meanwhile the demands on teachers are increasing. Intensification of teachers’
+work under devolved and competitive models has resulted in burnout and unprece-
+dented levels of attrition from the teaching profession (Fitzgerald et al., 2019). At a
+system level, neoliberal hegemony has also undermined the democratic foundations
+
+M. Gavin (B)
+University of Technology Sydney, Ultimo, NSW, Australia
+e-mail: Mihajla.Gavin@uts.edu.au
+
+© The Author(s), under exclusive license to Springer Nature Singapore Pte Ltd. 2022   159
+K. Heggart and S. Kolber (eds.), Empowering Teachers and Democratising Schooling,
+https://doi.org/10.1007/978-981-19-4464-2_11
+
+[p. 160]
+
+160                                                                             M. Gavin
+
+of schooling, reducing education to an individualised product to be bought and sold,
+rather than conceptualised as a collective public good.
+    Discourse on education reform often overlooks the important role played by
+teacher unions in resisting neoliberal policy agendas to defend teachers’ interests
+and act as the collective voice of the teaching profession (Carter et al., 2010; Gavin,
+2019a). Despite working in a political and regulatory environment characterised by
+privatisation, New Public Management ideals, fiscally conservative governments,
+declining union legitimacy and restrictions on union activity, teacher unions have
+retained remarkably high levels of membership and strength (Carter et al., 2010;
+Kelly, 2015). Understanding how teacher unions have developed an activist, empow-
+ered membership and built a sense of ‘grassroots intellectualism’ is important as part
+of broader discourse around revitalising the declining labour movement (Murray,
+2017).
+    To better understand how teacher unions attempt to resist neoliberal ideas, this
+chapter examines the case of the NSW Teachers’ Federation (NSWTF)—the teacher
+union representing the largest teaching body in Australia’s most populous state, New
+South Wales (NSW)—which has retained membership above 80% since its founding
+over 100 years ago. Drawing on insights from a study of teacher union renewal
+covering a 35-year period, it examines innovative strategies of internal revitalisa-
+tion deployed by the union to articulate the collective voice of the teaching profes-
+sion within a neoliberal climate. In doing so, it examines how a democratically-led
+organisation has successfully built organisational capacity and empowered ‘grass-
+roots intellectuals’ (Gramsci, 1971) to actively resist neoliberal ideas in education
+that threaten education as a public good. Fuller coverage of the study findings are
+found in my unpublished doctoral thesis (Gavin, 2019a).
+    The first part of this chapter sets the context for examining teacher union responses
+to neoliberal agendas, then considers existing literature on teacher union renewal
+strategies. After detailing the methodology of the study, it presents data on the revi-
+talised recruitment and engagement strategies of the NSWTF over recent decades.
+It concludes with discussion of the success of these strategies for empowering
+teachers, building grassroots intellectualism and challenging the neoliberalisation
+of education.
+
+
+
+2 Teacher Unions Resisting Neoliberalism
+
+Public education systems globally are under attack, undermining the heart of educa-
+tion as a publicly-provided democratic service. Our fundamental sense of demo-
+cratic education has been problematised by the ‘neoliberalisation’ of education where
+policy agendas have reoriented the public understanding and purpose of free, demo-
+cratic and participatory education (Ball & Youdell, 2007; Reid, 2019). According to
+David Harvey, neoliberalism is
+
+[p. 161]
+
+Raising Teachers’ Voices: How Teacher Unions Build …                                             161
+
+   a theory of political economic practices that proposes that human well-being can best be
+   advanced by liberating individual entrepreneurial freedoms and skills within an institutional
+   framework characterised by strong private property rights, free markets, and free trade.
+   (2005, p. 2)
+
+    Neoliberal ideas first emerged in Australian education under the ‘New Right’
+agenda of the national Hawke Government, born out of the policy ideas of the conser-
+vative Thatcher government in England during the 1980s and 1990s (Wilkins et al.,
+2019). Despite an agenda to promote free markets, neoliberalism requires an activist
+state to sustain market practices. Governing technologies of New Public Management
+have created conditions for a marketised education system, evident in the setting of
+performance standards and benchmarks, development of new assessment and data
+systems, and the design of sophisticated evaluation regimes (Reid, 2019; Wilkins
+et al., 2019).
+    While education scholars have produced a wealth of the literature critiquing
+neoliberal policy over the last two decades, relatively little is known about how
+teacher unions have responded to neoliberalising forces that threaten to undermine the
+democratic purpose of education. Teacher unions are important civic and economic
+associations that articulate teachers’ collective and professional voice, safeguard
+teachers’ conditions of work, and work to actively challenge the neoliberalisa-
+tion of education (Hertel-Fernandez & Porter, 2020; Stevenson & Gilliland, 2015).
+Teacher unions are unique globally for having sustained high membership within a
+broadly declining labour movement.1 Across major Western capitalist economies,
+teachers remain one of the most organised professions (Kelly, 2015). The NSWTF, for
+example, has retained strong membership levels since its founding over 100 years ago,
+currently sitting at 82% or 55,000 members (NSWTF, 2017, p. 20). This compares
+to a current union membership rate Australia-wide of 14% (ABS, 2020).
+    While teacher unions have not necessarily experienced the same nature or scale
+of difficulties faced by unions in other sectors, they have not been immune to falling
+membership and member participation, with a concomitant impact on power and
+influence. In essence, teacher unions cannot afford to remain defensive in the face
+of neoliberal threats and must provide an inspiring vision that challenges the neolib-
+eralisation of education (Gavin, 2021; Stevenson & Gilliland, 2015). Policy and
+legislation, in Australia and worldwide, has attempted to weaken the influence of
+teacher unions. In NSW, legislation introduced a decade ago has capped increases in
+teachers’ salaries; capacity to initiate protected industrial action has been restricted;
+and presenting ‘work value’ cases in the industrial tribunal to demonstrate complexity
+of teachers’ work has been denied (Gavin, 2019b). In the USA, teacher unions have
+been consistently criticised for appearing to focus only on ‘bread-and-butter issues’
+for teachers and failing to address issues around educational quality (Moe, 2011).
+Some states have also outlawed collective bargaining for public sector employees.
+Where it is allowed, governors in these states seek to exclude bargaining over issues
+of working conditions, hours and layoff procedures (Sanes & Schmitt, 2014).
+
+1 Membership or density level is an insufficient, but widely used, indicator of trade union capacity
+
+or strength. It is also critical to consider member engagement and participation in union activities.
+
+[p. 162]
+
+162                                                                             M. Gavin
+
+3 Union Renewal Strategies
+
+In the light of these challenges, scholars, predominantly in the education studies
+field, have begun to examine the wider processes of renewal that teacher unions can
+engage in to develop as active, vibrant and engaging organisations capable of chal-
+lenging the neoliberalisation of education (Bascia & Stevenson, 2017). Stevenson
+and Gilliland (2015) argue that teacher unions must become models of democracy
+that seek to promote and reflect social justice ideals. Crucially, this involves devel-
+oping an organising culture in teacher unionism around collective values and empow-
+ering teachers as ‘grassroots intellectuals’ to amplify the voice of teachers and assert
+influence (Gramsci, 1971; Stevenson & Gilliland, 2015).
+    Scholars have proposed several renewal strategies to develop an organising culture
+in teacher unionism. One strategy is organising teachers around ideas. As argued by
+Stevenson and Gilliland (2015), teacher unions should strive towards developing a
+more holistic analysis of teachers’ work and roles within schools, by understanding
+how teachers’ industrial and professional interests, as well as broader policy issues,
+are linked. This involves engaging with issues in a wider political context and organ-
+ising teachers around ideas in order to challenge neoliberal hegemonic discourse
+and re-assert the public, democratic purpose of education (Gavin, 2021). In practice,
+teacher unions can achieve this by actively engaging teachers as ‘organisers of ideas’
+(Stevenson, 2008), or what Gramsci (1971) refers to as ‘organic intellectuals’, who
+develop and propagate the ideas that challenge dominant ideology. Gramsci’s (1971)
+theories in this respect argue for capitalist power to be challenged by building a
+counter-hegemony and propose that this could be achieved by organic intellectuals
+and others within the working class developing alternative values and ideologies to
+the ruling class.
+    Complementary to this strategy is developing vibrant union cultures at the grass-
+roots and workplace level. Bascia and Stevenson (2017) argue that a key challenge
+for teacher unions today is building active member engagement. With signs of an
+ageing membership profile, created by an ageing teaching profession, coupled with
+declining participation in union activities, there is a need to prioritise strategies for
+not only recruiting but also, importantly, engaging members (Bascia & Stevenson,
+2017). As argued by Stevenson and Gilliland (2015), organising from the grassroots
+is crucial to ensure that teachers recognise that they are the union. Developing a
+vibrant union culture requires adopting an ‘organising’ model and building a sense of
+‘unionateness’ among teachers, where teachers’ professional identity as workers and
+identity as union members are viewed as indivisible. This can help assist in fostering
+loyalty and commitment within the profession and a sense of the union forming part
+of a teachers’ identity, from which solidarity can be mobilised (Bascia & Stevenson,
+2017).
+    Finally, there is evidence of an evolving union approach focused around teacher
+professionalism (Stevenson, 2008). While teacher unions continue to play their tradi-
+tional union role of campaigning on industrially-focused issues, they are also profes-
+sional associations which advocate on matters of professional concern for teachers
+
+[p. 163]
+
+Raising Teachers’ Voices: How Teacher Unions Build …                                  163
+
+(Gavin, 2019b; Stevenson, 2008). While teacher unions have long advocated for
+‘professional issues’, through the provision of professional development, unions are
+uniquely placed to engage teachers in the ‘battle of ideas’ surrounding contemporary
+education discourse, and make a connection between ideas and action, as informed
+by Gramsci’s notion of the ‘organic intellectual’. This evolving union approach has
+developed in a time of an ‘apparent coalescing’ of employer and teacher interests
+around the need for improved professional development opportunities aligned with an
+agenda on improving ‘standards’ (Stevenson, 2008). For example, in NSW, the Great
+Teaching, Inspired Learning policy introduced by the NSW Department of Educa-
+tion lays an agenda for improving teacher quality through enhancing the support and
+development of teachers. This uniquely positions teacher unions to also advocate for
+improved professional development opportunities for teachers (Stevenson, 2008).
+
+
+
+4 Method
+
+The data drawn upon in this chapter are sourced from a qualitative case study,
+conducted over 2015–2018, which examined teacher union responses to neoliberal
+education reform over the last 35 years in Australia. One area of this broader case
+study project focused on understanding how the NSWTF has built organisational
+capacity and engaged in internal revitalisation to build power and assert strategic
+influence within a neoliberal context. Two main data sources were drawn on: inter-
+views and archival union documents. Seventy-one (71) semi-structured interviews
+were conducted with NSWTF officers (52), rank-and-file members (9), leaders of
+NSW principals’ organisations (3), NSW Department of Education senior officials
+(3), former NSW Education Ministers (3) and the chair of a union-commissioned
+Inquiry (1). Given the focus of this chapter, most data is drawn from interviews with
+NSWTF officers. NSWTF officers were ‘purposively sampled’ (Lincoln & Guba,
+1985) based on their longevity of involvement in the union or capacity to comment
+on other aspects of union work examined in the larger project. Participants are distin-
+guished by their position at the time of interviewing or prior to relinquishing their role
+(e.g. due to retirement). Interview themes reported in this chapter considered how the
+union has built greater organisational capacity through revitalising its approach to
+member recruitment and engagement over time and developing grassroots structures
+that foster engagement and activism.
+    In addition, over 2,600 archival documents of the NSWTF were analysed, ranging
+in date from the early 1980s to 2017. These records, which included annual reports,
+union minutes and union journal articles, provided unique insights into internal
+decision-making and strategies of the union. Data sources were analysed and coded
+with a constant comparative method using NVivo software. Tentative categories were
+formed during document analysis which informed the interview themes. Documents
+were re-analysed if new themes emerged during interviewing or existing themes
+needed refining.
+
+[p. 164]
+
+164                                                                           M. Gavin
+
+5 Findings
+
+This section outlines the renewal strategies deployed by the NSWTF in recent
+decades to recruit and engage the next generation of activist teachers, then evaluates
+the success of these strategies for building teachers’ collective voice and creating
+‘grassroots intellectualism’.
+
+
+
+5.1 The Changing Complexion of the Teaching Profession
+
+Observation of an ageing teaching workforce in NSW acted as a catalyst for the
+NSWTF to revitalise its approach to recruitment and engagement in the early 2000s.
+Research undertaken by the NSWTF around this time forecasted that in the decade
+to follow 2004, up to 50% of the union’s existing members would retire from the
+teaching profession (NSWTF, 2004a). This was supported by data released from the
+Audit Office of NSW in 2008, which showed that approximately 16,000 NSW state
+teachers would reach retirement age by 2012; this rate was estimated to increase to
+25,000 by 2016—almost half of the state’s teaching profession (NSWTF, 2009).
+   Meanwhile, a study commissioned by the NSWTF in the early 2000s highlighted
+that the union was operating in a dramatically changing recruitment context char-
+acterised by the expansion of private schooling, increased work intensification of
+teachers, growing levels of casualisation and temporary appointments and higher
+rates of attrition of early career teachers (NSWTF, 2004b). Significantly, while in the
+preceding three decades the union’s membership comprised predominantly full-time,
+permanent teachers, a noticeable shift occurred in the early 2000s where, increas-
+ingly, temporary teachers formed a growing proportion of the union’s membership.
+But despite this change in membership complexion, membership rates, overall, have
+remained steady over this period of time. The next section will outline the various
+challenges the NSWTF has faced in organising a new generation of teachers, followed
+by analysis of renewed strategies of recruitment and engagement deployed to foster
+‘grassroots intellectualism’.
+
+
+
+5.2 Organising Within Changing Conditions for Unionism
+
+This study sought to understand key challenges facing teacher unions in engaging
+a new generation of union activists. Participants commented on the difficulties that
+unions, including the NSWTF, face in attempting to ‘manage a handover to a new
+generation with different mindsets [about unionism] and different views of what
+activism is’ (Former Senior NSWTF Officer). While during the earlier era of ‘pref-
+erence for unionism’ whereby unionism was enculturated in the teaching profes-
+sion, the removal of this industrial feature in awards and agreements appeared to
+
+[p. 165]
+
+Raising Teachers’ Voices: How Teacher Unions Build …                                165
+
+be a significant reason for younger teachers having a different disposition towards
+unionism (Former Organiser 1; Current Assistant General Secretary). Reflecting
+on the significance of preference for unionism clauses, a former NSWTF Assistant
+General Secretary described how: ‘[when] you started teaching, you joined the super-
+annuation scheme, you joined the health fund, and you joined the union, and you
+were just active in the union’ (Former Assistant General Secretary). Nowadays, the
+NSWTF could not enjoy the same ‘luxury’ (Former General Secretary 1) of having
+a ‘ready-made’ membership created through this industrial provision and needed to
+consider other recruitment and engagement strategies.
+    Participants also reflected on how the post-war ‘baby boomer’ generation of
+teachers appeared to have more collectivist attitudes brought on by the sociopolitical
+context of the 1960s and 1970s, while younger teachers, with limited experience of
+post-war struggles, more readily questioned collectivist ideals (Current Organiser 1;
+Former President 1). A senior leader of a NSW principals’ association commented
+how ‘for a lot of younger people, that commitment to the cause is not as deep. [It]
+doesn’t mean it’s not there…but the notion of being driven by a particular cause is
+less…I don’t think that’s as strong these days’ (Current leader of principals’ associ-
+ation 1). This sentiment reflects union socialisation research by Pogodzinski (2015)
+which highlights how younger teachers have significantly different beliefs about
+unionism and the relevance of unions in their lives.
+    There was also a perception that casual or temporary teachers could be ‘reluc-
+tant’ to support the union’s activities in fear of appearing as a ‘troublemaker’ in
+their school and potentially affecting their future employment opportunities (Former
+NSWTF Officer). As commented by a current Organiser: ‘I find that casuals and
+temps [temporary teachers] are reticent to be involved because they feel it will
+impact on their employment. They don’t want to be seen as a troublemaker…they’re
+not always going to be the one that will stand up and say we need to do some-
+thing’ (Current Organiser 2). While these views were expressed, it is noteworthy,
+however, as discussed in the following section, that the NSWTF has been successful
+in recruiting a new generation of teachers employed in a casual or temporary teaching
+capacity and maintaining high-membership levels in these employment categories.
+    Finally, there was also a sense that some teachers of a younger generation ‘took for
+granted’ the working conditions they currently enjoyed (Current Organiser 3; Current
+NSWTF Officer 1). There was observation from some participants that teachers today
+were entering into a ‘stable’ profession (Current Organiser 1) where there were less
+‘biting’ issues (Current leader of principals’ association 2) around basic working
+conditions and needs for students, which appeared to affect the profession more
+significantly in the 1970s and 1980s (Current Organiser 1; Current leader of prin-
+cipals’ association 2). These attitudes of younger teachers reflects existing research
+about young workers more generally and their perception of unions. Laroche and
+Dufour-Poirier’s (2017) research shows that while young workers are not neces-
+sarily against unionism, there is evidence that they have more limited knowledge
+of unions, hold more negative opinions of unions and perceive union services as
+somewhat irrelevant to them.
+
+[p. 166]
+
+166                                                                             M. Gavin
+
+5.3 Recruiting the Next Generation of Teachers
+
+The changing complexion of the teaching profession, coupled with changing senti-
+ments around unionism, has required a renewed strategic approach to recruit the next
+generation of activist teachers. Ongoing recruitment was viewed as crucial by the
+union’s leadership. As commented by the union’s General Secretary at the time of
+interviewing, ‘if you lose density you die, because you lose power’. In the early 2000s,
+the NSWTF developed a targeted campaign aimed at recruiting young and beginning
+teachers, particularly those employed in a casual or temporary basis, and tailoring
+programmes and services to this group (NSWTF, 2004a). Several initiatives formed
+part of this recruitment strategy including organising beginning teacher conferences,
+hosting graduate seminars, establishing a network to connect young activists, waiving
+membership fees for trainee teachers, offering trainee teacher scholarships, paying
+the accreditation fees of early career teachers and offering prizes as recruitment
+incentives (NSWTF, 2004a, 2005). Beginning teacher conferences, in particular,
+were perceived as a highly effective strategy to foster ‘grassroots intellectualism’ as
+prospective members could receive education about their rights and entitlements as
+teachers, network with other teachers, and learn more about union activism (Former
+General Secretary; Current Union Training Officer).
+   Creating recruitment officer positions was also viewed as a highly successful
+strategy for recruiting teachers over the last 15 years. Such officers are early career
+teachers employed by the union to visit schools and universities and promote the
+union’s services (Current Assistant General Secretary). In 2016, the programme
+successfully recruited and/or updated the membership category of over 3,300
+members, generating an annual recurrent income of over $1.3 million for the union
+that year (NSWTF, 2017, p. 72).
+   Another recruitment strategy has been offering ‘multiple points of entry’ (Former
+Deputy President) into the union by tailoring programmes and service offerings to
+the interests of early career teachers to ‘broaden its appeal and its purpose’ (Former
+Senior NSWTF Officer). Part of this has involved providing training and profes-
+sional learning opportunities for teachers, reflecting an evolving union approach
+focused around teacher professionalism (Stevenson, 2008). Restructuring of the state
+Education Department over time, which has resulted in reduced professional support
+for teachers, saw the NSWTF respond by founding an in-house Centre for Profes-
+sional Learning offering accredited professional development courses to NSWTF
+members (Current Union Training Officer). This has been accompanied by launching
+of the union’s professional journal, the Journal of Professional Learning, to posi-
+tion the organisation as ‘an intellectual and professional leader’ (Former Senior
+NSWTF Officer). Members can both contribute to the journal as well as learn from
+leading experts in the field across various educational areas, thus contributing to their
+professional learning.
+   In this way, the union can serve the industrial interests and also the professional
+needs of members (Current General Secretary; Current Organiser 1). These initiatives
+around professional learning and development have thus enabled the union to develop
+
+[p. 167]
+
+Raising Teachers’ Voices: How Teacher Unions Build …                              167
+
+member skills and capacities, as both professionals and activists. Providing profes-
+sional learning and fostering ‘unionateness’ has enabled the union to align teachers’
+professional identity and identity as union activists and thus shape teachers’ views
+of union legitimacy and general beliefs about unionism (Popiel, 2015).
+
+
+
+5.4 Engaging the Next Generation of Teachers
+
+A key challenge for teacher unions in resisting neoliberal influence is developing
+strategies that not only drive recruitment of new members but also support ongoing,
+active member engagement (Bascia & Stevenson, 2017). As articulated by a former
+NSWTF President: ‘[i]t’s a hollow union that doesn’t have its rank-and-file involved’
+(Former President 2). Underpinning this strategy is the need for an ‘organising’ model
+where member connection and engagement is central to building ‘unionateness’
+among teachers from which solidarity can be forged (Bascia & Stevenson, 2017).
+Although the union has been successful in recruiting a different age and employment
+profile of teachers as explained above, an ongoing challenge is how to engage and
+socialise newer members, which is essential to increasing member commitment and
+participation in union activities (Fullager et al. 1995 cited in Pogodzinski, 2015).
+    A crucial engagement strategy has been fostering rapport and relationship-
+building within the union. Union Organisers interviewed in this study commented
+how having personal engagement with members, engaging in ‘completely honest
+dealings’ (Current NSWTF Officer 1) and presenting the ‘human face’ (Former
+Organiser 2) of the union was critical to trust-building. These practices also enabled
+Organisers to have an ‘ear to the ground’ (Current Organiser 1) on key issues facing
+teachers, as well as empathise with teachers’ struggles (Former Organiser 3; Current
+Organiser 2; Current Organiser 1). This reinforces Popiel’s (2015) idea that ‘putting
+a face to the union’ is key to member engagement, as well as commentary by Laroche
+and Dufour-Poirier (2017) about the importance of having local representatives that
+are visible and available.
+    Connected with these practices around engagement was also appealing ideo-
+logically to teachers and leveraging the caring ethos of teachers. As commented
+by a NSWTF Deputy President, ‘People who come into the teaching profession
+have a…genuine sense of idealism and commitment, that sense of service to young
+people…Teachers care about the education and welfare of our students and the well-
+being of our communities and society and nation, and that translates into a very
+strong, committed union membership’ (Current Deputy President). Hence, rather
+than using the ‘big stick and scaring joining ethic of “you might need us someday”’
+(Current Organiser 1), there was a common view among Organisers interviewed of
+communicating instead to young teachers ‘that it’s their union’ (Former Organiser
+3) and encouraging a sense of collectivism and solidarity (Current Organiser 2).
+This ideologically-driven practice was also evident in emphasising the ‘long game’
+(Current NSWTF Officer 1) of the union’s commitment to delivering outcomes for
+teachers and ‘trying to explain to young teachers…the reason that we’ve progressed
+
+[p. 168]
+
+168                                                                          M. Gavin
+
+so far’ (Former Organiser 3). Johnson et al.’s (2009) research on teacher unions in
+the USA similarly shows how newer teachers are less aware of the hardships faced
+by previous generations to secure working conditions and that more senior teachers
+need to more actively communicate the goals and values of unions in a meaningful
+way to foster engagement.
+
+
+
+5.5 Building ‘Grassroots Intellectualism’ Among
+    Teacher-Members
+
+Building ‘grassroots intellectualism’ was also crucial to engaging members and
+driving activism. This was driven by the union in a number of ways. First, it
+could be fostered through member education about neoliberal education reform
+elsewhere. Member education was encouraged by the union through various prac-
+tices—funding overseas conference attendance, building alliances with national and
+international teacher unions, commissioning external research, supporting research
+through funding of a travel scholarship and disseminating a union journal (Former
+President 1; Former Deputy President). Such insights gathered from these activities
+needed to filter down to educate members about how global education reform could
+impact on teacher’s daily work, and thus build grassroots intellectualism and feelings
+of solidarity (Former President 2; Current Organiser 4).
+    Second, ‘grassroots intellectualism’ could be developed by engaging members in
+social justice activism and concerns facing not only education but also society more
+broadly. This branding of the union as a ‘social justice organisation’ was formalised
+in the late 1990s through an Annual Conference resolution to position the NSWTF
+as a trade union interested in advancing social issues, where members could pursue
+social and political issues within the context of union work (NSWTF, 1999). This
+strategy helps to support member engagement. For instance, Popiel’s (2015) study
+on teacher member activism found that perceptions of the union’s moral legitimacy
+(views that the union’s activities are of social value and benefit to society) greatly
+influences their beliefs about the union and level of activism.
+    Third, teacher-members could ‘organise around ideas’ through engaging in local
+activism in their communities. The NSWTF has one of the largest and most elaborate
+grassroots organising model of any union in Australia (Current Senior Union Offi-
+cial). The NSWTF Association structure comprises more than 160 member-based
+forums across NSW. At these forums, members come together regularly to discuss
+workplace issues and campaigns with their local Organiser. Such forums were seen
+by union officials as offering a sense of connectedness across the profession and the
+union (Former General Secretary 2). More recently, this organising function has also
+expanded to within schools where NSW public schools are encouraged to establish
+Workplace Committee comprising union delegates and activists to build the collec-
+tive capacity of members to manage local workplace issues as well as engage the
+community in union activities (NSWTF, 2013). These local organising practices are
+
+[p. 169]
+
+Raising Teachers’ Voices: How Teacher Unions Build …                                169
+
+a key strategy for building ‘grassroots intellectualism’ among teacher-members and
+fostering solidarity within the profession.
+    Finally, the NSWTF has also worked to ‘organise around ideas’ and foster a sense
+of the ‘organic intellectual’ within the teaching profession through its campaign work
+to resist hegemonic neoliberal ideas that have resulted in a lack of funding for public
+schooling and de-valuing of teachers’ work. For example, in the Review of Funding
+for Schooling (the ‘Gonski Review’) launched by the Federal Labor Government in
+the early 2010’s, the NSWTF framed its campaign message around delivering funding
+on the basis of student needs, dissolving old binary arguments of private versus
+public schooling, to organise around a caring ethos of the profession and also inspire
+parents and the community in the union’s campaign for increased federal funding of
+public schooling (Gavin, 2021). More recently, in the Gallop Inquiry (‘Valuing the
+teaching profession – an independent inquiry’), the NSWTF also commissioned an
+independent inquiry into the work of teachers and principals to understand how this
+work has changed over the last 15 years of neoliberal influence. Through drawing on
+the voices of academics, experts, school leaders and teachers, the Inquiry has provided
+a platform for the union to lobbying government about the need to address critical
+issues in public education, like unsustainable workloads and addressing the declining
+comparable salaries of teachers (NSWTF, 2021). Framing campaign messages in this
+way enables teachers to set the agenda for public education, articulate the voice of
+the profession and create a united front against neoliberal ideology.
+
+
+
+6 Discussion and Conclusion
+
+Unions globally are grappling with issues of legitimacy and declining power. While
+teacher unions have not suffered the fate experienced by other trade unions, there
+are various ideological challenges facing educators today which are attempting to
+erode the democratic foundations of education and dismantle the collective agency
+of teachers and the organisations that represent them. The role of unions in empow-
+ering teachers to resist neoliberal education reform has often been overlooked; a gap
+this chapter has attempted to address by examining how the NSWTF, through the
+lens of union renewal, has empowered teachers and unionists to work against the
+narrative of neoliberalism over the last two decades. While it has highlighted the
+enduring strength of the NSWTF, it has also brought attention to the imperative for
+trade union organisations to engage in continual revitalisation and continue to build
+‘grassroots intellectualism’ within the profession to resist neoliberal ideology. As
+argued by Stevenson et al. (2020), at the heart of any union renewal process is a
+focus on the fundamental purpose of trade unionism. This requires demonstrating
+what unions are capable of doing when its members act collectively, as well as repo-
+sitioning priorities around the pursuit of social justice, the struggle for economic and
+industrial democracy, and the collective means for workers to defend their human
+rights (Stevenson et al., 2020).
+
+[p. 170]
+
+170                                                                            M. Gavin
+
+    This chapter has highlighted the importance of teacher unions carrying out
+sustainable recruitment activities, characterised by grassroots organising combined
+with member engagement, to maintain union power. Teacher unions can develop
+capacity through building an activist membership base as well as establishing effec-
+tive member education and communication practices to produce skilled, capable
+and educated ‘grassroots intellectuals’. Developing an organising culture and acting
+collectively is important to build a strong, activist and representative union that can
+turn the tide of competition, marketisation and privatisation of education. This chapter
+has highlighted the complexity, however, of undertaking union activity in a changing
+economic, political and regulatory environment, and in engaging a new generation
+of workers with different interests, attitudes and expectations around unionism.
+    Significantly, it has emphasised the importance of not only recruiting new
+members, but building a sense of ‘unionateness’ and collectivism. Union instrumen-
+tality—the belief that unions are effective in improving workers’ pay and working
+conditions—is an important but insufficient, motivation for workers to support
+unions; it is important that unions also emphasise ‘prosocial’ reasons for joining,
+including listening to members’ concerns (Fiorito & Padavic, 2021). Tapping into
+the needs and interests of younger teachers and offering ‘multiple points of entry’ into
+the union, a strategy enacted by the NSWTF, is crucial. Likewise is socialisation and
+fostering ‘unionateness’ where teachers’ identities as unionists and professionals are
+indivisible. As argued by Laroche and Dufour-Poirier (2017), education and training
+activities, in addition to professional development opportunities, are key renewal
+strategies as they help young members develop a sense of identity that can lead to
+higher levels of union participation and greater engagement and activism.
+    Finally, this chapter has also highlighted how building ‘grassroots intellectualism’
+among teachers about neoliberal education reform is critical for union power and
+empowering teachers. This chapter has documented several examples of how the
+NSWTF has built ‘grassroots intellectualism’, including developing local organising
+forums as well as enhancing the voice of the profession in campaigning. As argued by
+Stevenson et al. (2020), neoliberalism’s success, in part, has depended on the extent
+to which ideas and values associated with it have become normalised and taken
+for granted as ‘common sense’. Teacher unions need to demonstrate that there are
+alternatives to dominant ideas and to actively organise and mobilise teachers around a
+more optimistic and hopeful vision of teaching (Gavin, 2021; Stevenson et al., 2020).
+This involves articulating and campaigning for a vision of quality public education
+based on the values and principles of democracy and social justice (Gavin, 2021;
+Reid, 2019; Stevenson et al., 2020). The challenge here, however, as articulated by
+Stevenson et al. (2020), is to persuade current and potential members that alternatives
+exist, and that change is only possible through working together, which, necessarily,
+involves trade union organisation.
+    Building organisational capacity is essential for strengthening union power in a
+neoliberal environment. While teacher unions work in different contexts, they share
+a similar experience in neoliberalism impacting teachers and their unions. The ideas
+presented in this chapter are not unique to an Australian context and, indeed, there
+is capacity for broad application of these strategies by teacher unions elsewhere.
+
+[p. 171]
+
+Raising Teachers’ Voices: How Teacher Unions Build …                                             171
+
+Although teacher unions have strength to challenge education reform, this chapter
+has emphasised the complex environments in which teacher unions operate and the
+importance of fostering a sense of empowerment in teachers to protect and advance
+the conditions of one of the largest occupations in the world.
+
+
+
+References
+
+Australian Bureau of Statistics (ABS). (2020, August). Trade union membership. https://www.
+  abs.gov.au/statistics/labour/earnings-and-work-hours/trade-union-membership/latest-release
+  (accessed 21 February 2021).
+Ball, S. J., & Youdell, D. (2007). Hidden privatisation in public education. Education International.
+Bascia, N., & Stevenson, N. (2017). Organising teaching: Developing the power of the profession.
+  Education International.
+Carter, B., Stevenson, H., & Passy, R. (2010). Industrial relations in education: Transforming the
+  school workforce. Routledge.
+Fiorito, J., & Padavic, I. (2021). Not so exceptional? Prosocial influences on union support among
+  US workers. Economic and Industrial Democracy. https://doi.org/10.1177/0143831X21990094
+Fitzgerald, S., McGrath-Champ, S., Stacey, M., Wilson, R., & Gavin, M. (2019). Intensification
+  of teachers’ work under devolution: A ‘tsunami’ of paperwork. Journal of Industrial Relations,
+  61(5), 613–636.
+Gavin, M. (2019a). Changing conditions of work in neoliberal times: How the NSW Teachers’
+  Federation has responded to changes in teachers’ industrial and professional working conditions
+  in NSW public education, 1985–2017. Unpublished PhD thesis.
+Gavin, M. (2019b). Working industrially or professionally? What strategies should teacher unions
+  use to improve teacher salaries in neoliberal times? Labour and Industry, 29(1), 19–33.
+Gavin, M. (2021). Reframing the narrative: Renewing power resources and capabilities in union
+  campaigns for public education. Journal of Industrial Relations. https://doi.org/10.1177/002218
+  56211000405
+Gramsci, A. (1971). Selections from the prison notebooks. International Publishers.
+Harvey, D. (2005). A brief history of neoliberalism. Oxford University Press.
+Hertel-Fernandez, A., & Porter, E. (2020). Why public sector union members support their unions:
+  Survey and experimental evidence. Social Forces. https://doi.org/10.1093/sf/soaa087
+Johnson, S. M., Donaldson, M. L., Munger, M. S., Papay, J. P., & Qazilbash, E. K. (2009). Leading
+  the local: Teachers union presidents chart their own course. Peabody Journal of Education, 84(3),
+  374–393.
+Kelly, J. (2015). Trade union membership and power in comparative perspective. The Economic
+  and Labour Relations Review, 26(4), 526–544.
+Laroche, M., & Dufour-Poirier, M. (2017). Revitalizing union representation through labor educa-
+  tion initiatives: A close examination of two trade unions in Quebec. Labor Studies Journal, 42(2),
+  99–123.
+Lincoln, Y. S., & Guba, E. G. (1985). Naturalistic inquiry. Sage.
+Moe, T. M. (2011). Special interest: Teachers unions and America’s public schools. Brookings
+  Institution.
+Murray, G. (2017). Union renewal: What can we learn from three decades of research? Transfer:
+  European Review of Labour and Research, 23(1), 9–29.
+NSWTF. (1999). The teachers federation and social justice unionism. Annual Conference decisions.
+NSWTF. (2004a). Recruitment and activism and the future of the union. Annual Conference
+  decisions.
+NSWTF. (2004b). The 2004 annual report of the NSW Teachers Federation.
+NSWTF. (2005, March 7). Facing the future in a hostile environment. Education, p. 6.
+
+[p. 172]
+
+172                                                                                       M. Gavin
+
+NSWTF. (2009, April 6). Everyone’s a winner with a strong union. Education, p. 11.
+NSWTF. (2013, December 9). Committees are the way to go. Education, p. 6.
+NSWTF. (2017). The 2017 annual report of the NSW Teachers Federation.
+NSWTF. (2021) Valuing the teaching profession—An independent inquiry report. https://www.
+  nswtf.org.au/inquiry
+Pogodzinski, B. (2015). The formal and informal contexts of union socialization. In N. Bascia (Ed.),
+  Teacher unions in public education: Politics, history, and the future (pp. 101–118). Palgrave
+  Macmillan.
+Popiel, K. (2015). Classroom, community, and contract: A new framework for building moral
+  legitimacy and member activism in teacher unions. In N. Bascia (Ed.), Teacher unions in public
+  education: Politics, history, and the future (pp. 121–138). Palgrave Macmillan.
+Reid, A. (2019). Changing Australian education. Routledge.
+Sanes, M., & Schmitt, J. (2014, March). Regulation of public sector collective bargaining in
+  the states. Center for Economic and Policy Research. http://cepr.net/documents/state-public-cb-
+  2014-03.pdf
+Stevenson, H. (2008). Challenging the orthodoxy: Union learning representatives as organic
+  intellectuals. Journal of In-Service Education, 34(4), 455–466.
+Stevenson, H., Carter, B., Milner, A., & Castillo, M. (2020). YOUR TURN! Teachers for trade union
+  renewal. European Trade Union Committee for Education.
+Stevenson, H., & Gilliland, A. (2015). The teachers’ voice: Teacher unions at the heart of a
+  new democratic professionalism. In J. Elvers & R. Kneyber (Eds.), Flip the system: Changing
+  education from the ground up. Routledge.
+Wilkins, A. J., Collet-Sabe, B., Gobby, B., & Hangartner, J. (2019). Translations of new public
+  management: A decentred approach to school governance in four OECD countries. Globalisation,
+  Societies and Education, 17(2), 147–160.
+
+
+
+Dr. Mihajla Gavin is a lecturer at the University of Technology, Sydney (UTS) Business School.
+Her research to date has focused on the intersection of employment relations, education and
+gender, including issues of work intensification and trade union strategy. Her doctoral thesis exam-
+ined the response of the NSW Teachers’ Federation to neoliberal education policies over the last
+35 years. She is a recipient of the University Medal from the University of Sydney. Her industry-
+engaged research has received media attention and won several awards at leading industrial rela-
+tions conferences. Mihajla also sits on the Executive Committees of the Association of Industrial
+Relations Academics in Australia and New Zealand (AIRAANZ) and Industrial Relations Society
+of New South Wales (IRSNSW).

@@ -1,0 +1,908 @@
+[p. 253]
+
+Understanding Citizenship, Supporting
+Students and Teachers, and Pushing Back
+
+Marc Pruyn, Elham Foomani, Urmee Chakma, and Lisa Cary
+
+
+
+
+Abstract While ‘teacher-bashing’ and even the ‘teacher-proofing’ of schools and
+curricula have always been a concern, it took on added resonance from the late
+1970s as neoliberalism (an even more aggressive laissez-faire form of free market
+capitalism than had been the norm since World War II) began to hit its stride in
+the Regan/Thatcher 1980s (Apple, M. W., 1979). What correspondence theories of
+the hidden curriculum miss. The Review of Education/Pedagogy/Cultural Studies,
+5(2), 101–112.; Giroux, Educational Theory 38:61–75, 1988). This has hardly abated
+since and has been even more vociferously enacted in today’s climate of authoritarian
+approaches to and views towards economics, governing, and teaching (McLaren,
+Post13 digital Science and Education 1:311–334, 2019). Against this backdrop
+‘blaming the teacher’ (while simultaneously subjecting public schools to almost
+endless austerity measures), we have been researching how teachers understand their
+own ‘lived citizenship identities’ in terms of building collective forms of connection
+and belonging (Cary & Pruyn, 2021a). The findings presented in this chapter come
+from a larger international, multi-year, qualitative research endeavour (The Citi-
+zenship Project) that has sought to understand the citizenship identities of youth,
+teachers, parents, and academics.
+
+
+
+Our theoretical orientation draws on the philosophy and practise of ‘critical peda-
+gogy’ (Darder, 1991; Freire, 1970) as well as theorisations of citizenship that both
+aspire to and bring about social justice and equity (Cary & Pruyn, 2021a, b; Freire,
+1970; Heggart, 2020, 2021; Ross, 2017; Westheimer & Kahne, 2004a, 2004b).
+These orientations have helped us to understand and theorise our findings around
+the formation of ‘lived citizenship identities’ (Cary & Pruyn, 2021a, b). In this
+
+
+
+M. Pruyn (B) · E. Foomani · U. Chakma
+Monash University, Melbourne, VIC, Australia
+e-mail: marc.pruyn@monash.edu
+L. Cary
+Latrobe University, Melbourne, VIC, Australia
+
+© The Author(s), under exclusive license to Springer Nature Singapore Pte Ltd. 2022   253
+K. Heggart and S. Kolber (eds.), Empowering Teachers and Democratising Schooling,
+https://doi.org/10.1007/978-981-19-4464-2_17
+
+[p. 254]
+
+254                                                                       M. Pruyn et al.
+
+chapter, we present our findings from our teacher, teacher educator, and educa-
+tional researcher participants. Through an elaboration of our three thematic find-
+ings— ‘understanding citizenship’s multiplicitous nature’, ‘experiencing citizenship
+education’, and ‘linking citizenship, power, and liberation’—we discuss how partic-
+ipants, and we as researchers, are understanding this current authoritarian neoliberal
+moment, and we all, as citizen pedagogues, might push back against anti-teacher
+and anti-intellectual sentiments and policies. We conclude by addressing ways that
+a ‘transformative citizenship’ education might support teachers and students as they
+explore the learning and teaching of citizenship as a political and democratic act.
+
+
+
+1 Studying Citizenship
+
+The research presented in this chapter is part of a larger project within which we
+are seeking to explore how different groups of people understand the concept of
+‘citizenship’, and if and how they have created their own self-defined ‘citizenship
+communities’ to build a sense of belonging, inclusion, and resilience. The groups of
+participants we are working with are teachers and academics, youth and children, and
+parents and communities. Through this research, we seek not just to understand, but
+also to amplify and support these different groups, and the ‘citizenship communities’
+of which, we posit, they might be members.
+    These are tricky times within which to consider notions of ‘citizenship’, belonging,
+and inclusion (Cary & Pruyn, 2021a, b; Cary et al., 2015). With the rise of the
+authoritarian right world-wide, inroads against democracy, hate and violence towards
+marginalised communities, the increased rejection of rationality and science, anger
+towards migrants and refugees, and a global pandemic, ‘tricky times’ might be an
+understatement. But that has been our empirical agenda.
+    In the research presented in this chapter, we specifically engaged with teachers,
+teacher educators, and educational researchers, as we sought answers, understand-
+ings, and possible motivational guidance in understanding ‘lived citizenship’ (Cary &
+Pruyn, 2021a) in these times; not just in relation to themselves, but also as they saw
+and understood schools and students. There were 21 participants in this research,
+currently living in Australia or the US, but originally from five different continents.
+At the time, they were all teachers, teacher educators, and educational researchers;
+more than half identified as women; and 60% were white while 40% were People of
+Colour.
+    Drawing on a critical qualitative methodology (Denzin & Lincoln, 2008; Geertz,
+1983; Holman Jones, 2007; Van Maanen, 1988), we conducted two focus group
+and eight one-on-one semi-structured interviews across a three-year period using
+open-ended question prompts (Galletta & Cross, 2013). After transcribing the data,
+we followed Bryman’s (2016) steps of thematic analysis. Using NVivo, we started
+by open coding the data, then the codes sharing common elements were grouped
+into themes, and finally, higher order themes were created to outline our findings
+and discussion. Our analysis involved both thematic data-driven and theory-driven
+
+[p. 255]
+
+Understanding Citizenship, Supporting Students …                                     255
+
+means of analysis and was an iterative process of coding, meaning making, and
+re/organising themes (Stake, 1995).
+   In the following section, theoretical underpinnings, we elaborate what we feel are
+the three broad goal areas of different approaches to citizenship education based on
+our understandings of the literature. Next, we share our thematic findings based on our
+analyses of the data we collected from teachers, teacher educators, and educational
+researchers. Finally, we discuss these findings in relation to our theorisation and
+what this might imply for the practice, and potential, of a ‘transformative’ citizenship
+education that centres both teachers and learners in its practice. As this volume puts
+the agency, learning, self-advocacy, and empowerment of teachers at the heart of
+efforts to democratise schooling, so this chapter hopes to centralise how we might
+create ‘citizenship communities’ that help us all to find belonging and inclusion.
+
+
+
+2 Theoretical Underpinnings
+
+2.1 Citizenship and Education
+
+Understandings of citizenship and the implications of these understandings are
+complex and varied. The concept of citizenship is fluid and changes in specific
+contexts and at different times. While traditional citizenship is defined in the ‘formal
+relationship’ between people and their nation states, contemporary debates on citizen-
+ship frame it in terms of its liberating versus controlling characteristics (Fischman &
+Hass, 2012; Fletcher, 2015; Ross & Vinson, 2013). The shift from traditional ideas of
+citizenship emerged in the eighteenth century. Up until then, citizenship was under-
+stood as a natural, innate set of dispositions, which belonged to a specific class of
+people; accordingly, workers, people of colour, women, and those who did not have
+literacy were labelled as ‘passive’ or even ‘non-citizens’ and were, thus, excluded
+from the rights and privileges that ‘active’ citizens carried. In order to acquire an
+active status, these passive/non-citizen groups had to organise, push back against
+legislation, and strive to change the laws regulating their status (Wallerstein, 2003).
+    The goals of citizenship and citizenship education are also varied. The meaning
+citizenship carries, and the goals it serves, are often subject to interpretation, framed
+by polarising perspectives, and are highly contested. However, from our perspec-
+tive, three main streams of understanding of citizenship are discernible within this
+theoretical, philosophical, and empirical melange. The first stream views its purpose
+as that of maintaining the status quo and the inequitable relationships of power
+that entrench, protect, and further advance it (Fischman & Hass, 2012; Fletcher,
+2015; Ross & Vinson, 2013). We call this the ‘neoliberal’ vision of citizenship. The
+second stream sees its purpose as mandating the responsibilities and defining the
+rights of citizens (McLaughlin, 1992; Westheimer & Kahne, 2004a). This ‘responsi-
+bilities/rights’ vision of citizenship encourages enactment of these goals through
+learning and engagement. The final vision of citizenship, ‘citizenship for social
+
+[p. 256]
+
+256                                                                       M. Pruyn et al.
+
+justice’, agrees with but builds upon the ‘responsibility/rights’ vision, adding addi-
+tional layers of criticality and call for social activism for change (Cary & Pruyn,
+2021a, b; Freire, 1970; Heggart, 2020; Ross, 2017; Westheimer & Kahne, 2004a,
+2004b). These three streams of understanding, and the visions at their centre, are
+elaborated in the following sections, as we contextually situate our research within
+the literature.
+
+
+
+2.2 Neoliberal Citizenship Education to Maintain or Expand
+    an Inequitable Social Order
+
+Citizenship has been used by those in power to maintain, reinforce, and even extend
+the power of, the status quo. Traditionally, citizenship has often historically been
+exclusionary, drawing on classism, racism, sexism, and homophobia to maintain the
+current state of affairs. As Fletcher (2015) posits, citizenship operating ‘at the level
+of formal relationships’ has been widely affected by neoliberal globalisation, leading
+to the emergence of ‘caste status’ or ‘sub-citizenship’, which he labels as not true
+citizenship at all, but as a parallel existence subject to vast inequalities. Conceptu-
+alisations such as these, of democracy and knowledge as a means to constrain civic
+participation, as Ross and Vinson (2013) note, foster ‘conceptions of the learner as
+passive; democratic citizenship as a spectator project; and ultimately the maintenance
+of status quo inequalities in society’ (p. 10).
+    Feltcher (2015), in discussing neoliberalism’s influence on citizenship identity
+formation posits there are three categories of citizens produced under neoliberalism:
+the ‘traditional citizen’, with basic rights; the ‘ethno-national level’ who identifies
+with the majority ethnicity (usually in problematic ways); and, finally, the ‘sub-
+citizen’, who occupies a subordinate caste in relation to more powerful social actors.
+Neoliberalism does not offer an ideal collective future that benefits everyone, rather,
+it delineates relevant and irrelevant populations, promoting what is good for the
+economic elite while casting sub-citizens aside (Fletcher, 2015; Ross & Vinson,
+2013). In such a context, the ‘ideology of neutrality’ that constrains deviations
+from majoritarian norms and promotes supposed ‘neutral schools’, teachers and
+curriculum, dominates theory and practice (Ross & Vinson, 2013).
+    This goal of ‘neutrality’ within educational institutions is well established in the
+teaching of social sciences in schools (Ross, 2017; Ross & Vinson, 2013). This
+ideology is in line with constraining understandings of democracy that limit civic
+participation and regard controversial topics in social sciences as ‘dangerous’ terri-
+tory. We, in contrast, agree with Freire (1970), that education is a political act in
+itself, and that attempting to maintain political neutrality in classrooms and schools
+only serves to maintain social inequalities. By not equipping students to navigate
+through issues of social justice, ‘politically neutral schools’ and institutions fail
+to educate active learners who participate in the potential project of citizenship;
+
+[p. 257]
+
+Understanding Citizenship, Supporting Students …                                     257
+
+rather they encourage passive citizenship. In such a context, decline in civic/political
+engagement among youths becomes an issue of special concern (Parker, 2014).
+    Further, the neoliberal education reforms of the past decades posit politically
+neutral schools as ‘objective’, claiming neutrality is a prerequisite for maintaining
+a safe and professional environment for students and staff. We would agree with
+Ross and Vinson (Ross, 2017; Ross & Vinson, 2013), however, who claim that these
+neoliberal education reform assumptions and agendas have actually worsened issues
+of inequality and segregation within society and schooling. We do not agree with
+the neoliberal precept that views education as a commodity and strives to promote
+financial gain as the ultimate priority, increasing competition and the maximisa-
+tion of market-driven profits. Such reforms have involved opening public education
+to private investments, human capital education policies, and an increase in stan-
+dardised curriculum and testing. In such contexts, education is a commodity and low
+performing public schools are closed or replaced with ‘publicly funded, but privately
+run’ schools (Ross & Vinson, 2013). The neoliberal principles have, thus, aimed to
+use public wealth to maximise private rather than for public gain.
+    For teachers, neoliberal reforms have taken the form of human capital poli-
+cies for teachers which translate into larger classes, reduced tenure positions and
+seniority rights, replacing senior teachers with less qualified teachers, an increase
+in working hours while reducing fringe benefits, and replacing local public leaders
+with private management (Ross & Vinson, 2013). Finally, standardised curriculum
+and high stakes testing, based on this neoliberal approach to schooling, can serve
+to reduce teaching, often, to test preparation and limit the teacher’s freedom with
+teaching content. This is a control strategy of what is taught and learnt in classes. As
+Dewey (1916) rightfully noted, education can be used as a means for social control,
+as in the examples above. But as he also noted, it can be enriching, nourishing, and
+it can enhance our societies, and how we view ourselves within them.
+
+
+
+2.3 Citizenship Education to Mandate Responsibilities
+    and Define Rights Through Engagement
+
+Most of us are familiar with the idea, within civics and citizenship education, that
+as citizens, we have a given set of ‘rights and responsibilities’ as a consequence
+of our birthright or as naturalised to a nation state. But this is often cast in a ‘you
+need to behave in this way’ and ‘obey these sets of laws’ to be a good citizen, or
+really, to be a citizen at all. Despite this traditional, and, we would argue, slightly
+conservative understanding of citizenship, this is important; for we are not just asked
+to obey certain rules and guidelines, and fulfil obligations, but we are also conferred
+a certain set of rights as dutiful citizens (or even if we’re not consistently dutiful).
+However, fulfilling one’s ‘responsibilities’ and enjoying one’s ‘rights’ are just part
+of the picture, from this perspective on citizenship. There are two classic discussions
+that begin with this traditional ‘rights/responsibilities’ view of citizenship and extend
+
+[p. 258]
+
+258                                                                        M. Pruyn et al.
+
+it in humanistic and engaging ways: the work of McLaughlin (1992) and Westheimer
+and Kahne (2004a, 2004b).
+    McLaughlin posits that citizenship education sits on a continuum from ‘minimal’
+to ‘maximal’ (1992), as exemplified in his figure just below. From the minimal
+vantage point on this continuum, citizenship education is understood and enacted in
+a way that focuses on the teacher, a specific set of facts and knowledge, and tends
+towards the elitist and exclusive. On the other hand, from the maximal vantage point,
+citizenship education is understood and enacted in a way that focuses on students
+and communities, a more interpretive and collective set of facts and knowledge,
+tends towards the participatory, and is activist in orientation. In essence, the minimal
+citizenship is more aligned with neolibral educational imperatives (Fletcher, 2015;
+Ross & Vinson, 2013), while maximal is more aligned with critical ones (Cary &
+Pruyn, 2021a, b; Darder, 1991; Freire, 1970; Heggart, 2021). Additionally, we see
+connections between McLaughlin’s continuum of citizenship teaching as similar
+continuum relating to the teaching of democracy (Carr, Zyngier & Pruyn, 2012), as
+they both reference ‘thin’ and ‘thick’ iterations (Fig. 1).
+    A decade and a half later, Westheimer and Kahne (2004a, 2004b) articulated their
+three ‘types of citizens’ based on research in North American classrooms. As is
+elaborated in their table, just below, these include, first, the ‘personally responsible’
+citizen, who contributes to their society in a responsible way as an individual. They
+might, for example, donate a can of food to a local food drive. Next is the ‘participa-
+tory’ citizen who is more socially and politically engaged in their society, and might,
+let’s say, organise that same food drive to which the personally responsible citizen
+is contributing. Finally, there is the ‘justice-oriented’ citizen. They ask, ‘Why is this
+food drive necessary? What is the cause of this hunger?’ Their research, based on
+observing and studying actual civics and citizenship units of study across multiple
+contexts, identified a focus on these three types of citizenships (and citizens) in
+schools and classrooms where teachers focused on this discipline (Westheimer &
+Kahne, 2004a) (Table 1).
+
+
+
+
+Fig. 1 Citizenship education continuum (Source McLaughlin [1992] citizenship education
+continuum)
+
+[p. 259]
+
+Understanding Citizenship, Supporting Students …                                              259
+
+Table 1 Kinds of citizens
+Personally                       Participatory Citizen            Justice Oriented Citizen
+Responsible Citizen              Active member of community       Critically assesses social,
+Acts responsibly in his/her      organizations and/or             political, and economic
+community                        improvement efforts              structures to see beyond
+Works and pays taxes             Organizes community efforts      surface causes
+Obeys laws                       to care for those in need,       Seeks out and addresses areas
+Recycles, gives blood            promote economic                 of
+Volunteers to lend a hand        development, or clean up         injustice
+in times of crisis               environment                      Knows about democratic
+                                 Knows how government             social movements and how to
+                                 agencies work                    effect systemic change
+                                 Knows strategies for
+                                 accomplishing
+                                 collective tasks
+Sample Action
+Contributes food to a food       Helps to organize a food drive   Explores why people are
+drive                                                             hungry and acts to solve root
+                                                                  causes
+Core Assumptions
+To solve social problems and     To solve social problems and     To solve social problems and
+improve society, citizens must   improve society, citizens must   improve society, citizens must
+have good character; they        actively participate and take    question, debate, and change
+must be honest, responsible,     leadership positions within      established systems and
+and lawabiding members of        established systems and          structures when they
+the community                    community structures             reproduce patterns of
+                                                                  injustice over time
+
+
+
+   We feel the work of these researchers and theorists, collectively, helps those
+teaching citizenship education to both embrace the notion of having students study
+our ‘rights’ and ‘responsibilities’ but also to move beyond these to understand more
+deeply what it means to be a member of a society and to engage with it. However,
+we also believe that we as educators concerned with social justice and democracy
+might go further. We feel that, for example, it is not enough to have students ask
+hard questions about why our societies are the way they are for different groupings
+of citizens. We need to encourage them to begin to plan and take concrete actions
+for change based on these analyses and to support teachers motivated to take these
+kinds of pedagogical actions. This is the focus of the following section (and we will
+also return to it in the ‘discussion’ at the end of this piece).
+
+[p. 260]
+
+260                                                                                 M. Pruyn et al.
+
+2.4 Critical Citizenship Education as a Conduit
+    for Liberation and Social Justice
+
+More critical approaches view citizenship as practice and citizenship education as
+forming through action. Cary and Pruyn (2021b), for example, propose the concept
+of ‘lived citizenship’, largely enacted through active membership in communities.
+Through this lens, rather than being passive members of society, one can define
+their citizenship by enacting it; thus building on and extending the types of citizen-
+ships/citizens elaborated by McLaughlin (1992) and Westheimer and Kahne (2004a).
+Lawy and Biesta (2006), for example, point out that citizenship as achievement
+presents a narrow conceptualization of what citizenship entails; they support citi-
+zenship as practice, highlighting that ‘young people learn to be citizens as a conse-
+quence of their participation in the actual practice that make up their lives’ (p. 45).
+Viewing citizenship as enactment, these theorists take the stance that citizenship
+education should not be seen as a one-dimensional intake of knowledge, but rather,
+it should be grounded in the day-to-day practices of young people, shaped through
+their experiences and relationships.
+    Taking this bridging notions even further—from ‘engagement’ to ‘criticality’—
+citizenship is also seen as a potential conduit for liberation and social justice
+(Fischman & Hass, 2021; Freire, 1970; Heggart, 2020; Westheimer & Kahne, 2004a,
+2004b). We believe it is a true thing that citizenship is a ‘political production’ that
+supports some and oppresses others, such that the discriminated against cannot enjoy
+the ‘full exercise of citizenship as a peaceful and recognized right’ (Freire, 1998,
+p. 90); yet it is a right to be achieved in order for democracy to grow. Freire posits
+that citizenship is not obtained by chance, it is fought for and earned in political and
+cultural struggle. And it implies freedom. He notes (1998), that citizenship.
+   ...is a construction that, never finished, demands we fight for it. It demands commitment,
+   political clarity, coherence, and decision. For this reason, a democratic education cannot be
+   realized apart from an education of and for citizenship. (p. 90)
+
+    We take these critical understanding as a given, and they help to guide our peda-
+gogical, philosophical, and empirical work as educators and researchers. We drew
+on this criticality, as well as our understandings and critiques of both the ‘neolib-
+eral’ and the more connected and engaged ‘rights/responsibilities’ approaches to
+citizenship and citizenship education, as we sought to understand the data generated
+from interviewing our 21 teacher, teacher educator, and educational researcher partic-
+ipants. Those findings that resulted from those analyses are shared in the next section.
+Following that, we will return to our ‘theoretical underpinnings’ as we discuss what
+these findings might imply for the field.
+
+[p. 261]
+
+Understanding Citizenship, Supporting Students …                                                261
+
+3 Findings
+
+3.1 Understanding Citizenship’s Multiplicitous Nature
+
+Our participants understood and made sense of the concept of citizenship in various
+ways. For them, it was an amorphous concept, yet it existed across many contexts. It
+involved membership and fostered a sense of inclusion, but it also excluded. It was
+defined and made real through social messaging and identity exploration, but also
+through its practice as a form of social engagement. For our participants, citizenship
+was all of these things.
+   Most held that citizenship was an amorphous concept that could be defined in
+multiple ways. Carl (pseudonyms used throughout), a teacher educator, noted this
+when he commented:
+   The notion of citizenship gives you a heightened sense of vagueness or malleability. The
+   idea of being a ‘citizen’ is not set in stone, it’s not predetermined, not timeless.
+
+   Frida, a secondary teacher and graduate student, extended what Carl said. She
+noted:
+   I work with students in secondary school, and they have multiple citizenships. And so, the
+   idea of ‘citizenship’ to them is sort of amorphous. It’s quite moving, really. And they would
+   define citizenship in terms of maybe where they are at the moment. So, for myself, I have
+   citizenship in multiple countries. But it goes beyond that.
+
+    Ned, a former community activist and now academic, conceptually extended Carl
+and Frida’s definitions of citizenship as a vague and multiplicitous concept and
+pushed it into the domain of the affective that might aid us in our enactments of
+citizenship. Ned commented:
+   Across time, I’ve come to understand citizenship as an orchestration of formal institutions
+   and practices, acts—and feelings—predominantly. So, the literature talks about citizenship in
+   different ways, and we’ve moved beyond some of those formal understandings, to think about
+   the things we do as ‘citizenship’, how we feel citizenship, which are the affective dimen-
+   sions, you know, which encompass issues like identity and belonging. And then practices
+   of citizenship, which are related to acts, they can be things that we do to enact citizenship,
+   things that are required of us, living in democracies. But they actually can vary from voting
+   to protest, you know?
+
+   Susan, a school teacher and graduate student, acknowledged the multiple levels
+of understanding embedded in the concept of citizenship as she connected it to
+self-perception. She commented:
+   I sort of think of it like the layers of an onion, you know? Like, we talk about that with a
+   lot of different subjects where you have this peripheral, environmental kind of thing on the
+   outside. And as you gradually peel away the layers of the onion, you get more and more,
+   you know, specific, right? So generally, we could say we’re all citizens of our own countries.
+   But then as you go further and further down into it there are other layers that sort of build
+   who you are as a citizen and how you perceive yourself.
+
+[p. 262]
+
+262                                                                                   M. Pruyn et al.
+
+   Most participants in our research forwarded these same interpretations and under-
+standings of citizenship. They felt that it’s a vague and ill-defined concept, multi-
+plicitous, largely grounded in feelings and self-perceptions, and that these latter
+might lead us to enact our own conceptualisations of citizenship in our own contexts.
+Despite these nuanced understandings, many participants simultaneously had a hard
+time distinguishing citizenship from simple group membership, as Emma, a teacher
+and graduate student, noted:
+   So, I’ve been thinking about this. There’re a lot of groups that I’m a member of. But I wouldn’t
+   consider myself a citizen of them. So, in my mind, I’m trying to differentiate between being
+   a citizen versus just a member of a community.
+
+    Notwithstanding the challenge participants had in distinguishing between citi-
+zenship and membership, a majority of them did see strong connections between
+citizenship, power, and privilege. Susan elaborated:
+   When we’re talking about social class, those that are economically privileged, they don’t
+   have to worry about carrying passports. Or they can carry multiple passports. They don’t have
+   to worry about these things because their wealth protects them. As opposed to, alternately,
+   my migrant students who have no citizenship in this country. So, I think of citizenship as a
+   way to create boundaries and exploitation. It makes me really sad. I think of citizenship too,
+   as a kind false consciousness. It limits us. You know, we pledge allegiance to things, and
+   how does that work itself out?
+
+   Frank, an academic and former school teacher, added:
+   I’m not gonna pretend that I don’t understand the role of power and privilege. I mean
+   listen, everywhere I’ve gone, from the US to Australia to Malaysia, and lots of other places
+   internationally. All the places I’ve been, I carry my privilege with me as a white man.
+
+   Participants also pointed out that while our identities as citizens can bring us a
+sense of belonging and inclusion, they can also act to exclude. Grandy, a community
+activist, teacher, and researcher, noted:
+   I associate citizenship with a sense of belonging. And I almost feel like it’s in my mind, it’s
+   in my subconscious. You know, you want to be a citizen of one place. But I feel like you
+   can’t be a citizen of one place. I feel myself as a citizen of many places. I identified in my
+   high school years as African American. And then I switched back to identifying as Jamaican.
+   I’ve kind of shifted to being both Black and of the diaspora. So, citizenship for me is about
+   belonging, but not belonging to one thing, belonging to multiple places, and connected to
+   multiple people.
+
+   But Frida problematised the notion of belonging:
+   For me, I think that citizenship can be a form of exclusion for me. Citizenships are meant to
+   exclude people politically, right?
+
+   This comment from Frank added to this understanding:
+   I have this really complicated understanding, now, around citizenship. And it has sort of
+   morphed from this idea of kinship and togetherness into something else. People fight so hard
+   to keep others out, and to keep others in. I don’t understand why that is.
+
+[p. 263]
+
+Understanding Citizenship, Supporting Students …                                                   263
+
+   And for many participants, they only became aware of citizenship when imposed
+identities of otherness placed them in liminal spaces, as Qui, a teacher and academic
+noted:
+   Before I came to this country, I never really thought about the concept of citizenship. I didn’t
+   really see myself as a Chinese. Just a student, a girl from the countryside. So, I came here
+   [to the US] and realised that people know me primarily as a girl from China. For me there’s
+   a gap. There’s ourselves as individuals, there’s a nation, but nothing in the middle. We don’t
+   have any way to make our voices heard.
+
+   However, a very powerful thread of understanding around citizenship resonated
+for almost all of our participants. For them, citizenship necessitated being engaged
+and active in communities and in social and political contexts. Susan saw this as
+connected this to the traditional ‘rights and responsibilities’ notion of citizenship:
+   Are you truly a citizen if you don’t uphold your ‘citizen responsibilities’? You know, on one
+   level, citizenship is a piece of paper. So, if you have someone who’s a citizen on paper, but
+   they’re not taking any responsibilities tied to being a citizen, then what is a citizen?
+
+   Ernesto’s point build on this conceptualisation:
+   Citizenship is a loaded term, first of all. Because on the one hand, it requires action, requires
+   responsibility, understanding political systems, all those kinds of things. So, most people see
+   that citizenship is, you know, as having your own place to live, voting once or twice a year,
+   but most people don’t see it as an everyday responsibility. Which it is. Or should be.
+
+   And Frank gave an example of what this looked like for him:
+   Citizenship is doing businesses in my hometown, supporting my kids’ school, doing science
+   stuff (with them and as a science educator). Citizenship is supporting the community. It’s
+   helping out my neighbours. I mowed my neighbour’s lawn after her husband died, for two
+   years. You know, those are the things you do to be a citizen and I’m not—I think there’s only
+   one type—I think there’s only good citizens.
+
+   But he also saw these citizenship obligations as connected to an imperative for
+social justice (which we will address more below). Frank said:
+   For me, citizenship is standing up to every racist that I see, standing up for things that I know
+   are right, and teaching my kids to stand up for kids who are being bullied.
+
+    Across these various, overlapping, contradictory, and interwoven definitions of
+citizenship, two central points came through very clearly from our participants. First,
+citizenship education as a means of exploring and promoting critical consciousness
+(Darder, 1991; Freire, 1970) and social engagement and activism (Westheimer &
+Kahne, 2004a, 2004b) was not only possible, but necessary. And second, citizenship
+education in schools as they experienced it was almost non-existent, and where it
+was present, certainly was not working as a conduit for social justice and change.
+
+[p. 264]
+
+264                                                                                 M. Pruyn et al.
+
+4 Experiencing Citizenship Education
+
+For our participants, discussions of citizenship in schools—or even formal citizenship
+education—were a rarity, for themselves as students or now for their children. When
+it was present, it mostly had to do with memorising decontextualised facts. Frank
+noted:
+   This is a really interesting time to be thinking about citizenship in schools. It’s probably
+   something we don’t do enough of. I know very rarely do my kids come home telling me
+   what it means to be a citizen. But they certainly come home talking a lot about, you know,
+   historical facts.
+
+   Not infrequently, when learning around citizenship does occur, it can be separate
+from formal ‘citizenship education’. Carl shared:
+   When I was in school, in terms of learning about citizenship—as a punk white boy—I took
+   this basic intro to composition class. But the teacher was Native American and had us read
+   stuff about the American Indian Movement and the occupation of Alcatraz in the sixties.
+   She had us read that, and I was like, ‘Oh, hell yeah!’
+
+   So, while he found a connection to studies of identity, politics, and citizenship as
+a high school student, he found these opportunities lacking, but very needed, for his
+own children now. Carl elaborated:
+   With my kids (who are mixed race) in school, citizenship is about being Black in a white
+   environment. There are white kids their age who read them as Black and ‘talk Black’ to
+   them (their version of that). So then, my kids come and talk in this accent, as white people
+   trying to sound Black. It’s humorous, but there are real power differentials at work. And for
+   my kids, it’s important for them to understand how to make tactical decisions within these
+   structures of power, to understand the situations they’re in. Especially now. We have to talk
+   about race constantly because of what they have to deal with. But these conversations are
+   not happening in school. They have to understand what they’re going into and how people
+   are going to be responding to them based on who they think they are because of what they’re
+   seeing in front of them.
+
+   While rarely visible in school contexts for our participants—and when it was,
+usually reduced to an exercise in memorising discrete and unconnected facts—citi-
+zenship education (whether within or outside of schools) was seen as important in
+terms of helping young people understand their realities and manoeuvre through
+social and political contexts. But connecting studies of citizenship to deeper under-
+standings of power, oppression, and potential liberation—and how that connected to
+one’s obligations as an active citizen—was just as important.
+
+
+
+5 Linking Citizenship, Power, and Liberation
+
+Our participants understood citizenship to be intimately interwoven with power,
+oppression and, potentially, liberation. This seemed clear as they elaborated their
+
+[p. 265]
+
+Understanding Citizenship, Supporting Students …                                                    265
+
+understandings of citizenship and then the fact that they saw useful citizenship discus-
+sions and education largely lacking within schools. But in terms of its potential,
+almost all of our participants believed that citizenship education could and should
+be a conduit for understanding structures of power and oppression and building
+orientations towards action for the promotion of social justice.
+   Carl encourages his children to see oppression as situated with a socially
+constructed context of power. He said:
+   I want my kids to understand, in terms of citizenship and identity, that the racist kids at their
+   school didn’t invent racism. It wasn’t even necessarily their choice. They’re just reproducing
+   how they’ve been socialised.
+
+    And Frank seemed to understand the current realities of authoritarian populism
+against a backdrop of slow progressive progress and the potential for inclusive
+citizenship. He noted:
+   In my mind there’s always going to be thirty percent of people in this country that are just
+   racist. So, I think, in terms of trying to create inclusive citizenship, you know, we’re seeing it
+   happen, I think, a little bit at a time, here and there. What I think is happening in the country
+   now are the last spasms of white, conservative men who are losing their grip.
+
+   Ernesto held that we need to connect our understandings of power and politics
+to concrete commitments to action, circling back to how he, and most of our other
+participants, defined and understood citizenship in the first place: as something that
+required enactment. He shared:
+   To take citizenship to its limits, you need to show that you have a voice, that you understand
+   the responsibility of it. Citizenship is not something that is given to you. You need to do
+   something with it, you need to use and earn it, you know? But being involved in actionable
+   social justice issues can be a very uncomfortable feeling. But you have to learn to feel
+   comfortable with it. Because once you understand this obligation, you’re gonna have to do
+   it for the rest of your life. Once you enter into that consciousness, you can’t just walk out.
+
+   He made the connections between citizenship, identity, and solidarity—and how
+these might further a critical consciousness orientation in the pursuit of social
+justice—when he shared the following story of himself as a young man returning
+from war. Ernesto shared:
+   As a Mexican American man, when I came home from Vietnam, I remember standing
+   there on the sideline of protests and wondering, ‘Why are these guys marching?’ They have
+   everything, you know, and they just need to be appreciative of what we all have. Then I spoke
+   to this really nice young guy, a couple of years younger than me, and he said, ‘Well, tell me
+   about yourself’. I said, ‘I’m from a rural community up the road, and I just got out of the
+   army’. And he said, ‘You went to fight for this country. And does this country do anything
+   for you?’ With this line of questioning, he helped me to reach another level of understanding,
+   of consciousness, if you will, that I didn’t have before, you know? So, I began to read up on
+   it, I began to take courses in Chicano studies, and civil rights, understanding civil rights, and
+   the major violations of groups of people: African Americans, Native Americans, women,
+   etc. It was horrible, you know, and I started studying all this, and it got me into a whole
+   different place. Yeah, you realise that later, and that it was a big lie, you know, that work (the
+   war, and other things) was a big lie to distract from the real problems the country was facing
+   at the time, the civil rights movement, the ‘uprisings’ as they called them. That war was a
+
+[p. 266]
+
+266                                                                                  M. Pruyn et al.
+
+   distraction. And thinking about it in that way was uncomfortable, even though it helped me
+   develop my critical consciousness. But it was like Paulo Freire used to say, ‘You have to feel
+   comfortable with discomfort’.
+
+   Grandy saw the potential of pedagogical citizenship conversations as conduits for
+building critical consciousness for acts of solidarity through social justice action:
+   When I talk to young women of colour, I try to teach a strategic way for them to push back
+   against oppression. We talk about who they are and about their community. There was one
+   young woman in particular who identified as being Vincentian (from the Caribbean Island of
+   St Vincent). Even though she was born in the US—she’s a second-generation immigrant—
+   she says, ‘I’m Vincy’. ‘That’s where I’m from, that’s my identity’. Then later, after working
+   in this group with her and other young women of colour, she said, ‘I’m African American’.
+   When I asked her, how is it that you’re African American? And she said, ‘Well, I identify
+   as African American because I identified as a part of the struggle’. So that’s where the
+   solidarity comes in. And these young women are even talking about their friends from, like,
+   El Salvador, or you know, all these different places—other young women of colour—who
+   they’re coming together to push back against oppression. They were creating communities.
+   And in terms of citizenship, when they couldn’t find a community that they fit into, they
+   created new communities.
+
+   What we learned from our participants was that by understanding citizenship
+through the lenses of power, oppression, and liberation—and by developing our
+understandings of ourselves as living in socially constructed contexts we can influ-
+ence individually and collectively—citizenship education had the potential to aid in
+struggles for social justice.
+
+
+
+6 Discussions and Conclusions
+
+6.1 Towards a Transformative Citizenship for Teachers
+    and Students
+
+In our theoretical underpinnings section above, we elaborated three broad goals of
+citizenship education as we saw them. They were:
+1. To maintain a social order predicated on inequity
+2. To mandate responsibilities, define rights, and encourage self-definition
+3. To be a conduit for liberation and social justice
+    We discussed how leading theorists and researchers understood and explained
+these goals. In this section, we will posit and elaborate six conceptual categories of
+citizenship and discuss the themes of our three central findings in relation to them,
+especially as they connect to teachers, students, and efforts at promoting social justice.
+
+[p. 267]
+
+Understanding Citizenship, Supporting Students …                                        267
+
+    Based on our review of the citizenship literature, we suggest that different
+approaches to and understandings of citizenship sit across six conceptual cate-
+gories. These are: ‘authoritarian citizenship’, ‘responsible citizenship’, ‘rightful citi-
+zenship’, ‘questioning citizenship’, ‘transformative citizenship’, and ‘disconnected
+citizenship’.
+    ‘Authoritarian citizenship’, we posit, seeks to maintain oppressive relationships of
+power and economic, social, or political inequalities. From this perspective, citizens
+serve the state and the powerful, there are hierarchies of difference (based on ethnicity,
+social class, sexual identity, gender identity, etc.), some citizens are seen as ‘less’ than
+others, and notions of national ‘exceptionalism’ are present. The work of Fischman
+and Hass (2012), Fletcher (2015), Freire (1970), and Ross and Vinson (2013) speaks
+to this category and its enactment.
+    We see the goal of ‘responsible citizenship’ as trying to elaborate what our respon-
+sibilities are to the polity and society as mandated or suggested by the state (or by
+unwritten social codes). Under this category, we are obliged to pay our taxes, obey
+laws, follow rules, and are encouraged (or obligated, as we are in Australia) to
+vote regularly for representative governmental leaders. This category goes hand in
+hand, traditionally, with its corollary, ‘rightful citizenship’, which confers upon citi-
+zens certain rights and protections within society. If you’re a responsible citizen (or
+even if you’re not), you have earned rights, or have them as your birthright. These
+typically include the right to free speech, assembly, of and from religion, redress
+of grievance, the right to petition the government, etc. The work of Heggart (2020,
+2021), McLaughlin (1992), Peterson and Tudball (2017), and Westheimer and Kahne
+(2004a) help us to give meaning to this category.
+    The category of ‘questioning citizenship’, we suggest, would have us seek to
+more deeply understand how our societies are bound up in systems of power and
+exploitation; such that some citizens experience oppression, while others experi-
+ence privilege, some are able to experience their rights fulsomely, while others are
+not. The work of Heggart (2020), McLaughlin (1992), Peterson and Tudball (2017),
+and Westheimer and Kahne (2004a) are also drawn upon as we seek to understand
+categories. An illustrative example here is provided by the work of Westheimer and
+Kahne (2004a). They posit that a ‘personally responsible’ citizen donates a can to the
+food drive, a ‘participatory citizen’ organises the food drive, and a ‘justice-oriented’
+citizen asks why people are hungry. For us, at the heart of ‘questioning citizenship’ are
+analytical questions such as the following. How and why do inequities and inequal-
+ities exist? Who is advantaged and who is exploited in the creation and maintenance
+of these inequitable power relationships? And while we see the intellectual probing
+of these issues as central, it is only the first step in seeking to create more equity and
+social justice, from our perspective.
+    It is through ‘transformative citizenship’ that we would begin to take action based
+on analyses undertaken through ‘questioning citizenship’. From our perspective, this
+is intimately connected with the development of critical consciousness and critical
+praxis (Freire, 1970). It would have us, individually, collectively, and pedagogically,
+encourage ourselves and our students to begin to see ourselves as ‘subjects’ who can
+act upon the world in order to change it, instead of simply as ‘objects’ that are acted
+
+[p. 268]
+
+268                                                                         M. Pruyn et al.
+
+upon by others (Freire, 1970). Further, this category of citizenship would have us
+begin by questioning and analysing our ‘lived citizenship’ realities (Cary & Pruyn,
+2021b), certainly, but would then beg action. It would have us experiment and attempt
+to make changes towards more equity, reflect on our attempts, and then to repeat our
+efforts. ‘Transformative citizenship’ involves an ongoing critical praxis of action-
+taking at its core, thus extending Westheimer and Kahne’s (2004a) ‘justice-oriented’
+analytical and questioning form of citizenship into the realm of a citizenship that
+seeks to transform society. An example of this would be the Global Climate Strike
+youth movement built around the work of Greta Thunberg and other young people
+around the world (Global Climate Strike, 2021).
+    However, we posit another category of citizenship, ‘disconnected citizenship’. If
+we are unsuccessful as citizenship theorists, researchers, and pedagogues, of facili-
+tating positive understandings and enactments of citizenship—be they ‘responsible’,
+‘rightful’, ‘questioning’, ‘transformational’, or an amalgam of these—we run the
+risk that people might feel disconnected, cynical, or exhausted (and busy surviving)
+within the societies and polities where they live, that they could, indeed, continue
+to be the ‘objects’ upon which others act (Freire, 1970). To paraphrase UK spoken
+word poet Suli Breaks (2012), if you don’t work towards your own destiny and
+future, someone else will hire you to construct theirs. And, of course, during times
+of ongoing crisis, such as the COVID pandemic or moves away from democracy and
+towards oppressive authoritarianism, or even the challenges of trying to economi-
+cally survive in everyday life, potential paralysis brought on by pessimism is always
+a possibility; and, thus, a growing sense of ‘disconnected citizenship’.
+    In returning to our findings, and beginning to build connections to our theorisation
+of these six conceptual categories of citizenship, we offer the following. Our partic-
+ipants believe that citizenship is ‘vague’, ‘mailable’, ‘not set in stone’ (Carl),and
+‘amorphous’ (Frida). Further, citizenship, they believe, is a layered and complex
+combination of ‘practices’, ‘acts’, ‘feelings’ (Ned), and self-perceptions (Susan), a
+combination that can create limiting ‘boundaries’, facilitate ‘exploitation’ (Susan),
+and create inequitable ‘privilege’ (Frank). But, according to our participants, it is also
+within citizenship that we can find ‘belonging’ and ‘solidarity’ across differences
+(Grandy) as well as feelings of ‘kinship’ and ‘togetherness’ (Frank).
+    And while our participants saw very little evidence of citizenship education being
+either explicitly taught, or employed in these kinds of ways in schools, they did see
+it as a potential springboard for liberatory understanding and action; both pedagogi-
+cally and socially. We are witnessing, they note, examples of ‘inclusive citizenship…a
+little at a time, here and there’ (Frank). But along with this also comes ‘an everyday
+responsibility’ associated with citizenship (Ernesto), and an obligation to be lived
+out (Frank). We need to ‘do something’ with our citizenship, to ‘use it and earn
+it’ while coming to ‘feel comfortable’ with the discomfort and tension of its enact-
+ment (Ernesto). This could be an effective—and even joyous and celebratory—way
+of pushing back against oppressive relations of power (Grandy) and successfully
+fighting for more equity and social justice.
+
+[p. 269]
+
+Understanding Citizenship, Supporting Students …                                               269
+
+    These findings bolster our belief in allowing teachers to promote, and students
+to engage with, a combination of ‘responsible’, ‘rightful’, ‘questioning’, and ‘trans-
+formative’ ways of understanding and living citizenship in classrooms, schools, and
+communities. We feel this lived interplay of citizenships is the best way to push back
+against forms of ‘authoritarian’ citizenship and to mitigate the potentially debilitating
+forms of ‘disconnected’ citizenship. This holds true, we posit, especially if we are
+able to foster and attempt a ‘critical praxis’ of acting to change vertical, oppressive,
+and coercive forms of power into shared, horizontal ones in the pursuit of increased
+equity and social justice. But this also means pushing back against neoliberal views
+of teachers and teaching that value productivity and efficiency over quality and depth,
+test scores over engagement, international rankings over happiness scales, teacher
+compliance over teacher activism, and student attendance over engagement in social
+movements.
+    Our thinking around the need for, and potential of, the critical and engaged forms of
+citizenship education we have been advocating for based on our research aligns well
+with what the other authors of this volume have advocated. As researchers, theorists,
+and teachers of citizenship education, we believe that the changes we advocate for
+are not possible without collectively working to understand and support classroom
+teachers, especially during these times. The work in this volume would have us
+take seriously understanding the big picture but acting in the everyday; teaching and
+working for democracy; respecting each other across our similarities and differences
+as intellectual workers; understanding the importance of personal narrative, identity,
+memory, and agency; working in union and solidarity; and supporting and mentoring
+the novices amongst us. We add to this a call to consider more empowering ways of
+understanding and enacting citizenship, in our classrooms and beyond.
+
+
+
+References
+
+Apple, M. W. (1979). What correspondence theories of the hidden curriculum miss. The Review of
+  Education/Pedagogy/Cultural Studies, 5(2), 101–112.
+Breaks, S. (2012). Why I hate school but love education. YouTube. https://www.youtube.com/watch?
+  v=y_ZmM7zPLyI
+Bryman, A. (2016). Social research methods (5th ed.). Oxford University Press.
+Carr, P., Zyngier, D., and Pruyn, M. (Eds.), (2012). Can educators make a difference? Experimenting
+  with, and experiencing, democracy in education. Information Age Publishing.
+Cary, L., & Pruyn, M. (2021a). Auto-ethnographic reflections upon ‘lived citizenship’ as curriculum
+  space in the context of the Australian Curriculum. The social educator.
+Cary, L., & Pruyn, M. (2021b). Lived citizenship. In J. Fischer, & G. Mazurkiewicz (Eds.), The
+  personal, A place, our context. Palgrave Macmillan.
+Cary, L., Pruyn, M., & Austin, J. (2015). Australian citizenship in interesting times/Curriculum,
+  culture and immigrants as contested terrain. Qualitative Research Journal, 15(2), 228–240.
+  https://doi.org/10.1108/QRJ-01-2015-0014
+Darder, A. (2012). Neoliberalism in the academic borderlands: An on-going struggle for equality
+  and human rights. Educational Studies, 48(5), 412–426.
+Darder, A. (1991). Culture and power in the classroom. Bergin & Garvey.
+
+[p. 270]
+
+270                                                                                  M. Pruyn et al.
+
+Denzin, N. K., & Lincoln, Y. S. (2008). Collecting and interpreting qualitative materials (3rd ed.).
+  Sage Publications.
+Dewey, J. (1916). Democracy and education. Project Gutenberg.
+Fischman, G. E., & Haas, E. (2012). Beyond idealized citizenship education: Embodied cognition,
+  metaphors, and democracy. Review of Research in Education, 36(1), 169–196. https://doi.org/10.
+  3102/0091732X11420927
+Fletcher, B. (2015). Neoliberalism has created new system of dual citizenship for the poor and
+  the 1%. Alternet, News & Politics. https://www.alternet.org/2015/05/neoliberalism-has-created-
+  new-system-dual-citizenship-poor-and-1/
+Freire, P. (1970). Pedagogy of the oppressed. Continuum.
+Freire, P. (1998). Pedagogy of freedom: Ethics, democracy, and civic courage. Rowman & Littlefield.
+Galletta, A., & Cross, William E. (2013). Mastering the semi-structured interview and beyond:
+  From research design to analysis and publication.
+Geertz, C. (1983). Local knowledge: Further essays in interpretive anthropology. Basic Books.
+Giroux, H. A. (1988). Literacy and the pedagogy of voice and political empowerment. Educational
+  Theory, 38(1), 61–75.
+Global Climate Strike (2021). https://globalclimatestrike.net
+Gramsci, A. (1970). Schools and Education. Australian Left Review, 1(26), 71–79.
+Heggart, K. (2021). The links between activist citizenship education and student voice. Connect,
+  247, 30–31.
+Heggart, K. (2020). Activist citizenship education: A framework for creating justice citizens.
+  Springer Nature.
+Holman Jones, S. (2007). Autoethnography. Wiley.
+Lawy, R., & Biesta, G. (2006). Citizenship-as-practice: The educational implications of an inclusive
+  and relational understanding of citizenship. British Journal of Educational Studies, 54(1), 34–50.
+  https://doi.org/10.1111/j.1467-8527.2006.00335.x
+McLaren, P. (2019). God and governance: Reflections on living in the belly of the beast. Postdigital
+  Science and Education, 1(2), 311–334.
+McLaughlin, T. H. (1992). Citizenship, diversity and education: A philosophical perspective.
+  Journal of Moral Education, 21(3), 235–250.
+Parker, W. C. (2014). Citizenship education in the United States: Regime type, foundational issues,
+  and classroom practice. In L. Nucci, D. Narvaez, & T. Krettenauer (Eds.), Handbook of moral
+  and character education (pp. 363–383). Routledge.
+Peterson, A., & Tudball, L. (Eds.), (2017). Civics and citizenship education in Australia :
+  Challenges, practices and international perspectives. Bloomsbury Academic.
+Pruyn, M. (1994). Becoming subjects through critical practice: How students in one elementary
+  classroom critically read and wrote their world. International Journal of Educational Reform,
+  3(1), 37–50.
+Ross, E. W. (2017). Rethinking social studies: Critical pedagogy in pursuit of dangerous citizenship.
+  IAP.
+Ross, E. W., & Vinson, K. D. (2013). Resisting neoliberal education reform: Insurrectionist
+  pedagogies and the pursuit of dangerous citizenship. Cultural Logic, 31(1), 1–32.
+Stake, R. E. (1995). The art of case study research. Sage Publications.
+Van Maanen, J. (1988). Tales of the Field. University of Chicago Press.
+Wallerstein, I. (2003). Citizens All? Citizens Some! The making of the citizen. Comparative Studies
+  in Society and History, 45(4), 650–679. https://doi.org/10.1017/S0010417503000318
+Westheimer, J., & Kahne, J. (2004a). What kind of citizen? The politics of educating for democracy.
+  American Educational Research Journal, 41(2), 237–269.
+Westheimer, J., & Kahne, J. (2004b). Educating the “good” citizen: Political choices and pedagogical
+  goals. PS: Political Science & Politics, 37(2), 241–247.
+
+[p. 271]
+
+Understanding Citizenship, Supporting Students …                                              271
+
+Marc Pruyn is a senior lecturer and academic in the School of Curriculum, Teaching & Inclu-
+sive Education within the Faculty of Education at Monash University. His research and teaching
+focus on the humanities and citizenship, social, multicultural and social justice education. He is
+co-founder of the ‘Youth Citizenship Project’, a community-based research initiative seeking to
+understand and support the ways in which Victorian youth understand and live their ‘citizenship
+identities’.
+
+Dr. Elham M. Foomani is a teaching associate and academic in the faculties of Education and
+Arts at Monash University. Her research interests lie in Education for Social Justice, Gender
+Studies and Citizenship Education. She is a senior research assistant in the ‘Youth Citizenship
+Project’ that seeks to understand identity, belonging and citizenship among youths in Australia.
+Currently, she is the project manager for the Civics and Citizenship Professional Learning
+Program, a collaboration between Monash University and Australian Catholic University which
+is funded by the Victorian Curriculum and Assessment Authority.
+
+Dr. Urmee Chakma is currently a teaching and research associate in the Faculty of Education,
+Monash University, Australia. Her areas of research interest include education for Indigenous
+Peoples, diasporic communities, citizenship studies, power and social justice. She is the project
+manager for the ‘Youth Citizenship Project’ that is exploring how youths in Victoria understand
+identity, citizenship, belonging and inclusion.
+
+Lisa Cary PFHEA is the deputy director, Educational Development Services at La Trobe Univer-
+sity. She started her career as a secondary teacher here in Western Australia in the 1980s. Since
+then, however, she has taught, studied and conducted research on citizenship and social education
+in educational contexts in Australia, Canada and the United States of America.

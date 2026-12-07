@@ -1,0 +1,683 @@
+[p. 29]
+
+The Profession That Eats Itself:
+Addressing Teacher Infighting
+
+Rebecca West
+
+
+
+
+Abstract This chapter describes the way that the teaching profession is scored
+through with fault lines that are often invisible to external stakeholders, and even to
+many teachers themselves. These fault lines take the form of divisions within schools,
+within schooling systems, between the different systems in Australian education,
+and even in online spaces. Despite increasingly vocal calls for parents and policy-
+makers to trust teachers (Sahlberg & Walker, 2021), for many within the profession,
+the first hurdle to overcome is trusting one another. This divisiveness even finds
+voice within online fora, where teachers become divided by platform, as well as by
+distinctions carried over from their school settings. This is a dangerous environment,
+and contributes to teacher demoralisation and inefficiency. It also stops teachers
+working together to improve their own working conditions. The chapter closes with
+some thoughts on how teachers may address these fault lines, to heal the profession
+and allow for schools to become sites of active democracy.
+
+
+
+1 Teacher Infighting
+
+In an industry where success is best achieved among an atmosphere of support,
+guidance and positivity, teachers can often be their own worst enemy. From early
+childhood education through to higher education, teachers can be highly judgemental
+of their own performance and achievements. This assessment is often not limited to a
+critique of their own practice and may extend to their colleagues, such as the teacher
+down the hall, the teacher in the next suburb and even the teacher in the next state.
+Although hailed as a profession of nurturers and carers, it appears that this pastoral
+side often extends only to the students in their care, and not to their colleagues. Of
+course, actions such as these are not limited to educational settings—yet the vital
+importance of education, and its constant appearance in media narratives, means
+that these criticisms cast uncertainty on the quality of educators in the Australian
+education system and the values held by those responsible for the development of
+
+R. West (B)
+New South Wales Department of Education, Paramatta, NSW, Australia
+e-mail: rewest81@gmail.com
+
+© The Author(s), under exclusive license to Springer Nature Singapore Pte Ltd. 2022   29
+K. Heggart and S. Kolber (eds.), Empowering Teachers and Democratising Schooling,
+https://doi.org/10.1007/978-981-19-4464-2_3
+
+[p. 30]
+
+30                                                                                R. West
+
+future generations. Teacher infighting can affect society’s perceptions of teachers
+and the education profession, and this results in people questioning the value of
+educators, and the education system itself.
+   The experiences, knowledge and perspectives presented in this chapter come from
+my 18-year teaching career in the New South Wales (NSW) public education system.
+These comments are my own and are not official statements from the NSW Depart-
+ment of Education (DoE), or any of my previous employers. While these examples
+are localised to my Australian and New South Wales centric experience, I feel these
+tensions exist in all systems around the world. The comments I make here about
+teacher infighting are relevant and present in many other jurisdictions. This chapter
+examines observable behaviours of teachers, and educational leaders, and embeds
+challenges for upholding the role of schools in Australian democracy, narrowed into
+3 focus areas:
+• Within schools and their systems
+• Across schools and their systems
+• Online
+    This chapter recognises the existence of actual, physical violence that occurs far
+too frequently in Australian schools. Such violence is completely unacceptable. The
+figures are startling: during 2019, Workcover accepted 291 assault and occupational
+violence claims from teachers. That’s 1.5 claims for every one of 194 school days
+(Lynch, 2020). Principals appear to be particular targets: more than 40% of principals
+reported being a victim of physical violence in 2019 compared to, up from 27.3% in
+2011 (Riley et al., 2020) and more than one-third of Queensland school principals
+were physically attacked by a parent or student in 2018 (Lynch, 2020). These are
+confronting statistics and I certainly don’t intend to minimise the dangers posed
+by physical violence. However, this chapter will focus on other, often overlooked
+forms of violence, including intimidation, bullying and incivility. In particular, I am
+focusing on those acts perpetrated by teachers, leaders and Education support staff
+within, and against, the profession itself.
+    This is a pressing issue, as Sheehan et al. (2020) note. They surveyed Work-
+place Health and Safety (WHS) concerns among union members in education and
+found that 77.6% of members had experienced intimidation, among other patterns of
+incivility, aggression and violence. There is a corpus of research focused on Teacher-
+targeted bullying and harassment (Billett et al., 2019; Fogelgarn et al., 2019; Kõiv,
+2015) which aims to explore where and why these patterns of bullying and harassment
+occur from the perspective of someone within the teaching profession. Everyone is
+entitled to a safe workplace and one could easily deem that a work environment with
+patterns of incivility is not a good work environment.
+    In particular, this chapter focuses on the origins of these behaviours. The release
+of the Gallop Inquiry (2021) provided evidence of the growing teaching and admin-
+istrative responsibilities on teachers. The inquiry reported that these responsibilities
+have created a high level of intensity and complexity in the work that teachers are
+expected to do and yet, compared with other professions, salaries have declined. This
+creates more stress in an industry that already has a high level of stress considering the
+
+[p. 31]
+
+The Profession that Eats Itself …                                                    31
+
+importance of the work that teachers do every single day. These increased complex-
+ities create a strained work environment and this in turn means that interactions
+between colleagues become more negative than intended.
+
+
+
+2 Engaging Professionally Within Schools and Systems
+
+Even when a teacher is dedicated to their role as one who inspires others, this commit-
+ment isn’t always extended to the colleagues with whom they work. The Australian
+Professional Standards for Teachers (APSTs) have been set by the Australian Institute
+for Teaching and School Leadership (AITSL). These standards provide a framework
+to govern the teaching profession across Australia and include the standard ‘Engage
+professionally with colleagues, parents/carers and the community’ which consists of
+expectations around ethics, responsibility, compliance, and the conduct expectations
+of systems and schools (AITSL, 2017). These standards are further clarified and
+explained through various systemic documents, policies and codes such as a ‘Code
+of Conduct’ (NSW Education, 2021). Despite this being in place, this stipulation
+of contractual obligations does not prevent adults from engaging in behaviour that
+was traditionally a focus more commonly associated with students: bullying. Media
+reports in recent years have shown the scope of workplace bullying that exists in
+Australian schools. Teachers and school leaders report examples such as repetitious
+corridor gossip, public belittling and power struggles between members of staff. This
+points towards the existence of a bullying culture that is difficult to combat (Martin,
+2017). The level to which these behaviours can impact a person, or a school culture,
+depends on the complexity of the experience and how these behaviours are managed
+by school leadership and systems in place to combat this. This is not only a school-
+level concern but is also experienced in the corporate sector of educational systems
+such as the regional or state level (sometimes referred to as head office, much like
+other state-wide businesses would have a head office).
+   It’s hard to imagine that corridor gossip is something that can exist in workplaces
+such as schools, especially when one considers how busy teachers are: they often
+state that their time is so limited that they barely have time for lunch and doing their
+job: teaching. Yet, it does happen and can meet the definition of workplace bullying.
+Gossip and bullying aren’t limited to boundaries set by rank or faculty. Teachers
+might gossip about other teachers, their leaders or even administrative staff in the
+school and vice versa. In most school systems, there are similar staffing structures
+where the Principal is the head of the school and supported by an executive leadership
+team. In NSW public schools, this would be comprised of Deputy Principals, and
+Assistant Principals/Head Teachers. Schools with less than 500 students in the NSW
+public system aren’t staffed with a Deputy Principal, which can create an additional
+workload to the Assistant Principals within that school and minimise the level of
+support available to teachers that would otherwise be available in larger schools.
+Each leader has a team of staff to supervise and monitor their development. For
+example, an Assistant Principal might supervise the team of teachers teaching Year
+
+[p. 32]
+
+32                                                                              R. West
+
+5 and Year 6. This Assistant Principal is usually also a teacher within that team, but
+has the additional responsibilities of monitoring teaching programmes and teacher
+performance.
+    These leadership positions are essentially managerial roles where power imbal-
+ances can impact the relationship between the teacher and their supervising leader.
+An example of this is when a personality clash impacts clear communication and
+implies something that was not intended. Even if a supervisor has the best intentions
+and positive interactions with their team member, the title that the supervisor carries
+has a level of importance that could create an unintended negative impression upon
+the teacher, depending on their previous experiences with a supervisor. This could
+impact communication or engagement between the parties in both a positive and
+negative way. It can lead to misunderstandings about bullying behaviour as a super-
+visor has the responsibility of making sure someone else is performing their job as
+expected. The supervisor is expected to have the training, knowledge and experience
+to be able to know the employee rights and responsibilities as well as the ability
+to guide their team as needed. The team may not have this same knowledge and
+if their work performance is scrutinised or critiqued, the team member might feel
+attacked or bullied. Is it bullying, or is the team member being asked to fulfil their
+responsibilities by someone who hasn’t communicated this professionally?
+    These power imbalances and misinterpretations can lead to disengagement in
+relationships and possible descent into negativity, gossip and internal rifts. It could
+possibly be that the main source of teacher infighting is the inability or lack of
+willingness to perceive things from another person’s perspective. Teachers would all
+benefit from training and development in emotional intelligence during their early
+years of teaching—or throughout their undergraduate studies. It’s not uncommon
+to hear school leaders comment that the hardest part of the job is not working with
+children—instead, it’s working with adults.
+    A difficult scenario for most is when they feel a colleague has undermined them—
+this could be by a peer or a faculty supervisor. Young or beginning teachers often
+experience this when a more experienced teacher steps in and takes over a lesson
+or when they give students different information to the class teacher. This can also
+happen with the roles reversed. There are experienced teachers who recount times
+when supervising a Pre-Service or beginning teacher who stepped in and told the
+experienced teacher that their pedagogies are outdated, old or not innovative. Regard-
+less of which situation occurs, this demonstrates reluctance or refusal to see things
+from someone else’s perspective and can cause disruption in the dialogue between
+teachers.
+    As stated earlier, teachers already have a significant workload. However, that
+is not the only factor that contributes to the large numbers of teachers leaving the
+profession. One must consider what the impact of repeated negative experiences with
+colleagues is, and how that contributes to the tension and ultimately the decision by
+many young teachers to leave. Furthermore, it is also worth questioning how that
+contributes to poor learning outcomes for students.
+
+[p. 33]
+
+The Profession that Eats Itself …                                                     33
+
+3 Engaging Professionally Across Schools and Systems
+
+In addition to the conflict within school and their systems, there are additional arenas
+where conflict can occur: these are across educational jurisdictions. This often takes
+the form of specific groups of teachers and specific kinds of schools being ignored
+or offered only minimal representation within public narratives about education. For
+example, there is a shameful disregard for teachers and educational leaders working
+with children in juvenile incarceration, hospital schools and Schools for Specific
+Purposes (SSP, also known as ‘Special Schools’). This is even stranger considering
+that teachers complete their training together, studying the same subjects, attending
+the same practical experiences and developing personal relationships over years of
+higher education, yet they are often absorbed by the narrative of the sector in which
+they’re employed. Some of these divisions are presented below: they include public
+vs private, early childhood vs primary, city vs country, large vs small and so on.
+
+
+
+3.1 Public vs Private
+
+In the Australian Education system, schools are divided into Government (or public)
+and non-Government or Private (comprising systems like Catholic and Independent
+schools’ systems) systems (Gillespie, 2014). There remains an ongoing and highly
+contentious debate about whether an education in a public school is preferential to
+one in a private school. This debate continues to resurface and remains fuelled by
+media reports and political decision-making. This debate is not prosecuted solely by
+parents or policy-makers; indeed, teachers themselves often have strong views about
+this, too. This is confusing, considering many of these teachers are trained alongside
+one another throughout university before becoming a contracted employee of their
+chosen sector—and indeed, for many teachers, it’s less of a choice of sector and
+more about where they can find employment. There are those who advocate for the
+need to have a faith-based system while there are others that will simply maintain
+that their system is just ‘better’ (Gillespie, 2014). Public teachers maintain that they
+are the most inclusive, and therefore better, system as they do not follow the same
+selection protocols as private/independent schools. Opinions on this matter can get
+very heated especially when it comes to the matter of government funding and who
+deserves it the most. I have known public teachers who have had very negative
+experiences when engaging with teachers from the private/independent sector. A
+common refrain is that public school teachers felt that they were looked down on
+by their independent colleagues. As a public educator, I have never actually directly
+experienced this negative behaviour from colleagues in the private sector; instead, the
+imbalance has been more implied. When you hear about the extra resources available
+in private schools and the opportunities afforded their students and staff, it highlights
+a significant gap that exists. While no one has ever said to me ‘we have things better
+than you’, sometimes that thought lingers in the air.
+
+[p. 34]
+
+34                                                                              R. West
+
+3.2 Early Childhood vs Primary vs Secondary
+
+There are also clashes between high school teachers and primary school teachers
+about who works hardest and who is the most valuable. This argument seems quite
+childish—but they are picked up by the media and repeated. For example, other
+teachers have described Early Childhood Educators (ECEs) as glorified babysitters
+(Shpancer et al., 2008). This notion could be exacerbated by the far lower rates of
+pay for ECEs, and therefore their perceived worth. How baffling to think that those
+caring for the earliest stages of learning and development are so easily cast aside,
+especially when everything shows the massive benefits of their impact on students
+learning outcomes!
+   Pasi Sahlberg, currently the professor of Education Policy at the University of New
+South Wales in Sydney, Australia, has sought to start a conversation about improving
+educational practices by sharing successful models of teaching and learning practices
+from Finland and worldwide. His discussion (Sahlberg & Doyle, 2020) on the impor-
+tance of play and play-based learning has highlighted the value of early years learning
+practices that has previously been disregarded by many in the primary or secondary
+education sector. From this, a slow, yet growing, shift in the attitudes of primary
+teachers towards early childhood educators has emerged as they have adapted their
+classroom practices to include play-based learning strategies and appreciate the level
+of planning, preparation and curriculum that is involved in these practices: it is not
+simply a case of putting out random toys for kids to play with. It involves strategic
+planning and many observations of student needs that are linked to curriculum in
+ways that are meaningful for students to learn. Perhaps, in this case, there is hope
+that this infighting might soon become a thing of the past.
+   Another example of this division is the disconnected and almost patronising atti-
+tude felt by primary teachers from secondary teachers. Primary teachers report
+that the secondary teachers insinuate that all primary teachers do is worksheets
+and colouring. Another criticism is that primary teachers aren’t curriculum experts
+because they don’t have a degree in that field and it’s not a dedicated focus area
+of teaching—instead, they are ‘generalists’. Of course, primary teachers are equally
+able to criticise secondary school teachers, too. Primary teachers will comment that
+they are more caring than high school teachers, that they know their students better
+and that they have better relationships with family and community because primary
+school is the first entry point to school. There are some who will tell high school
+teachers that they cannot make a difference in their students’ learning when they
+only see them a few periods a week. All these opinions do is highlight the inexperi-
+ence teachers have in what it is like to work across various educational settings and
+contexts. Little consideration is given to what it is like to walk in the other person’s
+shoes—or to teach in another’s classroom!
+
+[p. 35]
+
+The Profession that Eats Itself …                                                     35
+
+3.3 City vs Country (or Otherwise Known as Metropolitan vs
+    Rural and Remote)
+
+It has been suggested that rural education is too often viewed from an outsider’s lens
+rather than through a rural agenda (Wallace & Boylan, 2007). It does not matter if
+a teacher is in the public or private sector. When a person makes the change from
+the city to the country, the differences in education are prominent. From a general
+viewpoint, country settings have less technology; the city has more excursions. Fewer
+relief teachers are available in the country which means country teachers are less
+able to attend professional learning. In some cases, there are more teachers in the
+city volunteering for additional roles, merely as a means to fill out their CV and
+gain permanency. Only those who have worked in both types of regions will truly
+understand that both have their advantages and disadvantages. Our current means for
+gauging the impact of education in the country are skewed as everything is dependent
+on context, and therefore unable to be measured accurately (Education Matters,
+2017). For example, in the country, there are fewer opportunities for excursions and
+professional learning, but this is often replaced by the benefits of community events,
+knowing your students and their families well, and creating long-lasting supportive
+networks that will support you and your school for decades as you teach multiple
+generations from one community. In the city, you have access to more resources and
+experiences but are also working in extremely overpopulated schools and could go an
+entire year without meeting some of your students’ parents. Another prominent issue
+for rural schools is high level of students being taught by teachers that are working
+outside their field of expertise. If you are in a rural setting, you’re more likely to be
+taught by someone who doesn’t have a degree in what they’re teaching (Wallace &
+Boylan, 2007), and this does raise concerns about the educational experience of
+students. Unfortunately, rather than a recognition of the advantages of either setting,
+and a mature discussion about how to make the most of the opportunities available,
+this divide has proven to be another point of contention between teachers who often
+argue about where it’s best to teach. This is definitely an area of conversation where
+teachers absolutely need to unite and support one another.
+
+
+
+3.4 Large Schools vs Small Schools
+
+As stated earlier, sometimes the voices of specific groups of teachers are left out of
+debates about education. The division between teachers in small and large schools is a
+good example of this. According to the NSW Education staffing entitlements (2018),
+a small school is one with 112 students or less enrolled, or in the case of a K-2 school,
+it is 77 or less students enrolled. A common misperception is that small schools only
+exist in rural and remote areas. Small schools can be found in metropolitan areas as
+well and are expected to be able to perform similarly to large schools just because
+they have access to the same resources and services as a large school. Of course, this
+
+[p. 36]
+
+36                                                                               R. West
+
+ignores the specific challenges that are present within small schools. Small schools
+encounter many barriers, regardless of whether they are a remote or metropolitan
+school, and this can lead to the misperception that they underperform because of those
+barriers. Another misperception is that there is less variety in small schools due to the
+smaller staffing and limited resources. A small school can have just as much diversity
+and access to innovative resources as a large school. These misperceptions are felt
+among teachers of a smaller setting when they are not included in combined school
+activities such as sports days, professional learning or in externally coordinated
+programmes that are designed for larger groups. Professional learning or resources
+that are used as examples of what can be done in schools rarely uses small schools
+as an example, leaving small schools to essentially fend for themselves. The NSW
+Teachers Federation even has a Small Schools Committee to provide additional
+support to these schools, knowing the complex nature in which these schools operate
+(NSW TF, 2020, 2021).
+
+
+
+3.5 Mainstream vs Schools for Specific Purposes (SSP)
+
+It has been extremely disappointing in recent years to see how many teachers are
+unaware of what SSP schools are and the great support they provide for students
+with moderate to high needs. Many don’t know what the acronym means, and even
+when you explain what the acronym stands for, they still ask ‘What’s that?’ and I
+have to resort to saying ‘a special school’ so they can connect the dots. The students
+that attend an SSP can be experiencing a wide variety of complexities that include
+behavioural, cognitive and social/emotional needs. In NSW schools, students are
+enrolled based on detailed applications that are compiled through a rigorous process
+of reports which can come from paediatricians, school counsellors and psychologists,
+speech pathologist, occupational therapist and the school learning support team.
+    There is an ongoing conversation about inclusive education practices for students
+and that has caused somewhat of a rift between mainstream teachers and SSP teachers
+as the opinions differ across a great spectrum. The fact that many do not even know
+what these specialised teachers do on a daily basis and yet hold an opinion that SSP
+schools shouldn’t exist is a blatant disregard for the difficult nature of their context
+and the hard work that goes into supporting their students. Many SSP teachers have
+worked across both mainstream and specialised settings and have the experience
+to compare the different educational settings, whereas most mainstream teachers
+have never set foot in a specialised setting, such as an SSP school. SSP teachers
+often feel left out of professional learning as it targets mainstream teachers. In my
+own conversations with SSP teachers, they have shared experiences of being called
+babysitters, of ‘having it easy’ because they have fewer students, being told that
+they don’t actually teach curriculum, and even told they couldn’t handle being in
+the mainstream setting because you have to ‘programme and teach properly’. It’s
+baffling (and disgusting) to know these comments have come from fellow teachers,
+and also quite obvious that people making these comments have never truly seen
+
+[p. 37]
+
+The Profession that Eats Itself …                                                  37
+
+the dedication, hard work and curriculum-focused programmes provided by SSP
+teachers.
+
+
+
+3.6 Mathematics vs English vs All Other Learning Areas
+
+Another area that leads to teacher infighting is the question of relative importance
+of the different key learning areas (KLAs). This often is limited to debates about
+which is the most important—English or Mathematics—but at times, it can be an
+argument about whether too much focus is placed on Mathematics and English,
+to the detriment of other KLAs. The subject debate is much stronger in secondary
+school than primary school—but it can happen in primary schools, nonetheless.
+There is ongoing dialogue about the importance of developing literacy skills and
+how those skills impact learning in all other areas, such as understanding worded
+problems in mathematics. This has become such a large focus that it seems to be
+overshadowing the importance of all other Key Learning Areas. We acknowledge
+English and Mathematics so distinctly but then a whole group of specialised educators
+seem to get lumped under one banner of ‘other subjects’. Art, physical education,
+music, industrial arts, drama and more take a back seat in the conversation when
+we talk about how our students compare to the rest of the world. The Programme
+for International Student Assessment (PISA) is a global assessment that measures
+students, at 15 years of age, on their ability to solve real-world problems using
+their mathematics, reading and science skills (Thomson et al., 2019). The ongoing
+results show a consistent decline in the results of Australian students since the year
+2000. This drives further discourse into the need for better English, Mathematics and
+Science programmes and away from all other learning areas. Saubern (2010) shares
+the notion that students would perform better if allowed to engage in more creative
+subjects. Saubern (2010) shares the experiences of how creative programmes, such
+as visual arts, music and dance, can support students in achieving and even creating
+pathways for future education. These programmes were deemed to be more sustained
+and supported by the community which in turn improved rates of student attendance
+and the level of engagement in the classroom.
+
+
+
+3.7 Pedagogy
+
+As contemporary learning has become future-focused, it has highlighted a particular
+group of teachers that prevent a shift within learning systems. These are those that
+are unwilling to change their practice as education changes. Teachers who consis-
+tently make the case that things can remain the way they have always been, because
+it has worked fine for them so far. This type of debate can be challenging and isn’t
+necessarily a generational factor. There are many very experienced teachers who
+
+[p. 38]
+
+38                                                                              R. West
+
+integrate technology, utilise flexible learning and embrace future-focused pedago-
+gies. It’s the nature of those who cannot demonstrate lifelong learning practices
+who will create a stagnant conversation that reverts to cyclic arguments and can
+sometimes lead to performance concerns under the code of conduct. There are
+some teachers who support their own pedagogical practices while publicly deni-
+grating differing approaches, for example the debate between inquiry learning vs
+direct/explicit instruction. This is polarising and becomes an ultimately pointless
+debate as it is a matter of personal preference based on experiences and own school
+context. The fact that we have codes of conduct for teachers is evidence that behaviour
+among teachers is not always positive or professional.
+
+
+
+4 Online Teacher Infighting
+
+There are many different online mediums and networks available for teachers to
+explore and to learn from one another. Yet, they can become a dangerous platform
+for teachers too, and in many ways can exacerbate and increase the scale of any
+teacher infighting. Social media is a place where one can take thoughts that would
+never be said in person, and instead they can be recorded in a comment thread, for all
+to see, and forever remain online. These comments in public forums can come from
+parents and current or even ex-students. These kinds of comments are often easier
+for teachers to ignore, or to rationalise based on the ignorance of the commenter. But
+when these types of comments are made in private forums, by colleagues, it presents
+a much more difficult challenge to teachers. Online mediums become a place where
+cyber bullying is rife, along with plagiarism, and a high level of unwarranted and
+unjustified scrutiny. Maine (2017) reports on research that estimates a ratio where
+for every one negative encounter, a person needs five positive encounters to be able
+to counter balance the negative effects. It’s very difficult to get this kind of balance
+in the online sphere, especially when many negative contributions are done under
+anonymity. Twitter, Facebook and Instagram are all examples of this.
+
+
+
+4.1 Twitter
+
+I joined Twitter in 2016 as my peers recommended it as a place for professional
+accounts, collaboration and a way to stay connected to the most current research
+and practice. For the most part, I control my own algorithm by focusing on interac-
+tions that are dedicated to professional development, positive dialogue, educational
+discussions and supporting teachers. However, this has not gone without observing
+the complete opposite occur where educators and educational leaders have been
+publicly mocked, shamed, name-called and accused of causing offence, sometimes
+by teachers. Those who hold political positions linked to education have also been
+on the receiving end of these negative interactions by people who have profiles that
+
+[p. 39]
+
+The Profession that Eats Itself …                                                       39
+
+specifically identify them as teachers, educators or educational leaders. Teachers
+spend so much time battling the effects of cyber bullying on our students, yet there
+seem to be many engaging in these behaviours against their peers, politicians and
+employers.
+
+
+
+4.2 Facebook
+
+Many teachers use personal accounts to join groups on Facebook that are dedicated
+to educational conversation and sharing resources in an open and free platform.
+There are some teachers who create a more business-style account in order to share
+resources openly and then there are actual education-related business that promote
+and sell professional learning, teaching programmes or resources. Within the group
+platforms, teachers will often ask questions or instigate conversations to gauge what
+other teachers are doing. Ideally, this is a great way for teachers to build their capacity
+and develop consistent teacher judgement. Unfortunately, some take the judgement
+part too seriously and use this as an opportunity to tell people that they are doing things
+wrong or casting judgement on the performance of the teacher posting to the group.
+I have seen teachers commenting about the spelling or grammar of a person posting
+to a group. It often reminds me of an article titled ‘People Who Constantly Point Out
+Grammar Mistakes Are Pretty Much Jerks’ (Macdonald, 2017) which discusses a
+study completed in the University of Michigan where ‘there were definitely certain
+personality types that judged the typo-riddled applicants more harshly’. Thankfully,
+there are still quite extroverted contributors to these online conversations who focus
+on the positive opportunities to engage and develop their own skill sets (or the skill
+sets of their peers). Bergviken Rensfeldt et al. (2018) discuss their study on the use
+of online groups of teachers on social media, such as Facebook. They found that
+while there are positive short-term benefits to professional discourse on Facebook,
+there are long-term effects for ‘diminished professionalism and expertise of teachers’
+(p. 248). I can only imagine that a person would continue to engage in that forum,
+provided they were receiving the 5:1 ratio of positive to negative interactions. If not,
+will they continue to participate for the benefit of their own learning, or the learning
+of others, or will they just withdraw from the experience completely.
+
+
+
+4.3 Instagram
+
+Of all the online forums teachers can engage in, I believe most would agree that Insta-
+gram is the world of picture-perfect classrooms. It’s a compilation of colourful walls,
+cute lanyards and promotions for some kind of exclusive teacher package. Carpenter
+et al. (2020) discuss why educators use Instagram and that the platform itself uses
+visual methods, which deliver content that primarily focuses on the cosmetic aspects
+of teaching and not as grounded in professional learning of education. There are
+
+[p. 40]
+
+40                                                                                R. West
+
+teachers who use Instagram to promote their Teachers Pay Teachers store where
+they sell teaching resources. Instagram is a more positive space in comparison to
+others where comments are very positive and supportive. The negative aspect of this
+platform comes more intrinsically where teachers feel they can’t live up to the high
+expectations of creating a perfect classroom. A classroom that is always tidy, painted
+with creative murals, full of the latest Kmart supplies or even the perfectly lined up
+storeroom with labelled containers. There are teachers on Instagram who show their
+teacher outfits every day. Often with the latest styles and accessories, sometimes in
+partnership with a boutique. If you’re a teacher like me scrambling each morning to
+get kids teeth cleaned and run a brush through your hair, then you don’t have the time
+(or the money) for this dedication to appearance. For me though, I don’t care that
+other people are doing this. For some people, this can make them feel like they’re not
+quite doing enough or that they just don’t have their life together. It’s never explicitly
+said and not even implied. But it does give off some seemingly unnatural persona of
+a teacher that isn’t really accurate when we know how messy and chaotic the daily
+life of a teacher can be.
+
+
+
+5 Final Thoughts
+
+Even when we try to empower teachers or recognise the great things they do, there is
+always some kind of negative response or backlash. From my personal experience,
+I can reflect on the recognition I received early in 2021 as a recipient of one of 12
+Commonwealth Bank Teaching Awards. A prestigious honour in which I became a
+2021 Teaching Fellow. For the most part, I received absolutely lovely feedback and
+congratulations from my employers, peers, friends and of course family. Yet, now
+and then, there would be whispers that would surface. Things like ‘Why should she
+get all the attention?’, ‘There’s other teachers who deserve it too’. Even though these
+comments were very few, they stick with you. And it’s hard to let the negativity sink
+below all the positive sometimes. This is exactly how teachers feel when negative
+things occur. The infighting does not serve us in any way, shape or form.
+   Regardless of the abundance of research and training regarding bullying in schools
+by students, there is still much to be learned about workplace bullying between
+colleagues in schools (Duncan, 2005). In order to be part of the solution, we must
+shine a magnifying glass on what is causing this appalling display of teacher bashing
+that exists within our industry.
+   When we dissect the notion that this all stems from personal behaviours, it really
+points to the need for teachers to develop their understanding of one another and
+gain some insights into each other’s contexts and complexities. There is much to
+be learnt by simply visiting another school and sharing our battles and successes
+together. Our conversations should be guided by a better sense of self and awareness
+of others. This all indicates a need for teachers to have very good skill sets that come
+from emotional intelligence and empathy for our colleagues.
+
+[p. 41]
+
+The Profession that Eats Itself …                                                                  41
+
+   As Jesse Jackson said: ‘Never look down on anybody unless you’re helping him
+up’.
+
+
+
+References
+
+AITSL. (2017). Understand the teacher standards. https://www.aitsl.edu.au/teach/standards/unders
+  tand-the-teacher-standards (accessed 25 April 2021).
+Bergviken Rensfeldt, A., Hillman, T., & Selwyn, N. (2018). Teachers ‘liking’ their work? Exploring
+  the realities of teacher Facebook groups. British Educational Research Journal, 44(2), 230–250.
+  https://bera-journals.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/berj.3325 (accessed 11 July
+  2021).
+Billett, P., Fogelgarn, R., & Burns, E. (2019). Teacher targeted bullying and harassment by students
+  and parents: Report from an Australian exploratory survey. La Trobe University.
+Carpenter, J., Morrison, S., Craft, M., & Lee, M. (2020). How and why are educators using Insta-
+  gram? Teaching and Teacher Education. November 1996. https://www.ncbi.nlm.nih.gov/pmc/art
+  icles/PMC7380928/ (accessed 11 July 2021).
+De Maine, B. (2017). How many good experiences finally outweigh a bad one? Society,
+  wellbeing 15. https://collectivehub.com/2017/05/how-many-good-experiences-finally-outweigh-
+  a-bad-one/ (accessed 26 April 2021).
+Duncan, D. (2005). Staff bullying in catholic schools. Australia & New Zealand Journal of Law &
+  Education 1327–7634, 10(1), 47–58.
+Education Matters. (2017). Rural vs the city. Education Matters Magazine. https://www.education
+  mattersmag.com.au/rural-vs-the-city/ (accessed 26 April 2021).
+Fogelgarn, R., Burns, E., & Billett, P. (2019). Teacher-targeted bullying and harassment in Australian
+  schools: A challenge to teacher professionalism. In Professionalism and Teacher Education,
+  pp. 175–198. Springer.
+Gallop, G. (2021). Gallop inquiry. NSW Teachers Federation. https://www.nswtf.org.au/inquiry
+  (accessed 11 July 2021).
+Gillespie, D. (2014). Free schools. Macmillan.
+Kõiv, K. (2015). Changes over a ten-year interval in the prevalence of teacher targeted bullying.
+  Procedia-Social and Behavioral Sciences, 171, 126–133.
+Lynch, L. (2020). Knives, punches, abuse: Violence against teachers a ‘growing problem’. Bris-
+  bane Times. https://www.brisbanetimes.com.au/politics/queensland/knives-punches-abuse-vio
+  lence-against-teachers-a-growing-problem-20200202-p53wyo.html (accessed 9 August 2020).
+Macdonald, F. (2017, December 12). People who constantly point out grammar mistakes are
+  pretty much jerks, scientists find. https://www.sciencealert.com/people-who-pick-up-grammar-
+  mistakes-jerks-scientists-find (accessed 26 April 2021).
+Martin, B. (2017). Preventing and managing workplace bullying—It’s about cultural change.
+  Independent Education, 47(2), 20–21.
+New South Wales Education. (2018). NSW Department of Education: Teacher staffing enti-
+  tlements. https://www.teach.nsw.edu.au/documents/staffingformulaeguidelines.pdf (accessed 26
+  April 2021).
+New South Wales Education. (2021). NSW Department of Education code of conduct. https://edu
+  cation.nsw.gov.au/about-us/rights-and-accountability/department-of-education-code-of-conduct
+New South Wales Teachers Federation. (2020). Survey shows almost all Australians want federal
+  funding increase to TAFE. Press releases 23rd October 2020. Accessed on 26 April 2021, https://
+  www.rebuildwithtafe.org.au/media
+New South Wales Teachers Federation. (2021). Small schools. https://www.nswtf.org.au/pages/
+  small-schools (accessed 24 June 2021).
+
+[p. 42]
+
+42                                                                                            R. West
+
+Riley, P., See, S.-M., Marsh, H., & Dicke, T. (2020). The Australian principal occupational health,
+  safety and wellbeing survey (IPPE report). Institute for Positive Psychology and Education,
+  Australian Catholic University.
+Sahlberg, P., & Doyle, W. (2020). Let the children play: For the learning, well-being, and life success
+  of every child. Oxford University Press.
+Sahlberg, P., & Walker, T. D. (2021). In teachers we trust: The Finnish way to world-class schools.
+  WW Norton & Company.
+Saubern, R. (2010, January/February). Closing the gap: Arts education in the top end. Teacher: The
+  National Education Magazine, 10–15.
+Sheehan, C., Brodsky, D. N., Shea, T., De Cieri, H., Cooper, B., & Donohue, R. (2020). OHS Survey
+  of Australian Education Union (Victoria) members. Report prepared for the Australian Education
+  Union (Victorian Branch). Monash Business School, Monash University.
+Shpancer, N., Dunlap, B., Melick, K. M., Coxe, K., Kuntzman, D., Sayre, P. S., & Spivey, A. T.
+  (2008). Educators or babysitters? Daycare caregivers reflect on their profession. Childcare in
+  Practice, 14(4), 401–412.
+Thomson, S., De Bortoli, L., Underwood, C., & Schmid, M. (2019). PISA 2018: Reporting
+  Australia’s results. Volume I student performance. Australian Council for Educational Research
+  (ACER). https://research.acer.edu.au/ozpisa/35
+Wallace, A, & Boylan, C. (2007, August). Reawakening education policy and practice in rural
+  Australia. In 23rd National Rural Education Conference Proceedings. Collaboration for success
+  in rural and remote education and training, pp. 15–29.
+
+
+
+Rebecca West is an innovative educational leader. She is currently the deputy principal: Instruc-
+tional Leadership, with experience as a relieving principal. Passionate about equity, creativity and
+innovation, she is a proud public educator, lifelong learner and dedicated leader. In her 19 years of
+teaching, Bec has become a strong advocate for inclusive education, future-focused learning and
+leading positive change. She focuses on fostering collaborative relationships and enhancing educa-
+tion by building the capacity of students, teachers and the community. Bec is dedicated to facili-
+tating quality professional learning for educators and leaders at any point in their career and has
+become known for supporting ongoing development of teachers and students through her YouTube
+channels, ‘Talkin’ Chalk’ and ‘Clever Pickles’. Bec’s commitment to education was recognised
+as an example of how education can transform young students’ lives, especially in disadvantaged
+communities, through the Commonwealth Bank Teaching Awards and became a 2021 Teaching
+Fellow. Most recently, she was named a top 10 finalist for the 2021 Global Teacher Prize.

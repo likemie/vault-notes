@@ -1,0 +1,912 @@
+[p. 61]
+
+Challenges and Possibilities for Global
+Teacher Empowerment
+
+Steven Kolber
+
+
+
+
+Abstract Empowering teachers might seem like a lofty, and perhaps unattainable
+goal. There are many different challenges that seek to prevent this occurring. This
+chapter outlines forces that disempower teachers and those factors that are working
+against an empowered profession for teachers. The nature of neoliberalism and its
+history is described and the manner in which these ideas impact recruitment and
+retention of teachers are analysed. Those groups and organisations working to safe-
+guard conditions and promote teacher excellence are presented and ways that they can
+be leveraged to empower teachers are discussed. Emerging approaches that promote
+teacher excellence through role flexibility and leadership development are proposed
+as possible ways towards empowerment. Finally, possible avenues to pursue solutions
+to empowering teachers are proposed.
+
+
+
+1 Introduction
+
+The empowerment of teachers is an active and purposeful process; it does not occur
+without conscious effort. In order for it to succeed, there is a requirement for an
+awareness of those forces that challenge teacher empowerment, and how they might
+be overcome. It requires more than a nebulous concept such as ‘improving teacher
+status’ or indeed ‘teacher quality’, and it is more nuanced and multifaceted than an
+exploration of teachers’ pay and conditions and the recruitment of ‘better quality’
+candidates. It means giving teachers a voice, platforming and sharing their ideas and
+allowing them to influence important elements of their profession and the work that
+they do. This chapter will provide a grounding of the state of teacher empowerment
+in Australia, and challenges to it; the manner in which groups and actors are working
+to promote it; and finally provide a frame for the types of solutions that may be
+possible.
+
+
+S. Kolber (B)
+Victorian Department of Education, Brunswick Secondary College, Melbourne, Victoria,
+Australia
+e-mail: Steven.Kolber@education.vic.gov.au
+
+© The Author(s), under exclusive license to Springer Nature Singapore Pte Ltd. 2022    61
+K. Heggart and S. Kolber (eds.), Empowering Teachers and Democratising Schooling,
+https://doi.org/10.1007/978-981-19-4464-2_5
+
+[p. 62]
+
+62                                                                              S. Kolber
+
+2 The State of Teacher Empowerment Within Australia
+  and Challenges to It
+
+There are approximately 270,000 teachers working with close to 4 million students
+in 9500 schools across Australia (Heffernan et al., 2019). This is a large group of
+intellectuals, and they are often expected to deal with a great many issues, from
+road safety to consent training. Yet, at the same time, teachers and the profession as
+a whole are regularly derided and criticised, cast as lazy or unintelligent. Broader
+discussions of teacher status often miss the psychological impact that the lack of trust
+and respect displayed through media channels and from the broader community has
+upon those in the profession. The question of teacher status is important, but also
+well-rehearsed. It is the starting point, but not the focus for this chapter (and indeed,
+this whole book). This volume approaches the issue of poor teacher status through
+the lens of the positive and the agential, teacher empowerment. The absence of
+teacher empowerment will have negative impacts upon teacher well-being, workplace
+safety (Lynch, 2020; Sheehan et al., 2020) and ultimately challenge the nature of
+ongoing teacher recruitment in Australia and globally (Singh et al., 2019; Berry,
+2004; Gallant & Riley, 2017; Manuel, 2003; Shine, 2015).
+   There are many threats to teacher empowerment. Below, I discuss concerns
+regarding the retention of teachers (and especially early career teachers), the
+ambiguity of teachers as valued by society and issues related to recruitment of
+teachers.
+
+
+
+3 Ongoing Concerns Around the Retention of Teachers
+
+There are numerous factors that influence the empowerment of teachers. One of
+the most obvious challenges is the ongoing attrition from the profession. Teachers
+gain confidence and are more likely to be empowered the longer they spend in the
+profession; thus the early departure from the profession of teachers means that there
+is less opportunity for both individual and collective empowerment. There are high
+attrition rates within the first five years of a teacher’s career (Goddard & Goddard,
+2006; Kim & Loadman, 1994; Manuel, 2003; Struyven & Vanthournout, 2014).
+According to the media, it’s also widely believed, mostly erroneously (Weldon, 2018)
+that it occurs among 30, 40 or even 50% of teachers (Moore, 2019; Schipp, 2017;
+Stroud, 2017, 2018). It is quite possible that teachers are leaving the profession in
+concerning amounts, but this is difficult to clearly establish (Kelchtermans, 2017).
+However, the impact of this misinformation on teachers is not insignificant either. The
+global trend of newer teachers leaving does serve as a useful bellwether for the frailty
+and insecurity of our profession. We are truly ‘the profession that eats its young’.
+For those who survive these early years, the positive outcomes upon the remaining
+teacher’s well-being are well-established, but less able to be viewed in a reliable,
+or statistically robust fashion. For this reason, at times reliance on union-supported
+
+[p. 63]
+
+Challenges and Possibilities for Global Teacher Empowerment                           63
+
+research is required. These studies often draw from a skewed or limited sample, yet
+the very fact that union-supported research is often the only data available speaks to
+the broader issue of teacher empowerment and the role of democracy within schools
+(Heffernan et al., 2019).
+
+
+
+4 Societal Value and Perceived Societal Value Disconnect
+
+Correlations between teacher status and student outcomes have been tentatively
+established (The Varkey Foundation, 2018), but improving teacher status needs to
+be a focus for its own intrinsic benefits. As will be explored elsewhere in this book,
+stressed teachers create anxious students and we posit the converse is also true. We
+cannot expect exemplary behaviour, teaching or practice from an otherwise over-
+looked and disempowered profession who exist only for the success of their charges,
+never for their own value to, or within society.
+    Recent research (Heffernan et al., 2019, p. 4) exposes a compelling dilemma:
+‘although the public feels that teachers are respected and trusted, this is not transfer-
+ring to teachers feeling underappreciated for the work they do’. Perhaps the simplest
+solution to improving this disconnect would seem to be improving the pay, but this
+does not seem to prove the cure-all that many imagine it to be. Just as the public
+underestimate teachers’ workload, and actual working hours (The Varkey Founda-
+tion, 2018), this goes hand-in-hand with teachers’ perceived lack of equivalence
+between teacher pay and teacher time spent at work (Heffernan et al., 2019). Impor-
+tantly, teachers do not respond to pay incentives as powerfully as other professions
+(Baugh & Stone, 1982; Vegas & Umansky, 2005; West & Mykerezi, 2011), but the
+positive signal that pay equivalence with other high-status professions, would send
+is clear to the well-educated teaching profession.
+    In addition, there is a disconnect between how teachers feel they are valued by
+society, and how society as a whole says that they value teachers. This dichotomy
+is a good illustration of the disempowerment felt by the profession. The 2018
+Teaching and Learning International Survey (TALIS) produced by the Organisa-
+tion for Economic Co-operation and Development (OECD) provides some guiding
+statistics to this discussion of teacher status it must be noted that according to the
+OECD’s website (https://www.oecd.org/education/talis/), this study covers ‘about
+260,000 teachers in 15,000 schools across 48 countries and economies’. However, it
+‘focuses on lower secondary education, but also provides information about primary
+and upper secondary education for those countries that choose either of the options
+that address these levels’. Notably, it does not cover all teachers, or all nations.
+Nevertheless, it provides one of the most extensive and useful starting points for
+discussions of this type. Positive responses (agree or strongly agree) to the statement
+‘I think that the teaching profession is valued in society’ across participating OECD
+nations were 26%, and in Australia, 45%. This can be broken down to 47% for those
+teachers who have been in the profession for 4 years or less, and 44% for those who
+have been in the profession for 5 years or more (Thomson & Hillman, 2019). Despite
+
+[p. 64]
+
+64                                                                               S. Kolber
+
+this fact, teachers’ positive responses to the statement ‘all in all, I am satisfied with
+my job’ was 90%, with 88% from teachers within their first 5 years and 91% for
+teachers beyond that point. This does display a difference between those teachers
+who last beyond the high attrition rate within their first five years. It demonstrates
+that the job itself is rewarding, and by and large, teachers feel that the work they do
+is important. Clearly, then, the answers as to why teachers feel undervalued must lie
+elsewhere.
+    The survey also shows that teachers’ self-reported value within society is low
+among those nations economically developed enough to be included in the OECD.
+Australia’s rating is above this but still depressingly low at 50%. To be clear: the
+survey indicates that teachers are generally satisfied with their job, but do not feel
+valued by society. This speaks to the spheres of influence that teachers can and cannot
+influence. For example, teachers often have a level of control (for the moment, at least)
+over what happens within their own classrooms. However, they are almost completely
+absent from policy discussions. The OECD’s Teaching and Learning International
+Survey (TALIS) data notes that 14% of teachers believe that policymakers in their
+country value their views and only 24% believe they could influence education policy
+(Hollweck & Doucet, 2020; OECD, 2019). There are even issues with teachers
+influencing policy even within their own school which is quite the indictment of our
+‘profession’, which will be discussed in detail later within this chapter.
+
+
+
+5 Recruitment
+
+In addition to the high rate of attrition from the profession and low perception of
+societal value, an extensive survey of union leadership over multiple continents
+and nations found that, for significantly more than half of respondents (60% in
+2015 and 69% in 2018), the teaching profession was not considered attractive by
+teachers in their countries (Symeonidis & Stromquist, 2020). Further, a nationwide
+Australian study by Monash University found that, among the 2444 teachers who
+responded, only 56% reported being satisfied with their job (Heffernan et al., 2019).
+This response is much lower than the previous TALIS data, and it appears to be accel-
+erating, too. It also suggests that these teachers are unlikely to promote the benefits of
+their profession which is likely to further negatively impact recruitment. These data
+points, though different, are highly concerning and should serve as a call to action
+for policymakers and governments. We stand above a cliff of significant teacher
+shortages, both locally and internationally. Indeed, in response to the statement ‘I
+feel that the Australian public appreciate teachers’, 71% of responses were nega-
+tive. Crucially, this piece of research suggested a disconnect between the public’s
+responses to the survey and teachers’ view of this, with 82% of public respondents
+(n = 71,000+) answering in the positive (19% ‘well respected’ and ‘63% moder-
+ately respected’) for views on teacher respect. This pattern of negative perception of
+teaching and its impact on recruitment seems to be a challenge faced within many
+systems, globally.
+
+[p. 65]
+
+Challenges and Possibilities for Global Teacher Empowerment                            65
+
+6 The Underlying Cause: Neoliberalism
+
+The bassline that ties the entire song of teacher disempowerment together can be
+traced back to the broad economic and political shift towards neoliberalism. However,
+rather than explore this concept in detail, which will occur elsewhere in this book,
+a brief history of its development and influence upon education will be provided.
+Neoliberalism is often referred to in a highly disconnected and academic manner
+and is used to explain many faults within liberal views of education specifically. It is
+conceived of as an idea contrary to Keynesianism (the belief in a strong government
+that should intervene to limit some of the excesses of a market economy), neoliber-
+alism is the world view that the capitalist free market and limited support or controls
+will allow human entrepreneurialism to flourish.
+    These ideas took root with Ronald Reagan and Margaret Thatcher, with each
+turning to the perceived most un-entrepreneurial space, education and calling for it
+to be overturned in line with the concept of neoliberalism. The movement towards
+anti-teacher rhetoric in modern times can be traced to ‘A nation at risk’ in the United
+States (Berry, 2011; National Commission on Excellence in Education, 1983) and
+‘The Black papers on Education’ in the United Kingdom (Cox & Dyson, 1969, 1971;
+Pilcher & Wagg, 2005) with Ravitch (2020) proposing that this movement continued
+apace and the ‘disruption playbook’ was pursued within the United States through
+the ‘No Child Left Behind Act’ of 2001, and ‘Race to the Top’ policy of 2009.
+    With England and the United States being Australia’s two dominant allies, this
+line of thinking was quickly mimicked in Australian political rhetoric and soon after,
+policy framing (Fitzgerald, 2011; Mulheron, 2014). This in turn led to the denigra-
+tion of education and increased invasive legislation to this effect which obscured
+the core characteristics of education. Traditional neoliberal ideas position the public
+sector as slow, uninspired and antiquated. This includes the education system. This
+analysis is unfair; for example, Mazzucato (2018) posits the dynamism of the public
+sector and its role in supporting long tail and future-focused investment in inno-
+vations that the free market rarely pursues due to slow returns. Within education,
+COVID-19 and the quick response of remote learning showed this ability to pivot
+and continue with learning, in a way that bucks the dominant rhetoric and thinking
+around public schools as dull, factory-like places (Dintersmith, 2018; Robinson &
+Aronica, 2016; Robinson & Lee, 2011). This contrasts with the vision of ‘Big Ed
+Tech’ and edu-business (Hogan, 2016; Hogan & Thompson, 2017; Selwyn, 2016;
+Williamson & Hogan, 2020) companies as the sole hives of innovation; indeed,
+school, and specifically teachers, can fulfil this role as well. In reality, ‘Big Ed Tech’
+continually refreshes and reframes the same old technologies, focused on simple,
+Pavlovian, Skinner Boxes that appeal to the lowest forms of education and knowl-
+edge (Selwyn, 2019). Though a full exploration of the significant influence of Big
+Ed Tech is beyond the scope of this chapter, it fits neatly between neoliberalism and
+the ‘datafication’ (Biesta, 2005) of education.
+
+[p. 66]
+
+66                                                                              S. Kolber
+
+7 Quantifying Learning, the ‘Neoliberalisation’ of Global
+  Education
+
+At the global level, the Organisation for Economic Co-operation and Development
+(OECD) caters to economically developed nations, while the United Nations Educa-
+tional, Scientific and Cultural Organisation (UNESCO) caters to those nations less
+economically developed. Each group seeks to have a consistent method of assess-
+ment, through the Program of International Student Assessment (PISA) and the
+Program of International Student Assessment-Development (PISA-D) in the hopes
+of gaining an overview of education globally (Gorur, 2011). By doing so, both groups
+are chasing statistical, quantitative measures of many elements that are difficult to
+quantify, and perhaps should remain largely qualitative. With the widespread adop-
+tion of quantitative measurement tying in neatly to the global neoliberal and manage-
+rial world view that so often seems ill-suited to education (Gorur, 2014, 2016), this
+testing agenda opens up pathways for ‘global league tables’. These ought to never
+exist or exist in a form only accessible to those appropriately knowledgeable of
+psychometrics‚ and comparative education researchers. Instead, these tests and their
+reported results lead to ‘policy shopping’ across nations that are completely different
+economically and culturally, seeking to solve human problems with crude, typically
+underfunded and ill-fitting policy structures.
+    It is telling that the PISA test is an Australian ‘innovation’ and that, even with a
+Prime Minister’s commitment to ranking improvements (Gorur & Wu, 2015), our
+nation still cannot improve upon a test that we ostensibly created (Thomson et al.,
+2019). The complexity and even some of the concepts that underpin it are beyond the
+scope of this chapter but are well worth exploring with criticality (Gorur, 2011, 2014;
+Gorur & Wu, 2015). The reason that results have not improved is simple: teachers’
+conditions have not improved, and policies focused on ‘back to basics’ produce
+basic outcomes (Zhao, 2018). This is largely due to inaccurate media reporting on
+these tests and what could be very useful information when engaged with at an
+appropriate level of expertise, becomes a widely misunderstood political football
+that obscures much of the nuance contained within its results. The central question
+need not be, ‘is it possible to compare and contrast systems as intricate as education’,
+but rather, ‘is it worth doing?’. These tests and their reporting lead to simplified
+responses at the policy level, including narrowed curriculum and further pressure and
+disempowerment of teachers (Reid, 2015). Due to the way that these tests simplify
+the complex spaces, teaching occurs in and by making the complexity of the work
+rendered less valuable than a de-identified series of test items.
+    At the global level, teachers have become ‘objects of intervention’ through
+growing teacher and school accountability practices (Heffernan, 2018), standardised
+testing, endless new curricular areas, decentralisation and privatisation (Bascia &
+Stevenson, 2017), under a system of professionalism from above rather than profes-
+sionalism from within (Evetts, 2011) and ‘New Public Management’ (NPM) (Syme-
+onidis & Stromquist, 2020). It is for this reason that the global growth of neoliberalism
+
+[p. 67]
+
+Challenges and Possibilities for Global Teacher Empowerment                           67
+
+and its associated forms of managerialism bring with them work intensification and
+increased demands (MacBeath, 2012) for teachers’ work.
+
+
+
+8 Promoters and Defenders of Empowered Teachers
+
+With those factors that challenge, and limit teacher empowerment foregrounded, it’s
+timely to consider those groups and actors that actively promote or defend empowered
+teachers or seek to lift up those who are not. Admittedly, those groups that can be said
+to be overtly promoting teacher status, in this sense a conception of all teachers and
+the broader profession as being worthy of praise and esteem, are relatively limited. It
+could be suggested that by promoting teacher excellence, organisations are promoting
+broader teacher status, but this is not necessarily accurate as will be explored here.
+
+
+
+9 Safeguarding and Improving Teachers’ Conditions
+
+One way that teachers may engage with policy and have their voices heard is through
+union engagement and activism. Union activism or ongoing discussions with Govern-
+ment (depending on the political climate of the nation, or of the time period) are of
+crucial importance to teacher status as these actions ensure that there is a ‘safe-
+guarding’ effect on the profession (Symeonidis & Stromquist, 2020). Safeguarding
+here means defending or protecting those members whose rights are being threatened,
+halting any backsliding of conditions and improving, by gradations, the workload
+and broader conditions of teachers across agreements in developed nations. It is perti-
+nent to note that in less developed nations, union membership is life-threatening and
+taken on at great personal risk (Goldson, 2020). In Australia, the relatively concil-
+iatory position between unions and governments means that this safeguarding can
+occur and continue. Just as in the broader education sector, unions are not without
+failings, but the existence of, and strength of unions in nations effectively defend
+against a range of challenging movements such as: privatisation; poorly, or untrained
+teachers and entirely computer-centric delivery of instruction to name but some of
+the most recent threats and challenges. The manner in which they do this is crucial:
+through democratic processes, by engaging teachers with media, policy and political
+discourse as a means of empowerment.
+    It is also worth noting that the media’s depiction of unions and ‘pigeon-holing’ of
+their role curtails their ability to effectively promote teacher status beyond safety and
+towards excellence (Oldham, 2020). Unions are often viewed as cumbersome, reac-
+tive (Fitzgerald, 2010), slow to respond and bureaucratic—this is a mischaracterisa-
+tion that should be recognisable to most teachers (Symeonidis & Stromquist, 2020).
+As a modern counterpoint, leveraging social media-based actions has at times proven
+widely effective: for example, the ‘Badass Teachers’ movement (Naison, 2014;
+Ravitch, 2020; Seybold, 2015) is just one example of modern union-centric activism
+
+[p. 68]
+
+68                                                                           S. Kolber
+
+that moves beyond mere ‘Clicktivism’ (Bascia & Stevenson, 2017; Stevenson, 2017).
+Movements of these kinds show that there is significant space for union renewal
+(Bascia & Stevenson, 2017; Gilliland & Stevenson, 2015; Stevenson, 2018) within
+organisations and seek to challenge the media’s perception of unions as defending
+lazy and failing teachers (Ravitch, 2020). Unions need to be both a voice for the
+teachers (Stevenson et al., 2018), but also give a voice to teachers, this is no small
+challenge. Unions need to seek to continue to engage with pedagogical matters and
+the manner that these choices or directives impact upon workload and move contin-
+uously towards promoting teacher professionalism and excellence. Engagement of
+this kind is on the rise nationally, including examples featured within this book,
+from the Australian Education Union (AEU) Victoria, New South Wales Teachers
+Federation, and the Independent Education Union’s (IEU) branches.
+   In Australia, large organisations that could be supportive of safeguarding teacher
+conditions do so with such zeal and enthusiasm without then considering the
+following two elements of promoting teacher status broadly, or teacher excel-
+lence in the specific. Groups such as the Victoria Institute of Teaching (VIT), New
+South Wales Education Standards Authority (NESA) and to a lesser extent also the
+Australian Institute for Teaching and School Leadership (AITSL) focus on minimum
+standards, non-compliance and teacher failure (Crowther & Boyne, 2016). In their
+claimed role as safeguards against the worst failings of a broad profession, these
+groups absent themselves from the other considerations of promoting teacher status
+and teacher excellence that I feel are crucial to empowering our profession, as
+professionals.
+
+
+
+10 Promoting Teacher Excellence
+
+When considering who is promoting teaching empowerment, a third concept needs to
+be considered: teacher excellence. Discussions of teacher excellence rightly differen-
+tiate between the idea of ‘teacher quality’ and ‘teaching quality’ (Darling-Hammond,
+1997, 2000, 2004; Wiliam, 2016). Teacher quality remains one of the ongoing
+challenges in educational research, with an abundance of different inventories and
+measures being thrown at the problem, but even through the reductive rubric of
+students’ test scores, these attempts have failed (Wiliam, 2016). While assessing
+teaching quality is possible, it requires numerous (thirty or more) human observa-
+tions, with the associated concerns around inter-rater reliability, instrument quality
+and other assurances. As a result, this process is costly, labour-intensive and time-
+consuming, which means it cannot be scaled and only occurs in very small trials to
+prove that it is possible.
+    What’s left behind then, when teacher quality and teaching quality are eschewed
+is ‘teacher excellence’ which draws heavily from the ‘great man theory’ of history,
+(Carlyle, 1993) which is widely problematised in broader leadership and educational
+leadership scholarship (Netolicky, 2020; Niesche & Heffernan, 2020; Organ, 1996).
+This concept invariably moves beyond and in spite of actual classroom practice. If
+
+[p. 69]
+
+Challenges and Possibilities for Global Teacher Empowerment                                      69
+
+a teacher’s in-class quality cannot be clearly assessed, without significant invest-
+ment of time and money (Wiliam, 2016), then considerations of teacher excellence
+then largely become reliant on a teacher’s leadership, as well as their engagement
+beyond their natural or native sphere of the classroom, staff room and board room. It
+expands to consider policy discussions, union roles, delivery of professional learning
+at conferences, elements of ‘Edu-celebrity’ (Dousay et al., 2018; Eacott, 2017, 2020)
+and other community building and collaborative activities. Each of these elements is
+notable for the fact that they exist almost exclusively outside of a school or classroom.
+It is for this reason that the concept of a ‘teacher-leader’ or ‘middle leader’ (Day &
+Grice, 2019; Grice, 2019; Lipscombe et al., 2020) embodying ‘teacher excellence’
+within school’s daily work is increasingly rare.
+
+
+
+11 Documenting Teacher Excellence
+
+Programmes such as AITSL’s ‘Highly Accomplished and Lead Teachers’ (HATs
+or HALTS) programmes and the US’s National Board-Certified Teachers (NBCT)
+each seek to promote teacher excellence. But the process for becoming ‘certified’
+invariably requires a significant investment of time, primarily spent on documentation
+(Darling-Hammond et al., 2001) and is only ever completed by a tiny portion of
+the entire profession without any opportunities to share their established skills and
+knowledge. In Australia, AITSL’s HALT and HALT programme is so small that there
+were only 134 across Australia in 2019 (AITSL, 2020), with patchy pickup across
+states and jurisdictions. Notably, the highest proportion among this group were 83
+government teachers, suggesting perhaps a greater need to seek external recognition
+among this group. Time spent on these programmes is spent on documenting, listing,
+reflecting and proving excellence, with the onus laying squarely in the lap of these
+teachers themselves, thereby bypassing the costs of actually checking for teaching
+and teacher quality outlined above. This quote summarises many of the issues with
+this approach:
+   In this study we provided evidence that elementary level NBCTs in the state of Arizona
+   are judged to be superior teachers and leaders in their field by their supervisors, and do,
+   on average, raise student achievement more over the course of a year than do non-NBCTs.
+   (Vandevoort et al., 2004, p. 1)
+
+   This means drawing on standardised test scores, supervision and pitting teachers
+against one another in a competitive arena tied to the former two flawed criteria
+for evaluation. By raising some teachers above others based on faulty measures, the
+overall impact on teachers is one of disempowerment.
+
+[p. 70]
+
+70                                                                           S. Kolber
+
+12 New, Emerging Alternatives
+
+Barnett Berry (2011, 2013) through his Center for Teaching Quality (CTQ) initiatives
+and books ‘Teacherpreneur: teachers who lead and don’t leave’ and ‘Teaching 2030’
+spotlighted teacher excellence in the realms of leadership and boundary-spanning
+teacher engagement. He proposes that this type of work can occur with or without the
+types of recognition outlined above, but that recognition can be an important element
+in empowering excellent teachers to share their ideas beyond their context. His book,
+‘Teacherpreneur…’ (2011) particularly commented on a, then new, form of teacher
+leadership that involved an online learning presence and sharing of best practice in
+addition to and beyond the school setting. This type of boundary-spanning work that
+seeks to challenge traditional silos that separate early career, primary, secondary,
+tertiary, vocational and higher education and make communication difficult across
+these sectors, is crucial. This type of boundary-spanning, networked teacher, whole-
+heartedly a learned and respected professional is also encapsulated within the concept
+of a ‘Pracademic’ (Kolber & Heggart, 2021; Marzano et al., 2019; Netolicky, 2019;
+Panda, 2014; Posner, 2009; Powell et al., 2018; Walker, 2010). Barnett’s work on
+promoting teachers and teaching quality were forerunners to the Varkey Founda-
+tion’s Global Teacher Prize that followed. Established in 2015 as one of the more
+visible forms of recognition for teacher excellence, with its 1-million-dollar prize
+being significant. This award is not without its critics (Burstow, 2014; Mackenzie,
+2007; Pezaro, 2016), but viewed across time, it does show a clear line of teaching
+success. With the naming of Alexandra Harper and Cameron Paterson, a chapter
+author within this book, Australia began a consistent representation within the top
+50, currently totaling 13. The great majority of these teachers are drawn from public
+schools, proving them to be hives of innovation (Reid, 2015) and disagreeing with the
+dominant rhetoric of failing schools and lazy teachers. The 12th and 13th Australian
+teachers to be named to this list are myself and Bec West, also an author within this
+volume, displaying what is possible for teachers in terms of promotion of teacher
+excellence.
+    In addition to the exclusion of teachers from engaging with their own policies
+and practices within their own schools and broader policy, there is also an absence
+of teacher promotion and praise at a systemic level. One obvious way to promote
+teacher excellence is to support and develop teacher leadership in clear and inclusive
+ways.
+
+
+
+13 Recognition of Teacher Leadership
+
+The 2018 TALIS report (OECD, 2019) showed that only 42% of principals reported
+that teachers had significant involvement in deciding school policies, curriculum
+and instruction. This is a low percentage for a very low bar. If teachers are not even
+entrusted to input into the locations where they work, why would they be included into
+
+[p. 71]
+
+Challenges and Possibilities for Global Teacher Empowerment                          71
+
+broader policy work, at the departmental, state or national level? Teacher Collabora-
+tion was also low, with ‘discussing learning development of specific students’ (61%)
+and ‘exchanging teaching materials with colleagues’ (47%) being the most common
+types of collaboration (OECD, 2019). This shows the way that teachers’ limited time
+and expectations of sharing beyond their classroom also makes the profession less
+collaborative as a result.
+    While in strong systems, teachers have career progression pathways that more
+closely resemble a lattice than a ladder (Berry, 2004), with options to engage with
+policy, student management, pedagogical leadership and departmental roles. This
+policy configuration minimises the need for teacher promotion of excellence, as
+teachers can experience multiple career trajectories and return value across multiple
+stages of their career. Leadership roles for teachers should include expectations
+to contribute beyond their own schools and develop tools and skill sets to do so
+effectively.
+    Finland and Singapore typify this progression in dramatically different ways, with
+Finland being more open and flexible, while Singapore’s approach is more mandated
+(Berry, 2011). It is not the implementation of this leadership and career progression
+structure that is key, but rather the manner in which they empower and promote
+teachers’ natural tendencies towards improvement and allow them opportunities to
+do so.
+    Rather than these approaches, flexible or well planned, either of which would
+greatly improve teacher empowerment, the dominant leadership paradigm in
+Australia is and has remained managerialism. This is referred to more precisely as
+‘New Public Management’ (NPM) and is typified by privatisation, managerialism,
+performance management and accountability (Symeonidis & Stromquist, 2020; Tolo-
+fari, 2005). Working together, these practices bring neoliberalism and its thinking into
+education, seeking to make schools more ‘business-like’. Each of these items indi-
+vidually represent challenges to teacher’s ability to behave democratically, pinching
+our status and autonomy as workers, while also removing status and limiting the
+autonomy of leaders. Managerialism is a legitimate form and practice of leader-
+ship, but its predominance is problematic. Despite extensive research and promotion
+of instructional leadership, this form has remained exceedingly rare in Australian
+schools (Leithwood & Riehl, 2003; Leithwood et al., 2008, 2020). A simple proposal
+for empowering teachers is allowing a clear structure for leadership where teachers
+can be recognised and supported for the skills that they have developed to participate
+in these roles using either of the methods outlined above.
+
+
+
+14 Solutions
+
+This book sits astride the tension between ‘market-centric thinking’ (Caplan, 2018)
+and ‘Human capital theory’ (Fitzsimons, 1999). On one side is the idea that marketi-
+sation will improve education through ‘Disruptive Innovation’ (Christensen et al.,
+
+[p. 72]
+
+72                                                                            S. Kolber
+
+2001), on the other is the painful, time-insensitive process of building and developing
+human capital, without any shortcuts being taken.
+
+
+
+14.1 Empowering Teachers to Allow the System to Be Flipped
+
+Perhaps the most complete vision for uplifting and empowering teachers comes from
+the ‘Flip the System’ series of books, begun by Jelmer Evers and René Kneyber, with
+‘Het Alternatief’ (The Alternative) (Evers & Kneyber, 2013). This movement flowed
+into ‘Flip the System’ (Evers & Kneyber, 2015) book followed by United Kingdom
+and (Rycroft-Smith & Dutaut, 2018) Australian versions (Netolicky et al., 2018)
+with the United States volume being the most recently published (Soskil, 2021).
+This series has consistently called for a reconsideration of teacher’s involvement in
+policy and leadership positions by ‘flipping the system’. The contributing educators
+within the series showcase examples of excellence and innovative initiatives, but true
+to the time poor nature of educators, each innovation was singular. Perhaps, these
+books are among the only places that these examples of excellence were shared. This
+is something that needs to be addressed, primarily by reducing the workload and time
+burden upon teachers to allow for greater sharing and a genuine human exchange
+of ideas. Davenport (2005) notes that knowledge workers cannot be managed in
+an industrial, Neo-Fordist (Hodkinson, 1997) or Neo-Taylorist (Au, 2011; Eacott,
+2017) manner. They need time to do the work of thinking. Australian teachers are
+working an average of 44.8 h a week, six hours longer than the international average
+of 38.8 h a week (Carey, 2019; OECD, 2019). This means that existing excellence
+spaces cannot be shared due to time poverty. Above and beyond the time issue, if
+we conceptualise this flipping of the system as a revolutionary takeover, the sad fact
+is that due to the silence of teacher influence across multiple levels, the ‘would-be
+soldiers’ of this revolution are neither trained nor prepared for the work required to
+make good on this. Something that we seek to redress, or at least outline possible
+avenues for this to change.
+
+
+
+14.2 Empowering Teachers Within Schools
+
+What is required now, as much as ever, is some future-focused thinking (Reid,
+2018) at the policy level, accepting more flexible career paths for teacher-leaders
+that involve school and system policy, including digital leadership as well as other
+forms of natural, native innovations and sharing already taking place through positive
+deviance despite time poverty and administrivia. With time made available, teachers
+can engage in cross-institutional, transdisciplinary (Gibbs & Beavis, 2020) teams,
+while being willing to accept criticisms of public education and its shortcomings. This
+would include welcoming parents into the conversation without ceding our expertise.
+While also sharing best practice in online interactions and collegiality (Bergviken
+
+[p. 73]
+
+Challenges and Possibilities for Global Teacher Empowerment                                73
+
+Rensfeldt et al., 2018) to build upon the genuine world-leading excellence that is
+already within our system, but not being meaningfully shared due to time restraints,
+overwork and a lack of empowerment.
+
+
+
+14.3 Empowerment Through Unionism
+
+There is clearly a place for unionism to develop teacher empowerment. This relies
+upon teachers to raise their voices, speak back to power and become part of what
+Ravitch (2020) rousingly refers to as ‘the revolution’. These actions can and will
+require a range of different sites of challenge, including, but certainly not limited to,
+the academic and policy domains.
+
+
+
+14.4 Empowered Teachers Enacting Democratic Practices
+     in Schooling
+
+An extension of this human-centric vision for improvement involves the action of
+democracy as the process by which teacher empowerment takes place. We propose
+that empowered teachers are much more likely to empower their students and by
+doing so, improve our societies, albeit in small ways. For those teachers seeking
+to become more empowered, the initial steps involve finding those groups and
+individuals, outlined above, who will provide support to them through this process.
+
+
+
+15 Conclusion
+
+Crucially, this chapter has shown ways that large organisations, groups and move-
+ments either successfully empower teachers, limit this possibility, or disempower
+teachers. It shows ways that teachers can engage with these groups to empower them-
+selves and warns against those elements that limit this possibility. Ultimately, teacher
+empowerment is largely something that needs to be solved within individual teachers
+and by groups of teachers (Wenger, 1998; Wenger-Trayner & Wenger-Trayner, 2019),
+by leveraging the groups and ideas outlined here.
+
+
+
+References
+
+AITSL. (2020). A snapshot of national certification of highly accomplished and lead teachers
+  (HALTs) in 2019. Retrieved on 17 August 2020 from: https://www.aitsl.edu.au/docs/default-sou
+  rce/certification/certification-snapshot-2019.pdf?sfvrsn=b718c83c_2
+
+[p. 74]
+
+74                                                                                          S. Kolber
+
+Au, W. (2011). Teaching under the new Taylorism: High-stakes testing and the standardization of
+  the 21st century curriculum. Journal of Curriculum Studies, 43(1), 25–45.
+Bascia, N., & Stevenson, H. (2017). Organizing teaching: Developing the power of the profession.
+  Education International.
+Baugh, W. H., & Stone, J. A. (1982). Mobility and wage equilibration in the educator labor market.
+  Economics of Education Review, 2(3), 253–274.
+Bergviken Rensfeldt, A., Hillman, T., & Selwyn, N. (2018). Teachers ‘liking’ their work? Exploring
+  the realities of teacher Facebook groups. British Educational Research Journal, 44(2), 230–250.
+Berry, B. (2004). Recruiting and retaining" highly qualified teachers" for hard-to-staff schools.
+  NASSP Bulletin, 88(638), 5–27.
+Berry, B. (Ed.). (2011). Teaching 2030: What we must do for our students and our public schools:
+  Now and in the future. Teachers College Press.
+Berry, B., Byrd, A., & Wieder, A. (2013). Teacherpreneurs: Innovative teachers who lead but don’t
+  leave. John Wiley & Sons.
+Biesta, G. (2005). Against learning. Nordisk Pedagogik, 25(1), 54–66.
+Burstow, B. (2014). A $1 m ‘Nobel Prize’ for the world’s best teacher won’t make life easier for
+  the rest. The Conversation. https://theconversation.com/a-1m-nobel-prize-for-the-worlds-best-
+  teacher-wont-make-life-easier-for-the-rest-24580. Accessed on 22 September 2021.
+Caplan, B. (2018). The case against education: Why the education system is a waste of time and
+  money. Princeton University Press.
+Carey, A. (2019) Australian teachers work longer hours than those in most OECD coun-
+  tries. The Age. https://www.theage.com.au/national/victoria/australian-teachers-work-longer-
+  hours-than-those-in-most-oecd-countries-20190807-p52evu.html. Accessed on 22 August 2020.
+Carlyle, T. (1993). On heroes, hero-worship, and the heroic in history (Vol. 1). Univ of California
+  Press.
+Christensen, C., Craig, T., & Hart, S. (2001). The great disruption. Foreign Affairs, 80–95.
+Cox, C. B., & Dyson, A. E. (1969). Black papers I, II and III. Critical Quarterly Society.
+Cox, C. B., & Dyson, A. E. (1971). The black papers on education. Broadwick House Broadwick
+  St. W1v 2ah Davis-Poynter Ltd.
+Crowther, F., & Boyne, K. (2016). Energising teaching: The power of your unique pedagogical gift.
+  ACER Press.
+Darling-Hammond, L. (1997). Doing what matters most: Investing in quality teaching. National
+  Commission on Teaching & America’s Future, Kutztown Distribution Center, 15076 Kutztown
+  Road, PO Box 326, Kutztown, PA 19530–0326.
+Darling-Hammond, L. (2000). Teacher quality and student achievement. Education Policy Analysis
+  Archives, 8, 1.
+Darling-Hammond, L. (2004). Standards, accountability, and school reform. The Teachers College
+  Record, 106(6), 1047–1085.
+Darling-Hammond, L., Berry, B., & Thoreson, A. (2001). Does teacher certification matter?
+  Evaluating the evidence. Educational Evaluation and Policy Analysis, 23(1), 57–77.
+Davenport, T. H. (2005). Thinking for a living: How to get better performances and results from
+  knowledge workers. Harvard Business Press.
+Day, C., & Grice, C. (2019). Investigating the influence and impact of leading from the middle: A
+  school-based strategy for middle leaders in schools. The University of Sydney.
+Dintersmith, T. (2018). What school could be: Insights and inspiration from teachers across
+  America. Princeton University Press.
+Dousay, T. A., Wolf, L. G., Green, L. S., & Asino, T. (2018). Rise of the “teacher influencers”: Exam-
+  ining the benefits and conundrums. In Society for Information Technology & Teacher Education
+  International Conference (pp. 1031–1033). Association for the Advancement of Computing in
+  Education (AACE).
+Eacott, S. (2017). School leadership and the cult of the guru: The neo-Taylorism of Hattie. School
+  Leadership & Management, 37(4), 413–426.
+
+[p. 75]
+
+Challenges and Possibilities for Global Teacher Empowerment                                         75
+
+Eacott, S. (2020). Educational leadership research, Twitter and the curation of followership.
+  Leadership, Education, Personality: an Interdisciplinary Journal, 2(2), 91–99.
+Evers, J., & Kneyber, R. (2013). Het alternatief?: Weg met de afrekencultuur in het onderwijs!
+  Boom.
+Evers, J., & Kneyber, R. (Eds.), (2015). Flip the system: Changing education from the ground up.
+  Routledge.
+Evetts, J. (2011). A new professionalism? Challenges and opportunities. Current Sociology, 59(4),
+  406–422.
+Fitzgerald, D. (2010). Taking the lead: A future for public education/by Denis Fitzgerald. Policy,
+  25(6), 742.
+Fitzgerald, D. (2011). Teachers and their times: History and the teachers federation. University of
+  New South Wales Press.
+Fitzsimons, P. (1999). Human capital theory and education. Encyclopedia of Philosophy of
+  Education, 1–5.
+Gallant, A., & Riley, P. (2017). Early career teacher attrition in Australia: Inconvenient truths about
+  new public management. Teachers and Teaching, 23(8), 896–913. https://doi.org/10.1080/135
+  40602.2017.1358707
+Gibbs, P., & Beavis, A. (2020). Contemporary thinking on transdisciplinary knowledge: What those
+  who know, know. Springer Nature.
+Gilliland, A., & Stevenson, H. (2015). Teacher unions at the heart of a new democratic profes-
+  sionalism. In H. Stevenson, A. Gilliland. From: J. Evers, & R. Kneyber (Eds.), Flip the system:
+  Changing education from the ground up. Routledge.
+Goddard, R., & Goddard, M. (2006). Beginning teacher burnout in Queensland schools: Asso-
+  ciations with serious intentions to leave. The Australian Educational Researcher, 33(2),
+  61–75.
+Goldson, B. (2020, January 28). Who is killing unionists in the Philippines? Politics & Society.
+  The University of Auckland, Big Q. https://www.thebigq.org/2020/01/28/who-is-killing-unioni
+  sts-in-the-philippines/. Accessed on 12 April 2021.
+Gorur, R. (2011). ANT on the PISA trail: Following the statistical pursuit of certainty. Educational
+  Philosophy and Theory, 43(sup1), 76–93.
+Gorur, R. (2014). Towards a sociology of measurement in education policy. European Educational
+  Research Journal, 13(1), 58–72.
+Gorur, R. (2016). Seeing like PISA: A cautionary tale about the performativity of international
+  assessments. European Educational Research Journal, 15(5), 598–616.
+Gorur, R., & Wu, M. (2015). Leaning too far? PISA, policy and Australia’s ‘top five’ ambitions.
+  Discourse: Studies in the Cultural Politics of Education, 36(5), 647–664.
+Grice, C. (2019). 007 Spies, surveillance and pedagogical middle leadership: For the good of the
+  empire of education. Journal of Educational Administration and History, 51(2), 165–181.
+Heffernan, A. (2018). The accountability generation: Exploring an emerging leadership paradigm
+  for beginning principals. Discourse: Studies in the Cultural Politics of Education, 39(4), 509–520.
+Heffernan, A., Longmuir, F., Bright, D., & Kim, M. (2019). Perceptions of teachers and teaching
+  in Australia. Monash University.
+Hodkinson, P. (1997). Neo-fordism and teacher professionalism. Teacher Development, 1(1), 69–82.
+Hogan, A. (2016). NAPLAN and the role of edu-business: New governance, new privatisations and
+  new partnerships in Australian education policy. The Australian Educational Researcher, 43(1),
+  93–110.
+Hogan, A., & Thompson, G. (2017). Commercialization in education. In Oxford research
+  encyclopedia of education.
+Hollweck, T., & Doucet, A. (2020). Pracademics in the pandemic: Pedagogies and professionalism.
+  Journal of Professional Capital and Community.
+Kelchtermans, G. (2017). ‘Should I stay or should I go?’: Unpacking teacher attrition/retention as
+  an educational issue. Teachers and Teaching, 23(8), 961–977.
+
+[p. 76]
+
+76                                                                                          S. Kolber
+
+Kim, I., & Loadman, W. E. (1994). Predicting teacher job satisfaction. http://eric.ed.gov/?id=ED3
+  83707. Accessed on 11 April 2016.
+Kolber, S., & Heggart, K. (2021). Education focused pracademics on twitter: Building democratic
+  fora. Journal of Professional Capital and Community.
+Leithwood, K., Harris, A., & Hopkins, D. (2008). Seven strong claims about successful school
+  leadership. School Leadership and Management, 28(1), 27–42.
+Leithwood, K., Harris, A., & Hopkins, D. (2020). Seven strong claims about successful school
+  leadership revisited. School Leadership & Management, 40(1), 5–22.
+Leithwood, K. A., & Riehl, C. (2003). What we know about successful school leadership. National
+  College for School Leadership.
+Lipscombe, K., Grice, C., Tindall-Ford, S., & De-Nobile, J. (2020). Middle leading in Australian
+  schools: Professional standards, positions, and professional development. School Leadership &
+  Management, 1–19.
+Lynch, L. (2020). Knives, punches, abuse: Violence against teachers a ‘growing problem’. Brisbane
+  Times. Accessed on 9 August 2020, https://www.brisbanetimes.com.au/politics/queensland/kni
+  ves-punches-abuse-violence-against-teachers-agrowing-problem-20200202-p53wyo.html
+MacBeath, J. (2012). Future of teaching profession. Education International.
+Mackenzie, N. (2007). Teaching excellence awards: An apple for the teacher? Australian Journal
+  of Education, 51(2), 190–204.
+Manuel, J. (2003). “Such are the Ambitions of Youth”: Exploring issues of retention and attrition
+  of early career teachers in New South Wales. Asia-Pacific Journal of Teacher Education, 31(2),
+  139–151.
+Marzano, R. J., Parsley, D., Gagnon, D. J., & Norford, J. S. (2019). Teacher as researcher.
+Mazzucato, M. (2018). The entrepreneurial state. Penguin Books.
+Moore, T. (2019). One in three Australian teachers leaves in first five years, inquiry hears. Brisbane
+  Times. https://www.brisbanetimes.com.au/national/queensland/one-in-three-australian-teachers-
+  leaves-in-first-five-years-inquiry-hears-20190225-p5106h.html. Accessed on 24 August 2020.
+Mulheron, M. (2014). If we forget history. NSW Teachers Federation.
+Naison, M. (2014). Badass teachers unite!: Writing on education, history, and youth activism.
+  Haymarket Books.
+National Commission on Excellence in Education. (1983). A nation at risk: The imperative for
+  educational reform. The Elementary School Journal, 84(2), 113–130.
+Netolicky, D. M. (2019). Transformational professional learning: Making a difference in schools.
+  Routledge.
+Netolicky, D. M. (2020). Being, becoming and questioning the school leader: An autoethnographic
+  exploration of a woman in the middle. In Theorising identity and subjectivity in educational
+  leadership research (pp. 111–125). Routledge.
+Netolicky, D. M., Andrews, J., & Paterson, C. (Eds.). (2018). Flip the system Australia: What
+  matters in education. Routledge.
+Niesche, R., & Heffernan, A. (Eds.). (2020). Theorising identity and subjectivity in educational
+  leadership research. Routledge.
+OECD. (2019). TALIS 2018 results (Volume I): Teachers and school leaders as lifelong learners.
+  OECD Publishing.
+Oldham, S. (2020). Teaching labour unionism in schools. Critical Education, 11(6).
+Organ, D. W. (1996). Leadership: The great man theory revisited. Elsevier.
+Panda, A. (2014). Bringing academic and corporate worlds closer: We need pracademics.
+  Management and Labour Studies, 39(2), 140–159.
+Pezaro, C. (2016). Global teacher prize: Wonderful acknowledgement or really bad idea? EduRe-
+  search Matters blog. Australian Association for Research in Education, March 29 2016. https://
+  www.aare.edu.au/blog/?p=1492. Accessed on 22 September 2021.
+Pilcher, J., & Wagg, S. (2005). Thatcher’s children?: Politics, childhood and society in the 1980s
+  and 1990s. Routledge.
+
+[p. 77]
+
+Challenges and Possibilities for Global Teacher Empowerment                                       77
+
+Posner, P. L. (2009). The pracademic: An agenda for re-engaging practitioners and academics.
+  Public Budgeting & Finance, 29(1), 12–26.
+Powell, E., Winfield, G., Schatteman, A. M., & Trusty, K. (2018). Collaboration between practi-
+  tioners and academics: Defining the pracademic experience. The Journal of Nonprofit Education
+  and Leadership, 8(1).
+Ravitch, D. (2020). Slaying Goliath: The passionate resistance to privatization and the fight to save
+  America’s Public Schools. Knopf.
+Reid, A. (2015). Building our nation through public education. Australian Government Primary
+  Principals Association.
+Reid, A. (2018). Beyond certainty: A process for thinking about futures in Australian education.
+  University of South Australia for the Australian Secondary Principals Association.
+Robinson, K., & Aronica, L. (2016). Creative schools: The grassroots revolution that’s transforming
+  education. Penguin Books.
+Robinson, K., & Lee, J. R. (2011). Out of our minds. Tantor Media, Incorporated.
+Rycroft-Smith, L., & Dutaut, J. L. (2018). Flip the system UK: A teachers’ manifesto. Routledge.
+Schipp, D. (2017). Australia’s teacher fail: Half quit the classroom in five years.
+  News.com.au. https://www.news.com.au/finance/work/at-work/australias-teacher-fail-half-quit-
+  the-classroom-in-five-years/news-story/d83694cb80a75c5ea812f41554a318e6. Accessed on 24
+  August 2020.
+Selwyn, N. (2016). Minding our language: Why education and technology is full of bullshit… and
+  what might be done about it. Learning, Media and Technology, 41(3), 437–443.
+Selwyn, N. (2019). Should robots replace teachers? AI and the future of education. John Wiley &
+  Sons, Inc.
+Seybold, P. (2015). Mark Naison, Badass teachers unite! Taylor and Francis.
+Sheehan, C., Brodsky, D. N., Shea, T., De Cieri, H., Cooper, B., & Donohue, R. (2020). OHS
+  Survey of Australian Education Union (Victoria) members. Report prepared for the Australian
+  Education Union (Victorian Branch). Monash Business School, Monash University: Caulfield
+  East, Victoria, Australia.
+Shine, K. (2015). Reporting the ‘exodus’: News coverage of teacher shortage in Australian news-
+  papers. Issues in Educational Research, 25(4), 501–516. http://www.iier.org.au/iier25/shine.
+  pdf
+Singh, P., Rowan, L., & Allen, J. (2019). Reflection, research and teacher education. Asia-Pacific
+  Journal of Teacher Education, 47(5), 455–459.
+Soskil, M. (2021). Flip the system US: How teachers can transform education and save democracy.
+  Routledge.
+Stevenson, H. (2017). Teacher union renewal: Developing the power of the profession. Retrieved
+  on 28 January 2019 from: https://worldsofeducation.org/en/woe_homepage/woe_detail/15100/
+  teacher-union-renewal-developing-the-power-of-the-profession
+Stevenson, H. (2018). Flip the system? Get organised! In L. Rycroft-Smith, & J. L. Dutaut (Eds.),
+  Flip the system UK: A teachers’ manifesto. Routledge.
+Stevenson, H., Milner, A. L., & Winchip, E. (2018). Education trade unions for the teaching profes-
+  sion: Strengthening the capacity of education trade unions to represent teachers’ professional
+  needs in social dialogue.
+Stroud, G. (2017). Why do teachers leave? https://www.abc.net.au/news/2017-02-04/why-do-tea
+  chers-leave/8234054. Accessed on 24 August 2020.
+Stroud, G. (2018). Teacher: One woman’s struggle to keep the heart in teaching. Allen & Unwin.
+Struyven, K., & Vanthournout, G. (2014). Teachers’ exit decisions: An investigation into the reasons
+  why newly qualified teachers fail to enter the teaching profession or why those who do enter do
+  not continue teaching. Teaching and Teacher Education, 43, 37–45.
+Symeonidis, V., & Stromquist, N. P. (2020). Teacher status and the role of teacher unions in the
+  context of new professionalism. Studia Paedagogica, 25(2), 23–45.
+The Varkey Foundation. (2018). Global teacher status index 2018. https://www.varkeyfoundation.
+  org/media/4867/gts-index-13-11-2018.pdf
+
+[p. 78]
+
+78                                                                                        S. Kolber
+
+Thomson, S., & Hillman, K. (2019). The teaching and learning international survey 2018. Australian
+  report volume 1: Teachers and school leaders as lifelong learners. Australian Council for
+  Educational Research (ACER).
+Thomson, S., De Bortoli, L., Underwood, C., & Schmid, M. (2019). PISA 2018: Reporting
+  Australia’s results. Volume I student performance.
+Tolofari, S. (2005). New public management and education. Policy Futures in Education, 3(1),
+  75–89.
+Vandevoort, L. G., Amrein-Beardsley, A., & Berliner, D. C. (2004). National board-certified teachers
+  and their students’ achievement. Education Policy Analysis Archives, 12, 46.
+Vegas, E., & Umansky, I. (2005). Improving teaching and learning through effec-
+  tive incentives: What can we learn from education reforms in Latin America?
+  Open Knowledge. http://info.worldbank.org/etools/docs/library/242822/day5Improving%20teac
+  hing%20and%20learning_Final.pdf. Accessed on 19 November 2015.
+Walker, D. (2010, October). Being a pracademic–combining reflective practice with scholarship.
+  In Keynote address AIPM Conference.
+Weldon, P. (2018). Early career teacher attrition in Australia: Evidence, definition, classification
+  and measurement. Australian Journal of Education, 62(1), 61–78.
+Wenger, E. (1998). Communities of practice: Learning as a social system. Systems Thinker, 9(5),
+  2–3.
+Wenger-Trayner, E., & Wenger-Trayner, B. (2019). Introduction to communities of practice. http://
+  wenger-trayner.com/
+West, K. L., & Mykerezi, E. (2011). Teachers’ unions and compensation: The impact of collective
+  bargaining on salary schedules and performance pay schemes. Economics of Education Review,
+  30(1), 99–108.
+Wiliam, D. (2016). Leadership for teacher learning. Learning Sciences International.
+Williamson, B., & Hogan, A. (2020). Commercialisation and privatisation in/of education in the
+  context of Covid-19.
+Zhao, Y. (2018). What works may hurt—Side effects in education. Teachers College Press.
+
+
+
+Steven Kolber is a proud Public-school teacher who has been teaching English, History and
+English as an additional language for 12 years. He was recently named to the top 50 of the Varkey
+Foundation’s Global Teacher prize. He is passionate about teacher collaboration which he supports
+through organising Teach Meets, running #edureading (an online academic reading group) and
+supporting Khmer teachers by leading teacher development workshops in Cambodia.
+    He leverages technology to share teaching ideas through the ‘Teachers Educational Review’
+podcast and his own YouTube channel ‘Mr. Kolber’s Teaching’. He is especially interested in the
+future of Education and the role for democracy within emerging technological futures.
+    His writing has been published in The Age, by Education International, Australian Teacher
+Magazine, EducationHQ, The Educator Australia, in Professional Educator, Professional Voice,
+the Flipped Learning Review magazine, ACER’s Teacher, ACEL’s Research in Action series and
+the Australian Educator Magazine.

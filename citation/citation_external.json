@@ -2798,9 +2798,11 @@
     "Bharadwaj et al. (2021)": "Bharadwaj et al., 2021",
     "Bharadwaj et al., 2021": "Bharadwaj et al., 2021",
     "Bhaskar (1978)": "Bhaskar, 1978",
+    "Bhaskar (1979)": "Bhaskar, 1979",
     "Bhaskar (1986)": "Bhaskar, 1986",
     "Bhaskar (2013)": "Bhaskar, 2013",
     "Bhaskar, 1978": "Bhaskar, 1978",
+    "Bhaskar, 1979": "Bhaskar, 1979",
     "Bhaskar, 1986": "Bhaskar, 1986",
     "Bhaskar, 2013": "Bhaskar, 2013",
     "Bhatta et al. (2024)": "Bhatta et al., 2024",
@@ -52119,6 +52121,21 @@
         "wiki/theories/educational-philosophy/Critical Realism.md"
       ],
       "title": "A realist theory of science"
+    },
+    "Bhaskar, 1979": {
+      "aliases": [
+        "Bhaskar, 1979",
+        "Bhaskar (1979)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Bhaskar, 1979"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
+      ],
+      "title": "The possibility of naturalism: A philosophical critique of the contemporary human sciences"
     },
     "Bhaskar, 1986": {
       "aliases": [

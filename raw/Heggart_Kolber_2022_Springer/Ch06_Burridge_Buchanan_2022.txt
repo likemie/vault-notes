@@ -1,0 +1,881 @@
+[p. 81]
+
+Teachers as Changemakers in an Age
+of Uncertainty
+
+Nina Burridge and John Buchanan
+
+
+
+
+Abstract The chapter examines the role of teachers as changemakers in increas-
+ingly challenging times, not just for schooling, but for many facets of society as
+we know it. It explores the challenges for effective teaching and learning in the
+increasingly complex classroom contexts in which learning occurs. These complexi-
+ties include the impact of technology, the pervading influence of social media and the
+nature of parental expectations, coupled with the administrative demands of educa-
+tion departments and governments whose priorities are directed to the measurement
+of educational success through international testing and rankings, typically of basic
+skills. These developments find themselves nested in broader processes of climate
+change, disparity of access to resources and threats to democracy.
+    The chapter will argue that teachers in Australia have become the scapegoats
+for an education system which appears to be in decline in terms of global rank-
+ings. It sets out to illustrate that perhaps the real issue is that education has become
+entrapped by corporate managerialism and driven by economic imperatives. The
+result is the creation of an education system which has lost its direction on the
+real, human, purposes of education. Given this context, there is an urgent need to
+build confidence in the teaching profession as experts in their fields and realign the
+purposes of education as Martha Nussbaum (Not for profit: Why democracy needs the
+humanities, Princeton University Press, Princeton, 2019; The struggle within: Educa-
+tion and human development. ABC Religion and Ethics. https://www.abc.net.au/rel
+igion/martha-nussbaum-education-for-democracy/11191430. Accessed November
+2019, 2019) notes, to Education for Human Development. The notion of education
+for human development incorporates some essential elements, including: critical
+thinking—an essential skill in times where social media and ‘fake news’ form an
+increasing part of life in a post-truth era; understanding of difference—the capacity
+to see oneself as a member of a heterogenous nation and world, and the development
+of a narrative imagination—the ability to develop empathy and see the world from
+another’s perspective. Teachers must be agents of change for this to happen.
+
+
+
+N. Burridge (B) · J. Buchanan
+University of Technology Sydney, Sydney, NSW, Australia
+e-mail: nina.burridge@uts.edu.au
+
+© The Author(s), under exclusive license to Springer Nature Singapore Pte Ltd. 2022   81
+K. Heggart and S. Kolber (eds.), Empowering Teachers and Democratising Schooling,
+https://doi.org/10.1007/978-981-19-4464-2_6
+
+[p. 82]
+
+82                                                                        N. Burridge and J. Buchanan
+
+   The development of confident, critical and active young minds whose values
+system reflects and amplifies the principles of a just and equitable society will not
+happen without committed and fearless teachers who can challenge the status quo.
+
+
+
+1 Introduction
+
+While developing this chapter, one of the authors was by chance in conversation
+with a 90-year-old friend and asked her if she remembered any of her teachers at
+school. Her answer was immediate. Her favourite teacher was Mr Rose, her French
+teacher. Being new to the school and only 11 or 12 years old, she recalled him
+as a kind teacher, with a very personable manner, one who engaged the students
+in conversations in class which showed he valued their ideas and opinions. It was
+surprising to the author that someone of this friend’s age could still remember a
+teacher from nearly 80 years past. Clearly, Mr Rose made a lasting impression on
+her. It affirmed numerous educational reports (Chang-Kredl et al., 2017; Hattie, 2003)
+on the important role teachers can play in young people’s lives. For many teachers,
+the capacity to make a positive difference to their students’ lives is a key aim of
+their professional life. An article in Edutopia makes the following comment on the
+importance of teachers:
+     In 2017, when we asked our readers to describe the traits of a life-changing teacher, very few
+     of the responses were about test scores or academics. People overwhelmingly said that great
+     teachers make their students feel safe and loved, believe in their students, model patience, and
+     help their students reach their full potential—all qualities that remain largely unmeasured.
+
+Society has long contemplated the purposes of a ‘good’ education and debated this
+construct from at least the time of Socrates in western civilisation and Confucius
+in ancient China, and potentially for 60,000 years in Australia. Education impacts
+each of us in many ways and in so many facets of our lives. Our life trajectories,
+individually and collectively, are often shaped, not just by our capacity to succeed in
+examinations, but also by the values and attitudes that we absorb at school. Yet in the
+twenty-first century, success in Education is largely relegated to results in interna-
+tional standardized testing regimes such as the Programme for International Student
+Assessment (PISA) and the Trends in International Mathematics and Science Study
+(TIMSS) (Volante et al., 2019). These test cycles have promoted an international
+culture of competition and educational regimentation as nations strive to improve
+their international rankings—focusing on their best students, rather than the best for
+their students.
+    Further, the corporatisation of education at all levels has shifted its main purpose
+to the preparation of students for employment and economic success rather than the
+pursuit of a well-rounded education that prepares students for participation in all
+facets of society within a moral framework of what it means to be a good active
+citizen. This has led many academics to question the nature and value of these
+testing regimes and the monetisation of education, to the extent that in 2014 a group
+
+[p. 83]
+
+Teachers as Changemakers in an Age of Uncertainty                                               83
+
+of leading international academics sent an open letter to the Dr Andreas Schleicher,
+Director of the Organisation for Economic Co-operation and Development (OECD)’s
+PISA programme noting the problems with international testing regimes, including:
+   By emphasising a narrow range of measurable aspects of education, Pisa takes attention
+   away from the less measurable or immeasurable educational objectives like physical, moral,
+   civic and artistic development, thereby dangerously narrowing our collective imagination
+   regarding what education is and ought to be about. (The Guardian, 6 May 2014 online)
+
+The increased marketisation of education has created problems not just for teachers
+and schools, but society as a whole. The question of what constitutes a good education
+in current socio-economic, environmental, and political contexts is ever-present.
+Particularly at a time when our influence over the planet, and over each other (through
+advances in communication and other technologies), is expanding, students must be
+helped to build their knowledge, critical thinking skills, creativity and resilience
+to enable them to cope with the challenges they will face in the decades to come
+(Robertson, 2009).
+   Not only do we have numerous long-lasting political conflicts and civil wars
+which have created a major crisis for refugees seeking resettlement, we also are
+experiencing a global pandemic that has crippled the world economy and certainly
+challenged our focus on globalisation, global citizenship and humanity. Our young
+people will also face the environmental challenges of rising temperatures and sea
+levels, and increased volatility in our weather patterns, alongside potential food
+insecurity and climate refugees, emanating from carbon emissions.
+
+
+
+2 The Narrowing View of Teachers’ Work
+
+The work of teachers is becoming increasingly complex and pressured (Ansley et al.,
+2018). Teachers often find themselves as observer-status subjects of debates and
+contestations about curriculum and student performance, and more recently there is
+evidence that teachers and principals are subject to increased abuse by parents at a
+level that is far higher than the general population (Billett et al., 2019; Buchanan,
+2020; Moon & McCluskey, 2020; Riley, 2019). Education is routinely used as a
+political tool by various arms of politics as part of ‘Culture Wars’ (Burridge, 2019;
+Visentin & Baker, 2021) such as accounts of Australia’s colonisation by Europeans as
+‘invasion’ or ‘settlement’. Other aspects of the curriculum (for example issues related
+to gender, sexuality and respectful relationships) are similarly contested (Keddie &
+Ollis, 2019; SMH, Editorial, 2 May 2021).
+   Research indicates that between 30 and 50% of teachers leave the profession
+within the first five years (Weldon, 2018), relieving schools and the profession of
+much institutional knowledge and experience. Many teachers remain dedicated to
+their calling, and more must be done to ensure that effective teachers are retained to
+continue to mentor and teach their students, and junior colleagues. The remainder
+of this chapter will address issues noted above and consider the role of teachers as
+
+[p. 84]
+
+84                                                            N. Burridge and J. Buchanan
+
+changemakers in what constitutes a well-rounded and purpose-full education geared
+towards improving the wellbeing of all humankind while at the same time ensuring
+the longevity of the planet.
+
+
+
+3 A Teaching Philosophy for the Twenty-First Century
+
+Pre-service teachers are routinely called upon, as part of their courses, to outline
+their philosophy of education, such as that encountered in Freire’s Pedagogy of
+the Oppressed (1968). Key Freirean concepts, which developed into the theory of
+Critical Pedagogy (Kincheloe, 2014), include the role of education as an emancipa-
+tory process where students engage in critical thinking, and become aware (through
+conscientisation) of the complexity of the interplay between power and politics, of
+the meaning of social and cultural capital, and develop empathic understanding and
+action to counter societal injustice.
+    This contrasts starkly with current debates about a market-driven education
+favouring ‘workforce development’ to meet a nation’s economic needs (Ball, 2018;
+Lingard, 2010). Many believe that the current focus on the ‘credentialist economic
+model’ of education is misplaced, since education involves more than gaining
+qualification for work; similarly, teaching transcends training for exam success.
+    Teachers must also address the social, political and technological trends that influ-
+ence societal and community attitudes. The importance of social media platforms
+in the dissemination and manipulation of information are an obvious example that
+impacts the work of teachers. Indeed, there are many ethical considerations related to
+the growing surveillance of citizens (Zuboff, 2019), all enabled by technology, and
+mis/used by various governments, such as the ethical ramifications of facial recogni-
+tion technology now embedded in China, and increasingly countenanced elsewhere
+(Kirchschlaeger, 2021). This offers a further reminder of the necessity of teacher
+reflection on the purposes of education as a transformative process (Apple, 2010;
+Freire, 1968), where the teacher’s role is to enable students to think critically and
+engage with the world beyond their own school gate and to imagine a world that seeks
+to actively address some of the inequities, injustices and ethical dilemmas prevalent
+in many nations, including Australia.
+    It becomes obvious when considering international problems that teaching is
+larger than a profession; it is a means of impacting and mobilising people and commu-
+nities. The capacities for empathy and critical thinking are essential components of
+teaching (Burridge, 2020). They involve the ability to imagine, to see the world in a
+multifaceted way and to analyse cause and effect when rights are wronged. Empathy
+and critical thinking develop the capacity to see from another’s perspective, and to
+understand their contexts, their experiences and their human entitlements. These are
+the essential skills in the preservation of social democracies. For example, students
+should be aware that the right to education has been enshrined in the Universal
+Declaration of Human Rights since its inception in 1948 and is affirmed in United
+Nations Sustainable Development Goals (UN, 2015, Goal 4) and the UN (UNICEF,
+
+[p. 85]
+
+Teachers as Changemakers in an Age of Uncertainty                                                     85
+
+2021) Rights of the Child. Yet today, over a quarter of a billion children are denied
+education, and many more have inadequate schooling because of poverty, conflict,
+natural disasters, ideology or lack of access to schools (UNESCO, 2019), or to digital
+information, another strain of knowledge poverty. Even for the economic rationalists,
+this must surely present as a tragedy, in terms of lost human capital.
+
+
+
+4 Empowered Teachers as Changemakers
+
+It is in this context that the focus turns to teachers as changemakers. Teaching is a
+moral practice (Pring, 2001) wherein the teacher is an ‘activist professional’ (Arvan-
+itakis, 2008; Groundwater-Smith et al., 2002; Sachs, 2000); teachers model good
+practice not only in the classroom, but as active, interested global citizens. Sachs
+based her ideas on the work of Anthony Giddens (1991, 1994), who deliberates
+on the ever-changing nature and complexities of life in late modernity, noting that
+reflexivity in structuring one’s identity is essential, and asking such questions as
+What to do? How to act? Who to be? forms part of this process. As the pace of
+change continues to quicken, these questions from last century retain their resonance
+today, as we each seek to respond through our personal and professional identities to
+societal challenges. Teachers as changemakers operate with a moral mission to better
+their world by educating young people about equity, social justice and rights, locally
+and globally. The work of teachers as changemakers is not exclusively apolitical,
+and teachers will tread minefields of gender, race, faith, environment, economics
+and political ideology. Hence, those who aspire to activism and change-making must
+gird themselves accordingly, with resilience and cogent truths.
+    Central to the purpose of education is its potential to develop and nurture critically
+aware, decent world citizens (Nussbaum, 2009, 2010, 2019). Nussbaum advocates
+the importance of education for ‘human development’, whose goal is ‘producing
+decent world citizens who can understand the global problems…and who have the
+practical competence and the motivational incentives to do something about these
+problems’ (2009, p. 6). We address some of these issues in the section that follows.
+
+
+
+5 Education for Human Development
+
+Education for human development competes with the more instrumentalist objectives
+of education. As Nussbaum points out:
+   Education is often discussed in low-level utilitarian terms: how can we produce technically
+   trained people who can hold onto “our” share of the global market? With the rush to prof-
+   itability, values precious for the future of democracy are in danger of getting lost. The profit
+   motive suggests to most concerned politicians that science and technology are of crucial
+   importance. We should have no objection to good scientific and technical education. But
+   other abilities – abilities crucial both to the health of democracy and to the creation of a
+
+[p. 86]
+
+86                                                                        N. Burridge and J. Buchanan
+
+     decent world culture and a robust type of global citizenship – are at risk of getting lost in the
+     competitive flurry. (2009, p. 6)
+
+According to Nussbaum, global citizenry requires critical thinking and the ability
+to understand difference, alongside narrative imagination and empathy (Nussbaum,
+2019). These are noted below in more detail:
+• Critical thinking: The capacity for Socratic self-criticism and critical thought
+  about one’s own traditions. Critical thinking is particularly crucial in this era
+  of rapid sound-bites and of political polarisation through increasingly strident
+  media…We will only have a chance at an adequate dialogue across political
+  boundaries if young citizens know how to engage in dialogue and deliberation in
+  the first place.
+• Understanding difference: The ability to see oneself as a member of a heteroge-
+  neous nation, and world—understanding something of the history and character
+  of the diverse groups that inhabit it. Knowledge is no guarantee of good behaviour,
+  but ignorance is a virtual guarantee of bad behaviour.
+• Narrative imagination: The ability to think what it might be like to be in the shoes
+  of a person different from oneself, to be an intelligent reader of that person’s story,
+  and to understand the emotions and wishes and desires that someone so placed
+  might have. Learning to see another human being not as a thing but as a full person
+  is not an automatic achievement: it must be promoted by an education that refines
+  the ability to think about what the inner life of another may be like. (Nussbaum,
+  2019 online)
+Nussbaum’s philosophy sets out ambitious goals for education at a time when the
+curriculum is already overcrowded and teachers feel the pressure of having to fulfil
+multiple expectations in regard to their roles which often extend far beyond their
+expertise, discipline knowledge or training (NSW Education Standards Authority,
+2020; Polesel et al., 2014).
+   In addition, in the current context, teacher education providers find themselves
+increasingly pressured to pursue funded research, rather than philanthropic pre-
+service international projects that can serve to illustrate the impact of teachers’ work
+on the education of their students. Yet it is undeniable that teachers are in a position
+to influence the development of students, not just as learners but as human beings,
+as citizens and members of a broader community.
+
+
+
+6 Twenty-First-Century Challenges for Teachers
+
+6.1 Are the Principles of a Democratic Society in Decline?
+
+We concede from the outset that many of these challenges were born before the
+turn of the current century. Nussbaum sees the development of the global citizens
+
+[p. 87]
+
+Teachers as Changemakers in an Age of Uncertainty                                     87
+
+as an essential aspect of education for human development. However, twenty-first-
+century global trends related to the strength of democratic states paint a bleak picture
+(Kurlantzick, 2013). The Freedom House Report (2021) found that ‘the share of
+countries designated Not Free has reached its highest level since the deterioration of
+democracy began in 2006’. In addition, ‘fewer than a fifth of the world’s people now
+live in fully free countries’ (The Freedom House, 2021, online). The rise of life-term
+despotic leaders including Xi Jinping in China, Putin in Russia and leaders of new
+authoritarian states such as Erdogan in Turkey, Bolsonaro in Brazil, Orbán in Hungary
+and Duterte in the Philippines, coupled with the increasing use of surveillance tech-
+nology such as facial recognition software to control populations, are worrisome
+trends that deplete civic rights and freedoms. Further, even in a country such as
+France, that is a beacon of democracy, a group of mostly retired members of the
+military sent a letter to President Macron on 21 April 2021 that raised the spectre of
+a possible future coup d’état (Camus, The Guardian, 4th May 2021). The storming
+of the United States Capitol in January 2021, (Washington Post, 2021) over the result
+of the US presidential elections also illustrates the rise of extremist politics that are
+endangering the very foundations of democracy.
+
+
+
+6.2 Wealth and Inequality
+
+The Coronavirus pandemic has accentuated the desire for nations to focus inwards,
+to retreat to national boundaries and close borders, as Australia did to its very own
+citizens who have been stranded overseas (Irving, SMH, 5 May 2021). The pandemic
+has raised fundamental questions of global equity as wealthy nations secure their
+access to COVID vaccines and use their economic power to assist their economy
+while poorer nations must bear the brunt of the pandemic with limited international
+assistance. Australia is perhaps the clearest example of this. According to Credit
+Suisse, in 2018 it was the wealthiest country in the world per capita (Sprague and
+Moore, Financial Review, November 2018), yet its foreign aid budget has diminished
+over the last decade. An OECD report noted that Australia gave 19 cents in foreign aid
+for every $100 of national income in 2020, whereas in 2011 that figure was 33 cents
+for every $100 of national income (Wade, SMH, 10 May 2021, online). This contrasts
+with other wealthy nations such as Norway and Sweden, which have increased their
+budget. Out of the 29 OECD member nations, Australia ranks amongst the least
+generous in its foreign aid budget.
+    A further threat to the principles of justice, equity and the development of a
+civil society is an increasing disparity in wealth distribution. Despite the pandemic,
+the planet’s wealthiest individuals have increased their wealth; meanwhile, those
+in low-income streams have suffered through extensive job losses. The Oxfam
+report released in January 2021, The Inequality Virus, highlights the extent of global
+inequities and indeed the inequality in wages in Australia. An Oxfam media release
+cited its Chief Executive, Lyn Morgan: ‘We found that it would take a nurse 259 years
+to earn what a top Australian CEO earns, while a CEO could earn the annual salary
+
+[p. 88]
+
+88                                                          N. Burridge and J. Buchanan
+
+of a nurse in 1.3 days…This global emergency has truly laid bare the entrenched
+injustices of our current economic system, which only serves to deepen inequality,
+particularly in times of crisis’ (Oxfam, 2021, online).
+    The report shows how the corrupted economic system is enabling a super-rich
+elite to amass further wealth in the midst of the worst recession since the Great
+Depression, while billions of people struggle to subsist (Oxfam, 2021 online). It
+found:
+• The 1000 richest people on the planet recouped their COVID-19 losses within
+  just nine months, while it could take more than a decade for the world’s poorest
+  people to recover from the economic impacts of the pandemic.
+• The world’s 10 richest men have seen their combined wealth increase by half a
+  trillion dollars since the pandemic began—more than enough to pay for a COVID-
+  19 vaccine for everyone and to ensure no one is pushed into poverty by the
+  pandemic.
+• At the same time, the pandemic has ushered in the worst job crisis in over 90 years,
+  with hundreds of millions of people now underemployed or out of work.
+
+
+6.3 The Impact of Technology and Social Media
+
+When discussing with teachers what has been the most significant change in teaching
+over their career, they routinely note the increased dependency on digital technolo-
+gies, such as social media, and the resultant impact in and on classrooms. It may
+appear contradictory to claim that technology has also contributed to the failings
+in our education system. But while technology has afforded substantial benefits to
+education, there is a downside. Has our dependence on our gadgets stifled the capacity
+for creativity? So much of young people’s world centres on social media, and on an
+obsession related to self. The capacity to share, debate and discuss differing views
+online including on social media platforms is an essential aspect of a democratic
+society. However, freedoms without responsibility have unintended consequences,
+particularly in enabling those who utilise social media for dishonourable ends. Polit-
+ical and social manipulation through social media have created alternative realities
+through disseminating fake news. Does it follow that our education systems have
+failed? If this is the case—how can they be remediated? Perhaps it is the recent
+graduates of our education system on whose shoulders it will fall to insist on reform.
+Arguably, the need for teachers to be changemakers is more necessary now than ever.
+A key role of teachers as changemakers is to instil in students the value of critical
+thinking, so that they can analyse and assess evidence to make valid decisions about
+their future and to build a sustainable future for the planet.
+
+[p. 89]
+
+Teachers as Changemakers in an Age of Uncertainty                                  89
+
+6.4 The Climate Crisis
+
+Another major challenge of the current age is the capacity to deal with environmental
+degradation as economic imperatives override the need to protect our eco-systems,
+contributing to rising global temperatures because of climate change and the reluc-
+tance of governments such as Australia’s to move towards sustainable resources rather
+than fossil fuels. International agencies and leading scientists continually provide
+evidence of the impact of coal and gas on the future of the planet as noted by the
+Executive Director of the International Energy Agency (IEA), Fatih Birol: ‘Rich
+countries such as Australia have an obligation to reach net zero emissions earlier
+than 2050 but fears time is running out to save the planet by ditching coal and other
+fossil fuels’ (cited in Shields, SMH, 18th May, 2021). The ‘climate wars’, as they
+have been dubbed, mirror the culture wars debates between differing political views
+on Australia’s history. In the climate wars, the conservatives in Australia’s Federal
+Government and the media refuse to acknowledge the impact of climate change and
+argue that to eliminate fossil fuels will have far-reaching economic ramifications.
+Yet the IEA predicts that jobs lost globally from the shift away from fossil fuels and
+the rise of technology will be recouped through the greener economy.
+    Given these circumstances, how are teachers to react and act to enable the global
+citizens of tomorrow to address issues of self-interest and the propensity for greed,
+power and wealth accumulation, environmental disregard and the privilege that
+emerges for a minority of human beings, in a world that might otherwise accustom and
+acclimatise to such inequalities? How should education respond under such circum-
+stances? Clearly, the principles of education for human development must be part of
+the solution. As intimated above, democracy currently is volatile and fragile. Given
+that democracy appears in decline in some countries around the world, is education
+failing to educate students about rights and freedoms? Democracy is premised on
+principles of equity and justice; it demands the laying aside of privilege, as does
+education. Governments and educational policymakers need to act in partnership
+to enable a more equitable distribution of privilege. Hereunder we illustrate some
+examples of positive action in seeking to implement the principles of education for
+human development.
+
+
+
+7 Examples of Projects that Exemplify the Role of Teachers
+  as Agents of Change
+
+The challenges noted above paint a bleak picture of the capacity for education to
+implement positive change in the crises that confront us. Yet there is scope for
+optimism that change is possible. In schools, there are numerous examples of whole-
+school projects that seek to connect students across the globe. These projects reflect
+the focus in The Australian Curriculum on global education particularly within their
+General Capabilities and Cross Curriculum Priorities (Australian Assessment and
+
+[p. 90]
+
+90                                                          N. Burridge and J. Buchanan
+
+Reporting Authority, online) and the Global Education Project website (Global
+Education, online), despite its lack of government funding is still available for
+teachers to find useful resources for schools, though they should be mindful that
+some maybe dated in terms of statistics and use of technology. The United Nations
+Association of Australia (UNAA) is one organisation that supports this process and
+there are philanthropic organisations who assist schools with fundraising for projects
+in many of the world’s poor nations.
+   Universities also have student exchange projects and overseas internships as part
+of their training. The University of Technology Sydney (UTS) teacher education
+programme has conducted overseas practicum experiences to countries such as
+Indonesia, Nepal, Bhutan, Samoa and other nations in the Asia–Pacific region that
+are designed to expand our pre-service teachers’ understanding of teachers’ work in
+countries where access to educational resources and technology is more limited.
+   The authors’ own experience with the impact of the international practicum
+programme illustrates that it is an excellent way to introduce young teachers to a
+world beyond their own privilege and to allow them to understand the importance of
+education as a way out of disadvantage.
+
+
+
+7.1 Rising Student Activism
+
+Increasingly, there is evidence that young people are engaging with global issues
+through their own activism. One notable example is the School Strike for Climate,
+or the Fridays For Future (FFF) movement which commenced as a result of Greta
+Thunberg’s protest in August 2018 outside the Swedish Parliament (Curnow, 2019).
+The school climate strikes gained international momentum with over 150 countries
+participating in September 2019. These strikes have continued each year. In May
+2021, School Strike for Climate protests took place in every capital city in Australia
+as well as over 50 regional towns (SBS News, 21 May 2021, online). Youth activism
+organisations are on the increase, further examples include the Global Citizen website
+that documents youth activism and supports programmes that engage in issues for the
+future of the world (https://www.globalcitizen.org/en/au/) and Youth Time (https://
+youth-time.eu/) a web platform for young people run by young people which enables
+young people from around the globe to contribute stories, to apply for scholarships
+and to engage in discussions on pertinent global issues that are relevant to their
+futures.
+   Many teachers and teachers’ unions have lent their support to the actions of
+these young people to express their democratic right to protest. Teachers have the
+responsibility to discuss these issues with their students not just in Science-based
+subjects, but in all subjects, to enable students to examine and analyse the data and
+the political, economic and social arguments associated with these issues.
+   The images below were taken by one of the authors at the School Strike for Climate
+in New York on 25 September 2019 and on 21 May 2021 in Perth, Western Australia
+(Figs. 1, 2 and 3).
+
+[p. 91]
+
+Teachers as Changemakers in an Age of Uncertainty                                91
+
+Fig. 1 School strike for
+climate New York, 2019
+
+
+
+
+Fig. 2 School strike for
+climate Perth 2021
+
+
+
+
+   New York, 2019 Perth, Western Australia
+
+
+
+
+7.2 Refugee Learning Centres in Indonesia: A Case Study
+    of the Work of Teachers as Changemakers
+    from the Perspective of One of the Authors
+
+We now present a case study of refugee schools in Indonesia, from the perspective
+of one of the authors involved in the project, of teachers who either consciously or
+unconsciously act as agents of change. The world is experiencing the most severe
+
+[p. 92]
+
+92                                                             N. Burridge and J. Buchanan
+
+Fig. 3 School strike for
+climate Perth 2021
+
+
+
+
+refugee crisis since the Second World War as result of conflicts in the Middle East,
+Africa, Afghanistan and Myanmar. Indonesia has historically been a transit country
+for refugees en route to countries such as Australia, the USA or Canada. The Indone-
+sian Government is not a signatory to the 1951 Refugee Convention (UNHCR, n.d.).
+It does not seek to deport asylum seekers, although their rights are limited in terms of
+work and education. Due to ever-tightening controls on refugees arriving by boat in
+Australia and as a result of the current COVID pandemic, the time spent in transit in
+Indonesia awaiting resettlement has extended to many years, and for some, decades.
+This means that children are forfeiting an education as they cannot attend Indonesian
+schools.
+    In response to these long delays, refugee communities in Indonesia have estab-
+lished their own learning centres. The first learning centre, the Cisarua Refugee
+Learning Centre (CRLC) opened in August 2014 in Cisarua, Bogor approximately
+70 km south of Jakarta. There are over 13,000 refugees living in Indonesia (UNHCR,
+2020) of whom 3000 live in and around Cisarua. Most are Hazara, a minority ethnic
+group from Afghanistan and Pakistan, although there are also smaller numbers from
+Iraq, Iran, Sudan and Sri Lanka. Initially, refugees were afraid to start their own organ-
+isations fearing it could jeopardise their tentative residency in Indonesia and their
+
+[p. 93]
+
+Teachers as Changemakers in an Age of Uncertainty                                       93
+
+refugee status with the UNHCR, but they persisted, and the Indonesian authorities
+appear to take a non-interventionist approach to their endeavours.
+   Currently, over 10 refugee learning centres operate in West Java. They are funded
+through overseas crowdfunding donations as well as overseas family support of
+individual refugee families. Each learning centre operates independently, and most
+follow a similar model using crowdfunding to pay rent for the building, and calling
+for volunteer teachers and administrators from the community. All teachers and
+management are refugees themselves; most have neither qualifications nor experi-
+ence in teaching, and most have less than twelve years of schooling themselves.
+Teachers are principally selected on the basis of their English language skills and
+willingness to volunteer for the role.
+   Through various educational and refugee activist connections, a small team of
+academics, teacher educators and schoolteachers from the University of Technology
+Sydney has worked with these refugee learning centres from 2016 to assist them with
+their teacher training. One of the authors has been part of this team. In the initial visit
+in 2016 to several of these refugee learning centres the team’s expectations were
+surpassed by what they encountered. Despite the challenges of small classrooms,
+limited resources and technology, the refugee learning centres were hubs of activity,
+enabling connections and support for their students and their families as well as the
+teachers. Indeed, it was obvious that all the families that are involved in the Centres
+were very proud of their work. Since then, the team from UTS has visited these
+refugee learning centres in Bogor Indonesia at least once per year, though COVID-
+19 has prevented any visits beyond January 2020. Now they connect with the schools
+via online conferencing.
+   In terms of teachers as changemakers, the teachers and academics who travel to
+work with these learning centres are making a difference as they seek to improve
+access to education for some very vulnerable, displaced communities. What is more
+significant to observe is the work of the volunteer teachers who have the task of
+teaching these young children subjects like Science, Maths, Art, Social Studies and
+English, not in their first language but in English and without any level of teacher
+education; these lay-teachers recognise their own shortcomings in this regard, and
+hunger for advice and leadership accordingly. They demonstrate the essence of the
+teacher as changemaker. Among these young teachers, there is a tacit understanding
+of the importance of their work and an underlying impetus to instil in their students
+respect for human rights and freedoms.
+   This may have led to the organisers of these schools ensuring that the classes are
+co-educational and that boys and girls are able to sit together in these small classrooms
+and interact with teachers of either gender. This was seen by many as a progressive
+move that taught the children about equality, particularly in relation to gender and
+the right to education. This, in turn, raised some concerns for parents, unaccustomed
+to having such issues discussed with children. Bringing parents together for informal
+chats about adolescent behaviours was an important way to build connections and
+broaden their understanding of the social changes occurring in this new environ-
+ment. Through classroom observations, it became evident that while the teacher may
+not have directly spoken about human rights in the class activity, students often
+
+[p. 94]
+
+94                                                           N. Burridge and J. Buchanan
+
+
+
+
+Fig. 4 Refugee volunteer teacher at work
+
+
+expressed themselves through images and prose that depicted their stories of trauma
+and persecution and their desire for freedom (Fig. 4).
+    A poignant drawing by a primary student seen during the last visit illustrates how
+the teachers and students are engaging with world events and their sense of empathy
+for global tragedies (Fig. 5).
+    This work illustrates the impact of classroom discussions on the bushfires in
+Australia in what has become known as the Black Summer of 2019–2020 and the
+mass shootings in the United States during 2019.
+    In the upper primary and secondary years, some teachers addressed the issue of
+rights more specifically, using posters taken from curriculum resources provided by
+overseas visitors.
+    This image below, of the Universal Declaration of Human Rights (UDHR) is
+taken from the Australian Human Rights Commission (AHRC) resources ‘Rights
+Ed’ resources to assist teachers with the Australian History curriculum, which has a
+focus on teaching about human rights (Fig. 6).
+    The above poster was displayed in several of the refugee learning centres. It is
+particularly apt as it lists the various rights enshrined in the United Nations UDHR
+and it also has images which are inclusive of the diversity of global citizens. However,
+one comment from a teacher about the UDHR sparked a conversation amongst the
+teachers about the international rhetoric of human rights and the reality for refugees.
+The comment from the refugee teacher related to the relevance of such a treaty for
+them. It was merely a token, as their rights had not been realised, they were in limbo,
+with no education and few future prospects. It illustrated to the author how teachers
+can underscore the importance of these documents in class, but how important it
+is to also see these UN Declarations from the perspectives of those who have the
+
+[p. 95]
+
+Teachers as Changemakers in an Age of Uncertainty                                    95
+
+Fig. 5 Student work
+exploring bushfires and
+school shootings
+
+
+
+
+lived experience of being a refugee—those who depend on such edicts the most. This
+reality did not deter them from their work as a teacher; their level of determination
+and resilience is part of the strong character of someone who can make change in
+society.
+
+
+
+8 Conclusion
+
+In this chapter, we have set out to illustrate the critical work of teachers in their
+role as agents of change for a better world for their students. There is no doubt that
+the world that has been handed down to the younger generations by their elders has
+many challenges, and perhaps young people are less trustworthy of their elders to
+remedy the situation. Accordingly, it may not be easy for teachers and other elders
+to build confidence among their charges (Buchanan, 2021). However, this is not an
+insurmountable challenge, and teachers have the skills to build trust amongst their
+students.
+   Increasingly, a teacher’s role comes with many responsibilities. Education policy-
+makers and society in general expect that it is the role of teachers to educate children
+
+[p. 96]
+
+96                                                           N. Burridge and J. Buchanan
+
+Fig. 6 AHRC Poster.
+ARTWORK (Source ©
+GAVIN AUNG THAN
+2012–2022. WWW.AUN
+GTHAN.COM. Used with
+permission)
+
+
+
+
+about key societal issues. This should not and cannot be the teacher’s sole respon-
+sibility. Partnerships in teachers’ work are essential including those with parents,
+students, and, in particular, those responsible for educational organisation—the
+bureaucrats and politicians.
+   Through our discussion of teachers as changemakers, as agents of change for
+good, we have highlighted some of the key ingredients of a good education. Through
+this, we have invoked the Nussbaum model of education for human development, a
+model that seeks to overturn existing perspectives of the purpose of education as a
+mere generator of job-fillers. Education for human development is purposed to build
+pedagogies of hope, trust, criticality, empathy and collaboration as the essential
+learnings of global citizens. One means to achieve the above might be to invest
+in education for the future, ensuring that teachers are provided with the capacity to
+engage with global issues, and to create structural and cultural environments in which
+these qualities might thrive, for teachers and students alike (Burridge, 2020). Current
+educational management in schools, universities and government institutions is at
+times the antithesis of this (Buchanan, 2020; Varadharajan, et al, 2019). Schooling
+must have supportive frameworks to allow teachers to maximise their capabilities
+
+[p. 97]
+
+Teachers as Changemakers in an Age of Uncertainty                                                97
+
+in the classroom to upskill and embolden young people to be active and creative
+citizens to tackle the challenges of tomorrow.
+    Many ‘educational blueprint’ documents offer glowing hope for the future of
+learning and teaching. Examples in Australia include the Mparntwe Declaration
+(Education Services Australia, 2019). The first of the Declaration’s two goals declares
+that ‘the Australian education system promotes excellence and equity’ (p. 6). The
+second is as follows: ‘All young Australians become confident and creative individ-
+uals, successful lifelong learners, and active and informed members of the commu-
+nity’ (p. 6). That means not only teachers but governments who control educational
+policy and funding, need to hold such documents to their word by providing much-
+needed investment in education to ensure our teachers can be changemakers that
+instil in our students the inherent skills, understandings and values of an active and
+committed global citizenry underpinned by the principles of education for human
+development as a priority.
+
+
+
+References
+
+Ansley, B. M., Meyers, J., McPhee, K., & Varias K. (2018). The hidden threat of teacher stress. The
+  Conversation, 2 March 2018 online. Retrieved on 30 March 2019. https://theconversation.com/
+  the-hidden-threat-of-teacher-stress-92676
+Apple, M. W. (2010). Global crises, social justice, and education. Routledge NY. https://doi.org/
+  10.4324/9780203861448
+Arvanitakis, J. (2008) On being an activist academic. http://jamesarvanitakis2007.blogspot.com.
+  au/search/label/Theorists
+Australian Curriculum and Assessment Reporting Authority (ACARA). Cross curriculum priori-
+  ties. https://www.acara.edu.au/curriculum/foundation-year-10/cross-curriculum-priorities
+Australian Human Rights Commission. Anti-racism resources. http://www.globalwords.edu.au/
+  units/History-Y6/S1-History-6.html
+Ball, S. J. (2018). Commericalising education: Profiting from reform! Journal of Education Policy,
+  33(5), 587–589. https://doi.org/10.1080/02680939.2018.1467599
+Billett, P., Fogelgarn, R., & Burns, E. (2019). Teacher targeted bullying and harassment by students
+  and parents: Report from an Australian exploratory study. La Trobe University.
+Buchanan, J. (2020). Challenging the deprofessionalisation of teachers and teaching: Claiming
+  and acclaiming the teaching profession. Springer. https://www.springer.com/gp/book/978981158
+  5371
+Buchanan, J. (2021). Environmental trust? Sustainability and renewables policy and practice in the
+  school years. Curriculum Perspectives. https://doi.org/10.1007/s41297-020-00130-4
+Burridge, N. (2019). Classroom perspectives on Australia’s contact history. In T. Allender, A.
+  Clark, & R. Parkes (Eds.), Historical thinking for history teachers a new approach to engaging
+  students and developing historical consciousness (2019 ed., pp. 279–298). Allen and Unwin.
+Burridge, N. (2020). Teaching for a just world: Social justice and human rights perspectives across
+  the curriculum. In J. Gleeson, & P. Goldburg (Eds.), Faith-based identity and curriculum in
+  Catholic Schools (pp. 1–334). Routledge. https://doi.org/10.4324/9780429202087-5
+Camus, J.-Y. (2021). Fears of a coup in France are exaggerated, but a far-right president is a real
+  possibility. The Guardian, 4th May 2021. https://www.theguardian.com/commentisfree/2021/
+  may/04/coup-france-far-right-president-marine-le-pen
+Chang-Kredl, S., & Colannino, D. (2017). Constructing the image of the teacher on Reddit: Best
+  and worst teachers. Teaching and Teacher Education, 64, 43–51.
+
+[p. 98]
+
+98                                                                     N. Burridge and J. Buchanan
+
+Curnow, J. (2019) #Fridaysforfuture: When youth push the environmental movement towards
+   climate justice. The Conversation, 15 September, 2019.
+Education Service Australia. (2019). Alice springs (Mparntwe) declaration. Education Council.
+Freedom House. (2021). The global decline in democracy has accelerated. https://freedomhouse.
+   org/article/new-report-global-decline-democracy-has-accelerated
+Freire, P. (1968). Pedagogy of the oppressed. Seabury Press.
+Giddens, A. (1991). Modernity and self-identity: Self and society in the late modern age. Stanford
+   University Press.
+Giddens, A. (1994). Beyond left and right: The future of radical politics. Stanford University Press.
+Global Citizen website. https://www.globalcitizen.org/en/content/2020-youth-activism/
+Global Education Project website. https://www.globaleducation.edu.au/
+Groundwater-Smith, S., & Sachs, J. (2002). The activist professional and the reinstatement of trust.
+   Cambridge Journal of Education, 32(3), 341–358.
+Hattie, J. (2003, October). Teachers make a difference: What is the research evidence? Paper
+   presented at the Building Teacher Quality: What does the research tell us? ACER Research
+   Conference, Melbourne, Australia. http://research.acer.edu.au/research_conference_2003/4/
+Irving, H. (2021). The Australian government cannot treat its own citizens as pariahs. The Sydney
+   Morning Herald, 5 May 2021, online https://www.smh.com.au/politics/federal/india-travel-ban-
+   is-unconstitutional-20210505-p57p73.html
+Keddie, A., & Ollis, D. (2019). Teaching for gender justice: Free to be me? Australian Educational
+   Researcher, 46, 533–547. https://doi.org/10.1007/s13384-019-00301-x
+Kincheloe, J. L. (2014). Critical pedagogy in the new dark ages: Challenges and possibilities in
+   counterpoints (Vol. 422, pp. 147–183). Peter Lang Publishers.
+Kirchschlaeger, P. (2021). Digital transformation and ethics: Ethical considerations on the roboti-
+   zation and automation of society and the economy and the use of artificial intelligence. Nomos
+   Verlagsgesellschaft.
+Kurlantzick, J. (2013). Democracy in retreat: The revolt of the middle class and the worldwide
+   decline of representative democracy. Yale University Press.
+Lingard, B. (2010). Policy borrowing, policy learning: Testing times in Australian schooling.
+   Critical Studies in Education, 51(2), 129–147.
+Moon, B., & McCluskey, J. (2020). An exploratory study of violence and aggression against teachers
+   in middle and high schools: Prevalence, predictors, and negative consequences. Journal of School
+   Violence, 19(2), 122–137. https://doi.org/10.1080/15388220.2018.1540010T
+NSW Education Standards Authority. (2020). Nurturing wonder and igniting passion: Designs for
+   a school curriculum. NSW curriculum review. NSW Government. https://www.nswcurriculumre
+   form.nesa.nsw.edu.au/home/siteAreaContent/524abec1-f0f9-4ffd-9e01-2cc89432ad5
+Nussbaum, M. (2010) Not for profit: Why democracy needs the humanities. Princeton University
+   Press.
+Nussbaum, M. (2019). The struggle within: Education and human development. ABC Reli-
+   gion and Ethics. https://www.abc.net.au/religion/martha-nussbaum-education-for-democracy/
+   11191430. Accessed November 2019.
+Nussbaum, M. (2009) Education for profit, education for freedom. Liberal Education, 95(3), 6–13.
+Oxfam. (2021). Poorest bear economic brunt of pandemic while billionaires’ fortunes
+   boom. https://media.oxfam.org.au/2021/01/poorest-bear-economic-brunt-of-pandemic-while-bil
+   lionaires-fortunes-boom-oxfam/
+Polesel, J., Rice, S., & Dulfer, N. (2014). The impact of high-stakes testing on curriculum and
+   pedagogy: A teacher perspective from Australia. Journal of Education Policy, 29(5), 640–657.
+   https://doi.org/10.1080/02680939.2013.865082
+Pring, R. (2001). Education as a moral practice. Journal of Moral Education, 30(2), 101–112.
+   https://doi.org/10.1080/03057240120061360
+Riley, P. (2019). The Australian principal occupational health, safety and wellbeing survey: 2018
+   data. The Australian Catholic University (ACU) Institute for Positive Psychology and Education.
+
+[p. 99]
+
+Teachers as Changemakers in an Age of Uncertainty                                                 99
+
+Robertson, G. (2009). The public good and the education of children. Keynote address, National
+  Public Education Forum, 2009. http://www.aeufederal.org.au/Publications/2009/NPEF/GRober
+  tson.pdf
+Sachs, J. (2000). The activist professional. Journal of Educational Change, 1(1), 77–94.
+SBS. (2021). Thousands join climate strikes across Australia, angry with the government’s gas
+  investments. 21st May 2021 online. https://www.sbs.com.au/news/thousands-join-climate-str
+  ikes-across-australia-angry-with-the-government-s-gas-investments
+Shields, B. (2021). Top energy chief tells Australia to get to net zero emissions before 2050. Sydney
+  Morning Herald, 18 May 2021.
+Sprague, J.-A., Moore, T. (2018). Australia is one of the world’s wealthiest nations: Credit Suisse.
+  Financial Review, 19 October, 2018 online. https://www.afr.com/companies/financial-services/
+  australia-is-one-of-the-worlds-wealthiest-nations-credit-suisse-20181019-h16u1y
+Sydney Morning Herald. (2021). Curriculum proposals deserve support, not another iteration of the
+  history wars. The Heralds View, Editorial 2 May, 2021.
+The Guardian. (2014). OECD and Pisa tests are damaging education worldwide—Academics.
+  https://www.theguardian.com/education/2014/may/06/oecd-pisa-tests-damaging-education-aca
+  demics
+UNHCR. (2020). UNHCR Indonesia, Monthly Statistical Report January 2020. UNHCR. http://
+  reporting.unhcr.org/sites/default/files/UNHCR%20Indonesia%20Monthly%20Statistical%20R
+  eport%20-%20January%202020.pdf
+UNESCO. (2019). New methodology shows that 258 million children, adolescents and youth are
+  out of school. UNESCO Institute for Statistics (UIS) Fact Sheet September 2019. Online. http://
+  uis.unesco.org
+UNHCR. (n.d.). The 1951 refugee convention. https://www.unhcr.org/en-au/1951-refugee-conven
+  tion.html
+UNICEF. (2021). Children’s rights, simplified. https://www.unicef.org.au/our-work/information-
+  for-children/un-convention-on-the-rights-of-the-child
+United Nations. (2015). Sustainable development goals. https://sdgs.un.org/goals
+Varadharajan, M., Buchanan, J., & Schuck, S. (2019). Navigating and negotiating: Career changers
+  in teacher education programmes. Asia-Pacific Journal of Teacher Education. https://doi.org/10.
+  1080/1359866X.2019.1669136
+Visentin, L., & Baker, J. (2021). Tudge ‘concerned’ about colonisation emphasis in proposed
+  curriculum changes. Sydney Morning Herald, 20 April 2021.
+Volante, J., Jerrim, J., Ritzen, J., & Schnepf, S. (2019). New global testing standards will force
+  countries to revisit academic rankings. We Forum 29 April 2019. Online. https://www.weforum.
+  org/agenda/
+Wade, M. (2021). ‘Not a club we should be part of’: Australia slumps in generosity rankings. The
+  Sydney Morning Herald, 10 May 2021. https://www.smh.com.au/politics/federal/not-a-club-we-
+  should-be-part-of-australia-slumps-in-generosity-rankings-20210509-p57qas.html
+Washington Post. (2021). Woman dies after shooting in U.S. Capitol; D.C. National Guard acti-
+  vated after mob breaches building. https://www.washingtonpost.com/dc-md-va/2021/01/06/dc-
+  protests-trump-rally-live-updates/
+Weldon, P. (2018). Early career teacher attrition in Australia: Evidence, definition, classification
+  and measurement. Australian Journal of Education., 62(1), 61–78. https://doi.org/10.1177/000
+  4944117752478
+Youth Time. https://youth-time.eu/
+Zuboff, S. (2019). The age of surveillance capitalism: The fight for a human future at the new
+  frontier of power. PublicAffairs.
+
+
+
+Nina Burridge is an associate professor in Education and Honorary Professional Fellow at the
+University of Technology Sydney (UTS). She trained as a History teacher and she has been
+involved in tertiary education since 1991 in Education faculties at Macquarie University, the
+
+[p. 100]
+
+100                                                                  N. Burridge and J. Buchanan
+
+University of Sydney and since 2005 at UTS. She is passionate about the role of teachers and
+schools in advancing social justice and human rights education and her research reflects this
+with its specific focus on Indigenous education, multiculturalism and women’s empowerment in
+countries such as Afghanistan.
+
+Dr. John Buchanan is an Honorary Industry Fellow at UTS, where he has worked for 20 years,
+most recently as an associate professor. His teaching and research interests concern social and
+environmental education, particularly intercultural education, and teacher recruitment, quality and
+retention. He has written more than 80 associated refereed publications.
