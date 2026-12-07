@@ -300,3 +300,4 @@ updated: 2026-12-05
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_DeJong_2023_ERR\|De Jong et al. (2023)]] — 援引 Kapur（2016）、Schwartz and Bransford（1998）等研究，将生产性失败与未来学习准备视为探究与[[Direct Instruction\|直接教学]]的时序协同，并以延迟测试说明其长效优势。
 > - [[Argument_Lazonder_2016_RER\|Lazonder and Harmsen (2016)]] — 援引 Kapur and Rummel (2012) 的表现与学习不对等机制，解释高具体性探究指导仅提升任务期即时产出而在事后[[Learning Outcomes|学习成果]]上与其他指导等效的[[Meta-analysis|元分析]]结果。
+> - [[Argument_Zhang_2022_EPR|L. Zhang et al. (2022)]] — 综述 Kapur (2008, 2010) 等“先探索后直接教学”研究并引述 Loibl et al. (2017) 元分析与 Ashman et al. (2020) 任务复杂度视角，指出前置探索仅在后续直接且明确解释解决方案、且任务复杂度较低时才有效，确认显性直接教学不可或缺（p. 1167）。

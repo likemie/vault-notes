@@ -8065,6 +8065,16 @@
     ]
   },
   {
+    "title": "Evidence-Based Medicine",
+    "type": "concept",
+    "path": "wiki/concepts/educational-policy-reform/Evidence-Based Medicine.md",
+    "aliases": [
+      "循证医学",
+      "EBM",
+      "证据本位医学"
+    ]
+  },
+  {
     "title": "Evidence-Based Policy-Making",
     "type": "concept",
     "path": "wiki/concepts/educational-policy-reform/Evidence-Based Policy-Making.md",
@@ -9977,6 +9987,16 @@
     "path": "wiki/concepts/educational-psychology/Independent Knowing.md",
     "aliases": [
       "独立认知"
+    ]
+  },
+  {
+    "title": "Instructional Psychology",
+    "type": "concept",
+    "path": "wiki/concepts/educational-psychology/Instructional Psychology.md",
+    "aliases": [
+      "Unterrichtspsychologie",
+      "教学心理学",
+      "Lern- und Unterrichtspsychologie"
     ]
   },
   {
@@ -12715,6 +12735,16 @@
     ]
   },
   {
+    "title": "Competence-Oriented Teaching",
+    "type": "concept",
+    "path": "wiki/concepts/instruction-pedagogy/Competence-Oriented Teaching.md",
+    "aliases": [
+      "Kompetenzorientierter Unterricht",
+      "能力导向教学",
+      "素养导向教学"
+    ]
+  },
+  {
     "title": "Concept Mapping",
     "type": "concept",
     "path": "wiki/concepts/instruction-pedagogy/Concept Mapping.md",
@@ -12999,6 +13029,19 @@
     ]
   },
   {
+    "title": "General Subject Didactics",
+    "type": "concept",
+    "path": "wiki/concepts/instruction-pedagogy/General Subject Didactics.md",
+    "aliases": [
+      "Allgemeine Fachdidaktik",
+      "一般学科教学论",
+      "普通学科教学论",
+      "Comparative Didactics",
+      "Vergleichende Didaktik",
+      "Didactique comparative"
+    ]
+  },
+  {
     "title": "Goal Commitment",
     "type": "concept",
     "path": "wiki/concepts/instruction-pedagogy/Goal Commitment.md",
@@ -13241,6 +13284,15 @@
       "listening-centred learning",
       "silent participation",
       "沉默参与"
+    ]
+  },
+  {
+    "title": "Load Reduction Instruction",
+    "type": "concept",
+    "path": "wiki/concepts/instruction-pedagogy/Load Reduction Instruction.md",
+    "aliases": [
+      "减负教学",
+      "认知负荷减负教学"
     ]
   },
   {
@@ -36282,6 +36334,15 @@
       "沃尔特曼",
       "L. Waltman",
       "Waltman, L."
+    ]
+  },
+  {
+    "title": "Paul A. Kirschner",
+    "type": "person",
+    "path": "wiki/persons/netherlands/Paul A. Kirschner.md",
+    "aliases": [
+      "保罗·A·基尔希纳",
+      "保罗·基尔希纳"
     ]
   },
   {

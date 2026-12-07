@@ -85,10 +85,10 @@ updated: 2026-12-07
 ---
 
 > [!question]
-> 在英美[[Empirische Unterrichtsforschung|实证教学研究]]兴起，以及2000年[[PISA|国际学生评估项目]]（Programme for International Student Assessment, PISA）之后国家教育标准与能力导向教学改革推进的背景下，德语区一般教学论（Allgemeine [[Didaktik]]）与课堂教学理论内部呈现出怎样的[[Paradigm|范式]]分化？该领域为何在理论繁盛的同时陷入边缘化与经验盲区，又能否通过整合性教学模型重建跨范式对话？
+> 在英美[[Empirische Unterrichtsforschung|实证教学研究]]兴起，以及2000年[[PISA|国际学生评估项目]]（Programme for International Student Assessment, PISA）之后国家教育标准与[[Competence-Oriented Teaching|能力导向教学]]改革推进的背景下，德语区一般教学论（Allgemeine [[Didaktik]]）与课堂教学理论内部呈现出怎样的[[Paradigm|范式]]分化？该领域为何在理论繁盛的同时陷入边缘化与经验盲区，又能否通过整合性教学模型重建跨范式对话？
 
 > [!claim] 核心主张
-> 德语区一般教学论与教学理论可归整为教化范式、生产-效能激活范式与互动范式三大取向；三者虽在目标预设与实践观上存在显著分歧，却共同面临科学知识向一线教学转化的困境，且长期缺乏对日常课堂实态的广度经验认知，并受制于学校中心主义、[[Subject Didactics|学科教学论]]独立、与教学心理学“陌生的姐妹”隔阂以及国际辐射力退潮四重结构性问题。由[[Andreas Helmke|安德烈亚斯·赫尔姆克]]（Andreas Helmke）在德语区推广的[[Offer-Use Model|供给-使用模型]]（Angebots-Nutzungs-Modell）因其承认学习自主性、摒弃机械因果观并容纳超越[[Academic Achievement|学业成绩]]测验的多维后果，具备成为三大范式共同讨论基础的潜力。
+> 德语区一般教学论与教学理论可归整为教化范式、生产-效能激活范式与互动范式三大取向；三者虽在目标预设与实践观上存在显著分歧，却共同面临科学知识向一线教学转化的困境，且长期缺乏对日常课堂实态的广度经验认知，并受制于学校中心主义、[[Subject Didactics|学科教学论]]独立、与[[Instructional Psychology|教学心理学]]“陌生的姐妹”隔阂以及国际辐射力退潮四重结构性问题。由[[Andreas Helmke|安德烈亚斯·赫尔姆克]]（Andreas Helmke）在德语区推广的[[Offer-Use Model|供给-使用模型]]（Angebots-Nutzungs-Modell）因其承认学习自主性、摒弃机械因果观并容纳超越[[Academic Achievement|学业成绩]]测验的多维后果，具备成为三大范式共同讨论基础的潜力。
 
 > [!concept-lens] 阅读透镜
 > - **对象** 当代德语区一般教学论的三大范式、师资培养制度定位、各门学科教学论（Fachdidaktiken）与教学心理学（Unterrichtspsychologie）的关系以及国际学术地位。
@@ -195,7 +195,7 @@ updated: 2026-12-07
 
 > [!feature] 两重内部结构性问题（pp. 88–89）
 > - **问题一：名实之间的“学校教学论”局限** 尽管标榜“一般”（allgemein），德语一般教学论本质上首先是针对学校组织化教与学的“学校教学论”（Schul-Didaktik）。学前教育（Elementarbereich）、成人教育（Erwachsenenbildung）、高等教育以及职业教育均已分化出各自独立的教学论，使得“一般教学论究竟有多一般”成为合理质疑。
-> - **问题二：学科教学论独立与“一般学科教学论”构想** 各门[[Subject Didactics|学科教学论]]在理论与研究方法上日渐脱离一般教学论。学习心理学导向的教与学研究与学科教学论紧密结合，对一般教学论构成强劲挑战；部分学科教学论学者主张从各门具体学科出发提炼共性，自下而上建构“一般学科教学论”（Allgemeine Fachdidaktik）（Terhart, 2010; Bayrhuber et al., 2011; Bayrhuber et al., 2017; Geiss et al., 2016），这一动向与法语学界推进的[[Comparative Pedagogy|比较教学论]]（didactique comparative）（Hudson & Meyer, 2011; Ligozat & Leutenegger, 2012; Ligozat et al., 2015）形成呼应。无论学科管辖权如何争议，在教师教育层面，厘清**学科科学—学科教学论—教育科学**三者关联始终具有基础性意义（Terhart, 2013a）（p. 89）。
+> - **问题二：学科教学论独立与“一般学科教学论”构想** 各门[[Subject Didactics|学科教学论]]在理论与研究方法上日渐脱离一般教学论。学习心理学导向的教与学研究与学科教学论紧密结合，对一般教学论构成强劲挑战；部分学科教学论学者主张从各门具体学科出发提炼共性，自下而上建构“[[General Subject Didactics|一般学科教学论]]”（Allgemeine Fachdidaktik）（Terhart, 2010; Bayrhuber et al., 2011; Bayrhuber et al., 2017; Geiss et al., 2016），这一动向与法语学界推进的[[Comparative Pedagogy|比较教学论]]（didactique comparative）（Hudson & Meyer, 2011; Ligozat & Leutenegger, 2012; Ligozat et al., 2015）形成呼应。无论学科管辖权如何争议，在教师教育层面，厘清**学科科学—学科教学论—教育科学**三者关联始终具有基础性意义（Terhart, 2013a）（p. 89）。
 
 > [!sub-claim] 2. 一般教学论与教学心理学如“陌生的姐妹”般互相批评
 

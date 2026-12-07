@@ -173,7 +173,7 @@ issuing_organization: ""
 >
 > - **1960 年代：[[Sputnik Shock 1957|人造卫星冲击]]与专家认识论移植**
 >
->   美国教育界在回应苏联发射人造卫星时（Kirschner, 2000），接纳了一项核心假定，即培养年轻科学家的最佳途径是直接采用专业科学家的认识论（Kirschner, 1992）。科学实验与调查活动由此被引入课堂，旨在让学生通过实验自行理解学科知识。
+>   美国教育界在回应苏联发射人造卫星时（[[Paul A. Kirschner|Kirschner]], 2000），接纳了一项核心假定，即培养年轻科学家的最佳途径是直接采用专业科学家的认识论（Kirschner, 1992）。科学实验与调查活动由此被引入课堂，旨在让学生通过实验自行理解学科知识。
 >
 > - **1996 年：NSES 确立科学探究的课堂主导地位**
 >
@@ -185,7 +185,7 @@ issuing_organization: ""
 >
 > - **2021 年：NASEM 行动报告延续既定路径**
 >
->   尽管 2007 年以来学界围绕指导式与探索式教学已展开多轮公开辩论（Hmelo-Silver et al., 2007; Kuhn, 2007; Lee & Anderson, 2013; Matlen & Klahr, 2013; Schmidt et al., 2007; Sweller et al., 2007; Tobias & Duffy, 2009; Zhang, 2016），NASEM（National Academies of Sciences, Engineering, and Medicine, 2021）最新发布的行动呼吁报告仍沿用完全相同的科学调查教学界定，依然忽视不利于探究教学的心理学与测评证据。
+>   尽管 2007 年以来学界围绕[[Problem-Based Learning|基于问题的学习]]、指导式与探索式教学已展开多轮公开辩论（Hmelo-Silver et al., 2007; Kuhn, 2007; Lee & Anderson, 2013; Matlen & Klahr, 2013; Schmidt et al., 2007; Sweller et al., 2007; Tobias & Duffy, 2009; Zhang, 2016），NASEM（National Academies of Sciences, Engineering, and Medicine, 2021）最新发布的行动呼吁报告仍沿用完全相同的科学调查教学界定，依然忽视不利于探究教学的心理学与测评证据。
 
 ---
 
@@ -214,14 +214,14 @@ issuing_organization: ""
 > | 研究类别 | 核心设计特征 | 代表发现与实证方向 | 因果归因能力与主要局限 |
 > |---|---|---|---|
 > | **基于项目的研究**<br>[[Program-Based Studies]] | 田野发起，采用单组前后测或与常规教学对比，捆绑技术、师训与资源并结合[[Qualitative Observation\|质性观察]]访谈 | 报告参与项目学生在科学概念、知识拥有感、积极[[Student Attitude\|态度]]与实践技能上表现改善（Barton & Tan, 2010; Edelson & Reiser, 2006; Geier et al., 2008; Mistler-Jackson & Songer, 2000; Shaffer, 2004; Songer et al., 2002, 2003; Williams & Linn, 2002） | 变量严重混淆，无法剥离探究策略与附加资源的各自贡献；Minner et al. (2010) 显示约 78% 研究缺乏等效对照组 |
-> | **随机对照试验**<br>[[Randomised Controlled Trials]] | 采用[[Random Assignment\|随机分配]]确保组间概率等效（区别于简单匹配），每次仅操纵单一目标因素，并用析因设计检验交互作用 | 压倒性支持直接提供答案、文本阅读或观看示范等显性教学（Ashman et al., 2020; Hsu et al., 2015; Klahr & Nigam, 2004; Matlen & Klahr, 2013; Renken & Nunez, 2010; Stull & Mayer, 2007; Zhang, 2018, 2019）；Schwichow et al. (2016) 72 项变量控制研究与 Lazonder and Harmsen (2016) 综述均显示收益来自补充的直接解释，[[Worked Examples\|样例学习]]研究（Sweller et al., 2011, 2019; Carlson et al., 1992; Kyun et al., 2013; Mayer, 2004; Moreno, 2004; Rittle-Johnson, 2006; Roussel et al., 2017; Tuovinen & Sweller, 1999）亦支持显性指导 | 被视为确立教学因果关系的黄金标准（Whitehurst, 2002, 2003; Shavelson & Towne, 2002, p. 69; Mayer, 2003; [[Argument_Slavin_2002_ER\|Slavin, 2002]]），且大量实验已在真实课堂使用实际教材开展，但需跨情境重复验证（Campbell & Stanley, 1966; Hedges & Schauer, 2018） |
-> | **大规模相关研究**<br>[[Correlational Research]] | 依托 [[TIMSS]] 与 [[PISA]] 等大型国际调查数据，利用多变量统计模型控制共享方差，分离具体教学经验与成绩的关联 | 跨年份、跨国界一致发现学生主导探究调查频次越高，科学成绩越低，覆盖美国（Kaya & Rice, 2010; Zhang & Li, 2019）、芬兰（Lavonen & Laaksonen, 2009）、卡塔尔（Areepattamannil, 2012）、澳加新（McConney et al., 2014）、中国内蒙古（Gao et al., 2017）、英格兰（Jerrim et al., 2019）、挪威（Teig et al., 2018）、爱尔兰及英国等六国（Oliver et al., 2019）、54 国（Cairns & Areepattamannil, 2019）、10 个最高与最低表现国家（Aditomo & Klieme, 2020）、13 个同水平国家（Forbes et al., 2020）及中国台湾（Liou, 2020）以及 PISA 2015（OECD, 2016）；Martin et al. (2020) 调查 2000 余名中学生发现认知负荷减负教学（含显性教学）正向关联参与度与成绩 | 依赖学生自陈感知数据，无法直接确立[[Causality\|因果关系]]，但样本规模远超项目研究，适合识别关键影响因素供后续受控实验检验 |
+> | **随机对照试验**<br>[[Randomised Controlled Trials]] | 采用[[Random Assignment\|随机分配]]确保组间概率等效（区别于简单匹配），每次仅操纵单一目标因素，并用析因设计检验交互作用 | 压倒性支持直接提供答案、文本阅读或观看示范等显性教学（Ashman et al., 2020; Hsu et al., 2015; Klahr & Nigam, 2004; Matlen & Klahr, 2013; Renken & Nunez, 2010; Stull & Mayer, 2007; Zhang, 2018, 2019）；Schwichow et al. (2016) 72 项变量控制研究与 Lazonder and Harmsen (2016) 综述均显示收益来自补充的直接解释，[[Worked Examples\|样例学习]]研究（Sweller et al., 2011, 2019; Carlson et al., 1992; Kyun et al., 2013; Mayer, 2004; Moreno, 2004; Rittle-Johnson, 2006; Roussel et al., 2017; Tuovinen & Sweller, 1999）亦支持显性指导 | 被[[Institute of Education Sciences\|美国教育科学研究院]]（Institute of Education Sciences, IES）首任院长 Whitehurst (2002, 2003) 等学者视为确立教学因果关系的黄金标准（Shavelson & Towne, 2002, p. 69; Mayer, 2003; [[Argument_Slavin_2002_ER\|Slavin, 2002]]），且大量实验已在真实课堂使用实际教材开展，但需跨情境重复验证（Campbell & Stanley, 1966; Hedges & Schauer, 2018） |
+> | **大规模相关研究**<br>[[Correlational Research]] | 依托 [[TIMSS]] 与 [[PISA]] 等大型国际调查数据，利用多变量统计模型控制共享方差，分离具体教学经验与成绩的关联 | 跨年份、跨国界一致发现学生主导探究调查频次越高，科学成绩越低，覆盖美国（Kaya & Rice, 2010; Zhang & Li, 2019）、芬兰（Lavonen & Laaksonen, 2009）、卡塔尔（Areepattamannil, 2012）、澳加新（McConney et al., 2014）、中国内蒙古（Gao et al., 2017）、英格兰（Jerrim et al., 2019）、挪威（Teig et al., 2018）、爱尔兰及英国等六国（Oliver et al., 2019）、54 国（Cairns & Areepattamannil, 2019）、10 个最高与最低表现国家（Aditomo & Klieme, 2020）、13 个同水平国家（Forbes et al., 2020）及中国台湾（Liou, 2020）以及 PISA 2015（OECD, 2016）；Martin et al. (2020) 调查 2000 余名中学生发现[[Load Reduction Instruction|认知负荷减负教学]]（含显性教学）正向关联参与度与成绩 | 依赖学生自陈感知数据，无法直接确立[[Causality\|因果关系]]，但样本规模远超项目研究，适合识别关键影响因素供后续受控实验检验 |
 
 > [!sub-claim] 3. “受控实验太简单、不懂课堂复杂性”是对[[Experimental Research|实验设计]]的误解
 
 > [!warrant] 反驳对随机对照试验的三大方法论质疑
 > 1. **“受控实验是二元对立且过度简化的实验室产物”** 受控实验旨在剥离干扰因素以检验单一目标程序的净效应，而非充当示范性课程。科学教育界在向学生传授科学方法时大力强调控制变量与公平检验，但在评估教学法时却排斥遵循同一科学逻辑的心理学受控实验；而且大量受控研究是在真实学校课堂中使用实际课程材料完成的。
-> 2. **“受控实验把探究等同于纯发现，忽视了课堂中附带的指导”** 受控实验专门检验“让学生通过练习调查来学习”与“直接向学生呈现内容”何者更有效，其只改变单一变量的实验控制并不意味着实验者认为师资培训、技术或论证模块等其他因素无关紧要，也没有理由因此将受控实验完全排除在政策文献之外。
+> 2. **“受控实验把探究等同于纯发现，忽视了课堂中附带的指导”** 受控实验专门检验“让学生通过练习调查来学习”与“直接向学生呈现内容”何者更有效（并非将其等同于无指导的[[Discovery Learning|发现学习]]），其只改变单一变量的实验控制并不意味着实验者认为师资培训、技术或论证模块等其他因素无关紧要，也没有理由因此将受控实验完全排除在政策文献之外。
 > 3. **“每次只改变一个变量无法处理课堂多因素交互复杂性”** 2×2 析因[[Experimental Research|实验设计]]正是为检验交互作用而设立的规范统计工具。以样例效应为例，初学者研习示范样例的表现优于自主解题（Chen et al., 2015, 2016），但依据[[Expertise Reversal Effect|专业知识反转效应]]（Kalyuga et al., 2003），随着领域专长提升，这种优势会逐步缩小、消失并最终反转为问题解决占优，这一交互效应可在“教学方式（样例 vs. 问题解决）× 专业水平（低 vs. 高）”的 2×2 析因设计中得到精确检验，并由[[Cognitive Load Theory|认知负荷理论]]加以解释（Paas et al., 2003）。
 
 > [!sub-claim] 4. 无论先探索还是先讲授，都少不了教师直接把关键知识讲清楚
@@ -229,7 +229,7 @@ issuing_organization: ""
 > [!tension] 教学时序安排的两种实验立场
 > | 维度 | 先探索后直接教学 | 先直接教学后探索 |
 > |---|---|---|
-> | **代表研究** | Kapur (2008, 2010)；Kapur and Bielaczyc (2012)；DeCaro and Rittle-Johnson (2012)；Jacobson et al. (2017)；Loibl and Rummel (2014)；Schwartz and Martin (2004)；Weaver et al. (2018) | Ashman et al. (2020)；Fyfe et al. (2014)；Glogger-Frey et al. (2015)；Hsu et al. (2015)；Matlen and Klahr (2013)；van Gog et al. (2011)；Kirschner et al. (2006)；Sweller (2009)；Sweller et al. (2007) |
+> | **代表研究** | [[Productive Failure\|生产性失败]]研究（Kapur, 2008, 2010；Kapur and Bielaczyc, 2012）；DeCaro and Rittle-Johnson (2012)；Jacobson et al. (2017)；Loibl and Rummel (2014)；Schwartz and Martin (2004)；Weaver et al. (2018) | Ashman et al. (2020)；Fyfe et al. (2014)；Glogger-Frey et al. (2015)；Hsu et al. (2015)；Matlen and Klahr (2013)；van Gog et al. (2011)；Kirschner et al. (2006)；Sweller (2009)；Sweller et al. (2007) |
 > | **核心机制** | 前置探索激发[[Student Motivation\|学习动机]]并激活先验知识，使学习者在随后的直接教学中更敏锐地注意关键概念并建立意义联结 | 前置探索会使新手工作记忆超载；Ashman et al. (2020) 提出以任务复杂度（取决于学习者专长）调和分歧：低复杂度任务可先探索，复杂度较高的任务应先显性教学 |
 > | **共同底线** | Loibl et al. (2017) [[Meta-analysis\|元分析]]表明先探索后讲授仅在后续直接且明确地向学习者解释解决方案时才有效；两派均一致确认显性直接教学不可或缺 | |
 

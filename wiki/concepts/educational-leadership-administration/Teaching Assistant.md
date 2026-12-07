@@ -60,7 +60,7 @@ related_arguments:
 confidence: high
 status: draft
 created: '2026-09-14'
-updated: 2026-11-15
+updated: 2026-12-07
 ---
 
 ---
@@ -288,6 +288,7 @@ updated: 2026-11-15
 ---
 
 > [!evidence-grid-a] 相关研究索引
+> - [[Argument_Cowen_2015_CHESS|Cowen et al. (2015)]] — 揭示 EEF 工具包容易低估助教缓解教师压力与提升留任率的长期收益、部分学校误读头条主张直接裁撤助教，以及校长将一对一助教改组为学科专职助教的本土实践。（pp. 16, 18, 40）
 > - [[Argument_Gough_2022_EvidenceOnEIPP\|Gough et al. (2022)]] — 将 [[Education Endowment Foundation\|EEF]] 助教循证配置指南的区域规模化推广作为核心实证案例，系统阐述了[[Educational Brokerage Agency\|知识中介机构]]如何由单纯发布指南向区域动员转型，以及 IFS [[Difference-in-Differences\|双重差分]]评估所证实的全链条因果效果。（pp. 149–150, 157）
 > - [[Argument_Kelly_2025_ROE\|Kelly et al. (2025)]] — 比较英格兰与苏格兰[[School Leadership\|学校领导]]者的[[Research Utilization\|证据使用]]经验，揭示官方助教循证结论在英格兰高利害问责下被异化为财政裁员的防御性辩护工具，而在苏格兰则遭到一线校长依据[[Contributory Expertise\|贡献型专长]]的坚决抵制，展现了专长合法性博弈与证据政治学。（pp. 19–21）
 

@@ -40768,7 +40768,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Benner(Ed.)_2018_Klinkhardt/Argument_Terhart_2018_AllgemeineDidaktik.md"
+        "wiki/arguments/books/Benner(Ed.)_2018_Klinkhardt/Argument_Terhart_2018_AllgemeineDidaktik.md",
+        "wiki/concepts/educational-psychology/Instructional Psychology.md"
       ],
       "title": "Allgemeine Didaktik und Lehr-Lernforschung. Kontroversen und Entwicklungsperspektiven einer Wissenschaft vom Unterricht"
     },
@@ -48186,7 +48187,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Benner(Ed.)_2018_Klinkhardt/Argument_Terhart_2018_AllgemeineDidaktik.md"
+        "wiki/arguments/books/Benner(Ed.)_2018_Klinkhardt/Argument_Terhart_2018_AllgemeineDidaktik.md",
+        "wiki/concepts/instruction-pedagogy/General Subject Didactics.md"
       ],
       "title": "Empirische Fundierung in den Fachdidaktiken"
     },
@@ -74759,7 +74761,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/reports-policy-documents/Argument_Cowen_2015_CHESS.md"
+        "wiki/arguments/reports-policy-documents/Argument_Cowen_2015_CHESS.md",
+        "wiki/concepts/educational-policy-reform/Evidence-Based Medicine.md"
       ],
       "title": "Evidence-Based Policy Making in Health Care: What It Is and What It Isn't"
     },
@@ -76062,7 +76065,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/reports-policy-documents/Argument_Cowen_2015_CHESS.md"
+        "wiki/arguments/reports-policy-documents/Argument_Cowen_2015_CHESS.md",
+        "wiki/concepts/educational-policy-reform/Evidence-Based Medicine.md"
       ],
       "title": "Rehabilitating Drug Policy"
     },
@@ -110793,6 +110797,7 @@
         "wiki/arguments/reports-policy-documents/Argument_Cowen_2015_CHESS.md",
         "wiki/concepts/educational-policy-reform/Cumulative Knowledge Base.md",
         "wiki/concepts/educational-policy-reform/Educational Brokerage Agency.md",
+        "wiki/concepts/educational-policy-reform/Evidence-Based Medicine.md",
         "wiki/concepts/educational-policy-reform/Professional Judgment.md"
       ],
       "title": "Evidence Based Medicine: A Movement in Crisis?"
@@ -116256,7 +116261,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/reports-policy-documents/Argument_Cowen_2015_CHESS.md"
+        "wiki/arguments/reports-policy-documents/Argument_Cowen_2015_CHESS.md",
+        "wiki/concepts/educational-policy-reform/Evidence-Based Medicine.md"
       ],
       "title": "The Random Risks of Randomised Trials"
     },
@@ -118693,7 +118699,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch09.md",
-        "wiki/arguments/reports-policy-documents/Argument_Cowen_2015_CHESS.md"
+        "wiki/arguments/reports-policy-documents/Argument_Cowen_2015_CHESS.md",
+        "wiki/concepts/educational-policy-reform/Evidence-Based Medicine.md"
       ],
       "title": "The Dilemmas Posed by New and Fashionable Treatments"
     },
@@ -123379,7 +123386,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Philosophy and Education/Argument_Biesta_2010_SPE.md",
-        "wiki/arguments/reports-policy-documents/Argument_Cowen_2015_CHESS.md"
+        "wiki/arguments/reports-policy-documents/Argument_Cowen_2015_CHESS.md",
+        "wiki/concepts/educational-policy-reform/Evidence-Based Medicine.md"
       ],
       "title": "Deconstructing the Evidence-Based Discourse in Health Sciences: Truth, Power and Fascism"
     },
@@ -125443,7 +125451,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Benner(Ed.)_2018_Klinkhardt/Argument_Terhart_2018_AllgemeineDidaktik.md",
-        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_VonOlberg_2014_GeneralDidactics.md"
+        "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_VonOlberg_2014_GeneralDidactics.md",
+        "wiki/concepts/instruction-pedagogy/General Subject Didactics.md"
       ],
       "title": "Beyond fragmentation. Didactics, learning and teaching in Europe"
     },
@@ -140697,6 +140706,7 @@
         "wiki/arguments/journal-articles/Review of Educational Research/Argument_Lazonder_2016_RER.md",
         "wiki/concepts/instruction-pedagogy/Discovery Learning.md",
         "wiki/concepts/learning-science-cognitive-science/Working Memory.md",
+        "wiki/persons/netherlands/Paul A. Kirschner.md",
         "wiki/persons/us/David Klahr.md"
       ],
       "title": "Why minimal guidance during instruction does not work: An analysis of the failure of constructivist, discovery, problem-based, experiential, and inquiry-based teaching"
@@ -140712,7 +140722,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Zhang_2022_EPR.md"
+        "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Zhang_2022_EPR.md",
+        "wiki/persons/netherlands/Paul A. Kirschner.md"
       ],
       "title": "Epistemology, practical work and academic skills in science education"
     },
@@ -140727,7 +140738,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Zhang_2022_EPR.md"
+        "wiki/persons/netherlands/Paul A. Kirschner.md"
       ],
       "title": "The inevitable duality of education: Cooperative higher education"
     },
@@ -141604,6 +141615,7 @@
         "wiki/arguments/books/Benner(Ed.)_2018_Klinkhardt/Argument_Terhart_2018_AllgemeineDidaktik.md",
         "wiki/arguments/journal-articles/European Educational Research Journal/Argument_Hopmann_2007_EERJ.md",
         "wiki/arguments/journal-articles/Oxford Review of Education/Argument_Ertl_2006_ORE.md",
+        "wiki/concepts/instruction-pedagogy/Competence-Oriented Teaching.md",
         "wiki/facts/germany/Klieme Report.md",
         "wiki/persons/germany/Eckhard Klieme.md"
       ],
@@ -151348,7 +151360,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Benner(Ed.)_2018_Klinkhardt/Argument_Terhart_2018_AllgemeineDidaktik.md"
+        "wiki/arguments/books/Benner(Ed.)_2018_Klinkhardt/Argument_Terhart_2018_AllgemeineDidaktik.md",
+        "wiki/concepts/instruction-pedagogy/Competence-Oriented Teaching.md"
       ],
       "title": "Grundlagen kompetenzorientierten Unterrichtens: Von den Bildungsstandards zum Schulcurriculum"
     },
@@ -153361,7 +153374,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Benner(Ed.)_2018_Klinkhardt/Argument_Terhart_2018_AllgemeineDidaktik.md"
+        "wiki/arguments/books/Benner(Ed.)_2018_Klinkhardt/Argument_Terhart_2018_AllgemeineDidaktik.md",
+        "wiki/concepts/instruction-pedagogy/General Subject Didactics.md"
       ],
       "title": "Vergleichende Didaktik: Geschichte, Instrumente und Herausforderungen aus einer frankophonen Perspektive"
     },
@@ -162419,7 +162433,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Zhang_2022_EPR.md"
+        "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Zhang_2022_EPR.md",
+        "wiki/concepts/instruction-pedagogy/Load Reduction Instruction.md"
       ],
       "title": "Load reduction instruction in science and students' science engagement and science achievement"
     },
@@ -207232,7 +207247,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Benner(Ed.)_2018_Klinkhardt/Argument_Terhart_2018_AllgemeineDidaktik.md"
+        "wiki/arguments/books/Benner(Ed.)_2018_Klinkhardt/Argument_Terhart_2018_AllgemeineDidaktik.md",
+        "wiki/concepts/instruction-pedagogy/Competence-Oriented Teaching.md"
       ],
       "title": "Die Kompetenzblase – Transformationen und Grenzen der Kompetenzorientierung"
     },
@@ -214690,7 +214706,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/reports-policy-documents/Argument_Cowen_2015_CHESS.md"
+        "wiki/arguments/reports-policy-documents/Argument_Cowen_2015_CHESS.md",
+        "wiki/concepts/educational-policy-reform/Evidence-Based Medicine.md"
       ],
       "title": "Medical Science in the 21st Century: Sunset or New Dawn?"
     },
@@ -218654,7 +218671,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/reports-policy-documents/Argument_Cowen_2015_CHESS.md"
+        "wiki/arguments/reports-policy-documents/Argument_Cowen_2015_CHESS.md",
+        "wiki/concepts/educational-policy-reform/Evidence-Based Medicine.md"
       ],
       "title": "How Policy Informs the Evidence"
     },
@@ -227142,7 +227160,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Zhang_2022_EPR.md"
+        "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Zhang_2022_EPR.md",
+        "wiki/persons/netherlands/Paul A. Kirschner.md"
       ],
       "title": "Why minimally guided teaching techniques do not work: A reply to commentaries"
     },
@@ -227234,7 +227253,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Zhang_2022_EPR.md"
+        "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Zhang_2022_EPR.md",
+        "wiki/persons/netherlands/Paul A. Kirschner.md"
       ],
       "title": "What human cognitive architecture tells us about constructivism"
     },
@@ -229946,7 +229966,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Benner(Ed.)_2018_Klinkhardt/Argument_Terhart_2018_AllgemeineDidaktik.md"
+        "wiki/arguments/books/Benner(Ed.)_2018_Klinkhardt/Argument_Terhart_2018_AllgemeineDidaktik.md",
+        "wiki/concepts/instruction-pedagogy/General Subject Didactics.md"
       ],
       "title": "Allgemeine Didaktik – Fachdidaktik – Lehr-Lern-Forschung"
     },
@@ -229979,7 +230000,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Benner(Ed.)_2018_Klinkhardt/Argument_Terhart_2018_AllgemeineDidaktik.md"
+        "wiki/arguments/books/Benner(Ed.)_2018_Klinkhardt/Argument_Terhart_2018_AllgemeineDidaktik.md",
+        "wiki/concepts/instruction-pedagogy/General Subject Didactics.md"
       ],
       "title": "Erziehungswissenschaft und Lehrerbildung"
     },
