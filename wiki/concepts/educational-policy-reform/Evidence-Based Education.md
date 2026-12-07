@@ -9,9 +9,9 @@ aliases:
 summary: "主张教育实践与政策决策应建立在严格的因果识别研究证据之上的政策与实践运动，核心争议在于实验因果识别、知识可迁移性、专业判断与地方语境之间如何平衡"
 type: concept
 domain: "educational-policy-reform"
-related_count: 163
-related_level: 16
-related_stars: "💎💎💎💎💎⭐"
+related_count: 174
+related_level: 17
+related_stars: "💎💎💎💎💎⭐⭐"
 related_color: "#ddd6fe"
 tags:
   - evidence-based-education
@@ -22,6 +22,7 @@ tags:
   - paradigm/positivist
   - region/global
 related_concepts:
+  - "[[Evidence-Based Medicine]]"
   - "[[Professional Judgment]]"
   - "[[Epistemology]]"
   - "[[Hypothesis]]"
@@ -44,6 +45,7 @@ related_concepts:
   - "[[Variable]]"
   - "[[Causality]]"
   - "[[Internal Validity]]"
+  - "[[Summer School]]"
   - "[[Teacher Professional Agency]]"
   - "[[Policy Translation]]"
   - "[[Policy Window]]"
@@ -56,6 +58,7 @@ related_concepts:
   - "[[Knowledge Production]]"
   - "[[Informed Consent]]"
   - "[[Evidence-Based Policy-Making]]"
+  - "[[Determinism]]"
   - "[[Complexity Reduction]]"
   - "[[Latour's Metrology]]"
   - "[[Transfer Science]]"
@@ -63,10 +66,12 @@ related_concepts:
   - "[[Reflexivity]]"
   - "[[Metascience]]"
   - "[[Effective Teaching]]"
+  - "[[Subject Didactics]]"
   - "[[Preregistration]]"
   - "[[PICO Framework]]"
   - "[[Social Science as Legitimation Alibi]]"
   - "[[Educational Evidence Clearinghouses]]"
+  - "[[Deficit Framing]]"
   - "[[Visible Learning]]"
   - "[[Didaktik]]"
   - "[[Knowledge Mobilisation]]"
@@ -84,13 +89,15 @@ related_concepts:
   - "[[Critique of Evidence-Based Education]]"
   - "[[Tacit Knowledge]]"
   - "[[Bildung]]"
-  - "[[Deficit Framing]]"
   - "[[Technical Rationality]]"
+  - "[[Homework]]"
+  - "[[Direct Instruction]]"
+  - "[[Counterfactual]]"
+  - "[[Implementation Fidelity]]"
 related_theories:
   - "[[Stability vs. Variability Dilemma]]"
   - "[[Critical Realism]]"
   - "[[Cartwright's Three-Stage Knowledge Framework]]"
-  - "[[Transactional Epistemology]]"
   - "[[Realist Evaluation]]"
   - "[[Organizational Culture]]"
   - "[[Didactic Triangle]]"
@@ -99,6 +106,8 @@ related_methods:
   - "[[Systematic Review]]"
   - "[[Effect Size]]"
   - "[[Random Assignment]]"
+  - "[[Pre-test and Post-test]]"
+  - "[[Ethnography]]"
   - "[[Experimental Research]]"
   - "[[Quasi-Experimental Designs]]"
   - "[[Statistical Significance]]"
@@ -117,11 +126,13 @@ related_persons:
   - "[[John Hattie]]"
   - "[[Gert Biesta]]"
   - "[[Grover Whitehurst]]"
+  - "[[John Dewey]]"
   - "[[Nancy Cartwright]]"
   - "[[Dylan Wiliam]]"
   - "[[David Hargreaves]]"
   - "[[Bronwyn Davies]]"
   - "[[Christof Wecker]]"
+  - "[[David Berliner]]"
 related_facts:
   - "[[Dimensions]]"
   - "[[Research Schools Network]]"
@@ -199,7 +210,7 @@ updated: 2026-12-07
 ---
 
 > [!def] Evidence-Based Education
-> 证据本位教育（Evidence-Based Education, EBE，亦称循证教育）主张教育专业实践与公共政策制定必须以严格实证研究（尤其是[[Randomised Controlled Trials|随机对照试验]]与[[Systematic Review|系统综述]]）确立的因果有效性证据为核心基础。该运动受循证医学（Evidence-Based Medicine, EBM）启发而兴起，核心关注什么有效（what works）的经验识别；然而这一取向关于实验因果外推、知识去情境化、[[Professional Judgment|专业判断]]自主性以及教育价值正当性的基本假定，在国际学术界激发了持续而深刻的理论争鸣。[[Argument_Slavin_2002_ER|Slavin, 2002, p. 15]]; [[Argument_Biesta_2010_SPE|Biesta, 2010, p. 491]]; [[Argument_Terhart_2011_JCS|Terhart, 2011, p. 426]]
+> 证据本位教育（Evidence-Based Education, EBE，亦称循证教育）主张教育专业实践与公共政策制定必须以严格实证研究（尤其是[[Randomised Controlled Trials|随机对照试验]]与[[Systematic Review|系统综述]]）确立的因果有效性证据为核心基础。该运动受[[Evidence-Based Medicine|循证医学]]（Evidence-Based Medicine, EBM）启发而兴起，核心关注什么有效（what works）的经验识别；然而这一取向关于实验因果外推、知识去情境化、[[Professional Judgment|专业判断]]自主性以及教育价值正当性的基本假定，在国际学术界激发了持续而深刻的理论争鸣。[[Argument_Slavin_2002_ER|Slavin, 2002, p. 15]]; [[Argument_Biesta_2010_SPE|Biesta, 2010, p. 491]]; [[Argument_Terhart_2011_JCS|Terhart, 2011, p. 426]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 专业决策与日常教学应优先依托经过实验控制（如 [[Randomised Controlled Trials|RCT]]）确立的因果有效性证据，以此替代单纯依靠传统经验或主观直觉的决策模式。[[Argument_Slavin_2002_ER|Slavin, 2002, pp. 15–16]]
@@ -256,7 +267,7 @@ updated: 2026-12-07
 > [[Robert Slavin|罗伯特·斯拉文]]（[[Argument_Slavin_2002_ER|Slavin, 2002, pp. 18–19]]）指出，法案中出现的基于[[Scientifically Based Research|科学本位研究]]是一个宽松且易被泛化的标准，任何商业项目均能罗列零散[[Document|文献]]作为背书。EBE 要求的关键门槛在于干预项目本身必须经历过严谨对照实验的独立检验并证实有效。这一界定直接促成了美国《每个学生都成功法案》（[[Every Student Succeeds Act|ESSA]]）四级[[Evidence Standards|证据标准]]的分层制度化设计。
 
 > [!warrant]- 随机对照试验（RCT）的方法论辩护与局限反驳
-> - **支持者辩护** 随机对照试验通过[[Random Assignment|随机化]]分配将已知与未知的混淆[[Variable|变量]]均匀分散至各组，是社会科学中排除选择性偏误、确立[[Causality|因果推断]][[Internal Validity|内部效度]]的最有效工具，能够防止因相关虚构而导致的公共教育注资浪费。[[Argument_Slavin_2002_ER|Slavin (2002, pp. 15–16)]]
+> - **支持者辩护** 随机对照试验通过[[Random Assignment|随机化]]分配将已知与未知的混淆[[Variable|变量]]均匀分散至各组，是社会科学中排除选择性偏误、确立[[Causality|因果推断]][[Internal Validity|内部效度]]的最有效工具，能够防止因相关虚构而导致的公共教育注资浪费。针对实践可行性，Slavin 区分了学生层面自选择（如课后辅导、资优分班，几乎必须随机分配）与学校或教师层面自选择（控制全校[[Pre-test and Post-test|前测]]与人口特征后的严格匹配实验存在中等偏差，外部效度限于志愿学校），并以延迟处理对照组设计证明随机评估在全校改革、学前、课后辅导与[[Summer School|暑期学校]]中均具实操可能；同时主张常设多元视角的独立共识审查委员会化解学界分歧，并指出循证改革靠每年数十至数百项实验的小步累积起效，且会通过扩大科研经费总量带动相关、描述与[[Ethnography|民族志]]等基础研究同步受益。[[Argument_Slavin_2002_ER|Slavin (2002, pp. 15–20)]]
 > - **批判者反驳** 教育系统属于分层开放体系，缺乏双盲和安慰剂机制；更为重要的是，RCT 往往将[[Teacher Professional Agency|教师能动性]]这一产生效果的必要机制视作需被标准化的混淆误差，且教育 RCT 常常缺乏先验因果机制理论支撑而退化为浅层黑箱测量。[[Argument_Biesta_2010_SPE|Biesta (2010, pp. 496–497)]]; [[Argument_Wrigley_2018_BERJ|Wrigley (2018, pp. 5–6)]]
 
 ---
@@ -331,7 +342,7 @@ updated: 2026-12-07
 > **[[Ontology|本体论]]错位与实践中介约束维度** 该类命题立足[[Critical Realism|批判实在论]]与教育哲学，论证教育实践具有情境依赖、主体反思与价值规范特征，揭示实验平均效应在向微观异质课堂外推时面临的深层[[Epistemology|认识论]]障碍。
 
 > [!claim] [[Gert Biesta|格特·比斯塔]]（Gert Biesta）
-> **证据本位教育的三重结构性缺陷与价值优先** 证据本位实践在三个维度面临结构性缺陷：在认识论上依托表象认识论却推崇介入式实验，转向杜威[[Transactional Epistemology|交易认识论]]后可见实验知识只能说明过去什么有效、无法产出未来行动规则（知识缺陷）；在本体论上套用封闭决定论的机械因果观，忽视教育属于开放递归符号系统、课堂秩序源于政治性的[[Complexity Reduction|复杂性化简]]（效力缺陷）；在实践论上沿用知识直接应用叙事，遮蔽了[[Latour's Metrology|拉图尔计量学]]所揭示的外部改造与网络纳入工作（应用缺陷）。由于教育是由目的框定的实践且手段与目的具有内在联系，价值优先于证据并构成教育实践的存在条件。[[Argument_Biesta_2010_SPE|(Biesta, 2010, pp. 494–501)]]
+> **证据本位教育的三重结构性缺陷与价值优先** 证据本位实践在三个维度面临结构性缺陷：在认识论上依托表象认识论却推崇介入式实验，转向[[John Dewey|杜威]]交易认识论后可见实验知识只能说明过去什么有效、无法产出未来行动规则（知识缺陷）；在本体论上套用封闭[[Determinism|决定论]]的机械因果观，忽视教育属于开放递归符号系统、课堂秩序源于政治性的[[Complexity Reduction|复杂性化简]]（效力缺陷）；在实践论上沿用知识直接应用叙事，遮蔽了[[Latour's Metrology|拉图尔计量学]]所揭示的外部改造与网络纳入工作（应用缺陷）。由于教育是由目的框定的实践且手段与目的具有内在联系，价值优先于证据并构成教育实践的存在条件。[[Argument_Biesta_2010_SPE|(Biesta, 2010, pp. 494–501)]]
 
 > [!claim] [[Nancy Cartwright|南希·卡特赖特]]（Nancy Cartwright）
 > **因果外推的情境支撑因素假定** 实验证据证实的是干预在特定样本和实验情境中发挥作用（It worked there），绝不自动等同于其在其他异质学校中必然有效（It will work here）。从实验室到具体学校的外推，严格受制于本地是否具备支撑因果链条运作的辅助因素，忽视本地支撑条件的机械推广必然导致政策失败。[[Argument_Cowen_2015_CHESS|(Cowen et al., 2015, pp. 40–41)]]
@@ -351,7 +362,7 @@ updated: 2026-12-07
 > **科学哲学认识论与[[Metascience|元科学]]审计维度** 该类命题聚焦宏观二阶[[Research Synthesis|证据综合]]与[[Meta-analysis|元分析]]知识库，揭示以海量数据权威替代严格质控的方法论虚脱，论证科学实证研究无法汇合为终结教育争议的终极圣杯。
 
 > [!claim] [[Ewald Terhart|埃瓦尔德·特哈特]]（Ewald Terhart）
-> **证据超级综合的双重困境与金字塔修补隐喻** 依赖[[Meta-meta-analysis|元-元分析]]建立通用效应量排行的 EBE 模式并未寻获教学圣杯，其实际成果为筑起了一座需无休止局部修补与维度扩建的庞大金字塔。二阶综合在认识论上同时受制于两难困境：绝大多数报告的[[Effective Teaching|有效教学]]因素仅是对教科书既有常识的渐近逼近（[[Stability vs. Variability Dilemma|稳定性假说]]）；而在特定关键领域，基于陈旧[[Document|文献]]所得出的否定性推论已被最新严谨实证全面颠覆（变异性假说）。此外，形式化效能模型抽空了学科教学论与教化传统所关切的内容价值正当性，双向可见性隐喻潜藏着内化的全景规训机制。[[Argument_Terhart_2011_JCS|(Terhart, 2011, pp. 430, 434–437)]]
+> **证据超级综合的双重困境与金字塔修补隐喻** 依赖[[Meta-meta-analysis|元-元分析]]建立通用效应量排行的 EBE 模式并未寻获教学圣杯，其实际成果为筑起了一座需无休止局部修补与维度扩建的庞大金字塔。二阶综合在认识论上同时受制于两难困境：绝大多数报告的[[Effective Teaching|有效教学]]因素仅是对教科书既有常识的渐近逼近（[[Stability vs. Variability Dilemma|稳定性假说]]）；而在特定关键领域，基于陈旧[[Document|文献]]所得出的否定性推论已被最新严谨实证全面颠覆（变异性假说）。此外，形式化效能模型抽空了[[Subject Didactics|学科教学论]]与教化传统所关切的内容价值正当性，双向可见性隐喻潜藏着内化的全景规训机制。[[Argument_Terhart_2011_JCS|(Terhart, 2011, pp. 430, 434–437)]]
 
 > [!claim] 安德烈亚斯·卡尔门达尔（Andreas Kalmendal）等
 > **宏观循证知识库的元科学审计与实证虚脱** [[Preregistration|预注册]]元科学全量复核证实，全球广泛采纳的宏观循证知识库存在严重的方法学失控：在 2,111 项元分析中，严格满足 [[PICO Framework|PICO]] 准入标准且数据可完全独立复现的比例不足 1%，超过四成数据查无实据，并混杂大量非因果相关与虚构文献。盲目迷信海量数据体量作为黄金标准，实质上掩盖了底层实证证据的系统性虚脱。[[Argument_Kalmendal_2025_PsyArXiv|(Kalmendal et al., 2025, pp. 2–3)]]
@@ -384,12 +395,10 @@ updated: 2026-12-07
 > - **2002年 — 美国设立 [[What Works Clearinghouse|WWC]] 与支持者纲领系统确立** [[United States Department of Education|美国教育部]]创建有效工作清算所（What Works [[Educational Evidence Clearinghouses|Clearinghouse]], WWC）；怀特赫斯特（Whitehurst）推动因果研究全面转向[[Random Assignment|随机分配]]设计；斯拉文（[[Argument_Slavin_2002_ER|Slavin, 2002]]）发表 [[American Educational Research Association|AERA]] 纲领性演讲，奠定 EBE 政策支持阵营的完整理论体系。
 > - **2007年 — OECD 强化什么有效议程与 Biesta 哲学批判发轫** OECD 发布《教育中的证据》力推以 RCT 作为最佳因果识别工具；比斯塔（[[Gert Biesta]]）发表文章《为什么什么有效行不通》，首次提出 EBE 的民主缺陷概念。
 > - **2009年 — 德意志各州教育行政纳入循证监测** 德国在 [[PISA]] 震荡后逐步将外部督导、全州统一测试（[[Vergleichsarbeiten|VERA]]）与循证监测纳入日常行政常规（[[Argument_Dedering_2009_EERJ|Dedering, 2009]]）；[[EU|欧盟]] [[Education and Training 2020|ET 2020]] 将进展监测确立为政策基础。
-> - **2010年 — Biesta 三重缺陷理论确立与 WWC 纳入 [[Single-Case Design|SCD]] 标准** 比斯塔在 *Studies in Philosophy and Education* 发表专题研究，正式确立知识、效力与应用三重缺陷框架并提出[[Value-Based Education|价值本位教育]]替代方案（[[Argument_Biesta_2010_SPE|Biesta, 2010, pp. 491–503]]）；WWC 发布单一个案设计（SCD）试点标准，将其确立为 RCT 之外的第二类实验因果证据。
+> - **2010年 — Biesta 三重缺陷理论确立与 WWC 纳入 [[Single-Case Design|SCD]] 标准** 比斯塔在 *Studies in Philosophy and Education* 发表专题研究，正式确立知识、效力与应用三重[[Deficit Framing|缺陷框架]]并提出[[Value-Based Education|价值本位教育]]替代方案（[[Argument_Biesta_2010_SPE|Biesta, 2010, pp. 491–503]]）；WWC 发布单一个案设计（SCD）试点标准，将其确立为 RCT 之外的第二类实验因果证据。
 > - **2011年 — 宏大二阶综合崛起、Terhart [[Epistemology|认识论]]解构与英国 [[Education Endowment Foundation|EEF]] 建立** [[John Hattie|约翰·哈蒂]]（John Hattie）出版《[[Visible Learning|可见的学习]]》掀起全球[[Meta-meta-analysis|二阶元分析]]热潮；[[Ewald Terhart|特哈特]]（[[Argument_Terhart_2011_JCS|Terhart, 2011]]）发表长篇书评，从[[Didaktik|欧陆教学论]]、福柯权力论与科学哲学认识论诊断 EBE 陷入[[Stability vs. Variability Dilemma|稳定性与变异性假说]]双重困境；英国设立教育捐赠基金会（EEF），推出 [[Pupil Premium]] 与《[[EEF Teaching and Learning Toolkit|教学与学习工具包]]》。
 > - **2013年 — 英国 [[What Works Network]] 建立与草根运动收编** 英国建立跨部门 What Works Network；[[ResearchED]] 草根教师循证交流运动兴起并迅速被官方政策[[Discourse|话语]]收编背书。
 > - **2014年 — 循证医学三维模型反思与个案试金石界定** 汉斯·布吕格尔曼（[[Argument_Brugelmann_2014_LocalPractice|Brügelmann, 2014]]）指出教育循证窄化了循证医学经典三维平衡模型，强调宏观统计均值因巨大方差无法替代微观临床专长与个体价值，论证一线教师在本土课堂开展的累积性个案检验与反思性实验才是检验宏观推论的最终试金石。
-> - **2015年 — 美国 [[Every Student Succeeds Act|ESSA]] 确立四级[[Evidence Standards|证据标准]]法定门槛** 美国颁布《每个学生都成功法案》（ESSA），正式确立强、中、有希望、基于原理四级证据标准法定门槛；卡特赖特等学者通过基层访谈揭示学校无法开箱即用套用证据方案的实施困境。
-> - **2013年 — 英国 [[What Works Network]] 建立与草根运动收编** 英国建立跨部门 What Works Network；[[ResearchED]] 草根教师循证运动兴起并迅速被官方政策[[Discourse|话语]]收编背书。
 > - **2015年 — 美国 [[Every Student Succeeds Act|ESSA]] 确立四级[[Evidence Standards|证据标准]]法定门槛** 美国颁布《每个学生都成功法案》（ESSA），正式确立强、中、有希望、基于原理四级证据标准法定门槛；卡特赖特等学者通过基层访谈揭示学校无法开箱即用套用证据方案的实施困境。
 > - **2016年 — [[Mechanism Experiments|机制实验]]探索与二阶元分析数学等价性推导** 佩特森（[[Argument_Peterson_2016_IJRME|Peterson, 2016]]）提出机制实验与持续改进网络构想；[[Christof Wecker|韦克尔]]等（[[Argument_Wecker_2016_ZfE|Wecker et al., 2016]]）严格推导二阶[[Fixed-Effect Model|固定效应]]等价性定理与[[Document|文献]]重叠破产，倡议建立中央标准化公共证据库并转向一级直接综合。
 > - **2017年 — [[Evidence-Informed Practice|证据知情实践]]（EIP）[[Knowledge Mobilisation|知识动员]]框架成熟** 纳尔逊与坎贝尔（[[Argument_Nelson_2017_EducRes|Nelson & Campbell, 2017]]）提出肥沃土壤隐喻与知识动员四策略，推动从外在证据驱动向内在[[Professional Judgment|专业判断]]调适演进。
@@ -521,7 +530,7 @@ updated: 2026-12-07
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Slavin_2002_ER|Slavin (2002)]] — [[American Educational Research Association|AERA]] 杰出讲座纲领性[[Document|文献]]，系统论证证据本位教育政策的必要性、[[Randomised Controlled Trials|RCT]] 黄金标准与联邦分层资助路径。
+> - [[Argument_Slavin_2002_ER|Slavin (2002)]] — 以医学与农业研发循环对照教育风尚钟摆，界定随机与匹配实验分工、经严格评估标准及独立共识审查，论证循证改革的渐进累积与非零和资助红利。
 > - [[Argument_Slavin_2019_EducPsychol|Slavin (2019)]] — 从支持者立场系统总结 EBE 在 [[Every Student Succeeds Act|ESSA]] [[Evidence Standards|证据标准]]法制化、干预方案存量增长与国际扩散方面的最新进展。
 > - [[Argument_Biesta_2010_SPE|Biesta (2010)]] — 提出知识、效力与应用三重[[Deficit Framing|缺陷框架]]，深刻批判 EBE 忽视教育开放系统特征与压制民主价值讨论的[[Technical Rationality|技术理性]]偏颇。
 > - [[Argument_Terhart_2011_JCS|Terhart (2011)]] — 长篇书评代表作，从[[Didaktik|欧陆教学论]]、福柯权力论与科学哲学[[Epistemology|认识论]]诊断 EBE 陷入[[Stability vs. Variability Dilemma|稳定性与变异性假说]]双重困境，破除圣杯神话并提出修补金字塔隐喻。
@@ -541,5 +550,5 @@ updated: 2026-12-07
 > - [[Argument_Sarbiewska_2019_KiW|Sarbiewska (2019)]] — 记录 EBE 与可见学习理念在澳新两国的政策采纳轨迹与[[Paradigm|范式]]争鸣。
 > - [[Argument_Zhao_2017_JEC|Zhao (2017)]] — 论证循证教育从医学借鉴了 RCT 却系统忽视了对干预[[Side Effects|副作用]]的检验。
 > - [[Argument_Brugelmann_2014_LocalPractice|Brügelmann (2014)]] — 批判循证教育对循证医学萨克特三维模型的窄化，论证大样本统计均值的极高离散度制约行政干预，确立一线教师在本土课堂的个案探究与反思性实验主体地位。
-> - [[Argument_Pant_2014_VisibleEvidence|Pant (2014)]] — 结合伯林纳三重复杂性界定教育元分析的描述与探索定位，通过家庭作业与直接教学案例揭示统计简化及二阶无加权敏感性，倡导打破元分析的证据垄断（pp. 134–145）。
-> - [[Argument_Ross_Morrison_2021_ECNUROE|Ross and Morrison (2021)]] — 剖析美国 ESSA 循证审查在反事实强度、实施保真度与决策实用信息上的缺口，结合 STAT 案例论证价值排序如何改写复杂改革证据的解读。
+> - [[Argument_Pant_2014_VisibleEvidence|Pant (2014)]] — 结合[[David Berliner|伯林纳]]三重复杂性界定教育元分析的描述与探索定位，通过[[Homework|家庭作业]]与[[Direct Instruction|直接教学]]案例揭示统计简化及二阶无加权敏感性，倡导打破元分析的证据垄断（pp. 134–145）。
+> - [[Argument_Ross_Morrison_2021_ECNUROE|Ross and Morrison (2021)]] — 剖析美国 ESSA 循证审查在[[Counterfactual|反事实]]强度、[[Implementation Fidelity|实施保真度]]与决策实用信息上的缺口，结合 STAT 案例论证价值排序如何改写复杂改革证据的解读。

@@ -373,3 +373,4 @@ updated: 2026-12-07
 > - [[Argument_Jovchevski_2026_PT|Jovchevski et al. (2026)]] — 从程序主义与实质主义自主性视角论述反思性信念修正机能在高风险人机决策中的关键地位，提出利用反思机器注入[[Epistemic Friction|认识论摩擦]]以重构人类行动者的反思性卷入与审议所有权。
 > - [[Argument_Smith_2026_SPE|Smith (2026)]] — 结合 Downs (2016)、Taczak (2016)、Sommers (2011) 与 Nielsen (2021)，揭示修改与反思在个体认知成长中的阈限地位，确立依托反思性提问支架与[[Alien Intelligence|异己智能]]定位抵御生成式 AI 全流程代劳的防御规程。
 > - [[Argument_Larsen_2019_EducSci|Larsen (2019)]] — 在跨国[[Policy Borrowing|政策借用]]与“[[Learnification|学习化]]”分析中，指出实践者与研究者需保持对国际大坝式测量[[Discourse|话语]]与规训技术的反身性警惕。
+> - [[Argument_Handley_2021_JFDL|Handley and Hastings (2021)]] — 反思质性单案例研究中兼具前任教师、顾问与行政身份的研究者如何抑制实践者介入习惯，并在资料收集与编码中保持研究视角客观性。

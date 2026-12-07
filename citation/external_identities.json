@@ -44791,15 +44791,16 @@
       "title": ""
     },
     "Glass, 1976": {
-      "doi": "",
+      "doi": "https://doi.org/10.3102/0013189X005010003",
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch17.md",
+        "wiki/arguments/journal-articles/Journal of Formative Design in Learning/Argument_Handley_2021_JFDL.md",
         "wiki/arguments/journal-articles/Review of Education/Argument_Higgins_2016_ROE.md",
         "wiki/methods/quantitative/Meta-analysis.md",
         "wiki/persons/us/Gene Glass.md"
       ],
-      "title": ""
+      "title": "Primary, secondary, and meta-analysis of research"
     },
     "Glass, 1977": {
       "doi": "",
@@ -47699,7 +47700,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Formative Design in Learning/Argument_Handley_2021_JFDL.md"
       ],
-      "title": ""
+      "title": "Alfred Schutz on phenomenological psychology and transcendental phenomenology"
     },
     "Gross et al., 1999": {
       "doi": "",
@@ -51314,14 +51315,14 @@
       "title": "Reading Stories to Learn Math  Mathematics Vocabulary Instruction for Children with Early Numeracy Difficulties"
     },
     "Hasting & Handley, 2019": {
-      "doi": "",
+      "doi": "https://doi.org/10.1007/s41686-019-00028-z",
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Formative Design in Learning/Argument_Handley_2021_JFDL.md",
         "wiki/concepts/instruction-pedagogy/Visible Learning.md",
         "wiki/methods/qualitative/Case Study.md"
       ],
-      "title": ""
+      "title": "School-based attributes instrumental in student success in a florida charter middle school: a formative case study"
     },
     "Hatala et al., 2014": {
       "datasets": [
@@ -60582,14 +60583,6 @@
       ],
       "title": ""
     },
-    "Jonathan Kozol, 2005": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Formative Design in Learning/Argument_Handley_2021_JFDL.md"
-      ],
-      "title": ""
-    },
     "Jonathan Sharples, 2013": {
       "doi": "",
       "isbn": "",
@@ -66919,7 +66912,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Formative Design in Learning/Argument_Handley_2021_JFDL.md"
       ],
-      "title": ""
+      "title": "The shame of the nation: The restoration of apartheid schooling in America"
     },
     "Koçoglu & Kanadli, 2024": {
       "datasets": [
@@ -69617,7 +69610,6 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Formative Design in Learning/Argument_Handley_2021_JFDL.md",
         "wiki/concepts/comparative-education/Grammar of Schooling.md"
       ],
       "title": ""
@@ -73412,7 +73404,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md"
+        "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md",
+        "wiki/concepts/educational-leadership-administration/School Accountability Systems.md"
       ],
       "title": "Stability of school-building accountability scores and gains"
     },
@@ -78590,7 +78583,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Formative Design in Learning/Argument_Handley_2021_JFDL.md"
       ],
-      "title": ""
+      "title": "School leadership that works: from research to results"
     },
     "Marzano, 1998": {
       "doi": "",
@@ -100737,14 +100730,6 @@
       ],
       "title": ""
     },
-    "Robert E. Slavin, 2002": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/educational-policy-reform/Scientifically Based Research.md"
-      ],
-      "title": ""
-    },
     "Robert E. Stake, 1995": {
       "doi": "",
       "isbn": "",
@@ -108549,7 +108534,7 @@
         "wiki/arguments/journal-articles/Journal of Formative Design in Learning/Argument_Handley_2021_JFDL.md",
         "wiki/concepts/educational-policy-reform/Evidence Ecosystem.md"
       ],
-      "title": ""
+      "title": "Schools that learn: A fifth discipline fieldbook for educators, parents, and everyone who cares about education"
     },
     "Senge, 1990": {
       "doi": "",
@@ -108561,12 +108546,12 @@
       "title": "The Fifth Discipline: The Art and Practice of the Learning Organization"
     },
     "Senge, 2012": {
-      "doi": "",
+      "doi": "https://doi.org/10.1002/ltl.20035",
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Formative Design in Learning/Argument_Handley_2021_JFDL.md"
       ],
-      "title": ""
+      "title": "Creating schools for the future, not the past for all students"
     },
     "Sennett, 1994": {
       "doi": "",
@@ -122159,6 +122144,7 @@
         "wiki/arguments/journal-articles/Education Policy Analysis Archives/Argument_Edmondson_2005_EPAA.md",
         "wiki/arguments/journal-articles/European Education/Argument_Silova_2009_EE.md",
         "wiki/arguments/journal-articles/Journal of Educational Change/Argument_Barrenechea_2023_JEC.md",
+        "wiki/arguments/journal-articles/Journal of Formative Design in Learning/Argument_Handley_2021_JFDL.md",
         "wiki/concepts/comparative-education/Grammar of Schooling.md",
         "wiki/concepts/educational-policy-reform/Silver-Bullet Fallacy.md",
         "wiki/facts/us/Tinkering Toward Utopia 1995.md",
@@ -123702,7 +123688,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Formative Design in Learning/Argument_Handley_2021_JFDL.md"
       ],
-      "title": ""
+      "title": "Fundamentals of performance improvement: Optimizing results through people, process, and organizations"
     },
     "Van Voorhis, 2003": {
       "datasets": [

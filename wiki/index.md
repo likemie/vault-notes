@@ -472,7 +472,7 @@ Total entries: **5708**
 > - [[Preschool Education Programs]] — 面向入小学前儿童开展的制度化早期保教、课程强化与补偿性干预项目的统称，涵盖普通学前班、全日制幼儿园、开端计划及面向高风险儿童的早期干预；在《可见的学习》学习者与学校领域归属学前干预因素（德语版附录 d = 0.45，MetaX 各类学前项目汇总 d = 0.27–0.51）。
 > - [[Rational-Control Rhetoric]] — 管理修辞分类学中的核心概念，指在组织面临慢性、缓慢绩效下滑时，系统自发采用的强调标准化、逻辑化和确定性控制的技术性改进话语。
 > - [[Religious Schools]] — 依托特定宗教信仰团体、教区或教派传统创办并管理的教育机构；在历史演进中历经传统经院学徒制向近现代科层化学校系统的转型，通过整合宗教伦理、严密社群网络与学术大纲提供有别于世俗公学的教育模式。
-> - [[School Accountability Systems]] — Visible Learning MetaX 因素问责制度的条目，归属学校 › 学校资源；目前只收录 MetaX 元分析汇总数据，概念界定待补充。
+> - [[School Accountability Systems]] — 政府依据州级或国家级学业评估涨跌对学校施加奖惩与外部监管的治理机制，自 1980 年代初起成为美国教育政策主轴，但因年度分数噪声与反馈滞后须与循证项目选择结合。
 > - [[School Calendar Modification]] — Visible Learning MetaX 因素调整校历／课表的条目，归属学校 › 学校类型；目前只收录 MetaX 元分析汇总数据，概念界定待补充。
 > - [[School Climate Effects]] — Visible Learning MetaX 因素学校氛围的条目，归属学校 › 领导；目前只收录 MetaX 元分析汇总数据，概念界定待补充。
 > - [[School Consolidation and Turnaround]] — Visible Learning MetaX 因素学校合并／转型的条目，归属学校 › 学校构成；目前只收录 MetaX 元分析汇总数据，概念界定待补充。
