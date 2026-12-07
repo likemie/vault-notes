@@ -11,9 +11,9 @@ subtype: policy
 region: australia
 fact_region: "australia"
 fact_kind: "policy"
-fact_related_count: 36
-fact_related_level: 3
-fact_related_stars: "💎"
+fact_related_count: 43
+fact_related_level: 4
+fact_related_stars: "💎⭐"
 fact_related_color: "#dbeafe"
 issuing_organization: "Department of Education and Training Victoria"
 tags:
@@ -34,16 +34,19 @@ related_concepts:
   - "[[Learning Intentions]]"
   - "[[Success Criteria]]"
   - "[[Cooperative Learning]]"
+  - "[[Evidence-Based Teaching]]"
   - "[[Chain of Evidence]]"
   - "[[Neo-Taylorism]]"
   - "[[Teacher Professional Agency]]"
   - "[[Alienation]]"
+  - "[[Student Engagement]]"
   - "[[Decodification]]"
   - "[[Critical Pedagogy]]"
   - "[[Discourse]]"
   - "[[Whole Language]]"
   - "[[Professional Judgment]]"
   - "[[Empiricism]]"
+  - "[[Deprofessionalisation]]"
   - "[[The Sublime]]"
   - "[[Disciplina and Doctrina]]"
   - "[[Paradigm]]"
@@ -53,6 +56,8 @@ related_methods:
   - "[[Effect Size]]"
   - "[[Meta-analysis]]"
   - "[[Fieldwork]]"
+  - "[[Classroom Observation]]"
+  - "[[Questionnaire]]"
 related_persons:
   - "[[John Hattie]]"
   - "[[James C. Scott]]"
@@ -61,10 +66,12 @@ related_facts:
   - "[[NAPLAN]]"
   - "[[Corwin Press]]"
   - "[[Visible Learning Branding and Global Influences]]"
+  - "[[Middle Years Literacy and Numeracy Support]]"
   - "[[Thomas B. Fordham Institute]]"
 related_arguments:
   - "[[Argument_OConnor_2020_AJLL]]"
   - "[[Argument_Johnson_2023_CritEduc]]"
+  - "[[Argument_Lilley_2022_TeacherExpertise]]"
   - "[[Argument_Bates_2017_CognitionEducationTrust]]"
   - "[[Argument_ONeill_2016_Report]]"
 part_of: ""
@@ -132,7 +139,7 @@ citation_aliases: []
 
 > [!timeline] 政策发展时间线
 > - **2016年** 商业出版机构 [[Corwin Press|Corwin]]（拥有 [[Visible Learning Branding and Global Influences|Visible Learningplus]] 商业品牌）出版《[[Visible Learning|可见的学习]]读写教学》（Fisher, Frey, & Hattie, 2016），为维州后续读写政策提供了实操蓝本（[[Argument_OConnor_2020_AJLL|O'Connor, 2020, p. 141]]）。
-> - **2017年** 维多利亚州教育部正式发布 10 项 HITS 指南与《读写教学工具包》，宣布全州公立中小学全面启动循证教学改进（[[Argument_OConnor_2020_AJLL|O'Connor, 2020, p. 141]]）。
+> - **2017年** 维多利亚州教育部正式发布 10 项 HITS 指南与《读写教学工具包》，宣布全州公立中小学全面启动[[Evidence-Based Teaching|循证教学]]改进（[[Argument_OConnor_2020_AJLL|O'Connor, 2020, p. 141]]）。
 > - **2020年** 维州一线教师与学者帕特里克·奥康纳（Patrick O'Connor, 2020）在《澳大利亚语言与识字学报》发表细读研究，揭露 HITS 所依据的[[John Hattie|哈蒂]][[Meta-analysis|元分析]]存在严重的分类错误与数据计算失误，政策[[Chain of Evidence|证据链]]底部存在重大漏洞。
 > - **2022年** 莉莉（[[Argument_Lilley_2022_TeacherExpertise|Lilley, 2022]]）与韦[[James C. Scott|斯科特]]（Wescott, 2022）的[[Fieldwork|田野调查]]揭示，HITS 在基层学区演化为极端的[[Performativity|表演性]]白板打卡与形式主义常规检查，导致教师执教热情骤降。
 > - **2023年** 约翰逊与詹岑（[[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023]]）系统批判维州 HITS 政策，指出其代表了[[Neo-Taylorism|新泰勒主义]]全景监控与教育特许加盟化对[[Teacher Professional Agency|教师专业自主权]]的系统性侵蚀。
@@ -147,7 +154,7 @@ citation_aliases: []
 
 > [!pathways] 实施路径与[[Alienation|异化]]表象
 > - **顶层行政设计与指令下达** 维州教育部将 10 项策略定位为“每一间教室都应发生的高质量教学”，通过全州校长研讨会与区域培训网络进行自上而下的政策渗透。
-> - **基层执行中的打卡清单化** 为满足行政检查的客观可视化要求，维州教育部门将 10 项 HITS 嵌入维多利亚州教与学模型（Victorian Teaching and Learning Model, VTLM）并配套课堂观察与年度问卷问责，在部分学校演变为取消原有的跨学科年末教师示范课、改由教职工按单一教案格式汇报 HITS 使用情况；同时要求任课教师必须在上课铃响前在白板上端正书写当堂学习目标，否则即便课堂演算与学生投入均良好，仍可能被判定课堂评估不合格（[[Argument_Lilley_2022_TeacherExpertise|Lilley, 2022, pp. 45–46, 54]]；[[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023, p. 29]]）。
+> - **基层执行中的打卡清单化** 为满足行政检查的客观可视化要求，维州教育部门将 10 项 HITS 嵌入维多利亚州教与学模型（Victorian Teaching and Learning Model, VTLM）并配套[[Classroom Observation|课堂观察]]与年度[[Questionnaire|问卷]]问责，在部分学校演变为取消原有的跨学科年末教师示范课、改由教职工按单一教案格式汇报 HITS 使用情况；同时要求任课教师必须在上课铃响前在白板上端正书写当堂学习目标，否则即便课堂演算与[[Student Engagement|学生投入]]均良好，仍可能被判定课堂评估不合格（[[Argument_Lilley_2022_TeacherExpertise|Lilley, 2022, pp. 45–46, 54]]；[[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023, p. 29]]）。
 > - **读写教学中的技术主义收紧** 在每日固定开展的读写课（Literacy Hour）上，教师被硬性要求严格依照工具包指定的阅读实操步骤进行教学，过度强化单一[[Decodification|解码]]拼读法，排挤了儿童对阅读文本的整体性文化理解（[[Argument_OConnor_2020_AJLL|O'Connor, 2020, p. 149]]）。
 
 ---
@@ -182,7 +189,7 @@ citation_aliases: []
 
 > [!finding-cards] 效果与评价
 > - **伪科学数据驱动的政策偏误（奥康纳审查）** 奥康纳（[[Argument_OConnor_2020_AJLL|O'Connor, 2020]]）深入拆解[[John Hattie|哈蒂]][[Whole Language|全语言]]与语音教学[[Meta-analysis|元分析]]后发现，哈蒂不仅混淆了研究属性、犯下致命的样本加总错误，而且存在选择性剔除支持全语言研究的严重先验偏见。维州教育部在未经二次同行评审的情况下直接将充满瑕疵的[[Effect Size|效应量]]转化为政策刚性指导，导致公立学校过激压缩全语言阅读空间，损害了儿童整体性阅读能力的发展。
-> - **形式主义表演与专业自主性萎缩** 实地调研（[[Argument_Lilley_2022_TeacherExpertise|Lilley, 2022, pp. 46–47, 54]]; Wescott, 2022; [[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023]]）表明，将 HITS 刚性化的制度设计直接催生了严重的[[Performativity|表演性]]困境：教师被迫将大量精力用于应付课前白板抄写学习目标等外在动作，2017 年前促进跨学科交流的校内示范课被单一教案对标取代，甚至耗资设立的中年段读写与算术支持倡议（MYLNS）集中培训也因脱离学科教学细节而难以回应一线教师的实际课堂难题，导致教师职业热情与[[Professional Judgment|专业判断力]]遭到侵蚀。
+> - **形式主义表演与专业自主性萎缩** 实地调研（[[Argument_Lilley_2022_TeacherExpertise|Lilley, 2022, pp. 46–47, 54]]; Wescott, 2022; [[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023]]）表明，将 HITS 刚性化的制度设计直接催生了严重的[[Performativity|表演性]]困境：教师被迫将大量精力用于应付课前白板抄写学习目标等外在动作，2017 年前促进跨学科交流的校内示范课被单一教案对标取代，甚至耗资设立的[[Middle Years Literacy and Numeracy Support|中年段读写与算术支持倡议]]（MYLNS）集中培训也因脱离学科教学细节而难以回应一线教师的实际课堂难题，导致教师职业热情与[[Professional Judgment|专业判断力]]遭到侵蚀。
 > - **育人关系的物化与特许加盟化** 约翰逊与詹岑（[[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023]]）指出，HITS 的制度遗产在于将公立学校重塑为由外部清单统一管制的商业加盟店，教师退化为缺乏裁量权的操作技工，学生则沦为单纯生产测验分数的指标载体。
 
 ---
@@ -199,7 +206,7 @@ citation_aliases: []
 > > 聚焦微观日常实践，技术监控与教师情境化裁量权的剧烈碰撞。
 > >
 > > - **循证管理倡导者（Hattie, 2009; Fisher et al., 2016）** 认为统一的核查清单与[[Learning Intentions|学习意图]]显性化是确保教学质量底线、克服教师个人[[Empiricism|经验主义]]的必要手段。
-> > - **[[Critical Pedagogy|批判教育学]]者（[[Argument_Lilley_2022_TeacherExpertise|Lilley, 2022]]; [[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023, pp. 29–30]]）** 指责强制板书打卡等要求是极其低幼化且去专业化的新[[Charles Taylor|泰勒]]主义规训，彻底摧毁了教师基于课堂现场变化的[[Professional Judgment|专业判断]]与同行互信。
+> > - **[[Critical Pedagogy|批判教育学]]者（[[Argument_Lilley_2022_TeacherExpertise|Lilley, 2022]]; [[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023, pp. 29–30]]）** 指责强制板书打卡等要求是极其低幼化且[[Deprofessionalisation|去专业化]]的新[[Charles Taylor|泰勒]]主义规训，彻底摧毁了教师基于课堂现场变化的[[Professional Judgment|专业判断]]与同行互信。
 >
 > > [!axis] 公共财政转化与跨国商业特许经营
 > > 揭示公共教育预算如何借助政策转化流向特定私人企业与商业出版网络。

@@ -9,7 +9,7 @@ subtype: organization
 region: australia
 fact_region: "australia"
 fact_kind: "organization"
-fact_related_count: 0
+fact_related_count: 7
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#dcfce7"
@@ -21,6 +21,17 @@ tags:
   - region/australia
   - theme/teacher-empowerment
   - theme/democratic-education
+related_concepts:
+  - "[[Teacher Professional Agency]]"
+  - "[[Document]]"
+  - "[[Neoliberalism]]"
+  - "[[Discourse]]"
+related_methods:
+  - "[[Meta-meta-analysis]]"
+related_facts:
+  - "[[Victorian HITS and Literacy Toolkit]]"
+related_arguments:
+  - "[[Argument_Lilley_2022_TeacherExpertise]]"
 confidence: medium
 status: draft
 created: 2026-12-07
@@ -54,9 +65,9 @@ updated: 2026-12-07
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
 > | [[Teacher Professional Agency]] | Concept | AEU 维多利亚州分会 2019 年政策文件明确倡导的核心专业诉求。 |
-> | [[Victorian HITS and Literacy Toolkit]] | Fact (Policy) | AEU 呼吁一线教师以同行评议文献予以审视和质疑的维州标准化教学策略清单。 |
+> | [[Victorian HITS and Literacy Toolkit]] | Fact (Policy) | AEU 呼吁一线教师以同行评议[[Document\|文献]]予以审视和质疑的维州标准化教学策略清单。 |
 
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Lilley_2022_TeacherExpertise|Lilley (2022)]] — 记录 AEU 维多利亚州分会 2019 年课程政策倡议及其在抵制新自由主义问责体制与[[Meta-meta-analysis|二阶元分析]]话语霸权中的作用（pp. 50, 55–56）。
+> - [[Argument_Lilley_2022_TeacherExpertise|Lilley (2022)]] — 记录 AEU 维多利亚州分会 2019 年课程政策倡议及其在抵制[[Neoliberalism|新自由主义]]问责体制与[[Meta-meta-analysis|二阶元分析]][[Discourse|话语]]霸权中的作用（pp. 50, 55–56）。

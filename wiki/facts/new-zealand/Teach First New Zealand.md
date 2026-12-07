@@ -11,7 +11,7 @@ subtype: program
 region: new-zealand
 fact_region: "new-zealand"
 fact_kind: "program"
-fact_related_count: 32
+fact_related_count: 33
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#ede9fe"
@@ -39,6 +39,7 @@ related_concepts:
   - "[[Educational Privatisation]]"
   - "[[Charter Schools]]"
   - "[[School Choice]]"
+  - "[[Deprofessionalisation]]"
   - "[[Response-ability]]"
   - "[[Public-Private Partnership]]"
   - "[[Exogenous Privatisation]]"
@@ -153,7 +154,7 @@ updated: 2026-12-07
 > >
 > > - **财政审计分析** 参与学员在薄弱校任教的两年全额薪酬完全由新西兰教育部公共财政支付；而高等教育委员会（TEC）按人头划拨的学生学分补助和学员修读文凭的学费则全额流向奥克兰大学。TFNZ 慈善信托本身仅承担行政招募职能，信托账面几乎不留存净资产（2014 年净权益仅 2 万新西兰元），实质上是用有限的私人企业赞助撬动了巨额公共教育资源的定向倾斜。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, pp. 54–55)]]
 >
-> > [!axis] 快餐式师训去专业化与弱势群体“试验田”风险
+> > [!axis] 快餐式师训[[Deprofessionalisation|去专业化]]与弱势群体“试验田”风险
 > > 传统公立师范机构与教师工会（PPTA）对 TFNZ 的培养质量与伦理正当性提出强烈质疑。
 > >
 > > - **去专业化批评** 仅历经 6–8 周暑期集训就将未经正规师范训练的大学毕业生派往最需要深厚教育学积淀与原住民文化[[Response-ability|回应能力]]的 decile 1–3 弱势校，是将最脆弱的毛利与太平洋岛民学生当成精英毕业生的教学“试验田”；两年服务期满后，多数学员离开一线教学岗位重返跨国律所、咨询公司或金融业，沦为个人简历镀金的职业跳板，严重损害了薄弱校师资队伍的长期稳定性。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, pp. 53–54)]]

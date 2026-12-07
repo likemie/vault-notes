@@ -10,9 +10,9 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 76
-person_related_level: 7
-person_related_stars: "💎💎⭐"
+person_related_count: 83
+person_related_level: 8
+person_related_stars: "💎💎⭐⭐"
 person_related_color: "#fef3c7"
 born: "1859"
 died: "1952"
@@ -34,6 +34,7 @@ related_concepts:
   - "[[Education as Growth]]"
   - "[[Paradigm]]"
   - "[[Active Learning]]"
+  - "[[Student Attitude]]"
   - "[[Recontextualization]]"
   - "[[Democratic Education]]"
   - "[[Lecturing]]"
@@ -47,9 +48,10 @@ related_concepts:
   - "[[Banking Model of Education]]"
   - "[[Problem Solving]]"
   - "[[Grand Theory]]"
+  - "[[Professional Judgment]]"
   - "[[Evidence-Based Education]]"
   - "[[Creativity]]"
-  - "[[Professional Judgment]]"
+  - "[[Deprofessionalisation]]"
   - "[[Technical Rationality]]"
   - "[[Classroom Management]]"
   - "[[Pragmatism in China]]"
@@ -59,6 +61,7 @@ related_concepts:
   - "[[Examination-Oriented Education]]"
   - "[[Neoliberalism]]"
   - "[[Reform Pedagogy]]"
+  - "[[Representational Epistemology]]"
   - "[[Critical Pedagogy]]"
   - "[[Theory of Knowledge]]"
   - "[[Technological Republic]]"
@@ -69,7 +72,8 @@ related_concepts:
   - "[[Praxis]]"
   - "[[Dialogue in Education]]"
   - "[[Normal School]]"
-related_theories: []
+related_theories:
+  - "[[Transactional Epistemology]]"
 related_methods:
   - "[[Meta-meta-analysis]]"
   - "[[Effect Size]]"
@@ -77,6 +81,7 @@ related_methods:
 related_persons:
   - "[[Stanislav Shatskii]]"
   - "[[Tao Xingzhi]]"
+  - "[[Werner Heisenberg]]"
   - "[[Paulo Freire]]"
   - "[[Bob Darwish]]"
   - "[[Alexander Karp]]"
@@ -93,6 +98,7 @@ related_facts:
   - "[[New Education Movement]]"
   - "[[1922 Educational System Reform]]"
   - "[[Skills Toward Employment and Productivity]]"
+  - "[[Comparatively Speaking]]"
   - "[[Integrated Programme]]"
   - "[[New Culture Movement]]"
 related_arguments:
@@ -104,6 +110,7 @@ related_arguments:
   - "[[Argument_Snook_2009_NZJES]]"
   - "[[Argument_Hattie_2010_NZJES]]"
   - "[[Argument_Larsen_2019_EducSci]]"
+  - "[[Argument_Biesta_2010_SPE]]"
   - "[[Argument_Karp_Zamiska_2025_Technological_Republic]]"
   - "[[Argument_Rømer_2018_EPT]]"
 confidence: high
@@ -117,7 +124,7 @@ updated: 2026-12-07
 > [!person-profile] 人物档案
 > - **身份位置** 美国哲学家、心理学家、教育改革家与公共知识分子；[[Pragmatic Paradigm|实用主义]]、功能心理学与[[Progressive Education|进步教育]]核心代表人物；曾任芝加哥大学系主任、哥伦比亚大学哲学与教育学教授。
 > - **核心角色** 在教育哲学、[[Empiricism|经验论]]、探究理论、[[Transnational Education|跨国教育]]转移网络乃至现代[[Engineering Mindset|工程思维]][[Epistemology|认识论]]中担任关键理论节点；提出“[[Education as Growth|教育即生长]]（Education is Growth）”、“学校即社会”与“民主作为联合生活方式”的解释框架，深刻重构了现代教育、实验探究与公共生活关系。
-> - **代表贡献** 确立[[Progressive Education|进步教育]]与[[Pragmatic Paradigm|实用主义]]教育[[Paradigm|范式]]；提出基于“做”（doing）的探究与以生长为终极标准的[[Active Learning|主动学习]]论；发表《实用主义美国》（*Pragmatic America*, 1922）倡导踏入具体事物激流的经验实验态度；推动1919–1921年中国[[New Education Movement|新教育运动]]及美苏跨国教育传播与[[Recontextualization|再脉络化]]（[[Argument_Schulte_2009_EncuentrosEducacion|Schulte, 2009]]；[[Argument_Zhou_2024_CE|Zhou & Westberg, 2024]]；[[Argument_Darwish_2009_Queens|Darwish, 2009]]；[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch14|Karp & Zamiska, 2025]]）。
+> - **代表贡献** 确立[[Progressive Education|进步教育]]与[[Pragmatic Paradigm|实用主义]]教育[[Paradigm|范式]]；提出基于“做”（doing）的探究与以生长为终极标准的[[Active Learning|主动学习]]论；发表《实用主义美国》（*Pragmatic America*, 1922）倡导踏入具体事物激流的经验实验[[Student Attitude|态度]]；推动1919–1921年中国[[New Education Movement|新教育运动]]及美苏跨国教育传播与[[Recontextualization|再脉络化]]（[[Argument_Schulte_2009_EncuentrosEducacion|Schulte, 2009]]；[[Argument_Zhou_2024_CE|Zhou & Westberg, 2024]]；[[Argument_Darwish_2009_Queens|Darwish, 2009]]；[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch14|Karp & Zamiska, 2025]]）。
 
 > [!citation-card] 杜威思想在跨国传播中的悖论与再重构
 > 虽然[[Democratic Education|民主教育]]的理想与渐进式改革在杜威的著作和演讲中是一致且和谐的，但它们之间的关系在民国时期的中国却变得复杂得多，在那里，教育民主化的实现需要激进的变革。（[[Argument_Zhou_2024_CE|Zhou & Westberg, 2024, p.611]]）
@@ -173,7 +180,7 @@ updated: 2026-12-07
 > >
 > > *The pragmatic temperament was willing to "get down from noble aloofness into the muddy stream of concrete things." Pragmatism "wants to know how systems and theories work before giving complete adhesion, and militates against too sweeping and easy generalizations."*
 
-> [!person-thesis] 主张三｜科学实证证据不提供现成行动规则，只能作为教师专业判断的探究假设
+> [!person-thesis] 主张三｜科学实证证据不提供现成行动规则，只能作为教师[[Professional Judgment|专业判断]]的探究假设
 > 
 > 在当代[[Evidence-Based Education|循证教育]]与[[Meta-meta-analysis|二阶元分析]]论辩中，杜威被确立为解构“数字指标崇拜”与“[[Effect Size|效应量]]技术专制”的批判哲学旗帜：他断言实证证据只为明智地解决问题和质询教育目的提供假设，而不能提供固定行动指令。教育实践内嵌着不可约简的价值判断（干预效益是否值得时间与精力成本？是否会为了微小测验提分而损伤学生的[[Creativity|创造力]]与交往能力？）。任何实证数据都必须经由教师的[[Professional Judgment|专业判断]]与信念整合，才能在具体教学情境中转化为审慎实践（[[Argument_Snook_2009_NZJES|Snook et al., 2009, pp. 93, 104]]；[[Argument_Hattie_2010_NZJES|Hattie, 2010]]）。
 >
@@ -198,7 +205,7 @@ updated: 2026-12-07
 > | **证据本体地位** | 解决特定复杂情境问题的“探究假设”（Hypotheses for Problem Solving） | 指挥教师统一课堂操作的普适性“行动规则”（Rules for Action） |
 > | **实践决策机制** | 整合实证数据、教师信念、专业伦理与情境脉络的[[Professional Judgment\|专业判断]] | 依据[[Effect Size\|效应量]]高低机械匹配、硬性套用教学行为的技术化操作 |
 > | **价值审议考量** | 审慎权衡干预成本、投入产出比与潜在附带损害（如应试训练扼杀创造力） | 聚焦狭隘可测的标准化学业分数最大化，忽视非认知品格与社会性成长 |
-> | **教师角色认同** | 具备批判反思精神、能动性与探究智慧的专业行动者 | 机械服从宏观统计指标、流水线执行处方化教学的去专业化工具人 |
+> | **教师角色认同** | 具备批判反思精神、能动性与探究智慧的专业行动者 | 机械服从宏观统计指标、流水线执行处方化教学的[[Deprofessionalisation\|去专业化]]工具人 |
 
 ---
 
@@ -208,7 +215,7 @@ updated: 2026-12-07
 ---
 
 > [!case] 案例：对“听讲被动性”的批判与儿童中心论
-> 在《儿童与课程》中，杜威批判了工业时代学校的传统布局与教学姿态，指出“听讲的态度，相对而言，意味着被动与吸收”（Dewey 1902, p. 32; Darwish 2009, p. 9）。他主张必须摒弃将学生当作“等待填满的空容器”的灌输[[Paradigm|范式]]，重新确立“儿童是起点、中心与终点”的教学原则，使教育服务于儿童自身的生长 (Dewey 1902, p. 9; Darwish 2009, p. 7)。
+> 在《儿童与课程》中，杜威批判了工业时代学校的传统布局与教学姿态，指出“听讲的态度，[[Comparatively Speaking|相对而言]]，意味着被动与吸收”（Dewey 1902, p. 32; Darwish 2009, p. 9）。他主张必须摒弃将学生当作“等待填满的空容器”的灌输[[Paradigm|范式]]，重新确立“儿童是起点、中心与终点”的教学原则，使教育服务于儿童自身的生长 (Dewey 1902, p. 9; Darwish 2009, p. 7)。
 
 ---
 
@@ -238,7 +245,7 @@ updated: 2026-12-07
 > - **抗击官僚威权与倡导主动探究** 1970 年代丹麦教育学界引入“学习（læring）”概念以打破传统自上而下的国家威权注入式教学（indlæring）；学者重读杜威与克拉夫基，倡导以问题导向、跨学科小组合作与个性化探究为特征的“改革教育学”（Reform Pädagogik），在国家资助实验校中开展广泛的民主探究实践。[[Argument_Larsen_2019_EducSci|(Larsen, 2019, p. 8)]]
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Biesta_2010_SPE|Biesta (2010)]] — 援引杜威《确定性的寻求》与海森堡测不准关系，以[[Transactional Epistemology|交互认识论]]批判循证实践隐含的旁观者知识观，论证实验知识只能为当下提供工作假设（pp. 493–495, 499）。
+> - [[Argument_Biesta_2010_SPE|Biesta (2010)]] — 援引杜威《确定性的寻求》与[[Werner Heisenberg|海森堡]]测不准关系，以[[Transactional Epistemology|交互认识论]]批判循证实践隐含的[[Representational Epistemology|旁观者知识观]]，论证实验知识只能为当下提供工作假设（pp. 493–495, 499）。
 > - [[Argument_Darwish_2009_Queens|Darwish (2009)]] — 结合[[Paulo Freire|弗莱雷]][[Critical Pedagogy|批判教育学]]，将杜威的探究、对话与生长重构为三环节主动学习模型，并审查 IB [[Theory of Knowledge|TOK]] 课程。
 > - [[Argument_Zhou_2024_CE|Zhou and Westberg (2024)]] — 运用 Cowen 3T 框架拆解杜威思想在民国中国1919–1928年的转移、转译与转化机制。
 > - [[Argument_Schulte_2009_EncuentrosEducacion|Schulte (2009)]] — 分析杜威思想在建国后中国教育话语中的三重变形与政治重构。

@@ -7,7 +7,7 @@ aliases:
 summary: "围绕 John Hattie Visible Learning 展开的批评谱系，集中讨论效应量排名、元-元分析、教学理论、教育哲学、可见性政治和商业化政策扩张等争议。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 242
+related_count: 245
 related_level: 24
 related_stars: "💎💎💎💎💎💎💎💎"
 related_color: "#ddd6fe"
@@ -70,6 +70,7 @@ related_concepts:
   - "[[Language Experience Approach]]"
   - "[[Literature Review]]"
   - "[[Public Value]]"
+  - "[[Evidence-Based Medicine]]"
   - "[[Theoretical Standpoint]]"
   - "[[Student-Teacher Relationship]]"
   - "[[Writing Programs]]"
@@ -128,6 +129,7 @@ related_concepts:
   - "[[Learning Outcomes]]"
   - "[[Structural Coupling]]"
   - "[[Effective Factor Bundle]]"
+  - "[[Fast-Food-Hattie]]"
   - "[[Co-Teaching]]"
   - "[[Formative Assessment]]"
   - "[[Euphemism Treadmill]]"
@@ -247,6 +249,7 @@ related_arguments:
   - "[[Argument_Nielsen_2021_IRTP]]"
   - "[[Argument_Cowen_2019_ERE]]"
   - "[[Argument_Eacott_2017_SLM]]"
+  - "[[Argument_Lilley_2022_TeacherExpertise]]"
   - "[[Argument_ONeill_2012_NZJES]]"
   - "[[Argument_Rolff_2014_SchoolStructure]]"
   - "[[Argument_Qvortrup_2019_NordSTEP]]"
@@ -523,7 +526,7 @@ updated: 2026-12-07
 
 > [!critique-method] 效应量截断值的武断性与小效应量的[[Public Value|公共价值]]（[[Argument_Snook_2009_NZJES|Snook et al., 2009, pp. 94, 99–100]]）
 > 斯努克等学者指出，将 0.40 硬性设定为有效与平庸的绝对分水岭不仅在统计学上站不住脚，更具有极大的主观随意性：
-> - **医学阿司匹林类比的启示** 在循证医学经典试验中，每日服用低剂量阿司匹林预防心脏病的效应量仅为区区 $d = 0.07$，但换算到实际人口中相当于每 1,000 人中少死 34 人，哈蒂本人亦认同其具有巨大价值；然而在教育中，诸如班级规模（$d = 0.20$ 左右）等同样具有深远价值的基础干预，却仅因低于 0.40 的武断门槛而被贴上平庸甚至无效的标签。
+> - **医学阿司匹林类比的启示** 在[[Evidence-Based Medicine|循证医学]]经典试验中，每日服用低剂量阿司匹林预防心脏病的效应量仅为区区 $d = 0.07$，但换算到实际人口中相当于每 1,000 人中少死 34 人，哈蒂本人亦认同其具有巨大价值；然而在教育中，诸如班级规模（$d = 0.20$ 左右）等同样具有深远价值的基础干预，却仅因低于 0.40 的武断门槛而被贴上平庸甚至无效的标签。
 > - **大样本与小效应量的公共价值** 在严密抽样的大规模人群中，小效应量能产生极大的累积正外部性与公共价值；相反，小样本中算出的高效应量往往极不稳定。
 > - **哈蒂自身标准的不一致** 哈蒂在讨论户外教育的追踪效果时对仅有 $0.17$ 的数值赞叹不已，却对班额的 $0.20$ 予以贬抑，暴露了其阈值划分与主观[[Theoretical Standpoint|理论立场]]的深度绑定。
 
@@ -882,7 +885,7 @@ updated: 2026-12-07
 > Qvortrup 提出核心理论辩护：教学干预与[[Learning Outcomes|学习成果]]构成鲁曼（Luhmann, 1997）系统论所界定的[[Structural Coupling|结构耦合]]关系，属于相互独立的自操作系统。教师的教学干预必须经由学生内部的反思循环发挥作用；因此教师应当在[[Bounded Rationality|有限理性]]（Simon, 1969/1996）条件下运用[[Professional Judgment|专业判断]]，将可见学习的数据作为检验假设的线索，警惕将其误作照单全收的处方食谱。
 
 > [!logic-map] 论证四：德译修订本的快餐式读榜纠偏与[[Effective Factor Bundle|强效因子束]]辩护（[[Argument_Beywl_Zierer_2014_TranslationAndRevision|Beywl & Zierer, 2014, pp. 151–161]]）
-> 德文版译者[[Wolfgang Beywl|沃尔夫冈·贝伊尔]]（Wolfgang Beywl）与[[Klaus Zierer|克劳斯·齐勒]]（Klaus Zierer）在公开统计与气压计校勘的同时，主张大量流行批评瞄准的是脱离全书细读、忽视跨国学制差异与孤立查榜的“快餐式哈蒂解读”（Fast-Food-Hattie）误读。二人以[[Effective Factor Bundle|强效因子束]]（如[[Co-Teaching|协同教学]]与[[Formative Assessment|形成性评价]]或同伴辅导协同）与中性术语校勘（应对[[Euphemism Treadmill|委婉语踏车]]）为原著辩护，但也承认德语教育学既有术语史错位（如[[Individualised Instruction|个性化教学]]）易引发过度外推。
+> 德文版译者[[Wolfgang Beywl|沃尔夫冈·贝伊尔]]（Wolfgang Beywl）与[[Klaus Zierer|克劳斯·齐勒]]（Klaus Zierer）在公开统计与气压计校勘的同时，主张大量流行批评瞄准的是脱离全书细读、忽视跨国学制差异与孤立查榜的“[[Fast-Food-Hattie|快餐式哈蒂解读]]”（Fast-Food-Hattie）误读。二人以[[Effective Factor Bundle|强效因子束]]（如[[Co-Teaching|协同教学]]与[[Formative Assessment|形成性评价]]或同伴辅导协同）与中性术语校勘（应对[[Euphemism Treadmill|委婉语踏车]]）为原著辩护，但也承认德语教育学既有术语史错位（如[[Individualised Instruction|个性化教学]]）易引发过度外推。
 
 #### 理论辩护与专营培训机械落地脱节及学界否定共识
 

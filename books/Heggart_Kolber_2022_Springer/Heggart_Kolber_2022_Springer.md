@@ -1,6 +1,7 @@
 ---
 citation: "Heggart, K., & Kolber, S. (Eds.). (2022). Empowering teachers and democratising schooling: Perspectives from Australia. Springer. https://doi.org/10.1007/978-981-19-4464-2"
-extracted_to: []
+extracted_to:
+  - "[[Argument_Heggart_Kolber_2022_Springer]]"
 processed_date: 2026-12-07
 ---
 

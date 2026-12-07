@@ -163,6 +163,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md",
+        "wiki/concepts/teacher-education/Deprofessionalisation.md",
         "wiki/facts/australia/Australian Curriculum.md",
         "wiki/facts/australia/Australian Education Union.md"
       ],
@@ -70336,7 +70337,8 @@
       "seen_in": [
         "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md",
         "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md",
-        "wiki/concepts/educational-philosophy/Research Cage.md"
+        "wiki/concepts/educational-philosophy/Research Cage.md",
+        "wiki/concepts/teacher-education/Deprofessionalisation.md"
       ],
       "title": "Know thy impact—Blind spots in John Hattie’s evidence credo"
     },
@@ -75546,7 +75548,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md"
+        "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md",
+        "wiki/facts/australia/Middle Years Literacy and Numeracy Support.md"
       ],
       "title": "Interview with Aaron Peters on “Why students don’t ask for help when they need it.”"
     },
@@ -75994,6 +75997,7 @@
         "wiki/arguments/journal-articles/Global Education Outlook/Argument_Xie_Li_Huang_2021_GEO.md",
         "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md",
         "wiki/concepts/comparative-education/PISA Shock.md",
+        "wiki/concepts/educational-philosophy/Epistemology.md",
         "wiki/persons/germany/Niklas Luhmann.md",
         "wiki/theories/comparative-education/Three-Level Mechanism Model of PISA's Impact on Education Policy.md"
       ],
@@ -120771,6 +120775,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md",
+        "wiki/concepts/educational-philosophy/Epistemology.md",
         "wiki/concepts/instruction-pedagogy/Critiques of Visible Learning.md"
       ],
       "title": "Det filosofiske blik"

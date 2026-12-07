@@ -6,9 +6,9 @@ aliases:
 summary: "围绕证据本位教育（EBE）的认识论前提、方法论基础、实施效果和政治后果形成的多维度批评体系，涵盖民主缺陷、三重缺陷框架、方法论批评、制度政治批评及综合批判框架"
 type: concept
 domain: "educational-policy-reform"
-related_count: 89
-related_level: 8
-related_stars: "💎💎⭐⭐"
+related_count: 105
+related_level: 10
+related_stars: "💎💎💎⭐"
 related_color: "#ddd6fe"
 tags:
   - evidence-based-education
@@ -45,6 +45,7 @@ related_concepts:
   - "[[Recommendations for Practice]]"
   - "[[Champ]]"
   - "[[New Public Management]]"
+  - "[[Evidence-Based Medicine]]"
   - "[[Implementation Fidelity]]"
   - "[[Practical Epistemology]]"
   - "[[Clinical Trial]]"
@@ -52,8 +53,18 @@ related_concepts:
   - "[[Bureaucracy]]"
   - "[[Material Fallacies]]"
   - "[[Policy Borrowing]]"
+  - "[[Dependent Variable]]"
   - "[[Visible Learning]]"
+  - "[[Metascience]]"
+  - "[[PICO Framework]]"
+  - "[[Reliability]]"
+  - "[[Construct Validity]]"
+  - "[[Document]]"
   - "[[Realism in International Relations]]"
+  - "[[Scientism]]"
+  - "[[Determinism]]"
+  - "[[Heterogeneity]]"
+  - "[[Policy Science in Comparative Education]]"
 related_theories:
   - "[[Critical Realism]]"
   - "[[Stability vs. Variability Dilemma]]"
@@ -71,6 +82,8 @@ related_methods:
   - "[[Intervention Research]]"
   - "[[Case Study]]"
   - "[[Systematic Review]]"
+  - "[[Pre-test and Post-test]]"
+  - "[[Content Analysis]]"
   - "[[Ethnography]]"
   - "[[Qualitative Content Analysis]]"
   - "[[Participant Observation]]"
@@ -84,6 +97,8 @@ related_persons:
 related_facts:
   - "[[EEF Teaching and Learning Toolkit]]"
   - "[[Education Endowment Foundation]]"
+  - "[[Victorian HITS and Literacy Toolkit]]"
+  - "[[NAPLAN]]"
 related_arguments:
   - "[[Argument_Biesta_2010_SPE]]"
   - "[[Argument_Helgetun_2022_JEdPolicy]]"
@@ -108,6 +123,7 @@ related_arguments:
   - "[[Argument_Pampaka_2016_IJRME]]"
   - "[[Argument_Kalmendal_2025_PsyArXiv]]"
   - "[[Argument_Wadhwa_2024_RER]]"
+  - "[[Argument_Lilley_2022_TeacherExpertise]]"
   - "[[Argument_Zapp_2022_Springer]]"
   - "[[Argument_Qvortrup_2019_NordSTEP]]"
 confidence: medium
@@ -230,7 +246,7 @@ updated: 2026-12-07
 > **课堂转化的结构性障碍与黑箱机制** 学校无法“开箱即用”地直接套用证据清单，一线教学始终伴随高度情境化的调适与再发明；缺乏对底层因果机制的理解，机械照搬 Toolkit 效应量无法指导复杂的课堂生成性互动，[[New Public Management\|新公共管理]]式的强制推行反而引发一线阻抗。[[Argument_Cowen_2015_CHESS\|(Cowen et al., 2015, pp. 12–18)]]; [[Argument_Nordahl_2015_Paideia\|(Nordahl, 2015, pp. 63–67)]]
 
 > [!claim] [[Argument_Brugelmann_2014_LocalPractice|Brügelmann (2014)]]
-> **均值陷阱、课程测不准原理与循证医学本义回归** 大样本统计均值无法直接导出指导微观课堂的确定性行动方案；将宏观比较优势硬性折算为教学禁令会陷入“均值陷阱”（Durchschnittsfalle），忽视干预内部极高的效应离散度与[[Implementation Fidelity|实施保真度]]差异。依据鲍尔斯费尔德的“课程测不准原理”，宏观全景视界与微观细节特写存在不可调和的尺度张力；同时，教育学对循证医学的移植严重背离了萨克特（David Sackett）的原初定义，后者明确将临床专长与患者价值观置于同外部证据平等的对等地位，唯有以教师为实验伙伴、以累积性[[Case Study|个案研究]]为试金石，方能实现[[Practical Epistemology|实践认识论]]回归。[[Argument_Brugelmann_2014_LocalPractice|(Brügelmann, 2014, pp. 38–47)]]
+> **均值陷阱、课程测不准原理与[[Evidence-Based Medicine|循证医学]]本义回归** 大样本统计均值无法直接导出指导微观课堂的确定性行动方案；将宏观比较优势硬性折算为教学禁令会陷入“均值陷阱”（Durchschnittsfalle），忽视干预内部极高的效应离散度与[[Implementation Fidelity|实施保真度]]差异。依据鲍尔斯费尔德的“课程测不准原理”，宏观全景视界与微观细节特写存在不可调和的尺度张力；同时，教育学对循证医学的移植严重背离了萨克特（David Sackett）的原初定义，后者明确将临床专长与患者价值观置于同外部证据平等的对等地位，唯有以教师为实验伙伴、以累积性[[Case Study|个案研究]]为试金石，方能实现[[Practical Epistemology|实践认识论]]回归。[[Argument_Brugelmann_2014_LocalPractice|(Brügelmann, 2014, pp. 38–47)]]
 
 > [!claim] [[Argument_Zhao_2017_JEC\|Zhao (2017)]]
 > **临床副作用盲点与多元教育价值挤压** EBE 照搬了医学[[Clinical Trial\|临床试验]]的干预概念，却系统性遗漏了医学对“副作用”的严密监测机制；任何教育干预在提升某一特定测验分数的同时，必然挤压非测验学科时间、增加师生焦虑或损害创新灵性，将教育简化为单一指标的局部最优会造成整体生态恶化。[[Argument_Zhao_2017_JEC\|(Zhao, 2017, pp. 2–5)]]
@@ -310,19 +326,19 @@ updated: 2026-12-07
 > [!effect-table]- 原始研究结果
 > <span class="concept-effect-table-marker" aria-hidden="true"></span>
 >
-> | 研究 | 效应指标 | 效应值 | 显著性或不确定性 | 比较或干预 | 结果变量 | 分析样本 | 组别统计 | 设计与解释边界 |
+> | 研究 | 效应指标 | 效应值 | 显著性或不确定性 | 比较或干预 | [[Dependent Variable\|结果变量]] | 分析样本 | 组别统计 | 设计与解释边界 |
 > |---|---|---|---|---|---|---|---|---|
-> | [[Argument_Wrigley_2018_BERJ\|Wrigley (2018)]] | Cohen's $d$ | <span class="mx-bar ef-bar" title="Cohen's d 0.00"><span class="b0"></span></span>0.00 | $p > .05$ | Fresh Start 拼读干预组 vs 排除前测失衡后的严格对照组 | 阅读理解测验标准分 | 排除前测失衡样本后 | 官方宣称 $d = +0.24$；排除基线不平衡后净效应降为 0.00 | 准实验再分析；证明显性前测失衡制造虚假正效应伪像 |
+> | [[Argument_Wrigley_2018_BERJ\|Wrigley (2018)]] | Cohen's $d$ | <span class="mx-bar ef-bar" title="Cohen's d 0.00"><span class="b0"></span></span>0.00 | $p > .05$ | Fresh Start 拼读干预组 vs 排除[[Pre-test and Post-test\|前测]]失衡后的严格对照组 | 阅读理解测验标准分 | 排除前测失衡样本后 | 官方宣称 $d = +0.24$；排除基线不平衡后净效应降为 0.00 | 准实验再分析；证明显性前测失衡制造虚假正效应伪像 |
 
 > [!ref-table]- 其他实证结果（无效应量）
 > <span class="concept-other-empirical-table-marker" aria-hidden="true"></span>
 >
 > | 研究 | 样本与情境 | 研究设计 | 变量或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
 > |---|---|---|---|---|---|---|
-> | [[Argument_Kalmendal_2025_PsyArXiv\|Kalmendal et al. (2025)]] | 《[[Visible Learning\|可见的学习]]》全库 322 个影响因素及 1,369 篇元分析 | 元科学复查与全量数据复现审计 | PICO 符合率、数据提取复现率与虚构效应量比例 | 仅 19% 满足 PICO；301 个因素中仅 2 项完全复现（0.66%）；44% 效应量查无实据 | 全库元科学复查 | 瓦解宏观循证知识库的经验可靠性宣称，揭示底层数据严重失真 |
-> | [[Argument_Wadhwa_2024_RER\|Wadhwa et al. (2024)]] | 12 个教育证据清理机构（Clearinghouses）的 1,359 个评级项目 | 跨机构证据评级对比与元评估 | 单一机构评级占比与多重评级结论一致率 | 83.2% 项目仅由单一机构评级；多重评级项目一致率仅 30% | 跨机构横截面比较 | 揭示“循证”标签缺乏跨机构一致的构念效度与独立复核 |
+> | [[Argument_Kalmendal_2025_PsyArXiv\|Kalmendal et al. (2025)]] | 《[[Visible Learning\|可见的学习]]》全库 322 个影响因素及 1,369 篇元分析 | [[Metascience\|元科学]]复查与全量数据复现审计 | [[PICO Framework\|PICO]] 符合率、数据提取复现率与虚构效应量比例 | 仅 19% 满足 PICO；301 个因素中仅 2 项完全复现（0.66%）；44% 效应量查无实据 | 全库元科学复查 | 瓦解宏观循证知识库的经验[[Reliability\|可靠性]]宣称，揭示底层数据严重失真 |
+> | [[Argument_Wadhwa_2024_RER\|Wadhwa et al. (2024)]] | 12 个教育证据清理机构（Clearinghouses）的 1,359 个评级项目 | 跨机构证据评级对比与元评估 | 单一机构评级占比与多重评级结论一致率 | 83.2% 项目仅由单一机构评级；多重评级项目一致率仅 30% | 跨机构横截面比较 | 揭示“循证”标签缺乏跨机构一致的[[Construct Validity\|构念效度]]与独立复核 |
 > | [[Argument_Pampaka_2016_IJRME\|Pampaka et al. (2016)]] | 英美大规模政府资助的教育 RCT 项目池 | 政策评估审计与系统综述 | 统计显著有效项目比例 | 高达 90% 的干预试验呈现统计零效应或未达预设收益门槛 | 跨项目政策评估池分析 | 诊断大规模干预有效性缺失，动摇强循证政策处方的经验前提 |
-> | [[Argument_Brady_2023_EPR\|Brady et al. (2023)]] | 五大教育心理学顶级期刊 2020 年全部实证文章 | 文本内容分析与方法规范审查 | 非干预研究擅自给出因果实践建议（RFP）的比例 | 66% 的非干预观察性研究越界提出因果性行动处方 | 期刊全量文献内容分析 | 揭示观察性非实验研究对因果实践处方的系统性推论越界 |
+> | [[Argument_Brady_2023_EPR\|Brady et al. (2023)]] | 五大教育心理学顶级期刊 2020 年全部实证文章 | 文本[[Content Analysis\|内容分析]]与方法规范审查 | 非干预研究擅自给出因果实践建议（RFP）的比例 | 66% 的非干预观察性研究越界提出因果性行动处方 | 期刊全量[[Document\|文献]]内容分析 | 揭示观察性非实验研究对因果实践处方的系统性推论越界 |
 
 > [!contrast-table] [[Evidence-Based Education\|EBE]] 方法偏好 vs 方法多元论（[[Argument_Cowen_2019_ERE\|Cowen, 2019]]）
 > | 比较维度 | 循证教育优先方法（EBE 强[[Paradigm\|范式]]） | 方法多元论倡导的方法（多元范式） |
@@ -340,7 +356,7 @@ updated: 2026-12-07
 > |:-----|:-----|:-----|
 > | [[Evidence-Based Education]] | 概念 | 本条目的核心批判对象与反思论题。 |
 > | [[Epistemology]] | 概念 | 审视循证教育认识论预设与价值目的遮蔽的哲学基石。 |
-> | [[Positivism]] | 概念 | 循证教育强范式所依赖的自然科学主义与量化决定论思想根源。 |
+> | [[Positivism]] | 概念 | 循证教育强范式所依赖的自然[[Scientism\|科学主义]]与量化[[Determinism\|决定论]]思想根源。 |
 > | [[Professional Judgment]] | 概念 | 抵御机械清单治理、捍卫教师微观教学决策自主的核心专业能力。 |
 > | [[Instrumental Rationality]] | 概念 | 循证教育以“什么有效”技术替代民主审议所体现的理性形态。 |
 > | [[Implementation Fidelity]] | 概念 | 循证干预自上而下推广时所要求的机械执行标准及其情境阻抗。 |
@@ -348,7 +364,7 @@ updated: 2026-12-07
 > | [[Critical Realism]] | 理论 | 区分经验、实际与深层机制，揭示循证教育施为者悖论的元理论。 |
 > | [[Critical Theory]] | 理论 | 解构知识治理中的权力不对称与基于政策证据制造的批判传统。 |
 > | [[Randomised Controlled Trials]] | 方法 | 循证等级制奉为黄金标准、在教育复杂生态中面临外部效度局限的实验方法。 |
-> | [[Meta-analysis]] | 方法 | 循证知识库汇聚证据所依赖但面临异质性清洗与统计伪像的综合工具。 |
+> | [[Meta-analysis]] | 方法 | 循证知识库汇聚证据所依赖但面临[[Heterogeneity\|异质性]]清洗与统计伪像的综合工具。 |
 > | [[Case Study]] | 方法 | 教师检验宏观统计假说、维护微观情境真实性的实践探究进路。 |
 
 ---
@@ -366,7 +382,7 @@ updated: 2026-12-07
 > - [[Argument_Pampaka_2016_IJRME|Pampaka et al. (2016)]] — 诊断英美大规模 RCT 投资与普遍零效应之间的经验矛盾。
 > - [[Argument_Zhao_2017_JEC|Zhao (2017)]] — 阐明 EBE 忽视临床副作用监测与挤压多元教育价值的盲区。
 > - [[Argument_Bainbridge_2022_ROE|Bainbridge et al. (2022)]] — 以英国议会为案例揭示决策者通过道德侧步系统性规避不利证据的政治机制。
-> - [[Argument_Lilley_2022_TeacherExpertise|Lilley (2022)]] — 结合维州公立教育四十年从教经验，揭示狭义循证话语如何借由 HITS、VTLM 与 NAPLAN 取消同行示范课并贬抑教师专长，并梳理工会与草根反制路径（pp. 43–57）。
+> - [[Argument_Lilley_2022_TeacherExpertise|Lilley (2022)]] — 结合维州公立教育四十年从教经验，揭示狭义循证话语如何借由 [[Victorian HITS and Literacy Toolkit|HITS]]、VTLM 与 [[NAPLAN]] 取消同行示范课并贬抑教师专长，并梳理工会与草根反制路径（pp. 43–57）。
 > - [[Argument_Terhart_2011_JCS|Terhart (2011)]] — 识别超级元分析在稳定性与变异性之间的双重困境。
 > - [[Argument_Berk_2011_EvalRev|Berk (2011)]] — 从资深学术期刊编辑视角揭示鉴别真证据与垃圾科学的制度困境。
 > - [[Argument_Nordahl_2015_Paideia|Nordahl (2015)]] — 剖析证据在学校微观落地中遭遇的情境调适与新公共管理误区。
@@ -376,6 +392,6 @@ updated: 2026-12-07
 > - [[Argument_ONeill_2012_NZJES|O'Neill (2012)]] — 剖析政策行动者断章取义使用效应量榜单造成的实质谬误。
 > - [[Argument_McKnight_2020_Discourse|McKnight and Whitburn (2020)]] — 批判可视化学习中贬低教师专业自主的性别与能力主义隐喻。
 > - [[Argument_Peterson_2016_IJRME|Peterson (2016)]] — 提出以机制实验与专业改进网络为核心的“什么有效 2.0”改良方案。
-> - [[Argument_Zapp_2022_Springer|Zapp (2022)]] — 将 EBE 置于全球知识治理兴起与政策科学化的宏观脉络中进行定位。
+> - [[Argument_Zapp_2022_Springer|Zapp (2022)]] — 将 EBE 置于全球知识治理兴起与[[Policy Science in Comparative Education|政策科学]]化的宏观脉络中进行定位。
 > - [[Argument_Qvortrup_2019_NordSTEP|Qvortrup (2019)]] — 提出元分析作为观察透镜的认识论反思。
 > - [[Argument_Kalmendal_2025_PsyArXiv|Kalmendal et al. (2025)]] — 开展教育学史上首个对《可见的学习》全库元科学审计，揭示宏观循证知识库底层仅 0.66% 数据可复现、44% 查无实据，为解构 EBE 的经验基础提供了实证定性。

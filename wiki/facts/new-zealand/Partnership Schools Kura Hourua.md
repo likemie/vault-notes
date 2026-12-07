@@ -12,9 +12,9 @@ subtype: policy
 region: new-zealand
 fact_region: "new-zealand"
 fact_kind: "policy"
-fact_related_count: 19
-fact_related_level: 1
-fact_related_stars: "⭐"
+fact_related_count: 20
+fact_related_level: 2
+fact_related_stars: "⭐⭐"
 fact_related_color: "#dbeafe"
 tags:
   - charter-schools
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Educational Management Organisation]]"
   - "[[Mentorship]]"
   - "[[Neoliberalism]]"
+  - "[[Deprofessionalisation]]"
   - "[[Quasi-market]]"
   - "[[Policy Entrepreneur]]"
   - "[[Exogenous Privatisation]]"
@@ -53,7 +54,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-04
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---
@@ -119,12 +120,12 @@ updated: 2026-11-19
 > > 批判学者奥尼尔（[[John O'Neill]]）等指出，PSKH 代表了[[Neoliberalism|新自由主义]]对公立教育核心制度屏障的极端拆解。
 > >
 > > - **问责赤字批评** PSKH 享受了全额国家公帑资助，但却被豁免了公立学校最核心的公共问责底线——既不要求聘用受过国家资质审查的合格教师，也不强制遵循国家课程大纲，使得弱势族群学生的教育质量完全维系于外部赞助者的个人良知与脆弱的商业合同条款。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, pp. 20, 29)]]
-> > - **E Tipu E Rea 黑箱专款争议** 2016 年政府未经公开招标程序，直接将 50 万美元专属扶持资金独家授予新注册的慈善机构 E Tipu E Rea，实质体现了官僚精英、保守派政客与游说集团之间极其紧密的私有化政策闭环同盟。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, p. 12)]]
+> > - **E Tipu E Rea 黑箱专款争议** 2016 年政府未经公开招标程序，直接将 50 万美元专属扶持资金独家授予新注册的慈善机构 E Tipu E Rea，实质体现了官僚精英、保守派政客与游说集团之间极其紧密的私有化政策同盟。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, p. 12)]]
 >
 > > [!axis] 族群劣势修辞与新自由主义去规制化合谋
 > > 政策倡导者巧妙利用毛利与太平洋岛民学生长期存在的学业差距作为修辞武器，建构公立教育“系统性溃败”的危机叙事。
 > >
-> > - **[[Discourse|话语]]工具化解构** 批判社会学家揭示，右翼政客与商业智库表面上以“赋予弱势原住民自主选择权”为道德包装，实质上是借用族群平权话语打破新西兰教师工会（NZEI 与 PPTA）的集体谈判壁垒，推行彻底的劳动雇佣灵活性与去专业化，为跨国[[Educational Management Organisation|教育管理组织]]（EMO）与私立资本开辟不受监管的[[Quasi-market|教育准市场]]。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, pp. 29–30)]]
+> > - **[[Discourse|话语]]工具化解构** 批判社会学家揭示，右翼政客与商业智库表面上以“赋予弱势原住民自主选择权”为道德包装，实质上是借用族群平权话语打破新西兰教师工会（NZEI 与 PPTA）的集体谈判壁垒，推行彻底的劳动雇佣灵活性与[[Deprofessionalisation|去专业化]]，为跨国[[Educational Management Organisation|教育管理组织]]（EMO）与私立资本开辟不受监管的[[Quasi-market|教育准市场]]。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, pp. 29–30)]]
 
 ---
 

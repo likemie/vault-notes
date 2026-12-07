@@ -9,10 +9,10 @@ title: "Argument_Wrigley_2018_BERJ"
 argument_key: "Argument_Wrigley_2018_BERJ"
 argument_display_title: "The power of 'evidence': Reliable science or a set of blunt tools? British Educational Research Journal, 44(3), 359–376"
 argument_kind: "journal-article"
-argument_related_count: 49
-argument_related_level: 4
-argument_related_stars: "💎⭐"
-argument_related_color: "#dbeafe"
+argument_related_count: 52
+argument_related_level: 5
+argument_related_stars: "💎⭐⭐"
+argument_related_color: "#fecdd3"
 journal: British Educational Research Journal
 citation: "Wrigley, T. (2018). The power of 'evidence': Reliable science or a set of blunt tools? British Educational Research Journal, 44(3), 359–376. https://doi.org/10.1002/berj.3338"
 tags:
@@ -28,10 +28,12 @@ tags:
   - paradigm/critical
   - region/uk
 related_concepts:
+  - "[[Evidence-Based Teaching]]"
   - "[[Epistemology]]"
   - "[[Visible Learning]]"
   - "[[Evidence-Based Education]]"
   - "[[Neoliberalism]]"
+  - "[[Deprofessionalisation]]"
   - "[[Empiricism]]"
   - "[[Value Neutrality]]"
   - "[[Ontology]]"
@@ -79,6 +81,7 @@ related_facts:
   - "[[Education Endowment Foundation]]"
   - "[[EEF Teaching and Learning Toolkit]]"
   - "[[ResearchED]]"
+  - "[[German Translation of Visible Learning]]"
 related_arguments:
   - "[[Argument_Simpson_2017_JEdPolicy]]"
   - "[[Argument_Biesta_2010_SPE]]"
@@ -88,7 +91,7 @@ part_of: ""
 related_instruments: []
 status: draft
 created: 2026-05-01
-updated: 2026-11-19
+updated: 2026-12-07
 year: 2018
 doi: 10.1002/berj.3338
 citation_aliases:
@@ -96,16 +99,16 @@ citation_aliases:
   - "Wrigley (2018)"
 ---
 > [!question] Question
-> 本文聚焦于循证教学中将“证据”窄化为统计平均值时，所产生的多重方法论与 [[Epistemology\|认识论]]（Epistemology）危机：
+> 当[[Evidence-Based Teaching|循证教学]]将“证据”窄化为统计平均值时，会产生多重方法论与 [[Epistemology\|认识论]]（Epistemology）危机：
 > 1. 当教育研究中的证据被窄化为 [[Randomised Controlled Trials\|随机对照试验]]（Randomised Controlled Trials, RCT）与 [[Effect Size\|效应量]]（Effect Size）的统计均值时，在**技术、哲学与意识形态**三个层面会产生哪些局限性与消极后果？
 > 2. 从单一实验的第一级（Level 1）到 [[Meta-analysis\|元分析]]（Meta-analysis）的第二级（Level 2）、再到 [[Meta-meta-analysis\|元-元分析]]（Meta-meta-analysis）的第三级（Level 3，如 [[John Hattie\|约翰·哈蒂]]（John Hattie）的《[[Visible Learning\|可见的学习]]》（Visible Learning，VL）与 英国[[Education Endowment Foundation\|教育捐赠基金会]]（Education Endowment Foundation, EEF）的《[[EEF Teaching and Learning Toolkit\|教学与学习工具包]]（Teaching and Learning Toolkit）》）的逐级递进中，统计数据是如何层层复合、放大失真的？
-> 3. [[Evidence-Based Education\|证据本位教育]]（Evidence-Based Education, EBE）的统计修辞如何与[[Neoliberalism|新自由主义]]政策框架合谋，进而导致一线教师的去专业化？
+> 3. [[Evidence-Based Education\|证据本位教育]]（Evidence-Based Education, EBE）的统计修辞如何与[[Neoliberalism|新自由主义]]政策框架合谋，进而导致一线教师的[[Deprofessionalisation|去专业化]]？
 
 > [!claim] 核心主张
 > 教育中的“证据本位”运动在技术上通过统计聚合层层剥离情境，哲学上基于休谟粗糙的[[Empiricism\|经验论]]抹杀因果机制与人类能动性（Agency），其本质是新自由主义审计文化的体现，旨在用 [[Value Neutrality\|价值中立]]（VALUE Neutrality）的科学修辞将教育的价值与政治问题转化为纯粹的效率传递技术。
 
 > [!concept-lens] 阅读透镜
-> - **对象** 证据本位教学（Evidence-Based Teaching）的方法论内核，尤其是作为其金标准的 [[Randomised Controlled Trials\|RCT]]、[[Meta-analysis\|元分析]]以及 [[Meta-meta-analysis\|元-元分析]]。
+> - **对象** 证据本位教学（Evidence-Based Teaching）的方法论核心，尤其是作为其金标准的 [[Randomised Controlled Trials\|RCT]]、[[Meta-analysis\|元分析]]以及 [[Meta-meta-analysis\|元-元分析]]。
 > - **张力** 统计平均值追求的“客观、普适、去情境”的量化规则性，与教育实践作为“开放系统”固有的递归性、符号意义交互性以及人类意志主体性之间的根本张力。
 > - **贡献** 借助 [[Critical Realism\|批判实在论]]（Critical Realism）的分层 [[Ontology\|本体论]]（Ontology），解构了 EBE 统计聚合的三级失真机制；剖析了“新起点（Fresh Start）”等关键项目，揭示了政治压力下的“糟糕 [[Random Assignment\|随机分配]]”幻象；提出了以“[[Realist Evaluation\|实在论综合]]（Realist Synthesis）”与“方法论[[Pluralism|多元主义]]”作为重建教师专业反思能力的替代方案。
 
@@ -114,12 +117,12 @@ citation_aliases:
 > [!framework-table] 理论工具箱
 > | 理论工具 | 解释功能 |
 > |----------|----------|
-> | **[[Critical Realism\|批判实在论]]**<br>[[Roy Bhaskar\|Bhaskar (1978)]]<br>Sayer (2000) | 区分“深层实在（Real，指因果机制与结构）”、“实际发生（Actual，指事件与结果）”与“经验现象（Empirical，指观察到的规则性）”的三层[[Ontology\|本体论]]结构。说明教育作为开放系统，因果力量取决于事物的本质与环境交互，而不是休谟式经验重复。 |
-> | **[[Realist Evaluation\|实在论评估（Realist Evaluation）]]**<br>[[Ray Pawson\|Pawson (2006)]] | 认为社会与教育项目不是机械的物理因果，而是通过“受试者对资源的推理（Reasoning）”发挥作用。批评单纯计算平均[[Effect Size\|效应量]]的盲目经验主义，主张通过探究“背景-机制-结果（Context-Mechanism-Outcome, CMO）”配置的实在论综合。 |
+> | **[[Critical Realism\|批判实在论]]**<br>[[Roy Bhaskar\|Bhaskar (1978)]]<br>Sayer (2000) | 区分“深层实在（Real，指因果机制与结构）”、“实际发生（Actual，指事件与结果）”与“经验现象（Empirical，指观察到的规则性）”的三层[[Ontology\|本体论]]结构。说明教育作为开放系统，因果力量取决于事物的本质与环境交互，区别于休谟式经验重复。 |
+> | **[[Realist Evaluation\|实在论评估（Realist Evaluation）]]**<br>[[Ray Pawson\|Pawson (2006)]] | 认为社会与教育项目通过“受试者对资源的推理（Reasoning）”发挥作用，区别于机械的物理因果。批评单纯计算平均[[Effect Size\|效应量]]的盲目经验主义，主张通过探究“背景-机制-结果（Context-Mechanism-Outcome, CMO）”配置的实在论综合。 |
 > | **新自由主义审计文化**<br>[[Stephen Ball\|Ball (2013)]]<br>Power (1997) | 剖析“审计社会”与“以数字治理”机制。揭示 EBE 如何将复杂的教育 [[Bildung\|陶冶（Bildung）]]转化为可测量、可审计的效率指标，服务于政府对“人力资源交付”的技术化控制。 |
 
 > [!warrant]- 理论如何支撑论证
-> 批判实在论和实在论评估理论为解构 [[Evidence-Based Education\|EBE]] 提供了强大的 [[Epistemology\|认识论]]武器。通过这套理论，作者能指出教育是一个符号与递归（semiotic and recursive）的开放系统，人类意志和信念在其中具有因果效应（例如[[Aristotle\|亚里士多德]]（Aristotle）所说的“目的因”）。这打破了 [[Randomised Controlled Trials\|RCT]] 将教师和学生意志视为“干扰噪声”的实验室神话，论证了为什么去情境化的统计均值无法反映真实的因果机制。
+> 批判实在论和实在论评估理论为解构 [[Evidence-Based Education\|EBE]] 提供了强大的 [[Epistemology\|认识论]]武器。借助这套理论，Wrigley（2018）指出教育是一个符号与递归（semiotic and recursive）的开放系统，人类意志和信念在其中具有因果效应（例如[[Aristotle\|亚里士多德]]（Aristotle）所说的“目的因”）。这打破了 [[Randomised Controlled Trials\|RCT]] 将教师和学生意志视为“干扰噪声”的实验室神话，论证了为什么去情境化的统计均值无法反映真实的因果机制。
 
 ---
 
@@ -173,7 +176,7 @@ citation_aliases:
 >    - **数据包装**[[Education Endowment Foundation\|EEF]] 行政摘要宣称该项目（针对初中一年级阅读困难学生的合成拼读干预）带来了 $+0.24$ 标准差（SD）的效应量，等同于“3 个月的额外进步”。
 >    - **随机分配失败的幻象** 深读技术报告会发现，由于[[School Autonomy|学校自主]]分配，干预组的[[Pre-test and Post-test\|前测]]成绩远低于对照组的前测成绩。干预组的后测均值甚至仅略高于对照组的前测均值。
 > - **匹配子集拆解** 当研究者从中筛选出前测成绩完全相同的低分学生子集时，干预组和对照组 the 平均进步幅度和后测成绩**几乎完全相同**。所谓的“3 个月额外进步”纯粹是糟糕的随机分配带来的数据偏误幻象。
->    - **黑箱操作与机制缺失** 研究完全没有诊断**为什么**这些学生会出现阅读困难（[[Critical Realism\|批判实在论]]所要求揭示的深层“因果机制”），而是将其塞入数据黑箱。
+>    - **黑箱操作与机制缺失** 研究将阅读困难的成因置于数据黑箱之中，未能诊断**为什么**这些学生会出现阅读困难（[[Critical Realism\|批判实在论]]所要求揭示的深层“因果机制”）。
 > 3. **施为者悖论** 报告指出“参与 [[School Leadership\|学校领导]]在随机分配前已非常热情”，“合成拼读的成功离不开教师的热情、赞美与动态节奏”。这意味着干预的效果很大程度上依赖情感与意志，而 RCT 却必须将“人类意志”视为需要控制的“污染源”。
 > 
 > > [!contrast-table]- “新起点”宣称与现实的对比
@@ -192,7 +195,7 @@ citation_aliases:
 ### 论证步骤二：元分析与第二级（Level 2）异质性混淆
 
 > [!claim] [[Meta-analysis\|元分析]]通过技术标准强行聚合异质研究，造成“苹果与橘子”的混淆
-> 元分析不以理论构建为标准，而是根据有无对照组、有无标准化测试等纯技术指标筛选文献。这种去情境化的数据叠加，将本质不同的教学实践混为一谈，计算出的平均效应量毫无意义，这构成了[[Critique of Meta-analysis\|元分析批判]]的关键论点。
+> 元分析根据有无对照组、有无标准化测试等纯技术指标筛选文献，缺乏理论构建标准。这种去情境化的数据叠加，将本质不同的教学实践混为一谈，计算出的平均效应量毫无意义，这构成了[[Critique of Meta-analysis\|元分析批判]]的关键论点。
 
 > [!critique-method] 统计炼金术与 [[Heterogeneity\|异质性]]抹除
 > 1. **苹果与橘子的炼金术**Feinstein (1995) 曾痛陈元分析是“21世纪的统计炼金术”，它将患者病情严重程度等关键 [[Variable\|变量]]剥离，把截然相反的实证结果强行合流，“将重要的不一致性埋入统计泥浆中”。
@@ -218,7 +221,7 @@ citation_aliases:
 >    - **铰链点（0.40）逻辑漏洞** 无视干预时长（短期强化干预的效应量系统性高于长期项目）、学生年龄（平均效应量随学生年龄增长而呈非线性递减）以及计算基准（混用对照组比较法与前-后测比较法）。
 > 2. **EEF《教学与学习工具包》的三大系统偏差([[Argument_Simpson_2017_JEdPolicy\|Simpson, 2017]])**
 >    - **对照组设计（Comparison groups）** 控制组如果处于“零干预”状态，测出的效应量会被系统性放大。
->    - **范围限制（[[Floor and Ceiling Effects\|range restriction]]）** 如果研究对象局限于窄化人群（如11岁阅读障碍男孩），由于其标准差（分母）急剧缩小，计算出的效应量会急剧膨胀，这并非项目本身效果更好。
+>    - **范围限制（[[Floor and Ceiling Effects\|range restriction]]）** 如果研究对象局限于窄化人群（如11岁阅读障碍男孩），由于其标准差（分母）急剧缩小，计算出的效应量会急剧膨胀，这种统计膨胀源于样本标准差缩小，不代表项目本身效果更好。
 >    - **测量设计（Measure design）** 开发者自行设计的、与干预内容高度契合的测试（如特定代数测验），其测得的效应量远大于第三方标准测试。
 
 > [!case] TA 类目：结构不当与误导性决策
@@ -254,7 +257,7 @@ citation_aliases:
 > 真正的教育改善不能依赖单调的均值表，而必须承认教育是包含多层分层（治理-学校文化-课堂-个体）的开放系统，通过多元方法探究复杂的因果机制与 [[Emergence\|涌现]]结果。
 
 > [!pathways] 走向“实在论综合”与多元改进路径
-> - **实在论综合（Realist Synthesis）** Pawson (2006) 提倡的替代路径不寻求单一均值，而是深入理解每次干预的“受试者（subjects）”特征、原始研究者的因果理论、测量充分性以及过程中的结构性障碍，探求因果机制如何在不同背景下产生不同的结果。
+> - **实在论综合（Realist Synthesis）** Pawson (2006) 提倡的替代路径放弃寻求单一均值，转而深入理解每次干预的“受试者（subjects）”特征、原始研究者的因果理论、测量充分性以及过程中的结构性障碍，探求因果机制如何在不同背景下产生不同的结果。
 > - **网络化改进共同体（Networked Improvement Communities, NICs）** Lingenfelter (2016) 介绍的 Bryk et al. (2015) 的实践，强调研究者与教师组成共同体，在复杂的具体学校情境中协同开发和改进结构，而非机械套用“证据包”。
 > - **方法论多元光谱** 因果机制的探索需要引入 [[Qualitative Observation\|质性观察]]、历史研究、[[Discourse Analysis\|话语分析]]、立法质询、[[Action Research\|行动研究]]与解放性研究。
 
@@ -292,15 +295,15 @@ citation_aliases:
 > The result of a meta-analysis should never be an average; it should be a graph. ([[Gene Glass\|吉恩·格拉斯]])
 
 > [!citation-card] 《VL》对 陶冶 的遮蔽
-> 让学习可见的尝试，使人们对教育作为 陶冶（[[Bildung]]）和教育学的旧有理解（这两个词都带有人的塑造的含义）变得暗淡无光。
+> [[German Translation of Visible Learning|让学习可见]]的尝试，使人们对教育作为 陶冶（[[Bildung]]）和教育学的旧有理解（这两个词都带有人的塑造的含义）变得暗淡无光。
 >
 > The attempt to make learning visible eclipses older understandings of education as Bildung and pedagogy (both words carrying the sense of human formation).
 
 ---
 
 > [!warning] 自述局限
-> 1. **数字与量化方法本身并不是问题** 作者明确指出，数字和测量本身是有用的（如同测量全球变暖的指标一样），问题在于将统计研究的角色无限泛化，并在缺乏反思的情况下追求表面上的“科学规律性”修辞。
-> 2. **[[Realist Evaluation\|实在论综合]]的操作复杂性** 作者承认，替代方案“实在论综合”在实操上比单纯看 [[Effect Size\|效应量]]排行榜要复杂得多，无法提供像 [[Education Endowment Foundation\|EEF]]《[[EEF Teaching and Learning Toolkit\|教学与学习工具包]]》仪表盘那样供政策制定者或校长一瞥即得的瞬间决策工具。
+> 1. **数字与量化方法本身的局限边界** Wrigley 明确指出，数字和测量本身是有用的（如同测量全球变暖的指标一样），问题在于将统计研究的角色无限泛化，并在缺乏反思的情况下追求表面上的“科学规律性”修辞。
+> 2. **[[Realist Evaluation\|实在论综合]]的操作复杂性** Wrigley 承认，替代方案“实在论综合”在实操上比单纯看 [[Effect Size\|效应量]]排行榜要复杂得多，无法提供像 [[Education Endowment Foundation\|EEF]]《[[EEF Teaching and Learning Toolkit\|教学与学习工具包]]》仪表盘那样供政策制定者或校长一瞥即得的瞬间决策工具。
 
 ---
 

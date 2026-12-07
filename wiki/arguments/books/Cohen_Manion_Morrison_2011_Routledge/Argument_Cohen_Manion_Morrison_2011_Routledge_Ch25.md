@@ -12,7 +12,7 @@ title: "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch25"
 argument_key: "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch25"
 argument_display_title: "Research Methods in Education · Ch25"
 argument_kind: "book-chapter"
-argument_related_count: 33
+argument_related_count: 34
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#fef3c7"
@@ -43,6 +43,7 @@ related_concepts:
   - "[[Cognitive Complexity Index]]"
   - "[[Research Question]]"
   - "[[Necessary and Sufficient Conditions]]"
+  - "[[Deprofessionalisation]]"
   - "[[Problem Solving]]"
   - "[[Self-Efficacy]]"
   - "[[Nature of Science]]"
@@ -74,7 +75,7 @@ related_facts:
   - "[[Dimensions]]"
 status: draft
 created: 2026-07-28
-updated: 2026-11-11
+updated: 2026-12-07
 ---
 ---
 
@@ -83,7 +84,7 @@ updated: 2026-11-11
 
 ## 章节内容
 
-本章由 Richard Bell 撰写，介绍 [[George Kelly]] 的 [[Personal Construct Theory|个人建构理论]]及其核心[[Research Tool|研究工具]]，[[Repertory Grid Technique|角色建构库测验]]（repertory grid，又译方格法、方法格）。该技术通过引发个体用于理解世界的维度，即 [[Personal Constructs|个人建构]]（personal [[Construct|constructs]]），同时收集质性数据（构念标签）和量化数据（网格评分），在个体化测量与跨个体比较之间寻求平衡。
+Richard Bell 在第25章介绍 [[George Kelly]] 的 [[Personal Construct Theory|个人建构理论]]及其核心[[Research Tool|研究工具]]，[[Repertory Grid Technique|角色建构库测验]]（repertory grid，又译方格法、方法格）。该技术通过引发个体用于理解世界的维度，即 [[Personal Constructs|个人建构]]（personal [[Construct|constructs]]），同时收集质性数据（构念标签）和量化数据（网格评分），在个体化测量与跨个体比较之间寻求平衡。
 
 > [!question] 核心问题
 >
@@ -110,7 +111,7 @@ updated: 2026-11-11
 > 2. **引发构念** 用三元比较法：每次取三个元素，请受访者说明其中两个在哪个重要方面相似、而不同于第三个，由此得到一个双极构念。反复进行，本例引出八个构念：安静—吵闹、善交际—冷漠、开放—保守、有创意—按既定计划、独立—依赖、倾听—不倾听、拒绝想法—接受、严格—宽松（p. 7）
 > 3. **逐格评分** 把六个元素放列、八个构念放行，在 1–5 量尺上打分：1 靠近左极品质、5 靠近右极品质。示意：觉得"好教师"很善交际，就在"善交际—冷漠"一行给 1；觉得"无效教师"很冷漠，就给 5。由此得到 6×8 共 48 个量化数据，外加构念标签这一质性数据（p. 6）
 > 4. **对齐后分析** 分析前先统一构念朝向（反转未对齐的构念，否则相关矩阵会出错）；随后按[[Research Question\|研究问题]]选择分析方式：比较元素或构念的关系用构念间相关（[[Cognitive Complexity Index\|认知复杂性指数]]）；看整体结构用主成分分析（元素与构念同绘一图）；找相似分组用聚类或聚焦法；看自我关系用"现在的我"—"理想自我"的自认同图（pp. 10–11）
-> 5. **回到标签解读** 量化结果必须回到构念标签才能说明"意味着什么"。本例主成分显示除"冷漠—善交际"外所有构念同向，意味着在这位教师眼中，冷漠而非善交际反而是更正面的教师品质（p. 10）
+> 5. **回到标签解读** 量化结果必须回到构念标签才能说明"意味着什么"。本例主成分显示除"冷漠—善交际"外所有构念同向，意味着在这位教师眼中，冷漠比善交际更接近正面的教师品质（p. 10）
 
 > [!example] 网格骨架：元素为列、构念为行，每格填 1–5
 > | 构念（行） | 好教师 | 我想成为的教师 | 我学到很多的教师 | 现在的我作为教师 | 无效教师 | 我没学到什么的教师 |
@@ -129,7 +130,7 @@ updated: 2026-11-11
 ---
 
 > [!info] 从临床经验到形式化理论
-> [[George Kelly]] 在两卷本著作《个人建构心理学》（*The Psychology of Personal Constructs*, 1955）中提出了一个完整且形式化的人格理论。其出发点来自临床经验：个体并非被动接收刺激，而是主动理解世界并扩展体验。Kelly 的核心关注点是三重递进的：个体如何感知环境，如何以既有的心智结构诠释所感知的内容，并因此如何对其做出行为。这一观察导向理论的基石判断，即不存在客观、绝对的真实，事件只有相对于个体的建构方式才有意义。[[Personal Constructs\|个人建构]]正是个体用于概念化日常世界各个方面的维度（pp. 4–5）。
+> [[George Kelly]] 在两卷本著作《个人建构心理学》（*The Psychology of Personal Constructs*, 1955）中提出了一个完整且形式化的人格理论。其出发点来自临床经验：个体主动理解世界并扩展体验，超越了被动接收刺激的假设。Kelly 的核心关注点是三重递进的：个体如何感知环境，如何以既有的心智结构诠释所感知的内容，并因此如何对其做出行为。这一观察导向理论的基石判断，即不存在客观、绝对的真实，事件只有相对于个体的建构方式才有意义。[[Personal Constructs\|个人建构]]正是个体用于概念化日常世界各个方面的维度（pp. 4–5）。
 >
 > 该理论将人视为主动寻求预测和控制事件的科学家。个人建构用于预测事件和预演情境，有时组织为包含从属和上属关系的群体。对人类行为的终极解释在于审视人的事业、提出的问题、发起的探究路线以及采用的策略（Kelly, 1969）。教育在这一框架中是必然实验性的，终极目标是个人实现和潜能最大化，利用每个人质疑和探索的需求。
 >
@@ -147,7 +148,7 @@ updated: 2026-11-11
 > - **事件（events）** 被建构或理解的对象。用法极为宽泛：既指参加派对、教学这类真正事件，也指理想自我、我崇拜的教师等心理对象。在 repertory grid 技术中，这些对象统称为元素
 
 > [!def] Repertory Grid 的本质定义
-> Repertory grid 本质上是元素与构念之间关系的表征。它提供的信息可用于理解一个人的心理过程如何被其预期事件的方式所引导。理论提供了理解网格中发生了什么的概念工具，但这并非使用网格的[[Necessary and Sufficient Conditions\|必要条件]]（pp. 5, 18）。
+> Repertory grid 本质上是元素与构念之间关系的表征。它提供的信息可用于理解一个人的心理过程如何被其预期事件的方式所引导。理论提供了理解网格中发生了什么的概念工具，但使用网格本身并不以掌握该理论为[[Necessary and Sufficient Conditions\|必要条件]]（pp. 5, 18）。
 
 > [!example] 图25.1　简易网格布局
 > ![](https://img.mylikemie.icu/books/Cohen_Manion_Morrison_2011_Routledge/figures/Figure_25-1_Simple_Grid_Layout.jpg)
@@ -223,7 +224,7 @@ Fransella（2003, pp. 455–457）提供了该理论所有组成部分的简明�
 > - **提供构念（红方，共同性推论）** 若一人采用与另一人类似的建构方式，其心理过程也类似。存在多个个体共享的构念。Fransella et al.（2004, p. 48）明确承认：若需要组数据，就必须在组情境中提供构念
 
 > [!info] 调和路径与实证检验
-> 这一争论并非非此即彼，而且答案至今仍不完全清楚，又被新近发现的价值负载角色头衔对引发构念的影响进一步遮蔽：
+> 这一争论很难简单归结为非此即彼，而且答案至今仍不完全清楚，又被新近发现的价值负载角色头衔对引发构念的影响进一步遮蔽：
 > - Bannister and Mair（1968）支持在已有明确假设和涉及组比较的实验中使用提供构念
 > - 将引发构念与提供构念并用于同一研究，可以作为检验提供构念有意义性的手段，引发构念与提供构念之间的低相关性暗示研究者提供的构念可能缺乏相关性
 > - Bell（2000）展示了通过逐一检查每个提供构念的元素评分单维性来检验共同性推论是否成立：如果所有受访者对某一提供构念的元素评分都形成单一维度，则该构念确实被共享（p. 7）
@@ -233,7 +234,7 @@ Fransella（2003, pp. 455–457）提供了该理论所有组成部分的简明�
 > [!info] 从原始分类到评分形式的演变
 > 原始技术允许参与者将任意数量的元素归类到相似极或对比极，这会产生非常偏斜（lopsided）的构念。早期研究将其视为问题，因为构念之间的关联测量可能受影响（Bannister & Mair, 1968, p. 59），由此提出了各种强制平衡分配的克服策略。但这些策略自身也有问题——它们强迫参与者以固定方式分配元素，其偏离 Kelly 个体化焦点的程度与提供构念相当（p. 8）。
 
-> [!claim] Bell（2004a）的关键发现：偏斜性不是方法缺陷
+> [!claim] Bell（2004a）的关键发现：偏斜性与层级关系相关
 > 偏斜性与组织推论所暗示的上属-从属关系系统性地相关。不应强制要求平衡分配，那恰恰偏离了个体化焦点（p. 8）。
 
 评分形式（rating form）是目前最广泛使用的分配方式：受试者在多点评分量尺上对每个元素评分，一端（如7）对齐一个极点，另一端（如1）对齐另一极点。
@@ -460,7 +461,7 @@ Fransella（2003, pp. 455–457）提供了该理论所有组成部分的简明�
 > **研究设计** 在变革时期（changing times），使用 repertory grids 与访谈和[[Participant Observation\|参与观察]]相结合，引发校长对其角色和议程的建构。
 >
 > **核心发现**
-> - **两个关键构念** 管理活动（一个构念）确实增加了，但这并未导致校长的去专业化；校长的核心价值观植根于其教育价值观和对教育的看法（第二个构念）
+> - **两个关键构念** 管理活动（一个构念）确实增加了，但这并未导致校长的[[Deprofessionalisation|去专业化]]；校长的核心价值观植根于其教育价值观和对教育的看法（第二个构念）
 > - **构念层级** 小学主要校长的上属构念依次为以儿童为中心和管理，且以儿童为中心在上、管理在下。管理系统服务于以儿童为中心的价值观和愿景，而非取代之
 > - **引发的构念示例** 以儿童为中心的[[Problem Solving\|问题解决]]、政策实施、评估、其他机构参与、问题解决、文书工作（p. 12）
 >
@@ -567,7 +568,7 @@ Fransella（2003, pp. 455–457）提供了该理论所有组成部分的简明�
 > - 使用多维[[Scale in Higher Education\|尺度分析]]从自由分类的共现数据中识别聚类
 > - 七个聚类被识别，原始1531个术语归入这些类别
 >
-> > [!taxonomy] 七个聚类（按频率排列，原文列举前三个）
+> > [!taxonomy] 七个聚类（按频率排列，节选前三个）
 > >
 > > | 聚类 | 英文 | 说明 |
 > > |------|------|------|
@@ -598,7 +599,7 @@ Fransella（2003, pp. 455–457）提供了该理论所有组成部分的简明�
 > 关键评价模型（含程序要素的连接）为进一步从用户视角评估搜索引擎提供了研究框架（p. 15）。
 
 > [!note] 同章另一项阶梯法应用
-> 本章的阶梯法应用共两项。Voss et al.（2007）的阶梯法研究因聚焦学生期望的讲师品质，已归入教师与教学专业认知主题。
+> 第25章共收录两项阶梯法应用。Voss et al.（2007）的阶梯法研究因聚焦学生期望的讲师品质，已归入教师与教学专业认知主题。
 
 ---
 
@@ -629,7 +630,7 @@ Fransella（2003, pp. 455–457）提供了该理论所有组成部分的简明�
 > 即使图25.2中最简单的6元素×8构念网格也包含16个质性数据和48个量化数据，如此小的网格几乎不可能全面表征一个人对教学世界的复杂看法。在心理治疗领域，15元素×15构念的网格是常见规模，会产生225个量化数据，需要极长的收集时间。研究者必须在数据丰富性与操作性可行性之间做出判断（p. 17）。
 
 > [!warning] 困难五：理论与方法的持续张力
-> Repertory grid 的权威著作（Bannister & Mair, 1968; Fransella & Bannister, 1977; Jankowicz, 2003; Fransella et al., 2004）都从 [[Personal Construct Theory]] 的视角撰写，强调理论对技术使用的重要性。然而大多数 repertory grid 研究以纯粹方法论和无理论的方式使用网格，仅顺带提及 Kelly 作为起源者。理论可以用于理解网格中正在发生的事情，但并非使用网格的必要条件（p. 18）。
+> Repertory grid 的权威著作（Bannister & Mair, 1968; Fransella & Bannister, 1977; Jankowicz, 2003; Fransella et al., 2004）都从 [[Personal Construct Theory]] 的视角撰写，强调理论对技术使用的重要性。然而大多数 repertory grid 研究以纯粹方法论和无理论的方式使用网格，仅顺带提及 Kelly 作为起源者。理论可以用于理解网格中正在发生的事情，但使用网格本身并不以掌握该理论为必要条件（p. 18）。
 >
 > 真正的弊端是术语过多。例如，Bannister 将构念间平均相关命名为强度（intensity），这一术语常使外部研究者困惑，同样的统计量在其他领域有普遍理解的名称，但在个人建构[[Document|文献]]中被赋予了一个专属术语。
 
@@ -637,8 +638,8 @@ Fransella（2003, pp. 455–457）提供了该理论所有组成部分的简明�
 > - Butt（1995）指出了阶梯法在过程层面的问题
 > - van Rekom and Wierenga（2007）指出阶梯法产生的层级蕴含存在后续问题，阶梯法识别的上属-从属关系可能在逻辑上并不严格成立（p. 18）
 
-> [!note] 实践问题并非网格独有
-> Yorke（1978）识别的上述实践问题需要说明：它们并非网格方法所独有，也出现在其他数据收集方法中（p. 17）。
+> [!note] 实践问题的跨方法共性
+> Yorke（1978）识别的上述实践问题同样出现在其他数据收集方法中，不限于网格方法（p. 17）。
 
 ---
 
@@ -686,7 +687,7 @@ Fransella（2003, pp. 455–457）提供了该理论所有组成部分的简明�
 >
 > *Constructs have to be supplied in a group context if group data is required.*
 
-> [!citation-card] 偏斜性不是方法缺陷
+> [!citation-card] 偏斜性与上属-从属关系
 > Bell（2004a）展示了偏斜性与组织推论暗示的上属-从属关系相关联。不应强制要求平衡分配。（第25章，25.3节）
 >
 > *It has been shown that lopsidedness is associated with the super- and sub-ordinate relationships implied by Kelly's organizational corollary.*
@@ -697,7 +698,7 @@ Fransella（2003, pp. 455–457）提供了该理论所有组成部分的简明�
 > *A grid which is elicited wholly from the respondent is the most valid representation of that person's construing. However research often demands replications across subjects.*
 
 > [!citation-card] 理论与方法的张力，术语过多是真正的弊端
-> 理论可用于理解网格中正在发生的事情，但并非使用网格的[[Necessary and Sufficient Conditions\|必要条件]]。该领域作者的真正弊端往往在于术语过多，例如 Bannister 将构念间平均相关命名为强度（intensity）。（第25章，25.6节）
+> 理论可用于理解网格中正在发生的事情，但使用网格本身并不以掌握该理论为[[Necessary and Sufficient Conditions\|必要条件]]。该领域学者的真正弊端往往在于术语过多，例如 Bannister 将构念间平均相关命名为强度（intensity）。（第25章，25.6节）
 >
 > *The theory can be used to understand what is happening in the grid, but of course it is not essential to its use. The real drawback to the [[Personal Construct Theory]] background of writers in this area is often with the jargon employed.*
 

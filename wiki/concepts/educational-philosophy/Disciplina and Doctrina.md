@@ -8,7 +8,7 @@ aliases:
 summary: "西方教育思想史上关于知识组织和传授的一对经典二元范式：disciplina 侧重既有知识的灌训与规训，doctrina 侧重知识的动态生产与开放更新。在当代超国家治理与循证教育中，跨国测评排位赛与新泰勒主义清单监控作为强有力的远处规训机制（disciplina），将教学活动窄化为数据合规，严重压制了教育的人文关系建构与批判性审议（doctrina）。"
 type: concept
 domain: "educational-philosophy"
-related_count: 62
+related_count: 67
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -20,6 +20,7 @@ related_concepts:
   - "[[Evidence-Based Education]]"
   - "[[Neo-Taylorism]]"
   - "[[Alienation]]"
+  - "[[Student Attitude]]"
   - "[[Paradigm]]"
   - "[[Knowledge Production]]"
   - "[[Epochal Key Problems]]"
@@ -28,8 +29,11 @@ related_concepts:
   - "[[Reflexivity]]"
   - "[[Professional Judgment]]"
   - "[[Visible Learning]]"
+  - "[[Evidence-Based Teaching]]"
+  - "[[Teacher as Activator]]"
   - "[[Ontology]]"
   - "[[Neoliberalism]]"
+  - "[[Open Innovation]]"
   - "[[Competitiveness]]"
   - "[[Champ]]"
   - "[[Determinism]]"
@@ -60,6 +64,7 @@ related_theories:
 related_methods:
   - "[[Effect Size]]"
 related_persons:
+  - "[[Christian Wolff]]"
   - "[[Ewald Terhart]]"
   - "[[Karl Marx]]"
   - "[[Martin Carnoy]]"
@@ -88,7 +93,7 @@ related_instruments:
 confidence: high
 status: completed
 created: 2026-06-22
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---
@@ -101,13 +106,13 @@ updated: 2026-11-19
 > - **用途** 帮助研究者透视课程改革中的技能原子化退化现象，并诊断当代[[Evidence-Based Education|循证教育]]如何借助[[Neo-Taylorism|新泰勒主义]]管理工具与核查清单将教师[[Alienation|异化]]为流水线操作工。
 > - **边界** 它超越“传统教学 vs. 现代教学”的简单二分，指涉自中世纪大学诞生起便并存的两种互补又对立的知识建制取向。
 
-> [!citation-card] 沙法尔与沃尔夫论知识的静态沉积与动态更新
+> [!citation-card] 沙法尔与[[Christian Wolff|沃尔夫]]论知识的静态沉积与动态更新
 > 规训与教学（disciplina 与 doctrina）构成了知识系统内部自我调适的基础张力。disciplina 代表着已发现知识在严密科目中的存储、巩固与对行为偏离的纠偏，侧重传统的维系；而 doctrina 则是指向未知的探索、对既有观念的质疑与知识体系的自我更新。当现代教育政策完全被量化指标所俘获时，教学便被退化为纯粹的规训程序。[[Argument_Schaffar_2024_CogentEdu|(Schaffar & Wolff, 2024, p. 5)]]
 >
 > *Disciplina concerns the consolidation and preservation of discovered knowledge and correction of errors, maintaining stability and reproduction; doctrina refers to the dynamic system of developing, questioning, and renewing knowledge.*
 
 > [!boundary]- 概念边界
-> - **不等于传统教学与现代教学的简单二元对立** 它是在中世纪大学诞生起便并存的、组织人类求知欲的两种互补又对立的态度与知识建制[[Paradigm|范式]]。
+> - **不等于传统教学与现代教学的简单二元对立** 它是在中世纪大学诞生起便并存的、组织人类求知欲的两种互补又对立的[[Student Attitude|态度]]与知识建制[[Paradigm|范式]]。
 > - **不等于单纯的课堂纪律管理** 在宏观政策与知识社会学层面，disciplina 涵盖标准化测评、跨国指标排位、科研资助导向以及行政管理软件对[[Knowledge Production|知识生产]]与教学实践施加的系统性规训力量。
 
 ---
@@ -129,7 +134,7 @@ updated: 2026-11-19
 > - **科研体制中的规训压力** 超国家机构与国家科研资助体系对学术研究施加规训压力（disciplining pressure），迫使具有探索性与批判性的[[Knowledge Production|知识生产]]（doctrina）屈从于[[Performance Indicators|绩效指标]]与[[Human Capital Theory|人力资本]]政策需求（disciplina）（[[Argument_Mitter_2009_Europe|Mitter, 2009, p. 96]]）。
 > - **跨国数字排位赛对主权国家学制的远处规训** 跨国标准化测评通过建构全球等价空间与发布绩效联赛榜，使教育质量被收窄为受测技能常模，迫使本土课程从开放探索转向应试对齐（[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|Rizvi & Lingard, 2009, pp. 447–448]]）。
 > - **[[Neo-Taylorism|新泰勒主义]]数字监控对教师主体性的剥夺** 管理软件（如 [[Assessment Tools for Teaching and Learning|asTTle]]）与气压计仪表盘将教学拆解为技术性动作，把教师贬抑为缺乏[[Scientific Literacy|科学素养]]的劳动力，通过外在清单实施全景式规训，消解了教师在真实课堂情境中的[[Reflexivity|反思性]][[Professional Judgment|专业判断]]（[[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023, pp. 28–29]]）。
-> - **双向可见性隐喻对全景微观规训的内化** 在《[[Visible Learning|可见的学习]]》等循证教学模型中，以“教师通过学生的眼睛看教学、学生成为自身的教师”为核心的视觉隐喻，被[[Ewald Terhart|特哈特]]（[[Argument_Terhart_2011_JCS|Terhart, 2011, p. 434]]）基于福柯权力理论解构为一种新型的微观全景规训（disciplina）。这种双向可见性将传统外显的行政强制统治内化为去中心化的自我监控机制；教师看似扮演激活者，实则借由学生中心修辞掩盖了微观权力支配，同时抽空了具有批判反思性的知识更新与师生伦理交往（doctrina）。
+> - **双向可见性隐喻对全景微观规训的内化** 在《[[Visible Learning|可见的学习]]》等[[Evidence-Based Teaching|循证教学]]模型中，以“教师通过学生的眼睛看教学、学生成为自身的教师”为核心的视觉隐喻，被[[Ewald Terhart|特哈特]]（[[Argument_Terhart_2011_JCS|Terhart, 2011, p. 434]]）基于福柯权力理论解构为一种新型的微观全景规训（disciplina）。这种双向可见性将传统外显的行政强制统治内化为去中心化的自我监控机制；教师看似扮演[[Teacher as Activator|激活者]]，实则借由学生中心修辞掩盖了微观权力支配，同时抽空了具有批判反思性的知识更新与师生伦理交往（doctrina）。
 
 > [!logic-map]- 要素关系
 > ```mermaid
@@ -177,7 +182,7 @@ updated: 2026-11-19
 > **[[Knowledge Production|知识生产]]与学术自律维度** 本命题将规训与知识更新的张力拓展至宏观学术体制，剖析外部政策资助与技术官僚治理如何规训学者的知识生产活动。
 
 > [!claim] [[Argument_Mitter_2009_Europe|Mitter (2009)]]
-> **科研资助与政策问责对知识生产的规训化** 米特指出，后冷战与全球化时代超国家治理机构（如[[OECD|经合组织]]、[[EU|欧盟]]）及国家科研资助体系对学术研究施加了前所未有的规训压力（disciplining pressure）。学术探究原本具有的开放创新与批判性知识生产面向（doctrina）受到严密约束，被迫屈从于以经济[[Competitiveness|竞争力]]、[[Human Capital Theory|人力资本]]测度与短期政策效用为导向的技术官僚规训框架（disciplina）。这种规训压力使学者从独立的制度批判者退化为政策合规的论证者。[[Argument_Mitter_2009_Europe|(Mitter, 2009, p. 96)]]
+> **科研资助与政策问责对知识生产的规训化** 米特指出，后冷战与全球化时代超国家治理机构（如[[OECD|经合组织]]、[[EU|欧盟]]）及国家科研资助体系对学术研究施加了前所未有的规训压力（disciplining pressure）。学术探究原本具有的[[Open Innovation|开放创新]]与批判性知识生产面向（doctrina）受到严密约束，被迫屈从于以经济[[Competitiveness|竞争力]]、[[Human Capital Theory|人力资本]]测度与短期政策效用为导向的技术官僚规训框架（disciplina）。这种规训压力使学者从独立的制度批判者退化为政策合规的论证者。[[Argument_Mitter_2009_Europe|(Mitter, 2009, p. 96)]]
 
 ---
 

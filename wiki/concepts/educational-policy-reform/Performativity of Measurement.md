@@ -6,10 +6,10 @@ aliases:
 summary: "指测量不仅描述现实，也会通过分类、比较和激励机制主动塑造对象、行为和优先事项的生产性作用。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 38
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 40
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 tags:
 - performativity-of-measurement
 - performativity
@@ -48,6 +48,7 @@ related_methods:
   - "[[Effect Size]]"
 related_persons:
   - "[[John Hattie]]"
+  - "[[Charles Taylor]]"
 related_facts:
   - "[[ASEAN Credit Transfer System]]"
   - "[[OECD]]"
@@ -60,12 +61,13 @@ related_arguments:
   - "[[Argument_Møller_2017_EERJ]]"
   - "[[Argument_McKnight_2020_Discourse]]"
   - "[[Argument_Johnson_2023_CritEduc]]"
+  - "[[Argument_Lilley_2022_TeacherExpertise]]"
 related_instruments:
   - "[[Visible Classroom]]"
 confidence: high
 status: draft
 created: '2026-05-01'
-updated: 2026-10-30
+updated: 2026-12-07
 ---
 
 > [!info] 定义
@@ -84,7 +86,7 @@ updated: 2026-10-30
 > [!abstract] 两个层面的生产性([[Argument_Gorur_2014_Discourse\|Gorur, 2014, p.17–18]])
 > **层面一：测量到位后改变理解和行为**
 > - 指标反复发布形成期望模式，构成事物"如预期般出现"的背景(Thrift, 2004; [[Argument_Gorur_2014_Discourse\|Gorur, 2014, p.16]])
-> - 指标中的关联（如成绩与 GDP 之间、生均支出与学生表现之间）被物化为[[Causality\|因果关系]]，即使原意并非如此
+> - 指标中的关联（如成绩与 GDP 之间、生均支出与学生表现之间）被物化为[[Causality\|因果关系]]，即使指标原本并未预设因果关系
 > - 政府的政策趋同很大程度上归功于这些比较表格和图表
 > - 被排除在计算之外的领域会失去在公众和决策者心目中的重要性
 >
@@ -129,7 +131,7 @@ updated: 2026-10-30
 >
 > **两个矛盾[[Discourse|话语]]的并行运作([[Argument_Møller_2017_EERJ\|Møller, 2017, p.377]])**
 > - OECD 同时推崇两种相互矛盾的测量与治理逻辑：(1) 将学校从[[Bureaucracy|科层制]]转变为专业[[Communities of Practice|实践共同体]]的"最佳实践"话语；(2) 新公共管理的外部控制和绩效问责话语
-> - 二者并非相互替代，而是**并行运作**——构成测量既是赋权工具又是控制工具的矛盾现象
+> - 这两种话语在实践中**并行运作**且互不替代，构成了测量既是赋权工具又是控制工具的矛盾现象
 >
 > **教育语言侵蚀([[Argument_Møller_2017_EERJ\|Møller, 2017, p.382]])** 教育中[[New Managerialism|新管理主义]]语言的采纳可能"侵蚀关于公民教育和社会正义的更广泛的长期讨论"([[Argument_Møller_2017_EERJ\|Møller, 2017, p.382, citing Møller, 2007]])
 >
@@ -169,7 +171,7 @@ updated: 2026-10-30
 > Johnson & Janzen记录了 Ball（2003）的 performativity 概念在澳大利亚基于 VL 的 HITS（High Impact Teaching Strategies）实施中的具体表现：
 >
 > - 在实施 HITS 的澳大利亚学区，教师被强迫执行"simplistic performative technical actions"——如在课前将课题写在白板上([[Argument_Johnson_2023_CritEduc\|Johnson & Janzen, 2023, p.29-30]])
-> - 结果：教师自主性、职业乐趣和同行专业发展均下降（Lilley, 2022），"evidence based best practices"取代了曾存在于专业决策中的信任([[Argument_Johnson_2023_CritEduc\|Johnson & Janzen, 2023, p.30]])
+> - 结果：教师自主性、职业乐趣和同行专业发展均下降（[[Argument_Lilley_2022_TeacherExpertise|Lilley, 2022]]），"evidence based best practices"取代了曾存在于专业决策中的信任([[Argument_Johnson_2023_CritEduc\|Johnson & Janzen, 2023, p.30]])
 > - Johnson & Janzen 将此定性为 VL 如何将教学从"an ethical, relational profession"重塑为"tightly managed franchises, staffed by teacher technicians, delivering a checklist of best practice teaching strategies"([[Argument_Johnson_2023_CritEduc\|Johnson & Janzen, 2023, p.29]])
 >
 > 参见 [[Victorian HITS and Literacy Toolkit]]、[[Visible Learning Branding and Global Influences]]。
@@ -190,13 +192,13 @@ updated: 2026-10-30
 >
 > Møller 论证必须理解维持教育作为公共产品的条件和过程，并质疑当前的绩效问责体系是否正在以牺牲公平为代价来追求可测量的成绩提升([[Argument_Møller_2017_EERJ\|Møller, 2017, p.382-383]])。
 >
-> > 例：在以 [[PISA]] 排名为导向的政策环境中，学校可能将资源集中于处于及格线边缘的学生（以最大化达标率），而忽视最弱势和最强学生的需求——测量的存在改变了优先事项，即使这一改变并非测量的设计者所意图。
+> > 例：在以 [[PISA]] 排名为导向的政策环境中，学校可能将资源集中于处于及格线边缘的学生（以最大化达标率），而忽视最弱势和最强学生的需求——测量的存在改变了优先事项，即使这一改变超出测量设计者的初衷。
 
 > [!example] 相关案例／政策
 > - [[Visible Learning]] — [[Argument_McKnight_2020_Discourse\|McKnight and Whitburn (2020)]] 论证 VL 是"新管理全景监狱主义"的完美工具，其隐喻本身就是施行性装置
 > - [[Visible Learning Branding and Global Influences]] — VL 商业产品（workshops、认证、[[Visible Classroom|Visible Classroom App]]）是 [[Performativity]] 在商业层面的制度化体现
 > - [[Victorian HITS and Literacy Toolkit]] — [[Argument_Johnson_2023_CritEduc\|Johnson and Janzen (2023)]] 记录的澳大利亚 HITS 实施中教师被迫执行"simplistic performative technical actions"
 > - [[Education at a Glance]] — [[Argument_Gorur_2014_Discourse\|Gorur (2014)]] 的核心案例，[[OECD]] 指标的 performativity 如何在政策层面制造世界
-> - [[Neo-Taylorism]] — 测量施行性与新泰勒主义共享全景监狱逻辑
+> - [[Neo-Taylorism]] — 测量施行性与新[[Charles Taylor|泰勒]]主义共享全景监狱逻辑
 > - [[New Public Management]] — NPM 的绩效问责制是 performativity 在公共部门扩散的制度载体
 

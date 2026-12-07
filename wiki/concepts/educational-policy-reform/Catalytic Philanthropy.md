@@ -9,7 +9,7 @@ aliases:
 summary: "指慈善捐助者不以直接提供社会救济或维持日常运营为目的，是将私营资本作为政策手段与催化剂，以撬动公共财政配资、重塑国家法定教育议程、推销因果循证量规并孵化新型中介实体为核心诉求的策略性慈善范式。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 27
+related_count: 29
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Bildung]]"
   - "[[Seed Funding]]"
   - "[[Epistemology]]"
+  - "[[Deprofessionalisation]]"
   - "[[Professional Judgment]]"
   - "[[Teacher Professional Agency]]"
   - "[[Policy Network]]"
@@ -39,7 +40,8 @@ related_methods:
   - "[[Matching]]"
   - "[[Randomised Controlled Trials]]"
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Alexandre de Rhodes]]"
 related_facts:
   - "[[CORE Education]]"
   - "[[Social Ventures Australia]]"
@@ -55,7 +57,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-20
-updated: 2026-11-03
+updated: 2026-12-07
 ---
 
 ---
@@ -120,7 +122,7 @@ updated: 2026-11-03
 ---
 
 > [!concept-proposition] 命题二｜证据导向的催化慈善通过推销因果量规剥夺教育者的专业审议权
-> **[[Epistemology\|认识论]]霸权与去专业化** 探讨催化慈善如何将因果实证指标作为技术工具，把教育育人简化为投入产出测算，从而侵蚀一线教师的[[Professional Judgment\|专业判断]]。
+> **[[Epistemology\|认识论]]霸权与[[Deprofessionalisation|去专业化]]** 探讨催化慈善如何将因果实证指标作为技术工具，把教育育人简化为投入产出测算，从而侵蚀一线教师的[[Professional Judgment\|专业判断]]。
 
 > [!claim] Tompkins-Stange, M. (2016); [[Argument_Rowe_2023_ECNUROE\|Rowe (2023)]]
 > **量规规训与[[Teacher Professional Agency\|教师专业自主权]]的剥夺** 催化慈善极其强调“以证据为基础”（Evidence-based），但其所界定的证据严格受限于量化产出、测试分数与[[Return on Investment\|投资回报率]]。通过资助建立证据经纪中介，催化慈善向学校系统倾销标准化的干预工具包，迫使公立学校教师放弃立足本土复杂情境的专业判断，沦为执行外部商业证据指标的技术工人。[[Argument_Rowe_2023_ECNUROE\|(Rowe, 2023, pp. 527–528)]]
@@ -136,8 +138,8 @@ updated: 2026-11-03
 ---
 
 > [!dev-timeline] 概念演变
-> - **2009 — 《哈佛商业评论》正式提出催化慈善** Mark Kramer 发表奠基文章《Catalytic Philanthropy》，系统阐述捐赠者应扮演社会变革催化剂，运用商业思维重组利益相关者生态。
-> - **2013 — 美国教育催化慈善实证批判** Sarah Reckhow 出版《Follow the Money》，系统追踪盖茨与布罗德基金会如何运用催化资本全面主导纽约与洛杉矶公立学校改革。
+> - **2009 — 《哈佛商业评论》正式提出催化慈善** Mark Kramer 发表《Catalytic Philanthropy》一文，系统阐述捐赠者应扮演社会变革催化剂，运用商业思维重组利益相关者生态。
+> - **2013 — 美国教育催化慈善实证批判** Sarah Reckhow 出版《Follow the Money》，系统追踪盖茨与布[[Alexandre de Rhodes|罗德]]基金会如何运用催化资本全面主导纽约与洛杉矶公立学校改革。
 > - **2014 — 英国与澳大利亚跨国工具包催化移植** 英国 [[Education Endowment Foundation\|EEF]] 与澳洲 [[Social Ventures Australia\|SVA]] 结成战略联盟，以催化慈善名义将循证中介工具包引入澳洲，开启证据催化在英联邦体系内的扩散。
 > - **2023 — 异层国家与催化慈善合谋分析** [[Argument_Rowe_2023_ECNUROE\|Rowe (2023)]] 结合 SVA 实证案例，揭示国家是主动利用催化慈善作为市场缔造平台，重构公共财富再分配格局，有别于单纯受催化所驱动。
 
@@ -168,5 +170,5 @@ updated: 2026-11-03
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Rowe_2023_ECNUROE\|Rowe (2023)]] — 深入解构 [[Social Ventures Australia\|SVA]] 如何践行[[Bill & Melinda Gates Foundation|盖茨基金会]]的“以证据为基础的催化慈善”模型，在澳大利亚公共教育中撬动国家设立三大中介。
-> - Kramer, M. R. (2009) — 奠基之作，系统提出并阐释“催化慈善”的概念[[Paradigm\|范式]]与实践原则。
+> - Kramer, M. R. (2009) — 首发文献，系统提出并阐释“催化慈善”的概念[[Paradigm\|范式]]与实践原则。
 > - Reckhow, S. (2013) — 实证考察催化慈善在纽约与洛杉矶学校改革中的资金流动与权力网络。

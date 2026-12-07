@@ -8,7 +8,7 @@ aliases:
 summary: "指在非西方威权情境中，部分去殖民学者因过度审查社会制度与自由法治的西方殖民起源（pedigree），而在客观上否定并剥夺了本土人（native agency）选择和保留这些制度的权利，与威权统治者在文化相对主义上达成合流的理论矛盾"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 13
+related_count: 14
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -26,6 +26,7 @@ related_concepts:
   - "[[Inquiry-Based Learning]]"
   - "[[Grand Theory]]"
   - "[[Alienation]]"
+  - "[[Deprofessionalisation]]"
   - "[[Sinicisation]]"
 related_theories:
   - "[[Hegemony]]"
@@ -40,7 +41,7 @@ related_arguments:
 confidence: high
 status: draft
 created: '2026-07-13'
-updated: 2026-11-15
+updated: 2026-12-07
 ---
 
 ---
@@ -109,7 +110,7 @@ updated: 2026-11-15
 
 > [!dev-timeline] 概念演变
 > - **2022 — 泰沃提出批判** 哲学家 Olúfẹ́mi Táíwò 发表著作《Against Decolonisation》，批判泛非主义去殖民研究剥夺了非洲本地人的选择能动性（native agency），指出本土人完全有权保留和使用那些对自身有益的现代制度（如法治和自由意志）。
-> - **2024 — 维克引入比较教育分析** Vickers 将泰沃的理论引入比较教育学界，剖析香港在国安法实施后课程改革中的去政治化与去专业化危机，首次提炼出“去殖民化思维的悖论”来解释盎格鲁学界在面对香港案例时的失语（[[Argument_Vickers_2024_CE\|Vickers, 2024, pp. 154–155]]）。
+> - **2024 — 维克引入比较教育分析** Vickers 将泰沃的理论引入比较教育学界，剖析香港在国安法实施后课程改革中的去政治化与[[Deprofessionalisation|去专业化]]危机，首次提炼出“去殖民化思维的悖论”来解释盎格鲁学界在面对香港案例时的失语（[[Argument_Vickers_2024_CE\|Vickers, 2024, pp. 154–155]]）。
 
 ---
 

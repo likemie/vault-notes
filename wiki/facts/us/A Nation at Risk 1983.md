@@ -10,10 +10,10 @@ subtype: event
 region: us
 fact_region: "us"
 fact_kind: "event"
-fact_related_count: 48
-fact_related_level: 4
-fact_related_stars: "💎⭐"
-fact_related_color: "#fef3c7"
+fact_related_count: 50
+fact_related_level: 5
+fact_related_stars: "💎⭐⭐"
+fact_related_color: "#fecdd3"
 tags:
   - assessment
   - education-reform
@@ -43,12 +43,14 @@ related_concepts:
   - "[[Policy Brokerage]]"
   - "[[Performance Indicators]]"
   - "[[Discourse]]"
+  - "[[Deprofessionalisation]]"
   - "[[Paradigm]]"
   - "[[Evidence-Based Education]]"
   - "[[School Choice]]"
   - "[[Neoliberalism]]"
   - "[[Determinism]]"
   - "[[Externalization]]"
+  - "[[School Effectiveness]]"
 related_theories:
   - "[[Human Capital Theory]]"
   - "[[Governing at a Distance]]"
@@ -81,7 +83,7 @@ related_arguments:
 confidence: high
 status: draft
 created: '2026-05-01'
-updated: 2026-11-21
+updated: 2026-12-07
 ---
 
 ---
@@ -137,7 +139,7 @@ updated: 2026-11-21
 > | 核心行动者 | 里根政府、NCEE 委员会、工商企业领袖、各州保守派州长 | 全美教育协会（NEA）、[[American Federation of Teachers\|美国教师联盟]]（American Federation of Teachers，AFT）、进步教育学者 |
 > | 阶级／社会基础 | 跨国大工商业资本、保守派政治精英、郊区中产阶层 | 公立学校基层教师、工会力量、多元文化与少数族裔社区代表 |
 > | 核心价值[[Discourse\|话语]] | 卓越标准、国家安全、经济竞争力、责任问责、绩效评估 | 教育公平、民主参与、公民权保障、全人发展、批判性思考 |
-> | 斗争策略 | 媒体危机动员、跨国横向比较数据借力、州立法硬性达标 | 质疑测试有效性、揭露财政拨款短缺、抗议去专业化与污名化 |
+> | 斗争策略 | 媒体危机动员、跨国横向比较数据借力、州立法硬性达标 | 质疑测试有效性、揭露财政拨款短缺、抗议[[Deprofessionalisation\|去专业化]]与污名化 |
 >
 > **关键分歧** 双方的核心冲突在于：究竟应将教育定义为服务于国家在全球市场竞争胜出的经济武器与[[Human Capital Theory\|人力资本]]产出母体，还是保障社会民主平等与个体全面发展的公共事业。[[Argument_Gorur_2014_Discourse\|(Gorur, 2014, pp. 8–10)]]
 
@@ -197,19 +199,19 @@ updated: 2026-11-21
 > |:-----|:-----|:-----|
 > | [[Cross-National Attraction]] | Concept | 报告通过将外国卓越表现转化为本国危机修辞，构成了跨国吸引力的典型案例。 |
 > | [[Externalization]] | Concept | 报告将国内有争议的改革包装为对国际经济落后危机的必要应对，体现了外在化逻辑。 |
-> | [[Governing by Numbers]] | Concept | 报告作为历史关键推手，开启了以量化比较指标为主导的全球教育[[Governing at a Distance|远程治理]]模式。 |
+> | [[Governing by Numbers]] | Concept | 报告作为历史关键推手，开启了以量化比较指标为主导的全球教育[[Governing at a Distance\|远程治理]]模式。 |
 > | [[Policy Brokerage]] | Concept | 报告促使主权国家策略性借用外部数据，加速了国际智库与跨国组织作为政策中介的成型。 |
-> | [[OECD]] | Fact (Organization) | 接受美国联邦政府委托开发跨国[[Performance Indicators|教育指标]]，借此建立全球教育[[Governing by Numbers|数字治理]]霸权。 |
-> | [[International Indicators of Education Systems]] | Fact (Program) | 报告直接催生的经合组织跨国指标开发项目，为《[[Education at a Glance|教育概览]]》与 [[PISA]] 奠定方法论基础。 |
-> | [[PISA]] | Fact (Program) | 危机治理[[Paradigm|范式]]在全球范围的制度化集大成者，将国际排名恐慌常规化。 |
+> | [[OECD]] | Fact (Organization) | 接受美国联邦政府委托开发跨国[[Performance Indicators\|教育指标]]，借此建立全球教育[[Governing by Numbers\|数字治理]]霸权。 |
+> | [[International Indicators of Education Systems]] | Fact (Program) | 报告直接催生的经合组织跨国指标开发项目，为《[[Education at a Glance\|教育概览]]》与 [[PISA]] 奠定方法论基础。 |
+> | [[PISA]] | Fact (Program) | 危机治理[[Paradigm\|范式]]在全球范围的制度化集大成者，将国际排名恐慌常规化。 |
 > | [[Education at a Glance]] | Fact (Document) | INES 项目的标志性年度旗舰产物，成为全球教育绩效排名的核心基准。 |
-> | [[American Attraction to Japanese Education 1980s]] | Fact (Event) | 报告在[[Cross-National Attraction|跨国吸引力]]中发挥危机化功能的核心对象，促成对日教育的密集考察与借用。 |
-> | [[Coleman Report 1966]] | Fact (Event) | 报告所逆转的前置标志性社会学调查，开启了从家庭责任向学校责任的[[Discourse|话语]]倒转。 |
+> | [[American Attraction to Japanese Education 1980s]] | Fact (Event) | 报告在[[Cross-National Attraction\|跨国吸引力]]中发挥危机化功能的核心对象，促成对日教育的密集考察与借用。 |
+> | [[Coleman Report 1966]] | Fact (Event) | 报告所逆转的前置标志性社会学调查，开启了从家庭责任向学校责任的[[Discourse\|话语]]倒转。 |
 
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Downey_2016_SoE|Downey and Condron (2016)]] — 剖析该报告如何促成美国教育政治话语由家庭责任向学校效能归因的历史倒转（p. 2）。
+> - [[Argument_Downey_2016_SoE|Downey and Condron (2016)]] — 剖析该报告如何促成美国教育政治话语由家庭责任向[[School Effectiveness|学校效能]]归因的历史倒转（p. 2）。
 > - [[Argument_Ertl_2006_ORE|Ertl (2006)]] — 记录德国 PISA 震荡在危机动员烈度、产出控制与标准引入上与美国《国家处于危险之中》的跨国历史对照（p. 620）。
 > - [[Argument_Gorur_2014_Discourse|Gorur (2014)]] — 解构报告开创的冷战军事危机修辞，揭示其推动经合组织 INES 指标项目设立的连锁反应（pp. 8–10, 19）。
 > - [[Argument_Peterson_1987_OpenCourt_Ch06|Peterson (1987)]] — 阐述报告如何促成全美高中核心学术课程改革，并为 IB 等项目在北美公立高中普及打开政策窗口（pp. 137–139）。

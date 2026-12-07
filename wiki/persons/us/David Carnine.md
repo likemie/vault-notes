@@ -12,7 +12,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 23
+person_related_count: 24
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -39,6 +39,7 @@ related_concepts:
   - "[[Neoliberalism]]"
   - "[[Scientism]]"
   - "[[Teacher Professional Agency]]"
+  - "[[Deprofessionalisation]]"
 related_theories:
   - "[[Behaviorism]]"
 related_methods: []
@@ -58,7 +59,7 @@ related_arguments:
 confidence: high
 status: draft
 created: "2026-10-16"
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 ---
@@ -109,7 +110,7 @@ updated: 2026-12-06
 > [!person-network] 关系网络
 > - **思想合作伙伴** Siegfried Engelmann — [[Direct Instruction|直接教学]]法的创立伙伴。
 > - **思想借用者** [[John Hattie]] — 在《可见学习》核心章节引用其论断，将教学定性为不成熟职业，为主导式循证技术辩护。
-> - **学术批判者** [[Argument_Johnson_2023_CritEduc|Johnson and Janzen (2023)]]; [[Stephen Ball]] — 严厉批判其比附医学的虚妄性，揭示其贬低基层[[Teacher Professional Agency|教师专业自主权]]的去专业化后果。
+> - **学术批判者** [[Argument_Johnson_2023_CritEduc|Johnson and Janzen (2023)]]; [[Stephen Ball]] — 严厉批判其比附医学的虚妄性，揭示其贬低基层[[Teacher Professional Agency|教师专业自主权]]的[[Deprofessionalisation|去专业化]]后果。
 
 ---
 

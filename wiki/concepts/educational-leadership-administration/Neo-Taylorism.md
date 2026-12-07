@@ -7,9 +7,9 @@ aliases:
 summary: "Taylor 科学管理原理在教育行政与学校治理中的当代复兴，指运用唯一最佳方法预设、效应量排名、碎片化操作单元与全景监控规训教学与专业劳动的管理思潮。"
 type: concept
 domain: "educational-leadership-administration"
-related_count: 69
-related_level: 6
-related_stars: "💎💎"
+related_count: 70
+related_level: 7
+related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
 tags:
   - neo-taylorism
@@ -18,24 +18,15 @@ tags:
   - paradigm/critical
 related_concepts:
   - "[[Positivism]]"
-  - "[[Evidence-Based Education]]"
   - "[[Champ]]"
   - "[[Intentionality]]"
   - "[[Technical Rationality]]"
   - "[[Reflexivity]]"
   - "[[Discourse]]"
   - "[[School Leadership]]"
-  - "[[Cult of Efficiency]]"
-  - "[[Empiricism]]"
-  - "[[Epistemology]]"
-  - "[[Transformative Leadership]]"
-  - "[[Visible Learning]]"
-  - "[[Cult of the Guru]]"
-  - "[[Strategy Monitoring]]"
-  - "[[Construct]]"
-  - "[[Paradigm]]"
-  - "[[New Public Management]]"
   - "[[Professional Judgment]]"
+  - "[[New Public Management]]"
+  - "[[Cult of the Guru]]"
   - "[[Practical Epistemology]]"
   - "[[Performance Indicators]]"
   - "[[Variable]]"
@@ -43,9 +34,20 @@ related_concepts:
   - "[[Return on Investment]]"
   - "[[Costs Benefits Ratio in Research Ethics]]"
   - "[[Cognitive Deskilling]]"
+  - "[[Deprofessionalisation]]"
   - "[[Scientism]]"
   - "[[Alienation]]"
+  - "[[Brain Drain]]"
   - "[[Scientific Literacy]]"
+  - "[[Instructional Design]]"
+  - "[[Cult of Efficiency]]"
+  - "[[Empiricism]]"
+  - "[[Epistemology]]"
+  - "[[Transformative Leadership]]"
+  - "[[Visible Learning]]"
+  - "[[Strategy Monitoring]]"
+  - "[[Construct]]"
+  - "[[Parallel Monologues]]"
   - "[[Reliability]]"
   - "[[Document]]"
   - "[[Construct Validity]]"
@@ -54,11 +56,10 @@ related_concepts:
   - "[[Success Criteria]]"
   - "[[Performativity]]"
   - "[[Teacher Qualifications]]"
-  - "[[Parallel Monologues]]"
 related_theories:
-  - "[[Critical Theory]]"
   - "[[Panopticism]]"
   - "[[Behaviorism]]"
+  - "[[Critical Theory]]"
 related_methods:
   - "[[Meta-analysis]]"
   - "[[Effect Size]]"
@@ -72,23 +73,23 @@ related_persons:
   - "[[Scott Eacott]]"
   - "[[Klaus Nielsen]]"
 related_facts:
-  - "[[Theory Movement in Educational Administration]]"
   - "[[Corwin Press]]"
   - "[[Australian Institute for Teaching and School Leadership]]"
   - "[[PISA]]"
   - "[[TIMSS]]"
-  - "[[Victorian HITS and Literacy Toolkit]]"
+  - "[[Theory Movement in Educational Administration]]"
   - "[[OECD]]"
+  - "[[Victorian HITS and Literacy Toolkit]]"
 related_arguments:
   - "[[Argument_Eacott_2017_SLM]]"
   - "[[Argument_Nielsen_2021_NordPsych]]"
   - "[[Argument_Eacott_2019_IJLE]]"
-  - "[[Argument_Hattie_2005_ACER]]"
   - "[[Argument_Golovchin_2019_ESC]]"
   - "[[Argument_Johnson_2023_CritEduc]]"
   - "[[Argument_ONeill_2016_Report]]"
-  - "[[Argument_Eacott_2011_JEAH]]"
+  - "[[Argument_Hattie_2005_ACER]]"
   - "[[Argument_Hattie_2017_SLM]]"
+  - "[[Argument_Eacott_2011_JEAH]]"
 related_instruments:
   - "[[Assessment Tools for Teaching and Learning]]"
   - "[[Visible Classroom]]"
@@ -136,7 +137,7 @@ updated: 2026-12-07
 > - **教学实践的机械拆解与原子化（Atomization into Discrete Units）** 将复杂的教育活动解构为离散、可孤立控制的微小技术[[Variable|变量]]（如设定目标、提问频次、提供矫正），以碎片化操作替代有机的师生交往生态与整体育人（[[Argument_Eacott_2017_SLM|Eacott, 2017, p. 422]]）。
 > - **[[Return on Investment|投资回报率]]与效应量至上逻辑（Return on Investment Metricism）** 将经济学[[Costs Benefits Ratio in Research Ethics|成本收益比]]移植于课堂，以 0.40 支点效应量作为资源投放判决依据，诱导学校追求速成量化增益，压制难以快速量化的深层批判思维与情感素养（[[Argument_Eacott_2019_IJLE|Eacott, 2019, p. 778]]）。
 > - **数字化全景监控与持续数据生产（[[Panopticism|panoptic surveillance]] & Data Production）** 借助 [[Assessment Tools for Teaching and Learning|asTTle]] 等测验系统与自适应平台，建立福柯（Foucault, 1977）意义上的全景敞视机制，迫使学校疲于应付源源不断的迎检报表流（[[Argument_Golovchin_2019_ESC|Golovchin, 2019]]; [[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023]]）。
-> - **教师专业贬抑与[[Cognitive Deskilling|去技能化]]（Teacher Deskilling & Deprofessionalization）** 官方修辞将教师传统经验贬斥为“未成熟职业”的道听途说，以客观证据之名剥夺一线教师的自由裁量权，促使专业劳动退化为机械履职（Hattie, 2009; [[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023, p. 29]]）。
+> - **教师专业贬抑与[[Cognitive Deskilling|去技能化]]（Teacher Deskilling & [[Deprofessionalisation|Deprofessionalization]]）** 官方修辞将教师传统经验贬斥为“未成熟职业”的道听途说，以客观证据之名剥夺一线教师的自由裁量权，促使专业劳动退化为机械履职（Hattie, 2009; [[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023, p. 29]]）。
 > - **政商学三位一体推广网络（Tripartite Promotion Cartel）** 依靠学术权威、跨国商业出版集团（如 [[Corwin Press|Corwin]]）与国家官方认证机构（如 [[Australian Institute for Teaching and School Leadership|AITSL]]）构建利益同盟，形成从理论制造、商业培训到强制标准认证的扩张网络（[[Argument_Eacott_2017_SLM|Eacott, 2017, pp. 415–416]]; [[Argument_ONeill_2016_Report|O'Neill et al., 2016]]）。
 
 > [!logic-map]- 新泰勒主义教育治理的技术控制回路
@@ -167,7 +168,7 @@ updated: 2026-12-07
 > **管理主义同构** 斯科特·埃考特（[[Argument_Eacott_2017_SLM|Eacott, 2017]]）指出，[[John Hattie|哈蒂]]可见学习体系将复杂的学校生活简化为[[Effect Size|效应量]]大小的技术选择，其指导思想与泰勒主义的核心原理高度同构，追求消除模糊性与主观经验，将教学实践分割为原子化的技术模块；这种思维将教育领导力[[Alienation|异化]]为挑选最高回报方案的计算管理，深刻侵蚀了教育家应有的哲学反思与情境裁量权。[[Argument_Eacott_2017_SLM|(Eacott, 2017, pp. 418–422)]]
 
 > [!claim] [[Klaus Nielsen|Nielsen, K.]] & Klitmøller, J.
-> **行为主义技术预设** 克劳斯·尼尔森与延斯·克利特默勒（[[Argument_Nielsen_2021_NordPsych|Nielsen & Klitmøller, 2021a]]）进一步揭示，新泰勒主义治理之所以推崇哈蒂的效应量数据库，源于其表面标榜非理论化、实则深植于刺激-反应[[Behaviorism|行为主义]]的机械预设；这种管理模式假定教育可以像工程力学测试一样把单一[[Variable|变量]]从班级背景与社会阶级中剥离出来，将生动的师生对话物化为冰冷的技术控制流程。[[Argument_Nielsen_2021_NordPsych|(Nielsen & Klitmøller, 2021a, pp. 4–5, 14–15)]]
+> **[[Behaviorism|行为主义]]技术预设** 克劳斯·尼尔森与延斯·克利特默勒（[[Argument_Nielsen_2021_NordPsych|Nielsen & Klitmøller, 2021a]]）进一步揭示，新泰勒主义治理之所以推崇哈蒂的效应量数据库，源于其表面标榜非理论化、实则深植于刺激-反应[[Behaviorism|行为主义]]的机械预设；这种管理模式假定教育可以像工程力学测试一样把单一[[Variable|变量]]从班级背景与社会阶级中剥离出来，将生动的师生对话物化为冰冷的技术控制流程。[[Argument_Nielsen_2021_NordPsych|(Nielsen & Klitmøller, 2021a, pp. 4–5, 14–15)]]
 
 > [!concept-proposition] 命题二｜效应量排行榜与数据仪表盘充当了教育官僚推行全景规训与应对治理危机的技术掩体
 > **官僚技术规训与危机规避** 该维度关注新泰勒主义如何与国家科层体制达成共谋，通过量化管理工具转移体制矛盾并确立全景式控制。
@@ -176,7 +177,7 @@ updated: 2026-12-07
 > **制度问责转嫁** 承继卡拉汉（Callahan, 1962）的批判传统，埃考特（[[Argument_Eacott_2017_SLM|Eacott, 2017]]）论证，在跨国测评（如 [[PISA]]、[[TIMSS]]）制造的学业衰退恐慌中，教育行政官僚急于寻找立竿见影且看似科学严谨的治理抓手；哈蒂体系恰逢其时地提供了具有确定性外观的效应量量表，使行政部门能够以技术合规为由，将宏观教育制度的投入欠缺与结构不公转嫁为一线教师执行力不足的微观问责。[[Argument_Eacott_2017_SLM|(Eacott, 2017, pp. 416–419)]]
 
 > [!claim] Golovchin, E.
-> **持续数据生产病理** 叶夫根尼·戈洛夫钦（[[Argument_Golovchin_2019_ESC|Golovchin, 2019]]）基于大规模教师调查证实，以科学管理为名推行的“持续数据生产”政策在实践中迅速演变为官僚主义的形式主义内卷；学校管理层通过层层加码的数据报表实施全景式数字监控，不仅未能提升实质学业水平，反而造成严重的组织病理与专业人才流失。[[Argument_Golovchin_2019_ESC|(Golovchin, 2019, pp. 240–241)]]
+> **持续数据生产病理** 叶夫根尼·戈洛夫钦（[[Argument_Golovchin_2019_ESC|Golovchin, 2019]]）基于大规模教师调查证实，以科学管理为名推行的“持续数据生产”政策在实践中迅速演变为官僚主义的形式主义内卷；学校管理层通过层层加码的数据报表实施全景式数字监控，不仅未能提升实质学业水平，反而造成严重的组织病理与专业[[Brain Drain|人才流失]]。[[Argument_Golovchin_2019_ESC|(Golovchin, 2019, pp. 240–241)]]
 
 > [!concept-proposition] 命题三｜新泰勒主义通过制造教师专业赤字叙事，为商业咨询与私有化力量渗透铺平道路
 > **专业贬抑与商业殖民** 该维度揭示新泰勒主义如何通过贬低教师专业自主性，促成公立学校系统向商业出版商与咨询财团开放市场。
@@ -189,7 +190,7 @@ updated: 2026-12-07
 > [!contrast-table] 所有命题归纳
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
-> | **去情境工程化还原** | 将教学拆解为原子化输入-产出变量，以效率计算取代专业裁量 | 课堂教学设计、效应量排行榜与领导力转型分析 | [[Argument_Eacott_2017_SLM\|Eacott (2017)]]; [[Argument_Nielsen_2021_NordPsych\|Nielsen and Klitmøller (2021a)]] |
+> | **去情境工程化还原** | 将教学拆解为原子化输入-产出变量，以效率计算取代专业裁量 | 课堂[[Instructional Design\|教学设计]]、效应量排行榜与领导力转型分析 | [[Argument_Eacott_2017_SLM\|Eacott (2017)]]; [[Argument_Nielsen_2021_NordPsych\|Nielsen and Klitmøller (2021a)]] |
 > | **官僚技术规训与危机规避** | 借客观效应量工具转移制度投入不足，以持续数据生产实施全景监控 | 跨国测评恐慌下的教育行政问责与督导体系 | Callahan (1962); [[Argument_Eacott_2017_SLM\|Eacott (2017)]]; [[Argument_Golovchin_2019_ESC\|Golovchin (2019)]] |
 > | **专业贬抑与商业殖民** | 制造教师专业赤字叙事，为商业出版商与培训认证接管公立教育铺路 | 政商学推广网络、品牌认证学校与商业测评工具 | [[Argument_Johnson_2023_CritEduc\|Johnson and Janzen (2023)]] |
 

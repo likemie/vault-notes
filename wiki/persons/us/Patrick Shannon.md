@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 26
+person_related_count: 27
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Neoliberalism]]"
   - "[[Professional Judgment]]"
   - "[[Teacher Professional Agency]]"
+  - "[[Deprofessionalisation]]"
   - "[[Strategic Compliance]]"
   - "[[Democratic Education]]"
   - "[[Whole Language]]"
@@ -56,7 +57,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-24
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---
@@ -67,7 +68,7 @@ updated: 2026-11-19
 > - **代表贡献** 提出政策研究三范式分类（Shannon, 1991）；揭露商业教材公司对公立学校教师的“[[Cognitive Deskilling|去技能化]]”（deskilling）控制；与埃德蒙森合作[[Development Education|发展教育]][[Critical Pluralism|批判性多元主义]]框架。
 
 > [!citation-card] 香农对[[Critical Policy Analysis|批判性政策研究]]的开创性界定（Patrick Shannon, 1991）
-> 批判性政策研究从历史与政治维度考察政策，聚焦探究政策究竟提供了什么、又剥夺了什么。它拒绝将政策视为中立的技术方案，而是追问政策背后谁在获益、谁的声音被抹杀，并致力于探索教育如何真正服务于参与式民主与社会正义。[[Argument_Edmondson_2005_EPAA|(Edmondson, 2005, pp. 11–12)]]
+> 批判性政策研究从历史与政治维度考察政策，聚焦探究政策究竟提供了什么、又剥夺了什么。它拒绝将政策视为中立的技术方案，转而追问政策背后谁在获益、谁的声音被抹杀，并致力于探索教育如何真正服务于参与式民主与社会正义。[[Argument_Edmondson_2005_EPAA|(Edmondson, 2005, pp. 11–12)]]
 >
 > *Critical policy study researches policy as an historical and political phenomenon to consider both what policies offer and what they deny... raising questions about visions for education in a democracy, social justice, and human rights.*
 
@@ -76,7 +77,7 @@ updated: 2026-11-19
 > [!timeline] 生平与职涯
 > - **1981** 于明尼苏达大学获得哲学博士学位，受[[Paulo Freire|保罗·弗莱雷]]（Paulo Freire）与[[Michael W. Apple|迈克尔·阿普尔]]（Michael Apple）[[Critical Pedagogy|批判教育学]]深刻启发。
 > - **1989** 出版代表作《破碎的诺言：美国识字教学中的阅读、商业化与文化》（*Broken Promises*），开创性揭露商业拼读练习册对公立教育的[[Alienation|异化]]。
-> - **1991** 发表里程碑论文《阅读教育中的政策研究》，系统界定政策导向型、沟通型与批判型三类政策[[Paradigm|研究范式]]。[[Argument_Edmondson_2005_EPAA|(Edmondson, 2005, p. 11)]]
+> - **1991** 发表《阅读教育中的政策研究》一文，系统界定政策导向型、沟通型与批判型三类政策[[Paradigm|研究范式]]。[[Argument_Edmondson_2005_EPAA|(Edmondson, 2005, p. 11)]]
 > - **1998–2003** 联合埃德蒙森等学者深入宾夕法尼亚州乡村学区开展追踪调查，揭示阅读贫困与[[School Autonomy|学校自主]]抵制联邦附条件拨款的合宪实践。[[Argument_Edmondson_2005_EPAA|(Edmondson, 2005, p. 13)]]
 > - **2010s–至今** 荣休后持续从事儿童文学民主化、社区素养与反思[[Neoliberalism|新自由主义]]教育改革的公共写作。
 
@@ -91,9 +92,9 @@ updated: 2026-11-19
 ---
 
 > [!claim] 核心思想
-> 识字与阅读教育从来不是中立的神经认知技术，而是一种负载着阶级、权力和意识形态利益的社会文化实践；将阅读教学还原为孤立、机械的技能切片训练，其深层政治经济意图在于服务于商业出版寡头的垄断利润与国家技术官僚的规训控制。教育者必须运用[[Critical Policy Analysis|批判性政策分析]]透视政策的深层偏向，在真实社区语境与丰富文学情境中恢复[[Teacher Professional Agency|教师专业自主权]]与儿童的批判性民主素养。[[Argument_Edmondson_2005_EPAA|(Edmondson, 2005, pp. 11–14)]]
+> 识字与阅读教育是一种负载着阶级、权力和意识形态利益的社会文化实践，无法简化为中立的神经认知技术；将阅读教学还原为孤立、机械的技能切片训练，其深层政治经济意图在于服务于商业出版寡头的垄断利润与国家技术官僚的规训控制。教育者必须运用[[Critical Policy Analysis|批判性政策分析]]透视政策的深层偏向，在真实社区语境与丰富文学情境中恢复[[Teacher Professional Agency|教师专业自主权]]与儿童的批判性民主素养。[[Argument_Edmondson_2005_EPAA|(Edmondson, 2005, pp. 11–14)]]
 
-> [!citation-card] 抵制商业去专业化与维护教师能动性（Patrick Shannon, 1989）
+> [!citation-card] 抵制商业[[Deprofessionalisation|去专业化]]与维护教师能动性（Patrick Shannon, 1989）
 > 当教师被降格为只准机械念诵商业练习册脚本的流水线工人时，不仅教师的专业尊严荡然无存，学生也永久丧失了通过阅读理解真实世界、发展批判性思考的民主权利。[[Argument_Edmondson_2005_EPAA|(Edmondson, 2005, p. 14)]]
 >
 > *Commercial programs strip teachers of their judgment and reduce literacy to mindless [[Strategic Compliance|compliance]], compromising the very foundations of [[Democratic Education]].*
@@ -115,8 +116,8 @@ updated: 2026-11-19
 ---
 
 > [!person-network] 关系网络
-> - **学术合作者** 杰奎琳·埃德蒙森（Jacqueline Edmondson）— 长期合著者，共同开展宾州乡村学校阅读政策抵制研究，共建[[Critical Pluralism|批判性多元主义]]框架。
-> - **学术盟友** [[Ken Goodman]] — [[Whole Language|全语言]]运动领袖，共同抵制联邦拼读规约与商业教材霸权。
+> - **长期合著者** 杰奎琳·埃德蒙森（Jacqueline Edmondson）— 共同开展宾州乡村学校阅读政策抵制研究，共建[[Critical Pluralism|批判性多元主义]]框架。
+> - **学术盟友** [[Ken Goodman]] — [[Whole Language|全语言]]运动领袖，共同抵制联邦拼读指令与商业教材霸权。
 > - **学术论敌** [[G. Reid Lyon]] — [[National Institute of Child Health and Human Development|NICHD]] 高级官僚，香农公开批判其推行的医学实证垄断与次政府合谋。
 
 ---
@@ -138,6 +139,6 @@ updated: 2026-11-19
 > | [[Critical Pluralism]] | 理论 | 其关于政策价值负载与民主参与的思想是该理论的重要先驱基石。 |
 > | [[Teacher Professional Agency]] | 概念 | 终身致力于揭示商业教材对教师专业能动性的剥夺并倡导赋权。 |
 > | [[Whole Language]] | 概念 | 从政治经济学与批判社会学角度为其提供深层合法性辩护。 |
-> | [[G. Reid Lyon]] | 人物 | 其所批判的联邦循证霸权与次政府利益闭环的代表性对立人物。 |
-> | [[Reading Excellence Act]] | 政策 | 其与埃德蒙森合作剖析政策规约与地方学区合宪抵制的核心实证案例。 |
+> | [[G. Reid Lyon]] | 人物 | 其所批判的联邦循证霸权与次政府利益联盟的代表性对立人物。 |
+> | [[Reading Excellence Act]] | 政策 | 其与埃德蒙森合作剖析政策规制与地方学区合宪抵制的核心实证案例。 |
 > | [[National Council of Teachers of English]] | 事实 | 其长期发表关键学术报告与联合抗议声明的首要学会阵地。 |

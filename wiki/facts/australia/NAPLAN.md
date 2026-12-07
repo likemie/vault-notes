@@ -11,7 +11,7 @@ subtype: program
 region: "australia"
 fact_region: "australia"
 fact_kind: "program"
-fact_related_count: 15
+fact_related_count: 18
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -31,6 +31,8 @@ related_concepts:
   - "[[Alienation]]"
   - "[[Heterogeneity]]"
   - "[[School Choice]]"
+  - "[[Neoliberalism]]"
+  - "[[Professional Judgment]]"
   - "[[National Large-Scale Assessments]]"
   - "[[Test-Based Accountability]]"
 related_theories: []
@@ -44,6 +46,7 @@ related_facts:
   - "[[My School Website]]"
 related_arguments:
   - "[[Argument_Verger_2019_Discourse]]"
+  - "[[Argument_Lilley_2022_TeacherExpertise]]"
 confidence: high
 status: draft
 created: 2026-10-22
@@ -115,7 +118,7 @@ updated: 2026-12-07
 > > 围绕 NAPLAN 的高利害化倾向，澳大利亚社会展开长期论战。
 > >
 > > - **官方管理主义立场** 坚持 NAPLAN 首次赋予了家长知情权与纳税人监督权，能够及时识别落后群体并为精准教育拨款提供科学证据；澳大利亚前联邦教育部长艾伦·塔奇（Alan Tudge）亦公开表态必须捍卫 NAPLAN 制度，拒绝减少问责的呼吁（[[Argument_Verger_2019_Discourse|Verger et al., 2019, p. 259]]；Tudge, 2021）。
-> > - **教师工会与批判学界** 抨击公开排名彻底将测试异化为校际声誉锦标赛，加剧了[[School Choice|择校]]极化与社会不平等，强烈呼吁回归抽样监测或取消全员排名；艾伦·里德（Alan Reid）与吉姆·拉德威格（Jim Ladwig）进一步指出 NAPLAN 大量试题缺乏效度，是中央以最低成本推行新自由主义问责、削弱教师专业判断的工具（[[Argument_Verger_2019_Discourse|Verger et al., 2019, pp. 259–260]]；Reid, 2019; Ladwig, 2019；引自 [[Argument_Lilley_2022_TeacherExpertise|Lilley, 2022, p. 49]]）。
+> > - **教师工会与批判学界** 抨击公开排名彻底将测试异化为校际声誉锦标赛，加剧了[[School Choice|择校]]极化与社会不平等，强烈呼吁回归抽样监测或取消全员排名；艾伦·里德（Alan Reid）与吉姆·拉德威格（Jim Ladwig）进一步指出 NAPLAN 大量试题缺乏效度，是中央以最低成本推行[[Neoliberalism|新自由主义]]问责、削弱教师[[Professional Judgment|专业判断]]的工具（[[Argument_Verger_2019_Discourse|Verger et al., 2019, pp. 259–260]]；Reid, 2019; Ladwig, 2019；引自 [[Argument_Lilley_2022_TeacherExpertise|Lilley, 2022, p. 49]]）。
 
 ---
 

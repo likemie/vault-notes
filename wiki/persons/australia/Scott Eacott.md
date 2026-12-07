@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: australia
 person_region: "australia"
-person_related_count: 38
+person_related_count: 39
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -42,6 +42,7 @@ related_concepts:
   - "[[Relational Space]]"
   - "[[Ontology]]"
   - "[[Paradigm]]"
+  - "[[Deprofessionalisation]]"
 related_theories:
   - "[[Critical Theory]]"
 related_methods:
@@ -70,7 +71,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-05-03
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---
@@ -90,15 +91,15 @@ updated: 2026-11-19
 > [!timeline] 生平与职涯
 > - **2011** 发表于 *Journal of Educational Administration and History*，以[[Pierre Bourdieu|布迪厄]][[Champ|场域]]与[[Habitus|习性]]框架剖析新南威尔士州校长培养计划，揭示管理主义对校长角色的工具化规训。[[Argument_Eacott_2011_JEAH|(Eacott, 2011)]]
 > - **2015** 发表于 *Educational Philosophy and Theory*，论述教育行政学者自身的具身嵌入性塑造其智识凝视，奠定教育领导力社会[[Epistemology|认识论]]基础。[[Argument_Eacott_2015_EPT|(Eacott, 2015)]]
-> - **2017** 发表于 *[[School Leadership]] & Management*，发表里程碑论文《学校领导力与[[Cult of the Guru|大师崇拜]]：[[John Hattie|哈蒂]]的[[Neo-Taylorism|新泰勒主义]]》，引发跨国学术轰动，并引发同行向 UNSW 科研副校长正式投诉与哈蒂本人的公开反驳。[[Argument_Eacott_2017_SLM|(Eacott, 2017)]]
+> - **2017** 发表于 *[[School Leadership]] & Management*，刊出《学校领导力与[[Cult of the Guru|大师崇拜]]：[[John Hattie|哈蒂]]的[[Neo-Taylorism|新泰勒主义]]》一文，引发跨国学术轰动，并引发同行向 UNSW 科研副校长正式投诉与哈蒂本人的公开反驳。[[Argument_Eacott_2017_SLM|(Eacott, 2017)]]
 > - **2018** 出版学术专著 *Beyond Leadership: A Relational Approach to Organizational Theory in Education*（Springer 出版社），系统阐述关系取向组织理论。
-> - **2019** 发表于 *International Journal of Leadership in Education*，发表自传式学术反思论文，系统提炼“[[Parallel Monologues|平行独白]]”与学术论证反驳准则。[[Argument_Eacott_2019_IJLE|(Eacott, 2019)]]
+> - **2019** 发表于 *International Journal of Leadership in Education*，发表自传式学术反思文章，系统提炼“[[Parallel Monologues|平行独白]]”与学术论证反驳准则。[[Argument_Eacott_2019_IJLE|(Eacott, 2019)]]
 > - **2021** 其新泰勒主义批判论断获北欧跨学科研究（[[Argument_Nielsen_2021_NordPsych|Nielsen & Klitmøller, 2021a]]）深度实证支撑，拓展至对全球循证[[Meta-analysis|元分析]]底层[[Construct|构念]]混淆与[[Technical Rationality|技术理性]]规训的综合解构。
 
 ---
 
 > [!thought-timeline] 思想发展
-> - **2011–2015 — [[Pierre Bourdieu|布迪厄]]实践理论与社会[[Epistemology|认识论]]奠基期**
+> - **2011–2015 — [[Pierre Bourdieu|布迪厄]]实践理论与社会[[Epistemology|认识论]]建构期**
 >   - **阶段核心** 借用布迪厄反思社会学工具，从对具体校长培训政策的管理主义批评，上升至对教育行政领域[[Knowledge Production|知识生产]]社会条件（Social Epistemology）的元理论审辨。
 >   - **代表著作** [[Argument_Eacott_2011_JEAH|Eacott (2011)]] *Preparing 'educational' leaders in managerialist times*；[[Argument_Eacott_2015_EPT|Eacott (2015)]] *The problem with the structures of knowledge production in educational administration*。
 >   - **关键概念** [[Champ|场域]]、习性、原道、[[Knowledge Production|知识生产]]。
@@ -133,19 +134,19 @@ updated: 2026-11-19
 
 > [!influence-path] 影响路径
 > - **理论路径** 颠覆了传统教育行政学将领导力视作心理特质或功能管理工具的实体论[[Paradigm|范式]]，确立了关系取向组织理论与学术[[Knowledge Production|知识生产]]的社会[[Epistemology|认识论]]传统。
-> - **实务批判路径** 激发了一线教育工作者对科层持续数据生产与机械问责的警觉与反思，其论文发表后持续收到世界多国中小学校长分享[[Cult of the Guru|大师崇拜]]如何异化日常教学的个人叙事。
+> - **实务批判路径** 激发了一线教育实践者对科层持续数据生产与机械问责的警觉与反思，其 2017 年研究发表后持续收到世界多国中小学校长分享[[Cult of the Guru|大师崇拜]]如何异化日常教学的个人叙事。
 > - **跨国与跨学科拓展路径** 其[[Neo-Taylorism|新泰勒主义]]批判框架被跨国学者深度接续与经验检验：俄罗斯学者（[[Argument_Golovchin_2019_ESC|Golovchin, 2019]]）援引其批判转型体制中 79% 教师受困于数据造表增生的组织病理；北欧学者（[[Argument_Nielsen_2021_NordPsych|Nielsen & Klitmøller, 2021a]]）援引其结合舍恩[[Technical Rationality|技术理性]]说，深挖[[John Hattie|哈蒂]]反馈[[Meta-analysis|元分析]]数据底层，实证确证其[[Construct|构念]]混淆与新泰勒主义规训本质。
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Nielsen_2021_NordPsych|Nielsen and Klitmøller (2021a)]] — 结合舍恩技术理性批判，细读哈蒂反馈元分析底层数据，实证支撑埃考特关于新泰勒主义规训与构念混淆的论断（pp. 14–15）。
 > - [[Argument_Golovchin_2019_ESC|Golovchin (2019)]] — 援引埃考特新泰勒主义概念，实证测查 1,120 名俄罗斯教师在持续数据生产政策下的行政负荷与专业流失危机（pp. 240–241）。
-> - [[Argument_Johnson_2023_CritEduc|Johnson and Janzen (2023)]] — 剖析澳大利亚维州 [[Victorian HITS and Literacy Toolkit|HITS]] 教学策略背后的新泰勒主义全景监控逻辑与去专业化风险。
-> - [[Argument_Hattie_2017_SLM|Hattie (2017)]] — 对埃考特论文的正式回应，否认新泰勒主义定性并为可见学习科学性辩护。
+> - [[Argument_Johnson_2023_CritEduc|Johnson and Janzen (2023)]] — 剖析澳大利亚维州 [[Victorian HITS and Literacy Toolkit|HITS]] 教学策略背后的新泰勒主义全景监控逻辑与[[Deprofessionalisation|去专业化]]风险。
+> - [[Argument_Hattie_2017_SLM|Hattie (2017)]] — 对埃考特批评文章的正式回应，否认新泰勒主义定性并为可见学习科学性辩护。
 
 ---
 
 > [!person-network] 关系网络
-> - **师承／思想资源** [[Pierre Bourdieu|皮埃尔·布迪厄]]（[[Pierre Bourdieu]]）— 实践理论、[[Champ|场域]]与反思社会学奠基；芬威克·W·英格利希（Fenwick W. English）— 长期学术对话导师，常建议其学术沟通应更为温和。
+> - **师承／思想资源** [[Pierre Bourdieu|皮埃尔·布迪厄]]（[[Pierre Bourdieu]]）— 提供实践理论、[[Champ|场域]]与反思社会学理论基础；芬威克·W·英格利希（Fenwick W. English）— 长期学术对话导师，常建议其学术沟通应更为温和。
 > - **论敌／批判对象** [[John Hattie|约翰·哈蒂]]（[[John Hattie]]）— 可见学习品牌创始人，2017 年公开回应指责埃考特嘲笑严谨性。
 > - **学术共鸣与经验接续者** [[Klaus Nielsen|克劳斯·尼尔森]]（Klaus Nielsen）与延斯·克利特默勒（Jens Klitmøller）— 在北欧心理学与教育实证审计中深度接续其[[Neo-Taylorism|新泰勒主义]]命题；叶夫根尼·戈洛夫钦（Evgeny Golovchin）— 在俄罗斯教师行政负荷实证调查中应用其持续数据生产理论；马修·约翰逊（Matthew Johnson）— 运用其理论剖析维州 [[Victorian HITS and Literacy Toolkit|HITS]] 监控策略。
 
@@ -154,13 +155,13 @@ updated: 2026-11-19
 > [!debates] 学术争议
 >
 > > [!axis] [[Neo-Taylorism|新泰勒主义]]指责是实质学术批判还是嘲笑严谨性？
-> > 围绕埃考特（2017）论文将可见学习定性为新泰勒主义，引发了学界关于量化循证科学正当性的剧烈交锋。
+> > 围绕埃考特（2017）将可见学习定性为新泰勒主义的论断，学界就量化循证科学的正当性展开了剧烈交锋。
 > >
 > > - **[[John Hattie|哈蒂]]的抗辩立场（[[Argument_Hattie_2017_SLM|Hattie, 2017, p. 429]]）** 指责埃考特在“嘲笑严谨性”，坚称[[Effect Size|效应量]]综合为教师了解自身效能提供了科学证据，不能被简单贬损为泰勒主义。
-> > - **埃考特的反驳立场（[[Argument_Eacott_2019_IJLE|Eacott, 2019, pp. 777–779]]）** 指出哈蒂未直面其论文核心论点，通过转移焦点回避了可见学习被行政系统用于技术监控与控制的社会条件分析。
+> > - **埃考特的反驳立场（[[Argument_Eacott_2019_IJLE|Eacott, 2019, pp. 777–779]]）** 指出哈蒂未直面其核心论点，通过转移焦点回避了可见学习被行政系统用于技术监控与控制的社会条件分析。
 >
-> > [!axis] 理论批判论文是否必须包含经验调查数据？
-> > 批评者攻击埃考特的论文为“纯粹意见文章”而非“严肃研究”，质疑其缺乏一手数据收集。
+> > [!axis] 理论批判研究是否必须包含经验调查数据？
+> > 批评者将埃考特的文章贬为“纯粹意见文章”而非“严肃研究”，质疑其缺乏一手数据收集。
 > >
 > > - **[[Positivism|实证主义]]倾向批评者（包括向 UNSW 科研副校长投诉者）** 攻击埃考特未收集大规模调查或访谈数据，指责其论断缺乏实证支撑。
 > > - **埃考特的[[Epistemology|认识论]]辩护（[[Argument_Eacott_2019_IJLE|Eacott, 2019, p. 776]]）** 坚称批判性论证本身依托于扎实的制度例证与概念分析，即使未亲自开展实地[[Questionnaire|问卷]]，其论断的稳健性亦已由随后多国学者的大规模实证研究所确证。

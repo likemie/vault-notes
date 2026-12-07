@@ -8,7 +8,7 @@ aliases:
 summary: "强调儿童在真实完整的交际与文学语境中整体习得语言与读写的教学哲学，主张阅读是读者协同调动语义、句法与字形线索的心理语言学猜测游戏；反对将读写能力机械拆解为脱离语境的孤立子技能灌输，并作为新加坡英文学习与阅读策略项目（STELLAR）等宏观课程改革的核心教学法基石。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 55
+related_count: 57
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -39,6 +39,7 @@ related_concepts:
   - "[[Document]]"
   - "[[Paradigm]]"
   - "[[Causality]]"
+  - "[[Deprofessionalisation]]"
   - "[[Neoliberalism]]"
   - "[[Teacher Professional Agency]]"
   - "[[Scaffolding]]"
@@ -75,6 +76,7 @@ related_facts:
   - "[[Primary School Leaving Examination]]"
   - "[[United States Congress]]"
   - "[[No Child Left Behind Act 2001]]"
+  - "[[Reading First]]"
 related_arguments:
   - "[[Argument_Edmondson_2005_EPAA]]"
   - "[[Argument_Chua_2011_CILP]]"
@@ -83,7 +85,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-03
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---
@@ -164,7 +166,7 @@ updated: 2026-11-19
 > **次政府铁三角与排他性科学修辞** 杰奎琳·埃德蒙森（Jacqueline Edmondson）等学者揭示，全语言运动在 1990 年代末至 2000 年代初遭遇的所谓“科学失败”，本质上是政治经济利益结盟主导的制度性清洗：
 > 1. **铁三角利益同盟** 由联邦科研官僚（美国[[National Institute of Child Health and Human Development|国家儿童健康与人类发展研究所]]，[[National Institute of Child Health and Human Development|NICHD]]）、国会保守派议员与商业教科书寡头（如麦格劳-希尔/《[[Open Court Reading]]》）组成了稳固的“次政府铁三角（Subgovernment Iron Triangle）”。
 > 2. **排他性立法与科研[[Paradigm|范式]]封杀** 1997 年《[[Reading Excellence Act|卓越阅读法案]]》（REA）与 2000 年[[National Reading Panel|国家阅读委员会]]（NRP）报告，将[[Causality|因果推断]][[Experimental Research|实验设计]]（[[Randomised Controlled Trials|RCT]]）与拼读切片定性为唯一合法的“科学本位阅读研究”（SBRR），系统性排除了全语言依赖的质性、叙事与[[Action Research|行动研究]]。
-> 3. **商业变现与教师去专业化** 全语言倡导儿童文学情境化阅读与教师教学裁量权，难以打包为标准化、高额溢价的消耗性练习册；而拼读切片模式能够为商业寡头带来数十亿美元的脚本化教材采购订单。通过宣称全语言“缺乏实证科学支持”，商业集团与[[Neoliberalism|新自由主义]]政客完成了公共教育预算的利益寻租与对[[Teacher Professional Agency|教师专业自主权]]的规训。
+> 3. **商业变现与[[Deprofessionalisation|教师去专业化]]** 全语言倡导儿童文学情境化阅读与教师教学裁量权，难以打包为标准化、高额溢价的消耗性练习册；而拼读切片模式能够为商业寡头带来数十亿美元的脚本化教材采购订单。通过宣称全语言“缺乏实证科学支持”，商业集团与[[Neoliberalism|新自由主义]]政客完成了公共教育预算的利益寻租与对[[Teacher Professional Agency|教师专业自主权]]的规训。
 
 ---
 
@@ -192,7 +194,7 @@ updated: 2026-11-19
 > - **1980 年代–1990 年代 — 全盛传播与“阅读战争”爆发** 全语言被广泛写入各国官方课程大纲，但迅速遭到新右翼与保守派势力的猛烈反击，围绕“系统直接拼读”与“文学全语言”爆发了持久的“阅读战争（Reading Wars）”。
 > - **1997 年–1998 年 — 《[[Reading Excellence Act|卓越阅读法案]]》立法博弈与科学清洗序幕** [[United States Congress|美国国会]]拟定《[[Reading Excellence Act|卓越阅读法案]]》（REA），企图以法律形式将全语言定性为“非科学”；逾 10 万名教师请愿抗争，但法案最终奠定了排他性的“科学本位阅读研究（SBRR）”门槛（[[Argument_Edmondson_2005_EPAA|Edmondson, 2005]]）。
 > - **2000 年 — [[National Reading Panel|国家阅读委员会]]（NRP）报告推行[[Paradigm|范式]]垄断** 美国国家阅读委员会发布旗舰报告，强行确立拼读等五大技能支柱为阅读研究唯一合法准则，排斥质性与[[Action Research|行动研究]]。
-> - **2001 年 — 《[[No Child Left Behind Act 2001|不让一个孩子掉队法案]]》政策清洗** 布什政府通过《[[No Child Left Behind Act 2001|NCLB]]》法案，强制将联邦“阅读优先”（Reading First）数十亿美元拨款绑定于系统拼读商业教材，全语言在官方资助层面被全面清除。
+> - **2001 年 — 《[[No Child Left Behind Act 2001|不让一个孩子掉队法案]]》政策清洗** 布什政府通过《[[No Child Left Behind Act 2001|NCLB]]》法案，强制将联邦“[[Reading First|阅读优先]]”（Reading First）数十亿美元拨款绑定于系统拼读商业教材，全语言在官方资助层面被全面清除。
 > - **2006–2009 年 — 新加坡 STELLAR 课改全语言支架化落地** 新加坡教育部启动英文学习与阅读策略项目（STELLAR），将全语言哲学同大书共享阅读法（SBA）与修正语言体验法（MLEA）相结合，成为破除死记硬背与提升标准英语及格率的国家级示范工程。[[Argument_Chua_2011_CILP|(Chua, 2011, pp. 131–134)]]
 > - **2009 年 — [[Meta-meta-analysis|二阶元分析]]与编码弹性反思** [[John Hattie|约翰·哈蒂]]在《[[Visible Learning|可见的学习]]》中报告全语言[[Effect Size|效应量]]为 $d = 0.06$，断言其效果微不足道；约翰·[[Ivan Snook|斯努克]]等（[[Argument_Snook_2009_NZJES|Snook et al., 2009]]）随即发表里程碑批评，援引哈蒂自身论述揭示两项[[Meta-analysis|元分析]]因对全语言的操作定义与编码口径不同而结论对立，批判粗暴合并计算遮蔽了教育[[Variable|变量]]的[[Operationalization|操作化]]困境。
 > - **2020 年 — 方法论偏见全面解构** 帕特里克·奥康纳（Patrick O'Connor, 2020）深入审查哈蒂二阶综合的底层元分析，证实哈蒂通过纳入垃圾研究、非对称审查正面研究以及计算错误，人为压低了全语言的真实效果。
@@ -270,7 +272,7 @@ updated: 2026-11-19
 > | [[Simple View of Reading]] | 理论 | 将阅读理解界定为解码与听力理解乘积的认知理论，对立于全语言的整体建构观。 |
 > | [[STELLAR Program]] | 事实 | 新加坡在小学低年段推行的国家级全语言课程改革示范工程。[[Argument_Chua_2011_CILP\|(Chua, 2011)]] |
 > | [[Primary School Leaving Examination]] | 事实 | 验证全语言课程改革下学生标准化英语学业达标率的高利害统考。[[Argument_Chua_2011_CILP\|(Chua, 2011)]] |
-> | [[Ken Goodman]] | 人物 | 提出“心理语言学猜测游戏”的全语言理论奠基人。 |
+> | [[Ken Goodman]] | 人物 | 提出“心理语言学猜测游戏”的全语言理论主要创立者。 |
 > | [[Ivan Snook]] | 人物 | 批判哈蒂粗暴合并全语言元分析并掩盖变量连续谱的方法学家。 |
 
 ---

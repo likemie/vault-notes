@@ -9,7 +9,7 @@ title: "Argument_Eacott_2017_SLM"
 argument_key: "Argument_Eacott_2017_SLM"
 argument_display_title: "School leadership and the cult of the guru: The neo-Taylorism of Hattie"
 argument_kind: "journal-article"
-argument_related_count: 46
+argument_related_count: 47
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -56,6 +56,7 @@ related_concepts:
   - "[[Alienation]]"
   - "[[Student-Teacher Relationship]]"
   - "[[Cultural Disembedding]]"
+  - "[[Deprofessionalisation]]"
   - "[[Neoliberalism]]"
   - "[[Causality]]"
 related_theories: []
@@ -85,7 +86,7 @@ sources:
 part_of: ""
 status: draft
 created: 2026-05-03
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 ---
 
@@ -107,7 +108,7 @@ updated: 2026-11-19
 > [!framework-table] 理论工具箱
 > | 理论工具 | 解释功能 |
 > |---|---|
-> | **[[Pierre Bourdieu\|布迪厄]]关系社会学**<br>[[Ontological Complicity\|本体论共谋 (Ontological Complicity)]] | 剖析学者与教育行政工作者如何在具身性的共谋关系中，于潜意识中共同维护大师学说的[[Champ\|场域]]现状，增加打破现状的阻力。 |
+> | **[[Pierre Bourdieu\|布迪厄]]关系社会学**<br>[[Ontological Complicity\|本体论共谋 (Ontological Complicity)]] | 剖析学者与教育行政人员如何在具身性的共谋关系中，于潜意识中共同维护大师学说的[[Champ\|场域]]现状，增加打破现状的阻力。 |
 > | **卡拉汉历史效率分析**<br>[[Cult of Efficiency\|效率崇拜]] | 作为核心历史类比，解释二十一世纪的[[John Hattie\|哈蒂]]品牌崇拜如何重演 20 世纪初美国公立教育对泰勒制的盲目引入。 |
 > | **管理修辞分类学**<br>[[Rational-Control Rhetoric\|理性/控制修辞 (Rational/Control Rhetoric)]] | 诊断教育系统在面临考试成绩（NAPLAN/[[PISA]]）慢性下滑时，如何出于规避衰退的本能，转向对确定性数据与标准方法的行政饥渴。 |
 
@@ -191,9 +192,9 @@ updated: 2026-11-19
 
 ### 步骤四：规范反思——教育复杂性、非单一性与民主对话的呼唤
 
-正如唐莫耶和加洛韦（Donmoyer & Galloway, 2010）指出，没有任何研究能够以决定性的方式告诉我们“在高度独特和复杂的教育情境中什么有效”。教育工作本身不是单一的，师生和学校的关系也不是单一的。在教育和社会科学中追求一门“大一统理论”（theory of everything）本身就是极其成疑的尝试。
+正如唐莫耶和加洛韦（Donmoyer & Galloway, 2010）指出，没有任何研究能够以决定性的方式告诉我们“在高度独特和复杂的教育情境中什么有效”。教育工作本身具有多维复杂性，师生和学校的关系同样高度多样。在教育和社会科学中追求一门“大一统理论”（theory of everything）本身就是极其成疑的尝试。
 
-将哈蒂的 mega-analysis 奉为不可置疑的标准，假定元分析的样本是绝对稳定和等值的，并强行向学校推行单一版本的教育模式，极大地窄化了民主的对话与论辩。澳大利亚学校领导力社群需要的是更严谨、更稳健的研究，以及更重要的对话与辩论，而不是盲目顺从于某一个特定的教父。
+将哈蒂的 mega-analysis 奉为不可置疑的标准，假定元分析的样本是绝对稳定和等值的，并强行向学校推行单一版本的教育模式，极大地窄化了民主的对话与论辩。澳大利亚学校领导力社群亟需更严谨、更稳健的研究以及充分的对话与辩论，应避免盲目顺从于某一个特定的教父。
 
 ---
 
@@ -216,7 +217,7 @@ updated: 2026-11-19
 > [!finding-cards] 核心发现
 > 1. **理性修辞的主导与[[School Leadership\|学校领导力]]的行政退化** 澳大利亚在面临 NAPLAN 和 [[PISA]] 成绩缓慢下滑时，行政系统出于规避衰退的理性恐慌，将改进窄化为寻找某种标准化、确定性的技术工具，[[John Hattie\|哈蒂]]的VL填补了管理者的“行政[[Discourse|话语]]饥渴”。
 > 2. **哈蒂品牌商业帝国的建立与学校自我合规** 哈蒂自 2009 年起与 ACEL and [[Corwin Press|Corwin]] 出版公司结盟，将学术理论包装为高度排他性的商业培训品牌，导致大量学校为谋求合规而自我标识为“哈蒂学校”。
-> 3. **数据账本与[[Neo-Taylorism\|新泰勒主义]]微观控制的制度深锁** 哈蒂[[Effect Size\|效应量]]账本将复杂的教学体验降维为 d = 0.40 的度量衡，且通过哈蒂担任 [[Australian Institute for Teaching and School Leadership\|AITSL]] 主席的身份内嵌于国家教师与校长专业标准中，实现了“无数据即无学习”的微观监控，构成了教师去专业化与[[Cognitive Deskilling|去技能化]]的新泰勒主义管理悲剧。
+> 3. **数据账本与[[Neo-Taylorism\|新泰勒主义]]微观控制的制度深锁** 哈蒂[[Effect Size\|效应量]]账本将复杂的教学体验降维为 d = 0.40 的度量衡，且通过哈蒂担任 [[Australian Institute for Teaching and School Leadership\|AITSL]] 主席的身份内嵌于国家教师与校长专业标准中，实现了“无数据即无学习”的微观监控，构成了[[Deprofessionalisation|教师去专业化]]与[[Cognitive Deskilling|去技能化]]的新泰勒主义管理悲剧。
 
 > [!stat-cards]- 核心数据
 > - **800** 哈蒂[[Meta-meta-analysis\|元-元分析]]所整合的[[Meta-analysis\|元分析]]总数（项），共包含 52,637 项独立实证研究，涉及约 2.4 亿学生样本。
@@ -253,9 +254,9 @@ updated: 2026-11-19
 ---
 
 > [!warning] 批判边界与方法论定位
-> - **非针对[[John Hattie\|哈蒂]]的方法论技术评估** 明确声明，本文绝非对哈蒂个人或其分析质量的方法论技术质询（这些工作已由 Snook et al., 2009; Higgins & Simpson, 2011; Terhart, 2011 等人完成），而是专注于剖析“使大师崛起及其工作被广泛接受的社会与组织条件”。
-> - **经验基础的地理局限** 本研究的经验性观察主要锚定在澳大利亚特定的政策、组织与历史环境下（但作者声称其理论论证超越地理边界，对其他同样具有[[Neoliberalism|新自由主义]]管理主义倾向的系统同样适用）。
-> - **不对[[Meta-meta-analysis\|元-元分析]]进行具体的技术纠错** 文章未对哈蒂的[[Meta-analysis\|元分析]]如何进行具体的[[Causality\|因果推断]]、选择性偏差或重复计算进行数学上的微观纠错，而是将其直接作为社会学意义上的意识形态证据来进行组织[[Discourse Analysis\|话语分析]]。
+> - **非针对[[John Hattie\|哈蒂]]的方法论技术评估** 伊科特明确声明，该研究不针对哈蒂个人或其分析质量进行方法论技术质询（这些工作已由 Snook et al., 2009; Higgins & Simpson, 2011; Terhart, 2011 等人完成），其研究重心在于剖析“使大师崛起及其工作被广泛接受的社会与组织条件”。
+> - **经验基础的地理局限** 本研究的经验性观察主要锚定在澳大利亚特定的政策、组织与历史环境下（但伊科特声称其理论论证超越地理边界，对其他同样具有[[Neoliberalism|新自由主义]]管理主义倾向的系统同样适用）。
+> - **不对[[Meta-meta-analysis\|元-元分析]]进行具体的技术纠错** 该研究未对哈蒂的[[Meta-analysis\|元分析]]如何进行具体的[[Causality\|因果推断]]、选择性偏差或重复计算进行数学上的微观纠错，直接将其作为社会学意义上的意识形态证据来进行组织[[Discourse Analysis\|话语分析]]。
 
 > [!note] 外部回应与后续争议
 > - **哈蒂的自我声辩** 在同一期期刊中，[[John Hattie\|约翰·哈蒂]]发表了回应文章 [[Argument_Hattie_2017_SLM\|Hattie (2017)]]，矢口否认了“教父/[[Cult of the Guru\|大师崇拜]]”的指控，辩称其只关注证据本身。

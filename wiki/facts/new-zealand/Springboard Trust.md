@@ -9,7 +9,7 @@ subtype: organization
 region: "new-zealand"
 fact_region: "new-zealand"
 fact_kind: "organization"
-fact_related_count: 16
+fact_related_count: 17
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
@@ -25,6 +25,7 @@ tags:
 related_concepts:
   - "[[Venture Philanthropy]]"
   - "[[Deficit Framing]]"
+  - "[[Deprofessionalisation]]"
   - "[[Alienation]]"
   - "[[Document]]"
   - "[[School Leadership]]"
@@ -118,7 +119,7 @@ updated: 2026-12-07
 
 > [!debates] 核心争议交锋
 >
-> > [!axis] 管理技能支持 vs [[Deficit Framing|缺陷框架]]与去专业化
+> > [!axis] 管理技能支持 vs [[Deficit Framing|缺陷框架]]与[[Deprofessionalisation|去专业化]]
 > > 引入商界人士辅导公立学校校长是否真正解决了教育危机。
 > >
 > > - **批评视角（批判教育社会学）** 跳板信托模式将薄弱学校困境单向归咎于校长缺乏商业规划技能的“缺陷框架”，掩盖了公费财政拨款不足与贫困隔离等结构性矛盾；不懂教育规律的银行家对校长进行辅导，[[Alienation|异化]]了教育领导力的育人本职。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, p. 38)]]

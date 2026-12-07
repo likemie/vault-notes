@@ -11,7 +11,7 @@ aliases:
 summary: "将教育目标与学习产出按认知、情感与动作技能三领域分层解构的经典课程与评价理论框架，认知领域以六级思维阶梯（识记、理解、应用、分析、评价、创造）与二维知识-认知过程矩阵为核心，支撑教学设计、目标对齐与实证测量。"
 type: theory
 theory_field: "curriculum"
-theory_related_count: 47
+theory_related_count: 48
 theory_related_level: 4
 theory_related_stars: "💎⭐"
 theory_related_color: "#fce7f3"
@@ -56,6 +56,7 @@ related_concepts:
   - "[[Scoring Rubrics]]"
   - "[[Cooperative Learning]]"
   - "[[SOLO Taxonomy]]"
+  - "[[Deprofessionalisation]]"
 related_theories:
   - "[[Dynamic Knowledge and Learning Model]]"
 related_methods:
@@ -77,7 +78,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-08-25
-updated: 2026-12-05
+updated: 2026-12-07
 ---
 
 ---
@@ -89,7 +90,7 @@ updated: 2026-12-05
 > - **知识位置** 始于 1950 年代芝加哥大学教育心理学传统（Benjamin Bloom et al.），后经 Anderson 与 Krathwohl 等人于 2001 年系统修订为二维认知过程框架。
 
 > [!claim] 核心主张
-> 认知[[Learning Outcomes|学习成果]]并非均质的单一整体，而是由不同层级的知识类型（事实、概念、程序、[[Metacognition\|元认知]]）与认知加工过程（记忆、理解、应用、分析、评价、创造）交叉建构的层级网络；高阶认知能力的形成依托于低阶知识的有效掌握，而教学效能的最大化取决于课程目标、教学规程与评估手段在二维认知矩阵上的精确对齐。[[Argument_Hughes_2014_JRIE\|(Hughes, 2014, pp. 33–35)]]; [[Argument_Liu_2026_CHBR\|(Liu et al., 2026, pp. 2, 5)]]
+> 认知[[Learning Outcomes|学习成果]]是由不同层级的知识类型（事实、概念、程序、[[Metacognition\|元认知]]）与认知加工过程（记忆、理解、应用、分析、评价、创造）交叉建构的异质性二维层级网络；高阶认知能力的形成依托于低阶知识的有效掌握，而教学效能的最大化取决于课程目标、教学规程与评估手段在二维认知矩阵上的精确对齐。[[Argument_Hughes_2014_JRIE\|(Hughes, 2014, pp. 33–35)]]; [[Argument_Liu_2026_CHBR\|(Liu et al., 2026, pp. 2, 5)]]
 
 > [!citation-card] 关键表述
 > 修订版布鲁姆分类法将知识维度（事实、概念、程序与元认知知识）与认知过程维度（记忆、理解、应用、分析、评价与创造）交叉组合为二维分类矩阵，为审视课程指令词是否从被动接收推进到主动批判与创新提供了规范标准。[[Argument_Hughes_2014_JRIE\|(Hughes, 2014, pp. 33–35)]]
@@ -121,7 +122,7 @@ updated: 2026-12-05
 >   > - **[[Meta-analysis\|元分析]]实证证据（[[Argument_Liu_2026_CHBR\|Liu et al., 2026]]）** AI [[AI Agent in Education\|智能体]]干预在技能类结果（$g = 0.391, p < .001$）和知识类结果（$g = 0.344, p = .026$）上获得稳定显著增益，而在高阶思维（$g = 0.540, p = .066$）上表现出极高异质性（$I^2 = 95.4\%$）。[[Argument_Liu_2026_CHBR\|(Liu et al., 2026, p. 7)]]
 >   > - **[[Meta-analysis\|元分析]]实证证据（[[Argument_Zhao_2025_JIntell\|Zhao et al., 2025]]）** 依据修订版布鲁姆高阶认知层级细化检验生成式 AI 促学成效，证实技术对程序排错与方案推演为主的[[Problem Solving\|问题解决能力]]（$g = 0.745$）和证据审视为主的[[Critical Thinking\|批判性思维]]（$g = 0.691$）赋能显著，而对顶层综合与独创为核心的[[Creativity\|创造力]]（$g = 0.444$）提升相对有限（组间[[Heterogeneity\|异质性]] $Q_b = 4.961, df = 2, p = 0.084$），实证检验了智能技术在高阶思维不同层级上的赋能级差。[[Argument_Zhao_2025_JIntell\|(Zhao et al., 2025, pp. 10–11)]]
 > - **前提二** 教学工具与技术形态对不同认知层级的赋能机制存在匹配边界：结构化提示易于优化程序技能，但高阶探究必须依赖显性教学法[[Scaffolding\|脚手架]]协同。
-> - **推导** 任何教学法或教育技术干预都不是普遍均质有效的；其成效必须置于布鲁姆认知目标分类框架下分解评估，否则极易掩盖高阶思维与低阶程序之间的结构性效能分化。[[Argument_Liu_2026_CHBR\|(Liu et al., 2026, pp. 10–13)]]
+> - **推导** 教学法与教育技术干预的成效随目标认知层级而异，难以一概而论；其效果必须置于布鲁姆认知目标分类框架下分解评估，否则极易掩盖高阶思维与低阶程序之间的结构性效能分化。[[Argument_Liu_2026_CHBR\|(Liu et al., 2026, pp. 10–13)]]
 
 > [!mechanism-map]- 认知目标分类与教学对齐机制图
 > ```mermaid
@@ -209,4 +210,4 @@ updated: 2026-12-05
 > - [[Argument_Unal_2026_JECR\|Ünal et al. (2026)]] 依托布鲁姆目标分类学与五维 HOTS 架构，综合 19 项 AIEd 一阶[[Meta-analysis\|元分析]]评估人工智能对分析、评价等高阶认知产出的干预成效。
 > - [[Argument_Zhao_2025_JIntell\|Zhao et al. (2025)]] 依修订版布鲁姆分类学，将生成式 AI 促学成效分为[[Critical Thinking\|批判性思维]]（g = 0.691）、[[Problem Solving\|问题解决]]（g = 0.745）与[[Creativity\|创造力]]（g = 0.444）三个层级。
 > - [[Argument_Qvortrup_2015_Paideia\|Qvortrup (2015)]] 深入反思 Bloom 分类学与 [[SOLO Taxonomy\|SOLO]] 模型在界定表层与深层知识时的理论局限，提出[[Dynamic Knowledge and Learning Model\|动态知识与学习模型]]。
-> - [[Argument_Golovchin_2019_ESC\|Golovchin (2019)]] 梳理教学思想史，探讨布鲁姆分类学作为传统教学论五支柱之一在维护系统化知识传授与抵御激进教师去专业化中的规范功能。
+> - [[Argument_Golovchin_2019_ESC\|Golovchin (2019)]] 梳理教学思想史，探讨布鲁姆分类学作为传统教学论五支柱之一在维护系统化知识传授与抵御激进[[Deprofessionalisation|教师去专业化]]中的规范功能。

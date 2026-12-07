@@ -10,7 +10,7 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 14
+fact_related_count: 17
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
@@ -27,9 +27,12 @@ tags:
 related_concepts:
   - "[[Normal School]]"
   - "[[Educational Brokerage Agency]]"
+  - "[[Academisation]]"
   - "[[Policy Network]]"
+  - "[[Deprofessionalisation]]"
   - "[[Research Translation]]"
   - "[[Research Utilization]]"
+  - "[[Teacher Qualifications]]"
 related_theories: []
 related_methods: []
 related_instruments: []
@@ -48,7 +51,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-17
-updated: 2026-10-16
+updated: 2026-12-07
 ---
 
 ---
@@ -57,10 +60,10 @@ updated: 2026-10-16
 > **美国[[Normal School\|师范教育]]学院协会（American Association of Colleges for Teacher Education, AACTE）** 是美国高等教育与教育学专业人员培养领域的全国性首要联盟（501(c)(3)）。协会代表全美 800 多所设有教育学院、教师培养系所及师范专业的高等院校，通过倡导基于循证实践的高质量职前培养体系，充当连接大学师范学术界与联邦/州立法中枢的关键[[Educational Brokerage Agency\|教育知识经纪机构]]。[[Argument_Serpell_2020_EducPsychol\|(Serpell, 2020, p. 45)]]
 
 > [!org-context] 机构背景
-> - **成立时间与创设背景** 1948 年由全美师范学院协会（American Association of Teachers Colleges）、全美[[Committee for the Accreditation of Teacher Education\|教师教育认证委员会]]等数个历史性师范专业团体合并创立，旨在推动战后美国教师教育的学术化、正规化与高等教育一体化整合。
+> - **成立时间与创设背景** 1948 年由全美师范学院协会（American Association of Teachers Colleges）、全美[[Committee for the Accreditation of Teacher Education\|教师教育认证委员会]]等数个历史性师范专业团体合并创立，旨在推动战后美国教师教育的[[Academisation|学术化]]、正规化与高等教育一体化整合。
 > - **总部地点与辐射网络** 总部设于美国华盛顿特区，常设联邦政策与政府关系团队，直接对接国会山[[Policy Network\|政策网络]]；会员机构每年培养出全美超过三分之二的新入职公立学校教师与专业教育人员。
 > - **法人属性与经费基础** 独立无党派非营利专业法人；经费主要来自会员院校年会费、专业出版与全国年度认证研讨会收益，以及来自慈善基金会和联邦研究机构的专项发展资助。
-> - **核心宗旨与法定职责** 维护和提升全美教育专业人才准备的高标准；通过严谨实证数据倡导公共教育投资；推动教育者队伍的种族多元化与公平全纳，抵制削弱教师准入门槛的“去专业化”政策倾向。
+> - **核心宗旨与法定职责** 维护和提升全美教育专业人才准备的高标准；通过严谨实证数据倡导公共教育投资；推动教育者队伍的种族多元化与公平全纳，抵制削弱教师准入门槛的“[[Deprofessionalisation|去专业化]]”政策倾向。
 
 ---
 
@@ -92,7 +95,7 @@ updated: 2026-10-16
 
 > [!finding-cards] 中介动员与[[Research Utilization\|知识利用]]
 > - **作为高校象牙塔与立法中枢的桥梁** 在 [[Argument_Serpell_2020_EducPsychol\|Serpell (2020)]] 的政策生态分析中，AACTE 被列为与 [[American Council on Education\|ACE]]、[[The Education Trust\|EdTrust]] 并立的最具代表性的教育专业中介机构之一。这些机构深谙立法痛点与政治语言，能够使分散在大学象牙塔中的个别研究成果聚合成代表行业共识的强大政治声浪。[[Argument_Serpell_2020_EducPsychol\|(Serpell, 2020, p. 45)]]
-> - **遏制去专业化浪潮的制度屏障** 凭借详实的循证审查，AACTE 有力驳斥了“只要具备学科知识无需经过教育学培训即可胜任教学”的激进市场化假设，确保了专业教育学实习与儿童发展心理学课程在各州教师资格认证中的法定核心地位。
+> - **遏制去专业化浪潮的制度屏障** 凭借详实的循证审查，AACTE 有力驳斥了“只要具备学科知识无需经过教育学培训即可胜任教学”的激进市场化假设，确保了专业教育学实习与儿童发展心理学课程在各州[[Teacher Qualifications|教师资格]]认证中的法定核心地位。
 
 ---
 

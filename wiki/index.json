@@ -22843,6 +22843,16 @@
     ]
   },
   {
+    "title": "Deprofessionalisation",
+    "type": "concept",
+    "path": "wiki/concepts/teacher-education/Deprofessionalisation.md",
+    "aliases": [
+      "去专业化",
+      "教师去专业化",
+      "Deprofessionalization"
+    ]
+  },
+  {
     "title": "Engagement in and with Research",
     "type": "concept",
     "path": "wiki/concepts/teacher-education/Engagement in and with Research.md",
@@ -33598,6 +33608,14 @@
     ]
   },
   {
+    "title": "George Lilley",
+    "type": "person",
+    "path": "wiki/persons/australia/George Lilley.md",
+    "aliases": [
+      "乔治·利利"
+    ]
+  },
+  {
     "title": "John Biggs",
     "type": "person",
     "path": "wiki/persons/australia/John Biggs.md",
@@ -42362,6 +42380,16 @@
       "High Impact Teaching Strategies"
     ],
     "subtype": "policy"
+  },
+  {
+    "title": "Middle Years Literacy and Numeracy Support",
+    "type": "fact",
+    "path": "wiki/facts/australia/Middle Years Literacy and Numeracy Support.md",
+    "aliases": [
+      "MYLNS",
+      "中年段读写与算术支持倡议"
+    ],
+    "subtype": "program"
   },
   {
     "title": "Monash Q Project",

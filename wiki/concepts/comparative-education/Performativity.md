@@ -9,10 +9,10 @@ aliases:
 summary: "Lyotard 提出的输入输出效率原则与 Ball 发展的教育治理规训技术，要求社会系统与教育主体不断优化表现并以高度可见的方式生产合规证明，在微观上导致专业道德空心化与表演性危机，在宏观治理中促成证据的象征性公关与仪式化虚饰。"
 type: concept
 domain: "comparative-education"
-related_count: 48
-related_level: 4
-related_stars: "💎⭐"
-related_color: "#fdba74"
+related_count: 52
+related_level: 5
+related_stars: "💎⭐⭐"
+related_color: "#fecdd3"
 tags:
   - theme/global-education-governance
   - theme/network-society
@@ -45,6 +45,7 @@ related_concepts:
   - "[[Space of Flows]]"
   - "[[Professional Judgment]]"
   - "[[Evidence-Based Education]]"
+  - "[[Evidence-Based Teaching]]"
   - "[[Visible Learning]]"
   - "[[Success Criteria]]"
   - "[[Lifelong Learning]]"
@@ -56,10 +57,12 @@ related_theories:
 related_methods:
   - "[[Analytic Framework]]"
 related_instruments:
+  - "[[Framework for Teaching]]"
   - "[[Assessment Tools for Teaching and Learning]]"
 related_persons:
   - "[[Jean-François Lyotard]]"
   - "[[Stephen Ball]]"
+  - "[[Charles Taylor]]"
   - "[[Jason Beech]]"
   - "[[Ray Pawson]]"
   - "[[Manuel Castells]]"
@@ -72,12 +75,13 @@ related_arguments:
   - "[[Argument_Beech_2009_CE]]"
   - "[[Argument_Johnson_2023_CritEduc]]"
   - "[[Argument_Campbell_2026_JPCC]]"
+  - "[[Argument_Lilley_2022_TeacherExpertise]]"
   - "[[Argument_McKnight_2020_Discourse]]"
   - "[[Argument_Partaken_2022_Springer]]"
 confidence: high
 status: active
 created: 2026-06-09
-updated: 2026-11-15
+updated: 2026-12-07
 ---
 
 ---
@@ -106,7 +110,7 @@ updated: 2026-11-15
 > [!boundary]- 概念边界
 > - 不等于 **测量反应性（[[Performativity of Measurement]]）** — 测量反应性聚焦指标设定引发的应试扭曲与合规博弈（Goodhart 定律）；操演性探讨的是以可见性与通约化重塑组织主体道德灵魂的社会规训体系。
 > - 不等于 **身份操演性（Performative Identity）** — 性别与文化研究中的操演性聚焦身体重复实践建构主体；治理操演性聚焦审计系统对机构效能与劳动产出的数字通约控制。
-> - 不等于 **单纯的科学管理（[[Neo-Taylorism]]）** — 新泰勒制关注动作分解与工时测定；表演性更进一步要求行动者主动内化外部审查标准，制造出用于展示的光鲜合规档案。
+> - 不等于 **单纯的科学管理（[[Neo-Taylorism]]）** — 新[[Charles Taylor|泰勒]]制关注动作分解与工时测定；表演性更进一步要求行动者主动内化外部审查标准，制造出用于展示的光鲜合规档案。
 
 ---
 
@@ -157,10 +161,10 @@ updated: 2026-11-15
 ---
 
 > [!concept-proposition] 命题三｜工业清单移植与形式主义板书打卡构成当代[[Evidence-Based Education|循证教育]]改革的表演性异化
-> **清单管理与打卡式表演危机** 探讨去情境化的循证教学策略清单如何被异化为行政巡查问责的打卡工具，破坏师生真实学习共同体。
+> **清单管理与打卡式表演危机** 探讨去情境化的[[Evidence-Based Teaching|循证教学]]策略清单如何被异化为行政巡查问责的打卡工具，破坏师生真实学习共同体。
 
 > [!claim] [[Argument_Johnson_2023_CritEduc|Johnson and Janzen (2023)]]
-> **[[Neo-Taylorism|新泰勒主义]]与形式主义板书打卡的实践异化** 约翰逊与詹岑结合澳大利亚维多利亚州推行《[[Visible Learning|可见的学习]]》高影响力教学策略（[[Victorian HITS and Literacy Toolkit|HITS]]）的案例，揭示了表演性在当代[[Evidence-Based Education|循证教育]]改革中的具体变体：教师被行政命令强制要求在上课铃响前必须在教室白板上端正抄写当堂课题与[[Learning Intentions|学习意图]]（Learning Intentions and [[Success Criteria]]），否则在行政巡堂中便会被扣分问责。这一规定将丰富的教学导入矮化为僵化的形式主义打卡；当教学质量被等同于是否执行了规定清单时，教师根据课堂现场氛围机智施教的专业能动性被彻底剥夺，学校内部的同僚合作信任让位于对合规证据的防卫性自保，诱发大面积的教师流失与职业倦怠。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, pp. 28–30)]] 同类基层观察亦见于维多利亚州数学课堂：Buckley Park College 将教学框架定为不可谈判的承诺，教师却反馈其顺从流于表面应付；更有教师在学生高度投入且教材标题明确的情况下，仅因未在黑板抄写学习目标而被判课堂评估不合格（[[Argument_Lilley_2022_TeacherExpertise|Lilley, 2022, pp. 45–46, 54]]）。
+> **[[Neo-Taylorism|新泰勒主义]]与形式主义板书打卡的实践异化** 约翰逊与詹岑结合澳大利亚维多利亚州推行《[[Visible Learning|可见的学习]]》高影响力教学策略（[[Victorian HITS and Literacy Toolkit|HITS]]）的案例，揭示了表演性在当代[[Evidence-Based Education|循证教育]]改革中的具体变体：教师被行政命令强制要求在上课铃响前必须在教室白板上端正抄写当堂课题与[[Learning Intentions|学习意图]]（Learning Intentions and [[Success Criteria]]），否则在行政巡堂中便会被扣分问责。这一规定将丰富的教学导入矮化为僵化的形式主义打卡；当教学质量被等同于是否执行了规定清单时，教师根据课堂现场氛围机智施教的专业能动性被彻底剥夺，学校内部的同僚合作信任让位于对合规证据的防卫性自保，诱发大面积的教师流失与职业倦怠。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, pp. 28–30)]] 同类基层观察亦见于维多利亚州数学课堂：Buckley Park College 将[[Framework for Teaching|教学框架]]定为不可谈判的承诺，教师却反馈其顺从流于表面应付；更有教师在学生高度投入且教材标题明确的情况下，仅因未在黑板抄写学习目标而被判课堂评估不合格（[[Argument_Lilley_2022_TeacherExpertise|Lilley, 2022, pp. 45–46, 54]]）。
 
 ---
 

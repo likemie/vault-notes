@@ -8,10 +8,10 @@ aliases:
 summary: "学校管理中聚焦课程、教学与评估核心系统，直接参与教师专业学习与发展以提升学生学业成就的学校领导模式；在学校效能与循证证据推动下成为主流范式，但在微观实践中面临校长日常工时碎片化冲突，并在政商网络推动下呈现向可见学习效应量账本与新泰勒主义微观规训异化的治理风险。"
 type: concept
 domain: "educational-leadership-administration"
-related_count: 38
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 40
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 tags:
   - field/educational-leadership-administration
   - theme/instructional-leadership
@@ -23,6 +23,8 @@ related_concepts:
   - "[[Alienation]]"
   - "[[Transformative Leadership]]"
   - "[[Neo-Taylorism]]"
+  - "[[Instructional Design]]"
+  - "[[Deprofessionalisation]]"
   - "[[Feedback]]"
   - "[[Learning Progression]]"
   - "[[Within-School Variance]]"
@@ -65,7 +67,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-09
-updated: 2026-11-21
+updated: 2026-12-07
 ---
 
 ---
@@ -84,9 +86,9 @@ updated: 2026-11-21
 > *Robinson et al. (2008) reignited interest in instructional leadership... but failed to solve the micro-technical question of what teachers do in classrooms. Hattie’s effect size ledger filled this void, providing managers with an intermediary for scientific management.*
 
 > [!boundary]- 概念边界
-> - 不等于 [[Transformative Leadership|变革型领导力]] — 变革型领导力侧重组织整体愿景塑造、文化变革与成员情感激励，对学业产出的影响主要为间接路径；教学领导力直接介入课堂教学设计、课程评价与教师专业研修。
+> - 不等于 [[Transformative Leadership|变革型领导力]] — 变革型领导力侧重组织整体愿景塑造、文化变革与成员情感激励，对学业产出的影响主要为间接路径；教学领导力直接介入课堂[[Instructional Design|教学设计]]、课程评价与教师专业研修。
 > - 不等于纯粹科层行政管理 — 纯科层管理将校长定位于行政总监（CEO），关注流程合规与资源调度；教学领导力强调深入教研现场与课堂微观互动。
-> - 不适用于去专业化的量化打卡控制 — 当教学领导力被降格为依据外部效应量清单对教师进行微观打卡与新[[Charles Taylor|泰勒]]主义规训时，背离了支持教师专业发展的本质属性。
+> - 不适用于[[Deprofessionalisation|去专业化]]的量化打卡控制 — 当教学领导力被降格为依据外部效应量清单对教师进行微观打卡与新[[Charles Taylor|泰勒]]主义规训时，背离了支持教师专业发展的本质属性。
 
 ---
 
@@ -162,7 +164,7 @@ updated: 2026-11-21
 > [!dev-timeline] 概念演变
 > - **20世纪初 — 行政与教学二分确立** 库伯利（Ellwood Cubberly）等行政学者确立行政与教学二分法，将校长定位于学校首席执行官（CEO），造成学校管理中日常行政与教学指导的长期脱节。[[Argument_Eacott_2017_SLM|(Eacott, 2017, p. 416)]]
 > - **1970s–1980s — [[School Effectiveness|学校效能]]运动的学术呼吁** 学校效能与学校改进运动兴起，学者主张克服企业化管理倾向，倡导将教育与教学重新注入学校领导力实践。[[Argument_Eacott_2017_SLM|(Eacott, 2017, pp. 416–417)]]
-> - **2008 — 元分析实证奠基与[[Paradigm|范式]]确立** 罗宾逊等（Robinson et al., 2008）发表元分析，证实教学领导力对学生学业成绩的提升效能显著优于变革型领导力，确立了其当代主导地位。[[Argument_Eacott_2017_SLM|(Eacott, 2017, p. 417)]]
+> - **2008 — 元分析实证支持与[[Paradigm|范式]]确立** 罗宾逊等（Robinson et al., 2008）发表元分析，证实教学领导力对学生学业成绩的提升效能显著优于变革型领导力，确立了其当代主导地位。[[Argument_Eacott_2017_SLM|(Eacott, 2017, p. 417)]]
 > - **2010s 至今 — 效应量账本与新泰勒主义批判** 埃考特（[[Argument_Eacott_2017_SLM|Eacott, 2017]]）等批判学者揭示教学领导力在面对实践操作空白时，被哈蒂可见学习等商业品牌转译为效应量账本，退化为行政监控与去专业化工具。[[Argument_Eacott_2017_SLM|(Eacott, 2017, pp. 418–420)]]
 
 ---
@@ -221,7 +223,7 @@ updated: 2026-11-21
 > | [[Visible Learning]] | 概念 | 为教学领导力提供大规模二阶综合效应量中介，但在实践中诱发了数据账本化弊端。 |
 > | [[Neo-Taylorism]] | 概念 | 批判视角揭示教学领导力异化为标准化动作清单与外部微观监控的新泰勒主义倾向。 |
 > | [[Cult of the Guru]] | 概念 | 批判教育界盲从学术明星与商业化领导力现成处方的大师崇拜现象。 |
-> | [[Viviane Robinson]] | 人物 | 领导力元分析奠基学者，通过经验数据确立教学领导力五大核心实践维度与效应量梯队。 |
+> | [[Viviane Robinson]] | 人物 | 领导力元分析代表学者，通过经验数据确立教学领导力五大核心实践维度与效应量梯队。 |
 > | [[Scott Eacott]] | 人物 | 运用[[Cult of Efficiency\|效率崇拜]]框架系统批判教学领导力异化为新泰勒主义科学管理的主要学者。 |
 
 ---

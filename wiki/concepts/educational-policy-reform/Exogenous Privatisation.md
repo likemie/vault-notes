@@ -10,7 +10,7 @@ aliases:
 summary: "由斯蒂芬·鲍尔与德博拉·尤德尔界定的教育私有化核心形态，特指通过合同承包、公私伙伴关系（PPP）、特许学校以及购买教育管理组织（EMO）服务，将公共教育的基础设施、教学交付、评价研发乃至政策制定权全面向私营资本和非民选精英网络开放。当代外生私有化呈现出以免税信托控股营利实体的双层法人避税架构，并进一步演变为国家教育立法议程本身的隐性私有化。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 24
+related_count: 25
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Venture Philanthropy]]"
   - "[[Policy Network]]"
   - "[[Educational Privatisation]]"
+  - "[[Deprofessionalisation]]"
   - "[[Network Governance]]"
   - "[[International Education]]"
   - "[[Transnational Education]]"
@@ -54,7 +55,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-17
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---
@@ -139,7 +140,7 @@ updated: 2026-11-19
 > **劳动政治与去工会化维度** 探讨特许学校外包如何成为瓦解教师集体权益与专业准入标准的政策手段。
 
 > [!claim] [[Stephen Ball|Ball, S.]] J.; Scott, J.
-> **[[Venture Philanthropy|风险慈善]]与劳动弹性化** 斯蒂芬·鲍尔与贾妮尔·[[James C. Scott|斯科特]]（Janelle Scott）指出，[[Venture Philanthropy|风险慈善]]基金会与跨国商业公司推崇特许学校，其深层政治目的是打破公立教师工会的统一集体谈判权。外生特许学校普遍享有雇佣豁免权，能够自主压低新手教师起薪、取消终身教职并延长法定工作时间，以实现高度弹性化的企业用工制度，从而将公立教育系统的教师劳动彻底去专业化。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, pp. 46–48, 54–57)]]
+> **[[Venture Philanthropy|风险慈善]]与劳动弹性化** 斯蒂芬·鲍尔与贾妮尔·[[James C. Scott|斯科特]]（Janelle Scott）指出，[[Venture Philanthropy|风险慈善]]基金会与跨国商业公司推崇特许学校，其深层政治目的是打破公立教师工会的统一集体谈判权。外生特许学校普遍享有雇佣豁免权，能够自主压低新手教师起薪、取消终身教职并延长法定工作时间，以实现高度弹性化的企业用工制度，从而将公立教育系统的教师劳动彻底[[Deprofessionalisation|去专业化]]。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, pp. 46–48, 54–57)]]
 
 ---
 
@@ -196,7 +197,7 @@ updated: 2026-11-19
 > | [[Dual-Entity Legal Structure]] | 概念 | 外生私有化实体普遍采用的“免税信托 + 营利子公司”避税与防审计法人工具。 |
 > | [[Educational Management Organisation]] | 概念 | 外生私有化的商业执行主体，全面接管公立学校日常运营与教学交付。 |
 > | [[Policy Entrepreneur]] | 概念 | 在政商旋转门中穿梭，推动特许办学立法并获取商业特许合同的核心精英行动者。 |
-> | [[Stephen Ball]] | 人物 | 奠基者，与尤德尔共同提出外生私有化概念并深刻批判全球教育商业化。 |
+> | [[Stephen Ball]] | 人物 | 概念提出者，与尤德尔共同提出外生私有化概念并深刻批判全球教育商业化。 |
 > | [[John O'Neill]] | 人物 | 核心研究者，实证揭示特许学校双层法人架构与政策制定权私有化机制。 |
 > | [[Partnership Schools Kura Hourua]] | 政策事实 | 新西兰特许学校政策，外生私有化立法俘获与公共预算定向输送的标志性案例。 |
 > | [[Cognition Education]] | 机构事实 | 典型的新西兰双层架构教育管理组织，展示了公共经常性税收向私企利润的转化。 |

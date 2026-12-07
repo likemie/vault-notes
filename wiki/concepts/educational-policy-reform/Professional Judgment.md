@@ -6,9 +6,9 @@ aliases:
 summary: "教师在复杂、非线性的教学情境中整合研究证据、伦理标准、教育学原则与实践经验做出决策的核心专业能力，是 EIP 多源整合的枢纽与抵御技术官僚主义去专业化的关键防线。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 119
-related_level: 11
-related_stars: "💎💎💎⭐⭐"
+related_count: 120
+related_level: 12
+related_stars: "💎💎💎💎"
 related_color: "#ddd6fe"
 tags:
   - professional-judgment
@@ -45,6 +45,7 @@ related_concepts:
   - "[[Teacher-as-Researcher]]"
   - "[[Neoliberalism]]"
   - "[[Governing by Numbers]]"
+  - "[[Deprofessionalisation]]"
   - "[[Discourse]]"
   - "[[Performance Pay]]"
   - "[[Cognitive Deskilling]]"
@@ -250,7 +251,7 @@ updated: 2026-12-07
 
 ---
 
-> [!concept-proposition] 命题二｜[[Neoliberalism|新自由主义]][[Governing by Numbers|数字治理]]与排行榜文化挤压价值审议并导致教师去专业化
+> [!concept-proposition] 命题二｜[[Neoliberalism|新自由主义]][[Governing by Numbers|数字治理]]与排行榜文化挤压价值审议并导致[[Deprofessionalisation|教师去专业化]]
 > **制度环境与去专业化危机** 揭示绩效主义、数字审计、商业洗白与自动化算法对教师专业判断空间的系统性剥夺。
 
 > [!claim] [[Argument_Wrigley_2018_BERJ\|Wrigley (2018)]]; [[Argument_Biesta_2010_SPE\|Biesta (2010)]]

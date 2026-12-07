@@ -7,10 +7,10 @@ aliases:
 summary: "哈蒂等学者界定的有效教学核心能力构念，通过 16 项典型特征打破教学能力依赖天赋的迷思，确立包括问题解决姿态、多维课堂知觉、形成性反馈与激发自律在内的可习得专业实践素养。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 28
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 34
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - concept/instruction
   - theme/teacher-quality
@@ -29,12 +29,17 @@ related_concepts:
   - "[[Self-Efficacy]]"
   - "[[Chain of Evidence]]"
   - "[[Visible Learning]]"
+  - "[[Teacher Expectations]]"
   - "[[Operationalization]]"
   - "[[Test-Based Accountability]]"
+  - "[[Discourse]]"
+  - "[[Professional Judgment]]"
   - "[[Variable]]"
   - "[[Effective Teaching]]"
   - "[[Teacher Clarity]]"
   - "[[Teacher Mindframes]]"
+  - "[[Student Attitude]]"
+  - "[[Evidence-Based Teaching]]"
 related_theories: []
 related_methods:
   - "[[Effect Size]]"
@@ -50,6 +55,7 @@ related_facts:
 related_arguments:
   - "[[Argument_Sarbiewska_2019_KiW]]"
   - "[[Argument_Zierer_2015_KAS]]"
+  - "[[Argument_Lilley_2022_TeacherExpertise]]"
 confidence: high
 status: draft
 created: 2026-11-10
@@ -119,20 +125,20 @@ updated: 2026-12-07
 > [!concept-proposition] 命题二｜专家型教师取决于 3E 专业素养与高挑战任务设计，与教龄累积和工时堆砌脱钩
 > **素养构成与考评纠偏** 探讨专家型教师如何融通学科、教育学与教学论能力，并说明按服役年资或工作时长衡量教师水平的制度盲区。
 
-> [!claim] [[Klaus Zierer|Zierer, K.]]
-> **3E 协同与挑战性迁移任务** 克劳斯·齐勒（Klaus Zierer）指出，专家型教师的核心在于将学科知识转化为学生可理解的语言，并与学习者建立平等对话与信任关系，契合 Gardner et al. (2005) 提出的 3E 专业素养观（卓越、伦理与投入）。现实中许多拥有二三十年教龄的教师仍停留在业余水平，而部分新手初登讲台即展露专家潜质；因此，按服役年资定级的国家考评制度与“工时越长越好”的实践迷思均缺乏学理依据。专家型教师的日常教学以关怀、掌控、清晰度与高挑战迁移任务为特征，与停留在机械复述任务的非专家形成鲜明分水岭。[[Argument_Zierer_2015_KAS|(Zierer, 2015, pp. 22–23)]]
+> [!claim] Zierer, K.
+> **3E 协同与挑战性迁移任务** [[Klaus Zierer|克劳斯·齐勒]]（Klaus Zierer）指出，专家型教师的核心在于将学科知识转化为学生可理解的语言，并与学习者建立平等对话与信任关系，契合 Gardner et al. (2005) 提出的 3E 专业素养观（卓越、伦理与投入）。现实中许多拥有二三十年教龄的教师仍停留在业余水平，而部分新手初登讲台即展露专家潜质；因此，按服役年资定级的国家考评制度与“工时越长越好”的实践迷思均缺乏学理依据。专家型教师的日常教学以关怀、掌控、清晰度与高挑战迁移任务为特征，与停留在机械复述任务的非专家形成鲜明分水岭。[[Argument_Zierer_2015_KAS|(Zierer, 2015, pp. 22–23)]]
 
 ---
 
 > [!dev-timeline] 概念演变
 > - **2003 — 典型特征体系确立** 约翰·哈蒂在 [[Australian Council for Educational Research|ACER]] 大会上发表《区分专家型教师与新手及熟练教师》，提炼出 16 项典型特征，奠定心理学构念基石。
-> - **2008–2012 — 效应量[[Chain of Evidence|证据链]]贯通** 哈蒂在《[[Visible Learning|可见的学习]]》中将教师行为（表达清晰度、反馈等）量化证实为高期望效应核心，确立专家素养对学业成就的直接贡献。
+> - **2008–2012 — 效应量[[Chain of Evidence|证据链]]贯通** 哈蒂在《[[Visible Learning|可见的学习]]》中将教师行为（表达清晰度、反馈等）量化证实为高[[Teacher Expectations|期望效应]]核心，确立专家素养对学业成就的直接贡献。
 > - **2017–至今 — 实践操作规程转化** 澳大利亚维多利亚州将专家素养[[Operationalization|操作化]]为 10 项“高影响教学策略”（[[Victorian HITS and Literacy Toolkit|HITS]]），推动该构念从理论特征走向常态化教学实践。
 
 ---
 
 > [!warning|limits] 适用局限
-> 专家素养的发挥高度依赖学校内部的教学支持性文化与自主权空间；在高利害标准化[[Test-Based Accountability|考试问责]]与繁重行政报表压力的环境下，教师的探究性与问题解决行为容易受到制度性抑制（[[Argument_Sarbiewska_2019_KiW|Sarbiewska, 2019, p. 120]]）。在澳大利亚维多利亚州，自 2017 年推行 [[Victorian HITS and Literacy Toolkit|HITS]] 与标准化教学模型后，校内原本促进跨学科交流的年末教师示范课被取消，狭义循证话语更将教师课堂经验贬斥为“偏见”或“轶事”，进一步压缩了教师专长与专业判断的发挥空间（[[Argument_Lilley_2022_TeacherExpertise|Lilley, 2022, pp. 46, 50–52]]）。
+> 专家素养的发挥高度依赖学校内部的教学支持性文化与自主权空间；在高利害标准化[[Test-Based Accountability|考试问责]]与繁重行政报表压力的环境下，教师的探究性与问题解决行为容易受到制度性抑制（[[Argument_Sarbiewska_2019_KiW|Sarbiewska, 2019, p. 120]]）。在澳大利亚维多利亚州，自 2017 年推行 [[Victorian HITS and Literacy Toolkit|HITS]] 与标准化教学模型后，校内原本促进跨学科交流的年末教师示范课被取消，狭义循证[[Discourse|话语]]更将教师课堂经验贬斥为“偏见”或“轶事”，进一步压缩了教师专长与[[Professional Judgment|专业判断]]的发挥空间（[[Argument_Lilley_2022_TeacherExpertise|Lilley, 2022, pp. 46, 50–52]]）。
 
 ---
 
@@ -154,9 +160,9 @@ updated: 2026-12-07
 > | [[Effective Teaching]] | 概念 | 专家型教师素养是落实高质量有效教学行为的核心实践主体。 |
 > | [[Teacher Clarity]] | 概念 | 专家型教师在课堂师生互动中稳定展现的高效应量教学表征之一。 |
 > | [[Visible Learning]] | 概念 | 哈蒂构建可见学习理论与提炼专家素养特征的重要理论母体。 |
-> | [[Teacher Mindframes]] | 概念 | 专家型教师在课堂态度、对话取向与循证自我评估层面的核心内在框架。 |
+> | [[Teacher Mindframes]] | 概念 | 专家型教师在课堂[[Student Attitude\|态度]]、对话取向与循证自我评估层面的核心内在框架。 |
 > | [[Victorian HITS and Literacy Toolkit]] | 事实 (政策) | 维多利亚州教育部将专家型教师素养操作化为十项高影响教学策略的政策载体。 |
-> | [[John Hattie]] | 人物 | 提炼 16 项专家型教师典型特征并推进循证教学研究的领衔学者。 |
+> | [[John Hattie]] | 人物 | 提炼 16 项专家型教师典型特征并推进[[Evidence-Based Teaching\|循证教学]]研究的领衔学者。 |
 > | [[Eric Hanushek]] | 人物 | 通过长周期实证计量证实高素养教师巨大增量收益的关键经济学家。 |
 > | [[Klaus Zierer]] | 人物 | 援引 3E 素养观与九项心智框架阐发专家型教师构念，批判按年资定级的考评迷思。 |
 

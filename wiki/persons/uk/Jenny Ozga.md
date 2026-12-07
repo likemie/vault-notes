@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 subtype: scholar
 person_region: "uk"
-person_related_count: 21
+person_related_count: 23
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Neoliberalism]]"
   - "[[European Education Space]]"
   - "[[School Inspection]]"
+  - "[[Deprofessionalisation]]"
   - "[[Positivism]]"
   - "[[Knowledge Transfer]]"
   - "[[Early-Career Researchers]]"
@@ -49,6 +50,7 @@ related_methods:
 related_instruments: []
 related_persons: []
 related_facts:
+  - "[[European Education]]"
   - "[[PISA]]"
   - "[[Comparative and International Education Society]]"
   - "[[Economic and Social Research Council]]"
@@ -58,13 +60,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-21
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 英国著名教育社会学家与政策分析学者，牛津大学教育学系社会政策荣休讲座教授（Professor of Sociology of Education），英国国家学术院院士（Fellow of the British Academy, FBA），欧洲教育研究协会（EERA）前执委。
+> - **身份位置** 英国著名教育社会学家与政策分析学者，牛津大学教育学系社会政策荣休讲座教授（Professor of Sociology of Education），英国国家学术院院士（Fellow of the British Academy, FBA），[[European Education|欧洲教育]]研究协会（EERA）前执委。
 > - **核心角色** 当代欧洲教育政策社会学质性网络与数据治理批判[[Paradigm|范式]]的开山宗师；长期致力于揭示[[Neoliberalism|新自由主义]]、跨国评价（[[PISA]]）与国家审计如何通过数据、指标与督导，重塑从布鲁塞尔到地方学校的权力拓扑网络。
 > - **代表贡献** 奠定批判性教育政策社会学质性分析规程（*Policy Research in Educational Settings*）；开辟[[European Education Space|欧洲教育空间]]与数据化治理研究议程；提出知识告知政策与知识构成政策的经典两分（Issakyan & Ozga, 2008; Ozga, 2011）；深度孕育并指导了以格雷克、林德格伦等为代表的新一代欧洲[[Governing by Inspection|督导治理]]学派。
 
@@ -80,7 +82,7 @@ updated: 2026-11-19
 ---
 
 > [!thought-timeline] 思想发展
-> - **1980–1990年代 — 教师专业劳动与批判政策研究阶段** 关注教师职业劳工过程与去专业化，呼吁超越[[Positivism|实证主义]]官僚评估。
+> - **1980–1990年代 — 教师专业劳动与批判政策研究阶段** 关注教师职业劳工过程与[[Deprofessionalisation|去专业化]]，呼吁超越[[Positivism|实证主义]]官僚评估。
 >   - **代表著作** *Schoolwork: Approaches to the Labour Process of Teaching* (1988); *Policy Research in Educational Settings: Contested Terrain* (2000)。
 >   - **核心议题** 教师劳动过程、批判政策分析（[[Critical Policy Analysis]]）。
 > - **2000–2010年代 — 治理知识、数据化与欧洲空间阶段** 将视线扩展至跨国组织与国家机器，探究数据与证据如何本身成为治理的手段。
@@ -126,7 +128,7 @@ updated: 2026-11-19
 >
 > | 条目 | 类型 | 贡献 |
 > |:-----|:-----|:-----|
-> | [[Governing by Inspection]] | 理论 | 奥兹加作为学术奠基人深刻影响并指导的现代学校督导治理理论。 |
+> | [[Governing by Inspection]] | 理论 | 奥兹加作为核心学者深刻影响并指导的现代学校督导治理理论。 |
 > | [[School Inspection]] | 概念 | 奥兹加长期深入追踪与解构的欧洲规制国家核心政策实践。 |
 > | [[Research Utilization]] | 概念 | 奥兹加提出“知识告知”与“知识构成”两分法致力于深化重构的母题。 |
 > | [[Governing at a Distance]] | 理论 | 奥兹加剖析数据化与教育软治理在欧洲空间跨国蔓延的核心依托。 |

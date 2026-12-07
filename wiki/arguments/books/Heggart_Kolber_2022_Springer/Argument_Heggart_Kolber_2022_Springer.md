@@ -7,7 +7,7 @@ title: "Argument_Heggart_Kolber_2022_Springer"
 argument_key: "Argument_Heggart_Kolber_2022_Springer"
 argument_display_title: "Empowering teachers and democratising schooling: Perspectives from Australia"
 argument_kind: "edited-volume"
-argument_related_count: 0
+argument_related_count: 7
 argument_related_level: 0
 argument_related_stars: "☆"
 argument_related_color: "#e5e7eb"
@@ -27,7 +27,17 @@ tags:
   - region/australia
   - theme/democratic-education
   - theme/teacher-empowerment
-sources: []
+sources:
+  - "[[books/Heggart_Kolber_2022_Springer/Heggart_Kolber_2022_Springer|Heggart_Kolber_2022_Springer]]"
+related_concepts:
+  - "[[Teacher Professional Agency]]"
+  - "[[Professional Judgment]]"
+  - "[[Teacher Expertise]]"
+  - "[[Discourse]]"
+  - "[[Neoliberalism]]"
+  - "[[Homework]]"
+related_arguments:
+  - "[[Argument_Lilley_2022_TeacherExpertise]]"
 status: draft
 created: 2026-12-07
 updated: 2026-12-07
@@ -50,10 +60,10 @@ updated: 2026-12-07
 ## 全书结构
 
 > [!volume-structure] 原书五个主题部分
-> - **第 2 至 5 章** 教师赋权的困难与可能性，从工作压力及专业分歧谈到教师能动性和跨国网络。
+> - **第 2 至 5 章** 教师赋权的困难与可能性，从工作压力及专业分歧谈到[[Teacher Professional Agency|教师能动性]]和跨国网络。
 > - **第 6 至 8 章** 教师如何在课程与课堂里实践民主。
 > - **第 9 至 11 章** 教师如何借助公民角色、专业交流和工会组织集体发声。
-> - **第 12 至 14 章** 专业判断、入职支持与校内专业学习如何为教师提供支持。
+> - **第 12 至 14 章** [[Professional Judgment|专业判断]]、入职支持与校内专业学习如何为教师提供支持。
 > - **第 15 至 17 章** 把讨论延伸到职前培养、公众对学校的记忆与公民教育。
 >
 > 第 1 章交代编著缘起，第 18 章回顾教师发声与学校教育民主化的关系。（pp.xi–xii）
@@ -74,10 +84,10 @@ updated: 2026-12-07
 >   从在职教师的经验出发，讨论工作压力和媒体描述如何影响教师及学生。 `Argument_Dunning_2022_TeacherWorkPressure` 待解读。
 > - **Ch. 03 · The Profession That Eats Itself: Addressing Teacher Infighting**（pp.29–42）[PDF](../../../../books/Heggart_Kolber_2022_Springer/Ch03_West_2022.pdf) · [TXT](../../../../output/Heggart_Kolber_2022_Springer/Ch03_West_2022.txt)  
 >   梳理学校内部、不同教育系统之间以及网络空间中的教师分歧。 `Argument_West_2022_TeacherInfighting` 待解读。
-> - **Ch. 04 · The Demise of Teacher Expertise and Agency by the “Evidence-Based Discourse”**（pp.43–59）[PDF](../../../../books/Heggart_Kolber_2022_Springer/Ch04_Lilley_2022.pdf) · [TXT](../../../../output/Heggart_Kolber_2022_Springer/Ch04_Lilley_2022.txt)  
+> - **Ch. 04 · The Demise of [[Teacher Expertise]] and Agency by the “Evidence-Based [[Discourse]]”**（pp.43–59）[PDF](../../../../books/Heggart_Kolber_2022_Springer/Ch04_Lilley_2022.pdf) · [TXT](../../../../output/Heggart_Kolber_2022_Springer/Ch04_Lilley_2022.txt)  
 >   结合维多利亚州公立教育的从教经验，考察循证话语对教师专长与能动性的影响。[[Argument_Lilley_2022_TeacherExpertise]]
 > - **Ch. 05 · Challenges and Possibilities for Global Teacher Empowerment**（pp.61–78）[PDF](../../../../books/Heggart_Kolber_2022_Springer/Ch05_Kolber_2022.pdf) · [TXT](../../../../output/Heggart_Kolber_2022_Springer/Ch05_Kolber_2022.txt)  
->   讨论新自由主义政策对教师招聘和留任的影响，并考察跨国教师参与的可能性。 `Argument_Kolber_2022_GlobalTeacherEmpowerment` 待解读。
+>   讨论[[Neoliberalism|新自由主义]]政策对教师招聘和留任的影响，并考察跨国教师参与的可能性。 `Argument_Kolber_2022_GlobalTeacherEmpowerment` 待解读。
 > - **Ch. 06 · Teachers as Changemakers in an Age of Uncertainty**（pp.81–100）[PDF](../../../../books/Heggart_Kolber_2022_Springer/Ch06_Burridge_Buchanan_2022.pdf) · [TXT](../../../../output/Heggart_Kolber_2022_Springer/Ch06_Burridge_Buchanan_2022.txt)  
 >   讨论复杂的教学环境如何影响教师参与推动变革。 `Argument_Burridge_Buchanan_2022_TeachersAsChangemakers` 待解读。
 > - **Ch. 07 · Teaching for Democracy**（pp.101–110）[PDF](../../../../books/Heggart_Kolber_2022_Springer/Ch07_Paterson_Gavrin_2022.pdf) · [TXT](../../../../output/Heggart_Kolber_2022_Springer/Ch07_Paterson_Gavrin_2022.txt)  
@@ -91,13 +101,13 @@ updated: 2026-12-07
 > - **Ch. 11 · Raising Teachers’ Voices: How Teacher Unions Build Grassroots Intellectualism to Resist Neoliberal Education Reform**（pp.159–172）[PDF](../../../../books/Heggart_Kolber_2022_Springer/Ch11_Gavin_2022.pdf) · [TXT](../../../../output/Heggart_Kolber_2022_Springer/Ch11_Gavin_2022.txt)  
 >   考察新南威尔士州教师联合会如何组织基层教师参与教育政策讨论。 `Argument_Gavin_2022_TeacherUnionOrganising` 待解读。
 > - **Ch. 12 · Trusting Teacher Professional Judgement**（pp.175–187）[PDF](../../../../books/Heggart_Kolber_2022_Springer/Ch12_Wharton_2022.pdf) · [TXT](../../../../output/Heggart_Kolber_2022_Springer/Ch12_Wharton_2022.txt)  
->   讨论政策决策和公共讨论怎样影响教师运用专业判断的空间。 `Argument_Wharton_2022_TeacherProfessionalJudgement` 待解读。
+>   讨论政策决策和公共讨论怎样影响教师运用[[Professional Judgment|专业判断]]的空间。 `Argument_Wharton_2022_TeacherProfessionalJudgement` 待解读。
 > - **Ch. 13 · Welcome to the New Teacher Tribe: Empowering Beginning Teachers by Co-creating Sanctuaries of Learning**（pp.189–202）[PDF](../../../../books/Heggart_Kolber_2022_Springer/Ch13_Salazar_2022.pdf) · [TXT](../../../../output/Heggart_Kolber_2022_Springer/Ch13_Salazar_2022.txt)  
 >   讨论新任教师如何通过入职支持、指导与同行协作建立归属感。 `Argument_Salazar_2022_BeginningTeachers` 待解读。
 > - **Ch. 14 · Empowering Teachers to Know Their Strengths: Not a Silver Bullet but a Golden Goose**（pp.203–219）[PDF](../../../../books/Heggart_Kolber_2022_Springer/Ch14_Starmer_Smith_2022.pdf) · [TXT](../../../../output/Heggart_Kolber_2022_Springer/Ch14_Starmer_Smith_2022.txt)  
 >   讨论学校如何从教师已有的专长出发组织专业学习。 `Argument_Starmer_Smith_2022_TeacherStrengths` 待解读。
 > - **Ch. 15 · Empowering Pre-service Teachers: Perhaps Being an Influencer Is a Good Thing?**（pp.223–237）[PDF](../../../../books/Heggart_Kolber_2022_Springer/Ch15_Nicoll_2022.pdf) · [TXT](../../../../output/Heggart_Kolber_2022_Springer/Ch15_Nicoll_2022.txt)  
->   讨论如何让职前培养的课程作业贴近学校实践。 `Argument_Nicoll_2022_PreserviceTeacherEmpowerment` 待解读。
+>   讨论如何让职前培养的课程[[Homework|作业]]贴近学校实践。 `Argument_Nicoll_2022_PreserviceTeacherEmpowerment` 待解读。
 > - **Ch. 16 · Everyone Has Been to School so Everyone Has an Opinion: Why Memories of School Matter**（pp.239–252）[PDF](../../../../books/Heggart_Kolber_2022_Springer/Ch16_Barnes_English_2022.pdf) · [TXT](../../../../output/Heggart_Kolber_2022_Springer/Ch16_Barnes_English_2022.txt)  
 >   考察个人的学校经历与媒体叙事如何影响公众对学校目的的理解。 `Argument_Barnes_English_2022_SchoolMemories` 待解读。
 > - **Ch. 17 · Understanding Citizenship, Supporting Students and Teachers, and Pushing Back**（pp.253–271）[PDF](../../../../books/Heggart_Kolber_2022_Springer/Ch17_Pruyn_Foomani_Chakma_Cary_2022.pdf) · [TXT](../../../../output/Heggart_Kolber_2022_Springer/Ch17_Pruyn_Foomani_Chakma_Cary_2022.txt)  

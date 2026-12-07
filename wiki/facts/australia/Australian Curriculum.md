@@ -8,7 +8,7 @@ subtype: policy
 region: australia
 fact_region: "australia"
 fact_kind: "policy"
-fact_related_count: 21
+fact_related_count: 25
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dbeafe"
@@ -22,6 +22,8 @@ related_concepts:
   - "[[School Autonomy]]"
   - "[[Curriculum Connection]]"
   - "[[Creativity]]"
+  - "[[Scientific Method]]"
+  - "[[Inquiry-Based Learning]]"
   - "[[Zone of Discretion]]"
   - "[[Competitiveness]]"
   - "[[21st Century Skills and Competencies Discourse]]"
@@ -40,9 +42,11 @@ related_facts:
   - "[[Melbourne Declaration]]"
   - "[[NAPLAN]]"
   - "[[Dimensions]]"
+  - "[[Australian Education Union]]"
   - "[[Victorian HITS and Literacy Toolkit]]"
 related_arguments:
   - "[[Argument_Sarbiewska_2019_KiW]]"
+  - "[[Argument_Lilley_2022_TeacherExpertise]]"
   - "[[Argument_Zhang_2022_EPR]]"
 confidence: high
 status: completed
@@ -82,7 +86,7 @@ updated: 2026-12-07
 > - **2012** ACARA 董事会正式批准并颁布第一版《澳大利亚课程》（优先覆盖英语、数学、科学与历史四大基础领域）。[[Argument_Sarbiewska_2019_KiW|(Sarbiewska, 2019, p. 128)]]
 > - **2014** 联邦政府启动国家课程全面审查，报告指出大纲内容过度拥挤、中小学存在过载风险。[[Argument_Sarbiewska_2019_KiW|(Sarbiewska, 2019, p. 128)]]
 > - **2015** 3 月各州教育部长会议商定精简方案，3 月 12–13 日 ACARA 召集一线骨干小学教师与专家深度研讨，对小学大纲实施精简重构与再平衡。[[Argument_Sarbiewska_2019_KiW|(Sarbiewska, 2019, p. 128)]]
-> - **2018** ACARA 修订并发布十年级科学课程，强调学生运用科学探究方法开展调查；此后发布的各学科课程草案因过度强调探究式学习引发广泛公众争议并进入修订程序。[[Argument_Zhang_2022_EPR|(L. Zhang et al., 2022)]]
+> - **2018** ACARA 修订并发布十年级科学课程，强调学生运用[[Scientific Method|科学探究方法]]开展调查；此后发布的各学科课程草案因过度强调[[Inquiry-Based Learning|探究式学习]]引发广泛公众争议并进入修订程序。[[Argument_Zhang_2022_EPR|(L. Zhang et al., 2022)]]
 > - **2022** ACARA 历经系统数据收集与同行评审，发布精简优化后的第九版《澳大利亚课程》（Version 9.0）。
 
 ---

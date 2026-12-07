@@ -11,9 +11,9 @@ subtype: program
 region: us
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 38
-fact_related_level: 3
-fact_related_stars: "💎"
+fact_related_count: 42
+fact_related_level: 4
+fact_related_stars: "💎⭐"
 fact_related_color: "#ede9fe"
 tags:
   - open-court-reading
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Evidence-Based Education]]"
   - "[[Whole Language]]"
   - "[[Phonemic Awareness]]"
+  - "[[Instructional Design]]"
   - "[[Scripted Curriculum]]"
   - "[[Direct Instruction]]"
   - "[[Paradigm]]"
@@ -40,6 +41,7 @@ related_concepts:
   - "[[Causality]]"
   - "[[Scientific Uncertainty]]"
   - "[[Chain of Evidence]]"
+  - "[[Deprofessionalisation]]"
   - "[[Technical Rationality]]"
   - "[[Epoché]]"
   - "[[Educational Evidence Clearinghouses]]"
@@ -60,9 +62,11 @@ related_instruments: []
 related_persons:
   - "[[G. Reid Lyon]]"
 related_facts:
+  - "[[Integrated Programme]]"
   - "[[Reading Excellence Act]]"
   - "[[No Child Left Behind Act 2001]]"
   - "[[Title I of the Elementary and Secondary Education Act]]"
+  - "[[Reading First]]"
   - "[[What Works Clearinghouse]]"
   - "[[Blueprints for Healthy Youth Development]]"
   - "[[Best Evidence Encyclopedia]]"
@@ -74,18 +78,18 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-05
-updated: 2026-11-11
+updated: 2026-12-07
 ---
 
 ---
 
 > [!claim] 项目定位
-> **开放式阅读（Open Court Reading, OCR）** 是由 [[Sponsored Research Agreement\|SRA]]/McGraw-Hill 出版发行的美国学前至小学六年级（Pre-K–6）基础读写与语言艺术综合课程方案，覆盖全美成千上万所小学。在政策与学术脉络中，OCR 兼具双重典型意义：它既是 1990 年代末至 2000 年代初美国联邦通过《[[Reading Excellence Act\|卓越阅读法案]]》与《[[No Child Left Behind Act 2001\|NCLB]]》推行“科学基础研究”规制时商业资本与联邦技术官僚深度结盟的政策受益样本，也是当代[[Evidence-Based Education\|循证教育]]元评估中揭示三大清算中心“表面评级一致掩盖底层方法学剧烈冲突”的方法学透镜。[[Argument_Wadhwa_2024_RER\|(Wadhwa et al., 2024, pp. 22–23)]]; [[Argument_Edmondson_2005_EPAA\|(Edmondson, 2005, pp. 6, 8–9)]]
+> **开放式阅读（Open Court Reading, OCR）** 是由 [[Sponsored Research Agreement\|SRA]]/McGraw-Hill 出版发行的美国学前至小学六年级（Pre-K–6）基础读写与语言艺术[[Integrated Programme|综合课程]]方案，覆盖全美成千上万所小学。在政策与学术脉络中，OCR 兼具双重典型意义：它既是 1990 年代末至 2000 年代初美国联邦通过《[[Reading Excellence Act\|卓越阅读法案]]》与《[[No Child Left Behind Act 2001\|NCLB]]》推行“科学基础研究”规制时商业资本与联邦技术官僚深度结盟的政策受益样本，也是当代[[Evidence-Based Education\|循证教育]]元评估中揭示三大清算中心“表面评级一致掩盖底层方法学剧烈冲突”的方法学透镜。[[Argument_Wadhwa_2024_RER\|(Wadhwa et al., 2024, pp. 22–23)]]; [[Argument_Edmondson_2005_EPAA\|(Edmondson, 2005, pp. 6, 8–9)]]
 
 > [!program-context] 方案背景与制度土壤
 > - **立项时间与历史跨度** 始创于 20 世纪 60 年代，1990 年代中后期被麦格劳-希尔（McGraw-Hill）收购后，借由全美“阅读之战”（Reading Wars）与联邦阅读立法的东风实现全国性爆发式普及，至今仍是美国商业拼读教材的主导品牌之一。
 > - **发起方与商业开发主体** 商业教育出版巨头 SRA/McGraw-Hill 独立研发出版与商业营销，通过政商游说与专业协会渗透，深度嵌入联邦教育财政拨款通道。
-> - **覆盖范围与推广对象** 全美五十个州的大规模公立小学系统，特别集中于依赖联邦 [[Title I of the Elementary and Secondary Education Act|Title I]] 与阅读专项拨款（REA Grant / Reading First）的薄弱学区与少数族裔高比例学校。
+> - **覆盖范围与推广对象** 全美五十个州的大规模公立小学系统，特别集中于依赖联邦 [[Title I of the Elementary and Secondary Education Act|Title I]] 与阅读专项拨款（REA Grant / [[Reading First]]）的薄弱学区与少数族裔高比例学校。
 > - **核心问题导向** 标榜回应全美阅读危机（Reading Crisis）与低收入学童的阅读流畅度赤字，主打以高度结构化、标准化脚本教学替代传统的“[[Whole Language|全语言]]”（Whole Language）理念。
 
 ---
@@ -96,13 +100,13 @@ updated: 2026-11-11
 > [!policy-design] 课程设计与教学架构
 > - **核心教学取向** 强调系统性与显性自然拼读（Systematic and Explicit Phonics）、[[Phonemic Awareness|音素意识]]（Phonemic Awareness）、词汇构建、流畅度训练与受控读本的阅读理解整合。
 > - **干预实施强度** 方案要求高度结构化的教学时间安排，标准实施要求每天分配 **2.5 小时（150 分钟）** 的综合读写教学时间。
-> - **脚本化教学设计（[[Scripted Curriculum]]）** 教材为教师提供精确到字句的“指导脚本”，教师被要求严格按照教材指示提问、朗读和纠错，将课堂教学流程极度工具化。
+> - **脚本化[[Instructional Design|教学设计]]（[[Scripted Curriculum]]）** 教材为教师提供精确到字句的“指导脚本”，教师被要求严格按照教材指示提问、朗读和纠错，将课堂教学流程极度工具化。
 > - **适用对象与目标** 早期小学阶段（K–3 年级）处于阅读习得关键期的儿童，特别聚焦缩小低收入家庭与薄弱学校学生的早期读写能力鸿沟。
 
 ---
 
 > [!dev-timeline] 发展与政策推进历程
-> - **1960s–1990 年代初 — 拼读课程奠基期** [[Sponsored Research Agreement|SRA]] 确立了以[[Direct Instruction|直接教学]]与代码强调（Code-Emphasis）为核心的读写教学体系，在全美阅读教学阵营中稳居保守派拼读阵营。
+> - **1960s–1990 年代初 — 拼读课程确立期** [[Sponsored Research Agreement|SRA]] 确立了以[[Direct Instruction|直接教学]]与代码强调（Code-Emphasis）为核心的读写教学体系，在全美阅读教学阵营中稳居保守派拼读阵营。
 > - **1997–1998 — 绑定《[[Reading Excellence Act|卓越阅读法案]]》跻身国家推荐名单** 随着众议院教育委员会推进《[[Reading Excellence Act]]》，麦格劳-希尔高层及相关游说力量推动法案采纳排他性的自然拼读与实验[[Paradigm|范式]]定义；OCR 顺理成章成为各地申领联邦拨款时的“合规教材”。[[Argument_Edmondson_2005_EPAA\|(Edmondson, 2005, pp. 6, 8)]]
 > - **2001–2008 — Reading First 时期的垄断性扩张与争议** 伴随 [[No Child Left Behind Act 2001|NCLB]] 设立数十亿美元规模的 Reading First 计划，联邦官员与外部顾问被指控强推 OCR 并排挤其他课程，引发联邦督察长办公室（OIG）反垄断调查与 Steven Strauss 的政商利益冲突公开批判。[[Argument_Edmondson_2005_EPAA\|(Edmondson, 2005, pp. 8–9)]]
 > - **2010s–至今 — 循证清算中心元评估时代的方法学案例** 随着大规模实证证据积累，OCR 成为 [[What Works Clearinghouse\|WWC]]、[[Blueprints for Healthy Youth Development\|Blueprints]] 和 [[Best Evidence Encyclopedia\|BEE]] 集中评审的核心干预，其证据解释分歧成为学界反思清算中心评级体系的经典案例。[[Argument_Wadhwa_2024_RER\|(Wadhwa et al., 2024, pp. 22–23)]]
@@ -144,7 +148,7 @@ updated: 2026-11-11
 > > - **准实验 [[Quasi-Experimental Designs|QED]] 门槛的宽容度与剔除分歧** 针对 Skindrud and Gersten (2006)，Blueprints 坚持严苛标准予以彻底剔除，而 WWC 在自行动手校正集群误差后因效应量大于 0.25 SD 破格保留入库，展现了不同机构在准实验容忍度上的制度自由裁量权。
 > > - **底线标签无法传递[[Scientific Uncertainty|证据不确定性]]** 政策制定者若仅查阅“Promising”这一最终标签，将完全无法获知背后的课时偏差、小样本班级降级与准实验争议，凸显了穿透标签审视底层[[Chain of Evidence\|证据链]]的方法学必要性。
 >
-> > [!axis] 商业垄断寻租与教师去专业化之争（次政府与[[Technical Rationality|技术理性]]批判）
+> > [!axis] 商业垄断寻租与[[Deprofessionalisation|教师去专业化]]之争（次政府与[[Technical Rationality|技术理性]]批判）
 > > [[Argument_Edmondson_2005_EPAA\|Edmondson (2005, pp. 6, 8–9)]] 结合[[Critical Theory|批判理论]]与[[Subgovernment Theory\|次政府理论]]，剖析了 OCR 扩张背后深刻的政治经济学寻租与教育去专业化危机：
 > >
 > > - **教育服务于儿童还是服务于企业财报？** 正如 Steven Strauss (2001) 在《国家》（*The Nation*）杂志上尖锐质问：“联邦阅读政策的目标究竟是教孩子们学会阅读，还是为了让麦格劳-希尔（McGraw-Hill）大发横财？”联邦通过排他性地界定 SBRR，实质上利用国库公共财政为 [[Sponsored Research Agreement|SRA]]/McGraw-Hill 锁定了数十亿美元的垄断性教材市场。

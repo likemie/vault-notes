@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 33
+person_related_count: 36
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -25,9 +25,11 @@ tags:
 - region/uk
 related_concepts:
   - "[[Evidence-Based Education]]"
+  - "[[Evidence-Based Teaching]]"
   - "[[Ontology]]"
   - "[[Neoliberalism]]"
   - "[[Discourse]]"
+  - "[[Deprofessionalisation]]"
   - "[[Scientific Method]]"
   - "[[Evidence-Based Reform]]"
   - "[[Visible Learning]]"
@@ -42,6 +44,7 @@ related_theories:
   - "[[Critical Realism]]"
   - "[[Realist Evaluation]]"
   - "[[Third Generation Activity Theory]]"
+  - "[[Institutional Logics]]"
 related_methods:
   - "[[Randomised Controlled Trials]]"
   - "[[Meta-analysis]]"
@@ -65,7 +68,7 @@ related_facts:
 confidence: high
 status: draft
 created: '2026-05-01'
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 > [!person-profile] 人物档案
@@ -82,16 +85,16 @@ updated: 2026-11-19
 > - Wrigley, T., Thomson, P., & [[Bob Lingard\|Lingard, B.]] (Eds.) (2012). *Changing schools: Alternative ways to make a world of difference.* London: Routledge.
 > - Wrigley, T. (2016). *Learning in a new key: Engaging with the real.* Bristol: Policy Press.
 > - Wrigley, T. (2018). The power of 'evidence': Reliable science or a set of blunt tools? *British Educational Research Journal*, 44(3), 359–376. — 从[[Critical Realism\|批判实在论]]视角系统解构 [[Evidence-Based Education\|EBE]] 的方法论三层缺陷
-> - Wrigley, T., & [[Sean McCusker\|McCusker, S.]] (2019). Evidence-based teaching: a simple view of 'science'. *Educational Research and Evaluation*, 25(1–2), 110–126. — 从科学哲学角度解构 EBT 的科学宣称，通过 [[EEF Teaching and Learning Toolkit]] 体育参与案例追踪揭示[[Meta-meta-analysis\|元-元分析]]的三级失真
+> - Wrigley, T., & [[Sean McCusker\|McCusker, S.]] (2019). [[Evidence-Based Teaching|Evidence-based teaching]]: a simple view of 'science'. *Educational Research and Evaluation*, 25(1–2), 110–126. — 从科学哲学角度解构 EBT 的科学宣称，通过 [[EEF Teaching and Learning Toolkit]] 体育参与案例追踪揭示[[Meta-meta-analysis\|元-元分析]]的三级失真
 
 > [!info] 核心思想
 > Wrigley 的学术贡献集中在**对 [[Evidence-Based Education\|EBE]] 方法论的多层次解构**
 >
-> 1. **三层批判框架** Wrigley 独特之处在于不只在 [[Randomised Controlled Trials\|RCT]] 层面批判，而是追踪问题在**统计聚合的每一级被放大**——RCT 层面的简化在[[Meta-analysis\|元分析]]中复合，在[[Meta-meta-analysis\|元-元分析]]（Hattie / [[Education Endowment Foundation\|EEF]] Toolkit）中进一步失真。
+> 1. **三层批判框架** Wrigley 的研究跨越 [[Randomised Controlled Trials\|RCT]] 层面，追踪问题在**统计聚合的每一级被放大**的过程：RCT 层面的简化在[[Meta-analysis\|元分析]]中复合，在[[Meta-meta-analysis\|元-元分析]]（Hattie / [[Education Endowment Foundation\|EEF]] Toolkit）中进一步失真。
 >
 > 2. **[[Critical Realism\|批判实在论]]视角** Wrigley 引入 Bhaskar 的三层[[Ontology\|本体论]]（real / actual / empirical）论证 EBE 的方法论停留在"经验层"观察规则性，未能深入"真实层"寻找因果机制。教育是开放系统，规律性只在人为封闭的条件下才出现。
 >
-> 3. **[[Neoliberalism|新自由主义]]框架分析** Wrigley 将 EBE 的兴起置于新自由主义政策框架中——"什么有效"的[[Discourse|话语]]通过技术中立的外表抹除教育目的和价值问题，使教师被去专业化。
+> 3. **[[Neoliberalism|新自由主义]]框架分析** Wrigley 将 EBE 的兴起置于新自由主义政策框架中——"什么有效"的[[Discourse|话语]]通过技术中立的外表抹除教育目的和价值问题，使教师被[[Deprofessionalisation|去专业化]]。
 >
 > > "The sloganistic 'what works' reflects a neoliberal demand to extract maximum efficiency from education, while marginalising the qualitative and political [[Dimensions|dimensions]] of human formation." ([[Argument_Wrigley_2018_BERJ\|Wrigley, 2018, p. 13]])
 >
@@ -111,11 +114,11 @@ updated: 2026-11-19
 > | 学者 | 批判层级 | 批判工具 |
 > |------|---------|---------|
 > | [[Argument_Biesta_2010_SPE\|Biesta (2010)]] | 哲学前提（[[Epistemology\|认识论]]/存在论/实践论） | [[John Dewey\|Dewey]] [[Pragmatism in China\|实用主义]]、Latour 科学社会学 |
-> | [[Argument_Cowen_2019_ERE\|Cowen (2019)]] | 制度逻辑（官僚委托需求） | Tullock 公共选择理论 |
+> | [[Argument_Cowen_2019_ERE\|Cowen (2019)]] | [[Institutional Logics\|制度逻辑]]（官僚委托需求） | Tullock 公共选择理论 |
 > | **Wrigley** (2018) | **方法技术（[[Randomised Controlled Trials\|RCT]]→[[Meta-analysis\|元分析]]→[[Meta-meta-analysis\|元元分析]]的三级失真）** | **[[Critical Realism\|批判实在论]]（Bhaskar/Sayer/Pawson）** |
 > | **Wrigley & McCusker** (2019) | **科学哲学 + 方法技术（简单科学观 + 案例追踪）** | **批判实在论 + [[Education Endowment Foundation\|EEF]] Toolkit 深度案例追踪** |
 >
-> 三人从不同角度围攻 EBE：Biesta 说它**在哲学上是错的**，Cowen 说它**在制度上被选择并非因为对**，[[Argument_Wrigley_2018_BERJ\|Wrigley (2018)]] 说它**在方法论上逐级失真**，[[Argument_Wrigley_2019_ERE\|Wrigley and McCusker (2019)]] 补充说它**对科学本身的理解就是片面的**。
+> 三人从不同角度批判 EBE：Biesta 指出它**在哲学前提上存在三重缺陷**，Cowen 指出它**在制度上被选中源于官僚委托需求**，[[Argument_Wrigley_2018_BERJ\|Wrigley (2018)]] 指出它**在方法论上逐级失真**，[[Argument_Wrigley_2019_ERE\|Wrigley and McCusker (2019)]] 补充指出它**对科学本身的理解是片面的**。
 
 
 > [!note-] 对[[Cumulative Innovation|后续研究]]的影响
@@ -125,5 +128,5 @@ updated: 2026-11-19
 
 > [!warning] 争议与批评
 > - **替代方案的具体性不足** Wrigley 推崇 Pawson 的"[[Realist Evaluation\|实在论综合]]"作为统计[[Meta-analysis\|元分析]]的替代，但未讨论如何将其简化为一线教师可用的工具——实在论综合比"计算平均[[Effect Size\|效应量]]并放入排名表"复杂得多。
-> - **对量化方法的全面不信任** 论文论证火力几乎全部指向统计方法的缺陷，在 [[Evidence-Based Education\|EBE]] 辩论中容易被定位为"反量化"而非"方法多元"——尽管 Wrigley 明确承认"数字本身不是问题"。
+> - **对量化方法的全面不信任** 其论证主要指向统计方法的缺陷，在 [[Evidence-Based Education\|EBE]] 辩论中容易被贴上“反量化”标签，尽管 Wrigley 明确承认数字本身并无问题，主张方法多元。
 > - **[[ResearchED]] 分析的简化** 将 ResearchED 定性为服务于政府议程的"草根运动"可能低估了一线教师主动参与 ResearchED 的专业自主性。

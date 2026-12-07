@@ -8,10 +8,10 @@ aliases:
 summary: "教师与学生在教学活动前共同明确的核心认知理解与概念迁移目标；但在新泰勒主义问责与循证政策规训下，原本指向深层认知建构的学习意图容易异化为形式主义的白板打卡与管理监控指标。"
 type: concept
 domain: "curriculum"
-related_count: 47
-related_level: 4
-related_stars: "💎⭐"
-related_color: "#fdba74"
+related_count: 52
+related_level: 5
+related_stars: "💎⭐⭐"
+related_color: "#fecdd3"
 tags:
   - theme/formative-assessment
   - theme/instruction
@@ -26,9 +26,11 @@ related_concepts:
   - "[[Causality]]"
   - "[[Visible Learning]]"
   - "[[Performativity]]"
+  - "[[The Sublime]]"
   - "[[Learning Progression]]"
   - "[[Metacognition]]"
   - "[[Formative Assessment]]"
+  - "[[Didactic Analysis]]"
   - "[[Neoliberalism]]"
   - "[[Teacher Professional Agency]]"
   - "[[Neo-Taylorism]]"
@@ -56,8 +58,9 @@ related_methods: []
 related_instruments: []
 related_persons:
   - "[[John Hattie]]"
+  - "[[Hans-Joachim von Olberg]]"
   - "[[Hilbert Meyer]]"
-  - "[[Wolfgang Klafki]]"
+  - "[[Charles Taylor]]"
 related_facts:
   - "[[Victorian HITS and Literacy Toolkit]]"
   - "[[NZ Curriculum Refresh 2021-2026]]"
@@ -66,9 +69,11 @@ related_facts:
 related_arguments:
   - "[[Argument_Johnson_2023_CritEduc]]"
   - "[[Argument_Hattie_2005_ACER]]"
+  - "[[Argument_Lilley_2022_TeacherExpertise]]"
   - "[[Argument_VonOlberg_2014_GeneralDidactics]]"
   - "[[Argument_Meyer_2014_InterpretingData]]"
   - "[[Argument_Knudsen_2017_NordSTEP]]"
+  - "[[Argument_McKnight_2020_Discourse]]"
   - "[[Argument_Nielsen_2021_IRTP]]"
   - "[[Argument_OConnor_2020_AJLL]]"
   - "[[Argument_Biesta_2010_SPE]]"
@@ -99,7 +104,7 @@ updated: 2026-12-07
 > *Students need to know the learning intentions and the success criteria of the tasks... Too often students think that completing the activity or writing neatly is the goal, rather than understanding the underlying concepts and causal relationships.*
 
 > [!citation-card] 约翰逊与詹岑论学习意图沦为白板打卡与形式主义表演
-> 在澳大利亚部分推行了基于《[[Visible Learning|可见的学习]]》的高影响教学策略（[[Victorian HITS and Literacy Toolkit|HITS]]）的学区中，教师被迫卷入极其肤浅的[[Performativity|表演性]]技术操作，例如在上课前必须在白板上端正写出当堂课程的课题与学习意图。随着证据本位最佳实践取代了原本存在于教师专业决策中的信任，教师的自主权、对职业的热爱以及同行间的专业共同体发展显著萎缩（[[Argument_Lilley_2022_TeacherExpertise|Lilley, 2022]]）。规定式的教学不再是一门关乎伦理与人际关系的崇高事业。学校被重塑为管理森严的特许加盟店，由沦为技术操作工的教师提供一套标准化的教学核查清单。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, pp. 29–30)]]
+> 在澳大利亚部分推行了基于《[[Visible Learning|可见的学习]]》的高影响教学策略（[[Victorian HITS and Literacy Toolkit|HITS]]）的学区中，教师被迫卷入极其肤浅的[[Performativity|表演性]]技术操作，例如在上课前必须在白板上端正写出当堂课程的课题与学习意图。随着证据本位最佳实践取代了原本存在于教师专业决策中的信任，教师的自主权、对职业的热爱以及同行间的专业共同体发展显著萎缩（[[Argument_Lilley_2022_TeacherExpertise|Lilley, 2022]]）。规定式的教学不再是一门关乎伦理与人际关系的[[The Sublime|崇高]]事业。学校被重塑为管理森严的特许加盟店，由沦为技术操作工的教师提供一套标准化的教学核查清单。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, pp. 29–30)]]
 >
 > *In Australian districts where High Impact Teaching Strategies (HITS) based on Visible Learning have been implemented, teachers are forced into simplistic performative technical actions such as writing the topic of a class on the board before beginning a lesson. Teacher autonomy, enjoyment of the profession, and collegial professional development decrease ([[Argument_Lilley_2022_TeacherExpertise|Lilley, 2022]]) as "evidence based best practices" replace the trust that once existed in their professional decision making. Prescriptive teaching ceases to be an ethical, relational profession. Schools are recast as tightly managed franchises, staffed by teacher technicians, delivering a checklist of best practice teaching strategies.*
 
@@ -157,8 +162,8 @@ updated: 2026-12-07
 > [!concept-proposition] 命题二｜学习意图构成了形成性诊断与教学动态调整的根本认知参照系
 > **[[Formative Assessment|形成性评价]]与反馈锚定功能** 阐明学习意图如何为教师的三核心反馈提问（“去向何方”、“身在何处”、“下一步如何走”）提供基准坐标。
 
-> [!claim] [[Argument_Hattie_2005_ACER|Hattie (2005)]]; von Olberg, H.-J.; [[Hilbert Meyer|Meyer, H.]]
-> **反馈循环锚点与教学论内容结构补齐** 形成性评价的核心反馈提问完全建立在清晰的学习意图之上；缺乏学习意图，师生间的教学评价将退化为琐碎的纠错与等级打分（[[Argument_Hattie_2005_ACER|Hattie, 2005, pp. 15–17]]）。汉斯-约阿希姆·冯·奥尔贝格（Hans-Joachim von Olberg）在评述哈蒂 2012 年教师手册课堂五环节规程时指出，清晰设定教学意图与成功标准构成“教学准备”环节的核心，须同步嵌入适切挑战、自我目标引导与经验学情诊断；不过他同时警示，该体系偏重学习过程调控，对课程内容正当性论证仍缺乏一般教学论层面的充分交代（[[Argument_VonOlberg_2014_GeneralDidactics|von Olberg, 2014, pp. 53–54, 62–65]]）。[[Hilbert Meyer|希尔伯特·迈耶]]（Hilbert Meyer）进一步指出，《可见的学习：教师版》（Hattie, 2012, p. 35 ff.）提供的备课与评课指南单边聚焦于教学目标分析，将教学内容结构化置于边缘地位，主张引入[[Wolfgang Klafki|克拉夫基]]（Klafki, 1959）教学分析关于内容结构、范例性与当前和未来关联的设问以补全教学论根基（[[Argument_Meyer_2014_InterpretingData|Meyer, 2014, p. 128]]）。
+> [!claim] [[Argument_Hattie_2005_ACER|Hattie (2005)]]; [[Hans-Joachim von Olberg|von Olberg, H.-J.]]; [[Hilbert Meyer|Meyer, H.]]
+> **反馈循环锚点与教学论内容结构补齐** 形成性评价的核心反馈提问完全建立在清晰的学习意图之上；缺乏学习意图，师生间的教学评价将退化为琐碎的纠错与等级打分（[[Argument_Hattie_2005_ACER|Hattie, 2005, pp. 15–17]]）。汉斯-约阿希姆·冯·奥尔贝格（Hans-Joachim von Olberg）在评述哈蒂 2012 年教师手册课堂五环节规程时指出，清晰设定教学意图与成功标准构成“教学准备”环节的核心，须同步嵌入适切挑战、自我目标引导与经验学情诊断；不过他同时警示，该体系偏重学习过程调控，对课程内容正当性论证仍缺乏一般教学论层面的充分交代（[[Argument_VonOlberg_2014_GeneralDidactics|von Olberg, 2014, pp. 53–54, 62–65]]）。[[Hilbert Meyer|希尔伯特·迈耶]]（Hilbert Meyer）进一步指出，《可见的学习：教师版》（Hattie, 2012, p. 35 ff.）提供的备课与评课指南单边聚焦于教学目标分析，将教学内容结构化置于边缘地位，主张引入克拉夫基（Klafki, 1959）[[Didactic Analysis|教学分析]]关于内容结构、范例性与当前和未来关联的设问以补全教学论根基（[[Argument_Meyer_2014_InterpretingData|Meyer, 2014, p. 128]]）。
 
 ---
 
@@ -189,7 +194,7 @@ updated: 2026-12-07
 > |---|---|---|---|
 > | **命题一：认知透明与概念深化** | 显性共享学习意图能打破学生对任务外在形式的盲目依赖，激活深层因果理解 | 单元教学初始设计、探究任务解构 | Clarke, Timperley, & Hattie (2003) |
 > | **命题二：形成性反馈基准坐标** | 学习意图为识别[[Learning Gap\|学习差距]]与制定下一步教学行动提供首要参照基准，须结合教学内容结构化补齐教学论根基 | [[Teacher Questioning\|课堂提问]]、备课目标分析与形成性反馈循环 | [[Argument_Hattie_2005_ACER\|Hattie (2005)]]；[[Argument_VonOlberg_2014_GeneralDidactics\|von Olberg (2014)]]；[[Argument_Meyer_2014_InterpretingData\|Meyer (2014)]] |
-> | **命题三：管理主义清单异化** | 政策刚性推行将学习意图降格为课前白板打卡，滋生表演性合规与专业[[Cognitive Deskilling\|去技能化]] | 维州 HITS 落地、新泰勒主义巡课、教师专业自主权批判 | [[Argument_Johnson_2023_CritEduc\|Johnson and Janzen (2023)]]；[[Argument_Lilley_2022_TeacherExpertise\|Lilley (2022)]] |
+> | **命题三：管理主义清单异化** | 政策刚性推行将学习意图降格为课前白板打卡，滋生表演性合规与专业[[Cognitive Deskilling\|去技能化]] | 维州 HITS 落地、新[[Charles Taylor\|泰勒]]主义巡课、教师专业自主权批判 | [[Argument_Johnson_2023_CritEduc\|Johnson and Janzen (2023)]]；[[Argument_Lilley_2022_TeacherExpertise\|Lilley (2022)]] |
 > | **命题四：意向性置换与主体放逐** | 目标神圣化逻辑将学习窄化为机械控制，以心理学变量替换学生探索生活世界的主体意向 | 可见学习哲学批判、教育合法性危机反思 | [[Argument_Nielsen_2021_IRTP\|Nielsen and Klitmøller (2021b)]] |
 
 ---

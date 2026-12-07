@@ -9,9 +9,9 @@ aliases:
 summary: "教育与社会科学中建立原因与效果之间关系的推理体系，涵盖概率因果、反事实潜在结果模型、因果识别设计层级（RCT/QED/RDD/SCD）以及生成性因果机制与筛选隔离逻辑。"
 type: concept
 domain: "educational-philosophy"
-related_count: 102
-related_level: 10
-related_stars: "💎💎💎⭐"
+related_count: 115
+related_level: 11
+related_stars: "💎💎💎⭐⭐"
 related_color: "#ddd6fe"
 tags:
   - causality
@@ -40,9 +40,12 @@ related_concepts:
   - "[[Compound Causes]]"
   - "[[Interaction Effect]]"
   - "[[Threats to Internal Validity]]"
+  - "[[Selection Bias]]"
   - "[[Operationalization]]"
   - "[[Scientific Creativity]]"
   - "[[Paradigm]]"
+  - "[[Structural Coupling]]"
+  - "[[Technology Deficit of Education]]"
   - "[[Construct Validity]]"
   - "[[Evaluator Independence]]"
   - "[[Fade-out Effect]]"
@@ -57,16 +60,19 @@ related_concepts:
   - "[[Open-Mindedness]]"
   - "[[Emergence]]"
   - "[[Heterogeneity]]"
+  - "[[Alienation]]"
   - "[[Nomothetic]]"
   - "[[Idiographic]]"
   - "[[National Character]]"
   - "[[Visible Learning]]"
+  - "[[Evidence-Based Teaching]]"
   - "[[Policy Translation]]"
   - "[[External Validity]]"
   - "[[Document]]"
   - "[[System-Wide Improvement]]"
 related_theories:
   - "[[Realist Evaluation]]"
+  - "[[Bounded Rationality]]"
   - "[[Potential Outcomes Framework]]"
 related_methods:
   - "[[Experimental Research]]"
@@ -82,6 +88,8 @@ related_methods:
   - "[[Pretest-Posttest Control Group Design]]"
   - "[[Difference-in-Differences]]"
   - "[[Factorial Design]]"
+  - "[[Quantitative Research]]"
+  - "[[Pilot Testing]]"
   - "[[Process Tracing]]"
   - "[[Qualitative Research]]"
   - "[[Ethnography]]"
@@ -100,6 +108,8 @@ related_persons:
   - "[[Brian Holmes]]"
   - "[[Karl Popper]]"
   - "[[Santo Fortunato]]"
+  - "[[Lars Qvortrup]]"
+  - "[[Niklas Luhmann]]"
   - "[[Harold Noah]]"
   - "[[Max Eckstein]]"
 related_facts:
@@ -107,6 +117,7 @@ related_facts:
   - "[[Blueprints for Healthy Youth Development]]"
   - "[[Home Visiting Evidence of Effectiveness]]"
   - "[[Top Institute for Evidence-Based Education Research]]"
+  - "[[Advanced Technological Education]]"
   - "[[Howard Hughes Medical Institute]]"
   - "[[NIH R01 Grant]]"
   - "[[United States Congress]]"
@@ -123,9 +134,11 @@ related_arguments:
   - "[[Argument_Wadhwa_2024_RER]]"
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16]]"
   - "[[Argument_Fortunato_2018_Science]]"
+  - "[[Argument_Qvortrup_2019_NordSTEP]]"
   - "[[Argument_Eisenhart_Towne_2003_ER]]"
   - "[[Argument_Wang_Barabasi_2021_Cambridge_Unit11]]"
   - "[[Argument_Golovchin_2019_ESC]]"
+  - "[[Argument_Wrigley_2019_ERE]]"
   - "[[Argument_Azoulay_2011_RJE]]"
   - "[[Argument_Barrenechea_2023_JEC]]"
   - "[[Argument_Cowen_2015_CHESS]]"
@@ -186,13 +199,13 @@ updated: 2026-12-07
 > |:---|:---|:---|:---|
 > | **3 级（强因果推断）** | **随机对照试验（RCT）**<br>**断点回归（RDD）** | 随机分配使两组在可测与不可测[[Variable\|变量]]上均等价；断点局域随机化控制连续混杂 | 无保留达标（Meets Standards Without Reservations）；可作为最高评级（Model / [[Top Institute for Evidence-Based Education Research\|TIER]] 1）证据 |
 > | **2 级（中度因果推断）** | **严谨准实验设计（QED）**<br>**间断时间序列（ITS）** | 建立基线等值性（Baseline Equivalence，差值 $< 0.05\text{ SD}$）；多时间点追踪排除历史与成熟威胁 | 有保留达标（Meets Standards With Reservations）；满足联邦 Tier 2 标准 |
-> | **1 级（弱因果推断）** | **匹配不良的比较组研究**<br>**事后回溯相关研究** | 仅控制部分可观察协变量，存在严重的不可测选择偏倚（Selection Bias） | 通常判定为不达标（Does Not Meet Standards）；仅能作为初步探索线索 |
+> | **1 级（弱因果推断）** | **匹配不良的比较组研究**<br>**事后回溯相关研究** | 仅控制部分可观察协变量，存在严重的不可测选择偏倚（[[Selection Bias]]） | 通常判定为不达标（Does Not Meet Standards）；仅能作为初步探索线索 |
 > | **0 级（无效因果推断）** | **单组前后测设计（Pre-Post）**<br>**事后单次调查** | 无法分离自变量与自然成熟、历史事件、均值回归的混杂 | 完全被所有权威清算中心排除，不承认为因果证据 |
 
 > [!formula-step] 前后测控制组真实验的平均因果[[Effect Size\|效应量]]化
 > 在[[Pretest-Posttest Control Group Design\|前后测控制组设计]]（Pretest-Posttest Control Group Design）中，平均因果效应量化模型为([[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16\|Cohen et al., 2011, Ch. 16, p. 314]])：
 >
-> $$\text{平均因果效应（ATE）} = (E_1 - E_2) - (C_1 - C_2)$$
+> $$\text{平均因果效应（[[Advanced Technological Education|ATE]]）} = (E_1 - E_2) - (C_1 - C_2)$$
 >
 > - **数学含义** $E_1, E_2$ 分别为实验组后测与前测分值；$C_1, C_2$ 分别为控制组后测与前测分值。$(E_1 - E_2)$ 包含“干预净效应 + 自然成熟 + 历史变动”，$(C_1 - C_2)$ 包含“纯自然成熟 + 历史变动”；二者[[Difference-in-Differences\|双重差分]]相减，剥离出纯净的因果效应。
 > - **成立前提** 依赖于**其他条件不变假定（Ceteris Paribus）**；随机分配（Random Assignment）通过大数定律保证了两组在期望上的完全等价性。
@@ -229,9 +242,12 @@ updated: 2026-12-07
 > [!claim] [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch04\|Cohen et al. (2011)]]
 > **复合原因与[[Causal Over-determination\|因果过度决定]]** 单一原因很少能够单独产生社会效应。原因通常需要组合在一起形成**复合原因（Compound Causes）** 并发生交互作用（Interaction Effects）。在因果过度决定（Causal Over-determination）情境下，多个原因中每一个都可能单独产生效果，研究者必须通过[[Factorial Design\|析因设计]]与机制追踪防范过度简化的单一归因。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch04\|(Cohen et al., 2011, pp. 56–57, 63–64)]]
 
+> [!claim] [[Lars Qvortrup|Qvortrup, L.]]
+> **[[Structural Coupling|结构耦合]]与情境相对因果计划** [[Lars Qvortrup|拉尔斯·克沃特鲁普]]（Lars Qvortrup）援引[[Niklas Luhmann|尼克拉斯·卢曼]]（Niklas Luhmann）的系统论与[[Technology Deficit of Education|教育技术赤字]]理论指出，教学与学习之间构成两个各自封闭、自我指涉的反思循环之间的[[Structural Coupling|结构耦合]]，不同于台球碰撞或咖啡机式的机械输入输出因果。受[[Bounded Rationality|有限理性]]与外部激扰机制制约，教学努力的成效无法完全预测，教育[[Quantitative Research|量化研究]]只能提供统计概率而非简单因果律，教师则须采用情境相对的因果计划并依托反馈持续修正决策。[[Argument_Qvortrup_2019_NordSTEP|(Qvortrup, 2019)]]
+
 ---
 
-> [!concept-proposition] 命题三｜前向干预实验与后向机制追溯构成因果识别的互补双翼
+> [!concept-proposition] 命题三｜前向干[[Pilot Testing|预实验]]与后向机制追溯构成因果识别的互补双翼
 > **两种因果研究策略** 量化实验回答“原因之效果”，质性[[Process Tracing|过程追踪]]回答“效果之原因”。
 
 > [!claim] [[Argument_Creswell_2022_SAGE\|Creswell and Creswell (2022)]]; [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch04\|Cohen et al. (2011)]]
@@ -302,7 +318,7 @@ updated: 2026-12-07
 > > - **复杂系统学派** 批评社会系统具有[[Open-Mindedness|开放性]]与[[Emergence|涌现]]性（Emergence），过度隔离混杂可能脱离真实情境脉络([[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16|Cohen et al., 2011, Ch. 16, p. 319]])。
 >
 > > [!axis] 平均处理效应（ATE） vs [[Heterogeneity|异质性]]因果效应（HTE）
-> > 争论宏观平均[[Effect Size|效应量]]是否会掩盖弱势群体中的差异化因果反应（如高能力与低能力学生的完全相反表现）。
+> > 争论宏观平均[[Effect Size|效应量]]是否会掩盖弱势群体中的差[[Alienation|异化]]因果反应（如高能力与低能力学生的完全相反表现）。
 >
 > > [!axis] 跨国普适因果规律（[[Nomothetic]]） vs 历史文化脉络独特性（[[Idiographic]]）
 > > 争论比较教育学能否像自然科学一样确立超越具体国别的跨国普遍因果法则。
@@ -316,7 +332,7 @@ updated: 2026-12-07
 > - **把相关性直接解读为因果结论** 在回归模型中控制若干[[Variable|变量]]后便轻率得出“政策导致提分”的结论。
 > - **以单组前[[Pre-test and Post-test|后测]]声称因果成效** 忽略时间推移带来的自然成熟与均值回归假象。
 > - **混淆局部处理效应（LATE）与全局平均效应（ATE）** 将[[Regression Discontinuity Design|断点回归]]或[[Instrumental Variables|工具变量]]识别出的局域因果效应盲目推广至全样本。
-> - **以经验规律掩盖因果机制缺失** 循证教学试验与工具包摘要常只报告“什么有效”的平均效应量，却隐去因果机制与实在层—实际层—经验层错位，将多层统计相关误作因果。[[Argument_Wrigley_2019_ERE|(Wrigley & McCusker, 2019, pp. 116–118, 122)]]
+> - **以经验规律掩盖因果机制缺失** [[Evidence-Based Teaching|循证教学]]试验与工具包摘要常只报告“什么有效”的平均效应量，却隐去因果机制与实在层—实际层—经验层错位，将多层统计相关误作因果。[[Argument_Wrigley_2019_ERE|(Wrigley & McCusker, 2019, pp. 116–118, 122)]]
 
 ---
 
@@ -362,3 +378,4 @@ updated: 2026-12-07
 > - [[Argument_Barrenechea_2023_JEC|Barrenechea et al. (2023)]] — 援引批评[[Document|文献]]反思[[System-Wide Improvement|全系统改进]]阶段论对因果关系复杂性的遮蔽，批判将横向相关与不可证伪猜想简化为线性因果指南的误区。
 > - [[Argument_Cowen_2015_CHESS|Cowen et al. (2015)]] — 依托三阶段因果外推框架指出随机对照试验仅确立“在某处有效”，预测本地成效须识别因果机制与支持因素（pp. 5–6, 12–13）。
 > - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 批判循证教学试验隐含的经验主义因果观，指出单靠重复关联与效应量均值无法建立教育开放系统的因果机制（pp. 116–118, 122）。
+> - [[Argument_Qvortrup_2019_NordSTEP|Qvortrup (2019)]] — 以双系统结构耦合与教育技术赤字反驳机械因果论指控，说明量化关联只能提供统计概率并须结合情境相对因果计划。

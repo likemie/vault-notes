@@ -10,7 +10,7 @@ title: "Argument_McKnight_2020_Discourse"
 argument_key: "Argument_McKnight_2020_Discourse"
 argument_display_title: "Seven reasons to question the hegemony of Visible Learning"
 argument_kind: "journal-article"
-argument_related_count: 46
+argument_related_count: 47
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -55,6 +55,7 @@ related_concepts:
   - "[[Positivism]]"
   - "[[Homophily]]"
   - "[[Falsification]]"
+  - "[[Deprofessionalisation]]"
   - "[[Student Attitude]]"
   - "[[Literature Review]]"
   - "[[Document]]"
@@ -272,7 +273,7 @@ updated: "2026-12-07"
 ---
 
 > [!finding-cards] 核心发现
-> 1. **隐喻与政治议程的深度结盟** “可见的学习”是带有价值预设的教育术语，其隐喻与新自由主义监控、性别歧视及能力主义议程结盟，在学校中运作以实施排斥，并在女性化教学职业中将教师去专业化。
+> 1. **隐喻与政治议程的深度结盟** “可见的学习”是带有价值预设的教育术语，其隐喻与新自由主义监控、性别歧视及能力主义议程结盟，在学校中运作以实施排斥，并在女性化教学职业中将[[Deprofessionalisation|教师去专业化]]。
 > 2. **多平台资本主义下的知识商品化** VL 通过元分析提取教师实践智慧，将其商标化并打包为付费培训与出版物后售回给教师，把教师从[[Knowledge Production|知识生产]]者重新定位为顺从的消费者。
 > 3. **批评缺失本身即霸权证据** 针对 VL 文化政治的公开批评远少于操作指南，教师与学者普遍私下怀疑却公开沉默，反映出服从已被当作获得专业认可的前提。
 > 4. **平等议题的转移与对话呼吁** 质疑 VL 的霸权旨在指出该论述转移了对教育平等与包容问题的关注，并呼吁学界与实践者开启围绕教师专业主义与文化政治的公开辩论，而非全盘否定 Hattie 的统计学术贡献。

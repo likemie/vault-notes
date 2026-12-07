@@ -8,9 +8,9 @@ aliases:
 summary: "关于知识本质、形式与获取方式的哲学假设，在研究哲学中决定不同范式的有效知识判准；在教育心理学与学习科学中，表现为个体心智协调主观与客观维度的认识论理解演进。"
 type: concept
 domain: "educational-philosophy"
-related_count: 158
-related_level: 15
-related_stars: "💎💎💎💎💎"
+related_count: 177
+related_level: 17
+related_stars: "💎💎💎💎💎⭐⭐"
 related_color: "#ddd6fe"
 tags:
   - theme/epistemology
@@ -59,11 +59,16 @@ related_concepts:
   - "[[Kunstformen]]"
   - "[[Mimesis]]"
   - "[[Philosophical Aesthetics]]"
+  - "[[Foundational Literacy and Numeracy]]"
+  - "[[Bildung]]"
+  - "[[Commensuration]]"
+  - "[[Representational Epistemology]]"
   - "[[Falsification]]"
   - "[[Interpretivism]]"
   - "[[Cognitive Decoupling]]"
   - "[[Scientism]]"
   - "[[Technical Rationality]]"
+  - "[[Practical Epistemology]]"
   - "[[Areas of Knowledge]]"
   - "[[Epistemological Understanding]]"
   - "[[Knowledge Production]]"
@@ -77,6 +82,7 @@ related_concepts:
   - "[[Research Ethics]]"
   - "[[Theory of Knowledge]]"
   - "[[Construct]]"
+  - "[[Judgment of Taste]]"
   - "[[Aesthetic Intuition]]"
   - "[[Instrumental Rationality]]"
   - "[[Principle of Sufficient Reason]]"
@@ -86,6 +92,7 @@ related_concepts:
   - "[[Disciplinary Institutionalization]]"
   - "[[Value Neutrality]]"
   - "[[European Education Space]]"
+  - "[[Visible Learning]]"
   - "[[Epistemic Governance]]"
   - "[[Output-Oriented Governance]]"
   - "[[Phronesis]]"
@@ -101,6 +108,8 @@ related_concepts:
   - "[[Knowledge Power]]"
   - "[[Transnational Education]]"
   - "[[Document]]"
+  - "[[Evidence-Based Teaching]]"
+  - "[[Evidence-Based Education]]"
 related_theories:
   - "[[World-Systems Theory]]"
   - "[[Tianxia Heuristic]]"
@@ -112,6 +121,7 @@ related_theories:
   - "[[Wilber's Four-Quadrant Epistemological Model]]"
   - "[[Governing by Inspection]]"
   - "[[Modernization Theory]]"
+  - "[[Knowledge Integration]]"
 related_methods:
   - "[[Observation Method]]"
   - "[[Effect Size]]"
@@ -119,11 +129,13 @@ related_methods:
   - "[[Mixed Methods Research]]"
   - "[[Ethnography]]"
   - "[[Ideology Critique]]"
+  - "[[Meta-analysis]]"
+  - "[[Qualitative Research]]"
   - "[[Meta-meta-analysis]]"
   - "[[Case Study]]"
   - "[[Multiple Regression]]"
+  - "[[Quantitative Research]]"
   - "[[Randomised Controlled Trials]]"
-  - "[[Qualitative Research]]"
   - "[[Comparative Case Study]]"
   - "[[In-depth Interview]]"
   - "[[Documentary Analysis]]"
@@ -132,6 +144,7 @@ related_persons:
   - "[[Immanuel Wallerstein]]"
   - "[[Andreas Kazamias]]"
   - "[[Bernard Barber]]"
+  - "[[Verna Masemann]]"
   - "[[Jean Piaget]]"
   - "[[Basil Bernstein]]"
   - "[[Martin Heidegger]]"
@@ -139,6 +152,9 @@ related_persons:
   - "[[Immanuel Kant]]"
   - "[[Theodor Adorno]]"
   - "[[Gert Biesta]]"
+  - "[[John Dewey]]"
+  - "[[Lars Qvortrup]]"
+  - "[[Niklas Luhmann]]"
   - "[[Jürgen Habermas]]"
   - "[[Plato]]"
   - "[[René Descartes]]"
@@ -148,6 +164,7 @@ related_persons:
   - "[[Arthur Schopenhauer]]"
   - "[[Karl Popper]]"
   - "[[Deanna Kuhn]]"
+  - "[[Klaus Zierer]]"
 related_facts:
   - "[[Dimensions]]"
   - "[[OECD]]"
@@ -156,6 +173,7 @@ related_facts:
   - "[[IEA]]"
   - "[[Jena Romantics]]"
   - "[[Aesthetic Theory]]"
+  - "[[European Education]]"
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01]]"
   - "[[Argument_Kuhn_2000_CD]]"
@@ -173,6 +191,7 @@ related_arguments:
   - "[[Argument_Munch_2014_TCR]]"
   - "[[Argument_Biesta_2010_SPE]]"
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch07]]"
+  - "[[Argument_Qvortrup_2019_NordSTEP]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch02]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch04]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch06]]"
@@ -232,15 +251,15 @@ updated: 2026-12-07
 > - **批判认识论与世界体系抗争（Critical Epistemology & Epistemological Protest）** [[Immanuel Wallerstein|沃勒斯坦]]（Wallerstein, 2000; [[Argument_Arnove_2009_WorldSystems|Arnove, 2009]]）将[[World-Systems Theory|世界体系分析]]界定为对抗“欺骗性认识论”（deceptive epistemologies）的智识反抗，主张必须彻底反思并解构 19 世纪社会科学将学科割裂、将事实与价值绝对二分的非[[Reflexivity|反思性]]前提，确立“探寻真理”（the search for the true）与“追求正义社会”（the search for the good）在批判认识论上的内在同构与不可分割。
 > - **[[Protean Episteme|普罗透斯式认识体系]]（Protean Episteme）** [[Andreas Kazamias|安德烈亚斯·卡扎米亚斯]]（[[Argument_Kazamias_2009_HistoricalReflections|Kazamias, 2009a]]）将跨学科探究（如比较教育学）的知识体系定义为能够随时代智识思潮、方法风尚与意识形态诉求而不断变换装束的“[[Protean Episteme|普罗透斯式认识体系]]”，揭示了社会探究认识论历史性、流变性与多学科交叉融合的内在本质。
 > - **[[Empiricism|唯方法论主义]]批判（Critique of Methodologism）** [[Bernard Barber|伯纳德·巴伯]]（Bernard Barber, 1973）与卡扎米亚斯揭示了实证主义认识论在现代社会科学中[[Alienation|异化]]出的技术拜物教——将科学严谨性狭隘等同于统计建模与[[Variable|变量]]测算，误把方法工具当成实质知识本身，导致认识论深度的严重贫困与价值伦理的彻底放逐。
-> - **比较认知与多尺度批判认识论（Comparatively Knowing & Multi-Scalar Epistemology）** [[Argument_Vavrus_2006_CICE|Vavrus and Bartlett (2006)]] 批判比较教育学界将认识论争端降格为定性与定量的表层操作程序争吵，主张回溯比较认知的哲学本质（Comparatively Knowing）。结合马塞曼（Masemann, 1990）对狭隘“[[Ways of Knowing|认知方式]]”束缚学科定义的反思，[[Vertical Case Study|垂直案例研究]]将比较认识论拓展为多尺度纵向对质：既超越抹杀情境的普遍主义，又避免隔绝案例的极端相对主义，在认识论上赋予微观[[Local Knowledge in Evidence-Based Policy|地方知识]]与官方权威[[Discourse|话语]]平等的对等审视地位。[[Argument_Vavrus_2006_CICE|(Vavrus & Bartlett, 2006, pp. 95–97, 100–101)]]
+> - **比较认知与多尺度批判认识论（Comparatively Knowing & Multi-Scalar Epistemology）** [[Argument_Vavrus_2006_CICE|Vavrus and Bartlett (2006)]] 批判比较教育学界将认识论争端降格为定性与定量的表层操作程序争吵，主张回溯比较认知的哲学本质（Comparatively Knowing）。结合[[Verna Masemann|马塞曼]]（Masemann, 1990）对狭隘“[[Ways of Knowing|认知方式]]”束缚学科定义的反思，[[Vertical Case Study|垂直案例研究]]将比较认识论拓展为多尺度纵向对质：既超越抹杀情境的普遍主义，又避免隔绝案例的极端相对主义，在认识论上赋予微观[[Local Knowledge in Evidence-Based Policy|地方知识]]与官方权威[[Discourse|话语]]平等的对等审视地位。[[Argument_Vavrus_2006_CICE|(Vavrus & Bartlett, 2006, pp. 95–97, 100–101)]]
 > - **评价认识论的效用转向（Assessment Epistemology & Utilitarian Shift）** [[Argument_Grek_2009_JEdPolicy|Grek (2009, pp. 26–27, 35)]] 揭示，国际大规模测评（如 [[OECD]] 的 [[PISA]]）在教育评价领域确立了新型评价认识论：摆脱具体国家课程知识再现的判准，转向以应对未来生活挑战的通用胜任力、[[Lifelong Learning|终身学习]]倾向及[[Self-Efficacy|自我效能感]]等非认知自我规制特质为有效知识核心，将教育产出重构为支撑[[Knowledge-Based Economy|知识经济]]的直接输入。
 > - **非西方关系性认识论与天下框架（Relational Epistemology & [[Tianxia Heuristic]]）** [[Argument_Chou_Demiryol_2024_HE|Chou and Demiryol (2024, pp. 1703–1705)]] 引入非西方传统中的“天下”认识论启发框架，打破西方实证与后实证主义对个体与实体的绝对二分，强调以关系性与共生共存为认知基底。该认识论将全球等级制与平等主义视作相互渗透的连续体，为解析跨国知识网络、地缘高等教育治理与[[Knowledge Diplomacy|知识外交]]中的不对称权力互动提供了超越二元对立的认识论透镜。
 > - **发生认识论与教育知识的动态可错性（[[Piaget's Theory of Cognitive Development|Genetic Epistemology]] & Dynamic Fallibility）** [[Argument_Segerholm_Lindgren_Novak_2022_SJER|Segerholm et al. (2022, pp. 654–655)]] 结合让·[[Jean Piaget|皮亚杰]]（Jean Piaget）的发生认识论与[[Basil Bernstein|伯恩斯坦]]（Basil Bernstein）关于教育学[[Horizontal Knowledge Structure|弱语法]]知识结构的论述，揭示教育知识是一个随着主体情境互动而持续生成的动态演进形态；任何将特定学术流派固化为技术官僚督导标准与审计常模的企图，在认识论上都属于将流变知识虚构为静态客观真理的范畴错置。
 > - **认识论正义与超国家认知层级解构（Epistemic Justice & Supranational Hierarchies）** [[Argument_Campbell_2026_JPCC|Campbell et al. (2026)]] 揭示超国家政策[[Discourse|话语]]建构起以跨国量化实验与综合证据为特权的排他性认识论层级，压制本土[[Tacit Knowledge|默会知识]]；倡导在决策社群中为地方实践者确立包容性[[Deliberative Space|审议空间]]，推进全球—本土间的认识论正义。[[Argument_Campbell_2026_JPCC|(Campbell et al., 2026, pp. 340, 347–351)]]
 > - **[[Aesthetic Truth|审美真理]]事件与命题正确性之分（Truth-Event vs. Propositional Correctness）** [[Martin Heidegger|马丁·海德格尔]]（Martin Heidegger）将艺术界定为先行敞开语义与存在视域的原初真理事件，科学仅能在此已敞开领域内追求派生的命题正确性（*Richtigkeit*）；[[Hans-Georg Gadamer|汉斯-格奥尔格·伽达默尔]]（Hans-Georg Gadamer）则批判[[Immanuel Kant|康德]]将认知狭隘化为自然科学方法论，以[[Philosophical Hermeneutics|哲学诠释学]]重建“艺术即认知”的地位。[[Argument_Hammermeister_2002_Cambridge_Ch09|(Hammermeister, 2002, pp. 178, 186–190)]]
 > - **[[The Nonidentical|非同一性]]真理与客体顺应的认识论修正（Nonidentical Truth & Object-Affinity）** [[Theodor Adorno|西奥多·阿多诺]]（Theodor W. Adorno）批判唯心论概念思维强行以主体的概念同一性吞噬具体客体，将[[Kunstformen|艺术形式]]与前概念[[Mimesis|摹仿]]顺应确立为抵御概念暴力、弥补抽象思维缺陷的独特真理器官；并以此警示[[Philosophical Aesthetics|美学]]若彻底切断与认识论、形而上学和真理的关联，必将陷入日常生活感官化或绝对自律虚无的死胡同。[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 194–197, 203–205, 214–216)]]
-> - **实用主义基础素养与人文教养传统的认识论冲突（Pragmatic Competency vs. Humanist Bildung Epistemology）** [[Argument_Munch_2014_TCR|Münch (2014)]] 揭示经合组织 PISA 规制与大陆法系教育传统之间的深层认识论对立：英美实用主义认识论将有效知识窄化为即时、通用且可量化通约的基础应用技能（如说明书信息提取、情境化算术），而德国人文主义认识论则将知识确立为严密学科演绎推理（微积分、欧氏几何）与文化传统深层内化（古典文学精读）。将浅层通用技能强行奉为普世科学基准，在认识论上剥夺了本土学科深度与文化教养自决的合法性（pp. 4–7）。
-> - **表象认识论与[[Transactional Epistemology|交易认识论]]的分歧及知识缺陷（Representational vs. Transactional Epistemology）** [[Gert Biesta|格特·比斯塔]]（[[Argument_Biesta_2010_SPE|Biesta, 2010, pp. 494–496]]）指出，循证实践隐含的表象认识论（旁观者知识观）把实验介入视作对静态现实的扭曲，与其推崇的实验方法论自相矛盾；转向约翰·杜威的交易认识论后，实验知识仅记录过去行动与后果之间的关系，只能提供当下解题假设而无法担保未来确定性，由此形成结构性的知识缺陷（knowledge deficit）。
+> - **实用主义[[Foundational Literacy and Numeracy|基础素养]]与人文教养传统的认识论冲突（Pragmatic Competency vs. Humanist [[Bildung]] Epistemology）** [[Argument_Munch_2014_TCR|Münch (2014)]] 揭示经合组织 PISA 规制与大陆法系教育传统之间的深层认识论对立：英美实用主义认识论将有效知识窄化为即时、通用且可量化[[Commensuration|通约]]的基础应用技能（如说明书信息提取、情境化算术），而德国人文主义认识论则将知识确立为严密学科演绎推理（微积分、欧氏几何）与文化传统深层内化（古典文学精读）。将浅层通用技能强行奉为普世科学基准，在认识论上剥夺了本土学科深度与文化教养自决的合法性（pp. 4–7）。
+> - **[[Representational Epistemology|表象认识论]]与交易认识论的分歧及知识缺陷（Representational vs. [[Transactional Epistemology]]）** [[Gert Biesta|格特·比斯塔]]（[[Argument_Biesta_2010_SPE|Biesta, 2010, pp. 494–496]]）指出，循证实践隐含的表象认识论（旁观者知识观）把实验介入视作对静态现实的扭曲，与其推崇的实验方法论自相矛盾；转向[[John Dewey|约翰·杜威]]的交易认识论后，实验知识仅记录过去行动与后果之间的关系，只能提供当下解题假设而无法担保未来确定性，由此形成结构性的知识缺陷（knowledge deficit）。
 
 > [!logic-map]- 认识论的双重视角与谱系映射
 > ```mermaid
@@ -277,6 +296,9 @@ updated: 2026-12-07
 > - **[[Ideology Critique\|意识形态批判]]** 彰显探究的政治性，批判既定事实的权力意识形态根基，揭示维系不平等的压迫机制。
 > - **[[Mixed Methods Research\|混合方法研究]]** 受[[Pragmatic Paradigm\|实用主义范式]]驱动，以解决问题为导向，综合运用定性与定量知识以充分把握现实。
 
+> [!claim] [[Lars Qvortrup|Qvortrup, L.]]
+> **观察位置认识论与多透镜互补** [[Lars Qvortrup|拉尔斯·克沃特鲁普]]（Lars Qvortrup）整合冯·福斯特（von Foerster, 1984）、[[Niklas Luhmann|卢曼]]（Luhmann, 1990）与蒂森（Thyssen, 2012）的观察系统思想指出，真理属于认识论沟通代码（体现为科学效度与信度）而非本体论实体属性。定量[[Meta-analysis|元分析]]透过统计概率透镜、[[Qualitative Research|定性研究]]透过现象学透镜分别观察教学互动，二者在各自效度与信度准则下形成互补，既消除方法论零和博弈，又避免滑向相对主义。[[Argument_Qvortrup_2019_NordSTEP|(Qvortrup, 2019)]]
+
 ---
 
 > [!concept-proposition] 命题二｜后实证主义对客观主义认识论构成了根本性理论解构
@@ -289,7 +311,7 @@ updated: 2026-12-07
 > **行政审计中“静态知识状态”的技术官僚认识论幻觉** 针对[[Swedish Schools Inspectorate|瑞典学校督察局]]的实证研究表明，官僚机构宣称其督导标准建立在客观中立的“当前知识状态”（the current state of knowledge）之上，这一假设在科学哲学上无法成立。教育学兼具[[Horizontal Knowledge Structure|弱语法]]结构与动态演进特征，缺乏自然科学的强层级公理；将特定流派（如成功学校研究）的暂定性实证结论固化为法定的质量常模，本质上是技术官僚权力对动态认识论过程的政治截断与静态虚构（[[Argument_Segerholm_Lindgren_Novak_2022_SJER|Segerholm et al., 2022, pp. 654–655]]）。
 
 > [!claim] Brügelmann
-> **宏观实证概括与微观课堂决策的认识论尺度张力** 汉斯·布吕格尔曼（Hans Brügelmann）立足德国初等教育实证反思指出，大样本标准化测验与[[Meta-meta-analysis|二阶元分析]]所依赖的实证主义客观中立假设在微观课堂中难以成立。霍斯特·伦普夫（Rumpf, 1969）早已证明教学活动是深度价值涉入与师生主动建构意义的情境化过程，不存在客体中立的教学方法；海因里希·鲍尔斯费尔德（Bauersfeld, 1972）提出的“课程测不准原理”揭示了认识论上的变焦两难：追求宏观全景概览必然以抹杀微观课堂细节为代价，而微观长焦聚焦则无法直接外推为全局行政禁令。布吕格尔曼据此提出实践认识论转向：大样本统计关联仅构成待检验的实践假说，一线实践者的反思性经验与累积性[[Case Study|个案研究]]才是检验宏观推论的终极试金石。[[Argument_Brugelmann_2014_LocalPractice|(Brügelmann, 2014, pp. 40–46)]]
+> **宏观实证概括与微观课堂决策的认识论尺度张力** 汉斯·布吕格尔曼（Hans Brügelmann）立足德国初等教育实证反思指出，大样本标准化测验与[[Meta-meta-analysis|二阶元分析]]所依赖的实证主义客观中立假设在微观课堂中难以成立。霍斯特·伦普夫（Rumpf, 1969）早已证明教学活动是深度价值涉入与师生主动建构意义的情境化过程，不存在客体中立的教学方法；海因里希·鲍尔斯费尔德（Bauersfeld, 1972）提出的“课程测不准原理”揭示了认识论上的变焦两难：追求宏观全景概览必然以抹杀微观课堂细节为代价，而微观长焦聚焦则无法直接外推为全局行政禁令。布吕格尔曼据此提出[[Practical Epistemology|实践认识论]]转向：大样本统计关联仅构成待检验的实践假说，一线实践者的反思性经验与累积性[[Case Study|个案研究]]才是检验宏观推论的终极试金石。[[Argument_Brugelmann_2014_LocalPractice|(Brügelmann, 2014, pp. 40–46)]]
 
 ---
 
@@ -348,7 +370,7 @@ updated: 2026-12-07
 > [!dev-timeline] 概念演变
 > - **古希腊源起时期 — 确证真信念与理性求索** [[Plato|柏拉图]]在《泰阿泰德篇》（Theaetetus）中提出知识的经典[[Construct|构念]]——“确证的真信念”（Justified True Belief, JTB），开启西方认识论探究[[Source of Knowledge|知识来源]]与真理标准的哲学传统。
 > - **近代哲学革命 — 理性主义与[[Empiricism|经验主义]]论战** 勒内·[[René Descartes|笛卡尔]]（René Descartes）以理性演绎为基石，[[John Locke|约翰·洛克]]（John Locke）与[[Francis Bacon|弗朗西斯·培根]]（Francis Bacon）以经验归纳与白板说立论，系统确立认识论在哲学探究中的枢纽地位。
-> - **1790 — 康德切断审美判断与概念认识** [[Immanuel Kant|伊曼努尔·康德]]（Immanuel Kant）在《判断力批判》中采取强硬的非认知美学立场，宣称审美判断无涉概念认知与真理问题，借此确立美学独立性，却也引发伽达默尔与德国唯心论此后围绕艺术认知地位的持续争辩。[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, pp. 22–23, 40)]]
+> - **1790 — 康德切断[[Judgment of Taste|审美判断]]与概念认识** [[Immanuel Kant|伊曼努尔·康德]]（Immanuel Kant）在《判断力批判》中采取强硬的非认知美学立场，宣称审美判断无涉概念认知与真理问题，借此确立美学独立性，却也引发伽达默尔与德国唯心论此后围绕艺术认知地位的持续争辩。[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, pp. 22–23, 40)]]
 > - **1800–1807 — 德国唯心论与早期浪漫派的审美认识论转向** 谢林与[[Jena Romantics|耶拿浪漫派]]论证命题判断必然制造主客分裂，将艺术与[[Aesthetic Intuition|审美直观]]确立为先于并支撑科学真理的最高认识器官，开启了现代存在论[[Philosophical Aesthetics|美学]]与[[Instrumental Rationality|工具理性]]批判的先声，也引发[[Georg Wilhelm Friedrich Hegel|黑格尔]]对哲学地位的体系反转。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 67–75, 85–86)]]
 > - **1818 — [[Arthur Schopenhauer|叔本华]]的意志工具论与反理性主义逆转** [[Arthur Schopenhauer|阿图尔·叔本华]]将[[Immanuel Kant|康德]]的范畴体系简化为单一的[[Principle of Sufficient Reason|充足理由律]]，将认知降格为服务盲目意志的工具，同时又宣称脱离因果关联的审美静观能直觉柏拉图理念，但在排除概念与理性后未能阐明承担此认知的心智官能。[[Argument_Hammermeister_2002_Cambridge_Ch06|(Hammermeister, 2002, pp. 113–115, 119–120, 126–127)]]
 > - **1966–1970 — 阿多诺非同一性认识论与批判理论美学** 阿多诺在《否定辩证法》（1966）与《[[Aesthetic Theory|美学理论]]》（1970）中系统批判概念思维的同一化暴力，将自律艺术形式与顺应客体的摹仿性依偎确立为庇护[[The Nonidentical|非同一性]]与受苦历史的认识论器官，反思现代美学放弃[[Epistemic Commitments|认识论承诺]]所带来的虚无死胡同。[[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, pp. 194–197, 203–205, 214–216)]]
@@ -358,7 +380,7 @@ updated: 2026-12-07
 > - **2000年代 — 批判认识论反抗与解构19世纪社会科学前提** [[Immanuel Wallerstein|沃勒斯坦]]（Wallerstein, 2000; [[Argument_Arnove_2009_WorldSystems|Arnove, 2009]]）提出[[World-Systems Theory|世界体系分析]]是对欺骗性认识论的智识反抗，主张超越 19 世纪[[Disciplinary Institutionalization|学科建制]]的分裂与[[Value Neutrality|价值中立]]假象，将追求真理与追求正义社会统一于批判认识论方案。
 > - **2000年代末 — [[Protean Episteme|普罗透斯式认识体系]]与[[Historical Amnesia|历史健忘症]]诊断** [[Andreas Kazamias|安德烈亚斯·卡扎米亚斯]]（[[Argument_Kazamias_2009_HistoricalReflections|Kazamias, 2009a]]）以两百年学科史为镜鉴，提出跨学科探究作为“[[Protean Episteme|普罗透斯式认识体系]]”的四重代际演进（启蒙准科学、历史哲学、经验实证与批判冲突），结合巴伯（Barber, 1973）批判唯方法论主义的技术拜物教，以期刊计量数据诊断出放逐历史导致的学科“历史健忘症”危机，确立历史学与社会科学综合纲领的现代认识论合法性。
 > - **2009年 — 跨国比较治理与评价认识论的效用转向** 索蒂里亚·格雷克（[[Argument_Grek_2009_JEdPolicy|Grek, 2009]]）阐明，经济合作与发展组织（OECD）的[[PISA]]测评确立了脱离国家具体课程、以应对未来生活挑战为核心的新型评价认识论，将有效知识判准界定为跨学科通用胜任力与[[Self-Efficacy|自我效能感]]等非认知自我规制倾向，为[[European Education Space|欧洲教育空间]]的量化治理提供了认识论基础（pp. 26–27, 35）。
-> - **2015年 — 四象限多维认识论在学校质量评估中的应用** 克劳斯·齐勒（[[Argument_Zierer_2015_KAS|Zierer, 2015]]）将肯·威尔伯借鉴波普尔与哈贝马斯构建的[[Wilber's Four-Quadrant Epistemological Model|四象限认识论模型]]引入实证教育讨论，区分客观真理、主观真诚、主体间文化适配与客体间功能适配四类有效性诉求，划定《可见的学习》与 PISA 等量化研究仅覆盖有效学校象限的认知边界（pp. 26–31）。
+> - **2015年 — 四象限多维认识论在学校质量评估中的应用** [[Klaus Zierer|克劳斯·齐勒]]（[[Argument_Zierer_2015_KAS|Zierer, 2015]]）将肯·威尔伯借鉴波普尔与哈贝马斯构建的[[Wilber's Four-Quadrant Epistemological Model|四象限认识论模型]]引入实证教育讨论，区分客观真理、主观真诚、主体间文化适配与客体间功能适配四类有效性诉求，划定《[[Visible Learning|可见的学习]]》与 PISA 等[[Quantitative Research|量化研究]]仅覆盖有效学校象限的认知边界（pp. 26–31）。
 > - **当代前沿 — [[Pragmatic Paradigm|实用主义]]整合与复杂适应** [[Mixed Methods Research|混合方法研究]]以实用主义认识论超越量质之争（Johnson et al., 2007）；[[Complexity Theory|复杂性理论]]进一步确立动态[[Emergence|涌现]]与生态反思的非线性认识论架构。
 > - **2024年 — 非西方关系认识论拓展与全球治理知识反思** [[Argument_Chou_Demiryol_2024_HE|Chou and Demiryol (2024)]] 依托“天下”本体与认识论框架（[[Tianxia Heuristic|Tianxia heuristic]]），提出突破主客二元对立与西方中心主义的非西方关系性认识论，论证全球知识体系中的等级制秩序与多中心网络化赋权能够在关系共生中并存，拓展了比较教育与全球[[Epistemic Governance|知识治理]]的认识论视域。
 > - **2025年 — 证据与背景共生的关系性认识论** [[Argument_Volmari_2025_CE|Volmari et al. (2025)]] 批判将民族国家背景视为外在静态物理容器的实证主义认识论假设，提出证据与大写背景（Context）在政策行动者、知识网络与跨国流动中动态共生的关系性认识论（Relational Epistemology；pp. 531, 542–544）。
@@ -437,14 +459,15 @@ updated: 2026-12-07
 > - [[Argument_Chou_Demiryol_2024_HE|Chou and Demiryol (2024)]] — 引入源自古代中国哲学的“天下”认识论启发框架（[[Tianxia Heuristic|Tianxia heuristic]]），以关系性思维解构全球[[Knowledge Power|知识权力]]结构，揭示等级制集中与多边平权网络并存的[[Transnational Education|跨国高等教育]]治理图景（pp. 1703–1705）。
 > - [[Argument_Segerholm_Lindgren_Novak_2022_SJER|Segerholm et al. (2022)]] — 结合[[Jean Piaget|让·皮亚杰]]发生认识论与[[Basil Bernstein|伯恩斯坦]]知识社会学，解构国家学校督察局将学术研究固化为“当前知识状态”与静态审计标准的官僚认识论幻觉（pp. 654–655）。
 > - [[Argument_Volmari_2025_CE|Volmari et al. (2025)]] — 解构传统比较教育将国家情境视作外部物理容器的认识论预设，确立证据与制度背景共生生成的动态关系性认识论（pp. 531, 542–544）。
-> - [[Argument_Grek_2009_JEdPolicy|Grek (2009)]] — 阐明经济合作与发展组织（OECD）如何通过 PISA 确立脱离国家具体课程的全新评价认识论，将教育产出重新界定为面向未来生活与知识经济的通用胜任力及非认知自我效能感，驱动欧洲教育治理的量化技术理性（pp. 26–27, 35）。
+> - [[Argument_Grek_2009_JEdPolicy|Grek (2009)]] — 阐明经济合作与发展组织（OECD）如何通过 PISA 确立脱离国家具体课程的全新评价认识论，将教育产出重新界定为面向未来生活与知识经济的通用胜任力及非认知自我效能感，驱动[[European Education|欧洲教育]]治理的量化技术理性（pp. 26–27, 35）。
 > - [[Argument_Campbell_2026_JPCC|Campbell et al. (2026)]] — 结合[[Interpretive Policy Analysis|解释性政策分析]]解构超国家政策文本中的修辞隐喻与排他性认识论层级，倡导重构兼顾制度使能环境与地方认知正义的包容性决策生态。
 > - [[Argument_Barrenechea_2023_JEC|Barrenechea et al. (2023)]] — 对系统改进实证[[Document|文献]]开展质性综合，对比了理性选择、文化制度、课程规制与协作网络四大路径在因果解释与变革机制上的认识论假设分歧。
 > - [[Argument_Hammermeister_2002_Cambridge_Ch04|Hammermeister (2002)]] — [[Argument_Hammermeister_2002_Cambridge_Ch02|第 2]]、[[Argument_Hammermeister_2002_Cambridge_Ch04|4]]、[[Argument_Hammermeister_2002_Cambridge_Ch06|6]]、[[Argument_Hammermeister_2002_Cambridge_Ch09|9]]、[[Argument_Hammermeister_2002_Cambridge_Ch10|10 章]]依次析康德非认知美学、浪漫派审美认识论、叔本华意志工具论、海德格尔与伽达默尔艺术真理及阿多诺非同一性认识论。
 > - [[Argument_Vavrus_2006_CICE|Vavrus and Bartlett (2006)]] — 提出“比较认知”（comparatively knowing）认识论构想，批判比较教育将认识论降格为技术程序争吵，确立垂直[[Case Study|案例研究]]跨越普遍主义与极端相对主义的多尺度认识论框架（pp. 95–97, 100–101）。
 > - [[Argument_Munch_2014_TCR|Münch (2014)]] — 剖析经合组织 PISA 通用基础素养（实用主义认识论）与德国本土人文教养（Bildung）及深度学科分化传统之间的认识论冲突，揭示外部标准化规制对本土知识生态的侵蚀（pp. 4–7）。
 > - [[Argument_Brugelmann_2014_LocalPractice|Brügelmann (2014)]] — 借用课程测不准原理剖析宏观实证概览与微观教学决策之间的认识论变焦张力，否定教学方法的客体中立性，确立一线教师作为探究主体、累积性个案研究作为检验宏观推论终极试金石的实践认识论转向（pp. 40–47）。
-> - [[Argument_VonOlberg_2014_GeneralDidactics|von Olberg (2014)]] — 批判循证教学的社会技术主义科学观，主张在教师职业成长中将日常、职业与科学三类知识整合为专业知识（pp. 63–64）。
+> - [[Argument_VonOlberg_2014_GeneralDidactics|von Olberg (2014)]] — 批判[[Evidence-Based Teaching|循证教学]]的社会技术主义科学观，主张在教师职业成长中将日常、职业与科学三类[[Knowledge Integration|知识整合]]为专业知识（pp. 63–64）。
 > - [[Argument_Zierer_2015_KAS|Zierer (2015)]] — 运用威尔伯四象限认识论模型划定《可见的学习》的实证有效性边界，将好学校拓展为有效、愉悦、文化适配与功能适配四维追问（pp. 26–31）。
-> - [[Argument_Biesta_2010_SPE|Biesta (2010)]] — 对照表象认识论与杜威[[Transactional Epistemology|交易认识论]]，揭示实验方法与旁观者知识观的内在矛盾及循证教育的结构性知识缺陷（pp. 494–496）。
+> - [[Argument_Biesta_2010_SPE|Biesta (2010)]] — 对照表象认识论与杜威交易认识论，揭示实验方法与旁观者知识观的内在矛盾及[[Evidence-Based Education|循证教育]]的结构性知识缺陷（pp. 494–496）。
+> - [[Argument_Qvortrup_2019_NordSTEP|Qvortrup (2019)]] — 区分真理的认识论沟通属性与本体论实体预设，论证统计概率透镜与现象学透镜在共同效度准则下实现互补。
 

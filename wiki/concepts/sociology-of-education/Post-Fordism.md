@@ -7,7 +7,7 @@ aliases:
 summary: "描述全球资本积累由流水线集中生产转向弹性灵活积累的生产组织范式，在教育系统体现为由标准化大众供给转向技能模块化、绩效问责、数字化全景监视与市场竞争性治理。"
 type: concept
 domain: "sociology-of-education"
-related_count: 43
+related_count: 44
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -33,6 +33,7 @@ related_concepts:
   - "[[School Vouchers]]"
   - "[[Barometer of Achievement]]"
   - "[[Knowledge Production]]"
+  - "[[Deprofessionalisation]]"
   - "[[Technologies of Surveillance]]"
   - "[[Performativity]]"
   - "[[Teacher Professional Agency]]"
@@ -71,7 +72,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-28
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---
@@ -147,7 +148,7 @@ updated: 2026-11-19
 ---
 
 > [!concept-proposition] 命题三｜后福特制数字化信息收集将全景监视与绩效问责深度嵌入微观教学劳动过程
-> **职场监视、[[Panopticism|全景敞视]]与教师去专业化** 探讨后福特制信息收集与监控技术如何渗透至学校，将教学实践压缩为实时数据产出的受控劳动。
+> **职场监视、[[Panopticism|全景敞视]]与[[Deprofessionalisation|教师去专业化]]** 探讨后福特制信息收集与监控技术如何渗透至学校，将教学实践压缩为实时数据产出的受控劳动。
 
 > [!claim] Johnson & Janzen; Portnoi; Rosenblat et al.
 > **后福特制数字化全景监视与劳动规训** 批判学者指出，提高生产率与可预测性的管理诉求，从泰勒制工时测定、福特制流水线一路延续至依托信息收集的后福特制，使问责与全景监视方案在现代工作场所中确立了绝对霸权（Manokha, 2020; Rosenblat et al., 2014）。在教育领域，后福特制并不意味着教师摆脱了科层束缚，是规训技术变得更为隐蔽与数字化。以[[John Hattie|哈蒂]]主导开发的 [[Assessment Tools for Teaching and Learning|asTTle]] 系统及《可见学习》[[Barometer of Achievement|气压计图表]]为例，其最初正是作为跨 6 个学科全网实时监控教师行为的行政软件而设计的。后福特制[[Technologies of Surveillance|监视技术]]将基层教师视作迟钝、缺乏自律的劳工，必须由上级通过外显数据实施全景监控；其结果是将丰富的育人关系降格为外在数据生产，诱发严重的[[Performativity|表演性]]危机，深刻削弱了[[Teacher Professional Agency|教师专业自主权]]。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, p. 28)]]
@@ -165,7 +166,7 @@ updated: 2026-11-19
 ---
 
 > [!dev-timeline] 后福特制理论演进
-> - **1970 年代 — 调节学派奠基** 法国调节学派（Regulation School，阿格列塔、波斯塔）系统剖析福特制危机，提出跨国弹性专精生产模式（Flexible Specialization）的兴起。
+> - **1970 年代 — 调节学派理论形成** 法国调节学派（Regulation School，阿格列塔、波斯塔）系统剖析福特制危机，提出跨国弹性专精生产模式（Flexible Specialization）的兴起。
 > - **1980 年代 — 文化与[[Ideology Critique|意识形态批判]]** [[Michael W. Apple|迈克尔·阿普尔]]（Apple, 1982）将后福特制劳动过程分析引入教育学，揭示课程编码中的技术控制逻辑。
 > - **1990 年代 — 教育市场化与比较研究** 布朗与劳德（Brown & Lauder, 1992, 1996）系统辨析福特制与后福特制教育路线分歧；鲍尔（Ball, 1993）指出教育市场化实质是后福特资本主义下维系优势阶层特权的新阶级策略。
 > - **2000 年代 — 全球化与外围批判** [[Liliana Esther Olmos|奥尔莫斯]]与托雷斯（[[Argument_Olmos_Torres_2009_StateTheories|Olmos & Torres, 2009]]）将后福特制置于世界体系与拉美外围国家依附发展情境，揭示跨国金融机构如何通过后福特制修辞将教育剥削机制输出至全球南方。

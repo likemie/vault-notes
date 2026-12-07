@@ -6,7 +6,7 @@ aliases:
 summary: "指在教育系统内外通过建立跨界网络、识别政策机会窗口并策略性整合实证证据与价值话语推动政策变迁的能动主体。在理性主义比较教育传统中，政策企业家是全球治理与多行动者网络中开展远处治理的核心协调力量；在公共政策生命周期中，他们动态整合实证差距指标与两党核心价值以打破既有体制垄断；在新自由主义教育私有化改革中，他们依托教育管理组织（EMO）的双层法人架构，在公共行政、非营利信托与营利性商业公司之间无缝切换，实现学术知识产权的品牌化变现与制度套利，进而对传统代议制民主问责构成严峻挑战。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 52
+related_count: 57
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -40,6 +40,7 @@ related_concepts:
   - "[[Policy Network]]"
   - "[[Policy Ambassador]]"
   - "[[Construct]]"
+  - "[[Champ]]"
   - "[[Quasi-market]]"
   - "[[Variable]]"
 related_theories:
@@ -48,6 +49,7 @@ related_theories:
   - "[[Multiple Streams Framework]]"
 related_methods:
   - "[[Meta-analysis]]"
+  - "[[Meta-meta-analysis]]"
   - "[[Effect Size]]"
   - "[[Audit Trail]]"
   - "[[In-depth Interview]]"
@@ -65,6 +67,8 @@ related_facts:
   - "[[Achieve]]"
   - "[[National Governors Association]]"
   - "[[Council of Chief State School Officers]]"
+  - "[[Australian Institute for Teaching and School Leadership]]"
+  - "[[Australian Education Research Organisation]]"
   - "[[Bill & Melinda Gates Foundation]]"
   - "[[Hunt Institute]]"
 related_arguments:
@@ -72,6 +76,7 @@ related_arguments:
   - "[[Argument_McDonnell_2013_AmJE]]"
   - "[[Argument_Klerides_2023_CE]]"
   - "[[Argument_Stone_2020_PolSoc]]"
+  - "[[Argument_Lilley_2022_TeacherExpertise]]"
 related_instruments:
   - "[[Assessment Tools for Teaching and Learning]]"
   - "[[Visible Classroom]]"
@@ -207,7 +212,7 @@ updated: 2026-12-07
 > [!critique] 外部批评
 > - **代议制民主问责的真空化** 批评者尖锐指出，政策企业家由于缺乏选民授权与民主代表性，其通过个人化的跨界网络与隐性契约影响核心公共政策，严重削弱了公共教育治理的透明度与民主参与基础。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, p. 82)]]
 > - **公共资金流失与商业价值抽取** 财务审计表明，许多由政策企业家引领的[[Educational Management Organisation|教育管理组织]]（EMO），以提供循证优质服务为名吸纳巨额公共采购预算，但在扣除运营成本、管理咨询费及个人版税后，真正向公立薄弱学校返还的慈善服务微乎其微，构成了制度性的公共资源抽取。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, pp. xv, 47–51)]]
-> - **狭义证据话语对一线教师专长的排斥** 在澳大利亚政策场域，依托高层机构任命（如 [[Australian Institute for Teaching and School Leadership|AITSL]] 与 [[Australian Education Research Organisation|AERO]]）推行二阶元分析的政策企业家，在话语上将教师课堂经验贬斥为“偏见”或“轶事”，借此强化行政清单对学校教学的支配地位（[[Argument_Lilley_2022_TeacherExpertise|Lilley, 2022, pp. 44–45, 50]]）。
+> - **狭义证据话语对一线教师专长的排斥** 在澳大利亚政策[[Champ|场域]]，依托高层机构任命（如 [[Australian Institute for Teaching and School Leadership|AITSL]] 与 [[Australian Education Research Organisation|AERO]]）推行[[Meta-meta-analysis|二阶元分析]]的政策企业家，在话语上将教师课堂经验贬斥为“偏见”或“轶事”，借此强化行政清单对学校教学的支配地位（[[Argument_Lilley_2022_TeacherExpertise|Lilley, 2022, pp. 44–45, 50]]）。
 
 > [!warning] 适用局限
 > 政策企业家的解释力高度依赖于国家治理向[[Network Governance|网络化治理]]、合同承包或[[Quasi-market|准市场机制]]开放的制度环境；在高度集权、行政指令纵向垄断且排斥外部多元中介的传统刚性科层制体制下，政策企业家的活动空间极其受限。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, p. xv)]]

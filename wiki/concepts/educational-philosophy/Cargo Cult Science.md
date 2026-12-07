@@ -6,7 +6,7 @@ aliases:
 summary: "Richard Feynman 提出的科学哲学概念，指具备数据、图表等严密外在形式却缺失认识论诚信与自我证伪诚意的伪科学实践；在教育领域表现为以不透明的量化指标和商业包装实施认知威慑与教条化控制。"
 type: concept
 domain: "educational-philosophy"
-related_count: 53
+related_count: 55
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -32,9 +32,11 @@ related_concepts:
   - "[[Homework]]"
   - "[[Discourse]]"
   - "[[Alienation]]"
+  - "[[Deprofessionalisation]]"
   - "[[Neo-Taylorism]]"
   - "[[Chain of Evidence]]"
   - "[[Educational Privatisation]]"
+  - "[[Evidence-Based Teaching]]"
   - "[[Theoretical Standpoint]]"
   - "[[Pragmatic Paradigm]]"
   - "[[Feedback]]"
@@ -80,7 +82,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-05-04
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---
@@ -155,7 +157,7 @@ updated: 2026-11-19
 > **真实数据编织的伪科学与纸牌屋崩溃** 皮埃尔-热罗姆·伯杰龙（Pierre-Jérôme Bergeron）与利桑·里瓦尔（Lysanne Rivard）从数理统计学专业视角对[[John Hattie|哈蒂]]的《[[Visible Learning|可见的学习]]》展开系统解构，确立了“如何用真实数据搞伪科学”（How to engage in pseudoscience with real data）的方法学诊断。伯杰龙等指出，真正的科学需要专业审视；哈蒂汇总 800 余项元分析、50,000 项研究和数百万个体的数据规模制造了极具迷惑性的科学严谨假象，但在深入审查下，呈现的实质上是一座由初等概率计算崩溃（如算出负概率与超额概率）、[[Inappropriate Baseline Comparisons|不当基线比较]]、跨公式排名相反及相关换算极值发散所构成的脆弱纸牌屋（fragile house of cards）。真实数据无法自动保证科学有效性，若数据收集、计算和解释逻辑脱离了数理统计公理约束，无论堆砌多少实证[[Document|文献]]，其结论在本质上均滑向了虚构的伪科学。[[Argument_Bergeron_2017_MJE|(Bergeron & Rivard, 2017, pp. 237–239)]]
 
 > [!claim] Johnson, G. R. & Janzen, M. D.; Feynman, R. P.
-> **对一线常识的威慑与去专业化** 费曼曾指出，一位在实践中摸索出极好识字教学方法的优秀教师，往往会被包装着科学光环的伪科学系统强行纠正，甚至被愚弄得怀疑自己的专业直觉。在当代教育治理中，货物崇拜科学通过气压计式图表将教学蔑称为不成熟的专业，要求教师向外科手术或工业装配线看齐，促成了将鲜活师生互动异化为指标打卡表演的[[Neo-Taylorism|新泰勒主义]]危机。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, pp. 28–29, 34)]]
+> **对一线常识的威慑与[[Deprofessionalisation|去专业化]]** 费曼曾指出，一位在实践中摸索出极好识字教学方法的优秀教师，往往会被包装着科学光环的伪科学系统强行纠正，甚至被愚弄得怀疑自己的专业直觉。在当代教育治理中，货物崇拜科学通过气压计式图表将教学蔑称为不成熟的专业，要求教师向外科手术或工业装配线看齐，促成了将鲜活师生互动异化为指标打卡表演的[[Neo-Taylorism|新泰勒主义]]危机。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, pp. 28–29, 34)]]
 
 ---
 
@@ -183,7 +185,7 @@ updated: 2026-11-19
 > - **1974 — 费曼加州理工学院毕业演讲首创概念** 物理学家理查德·费曼在演讲中回顾南太平洋岛民在二战结束后修建木制跑道和竹制雷达、模仿盟军降落仪式的货物崇拜现象，指出教育学、心理学等领域存在大量模仿物理学实验形式却缺失科学精神的草包族科学（Cargo Cult Science）。
 > - **1980–1990年代 — 科学哲学划界探讨与方法论延展** 学界将货物崇拜科学与波普尔的[[Falsification|证伪主义]]、库恩的[[Paradigm|范式]]理论及[[Robert K. Merton|默顿]]的科学规范相对照，探讨其在社会科学与医学应用中的制度化表现。
 > - **2017–2020 — [[Epistemology|认识论]]诚信研究与真实数据伪科学解构** 伯杰龙与里瓦尔（[[Argument_Bergeron_2017_MJE|Bergeron & Rivard, 2017]]）从数理统计学角度系统阐明如何用真实数据搞伪科学，论证了以形式复杂性掩盖初等计算崩溃与基线颠倒的纸牌屋机制，并确立了对揭露数理缺陷后仍坚持推广之“蓄意盲目”（Willful Blindness）的认识论批判；莫伯格（Moberger, 2020）进一步将费曼的诊断提炼为现代认识论中的认识论诚信（Epistemic Conscientiousness）准则。
-> - **2023 — 教育政策与循证教学体系的系统解构** 约翰逊与詹森（[[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023]]）在《Critical Education》发表长篇批判文章，将货物崇拜科学作为核心[[Theoretical Standpoint|理论透镜]]，对《[[Visible Learning|可见的学习]]》的方法论不透明性、简单算术平均、商业利益冲突与拒绝证伪[[Discourse|话语]]展开系统解构，标志着该概念深度融入当代教育政治经济学与循证政策批判。
+> - **2023 — 教育政策与[[Evidence-Based Teaching|循证教学]]体系的系统解构** 约翰逊与詹森（[[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023]]）在《Critical Education》发表长篇批判文章，将货物崇拜科学作为核心[[Theoretical Standpoint|理论透镜]]，对《[[Visible Learning|可见的学习]]》的方法论不透明性、简单算术平均、商业利益冲突与拒绝证伪[[Discourse|话语]]展开系统解构，标志着该概念深度融入当代教育政治经济学与循证政策批判。
 
 ---
 

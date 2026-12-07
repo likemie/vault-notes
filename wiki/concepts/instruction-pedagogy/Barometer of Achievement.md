@@ -9,10 +9,10 @@ aliases:
 summary: "John Hattie 在《可见学习》中用于直观展示效应量区间的半圆形仪表盘图表，直接移植自其此前主导开发的 asTTle 行政全网监控软件，被批判为将工业泰勒制控制逻辑与全景监视物化为教学图腾的伪科学视觉修辞。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 49
-related_level: 4
-related_stars: "💎⭐"
-related_color: "#fdba74"
+related_count: 67
+related_level: 6
+related_stars: "💎💎"
+related_color: "#ddd6fe"
 tags:
   - visible-learning
   - neo-taylorism
@@ -22,8 +22,11 @@ tags:
 related_concepts:
   - "[[Visible Learning]]"
   - "[[Zone of Desired Effects]]"
+  - "[[Interaction Effect]]"
   - "[[Heterogeneity]]"
+  - "[[Tracking]]"
   - "[[Learning Analytics]]"
+  - "[[Document]]"
   - "[[Neo-Taylorism]]"
   - "[[Disciplina and Doctrina]]"
   - "[[Self-Regulated Learning]]"
@@ -32,17 +35,26 @@ related_concepts:
   - "[[Professional Judgment]]"
   - "[[Scientism]]"
   - "[[Performativity]]"
+  - "[[Deprofessionalisation]]"
   - "[[Mimesis]]"
   - "[[Learning Intentions]]"
   - "[[Direct Instruction]]"
-  - "[[PICO Framework]]"
-  - "[[Effective Factor Bundle]]"
+  - "[[Inductive Teaching]]"
+  - "[[Problem Solving]]"
+  - "[[Instructional Design]]"
+  - "[[Dialogue in Education]]"
+  - "[[Intentionality]]"
+  - "[[Preregistration]]"
   - "[[Metascience]]"
+  - "[[PICO Framework]]"
+  - "[[Replication in Education Research]]"
+  - "[[Effective Factor Bundle]]"
   - "[[Evidence-Based Education]]"
   - "[[Cargo Cult Science]]"
   - "[[Causality]]"
   - "[[Determinism]]"
   - "[[Teacher Professional Agency]]"
+  - "[[Reliability]]"
 related_theories:
   - "[[Panopticism]]"
 related_methods:
@@ -51,6 +63,9 @@ related_methods:
   - "[[Meta-meta-analysis]]"
   - "[[Forest Plot]]"
   - "[[Confidence Interval]]"
+  - "[[Pilot Testing]]"
+  - "[[Questionnaire]]"
+  - "[[Standard Error]]"
   - "[[Sample Size Determination]]"
   - "[[Classroom Observation]]"
 related_instruments:
@@ -60,11 +75,14 @@ related_persons:
   - "[[Ewald Terhart]]"
   - "[[Hans Anand Pant]]"
   - "[[Adrian Simpson]]"
+  - "[[Klaus Nielsen]]"
+  - "[[Charles Taylor]]"
 related_facts:
   - "[[Thomas B. Fordham Institute]]"
   - "[[Victorian HITS and Literacy Toolkit]]"
   - "[[Cognition Education]]"
   - "[[Corwin Press]]"
+  - "[[German Translation of Visible Learning]]"
 related_arguments:
   - "[[Argument_Johnson_2023_CritEduc]]"
   - "[[Argument_Terhart_2011_JCS]]"
@@ -82,7 +100,7 @@ updated: 2026-12-07
 ---
 
 > [!def] Barometer of Achievement
-> **成就气压计（Barometer of Achievement）** 是[[John Hattie|约翰·哈蒂]]（John Hattie）在《[[Visible Learning|可见的学习]]》全书中反复使用的标志性视觉图表，采用类似汽车速度表或工业压力表的半圆形仪表盘构造，将抽象的[[Effect Size|效应量]]（$d$）划分归入逆效应区、发展效应区、教师常规效应区与[[Zone of Desired Effects|期望效应区]]四个色彩区段。该图表直接脱胎于哈蒂此前为主管部门研制的 [[Assessment Tools for Teaching and Learning|asTTle]] 计算机化评估系统中的行政监控界面；国际学界指出其虽具视觉直观性，却易压缩异质研究设计、掩盖因素交互作用，并将教学成效简化为可读的仪表读数。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, p. 28)]]; [[Argument_Terhart_2011_JCS|(Terhart, 2011, p. 433)]]; [[Argument_Simpson_2017_JEdPolicy|(Simpson, 2017)]]
+> **成就气压计（Barometer of Achievement）** 是[[John Hattie|约翰·哈蒂]]（John Hattie）在《[[Visible Learning|可见的学习]]》全书中反复使用的标志性视觉图表，采用类似汽车速度表或工业压力表的半圆形仪表盘构造，将抽象的[[Effect Size|效应量]]（$d$）划分归入逆效应区、发展效应区、教师常规效应区与[[Zone of Desired Effects|期望效应区]]四个色彩区段。该图表直接脱胎于哈蒂此前为主管部门研制的 [[Assessment Tools for Teaching and Learning|asTTle]] 计算机化评估系统中的行政监控界面；国际学界指出其虽具视觉直观性，却易压缩异质研究设计、掩盖因素[[Interaction Effect|交互作用]]，并将教学成效简化为可读的仪表读数。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, p. 28)]]; [[Argument_Terhart_2011_JCS|(Terhart, 2011, p. 433)]]; [[Argument_Simpson_2017_JEdPolicy|(Simpson, 2017)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 指向将教育干预[[Meta-analysis|元分析]]统计合成值封装为工业仪表盘造型的视觉表征工具。
@@ -92,11 +110,11 @@ updated: 2026-12-07
 > [!citation-card] 气压计图表的行政监控软件渊源
 > 《可见学习》中标志性的气压计图表是直接取自哈蒂为新西兰教育部开发的 asTTle 计算机系统，有别于纯粹的科普插图。该系统的管理界面专门设计用于支持学校管理层对全校 6 个科目的软件运行与测验实施情况进行全网实时追踪，将行政问责的监控逻辑直接内嵌于图表结构之中。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, p. 28)]]
 >
-> *The iconic barometer graphics throughout Visible Learning were borrowed directly from the administrative interface of the asTTle computer system developed by Hattie for the New Zealand Ministry of Education, which explicitly supported managerial tracking of software usage across six subjects.*
+> *The iconic barometer graphics throughout Visible Learning were borrowed directly from the administrative interface of the asTTle computer system developed by Hattie for the New Zealand Ministry of Education, which explicitly supported managerial [[Tracking|tracking]] of software usage across six subjects.*
 
 > [!boundary]- 概念边界
 > - **不等于 [[Zone of Desired Effects|期望效应区]]（Zone of Desired Effects）** 期望效应区是数值门槛标准（$d \ge 0.40$），成就气压计是将该数值阈值及各区间可视化的仪表盘媒介载体。
-> - **不等于仪表板数据分析系统（Dashboard Analytics）** 现代[[Learning Analytics|学习分析]]仪表板反映真实的个体学习行为日志，而成就气压计是对跨异质性文献的宏观[[Meta-meta-analysis|二阶元分析]]合成值的静态符号拟态。
+> - **不等于仪表板数据分析系统（Dashboard Analytics）** 现代[[Learning Analytics|学习分析]]仪表板反映真实的个体学习行为日志，而成就气压计是对跨异质性[[Document|文献]]的宏观[[Meta-meta-analysis|二阶元分析]]合成值的静态符号拟态。
 > - **不适用于动态微观课堂互动** 无法反映师生对话质量、情境生成性问题与人际伦理关怀。
 
 ---
@@ -143,27 +161,27 @@ updated: 2026-12-07
 > **视觉物化修辞与[[Performativity|表演性危机]]** 探讨仪表盘式视觉呈现如何配合医学手术隐喻，诱发一线学校追求形式主义指标的职业异化。
 
 > [!claim] Johnson & Janzen
-> **仪表盘物化修辞诱发去专业化与表演性异化** 气压计图表通过[[Mimesis|模仿]]精密物理仪器的表盘刻度，赋予[[Meta-meta-analysis|二阶元分析]]未经加权的简单均值以虚假的硬科学权威。这种将教育简化为速度表读数的做法，与保守派智库[[Thomas B. Fordham Institute|福特汉姆研究所]]将教学比附为外科手术与高山救援的论调高度契合。然而，真实的学校教育是一项植根于特定社区的人际伦理实践，有别于对照仪表打卡。当气压计指标被澳大利亚维多利亚州等地转化为刚性的高影响力教学策略（[[Victorian HITS and Literacy Toolkit|HITS]]）时，一线教师被要求在上课铃响前于白板抄写[[Learning Intentions|学习意图]]以备巡查，导致严重的[[Performativity|表演性]]危机，教师沦为应试流水线上的装配工，而学生被异化为产出分数的冰冷数据点。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, pp. 28–30)]]
+> **仪表盘物化修辞诱发[[Deprofessionalisation|去专业化]]与表演性异化** 气压计图表通过[[Mimesis|模仿]]精密物理仪器的表盘刻度，赋予[[Meta-meta-analysis|二阶元分析]]未经加权的简单均值以虚假的硬科学权威。这种将教育简化为速度表读数的做法，与保守派智库[[Thomas B. Fordham Institute|福特汉姆研究所]]将教学比附为外科手术与高山救援的论调高度契合。然而，真实的学校教育是一项植根于特定社区的人际伦理实践，有别于对照仪表打卡。当气压计指标被澳大利亚维多利亚州等地转化为刚性的高影响力教学策略（[[Victorian HITS and Literacy Toolkit|HITS]]）时，一线教师被要求在上课铃响前于白板抄写[[Learning Intentions|学习意图]]以备巡查，导致严重的[[Performativity|表演性]]危机，教师沦为应试流水线上的装配工，而学生被异化为产出分数的冰冷数据点。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, pp. 28–30)]]
 
 ---
 
 > [!concept-proposition] 命题三｜单维度气压计表盘压缩研究异质性与因素交互机制，仅反映试验清晰度与有失真风险的汇总均值
 > **单维度量化压缩与底层数据危机** 阐明气压计如何将方法异质的元分析与动态因素协同简化为单一刻度，且因底层筛选门槛缺失与提取错误而削弱指针读数的实证依据。
 
-> [!claim] [[Ewald Terhart|Terhart, E.]]; [[Hans Anand Pant|Pant, H. A.]]; Reiss, K. & Bernhard, M.
-> **异质经验参数丢失、算法隐蔽与因素协同遮蔽** [[Ewald Terhart|埃瓦尔德·特哈特]]（Ewald Terhart）在分析四级气压计区间时指出，尽管表盘视觉呈现直观，却将迥异的研究方法、测量工具与教学情境强行压缩至单一度量刻度，制造出客观确定性的量化假象并抹杀了具体的经验参数（[[Argument_Terhart_2011_JCS|Terhart, 2011, p. 433]]）；其在德语专著导论中进一步指出，底层 815 项元分析大多发表于 1980 至 1990 年代且未交代纳入质量标准，严谨的干预实验与粗疏的问卷调查在合并计算中被同等对待（[[Argument_Terhart_2014_HolyGrail|Terhart, 2014, pp. 12–14]]）。[[Hans Anand Pant|汉斯-阿南德·潘特]]（Hans Anand Pant）拆解气压计呈现的四区间判定规则（将 $d = 0.40$ 阐释为高于对照组约三分之二成员）并进一步揭示，气压计所列单一均值与未作阐释的标准误掩盖了底层元分析间的巨大离散，哈蒂仅对有报告标准误的元分析直接作无加权平均并忽略缺失值（fn. 4），按研究数加权重算后[[Direct Instruction|直接教学]]即由气压计标称的 $0.59$ 跌至 $0.39$，且全书正文气压计与表 1 对归纳教学给出的数值亦存在 $0.33$ 对 $0.06$ 的前后矛盾（[[Argument_Pant_2014_VisibleEvidence|Pant, 2014, pp. 137–139, 141–144]]）。克里斯蒂娜·赖斯与马蒂亚斯·伯恩哈德（Kristina Reiss & Matthias Bernhard）在数学问题解决研究中补充说明，脱离理论框架孤立阅读气压计式的排名与平均效应量，既无法揭示因素之间的配合规律，也难以为课堂教学设计提供可靠指引（[[Argument_Reiss_Bernhard_2014_MathematicsEducation|Reiss & Bernhard, 2014, pp. 97–98]]）。
+> [!claim] [[Ewald Terhart|Terhart, E.]]; Pant, H. A.; Reiss, K. & Bernhard, M.
+> **异质经验参数丢失、算法隐蔽与因素协同遮蔽** [[Ewald Terhart|埃瓦尔德·特哈特]]（Ewald Terhart）在分析四级气压计区间时指出，尽管表盘视觉呈现直观，却将迥异的研究方法、测量工具与教学情境强行压缩至单一度量刻度，制造出客观确定性的量化假象并抹杀了具体的经验参数（[[Argument_Terhart_2011_JCS|Terhart, 2011, p. 433]]）；其在德语专著导论中进一步指出，底层 815 项元分析大多发表于 1980 至 1990 年代且未交代纳入质量标准，严谨的干[[Pilot Testing|预实验]]与粗疏的[[Questionnaire|问卷调查]]在合并计算中被同等对待（[[Argument_Terhart_2014_HolyGrail|Terhart, 2014, pp. 12–14]]）。汉斯-阿南德·潘特（[[Hans Anand Pant]]）拆解气压计呈现的四区间判定规则（将 $d = 0.40$ 阐释为高于对照组约三分之二成员）并进一步揭示，气压计所列单一均值与未作阐释的[[Standard Error|标准误]]掩盖了底层元分析间的巨大离散，哈蒂仅对有报告标准误的元分析直接作无加权平均并忽略缺失值（fn. 4），按研究数加权重算后[[Direct Instruction|直接教学]]即由气压计标称的 $0.59$ 跌至 $0.39$，且全书正文气压计与表 1 对[[Inductive Teaching|归纳教学]]给出的数值亦存在 $0.33$ 对 $0.06$ 的前后矛盾（[[Argument_Pant_2014_VisibleEvidence|Pant, 2014, pp. 137–139, 141–144]]）。克里斯蒂娜·赖斯与马蒂亚斯·伯恩哈德（Kristina Reiss & Matthias Bernhard）在数学[[Problem Solving|问题解决]]研究中补充说明，脱离理论框架孤立阅读气压计式的排名与平均效应量，既无法揭示因素之间的配合规律，也难以为课堂[[Instructional Design|教学设计]]提供可靠指引（[[Argument_Reiss_Bernhard_2014_MathematicsEducation|Reiss & Bernhard, 2014, pp. 97–98]]）。
 
-> [!claim] [[Adrian Simpson|Simpson, A.]]; Nielsen, K. & Klitmøller, J.; Kalmendal, A. et al.
-> **试验清晰度混淆与底层提取复现崩溃** [[Adrian Simpson|阿德里安·辛普森]]（Adrian Simpson）批判指出，用于构建影响气压计的数字摘要测量的实际上是研究设计的敏感度与“试验清晰度”（experimental clarity），有别于真实的教育影响力，不能据此指导国家教育资源分配。克劳斯·尼尔森与雅各布·克利特默勒（Klaus Nielsen & Jacob Klitmøller）论证，效应量气压计与相关干预清单为教育行政部门提供了可携带的量化问责技术，在实际推广中挤压了课堂对话与师生意向性探索的空间。此外，卡尔门达尔等人（Kalmendal et al.）对全库 322 项影响因素的预注册元科学审计发现，仅 19% 满足 [[PICO Framework|PICO]] 纳入标准，301 项可核查因素中仅有 2 项能够成功复现数据提取（44% 的报告效应量在一阶元分析中无法查实），从实证底层动摇了气压计表盘指针的权威性。[[Argument_Simpson_2017_JEdPolicy|(Simpson, 2017)]]; [[Argument_Nielsen_2021_NordPsych|(Nielsen & Klitmøller, 2021a)]]; [[Argument_Kalmendal_2025_PsyArXiv|(Kalmendal et al., 2025)]]
+> [!claim] [[Adrian Simpson|Simpson, A.]]; [[Klaus Nielsen|Nielsen, K.]] & Klitmøller, J.; Kalmendal, A. et al.
+> **试验清晰度混淆与底层提取复现崩溃** [[Adrian Simpson|阿德里安·辛普森]]（Adrian Simpson）批判指出，用于构建影响气压计的数字摘要测量的实际上是研究设计的敏感度与“试验清晰度”（experimental clarity），有别于真实的教育影响力，不能据此指导国家教育资源分配。克劳斯·尼尔森与雅各布·克利特默勒（Klaus Nielsen & Jacob Klitmøller）论证，效应量气压计与相关干预清单为教育行政部门提供了可携带的量化问责技术，在实际推广中挤压了[[Dialogue in Education|课堂对话]]与师生[[Intentionality|意向性]]探索的空间。此外，卡尔门达尔等人（Kalmendal et al.）对全库 322 项影响因素的[[Preregistration|预注册]][[Metascience|元科学]]审计发现，仅 19% 满足 [[PICO Framework|PICO]] 纳入标准，301 项可核查因素中仅有 2 项能够成功复现数据提取（44% 的报告效应量在一阶元分析中无法查实），从实证底层动摇了气压计表盘指针的权威性。[[Argument_Simpson_2017_JEdPolicy|(Simpson, 2017)]]; [[Argument_Nielsen_2021_NordPsych|(Nielsen & Klitmøller, 2021a)]]; [[Argument_Kalmendal_2025_PsyArXiv|(Kalmendal et al., 2025)]]
 
 ---
 
 > [!contrast-table] 围绕成就气压计形成的命题归纳
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
-> | **技术官僚监视溯源** | 气压计源于 asTTle 联网行政监控界面，承袭泰勒制剥夺教师主体性的控制逻辑 | 批判政策分析、教育软件治理研究、劳动过程理论 | Johnson & Janzen |
+> | **技术官僚监视溯源** | 气压计源于 asTTle 联网行政监控界面，承袭[[Charles Taylor\|泰勒]]制剥夺教师主体性的控制逻辑 | 批判政策分析、教育软件治理研究、劳动过程理论 | Johnson & Janzen |
 > | **表演性与去专业化批判** | 表盘拟态制造物理精密假象，刚性落实诱发形式主义板书打卡与职业倦怠 | 教师专业发展评估、课程改革实效调查、表演性文化反思 | Johnson & Janzen; Ball |
-> | **单维压缩与复现危机** | 单一表盘抹杀研究设计差异、[[Effective Factor Bundle\|因子交互]]与准入质控，底层[[PICO Framework\|PICO]]错配、标准误无加权及提取不可复现动摇指针权威 | 学科教学论解读、[[Metascience\|元科学]]审计与行政问责反思 | [[Argument_Terhart_2011_JCS\|Terhart (2011)]]; [[Argument_Terhart_2014_HolyGrail\|Terhart (2014)]]; [[Argument_Pant_2014_VisibleEvidence\|Pant (2014)]]; [[Argument_Simpson_2017_JEdPolicy\|Simpson (2017)]]; [[Argument_Reiss_Bernhard_2014_MathematicsEducation\|Reiss and Bernhard (2014)]]; [[Argument_Nielsen_2021_NordPsych\|Nielsen and Klitmøller (2021a)]]; [[Argument_Kalmendal_2025_PsyArXiv\|Kalmendal et al. (2025)]] |
+> | **单维压缩与[[Replication in Education Research\|复现危机]]** | 单一表盘抹杀研究设计差异、[[Effective Factor Bundle\|因子交互]]与准入质控，底层[[PICO Framework\|PICO]]错配、标准误无加权及提取不可复现动摇指针权威 | 学科教学论解读、[[Metascience\|元科学]]审计与行政问责反思 | [[Argument_Terhart_2011_JCS\|Terhart (2011)]]; [[Argument_Terhart_2014_HolyGrail\|Terhart (2014)]]; [[Argument_Pant_2014_VisibleEvidence\|Pant (2014)]]; [[Argument_Simpson_2017_JEdPolicy\|Simpson (2017)]]; [[Argument_Reiss_Bernhard_2014_MathematicsEducation\|Reiss and Bernhard (2014)]]; [[Argument_Nielsen_2021_NordPsych\|Nielsen and Klitmøller (2021a)]]; [[Argument_Kalmendal_2025_PsyArXiv\|Kalmendal et al. (2025)]] |
 
 ---
 
@@ -171,7 +189,7 @@ updated: 2026-12-07
 > - **2003 年：** [[Assessment Tools for Teaching and Learning|asTTle]] 监控界面创立。[[John Hattie|哈蒂]]领导的研发团队为新西兰教育部推出 [[Assessment Tools for Teaching and Learning|asTTle]] 软件系统，首次在管理端界面引入半圆表盘，用于实时汇总和监控教师在各学科的测验运用数据。
 > - **2009 年：** 跨界移植至《可见学习》。《可见学习》将 asTTle 的管理表盘全面应用于正文排版，为 138 项教育影响因素逐一配备气压计插图，确立了以绿区（$d \ge 0.40$）为顶点的视觉标准。
 > - **2010–2018 年：** 商业化视觉品牌垄断。在 [[Cognition Education|认知教育]]与[[Corwin Press|考文出版社]]的商业化推广中，成就气压计被注册并印制在各类咨询手册、学校认证奖章及培训海报上，成为全球最具辨识度的[[Evidence-Based Education|循证教育]]商业符号之一。
-> - **2011–2014 年：** 德语教学论压缩批评、图形校勘与算法敏感性审计。[[Argument_Terhart_2011_JCS|Terhart (2011)]] 与 [[Argument_Terhart_2014_HolyGrail|Terhart (2014)]] 指出气压计单维度压缩隐藏了情境差异并缺乏文献质量门槛；[[Argument_Beywl_Zierer_2014_TranslationAndRevision|Beywl and Zierer (2014)]] 在 2013 年德译本《让学习可见》中补齐缺失气压计（如课堂行为）、校正与附录 B 偏离的传递误差并对全部 138 张表盘作图形修订，同时警示脱离正文单看气压计的快餐化解读；[[Argument_Pant_2014_VisibleEvidence|Pant (2014)]] 拆解气压计四区间并揭示其标准误无加权忽略缺失与归纳教学前后矛盾；[[Argument_Reiss_Bernhard_2014_MathematicsEducation|Reiss and Bernhard (2014)]] 主张超越气压计榜单而转向因素交互模型。
+> - **2011–2014 年：** 德语教学论压缩批评、图形校勘与算法敏感性审计。[[Argument_Terhart_2011_JCS|Terhart (2011)]] 与 [[Argument_Terhart_2014_HolyGrail|Terhart (2014)]] 指出气压计单维度压缩隐藏了情境差异并缺乏文献质量门槛；[[Argument_Beywl_Zierer_2014_TranslationAndRevision|Beywl and Zierer (2014)]] 在 2013 年德译本《[[German Translation of Visible Learning|让学习可见]]》中补齐缺失气压计（如课堂行为）、校正与附录 B 偏离的传递误差并对全部 138 张表盘作图形修订，同时警示脱离正文单看气压计的快餐化解读；[[Argument_Pant_2014_VisibleEvidence|Pant (2014)]] 拆解气压计四区间并揭示其标准误无加权忽略缺失与归纳教学前后矛盾；[[Argument_Reiss_Bernhard_2014_MathematicsEducation|Reiss and Bernhard (2014)]] 主张超越气压计榜单而转向因素交互模型。
 > - **2017 年：** “试验清晰度”统计解构。[[Argument_Simpson_2017_JEdPolicy|Simpson (2017)]] 指出气压计所依附的数字摘要反映的实为实验操控敏感度，有别于真实教育影响力。
 > - **2021–2025 年：** 行政问责机制与元科学复现审计。[[Argument_Nielsen_2021_NordPsych|Nielsen and Klitmøller (2021a)]] 揭示气压计为教育行政体系提供量化问责与标准化控制手段；[[Argument_Johnson_2023_CritEduc|Johnson and Janzen (2023)]] 考证其源于行政监控软件的历史脉络；[[Argument_Kalmendal_2025_PsyArXiv|Kalmendal et al. (2025)]] 的全库审计进一步揭示底层 PICO 错配与数据提取复现危机，削弱了表盘读数的实证根基。
 
@@ -242,4 +260,4 @@ updated: 2026-12-07
 > - [[Argument_Beywl_Zierer_2014_TranslationAndRevision|Beywl and Zierer (2014)]] — 说明德译本补齐缺失气压计并图形化修订全部 138 张表盘以降低误读，警示脱离正文单看气压计的快餐式解读风险（pp. 154–157）。
 > - [[Argument_Simpson_2017_JEdPolicy|Simpson (2017)]] — 指出《可见的学习》影响气压计的数字摘要衡量的是实验敏感度，有别于真实教育影响力，反对将其作为教育预算配置指南。
 > - [[Argument_Nielsen_2021_NordPsych|Nielsen and Klitmøller (2021a)]] — 剖析效应量气压计如何被行政体制转化为标准化治理与绩效问责工具，挤压课堂对话空间。
-> - [[Argument_Kalmendal_2025_PsyArXiv|Kalmendal et al. (2025)]] — 对全库 322 项影响因素开展元科学审计，揭示仅 19% 符合 [[PICO Framework|PICO]] 标准及数据提取复现率不足 1%，从底层实证动摇气压计指针读数的可靠性。
+> - [[Argument_Kalmendal_2025_PsyArXiv|Kalmendal et al. (2025)]] — 对全库 322 项影响因素开展元科学审计，揭示仅 19% 符合 [[PICO Framework|PICO]] 标准及数据提取复现率不足 1%，从底层实证动摇气压计指针读数的[[Reliability|可靠性]]。

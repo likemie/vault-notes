@@ -9,10 +9,10 @@ aliases:
 summary: "指教师在宏观课程框架指引下，对教学法选择、探究实验设计、本土化课程开发与评价方式拥有充分的专业决策权与自主行动空间，并在遭遇新泰勒制规训与政策博弈时具备批判性审议与多阵线民主行动能力"
 type: concept
 domain: "teacher-education"
-related_count: 59
-related_level: 5
-related_stars: "💎⭐⭐"
-related_color: "#fecdd3"
+related_count: 62
+related_level: 6
+related_stars: "💎💎"
+related_color: "#ddd6fe"
 tags:
   - field/teacher-education
   - theme/stem-education
@@ -53,6 +53,7 @@ related_concepts:
   - "[[Critical Pedagogy]]"
   - "[[Student-Teacher Relationship]]"
   - "[[Teacher-as-Researcher]]"
+  - "[[Discourse]]"
 related_theories:
   - "[[Critical Pluralism]]"
   - "[[Critical Theory]]"
@@ -65,6 +66,7 @@ related_facts:
   - "[[OECD]]"
   - "[[UNESCO]]"
   - "[[Estonian STEM Education Model]]"
+  - "[[Australian Education Union]]"
 related_arguments:
   - "[[Argument_RoyalSociety_2026_ScienceForSociety_Ch01]]"
   - "[[Argument_Edmondson_2005_EPAA]]"
@@ -73,6 +75,7 @@ related_arguments:
   - "[[Argument_RoyalSociety_2026_ScienceForSociety]]"
   - "[[Argument_Hagevold_Forsstrom_Keles_2026_ERR]]"
   - "[[Argument_Mausethagen_2025_ERR]]"
+  - "[[Argument_Lilley_2022_TeacherExpertise]]"
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18]]"
 related_methods:
   - "[[Effect Size]]"
@@ -291,7 +294,7 @@ updated: 2026-12-07
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Campbell_2026_JPCC|Campbell et al. (2026)]] — 结合经合组织与联合国教科文组织案例，揭示自上而下政策清单对教师能动性的挤压，确立学校领导作为制度缓冲界面的保护作用（pp. 350–351）。
 > - [[Argument_Johnson_2023_CritEduc|Johnson and Janzen (2023)]] — 从新泰勒制监控、[[Cargo Cult Science|货物崇拜科学]]与澳大利亚 [[Victorian HITS and Literacy Toolkit|HITS]] 案例出发，解构清单化管理对教师专业智慧的贬抑（pp. 23–41）。
-> - [[Argument_Lilley_2022_TeacherExpertise|Lilley (2022)]] — 结合维州公立教育从教经验，剖析循证话语与标准化问责对教师能动性的挤压，并提出工会课程倡议与草根共读网络等反制路径（pp. 43–57）。
+> - [[Argument_Lilley_2022_TeacherExpertise|Lilley (2022)]] — 结合维州公立教育从教经验，剖析循证[[Discourse|话语]]与标准化问责对教师能动性的挤压，并提出工会课程倡议与草根共读网络等反制路径（pp. 43–57）。
 > - [[Argument_RoyalSociety_2026_ScienceForSociety_Ch01|The Royal Society (2026)]] — 结合爱沙尼亚等国标杆经验，论证宽课程大纲与赋予教师专业自主权对破解科学师资短缺与提升课堂活力的关键作用（pp. 31, 36）。
 > - [[Argument_Hagevold_Forsstrom_Keles_2026_ERR|Hagevold et al. (2026)]] — [[Systematic Review|系统综述]]把专业能动性置于跨层治理机制中，揭示[[Institutional Distrust|制度性不信任]]对能动性的压制回路（pp. 16, 18）。
 > - [[Argument_Edmondson_2005_EPAA|Edmondson (2005)]] — 剖析全美十万名教师对抗排他性阅读立法的抗争历程，构建涵盖地方拒止、公众结盟与伦理对质的批判性多元能动性框架（pp. 6, 11–14）。

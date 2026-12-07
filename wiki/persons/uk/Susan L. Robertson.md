@@ -9,10 +9,10 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 19
-person_related_level: 1
-person_related_stars: "⭐"
-person_related_color: "#dbeafe"
+person_related_count: 20
+person_related_level: 2
+person_related_stars: "⭐⭐"
+person_related_color: "#e0e7ff"
 born: "c. 1955"
 died: ""
 lifespan: "c. 1955–至今"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Global Education Industry]]"
   - "[[State Educational Sovereignty]]"
   - "[[Rescaling]]"
+  - "[[Deprofessionalisation]]"
   - "[[Knowledge-Based Economy]]"
   - "[[Discipline-Based Theory]]"
 related_theories:
@@ -51,7 +52,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-29
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---
@@ -71,7 +72,7 @@ updated: 2026-11-19
 > [!timeline] 生平与职涯
 > - **1980s–1990s** 早年在澳大利亚与新西兰任教，深入考察澳新两国率先推进的[[New Public Management|新公共管理]]与教育市场化试验，奠定批判教育政治经济学学术关怀。
 > - **2000s** 任职于英国布里斯托尔大学教育研究生院，创立全球化与教育治理研究中心，2003 年创办权威期刊 GSE 并长期担任主编。
-> - **2002** 联合发表关于 [[GATS and Trade in Education Services|GATS]] 与教育[[Pluri-Scalar Governance|多标度治理]]的系列重磅论文，引发国际比较教育学界对[[World Trade Organization|世贸组织]]与[[Transnational Education|跨境教育]]投资的激烈讨论。
+> - **2002** 联合发表关于 [[GATS and Trade in Education Services|GATS]] 与教育[[Pluri-Scalar Governance|多标度治理]]的系列研究，引发国际比较教育学界对[[World Trade Organization|世贸组织]]与[[Transnational Education|跨境教育]]投资的激烈讨论。
 > - **2016–至今** 调任剑桥大学教育系讲席教授，历任系主任，持续领衔[[European Education Space|欧洲教育空间]]政策监测与全球教育工业（[[Global Education Industry]]）批判研究。
 
 ---
@@ -89,7 +90,7 @@ updated: 2026-11-19
 ---
 
 > [!claim] 核心思想
-> 全球化不是权力的简单消散，而是权力在地理与制度空间上的重新标度化（[[Rescaling]]）。伴随[[World Trade Organization|世贸组织]]及其《[[GATS and Trade in Education Services|服务贸易总协定]]》的推行，教育被制度化地重组为一种跨境资本可以合法套利的私人物品与贸易服务，民族国家不再垄断教育的筹资、提供与规制权，而是不得不与跨国资本、私立承包商和区域集团共享甚至让渡主权；这一过程深刻地加剧了全球教育获取的不平等与教师劳工的去专业化。[[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, pp. 110–111)]]
+> 全球化使权力在地理与制度空间上重新标度化（[[Rescaling]]）。伴随[[World Trade Organization|世贸组织]]及其《[[GATS and Trade in Education Services|服务贸易总协定]]》的推行，教育被制度化地重组为一种跨境资本可以合法套利的私人物品与贸易服务，民族国家在教育的筹资、提供与规制权上不再维持单一垄断，转而与跨国资本、私立承包商和区域集团共享乃至让渡部分主权；这一过程深刻地加剧了全球教育获取的不平等与教师劳工的[[Deprofessionalisation|去专业化]]。[[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, pp. 110–111)]]
 
 > [!citation-card] 罗伯逊论世贸组织与国家主权让渡
 > 世贸组织并不单纯是全球资本的冷酷工具，许多民族国家甚至争相加入其中，以期在全球[[Knowledge-Based Economy|知识经济]]中争取本国的竞争优势。然而这一过程客观上迫使民族国家开放国内教育市场，接受跨国服务贸易规则的规训，使原本高度敏感的国家文化与教育主权陷入前所未有的制度危机。[[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, p. 111)]]
@@ -106,7 +107,7 @@ updated: 2026-11-19
 ---
 
 > [!person-network] 关系网络
-> - **长期合作者** [[Roger Dale|罗杰·戴尔]]——长期理论搭档，共同提出 [[Globally Structured Agenda for Education|GSAE]] 与[[Pluri-Scalar Governance|多标度治理]]理论。
+> - **长期学术伙伴** [[Roger Dale|罗杰·戴尔]]——共同提出 [[Globally Structured Agenda for Education|GSAE]] 与[[Pluri-Scalar Governance|多标度治理]]理论。
 > - **学术同行** [[Robert Arnove|罗伯特·阿诺夫]]——共同致力于从批判政治经济学视角解构全球化与跨国援助霸权。
 
 ---

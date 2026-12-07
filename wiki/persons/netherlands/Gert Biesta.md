@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: netherlands
 person_region: "netherlands"
-person_related_count: 44
+person_related_count: 47
 person_related_level: 4
 person_related_stars: "💎⭐"
 person_related_color: "#fce7f3"
@@ -45,6 +45,8 @@ related_concepts:
   - "[[The Sublime]]"
   - "[[Determinism]]"
   - "[[Professional Judgment]]"
+  - "[[Evidence-Based Medicine]]"
+  - "[[Deprofessionalisation]]"
   - "[[Critical Pedagogy]]"
   - "[[Champ]]"
   - "[[Epoché]]"
@@ -67,6 +69,7 @@ related_persons:
 related_facts:
   - "[[OECD]]"
   - "[[PISA]]"
+  - "[[McKinsey & Company]]"
 related_arguments:
   - "[[Argument_Biesta_2010_SPE]]"
   - "[[Argument_Terhart_2018_AllgemeineDidaktik]]"
@@ -140,13 +143,13 @@ updated: 2026-12-07
 > - **理论路径** 构建教育目的三维[[Analytic Framework|分析框架]]与教育三重[[Deficiencies Model for an Introduction|缺陷模型]]，重塑了当代全球教育哲学反思[[Positivism|实证主义]]与绩效问责的理论语汇；提出[[Learnification|学习化]]批判，重申教师作为文化引导者与意义启迪者的[[The Sublime|崇高]]地位。
 > - **方法路径** 倡导基于开放、递归与符号系统的教育[[Ontology|本体论]]分析，论证教育涉及非[[Determinism|决定论]]复杂系统，推动研究界从孤立因果线性干预转向审视社会复杂性与情境意义生成。
 > - **政策路径** 深刻影响了英国、荷兰、北欧等国教师教育体系与课程哲学重构，为一线教师抗拒官僚化数据考核、捍卫课堂[[Professional Judgment|专业判断力]]（[[Phronesis|实践智慧]]）提供了关键思想武器。
-> - **跨国／跨领域传播** 理论被广泛引入政策社会学与实证教育研究批判：里格利（Wrigley）援引其系统论反驳循证医学模型；罗默（Rømer）借用其被动性概念解构可见学习对被动维度的偏狭排斥；考恩（Cowen）在比较教育制度分析中印证其哲学诊断。
+> - **跨国／跨领域传播** 理论被广泛引入政策社会学与实证教育研究批判：里格利（Wrigley）援引其系统论反驳[[Evidence-Based Medicine|循证医学]]模型；罗默（Rømer）借用其被动性概念解构可见学习对被动维度的偏狭排斥；考恩（Cowen）在比较教育制度分析中印证其哲学诊断。
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Deng_2016_CE|Deng and Gopinathan (2016)]] — 援引比斯塔关于学校教育三维目的论（资格化、社会化、主体化）框架，批判[[OECD|经合组织]]（OECD）[[PISA]] 评估与麦肯锡报告将教育价值化约为狭隘经济资格化的片面倾向。
+> - [[Argument_Deng_2016_CE|Deng and Gopinathan (2016)]] — 援引比斯塔关于学校教育三维目的论（资格化、社会化、主体化）框架，批判[[OECD|经合组织]]（OECD）[[PISA]] 评估与[[McKinsey & Company|麦肯锡]]报告将教育价值化约为狭隘经济资格化的片面倾向。
 > - [[Argument_Rømer_2018_EPT|Rømer (2018)]] — 援引比斯塔的“被动性”与“被教导”论述，批判[[John Hattie|哈蒂]]可见学习排斥被动性、割裂西方教育哲学传统的认识论缺陷。
 > - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 援引比斯塔关于教育属于“开放、递归、符号系统”的本体论论断，批判循证教育将社会情境生物学化的方法论错误。
-> - [[Argument_Larsen_2019_EducSci|Larsen (2019)]] — 借用比斯塔的“学习化”概念，批判北欧教育改革将教师降格为学习促进者的去专业化趋势。
+> - [[Argument_Larsen_2019_EducSci|Larsen (2019)]] — 借用比斯塔的“学习化”概念，批判北欧教育改革将教师降格为学习促进者的[[Deprofessionalisation|去专业化]]趋势。
 > - [[Argument_Bainbridge_2022_ROE|Bainbridge et al. (2022)]] — 在分析英国议会选择性教育政策辩论时，运用比斯塔的哲学框架揭示政策证据借用中的“道德侧步”机制。
 
 ---

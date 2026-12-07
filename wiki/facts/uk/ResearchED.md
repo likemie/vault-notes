@@ -7,7 +7,7 @@ subtype: event
 region: uk
 fact_region: "uk"
 fact_kind: "event"
-fact_related_count: 41
+fact_related_count: 42
 fact_related_level: 4
 fact_related_stars: "💎⭐"
 fact_related_color: "#fef3c7"
@@ -34,6 +34,7 @@ related_concepts:
   - "[[Teacher Professional Agency]]"
   - "[[Neoliberalism]]"
   - "[[Evidence Standards]]"
+  - "[[Regionness]]"
   - "[[Performance Indicators]]"
   - "[[Positivism]]"
   - "[[Epistemic Stances]]"
@@ -68,7 +69,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-05-01
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---
@@ -130,7 +131,7 @@ updated: 2026-11-19
 > - **激发草根证据需求与教师能动性** 促进了教师群体对实证研究的自发关注与讨论热情，打破了大学研究单向灌输的传统壁垒，成为英联邦及国际教师主导专业改进的重要载体（[[Argument_Nelson_2017_EducRes|Nelson & Campbell, 2017, p. 127]]）。
 > - **教师专业视野的技术化收窄** 在 [[Randomised Controlled Trials|RCT]] 与质性、行动研究之间设立绝对区隔，易促使教师将多维课堂因果简化为单一实验结果，弱化对社会阶层、教育公平与学校制度环境的批判反思（[[Argument_Wrigley_2019_ERE|Wrigley & McCusker, 2019, p. 124]]）。
 > - **与官方保守改革议程的修辞绑定** 标榜的客观[[Evidence Standards|证据标准]]在客观上为政府强推的“合成拼读法”（systematic synthetic phonics）等特定课程项目提供了支持，压缩了大学主导的批判性政策评估空间（[[Argument_Wrigley_2018_BERJ|Wrigley, 2018, p. 3]]）。
-> - **跨国证据中介网络的常态化形成** 推动了英国与澳大利亚等国证据中介平台的落地，在澳大利亚与 ACE、ACER 合作促进优秀实践经验的跨校推广，形塑了区域性教学改进生态（Deeble & Vaughan, 2018；[[Argument_Sarbiewska_2019_KiW|Sarbiewska, 2019, p. 195]]）。
+> - **跨国证据中介网络的常态化形成** 推动了英国与澳大利亚等国证据中介平台的落地，在澳大利亚与 ACE、ACER 合作促进优秀实践经验的跨校推广，形塑了[[Regionness|区域性]]教学改进生态（Deeble & Vaughan, 2018；[[Argument_Sarbiewska_2019_KiW|Sarbiewska, 2019, p. 195]]）。
 
 ---
 
