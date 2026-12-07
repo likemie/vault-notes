@@ -410,3 +410,4 @@ updated: 2026-12-07
 > - [[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|Pasias and Roussakis (2009)]] — 阐明[[EU|欧盟]]成员国间历史文化传统的深层异质性如何导致[[Open Method of Coordination|开放协调法]]指标在落地时遭遇在地诠释分歧与执行赤字（pp. 491–492）。
 > - [[Argument_Berliner_2002_ER|Berliner (2002)]] — 援引[[Follow-Through Study|跟进研究]]（项目内方差大于项目间方差）与赫尔姆克 93 班评价焦虑研究（相关系数 −0.80 至 +0.45），论证均值结论对课堂异质性的遮蔽。
 > - [[Argument_Cowen_2015_CHESS|Cowen et al. (2015, pp. 5–6, 15–16)]] — 指出同一干预在不同亚群间可能呈现从正向到负向的相反效果，并批评 EEF 工具包仅报告平均效应量而缺乏离散度指标。
+> - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 结合 Simpson 对同质受限样本放大效应量的批判与 EEF 体育参与案例，揭示二阶平均对干预与情境异质性的抹除（pp. 118–122）。

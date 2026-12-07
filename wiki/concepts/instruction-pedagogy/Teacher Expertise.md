@@ -132,7 +132,7 @@ updated: 2026-12-07
 ---
 
 > [!warning|limits] 适用局限
-> 专家素养的发挥高度依赖学校内部的教学支持性文化与自主权空间；在高利害标准化[[Test-Based Accountability|考试问责]]与繁重行政报表压力的环境下，教师的探究性与问题解决行为容易受到制度性抑制（[[Argument_Sarbiewska_2019_KiW|Sarbiewska, 2019, p. 120]]）。
+> 专家素养的发挥高度依赖学校内部的教学支持性文化与自主权空间；在高利害标准化[[Test-Based Accountability|考试问责]]与繁重行政报表压力的环境下，教师的探究性与问题解决行为容易受到制度性抑制（[[Argument_Sarbiewska_2019_KiW|Sarbiewska, 2019, p. 120]]）。在澳大利亚维多利亚州，自 2017 年推行 [[Victorian HITS and Literacy Toolkit|HITS]] 与标准化教学模型后，校内原本促进跨学科交流的年末教师示范课被取消，狭义循证话语更将教师课堂经验贬斥为“偏见”或“轶事”，进一步压缩了教师专长与专业判断的发挥空间（[[Argument_Lilley_2022_TeacherExpertise|Lilley, 2022, pp. 46, 50–52]]）。
 
 ---
 

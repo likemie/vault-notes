@@ -1741,7 +1741,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch10.md",
-        "wiki/concepts/research-methodology/Hawthorne Effect.md",
         "wiki/concepts/research-methodology/Response Bias.md",
         "wiki/methods/quantitative/Inter-Rater Reliability.md"
       ],
@@ -101878,14 +101877,6 @@
       "seen_in": [],
       "title": "Exploring the short-term and maintained effects of strategic instruction on the writing of 4th grade students  should strategies be focused on the process?"
     },
-    "Roethlisberger & Dickson, 1939": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/research-methodology/Hawthorne Effect.md"
-      ],
-      "title": ""
-    },
     "Rogde et al., 2019": {
       "datasets": [
         "metax:S1208"
@@ -128684,7 +128675,6 @@
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch10.md",
         "wiki/arguments/reports-policy-documents/Argument_Bouckaert_2023_OECD.md",
         "wiki/concepts/competency-and-assessment/Authentic Assessment.md",
-        "wiki/concepts/research-methodology/Hawthorne Effect.md",
         "wiki/concepts/research-methodology/Response Bias.md"
       ],
       "title": ""

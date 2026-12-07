@@ -78,7 +78,7 @@ related_instruments:
 confidence: high
 status: active
 created: 2026-05-04
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---
@@ -207,6 +207,7 @@ updated: 2026-11-19
 > [!critique] 外部批评
 > - **代议制民主问责的真空化** 批评者尖锐指出，政策企业家由于缺乏选民授权与民主代表性，其通过个人化的跨界网络与隐性契约影响核心公共政策，严重削弱了公共教育治理的透明度与民主参与基础。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, p. 82)]]
 > - **公共资金流失与商业价值抽取** 财务审计表明，许多由政策企业家引领的[[Educational Management Organisation|教育管理组织]]（EMO），以提供循证优质服务为名吸纳巨额公共采购预算，但在扣除运营成本、管理咨询费及个人版税后，真正向公立薄弱学校返还的慈善服务微乎其微，构成了制度性的公共资源抽取。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, pp. xv, 47–51)]]
+> - **狭义证据话语对一线教师专长的排斥** 在澳大利亚政策场域，依托高层机构任命（如 [[Australian Institute for Teaching and School Leadership|AITSL]] 与 [[Australian Education Research Organisation|AERO]]）推行二阶元分析的政策企业家，在话语上将教师课堂经验贬斥为“偏见”或“轶事”，借此强化行政清单对学校教学的支配地位（[[Argument_Lilley_2022_TeacherExpertise|Lilley, 2022, pp. 44–45, 50]]）。
 
 > [!warning] 适用局限
 > 政策企业家的解释力高度依赖于国家治理向[[Network Governance|网络化治理]]、合同承包或[[Quasi-market|准市场机制]]开放的制度环境；在高度集权、行政指令纵向垄断且排斥外部多元中介的传统刚性科层制体制下，政策企业家的活动空间极其受限。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, p. xv)]]
@@ -231,4 +232,5 @@ updated: 2026-11-19
 > - [[Argument_ONeill_2016_Report|O'Neill et al. (2016)]] — 系统剖析新西兰公立教育中政策企业家跨界无缝切换的机制，揭示[[Dual-Entity Legal Structure|双层法人架构]]与学术资本商业化变现路径。
 > - [[Argument_McDonnell_2013_AmJE|McDonnell and Weatherford (2013)]] — 将政策企业家理论与多阶段证据利用结合，揭示跨界行动者动员实证差距指标突破[[Punctuated Equilibrium Theory|政策垄断]]并推动 [[Common Core State Standards|CCSS]] 采纳。
 > - [[Argument_Klerides_2023_CE|Klerides (2023)]] — 将政策企业家引入理性主义比较教育发展框架，解释分散权威空间中基于基准数据的[[Governing at a Distance|远处治理]]协调机制。
+> - [[Argument_Lilley_2022_TeacherExpertise|Lilley (2022)]] — 考察澳大利亚教育领域政策企业家如何借助高层机构任命与狭义循证话语，将二阶元分析转化为强制性州级教学清单并贬抑教师专长（pp. 44–45, 50）。
 > - [[Argument_Stone_2020_PolSoc|Stone et al. (2020)]] — 将政策企业家概念拓展至跨国发展合作与南南政策转移，提炼出推动治理模式跨国流动的“政策大使”与学术-行政企业家机制（pp. 6, 12–13）。

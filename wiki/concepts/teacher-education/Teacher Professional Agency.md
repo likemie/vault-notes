@@ -229,6 +229,7 @@ updated: 2026-12-07
 > - **1998 — 十万名教师联合抗议与立法失语** 面对美国《[[Reading Excellence Act|卓越阅读法案]]》推行单一拼读规管，全美逾十万名公立学校教职员工向国会请愿，标志着教师群体捍卫科研与教学自主权发起的大规模集体发声。[[Argument_Edmondson_2005_EPAA|(Edmondson, 2005, p. 6)]]
 > - **2005 — [[Critical Pluralism|批判性多元主义]]框架确立多阵线能动性模型** 埃德蒙森（Edmondson）将[[Critical Theory|批判理论]]引入教育政策，系统阐明教师专业能动性在学区抵制、社会公众结盟及反垄断伦理维度的具体行动机制。[[Argument_Edmondson_2005_EPAA|(Edmondson, 2005, pp. 11–14)]]
 > - **2015 — 教师能动性的生态学取向确立** 马克·普里斯特利（Mark Priestley）等出版《教师能动性：一种生态学取向》，强调能动性超越了个体内在拥有的静态心理属性，构成行动者在特定情境与结构生态中积极达成的实践状态。
+> - **2022 — 澳大利亚一线经验与工会、草根反制路径** [[Argument_Lilley_2022_TeacherExpertise|Lilley (2022)]] 结合维多利亚州四十年从教经验揭示 [[Victorian HITS and Literacy Toolkit|HITS]] 与标准教学模型如何取消校内示范课、强制打卡式板书并边缘化教师判断，同时梳理了 [[Australian Education Union|AEU]] 2019 年课程政策倡议及 Teach Meet、`#edureading` 等草根共读网络作为重建教师能动性的集体载体（pp. 45–46, 50, 55–56）。
 > - **2023 — 劳动过程批判：新泰勒制监控与货物崇拜解构** [[Argument_Johnson_2023_CritEduc|Johnson and Janzen (2023)]]系统揭露《[[Visible Learning|可见的学习]]》与清单式管理如何将教师矮化为流水线操作工，揭示伪科学数字霸凌对教师实践直觉与育人关怀的系统性剥夺。
 > - **2026 — 治理视角下系统性不信任与宏观宽框架确立** [[Argument_Hagevold_Forsstrom_Keles_2026_ERR|Hagevold et al. (2026)]]揭示[[Institutional Distrust|制度性不信任]]对能动性的压制回路；英国皇家学会（2026）提炼爱沙尼亚等国标杆经验，将宏观宽大纲与教师专业赋权确立为突破师资瓶颈的核心战略。
 > - **2026 — 组织缓冲与领导力赋能能动性模型** [[Argument_Campbell_2026_JPCC|Campbell et al. (2026)]] 揭示学校领导者在抵御外部政策清单挤压中的缓冲与转译功能，确立了组织支持作为维系微观教师专业能动性的制度屏障（pp. 350–351）。

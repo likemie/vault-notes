@@ -316,6 +316,7 @@ updated: 2026-12-07
 > - **把相关性直接解读为因果结论** 在回归模型中控制若干[[Variable|变量]]后便轻率得出“政策导致提分”的结论。
 > - **以单组前[[Pre-test and Post-test|后测]]声称因果成效** 忽略时间推移带来的自然成熟与均值回归假象。
 > - **混淆局部处理效应（LATE）与全局平均效应（ATE）** 将[[Regression Discontinuity Design|断点回归]]或[[Instrumental Variables|工具变量]]识别出的局域因果效应盲目推广至全样本。
+> - **以经验规律掩盖因果机制缺失** 循证教学试验与工具包摘要常只报告“什么有效”的平均效应量，却隐去因果机制与实在层—实际层—经验层错位，将多层统计相关误作因果。[[Argument_Wrigley_2019_ERE|(Wrigley & McCusker, 2019, pp. 116–118, 122)]]
 
 ---
 
@@ -360,3 +361,4 @@ updated: 2026-12-07
 > - [[Argument_Kazamias_2009_HistoricalReflections\|Kazamias (2009a)]] — 系统梳理比较[[Epistemology|认识论]]中因果观念的代际演进，深入剖析[[Positivism|实证主义]]跨国因果律追求、波普尔-霍姆斯基于初始条件的假说演绎条件因果模型（$L + I = P$），以及对方法论主义因果盲区的反思（pp. 146–150）。
 > - [[Argument_Barrenechea_2023_JEC|Barrenechea et al. (2023)]] — 援引批评[[Document|文献]]反思[[System-Wide Improvement|全系统改进]]阶段论对因果关系复杂性的遮蔽，批判将横向相关与不可证伪猜想简化为线性因果指南的误区。
 > - [[Argument_Cowen_2015_CHESS|Cowen et al. (2015)]] — 依托三阶段因果外推框架指出随机对照试验仅确立“在某处有效”，预测本地成效须识别因果机制与支持因素（pp. 5–6, 12–13）。
+> - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 批判循证教学试验隐含的经验主义因果观，指出单靠重复关联与效应量均值无法建立教育开放系统的因果机制（pp. 116–118, 122）。

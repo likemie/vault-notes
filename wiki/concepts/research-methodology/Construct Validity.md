@@ -280,6 +280,7 @@ updated: 2026-12-07
 > - **把效度视为工具固有的“永久标签”** 误以为量表曾获验证便可在任何文化、语言及新群体中永久有效。
 > - **以[[Internal Consistency|内部一致性]]（[[Cronbach's Alpha|Cronbach's α]]）代替构念效度** α 仅反映题目[[Homophily|同质性]]，高 α 完全可能伴随严重的构念不足呈现或无关方差。
 > - **用内部自洽掩盖共同遗漏** 课程目标与测试题高度吻合，但两者共同遗漏了学科[[21st Century Skills and Competencies Discourse|核心素养]]的大半内涵([[Argument_Hughes_2014_JRIE|Hughes, 2014, pp. 40–43]])。
+> - **教育代理指标与综合标签混杂** 学业成就与进步无法像物理体积或加速度那样直接测量，只能依赖代理指标进入计算，易引发构念效度缺陷；此外，二阶综合常将性质迥异的干预（如高配足球场学习中心与按摩瑜伽、啦啦队）并入同一构念标签。[[Argument_Wrigley_2019_ERE|(Wrigley & McCusker, 2019, pp. 114, 120–122)]]
 
 > [!warning|limits] 适用局限
 > - 构念效度是针对特定解释目的的“渐进累积程度”，不存在“非黑即白”的绝对有效，研究者必须结合具体决策场景权衡证据充分性。
@@ -324,3 +325,4 @@ updated: 2026-12-07
 > - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch10|Cohen, Manion, & Morrison (2011)]] — 系统阐释构念效度的理论表述、MTMM 验证矩阵、反驳性检查以及构念不足呈现与无关方差威胁。
 > - [[Argument_Creswell_2022_SAGE|Creswell and Creswell (2022)]] — 详述调查工具与[[Scale Development|量表开发]]中构念效度的检验程序及情境依赖特征。
 > - [[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|Rizvi and Lingard (2009, p. 448)]] — 揭示国际大规模测评为建构跨国等值[[Commensuration|通约]]空间而追求统计[[Reliability|信度]]，系统性牺牲了构念效度并[[Epoché|悬置]]教育[[Ontology|本体论]]。
+> - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 指出教育成就代理指标的构念效度局限，并揭示 EEF 工具包将异质干预混入同一构念标签的偏差（pp. 114, 120–122）。

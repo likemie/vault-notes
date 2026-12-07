@@ -23245,8 +23245,6 @@
     "Rodríguez-Málaga, 2021": "Rodríguez-Málaga, 2021a",
     "Rodríguez-Málaga, 2021a": "Rodríguez-Málaga, 2021b",
     "Rodríguez-Málaga, 2021b": "Rodríguez-Málaga, 2021b",
-    "Roethlisberger & Dickson (1939)": "Roethlisberger & Dickson, 1939",
-    "Roethlisberger & Dickson, 1939": "Roethlisberger & Dickson, 1939",
     "Rogde et al. (2019)": "Rogde et al., 2019",
     "Rogde et al., 2019": "Rogde et al., 2019",
     "Roger Dale (2005)": "Roger Dale, 2005",
@@ -34575,7 +34573,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch10.md",
-        "wiki/concepts/research-methodology/Hawthorne Effect.md",
         "wiki/concepts/research-methodology/Response Bias.md",
         "wiki/methods/quantitative/Inter-Rater Reliability.md"
       ],
@@ -202272,21 +202269,6 @@
       "seen_in": [],
       "title": "Exploring the short-term and maintained effects of strategic instruction on the writing of 4th grade students  should strategies be focused on the process?"
     },
-    "Roethlisberger & Dickson, 1939": {
-      "aliases": [
-        "Roethlisberger & Dickson, 1939",
-        "Roethlisberger & Dickson (1939)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Roethlisberger & Dickson, 1939"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/research-methodology/Hawthorne Effect.md"
-      ],
-      "title": ""
-    },
     "Rogde et al., 2019": {
       "aliases": [
         "Rogde et al., 2019",
@@ -246941,7 +246923,6 @@
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch10.md",
         "wiki/arguments/reports-policy-documents/Argument_Bouckaert_2023_OECD.md",
         "wiki/concepts/competency-and-assessment/Authentic Assessment.md",
-        "wiki/concepts/research-methodology/Hawthorne Effect.md",
         "wiki/concepts/research-methodology/Response Bias.md"
       ],
       "title": ""

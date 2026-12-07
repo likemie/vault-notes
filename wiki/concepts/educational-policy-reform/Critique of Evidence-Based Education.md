@@ -366,6 +366,7 @@ updated: 2026-12-07
 > - [[Argument_Pampaka_2016_IJRME|Pampaka et al. (2016)]] — 诊断英美大规模 RCT 投资与普遍零效应之间的经验矛盾。
 > - [[Argument_Zhao_2017_JEC|Zhao (2017)]] — 阐明 EBE 忽视临床副作用监测与挤压多元教育价值的盲区。
 > - [[Argument_Bainbridge_2022_ROE|Bainbridge et al. (2022)]] — 以英国议会为案例揭示决策者通过道德侧步系统性规避不利证据的政治机制。
+> - [[Argument_Lilley_2022_TeacherExpertise|Lilley (2022)]] — 结合维州公立教育四十年从教经验，揭示狭义循证话语如何借由 HITS、VTLM 与 NAPLAN 取消同行示范课并贬抑教师专长，并梳理工会与草根反制路径（pp. 43–57）。
 > - [[Argument_Terhart_2011_JCS|Terhart (2011)]] — 识别超级元分析在稳定性与变异性之间的双重困境。
 > - [[Argument_Berk_2011_EvalRev|Berk (2011)]] — 从资深学术期刊编辑视角揭示鉴别真证据与垃圾科学的制度困境。
 > - [[Argument_Nordahl_2015_Paideia|Nordahl (2015)]] — 剖析证据在学校微观落地中遭遇的情境调适与新公共管理误区。
