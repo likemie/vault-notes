@@ -12,8 +12,8 @@ argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
 authors:
-  - "Ross, S. M."
-  - "Morrison, J. R."
+  - "[[Steven M. Ross|Ross, S. M.]]"
+  - "[[Jennifer R. Morrison|Morrison, J. R.]]"
 source_language: en
 year: 2021
 doi: "10.1177/2096531120916742"
@@ -118,7 +118,7 @@ updated: 2026-12-07
 > 教育项目有效性证据的生成与使用同时受研究设计属性（时效性、严谨性、[[Quasi-Experimental Designs|反事实可行性]]、实施质量与测量指标）及复杂教育系统中关键利益相关者的意识形态、优先事项与[[Absorptive Capacity|组织吸收能力]]塑造。正式证据审查须补充实施要求、成本、情境特征与用户经验等决策信息，外部评价者亦须超越常规实验执行，通过共建[[Logic Model|逻辑模型]]、提供阶段性形成性反馈与方法沟通来支撑改革的实施质量与长期存续。
 
 > [!concept-lens] 阅读透镜
-> - **对象** 美国联邦[[Evidence-Based Education|循证教育]]政策下的正式证据审查机制，以及马里兰州巴尔的摩郡公立学校（Baltimore County Public Schools, BCPS）全学区[[Technology Infusion|技术整合]]项目师生共赴未来（[[Students and Teachers Accessing Tomorrow]], STAT）五年纵向形成性评价案例。
+> - **对象** 美国联邦[[Evidence-Based Education|循证教育]]政策下的正式证据审查机制，以及马里兰州[[Baltimore County Public Schools|巴尔的摩郡公立学校]]（Baltimore County Public Schools, BCPS）全学区[[Technology Infusion|技术整合]]项目师生共赴未来（[[Students and Teachers Accessing Tomorrow]], STAT）五年纵向形成性评价案例。
 > - **张力** 正式[[Evidence Standards|证据标准]]将有效窄化为严格实验中的统计显著[[Academic Achievement|学业成就]]增益，而学区实践者在真实采购与治理中急需实施要求、成本、用户满意度、本地适配性及多元非认知目标的综合信息。
 > - **贡献** 将教育[[Research Utilization|证据使用]]障碍从单一方法学严谨度推进至复杂组织系统内的解释学与治理问题，为正式证据清算平台的内容改革与外部评价者的非传统角色提供了可操作路径。
 
@@ -281,7 +281,7 @@ updated: 2026-12-07
 > [!sub-claim] 1. STAT 用灯塔学校先行试点，借双向反馈模型分五年铺开全学区
 
 > [!case] 案例档案：BCPS 全学区 STAT 技术整合改革
-> - **委托与学区背景** 2015 年，约翰斯·霍普金斯大学教育研究与改革中心评价团队受 BCPS 委托，评估全学区技术整合项目 STAT，详细评估报告分阶段发布于项目推进期间（Morrison & Ross, 2017; Morrison et al., 2018; Morrison, Ross, Reilly, & Risman, 2019）。BCPS 属于规模庞大、生源高度多元的公立学区，接近 50% 的学生符合免费或减价餐资格。
+> - **委托与学区背景** 2015 年，[[Steven M. Ross|史蒂文·罗斯]]（Steven M. Ross）与[[Jennifer R. Morrison|詹妮弗·莫里森]]（Jennifer R. Morrison）所在的约翰斯·霍普金斯大学[[Center for Research and Reform in Education|教育研究与改革中心]]（Center for Research and Reform in Education, CRRE）评价团队受 BCPS 委托，评估全学区技术整合项目 STAT，详细评估报告分阶段发布于项目推进期间（Morrison & Ross, 2017; Morrison et al., 2018; Morrison, Ross, Reilly, & Risman, 2019）。BCPS 属于规模庞大、生源高度多元的公立学区，接近 50% 的学生符合免费或减价餐资格。
 > - **双向反馈逻辑模型** 项目的核心投入是面向一线教师、学校管理者与专职 STAT 技术教练的系统专业发展，支持其运用技术促进学生中心与高阶学习、获取备课及学习资源；预期即时产出为课堂环境、教师教学实践及师生数字内容使用的可测量变化；中期目标为提升学生参与与 21 世纪学习活动；终极目标为借助学业基准测验与 PARCC 州统考提升学业成就并培养具备全球[[Competitiveness|竞争力]]的毕业生。该模型包含双向信息流：向右由过程导向结果，向左将形成性评价数据持续回流至投入与实施调整。
 > - **早期预期错位信号** 在规划研究并与学区利益相关者沟通目标之初，评价团队即观察到各方注意力往往过早地从项目投入直接跳向对学生学业成绩提升的期待，跳过中间实施与教学变革环节。
 > - **灯塔学校先行试点逻辑** 项目通过四个队列历时四年推进，至第 5 年（2018–2019）实现全学区小学至高中全覆盖。首队列于 2014–2015 学年在 10 所志愿参与的灯塔小学 1–3 年级启动，旨在以小规模样本试点并打磨项目组件。灯塔学校人口结构多元且大体反映学区常态，既有以低收入、低学业水平学生为主的学校，也涵盖高收入、高学业水平学校；首年工作重点是动员 STAT 教练为常规教师提供专业发展与驻校辅导。

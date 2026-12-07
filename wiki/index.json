@@ -40145,6 +40145,16 @@
     ]
   },
   {
+    "title": "Jennifer R. Morrison",
+    "type": "person",
+    "path": "wiki/persons/us/Jennifer R. Morrison.md",
+    "aliases": [
+      "Morrison, J. R.",
+      "Jennifer Morrison",
+      "詹妮弗·莫里森"
+    ]
+  },
+  {
     "title": "Jenny Stuber",
     "type": "person",
     "path": "wiki/persons/us/Jenny Stuber.md",
@@ -41424,6 +41434,16 @@
       "史蒂文·利维",
       "S. Levy",
       "Levy, S."
+    ]
+  },
+  {
+    "title": "Steven M. Ross",
+    "type": "person",
+    "path": "wiki/persons/us/Steven M. Ross.md",
+    "aliases": [
+      "Ross, S. M.",
+      "Steven Ross",
+      "史蒂文·罗斯"
     ]
   },
   {
@@ -53891,6 +53911,16 @@
     "subtype": "organization"
   },
   {
+    "title": "Baltimore County Public Schools",
+    "type": "fact",
+    "path": "wiki/facts/us/Baltimore County Public Schools.md",
+    "aliases": [
+      "BCPS",
+      "巴尔的摩郡公立学校"
+    ],
+    "subtype": "organization"
+  },
+  {
     "title": "Bell Labs",
     "type": "fact",
     "path": "wiki/facts/us/Bell Labs.md",
@@ -53965,6 +53995,18 @@
       "斯坦福集成系统中心",
       "Stanford Center for Integrated Systems",
       "Stanford CIS"
+    ],
+    "subtype": "organization"
+  },
+  {
+    "title": "Center for Research and Reform in Education",
+    "type": "fact",
+    "path": "wiki/facts/us/Center for Research and Reform in Education.md",
+    "aliases": [
+      "CRRE",
+      "Johns Hopkins University Center for Research and Reform in Education",
+      "Center for Research and Reform in Education, Johns Hopkins University",
+      "约翰斯·霍普金斯大学教育研究与改革中心"
     ],
     "subtype": "organization"
   },

@@ -22802,6 +22802,8 @@
     "Richard Dawkins, 1996": "Richard Dawkins, 1996",
     "Richard Duschl (2008)": "Richard Duschl, 2008",
     "Richard Duschl, 2008": "Richard Duschl, 2008",
+    "Richard E. Clark (1983)": "Richard E. Clark, 1983",
+    "Richard E. Clark, 1983": "Richard E. Clark, 1983",
     "Richard Florida & Martin Kenney (1992)": "Richard Florida & Martin Kenney, 1992",
     "Richard Florida & Martin Kenney, 1992": "Richard Florida & Martin Kenney, 1992",
     "Richard Harker (1995)": "Richard Harker, 1995",
@@ -71565,6 +71567,7 @@
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Ross_Morrison_2021_ECNUROE.md",
         "wiki/concepts/higher-education/Academic Oligarchy.md",
         "wiki/concepts/instruction-pedagogy/Instructional Design.md",
+        "wiki/persons/us/Steven M. Ross.md",
         "wiki/theories/higher-education/Neo-feudalism in Higher Education.md"
       ],
       "title": "Reconsidering research on learning from media"
@@ -111790,7 +111793,7 @@
       "seen_in": [
         "wiki/persons/us/Grover Whitehurst.md"
       ],
-      "title": ""
+      "title": "Charting a new course for the U.S. Office of Educational Research and Improvement"
     },
     "Groves, 2023": {
       "aliases": [
@@ -198902,6 +198905,21 @@
       ],
       "title": ""
     },
+    "Richard E. Clark, 1983": {
+      "aliases": [
+        "Richard E. Clark, 1983",
+        "Richard E. Clark (1983)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Richard E. Clark, 1983"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/persons/us/Steven M. Ross.md"
+      ],
+      "title": ""
+    },
     "Richard Florida & Martin Kenney, 1992": {
       "aliases": [
         "Richard Florida & Martin Kenney, 1992",
@@ -207089,7 +207107,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Ross_Morrison_2021_ECNUROE.md"
+        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Ross_Morrison_2021_ECNUROE.md",
+        "wiki/persons/us/Steven M. Ross.md"
       ],
       "title": "Reexamining the methodology of research on media and technology in education"
     },

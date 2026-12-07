@@ -64,15 +64,15 @@ updated: 2026-12-07
 
 > [!timeline] 生平与职涯
 > - **2002 年 — 执掌 OERI 并启动第三方随机评估招标** 担任美国教育部 OERI 主任，力推随机实验作为项目评估基准，发布早期儿童教育第三方随机评估招标，并在教育部 2002–2007 年战略规划中设定到 2004 年将 OERI 资助因果研究的随机分配比例从不足 5% 提升至 75% 的目标。[[Argument_Slavin_2002_ER|(Slavin, 2002, pp. 15–17)]]
-> - **2002 年起 — 改组机构并出任 IES 首任院长** 伴随《教育科学改革法》对 OERI 的重组，出任教育科学研究院（IES）首任院长，主持设立并推动有效干预清算中心（WWC）的因果证据审查体系建设。[[Argument_McDonnell_2013_AmJE|(McDonnell, 2013)]]；[[Argument_Zhang_2022_EPR|(L. Zhang et al., 2022)]]
-> - **2009 年 — 实证质疑州级课程标准对成绩的拉动** 与布鲁金斯学会学者协作提出统计证据，指出各州过往课程标准的严格程度与学生统考成绩之间几乎不存在统计相关性（$r \approx 0$）。[[Argument_McDonnell_2013_AmJE|(McDonnell, 2013)]]
+> - **2002 年起 — 改组机构并出任 IES 首任院长** 伴随《教育科学改革法》对 OERI 的重组，出任教育科学研究院（IES）首任院长，主持设立并推动有效干预清算中心（WWC）的因果证据审查体系建设。[[Argument_Zhang_2022_EPR|(L. Zhang et al., 2022)]]
+> - **2009 年 — 实证质疑州级课程标准对成绩的拉动** 与布鲁金斯学会学者协作提出统计证据，指出各州过往课程标准的严格程度与学生统考成绩之间几乎不存在统计相关性（$r \approx 0$）。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013)]]
 
 ---
 
 > [!work-line] 主要著作
 > - **2002 — *Charting a new course for the U.S. Office of Educational Research and Improvement*** 美国教育研究协会（AERA）年会报告，系统阐述 OERI 转向随机实验评估、提升政策相关性与重构教育研究公信力的方向。[[Argument_Slavin_2002_ER|(Slavin, 2002, pp. 15, 17)]]
 > - **2002–2003 — 教学因果研究方法论倡导文献** 在联邦科研改革语境下将随机对照试验确立为检验教学因果关系的黄金标准。[[Argument_Zhang_2022_EPR|(L. Zhang et al., 2022)]]
-> - **2009 — 州课程标准严格度与学业成绩实证分析** 报告各州课程标准严格度与学生统考成绩之间相关性接近于零的统计发现。[[Argument_McDonnell_2013_AmJE|(McDonnell, 2013)]]
+> - **2009 — 州课程标准严格度与学业成绩实证分析** 报告各州课程标准严格度与学生统考成绩之间相关性接近于零的统计发现。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013)]]
 
 ---
 

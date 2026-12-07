@@ -5,6 +5,10 @@
       "path": "wiki/arguments/reports-policy-documents/Argument_Zierer_2015_KAS.md"
     },
     {
+      "basename": "Zierer_2015_KAS",
+      "path": "sources/Zierer_2015_KAS/Zierer_2015_KAS.md"
+    },
+    {
       "basename": "Argument_Berliner_2002_ER",
       "path": "wiki/arguments/journal-articles/Educational Researcher/Argument_Berliner_2002_ER.md"
     },
@@ -195,10 +199,6 @@
     {
       "basename": "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch19",
       "path": "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch19.md"
-    },
-    {
-      "basename": "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16",
-      "path": "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16.md"
     }
   ],
   "omittedPaths": [],
