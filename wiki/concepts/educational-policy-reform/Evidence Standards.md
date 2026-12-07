@@ -119,7 +119,7 @@ related_instruments:
   - "[[TIDieR]]"
   - "[[Study Design and Implementation Assessment Device]]"
 confidence: high
-status: draft
+status: active
 created: 2026-09-13
 updated: 2026-12-07
 ---
@@ -129,10 +129,10 @@ updated: 2026-12-07
 > [!def] Evidence Standards
 > 证据标准（Evidence Standards）指[[Educational Brokerage Agency\|知识中介机构]]（[[Knowledge Mediation|Knowledge Brokerage]] Intermediaries, KBIs）、[[Educational Evidence Clearinghouses\|证据清算中心]]（Clearinghouses）及网络证据门户在收集、综合与传播研究成果时，用以判定研究设计是否具有方法学[[Reliability\|信度]]、推论是否具备情境相关性，以及能否就干预措施的有效性提出合法功效主张（Evidence Claims）的整套规范性准则与[[Operationalization\|操作化]]评价体系。[[Argument_Gough_2022_EvidenceOnEIPP\|(Gough et al., 2022, pp. 153–156)]]
 
-> [!concept-lens] 概念透镜
+> [!concept-lens|notitle] 概念透镜
 > - **含义** 证据标准是连接原始学术科研与政策实践应用之间的质量过滤器，界定了何种水平的证据才能被认定为足够好（Good enough）以指导公共资源配置与教学决策。
 > - **用途** 约束中介机构对研究发现的过度概括与虚假因果声称，为决策者提供可信赖的功效分级参考，防范无效甚至有害的干预进入学校系统。
-> - **边界** 证据标准不等于僵化的单一方法等级制（如盲目将[[Randomised Controlled Trials\|随机对照试验]]（Randomised Controlled Trials, RCT）视作唯一合法证据）；它涵盖从原始生产、透明报告到系统综合与外推解释的立体评价维度。
+> - **边界** 证据标准不等于僵化的单一方法等级制（如盲目将[[Randomised Controlled Trials|随机对照试验]]（Randomised Controlled Trials, RCT）视作唯一合法证据）；它涵盖从原始生产、透明报告到系统综合与外推解释的立体评价维度。
 
 > [!citation-card] 证据标准的公信力基石
 > 知识中介机构旨在推动决策者采纳研究成果；在传播精选的研究证据时，它们实际上就证据的可靠性与相关性做出了实质性主张，因此其做出此类功效主张的准则至关重要。若证据主张建立在薄弱或不一致的标准之上，[[Research Utilization\|研究使用]]者就可能被严重误导。功效主张不仅必须在研究方法上有据可循，更必须切中手头待决问题的实际情境。[[Argument_Gough_2022_EvidenceOnEIPP\|(Gough et al., 2022, pp. 153–154)]]
@@ -168,21 +168,31 @@ updated: 2026-12-07
 > | **基层合规特征** | 赋予学区极大的抗辩与挑樱桃（cherry-picking）空间，形式合规率极高（逾 95%） | 识别研究异质性、负面效应与学段空白，获稳定积极支持率骤降至 49%–58% |
 > | **政策意图与代价** | 旨在包容早期创新探索并降低地方审查成本；代价是难以破除低效采购惯性 | 旨在保障公共财政的真实学业回报；代价是对学区科研检索与甄别能力要求极高 |
 
----
+> [!contrast-table]- 国际代表性证据门户评级依据与标准特征对照
+> | 研究 | 证据门户名称与主办国 | 评价对象类别 | 核心方法学标准 | 评级结果呈现方式 | 风险启示与解释边界 |
+> |---|---|---|---|---|---|
+> | Gough and White (2018) | [[Blueprints for Healthy Youth Development]]，美国 | 打包干预项目 | 仅依据一至两项优良研究（要求高质量 [[Randomised Controlled Trials\|RCT]]/[[Quasi-Experimental Designs\|QED]]） | 示范（Model）与有前景（Promising）双层评级 | 仅凭少数受控实验断言有效，忽略真实生态迁移效度衰减（p. 154） |
+> | 同上 | CrimeSolutions.gov，美国司法部 | 打包干预项目 | 仅依据一至两项优良研究（双盲打分单兵研究） | 有效（Effective）、有前景或无效应 | 作为联邦采购依据，但无法排除未发表负面研究偏倚（p. 154） |
+> | 同上 | Results First [[Educational Evidence Clearinghouses\|Clearinghouse]] Database，美国 | 跨部门打包项目 | 二级元清算；继承上游 1–2 项研究标准 | 聚合九大清算所评级并提供成本效益对照 | 直接并置各专业清算所迥异准则，引发同名项目标准冲突（pp. 154–155） |
+> | 同上 | [[EEF Teaching and Learning Toolkit]]，英国 | 通用教学策略 | 全量二阶系统综述与[[Meta-analysis\|元分析]] | 月度进展（[[Months of Progress\|Months' Progress]]）与挂锁评级（Padlocks） | 聚焦通用策略，有效防范商业赞助偏倚（pp. 149–151） |
+> | 同上 | What Works Centre for Wellbeing，英国 | 通用福祉策略 | 跨学科系统综述，吸纳质性与[[Mixed Methods Research\|混合方法]] | 证据分级与策略实践工具箱 | 突破单一量化因果局限，为非结构化政策议题提供标准典范（p. 154） |
+> | [[Argument_Pellegrini_2021_ECNUROE\|Pellegrini and Vivanet (2021)]] | 欧美主要教育清算机构（[[What Works Clearinghouse\|WWC]], [[Education Endowment Foundation\|EEF]], BEP） | 教育干预项目与策略 | 比较其系统综述筛选门槛与偏倚控制量表 | 各机构独立有效性分级系统 | 证实不同中介机构在证据标准设定上存在显著方法论分歧与评级不一致（pp. 120–122） |
+> | [[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald and Nevill (2021)]] | 英国 [[Education Endowment Foundation\|EEF]] | 学校随机对照试验与干预策略 | 0–5 [[EEF Padlock Security Rating\|挂锁安全评级]]（综合设计、[[Sample Size Determination\|样本量]]、流失率与威胁）；优先锚定国家统考（NPD），严禁自编测验；强制 [[ISRCTN]] [[Preregistration\|预注册]]与公开分析计划（SAP）；整合 [[TIDieR]] [[Implementation and Process Evaluation\|过程评估]]（IPE） | 额外学习月数与挂锁安全级别 | 极大降低校长决策门槛，但将多元偏倚压缩为单一分值易掩盖[[Heterogeneity\|异质性]]与统计不确定性（pp. 50–58） |
 
+---
 > [!dimension] 证据标准的六大运作维度（Gough, 2021, pp. 155–156）
 > - **方法学准则** 界定做出某类证据主张所必需遵循的方法学最低门槛与设计规范。
 > - **方法指南** 为研究者与中介机构提供关于选择何种[[Appropriate Research|适切研究]]方法以提出合理证据主张的操作建议。
 > - **内部质量保障** 确保中介机构内部研究与综述团队严格按既定规程执行分析的质控程序。
 > - **报告标准** 规范研究实施全过程透明披露的客观指标，确保同行与决策者能独立验证研究质量。
-> - **方法学质评** 系统检视并公开报告纳入研究的真实性、[[Reliability\|可靠性]]及其支撑证据主张的充分程度。
+> - **方法学质评** 系统检视并公开报告纳入研究的真实性、[[Reliability|可靠性]]及其支撑证据主张的充分程度。
 > - **干预成熟度与成效评价** 衡量某项具体政策或教学干预方案在多大程度上拥有充分的实证数据支持其有效性与推广价值。
 
-> [!critique-fatal] 导致[[Knowledge Mediation\|知识中介]]功效主张丧失正当性的四大病理根源（[[Argument_Gough_2022_EvidenceOnEIPP\|Gough et al., 2022, p. 154]]）
-> - **证据库缺乏代表性** 仅依据少数个别研究做出宏观断言，未能囊括该议题下所有相关且可靠的既有研究，甚至存在[[Publication Bias\|发表偏差]]或选择性摘录。
-> - **方法质量与相关性不足** 纳入的研究在方法学上缺乏足够的严谨度与可[[Reliability\|信度]]，或者其研究设计与手头待决的教育实践问题缺乏实质关联。
-> - **证据体量与覆盖范围有限** 尽管现有研究在特定大样本总体中高度可靠，但其体量不足以推断亚群体（如特殊教育需求学生、特定处境群体）的差[[Alienation|异化]]效果。
-> - **解释偏差与跨情境生搬硬套** 将实验室或高度控制环境下的平均有效性，未加修正地强行外推到资源禀赋、[[Organizational Culture\|组织文化]]完全不同的[[Heterogeneity\|异质性]]学校情境。
+> [!critique-fatal] 导致[[Knowledge Mediation|知识中介]]功效主张丧失正当性的四大病理根源（[[Argument_Gough_2022_EvidenceOnEIPP|Gough et al., 2022, p. 154]]）
+> - **证据库缺乏代表性** 仅依据少数个别研究做出宏观断言，未能囊括该议题下所有相关且可靠的既有研究，甚至存在[[Publication Bias|发表偏差]]或选择性摘录。
+> - **方法质量与相关性不足** 纳入的研究在方法学上缺乏足够的严谨度与可[[Reliability|信度]]，或者其研究设计与手头待决的教育实践问题缺乏实质关联。
+> - **证据体量与覆盖范围有限** 尽管现有研究在特定大样本总体中高度可靠，但其体量不足以推断亚群体（如特殊教育需求学生、特定处境群体）的差异化效果。
+> - **解释偏差与跨情境生搬硬套** 将实验室或高度控制环境下的平均有效性，未加修正地强行外推到资源禀赋、[[Organizational Culture|组织文化]]完全不同的[[Heterogeneity|异质性]]学校情境。
 
 > [!feature] 循证改革分级证据架构与五大方法学硬约束（[[Argument_Slavin_2019_EducPsychol\|Slavin, 2019, pp. 22–26]]）
 > - **高质量独立标准化测量** 强制采用第三方独立标准化测验，严禁开发者自编过度对齐测验（自编测验会导致[[Effect Size\|效应量]]虚高 50% 至 100%）。
@@ -281,8 +291,16 @@ updated: 2026-12-07
 > [!concept-proposition] 命题六｜分级证据框架通过将法定拨款与方法学层级深度锚定实现教育科研供给侧治理
 > **循证资助手段与分级证据标准架构** 探讨如何通过联邦法定证据分级与竞争性资助挂钩，促使教育干预研发者采用严谨因果设计，驱动教育科研从名义概念走向真实实践效用。
 
-> [!claim] [[Robert Slavin\|Slavin, R.]] E.
-> **法定证据分级与资金手段驱动的科研供给侧改革** 美国《[[No Child Left Behind Act 2001\|不让一个孩子掉队法案]]》（NCLB 2001）虽 110 次提及“[[Scientifically Based Research\|基于科学的研究]]”，但因缺乏清晰法定定义与执行机制，导致大量未经严格检验的干预项目泛滥。相比之下，《[[Every Student Succeeds Act\|每个学生成功法]]案》（ESSA 2015）首次确立四级法定证据标准（TIER 1 强证据、Tier 2 中等证据、Tier 3 有前景、Tier 4 正在评估），并将[[Education Innovation and Research\|教育创新与研究计划]]（EIR/i3）及一类学校（[[Title I of the Elementary and Secondary Education Act\|Title I]]）改进资金直接与证据层级挂钩。这一分级标准结合独立标准化测验、至少 12 周周期、第三方评估等硬约束，有效终结了“研发者自编测验与短期实验虚高效应量”的乱象，推动教育实践建立在真正经受住因果检验的实证方案之上。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, pp. 22–26)]]
+> [!claim] Slavin, R. E.
+> **从基于科学研究转向经严格评估的分级标准** [[Robert Slavin|罗伯特·斯莱文]]（Robert Slavin）早期便指出，美国《[[No Child Left Behind Act 2001|不让一个孩子掉队法案]]》（No Child Left Behind Act of 2001, NCLB）虽 110 次提及“[[Scientifically Based Research|基于科学的研究]]”，但仅要求项目原理符合科学研究的措辞存在巨大漏洞，几乎任何方案都可借此宣称达标；立法标准必须逐步转向要求可复制项目本身“经严格实验评估”（rigorously evaluated），并配套常设独立共识审查委员会来化解学界分歧，以与其他学科齐平的最高证据标准重塑教育研究公信力（[[Argument_Slavin_2002_ER|Slavin, 2002, pp. 18–19]]）。至《[[Every Student Succeeds Act|每个学生成功法]]案》（Every Student Succeeds Act, ESSA 2015），联邦法律首次确立四级法定证据标准（Tier 1 强证据、Tier 2 中等证据、Tier 3 有前景、Tier 4 正在评估），并将[[Education Innovation and Research|教育创新与研究计划]]（Education Innovation and Research, EIR/i3）及一类学校（[[Title I of the Elementary and Secondary Education Act|Title I]]）改进资金直接与证据层级挂钩。这一分级标准结合独立标准化测验、至少 12 周周期、第三方评估等硬约束，有效遏制了研发者自编测验与短期实验虚高效应量的乱象，推动教育实践建立在经过因果检验的实证方案之上。[[Argument_Slavin_2019_EducPsychol|(Slavin, 2019, pp. 22–26)]]
+
+---
+
+> [!concept-proposition] 命题七｜单项研究极少能独立主导政策，证据标准应转向整体证据库的贝叶斯综合
+> **单兵研究去中心化与非阈值可信度评判** 反思资助机构奖赏单项研究现实影响力的学术异化，主张摒弃机械统计显著性门槛，以贝叶斯叙事方式综合全部既有证据。
+
+> [!claim] Gorard, S.
+> **摒弃机械统计阈值与构建可信度筛子** [[Stephen Gorard|斯蒂芬·戈拉德]]（Stephen Gorard）指出，单项研究极少能够独立决定公共政策走向，科研评价若孤立奖赏单项研究的政策影响力易诱发过度宣称。证据标准应当转向以贝叶斯[[Narrative Synthesis|叙事综合]]整合整体证据库，并依托研究可信度筛子综合评估设计质量、样本规模与流失风险，反对在标准中预设机械统计功效或流失率硬阈值，呼吁停止使用[[Null Hypothesis|零假设]]显著性检验作为证据准入的二元门槛。[[Argument_Gorard_2020_ROE|(Gorard et al., 2020, pp. 572–573, 576–578)]]
 
 ---
 
@@ -294,30 +312,30 @@ updated: 2026-12-07
 > | **多维机制拓展命题** | 证据标准必须涵盖因果效应、作用机制、调节[[Variable\|变量]]、实施与成本 | 复杂教育干预评价、跨部门有效性中心评估框架 | Johnson et al. (2015); [[Argument_Gough_2022_EvidenceOnEIPP\|Gough et al. (2022, pp. 150, 155)]] |
 > | **多维卓越治理命题** | 走出单一因果控制迷思，以构件解构、成本核算、通用工具与社会公平重构标准 | 国家级科研资助导向与各级学区规模化循证采购 | [[Mark Schneider]]; [[Argument_Bangs_2022_PerspectivesOnResearch\|Bangs et al. (2022, pp. 206–209)]] |
 > | **测量独立与过程规范命题** | 严禁自编测验、锚定高利害国家统考、方案预注册并整合实施过程评估 | 国家级试验资助体系构建、防范研发者自评偏倚与效应量虚高 | [[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald and Nevill (2021)]] |
-> | **单兵研究去中心化与贝叶斯汇总命题** | 坚决否定单兵研究对政策的独立主导权，主张以贝叶斯[[Narrative Synthesis\|叙事综合]]整体证据库，杜绝统计检验机械门槛 | 国家教育科研资助与政策影响力评价改革 | [[Stephen Gorard]]; [[Argument_Gorard_2020_ROE\|Gorard et al. (2020, pp. 572–573)]] |
-> | **法定分级与资助锚定命题** | 将四级法定证据标准与竞争性资助深度绑定，以五大约束促使供给侧质量提升 | 联邦教育拨款、全校改革推广与 [[Evidence for ESSA]] 清算评审 | [[Robert Slavin\|罗伯特·斯莱文]]（Robert Slavin）; [[Argument_Slavin_2019_EducPsychol\|Slavin (2019)]] |
+> | **法定分级与资助锚定命题** | 从宽泛的基于科学研究转向经严格评估的四级法定标准，并与竞争性资助绑定 | 联邦教育拨款、全校改革推广与 [[Evidence for ESSA]] 清算评审 | [[Argument_Slavin_2002_ER\|Slavin (2002)]]; [[Argument_Slavin_2019_EducPsychol\|Slavin (2019)]] |
+> | **单兵研究去中心化与贝叶斯汇总命题** | 否定单兵研究对政策的独立主导权，主张以贝叶斯叙事综合整体证据库并摒弃机械阈值 | 国家教育科研资助与政策影响力评价改革 | [[Stephen Gorard]]; [[Argument_Gorard_2020_ROE\|Gorard et al. (2020, pp. 572–573)]] |
 
 ---
 
 > [!dev-timeline] 概念演变
-> - **1970s–1990s — [[Internal Validity\|内部效度]]等级制与医学循证[[Paradigm\|范式]]** Campbell & Stanley 确立因果推论内部效度层级，奠定对照试验在排除混杂[[Variable\|变量]]上的优先地位；随后医学领域考克兰协作网（Cochrane Collaboration）与 GRADE 体系将[[Randomised Controlled Trials\|随机对照试验]]与[[Meta-analysis\|元分析]]确立为临床证据的黄金标准。
-> - **2000–2003 — 证据标准的法定博弈与清算机制初创** 2000 年国会卡斯尔草案（H.R. 4875）试图将实验检验列为法定科研硬门槛；[[National Research Council|国家研究委员会]]（[[National Research Council]], NRC）发布《教育科学研究》（SRE）确立跨方法六[[Big Science|大科学]]原则，推动 2002 年《[[Education Sciences Reform Act 2002|教育科学改革法]]》（ESRA）在立法中确立“方法契合[[Research Question|研究问题]]”的包容性证据准则；同年设立的[[What Works Clearinghouse|有效干预清算中心]]（WWC）在发布研究设计与实施方案（[[Study Design and Implementation Assessment Device|Study DIAD]]）后，吸纳学界 47 项公共评议，打破对[[Experimental Research|实验设计]]的排他垄断，补充纳入[[Regression Discontinuity Design|断点回归]]（RDD）与 30 余项实施过程调节变量。[[Argument_Eisenhart_Towne_2003_ER|(Eisenhart & Towne, 2003, pp. 33–36)]]
-> - **2004–2015 — 教育清算机构兴起与分级门槛法定化** WWC 逐步成熟并确立因果证据三级定性审查规程（无保留达标 / 有保留达标 / 未达标）；英国设立[[Education Endowment Foundation\|教育捐赠基金会]]（[[Education Endowment Foundation\|EEF]]）推行挂锁评级；美国《[[Every Student Succeeds Act\|每个学生成功法]]案》（ESSA 2015）首次以联邦法律形式确立四级法定证据标准。
-> - **2016–2018 — 多维评价架构探索与 [[EMMIE Framework\|EMMIE]] 框架创立** 针对单一效果指标无法解释复杂社会情境的局限，英国[[What Works Network\|有效性网络]]创立 EMMIE 框架，推动证据标准由单一效果评价拓展为效应、机制、调节变量、实施与经济学评价五维综合架构。
-> - **2018–2022 — 适切性（Fit-for-Purpose）范式与中介自我标准反思** Gough and White (2018) 开展国际 15 个证据门户跨案例调查，揭示打包项目门户“100% 依据 1–2 项单兵研究断言有效”的系统性危机；Gough (2021, 2022) 提炼出六大[[Operationalization\|操作化]]证据标准维度，确立方法学严谨性与决策情境适切性有机融合的元治理范式。
-> - **2019 — 斯[[Ben Levin|莱文]]系统化分级证据架构与 [[Evidence for ESSA]] 实践** [[Robert Slavin\|罗伯特·斯莱文]]（Robert Slavin, 2019）总结全美循证改革经验，对比 [[No Child Left Behind Act 2001\|NCLB]] 与 ESSA，确立以高质量独立测验、$\ge 12$ 周周期、[[Evaluator Independence\|第三方独立评估]]、方案[[Preregistration\|预注册]]与整群多层分析为核心的五大质量约束，依托 Evidence for ESSA 平台推行法定分级审查。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, pp. 22–26)]]
+> - **1970s–1990s — [[Internal Validity|内部效度]]等级制与医学循证[[Paradigm|范式]]** Campbell & Stanley 确立因果推论内部效度层级，确立对照试验在排除混杂[[Variable|变量]]上的优先地位；随后医学领域考克兰协作网（Cochrane Collaboration）与 GRADE 体系将[[Randomised Controlled Trials|随机对照试验]]与[[Meta-analysis|元分析]]确立为临床证据的黄金标准。
+> - **2000–2003 — 证据标准的法定博弈与清算机制初创** 2000 年国会卡斯尔草案（H.R. 4875）试图将实验检验列为法定科研硬门槛；[[National Research Council|国家研究委员会]]（National Research Council, NRC）发布《教育科学研究》（SRE）确立跨方法六项科学原则，推动 2002 年《[[Education Sciences Reform Act 2002|教育科学改革法]]》（Education Sciences Reform Act, ESRA）在立法中确立“方法契合[[Research Question|研究问题]]”的包容性证据准则；同年 [[Argument_Slavin_2002_ER|Slavin (2002, pp. 15, 18–19)]] 以 2,665 项综合学校改革拨款中仅 20.8% 流向强证据模型的现实为据，呼吁立法标准从宽泛的“基于科学研究”转向“经严格评估”并常设独立共识审查委员会；同年设立的[[What Works Clearinghouse|有效干预清算中心]]（What Works Clearinghouse, WWC）在发布研究设计与实施方案（[[Study Design and Implementation Assessment Device|Study DIAD]]）后，吸纳学界 47 项公共评议，打破对[[Experimental Research|实验设计]]的排他垄断，补充纳入[[Regression Discontinuity Design|断点回归]]（Regression Discontinuity Design, RDD）与 30 余项实施过程调节变量。[[Argument_Eisenhart_Towne_2003_ER|(Eisenhart & Towne, 2003, pp. 33–36)]]
+> - **2004–2015 — 教育清算机构兴起与分级门槛法定化** WWC 逐步成熟并确立因果证据三级定性审查规程（无保留达标 / 有保留达标 / 未达标）；英国设立[[Education Endowment Foundation|教育捐赠基金会]]（Education Endowment Foundation, EEF）推行挂锁评级；美国《[[Every Student Succeeds Act|每个学生成功法]]案》（ESSA 2015）首次以联邦法律形式确立四级法定证据标准。
+> - **2016–2018 — 多维评价架构探索与 [[EMMIE Framework|EMMIE]] 框架创立** 针对单一效果指标无法解释复杂社会情境的局限，英国[[What Works Network|有效性网络]]创立 EMMIE 框架，推动证据标准由单一效果评价拓展为效应、机制、调节变量、实施与经济学评价五维综合架构。
+> - **2018–2022 — 适切性（Fit-for-Purpose）范式与中介自我标准反思** Gough and White (2018) 开展国际 15 个证据门户跨案例调查，揭示打包项目门户“100% 依据 1–2 项单兵研究断言有效”的系统性危机；Gough (2021, 2022) 提炼出六大[[Operationalization|操作化]]证据标准维度，确立方法学严谨性与决策情境适切性有机融合的元治理范式。
+> - **2019 — Slavin 系统化分级证据架构与 [[Evidence for ESSA]] 实践** [[Argument_Slavin_2019_EducPsychol|Slavin (2019)]] 总结全美循证改革经验，对比 [[No Child Left Behind Act 2001|NCLB]] 与 ESSA，确立以高质量独立测验、$\ge 12$ 周周期、[[Evaluator Independence|第三方独立评估]]、方案[[Preregistration|预注册]]与整群多层分析为核心的五大质量约束，依托 Evidence for ESSA 平台推行法定分级审查。[[Argument_Slavin_2019_EducPsychol|(Slavin, 2019, pp. 22–26)]]
 > - **2020 — 戈拉德批判单项[[Research Impact\|研究影响力]]与非阈值可[[Reliability\|信度]]筛子** [[Stephen Gorard\|斯蒂芬·戈拉德]]（[[Stephen Gorard]]）系统批判科研资助机构奖赏“单项研究现实影响力”的学术异化，强调单项研究极少能独立主导政策，主张以贝叶斯叙事式汇总整体证据库；同时提出研究可信度筛子，坚决反对在证据标准中预设机械统计功效与流失率阈值，呼吁彻底停止使用[[Null Hypothesis\|零假设]]显著性检验。[[Argument_Gorard_2020_ROE\|(Gorard et al., 2020, pp. 572–573, 576–578)]]
 > - **2022 — SEER 循证卓越标准重塑联邦实证规范** [[Mark Schneider\|马克·施奈德]]（[[Mark Schneider]]）领导[[Institute of Education Sciences\|美国教育科学院]]全面推行 SEER 九大原则，将研究标准由孤立的因果内部效度，拓展为涵盖成本核算、构件拆解、通用测量工具与教育公平的多维治理生态。[[Argument_Bangs_2022_PerspectivesOnResearch\|(Bangs et al., 2022, pp. 206–209)]]
 > - **2024 — 地方财政实证审计揭示法定单项门槛与全量证据评价断层** [[Argument_Ginsberg_2024_EducPolicy\|Ginsberg et al. (2024)]] 开展首项针对特大型城市学区 2.88 亿美元 [[Title I of the Elementary and Secondary Education Act\|Title I]] 联邦资金的逐笔细粒度实证审计，量化证实法定单项合格研究门槛（95%–99%）与四大证据库全量综合评价（49%–58%）之间的断崖式差距，指出单项法定标准在未能打破学区师资编制与商业采购惯性的同时，掩盖了教育科研在学段衔接、微观构件与情境迁移上的供给赤字。[[Argument_Ginsberg_2024_EducPolicy\|(Ginsberg et al., 2024, pp. 174–178)]]
 
 ---
 
-> [!debates] 学术争议
+> [!debates|notitle] 学术争议
 >
 > > [!axis] 方法论纯洁主义 vs 决策问题适切[[Pluralism|多元主义]]
 > > 争论聚焦于证据标准是否应当无条件捍卫以实验设计为核心的单一方法等级制。
 > >
-> > - **方法纯洁派（[[Argument_Slavin_2002_ER\|Slavin, 2002]]; WWC）** 坚持唯有[[Randomised Controlled Trials\|随机对照试验]]与严谨准实验才能排除因果混杂，标准妥协必然导致伪科学干预侵蚀公共教育财政。
+> > - **实验标准优先派（[[Argument_Slavin_2002_ER|Slavin, 2002]]; WWC）** 主张唯有[[Randomised Controlled Trials|随机对照试验]]与事前周密规划的严格匹配实验（给予[[Null Hypothesis|零假设]]充分检验机会，排除事后对照与单组前后测）才能消除因果混杂，短期须以最高实验标准重塑教育研究声誉，防止弱证据项目侵蚀公共财政（[[Argument_Slavin_2002_ER|Slavin, 2002, p. 18]]）。
 > > - **适切多元派（[[Argument_Berliner_2002_ER|Berliner, 2002]]; [[Argument_Eisenhart_Towne_2003_ER|Eisenhart & Towne, 2003]]; Biesta, 2007; Gorard, 2007; Gough, 2021）** 批判方法等级制的狭隘[[Epistemology\|认识论]]：[[Argument_Berliner_2002_ER|Berliner (2002)]] 指出 NCLB 逾百次用循证实践与科学研究指代随机实验，错将造桥与制药式的单一方法标准套用到受情境、高阶交互与短半衰期制约的教育科学中；其他学者进一步强调不存在普适的最好方法，只有针对具体[[Research Question\|研究问题]]与决策风险的最适切方法，国家立法应确立设计与方法切合所提问题的原则，清算机构需吸纳质性实施过程与准实验方案。
 >
 > > [!axis] 打包干预项目评级 vs 通用教学策略综合
@@ -338,26 +356,23 @@ updated: 2026-12-07
 > > - **法定单项门槛派（ESSA Section 8101）** 主张只要有 1 项良好设计的实验或准实验证明正向效果即可赋予法律准入资格，以降低地方学区行政搜寻成本并包容早期探索。
 > > - **全量[[Research Synthesis|证据综合]]派（[[Argument_Ginsberg_2024_EducPolicy\|Ginsberg et al., 2024]]; ED, 2016）** 证实单项合格门槛营造了 95% 以上资金合规的繁荣假象，实质导致逾四成公款被锁定在缺乏稳定证据支持的实践中；必须建立整合多源实证异质性与适用学段的全量证据综合评价机制。[[Argument_Ginsberg_2024_EducPolicy\|(Ginsberg et al., 2024, pp. 163, 177–180)]]
 
-> [!citation-card] 施奈德论拆解干预构件与终结混杂药丸袋黑箱
-> 许多教育干预完全就像一袋混杂的药丸：由一大堆构件拼凑而成，其中许多构件从未被清晰识别过，更谈不上被独立评估。[[Institute of Education Sciences\|IES]] 正全力推动教育研究者明确界定干预的各项构件，进而分离每一项构件的独立效应与实施成本。（p. 207）
->
-> *Yet, far too many education interventions are exactly like the bag of pills – a collection of parts, many of which have never been clearly identified, let alone evaluated. IES has been pushing hard to get education researchers to identify the components of an intervention and then work to isolate the effects (and the costs) of each component.*
+> [!tension|notitle] 单一或两项优良研究定性有效 vs 系统综述全量证据基底
+> - **单兵研究门槛（宽松派）** 降低证据准入门槛，包容早期干预创新；使大型学区在不改变常规人事与采购的前提下实现逾 95% 的形式合规，但易导致政策执行异化为文牍抗辩。[[Argument_Ginsberg_2024_EducPolicy|(Ginsberg et al., 2024, pp. 174–177)]]
+> - **全量系统综述（严谨派）** 坚称仅凭一两项研究断定有效在认识论上极度危险，极易掩盖反向与零效应证据；全量审视下获积极支持资金跌破六成，全面暴露实证供给赤字。[[Argument_Ginsberg_2024_EducPolicy|(Ginsberg et al., 2024, pp. 175–177)]]
 
-> [!tension] 单一或两项优良研究定性有效 vs 系统综述全量证据基底
-> - **单兵研究门槛（宽松派）** 降低证据准入门槛，包容早期干预创新；使大型学区在不改变常规人事与采购的前提下实现逾 95% 的形式合规，但易导致政策执行异化为文牍抗辩。[[Argument_Ginsberg_2024_EducPolicy\|(Ginsberg et al., 2024, pp. 174–177)]]
-> - **全量系统综述（严谨派）** 坚称仅凭一两项研究断定有效在认识论上极度危险，极易掩盖反向与零效应证据；全量审视下获积极支持资金跌破六成，全面暴露实证供给赤字。[[Argument_Ginsberg_2024_EducPolicy\|(Ginsberg et al., 2024, pp. 175–177)]]
-
-> [!critique] 外部批评
+> [!critique|notitle] 外部批评
 > - **负面效应与干预伤害评估的系统性忽视** 现有绝大多数证据门户与清算标准的评分量表仅关注干预带来的正向学业增益，极少对潜在的师生心理压力、资源挤占或次生负面后果设定淘汰性否决指标（Allen, 2018; Gough & White, 2018）。
 > - **二级汇聚数据库的多源标准交叉污染** 类似 Results First 等综合性清算库直接聚合来自不同机构的评级结果，由于底层评价口径迥异，导致同名项目在库内出现评级冲突，严重扰乱政策采购判断。
 > - **反事实强度、实施保真度与决策实用信息缺席** 现行审查标准高度严审实验内部效度，却普遍忽略对照组本身是否具备证据支持或使用强度、未区分效能试验与实效试验中的实施保真度，并遗漏成本、实施要求与用户体验；加之通过审查即近乎获得终身认证的机制，易使陈旧研究与当代测验和政策脱节，促使学区转向同伴推荐与本地试点（[[Argument_Ross_Morrison_2021_ECNUROE|Ross & Morrison, 2021, pp. 111–112, 120–122]]）。
 
-> [!warning] 适用局限
-> 高严谨度的证据标准无法独立解决教育系统的资源匮乏与接纳环境迟滞。若缺乏基层教师的研讨工时保障与[[Professional Judgment\|专业判断]]支持，机械强化外部证据标准往往会沦为教育[[Bureaucracy|官僚制]]推卸决策责任的技术护身符。
+> [!warning|limits] 适用局限
+> 高严谨度的证据标准无法独立解决教育系统的资源匮乏与接纳环境迟滞。若缺乏基层教师的研讨工时保障与[[Professional Judgment|专业判断]]支持，机械强化外部证据标准往往会沦为教育[[Bureaucracy|官僚制]]推卸决策责任的技术护身符。
 
 ---
 
-> [!matrix-table]- 国际网络证据门户支持有效性证据主张的方法学标准（Gough & White, 2018; [[Argument_Gough_2022_EvidenceOnEIPP\|Gough et al., 2022, p. 155]], Table 7.1）
+> [!empirical-divider]
+
+> [!matrix-table]- 国际网络证据门户支持有效性证据主张的方法学标准（Gough & White, 2018; [[Argument_Gough_2022_EvidenceOnEIPP|Gough et al., 2022, p. 155]], Table 7.1）
 > 国际证据门户在评估干预成效时所采纳的方法学标准呈现出显著的分化与失衡：
 >
 > | 评价依据标准 | 干预项目类门户 | 干预策略类门户 | 门户总数 | 占比 |
@@ -369,37 +384,54 @@ updated: 2026-12-07
 > | **仅依据一至两项优良研究** | 5 | 0 | 5 | 33.3% |
 > | **合计** | 5 | 10 | 15 | 100.0% |
 >
-> **图表解读** 调查显示，在 15 个国际证据门户中，仅有 40%（6 个）采用严格的系统综述作为有效性判定的依据；所有针对具体干预项目的门户（5 个）竟然全部仅凭一至两项研究即做出该项目有效的强断言，凸显出中介机构证据标准参差不齐与底线失守的严峻现实。<span class="portal-standards-table-marker" aria-hidden="true"></span>
+> **图表解读** 调查显示，在 15 个国际证据门户中，仅有 40%（6 个）采用严格的系统综述作为有效性判定的依据；所有针对具体干预项目的门户（5 个）全部仅凭一至两项研究即做出该项目有效的强断言，反映出中介机构证据标准参差不齐与底线失守的现实。<span class="portal-standards-table-marker" aria-hidden="true"></span>
 
-> [!empirical-divider]
-
-> [!ref-table]- 国际代表性证据门户评级依据与标准特征对照
+> [!ref-table]- 其他实证结果（无效应量）
 > <span class="concept-other-empirical-table-marker" aria-hidden="true"></span>
 >
-> | 研究 | 证据门户名称与主办国 | 评价对象类别 | 核心方法学标准 | 评级结果呈现方式 | 风险启示与解释边界 |
-> |---|---|---|---|---|---|
-> | Gough and White (2018) | [[Blueprints for Healthy Youth Development]]，美国 | 打包干预项目 | 仅依据一至两项优良研究（要求高质量 [[Randomised Controlled Trials\|RCT]]/[[Quasi-Experimental Designs\|QED]]） | 示范（Model）与有前景（Promising）双层评级 | 仅凭少数受控实验断言有效，忽略真实生态迁移效度衰减（p. 154） |
-> | 同上 | CrimeSolutions.gov，美国司法部 | 打包干预项目 | 仅依据一至两项优良研究（双盲打分单兵研究） | 有效（Effective）、有前景或无效应 | 作为联邦采购依据，但无法排除未发表负面研究偏倚（p. 154） |
-> | 同上 | Results First [[Educational Evidence Clearinghouses\|Clearinghouse]] Database，美国 | 跨部门打包项目 | 二级元清算；继承上游 1–2 项研究标准 | 聚合九大清算所评级并提供成本效益对照 | 直接并置各专业清算所迥异准则，引发同名项目标准冲突（pp. 154–155） |
-> | 同上 | [[EEF Teaching and Learning Toolkit]]，英国 | 通用教学策略 | 全量二阶系统综述与[[Meta-analysis\|元分析]] | 月度进展（Months' Progress）与挂锁评级（Padlocks） | 聚焦通用策略而非商业方案，有效防范商业赞助偏倚（pp. 149–151） |
-> | 同上 | What Works Centre for Wellbeing，英国 | 通用福祉策略 | 跨学科系统综述，吸纳质性与[[Mixed Methods Research\|混合方法]] | 证据分级与策略实践工具箱 | 突破单一量化因果局限，为非结构化政策议题提供标准典范（p. 154） |
-> | [[Argument_Pellegrini_2021_ECNUROE\|Pellegrini and Vivanet (2021)]] | 欧美主要教育清算机构（[[What Works Clearinghouse\|WWC]], [[Education Endowment Foundation\|EEF]], BEP） | 教育干预项目与策略 | 比较其系统综述筛选门槛与偏倚控制量表 | 各机构独立有效性分级系统 | 证实不同中介机构在证据标准设定上存在显著方法论分歧与评级不一致（pp. 120–122） |
-> | [[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald and Nevill (2021)]] | 英国 [[Education Endowment Foundation\|EEF]] | 学校随机对照试验与干预策略 | 0–5 [[EEF Padlock Security Rating\|挂锁安全评级]]（综合设计、[[Sample Size Determination\|样本量]]、流失率与威胁）；优先锚定国家统考（NPD），严禁自编测验；强制 ISRCTN [[Preregistration\|预注册]]与公开分析计划（SAP）；整合 [[TIDieR]] [[Implementation and Process Evaluation\|过程评估]]（IPE） | 额外学习月数（[[Months of Progress]]）与挂锁安全级别 | 极大降低校长决策门槛，但将多元偏倚压缩为单一分值易掩盖[[Heterogeneity\|异质性]]与统计不确定性（pp. 50–58） |
-> | [[Argument_Slavin_2019_EducPsychol\|Slavin (2019)]] | [[Evidence for ESSA]]，美国约翰斯·霍普金斯大学 | K-12 阅读与数学打包干预项目及全校模式 | 依据 ESSA 四级法定标准；强制独立标准化测验、实施周期 $\ge 12$ 周、整群 RCT 与多层线性模型校正 | 强证据（[[Top Institute for Evidence-Based Education Research\|TIER]] 1）、中等证据（Tier 2）与有前景（Tier 3）分级评定 | 严苛方法学准入过滤掉 90% 以上低质研究，为联邦资金采购提供权威透明的技术屏障（pp. 22–26） |
-> | [[Argument_Ginsberg_2024_EducPolicy\|Ginsberg et al. (2024)]] | 美国大型城市学区 [[Title I of the Elementary and Secondary Education Act\|Title I]] 联邦资金审计 | K-12 补偿教育实践（129 项检索词） | 比较 [[Every Student Succeeds Act\|ESSA]] 法定 Tier I–III 单项合格研究标准 vs 四大证据库全量证据综合评级（[[What Works Clearinghouse\|WWC]], [[Evidence for ESSA]], [[Education Endowment Foundation\|EEF]], ERIC） | 比例测算：单项合格标准下达 95%–99%，全量[[Research Synthesis\|证据综合]]下积极/多半积极支持率降至 49%–58% | 实证证实法定单项合格研究门槛导致合规流于形式，掩盖了更广泛[[Document\|文献]]中普遍存在的混合效应、零效应与学段不匹配风险（pp. 174–177） |
+> | 研究 | 样本与情境 | 研究设计 | 变量或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
+> |---|---|---|---|---|---|---|
+> | [[Argument_Slavin_2002_ER\|Slavin (2002, p. 15)]] | 1998–2002 年美国联邦综合学校改革项目（CSR）2,665 项拨款（结合 Herman, 1999 与 SEDL, 2002） | 政策拨款记录与证据评级交叉统计 | 按美国研究院四级证据评级划分的拨款占比 | 强证据模型占 20.8%，有前景或边缘效果占 16.0%，混合、微弱、无效果、未研究或自创模型占 63.2% | — | 反映早期联邦证据标准在州级自由裁量下的落地断层，未衡量具体模型学业增益 |
+> | [[Argument_Gough_2022_EvidenceOnEIPP\|Gough et al. (2022, p. 155)]] | 国际 15 个网络证据门户（5 个项目类、10 个策略类；Gough & White, 2018） | 跨门户方法学标准内容普查 | 各类门户采纳系统综述或 1–2 项单兵研究的比例 | 40.0%（6/15）采用系统综述；33.3%（5/15）且占项目类门户的 100%（5/5）仅依据 1–2 项研究 | — | 横断面门户样本调查，揭示项目类门户普遍存在低标准定性有效风险 |
+> | [[Argument_Slavin_2019_EducPsychol\|Slavin (2019, pp. 22–26)]] | [[Evidence for ESSA]] 平台 K–12 阅读与数学干预研究库 | 依据 ESSA 法定四级标准与五大硬约束的系统筛查 | 符合 Tier 1–3 标准的原始研究筛选通过率 | 严苛方法学准入过滤掉 90% 以上低质研究 | — | 仅限 K–12 阅读与数学项目库，反映严格门槛对自编测验与短期研究的淘汰力度 |
+> | [[Argument_Ginsberg_2024_EducPolicy\|Ginsberg et al. (2024, pp. 174–177)]] | 美国特大型城市学区三年 2.88 亿美元 [[Title I of the Elementary and Secondary Education Act\|Title I]] 联邦资金（129 项检索词） | 联邦资金逐笔审计与跨四大证据库综合比对 | ESSA 法定单项合格标准 vs 全量证据综合积极支持率 | 法定单项标准合规率达 95%–99%；全量证据综合积极或多半积极支持率骤降至 49%–58% | — | 单一特大型学区案例，揭示法定单项门槛与全量证据综合评价之间的断崖落差 |
 
 ---
 
-> [!evidence-grid-a] 相关研究索引
-> - [[Argument_Ginsberg_2024_EducPolicy\|Ginsberg et al. (2024)]] — 首项对大型城市学区 2.88 亿美元联邦教育资金开展循证审计的实证研究，量化证实法定单项合格研究门槛（95%–99%）与全量[[Research Synthesis|证据综合]]标准（49%–58%）之间的巨大落差。
-> - [[Argument_Gough_2022_EvidenceOnEIPP\|Gough et al. (2022)]] — 提出[[Educational Brokerage Agency\|知识中介机构]]证据标准的六大运作维度与四大病理根源，系统论证方法学严谨性与情境适切性的双维权衡。
-> - [[Argument_Burns_Schuller_2022_BrokerageAgencies\|Burns and Schuller (2022)]] — 考证全球教育中介机构在因果金标准派与多[[Meta-meta-analysis\|元综合]]派之间的方法学阵营分化，指出[[Cumulative Knowledge Base\|累积性知识库]]建构的制度阻碍。
-> - [[Argument_Bangs_2022_PerspectivesOnResearch\|Bangs et al. (2022)]] — [[Mark Schneider]] 系统论述美国 [[Institute of Education Sciences\|IES]] 推行的 SEER 九大循证卓越标准，推动证据评价从孤立的因果[[Internal Validity\|内部效度]]走向构件解构、成本分析、通用测量与社会公平。
-> - [[Argument_Pellegrini_2021_ECNUROE\|Pellegrini and Vivanet (2021)]] — 实证评估欧美主流[[Educational Evidence Clearinghouses\|证据清算中心]]在评级标准与[[Systematic Review\|系统综述]]方法学上的[[Heterogeneity\|异质性]]，揭示标准不一致对决策互信的负面影响。
-> - Gough and White (2018) — 对国际 15 个网络证据门户开展跨案例实证调研，确立评估中介功效主张方法学标准的经验基底。
-> - Johnson et al. (2015) — 创立 [[EMMIE Framework\|EMMIE]] 综合评估框架，推动证据标准从单一效果测度向涵盖机制、情境与实施的多维架构拓展。
-> - [[Argument_Slavin_2019_EducPsychol\|Slavin (2019)]] — 系统总结全美循证改革三十年经验，阐述《[[Every Student Succeeds Act\|每个学生成功法]]案》（ESSA 2015）四级法定证据标准的制度演进，提出防范[[Effect Size\|效应量]]虚高的五大方法学硬约束与 [[Evidence for ESSA]] 评价规程。
-> - [[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald and Nevill (2021)]] — 系统解构英国 [[Education Endowment Foundation\|EEF]] 前八年大规模学校 [[Randomised Controlled Trials\|RCT]] 的证据标准演进；深度剖析[[EEF Padlock Security Rating\|挂锁安全评级]]的沟通边界与统计不确定性争议，确立禁止自编测验、优先锚定国家统考（NPD）以及强制整合[[Implementation and Process Evaluation\|实施与过程评估]]（IPE）的循证标准体系。
-> - [[Argument_Eisenhart_Towne_2003_ER|Eisenhart and Towne (2003)]] — 系统辨析华盛顿成文法与国家清算平台证据标准的功能分野，深入考证卡斯尔草案、[[Education Sciences Reform Act 2002|ESRA 2002]] 与 [[What Works Clearinghouse|WWC]] 早期实施方案中的方法学博弈，揭示学术界公共质证如何推动证据标准从狭隘预设清单迈向“方法契合[[Research Question|研究问题]]”与吸纳准实验、过程[[Variable|变量]]的动态机制。
-> - [[Argument_Berliner_2002_ER|Berliner (2002)]] — 批评 NCLB 把随机实验等同于科学证据标准，以情境力量、普遍交互与短半衰期论证教育科学独特性，主张以多元方法与学者公开辩论替代单一标准。
-> - [[Argument_Ross_Morrison_2021_ECNUROE|Ross and Morrison (2021)]] — 剖析 ESSA 与 WWC 证据标准在反事实强度、实施保真度、时效性与决策实用信息上的盲点，提出五项审查改革建议。
+> [!entry-map] 条目关联
+>
+> | 条目 | 类型 | 关系 |
+> |:-----|:-----|:-----|
+> | [[Scientifically Based Research]] | 概念 | 美国联邦早期立法中与证据标准紧密相关的法定术语，因定义宽泛推动了后续分级标准的细化（[[Argument_Slavin_2002_ER\|Slavin, 2002]]）。 |
+> | [[Educational Brokerage Agency]] | 概念 | 制定、执行并传播证据标准的核心组织载体（[[Argument_Gough_2022_EvidenceOnEIPP\|Gough et al., 2022]]）。 |
+> | [[Educational Evidence Clearinghouses]] | 概念 | 依据证据标准对干预研究进行筛选、质评与公开评级的专门机构平台。 |
+> | [[Evaluator Independence]] | 概念 | 高公信力证据标准用以切断开发者自评偏倚的关键制度约束（[[Argument_Slavin_2019_EducPsychol\|Slavin, 2019]]）。 |
+> | [[Developer-Made Measures]] | 概念 | 证据标准重点禁用的测量偏倚源头，易导致效应量人为虚高 50% 至 100%（[[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald & Nevill, 2021]]）。 |
+> | [[Implementation Fidelity]] | 概念 | 新一代多维证据标准除因果效应外重点纳入的实施过程评价维度。 |
+> | [[Randomised Controlled Trials]] | 方法 | 传统因果证据标准体系中居于最高等级的实验设计方法。 |
+> | [[Systematic Review]] | 方法 | 支撑全量证据体综合评价、克服单兵研究偏倚的核心综合方法。 |
+> | [[Implementation and Process Evaluation]] | 方法 | 与因果试验配套以区分实施失败与理论无效的过程评估方法（[[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald & Nevill, 2021]]）。 |
+> | [[EEF Padlock Security Rating]] | 工具 | 英国教育捐赠基金会面向中小学校长推出的 0–5 把挂锁单维度证据评级工具。 |
+> | [[EMMIE Framework]] | 工具 | 将效应、机制、调节变量、实施与经济学整合为五维评价的证据标准框架。 |
+> | [[Robert Slavin]] | 人物 | 推动联邦标准从“基于科学研究”迈向“经严格评估”及 ESSA 四级分级的核心倡导者。 |
+> | [[Mark Schneider]] | 人物 | 领导美国教育科学院推行 SEER 九大循证卓越标准的代表人物。 |
+> | [[Stephen Gorard]] | 人物 | 主张去中心化单项研究、以可信度筛子替代机械统计阈值的英国方法学家。 |
+> | [[Every Student Succeeds Act]] | 事实 | 2015 年首次在联邦法律中确立四级法定证据标准并与 Title I 资金挂钩的美国法案。 |
+> | [[What Works Clearinghouse]] | 事实 | 美国教育科学院下设的联邦官方教育证据审查与评级中心。 |
+> | [[Education Endowment Foundation]] | 事实 | 英国推行挂锁评级、预注册与独立第三方评估的旗舰循证机构。 |
+
+---
+
+> [!evidence-grid-a|notitle] 相关研究索引
+> - [[Argument_Slavin_2002_ER|Slavin (2002)]] — 以 CSR 拨款仅 20.8% 流向强证据模型为据，论证立法标准应从“基于科学研究”转向“经严格评估”并常设独立共识审查委员会（pp. 15, 18–19）。
+> - [[Argument_Berliner_2002_ER|Berliner (2002)]] — 批评 NCLB 将随机实验等同于科学证据标准，以情境、交互与短半衰期主张多元方法与学者公开辩论。
+> - [[Argument_Eisenhart_Towne_2003_ER|Eisenhart and Towne (2003)]] — 考证 ESRA 2002 与 WWC 早期博弈，揭示学界评议如何推动标准迈向方法契合问题并纳入准实验与过程变量（pp. 33–36）。
+> - [[Argument_Slavin_2019_EducPsychol|Slavin (2019)]] — 阐述 ESSA 四级法定证据标准的演进，提出独立测验、$\ge 12$ 周周期与第三方评估等五大硬约束及 Evidence for ESSA 规程（pp. 22–26）。
+> - [[Argument_Gorard_2020_ROE|Gorard et al. (2020)]] — 批判奖赏单项研究影响力的异化，提出研究可信度筛子，反对机械统计功效与流失率阈值（pp. 572–578）。
+> - [[Argument_Edovald_Nevill_2021_ECNUROE|Edovald and Nevill (2021)]] — 剖析 EEF 挂锁评级的沟通边界，确立禁止自编测验、锚定国家统考（NPD）、方案预注册及强制过程评估（IPE）的标准体系（pp. 50–58）。
+> - [[Argument_Pellegrini_2021_ECNUROE|Pellegrini and Vivanet (2021)]] — 比较欧美主要教育清算中心在评级门槛与系统综述方法上的异质性，揭示标准分歧对决策互信的削弱（pp. 120–122）。
+> - [[Argument_Ross_Morrison_2021_ECNUROE|Ross and Morrison (2021)]] — 剖析 ESSA 与 WWC 标准在反事实强度、实施保真度、时效性与实用信息上的盲点，提出五项审查改革建议（pp. 111–122）。
+> - [[Argument_Gough_2022_EvidenceOnEIPP|Gough et al. (2022)]] — 提出中介机构证据标准的六大维度与四大病理根源，结合 15 个门户调查与 EMMIE 框架论证严谨性与适切性的权衡（pp. 150–156）。
+> - [[Argument_Burns_Schuller_2022_BrokerageAgencies|Burns and Schuller (2022)]] — 考证全球教育中介机构在因果金标准派与多元综合派之间的分化，分析累积性知识库建构的制度障碍。
+> - [[Argument_Bangs_2022_PerspectivesOnResearch|Bangs et al. (2022)]] — Mark Schneider 论述 IES 推行的 SEER 九大卓越标准，将证据评价拓展至构件解构、成本核算、通用测量与教育公平（pp. 206–209）。
+> - [[Argument_Ginsberg_2024_EducPolicy|Ginsberg et al. (2024)]] — 审计大型城市学区 2.88 亿美元 Title I 资金，量化证实法定单项门槛（95%–99%）与全量综合标准（49%–58%）的巨大落差（pp. 174–178）。

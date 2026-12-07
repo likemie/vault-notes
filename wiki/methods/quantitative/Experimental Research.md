@@ -97,7 +97,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-30
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 ---
@@ -173,6 +173,7 @@ updated: 2026-12-06
 > - **伦理审查与操作边界约束** 现代[[Institutional Review Board|机构审查委员会]]（IRB）对涉及人类受试者的实验设置了严格的伦理门槛，高强度的情境施压或情绪操纵受到严厉限制。
 > - **需求特征与[[Hawthorne Effect|霍桑效应]]** 受试者在感知到自己被观察与测试时，往往主动猜测实验意图并改变自然行为反应，从而污染真实[[Causality|因果推断]]。
 > - **复杂教育系统中的[[Variable|变量]]分离困境与因果交互掩盖** 真实课堂具有高度[[Open-Mindedness|开放性]]与情境嵌套性，有别于医学临床实验中可严格隔离药物 A 与药物 B 的封闭受控环境。教育干预中的核心变量（如[[Class Size|班级规模]]、教学技术、教师专业发展）具有极强的[[Interaction Effect|交互效应]]；孤立操纵单一变量的实验室思维极易在生态情境中失效，而对底层实验研究缺乏质控的粗糙[[Meta-analysis|元分析]]更会诱发严重的“垃圾进，垃圾出”（Garbage in, garbage out）政策误导。[[Argument_Snook_2009_NZJES|(Snook et al., 2009, pp. 97, 102–103)]]
+> - **实验证据向学区采购转化的结构性落差** 正式[[Educational Evidence Clearinghouses|教育证据清算中心]]虽以严格实验为筛选门槛，但周均使用数小时的补充性教育技术产品在常规样本规模下极难显现统计显著的成就增益；对 141 项大型教育 RCT 的汇总显示，学业成就平均[[Effect Size|效应量]]仅为 $0.06$ 个标准差且仅 23% 显著大于零（Lortie-Forgues & Inglis, 2019）。同时，仅报告内部效度与显著性的实验综述往往遗漏实施要求、成本、对照组强度与用户体验，促使学区决策者转向同伴推荐与本地试点。[[Argument_Ross_Morrison_2021_ECNUROE|(Ross & Morrison, 2021, pp. 110–113, 120–122)]]
 
 ---
 
@@ -196,5 +197,6 @@ updated: 2026-12-06
 > - [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch12|Karp & Zamiska (2025, Ch. 12, pp. 130–136)]] — 深入反思 1950 年代[[Asch Conformity Experiment|阿施从众实验]]与 1960 年代[[Stanley Milgram|米尔格拉姆]]权威服从实验如何运用严密控制与实验欺骗揭示从众本能与[[Banality of Evil|平庸之恶]]。
 > - [[Argument_Creswell_2022_SAGE|Creswell & Creswell (2022, 第 8 章)]] — 系统阐述实验研究的[[Variable|变量]]操纵、[[Random Assignment|随机分配]]、[[Factorial Design|因子设计]]模型、效度威胁与统计分析指南。
 > - [[Argument_Snook_2009_NZJES|Snook et al. (2009, pp. 99–104)]] — 结合田纳西 STAR 项目与 Smith and Glass (1980) 经典对照实验[[Meta-analysis|元分析]]，系统审查量化实验研究在教育政策转化中的[[Epistemology|认识论]]边界，揭示变量[[Interaction Effect|交互效应]]与底层实验质控对因果推论的决定性制约。
+> - [[Argument_Ross_Morrison_2021_ECNUROE|Ross and Morrison (2021, pp. 110–113, 120–122)]] — 剖析严格实验证据难以转化为学区采购实践的原因，指出补充性教育技术的检出力困境、大型教育 RCT 微弱平均效应及实施成本信息缺口。
 
 

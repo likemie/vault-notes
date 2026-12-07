@@ -72,7 +72,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-22
-updated: 2026-11-14
+updated: 2026-12-07
 ---
 
 ---
@@ -192,8 +192,6 @@ updated: 2026-11-14
 
 ---
 
----
-
 > [!metax-divider]
 
 > [!metax] [动机 · Motivation](https://www.visiblelearningmetax.com/influences/view/motivation)
@@ -267,19 +265,20 @@ updated: 2026-11-14
 
 ---
 
-> [!evidence-grid-a] 相关研究索引
+> [!entry-map] 条目关联
+>
+> | 条目 | 类型 | 关系 |
+> |:-----|:-----|:-----|
+> | [[Academic Achievement]] | 概念 | 学习动机是预测学业成就的关键非认知变量，元分析综合效应量达 $d = 0.46$。 |
+> | [[Self-Efficacy]] | 概念 | 个体对自身学业成功概率的信心评估，构成维持动机投入的关键输入因素。 |
+> | [[Affective Outcomes]] | 概念 | 学习动机与学术兴趣、[[Academic Emotions\|学业情绪]]共同构成教育产出中的非认知情感维度。 |
+> | [[Self-Determination Theory]] | 理论 | 阐明自主感、胜任感与归属感三大心理需求如何支持外部要求向内在动机的转化。 |
+
+---
+
+> [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Li_2012_Cambridge|Li (2012)]] — 跨文化对比中美学习信念，确立东亚道德自我完善的诚心驱动模式，重构内在与外在动机的二元认知框架（pp. 120–142）。
 > - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16|Cohen et al. (2011)]] — 结合因子[[Design-Based Research|设计实验]]阐述学习动机与教学资源交互作用的条件性规律（pp. 323–324）。
 > - [[Argument_Lekhal_2015_Paideia|Lekhal et al. (2015)]] — 基于挪威 4128 名初中生样本，实证检验学习动机在人口学背景与学业成就间的中介传导效应。
 > - [[Argument_Chen_Cheung_2025_ERR|Chen and Cheung (2025)]] — 探讨人工智能支持下的数字化界面如何依托自我决定理论满足学生心理需求并维持学业动机。
 > - [[Argument_Xie_Li_Huang_2021_GEO|谢爱磊等 (2021)]] — 揭示高利害跨国测评与应试竞争对青少年学习动机与学术自信心的隐性损耗。
-
----
-
-> [!entry-map] 相关概念与理论关系总览
-> | 概念/理论 | 维度/关系类型 | 核心关联说明 |
-> |---|---|---|
-> | [[Self-Determination Theory\|自我决定理论]] | 理论基础 | 阐明自主感、胜任感与归属感三大心理需求如何支持外部要求向内在动机的转化。 |
-> | [[Academic Achievement\|学业成就]] | 效应结果 | 学习动机是预测学业成就的关键非认知变量，元分析综合效应量达 $d = 0.46$。 |
-> | [[Self-Efficacy\|学业自我效能感]] | 认知信念 | 个体对自身学业成功概率的信心评估，构成维持动机投入的关键输入因素。 |
-> | [[Affective Outcomes\|情感动机状态]] | 宏观归属 | 学习动机与学术兴趣、[[Academic Emotions\|学业情绪]]共同构成教育产出中的非认知情感维度。 |

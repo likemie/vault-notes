@@ -9,6 +9,12 @@ summary: "德国将教师职前培养划分为大学理论学习（第一阶段�
 type: fact
 subtype: policy
 region: germany
+fact_region: "germany"
+fact_kind: "policy"
+fact_related_count: 7
+fact_related_level: 0
+fact_related_stars: "☆"
+fact_related_color: "#dbeafe"
 issuing_organization: ""
 tags:
   - region/germany
@@ -62,7 +68,7 @@ updated: 2026-12-07
 ---
 
 > [!finding-cards] 效果与评价
-> - **大学培养模块的必修与选修分化** 针对大学师资培养教育科学部分的实证分析显示，一般教学论与教学主题普遍作为必修核心存在，而教育学与心理学分支议题往往处于选修位置（Terhart, Lohmann, & Seidel, 2010; Schulze-Stocker, 2016）。[[Argument_Terhart_2018_AllgemeineDidaktik|(Terhart, 2018, p. 86)]]
+> - **大学培养模块的必修与选修分化** 针对大学师资培养教育科学部分的实证分析显示，一般教学论与教学主题普遍作为必修核心存在，而教育学与心理学分支议题往往处于选修位置（Terhart et al., 2010; Schulze-Stocker, 2016）。[[Argument_Terhart_2018_AllgemeineDidaktik|(Terhart, 2018, p. 86)]]
 > - **学科间关系协调的制度难点** 随着各门[[Subject Didactics|学科教学论]]日益专业化并结合学习心理学，在教师教育中理顺学科科学、学科教学论与教育科学三者的衔接成为基础性挑战（Terhart, 2013a）。[[Argument_Terhart_2018_AllgemeineDidaktik|(Terhart, 2018, p. 89)]]
 > - **理论与实践的阶段张力** 学术研究产出的知识向一线教师日常行动层面转化仍存在明显难度，各教学论范式均面临如何跨越两阶段体制实现长效实践转化的共同困境。[[Argument_Terhart_2018_AllgemeineDidaktik|(Terhart, 2018, pp. 85–86)]]
 

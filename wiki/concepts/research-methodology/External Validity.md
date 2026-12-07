@@ -111,7 +111,7 @@ updated: 2026-12-07
 ---
 
 > [!feature] 核心要素
-> - **人群推广性（Population Generalizability）** 研究结论能否从特定实验或调查样本推广到更广泛的目标总体，取决于抽样代表性与[[Attrition|样本流失]]控制（[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch10|Cohen et al., 2011, p. 169]]）。
+> - **人群推广性（Population Generalizability）** 研究结论能否从特定实验或调查样本推广到更广泛的目标总体，取决于抽样代表性与[[Attrition|样本流失]]控制（[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch10|Cohen et al., 2011, p. 169]]）。在将自愿实施项目的学校或教师与非自愿对照组匹配的准实验研究中，即使控制了前测与人口学特征，其外部效度仍仅适用于自愿参与的学校或教师（[[Argument_Slavin_2002_ER|Slavin, 2002, p. 17]]）。
 > - **情境与生态推广性（Ecological Generalizability）** 在特定人工环境或封闭实验室获得的成效能否在常态机构运作中复现，受制于真实场景的组织惯性与基线竞争（[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch10|Cohen et al., 2011, p. 170]]）。
 > - **时间推广性（Temporal Generalizability）** 特定历史时期确立的因果效应在未来是否依然成立，面临[[Counterfactual|反事实]]环境动态演变的侵蚀（[[Argument_Higgins_2016_ROE|Higgins, 2016, p. 44]]）。
 > - **构念与测验推广性（Outcome Generalizability）** 干预在特定紧密贴合测验上呈现的效应能否推广至独立标准化测验与国家关键考试，防范过度拟合（[[Argument_Edovald_Nevill_2021_ECNUROE|(Edovald & Nevill, 2021, p. 54)]]）。
@@ -226,4 +226,5 @@ updated: 2026-12-07
 > - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch10|Cohen et al. (2011)]] — 系统解构量化外部效度与质性可迁移性的概念分野，阐明内部效度与外部效度的非对称逻辑与威胁矩阵（Ch. 10）。
 > - [[Argument_Creswell_2022_SAGE|Creswell and Creswell (2022)]] — 详细阐释实验研究中的三类外部效度威胁（选择、情境与历史交互）及防范措施（Ch. 8）。
 > - [[Argument_Ginsberg_2024_EducPolicy|Ginsberg et al. (2024)]] — 揭示循证政策落地中证据情境迁移衰减与跨学段降维推断对外部推广效度的体制性破坏（pp. 177–178）。
+> - [[Argument_Slavin_2002_ER|Slavin (2002)]] — 指出将自愿实施项目的学校或教师与非自愿对照组匹配的严格实验，即便控制前测与人口特征，其外部效度仍仅适用于自愿参与的学校或教师（p. 17）。
 > - [[Argument_Cowen_2015_CHESS|Cowen et al. (2015)]] — 依托三阶段因果外推与支持因素框架，阐明随机对照试验均值外推至新学校须结合因果机制与本地生源分布（pp. 5–6, 12–13）。

@@ -145,6 +145,9 @@ updated: 2026-12-07
 > [!concept-proposition] 命题三｜评估研究必须通过[[Counterfactual|反事实]]因果设计抵御政策诱导下的伪科学泛滥
 > **方法学标准与[[Causality|因果推断]]防线维度** 探讨在大规模政策评估实践中，严谨的反事实因果推断框架如何保障证据质量与学术公信力。
 
+> [!claim] [[Robert Slavin|Slavin, R. E.]]
+> **项目评估的经费螺旋与选择偏差设计分工** 罗伯特·斯莱文（Robert E. Slavin）指出，教育研究之所以长期缺乏政策资助，源于学界偏重短时理论实验而极少对整学年可复制项目开展严格评估研究，导致政策制定者看不到研究相关性并陷入经费下滑的下降螺旋。在评估设计上，选择偏差发生在学生层面（如课后辅导、暑期学校或资优分班）时几乎必须采用随机分配；发生在学校或教师层面时，控制全校前测与人口特征后的严格匹配实验存在中等偏差，外部效度限于志愿学校，而事后对照与单组前后测极少满足零假设检验底线。约翰斯·霍普金斯大学的四项实践表明，借助免费供给与延迟处理对照组设计，随机项目评估在教育领域普遍可行。[[Argument_Slavin_2002_ER|(Slavin, 2002, pp. 16–18)]]
+
 > [!claim] [[Argument_Berk_2011_EvalRev|Berk (2011)]]
 > **团队化严谨评估与因果推断标准** 理查德·伯克指出，公共政策领域充斥着缺乏有效反事实对照的经验断言，极易被利益主体包装为政策证据。评估研究必须依赖坚实的统计建模与规范设计（如真实[[Random Assignment|随机化]]或断点设计），厘清混淆[[Variable|变量]]与选择偏差。由于现代政策干预的复杂性，高水平的评估研究最好由具备扎实统计专业能力的多元团队协同开展，以此抵御缺乏因果证据力度的虚假结论，确保评估结论经得起方法学审查。[[Argument_Berk_2011_EvalRev|(Berk, 2011, pp. 72–77, 155)]]
 
@@ -155,7 +158,7 @@ updated: 2026-12-07
 > |---|---|---|---|
 > | **知识生产重塑** | 分类资助体制促使教育研究议程从学术求知转向政策需求与合同竞标 | 科研资助体制分析、学术职业社会学 | Burgess (1993)；[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch03\|Cohen et al. (2011)]] |
 > | **政治利用筛选** | 评估结论的采纳受制于执政议程契合度，技术严谨性不自动转化为政策采纳 | 公共政策分析、[[Evidence-Based Policy-Making\|循证决策]]批判 | MacDonald (1987)；James (1993)；[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch03\|Cohen et al. (2011)]] |
-> | **因果推断防线** | 评估必须依赖反事实设计与团队化统计规范，严格防范伪科学断言 | 实验评估设计、因果推断方法论 | [[Argument_Berk_2011_EvalRev\|Berk (2011)]]；[[Argument_Gorard_2020_ROE\|Gorard et al. (2020)]] |
+> | **因果推断防线** | 评估必须依赖反事实设计与团队化统计规范，按选择偏差层级区分随机与匹配设计，严格防范伪科学断言 | 实验评估设计、因果推断方法论 | [[Argument_Slavin_2002_ER\|Slavin (2002)]]；[[Argument_Berk_2011_EvalRev\|Berk (2011)]]；[[Argument_Gorard_2020_ROE\|Gorard et al. (2020)]] |
 
 ---
 
@@ -192,14 +195,6 @@ updated: 2026-12-07
 
 ---
 
-> [!entry-map] [[Concept Mapping|概念图]]谱
-> - 上位概念：[[Scientific Method|科学方法]] · [[Epistemic Governance|认知治理]]
-> - 核心维度：[[Counterfactual|反事实]]因果设计 · 政策效用 · 合同制资助
-> - 对立/辨析概念：[[Curiosity-Driven Research|好奇心驱动研究]] · [[Pure Evaluation|纯粹评价]] · [[School Inspection|学校督导]]
-> - 实践载体与效应：[[Randomised Controlled Trials|随机对照试验]] · [[Evidence-Based Policy-Making|循证政策制定]] · 基于政策的证据炮制
-
----
-
 > [!empirical-divider]
 
 > [!ref-table]- 其他实证结果（无[[Effect Size|效应量]]）
@@ -213,10 +208,26 @@ updated: 2026-12-07
 
 ---
 
-> [!evidence-grid-a] 相关研究索引
+> [!entry-map] 条目关联
+>
+> | 条目 | 类型 | 关系 |
+> |:-----|:-----|:-----|
+> | [[Scientific Method]] | 概念 | 评估研究共享社会科学的方法论工具与实证检验规范。 |
+> | [[Epistemic Governance]] | 概念 | 评估研究是国家与资助方借以实施知识治理与政策合法化的重要工具。 |
+> | [[Counterfactual]] | 概念 | 现代因果评估研究用来剥离政策净效应的核心反事实对照逻辑。 |
+> | [[Curiosity-Driven Research]] | 概念 | 与评估研究相对的基础理论取向，由研究者自主设定议程而非委托方给定问题。 |
+> | [[Pure Evaluation]] | 概念 | 侧重直接价值裁决的评价活动，区别于依托实证研究设计的评估研究。 |
+> | [[School Inspection]] | 概念 | 偏重行政合规核查的常规学校督导，区别于因果导向的评估研究。 |
+> | [[Evidence-Based Policy-Making]] | 概念 | 评估研究产出的实证因果证据构成循证政策制定的直接依据。 |
+> | [[Randomised Controlled Trials]] | 方法 | 评估研究在排除选择偏差、确立可复制项目净效应时的首选实验设计。[[Argument_Slavin_2002_ER\|(Slavin, 2002, pp. 17–18)]] |
+
+---
+
+> [!evidence-grid-a|notitle] 相关研究索引
+> - [[Argument_Slavin_2002_ER|Slavin (2002)]] — 剖析可复制项目评估稀缺导致的经费下降螺旋，按选择偏差层级界定随机与匹配评估分工，并以四项案例展示延迟处理对照的可行性。
+> - [[Argument_Berliner_2002_ER|Berliner (2002)]] — 引述 Follow-Through 评估研究（House et al., 1978）中十余种早期儿童教学模式的项目内站点方差大于项目间方差的发现，论证地方情境对大规模教育项目评估结论可推广性的制约。
 > - [[Argument_Cohen_Manion_Morrison_2011_Routledge|Cohen et al. (2011)]] — 系统剖析研究与评估的政治学（[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch03|Ch. 3.1]]），论证分类资助如何驱动评估研究扩张并塑造知识生产议程；并探讨教育研究从纯基础理论向应用与评估研究的历史转向及其方法论预设（[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01|Ch. 1]]）。
 > - [[Argument_Berk_2011_EvalRev|Berk (2011)]] — 结合数十年编审实践，阐发评估研究中因果推断防线的重要性，提出团队化专业评估以抵御政策伪科学。
 > - [[Argument_Gorard_2020_ROE|Gorard et al. (2020)]] — 大规模系统审查基础教育干预评估研究，揭示仅一成研究达到反事实因果标准的严峻现实。
 > - [[Argument_Edovald_Nevill_2021_ECNUROE|Edovald and Nevill (2021)]] — 追踪英格兰 EEF 评估研究体系的发展历程，实证展现专业证据中介在大规模 [[Randomised Controlled Trials|RCT]] 评估中的制度运作。
 > - [[Argument_Volmari_2025_CE|Volmari et al. (2025)]] — 比较北欧三国教育改革循证实践，实证揭示国家评估机构（如丹麦 [[Danish Evaluation Institute|EVA]]）受托评估报告在政策合法化中的主导地位与同行评议学术研究的边缘化。
-> - [[Argument_Berliner_2002_ER|Berliner (2002)]] — 引述 Follow-Through 评估研究（House et al., 1978）中十余种早期儿童教学模式的项目内站点方差大于项目间方差的发现，论证地方情境对大规模教育项目评估结论可推广性的制约。

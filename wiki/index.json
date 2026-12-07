@@ -46162,6 +46162,18 @@
     "subtype": "policy"
   },
   {
+    "title": "Two-Phase Teacher Education in Germany",
+    "type": "fact",
+    "path": "wiki/facts/germany/Two-Phase Teacher Education in Germany.md",
+    "aliases": [
+      "Zweiphasige Lehrerbildung",
+      "德国两阶段师资培养体制",
+      "德国师资培养两阶段体制",
+      "Vorbereitungsdienst"
+    ],
+    "subtype": "policy"
+  },
+  {
     "title": "Vocational Training Act of 2005",
     "type": "fact",
     "path": "wiki/facts/germany/Vocational Training Act of 2005.md",

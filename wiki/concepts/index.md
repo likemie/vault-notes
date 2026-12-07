@@ -1416,7 +1416,7 @@ Total entries: **2279**
 > - [[Mind Efficacy and Virtue Efficacy]] — Li (2012) 识别的两种文化特有的学习因果归因模式，西方父母将学习成果归因于心智能力，东亚父母归因于学习美德与努力，反映两种文化对学习本质的根本不同理解
 > - [[Mind-Oriented Learning Process]] — Li (2012) 识别的西方文化学习过程模型，以心智发展为焦点，包含主动参与，探索与探究，思考与批判性思维，自我表达与沟通四个支柱
 > - [[Mindfulness Interventions in Schools]] — Visible Learning MetaX 因素冥想干预、正念、正念干预的条目，归属学生学习策略 › 学生导向干预；目前只收录 MetaX 元分析汇总数据，概念界定待补充。
-> - [[Mnemonic Strategies]] — Visible Learning MetaX 因素记忆术的条目，归属学生学习策略 › 学习策略；目前只收录 MetaX 元分析汇总数据，概念界定待补充。
+> - [[Mnemonic Strategies]] — 通过口诀、关键词联想等编码技巧帮助学习者记忆事实与规则的教学与学习策略，在短时实验中已确立显著记忆效果，但零星使用尚不足以构成整学年的系统学校改革。
 > - [[Modality Effect]] — Visible Learning MetaX 因素通道效应的条目，归属学生学习策略 › 学习策略；目前只收录 MetaX 元分析汇总数据，概念界定待补充。
 > - [[Motivation and Work Effort]] — 学生在校学习中的成功动机和努力投入水平，用于描述其对学习任务的投入程度、坚持性和成就导向。
 > - [[Myelination]] — 在轴突周围形成髓鞘的过程，用于提高神经信号传输速度并支持神经系统的成熟与高效运作。
