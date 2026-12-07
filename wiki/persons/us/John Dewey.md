@@ -109,7 +109,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-26
-updated: 2026-11-25
+updated: 2026-12-07
 ---
 
 ---
@@ -238,6 +238,7 @@ updated: 2026-11-25
 > - **抗击官僚威权与倡导主动探究** 1970 年代丹麦教育学界引入“学习（læring）”概念以打破传统自上而下的国家威权注入式教学（indlæring）；学者重读杜威与克拉夫基，倡导以问题导向、跨学科小组合作与个性化探究为特征的“改革教育学”（Reform Pädagogik），在国家资助实验校中开展广泛的民主探究实践。[[Argument_Larsen_2019_EducSci|(Larsen, 2019, p. 8)]]
 
 > [!evidence-grid-a] 相关研究索引
+> - [[Argument_Biesta_2010_SPE|Biesta (2010)]] — 援引杜威《确定性的寻求》与海森堡测不准关系，以[[Transactional Epistemology|交互认识论]]批判循证实践隐含的旁观者知识观，论证实验知识只能为当下提供工作假设（pp. 493–495, 499）。
 > - [[Argument_Darwish_2009_Queens|Darwish (2009)]] — 结合[[Paulo Freire|弗莱雷]][[Critical Pedagogy|批判教育学]]，将杜威的探究、对话与生长重构为三环节主动学习模型，并审查 IB [[Theory of Knowledge|TOK]] 课程。
 > - [[Argument_Zhou_2024_CE|Zhou and Westberg (2024)]] — 运用 Cowen 3T 框架拆解杜威思想在民国中国1919–1928年的转移、转译与转化机制。
 > - [[Argument_Schulte_2009_EncuentrosEducacion|Schulte (2009)]] — 分析杜威思想在建国后中国教育话语中的三重变形与政治重构。
@@ -296,6 +297,7 @@ updated: 2026-11-25
 > | [[Progressive Education]] | 概念 | 创立芝加哥实验学校，倡导活动课程与以儿童为中心的学习。 |
 > | [[Scientific Attitude]] | 概念 | 思想在华转化阶段被重构为注重客观事实与调查实验的科学态度。 |
 > | [[Engineering Mindset]] | 概念 | 实用主义精神（《实用主义美国》）作为现代工程思维与狐狸型经验[[Epistemology\|认识论]]的哲学前驱。 |
+> | [[Transactional Epistemology]] | 理论 | 创立交互认识论，将实验知识界定为过去行动与后果的关系记录，提供工作假设，有别于行动指令。 |
 > | [[Transfer Translation Transformation]] | 理论 | 作为分析杜威思想在华与跨国传播中拆解与重构的核心理论框架。 |
 > | [[New Education Movement]] | 政策 | 1919–1921年访华讲演直接推动民国新教育运动与1922年新学制改革。 |
 > | 芝加哥大学实验学校 | 组织 | 核心机构与项目 |

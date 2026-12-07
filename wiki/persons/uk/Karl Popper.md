@@ -82,14 +82,14 @@ related_instruments: []
 confidence: high
 status: completed
 created: 2026-06-13
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---
 
 > [!person-profile] 人物档案
 > - **身份位置** 奥地利裔英国哲学家、科学哲学家与社会哲学家，伦敦政治经济学院（LSE）逻辑与[[Scientific Method|科学方法]]正教授，20 世纪最具影响力的科学哲学家之一。
-> - **核心角色** 逻辑[[Positivism|实证主义]]经验证实原则与归纳主义的[[Subversives|颠覆者]]，批判理性主义（Critical Rationalism）奠基人；以[[Falsification|可证伪性]]确立科学划界标准，提出[[Critical Dualism|批判二元论]]与情境分析逻辑，重塑了[[Postpositivism|后实证主义]]与教育政策分析的[[Epistemology|认识论]]基石。
+> - **核心角色** 逻辑[[Positivism|实证主义]]经验证实原则与归纳主义的[[Subversives|颠覆者]]，批判理性主义（Critical Rationalism）创始人；以[[Falsification|可证伪性]]确立科学划界标准，提出[[Critical Dualism|批判二元论]]与情境分析逻辑，重塑了[[Postpositivism|后实证主义]]与教育政策分析的[[Epistemology|认识论]]基石。
 > - **代表贡献** 提出证伪主义（Falsificationism）与严格检验判准；出版《开放社会及其敌人》（1945）奠定批判二元论与零星社会工程；建立猜想与反驳的知识增长模型，直接催生了[[Brian Holmes|布赖恩·霍姆斯]]（Brian Holmes）的比较教育[[Problem Approach|问题法]]。
 
 ---
@@ -122,8 +122,13 @@ updated: 2026-11-19
 
 ---
 
-> [!claim] 核心思想
+> [!person-thesis] 主张一｜人类知识属于可证伪的推测性猜想，社会制度须恪守批判二元论与零星社会工程
 > 人类知识在本质上属于推测性的、可[[Falsification|证伪]]的猜想（conjectural knowledge）。归纳法在逻辑上无法证明全称命题的必然性，科学演进是通过大胆提出假说、严密演绎后果并接受经验证伪（试错法）实现的；在社会与制度领域，必须恪守[[Critical Dualism|批判二元论]]，将人为设立的规范法则与描述机构功能的权变社会学法则严格区分，坚决拒斥将道德价值还原为历史必然性的[[Determinism|决定论]]，主张立足情境逻辑实施可经验纠错的零星社会工程。
+>
+> > [!thesis-quote] 《科学发现的逻辑》（1959/1968）
+> > 科学理论的标志在于其具备可证伪性（falsifiability）——理论必须明确指出何种潜在的经验观察将构成对它的致命反驳。科学进步的动力在于严格检验（severe test）：有效的经验理论应当在与产生它的情境截然不同的新语境中经受证伪考验。[[Argument_Cohen_Manion_Morrison_2011_Routledge|(Cohen et al., 2011, Ch. 1; Popper, 1968)]]
+> >
+> > *The criterion of the scientific status of a theory is its falsifiability, or refutability, or testability... Theories that are not testable by any conceivable event are non-scientific.*
 
 > [!logic-map]- 波普尔科学哲学架构及其当代论争
 > ```mermaid
@@ -198,11 +203,6 @@ updated: 2026-11-19
 
 ---
 
-> [!citation-card] [[Falsification|可证伪性]]作为科学划界标准
-> 科学理论的标志在于其具备可证伪性（falsifiability）——理论必须明确指出何种潜在的经验观察将构成对它的致命反驳。科学进步的动力在于严格检验（severe test）：有效的经验理论应当在与产生它的情境截然不同的新语境中经受证伪考验。[[Argument_Cohen_Manion_Morrison_2011_Routledge|(Cohen et al., 2011, Ch. 1; Popper, 1968)]]
->
-> *The criterion of the scientific status of a theory is its falsifiability, or refutability, or testability... Theories that are not testable by any conceivable event are non-scientific.*
-
 > [!citation-card] 约翰逊与詹岑论循证商业包装对波普尔可错论的曲解
 > [[John Hattie|哈蒂]]在书中引用著名科学哲学家卡尔·波普尔的论述以增强其著作的科学公信力：‘大胆的想法、未经证实的预判和推测性思想，是我们解释自然的唯一手段……我们中那些不愿让自己的想法冒被反驳之险的人，就没有参与科学这场游戏’（Popper, 1968, in Hattie, 2009, p. 4）。具讽刺意味的是，波普尔提出可错论，旨在通过对比爱因斯坦与弗洛伊德来严格区分科学与伪科学：爱因斯坦的理论做出了可被实验证伪的精确预测，而弗洛伊德的解释却总能在新证据面前事后修补。波普尔强调科学必须做出能被经验反驳的严密假说，拒绝将毫无依据的数据宣称包装为要求批评者自证的免责特权。可见学习并没有提出任何能够经受实验证伪的理论，它采用了未经验证的私有方法论，并直接付诸商业出版。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, p. 35)]]
 >
@@ -222,7 +222,7 @@ updated: 2026-11-19
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Knudsen_2017_NordSTEP|Knudsen (2017)]] — 记录[[John Hattie|哈蒂]]自述波普尔求学渊源，将持续扩充[[Meta-analysis|元分析]]库至 1400 项解释为主动寻找反例的波普尔式科学试错，并将[[Class Size|班级规模]]缩减确证为决定性因素设立为推翻可见学习模型的关键[[Falsification|证伪]]判据。
-> - [[Argument_Cohen_Manion_Morrison_2011_Routledge|Cohen et al. (2011)]] — 系统考证波普尔[[Falsification|证伪主义]]、推测性知识与理论负荷概念对教育研究方法论[[Postpositivism|后实证主义]]转型的奠基贡献。
+> - [[Argument_Cohen_Manion_Morrison_2011_Routledge|Cohen et al. (2011)]] — 系统考证波普尔[[Falsification|证伪主义]]、推测性知识与理论负荷概念对教育研究方法论[[Postpositivism|后实证主义]]转型的开创性贡献。
 > - [[Argument_Mattheou_2009_ScientificParadigm|Mattheou (2009)]] — 详细评析波普尔[[Critical Dualism|批判二元论]]与反归纳主义[[Epistemology|认识论]]如何被霍姆斯直接吸纳，成为战后[[Scientific Paradigm|比较教育科学范式]]中对抗普遍必然因果律的理论基石。
 > - [[Argument_Johnson_2023_CritEduc|Johnson and Janzen (2023)]] — 剖析波普尔证伪主义与可错论在当代[[Evidence-Based Education|循证教育]]商业化中被[[John Hattie|哈蒂]]断章取义借用的现象，揭露其作为伪科学修辞的认识论本质。
 > - [[Argument_Terhart_2011_JCS|Terhart (2011)]] — 考据波普尔[[Popper's Three Worlds Theory|三个世界理论]]在《[[Visible Learning|可见的学习]]》中遭受的形式化联想式挪用，解构其如何抽空[[Didaktik|欧陆教学论]]的学科实质内容。

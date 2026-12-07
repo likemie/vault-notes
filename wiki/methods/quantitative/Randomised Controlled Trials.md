@@ -424,6 +424,7 @@ updated: 2026-12-07
 ---
 
 > [!evidence-grid-a] 相关研究索引
+> - [[Argument_Biesta_2010_SPE|Biesta (2010)]] — 剖析循证实践话语如何将教育科学窄化为唯一可靠的随机对照试验，并从交互认识论、开放递归符号系统与拉图尔计量学论证其知识、效力与应用三重结构性缺陷（pp. 492–498）。
 > - [[Argument_Campbell_2026_JPCC|Campbell et al. (2026)]] — 结合[[OECD|经合组织]]、[[UNESCO|教科文组织]]与世界银行政策实践，揭示国际捐助方与全球证据库对大样本 RCT 的偏好如何结构性排斥全球南方本土适应性干预，加剧全球实证供给与地方现实需求之间的认识论脱节（pp. 344, 346–348）。
 > - [[Argument_Kattel_Mazzucato_2018_ICC|Kattel and Mazzucato (2018)]] — 考证第三代使命导向政策如何将 RCT、以人为本服务设计与敏捷原型迭代整合入公共治理试验网络，并强调必须打破[[New Public Management|新公共管理]]的静态“支持并测量”成本效益合规，转向动态的[[Lead-and-Learn Paradigm|引领与学习]]治理[[Paradigm|范式]]。
 > - [[Argument_Serpell_2020_EducPsychol|Serpell (2020)]] — 批判将单一 RCT 奉为联邦教育政策黄金标准的制度性脱节，剖析 Dynarski et al.（2007）教育软件实验揭示的情境敏感性，指出长周期实验导致的技术过时风险，以及劳登布什（Raudenbush, 2015）揭示的孤立因果无法回答宏观系统治理命题。

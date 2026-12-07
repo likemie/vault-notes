@@ -130,7 +130,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-05
-updated: 2026-11-14
+updated: 2026-12-07
 ---
 
 ---
@@ -282,6 +282,7 @@ updated: 2026-11-14
 > [!critique] 局限性总结
 > - **微观分域导致的认知过载** WWC 针对同一项目在不同结果域分别发布独立评级，使得非专业用户难以获得一目了然的“整体推荐”信号。
 > - **对[[Quasi-Experimental Designs\|准实验设计]]的严苛降级** 导致大量在现实课堂中行之有效的本土渐进性创新因缺乏大规模 [[Randomised Controlled Trials\|RCT]] 而被排斥于联邦资助之外。
+> - **既有认证的“准终身制”滞后效应** 项目一旦通过 WWC 审查即近乎获得长期认证资格，即便仅依托多年前在迥异问责与测验体制（如传统纸笔测验而非当代计算机自适应测验）下完成的单项研究，亦较少随时间推移被重新剔除，导致部分已脱节或难以复现的旧项目继续留在推荐库中（Farley-Ripple et al., 2018; [[Argument_Ross_Morrison_2021_ECNUROE|Ross & Morrison, 2021, p. 111]]）。
 
 ---
 
@@ -305,7 +306,7 @@ updated: 2026-11-14
 > | [[Educational Evidence Clearinghouses]] | 核心概念 | WWC 是教育领域最具支配地位与制度可见度的官方清算中心。 |
 > | [[Educational Brokerage Agency]] | 核心概念 | 本机构所归属的宏观组织形态（政府官方外包型中介典范）。 |
 > | [[Evidence-Based Education]] | 政策[[Paradigm\|范式]] | WWC 作为 EBE [[Causality\|因果推断]]标准的旗舰载体，将[[Clinical Trial\|临床试验]]逻辑系统引入教育学。 |
-> | [[Campbellian Validity Framework]] | 理论基础 | WWC 审查程序与门控机制直接奠基于 Campbellian 效度体系。 |
+> | [[Campbellian Validity Framework]] | 理论基础 | WWC 审查程序与门控机制直接建立在 Campbellian 效度体系之上。 |
 > | [[5-3-20 Rule]] | 技术规程 | WWC 单一被试实验审查与综合证据认定的标志性门槛规则。 |
 > | [[Every Student Succeeds Act\|ESSA 2015 证据标准]] | 法律依托 | [[Every Student Succeeds Act\|ESSA]] 法案将联邦教育经费分配与 WWC 评级直接绑定。 |
 > | [[Evidence for ESSA]] | 机构事实 | 约翰斯·霍普金斯大学设立的敏捷互补清算平台，填补 WWC 更新周期与实践决策断层。 |

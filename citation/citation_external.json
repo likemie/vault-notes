@@ -94993,6 +94993,7 @@
         "wiki/arguments/journal-articles/Educational Research/Argument_Rickinson_2022_EducRes.md",
         "wiki/concepts/educational-policy-reform/Evidence Ecosystem.md",
         "wiki/concepts/educational-policy-reform/Research-Practice Partnership.md",
+        "wiki/facts/us/What Works Clearinghouse.md",
         "wiki/theories/educational-policy-reform/Deep Use Framework.md",
         "wiki/theories/educational-policy-reform/Governing Mechanisms of Research Use.md"
       ],
@@ -99151,6 +99152,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md",
+        "wiki/methods/quantitative/Effect Size.md",
         "wiki/methods/quantitative/Quasi-Experimental Designs.md"
       ],
       "title": "The adequacy of comparison group designs for evaluations of employment-related programs"
@@ -100710,6 +100712,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md",
+        "wiki/methods/quantitative/Effect Size.md",
         "wiki/methods/quantitative/Quasi-Experimental Designs.md"
       ],
       "title": "Evaluating program evaluations: New evidence on commonly used nonexperimental methods"
@@ -128100,6 +128103,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md",
+        "wiki/methods/quantitative/Effect Size.md",
         "wiki/methods/quantitative/Quasi-Experimental Designs.md"
       ],
       "title": "Comparison of evidence of treatment effects in randomized and nonrandomized studies"
@@ -164343,7 +164347,7 @@
         "Maxwell, 2004",
         "Maxwell (2004)"
       ],
-      "doi": "",
+      "doi": "10.3102/0013189X033002003",
       "identity_keys": [
         "Maxwell, 2004"
       ],
@@ -164352,7 +164356,7 @@
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16.md",
         "wiki/theories/educational-philosophy/Transactional Epistemology.md"
       ],
-      "title": ""
+      "title": "Causal Explanation, Qualitative Research, and Scientific Inquiry in Education"
     },
     "Maxwell, 2005": {
       "aliases": [

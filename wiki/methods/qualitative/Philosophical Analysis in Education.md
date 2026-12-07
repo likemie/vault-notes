@@ -62,7 +62,7 @@ related_facts: []
 confidence: medium
 status: draft
 created: '2026-05-01'
-updated: 2026-11-16
+updated: 2026-12-07
 ---
 
 ---
@@ -147,7 +147,7 @@ updated: 2026-11-16
 
 ---
 
-> [!evidence-grid] 相关研究索引
+> [!evidence-grid-a] 相关研究索引
 > - [[Argument_Biesta_2010_SPE|Biesta (2010)]] — 提出[[Epistemology|认识论]]、存在论与实践论三重[[Deficit Framing|缺陷框架]]，示范对[[Evidence-Based Education|证据本位教育]]的经典哲学分析。
 > - [[Argument_Grace_2010_NZJES|Grace (2010)]] — 通过概念与法理分析界定学者作为社会批评者与良知的法定角色，批判排除非学校因素的[[Educational Reductionism|教育还原主义]]。
 > - [[Argument_Rømer_2018_EPT|Rømer (2018)]] — 对可见学习开展概念与哲学审视，建立五线批评揭示评价理论、[[Constructivist Instruction|建构主义教学]]论与认识论化简的前提缺陷。

@@ -69,7 +69,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-05-04
-updated: 2026-10-30
+updated: 2026-12-07
 ---
 
 ---
@@ -110,13 +110,13 @@ updated: 2026-10-30
 
 ---
 
-> [!claim] 核心思想
+> [!person-thesis] 主张一｜现代社会是由操作封闭、认知开放的自创生沟通子系统构成的分化网络
 > 现代社会是由多个在操作上封闭（Operatively closed）、认知上开放的[[Autopoiesis|自创生]]（Autopoietic）功能子系统构成的分化网络。系统运作完全由持续再生产的沟通事件（Communications）所维系，区别于将社会视作个体行动者总和的传统实体观。个体心理系统与社会沟通系统互为外部环境，二者不共享代码，无法透明观察或直接因果决定，仅能通过结构互动（[[Structural Coupling|Structural coupling]]）相互激发。教育系统由于承担着为不可预测的未来塑造主体的虚幻使命，其技术因果链条必然面临固有的技术赤字；为了缓解当下行动的不确定性并维持自指性再生产，系统必然通过[[Externalization|外化]]机制在内部投射出“准外部参照点”作为行动的合法化调节观念。
-
-> [!citation-card] 观察的盲点与二阶观察
-> 观察者在观察时无法看见自身的盲点（Der Beobachter kann sich selbst beim Beobachten nicht sehen）。任何观察的成立，都必须依赖于一套事先确立的“区分”（Distinction）；看到某物的条件，正是建立在将其他事物划入看不见的背景之中。科学研究与评价体系若缺乏对自身区分工具的反思，便会陷入无批判的[[Objectivism|客观主义]]幻象。[[Argument_Larsen_2019_EducSci|(Larsen, 2019, p. 10)]]
 >
-> *“Der Beobachter kann sich selbst beim Beobachten nicht sehen” (Luhmann, 1997, p. 69). Every observation is based on a [[Blind Spot in Observation|blind spot]]: the condition of seeing something is that you establish a distinction between what is seen and what is not seen.*
+> > [!thesis-quote] 《社会的社会》（1997）
+> > 观察者在观察时无法看见自身的盲点（Der Beobachter kann sich selbst beim Beobachten nicht sehen）。任何观察的成立，都必须依赖于一套事先确立的“区分”（Distinction）；看到某物的条件，正是建立在将其他事物划入看不见的背景之中。科学研究与评价体系若缺乏对自身区分工具的反思，便会陷入无批判的[[Objectivism|客观主义]]幻象。[[Argument_Larsen_2019_EducSci|(Larsen, 2019, p. 10)]]
+> >
+> > *“Der Beobachter kann sich selbst beim Beobachten nicht sehen” (Luhmann, 1997, p. 69). Every observation is based on a [[Blind Spot in Observation|blind spot]]: the condition of seeing something is that you establish a distinction between what is seen and what is not seen.*
 
 > [!citation-card] [[Technology Deficit of Education|教育的技术赤字]]与不确定性管理
 > 教育系统天然容易陷入高度的不确定性，因为它宣称在为未来做准备。如果将技术理解为将输入可靠转化为预期产出的装置，那么教育的技术赤字便显露无疑。教育因果链条逃逸了当下的实证检验，迫使[[Policy Brokerage|政策中介]]必须把未来描绘为当下不稳定状态的逻辑延伸，从而兜售‘切实可行’的实证研究证据与行动处方，以抚平社会系统的决策焦虑。[[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, p. 539)]]
@@ -157,7 +157,7 @@ updated: 2026-10-30
 
 > [!person-network] 关系网络
 > - **师承与合作同道** [[Talcott Parsons|帕森斯]]（Talcott Parsons）— 现代结构功能主义系统论创始人，卢曼的学术领路人；卡尔-埃伯哈德·肖尔（Karl-Eberhard Schorr）— 共同出版《教育系统的反思问题》，提出教育技术赤字论。
-> - **学生／继承者** [[Jurgen Schriewer|于尔根·施瑞尔]]（Jürgen Schriewer）— 国际比较教育学系统论学派奠基人，将卢曼的外化命题与自我参照系统论运用于全球教育政策借用研究；[[Steen Nepper Larsen|斯滕·内珀·拉森]]（Steen Nepper Larsen）— 动用卢曼盲点理论批判实证主义可见学习范式。
+> - **学生／继承者** [[Jurgen Schriewer|于尔根·施瑞尔]]（Jürgen Schriewer）— 国际比较教育学系统论学派开创者，将卢曼的外化命题与自我参照系统论运用于全球教育政策借用研究；[[Steen Nepper Larsen|斯滕·内珀·拉森]]（Steen Nepper Larsen）— 动用卢曼盲点理论批判实证主义可见学习范式。
 > - **批评者／论敌** [[Jürgen Habermas|哈贝马斯]]（Jürgen Habermas）— [[Critical Theory|批判理论]]法兰克福学派第二代领袖，展开关于系统与生活世界的战后宏大范式论辩；[[John Hattie|约翰·哈蒂]]（John Hattie）— 追求[[Technical Rationality|技术理性]]的可见性控制论典型。
 
 ---
@@ -175,7 +175,7 @@ updated: 2026-10-30
 > - 科学哲学学者警告，若所有观察都内生于盲点且所有价值都只是自创生系统的内部代码，则可能陷入认识论相对主义，使教育改革失去明确的规范评价基准。
 
 > [!warning] 未解问题与边界
-> 系统理论高度抽象的观察工具在面对具体历史情境中行动者的情感体验、道德抉择与[[Reflexivity|反思性]]觉醒时，容易将鲜活的人类经验降格为冰冷的代码运算；二阶观察如何切实转化为赋能一线教育变革的实践力量，依然是系统论面临的方法论挑战。
+> 系统理论高度抽象的观察工具在面对具体历史情境中行动者的情感体验、道德抉择与[[Reflexivity|反思性]]觉醒时，容易将鲜活的人类经验降格为冰冷的代码运算；二阶观察如何切实转化为支持一线教育变革的实践力量，依然是系统论面临的方法论挑战。
 
 ---
 

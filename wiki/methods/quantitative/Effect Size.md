@@ -171,7 +171,7 @@ updated: 2026-12-07
 > - **辅助技术** 小样本无偏校正（Hedges' $J$ 因子）、基线等效性筛查、[[Covariate Adjustment|协变量校正]]、变差系数[[Homophily|同质性]]诊断、[[EEF Padlock Security Rating|挂锁安全评级]]。
 
 > [!dev-timeline] 效应量概念演变与基准框架演进
-> - **1964** — Benjamin Bloom 提出“两个标准差问题”，以标准差为单位探讨一对一辅导与班级教学的效果差距，奠定早期思想雏形（[[Argument_Higgins_2016_ROE|Higgins, 2016, p. 37]]）。
+> - **1964** — Benjamin Bloom 提出“两个标准差问题”，以标准差为单位探讨一对一辅导与班级教学的效果差距，形成早期思想雏形（[[Argument_Higgins_2016_ROE|Higgins, 2016, p. 37]]）。
 > - **1969–1988** — [[Jacob Cohen]] 出版《行为科学[[Power Analysis|统计功效分析]]》，系统确立 Cohen's $d$ 公式，并提出基于正态分布的身高类比经验法则（$0.2$ 为小、$0.5$ 为中、$0.8$ 为大；[[Argument_Terhart_2011_JCS|Terhart, 2011, p. 427]]）。
 > - **1976** — [[Gene Glass]] 提出[[Meta-analysis|元分析]]概念，将标准化效应量确立为跨研究聚合的核心工具（[[Argument_Higgins_2016_ROE|Higgins, 2016, pp. 36–37]]）。
 > - **2005–2009** — [[John Hattie|约翰·哈蒂]]（[[John Hattie]]）在 [[Australian Council for Educational Research|ACER]] 会议与《[[Visible Learning|可见的学习]]》中，综合 800 余项元分析确立 $d = 0.40$ 为教学干预的“关节点（[[Zone of Desired Effects|Hinge Point]]）”，提出“零门槛谬误”，并依托[[Assessment Tools for Teaching and Learning|asTTle]]软件推动效应量在校本评价中的普及（[[Argument_Hattie_2005_ACER|Hattie, 2005]]；[[Argument_Terhart_2011_JCS|Terhart, 2011]]）。
@@ -260,7 +260,8 @@ updated: 2026-12-07
 > - **偏误来源** 
 >   1. **测量工具敏感性偏误** [[Developer-Made Measures|开发者自编测量]]比独立标准化统考产生高出 0.20–0.29 SD 的虚大效应量；且同一组[[Meta-regression|元回归]]审计表明，开发者实施研究效应量约为独立评估的 1.8 倍（[[Argument_Wolf_2020_JREE|Wolf et al., 2020]]）；
 >   2. **[[Sample Size Determination|样本量]]倒挂偏误** 小样本（$<50$）效应量平均达 $+0.44$，超大样本（$>2,000$）平均仅 $+0.09$，小规模研究因[[Publication Bias|发表偏倚]]与质控差异产生虚假膨胀（Slavin & Smith, 2009）；
->   3. **除数混淆灾难** 将[[Standard Error|标准误]]（$\text{SE}$）误作标准差（$\text{SD}$）导致效应量被虚假放大十倍（[[Argument_Wecker_2016_ZfE|Wecker et al., 2016]]）。
+>   3. **除数混淆灾难** 将[[Standard Error|标准误]]（$\text{SE}$）误作标准差（$\text{SD}$）导致效应量被虚假放大十倍（[[Argument_Wecker_2016_ZfE|Wecker et al., 2016]]）；
+>   4. **非随机匹配设计的效应量高估** 跨领域对比综述显示，尽管效应方向通常一致，但匹配实验报告的效应量普遍大于随机实验（Fraker & Maynard, 1987; Friedlander & Robins, 1995; Ioannidis et al., 2001；[[Argument_Slavin_2002_ER|Slavin, 2002, p. 17]]）。
 > - **适用边界与微观[[Heterogeneity|异质性]]掩盖** 
 >   1. **亚组异质性被抹杀与机械门槛谬误** 单一宏观平均效应量掩盖微观情境差异，如[[Homework|家庭作业]][[Meta-analysis|元分析]]总体 $d = 0.29$，但按学段细分高中达 $0.64$ 而小学仅 $0.15$；此外，[[Class Size|班级规模]]微调效应微弱（$0.10–0.20$），而在关键学段跨越门槛（STAR 试验降至 13–17 人）则大幅提升至 $d = 0.62–0.66$；同样地，机械依据 $d = 0.40$ 门槛亦会误杀具有重大[[Public Value|公共价值]]的小效应量实践（如低剂量阿司匹林试验 $d = 0.07$ 每年每千人净挽救 34 条生命；[[Argument_Snook_2009_NZJES|Snook et al., 2009]]）；
 >   2. **同质性击穿** 《可见学习》133 项效应量变差系数高达 56.87%，极度离散数据集导致 $d = 0.40$ 关节点失去数理基准效力（[[Argument_Golovchin_2019_ESC|Golovchin, 2019]]）；
@@ -303,6 +304,7 @@ updated: 2026-12-07
 ---
 
 > [!evidence-grid-a] 相关研究索引
+> - [[Argument_Slavin_2002_ER|Slavin (2002)]] — 引述跨领域对比综述指出匹配实验报告的效应量通常大于随机实验（效应方向大多一致），论证随机实验控制选择偏差的必要性（p. 17）。
 > - [[Argument_Terhart_2014_HolyGrail|Terhart (2014)]] — 厘清统计显著性与效应量 $d$ 的度量分野，借助科恩身高类比阐释正态分布位移，并指出 95% 教育因素呈正向效应的前提下 $d = 0.40$ 仅代表常规教学的自然基准（pp. 12–13）。
 > - [[Argument_Koller_2014_WhatWorks|Köller (2014)]] — 结合德语区实证教育研究审视二阶元分析效应量分布，确立初中全学年常态成长基准（$d = 0.30 \sim 0.50$），并据此对比表层结构与深层互动变量的实质促学效能（pp. 25, 28, 35）。
 > - [[Argument_Meyer_2014_InterpretingData|Meyer (2014)]] — 界定效应量为特定历史条件下的现状均值（Ist-Stand），用以提示潜在问题域并服务课堂行动—反思螺旋中的假设检验（pp. 119–120, 123–124, 131）。

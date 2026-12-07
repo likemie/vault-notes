@@ -108,16 +108,16 @@ updated: 2026-12-07
 
 ---
 
-> [!claim] 核心思想
-> 社会并非先验存在的[[Independent Variable\|自变量]]或宏观实体，而是由人类与非人类行动者（法律、技术、仪器、文本）通过转译与关系物质性临时装配而成的网络效果；权力和知识的普遍性依靠“[[Center of Calculation\|计算中心]]”在远处汇聚“不变移动物”并辐射标准来实现，而非中心意志的自发扩散。（Latour, 1987, 2005; [[Argument_Hartong_2018_GSE\|Hartong, 2018]]；[[Argument_Rowe_2022_IJER\|Rowe, 2022]]）
-
-> [!citation-card] 拉图尔论计算中心与从远处采取行动
-> 计算中心通过在边缘部署铭文装置，将遥远的世界转化为可移动、平整且可组合的记录（不变移动物），并在中心将其汇聚与再处理，从而实现对广袤空间的从远处采取行动。（Latour, 1987, pp. 215–232）
+> [!person-thesis] 主张一｜社会是人类与非人类行动者通过转译装配的网络效果，远距控制依赖计算中心与不变移动物
+> 社会是由人类与非人类行动者（法律、技术、仪器、文本）通过转译与关系物质性临时装配而成的网络效果，有别于先验存在的[[Independent Variable\|自变量]]或宏观实体；权力和知识的普遍性依靠“[[Center of Calculation\|计算中心]]”在远处汇聚“不变移动物”并辐射标准来实现，从而形成跨空间的治理网络。（Latour, 1987, 2005; [[Argument_Hartong_2018_GSE\|Hartong, 2018]]；[[Argument_Rowe_2022_IJER\|Rowe, 2022]]）
 >
-> *By acting at a distance on unfamiliar events, places and people, centers of calculation gather inscriptions, combine them and make them legible, enabling a few to dominate the many.* (Latour, 1987)
+> > [!thesis-quote] 《行动中的科学》（1987）
+> > 计算中心通过在边缘部署铭文装置，将遥远的世界转化为可移动、平整且可组合的记录（不变移动物），并在中心将其汇聚与再处理，从而实现对广袤空间的从远处采取行动。（Latour, 1987, pp. 215–232）
+> >
+> > *By acting at a distance on unfamiliar events, places and people, centers of calculation gather inscriptions, combine them and make them legible, enabling a few to dominate the many.* (Latour, 1987)
 
 > [!citation-card] 拉图尔论重新[[Assemblage|组装]]社会与追踪行动者痕迹
-> 社会不是由社会性的东西构成的，社会是由异质的行动者通过联结所产生的效果。社会学的任务不是用一个叫作‘社会’的神秘力量去解释一切，而是去追踪那些正在重新组装社会的痕迹。（Latour, 2005, pp. 1–11）
+> 社会是由异质的行动者通过联结所产生的效果。社会学的任务是去追踪那些正在重新组装社会的痕迹，有别于用一个叫作“社会”的神秘力量去解释一切。（Latour, 2005, pp. 1–11）
 >
 > *There is no society, no social realm, and no social ties, but there exists translations between mediating sites.* (Latour, 2005)
 
@@ -130,6 +130,7 @@ updated: 2026-12-07
 > - **跨国／跨领域传播** 思想广泛辐射至建筑学、生态学、法学、人类学与管理学，并在全球学术界引发对非人类能动性的广泛探讨。
 
 > [!evidence-grid-a] 相关研究索引
+> - [[Argument_Biesta_2010_SPE|Biesta (2010)]] — 援引拉图尔《行动中的科学》与《法国的巴斯德化》中的[[Latour's Metrology|计量学]]，揭示实验室事实外移依赖外部环境改造与网络纳入，解构循证实践的“应用缺陷”（pp. 497–498）。
 > - [[Argument_Hartong_2018_GSE\|Hartong (2018)]] — 结合拉图尔的计算中心与[[Topological Spatialisation\|拓扑空间]]理论，分析德国教育质量监测[[Data Infrastructure\|数据基础设施]]如何实现跨尺度的远处治理。
 > - [[Argument_Rowe_2022_IJER\|Rowe (2022)]] — 借用拉图尔互客体性与耐用材料装配理论，解构澳大利亚国家证据中介（[[Australian Education Research Organisation\|AERO]]）背后的非公立权力渗透。
 > - [[Argument_Beech_2015_GSE\|Beech and Artopoulos (2015)]] — 运用拉图尔 [[Actor-Network Theory\|ANT]] 与非人类能动性概念，剖析阿根廷国家数字化项目中微观硬件对课堂教学秩序的直接建构。
@@ -158,7 +159,7 @@ updated: 2026-12-07
 > > [!axis] 科学建构论与后真相时代的反思
 > > 探讨拉图尔早期对科学事实的[[Constructivist Paradigm\|建构主义]]解构，是否为气候怀疑论与反疫苗等后真相政治提供了修辞武器。
 > > - **科学实在论者** 批评 [[Actor-Network Theory\|ANT]] 削弱了科学事实的客观权威与公众信任。
-> > - **Bruno Latour (2004)** 在《为什么批判已经耗尽了蒸汽？》中澄清，解构并非否定事实，而是为了展现事实背后无数异质支撑网络的脆弱性，呼吁学者从“事实之物”（matters of fact）转向“关切之物”（matters of concern）。
+> > - **Bruno Latour (2004)** 在《为什么批判已经耗尽了蒸汽？》中澄清，解构旨在展现事实背后无数异质支撑网络的脆弱性，有别于否定事实本身，呼吁学者从“事实之物”（matters of fact）转向“关切之物”（matters of concern）。
 
 > [!warning] 适用边界
 > 拉图尔的 ANT 适用于描摹多尺度、异质缠绕与物质技术介入深厚的动态网络；当分析纯粹心理认知加工或高度极权的刚性行政垂直命令时，其解释力有所减弱。
@@ -172,6 +173,7 @@ updated: 2026-12-07
 > | [[Actor-Network Theory]] | 理论 | 核心创始人，提出广义对称性与转译社会学。 |
 > | [[Assemblage]] | 概念 | 将装配理论引入唯物主义社会学，论述异质实体的社会-物质构型。 |
 > | [[Center of Calculation]] | 概念 | 提出计算中心理论，阐释现代科学与治理如何从远处采取行动。 |
+> | [[Latour's Metrology]] | 概念 | 揭示技术科学事实走出实验室依赖于将外部世界转化为实验室条件并纳入网络，打破“知识直接应用”叙事（[[Argument_Biesta_2010_SPE\|Biesta, 2010, pp. 497–498]]）。 |
 > | [[Governing at a Distance]] | 理论 | 为远处治理提供不变移动物与计算中心等关键物质技术机制支撑。 |
 > | [[Cycle of Credit]] | 理论 | 与史蒂夫·伍尔加共同提出信用循环模型，刻画科学声誉与物质资源的连续转化机制。 |
 > | [[Data Infrastructure]] | 概念 | 为数据基础设施的社会-技术装配属性提供核心[[Ontology\|本体论]]工具。 |

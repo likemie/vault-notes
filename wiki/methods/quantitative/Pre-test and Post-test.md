@@ -65,7 +65,9 @@ related_facts: []
 confidence: high
 status: active
 created: 2026-07-13
-updated: 2026-11-24
+updated: 2026-12-07
+---
+
 ---
 
 > [!def] Pre-test and Post-test
@@ -88,7 +90,7 @@ updated: 2026-11-24
 > - **知识观** 实证因果对比与动态增量视角；认为单次静态后测无法区分干预真实效果与被试先验差异，唯有通过前后历时对比方能隔离增值变化。
 > - **研究者角色** 测量工具标准化的维护者与施测时机控制者；需严格控制前测对被试心理的[[Pre-test Sensitisation|预试敏感化]]，并审慎选择后测时间窗口以防范即时近因效应与延迟消退效应。
 > - **有效性标准** 前后测工具的[[Construct|构念]]等值性与[[Reliability|信度]]、基线等价性标准（如 $d < 0.05 \sim 0.25$）、自然成熟与历史事件干扰的有效排除。
-> - **不声称回答的问题** 单纯前后测本身不等于因果推断；若缺乏无干预对照组，前后得分差异不能排除自然身心发展、环境事件或回归均数等竞争性假设。
+> - **不声称回答的问题** 单纯前后测本身不等于因果推断；若缺乏无干预对照组，单组前后测差异不能排除自然身心发展、环境事件或回归均数等竞争性假设，在项目评估中极少给予[[Null Hypothesis|零假设]]充分的检验机会（[[Argument_Slavin_2002_ER|Slavin, 2002, p. 18]]）。
 
 > [!method-stack] 方法层级
 > - **研究设计** 前后测控制组设计（Pretest-Posttest Control Group）、单组前后测设计（Pre-experimental）、[[Solomon Four-Group Design|所罗门四组设计]]（Solomon Four-Group Design）、[[Time Series Design|间断时间序列设计]]（Interrupted Time Series）。
@@ -125,11 +127,14 @@ updated: 2026-11-24
 > [!method-fit] 适用判断
 > - **适合使用**
 >   - 课堂教学与实验干预中准确评估学生的能力净增量。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16|(Cohen et al., 2011, p. 334)]]
+>   - 在学校或教师层面的匹配评估（如全校改革或合作学习研究）中，控制全校汇总前测成绩与人口学变量；由于全校测验分数反映了既有师资迄今的整体教学效能，控制前测能够消除大部分因自愿参与教师更具积极性而带来的潜在选择偏差。[[Argument_Slavin_2002_ER|(Slavin, 2002, p. 17)]]
 >   - 在以学生为中心的循证教学改进规程中，作为把脉认知起点（前测）与核验实际增值（后测）的专业反思依据。[[Argument_Koller_2014_WhatWorks|(Köller, 2014, p. 35)]]
 >   - 检验[[Random Assignment|随机化]]分组在关键目标变量上的平衡性。
 > - **谨慎使用**
+>   - 学生层面自选择参与的项目（如课后辅导、[[Summer School|暑期学校]]、资优教育），仅凭前测成绩与人口学特征进行匹配会遗漏未测量或不可测量的先在差异（如[[Student Motivation|学生学习动机]]、家长支持或尽责性），此时必须优先采用随机分配。[[Argument_Slavin_2002_ER|(Slavin, 2002, p. 17)]]
 >   - 测验内容容易产生明显练习效应或前测敏感化（使受试者提前获知考点）的研究情境。
 > - **不适合使用**
+>   - 缺乏对照组的单组前后测或事后对比设计，此类设计难以控制自然成熟与外部干扰，无法构成严格的科学检验。[[Argument_Slavin_2002_ER|(Slavin, 2002, p. 18)]]
 >   - 无对照组且干预周期长达数月乃至数年的长期发展研究（无法区分成熟效应与干预效应）。
 
 ---
@@ -147,15 +152,16 @@ updated: 2026-11-24
 >
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
-> | [[Pretest-Posttest Control Group Design]] | 核心设计 | 前后测控制组设计是运用前后测分离因果净效应的经典准实验框架。 |
-> | [[Solomon Four-Group Design]] | 扩展设计 | 通过增设无前测对照组，专门用于检验与剥离前测敏感化效应。 |
-> | [[Formative Assessment]] | 实践应用 | 教学实践中前测常作为形成性评价工具，用于诊断先备知识与概念起点。 |
-> | [[Effect Size]] | 结果指标 | 描述前后测变化量与组间净效应标准差位移的核心统计指标。 |
-> | [[Pre-test Sensitisation]] | 偏误来源 | 揭示前测对被试行为产生意外催化并威胁[[External Validity\|外部效度]]的典型方法学偏误。 |
+> | [[Formative Assessment]] | 概念 | 教学实践中前测常作为形成性评价工具，用于诊断先备知识与概念起点。 |
+> | [[Pre-test Sensitisation]] | 概念 | 揭示前测对被试行为产生意外催化并威胁[[External Validity\|外部效度]]的典型方法学偏误。 |
+> | [[Pretest-Posttest Control Group Design]] | 补充方法 | 前后测控制组设计是运用前后测分离因果净效应的经典准实验框架。 |
+> | [[Solomon Four-Group Design]] | 替代方法 | 通过增设无前测对照组，专门用于检验与剥离前测敏感化效应。 |
+> | [[Effect Size]] | 补充方法 | 描述前后测变化量与组间净效应标准差位移的核心统计指标。 |
 > | [[Olaf Köller]] | 人物 | 将形成性前测诊断与后测增值测量整合进以学生为中心循证改进链条的德国学者。 |
 
 ---
 
 > [!evidence-grid-a] 相关研究索引
+> - [[Argument_Slavin_2002_ER|Slavin (2002)]] — 区分学校或教师层面控制前测的去偏效力与学生层面仅凭前测匹配遗漏动机和家庭支持的局限，并排除无对照组的单组前后测设计（pp. 17–18）。
 > - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16|Cohen et al. (2011)]] — 详述前后测在[[Experimental Research|实验设计]]中的双重差分计算逻辑、前测敏感化局限以及后测时机选择带来的因果解释困境（Ch. 16, pp. 314, 334–336）。
 > - [[Argument_Koller_2014_WhatWorks|Köller (2014)]] — 在以学生为中心的循证教学改进规程中，将形成性前测把脉起点（第 3 步）与标准化测验评估增值（第 5 步）确立为专业教学反思的[[Chain of Evidence|证据链]]条（p. 35）。
