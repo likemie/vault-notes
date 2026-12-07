@@ -10,7 +10,7 @@ subtype: policy
 region: us
 fact_region: "us"
 fact_kind: "policy"
-fact_related_count: 11
+fact_related_count: 12
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dbeafe"
@@ -36,6 +36,7 @@ related_persons: []
 related_facts:
   - "[[National Research Council]]"
   - "[[National Science Education Standards]]"
+  - "[[National Academies of Sciences, Engineering, and Medicine]]"
 related_arguments:
   - "[[Argument_Zhang_2022_EPR]]"
 confidence: medium
@@ -74,7 +75,7 @@ updated: 2026-12-07
 > - 1996 美国国家研究委员会发布前身文件《国家科学教育标准》，将科学探究确立为教学核心。
 > - 2012 美国国家研究委员会发布《K-12 科学教育框架》，为新标准奠定哲学与实证基础。
 > - 2013 NGSS 牵头州正式发布《新一代科学教育标准》，以科学实践取代探究表述，在倡导科学过程教学上与 1996 年 NSES 保持高度连续性（García-Carmona, 2020）。
-> - 2021 美国国家科学、工程与医学院（National Academies of Sciences, Engineering, and Medicine, 2021）发布科学教育行动呼吁报告，继续沿用相同的科学调查教学界定。[[Argument_Zhang_2022_EPR|(L. Zhang et al., 2022)]]
+> - 2021 [[National Academies of Sciences, Engineering, and Medicine|美国国家科学、工程与医学院]]（National Academies of Sciences, Engineering, and Medicine, 2021）发布科学教育行动呼吁报告，继续沿用相同的科学调查教学界定。[[Argument_Zhang_2022_EPR|(L. Zhang et al., 2022)]]
 
 ---
 

@@ -7,7 +7,7 @@ title: "Argument_Ross_Morrison_2021_ECNUROE"
 argument_key: "Argument_Ross_Morrison_2021_ECNUROE"
 argument_display_title: "Achieving better educational practices through research evidence: A critical analysis and case illustration of benefits and challenges"
 argument_kind: "journal-article"
-argument_related_count: 67
+argument_related_count: 64
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -51,15 +51,12 @@ related_concepts:
   - "[[School Climate Effects]]"
   - "[[Internal Validity]]"
   - "[[Implementation Fidelity]]"
-  - "[[Document]]"
   - "[[Summer Vacation Length]]"
   - "[[Counterfactual]]"
   - "[[Paradigm]]"
   - "[[Instructional Design]]"
   - "[[Classroom Management]]"
   - "[[Competitiveness]]"
-  - "[[Teacher Support for Students]]"
-  - "[[Learner Autonomy]]"
   - "[[Inquiry-Based Learning]]"
   - "[[Project-Based Learning]]"
   - "[[Direct Instruction]]"
@@ -218,7 +215,7 @@ updated: 2026-12-07
 ---
 
 > [!claim|step] 论证步骤二　正式证据审查漏掉了学校买单最看重的信息
-> 正式证据清算机制过度集中于单次实验的[[Internal Validity|内部效度]]与历史显著性，忽略了复杂学校系统的非线性动态、证据时效滞后、对照条件强度、[[Implementation Fidelity|实施保真度]]以及成本与用户体验，导致学区决策者在采购时普遍绕开正式[[Document|文献]]，转向同伴推荐与本地试点。
+> 正式证据清算机制过度集中于单次实验的[[Internal Validity|内部效度]]与历史显著性，忽略了复杂学校系统的非线性动态、证据时效滞后、对照条件强度、[[Implementation Fidelity|实施保真度]]以及成本与用户体验，导致学区决策者在采购时普遍绕开正式文献，转向同伴推荐与本地试点。
 
 > [!sub-claim] 1. 单次严格实验难以套用到变化中的现实学校
 
@@ -299,12 +296,12 @@ updated: 2026-12-07
 > | 灯塔学校 | 1–3 年级 | 幼儿园及 4、5、6 年级 | 7 年级；9–12 年级 | 8 年级 | — |
 > | 全学区 | — | 1–3 年级 | 幼儿园及 4、5、6 年级 | 7–8 年级 | 9–12 年级 |
 
-> [!sub-claim] 2. 六类追踪数据同时盯住[[Teacher Support for Students|教师支持]]、课堂实景与州统考趋势
+> [!sub-claim] 2. 六类追踪数据同时盯住教师支持、课堂实景与州统考趋势
 
 > [!index-table] STAT 五年纵向评价的六类多源测量工具与数据方案
 > | 数据模块 | 工具构成与采集规程 | 样本规模与分析范围 |
 > |---|---|---|
-> | **教师项目调查问卷**<br>[[STAT Teacher Program Survey]] | BCPS 开发，含 10 道 4 点李克特封闭题与 3 道开放题，聚焦 STAT 教练的可及性、支持落实与专业发展机会。两组典型封闭题分别评定小组、大组、一对一及[[Learner Autonomy\|自主学习]]等专业发展形式的帮助程度（1 = 完全无帮助，4 = 非常有帮助）以及对“我校 STAT 教练能够跟进落实请求”等陈述的认同度（1 = 强烈不同意，4 = 强烈同意）。 | 2016 年秋 $N = 2,209$、2017 年秋 $N = 1,798$、2018 年秋 $N = 1,901$ 名教师回应。 |
+> | **教师项目调查问卷**<br>[[STAT Teacher Program Survey]] | BCPS 开发，含 10 道 4 点李克特封闭题与 3 道开放题，聚焦 STAT 教练的可及性、支持落实与专业发展机会。两组典型封闭题分别评定小组、大组、一对一及自主学习等专业发展形式的帮助程度（1 = 完全无帮助，4 = 非常有帮助）以及对“我校 STAT 教练能够跟进落实请求”等陈述的认同度（1 = 强烈不同意，4 = 强烈同意）。 | 2016 年秋 $N = 2,209$、2017 年秋 $N = 1,798$、2018 年秋 $N = 1,901$ 名教师回应。 |
 > | **学生焦点小组**<br>[[Focus Group\|Student Focus Groups]] | 每年秋季从随机抽取的学校子样本中组织学生讨论，[[Interview Protocol\|访谈提纲]]聚焦学生使用数字设备开展学习的真实体验以及对技术融入的看法。 | 每年开展 3–10 组，每组 4–6 名学生。 |
 > | **教育者访谈与焦点小组**<br>Educator Interviews & Focus Groups | 每年春季在 STAT 学校[[Random Sampling\|随机抽样]]开展校长与 STAT 教练[[Telephone Interview\|电话访谈]]，并面向一线课堂教师组织面对面焦点小组，征询各方对专业发展、STAT 对可测量结果与教育目标的感知影响以及项目实施体验的评价。 | 每年电话访谈 10–22 名校长与 11–21 名 STAT 教练；开展 10–24 组课堂教师焦点小组，每组 4–6 人。 |
 > | **课堂观察工具**<br>[[Observation of Active Student Instruction in Schools of the 21st Century]] | Ross and Morrison (2015) 开发，整合学区专业发展目标与 STAT 技术应用目标，聚焦三项核心维度（学生参与、教学策略类型、技术设备使用方式与程度）及教室布置与资源可及性等课堂环境指标。多数指标采用 5 点量表（1 = 未观察到，5 = 广泛观察到），总体评分者一致性 [[Cronbach's Alpha\|Cronbach's α]] = .972。 | 经培训的独立观察员走访参与小、初、高中，每校随机抽取 4–6 间教室各观察 20 分钟；2014 年秋至 2019 年春 10 个学期累计观察 1,162 节次。 |

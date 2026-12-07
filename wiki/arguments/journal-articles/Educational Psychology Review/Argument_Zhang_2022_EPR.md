@@ -38,9 +38,13 @@ related_concepts:
   - "[[Scientific Method]]"
   - "[[Research Question]]"
   - "[[Document]]"
+  - "[[Problem-Based Learning]]"
   - "[[Academic Achievement]]"
   - "[[Student Attitude]]"
+  - "[[Load Reduction Instruction]]"
   - "[[Causality]]"
+  - "[[Discovery Learning]]"
+  - "[[Productive Failure]]"
   - "[[Student Motivation]]"
   - "[[Structured Teaching]]"
   - "[[Learning Gain]]"
@@ -69,6 +73,7 @@ related_facts:
   - "[[National Science Education Standards]]"
   - "[[Next Generation Science Standards]]"
   - "[[National Research Council]]"
+  - "[[National Academies of Sciences, Engineering, and Medicine]]"
   - "[[TIMSS]]"
   - "[[PISA]]"
   - "[[Australian Curriculum]]"
@@ -76,6 +81,7 @@ related_facts:
   - "[[Sputnik Shock 1957]]"
   - "[[Kids as Global Scientists]]"
   - "[[Center for Learning Technologies in Urban Schools]]"
+  - "[[Institute of Education Sciences]]"
   - "[[OECD]]"
 related_arguments:
   - "[[Argument_Slavin_2002_ER]]"
@@ -91,7 +97,7 @@ title: "Argument_Zhang_2022_EPR"
 argument_key: "Argument_Zhang_2022_EPR"
 argument_display_title: "There is an evidence crisis in science educational policy"
 argument_kind: "journal-article"
-argument_related_count: 52
+argument_related_count: 58
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -132,7 +138,7 @@ issuing_organization: ""
 > [!method-panel] 研究设计
 > | 模块 | 材料与处理方式 |
 > |------|----------------|
-> | **政策文本检视**<br>Policy Document Review | 梳理美国 1996 年 NSES、2012 年 [[National Research Council\|美国国家研究委员会]]（National Research Council, NRC）框架、2013 年 NGSS、2021 年美国国家科学、工程与医学院（National Academies of Sciences, Engineering, and Medicine, NASEM）行动呼吁报告，以及澳大利亚、荷兰、加拿大课程改革文件对科学探究与科学实践的界定及证据引用倾向。 |
+> | **政策文本检视**<br>Policy Document Review | 梳理美国 1996 年 NSES、2012 年 [[National Research Council\|美国国家研究委员会]]（National Research Council, NRC）框架、2013 年 NGSS、2021 年[[National Academies of Sciences, Engineering, and Medicine\|美国国家科学、工程与医学院]]（National Academies of Sciences, Engineering, and Medicine, NASEM）行动呼吁报告，以及澳大利亚、荷兰、加拿大课程改革文件对科学探究与科学实践的界定及证据引用倾向。 |
 > | **方法论三分比较**<br>Tripartite Methodological Comparison | 将科学教育领域的研究划分为基于项目的研究、随机对照试验和大规模相关研究三类，逐一对比各自的设计逻辑、控制变量能力、[[External Validity\|外部效度]]与实证结论。 |
 > | **跨范式文献综合**<br>Cross-Paradigm Literature Synthesis | 整合科学教育项目评估（如儿童作为全球科学家项目、城市学校学习技术中心项目）、认知与教育心理学受控实验（含变量控制、样例效应与教学时序综述）以及基于[[TIMSS\|国际数学与科学趋势研究]]（Trends in International Mathematics and Science Study, TIMSS）与[[PISA\|国际学生评估项目]]（Programme for International Student Assessment, PISA）数据集的跨国相关研究结果。 |
 
@@ -173,7 +179,7 @@ issuing_organization: ""
 >
 > - **1960 年代：[[Sputnik Shock 1957|人造卫星冲击]]与专家认识论移植**
 >
->   美国教育界在回应苏联发射人造卫星时（[[Paul A. Kirschner|Kirschner]], 2000），接纳了一项核心假定，即培养年轻科学家的最佳途径是直接采用专业科学家的认识论（Kirschner, 1992）。科学实验与调查活动由此被引入课堂，旨在让学生通过实验自行理解学科知识。
+>   美国教育界在回应苏联发射人造卫星时（Kirschner, 2000），接纳了一项核心假定，即培养年轻科学家的最佳途径是直接采用专业科学家的认识论（Kirschner, 1992）。科学实验与调查活动由此被引入课堂，旨在让学生通过实验自行理解学科知识。
 >
 > - **1996 年：NSES 确立科学探究的课堂主导地位**
 >
@@ -215,7 +221,7 @@ issuing_organization: ""
 > |---|---|---|---|
 > | **基于项目的研究**<br>[[Program-Based Studies]] | 田野发起，采用单组前后测或与常规教学对比，捆绑技术、师训与资源并结合[[Qualitative Observation\|质性观察]]访谈 | 报告参与项目学生在科学概念、知识拥有感、积极[[Student Attitude\|态度]]与实践技能上表现改善（Barton & Tan, 2010; Edelson & Reiser, 2006; Geier et al., 2008; Mistler-Jackson & Songer, 2000; Shaffer, 2004; Songer et al., 2002, 2003; Williams & Linn, 2002） | 变量严重混淆，无法剥离探究策略与附加资源的各自贡献；Minner et al. (2010) 显示约 78% 研究缺乏等效对照组 |
 > | **随机对照试验**<br>[[Randomised Controlled Trials]] | 采用[[Random Assignment\|随机分配]]确保组间概率等效（区别于简单匹配），每次仅操纵单一目标因素，并用析因设计检验交互作用 | 压倒性支持直接提供答案、文本阅读或观看示范等显性教学（Ashman et al., 2020; Hsu et al., 2015; Klahr & Nigam, 2004; Matlen & Klahr, 2013; Renken & Nunez, 2010; Stull & Mayer, 2007; Zhang, 2018, 2019）；Schwichow et al. (2016) 72 项变量控制研究与 Lazonder and Harmsen (2016) 综述均显示收益来自补充的直接解释，[[Worked Examples\|样例学习]]研究（Sweller et al., 2011, 2019; Carlson et al., 1992; Kyun et al., 2013; Mayer, 2004; Moreno, 2004; Rittle-Johnson, 2006; Roussel et al., 2017; Tuovinen & Sweller, 1999）亦支持显性指导 | 被[[Institute of Education Sciences\|美国教育科学研究院]]（Institute of Education Sciences, IES）首任院长 Whitehurst (2002, 2003) 等学者视为确立教学因果关系的黄金标准（Shavelson & Towne, 2002, p. 69; Mayer, 2003; [[Argument_Slavin_2002_ER\|Slavin, 2002]]），且大量实验已在真实课堂使用实际教材开展，但需跨情境重复验证（Campbell & Stanley, 1966; Hedges & Schauer, 2018） |
-> | **大规模相关研究**<br>[[Correlational Research]] | 依托 [[TIMSS]] 与 [[PISA]] 等大型国际调查数据，利用多变量统计模型控制共享方差，分离具体教学经验与成绩的关联 | 跨年份、跨国界一致发现学生主导探究调查频次越高，科学成绩越低，覆盖美国（Kaya & Rice, 2010; Zhang & Li, 2019）、芬兰（Lavonen & Laaksonen, 2009）、卡塔尔（Areepattamannil, 2012）、澳加新（McConney et al., 2014）、中国内蒙古（Gao et al., 2017）、英格兰（Jerrim et al., 2019）、挪威（Teig et al., 2018）、爱尔兰及英国等六国（Oliver et al., 2019）、54 国（Cairns & Areepattamannil, 2019）、10 个最高与最低表现国家（Aditomo & Klieme, 2020）、13 个同水平国家（Forbes et al., 2020）及中国台湾（Liou, 2020）以及 PISA 2015（OECD, 2016）；Martin et al. (2020) 调查 2000 余名中学生发现[[Load Reduction Instruction|认知负荷减负教学]]（含显性教学）正向关联参与度与成绩 | 依赖学生自陈感知数据，无法直接确立[[Causality\|因果关系]]，但样本规模远超项目研究，适合识别关键影响因素供后续受控实验检验 |
+> | **大规模相关研究**<br>[[Correlational Research]] | 依托 [[TIMSS]] 与 [[PISA]] 等大型国际调查数据，利用多变量统计模型控制共享方差，分离具体教学经验与成绩的关联 | 跨年份、跨国界一致发现学生主导探究调查频次越高，科学成绩越低，覆盖美国（Kaya & Rice, 2010; Zhang & Li, 2019）、芬兰（Lavonen & Laaksonen, 2009）、卡塔尔（Areepattamannil, 2012）、澳加新（McConney et al., 2014）、中国内蒙古（Gao et al., 2017）、英格兰（Jerrim et al., 2019）、挪威（Teig et al., 2018）、爱尔兰及英国等六国（Oliver et al., 2019）、54 国（Cairns & Areepattamannil, 2019）、10 个最高与最低表现国家（Aditomo & Klieme, 2020）、13 个同水平国家（Forbes et al., 2020）及中国台湾（Liou, 2020）以及 PISA 2015（OECD, 2016）；Martin et al. (2020) 调查 2000 余名中学生发现[[Load Reduction Instruction\|认知负荷减负教学]]（含显性教学）正向关联参与度与成绩 | 依赖学生自陈感知数据，无法直接确立[[Causality\|因果关系]]，但样本规模远超项目研究，适合识别关键影响因素供后续受控实验检验 |
 
 > [!sub-claim] 3. “受控实验太简单、不懂课堂复杂性”是对[[Experimental Research|实验设计]]的误解
 

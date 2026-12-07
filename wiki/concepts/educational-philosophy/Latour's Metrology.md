@@ -6,7 +6,7 @@ aliases:
 summary: "布鲁诺·拉图尔提出的技术科学概念，指通过将外部世界改造为接近实验室的条件，使实验室事实与机器得以在网络中流转的纳入过程，在教育研究中用于批判证据本位教育的知识应用假设。"
 type: concept
 domain: "educational-philosophy"
-related_count: 12
+related_count: 13
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -20,6 +20,7 @@ related_concepts:
   - "[[Evidence-Based Education]]"
   - "[[Discourse]]"
   - "[[Complexity Reduction]]"
+  - "[[Evidence-Based Medicine]]"
   - "[[Artefact]]"
   - "[[Paradigm]]"
   - "[[Epistemology]]"
@@ -68,7 +69,7 @@ updated: 2026-12-07
 > | 核心解释对象 | 技术科学事实与机器跨情境流转的社会条件 | 科学知识从实验室向外部实践的单向传递 | 开放递归符号系统中规律与秩序的形成方式 |
 > | 运作机制 | 改造外部情境、建造着陆跑道、纳入窄而长的科学网络 | 依靠研究知识本身的有效性直接应用于现场 | 缩减系统内行动者的可用选项空间 |
 > | 对“有效”的理解 | 实践现场已被重塑为接近实验室的受控环境 | 科学发现揭示了普适规律并指导专业行动 | 权力运作使开放系统趋近封闭可控状态 |
-> | 典型例证 | 法国农场的巴斯德化改造、医院作为半途之家 | 循证医学与循证农业推动进步的常规叙事 | 学校建筑隔离、学年课表、分级课程与考试制度 |
+> | 典型例证 | 法国农场的巴斯德化改造、医院作为半途之家 | [[Evidence-Based Medicine\|循证医学]]与循证农业推动进步的常规叙事 | 学校建筑隔离、学年课表、分级课程与考试制度 |
 
 ---
 

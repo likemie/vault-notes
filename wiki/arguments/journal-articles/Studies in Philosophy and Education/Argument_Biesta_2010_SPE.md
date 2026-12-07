@@ -32,6 +32,8 @@ related_concepts:
   - "[[Document]]"
   - "[[Home Environment]]"
   - "[[Professional Judgment]]"
+  - "[[Study Population and Sample]]"
+  - "[[Evidence-Based Medicine]]"
   - "[[Chain of Evidence]]"
   - "[[Necessary and Sufficient Conditions]]"
   - "[[Objectivism]]"
@@ -73,7 +75,7 @@ title: "Argument_Biesta_2010_SPE"
 argument_key: "Argument_Biesta_2010_SPE"
 argument_display_title: "Why 'what works' still won't work: From evidence-based education to value-based education"
 argument_kind: "journal-article"
-argument_related_count: 36
+argument_related_count: 38
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#dbeafe"
@@ -148,10 +150,10 @@ issuing_organization: ""
 > [!sub-claim] 1. 证据本用来支持判断，范围远大于科学真知
 
 > [!info] 专业实践与证据的直觉联结
-> 专业工作有别于一般职业，在于从业者宣称掌握“对人类生活有价值的专门知识与技能”（Freidson, 1994, p. 167），且工作目标总体上指向增进人类福祉。这一特征使专业行动应以可得的最佳证据为基础在直觉上极具吸引力，也难以想象完全反对接触证据的立场。
+> 专业工作有别于一般职业，在于从业者宣称掌握“对人类生活有价值的专门知识与技能”（Freidson, 1994, p. 167），且工作[[Study Population and Sample|目标总体]]上指向增进人类福祉。这一特征使专业行动应以可得的最佳证据为基础在直觉上极具吸引力，也难以想象完全反对接触证据的立场。
 
 > [!example] 案例一：循证实践从医学向教育等九类专业期刊的扩散
-> 循证实践理念于 20 世纪 90 年代初在医学领域率先兴起（Guyatt et al., 1992），此后迅速扩展至全球多国与众多专业领域（Wiseman, 2010）。仅从专门期刊名称即可窥见其跨领域渗透广度：从医疗健康类的 *The Journal of Evidence-Based Medicine*、*The Journal of Evidence-Based Healthcare*、*The Journal of Evidence-based Dental practice* 与 *Evidence Based Nursing*，延伸至社会工作与管理类的 *The Journal of Evidence-Based Social Work* 及 *Journal of Evidence Based Health Policy and Management*，再拓展至辅导指导类的 *The International Journal of Evidence Based Coaching and Mentoring*、图书情报类的 *The Journal of Evidence Based Library and Information Practice*，直至直接面向学校教育的 *The Journal of Evidence-Based Practices for Schools*。
+> 循证实践理念于 20 世纪 90 年代初在医学领域率先兴起（Guyatt et al., 1992），此后迅速扩展至全球多国与众多专业领域（Wiseman, 2010）。仅从专门期刊名称即可窥见其跨领域渗透广度：从医疗健康类的 *The Journal of [[Evidence-Based Medicine]]*、*The Journal of Evidence-Based Healthcare*、*The Journal of Evidence-based Dental practice* 与 *Evidence Based Nursing*，延伸至社会工作与管理类的 *The Journal of Evidence-Based Social Work* 及 *Journal of Evidence Based Health Policy and Management*，再拓展至辅导指导类的 *The International Journal of Evidence Based Coaching and Mentoring*、图书情报类的 *The Journal of Evidence Based Library and Information Practice*，直至直接面向学校教育的 *The Journal of Evidence-Based Practices for Schools*。
 
 > [!term] 证据的词源界定与真信念辩护
 > 循证讨论的起点需要回到“证据”一词的词源与认识论含义。《牛津袖珍现代英语词典》（2009）将证据定义为“表明某一信念或命题为真或有效的既有事实或信息集合”。若按传统认识论把知识界定为经辩护的真信念（justified true belief；尽管 Gettier (1963) 曾提出符合该定义却仍不构成知识的著名反例），则真假判断指向的是信念本身，证据承担的是为信念提供辩护理由的功能。

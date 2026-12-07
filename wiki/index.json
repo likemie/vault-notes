@@ -54413,6 +54413,16 @@
     "subtype": "organization"
   },
   {
+    "title": "National Academies of Sciences, Engineering, and Medicine",
+    "type": "fact",
+    "path": "wiki/facts/us/National Academies of Sciences, Engineering, and Medicine.md",
+    "aliases": [
+      "NASEM",
+      "美国国家科学、工程与医学院"
+    ],
+    "subtype": "organization"
+  },
+  {
     "title": "National Academy of Sciences",
     "type": "fact",
     "path": "wiki/facts/us/National Academy of Sciences.md",

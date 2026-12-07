@@ -2487,6 +2487,14 @@
     {
       "sentence": "正式证据清算机制过度集中于单次实验的内部效度与历史显著性，忽略了复杂学校系统的非线性动态、证据时效滞后、对照条件强度、实施保真度以及成本与用户体验，导致学区决策者在采购时普遍绕开正式文献，转向同伴推荐与本地试点。",
       "target": "wiki/concepts/research-methodology/Document.md"
+    },
+    {
+      "sentence": "两组典型封闭题分别评定小组、大组、一对一及自主学习等专业发展形式的帮助程度（1 = 完全无帮助，4 = 非常有帮助）以及对“我校 STAT 教练能够跟进落实请求”等陈述的认同度（1 = 强烈不同意，4 = 强烈同意）。",
+      "target": "wiki/concepts/competency-and-assessment/Learner Autonomy.md"
+    },
+    {
+      "sentence": "六类追踪数据同时盯住教师支持、课堂实景与州统考趋势",
+      "target": "wiki/concepts/instruction-pedagogy/Teacher Support for Students.md"
     }
   ]
 }

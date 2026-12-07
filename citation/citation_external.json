@@ -19587,6 +19587,8 @@
     "N. et al., 2006": "N. et al., 2006",
     "NAE (1964)": "NAE, 1964",
     "NAE, 1964": "NAE, 1964",
+    "NASEM (2021)": "NASEM, 2021",
+    "NASEM, 2021": "NASEM, 2021",
     "NCEE (2015)": "NCEE, 2015",
     "NCEE (2021)": "NCEE, 2021",
     "NCEE, 2015": "NCEE, 2015",
@@ -140760,6 +140762,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Zhang_2022_EPR.md",
         "wiki/persons/netherlands/Paul A. Kirschner.md"
       ],
       "title": "The inevitable duality of education: Cooperative higher education"
@@ -175052,6 +175055,21 @@
       ],
       "title": ""
     },
+    "NASEM, 2021": {
+      "aliases": [
+        "NASEM, 2021",
+        "NASEM (2021)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "NASEM, 2021"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/facts/us/National Academies of Sciences, Engineering, and Medicine.md"
+      ],
+      "title": ""
+    },
     "NCEE, 2015": {
       "aliases": [
         "NCEE, 2015",
@@ -175372,6 +175390,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Scandinavian Journal of Educational Research/Argument_Segerholm_Lindgren_Novak_2022_SJER.md",
         "wiki/concepts/instruction-pedagogy/Authentic Science Practices.md",
+        "wiki/facts/us/National Academies of Sciences, Engineering, and Medicine.md",
         "wiki/facts/us/National Research Council.md"
       ],
       "title": ""
