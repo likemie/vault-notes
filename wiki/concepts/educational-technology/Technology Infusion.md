@@ -65,7 +65,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-05-23
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---
@@ -122,8 +122,8 @@ updated: 2026-11-19
 > [!concept-proposition] 命题一｜技术融入属于交织硬件、课程与教学法的多组分复杂系统改革
 > **复杂系统属性与因果效应分离困境** 剖析技术融入在因果评估中的方法学特质，阐明技术作为中介载体与教学法、组织环境紧密交织的本质。
 >
-> > [!claim] Ross, S. M. and Morrison, G. R.
-> > **技术作为教学传递载体的系统性** 两位学者指出，教育技术研究长期陷入将“技术”视作单一独立干预的误区。在真实的学区与学校改革中，技术融入始终与教师专业发展、[[Personalized Learning|个性化学习]]策略、课程大纲调整及行政领导风格交织在一起。由于缺乏纯粹孤立的对照组，把所有技术项目打包合成单一[[Meta-analysis|元分析]]效应量必然会掩盖教学法差异；科学的评价必须将技术视作教学传递的复杂中介载体，采用[[Formative Assessment|形成性评价]]全面追踪各组件的协同演变。[[Argument_Ross_Morrison_2021_ECNUROE|(Ross & Morrison, 2021, pp. 113–115)]]
+> > [!claim] Ross, S. M. and Morrison, J. R.
+> > **技术作为教学传递载体的系统性** 两位学者指出，教育技术研究长期陷入将“技术”视作单一独立干预的误区。在真实的学区与学校改革中，技术融入始终与教师专业发展、[[Personalized Learning|个性化学习]]策略、课程大纲调整及行政领导风格交织在一起。由于缺乏纯粹孤立的对照组，把所有技术项目打包合成单一[[Meta-analysis|元分析]]效应量必然会掩盖教学法差异；科学的评价必须将技术视作教学传递的复杂中介载体，采用[[Formative Program Evaluation|形成性项目评价]]全面追踪各组件的协同演变。[[Argument_Ross_Morrison_2021_ECNUROE|(Ross & Morrison, 2021, pp. 113–115)]]
 
 ---
 
@@ -141,8 +141,8 @@ updated: 2026-11-19
 > > [!claim] Pellegrini, M. and Vivanet, G.
 > > **缺乏证据设计的大规模硬件普及陷阱** 两位学者考察意大利全国互动白板行动（[[Azione LIM]]）指出，政府投入巨额公共财政为中小学普及数字硬件，但因缺乏高质量教学整合设计与基于证据的教学法培训，最终在学业产出上收效微弱。盲目的技术配发若缺少对课堂深度互动的支撑，容易[[Alienation|异化]]为形式主义的高成本投入。[[Argument_Pellegrini_2021_ECNUROE|(Pellegrini & Vivanet, 2021, p. 27)]]
 >
-> > [!claim] Ross, S. M. and Morrison, G. R.
-> > **多维成效衡量与形成性评价框架** 严谨的项目评价表明，技术融入的教育效益不仅体现于考试分数，还体现在学生自主[[Student Motivation|学习动机]]增强、课外完成[[Homework|作业]]可及性改善、数字探究技能提升以及教师教学方法多样化等广泛维度。若在改革初期片面依据短期标准化测验成绩判定项目成败，将过早扼杀具备长远潜力的深层教学变革。[[Argument_Ross_Morrison_2021_ECNUROE|(Ross & Morrison, 2021, pp. 110–113, 123)]]
+> > [!claim] Ross, S. M. and Morrison, J. R.
+> > **多维成效衡量、课标上限与课堂管理挑战** 巴尔的摩郡公立学校 [[Students and Teachers Accessing Tomorrow|STAT]] 五年纵向评估表明，技术融入能显著推动课堂从教师主导转向伴随频繁数字工具使用的学生中心与差异教学，并提升教师支持满意度与改革基层存续力；但在州课程标准覆盖压力下，探究式与项目式等高阶策略面临时间与设计的实践上限，且设备入课堂会伴随玩游戏、上网与手机分心等课堂管理挑战（有经验的教师和学校可逐步缓解）。若在改革初期片面依据短期标准化测验成绩判定项目成败，将过早扼杀具备长远潜力的深层教学变革。[[Argument_Ross_Morrison_2021_ECNUROE|(Ross & Morrison, 2021, pp. 110–113, 118–119, 123)]]
 
 ---
 
@@ -156,7 +156,7 @@ updated: 2026-11-19
 ---
 
 > [!dev-timeline] 概念演变
-> - **1990 年代中后期 — 早期一对一笔记本试点与国家总蓝图奠基** 美国缅因州与北卡罗来纳州 Mooresville 学区开启一对一笔记本电脑进课堂试点；新加坡于 1997 年启动第一阶段教育信息技术总蓝图，注资二十亿新元确立生机比二比一与技术融入占三成课时的法定指标。[[Argument_Ross_Morrison_2021_ECNUROE|(Ross & Morrison, 2021, p. 114)]]; [[Argument_Gopinathan_2007_GSE|(Gopinathan, 2007, p. 58)]]
+> - **1990 年代中后期 — 早期一对一笔记本试点与国家总蓝图启动** 美国缅因州与北卡罗来纳州 Mooresville 学区开启一对一笔记本电脑进课堂试点；新加坡于 1997 年启动第一阶段教育信息技术总蓝图，注资二十亿新元确立生机比二比一与技术融入占三成课时的法定指标。[[Argument_Ross_Morrison_2021_ECNUROE|(Ross & Morrison, 2021, p. 114)]]; [[Argument_Gopinathan_2007_GSE|(Gopinathan, 2007, p. 58)]]
 > - **2000 年代 — 大规模硬件配备与缺乏证据的反思** 欧美各国大力普及多媒体教室与互动电子白板，意大利推行全国 Azione LIM 行动，然而由于缺乏教学整合与严谨因果证据，引发了对技术配发形式主义与低效益的广泛反思。[[Argument_Pellegrini_2021_ECNUROE|(Pellegrini & Vivanet, 2021, p. 27)]]
 > - **2010 年代 — 全学区深度整合与循证证据问责** 美国巴尔的摩学区推行 [[Students and Teachers Accessing Tomorrow|STAT]]（Students and Teachers Accessing Tomorrow）项目，强调课程、数字资源与教师教练深度协同；同时《每个学生成功法》（[[Every Student Succeeds Act|ESSA]]）出台，要求技术融入改革必须提供分级因果实证支持。[[Argument_Ross_Morrison_2021_ECNUROE|(Ross & Morrison, 2021, pp. 109–116)]]
 > - **2020 年代至今 — 智能技术生态与[[Man-Computer Symbiosis|人机协同]]深化** 随着自适应学习平台与[[Generative Artificial Intelligence|生成式人工智能]]普及，技术融入从外在屏幕辅助演进为人机协同探究，研究重点转向防范算法[[Cognitive Offloading|认知外包]]、维持[[Epistemological Vigilance|认识论警觉]]与发展高阶思维。
@@ -184,7 +184,8 @@ updated: 2026-11-19
 > | 研究 | 样本与情境 | 研究设计 | [[Variable\|变量]]或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
 > |---|---|---|---|---|---|---|
 > | [[Argument_Gopinathan_2007_GSE\|Gopinathan (2007)]] | 新加坡全国中小学（第一阶段信息技术总蓝图，1997–2002） | 宏观政策投入与全国实施指标追踪 | 生机比、财政专款投入、技术融入教学时间占比 | 财政统筹斥资 20 亿新元；生机比从 5:1 优化至 2:1；硬性要求数字技术整合占课堂教学时间的 30% | 官方统计指标 | 证实国家战略意志与巨额专款能够强力打破硬件瓶颈，确立技术融入的制度化基准（p. 58） |
-> | [[Argument_Ross_Morrison_2021_ECNUROE\|Ross and Morrison (2021)]] | 北卡罗来纳州 Mooresville 学区一对一笔记本项目 | 学区级准实验与多年追踪评估 | 数学与阅读标准化测验分数、数字作业完成率 | 短期内学生测验成绩无显著提升，但中期数学成绩提升 0.13 SD；家庭网络可及性与数字化作业提交率大幅上升 | $p < .05$ | 验证技术融入对学业成就的滞后显现规律与对学习生态的直接改变（p. 114） |
+> | [[Argument_Ross_Morrison_2021_ECNUROE\|Ross and Morrison (2021)]] | 北卡罗来纳州 Mooresville 学区一对一笔记本项目（引述 Hull & Duch, 2018） | 学区级准实验与多年追踪评估 | 数学与阅读标准化测验分数、数字作业完成率 | 短期内学生测验成绩无显著提升，但中期数学成绩提升 0.13 SD；家庭网络可及性与数字化作业提交率上升 | 统计显著 | 验证技术融入对学业成就的滞后显现规律，同时研究者承认无法剥离具体生效组件（p. 114） |
+> | [[Argument_Ross_Morrison_2021_ECNUROE\|Ross and Morrison (2021)]] | 美国巴尔的摩郡公立学校 STAT 全学区技术整合（2014–2019，10 学期每学期 10–37 校） | 五年多源[[Formative Program Evaluation\|形成性项目评价]]（课堂观察、问卷、访谈与 PARCC 趋势） | 课堂教学转型、教师支持满意度与 PARCC 熟练度趋势 | 累计 1,162 次 20 分钟课堂观察（评分者一致性 $\alpha = .972$）；教师问卷三年回应 2,209 / 1,798 / 1,901 人；学区整体 PARCC 熟练率低于 40% 且跨年级呈混合趋势 | 未做显著性检验（分类熟练度趋势比较） | 证实多源形成性评价支撑学生中心转型与跨越领导更替的基层存续，但无法证明独立因果提分效应（pp. 116–119） |
 
 ---
 

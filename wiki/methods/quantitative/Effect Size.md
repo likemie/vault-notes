@@ -132,7 +132,7 @@ related_instruments:
 confidence: high
 status: active
 created: '2026-05-01'
-updated: 2026-12-04
+updated: 2026-12-07
 ---
 
 ---
@@ -319,3 +319,4 @@ updated: 2026-12-04
 > - [[Argument_Kremers_2014_CooperativeLearning|Kremers (2014)]] — 解析[[Cooperative Learning|合作学习]]效应量（$d = 0.41\text{–}0.59$）在成就测度窄化下的解释局限，并论证单一因子效应量不可简单算术相加，须置于非加性“强效因子束”交互机制中理解（pp. 78–79, 82–84）。
 > - [[Argument_Reiss_Bernhard_2014_MathematicsEducation|Reiss and Bernhard (2014)]] — 剖析算术平均汇总正负效应量如何掩盖问题本位学习在深层理解与浅层概念上的结果分化（pp. 90, 95–96）。
 > - [[Argument_Pant_2014_VisibleEvidence|Pant (2014)]] — 剖析双变量效应量 $d$ 排斥多层纵向研究的简化代价（Cooper et al., 2006 对比 Trautwein et al., 2009），并以直接教学加权重算（$0.59 \to 0.39$）揭示未加权均值敏感性（pp. 137–139, 143–144）。
+> - [[Argument_Cowen_2015_CHESS|Cowen et al. (2015)]] — 从因果外推视角指出平均效应量掩盖亚群体正负分化，并批评 EEF 工具包仅以平均进步月数呈现效应而缺失研究间离散度指标（pp. 5–6, 15–16）。

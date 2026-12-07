@@ -53,7 +53,7 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-05-23'
-updated: 2026-11-11
+updated: 2026-12-07
 ---
 
 ---
@@ -111,7 +111,7 @@ updated: 2026-11-11
 > **过程透明性与形成性反馈机制** 阐述逻辑模型如何打破黑箱断裂，建立从微观教学变革到宏观成效的阶梯性因果预期。
 
 > [!claim] [[Argument_Ross_Morrison_2021_ECNUROE|Ross and Morrison (2021)]]
-> **阶梯式假设外显与双向反馈假说** 史蒂文·罗斯（Steven M. Ross）与加里·[[Keith Morrison|莫里森]]（Gary R. Morrison）在评价巴尔的摩县公立学区 [[Students and Teachers Accessing Tomorrow|STAT]] [[Technology Infusion|技术融入]]改革时指出，复杂教育干预的效果展现为多阶段渐进积累过程，沿着专业培训、教学环境改善、课堂技术应用、学生主动参与再到高阶素养提升的链条逐步推进，不同于单一维度的即时测试分值变化。逻辑模型的根本价值在于促使各方利益相关者共同明确每个阶段的出现时序与观察指标，避免过早将缺乏显著成绩增益武断归咎于项目失效。更重要的是，逻辑模型建立了从形成性评估数据回流到投入与实施过程的双向调控机制，成为推动[[Absorptive Capacity|组织吸收能力]]与循证持续改进的基准桥梁。[[Argument_Ross_Morrison_2021_ECNUROE|(Ross & Morrison, 2021, pp. 115, 121–124)]]
+> **阶梯式假设外显与双向反馈假说** 史蒂文·罗斯（Steven M. Ross）与詹妮弗·莫里森（Jennifer R. Morrison）在评价巴尔的摩郡公立学校 [[Students and Teachers Accessing Tomorrow|STAT]] [[Technology Infusion|技术融入]]改革时指出，复杂教育干预的效果展现为多阶段渐进积累过程，沿着专业培训、课堂环境与教学实践改善、数字内容使用、学生主动参与再到学业成就提升的链条逐步推进，不同于单一维度的即时测试分值变化。在《每个学生都成功法案》（[[Every Student Succeeds Act|ESSA]]）四级证据体系中，基于研究构建清晰的逻辑模型本身亦构成第四级“理论依据展示”的法定标准。外部评价者与利益相关者共同建构逻辑模型，有助于建立分阶段预期、防止各方过早从投入跳向提分期待，并形成从形成性评估数据向左回流至投入与实施过程的双向调控机制，进而提升[[Absorptive Capacity|组织吸收能力]]。[[Argument_Ross_Morrison_2021_ECNUROE|(Ross & Morrison, 2021, pp. 109, 115, 121–124)]]
 
 ---
 
@@ -135,7 +135,7 @@ updated: 2026-11-11
 > - **1970s — Suchman 与 Weiss 提出项目理论构想** 评估学者反思传统“黑箱评价”模式，提出应深入探寻干预方案发生作用的内部机制与逻辑步骤。
 > - **1990s — 美国政府绩效与成果法案推动逻辑模型制度化** 联邦政府要求公共项目制定清晰的投入、活动、产出与结果指标，逻辑模型在非营利与公共行政领域被广泛采纳。
 > - **2004 — W.K. Kellogg 基金会发布《逻辑模型开发指南》** 系统确立“计划工作-预期结果”二分框架与系统因果图式标准，成为国际项目评价的核心规范。
-> - **2010s–2020s — 进入教育循证改革与形成性项目评价** 史蒂文·罗斯与加里·莫里森（[[Argument_Ross_Morrison_2021_ECNUROE|Ross & Morrison, 2021]]）将逻辑模型应用于大规模教育技术融入项目的纵向形成性评价中，牛津大学与 UIDP（[[Argument_OxfordUIDP_2019_UIPartnerships|Oxford & UIDP, 2019]]）将其拓展至产学研发伙伴关系绩效治理。
+> - **2010s–2020s — 进入教育循证改革与形成性项目评价** 史蒂文·罗斯与詹妮弗·莫里森（[[Argument_Ross_Morrison_2021_ECNUROE|Ross & Morrison, 2021]]）将双向反馈逻辑模型应用于大规模教育技术融入项目的纵向形成性评价中，牛津大学与 UIDP（[[Argument_OxfordUIDP_2019_UIPartnerships|Oxford & UIDP, 2019]]）将其拓展至产学研发伙伴关系绩效治理。
 
 ---
 

@@ -82,7 +82,7 @@ related_facts:
 confidence: high
 status: draft
 created: 2026-05-23
-updated: 2026-11-11
+updated: 2026-12-07
 ---
 
 ---
@@ -95,7 +95,7 @@ updated: 2026-11-11
 > - **理论用途** 解释为何单纯向学校单向推送高严密性科研成果（Push）无法自发诱致教学变革，揭示接收端组织使能条件在知识有效转化中的瓶颈性制约。
 > - **适用边界** 吸收能力深嵌于组织结构与人际网络中，不等于个体员工的孤立智力或单一检索技能；亦不能被简单化为一种可以脱离情境独立测度的静态技术指标。
 
-> [!citation-card] Cohen & Levinthal 论吸收能力奠基定义
+> [!citation-card] Cohen & Levinthal 论吸收能力原初定义
 > 组织识别新外部信息的价值、吸收同化该信息并将其应用于商业目的的能力，对于企业的创新能力至关重要。（Cohen & Levinthal, 1990, p. 128）
 >
 > *The ability of a firm to recognize the value of new, external information, assimilate it, and apply it to commercial ends is critical to its innovative capabilities.*
@@ -148,7 +148,7 @@ updated: 2026-11-11
 > **认知基础与沟通通道机制** 探讨为何外部知识无法直接发挥效益，论证组织内部已有知识积累与开放沟通在吸收转化中的先决条件作用。
 
 > [!claim] Cohen & Levinthal; Ross & Morrison; Glitz & Meyersson
-> **认知存量与沟通先决性** 外部知识的潜在价值绝不能脱离接收组织的吸收能力而独立存在。韦斯利·科恩（Wesley Cohen）与丹尼尔·[[Ben Levin|莱文]]萨尔（Daniel Levinthal）指出，组织吸收新知识的能力高度依赖其先前已有的相关知识积累；没有足够的认知存量，组织甚至无法识别前沿知识的价值。史蒂文·罗斯（Steven Ross）与加里·[[Keith Morrison\|莫里森]]（Gary Morrison）在学区改革评价中进一步证实，若学区各部门之间缺乏开放的沟通渠道与共享的[[Logic Model\|逻辑模型]]，即便外部评价报告质量再高，也会被彻底束之高阁；在[[Technological Catch-up|技术追赶]]分析中同样证实，唯有与先进技术差距较小、具备认知基础的行业才能有效消化外部情报。[[Argument_Ross_Morrison_2021_ECNUROE\|(Ross & Morrison, 2021, pp. 122–124)]]；[[Argument_Glitz_2020_AmEconRev\|(Glitz & Meyersson, 2020, p. 1096)]]
+> **认知存量与沟通先决性** 外部知识的潜在价值绝不能脱离接收组织的吸收能力而独立存在。韦斯利·科恩（Wesley Cohen）与丹尼尔·[[Ben Levin|莱文]]萨尔（Daniel Levinthal）指出，组织吸收新知识的能力高度依赖其先前已有的相关知识积累；没有足够的认知存量，组织甚至无法识别前沿知识的价值。史蒂文·罗斯（Steven M. Ross）与詹妮弗·莫里森（Jennifer R. Morrison）结合巴尔的摩郡公立学校 [[Students and Teachers Accessing Tomorrow|STAT]] 项目与 Farrell et al. (2019) 的框架指出，学区能否将外部评价转化为改进行动，取决于关键伙伴对项目的清晰理解、开放沟通以及支持性领导；具备较高吸收能力的学区能够持续接纳形成性反馈并推动项目在领导层更替后延续，而缺乏上述条件时高质量评估报告也容易被束之高阁。在[[Technological Catch-up|技术追赶]]分析中同样证实，唯有与先进技术差距较小、具备认知基础的行业才能有效消化外部情报。[[Argument_Ross_Morrison_2021_ECNUROE\|(Ross & Morrison, 2021, pp. 122–124)]]；[[Argument_Glitz_2020_AmEconRev\|(Glitz & Meyersson, 2020, p. 1096)]]
 
 ---
 
@@ -159,7 +159,7 @@ updated: 2026-11-11
 > **组织使能与需求端吸收** 在基础教育循证改革中，单向学术成果推送（Push）假定教师能自动将学术研究发现转化为教学实践，这种线性假设遭遇了大面积失败。[[Mark Rickinson\|马克·里金森]]（Mark Rickinson）与米格尔·托雷斯（Miguel Torres）等学者证实，中小学一线实践者普遍面临质量判断信心匮乏与检索困难等吸收短板，更遭遇压倒性的时间赤字挤压；唯有通过[[School Leadership\|学校领导]]者的躬身示范、制度化[[Professional Learning Community\|专业学习共同体]]（PLCs）以及刚性排程工时保障，才能实质提升学校的组织吸收能力，完成从被动接收到主动需求牵引（Pull）的实践模式转变。[[Argument_Rickinson_2022_UsingResearchWell\|(Rickinson, Walsh, et al., 2022, pp. 183–187, 191–195)]]；[[Argument_Torres_2022_KMModels\|(Torres, 2022b, pp. 43–45)]]
 >
 > [!claim] Steiner-Khamsi et al.; McLean & Gargani
-> **系统财政与规划吸收能力制约微观实验规模化** 在公共教育政策全生命周期中，微观实验干预（如小型[[Randomised Controlled Trials|随机对照试验]]）即便证明了受控状态下的局部有效性，向庞大国家公立教育系统推广时仍普遍面临落地断裂。吉塔·施泰纳-哈姆西（[[Gita Steiner-Khamsi]]）等学者指出，由于缺乏针对中观政策规划、国家公立教育系统财政吸收能力（Fiscal Absorptive Capacity）、教师工作负荷以及基层行政协调的研究支持，实验干预在规模化（向上拓展与向外拓展）过程中往往因系统吸收能力不足而失效，凸显了系统级与组织级吸收能力在政策落地全周期中的刚性约束。[[Argument_Steiner-Khamsi_2024_UNESCO\|(Steiner-Khamsi, Faul, et al., 2024, pp. 17–18)]]
+> **系统财政与规划吸收能力制约微观实验规模化** 在公共教育政策全生命周期中，微观实验干预（如小型[[Randomised Controlled Trials|随机对照试验]]）即便证明了受控状态下的局部有效性，向庞大国家公立教育系统推广时仍普遍面临落地断裂。吉塔·施泰纳-哈姆西（[[Gita Steiner-Khamsi]]）等学者指出，由于缺乏针对中观政策规划、国家公立教育系统财政吸收能力（Fiscal Absorptive Capacity）、教师工作负荷以及基层行政协调的研究支持，实验干预在规模化（向上拓展与向外拓展）过程中往往因系统吸收能力不足而失效，凸显了系统级与组织级吸收能力在政策落地全周期中的结构制约。[[Argument_Steiner-Khamsi_2024_UNESCO\|(Steiner-Khamsi, Faul, et al., 2024, pp. 17–18)]]
 
 ---
 
@@ -190,12 +190,12 @@ updated: 2026-11-11
 ---
 
 > [!dev-timeline] 概念演变
-> - **1990 — 工业研发创新领域的奠基** 韦斯利·科恩（Wesley Cohen）与丹尼尔·莱文萨尔（Daniel Levinthal）发表《吸收能力：学习与创新的新视角》，奠定组织识别、吸收与应用外部知识的三维[[Analytic Framework\|分析框架]]。
+> - **1990 — 工业研发创新领域的提出** 韦斯利·科恩（Wesley Cohen）与丹尼尔·莱文萨尔（Daniel Levinthal）发表《吸收能力：学习与创新的新视角》，确立组织识别、吸收与应用外部知识的三维[[Analytic Framework\|分析框架]]。
 > - **2002 — 潜在与实现吸收能力的分化** 沙哈拉与乔治（Zahra & George, 2002）将吸收能力重新构架为“潜在吸收能力”（获取与消化）与“实现吸收能力”（转化与利用），深化了组织知识转化的过程论模型。
 > - **2018 — 宏观国家治理与[[Public Dynamic Capabilities|公共部门动态能力]]扩展** 玛丽安娜·[[Mariana Mazzucato|马祖卡托]]（[[Argument_Mazzucato_2018_ICC|Mazzucato, 2018, p. 808]]）将吸收能力与机构学习（Institutional Learning）引入国家创新治理与公共部门能力分析，论证政府与高校管理机构唯有在持续投资与实验探索中积累内生吸收能力，才能摆脱对外部咨询机构的[[Cognitive Deskilling|去技能化]]依赖并有效引领使命导向转型。
 > - **2019 — 德语区教育[[Transfer Science|转移科学]]与微观[[Organizational Culture|组织文化]]土壤** 曼尼蒂乌斯与范霍尔特（[[Argument_Manitius_vanHolt_2019_BzS\|Manitius & van Holt, 2019]]）在确立教育科学作为[[Transfer Science\|转移科学]]（Transferwissenschaft）的学科对话中，系统反思了各类清算机构（[[Educational Evidence Clearinghouses|Clearinghouse]]）被动供给的局限，强调转移成效从根本上受制于单体学校现场的微观组织文化土壤与异质吸收能力（Absorptionskapazität），主张依托全周期教师教育与中层研训机构重塑吸收转化生态。
 > - **2020 — 宏观经济与[[Technological Catch-up|技术追赶]]中的经验确证** 格利茨与迈尔森（[[Argument_Glitz_2020_AmEconRev\|Glitz & Meyersson, 2020]]）基于冷战时期东德工业间谍数据，证实只有接近西德技术前沿的行业才能有效消化科技情报，实证确立了认知距离对吸收能力的决定作用。[[Argument_Glitz_2020_AmEconRev\|(Glitz & Meyersson, 2020, p. 1096)]]
-> - **2021 — K-12 教育学区改革评价吸纳** 罗斯与[[Keith Morrison\|莫里森]]结合巴尔的摩 [[Students and Teachers Accessing Tomorrow\|STAT]] 项目，将吸收能力引入教育行政与评价利用，揭示项目理解与开放沟通对评价证据转化的支撑。[[Argument_Ross_Morrison_2021_ECNUROE\|(Ross & Morrison, 2021, pp. 122–124)]]
+> - **2021 — K-12 教育学区改革评价吸纳** 罗斯与莫里森结合巴尔的摩郡公立学校 [[Students and Teachers Accessing Tomorrow\|STAT]] 项目，将吸收能力引入教育行政与评价利用，揭示项目理解、开放沟通与支持性领导对评价证据持续转化为改进的支撑作用。[[Argument_Ross_Morrison_2021_ECNUROE\|(Ross & Morrison, 2021, pp. 122–124)]]
 > - **2022 — [[Push and Pull Models of Knowledge Mobilisation\|知识动员推拉模型]]与学校使能生态** [[Monash Q Project\|莫纳什 Q 项目]]与 [[OECD]] [[Knowledge Mobilisation\|知识动员]]模型将吸收能力确立为克服单向供给推送偏误的核心支柱，量化揭示时间赤字与领导示范对学校吸收能力的决定性影响。[[Argument_Torres_2022_KMModels\|(Torres, 2022b, pp. 43–45)]]；[[Argument_Rickinson_2022_UsingResearchWell\|(Rickinson, Walsh, et al., 2022, pp. 183–187)]]
 > - **2024 — 公共教育政策全生命周期与中观系统吸收能力瓶颈** 施泰纳-哈姆西等学者（[[Argument_Steiner-Khamsi_2024_UNESCO\|Steiner-Khamsi, Faul, et al., 2024, pp. 17–18]]）在[[UNESCO|联合国教科文组织]]全球教育[[Research Utilization|研究利用]]报告中，揭示了微观实验干预向国家公立系统推广时的中观规划赤字，指出国家公立教育系统的财政吸收能力（Fiscal Absorptive Capacity）、教师工作负荷承受度与行政协调架构，是制约微观有效证据规模化落地的核心瓶颈。
 

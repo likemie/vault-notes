@@ -2470,5 +2470,11 @@
       "sentence": "**90%** 一位受访教师估算的日常课堂教学时间占比，凸显研读与转化研究证据的时间挤压（p.",
       "target": "wiki/concepts/university-industry-collaboration/Translational Research.md"
     }
+  ],
+  "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Ross_Morrison_2021_ECNUROE.md": [
+    {
+      "sentence": "**对象** 美国联邦循证教育政策下的正式证据审查机制，以及马里兰州巴尔的摩郡公立学校（Baltimore County Public Schools, BCPS）全学区技术整合项目师生共赴未来（Students and Teachers Accessing Tomorrow, STAT）五年纵向形成性评价案例。",
+      "target": "wiki/concepts/competency-and-assessment/Formative Assessment.md"
+    }
   ]
 }

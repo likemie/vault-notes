@@ -190,7 +190,7 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-05-01'
-updated: 2026-12-04
+updated: 2026-12-07
 ---
 
 ---
@@ -467,7 +467,7 @@ updated: 2026-12-04
 > - [[Tennessee STAR Project 1985-1989]] — 最受推崇的[[Class Size|班额]] RCT 实验，揭示实验结论在向全州推广中因教师质量混淆而外推失效。[[Argument_Wiliam_2019_ERE|(Wiliam, 2019, p. 6)]]
 > - [[California Class Size Reduction 1996]] — 全州小班化改革中教师质量稀释成为关键混淆机制的政策反思案例。
 > - [[Students and Teachers Accessing Tomorrow]] — [[Technology Infusion|技术整合]]改革中证据解释受制于政治与经济多流交互的混战案例。
-> - [[Argument_Ross_Morrison_2021_ECNUROE|Ross and Morrison (2021)]] — 深度解析 ESSA 2015 四级[[Evidence Standards|证据标准]]的设计逻辑与实践成效。
+> - [[Argument_Ross_Morrison_2021_ECNUROE|Ross and Morrison (2021)]] — 剖析 ESSA 四级证据标准下正式审查缺失成本与实施信息的盲点，并以巴尔的摩 STAT 案例揭示利益相关者价值排序对证据解读的主导作用。
 
 > [!case] 澳大利亚与新西兰：[[Visible Learning]] 理念的政策嵌入与治理反思
 > 澳新两国通过国家课程重构与行政问责，将[[John Hattie|哈蒂]]可见学习与 EBE 逻辑深植于教育治理体系。
@@ -539,3 +539,4 @@ updated: 2026-12-04
 > - [[Argument_Zhao_2017_JEC|Zhao (2017)]] — 论证循证教育从医学借鉴了 RCT 却系统忽视了对干预[[Side Effects|副作用]]的检验。
 > - [[Argument_Brugelmann_2014_LocalPractice|Brügelmann (2014)]] — 批判循证教育对循证医学萨克特三维模型的窄化，论证大样本统计均值的极高离散度制约行政干预，确立一线教师在本土课堂的个案探究与反思性实验主体地位。
 > - [[Argument_Pant_2014_VisibleEvidence|Pant (2014)]] — 结合伯林纳三重复杂性界定教育元分析的描述与探索定位，通过家庭作业与直接教学案例揭示统计简化及二阶无加权敏感性，倡导打破元分析的证据垄断（pp. 134–145）。
+> - [[Argument_Ross_Morrison_2021_ECNUROE|Ross and Morrison (2021)]] — 剖析美国 ESSA 循证审查在反事实强度、实施保真度与决策实用信息上的缺口，结合 STAT 案例论证价值排序如何改写复杂改革证据的解读。
