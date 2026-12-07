@@ -179,6 +179,9 @@ updated: 2026-12-07
 > [!claim] [[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald and Nevill (2021, pp. 55–56)]]
 > **能力分流决策刚性与自然变异准实验转向** 混合能力分组与基于能力的分轨分流（setting and streaming）属于学校深层的内生组织决策。[[Education Endowment Foundation\|教育捐赠基金会]]（Education Endowment Foundation, EEF）资助开展的“混合能力分组 vs 能力分组分流”大规模随机对照试验（Randomised Controlled Trials, RCT）因学校坚决拒绝被随机分配教学组织形态而遭遇彻底的招募失败（Roy et al., 2014）。这一实证挫败推翻了将所有政策问题均诉诸 RCT 验证的教条，促使 EEF 于 2019 年设立“研究[[School Choice\|学校选择]]（[[Researching School Choices]]）”专门资助序列，转向利用现实教育生态中客观存在的自然变异（natural variation），采用准[[Experimental Research|实验设计]]（Quasi-Experimental Designs, QEDs）评估能力分组政策对学生学业产出与弱势群体的真实因果影响。
 
+> [!claim] [[Argument_Wiliam_2019_ERE|Wiliam (2019)]]
+> **教师质量混淆与既有分组结论的临时性** 能力分组研究的因果归因高度受制于教师质量这一强混淆变量。由于高效教师对低成就学生具有尤甚的提升作用（Slater et al., 2012），若采取能力分组的学校习惯性地将最优教师配置给高成就班级，观测到的平均成绩下滑便可能是师资分配效应所致。即便在采用[[Difference-in-Differences|双重差分]]等准实验设计的研究中（Boaler et al., 2000; Wiliam & Bartholomew, 2004），若设计阶段未直接测量教师质量，新证据出现后原有“能力分组降低成就”的结论亦会失去确定性；反之，若在能力分组的同时将最高效教师配置给低成就组，完全可能产生截然不同的结果。[[Argument_Wiliam_2019_ERE|(Wiliam, 2019)]]
+
 ---
 
 > [!concept-proposition] 命题五｜分轨学制的长期因果惩罚取决于初中后转轨通道的制度化通透性
@@ -388,6 +391,7 @@ updated: 2026-12-07
 > | [[Argument_Ertl_2006_ORE\|Ertl (2006)]] | 德国中等教育[[Tripartite School System\|三轨学制]]（PISA 2000 与 2003 追踪） | 政策话语分析与跨国评估实证二次分析 | 三轨制分流（Tripartite Tracking）、家庭 [[Socioeconomic Status\|SES]] 方差解释力、分轨学业差距 | 10 岁过早选拔分流；家庭背景对阅读成绩方差解释力达 **17%**（经合组织均值 **8%**）；同等学力下高阶层读文法高中几率达工薪阶层 **5 倍**；PISA 2003 阅读总分从 484 微升至 491 分，但增益完全为文理中学独占，主要中学停滞不前 | 官方评估统计与大样本跨国对比 | 证实早期分轨将家庭背景固化为阶层隔离；后 PISA 改革以产出标准回避学制重构禁忌，反向加剧轨间不平等 |
 > | [[Argument_Dustmann_2017_EconJ\|Dustmann et al. (2017)]] | 德国社会保障管理数据（IABS，1961–1976 年出生男性追踪至 30–47 岁）与学校普查数据 | 基于法定入学截止日期的[[Regression Discontinuity Design\|断点回归设计]]（RDD）与两阶段最小二乘法（2SLS） | 初中分轨（14岁就读文法中学）、长期经验校正对数日薪、就业天数、失业率及最终学历 | 7月出生较6月出生在14岁读文法中学概率高 **5.2%**，但在22岁完成普通高中毕业率仅高 **2.0%**；计入专科高级中学（Fachoberschule）后大学准入资格差异降为 **-0.1%**（完全抹平）；初中分轨对长期经验校正对数日薪影响为 **-0.001** 至 **0.0003**；失业率与就业天数均无显著差异 | 多模型规范下系数均在 0 附近且标准误约 0.001（$p > 0.1$） | 证实分轨制若内置健全的后期转轨通道（[[Educational Permeability\|学制通透性]]），初中阶段因信息不完全造成的边际学生错配不会造成终身劳动力市场与受教育水平损失。 |
 > | [[EEF Teaching and Learning Toolkit\|EEF Toolkit]]（Setting and Streaming 专题，2021） | 英格兰及国际中等学校能力分组[[Meta-analysis\|元分析]]与长期试验数据池 | 循证清算综合元分析与试验长期追踪 | 单科分组与全科分流（Setting and Streaming）对学业产出与阶层差距的影响 | 总体学业增益几乎为零（0 个月）；对处于低轨的弱势学生产生净损害（$-1$ 个月学业倒退），低轨学生普遍遭遇教学降阶与师资边缘化；高阶学生微弱获益以加剧群体间差距为代价 | 累积证据安全性评定为低至中等 | 证实能力分流不仅无助于整体学业提升，反倒是制度化扩大贫富差距与阶层隔离的组织手段 |
+> | Boaler et al. (2000); Wiliam and Bartholomew (2004); [[Argument_Wiliam_2019_ERE\|Wiliam (2019)]] | 英格兰东南部 6 所中学约 1,000 名学生（追踪 5 年） | 双重差分准实验与方法学再评估 | 同质能力分组 vs 混班教学；教师质量效应（对照 Hanushek & Rivkin, 2010） | 原研究显示能力分组降低数学成就；后以教师质量 1 SD 对应学生成就 0.15 SD（50 名教师中最优与最差进度差 6 个月 vs 2 年）重估，因未测师资分布使原归因不再明确 | 原研究未收集教师质量直接测量 | 说明未控制教师质量的能力分组研究（含未随机且无师资测量的 EEF 2019 项目）无法区分分组效应与师资分配效应 |
 
 ---
 
@@ -427,4 +431,5 @@ updated: 2026-12-07
 > - [[Argument_Rolff_2014_SchoolStructure|Rolff (2014)]] — 指出综合制英语国家能力分组结论不可否定德国多轨结构效应，援引 PISA 与 IGLU 证实早期分流加剧选择性（pp. 67–72）。
 > - [[Argument_Kremers_2014_CooperativeLearning|Kremers (2014)]] — 辨析《[[Visible Learning|可见的学习]]》英语综合制学校样本边界，驳斥“教师决定论下德国分轨体制无关紧要”的简化推论（p. 79）。
 > - [[Argument_Dustmann_2017_EconJ|Dustmann et al. (2017)]] — 依托德国入学截止日断点回归设计，证实初中后逆向转轨机制消解了边缘学生长期工资与学历惩罚。
+> - [[Argument_Wiliam_2019_ERE|Wiliam (2019)]] — 反思英格兰 6 校五年双重差分能力分组研究，论证未控制教师质量将使分组因果结论无法与师资分配效应区分。
 

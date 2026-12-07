@@ -271,7 +271,7 @@ updated: 2026-12-07
 > [!debates] 学术争议
 >
 > > [!axis] 个体技能测度 vs 专业德性与[[Knowledge Integration\|知识整合]]
-> > 传统实证研究往往将研究素养简化为可通过标准化测试或培训提升的个体技能，并将其作为诊断教师能力缺陷的指标；批判学者与 [[Quality Use of Research Evidence Framework\|QURE]] 框架则主张研究素养是一种实践德性与个体使能，必须置于学校生态与知识整合[[Zhongkao|中考]]量。
+> > 传统实证研究往往将研究素养简化为可通过标准化测试或培训提升的个体技能，并将其作为诊断教师能力缺陷的指标；批判学者与 [[Quality Use of Research Evidence Framework\|QURE]] 框架则主张研究素养是一种实践德性与个体使能，必须置于学校生态与知识整合中考量。
 > >
 > > - **Williams and Coles (2007); Brown and Zhang (2016)** 侧重测量个体教师的信息素养与研究态度。
 > > - **[[Argument_Kazanci_Tinmaz_Sezgin_2023_SO\|Kazancı Tınmaz & Sezgin (2023)]]** 主张将意识、态度、知觉技能与外显使用统整建模，通过[[Theory of Planned Behavior\|计划行为理论]]解释态度向行为转化的知觉控制中介机制。
@@ -279,6 +279,7 @@ updated: 2026-12-07
 > > - **[[Argument_Rickinson_2022_EducRes\|Rickinson, Cirkony, et al. (2022)]]** 强调研究素养必须从孤立技能转向支撑适切证据与深思熟虑参与双核融合的个体使能构件，并与组织领导力和反思文化深度互构。
 > > - **[[Argument_Hagevold_Forsstrom_Keles_2026_ERR\|Hagevold et al. (2026)]]** 强调若脱离组织与系统的可持续结构与信任机制，单靠提升个体研究素养无法促成深度[[Research Utilization\|研究使用]]。
 > > - **[[Argument_Burns_Schuller_2022_BrokerageAgencies\|Burns and Schuller (2022)]]** 指出若将研究素养的培养局限于一线教师，而忽视掌握顶层资源的公职政策制定者，极易造成政策层面的“系统性脱责”；公职人员若缺乏批判素养，易使国家问责与科研拨款沦为商业利益俘获的工具。
+> > - **[[Argument_Wrigley_2019_ERE\|Wrigley and McCusker (2019)]]** 批判教育捐赠基金会（EEF）与 ResearchED 以“研究素养”为名推广处方化、单维度证据观，主张真正的研究素养应包含聚焦观察、提出假设、反思数据与澄清教育目的及概念（pp. 123–124）。
 
 ---
 
@@ -290,6 +291,7 @@ updated: 2026-12-07
 > - [[Argument_Mausethagen_2025_ERR\|Mausethagen et al. (2025)]] — 系统审视了 30 年来将研究素养作为个体赤字指标的文献倾向，主张转向以多源[[Knowledge Integration\|知识整合]]与专业规范为支撑的专业敏感型概念化。
 > - [[Argument_Burns_Schuller_2022_BrokerageAgencies\|Burns and Schuller (2022)]] — 提出在公职人员培训与教师教育中双轨推进批判性研究素养，批判单一量化指标迷信，将[[Scientific Literacy\|科学素养]]捍卫为公民基本民主权利。
 > - [[Argument_Kelly_2025_ROE\|Kelly et al. (2025)]] — 跨国比较[[Qualitative Research\|质性研究]]揭示商业中介轰炸与高利害问责导致校长批判性研究素养被压抑并产生二手摘要依赖，论证制度化[[Practitioner Enquiry\|实践者探究]]（Practitioner Enquiry）是培育批判素养的关键支撑。
+> - [[Argument_Wrigley_2019_ERE\|Wrigley and McCusker (2019)]] — 批判将研究素养窄化为消费预设“有效干预”清单的倾向，重申聚焦观察、假设检验与概念澄清的批判性探究传统（pp. 123–124）。
 
 ---
 
