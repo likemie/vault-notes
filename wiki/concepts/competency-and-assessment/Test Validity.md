@@ -45,7 +45,7 @@ updated: 2026-12-07
 ---
 
 > [!def] Test Validity
-> 测验效度（Test Validity）指教育测验与评估工具在多大程度上实现了设计目的，即准确测量了目标[[Construct|构念]]、内容或能力，并使从测验分数中作出的解释与推断站得住脚。现代心理测量学进一步指出，效度并非测验工具自身的固有属性，而是基于特定程序所得数据作出的推论属性。测验效度是一个多种效度证据组合论证的体系，要求测验内容、分数解释与使用后果均经得起方法论审查。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch10|(Cohen et al., 2011, Ch. 10, p. 225)]]; [[Argument_Wiliam_2019_ERE|(Wiliam, 2019)]]
+> 测验效度（Test Validity）指教育测验与评估工具在多大程度上实现了设计目的，即准确测量了目标[[Construct|构念]]、内容或能力，并使从测验分数中作出的解释与推断站得住脚。现代心理测量学进一步指出，效度归属于基于特定程序所得数据作出的推论，独立于测验工具自身。测验效度是一个多种效度证据组合论证的体系，要求测验内容、分数解释与使用后果均经得起方法论审查。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch10|(Cohen et al., 2011, Ch. 10, p. 225)]]; [[Argument_Wiliam_2019_ERE|(Wiliam, 2019)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 检验测验是否真正测量了宣称要测量的对象，以及基于测验分数作出的能力判断与使用推断是否成立。
@@ -53,7 +53,7 @@ updated: 2026-12-07
 > - **边界** 测验效度是通用效度概念在测验与评估情境中的具体应用；陪审团效度与系统效度主要出现在测验[[Document|文献]]中，其余类型同样适用于更广泛的测量场景。
 
 > [!citation-card|notitle] 关键表述
-> 人们验证的并非测验本身，而是对来自特定程序的数据的解释。[[Argument_Wiliam_2019_ERE|(Wiliam, 2019)]]
+> 人们验证的是对来自特定程序的数据作出的解释，与测验工具自身有别。[[Argument_Wiliam_2019_ERE|(Wiliam, 2019)]]
 >
 > *One validates, not a test, but an interpretation of data arising from a specified procedure.* (Cronbach, 1971, p. 447)
 
@@ -63,23 +63,23 @@ updated: 2026-12-07
 
 ---
 
-> [!feature] 九种测验效度类型
-> - **[[Content Validity|内容效度]]（Content Validity）** 内容与覆盖面的代表性，确保测验公平抽样了相关情境或主题领域。这属于[[Professional Judgment|专业判断]]而非单纯测量问题（Kerlinger, 1986），需核查测试覆盖、测试相关性与项目覆盖三个维度（Wolf, 1994）。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch10|(Cohen et al., 2011, Ch. 10, p. 225)]]
-> - **[[Criterion-related Validity|效标关联效度]]（Criterion-related Validity）** 测试分数与测量同一因素的公认测验或外部效标之间存在高相关，效标须满足相关、无偏、可靠与可测量四项条件（Wolf, 1994）。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch10|(Cohen et al., 2011, Ch. 10, p. 225)]]
-> - **[[Construct Validity|构念效度]]（Construct Validity）** 被称为效度类型的核心统摄维度（Loevinger, 1957），聚焦理论构念与解释而非表面方法因素，主要面临构念呈现不足与包含无关方差两类威胁。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch10|(Cohen et al., 2011, Ch. 10, p. 225)]]
-> - **[[Concurrent Validity|共时效度]]（Concurrent Validity）** 与[[Predictive Validity|预测效度]]相似但不含时间间隔，可与另一公认工具同时施测验证。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch10|(Cohen et al., 2011, Ch. 10, p. 225)]]
-> - **[[Face Validity|表面效度]]（Face Validity）** 从表面价值上看，测验题目似乎在测量其设计意图测量的内容。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch10|(Cohen et al., 2011, Ch. 10, p. 225)]]
-> - **陪审团效度（Jury Validity）** 学术共同体在构念效度论证中扮演陪审团角色，就不可观测构念的概念化与[[Operationalization|操作化]]达成共识。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch10|(Cohen et al., 2011, Ch. 10, p. 225)]]
-> - **[[Predictive Validity|预测效度]]（Predictive Validity）** 测验分数能够跨越时间间隔准确预测受试者的后续表现。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch10|(Cohen et al., 2011, Ch. 10, p. 225)]]
-> - **[[Consequential Validity|后果效度]]（Consequential Validity）** 要求从测验中作出的推断及使用后果合理且不超出数据本身所能支撑的范围。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch10|(Cohen et al., 2011, Ch. 10, p. 226)]]
-> - **系统效度（Systemic Validity）** 测验活动既提升测验表现，也实质增强受试者在目标构念上的真实表现，例如词汇测验促使受试者真正增加词汇量（Fredericksen & Collins, 1989; Cunningham, 1998）。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch10|(Cohen et al., 2011, Ch. 10, pp. 225–226)]]
+> [!feature] 九种测验效度类型（[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch10|Cohen et al., 2011, Ch. 10, pp. 225–226]]）
+> - **[[Content Validity|内容效度]]（Content Validity）** 内容与覆盖面的代表性，确保测验公平抽样了相关情境或主题领域。这属于[[Professional Judgment|专业判断]]而非单纯测量问题（Kerlinger, 1986），需核查测试覆盖、测试相关性与项目覆盖三个维度（Wolf, 1994）。
+> - **[[Criterion-related Validity|效标关联效度]]（Criterion-related Validity）** 测试分数与测量同一因素的公认测验或外部效标之间存在高相关，效标须满足相关、无偏、可靠与可测量四项条件（Wolf, 1994）。
+> - **[[Construct Validity|构念效度]]（Construct Validity）** 被称为效度类型的核心整合维度（Loevinger, 1957），聚焦理论构念与解释而非表面方法因素，主要面临构念呈现不足与包含无关方差两类威胁。
+> - **[[Concurrent Validity|共时效度]]（Concurrent Validity）** 与[[Predictive Validity|预测效度]]相似但不含时间间隔，可与另一公认工具同时施测验证。
+> - **[[Face Validity|表面效度]]（Face Validity）** 从表面价值上看，测验题目似乎在测量其设计意图测量的内容。
+> - **陪审团效度（Jury Validity）** 学术共同体在构念效度论证中扮演陪审团角色，就不可观测构念的概念化与[[Operationalization|操作化]]达成共识。
+> - **[[Predictive Validity|预测效度]]（Predictive Validity）** 测验分数能够跨越时间间隔准确预测受试者的后续表现。
+> - **[[Consequential Validity|后果效度]]（Consequential Validity）** 要求从测验中作出的推断及使用后果合理且不超出数据本身所能支撑的范围。
+> - **系统效度（Systemic Validity）** 测验活动既提升测验表现，也实质增强受试者在目标构念上的真实表现，例如词汇测验促使受试者真正增加词汇量（Fredericksen & Collins, 1989; Cunningham, 1998）。
 
 > [!ref-table] 测验效度类型与通用效度类型对照
 > | 测验效度 | 通用效度类型 | 在测验情境中的特殊关注点 |
 > |---|---|---|
 > | [[Content Validity\|内容效度]] | [[Content Validity]] | Wolf (1994) 三维度：测试覆盖、测试相关性、项目覆盖 |
 > | [[Criterion-related Validity\|效标关联效度]] | [[Criterion-related Validity]] | 效标四标准：相关、无偏、可靠、可测量 |
-> | [[Construct Validity\|构念效度]] | [[Construct Validity]] | Loevinger (1957) 核心统摄维度；两大威胁：不足呈现、无关方差 |
+> | [[Construct Validity\|构念效度]] | [[Construct Validity]] | Loevinger (1957) 核心整合维度；两大威胁：不足呈现、无关方差 |
 > | [[Concurrent Validity\|共时效度]] | [[Concurrent Validity]] | 无时间维度，与另一工具同时验证 |
 > | [[Face Validity\|表面效度]] | [[Face Validity]] | 最低层次，仅指测验外观上看似测量目标内容 |
 > | 陪审团效度 | — | 测验文献特有：就不可观测[[Construct\|构念]]的[[Operationalization\|操作化]]达成学术共识 |
@@ -98,7 +98,7 @@ updated: 2026-12-07
 ---
 
 > [!dev-timeline] 概念演变
-> - **1957–1971 — 构念统摄与推论转向** Loevinger (1957) 将构念效度确立为效度体系的核心统摄维度；Cronbach (1971) 明确提出验证的对象是对数据结果的解释而非测验本身。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch10|(Cohen et al., 2011, Ch. 10, p. 225)]]; [[Argument_Wiliam_2019_ERE|(Wiliam, 2019)]]
+> - **1957–1971 — 构念整合与推论转向** Loevinger (1957) 将构念效度确立为效度体系的核心整合维度；Cronbach (1971) 明确提出验证的对象是对数据结果的解释而非测验本身。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch10|(Cohen et al., 2011, Ch. 10, p. 225)]]
 > - **1989 — 持续验证与系统效度提出** Messick (1989) 将效度验证界定为持续排除替代解释的过程；Fredericksen and Collins (1989) 提出系统效度概念，关注测验对学习构念的反拨促进作用。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch10|(Cohen et al., 2011, Ch. 10, pp. 225–226)]]; [[Argument_Wiliam_2019_ERE|(Wiliam, 2019)]]
 > - **2011–2022 — 多维组合论证整合** 研究方法教材将九种测验效度整合为组合论证框架，并在调查与[[Experimental Research|实验设计]]中区分测量构念效度与实验构念效度威胁。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch10|(Cohen et al., 2011, Ch. 10)]]; [[Argument_Creswell_2022_SAGE|(Creswell & Creswell, 2022)]]
 
