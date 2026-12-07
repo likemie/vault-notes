@@ -12,10 +12,10 @@ aliases:
 summary: "科学探究四大基本假设之一，主张可靠知识源自感官观察与直接经验，理论必须依托经验证据支撑，奠定了实证科学方法、Mouly 经验演化五步进程以及现代软件工程即兴经验科学的认识论基石。"
 type: concept
 domain: "educational-philosophy"
-related_count: 57
-related_level: 5
-related_stars: "💎⭐⭐"
-related_color: "#fecdd3"
+related_count: 61
+related_level: 6
+related_stars: "💎💎"
+related_color: "#ddd6fe"
 tags: [theme/epistemology, theme/methodology, theme/research-philosophy, paradigm/positivist]
 related_concepts:
   - "[[Epistemology]]"
@@ -42,8 +42,10 @@ related_concepts:
   - "[[Technological Republic]]"
   - "[[Subjectivism]]"
   - "[[Research Tool]]"
+  - "[[Causality]]"
   - "[[Evidence Standards]]"
   - "[[Operationalization]]"
+  - "[[Evidence-Based Teaching]]"
   - "[[Engineering Mindset]]"
   - "[[Protean Episteme]]"
   - "[[Humanistic Episteme]]"
@@ -68,6 +70,7 @@ related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01]]"
   - "[[Argument_Kazamias_2009_HistoricalReflections]]"
   - "[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch11]]"
+  - "[[Argument_Wrigley_2019_ERE]]"
 related_theories:
   - "[[Critical Realism]]"
   - "[[Human Capital Theory]]"
@@ -78,6 +81,7 @@ related_methods:
   - "[[Sample Size Determination]]"
   - "[[Mixed Methods Research]]"
   - "[[Questionnaire]]"
+  - "[[Effect Size]]"
 related_facts:
   - "[[IEA]]"
 confidence: high
@@ -130,7 +134,7 @@ updated: 2026-12-07
 > [!proc] 经验科学的五步演化进程（Mouly, 1978）
 > 1. **经验积累（Experience）** 科学探究在最基础感官层次的起点，系统搜集原始观察材料。
 > 2. **分类整理（Classification）** 对原本庞杂混乱的大规模现象进行范畴划分与秩序化分类。
-> 3. **精密量化（Quantification）** 运用精密测量工具实现数学化表达，为深入统计分析奠基。
+> 3. **精密量化（Quantification）** 运用精密测量工具实现数学化表达，为深入统计分析提供基础。
 > 4. **关系发现（Discovery of relationships）** 识别并确立现象与[[Variable|变量]]之间的函数和因果关联。
 > 5. **逼近真理（Approximation to the truth）** 科学借助持续的经验试错与修正，逐步渐进逼近客观真理。
 
@@ -206,7 +210,7 @@ updated: 2026-12-07
 ---
 
 > [!dev-timeline] 概念演变
-> - **17 世纪 — 培根经验归纳法革命** [[Francis Bacon|弗朗西斯·培根]]（[[Francis Bacon]]）发表《新工具》，猛烈抨击经院三段论，确立以实验和经验归纳为核心的近代科学奠基。
+> - **17 世纪 — 培根经验归纳法革命** [[Francis Bacon|弗朗西斯·培根]]（[[Francis Bacon]]）发表《新工具》，猛烈抨击经院三段论，确立以实验和经验归纳为核心的近代科学基础。
 > - **17–18 世纪 — 英国古典经验主义鼎盛** 洛克（[[John Locke]]）、[[George Berkeley|贝克莱]]与休谟（David Hume）系统构建白板说与经验论体系，休谟揭示归纳问题的哲学危机。
 > - **1930s — 逻辑经验主义与证实原则** 维也纳学派将经验主义推至顶峰，主张只有能够被经验证实的陈述才具备认知意义。
 > - **1960s 至今 — 后实证修正与多元经验论** 波普尔揭示观察渗透理论，[[Pragmatic Paradigm|实用主义]]与[[Mixed Methods Research|混合方法]]将经验主义改造为面向解决现实问题的工具主义与实践经验论。
@@ -246,7 +250,7 @@ updated: 2026-12-07
 > - **归纳推论的脆弱性** 单凭经验事实的有限归纳永远无法在逻辑上保证普遍规律的必然性，极易造成跨情境概括的过度外推。
 > - **唯方法论主义的去情境化** 将复杂的社会文化现象缩减为测量指标与统计关联，抽离了教育制度赖以生存的历史传统与伦理价值。
 > - **先验教条对经验反馈的压制** 官僚组织往往以先验蓝图和会议共识取代一线工程师对物理现实的经验观察，导致系统丧失自适应与自我纠错能力。
-> - **以规律性替代因果机制（Regularity-as-Causality Fallacy）** 循证教育试验常默认“什么有效”的经验规律即可确立因果，忽略了实在层、实际层与经验层的错位及开放系统中因果力的触发与受阻机制，将统计相关误作因果解释。[[Argument_Wrigley_2019_ERE|(Wrigley & McCusker, 2019, pp. 116–118)]]
+> - **以规律性替代因果机制（Regularity-as-[[Causality]] Fallacy）** 循证教育试验常默认“什么有效”的经验规律即可确立因果，忽略了实在层、实际层与经验层的错位及开放系统中因果力的触发与受阻机制，将统计相关误作因果解释。[[Argument_Wrigley_2019_ERE|(Wrigley & McCusker, 2019, pp. 116–118)]]
 
 ---
 
@@ -254,7 +258,7 @@ updated: 2026-12-07
 > - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01|Cohen et al. (2011, Ch. 1, pp. 4, 15–16, 27)]] — 系统梳理经验认知途径、科学四大基本假定之经验假定、Mouly [[Scientific Method|经验科学]]五步法与 Barratt 经验[[Evidence Standards|证据标准]]，并在跨章节论述中探讨实证测量、[[Questionnaire|问卷调查]]与经验效度标准的[[Operationalization|操作化]]规范。
 > - [[Argument_Kazamias_2009_HistoricalReflections|Kazamias (2009a)]] — 卡扎米亚斯系统批判战后实证派诺亚与埃克斯坦、萨查洛普洛斯等人构建的方法论经验主义与唯方法论主义，捍卫比较教育作为德语[[Geisteswissenschaften|精神科学]]的人文阐释传统。
 > - [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch11|Karp & Zamiska (2025, Ch. 11, pp. 122–123)]] — 将经验主义延伸至现代软件与系统工程领域，提出技术构建是一门依赖实战观测、去先验教条并遵循即兴试错的经验观察性科学。
-> - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019, pp. 116–118)]] — 批判循证教学试验隐含的经验主义假设，指出其将表面规律性与效应量统计误作因果机制。
+> - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019, pp. 116–118)]] — 批判[[Evidence-Based Teaching|循证教学]]试验隐含的经验主义假设，指出其将表面规律性与[[Effect Size|效应量]]统计误作因果机制。
 
 ---
 

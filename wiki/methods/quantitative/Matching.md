@@ -6,7 +6,7 @@ summary: "观察性研究中的因果推断方法，通过匹配协变量分布�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 25
+method_related_count: 28
 method_related_level: 2
 method_related_stars: "⭐⭐"
 method_related_color: "#dcfce7"
@@ -28,6 +28,7 @@ related_concepts:
   - "[[Stable Unit Treatment Value Assumption]]"
   - "[[Interaction Effect]]"
   - "[[Technology Transfer]]"
+  - "[[Selection Bias]]"
 related_theories:
   - "[[Potential Outcomes Framework]]"
 related_methods:
@@ -41,18 +42,20 @@ related_methods:
   - "[[Non-intervention Research]]"
   - "[[Ex Post Facto Research]]"
   - "[[Genetic Matching]]"
+  - "[[Pre-test and Post-test]]"
 related_persons: []
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16]]"
   - "[[Argument_Berk_2011_EvalRev]]"
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch15]]"
   - "[[Argument_Thompson_et_al_2018_RP]]"
+  - "[[Argument_Slavin_2002_ER]]"
 related_facts:
   - "[[Advanced Technological Education]]"
 confidence: low
 status: draft
 created: 2026-05-03
-updated: 2026-11-11
+updated: 2026-12-07
 ---
 
 > [!def] Matching
@@ -125,4 +128,5 @@ updated: 2026-11-11
 > - [[Argument_Berk_2011_EvalRev\|Berk (2011)]] — 将匹配推荐为[[Causal Modeling\|因果建模]]的替代方法，论证其更少依赖不可检验假设，更多受实证诊断约束。
 > - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch15\|Cohen et al. (2011, Ch. 15)]] — 将匹配列为[[Ex Post Facto Research\|事后回溯研究]]中最常用的控制手段之一，在因果-比较设计中通过匹配实验组与对照组的关键特征提高可比性；同时指出匹配可能导致样本大幅缩减（Lewis-Beck, 1993 报告从 1,194 缩减至 46 的实例）。
 > - [[Argument_Thompson_et_al_2018_RP|Thompson et al. (2018)]] — 在[[Technology Transfer|大学技术转移]]与专利许可的因果研究中运用[[Genetic Matching|遗传匹配算法]]，在多维协变量空间中为许可成果匹配高质量的对照组。
+> - [[Argument_Slavin_2002_ER|Slavin (2002)]] — 按学生层面与学校/教师层面[[Selection Bias|选择偏差]]划定严格匹配实验的适用边界，指出控制[[Pre-test and Post-test|前测]]后的全校/全班匹配实验偏差属中等程度，且多地重复匹配研究在成本-效度权衡上可与单一随机实验互补（pp. 17–18）。
 

@@ -9,9 +9,9 @@ summary: "不操纵自变量而以量化资料分析变量共变、预测模式�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 77
-method_related_level: 7
-method_related_stars: "💎💎⭐"
+method_related_count: 83
+method_related_level: 8
+method_related_stars: "💎💎⭐⭐"
 method_related_color: "#dcfce7"
 cssclasses:
   - method-manual
@@ -38,7 +38,9 @@ related_concepts:
   - "[[Dependent Variable]]"
   - "[[Study Population and Sample]]"
   - "[[Active Learning]]"
+  - "[[Student Attitude]]"
   - "[[Student-Teacher Relationship]]"
+  - "[[Selection Bias]]"
   - "[[Prior Achievement]]"
   - "[[Educational Evidence Clearinghouses]]"
   - "[[Evidence Standards]]"
@@ -50,6 +52,7 @@ related_concepts:
   - "[[Creativity]]"
   - "[[Self-reported Grades]]"
   - "[[Recommendations for Practice]]"
+  - "[[Document]]"
   - "[[Champ]]"
   - "[[Self-Regulated Learning]]"
   - "[[Evidence-Based Education]]"
@@ -89,6 +92,7 @@ related_methods:
   - "[[Effect Size Conversion]]"
   - "[[Content Analysis]]"
 related_persons:
+  - "[[Mark Bray]]"
   - "[[John Hattie]]"
   - "[[Pierre-Jérôme Bergeron]]"
 related_arguments:
@@ -98,12 +102,14 @@ related_arguments:
   - "[[Argument_Bergeron_2017_MJE]]"
   - "[[Argument_Kalmendal_2025_PsyArXiv]]"
   - "[[Argument_Zhang_2022_EPR]]"
+  - "[[Argument_Slavin_2002_ER]]"
 related_facts:
   - "[[Every Student Succeeds Act]]"
   - "[[What Works Clearinghouse]]"
   - "[[PISA]]"
   - "[[National Assessment of Educational Progress]]"
   - "[[TIMSS]]"
+  - "[[Success for All]]"
 confidence: high
 status: active
 created: 2026-05-05
@@ -121,7 +127,7 @@ updated: 2026-12-07
 > - **[[Unit of Analysis\|分析单位]]** 学生个体、教师、课堂、学校或学区汇总数据。
 > - **输出形式** [[Pearson Product-Moment Correlation\|皮尔逊相关]]系数（$r$）、斯皮尔曼等级相关系数（$\rho$）、[[Multiple Regression\|多元回归]]系数（$\beta$）、判定系数（$R^2$）、路径系数、结构方程模型（Structural Equation Modeling, [[Causal Modeling\|SEM]]）拟合指数。
 
-> [!citation-card] 布雷迪等论非干预[[Quantitative Research\|量化研究]]的性质与边界
+> [!citation-card] [[Mark Bray|布雷]]迪等论非干预[[Quantitative Research\|量化研究]]的性质与边界
 > 观察与相关性研究被明确界定为不操纵自变量且包含定量数据的非干预实证研究。这类研究能够在大规模自然教育情境中描摹变量间的真实分布与潜在关联模式，构成了因果假设生成的经验起点；但由于其缺乏将处理组与对照组完全隔绝的实验[[Counterfactual\|反事实]]设计，极易受到未观测混杂因素的污染，绝不能直接等同于因果干预依据。[[Argument_Brady_2023_EPR\|(Brady et al., 2023, pp. 3–4)]]
 
 ---
@@ -159,7 +165,7 @@ updated: 2026-12-07
 > - **数据结构** 常见为单时间点的横截面截面数据，或具有时间跨度的面板追踪数据（Panel Data）。
 > - **样本与单位** 通常依赖大[[Sample Size Determination\|样本量]]（$N \ge 100 \sim 10,000+$）以保障小至中等效应量的统计检出力。
 > - **核心变量配置**
->   - **预测变量（Predictor）** 理论模型所考察的主导自变量（如[[Active Learning\|主动学习]]态度、[[Socioeconomic Status|家庭社会经济背景]]、[[Student-Teacher Relationship\|师生关系]]）。
+>   - **预测变量（Predictor）** 理论模型所考察的主导自变量（如[[Active Learning\|主动学习]][[Student Attitude|态度]]、[[Socioeconomic Status|家庭社会经济背景]]、[[Student-Teacher Relationship\|师生关系]]）。
 >   - **效标变量（Criterion/Outcome）** 终端结果变量（如标准化[[Academic Achievement\|学业成就]]成绩、问题行为发生率）。
 >   - **控制变量（Control Covariates）** 基线前测表现、性别、族裔、贫困状态（如免费午餐资格）等潜在干扰变量。
 > - **模型与诊断** 检验正态性、方差齐性、残差独立性与方差膨胀因子（Variance Inflation Factor, VIF）。
@@ -214,7 +220,7 @@ updated: 2026-12-07
 
 > [!eval-framework] 法定分级与审评准则对比
 > - **[[Every Student Succeeds Act\|ESSA]] Tier III（Promising Evidence，有希望证据）法定准则**
->   - 根据 ESSA 联邦法案规定，合规的 Tier III 相关性研究必须是 **“设计良好且实施良好、具备统计控制选择偏误的相关研究（Well-designed and well-implemented correlational study with statistical controls for selection bias）”**。[[Argument_Ginsberg_2024_EducPolicy\|(Ginsberg et al., 2024, p. 162)]]
+>   - 根据 ESSA 联邦法案规定，合规的 Tier III 相关性研究必须是 **“设计良好且实施良好、具备统计控制选择偏误的相关研究（Well-designed and well-implemented correlational study with statistical controls for [[Selection Bias|selection bias]]）”**。[[Argument_Ginsberg_2024_EducPolicy\|(Ginsberg et al., 2024, p. 162)]]
 >   - **底线控制要求** 必须在统计模型中强制控制学习者的**基线先前[[Academic Achievement\|学业成绩]]（[[Prior Achievement]]/Pre-test）** 以及核心人口统计学[[Variable\|变量]]（如贫困状态、特殊教育资格等），未作基线控制的粗糙横截面相关研究不符合 Tier III 资质。
 >   - **样本要求** 需具备大样本或多地点分布，以保证足够的统计检出力与生态代表性。
 > - **[[What Works Clearinghouse\|有效干预清算中心]]（What Works [[Educational Evidence Clearinghouses\|Clearinghouse]], WWC）审评边界**
@@ -249,7 +255,7 @@ updated: 2026-12-07
 
 > [!critique] 统计修辞挤压与[[Recommendations for Practice\|实践建议]]膨胀（基于 Brady et al., 2023）
 > - **因果挤压（Causal Squeeze）** 在教育心理学及相关实证研究中，研究者频繁使用“预测因子（predictors）”、“中介因子（mediators）”和“结局（outcomes）”等带有强烈因果色彩的模型语言，从而在无操纵数据的表述中“挤压”出貌似确凿的因果幻象。[[Argument_Brady_2023_EPR\|(Brady et al., 2023, p. 9)]]
-> - **实践建议急剧膨胀（RFP Inflation）** 纵向内容编码揭示，顶级教育心理学期刊中包含明确实践建议（Recommendations for Practice, RFP）的观察与相关研究文献比例，从 2000 年的 **41%** 激增至 2010 年的 **46%**，并于 2020 年进一步飙升至 **66%**。这种建议膨胀使得严重缺乏[[Internal Validity\|内部效度]]保障的相关发现被过度包装为一线教学处方，极大地超越了方法学原本的证据边界。[[Argument_Brady_2023_EPR\|(Brady et al., 2023, pp. 6–7)]]
+> - **实践建议急剧膨胀（RFP Inflation）** 纵向内容编码揭示，顶级教育心理学期刊中包含明确实践建议（Recommendations for Practice, RFP）的观察与相关研究[[Document|文献]]比例，从 2000 年的 **41%** 激增至 2010 年的 **46%**，并于 2020 年进一步飙升至 **66%**。这种建议膨胀使得严重缺乏[[Internal Validity\|内部效度]]保障的相关发现被过度包装为一线教学处方，极大地超越了方法学原本的证据边界。[[Argument_Brady_2023_EPR\|(Brady et al., 2023, pp. 6–7)]]
 
 > [!critique] 二阶综合中的跨设计混淆与因果效度幻象（基于 Kalmendal et al., 2025）
 > - **观察相关与实验因果的违规平权** 在宏观[[Meta-meta-analysis|二阶元分析]]与证据排行榜中，观察性相关研究常被研究者无差别地与受控实验设计（[[Randomised Controlled Trials|RCT]] / [[Quasi-Experimental Designs|QED]]）直接算术平均。[[Argument_Kalmendal_2025_PsyArXiv\|Kalmendal et al. (2025)]] 对《可见的学习》全库 322 个影响因素开展审计发现，多达 **27%（$n = 82$）** 的因素违背统计学原理，将观察性相关研究与严格组间实验混杂求和；另有 **10%** 同时混杂组间、组内与相关研究。
@@ -284,3 +290,4 @@ updated: 2026-12-07
 > - [[Argument_Lekhal_2015_Paideia\|Lekhal et al. (2015)]] — 运用大规模双信息源调查数据与分层[[Multiple Regression\|多元回归]]分析，检验学校人际关系与行为[[Variable\|变量]]对[[Gender Differences in Academic Achievement\|学业成就性别差异]]的解释路径。
 > - [[Argument_Kalmendal_2025_PsyArXiv|Kalmendal et al. (2025)]] — 针对教育宏观二阶证据库开展系统性质量审计，揭示相关性研究被普遍与[[Experimental Research|实验研究]]直接算术平均（27% 混杂实验与相关，10% 混杂三类设计），剖析了非操纵相关性对课堂因果干预建议造成的虚假确定性污染。
 > - [[Argument_Zhang_2022_EPR|L. Zhang et al. (2022)]] — 综合基于 [[PISA]] 与 [[TIMSS]] 的跨国相关研究证据，论证大样本多变量相关分析虽受限于自陈数据而无法确立因果，但能客观识别关键教学变量供受控试验检验，并指出科学教育政策忽视此类研究对探究教学的负向发现。
+> - [[Argument_Slavin_2002_ER|Slavin (2002)]] — 论证相关研究在理论建构、筛选实验变量（如 1970–1980 年代过程-结果研究之于 [[Success for All|SFA]]）及嵌入实验考察过程机制方面不可或缺，且应用实验赢得的政策信誉将带动相关研究获得更高资助（pp. 18–19）。

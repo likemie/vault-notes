@@ -11,7 +11,7 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 42
+fact_related_count: 43
 fact_related_level: 4
 fact_related_stars: "💎⭐"
 fact_related_color: "#dcfce7"
@@ -74,6 +74,7 @@ related_arguments:
   - "[[Argument_Segerholm_Lindgren_Novak_2022_SJER]]"
   - "[[Argument_Berliner_2002_ER]]"
   - "[[Argument_Zhang_2022_EPR]]"
+  - "[[Argument_Slavin_2002_ER]]"
 confidence: high
 status: active
 created: 2026-09-26
@@ -201,3 +202,4 @@ updated: 2026-12-07
 > - [[Argument_Segerholm_Lindgren_Novak_2022_SJER|Segerholm et al. (2022)]] — 援引 NRC（2012）论断，揭示瑞典学校督察局督导中学者经世致用与被政治收编的双重结构性两难。
 > - [[Argument_Berliner_2002_ER|Berliner (2002)]] — 回应 2002 年 NRC 教育科学研究报告，赞同其设立权威学术辩论专家组以通过公开[[Peer Debriefing|同行审议]]达成教育研究共识的制度建议（pp. 18, 20）。
 > - [[Argument_Zhang_2022_EPR|L. Zhang et al. (2022)]] — 检视 NRC 1996 年《国家科学教育标准》与 2012 年《K-12 科学教育框架》，指出前者主要依据概念性文献倡导探究教学，后者则将孤立变量以识别因果效应的心理学受控研究排除在证据基础之外（pp. 1159–1160）。
+> - [[Argument_Slavin_2002_ER|Slavin (2002)]] — 将 1998 年预防儿童阅读困难报告与 1999 年[[National Reading Panel|国家阅读专家小组]]报告并列为独立共识审查面板的典范，指出其帮助一线教育者与决策者穿透商业宣称并把握整体科学证据图景（p. 19）。
