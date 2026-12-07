@@ -10,7 +10,7 @@ summary: "围绕点估计给出的区间估计形式，由置信水平和标准�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 33
+method_related_count: 34
 method_related_level: 3
 method_related_stars: "💎"
 method_related_color: "#dcfce7"
@@ -44,6 +44,7 @@ related_methods:
   - "[[Prediction Interval]]"
   - "[[Statistical Significance]]"
   - "[[Inverse-Variance Weighting]]"
+  - "[[Random Sampling]]"
   - "[[Randomised Controlled Trials]]"
   - "[[Rasch Measurement]]"
 related_instruments:
@@ -62,7 +63,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-05
-updated: 2026-10-30
+updated: 2026-12-07
 ---
 
 ---
@@ -146,6 +147,21 @@ updated: 2026-10-30
 > > | 读法 | 精度折中 | 容许误差 $e$ 越小，估计精度越高，但所需样本容量呈平方级骤增。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch08\|(Cohen et al., 2011, p. 147)]] |
 > > | 读法 | 水平选择 | 置信水平由 90% 升至 99% 会扩大临界值 $Z$，相同样本量下区间必然展宽。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch08\|(Cohen et al., 2011, p. 148)]] |
 > > | 注意 | 假定独立 | 公式假定总体无限且抽样完全随机独立，有限总体需引入修正系数。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch08\|(Cohen et al., 2011, p. 147)]] |
+>
+> > [!geogebra] 100 个重复样本的置信区间覆盖率
+> > - **横轴** 比例的取值；洋红色竖线为总体比例 $p$。
+> > - **100 条横线** 100 个独立[[Random Sampling|随机样本]]各自得到的区间 $\hat p \pm z\sqrt{\hat p(1-\hat p)/n}$，圆点为样本比例 $\hat p$；绿色表示区间覆盖 $p$，红色表示未覆盖。
+> > - **滑块 $p$** 总体比例（0.05 至 0.95）。
+> > - **滑块 $n$** 每个样本的样本量（10 至 1200）。
+> > - **滑块 置信水平** 区间的置信水平（0.50 至 0.99）。
+> > - **读数** 覆盖 $p$ 的区间百分比，以及当前的临界值 $z$、期望标准误 $\sqrt{p(1-p)/n}$ 与期望边际误差 $e = z\sqrt{p(1-p)/n}$。
+> > - **按钮 重新抽样** 以当前参数重新抽取 100 个样本。
+> >
+> > 默认状态为 $p = 0.5$、$n = 100$、95% 置信水平，期望边际误差为 $0.098$，覆盖率在多次重新抽样中围绕 95% 波动，单次结果可能略高或略低。将 $n$ 拉到 384，期望边际误差降至约 $0.05$，与上方手算示例一致；拉到 1067，约为 $0.03$。保持 $n$ 不变、把置信水平从 90% 升到 99%，所有区间同步变宽，覆盖率随之提高。把 $p$ 移向 0.05 或 0.95，小样本下覆盖率会明显低于所设水平，这是正态近似的局限。区间使用样本比例估计标准误，与公式中取最大方差 $\sigma^2 = 0.25$ 的保守设计规划有别。
+> >
+> > ![[wiki/assets/geogebra/ci_proportion_coverage_community.ggb]]
+> >
+> > 模拟改编自 Steve Phelps 的 [Confidence Interval for a Proportion](https://www.geogebra.org/m/tRAjcM2v)，本地版本调整中文标签、卡片布局和滑块范围，保留原计算规则；采用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。Created with [GeoGebra®](https://www.geogebra.org/)。
 
 ---
 

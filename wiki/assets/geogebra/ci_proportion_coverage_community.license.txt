@@ -1,0 +1,15 @@
+Confidence Interval for a Proportion — local Chinese layout adaptation
+
+Created with GeoGebra®, by Steve Phelps (GeoGebra user Steve Phelps).
+Original activity: https://www.geogebra.org/m/tRAjcM2v
+Original file: https://www.geogebra.org/resource/fffkxtnq/XiQZHF0EEGv1k4Yd/material-fffkxtnq.ggb
+GeoGebra: https://www.geogebra.org/
+License: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 (CC BY-NC-SA 4.0).
+License text: https://creativecommons.org/licenses/by-nc-sa/4.0/
+Resource license basis: https://www.geogebra.org/tos (clauses 2–3, updated November 27, 2025).
+Retrieved: 2026-12-06
+Original file SHA-256: 4cea3ac4bf806aef342c9823a390aa6d2eccf8da16186cadda8efb8af76c73a2
+
+Local changes: translated slider captions, the coverage read-out and the "New Sample" button into Chinese; resized the view (1031 × 552 → 760 × 500) and moved sliders and texts into the card viewport; changed slider ranges (p 0–1 → 0.05–0.95 to avoid zero-width intervals, n 5–100 → 10–1200 so the sample sizes used in the vault entry are reachable, confidence level kept at 0.50–0.99) and defaults (p = 0.5, n = 100, confidence level = 0.95); raised displayed decimals from 2 to 4; added read-outs for the critical value z, the expected standard error sqrt(p(1−p)/n) and the expected margin of error z·sqrt(p(1−p)/n), plus a colour legend; added source attribution to construction metadata; removed the outdated thumbnail.
+Preserved: the 100 random samples drawn with RandomBinomial(n, p) / n, the Wald interval p̂ ± z·sqrt(p̂(1−p̂)/n), the coverage count and colouring (green = covers p, red = misses), and the "New Sample" button script.
+The adapted .ggb file is distributed under CC BY-NC-SA 4.0.

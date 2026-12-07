@@ -5,23 +5,37 @@ aliases:
 summary: "由格特·比斯塔提出的规范性教育取向，将教育目的与价值判断置于实证证据之前，把证据重新定位为从属于教育规范与双重价值过滤的辅助资源。"
 type: concept
 domain: "educational-philosophy"
-related_count: 0
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 14
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - theme/value-based-education
   - theme/evidence-based-education
   - theme/educational-philosophy
   - paradigm/critical
   - region/global
-related_concepts: []
-related_theories: []
-related_methods: []
+related_concepts:
+  - "[[Evidence-Based Education]]"
+  - "[[Discourse]]"
+  - "[[Professional Judgment]]"
+  - "[[Evidence-Informed Practice]]"
+  - "[[Home Environment]]"
+  - "[[Academic Achievement]]"
+  - "[[Research Utilization]]"
+  - "[[Evidence-Informed Decision-Making]]"
+  - "[[Complexity Reduction]]"
+  - "[[Latour's Metrology]]"
+related_theories:
+  - "[[Transactional Epistemology]]"
+related_methods:
+  - "[[Experimental Research]]"
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Gert Biesta]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Biesta_2010_SPE]]"
 confidence: high
 status: active
 created: '2026-05-01'
@@ -31,11 +45,11 @@ updated: 2026-12-07
 ---
 
 > [!def] Value-Based Education
-> 价值本位教育（Value-Based Education）是由教育哲学家格特·比斯塔（[[Gert Biesta]]）提出的概念，作为[[Evidence-Based Education|证据本位教育]]的规范性替代方案（[[Argument_Biesta_2010_SPE|Biesta, 2010, pp. 491, 493, 500–501]]）。由于教育是由目的（telos）框定的目的性实践（teleological practice），关于“什么有效”的手段性问题始终从属于关于教育目的与可取性的价值判断。主张价值本位教育依然承认研究证据的辅助意义，核心在于将证据的角色置于构成教育实践的规范性价值之下（[[Argument_Biesta_2010_SPE|Biesta, 2010, p. 493]]）。
+> 价值本位教育（Value-Based Education）是由教育哲学家[[Gert Biesta|格特·比斯塔]]（[[Gert Biesta]]）提出的概念，作为[[Evidence-Based Education|证据本位教育]]的规范性替代方案（[[Argument_Biesta_2010_SPE|Biesta, 2010, pp. 491, 493, 500–501]]）。由于教育是由目的（telos）框定的目的性实践（teleological practice），关于“什么有效”的手段性问题始终从属于关于教育目的与可取性的价值判断。主张价值本位教育依然承认研究证据的辅助意义，核心在于将证据的角色置于构成教育实践的规范性价值之下（[[Argument_Biesta_2010_SPE|Biesta, 2010, p. 493]]）。
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 以教育目的与规范性价值作为教育实践得以存在的前提条件，将实证证据界定为受价值判断引导与过滤的手段层信息。
-> - **用途** 帮助教育者与专业人员抵御政策层面对证据的不当期待与不当干预，防止技术效率话语取代关于教育目的的公共讨论与专业判断。
+> - **用途** 帮助教育者与专业人员抵御政策层面对证据的不当期待与不当干预，防止技术效率[[Discourse|话语]]取代关于教育目的的公共讨论与[[Professional Judgment|专业判断]]。
 > - **边界** 关注教育实践自身的规范性根基，区别于作为课程内容向学生传授特定道德观念的价值观教育（values education），也不等同于排斥一切经验研究证据。
 
 > [!citation-card|notitle] 比斯塔论价值本位教育中证据的从属定位
@@ -53,7 +67,7 @@ updated: 2026-12-07
 > [!contrast-table|notitle] 概念辨析
 > | 维度 | 价值本位教育 | [[Evidence-Based Education\|证据本位教育]] | [[Evidence-Informed Practice\|证据知情实践]] |
 > |------|--------------|-------------------------------------------|----------------------------------------------|
-> | 核心起点 | 教育目的（telos）与教育可取性的价值判断 | 经由实验研究识别的“什么有效”因果证据 | 将多源实证证据作为专业实践的参考信息 |
+> | 核心起点 | 教育目的（telos）与教育可取性的价值判断 | 经由[[Experimental Research\|实验研究]]识别的“什么有效”因果证据 | 将多源实证证据作为专业实践的参考信息 |
 > | 证据定位 | 从属于规范价值，提供关于过往可能性的手段层信息并须经双重价值过滤 | 作为专业行动与政策准入的核心依据 | 弱化指令性，但仍未将价值优先性确立为实践构成前提 |
 > | 对手段-目的关系的理解 | 手段与目的存在内在联系，教学手段本身也在向学生施教 | 倾向将手段视作达成既定目标的中立技术工具 | 承认需结合情境权衡，但未系统区分一般与教育两重价值判断 |
 
@@ -62,7 +76,7 @@ updated: 2026-12-07
 > [!feature] 核心要素
 > - **目的性实践与方向前提** 教育由目的（telos）框定，决策必须着眼于预期结果的可取性；证据仅处于手段层面，若以证据作为唯一基础，教育实践将完全失去方向（[[Argument_Biesta_2010_SPE|Biesta, 2010, p. 500]]）。
 > - **一般价值判断（General Value Judgement）** 即使研究证据能识别达成某目标的最有效手段，实践者仍须从伦理与整体福祉出发权衡干预与不干预的潜在收益和伤害，例如强证据表明[[Home Environment|家庭环境]]影响[[Academic Achievement|学业成就]]，但社会通常不会仅为提升学业机会而将儿童带离父母（[[Argument_Biesta_2010_SPE|Biesta, 2010, pp. 500–501]]）。
-> - **教育价值判断（Educational Value Judgement）** 教育中手段与目的具有内在关系，教学风格与行为引导方式本身也在向学生施教；例如即便惩罚有充分效果证据且利大于弊，教育者仍可能因它会教导儿童以暴力贯彻意志而拒绝采用，奖励的使用亦然（Carr, 1992, p. 249；引自 [[Argument_Biesta_2010_SPE|Biesta, 2010, p. 501]]）。
+> - **教育价值判断（Educational Value Judgement）** 教育中手段与目的具有内在关系，教学风格与行为引导方式本身也在向学生施教；例如即便惩罚有充分效果证据且利大于弊，教育者仍可能因它会教导儿童以暴力贯彻意志而拒绝采用，奖励的使用亦然（Carr, 1992, p. 249）。
 > - **价值的构成性条件** 价值属于教育实践得以存在的构成性前提；缺少规范性导向、关于何为教育上可取之物的决策以及对教育目的的阐明，这些实践便不再成其为教育实践（[[Argument_Biesta_2010_SPE|Biesta, 2010, p. 501]]）。
 
 ---
@@ -87,7 +101,7 @@ updated: 2026-12-07
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
 > | **目的优先与存在前提** | 论证教育的目的性特征确立价值优先地位，价值构成教育实践存在条件 | 教育哲学规范论证、教育宗旨与课程方向确立 | Gert Biesta; Jan Ax & Petra Ponte |
-> | **双重价值过滤机制** | 区分一般价值判断与教育价值判断，阐明手段-目的内在联系对证据使用的约束 | 课堂干预选择、奖惩伦理审查与证据知情决策 | Gert Biesta; David Carr; Richard Smith |
+> | **双重价值过滤机制** | 区分一般价值判断与教育价值判断，阐明手段-目的内在联系对[[Research Utilization\|证据使用]]的约束 | 课堂干预选择、奖惩伦理审查与[[Evidence-Informed Decision-Making\|证据知情决策]] | Gert Biesta; David Carr; Richard Smith |
 
 ---
 

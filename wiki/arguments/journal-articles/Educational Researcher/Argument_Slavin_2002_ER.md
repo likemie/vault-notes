@@ -23,42 +23,55 @@ tags:
   - policy/csr
 related_concepts:
   - "[[Evidence-Based Education]]"
-  - "[[Evidence-Based Reform]]"
-  - "[[Evidence-Based Policy-Making]]"
-  - "[[Scientifically Based Research]]"
-  - "[[Evidence Standards]]"
-  - "[[Clinical Trial]]"
-  - "[[Mnemonic Strategies]]"
-  - "[[Cooperative Learning]]"
   - "[[School Accountability Systems]]"
-  - "[[Test-Based Accountability]]"
-  - "[[External Validity]]"
-  - "[[Null Hypothesis]]"
-  - "[[Student Mobility]]"
   - "[[System-Wide Improvement]]"
-  - "[[Evaluation Research]]"
+  - "[[Scientifically Based Research]]"
+  - "[[Evidence-Based Medicine]]"
+  - "[[Clinical Trial]]"
+  - "[[External Validity]]"
+  - "[[Test-Based Accountability]]"
+  - "[[Causality]]"
+  - "[[Mnemonic Strategies]]"
+  - "[[Policy Window]]"
+  - "[[Paradigm]]"
+  - "[[Summer School]]"
+  - "[[Cooperative Learning]]"
+  - "[[Variable]]"
+  - "[[Summer Vacation Length]]"
+  - "[[Evidence Standards]]"
+  - "[[Null Hypothesis]]"
+  - "[[Evidence-Based Reform]]"
+  - "[[Student Mobility]]"
+  - "[[Bilingual Education Policy]]"
+  - "[[Grade Retention]]"
+  - "[[Theories of Policy Change]]"
 related_theories:
+  - "[[AIR Model of Epistemic Cognition]]"
   - "[[Process-Product Paradigm]]"
 related_methods:
   - "[[Randomised Controlled Trials]]"
+  - "[[Ethnography]]"
+  - "[[Experimental Research]]"
+  - "[[Qualitative Research]]"
   - "[[Random Assignment]]"
   - "[[Quasi-Experimental Designs]]"
-  - "[[Correlational Research]]"
+  - "[[Pre-test and Post-test]]"
   - "[[Research Synthesis]]"
 related_instruments: []
 related_persons:
   - "[[Grover Whitehurst]]"
 related_facts:
   - "[[Comprehensive School Reform Program]]"
-  - "[[No Child Left Behind Act 2001]]"
-  - "[[Elementary and Secondary Education Act of 1965]]"
-  - "[[Title I of the Elementary and Secondary Education Act]]"
   - "[[Office of Educational Research and Improvement]]"
-  - "[[Follow-Through Study]]"
-  - "[[National Reading Panel]]"
+  - "[[No Child Left Behind Act 2001]]"
+  - "[[United States Department of Education]]"
   - "[[Success for All]]"
   - "[[American Educational Research Association]]"
-  - "[[United States Department of Education]]"
+  - "[[Gesamtschule]]"
+  - "[[Follow-Through Study]]"
+  - "[[National Reading Panel]]"
+  - "[[Elementary and Secondary Education Act of 1965]]"
+  - "[[Title I of the Elementary and Secondary Education Act]]"
 related_arguments: []
 sources:
   - "[[sources/Slavin_2002_ER|Slavin_2002_ER]]"
@@ -72,9 +85,9 @@ title: "Argument_Slavin_2002_ER"
 argument_key: "Argument_Slavin_2002_ER"
 argument_display_title: "Evidence-based education policies: Transforming educational practice and research"
 argument_kind: "journal-article"
-argument_related_count: 32
-argument_related_level: 3
-argument_related_stars: "💎"
+argument_related_count: 45
+argument_related_level: 4
+argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
 journal: "Educational Researcher"
 book_title: ""
@@ -89,12 +102,12 @@ issuing_organization: ""
 > 20 世纪推动医学、农业与工程技术飞速演进的随机实验与研发-评估-推广机制，几乎完全绕过了教育领域，使教育实践长期停留在类似时尚的钟摆式波动中。随着 1998 年以来美国联邦教育立法将经费与科学证据直接挂钩，教育研究能否借此完成向[[Evidence-Based Education|证据本位教育]]的转型？针对可复制的教育项目，随机实验与严格匹配实验各应承担何种角色，又该如何通过制度设计与[[School Accountability Systems|学校问责制度]]协同，实现教育实践的渐进改进并惠及各类教育研究？
 
 > [!claim] 核心主张
-> 教育政策与实践要摆脱风尚驱动的钟摆循环、实现类似医学和农业的[[System-Wide Improvement|系统性改进]]，必须把重心转向对可复制教育项目与实践开展严格实验评估。当前应出于消除选择偏差与重塑教育研究声誉的双重需要，优先投入高质量[[Randomised Controlled Trials|随机对照试验]]（Randomised Controlled Trial, RCT），同时在长期保持随机实验与严格匹配实验的合理组合，并辅以“经严格评估”的立法标准、独立共识审查委员会以及循证项目与学校问责制的结合；这一转型将形成科研经费增长的上升螺旋，带动相关、描述与民族志等基础研究同步受益。
+> 教育政策与实践要摆脱风尚驱动的钟摆循环、实现类似医学和农业的[[System-Wide Improvement|系统性改进]]，必须把重心转向对可复制教育项目与实践开展严格实验评估。当前应出于消除选择偏差与重塑教育研究声誉的双重需要，优先投入高质量[[Randomised Controlled Trials|随机对照试验]]（Randomised Controlled Trial, RCT），同时在长期保持随机实验与严格匹配实验的合理组合，并辅以“经严格评估”的立法标准、独立共识审查委员会以及循证项目与学校问责制的结合；这一转型将形成科研经费增长的上升螺旋，带动相关、描述与[[Ethnography|民族志]]等基础研究同步受益。
 
 > [!concept-lens] 阅读透镜
-> - **对象** 1998 至 2002 年美国联邦教育政策转向（[[Comprehensive School Reform Program|综合学校改革项目]]、[[No Child Left Behind Act 2001|不让一个孩子掉队法]]与[[Office of Educational Research and Improvement|教育研究与改进办公室]]改组）、可复制教育项目的实验评估设计，以及循证政策与学校问责制、研究生态的关系。
+> - **对象** 1998 至 2002 年美国联邦教育政策转向（[[Comprehensive School Reform Program|综合学校改革项目]]、不让一个孩子掉队法与[[Office of Educational Research and Improvement|教育研究与改进办公室]]改组）、可复制教育项目的实验评估设计，以及循证政策与学校问责制、研究生态的关系。
 > - **张力** 联邦政策对严格实验证据的高调倡导，与现实中多数经费仍流向缺乏充分证据项目、学界偏重短时实验室理论验证而轻视整学年应用项目评估之间的落差。
-> - **贡献** 厘清学生层面与学校/教师层面选择偏差的方法论边界，以四项约翰斯·霍普金斯大学随机实验展示延迟处理对照等可行路径，提出“经严格评估”与“[[Scientifically Based Research|基于科学研究]]”的核心区分，并论证循证改革依靠小步累积推动渐进进步且与非实验研究构成非零和共生关系。
+> - **贡献** 厘清学生层面与学校/教师层面选择偏差的方法论边界，以四项约翰斯·霍普金斯大学随机实验展示延迟处理对照等可行路径，提出“经严格评估”与“[[Scientifically Based Research|基于科学研究]]”的核心区分，并论证循证改革依靠小步累积推动渐进进步且与非[[Experimental Research|实验研究]]构成非零和共生关系。
 
 ---
 
@@ -102,7 +115,7 @@ issuing_organization: ""
 > | 理论工具 | 解释功能 |
 > |---|---|
 > | **研发-评估-推广循环与医学类比**<br>[[Evidence-Based Medicine]] | 以 20 世纪医学借助随机[[Clinical Trial\|临床试验]]（Doll, 1998; Boruch, 1997）实现实践与研究紧密联结为参照，对照教育界因缺失应用项目评估环节而陷入风尚钟摆（Slavin, 1989）的制度症结。 |
-> | **研究资助的下降螺旋与上升螺旋** | 刻画科研供给与政策资助的双向反馈：缺少面向政策的大规模决定性研究导致经费匮乏的下降螺旋；可复制项目产出明确成效后可触发资助扩大的上升螺旋。 |
+> | **研究资助的下降螺旋与上升螺旋** | 刻画科研供给与政策资助的双向反馈：缺少面向政策的大规模决[[Qualitative Research\|定性研究]]导致经费匮乏的下降螺旋；可复制项目产出明确成效后可触发资助扩大的上升螺旋。 |
 > | **选择偏差层级与实验设计光谱**<br>[[Random Assignment]] | 区分学生自选择与学校/教师自选择两类偏差来源，界定随机分配何时不可或缺、严格匹配[[Quasi-Experimental Designs\|准实验设计]]在何种条件下具可行性与[[External Validity\|外部效度]]边界。 |
 > | **经严格评估与基于科学研究的区分**<br>[[Scientifically Based Research]] | 拆解立法文本中“基于科学研究”标准的宽泛漏洞，以莱特兄弟试飞类比说明遵循科学原理与项目本身经实验验证有效之间的实质分野。 |
 > | **循证实践与学校问责的互补框架**<br>[[Test-Based Accountability]] | 结合年度测验分数的统计波动证据（Linn & Haug, 2002），阐明结果问责必须以经过验证的项目选择与高保真实施为前提。 |
@@ -116,14 +129,14 @@ issuing_organization: ""
 > | 模块 | 材料与处理方式 |
 > |---|---|
 > | **联邦政策文本与资助数据评析** | 梳理 1998 至 2002 年美国国会综合学校改革拨款法案、美国研究院（American Institutes for Research, AIR）对 24 个综合改革模型的证据评级（Herman, 1999）、西南教育研究实验室（Southwest Educational Research Laboratory, 2002）2,665 项拨款流向数据、[[No Child Left Behind Act 2001\|不让一个孩子掉队法]]条文（U.S. Congress, 2001）以及[[United States Department of Education\|美国教育部]]战略规划与招标文件（U.S. Department of Education, 2002a, 2002b, 2002c）。 |
-> | **跨学科历史类比与方法论辨析** | 对比 19 世纪末至 20 世纪医学无菌手术推广、心脏瓣膜手术、抗病作物育种与汽车发动机演进史，结合跨领域随机研究与匹配研究效应量对比综述（Fraker & Maynard, 1987; Friedlander & Robins, 1995; Ioannidis et al., 2001），论证实验设计的因果推断优势与适用边界。 |
-> | **教育项目随机评估实践案例剖析** | 援引约翰斯·霍普金斯大学与人人成功基金会（Success for All Foundation）规划或执行的四项随机实验案例，剖析学校招募阻力、激励成本与延迟处理对照组等实操机制。 |
+> | **跨学科历史类比与方法论辨析** | 对比 19 世纪末至 20 世纪医学无菌手术推广、心脏瓣膜手术、抗病作物育种与汽车发动机演进史，结合跨领域随机研究与匹配研究效应量对比综述（Fraker & Maynard, 1987; Friedlander & Robins, 1995; Ioannidis et al., 2001），论证实验设计的[[Causality\|因果推断]]优势与适用边界。 |
+> | **教育项目随机评估实践案例剖析** | 援引约翰斯·霍普金斯大学与[[Success for All\|人人成功]]基金会（Success for All Foundation）规划或执行的四项随机实验案例，剖析学校招募阻力、激励成本与延迟处理对照组等实操机制。 |
 
 > [!sample-panel]- 政策文本与核心案例快照
 > | 维度 | 具体构成 |
 > |---|---|
 > | **讲座背景与资助** | 2002 年 4 月 2 日于新奥尔良[[American Educational Research Association\|美国教育研究协会]]（American Educational Research Association, AERA）年会发表的 Dewitt Wallace-Reader's Digest 杰出讲座，获教育研究与改进办公室资助（课题号 OERI-R-117-D40005）。 |
-> | **核心政策与资助数据** | 1998–2002 年 2,665 项综合学校改革拨款（拨款额由每年 1.5 亿美元增至 3.1 亿美元）；AIR 评级的 24 个综合改革模型；2001 年《不让一个孩子掉队法》（提及“基于科学的研究”110 次，整体经费增长 18%）；2002–2007 年美国教育部战略规划。 |
+> | **核心政策与资助数据** | 1998–2002 年 2,665 项[[Gesamtschule\|综合学校]]改革拨款（拨款额由每年 1.5 亿美元增至 3.1 亿美元）；[[AIR Model of Epistemic Cognition\|AIR]] 评级的 24 个综合改革模型；2001 年《不让一个孩子掉队法》（提及“基于科学的研究”110 次，整体经费增长 18%）；2002–2007 年美国教育部战略规划。 |
 > | **四项随机实验案例** | [[Success for All\|人人成功]]（Success for All, SFA）60 校三年随机评估（联合芝加哥大学国家民意研究中心）；好奇角（Curiosity Corner）学前模型延迟处理设计；课后辅导一年级生随机评估；暑期学校项目随机评估（Borman et al., 2001）。 |
 > | **关键对照与共识案例** | 1970 年代[[Follow-Through Study\|跟进研究]]计划变异试验（Rhine, 1981）；国家阅读委员会（Snow et al., 1998）与[[National Reading Panel\|国家阅读专家小组]]（National Reading Panel, 1999）共识报告；[[Mnemonic Strategies\|记忆术]]短时实验（Levin & Levin, 1990）。 |
 
@@ -146,7 +159,7 @@ issuing_organization: ""
 
 ---
 
-> [!claim|step] 论证步骤一　联邦政策窗口已开启循证转向，但教育界仍深陷风尚钟摆与研究资助下降螺旋
+> [!claim|step] 论证步骤一　联邦[[Policy Window|政策窗口]]已开启循证转向，但教育界仍深陷风尚钟摆与研究资助下降螺旋
 > 1998 至 2002 年美国联邦教育立法与科研管理出现前所未有的循证转向，然而既有拨款大多仍流向缺乏充分证据的项目。教育实践之所以长期滞后于医学与农业的渐进改进，根源在于学界偏重短时理论实验而轻视整学年可复制项目评估，由此锁死了政策忽视与经费匮乏的下降螺旋。
 
 > [!sub-claim] 1. 五项联邦政策举措首次把教育拨款与严格实验证据直接挂钩，但实际资助格局尚未改观
@@ -154,8 +167,8 @@ issuing_organization: ""
 > [!timeline] 1998–2002 年美国联邦循证教育政策的五项关键进展
 > - **1998–2001 年 综合学校改革拨款（CSR）** 国会议员大卫·奥贝（David Obey）与约翰·波特（John Porter）推动立法，1998 年拨款每年 1.5 亿美元资助学校采用“经证实的综合改革模型”（U.S. Department of Education, 1999），以基于标准测验的实验-对照比较界定“经证实”，系美国历史上首次将联邦教育经费直接与实效证据挂钩（Slavin, 1997）。至 2001 年，年度拨款增至 3.1 亿美元，覆盖逾 2,600 所高贫困学校（Southwest Educational Research Laboratory, 2002）。
 > - **克林顿政府时期 OERI 研发扩容** 教育研究与改进办公室（Office of Educational Research and Improvement, OERI）主任肯特·麦圭尔（Kent McGuire）说服国会配合 CSR 大幅增加教育研发投入，启动能力建设、项目开发与评估工程，推动经严格证实的项目进入更多服务处境不利儿童的学校。
-> - **2001 年 《不让一个孩子掉队法》（NCLB）** 布什政府首项国内立法将《初等与中等教育法》（Elementary and Secondary Education Act, ESEA）重新授权为 NCLB（U.S. Congress, 2001），全文 110 次提及“基于科学的研究”，将其界定为获取有效知识的严格、系统、客观程序，涵盖优先采用随机分配的实验或准实验设计，用以规范[[Title I of the Elementary and Secondary Education Act|第一条款]]（Title I）、K–3 年级阅读优先（Reading First）、学前早期阅读优先（Early Reading First）及 CSR 等项目，并使 ESEA 整体拨款创纪录增长 18%。
-> - **2002 年 怀特赫斯特推动第三方随机评估招标** 布什政府 OERI 主任格罗弗·怀特赫斯特（Grover Whitehurst）强力倡导随机实验（Whitehurst, 2002），发布学前课程评估招标书，邀请早期教育项目接受由第三方机构采集数据的随机评估（U.S. Department of Education, 2002a）。这是自 1970 年代跟进研究计划变异试验（Rhine, 1981）以来，首次以统一测量指标对可大规模复制的项目施加严格实验评估。
+> - **2001 年 《不让一个孩子掉队法》（NCLB）** 布什政府首项国内立法将《[[Elementary and Secondary Education Act of 1965|初等与中等教育法]]》（Elementary and Secondary Education Act, ESEA）重新授权为 NCLB（U.S. Congress, 2001），全文 110 次提及“基于科学的研究”，将其界定为获取有效知识的严格、系统、客观程序，涵盖优先采用随机分配的实验或准实验设计，用以规范第一条款（[[Title I of the Elementary and Secondary Education Act|Title I]]）、K–3 年级阅读优先（Reading First）、学前早期阅读优先（Early Reading First）及 CSR 等项目，并使 ESEA 整体拨款创纪录增长 18%。
+> - **2002 年 怀特赫斯特推动第三方随机评估招标** 布什政府 OERI 主任[[Grover Whitehurst|格罗弗·怀特赫斯特]]（Grover Whitehurst）强力倡导随机实验（Whitehurst, 2002），发布学前课程评估招标书，邀请早期教育项目接受由第三方机构采集数据的随机评估（U.S. Department of Education, 2002a）。这是自 1970 年代跟进研究计划变异试验（Rhine, 1981）以来，首次以统一测量指标对可大规模复制的项目施加严格实验评估。
 > - **2002–2007 年 OERI 改组与 75% 随机分配目标** 2002 年待重新授权的 OERI 拟将资源集中于影响大量儿童核心项目的随机与严格匹配实验。美国教育部 2002–2007 年战略规划设定目标：到 2004 年，75% 回答因果问题的 OERI 资助研究采用随机分配设计，而当时该比例可能低于 5%（U.S. Department of Education, 2002b）。
 
 上述政策尚未带来预期的科学革命。AIR 在 1999 年对 24 个综合改革模型的证据综述将其划分为强证据、有前景或边缘效果、混合/微弱/无效果以及无研究四类（Herman, 1999）。对照 1998 至 2002 年间发放的 2,665 项 CSR 拨款记录（Southwest Educational Research Laboratory, 2002），大多数资金流向了证据薄弱甚至为套取经费临时拼凑的项目；即便重新授权后的 ESEA 收紧了“经证实”与“综合”的定义（U.S. Department of Education, 2002c），负责评审的州级官员仍握有宽泛自由裁量权，可能继续忽视项目的研究基础。
@@ -181,7 +194,7 @@ issuing_organization: ""
 > 3. **科研经费投入低迷** 决策者只愿为教育研究提供极少经费。
 > 4. **决定性研究持续匮乏** 资金不足进一步导致大规模、决定性项目评估难以开展，反过来加剧决策者的投资犹豫，形成自我强化的下降螺旋。
 
-若联邦新经费能催生一批证实可复制项目有效提升重要学生结果的标杆成果，上述循环即可逆转为“上升螺旋”：扎实成效赢得更高资助，更高资助带来更多更优研究，并在较短期内惠及数百万儿童。一旦研发、严格评估、复制与推广的范式成型，便可覆盖所有学科与年级，以及校企衔接、特殊教育、资优教育、防辍学、英语学习者、种族关系与防暴力等广泛议题，推动各领域取得稳步且不可逆转的进步。
+若联邦新经费能催生一批证实可复制项目有效提升重要学生结果的标杆成果，上述循环即可逆转为“上升螺旋”：扎实成效赢得更高资助，更高资助带来更多更优研究，并在较短期内惠及数百万儿童。一旦研发、严格评估、复制与推广的[[Paradigm|范式]]成型，便可覆盖所有学科与年级，以及校企衔接、特殊教育、资优教育、防辍学、英语学习者、种族关系与防暴力等广泛议题，推动各领域取得稳步且不可逆转的进步。
 
 ---
 
@@ -193,8 +206,8 @@ issuing_organization: ""
 > [!contrast-table] 学生层面自选择 vs 学校/教师层面自选择的设计要求
 > | 比较维度 | 学生层面选择偏差 | 学校或教师层面选择偏差 |
 > |---|---|---|
-> | **典型教育场景** | 课后辅导、暑期学校、资优教育或特殊教育项目评估。 | 采用[[Cooperative Learning\|合作学习]]的班级或实施综合学校改革项目的学校，与人口特征及前测水平相近的对照组比较。 |
-> | **核心混杂机制** | 仅匹配前测成绩与人口特征会遗漏未测量甚至不可测量的先在差异，如学生动机、家长支持或尽责性（例如两位智商同为 130 的儿童，入选资优项目者往往在动机或尽责性上异于未入选者）。 | 自愿实施项目的教师或教职员工可能原本优于非自愿者，但全校汇总前测成绩已反映既有师资迄今的整体效能，控制前测与人口学变量可消除大部分潜在偏差。 |
+> | **典型教育场景** | 课后辅导、[[Summer School\|暑期学校]]、资优教育或特殊教育项目评估。 | 采用[[Cooperative Learning\|合作学习]]的班级或实施综合学校改革项目的学校，与人口特征及前测水平相近的对照组比较。 |
+> | **核心混杂机制** | 仅匹配[[Pre-test and Post-test\|前测]]成绩与人口特征会遗漏未测量甚至不可测量的先在差异，如学生动机、家长支持或尽责性（例如两位智商同为 130 的儿童，入选资优项目者往往在动机或尽责性上异于未入选者）。 | 自愿实施项目的教师或教职员工可能原本优于非自愿者，但全校汇总前测成绩已反映既有师资迄今的整体效能，控制前测与人口学[[Variable\|变量]]可消除大部分潜在偏差。 |
 > | **设计要求与效度边界** | 从符合条件的候选池中实施随机分配几乎没有替代方案。 | 随机分配自愿教师或学校仍远优于匹配设计；控制前测后的严格匹配实验存在中等程度偏差，其[[External Validity\|外部效度]]仅适用于自愿参与的学校或教师。 |
 
 跨领域的证据综述显示，匹配实验报告的干预效应通常大于随机实验，尽管两者的效应方向大多一致（Fraker & Maynard, 1987; Friedlander & Robins, 1995; Ioannidis et al., 2001）。与此同时，全校层面的随机实验成本极高，开展一次大型随机评估的经费足以在多地由不同研究者重复开展两三项同等规模的严格匹配实验；就此而言，跨地点、多团队重复验证的匹配研究在效度与意义上未必逊于“一生仅此一次”的单一随机实验。
@@ -207,14 +220,14 @@ issuing_organization: ""
 > - **一年级课后辅导项目随机评估** 托克斯·法绍拉（Toks Fashola）主持的研究将家长同意参与的一年级学生个体随机分配至 2002 年春季或秋季接受辅导，秋季组在春季自然构成对照组，志愿招募顺畅。
 > - **暑期学校项目随机评估** 杰夫·博尔曼（Geoff Borman）对暑期学校项目开展随机评估，将儿童个体随机分配至即刻参与或延后参与（Borman et al., 2001），同样顺利获得充足志愿者样本。
 
-四类涵盖全校改革、学前教育、课后辅导与暑期项目的案例表明，随机分配没有单一固定公式，但只要具备充足经费与政策制定者的配合，大多数政策相关的项目评估领域都能够落实随机实验。
+四类涵盖全校改革、学前教育、课后辅导与[[Summer Vacation Length|暑期]]项目的案例表明，随机分配没有单一固定公式，但只要具备充足经费与政策制定者的配合，大多数政策相关的项目评估领域都能够落实随机实验。
 
 > [!sub-claim] 3. 当前须出于重塑学科声誉的政治需要优先投入随机实验，长期则应维持多方法合理分工
 
 > [!warrant] 短期聚焦随机实验与长期方法多元的理由
-> - **扭转教育研究糟糕声誉的历史契机** 华盛顿的政策动向提供了千载难逢的窗口，足以扭转教育研究在政策制定者眼中长期背负的“糟糕声誉”（Kaestle, 1993; Lagemann, 2002）。当下集中资源完成一批无懈可击、具明确政策重要性的随机实验，能以与其他学科齐平的最高证据标准证明教育研究的能力；从长远看，随机实验与严格匹配实验的混合配置比单一依赖随机实验更为健康。
+> - **扭转教育研究糟糕声誉的历史契机** 华盛顿的政策动向提供了千载难逢的窗口，足以扭转教育研究在政策制定者眼中长期背负的“糟糕声誉”（Kaestle, 1993; Lagemann, 2002）。当下集中资源完成一批无懈可击、具明确政策重要性的随机实验，能以与其他学科齐平的最高[[Evidence Standards|证据标准]]证明教育研究的能力；从长远看，随机实验与严格匹配实验的混合配置比单一依赖随机实验更为健康。
 > - **严格匹配实验的底线标准** 匹配实验同样必须事前周密规划，着力压缩选择偏差；科学的标志在于有组织、守纪律的探究，给予[[Null Hypothesis|零假设]]充分的检验机会，而项目评估中司空见惯的事后对照与单组前后测设计极少满足这一标准。
-> - **相关与描述研究的不可替代价值** 非实验研究在理论建构和为实验筛选关键变量方面不可或缺。SFA 项目本身即大量借鉴了 1970 至 1980 年代的[[Process-Product Paradigm|过程-结果范式]]相关与描述研究（Slavin & Madden, 2001）。在实验内部，[[Correlational Research|相关研究]]与描述研究能深入探索总体项目效应之外的作用变量；在无法开展实验的政策情境中，设计精良的非实验研究亦可能足够充分。唯独面对“实施项目 X 替代项目 Y 或现行方案会带来何种学生结果”这类因果追问时，设计良好的实验仍是首选。
+> - **相关与描述研究的不可替代价值** 非实验研究在理论建构和为实验筛选关键变量方面不可或缺。SFA 项目本身即大量借鉴了 1970 至 1980 年代的[[Process-Product Paradigm|过程-结果范式]]相关与描述研究（Slavin & Madden, 2001）。在实验内部，相关研究与描述研究能深入探索总体项目效应之外的作用变量；在无法开展实验的政策情境中，设计精良的非实验研究亦可能足够充分。唯独面对“实施项目 X 替代项目 Y 或现行方案会带来何种学生结果”这类因果追问时，设计良好的实验仍是首选。
 
 ---
 
@@ -230,12 +243,12 @@ issuing_organization: ""
 > [!sub-claim] 2. 常设多元视角的独立共识审查委员会，能将学界争论转化为决策可用的权威指南
 
 > [!warrant] 为何循证改革依赖持续运作的独立共识审查机制
-> 教育界素有忽视甚至攻击严格研究的传统；即便在方法论与基本原则上达成共识的研究者，也常就具体研究发现展开公开争论。反对[[Evidence-Based Reform|证据本位改革]]的人士会抓住这些本属科学进程健康常态的分歧，宣称“连专家自己都意见不一”。因此，必须针对广泛的政策相关议题频繁组建代表多元视角、配备高水平专职人员的独立审查委员会，以一线教育者和政策制定者易于理解的语言形成“何种做法有效”的[[Research Synthesis|研究综合]]共识。在阅读领域，国家阅读委员会（Snow et al., 1998）与[[National Reading Panel|国家阅读专家小组]]（National Reading Panel, 1999）报告所产生的巨大政策影响力，已印证此类共识面板帮助实践界穿透相互冲突宣称的制度价值。
+> 教育界素有忽视甚至攻击严格研究的传统；即便在方法论与基本原则上达成共识的研究者，也常就具体研究发现展开公开争论。反对[[Evidence-Based Reform|证据本位改革]]的人士会抓住这些本属科学进程健康常态的分歧，宣称“连专家自己都意见不一”。因此，必须针对广泛的政策相关议题频繁组建代表多元视角、配备高水平专职人员的独立审查委员会，以一线教育者和政策制定者易于理解的语言形成“何种做法有效”的[[Research Synthesis|研究综合]]共识。在阅读领域，国家阅读委员会（Snow et al., 1998）与国家阅读专家小组（National Reading Panel, 1999）报告所产生的巨大政策影响力，已印证此类共识面板帮助实践界穿透相互冲突宣称的制度价值。
 
 > [!sub-claim] 3. 年度测验问责受百余种无关因素干扰且严重滞后，必须与循证项目选择双轨并行
 
 > [!warrant] 为何学校问责制是必要但非充分的改革策略
-> 自 1980 年代初起，将州级测验涨跌与学校奖惩挂钩的问责运动一直是美国教育政策主轴。随着问责体系日益复杂，教师与管理者仍亟需与州标准对齐的专业发展、有效教材及其他支持，才能从现状迈向目标。更重要的是，单所学校的年度测验分数波动是衡量办学质量的不可靠指标（Linn & Haug, 2002）：人口结构变化、[[Student Mobility|学生流动]]、特殊教育或双语政策调整、应试训练、升留级政策变动以及随机因素等上百种与项目实效无关的原因，均可引发年度分数起伏；加之成绩报告周期漫长，学校往往进入下一学年仍在沿用无效做法才得知结果。医院虽需为各类病症的治愈率承担责任，却绝不会实施违背严格医学研究共识的诊疗程序；学校同样需要双管齐下，既确保所选项目具备扎实证据基础，又抓好本校实施质量以在州级评估中取得实质进展。
+> 自 1980 年代初起，将州级测验涨跌与学校奖惩挂钩的问责运动一直是美国教育政策主轴。随着问责体系日益复杂，教师与管理者仍亟需与州标准对齐的专业发展、有效教材及其他支持，才能从现状迈向目标。更重要的是，单所学校的年度测验分数波动是衡量办学质量的不可靠指标（Linn & Haug, 2002）：人口结构变化、[[Student Mobility|学生流动]]、特殊教育或[[Bilingual Education Policy|双语政策]]调整、应试训练、升[[Grade Retention|留级]]政策变动以及随机因素等上百种与项目实效无关的原因，均可引发年度分数起伏；加之成绩报告周期漫长，学校往往进入下一学年仍在沿用无效做法才得知结果。医院虽需为各类病症的治愈率承担责任，却绝不会实施违背严格医学研究共识的诊疗程序；学校同样需要双管齐下，既确保所选项目具备扎实证据基础，又抓好本校实施质量以在州级评估中取得实质进展。
 
 ---
 
@@ -292,7 +305,7 @@ issuing_organization: ""
 ---
 
 > [!warning] 自述局限
-> - **政策变革尚未兑现预期效果** 截至 2002 年，CSR 等联邦举措尚未引发预期的科学革命，绝大多数经费仍流向缺乏充分证据的项目，NCLB 等新立法出台时间过短，尚未对实践或科研资助产生实际影响；州级评审官员对 CSR 方案仍保有广泛自由裁量权，可能继续淡化或忽视研究基础。
+> - **[[Theories of Policy Change|政策变革]]尚未兑现预期效果** 截至 2002 年，CSR 等联邦举措尚未引发预期的科学革命，绝大多数经费仍流向缺乏充分证据的项目，NCLB 等新立法出台时间过短，尚未对实践或科研资助产生实际影响；州级评审官员对 CSR 方案仍保有广泛自由裁量权，可能继续淡化或忽视研究基础。
 > - **随机实验的实施门槛与匹配设计的外部效度边界** 面向整班或全校干预的随机实验极难操作且成本高昂（如 SFA 随机评估单校成本约 7 万美元），在部分政策情境下无法实施；而将自愿参与学校与非自愿对照组匹配的严格实验，其外部效度仅限于自愿参与的学校或教师。
 > - **经严格评估的可复制项目存量匮乏** 当前教育领域经过严格实验验证的可复制项目数量极少，短期内难以要求联邦经费仅限资助此类项目，只能将其作为加大研发投入后的远期立法目标。
 > - **循证运动的前景不确定与非突破性现实** 教育界长期存在忽视乃至攻击严格研究的传统，反对者常借学界正常分歧质疑循证改革本身，运动成功与否毫无定数；同时，教育改革大概率无法产出类似索尔克疫苗式的突破性疗法。
