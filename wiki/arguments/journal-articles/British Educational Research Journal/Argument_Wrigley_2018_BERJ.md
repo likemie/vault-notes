@@ -9,7 +9,7 @@ title: "Argument_Wrigley_2018_BERJ"
 argument_key: "Argument_Wrigley_2018_BERJ"
 argument_display_title: "The power of 'evidence': Reliable science or a set of blunt tools? British Educational Research Journal, 44(3), 359–376"
 argument_kind: "journal-article"
-argument_related_count: 52
+argument_related_count: 54
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -77,9 +77,11 @@ related_persons:
   - "[[Stephen Ball]]"
   - "[[Aristotle]]"
   - "[[Gene Glass]]"
+  - "[[Tom Bennett]]"
 related_facts:
   - "[[Education Endowment Foundation]]"
   - "[[EEF Teaching and Learning Toolkit]]"
+  - "[[Fresh Start]]"
   - "[[ResearchED]]"
   - "[[German Translation of Visible Learning]]"
 related_arguments:
@@ -91,7 +93,7 @@ part_of: ""
 related_instruments: []
 status: draft
 created: 2026-05-01
-updated: 2026-12-07
+updated: 2026-12-08
 year: 2018
 doi: 10.1002/berj.3338
 citation_aliases:
@@ -110,7 +112,7 @@ citation_aliases:
 > [!concept-lens] 阅读透镜
 > - **对象** 证据本位教学（Evidence-Based Teaching）的方法论核心，尤其是作为其金标准的 [[Randomised Controlled Trials\|RCT]]、[[Meta-analysis\|元分析]]以及 [[Meta-meta-analysis\|元-元分析]]。
 > - **张力** 统计平均值追求的“客观、普适、去情境”的量化规则性，与教育实践作为“开放系统”固有的递归性、符号意义交互性以及人类意志主体性之间的根本张力。
-> - **贡献** 借助 [[Critical Realism\|批判实在论]]（Critical Realism）的分层 [[Ontology\|本体论]]（Ontology），解构了 EBE 统计聚合的三级失真机制；剖析了“新起点（Fresh Start）”等关键项目，揭示了政治压力下的“糟糕 [[Random Assignment\|随机分配]]”幻象；提出了以“[[Realist Evaluation\|实在论综合]]（Realist Synthesis）”与“方法论[[Pluralism|多元主义]]”作为重建教师专业反思能力的替代方案。
+> - **贡献** 借助 [[Critical Realism\|批判实在论]]（Critical Realism）的分层 [[Ontology\|本体论]]（Ontology），解构了 EBE 统计聚合的三级失真机制；剖析了“新起点（[[Fresh Start]]）”等关键项目，揭示了政治压力下的“糟糕 [[Random Assignment\|随机分配]]”幻象；提出了以“[[Realist Evaluation\|实在论综合]]（Realist Synthesis）”与“方法论[[Pluralism|多元主义]]”作为重建教师专业反思能力的替代方案。
 
 ---
 
@@ -244,7 +246,7 @@ citation_aliases:
 > 2. **自明范畴与个体消解** 在 EBE 数据驱动的审计体制中，“白人英国人（white British）”、“免费学校餐（FSMever，指曾符合免费学校餐资格）”、“期望进步值”等发明出来的统计学标签被重复使用并被视为理所当然，学生的个人背景与生命历程（biography）、文化资产与情感特征被彻底抹去。
 
 > [!voice] [[ResearchED]]：草根运动的政治收编
-> 汤姆·贝内特（[[Theory of Mind|ToM]] Bennett）创立的 [[ResearchED]] 表面上是赋予一线教师声音，实际上将教师引导向单一的 RCT 量化 [[Paradigm\|范式]]。这种“伪草根运动”得到了前教育部部长尼克·吉布（Nick Gibb）的强力背书。其本质是用符合政府偏好的“草根”来边缘化大学教育学院的学术研究与批判力量。
+> [[Tom Bennett|汤姆·贝内特]]（[[Theory of Mind|ToM]] Bennett）创立的 [[ResearchED]] 表面上是赋予一线教师声音，实际上将教师引导向单一的 RCT 量化 [[Paradigm\|范式]]。这种“伪草根运动”得到了前教育部部长尼克·吉布（Nick Gibb）的强力背书。其本质是用符合政府偏好的“草根”来边缘化大学教育学院的学术研究与批判力量。
 
 > [!warrant]- 推理桥梁：技术效率对民主讨论的剥夺
 > 新自由主义政策通过“[[Governing by Numbers\|以数字治理]]”，制造了“别无选择的专政（dictatorship of no alternatives）”。当教育政策被包装成“无党派偏见、客观中立的科学证据”时，关于教育目的、社会阶级、不平等和解放的民主讨论就被技术性地压制了。教师从具有反思能力的专业人员，退化为被动接受“最佳证据”并流水线操作的技术工。

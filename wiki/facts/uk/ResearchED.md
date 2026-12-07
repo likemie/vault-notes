@@ -7,7 +7,7 @@ subtype: event
 region: uk
 fact_region: "uk"
 fact_kind: "event"
-fact_related_count: 42
+fact_related_count: 45
 fact_related_level: 4
 fact_related_stars: "💎⭐"
 fact_related_color: "#fef3c7"
@@ -27,6 +27,7 @@ related_concepts:
   - "[[Research Utilization]]"
   - "[[Scientific Method]]"
   - "[[Hypothesis]]"
+  - "[[Folk-View of Science]]"
   - "[[Scientism]]"
   - "[[Discourse]]"
   - "[[Epistemology]]"
@@ -50,7 +51,9 @@ related_methods:
   - "[[Effect Size]]"
   - "[[Qualitative Observation]]"
   - "[[Action Research]]"
+  - "[[Inference to the Best Explanation]]"
 related_persons:
+  - "[[Tom Bennett]]"
   - "[[Gary Thomas]]"
   - "[[Terry Wrigley]]"
 related_facts:
@@ -69,7 +72,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-05-01
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
@@ -79,7 +82,7 @@ updated: 2026-12-07
 
 > [!event-context] 事件背景
 > - **时间跨度 / 空间地理** 2013 年发起于英国伦敦，后续发展为跨越英国、澳大利亚、新西兰、美国等国的国际性教育学术中介与交流网络。
-> - **核心当事主体** 英国中学教师汤姆·贝内特（[[Theory of Mind|Tom]] Bennett，发起人与负责人）、时任[[Department for Education|英国教育部]]学校部长尼克·吉布（Nick Gibb，官方政治背书者）（[[Argument_Wrigley_2018_BERJ|Wrigley, 2018, p. 3]]）。
+> - **核心当事主体** 英国中学教师[[Tom Bennett|汤姆·贝内特]]（[[Theory of Mind|Tom]] Bennett，发起人与负责人）、时任[[Department for Education|英国教育部]]学校部长尼克·吉布（Nick Gibb，官方政治背书者）（[[Argument_Wrigley_2018_BERJ|Wrigley, 2018, p. 3]]）。
 > - **深层制度与社会背景** 英国教育体制长期处于自上而下的中央政策驱动与[[Technical Rationality|技术理性]][[Paradigm|研究范式]]主导下。一方面，教育部强力推行[[Evidence-Based Education|循证教育]]与[[Randomised Controlled Trials|随机对照试验]]（Randomised Controlled Trials, RCT）方法论；另一方面，教师群体对证据的草根需求日益增长，呼唤摆脱纯粹被动执行者的边缘地位（[[Argument_Nelson_2017_EducRes|Nelson & Campbell, 2017, p. 127]]）。
 > - **直接导火索 / 触发事件** 英国教师群体对缺乏严格实证支持的脑体操（Brain Gym）、[[Learning Styles|学习风格]]（Learning Styles）等流行教育神话产生普遍质疑与厌倦，促使部分教师自发寻求具备确定性与可操作性的教学改进证据。
 
@@ -97,7 +100,7 @@ updated: 2026-12-07
 > 
 > > *“1. Form a question... 2. Form a [[Hypothesis]]... 3. Make a prediction... 4. Test the prediction... 5. Analyse...”*（引自 [[Argument_Wrigley_2019_ERE|Wrigley & McCusker, 2019, p. 118]]，citing Bennett, 2013, p. 21）
 > 
-> **[[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] 批评** 该描述将复杂的科学理论作用完全琐碎化（trivialise），取消了因果机制探究和理论建构的位置，反映出一种粗糙的“民间科学观”（folk-view of science）。
+> **[[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] 批评** 该描述将复杂的科学理论作用完全琐碎化（trivialise），取消了因果机制探究和理论建构的位置，反映出一种粗糙的“[[Folk-View of Science|民间科学观]]”（folk-view of science）。
 
 > [!citation-card] 科学修辞的论战使用
 > “[[Learning Styles|学习风格]]已被彻底揭穿，你还不如去抽塔罗牌。”（Carl Hendrick 语） / “开放大学（Open University），理清你们的脑子。学习风格 = 彩虹独角兽。”（Tom Bennett 语）
@@ -147,7 +150,7 @@ updated: 2026-12-07
 > > 争论聚焦于教育学是否应当完全依循自然科学实验法则。
 > > 
 > > - **[[Positivism|实证主义]]导向** 运动骨干坚持只有对照实验才能分离因果效应，主张排斥缺乏对照组的个案经验与直觉推断。
-> > - **多元[[Epistemic Stances|认识论立场]]** 科学哲学家与教育学者认为许多基础科学突破依赖密切观察与最佳解释推理，教育作为开放系统需要接纳多层嵌套的定性与行动探究路径（[[Argument_Wrigley_2018_BERJ|Wrigley, 2018, pp. 14–15]]）。
+> > - **多元[[Epistemic Stances|认识论立场]]** 科学哲学家与教育学者认为许多基础科学突破依赖密切观察与[[Inference to the Best Explanation|最佳解释推理]]，教育作为开放系统需要接纳多层嵌套的定性与行动探究路径（[[Argument_Wrigley_2018_BERJ|Wrigley, 2018, pp. 14–15]]）。
 
 ---
 

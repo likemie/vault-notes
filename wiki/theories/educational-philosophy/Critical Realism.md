@@ -5,7 +5,7 @@ aliases:
 summary: "罗伊·巴斯卡（Roy Bhaskar）创立的科学哲学与社会科学方法论框架。主张实在界、实际界与经验界的分层本体论，将因果关系确立为开放系统中潜在因果机制的激活或阻断；在教育研究与政策分析中，既用于解构循证教育与随机对照试验的均值黑箱，又通过“解释性批判”穿透表层修辞、揭示教育作为大国地缘博弈与意识形态推进工具的深层因果机制。"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 62
+theory_related_count: 63
 theory_related_level: 6
 theory_related_stars: "💎💎"
 theory_related_color: "#fef3c7"
@@ -69,6 +69,7 @@ related_methods:
   - "[[Discourse Analysis]]"
 related_persons:
   - "[[Roy Bhaskar]]"
+  - "[[Andrew Sayer]]"
   - "[[Ray Pawson]]"
   - "[[Terry Wrigley]]"
   - "[[Immanuel Kant]]"
@@ -88,7 +89,7 @@ related_arguments:
 confidence: high
 status: draft
 created: '2026-05-01'
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
@@ -97,7 +98,7 @@ updated: 2026-12-07
 > - **解释对象** 自然与社会系统（特别是教育等复杂开放系统）中的[[Causality|因果关系]]、深层生成机制、结构[[Emergence|涌现]]以及政策[[Discourse|话语]]背后的权力结构。
 > - **理论问题** 回应[[Positivism|实证主义]]将因果关系窄化为经验观察常态规则（休谟因果观）的还原论困境，同时克服极端的[[Constructivist Paradigm|社会建构主义]]完全否定客观实在与因果解释的相对主义倾向。
 > - **理论类型** 科学哲学基础体系、社会[[Scientific Method|科学方法]]论与[[Ideology Critique|意识形态批判]][[Analytic Framework|分析框架]]。
-> - **知识位置** 由英国哲学家[[Roy Bhaskar|罗伊·巴斯卡]]（Roy Bhaskar）于 20 世纪 70 年代中后期创立，后经安德鲁·塞耶（Andrew Sayer）、玛格丽特·阿彻（Margaret Archer）拓展至社会学与实在论社会科学，并由[[Ray Pawson|雷·波森]]（Ray Pawson）、特里·里格利（[[Terry Wrigley]]）与禹钟晸（Jung Ji Woo）等学者分别引申至循证政策批判、复杂教育评估与跨国政策话语的深层因果解构。
+> - **知识位置** 由英国哲学家[[Roy Bhaskar|罗伊·巴斯卡]]（Roy Bhaskar）于 20 世纪 70 年代中后期创立，后经[[Andrew Sayer|安德鲁·塞耶]]（Andrew Sayer）、玛格丽特·阿彻（Margaret Archer）拓展至社会学与实在论社会科学，并由[[Ray Pawson|雷·波森]]（Ray Pawson）、特里·里格利（[[Terry Wrigley]]）与禹钟晸（Jung Ji Woo）等学者分别引申至循证政策批判、复杂教育评估与跨国政策话语的深层因果解构。
 
 > [!claim] 核心判断
 > 批判实在论（Critical Realism）主张实在界（The Real）、实际界（The Actual）与经验界（The Empirical）三层[[Ontology|本体论]]分立。社会世界是一个由多重因果力量相互交织的开放系统；因果机制属于深层实在，其潜在倾向在特定情境脉络下可能被触发、协同或阻断，因而不必然在实际界化为恒常事件，亦不必然在经验界被直接观测到。因此，[[Scientific Explanation|科学解释]]的本质在于运用[[Retroduction|逆推溯因]]（Retroduction）穿透表象以阐明深层因果机制；而对深层机制的科学阐明必然逻辑地通向对掩盖机制的虚假观念与统治意识形态的“[[Explanatory Critique|解释性批判]]”（Explanatory Critique）。[[Argument_Wrigley_2019_ERE|(Wrigley & McCusker, 2019, p. 117)]]; [[Argument_Wrigley_2018_BERJ|(Wrigley, 2018, p. 8)]]; [[Argument_Woo_2023_HEP|(Woo, 2023, pp. 681–682)]]

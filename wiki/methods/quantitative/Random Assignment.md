@@ -11,9 +11,9 @@ summary: "将受试对象按概率均等原则分派至不同实验处理条件�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 65
-method_related_level: 6
-method_related_stars: "💎💎"
+method_related_count: 75
+method_related_level: 7
+method_related_stars: "💎💎⭐"
 method_related_color: "#dcfce7"
 cssclasses:
   - method-manual
@@ -23,6 +23,7 @@ tags:
   - causal-inference
   - theme/metascience
 related_concepts:
+  - "[[Selection Bias]]"
   - "[[Causality]]"
   - "[[Internal Validity]]"
   - "[[Counterfactual]]"
@@ -40,7 +41,9 @@ related_concepts:
   - "[[Business as Usual]]"
   - "[[Attrition]]"
   - "[[Study Population and Sample]]"
+  - "[[Summer School]]"
   - "[[Research Ethics]]"
+  - "[[Student Attitude]]"
   - "[[Class Size]]"
   - "[[Open-Mindedness]]"
   - "[[Paradigm]]"
@@ -70,6 +73,7 @@ related_methods:
   - "[[Randomised Controlled Trials]]"
   - "[[Meta-meta-analysis]]"
   - "[[Research Synthesis]]"
+  - "[[Delayed Treatment Control Group]]"
   - "[[Mechanism Experiments]]"
 related_persons:
   - "[[John Hattie]]"
@@ -78,8 +82,11 @@ related_facts:
   - "[[United Kingdom Metascience Unit]]"
   - "[[Office of Science and Technology Policy]]"
   - "[[Tennessee STAR Project 1985-1989]]"
+  - "[[Grammar School]]"
+  - "[[Fresh Start]]"
   - "[[Education Endowment Foundation]]"
   - "[[MDRC]]"
+  - "[[Success for All]]"
 related_arguments:
   - "[[Argument_Creswell_2022_SAGE]]"
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16]]"
@@ -89,20 +96,23 @@ related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge]]"
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch10]]"
   - "[[Argument_Wrigley_2018_BERJ]]"
+  - "[[Argument_Slavin_2002_ER]]"
+  - "[[Argument_Cowen_2019_ERE]]"
   - "[[Argument_Bergeron_2017_MJE]]"
   - "[[Argument_Hattie_2010_NZJES]]"
   - "[[Argument_Legrand_2012_PolStud]]"
   - "[[Argument_Liu_2023_NHB]]"
+  - "[[Argument_Wrigley_2019_ERE]]"
 confidence: high
 status: active
 created: '2026-05-31'
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
 
 > [!def] Random Assignment
-> 随机分配（Random Assignment，亦称随机分组或随机化）是[[Experimental Research|实验研究]]中将受试对象按已知且非零的概率均等原则分派至不同实验处理条件（如干预组与对照组）的核心技术。其核心功能在于使各组受试对象在所有已知与未知的基线特征上达到期望等价，从而消除选择偏误（Selection Bias），为确立[[Causality|因果推断]]（Causal Inference）与估计干预净效应提供最强[[Internal Validity|内部效度]]保障。[[Argument_Creswell_2022_SAGE|(Creswell & Creswell, 2022, Ch. 8)]]; [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16|(Cohen et al., 2011, Ch. 16, p. 313)]]
+> 随机分配（Random Assignment，亦称随机分组或随机化）是[[Experimental Research|实验研究]]中将受试对象按已知且非零的概率均等原则分派至不同实验处理条件（如干预组与对照组）的核心技术。其核心功能在于使各组受试对象在所有已知与未知的基线特征上达到期望等价，从而消除选择偏误（[[Selection Bias]]），为确立[[Causality|因果推断]]（Causal Inference）与估计干预净效应提供最强[[Internal Validity|内部效度]]保障。[[Argument_Creswell_2022_SAGE|(Creswell & Creswell, 2022, Ch. 8)]]; [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16|(Cohen et al., 2011, Ch. 16, p. 313)]]
 
 > [!method-scope] 方法范围
 > - **研究对象** 被随机分派到不同实验处理条件中的受试者个体（如学生、患者）、集群单位（如学校、班级）以及科研资助项目提案（在科学学中）。
@@ -176,8 +186,8 @@ updated: 2026-12-07
 ---
 
 > [!method-fit] 适用判断
-> - **适合使用** 评估标准化教学干预、数字工具、药物疗效或科研资助机制（如部分抽签）的纯粹因果效应；在课后辅导、暑期学校或资优项目等存在严重学生个体自选择偏差（涉及未测量动机、尽责性与家长支持）的教育评估中，从符合条件的候选池中实施随机分配几乎没有替代方案（[[Argument_Slavin_2002_ER|Slavin, 2002, p. 17]]）；当[[Research Ethics|研究伦理]]允许且[[Sample Size Determination|样本量]]足以保障统计功效时。
-> - **谨慎使用** 复杂社会与教育生态中，当受试者具有强烈能动性且无法实施双盲时，教师态度与代偿性努力极易污染对照组。[[Argument_Wrigley_2018_BERJ|(Wrigley, 2018, p. 6)]]
+> - **适合使用** 评估标准化教学干预、数字工具、药物疗效或科研资助机制（如部分抽签）的纯粹因果效应；在课后辅导、[[Summer School|暑期学校]]或资优项目等存在严重学生个体自选择偏差（涉及未测量动机、尽责性与家长支持）的教育评估中，从符合条件的候选池中实施随机分配几乎没有替代方案（[[Argument_Slavin_2002_ER|Slavin, 2002, p. 17]]）；当[[Research Ethics|研究伦理]]允许且[[Sample Size Determination|样本量]]足以保障统计功效时。
+> - **谨慎使用** 复杂社会与教育生态中，当受试者具有强烈能动性且无法实施双盲时，教师[[Student Attitude|态度]]与代偿性努力极易污染对照组。[[Argument_Wrigley_2018_BERJ|(Wrigley, 2018, p. 6)]]
 > - **不适合使用** 涉及剥夺基础受教育权或已知救济措施的伦理禁区，宏观历史变迁、制度演变或情境依赖性极高的质性[[Case Study|个案研究]]。
 
 ---
@@ -186,7 +196,7 @@ updated: 2026-12-07
 > - **小样本失衡与“糟糕随机化”** 当[[Sample Size Determination|样本量]]较小时，随机分配可能偶然导致严重的基线不平衡；若直接计算均值差将产生严重的数据包装偏误。[[Argument_Wrigley_2018_BERJ|(Wrigley, 2018, p. 5)]]
 > - **颠覆偏差（Subversion Bias）** 执行人员可能因偏好而人为操纵受试者入组，必须通过中心化分配与[[Blinding|盲法]]防范。
 > - **黑箱化与因果机制遮蔽** 仅能输出平均[[Effect Size|效应量]]，无法解释干预为何在特定情境下生效，过滤了微观实践主体的推理与情境脉络。
-> - **可随机化议程对宏观制度问题的遮蔽** 随机分配仅适用于学校与课堂层面可人工切分的微观干预，无法直接检验选拔性学校制度（如文法学校）、教育财政投入水平、师资流失与社区环境等由宏观政策决定的结构性因素；当政策体系将随机试验作为核心证据门槛时，宏观制度责任容易被转移为对课堂教学执行力的问责 [[Argument_Cowen_2019_ERE|(Cowen, 2019)]]。
+> - **可随机化议程对宏观制度问题的遮蔽** 随机分配仅适用于学校与课堂层面可人工切分的微观干预，无法直接检验选拔性学校制度（如[[Grammar School|文法学校]]）、教育财政投入水平、师资流失与社区环境等由宏观政策决定的结构性因素；当政策体系将随机试验作为核心证据门槛时，宏观制度责任容易被转移为对课堂教学执行力的问责 [[Argument_Cowen_2019_ERE|(Cowen, 2019)]]。
 
 > [!critique-method] 受控随机分配下的公式依赖与因果排名反转（基于 Bergeron & Rivard, 2017）
 > 随机分配通常被视为消除混杂[[Variable|变量]]的终极统计保障，但在宏观二阶综合中，即使受试者被严格随机指派，**[[Effect Size Conversion|效应量换算]]公式的选择偏倚依然能够彻底推翻因果结论**。
@@ -197,7 +207,7 @@ updated: 2026-12-07
 >   3. 公式 (c)（相关系数反推均值差）：得出方法 0 > 方法 1 > 方法 2 > 方法 3（$d = +\infty > 2.00 > 1.41 > 1.15$）。
 > - **方法学推论** 严格的随机分配保障了初级研究的[[Internal Validity|内部效度]]，但若[[Meta-analysis|元分析]]研究者未经检验地混用不同效应量换算公式，得出的干预排行榜反映的将是公式选择偏差，遮蔽了教学干预的真实效能。[[Argument_Bergeron_2017_MJE|(Bergeron & Rivard, 2017, pp. 243–245)]]
 
-> [!critique-method] 随机化失败的技术解构案例：Fresh Start 拼读实验
+> [!critique-method] 随机化失败的技术解构案例：[[Fresh Start]] 拼读实验
 > 英国[[Education Endowment Foundation|教育捐赠基金会]]（EEF）曾对中一学生阅读干预项目（Fresh Start）开展 [[Randomised Controlled Trials|RCT]] 评估，报告宣称获得 $+0.24$ SD 的显著增益。然而深入解构技术报告发现：
 > 1. **[[Pre-test and Post-test|前测]]严重失衡** 由于分配失控，干预组前测成绩远低于控制组，其后测成绩仅略高于控制组前测；
 > 2. **匹配子集拆解的幻灭** 当研究者筛选出前测分数完全相同的同质学生子集重新比对时，两组净效应量骤降为 $+0.00$ SD。
@@ -214,7 +224,7 @@ updated: 2026-12-07
 > 1. **弱势群体对照组设置受阻** 2002 年英国就业与养老金部（DWP）尝试在残障人士新政中实施美式随机对照实验，但因将部分弱势受助群体随机划入无法获得额外支持的对照组，遭到社会倡导团体与公众的强烈抗议，被指责违背社会正义并剥夺困难群体基本权益，导致实验一度搁浅。
 > 2. **循证刚性需求驱动更大规模制度实验** 面对伦理争议，决策层对严格因果检验的认识论诉求推动了制度设计创新。英国政府随后在英国就业保留与晋升示范项目中，成套引入美国成熟的双重激励设计，由美国专业智库 [[MDRC]] 跨境承接分组规程设计与现场运行审计，使随机分配规程在包含留职现金奖励的复合设计中突破了单一剥夺性对照的伦理困局，成为英国社会政策史上最大规模的随机对照实验。[[Argument_Legrand_2012_PolStud|(Legrand, 2012, p. 343)]]
 
-> [!case] 学校现场随机分配的招募突围：免费供给与延迟处理对照组（[[Argument_Slavin_2002_ER|Slavin, 2002, pp. 17–18]]）
+> [!case] 学校现场随机分配的招募突围：免费供给与[[Delayed Treatment Control Group|延迟处理对照组]]（[[Argument_Slavin_2002_ER|Slavin, 2002, pp. 17–18]]）
 > 学校与家长往往抵制落入无干预对照组，导致教育现场随机分配推进艰难。约翰斯·霍普金斯大学与[[Success for All|人人成功]]基金会的四项随机评估展示了两种可行的分组设计：
 > 1. **免费供给与校内学段互为对照** 在 60 校三年 [[Success for All|SFA]] 随机评估（联合芝加哥大学国家民意研究中心 NORC）中，最初每校 3 万美元现金激励（总计 180 万美元）因学校既不愿落入三年对照组又无力自担差额费用而失败；2002 年春改案为免费提供项目（单校研究成本约 7 万美元）并随机分配在 K–2 或 3–5 年级实施，两学段互为对照，最终签足 60 校样本。
 > 2. **延迟处理对照组（Delayed Treatment Control Group）** 好奇角学前模型（2002–2003 对照 2003–2004 学年）、一年级课后辅导（2002 年春对照秋）以及暑期学校项目（即刻参与对照延后参与；Borman et al., 2001）均让所有志愿学校或儿童最终免费获得服务，仅随机决定启动先后，有效消解了对照组的伦理与心理阻力。
@@ -225,7 +235,7 @@ updated: 2026-12-07
 > 
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
-> | [[Critical Realism]] | 理论 | 批判实在论强调社会系统的分层开放性与深层机制，对随机分配的封闭系统假定提出哲学解构。 |
+> | [[Critical Realism]] | 理论 | 批判实在论强调社会系统的分层[[Open-Mindedness\|开放性]]与深层机制，对随机分配的封闭系统假定提出哲学解构。 |
 > | [[Randomised Controlled Trials]] | 进阶设计 | 随机分配是构建真实验与随机对照试验的最核心技术操作。 |
 > | [[Random Sampling]] | 互补方法 | 随机抽样服务于样本代表性与[[External Validity\|外部效度]]，与服务于组间等价和[[Internal Validity\|内部效度]]的随机分配构成互补。 |
 > | [[Propensity Score Matching]] | 替代方法 | 观测研究中在可测协[[Variable\|变量]]上平衡组间特征的准实验替代手段，但无法平衡未测遗漏变量。 |

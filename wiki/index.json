@@ -37146,6 +37146,15 @@
     ]
   },
   {
+    "title": "Andrew Sayer",
+    "type": "person",
+    "path": "wiki/persons/uk/Andrew Sayer.md",
+    "aliases": [
+      "Sayer, A.",
+      "安德鲁·塞耶"
+    ]
+  },
+  {
     "title": "Andrew Schonfield",
     "type": "person",
     "path": "wiki/persons/uk/Andrew Schonfield.md",
@@ -38273,6 +38282,16 @@
     ]
   },
   {
+    "title": "Steven Rose",
+    "type": "person",
+    "path": "wiki/persons/uk/Steven Rose.md",
+    "aliases": [
+      "Rose, S.",
+      "Steven Peter Russell Rose",
+      "史蒂文·P·R·罗斯"
+    ]
+  },
+  {
     "title": "Susan L. Robertson",
     "type": "person",
     "path": "wiki/persons/uk/Susan L. Robertson.md",
@@ -38341,6 +38360,15 @@
     "aliases": [
       "托比·格里尼",
       "Greany, T."
+    ]
+  },
+  {
+    "title": "Tom Bennett",
+    "type": "person",
+    "path": "wiki/persons/uk/Tom Bennett.md",
+    "aliases": [
+      "Bennett, T.",
+      "汤姆·贝内特"
     ]
   },
   {
@@ -52595,6 +52623,16 @@
     "aliases": [
       "小学科学教师评价支持项目",
       "Focus for Teacher Assessment in Primary Science (Focus4TAPS)"
+    ],
+    "subtype": "program"
+  },
+  {
+    "title": "Fresh Start",
+    "type": "fact",
+    "path": "wiki/facts/uk/Fresh Start.md",
+    "aliases": [
+      "新起点项目",
+      "新起点拼读干预"
     ],
     "subtype": "program"
   },

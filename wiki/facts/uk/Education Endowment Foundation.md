@@ -9,7 +9,7 @@ subtype: organization
 region: uk
 fact_region: "uk"
 fact_kind: "organization"
-fact_related_count: 136
+fact_related_count: 137
 fact_related_level: 13
 fact_related_stars: "💎💎💎💎⭐"
 fact_related_color: "#fecdd3"
@@ -140,6 +140,7 @@ related_facts:
   - "[[What Works Clearinghouse]]"
   - "[[Evidence for ESSA]]"
   - "[[Evidence Network]]"
+  - "[[Fresh Start]]"
   - "[[Playing for Success]]"
   - "[[National Center for Education Evaluation and Regional Assistance]]"
   - "[[Strong Beginnings Report]]"
@@ -169,7 +170,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-06-06
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
@@ -377,7 +378,7 @@ updated: 2026-12-07
 > *In providing a 125 million pound founding grant for EEF, the UK Department for Education wrote that the foundation 'is being established from the money that was set aside when the Government took the decision not to increase the number of free school meals initiative'... The EEF is committed to 'improving equity' for young people (even whilst it takes money for free school meals); and is funded by The Sutton Trust and the private equity firm Impetus: nodes that are funded by an assortment of multinational corporations—the 'corporate and financial elite'.*
 
 > [!critique-data] 案例一：新起点拼读 [[Randomised Controlled Trials\|RCT]] 的数据包装与[[Random Assignment\|随机分配]]失败
-> EEF 官方摘要高调宣称，针对初中一年级阅读落后学生的“新起点”（Fresh Start）合成拼读干预产生了 $+0.24$ 标准差（Standard Deviation，SD）的显著[[Effect Size\|效应量]]（等同于 3 个月额外学业增益）。
+> EEF 官方摘要高调宣称，针对初中一年级阅读落后学生的“新起点”（[[Fresh Start]]）合成拼读干预产生了 $+0.24$ 标准差（Standard Deviation，SD）的显著[[Effect Size\|效应量]]（等同于 3 个月额外学业增益）。
 > 
 > 然而[[Critical Realism\|批判实在论]]学者深度核查底层数据发现，由于试验初期随机分配严重失衡，干预组[[Pre-test and Post-test\|前测]]基线成绩系统性低于对照组。当研究者剔除偏差、筛选出前测完全相同的低分学生配对子集时，干预组与对照组后测进步**完全一致（效应量净值为 $+0.00$ SD）([[Argument_Wrigley_2018_BERJ\|Wrigley, 2018, p. 5]])**。所谓的 3 个月学业增益纯属随机分配缺陷导致的虚假统计幻象。
 

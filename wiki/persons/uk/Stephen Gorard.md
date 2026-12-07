@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 26
+person_related_count: 27
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -51,13 +51,14 @@ related_facts:
   - "[[Education Endowment Foundation]]"
   - "[[Research Excellence Framework]]"
   - "[[Economic and Social Research Council]]"
+  - "[[Fresh Start]]"
 related_arguments:
   - "[[Argument_Gorard_2020_ROE]]"
   - "[[Argument_Wrigley_2019_ERE]]"
 confidence: high
 status: completed
 created: 2026-09-15
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
@@ -111,4 +112,4 @@ updated: 2026-12-07
 >
 > > [!evidence-grid-a] 相关研究索引
 > > - [[Argument_Gorard_2020_ROE|Gorard et al. (2020)]] — 领衔完成公共政策与教育领域证据转化有效性[[Systematic Review|系统综述]]，提出证据工程化进路并总结其可信度筛子与反 NHST 立场（pp. 570–610）。
-> > - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 援引 Gorard and See (2013) 批评期刊将复杂统计相关随意表述为因果，并剖析其 Fresh Start 试验报告省略因果机制讨论的局限（p. 117）。
+> > - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 援引 Gorard and See (2013) 批评期刊将复杂统计相关随意表述为因果，并剖析其 [[Fresh Start]] 试验报告省略因果机制讨论的局限（p. 117）。

@@ -10,9 +10,9 @@ title: "Argument_Wrigley_2019_ERE"
 argument_key: "Argument_Wrigley_2019_ERE"
 argument_display_title: "Evidence-based teaching: a simple view of 'science'"
 argument_kind: "journal-article"
-argument_related_count: 72
-argument_related_level: 7
-argument_related_stars: "💎💎⭐"
+argument_related_count: 80
+argument_related_level: 8
+argument_related_stars: "💎💎⭐⭐"
 argument_related_color: "#fecdd3"
 source_language: en
 journal: Educational Research and Evaluation
@@ -29,6 +29,7 @@ tags:
 related_concepts:
   - "[[Evidence-Based Teaching]]"
   - "[[Evidence-Based Medicine]]"
+  - "[[Folk-View of Science]]"
   - "[[Empiricism]]"
   - "[[Discourse]]"
   - "[[Visible Learning]]"
@@ -41,6 +42,7 @@ related_concepts:
   - "[[Reflexivity]]"
   - "[[Research Utilization]]"
   - "[[Knowledge Production]]"
+  - "[[Biologism]]"
   - "[[Professional Judgment]]"
   - "[[Alienation]]"
   - "[[Intentionality]]"
@@ -82,6 +84,7 @@ related_methods:
   - "[[Random Assignment]]"
   - "[[Hierarchical Linear Model]]"
   - "[[Qualitative Observation]]"
+  - "[[Inference to the Best Explanation]]"
   - "[[Pre-test and Post-test]]"
   - "[[Coding in Qualitative Research]]"
 related_instruments: []
@@ -89,9 +92,13 @@ related_persons:
   - "[[Ray Pawson]]"
   - "[[Gert Biesta]]"
   - "[[Gary Thomas]]"
+  - "[[Andrew Sayer]]"
+  - "[[Steven M. Ross]]"
+  - "[[Steven Rose]]"
   - "[[B. F. Skinner]]"
   - "[[Lev Vygotsky]]"
   - "[[Stephen Gorard]]"
+  - "[[Tom Bennett]]"
   - "[[Adrian Simpson]]"
   - "[[Gene Glass]]"
 related_facts:
@@ -99,6 +106,7 @@ related_facts:
   - "[[Playing for Success]]"
   - "[[ResearchED]]"
   - "[[What Works Clearinghouse]]"
+  - "[[Fresh Start]]"
 related_arguments:
   - "[[Argument_Biesta_2010_SPE]]"
   - "[[Argument_Simpson_2017_JEdPolicy]]"
@@ -110,7 +118,7 @@ sources:
 part_of: ""
 status: draft
 created: '2026-05-01'
-updated: '2026-12-07'
+updated: 2026-12-08
 year: 2019
 doi: "10.1080/13803611.2019.1617992"
 citation_aliases:
@@ -123,7 +131,7 @@ isbn: ""
 > [[Evidence-Based Teaching|循证教学]]（Evidence-Based Teaching, EBT）的倡导者将[[Randomised Controlled Trials|随机对照试验]]（Randomised Controlled Trials, RCT）与[[Meta-analysis|元分析]]推举为教育研究中唯一真正科学的方法，并以此效仿[[Evidence-Based Medicine|循证医学]]（Evidence-Based Medicine, EBM）。这一修辞诉求究竟依赖怎样的科学观，在教育这一开放、递归且以意义交换为核心的实践领域又会引发何种方法论失真与课程后果？
 
 > [!claim] 核心主张
-> EBT 倡导者所援引的科学是一种脱离自然科学真实实践的刻板民间科学观，其背后的[[Empiricism|经验主义]]与还原论假设无法应对教育作为开放、递归、符号系统的复杂性；通过追踪[[Education Endowment Foundation|教育捐赠基金会]]（Education Endowment Foundation, EEF）《教与学工具包》的体育参与条目可见，RCT、元分析与[[Meta-meta-analysis|元-元分析]]的三级统计聚合在逐层简化中剔除了因果机制与情境信息，最终制造出看似精确却缺乏解释力的虚假共识。
+> EBT 倡导者所援引的科学是一种脱离自然科学真实实践的刻板[[Folk-View of Science|民间科学观]]，其背后的[[Empiricism|经验主义]]与还原论假设无法应对教育作为开放、递归、符号系统的复杂性；通过追踪[[Education Endowment Foundation|教育捐赠基金会]]（Education Endowment Foundation, EEF）《教与学工具包》的体育参与条目可见，RCT、元分析与[[Meta-meta-analysis|元-元分析]]的三级统计聚合在逐层简化中剔除了因果机制与情境信息，最终制造出看似精确却缺乏解释力的虚假共识。
 
 > [!concept-lens] 阅读透镜
 > - **对象** EBT 倡导[[Discourse|话语]]、[[Visible Learning]]（整合逾 800 篇元分析、50,000 项研究）、EEF 教与学工具包（35 项干预，以 $+8$ 至 $-4$ 个月额外进步排位）及其体育参与条目底层[[Document|文献]]链。
@@ -184,8 +192,8 @@ isbn: ""
 
 > [!sub-claim] 2. 用低层级实验方法研究社会与教育，会丢失人的能动性
 > [!levels] 实在层级与涌现递进（Sayer, 2010; Rose, 2005; Bhaskar, 1979）
-> - **物理与化学层级** 牛顿力学适用于人体重量与重力，物理化学操作也作用于农业耕作、灌溉、施肥与除草（Sayer, 2010, p. 18），但低层级规律无法解释生命过程与社会意义；安德鲁·塞耶（Andrew Sayer）指出，以低层级方法解释高层级现象属于根本性的不科学（Sayer, 2010, p. 5）。
-> - **生物与有机体层级** 生命过程包含生长发育、有机体与环境互动及演化变迁。史蒂文·罗斯（Steven Rose）警示，实验室人为控制至多提供简化的乃至虚假的模型，试管反应与活细胞及其环境中的真实过程可能截然相反（Rose, 2005, pp. 28, 79）；将战争或人类思维还原为动物攻击性或计算机的[[Biologism|生物主义]]，在现实中引发了利他林滥用、[[Behaviorism|行为主义]]惩罚制度与固定基因智力观（Rose & Rose, 1976, pp. 96–111）。
+> - **物理与化学层级** 牛顿力学适用于人体重量与重力，物理化学操作也作用于农业耕作、灌溉、施肥与除草（Sayer, 2010, p. 18），但低层级规律无法解释生命过程与社会意义；[[Andrew Sayer|安德鲁·塞耶]]（Andrew Sayer）指出，以低层级方法解释高层级现象属于根本性的不科学（Sayer, 2010, p. 5）。
+> - **生物与有机体层级** 生命过程包含生长发育、有机体与环境互动及演化变迁。[[Steven M. Ross|史蒂文·罗斯]]（[[Steven Rose]]）警示，实验室人为控制至多提供简化的乃至虚假的模型，试管反应与活细胞及其环境中的真实过程可能截然相反（Rose, 2005, pp. 28, 79）；将战争或人类思维还原为动物攻击性或计算机的[[Biologism|生物主义]]，在现实中引发了利他林滥用、[[Behaviorism|行为主义]]惩罚制度与固定基因智力观（Rose & Rose, 1976, pp. 96–111）。
 > - **社会与教育层级** 人类是具备语义理解、反思能力与社会重构能力的行动者；社会结构具有无法还原为个体行动总和的涌现力量（“军队不只是士兵的复数”），且总是已经预先形成，加上人的意志、习惯、意义解释与互动，使社会成为多重因果力交织的开放系统（Bhaskar, 1979, pp. 34, 42）。真实学校环境中可持续的认知、伦理与审美发展远超受控实验边界，每门科学的程序都取决于研究对象的独特形态与质地（Thomas, 2012, p. 28）。
 
 > [!sub-claim] 3. 将教学简化为刺激反应与代理分数，会压缩教师的[[Professional Judgment|专业判断]]空间
@@ -215,7 +223,7 @@ isbn: ""
 
 > [!sub-claim] 3. 只测干预前后的分数变化、不追问内在机制，无法确立因果
 > [!warrant] 为何相关与高发生率不足以建立因果
-> 许多 EEF 资助的试验（如 Gorard et al., 2016 对 11–12 岁学生读写补救项目 Fresh Start 的评估）从不追问读写困难究竟由何引起，报告摘要与技术附录亦隐去因果讨论。大卫·休谟（David Hume, 1748/1975, section VII）早已指出重复出现无法确立因果性，[[Stephen Gorard|斯蒂芬·戈拉德]]（Stephen Gorard）及其合著研究（Gorard & See, 2013, p. 22）亦批评期刊充斥着不假思索的因果论（Abbot, 1998, p. 149），研究者常把[[Hierarchical Linear Model|多层线性模型]]、结构方程模型或路径分析所得的复杂相关随意表述为因果。批判实在论则进一步指出实在层、实际层与经验层的错位：深层因果力在开放系统中可能未被触发，或因环境及其他力量而受阻（Bhaskar, 1978; Sayer, 2000, pp. 10–19），因而需要[[Qualitative Observation|质性观察]]参与假说形成与概念界定（Lingenfelter, 2016, p. 114）。
+> 许多 EEF 资助的试验（如 Gorard et al., 2016 对 11–12 岁学生读写补救项目 [[Fresh Start]] 的评估）从不追问读写困难究竟由何引起，报告摘要与技术附录亦隐去因果讨论。大卫·休谟（David Hume, 1748/1975, section VII）早已指出重复出现无法确立因果性，[[Stephen Gorard|斯蒂芬·戈拉德]]（Stephen Gorard）及其合著研究（Gorard & See, 2013, p. 22）亦批评期刊充斥着不假思索的因果论（Abbot, 1998, p. 149），研究者常把[[Hierarchical Linear Model|多层线性模型]]、结构方程模型或路径分析所得的复杂相关随意表述为因果。批判实在论则进一步指出实在层、实际层与经验层的错位：深层因果力在开放系统中可能未被触发，或因环境及其他力量而受阻（Bhaskar, 1978; Sayer, 2000, pp. 10–19），因而需要[[Qualitative Observation|质性观察]]参与假说形成与概念界定（Lingenfelter, 2016, p. 114）。
 
 > [!feature] 建立可行因果模型的四项条件（Gorard, 2013; cited in Gorard & See, 2013, p. 4）
 > - **重复关联** 关联必须强、清晰可观察、可复制，且特定指向[[Independent Variable|自变量]] X 与[[Dependent Variable|因变量]] Y。
@@ -227,7 +235,7 @@ isbn: ""
 > | 维度 | 医学与自然科学实践 | 通俗 EBT 科学公式（Bennett, 2013, p. 21） |
 > |---|---|---|
 > | **理论积累位置** | 药物在进入三期[[Clinical Trial\|临床试验]]前已历经多年纯科学研究与理论检验，试验只回答在特定情境中效果如何（Pawson, 2006, p. 47; Hammersley, 2015, p. 4）。 | 以本生灯加热水至 100°C 沸腾或水下听声的五步机械流程（提问—猜想—预测—检验—分析）取代理论建构。 |
-> | **因果推理方式** | 依托既有知识、批判观察、猜想与检验，进行[[Inference to the Best Explanation\|最佳解释推理]]（Thomas, 2016, p. 406）。 | 期待单一 RCT 独立提供治疗方案的全部科学基础，导致教育政策与教师培训受制于无理论支撑的经验公式（Bennett 作为 [[ResearchED]] 创办人影响广泛）。 |
+> | **因果推理方式** | 依托既有知识、批判观察、猜想与检验，进行[[Inference to the Best Explanation\|最佳解释推理]]（Thomas, 2016, p. 406）。 | 期待单一 RCT 独立提供治疗方案的全部科学基础，导致教育政策与教师培训受制于无理论支撑的经验公式（[[Tom Bennett\|Bennett]] 作为 [[ResearchED]] 创办人影响广泛）。 |
 
 ---
 

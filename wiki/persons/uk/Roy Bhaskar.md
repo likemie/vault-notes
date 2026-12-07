@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 34
+person_related_count: 37
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -36,6 +36,8 @@ related_concepts:
   - "[[Neoliberalism]]"
   - "[[Governing by Numbers]]"
   - "[[Evidence-Based Education]]"
+  - "[[Folk-View of Science]]"
+  - "[[Evidence-Based Teaching]]"
   - "[[Transnational Education]]"
   - "[[Geopolitics]]"
   - "[[Scientific Method]]"
@@ -57,6 +59,7 @@ related_methods:
 related_persons:
   - "[[Ray Pawson]]"
   - "[[Terry Wrigley]]"
+  - "[[Andrew Sayer]]"
 related_facts:
   - "[[Education Endowment Foundation]]"
 related_arguments:
@@ -66,7 +69,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: '2026-05-01'
-updated: 2026-11-19
+updated: 2026-12-08
 ---
 
 ---
@@ -125,14 +128,14 @@ updated: 2026-11-19
 > - **政策路径** 通过特里·里格利（[[Terry Wrigley]]）的批判研究进入教育政策辩论，成为批判[[Neoliberalism|新自由主义]]审计文化与“[[Governing by Numbers|以数字治理]]”政策的重要工具；在跨国高教政策领域，吴（[[Argument_Woo_2023_HEP|Woo, 2023]]）将其[[Explanatory Critique|解释性批判]]与[[Critical Discourse Analysis|批判话语分析]]结合，用于剖析国家地缘教育政策[[Discourse|话语]]的深层权力生成机制。
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 将巴斯卡的开放系统和因果机制概念应用于[[Evidence-Based Education|证据本位教育]]，剖析 [[Education Endowment Foundation|EEF]] 评估案例中的简单民间科学观。
-> - [[Argument_Wrigley_2018_BERJ|Wrigley (2018)]] — 运用批判实在论的分层本体论解构循证教学中 RCT 的实验神话以及元分析对因果机制的遮蔽，主张以基于实在论的[[Pluralism|多元主义]]替代单一排行榜。
+> - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 将巴斯卡的开放系统和因果机制概念应用于[[Evidence-Based Education|证据本位教育]]，剖析 [[Education Endowment Foundation|EEF]] 评估案例中的简单[[Folk-View of Science|民间科学观]]。
+> - [[Argument_Wrigley_2018_BERJ|Wrigley (2018)]] — 运用批判实在论的分层本体论解构[[Evidence-Based Teaching|循证教学]]中 RCT 的实验神话以及元分析对因果机制的遮蔽，主张以基于实在论的[[Pluralism|多元主义]]替代单一排行榜。
 > - [[Argument_Woo_2023_HEP|Woo (2023)]] — 结合巴斯卡的批判实在论解释性批判与费尔克拉夫批判[[Discourse Analysis|话语分析]]，解构[[Transnational Education|跨国高等教育]]政策话语背后的[[Geopolitics|地缘政治]]与权力再生产机制。
 
 ---
 
 > [!person-network] 关系网络
-> - **学术伙伴** 安德鲁·塞耶（Andrew Sayer）— 发展[[Critical Realism|批判实在论]]社会[[Scientific Method|科学方法]]论；[[Ray Pawson]] — 将批判实在论哲学转化为社会政策评估方法；[[Terry Wrigley]] — 将三层[[Ontology|本体论]]与开放系统论系统引入教育政策对证据本位评估的批判中。
+> - **学术伙伴** [[Andrew Sayer|安德鲁·塞耶]]（Andrew Sayer）— 发展[[Critical Realism|批判实在论]]社会[[Scientific Method|科学方法]]论；[[Ray Pawson]] — 将批判实在论哲学转化为社会政策评估方法；[[Terry Wrigley]] — 将三层[[Ontology|本体论]]与开放系统论系统引入教育政策对证据本位评估的批判中。
 > - **后续应用** 埃迪·吴（Eddie Woo）— 将[[Explanatory Critique|解释性批判]]融入[[Critical Discourse Analysis|批判性政策话语分析]]。
 
 ---

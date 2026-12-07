@@ -2526,5 +2526,15 @@
       "sentence": "**异化学习与控制技术** 忽视能动性、意向性与反思会重演泰勒制科学管理（通过时间动作研究设定量化指标并将工序拆解为重复动作以压制工人创造力，Umney, 2018, p.",
       "target": "wiki/persons/canada/Charles Taylor.md"
     }
+  ],
+  "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md": [
+    {
+      "sentence": "基于这一混淆，批评者误以为元分析研究者既然采用统计均值与效应量，便必然在本体论上否认每一场师生互动的独特性，从而将定量研究与定性课堂研究置于零和博弈的对立面。",
+      "target": "wiki/concepts/teacher-education/Lesson Study.md"
+    },
+    {
+      "sentence": "由于专业任务复杂度超出教师个体能力且师生系统各自封闭，研究证据无法自动转化为教学行动，必须经由教师的专业判断与持续反馈修正来实现连接。",
+      "target": "wiki/concepts/instruction-pedagogy/Task Complexity.md"
+    }
   ]
 }
