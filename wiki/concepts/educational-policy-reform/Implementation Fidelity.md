@@ -102,10 +102,10 @@ updated: 2026-12-07
 >
 > *"Evaluation of complex interventions requires a good theoretical understanding of how the intervention causes change... A weak effect in an evaluation may reflect implementation failure (or teething problems) rather than genuine failure of the intervention."*
 
-> [!citation-card] 学校采购与因果外推中的实施情境必要性
-> 证据审查如果仅报告研究设计与[[Statistical Significance\|统计显著性]]，而缺乏关于教师准备、开发者支持、学生实际使用强度、满意度与成本的详细实施数据，就会严重削弱实践者判断干预能否在本地学校成功复制的专业决策能力。[[Argument_Ross_Morrison_2021_ECNUROE\|(Ross & Morrison, 2021, p. 112)]]
+> [!citation-card] 证据审查中的实施保真度盲区
+> 证据审查与诸多研究报告同样普遍遗漏或仅轻描淡写地带过项目实施保真度。无论在何种试验中，尤其在实效试验中，负向或微弱的干预效应都可能源于实践者未能准确、完整地执行项目（Hill & Erickson, 2019; Jacob et al., 2019）；反之，高度正向的干预效应也可能部分归因于异常优厚的理想实施条件，例如将教师准备的质量或强度、开发者支持或学生项目使用量推至最大化。[[Argument_Ross_Morrison_2021_ECNUROE\|(Ross & Morrison, 2021, p. 112)]]
 >
-> *"Without clear information on implementation fidelity, training requirements, dosage, and real-world costs, school consumers cannot determine whether a statistically significant finding in an [[Efficacy Trial]] can be replicated under [[Normal School]] conditions."*
+> *Also missing or given only cursory attention in evidence reviews (and many research reports) is the fidelity of program implementation. ... In either case, but especially in an effectiveness trial, negative or weak intervention effects could be due to practitioners' failure to apply the program correctly or fully (Hill & Erickson, 2019; Jacob et al., 2019). Conversely, highly positive intervention effects could be attributable in part to unusually favorable ("ideal") implementation conditions that maximize, for example, the quality or intensity of teacher preparation, developer support, or student program usage.*
 
 > [!boundary]- 概念边界
 > - 不等于依从性（[[Strategic Compliance|compliance]]） 依从性通常仅测量参与者是否按规定出勤或使用软件；实施保真度是涵盖方案理解、互动质量、核心成分传递与环境支持的多维系统[[Construct\|构念]]。
@@ -166,8 +166,8 @@ updated: 2026-12-07
 > [!claim] Edovald, T. & Nevill, C.
 > **早期[[Black Box RCTs\|黑箱试验]]的证据困境与 [[Implementation and Process Evaluation\|IPE]] 制度化** 英国[[Education Endowment Foundation\|教育捐赠基金会]]（Education Endowment Foundation，EEF）在早期资助试验中发现，由于缺乏实施保真度测量，大量试验得出零结果后陷入了既道不明执行细节、又无法解释因果机制的黑箱尴尬（Morris et al., 2016）。为此，EEF 强制要求所有后续试验必须将量化 [[Randomised Controlled Trials\|RCT]] 与实施与过程评估（Implementation and Process Evaluation，IPE）深度嵌合，通过[[Classroom Observation|课堂观察]]编码、培训出勤追踪与 [[TIDieR]] 规程，确保[[Chain of Evidence\|证据链]]能够准确回答项目究竟是未被做好还是本身无效。[[Argument_Edovald_Nevill_2021_ECNUROE\|(Edovald & Nevill, 2021, pp. 53–54)]]
 
-> [!claim] Ross, S. M. & Morrison, G. R.
-> **实施进展作为项目质量的独立积极证据** 在对巴尔的摩县公立学校未来数字学习（[[Students and Teachers Accessing Tomorrow]]，STAT）进行[[Formative Assessment\|形成性评估]]时发现，尽管因多重外部[[Variable\|变量]]干扰未能检测到明确的学生统考成绩提升，但教师准备度、数字[[Technology Infusion\|技术融入]]课堂以及以学生为中心教学的实施保真度指标展现出极其稳固的增长。评估者强调，高保真度的实施进展本身就是项目质量和组织可持续性的关键积极证据，不能单凭不显著的期末测验全盘否定项目价值。[[Argument_Ross_Morrison_2021_ECNUROE\|(Ross & Morrison, 2021, pp. 118–123)]]
+> [!claim] Ross, S. M. & Morrison, J. R.
+> **实施进展作为项目质量的独立积极证据** 在对巴尔的摩郡公立学校师生共赴未来（[[Students and Teachers Accessing Tomorrow]]，STAT）项目进行五年纵向[[Formative Program Evaluation\|形成性项目评价]]时发现，尽管因多重外部[[Variable\|变量]]干扰未能检测到明确的学生统考成绩提升，但教师准备度、数字[[Technology Infusion\|技术融入]]课堂以及以学生为中心教学的实施保真度指标展现出极其稳固的增长。评估者强调，高保真度的实施进展本身就是项目质量和组织可持续性的关键积极证据，不能单凭不显著的期末测验全盘否定项目价值。[[Argument_Ross_Morrison_2021_ECNUROE\|(Ross & Morrison, 2021, pp. 118–123)]]
 
 > [!claim] Brügelmann
 > **二阶元分析脱离实施保真度诱发的效能误判** 汉斯·布吕格尔曼（Hans Brügelmann）在审读哈蒂《可见的学习》时指出，二阶[[Meta-analysis|元分析]]在汇聚数以百计的研究时，普遍未曾核验具体课堂对干预方案的真实遵循程度（Konzepttreue）。大量被标记为某教学法（如开放教学或计算机辅助教学）的课堂，实际上由缺乏专业素养或动机的一线教师以极低保真度敷衍操作；元分析将此类劣质执行的低分结果粗暴合并，却将效能低下归咎于教学方法本身无效，不仅抹杀了高保真度教师的卓越成效，更导致宏观证据体系对微观教学法作出严重失真的偏误评价。[[Argument_Brugelmann_2014_LocalPractice|(Brügelmann, 2014, p. 43)]]
@@ -188,7 +188,7 @@ updated: 2026-12-07
 > [!concept-proposition] 命题三｜效力试验向效果试验外推要求明确区分理想实施条件与常态真实生态
 > **试验情境与外推效度** 围绕清算中心与政策制定者在解读干预成效时的外推盲区，学者指出必须严密区分高度受控的理想条件与资源约束下的普通学校情境。
 
-> [!claim] Ross, S. M. & Morrison, G. R.
+> [!claim] Ross, S. M. & Morrison, J. R.
 > **理想效力条件与普通常态生态的鸿沟** 严格因果评估往往区分为效力试验（Efficacy Trials，在高度理想、资源充沛且受开发者密切支持的受控条件下测试潜力）与效果试验（[[Effectiveness Trial\|Effectiveness Trials]]，在普通学校、由常态师资在日常时间压力下实施）。若证据审查机构仅将它们混合报告为一个综合效应量，而不详细说明实施保真度维持的具体条件（如所需的专业培训课时、辅导人员配比与技术维护支持），普通学校采购该项目后往往因无法复刻理想支持环境而遭遇预期落空。[[Argument_Ross_Morrison_2021_ECNUROE\|(Ross & Morrison, 2021, p. 112)]]
 
 > [!claim] Edovald, T. & Nevill, C.
@@ -199,7 +199,7 @@ updated: 2026-12-07
 > [!concept-proposition] 命题四｜实施保真度不能简化为教条复制良性情境调试是项目可持续的关键前提
 > **规范复制与校本调适的辩证平衡** 围绕自上而下的刚性照搬与一线[[Teacher Professional Agency\|教师能动性]]之间的冲突，实证研究论证了在保持核心活性成分的前提下，允许适度校本调适才是项目在复杂生态中生根的机制保障。
 
-> [!claim] Ross, S. M. & Morrison, G. R.
+> [!claim] Ross, S. M. & Morrison, J. R.
 > **情境多重过滤器下的适应性实施法则** 教育创新在进入真实学校时，必须穿过现行课程体系、学区问责压力、既有基础设施、校长领导风格以及社区文化等多重组织过滤器。过于教条地将保真度定义为对每一个技术细节的一字不差照搬，不仅会剥夺教师的专业自主能动性，更会引发一线抵触；合理的地方适应性调整（local adaptations）往往是项目克服组织阻力、实现长效持续运行的必要保障，有别于执行失败的表征。[[Argument_Ross_Morrison_2021_ECNUROE\|(Ross & Morrison, 2021, pp. 111–113)]]
 
 > [!claim] Humphrey, N. et al.
