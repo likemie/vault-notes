@@ -77,7 +77,7 @@ related_arguments:
 confidence: high
 status: draft
 created: '2026-05-01'
-updated: 2026-11-18
+updated: 2026-12-07
 ---
 
 ---
@@ -125,23 +125,23 @@ updated: 2026-11-18
 
 ---
 
-> [!claim] 核心思想
-> 比斯塔的学术核心在于捍卫教育的目的性与规范性：教育本质上是一项由目的与价值驱动的规范性实践（Teleological and Normative Practice），具有不可化约的伦理与政治维度。他指出教育系统同时服务于三重功能——**资格化（技能与知识传递）**、**社会化（融入既有文化与制度秩序）** 与**主体化（唤醒独立自主行动与批判思考的主体）**；片面追求量化成就的循证测评将教育窄化为单一的资格化指标，严重挤压了社会化与主体化的育人空间。面对将教学退化为算法式促进的“[[Learnification|学习化]]”潮流，他主张教育实践依赖于基于[[Phronesis|实践智慧]]（*[[Phronesis]]*）的情境判断，倡导接纳教育中不可消除的脆弱性与“美丽风险”。
-
-> [!citation-card] 论教育系统三维目的论框架
-> 教育的健全运作要求在资格化、社会化与主体化三维功能之间维持审慎平衡。若单纯依据标准化测量指标最大化资格化产出，必然以牺牲个体成为自主主体（主体化）为沉重代价。[[Argument_Biesta_2010_SPE|(Biesta, 2010, pp. 495–497)]]
+> [!person-thesis] 主张一｜教育是由目的与价值驱动的规范性实践，须在资格化、社会化与主体化三维功能间保持平衡
+> 比斯塔的学术核心在于捍卫教育的目的性与规范性：教育本质上是一项由目的与价值驱动的规范性实践（Teleological and Normative Practice），具有不可化约的伦理与政治维度。他指出教育系统同时服务于三重功能，即**资格化（技能与知识传递）**、**社会化（融入既有文化与制度秩序）** 与**主体化（唤醒独立自主行动与批判思考的主体）**；片面追求量化成就的循证测评将教育窄化为单一的资格化指标，严重挤压了社会化与主体化的育人空间。面对将教学退化为算法式促进的“[[Learnification|学习化]]”潮流，他主张教育实践依赖于基于[[Phronesis|实践智慧]]（*[[Phronesis]]*）的情境判断，倡导接纳教育中不可消除的脆弱性与“美丽风险”，并依托人文与文化批判教育哲学立场在国际学界反对教育与教学论的心理学化（Biesta, 2012, 2015a, 2015b, 2017; Biesta & Stengel, 2016；引自 [[Argument_Terhart_2018_AllgemeineDidaktik|Terhart, 2018, p. 92]]）。[[Argument_Biesta_2010_SPE|(Biesta, 2010, pp. 495–497)]]
 >
-> *Good education requires a constant and balanced judgment among three domains of purpose: qualification, socialisation, and subjectification.*
+> > [!thesis-quote] 《为什么“什么有效”依然行不通》（2010）
+> > 教育的健全运作要求在资格化、社会化与主体化三维功能之间维持审慎平衡。若单纯依据标准化测量指标最大化资格化产出，必然以牺牲个体成为自主主体（主体化）为沉重代价。[[Argument_Biesta_2010_SPE|(Biesta, 2010, pp. 495–497)]]
+> >
+> > *Good education requires a constant and balanced judgment among three domains of purpose: qualification, socialisation, and subjectification.*
 
 ---
 
 > [!influence-path] 影响路径
 > - **理论路径** 构建教育目的三维[[Analytic Framework|分析框架]]与教育三重[[Deficiencies Model for an Introduction|缺陷模型]]，重塑了当代全球教育哲学反思[[Positivism|实证主义]]与绩效问责的理论语汇；提出[[Learnification|学习化]]批判，重申教师作为文化引导者与意义启迪者的[[The Sublime|崇高]]地位。
 > - **方法路径** 倡导基于开放、递归与符号系统的教育[[Ontology|本体论]]分析，论证教育涉及非[[Determinism|决定论]]复杂系统，推动研究界从孤立因果线性干预转向审视社会复杂性与情境意义生成。
-> - **政策与实践路径** 深刻影响了英国、荷兰、北欧等国教师教育体系与课程哲学重构，为一线教师抗拒官僚化数据考核、捍卫课堂[[Professional Judgment|专业判断力]]（[[Phronesis|实践智慧]]）提供了关键思想武器。
-> - **跨国传播与论辩** 理论被广泛引入政策社会学与实证教育研究批判：里格利（Wrigley）援引其系统论反驳循证医学模型；罗默（Rømer）借用其被动性概念解构可见学习对被动维度的偏狭排斥；考恩（Cowen）在比较教育制度分析中印证其哲学诊断。
+> - **政策路径** 深刻影响了英国、荷兰、北欧等国教师教育体系与课程哲学重构，为一线教师抗拒官僚化数据考核、捍卫课堂[[Professional Judgment|专业判断力]]（[[Phronesis|实践智慧]]）提供了关键思想武器。
+> - **跨国／跨领域传播** 理论被广泛引入政策社会学与实证教育研究批判：里格利（Wrigley）援引其系统论反驳循证医学模型；罗默（Rømer）借用其被动性概念解构可见学习对被动维度的偏狭排斥；考恩（Cowen）在比较教育制度分析中印证其哲学诊断。
 
-> [!evidence-grid-a|notitle] 相关研究索引
+> [!evidence-grid-a] 相关研究索引
 > - [[Argument_Deng_2016_CE|Deng and Gopinathan (2016)]] — 援引比斯塔关于学校教育三维目的论（资格化、社会化、主体化）框架，批判[[OECD|经合组织]]（OECD）[[PISA]] 评估与麦肯锡报告将教育价值化约为狭隘经济资格化的片面倾向。
 > - [[Argument_Rømer_2018_EPT|Rømer (2018)]] — 援引比斯塔的“被动性”与“被教导”论述，批判[[John Hattie|哈蒂]]可见学习排斥被动性、割裂西方教育哲学传统的认识论缺陷。
 > - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 援引比斯塔关于教育属于“开放、递归、符号系统”的本体论论断，批判循证教育将社会情境生物学化的方法论错误。
@@ -151,8 +151,8 @@ updated: 2026-11-18
 ---
 
 > [!person-network] 关系网络
-> - **哲学奠基资源** [[John Dewey|约翰·杜威]]（交易[[Epistemology|认识论]]与经验探究哲学）、[[Hannah Arendt|汉娜·阿伦特]]（行动理论与公共领域主体化）、[[Bruno Latour|布鲁诺·拉图尔]]（科学社会学与[[Actor-Network Theory|行动者网络理论]]）。
-> - **学术合作与理论对话** 尼古拉斯·伯布利斯（Nicholas Burbules，合著[[Pragmatic Paradigm|实用主义]]奠基之作）、[[Carlos Alberto Torres|卡洛斯·阿尔贝托·托雷斯]]（[[Critical Pedagogy|批判教育学]]对话者）。
+> - **哲学思想资源** [[John Dewey|约翰·杜威]]（交易[[Epistemology|认识论]]与经验探究哲学）、[[Hannah Arendt|汉娜·阿伦特]]（行动理论与公共领域主体化）、[[Bruno Latour|布鲁诺·拉图尔]]（科学社会学与[[Actor-Network Theory|行动者网络理论]]）。
+> - **学术合作与理论对话** 尼古拉斯·伯布利斯（Nicholas Burbules，合著[[Pragmatic Paradigm|实用主义]]代表作）、[[Carlos Alberto Torres|卡洛斯·阿尔贝托·托雷斯]]（[[Critical Pedagogy|批判教育学]]对话者）。
 > - **批评靶标** [[Evidence-Based Education|循证教育]]倡导者、[[John Hattie|约翰·哈蒂]]（可见学习模式）。
 > - **国际学术共鸣同行** [[Thomas Aastrup Rømer|托马斯·罗默]]（丹麦教育哲学批判）、特里·里格利（英国批判教育学）、[[Robert Cowen|罗伯特·考恩]]（比较教育制度社会学）。
 

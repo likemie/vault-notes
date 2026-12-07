@@ -65,7 +65,7 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-05-05'
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 ---
@@ -116,7 +116,7 @@ updated: 2026-12-06
 ---
 
 > [!influence-path] 影响路径
-> - **理论路径** 供给-使用模型（Angebots-Nutzungs-Modell）成为德语区教学心理学与教学质量评估的通用[[Analytic Framework|理论分析框架]]。
+> - **理论路径** 供给-使用模型（Angebots-Nutzungs-Modell）成为德语区教学心理学与教学质量评估的通用[[Analytic Framework|理论分析框架]]；[[Ewald Terhart|埃瓦尔德·特哈特]]（Ewald Terhart）将其归入生产-效能激活范式的实证量化代表脉络，同时指出该模型因摒弃机械因果预设并容纳非测验后果，有潜力充当德语区一般教学论三大范式的共同对话基础（[[Argument_Terhart_2018_AllgemeineDidaktik|Terhart, 2018, pp. 84, 92–95]]）。
 > - **方法路径** 研制涵盖十项质量特征的课堂观察评估体系，推动将[[Formative Assessment|形成性评估]]与课堂录像分析引入教师日常反思培训。
 > - **政策路径** 深度影响德意志各联邦州教师教育标准研制与[[School Inspection|学校督导]]评估规程，其著作被多国翻译引介作为[[Evidence-Based Teaching|循证教学]]质量评估的指南。
 
@@ -126,6 +126,7 @@ updated: 2026-12-06
 > - **学术合作** [[Hilbert Meyer]] — 共同主导德语区优质教学特征研究，构建课堂质量评估标准。
 > - **学术对话** [[John Hattie]] — 深入评析其[[Meta-analysis|元分析]]证据库，补充动机、巩固与文化情境参数，警示不可轻率依据低[[Effect Size|效应量]]否定开放教学。
 > - **学术分歧** [[Olaf Köller]] — 在引述元分析指导实践上存在审慎取向分歧，反对依据宏观统计指标对开放教学下达否定性定性。
+> - **跨范式对话** [[Ewald Terhart]] — 特哈特在梳理德语区一般教学论与实证教学研究关系时，将赫尔姆克的供给-使用模型视为沟通三大教学论范式的潜在基础（[[Argument_Terhart_2018_AllgemeineDidaktik|Terhart, 2018, pp. 92–95]]）。
 
 ---
 
@@ -149,7 +150,6 @@ updated: 2026-12-06
 > | 条目 | 类型 | 贡献 |
 > |:-----|:-----|:-----|
 > | [[Effective Teaching]] | 概念 | 提出供给-使用模型与有效教学十项质量特征体系。 |
-| [[Offer-Use Model]] | 理论 | 在德语区系统推广供给-使用模型，建立沟通教学心理学与教学论的开放框架。 |
 > | [[Critique of Evidence-Based Education]] | 概念 | 提出均值陷阱理论，阐明宏观统计数据在微观课堂决策中的适用边界。 |
 > | [[Professional Judgment]] | 概念 | 强调一线教师专业反思与举证责任在调适教学方案中的决定性地位。 |
 > | [[Classroom Management]] | 概念 | 将清晰的班级管理与有效在任务时间列为有效教学的基础支柱。 |
@@ -157,4 +157,5 @@ updated: 2026-12-06
 > | [[Feedback]] | 概念 | 强调及时有效的反馈对学生[[Student Motivation\|学业动机]]与知识巩固的核心促进作用。 |
 > | [[Academic Achievement]] | 概念 | 结合大规模纵向实证追踪分析学业成绩增长的多重中介机制。 |
 > | [[Interaction Effect]] | 概念 | 93 个中小学课堂的评价焦虑实证研究揭示课堂级相关系数在 −0.80 至 +0.45 间剧烈分异，为教育研究高阶交互与异质性提供经典例证（[[Argument_Berliner_2002_ER\|Berliner, 2002, p. 19]]）。 |
+> | [[Offer-Use Model]] | 理论 | 在德语区系统推广供给-使用模型，建立沟通教学心理学与教学论的开放框架。 |
 > | [[Research Synthesis]] | 方法 | 综合德语区与国际实证教学研究提炼教学质量特征体系。 |

@@ -2461,6 +2461,14 @@
     {
       "sentence": "feature] 超越摘要工具的四类多元知识来源",
       "target": "wiki/concepts/educational-psychology/Source of Knowledge.md"
+    },
+    {
+      "sentence": "**强化职前教师研究方法训练** 针对 PGCE 及其他师资培养路径普遍缺少教育研究训练的现状，应向准教师提供研究方法、统计结果解读与因果机制分析课程，使教学专业人员具备批判性解码科学文献并将其转化为本地实践的能力（pp.",
+      "target": "wiki/concepts/educational-philosophy/Decodification.md"
+    },
+    {
+      "sentence": "**90%** 一位受访教师估算的日常课堂教学时间占比，凸显研读与转化研究证据的时间挤压（p.",
+      "target": "wiki/concepts/university-industry-collaboration/Translational Research.md"
     }
   ]
 }

@@ -2601,7 +2601,7 @@ Total entries: **5693**
 > [!index-list]- Research Methodology (12)
 > - [[Absolutist and Relativist Ethics]] — 研究伦理中两种对立的元立场：绝对主义坚持清晰固定的原则应无一例外地指导研究者行为；相对主义认为伦理考量应源于具体研究情境，不存在可普遍适用的绝对准则
 > - [[Campbellian Validity Framework]] — Donald Campbell et al. 创立的因果推断与效度评估系统理论，确立了内部效度、外部效度、构念效度与统计结论效度四分体系，主张以系统排除替代解释为因果建立前提，并为多质多法（MTMM）收敛效度检验奠定基础。
-> - [[Cartwright's Three-Stage Knowledge Framework]] — RCT 证据外推的三阶段模型：it-works-somewhere → capacity claims → it-will-work-for-us，揭示因果机制知识在证据外推中的关键作用
+> - [[Cartwright's Three-Stage Knowledge Framework]] — 由卡特赖特与门罗提出的因果外推三阶段知识模型，区隔在某处有效、能力判断与对我们有效三个层级，阐明将随机对照试验平均效应转化为本地实践决策必须依托因果机制与支持因素分析。
 > - [[Central Limit Theorem]] — 概率论核心定理，指从任何总体中反复抽取等大随机样本时样本均值趋近正态分布，且样本均值的均值逼近总体均值，是抽样误差理论和统计推论的数学基础
 > - [[Classical Test Theory]] — 将测验分数分解为真实分数与误差之和的测量理论，假设真实分数是无限次独立施测的期望值，是题目分析和信度计算的基础框架
 > - [[Hart's Ladder of Participation]] — Hart(1992)提出的评估儿童在研究和社会行动中参与程度的八级阶梯模型，从底层的操纵和装饰到顶层的儿童自主发起与主导，为包容性研究设计提供渐进标准
@@ -6329,7 +6329,7 @@ Total entries: **5693**
 > - [[Argument_King_2020_ECNUROE]] — 肯尼斯·金运用政策话语分析系统比对中非合作论坛第六届与第七届行动计划及教育部《推进共建“一带一路”教育行动》，论证“一带一路”教育蓝图在继承中非合作论坛人力资源传统的基础上，通过构建以民心相通为核心的话语体系与全面能力合作网络，在跨大洲尺度上拓展并超越了中非合作论坛的承诺。
 > - [[Argument_Marginson_2025_ECNUROE]] — 以 Massey 关系性空间理论为基础，将高等教育地缘政治分为 1990–2015 霸权式全球化与 2015 至今部分去全球化两个历史阶段，以中美英澳四国的国家-全球协同模式分析空间制造的多样性
 > - [[Argument_Pellegrini_2021_ECNUROE]] — 梳理2006年以来欧盟证据知情教育政策和证据中介组织，指出欧洲进展主要停留在倡议和网络层面，真正落地受外部效度、经费再平衡和关键能力评估难题制约
-> - [[Argument_Ross_Morrison_2021_ECNUROE]] — 以美国《每个学生都成功法案》四级证据标准与巴尔的摩郡公立学校STAT技术整合纵向评估为例，论证教育项目有效性证据的生成与使用受研究设计属性、复杂系统情境及利益相关者价值排序共同塑造
+> - [[Argument_Ross_Morrison_2021_ECNUROE]] — 结合美国联邦循证教育政策演变与巴尔的摩郡公立学校STAT全学区技术整合五年形成性评估案例，剖析正式证据审查在反事实强度、实施保真度与决策信息上的结构盲点，论证复杂教育改革的有效性判断同时受研究设计属性与利益相关者价值排序塑造，并提出证据审查改革与外部评价者协同路径
 > - [[Argument_Rowe_2023_ECNUROE]] — 埃玛·罗威运用网络民族志与 Gephi 可视化技术，以澳大利亚社会创投（Social Ventures Australia, SVA）为中枢，解构连接学校加计划、证据学习中心（Evidence for Learning, E4L）与澳大利亚教育研究组织（Australian Education Research Organisation, AERO）的政策网络，揭示慈善资本主义如何重构国家再分配职能、特许避税庇护并侵蚀公立教育民主问责。
 > - [[Argument_Slavin_2021_ECNUROE]] — 首个中美英证据本位改革国际比较：记录中国教育实证研究的制度化发展（ECNU 论坛、华东师大宣言、BEiB），呈现中国学者五类内部质疑，以四项核心活动框架分析中国情境
 

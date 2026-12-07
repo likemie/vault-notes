@@ -2860,6 +2860,7 @@
     "Biesta (2007)": "Biesta, 2007",
     "Biesta (2009)": "Biesta, 2009",
     "Biesta (2011)": "Biesta, 2011",
+    "Biesta (2012)": "Biesta, 2012",
     "Biesta (2013)": "Biesta, 2013",
     "Biesta (2015)": "Biesta, 2015",
     "Biesta (2017)": "Biesta, 2017",
@@ -2868,6 +2869,7 @@
     "Biesta, 2007": "Biesta, 2007",
     "Biesta, 2009": "Biesta, 2009",
     "Biesta, 2011": "Biesta, 2011",
+    "Biesta, 2012": "Biesta, 2012",
     "Biesta, 2013": "Biesta, 2013",
     "Biesta, 2015": "Biesta, 2015",
     "Biesta, 2017": "Biesta, 2017",
@@ -6491,6 +6493,8 @@
     "Darabi et al., 2018": "Darabi et al., 2018",
     "Darder (1998)": "Darder, 1998",
     "Darder, 1998": "Darder, 1998",
+    "Daring et al. (2016)": "Daring et al., 2016",
+    "Daring et al., 2016": "Daring et al., 2016",
     "Darley & Latané (1968)": "Darley & Latané, 1968",
     "Darley & Latané, 1968": "Darley & Latané, 1968",
     "Darling-Hammond & Rothman (2011)": "Darling-Hammond & Rothman, 2011",
@@ -7203,6 +7207,8 @@
     "Doabler, 2016": "Doabler, 2016",
     "Dobbert & Kurth-Schai (1992)": "Dobbert & Kurth-Schai, 1992",
     "Dobbert & Kurth-Schai, 1992": "Dobbert & Kurth-Schai, 1992",
+    "Dobbie & Fryer (2011)": "Dobbie & Fryer, 2011",
+    "Dobbie & Fryer, 2011": "Dobbie & Fryer, 2011",
     "Dobbins & Martens (2010)": "Dobbins & Martens, 2010",
     "Dobbins & Martens (2012)": "Dobbins & Martens, 2012",
     "Dobbins & Martens, 2010": "Dobbins & Martens, 2010",
@@ -17049,7 +17055,9 @@
     "Lown et al. (2009)": "Lown et al., 2009",
     "Lown et al., 2009": "Lown et al., 2009",
     "Lowther et al. (2003)": "Lowther et al., 2003",
+    "Lowther et al. (2012)": "Lowther et al., 2012",
     "Lowther et al., 2003": "Lowther et al., 2003",
+    "Lowther et al., 2012": "Lowther et al., 2012",
     "Loyalka (2019)": "Loyalka, 2019",
     "Loyalka et al. (2021)": "Loyalka et al., 2021",
     "Loyalka et al., 2021": "Loyalka et al., 2021",
@@ -19216,8 +19224,10 @@
     "Morrison (2013)": "Morrison, 2013",
     "Morrison (2016)": "Morrison, 2016",
     "Morrison et al. (2011)": "Morrison et al., 2011",
+    "Morrison et al. (2016)": "Morrison et al., 2016",
     "Morrison et al. (2018)": "Morrison et al., 2018",
     "Morrison et al., 2011": "Morrison et al., 2011",
+    "Morrison et al., 2016": "Morrison et al., 2016",
     "Morrison et al., 2018": "Morrison et al., 2018",
     "Morrison, 1993": "Morrison, 1993",
     "Morrison, 1995": "Morrison, 1995a",
@@ -21158,8 +21168,6 @@
     "Paul Sabatier, 1991": "Paul Sabatier, 1991",
     "Paul et al. (1997)": "Paul et al., 1997",
     "Paul et al., 1997": "Paul et al., 1997",
-    "Paul von Hippel (2019)": "Paul von Hippel, 2019",
-    "Paul von Hippel, 2019": "Paul von Hippel, 2019",
     "Paul, 1993": "Paul, 1993",
     "Paul, 2011": "Paul, 2011",
     "Paulo Freire (2005)": "Paulo Freire, 2005",
@@ -22732,8 +22740,6 @@
     "Richard Dawkins, 1996": "Richard Dawkins, 1996",
     "Richard Duschl (2008)": "Richard Duschl, 2008",
     "Richard Duschl, 2008": "Richard Duschl, 2008",
-    "Richard E. Clark (1983)": "Richard E. Clark, 1983",
-    "Richard E. Clark, 1983": "Richard E. Clark, 1983",
     "Richard Florida & Martin Kenney (1992)": "Richard Florida & Martin Kenney, 1992",
     "Richard Florida & Martin Kenney, 1992": "Richard Florida & Martin Kenney, 1992",
     "Richard Harker (1995)": "Richard Harker, 1995",
@@ -23350,6 +23356,8 @@
     "Ross (2008)": "Ross, 2008",
     "Ross Collin (2024)": "Ross Collin, 2024",
     "Ross Collin, 2024": "Ross Collin, 2024",
+    "Ross et al. (2017)": "Ross et al., 2017",
+    "Ross et al., 2017": "Ross et al., 2017",
     "Ross, 1976": "Ross, 1976",
     "Ross, 1988": "Ross, 1988b",
     "Ross, 1988a": "Ross, 1988a",
@@ -33584,7 +33592,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Ross_Morrison_2021_ECNUROE.md"
       ],
-      "title": ""
+      "title": "Global edtech investment surges to a record $9.5 billion in 2017"
     },
     "Adler & Adler, 1994": {
       "aliases": [
@@ -41303,7 +41311,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Ross_Morrison_2021_ECNUROE.md"
       ],
-      "title": ""
+      "title": "Research evidence and school board deliberations: Lessons from three Wisconsin school districts"
     },
     "Asencio, 1984": {
       "aliases": [
@@ -44058,7 +44066,7 @@
         "wiki/concepts/educational-policy-reform/Months of Progress.md",
         "wiki/facts/uk/EEF Teaching and Learning Toolkit.md"
       ],
-      "title": ""
+      "title": "Translating standardized effects of education programs into more interpretable metrics"
     },
     "Baird et al., 2012": {
       "aliases": [
@@ -50453,7 +50461,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Ross_Morrison_2021_ECNUROE.md"
       ],
-      "title": ""
+      "title": "Technology and literacies: From print literacy to dialogic literacy"
     },
     "Bereiter, 2002": {
       "aliases": [
@@ -52426,7 +52434,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Benner(Ed.)_2018_Klinkhardt/Argument_Terhart_2018_AllgemeineDidaktik.md"
+        "wiki/arguments/books/Benner(Ed.)_2018_Klinkhardt/Argument_Terhart_2018_AllgemeineDidaktik.md",
+        "wiki/persons/netherlands/Gert Biesta.md"
       ],
       "title": "Thinking philosophically about teaching"
     },
@@ -52504,6 +52513,21 @@
         "wiki/facts/global/Programme for the International Assessment of Adult Competencies.md"
       ],
       "title": "Warum \"What works\" nicht funktioniert. Evidenzbasierte pädagogische Praxis und das Demokratiedefizit der Bildungsforschung"
+    },
+    "Biesta, 2012": {
+      "aliases": [
+        "Biesta, 2012",
+        "Biesta (2012)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Biesta, 2012"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/persons/netherlands/Gert Biesta.md"
+      ],
+      "title": ""
     },
     "Biesta, 2013": {
       "aliases": [
@@ -59112,7 +59136,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Ross_Morrison_2021_ECNUROE.md"
       ],
-      "title": ""
+      "title": "The gap between educational research and practice: A literature review, symposium, and questionnaire"
     },
     "Broer, 2002": {
       "aliases": [
@@ -61556,7 +61580,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Ross_Morrison_2021_ECNUROE.md"
       ],
-      "title": ""
+      "title": "Improving educational research: Toward a more useful, more influential, and better-funded enterprise"
     },
     "Burley, 1994": {
       "aliases": [
@@ -66306,7 +66330,8 @@
         "wiki/methods/quantitative/Black Box RCTs.md",
         "wiki/persons/netherlands/Gert Biesta.md",
         "wiki/persons/us/Amelia Peterson.md",
-        "wiki/theories/educational-philosophy/Transactional Epistemology.md"
+        "wiki/theories/educational-philosophy/Transactional Epistemology.md",
+        "wiki/theories/research-methodology/Cartwright's Three-Stage Knowledge Framework.md"
       ],
       "title": "Evidence-Based Policy: A Practical Guide to Doing It Better"
     },
@@ -71392,10 +71417,11 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Ross_Morrison_2021_ECNUROE.md",
         "wiki/concepts/higher-education/Academic Oligarchy.md",
         "wiki/theories/higher-education/Neo-feudalism in Higher Education.md"
       ],
-      "title": ""
+      "title": "Reconsidering research on learning from media"
     },
     "Clark, 1985": {
       "aliases": [
@@ -72285,7 +72311,7 @@
         "wiki/concepts/educational-philosophy/Technical Rationality.md",
         "wiki/concepts/educational-policy-reform/Research Utilization.md"
       ],
-      "title": ""
+      "title": "Evidence, interpretation, and persuasion: Instructional decision-making at the district central office"
     },
     "Coca et al., 2011": {
       "aliases": [
@@ -72713,7 +72739,7 @@
         "wiki/concepts/university-industry-collaboration/Multi-channel Interactive Learning Model.md",
         "wiki/theories/university-industry-collaboration/Systems of Innovation.md"
       ],
-      "title": ""
+      "title": "Absorptive capacity: A new perspective on learning and innovation"
     },
     "Cohen & Manion, 1994": {
       "aliases": [
@@ -72942,7 +72968,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Ross_Morrison_2021_ECNUROE.md"
       ],
-      "title": ""
+      "title": "The dilemmas of educational reform"
     },
     "Cohen et al., 2024": {
       "aliases": [
@@ -79175,6 +79201,21 @@
       ],
       "title": ""
     },
+    "Daring et al., 2016": {
+      "aliases": [
+        "Daring et al., 2016",
+        "Daring et al. (2016)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Daring et al., 2016"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Ross_Morrison_2021_ECNUROE.md"
+      ],
+      "title": "Can community and school-based supports improve the achievement of first-generation immigrant children attending high-poverty schools?"
+    },
     "Darley & Latané, 1968": {
       "aliases": [
         "Darley & Latané, 1968",
@@ -82533,7 +82574,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Ross_Morrison_2021_ECNUROE.md"
       ],
-      "title": ""
+      "title": "How can comprehensive school reform models be successfully implemented?"
     },
     "Desoete, 2003": {
       "aliases": [
@@ -84428,6 +84469,21 @@
         "wiki/concepts/research-methodology/Rich and Thick Description.md"
       ],
       "title": ""
+    },
+    "Dobbie & Fryer, 2011": {
+      "aliases": [
+        "Dobbie & Fryer, 2011",
+        "Dobbie & Fryer (2011)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Dobbie & Fryer, 2011"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Ross_Morrison_2021_ECNUROE.md"
+      ],
+      "title": "Are high-quality schools enough to increase achievement among the poor? Evidence from the Harlem children's zone"
     },
     "Dobbins & Martens, 2010": {
       "aliases": [
@@ -94767,7 +94823,7 @@
         "wiki/theories/educational-policy-reform/Deep Use Framework.md",
         "wiki/theories/educational-policy-reform/Governing Mechanisms of Research Use.md"
       ],
-      "title": ""
+      "title": "Rethinking connections between research and practice in education: A conceptual framework"
     },
     "Farley-Ripple et al., 2022": {
       "aliases": [
@@ -94922,7 +94978,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Ross_Morrison_2021_ECNUROE.md"
       ],
-      "title": ""
+      "title": "Under what conditions do school districts learn from external partners? The role of absorptive capacity"
     },
     "Faugier & Sargeant, 1997": {
       "aliases": [
@@ -95903,7 +95959,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Ross_Morrison_2021_ECNUROE.md"
       ],
-      "title": ""
+      "title": "Evidence and advocacy"
     },
     "Feuerstein, 1979": {
       "aliases": [
@@ -121257,7 +121313,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Ross_Morrison_2021_ECNUROE.md"
       ],
-      "title": ""
+      "title": "Using implementation fidelity to aid in interpreting program impacts: A brief review"
     },
     "Hill & Kerber, 1967": {
       "aliases": [
@@ -122988,7 +123044,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Ross_Morrison_2021_ECNUROE.md"
       ],
-      "title": ""
+      "title": "What is the potential for applying cost-utility analyses to facilitate evidence-based decision making in schools?"
     },
     "Holli & Turkka, 2021": {
       "aliases": [
@@ -123747,7 +123803,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Ross_Morrison_2021_ECNUROE.md"
       ],
-      "title": ""
+      "title": "Scientific research and evidence-based practice"
     },
     "Hooghe & Marks, 2003": {
       "aliases": [
@@ -125677,7 +125733,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Ross_Morrison_2021_ECNUROE.md"
       ],
-      "title": ""
+      "title": "One-to-one technology and student outcomes: Evidence from Mooresville's digital conversion initiative"
     },
     "Hull et al., 1978": {
       "aliases": [
@@ -126921,7 +126977,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Ross_Morrison_2021_ECNUROE.md"
       ],
-      "title": ""
+      "title": "What Works Clearinghouse"
     },
     "IIEP Dakar, 2025": {
       "aliases": [
@@ -128875,7 +128931,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Ross_Morrison_2021_ECNUROE.md"
       ],
-      "title": ""
+      "title": "A framework for learning from null results"
     },
     "Jacob, 2004": {
       "aliases": [
@@ -128985,7 +129041,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Ross_Morrison_2021_ECNUROE.md"
       ],
-      "title": ""
+      "title": "Education as a complex system: Conceptual and methodological implications"
     },
     "Jacobson, 2001": {
       "aliases": [
@@ -156062,7 +156118,7 @@
         "wiki/methods/quantitative/Effect Size.md",
         "wiki/methods/quantitative/Randomised Controlled Trials.md"
       ],
-      "title": ""
+      "title": "Rigorous large-scale educational RCTs are often uninformative: Should we be concerned?"
     },
     "Losinski et al., 2019": {
       "aliases": [
@@ -156460,7 +156516,22 @@
       "seen_in": [
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Ross_Morrison_2021_ECNUROE.md"
       ],
-      "title": ""
+      "title": "The laptop classroom: The effect on instruction and achievement"
+    },
+    "Lowther et al., 2012": {
+      "aliases": [
+        "Lowther et al., 2012",
+        "Lowther et al. (2012)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Lowther et al., 2012"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Ross_Morrison_2021_ECNUROE.md"
+      ],
+      "title": "Do one-to-one initiatives bridge the way to 21st century knowledge and skills?"
     },
     "Loyalka et al., 2021": {
       "aliases": [
@@ -161072,7 +161143,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Ross_Morrison_2021_ECNUROE.md"
       ],
-      "title": ""
+      "title": "Technology use in instruction and teacher perceptions of school support for technology use in Iowa high schools (REL 2019-004)"
     },
     "Maria Ivancheva et al., 2019": {
       "aliases": [
@@ -172075,7 +172146,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Ross_Morrison_2021_ECNUROE.md"
       ],
-      "title": ""
+      "title": "Students and Teachers Accessing Tomorrow evaluation: Year three evaluation findings"
     },
     "Morrison et al., 2011": {
       "aliases": [
@@ -172092,6 +172163,21 @@
       ],
       "title": ""
     },
+    "Morrison et al., 2016": {
+      "aliases": [
+        "Morrison et al., 2016",
+        "Morrison et al. (2016)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Morrison et al., 2016"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Ross_Morrison_2021_ECNUROE.md"
+      ],
+      "title": "A review of the research literature on the infusion of educational technology into the school curriculum"
+    },
     "Morrison et al., 2018": {
       "aliases": [
         "Morrison et al., 2018",
@@ -172105,7 +172191,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Ross_Morrison_2021_ECNUROE.md"
       ],
-      "title": ""
+      "title": "Students and Teacher Accessing Tomorrow: Year four mid-year evaluation report"
     },
     "Morrison, 1993": {
       "aliases": [
@@ -180228,7 +180314,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Ross_Morrison_2021_ECNUROE.md"
       ],
-      "title": ""
+      "title": "Defining, conceptualizing, and measuring fidelity of implementation and its relationship to outcomes in K-12 curriculum intervention"
     },
     "O'Hara et al., 1999": {
       "aliases": [
@@ -182780,7 +182866,7 @@
         "wiki/arguments/journal-articles/Review of Education/Argument_Higgins_2016_ROE.md",
         "wiki/concepts/research-methodology/Preregistration.md"
       ],
-      "title": ""
+      "title": "Estimating the reproducibility of psychological science"
     },
     "Open Science Collaborative, 2015": {
       "aliases": [
@@ -186570,21 +186656,6 @@
       ],
       "title": ""
     },
-    "Paul von Hippel, 2019": {
-      "aliases": [
-        "Paul von Hippel, 2019",
-        "Paul von Hippel (2019)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Paul von Hippel, 2019"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Ross_Morrison_2021_ECNUROE.md"
-      ],
-      "title": ""
-    },
     "Paul, 1993": {
       "aliases": [
         "Paul, 1993",
@@ -186874,7 +186945,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Ross_Morrison_2021_ECNUROE.md"
       ],
-      "title": ""
+      "title": "So much reform, so little change: The persistence of failure in urban schools"
     },
     "Pazzini et al., 2010": {
       "aliases": [
@@ -188994,7 +189065,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Ross_Morrison_2021_ECNUROE.md"
       ],
-      "title": ""
+      "title": "Mixing metaphors: Building infrastructure for large-scale school improvement turnaround"
     },
     "Peverly, 2001": {
       "aliases": [
@@ -198214,21 +198285,6 @@
       ],
       "title": ""
     },
-    "Richard E. Clark, 1983": {
-      "aliases": [
-        "Richard E. Clark, 1983",
-        "Richard E. Clark (1983)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Richard E. Clark, 1983"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Ross_Morrison_2021_ECNUROE.md"
-      ],
-      "title": ""
-    },
     "Richard Florida & Martin Kenney, 1992": {
       "aliases": [
         "Richard Florida & Martin Kenney, 1992",
@@ -202653,7 +202709,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Ross_Morrison_2021_ECNUROE.md"
       ],
-      "title": ""
+      "title": "Measuring meaningful outcomes in consequential contexts: Searching for a happy medium in educational technology research (Phase II)"
     },
     "Ross & Morrison, 2015": {
       "aliases": [
@@ -202669,7 +202725,7 @@
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Ross_Morrison_2021_ECNUROE.md",
         "wiki/instruments/observation-tools/Observation of Active Student Instruction in Schools of the 21st Century.md"
       ],
-      "title": ""
+      "title": "Observation of active student instruction in schools of the 21st century"
     },
     "Ross & Morrison, 2020": {
       "aliases": [
@@ -202701,6 +202757,21 @@
         "wiki/concepts/educational-policy-reform/Examination-Oriented Education.md"
       ],
       "title": ""
+    },
+    "Ross et al., 2017": {
+      "aliases": [
+        "Ross et al., 2017",
+        "Ross et al. (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Ross et al., 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Ross_Morrison_2021_ECNUROE.md"
+      ],
+      "title": "Report prepared for Montgomery County Public Schools: Analysis of teacher survey, Curriculum 2.0"
     },
     "Ross, 1976": {
       "aliases": [
@@ -206419,7 +206490,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Ross_Morrison_2021_ECNUROE.md"
       ],
-      "title": ""
+      "title": "Reexamining the methodology of research on media and technology in education"
     },
     "Saltelli, 2017": {
       "aliases": [
@@ -216037,7 +216108,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Ross_Morrison_2021_ECNUROE.md"
       ],
-      "title": ""
+      "title": "Maine's middle school laptop program: Creating better writers"
     },
     "Silvernail & Lane, 2004": {
       "aliases": [
@@ -216052,7 +216123,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Ross_Morrison_2021_ECNUROE.md"
       ],
-      "title": ""
+      "title": "The impact of Maine's one-to-one laptop program on middle school teachers and students"
     },
     "Silvernail et al., 2011": {
       "aliases": [
@@ -216067,7 +216138,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Ross_Morrison_2021_ECNUROE.md"
       ],
-      "title": ""
+      "title": "A middle school one-to-one laptop program: The Maine experience"
     },
     "Silvia et al., 2013": {
       "aliases": [
@@ -220437,7 +220508,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Ross_Morrison_2021_ECNUROE.md"
       ],
-      "title": ""
+      "title": "Education studies give new scrutiny to the bottom line"
     },
     "Sparrow, 2016": {
       "aliases": [
@@ -227967,7 +228038,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Ross_Morrison_2021_ECNUROE.md"
       ],
-      "title": ""
+      "title": "What forty years of research says about the impact of technology on learning: A second-order meta-analysis and validation study"
     },
     "Tamin et al., 2016": {
       "aliases": [
@@ -229828,7 +229899,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Ross_Morrison_2021_ECNUROE.md"
       ],
-      "title": ""
+      "title": "Evaluation of the Texas technology immersion pilot: Outcomes for the third year (2006-07)"
     },
     "Thacker, 1987": {
       "aliases": [
@@ -235570,7 +235641,7 @@
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Ross_Morrison_2021_ECNUROE.md",
         "wiki/facts/us/No Child Left Behind Act 2001.md"
       ],
-      "title": ""
+      "title": "No Child Left Behind Act of 2001"
     },
     "U.S. Department of Education’s, 2016": {
       "aliases": [
@@ -240850,7 +240921,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Ross_Morrison_2021_ECNUROE.md"
       ],
-      "title": ""
+      "title": "Teachers' engagement with research: What do we know? A research briefing"
     },
     "Walker, 1980": {
       "aliases": [
@@ -241513,7 +241584,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Ross_Morrison_2021_ECNUROE.md"
       ],
-      "title": ""
+      "title": "Toward a knowledge base for school learning"
     },
     "Wang et al., 2013": {
       "aliases": [
@@ -251171,7 +251242,7 @@
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Ross_Morrison_2021_ECNUROE.md",
         "wiki/arguments/journal-articles/Journal of Educational Computing Research/Argument_Unal_2026_JECR.md"
       ],
-      "title": ""
+      "title": "Defining and measuring academic success"
     },
     "Yorke, 1978": {
       "aliases": [
@@ -254013,7 +254084,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Ross_Morrison_2021_ECNUROE.md"
       ],
-      "title": ""
+      "title": "Social and emotional learning: Promoting the development of all students"
     },
     "Zinsser, 1983": {
       "aliases": [
