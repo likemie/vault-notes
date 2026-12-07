@@ -10,10 +10,10 @@ aliases:
 summary: "起源于循证医学并在公共行政与教育治理中广泛扩散的决策范式与认识论要求，强调以严格实证科学证据（尤其是量化实验评估、随机分配规程与系统评价）作为检验何者有效、制定干预方案与配置公共财政资源的核心依据，并在跨国政策流动中重构了行动者的搜寻机会结构与评估技术硬转移。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 58
-related_level: 5
-related_stars: "💎⭐⭐"
-related_color: "#fecdd3"
+related_count: 66
+related_level: 6
+related_stars: "💎💎"
+related_color: "#ddd6fe"
 tags:
   - concept
   - educational-policy-reform
@@ -30,11 +30,13 @@ related_concepts:
   - "[[Local Knowledge in Evidence-Based Policy]]"
   - "[[Champ]]"
   - "[[Causality]]"
+  - "[[Instrumental Rationality]]"
   - "[[Knowledge Production]]"
   - "[[Counterfactual]]"
   - "[[Output-Oriented Governance]]"
   - "[[Policy Learning]]"
   - "[[Hard Policy Transfer]]"
+  - "[[Opportunity Structure]]"
   - "[[Policy Borrowing]]"
   - "[[Policy Mobility]]"
   - "[[Discourse]]"
@@ -45,10 +47,12 @@ related_concepts:
   - "[[Professional Judgment]]"
   - "[[Smart Buys]]"
   - "[[Data Literacy]]"
+  - "[[Evidence-Based Medicine]]"
   - "[[School Inspection]]"
   - "[[Socioscientific Issues]]"
   - "[[Research Translation]]"
   - "[[Boundary Spanner]]"
+  - "[[Knowledge Questions]]"
   - "[[Positivism]]"
   - "[[Variable]]"
   - "[[Tacit Knowledge]]"
@@ -58,15 +62,18 @@ related_concepts:
   - "[[Document]]"
   - "[[Context in Comparative Education]]"
   - "[[Scientization of Politics]]"
-related_theories: []
+related_theories:
+  - "[[Tullock's Bureaucracy Theory]]"
 related_methods:
   - "[[Randomised Controlled Trials]]"
   - "[[Random Assignment]]"
   - "[[Case Study]]"
   - "[[Interpretive Policy Analysis]]"
   - "[[Discourse Analysis]]"
+  - "[[Systematic Review]]"
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Gordon Tullock]]"
 related_facts:
   - "[[The Green Book]]"
   - "[[MDRC]]"
@@ -80,6 +87,7 @@ related_arguments:
   - "[[Argument_Legrand_2012_PolStud]]"
   - "[[Argument_Segerholm_Lindgren_Novak_2022_SJER]]"
   - "[[Argument_Campbell_2026_JPCC]]"
+  - "[[Argument_Cowen_2019_ERE]]"
   - "[[Argument_Cowen_2015_CHESS]]"
   - "[[Argument_Volmari_2025_CE]]"
   - "[[Argument_Xie_Li_Huang_2021_GEO]]"
@@ -87,7 +95,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-19
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
@@ -121,7 +129,7 @@ updated: 2026-12-07
 > | 分析维度 | 证据本位政策制定（EBPM） | 意识形态驱动决策（Ideology-Driven） | 渐进主义调适（Incrementalism） |
 > |---|---|---|---|
 > | **决策核心依据** | 实证因果评估、[[Randomised Controlled Trials\|随机对照试验]]、系统评价与量化试点 | 政党纲领、阶级利益诉求与政治哲学信念 | 既有政策惯性、各方边际妥协与微调 |
-> | **合法性修辞** | 何者有效（What Works）、技术务实主义与工具理性 | 价值纯洁性、历史正义与选民政治承诺 | 维持行政稳定、规避冲突与多元平衡 |
+> | **合法性修辞** | 何者有效（What Works）、技术务实主义与[[Instrumental Rationality\|工具理性]] | 价值纯洁性、历史正义与选民政治承诺 | 维持行政稳定、规避冲突与多元平衡 |
 > | **跨国借鉴逻辑** | 主动定向搜寻具备充沛因果实验数据的海外方案 | 寻求意识形态同盟国并输出价值观念 | 沿袭历史官僚习惯，被动吸纳外来惯例 |
 > | **[[Knowledge Production\|知识生产]]载体** | 独立评估智库、循证清算所与标准化计量模型 | 政党研究室、党派倡导联盟与政治理论家 | 传统科层常任文官与内部行政调研司局 |
 
@@ -145,7 +153,7 @@ updated: 2026-12-07
 
 ---
 
-> [!concept-proposition] 命题一｜[[Output-Oriented Governance|循证治理]]规范重构了国家跨国政策搜寻的机会结构与定向偏好
+> [!concept-proposition] 命题一｜[[Output-Oriented Governance|循证治理]]规范重构了国家跨国政策搜寻的[[Opportunity Structure|机会结构]]与定向偏好
 > **跨国搜寻偏好与[[Epistemology|认识论]]驱动** 探讨循证决策要求如何重构行政决策者的理性选择逻辑，导致积淀了深厚实证数据的国家在跨国政策竞争中占据制度吸引力优势。
 
 > [!claim] [[Argument_Legrand_2012_PolStud|Legrand (2012)]]
@@ -206,13 +214,13 @@ updated: 2026-12-07
 ---
 
 > [!dev-timeline] 循证政策制定的历史演进
-> - **1980s–1990s 初 — 循证医学（EBM）发轫与方法确立** 循证医学系统确立寻找、评价和利用同期最佳临床研究证据指导医疗决策的程序，为公共行政领域借鉴系统评价与对比实验提供了[[Epistemology|认识论]]基础。[[Argument_Legrand_2012_PolStud|(Legrand, 2012, p. 336)]]
+> - **1980s–1990s 初 — [[Evidence-Based Medicine|循证医学]]（EBM）发轫与方法确立** 循证医学系统确立寻找、评价和利用同期最佳临床研究证据指导医疗决策的程序，为公共行政领域借鉴系统评价与对比实验提供了[[Epistemology|认识论]]基础。[[Argument_Legrand_2012_PolStud|(Legrand, 2012, p. 336)]]
 > - **1997 — 新工党上台与管用才算数政治宪章确立** 托尼·布莱尔领导的新工党击败保守党执政，发表竞选宣言宣告告别陈旧意识形态，确立管用才算数的施政纲领，将实证数据提升为政策合法性的首要来源。[[Argument_Legrand_2012_PolStud|(Legrand, 2012, p. 336)]]
 > - **1999–2003 — 英国行政规程与中央指南制度化** 英国政府先后出台《[[Modernising Government|现代化政府]]》白皮书（1999）、内阁府《21世纪专业化政策制定》（1999）与财政部《[[The Green Book|绿皮书]]》（2003），正式将政策先行试点与定量评估规程内嵌为行政运行的法定门槛。[[Argument_Legrand_2012_PolStud|(Legrand, 2012, pp. 335, 337)]]
 > - **2003–2007 — 大规模[[Random Assignment|随机分配]]实验应用与技术[[Hard Policy Transfer|硬转移]]** 英国就业与养老金部（DWP）启动史上规模最大的就业保留与晋升（ERA）示范项目，全套采用美式[[Randomised Controlled Trials|随机对照实验]]设计，并由美国智库 [[MDRC]] 跨国承接实施，标志着循证技术硬转移落地。[[Argument_Legrand_2012_PolStud|(Legrand, 2012, pp. 343–344)]]
 > - **2008–2013 — 证据本位进入[[School Inspection|学校督导]]机构** 瑞典设立[[Swedish Schools Inspectorate|瑞典学校督察局]]（Swedish Schools Inspectorate, [[Socioscientific Issues|SSI]]），以《教育法》的“科学依据与经验验证”要求为起点，把成功学校[[Research Translation|研究转译]]为常规督导的评估领域，并通过知识综述、参考研究者与报告流程组织质量审计。研究在此既被写入标准，也被用于论证既有政策与合法化督导，呈现“软性”与“后现代”证据本位政策的混合形态。[[Argument_Segerholm_Lindgren_Novak_2022_SJER|(Segerholm et al., 2022, pp. 646–654)]]
 > - **2010s 至今 — 跨国二次扩散与全球循证中介网络** 内阁府发布《紫红皮书》（2011）巩固评估规范；英美循证实验体制反向辐射欧洲大陆及英联邦国家，推动全球教育[[Boundary Spanner|证据经纪人]]与政策评估中介网络建立。[[Argument_Legrand_2012_PolStud|(Legrand, 2012, pp. 335, 344–345)]]
-> - **2019 — 官僚知识问题与委托代理视角引入** [[Argument_Cowen_2019_ERE|Cowen (2019)]] 运用图洛克官僚金字塔模型解释循证政策的制度韧性，阐明实验与系统综述之所以吸引紧缩时期及中央集权政府，在于其作为形式化过滤规则缓解了主权者面对专家分歧与基层信息损耗的委托困境。
+> - **2019 — 官僚[[Knowledge Questions|知识问题]]与委托代理视角引入** [[Argument_Cowen_2019_ERE|Cowen (2019)]] 运用[[Gordon Tullock|图洛克]]官僚金字塔模型解释循证政策的制度韧性，阐明实验与[[Systematic Review|系统综述]]之所以吸引紧缩时期及中央集权政府，在于其作为形式化过滤规则缓解了主权者面对专家分歧与基层信息损耗的委托困境。
 > - **2026 — 超国家循证话语解构与包容性生态重塑** [[Argument_Campbell_2026_JPCC|Campbell et al. (2026)]] 运用解释性政策分析解构 OECD、UNESCO 与世界银行官方文本，揭示修辞隐喻建构的认知等级与责任个体化偏颇，提出整合制度使能环境与地方认知正义的包容性循证决策模型。
 
 ---
@@ -281,4 +289,4 @@ updated: 2026-12-07
 > - [[Argument_Xie_Li_Huang_2021_GEO|谢爱磊等 (2021)]] — 将循证决策列为 [[PISA]] 强化经合组织政策权威的三大合法性支柱之二：广泛可用的国际比较数据创造出跨国知识空间，将量化证据确立为公共辩论中唯一具备合法性的事实形态（引自 Wiseman, 2010），由此赋予 PISA 排名以超越质疑的认识论豁免权。
 > - [[Argument_Barrenechea_2023_JEC|Barrenechea et al. (2023)]] — 结合波兰学制改革与国家统测系统建设，实证阐述客观可比评价数据如何为诊断教学薄弱与推动教育循证决策提供关键数据支撑（p. 5）。
 > - [[Argument_Cowen_2015_CHESS|Cowen et al. (2015)]] — 基于因果推理框架与英格兰 12 校 22 位教师访谈，揭示循证政策从他处有效向本地有效外推的鸿沟，提出以流动性替代忠实度的实施视角（pp. 5–6, 35–36）。
-> - [[Argument_Cowen_2019_ERE|Cowen (2019)]] — 运用图洛克官僚制理论剖析循证政策的制度吸引力，阐明事前实验标准如何服务于主权者委托与问责便利，同时窄化政策议程。
+> - [[Argument_Cowen_2019_ERE|Cowen (2019)]] — 运用[[Tullock's Bureaucracy Theory|图洛克官僚制理论]]剖析循证政策的制度吸引力，阐明事前实验标准如何服务于主权者委托与问责便利，同时窄化政策议程。

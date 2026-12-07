@@ -9,7 +9,7 @@ aliases:
 summary: "指国家或公共部门通过具有法律约束力的采购协议与前瞻性预算承诺，全额或大比例包揽新兴颠覆性技术初创阶段的产能，从而消除早期商业化买单不确定性并释放微观学习经济的创新政策机制。"
 type: concept
 domain: "science-policy"
-related_count: 24
+related_count: 25
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -35,6 +35,7 @@ related_concepts:
 related_theories:
   - "[[Path Dependence]]"
   - "[[Evolutionary Economics]]"
+  - "[[Public Choice Theory]]"
 related_methods: []
 related_instruments: []
 related_persons:
@@ -54,7 +55,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-04
-updated: 2026-11-11
+updated: 2026-12-08
 ---
 
 ---
@@ -146,7 +147,7 @@ updated: 2026-11-11
 > > 围绕政府提供长期采购保底是否会削弱企业面向商业市场的竞争意识或锁定次优技术路线的争论。
 > >
 > > - **创新政策与[[Evolutionary Economics|演化经济学]]视角（[[Argument_Schnee_1978_RP|Schnee, 1978]]; [[Argument_Mowery_2011_NBER|Mowery, 2011]]）** 强调在极端不确定性的产业萌芽期，没有确定性需求托底就没有技术突破；通过多源发包与第二货源机制能够有效规避垄断锁定。
-> > - **公共选择学派视角** 批评确定性采购容易被军工复合体游说集团俘获，形成对财政补贴的长期依赖，甚至阻碍产品向低成本民用场景转型。
+> > - **[[Public Choice Theory|公共选择学派]]视角** 批评确定性采购容易被军工复合体游说集团俘获，形成对财政补贴的长期依赖，甚至阻碍产品向低成本民用场景转型。
 
 > [!warning] 适用局限
 > 确定性需求政策的有效性高度依赖公共采购机构的专业技术鉴别能力与透明开放的发包程序；若采购指标脱离民用商业潜在需求（如超音速客机 SST 案例），或缺乏多厂商竞争机制，确定性采购可能退化为低效的财政黑洞。[[Argument_Schnee_1978_RP|(Schnee, 1978, pp. 21–22)]]

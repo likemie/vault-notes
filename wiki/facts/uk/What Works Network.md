@@ -11,9 +11,9 @@ subtype: policy
 region: uk
 fact_region: "uk"
 fact_kind: "policy"
-fact_related_count: 58
-fact_related_level: 5
-fact_related_stars: "💎⭐⭐"
+fact_related_count: 62
+fact_related_level: 6
+fact_related_stars: "💎💎"
 fact_related_color: "#fecdd3"
 issuing_organization: "[[Cabinet Office|英国中央政府内阁办公室（Cabinet Office）]]"
 tags:
@@ -22,6 +22,7 @@ tags:
   - evidence-clearing-house
   - region/uk
 related_concepts:
+  - "[[Evidence-Based Medicine]]"
   - "[[Evidence-Based Policy-Making]]"
   - "[[Document]]"
   - "[[Falsification]]"
@@ -47,6 +48,7 @@ related_concepts:
   - "[[Empiricism]]"
   - "[[Research Utilization]]"
   - "[[Alienation]]"
+  - "[[Bureaucracy]]"
   - "[[Evidence Ecosystem]]"
   - "[[Interpretive Validity]]"
   - "[[Educational Brokerage Agency]]"
@@ -63,6 +65,7 @@ related_methods:
   - "[[Effect Size]]"
 related_persons:
   - "[[David Gough]]"
+  - "[[Gordon Tullock]]"
 related_facts:
   - "[[Cabinet Office]]"
   - "[[Education Endowment Foundation]]"
@@ -83,6 +86,7 @@ related_arguments:
   - "[[Argument_Cowen_2015_CHESS]]"
   - "[[Argument_Gough_2022_EvidenceOnEIPP]]"
   - "[[Argument_Edovald_Nevill_2021_ECNUROE]]"
+  - "[[Argument_Cowen_2019_ERE]]"
 related_instruments:
   - "[[EMMIE Framework]]"
   - "[[EEF Padlock Security Rating]]"
@@ -95,7 +99,7 @@ updated: 2026-12-08
 ---
 
 > [!policy-context] 政策背景
-> - **发布时间 / 发布主体** 2013 年由英国中央政府内阁办公室（[[Cabinet Office]]）正式倡导并联合相关中央部委协调设立，其政策前驱探索可追溯至 2011 年创设的英国[[Education Endowment Foundation\|教育捐赠基金会]]（[[Education Endowment Foundation\|EEF]]）及更早期的循证医学与政策实践。[[Argument_Cowen_2015_CHESS\|(Cowen et al., 2015, pp. 3–4)]]; [[Argument_Gough_2022_EvidenceOnEIPP\|(Gough et al., 2022, p. 147)]]
+> - **发布时间 / 发布主体** 2013 年由英国中央政府内阁办公室（[[Cabinet Office]]）正式倡导并联合相关中央部委协调设立，其政策前驱探索可追溯至 2011 年创设的英国[[Education Endowment Foundation\|教育捐赠基金会]]（[[Education Endowment Foundation\|EEF]]）及更早期的[[Evidence-Based Medicine|循证医学]]与政策实践。[[Argument_Cowen_2015_CHESS\|(Cowen et al., 2015, pp. 3–4)]]; [[Argument_Gough_2022_EvidenceOnEIPP\|(Gough et al., 2022, p. 147)]]
 > - **适用地区 / 对象** 覆盖全英格兰及联合王国公共服务治理体系；服务对象涵盖中央部委决策官员、地方政府行政主管，以及基础教育学校校长与教师、临床医生与护理人员、警务长官与一线巡警、社会工作者和流浪救助一线人员等专业从业者。[[Argument_Gough_2022_EvidenceOnEIPP\|(Gough et al., 2022, pp. 149–150)]]
 > - **问题背景** 回应公共政策制定与专业实践中长期存在的“[[Evidence-Based Policy-Making|循证决策]]赤字”与“学术研究碎片化”危机：大学与科研机构每年产出海量学术[[Document|文献]]，但决策端与实践端难以低成本获取、筛选与消化；公共财政资金大量流向未经因果检验甚至已被[[Falsification\|证伪]]的无效干预方案；学术界缺乏将因果证据转化为实践行动处方的中介转译桥梁。[[Argument_Cowen_2015_CHESS\|(Cowen et al., 2015, pp. 4, 7)]]; [[Argument_Gough_2022_EvidenceOnEIPP\|(Gough et al., 2022, pp. 146–147)]]
 > - **制度位置** 标志着证据本位政策（Evidence-Based Policy, EBP）在英国公共治理体系中的国家级制度化复兴；作为独立或半独立的专门[[Knowledge Mediation\|知识中介]]网络（Specialist Knowledge Intermediary Network），处于中央部委政策制定与基层公共服务一线之间，承担供需双向转译、[[Research Synthesis|证据综合]]评级与干预因果试验的制度枢纽职能。[[Argument_Cowen_2015_CHESS\|(Cowen et al., 2015, p. 4)]]; [[Argument_Gough_2022_EvidenceOnEIPP\|(Gough et al., 2022, pp. 147–148)]]
@@ -252,7 +256,7 @@ updated: 2026-12-08
 > - [[Argument_Cowen_2015_CHESS\|Cowen et al. (2015)]] — 评估英国有效性网络与[[Education Endowment Foundation\|教育捐赠基金会]]（EEF）的早期实施成效，系统剖析工具包的呈现机制、平均[[Effect Size\|效应量]]变异、地方情境适应性及与 [[Ofsted]] 督导指标的制度冲突。
 > - [[Argument_Gough_2022_EvidenceOnEIPP\|Gough et al. (2022)]] — 深入调研英国 9 大有效性中心与国际 15 个证据门户，提炼出中介自我循证五大支柱、需求拉动生态模型、外层大系统阻抗及三层递进评估架构，系统批判顶层官方治理模型的结构性盲区。
 > - [[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald and Nevill (2021)]] — 阐述英国教育有效性中心（EEF）作为国家有效性网络旗舰成员的运行机制，系统复盘其在 2500 亿英镑公共支出网络中推进学校因果试验、[[EEF Padlock Security Rating\|挂锁安全评级]]与工具包决策转化的实践经验。
-> - [[Argument_Cowen_2019_ERE|Cowen (2019)]] — 从图洛克官僚制模型分析有效性中心网络兴起的跨界扩散动力，指出抽象实验方法虽满足中央集权监督与跨部门迁移需要，却与一线实践需求存在张力。
+> - [[Argument_Cowen_2019_ERE|Cowen (2019)]] — 从[[Gordon Tullock|图洛克]][[Bureaucracy|官僚制]]模型分析有效性中心网络兴起的跨界扩散动力，指出抽象实验方法虽满足中央集权监督与跨部门迁移需要，却与一线实践需求存在张力。
 
 ---
 

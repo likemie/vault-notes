@@ -7,7 +7,7 @@ aliases:
 summary: "由彼得·埃文斯提出的发展型国家能力核心概念，指国家官僚机构既具备不受狭隘特殊利益集团俘获的韦伯式精英功绩制自主性（Autonomy），又通过制度化网络与产业界、科学家及社会主体保持密集沟通与信息协同（Embeddedness）的辩证治理构型；在使命导向政策与 21 世纪现代产业战略中，构成了国家专业化执行机构（如芯片项目办公室）在深度掌握产业真实技术动态的同时维护公共价值与护栏约束的关键制度基石。"
 type: concept
 domain: "science-policy"
-related_count: 34
+related_count: 36
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -40,7 +40,9 @@ related_concepts:
   - "[[Operationalization]]"
   - "[[Workforce Development]]"
 related_theories:
+  - "[[Developmental State]]"
   - "[[Evolutionary Economics]]"
+  - "[[Public Choice Theory]]"
   - "[[Three Generations of Mission-Oriented Policy]]"
 related_persons:
   - "[[Rainer Kattel]]"
@@ -61,13 +63,13 @@ related_methods:
 confidence: high
 status: active
 created: 2026-10-03
-updated: 2026-11-14
+updated: 2026-12-08
 ---
 
 ---
 
 > [!def] Embedded Autonomy
-> **嵌入式自主性（Embedded Autonomy）** 是由社会学家彼得·埃文斯（Peter Evans, 1995）提出的发展型国家能力与政治经济学核心概念；它指一种高度有效的国家治理结构形态：一方面，国家科层体系依托严格的功绩制招募、专业技术专长与[[The Sublime|崇高]]公共使命感，具备超脱于狭隘特殊利益集团寻租与政治俘获的**科层自主性（Bureaucratic Autonomy）**；另一方面，国家是通过制度化的正式与非正式渠道，与产业界领袖、科学家团队及社会行动者保持密集、畅通且高度互信的信息沟通与网络联结（即**社会嵌入性 / Embeddedness**），有别于孤立于社会之外闭门造车。在[[Evolutionary Economics|演化经济学]]与现代产业战略中，嵌入式自主性被公认为解释政府如何精准掌握产业前沿痛点、同跨国巨头展开专业化谈判并坚决捍卫[[Public Value|公共价值]]与护栏约束的核心制度支柱。[[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, pp. 792–793, 796–797)]]; [[Argument_Reynolds_2024_JICT|(Reynolds, 2024, pp. 6–7)]]
+> **嵌入式自主性（Embedded Autonomy）** 是由社会学家彼得·埃文斯（Peter Evans, 1995）提出的[[Developmental State|发展型国家]]能力与政治经济学核心概念；它指一种高度有效的国家治理结构形态：一方面，国家科层体系依托严格的功绩制招募、专业技术专长与[[The Sublime|崇高]]公共使命感，具备超脱于狭隘特殊利益集团寻租与政治俘获的**科层自主性（Bureaucratic Autonomy）**；另一方面，国家是通过制度化的正式与非正式渠道，与产业界领袖、科学家团队及社会行动者保持密集、畅通且高度互信的信息沟通与网络联结（即**社会嵌入性 / Embeddedness**），有别于孤立于社会之外闭门造车。在[[Evolutionary Economics|演化经济学]]与现代产业战略中，嵌入式自主性被公认为解释政府如何精准掌握产业前沿痛点、同跨国巨头展开专业化谈判并坚决捍卫[[Public Value|公共价值]]与护栏约束的核心制度支柱。[[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, pp. 792–793, 796–797)]]; [[Argument_Reynolds_2024_JICT|(Reynolds, 2024, pp. 6–7)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 破解了传统政治学将“[[Country Ownership|国家自主性]]”与“国家–社会互动”对立的二元论，揭示了两者辩证统一的制度化形态。
@@ -179,7 +181,7 @@ updated: 2026-11-14
 > > [!axis] 深度嵌入 vs. 监管俘获（Regulatory Capture）的边界把控
 > > 争论公共官员与产业界保持过于紧密的网络联系是否必然滋生政商合谋与偏袒特定龙头。
 > >
-> > - **公共选择学派** 坚信只要政府介入行业微观谈判，信息不对称必然导致官员被企业捕获，造成纳税人资金的低效配置。
+> > - **[[Public Choice Theory|公共选择学派]]** 坚信只要政府介入行业微观谈判，信息不对称必然导致官员被企业捕获，造成纳税人资金的低效配置。
 > > - **嵌入自主性学派** 指出单纯的距离隔离只会导致政策盲目；通过严格的功绩制职业规范、公开透明的申请标准与法定护栏条款，能够在深度嵌入的同时有效维系独立自主性。[[Argument_Reynolds_2024_JICT|(Reynolds, 2024, p. 6)]]
 >
 > > [!axis] “政商旋转门”人才吸纳 vs. 传统中立官僚体制冲突

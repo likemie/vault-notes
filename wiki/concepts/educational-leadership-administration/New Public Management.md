@@ -7,9 +7,9 @@ aliases:
 summary: "以企业管理与市场竞争逻辑重塑公共部门的治理范式，强调绩效指标、产出控制、性价比核算、供给竞争与服务外包；经合组织等借“良治”话语将教育治理从目的辩论置换为投入产出效率与比较绩效远处掌舵，在带来微观成本控制的同时导致公共部门去技能化与创新治理的青蛙视角。"
 type: concept
 domain: "educational-leadership-administration"
-related_count: 99
-related_level: 9
-related_stars: "💎💎💎"
+related_count: 106
+related_level: 10
+related_stars: "💎💎💎⭐"
 related_color: "#ddd6fe"
 tags:
   - new-public-management
@@ -59,13 +59,17 @@ related_concepts:
   - "[[Output-Oriented Governance]]"
   - "[[Grand Challenges]]"
   - "[[Academic Achievement]]"
+  - "[[Institutional Hybridity]]"
+  - "[[Class Size]]"
+  - "[[Performance Pay]]"
+  - "[[Mimesis]]"
   - "[[Document]]"
   - "[[School Choice]]"
-  - "[[Performance Pay]]"
   - "[[Education Export]]"
   - "[[Critical Pedagogy]]"
   - "[[Policy Borrowing]]"
   - "[[Normal School]]"
+  - "[[Operationalization]]"
   - "[[De-coupled Bureaucracy]]"
   - "[[Internationalization of Higher Education]]"
   - "[[Problematisation]]"
@@ -74,6 +78,7 @@ related_concepts:
 related_theories:
   - "[[Educational Governance Framework]]"
   - "[[Human Capital Theory]]"
+  - "[[Public Choice Theory]]"
   - "[[Governing at a Distance]]"
   - "[[Historical Institutionalism]]"
   - "[[Policy Instrumentation Theory]]"
@@ -81,6 +86,7 @@ related_theories:
   - "[[Didactic Triangle]]"
 related_methods:
   - "[[Cost-Benefit Analysis]]"
+  - "[[External Auditor]]"
   - "[[Randomised Controlled Trials]]"
   - "[[Systematic Review]]"
   - "[[Analytic Framework]]"
@@ -96,6 +102,7 @@ related_persons:
 related_facts:
   - "[[Early Steps]]"
   - "[[OECD]]"
+  - "[[McKinsey & Company]]"
   - "[[Ofsted]]"
   - "[[Research Excellence Framework]]"
   - "[[Carter Review of Initial Teacher Training]]"
@@ -126,7 +133,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-02
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
@@ -185,7 +192,7 @@ updated: 2026-12-07
 > - **准市场竞争与供给多元化** 推动学校、大学与研究机构为生源与科研经费展开竞争，引入多元民营与社会供给主体。[[Argument_Rizvi_2022_Springer|(Rizvi, 2022, pp. 96–97)]]
 > - **管理主义问责替代专业自主** 要求机构领导者对运行效率承担直接责任，使专业人员身份演变为国家改革政令的执行交付者。[[Argument_Eacott_2011_JEAH|(Eacott, 2011, p. 52)]]
 > - **[[Public-Private Partnership|公私合作伙伴关系]]与广泛外包** 促进公共机构与私营资本、商业中介及外部咨询公司的深度整合，形成庞大的服务外包生态。[[Argument_Amos_2022_Springer|(Amos, 2022, p. 56)]]
-> - **跨国管理咨询巨头的知识商品化与全球扩散中介** 以麦肯锡（McKinsey）、普华永道（PwC）与埃森哲（Accenture）为代表的英美跨国管理咨询公司，通过全球分支网络将新公共管理的绩效审计、外包评估与私有化重构打包为标准化国际商品，在跨国治理、教育改革与公共部门中广泛推销，充当了新公共管理理念向全球渗透的关键商业推动者。[[Argument_Stone_2020_PolSoc|(Stone et al., 2020, p. 8; citing Morgan et al., 2019)]]
+> - **跨国管理咨询巨头的知识商品化与全球扩散中介** 以[[McKinsey & Company|麦肯锡]]（McKinsey）、普华永道（PwC）与埃森哲（Accenture）为代表的英美跨国管理咨询公司，通过全球分支网络将新公共管理的绩效审计、外包评估与私有化重构打包为标准化国际商品，在跨国治理、教育改革与公共部门中广泛推销，充当了新公共管理理念向全球渗透的关键商业推动者。[[Argument_Stone_2020_PolSoc|(Stone et al., 2020, p. 8; citing Morgan et al., 2019)]]
 > - **组织[[Cognitive Deskilling|去技能化]]与“青蛙视角”** 长期将核心战略与评估职能[[Externalization|外部化]]，剥离了公共部门内生解决问题的实践机会，导致公共管理者陷入只看眼前微观指标的认知局限。[[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, pp. 791–792)]]
 
 > [!logic-map]- 要素关系
@@ -221,7 +228,7 @@ updated: 2026-12-07
 > **绩效拨款的制度化马太效应** 大学[[Research Excellence Framework|研究卓越框架]]（REF）等绩效评估机制与经费拨款紧密挂钩，指标体系系统性偏向已有优势的顶尖精英机构，导致高等教育体系内部的资源配置极化与制度化分层。[[Argument_Schulze-Cleven_2017_HE|(Schulze-Cleven et al., 2017, pp. 801–802)]]
 
 > [!claim] [[Argument_Amos_2022_Springer|Amos (2022)]]
-> **[[Knowledge-Based Economization|知识经济化]]与[[Public-Private Partnership|公私伙伴关系]]** [[Human Capital Theory|人力资本理论]]与公共选择学派将知识定义为纯粹的经济生产要素，确立了[[Knowledge-Based Economization|知识经济化]]假设，并通过公私合作伙伴关系（PPP）将商业智库与私营资本深嵌于教育服务体系中。[[Argument_Amos_2022_Springer|(Amos, 2022, p. 56)]]
+> **[[Knowledge-Based Economization|知识经济化]]与[[Public-Private Partnership|公私伙伴关系]]** [[Human Capital Theory|人力资本理论]]与[[Public Choice Theory|公共选择学派]]将知识定义为纯粹的经济生产要素，确立了[[Knowledge-Based Economization|知识经济化]]假设，并通过公私合作伙伴关系（PPP）将商业智库与私营资本深嵌于教育服务体系中。[[Argument_Amos_2022_Springer|(Amos, 2022, p. 56)]]
 
 ---
 
@@ -281,9 +288,9 @@ updated: 2026-12-07
 > - **1989–1999 — 新西兰[[Tomorrow's Schools Reforms|明日学校改革]]实践与结构主义问责受挫** 新西兰推行《明日学校》（[[Tomorrow's Schools Reforms|Tomorrow's Schools]]）改革，以激进的市场化分权、家长校董会与中央督察教育审查办公室（[[Education Review Office]], ERO）问责为支柱；十年后的国家审查（Wylie, 1999）证实，激进的治理重构并未带来学生[[Academic Achievement|学业成就]]与教育公平的实质改善，促使政策重心在 2000 年代转向微观课堂教学质量。[[Argument_Sarbiewska_2019_KiW|(Sarbiewska, 2019, pp. 115–117)]]
 > - **1995 — [[OECD|经合组织]]《转型中的治理》确立“良治”与比较绩效远处掌舵** 经合组织发布《转型中的治理：经合组织国家的公共管理改革》（OECD, 1995），正式将新公共管理机制包装为普遍适用的“良治”框架，确立以跨国比较绩效测量替代传统投入管控的远处掌舵模式。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, pp. 447–448)]]
 > - **2000s–2010s — 审计文化与[[Governing by Numbers\|数字治理]]高潮** 大规模测验（如 [[PISA]]）与大学[[Research Excellence Framework\|研究卓越框架]]（REF）确立，绩效评估与经费拨款紧密挂钩，形成制度化马太效应。[[Argument_Schulze-Cleven_2017_HE\|(Schulze-Cleven et al., 2017, pp. 801–802)]]
-> - **2014 — 德国教育治理中的新公共管理规制与功能失调的制度混杂体** [[Argument_Munch_2014_TCR|Münch (2014)]] 剖析德国在 PISA 规制下引入以量化绩效、外部审计和委托代理为特征的新公共管理模式，如何以技术官僚外部监控取代传统科层法治与教师专业伦理，并在与三轨分流旧结构碰撞中催生功能失调的制度混杂体。
+> - **2014 — 德国教育治理中的新公共管理规制与功能失调的[[Institutional Hybridity|制度混杂]]体** [[Argument_Munch_2014_TCR|Münch (2014)]] 剖析德国在 PISA 规制下引入以量化绩效、[[External Auditor|外部审计]]和委托代理为特征的新公共管理模式，如何以技术官僚外部监控取代传统科层法治与教师专业伦理，并在与三轨分流旧结构碰撞中催生功能失调的制度混杂体。
 > - **2010s 至今 — 证据异化与后 NPM 反思** 治理修辞演化为以科学证据与[[Randomised Controlled Trials\|随机对照试验]]（RCT）为包装的[[Rationalized Myth\|合理化神话]]；同时，创新政策与公共管理学界深刻反思 NPM 导致的组织[[Cognitive Deskilling|去技能化]]与“青蛙视角”，提出重塑[[Public Dynamic Capabilities|公共部门动态能力]]与[[Lead-and-Learn Paradigm|引领与学习范式]]以替代被动的 NPM 治理模式。[[Argument_Helgetun_2022_JEdPolicy|(Helgetun & Menter, 2022, pp. 90–93)]]; [[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, pp. 791–798)]]
-> - **2015 — [[PISA]] 作为新公共管理治理工具与挪威教师罢工** [[Argument_Sjøberg_2015_EJMSTE|Sjøberg (2015)]] 剖析经合组织借由 [[PISA]] 将成本效益核算与市场术语引入挪威等国公共教育体系，揭示 2008 年经合组织经济调查以每美元产出分数界定好学校并建议扩大班额与实施绩效工资，而模仿 PISA 分类的高利害国家测试与外部工时管控最终触发 2014 年秋挪威教师罢工。
+> - **2015 — [[PISA]] 作为新公共管理治理工具与挪威教师罢工** [[Argument_Sjøberg_2015_EJMSTE|Sjøberg (2015)]] 剖析经合组织借由 [[PISA]] 将成本效益核算与市场术语引入挪威等国公共教育体系，揭示 2008 年经合组织经济调查以每美元产出分数界定好学校并建议扩大[[Class Size|班额]]与实施[[Performance Pay|绩效工资]]，而[[Mimesis|模仿]] PISA 分类的高利害国家测试与外部工时管控最终触发 2014 年秋挪威教师罢工。
 > - **2019 — 政体行政传统中介与 NPM 市场化国家治理轨迹解构** [[Argument_Verger_2019_Discourse|Verger et al. (2019)]] 基于 158 篇[[Document|文献]]的[[Systematic Review|系统综述]]，揭示了英美智等典型 NPM 市场化国家如何将数据密集型统考与[[School Choice|择校]]竞争、[[Performance Pay|绩效工资]]及刚性接管持续叠加，并通过外包测评服务催生商业利益同盟锁定治理体制。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, pp. 252–255, 259–260)]]
 > - **2025 — [[Education Export|教育出口]]政策中的可规模化产品封装** [[Argument_Kuortti_2025_JEdPolicy|Kuortti (2025)]] 揭示新公共管理逻辑在芬兰教育出口政策中的深化，通过将复杂教育实践解构并封装为模块化、可规模化的商业产品，消解了教育在社会福利网络中的情境嵌入性。[[Argument_Kuortti_2025_JEdPolicy|(Kuortti, 2025, p. 7)]]
 
@@ -353,7 +360,7 @@ updated: 2026-12-07
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
 > | [[Neoliberalism]] | 概念 | 新公共管理赖以形成的宏观政治经济学意识形态与政策范式。 |
-> | [[Governing by Numbers]] | 概念 | 新公共管理实施远程监控与绩效问责的核心技术与操作化机制。 |
+> | [[Governing by Numbers]] | 概念 | 新公共管理实施远程监控与绩效问责的核心技术与[[Operationalization\|操作化]]机制。 |
 > | [[Performance Indicators]] | 概念 | 新公共管理开展产出控制与性价比核算的基础量化工具。 |
 > | [[Steering at a Distance]] | 概念 | 超国家组织与国家借助量化绩效指标实现的新公共管理远处掌舵模式。 |
 > | [[Cognitive Deskilling]] | 概念 | 长期依赖外部管理咨询外包导致公共部门内部研判能力剥离与组织去技能化。 |

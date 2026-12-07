@@ -9,9 +9,9 @@ title: "Argument_Cowen_2019_ERE"
 argument_key: "Argument_Cowen_2019_ERE"
 argument_display_title: "For whom does 'what works' work? The political economy of evidence-based education"
 argument_kind: "journal-article"
-argument_related_count: 69
-argument_related_level: 6
-argument_related_stars: "💎💎"
+argument_related_count: 72
+argument_related_level: 7
+argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
 journal: Educational Research and Evaluation
 source_language: en
@@ -46,13 +46,13 @@ related_concepts:
   - "[[Evidence-Based Medicine]]"
   - "[[Variable]]"
   - "[[Internal Validity]]"
-  - "[[Intentionality]]"
   - "[[Null Hypothesis]]"
   - "[[Publication Bias]]"
   - "[[Study Population and Sample]]"
   - "[[Student Attitude]]"
   - "[[Academic Achievement]]"
   - "[[Scientific Method]]"
+  - "[[Principal-Agent Problem]]"
   - "[[Document]]"
   - "[[Clinical Trial]]"
   - "[[Strategic Compliance]]"
@@ -65,6 +65,7 @@ related_concepts:
   - "[[Effective Teaching]]"
   - "[[Mimesis]]"
 related_theories:
+  - "[[Public Choice Theory]]"
   - "[[Tullock's Bureaucracy Theory]]"
   - "[[Cartwright's Three-Stage Knowledge Framework]]"
 related_methods:
@@ -86,13 +87,14 @@ related_methods:
   - "[[Difference-in-Differences]]"
   - "[[Case Study]]"
   - "[[Process Tracing]]"
-  - "[[Accounts]]"
 related_instruments: []
 related_persons:
   - "[[Nancy Cartwright]]"
   - "[[Gert Biesta]]"
   - "[[John Hattie]]"
   - "[[Robert Marzano]]"
+  - "[[Gordon Tullock]]"
+  - "[[Daisy Christodoulou]]"
 related_facts:
   - "[[Education Endowment Foundation]]"
   - "[[What Works Network]]"
@@ -102,6 +104,7 @@ related_facts:
   - "[[What Works Clearinghouse]]"
   - "[[Grammar School]]"
   - "[[Department for Education]]"
+  - "[[Behavioural Insights Team]]"
 related_arguments:
   - "[[Argument_Slavin_2002_ER]]"
   - "[[Argument_Eacott_2017_SLM]]"
@@ -117,7 +120,7 @@ publisher: ""
 issuing_organization: ""
 status: active
 created: "2026-05-01"
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
@@ -131,7 +134,7 @@ updated: 2026-12-07
 > [!concept-lens] 阅读透镜
 > - **对象** 以英国[[Education Endowment Foundation|教育捐赠基金会]]（Education Endowment Foundation, EEF）、[[What Works Network|有效性中心网络]]（What Works Network）、教学与学习工具箱（[[EEF Teaching and Learning Toolkit]]）、[[Pupil Premium|学生津贴]]（Pupil Premium）以及美国《[[No Child Left Behind Act 2001|不让一个孩子掉队法案]]》（No Child Left Behind Act, NCLB）与[[What Works Clearinghouse|有效干预清算中心]]（What Works [[Educational Evidence Clearinghouses|Clearinghouse]]）为代表的英美 EBE 制度配置。
 > - **张力** 中央集权官僚体制下决策者对程序透明、便于问责与免于实质审查的管理需求，与一线教师对因果机制解释、情境条件与外部资源支持的实践知识需求之间的错位。
-> - **贡献** 将公共选择学派的[[Tullock's Bureaucracy Theory|图洛克官僚制理论]]与科学哲学的因果推论批判整合为政治经济学[[Analytic Framework|分析框架]]，既解释 EBE 的制度韧性，也提出松绑行政问责、回归理论建构与方法多元论的改革路径。
+> - **贡献** 将[[Public Choice Theory|公共选择学派]]的[[Tullock's Bureaucracy Theory|图洛克官僚制理论]]与科学哲学的因果推论批判整合为政治经济学[[Analytic Framework|分析框架]]，既解释 EBE 的制度韧性，也提出松绑行政问责、回归理论建构与方法多元论的改革路径。
 
 ---
 
@@ -189,7 +192,7 @@ updated: 2026-12-07
 > - **情境依赖与机制缺失** 由此得到的仅是特定时间、特定地点、特定研究人群中某项干预的局部无偏估计（Deaton & Cartwright, 2018; Joyce & Cartwright, 2018; Cartwright, 2007）。研究者依然不知道该因果效应在环境改变后是否能够存活（Cartwright, 2013）。要做出跨情境判断，必须具备关于干预如何起作用的更广泛理论说明，而这无法仅靠实验测试建立（Cartwright & Munro, 2010）。
 
 > [!exegesis]- 统计与设计层面的额外前提
-> 即使只论[[Internal Validity|内部效度]]，无偏估计也预设了实验未引入混杂变量。在社会政策干预中极难实现三盲、安慰剂对照与[[Intentionality|意向性]]治疗分析，混杂因素几乎不可避免；而判定哪些因素可以安全忽略本身就依赖理论假设。此外，无偏估计依然可能不准确，尤其在小样本下：按照常规[[Statistical Significance|统计显著性]]检验标准，每 20 个无偏估计中预期就有 1 个会错误拒绝[[Null Hypothesis|零假设]]；若叠加[[Publication Bias|发表偏倚]]，即便单个研究均属无偏，虚假显著结果仍会在学术发表中存留。
+> 即使只论[[Internal Validity|内部效度]]，无偏估计也预设了实验未引入混杂变量。在社会政策干预中极难实现三盲、安慰剂对照与意向性治疗分析，混杂因素几乎不可避免；而判定哪些因素可以安全忽略本身就依赖理论假设。此外，无偏估计依然可能不准确，尤其在小样本下：按照常规[[Statistical Significance|统计显著性]]检验标准，每 20 个无偏估计中预期就有 1 个会错误拒绝[[Null Hypothesis|零假设]]；若叠加[[Publication Bias|发表偏倚]]，即便单个研究均属无偏，虚假显著结果仍会在学术发表中存留。
 
 > [!sub-claim] 2. 汇总多个试验依然逃不出[[Convenience Sampling|便利抽样]]和归纳谬误
 
@@ -208,7 +211,7 @@ updated: 2026-12-07
 ---
 
 > [!claim|step] 论证步骤二　实验标准帮高层省去了审查专家与基层的麻烦
-> 既然实验范式的认识论局限如此明显，这一范式为何仍在英美教育政策中占据核心位置？将公共选择学派的图洛克官僚制模型应用于教育行政，可以揭示 EBE 满足了中央集权官僚体制下主权者的委托与监督需求。
+> 既然实验范式的认识论局限如此明显，这一范式为何仍在英美教育政策中占据核心位置？将[[Public Choice Theory|公共选择学派]]的[[Gordon Tullock|图洛克]]官僚制模型应用于教育行政，可以揭示 EBE 满足了中央集权官僚体制下主权者的委托与监督需求。
 
 > [!sub-claim] 1. 政府多花钱后，必然要求学校用科学证据交账
 
@@ -220,7 +223,7 @@ updated: 2026-12-07
 
 > [!warrant]- 从纯粹认知协调困境看官僚金字塔的控制难题
 > - **搁置自利假设的认知分析取向** 区别于威廉·尼斯坎南（William Niskanen）的预算最大化模型（Niskanen, 1968, 1994）以及帕特里克·邓利维（Patrick Dunleavy）假设公务员受职业晋升与自利驱动的理论（Dunleavy, 1991），此处搁置利益背离或机会主义假设，聚焦于当认知能力与沟通能力均有限的个体真诚合作追求公共善时，如何跨时空协调行动以实现集体有益结果（Buchanan, 1999; Ostrom, 1993; Meadowcroft, 2005; Pennington, 2011）。
-> - **官僚金字塔与主权者的委托难题** 图洛克（Tullock, 2005, p. 149）将官僚制描述为主权者与多层级下属构成的标准金字塔：底层信息逐级向上汇总分析，顶层制定基本政策后再逐级向下分解执行。虽然社会科学家并不把这一理想模型当成写实描述，但它构成了公民对政府问责的规范想象——在英国体现为集体部长责任制，英格兰与威尔士教育事务的实际主权者对应首相、内阁及教育大臣与学校事务大臣（Flinders, 2000; Palmer, 1995）；在美国则对应总统与作为首任下属的教育部长。由于信息在上下传递中必然因解读误差与时间精力限制下的刻意删略而丢失，主权者无法获取全景信息并下达完备指令，从而面临普遍的委托—代理难题（McCaughey & Bruning, 2010; Bergman & Lane, 1990; Eisenhardt, 1989）。
+> - **官僚金字塔与主权者的委托难题** [[Gordon Tullock|戈登·图洛克]]（Gordon Tullock, 2005, p. 149）将官僚制描述为主权者与多层级下属构成的标准金字塔：底层信息逐级向上汇总分析，顶层制定基本政策后再逐级向下分解执行。虽然社会科学家并不把这一理想模型当成写实描述，但它构成了公民对政府问责的规范想象——在英国体现为集体部长责任制，英格兰与威尔士教育事务的实际主权者对应首相、内阁及教育大臣与学校事务大臣（Flinders, 2000; Palmer, 1995）；在美国则对应总统与作为首任下属的教育部长。由于信息在上下传递中必然因解读误差与时间精力限制下的刻意删略而丢失，主权者无法获取全景信息并下达完备指令，从而面临普遍的[[Principal-Agent Problem|委托—代理难题]]（McCaughey & Bruning, 2010; Bergman & Lane, 1990; Eisenhardt, 1989）。
 > - **四种常规控制机制的内在权衡** 图洛克指出，个人魅力型领导的感召力受限于人际距离，这正是建立科层制的缘由；通过正式规章分割任务与限制授权虽能约束越权，却使下属在面对意外情境时动弹不得（Meadowcroft, 2003）；随机巡查可作为持续监督的替代，但实践中常让位于更易被巡查者与下属掌控的提前通知检查；而按结果判断（judgement by results, Tullock, 2005, p. 205）看似在结果问责下赋予更多自主权，却极易诱发下属围绕可测量指标博弈系统（Campbell, 1979; Goodhart, 1981），损害实质目标。
 
 > [!sub-claim] 3. 专家意见难辨真伪，事前协议让决策者以为结果可信
@@ -246,7 +249,7 @@ updated: 2026-12-07
 
 > [!case] 案例：为什么是此时——英格兰 EBE 兴起的三重历史动因（尝试性假说）
 > - **中央集权改革与问责压力剧增** 规模庞大的国有化、中央集权公共部门催生了对精细抽象委托工具的需求（如阿奇·科克伦在英国国民保健署面临投入产出不匹配时倡议随机化证据，Cochrane, 1972）。英格兰与威尔士近年将权力从地方教育当局上收到教育部（[[Department for Education]], DfE）及直接向 DfE 汇报的学院信托（Academy Trusts）（Lawn, 2013; Whitty, 2008），加之新经济增长理论将高效公平的教育置于经济与社会改革核心（Crafts, 1996），大幅加重了大臣的管理与问责负担。
-> - **新政府求新与紧缩时期的行为经济学** 新政府倾向通过否定前任失败政策来确立合法性，从而产生引入创新改革的强烈冲动。首相戴维·卡梅伦（David Cameron）在财政紧缩时期被行为经济学无需追加经费即可改善公共结果的承诺所吸引，在唐宁街设立行为洞察团队（Halpern, 2015）。
+> - **新政府求新与紧缩时期的行为经济学** 新政府倾向通过否定前任失败政策来确立合法性，从而产生引入创新改革的强烈冲动。首相戴维·卡梅伦（David Cameron）在财政紧缩时期被行为经济学无需追加经费即可改善公共结果的承诺所吸引，在唐宁街设立[[Behavioural Insights Team|行为洞察团队]]（Behavioural Insights Team, BIT；Halpern, 2015）。
 > - **抽象方法的跨界快速迁移** 源自心理学的实验 EBP 相对简明且抽象，使从业者无需深厚的领域专属知识，就能在个人健康、金融与教育等公共部门之间迅速跨界迁移，最终促成了有效性中心网络的诞生与扩张。
 
 ---
@@ -277,7 +280,7 @@ updated: 2026-12-07
 
 > [!case] 案例：英格兰促进学习的评价（AfL）为何事与愿违
 > - **高实施率与零成效的反差** 英国政府曾大力推广促进学习的评价（[[Formative Assessment|Assessment for Learning]], AfL）反馈策略，该计划拥有包括实验证据在内的广泛学术支撑，并获得政策制定者与教师的普遍支持。实施层面相当成功，英格兰教师如今提供的反馈量远超以往及其他国家，但理论预期的学生学业提升却并未出现。
-> - **克里斯托杜卢（Christodoulou, 2016）的理论诊断** 黛西·克里斯托杜卢结合多元证据指出，失败根源在于混淆形成性评价与总结性评价、绩效管理体制导致优先级扭曲，以及对反馈在学习中如何起作用缺乏根本认知——反馈只有在复杂技能被拆解为更简单、可管理的子任务并通过练习内化为学生技能库的一部分时才能奏效。基于这一诊断，她提出了切实可行的证据知情反馈步骤；格雷格·阿什曼（Greg Ashman）的研究（Ashman, 2018）则将此类理论化进路拓展至多个英语国家的[[Classroom Management|课堂管理]]、显性教学、备课、新技术与自然拼读等议题。
+> - **克里斯托杜卢（Christodoulou, 2016）的理论诊断** [[Daisy Christodoulou|黛西·克里斯托杜卢]]（Daisy Christodoulou）结合多元证据指出，失败根源在于混淆形成性评价与总结性评价、绩效管理体制导致优先级扭曲，以及对反馈在学习中如何起作用缺乏根本认知——反馈只有在复杂技能被拆解为更简单、可管理的子任务并通过练习内化为学生技能库的一部分时才能奏效。基于这一诊断，她提出了切实可行的证据知情反馈步骤；格雷格·阿什曼（Greg Ashman）的研究（Ashman, 2018）则将此类理论化进路拓展至多个英语国家的[[Classroom Management|课堂管理]]、显性教学、备课、新技术与自然拼读等议题。
 
 ---
 
@@ -333,7 +336,7 @@ updated: 2026-12-07
 > [!citation-card] 切断 EBE 与行政问责捆绑的改革方向
 > 如果能切断或至少放松循证教育与行政问责之间的捆绑，同时不再一味依赖实验证据，循证教育就会变得有用得多。这样一来，它就能摆脱眼下纯量化呈现带来的虚假精确感，转而帮助人们看清[[Effective Teaching|有效教学]]背后的基本原则。
 >
-> *On my [[Accounts|account]], EBE could become substantially more useful if this link with administrative accountability was severed, or at least loosened, along with the reliance on experimental evidence. This would have several advantages. EBE would be less associated with the spurious precision that comes with its current quantitative form of presentation. Instead, EBE could be used to pin down the broader principles of what constitutes effective practice.*
+> *On my account, EBE could become substantially more useful if this link with administrative accountability was severed, or at least loosened, along with the reliance on experimental evidence. This would have several advantages. EBE would be less associated with the spurious precision that comes with its current quantitative form of presentation. Instead, EBE could be used to pin down the broader principles of what constitutes effective practice.*
 
 ---
 

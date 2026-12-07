@@ -9,7 +9,7 @@ subtype: event
 region: denmark
 fact_region: "denmark"
 fact_kind: "event"
-fact_related_count: 25
+fact_related_count: 26
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#fef3c7"
@@ -42,6 +42,7 @@ related_persons:
   - "[[Steen Nepper Larsen]]"
   - "[[Thomas Aastrup Rømer]]"
   - "[[Klaus Nielsen]]"
+  - "[[Lars Qvortrup]]"
   - "[[Theodor Adorno]]"
 related_facts:
   - "[[PISA]]"
@@ -52,7 +53,7 @@ related_arguments:
 confidence: medium
 status: active
 created: '2026-05-03'
-updated: 2026-12-01
+updated: 2026-12-08
 ---
 
 > [!claim] 核心定性
@@ -60,7 +61,7 @@ updated: 2026-12-01
 
 > [!event-context] 事件背景
 > - **时间跨度 / 空间地理** 2017 年于丹麦哥本哈根出版；背景深植于 2000 年代初丹麦加入[[PISA|国际学生评估项目]]（Programme for International Student Assessment, PISA）后的教育治理震荡。[[Argument_Nielsen_2021_IRTP|(Nielsen & Klitmøller, 2021b, pp. 80, 82)]]
-> - **核心当事主体** 编者 Bjerre 等人；撰稿学者包括拉森（[[Steen Nepper Larsen]]）、勒默尔（[[Thomas Aastrup Rømer]]）与[[Klaus Nielsen|克劳斯·尼尔森]]（[[Klaus Nielsen]]）等批判学者；辩护与引介方包括奎沃特鲁普（Ane Qvortrup）等。[[Argument_Qvortrup_2019_NordSTEP|(Qvortrup, 2019, p. 7)]]
+> - **核心当事主体** 编者 Bjerre 等人；撰稿学者包括拉森（[[Steen Nepper Larsen]]）、勒默尔（[[Thomas Aastrup Rømer]]）与[[Klaus Nielsen|克劳斯·尼尔森]]（[[Klaus Nielsen]]）等批判学者；辩护与引介方包括[[Lars Qvortrup|拉尔斯·克沃特鲁普]]（Lars Qvortrup）等。[[Argument_Qvortrup_2019_NordSTEP|(Qvortrup, 2019, p. 7)]]
 > - **深层制度与社会背景** 2003 年丹麦前首相拉斯穆森宣布圆桌教育学终结，极力推行结果问责；2014 年丹麦通过划时代的小学改革法案（Folkeskole Reform 2014），直接照搬哈蒂框架并捆绑延长课时与教师劳动权益削减，引发教师工会与公众的强烈抗议。[[Argument_Nielsen_2021_IRTP|(Nielsen & Klitmøller, 2021b, pp. 80, 86)]]
 > - **直接导火索 / 触发事件** 丹麦教育部与市政当局频繁以哈蒂的千万样本全球[[Meta-analysis|元分析]]证据作为无可置疑的科学盾牌，强行推行自上而下的量化目标分解与反馈监控。[[Argument_Nielsen_2021_IRTP|(Nielsen & Klitmøller, 2021b, p. 86)]]
 

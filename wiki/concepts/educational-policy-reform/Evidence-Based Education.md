@@ -9,7 +9,7 @@ aliases:
 summary: "主张教育实践与政策决策应建立在严格的因果识别研究证据之上的政策与实践运动，核心争议在于实验因果识别、知识可迁移性、专业判断与地方语境之间如何平衡"
 type: concept
 domain: "educational-policy-reform"
-related_count: 184
+related_count: 185
 related_level: 18
 related_stars: "💎💎💎💎💎💎"
 related_color: "#ddd6fe"
@@ -140,6 +140,7 @@ related_persons:
   - "[[David Hargreaves]]"
   - "[[Bronwyn Davies]]"
   - "[[Christof Wecker]]"
+  - "[[Gordon Tullock]]"
   - "[[David Berliner]]"
 related_facts:
   - "[[Dimensions]]"
@@ -413,7 +414,7 @@ updated: 2026-12-08
 > - **2016年 — [[Mechanism Experiments|机制实验]]探索与二阶元分析数学等价性推导** 佩特森（[[Argument_Peterson_2016_IJRME|Peterson, 2016]]）提出机制实验与持续改进网络构想；[[Christof Wecker|韦克尔]]等（[[Argument_Wecker_2016_ZfE|Wecker et al., 2016]]）严格推导二阶[[Fixed-Effect Model|固定效应]]等价性定理与[[Document|文献]]重叠破产，倡议建立中央标准化公共证据库并转向一级直接综合。
 > - **2017年 — [[Evidence-Informed Practice|证据知情实践]]（EIP）[[Knowledge Mobilisation|知识动员]]框架成熟** 纳尔逊与坎贝尔（[[Argument_Nelson_2017_EducRes|Nelson & Campbell, 2017]]）提出肥沃土壤隐喻与知识动员四策略，推动从外在证据驱动向内在[[Professional Judgment|专业判断]]调适演进。
 > - **2018年 — 统计窄化与教师专业自主剥夺批判** 里格利（[[Argument_Wrigley_2018_BERJ|Wrigley, 2018]]）揭示 EBE 在行政收编中的去情境化统计窄化，批判其压制教育价值讨论并消解[[Teacher Professional Agency|教师专业能动性]]。
-> - **2019年 — 认识论大论战与德语区[[Transfer Science|转移科学]]反思** ERE 特刊集中论战，威廉（[[Argument_Wiliam_2019_ERE|Wiliam, 2019]]）论证教育知识的局部性与临时性；考恩（[[Argument_Cowen_2019_ERE|Cowen, 2019]]）从公共选择与图洛克[[Bureaucracy|官僚制]]视角指出，EBE 的制度韧性源于其为主权者提供了表面透明、便于问责的形式化过滤工具；德语区学者（[[Argument_Manitius_vanHolt_2019_BzS|Manitius & van Holt, 2019]]）反思清算中心因果作用假设的贫困，主张构建教育科学作为转移科学（Transferwissenschaft）。
+> - **2019年 — 认识论大论战与德语区[[Transfer Science|转移科学]]反思** ERE 特刊集中论战，威廉（[[Argument_Wiliam_2019_ERE|Wiliam, 2019]]）论证教育知识的局部性与临时性；考恩（[[Argument_Cowen_2019_ERE|Cowen, 2019]]）从公共选择与[[Gordon Tullock|图洛克]][[Bureaucracy|官僚制]]视角指出，EBE 的制度韧性源于其为主权者提供了表面透明、便于问责的形式化过滤工具；德语区学者（[[Argument_Manitius_vanHolt_2019_BzS|Manitius & van Holt, 2019]]）反思清算中心因果作用假设的贫困，主张构建教育科学作为转移科学（Transferwissenschaft）。
 > - **2021年 — EEF 十年中介生态复盘与中美英跨国比较** EEF 确立实践指南、[[Research Schools Network|研究学校网络]]（RSN）与[[Realist Evaluation|现实主义试验]]的现代中介生态；斯拉文等发表中美英首个跨国循证教育改革比较。
 > - **2022年 — 官方证据话语与商业智库政治规训考掘** 贝恩布里奇等（[[Argument_Bainbridge_2022_ROE|Bainbridge et al., 2022]]）揭示商业智库与官方核准清单对大学批判性研究的系统性边缘化机制。
 > - **2025年 — 宏观循证知识库[[Preregistration|预注册]][[Metascience|元科学]]全量审计** 卡尔门达尔等（[[Argument_Kalmendal_2025_PsyArXiv|Kalmendal et al., 2025]]）对《可见的学习》底层证据库开展全量复核，揭示纯净可重复率仅 0.66% 且混杂大量虚构文献，引发对海量证实伪科学幻象的震荡反思。

@@ -7,7 +7,7 @@ aliases:
 summary: "新古典福利经济学核心概念，指由于公共品、外部性、信息不对称与不完全竞争导致自由市场价格机制无法实现帕累托最优资源配置；在科技政策中构成了传统研发资助与产业政策（集聚外部性、干中学效应）的基准依据，但在演化经济学与当代地缘政治产业政策实践中，该框架因无法指引演化方向并被国家安全与供应链保险动机所超越，成为理论反思与扩展的核心对象。"
 type: concept
 domain: "science-policy"
-related_count: 55
+related_count: 58
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -24,11 +24,13 @@ related_concepts:
   - "[[Agglomeration Externalities]]"
   - "[[Directionality of Innovation]]"
   - "[[Modern Industrial Policy]]"
+  - "[[De-risking]]"
   - "[[Champ]]"
   - "[[Paradigm]]"
   - "[[Technological Catch-up]]"
   - "[[Transformative System Failures]]"
   - "[[Reflexivity]]"
+  - "[[Horizontal Coordination]]"
   - "[[Market Shaping and Creating]]"
   - "[[Geopolitics]]"
   - "[[Tilting the Playing Field]]"
@@ -45,6 +47,7 @@ related_concepts:
 related_theories:
   - "[[Evolutionary Economics]]"
   - "[[Systems of Innovation]]"
+  - "[[Public Choice Theory]]"
   - "[[Technological Trajectories]]"
   - "[[Path Dependence]]"
 related_persons:
@@ -83,7 +86,7 @@ related_methods:
 confidence: high
 status: active
 created: 2026-10-03
-updated: 2026-11-11
+updated: 2026-12-08
 ---
 
 ---
@@ -92,7 +95,7 @@ updated: 2026-11-11
 > **市场失灵（Market Failure / 市场失灵理论）** 是新古典福利经济学（Neoclassical Welfare Economics）的核心基石概念，指在自由放任的市场环境中，由于价格机制无法满足完全竞争与完备市场的理想假设，导致资源配置无法自发达到[[Vilfredo Pareto|帕累托]]最优（Pareto Optimality）状态的经济现象（Bator, 1958; Arrow, 1962）。在传统科技与产业政策中，市场失灵理论构成了国家干预的唯一合法性基准——包括因知识外溢导致的基础研发供给不足、因生产规模经济引发的[[Learning by Doing|干中学]]（[[Learning by Doing]]）壁垒，以及由于地理集聚带来的[[Agglomeration Externalities|集聚外部性]]（Agglomeration Externalities）错配。然而，在[[Evolutionary Economics|演化经济学]]中，[[Mariana Mazzucato|玛丽安娜·马祖卡托]]（Mariana Mazzucato）与[[Rainer Kattel|莱纳·卡特尔]]（Rainer Kattel）批评该框架只能被动修补失灵而无法指引创新战略方向（[[Directionality of Innovation|directionality]]）；而在当代前沿高科技博弈中，查德·鲍恩（Chad P. Bown）与王丹（Dan Wang）进一步指出，[[Modern Industrial Policy|现代产业政策]]的动因已由单纯的效率失灵修补转变为国家安全保障、地缘技术遏制与供应链韧性保险，甚至不惜以牺牲集聚外部性与经济效率为代价。[[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, pp. 788–790)]]; [[Argument_Bown_2024_JEconPersp|(Bown & Wang, 2024, pp. 81–83, 102)]]
 
 > [!concept-lens] 概念透镜
-> - **含义** 确立了新古典经济学中公共干预的严格边界：国家只能在经证明存在市场缺陷处充当修补者与被动去风险者，目标在于“平整竞争场地”（Leveling the Playing [[Champ|field]]）。
+> - **含义** 确立了新古典经济学中公共干预的严格边界：国家只能在经证明存在市场缺陷处充当修补者与被动[[De-risking|去风险]]者，目标在于“平整竞争场地”（Leveling the Playing [[Champ|field]]）。
 > - **用途** 帮助政策分析者识别公共品供给不足、干中学与集聚外部性、环境负外部性及资本市场短视等微观低效场景，指导设计研发补贴、税收抵免与产业协同平台。
 > - **边界** 市场失灵基于静态均衡假定，无法解释技术[[Paradigm|范式]]转向的方向性塑造，亦无法完全涵盖以国家安全为第一导向的地缘战略干预。
 
@@ -103,7 +106,7 @@ updated: 2026-11-11
 
 > [!boundary]- 概念边界
 > - **不等于 系统失灵（System Failures）** 市场失灵关注价格机制与市场交换层面的微观配置低效；系统失灵关注国家[[Systems of Innovation|创新系统]]内部大学、企业与政府机构之间的网络连接断裂与制度能力缺失。
-> - **不等于 [[Transformative System Failures|转型系统失灵]]（Transformative System Failures）** 转型失灵（Weber & Rohracher, 2012）专指面对重大社会挑战时，公共治理在方向指引（Directionality Failure）、需求表述、政策[[Reflexivity|反思性]]与跨部门协调上的高阶系统性瘫痪。
+> - **不等于 [[Transformative System Failures|转型系统失灵]]（Transformative System Failures）** 转型失灵（Weber & Rohracher, 2012）专指面对重大社会挑战时，公共治理在方向指引（Directionality Failure）、需求表述、政策[[Reflexivity|反思性]]与[[Horizontal Coordination|跨部门协调]]上的高阶系统性瘫痪。
 > - **不等于 政府失灵（Government Failure）** 政府失灵指公共部门在试图纠正市场缺陷时，由于寻租腐败、信息不完全、官僚利益阻碍或政策扭曲而造成比原始市场状态更大的资源浪费与效率损失。
 
 ---
@@ -111,7 +114,7 @@ updated: 2026-11-11
 > [!contrast-table] 市场失灵修补[[Paradigm|范式]]、[[Market Shaping and Creating|市场塑造]]范式与现代安全产业政策范式对比
 > | 比较维度 | 传统市场失灵修补范式（Market Fixing） | [[Market Shaping and Creating\|市场塑造与创造范式（Market Shaping）]] | [[Modern Industrial Policy\|现代地缘安全产业政策（Geopolitical Security）]] |
 > |:---|:---|:---|:---|
-> | **理论来源** | 新古典福利经济学与公共选择理论。 | [[Evolutionary Economics\|演化经济学]]、熊彼特动态能力。 | [[Geopolitics\|地缘政治]]经济学、国际安全与大国博弈理论。 |
+> | **理论来源** | 新古典福利经济学与[[Public Choice Theory\|公共选择理论]]。 | [[Evolutionary Economics\|演化经济学]]、熊彼特动态能力。 | [[Geopolitics\|地缘政治]]经济学、国际安全与大国博弈理论。 |
 > | **国家角色定位** | 市场守夜人、被动兜底者与要素补贴提供方。 | 战略引领者、第一大买家与新兴市场共创者。 | 经济安保卫士、供应链风险买保人、技术流向把关者。 |
 > | **对方向性理解** | 假设市场价格机制能自发实现最优技术演进。 | 强调技术演化具有非中性，必须明确战略方向。 | 强调地缘政治排他性与技术主导权代差。 |
 > | **竞争场地逻辑** | 维持中立规则以“平整竞争场地”。 | 主动向可持续目标[[Tilting the Playing Field\|倾斜竞争场地]]。 | 实行友岸外包，针对战略对手设立技术高墙与护栏。 |

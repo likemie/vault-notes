@@ -16845,6 +16845,18 @@
     ]
   },
   {
+    "title": "Principal-Agent Problem",
+    "type": "concept",
+    "path": "wiki/concepts/political-economy-geopolitics/Principal-Agent Problem.md",
+    "aliases": [
+      "委托代理问题",
+      "委托—代理难题",
+      "委托代理难题",
+      "Principal-Agent Dilemma",
+      "Agency Problem"
+    ]
+  },
+  {
     "title": "Principle of Non-Interference",
     "type": "concept",
     "path": "wiki/concepts/political-economy-geopolitics/Principle of Non-Interference.md",
@@ -27006,6 +27018,16 @@
     "aliases": [
       "权力几何学",
       "power geometry"
+    ]
+  },
+  {
+    "title": "Public Choice Theory",
+    "type": "theory",
+    "path": "wiki/theories/political-economy-geopolitics/Public Choice Theory.md",
+    "aliases": [
+      "公共选择理论",
+      "公共选择学派",
+      "Public Choice"
     ]
   },
   {
@@ -37307,6 +37329,15 @@
     ]
   },
   {
+    "title": "Daisy Christodoulou",
+    "type": "person",
+    "path": "wiki/persons/uk/Daisy Christodoulou.md",
+    "aliases": [
+      "Christodoulou, D.",
+      "黛西·克里斯托杜卢"
+    ]
+  },
+  {
     "title": "David Gough",
     "type": "person",
     "path": "wiki/persons/uk/David Gough.md",
@@ -39817,6 +39848,16 @@
       "Steiner-Khamsi, G.",
       "吉塔·施泰纳-卡姆西",
       "吉塔·斯泰纳-哈姆西"
+    ]
+  },
+  {
+    "title": "Gordon Tullock",
+    "type": "person",
+    "path": "wiki/persons/us/Gordon Tullock.md",
+    "aliases": [
+      "Tullock, G.",
+      "戈登·图洛克",
+      "图洛克"
     ]
   },
   {
@@ -51511,6 +51552,18 @@
       "AMRC UK",
       "英国医学研究慈善联合会",
       "医学研究慈善协会"
+    ],
+    "subtype": "organization"
+  },
+  {
+    "title": "Behavioural Insights Team",
+    "type": "fact",
+    "path": "wiki/facts/uk/Behavioural Insights Team.md",
+    "aliases": [
+      "BIT",
+      "行为洞察团队",
+      "Nudge Unit",
+      "助推小组"
     ],
     "subtype": "organization"
   },

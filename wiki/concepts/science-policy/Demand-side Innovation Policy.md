@@ -2,7 +2,7 @@
 summary: "指国家通过公共采购、预商用采购、标准制定、催化性法规与示范项目等手段，主动培育、汇聚与定向引导市场需求，以化解前沿技术早期市场不确定性并加速创新扩散的公共政策体系；是使命导向政策塑造新兴市场的核心支柱。"
 type: concept
 domain: "science-policy"
-related_count: 35
+related_count: 36
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -35,6 +35,7 @@ related_theories:
   - "[[Evolutionary Economics]]"
   - "[[Technological Trajectories]]"
   - "[[Path Dependence]]"
+  - "[[Public Choice Theory]]"
 related_persons:
   - "[[Rainer Kattel]]"
   - "[[Mariana Mazzucato]]"
@@ -57,7 +58,7 @@ related_methods:
 confidence: high
 status: active
 created: 2026-10-03
-updated: 2026-11-11
+updated: 2026-12-08
 title: Demand-side Innovation Policy
 aliases:
   - 需求侧创新政策
@@ -157,7 +158,7 @@ aliases:
 > > 围绕政府运用公共采购干预技术选择是否会扭曲市场竞争与导致[[Path Dependence|技术锁定]]的争议。
 > >
 > > - **市场塑造学派（[[Argument_Kattel_Mazzucato_2018_ICC|Kattel & Mazzucato, 2018]]; [[Argument_Mowery_2011_NBER|Mowery, 2011]]; [[Argument_Schnee_1978_RP|Schnee, 1978]]）** 强调纯市场力量在面对巨大外部性与高研发风险时存在严重的早期[[Market Failure|市场失灵]]，政府采购能有效托底并创造新市场。
-> > - **自由市场与公共选择学派** 批评政府采购容易被特定利益集团俘获，导致政府“挑选赢家”（Picking Winners）失败，并锁定次优技术路线。
+> > - **自由市场与[[Public Choice Theory|公共选择学派]]** 批评政府采购容易被特定利益集团俘获，导致政府“挑选赢家”（Picking Winners）失败，并锁定次优技术路线。
 >
 > > [!axis] 国防采购经验向民用气候能源技术的可移植性争议
 > > 关于冷战国防采购推动微电子革命的成功经验能否直接复制到气候能源技术政策的争论。

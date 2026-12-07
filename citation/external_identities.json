@@ -10660,7 +10660,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md"
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md",
+        "wiki/facts/uk/Behavioural Insights Team.md"
       ],
       "title": "Behavioural Insights Team annual update 2010–11"
     },
@@ -11638,7 +11639,8 @@
       "doi": "https://doi.org/10.1177/0951692890002003005",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md"
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md",
+        "wiki/concepts/political-economy-geopolitics/Principal-Agent Problem.md"
       ],
       "title": "Public policy in a principal-agent framework"
     },
@@ -17779,7 +17781,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md"
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md",
+        "wiki/theories/political-economy-geopolitics/Public Choice Theory.md"
       ],
       "title": "Politics without romance: A sketch of positive public choice theory and its normative implications"
     },
@@ -23698,7 +23701,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md",
-        "wiki/concepts/competency-and-assessment/Formative Assessment.md"
+        "wiki/concepts/competency-and-assessment/Formative Assessment.md",
+        "wiki/persons/uk/Daisy Christodoulou.md"
       ],
       "title": "Making good progress? The future of assessment for learning"
     },
@@ -35118,7 +35122,8 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md",
         "wiki/arguments/journal-articles/Research Policy/Argument_Fuchs_2010_RP.md",
-        "wiki/concepts/political-economy-geopolitics/Embedded Network Governance.md"
+        "wiki/concepts/political-economy-geopolitics/Embedded Network Governance.md",
+        "wiki/concepts/political-economy-geopolitics/Principal-Agent Problem.md"
       ],
       "title": "Agency theory: An assessment and review"
     },
@@ -46572,6 +46577,15 @@
       ],
       "title": ""
     },
+    "Gordon Tullock, 2005": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md",
+        "wiki/theories/political-economy-geopolitics/Public Choice Theory.md"
+      ],
+      "title": ""
+    },
     "Gordon et al., 2005": {
       "doi": "",
       "isbn": "",
@@ -46870,6 +46884,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md",
+        "wiki/concepts/political-economy-geopolitics/Principal-Agent Problem.md",
         "wiki/methods/qualitative/Systematic Review.md"
       ],
       "title": "Learning from research: Systematic reviews for informing policy decisions: A quick guide"
@@ -50221,7 +50236,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md"
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md",
+        "wiki/facts/uk/Behavioural Insights Team.md"
       ],
       "title": "Inside the nudge unit: How small changes can make a big difference"
     },
@@ -59108,6 +59124,14 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Karp_Zamiska_2025_Technological_Republic/Argument_Karp_Zamiska_2025_Technological_Republic_Ch17.md"
+      ],
+      "title": ""
+    },
+    "James M. Buchanan, 1999": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/theories/political-economy-geopolitics/Public Choice Theory.md"
       ],
       "title": ""
     },
@@ -80627,7 +80651,8 @@
       "doi": "https://doi.org/10.1186/1748-5908-5-39",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md"
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md",
+        "wiki/concepts/political-economy-geopolitics/Principal-Agent Problem.md"
       ],
       "title": "Rationality versus reality: The challenges of evidence-based decision making for health policy makers"
     },
@@ -81640,7 +81665,8 @@
       "doi": "https://doi.org/10.1007/s10730-005-2545-z",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md"
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md",
+        "wiki/theories/political-economy-geopolitics/Public Choice Theory.md"
       ],
       "title": "Health care markets, prices, and coordination: The epistemic explanation of government failure and the UK National Health Service"
     },
@@ -85853,6 +85879,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "Cooperative Integrated Reading and Composition (CIRC) and Reading Motivation  Examining The Effect on Students’ Reading Ability"
+    },
+    "Mueller, 1976": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/theories/political-economy-geopolitics/Public Choice Theory.md"
+      ],
+      "title": ""
     },
     "Mufwene, 2002": {
       "doi": "",
@@ -91982,11 +92016,20 @@
       "seen_in": [],
       "title": "Meta-Analysis of the Relationship between Learning Styles and Students' Academic Achievement."
     },
+    "Ostrom & Ostrom, 1971": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/theories/political-economy-geopolitics/Public Choice Theory.md"
+      ],
+      "title": ""
+    },
     "Ostrom, 1993": {
       "doi": "https://doi.org/10.1007/BF01049230",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md"
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md",
+        "wiki/theories/political-economy-geopolitics/Public Choice Theory.md"
       ],
       "title": "Epistemic choice and public choice"
     },
@@ -93616,6 +93659,14 @@
       ],
       "title": "Stones from other hills may serve to polish the jade of this one: Towards a neo-comparative 'learnology' of education"
     },
+    "Patrick Dunleavy, 1991": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/theories/political-economy-geopolitics/Public Choice Theory.md"
+      ],
+      "title": ""
+    },
     "Patrick Le Galès, 2016": {
       "doi": "",
       "isbn": "",
@@ -94500,7 +94551,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md"
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md",
+        "wiki/theories/political-economy-geopolitics/Public Choice Theory.md"
       ],
       "title": "Robust political economy: Classical liberalism and the future of public policy"
     },
@@ -97766,7 +97818,9 @@
       "doi": "https://doi.org/10.1080/1384128032000096832",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md"
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md",
+        "wiki/concepts/political-economy-geopolitics/Principal-Agent Problem.md",
+        "wiki/theories/political-economy-geopolitics/Public Choice Theory.md"
       ],
       "title": "It pays to be ignorant: A simple political economy of rigorous program evaluation"
     },
@@ -106111,7 +106165,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md"
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md",
+        "wiki/facts/uk/Behavioural Insights Team.md"
       ],
       "title": "Nudge unit: Our quiet revolution is putting evidence at heart of government"
     },
@@ -120025,7 +120080,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md"
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md",
+        "wiki/facts/uk/Behavioural Insights Team.md"
       ],
       "title": "Nudge: Improving decisions about health, wealth, and happiness"
     },
@@ -123045,7 +123101,9 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md",
+        "wiki/concepts/political-economy-geopolitics/Principal-Agent Problem.md",
+        "wiki/persons/us/Gordon Tullock.md",
+        "wiki/theories/political-economy-geopolitics/Public Choice Theory.md",
         "wiki/theories/political-economy-geopolitics/Tullock's Bureaucracy Theory.md"
       ],
       "title": "Bureaucracy"
@@ -125750,6 +125808,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "Effectiveness of an Extracurricular Program for Struggling Readers  A Comparative Study With Parent Tutors and Volunteer Tutors"
+    },
+    "Vincent Ostrom, 1993": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/theories/political-economy-geopolitics/Public Choice Theory.md"
+      ],
+      "title": ""
     },
     "Vincent Tinto, 1993": {
       "doi": "",
@@ -129944,6 +130010,14 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/educational-policy-reform/High-Stakes Testing.md"
+      ],
+      "title": ""
+    },
+    "William Niskanen, 1968": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/theories/political-economy-geopolitics/Public Choice Theory.md"
       ],
       "title": ""
     },

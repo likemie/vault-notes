@@ -7,7 +7,7 @@ aliases:
 summary: "围绕 John Hattie Visible Learning 展开的批评谱系，集中讨论效应量排名、元-元分析、教学理论、教育哲学、可见性政治和商业化政策扩张等争议。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 245
+related_count: 249
 related_level: 24
 related_stars: "💎💎💎💎💎💎💎💎"
 related_color: "#ddd6fe"
@@ -126,6 +126,7 @@ related_concepts:
   - "[[School Effectiveness]]"
   - "[[Global Education Reform Movement]]"
   - "[[Sage]]"
+  - "[[Interpretation Community]]"
   - "[[Learning Outcomes]]"
   - "[[Structural Coupling]]"
   - "[[Effective Factor Bundle]]"
@@ -160,6 +161,7 @@ related_theories:
   - "[[Ecology of the Brain]]"
   - "[[Knowledge Building Theory]]"
   - "[[Tullock's Bureaucracy Theory]]"
+  - "[[Public Choice Theory]]"
   - "[[Post-structuralism]]"
   - "[[Bounded Rationality]]"
   - "[[Critical Realism]]"
@@ -204,6 +206,7 @@ related_persons:
   - "[[Klaus Zierer]]"
   - "[[Ewald Terhart]]"
   - "[[Hilbert Meyer]]"
+  - "[[Alexander Hamilton]]"
 related_facts:
   - "[[Visible Learning Branding and Global Influences]]"
   - "[[Visible Learning Meta-X]]"
@@ -261,6 +264,7 @@ related_arguments:
   - "[[Argument_Pant_2014_VisibleEvidence]]"
   - "[[Argument_Kelly_2025_ROE]]"
   - "[[Argument_Hagevold_Forsstrom_Keles_2026_ERR]]"
+  - "[[Argument_Hattie_Hamilton_2020_Corwin]]"
   - "[[Argument_Nielsen_2021_NordPsych]]"
   - "[[Argument_Hogan_2013_ROE]]"
   - "[[Argument_VonOlberg_2014_GeneralDidactics]]"
@@ -272,7 +276,7 @@ related_instruments:
 confidence: medium
 status: active
 created: 2026-05-21
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 > [!tip] 知识网络与批评条目维护分流指引
@@ -732,7 +736,7 @@ updated: 2026-12-07
 > - **人际对话被反馈因果链取代** 真正的师生交往被发现问题-实施矫正的技术纠错循环所取代，教学异化为[[Doxa|不言自明]]的意识形态规训。
 
 > [!warrant]- 制度功能解释的理论互补性（[[Argument_Cowen_2019_ERE|Cowen, 2019]]；[[Argument_Nielsen_2021_IRTP|Nielsen & Klitmøller, 2021b]]）
-> Nielsen & Klitmøller 与 Cowen 的[[Tullock's Bureaucracy Theory|官僚制理论]]共同确立了批评的制度功能维度：Cowen 从公共选择理论指出元分析工具为行政主权者提供了透明的过滤机制；Nielsen & Klitmøller 从批判理论指出其提供了化解危机的高效合法化承诺。政策制定者购买的是技术理性的控制承诺，而非原始数据的科学真理性。
+> Nielsen & Klitmøller 与 Cowen 的[[Tullock's Bureaucracy Theory|官僚制理论]]共同确立了批评的制度功能维度：Cowen 从[[Public Choice Theory|公共选择理论]]指出元分析工具为行政主权者提供了透明的过滤机制；Nielsen & Klitmøller 从批判理论指出其提供了化解危机的高效合法化承诺。政策制定者购买的是技术理性的控制承诺，而非原始数据的科学真理性。
 
 #### 避开学术检验的封闭商业运作与不可证伪的货物崇拜科学
 
@@ -870,7 +874,7 @@ updated: 2026-12-07
 > | **报酬金额（新西兰元 \$NZ）** | 保密协议未注 | 10,000 | 93,322 | 272,133 | 270,559 | 223,439 |
 
 ---
-> [!concept-proposition] 命题六｜基于解释社群与系统论的理论辩护无法弥合商业化专营与机械落地的现实脱节
+> [!concept-proposition] 命题六｜基于[[Interpretation Community|解释社群]]与系统论的理论辩护无法弥合商业化专营与机械落地的现实脱节
 > **支持者辩护框架、认识论反思与学界定论** 该命题系统梳理支持者从解释社群、认识论与本体论互补、以及鲁曼系统论所作出的辩护，深入剖析其理论建构与封闭商业专营落地脱节的深层局限，呈现国际学术界关于可见学习二阶元分析不可作为决策依据的最终共识。
 
 #### 认识论互补与鲁曼系统论对机械因果论的修补尝试
@@ -1009,7 +1013,7 @@ updated: 2026-12-07
 > - [[Argument_Qvortrup_2019_NordSTEP|Qvortrup (2019)]] — 支持者的系统论辩护，提出解释社群假说、[[Epistemology|认识论]]互补论，运用鲁曼系统自操作理论为[[Bounded Rationality|有限理性]]下的专业判断辩护。
 > - [[Argument_McKnight_2020_Discourse|McKnight and Whitburn (2020)]] — 文化政治与微观权力批判，从视觉中心主义、[[Panopticism|全景敞视]]规训、情感边缘化解构白板板书形式主义核查等形式主义景观。
 > - [[Argument_OConnor_2020_AJLL|O'Connor (2020)]] — 引文溯源核验，通过[[Whole Language|全语言]]案例揭露主观镜头凌驾于数据之上、选择性删除文献以压低效应量的先验审查偏倚。
-> - [[Argument_Hattie_Hamilton_2020_Corwin|Hattie and Hamilton (2020)]] — 哈蒂与汉密尔顿系统回应元分析与可见学习批评，承认排名误导、CLE 编码错误与数据重叠缺陷，改用“教育版 TripAdvisor”隐喻辩护（pp. 7–21）。
+> - [[Argument_Hattie_Hamilton_2020_Corwin|Hattie and Hamilton (2020)]] — 哈蒂与[[Alexander Hamilton|汉密尔顿]]系统回应元分析与可见学习批评，承认排名误导、CLE 编码错误与数据重叠缺陷，改用“教育版 TripAdvisor”隐喻辩护（pp. 7–21）。
 > - [[Argument_Nielsen_2021_NordPsych|Nielsen and Klitmøller (2021a)]] — 概念同质性实证解剖，逐项核验标志性高排名反馈效应最大贡献文献，证实其建立在混淆强化、即时性与考官提示的概念标签[[Heterogeneity|异质性]]之上。
 > - [[Argument_Nielsen_2021_IRTP|Nielsen and Klitmøller (2021b)]] — [[Critical Theory|批判理论]]与制度合法化分析，结合丹麦改革揭示[[Technical Rationality|技术理性]]如何以控制承诺填补现代学校的[[Legitimation Crisis|合法化危机]]。
 > - [[Argument_Lilley_2022_TeacherExpertise|Lilley (2022)]] — 澳大利亚维州一线教师结合四十年从教观察与五十余篇批判文献，揭示 HITS 实施后校内示范课被取消、方差归因缺乏文献依据及“自我报告成绩”在课堂失效等问题（pp. 45–54）。

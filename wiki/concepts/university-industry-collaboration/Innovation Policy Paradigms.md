@@ -11,7 +11,7 @@ aliases:
 summary: "Schot & Steinmueller（2018）与 Mazzucato（2018）等学者识别的创新政策三大范式——科学促增长（Frame 1）、国家创新系统（Frame 2）与变革转型（Frame 3），揭示了公共干预从弥补市场失灵到管理系统失灵再到主动进行市场塑造与方向性引导的递进演化逻辑"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 43
+related_count: 44
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -50,6 +50,7 @@ related_theories:
   - "[[ROAR Framework]]"
   - "[[Evolutionary Economics]]"
   - "[[Path Dependence]]"
+  - "[[Public Choice Theory]]"
 related_methods:
   - "[[Analytic Framework]]"
   - "[[Cost-Benefit Analysis]]"
@@ -73,7 +74,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-05-27
-updated: 2026-11-03
+updated: 2026-12-08
 ---
 
 ---
@@ -196,7 +197,7 @@ updated: 2026-11-03
 > > - **[[Argument_Ulrichsen_2025_UIR_Evolution|Ulrichsen (2025)]]** 实证指出各范式政策工具在实践中高度重叠并存，必须从组合治理视角理解政策演进。[[Argument_Ulrichsen_2025_UIR_Evolution|(Ulrichsen, 2025, pp. 34–35)]]
 >
 > > [!axis] [[Transformative Change|变革转型范式]]下的国家能力与政治可行性
-> > 范式三要求公共部门具备强大的前瞻战略规划、跨部门破壁协同与社会争议调解能力；新古典学者与公共选择学派担忧过度干预会导致行政寻租、利益集团俘获与政治极化下的政策震荡。
+> > 范式三要求公共部门具备强大的前瞻战略规划、跨部门破壁协同与社会争议调解能力；新古典学者与[[Public Choice Theory|公共选择学派]]担忧过度干预会导致行政寻租、利益集团俘获与政治极化下的政策震荡。
 > >
 > > - **Buchanan (2003)** 警告特定行业垂直补贴极易滋生政治游说与资本浪费。
 > > - **[[Argument_Mazzucato_2018_ICC|Mazzucato (2018)]]** 主张通过“[[Picking the Willing|挑选意愿者]]”而非“挑选赢家”、建立透明组合管理与风险收益共享机制化解寻租风险。[[Argument_Mazzucato_2018_ICC|(Mazzucato, 2018, pp. 805–810)]]

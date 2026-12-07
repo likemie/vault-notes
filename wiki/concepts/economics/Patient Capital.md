@@ -9,7 +9,7 @@ aliases:
 summary: "指具有跨周期长远投资视野、高风险耐受力且不以短期流动性套利为目的的战略性金融资本；多由公共开发银行与国家使命机构供给，是支撑深度科技跨越死亡之谷、三代使命演化与实现重大社会转型突破的核心金融支柱"
 type: concept
 domain: "economics"
-related_count: 56
+related_count: 57
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -49,6 +49,7 @@ related_concepts:
   - "[[Vertical Disintegration]]"
   - "[[University-Industry Collaboration]]"
 related_theories:
+  - "[[Public Choice Theory]]"
   - "[[Technological Trajectories]]"
   - "[[Three Generations of Mission-Oriented Policy]]"
 related_facts:
@@ -84,7 +85,7 @@ related_methods:
 confidence: high
 status: active
 created: 2026-10-03
-updated: 2026-11-15
+updated: 2026-12-08
 ---
 
 ---
@@ -223,7 +224,7 @@ updated: 2026-11-15
 > > [!axis] 国家干预效率与寻租腐败风险
 > > 争论公共机构分配耐心资本时是否会因信息不对称和政治干预而造成资源错配。
 > >
-> > - **公共选择学派批评** 认为公共开发银行缺乏市场价格发现机制，长周期贷款容易沦为低效僵尸企业与政治游说集团的温床。
+> > - **[[Public Choice Theory|公共选择学派]]批评** 认为公共开发银行缺乏市场价格发现机制，长周期贷款容易沦为低效僵尸企业与政治游说集团的温床。
 > > - **演化创新学派辩护** 强调耐心资本必须采用“投资组合（Portfolio）”管理逻辑与“[[Picking the Willing|挑选意愿者]]”标准，通过透明的里程碑评审与退出机制平衡探索失败与系统收益。[[Argument_Mazzucato_2018_ICC|(Mazzucato, 2018, pp. 805–809)]]
 >
 > > [!axis] 重资产大宗制造锁定 vs 敏捷风险资本与架构创新

@@ -8,42 +8,53 @@ aliases:
 summary: "治理中的结构性偏向机制，使特定政策选项、行动者和利益更容易获得制度支持与资源配置，而其他替代方案在操作与话语层面被系统性边缘化。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 11
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 22
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - theme/governance
   - theme/policy-instruments
   - region/global
 related_concepts:
-  - "[[Scientization of Politics]]"
   - "[[Discourse]]"
   - "[[Performance Indicators]]"
-  - "[[Lifelong Learning]]"
+  - "[[Champ]]"
   - "[[Operationalization]]"
+  - "[[Epistemology]]"
+  - "[[Lifelong Learning]]"
+  - "[[Policy Network]]"
+  - "[[Paradigm]]"
+  - "[[Scientization of Politics]]"
   - "[[Spatial Sortings]]"
+  - "[[Determinism]]"
+  - "[[Variable]]"
 related_theories:
+  - "[[Public Choice Theory]]"
   - "[[Neocorporatism]]"
+  - "[[Policy Instrumentation Theory]]"
   - "[[Theory of Change]]"
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Bob Jessop]]"
 related_facts:
   - "[[EU]]"
+  - "[[YOUNG_ADULLLT]]"
+  - "[[European Education]]"
 related_arguments:
   - "[[Argument_Rambla_2022_Springer]]"
   - "[[Argument_Zapp_2022_Springer]]"
 confidence: high
 status: completed
 created: '2026-05-13'
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
 
 > [!def] Selectivity
-> **选择性（Selectivity，又称策略选择性或政策选择性）**，指治理网络与政策工具在制度设计中系统性优先特定政策议题、行动者与利益诉求，并使其他替代方案在操作与话语层面边缘化的结构性机制。该概念由鲍勃·杰索普（Bob Jessop, 2007）在策略关系国家理论（Strategic-Relational Approach）中系统确立：政策工具深度嵌入特定权力关系，使特定政策选择比其他选择更具操作可行性与话语正当性。在当代公共治理与教育政策研究中，该概念用于诊断绩效指标体系、量化评估与超国家战略框架对复杂育人目标与社会公平议题的系统性遮蔽。[[Argument_Rambla_2022_Springer|(Rambla, 2022, pp. 165–166, 174)]]
+> **选择性（Selectivity，又称策略选择性或政策选择性）**，指治理网络与政策工具在制度设计中系统性优先特定政策议题、行动者与利益诉求，并使其他替代方案在操作与[[Discourse|话语]]层面边缘化的结构性机制。该概念由[[Bob Jessop|鲍勃·杰索普]]（Bob Jessop, 2007）在策略关系国家理论（Strategic-Relational Approach）中系统确立：政策工具深度嵌入特定权力关系，使特定政策选择比其他选择更具操作可行性与话语正当性。在当代公共治理与教育政策研究中，该概念用于诊断[[Performance Indicators|绩效指标]]体系、量化评估与超国家战略框架对复杂育人目标与社会公平议题的系统性遮蔽。[[Argument_Rambla_2022_Springer|(Rambla, 2022, pp. 165–166, 174)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 指涉政策工具与指标框架在客观运作中展现出的结构性偏向，使特定治理路径获得制度赋权，同时过滤掉未被指标覆盖的替代议题。
@@ -51,14 +62,14 @@ updated: 2026-12-07
 > - **边界** 聚焦于制度机制与技术工具所产生的客观结构效应，严格区别于决策者个人的主观恶意偏袒或公开的议程优先级声明。
 
 > [!citation-card] 杰索普论政策工具的选择性机制
-> 政策工具在公共辩论场域中筛选出相关的政策议题，同时促使行动者边缘化其他议题。政策工具固有的结构性特征不可避免地使决策者聚焦于某些议题而忽略其他。[[Argument_Rambla_2022_Springer|(Rambla, 2022, p. 166)]]；引自 Jessop (2007)
+> 政策工具在公共辩论[[Champ|场域]]中筛选出相关的政策议题，同时促使行动者边缘化其他议题。政策工具固有的结构性特征不可避免地使决策者聚焦于某些议题而忽略其他。[[Argument_Rambla_2022_Springer|(Rambla, 2022, p. 166)]]；引自 Jessop (2007)
 >
 > *"Policy instruments 'select' relevant policy issues in the arena of public debate and simultaneously induce actors to sideline other issues."*
 
 > [!boundary]- 概念边界
 > - **区别于 主观偏向（Intentional Bias）** 选择性体现为政策工具本身所产生的结构性约束与偏向，使特定方案在操作上更可行并在话语上更具合理性；它是一种结构效应，独立于决策者的个人动机或主观偏袒。[[Argument_Rambla_2022_Springer|(Rambla, 2022, p. 174)]]
 > - **区别于 议程优先级设定（Priority-Setting）** 优先级设定是公开透明的政策议程选择（例如明确宣布重点扶持高新产业）；选择性则是深嵌于技术工具内部的隐性筛选机制，常在决策者未曾意识到的日常操作中持续生效。
-> - **区别于 绩效指标（Performance Indicators）** 绩效指标是具体的治理技术载体；选择性是指标在操作化界定与测度过程中必然伴生的结构性后果。
+> - **区别于 绩效指标（Performance Indicators）** 绩效指标是具体的治理技术载体；选择性是指标在[[Operationalization|操作化]]界定与测度过程中必然伴生的结构性后果。
 
 ---
 
@@ -67,16 +78,16 @@ updated: 2026-12-07
 > |---|---|---|---|
 > | **作用机制** | 制度结构与测量工具的隐性技术筛选 | 决策个体或利益集团的显性主观偏好 | 民主审议或行政命令确立的公开行动纲要 |
 > | **可见度** | 隐蔽，包裹于客观中立的数据与指标之内 | 容易被政策参与者识别与追责 | 完全公开，作为正式政策文本公布 |
-> | **认识论属性** | 结构-关系性，源于技术—权力的互构 | 行为主体性，取决于行动者价值倾向 | 程序规范性，属于合法行政议程安排 |
-> | **代表学者** | Jessop (2007); Le Galès (2016); [[Argument_Rambla_2022_Springer\|Rambla (2022)]] | 传统公共选择理论与利益集团理论 | 经典议程设置理论（Kingdon） |
+> | **[[Epistemology\|认识论]]属性** | 结构-关系性，源于技术—权力的互构 | 行为主体性，取决于行动者价值倾向 | 程序规范性，属于合法行政议程安排 |
+> | **代表学者** | Jessop (2007); Le Galès (2016); [[Argument_Rambla_2022_Springer\|Rambla (2022)]] | 传统[[Public Choice Theory\|公共选择理论]]与利益集团理论 | 经典议程设置理论（Kingdon） |
 
 ---
 
 > [!feature] 核心要素
-> - **议题优先次序筛选（Agenda Filtering）** 政策工具通过界定“衡量什么与如何衡量”的标准，决定政策合法性的边界。欧盟统计局（EUROSTAT）将创新操作化为研发支出与专利，将教育操作化为在学率，使社会创新与公民教育等维度被制度性过滤。[[Argument_Rambla_2022_Springer|(Rambla, 2022, pp. 174–175)]]
+> - **议题优先次序筛选（Agenda Filtering）** 政策工具通过界定“衡量什么与如何衡量”的标准，决定政策合法性的边界。[[EU|欧盟]]统计局（EUROSTAT）将创新操作化为研发支出与专利，将教育操作化为在学率，使社会创新与公民教育等维度被制度性过滤。[[Argument_Rambla_2022_Springer|(Rambla, 2022, pp. 174–175)]]
 > - **区域同质化假定（Homogenization Effect）** 统一指标体系将异质区域纳入单一评估范畴，忽视结构性初始差异；官方政策框架假设所有区域适用统一模型，加剧了发达与边缘区域之间的马太效应。[[Argument_Rambla_2022_Springer|(Rambla, 2022, p. 174)]]
-> - **短期就业优先倾向（Employment-First Bias）** 在终身学习领域，绩效指标倾向于奖励短期快速就业安置，使需要长期探索与赋权的个体成长路径在指标视野中隐形。[[Argument_Rambla_2022_Springer|(Rambla, 2022, p. 175)]]
-> - **制度多元性的缓冲功能（Institutional Moderation）** 在法团主义传统深厚的国家，政府、雇主与工会形成的多元政策网络能够拓宽政策视野，有效缓冲单一量化工具的选择性偏向。[[Argument_Rambla_2022_Springer|(Rambla, 2022, pp. 173–174)]]
+> - **短期就业优先倾向（Employment-First Bias）** 在[[Lifelong Learning|终身学习]]领域，绩效指标倾向于奖励短期快速就业安置，使需要长期探索与赋权的个体成长路径在指标视野中隐形。[[Argument_Rambla_2022_Springer|(Rambla, 2022, p. 175)]]
+> - **制度多元性的缓冲功能（Institutional Moderation）** 在[[Neocorporatism|法团主义]]传统深厚的国家，政府、雇主与工会形成的多元[[Policy Network|政策网络]]能够拓宽政策视野，有效缓冲单一量化工具的选择性偏向。[[Argument_Rambla_2022_Springer|(Rambla, 2022, pp. 173–174)]]
 
 > [!mechanism-map]- 策略选择性在政策工具中的运作机制
 > ```mermaid
@@ -93,7 +104,7 @@ updated: 2026-12-07
 > **工具技术性与权力维度** 阐明政策工具如何通过定义数据测量标准，将特定政策方案塑造成唯一可行的选项。
 >
 > > [!claim] [[Argument_Rambla_2022_Springer|Rambla (2022)]]
-> > **指标操作化对非标准议题的系统性过滤** 兰布拉通过分析欧盟区域创新记分牌证实，指标体系将创新严格绑定于研发支出与专利数量。这一操作化框架使社会互助网络等非资本密集型创新无法被制度识别，确立了特定经济增长范式的排他性特权。[[Argument_Rambla_2022_Springer|(Rambla, 2022, pp. 174–175)]]
+> > **指标操作化对非标准议题的系统性过滤** 兰布拉通过分析欧盟区域创新记分牌证实，指标体系将创新严格绑定于研发支出与专利数量。这一操作化框架使社会互助网络等非资本密集型创新无法被制度识别，确立了特定经济增长[[Paradigm|范式]]的排他性特权。[[Argument_Rambla_2022_Springer|(Rambla, 2022, pp. 174–175)]]
 
 ---
 
@@ -115,8 +126,8 @@ updated: 2026-12-07
 
 > [!dev-timeline] 概念演变
 > - **2007 年 — 策略关系国家理论确立策略选择性基石** 鲍勃·杰索普发表《国家权力：策略关系进路》，论证国家制度与治理机制天生具备策略选择性，为特定利益主体的行动提供结构便利。
-> - **2016 年 — 政策工具社会学拓展选择性技术内涵** 勒加莱斯（Le Galès, 2016）将选择性深度植入政策工具理论，阐明政策工具的技术属性与权力配置如何不可分割地发挥筛选功能。
-> - **2022 年 — 欧盟教育与创新治理指标体系实证诊断** 兰布拉（[[Argument_Rambla_2022_Springer|Rambla, 2022]]）基于 YOUNG_ADULLLT 项目跨国数据，实证检验欧盟创新与终身学习政策工具中的议题筛选、区域同质化与就业优先三重选择性机制。
+> - **2016 年 — [[Policy Instrumentation Theory|政策工具社会学]]拓展选择性技术内涵** 勒加莱斯（Le Galès, 2016）将选择性深度植入政策工具理论，阐明政策工具的技术属性与权力配置如何不可分割地发挥筛选功能。
+> - **2022 年 — 欧盟教育与创新治理指标体系实证诊断** 兰布拉（[[Argument_Rambla_2022_Springer|Rambla, 2022]]）基于 [[YOUNG_ADULLLT|YOUNG_ADULLLT 项目]]跨国数据，实证检验欧盟创新与终身学习政策工具中的议题筛选、区域同质化与就业优先三重选择性机制。
 
 ---
 
@@ -132,10 +143,10 @@ updated: 2026-12-07
 > > 争论基于指标的区域分类体系是否能够激励落后地区迎头赶上。
 > >
 > > - **竞争激励论者** 认为记分牌排名能向落后地区提供明确的对标榜样与改革紧迫感。
-> > - **空间分选批判学者** 指出通用指标忽视了初始禀赋的结构性悬殊，导致资金与人才加速向领先区域集聚，自我强化了区域等级鸿沟。[[Argument_Rambla_2022_Springer|(Rambla, 2022, p. 174)]]
+> > - **[[Spatial Sortings|空间分选]]批判学者** 指出通用指标忽视了初始禀赋的结构性悬殊，导致资金与人才加速向领先区域集聚，自我强化了区域等级鸿沟。[[Argument_Rambla_2022_Springer|(Rambla, 2022, p. 174)]]
 
 > [!warning|limits] 适用局限
-> 策略选择性分析侧重于解构中宏观制度与技术工具的结构约束，在解释微观行动者（如一线教师或社工）通过日常裁量权展开的情境化协商与隐性抵抗时，需结合微观实践理论加以补充，防范过度结构决定论。
+> 策略选择性分析侧重于解构中宏观制度与技术工具的结构约束，在解释微观行动者（如一线教师或社工）通过日常裁量权展开的情境化协商与隐性抵抗时，需结合微观实践理论加以补充，防范过度结构[[Determinism|决定论]]。
 
 ---
 
@@ -146,7 +157,7 @@ updated: 2026-12-07
 > | [[Discourse]] | 概念 | 政策话语赋予特定选择性方案以自然合理的合法性外衣。 |
 > | [[Performance Indicators]] | 概念 | 绩效指标，策略选择性赖以运作的核心量化政策工具。 |
 > | [[Lifelong Learning]] | 概念 | 终身学习，选择性体现为短期就业优先对全人赋权维度的排斥。 |
-> | [[Operationalization]] | 概念 | 指标操作化，将复杂社会现象简化为可测变量的筛选过程。 |
+> | [[Operationalization]] | 概念 | 指标操作化，将复杂社会现象简化为可测[[Variable\|变量]]的筛选过程。 |
 > | [[Spatial Sortings]] | 概念 | 空间分选，同质化指标体系加剧区域间赢家与输家的分化。 |
 > | [[Scientization of Politics]] | 概念 | 政治科学化，以客观中立技术修辞掩盖政治价值选择。 |
 > | [[Neocorporatism]] | 理论 | 新法团主义，德语区多元协商网络能够有效缓冲指标选择性。 |
@@ -157,4 +168,4 @@ updated: 2026-12-07
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Rambla_2022_Springer|Rambla (2022)]] — 结合 YOUNG_ADULLLT 项目，系统论述欧盟绩效指标体系中的策略选择性机制及其在终身学习和创新政策中的三重表现。
-> - [[Argument_Zapp_2022_Springer|Zapp (2022)]] — 论述科学知识在欧洲教育治理中的制度化建制，揭示政策工具如何以客观数据修辞行使隐性政治权力。
+> - [[Argument_Zapp_2022_Springer|Zapp (2022)]] — 论述科学知识在[[European Education|欧洲教育]]治理中的制度化建制，揭示政策工具如何以客观数据修辞行使隐性政治权力。

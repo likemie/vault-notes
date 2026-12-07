@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 27
+person_related_count: 29
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -40,6 +40,7 @@ related_concepts:
   - "[[Continuing Professional Development]]"
   - "[[Document]]"
 related_theories:
+  - "[[Public Choice Theory]]"
   - "[[Institutional Logics]]"
   - "[[Tullock's Bureaucracy Theory]]"
   - "[[Cartwright's Three-Stage Knowledge Framework]]"
@@ -50,6 +51,7 @@ related_methods:
   - "[[Critical Review]]"
 related_persons:
   - "[[Nancy Cartwright]]"
+  - "[[Gordon Tullock]]"
   - "[[Gert Biesta]]"
 related_arguments:
   - "[[Argument_Cowen_2019_ERE]]"
@@ -60,11 +62,11 @@ related_facts:
 confidence: high
 status: draft
 created: '2026-05-01'
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** Nick Cowen 是英国政治科学家，任职于林肯大学（University of Lincoln）社会与政治科学学院，亦为纽约大学法学院古典自由主义研究所（Classical Liberal Institute, NYU School of Law）研究员。他将公共选择理论（特别是 Tullock 的[[Bureaucracy|官僚制]]模型）应用于教育政策分析，为[[Evidence-Based Education\|证据本位教育]]（EBE）的批判提供了 **[[Institutional Logics|制度逻辑]]** 层面的解释。此外，Cowen 与科学哲学家 [[Nancy Cartwright]] 合作，从政策实施角度研究了 EBE 证据在课堂层面应用的实践挑战。
+> - **身份位置** Nick Cowen 是英国政治科学家，任职于林肯大学（University of Lincoln）社会与政治科学学院，亦为纽约大学法学院古典自由主义研究所（Classical Liberal Institute, NYU School of Law）研究员。他将[[Public Choice Theory|公共选择理论]]（特别是 Tullock 的[[Bureaucracy|官僚制]]模型）应用于教育政策分析，为[[Evidence-Based Education\|证据本位教育]]（EBE）的批判提供了 **[[Institutional Logics|制度逻辑]]** 层面的解释。此外，Cowen 与科学哲学家 [[Nancy Cartwright]] 合作，从政策实施角度研究了 EBE 证据在课堂层面应用的实践挑战。
 
 > [!info] 核心思想
 > Cowen 的学术贡献集中在**将公共选择理论和科学哲学引入教育政策分析**，持续在两个维度上做出贡献：
@@ -93,7 +95,7 @@ updated: 2026-12-07
 ## 思想谱系
 
 
-- 深受 **Gordon Tullock** 和公共选择传统影响
+- 深受 **[[Gordon Tullock]]** 和公共选择传统影响
 - 与 **[[Nancy Cartwright]]** 密切合作，将科学哲学（[[Causality|因果推断]]、[[Randomised Controlled Trials|RCT]] [[External Validity|外部效度]]）应用于教育政策
 - 与 **[[Gert Biesta]]** 对 [[Evidence-Based Education|EBE]] 的批判互补：Biesta 提供哲学批判（EBE 为什么在[[Epistemology|认识论]]上是错的），Cowen 提供政治经济学解释（EBE 为什么在制度上被选择）和实践分析（EBE 为什么在实施中受阻）
 

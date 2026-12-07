@@ -9,9 +9,9 @@ aliases:
 summary: "指基于明确的职能分工、自顶向下的层级节制、非人格化的成文规则与专业化职业考核建立的理性化组织与治理形态。在古典社会学中被视作现代性理性化效率的基石；在当代工程治理中被批判为滋生层级设卡、会议工业复合体与避险自保；而在批判公共治理研究（奥尼尔等人，2016）中，科层制所内置的法定理性与中立规章被证实是维护代议制民主问责与信息公开的关键屏障，其在现代化改革中被弹性网络与部落治理侵蚀反而引发了严重的公共透明度危机。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 76
-related_level: 7
-related_stars: "💎💎⭐"
+related_count: 83
+related_level: 8
+related_stars: "💎💎⭐⭐"
 related_color: "#ddd6fe"
 tags:
   - concept/organizational-governance
@@ -54,6 +54,8 @@ related_concepts:
   - "[[De-coupled Bureaucracy]]"
   - "[[Professional Support Staff]]"
   - "[[Nationalism]]"
+  - "[[Knowledge Questions]]"
+  - "[[Evidence-Based Education]]"
   - "[[Technological Republic]]"
   - "[[Discourse]]"
   - "[[Variable]]"
@@ -62,9 +64,12 @@ related_concepts:
 related_theories:
   - "[[Governing at a Distance]]"
   - "[[Cycle of Credit]]"
+  - "[[Public Choice Theory]]"
   - "[[Tullock's Bureaucracy Theory]]"
 related_methods:
   - "[[Audit Trail]]"
+  - "[[Randomised Controlled Trials]]"
+  - "[[Systematic Review]]"
   - "[[Effect Size]]"
   - "[[Questionnaire]]"
 related_instruments: []
@@ -79,6 +84,7 @@ related_persons:
   - "[[John O'Neill]]"
   - "[[Benedict Anderson]]"
   - "[[Franklin D. Roosevelt]]"
+  - "[[Gordon Tullock]]"
 related_facts:
   - "[[OECD]]"
   - "[[Eck Swarm Experiment]]"
@@ -100,13 +106,14 @@ related_arguments:
   - "[[Argument_Dang_2017_ORE]]"
   - "[[Argument_Maassen_Stensaker_2019_HEQ]]"
   - "[[Argument_Anderson_2016_Verso_Ch07]]"
+  - "[[Argument_Cowen_2019_ERE]]"
   - "[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch09]]"
   - "[[Argument_Anderson_2016_Verso]]"
   - "[[Argument_Karp_Zamiska_2025_Technological_Republic]]"
 confidence: high
 status: draft
 created: 2026-10-08
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
@@ -298,13 +305,13 @@ updated: 2026-12-07
 > - **20世纪初 — 殖民理性科层扩张与本土反叛者的孵化** 亚非殖民国家为维持庞大统辖机器设立现代文官铨选与学校体系；然而科层体系所设立的种族仕途天花板阻绝了本土受教育精英的上升通道，科层理性反向孵化出埋葬殖民帝国的[[Nationalism|民族主义]]掘墓人。[[Argument_Anderson_2016_Verso_Ch07|(Anderson, 2016, pp. 139–140)]]
 > - **1905 — 基普委员会调查与[[Red Tape|繁文缛节]]起源** 西奥多·[[Franklin D. Roosevelt|罗斯福总统]]设立基普委员会，发现政府各部门采购了 278 种笔和 28 种墨水，吉福德·平肖批评繁文缛节（red tape）严重侵蚀行政效能。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch13|(Karp & Zamiska, 2025, pp. 148–149)]]
 > - **1920s — 韦伯理想型科层制确立** 韦伯在《经济与社会》中将科层制界定为人类历史上最理性的行政组织形态。
-> - **1960s — 公共选择学派的官僚寻租批判** 戈登·图洛克等学者提出[[Tullock's Bureaucracy Theory|官僚制理论]]，揭示官僚追求预算最大化、信息垄断与规避风险的自利行为。
+> - **1960s — [[Public Choice Theory|公共选择学派]]的官僚寻租批判** [[Gordon Tullock|戈登·图洛克]]等学者提出[[Tullock's Bureaucracy Theory|官僚制理论]]，揭示官僚追求预算最大化、信息垄断与规避风险的自利行为。
 > - **1980s — 欧陆[[Policy Network|政策网络]]转向与科层微观规制破产** 荷兰等西欧国家打破自上而下韦伯式科层指令迷信；面对福利国家财政危机与高校规模暴增，中央政府放弃繁复细密的事前审批，在 1985 年 [[Higher Education Autonomy and Quality|HOAK]] 白皮书中确立“间接[[Steering at a Distance|远距离操纵]]”，实现国家治理从垂直科层向多理性政策网络的[[Paradigm|范式]]突围。[[Argument_Kickert_1995_Governance|(Kickert, 1995, pp. 135–138, 148–150)]]
 > - **1980–1990s — 天价配件争议与采购改革** 1980 年代[[Department of Defense|五角大楼]] 435 美元普通锤子与 700 页军用饼干标准引发全美公愤；参议员[[John Glenn|约翰·格伦]]推动出台《[[Federal Acquisition Streamlining Act of 1994|1994年联邦采购精简法]]》（FASA），确立[[Commercial Off-The-Shelf|商用现货]]优先原则以冲破采办科层避险防线。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch13|(Karp & Zamiska, 2025, pp. 148–152)]]
 > - **1995 — [[OECD|经合组织]]《转型中的治理》指责福利国家集权科层制僵化** 经合组织发布《转型中的治理》（*Governance in Transition*），指责战后中央集权科层制过于昂贵、迟钝且与跨国资本流动脱节，全面推动以放权、外包与绩效审计为核心的[[New Public Management|新公共管理]]（NPM）重组。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, pp. 440–441)]]
 > - **2009 — 里兹维与林加德揭示国际官僚机构演变为自主政策行动者** 里兹维与林加德系统考察经合组织教育司演化史，揭示常任秘书处技术官僚如何从政策协商论坛演进为具有独立议程与制度利益的自主政策行动者。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, pp. 441–444)]]
 > - **2016 — 汤普森治理分类学视阈下的去科层化民主危机反思** 奥尼尔等人（[[Argument_ONeill_2016_Report|O'Neill et al., 2016]]）引入汤普森（Thompson, 1991）组织分类学，揭示公立教育去科层化改革并未带来高效市场，反而滑向了以非透明合同与隐性结盟为特征的网络与部落治理，导致传统科层制所维系的代议制民主问责和信息公开制度被系统性架空。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, pp. vii–viii, 3–7, 82–84)]]
-> - **2019 — 科层知识问题模型向循证教育治理拓展** 考恩（[[Argument_Cowen_2019_ERE|Cowen, 2019]]）将图洛克官僚金字塔信息损耗模型引入教育政策，阐明主权者为缓解专家委托与基层监督赤字而偏好去情境化的随机对照试验与系统综述，以管理透明度换取问责便利。
+> - **2019 — 科层[[Knowledge Questions|知识问题]]模型向[[Evidence-Based Education|循证教育]]治理拓展** 考恩（[[Argument_Cowen_2019_ERE|Cowen, 2019]]）将图洛克官僚金字塔信息损耗模型引入教育政策，阐明主权者为缓解专家委托与基层监督赤字而偏好去情境化的[[Randomised Controlled Trials|随机对照试验]]与[[Systematic Review|系统综述]]，以管理透明度换取问责便利。
 > - **2019 — 大学治理科层化与脱钩型官僚制确立** 马森与斯滕萨克（Maassen & Stensaker）基于 5 所欧洲公立旗舰大学经验，指出旨在强化战略管控的改革未催生紧密一体化组织，反而在行政领域强化专门化科层并在横向上与学术活动发生结构性脱钩。[[Argument_Maassen_Stensaker_2019_HEQ|(Maassen & Stensaker, 2019, pp. 465–466)]]
 > - **2025 — [[Technological Republic|技术共和国]]工程治理对防卫型科层制的系统解构** 卡普与扎米斯卡在《技术共和国》中尖锐剖析科层制副总裁层级、资历地位固化、[[Meeting-Industrial Complex|会议工业复合体]]、唯命是从顺从偏好以及公共采办定制垄断，揭示礼貌合规与避险机制阻断一线实效的机理，确立以[[Swarm Intelligence|群智能]]、去中介化、[[Constructive Disobedience|建设性不服从]]与[[Commercial Off-The-Shelf|商用现货]]准入为核心的[[Engineering Mindset|工程思维]]作为重构公共治理的替代范式。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch10|(Karp & Zamiska, 2025, p. 121)]]; [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch11|(Karp & Zamiska, 2025, pp. 124–128)]]; [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch12|(Karp & Zamiska, 2025, pp. 132–136)]]; [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch13|(Karp & Zamiska, 2025, pp. 141–154)]]
 > - **2026 — 高等教育研究中的[[Enabling Bureaucracy|赋能型官僚制]]实证转向** [[Argument_DeJong_2026_SHE|de Jong (2026)]] 引入赋能型官僚制与[[Cycle of Credit|信用循环]]框架，基于美国研究型大学 22 位专业支持人员访谈证实科层规则与支持岗位通过促成、塑形、提效与加速资源转化直接助力知识生产，回应了行政膨胀批判与[[De-coupled Bureaucracy|脱钩型官僚制]]判断。[[Argument_DeJong_2026_SHE|(de Jong, 2026, pp. 1241, 1249–1250)]]

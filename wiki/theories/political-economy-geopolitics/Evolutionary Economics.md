@@ -8,7 +8,7 @@ aliases:
 summary: "以 Nelson & Winter（1982）为奠基的经济学流派，将经济变迁视为多样性变异、组织惯例学习、路径依赖与动态选择的演化过程；批判新古典静态均衡假设，为技术轨迹、创新系统、公共动态能力与引领和学习范式提供底层理论基石"
 type: theory
 theory_field: "political-economy-geopolitics"
-theory_related_count: 67
+theory_related_count: 69
 theory_related_level: 6
 theory_related_stars: "💎💎"
 theory_related_color: "#fef3c7"
@@ -42,6 +42,7 @@ related_concepts:
   - "[[Patient Capital]]"
   - "[[Grand Challenges]]"
   - "[[New Public Management]]"
+  - "[[Social Economy]]"
   - "[[Neoliberalism]]"
   - "[[University-Industry Collaboration]]"
   - "[[Document]]"
@@ -66,6 +67,7 @@ related_theories:
   - "[[Systems of Innovation]]"
   - "[[Techno-economic Paradigm]]"
   - "[[Pavitt Taxonomy]]"
+  - "[[Public Choice Theory]]"
   - "[[Three Generations of Mission-Oriented Policy]]"
   - "[[ROAR Framework]]"
 related_methods:
@@ -94,7 +96,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-06-10
-updated: 2026-11-19
+updated: 2026-12-08
 ---
 
 ---
@@ -228,7 +230,7 @@ updated: 2026-11-19
 ### 命题六　长波通用技术范式转型引发深层制度滞后，制度多样性试错是克服路径锁定的演化保障
 
 > [!concept-lens] [[Techno-economic Paradigm|技术-经济范式]]转型与制度多样性
-> 探讨颠覆性[[General Purpose Technology|通用技术]]变革在宏观社会经济系统中的演化传导路径，论证制度多样性对于避免过早技术与体制锁定的决定性价值。
+> 探讨颠覆性[[General Purpose Technology|通用技术]]变革在宏观[[Social Economy|社会经济]]系统中的演化传导路径，论证制度多样性对于避免过早技术与体制锁定的决定性价值。
 
 > [!claim] Freeman & Perez
 > **长波范式转型与制度多样性命题** 当以微电子为代表的全新[[General Purpose Technology|通用技术]]颠覆既有生产组织时，技术变迁的速率远快于社会制度的重构速率，必然引发全社会层面的“制度滞后”（Institutional Lag）与结构性调整危机。新技术潜力的充分释放，要求国家在劳动关系、职业教育大纲、工装设计、专利规制乃至电信基础设施上完成全方位的制度重构。在这一过程中，演化经济学坚决反对推行单一[[Neoliberalism|新自由主义]]经济治理模板的“单一文化”（Monoculture）；不同国家和[[Regional Innovation System|区域创新系统]]在组织形态、产业扶持政策与[[University-Industry Collaboration|产学合作]]机制上的多样性探索（Diversity），为全人类探索新技术范式的制度适配路径提供了不可替代的演化试错保障。[[Argument_Freeman_1995_CJE|(Freeman, 1995, pp. 17–19)]]
@@ -267,7 +269,7 @@ updated: 2026-11-19
 > > - **Nelson and Winter (1982)** 强调经济系统的非线性和[[Path Dependence|路径依赖]]使得计算机仿真比封闭方程更能真实再现产业演化动力学。
 >
 > > [!axis] 国家[[Market Shaping and Creating|市场塑造]]能力与政治寻租风险
-> > 演化经济学赋予国家在市场塑造中极其积极的主导角色，受到公共选择学派与自由主义经济学家的强烈质疑，担忧政府方向设定演化为行政垄断与权力寻租。
+> > 演化经济学赋予国家在市场塑造中极其积极的主导角色，受到[[Public Choice Theory|公共选择学派]]与自由主义经济学家的强烈质疑，担忧政府方向设定演化为行政垄断与权力寻租。
 > >
 > > - **Buchanan (2003)** 认为任何偏离自由市场的垂直干预都会沦为利益集团游说的温床。
 > > - **[[Argument_Mazzucato_2018_ICC|Mazzucato (2018)]]** 主张以重大社会挑战为靶向“[[Picking the Willing|挑选意愿者]]”、构建分散化探索型公共机构与风险收益对称契约以化解寻租弊端。[[Argument_Mazzucato_2018_ICC|(Mazzucato, 2018, pp. 805–810)]]

@@ -8,7 +8,7 @@ subtype: program
 region: uk
 fact_region: "uk"
 fact_kind: "program"
-fact_related_count: 8
+fact_related_count: 9
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#ede9fe"
@@ -33,13 +33,14 @@ related_instruments:
 related_persons: []
 related_facts:
   - "[[Education Endowment Foundation]]"
+  - "[[Behavioural Insights Team]]"
 related_arguments:
   - "[[Argument_Skipp_Tanner_2015_EEF]]"
   - "[[Argument_Sanders_2021_EEF]]"
 confidence: medium
 status: draft
 created: 2026-10-28
-updated: 2026-11-02
+updated: 2026-12-08
 ---
 
 ---
@@ -76,7 +77,7 @@ updated: 2026-11-02
 > [!actor-grid] 实施协同矩阵
 > - **开发与支持方** 墨尔本大学团队分析课堂记录并生成反馈，Ai-Media 提供转写和技术平台。
 > - **交付与协调方** 首期由 Nesta 与大学团队招募、培训和管理学校；第二期由学校、学生与教师网络（The Schools, Students and Teachers Network，SSAT）负责招募与使用支持。
-> - **独立评估方** 英国国家社会研究中心（National Centre for Social Research，NatCen）在试点中收集访谈与观察资料，向干预团队反馈实施问题；后续由行为洞察团队（Behavioural Insights Team，BIT）开展学业效果与[[Implementation and Process Evaluation|过程评估]]。
+> - **独立评估方** 英国国家社会研究中心（National Centre for Social Research，NatCen）在试点中收集访谈与观察资料，向干预团队反馈实施问题；后续由[[Behavioural Insights Team|行为洞察团队]]（Behavioural Insights Team，BIT）开展学业效果与[[Implementation and Process Evaluation|过程评估]]。
 > - **校内参与者** 教师提交课堂记录并反思反馈，指定导师支持专业讨论；试点学生共享平板阅读字幕并提交小组反馈。
 
 > [!pathways] 实施路径与管理

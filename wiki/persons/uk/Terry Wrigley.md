@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 36
+person_related_count: 38
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Neoliberalism]]"
   - "[[Discourse]]"
   - "[[Deprofessionalisation]]"
+  - "[[Folk-View of Science]]"
   - "[[Scientific Method]]"
   - "[[Evidence-Based Reform]]"
   - "[[Visible Learning]]"
@@ -45,6 +46,7 @@ related_theories:
   - "[[Realist Evaluation]]"
   - "[[Third Generation Activity Theory]]"
   - "[[Institutional Logics]]"
+  - "[[Public Choice Theory]]"
 related_methods:
   - "[[Randomised Controlled Trials]]"
   - "[[Meta-analysis]]"
@@ -68,7 +70,7 @@ related_facts:
 confidence: high
 status: draft
 created: '2026-05-01'
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 > [!person-profile] 人物档案
@@ -98,7 +100,7 @@ updated: 2026-12-07
 >
 > > "The sloganistic 'what works' reflects a neoliberal demand to extract maximum efficiency from education, while marginalising the qualitative and political [[Dimensions|dimensions]] of human formation." ([[Argument_Wrigley_2018_BERJ\|Wrigley, 2018, p. 13]])
 >
-> 4. **"简单科学观"批判（与 McCusker 合作，2019）** [[Argument_Wrigley_2019_ERE\|Wrigley and McCusker (2019)]] 将批判从方法论层次提升至**科学哲学**层次——论证 EBT 倡导者的"科学"宣称依赖于一种过分简化的**民间科学观（folk-view of science, Thomas, 2012, p. 28）**，它捕捉了科学的表面特征（实验、测量、统计）但缺乏对[[Scientific Method\|科学方法]]的理论理解。通过 [[EEF Teaching and Learning Toolkit]] 体育参与条目的深度案例追踪，展示了元-元分析如何在多级统计聚合中系统性消除因果解释信息。详见 [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]]。
+> 4. **"简单科学观"批判（与 McCusker 合作，2019）** [[Argument_Wrigley_2019_ERE\|Wrigley and McCusker (2019)]] 将批判从方法论层次提升至**科学哲学**层次——论证 EBT 倡导者的"科学"宣称依赖于一种过分简化的 **[[Folk-View of Science|民间科学观]]（folk-view of science, Thomas, 2012, p. 28）**，它捕捉了科学的表面特征（实验、测量、统计）但缺乏对[[Scientific Method\|科学方法]]的理论理解。通过 [[EEF Teaching and Learning Toolkit]] 体育参与条目的深度案例追踪，展示了元-元分析如何在多级统计聚合中系统性消除因果解释信息。详见 [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]]。
 >
 > > "It is our contention that these appeals to science use a flawed and stereotyped vernacular image or 'folk-view' of the natural sciences for rhetorical effect but fail to probe sufficiently into the true characteristics of science." ([[Argument_Wrigley_2019_ERE\|Wrigley & McCusker, 2019, p. 111]])
 
@@ -114,7 +116,7 @@ updated: 2026-12-07
 > | 学者 | 批判层级 | 批判工具 |
 > |------|---------|---------|
 > | [[Argument_Biesta_2010_SPE\|Biesta (2010)]] | 哲学前提（[[Epistemology\|认识论]]/存在论/实践论） | [[John Dewey\|Dewey]] [[Pragmatism in China\|实用主义]]、Latour 科学社会学 |
-> | [[Argument_Cowen_2019_ERE\|Cowen (2019)]] | [[Institutional Logics\|制度逻辑]]（官僚委托需求） | Tullock 公共选择理论 |
+> | [[Argument_Cowen_2019_ERE\|Cowen (2019)]] | [[Institutional Logics\|制度逻辑]]（官僚委托需求） | Tullock [[Public Choice Theory\|公共选择理论]] |
 > | **Wrigley** (2018) | **方法技术（[[Randomised Controlled Trials\|RCT]]→[[Meta-analysis\|元分析]]→[[Meta-meta-analysis\|元元分析]]的三级失真）** | **[[Critical Realism\|批判实在论]]（Bhaskar/Sayer/Pawson）** |
 > | **Wrigley & McCusker** (2019) | **科学哲学 + 方法技术（简单科学观 + 案例追踪）** | **批判实在论 + [[Education Endowment Foundation\|EEF]] Toolkit 深度案例追踪** |
 >

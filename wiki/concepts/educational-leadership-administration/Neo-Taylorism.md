@@ -7,7 +7,7 @@ aliases:
 summary: "Taylor 科学管理原理在教育行政与学校治理中的当代复兴，指运用唯一最佳方法预设、效应量排名、碎片化操作单元与全景监控规训教学与专业劳动的管理思潮。"
 type: concept
 domain: "educational-leadership-administration"
-related_count: 70
+related_count: 72
 related_level: 7
 related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
@@ -57,6 +57,7 @@ related_concepts:
   - "[[Performativity]]"
   - "[[Teacher Qualifications]]"
 related_theories:
+  - "[[Public Choice Theory]]"
   - "[[Panopticism]]"
   - "[[Behaviorism]]"
   - "[[Critical Theory]]"
@@ -90,6 +91,7 @@ related_arguments:
   - "[[Argument_Hattie_2005_ACER]]"
   - "[[Argument_Hattie_2017_SLM]]"
   - "[[Argument_Eacott_2011_JEAH]]"
+  - "[[Argument_Wrigley_2019_ERE]]"
 related_instruments:
   - "[[Assessment Tools for Teaching and Learning]]"
   - "[[Visible Classroom]]"
@@ -100,7 +102,7 @@ updated: 2026-12-08
 ---
 
 > [!def] Neo-Taylorism
-> **新泰勒主义（Neo-Taylorism in Educational Administration）** 指弗雷德里克·温斯洛·泰勒（Frederick W. Taylor, 1911）的科学管理原理在当代教育治理与学校行政中的复兴。它以“寻找唯一最佳方法”（One Best Way）与“最大化投入回报”为核心驱动，借助[[Positivism|实证主义]]量化指标、[[Meta-analysis|元分析]][[Effect Size|效应量]]排行榜以及数字化监控工具，将充满情境复杂性与伦理交往的教育实践拆解为离散、可测算、可标准化的技术操作单元，对一线教师的专业劳动实施自上而下的绩效监控与规训控制。[[Argument_Eacott_2017_SLM|(Eacott, 2017, pp. 418–422)]]; [[Argument_Nielsen_2021_NordPsych|(Nielsen & Klitmøller, 2021a, pp. 14–15)]]
+> **新[[Charles Taylor|泰勒]]主义（Neo-Taylorism in Educational Administration）** 指弗雷德里克·温斯洛·泰勒（Frederick W. Taylor, 1911）的科学管理原理在当代教育治理与学校行政中的复兴。它以“寻找唯一最佳方法”（One Best Way）与“最大化投入回报”为核心驱动，借助[[Positivism|实证主义]]量化指标、[[Meta-analysis|元分析]][[Effect Size|效应量]]排行榜以及数字化监控工具，将充满情境复杂性与伦理交往的教育实践拆解为离散、可测算、可标准化的技术操作单元，对一线教师的专业劳动实施自上而下的绩效监控与规训控制。[[Argument_Eacott_2017_SLM|(Eacott, 2017, pp. 418–422)]]; [[Argument_Nielsen_2021_NordPsych|(Nielsen & Klitmøller, 2021a, pp. 14–15)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 指向一种将工厂装配线流水逻辑平移至学校[[Champ|场域]]的管理主义意识形态，预设教学效能可以脱离社会阶级、学校文化与师生[[Intentionality|主体意向性]]，还原为孤立技术干预的算力优化。
@@ -125,7 +127,7 @@ updated: 2026-12-08
 > | 维度 | 经典泰勒主义（Classical Taylorism） | 新泰勒主义（Neo-Taylorism in Education） | 新公共管理（[[New Public Management\|NPM]]） | 专业技艺与实践反思取向 | 大师崇拜（[[Cult of the Guru]]） |
 > |:---|:---|:---|:---|:---|:---|
 > | **核心追求** | 消除体力磨洋工，实现体力劳动动作标准化 | 消除教学得过且过，实现心智教学干预标准化 | 引入市场竞争、绩效问责与契约外包 | 发展教师[[Professional Judgment\|专业判断]]、情境反思与自主技艺 | 寻求单一超凡权威与一揽子灵丹妙药 |
-> | **合法化依据** | 秒表测时与工厂动作分解实验 | 大数据[[Meta-analysis\|元分析]]、[[Effect Size\|效应量]]排行榜与“循证科学” | 公共选择理论与新制度经济学 | [[Practical Epistemology\|实践认识论]]、[[Action Research\|行动研究]]与教育诠释学 | 个人魅力、商业品牌包装与政商网络背书 |
+> | **合法化依据** | 秒表测时与工厂动作分解实验 | 大数据[[Meta-analysis\|元分析]]、[[Effect Size\|效应量]]排行榜与“循证科学” | [[Public Choice Theory\|公共选择理论]]与新制度经济学 | [[Practical Epistemology\|实践认识论]]、[[Action Research\|行动研究]]与教育诠释学 | 个人魅力、商业品牌包装与政商网络背书 |
 > | **教师与劳动者角色** | 执行工程师指令的流水线工兵 | 执行最佳实践清单的技术工人 | 接受[[Performance Indicators\|绩效指标]]考核的理性经济人 | 面对不确定情境的专业反思者与文化主体 | 遵循大师处方的受训者与品牌追随者 |
 > | **知识与教学观** | 动作与工时参数（物理还原论） | 孤立因果[[Variable\|变量]]的算力优化（统计还原论） | 投入-产出比与客户满意度指标 | 充满伦理、交往与主体间意义的生命实践 | 大师垄断的现成处方与确定性教条 |
 > | **典型监控载体** | 车间工长与穿孔考勤卡 | 效应量气压计、[[Assessment Tools for Teaching and Learning\|asTTle]] 仪表盘与 HITS 清单 | 绩效关键业绩指标（KPI）与审计排行榜 | 教师[[Professional Learning Community\|专业学习共同体]]与同行叙事评议 | 认证学校资质挂牌与培训工作坊 |

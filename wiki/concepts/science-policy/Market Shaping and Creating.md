@@ -11,7 +11,7 @@ aliases:
 summary: "指国家与公共机构不局限于事后修复既有市场失灵，是通过战略投资、需求侧公共采购、标准规制、制度化附加条件与前沿引领，依托公共动态能力主动构筑、从零创造并共同重塑新经济、社会与技术景观的公共政策范式。"
 type: concept
 domain: "science-policy"
-related_count: 51
+related_count: 54
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Public Dynamic Capabilities]]"
   - "[[Mission-Oriented Innovation Policy]]"
   - "[[Big Science]]"
+  - "[[De-risking]]"
   - "[[Patient Capital]]"
   - "[[Apprenticeship]]"
   - "[[Dynamic Assessment]]"
@@ -48,6 +49,7 @@ related_concepts:
   - "[[Picking the Willing]]"
   - "[[Directionality of Innovation]]"
 related_theories:
+  - "[[Public Choice Theory]]"
   - "[[Evolutionary Economics]]"
   - "[[Systems of Innovation]]"
   - "[[Technological Trajectories]]"
@@ -62,6 +64,7 @@ related_persons:
   - "[[John E. Tilton]]"
   - "[[Bengt-Åke Lundvall]]"
 related_facts:
+  - "[[AIMS Programme]]"
   - "[[CERN]]"
   - "[[DARPA]]"
   - "[[National Institutes of Health]]"
@@ -83,7 +86,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-03
-updated: 2026-11-19
+updated: 2026-12-08
 ---
 
 ---
@@ -99,7 +102,7 @@ updated: 2026-11-19
 > [!citation-card] [[Mariana Mazzucato|马祖卡托]]论市场塑造超越市场修复
 > 使命导向政策体现了一种比单纯修补更为积极主动的政策取向。这要求公共机构有责任主动塑造和创造市场与系统，而不仅仅是修复它们；创造财富，而不仅仅是重新分配财富。在市场失灵框架下，事前分析旨在估算成本收益，事后分析验证是否有效修复；相反，在主动共创市场的使命框架下，需要在创新政策全过程中建立持续且动态的监测与评估。[[Argument_Mazzucato_2018_ICC|(Mazzucato, 2018, pp. 806–807)]]
 >
-> *And yet missions exemplify a more proactive approach to policy than fixing suggests. It has required public organizations to be responsible for actively shaping and creating markets and systems, not just fixing them, and for creating wealth, not just redistributing it. In a market failure framework, ex ante analysis aims to estimate benefits and costs... In contrast, a mission-oriented framework, which actively cocreates new markets, requires continuous and dynamic monitoring and evaluation.*
+> *And yet missions exemplify a more proactive approach to policy than fixing suggests. It has required public organizations to be responsible for actively shaping and creating markets and systems, not just fixing them, and for creating wealth, not just redistributing it. In a market failure framework, ex ante analysis [[AIMS Programme|aims]] to estimate benefits and costs... In contrast, a mission-oriented framework, which actively cocreates new markets, requires continuous and dynamic monitoring and evaluation.*
 
 > [!citation-card] 卡特尔与马祖卡托论市场塑造作为使命政策的核心支柱
 > [[Mission-Oriented Innovation Policy|使命导向创新政策]]包含两大支柱：首先是以明确的战略目的统领公共投资；其次是通过战略采购、前沿[[Big Science|大科学]]资助与规制重塑创造协同效应，在供给端与需求端产生广泛外溢，主动开辟并塑造新市场，进而引导和撬动私营企业开展自发探索与商业化投资。[[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, pp. 789–790)]]
@@ -116,13 +119,13 @@ updated: 2026-11-19
 > [!contrast-table] 市场修复[[Paradigm|范式]]与市场塑造共创范式辨析
 > | 维度 | 市场修复范式（Market Fixing） | 市场塑造与共创范式（Market Shaping & Creating） |
 > |---|---|---|
-> | **理论渊源** | 新古典福利经济学、公共选择理论。 | [[Evolutionary Economics\|演化经济学]]、[[Systems of Innovation\|创新系统理论]]、制度经济学。 |
+> | **理论渊源** | 新古典福利经济学、[[Public Choice Theory\|公共选择理论]]。 | [[Evolutionary Economics\|演化经济学]]、[[Systems of Innovation\|创新系统理论]]、制度经济学。 |
 > | **国家角色** | 修正外部性、提供公共品、弥补[[Market Failure\|市场失灵]]的事后“修补者”。 | 确立转型方向、承担早期风险、共创技术景观的“引领者”与规制协调者。 |
 > | **政策目标** | 追求配置效率（Allocative Efficiency），抚平短期市场摩擦。 | 追求动态效率（Dynamic Efficiency），开辟全新[[Technological Trajectories\|技术轨道]]与产业生态。 |
 > | **需求侧工具** | 将公共采购视为中性的行政物资买入过程。 | 将前沿公共采购与示范工程作为拉动技术外溢与供应链学习的核心引擎。 |
 > | **对私人投资影响** | 担忧国家投资会产生挤出效应（Crowding out）。 | 通过明确长期公共需求与增长空间产生挤入效应（Crowding in）。 |
 > | **评估标准** | 静态[[Cost-Benefit Analysis\|成本收益分析]]（CBA）、净现值核算。 | 动态[[Public Value\|公共价值创造]]、系统溢出效应与反思性组织学习。 |
-> | **公私关系** | 简单的去风险（De-risking）与单向资金补贴。 | 风险共担、收益对等共享与嵌入附加条件（[[Policy Conditionalities\|Conditionalities]]）的社会契约伙伴关系。 |
+> | **公私关系** | 简单的[[De-risking\|去风险]]（De-risking）与单向资金补贴。 | 风险共担、收益对等共享与嵌入附加条件（[[Policy Conditionalities\|Conditionalities]]）的社会契约伙伴关系。 |
 
 ---
 

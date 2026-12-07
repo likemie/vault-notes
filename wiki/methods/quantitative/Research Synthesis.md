@@ -8,7 +8,7 @@ summary: "研究综合是系统检索、严格评估并整合针对特定研究�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 52
+method_related_count: 59
 method_related_level: 5
 method_related_stars: "💎⭐⭐"
 method_related_color: "#dcfce7"
@@ -43,6 +43,7 @@ related_concepts:
   - "[[Primary and Secondary Documents]]"
   - "[[Ecological Fallacy]]"
   - "[[Pragmatic Paradigm]]"
+  - "[[Bureaucracy]]"
 related_theories:
   - "[[Phenomenology]]"
 related_methods:
@@ -64,24 +65,30 @@ related_methods:
   - "[[Standard Error]]"
   - "[[Sample Size Determination]]"
   - "[[Statistical Significance]]"
+  - "[[Random Sampling]]"
   - "[[Trim and Fill Method]]"
   - "[[Weight of Evidence Framework]]"
+  - "[[Experimental Research]]"
 related_instruments:
   - "[[PRISMA]]"
 related_persons:
   - "[[John Hattie]]"
+  - "[[Gordon Tullock]]"
 related_facts:
+  - "[[National Reading Panel]]"
   - "[[EVIPNet]]"
   - "[[Center for Rapid Evidence Synthesis]]"
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch17]]"
   - "[[Argument_Snook_2009_NZJES]]"
+  - "[[Argument_Slavin_2002_ER]]"
   - "[[Argument_Steiner-Khamsi_2024_UNESCO]]"
+  - "[[Argument_Cowen_2019_ERE]]"
   - "[[Argument_Wadhwa_2024_RER]]"
 confidence: high
 status: active
 created: 2026-10-17
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
@@ -132,7 +139,7 @@ updated: 2026-12-07
 ---
 
 > [!method-fit] 适用判断
-> - **适合使用** 当某一学术议题或政策干预积累了大量分散、相互矛盾甚至对立的独立实证研究，亟需对其因果[[Effect Size|效应量]]级、[[Heterogeneity|异质性]]来源及干预规律进行系统评估时。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch17|(Cohen et al., 2011, Ch17, p. 384)]] 此外，在公共治理与教育决策中，常设中介实体采用快速证据综合，可在紧迫[[Policy Window|政策窗口]]期内为高层决策提供定制化实证简报；针对存在正常科学分歧但反对者常渲染专家意见不一的政策领域，由不同学术视角成员组成并配备专职研究团队的常设独立审查委员会可通过持续研究综合形成通俗共识（如美国国家阅读委员会与[[National Reading Panel|国家阅读专家小组]]报告；[[Argument_Slavin_2002_ER|Slavin, 2002, p. 19]]）。[[Argument_Steiner-Khamsi_2024_UNESCO|(Steiner-Khamsi, Faul, et al., 2024, p. 35)]]
+> - **适合使用** 当某一学术议题或政策干预积累了大量分散、相互矛盾甚至对立的独立实证研究，亟需对其因果[[Effect Size|效应量]]级、[[Heterogeneity|异质性]]来源及干预规律进行系统评估时。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch17|(Cohen et al., 2011, Ch17, p. 384)]] 此外，在公共治理与教育决策中，常设中介实体采用快速证据综合，可在紧迫[[Policy Window|政策窗口]]期内为高层决策提供定制化实证简报；针对存在正常科学分歧但反对者常渲染专家意见不一的政策领域，由不同学术视角成员组成并配备专职研究团队的常设独立审查委员会可通过持续研究综合形成通俗共识（如美国国家阅读委员会与国家阅读专家小组报告；[[Argument_Slavin_2002_ER|Slavin, 2002, p. 19]]）。[[Argument_Steiner-Khamsi_2024_UNESCO|(Steiner-Khamsi, Faul, et al., 2024, p. 35)]]
 > - **谨慎使用** 原始研究在概念[[Operationalization|操作化]]、测量工具和理论[[Paradigm|范式]]上存在高度异质性时；若强行合并计算总体平均数，会掩盖学科、学段和文化情境的决定性差异。[[Argument_Snook_2009_NZJES|(Snook et al., 2009, pp. 96–97)]]
 > - **不适合使用** 处于探索初期的新兴研究领域（原始研究数量极少或缺乏方法学规范）；企图绕过对[[Primary and Secondary Documents|初级文献]]设计缺陷的严格把关，将低质量调查与严谨实验机械混合以追求庞大数据量的粗放操作。[[Argument_Snook_2009_NZJES|(Snook et al., 2009, pp. 94–96)]]
 
@@ -142,7 +149,7 @@ updated: 2026-12-07
 > - **“粗糙输入导致荒谬输出”（Garbage In, Garbage Out, GIGO）** 统计模型无法纠正底层实证研究在抽样偏差、测量误差与因果识别上的根本缺陷；如果放弃对[[Primary and Secondary Documents|原始文献]]的质量筛选，汇聚出的庞大数据库只会生产具有假性精确感的误导性数字。
 > - **[[Publication Bias|发表偏倚]]（Publication Bias）侵蚀** 学术发表与商业项目倾向于发表具有[[Statistical Significance|统计显著性]]或正向效应的成果，未发表的零结果或负结果被系统性遗漏，导致研究综合计算出的[[Effect Size|效应量]]天然偏高。
 > - **去情境化的平均数陷阱** 将学前、小学、中学乃至成人教育，或不同学科领域的干预强行压缩为一个宏观平均数，极易导致“[[Ecological Fallacy|生态学谬误]]”，抹杀特定群体（如弱势儿童）起效的关键机制。
-> - **便利样本偏差与官僚过滤张力** 现实中有条件参与长期随机试验的学校往往具备更强的配合意愿、资源与研究者信任基础，使大规模研究综合实际汇总的样本仍接近[[Convenience Sampling|便利样本]]而非目标总体的[[Random Sampling|随机样本]]，且缺乏因果机制理论支撑时仍难克服归纳外推困境；在集中化教育官僚体系中，简化的效应量综合虽降低了高层审查专家的监督成本，却以牺牲一线实践关联性为代价 [[Argument_Cowen_2019_ERE|(Cowen, 2019)]]。
+> - **便利样本偏差与官僚过滤张力** 现实中有条件参与长期随机试验的学校往往具备更强的配合意愿、资源与研究者信任基础，使大规模研究综合实际汇总的样本仍接近便利样本而非目标总体的[[Random Sampling|随机样本]]，且缺乏因果机制理论支撑时仍难克服归纳外推困境；在集中化教育官僚体系中，简化的效应量综合虽降低了高层审查专家的监督成本，却以牺牲一线实践关联性为代价 [[Argument_Cowen_2019_ERE|(Cowen, 2019)]]。
 > - **补救与防范方式** 设立前置质量门槛与准入规程，运用[[Funnel Plot|漏斗图]]与[[Trim and Fill Method|剪补法]]诊断发表偏倚，开展严格的学段与学科亚组分析，并在报告结论时遵循[[Pragmatic Paradigm|实用主义]]原则，将证据定位于反思探究假设而非刚性行政指令。
 
 ---
@@ -160,9 +167,9 @@ updated: 2026-12-07
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Slavin_2002_ER|Slavin (2002)]] — 主张设立多元视角并配备专职团队的独立审查委员会开展持续研究综合（以国家阅读委员会与[[National Reading Panel|国家阅读专家小组]]为例），穿透相互冲突的宣称以建立可理解的政策共识（p. 19）。
+> - [[Argument_Slavin_2002_ER|Slavin (2002)]] — 主张设立多元视角并配备专职团队的独立审查委员会开展持续研究综合（以[[National Reading Panel|国家阅读委员会]]与国家阅读专家小组为例），穿透相互冲突的宣称以建立可理解的政策共识（p. 19）。
 > - [[Argument_Snook_2009_NZJES|Snook et al. (2009)]] — 援引国际循证[[Policy Network|政策网络]]（[[EVIPNet]]）对研究综合的规范定义，审查[[John Hattie|哈蒂]]未筛查原始研究质量的风险。
 > - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch17|Cohen et al. (2011, Ch17)]] — 将研究综合界定为整合多篇实证成果以为政策和实践提供高质量证据基础的方法家族。
 > - [[Argument_Steiner-Khamsi_2024_UNESCO|Steiner-Khamsi, Faul, et al. (2024)]] — 阐述乌干达[[Center for Rapid Evidence Synthesis|快速证据综合中心]]（ACRES）在数周内产出政策实证简报的治理机制。
 > - [[Argument_Wadhwa_2024_RER|Wadhwa et al. (2024)]] — 在跨国阅读与数学教育干预综述中阐明研究综合的证据评级与方法学筛选标准。
-> - [[Argument_Cowen_2019_ERE|Cowen (2019)]] — 揭示大规模实验研究综合仍受限于便利样本偏差与归纳外推困境，并从图洛克官僚制模型解释简化效应量综合为何在政策治理中得以维系。
+> - [[Argument_Cowen_2019_ERE|Cowen (2019)]] — 揭示大规模[[Experimental Research|实验研究]]综合仍受限于便利样本偏差与归纳外推困境，并从[[Gordon Tullock|图洛克]][[Bureaucracy|官僚制]]模型解释简化效应量综合为何在政策治理中得以维系。

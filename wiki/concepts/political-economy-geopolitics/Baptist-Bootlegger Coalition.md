@@ -9,7 +9,7 @@ aliases:
 summary: "公共规制与历史制度主义中解释奇特跨阵营政治同盟的经典机制；指出于崇高道德信念的规范性支持者与出于自私利益进行违规套利的投机者不可思议地联合捍卫同一项规范，共同抵御系统性制度改革"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 16
+related_count: 17
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -31,6 +31,7 @@ related_concepts:
 related_theories:
   - "[[Historical Institutionalism]]"
   - "[[Theory of Gradual Institutional Change]]"
+  - "[[Public Choice Theory]]"
   - "[[Rational Action Theory]]"
 related_methods:
   - "[[Accounts]]"
@@ -44,7 +45,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-11
-updated: 2026-11-14
+updated: 2026-12-08
 ---
 
 ---
@@ -150,7 +151,7 @@ updated: 2026-11-14
 > > 争论聚焦于管制法规的设立与维持究竟是为了保护公众还是为了保护利益集团。
 > >
 > > - **传统公共利益理论** 假定规制是为了纠正[[Market Failure|市场失灵]]、保护消费者与弱势群体。
-> > - **公共选择学派批判** 扬德尔指出，即使一项法规最初出于崇高的公共利益考量，其在政治竞争中能够长期存活下来的关键条件，必然是成功催生并绑定了能够借此寻租的“私酒贩”集团。
+> > - **[[Public Choice Theory|公共选择学派]]批判** 扬德尔指出，即使一项法规最初出于崇高的公共利益考量，其在政治竞争中能够长期存活下来的关键条件，必然是成功催生并绑定了能够借此寻租的“私酒贩”集团。
 >
 > > [!axis] 异质同盟的内部脆弱性与破裂边界
 > > 争论聚焦于动机对立的同盟在什么情形下会走向解体。

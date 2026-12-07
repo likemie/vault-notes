@@ -8,7 +8,7 @@ aliases:
 summary: "指使命导向创新政策中摒弃针对个别企业直接补贴的挑选赢家旧模式，转为以重大社会挑战为导向、依托公共动态能力在全经济范围内遴选激励具备转型意愿与协同攻关承诺跨界主体的引领与学习治理机制"
 type: concept
 domain: "science-policy"
-related_count: 27
+related_count: 29
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -29,10 +29,12 @@ related_concepts:
   - "[[Agile Governance]]"
   - "[[Document]]"
   - "[[Neoliberalism]]"
+  - "[[Horizontal Coordination]]"
   - "[[Cognitive Deskilling]]"
   - "[[Market Shaping and Creating]]"
   - "[[Public Value]]"
 related_theories:
+  - "[[Public Choice Theory]]"
   - "[[Path Dependence]]"
   - "[[Technological Trajectories]]"
   - "[[Developmental State]]"
@@ -53,7 +55,7 @@ related_methods:
 confidence: high
 status: active
 created: 2026-10-03
-updated: 2026-11-19
+updated: 2026-12-08
 ---
 
 ---
@@ -64,7 +66,7 @@ updated: 2026-11-19
 > [!concept-lens] 概念透镜
 > - **微观企业视阈** 改变企业获取国家资助的逻辑，将公共支持从“企业身份与政治游说能力”转向“实质性转型承诺与攻关意愿”。
 > - **中观产业视阈** 消除传统按工业代码划分政策支持的条块割裂，通过跨界任务连接传统基础工业（如冶金、建材、化工）与前沿新兴科技（如人工智能、生物合成、清洁能源）。
-> - **宏观政治经济视阈** 直面公共选择理论关于产业政策必然滋生寻租腐败的经典批评，以目标清晰、过程开放、结果多元的治理架构重塑国家战略引导的合法性。
+> - **宏观政治经济视阈** 直面[[Public Choice Theory|公共选择理论]]关于产业政策必然滋生寻租腐败的经典批评，以目标清晰、过程开放、结果多元的治理架构重塑国家战略引导的合法性。
 
 > [!citation-card] 从挑选赢家到挑选意愿者
 > 传统产业政策常常因为挑选特定赢家而陷入困境。使命导向政策并不试图在市场上预测哪家企业或哪项技术终将胜出；相反，它明确社会转型的战略方向，并挑选所有愿意投入该方向攻关的行动者（Picking the willing），在全经济范围内激励传统产业与高新技术领域的跨界协同。[[Argument_Mazzucato_2018_ICC|(Mazzucato, 2018, pp. 805–806)]]
@@ -184,7 +186,7 @@ updated: 2026-11-19
 > > - **动态能力派** 指出颠覆性创新充满根本不确定性，过于僵化的防错考核会迫使意愿者退守平庸的渐进改进，必须建立容忍早期失败并激励自适应学习的治理环境。[[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, pp. 790–798)]]
 
 > [!warning] 适用局限与能力边界
-> - **公共组织动态能力依赖** 挑选意愿者对政府官员的产业前沿洞察、跨部门协调与动态合同管理提出了极高要求；若公共部门深陷[[Cognitive Deskilling|去技能化]]与外部咨询依赖，极易退化为形式化申报。
+> - **公共组织动态能力依赖** 挑选意愿者对政府官员的产业前沿洞察、[[Horizontal Coordination|跨部门协调]]与动态合同管理提出了极高要求；若公共部门深陷[[Cognitive Deskilling|去技能化]]与外部咨询依赖，极易退化为形式化申报。
 > - **政治极化下的目标不稳定性** 当面对政党更迭或意识形态激烈冲突时，国家既定使命方向的连续性容易受到冲击，进而动摇意愿企业进行长期重资产投资的信心。
 
 ---

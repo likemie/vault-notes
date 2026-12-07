@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: italy
 person_region: "italy"
-person_related_count: 33
+person_related_count: 34
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -47,6 +47,7 @@ related_theories:
   - "[[Evolutionary Economics]]"
   - "[[ROAR Framework]]"
   - "[[Systems of Innovation]]"
+  - "[[Public Choice Theory]]"
 related_methods:
   - "[[Analytic Framework]]"
 related_instruments: []
@@ -65,7 +66,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-03
-updated: 2026-11-15
+updated: 2026-12-08
 ---
 
 ---
@@ -133,7 +134,7 @@ updated: 2026-11-15
 > [!debates] 学术争议
 >
 > > [!axis] 国家干预能力与市场扭曲风险
-> > 新古典经济学者与公共选择学派质疑政府能否准确把握技术变革方向，担忧过度干预会导致寻租、政治俘获与资本浪费；马祖卡托反驳指出，历史上根本性的[[General Purpose Technology|通用技术]]突破几乎均由公共资金早期重度承担，关键在于建立透明的组合管理与共担机制而非逃避引领。[[Argument_Mazzucato_2018_ICC|(Mazzucato, 2018, pp. 806–809)]]
+> > 新古典经济学者与[[Public Choice Theory|公共选择学派]]质疑政府能否准确把握技术变革方向，担忧过度干预会导致寻租、政治俘获与资本浪费；马祖卡托反驳指出，历史上根本性的[[General Purpose Technology|通用技术]]突破几乎均由公共资金早期重度承担，关键在于建立透明的组合管理与共担机制而非逃避引领。[[Argument_Mazzucato_2018_ICC|(Mazzucato, 2018, pp. 806–809)]]
 > >
 > > - **Buchanan (2003)** 批评行业性垂直干预极易被特定企业游说集团俘获，造成公共资源浪费。
 > > - [[Argument_Mazzucato_2018_ICC|Mazzucato (2018)]] 主张针对具体社会挑战（而非特定行业），通过“[[Picking the Willing|挑选意愿者]]”而非“挑选赢家”来规避传统寻租弊端。
