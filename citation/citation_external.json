@@ -61,10 +61,12 @@
     "ANVUR (2015)": "ANVUR, 2015",
     "ANVUR, 2015": "ANVUR, 2015",
     "APA (2002)": "APA, 2002",
+    "APA (2009)": "APA, 2009",
     "APA (2020)": "APA, 2020",
     "APA Publication Manual (2020)": "APA Publication Manual, 2020",
     "APA Publication Manual, 2020": "APA Publication Manual, 2020",
     "APA, 2002": "APA, 2002",
+    "APA, 2009": "APA, 2009",
     "APA, 2020": "APA, 2020",
     "ARIA (2021)": "ARIA, 2021",
     "ARIA, 2021": "ARIA, 2021",
@@ -1717,6 +1719,8 @@
     "Bai et al., 2020": "Bai et al., 2020",
     "Baig (2017)": "Baig, 2017",
     "Baig, 2017": "Baig, 2017",
+    "Bailar (1997)": "Bailar, 1997",
+    "Bailar, 1997": "Bailar, 1997",
     "Baildon & Ong (2022)": "Baildon & Ong, 2022",
     "Baildon & Ong, 2022": "Baildon & Ong, 2022",
     "Baildon & Sim (2010)": "Baildon & Sim, 2010",
@@ -11834,8 +11838,6 @@
     "Hattie & Donoghue, 2016": "Hattie & Donoghue, 2016a",
     "Hattie & Donoghue, 2016a": "Hattie & Donoghue, 2016b",
     "Hattie & Donoghue, 2016b": "Hattie & Donoghue, 2016b",
-    "Hattie & Hamilton (2020)": "Hattie & Hamilton, 2020",
-    "Hattie & Hamilton, 2020": "Hattie & Hamilton, 2020",
     "Hattie & Hansford (1982)": "Hattie & Hansford, 1982",
     "Hattie & Hansford (1983)": "Hattie & Hansford, 1983",
     "Hattie & Hansford, 1982": "Hattie & Hansford, 1982",
@@ -23230,6 +23232,8 @@
     "Robert Putnam (2000)": "Robert Putnam, 2000",
     "Robert Putnam, 1988": "Robert Putnam, 1988",
     "Robert Putnam, 2000": "Robert Putnam, 2000",
+    "Robert Rosenthal (1979)": "Robert Rosenthal, 1979",
+    "Robert Rosenthal, 1979": "Robert Rosenthal, 1979",
     "Robert Slavin (1978)": "Robert Slavin, 1978",
     "Robert Slavin (1986)": "Robert Slavin, 1986",
     "Robert Slavin (2014)": "Robert Slavin, 2014",
@@ -26767,7 +26771,9 @@
     "Sule (2016)": "Sule, 2016",
     "Sule, 2016": "Sule, 2016",
     "Sullivan (1993)": "Sullivan, 1993",
+    "Sullivan (2011)": "Sullivan, 2011",
     "Sullivan, 1993": "Sullivan, 1993",
+    "Sullivan, 2011": "Sullivan, 2011",
     "Sum & Jessop (2013)": "Sum & Jessop, 2013",
     "Sum & Jessop, 2013": "Sum & Jessop, 2013",
     "Sumathipala & Murray (2006)": "Sumathipala & Murray, 2006",
@@ -32210,6 +32216,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/research-methodology/Institutional Review Board.md"
+      ],
+      "title": ""
+    },
+    "APA, 2009": {
+      "aliases": [
+        "APA, 2009",
+        "APA (2009)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "APA, 2009"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md"
       ],
       "title": ""
     },
@@ -44315,6 +44336,21 @@
       ],
       "title": ""
     },
+    "Bailar, 1997": {
+      "aliases": [
+        "Bailar, 1997",
+        "Bailar (1997)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Bailar, 1997"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md"
+      ],
+      "title": ""
+    },
     "Baildon & Ong, 2022": {
       "aliases": [
         "Baildon & Ong, 2022",
@@ -46317,6 +46353,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Deng_2016_CE.md",
         "wiki/arguments/journal-articles/Journal of Educational Change/Argument_Barrenechea_2023_JEC.md",
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md",
         "wiki/concepts/educational-policy-reform/Deliverology.md"
       ],
       "title": "How the World’s Most Improved School Systems Keep Getting Better"
@@ -56014,6 +56051,7 @@
         "wiki/arguments/journal-articles/Nordic Psychology/Argument_Nielsen_2021_NordPsych.md",
         "wiki/arguments/journal-articles/Review of Educational Research/Argument_Lazonder_2016_RER.md",
         "wiki/arguments/journal-articles/Zeitschrift für Erziehungswissenschaft/Argument_Wecker_2016_ZfE.md",
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md",
         "wiki/concepts/instruction-pedagogy/Critiques of Visible Learning.md",
         "wiki/methods/quantitative/Between-Study Variance.md",
         "wiki/methods/quantitative/Effect Size Conversion.md",
@@ -73336,7 +73374,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/British Educational Research Journal/Argument_Wrigley_2018_BERJ.md"
+        "wiki/arguments/journal-articles/British Educational Research Journal/Argument_Wrigley_2018_BERJ.md",
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md"
       ],
       "title": ""
     },
@@ -118966,21 +119005,6 @@
       "seen_in": [],
       "title": "Learning strategies: A synthesis and conceptual model"
     },
-    "Hattie & Hamilton, 2020": {
-      "aliases": [
-        "Hattie & Hamilton, 2020",
-        "Hattie & Hamilton (2020)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Hattie & Hamilton, 2020"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md"
-      ],
-      "title": "Real gold vs, fool’s gold"
-    },
     "Hattie & Hansford, 1982": {
       "aliases": [
         "Hattie & Hansford, 1982",
@@ -119344,6 +119368,7 @@
         "wiki/arguments/journal-articles/Review of Education/Argument_Hogan_2013_ROE.md",
         "wiki/arguments/journal-articles/Zeitschrift für Erziehungswissenschaft/Argument_Wecker_2016_ZfE.md",
         "wiki/arguments/reports-policy-documents/Argument_Bouckaert_2023_OECD.md",
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md",
         "wiki/concepts/competency-and-assessment/Academic Achievement.md",
         "wiki/concepts/competency-and-assessment/Creativity.md",
         "wiki/concepts/competency-and-assessment/Metacognition.md",
@@ -119353,8 +119378,7 @@
         "wiki/concepts/educational-philosophy/Constructivist Paradigm.md",
         "wiki/concepts/educational-philosophy/Disciplina and Doctrina.md",
         "wiki/concepts/educational-philosophy/Learnification.md",
-        "wiki/concepts/educational-philosophy/Scientism.md",
-        "wiki/concepts/educational-policy-reform/Class Size.md"
+        "wiki/concepts/educational-philosophy/Scientism.md"
       ],
       "title": "Visible Learning: A Synthesis of Over 800 Meta-Analyses Relating to Achievement"
     },
@@ -120415,6 +120439,7 @@
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch17.md",
         "wiki/arguments/journal-articles/Review of Educational Research/Argument_Lazonder_2016_RER.md",
         "wiki/arguments/journal-articles/Zeitschrift für Erziehungswissenschaft/Argument_Wecker_2016_ZfE.md",
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md",
         "wiki/methods/quantitative/Meta-analysis.md"
       ],
       "title": "Statistical methods for meta-analysis"
@@ -167317,6 +167342,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/McGill Journal of Education/Argument_Bergeron_2017_MJE.md",
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md",
         "wiki/concepts/instruction-pedagogy/Critiques of Visible Learning.md",
         "wiki/methods/quantitative/Effect Size Conversion.md"
       ],
@@ -172542,7 +172568,9 @@
         "Moallem, 2013"
       ],
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md"
+      ],
       "title": "A Meta-Analysis of School Belonging and Academic Success and Persistence"
     },
     "Moallem, 2019": {
@@ -181713,7 +181741,9 @@
         "Nurmi, 2012"
       ],
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md"
+      ],
       "title": "Students' Characteristics and Teacher-Child Relationships in Instruction: A Meta-Analysis"
     },
     "Nurtamam et al., 2023": {
@@ -195147,7 +195177,9 @@
         "Preston, 2007"
       ],
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md"
+      ],
       "title": "Student-centered versus teacher-centered mathematics instruction: A meta-analysis"
     },
     "Prevoo et al., 2016": {
@@ -202409,6 +202441,21 @@
       ],
       "title": ""
     },
+    "Robert Rosenthal, 1979": {
+      "aliases": [
+        "Robert Rosenthal, 1979",
+        "Robert Rosenthal (1979)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Robert Rosenthal, 1979"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md"
+      ],
+      "title": ""
+    },
     "Robert Slavin, 1978": {
       "aliases": [
         "Robert Slavin, 1978",
@@ -204839,6 +204886,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md",
         "wiki/methods/quantitative/Fail-Safe N.md"
       ],
       "title": ""
@@ -228394,6 +228442,21 @@
       "seen_in": [],
       "title": "A meta-analysis of experimental research studies based on the Dunn and Dunn Learning Style Model and its relationship to academic achievement and performance"
     },
+    "Sullivan, 2011": {
+      "aliases": [
+        "Sullivan, 2011",
+        "Sullivan (2011)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Sullivan, 2011"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md"
+      ],
+      "title": ""
+    },
     "Sum & Jessop, 2013": {
       "aliases": [
         "Sum & Jessop, 2013",
@@ -235499,6 +235562,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/McGill Journal of Education/Argument_Bergeron_2017_MJE.md",
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md",
         "wiki/concepts/instruction-pedagogy/Critiques of Visible Learning.md",
         "wiki/methods/quantitative/Common Language Effect Size.md"
       ],

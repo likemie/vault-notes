@@ -272,6 +272,7 @@ updated: 2026-12-07
 > - **设计参数[[Incommensurability|不可通约性]]与跨设计混杂（Design Parameter Incommensurability）** 比较独立两组的组间准实验与追踪同一受试群体的组内前后测设计估计的是完全不同的总体参数（Morris & DeShon, 2002）。二阶[[Metascience|元科学]]审计证实，《[[Visible Learning|可见的学习]]》等宏观证据库存在严重的方法学违规：全库多达 17% 的因素直接混合组间与组内前后测，21% 混合组间实验与[[Correlational Research|相关性研究]]，彻底摧毁了[[Effect Size|效应量]]的可[[Commensuration|通约]]性与因果解释力（[[Argument_Kalmendal_2025_PsyArXiv|Kalmendal et al., 2025, pp. 15–16]]）。
 > - **法定单项合规掩盖全量证据赤字** 在证据治理中，单项 QED 易被[[Alienation|异化]]为合规工具，掩盖同一实践在全量证据库中高达 42%–51% 的无支持或负效应现实（[[Argument_Ginsberg_2024_EducPolicy\|Ginsberg et al., 2024, p. 177]]）。
 > - **实践维度的信息遮蔽** QED 同 [[Randomised Controlled Trials\|RCT]] 一样，若仅报告平均[[Effect Size\|效应量]]，会系统性遗漏学校采纳最急需的微观实施成本、师生满意度与本地适配指南（[[Argument_Ross_Morrison_2021_ECNUROE\|Ross & Morrison, 2021, pp. 120–122]]）。
+> - **目标总体代表性优势与官僚审查壁垒** 相较于受限于便利样本的随机试验，结合背景知识的观察性回归、准实验、[[Natural Experiment|自然实验]]、[[Instrumental Variables|工具变量]]与[[Difference-in-Differences|双重差分]]等设计往往能更有效地对一般目标总体抽样并提供更有用的政策效应估计；但其假设更为复杂、对非专业人士较难直观理解，因而在偏好简化协议与效应量的中央集权官僚问责体制中容易被边缘化（[[Argument_Cowen_2019_ERE|Cowen, 2019]]）。
 
 ---
 
@@ -307,3 +308,4 @@ updated: 2026-12-07
 > - [[Argument_Kalmendal_2025_PsyArXiv|Kalmendal et al. (2025)]] — 针对教育宏观二阶证据库开展系统性质量审计，揭示组间准实验、组内前[[Pre-test and Post-test|后测]]与相关性[[Observation Method|观察研究]]被随意机械混杂（全库仅 30% 纯粹基于组间实验，51 项混杂组间与组内设计），实证证明跨设计总体参数[[Incommensurability|不可通约性]]违背对因果解释力造成的毁灭性冲击。
 > - [[Argument_Wang_Barabasi_2021_Cambridge_Unit11|Wang & Barabási (2021)]] — 阐明科学学利用政策行政切分线构建准实验设计以克服选择偏差，评估早期挫折对长期成就因果影响的规程与局限（pp. 243–245, 248–251）。
 > - [[Argument_Fortunato_2018_Science|Fortunato et al. (2018)]] — 强调科学学研究必须超越纯描述性关联模型，倡导深度结合计量经济学准实验设计评估资助机制与评审政策改革的实际因果效应。（pp. 5–6）
+> - [[Argument_Cowen_2019_ERE|Cowen (2019)]] — 指出准实验、自然实验与双重差分等设计在许多公共政策领域比 RCT 更能有效抽样一般目标总体，却因假设复杂、不利于非专业官僚快速审查而在现行循证教育中遭冷落。

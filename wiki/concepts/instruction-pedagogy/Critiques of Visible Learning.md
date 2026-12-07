@@ -941,6 +941,7 @@ updated: 2026-12-07
 > >
 > > - **[[Argument_Bergeron_2017_MJE|Bergeron and Rivard (2017)]]; [[Argument_Kalmendal_2025_PsyArXiv|Kalmendal et al. (2025)]]** 通过严格数理证明与[[Preregistration|预注册]]全库审计证实初等概率计算崩溃且数据复现率不足 1%，从计量科学与实证规范上定性其不可作为教育决策依据。
 > > - **[[Argument_OConnor_2020_AJLL|Hattie (cited in O'Connor, 2020)]]** 坚持研究者的主观镜头优先于单纯数据，声称宏观理论框架从未被真正推翻，持续在商业平台上扩充未经清洗的基础数据。
+> > - **[[Argument_Hattie_Hamilton_2020_Corwin|Hattie and Hamilton (2020)]]** 承认排名误导、普通语言[[Effect Size|效应量]]编码错误及“手提箱式影响因素”重叠问题，取消排名并改按七大领域与三十二个子领域字母顺序排列，但主张二阶元分析如同“教育版 TripAdvisor”，不完美的大规模证据仍优于少数局部研究（pp. 13–21）。
 
 > [!tension] 批评谱系内部的两大进路张力：内部计量纠偏 vs. 外部教育哲学解构
 > - **内部计量学派（蓝方）** 以 [[Argument_Wecker_2016_ZfE|Wecker et al. (2016)]]、[[Argument_Bergeron_2017_MJE|Bergeron and Rivard (2017)]]、[[Argument_Kalmendal_2025_PsyArXiv|Kalmendal et al. (2025)]] 为代表，认为[[Meta-analysis|元分析]]本身作为[[Research Synthesis|证据综合]]工具具有科学价值，核心在于纠正加权缺失、模型错配、样本重叠等初等技术错误，通过提升元科学标准重构实证证据。
@@ -1008,6 +1009,7 @@ updated: 2026-12-07
 > - [[Argument_Qvortrup_2019_NordSTEP|Qvortrup (2019)]] — 支持者的系统论辩护，提出解释社群假说、[[Epistemology|认识论]]互补论，运用鲁曼系统自操作理论为[[Bounded Rationality|有限理性]]下的专业判断辩护。
 > - [[Argument_McKnight_2020_Discourse|McKnight and Whitburn (2020)]] — 文化政治与微观权力批判，从视觉中心主义、[[Panopticism|全景敞视]]规训、情感边缘化解构白板板书形式主义核查等形式主义景观。
 > - [[Argument_OConnor_2020_AJLL|O'Connor (2020)]] — 引文溯源核验，通过[[Whole Language|全语言]]案例揭露主观镜头凌驾于数据之上、选择性删除文献以压低效应量的先验审查偏倚。
+> - [[Argument_Hattie_Hamilton_2020_Corwin|Hattie and Hamilton (2020)]] — 哈蒂与汉密尔顿系统回应元分析与可见学习批评，承认排名误导、CLE 编码错误与数据重叠缺陷，改用“教育版 TripAdvisor”隐喻辩护（pp. 7–21）。
 > - [[Argument_Nielsen_2021_NordPsych|Nielsen and Klitmøller (2021a)]] — 概念同质性实证解剖，逐项核验标志性高排名反馈效应最大贡献文献，证实其建立在混淆强化、即时性与考官提示的概念标签[[Heterogeneity|异质性]]之上。
 > - [[Argument_Nielsen_2021_IRTP|Nielsen and Klitmøller (2021b)]] — [[Critical Theory|批判理论]]与制度合法化分析，结合丹麦改革揭示[[Technical Rationality|技术理性]]如何以控制承诺填补现代学校的[[Legitimation Crisis|合法化危机]]。
 > - [[Argument_Lilley_2022_TeacherExpertise|Lilley (2022)]] — 澳大利亚维州一线教师结合四十年从教观察与五十余篇批判文献，揭示 HITS 实施后校内示范课被取消、方差归因缺乏文献依据及“自我报告成绩”在课堂失效等问题（pp. 45–54）。
