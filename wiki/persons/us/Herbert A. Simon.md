@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 21
+person_related_count: 23
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -35,6 +35,7 @@ related_concepts:
   - "[[Artificial General Intelligence]]"
   - "[[Didaktik]]"
   - "[[Reflexivity]]"
+  - "[[Professional Support Staff]]"
   - "[[Generative Artificial Intelligence]]"
   - "[[Emergence]]"
 related_theories:
@@ -48,6 +49,7 @@ related_persons:
   - "[[Noam Chomsky]]"
 related_facts:
   - "[[Dartmouth Summer Research Project on Artificial Intelligence]]"
+  - "[[Gaokao Repetition]]"
 related_arguments:
   - "[[Argument_Qvortrup_2019_NordSTEP]]"
   - "[[Argument_Karp_Zamiska_2025_Technological_Republic]]"
@@ -56,7 +58,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-03
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
@@ -101,30 +103,33 @@ updated: 2026-12-07
 
 ---
 
-> [!claim] 核心思想
-> 人类决策者是在认知资源、信息不完整与时间匮乏多重约束下的[[Bounded Rationality|有限理性]]主体。完全理性经济人假定决策者具备无限信息处理能力。在复杂实践系统中，行动者只能通过启发式搜索寻求满意解，并依赖环境反馈持续修正。人类认知与数字计算机在本质上均属于物理符号系统，能够通过符号操作模拟人类的高阶智力行为与逻辑推理。
-
-> [!citation-card] 有限理性与人类决策的满意原则
-> 人类行为在追求目标的过程中受限于心理与环境的认知瓶颈，决策者无法穷尽所有备选方案及其未来后果，因而在实践中采取满意准则而非最优化准则。[[Argument_Qvortrup_2019_NordSTEP|(Qvortrup, 2019, p. 6)]]
+> [!person-thesis] 主张一｜人类决策受有限理性约束而寻求满意解而非最优解
+> 人类决策者是在认知资源、信息不完整与时间匮乏多重约束下的[[Bounded Rationality|有限理性]]主体。完全理性经济人假定决策者具备无限信息处理能力；但在复杂实践系统中，行动者无法穷尽所有备选方案及其未来后果，只能通过启发式搜索寻求满意解，并依赖环境反馈持续修正。[[Argument_Qvortrup_2019_NordSTEP|(Qvortrup, 2019, p. 6)]]
 >
-> *Decision-makers cannot possess complete information or infinite computational capacity, and therefore must seek satisficing choices under conditions of bounded rationality.*
+> > [!thesis-quote] 《行政行为》与有限理性满意原则
+> > 人类行为在追求目标的过程中受限于心理与环境的认知瓶颈，决策者无法穷尽所有备选方案及其未来后果，因而在实践中采取满意准则而非最优化准则。[[Argument_Qvortrup_2019_NordSTEP|(Qvortrup, 2019, p. 6)]]
+> >
+> > *Decision-makers cannot possess complete information or infinite computational capacity, and therefore must seek satisficing choices under conditions of bounded rationality.*
 
-> [!citation-card] 早期人工智能对机器替代脑力劳动的历史断言
-> 机器在二十年内将有能力胜任人类能够从事的任何工作。到 1980 年代，人类将主要被局限于需要物理世界身体移动的动能任务中。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch02|(Karp & Zamiska, 2025, pp. 25–26)]]
+> [!person-thesis] 主张二｜人类认知与数字计算机同属物理符号系统
+> 人类认知与数字计算机在本质上均属于物理符号系统，能够通过符号操作模拟人类的高阶智力行为与逻辑推理。基于此假说，西蒙在冷战早期提出机器将在二十年内胜任人类脑力工作的预言。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch02|(Karp & Zamiska, 2025, pp. 25–26)]]
 >
-> *Machines will be capable, within twenty years, of doing any work that a man can do. Men will retain their greatest comparative advantage in jobs that require kinetic manipulation of the physical environment.*
+> > [!thesis-quote] 早期人工智能对机器替代脑力劳动的历史断言
+> > 机器在二十年内将有能力胜任人类能够从事的任何工作。到 1980 年代，人类将主要被局限于需要物理世界身体移动的动能任务中。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch02|(Karp & Zamiska, 2025, pp. 25–26)]]
+> >
+> > *Machines will be capable, within twenty years, of doing any work that a man can do. Men will retain their greatest comparative advantage in jobs that require kinetic manipulation of the physical environment.*
 
 ---
 
 > [!influence-path] 影响路径
 > - **理论路径** 开创行为经济学与组织社会学，彻底动摇了古典完全竞争与理性选择[[Paradigm|范式]]；奠定了现代认知科学与信息加工心理学的理论范式。
 > - **方法与工程路径** 与纽厄尔共同确立符号 AI 的启发式搜索方法，成为早期专家系统与自动定理证明的核心技术基石。
-> - **教育与专业实践路径** 其[[Bounded Rationality|有限理性]]概念被当代教育学者（如 Qvortrup）引入[[Didaktik|教学理论]]，用于解释教学情境的高复杂度与教师[[Professional Judgment|专业判断]]的理性赤字，论证教学必须依赖形成性反馈与[[Reflexivity|反思性]]调整。
+> - **教育与专业实践路径** 其[[Bounded Rationality|有限理性]]概念被当代教育学者（如 Qvortrup）引入[[Didaktik|教学理论]]，用于解释教学情境的[[Gaokao Repetition|高复]]杂度与教师[[Professional Judgment|专业判断]]的理性赤字，论证教学必须依赖形成性反馈与[[Reflexivity|反思性]]调整。
 > - **技术哲学与地缘战略回顾** 其在冷战早期对[[Artificial General Intelligence|通用人工智能]]降临周期的激进预言，成为当代科技战略家反思技术周期律、历史乐观主义与认知盲区的重要思想坐标。
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Qvortrup_2019_NordSTEP|Qvortrup (2019)]] — 将西蒙的有限理性理论作为理解教学-学习关系与教师专业判断局限的[[Epistemology|认识论]]基石。
-> - [[Argument_Ryttberg_Geschwind_2021_TEM|Ryttberg and Geschwind (2021)]] — 运用其《行政行为》中的效率观与集权/分权理论框架，分析荷兰和挪威高校专业支持人员的组织平衡与代价。
+> - [[Argument_Ryttberg_Geschwind_2021_TEM|Ryttberg and Geschwind (2021)]] — 运用其《行政行为》中的效率观与集权/分权理论框架，分析荷兰和挪威[[Professional Support Staff|高校专业支持人员]]的组织平衡与代价。
 
 ---
 

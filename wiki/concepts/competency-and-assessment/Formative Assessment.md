@@ -265,5 +265,6 @@ updated: 2026-12-08
 > - [[Argument_Koller_2014_WhatWorks|Köller (2014)]] — 结合德语区实证教育研究审读可见学习，报告规则性测验结合形成性反馈[[Effect Size|效应量]]达 $d > 0.60$，并将形成性评估确立为落实教学质量三大基准维度与循证教学改进的核心基石（pp. 31, 35–36）。
 > - [[Argument_Meyer_2014_InterpretingData|Meyer (2014, pp. 126–127, 129)]] — 将形成性评价归入高推理教学深层结构前列，并设为直接与个别化教学的过程性反馈脚手架。
 > - [[Argument_Cowen_2019_ERE|Cowen (2019)]] — 援引英格兰促学评价（AfL）高反馈量却零成效案例（Christodoulou, 2016），说明脱离形成性与总结性区分及学习理论的反馈推广难以生效。
+> - [[Argument_Hattie_Hamilton_2018_Corwin|Hattie and Hamilton (2018)]] — 援引 Scriven（1967）与 Stake 汤品隐喻区分评价时机与用途，主张结合前馈、反馈、后馈三问循环与跨情境追踪实现精准教学导航（pp. 40–41）。
 > - [[Argument_Hattie_Hamilton_2020_AsGoodAsGold|Hattie and Hamilton (2020a)]] — 主张以形成性与总结性评价（Evaluation）取代评估（Assessment）二分，指出同一工具视用途而定且形成性评价同样须具备高测量效度与信度（pp. 16–17）。
 > - [[Argument_Hattie_Hamilton_2020_Corwin|Hattie and Hamilton (2020b)]] — 追踪“提供形成性评价”在 Visible Learning 四版数据库中的效应量回落（$0.90 \to 0.90 \to 0.48 \to 0.34$），说明其效能取决于反馈的具体性与采纳度（p. 17）。

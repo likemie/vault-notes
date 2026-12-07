@@ -9,7 +9,7 @@ subtype: organization
 region: uk
 fact_region: "uk"
 fact_kind: "organization"
-fact_related_count: 137
+fact_related_count: 138
 fact_related_level: 13
 fact_related_stars: "💎💎💎💎⭐"
 fact_related_color: "#fecdd3"
@@ -157,6 +157,7 @@ related_arguments:
   - "[[Argument_Slavin_2019_EducPsychol]]"
   - "[[Argument_Rowe_2023_ECNUROE]]"
   - "[[Argument_Skourdoumbis_2024_AER]]"
+  - "[[Argument_Hattie_Hamilton_2020_AsGoodAsGold]]"
   - "[[Argument_Torres_2022_BarriersMechanisms]]"
   - "[[Argument_Steiner-Khamsi_2024_UNESCO]]"
   - "[[Argument_Ginsberg_2024_EducPolicy]]"
@@ -294,7 +295,7 @@ updated: 2026-12-08
 
 > [!pathways] 业务运行与生态化转化机制
 > - **因果证据生成机制** 针对有潜力的教学创新公开招募提案 $\to$ 委托独立第三方开展[[Pre-test and Post-test\|前测]]-后测大规模 [[Randomised Controlled Trials\|RCT]] $\to$ 在国际标准随机对照试验编码（[[ISRCTN\|International Standard Randomised Controlled Trial Number]]，ISRCTN）[[Preregistration\|预注册]]方案与[[Statistical Analysis Plan\|统计分析计划]]（Statistical Analysis Plan，SAP） $\to$ 统一归档至[[National Pupil Database\|国家学生数据库]]（NPD）并发布完全公开的独立评估报告。
-> - **多维证据合成** 组织顶尖学者对全球数千项[[Meta-analysis\|元分析]]与本土试验进行二次综合，定期迭代《[[EEF Teaching and Learning Toolkit\|教学与学习工具包]]》，并推进编码上万项研究的教育数据库（Education Database）。
+> - **多维证据合成与知识缺口定向资助** 组织顶尖学者对全球数千项[[Meta-analysis\|元分析]]与本土试验进行二次综合，定期迭代《[[EEF Teaching and Learning Toolkit\|教学与学习工具包]]》，并推进编码上万项研究的教育数据库（Education Database）；同时率先绘制知识缺口地图，定向资助研究盲区以扭转被动反应性的研究格局（[[Argument_Hattie_Hamilton_2020_AsGoodAsGold|Hattie & Hamilton, 2020a, p. 18]]）。
 > - **校本落地渗透** 通过研究学校网络开展系统培训，指导校领导根据[[Pupil Premium\|学生津贴]]账目开展[[Evidence-Based Policy-Making|循证决策]]。
 
 ---

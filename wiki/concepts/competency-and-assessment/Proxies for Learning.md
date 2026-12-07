@@ -98,4 +98,5 @@ updated: 2026-12-08
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
+> - [[Argument_Hattie_Hamilton_2018_Corwin|Hattie and Hamilton (2018)]] — 在大脑神经学习过程尚无直接硬证据的约束下，界定课堂观察、高利害测评与元分析三大间接学习代理指标及其分辨率边界（pp. 27–41）。
 > - [[Argument_Hattie_Hamilton_2020_AsGoodAsGold|Hattie and Hamilton (2020a)]] — 系统界定课堂观察、高利害测评与元分析三大“学习代理指标”，并剖析其各自的信效度边界与三角互证路径（pp. 11–19）。

@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: new-zealand
 person_region: "new-zealand"
-person_related_count: 13
+person_related_count: 14
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -42,10 +42,11 @@ related_persons:
 related_facts: []
 related_arguments:
   - "[[Argument_Knudsen_2017_NordSTEP]]"
+  - "[[Argument_Hattie_Hamilton_2020_AsGoodAsGold]]"
 confidence: medium
 status: stable
 created: 2026-10-19
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 （格雷厄姆·纳撒尔）
@@ -72,13 +73,13 @@ updated: 2026-12-07
 
 ---
 
-> [!claim] 核心思想
-> 课堂是由公共世界、半私人同伴世界与私人心智世界交织的三重生态系统；教师受注意力分配与生理观察极限约束，无法觉察课堂中绝大多数真实发生的心智加工与同伴微观互动，因而教学改进必须跨越单一依靠教师主观经验反思的局限，聚焦于学生实际经历的认知变化证据。
-
-> [!citation-card] [[John Hattie|哈蒂]]论纳撒尔课堂盲区发现对可见性概念的启发
-> 我花了 6 到 7 年时间才想出‘可见’这一概念。进行多年[[Classroom Observation|课堂观察]]的研究者格雷厄姆·纳撒尔（Graham Nuthall）证实，教师在课堂上根本看不到也听不到 80% 发生的事情。这就是为什么我不热衷于让教师主观‘反思’自己认为发生了什么，而主张必须转向反思其实际影响。简而言之，[[Visible Learning|可见的学习]]的核心理念，就是从讨论你如何教学，转向审视你的教学所产生的实际影响。[[Argument_Knudsen_2017_NordSTEP|(Knudsen, 2017, p. 258)]]
+> [!person-thesis] 主张一｜课堂由三重文化域构成，教师观察受知觉盲区限制而须转向学习影响证据
+> 课堂是由教师可控的公共世界、教师常无从知晓的半私人同伴社交世界与师生皆无法直接触及的私人心智世界交织而成的三重生态系统；教师受注意力分配与生理观察极限约束，无法觉察课堂中绝大多数真实发生的心智加工与同伴微观互动，外部观察者亦难以通过课堂观察直接观测学生的认知加工，因而教学改进必须跨越单一依靠教师主观经验反思的局限，聚焦于学生实际经历的认知变化证据。[[Argument_Knudsen_2017_NordSTEP|(Knudsen, 2017, p. 258)]]; [[Argument_Hattie_Hamilton_2020_AsGoodAsGold|(Hattie & Hamilton, 2020a, p. 13)]]
 >
-> *It did take me 6 or 7 years to come up with the idea of the visible. A researcher that for many years did lots of classroom observations, Graham Nuthall, showed that the teacher doesn't see or hear 80% of what happens in the classroom, and that's why I am not a big fan of the idea of teachers' reflections on what they think happened as opposed to reflecting on their impact.*
+> > [!thesis-quote] [[John Hattie|哈蒂]]论纳撒尔课堂盲区发现对可见性概念的启发
+> > 我花了 6 到 7 年时间才想出‘可见’这一概念。进行多年[[Classroom Observation|课堂观察]]的研究者格雷厄姆·纳撒尔（Graham Nuthall）证实，教师在课堂上根本看不到也听不到 80% 发生的事情。这就是为什么我不热衷于让教师主观‘反思’自己认为发生了什么，而主张必须转向反思其实际影响。简而言之，[[Visible Learning|可见的学习]]的核心理念，就是从讨论你如何教学，转向审视你的教学所产生的实际影响。[[Argument_Knudsen_2017_NordSTEP|(Knudsen, 2017, p. 258)]]
+> >
+> > *It did take me 6 or 7 years to come up with the idea of the visible. A researcher that for many years did lots of classroom observations, Graham Nuthall, showed that the teacher doesn't see or hear 80% of what happens in the classroom, and that's why I am not a big fan of the idea of teachers' reflections on what they think happened as opposed to reflecting on their impact.*
 
 ---
 

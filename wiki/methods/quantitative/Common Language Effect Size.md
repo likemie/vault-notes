@@ -11,9 +11,9 @@ summary: "将两组连续分布标准化均值差转化为二项超越概率的�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 29
-method_related_level: 2
-method_related_stars: "⭐⭐"
+method_related_count: 31
+method_related_level: 3
+method_related_stars: "💎"
 method_related_color: "#dcfce7"
 cssclasses:
   - method-manual
@@ -52,15 +52,17 @@ related_persons:
   - "[[Wolfgang Beywl]]"
   - "[[Klaus Zierer]]"
   - "[[Pierre-Jérôme Bergeron]]"
+  - "[[Alexander Hamilton]]"
 related_arguments:
   - "[[Argument_Bergeron_2017_MJE]]"
   - "[[Argument_Beywl_Zierer_2014_TranslationAndRevision]]"
+  - "[[Argument_Hattie_Hamilton_2020_Corwin]]"
 related_facts:
   - "[[German Translation of Visible Learning]]"
 confidence: high
 status: active
 created: '2026-10-18'
-updated: 2026-12-05
+updated: 2026-12-08
 ---
 
 ---
@@ -98,6 +100,7 @@ updated: 2026-12-05
 > - **2009–2012 — 教育综合普及与附录计算失误曝光** [[John Hattie|约翰·哈蒂]]在《[[Visible Learning|可见的学习]]》中以通用语言效应量（CLE）向教育界普及研究结果，但 Topphol（2012）核查其二阶汇总附录时发现多个违背概率公理的负百分比与超过 $100\%$ 的错误数值（[[Argument_Bergeron_2017_MJE|Bergeron & Rivard, 2017, p. 239]]）。
 > - **2013–2014 — 德译修订版联合哈蒂全面重校 CLE 数值** [[Christian Wolff|沃尔夫]]冈·贝伊夫尔（[[Wolfgang Beywl]]）与[[Klaus Zierer|克劳斯·齐勒]]（Klaus Zierer）在编译修订德文版《[[German Translation of Visible Learning|让学习可见]]》期间，与哈蒂协作重新核对并修正了全书全部 CLES 数值，纠正英文初版的传递与计算偏差（[[Argument_Beywl_Zierer_2014_TranslationAndRevision|Beywl & Zierer, 2014, p. 156]]）。
 > - **2017 — 统计公理审计与比较基线批判** 皮埃尔-热罗姆·伯杰龙（[[Pierre-Jérôme Bergeron]]）与莉桑娜·里瓦尔（Lysanne Rivard）系统梳理 CLES 对照基准与基线相对性问题，指出缺乏全程统计参与将导致事后修补困境（[[Argument_Bergeron_2017_MJE|Bergeron & Rivard, 2017, pp. 240, 245]]）。
+> - **2020 — 承认附录错位失误与全面移除** 约翰·哈蒂（[[John Hattie]]）与阿里尔·[[Alexander Hamilton|汉密尔顿]]（Arriel Hamilton）在回应批评时承认 2009 年版附录中的 CLES 栏位错位编码失误，并说明最新《可见的学习》数据集已彻底移除 CLES 指标（[[Argument_Hattie_Hamilton_2020_Corwin|Hattie & Hamilton, 2020b, pp. 14–15]]）。
 
 ---
 
@@ -271,3 +274,4 @@ updated: 2026-12-05
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Bergeron_2017_MJE|Bergeron and Rivard (2017)]] — 依托概率公理与比较基线理论，剖析《可见的学习》英文初版 CLES 计算崩溃与统计质控缺失（pp. 238–240）。
 > - [[Argument_Beywl_Zierer_2014_TranslationAndRevision|Beywl and Zierer (2014)]] — 记述《让学习可见》德译修订团队与哈蒂协作重新校正英文原著全部 CLE 数值的过程（pp. 156–157）。
+> - [[Argument_Hattie_Hamilton_2020_Corwin|Hattie and Hamilton (2020b)]] — 承认 2009 年版附录 CLES 栏位错位编码失误，并宣布最新版《可见的学习》已全面移除该指标（pp. 14–15）。

@@ -73,7 +73,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-06-08"
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 > [!person-profile] 人物档案
@@ -109,6 +109,11 @@ updated: 2026-12-07
 
 > [!person-thesis] 主张一｜元分析的[[Epistemology|认识论]]核心在于呈现变异分布，反对简化为单一平均数
 > [[Meta-analysis|元分析]]的[[Epistemology|认识论]]灵魂在于跨越不同测量工具与情境约束，将各独立研究的效果标准化为可比尺度（如 Glass's $\Delta$），进而在离散变异中揭示真实规律。元分析必须完整呈现效果分布的复杂图表，避免将多元异[[Qualitative Research|质的研究]]粗暴压缩为一个孤立的平均数字。混杂不同的研究如同研究水果时混合苹果与橙子，唯有探索水果整体的多样性才配得上严肃科学探究；将元分析简化为单一数字排行榜的做法，彻底背离了统计综合的科学初衷。[[Argument_Higgins_2016_ROE|(Higgins, 2016, p. 37)]]; [[Argument_Wrigley_2019_ERE|(Wrigley & McCusker, 2019, p. 119)]]
+>
+> > [!thesis-quote] *Meta-Analysis at 25*（2000）
+> > 元分析的结果永远不应该是平均值；它应该是一张图表。[[Argument_Higgins_2016_ROE|(Higgins, 2016, p. 37)]]; [[Argument_Wrigley_2018_BERJ|(Wrigley, 2018, p. 9)]]
+> >
+> > *The result of a meta-analysis should never be an average; it should be a graph.*
 
 > [!math-def] 标准化[[Effect Size|效应量]]测度：Glass's $\Delta$ 的数理设定与除数逻辑
 > 格拉斯针对实验干预与对照设计的元分析提出标准化均值差度量 Glass's $\Delta$：
@@ -119,11 +124,6 @@ updated: 2026-12-07
 > 当然它混合了苹果和橙子；在研究水果时没有别的合理做法；比较苹果和橙子才是配得上真正科学家的事业；比较苹果和苹果是微不足道的。[[Argument_Higgins_2016_ROE|(Higgins, 2016, p. 37)]]
 >
 > *Of course it mixes apples and oranges; in the study of fruit nothing else is sensible; comparing apples and oranges is the only endeavor worthy of true scientists; comparing apples to apples is trivial.*
-
-> [!citation-card] 元分析结果的图表化警示：应是图表而非均值
-> 元分析的结果永远不应该是平均值；它应该是一张图表。[[Argument_Higgins_2016_ROE|(Higgins, 2016, p. 37)]]; [[Argument_Wrigley_2018_BERJ|(Wrigley, 2018, p. 9)]]
->
-> *The result of a meta-analysis should never be an average; it should be a graph.*
 
 > [!citation-card] [[Class Size|班级规模]]实验曲线的显著增益（Glass & Smith, 1979）
 > 在控制良好的[[Experimental Research|实验研究]]中，班级规模从 40 人减少到 1 人个别辅导时，学生成绩百分位从 50% 显著上升至 80% 以上，差异超过 30 个百分位点。在其他条件相同时，小班学到的东西明显更多。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, p. 32, citing Glass & Smith, 1979, p. 15)]]
@@ -187,21 +187,21 @@ updated: 2026-12-07
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> > - [[Argument_Higgins_2016_ROE|Higgins (2016)]] — 详尽追溯元分析的起源，阐明格拉斯如何开创心理治疗效果的元分析并确立通用[[Effect Size|效应量]]尺度，同时引述其关于苹果与橙子辩护及图表警示的名言。
-> > - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch17|Cohen et al. (2011, Ch. 17)]] — 教育研究方法经典教材，详尽解析格拉斯与史密斯 1979 年班级规模元分析的开创性设计及其方法学里程碑地位。
-> > - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 援引格拉斯（转引自 Robinson, 2004）警示元分析应描述并解释变异而非输出单一平均数，以此批判 EEF 工具包（p. 119）。
+> - [[Argument_Higgins_2016_ROE|Higgins (2016)]] — 详尽追溯元分析的起源，阐明格拉斯如何开创心理治疗效果的元分析并确立通用[[Effect Size|效应量]]尺度，同时引述其关于苹果与橙子辩护及图表警示的名言。
+> - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch17|Cohen et al. (2011, Ch. 17)]] — 教育研究方法经典教材，详尽解析格拉斯与史密斯 1979 年班级规模元分析的开创性设计及其方法学里程碑地位。
+> - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 援引格拉斯（转引自 Robinson, 2004）警示元分析应描述并解释变异而非输出单一平均数，以此批判 EEF 工具包（p. 119）。
+
+---
+
+> [!entry-map] 条目关联
 >
-> ---
->
-> > [!entry-map] 条目关联
-> >
-> > | 条目 | 类型 | 关联方向 | 贡献说明 |
-> > |:-----|:-----|:---------|:---------|
-> > | [[Meta-analysis]] | 方法 | 开创提出 | 1976 年首次提出并界定该方法术语，确立社会科学实证定量综合的基石。 |
-> > | [[Effect Size]] | 概念 | 指标规范 | 提出 Glass's $\Delta$，确立以标准差为单位跨测验比较干预强度的通用度量。 |
-> > | [[Class Size]] | 概念 | 实证开拓 | 1979 年发表开拓性元分析，绘制出班额缩减与[[Academic Achievement\|学业成就]]的非线性实验曲线。 |
-> > | [[Heterogeneity]] | 概念 | 理论警示 | 坚称元分析的宗旨在于通过图表呈现变异与异质性，而非追求单一均值。 |
-> > | [[Evidence-Based Education]] | 概念 | 间接支撑 | 其开创的量化[[Research Synthesis\|证据综合]]逻辑构成了全球循证教育运动的底层方法学基础设施。 |
-> > | [[Incommensurability]] | 概念 | 理论警示 | 跨指标混用（$\Delta$ 对比 $d$）与跨范畴合并破坏了效应量度量衡的通约性。 |
-> > | [[Jacob Cohen]] | 人物 | 测度对照 | 科恩主张以合并标准差为除数的 Cohen's $d$，与格拉斯的 Glass's $\Delta$ 构成量化综合的两大除数传统。 |
-> > | [[John Hattie]] | 人物 | 演变对照 | 进一步将元分析推广至政策大众层面，但在操作中走向了格拉斯所反对的均值排行。 |
+> | 条目 | 类型 | 贡献 |
+> |:-----|:-----|:-----|
+> | [[Meta-analysis]] | 方法 | 开创提出：1976 年首次提出并界定该方法术语，确立社会科学实证定量综合的基石。 |
+> | [[Effect Size]] | 概念 | 指标规范：提出 Glass's $\Delta$，确立以标准差为单位跨测验比较干预强度的通用度量。 |
+> | [[Class Size]] | 概念 | 实证开拓：1979 年发表开拓性元分析，绘制出班额缩减与[[Academic Achievement\|学业成就]]的非线性实验曲线。 |
+> | [[Heterogeneity]] | 概念 | 理论警示：坚称元分析的宗旨在于通过图表呈现变异与异质性，而非追求单一均值。 |
+> | [[Evidence-Based Education]] | 概念 | 间接支撑：其开创的量化[[Research Synthesis\|证据综合]]逻辑构成了全球循证教育运动的底层方法学基础设施。 |
+> | [[Incommensurability]] | 概念 | 理论警示：跨指标混用（$\Delta$ 对比 $d$）与跨范畴合并破坏了效应量度量衡的通约性。 |
+> | [[Jacob Cohen]] | 人物 | 测度对照：科恩主张以合并标准差为除数的 Cohen's $d$，与格拉斯的 Glass's $\Delta$ 构成量化综合的两大除数传统。 |
+> | [[John Hattie]] | 人物 | 演变对照：进一步将元分析推广至政策大众层面，但在操作中走向了格拉斯所反对的均值排行。 |

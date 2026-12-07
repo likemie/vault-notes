@@ -8,9 +8,9 @@ summary: "研究综合是系统检索、严格评估并整合针对特定研究�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 59
-method_related_level: 5
-method_related_stars: "💎⭐⭐"
+method_related_count: 61
+method_related_level: 6
+method_related_stars: "💎💎"
 method_related_color: "#dcfce7"
 cssclasses:
   - method-manual
@@ -78,6 +78,7 @@ related_facts:
   - "[[National Reading Panel]]"
   - "[[EVIPNet]]"
   - "[[Center for Rapid Evidence Synthesis]]"
+  - "[[Education Endowment Foundation]]"
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch17]]"
   - "[[Argument_Snook_2009_NZJES]]"
@@ -85,6 +86,7 @@ related_arguments:
   - "[[Argument_Steiner-Khamsi_2024_UNESCO]]"
   - "[[Argument_Cowen_2019_ERE]]"
   - "[[Argument_Wadhwa_2024_RER]]"
+  - "[[Argument_Hattie_Hamilton_2020_AsGoodAsGold]]"
 confidence: high
 status: active
 created: 2026-10-17
@@ -173,3 +175,4 @@ updated: 2026-12-08
 > - [[Argument_Steiner-Khamsi_2024_UNESCO|Steiner-Khamsi, Faul, et al. (2024)]] — 阐述乌干达[[Center for Rapid Evidence Synthesis|快速证据综合中心]]（ACRES）在数周内产出政策实证简报的治理机制。
 > - [[Argument_Wadhwa_2024_RER|Wadhwa et al. (2024)]] — 在跨国阅读与数学教育干预综述中阐明研究综合的证据评级与方法学筛选标准。
 > - [[Argument_Cowen_2019_ERE|Cowen (2019)]] — 揭示大规模[[Experimental Research|实验研究]]综合仍受限于便利样本偏差与归纳外推困境，并从[[Gordon Tullock|图洛克]][[Bureaucracy|官僚制]]模型解释简化效应量综合为何在政策治理中得以维系。
+> - [[Argument_Hattie_Hamilton_2020_AsGoodAsGold|Hattie and Hamilton (2020a)]] — 指出教育干预效应具有高度情境依赖性，强调跨情境重复检验与研究综合的必要性，并讨论被动反应性研究格局、实施指导缺口以及依托知识缺口地图定向资助空白研究（如英国[[Education Endowment Foundation|教育捐赠基金会]]）的对策（pp. 17–19）。

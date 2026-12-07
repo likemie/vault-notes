@@ -7,7 +7,7 @@ title: "Argument_Hattie_Hamilton_2020_AsGoodAsGold"
 argument_key: "Argument_Hattie_Hamilton_2020_AsGoodAsGold"
 argument_display_title: "As good as gold? Why we focus on the wrong drivers in education"
 argument_kind: "report"
-argument_related_count: 54
+argument_related_count: 51
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -37,20 +37,18 @@ related_concepts:
   - "[[Learning Gain]]"
   - "[[Visible Learning]]"
   - "[[Open-Mindedness]]"
-  - "[[Document]]"
   - "[[Determinism]]"
   - "[[Foundational Literacy and Numeracy]]"
   - "[[School Effectiveness]]"
   - "[[Teacher Mindframes]]"
+  - "[[Document]]"
   - "[[Halo Effect]]"
-  - "[[Assemblage]]"
   - "[[Wicked Problem]]"
   - "[[Falsification]]"
   - "[[Homework]]"
   - "[[Reliability]]"
   - "[[School Leadership]]"
   - "[[Microteaching]]"
-  - "[[Peer Assessment]]"
   - "[[Epistemology]]"
   - "[[High-Stakes Testing]]"
   - "[[International Baccalaureate]]"
@@ -70,7 +68,6 @@ related_methods:
   - "[[Classroom Observation]]"
   - "[[Meta-analysis]]"
   - "[[Effect Size]]"
-  - "[[Trend Study]]"
   - "[[Research Synthesis]]"
 related_instruments: []
 related_persons:
@@ -137,7 +134,7 @@ issuing_organization: "[[Corwin Press|Corwin]]"
 > | 模块 | 材料与处理方式 |
 > |---|---|
 > | **宏观教育财政拆解**<br>Expenditure Breakdown | 综合[[World Bank\|世界银行]] (World Bank, 2017) 全球生产总值数据、[[UNESCO Institute for Statistics\|联合国教科文组织统计研究所]] (United Nations Educational, Scientific and Cultural Organization Institute for Statistics, UNESCO Institute for Statistics, 2013) 教育支出比例及 G20 国家公开预算类别，估算固定经常性支出与可自由支配 4% 资金规模（pp. 3–4）。 |
-> | **认知偏误文献编目**<br>Cognitive Bias Synthesis | 从行为经济学与实验心理学已编目的 80 余种偏误中筛选出 15 类核心偏误，逐一界定其心理机制、教育采购与评价表现及对应实证[[Document\|文献]]出处（pp. 6–9）。 |
+> | **认知偏误文献编目**<br>Cognitive Bias Synthesis | 从行为经济学与实验心理学已编目的 80 余种偏误中筛选出 15 类核心偏误，逐一界定其心理机制、教育采购与评价表现及对应实证文献出处（pp. 6–9）。 |
 > | **证据工具方法论综合**<br>Methodological Synthesis | 整合有效教学测量项目（Measures of Effective Teaching Project, MET）(Bill & Melinda Gates Foundation, 2013) 三年期观察信度数据、[[PISA\|国际学生评估项目（Programme for International Student Assessment, PISA）]]等国际学业测评归因分析及逾 9 万项含效应量研究的元分析方法学批判（pp. 11–19）。 |
 
 ---
@@ -163,9 +160,9 @@ issuing_organization: "[[Corwin Press|Corwin]]"
 > 全球每年逾 3.5 万亿美元的教育总支出中，约 96% 被刚性经常性项目锁定，真正能用于教学改革的约 4%（约 1,400 亿美元）教育产品与师资培训经费，却因供应商营销主导与实证检验缺位而回报甚微（pp. 1, 3–5）。
 
 > [!case] 历史类比案例：1897 年西雅图与育空淘金热的卖铲人经济学（pp. 1–2）
-> 19 世纪 90 年代末，美国西雅图尚是一个以伐木为主的小镇，受 1893 年金融恐慌冲击与美国黄金储备枯竭影响，当地深陷经济萧条。1897 年 7 月 17 日，波特兰号汽船（SS Portland）载着近两吨阿拉斯加育空黄金驶入西雅图港，迅速点燃全城狂热。《西雅图邮报》主编伊拉斯图斯·[[Mark Bray|布雷]]纳德趁势宣称西雅图是通往育空的唯一门户，成功吸引逾 7 万名淘金者涌入。西雅图商户随即向淘金者兜售露营装备、指南手册、地图、食品乃至雪橇犬。然而，多数淘金者从未离开西雅图、葬身赴育空途中或空手而归；真正的赢家是把绝望淘金者的发财梦转化为口袋现金的西雅图商户。
+> 19 世纪 90 年代末，美国西雅图尚是一个以伐木为主的小镇，受 1893 年金融恐慌冲击与美国黄金储备枯竭影响，当地深陷经济萧条。1897 年 7 月 17 日，波特兰号汽船（SS Portland）载着近两吨阿拉斯加育空黄金驶入西雅图港，迅速点燃全城狂热。《西雅图邮报》主编伊拉斯图斯·布雷纳德趁势宣称西雅图是通往育空的唯一门户，成功吸引逾 7 万名淘金者涌入。西雅图商户随即向淘金者兜售露营装备、指南手册、地图、食品乃至雪橇犬。然而，多数淘金者从未离开西雅图、葬身赴育空途中或空手而归；真正的赢家是把绝望淘金者的发财梦转化为口袋现金的西雅图商户。
 >
-> 当代教育界正重演这场淘金热：众多教育产品与服务供应商如同现代布雷纳德，承诺只要采纳其特定课程、应用程序或培训项目便能收获教育金矿；但此次淘金潮由公共财政埋单，大量资金流向外观闪亮却收效甚微的错误驱动力。
+> 当代教育界正重演这场淘金热：众多教育产品与服务供应商如同现代[[Mark Bray|布雷]]纳德，承诺只要采纳其特定课程、应用程序或培训项目便能收获教育金矿；但此次淘金潮由公共财政埋单，大量资金流向外观闪亮却收效甚微的错误驱动力。
 
 > [!sub-claim] 1. 96% 的固定成本锁定了预算，唯有 4% 的弹性资金能推动教学改进
 
@@ -221,7 +218,7 @@ issuing_organization: "[[Corwin Press|Corwin]]"
 > [!sub-claim] 2. 十五类认知偏误使教育采购与评估持续偏离真实证据
 
 > [!row-contrast] 教育决策中的十五类固有认知偏误（pp. 7–9）
-> | 偏误类别 | 心理机制界定 | 教育情境表现与纠偏建议 | 文献出处 |
+> | 偏误类别 | 心理机制界定 | 教育情境表现与纠偏建议 | [[Document\|文献]]出处 |
 > |---|---|---|---|
 > | **权威偏误**<br>Authority Bias | 倾向于赋予权威人物意见更高权重与准确性（不论其是否名副其实）并受其支配。 | 切勿被知名头衔大师左右；务必拆解检验其全部预设（尤其当其跨出专长领域发言时），对立场文件保持高度警觉。 | Milgram (1963) |
 > | **确认偏误／购后合理化／选择支持偏误**<br>Confirmation / Post-Purchase Rationalization / Choice-Support Bias | 倾向于按符合而非反驳既有信念的方式收集和解释信息；面对矛盾数据时可演变为与数据完全背离的信念坚持（Belief Perseverance）。 | 倾向选购契合自身观念的教育方案与产品，即使出现强力反证仍固守；须勇于逆流而上，质疑习以为常的固有观念。 | Nickerson (1998) |
@@ -230,7 +227,7 @@ issuing_organization: "[[Corwin Press|Corwin]]"
 > | **轶事谬误**<br>Anecdotal Fallacy | 将轶事信息按表面价值采信，并赋予其与严谨数据同等的成效判定地位。 | 切勿轻信缺乏依据的成效宣称，亦不可仅凭参训者满意度口碑就采购师资培训项目。 | Gibson and Zillman (1994) |
 > | **[[Halo Effect\|光环效应]]**<br>Halo Effect | 依据与某个人、公司或产品的有限接触，对其所有方面作出整体性推论。 | 局部优势不等于全面领先；某教育支持机构在 A 领域世界领先，并不意味着其在 B 领域具备同等专长。 | Nisbett and Wilson (1977) |
 > | **本地发明偏见**<br>Invented Here vs. Not Invented Here | 因方案发明于外部而拒绝采用经久检验的产品，常以本地情况特殊为由予以拒斥。 | 保持开放心态借鉴并调适既有方案，避免从头摸索早已成熟的方案。 | Piezunka and Dahlander (2014) |
-> | **宜家效应**<br>IKEA Effect | 终端用户直接参与构建或本土化改造产品时，会产生更高的认同与投入（如亲手[[Assemblage\|组装]]宜家书柜）。 | 着力推进经检验方案的本土化与调适，这将比标准化直接部署赢得更深的情感认同。 | Norton, Mochon, & Ariely (2011) |
+> | **宜家效应**<br>IKEA Effect | 终端用户直接参与构建或本土化改造产品时，会产生更高的认同与投入（如亲手组装宜家书柜）。 | 着力推进经检验方案的本土化与调适，这将比标准化直接部署赢得更深的情感认同。 | Norton, Mochon, & Ariely (2011) |
 > | **从众／虚幻真相／单纯曝光效应**<br>Bandwagon / Illusory Truth / Mere Exposure Effect | 因大量人群相信某事物有效而跟随相信其有效。 | 流行方案可能有效也可能无效；务必审慎检验所有宣称，切勿盲目跟风攀比。 | Mehrabian (1998) |
 > | **聚类错觉／樱桃采摘**<br>Clustering Illusion / Cherry Picking | 在大段随机数据中记住并过度强调成串的正面或负面条纹，即看见虚幻模式。 | 核查研究者或服务商的宣称究竟基于具有共同长期趋势的纵向数据，还是经刻意挑选的小截面快照。 | Gilovich, Vallone, & Tversky (1985) |
 > | **保守主义**<br>Conservativism | 面对与当前信念矛盾的信息时，对自身信念的修正幅度严重不足。 | 若证据稳健，它便很可能是真的；历史上曾有主张地球非平者被当成异端烧死，应审慎检验全部证据与主张。 | Kahneman, Slovic, & Tversky (1982) |
@@ -277,12 +274,12 @@ issuing_organization: "[[Corwin Press|Corwin]]"
 > - **教师学习曲线趋平与快思考锁定** 教师在入职第一年掌握约半数教学知识，第二年再增长一半，此后趋于平缓（且职前培养几乎未提供有效增量；Henry, Bastian, & Fortner, 2011），未达快速提升者多在五年内流失。借用丹尼尔·卡尼曼 (Kahneman, 2011) 的双系统框架，新手教师如同学习外语、驾驶或高效教学，处于刻意、反思且耗神的慢思考阶段，对成效证据高度开放；约三年后转入自动、省力的快思考，容易停止反思与自我评估，在学生未学会时归咎于学生（例如认为该方法对以前学生有效而责怪当前学生）（p. 14）。
 
 > [!implication]- 课堂观察的适用边界与三角互证要求（pp. 14–15）
-> [[Microteaching|微格教学]]（录像并[[Peer Assessment|同伴互评]]）对教师专业发展极具价值；但结合“不存在无瑕的感知” (Nietzsche, 1891) 这一[[Epistemology|认识论]]原则，课堂观察绝不可单独用于评判产品或教师的终极效能，而必须与其他三角互证数据协同使用。
+> [[Microteaching|微格教学]]（录像并同伴互评）对教师专业发展极具价值；但结合“不存在无瑕的感知” (Nietzsche, 1891) 这一[[Epistemology|认识论]]原则，课堂观察绝不可单独用于评判产品或教师的终极效能，而必须与其他三角互证数据协同使用。
 
 > [!sub-claim] 3. 高利害统考总分太粗糙，唯有持续追踪增值的评价才能定位问题
 
 > [!case] 从成人礼到[[Civil Service Examination|科举]]制：高利害测评的历史演变（p. 15）
-> 人类历史上[[High-Stakes Testing|高利害评估]]长期充当成人礼：澳大利亚原住民男孩须凭幼年习得技能在荒野独活六个月，部分非洲部落要求成功猎狮，某些南美族群则考验承受神经毒素的耐痛极限。古代中国可能最早建立全国性书面考试制度，即始于公元 605 年、旨在打破世袭任命的[[Civil Service Examination|科举]]制 (Fukuyama, 2011)：考生在独立帘幕考舍内连续作答数日，夜间书写木板兼作床铺。现代教育中的中学毕业统考、[[International Baccalaureate|国际文凭]]课程（International Baccalaureate, IB）、PISA、国际数学和科学[[Trend Study|趋势研究]]（[[TIMSS|Trends in International Mathematics and Science Study]], TIMSS）与[[PIRLS|国际阅读素养进展研究]]（Progress in International Reading Literacy Study, PIRLS）延续了这一选拔与信号功能，虽无肉体风险却同样伴随高压力。
+> 人类历史上[[High-Stakes Testing|高利害评估]]长期充当成人礼：澳大利亚原住民男孩须凭幼年习得技能在荒野独活六个月，部分非洲部落要求成功猎狮，某些南美族群则考验承受神经毒素的耐痛极限。古代中国可能最早建立全国性书面考试制度，即始于公元 605 年、旨在打破世袭任命的[[Civil Service Examination|科举]]制 (Fukuyama, 2011)：考生在独立帘幕考舍内连续作答数日，夜间书写木板兼作床铺。现代教育中的中学毕业统考、[[International Baccalaureate|国际文凭]]课程（International Baccalaureate, IB）、PISA、国际数学和科学趋势研究（[[TIMSS|Trends in International Mathematics and Science Study]], TIMSS）与[[PIRLS|国际阅读素养进展研究]]（Progress in International Reading Literacy Study, PIRLS）延续了这一选拔与信号功能，虽无肉体风险却同样伴随高压力。
 
 > [!critique-method] 高利害总结性测评用于归因评价的三重局限（pp. 15–16）
 > - **变异主要在教师而非学校** 高利害测评虽能较准确地测量学科能力，但[[Learning Outcomes|学习成果]]的最大变异存在于同校不同教师之间而非校际之间 (McGaw, 2008)，难以直接归因于学校整体。

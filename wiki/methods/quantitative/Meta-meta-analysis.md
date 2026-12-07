@@ -14,9 +14,9 @@ summary: "在更高层级汇总多个已发表元分析结果的统计综合方�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 139
-method_related_level: 13
-method_related_stars: "💎💎💎💎⭐"
+method_related_count: 142
+method_related_level: 14
+method_related_stars: "💎💎💎💎⭐⭐"
 method_related_color: "#dcfce7"
 cssclasses:
   - method-manual
@@ -80,6 +80,7 @@ related_concepts:
   - "[[Web-Based Learning]]"
   - "[[Homophily]]"
   - "[[Operationalization]]"
+  - "[[Inductive Teaching]]"
   - "[[Implementation Fidelity]]"
   - "[[History Didactics]]"
   - "[[Subject Didactics]]"
@@ -90,6 +91,7 @@ related_concepts:
   - "[[Divergent Thinking]]"
   - "[[Flipped Classrooms]]"
   - "[[Self-Regulated Learning]]"
+  - "[[Reliability]]"
 related_theories:
   - "[[Walberg's Educational Productivity Model]]"
   - "[[Punctuated Equilibrium Theory]]"
@@ -152,6 +154,7 @@ related_arguments:
   - "[[Argument_Erdem_2026_SHE]]"
   - "[[Argument_Unal_2026_JECR]]"
   - "[[Argument_Qvortrup_2015_Paideia]]"
+  - "[[Argument_Hattie_Hamilton_2020_Corwin]]"
   - "[[Argument_Wrigley_2019_ERE]]"
   - "[[Argument_Jansen_2026_EPR]]"
   - "[[Argument_Golovchin_2019_ESC]]"
@@ -174,7 +177,7 @@ related_persons:
 confidence: high
 status: active
 created: 2026-05-03
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
@@ -539,7 +542,7 @@ updated: 2026-12-07
 
 > [!evidence-grid] 使用此方法的核心代表研究
 > - **[[Visible Learning]]** Hattie (2009) 综合 800 多项[[Meta-analysis|元分析]]的开创性巨型综合项目。[[Argument_Terhart_2011_JCS|(Terhart, 2011)]]
-> - **Visible Learning 方法论更新与批评回应** [[Argument_Hattie_Hamilton_2020_Corwin|Hattie and Hamilton (2020)]] 将数据库扩展至 1,600 余项元分析（9.6 万项研究、逾 3 亿名学生、273 项影响因素），取消排名并改按七大领域与三十二个子领域组织，结合 2009–2019 年效应量演变回应七类元分析批评与七类体系批评（pp. 1–25）。
+> - **Visible Learning 方法论更新与批评回应** [[Argument_Hattie_Hamilton_2020_Corwin|Hattie and Hamilton (2020b)]] 将数据库扩展至 1,600 余项元分析（9.6 万项研究、逾 3 亿名学生、273 项影响因素），取消排名并改按七大领域与三十二个子领域组织，结合 2009–2019 年效应量演变回应七类元分析批评与七类体系批评（pp. 1–25）。
 > - **二阶综合[[Epistemology|认识论]]审计与修补金字塔批判** [[Argument_Terhart_2011_JCS|Terhart (2011)]] 与 [[Argument_Terhart_2014_HolyGrail|Terhart (2014)]] 对《可见的学习》816 项元分析开展方法学审读与认识论解构，剖析底层文献 10–20 年时滞脱节与质控标准缺位，指出粗放累加导致的经验信息损耗，并论证巨型综合筑起的是需无休止局部修补的庞大金字塔，破除终极圣杯神话。
 > - **[[EEF Teaching and Learning Toolkit]]** 英国[[Education Endowment Foundation|教育捐赠基金会]]以[[Effect Size|效应量]]与额外学习月数排名 30+ 类教育干预的循证政策工具。[[Argument_Wrigley_2019_ERE|(Wrigley & McCusker, 2019)]]
 > - **[[Creativity\|创造力]]全领域二阶元分析** [[Argument_Runco_2026_CRJ\|Runco et al. (2026)]] 综合 52 项一阶元分析（2,609 项原始研究、124 万被试），运用 [[Correlated and Hierarchical Effects Model\|CHE]] 与 [[Robust Variance Estimation\|RVE]] 确立创造力[[Predictive Validity\|预测效度]]与教育干预效应。
@@ -563,7 +566,7 @@ updated: 2026-12-07
 > [!method-limits] 方法局限
 > 二阶[[Meta-analysis\|元分析]]虽然在统计技术上通过[[Robust Variance Estimation\|三明治估计量]]实现了多水平稳健化，但在[[Epistemology\|认识论]]和证据应用层面仍面临多重系统性挑战：
 > 1. **试验灵敏度混淆** [[Effect Size\|效应量]]大小可能反映研究者操纵试验灵敏度的难易程度而非干预本身有效性([[Argument_Simpson_2017_JEdPolicy\|Simpson, 2017]], 2019)；
-> 2. **偏倚逐级复合** 一阶元分析中的未加权、SE/SD 混淆与公式不可比性无法在二阶统计中被自动消除（[[Argument_Allerup_2015_Paideia\|Allerup, 2015]]; [[Argument_Bergeron_2017_MJE\|Bergeron & Rivard, 2017]]; [[Argument_Wecker_2016_ZfE\|Wecker et al., 2016]]）；潘特（[[Argument_Pant_2014_VisibleEvidence\|Pant, 2014, pp. 141–144]]）亦指出，跳过元分析间异质性披露、忽略缺失标准误的算术平均以及未按原始研究数加权，会导致直接教学加权重算后由 $d = 0.59$ 跌至 $d = 0.39$（跌破 $d = 0.40$ 门槛），并伴随归纳教学表内与前文数值矛盾（$0.06$ 对比 $0.33$）；
+> 2. **偏倚逐级复合** 一阶元分析中的未加权、SE/SD 混淆与公式不可比性无法在二阶统计中被自动消除（[[Argument_Allerup_2015_Paideia\|Allerup, 2015]]; [[Argument_Bergeron_2017_MJE\|Bergeron & Rivard, 2017]]; [[Argument_Wecker_2016_ZfE\|Wecker et al., 2016]]）；潘特（[[Argument_Pant_2014_VisibleEvidence\|Pant, 2014, pp. 141–144]]）亦指出，跳过元分析间异质性披露、忽略缺失标准误的算术平均以及未按原始研究数加权，会导致直接教学加权重算后由 $d = 0.59$ 跌至 $d = 0.39$（跌破 $d = 0.40$ 门槛），并伴随[[Inductive Teaching|归纳教学]]表内与前文数值矛盾（$0.06$ 对比 $0.33$）；
 > 3. **透明度与数据重构危机** 粗放元综合常存在数据提取不透明与证实偏差（[[Argument_Johnson_2023_CritEduc\|Johnson & Janzen, 2023]]; [[Argument_OConnor_2020_AJLL\|O'Connor, 2020]]）；
 > 4. **全库离散度超标与数理基准失效** 戈洛夫钦[[Argument_Golovchin_2019_ESC\|(Golovchin, 2019)]]采用变差系数对 133 项正值效应量进行系统检验，证实全库变差系数高达 $56.87\%$（远超 $33\%$ 安全同质性上限），各子领域（学生 $71.24\%$、学校 $65.97\%$、教师 $51.01\%$）全线超标；二阶综合在未经严格同质性控制下强行输出 $d=0.40$ 单一线性关节点缺乏数理稳健性；
 > 5. **因果机制距离与政策角色争议** 宏观抽象聚合远离了实在层面的因果机制，知识的局部性与临时性使其难以直接指导政策决策；[[Ewald Terhart|特哈特]]（[[Argument_Terhart_2011_JCS|Terhart, 2011]]; [[Argument_Terhart_2014_HolyGrail|Terhart, 2014, pp. 13–14]]）与汉斯·布吕格尔曼（[[Argument_Brugelmann_2014_LocalPractice|Brügelmann, 2014, pp. 42–45]]）指出底层文献年代跨代滞后（如计算机辅助教学过半文献早于 2000 年）、抹杀组内方差离散度以及缺乏[[Implementation Fidelity|实施保真度]]质控门槛导致证据库异质性失控且同类构念评价自相矛盾（开放教学 $d=0.01$ 对比非指导性教学 $d=0.54$）；德曼托夫斯基与瓦尔迪斯（[[Argument_Demantowsky_Waldis_2014_HistoryEducation|Demantowsky & Waldis, 2014, pp. 104–108]]）亦从[[History Didactics|历史教学论]]揭示，其 1985–2000 年英语国家主导证据库既代表性不足高绩效非英语学制、亦早于[[Subject Didactics|学科教学论]]实证转向，致使内容连贯性与学科典范性指标系统缺席；其货币比附谬误与稳定性/[[Stability vs. Variability Dilemma|变异性假说]]双重困境进一步表明，二阶粗放综合无法消除教育实践的复杂性与时效滞后（[[Argument_Snook_2009_NZJES|Snook et al., 2009]]; [[Argument_Wiliam_2019_ERE|Wiliam, 2019]]; [[Argument_Wrigley_2019_ERE|Wrigley & McCusker, 2019]]）。
@@ -615,6 +618,6 @@ updated: 2026-12-07
 > - [[Argument_Gungor_2026_CP|Güngör et al. (2026)]] — 遵循现代伞状二阶元分析规范综合 25 项元分析，控制初级研究重叠并采用剪补法校正发表偏倚。
 > - [[Argument_Erdem_2026_SHE|Erdem and Baş (2026)]] — 采用二阶元分析综合[[Flipped Classrooms|翻转课堂]]在高等教育中的学业成效，系统检验学科与学段调节效应。
 > - [[Argument_Unal_2026_JECR|Ünal et al. (2026)]] — 运用二阶元分析综合网络化学习环境中的[[Self-Regulated Learning|自主调节学习]]成效，评估方法学质量对合并效应的调节作用。
-> - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 批判 [[EEF Teaching and Learning Toolkit|EEF 工具包]]将二阶元分析效应量换算为“进步月数”时掩盖研究离散度、构念混杂与因果机制（pp. 114–123）。
-> - [[Argument_Wiliam_2019_ERE|Wiliam (2019)]] — 明确断言元-元分析在教育政策制定中毫无作用，并将 Wrigley 与 McCusker 的批判转化为审查单篇元分析可信度的十一项核查清单。
-> - [[Argument_Hattie_Hamilton_2020_Corwin|Hattie and Hamilton (2020)]] — 基于 1,600 余项元分析系统回应二阶元分析方法论争议，以“教育版 TripAdvisor”隐喻界定概率性证据边界并取消效应量排名（pp. 7–21）。
+> - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 批判 EEF 工具包将二阶元分析效应量换算为“进步月数”时掩盖研究离散度、构念混杂与因果机制（pp. 114–123）。
+> - [[Argument_Wiliam_2019_ERE|Wiliam (2019)]] — 明确断言元-元分析在教育政策制定中毫无作用，并将 Wrigley 与 McCusker 的批判转化为审查单篇元分析可[[Reliability|信度]]的十一项核查清单。
+> - [[Argument_Hattie_Hamilton_2020_Corwin|Hattie and Hamilton (2020b)]] — 基于 1,600 余项元分析系统回应二阶元分析方法论争议，以“教育版 TripAdvisor”隐喻界定概率性证据边界并取消效应量排名（pp. 7–21）。

@@ -107,4 +107,5 @@ updated: 2026-12-08
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
+> - [[Argument_Hattie_Hamilton_2018_Corwin|Hattie and Hamilton (2018)]] — 梳理 15 类固有认知偏误对教育采购、培训评价与[[Classroom Observation|课堂观察]]的系统性扭曲，并提出基于影响证据的纠偏处方（pp. 19–23）。
 > - [[Argument_Hattie_Hamilton_2020_AsGoodAsGold|Hattie and Hamilton (2020a)]] — 梳理 15 类固有认知偏误对教育采购决策与课堂观察[[Reliability|信度]]的系统性扭曲，并提出基于影响证据的纠偏框架（pp. 6–9, 13–14）。

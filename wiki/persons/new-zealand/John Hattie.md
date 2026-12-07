@@ -10,9 +10,9 @@ cssclasses:
   - person-page
 nationality: new-zealand
 person_region: "new-zealand"
-person_related_count: 229
-person_related_level: 22
-person_related_stars: "💎💎💎💎💎💎💎⭐"
+person_related_count: 230
+person_related_level: 23
+person_related_stars: "💎💎💎💎💎💎💎⭐⭐"
 person_related_color: "#fef3c7"
 born: "1950"
 died: ""
@@ -236,6 +236,7 @@ related_arguments:
   - "[[Argument_Lilley_2022_TeacherExpertise]]"
   - "[[Argument_Hagevold_Forsstrom_Keles_2026_ERR]]"
   - "[[Argument_Hattie_2017_SLM]]"
+  - "[[Argument_Hattie_Hamilton_2020_AsGoodAsGold]]"
 related_facts:
   - "[[Australian Institute for Teaching and School Leadership]]"
   - "[[Evidence for Learning]]"
@@ -519,6 +520,7 @@ updated: 2026-12-08
 
 > [!warning] 未解问题与边界
 > - **Hattie 对批评的回应与自辩** Hattie 始终坚持技术批评未削弱支撑《[[Visible Learning|可见的学习]]》信息的核心故事；强调研究由持续元分析支撑以识别潜在[[Falsification|可证伪性]]；制定学者参与公共事务的三条自我约束原则。[[Argument_Hattie_2010_NZJES|(Hattie, 2010)]]; [[Argument_Hattie_2017_SLM|(Hattie, 2017)]]
+> - **科学理论成熟度自定位与元分析利益冲突自省** 借用彭罗斯科学理论四象限分类，Hattie 与 Hamilton（2020a）将《可见的学习》定位在“有用理论”底端或“暂定理论”区间，承认其尚需更明确的理论公设与证伪检验，并坦承三十年深耕[[Meta-analysis|元分析]]可能引发沉没成本谬误与潜在利益冲突，需交由学界独立审视。[[Argument_Hattie_Hamilton_2020_AsGoodAsGold|(Hattie & Hamilton, 2020a, pp. 10–11, 17–19)]]
 > - **对排名的放弃与立场转向** Hattie and Donoghue（2016）承认策略内部变异过大而放弃单一排名，开发三阶段学习模型；公开表示若能重来会极力避免“结果的暴政”；2020 年演讲进一步肯定失败与[[Inquiry-Based Learning|探究式学习]]的价值，呈现出晚期理论反思与早期直接教学排名的割裂。[[Argument_Blass_2020_JESP|(Blass, 2020, pp. 95–96)]]
 > - **[[Professional Judgment|专业判断]]与系统论张力** 支持者（如 Qvortrup）主张教学与学习之间是[[Structural Coupling|结构耦合]]而非简单因果决定，《可见的学习》提供的是智能解决问题的假设而非死板食谱，教育专业判断（Professional Judgment）仍是连接实证数据与课堂情境的不可替代中介。[[Argument_Qvortrup_2019_NordSTEP|(Qvortrup, 2019, pp. 3–7)]]
 
