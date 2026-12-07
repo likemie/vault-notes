@@ -65,10 +65,10 @@ updated: 2026-12-07
 > [!concept-proposition] 命题一｜被观察意识构成独立于干预内容的效度威胁，且在教育随机对照试验中难以通过双盲消除
 > **反应性混淆与双盲困境** 在教育实验中，即使采用严格随机分组，师生对教学改变的自觉意识仍会混入干预效果之中。
 
-> [!claim] [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16|Cohen, L., Manion, L., & Morrison, K.]]
+> [!claim] [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16|Cohen et al. (2011)]]
 > **霍桑效应混淆干预效应与被研究效应** 在实验中，实验组的[[Pre-test and Post-test|后测]]变化可能来自干预本身的效果、自然成熟或历史事件，以及参与者因被研究而产生的额外努力或焦虑。[[Random Assignment|随机化]]和控制组可以排除第二类，但无法区分第一类和第三类，因为控制组同样知道自己正在被研究；即使是最严格的[[True Experimental Design|真实验设计]]，霍桑效应也可能残留在效应估计中。在满足伦理正当性论证的前提下，“误导”参与者（不告知真实实验目的）是一种有限条件下的效度保护手段。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16|(Cohen et al., 2011, Ch16, pp. 314–315)]]
 
-> [!claim] [[Argument_Wrigley_2019_ERE|Wrigley, T. & McCusker, S.]]
+> [!claim] [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]]
 > **教育试验无法双盲导致霍桑效应敞开** 药物试验可以通过严格双盲消除医患主观意志对结果的干扰，但在教育现场不可能在不被教师与学生察觉的情况下改变教学实践；社会变革恰恰通过人的能动性实现，这一结构性差异使教育随机对照试验极易暴露于期望效应与霍桑效应之下。[[Argument_Wrigley_2019_ERE|(Wrigley & McCusker, 2019, pp. 114–115)]]
 
 ---

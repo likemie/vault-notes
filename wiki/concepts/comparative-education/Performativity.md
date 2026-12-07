@@ -160,7 +160,7 @@ updated: 2026-11-15
 > **清单管理与打卡式表演危机** 探讨去情境化的循证教学策略清单如何被异化为行政巡查问责的打卡工具，破坏师生真实学习共同体。
 
 > [!claim] [[Argument_Johnson_2023_CritEduc|Johnson and Janzen (2023)]]
-> **[[Neo-Taylorism|新泰勒主义]]与形式主义板书打卡的实践异化** 约翰逊与詹岑结合澳大利亚维多利亚州推行《[[Visible Learning|可见的学习]]》高影响力教学策略（[[Victorian HITS and Literacy Toolkit|HITS]]）的案例，揭示了表演性在当代[[Evidence-Based Education|循证教育]]改革中的具体变体：教师被行政命令强制要求在上课铃响前必须在教室白板上端正抄写当堂课题与[[Learning Intentions|学习意图]]（Learning Intentions and [[Success Criteria]]），否则在行政巡堂中便会被扣分问责。这一规定将丰富的教学导入矮化为僵化的形式主义打卡；当教学质量被等同于是否执行了规定清单时，教师根据课堂现场氛围机智施教的专业能动性被彻底剥夺，学校内部的同僚合作信任让位于对合规证据的防卫性自保，诱发大面积的教师流失与职业倦怠。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, pp. 28–30)]]
+> **[[Neo-Taylorism|新泰勒主义]]与形式主义板书打卡的实践异化** 约翰逊与詹岑结合澳大利亚维多利亚州推行《[[Visible Learning|可见的学习]]》高影响力教学策略（[[Victorian HITS and Literacy Toolkit|HITS]]）的案例，揭示了表演性在当代[[Evidence-Based Education|循证教育]]改革中的具体变体：教师被行政命令强制要求在上课铃响前必须在教室白板上端正抄写当堂课题与[[Learning Intentions|学习意图]]（Learning Intentions and [[Success Criteria]]），否则在行政巡堂中便会被扣分问责。这一规定将丰富的教学导入矮化为僵化的形式主义打卡；当教学质量被等同于是否执行了规定清单时，教师根据课堂现场氛围机智施教的专业能动性被彻底剥夺，学校内部的同僚合作信任让位于对合规证据的防卫性自保，诱发大面积的教师流失与职业倦怠。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, pp. 28–30)]] 同类基层观察亦见于维多利亚州数学课堂：Buckley Park College 将教学框架定为不可谈判的承诺，教师却反馈其顺从流于表面应付；更有教师在学生高度投入且教材标题明确的情况下，仅因未在黑板抄写学习目标而被判课堂评估不合格（[[Argument_Lilley_2022_TeacherExpertise|Lilley, 2022, pp. 45–46, 54]]）。
 
 ---
 
@@ -234,6 +234,7 @@ updated: 2026-11-15
 > - [[Argument_Beech_2009_CE|Beech (2009a)]] — 结合 Castells 的网络理论，分析了操演性原则作为驱动全球教育组织[[Discourse|话语]]生产与临时联盟的底层逻辑。
 > - [[Argument_Campbell_2026_JPCC|Campbell et al. (2026)]] — 揭示超国家教育循证政策制定中证据被轶事化挑选、作为后置政治辩护工具以及循证治理演变为象征性表演仪式的异化机制（pp. 348–349）。
 > - [[Argument_Johnson_2023_CritEduc|Johnson and Janzen (2023)]] — 揭露可见学习商业体系如何依托新泰勒制清单与 [[Assessment Tools for Teaching and Learning|asTTle]] 监控软件，在课堂一线诱发白板打卡等表演性危机。
+> - [[Argument_Lilley_2022_TeacherExpertise|Lilley (2022)]] — 记录维州公立学校推行非协商教学框架引发的象征性顺从及未抄写黑板目标即被判评估不合格的现场案例（pp. 45–46, 54）。
 > - [[Argument_McKnight_2020_Discourse|McKnight and Whitburn (2020)]] — 从文化政治学视角解构可见学习对量化结果的数据成瘾与教师的[[Ontology|本体论]]不安全感。
 > - [[Argument_Partaken_2022_Springer|Partaken (2022)]] — 在全球[[Geopolitics of Knowledge|知识地缘政治]]语境中，运用操演性与效率逻辑，分析科学知识通过产业赞助合法化的深层机制。
 > - [[Victorian HITS and Literacy Toolkit]] — 维多利亚州推行高影响力教学策略（HITS）并导致白板形式主义打卡的经典政策实践案例。
