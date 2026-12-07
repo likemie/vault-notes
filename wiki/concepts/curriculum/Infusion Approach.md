@@ -7,7 +7,7 @@ aliases:
 summary: "在常规学科教学中深入探究学科内容的同时，将通用的批判性思维原则与评价标准显性示范与教授给学生的课程实施模式"
 type: concept
 domain: "curriculum"
-related_count: 17
+related_count: 19
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -21,11 +21,13 @@ related_concepts:
   - "[[Higher-Order Thinking Skills]]"
   - "[[Immersion Approach]]"
   - "[[Presence]]"
+  - "[[Instructional Design]]"
   - "[[Deliberate Practice]]"
   - "[[Wicked Problem]]"
   - "[[Metacognition]]"
   - "[[Domain Specificity]]"
 related_theories:
+  - "[[Bernstein's Theory of Pedagogic Codes]]"
   - "[[Ennis's Curricular Typology]]"
   - "[[Explicit Critical Thinking Instruction]]"
 related_methods:
@@ -42,7 +44,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-08-25
-updated: 2026-11-18
+updated: 2026-12-08
 ---
 
 ---
@@ -66,7 +68,7 @@ updated: 2026-11-18
 > |---|---|---|---|---|
 > | **思维原则显性度** | **高（显性讲授与示范）** | 低（隐性渗透，不讲规则） | **高（独立模块 + 学科双重显性）** | **高（独立显性教学）** |
 > | **与学科内容关系** | 深度依托具体学科知识 | 深度依托具体学科知识 | 兼具独立模块与学科应用 | 脱离具体学科，使用日常情境 |
-> | **教学设计难度** | 中等（学科教师需掌握思维术语） | 低（教师维持传统探究教学） | 较高（需跨学科课时协同） | 中等（需单独开设专门课程） |
+> | **[[Instructional Design\|教学设计]]难度** | 中等（学科教师需掌握思维术语） | 低（教师维持传统探究教学） | 较高（需跨学科课时协同） | 中等（需单独开设专门课程） |
 > | **[[Meta-analysis\|元分析]][[Effect Size\|效应量]]** | **$g+ = 0.29$** ($k = 152$) | **$g+ = 0.23$** ($k = 61$) | **$g+ = 0.38$** ($k = 84$) | **$g+ = 0.26$** ($k = 44$) |
 
 ---
@@ -97,6 +99,6 @@ updated: 2026-11-18
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Abrami_2015_RER\|Abrami et al. (2015)]] — 汇集 152 项实证研究，证明学科融入模式对通用与特异思维的稳健促进效果。
-> - [[Argument_Lim_2015_CurricInq|Lim and Apple (2015)]] — 运用伯恩斯坦教学代码理论揭示主流公立中学的学科融入模式呈现弱分类强框架形态，将思维技能降格为服从应试标准答案的技术工具。
+> - [[Argument_Lim_2015_CurricInq|Lim and Apple (2015)]] — 运用[[Bernstein's Theory of Pedagogic Codes|伯恩斯坦教学代码理论]]揭示主流公立中学的学科融入模式呈现弱分类强框架形态，将思维技能降格为服从应试标准答案的技术工具。
 > - [[Ennis's Curricular Typology]] — 阐明 Ennis 课程模式四分法的理论脉络与分类逻辑。
 > - [[Explicit Critical Thinking Instruction]] — 探讨显性思维教学原则在各学科中的具体教学法转化。

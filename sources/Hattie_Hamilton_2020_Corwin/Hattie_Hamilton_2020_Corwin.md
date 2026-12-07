@@ -1,6 +1,7 @@
 ---
 citation: "Hattie, J., & Hamilton, A. (2020). Real gold versus fool's gold: The Visible Learning methodology for finding what works best in education. Corwin."
-extracted_to: []
+extracted_to:
+  - "[[Argument_Hattie_Hamilton_2020_Corwin]]"
 processed_date: 2026-12-07
 ---
 

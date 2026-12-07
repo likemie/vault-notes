@@ -8,7 +8,7 @@ aliases:
 summary: "源自黑泽明电影的社会科学概念，指同一事件或数据集被不同利益行动者基于自身立场建构出矛盾且不可兼容的多重因果叙事，在质性研究中体现为因果的多重性，在全球治理中体现为数据可塑性引发的政策罗生门"
 type: concept
 domain: "sociology-of-education"
-related_count: 34
+related_count: 35
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -25,6 +25,7 @@ related_concepts:
   - "[[International Large-Scale Assessments]]"
   - "[[Discourse]]"
   - "[[Chain of Evidence]]"
+  - "[[Cognitive Bias]]"
   - "[[Champ]]"
   - "[[Governance by Spin]]"
   - "[[Epistemic Stances]]"
@@ -61,7 +62,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-06-17
-updated: 2026-11-15
+updated: 2026-12-08
 ---
 
 ---
@@ -87,7 +88,7 @@ updated: 2026-11-15
 > [!boundary]- 概念边界
 > - 不等于 认识论相对主义（Epistemic Relativism） — 相对主义认为所有观点具有平等的真理性；罗生门效应则强调各方叙事受具体利益和位置制约，研究者依然能够通过[[Chain of Evidence\|证据链]]核查辨识哪些叙事存在故意的“遗漏话语”或事实剪裁。
 > - 不等于 恶意虚构或假新闻（Disinformation） — 罗生门效应中的各方叙事通常均锚定于真实的基底事实或公开数据集（如同一份 PISA 报告），而非凭空捏造，其分歧源于选择性引述、背景剥离与价值赋权。
-> - 不等于 纯粹的个人认知偏差（Confirmation Bias） — 认知偏差属于个体心理学范畴，而罗生门效应聚焦于制度化群体、政党、国际组织与媒介网络在公共治理[[Champ\|场域]]中的结构性利益冲突。
+> - 不等于 纯粹的个人[[Cognitive Bias|认知偏差]]（Confirmation Bias） — 认知偏差属于个体心理学范畴，而罗生门效应聚焦于制度化群体、政党、国际组织与媒介网络在公共治理[[Champ\|场域]]中的结构性利益冲突。
 
 ---
 

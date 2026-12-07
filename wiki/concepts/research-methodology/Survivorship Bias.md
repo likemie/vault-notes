@@ -9,7 +9,7 @@ aliases:
 summary: "在数据采集与统计推断中仅纳入经历筛选机制存留下来的成功样本，系统性忽略被淘汰或失败的样本，导致因果推断失真与反事实推断倒错的选择性偏倚"
 type: concept
 domain: "research-methodology"
-related_count: 23
+related_count: 24
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -19,6 +19,7 @@ tags:
   - theme/selection-bias
 related_concepts:
   - "[[Causality]]"
+  - "[[Selection Bias]]"
   - "[[Document]]"
   - "[[Publication Bias]]"
   - "[[Attrition]]"
@@ -50,13 +51,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-31
-updated: 2026-12-06
+updated: 2026-12-08
 ---
 
 ---
 
 > [!def] Survivorship Bias
-> 幸存者偏差（Survivorship Bias）是指在经验观察与统计建模中，仅纳入通过某种自然选择、行政审核或竞争筛选机制存活下来的样本，系统性遗漏未能存续的失败案例与淘汰个体，从而引发认知失真与[[Causality|因果推断]]偏误的选择性偏差（Selection Bias）。在科学学与学术评价情境中，由于[[Document|文献]]数据库通常只记录成功发表的论著、授权专利以及中标资助，学界对科研规律的既有认知形成了多重盲区；忽视未发表的手稿、被拒资助申请以及流失出学术体制的科研人员，使得传统[[Observation Method|观察研究]]难以完整揭示科学创造与职业发展的全流程机制（[[Argument_Wang_Barabasi_2021_Cambridge_Unit11|Wang & Barabási, 2021, pp. 241–245]]）。
+> 幸存者偏差（Survivorship Bias）是指在经验观察与统计建模中，仅纳入通过某种自然选择、行政审核或竞争筛选机制存活下来的样本，系统性遗漏未能存续的失败案例与淘汰个体，从而引发认知失真与[[Causality|因果推断]]偏误的选择性偏差（[[Selection Bias]]）。在科学学与学术评价情境中，由于[[Document|文献]]数据库通常只记录成功发表的论著、授权专利以及中标资助，学界对科研规律的既有认知形成了多重盲区；忽视未发表的手稿、被拒资助申请以及流失出学术体制的科研人员，使得传统[[Observation Method|观察研究]]难以完整揭示科学创造与职业发展的全流程机制（[[Argument_Wang_Barabasi_2021_Cambridge_Unit11|Wang & Barabási, 2021, pp. 241–245]]）。
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 数据生成过程仅保留胜出样本，造成观察样本与总体母群之间的系统性分布偏离。

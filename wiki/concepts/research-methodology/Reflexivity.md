@@ -9,9 +9,9 @@ aliases:
 summary: "研究者与实践者审视自身角色、背景、偏见与隐性假设如何塑造研究与行动全过程的认识论机制，从现象学哲学根基延伸至行动研究、教育探究反思性（防范活动陷阱）及人机协同分析中的人在回路主体责任。"
 type: concept
 domain: "research-methodology"
-related_count: 90
-related_level: 9
-related_stars: "💎💎💎"
+related_count: 106
+related_level: 10
+related_stars: "💎💎💎⭐"
 related_color: "#ddd6fe"
 tags:
   - research-methodology
@@ -27,6 +27,7 @@ related_concepts:
   - "[[Theoretical Standpoint]]"
   - "[[Interpretive Validity]]"
   - "[[Research Tool]]"
+  - "[[Student Attitude]]"
   - "[[Research Utilization]]"
   - "[[Positivism]]"
   - "[[Man-Computer Symbiosis]]"
@@ -42,7 +43,11 @@ related_concepts:
   - "[[Backyard Research]]"
   - "[[Objectivism]]"
   - "[[Knowledge Production]]"
+  - "[[Research Ethics]]"
+  - "[[Consequential Validity]]"
   - "[[Counseling Effects]]"
+  - "[[Scaffolding]]"
+  - "[[Didaktik]]"
   - "[[Generative Artificial Intelligence]]"
   - "[[Literature Review]]"
   - "[[Epistemic Agency]]"
@@ -51,16 +56,17 @@ related_concepts:
   - "[[Trust Calibration]]"
   - "[[Defeater]]"
   - "[[Epistemic Friction]]"
-  - "[[Scaffolding]]"
   - "[[Big Science]]"
   - "[[Document]]"
   - "[[Operationalization]]"
-  - "[[Didaktik]]"
+  - "[[Structural Adjustment Programs]]"
+  - "[[Visible Learning]]"
   - "[[Reflective Thinking]]"
   - "[[Chain of Evidence]]"
   - "[[Qualitative Validity]]"
   - "[[Reliability]]"
   - "[[Double Hermeneutic]]"
+  - "[[Variable]]"
   - "[[Self-Improving School System]]"
   - "[[Technical Rationality]]"
   - "[[Policy Borrowing]]"
@@ -70,6 +76,7 @@ related_theories:
   - "[[Phenomenology]]"
   - "[[Ethnomethodology]]"
   - "[[Quality Use of Research Evidence Framework]]"
+  - "[[Knowledge Building Theory]]"
 related_methods:
   - "[[Qualitative Research]]"
   - "[[Action Research]]"
@@ -81,19 +88,27 @@ related_methods:
   - "[[Discourse Analysis]]"
   - "[[Practitioner Enquiry]]"
   - "[[Emancipatory Action Research]]"
+  - "[[Effect Size]]"
   - "[[Ethnography]]"
   - "[[Critical Ethnography]]"
   - "[[Transcription in Qualitative Research]]"
   - "[[Negative Case Analysis]]"
   - "[[Triangulation]]"
   - "[[External Auditor]]"
+  - "[[Questionnaire]]"
   - "[[Comparative Case Study]]"
+  - "[[Case Study]]"
 related_persons:
   - "[[Alfred Schutz]]"
   - "[[Harold Garfinkel]]"
+  - "[[Derek de Solla Price]]"
+  - "[[Keith Morrison]]"
+  - "[[Roy Nash]]"
   - "[[Hilbert Meyer]]"
   - "[[Donald A. Schön]]"
   - "[[Klaus Nielsen]]"
+  - "[[Frances Vavrus]]"
+  - "[[Lesley Bartlett]]"
   - "[[Dashun Wang]]"
   - "[[Albert-László Barabási]]"
 related_facts: []
@@ -113,10 +128,11 @@ related_arguments:
   - "[[Argument_Wang_Barabasi_2021_Cambridge_Unit11]]"
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch31]]"
   - "[[Argument_Larsen_2019_EducSci]]"
+  - "[[Argument_Handley_2021_JFDL]]"
 confidence: high
 status: stable
 created: 2026-06-14
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
@@ -130,7 +146,7 @@ updated: 2026-12-07
 > - **边界** 反身性旨在将主体性效应转化为宝贵的分析资源，始终落脚于经验材料的[[Interpretive Validity|解释效度]]、实践改进的因果真实性以及重大决策的伦理审思义务，防范陷入自责、忏悔或自传式的自我沉溺。
 
 > [!citation-card] Hammersley & Atkinson 论研究者作为卓越工具
-> 研究者不可避免地是其所研究的社会世界的一部分，这一事实使得研究者自身成为卓越的[[Research Tool|研究工具]]。行为和态度通常在跨情境中不稳定，而研究者在塑造情境中发挥关键作用，这本身构成分析的核心。我们在解释所研究人群的行为时发展出的理论，在相关时同样应当适用于我们自身作为研究者的活动。[[Argument_Cohen_Manion_Morrison_2011_Routledge|(Cohen et al., 2011, p. 409)]]
+> 研究者不可避免地是其所研究的社会世界的一部分，这一事实使得研究者自身成为卓越的[[Research Tool|研究工具]]。行为和[[Student Attitude|态度]]通常在跨情境中不稳定，而研究者在塑造情境中发挥关键作用，这本身构成分析的核心。我们在解释所研究人群的行为时发展出的理论，在相关时同样应当适用于我们自身作为研究者的活动。[[Argument_Cohen_Manion_Morrison_2011_Routledge|(Cohen et al., 2011, p. 409)]]
 >
 > *He or she [the researcher] is the research instrument par excellence. The fact that behaviour and attitudes are often not stable across contexts and that the researcher may play a part in shaping the context becomes central to the analysis... The theories we develop to explain the behaviour of the people we study should also, where relevant, be applied to our own activities as researchers. (Hammersley & Atkinson, 1983, pp. 18–19)*
 
@@ -205,7 +221,7 @@ updated: 2026-12-07
 > **研究者不可消除与世界事先诠释** 哈默斯利与阿特金森（Martyn Hammersley & Paul Atkinson, 1983）指出，研究者不可避免地是其所研究社会世界的一部分，而这一世界本身已被行动者事先诠释。这从根本上瓦解了[[Positivism\|实证主义]]关于独立客观现实的假定，研究者不能也不应试图消除自身的影响，而应将自身置于持续审视之下，把自身视作卓越的研究工具。[[Argument_Cohen_Manion_Morrison_2011_Routledge\|(Cohen et al., 2011, pp. 409–410)]]
 
 > [!claim] Cooley & Preissle
-> **镜中自我与观察透镜** 普赖斯勒（Judith Preissle, 2006）指出质性探究具有深刻的价值涉入特征，研究者的价值观、偏见和世界观构成了观察和诠释参与者已被诠释世界的透镜。研究者借鉴库利（Charles Horton Cooley, 1902）的“镜中自我”概念，对自身在情境中的反应与互动展开持续监控。[[Argument_Cohen_Manion_Morrison_2011_Routledge|(Cohen et al., 2011, p. 410)]]
+> **镜中自我与观察透镜** [[Derek de Solla Price|普赖斯]]勒（Judith Preissle, 2006）指出质性探究具有深刻的价值涉入特征，研究者的价值观、偏见和世界观构成了观察和诠释参与者已被诠释世界的透镜。研究者借鉴库利（Charles Horton Cooley, 1902）的“镜中自我”概念，对自身在情境中的反应与互动展开持续监控。[[Argument_Cohen_Manion_Morrison_2011_Routledge|(Cohen et al., 2011, p. 410)]]
 
 > [!claim] Walford
 > **所有研究皆是在研究自己** 沃尔福德（Geoffrey Walford, 2001）指出质性数据分析是研究者与数据之间的反思性、反应性互动，研究者带着自身的先入之见、兴趣、偏误与议程进入材料，最终的分析与发现往往深刻反映了研究者自身的认知结构。[[Argument_Cohen_Manion_Morrison_2011_Routledge|(Cohen et al., 2011, 29.4)]]
@@ -227,19 +243,19 @@ updated: 2026-12-07
 > **实践民主性、利益审视与抵御盲动** 本命题探讨在实践者即研究者的情境中，反身性如何超越方法自省上升为民主[[Knowledge Production|知识生产]]与打破教研形式主义空转的认识论支柱。
 
 > [!claim] Hall; Morrison
-> **从三重反思到[[Emancipatory Action Research|解放性行动研究]]的认识论基石** 基思·莫里森（Keith Morrison；Morrison, 1995a）区分了贯穿行动研究的行动中反思、行动后反思与批判性反思，并指出再进一步即是以局中人身份审视自身所在社会世界的反身性。霍尔（Budd L. Hall；Hall, 1996, p. 29）由此将反身性确立为解放性行动研究的构成要素与认识论基础：数据须如实反映全体参与者的亲身经历，且参与者处于民主平等关系，研究者负载理论的看法绝不优先于普通参与者的主观体验。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18|(Cohen et al., 2011, p. 359)]]
+> **从三重反思到[[Emancipatory Action Research|解放性行动研究]]的认识论基石** [[Keith Morrison|基思·莫里森]]（Keith Morrison；Morrison, 1995a）区分了贯穿行动研究的行动中反思、行动后反思与批判性反思，并指出再进一步即是以局中人身份审视自身所在社会世界的反身性。霍尔（Budd L. Hall；Hall, 1996, p. 29）由此将反身性确立为解放性行动研究的构成要素与认识论基础：数据须如实反映全体参与者的亲身经历，且参与者处于民主平等关系，研究者负载理论的看法绝不优先于普通参与者的主观体验。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18|(Cohen et al., 2011, p. 359)]]
 
 > [!claim] Newby & Quantz
-> **反移情监控与双向利益汇报偏倚** 彼得·纽比（Peter Newby；Newby, 2010, p. 64）指出一线实践者兼任研究者时难以完全利益无涉，易出现两类相反的汇报偏倚：为给学校高层管理者留下良好印象而正向夸大干预成效，或为争取更多经费与教学资源而负向夸大消极结果，使研究伦理、结果效度与组织政治直接交汇。反身性要求研究者像[[Counseling Effects|心理辅导]]处理反移情一样，将施加于他人和项目的同等批判审视施加于自身的价值观、情绪与隐秘利益议程，并借此推动权力解构的积极行动主义（Quantz, 1992）。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18|(Cohen et al., 2011, p. 359)]]; [[Argument_Cohen_Manion_Morrison_2011_Routledge|(Cohen et al., 2011, pp. 447–448)]]
+> **反移情监控与双向利益汇报偏倚** 彼得·纽比（Peter Newby；Newby, 2010, p. 64）指出一线实践者兼任研究者时难以完全利益无涉，易出现两类相反的汇报偏倚：为给学校高层管理者留下良好印象而正向夸大干预成效，或为争取更多经费与教学资源而负向夸大消极结果，使[[Research Ethics|研究伦理]]、[[Consequential Validity|结果效度]]与组织政治直接交汇。反身性要求研究者像[[Counseling Effects|心理辅导]]处理反移情一样，将施加于他人和项目的同等批判审视施加于自身的价值观、情绪与隐秘利益议程，并借此推动权力解构的积极行动主义（Quantz, 1992）。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18|(Cohen et al., 2011, p. 359)]]; [[Argument_Cohen_Manion_Morrison_2011_Routledge|(Cohen et al., 2011, pp. 447–448)]]
 
 > [!claim] Stoll et al.; Brown & Greany; Katz & Dack
 > **深层假设审思与抵御[[Activity Traps|活动陷阱]]** 在教育[[Action Research|行动研究]]与校本专业探究中，反身性要求实践者超越对教学技术的表层修补，深入反思影响关键决策的潜在假设（underlying assumptions）与行动理论（theories of action）。若缺乏深层反身性审视，教师极易被高频的表层尝试和忙碌研讨所蒙蔽，陷入盲目寻求解决方案却未确立根本成因的[[Activity Traps|活动陷阱]]。英格兰小学基线调查显示，教师尝试新方法的活跃度明显高于深层假设的反身性审思水平，印证实践者反身性是维系有意义校本探究的决定性防线。[[Argument_Brown_Greany_2018_LPS|(Brown & Greany, 2018, pp. 124–125, 131)]]
 
 > [!claim] Rickinson et al.
-> **探究心智与反思性[[Organizational Culture|组织文化]]** 莫纳什 Q 计划（[[Argument_Rickinson_2022_EducRes|Rickinson, Cirkony, et al., 2022]]）进一步将反身性拓展至高质量研究[[Research Utilization|证据使用]]生态中。研究指出，反身性不仅表现为个体教育者在审视自身经验前设时的“探究心智”（inquiring mindsets；Evans et al., 2017; Spencer et al., 2012），更依赖学校层面的“反思性组织文化”（reflective organisational culture）。学校必须制度化营建倡导批判反思、宽容试验风险与心理安全的组织环境（Handscomb & MacBeath, 2003; Stoll et al., 2018），唯有当反思性从个体孤立的认识论省察转化为组织共享的文化实践时，教育者才能有效穿透表层操作惯性，防范教研空转，实现证据对教育实践的深层重塑。[[Argument_Rickinson_2022_EducRes|(Rickinson, Cirkony, et al., 2022, pp. 142–144)]]
+> **探究心智与反思性[[Organizational Culture|组织文化]]** 莫[[Roy Nash|纳什]] Q 计划（[[Argument_Rickinson_2022_EducRes|Rickinson, Cirkony, et al., 2022]]）进一步将反身性拓展至高质量研究[[Research Utilization|证据使用]]生态中。研究指出，反身性不仅表现为个体教育者在审视自身经验前设时的“探究心智”（inquiring mindsets；Evans et al., 2017; Spencer et al., 2012），更依赖学校层面的“反思性组织文化”（reflective organisational culture）。学校必须制度化营建倡导批判反思、宽容试验风险与心理安全的组织环境（Handscomb & MacBeath, 2003; Stoll et al., 2018），唯有当反思性从个体孤立的认识论省察转化为组织共享的文化实践时，教育者才能有效穿透表层操作惯性，防范教研空转，实现证据对教育实践的深层重塑。[[Argument_Rickinson_2022_EducRes|(Rickinson, Cirkony, et al., 2022, pp. 142–144)]]
 
 > [!claim] [[Hilbert Meyer|Meyer, H.]]
-> **一般教学论反思实践与师资培养“反身性结构场所”** 立足德国一般教学论（即英语学界所称作为反思性实践的教学论；Westbury et al., 2000），[[Hilbert Meyer|希尔伯特·迈耶]]（Hilbert Meyer）将教与学的反思性（Reflexivität）确立为衔接实证教学数据与课堂实践的理论桥梁：在课堂层面，学生讨论、学生反馈与元教学等学习脚手架虽会暂时放慢学习节奏，却能持续培育学生的自我反思性；在教师专业成长层面，教师需要摆脱对孤立效应量清单的机械套用，转而在[[Donald A. Schön|唐纳德·舍恩]]（Donald A. Schön）提出的“行动—反思螺旋”中持续检验个人教学理论，并将[[Action Research|教师行动研究]]（Altrichter & Posch, 2007）与“奥尔登堡团队研究”（Fichten & Meyer, 2009）共有的**反身性结构场所（Strukturorte der Reflexivität；Feindt, 2007）** 制度化嵌入教师教育。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, pp. 127–130)]]
+> **一般教学论反思实践与师资培养“反身性结构场所”** 立足德国一般教学论（即英语学界所称作为反思性实践的教学论；Westbury et al., 2000），[[Hilbert Meyer|希尔伯特·迈耶]]（Hilbert Meyer）将教与学的反思性（Reflexivität）确立为衔接实证教学数据与课堂实践的理论桥梁：在课堂层面，学生讨论、学生反馈与元教学等学习[[Scaffolding|脚手架]]虽会暂时放慢学习节奏，却能持续培育学生的自我反思性；在教师专业成长层面，教师需要摆脱对孤立[[Effect Size|效应量]]清单的机械套用，转而在[[Donald A. Schön|唐纳德·舍恩]]（Donald A. Schön）提出的“行动—反思螺旋”中持续检验个人[[Didaktik|教学理论]]，并将教师行动研究（Altrichter & Posch, 2007）与“奥尔登堡团队研究”（Fichten & Meyer, 2009）共有的**反身性结构场所（Strukturorte der Reflexivität；Feindt, 2007）** 制度化嵌入教师教育。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, pp. 127–130)]]
 
 ---
 
@@ -293,8 +309,8 @@ updated: 2026-12-07
 > - **1980s — [[Ethnography|民族志]]反思浪潮与工具确立** 哈默斯利与阿特金森（Hammersley & Atkinson, 1983）确立“研究者即卓越工具”的方法论命题；阿什莫尔（Ashmore, 1989）提出[[Discourse Analysis|话语分析]]的双重反身性，反身性进入[[Qualitative Research|质性研究]]核心。
 > - **1990s — 批判转向与[[Emancipatory Action Research|解放性行动研究]]** 霍尔（Hall, 1996）与匡茨（Quantz, 1992）等学者将反身性融入解放性[[Action Research|行动研究]]与[[Critical Ethnography|批判民族志]]，反身性被提升为打破支配结构、揭示利益偏倚的[[Epistemology|认识论]]基石。
 > - **2000s–2010s — 质性写作规范与[[Operationalization|操作化]]** 克雷斯威尔（[[Argument_Creswell_2022_SAGE|Creswell & Creswell, 2022]]）与沃尔福德（Walford, 2001）推动反身性操作化，确立研究者位置性陈述、第一人称主体叙事规范，并划定克制个人自传性暴露的理论边界。
-> - **2006 — 跨国比较咨询与多尺度反思性自审准则** 瓦夫鲁斯与巴特利特（[[Argument_Vavrus_2006_CICE|Vavrus & Bartlett, 2006]]）确立外部咨询研究者的反思性自审准则，要求研究者反思受雇于国际资助机构的权力位置，扎根微观基层调查并勾连宏观结构调整政策的制度因果链条（pp. 97–98）。
-> - **2014 — 德国[[Didaktik|一般教学论]]与师资“反身性结构场所”对接** [[Argument_Meyer_2014_InterpretingData|Meyer (2014)]] 将一般教学论作为反思性实践的传统引入《可见的学习》讨论，指出学生讨论与元教学脚手架可培育自我反思性，并倡导将教师[[Action Research|行动研究]]与奥尔登堡团队研究依托的反身性结构场所制度化嵌入教师教育（pp. 127–130）。
+> - **2006 — 跨国比较咨询与多尺度反思性自审准则** [[Frances Vavrus|瓦夫鲁斯]]与[[Lesley Bartlett|巴特利特]]（[[Argument_Vavrus_2006_CICE|Vavrus & Bartlett, 2006]]）确立外部咨询研究者的反思性自审准则，要求研究者反思受雇于国际资助机构的权力位置，扎根微观基层调查并勾连宏观[[Structural Adjustment Programs|结构调整政策]]的制度因果链条（pp. 97–98）。
+> - **2014 — 德国一般教学论与师资“反身性结构场所”对接** [[Argument_Meyer_2014_InterpretingData|Meyer (2014)]] 将一般教学论作为反思性实践的传统引入《[[Visible Learning|可见的学习]]》讨论，指出学生讨论与元教学脚手架可培育自我反思性，并倡导将教师[[Action Research|行动研究]]与奥尔登堡团队研究依托的反身性结构场所制度化嵌入教师教育（pp. 127–130）。
 > - **2018 — 教育[[Practitioner Enquiry|实践者探究]]中的反身性与[[Activity Traps|活动陷阱]]实证诊断** [[Argument_Brown_Greany_2018_LPS|Brown and Greany (2018)]] 将[[Reflective Thinking|反思性探究]]（Reflective Professional Inquiry）确立为有效学习环境的判定特征；实证揭示了教师高频表层尝试（82%）与深层假设反身性审视严重脱节（55%）的现实落差，论证了反身性缺失诱发[[Activity Traps|活动陷阱]]的组织病理机制。
 > - **2020s — 计算质性分析与[[Meaningful Human Control|人在回路]]主体责任** 面对计算机辅助软件（[[Qualitative Computer Software|CAQDAS]]）与[[Generative Artificial Intelligence|生成式人工智能]]辅助编码的普及，学界确立人在回路（HITL）反身性准则，反身性成为抵御算法黑箱与去情境化的核心防线（[[Argument_Cohen_Manion_Morrison_2011_Routledge|Cohen et al., 2011, pp. 560–561]]）。
 > - **2021 — 科学学确立反身性仪器定位** [[Dashun Wang|王大顺]]与[[Albert-László Barabási|巴拉巴西]]在《科学学》中提出显微镜与望远镜隐喻，确立科学学作为以科学自身为探究对象的反身性仪器定位，汲取跨学科滋养以审视庞大科学事业。[[Argument_Wang_Barabasi_2021_Cambridge_Unit11|(Wang & Barabási, 2021, p. 252)]]
@@ -336,9 +352,9 @@ updated: 2026-12-07
 > [!ref-table]- 其他实证结果（无效应量）
 > <span class="concept-other-empirical-table-marker" aria-hidden="true"></span>
 >
-> | 研究 | 样本与情境 | 研究设计 | 变量或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
+> | 研究 | 样本与情境 | 研究设计 | [[Variable\|变量]]或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
 > |---|---|---|---|---|---|---|
-> | [[Argument_Brown_Greany_2018_LPS\|Brown and Greany (2018, pp. 130–131)]] | 英格兰小学[[Self-Improving School System\|自我改进学校系统]]基线调查 | 问卷调查 | 表层行动尝试（Q11）、证据激发对话（Q9）、深层假设反身性审思（Q8） | 同意/非常同意比例：表层尝试 **82%**（不确定 9%，不同意 10%）；证据激发对话 **73%**（不确定 20%，不同意 8%）；深层假设审思 **55%**（不确定 30%，不同意 14%） | — | 揭示实践者表层试错活跃度显著高于深层假设反身性审视，但为横断面自陈比例，不直接验证因果干预效应 |
+> | [[Argument_Brown_Greany_2018_LPS\|Brown and Greany (2018, pp. 130–131)]] | 英格兰小学[[Self-Improving School System\|自我改进学校系统]]基线调查 | [[Questionnaire\|问卷调查]] | 表层行动尝试（Q11）、证据激发对话（Q9）、深层假设反身性审思（Q8） | 同意/非常同意比例：表层尝试 **82%**（不确定 9%，不同意 10%）；证据激发对话 **73%**（不确定 20%，不同意 8%）；深层假设审思 **55%**（不确定 30%，不同意 14%） | — | 揭示实践者表层试错活跃度显著高于深层假设反身性审视，但为横断面自陈比例，不直接验证因果干预效应 |
 
 ---
 
@@ -350,7 +366,7 @@ updated: 2026-12-07
 > | [[Interpretive Validity]] | 概念 | 反身性保障的质性效度维度，防范研究者先入之见扭曲参与者的生活世界。 |
 > | [[Meaningful Human Control]] | 概念 | 人机协同与智能决策回路中反身性所捍卫的人类终审权与道德能动性。 |
 > | [[Activity Traps]] | 概念 | 实践者缺乏反身性审思深层假设时极易滑入的盲动与教研空转病理。 |
-> | [[Epistemic Agency]] | 概念 | 学习者在人机交互与知识建构中依托反身性调控所维持的认识主体性。 |
+> | [[Epistemic Agency]] | 概念 | 学习者在人机交互与[[Knowledge Building Theory\|知识建构]]中依托反身性调控所维持的认识主体性。 |
 > | [[Didaktik]] | 概念 | 将教与学的反思性置于教学分析核心、为教师反思实践提供理论上层建构的德国教学论传统。[[Argument_Meyer_2014_InterpretingData\|(Meyer, 2014, p. 128)]] |
 > | [[Phenomenology]] | 理论 | 为反身性提供回顾性赋予意义与生活世界审思的哲学根基。 |
 > | [[Qualitative Research]] | 方法 | 反身性作为核心方法论规范所全面贯穿的质性探究范式。 |
@@ -373,4 +389,4 @@ updated: 2026-12-07
 > - [[Argument_Jovchevski_2026_PT|Jovchevski et al. (2026)]] — 从程序主义与实质主义自主性视角论述反思性信念修正机能在高风险人机决策中的关键地位，提出利用反思机器注入[[Epistemic Friction|认识论摩擦]]以重构人类行动者的反思性卷入与审议所有权。
 > - [[Argument_Smith_2026_SPE|Smith (2026)]] — 结合 Downs (2016)、Taczak (2016)、Sommers (2011) 与 Nielsen (2021)，揭示修改与反思在个体认知成长中的阈限地位，确立依托反思性提问支架与[[Alien Intelligence|异己智能]]定位抵御生成式 AI 全流程代劳的防御规程。
 > - [[Argument_Larsen_2019_EducSci|Larsen (2019)]] — 在跨国[[Policy Borrowing|政策借用]]与“[[Learnification|学习化]]”分析中，指出实践者与研究者需保持对国际大坝式测量[[Discourse|话语]]与规训技术的反身性警惕。
-> - [[Argument_Handley_2021_JFDL|Handley and Hastings (2021)]] — 反思质性单案例研究中兼具前任教师、顾问与行政身份的研究者如何抑制实践者介入习惯，并在资料收集与编码中保持研究视角客观性。
+> - [[Argument_Handley_2021_JFDL|Handley and Hastings (2021)]] — 反思质性单[[Case Study|案例研究]]中兼具前任教师、顾问与行政身份的研究者如何抑制实践者介入习惯，并在资料收集与编码中保持研究视角客观性。

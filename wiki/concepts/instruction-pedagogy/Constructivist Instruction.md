@@ -9,9 +9,9 @@ aliases:
 summary: "以学习者主动建构意义为核心的教学系统，主张通过创设真实情境、激活先备经验、嵌入认知支架与促进社会协作达成概念转变与深层理解。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 67
-related_level: 6
-related_stars: "💎💎"
+related_count: 72
+related_level: 7
+related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
 tags:
   - subject/instruction
@@ -34,17 +34,21 @@ related_concepts:
   - "[[Procedural Skill]]"
   - "[[Zone of Proximal Development]]"
   - "[[Source Evaluation]]"
+  - "[[Instructional Design]]"
   - "[[Chain of Evidence]]"
   - "[[Epistemic Cognition]]"
   - "[[Academic Achievement]]"
   - "[[Inquiry-Based Learning]]"
   - "[[International Education]]"
   - "[[Didaktik]]"
+  - "[[Cognitive Bias]]"
+  - "[[Teacher as Activator]]"
   - "[[Document]]"
   - "[[Anchored Instruction]]"
   - "[[Cognitive Apprenticeship]]"
   - "[[Discourse]]"
   - "[[Scaffolding]]"
+  - "[[Subject Didactics]]"
   - "[[Alienation]]"
   - "[[Working Memory]]"
   - "[[Critical Pedagogy]]"
@@ -61,8 +65,8 @@ related_concepts:
   - "[[Nature of Science]]"
   - "[[Epistemic Practices]]"
   - "[[Recontextualization]]"
-  - "[[Higher-Order Thinking Skills]]"
   - "[[Visible Learning]]"
+  - "[[Higher-Order Thinking Skills]]"
 related_theories:
   - "[[Knowledge Building Theory]]"
   - "[[Cognitive Constructivism]]"
@@ -92,9 +96,11 @@ related_persons:
   - "[[Ewald Terhart]]"
 related_instruments:
   - "[[Framework for Teaching]]"
+related_facts:
+  - "[[German Translation of Visible Learning]]"
 confidence: high
 created: 2026-09-21
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 > [!def] Constructivist Instruction
@@ -134,7 +140,7 @@ updated: 2026-12-07
 >   - *理论渊源* 认知心理学与学习科学现代整合（Bruner, Chinn, Linn）。
 >   - *实践机制* 摒弃无指导的放任探索，在复杂任务中嵌入显性认知提示卡、论证量规、思维可视化工具与[[Source Evaluation\|信源评估]]规程，随着能力提升实现支架渐进消退。
 
-> [!feature] 实施建构主义教学设计的四项核心原则
+> [!feature] 实施建构主义[[Instructional Design|教学设计]]的四项核心原则
 > - **情境真实性与问题锚定** 将学习任务置于贴近真实世界或具有内在挑战性的情境中，使知识学习与实际应用场景紧密绑定。
 > - **先备经验的显性激活** 教学起始于对学生已有经验图式的唤起与暴露，使新知识与旧概念发生实质性碰撞。
 > - **协作探究与[[Metacognition\|元认知]]反思** 提供持续的对话反思空间，引导学生审视自身推理过程中的偏差、[[Chain of Evidence\|证据链]]条与评价准则。
@@ -162,7 +168,7 @@ updated: 2026-12-07
 > **教学论范畴澄清与角色重塑** 辨析学习心理学的概念建构本质与具体教学实践形态之间的[[Epistemology|认识论]]关联，破除将建构主义等同于放任非指导的范畴误区。
 
 > [!claim] [[Argument_Terhart_2011_JCS|Terhart (2011)]]; [[Argument_Terhart_2014_HolyGrail|Terhart (2014)]]; Hattie (2009)
-> **建构认识论驱动显性激活领导** 针对[[International Education|国际教育]]界长期将建构主义窄化为无指导自由探究、并把教师贬低为被动促进者的流行风尚，[[John Hattie|约翰·哈蒂]]与[[Ewald Terhart|埃瓦尔德·特哈特]]从实证[[Meta-meta-analysis|元综合]]与[[Didaktik|欧陆教学论]]视角进行了系统澄清与辩正：第一，“建构主义是一种知识形式，无法直接作为具体的教学形式”（Hattie, 2009, p. 243；Terhart, 2011, p. 433；Terhart, 2014, p. 20）；第二，学习者的理解固然是通过内部心智图式的同化与顺应主动建构生成的，但这在逻辑上从未要求教师放弃教学领导或退居旁观；相反，正因为深层概念建构需要克服认知偏差与盲目试错，教学更需要教师作为主动激活者，明确呈现结构化标准、搭建支架并持续提供形成性反馈。实证二阶综合中激活者对促进者的显著优势，确证了高质量建构主义教学必须与教师的主动认知领导紧密结合。[[Argument_Terhart_2011_JCS|(Terhart, 2011, pp. 431–434)]]; [[Argument_Terhart_2014_HolyGrail|(Terhart, 2014, pp. 16–17, 19–20)]]
+> **建构认识论驱动显性激活领导** 针对[[International Education|国际教育]]界长期将建构主义窄化为无指导自由探究、并把教师贬低为被动促进者的流行风尚，[[John Hattie|约翰·哈蒂]]与[[Ewald Terhart|埃瓦尔德·特哈特]]从实证[[Meta-meta-analysis|元综合]]与[[Didaktik|欧陆教学论]]视角进行了系统澄清与辩正：第一，“建构主义是一种知识形式，无法直接作为具体的教学形式”（Hattie, 2009, p. 243；Terhart, 2011, p. 433；Terhart, 2014, p. 20）；第二，学习者的理解固然是通过内部心智图式的同化与顺应主动建构生成的，但这在逻辑上从未要求教师放弃教学领导或退居旁观；相反，正因为深层概念建构需要克服[[Cognitive Bias|认知偏差]]与盲目试错，教学更需要教师作为主动[[Teacher as Activator|激活者]]，明确呈现结构化标准、搭建支架并持续提供形成性反馈。实证二阶综合中激活者对促进者的显著优势，确证了高质量建构主义教学必须与教师的主动认知领导紧密结合。[[Argument_Terhart_2011_JCS|(Terhart, 2011, pp. 431–434)]]; [[Argument_Terhart_2014_HolyGrail|(Terhart, 2014, pp. 16–17, 19–20)]]
 
 ---
 
@@ -182,7 +188,7 @@ updated: 2026-12-07
 > - **1999 年 — [[Constructive Alignment\|建构性对齐]]的系统化课程设计** [[Argument_Biggs_1999_HERD\|Biggs (1999)]] 提出建构性对齐理论，为建构主义由抽象教学理念转变为严密可操作的大学课程系统提供了标准蓝图。
 > - **2006–2007 年 — 无指导建构主义大论辩** 认知负荷学派（Kirschner, Sweller, & Clark, 2006）发表论文激烈抨击建构主义教学是“未提供足够指导的无效教学”；Hmelo-Silver, Duncan and Chinn (2007) 迅速撰文反驳，通过大量课堂证据澄清现代建构主义教学（如[[Inquiry-Based Learning\|指导式探究]]与 PBL）本质上包含密集而有力的[[Scaffolding\|认知支架]]。
 > - **2009–2011 年 — 宏观实证二阶综合辨正建构主义教学角色** 约翰·哈蒂（2009）与[[Ewald Terhart|埃瓦尔德·特哈特]]（[[Argument_Terhart_2011_JCS|Terhart, 2011]]）基于 800 余项[[Meta-analysis|元分析]]建立二阶综合，量化对比教师作为激活者（$d = 0.60$）与促进者（$d = 0.17$）的效应断层；特哈特进一步确立从“学习即建构”无法直接推论出教师必须退居为被动促进者，推动了建构主义教学向教师显性认知领导与情境支架深度融合的理论升华。
-> - **2014 年 — 德语区学科教学论对话辨析建构主义认知本质** 特哈特主持编撰《讨论中的哈蒂研究》（[[Argument_Terhart_2014_HolyGrail|Terhart, 2014]]），进一步剖析德译本《让学习可见》，强调建构主义本质是认知认识论而非放任教学法，承认学生认知建构绝不等于教师退隐，实证激活型主导教学（$d = 0.60$）对辅助促进型放任教学（$d = 0.17$）的压倒性优势确证了积极教学干预的合法性。
+> - **2014 年 — 德语区[[Subject Didactics|学科教学论]]对话辨析建构主义认知本质** 特哈特主持编撰《讨论中的哈蒂研究》（[[Argument_Terhart_2014_HolyGrail|Terhart, 2014]]），进一步剖析德译本《[[German Translation of Visible Learning|让学习可见]]》，强调建构主义本质是认知认识论而非放任教学法，承认学生认知建构绝不等于教师退隐，实证激活型主导教学（$d = 0.60$）对辅助促进型放任教学（$d = 0.17$）的压倒性优势确证了积极教学干预的合法性。
 > - **2018 年 — 建构主义折衷方案的批判哲学审视与教学论双重瓦解** [[Argument_Rømer_2018_EPT|Rømer (2018)]] 深入剖析了[[John Hattie|哈蒂]]对[[Radical Constructivism|激进建构主义]]折衷吸收的[[Epistemology|认识论]]危机。Rømer 指出，哈蒂一方面采纳建构主义的唯我论前设，将知识降维为学习者内在心智的自主建构，从而剥离了客观人类文化（波普尔“世界三”）与教师的文化权威中介；另一方面又试图用极度主动的教师干预进行嫁接，结果导致教师退化为窥视并监控学生心智参数的技术员。此种折衷方案造成了“教学概念的双重瓦解”，警示建构主义教学若脱离客观文化实体与公共教化传统，极易沦为主观唯我论与技术化监控机器的[[Alienation|异化]]组合。
 > - **2021–2023 年 — 因果[[Meta-analysis\|元分析]]确立支架建构教学的高效能** [[Argument_Cartiff_2021_JEP\|Cartiff et al. (2021)]] 与 [[Argument_DeJong_2023_ERR\|De Jong et al. (2023)]] 通过大样本元分析量化证实，提供结构化指导与证据评估规则的建构式探究教学具有突出的学业与[[Epistemology\|认识论]]增益，彻底终结了将建构主义等同于放任式探索的理论误区。
 
@@ -234,8 +240,8 @@ updated: 2026-12-07
 > > [!metax-ma]- 8 项
 > > | ref | var | k | n | m | d | e |
 > > | --- | --- | --- | --- | --- | --- | --- |
-> > | Erisen & Gunay (2015) | Constructivist in doctoral thesis | 27 | 2,065 | 27 | 1.39 |  |
-> > | Semerci & Batdi (2015) | Constructivist teaching | 28 | NA | 28 | 1.08 |  |
+> > | Erisen and Gunay (2015) | Constructivist in doctoral thesis | 27 | 2,065 | 27 | 1.39 |  |
+> > | Semerci and Batdi (2015) | Constructivist teaching | 28 | NA | 28 | 1.08 |  |
 > > | Li, Din, et al. (2021) | Learner centered education | 42 | NA | 72 | 0.54 |  |
 > > | Selçuk & Yilmaz (2020) | Constructivist teaching | 57 | 6,237 | 114 | 1.04 |  |
 > > | Ulum & Tümkaya (2022) | Student centered teaching | 63 | NA | 66 | 0.79 |  |
@@ -275,7 +281,7 @@ updated: 2026-12-07
 > - [[Argument_Terhart_2011_JCS|Terhart (2011)]] — 评述可见学习[[Meta-meta-analysis|元综合]]对建构主义教学角色的实证审计，量化提炼激活者（$d = 0.60$）与促进者（$d = 0.17$）效应分化，论证建构认知与显性指导的内在统一（pp. 431–434）。
 > - [[Argument_Terhart_2014_HolyGrail|Terhart (2014)]] — 编撰德语学界对话专著，从教学论视阈严格区分认知认识论与放任教学模式，以实证激活型教学优势确证教师积极干预与学生建构的内在兼容性（pp. 16–17, 19–20）。
 > - [[Argument_Rømer_2018_EPT|Rømer (2018)]] — 从教育哲学与教学论视角系统审视可见学习对[[Radical Constructivism|激进建构主义]]的折衷吸收，揭示文化客体蒸发与教学概念双重瓦解的[[Epistemology|认识论]]机制（pp. 6–8, 11–12）。
-> - [[Argument_Reiss_Bernhard_2014_MathematicsEducation|Reiss and Bernhard (2014)]] — 以数学问题解决为例化解《可见的学习》看似贬抑建构取向学习的表面矛盾，指出深层理解任务下问题本位学习仍具高成效（pp. 95–96）。
+> - [[Argument_Reiss_Bernhard_2014_MathematicsEducation|Reiss and Bernhard (2014)]] — 以数学问题解决为例化解《[[Visible Learning|可见的学习]]》看似贬抑建构取向学习的表面矛盾，指出深层理解任务下问题本位学习仍具高成效（pp. 95–96）。
 
 ---
 

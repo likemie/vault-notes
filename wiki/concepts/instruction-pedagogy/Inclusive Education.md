@@ -8,10 +8,10 @@ aliases:
 summary: "重新组织学校文化、制度政策与课堂教学实践以接纳并支持所有异质性学习者共同参与常态学习的教育理念与组织模式，实证证实其相比隔离式特殊学校安置具有显著正向学业增益且不损害普通学生发展。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 32
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 40
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 tags:
   - metax
   - subject/instruction
@@ -177,12 +177,12 @@ updated: 2026-12-08
 > > [!metax-ma]- 11 项
 > > | ref | var | k | n | m | d | e |
 > > | --- | --- | --- | --- | --- | --- | --- |
-> > | Kavale & Carlberg (1980) | Regular vs. special class placement | 50 | 27,000 | 50 | 0.12 |  |
-> > | Wang & Baker (1985) | Regular vs. special class placement | 6 | NA | 49 | 0.44 |  |
+> > | Kavale and Carlberg (1980) | Regular vs. special class placement | 50 | 27,000 | 50 | 0.12 |  |
+> > | Wang and Baker (1985) | Regular vs. special class placement | 6 | NA | 49 | 0.44 |  |
 > > | Baker (1994) | Regular vs. special class placement | 13 | 2,532 | 129 | 0.08 |  |
 > > | Baker et al. (1994) | Regular vs. special class placement | 6 | NA | 6 | 0.20 |  |
-> > | Dixon & Marsh (1997) | Regular vs. special class placement | 70 | NA | 70 | 0.65 |  |
-> > | Oh-Young & Filler (2015) | Mainstreaming | 24 | NA | 93 | 0.31 |  |
+> > | Dixon and Marsh (1997) | Regular vs. special class placement | 70 | NA | 70 | 0.65 |  |
+> > | Oh-Young and Filler (2015) | Mainstreaming | 24 | NA | 93 | 0.31 |  |
 > > | Szumski et al. (2017) | Inclusion on non-special needs students | 47 | 4,800,000 | 47 | 0.12 |  |
 > > | Ahmad (2016) | Integrated vs special class placement | 14 | NA | 6 | 0.38 |  |
 > > | Zumeta (2009) | Regular vs. special class placement | 9 | NA | 9 | 0.09 |  |

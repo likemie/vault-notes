@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 60
+person_related_count: 61
 person_related_level: 6
 person_related_stars: "💎💎"
 person_related_color: "#fef3c7"
@@ -55,6 +55,7 @@ related_concepts:
   - "[[School Effectiveness]]"
   - "[[Neoliberalism]]"
   - "[[Champ]]"
+  - "[[Cognitive Bias]]"
   - "[[Hierarchy of Future Issues in Comparative Education]]"
 related_theories:
   - "[[Behaviorism]]"
@@ -91,7 +92,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-05-08
-updated: 2026-11-19
+updated: 2026-12-08
 ---
 
 ---
@@ -216,7 +217,7 @@ updated: 2026-11-19
 > | [[Transfer Translation Transformation]] | 概念 | 他提出的 3T [[Analytic Framework\|分析框架]]，用以结构化解释教育跨国流动的[[Shape-Shifting\|形变]]过程。 |
 > | [[Shape-Shifting]] | 概念 | 他为描述教育制度和思想在跨国转移中的形态突变而提出的核心问题意识。 |
 > | [[Educated Identity]] | 概念 | 他提出的学科重建的核心伦理拷问，见证教育政策对生命的实际人道后果。 |
-> | [[Four Sins of Comparative Education]] | 概念 | 他对学科史中重复重演的四类方法论认知偏差的诊断。 |
+> | [[Four Sins of Comparative Education]] | 概念 | 他对学科史中重复重演的四类方法论[[Cognitive Bias\|认知偏差]]的诊断。 |
 > | [[Hierarchy of Future Issues in Comparative Education]] | 概念 | 他划分的比较教育五大研究议程层级。 |
 > | [[Deductive Rationality]] | 概念 | 他用于解构大学微观管理主义和绩效量化控制的批判工具。 |
 > | [[Heroic, Strange, and Barbaric]] | 概念 | 他提出的三个道德批判形容词，用以打破专业相对主义和中立掩饰。 |

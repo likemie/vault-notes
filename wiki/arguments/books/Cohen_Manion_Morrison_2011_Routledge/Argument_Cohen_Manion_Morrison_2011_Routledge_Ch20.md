@@ -12,7 +12,7 @@ title: "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch20"
 argument_key: "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch20"
 argument_display_title: "Research Methods in Education · Ch20"
 argument_kind: "book-chapter"
-argument_related_count: 46
+argument_related_count: 48
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#fef3c7"
@@ -39,6 +39,7 @@ related_concepts:
   - "[[Non-maleficence and Beneficence in Research]]"
   - "[[Reliability]]"
   - "[[Typicality]]"
+  - "[[Student Attitude]]"
   - "[[Construct]]"
   - "[[Research Question]]"
   - "[[Research Purpose]]"
@@ -49,6 +50,7 @@ related_concepts:
   - "[[Order Effects]]"
   - "[[Problem Solving]]"
   - "[[Fitness for Purpose]]"
+  - "[[Cognitive Bias]]"
   - "[[Paradigm]]"
   - "[[Positivism]]"
   - "[[Leading Questions]]"
@@ -83,7 +85,7 @@ related_facts:
   - "[[GEMS Education]]"
 status: draft
 created: 2026-07-20
-updated: 2026-11-17
+updated: 2026-12-08
 ---
 > [!knowledge-map] 第20章　[[Concept Mapping\|概念地图]]
 > ![](https://img.mylikemie.icu/books/Cohen_Manion_Morrison_2011_Routledge/figures/Chapter_20_Concept_Map.jpg)
@@ -149,7 +151,7 @@ Selltiz et al.（1976）提供了一份详尽的问卷构建指南，按四类�
 > 3. 受访者是否拥有回答这个问题所需的信息？
 > 4. 问题是否需要更具体、更特定、更紧密地与受访者的个人经验相关联？
 > 5. 问题内容是否足够一般性，没有虚假的具体性和[[Typicality|特殊性]]？
-> 6. 回答是否表达了普遍态度而仅听起来像它们听起来那样具体？
+> 6. 回答是否表达了普遍[[Student Attitude|态度]]而仅听起来像它们听起来那样具体？
 > 7. 问题内容是否在单一方向上有偏见或负载，没有伴随问题来平衡强调？
 > 8. 受访者会给出被要求的信息吗？
 >
@@ -461,7 +463,7 @@ Selltiz et al.（1976）提供了一份详尽的问卷构建指南，按四类�
 >
 >   在五点量表上中点是第3类，在七点量表上是第4类。使用偶数标度（如六点）要求受访者明确做出判断。
 
-> [!dimension] 受访者认知偏差层面的问题
+> [!dimension] 受访者[[Cognitive Bias|认知偏差]]层面的问题
 > - **（6）数字含义因人而异、词语含义也因人而异**
 >
 >   某人用特定标准在七点量表上打6分，另一人用同样标准打5分，实际上6和5含义相同但数字不同。一位教师可能认为非常差是非常负面的描述词，另一位则不那么负面地看待它。同一研究还发现，正性词含义在主体间的一致性高于负性词，因此研究者应在量表负极端使用强度较低的描述词。时间性词汇的含义对受访者存在巨大差异（Friedman & Amoo, 1999, p. 115）。

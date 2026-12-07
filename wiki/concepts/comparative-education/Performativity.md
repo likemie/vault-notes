@@ -9,7 +9,7 @@ aliases:
 summary: "Lyotard 提出的输入输出效率原则与 Ball 发展的教育治理规训技术，要求社会系统与教育主体不断优化表现并以高度可见的方式生产合规证明，在微观上导致专业道德空心化与表演性危机，在宏观治理中促成证据的象征性公关与仪式化虚饰。"
 type: concept
 domain: "comparative-education"
-related_count: 52
+related_count: 53
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"

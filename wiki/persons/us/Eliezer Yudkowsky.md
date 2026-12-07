@@ -10,10 +10,10 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 9
-person_related_level: 0
-person_related_stars: "☆"
-person_related_color: "#e5e7eb"
+person_related_count: 10
+person_related_level: 1
+person_related_stars: "⭐"
+person_related_color: "#dbeafe"
 born: "1979"
 died: ""
 lifespan: "1979–至今"
@@ -25,6 +25,7 @@ tags:
   - rationality
 related_concepts:
   - "[[Generative Artificial Intelligence]]"
+  - "[[Cognitive Bias]]"
   - "[[Artificial General Intelligence]]"
   - "[[General Purpose Technology]]"
   - "[[Emergence]]"
@@ -42,7 +43,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-07
-updated: 2026-11-02
+updated: 2026-12-08
 ---
 
 ---
@@ -62,7 +63,7 @@ updated: 2026-11-02
 > [!timeline] 生平与职涯
 > - **1979** 出生于美国伊利诺伊州芝加哥。
 > - **2000** 联合创立奇点人工智能研究所（Singularity Institute for [[Generative Artificial Intelligence|Artificial Intelligence]]，后更名为机器智能研究院 MIRI），担任资深研究员。
-> - **2006–2009** 创立知名理性主义社区 Overcoming Bias 与 LessWrong，撰写数百万字关于贝叶斯理性、认知偏差与决策论的经典论述。
+> - **2006–2009** 创立知名理性主义社区 Overcoming Bias 与 LessWrong，撰写数百万字关于贝叶斯理性、[[Cognitive Bias|认知偏差]]与决策论的经典论述。
 > - **2010s** 专注于[[Artificial General Intelligence|通用人工智能]]对齐的数理基础研究，提出逻辑归纳（Logical Induction）与决策论框架。
 > - **2023** 在 [[General Purpose Technology|GPT]]-4 发布与《暂停巨型 AI 实验公开信》发布后，在《时代》（*Time*）杂志发表封面评述文章，主张不仅应暂停实验，更应动用国际条约与强力手段全面关停大规模 GPU 训练集群。
 

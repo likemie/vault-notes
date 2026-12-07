@@ -4,10 +4,10 @@ aliases: [后结构主义, post-structuralist, poststructuralism]
 summary: "对结构功能主义决定论的反驳，强调个体能动性与内在矛盾主体，将数据与人工制品视为表演性话语与文本，主张通过解构揭示多重意义层次与意义特权化机制。"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 13
-theory_related_level: 1
-theory_related_stars: "⭐"
-theory_related_color: "#dbeafe"
+theory_related_count: 35
+theory_related_level: 3
+theory_related_stars: "💎"
+theory_related_color: "#ede9fe"
 domain: "research-methodology"
 related_count: 29
 related_level: 2
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Technical Rationality]]"
   - "[[Research Question]]"
   - "[[Rich and Thick Description]]"
+  - "[[Cognitive Bias]]"
   - "[[Teacher Questioning]]"
   - "[[Reflexivity]]"
   - "[[Variable]]"
@@ -128,7 +129,7 @@ updated: 2026-12-08
 >
 > | 理论依据 | 分析维度与提问 | 可观察线索与材料 | 判读规则与边界 |
 > |:---------|:---------------|:-----------------|:-----------------|
-> | 命题一：主体能动性与内在矛盾[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01\|(Cohen et al., 2011, p. 29)]] | 行动者如何协商冲突身份与抵抗制度规训？ | 访谈中的犹豫、矛盾表述、非遵从行为记录 | 出现多重价值冲突表明主体内在张力，不能将其强行归结为单一认知偏差。 |
+> | 命题一：主体能动性与内在矛盾[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01\|(Cohen et al., 2011, p. 29)]] | 行动者如何协商冲突身份与抵抗制度规训？ | 访谈中的犹豫、矛盾表述、非遵从行为记录 | 出现多重价值冲突表明主体内在张力，不能将其强行归结为单一[[Cognitive Bias\|认知偏差]]。 |
 > | 命题二：数据与制品的文本表演性[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01\|(Francis, 2010, p. 327)]] | 教育人工制品与互动语言表演了何种规范？ | [[Teacher Questioning\|课堂提问]]修辞、奖惩仪式、教具空间布局 | 识别话语如何被反复表演，警惕将文本表象直接视作客观事实的实证镜像。 |
 > | 命题三：解构与意义特权化[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01\|(Cohen et al., 2011, p. 28)]] | 哪种解释被赋予特权地位，谁的声音被边缘化？ | 政策中的预设前提、官方评价标准与学生自述的脱节 | 追溯特定术语的排他性界定，证明主流概念是负载特定价值偏向的制度产物。 |
 

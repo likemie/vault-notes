@@ -13,7 +13,7 @@ title: "Argument_UIDP_2012_PartnershipContinuum"
 argument_key: "Argument_UIDP_2012_PartnershipContinuum"
 argument_display_title: "The partnership continuum: Understanding & developing the pathways for beneficial university-industry engagement"
 argument_kind: "report"
-argument_related_count: 22
+argument_related_count: 24
 argument_related_level: 2
 argument_related_stars: "⭐⭐"
 argument_related_color: "#dcfce7"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Technology Transfer]]"
   - "[[Employability]]"
   - "[[Cooperative Education]]"
+  - "[[Cognitive Bias]]"
   - "[[Material Transfer Agreement]]"
   - "[[Research Tool]]"
   - "[[Sponsored Research Agreement]]"
@@ -44,6 +45,7 @@ related_concepts:
   - "[[Entrepreneur in Residence]]"
   - "[[Innovation Hub]]"
   - "[[Conatus]]"
+  - "[[Horizontal Coordination]]"
   - "[[Further Education]]"
   - "[[Triangular Cooperation]]"
 related_theories: []
@@ -57,7 +59,7 @@ sources:
 part_of:
 status: draft
 created: 2026-06-05
-updated: 2026-11-11
+updated: 2026-12-08
 year: 2012
 doi: ""
 citation_aliases:
@@ -186,7 +188,7 @@ citation_aliases:
 
 > [!sub-claim] 领域二：研究者互动 —— 从单次咨询到联合实验室
 
-研究者互动是产学合作的传统核心，但报告揭示了一个重要的认知偏差：合作不一定要从大额赞助研究合同开始。报告指出，Level 1 的低门槛互动——[[Material Transfer Agreement|材料转移协议]]、教师咨询（大多数大学允许教师每年咨询 50 天）、客座演讲——"发生频繁，可能是因为这些互动的障碍非常低——在某些情况下不需要任何形式的合同或预算"(p.12)。正是这些几乎零成本的低层级互动，为双方提供了在低风险环境中试探合作可能性的机会，是大多数深度研究合作的"孵化器"。
+研究者互动是产学合作的传统核心，但报告揭示了一个重要的[[Cognitive Bias|认知偏差]]：合作不一定要从大额赞助研究合同开始。报告指出，Level 1 的低门槛互动——[[Material Transfer Agreement|材料转移协议]]、教师咨询（大多数大学允许教师每年咨询 50 天）、客座演讲——"发生频繁，可能是因为这些互动的障碍非常低——在某些情况下不需要任何形式的合同或预算"(p.12)。正是这些几乎零成本的低层级互动，为双方提供了在低风险环境中试探合作可能性的机会，是大多数深度研究合作的"孵化器"。
 
 > [!abstract] 核心观察
 > 过度跳过 Level 1 直接追求 Level 3 往往导致谈判破裂——因为双方在缺乏信任基础的情况下被迫在合同条款中预判所有可能的风险。报告的层级框架表明：低层级互动虽然合作深度有限，但在建立初始关系和探索未来更深合作路径方面具有不可替代的价值(p.12)。
@@ -332,7 +334,7 @@ citation_aliases:
 
 2. **不要假设所有合作都必须从 Level 1 开始** 根据双方已有的信任基础、战略优先级和可用资源，可以直接在 Level 2 或 Level 3 启动合作。
 
-3. **跨部门协调合作策略** 让就业中心、技术转移办公室、学院院长和[[Further Education|继续教育]]部门共享合作全景信息，避免各自为政导致的盲区。一个企业伙伴可能在某部门看来只是"招聘方"，但在另一部门看来具备成为战略研究伙伴的潜力。
+3. **[[Horizontal Coordination|跨部门协调]]合作策略** 让就业中心、技术转移办公室、学院院长和[[Further Education|继续教育]]部门共享合作全景信息，避免各自为政导致的盲区。一个企业伙伴可能在某部门看来只是"招聘方"，但在另一部门看来具备成为战略研究伙伴的潜力。
 
 4. **将政府纳入视野** 尤其在经济发展领域，大学-企业-政府[[Triangular Cooperation|三方合作]]往往能撬动单一双边关系无法获取的资源和政策支持。
 

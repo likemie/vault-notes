@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: "us"
 person_region: "us"
-person_related_count: 17
+person_related_count: 19
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -26,6 +26,7 @@ tags:
 related_concepts:
   - "[[Distributed Leadership]]"
   - "[[Construct]]"
+  - "[[Cognitive Bias]]"
   - "[[Curricular Governance]]"
   - "[[Abstract]]"
   - "[[School Leadership]]"
@@ -44,13 +45,14 @@ related_persons:
   - "[[David K. Cohen]]"
   - "[[Richard Elmore]]"
 related_facts:
+  - "[[AIMS Programme]]"
   - "[[Sanger Unified School District]]"
 related_arguments:
   - "[[Argument_Barrenechea_2023_JEC]]"
 confidence: high
 status: draft
 created: 2026-11-13
-updated: 2026-11-15
+updated: 2026-12-08
 ---
 
 ---
@@ -58,12 +60,12 @@ updated: 2026-11-15
 > [!person-profile] 人物档案
 > - **身份位置** 美国西北大学教育与社会政策学院 Spencer T. and Ann W. Olin 组织变革讲座教授，政策执行与教育领导学权威。
 > - **核心角色** 创立了**分布式领导（[[Distributed Leadership]]）** 分析模型与政策执行的“意义建构”（Sense-making）透镜；将领导力从个体英雄主义的科层职务界定，重构为领导者、追随者与具体情境工具之间动态交互的社会性实践网络。
-> - **代表贡献** 奠定分布式领导（[[Distributed Leadership]]）[[Construct|构念]]；揭示学校基层对宏观标准的能动认知偏差（Standards Deviation）；与[[David K. Cohen|戴维·科恩]]（[[David K. Cohen]]）合著开创课程治理（[[Curricular Governance]]）理论框架。
+> - **代表贡献** 奠定分布式领导（[[Distributed Leadership]]）[[Construct|构念]]；揭示学校基层对宏观标准的能动[[Cognitive Bias|认知偏差]]（Standards Deviation）；与[[David K. Cohen|戴维·科恩]]（[[David K. Cohen]]）合著开创课程治理（[[Curricular Governance]]）理论框架。
 
 > [!citation-card] 巴雷内切亚等论科恩与斯皮兰奠定课程治理与教学关系实证研究基石（[[Argument_Barrenechea_2023_JEC|Barrenechea et al., 2023]]）
 > 课程治理视角旨在克服经济学视角的单维简化与文化理论的抽象建构。这一领域的代表学者（Cohen & Spillane, 1992）系统探究了国家政策指令在向下传递过程中，如何受到中间层级组织机制与教师认知意向的重塑，从而决定了最终课堂实践的形态。[[Argument_Barrenechea_2023_JEC|(Barrenechea et al., 2023, p. 481)]]
 >
-> *Not as common in the literature on education policy is the analysis of curricular governance within educational systems (Cohen & Spillane, 1992)... This approach aims to overcome the simplicity of economic perspectives and the [[Abstract|abstract]] construction of cultural theories. Authors within this perspective analyze how governance mechanisms influence teachers and schools through the steering of instructional components.*
+> *Not as common in the literature on education policy is the analysis of curricular governance within educational systems (Cohen & Spillane, 1992)... This approach [[AIMS Programme|aims]] to overcome the simplicity of economic perspectives and the [[Abstract|abstract]] construction of cultural theories. Authors within this perspective analyze how governance mechanisms influence teachers and schools through the steering of instructional components.*
 
 ---
 

@@ -10,7 +10,7 @@ title: "Argument_Zheng_2023_ShanghaiSanlian_Ch04"
 argument_key: "Argument_Zheng_2023_ShanghaiSanlian_Ch04"
 argument_display_title: "金榜题名之后：大学生出路分化之谜"
 argument_kind: "book-chapter"
-argument_related_count: 55
+argument_related_count: 58
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -39,7 +39,9 @@ related_concepts:
   - "[[Social Engagement]]"
   - "[[Cultural Code]]"
   - "[[Habitus Transformation]]"
+  - "[[Cognitive Bias]]"
   - "[[Habitus]]"
+  - "[[Alienation]]"
   - "[[Extracurricular Activities]]"
   - "[[Enculturation]]"
   - "[[Grandes Ecoles]]"
@@ -54,13 +56,13 @@ related_concepts:
   - "[[Student Involvement]]"
   - "[[Narrative Capital]]"
   - "[[Zero-Sum Competition]]"
-  - "[[Alienation]]"
   - "[[Academic Achievement]]"
   - "[[Continuous Doctoral Training]]"
   - "[[Economy of Experience]]"
   - "[[Cultural Capital]]"
   - "[[Professional Interest]]"
   - "[[Study Abroad]]"
+  - "[[Student Attitude]]"
   - "[[Symbolic Boundary]]"
   - "[[Hard Power]]"
   - "[[Unwritten Rules of Engagement]]"
@@ -70,6 +72,7 @@ related_concepts:
   - "[[Establishing One's Will]]"
   - "[[Comparative Education as a Cross-Sectional Area]]"
   - "[[Dependent Variable]]"
+  - "[[Summer Vacation Length]]"
   - "[[Document]]"
 related_theories:
   - "[[College Process Model]]"
@@ -94,7 +97,7 @@ related_facts:
   - "[[Gaokao]]"
 status: draft
 created: 2026-11-17
-updated: 2026-11-17
+updated: 2026-12-08
 ---
 
 ---
@@ -105,7 +108,7 @@ updated: 2026-11-17
 > [!claim] 核心主张
 > 大学校园内部存在多元分化的竞争规则，学生的时间与精力分配直接决定了关底出路竞争的优劣位势。在[[Academic Engagement|学业投入]]与[[Social Engagement|社会性投入]]两大维度上，两类实践模式呈现系统性分异：
 > 1. [[Goal-Controlled Mode|目标掌控模式]]以生涯目标为统领，在学业上奉行学以致用的策略性投入，明晰成绩工具效用并精明调用选课技巧控制精力成本，根据预期职业目标与学业的距离决定深造或应付策略；在社会性投入上高度重视实习、实践、社团与高层级人际网络，通过试错与顺藤摸瓜锚定职业目标，锻造雇主青睐的演绎与表达能力。
-> 2. [[Intuition-Dependent Mode|直觉依赖模式]]缺乏长程生涯目标统领，在学业上陷入绩点无用论认知偏差或延续高中苦学惯性，坚守纯粹好学生的学习伦理而道德拒斥选课与刷分技巧，因缺乏策略规划导致投入与回报脱节；在社会性投入上因阶层[[Habitus|习性]]与名校[[Cultural Code|文化语码]]不适配而遭遇社交融入挫折、心理防御性回避与人际疏离，习惯性忽视[[Extracurricular Activities|课外活动]]与实习增值，导致毕业出路高度被动。
+> 2. [[Intuition-Dependent Mode|直觉依赖模式]]缺乏长程生涯目标统领，在学业上陷入绩点无用论[[Cognitive Bias|认知偏差]]或延续高中苦学惯性，坚守纯粹好学生的学习伦理而道德拒斥选课与刷分技巧，因缺乏策略规划导致投入与回报脱节；在社会性投入上因阶层[[Habitus|习性]]与名校[[Cultural Code|文化语码]]不适配而遭遇社交融入挫折、心理防御性回避与人际[[Alienation|疏离]]，习惯性忽视[[Extracurricular Activities|课外活动]]与实习增值，导致毕业出路高度被动。
 > 3. 大学过程具有育婴室式的再社会化功能。通过名师讲座、社团学生工作、师生密切互动、海外交流以及同辈启发等密集社会性投入，约半数直觉依赖者实现了[[Enculturation|文化移入]]与意义感重组，充实了行动策略工具箱，从被动盲目转变为自主把握人生航向的目标掌控者。
 
 > [!concept-lens] 阅读透镜
@@ -271,7 +274,7 @@ updated: 2026-11-17
 
 > [!case] 牛铭、初晓与阳龙的学业失误个案
 > - **牛铭（南方大学社科实验班 · 农村背景）**
->   - *自由探索导致落后* 高中阶段长期看重成绩，考入名校后抱持视 GPA 为粪土的自由探索态度。
+>   - *自由探索导致落后* 高中阶段长期看重成绩，考入名校后抱持视 GPA 为粪土的自由探索[[Student Attitude|态度]]。
 >   - *分流惊险唤醒意识* 大一结束时成绩仅居班级中等，面临经济学专业分流的严格绩点筛选时遭遇惊险，此后方才意识到 GPA 是获取交换与资源的决定性门槛。
 > - **初晓（南方大学力学专业 · 浙江工人家庭）**
 >   - *轻信传言盲目选课* 入学时轻信亲友关于大学成绩不重要的经验谈，大一上学期盲目选修 28 个学分且考前突击，第一学期绩点仅 2.9 几。
@@ -386,7 +389,7 @@ updated: 2026-11-17
 > [!sub-claim] 3. 走出宿舍投身课外是开窍的钥匙，早一年行动就能抢先拉开优势差距
 
 > [!warrant]- 投入过程作为转化动力的理论定位
-> 实证案例表明，社会性投入不仅是阶层背景塑造的[[Dependent Variable|结果变量]]，更是打破初始习性局限、重组文化工具箱与实现向上流动的能动性途径。牛新春和郑雅君（2018）对部属重点大学本科生的追踪调查证实，生涯目标清晰的学生早在大二暑期便开始收拢精力展开定向投入，而目标模糊者迟至大三暑期才仓促谋划，两者在出路准备启动时机上整整相差一年。
+> 实证案例表明，社会性投入不仅是阶层背景塑造的[[Dependent Variable|结果变量]]，更是打破初始习性局限、重组文化工具箱与实现向上流动的能动性途径。牛新春和郑雅君（2018）对部属重点大学本科生的追踪调查证实，生涯目标清晰的学生早在大二[[Summer Vacation Length|暑期]]便开始收拢精力展开定向投入，而目标模糊者迟至大三暑期才仓促谋划，两者在出路准备启动时机上整整相差一年。
 
 ---
 

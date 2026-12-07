@@ -8,10 +8,10 @@ aliases:
 summary: "源自印度尼西亚巴厘岛原住民传统与印度教哲学交融的本土智慧哲学构念，强调神圣精神（Parahyangan）、社群人际（Pawongan）与自然生态（Palemahan）三者维系整体平衡与互惠共生；在比较教育与去殖民视野中，作为根植地方关怀伦理与社群互依的替代性认知系统，抵抗新自由主义高教的功利竞争与工具理性"
 type: concept
 domain: "educational-philosophy"
-related_count: 19
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 23
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 concept_field: "educational-philosophy"
 tags:
   - concept/educational-philosophy

@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 7
+person_related_count: 8
 person_related_level: 0
 person_related_stars: "☆"
 person_related_color: "#e5e7eb"
@@ -24,6 +24,7 @@ tags:
 related_concepts:
   - "[[Epistemology]]"
   - "[[Moral Dualism]]"
+  - "[[Cognitive Bias]]"
   - "[[Determinism]]"
 related_theories:
   - "[[Critical Theory]]"
@@ -36,7 +37,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-08
-updated: 2026-11-15
+updated: 2026-12-08
 ---
 
 ---
@@ -86,7 +87,7 @@ updated: 2026-11-15
 > [!influence-path] 影响路径
 > - **政治伦理反思路径** 挑战了后现代与[[Critical Theory|批判理论]]将身份标签与道德正义简单绑定的教条，推动了政治学界对普遍道德主体性的反思。
 > - **公共辩论介入路径** 为破除文化战争中的二元对立提供了严密的学理武器。
-> - **科技防务伦理路径** 卡普与扎米斯卡（2025）引入阿德科亚的论断，批判科技界以[[Moral Dualism|道德二元论]]为由逃避参与国防安全构建的认知偏误。
+> - **科技防务伦理路径** 卡普与扎米斯卡（2025）引入阿德科亚的论断，批判科技界以[[Moral Dualism|道德二元论]]为由逃避参与国防安全构建的[[Cognitive Bias|认知偏误]]。
 
 ---
 

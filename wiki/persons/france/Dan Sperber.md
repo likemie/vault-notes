@@ -10,10 +10,10 @@ cssclasses:
   - person-page
 nationality: france
 person_region: "france"
-person_related_count: 19
-person_related_level: 1
-person_related_stars: "⭐"
-person_related_color: "#dbeafe"
+person_related_count: 20
+person_related_level: 2
+person_related_stars: "⭐⭐"
+person_related_color: "#e0e7ff"
 born: "1942"
 died: ""
 lifespan: "1942–至今"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Reliability]]"
   - "[[Deception in Research]]"
   - "[[Decodification]]"
+  - "[[Cognitive Bias]]"
   - "[[Source Evaluation]]"
   - "[[Epistemic Cognition]]"
   - "[[Man-Computer Symbiosis]]"
@@ -51,7 +52,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-22
-updated: 2026-10-22
+updated: 2026-12-08
 ---
 
 ---
@@ -74,7 +75,7 @@ updated: 2026-10-22
 > - **1986** 出版划时代著作 *Relevance: Communication and Cognition*，正式确立关联理论，成为认知语用学与心智哲学领域的经典奠基之作。
 > - **1996** 出版 *Explaining Culture: A Naturalistic Approach*，提出表征流行病学，将文化现象解释为心智表征在人类群体中的分布与传播动力学。
 > - **2010** 在 *Mind & Language* 发表奠基性长文 *[[Epistemological Vigilance|Epistemic Vigilance]]*（与 Fabrice Clément, Christophe Heintz, Olivier Mascaro, Hugo Mercier, Gloria Origgi, Deirdre Wilson 联名），系统建构认识论警觉理论，开辟认知科学与社会[[Epistemology|认识论]]交叉的新领域。
-> - **2017** 与 Hugo Mercier 合著出版 *The Enigma of Reason*（《理性之谜》），提出理性演化是为了社会论辩与自我辩护而非孤立逻辑推理，重塑对人类理性与认知偏差的理解。
+> - **2017** 与 Hugo Mercier 合著出版 *The Enigma of Reason*（《理性之谜》），提出理性演化是为了社会论辩与自我辩护而非孤立逻辑推理，重塑对人类理性与[[Cognitive Bias|认知偏差]]的理解。
 > - **2020s** 认识论警觉理论被广泛引入科学教育（Bielik & Krell, 2025; Tseng et al., 2021）以及人工智能教育应用（[[Argument_Han_Gutierez_2026_IJSE|Han & Gutierez, 2026]]），用于解释与指导学习者对算法生成知识的批判性审验。
 
 ---

@@ -24,6 +24,7 @@ related_concepts:
   - "[[Regulatory Ratchet]]"
   - "[[Document]]"
   - "[[Composite-Standard Model]]"
+  - "[[Cognitive Bias]]"
   - "[[Paradigm]]"
   - "[[Operationalization]]"
   - "[[Epistemology]]"
@@ -65,14 +66,14 @@ sources:
 part_of:
 status: draft
 created: 2026-10-11
-updated: 2026-11-11
+updated: 2026-12-08
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_VanDerHeijden_2011_Politics"
 argument_key: "Argument_VanDerHeijden_2011_Politics"
 argument_display_title: "Institutional layering: A review of the use of the concept"
 argument_kind: "journal-article"
-argument_related_count: 36
+argument_related_count: 37
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#dbeafe"
@@ -147,7 +148,7 @@ issuing_organization: ""
 
 ---
 
-> [!claim|step] 论证步骤一　突变冲击与渐进演进的理论对立源于观察尺度与评估立场的认知偏差
+> [!claim|step] 论证步骤一　突变冲击与渐进演进的理论对立源于观察尺度与评估立场的[[Cognitive Bias|认知偏差]]
 > 间断均衡突变模型与渐进主义演变模型表面对立但实为互补；由于缺乏对评估主体、环境情境与时间尺度的界定，两种传统均陷入自我证实的循环，亟需能够容纳多主体视角与多重时间尺度的中微观解释机制。
 
 > [!sub-claim] 1. 突变论与渐变论因缺乏统一的变迁界定标准而陷入预设循环

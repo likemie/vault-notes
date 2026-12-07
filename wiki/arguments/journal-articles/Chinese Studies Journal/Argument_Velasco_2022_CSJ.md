@@ -36,6 +36,7 @@ related_concepts:
   - "[[National Rejuvenation Narrative]]"
   - "[[Telling China's Story Well]]"
   - "[[Document]]"
+  - "[[Cognitive Bias]]"
   - "[[Competitiveness]]"
   - "[[Scientific Productivity]]"
   - "[[Mimesis]]"
@@ -55,6 +56,7 @@ related_methods:
 related_persons:
   - "[[Joseph S. Nye Jr.]]"
   - "[[Confucius]]"
+  - "[[Johann Wolfgang von Goethe]]"
 related_facts:
   - "[[Confucius Institute]]"
   - "[[Xiamen University Malaysia]]"
@@ -69,14 +71,14 @@ related_facts:
 confidence: high
 status: draft
 created: 2026-10-22
-updated: 2026-11-15
+updated: 2026-12-08
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Velasco_2022_CSJ"
 argument_key: "Argument_Velasco_2022_CSJ"
 argument_display_title: "China’s soft power strategy: Education as an apparatus of influence in Southeast Asia"
 argument_kind: "journal-article"
-argument_related_count: 43
+argument_related_count: 45
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -214,7 +216,7 @@ sources:
 
 > [!evidence-grid] 国际民调与实证评估揭示的吸引力困境
 > - **软实力投入与实际好感脱节** 巨额公共外交投入并未在海外公众心中自然形成等量好感，实际国际影响力与经济体量仍存在落差。（Barker, 2017, p. 78; Callahan, 2015, p. 216）
-> - **跨国民调显示对华信任承压** 2020 年跨国调查显示多国民众对华负面看法升至高点，地缘认知偏差削弱了国家形象传播效果。（Moss, 2013; Silver et al., 2020, p. 78）
+> - **跨国民调显示对华信任承压** 2020 年跨国调查显示多国民众对华负面看法升至高点，地缘[[Cognitive Bias|认知偏差]]削弱了国家形象传播效果。（Moss, 2013; Silver et al., 2020, p. 78）
 > - **战略重心由宏观宣介转向实体建设** 面对对内巩固认同与对外争取民心的双重诉求，单纯依托宏观公关难以奏效，必须依托高等教育等实体公共产品寻求突破。（Callahan, 2015, pp. 78–79）
 
 ---
@@ -283,7 +285,7 @@ sources:
 > [!feature] 东南亚[[Educational Diplomacy|教育外交]]三大支柱构成与运作特征
 > - **支柱一：国际学生定向招募与奖学金配置** 东南亚在华留学生由 2016 年约 7 万人增长至 2018 年约 8 万人；中国大学世界排名的提升与充裕的国家奖学金供给，成为拉动[[ASEAN|东盟]]学生赴华深造的核心动力。（Ahmad & Shah, 2018; ICEF, 2016; Lau, 2021, p. 83）
 > - **支柱二：高水平大学[[International Branch Campus|境外办学]]实体与联合机构** 积极在东盟成员国布局独立校区与联合机构，包括 2013 年在马来西亚设立的[[Xiamen University Malaysia|厦门大学马来西亚分校]]（被两国誉为中马友谊之桥）、[[Soochow University in Laos|老挝苏州大学]]，以及云南财经大学同泰方合作设立的泰国[[Bangkok Business School|曼谷商学院]]，实现办学实体的在地化延伸。（Cheng & Koh, 2022; Jie, 2018; Ngeow, 2022, pp. 84–85）
-> - **支柱三：深入大学建制的孔子学院合作网络** 截至 2021 年在东南亚设立运营 31 所孔子学院（[[Confucius]] Institute, CI）；与歌德学院或英国文化协会独立设立文化中心不同，孔院高度嵌入当地承办大学建制，融合语言授课、文化活动、学术研讨与高层互访等多元软实力手段。（Burnay & Pils, 2022; Mohamedbhai, 2013; Pan, 2013; Tan, 2022, p. 85）
+> - **支柱三：深入大学建制的孔子学院合作网络** 截至 2021 年在东南亚设立运营 31 所孔子学院（[[Confucius]] Institute, CI）；与[[Johann Wolfgang von Goethe|歌德]]学院或英国文化协会独立设立文化中心不同，孔院高度嵌入当地承办大学建制，融合语言授课、文化活动、学术研讨与高层互访等多元软实力手段。（Burnay & Pils, 2022; Mohamedbhai, 2013; Pan, 2013; Tan, 2022, p. 85）
 
 为深入把握实体境外办学与合作办学的实践深度，有必要对东南亚各主要合作案例的具体形态进行横向比对。
 

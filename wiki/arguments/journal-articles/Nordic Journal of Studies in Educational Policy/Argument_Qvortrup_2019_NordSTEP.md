@@ -7,7 +7,7 @@ title: "Argument_Qvortrup_2019_NordSTEP"
 argument_key: "Argument_Qvortrup_2019_NordSTEP"
 argument_display_title: "Visible learning and its enemies – the missing link"
 argument_kind: "journal-article"
-argument_related_count: 47
+argument_related_count: 49
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -46,6 +46,8 @@ related_concepts:
   - "[[Observing-Position Epistemology]]"
   - "[[Academic Achievement]]"
   - "[[Discourse]]"
+  - "[[Self-Efficacy]]"
+  - "[[Feedback]]"
   - "[[Reliability]]"
   - "[[Task Complexity]]"
   - "[[Effective Teaching]]"
@@ -177,7 +179,7 @@ updated: 2026-12-08
 > | **核心图式** | 简单的输入输出图式 | 条件化循环（conditionalized loops） |
 > | **主体假设** | 外部刺激直接决定反应，忽视内在意向 | 人类在社会情境中依据自身内在动力与意图学习 |
 > | **中介机制** | 无内部中介，呈现机械因果关系 | 心理系统对外部影响的反应受心理因素与社会环境条件调节 |
-> | **教育研究代表** | 早期机械训练与条件反射模型 | [[Albert Bandura\|阿尔伯特·班杜拉]]（Albert Bandura）的自我效能感理论（Bandura, 1977）；Hattie and Timperley (2008) 反馈机制 |
+> | **教育研究代表** | 早期机械训练与条件反射模型 | [[Albert Bandura\|阿尔伯特·班杜拉]]（Albert Bandura）的[[Self-Efficacy\|自我效能]]感理论（Bandura, 1977）；Hattie and Timperley (2008) [[Feedback\|反馈]]机制 |
 > | **因果与方法表达** | 假定简单直接因果律 | 无法假设简单因果，量化研究必须以相关系数等统计概率表达（Hattie, 2009, p. 3） |
 
 ---

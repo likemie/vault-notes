@@ -12,7 +12,7 @@ aliases:
 summary: "由皮埃尔·阿祖莱、本杰明·F·琼斯、金丹·J与哈维尔·米兰达（Azoulay, Jones, Kim & Miranda, 2020）基于 270 万家企业全量普查税收微观数据揭示的经验构念；指在极速成长与颠覆性商业创业中，创始人成功概率随实际生理年龄呈现单调递增并于中年成熟期（45 至 50 岁后期）达到顶峰，彻底否定了风险投资界与大众传媒中盲目崇拜青年神童的认知偏差。"
 type: concept
 domain: "science-policy"
-related_count: 17
+related_count: 18
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -24,6 +24,7 @@ tags:
   - concept/age-advantage
 related_concepts:
   - "[[Creativity]]"
+  - "[[Cognitive Bias]]"
   - "[[Citation Distribution]]"
   - "[[Paradigm]]"
   - "[[Falsification]]"
@@ -49,7 +50,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-30
-updated: 2026-11-03
+updated: 2026-12-08
 ---
 
 ---
@@ -59,7 +60,7 @@ updated: 2026-11-03
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 刻画商业创新与技术创业全生命周期中创始人实际年龄与颠覆性极值成功概率之间的正向单调演化关系。
-> - **用途** 矫正风险投资机构与科技传媒领域将“年轻”等同于“颠覆性[[Creativity|创造力]]”的选择性认知偏误，为创新人才政策与创业资本配置提供宏观实证基准。
+> - **用途** 矫正风险投资机构与科技传媒领域将“年轻”等同于“颠覆性[[Creativity|创造力]]”的选择性[[Cognitive Bias|认知偏误]]，为创新人才政策与创业资本配置提供宏观实证基准。
 > - **边界** 专指针对全美前 0.1% 极速成长或成功并购上市的高成长创新型企业，不同于技术门槛极低的常规生计型小微企业创办。
 
 > [!citation-card|notitle] 年轻创业者神话与中年创业优势的实证逆转

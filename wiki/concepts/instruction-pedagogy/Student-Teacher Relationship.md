@@ -7,7 +7,7 @@ aliases:
 summary: "学生与教师在教育实践与微观课堂互动中建构的情感支持、道德信任与指导性交往联结。它既是学习参与、心理安全感与学业投入的关键生态条件，也是承载不同文化学习信念与社会资本转化的核心关系中介。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 80
+related_count: 82
 related_level: 8
 related_stars: "💎💎⭐⭐"
 related_color: "#ddd6fe"
@@ -64,6 +64,7 @@ related_concepts:
   - "[[Positivism]]"
   - "[[Philosophical Aesthetics]]"
   - "[[Active Learning]]"
+  - "[[Construct]]"
 related_theories:
   - "[[Confucian Learning Tradition]]"
   - "[[Culture as Toolkit]]"
@@ -106,10 +107,11 @@ related_arguments:
   - "[[Argument_Qvortrup_2015_Paideia]]"
   - "[[Argument_Terhart_2014_HolyGrail]]"
   - "[[Argument_VonOlberg_2014_GeneralDidactics]]"
+  - "[[Argument_Hattie_Hamilton_2020_Corwin]]"
 confidence: high
 status: active
 created: '2026-05-06'
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 > [!def] Student-Teacher Relationship
@@ -233,13 +235,13 @@ updated: 2026-12-07
 > > | Roorda et al. (2011) | Teacher-student relations on achievement | 99 | 165,926 | 168 | 0.53 |  |
 > > | Vandenbroucke et al. (2018) | Teacher-student interactions on Executive functioning | 23 | 19,906 | 23 | 0.18 |  |
 > > | Kincade et al. (2020) | Teacher-student programs on achievement | 21 | NA | 21 | 0.26 |  |
-> > | Wang & Dong (2017) | Teacher-student relations on achievement | 56 | 47,694 | 56 | 0.65 | ∑ |
+> > | Wang and Dong (2017) | Teacher-student relations on achievement | 56 | 47,694 | 56 | 0.65 | ∑ |
 > > | Emslander et al. (2023) | Teacher-student relations on achievement | 231 | 6,237,000 | 116 | 0.50 |  |
 > > | Lei, Wang, et al. (2022) | Teacher-student relations on achievement | 74 | 233,961 | 90 | 0.54 |  |
-> > | Wang & Dong (2017) | Teacher-student relations on achievement | 56 | 47,694 | 56 | 0.65 | ∑ |
+> > | Wang and Dong (2017) | Teacher-student relations on achievement | 56 | 47,694 | 56 | 0.65 | ∑ |
 >
 > > [!metax-errata] 2 条
-> > - ∑ **自动核算 · 疑似重复** Wang & Dong (2017) 在列表中重复出现。
+> > - ∑ **自动核算 · 疑似重复** Wang and Dong (2017) 在列表中重复出现。
 > > - ∑ **自动核算 · 剔除重复后** 元分析 6 项，研究数 677，加权平均效应量 0.56，未加权平均效应量 0.46（仅供参考，尚未经文献核实）。
 
 > [!empirical-divider]
@@ -293,5 +295,6 @@ updated: 2026-12-07
 > - [[Argument_Terhart_2014_HolyGrail|Terhart (2014)]] — 论述积极融洽的师生关系构成优秀教师与[[Active Learning|主动学习]]者共同劳作的基础，教学本质上是对行动效果的持续反思与学习过程。
 > - [[Argument_VonOlberg_2014_GeneralDidactics|von Olberg (2014)]] — 剖析哈蒂要求教师在师生关系层面让学习过程可见的“双重目光”，指出其“使命”“可见性”“共同旅程”等隐喻属于超越分析科学的规范性预设（pp. 53, 57）。
 > - [[Argument_Kremers_2014_CooperativeLearning|Kremers (2014)]] — 论证互信的师生关系是[[Cooperative Learning|合作学习]]营造安全环境并发挥成效的先决因果前提（pp. 85–86）。
+> - [[Argument_Hattie_Hamilton_2020_Corwin|Hattie and Hamilton (2020b)]] — 阐明师生关系效应量自 $0.72$ 回落至 $0.48$ 源于并入亲密感（$0.20$）与归属感（$0.45$）子[[Construct|构念]]综述，整体正向关系结论不变（p. 17）。
 > - [[Argument_Meyer_2014_InterpretingData|Meyer (2014, pp. 126, 128)]] — 将积极师生关系归入促学深层结构特征，同时揭示效应分析对师生关系理论澄清的欠缺。
 

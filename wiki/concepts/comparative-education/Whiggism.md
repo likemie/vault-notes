@@ -10,7 +10,7 @@ aliases:
 summary: "历史学中以当代价值、标准或进步结果逆向剪裁历史演化过程的史学倾向；在比较教育学中特指混淆实然因果阐释与应然民主改良，或以当代实证量化尺度评判历史先驱的时代倒错。"
 type: concept
 domain: "comparative-education"
-related_count: 33
+related_count: 34
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Disciplina and Doctrina]]"
   - "[[Operationalization]]"
   - "[[Problematisation]]"
+  - "[[Cognitive Bias]]"
   - "[[Democratic Education]]"
   - "[[The Sublime]]"
   - "[[Geisteswissenschaften]]"
@@ -62,7 +63,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-07
-updated: 2026-11-14
+updated: 2026-12-08
 ---
 
 ---
@@ -114,7 +115,7 @@ updated: 2026-11-14
 > - **实然阐释与应然改良的混同（Conflation of "What is" and "What ought to be"）** 将研究者自身的政治理想或改良热情充当历史客观因果解释，导致历史写作服从于先验的意识形态教条。[[Argument_Kazamias_2009_ForgottenThemes\|(Kazamias, 2009b, pp. 54–55)]]
 > - **二元对立的戏剧化角色分配（Binary Moral Dramatization）** 将复杂的历史行动者机械归为“推动进步的英雄先驱”或“阻碍文明前行的守旧势力”，以当下的胜败倒推历史进程的必然性（Butterfield, 1931）。
 
-> [!logic-map]- 辉格史观的认知偏误生成与史料重构机制
+> [!logic-map]- 辉格史观的[[Cognitive Bias|认知偏误]]生成与史料重构机制
 > ```mermaid
 > flowchart TD
 >     A["当下的价值共识与规范偏好<br>（自由民主政治 / 实证量化公理）"] -->|先验确立为唯一标准| B["现时主义裁判坐标"]

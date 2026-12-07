@@ -8,7 +8,7 @@ aliases:
 summary: "指在科学研究中，高新颖性跨学科探索是取得颠覆性重大突破的前提，但同时伴随极端偏斜的引用方差与更高的失败概率，并在资助立项与同行评审中遭遇系统性保守规避偏见；实证表明兼具深厚常规基底与非典型组合的适度新颖性架构是化解该悖论并实现爆款高影响的核心途径。"
 type: concept
 domain: "science-policy"
-related_count: 17
+related_count: 18
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -20,6 +20,7 @@ tags:
 related_concepts:
   - "[[Paradigm]]"
   - "[[Novelty Bias in Peer Review]]"
+  - "[[Cognitive Bias]]"
   - "[[Combinatorial Novelty]]"
   - "[[Document]]"
   - "[[Citation Distribution]]"
@@ -44,7 +45,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-31
-updated: 2026-11-11
+updated: 2026-12-08
 ---
 
 ---
@@ -63,7 +64,7 @@ updated: 2026-11-11
 > *And, so we are left with a paradox. It is clear that novelty is essential in science – novel ideas are those that score big. Yet the novelty bias observed in grant applications suggests that an innovative scientist may have trouble getting the funding necessary to test these ideas at the first place. And, even if she does, novel ideas are more likely to fail than mediocre ones.*
 
 > [!boundary]- 概念边界
-> - 不等于 [[Novelty Bias in Peer Review]] — 后者侧重评审专家在打分与立项决策中针对新颖构想表现出的认知偏误；新颖性悖论涵盖了探索风险、引文方差回报、同行评价偏倚以及学者职业策略权衡在内的全链条系统性矛盾。
+> - 不等于 [[Novelty Bias in Peer Review]] — 后者侧重评审专家在打分与立项决策中针对新颖构想表现出的[[Cognitive Bias|认知偏误]]；新颖性悖论涵盖了探索风险、引文方差回报、同行评价偏倚以及学者职业策略权衡在内的全链条系统性矛盾。
 > - 不等于 [[Combinatorial Novelty]] — 后者是测度前人知识要素非典型重组程度的量化方法与概念指标；本概念指涉该类探索在现行学术制度环境中遭遇的收益风险失衡。
 > - 不适用于独立资助或无需同行外部立项许可的闭门式自由探索场景。
 

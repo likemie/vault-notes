@@ -10,7 +10,7 @@ aliases:
 summary: "利用人工智能算法对学习者认知状态、知识掌握与解题步骤（以及科学探究过程）进行细致建模并提供自适应个性化教学指导的计算机系统，涵盖良构问题解题分步支架与探究式智能导师系统（Inq-ITS），由领域模型、学生模型、教学模型与交互界面四大经典构件组成。"
 type: concept
 domain: "educational-technology"
-related_count: 58
+related_count: 59
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -36,6 +36,7 @@ related_concepts:
   - "[[Generative AI Agent in Education]]"
   - "[[Dialogue in Education]]"
   - "[[Wicked Problem]]"
+  - "[[Cognitive Bias]]"
   - "[[Feedback]]"
   - "[[Gamification]]"
   - "[[Attitude Towards Content Domains]]"
@@ -87,7 +88,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-08-25
-updated: 2026-11-11
+updated: 2026-12-08
 ---
 
 > [!def] Intelligent Tutoring Systems
@@ -130,7 +131,7 @@ updated: 2026-11-11
 
 > [!feature] 智能导师系统四大经典构件与前沿架构
 > - **领域模型（Domain / Expert Model）** 储存学科的事实、概念、定理推导规则与多路径解题逻辑，代表领域专家的知识结构体系与正确解题空间。[[Argument_Liu_2026_CHBR\|(Liu et al., 2026, pp. 2–3)]]
-> - **学生模型（Student / Learner Model）** 动态表征与追踪学习者当前的知识掌握概率、技能熟练度与常见错误认知偏差，经典方法包括贝叶斯知识追踪（Bayesian Knowledge Tracing, BKT）与深度知识追踪（Deep Knowledge Tracing, DKT）。
+> - **学生模型（Student / Learner Model）** 动态表征与追踪学习者当前的知识掌握概率、技能熟练度与常见错误[[Cognitive Bias|认知偏差]]，经典方法包括贝叶斯知识追踪（Bayesian Knowledge Tracing, BKT）与深度知识追踪（Deep Knowledge Tracing, DKT）。
 > - **教学模型（Pedagogical / Tutor Model）** 依据学生模型与领域模型的差异，动态决定教学干预的时机、反馈类型以及提示层级（从微线索、定向提示到概念解释与答案呈现），并实施[[Scaffolding\|脚手架]]的渐进撤除。[[Argument_Liu_2026_CHBR\|(Liu et al., 2026, p. 7)]]
 > - **用户界面（User Interface）** 提供学生输入推导步骤、书写代码或进行多模态交互的操作空间，并即时呈现图式表征与自适应[[Feedback\|教学反馈]]。
 > - **探究式智能导师架构（Inquiry ITS & Teacher Dashboard）** 将传统步骤诊断拓展至开放科学探究，利用教育数据挖掘解析实验操作日志，内置虚拟智能代理（如 Rex）提供实时微观支架，并借助教师实时看板（如 [[Inq-Blotter]]）将学生探究卡点转化为教师现场介入建议，实现[[Man-Computer Symbiosis|人机协同]]双轨支架协同联动（Gobert et al., 2013, 2023; Dickler et al., 2021; [[Argument_DeJong_2023_ERR\|De Jong et al., 2023, pp. 9–10]]）。
@@ -281,7 +282,7 @@ updated: 2026-11-11
 > > | --- | --- | --- | --- | --- | --- | --- |
 > > | VanLehn (2011) | Intelligent tutoring systems | 44 | NA | 44 | 0.76 |  |
 > > | Gerard et al. (2015) | Automated, adaptive guidance | 24 | NA | 29 | 0.34 |  |
-> > | Kulik & Fletcher (2016) | Intelligent tutoring systems | 50 | NA | 50 | 0.66 |  |
+> > | Kulik and Fletcher (2016) | Intelligent tutoring systems | 50 | NA | 50 | 0.66 |  |
 > > | Ma et al. (2014) | Intelligent tutoring systems | 107 | 14,321 | 107 | 0.41 |  |
 > > | Wang et al. (2019) | Intelligent tutoring systems | 58 | 10,764 | 58 | 0.49 |  |
 

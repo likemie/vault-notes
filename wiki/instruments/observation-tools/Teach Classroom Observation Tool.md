@@ -8,7 +8,7 @@ aliases:
 summary: "世界银行开发的标准化外部课堂观察工具，面向中低收入国家基础教育情境，整合时间抽样快照（测量教学时间与学生在轨状态）与多维行为评价量规（涵盖课堂文化、教学指导与社会情感技能3大领域、9大要素和28项具体行为），通过双段15分钟观察与5点等级评定系统捕捉课堂教学质量。"
 type: instrument
 instrument_type: observation-tool
-instrument_related_count: 35
+instrument_related_count: 39
 instrument_related_level: 3
 instrument_related_stars: "💎"
 instrument_related_color: "#cffafe"
@@ -35,17 +35,21 @@ tags:
 related_concepts:
   - "[[Learning Crisis]]"
   - "[[Academic Achievement]]"
+  - "[[Teacher Quality]]"
+  - "[[Teacher Subject Matter Knowledge]]"
   - "[[Operationalization]]"
   - "[[Time on Task]]"
   - "[[Critical Thinking]]"
   - "[[Grit]]"
   - "[[Student Engagement]]"
+  - "[[Student Attitude]]"
   - "[[Homework]]"
   - "[[Open-Mindedness]]"
   - "[[Rote Learning]]"
   - "[[Problem Solving]]"
   - "[[Classroom Management]]"
   - "[[Reliability]]"
+  - "[[Cognitive Bias]]"
   - "[[Halo Effect]]"
   - "[[Class Size]]"
   - "[[Predictive Validity]]"
@@ -77,7 +81,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-15
-updated: 2026-11-15
+updated: 2026-12-08
 ---
 
 ---
@@ -93,7 +97,7 @@ updated: 2026-11-15
 > [!citation-card] [[World Bank|世界银行]]对微观课堂实践转向的核心定性
 > 课堂是教育系统中最核心的黑箱。数以亿计的儿童虽然身在学校，却没有学到基本读写算技能。实证证据一致表明，教师教学水平差异是决定学生[[Academic Achievement|学业表现]]最关键的校内因素；然而，教师的学历、教龄与入职考试等传统外在特征对实际教学成效的解释力微乎其微。唯有直接穿透教室表象，对微观师生互动展开系统、可靠的标准化观察，才能准确诊断教学短板并推动有针对性的实践改进。[[Argument_WorldBank_2019_Teach|(World Bank Group, 2019, pp. 2–3)]]
 >
-> *"Classrooms are the black box of education systems... Evidence shows that what teachers do in the classroom matters more for student learning than any other school-level factor. Yet, traditional proxies for teacher quality—such as credentials, years of experience, or content knowledge test scores—have limited predictive power for student achievement gains... Measuring teaching practices directly and reliably is essential to diagnose instructional gaps and guide targeted professional development."*
+> *"Classrooms are the black box of education systems... Evidence shows that what teachers do in the classroom matters more for student learning than any other school-level factor. Yet, traditional proxies for [[Teacher Quality|teacher quality]]—such as credentials, years of experience, or [[Teacher Subject Matter Knowledge|content knowledge]] test scores—have limited predictive power for student achievement gains... Measuring teaching practices directly and reliably is essential to diagnose instructional gaps and guide targeted professional development."*
 
 ---
 
@@ -140,7 +144,7 @@ Teach 工具将复杂的课堂生态[[Operationalization|操作化]]为四大核
 > | 编号 | 观察维度 | 观察重点 | 记录方式 | 判定或编码 | 来源 |
 > |---|---|---|---|---|---|
 > | 1.1 | 支持性学习环境 | 教师是否尊重对待所有学生（使用礼貌用语、平等待人） | 连续观察（15 分钟全段记录） | 行为等级（低: 不尊重/歧视; 中: 偶发冷漠; 高: 一贯尊重） | [[Argument_WorldBank_2019_Teach\|World Bank Group, 2019, p. 28]] |
-> | 1.2 | 支持性学习环境 | 教师是否对学生使用积极肯定的语言（鼓励性、温暖态度） | 连续观察（15 分钟全段记录） | 行为等级（低: 无积极语言/冷漠; 中: 偶有肯定; 高: 贯穿始终） | 同上 |
+> | 1.2 | 支持性学习环境 | 教师是否对学生使用积极肯定的语言（鼓励性、温暖[[Student Attitude\|态度]]） | 连续观察（15 分钟全段记录） | 行为等级（低: 无积极语言/冷漠; 中: 偶有肯定; 高: 贯穿始终） | 同上 |
 > | 1.3 | 支持性学习环境 | 教师是否对学生的生理、心理或学习需求作出积极响应 | 连续观察（15 分钟全段记录） | 行为等级（N/A: 无需求发生; 低: 忽视/否定; 中: 迟缓/部分回应; 高: 敏锐积极回应） | 同上 |
 > | 1.4 | 支持性学习环境 | 教师是否消除性别偏见并在课堂中挑战性别刻板印象 | 连续观察（15 分钟全段记录） | 行为等级（N/A: 无性别互动契机; 低: 显性偏见; 中: 中立无挑战; 高: 积极挑战刻板印象） | 同上 |
 > | 2.1 | 积极行为期望 | 教师是否为课堂活动设立清晰明确的行为期望与规则 | 连续观察（15 分钟全段记录） | 行为等级（低: 无期望指示; 中: 模糊简单提示; 高: 明确清晰指令） | 同上（p. 29） |
@@ -206,7 +210,7 @@ Teach 建立了标准化的实地观察规程与严格的观察员考核门槛�
 
 针对[[Classroom Observation|课堂观察]]中普遍存在的心理偏误，手册系统梳理了六大典型偏倚及标准纠偏策略。
 
-> [!index-table] 课堂观察六大认知偏误与纠偏策略
+> [!index-table] 课堂观察六大[[Cognitive Bias|认知偏误]]与纠偏策略
 > | 典型认知偏误 | 潜意识偏误表现 | 标准化纠偏对策 |
 > |---|---|---|
 > | **个人经验滤镜** | 观察员常以个人过去求学经历或自己任教偏好来评判教师。 | 彻底摒弃个人教学哲学，严格以手册描述作为唯一判定基准。 |

@@ -10,9 +10,9 @@ summary: "通过操作化变量、标准化测量、受控实验或抽样调查�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 87
-method_related_level: 8
-method_related_stars: "💎💎⭐⭐"
+method_related_count: 92
+method_related_level: 9
+method_related_stars: "💎💎💎"
 method_related_color: "#dcfce7"
 cssclasses:
   - method-manual

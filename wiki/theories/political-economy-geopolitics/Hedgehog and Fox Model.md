@@ -10,7 +10,7 @@ aliases:
 summary: "源自以赛亚·柏林并由菲利普·泰特洛克实证操作化的认知与决策分析框架；区分了将世界归结为单一宏大理论的决定论“刺猬型”思维与容纳多元视角、随时依据现实证据动态调整概率判断的“狐狸型”务实思维，揭示了不同认识论取向对复杂地缘政治与科技战略预测准确度的深层影响。"
 type: theory
 theory_field: "political-economy-geopolitics"
-theory_related_count: 25
+theory_related_count: 27
 theory_related_level: 2
 theory_related_stars: "⭐⭐"
 theory_related_color: "#e0e7ff"
@@ -34,6 +34,7 @@ related_concepts:
   - "[[Geopolitics]]"
   - "[[Praxis]]"
   - "[[Research Question]]"
+  - "[[Cognitive Bias]]"
   - "[[Source of Knowledge]]"
 related_theories:
   - "[[Pluralism]]"
@@ -46,6 +47,7 @@ related_persons:
   - "[[Isaiah Berlin]]"
   - "[[Plato]]"
   - "[[Georg Wilhelm Friedrich Hegel]]"
+  - "[[Johann Wolfgang von Goethe]]"
   - "[[Philip Tetlock]]"
   - "[[Alexander Karp]]"
   - "[[Nicholas Zamiska]]"
@@ -55,7 +57,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-08
-updated: 2026-11-14
+updated: 2026-12-08
 ---
 
 ---
@@ -74,7 +76,7 @@ updated: 2026-11-14
 > [!theory-origin] 提出者如何形成理论
 > - **提出者与原始文本** 英国思想史家[[Isaiah Berlin|以赛亚·柏林]]（[[Isaiah Berlin]]）于 1953 年发表《刺猬与狐狸》（*The Hedgehog and the Fox*），借用古希腊抒情诗人阿尔基罗库斯（Archilochus，约公元前7世纪）的诗歌残句“狐狸知道很多事情，但刺猬知道一件大事”作为核心隐喻，区分人类思想史上的两大思维类型（[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch14|Karp & Zamiska, 2025, pp. 159–160]]）。
 > - **原初问题** 柏林试图通过分析列夫·托尔斯泰的历史哲学，阐明人类思想家究竟倾向于将经验统一于单一终极体系，还是追求多元、散落而不可[[Commensuration|通约]]的具体真实。
-> - **理论资源与材料** 汲取希腊古典文学、近现代欧洲文学与政治思想史材料，对[[Plato|柏拉图]]、但丁、[[Georg Wilhelm Friedrich Hegel|黑格尔]]、陀思妥耶夫斯基（刺猬型）与莎士比亚、蒙田、歌德、普希金（狐狸型）进行类型学对比。
+> - **理论资源与材料** 汲取希腊古典文学、近现代欧洲文学与政治思想史材料，对[[Plato|柏拉图]]、但丁、[[Georg Wilhelm Friedrich Hegel|黑格尔]]、陀思妥耶夫斯基（刺猬型）与莎士比亚、蒙田、[[Johann Wolfgang von Goethe|歌德]]、普希金（狐狸型）进行类型学对比。
 > - **形成路径** 从文学和哲学史批判中抽象出一元论统摄与多元论分散的[[Epistemology|认识论]]张力。
 
 > [!dev-timeline] 理论版本与贡献
@@ -109,7 +111,7 @@ updated: 2026-11-14
 ---
 
 > [!theory-use] 框架入口
-> - **[[Research Question|研究问题]]** 适用于分析科研人员、战略分析师、政策制定者或工程团队在不确定情境下的认知偏差、预测能力差异与组织决策机制。
+> - **[[Research Question|研究问题]]** 适用于分析科研人员、战略分析师、政策制定者或工程团队在不确定情境下的[[Cognitive Bias|认知偏差]]、预测能力差异与组织决策机制。
 > - **分析对象与单位** 个体决策者、专家评估小组、跨学科研发团队、技术战略智库。
 > - **需要的材料** 认知风格[[Questionnaire|问卷]]、历史预测数据及其真实发生结果、会议决策记录、系统架构变更日志与项目止损案例。
 > - **解释目标** 识别组织中的教条主义风险，评估决策团队的认知多样性与敏捷应对能力。

@@ -12,7 +12,7 @@ aliases:
 summary: "学术期刊为克服成果署名位次的信息不对称与模糊性而推行的结构化自陈制度；通过要求合署学者明确勾选各自承担的具体任务角色（构思、实验、数据、撰写等），揭示多学者团队内部的实际劳动分工；实证表明首末位署名者主导核心贡献，但通讯联络人与合署学者之间存在显著的自陈认知分歧。"
 type: concept
 domain: "science-policy"
-related_count: 11
+related_count: 12
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -21,6 +21,7 @@ tags:
   - theme/scientometrics
   - theme/scientific-credit
 related_concepts:
+  - "[[Cognitive Bias]]"
   - "[[Document]]"
   - "[[Alphabetical Authorship]]"
   - "[[Operationalization]]"
@@ -41,7 +42,7 @@ related_arguments:
 confidence: high
 status: draft
 created: "2026-10-30"
-updated: 2026-11-11
+updated: 2026-12-08
 ---
 
 ---
@@ -52,7 +53,7 @@ updated: 2026-11-11
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 指向科研成果从粗糙的名单排位走向任务细分的透明化声明建制。
 > - **用途** 帮助[[Bibliometric Analysis|科学计量学]]家与人事委员会量化透视团队内部的微观分工图谱，校准首位署名与通讯学者的实质贡献比重。
-> - **边界** 依赖当事学者的回顾性主观自陈，不等于客观独立的实验室监控记录，存在显著的自我服务认知偏差。
+> - **边界** 依赖当事学者的回顾性主观自陈，不等于客观独立的实验室监控记录，存在显著的自我服务[[Cognitive Bias|认知偏差]]。
 
 > [!citation-card|notitle] 细粒度贡献声明对团队分工图谱的实证确证
 > 借助各学科期刊引入的专门贡献声明栏目，我们得以定量检验署名顺序是否真实反映了合署学者的实质贡献。《自然》于 1999 年率先推行显式贡献列表，要求合署学者在分析数据、收集数据、构思实验、执行实验、撰写文稿与修订文稿等大类中进行自陈。对综合性期刊《公共科学图书馆·综合》（PLOS ONE）在 2006 至 2014 年间刊发的约 8 万篇研究[[Document|文献]]的计量分析证实：首位署名学者几乎参与了研究的每一个环节，贡献任务项最多；末位署名学者则主要发挥监督指导与方案构思功能，贡献量位列第二；而第三位至第十位署名者的贡献特征在统计上完全无法区分。然而，自陈机制亦面临严峻挑战：对《克罗地亚医学杂志》投稿手稿的审查显示，超过三分之二（69.4%）的通讯学者与合署搭档在贡献认定上存在显式分歧。[[Argument_Wang_Barabasi_2021_Cambridge_Unit06|(Wang & Barabási, 2021, pp. 137–139)]]

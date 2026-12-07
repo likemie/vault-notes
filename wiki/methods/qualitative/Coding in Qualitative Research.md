@@ -8,9 +8,9 @@ summary: "质性数据分析中将文本、图像及多模态数据拆解分段�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 77
-method_related_level: 7
-method_related_stars: "💎💎⭐"
+method_related_count: 81
+method_related_level: 8
+method_related_stars: "💎💎⭐⭐"
 method_related_color: "#dbeafe"
 cssclasses:
   - method-manual
@@ -35,6 +35,7 @@ related_concepts:
   - "[[Variable]]"
   - "[[Central Phenomenon]]"
   - "[[School Bullying]]"
+  - "[[Student Attitude]]"
   - "[[Working Memory]]"
   - "[[Discourse]]"
   - "[[Chain of Evidence]]"
@@ -46,6 +47,7 @@ related_concepts:
   - "[[Informed Consent]]"
   - "[[Generative Artificial Intelligence]]"
   - "[[Operationalization]]"
+  - "[[Cognitive Bias]]"
   - "[[Positivism]]"
 related_theories:
   - "[[Phenomenology]]"
@@ -89,8 +91,10 @@ related_instruments:
   - "[[Teach Classroom Observation Tool]]"
 related_persons:
   - "[[Miranda Fricker]]"
+  - "[[Georg Friedrich Meier]]"
 related_facts:
   - "[[Dimensions]]"
+  - "[[Special Post Teacher Plan]]"
   - "[[World Bank]]"
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch30]]"
@@ -105,7 +109,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-01
-updated: 2026-11-11
+updated: 2026-12-08
 ---
 
 ---
@@ -183,7 +187,7 @@ updated: 2026-11-11
 > > 识别并确立整合所有已建范畴的单一核心范畴（core category），将其余范畴系统关联至核心范畴并接受经验数据验证。选择性编码遵循五步循环迭代：深度把握主要[[Story Line\|故事线]]（story line）➔ 提炼核心范畴 ➔ 建立维度关联 ➔ 依据经验数据逐一验证 ➔ 填补范畴空缺以实现概念密度（conceptual density）与[[Saturation\|理论饱和]]。
 
 > [!quad-grid] Creswell 四类质性编码类型
-> - **预期编码（Expected）** 基于文献和常识，读者预期会出现的常规编码（如[[School Bullying|校园欺凌]]研究中的“对自我的态度”）。[[Argument_Creswell_2022_SAGE\|(Creswell & Creswell, 2022, Ch. 9)]]
+> - **预期编码（Expected）** 基于文献和常识，读者预期会出现的常规编码（如[[School Bullying|校园欺凌]]研究中的“对自我的[[Student Attitude|态度]]”）。[[Argument_Creswell_2022_SAGE\|(Creswell & Creswell, 2022, Ch. 9)]]
 > - **意外编码（Surprising）** 研究前无法预见、在数据收集中意外发现的编码（如领导力研究中发现“地理变暖对办公室位置的影响”）。
 > - **概念性兴趣编码（Unusual/Conceptual Interest）** 具有特殊概念意义的不寻常编码（如校园枪击案研究中的“再触发”）。
 > - **预设编码（Predetermined）** 基于理论框架预先设定，辅以[[Qualitative Codebook\|质性编码手册]]严格管理的演绎性编码。
@@ -207,7 +211,7 @@ updated: 2026-11-11
 > | **主体心智与人际结构** | **4. 受访者视角代码** | 记录当事人如何自主界定当前处境、理解自身角色以及对关键议题的主观立场。 | 青年教师对评职称政策的无力感、资深教师对“应试与素养平衡”的妥协心态 |
 > | | **5. 思维方式代码** | 捕捉行动者对他人、特定群体或物质客体的评价性看法、定型观念与认知偏好。 | 教师将某些学生归类为“无可救药者”、家长对名校师资的盲目崇拜心理 |
 > | | **6. 社会结构代码** | 刻画正式组织架构之外的人际网络、派系分歧、权力依附及圈子动态。 | 学科带头人与青年教师的师徒纽带、学校行政中层与一线骨干之间的博弈网络 |
-> | **演化历程与策略反思** | **7. 过程代码** | 记录随时间推移而展开的阶段演进、历史沿革、生命历程或心路轨迹。 | 特岗教师入职三年的职业认同转变历程、学校推行校本课改的演进周期 |
+> | **演化历程与策略反思** | **7. 过程代码** | 记录随时间推移而展开的阶段演进、历史沿革、生命历程或心路轨迹。 | [[Special Post Teacher Plan\|特岗教师]]入职三年的职业认同转变历程、学校推行校本课改的演进周期 |
 > | | **8. 策略代码** | 记录行动者为化解冲突、应对压力或实现特定目的而采取的显隐性手段。 | 教师表面顺应行政考核但私下自主教学的游击策略、学生应对严苛校规的默契行为 |
 > | | **9. 方法代码** | 记录研究过程本身的方法论决策、研究者反身性反思及田野偶发局限。 | 录音设备让受访者产生戒备心理、研究者作为局外人被排斥在核心教研会议之外 |
 
@@ -229,7 +233,7 @@ updated: 2026-11-11
 > - **认知容量与浅层层级控制原则** 人类短期工作记忆一般仅能同时维持 4±1 或 7±2 个编码节点，单次阅读最多同时承载约 90 个编码（Miles & Huberman, 1994）。吉布斯（Graham Gibbs）建议编码树状层级应当保持“浅层”（shallow）而非过度嵌套的深层结构，以维持分析结构的清晰可控；同时依托持续比较检验机制，持续往复比对新旧文本片段以排除反例。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch30\|(Gibbs, 2007; Cohen et al., 2011, p. 562)]]
 
 > [!proc] 质性数据生成意义的十二种策略（Miles & Huberman 阶梯模型）
-> 迈尔斯与休伯曼（Matthew Miles & A. Michael Huberman）提出了从转录数据中系统生成意义并推进编码整合的十二种策略，沿抽象与推论阶梯分为三大分析阶段：[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch29\|(Miles & Huberman, 1994; Cohen et al., 2011, 29.4)]]
+> [[Georg Friedrich Meier|迈尔]]斯与休伯曼（Matthew Miles & A. Michael Huberman）提出了从转录数据中系统生成意义并推进编码整合的十二种策略，沿抽象与推论阶梯分为三大分析阶段：[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch29\|(Miles & Huberman, 1994; Cohen et al., 2011, 29.4)]]
 >
 > > [!step] 阶段一：模式识别与初级集聚策略（探索阶段）
 > > 1. **计数（counting）** 统计想法、主题、数据片段与词的出现频次。
@@ -297,7 +301,7 @@ updated: 2026-11-11
 > [!method-limits] 方法局限与[[Reliability\|信度]]风险
 > - **去情境化风险（Decontextualization）** 编码将连续文本切碎并存入离散节点，极易人为割裂时序因果链条、抹平动态情境脉络；同一行为在不同时空情境中意义相异，机械赋予相同代码会导致虚假同质化。研究者需以撰写情境化叙事记录（narrative [[Accounts]]）并结合[[Rich and Thick Description\|深描]]作为对冲互补。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch30\|(Cohen et al., 2011, p. 562)]]
 > - **耗时负担与编码者信度漂移** 手工编码极度耗费认知精力，编码者疲劳或不同编码者间容易产生解释偏向漂移，须依托细致的[[Qualitative Codebook\|编码手册]]与信度一致性检验（Miles & Huberman 建议 ≥80%）。[[Argument_Creswell_2022_SAGE\|(Creswell & Creswell, 2022, p. 206)]]
-> - **观察编码中的六大认知偏误干扰** 在高推论性田野[[Qualitative Observation|质性观察]]与行为编码中，人类编码者极易受个人经验滤镜、附加背景与意图推断、横向比照效应、光环扩散与要素混淆、首因效应过载及趋中避极六大主观认知偏误影响，须依赖行为锚定标准手册与严密培训加以校准防御。
+> - **观察编码中的六大[[Cognitive Bias|认知偏误]]干扰** 在高推论性田野[[Qualitative Observation|质性观察]]与行为编码中，人类编码者极易受个人经验滤镜、附加背景与意图推断、横向比照效应、光环扩散与要素混淆、首因效应过载及趋中避极六大主观认知偏误影响，须依赖行为锚定标准手册与严密培训加以校准防御。
 > - **预设范畴僵化与扼杀[[Emergence\|涌现]]** 过于僵化的演绎预设编码可能限制对意外编码与概念性兴趣编码的发现，丧失扎根经验的鲜活性。
 > - **伪[[Positivism\|实证主义]]量化陷阱** 过度追求代码计数与频次排名，容易滑向肤浅的“伪量化”，忽视质性分析在深层意义阐释与情境还原上的本质价值。
 

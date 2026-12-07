@@ -10,7 +10,7 @@ aliases:
 summary: "认知心理学与学习科学概念，指个体因信息获取的容易性、文本表层语义流畅性或即时提取的顺畅感，产生的一种误将‘容易理解与阅读顺畅’等同于‘已真正掌握与内化知识’的元认知监控偏差。"
 type: concept
 domain: "educational-psychology"
-related_count: 16
+related_count: 18
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -28,6 +28,8 @@ related_concepts:
   - "[[Reflexivity]]"
   - "[[Deliberate Practice]]"
   - "[[Brainstorming]]"
+  - "[[Cognitive Bias]]"
+  - "[[Instructional Design]]"
   - "[[Alienation]]"
   - "[[Generative Artificial Intelligence]]"
   - "[[Critical Thinking]]"
@@ -44,7 +46,7 @@ related_persons:
 confidence: high
 status: active
 created: 2026-09-02
-updated: 2026-11-15
+updated: 2026-12-08
 ---
 
 （能力错觉 / 虚假能力错觉）
@@ -121,7 +123,7 @@ updated: 2026-11-15
 ---
 
 > [!concept-proposition] 命题二｜生成式 AI 的即时语义流畅性加剧了学习者的能力错觉并诱发构想惰性
-> **智能算法对认知监控的系统性扭曲** 揭示大语言模型如何放大传统的元认知偏差。
+> **智能算法对认知监控的系统性扭曲** 揭示大语言模型如何放大传统的元[[Cognitive Bias|认知偏差]]。
 
 > [!claim] [[Argument_Li_2026_CEAI\|Li et al. (2026)]]
 > **AI 诱发的能力错觉与思维早熟汇合** ChatGPT 输出的权威语调与顺滑结构，使得学生极易产生自己能够轻松解决复杂问题的错觉。在高等教育实证中，超过 45% 的学生在得到首个 AI 建议后立即停止独立探索，表现出严重的构想惰性与论证盲从，并在统计上与批判性反思呈显著负相关（[[Causal Modeling\|SEM]] $\beta = -0.34, p < .001$）。[[Argument_Li_2026_CEAI\|(Awal, 2024; Li et al., 2026, pp. 8, 10)]]
@@ -129,7 +131,7 @@ updated: 2026-11-15
 ---
 
 > [!concept-proposition] 命题三｜生产性[[Epistemic Friction|认识论摩擦]]与过程性提取检验是破除能力错觉的核心教学策略
-> **教学干预与元认知校准** 探讨如何通过针对性的教学设计纠正学生的虚假掌握感。
+> **教学干预与元认知校准** 探讨如何通过针对性的[[Instructional Design|教学设计]]纠正学生的虚假掌握感。
 
 > [!claim] Bjork et al. (2013); [[Argument_Li_2026_CEAI\|Li et al. (2026)]]
 > **元认知校准与提取干预** 单纯告知学生“AI 会犯错”无法有效破除能力错觉；必须通过强制性的无辅助提取练习、红队去幻觉查错任务、过程性提示词溯源与口头现场辩护，让学生直接体验到脱离 AI 时的认知阻力，从而校准元认知监控并恢复认知主体性。[[Argument_Li_2026_CEAI\|(Bjork et al., 2013; Li et al., 2026, pp. 11–13)]]

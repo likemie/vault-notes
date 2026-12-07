@@ -7,7 +7,7 @@ aliases:
 summary: "教育管理与教学中以系统层面和课堂层面的多元数据为依据作出决策的取向，经历目标设定、数据收集、质检分析、改进落实与循环评估的探究过程；虽能精准诊断校本学情病因，但自身不包含现成教学解决方案，亟需与外部研究知情教学实践（RITP）在学校探究循环中深度整合。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 42
+related_count: 43
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -34,6 +34,7 @@ related_concepts:
   - "[[Research Translation]]"
   - "[[Socioeconomic Status]]"
   - "[[Problem Finding]]"
+  - "[[Cognitive Bias]]"
   - "[[Formative Assessment]]"
   - "[[Technical Rationality]]"
   - "[[Teacher Collaboration]]"
@@ -67,7 +68,7 @@ related_facts:
 confidence: high
 status: draft
 created: 2026-08-26
-updated: 2026-11-15
+updated: 2026-12-08
 ---
 
 ---
@@ -129,7 +130,7 @@ updated: 2026-11-15
 ---
 
 > [!concept-proposition] 命题一｜课堂数据的层级化感知导致终结性评估在决策中过度主导并边缘化质性证据
-> **课堂证据认知偏差与决策窄化** 探讨实践者对不同形态课堂数据的感知偏倚，揭示终结性测验的绝对支配地位对丰富质性过程证据的挤压机制。
+> **课堂证据[[Cognitive Bias|认知偏差]]与决策窄化** 探讨实践者对不同形态课堂数据的感知偏倚，揭示终结性测验的绝对支配地位对丰富质性过程证据的挤压机制。
 
 > [!claim] LaPointe-McEwan et al. (2017) / [[Argument_Nelson_2017_EducRes\|Nelson and Campbell (2017)]]
 > **终结性评估支配与[[Triangulation\|三角验证]]必要性** 在日常教育实践中，课堂数据是存在显著的层级感知——正式的终结性评估结果在学校与教学决策中占据绝对支配地位，有别于被等量齐观地对待。这种认知偏误导致丰富的[[Formative Assessment\|形成性评价]]、师生日常互动及质性[[Classroom Observation|课堂观察]]等细粒度证据被严重边缘化。教育者必须通过发展[[Data Literacy\|数据素养]]，建立对定性与定量数据进行三角验证（triangulate）的分析视角，才能避免片面依赖标准化考试分数造成的决策失真，做出兼顾学业指标与学生情境的平衡决策。[[Argument_Nelson_2017_EducRes\|(Nelson & Campbell, 2017, p. 129)]]

@@ -9,9 +9,9 @@ summary: "由Rensis Likert于1932年开发的评定量表技术，提供从强�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 15
-method_related_level: 1
-method_related_stars: "⭐"
+method_related_count: 25
+method_related_level: 2
+method_related_stars: "⭐⭐"
 method_related_color: "#dcfce7"
 cssclasses:
   - method-manual
@@ -22,18 +22,28 @@ tags:
   - source/textbook
 related_concepts:
   - "[[Construct]]"
+  - "[[Student Attitude]]"
   - "[[Self-Efficacy]]"
+  - "[[Unit of Analysis]]"
   - "[[Epistemology]]"
   - "[[Reliability]]"
+  - "[[Variable]]"
+  - "[[Research Ethics]]"
+  - "[[Cognitive Bias]]"
+  - "[[Selection Bias]]"
+  - "[[Scale of Measurement]]"
+  - "[[Knowledge Management]]"
 related_methods:
   - "[[Rating Scale]]"
   - "[[Survey Research]]"
+  - "[[Questionnaire]]"
   - "[[Internal Consistency]]"
   - "[[Scale Development]]"
-  - "[[Questionnaire]]"
-  - "[[Causal Modeling]]"
   - "[[Pilot Testing]]"
   - "[[Semantic Differential]]"
+  - "[[Causal Modeling]]"
+  - "[[Multiple Regression]]"
+  - "[[Parametric and Non-parametric Tests]]"
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch20]]"
   - "[[Argument_Brown_Greany_2018_LPS]]"
@@ -41,18 +51,18 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-07-20
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
 
 > [!def] Likert Scale
-> 李克特量表（Likert Scale）由 Rensis Likert 于 1932 年开发，是一种为给定问题或陈述提供程度渐变回应选项的[[Rating Scale|评定量表]]。典型形式为五点评分：从“强烈不同意”到“强烈同意”，或从“完全没有”到“非常大程度”。其核心假设是**单维性**——量表每次只应测量一个潜在构念（Likert, 1932; Oppenheim, 1992, pp. 187–188；[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch20|Cohen et al., 2011, Ch. 20, pp. 127–143]]）。
+> 李克特量表（Likert Scale）由 Rensis Likert 于 1932 年开发，是一种为给定问题或陈述提供程度渐变回应选项的[[Rating Scale|评定量表]]。典型形式为五点评分：从“强烈不同意”到“强烈同意”，或从“完全没有”到“非常大程度”。其核心假设是**单维性**——量表每次只应测量一个潜在[[Construct|构念]]（Likert, 1932; Oppenheim, 1992, pp. 187–188；[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch20|Cohen et al., 2011, Ch. 20, pp. 127–143]]）。
 
 > [!method-scope] 方法范围
-> - **研究对象** 个体对单一潜在[[Construct|构念]]的态度、信念、感知、满意度、重要性评价与[[Self-Efficacy|自我效能]]倾向。
+> - **研究对象** 个体对单一潜在[[Construct|构念]]的[[Student Attitude|态度]]、信念、感知、满意度、重要性评价与[[Self-Efficacy|自我效能]]倾向。
 > - **问题类型** 适合测量[[Survey Research|调查研究]]中的程度分布、跨组差异比较、题项相关性分析与多题项复合指标建构；将“是否/有没有/能不能”类二分类问题转化为“在多大程度上/多远/多少/多经常”即可改为评定量表（[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch20|Cohen et al., 2011, Ch. 20, p. 129]]）。
-> - **分析单位** 问卷题项（Item）以及聚合后的受访个体得分向量。
+> - **[[Unit of Analysis|分析单位]]** [[Questionnaire|问卷]]题项（Item）以及聚合后的受访个体得分向量。
 > - **输出形式** 离散互斥的有序等级分值（顺序数据）、频数与百分比分布、中位数与众数、非参数秩检验结果或经等距前提辩护后的复合均分（[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch20|Cohen et al., 2011, Ch. 20, pp. 127–143]]）。
 
 > [!citation-card] 单维性——Likert 量表的基石
@@ -71,7 +81,7 @@ updated: 2026-12-07
 > [!method-stack] 方法层级
 > - **研究设计** [[Survey Research|调查研究]]、态度测量与[[Scale Development|量表开发]]设计。
 > - **数据收集** 结构化[[Questionnaire|问卷]]自陈作答（同意度、频率、重要性、程度、真实性、强度六类典型回应格式）。
-> - **分析方法** 众数、中位数、交叉表与非参数统计检验（严格立场），或面向经等距假定聚合后的均分、相关、因子分析与[[Causal Modeling|结构方程模型]]（实用立场，11 点 0–10 量表更常见）。
+> - **分析方法** 众数、中位数、交叉表与非参数统计检验（严格立场），或面向经等距假定聚合后的均分、相关、因子分析与结构方程模型（实用立场，11 点 0–10 量表更常见）。
 > - **辅助技术**
 >   - [[Pilot Testing|预测试]]（排查词语歧义、增补“其他”评论栏）
 >   - 单维性因子检验与反向计分转换
@@ -103,10 +113,10 @@ updated: 2026-12-07
 > 4. **多题项施测与[[Pilot Testing|预测试]]** 每个构念采用多个正性表述为主的题项以提高[[Reliability|信度]]（负性措辞题项信度偏低且未回答率较高，Weems et al., 2003），经预测试并加入“其他（请说明）”栏后进入正式施测。
 > 5. **分布审查与统计检验** 结合题项分析和因子分析检验单维性（Oppenheim, 1992, pp. 187–195），依据数据尺度优先检查各等级频数分布、众数与非参数检验，防止粗暴合类掩盖两极分化（pp. 140–143）。
 
-> [!method-stack] 数据与变量
+> [!method-stack] 数据与[[Variable|变量]]
 > - **数据结构** 受访者在若干单维题项上的离散有序作答矩阵（$N \times k$）。
 > - **样本与单位** [[Survey Research|调查研究]]样本个体及多题项合成量表（样本需足以支撑非参数比较或单维性因子分析，pp. 129, 133）。
-> - **变量或测量** 单题项为顺序变量（Ordinal）；多题项若拟作为准等距复合指数开展参数分析或结构方程建模，须审慎检验语义等距、真零点（如 11 点 0–10 量表）与内部一致性（pp. 131–133）。
+> - **变量或测量** 单题项为顺序变量（Ordinal）；多题项若拟作为准等距复合指数开展参数分析或[[Causal Modeling|结构方程建模]]，须审慎检验语义等距、真零点（如 11 点 0–10 量表）与内部一致性（pp. 131–133）。
 
 > [!logic-map]- 核心设计要素与质量约束
 > ```mermaid
@@ -121,7 +131,7 @@ updated: 2026-12-07
 
 > [!method-fit] 适用判断
 > - **适合使用** 适合大样本问卷调查中测量态度、信念、能力重要度感知与满意度的有序强弱倾向，在平衡作答效率与信息细致度上具有实用优势（[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch20|Cohen et al., 2011, Ch. 20, pp. 127–128]]）。
-> - **谨慎使用** 当研究计划对量表得分实施均值比较、多元回归或结构方程模型时，须审慎检验语义等距假设或改用 11 点（0–10）近连续量表并配合非参数稳健核验（pp. 131–133）。
+> - **谨慎使用** 当研究计划对量表得分实施均值比较、[[Multiple Regression|多元回归]]或结构方程模型时，须审慎检验语义等距假设或改用 11 点（0–10）近连续量表并配合非参数稳健核验（pp. 131–133）。
 > - **不适合使用** 需要严格等距尺度或真零点比率测量的心理物理测量；或者受访者分布呈明显双峰/两极分化时，单纯依赖算术均值与粗暴二分类聚合会严重歪曲态度全貌（pp. 140–143）。
 
 ---
@@ -131,11 +141,11 @@ updated: 2026-12-07
 >
 > - **量表设计层面的五项问题**
 >   1. **类别间不存在等距假设** 评分为 4 不表示是 2 的两倍感受强度；例如在“完全没有—非常少—有一点—相当多—非常大程度”中，“有一点”与“相当多”之间的概念距离明显大于“非常少”与“有一点”（Friedman & Amoo, 1999, p. 115；pp. 131–132）。
->   2. **不平衡量表偏差** 如“优秀 / 非常好 / 相当好 / 好 / 差”包含四个正性类别与一个负性类别，会系统扭曲结果并损害研究伦理公正性（Friedman & Amoo, 1999, p. 119；pp. 131–132）。
+>   2. **不平衡量表偏差** 如“优秀 / 非常好 / 相当好 / 好 / 差”包含四个正性类别与一个负性类别，会系统扭曲结果并损害[[Research Ethics|研究伦理]]公正性（Friedman & Amoo, 1999, p. 119；pp. 131–132）。
 >   3. **仅标注端点降低信度** 相比每个标点都配有文字标签的量表，只标注两端数值或端点的设计信度更低（Schwartz et al., 1991, p. 571；p. 132）。
 >   4. **参数模型对真零点与等距的要求** 若进行回归、因子分析或[[Causal Modeling|结构方程建模]]，严格要求具有真零点与等距特征（实践中常改用 0–10 的 11 点量表；p. 133）。
 >   5. **奇数与偶数标度的中点权衡** 偶数标度（如 6 点）迫使受访者表态却剥夺中立选项；5–11 点最为实用，7 点在信度、区分力与“不确定”比例间常表现较佳，超过 7 点易带来冗余精度（Friedman & Amoo, 1999, p. 120; Schwartz et al., 1991, p. 571；pp. 133–134）。
-> - **受访者认知偏差层面的五项问题**
+> - **受访者[[Cognitive Bias|认知偏差]]层面的五项问题**
 >   6. **数字与词语的主观多义性** 不同受访者用相同心理标准可能在 7 点量表给出 5 分或 6 分，时间词与负性词主体间分歧尤大（正性词一致性高于负性词；Friedman & Amoo, 1999, p. 115；pp. 134–135）。
 >   7. **左侧偏差（Left-side Bias）** 受访者天然偏好两极量表左侧类别，将全部正性选项置于左侧会系统推高得分，宜混合或交替排列（Friedman & Amoo, 1999, p. 120; Hartley & Betts, 2010, p. 25；pp. 134–135）。
 >   8. **回避极端倾向** 多数受访者回避两端选项，使 5 点量表被压缩为事实上的 3 点选择；可采用 7 点量表缓解，但勿超过 7 点（pp. 134–135）。
@@ -149,14 +159,14 @@ updated: 2026-12-07
 > - **数据质量与伦理层面的三项问题**
 >   15. **无真实性核查机制** 受访者可能敷衍或有意虚假作答（p. 139）。
 >   16. **缺乏补充评论渠道** 封闭类别可能遗漏更紧迫的现场议题，须依托[[Pilot Testing|预测试]]增设“其他（请说明）”栏（p. 139）。
->   17. **强制选择偏差** 省略“不知道/无意见/既不同意也不反对”会迫使尚无主见者对虚假或未知事项强行表态（Friedman & Amoo, 1999, p. 118；pp. 139–140）。
+>   17. **强制[[Selection Bias|选择偏差]]** 省略“不知道/无意见/既不同意也不反对”会迫使尚无主见者对虚假或未知事项强行表态（Friedman & Amoo, 1999, p. 118；pp. 139–140）。
 
 > [!case] 六点量表聚合解释失真案例（pp. 140–143）
 > 某校校长使用六点量表（1 = 强烈同意至 6 = 强烈不同意）调查新管理结构有效性，收集到 39 名教师作答分布：1 分 1 人、2 分 8 人、3 分 12 人、4 分 9 人、5 分 2 人、6 分 7 人。若粗暴按 1/2/3 与 4/5/6 二分聚合，呈现“21 人同意 vs 18 人不同意”的多数支持假象；然而核查分布可见：“强烈不同意”（7 人）远超“强烈同意”（1 人），且中段暧昧选项（3 分与 4 分）合占 21 人而超越明确立场群体总数（18 人），结合强烈的反对强度，整体态度更指向审慎怀疑甚至不同意。粗糙数据无法支撑精细推论，评定量表数据仍应优先检视原始等级分布与众数、非参数检验（[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch20|Cohen et al., 2011, Ch. 20, pp. 140–143]]）。
 
 > [!tension] 顺序数据能否开展参数统计分析的长期争论
 > - **严格非参数立场（[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch20|Cohen et al., 2011, pp. 131, 143]]; Friedman & Amoo, 1999）** 李克特量表生成顺序数据，类别心理间距不等；除非语义等距获得独立检验，否则仅众数、中位数与非参数秩检验在统计上严谨合法，将顺序得分直接投入参数检验属方法滥用。
-> - **实用准等距立场** 当量表具有 5–7 点以上、多题项合成为复合指数且样本规模充分时，模拟研究显示参数检验与非参数检验结论常高度接近；许多实证调查同时结合等距聚合均值与非参数组间检验（如采用 11 点 0–10 量表满足回归与结构方程建模前提，p. 133）。
+> - **实用准等距立场** 当量表具有 5–7 点以上、多题项合成为复合指数且样本规模充分时，模拟研究显示[[Parametric and Non-parametric Tests|参数检验与非参数检验]]结论常高度接近；许多实证调查同时结合等距聚合均值与非参数组间检验（如采用 11 点 0–10 量表满足回归与结构方程建模前提，p. 133）。
 
 ---
 
@@ -168,7 +178,7 @@ updated: 2026-12-07
 > | [[Questionnaire]] | 载体方法 | 李克特量表常作为核心封闭式题组嵌入调查问卷开展群体测评。 |
 > | [[Survey Research]] | 上位设计 | 调查研究通过李克特量表采集态度、信念与重要度分布数据。 |
 > | [[Semantic Differential]] | 替代方法 | 语义差异量表以双极形容词空间替代陈述同意度梯度，侧重情感与评价语义。 |
-> | [[Scale Development]] | 扩展方法 | 多维心理与教育测量量表的编制、单维性因子验证与题项纯化流程。 |
+> | [[Scale Development]] | 扩展方法 | 多维心理与教育[[Scale of Measurement\|测量量表]]的编制、单维性因子验证与题项纯化流程。 |
 > | [[Internal Consistency]] | 配套方法 | 依托单维性假设检验多题项李克特分量表内部反应一致性的信度指标。 |
 > | [[Pilot Testing]] | 前置方法 | 正式施测前通过预试检验锚定词义清晰度与极端/中庸偏差。 |
 
@@ -177,4 +187,4 @@ updated: 2026-12-07
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch20|Cohen et al. (2011, Ch. 20)]] — 详述李克特量表的六类格式、单维性基石、十七项系统使用警示（设计、认知、措辞与伦理层面）及六点量表聚合失真案例（pp. 127–143）。
 > - [[Argument_Brown_Greany_2018_LPS|Brown and Greany (2018)]] — 全卷 14 题统一采用五级李克特量表（含第 4 题反向表述），并以逐题应答比例呈现教师循证实践准备度分布。
-> - [[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff and Oliveira (2026)]] — 采用五点重要性李克特量表测评 29 项知识管理活动，聚合均分后因数据非正态与序数特征而选用非参数检验（pp. 12–13）。
+> - [[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff and Oliveira (2026)]] — 采用五点重要性李克特量表测评 29 项[[Knowledge Management|知识管理]]活动，聚合均分后因数据非正态与序数特征而选用非参数检验（pp. 12–13）。

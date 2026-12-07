@@ -9,7 +9,7 @@ title: "Argument_Ryan_2010_ChineseLearner"
 argument_key: "Argument_Ryan_2010_ChineseLearner"
 argument_display_title: "The Chinese learner: Misconceptions and realities"
 argument_kind: "book"
-argument_related_count: 31
+argument_related_count: 32
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#ede9fe"
@@ -43,6 +43,7 @@ related_concepts:
   - "[[Scientific Explanation]]"
   - "[[Alienation]]"
   - "[[Avatar]]"
+  - "[[Cognitive Bias]]"
   - "[[Quality Education]]"
   - "[[Active Learning]]"
 related_theories:
@@ -65,7 +66,7 @@ sources:
 part_of: '[[Argument_Ryan_2010_HKUP]]'
 status: draft
 created: '2026-05-17'
-updated: 2026-11-15
+updated: 2026-12-08
 year: 2010
 doi: ""
 citation_aliases:
@@ -252,7 +253,7 @@ Kumaravadivelu（2003, p.716）从教师心理学角度提出了一个诚实的�
 > [!warning] 5b. 对教师的伤害
 > **受困者不仅限于学生。** 教师同样被刻板印象所束缚。
 
-**"解释掉"困难的诱惑：** Clark and Gieve(2003)指出，当跨文化教学遇到困难时，将责任归咎于学生的"文化特征"是一个极具诱惑力的策略——"他们就是这样的"比"我需要调整我的教学方法"要容易接受得多。这一分析重在揭示一种结构性认知偏差，无意指责教师懒惰：**归咎于不可控的外部因素（学生的文化）比审视可控的内部因素（自己的教学）心理成本更低。**
+**"解释掉"困难的诱惑：** Clark and Gieve(2003)指出，当跨文化教学遇到困难时，将责任归咎于学生的"文化特征"是一个极具诱惑力的策略——"他们就是这样的"比"我需要调整我的教学方法"要容易接受得多。这一分析重在揭示一种结构性[[Cognitive Bias|认知偏差]]，无意指责教师懒惰：**归咎于不可控的外部因素（学生的文化）比审视可控的内部因素（自己的教学）心理成本更低。**
 
 **中国教师的愤怒：** Ryan 在中—加—澳课程改革合作项目中亲历(Mitchell, Ryan, Kang, & Erikson, 2007, 转, pp.53–54)：中国学者和教师对西方将他们刻画为"教师主导、教科书支配、缺乏创新"表示**失望和沮丧**。他们实际的教学实践恰恰高度关注实验性师生互动和创新——"他们持续进行研究、发表、传播、反思和寻求对其教学信念与实践的反馈"(p.54)。
 

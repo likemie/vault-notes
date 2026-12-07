@@ -8,7 +8,7 @@ aliases:
 summary: "由约瑟夫·利克莱德于1960年提出的计算交互范式，主张计算机与人类心智形成紧密协作的协同体，由机器承担常规计算与数据存取，人类负责形成假设与战略决策，开创了交互式计算、网络通信与以人为中心的智能技术发展方向。"
 type: concept
 domain: "educational-technology"
-related_count: 31
+related_count: 33
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Metascience]]"
   - "[[Tacit Knowledge]]"
   - "[[Document]]"
+  - "[[Cognitive Bias]]"
   - "[[Trust Calibration]]"
   - "[[Reliability]]"
   - "[[Scientific Paradigm]]"
@@ -43,6 +44,7 @@ related_persons:
   - "[[J. C. R. Licklider]]"
   - "[[Alexander Karp]]"
   - "[[Nicholas Zamiska]]"
+  - "[[Charles Taylor]]"
   - "[[Dashun Wang]]"
   - "[[Albert-László Barabási]]"
   - "[[Lingfei Wu]]"
@@ -59,7 +61,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-07
-updated: 2026-11-11
+updated: 2026-12-08
 ---
 
 ---
@@ -146,7 +148,7 @@ updated: 2026-11-11
 > **网络化延伸与分布式协作** 探讨人机共生如何从单个人与单个机器的物理交互，进一步升华为跨地域群体通过网络化计算中介进行的协同[[Knowledge Production|知识生产]]。
 
 > [!claim] Licklider and Taylor (1968)
-> **计算机从个体算力工具演变为群体思维中枢** 利克莱德与罗伯特·泰勒进一步提出，计算机不仅是个体人类认知的延伸伙伴，更是人类思想跨越时空阻隔进行实时交互与集体智能生产的通信媒介。当多台共生型计算节点通过分布式网络（如 ARPANET）互联时，地理分散的科学家能够共享程序、数据与动态模型，在虚拟空间中展开多对多的协同问题解决，直接奠定了现代分布式协同计算、在线学术社群与全球互联网知识生态的运行基石。
+> **计算机从个体算力工具演变为群体思维中枢** 利克莱德与罗伯特·[[Charles Taylor|泰勒]]进一步提出，计算机不仅是个体人类认知的延伸伙伴，更是人类思想跨越时空阻隔进行实时交互与集体智能生产的通信媒介。当多台共生型计算节点通过分布式网络（如 ARPANET）互联时，地理分散的科学家能够共享程序、数据与动态模型，在虚拟空间中展开多对多的协同问题解决，直接奠定了现代分布式协同计算、在线学术社群与全球互联网知识生态的运行基石。
 
 ---
 
@@ -186,7 +188,7 @@ updated: 2026-11-11
 ---
 
 > [!tension|notitle] 核心张力
-> - **智能替代论（AI Replacement）** 主张构建脱离人类干预的端到端自主计算代理，将研究全流程自动化，认为人类认知偏差与避险偏好是科学发现的主要阻碍。
+> - **智能替代论（AI Replacement）** 主张构建脱离人类干预的端到端自主计算代理，将研究全流程自动化，认为人类[[Cognitive Bias|认知偏差]]与避险偏好是科学发现的主要阻碍。
 > - **人机协同论（Symbiosis & Enhancement）** 主张机器扮演认知辅助与假设检验伙伴，由人类把控战略方向与价值判断，在交互回路中实现互补增强。[[Argument_Fortunato_2018_Science|(Fortunato et al., 2018, p. 5)]]
 
 ---

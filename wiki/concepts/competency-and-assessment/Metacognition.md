@@ -14,7 +14,7 @@ aliases:
 summary: "个体对自己认知过程的意识、评估与主动调节，包括元认知知识与元认知调节两个核心成分。它不仅构成批判性思维与人机协同认识论警觉的防御中介，更是驱动创造性问题解决、策略内化与克服思维定势的核心高阶认知机制。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 101
+related_count: 104
 related_level: 10
 related_stars: "💎💎💎⭐"
 related_color: "#ddd6fe"
@@ -75,7 +75,9 @@ related_concepts:
   - "[[Peer Assessment]]"
   - "[[Graphic Organizer]]"
   - "[[Visible Learning]]"
+  - "[[Central Phenomenon]]"
   - "[[Three Basic Forms of Instruction]]"
+  - "[[Alienation]]"
   - "[[Direct Instruction]]"
   - "[[Individualised Instruction]]"
   - "[[Construct]]"
@@ -91,6 +93,7 @@ related_concepts:
   - "[[Problem Finding]]"
   - "[[Independent Variable]]"
   - "[[Dialogue in Education]]"
+  - "[[Cognitive Bias]]"
   - "[[Algorithmic Bias]]"
   - "[[Active Learning]]"
   - "[[Epistemic Dependence]]"
@@ -138,7 +141,7 @@ related_facts:
 confidence: high
 status: active
 created: 2026-07-01
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 > [!def] Metacognition
@@ -265,7 +268,7 @@ updated: 2026-12-07
 > **充足的元认知策略支撑[[Cooperative Learning\|合作学习]]达成表层与深层学习平衡** 克雷默斯在解析[[Cooperative Learning\|合作学习]]的效能结构时指出，富有成效的团队协作之所以能实现“表层学习与[[Surface and Deep Learning\|深层学习]]的平衡”，依赖先由学习者在个体阶段借助[[Graphic Organizer\|图形组织器]]等形式完成较为再现性的基础信息吸纳，再通过同伴配对或小组交流推进至更高阶的认知加工层级；适切的元认知策略（metakognitive Strategien）正是串联个体知识梳理与合作深度加工、保障学生自主监控理解缺口并调整交流重点的必要前提。[[Argument_Kremers_2014_CooperativeLearning\|(Kremers, 2014, pp. 85–86)]]
 
 > [!claim] [[Hilbert Meyer|Meyer, H.]]
-> **作为师生共同反思过程的元教学（Metaunterricht）与三形式分化配置** [[Hilbert Meyer|希尔伯特·迈耶]]（Hilbert Meyer）将《[[Visible Learning|可见的学习]]》中的元认知策略转化为教学论核心范畴“元教学（Metaunterricht）”，明确界定为学生与教师共同针对学习进程展开的反思对话。在深层脚手架体系中，迈耶将其定性为虽然耗时且短期内放慢学习节奏（Verlangsamung des Lerntempos）、却能通过培育自我反思力获得持久回报的核心策略，并在日常教学建议中主张有意识嵌入简短的元教学环节以促进学生讨论与策略自觉。迈耶同时按[[Three Basic Forms of Instruction|教学三种基本形式]]对元认知支架作出差异化配置：在[[Direct Instruction|直接教学]]中体现为“元教学”，在[[Individualised Instruction|个别化教学]]中体现为“引导觉察学生实际使用的学习策略”，在[[Cooperative Learning|合作学习]]中则落实为追问“我们现在处于何处、要往何处去”的阶段性反思。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, pp. 117, 126–129)]]
+> **作为师生共同反思过程的元教学（Metaunterricht）与三形式分化配置** [[Hilbert Meyer|希尔伯特·迈耶]]（Hilbert Meyer）将《[[Visible Learning|可见的学习]]》中的元认知策略转化为教学论[[Central Phenomenon|核心范畴]]“元教学（Metaunterricht）”，明确界定为学生与教师共同针对学习进程展开的反思对话。在深层脚手架体系中，迈耶将其定性为虽然耗时且短期内放慢学习节奏（Verlangsamung des Lerntempos）、却能通过培育自我反思力获得持久回报的核心策略，并在日常教学建议中主张有意识嵌入简短的元教学环节以促进学生讨论与策略自觉。迈耶同时按[[Three Basic Forms of Instruction|教学三种基本形式]]对元认知支架作出差[[Alienation|异化]]配置：在[[Direct Instruction|直接教学]]中体现为“元教学”，在[[Individualised Instruction|个别化教学]]中体现为“引导觉察学生实际使用的学习策略”，在[[Cooperative Learning|合作学习]]中则落实为追问“我们现在处于何处、要往何处去”的阶段性反思。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, pp. 117, 126–129)]]
 
 ---
 
@@ -334,7 +337,7 @@ updated: 2026-12-07
 > > | Haller et al. (1988) | Meta-cognitive training programs in reading | 20 | 1,553 | 20 | 0.71 |  |
 > > | Chiu (1998) | Meta-cognitive interventions in reading | 43 | 3,475 | 123 | 0.67 |  |
 > > | Fan (1993) | Metacognitive training on reading comprehension | 41 | 3,219 | 223 | 0.56 |  |
-> > | Jacob & Parkinson (2015) | Executive functioning | 67 | 15,879 | 67 | 0.63 |  |
+> > | Jacob and Parkinson (2015) | Executive functioning | 67 | 15,879 | 67 | 0.63 |  |
 > > | Baek (2018) | Metacognitive strategies | 19 | NA | 19 | 0.79 |  |
 > > | Fauzan (2003) | Metacognitive strategies on comprehension | 27 | NA | 82 | 0.50 |  |
 > > | [[Argument_Greene_2018_JEP\|Greene et al. (2018)]] | Epistemic knowing | 132 | 55,418 | 752 | 0.33 |  |
@@ -342,12 +345,12 @@ updated: 2026-12-07
 > > | Allan et al. (2014) | Inhibitory control in early years | 75 | 14,424 | 85 | 0.56 |  |
 > > | Liu et al. (2021) | Meta-cognitive strategies | 54 | NA | 106 | 0.02 |  |
 > > | Muncer et al. (2021) | Metacognition and math | 31 | NA | 31 | 0.80 |  |
-> > | Antonio & Prudente (2022) | Metacognition in science | 10 | NA | 10 | 0.81 |  |
+> > | Antonio and Prudente (2022) | Metacognition in science | 10 | NA | 10 | 0.81 |  |
 > > | Lei et al. (2020) | Computational thinking | 34 | 8,946 | 34 | 0.60 |  |
 > > | Scionti et al. (2020) | Cognitive training in executive functioning | 27 | NA | 123 | 0.34 |  |
-> > | Wongdaeng & Higgins (2023) | Metacognitive training in EFF | 29 | NA | 29 | 1.33 |  |
+> > | Wongdaeng and Higgins (2023) | Metacognitive training in EFF | 29 | NA | 29 | 1.33 |  |
 > > | Shirvan et al. (2016) | Strategy instruction | 26 | NA | 26 | 0.99 |  |
-> > | Sercenia & Prudente (2023) | Metacognitive interventions | 23 | NA | 23 | 1.36 |  |
+> > | Sercenia and Prudente (2023) | Metacognitive interventions | 23 | NA | 23 | 1.36 |  |
 > > | Yan, Peng, et al. (2024) | Reducing extraneous processing in CAI | 49 | 4,700 | 53 | 0.65 |  |
 > > | Eberhart et al. (2024) | Metacognitive interventions | 44 | NA | 44 | 0.34 |  |
 > > | Liu (2010) | Metacognitive programs on writing | 11 | 768 | 11 | 0.77 |  |
@@ -777,7 +780,7 @@ updated: 2026-12-07
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
 > | [[Higher-Order Thinking Skills]] | 概念 | 元认知作为监控与调控复杂心智活动的高阶核心认知能力。 |
-> | [[Critical Thinking]] | 概念 | 审视认知偏差与论证漏洞所必需的元认知监控中介。 |
+> | [[Critical Thinking]] | 概念 | 审视[[Cognitive Bias\|认知偏差]]与论证漏洞所必需的元认知监控中介。 |
 > | [[Creativity]] | 概念 | 驱动发散思维向评价筛选转化、突破思维定势的核心反思机制。 |
 > | [[Epistemological Vigilance]] | 概念 | 识别外部信息虚假流畅与[[Algorithmic Bias\|算法偏差]]的防御性认识论监控。 |
 > | [[Cognitive Offloading]] | 概念 | 人机交互中消极外包思考、导致元认知监控退化的认知现象。 |

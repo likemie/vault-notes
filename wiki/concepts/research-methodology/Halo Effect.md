@@ -10,7 +10,7 @@ aliases:
 summary: "个体单一显著特征或先验印象系统性辐射并污染对其余独立维度评价的认知偏差。在教育测验、文章批改与高推论课堂观察中广泛表现为首因效应、事件权衡偏差、评分漂移与构念溢出，依赖工具行为锚定、独立片段切分与双盲及校准规程进行防御。"
 type: concept
 domain: "research-methodology"
-related_count: 36
+related_count: 37
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -22,6 +22,7 @@ tags:
 related_concepts:
   - "[[Homework]]"
   - "[[Construct]]"
+  - "[[Cognitive Bias]]"
   - "[[Hawthorne Effect]]"
   - "[[Experimenter Bias]]"
   - "[[Hypothesis]]"
@@ -64,7 +65,7 @@ related_persons:
 confidence: high
 status: completed
 created: 2026-06-24
-updated: 2026-11-03
+updated: 2026-12-08
 ---
 
 ---
@@ -74,7 +75,7 @@ updated: 2026-11-03
 
 > [!concept-lens] 概念透镜
 > - **含义** 光环效应的核心机制是**单一主观特征跨越独立[[Construct|构念]]边界的辐射性扩散**——局部的积极（光环）或消极（牛角）特征污染了对同一客体其他正交维度的独立衡量。
-> - **用途** 识别并防御教育评价、[[Qualitative Research|质性研究]]与课堂观察中的评分者认知偏差，为设计双盲批改、行为锚定量表、独立片段切分规程提供心理测量学防御基准。
+> - **用途** 识别并防御教育评价、[[Qualitative Research|质性研究]]与课堂观察中的评分者[[Cognitive Bias|认知偏差]]，为设计双盲批改、行为锚定量表、独立片段切分规程提供心理测量学防御基准。
 > - **边界** 严格区别于[[Hawthorne Effect|霍桑效应]]（被试因受关注而主动改变行为）和[[Experimenter Bias|实验者偏差]]（主试对[[Hypothesis|研究假设]]的期待潜移默化影响实验操纵）。光环效应特指**评定与观察推断环节**中评价者主体认知对客体多维表现的无意识同质化扭曲。
 
 > [!citation-card] 柯恩等论光环效应及其评分漂移风险

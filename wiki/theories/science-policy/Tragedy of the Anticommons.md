@@ -9,7 +9,7 @@ aliases:
 summary: "迈克尔·赫勒与丽贝卡·艾森伯格于 1998 年提出的科技政策与法经济学理论，指出当大量上游基础研究构件被分散授予排他性知识产权时，过多的权利主体与高昂的交易成本将导致后续科研人员难以整合必要的研发要素，造成公共知识资源的低效闲置与累积性科学探索的受阻。"
 type: theory
 theory_field: "science-policy"
-theory_related_count: 25
+theory_related_count: 26
 theory_related_level: 2
 theory_related_stars: "⭐⭐"
 theory_related_color: "#e0e7ff"
@@ -20,6 +20,7 @@ tags:
   - theme/technology-transfer
 related_concepts:
   - "[[Research Translation]]"
+  - "[[Cognitive Bias]]"
   - "[[Cumulative Innovation]]"
   - "[[Reach-Through Rights]]"
   - "[[Research Tool]]"
@@ -53,7 +54,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-05
-updated: 2026-11-11
+updated: 2026-12-08
 ---
 
 ---
@@ -65,7 +66,7 @@ updated: 2026-11-11
 > - **知识位置** 处于法律经济学、创新经济学与科学政策的交汇处，构成对加勒特·哈丁（Garrett Hardin）传统“公地悲剧”（Tragedy of the Commons）理论的对应概念拓展。
 
 > [!claim] 核心判断
-> 当基础科研构件被分散授予众多私人权利主体时，后续研发团队必须在开展工作前与多方权利人分别达成许可协议；过多的排他权利人、高昂的交易成本、战略性扣留与认知偏差将导致许可谈判破裂，进而阻碍能够带来临床与社会效益的下游发明走向实际应用，造成公共知识财富的严重闲置与技术创新的整体延误。[[Argument_Thompson_et_al_2018_RP|(Thompson et al., 2018, p. 1061)]]
+> 当基础科研构件被分散授予众多私人权利主体时，后续研发团队必须在开展工作前与多方权利人分别达成许可协议；过多的排他权利人、高昂的交易成本、战略性扣留与[[Cognitive Bias|认知偏差]]将导致许可谈判破裂，进而阻碍能够带来临床与社会效益的下游发明走向实际应用，造成公共知识财富的严重闲置与技术创新的整体延误。[[Argument_Thompson_et_al_2018_RP|(Thompson et al., 2018, p. 1061)]]
 
 ---
 

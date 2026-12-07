@@ -11,9 +11,9 @@ subtype: program
 region: "germany"
 fact_region: "germany"
 fact_kind: "program"
-fact_related_count: 33
-fact_related_level: 3
-fact_related_stars: "💎"
+fact_related_count: 42
+fact_related_level: 4
+fact_related_stars: "💎⭐"
 fact_related_color: "#ede9fe"
 period: "2001–2010"
 initiator_organization: "Max Planck Institute for Human Development"
@@ -25,10 +25,11 @@ tags:
   - germany
   - pisa
 related_concepts:
-  - "[[Teacher Expertise]]"
   - "[[Cognitive Activation]]"
+  - "[[Teacher Expertise]]"
   - "[[Classroom Management]]"
   - "[[Socioeconomic Status]]"
+  - "[[Teacher Subject Matter Knowledge]]"
   - "[[Variable]]"
   - "[[Academic Achievement]]"
   - "[[Learning Gain]]"
@@ -38,8 +39,14 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Business as Usual]]"
   - "[[21st Century Skills and Competencies Discourse]]"
-  - "[[Teacher Subject Matter Knowledge]]"
+  - "[[Cognitive Bias]]"
   - "[[Document]]"
+  - "[[Subject Didactics]]"
+  - "[[Independent Variable]]"
+  - "[[Dependent Variable]]"
+  - "[[Theoretical Standpoint]]"
+  - "[[Learnology]]"
+  - "[[Empirische Unterrichtsforschung]]"
 related_theories:
   - "[[Stability vs. Variability Dilemma]]"
 related_methods:
@@ -51,34 +58,36 @@ related_methods:
   - "[[Effect Size]]"
   - "[[Meta-meta-analysis]]"
   - "[[Meta-analysis]]"
+  - "[[Experimental Research]]"
 related_instruments: []
 related_persons:
   - "[[Max Planck]]"
   - "[[Jürgen Baumert]]"
   - "[[Ewald Terhart]]"
-  - "[[Olaf Köller]]"
   - "[[John Hattie]]"
+  - "[[Olaf Köller]]"
 related_facts:
   - "[[Max Planck Institute for Human Development]]"
   - "[[PISA]]"
+  - "[[Gymnasium]]"
 related_arguments:
   - "[[Argument_Terhart_2011_JCS]]"
   - "[[Argument_Koller_2014_WhatWorks]]"
 confidence: high
 status: stable
 created: 2026-10-17
-updated: 2026-11-24
+updated: 2026-12-08
 ---
 
 ---
 
 > [!claim] 项目定位
-> 德国“教师专业能力与认知激活教学项目”（COACTIV）是由[[Max Planck Institute for Human Development|马克斯·普朗克人类发展研究所]]（[[Max Planck]] Institute for Human Development）领衔、德国研究联合会（DFG）重点资助的国家级纵向实证研究项目。项目嵌套于[[PISA|国际学生评估项目]]（[[PISA]]）2003 / 2004 德国国家扩展样本，旨在实证测定[[Teacher Expertise|教师专业素养]]如何转化为课堂教学质量并决定学生的学业发展。[[Argument_Terhart_2011_JCS|(Terhart, 2011, p. 437)]]
+> 德国“教师专业能力与[[Cognitive Activation|认知激活]]教学项目”（COACTIV）是由[[Max Planck Institute for Human Development|马克斯·普朗克人类发展研究所]]（[[Max Planck]] Institute for Human Development）领衔、德国研究联合会（DFG）重点资助的国家级纵向实证研究项目。项目嵌套于[[PISA|国际学生评估项目]]（[[PISA]]）2003 / 2004 德国国家扩展样本，旨在实证测定[[Teacher Expertise|教师专业素养]]如何转化为课堂教学质量并决定学生的学业发展。[[Argument_Terhart_2011_JCS|(Terhart, 2011, p. 437)]]
 
 > [!program-context] 项目背景
 > - **立项时间 / 周期** 2001 年启动预研与[[Scale Development|量表开发]]，2003 至 2004 年依托 PISA 开展为期一年的纵向追踪测验，后续数据深化分析与模型建构持续至 2010 年代。
 > - **发起方与资助机制** 由马克斯·普朗克人类发展研究所[[Jürgen Baumert|尤尔根·鲍默特]]（Jürgen Baumert）教授团队联合卡塞尔大学、柏林洪堡大学等机构发起，获得德国研究联合会（DFG）优先级专项资助（SPP 1082）。
-> - **覆盖范围与对象** 覆盖德国全境各联邦州不同类型完全中学（Gymnasium）与非完全中学的九年级至十年级数学教师及对应班级学生，构建了由数百名骨干教师及其数万名学生组成的配对嵌套样本。
+> - **覆盖范围与对象** 覆盖德国全境各联邦州不同类型完全中学（[[Gymnasium]]）与非完全中学的九年级至十年级数学教师及对应班级学生，构建了由数百名骨干教师及其数万名学生组成的配对嵌套样本。
 > - **核心问题导向** 深刻反思德国在 PISA 2000 遭遇的学业震惊，针对传统教师教育研究中长期悬而未决的经验谜题：教师在大学修习的学科与教学知识，究竟能否真正转化至课堂微观互动并提升学生的数学能力素养。
 
 ---
@@ -90,7 +99,7 @@ updated: 2026-11-24
 > - **项目目标** 开发标准化客观测验工具以独立测定教师专业知识，并在控制学生初始成绩与[[Socioeconomic Status|社会经济地位]]的前提下，分离出教师专业能力对学生一年学业成长的净效应。
 > - **覆盖对象** 德国基础教育阶段代表性公立中学的执教数学教师及其施教整班学生。
 > - **测量维度划分** 严格区分李·舒尔曼（Lee Shulman）传统的两大核心领域：
->   1. **学科知识（Content Knowledge, CK）** 超越中学教材层面的高阶大学数学理解与概念融通能力；
+>   1. **学科知识（[[Teacher Subject Matter Knowledge|Content Knowledge]], CK）** 超越中学教材层面的高阶大学数学理解与概念融通能力；
 >   2. **学科教学法知识（Pedagogical Content Knowledge, PCK）** 涵盖把握数学任务的认知激活潜能、诊断学生典型概念迷思及提供针对性错误反馈的教学法专业素养。
 > - **实施控制** 依托 [[PISA]] 严格的[[Stratified Sampling|分层抽样]]体系，结合一年期[[Pre-test and Post-test|前测与后测]]（Pre-test and Post-test）纵向跟踪，使用[[Hierarchical Linear Model|多层线性模型]]（HLM）严格控制班级平均初始能力、家庭阶层与学校生源分轨[[Variable|变量]]。
 
@@ -139,14 +148,14 @@ updated: 2026-11-24
 > [!debates] 核心争议
 >
 > > [!axis] [[Meta-meta-analysis|二阶元分析]]结论的滞后虚无 vs 严格前沿追踪的决定性实证
-> > 争论焦点在于二阶[[Meta-analysis|元分析]]所宣称的“[[Teacher Subject Matter Knowledge|教师学科知识]]影响微弱”究竟是客观规律，还是底层历史数据滞后造成的认知偏误。
+> > 争论焦点在于二阶[[Meta-analysis|元分析]]所宣称的“[[Teacher Subject Matter Knowledge|教师学科知识]]影响微弱”究竟是客观规律，还是底层历史数据滞后造成的[[Cognitive Bias|认知偏误]]。
 > >
 > > - **宏观二阶元分析视角（Hattie, 2009）** 基于上世纪北美粗糙[[Document|文献]]，认为教师专业培训（$d=0.11$）和专业知识与[[Academic Achievement|学业成绩]]关联微弱（$d=0.09$），倡导将政策资源投向通用激活行为。
-> > - **前沿严格追踪视角（Baumert et al., 2010; Kunter et al., 2011; [[Argument_Terhart_2011_JCS|Terhart, 2011]]; [[Argument_Koller_2014_WhatWorks|Köller, 2014]]）** COACTIV 严格证实经过专业化训练的学科教学知识对深层认知具有不可替代的驱动价值。[[Ewald Terhart|特哈特]]（[[Argument_Terhart_2011_JCS|Terhart, 2011, p. 437]]）借此实例确立[[Stability vs. Variability Dilemma|变异性假说]]；[[Olaf Köller|柯勒]]（[[Argument_Koller_2014_WhatWorks|Köller, 2014, p. 32]]）进一步依据追踪结果直接驳斥哈蒂低估教师学科专业知识（$d = 0.09$）的论断，确证学科知识是发展教学法知识与促成学业增长的必要基底。
+> > - **前沿严格追踪视角（Baumert et al., 2010; Kunter et al., 2011; [[Argument_Terhart_2011_JCS|Terhart, 2011]]; [[Argument_Koller_2014_WhatWorks|Köller, 2014]]）** COACTIV 严格证实经过专业化训练的学科教学知识对深层认知具有不可替代的驱动价值。[[Ewald Terhart|特哈特]]（[[Argument_Terhart_2011_JCS|Terhart, 2011, p. 437]]）借此实例确立[[Stability vs. Variability Dilemma|变异性假说]]；柯勒（[[Argument_Koller_2014_WhatWorks|Köller, 2014, p. 32]]）进一步依据追踪结果直接驳斥[[John Hattie|哈蒂]]低估教师学科专业知识（$d = 0.09$）的论断，确证学科知识是发展教学法知识与促成学业增长的必要基底。
 
 > [!lessons] 经验教训与启示
 > - **方法学启示** 证实教师专业能力研究必须摆脱“任教资历”或“资格证书”等粗糙代理指标，依托情境化标准化测验直接测定学科教学法知识（PCK）与学科知识（CK）。
-> - **对教师教育改革的启示** 实证确证学科知识是发展高质量教学法诊断与认知激活能力的必要基石，为大学阶段强化高阶学科专业训练与学科教学论深度融合提供了坚实循证依据。[[Argument_Koller_2014_WhatWorks|(Köller, 2014, p. 32)]]
+> - **对教师教育改革的启示** 实证确证学科知识是发展高质量教学法诊断与认知激活能力的必要基石，为大学阶段强化高阶学科专业训练与[[Subject Didactics|学科教学论]]深度融合提供了坚实循证依据。[[Argument_Koller_2014_WhatWorks|(Köller, 2014, p. 32)]]
 
 ---
 
@@ -155,18 +164,18 @@ updated: 2026-11-24
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
 > | [[Teacher Expertise]] | Concept | 项目测量的核心教师专业素养构念。 |
-> | [[Teacher Subject Matter Knowledge]] | Concept | 测定教师高阶大学数学理解及其对教学法能力支撑的核心自变量。 |
+> | [[Teacher Subject Matter Knowledge]] | Concept | 测定教师高阶大学数学理解及其对教学法能力支撑的核心[[Independent Variable\|自变量]]。 |
 > | [[Cognitive Activation]] | Concept | 教师专业知识转化为学生学业增益的关键课堂深层教学质量维度。 |
 > | [[Classroom Management]] | Concept | 支撑认知激活课堂有效开展的基础秩序维度。 |
-> | [[Academic Achievement]] | Concept | 项目追踪评估的学生长程数学学业与素养发展因变量。 |
-> | [[Stability vs. Variability Dilemma]] | Theory | 特哈特借 COACTIV 实证反例论证元分析稳定性与前沿变异性冲突的理论透镜。 |
+> | [[Academic Achievement]] | Concept | 项目追踪评估的学生长程数学学业与素养发展[[Dependent Variable\|因变量]]。 |
+> | [[Stability vs. Variability Dilemma]] | Theory | 特哈特借 COACTIV 实证反例论证元分析稳定性与前沿变异性冲突的[[Theoretical Standpoint\|理论透镜]]。 |
 > | [[Hierarchical Linear Model]] | Method | 剥离学生初始能力与生源分轨背景、分离教师净效应的核心多层统计方法。 |
-> | [[Pre-test and Post-test]] | Method | 历经一整学年跨度追踪学生数学能力增值的纵向实验设计。 |
+> | [[Pre-test and Post-test]] | Method | 历经一整学年跨度追踪学生数学能力增值的纵向[[Experimental Research\|实验设计]]。 |
 > | [[PISA]] | Fact (Program) | 项目所嵌套依托的德国国家扩展样本母体评估体系。 |
 > | [[Max Planck Institute for Human Development]] | Fact (Organization) | 领衔主持 COACTIV 项目总体设计与实施的核心国家级科研机构。 |
 > | [[Jürgen Baumert]] | Person | COACTIV 项目领衔主持人与核心理论架构设计师。 |
-> | [[Ewald Terhart]] | Person | 援引 COACTIV 击破可见学习学科知识无用论的德语区教学论学者。 |
-> | [[Olaf Köller]] | Person | 依据 COACTIV 成果直接驳斥哈蒂学科知识微弱论断的实证教学研究学者。 |
+> | [[Ewald Terhart]] | Person | 援引 COACTIV 击破可见[[Learnology\|学习学]]科知识无用论的德语区教学论学者。 |
+> | [[Olaf Köller]] | Person | 依据 COACTIV 成果直接驳斥哈蒂学科知识微弱论断的[[Empirische Unterrichtsforschung\|实证教学研究]]学者。 |
 > | [[John Hattie]] | Person | 其可见学习二阶元分析学科知识效应量结论受到 COACTIV 前沿成果直接挑战。 |
 
 ---

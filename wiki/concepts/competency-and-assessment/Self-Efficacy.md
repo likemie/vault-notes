@@ -9,7 +9,7 @@ aliases:
 summary: "阿尔伯特·班杜拉提出的社会认知动机核心构念，指个体对自身在特定任务情境中组织并执行必要行动以达成特定目标的胜任信念；通过预期、努力持久度与目标设定调节学习与教学，并在支架式探究与认识论实践中作为亲历掌握经验塑造的学科胜任信念与科学知者身份认同关键成果。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 51
+related_count: 55
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -55,10 +55,13 @@ related_concepts:
   - "[[Refutational Evidence]]"
   - "[[Voluntarism]]"
   - "[[Socioeconomic Status]]"
+  - "[[Student Engagement]]"
+  - "[[Visible Learning]]"
 related_theories:
   - "[[Knowledge Building Theory]]"
   - "[[Legitimate Peripheral Participation]]"
   - "[[Human Capital Theory]]"
+  - "[[Behaviorism]]"
 related_methods:
   - "[[Effect Size]]"
   - "[[Design-Based Research]]"
@@ -77,10 +80,11 @@ related_arguments:
   - "[[Argument_Besa_2024_UW]]"
   - "[[Argument_DeJong_2023_ERR]]"
   - "[[Argument_Kelly_Licona_2018_EpistemicPractices]]"
+  - "[[Argument_Qvortrup_2019_NordSTEP]]"
 confidence: high
 status: completed
 created: 2026-05-23
-updated: 2026-11-03
+updated: 2026-12-08
 ---
 
 ---
@@ -193,7 +197,7 @@ updated: 2026-11-03
 ---
 
 > [!dev-timeline] 概念演变
-> - **1977 — 社会认知理论奠基** [[Albert Bandura\|阿尔伯特·班杜拉]]发表《自我效能：迈向行为改变的综合理论》（*Self-efficacy: Toward a unifying theory of behavioral change*），正式确立自我效能感概念及其四大信息源与调节机制。
+> - **1977 — 社会认知理论提出** [[Albert Bandura\|阿尔伯特·班杜拉]]发表《自我效能：迈向行为改变的综合理论》（*Self-efficacy: Toward a unifying theory of behavioral change*），正式确立自我效能感概念及其四大信息源与调节机制。
 > - **1980s–1990s — 学业动机与[[Learning Strategies|学习策略]]领域广泛应用** 学界将自我效能感从临床心理治疗拓展至教育学与学习科学领域，实证揭示其对学生[[Academic Achievement\|学业成就]]、[[Metacognition\|元认知]]策略使用与成就归因的关键中介作用（Pintrich & De Groot, 1990; Bandura, 1997）。
 > - **2000s–2010s — 教师自我效能感与[[Epistemological Beliefs\|认识论信念]]研究深化** 研究重点拓展至教师群体（Teacher Self-Efficacy），揭示教师效能感与[[Classroom Management\|课堂管理]]、[[Inquiry-Based Learning\|探究式教学]]实施及自身认识论信念的双向重塑机制（Buehl & Beck, 2015；[[Argument_Bergeron_2015_TeachingTOK\|Bergeron & Rogers, 2015]]）。
 > - **2009 — 大规模跨国测评与非认知效能指标制度化** 索蒂里亚·格雷克（[[Argument_Grek_2009_JEdPolicy|Grek, 2009]]）论证指出，经合组织（OECD）推行的 PISA 测评将自我效能感等非认知构念制度化为衡量未来生活通用胜任力的跨国标准，把学生对自身学习胜任力的主观信念重构为支撑知识经济的终身学习指标（p. 27）。
@@ -239,15 +243,15 @@ updated: 2026-11-03
 > > | Gegenfurtner et al. (2014) | Self-efficacy in simulation based learning | 15 | 2,274 | 15 | 0.72 |  |
 > > | Robbins et al. (2004) | Self-efficacy | 13 | NA | 13 | 1.84 |  |
 > > | Carpenter (2007) | Self-efficacy | 48 | 12,466 | 48 | 0.70 |  |
-> > | Ciftci & Yildiz (2019) | Self-confidence | 76 | 1,028,567 | 76 | 0.59 |  |
+> > | Ciftci and Yildiz (2019) | Self-confidence | 76 | 1,028,567 | 76 | 0.59 |  |
 > > | Sun, Wang, Lambert, et al. (2021) | Writing self-efficacy on L2 students | 76 | NA | 76 | 0.56 |  |
-> > | Braithwaite & Corr (2016) | Self-efficacy on achievement in Higher education | 14 | NA | 14 | 0.26 |  |
+> > | Braithwaite and Corr (2016) | Self-efficacy on achievement in Higher education | 14 | NA | 14 | 0.26 |  |
 > > | Rachmahana (2008) | Self-efficacy | 23 | NA | 23 | 0.95 |  |
 > > | Muhtadi, Assagaf, et al. (2022) | Self-efficacy | 40 | 4,503 | 40 | 1.71 |  |
 > > | Haidai et al. (2023) | Self-efficacy | 37 | 16,946 | 40 | 0.08 |  |
 > > | Sun (2021) | Self-efficacy | 76 | 18,620 | 575 | 0.50 |  |
 > > | Nunes et al. (2022) | Academic self-efficacy | 11 | 27,705 | 11 | 0.74 |  |
-> > | Goetze & Driver (2022) | Self-efficacy in 2nd language | 37 | 23,050 | 40 | 1.04 |  |
+> > | Goetze and Driver (2022) | Self-efficacy in 2nd language | 37 | 23,050 | 40 | 1.04 |  |
 
 > [!metax] [教师自我效能感 · Teacher self-efficacy](https://www.visiblelearningmetax.com/influences/view/teacher_self-efficacy)
 > 教师 › 教师特质
@@ -259,8 +263,8 @@ updated: 2026-11-03
 > > [!metax-ma]- 2 项
 > > | ref | var | k | n | m | d | e |
 > > | --- | --- | --- | --- | --- | --- | --- |
-> > | Klassen & Tze (2014) | Teacher self-efficacy and achievement | 12 | NA | 31 | 0.24 |  |
-> > | Kim & Seo (2018) | Teacher self-efficacy | 16 | 14,215 | 98 | 0.20 |  |
+> > | Klassen and Tze (2014) | Teacher self-efficacy and achievement | 12 | NA | 31 | 0.24 |  |
+> > | Kim and Seo (2018) | Teacher self-efficacy | 16 | 14,215 | 98 | 0.20 |  |
 
 > [!empirical-divider]
 
@@ -281,7 +285,7 @@ updated: 2026-11-03
 > | [[Learned Helplessness]] | 概念 | 低自我效能感长期累积与持续失败归因共同诱发的习得性无助状态。 |
 > | [[Epistemological Beliefs]] | 概念 | 与高阶探究教学效能感双向重塑、协同向建构与审辩取向演进的信念体系。 |
 > | [[Student Motivation]] | 概念 | 自我效能感通过预期塑造、任务选择与努力持久度直接调控的学习动机系统。 |
-> | [[Academic Achievement]] | 概念 | 自我效能感驱动高抱负与深度学习投入进而显著预测的学业产出维度。 |
+> | [[Academic Achievement]] | 概念 | 自我效能感驱动高抱负与深度[[Student Engagement\|学习投入]]进而显著预测的学业产出维度。 |
 > | [[Metacognition]] | 概念 | 高效能信念支撑个体维持高水平元认知监控与自我调控策略调用。 |
 > | [[Teacher Beliefs]] | 概念 | 涵盖教师教学效能信念并在探究课程实践中发生动态重塑的认知网络。 |
 > | [[Inquiry-Based Learning]] | 概念 | 通过亲历掌握经验培育学生科学自我效能感与认识论动因的核心教学路径。 |
@@ -302,4 +306,5 @@ updated: 2026-11-03
 > - [[Argument_Bergeron_2015_TeachingTOK\|Bergeron and Rogers (2015)]] — 将自我效能感拓展至教师群体，通过跨国大样本调查证实教龄累积与复杂探究课程（如[[Theory of Knowledge\|知识论]]）的成功实施能够显著提升教师教学效能感。
 > - [[Argument_Besa_2024_UW\|Besa (2024)]] — 揭示未经检验的[[Neuromyth|教育神经神话]]（如[[Learning Styles\|学习风格假说]]）通过本质主义标签对学生多通道任务自我效能感造成的习得性削弱与设限机制。
 > - [[Argument_Grek_2009_JEdPolicy|Grek (2009)]] — 阐明经合组织（OECD）如何通过 PISA 将自我效能感制度化为跨国可比的非认知素养指标，将其作为衡量未来生活通用胜任力与自主规制学习能力的关键政策基准（p. 27）。
+> - [[Argument_Qvortrup_2019_NordSTEP|Qvortrup (2019)]] — 将班杜拉的自我效能期望（Bandura, 1977）归入现代认知社会[[Behaviorism|行为主义]]条件化循环，反驳批评者对《[[Visible Learning|可见的学习]]》机械刺激—反应论的误读（p. 4）。
 

@@ -10,7 +10,7 @@ summary: "多位独立评判者使用同一工具对相同对象评分时彼此�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 64
+method_related_count: 65
 method_related_level: 6
 method_related_stars: "💎💎"
 method_related_color: "#dcfce7"
@@ -41,6 +41,7 @@ related_concepts:
   - "[[Scale of Measurement]]"
   - "[[Paradigm]]"
   - "[[Ecological Validity]]"
+  - "[[Cognitive Bias]]"
   - "[[Time on Task]]"
   - "[[Class Size]]"
   - "[[Critical Thinking]]"
@@ -92,7 +93,7 @@ related_theories:
   - "[[Classical Test Theory]]"
 status: active
 created: 2026-06-01
-updated: 2026-11-11
+updated: 2026-12-08
 ---
 
 > [!def] Inter-Rater Reliability
@@ -199,7 +200,7 @@ updated: 2026-11-11
 
 ### 大规模课堂观察认证体系（世界银行 Teach 实践）
 
-在大规模教育干预与跨国课堂实证调查中，评分者间信度是确保观察数据可比性与[[Ecological Validity|生态效度]]的生命线。[[World Bank|世界银行]] Teach [[Classroom Observation|课堂观察]]工具针对低收入与中等收入国家（Low- and Middle-Income Countries, LMICs）的大规模[[Fieldwork|田野调查]]，确立了一整套严格的评分者认证考核与认知偏误防御规范（[[Argument_WorldBank_2019_Teach|(World Bank Group, 2019)]]）。
+在大规模教育干预与跨国课堂实证调查中，评分者间信度是确保观察数据可比性与[[Ecological Validity|生态效度]]的生命线。[[World Bank|世界银行]] Teach [[Classroom Observation|课堂观察]]工具针对低收入与中等收入国家（Low- and Middle-Income Countries, LMICs）的大规模[[Fieldwork|田野调查]]，确立了一整套严格的评分者认证考核与[[Cognitive Bias|认知偏误]]防御规范（[[Argument_WorldBank_2019_Teach|(World Bank Group, 2019)]]）。
 
 > [!proc] 双轨信度判定与三段式视频盲测认证规程
 > 1. **低推论时间快照信度达标（[[Time on Task]]）**
@@ -301,4 +302,4 @@ updated: 2026-11-11
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch10|Cohen et al. (2011)]] — 系统阐释评分者信度作为等值性的理论内涵，并在[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch23|第 23 章]]中详述观察者培训、一致性百分比公式与漂移防范。
 > - [[Argument_Creswell_2022_SAGE|Creswell and Creswell (2022)]] — 界定独立评判者评分一致性的操作要求，举例阐释儿童行为录像观察中的信度检验程序。
-> - [[Argument_WorldBank_2019_Teach|World Bank Group (2019)]] — 确立大规模[[Classroom Observation|课堂观察]]的双轨信度判定指标、三段式视频盲测认证规程及六大认知偏误防御体系。
+> - [[Argument_WorldBank_2019_Teach|World Bank Group (2019)]] — 确立大规模[[Classroom Observation|课堂观察]]的双轨信度判定指标、三段式视频盲测认证规程及六大[[Cognitive Bias|认知偏误]]防御体系。

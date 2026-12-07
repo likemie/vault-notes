@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: new-zealand
 person_region: "new-zealand"
-person_related_count: 228
+person_related_count: 229
 person_related_level: 22
 person_related_stars: "💎💎💎💎💎💎💎⭐"
 person_related_color: "#fef3c7"

@@ -32,6 +32,7 @@ related_concepts:
   - "[[School Leadership]]"
   - "[[Tacit Knowledge]]"
   - "[[Paradigm]]"
+  - "[[Evidence-Based Medicine]]"
   - "[[Professional Judgment]]"
   - "[[International Education]]"
   - "[[Discourse]]"
@@ -49,6 +50,7 @@ related_concepts:
   - "[[Hypothesis]]"
   - "[[Homework]]"
   - "[[Reflexivity]]"
+  - "[[Cognitive Bias]]"
   - "[[Professional Learning Community]]"
   - "[[Strategic Compliance]]"
   - "[[Collective Intelligence]]"
@@ -84,14 +86,14 @@ sources:
   - "[[sources/Brown_2017_EducRes|Brown_2017_EducRes]]"
 status: draft
 created: 2026-09-15
-updated: 2026-12-07
+updated: 2026-12-08
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Brown_2017_EducRes"
 argument_key: "Argument_Brown_2017_EducRes"
 argument_display_title: "Combining the best of two worlds: A conceptual proposal for evidence-informed school improvement"
 argument_kind: "journal-article"
-argument_related_count: 53
+argument_related_count: 55
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -125,7 +127,7 @@ journal: Educational Research
 这些理论工具相互衔接，共同构成了支撑跨界整合的推理桥梁。
 
 > [!warrant]- 理论如何支撑论证
-> 论文通过援引循证医学（Evidence-Based Medicine）与循证管理（Evidence-Based Management）的成熟理论模型（Barends, Rousseau, and Briner, 2014; Dawes et al., 2005），建立起高阶专业决策的核心假定：任何领域的证据利用若走向唯数据化或唯文献化，都会陷入决策偏狭。“证据本身不是现成答案，它不会自我言说；要理解证据，必须依托本土情境理解与审辨式思维”（Barends et al., 2014, p. 14）。真正高质量、有效、高效且公平的专业决策，绝不能单凭个人直觉，也不能单靠外部文献或内部孤立数据，而必须系统审验实践者[[Professional Judgment\|专业判断]]、最佳外部科学实证以及组织本土现实数据这三大支柱。这一认识论预设构成了连通 DBDM 与 RITP 的理论基石。
+> 论文通过援引[[Evidence-Based Medicine|循证医学]]（Evidence-Based Medicine）与循证管理（Evidence-Based Management）的成熟理论模型（Barends, Rousseau, and Briner, 2014; Dawes et al., 2005），建立起高阶专业决策的核心假定：任何领域的证据利用若走向唯数据化或唯文献化，都会陷入决策偏狭。“证据本身不是现成答案，它不会自我言说；要理解证据，必须依托本土情境理解与审辨式思维”（Barends et al., 2014, p. 14）。真正高质量、有效、高效且公平的专业决策，绝不能单凭个人直觉，也不能单靠外部文献或内部孤立数据，而必须系统审验实践者[[Professional Judgment\|专业判断]]、最佳外部科学实证以及组织本土现实数据这三大支柱。这一认识论预设构成了连通 DBDM 与 RITP 的理论基石。
 
 ---
 
@@ -286,7 +288,7 @@ ESTI 探究循环不仅规范了技术程序，更为实践者提供了一种重
 ESTI 模型并非单纯的流程拼接，其平稳实施必须依托三项深层次的组织与专业支撑机制。
 
 > [!factors] ESTI 成功实施的核心支撑要素
-> - **系统性探究规程以规避认知偏差** 严格遵循八步闭环，防范教育者仅凭个人经验和直觉进行草率决策；认知心理学表明个人直觉极易受到证实偏见、近因效应与主观错觉的侵蚀，证据绝不能自我言说，必须通过严谨规程予以理性审验（Barends, Rousseau, and Briner, 2014; Katz and Dack, 2013）。
+> - **系统性探究规程以规避[[Cognitive Bias|认知偏差]]** 严格遵循八步闭环，防范教育者仅凭个人经验和直觉进行草率决策；认知心理学表明个人直觉极易受到证实偏见、近因效应与主观错觉的侵蚀，证据绝不能自我言说，必须通过严谨规程予以理性审验（Barends, Rousseau, and Briner, 2014; Katz and Dack, 2013）。
 > - **数据素养与研究素养的协同能力建设** ESTI 要求的综合能力超越了单一 DBDM 或 RITP；教师与领导者不仅需要掌握数据采集与质检的[[Data Literacy\|数据素养]]（Mandinach and Gummer, 2016），还需具备检索、评估与转译学术论文的研究素养，这要求职前教师教育与在职专业发展重新设计一体化课程框架。
 > - **协作性意义建构与[[Professional Learning Community\|专业学习共同体]]** 探究过程必须以专业学习共同体（Professional Learning Community, PLC）为载体，在高度互信的氛围中开展协作对话，打破个体反思的“盲区”（Pollard, 2008; Schön, 1984; Stoll et al., 2006）；坚决摒弃将数据与研究沦为行政考核工具的“技术性合规”模式（technical [[Strategic Compliance|compliance]]），转而激发学校教职工与大学伙伴的[[Collective Intelligence|集体智慧]]（Daly, 2010; Supovitz, 2015）。
 

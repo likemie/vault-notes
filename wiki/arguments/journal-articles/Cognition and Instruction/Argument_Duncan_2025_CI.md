@@ -38,6 +38,7 @@ related_concepts:
   - "[[Metacognition]]"
   - "[[Epistemological Understanding]]"
   - "[[Alternative Hypothesis]]"
+  - "[[Scientific Reasoning]]"
   - "[[Scaffolding]]"
   - "[[Independent Variable]]"
   - "[[Operationalization]]"
@@ -73,21 +74,23 @@ related_persons:
   - "[[Clark A. Chinn]]"
   - "[[Douglas Walton]]"
 related_facts:
+  - "[[AIMS Programme]]"
   - "[[PRACCIS]]"
+  - "[[Zhongkao]]"
 related_arguments: []
 sources:
   - "[[sources/Duncan_2025_CI|Duncan_2025_CI]]"
 part_of:
 status: draft
 created: 2026-09-10
-updated: 2026-12-07
+updated: 2026-12-08
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Duncan_2025_CI"
 argument_key: "Argument_Duncan_2025_CI"
 argument_display_title: "Evaluating the quality of argumentation: The role of epistemic ideals and reliable processes"
 argument_kind: "journal-article"
-argument_related_count: 50
+argument_related_count: 53
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -103,7 +106,7 @@ issuing_organization: ""
 > 过去二十年间，科学教育研究者与政策制定者普遍将论证能力确立为[[21st Century Skills and Competencies Discourse\|核心素养]]目标。然而，学界长期占主导地位的评价方案高度依赖图尔敏论证型式（Toulmin's Argument Pattern, [[Toulmin's Argumentation Model\|TAP]]）及其衍生的结构主义进路（如主张-证据-推理，[[CER Framework\|Claim-Evidence-Reasoning]], CER，框架），仅根据是否具备特定句法部件评判论证优劣。在当下错误信息与虚假信息泛滥的社会语境中，气候变暖否定论与反疫苗言论等充斥伪科学逻辑的文本，往往在结构复杂性上表现优异，而结构分析对此类[[Epistemology\|认识论]]缺陷彻底失明。科学教育亟需建立一套怎样的理论评价框架，方能超越单纯的外部句法结构，系统捕捉科学论证背后的认识论实质与证据因果[[Reliability\|信度]]？
 
 > [!claim] 科学论证评价应从句法形式转向认识论实质
-> 科学论证质量的评估必须实现从句法结构分析向认识论实质评估的[[Paradigm\|范式]]转向。基于目标、理想与[[Reliable Epistemic Processes\|可靠过程]]模型（Aims, Ideals, and Reliable Processes, [[AIR Model of Epistemic Cognition\|AIR]]），优质科学论证不仅需要合理的结构形态，更本质地取决于论证者所调动的[[Epistemic Ideals\|认识论理想]]（如全域证据契合、多源证据收敛、推论直接性与决定性），以及对证据生成中[[Reliable Epistemic Processes\|可靠认识论过程]]及其因果约束条件的敏锐审查。
+> 科学论证质量的评估必须实现从句法结构分析向认识论实质评估的[[Paradigm\|范式]]转向。基于目标、理想与[[Reliable Epistemic Processes\|可靠过程]]模型（[[AIMS Programme|Aims]], Ideals, and Reliable Processes, [[AIR Model of Epistemic Cognition\|AIR]]），优质科学论证不仅需要合理的结构形态，更本质地取决于论证者所调动的[[Epistemic Ideals\|认识论理想]]（如全域证据契合、多源证据收敛、推论直接性与决定性），以及对证据生成中[[Reliable Epistemic Processes\|可靠认识论过程]]及其因果约束条件的敏锐审查。
 
 > [!concept-lens] 阅读透镜
 > - **对象** 科学教育中的口头与书面论证、初中生在基于模型的探究（Model-Based Inquiry, MBI）中的论证表现、伪科学舆论[[Discourse|话语]]（气候变化否定论与反疫苗宣传文本）。
@@ -243,7 +246,7 @@ AIR 模型由[[Clark A. Chinn|克拉克·钦]]（[[Clark A. Chinn]]）等学者�
 
 > [!sub-claim] 1. HIV遗传抗性任务的任务设计与证据梯度
 
-在促进科学推理与概念转变（[[PRACCIS|Promoting Reasoning and Conceptual Change in Science]], [[PRACCIS]]）探究课程中，332名初中生借助[[Model-Evidence-Link Matrix|模型-证据关联矩阵]]（Model-Evidence-Link Matrix）等[[Scaffolding|认知支架]]，被要求在两个相互对立的科学模型间做出评估与裁决，并撰写书面论证短文：
+在促进[[Scientific Reasoning|科学推理]]与概念转变（[[PRACCIS|Promoting Reasoning and Conceptual Change in Science]], [[PRACCIS]]）探究课程中，332名初中生借助[[Model-Evidence-Link Matrix|模型-证据关联矩阵]]（Model-Evidence-Link Matrix）等[[Scaffolding|认知支架]]，被要求在两个相互对立的科学模型间做出评估与裁决，并撰写书面论证短文：
 
 > [!tension] 竞争性科学模型：模型 1 vs 模型 2（HIV 遗传抗性探究）
 > - **模型 1（无遗传抗性模型）** 主张人类群体中完全不存在针对人类免疫缺陷病毒（HIV）的先天遗传抗性；所有人在接触病毒后均具有同等的易感性，未发病个体仅因接触剂量不足或偶然未发生实质感染。
@@ -451,7 +454,7 @@ AIR 论证评价方案与非形式逻辑领域的著名框架存在深层差异�
 
 > [!warning] 原文自述局限与边界条件
 > - **实证证据的探索性与概念验证性质** 本文呈现的书面与口头[[Discourse Analysis\|话语分析]]旨在提供理论[[Analytic Framework\|分析框架]]的概念验证，样本来自特定教学干预项目（[[PRACCIS]]）的初中课堂，尚未在更广泛的学科学段或[[Business as Usual\|常态教学]]中建立大规模的[[Statistical Normalisation\|统计标准化]]评分常模。
-> - **未纳入[[Epistemic Aims\|认识目标]]的独立编码** 鉴于本研究依托的课程任务由教材预设了明确的认识目标（即在备选模型间作出判别并撰写说服性论证），因此未对 [[AIR Model of Epistemic Cognition\|AIR]] 模型中的认识目标构件展开系统实证编码，未来研究需在目标开放的探究情境中考察三者的完整互动。
+> - **未纳入[[Epistemic Aims\|认识目标]]的独立编码** 鉴于本研究依托的课程任务由教材预设了明确的认识目标（即在备选模型间作出判别并撰写说服性论证），因此未对 [[AIR Model of Epistemic Cognition\|AIR]] 模型中的认识目标构件展开系统实证编码，未来研究需在目标开放的探究情境[[Zhongkao|中考]]察三者的完整互动。
 > - **学科知识与[[Epistemology\|认识论]]推理的分离难题** 在论证分析中，极难将学生的学科实体知识缺陷与不良认识论推理完全剥离，二者往往深度交织，这给标准化测评工具的开发带来了复杂的测量挑战。
 > - **[[Reliable Epistemic Processes\|可靠过程]]数量庞大带来的教学粒度挑战** 科学实践中具体的可靠认识过程极其繁复、领域依赖且随技术发展动态变化，如何在有限的课堂教学时间内确定最为核心的教学目标粒度与进阶序列，仍需长期的实证探索。
 

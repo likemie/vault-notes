@@ -32,10 +32,12 @@ related_concepts:
   - "[[Dependent Variable]]"
   - "[[Technology Transfer Office]]"
   - "[[Research Universities]]"
+  - "[[Selection Bias]]"
   - "[[Heterogeneity]]"
   - "[[Null Hypothesis]]"
   - "[[Causality]]"
   - "[[Reliability]]"
+  - "[[Cognitive Bias]]"
 related_theories:
   - "[[Tragedy of the Anticommons]]"
 related_methods:
@@ -49,6 +51,7 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[Fiona Murray]]"
+  - "[[Edmund Burke]]"
 related_facts:
   - "[[Web of Science]]"
   - "[[United States Patent and Trademark Office]]"
@@ -58,14 +61,14 @@ sources:
 part_of: ""
 status: completed
 created: 2026-11-04
-updated: 2026-12-07
+updated: 2026-12-08
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Thompson_et_al_2018_RP"
 argument_key: "Argument_Thompson_et_al_2018_RP"
 argument_display_title: "University licensing and the flow of scientific knowledge"
 argument_kind: "journal-article"
-argument_related_count: 26
+argument_related_count: 29
 argument_related_level: 2
 argument_related_stars: "⭐⭐"
 argument_related_color: "#dbeafe"
@@ -163,7 +166,7 @@ issuing_organization: ""
 > [!sub-claim] 2. 全样本双重差分检验显示许可前后学术引用并无显著差异
 
 > [!mechanism] 识别设计与因果检验逻辑
-> - **非参数卡尺匹配消除选择偏差** 在发表年限、学科门类、授权状态与 MTA 签署状态上实施刚性精确配对，并在影响因子与前期引文趋势上施加 1 倍标准差卡尺限制，实现协变量高度平衡（见表 1）。
+> - **非参数卡尺匹配消除[[Selection Bias|选择偏差]]** 在发表年限、学科门类、授权状态与 MTA 签署状态上实施刚性精确配对，并在影响因子与前期引文趋势上施加 1 倍标准差卡尺限制，实现协变量高度平衡（见表 1）。
 > - **平行趋势与动态差分检验** 图 1 显示已许可成果与未许可成果在许可前呈现完全重合的平行走势；图 2 证实许可当年至许可后第三年的各期处理效应（+0.91 至 +3.43）及三年累积效应（+6.26）均未达到统计显著水平。
 
 > [!ref-table]- 表 1　全样本许可配对的协变量平衡检验
@@ -258,7 +261,7 @@ issuing_organization: ""
 
 > [!stat-cards]- 核心数据
 > - **11,341** 件发明披露总量，产生 2,035 项授权专利与 3,853 份 MTA。
-> - **98%** 加州大学伯克利分校抽样 MTA 中属于生物医学科研工具的比例。
+> - **98%** 加州大学[[Edmund Burke|伯克]]利分校抽样 MTA 中属于生物医学科研工具的比例。
 > - **94%** MTA 协议中明确标明索取材料将直接作为后续实验投入的比例。
 > - **-14.20** 科研工具成果在商业许可后 1 至 3 年关联学术成果被引量的净减少幅度（$p < 0.01$）。
 > - **86% vs 94%** 科研工具许可样本与非科研工具许可样本中排他独家许可所占的比例。
@@ -266,7 +269,7 @@ issuing_organization: ""
 ---
 
 > [!citation-card] Heller and Eisenberg (1998) 论[[Tragedy of the Anticommons|反公地悲剧]]与生物医学上游知识产权壁垒
-> 生物医学研究中的专利保护正在从下游终端产品向上游基础研究工具蔓延。当基础科研构件被分散授予众多私人权利人时，任何后续开发团队都必须在开展工作前与多方当事人分别达成许可协议。高昂的交易成本、战略性扣留与认知偏差将导致谈判破裂，进而阻碍能够拯救生命的新药或新疗法走向临床，造成公共知识财富的严重闲置与科技进步的整体停滞。
+> 生物医学研究中的专利保护正在从下游终端产品向上游基础研究工具蔓延。当基础科研构件被分散授予众多私人权利人时，任何后续开发团队都必须在开展工作前与多方当事人分别达成许可协议。高昂的交易成本、战略性扣留与[[Cognitive Bias|认知偏差]]将导致谈判破裂，进而阻碍能够拯救生命的新药或新疗法走向临床，造成公共知识财富的严重闲置与科技进步的整体停滞。
 >
 > *A proliferation of intellectual property rights upstream may be stifling life-saving innovations further downstream in the course of research and product development... People often think that private property always promotes efficiency... But privatization can go too far, resulting in an "anticommons" in which multiple owners each have a right to exclude others from a scarce resource and no one has an effective privilege of use.*
 

@@ -8,7 +8,7 @@ aliases:
 summary: "在教育与创新政策研究中具有双重维度的构念：在学生发展视域下指学生向学术性教育活动投入的时间、精力和注意力（学业投入）；在产学合作视域下指学者个人或团队与企业展开的赞助研究、咨询、联合培养与人才双向流动的非排他知识性合作（产学学术参与），当代科技政策正通过资助产业博士、设立创业科学家计划与打破学术晋升壁垒深化这一机制。"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 37
+related_count: 39
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Habitus]]"
   - "[[Goal-Controlled Mode]]"
   - "[[Intuition-Dependent Mode]]"
+  - "[[Cognitive Bias]]"
   - "[[Study Abroad]]"
   - "[[Concierge Service]]"
   - "[[Research Universities]]"
@@ -48,6 +49,7 @@ related_theories:
 related_methods:
   - "[[Systematic Review]]"
 related_persons:
+  - "[[Edmund Burke]]"
   - "[[Yajun Zheng]]"
   - "[[Michael Kratsios]]"
 related_facts:
@@ -64,7 +66,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-08
-updated: 2026-11-25
+updated: 2026-12-08
 ---
 
 ---
@@ -79,7 +81,7 @@ updated: 2026-11-25
 > - **边界** 学业投入不等于[[Academic Achievement|学业表现]]（投入是行为过程，表现是制度结果）；产学学术参与不等于排他性商业化（学术参与强调知识互动而非专利垄断）。
 
 > [!citation-card] 白宫 [[Office of Science and Technology Policy|OSTP]] 论打破产学学术参与壁垒与产业博士培养
-> 促进高素质人才在产业界与国家科研网络之间双向流动是知识传递的核心保障。联邦政府必须扩大产业博士资助规模，支持学者在顶尖企业或国家实验室完成产业实战课题；在全美推广伯克利 [[Activate Fellowship|Activate]] 创业科学家模式，为青年科学家进驻国家实验室提供科研设施与商业指导；最关键的是，必须打破学术界与产业界之间的晋升壁垒，消除学者在部门间流动的制度惩罚，使跨部门职业经历与产学合作贡献成为学术晋升的加分项。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 42–43)]]
+> 促进高素质人才在产业界与国家科研网络之间双向流动是知识传递的核心保障。联邦政府必须扩大产业博士资助规模，支持学者在顶尖企业或国家实验室完成产业实战课题；在全美推广[[Edmund Burke|伯克]]利 [[Activate Fellowship|Activate]] 创业科学家模式，为青年科学家进驻国家实验室提供科研设施与商业指导；最关键的是，必须打破学术界与产业界之间的晋升壁垒，消除学者在部门间流动的制度惩罚，使跨部门职业经历与产学合作贡献成为学术晋升的加分项。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 42–43)]]
 >
 > *Facilitating the two-way mobility of talent between industry and national research networks is essential. We must expand Industrial PhD programs, scale the Berkeley Activate entrepreneur scientist model, and dismantle university promotion barriers so that industry experience and translation count positively toward tenure.*
 
@@ -131,7 +133,7 @@ updated: 2026-11-25
 > > [!claim] [[Argument_Zheng_2023_ShanghaiSanlian|郑雅君 (2023)]]
 > > **生活组织模式决定学业投入的阶层分化与功能取向** [[Yajun Zheng|郑雅君]]（[[Argument_Zheng_2023_ShanghaiSanlian|郑雅君, 2023]]）实证揭示了学业投入在两类典型大学生活组织模式中的系统性分异：
 > > 1. **[[Goal-Controlled Mode|目标掌控模式]]（优势阶层主导）** 将学业投入高度功能化，学生根据绩点之于生涯目标（保研、出国或求职）的边际效用精准分配精力，精明运用选课策略管理学分绩点；
-> > 2. **[[Intuition-Dependent Mode|直觉依赖模式]]（弱势阶层多见）** 学业投入深陷绩点无用论认知偏差与高中苦学惯性的张力，对大学策略性刷分行为产生道德拒斥，导致高强度时间投入难以转化为高制度回报。
+> > 2. **[[Intuition-Dependent Mode|直觉依赖模式]]（弱势阶层多见）** 学业投入深陷绩点无用论[[Cognitive Bias|认知偏差]]与高中苦学惯性的张力，对大学策略性刷分行为产生道德拒斥，导致高强度时间投入难以转化为高制度回报。
 >
 > > [!claim] [[Argument_Zheng_2023_ShanghaiSanlian_Ch04|郑雅君 (2023, 第四章)]]
 > > **学业投入作为入场门槛的边际效用管理与认知偏差** 郑雅君（[[Argument_Zheng_2023_ShanghaiSanlian_Ch04|2023, 第四章]]）进一步揭示了两类模式在学业精力分配上的微观博弈策略：

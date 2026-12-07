@@ -3186,6 +3186,16 @@
     ]
   },
   {
+    "title": "Proxies for Learning",
+    "type": "concept",
+    "path": "wiki/concepts/competency-and-assessment/Proxies for Learning.md",
+    "aliases": [
+      "学习代理指标",
+      "学习的间接代理指标",
+      "学习代用指标"
+    ]
+  },
+  {
     "title": "Reflective Thinking",
     "type": "concept",
     "path": "wiki/concepts/competency-and-assessment/Reflective Thinking.md",
@@ -9710,6 +9720,17 @@
     "path": "wiki/concepts/educational-psychology/Chronotype and Achievement.md",
     "aliases": [
       "晨型与夜型"
+    ]
+  },
+  {
+    "title": "Cognitive Bias",
+    "type": "concept",
+    "path": "wiki/concepts/educational-psychology/Cognitive Bias.md",
+    "aliases": [
+      "认知偏误",
+      "认知偏差",
+      "固有认知偏误",
+      "Inherent Cognitive Biases"
     ]
   },
   {
@@ -56657,6 +56678,17 @@
     "subtype": "program"
   },
   {
+    "title": "Measures of Effective Teaching Project",
+    "type": "fact",
+    "path": "wiki/facts/us/Measures of Effective Teaching Project.md",
+    "aliases": [
+      "MET Project",
+      "MET项目",
+      "有效教学测量项目"
+    ],
+    "subtype": "program"
+  },
+  {
     "title": "MEDLINE",
     "type": "fact",
     "path": "wiki/facts/us/MEDLINE.md",
@@ -59668,6 +59700,11 @@
     "title": "Argument_Sahlgren_2015_CPS",
     "type": "argument",
     "path": "wiki/arguments/reports-policy-documents/Argument_Sahlgren_2015_CPS.md"
+  },
+  {
+    "title": "Argument_Hattie_Hamilton_2020_AsGoodAsGold",
+    "type": "argument",
+    "path": "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_AsGoodAsGold.md"
   },
   {
     "title": "Argument_Hattie_Hamilton_2020_Corwin",

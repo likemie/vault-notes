@@ -9,7 +9,7 @@ aliases:
 summary: "源自泰国原住民传统与泛灵论宇宙观的生命精神哲学构念，强调个体生命身心与精神元魄（Khwan）的紧密维系，以及依托社群安魂仪式维系集体连带与人际关照；在比较教育与去殖民区域治理视阈中，作为体现东南亚本土关怀伦理与精神照护的替代性认知系统，抵抗新自由主义高教的功利超竞争与情感疏离"
 type: concept
 domain: "educational-philosophy"
-related_count: 23
+related_count: 26
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"

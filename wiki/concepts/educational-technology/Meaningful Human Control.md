@@ -10,7 +10,7 @@ aliases:
 summary: "人工智能伦理学、人机协同与规范技术哲学核心构念，指在自动化与智能系统辅助决策全流程中，人类保持对系统因果链的主动追踪与价值响应能力，主导分歧仲裁与道德裁决权，防止人在回路退化为形式化橡皮图章。"
 type: concept
 domain: "educational-technology"
-related_count: 34
+related_count: 35
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Defeater]]"
   - "[[AI Agent in Education]]"
   - "[[Necessary and Sufficient Conditions]]"
+  - "[[Cognitive Bias]]"
   - "[[Operationalization]]"
   - "[[Scientific Method]]"
   - "[[Paradigm]]"
@@ -65,7 +66,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-18
-updated: 2026-11-11
+updated: 2026-12-08
 ---
 
 （有意义的人类控制 / MHC）
@@ -157,7 +158,7 @@ updated: 2026-11-11
 ---
 
 > [!concept-proposition] 命题三｜[[Automation Bias|强自动化偏差]]诱发的[[Epistemic Deference|认识论顺从]]将人在回路退化为橡皮图章，架空人类控制的实质
-> **认知偏差与制度化控制虚化** 揭示[[Automation Bias|强自动化偏差]]如何从认知与制度双重层面瓦解人类控制。
+> **[[Cognitive Bias|认知偏差]]与制度化控制虚化** 揭示[[Automation Bias|强自动化偏差]]如何从认知与制度双重层面瓦解人类控制。
 
 > [!claim] [[Argument_Jovchevski_2026_PT|Jovchevski et al. (2026)]]
 > **[[Epistemic Deference|认识让渡]]对实质控制权的侵蚀** 即使在制度设计上保留了人在回路（HITL），当操作人员受[[Trust Calibration|过度信任]]驱动产生强[[Automation Bias|自动化偏差]]时，其在面对明确的反常证据时仍会推翻自身正确判断以顺从算法提示，发生深层的[[Epistemic Deference|认识论顺从]]。这种顺从使人类操作人员退化为法律免责的“橡皮图章（Rubber Stamp）”，以形式上的人类在场掩盖了实质上控制权的全盘让渡，导致有意义人类控制在实践中沦为空洞形式。[[Argument_Jovchevski_2026_PT|(Jovchevski et al., 2026, pp. 17–20)]]

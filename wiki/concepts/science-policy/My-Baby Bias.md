@@ -8,7 +8,7 @@ aliases:
 summary: "刻画学术研究者在评估自身成果与同行外部成果时所展现出的系统性认知盲区。双盲对照实验显示学者在对比自身两篇论著时能理性挑选高引成果，但在自身成果与同行外部经典名作抉择时，压倒性地判定自身成果更重要且更具相关性，这一心理偏误确立了引文网络作为去中心化客观评价尺度的制度必要性（Radicchi et al., 2017; Wang & Barabási, 2021）。"
 type: concept
 domain: "science-policy"
-related_count: 18
+related_count: 19
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -18,6 +18,7 @@ tags:
   - theme/academic-evaluation
   - theme/cognitive-bias
 related_concepts:
+  - "[[Cognitive Bias]]"
   - "[[Document]]"
   - "[[Collective Intelligence]]"
   - "[[Blind Spot in Observation]]"
@@ -45,13 +46,13 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-10-31"
-updated: 2026-11-03
+updated: 2026-12-08
 ---
 
 ---
 
 > [!def] My-Baby Bias
-> 自子情结（My-Baby Bias，亦称学者成果自恋偏误）是指科研人员在评价学术成果的科学重要性与学术关联度时，对自身产出的论著存在系统性主观高估与盲目偏爱的认知偏差。该现象由网络科学与[[Bibliometric Analysis|科学计量学]]者[[Argument_Wang_Barabasi_2021_Cambridge_Unit07|拉迪基等人]]（Radicchi et al., 2017）通过大规模双盲对照实验首次测定并形式化界定。其实验揭示：当学者仅在自己完成的两篇成果间比对时，能够客观理性地选择被引频次更高的论著作为自身代表作；但当被要求在自身论著与同行外部论著之间做出抉择时，学者表现出压倒性的自我偏好，即便外部参照成果是被引数千次且高出自身数个数量级的全领域殿堂级名作。这种犹如父母视自身孩子为无与伦比的心理投射，构成了个体学术评价的根本盲区，为科学共同体必须依托去中心化引文网络作为客观公共评价尺度提供了微观行为学解释。[[Argument_Wang_Barabasi_2021_Cambridge_Unit07|(Wang & Barabási, 2021, pp. 181–183)]]
+> 自子情结（My-Baby Bias，亦称学者成果自恋偏误）是指科研人员在评价学术成果的科学重要性与学术关联度时，对自身产出的论著存在系统性主观高估与盲目偏爱的[[Cognitive Bias|认知偏差]]。该现象由网络科学与[[Bibliometric Analysis|科学计量学]]者[[Argument_Wang_Barabasi_2021_Cambridge_Unit07|拉迪基等人]]（Radicchi et al., 2017）通过大规模双盲对照实验首次测定并形式化界定。其实验揭示：当学者仅在自己完成的两篇成果间比对时，能够客观理性地选择被引频次更高的论著作为自身代表作；但当被要求在自身论著与同行外部论著之间做出抉择时，学者表现出压倒性的自我偏好，即便外部参照成果是被引数千次且高出自身数个数量级的全领域殿堂级名作。这种犹如父母视自身孩子为无与伦比的心理投射，构成了个体学术评价的根本盲区，为科学共同体必须依托去中心化引文网络作为客观公共评价尺度提供了微观行为学解释。[[Argument_Wang_Barabasi_2021_Cambridge_Unit07|(Wang & Barabási, 2021, pp. 181–183)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 标识研究者在权衡自身智力产出与外部同行智力产出时存在的非理性自我中心偏爱机制。

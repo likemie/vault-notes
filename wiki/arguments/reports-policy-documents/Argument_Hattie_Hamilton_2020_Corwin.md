@@ -7,7 +7,7 @@ title: "Argument_Hattie_Hamilton_2020_Corwin"
 argument_key: "Argument_Hattie_Hamilton_2020_Corwin"
 argument_display_title: "Real gold versus fool's gold: The Visible Learning methodology for finding what works best in education"
 argument_kind: "report"
-argument_related_count: 77
+argument_related_count: 75
 argument_related_level: 7
 argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -19,8 +19,8 @@ citation: "Hattie, J., & Hamilton, A. (2020). Real gold versus fool's gold: The 
 year: 2020
 doi: ""
 citation_aliases:
-  - "Hattie & Hamilton, 2020"
-  - "Hattie and Hamilton (2020)"
+  - "Hattie & Hamilton, 2020b"
+  - "Hattie and Hamilton (2020b)"
 isbn: ""
 tags:
   - visible-learning
@@ -41,7 +41,6 @@ related_concepts:
   - "[[Construct]]"
   - "[[Reliability]]"
   - "[[Whole Language]]"
-  - "[[Peidu]]"
   - "[[Constructivist Paradigm]]"
   - "[[Literature Review]]"
   - "[[Publication Bias]]"
@@ -50,7 +49,6 @@ related_concepts:
   - "[[Hawthorne Effect]]"
   - "[[Wisdom of Crowds]]"
   - "[[Wicked Problem]]"
-  - "[[Champ]]"
   - "[[Research Utilization]]"
   - "[[Zone of Desired Effects]]"
   - "[[Null Hypothesis]]"
@@ -189,7 +187,7 @@ updated: "2026-12-08"
 > [!sub-claim] 1. 教育不像医疗和航空那样错一次就致命，导致课堂里几乎什么做法都显得多少管点用
 >
 > [!contrast-table] 跨行业风险问责与实践规程对比（pp. 3–4）
-> 与医疗和航空业依托标准化规程防范即时死亡风险不同，教育课堂中大多数干预都能带来一定正向变化 (Hattie, 2009)，不良教学的负面后果滞后且归因分散，导致教育界长期在自然拼读与[[Whole Language|全语言]]阅读、智力测验、家长[[Peidu|陪读]]等议题上反复摇摆。
+> 与医疗和航空业依托标准化规程防范即时死亡风险不同，教育课堂中大多数干预都能带来一定正向变化 (Hattie, 2009)，不良教学的负面后果滞后且归因分散，导致教育界长期在自然拼读与[[Whole Language|全语言]]阅读、智力测验、家长陪读等议题上反复摇摆。
 >
 > | 行业领域 | 标准化实践规程 | 失败风险与归因结构 |
 > |---|---|---|
@@ -246,7 +244,7 @@ updated: "2026-12-08"
 > [!proc] 六步教育实施科学循环（pp. 11–12）
 > 元分析站在高梯顶端回答什么最有效，却很少提供逐步落地的课堂配方。借鉴[[Michael Barber|迈克尔·巴伯]]（Michael Barber）的交付学 (Barber et al., 2011) 并在澳大利亚北领地与斯堪的纳维亚系统级改进项目中反复试错，元分析提供做什么的高概率选项，实施协议则提供怎么做的迭代检验：
 >
-> 1. **识别[[Wicked Problem|棘手问题]]** 确定[[Champ|场域]]内足够多成员有热情共同解决的棘手问题（wicked issues）。
+> 1. **识别[[Wicked Problem|棘手问题]]** 确定场域内足够多成员有热情共同解决的棘手问题（wicked issues）。
 > 2. **构建多重[[Theory of Change|变革理论]]** 从问题出发建立因果回路，推演多种可能导向解决路径的干预与策略。
 > 3. **循证筛选更优赌注** 运用包括元分析在内的研究数据淘汰弱假设，聚焦胜算更高的干预方案。
 > 4. **落地实施优选方案** 在真实学校与课堂情境中启动并执行所选干预。

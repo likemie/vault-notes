@@ -7,10 +7,10 @@ aliases:
 summary: "大学生活组织实践的理想类型模式，指学生因习性滞后与文化性知识匮乏，缺乏长远目标定位，依循直觉旧习与机械苦学应对大学挑战的行动图式。"
 type: concept
 domain: "sociology-of-education"
-related_count: 36
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 40
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 tags:
   - intuition-dependent-mode
   - higher-education
@@ -27,8 +27,10 @@ related_concepts:
   - "[[Goal-Controlled Mode]]"
   - "[[Cultural Capital]]"
   - "[[Habitus]]"
+  - "[[Student Attitude]]"
   - "[[Tacit Knowledge]]"
   - "[[Academic Engagement]]"
+  - "[[Cognitive Bias]]"
   - "[[Social Engagement]]"
   - "[[The Sublime]]"
   - "[[The Shock of the Elite]]"
@@ -36,6 +38,7 @@ related_concepts:
   - "[[Professional Interest]]"
   - "[[Continuous Doctoral Training]]"
   - "[[First-Generation College Student]]"
+  - "[[Summer Vacation Length]]"
   - "[[Symbolic Boundary]]"
   - "[[Enculturation]]"
   - "[[Comparative Education as a Cross-Sectional Area]]"
@@ -54,6 +57,7 @@ related_instruments: []
 related_persons:
   - "[[Yajun Zheng]]"
   - "[[Pierre Bourdieu]]"
+  - "[[Diane Reay]]"
 related_facts:
   - "[[Gaokao]]"
   - "[[Recommendation-Based Graduate Admission System]]"
@@ -65,7 +69,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-08
-updated: 2026-11-17
+updated: 2026-12-08
 ---
 
 ---
@@ -95,7 +99,7 @@ updated: 2026-11-17
 > | **目标状态** | 无意识的无目标状态，缺乏长程定位 | 入学早期前置确立明确目标 | 明确拒绝确立目标或放弃学业目标 |
 > | **场域规则认知** | 缺乏大学常识，困于成文字面规则 | 洞悉制度性与非制度性潜规则 | 漠视或不关心场域评价规则 |
 > | **日常投入方式** | 机械沿袭高中应试苦学，平均用力 | 针对出路需求策略性分配精力 | 减少或逃避课程与课外投入 |
-> | **道德自我认同** | 标榜老实本分、纯真无邪，鄙弃套路 | 标榜机巧负责、自主独立，追求有趣 | 采取消极逃避或虚无主义态度 |
+> | **道德自我认同** | 标榜老实本分、纯真无邪，鄙弃套路 | 标榜机巧负责、自主独立，追求有趣 | 采取消极逃避或虚无主义[[Student Attitude\|态度]] |
 > | **行动后果** | 付出大量汗水但难以转化为出路优势 | 付出的努力高效变现为累积优势 | 学业掉队或面临退学风险 |
 
 ---
@@ -103,7 +107,7 @@ updated: 2026-11-17
 > [!feature] 核心要素
 > - **无目标状态与定位迟缓** 入学初期缺乏长远生涯规划，盲从随大流，往往直到大三下学期甚至大四面临毕业时才仓促应对出路。[[Argument_Zheng_2023_ShanghaiSanlian_Ch03|(郑雅君, 2023, pp. 70–71)]]
 > - **场域潜规则与文化常识盲区** 缺乏对绩点权重、[[Recommendation-Based Graduate Admission System|保研]]推免机制、名企实习门槛及导师圈层等[[Tacit Knowledge|隐性知识]]的认知，处于长期的去陌生化未完成状态。
-> - **[[Academic Engagement|学业投入]]的认知偏差与苦学困境** 陷入成绩无用论盲目选课导致大一掉队关上推免门槛（初晓、牛铭），或将成绩视作唯一证明而在及格线苦战消磨信心（禹海、高翔），或道德清高拒斥选课技巧但实际学习游离缺乏长程目标。[[Argument_Zheng_2023_ShanghaiSanlian_Ch04|(郑雅君, 2023, 第四章)]]
+> - **[[Academic Engagement|学业投入]]的[[Cognitive Bias|认知偏差]]与苦学困境** 陷入成绩无用论盲目选课导致大一掉队关上推免门槛（初晓、牛铭），或将成绩视作唯一证明而在及格线苦战消磨信心（禹海、高翔），或道德清高拒斥选课技巧但实际学习游离缺乏长程目标。[[Argument_Zheng_2023_ShanghaiSanlian_Ch04|(郑雅君, 2023, 第四章)]]
 > - **[[Social Engagement|社会性投入]]的三重结构性壁垒** 面临思想资源与名校都市流行语码脱节的互动壁垒（大成“下载语言包”隐喻）、软件技能生疏诱发的本领恐慌与弃疗抑郁（冰倩），以及习惯独立硬扛不愿求助导致的社会网络匮乏与出路随大流（禹海）。
 > - **道德[[The Sublime|崇高]]感与策略拒斥（老实淳朴）** 倾向于将追求纯粹学问赋予崇高光环，将策略性选课、联络导师等有效行动贬斥为动机不纯与投机钻营。
 > - **弱势家庭的无奈放手** 父母未受过高等教育，完全缺乏指导子女专业填报与出路决策的能力，其放手实为信息极度匮乏下的被动退缩。
@@ -133,7 +137,7 @@ updated: 2026-11-17
 > **习性滞后与出路机遇错失机制** 原初习性与精英大学场域规则的严重脱节，使弱势学子的辛勤汗水难以转化为出路优势。
 
 > [!claim] Zheng, Y.; Bourdieu, P.
-> **习性滞后引发的后知后觉代价** 依据布迪厄的习性滞后理论，直觉依赖者对竞争规则的理解往往比优势同辈晚一至两年。禹海（山西矿工家庭）大一时仅以考分排名前 30%–40% 为目标，大三在毫无求职准备下仓促选择推免[[Continuous Doctoral Training|直博]]，随后陷入长周期科研迷茫；冰倩（湖南农村[[First-Generation College Student|第一代大学生]]）误信及格万岁传闻，直到大三才惊觉绩点重要性已无力回天，最终在考研以微弱分差落榜后被迫延期毕业，暴露出制度常识匮乏带来的沉重代价（pp. 67–69, 70–71）。第四章进一步证实，生涯目标清晰者早在大二暑期即开展定向投入，目标模糊者迟至大三暑期才仓促谋划，整整相差一年的关键时间差导致依赖者在推免、实习与求职中全面陷入被动（第四章）。[[Argument_Zheng_2023_ShanghaiSanlian_Ch03|(郑雅君, 2023, pp. 67–69, 70–71)]]; [[Argument_Zheng_2023_ShanghaiSanlian_Ch04|(郑雅君, 2023, 第四章)]]
+> **习性滞后引发的后知后觉代价** 依据布迪厄的习性滞后理论，直觉依赖者对竞争规则的理解往往比优势同辈晚一至两年。禹海（山西矿工家庭）大一时仅以考分排名前 30%–40% 为目标，大三在毫无求职准备下仓促选择推免[[Continuous Doctoral Training|直博]]，随后陷入长周期科研迷茫；冰倩（湖南农村[[First-Generation College Student|第一代大学生]]）误信及格万岁传闻，直到大三才惊觉绩点重要性已无力回天，最终在考研以微弱分差落榜后被迫延期毕业，暴露出制度常识匮乏带来的沉重代价（pp. 67–69, 70–71）。第四章进一步证实，生涯目标清晰者早在大二[[Summer Vacation Length|暑期]]即开展定向投入，目标模糊者迟至大三暑期才仓促谋划，整整相差一年的关键时间差导致依赖者在推免、实习与求职中全面陷入被动（第四章）。[[Argument_Zheng_2023_ShanghaiSanlian_Ch03|(郑雅君, 2023, pp. 67–69, 70–71)]]; [[Argument_Zheng_2023_ShanghaiSanlian_Ch04|(郑雅君, 2023, 第四章)]]
 
 ---
 
@@ -166,7 +170,7 @@ updated: 2026-11-17
 > [!dev-timeline] 概念演变
 > - **1964 — 布迪厄《继承人》中的应试专精者** 布迪厄指出处于不利地位的学生在高等教育中深陷考试专精状态，除应付眼前考试外忽视了其他出路准备，构成直觉依赖模式的原型。[[Argument_Zheng_2023_ShanghaiSanlian_Ch03|(Bourdieu & Passeron, 1979)]]
 > - **1980 — 布迪厄《实践感》确立习性滞后理论** 皮埃尔·布迪厄正式阐明习性滞后（habitus hysteresis），揭示行动倾向与客观机遇之间的时间差，为解释依赖者的后知后觉奠定理论基石。
-> - **2009 — Diane Reay 提出精英休克** 戴安娜·雷等刻画工人阶层学子进入精英名校时面临的文化震荡与如鱼离水体验。
+> - **2009 — [[Diane Reay]] 提出精英休克** 戴安娜·雷等刻画工人阶层学子进入精英名校时面临的文化震荡与如鱼离水体验。
 > - **2014–2017 — 顶尖高校田野反思与概念发现** 郑雅君在首轮 38 名优等生[[In-depth Interview|深度访谈]]中，惊觉部分学生的毕业出路更多表现为对处境的被动顺应，打破了优等生必然主动理性的预设。
 > - **2023 — 《金榜题名之后》系统[[Operationalization|操作化]]与亚类型拓展** 正式确立直觉依赖模式；第四章深入剖析直觉依赖者在学业投入与课外社会性投入上的具体行动困境与习性转变路径（表 4），后续章节结合价值信念维度进一步细化为[[Lost Mode|迷失无从者]]与[[Value Conformist Mode|价值归顺者]]两种亚类型。
 

@@ -10,7 +10,7 @@ aliases:
 summary: "超越基础事实再认与机械程序算法的复杂心智加工能力，植根于布鲁姆认知目标分类学高阶层级并涵盖批判性思维、问题解决、元认知、协作与创造力"
 type: concept
 domain: "competency-and-assessment"
-related_count: 94
+related_count: 99
 related_level: 9
 related_stars: "💎💎💎"
 related_color: "#ddd6fe"
@@ -27,6 +27,7 @@ related_concepts:
   - "[[Computational Thinking]]"
   - "[[Problem Solving]]"
   - "[[Metacognition]]"
+  - "[[Instructional Design]]"
   - "[[Evaluation Research]]"
   - "[[Self-control]]"
   - "[[Man-Computer Symbiosis]]"
@@ -41,11 +42,13 @@ related_concepts:
   - "[[Working Memory]]"
   - "[[Strategy Monitoring]]"
   - "[[Reliability]]"
+  - "[[Cognitive Bias]]"
   - "[[Heterogeneity]]"
   - "[[Constructed Knowledge]]"
   - "[[Constructivist Paradigm]]"
   - "[[Cooperative Learning]]"
   - "[[Academic Achievement]]"
+  - "[[Student Attitude]]"
   - "[[Jigsaw]]"
   - "[[Graphic Organizer]]"
   - "[[Mind Mapping]]"
@@ -68,6 +71,8 @@ related_concepts:
   - "[[Open-Mindedness]]"
   - "[[21st Century Skills and Competencies Discourse]]"
   - "[[Knowledge Production]]"
+  - "[[Curricular Form]]"
+  - "[[Discourse]]"
   - "[[Epistemic Agency]]"
   - "[[Web-Based Learning]]"
   - "[[Dependent Variable]]"
@@ -123,7 +128,7 @@ related_arguments:
   - "[[Argument_Bouckaert_2023_OECD]]"
 status: active
 created: 2026-08-24
-updated: 2026-11-18
+updated: 2026-12-08
 ---
 
 ---
@@ -133,7 +138,7 @@ updated: 2026-11-18
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 学生对已有信息和经验进行深层重构、逻辑推论、批判审视与综合创新的复杂高级心智加工体系。
-> - **用途** 帮助教学设计与教育[[Evaluation Research\|评价研究]]者超越低阶事实回忆和标准化机械应试，精准培育与测度面向21世纪知识社会的核心认知素养。
+> - **用途** 帮助[[Instructional Design|教学设计]]与教育[[Evaluation Research\|评价研究]]者超越低阶事实回忆和标准化机械应试，精准培育与测度面向21世纪知识社会的核心认知素养。
 > - **边界** 高阶思维技能不等于脱离具体学科知识的空洞逻辑游戏，亦不同于遵循明确公式步骤的常规熟练运算。
 
 > [!citation-card] 经典界定与当代操作化表述
@@ -167,7 +172,7 @@ updated: 2026-11-18
 > [!feature] 高阶思维技能五维核心分类框架（Resnick, 1987; McLoughlin & Mynard, 2009; Liu et al., 2024）
 > - **[[Problem Solving\|问题解决]]（Problem Solving）** 在目标模糊、信息不完备且路径非唯一的劣构情境中，自主规划、假设检验、动态监控与迭代推进解决路径的实践认知能力。
 > - **[[Metacognition\|元认知]]（Metacognition）** 对自身认知加工过程的自我意识、[[Strategy Monitoring|策略监控]]、执行评估与动态调整能力，是防止思维停留在盲目试错的关键中枢。
-> - **[[Critical Thinking\|批判性思维]]（Critical Thinking）** 审视论据[[Reliability\|可靠性]]、识别逻辑谬误与认知偏误、抵御情感煽动并基于充足证据形成独立主张的理性反思品质。
+> - **[[Critical Thinking\|批判性思维]]（Critical Thinking）** 审视论据[[Reliability\|可靠性]]、识别逻辑谬误与[[Cognitive Bias|认知偏误]]、抵御情感煽动并基于充足证据形成独立主张的理性反思品质。
 > - **团队协作（Collaboration）** 在[[Heterogeneity\|异质性]]同伴互动中交流观点、应对认知冲突、协商共识并协同[[Constructed Knowledge\|建构知识]]的社会化高阶认知过程。
 > - **[[Creativity\|创造力]]与创新发展（Creativity / Innovation）** 整合跨领域信息碎片、重构概念框架、构想新颖解决方案或生成全新思想产品的生成性心智能力。[[Argument_Unal_2026_JECR\|(Ünal et al., 2026, pp. 1365–1366)]]
 
@@ -202,7 +207,7 @@ updated: 2026-11-18
 > **认知冲突、观点阐释与社会协商的思维激发机制** 探讨[[Heterogeneity\|异质性]]同伴互动中的观点辩护、质疑反驳与协同建构如何促使学生从被动吸收走向深度高阶思维加工。
 
 > [!claim] [[Argument_Gungor_2026_CP\|Güngör et al. (2026)]]
-> **合作互动对高阶思维的突出提升** [[Meta-meta-analysis\|二阶元分析]]（Second-Order [[Meta-analysis]]，SOMA）实证检验表明，[[Cooperative Learning\|合作学习]]教学干预对学生高阶思维技能（涵盖[[Critical Thinking\|批判性思维]]、[[Creativity\|创造性]]思维与[[Problem Solving\|复杂问题解决]]）表现出高度显著的正向促进效应（$ES = 0.76, 95\%\text{ CI} = [0.42, 1.11], k = 4$），在所有具体学习产出类型中[[Effect Size\|效应量]]位居首位（高于常规[[Academic Achievement\|学业成就]] $ES = 0.71$ 与情感态度 $ES = 0.51$）。在[[Jigsaw\|拼图法]]（Jigsaw）与小组调查等具体模式中，组员必须向他人解释复杂概念、应对同伴质疑并整合多元观点，这一社会建构过程直接诱发了认知冲突与深度反思，显著超越了传统讲授式教学对高阶思维发展的局限。[[Argument_Gungor_2026_CP\|(Güngör et al., 2026, pp. 8–9)]]
+> **合作互动对高阶思维的突出提升** [[Meta-meta-analysis\|二阶元分析]]（Second-Order [[Meta-analysis]]，SOMA）实证检验表明，[[Cooperative Learning\|合作学习]]教学干预对学生高阶思维技能（涵盖[[Critical Thinking\|批判性思维]]、[[Creativity\|创造性]]思维与[[Problem Solving\|复杂问题解决]]）表现出高度显著的正向促进效应（$ES = 0.76, 95\%\text{ CI} = [0.42, 1.11], k = 4$），在所有具体学习产出类型中[[Effect Size\|效应量]]位居首位（高于常规[[Academic Achievement\|学业成就]] $ES = 0.71$ 与情感[[Student Attitude|态度]] $ES = 0.51$）。在[[Jigsaw\|拼图法]]（Jigsaw）与小组调查等具体模式中，组员必须向他人解释复杂概念、应对同伴质疑并整合多元观点，这一社会建构过程直接诱发了认知冲突与深度反思，显著超越了传统讲授式教学对高阶思维发展的局限。[[Argument_Gungor_2026_CP\|(Güngör et al., 2026, pp. 8–9)]]
 
 ---
 
@@ -287,7 +292,7 @@ updated: 2026-11-18
 > - **1980 年代 认知科学转向与思维教学运动** Resnick（1987）系统阐述“教育与学习思考”，明确高阶思维的非算法性、复杂性与自我调节属性，推动思维技能显性教学与[[Metacognition\|元认知]]研究兴起。
 > - **2001 年 [[Bloom's Taxonomy\|布鲁姆分类学]]二维修订** Anderson & Krathwohl 对分类学进行重构（知识维度 $\times$ 认知过程维度），将“创造”（Create）置于认知过程最高层级，突出[[Knowledge Production\|知识生成]]的综合性。
 > - **2010 年代 [[Computational Thinking\|计算思维]]与多维技能拓展** Korkmaz et al. (2017) 研制[[Computational Thinking Scale\|计算思维量表]]（CTS），将算法思维、[[Critical Thinking\|批判性思维]]、[[Problem Solving\|问题解决]]与[[Creativity\|创造力]]整合为可测量的技术高阶认知[[Construct\|构念]]。
-> - **2015 年 官方高阶思维倡议的阶层化课程形态分流** [[Argument_Lim_2015_CurricInq|Lim and Apple (2015)]] 揭示高阶思维政策话语在落地过程中受制于微观课程形态，在精英学校培育探究掌控理性，而在普通学校被窄化为标准化解题技术，暴露了高阶思维倡议的阶层分化与再生产机制。
+> - **2015 年 官方高阶思维倡议的阶层化[[Curricular Form|课程形态]]分流** [[Argument_Lim_2015_CurricInq|Lim and Apple (2015)]] 揭示高阶思维政策[[Discourse|话语]]在落地过程中受制于微观课程形态，在精英学校培育探究掌控理性，而在普通学校被窄化为标准化解题技术，暴露了高阶思维倡议的阶层分化与再生产机制。
 > - **2019 年 全球南方大样本课堂高阶思维观测规程与实证基准确立** [[World Bank|世界银行]]发布 Teach 工具，将高阶思维（批判性思维）[[Operationalization|操作化]]为“开放式提问—认知任务—思维阐释与论证”三阶行为锚定指标，在四国实测中揭示了高阶思维在发展中国家基础教育课堂中处于得分最低的结构性洼地。[[Argument_WorldBank_2019_Teach\|(World Bank Group, 2019)]]
 > - **2020 年代 21世纪[[21st Century Skills and Competencies Discourse\|核心素养]]与二阶证据确证** [[Meta-meta-analysis\|二阶元分析]]相继证实[[Constructivist Paradigm\|建构主义]][[Cooperative Learning\|合作学习]]（$ES = 0.76$）与人工智能技术支架（$ES = 0.63$）对高阶思维的显著促进效应，确立了宏观证据基准。[[Argument_Gungor_2026_CP\|(Güngör et al., 2026)]]; [[Argument_Unal_2026_JECR\|(Ünal et al., 2026)]]
 > - **2025 年 认知加工深度级差与算法心智适配模型确立** [[Argument_Chen_Cheung_2025_ERR\|Chen and Cheung (2025)]] 揭示技术效应从表层语言向高阶思维及元认知单调递减规律（$g^+ = 0.580 \to 0.078$）；[[Argument_Zhao_2025_JIntell\|Zhao et al. (2025)]] 综合 29 项实验确立生成式 AI 促进高阶思维总体中等偏大基准（$g = 0.609$），解构出“问题解决（$0.745$）$>$ 批判性思维（$0.691$）$>$ 创造力（$0.444$）”的结构性级差，并揭示[[Self-Regulated Learning\|自主调节学习]]能力（$Q_b = 40.962$）与 8–16 周倒 U 型周期对抵御[[Cognitive Offloading\|认知外包]]的决定性边界。

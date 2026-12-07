@@ -10,7 +10,7 @@ summary: "由多位评判者各自估计最低可接受水平者在每个二分�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 7
+method_related_count: 8
 method_related_level: 0
 method_related_stars: "☆"
 method_related_color: "#dcfce7"
@@ -26,6 +26,7 @@ related_concepts:
   - "[[Unit of Analysis]]"
   - "[[Epistemology]]"
   - "[[Professional Judgment]]"
+  - "[[Cognitive Bias]]"
 related_methods:
   - "[[Ebel Method]]"
   - "[[Multiple-Choice Questions]]"
@@ -34,7 +35,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-07-25
-updated: 2026-10-29
+updated: 2026-12-08
 ---
 
 ---
@@ -87,7 +88,7 @@ updated: 2026-10-29
 > [!method-limits] 方法局限
 > - **主观性依赖** 切分分数的质量完全取决于评判者的专业资质和判断过程——不同组评判者可能产生不同的切分分数
 > - **单维度局限** Angoff 方法只考虑**难度**一个维度，不考虑项目的相关性或重要性（Ebel 方法对此做了改进）
-> - **评判者认知偏差** 评判者可能在不同项目上使用不一致的判断标准；评判者的信心水平和风险偏好影响估计
+> - **评判者[[Cognitive Bias|认知偏差]]** 评判者可能在不同项目上使用不一致的判断标准；评判者的信心水平和风险偏好影响估计
 > - **可错性** 作为基于人类主观判断的方法，Angoff 切分分数始终是可错的，不应被当作"正确"答案
 
 ---

@@ -7,7 +7,7 @@ aliases:
 summary: "以预设的身体与感官常态为标准、将“健全”与“残障”划分为截然对立的二元本体论区域并系统性排斥非规范感知与存在方式的社会话语与制度规范；在教育治理中，常通过视觉中心主义与标准化成果指标抹除多元学习者的认识论与存在论空间。"
 type: concept
 domain: "sociology-of-education"
-related_count: 11
+related_count: 19
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"

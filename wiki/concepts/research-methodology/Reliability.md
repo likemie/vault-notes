@@ -8,7 +8,7 @@ aliases:
 summary: "研究工具、数据和发现在跨时间、跨工具和跨受访者群体上的一致性、可依赖性与可复制性，是效度的必要非充分条件。量化研究中体现为稳定性、等值性与内部一致性三种形式；质性研究中转化为对自然情境的忠实记录与多观察者解释的可依赖性。在跨国测评中，过度追求统计信度常对构念效度与本土教育本体论构成压制。"
 type: concept
 domain: "research-methodology"
-related_count: 77
+related_count: 78
 related_level: 7
 related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
@@ -28,6 +28,7 @@ related_concepts:
   - "[[Construct]]"
   - "[[Theoretical Standpoint]]"
   - "[[Lean Production]]"
+  - "[[Cognitive Bias]]"
   - "[[Space of Equivalence]]"
   - "[[Ontology]]"
   - "[[Transnational Education]]"
@@ -101,7 +102,7 @@ related_theories:
 confidence: high
 status: active
 created: 2026-06-23
-updated: 2026-12-06
+updated: 2026-12-08
 ---
 
 ---
@@ -167,7 +168,7 @@ updated: 2026-12-06
 > - **对自然生活情境的忠实记录（Fidelity to Natural Context）** 质性研究的操作性信度体现为研究者记录的数据与被探究自然情境中实际发生内容的一致契合程度。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch10|(Cohen et al., 2011, Ch. 10, pp. 204–207)]]; Bogdan and Biklen (1992, p. 48)
 > - **自然主义情境中的要素可复现性** LeCompte and Preissle (1993, pp. 332–334) 指出，机械照搬量化变量控制假设会破坏现象的自然发生与[[Ecological Validity|生态效度]]；质性研究应努力在研究者角色位置、受访者选择条件、社会背景特征、分析[[Construct|构念]]设定以及资料收集规程五大维度保持透明，保障研究过程可被同行检验与追踪。同上
 > - **解释多元性与多视角互补** 质性信度承认社会现实的多层次属性。正如英国汽车制造厂的实证研究所示，不同学者基于不同[[Theoretical Standpoint|理论透镜]]分别揭示出[[Lean Production|精益生产]]的“灵活性合作”与“严密规训监控”两种真实状态（Wickens, 1987; Garrahan & Stewart, 1992），两类可靠解释并存展现了立体的社会生活全貌。同上
-> - **多分析者交叉盲审规程（Inter-coder Dependability）** 依托详尽透明的[[Thematic Analysis|主题分析]]类目表，组织多名研究者对原始访谈与文本开展独立交叉编码与编码员间信度检验，能够在保留情境丰富性的同时消除个人认知偏误，确立跨案例分析的可依赖性。[[Argument_Liu_2025_IndHE|(Liu et al., 2025, p. 190)]]
+> - **多分析者交叉盲审规程（Inter-coder Dependability）** 依托详尽透明的[[Thematic Analysis|主题分析]]类目表，组织多名研究者对原始访谈与文本开展独立交叉编码与编码员间信度检验，能够在保留情境丰富性的同时消除个人[[Cognitive Bias|认知偏误]]，确立跨案例分析的可依赖性。[[Argument_Liu_2025_IndHE|(Liu et al., 2025, p. 190)]]
 
 > [!logic-map]- 要素关系
 > ```mermaid

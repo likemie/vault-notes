@@ -4829,10 +4829,28 @@
       "title": "Argument_Hartong_2018_GSE",
       "year": "2018"
     },
-    "Hattie & Hamilton, 2020": {
+    "Hattie & Hamilton, 2020a": {
       "aliases": [
-        "Hattie & Hamilton, 2020",
-        "Hattie and Hamilton (2020)"
+        "Hattie & Hamilton, 2020a",
+        "Hattie and Hamilton (2020a)"
+      ],
+      "argument": "Argument_Hattie_Hamilton_2020_AsGoodAsGold",
+      "authors": [
+        "[[John Hattie|Hattie, J.]]",
+        "Hamilton, A."
+      ],
+      "citation": "Hattie, J., & Hamilton, A. (2020). As good as gold? Why we focus on the wrong drivers in education. Corwin.",
+      "doi": "",
+      "isbn": "978-1-5443-9529-6",
+      "path": "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_AsGoodAsGold.md",
+      "source_language": "en",
+      "title": "Argument_Hattie_Hamilton_2020_AsGoodAsGold",
+      "year": "2020"
+    },
+    "Hattie & Hamilton, 2020b": {
+      "aliases": [
+        "Hattie & Hamilton, 2020b",
+        "Hattie and Hamilton (2020b)"
       ],
       "argument": "Argument_Hattie_Hamilton_2020_Corwin",
       "authors": [
@@ -4932,10 +4950,28 @@
       "title": "Argument_Hattie_2017_SLM",
       "year": "2017"
     },
-    "Hattie and Hamilton (2020)": {
+    "Hattie and Hamilton (2020a)": {
       "aliases": [
-        "Hattie & Hamilton, 2020",
-        "Hattie and Hamilton (2020)"
+        "Hattie & Hamilton, 2020a",
+        "Hattie and Hamilton (2020a)"
+      ],
+      "argument": "Argument_Hattie_Hamilton_2020_AsGoodAsGold",
+      "authors": [
+        "[[John Hattie|Hattie, J.]]",
+        "Hamilton, A."
+      ],
+      "citation": "Hattie, J., & Hamilton, A. (2020). As good as gold? Why we focus on the wrong drivers in education. Corwin.",
+      "doi": "",
+      "isbn": "978-1-5443-9529-6",
+      "path": "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_AsGoodAsGold.md",
+      "source_language": "en",
+      "title": "Argument_Hattie_Hamilton_2020_AsGoodAsGold",
+      "year": "2020"
+    },
+    "Hattie and Hamilton (2020b)": {
+      "aliases": [
+        "Hattie & Hamilton, 2020b",
+        "Hattie and Hamilton (2020b)"
       ],
       "argument": "Argument_Hattie_Hamilton_2020_Corwin",
       "authors": [

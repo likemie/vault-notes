@@ -11,10 +11,10 @@ title: "Argument_Wang_Barabasi_2021_Cambridge_Unit11"
 argument_key: "Argument_Wang_Barabasi_2021_Cambridge_Unit11"
 argument_display_title: "The Science of Science"
 argument_kind: "book-chapter"
-argument_related_count: 49
-argument_related_level: 4
-argument_related_stars: "💎⭐"
-argument_related_color: "#fef3c7"
+argument_related_count: 50
+argument_related_level: 5
+argument_related_stars: "💎⭐⭐"
+argument_related_color: "#fecdd3"
 book_title: "The Science of Science"
 publisher: "Cambridge University Press"
 year: 2021
@@ -29,6 +29,7 @@ tags:
   - theme/research-methodology
   - theme/science-policy
 related_concepts:
+  - "[[Cognitive Bias]]"
   - "[[Survivorship Bias]]"
   - "[[Early-Career Researchers]]"
   - "[[Altmetrics]]"
@@ -89,13 +90,13 @@ sources:
 part_of: "[[Argument_Wang_Barabasi_2021_Cambridge]]"
 status: active
 created: "2026-10-31"
-updated: 2026-11-20
+updated: 2026-12-08
 ---
 
 ---
 
 > [!question]
-> 科学学研究长期重度依赖已发表成果与累积引文数据，这种以胜出样本为主导的数据生成机制带来了怎样的系统性认知偏差？研究者如何获取未发表手稿、未获授权专利与失败资助申请的全量底层过程数据，从而打破[[Survivorship Bias|幸存者偏差]]？在学术生涯早期遭遇基金申请惜败的[[Early-Career Researchers|青年学者]]，其长期科研产出与系统内留存率呈现出怎样的演化分化轨迹？手稿遭受期刊初审拒稿的挫折经历，为何反而在实证上提升了最终刊发成果后续的被引表现？在学术界试图突破单纯以引文为核心的评价尺度时，[[Altmetrics|替代计量学]]（Altmetrics）在捕捉早期公共注意力与防范虚假刷量博弈之间具有怎样的双重属性？基础科学研究究竟在多大程度上直接或间接渗透进工业界的专利发明？面对[[Multiple Regression|多元回归]]中难以消除的不可观测混杂[[Variable|变量]]，微观计量经济学[[Credibility Revolution|可信性革命]]引入的[[Randomised Controlled Trials|随机对照试验]]与准实验断点设计如何确立严格[[Causality|因果推断]]？因果识别的高确定性与宏观科学政策的[[External Validity|可推广性]]之间存在怎样的内在张力？作为跨学科前沿领域，科学学应当如何整合观察性建模与实验检验，确立属于全学科、由全学科构建并服务于全学科的未来发展[[Paradigm|范式]]？
+> 科学学研究长期重度依赖已发表成果与累积引文数据，这种以胜出样本为主导的数据生成机制带来了怎样的系统性[[Cognitive Bias|认知偏差]]？研究者如何获取未发表手稿、未获授权专利与失败资助申请的全量底层过程数据，从而打破[[Survivorship Bias|幸存者偏差]]？在学术生涯早期遭遇基金申请惜败的[[Early-Career Researchers|青年学者]]，其长期科研产出与系统内留存率呈现出怎样的演化分化轨迹？手稿遭受期刊初审拒稿的挫折经历，为何反而在实证上提升了最终刊发成果后续的被引表现？在学术界试图突破单纯以引文为核心的评价尺度时，[[Altmetrics|替代计量学]]（Altmetrics）在捕捉早期公共注意力与防范虚假刷量博弈之间具有怎样的双重属性？基础科学研究究竟在多大程度上直接或间接渗透进工业界的专利发明？面对[[Multiple Regression|多元回归]]中难以消除的不可观测混杂[[Variable|变量]]，微观计量经济学[[Credibility Revolution|可信性革命]]引入的[[Randomised Controlled Trials|随机对照试验]]与准实验断点设计如何确立严格[[Causality|因果推断]]？因果识别的高确定性与宏观科学政策的[[External Validity|可推广性]]之间存在怎样的内在张力？作为跨学科前沿领域，科学学应当如何整合观察性建模与实验检验，确立属于全学科、由全学科构建并服务于全学科的未来发展[[Paradigm|范式]]？
 
 > [!claim] 核心主张
 > 科学学研究的深入推进依赖于克服样本偏差、拓宽影响力界定以及完成由关联观察向严格因果推断的范式演进。在样本偏差层面，既有研究普遍依赖成功发表的论著与获批资助，陷入了系统性的[[Survivorship Bias|幸存者偏差]]。挖掘包含全量申请与被驳回记录的专利库与基金底表，证实早期挫折具有双向分化效应：尽管[[National Institutes of Health|美国国家卫生研究院]]（National Institutes of Health, NIH）基金申请惜败使青年学者永久流失率上升超过 10%，但坚守下来的青年学者在后续十年内发表成果的影响力显著超越当年的险胜同行；针对期刊投稿历史的大规模追踪同样证实被拒后重投的手稿在发表后展现出更高的引文表现。在评价维度层面，替代计量学（[[Altmetrics]]）能够即时反映社会公共注意力，但与学术引文相关性微弱且易受商业刷量博弈；专利与学术[[Document|文献]]的大规模跨界引用网络表明，80% 的已发表学术成果均能在引用链条上最终连接到产业专利，量化证实了基础研究对市场技术创新的广泛支撑。在方法论层面，微观计量经济学[[Credibility Revolution|可信性革命]]倡导的[[Randomised Controlled Trials|随机对照试验]]（Randomised Controlled Trial, RCT，如哈佛医学院面对面交流使合作概率提升 75%）与[[Regression Discontinuity Design|断点回归设计]]（Regression Discontinuity Design, RDD，属于准实验）为排除不可观测变量提供了因果标尺；然而因果识别技术所获结论主要适用于特定局部样本，宏观重大社会政策命题仍需观察性建模与因果实验的共生生态。打破传统学科界限，推动科学学成为扎根所有学科、汲取多元范式并服务于整体科学探索的综合性领域，是应对宏观复杂治理命题的必由之路。

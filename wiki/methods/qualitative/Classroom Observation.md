@@ -10,7 +10,7 @@ summary: "研究者或评价者深入真实或录制的课堂教学现场，依�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 52
+method_related_count: 58
 method_related_level: 5
 method_related_stars: "💎⭐⭐"
 method_related_color: "#dbeafe"
@@ -24,6 +24,8 @@ tags:
   - theme/teacher-evaluation
 related_concepts:
   - "[[Time on Task]]"
+  - "[[Effective Teaching]]"
+  - "[[Higher-Order Thinking Skills]]"
   - "[[Unit of Analysis]]"
   - "[[Discourse]]"
   - "[[Academic Achievement]]"
@@ -46,10 +48,13 @@ related_concepts:
   - "[[Classroom Management]]"
   - "[[Performativity]]"
   - "[[Hawthorne Effect]]"
+  - "[[Cognitive Bias]]"
   - "[[Class Size]]"
   - "[[Construct]]"
-  - "[[Effective Teaching]]"
   - "[[Learning Crisis]]"
+  - "[[Pedagogical Hybridity]]"
+  - "[[Reliability]]"
+  - "[[Proxies for Learning]]"
 related_theories: []
 related_methods:
   - "[[Inter-Rater Reliability]]"
@@ -80,11 +85,12 @@ related_facts:
   - "[[World Bank]]"
 related_arguments:
   - "[[Argument_WorldBank_2019_Teach]]"
+  - "[[Argument_Hattie_Hamilton_2020_AsGoodAsGold]]"
   - "[[Argument_Hogan_2013_ROE]]"
 confidence: high
 status: active
 created: 2026-10-15
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
@@ -94,11 +100,11 @@ updated: 2026-12-07
 
 > [!method-scope] 方法范围
 > - **研究对象** 教师教学指导实践、课堂支持性文化营造、学生[[Time on Task|任务在轨时间]]与专注度、师生提问与反馈循环、小组同伴协作及偶发纪律事件。
-> - **问题类型** 适合回答描述性问题（课堂中多少比例时间用于有效教学）、差异比较问题（不同资质教师在启发高阶思维上有何不同）以及预测与干预评价问题（特定教学实践如何预测学生学业增长）。
+> - **问题类型** 适合回答描述性问题（课堂中多少比例时间用于[[Effective Teaching|有效教学]]）、差异比较问题（不同资质教师在启发[[Higher-Order Thinking Skills|高阶思维]]上有何不同）以及预测与干预评价问题（特定教学实践如何预测学生学业增长）。
 > - **[[Unit of Analysis|分析单位]]** 课堂物理时段、独立观察片段（如 15 分钟切片）、瞬时定格快照、师生[[Discourse|话语]]互动回合（Exchanges）或被观察教师个体。
 > - **输出形式** 时间利用率比例、行为发生频次分布、高推论量规等级得分（1–5 分或 1–4 分）、质性现场笔记以及结构化诊断画像。
 
-> [!citation-card] 世界银行对教学观察穿透黑箱功能的核心定性
+> [!citation-card] [[World Bank|世界银行]]对教学观察穿透黑箱功能的核心定性
 > 课堂是整个教育系统中最核心的黑箱。实证证据一致表明，教师教学水平差异是决定学生[[Academic Achievement|学业表现]]最关键的校内因素；然而，教师的学历、教龄与执业考试等传统外在特征对实际教学成效的解释力微乎其微。唯有直接穿透教室表象，对微观师生互动展开系统、可靠的标准化观察，才能准确诊断教学短板并推动有针对性的实践改进。[[Argument_WorldBank_2019_Teach|(World Bank Group, 2019, pp. 2–3)]]
 >
 > *"Classrooms are the black box of education systems... Measuring teaching practices directly and reliably is essential to diagnose instructional gaps and guide targeted professional development."*
@@ -167,7 +173,7 @@ updated: 2026-12-07
 ---
 
 > [!method-limits] 方法局限
-> - **观察员认知偏误** 个人经验滤镜、[[Halo Effect|光环效应]]、首因效应、极端分回避及跨教师比照易严重破坏评分一致性。
+> - **观察员[[Cognitive Bias|认知偏误]]** 个人经验滤镜、[[Halo Effect|光环效应]]、首因效应、极端分回避及跨教师比照易严重破坏评分一致性；MET 项目显示单次单人观察的跨评分者分歧率达 50%，即使 5 名观察员观察 6 节课仍有 28% 错位率。[[Argument_Hattie_Hamilton_2020_AsGoodAsGold|(Hattie & Hamilton, 2020a, p. 13)]]
 > - **[[Hawthorne Effect|霍桑效应]]与[[Performativity|表演性]]失真** 外部观察员进入教室可能改变师生的常态互动，产生刻意迎合量规的短期表演行为。
 > - **大[[Class Size|班额]]情境下的测量死角** 在 60–100 人的超大班额中，后排与角落学生的学习状态极易被遮蔽漏判。
 > - **改进防范措施** 建立严格的视频双盲认证考试（通过率达标上岗）、推行双段独立观察设计并配套定点纠偏手册。
@@ -189,4 +195,5 @@ updated: 2026-12-07
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_WorldBank_2019_Teach|World Bank Group (2019)]] — 研制并验证开源标准化教学观察工具 Teach，确立双段独立观察与低推论时间快照加高推论行为评定的双轨技术架构。
-> - [[Argument_Hogan_2013_ROE|Hogan et al. (2013)]] — 结合课堂观察规程对新加坡 31 所中学 105 节中三数学与英语课堂进行高精度全覆盖观察与微观话语编码，实证检验教学杂糅、任务复杂性与师生对话结构（pp. 88–90）。
+> - [[Argument_Hogan_2013_ROE|Hogan et al. (2013)]] — 结合课堂观察规程对新加坡 31 所中学 105 节中三数学与英语课堂进行高精度全覆盖观察与微观话语编码，实证检验[[Pedagogical Hybridity|教学杂糅]]、任务复杂性与师生对话结构（pp. 88–90）。
+> - [[Argument_Hattie_Hamilton_2020_AsGoodAsGold|Hattie and Hamilton (2020a)]] — 区分二元/频次观察与整体质量评定的[[Reliability|信度]]边界，援引 MET 项目揭示四类认知偏误及课堂观察作为[[Proxies for Learning|学习代理指标]]的局限（pp. 12–15）。

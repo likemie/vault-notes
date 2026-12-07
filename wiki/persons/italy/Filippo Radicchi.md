@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: italy
 person_region: "italy"
-person_related_count: 14
+person_related_count: 15
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[My-Baby Bias]]"
   - "[[Document]]"
   - "[[Champ]]"
+  - "[[Cognitive Bias]]"
   - "[[Eget Arbete]]"
   - "[[Paradigm]]"
 related_theories:
@@ -48,7 +49,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-31
-updated: 2026-11-11
+updated: 2026-12-08
 ---
 
 ---
@@ -70,7 +71,7 @@ updated: 2026-11-11
 > - **2007** 获得都灵理工大学复杂系统物理学博士学位。
 > - **2008** 发表具有里程碑意义的论著《引文分布的普适性》（*Universality of Citation Distributions*），在《[[National Academy of Sciences|美国国家科学院]]院刊》（PNAS）正式提出相对引文标准化方法，消除学科绝对引文鸿沟。[[Argument_Wang_Barabasi_2021_Cambridge_Unit07|(Wang & Barabási, 2021, pp. 177–178)]]
 > - **2012** 加入美国印第安纳大学布卢明顿分校信息、计算与工程学院任教，建立复杂系统动力学实验室。
-> - **2017** 联合开展近 2,000 名在职学者双盲心理对照实验，揭示学者在自身成果与外部名作抉择时的系统性认知偏误，成果发表于《自然-人类行为》（*Nature Human Behaviour*）。[[Argument_Wang_Barabasi_2021_Cambridge_Unit07|(Wang & Barabási, 2021, pp. 181–183)]]
+> - **2017** 联合开展近 2,000 名在职学者双盲心理对照实验，揭示学者在自身成果与外部名作抉择时的系统性[[Cognitive Bias|认知偏误]]，成果发表于《自然-人类行为》（*Nature Human Behaviour*）。[[Argument_Wang_Barabasi_2021_Cambridge_Unit07|(Wang & Barabási, 2021, pp. 181–183)]]
 
 ---
 

@@ -7,7 +7,7 @@ title: "Argument_WorldBank_2019_Teach"
 argument_key: "Argument_WorldBank_2019_Teach"
 argument_display_title: "Teach: Observer manual (1st ed.)"
 argument_kind: "report"
-argument_related_count: 47
+argument_related_count: 48
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dcfce7"
@@ -50,6 +50,7 @@ related_concepts:
   - "[[Document]]"
   - "[[Paradigm]]"
   - "[[Professional Judgment]]"
+  - "[[Cognitive Bias]]"
   - "[[Empiricism]]"
   - "[[Halo Effect]]"
   - "[[Predictive Validity]]"
@@ -90,7 +91,7 @@ sources:
   - "[[sources/WorldBank_2019_Teach/WorldBank_2019_Teach|WorldBank_2019_Teach]]"
 status: active
 created: 2026-10-15
-updated: 2026-11-15
+updated: 2026-12-08
 ---
 ---
 
@@ -265,7 +266,7 @@ Teach 工具的研发并非孤立的技术性指标拼凑，而是植根于[[Eff
 
 ---
 
-> [!claim|step] 论证步骤四　标准化视频认证与认知偏误防御机制，为跨文化课堂观察提供了高信度保障
+> [!claim|step] 论证步骤四　标准化视频认证与[[Cognitive Bias|认知偏误]]防御机制，为跨文化课堂观察提供了高信度保障
 > 大规模课堂观察工具的有效性根本取决于观察员评分的一致性；Teach 建立了由视频认证考核与常见主观偏误纠偏规程构成的防线，将主观[[Empiricism|经验主义]]滤镜降至最低。（pp. 9–12）
 
 > [!sub-claim] 1. 实施基于真实课堂视频的三段式严格考核是保障观察员评分一致性与工具信度的先决条件

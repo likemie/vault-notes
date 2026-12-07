@@ -368,6 +368,54 @@
         "year": "2009"
       }
     ],
+    "Hattie & Hamilton, 2020": [
+      {
+        "aliases": [
+          "Hattie & Hamilton, 2020a",
+          "Hattie and Hamilton (2020a)"
+        ],
+        "apa7_aliases": [
+          "Hattie & Hamilton, 2020a",
+          "Hattie and Hamilton (2020a)"
+        ],
+        "argument": "Argument_Hattie_Hamilton_2020_AsGoodAsGold",
+        "authors": [
+          "[[John Hattie|Hattie, J.]]",
+          "Hamilton, A."
+        ],
+        "citation": "Hattie, J., & Hamilton, A. (2020). As good as gold? Why we focus on the wrong drivers in education. Corwin.",
+        "doi": "",
+        "isbn": "978-1-5443-9529-6",
+        "path": "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_AsGoodAsGold.md",
+        "rule": "suffix",
+        "source_language": "en",
+        "title": "Argument_Hattie_Hamilton_2020_AsGoodAsGold",
+        "year": "2020"
+      },
+      {
+        "aliases": [
+          "Hattie & Hamilton, 2020b",
+          "Hattie and Hamilton (2020b)"
+        ],
+        "apa7_aliases": [
+          "Hattie & Hamilton, 2020b",
+          "Hattie and Hamilton (2020b)"
+        ],
+        "argument": "Argument_Hattie_Hamilton_2020_Corwin",
+        "authors": [
+          "[[John Hattie|Hattie, J.]]",
+          "[[Alexander Hamilton|Hamilton, A.]]"
+        ],
+        "citation": "Hattie, J., & Hamilton, A. (2020). Real gold versus fool's gold: The Visible Learning methodology for finding what works best in education. Corwin.",
+        "doi": "",
+        "isbn": "",
+        "path": "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md",
+        "rule": "suffix",
+        "source_language": "en",
+        "title": "Argument_Hattie_Hamilton_2020_Corwin",
+        "year": "2020"
+      }
+    ],
     "Hattie, 2015": [
       {
         "aliases": [

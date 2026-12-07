@@ -6,7 +6,7 @@ aliases:
 summary: "Cowen（2023）对比较教育学术史中不断重演的四类理论与方法论偏差的批判性诊断，包括进步假设、地方主义、借用成瘾与科学混乱"
 type: concept
 domain: "comparative-education"
-related_count: 10
+related_count: 11
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -14,6 +14,7 @@ tags:
   - theme/comparative-education
   - theory/critical-theory
 related_concepts:
+  - "[[Cognitive Bias]]"
   - "[[Big Ideas]]"
   - "[[Epistemology]]"
   - "[[Geopolitics]]"
@@ -32,13 +33,13 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-07-04
-updated: 2026-11-11
+updated: 2026-12-08
 ---
 
 ---
 
 > [!def] Four Sins of Comparative Education
-> 比较教育的四种罪过（Four Sins of Comparative Education）是比较教育学科史与方法论诊断概念，由 [[Robert Cowen]] 于 2023 年提出。它指学科在两百年的自我合法化进程中，不断重复且常被学术界误视作“理论突破”的四种认知偏差与方法论盲区：进步假设（假设学科必然向科学迈进）、地方主义（将美英轴心视作全球中心）、借用成瘾（机械进口宏[[Big Ideas\|大概念]]以逃避情境分析）以及科学混乱（对科学定义的多重混淆）。这一概念工具旨在解构学科积累的历史陈词滥调，促使学者反思隐藏的[[Epistemology\|认识论]]偏见与[[Geopolitics|地缘政治]]共谋。([[Argument_Cowen_2023_CE\|Cowen, 2023, p. 328]])
+> 比较教育的四种罪过（Four Sins of Comparative Education）是比较教育学科史与方法论诊断概念，由 [[Robert Cowen]] 于 2023 年提出。它指学科在两百年的自我合法化进程中，不断重复且常被学术界误视作“理论突破”的四种[[Cognitive Bias|认知偏差]]与方法论盲区：进步假设（假设学科必然向科学迈进）、地方主义（将美英轴心视作全球中心）、借用成瘾（机械进口宏[[Big Ideas\|大概念]]以逃避情境分析）以及科学混乱（对科学定义的多重混淆）。这一概念工具旨在解构学科积累的历史陈词滥调，促使学者反思隐藏的[[Epistemology\|认识论]]偏见与[[Geopolitics|地缘政治]]共谋。([[Argument_Cowen_2023_CE\|Cowen, 2023, p. 328]])
 
 > [!concept-lens] 概念透镜
 > - **含义** 指比较教育研究中四种根深蒂固、阻碍理论原创性与地缘政治敏感度的思维定势与方法论偏差。

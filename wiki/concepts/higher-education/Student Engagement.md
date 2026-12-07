@@ -9,7 +9,7 @@ aliases:
 summary: "学生在教育性活动中投入时间、精力与心智的综合构念，涵盖行为、情感、认知与认识论维度，受阶层文化习性制约，并作为连接教育环境与深层学业发展的核心中介机制。"
 type: concept
 domain: "higher-education"
-related_count: 46
+related_count: 47
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -46,6 +46,7 @@ related_concepts:
   - "[[Academic Engagement]]"
   - "[[Social Engagement]]"
   - "[[Employability]]"
+  - "[[Cognitive Bias]]"
   - "[[Scientific Uncertainty]]"
   - "[[Document]]"
   - "[[Time Management]]"
@@ -75,7 +76,7 @@ related_instruments:
 confidence: high
 status: active
 created: 2026-05-08
-updated: 2026-12-05
+updated: 2026-12-08
 ---
 
 ---
@@ -163,7 +164,7 @@ updated: 2026-12-05
 > **投入方向性与阶层习性制约** 投入是深刻折射出家庭背景所赋予的文化习性，有别于阶层中立的自由选择。优势背景学生往往展现出“[[Goal-Controlled Mode\|目标掌控模式]]”，能够提前规划、将时间精准投入到具有高长效回报的科研、名企实习与高质量社交中；而弱势背景的[[First-Generation College Student|第一代大学生]]多呈现“[[Intuition-Dependent Mode\|直觉依赖模式]]”，其投入往往局限于琐碎事务或机械课程[[Homework\|作业]]，投入缺乏明确的方向性与策略协同，难以有效转化为生涯竞争优势。[[Argument_Zheng_2023_ShanghaiSanlian\|(郑雅君, 2023, pp. 120–128)]]
 
 > [!claim] [[Argument_Zheng_2023_ShanghaiSanlian_Ch04|Zheng, Y.]]
-> **双轨精力调控与生活模式转化机制** 郑雅君（[[Argument_Zheng_2023_ShanghaiSanlian_Ch04|2023, 第四章]]）进一步解构了[[Academic Engagement|学业投入]]与[[Social Engagement|社会性投入]]维度的具体博弈策略：目标掌控者实行学业投入的边际效用管理（将绩点定位为初赛门槛并借助选课技巧控制成本，腾出80%精力用于课外实践）与社会性投入的相对[[Employability|就业力]]锻造；直觉依赖者则深陷学业投入认知偏差（大一绩点滑坡与及格线挣扎）以及社会性投入的三重文化壁垒（语言包不适配、本领恐慌与去求助倾向）。密集的社会性投入亦构成弱势学生突破原初习性、驱动生活组织形态转化的动力引擎。
+> **双轨精力调控与生活模式转化机制** 郑雅君（[[Argument_Zheng_2023_ShanghaiSanlian_Ch04|2023, 第四章]]）进一步解构了[[Academic Engagement|学业投入]]与[[Social Engagement|社会性投入]]维度的具体博弈策略：目标掌控者实行学业投入的边际效用管理（将绩点定位为初赛门槛并借助选课技巧控制成本，腾出80%精力用于课外实践）与社会性投入的相对[[Employability|就业力]]锻造；直觉依赖者则深陷学业投入[[Cognitive Bias|认知偏差]]（大一绩点滑坡与及格线挣扎）以及社会性投入的三重文化壁垒（语言包不适配、本领恐慌与去求助倾向）。密集的社会性投入亦构成弱势学生突破原初习性、驱动生活组织形态转化的动力引擎。
 
 ---
 
@@ -229,7 +230,7 @@ updated: 2026-12-05
 > > | --- | --- | --- | --- | --- | --- | --- |
 > > | Kumar (1991) | Engagement in science | 16 | 4,518 | 102 | 1.09 |  |
 > > | Aker (2016) | Engagement in science | 79 | 53,971 | 79 | 0.37 |  |
-> > | Lei & Cui (2016) | Engagement | 69 | 196,473 | 163 | 0.56 |  |
+> > | Lei and Cui (2016) | Engagement | 69 | 196,473 | 163 | 0.56 |  |
 > > | Quin (2017) | Engagement | 14 | NA | 14 | 0.67 |  |
 > > | Chang et al. (2016) | Engagement | 33 | NA | 33 | 0.49 |  |
 > > | Mikolashek (2004) | Resilience for at-risk students | 28 | NA | 268 | 0.03 |  |
