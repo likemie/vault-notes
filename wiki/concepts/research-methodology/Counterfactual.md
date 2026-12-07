@@ -93,7 +93,7 @@ related_instruments:
 confidence: high
 status: draft
 created: 2026-06-17
-updated: 2026-11-14
+updated: 2026-12-07
 ---
 
 ---
@@ -240,6 +240,7 @@ updated: 2026-11-14
 > - **[[Causality\|因果推断]]基本问题的[[Ontology\|本体论]]限制** 任何个体层面的反事实状态均无法被直接观测，所有实证估计本质上都是基于群体可比性假设的统计近似（Holland, 1986）。
 > - **对照组污染与[[Hawthorne Effect\|霍桑效应]]** 在学校实地研究中，控制组教师可能通过非正式交流模仿实验组做法（对照污染），或因意识到处于对照状态而改变日常行为（霍桑效应/补偿性均等），从而扭曲真实的反事实基准。[[Argument_Edovald_Nevill_2021_ECNUROE\|(Edovald & Nevill, 2021, pp. 54–55)]]
 > - **非实验情境下的混淆假设风险** 在缺乏[[Random Assignment\|随机分配]]的观察性研究中，反事实推论极度依赖“可忽略性假设”（Ignorability），若遗漏关键未测[[Variable\|变量]]，反事实估计将产生严重系统性偏倚。
+> - **反事实对照组强度盲区** 现行教育证据审查机制严审研究的[[Internal Validity\|内部效度]]与偏倚控制，却普遍未审查反事实对照组本身是否具备证据支持、清晰[[Logic Model\|逻辑模型]]或足够使用强度（Jacob et al., 2019）；与低质量、低强度常规方案对照的干预在实验评比中天然占优，而与成熟高强度方案竞争的项目反而更难达标。[[Argument_Ross_Morrison_2021_ECNUROE\|(Ross & Morrison, 2021, p. 112)]]
 
 ---
 
@@ -280,3 +281,4 @@ updated: 2026-11-14
 > - [[Argument_Slavin_2019_EducPsychol\|Slavin (2019)]] — 论证全校教育改革在真实学校生态中以常规教学（[[Business as Usual\|BAU]]）为反事实基准的重要性，确立整群[[Randomised Controlled Trials\|随机对照试验]]与[[Hierarchical Linear Model\|多层线性模型]]在循证改革中的方法学支柱地位。
 > - [[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald and Nevill (2021)]] — 解构英国[[Education Endowment Foundation\|教育捐赠基金会]]（EEF）大规模学校实地试验中的反事实构建与质量评估规范，实证分析自编测验扭曲反事实反差的风险及独立标准化测量的治理价值。
 > - [[Argument_Barrenechea_2023_JEC|Barrenechea et al. (2023)]] — 结合批评[[Document|文献]]指出麦肯锡[[System-Wide Improvement|全系统改进]]阶段论缺乏严格的因果检验与反事实对照，将横向经验类比包装为具有普适指导力的因果法则。
+> - [[Argument_Ross_Morrison_2021_ECNUROE|Ross and Morrison (2021)]] — 指出美国正式教育证据审查普遍忽视反事实对照组自身的证据基础、逻辑模型与使用强度（引述 Jacob et al., 2019），导致对照基线质量差异直接扭曲项目有效性评级（p. 112）。

@@ -21186,6 +21186,8 @@
     "Paul Sabatier, 1991": "Paul Sabatier, 1991",
     "Paul et al. (1997)": "Paul et al., 1997",
     "Paul et al., 1997": "Paul et al., 1997",
+    "Paul von Hippel (2019)": "Paul von Hippel, 2019",
+    "Paul von Hippel, 2019": "Paul von Hippel, 2019",
     "Paul, 1993": "Paul, 1993",
     "Paul, 2011": "Paul, 2011",
     "Paulo Freire (2005)": "Paulo Freire, 2005",
@@ -22762,6 +22764,8 @@
     "Richard Dawkins, 1996": "Richard Dawkins, 1996",
     "Richard Duschl (2008)": "Richard Duschl, 2008",
     "Richard Duschl, 2008": "Richard Duschl, 2008",
+    "Richard E. Clark (1983)": "Richard E. Clark, 1983",
+    "Richard E. Clark, 1983": "Richard E. Clark, 1983",
     "Richard Florida & Martin Kenney (1992)": "Richard Florida & Martin Kenney, 1992",
     "Richard Florida & Martin Kenney, 1992": "Richard Florida & Martin Kenney, 1992",
     "Richard Harker (1995)": "Richard Harker, 1995",
@@ -23378,7 +23382,9 @@
     "Ross (2008)": "Ross, 2008",
     "Ross Collin (2024)": "Ross Collin, 2024",
     "Ross Collin, 2024": "Ross Collin, 2024",
+    "Ross et al. (2010)": "Ross et al., 2010",
     "Ross et al. (2017)": "Ross et al., 2017",
+    "Ross et al., 2010": "Ross et al., 2010",
     "Ross et al., 2017": "Ross et al., 2017",
     "Ross, 1976": "Ross, 1976",
     "Ross, 1988": "Ross, 1988b",
@@ -71482,6 +71488,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Ross_Morrison_2021_ECNUROE.md",
         "wiki/concepts/higher-education/Academic Oligarchy.md",
+        "wiki/concepts/instruction-pedagogy/Instructional Design.md",
         "wiki/theories/higher-education/Neo-feudalism in Higher Education.md"
       ],
       "title": "Reconsidering research on learning from media"
@@ -129081,7 +129088,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Ross_Morrison_2021_ECNUROE.md",
-        "wiki/concepts/educational-policy-reform/Implementation Fidelity.md"
+        "wiki/concepts/educational-policy-reform/Implementation Fidelity.md",
+        "wiki/concepts/research-methodology/Counterfactual.md"
       ],
       "title": "A framework for learning from null results"
     },
@@ -186849,6 +186857,21 @@
       ],
       "title": ""
     },
+    "Paul von Hippel, 2019": {
+      "aliases": [
+        "Paul von Hippel, 2019",
+        "Paul von Hippel (2019)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Paul von Hippel, 2019"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/educational-leadership-administration/Summer Vacation Length.md"
+      ],
+      "title": ""
+    },
     "Paul, 1993": {
       "aliases": [
         "Paul, 1993",
@@ -198508,6 +198531,21 @@
       ],
       "title": ""
     },
+    "Richard E. Clark, 1983": {
+      "aliases": [
+        "Richard E. Clark, 1983",
+        "Richard E. Clark (1983)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Richard E. Clark, 1983"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/instruction-pedagogy/Instructional Design.md"
+      ],
+      "title": ""
+    },
     "Richard Florida & Martin Kenney, 1992": {
       "aliases": [
         "Richard Florida & Martin Kenney, 1992",
@@ -202978,6 +203016,21 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Philosophy and Education/Argument_Smith_2026_SPE.md",
         "wiki/concepts/educational-policy-reform/Examination-Oriented Education.md"
+      ],
+      "title": ""
+    },
+    "Ross et al., 2010": {
+      "aliases": [
+        "Ross et al., 2010",
+        "Ross et al. (2010)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Ross et al., 2010"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/instruction-pedagogy/Instructional Design.md"
       ],
       "title": ""
     },

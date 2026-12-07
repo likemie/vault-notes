@@ -23854,6 +23854,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Ross_Morrison_2021_ECNUROE.md",
         "wiki/concepts/higher-education/Academic Oligarchy.md",
+        "wiki/concepts/instruction-pedagogy/Instructional Design.md",
         "wiki/theories/higher-education/Neo-feudalism in Higher Education.md"
       ],
       "title": "Reconsidering research on learning from media"
@@ -58136,7 +58137,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Ross_Morrison_2021_ECNUROE.md",
-        "wiki/concepts/educational-policy-reform/Implementation Fidelity.md"
+        "wiki/concepts/educational-policy-reform/Implementation Fidelity.md",
+        "wiki/concepts/research-methodology/Counterfactual.md"
       ],
       "title": "A framework for learning from null results"
     },
@@ -92826,6 +92828,14 @@
       ],
       "title": ""
     },
+    "Paul von Hippel, 2019": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/educational-leadership-administration/Summer Vacation Length.md"
+      ],
+      "title": ""
+    },
     "Paul, 1993": {
       "doi": "",
       "isbn": "",
@@ -99737,6 +99747,14 @@
       ],
       "title": ""
     },
+    "Richard E. Clark, 1983": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/instruction-pedagogy/Instructional Design.md"
+      ],
+      "title": ""
+    },
     "Richard Florida & Martin Kenney, 1992": {
       "doi": "",
       "isbn": "",
@@ -102399,6 +102417,14 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Philosophy and Education/Argument_Smith_2026_SPE.md",
         "wiki/concepts/educational-policy-reform/Examination-Oriented Education.md"
+      ],
+      "title": ""
+    },
+    "Ross et al., 2010": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/instruction-pedagogy/Instructional Design.md"
       ],
       "title": ""
     },

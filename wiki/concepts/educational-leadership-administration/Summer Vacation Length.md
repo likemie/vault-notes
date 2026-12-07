@@ -39,7 +39,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-10-22
-updated: 2026-12-05
+updated: 2026-12-07
 ---
 
 > [!def] Summer Vacation Length
@@ -71,7 +71,7 @@ updated: 2026-12-05
 ---
 
 > [!warning|limits] 适用局限
-> MetaX 所收录的暑期长度证据仅基于 1 项早期元分析（Cooper et al., 1996），稳健性评级极低（1 星），且不同国家与地区夏季长假制度差异极大，单独依据该合并点估计无法支持跨国通用的校历改革决策。[[Argument_Beywl_Zierer_2014_TranslationAndRevision|(Beywl & Zierer, 2014, p. 153)]]
+> MetaX 所收录的暑期长度证据仅基于 1 项早期元分析（Cooper et al., 1996），稳健性评级极低（1 星），且不同国家与地区夏季长假制度差异极大，单独依据该合并点估计无法支持跨国通用的校历改革决策。[[Argument_Beywl_Zierer_2014_TranslationAndRevision|(Beywl & Zierer, 2014, p. 153)]] 此外，保罗·冯·希佩尔（Paul von Hippel, 2019）指出，早期关于暑期学习滑坡的经典结论在当代难以复现，主因在于现代计算机自适应标准化测验与传统纸笔测验的测量属性存在实质差异，历史证据同样受限于测验形态演进与测量漂移。[[Argument_Ross_Morrison_2021_ECNUROE|(Ross & Morrison, 2021, p. 111)]]
 
 ---
 
@@ -104,3 +104,4 @@ updated: 2026-12-05
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Beywl_Zierer_2014_TranslationAndRevision|Beywl and Zierer (2014)]] — 以暑期（$d = -0.09$）为例反驳用练习题与学习日志填满假期的过度解读，强调跨国假期长度差异与分数之外的成长价值（p. 153）。
 > - [[Argument_Zierer_2015_KAS|Zierer (2015)]] — 以德国议员缩短暑假倡议剖析跨国语境错位（美国三月农忙长假 vs. 德国六周）及周六类比，警示单凭测验遗忘率裁定假期存废（pp. 9–10）。
+> - [[Argument_Ross_Morrison_2021_ECNUROE|Ross and Morrison (2021)]] — 援引冯·希佩尔（von Hippel, 2019）指出早期暑期学习滑坡经典结论在现代计算机自适应测验下难以复现，揭示测量工具演进对历史证据时效性的制约（p. 111）。
