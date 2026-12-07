@@ -8,10 +8,10 @@ aliases:
 summary: "重新组织学校文化、制度政策与课堂教学实践以接纳并支持所有异质性学习者共同参与常态学习的教育理念与组织模式，实证证实其相比隔离式特殊学校安置具有显著正向学业增益且不损害普通学生发展。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 27
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 32
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - metax
   - subject/instruction
@@ -28,10 +28,10 @@ related_concepts:
   - "[[Alienation]]"
   - "[[Scaffolding]]"
   - "[[Surface and Deep Learning]]"
+  - "[[Visible Learning]]"
   - "[[Individualised Instruction]]"
   - "[[Classroom Management]]"
   - "[[Student-Teacher Relationship]]"
-  - "[[Visible Learning]]"
   - "[[Learnology]]"
   - "[[Empirische Unterrichtsforschung]]"
 related_theories:
@@ -44,6 +44,8 @@ related_methods:
   - "[[Effect Size]]"
 related_instruments: []
 related_persons:
+  - "[[Hans Anand Pant]]"
+  - "[[Klaus Zierer]]"
   - "[[John Hattie]]"
   - "[[Olaf Köller]]"
 related_facts:
@@ -51,10 +53,13 @@ related_facts:
   - "[[PISA]]"
 related_arguments:
   - "[[Argument_Koller_2014_WhatWorks]]"
+  - "[[Argument_Berliner_2002_ER]]"
+  - "[[Argument_Pant_2014_VisibleEvidence]]"
+  - "[[Argument_Zierer_2015_KAS]]"
 confidence: high
 status: active
 created: 2026-10-22
-updated: 2026-12-05
+updated: 2026-12-07
 ---
 
 ---

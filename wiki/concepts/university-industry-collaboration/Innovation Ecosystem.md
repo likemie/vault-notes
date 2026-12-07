@@ -9,7 +9,7 @@ aliases:
 summary: "由大学、企业、政府、供应链供应商、中介机构与资本市场通过多维网络互动共同催化、转化与扩散创新的复合自组织系统；具有基于地点与全球网络两种形态，其演进依赖于基础科研锚点、需求侧采购拉动、纵向供应链协同与开放知识产权环境。"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 108
+related_count: 106
 related_level: 10
 related_stars: "💎💎💎⭐"
 related_color: "#ddd6fe"
@@ -36,7 +36,6 @@ related_concepts:
   - "[[Technology Readiness Level]]"
   - "[[University Spin-Out]]"
   - "[[Industrial District]]"
-  - "[[Alienation]]"
   - "[[Mimesis]]"
   - "[[Innovation Hub]]"
   - "[[Reliability]]"
@@ -72,7 +71,6 @@ related_theories:
   - "[[Ecological Systems Theory]]"
 related_methods:
   - "[[Analytic Framework]]"
-  - "[[Effect Size]]"
   - "[[In-depth Interview]]"
   - "[[Documentary Analysis]]"
 related_instruments: []
@@ -126,17 +124,17 @@ related_arguments:
   - "[[Argument_Ramming_2025_CorporateSupport]]"
   - "[[Argument_Zhuo_2026_ICE]]"
   - "[[Argument_NSTC_2024_MicroelectronicsResearch]]"
+  - "[[Argument_Natario_2025_IndHE]]"
   - "[[Argument_NIST_2023_NSTC]]"
   - "[[Argument_Kratsios_2026_OSTP]]"
   - "[[Argument_Block_2008_PS]]"
   - "[[Argument_Caraca_2009_TFSC]]"
   - "[[Argument_Ulrichsen_2025_UIR_Evolution]]"
   - "[[Argument_Lester_2005_MIT]]"
-  - "[[Argument_Natario_2025_IndHE]]"
 confidence: high
 status: active
 created: 2026-05-26
-updated: 2026-12-03
+updated: 2026-12-07
 ---
 
 ---

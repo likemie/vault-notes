@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: singapore
 person_region: "singapore"
-person_related_count: 0
+person_related_count: 9
 person_related_level: 0
 person_related_stars: "☆"
 person_related_color: "#e5e7eb"
@@ -18,10 +18,24 @@ tags:
   - 批判教育学
   - 新加坡教育
   - 意识形态
+related_concepts:
+  - "[[Instrumental Rationality]]"
+  - "[[Narcissistic Rationality]]"
+  - "[[Pedagogic Identity]]"
+related_theories:
+  - "[[Bernstein's Theory of Pedagogic Codes]]"
+related_persons:
+  - "[[Michael W. Apple]]"
+  - "[[Basil Bernstein]]"
+related_facts:
+  - "[[Thinking Schools, Learning Nation]]"
+  - "[[National Institute of Education]]"
+related_arguments:
+  - "[[Argument_Lim_2015_CurricInq]]"
 confidence: medium
 status: draft
 created: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---

@@ -10,7 +10,7 @@ subtype: program
 region: us
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 27
+fact_related_count: 26
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
@@ -53,14 +53,13 @@ related_facts:
   - "[[Microelectronics Commons]]"
   - "[[Manufacturing USA]]"
   - "[[National Science Foundation]]"
-  - "[[National Strategy on Microelectronics Research]]"
 related_arguments:
   - "[[Argument_NIST_2023_NSTC]]"
   - "[[Argument_NSTC_2024_MicroelectronicsResearch]]"
 confidence: high
 status: active
 created: 2026-10-09
-updated: 2026-11-02
+updated: 2026-12-07
 ---
 
 ---

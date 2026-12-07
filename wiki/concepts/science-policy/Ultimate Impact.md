@@ -9,7 +9,7 @@ aliases:
 summary: "指单篇学术成果在其完整生命周期内所能累积的全部被引总数。王-宋-巴拉巴西（WSB）引文动力学模型解析证明，当时间趋向无穷大时，终极影响闭式解为 c∞ = m(e^λ - 1)，完全独立于紧迫性与寿命参数，相对适应度 λ 是唯一支配变量；20 年长周期期刊队列追踪证实名刊曝光红利终将完全消退，同适应度成果最终收获相等的终极总引用，确立了成果长程学术价值与载文期刊的彻底脱钩（Wang et al., 2013; Wang & Barabási, 2021）。"
 type: concept
 domain: "science-policy"
-related_count: 17
+related_count: 16
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -29,7 +29,6 @@ related_theories: []
 related_methods:
   - "[[Journal Impact Factor]]"
   - "[[Effect Size]]"
-  - "[[Participatory Research]]"
 related_instruments: []
 related_persons:
   - "[[Dashun Wang]]"
@@ -45,7 +44,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-11-01"
-updated: 2026-11-11
+updated: 2026-12-07
 ---
 
 ---

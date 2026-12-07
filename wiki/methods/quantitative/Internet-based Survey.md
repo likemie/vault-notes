@@ -12,7 +12,7 @@ summary: "通过互联网进行数据收集的调查方式，成本低、速度�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 25
+method_related_count: 23
 method_related_level: 2
 method_related_stars: "⭐⭐"
 method_related_color: "#dcfce7"
@@ -30,23 +30,21 @@ related_concepts:
   - "[[Epistemology]]"
   - "[[Positivism]]"
   - "[[Variable]]"
-  - "[[Sensitive Research]]"
   - "[[Informed Consent]]"
-  - "[[Study Population and Sample]]"
-  - "[[Causality]]"
+  - "[[Sensitive Research]]"
 related_methods:
   - "[[Questionnaire]]"
   - "[[Trend Study]]"
+  - "[[Pilot Testing]]"
   - "[[Internal Consistency]]"
   - "[[Cross-checking]]"
   - "[[Sensitive Questions]]"
   - "[[Random Sampling]]"
   - "[[Experimental Research]]"
   - "[[Sampling Frame]]"
-  - "[[Quota Sampling]]"
   - "[[Stratified Sampling]]"
+  - "[[Quota Sampling]]"
   - "[[Survey Research]]"
-  - "[[Pilot Testing]]"
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch13]]"
   - "[[Argument_Brown_Greany_2018_LPS]]"
@@ -56,7 +54,7 @@ related_facts:
 confidence: medium
 status: draft
 created: 2026-07-09
-updated: 2026-12-03
+updated: 2026-12-07
 ---
 
 > [!def] Internet-based Survey

@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 15
+person_related_count: 14
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -27,29 +27,28 @@ tags:
 related_concepts:
   - "[[Philosophical Aesthetics]]"
   - "[[Intellectual Intuition]]"
-  - "[[Aesthetic Education]]"
   - "[[New Mythology]]"
-  - "[[Freedom in Appearance]]"
+  - "[[Aesthetic Education]]"
 related_theories:
   - "[[Schiller's Theory of Drives]]"
 related_methods: []
 related_instruments: []
 related_persons:
-  - "[[Friedrich Wilhelm Joseph Schelling]]"
   - "[[Georg Wilhelm Friedrich Hegel]]"
+  - "[[Friedrich Wilhelm Joseph Schelling]]"
   - "[[Friedrich Schiller]]"
   - "[[Immanuel Kant]]"
   - "[[Johann Gottlieb Fichte]]"
   - "[[Manfred Frank]]"
-related_facts:
-  - "[[Oldest Systematic Program of German Idealism]]"
+related_facts: []
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch03]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch04]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch09]]"
 confidence: high
 status: draft
 created: "2026-11-15"
-updated: 2026-11-29
+updated: 2026-12-07
 ---
 
 ---

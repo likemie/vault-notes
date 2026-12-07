@@ -7,7 +7,7 @@ aliases:
 summary: "席勒提出的美之客观原则，指经验对象在感官面前呈现出仿佛摆脱外在因果强制、纯然由自身形式自决的审美外观。"
 type: concept
 domain: "educational-philosophy"
-related_count: 0
+related_count: 7
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -15,10 +15,20 @@ tags:
   - field/educational-philosophy
   - theme/aesthetics
   - theme/enlightenment
+related_concepts:
+  - "[[Disinterested Pleasure]]"
+  - "[[Aesthetic Semblance]]"
+  - "[[Play Drive]]"
+  - "[[Philosophical Aesthetics]]"
+related_theories:
+  - "[[Schiller's Theory of Drives]]"
+related_arguments:
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch03]]"
+  - "[[Argument_Hammermeister_2002_Cambridge]]"
 confidence: high
 status: draft
 created: "2026-11-15"
-updated: 2026-11-28
+updated: 2026-12-07
 ---
 
 ---

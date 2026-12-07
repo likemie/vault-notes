@@ -5,7 +5,7 @@ aliases:
 summary: "John Hattie 发起的教育证据综合与学校改进框架，主张通过汇总海量元分析建立 d=0.40 关节点相对有效性判准，将教师确立为成就变异的核心因果枢纽（30%），依托学业进阶、显性成功标准与形成性反馈重塑教学评价性判断。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 235
+related_count: 239
 related_level: 23
 related_stars: "💎💎💎💎💎💎💎⭐⭐"
 related_color: "#ddd6fe"
@@ -126,6 +126,7 @@ related_concepts:
   - "[[History Didactics]]"
   - "[[Pragmatic Paradigm]]"
   - "[[Inductive Teaching]]"
+  - "[[Teacher Mindframes]]"
   - "[[Teacher Collaboration]]"
   - "[[Cult of Efficiency]]"
   - "[[Research Utilization]]"
@@ -136,6 +137,7 @@ related_theories:
   - "[[Behaviorism]]"
   - "[[Stability vs. Variability Dilemma]]"
   - "[[Process-Product Paradigm]]"
+  - "[[Wilber's Four-Quadrant Epistemological Model]]"
   - "[[Radical Constructivism]]"
   - "[[Didactic Triangle]]"
   - "[[Legitimation Crisis]]"
@@ -195,6 +197,7 @@ related_facts:
   - "[[Picking Up the Pace]]"
   - "[[Australian Council for Educational Research]]"
   - "[[German Translation of Visible Learning]]"
+  - "[[Konrad-Adenauer-Stiftung]]"
   - "[[Cognition Education]]"
   - "[[Corwin Press]]"
   - "[[Gonski 2.0]]"
@@ -231,6 +234,7 @@ related_arguments:
   - "[[Argument_Bergeron_2017_MJE]]"
   - "[[Argument_Beywl_Zierer_2014_TranslationAndRevision]]"
   - "[[Argument_Terhart_2014_HolyGrail]]"
+  - "[[Argument_Zierer_2015_KAS]]"
   - "[[Argument_Bates_2017_CognitionEducationTrust]]"
   - "[[Argument_Qvortrup_2019_NordSTEP]]"
   - "[[Argument_Rømer_2018_EPT]]"
@@ -259,7 +263,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-02
-updated: 2026-12-05
+updated: 2026-12-07
 ---
 
 > [!tip] 知识网络与子条目维护分流指引
@@ -588,4 +592,5 @@ updated: 2026-12-05
 > - [[Argument_Grace_2010_NZJES|Grace (2010)]] — 针对 NZJES 首发论战发表批判，区隔学术领域批评者与[[Critic and Conscience of Society|社会的批评者与良知]]，揭露排除非学校因素的[[Educational Reductionism|教育还原主义]]为政策推卸阶级不平等责任提供掩护。
 > - [[Argument_Knudsen_2017_NordSTEP|Knudsen (2017)]] — 借助[[Science and Technology Studies|科学技术研究]]（STS）考察 VL 的跨国商业特许专营与脚本化实施规程，揭示客观语音[[Transcription in Qualitative Research|转录]]打破教师 80% 课堂盲区、10 至 12 周大周期[[Success Criteria|成功标准]]与表层至深层认知进阶，直击[[John Hattie|哈蒂]]自称统计测量者与实质推行强固教学模型之间的身份张力。
 > - [[Argument_Sarbiewska_2019_KiW|Sarbiewska (2019)]] — 考察澳大利亚与新西兰证据本位政策采纳史，提出可见学习通过教与学双向显性化机制，在英美经验实证与欧陆教学论（[[Didaktik]]）之间构筑沟通桥梁，重塑课堂师生互动微观过程。
+> - [[Argument_Handley_2021_JFDL|Handley and Hastings (2021)]] — 反思将哈蒂四项学校可控领域作为形成性观察透镜开展特许中学质性单案例研究（Hasting & Handley, 2019）的设计迭代与角色调适。
 

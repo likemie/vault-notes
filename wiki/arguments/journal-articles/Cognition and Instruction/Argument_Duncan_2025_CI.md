@@ -74,21 +74,20 @@ related_persons:
   - "[[Douglas Walton]]"
 related_facts:
   - "[[PRACCIS]]"
-  - "[[E4 Group]]"
 related_arguments: []
 sources:
   - "[[sources/Duncan_2025_CI|Duncan_2025_CI]]"
 part_of:
 status: draft
 created: 2026-09-10
-updated: 2026-10-29
+updated: 2026-12-07
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Duncan_2025_CI"
 argument_key: "Argument_Duncan_2025_CI"
 argument_display_title: "Evaluating the quality of argumentation: The role of epistemic ideals and reliable processes"
 argument_kind: "journal-article"
-argument_related_count: 51
+argument_related_count: 50
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"

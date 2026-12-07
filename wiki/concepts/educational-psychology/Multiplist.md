@@ -7,26 +7,20 @@ aliases:
 summary: "论辩推理模型中的中间认识论立场，主张知识纯属主观意见，所有观点都同等有效；在人机共生学习中表现为意识到大模型输出的多样性但缺乏客观评判标准，导致选择迷失与批判性比较匮乏。"
 type: concept
 domain: "educational-psychology"
-related_count: 24
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 15
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 related_concepts:
   - "[[Epistemology]]"
   - "[[Generative Artificial Intelligence]]"
-  - "[[Man-Computer Symbiosis]]"
-  - "[[Evaluative Judgement]]"
   - "[[Critical Thinking]]"
   - "[[Epistemic Agency]]"
-  - "[[Epistemic Stances]]"
   - "[[Absolutist]]"
   - "[[Evaluativist]]"
-  - "[[Knowledge Production]]"
-  - "[[Variable]]"
-  - "[[Scale of Measurement]]"
-  - "[[Problem Solving]]"
-  - "[[Dialogue in Education]]"
-  - "[[Homework]]"
+  - "[[Epistemic Stances]]"
+  - "[[Evaluative Judgement]]"
+  - "[[Man-Computer Symbiosis]]"
 related_theories:
   - "[[Pluralism]]"
 related_arguments:
@@ -36,13 +30,10 @@ related_arguments:
   - "[[Argument_Hofer_1997_RER]]"
 related_persons:
   - "[[Deanna Kuhn]]"
-related_methods:
-  - "[[Sample Size Determination]]"
-  - "[[Chi-Squared Test]]"
-  - "[[Pearson Product-Moment Correlation]]"
+related_methods: []
 status: active
 created: 2026-08-15
-updated: 2026-11-20
+updated: 2026-12-07
 ---
 
 ---

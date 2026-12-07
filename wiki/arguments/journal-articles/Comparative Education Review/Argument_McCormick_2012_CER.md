@@ -18,18 +18,38 @@ tags:
   - theme/aid-effectiveness
   - theme/global-governance
   - paradigm/critical
+related_concepts:
+  - "[[Genre Chain]]"
+  - "[[Country Ownership]]"
+  - "[[Sector-Wide Approach]]"
+  - "[[Neoliberalism]]"
+related_theories:
+  - "[[Critical Development Theory]]"
+related_methods:
+  - "[[Critical Discourse Analysis]]"
+  - "[[Semi-structured Interview]]"
+  - "[[Ethnography]]"
+related_persons:
+  - "[[Norman Fairclough]]"
+related_facts:
+  - "[[World Declaration on Education for All]]"
+  - "[[Dakar Framework for Action]]"
+  - "[[Paris Declaration on Aid Effectiveness]]"
+  - "[[Education for All]]"
+  - "[[OECD]]"
+  - "[[World Bank]]"
 status: active
 created: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-07
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_McCormick_2012_CER"
 argument_key: "Argument_McCormick_2012_CER"
 argument_display_title: "Whose education policies in aid-receiving countries? A critical discourse analysis of quality and normative transfer through Cambodia and Laos"
 argument_kind: "journal-article"
-argument_related_count: 0
-argument_related_level: 0
-argument_related_stars: "☆"
+argument_related_count: 15
+argument_related_level: 1
+argument_related_stars: "⭐"
 argument_related_color: "#dbeafe"
 journal: "Comparative Education Review"
 book_title: ""

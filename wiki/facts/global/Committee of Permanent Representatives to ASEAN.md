@@ -11,7 +11,7 @@ subtype: organization
 region: global
 fact_region: "global"
 fact_kind: "organization"
-fact_related_count: 18
+fact_related_count: 17
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
@@ -30,7 +30,6 @@ related_concepts:
   - "[[Habitus]]"
   - "[[Institutional Mimesis]]"
   - "[[Theoretical Perspective]]"
-  - "[[Document]]"
 related_theories:
   - "[[Institutional Isomorphism]]"
   - "[[Historical Institutionalism]]"
@@ -52,7 +51,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-29
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 > [!claim] 核心定位

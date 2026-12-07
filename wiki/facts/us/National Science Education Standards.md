@@ -10,7 +10,7 @@ subtype: policy
 region: us
 fact_region: "us"
 fact_kind: "policy"
-fact_related_count: 0
+fact_related_count: 6
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#dbeafe"
@@ -20,13 +20,19 @@ tags:
   - region/us
   - theme/science-education
   - level/k12
-related_concepts: []
+related_concepts:
+  - "[[Nature of Science]]"
+  - "[[Inquiry-Based Learning]]"
 related_theories: []
-related_methods: []
+related_methods:
+  - "[[Program-Based Studies]]"
 related_instruments: []
 related_persons: []
-related_facts: []
-related_arguments: []
+related_facts:
+  - "[[National Research Council]]"
+  - "[[Next Generation Science Standards]]"
+related_arguments:
+  - "[[Argument_Zhang_2022_EPR]]"
 confidence: medium
 status: draft
 created: 2026-12-07

@@ -49,7 +49,6 @@ related_theories:
 related_methods:
   - "[[Analytic Framework]]"
   - "[[Historical-Comparative Method]]"
-  - "[[Instrumental Variables]]"
   - "[[Network Analysis]]"
 related_instruments: []
 related_persons:
@@ -73,14 +72,14 @@ sources:
 part_of:
 status: draft
 created: 2026-10-05
-updated: 2026-11-11
+updated: 2026-12-07
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Fabrizio_Mowery_2005_REI"
 argument_key: "Argument_Fabrizio_Mowery_2005_REI"
 argument_display_title: "Defense-related R&D and the growth of the postwar information technology industrial complex in the United States"
 argument_kind: "journal-article"
-argument_related_count: 38
+argument_related_count: 37
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#dbeafe"

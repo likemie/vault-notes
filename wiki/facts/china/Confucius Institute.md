@@ -38,10 +38,10 @@ related_concepts:
   - "[[Internationalization of Higher Education]]"
   - "[[Outward-Oriented Internationalization]]"
   - "[[Hard Power]]"
-  - "[[Document]]"
-  - "[[Geopolitics]]"
   - "[[China Competence]]"
   - "[[De-risking]]"
+  - "[[Document]]"
+  - "[[Geopolitics]]"
 related_theories: []
 related_methods:
   - "[[Qualitative Interview]]"
@@ -52,11 +52,11 @@ related_persons:
 related_facts:
   - "[[Belt and Road Initiative]]"
   - "[[American Spaces]]"
-  - "[[China Strategy of the Federal Government]]"
   - "[[German Academic Exchange Service]]"
+  - "[[China Strategy of the Federal Government]]"
 related_arguments:
-  - "[[Argument_Nordtveit_2011_IJED]]"
   - "[[Argument_Woo_2023_HEP]]"
+  - "[[Argument_Nordtveit_2011_IJED]]"
   - "[[Argument_Custer_2021_AidData]]"
   - "[[Argument_Velasco_2022_CSJ]]"
   - "[[Argument_King_2020_ECNUROE]]"

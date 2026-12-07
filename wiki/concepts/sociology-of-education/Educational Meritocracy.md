@@ -11,7 +11,7 @@ aliases:
 summary: "将标准化考试成绩作为衡量个人能力与努力的客观标尺，并据此进行课程分流、高等教育选拔与社会经济地位分配的制度与意识形态安排，在为社会流动提供形式平等合法性的同时，深层加剧阶层优势再生产并固化应试教学体制"
 type: concept
 domain: "sociology-of-education"
-related_count: 25
+related_count: 27
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -36,10 +36,12 @@ related_concepts:
   - "[[High-Stakes Testing]]"
   - "[[Pedagogical Hybridity]]"
   - "[[Curriculum Alignment]]"
+  - "[[Hopelessness in Schooling]]"
 related_arguments:
   - "[[Argument_Deng_2016_CE]]"
   - "[[Argument_Lim_2015_CurricInq]]"
   - "[[Argument_Lim_2013_APJE]]"
+  - "[[Argument_Xie_2017_PKUER]]"
 related_facts:
   - "[[Cram Schools]]"
   - "[[Primary School Leaving Examination]]"
@@ -54,7 +56,7 @@ related_persons:
 confidence: high
 status: draft
 created: 2026-11-18
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---

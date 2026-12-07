@@ -8,7 +8,7 @@ aliases:
 summary: "黑格尔哲学中客观精神的核心概念，指特定群体与时代在法律、道德及社会风俗中所体现的共同体生活实践，也是当代诠释学重塑艺术真理地位的关键依据。"
 type: concept
 domain: "educational-philosophy"
-related_count: 8
+related_count: 9
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -17,8 +17,8 @@ tags:
   - theme/aesthetics
   - theme/idealism
 related_concepts:
-  - "[[Absolute Spirit]]"
   - "[[Romantic Irony]]"
+  - "[[Absolute Spirit]]"
   - "[[End of Art]]"
 related_theories:
   - "[[Hegel's Aesthetics]]"
@@ -27,14 +27,15 @@ related_instruments: []
 related_persons:
   - "[[Georg Wilhelm Friedrich Hegel]]"
   - "[[Aristotle]]"
-  - "[[Friedrich Schlegel]]"
+  - "[[Immanuel Kant]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch05]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch02]]"
 confidence: high
 status: draft
 created: "2026-11-15"
-updated: 2026-11-15
+updated: 2026-12-07
 ---
 
 ---

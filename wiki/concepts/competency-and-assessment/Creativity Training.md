@@ -11,7 +11,7 @@ aliases:
 summary: "通过显性认知策略、启发式重构工具、建构主义探究环境与情境指导语，系统识别、激发与提升个体与群体创造潜能的教育教学干预方案。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 59
+related_count: 58
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -24,7 +24,6 @@ tags:
 related_concepts:
   - "[[Creativity]]"
   - "[[Problem Solving]]"
-  - "[[Genius]]"
   - "[[Direct Instruction]]"
   - "[[Critical Thinking]]"
   - "[[Paradigm]]"
@@ -89,7 +88,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-08-24
-updated: 2026-11-15
+updated: 2026-12-07
 ---
 
 > [!def] Creativity Training

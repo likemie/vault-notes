@@ -7,7 +7,7 @@ aliases:
 summary: "黑格尔指称古希腊文明阶段的美学概念，指宗教与艺术合而为一、艺术作品直接承担最高真理表达的历史形态。哈默迈斯特进一步辨析艺术宗教与现代艺术超越自律之新浪漫形而上学契约的本质区别。"
 type: concept
 domain: "educational-philosophy"
-related_count: 9
+related_count: 8
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -17,13 +17,12 @@ tags:
   - theme/aesthetics
   - theme/idealism
 related_concepts:
-  - "[[Absolute Spirit]]"
-  - "[[End of Art]]"
+  - "[[New Mythology]]"
   - "[[Kunstformen]]"
-  - "[[Philosophical Aesthetics]]"
+  - "[[End of Art]]"
+  - "[[Absolute Spirit]]"
   - "[[Aesthetic Autonomy]]"
-related_theories:
-  - "[[Hegel's Aesthetics]]"
+related_theories: []
 related_methods: []
 related_instruments: []
 related_persons:
@@ -35,7 +34,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-15
-updated: 2026-11-16
+updated: 2026-12-07
 ---
 
 ---

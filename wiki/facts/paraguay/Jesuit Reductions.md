@@ -12,9 +12,9 @@ subtype: event
 region: "paraguay"
 fact_region: "paraguay"
 fact_kind: "event"
-fact_related_count: 14
-fact_related_level: 1
-fact_related_stars: "⭐"
+fact_related_count: 6
+fact_related_level: 0
+fact_related_stars: "☆"
 fact_related_color: "#fef3c7"
 tags:
   - event/religious
@@ -26,28 +26,20 @@ tags:
 related_concepts:
   - "[[Print-Language]]"
   - "[[Creole Nationalism]]"
-  - "[[Nationalism]]"
-  - "[[Administrative Pilgrimage]]"
-  - "[[Uti Possidetis]]"
-related_theories:
-  - "[[Imagined Community]]"
+related_theories: []
 related_methods: []
 related_instruments: []
 related_persons:
-  - "[[Benedict Anderson]]"
   - "[[Carlos III]]"
-  - "[[Marquis of Pombal]]"
 related_facts:
   - "[[Expulsion of the Jesuits 1767]]"
   - "[[Bourbon Reforms]]"
-  - "[[Pombaline Reforms]]"
 related_arguments:
   - "[[Argument_Anderson_2016_Verso_Ch04]]"
-  - "[[Argument_Anderson_2016_Verso]]"
 confidence: high
 status: draft
 created: 2026-11-13
-updated: 2026-11-13
+updated: 2026-12-07
 ---
 
 ---

@@ -8,7 +8,7 @@ aliases:
 summary: "主权国家超越政府间传统渠道直接沟通与影响外国公众的战略实践；涵盖经济纽带、社会纽带与网络纽带的三维架构，揭示资金与机构扩张面临的权力转化困境及精英与大众认同分流。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 28
+related_count: 27
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -39,7 +39,6 @@ related_arguments:
   - "[[Argument_Velasco_2022_CSJ]]"
   - "[[Argument_Zhu_Yang_2023_HEP]]"
 related_methods:
-  - "[[Participatory Research]]"
   - "[[Network Analysis]]"
   - "[[Effect Size]]"
   - "[[Questionnaire]]"
@@ -54,7 +53,7 @@ related_facts:
 confidence: high
 status: draft
 created: 2026-10-22
-updated: 2026-11-11
+updated: 2026-12-07
 ---
 
 ---

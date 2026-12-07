@@ -11,9 +11,9 @@ title: "Argument_Karp_Zamiska_2025_Technological_Republic_Ch01"
 argument_key: "Argument_Karp_Zamiska_2025_Technological_Republic_Ch01"
 argument_display_title: "Lost valley"
 argument_kind: "book-chapter"
-argument_related_count: 46
-argument_related_level: 4
-argument_related_stars: "💎⭐"
+argument_related_count: 38
+argument_related_level: 3
+argument_related_stars: "💎"
 argument_related_color: "#fef3c7"
 book_title: "The Technological Republic: Hard Power, Soft Belief, and the Future of the West"
 publication_place: "New York"
@@ -40,10 +40,8 @@ related_concepts:
   - "[[Polymath]]"
   - "[[Public-Private Partnership]]"
   - "[[Star Scientists]]"
-  - "[[The Sublime]]"
   - "[[Intellectual Capital]]"
   - "[[Techno-Utopianism]]"
-  - "[[Genius]]"
   - "[[Other Transaction Authority]]"
   - "[[Artificial General Intelligence]]"
   - "[[Performativity]]"
@@ -66,17 +64,11 @@ related_persons:
   - "[[Benjamin Franklin]]"
   - "[[Franklin D. Roosevelt]]"
   - "[[Vannevar Bush]]"
-  - "[[Herbert Hoover]]"
-  - "[[J. C. R. Licklider]]"
-  - "[[Dwight D. Eisenhower]]"
 related_facts:
   - "[[Office of Scientific Research and Development]]"
   - "[[Fairchild Semiconductor]]"
   - "[[Manhattan Project]]"
   - "[[Science, The Endless Frontier 1945]]"
-  - "[[DARPA]]"
-  - "[[ARPANET]]"
-  - "[[National Aeronautics and Space Administration]]"
   - "[[Autonomous Drone Swarms]]"
   - "[[Department of Defense]]"
   - "[[Research in Schools Evaluation]]"
@@ -87,7 +79,7 @@ sources:
 part_of: "[[Argument_Karp_Zamiska_2025_Technological_Republic]]"
 status: draft
 created: 2026-10-07
-updated: 2026-11-15
+updated: 2026-12-07
 ---
 ---
 

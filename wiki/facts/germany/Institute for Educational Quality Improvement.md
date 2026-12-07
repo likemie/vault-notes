@@ -12,7 +12,7 @@ subtype: organization
 region: germany
 fact_region: "germany"
 fact_kind: "organization"
-fact_related_count: 31
+fact_related_count: 30
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#dcfce7"
@@ -36,14 +36,13 @@ related_concepts:
   - "[[Champ]]"
   - "[[Competitiveness]]"
   - "[[Topological Spatialisation]]"
-  - "[[Document]]"
 related_theories:
   - "[[Governing at a Distance]]"
 related_methods:
   - "[[Item Response Theory]]"
 related_persons:
-  - "[[Sigrid Hartong]]"
   - "[[Olaf Köller]]"
+  - "[[Sigrid Hartong]]"
 related_facts:
   - "[[Standing Conference of the Ministers of Education and Cultural Affairs]]"
   - "[[Gesamtstrategie zum Bildungsmonitoring]]"
@@ -66,7 +65,7 @@ related_arguments:
 confidence: high
 status: stable
 created: 2026-09-18
-updated: 2026-11-24
+updated: 2026-12-07
 ---
 
 ---

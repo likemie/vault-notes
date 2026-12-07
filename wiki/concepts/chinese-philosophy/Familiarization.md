@@ -18,11 +18,11 @@ tags:
   - theme/learning
   - theory/confucianism
 related_concepts:
-  - "[[Learning Virtues]]"
-  - "[[Refined Mastery]]"
-  - "[[Rote Learning]]"
   - "[[Chinese Learner]]"
+  - "[[Rote Learning]]"
+  - "[[Refined Mastery]]"
   - "[[Self-Cultivation]]"
+  - "[[Learning Virtues]]"
 related_theories: []
 related_methods: []
 related_instruments: []

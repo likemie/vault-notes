@@ -9,9 +9,9 @@ aliases:
 summary: "由国家或地方政府授权的外部独立机构对学校教育教学质量、管理运行与合规状态开展现场审查、评级发布与行政问责的制度化规制机制"
 type: concept
 domain: "educational-policy-reform"
-related_count: 71
-related_level: 7
-related_stars: "💎💎⭐"
+related_count: 68
+related_level: 6
+related_stars: "💎💎"
 related_color: "#ddd6fe"
 tags:
   - theme/educational-governance
@@ -26,10 +26,6 @@ related_concepts:
   - "[[Discourse]]"
   - "[[Test-Based Accountability]]"
   - "[[Self-control]]"
-  - "[[Performativity]]"
-  - "[[Public-Private Partnership]]"
-  - "[[Professional Learning Community]]"
-  - "[[Academic Achievement]]"
   - "[[School Leadership]]"
   - "[[Dialogue in Education]]"
   - "[[Quasi-market]]"
@@ -41,9 +37,12 @@ related_concepts:
   - "[[Evidence-Based Education]]"
   - "[[International Large-Scale Assessments]]"
   - "[[Praxis]]"
+  - "[[Public-Private Partnership]]"
+  - "[[Professional Learning Community]]"
   - "[[Transnational Education]]"
   - "[[New Public Management]]"
   - "[[Research Translation]]"
+  - "[[Academic Achievement]]"
   - "[[Forensic Style of Inspection]]"
   - "[[Assemblage]]"
   - "[[Research Utilization]]"
@@ -63,7 +62,6 @@ related_theories:
   - "[[Path Dependence]]"
 related_methods:
   - "[[Classroom Observation]]"
-  - "[[Winnowing]]"
   - "[[Action Research]]"
   - "[[Triangulation]]"
   - "[[Fieldwork]]"
@@ -76,31 +74,30 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[Michael Gove]]"
-  - "[[Andreas Schleicher]]"
   - "[[Jason Beech]]"
 related_facts:
   - "[[Schulqualität Allgemeinbildung]]"
   - "[[Ofsted]]"
   - "[[OECD]]"
-  - "[[Nord Anglia Education]]"
-  - "[[PISA]]"
-  - "[[Vergleichsarbeiten]]"
   - "[[Grammar School]]"
+  - "[[Vergleichsarbeiten]]"
+  - "[[PISA]]"
+  - "[[Nord Anglia Education]]"
   - "[[Swedish Schools Inspectorate]]"
   - "[[Standing Conference of the Ministers of Education and Cultural Affairs]]"
 related_arguments:
   - "[[Argument_Grey_2018_CE]]"
   - "[[Argument_Dedering_2009_EERJ]]"
   - "[[Argument_Altrichter_2019_ZfB]]"
-  - "[[Argument_Beech_2009_GlobalGarden]]"
+  - "[[Argument_Manitius_vanHolt_2019_BzS]]"
   - "[[Argument_Bainbridge_2022_ROE]]"
   - "[[Argument_Cowen_2015_CHESS]]"
-  - "[[Argument_Manitius_vanHolt_2019_BzS]]"
+  - "[[Argument_Beech_2009_GlobalGarden]]"
   - "[[Argument_Segerholm_Lindgren_Novak_2022_SJER]]"
 confidence: high
 status: draft
 created: 2026-09-11
-updated: 2026-11-20
+updated: 2026-12-07
 ---
 
 ---

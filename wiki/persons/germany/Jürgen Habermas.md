@@ -11,10 +11,10 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 49
-person_related_level: 4
-person_related_stars: "💎⭐"
-person_related_color: "#fce7f3"
+person_related_count: 50
+person_related_level: 5
+person_related_stars: "💎⭐⭐"
+person_related_color: "#ffedd5"
 born: "1929"
 died: ""
 lifespan: "1929–至今"
@@ -65,6 +65,7 @@ related_methods:
   - "[[Effect Size]]"
 related_instruments: []
 related_persons:
+  - "[[Jürgen Habermas]]"
   - "[[Immanuel Kant]]"
   - "[[Friedrich Wilhelm Joseph Schelling]]"
   - "[[Theodor Adorno]]"
@@ -87,7 +88,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-06-13
-updated: 2026-11-24
+updated: 2026-12-07
 ---
 
 ---

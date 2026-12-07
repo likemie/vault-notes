@@ -27,11 +27,13 @@ related_concepts:
   - "[[Apprenticeship]]"
   - "[[Process-Oriented Examination]]"
   - "[[Document]]"
+  - "[[Portable Occupational Skills]]"
   - "[[Brain Drain]]"
   - "[[Paradigm]]"
   - "[[Gatekeepers]]"
   - "[[Berufsprinzip]]"
   - "[[Alienation]]"
+  - "[[Verbundausbildung]]"
   - "[[Work-Based Learning]]"
   - "[[Heterogeneity]]"
   - "[[Verschulung]]"
@@ -64,14 +66,14 @@ sources:
 part_of:
 status: draft
 created: 2026-11-21
-updated: 2026-11-23
+updated: 2026-12-07
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Thelen_2007_RegGov"
 argument_key: "Argument_Thelen_2007_RegGov"
 argument_display_title: "Contemporary challenges to the German vocational training system"
 argument_kind: "journal-article"
-argument_related_count: 34
+argument_related_count: 36
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#dbeafe"

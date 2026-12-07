@@ -10,10 +10,10 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 12
-person_related_level: 1
-person_related_stars: "⭐"
-person_related_color: "#dbeafe"
+person_related_count: 8
+person_related_level: 0
+person_related_stars: "☆"
+person_related_color: "#e5e7eb"
 born: "1874"
 died: "1945"
 lifespan: "1874–1945"
@@ -24,27 +24,23 @@ tags:
   - theme/neo-kantianism
 related_concepts:
   - "[[Animal Symbolicum]]"
-  - "[[Positivism]]"
-  - "[[Mimesis]]"
   - "[[Catharsis]]"
+  - "[[Mimesis]]"
 related_theories:
   - "[[Cassirer's Aesthetics]]"
 related_methods: []
 related_instruments: []
 related_persons:
   - "[[Immanuel Kant]]"
-  - "[[Friedrich Nietzsche]]"
-  - "[[Plato]]"
-  - "[[Aristotle]]"
   - "[[Georg Lukács]]"
 related_facts: []
 related_arguments:
-  - "[[Argument_Hammermeister_2002_Cambridge_Ch02]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch08]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch02]]"
 confidence: high
 status: active
 created: "2026-11-15"
-updated: 2026-11-24
+updated: 2026-12-07
 ---
 
 ---

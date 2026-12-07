@@ -15,7 +15,7 @@ aliases:
 summary: "高等教育机构在母国境外部署全资或联合拥有的实体校园，提供全日制学位教育并冠以母校名称的跨境教育办学形态"
 type: concept
 domain: "higher-education"
-related_count: 18
+related_count: 19
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -50,10 +50,11 @@ related_facts:
 related_arguments:
   - "[[Argument_Woo_2023_HEP]]"
   - "[[Argument_Velasco_2022_CSJ]]"
+  - "[[Argument_He_2018_HEP]]"
 confidence: high
 status: active
 created: 2026-10-19
-updated: 2026-11-13
+updated: 2026-12-07
 ---
 
 ---

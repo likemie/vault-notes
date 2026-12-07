@@ -11,7 +11,7 @@ summary: "基于潜在特质与概率函数的现代心理测量与测验理论�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 32
+method_related_count: 30
 method_related_level: 3
 method_related_stars: "💎"
 method_related_color: "#dcfce7"
@@ -32,12 +32,9 @@ related_concepts:
   - "[[Feedback]]"
   - "[[Paradigm]]"
   - "[[Center of Calculation]]"
-  - "[[Document]]"
-  - "[[Data Infrastructure]]"
   - "[[Topological Spatialisation]]"
 related_theories:
   - "[[Classical Test Theory]]"
-  - "[[Governing at a Distance]]"
 related_methods:
   - "[[Questionnaire]]"
   - "[[Likert Scale]]"
@@ -59,11 +56,12 @@ related_facts:
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch24]]"
   - "[[Argument_Hartong_2018_GSE]]"
+  - "[[Argument_Sjøberg_2015_EJMSTE]]"
 related_instruments: []
 confidence: high
 status: stable
 created: 2026-07-24
-updated: 2026-11-02
+updated: 2026-12-07
 ---
 
 ---

@@ -8,10 +8,10 @@ cssclasses:
   - person-page
 nationality: greece
 person_region: "greece"
-person_related_count: 31
-person_related_level: 3
-person_related_stars: "💎"
-person_related_color: "#ede9fe"
+person_related_count: 29
+person_related_level: 2
+person_related_stars: "⭐⭐"
+person_related_color: "#e0e7ff"
 born: "384 BCE"
 died: "322 BCE"
 lifespan: "384 BCE – 322 BCE"
@@ -50,8 +50,6 @@ related_persons:
   - "[[Moses Mendelssohn]]"
   - "[[Georg Wilhelm Friedrich Hegel]]"
   - "[[Karl Rosenkranz]]"
-  - "[[Ernst Cassirer]]"
-  - "[[Georg Lukács]]"
 related_facts:
   - "[[1968 Stanford Western Civ Reform]]"
 related_arguments:
@@ -59,13 +57,13 @@ related_arguments:
   - "[[Argument_Karp_Zamiska_2025_Technological_Republic]]"
   - "[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch07]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch01]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch02]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch05]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch08]]"
-  - "[[Argument_Hammermeister_2002_Cambridge_Ch02]]"
 confidence: high
 status: active
 created: 2026-07-25
-updated: 2026-11-24
+updated: 2026-12-07
 ---
 
 ---

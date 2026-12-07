@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 0
+person_related_count: 7
 person_related_level: 0
 person_related_stars: "☆"
 person_related_color: "#e5e7eb"
@@ -20,10 +20,21 @@ tags:
   - 批判性思维
   - 教学评价
   - 教育哲学
+related_concepts:
+  - "[[Critical Thinking]]"
+  - "[[Community of Inquiry]]"
+  - "[[Authentic Assessment]]"
+related_theories:
+  - "[[Paul-Elder Critical Thinking Framework]]"
+related_persons:
+  - "[[John Dewey]]"
+  - "[[Matthew Lipman]]"
+related_arguments:
+  - "[[Argument_Lim_2015_CurricInq]]"
 confidence: medium
 status: draft
 created: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---

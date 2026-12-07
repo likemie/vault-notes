@@ -22,8 +22,8 @@ tags:
   - theme/international-education
   - theme/experiential-education
 related_concepts:
-  - "[[International Baccalaureate]]"
   - "[[International Education]]"
+  - "[[International Baccalaureate]]"
 related_theories: []
 related_methods: []
 related_instruments: []

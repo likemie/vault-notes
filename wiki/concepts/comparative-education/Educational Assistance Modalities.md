@@ -8,10 +8,10 @@ aliases:
 summary: "衡量跨国教育援助结构与功能变迁的分析范式，将教育发展合作划分为校舍教学基建、奖学金与职教技术培训、联合科研知识生产及文化交流四大标准化形态，揭示教育援助从单一硬件捐赠转向人力资本管道的演进历程。"
 type: concept
 domain: "comparative-education"
-related_count: 24
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 19
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - concept/comparative-education
   - theme/educational-aid
@@ -23,13 +23,11 @@ related_arguments:
   - "[[Argument_Nordtveit_2011_IJED]]"
 related_concepts:
   - "[[Educational Diplomacy]]"
-  - "[[Alienation]]"
   - "[[Paradigm]]"
   - "[[Knowledge Production]]"
   - "[[Transnational Education]]"
   - "[[Study Abroad]]"
   - "[[Sino-Foreign Cooperation in Running Schools]]"
-  - "[[Heterogeneity]]"
   - "[[International Education]]"
   - "[[South-South Cooperation]]"
   - "[[Pragmatic Paradigm]]"
@@ -41,15 +39,12 @@ related_facts:
   - "[[OECD]]"
   - "[[Luban Workshop]]"
   - "[[Confucius Institute]]"
-  - "[[Research in Schools Evaluation]]"
-  - "[[Belt and Road Initiative]]"
   - "[[Education for All]]"
   - "[[Millennium Development Goals]]"
-  - "[[China-Pakistan Economic Corridor]]"
 confidence: high
 status: active
 created: 2026-10-22
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---

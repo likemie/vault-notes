@@ -11,7 +11,7 @@ subtype: event
 region: germany
 fact_region: "germany"
 fact_kind: "event"
-fact_related_count: 13
+fact_related_count: 14
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#fef3c7"
@@ -41,10 +41,11 @@ related_persons:
 related_facts: []
 related_arguments:
   - "[[Argument_Wang_Barabasi_2021_Cambridge_Unit04]]"
+  - "[[Argument_VonDerHeyden_Heinze_2025_PLOSONE]]"
 confidence: high
 status: active
 created: "2026-10-30"
-updated: 2026-11-20
+updated: 2026-12-07
 ---
 
 ---

@@ -10,10 +10,10 @@ aliases:
 summary: "古代东亚以中华帝国为中心的区域国际关系与地缘政治秩序模型。经典费正清模型主张其为基于文化优越感与王化道德感召的阶序同化体系；现代修正派学者（康灿雄、周方银、濮德培等）与本尼迪克特·安德森则解构其为中心与边缘在非对称权力格局下通过仪式化厚往薄来、国号赐封与边境互市管理互动、维持长久区域和平并实现利益互惠的务实制度安排。"
 type: theory
 theory_field: "political-economy-geopolitics"
-theory_related_count: 22
-theory_related_level: 2
-theory_related_stars: "⭐⭐"
-theory_related_color: "#e0e7ff"
+theory_related_count: 18
+theory_related_level: 1
+theory_related_stars: "⭐"
+theory_related_color: "#dbeafe"
 tags:
   - theory/geopolitics
   - imperial-china
@@ -29,10 +29,7 @@ related_concepts:
   - "[[Hard Power]]"
   - "[[Study Abroad]]"
   - "[[Research Question]]"
-  - "[[Transnational Education]]"
-  - "[[South-South Cooperation]]"
   - "[[Cultural Recognition]]"
-  - "[[Dynastic Realm]]"
 related_theories:
   - "[[Wight's Three Traditions of International Theory]]"
   - "[[Neo-Tributary Perspective]]"
@@ -44,7 +41,6 @@ related_persons:
   - "[[John King Fairbank]]"
   - "[[Suyan Pan]]"
   - "[[Rui Yang]]"
-  - "[[Benedict Anderson]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Zhu_Yang_2025_HE]]"
@@ -52,7 +48,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-20
-updated: 2026-11-13
+updated: 2026-12-07
 ---
 
 ---

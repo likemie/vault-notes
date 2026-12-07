@@ -12,10 +12,10 @@ aliases:
 summary: "胡塞尔先验现象学核心方法，主张中止对外部实在的自然态度并将世界放入括号以直面纯粹意识流。在质性探究中表现为反思性自律，在工程思维中体现为直面系统因果的悬置评判；在超国家治理中体现为将国家历史脉络放入括号的等值通约权力运作，以及跨国专家网络对民主代议与公法审议的结构性悬置。"
 type: concept
 domain: "educational-philosophy"
-related_count: 56
-related_level: 5
-related_stars: "💎⭐⭐"
-related_color: "#fecdd3"
+related_count: 45
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 tags:
   - theme/phenomenology
   - paradigm/interpretive
@@ -24,7 +24,7 @@ tags:
   - theme/engineering-mindset
   - theme/governance
 related_concepts:
-  - "[[Epistemology]]"
+  - "[[Epoché]]"
   - "[[Ontology]]"
   - "[[Commensuration]]"
   - "[[Reflexivity]]"
@@ -35,24 +35,15 @@ related_concepts:
   - "[[Intentionality]]"
   - "[[Reliability]]"
   - "[[Theory of Knowledge]]"
-  - "[[European Education Space]]"
-  - "[[Subsidiarity Principle]]"
-  - "[[Data Infrastructure]]"
+  - "[[Epistemology]]"
   - "[[Construct]]"
   - "[[Typification]]"
   - "[[Hypothesis]]"
-  - "[[Alienation]]"
   - "[[State Educational Sovereignty]]"
   - "[[Policy Network]]"
-  - "[[Document]]"
-  - "[[Operationalization]]"
-  - "[[Heterogeneity]]"
-  - "[[Paradigm]]"
+  - "[[Data Infrastructure]]"
 related_theories:
   - "[[Phenomenology]]"
-  - "[[Human Capital Theory]]"
-  - "[[Post-structuralism]]"
-  - "[[Governing at a Distance]]"
 related_methods:
   - "[[Five Whys]]"
   - "[[Qualitative Research]]"
@@ -72,24 +63,22 @@ related_persons:
   - "[[Bob Lingard]]"
   - "[[Nikolas Rose]]"
   - "[[Alain Desrosières]]"
-  - "[[Hans-Georg Gadamer]]"
 related_facts:
   - "[[OECD]]"
   - "[[PISA]]"
   - "[[National Education]]"
-  - "[[ASEAN Credit Transfer System]]"
   - "[[EU]]"
   - "[[Palantir Technologies]]"
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01]]"
   - "[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch14]]"
   - "[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy]]"
-  - "[[Argument_Grek_2009_JEdPolicy]]"
   - "[[Argument_Munch_2014_TCR]]"
+  - "[[Argument_Grek_2009_JEdPolicy]]"
 confidence: high
 status: stable
 created: 2026-06-14
-updated: 2026-11-21
+updated: 2026-12-07
 ---
 
 ---

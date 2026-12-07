@@ -10,7 +10,7 @@ aliases:
 summary: "由历史文化过程积淀并持续演进的共享概念框架，在微观层面指文化成员用以解释、预测与指导学习及社会行动的原型图式（如东西方学习模型），在宏观跨国层面指世界社会理论所论述的普世化制度脚本（如国民经济发展、公民资产与国家可改进性信念）。"
 type: theory
 theory_field: "sociology-of-education"
-theory_related_count: 48
+theory_related_count: 42
 theory_related_level: 4
 theory_related_stars: "💎⭐"
 theory_related_color: "#fce7f3"
@@ -27,13 +27,9 @@ related_concepts:
   - "[[Ideal Learner]]"
   - "[[Heterogeneity]]"
   - "[[Dual School System]]"
-  - "[[Falsification]]"
   - "[[Scaffolding]]"
   - "[[Confucian Heritage Cultures]]"
   - "[[Enlightenment]]"
-  - "[[Student Attitude]]"
-  - "[[Mimesis]]"
-  - "[[Structural Adjustment Programs]]"
   - "[[Research Question]]"
   - "[[Discourse]]"
   - "[[Institutional Mimesis]]"
@@ -50,11 +46,9 @@ related_theories:
   - "[[World-Systems Theory]]"
 related_methods:
   - "[[Ethnography]]"
-  - "[[Prototype Methods]]"
-  - "[[Network Analysis]]"
-  - "[[Ideology Critique]]"
   - "[[In-depth Interview]]"
   - "[[Qualitative Observation]]"
+  - "[[Prototype Methods]]"
   - "[[Analytic Framework]]"
 related_persons:
   - "[[Stanford School]]"
@@ -72,12 +66,12 @@ related_arguments:
   - "[[Argument_Li_2012_Cambridge]]"
   - "[[Argument_Arnove_2009_WorldSystems]]"
   - "[[Argument_Olmos_Torres_2009_StateTheories]]"
-  - "[[Argument_Zheng_2023_ShanghaiSanlian_Ch05]]"
   - "[[Argument_Munch_2014_TCR]]"
+  - "[[Argument_Zheng_2023_ShanghaiSanlian_Ch05]]"
 confidence: high
 status: completed
 created: 2026-05-22
-updated: 2026-11-21
+updated: 2026-12-07
 ---
 
 ---

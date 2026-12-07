@@ -9,7 +9,7 @@ aliases:
 summary: "研究者与实践者审视自身角色、背景、偏见与隐性假设如何塑造研究与行动全过程的认识论机制，从现象学哲学根基延伸至行动研究、教育探究反思性（防范活动陷阱）及人机协同分析中的人在回路主体责任。"
 type: concept
 domain: "research-methodology"
-related_count: 92
+related_count: 90
 related_level: 9
 related_stars: "💎💎💎"
 related_color: "#ddd6fe"
@@ -55,13 +55,12 @@ related_concepts:
   - "[[Big Science]]"
   - "[[Document]]"
   - "[[Operationalization]]"
+  - "[[Didaktik]]"
   - "[[Reflective Thinking]]"
   - "[[Chain of Evidence]]"
   - "[[Qualitative Validity]]"
   - "[[Reliability]]"
   - "[[Double Hermeneutic]]"
-  - "[[Dialogue in Education]]"
-  - "[[Variable]]"
   - "[[Self-Improving School System]]"
   - "[[Technical Rationality]]"
   - "[[Policy Borrowing]]"
@@ -88,15 +87,12 @@ related_methods:
   - "[[Negative Case Analysis]]"
   - "[[Triangulation]]"
   - "[[External Auditor]]"
-  - "[[Questionnaire]]"
-  - "[[Effect Size]]"
-  - "[[Multimodal Discourse Analysis]]"
   - "[[Comparative Case Study]]"
 related_persons:
   - "[[Alfred Schutz]]"
   - "[[Harold Garfinkel]]"
-  - "[[Derek de Solla Price]]"
-  - "[[Roy Nash]]"
+  - "[[Hilbert Meyer]]"
+  - "[[Donald A. Schön]]"
   - "[[Klaus Nielsen]]"
   - "[[Dashun Wang]]"
   - "[[Albert-László Barabási]]"
@@ -110,15 +106,17 @@ related_arguments:
   - "[[Argument_Rickinson_2022_EducRes]]"
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch30]]"
   - "[[Argument_Han_Gutierez_2026_IJSE]]"
+  - "[[Argument_Vavrus_2006_CICE]]"
+  - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18]]"
+  - "[[Argument_Meyer_2014_InterpretingData]]"
   - "[[Argument_Du_Yuan_2026_AIS]]"
   - "[[Argument_Wang_Barabasi_2021_Cambridge_Unit11]]"
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch31]]"
   - "[[Argument_Larsen_2019_EducSci]]"
-  - "[[Argument_Vavrus_2006_CICE]]"
 confidence: high
 status: stable
 created: 2026-06-14
-updated: 2026-12-03
+updated: 2026-12-07
 ---
 
 ---

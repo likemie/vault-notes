@@ -22,7 +22,10 @@ tags:
   - level/basic-education
 related_concepts:
   - "[[International Education]]"
+  - "[[Turnkey Project]]"
+  - "[[Principle of Non-Interference]]"
   - "[[Brain Drain]]"
+  - "[[Elite Capture]]"
   - "[[Educational Assistance Modalities]]"
   - "[[Transnational Education]]"
   - "[[South-South Cooperation]]"
@@ -35,13 +38,10 @@ related_concepts:
   - "[[Mentorship]]"
   - "[[Normal School]]"
   - "[[Country Ownership]]"
-  - "[[Turnkey Project]]"
   - "[[Tied Aid]]"
   - "[[Homework]]"
   - "[[Analytical Stance]]"
   - "[[Beijing Consensus]]"
-  - "[[Elite Capture]]"
-  - "[[Principle of Non-Interference]]"
   - "[[Document]]"
 related_theories:
   - "[[Human Capital Theory]]"
@@ -60,12 +60,12 @@ related_instruments: []
 related_persons:
   - "[[Bjørn H. Nordtveit]]"
 related_facts:
-  - "[[Bandung Conference]]"
-  - "[[Zhejiang Normal University]]"
   - "[[Confucius Institute]]"
+  - "[[Zhejiang Normal University]]"
   - "[[Forum on China-Africa Cooperation]]"
   - "[[UNESCO]]"
   - "[[Education for All]]"
+  - "[[Bandung Conference]]"
   - "[[OECD]]"
   - "[[Development Assistance Committee]]"
   - "[[International Monetary Fund]]"

@@ -46,19 +46,19 @@ related_persons:
   - "[[John Hattie]]"
   - "[[Hans-Günter Rolff]]"
 related_facts:
-  - "[[Realschule]]"
   - "[[Standing Conference of the Ministers of Education and Cultural Affairs]]"
+  - "[[Hauptschule]]"
+  - "[[Realschule]]"
   - "[[PISA]]"
   - "[[OECD]]"
   - "[[G8 Reform in Germany]]"
   - "[[Gesamtschule]]"
   - "[[PIRLS]]"
-  - "[[Hauptschule]]"
 related_arguments:
   - "[[Argument_Rolff_2014_SchoolStructure]]"
+  - "[[Argument_Demantowsky_Waldis_2014_HistoryEducation]]"
   - "[[Argument_Ertl_2006_ORE]]"
   - "[[Argument_Dustmann_2017_EconJ]]"
-  - "[[Argument_Demantowsky_Waldis_2014_HistoryEducation]]"
 confidence: high
 status: completed
 created: 2026-11-25

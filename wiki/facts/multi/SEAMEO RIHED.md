@@ -50,8 +50,8 @@ related_facts:
   - "[[SHARE Programme]]"
 related_arguments:
   - "[[Argument_Chou_2017_PolSoc]]"
-  - "[[Argument_Indrarajah_2026_NJCIE]]"
   - "[[Argument_Dang_2017_ORE]]"
+  - "[[Argument_Indrarajah_2026_NJCIE]]"
 confidence: high
 status: active
 created: 2026-10-29

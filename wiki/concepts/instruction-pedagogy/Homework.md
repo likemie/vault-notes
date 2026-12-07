@@ -8,7 +8,7 @@ aliases:
 summary: "教师布置并在校外非教学时段由学生独立或在支持下完成的学习任务，其学业效果受学段认知发展高度调节，并在元分析构念聚合与比较基线不对等上面临方法学争议"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 76
+related_count: 77
 related_level: 7
 related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
@@ -88,6 +88,7 @@ related_arguments:
   - "[[Argument_Nielsen_2021_NordPsych]]"
   - "[[Argument_Sahlgren_2015_CPS]]"
   - "[[Argument_Deng_2016_CE]]"
+  - "[[Argument_Cowen_2015_CHESS]]"
 related_persons:
   - "[[Steve Higgins]]"
   - "[[Wolfgang Beywl]]"

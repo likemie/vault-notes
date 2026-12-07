@@ -8,7 +8,7 @@ summary: "推断统计中用于判定样本观察差异是否足以拒绝零假�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 28
+method_related_count: 27
 method_related_level: 2
 method_related_stars: "⭐⭐"
 method_related_color: "#dcfce7"
@@ -44,8 +44,7 @@ related_methods:
   - "[[Qualitative Research]]"
   - "[[Case Study]]"
   - "[[Meta-analysis]]"
-related_persons:
-  - "[[Ewald Terhart]]"
+related_persons: []
 related_arguments:
   - "[[Argument_Allerup_2015_Paideia]]"
   - "[[Argument_Terhart_2011_JCS]]"
@@ -54,7 +53,7 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-05-05'
-updated: 2026-11-23
+updated: 2026-12-07
 ---
 
 ---

@@ -11,7 +11,7 @@ summary: "利用初始接触人的社会网络逐层扩展样本的非概率抽�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 42
+method_related_count: 44
 method_related_level: 4
 method_related_stars: "💎⭐"
 method_related_color: "#dbeafe"
@@ -58,8 +58,10 @@ related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch09]]"
   - "[[Argument_Teng_2025_CE]]"
   - "[[Argument_Santos_Silova_2026_Discourse]]"
-  - "[[Argument_Grek_2024_EERJ]]"
   - "[[Argument_Xie_2017_PKUER]]"
+  - "[[Argument_Grek_2024_EERJ]]"
+  - "[[Argument_Hofinghoff_Oliveira_2026_JRMA]]"
+  - "[[Argument_Cowen_2015_CHESS]]"
 related_theories: []
 related_facts:
   - "[[Reach]]"

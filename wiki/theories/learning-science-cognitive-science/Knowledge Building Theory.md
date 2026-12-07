@@ -12,7 +12,7 @@ aliases:
 summary: "以学习者共同体持续改进作为公共制品的观点、行使集体认知责任与动态反思性结构化为核心的协作探究理论，适用于分析课堂话语认识深度、探究社群自组织演化与科学知识创造环境设计。"
 type: theory
 theory_field: "learning-science-cognitive-science"
-theory_related_count: 43
+theory_related_count: 40
 theory_related_level: 4
 theory_related_stars: "💎⭐"
 theory_related_color: "#fce7f3"
@@ -27,16 +27,14 @@ related_concepts:
   - "[[Epistemic Agency]]"
   - "[[Epistemology]]"
   - "[[Collaborative Learning]]"
-  - "[[Theory of Knowledge]]"
   - "[[Discourse]]"
   - "[[Document]]"
   - "[[Problem Solving]]"
   - "[[Intentionality]]"
   - "[[Creativity]]"
   - "[[Knowledge Production]]"
-  - "[[Paradigm]]"
-  - "[[Operationalization]]"
   - "[[Epistemic Responsibility]]"
+  - "[[Paradigm]]"
   - "[[Reflective Structuration]]"
   - "[[Research Universities]]"
   - "[[Opportunistic Collaboration]]"
@@ -66,8 +64,7 @@ related_persons:
   - "[[Marlene Scardamalia]]"
   - "[[Carl Bereiter]]"
   - "[[Jianwei Zhang]]"
-related_facts:
-  - "[[Research in Schools Evaluation]]"
+related_facts: []
 related_arguments:
   - "[[Argument_Zhang_2022_SE]]"
   - "[[Argument_Murphy_2026_JTS]]"
@@ -75,7 +72,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-22
-updated: 2026-11-27
+updated: 2026-12-07
 ---
 
 > [!theory-position] 理论定位

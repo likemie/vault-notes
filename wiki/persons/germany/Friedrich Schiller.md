@@ -10,10 +10,10 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 34
-person_related_level: 3
-person_related_stars: "💎"
-person_related_color: "#ede9fe"
+person_related_count: 28
+person_related_level: 2
+person_related_stars: "⭐⭐"
+person_related_color: "#e0e7ff"
 born: "1759"
 died: "1805"
 lifespan: "1759–1805"
@@ -35,9 +35,6 @@ related_concepts:
   - "[[Freedom in Appearance]]"
   - "[[Sense Drive]]"
   - "[[Form Drive]]"
-  - "[[Aesthetic Autonomy]]"
-  - "[[Alienation]]"
-  - "[[Paradigm]]"
 related_theories:
   - "[[Schiller's Theory of Drives]]"
 related_methods: []
@@ -47,28 +44,25 @@ related_persons:
   - "[[Georg Wilhelm Friedrich Hegel]]"
   - "[[Gottfried Wilhelm Leibniz]]"
   - "[[Alexander Gottlieb Baumgarten]]"
-  - "[[Moses Mendelssohn]]"
   - "[[Johann Wolfgang von Goethe]]"
-  - "[[Georg Lukács]]"
   - "[[Friedrich Hölderlin]]"
   - "[[Friedrich Wilhelm Joseph Schelling]]"
-  - "[[Karl Marx]]"
   - "[[Friedrich Nietzsche]]"
   - "[[Theodor Adorno]]"
+  - "[[Moses Mendelssohn]]"
   - "[[Johann Gottlieb Fichte]]"
-  - "[[Hans-Georg Gadamer]]"
 related_facts: []
 related_arguments:
-  - "[[Argument_Hammermeister_2002_Cambridge_Ch01]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch03]]"
-  - "[[Argument_Hammermeister_2002_Cambridge_Ch07]]"
-  - "[[Argument_Hammermeister_2002_Cambridge_Ch08]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch01]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch10]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch02]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch07]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch08]]"
 confidence: high
 status: active
 created: "2026-11-15"
-updated: 2026-11-28
+updated: 2026-12-07
 ---
 
 ---

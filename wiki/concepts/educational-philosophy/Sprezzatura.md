@@ -7,7 +7,7 @@ aliases:
 summary: "源自文艺复兴宫廷美学的创作与风度理想，指精湛技艺看似不费吹灰之力、全无人工斧凿与学院匠气的自然呈现，并在康德美学中成为“艺术应显得像自然”的天才准则。"
 type: concept
 domain: "educational-philosophy"
-related_count: 6
+related_count: 5
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -17,7 +17,6 @@ tags:
 related_concepts:
   - "[[Aesthetic Genius]]"
   - "[[Philosophical Aesthetics]]"
-  - "[[Artefact]]"
   - "[[Purposiveness without Purpose]]"
 related_persons:
   - "[[Immanuel Kant]]"
@@ -26,7 +25,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-15
-updated: 2026-11-22
+updated: 2026-12-07
 ---
 
 ---

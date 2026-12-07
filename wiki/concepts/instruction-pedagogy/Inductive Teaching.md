@@ -8,10 +8,10 @@ aliases:
 summary: "以具体经验、实例或问题为起点，引导学生通过观察、分析与比较自主提炼规则、原理或概念结构的教学范式；与演译式显性教学相对，涵盖探究学习、问题导向学习与发现学习等多元形态；在实证二阶综合中曾因效应量偏低及概念错划引发关于元分析分类偏倚的学术审视。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 20
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 16
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - subject/instruction
   - level/k12
@@ -21,33 +21,29 @@ related_concepts:
   - "[[Direct Instruction]]"
   - "[[Inquiry-Based Learning]]"
   - "[[Problem-Based Learning]]"
-  - "[[Constructivist Instruction]]"
-  - "[[Active Learning]]"
-  - "[[Category Mistake]]"
-  - "[[Cognitive Load Theory]]"
-  - "[[Visible Learning]]"
-  - "[[Dependent Variable]]"
   - "[[Variable]]"
-related_theories:
+  - "[[Constructivist Instruction]]"
+  - "[[Category Mistake]]"
   - "[[Constructivist Paradigm]]"
+related_theories: []
 related_methods:
   - "[[Meta-analysis]]"
-  - "[[Meta-meta-analysis]]"
   - "[[Effect Size]]"
 related_instruments: []
 related_persons:
-  - "[[John Hattie]]"
-  - "[[Christof Wecker]]"
   - "[[Ewald Terhart]]"
-related_facts:
-  - "[[Visible Learning Meta-X]]"
+  - "[[Christof Wecker]]"
+  - "[[Hans Anand Pant]]"
+  - "[[John Hattie]]"
+related_facts: []
 related_arguments:
-  - "[[Argument_Wecker_2016_ZfE]]"
   - "[[Argument_Terhart_2014_HolyGrail]]"
+  - "[[Argument_Wecker_2016_ZfE]]"
+  - "[[Argument_Pant_2014_VisibleEvidence]]"
 confidence: high
 status: active
 created: 2026-10-22
-updated: 2026-12-04
+updated: 2026-12-07
 ---
 
 ---

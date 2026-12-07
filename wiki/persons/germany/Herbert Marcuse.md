@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 4
+person_related_count: 7
 person_related_level: 0
 person_related_stars: "☆"
 person_related_color: "#e5e7eb"
@@ -22,8 +22,10 @@ tags:
   - field/philosophy
   - theme/aesthetics
   - theme/critical-theory
-related_concepts: []
-related_theories: []
+related_concepts:
+  - "[[Repressive Tolerance]]"
+related_theories:
+  - "[[Marcuse's Aesthetics]]"
 related_methods: []
 related_instruments: []
 related_persons:
@@ -32,11 +34,12 @@ related_persons:
   - "[[Sigmund Freud]]"
   - "[[Theodor Adorno]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch08]]"
 confidence: high
 status: draft
 created: "2026-11-15"
-updated: 2026-11-16
+updated: 2026-12-07
 ---
 
 ---

@@ -11,7 +11,7 @@ subtype: event
 region: haiti
 fact_region: "haiti"
 fact_kind: "event"
-fact_related_count: 8
+fact_related_count: 5
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#fef3c7"
@@ -25,7 +25,6 @@ tags:
   - region/latin-america
 related_concepts:
   - "[[Creole Nationalism]]"
-  - "[[Nationalism]]"
   - "[[Enlightenment]]"
 related_theories:
   - "[[Imagined Community]]"
@@ -33,15 +32,13 @@ related_methods: []
 related_instruments: []
 related_persons:
   - "[[Tom Nairn]]"
-  - "[[Benedict Anderson]]"
-related_facts:
-  - "[[Bourbon Reforms]]"
+related_facts: []
 related_arguments:
   - "[[Argument_Anderson_2016_Verso_Ch04]]"
 confidence: high
 status: draft
 created: 2026-11-12
-updated: 2026-11-12
+updated: 2026-12-07
 ---
 
 ---

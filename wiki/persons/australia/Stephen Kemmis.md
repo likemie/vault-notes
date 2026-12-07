@@ -22,11 +22,11 @@ tags:
   - action-research
   - critical-theory
 related_concepts:
+  - "[[Chain of Evidence]]"
   - "[[Ideal Speech Situation]]"
   - "[[Necessary and Sufficient Conditions]]"
   - "[[Reflexivity]]"
   - "[[Epistemology]]"
-  - "[[Chain of Evidence]]"
 related_theories:
   - "[[Critical Theory]]"
 related_methods:

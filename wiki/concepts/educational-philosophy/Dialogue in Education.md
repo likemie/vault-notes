@@ -9,7 +9,7 @@ aliases:
 summary: "通过师生与生生间平等经验共享、批判性质询与共同探究构建的教学中介机制；在克服单向讲授灌输并促进批判性思维的同时，在应试制度下常遭遇三段式问答（IRE）与考卷进度的结构性挤压。"
 type: concept
 domain: "educational-philosophy"
-related_count: 48
+related_count: 46
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -54,14 +54,12 @@ related_concepts:
 related_theories:
   - "[[Developmental State]]"
 related_methods:
-  - "[[Meta-analysis]]"
-  - "[[Effect Size]]"
   - "[[Classroom Observation]]"
   - "[[Mother-Child Conversation]]"
+  - "[[Meta-analysis]]"
   - "[[Prediction Interval]]"
   - "[[Quasi-Experimental Designs]]"
   - "[[Experimental Research]]"
-  - "[[Questionnaire]]"
   - "[[Discourse Analysis]]"
 related_instruments: []
 related_persons:
@@ -77,7 +75,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-07-25
-updated: 2026-12-01
+updated: 2026-12-07
 ---
 
 ---

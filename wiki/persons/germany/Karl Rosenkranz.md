@@ -10,10 +10,10 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 9
-person_related_level: 0
-person_related_stars: "☆"
-person_related_color: "#e5e7eb"
+person_related_count: 11
+person_related_level: 1
+person_related_stars: "⭐"
+person_related_color: "#dbeafe"
 born: 1805
 died: 1879
 lifespan: "1805–1879"
@@ -32,13 +32,15 @@ related_theories:
 related_persons:
   - "[[Georg Wilhelm Friedrich Hegel]]"
   - "[[Christian Hermann Weisse]]"
+  - "[[Friedrich Nietzsche]]"
   - "[[Theodor Adorno]]"
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch05]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch07]]"
 confidence: high
 status: draft
 created: "2026-11-15"
-updated: 2026-11-16
+updated: 2026-12-07
 ---
 
 ---

@@ -6,17 +6,32 @@ aliases:
 summary: "席勒在《审美教育书简》中提出的人类学核心概念，指调和感性冲动与形式冲动的中介力量，使人在纯粹潜能的审美自由中恢复完整人性。"
 type: concept
 domain: "educational-philosophy"
-related_count: 0
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 11
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - theme/aesthetics
   - theme/enlightenment
+related_concepts:
+  - "[[Free Play]]"
+  - "[[Sense Drive]]"
+  - "[[Form Drive]]"
+  - "[[Aesthetic Education]]"
+  - "[[Aesthetic Semblance]]"
+related_theories:
+  - "[[Schiller's Theory of Drives]]"
+related_persons:
+  - "[[Friedrich Schiller]]"
+  - "[[Johann Gottlieb Fichte]]"
+related_arguments:
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch03]]"
+  - "[[Argument_Hammermeister_2002_Cambridge]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch08]]"
 confidence: high
 status: draft
 created: "2026-11-15"
-updated: 2026-11-28
+updated: 2026-12-07
 ---
 
 ---

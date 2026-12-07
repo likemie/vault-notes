@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: france
 person_region: "france"
-person_related_count: 30
+person_related_count: 32
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -41,6 +41,7 @@ related_concepts:
 related_theories:
   - "[[Actor-Network Theory]]"
   - "[[Governing at a Distance]]"
+  - "[[Cycle of Credit]]"
 related_methods:
   - "[[Fieldwork]]"
   - "[[Ethnography]]"
@@ -58,10 +59,11 @@ related_arguments:
   - "[[Argument_Hartong_2018_GSE]]"
   - "[[Argument_Rowe_2022_IJER]]"
   - "[[Argument_Klerides_2023_CE]]"
+  - "[[Argument_DeJong_2026_SHE]]"
 confidence: high
 status: active
 created: 2026-06-07
-updated: 2026-11-26
+updated: 2026-12-07
 ---
 
 ---

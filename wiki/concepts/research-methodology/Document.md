@@ -18,12 +18,12 @@ tags:
 related_concepts:
   - "[[Artefact]]"
   - "[[Unit of Analysis]]"
-  - "[[Primary and Secondary Documents]]"
   - "[[Research Question]]"
   - "[[Reliability]]"
   - "[[Reflexivity]]"
   - "[[Hawthorne Effect]]"
   - "[[Construct]]"
+  - "[[Primary and Secondary Documents]]"
   - "[[Virtual Documents]]"
   - "[[Discourse]]"
   - "[[Official Knowledge]]"

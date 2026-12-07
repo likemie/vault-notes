@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: "germany"
 person_region: "germany"
-person_related_count: 35
+person_related_count: 37
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -46,6 +46,7 @@ related_concepts:
   - "[[Effective Teaching]]"
 related_theories:
   - "[[Stability vs. Variability Dilemma]]"
+  - "[[Offer-Use Model]]"
   - "[[Process-Product Paradigm]]"
   - "[[Panopticism]]"
 related_methods:
@@ -65,10 +66,11 @@ related_facts:
 related_arguments:
   - "[[Argument_Terhart_2011_JCS]]"
   - "[[Argument_Terhart_2014_HolyGrail]]"
+  - "[[Argument_Terhart_2018_AllgemeineDidaktik]]"
 confidence: high
 status: active
 created: 2026-10-17
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 ---

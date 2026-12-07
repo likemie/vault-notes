@@ -9,7 +9,7 @@ aliases:
 summary: "指在开放或不良结构情境中主动识别、界定、重构与提出潜在创造性问题的认知加工过程，是创造过程的前端核心驱动力。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 28
+related_count: 29
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -35,6 +35,7 @@ related_concepts:
   - "[[Ecological Validity]]"
   - "[[Heterogeneity]]"
   - "[[Construct]]"
+  - "[[Policy-Based Evidence-Making]]"
 related_theories: []
 related_methods:
   - "[[Effect Size]]"
@@ -55,7 +56,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-08-24
-updated: 2026-12-01
+updated: 2026-12-07
 ---
 
 ---

@@ -12,7 +12,7 @@ subtype: organization
 region: greece
 fact_region: "greece"
 fact_kind: "organization"
-fact_related_count: 8
+fact_related_count: 6
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#dcfce7"
@@ -28,10 +28,8 @@ related_concepts:
   - "[[Nationalism]]"
   - "[[Print-Language]]"
   - "[[Print-Capitalism]]"
-related_theories:
-  - "[[Imagined Community]]"
-related_methods:
-  - "[[Historical-Comparative Method]]"
+related_theories: []
+related_methods: []
 related_instruments: []
 related_persons:
   - "[[Adamantios Koraes]]"
@@ -42,7 +40,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-13
-updated: 2026-11-13
+updated: 2026-12-07
 ---
 
 ---

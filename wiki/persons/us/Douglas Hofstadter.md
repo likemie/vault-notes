@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 7
+person_related_count: 4
 person_related_level: 0
 person_related_stars: "☆"
 person_related_color: "#e5e7eb"
@@ -23,9 +23,6 @@ tags:
   - theme/philosophy-of-mind
   - theme/artificial-intelligence
 related_concepts:
-  - "[[Champ]]"
-  - "[[Generative Artificial Intelligence]]"
-  - "[[Mind and Its Wonders]]"
   - "[[Intentionality]]"
   - "[[Artificial General Intelligence]]"
   - "[[Stochastic Parrot]]"
@@ -39,7 +36,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-07
-updated: 2026-11-21
+updated: 2026-12-07
 ---
 
 ---

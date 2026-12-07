@@ -9,7 +9,7 @@ summary: "在多个时间点对同一或不同受访者收集数据的调查研�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 26
+method_related_count: 28
 method_related_level: 2
 method_related_stars: "⭐⭐"
 method_related_color: "#dcfce7"
@@ -36,14 +36,16 @@ related_concepts:
   - "[[Public Engagement with Science]]"
 related_methods:
   - "[[Survey Research]]"
+  - "[[Case Study]]"
   - "[[Cohort Study]]"
   - "[[Trend Study]]"
-  - "[[Questionnaire]]"
-  - "[[Case Study]]"
   - "[[Cross-sectional Study]]"
+  - "[[Questionnaire]]"
   - "[[Inverse Probability of Treatment Weighting]]"
+  - "[[Meta-analysis]]"
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch13]]"
+  - "[[Argument_Pant_2014_VisibleEvidence]]"
   - "[[Argument_Trautwein_2007_CEP]]"
   - "[[Argument_RoyalSociety_2026_ScienceForSociety_Ch01]]"
   - "[[Argument_RoyalSociety_2026_ScienceForSociety_Ch06]]"
@@ -53,7 +55,7 @@ related_facts:
 confidence: medium
 status: active
 created: 2026-07-09
-updated: 2026-12-04
+updated: 2026-12-07
 ---
 
 ---

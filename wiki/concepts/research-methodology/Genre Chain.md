@@ -6,7 +6,7 @@ aliases:
 summary: "批判话语分析核心概念，指围绕同一社会议题相互关联的一系列不同体裁的活动与文本，通过跨体裁再脉络化实现特定规范与话语的自然化传播"
 type: concept
 domain: "research-methodology"
-related_count: 0
+related_count: 6
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -15,10 +15,21 @@ tags:
   - field/research-methodology
   - theme/language
   - paradigm/critical
+related_concepts:
+  - "[[Recontextualization]]"
+  - "[[Discourse]]"
+related_methods:
+  - "[[Critical Discourse Analysis]]"
+related_persons:
+  - "[[Norman Fairclough]]"
+related_facts:
+  - "[[Education for All]]"
+related_arguments:
+  - "[[Argument_McCormick_2012_CER]]"
 confidence: high
 status: active
 created: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---

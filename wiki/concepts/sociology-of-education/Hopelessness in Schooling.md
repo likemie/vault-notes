@@ -9,14 +9,14 @@ aliases:
 summary: "农村底层居民基于对高等教育机会结构与劳动力市场流动胜率的现实评估，对子女学业终点和文凭变现能力克制期望，面对高昂学费、文凭贬值与社会资本门槛时所采取的防御性实践理性退缩。"
 type: concept
 domain: "sociology-of-education"
-related_count: 0
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 11
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 confidence: high
 status: draft
 created: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-07
 tags:
   - theme/sociology-of-education
   - theme/rural-education
@@ -24,13 +24,24 @@ tags:
   - theme/educational-expectations
   - rationality
   - habitus
-related_concepts: []
-related_theories: []
+related_concepts:
+  - "[[Counter-School Culture]]"
+  - "[[Burden of Acting White]]"
+  - "[[Peidu]]"
+  - "[[Habitus]]"
+  - "[[Educational Expectations]]"
+  - "[[Credential Inflation]]"
+related_theories:
+  - "[[Rational Action Theory]]"
 related_methods: []
 related_instruments: []
-related_persons: []
-related_facts: []
-related_arguments: []
+related_persons:
+  - "[[Pierre Bourdieu]]"
+related_facts:
+  - "[[Rural School Consolidation]]"
+  - "[[Gaokao]]"
+related_arguments:
+  - "[[Argument_Xie_2017_PKUER]]"
 ---
 
 ---

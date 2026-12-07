@@ -9,7 +9,7 @@ summary: "扎根理论质性数据分析的基础切片与概念化阶段，通�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 34
+method_related_count: 35
 method_related_level: 3
 method_related_stars: "💎"
 method_related_color: "#dbeafe"
@@ -50,21 +50,22 @@ related_methods:
   - "[[Qualitative Observation]]"
   - "[[Constant Comparison]]"
   - "[[Qualitative Computer Software]]"
+  - "[[Theoretical Sampling]]"
   - "[[Qualitative Research]]"
   - "[[Content Analysis]]"
   - "[[Audiovisual, Social Media, and Digital Materials]]"
 related_instruments: []
-related_persons:
-  - "[[Miranda Fricker]]"
+related_persons: []
 related_facts:
   - "[[Dimensions]]"
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch30]]"
   - "[[Argument_Creswell_2022_SAGE]]"
+  - "[[Argument_DeJong_2026_SHE]]"
 confidence: high
 status: stable
 created: 2026-09-08
-updated: 2026-11-26
+updated: 2026-12-07
 ---
 
 ---

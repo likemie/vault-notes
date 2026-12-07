@@ -31,7 +31,6 @@ related_concepts:
   - "[[International Baccalaureate]]"
   - "[[Ability-Driven Education]]"
   - "[[Alienation]]"
-  - "[[Genius]]"
   - "[[Homework]]"
   - "[[Quality Education]]"
   - "[[Inquiry-Based Learning]]"
@@ -66,14 +65,14 @@ sources:
 part_of:
 status: draft
 created: 2026-11-18
-updated: 2026-11-19
+updated: 2026-12-07
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Lim_2013_APJE"
 argument_key: "Argument_Lim_2013_APJE"
 argument_display_title: "Meritocracy, elitism, and egalitarianism: A preliminary and provisional assessment of Singapore’s primary education review"
 argument_kind: "journal-article"
-argument_related_count: 35
+argument_related_count: 34
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#dbeafe"

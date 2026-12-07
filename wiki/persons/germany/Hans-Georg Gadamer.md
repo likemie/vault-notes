@@ -23,23 +23,22 @@ tags:
   - theme/aesthetics
   - theme/hermeneutics
 related_concepts:
+  - "[[Aesthetic Nondifferentiation]]"
+  - "[[Fusion of Horizons]]"
   - "[[End of Art]]"
   - "[[Post-histoire]]"
-  - "[[Fusion of Horizons]]"
-  - "[[Aesthetic Nondifferentiation]]"
   - "[[Mimesis]]"
   - "[[Aesthetic State]]"
   - "[[Aesthetic Education]]"
+  - "[[Philosophical Hermeneutics]]"
 related_theories:
   - "[[Hegel's Aesthetics]]"
   - "[[Gadamer's Aesthetics]]"
-  - "[[Philosophical Hermeneutics]]"
-  - "[[Schiller's Theory of Drives]]"
 related_methods: []
 related_instruments: []
 related_persons:
-  - "[[Martin Heidegger]]"
   - "[[Georg Wilhelm Friedrich Hegel]]"
+  - "[[Martin Heidegger]]"
   - "[[Immanuel Kant]]"
   - "[[Friedrich Schiller]]"
   - "[[Plato]]"
@@ -49,8 +48,9 @@ related_facts: []
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch05]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch09]]"
-  - "[[Argument_Hammermeister_2002_Cambridge_Ch02]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch03]]"
+  - "[[Argument_Hammermeister_2002_Cambridge]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch02]]"
 confidence: high
 status: active
 created: "2026-11-15"

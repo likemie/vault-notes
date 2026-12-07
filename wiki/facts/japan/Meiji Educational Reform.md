@@ -13,7 +13,7 @@ subtype: event
 region: japan
 fact_region: "japan"
 fact_kind: "event"
-fact_related_count: 13
+fact_related_count: 15
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#fef3c7"
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Humboldtian Model of Higher Education]]"
   - "[[Sadler's Garden Metaphor]]"
+  - "[[Official Nationalism]]"
   - "[[Unit of Analysis]]"
 related_theories: []
 related_methods: []
@@ -44,10 +45,11 @@ related_facts:
   - "[[Imperial Universities]]"
 related_arguments:
   - "[[Argument_Beech_2009_GlobalGarden]]"
+  - "[[Argument_Anderson_2016_Verso_Ch06]]"
 confidence: high
 status: draft
 created: 2026-10-16
-updated: 2026-11-12
+updated: 2026-12-07
 ---
 
 ---

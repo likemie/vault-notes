@@ -11,9 +11,9 @@ subtype: organization
 region: china
 fact_region: "china"
 fact_kind: "organization"
-fact_related_count: 17
-fact_related_level: 1
-fact_related_stars: "⭐"
+fact_related_count: 9
+fact_related_level: 0
+fact_related_stars: "☆"
 fact_related_color: "#dcfce7"
 org_type: higher-education-institution
 headquarters: 万象（老挝）
@@ -28,32 +28,24 @@ tags:
   - policy/belt-and-road
 related_concepts:
   - "[[International Branch Campus]]"
-  - "[[Educational Soft Power]]"
-  - "[[Soft Power]]"
-  - "[[Hard Power]]"
   - "[[Educational Diplomacy]]"
-  - "[[Transnational Education]]"
-  - "[[Internationalization of Higher Education]]"
-  - "[[Education Export]]"
   - "[[People-to-People Connectivity]]"
+  - "[[Educational Soft Power]]"
 related_theories:
   - "[[Educational Soft Power Framework]]"
-related_methods:
-  - "[[Semi-structured Interview]]"
-  - "[[Case Study]]"
+related_methods: []
 related_instruments: []
 related_persons: []
 related_facts:
   - "[[Ministry of Education of the People's Republic of China]]"
   - "[[Belt and Road Initiative]]"
-  - "[[ASEAN]]"
   - "[[Xiamen University Malaysia]]"
 related_arguments:
   - "[[Argument_He_2018_HEP]]"
 confidence: high
 status: draft
 created: 2026-11-13
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 > [!claim] 核心定位

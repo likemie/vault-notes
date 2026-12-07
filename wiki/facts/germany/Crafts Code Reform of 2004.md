@@ -13,9 +13,9 @@ subtype: policy
 region: germany
 fact_region: "germany"
 fact_kind: "policy"
-fact_related_count: 12
-fact_related_level: 1
-fact_related_stars: "⭐"
+fact_related_count: 8
+fact_related_level: 0
+fact_related_stars: "☆"
 fact_related_color: "#dbeafe"
 issuing_organization: "Federal Ministry of Economics and Technology"
 tags:
@@ -27,13 +27,9 @@ tags:
 related_concepts:
   - "[[Berufsprinzip]]"
   - "[[Work-Based Learning]]"
-  - "[[Vocational Holding Pattern]]"
 related_theories:
   - "[[Collective Skill Formation]]"
-  - "[[Varieties of Capitalism]]"
-  - "[[Historical Institutionalism]]"
-related_methods:
-  - "[[Comparative Policy Analysis]]"
+related_methods: []
 related_instruments: []
 related_persons:
   - "[[Kathleen Thelen]]"
@@ -46,7 +42,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-22
-updated: 2026-11-22
+updated: 2026-12-07
 ---
 
 ---

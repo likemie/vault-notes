@@ -11,10 +11,10 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 20
-person_related_level: 2
-person_related_stars: "⭐⭐"
-person_related_color: "#e0e7ff"
+person_related_count: 15
+person_related_level: 1
+person_related_stars: "⭐"
+person_related_color: "#dbeafe"
 born: 1892
 died: 1940
 lifespan: "1892–1940"
@@ -26,17 +26,12 @@ tags:
 related_concepts:
   - "[[Homogeneous, Empty Time]]"
   - "[[Messianic Time]]"
+  - "[[Nationalism]]"
   - "[[Aura]]"
   - "[[Culture Industry]]"
-  - "[[Nationalism]]"
-  - "[[Creativity]]"
-  - "[[Cultural Nationalism vs. Political Nationalism]]"
-  - "[[Construct]]"
-  - "[[Paradigm]]"
 related_theories:
   - "[[Critical Theory]]"
   - "[[Imagined Community]]"
-  - "[[Adorno's Aesthetics]]"
 related_methods: []
 related_instruments: []
 related_persons:
@@ -47,13 +42,13 @@ related_persons:
 related_facts: []
 related_arguments:
   - "[[Argument_Anderson_2016_Verso_Ch02]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch10]]"
   - "[[Argument_Anderson_2016_Verso]]"
   - "[[Argument_Anderson_2016_Verso_Ch09]]"
-  - "[[Argument_Hammermeister_2002_Cambridge_Ch10]]"
 confidence: high
 status: active
 created: 2026-11-11
-updated: 2026-11-16
+updated: 2026-12-07
 ---
 
 ---

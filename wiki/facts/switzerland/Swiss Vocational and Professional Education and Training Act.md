@@ -26,8 +26,8 @@ tags:
   - theme/educational-governance
   - theme/digital-transformation
 related_concepts:
-  - "[[Apprenticeship]]"
   - "[[Triangular Cooperation]]"
+  - "[[Apprenticeship]]"
 related_theories:
   - "[[Educational Governance Framework]]"
   - "[[Varieties of Capitalism]]"

@@ -11,7 +11,7 @@ title: "Argument_Karp_Zamiska_2025_Technological_Republic_Ch18"
 argument_key: "Argument_Karp_Zamiska_2025_Technological_Republic_Ch18"
 argument_display_title: "“An aesthetic point of view”"
 argument_kind: "book-chapter"
-argument_related_count: 31
+argument_related_count: 30
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#fef3c7"
@@ -53,7 +53,6 @@ related_concepts:
   - "[[General Education]]"
   - "[[Generative Artificial Intelligence]]"
   - "[[Paradigm Wars]]"
-  - "[[Genius]]"
   - "[[Buen Vivir]]"
   - "[[Technological Agnosticism]]"
   - "[[Civic Religion]]"
@@ -74,7 +73,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-09
-updated: 2026-11-15
+updated: 2026-12-07
 ---
 ---
 

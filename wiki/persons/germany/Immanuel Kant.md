@@ -10,10 +10,10 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 52
-person_related_level: 5
-person_related_stars: "💎⭐⭐"
-person_related_color: "#ffedd5"
+person_related_count: 32
+person_related_level: 3
+person_related_stars: "💎"
+person_related_color: "#ede9fe"
 born: "1724"
 died: "1804"
 lifespan: "1724–1804"
@@ -32,65 +32,45 @@ related_concepts:
   - "[[Enlightenment]]"
   - "[[Epistemology]]"
   - "[[Empiricism]]"
-  - "[[Philosophical Aesthetics]]"
-  - "[[Paradigm]]"
-  - "[[Perpetual Peace]]"
   - "[[Revolutionism]]"
-  - "[[Phronesis]]"
-  - "[[Emergence]]"
-  - "[[Causality]]"
-  - "[[Cosmopolitanism]]"
-  - "[[The Sublime]]"
   - "[[Judgment of Taste]]"
   - "[[Disinterested Pleasure]]"
+  - "[[Purposiveness without Purpose]]"
   - "[[Aesthetic Idea]]"
+  - "[[The Sublime]]"
   - "[[Aesthetic Genius]]"
-  - "[[Critical Thinking]]"
-  - "[[Typicality]]"
-  - "[[Self-Cultivation]]"
-  - "[[Moral Dualism]]"
-  - "[[Alienation]]"
-  - "[[Sittlichkeit]]"
+  - "[[Free Play]]"
+  - "[[Aesthetic Autonomy]]"
   - "[[Certainty of Knowledge]]"
   - "[[Mind and Its Wonders]]"
-  - "[[Realism in International Relations]]"
-  - "[[Rationalism in International Relations]]"
+  - "[[Critical Thinking]]"
+  - "[[Perpetual Peace]]"
   - "[[Bildung]]"
-  - "[[Transnational Education]]"
 related_theories:
   - "[[Cognitive Constructivism]]"
-  - "[[Dependency Theory]]"
   - "[[Wight's Three Traditions of International Theory]]"
 related_methods: []
 related_instruments: []
 related_persons:
-  - "[[Marc-Antoine Jullien]]"
-  - "[[Gottfried Wilhelm Leibniz]]"
-  - "[[Alexander Gottlieb Baumgarten]]"
-  - "[[Jin Li]]"
-  - "[[Georg Wilhelm Friedrich Hegel]]"
-  - "[[Theodor Adorno]]"
-  - "[[Hans-Georg Gadamer]]"
   - "[[Jean-Jacques Rousseau]]"
-  - "[[Friedrich Nietzsche]]"
   - "[[Plato]]"
   - "[[René Descartes]]"
-  - "[[George Berkeley]]"
+  - "[[Georg Wilhelm Friedrich Hegel]]"
+  - "[[Marc-Antoine Jullien]]"
 related_facts:
   - "[[Protestant Pietism]]"
-  - "[[Philosophy of Art]]"
 related_arguments:
   - "[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch01]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch02]]"
   - "[[Argument_Li_2012_Cambridge]]"
   - "[[Argument_Klerides_2023_CE]]"
-  - "[[Argument_Hammermeister_2002_Cambridge_Ch02]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch05]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch07]]"
 confidence: high
 status: active
 created: 2026-05-22
-updated: 2026-11-24
+updated: 2026-12-07
 ---
 
 ---

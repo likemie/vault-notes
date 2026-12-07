@@ -19,9 +19,9 @@ tags:
 related_concepts:
   - "[[Print-Capitalism]]"
   - "[[Print-Language]]"
-  - "[[Homogeneous, Empty Time]]"
-  - "[[Dynastic Realm]]"
   - "[[Nationalism]]"
+  - "[[Dynastic Realm]]"
+  - "[[Homogeneous, Empty Time]]"
 related_theories:
   - "[[Imagined Community]]"
 related_methods: []
@@ -29,13 +29,13 @@ related_instruments: []
 related_persons:
   - "[[Benedict Anderson]]"
   - "[[Martin Luther]]"
-  - "[[Lucien Febvre]]"
 related_facts:
   - "[[Edict of Villers-Cotterêts]]"
 related_arguments:
   - "[[Argument_Anderson_2016_Verso_Ch02]]"
   - "[[Argument_Anderson_2016_Verso_Ch03]]"
   - "[[Argument_Anderson_2016_Verso_Ch05]]"
+  - "[[Argument_Anderson_2016_Verso]]"
 confidence: high
 status: active
 created: 2026-11-11

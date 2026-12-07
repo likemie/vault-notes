@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 0
+person_related_count: 7
 person_related_level: 0
 person_related_stars: "☆"
 person_related_color: "#e5e7eb"
@@ -23,17 +23,24 @@ tags:
   - educational-policy
   - gender-studies
   - region/us
-related_concepts: []
+related_concepts:
+  - "[[Disciplinary Institutionalization]]"
 related_theories: []
 related_methods: []
 related_instruments: []
-related_persons: []
-related_facts: []
-related_arguments: []
+related_persons:
+  - "[[Ursula Springer]]"
+  - "[[William W. Brickman]]"
+  - "[[Iveta Silova]]"
+related_facts:
+  - "[[Comparative and International Education Society]]"
+  - "[[M.E. Sharpe]]"
+related_arguments:
+  - "[[Argument_Silova_2009_EE]]"
 confidence: high
 status: draft
 created: 2026-11-20
-updated: 2026-11-20
+updated: 2026-12-07
 ---
 
 ---

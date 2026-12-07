@@ -7,10 +7,10 @@ aliases:
 summary: "研究伦理的核心程序，研究者在数据收集前向参与者书面告知研究目的、程序、风险和权利，涵盖能力、自愿、充分信息与理解四项前提要素，以及儿童赞同、质性持续协商与跨部门产学合作中的制度规范"
 type: concept
 domain: "research-methodology"
-related_count: 46
-related_level: 4
-related_stars: "💎⭐"
-related_color: "#fdba74"
+related_count: 39
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - method/research-ethics
   - theme/research-procedure
@@ -33,9 +33,7 @@ related_concepts:
   - "[[International Education]]"
   - "[[Research Universities]]"
   - "[[Sponsored Research Agreement]]"
-  - "[[Rich and Thick Description]]"
   - "[[Classroom Management]]"
-  - "[[Decodification]]"
   - "[[Qualitative Validity]]"
   - "[[School Inspection]]"
 related_theories: []
@@ -45,13 +43,8 @@ related_methods:
   - "[[Fieldwork]]"
   - "[[In-depth Interview]]"
   - "[[Qualitative Interview]]"
-  - "[[Case Study]]"
-  - "[[Qualitative Observation]]"
   - "[[Elite Interview]]"
-  - "[[Discourse Analysis]]"
-  - "[[Random Assignment]]"
   - "[[Participant Observation]]"
-  - "[[Ethnography]]"
   - "[[Visual Research Methods]]"
 related_persons:
   - "[[John W. Creswell]]"
@@ -70,7 +63,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-05-31
-updated: 2026-12-01
+updated: 2026-12-07
 ---
 
 ---

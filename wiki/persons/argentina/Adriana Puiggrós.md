@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: argentina
 person_region: "argentina"
-person_related_count: 30
+person_related_count: 31
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -53,6 +53,7 @@ related_instruments: []
 related_persons:
   - "[[Karl Marx]]"
   - "[[Liliana Esther Olmos]]"
+  - "[[Adriana Puiggrós]]"
   - "[[Carlos Alberto Torres]]"
   - "[[Paulo Freire]]"
   - "[[Ernesto Schiefelbein]]"
@@ -64,7 +65,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-28
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---

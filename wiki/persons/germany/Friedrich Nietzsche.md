@@ -12,10 +12,10 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 33
-person_related_level: 3
-person_related_stars: "💎"
-person_related_color: "#ede9fe"
+person_related_count: 26
+person_related_level: 2
+person_related_stars: "⭐⭐"
+person_related_color: "#e0e7ff"
 born: "1844"
 died: "1900"
 lifespan: "1844–1900"
@@ -28,49 +28,42 @@ tags:
   - theme/culture-critique
   - theme/postmodernism
 related_concepts:
-  - "[[Epistemology]]"
   - "[[Bildung]]"
-  - "[[Creativity]]"
   - "[[Free Play]]"
   - "[[Agile Governance]]"
+  - "[[Creativity]]"
   - "[[Geisteswissenschaften]]"
+  - "[[Epistemology]]"
   - "[[Critical Pedagogy]]"
-  - "[[Grand Theory]]"
-  - "[[Paideia]]"
-  - "[[Positivism]]"
-  - "[[Mission-Oriented Innovation Policy]]"
   - "[[Voluntarism]]"
-  - "[[Philosophical Aesthetics]]"
+  - "[[Mission-Oriented Innovation Policy]]"
   - "[[Paradigm]]"
-  - "[[Perspectivism]]"
   - "[[Apollonian and Dionysian]]"
+  - "[[Perspectivism]]"
 related_theories:
   - "[[Three Generations of Mission-Oriented Policy]]"
   - "[[Postmodernism]]"
-  - "[[Pluralism]]"
   - "[[Nietzsche's Aesthetics]]"
 related_methods: []
 related_instruments: []
 related_persons:
   - "[[Max Weber]]"
-  - "[[Martin Luther]]"
   - "[[Socrates]]"
   - "[[Mariana Mazzucato]]"
-  - "[[Jean-François Lyotard]]"
-  - "[[Theodor Adorno]]"
   - "[[Ernst Cassirer]]"
-  - "[[Georg Lukács]]"
+  - "[[Theodor Adorno]]"
+  - "[[Johann Wolfgang von Goethe]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Kattel_Mazzucato_2018_ICC]]"
-  - "[[Argument_Larsen_2019_EducSci]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch07]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch08]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch10]]"
+  - "[[Argument_Larsen_2019_EducSci]]"
 confidence: high
 status: active
 created: 2026-10-03
-updated: 2026-11-16
+updated: 2026-12-07
 ---
 
 ---

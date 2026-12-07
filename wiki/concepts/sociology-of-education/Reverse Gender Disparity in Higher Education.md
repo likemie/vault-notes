@@ -10,7 +10,7 @@ aliases:
 summary: "高等教育逆向性别差距指在高等教育普及与系统扩张进程中，女性的高等教育获得率与学业表现系统性超越同龄男性的结构性反转现象；该优势在发展中国家往往深度依附于家庭阶层资本，呈现出优势阶层女性率先大幅获益而底层女性仍受困于绝对贫困的深层交叉极化。"
 type: concept
 domain: "sociology-of-education"
-related_count: 8
+related_count: 1
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -19,16 +19,9 @@ tags:
   - theme/higher-education
   - theme/stratification
   - theme/educational-equity
-related_concepts:
-  - "[[Higher Education Access]]"
-  - "[[Household Wealth Index]]"
-  - "[[Interaction Effect]]"
-  - "[[Affirmative Action in Higher Education]]"
-related_theories:
-  - "[[Maximally Maintained Inequality]]"
-  - "[[Modernization Theory]]"
-related_methods:
-  - "[[Linear Probability Model]]"
+related_concepts: []
+related_theories: []
+related_methods: []
 related_instruments: []
 related_persons: []
 related_facts: []
@@ -37,7 +30,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---

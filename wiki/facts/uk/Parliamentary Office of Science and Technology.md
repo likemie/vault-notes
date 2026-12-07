@@ -10,7 +10,7 @@ subtype: policy
 region: uk
 fact_region: "uk"
 fact_kind: "policy"
-fact_related_count: 11
+fact_related_count: 10
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dbeafe"
@@ -24,7 +24,6 @@ related_concepts:
   - "[[Literature Review]]"
   - "[[Scientific Literacy]]"
   - "[[Reliability]]"
-  - "[[Evidence-Based Policy-Making]]"
   - "[[Scientific Uncertainty]]"
 related_theories: []
 related_methods:
@@ -41,7 +40,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-04
-updated: 2026-10-26
+updated: 2026-12-07
 ---
 
 ---

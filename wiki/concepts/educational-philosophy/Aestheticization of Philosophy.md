@@ -9,26 +9,43 @@ aliases:
 summary: "把审美体验、艺术创造或趣味提升为涵盖自我塑造乃至全部哲学学科的最高原则，在尼采晚期表现为以美学取代形而上学的第一哲学转向，并因排斥非审美判准而引发理性批判矛盾与社会历史美学反击。"
 type: concept
 domain: "educational-philosophy"
-related_count: 0
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 17
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - field/philosophy
   - field/educational-philosophy
   - theme/aesthetics
   - theme/existentialism
-related_concepts: []
-related_theories: []
+related_concepts:
+  - "[[Ontology]]"
+  - "[[Epistemology]]"
+  - "[[Aestheticism]]"
+  - "[[Philosophical Aesthetics]]"
+  - "[[Positivism]]"
+  - "[[Perspectivism]]"
+  - "[[Natural Beauty]]"
+related_theories:
+  - "[[Nietzsche's Aesthetics]]"
+  - "[[Kierkegaard's Aesthetics]]"
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Friedrich Nietzsche]]"
+  - "[[Søren Kierkegaard]]"
+  - "[[Friedrich Wilhelm Joseph Schelling]]"
+  - "[[Jürgen Habermas]]"
+  - "[[Georg Lukács]]"
+  - "[[Friedrich Schiller]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch07]]"
+  - "[[Argument_Hammermeister_2002_Cambridge]]"
 confidence: high
 status: draft
 created: "2026-11-16"
-updated: 2026-11-16
+updated: 2026-12-07
 ---
 
 ---

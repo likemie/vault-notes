@@ -12,10 +12,10 @@ cssclasses:
   - person-page
 nationality: norway
 person_region: "norway"
-person_related_count: 21
-person_related_level: 2
-person_related_stars: "⭐⭐"
-person_related_color: "#e0e7ff"
+person_related_count: 10
+person_related_level: 1
+person_related_stars: "⭐"
+person_related_color: "#dbeafe"
 born: "c. 1968"
 died: ""
 lifespan: "c. 1968–至今"
@@ -31,27 +31,16 @@ tags:
   - level/higher-education
 related_concepts:
   - "[[Educational Assistance Modalities]]"
-  - "[[South-South Cooperation]]"
-  - "[[Educational Diplomacy]]"
-  - "[[Policy Conditionalities]]"
   - "[[Principle of Non-Interference]]"
+  - "[[Elite Capture]]"
   - "[[Brain Drain]]"
   - "[[Turnkey Project]]"
-  - "[[Tied Aid]]"
-  - "[[Elite Capture]]"
-  - "[[Country Ownership]]"
-related_theories:
-  - "[[Human Capital Theory]]"
-  - "[[Organizational Culture]]"
-related_methods:
-  - "[[Case Study]]"
-  - "[[Fieldwork]]"
-  - "[[Semi-structured Interview]]"
-  - "[[Triangulation]]"
+  - "[[South-South Cooperation]]"
+related_theories: []
+related_methods: []
 related_instruments: []
 related_persons: []
 related_facts:
-  - "[[Confucius Institute]]"
   - "[[Forum on China-Africa Cooperation]]"
   - "[[Zhejiang Normal University]]"
   - "[[Bandung Conference]]"
@@ -60,7 +49,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-20
-updated: 2026-11-20
+updated: 2026-12-07
 ---
 
 ---

@@ -7,7 +7,7 @@ aliases:
 summary: "Pierre Bourdieu 实践理论的核心枢纽概念，指行动者在特定社会生存条件中具身化的持久行为倾向系统，用于解释客观结构、身体实践与阶层再生产。"
 type: concept
 domain: "sociology-of-education"
-related_count: 53
+related_count: 51
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -33,7 +33,6 @@ related_concepts:
   - "[[Personal Myth]]"
   - "[[New Public Management]]"
   - "[[Performance Indicators]]"
-  - "[[Alienation]]"
   - "[[Goal-Controlled Mode]]"
   - "[[Tacit Knowledge]]"
   - "[[Intuition-Dependent Mode]]"
@@ -51,7 +50,6 @@ related_concepts:
   - "[[Performance Capital]]"
   - "[[Cultural Capital]]"
   - "[[Educational Expectations]]"
-  - "[[Phronesis]]"
   - "[[Recontextualization]]"
   - "[[Paradigm]]"
 related_theories:
@@ -72,14 +70,14 @@ related_arguments:
   - "[[Argument_Zheng_2023_ShanghaiSanlian]]"
   - "[[Argument_Eacott_2011_JEAH]]"
   - "[[Argument_Zheng_2023_ShanghaiSanlian_Ch06]]"
+  - "[[Argument_Xie_2017_PKUER]]"
   - "[[Argument_Zheng_2023_ShanghaiSanlian_Ch04]]"
   - "[[Argument_Zheng_2023_ShanghaiSanlian_Ch05]]"
-  - "[[Argument_Xie_2017_PKUER]]"
   - "[[Argument_Beech_2009_GlobalGarden]]"
 confidence: high
 status: active
 created: 2026-05-08
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---

@@ -6,7 +6,7 @@ aliases:
 summary: "Pierre Bourdieu 的核心概念，指具有相对自主性、客观位置关系网络和资本分布结构的社会空间，行动者在此依据内隐规则争夺特定资源与象征资本；亦被拓展用于分析超国家机构通过数据基础设施与可比指标建构的跨国政策场域。"
 type: concept
 domain: "sociology-of-education"
-related_count: 42
+related_count: 46
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -28,6 +28,9 @@ related_concepts:
   - "[[School Leadership]]"
   - "[[Goal-Controlled Mode]]"
   - "[[Intuition-Dependent Mode]]"
+  - "[[Cultural Disembedding]]"
+  - "[[Habitus Divided Against Itself]]"
+  - "[[Cultural Disorientation]]"
   - "[[Performance Indicators]]"
   - "[[Alienation]]"
   - "[[Visible Learning]]"
@@ -61,14 +64,15 @@ related_facts:
 related_arguments:
   - "[[Argument_Eacott_2011_JEAH]]"
   - "[[Argument_Zheng_2023_ShanghaiSanlian]]"
-  - "[[Argument_Zheng_2023_ShanghaiSanlian_Ch06]]"
   - "[[Argument_Larsen_2019_EducSci]]"
   - "[[Argument_Grek_2009_JEdPolicy]]"
+  - "[[Argument_Zheng_2023_ShanghaiSanlian_Ch04]]"
+  - "[[Argument_Zheng_2023_ShanghaiSanlian_Ch06]]"
   - "[[Argument_Munch_2014_TCR]]"
 confidence: high
 status: completed
 created: 2026-05-08
-updated: 2026-11-21
+updated: 2026-12-07
 ---
 
 ---

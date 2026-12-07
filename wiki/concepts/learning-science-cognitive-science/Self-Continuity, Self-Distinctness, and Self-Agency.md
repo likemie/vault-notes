@@ -11,7 +11,7 @@ aliases:
 summary: "Damon and Hart 提出的主我（I-Self）三个构成维度，李瑾以此解释文化学习模型在全球化与移民代际传承中为何通过身份认同保持持久性。"
 type: concept
 domain: "learning-science-cognitive-science"
-related_count: 5
+related_count: 4
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -21,9 +21,8 @@ tags:
   - theme/cultural-transmission
   - theme/self-development
 related_concepts:
-  - "[[Pride in Learning]]"
   - "[[Learning Virtues]]"
-  - "[[Causality]]"
+  - "[[Pride in Learning]]"
 related_theories:
   - "[[Cultural Models]]"
 related_methods: []
@@ -35,7 +34,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-05-25
-updated: 2026-11-17
+updated: 2026-12-07
 ---
 
 ---

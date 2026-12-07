@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 0
+person_related_count: 8
 person_related_level: 0
 person_related_stars: "☆"
 person_related_color: "#e5e7eb"
@@ -22,17 +22,25 @@ tags:
   - comparative-education
   - shadow-education
   - educational-planning
-related_concepts: []
+related_concepts:
+  - "[[Unit of Analysis]]"
+  - "[[Decentering the Nation-State]]"
 related_theories: []
-related_methods: []
+related_methods:
+  - "[[Multilevel Comparative Analysis]]"
+  - "[[Vertical Case Study]]"
 related_instruments: []
-related_persons: []
-related_facts: []
-related_arguments: []
+related_persons:
+  - "[[Patricia Broadfoot]]"
+related_facts:
+  - "[[UNESCO]]"
+  - "[[Comparative and International Education Society]]"
+related_arguments:
+  - "[[Argument_Vavrus_2006_CICE]]"
 confidence: high
 status: active
 created: 2026-11-20
-updated: 2026-12-05
+updated: 2026-12-07
 ---
 
 ---

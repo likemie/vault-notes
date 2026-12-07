@@ -5,7 +5,7 @@ aliases:
 summary: "约翰·杜威进步主义教育哲学的核心理想，将民主界定为一种联合生活方式与共享沟通经验，主张学校必须成为培育合作探究、平等对话与公民素养的民主社区。"
 type: concept
 domain: "educational-philosophy"
-related_count: 10
+related_count: 19
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -14,26 +14,35 @@ tags:
   - theme/active-learning
   - theme/citizenship
 related_concepts:
+  - "[[Cooperative Learning]]"
+  - "[[Professional Learning Community]]"
   - "[[Banking Model of Education]]"
   - "[[Student-Teacher Relationship]]"
   - "[[Critical Pedagogy]]"
+  - "[[Teacher Collaboration]]"
+  - "[[Praxis]]"
   - "[[Culture of Silence]]"
+  - "[[Visible Learning]]"
+  - "[[Didaktik]]"
   - "[[Freedom of the Learner]]"
   - "[[Dialogue in Education]]"
-  - "[[Praxis]]"
 related_theories: []
 related_methods: []
 related_instruments: []
 related_persons:
   - "[[John Dewey]]"
   - "[[Paulo Freire]]"
+  - "[[Hilbert Meyer]]"
+  - "[[Wolfgang Klafki]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Darwish_2009_Queens]]"
+  - "[[Argument_Kremers_2014_CooperativeLearning]]"
+  - "[[Argument_Meyer_2014_InterpretingData]]"
 confidence: high
 status: active
 created: 2026-07-26
-updated: 2026-12-02
+updated: 2026-12-07
 ---
 
 > [!def] Democratic Education

@@ -15,11 +15,10 @@ tags:
   - theme/aesthetics
   - theme/idealism
 related_concepts:
-  - "[[Philosophical Aesthetics]]"
-  - "[[Absolute Spirit]]"
-  - "[[Mimesis]]"
   - "[[The Nonidentical]]"
   - "[[Typicality]]"
+  - "[[Philosophical Aesthetics]]"
+  - "[[Absolute Spirit]]"
 related_theories:
   - "[[Hegel's Aesthetics]]"
   - "[[Nietzsche's Aesthetics]]"
@@ -27,8 +26,8 @@ related_theories:
 related_methods: []
 related_instruments: []
 related_persons:
-  - "[[Georg Wilhelm Friedrich Hegel]]"
   - "[[Immanuel Kant]]"
+  - "[[Georg Wilhelm Friedrich Hegel]]"
   - "[[Arthur Schopenhauer]]"
   - "[[Friedrich Nietzsche]]"
   - "[[Georg Lukács]]"
@@ -36,10 +35,11 @@ related_persons:
 related_facts: []
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch05]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch10]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch02]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch06]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch07]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch08]]"
-  - "[[Argument_Hammermeister_2002_Cambridge_Ch10]]"
 confidence: high
 status: draft
 created: "2026-11-15"

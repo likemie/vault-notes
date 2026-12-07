@@ -54,9 +54,9 @@ related_concepts:
   - "[[Diversity Courses]]"
   - "[[Value Neutrality]]"
   - "[[Cultural Relativism]]"
-  - "[[Epoché]]"
   - "[[Neoliberalism]]"
   - "[[Technological Republic]]"
+  - "[[Epoché]]"
 related_persons:
   - "[[Fredric L. Cheyette]]"
   - "[[William H. McNeill]]"

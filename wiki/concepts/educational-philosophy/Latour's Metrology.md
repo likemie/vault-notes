@@ -6,7 +6,7 @@ aliases:
 summary: "布鲁诺·拉图尔提出的技术科学概念，指通过将外部世界改造为接近实验室的条件，使实验室事实与机器得以在网络中流转的纳入过程，在教育研究中用于批判证据本位教育的知识应用假设。"
 type: concept
 domain: "educational-philosophy"
-related_count: 13
+related_count: 12
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -32,8 +32,7 @@ related_instruments: []
 related_persons:
   - "[[Bruno Latour]]"
   - "[[Gert Biesta]]"
-related_facts:
-  - "[[Web of Science]]"
+related_facts: []
 related_arguments:
   - "[[Argument_Biesta_2010_SPE]]"
 confidence: high
@@ -45,7 +44,7 @@ updated: 2026-12-07
 ---
 
 > [!def] Latour's Metrology
-> 拉图尔计量学（Latour's Metrology）由法国科学社会学家[[Bruno Latour|布鲁诺·拉图尔]]（[[Bruno Latour]]）在《行动中的科学》（*Science in Action*, 1987）与《法国的巴斯德化》（*The Pasteurization of France*, 1988）中提出，指技术科学（techno-science）将外部世界改造为适配实验室规定的条件，使实验室生产的事实与机器能够在其中存活并流转的庞大社会工程（Latour, 1987, p. 251；引自 [[Argument_Biesta_2010_SPE|Biesta, 2010, p. 499]]）。[[Gert Biesta|格特·比斯塔]]（[[Gert Biesta]]）将该概念引入教育哲学，用于揭示[[Evidence-Based Education|证据本位教育]]在实践维度上的应用缺陷（application deficit）：科学知识在社会领域起效，依靠的是外部实践被纳入特定技术[[Web of Science|科学网]]络，同时这一改造过程往往收缩了人们以其他方式思考与行动的空间（[[Argument_Biesta_2010_SPE|Biesta, 2010, pp. 498–500]]）。
+> 拉图尔计量学（Latour's Metrology）由法国科学社会学家[[Bruno Latour|布鲁诺·拉图尔]]（[[Bruno Latour]]）在《行动中的科学》（*Science in Action*, 1987）与《法国的巴斯德化》（*The Pasteurization of France*, 1988）中提出，指技术科学（techno-science）将外部世界改造为适配实验室规定的条件，使实验室生产的事实与机器能够在其中存活并流转的庞大社会工程（Latour, 1987, p. 251；引自 [[Argument_Biesta_2010_SPE|Biesta, 2010, p. 499]]）。[[Gert Biesta|格特·比斯塔]]（[[Gert Biesta]]）将该概念引入教育哲学，用于揭示[[Evidence-Based Education|证据本位教育]]在实践维度上的应用缺陷（application deficit）：科学知识在社会领域起效，依靠的是外部实践被纳入特定技术科学体系，同时这一改造过程往往收缩了人们以其他方式思考与行动的空间（[[Argument_Biesta_2010_SPE|Biesta, 2010, pp. 498–500]]）。
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 科学事实与技术走出实验室的实质机制，即通过标准、规程与制度基础设施把外部情境重塑为实验室的延伸。

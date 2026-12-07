@@ -5,10 +5,10 @@ aliases:
 summary: "在高等教育学与学生发展视域下指学生向人际互动、课外社团、组织任职、名企实习与社会交往等教育性实践活动所投入的时间与精力，与学业投入并列为大学投入过程的两大核心维度，在知识经济时代构筑求职者的相对就业力与履历资本。"
 type: concept
 domain: "higher-education"
-related_count: 22
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 13
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - social-engagement
   - student-engagement
@@ -18,34 +18,25 @@ related_concepts:
   - "[[Student Engagement]]"
   - "[[Extracurricular Activities]]"
   - "[[Academic Engagement]]"
-  - "[[Knowledge-Based Economy]]"
-  - "[[Employability]]"
-  - "[[Economy of Experience]]"
-  - "[[Operationalization]]"
-  - "[[Habitus]]"
-  - "[[Student-Teacher Relationship]]"
-  - "[[Cultural Barrier]]"
-  - "[[Academic and Social Integration]]"
   - "[[Goal-Controlled Mode]]"
   - "[[Intuition-Dependent Mode]]"
-  - "[[Cultural Capital]]"
-  - "[[Social Capital]]"
+  - "[[Employability]]"
+  - "[[Economy of Experience]]"
+  - "[[Habitus]]"
+  - "[[Cultural Barrier]]"
 related_theories: []
-related_methods:
-  - "[[Analytic Framework]]"
-  - "[[Questionnaire]]"
-  - "[[In-depth Interview]]"
-  - "[[Triangulation]]"
+related_methods: []
 related_persons:
   - "[[Yajun Zheng]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Zheng_2023_ShanghaiSanlian]]"
   - "[[Argument_Zheng_2023_ShanghaiSanlian_Ch04]]"
+  - "[[Argument_Zheng_2023_ShanghaiSanlian_Ch06]]"
 confidence: high
 status: active
 created: '2026-05-08'
-updated: 2026-11-17
+updated: 2026-12-07
 ---
 
 ---

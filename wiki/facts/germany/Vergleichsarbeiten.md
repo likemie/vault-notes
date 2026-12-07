@@ -12,7 +12,7 @@ subtype: program
 region: germany
 fact_region: "germany"
 fact_kind: "program"
-fact_related_count: 31
+fact_related_count: 30
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#ede9fe"
@@ -28,12 +28,10 @@ tags:
   - kmk
   - iqb
 related_concepts:
-  - "[[Output-Oriented Governance]]"
   - "[[Center of Calculation]]"
   - "[[Criterion-Referenced Test]]"
   - "[[School Inspection]]"
   - "[[Evaluation Research]]"
-  - "[[Topological Spatialisation]]"
   - "[[Test Production]]"
   - "[[Data Infrastructure]]"
   - "[[Scoring Rubrics]]"
@@ -47,6 +45,7 @@ related_concepts:
   - "[[Scaffolding]]"
   - "[[School Autonomy]]"
   - "[[Working Knowledge]]"
+  - "[[Topological Spatialisation]]"
 related_theories:
   - "[[Organizational Culture]]"
 related_methods:
@@ -55,10 +54,10 @@ related_methods:
 related_instruments: []
 related_persons: []
 related_facts:
-  - "[[PISA]]"
   - "[[Standing Conference of the Ministers of Education and Cultural Affairs]]"
   - "[[Gesamtstrategie zum Bildungsmonitoring]]"
   - "[[Institute for Educational Quality Improvement]]"
+  - "[[PISA]]"
   - "[[TIMSS]]"
   - "[[PIRLS]]"
 related_arguments:
@@ -68,7 +67,7 @@ related_arguments:
 confidence: high
 status: stable
 created: 2026-09-18
-updated: 2026-12-01
+updated: 2026-12-07
 ---
 
 ---

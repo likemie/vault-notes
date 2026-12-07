@@ -8,10 +8,10 @@ aliases:
 summary: "将竞争情境感知为一方所得必然建立在另一方所失之上的结构或文化信念。在西方学校同伴文化中，学生将有限考试名次理解为排他性排位，诱发对学术拔尖者的怨恨骚扰；在高等教育与劳动力市场中，文凭通胀则驱动求职竞争转化为围绕相对就业力的位置博弈。"
 type: concept
 domain: "sociology-of-education"
-related_count: 14
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 8
+related_level: 0
+related_stars: "☆"
+related_color: "#e5e7eb"
 tags:
   - region/western
   - region/east-asia
@@ -22,25 +22,19 @@ related_concepts:
   - "[[Nerd]]"
   - "[[Peer-Supported Learning]]"
   - "[[Tall Poppy Syndrome]]"
-  - "[[Self-Cultivation]]"
-  - "[[Talent Assumption]]"
-  - "[[Intellectual-Social Divide]]"
   - "[[Credential Inflation]]"
-  - "[[Employability]]"
-  - "[[Academic Achievement]]"
 related_theories:
   - "[[Confucian Learning Tradition]]"
-related_methods:
-  - "[[Comparative Case Study]]"
+related_methods: []
 related_persons:
   - "[[Jin Li]]"
 related_arguments:
-  - "[[Argument_Li_2012_Cambridge]]"
   - "[[Argument_Zheng_2023_ShanghaiSanlian_Ch04]]"
+  - "[[Argument_Li_2012_Cambridge]]"
 confidence: high
 status: active
 created: 2026-05-24
-updated: 2026-11-17
+updated: 2026-12-07
 ---
 
 ---

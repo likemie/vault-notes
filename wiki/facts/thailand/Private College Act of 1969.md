@@ -12,7 +12,7 @@ subtype: policy
 region: thailand
 fact_region: "thailand"
 fact_kind: "policy"
-fact_related_count: 4
+fact_related_count: 2
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#dbeafe"
@@ -23,11 +23,9 @@ tags:
   - theme/educational-policy-reform
   - region/thailand
   - region/southeast-asia
-related_concepts:
-  - "[[Higher Education Access]]"
-  - "[[Maximally Maintained Inequality]]"
+related_concepts: []
+related_theories:
   - "[[Effectively Maintained Inequality]]"
-related_theories: []
 related_methods: []
 related_instruments: []
 related_persons: []
@@ -37,7 +35,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---

@@ -6,20 +6,17 @@ aliases:
 summary: "谢林在 1800 年《先验唯心论体系》中提出并被早期浪漫派普遍推崇的核心美学命题：艺术品内含意识与无意识活动的永恒张力，使其蕴含无限目的与意义潜能，从而绝不限于单一解释而向无限阐释开放。"
 type: concept
 domain: "educational-philosophy"
-related_count: 11
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 7
+related_level: 0
+related_stars: "☆"
+related_color: "#e5e7eb"
 tags:
   - field/philosophy
   - field/educational-philosophy
   - theme/aesthetics
   - theme/romanticism
-related_concepts:
-  - "[[Genius]]"
-  - "[[Aesthetic Intuition]]"
+related_concepts: []
 related_theories:
-  - "[[Schelling's Aesthetics]]"
   - "[[Identity Philosophy]]"
 related_persons:
   - "[[Friedrich Wilhelm Joseph Schelling]]"
@@ -28,13 +25,12 @@ related_persons:
   - "[[Georg Wilhelm Friedrich Hegel]]"
 related_facts:
   - "[[System of Transcendental Idealism]]"
-  - "[[Philosophy of Art]]"
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch04]]"
 confidence: high
 status: draft
 created: "2026-11-15"
-updated: 2026-11-15
+updated: 2026-12-07
 ---
 
 ---

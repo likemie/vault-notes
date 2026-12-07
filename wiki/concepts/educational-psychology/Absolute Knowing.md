@@ -6,7 +6,7 @@ aliases:
 summary: "巴克斯特·马戈尔达（Baxter Magolda）认识论反思模型（ERM）的第一阶段，指学习者认为知识是绝对确定、非黑即白的真理，且完全由教师等外部权威掌握。学习者的核心职责仅在于被动接收或机械掌握权威传授的确切答案，并在性别表达上分化为接收模式与掌握模式。"
 type: concept
 domain: "educational-psychology"
-related_count: 12
+related_count: 11
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -16,15 +16,14 @@ tags:
   - theme/cognitive-development
   - theme/higher-education
 related_concepts:
-  - "[[Certainty of Knowledge]]"
-  - "[[Justification for Knowing]]"
-  - "[[Epistemology]]"
-  - "[[Cognitive Source]]"
   - "[[Transitional Knowing]]"
   - "[[Independent Knowing]]"
   - "[[Contextual Knowing]]"
   - "[[Received Knowledge]]"
   - "[[Absolutist]]"
+  - "[[Certainty of Knowledge]]"
+  - "[[Cognitive Source]]"
+  - "[[Justification for Knowing]]"
 related_theories:
   - "[[Epistemological Reflection Model]]"
 related_methods: []
@@ -37,7 +36,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-08-15
-updated: 2026-11-21
+updated: 2026-12-07
 ---
 
 ---

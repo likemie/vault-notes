@@ -7,7 +7,7 @@ aliases:
 summary: "赫伯特·马尔库塞提出的晚期资本主义社会诊断概念，指消除传统权威父权后通过毫无分别的虚假宽容吸纳一切异议，从而使艺术的否定力量成为政治解放的最后堡垒。"
 type: concept
 domain: "educational-philosophy"
-related_count: 0
+related_count: 4
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -16,16 +16,20 @@ tags:
   - theme/aesthetics
   - theme/critical-theory
 related_concepts: []
-related_theories: []
+related_theories:
+  - "[[Marcuse's Aesthetics]]"
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Herbert Marcuse]]"
+  - "[[Georg Lukács]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch08]]"
 confidence: high
 status: draft
 created: "2026-11-15"
-updated: 2026-11-16
+updated: 2026-12-07
 ---
 
 ---

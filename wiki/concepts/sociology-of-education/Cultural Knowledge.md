@@ -19,11 +19,11 @@ tags:
   - college-choice
 related_concepts:
   - "[[Cultural Capital]]"
+  - "[[Tacit Knowledge]]"
   - "[[Goal-Controlled Mode]]"
   - "[[Intuition-Dependent Mode]]"
+related_theories:
   - "[[Culture as Toolkit]]"
-  - "[[Tacit Knowledge]]"
-related_theories: []
 related_methods: []
 related_instruments: []
 related_persons:

@@ -8,7 +8,7 @@ aliases:
 summary: "学习者跨越主权国界前往境外教育机构开展学分修读、学位攻读或研修实践的物理流动过程。作为第一代跨境教育的主导形态，出国留学是个人积累文化资本与语言技能的教育投资，也是国家培育全球化治理人才与吸纳国际知识要素的重要渠道；在当代高等教育与区域创新生态中，正与中外合作办学及国际教育枢纽等在地国际化路径形成协同。"
 type: concept
 domain: "educational-technology"
-related_count: 34
+related_count: 35
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -56,12 +56,13 @@ related_facts:
   - "[[World Trade Organization]]"
 related_arguments:
   - "[[Argument_Qu_2024_IJED]]"
-  - "[[Argument_Anderson_2016_Verso_Ch09]]"
   - "[[Argument_Nordtveit_2011_IJED]]"
+  - "[[Argument_Zheng_2023_ShanghaiSanlian_Ch01]]"
+  - "[[Argument_Anderson_2016_Verso_Ch09]]"
 confidence: high
 status: active
 created: 2026-10-22
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---

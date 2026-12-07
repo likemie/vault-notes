@@ -8,26 +8,36 @@ aliases:
 summary: "用于分析高等教育活动与比较研究中人类实践如何在世界、全球、区域、国家、地方和个体等多重空间尺度上同时展开并相互作用的关系性分析工具，主张尺度具有社会建构性与不可化约性，反对方法论民族主义与单一尺度机械决定论。"
 type: concept
 domain: "higher-education"
-related_count: 0
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 10
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - theme/spatiality
   - level/higher-ed
   - region/global
   - method/comparative-analysis
-related_concepts: []
+related_concepts:
+  - "[[Methodological Nationalism]]"
+  - "[[Unit of Analysis]]"
+  - "[[Methodological Globalism]]"
+  - "[[Relational Space]]"
+  - "[[Context in Comparative Education]]"
 related_theories: []
-related_methods: []
+related_methods:
+  - "[[Vertical Case Study]]"
 related_instruments: []
-related_persons: []
-related_facts: []
-related_arguments: []
+related_persons:
+  - "[[Doreen Massey]]"
+related_facts:
+  - "[[Bologna Process]]"
+related_arguments:
+  - "[[Argument_Vavrus_2006_CICE]]"
+  - "[[Argument_Marginson_2025_ECNUROE]]"
 confidence: high
 status: active
 created: 2026-05-13
-updated: 2026-11-20
+updated: 2026-12-07
 ---
 
 ---

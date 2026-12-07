@@ -10,9 +10,9 @@ title: "Argument_Hammermeister_2002_Cambridge_Ch05"
 argument_key: "Argument_Hammermeister_2002_Cambridge_Ch05"
 argument_display_title: "The German aesthetic tradition"
 argument_kind: "book-chapter"
-argument_related_count: 60
-argument_related_level: 6
-argument_related_stars: "💎💎"
+argument_related_count: 58
+argument_related_level: 5
+argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
 book_title: "The German Aesthetic Tradition"
 publisher: "Cambridge University Press"
@@ -47,9 +47,7 @@ related_concepts:
   - "[[Romantic Irony]]"
   - "[[The Sublime]]"
   - "[[Judgment of Taste]]"
-  - "[[Genius]]"
   - "[[Catharsis]]"
-  - "[[Poetics]]"
   - "[[Creativity]]"
   - "[[Kunstformen]]"
   - "[[Kunstreligion]]"
@@ -94,7 +92,7 @@ related_facts:
 confidence: high
 status: draft
 created: "2026-11-15"
-updated: 2026-11-17
+updated: 2026-12-07
 ---
 
 ---

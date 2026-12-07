@@ -9,7 +9,7 @@ aliases:
 summary: "国际发展援助与跨国政策制定中的核心政治经济学构念，指受援国对本国发展优先事项、政策议程与制度设计的实质主导权。实证与比较研究揭示了其双重结构性困境：一方面，多边捐助机构在话语上高调标榜自主权，却通过减贫战略文件与外生量化指标实施刚性规训；另一方面，南南合作倡导需求响应与不干涉内政以充分尊重受援国所有权，却因缺乏操作性跟进与微观监管，易诱发本土政治精英寻租劫持与交钥匙工程交付后的长期运维真空。"
 type: concept
 domain: "comparative-education"
-related_count: 20
+related_count: 21
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -27,7 +27,7 @@ related_concepts:
   - "[[Policy Borrowing]]"
   - "[[Strategic Autonomy]]"
   - "[[Policy Brokerage]]"
-  - "[[Discourse]]"
+  - "[[Sector-Wide Approach]]"
   - "[[South-South Cooperation]]"
   - "[[Educational Assistance Modalities]]"
 related_theories: []
@@ -43,6 +43,7 @@ related_facts:
   - "[[International Development Targets]]"
   - "[[Millennium Development Goals]]"
   - "[[OECD]]"
+  - "[[Paris Declaration on Aid Effectiveness]]"
   - "[[Forum on China-Africa Cooperation]]"
 related_arguments:
   - "[[Argument_King_2007_CE]]"
@@ -51,7 +52,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-06
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---

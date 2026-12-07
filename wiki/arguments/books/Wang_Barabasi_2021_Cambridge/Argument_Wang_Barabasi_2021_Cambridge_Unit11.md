@@ -72,11 +72,11 @@ related_methods:
   - "[[Experimental Research]]"
 related_instruments: []
 related_persons:
-  - "[[Joshua Angrist]]"
   - "[[Abraham Wald]]"
   - "[[Dashun Wang]]"
   - "[[Pierre Azoulay]]"
   - "[[Benjamin F. Jones]]"
+  - "[[Joshua Angrist]]"
   - "[[Angela Duckworth]]"
 related_facts:
   - "[[National Institutes of Health]]"

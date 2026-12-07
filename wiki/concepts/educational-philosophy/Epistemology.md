@@ -8,7 +8,7 @@ aliases:
 summary: "关于知识本质、形式与获取方式的哲学假设，在研究哲学中决定不同范式的有效知识判准；在教育心理学与学习科学中，表现为个体心智协调主观与客观维度的认识论理解演进。"
 type: concept
 domain: "educational-philosophy"
-related_count: 150
+related_count: 158
 related_level: 15
 related_stars: "💎💎💎💎💎"
 related_color: "#ddd6fe"
@@ -105,9 +105,11 @@ related_theories:
   - "[[World-Systems Theory]]"
   - "[[Tianxia Heuristic]]"
   - "[[Piaget's Theory of Cognitive Development]]"
+  - "[[Transactional Epistemology]]"
   - "[[Phenomenology]]"
   - "[[Complexity Theory]]"
   - "[[Critical Theory]]"
+  - "[[Wilber's Four-Quadrant Epistemological Model]]"
   - "[[Governing by Inspection]]"
   - "[[Modernization Theory]]"
 related_methods:
@@ -117,15 +119,15 @@ related_methods:
   - "[[Mixed Methods Research]]"
   - "[[Ethnography]]"
   - "[[Ideology Critique]]"
+  - "[[Meta-meta-analysis]]"
+  - "[[Case Study]]"
   - "[[Multiple Regression]]"
   - "[[Randomised Controlled Trials]]"
-  - "[[Meta-meta-analysis]]"
   - "[[Qualitative Research]]"
   - "[[Comparative Case Study]]"
   - "[[In-depth Interview]]"
   - "[[Documentary Analysis]]"
   - "[[Interpretive Policy Analysis]]"
-  - "[[Case Study]]"
 related_persons:
   - "[[Immanuel Wallerstein]]"
   - "[[Andreas Kazamias]]"
@@ -136,6 +138,7 @@ related_persons:
   - "[[Hans-Georg Gadamer]]"
   - "[[Immanuel Kant]]"
   - "[[Theodor Adorno]]"
+  - "[[Gert Biesta]]"
   - "[[Jürgen Habermas]]"
   - "[[Plato]]"
   - "[[René Descartes]]"
@@ -157,6 +160,7 @@ related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01]]"
   - "[[Argument_Kuhn_2000_CD]]"
   - "[[Argument_Larsen_2019_EducSci]]"
+  - "[[Argument_Brugelmann_2014_LocalPractice]]"
   - "[[Argument_Arnove_2009_WorldSystems]]"
   - "[[Argument_Kazamias_2009_HistoricalReflections]]"
   - "[[Argument_Vavrus_2006_CICE]]"
@@ -166,13 +170,17 @@ related_arguments:
   - "[[Argument_Campbell_2026_JPCC]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch09]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch10]]"
+  - "[[Argument_Munch_2014_TCR]]"
+  - "[[Argument_Biesta_2010_SPE]]"
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch07]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch02]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch04]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch06]]"
+  - "[[Argument_Zierer_2015_KAS]]"
   - "[[Argument_Volmari_2025_CE]]"
   - "[[Argument_Legrand_2012_PolStud]]"
   - "[[Argument_Barrenechea_2023_JEC]]"
-  - "[[Argument_Brugelmann_2014_LocalPractice]]"
+  - "[[Argument_VonOlberg_2014_GeneralDidactics]]"
 related_instruments: []
 confidence: high
 status: active

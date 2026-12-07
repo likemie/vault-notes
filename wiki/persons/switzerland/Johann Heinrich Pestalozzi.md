@@ -41,12 +41,12 @@ related_methods:
   - "[[Questionnaire]]"
 related_instruments: []
 related_persons:
+  - "[[Marc-Antoine Jullien]]"
   - "[[Victor Cousin]]"
-  - "[[Jean-Jacques Rousseau]]"
-  - "[[Johann Wilhelm Süvern]]"
   - "[[Horace Mann]]"
   - "[[Calvin Stowe]]"
-  - "[[Marc-Antoine Jullien]]"
+  - "[[Jean-Jacques Rousseau]]"
+  - "[[Johann Wilhelm Süvern]]"
 related_facts:
   - "[[Common School Movement]]"
   - "[[Seventh Annual Report of the Massachusetts Board of Education]]"

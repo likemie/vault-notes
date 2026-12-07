@@ -6,7 +6,7 @@ aliases:
 summary: "阿多诺以否定辩证法与批判理论重续谢林艺术真理范式的美学体系，主张自律现代艺术通过非强制形式、前概念摹仿与不和谐音庇护非同一性，并以对现状的否定承载幸福承诺。"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 19
+theory_related_count: 18
 theory_related_level: 1
 theory_related_stars: "⭐"
 theory_related_color: "#dbeafe"
@@ -15,27 +15,26 @@ tags:
   - theme/aesthetics
   - theme/critical-theory
 related_concepts:
-  - "[[The Nonidentical]]"
   - "[[Culture Industry]]"
-  - "[[Mimesis]]"
-  - "[[Natural Beauty]]"
-  - "[[Aura]]"
-  - "[[Aesthetic Semblance]]"
-  - "[[Disinterested Pleasure]]"
+  - "[[Paradigm]]"
   - "[[Aesthetic Idea]]"
+  - "[[Natural Beauty]]"
+  - "[[Mimesis]]"
+  - "[[The Nonidentical]]"
+  - "[[Aura]]"
+  - "[[Disinterested Pleasure]]"
 related_theories:
   - "[[Critical Theory]]"
   - "[[Schelling's Aesthetics]]"
 related_methods: []
 related_instruments: []
 related_persons:
-  - "[[Theodor Adorno]]"
+  - "[[Immanuel Kant]]"
+  - "[[Georg Wilhelm Friedrich Hegel]]"
   - "[[Walter Benjamin]]"
   - "[[Georg Lukács]]"
   - "[[Martin Heidegger]]"
-  - "[[Immanuel Kant]]"
-  - "[[Georg Wilhelm Friedrich Hegel]]"
-  - "[[Friedrich Wilhelm Joseph Schelling]]"
+  - "[[Theodor Adorno]]"
   - "[[Max Horkheimer]]"
 related_facts: []
 related_arguments:
@@ -43,7 +42,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-11-16"
-updated: 2026-11-16
+updated: 2026-12-07
 ---
 
 ---

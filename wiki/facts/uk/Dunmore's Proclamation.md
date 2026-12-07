@@ -11,7 +11,7 @@ subtype: policy
 region: uk
 fact_region: "uk"
 fact_kind: "policy"
-fact_related_count: 7
+fact_related_count: 5
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#dbeafe"
@@ -25,21 +25,19 @@ tags:
 related_concepts:
   - "[[Creole Nationalism]]"
   - "[[Political Baptism of the Lower Classes]]"
-  - "[[Nationalism]]"
-related_theories:
-  - "[[Imagined Community]]"
+related_theories: []
 related_methods: []
 related_instruments: []
-related_persons:
-  - "[[Benedict Anderson]]"
+related_persons: []
 related_facts:
   - "[[Haitian Revolution]]"
 related_arguments:
   - "[[Argument_Anderson_2016_Verso_Ch04]]"
+  - "[[Argument_Anderson_2016_Verso]]"
 confidence: high
 status: draft
 created: 2026-11-12
-updated: 2026-11-12
+updated: 2026-12-07
 ---
 
 ---

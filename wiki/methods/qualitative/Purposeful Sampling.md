@@ -9,7 +9,7 @@ summary: "质性研究中依据研究问题与理论意图系统选取具有丰�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 46
+method_related_count: 47
 method_related_level: 4
 method_related_stars: "💎⭐"
 method_related_color: "#dbeafe"
@@ -66,14 +66,15 @@ related_facts:
 related_arguments:
   - "[[Argument_Creswell_2022_SAGE]]"
   - "[[Argument_Liu_2025_IndHE]]"
+  - "[[Argument_Xie_2017_PKUER]]"
   - "[[Argument_Cai_Gao_Liu_2025_HE]]"
   - "[[Argument_Zheng_2023_ShanghaiSanlian]]"
   - "[[Argument_Lim_2015_CurricInq]]"
-  - "[[Argument_Xie_2017_PKUER]]"
+  - "[[Argument_Hofinghoff_Oliveira_2026_JRMA]]"
 confidence: high
 status: completed
 created: 2026-06-01
-updated: 2026-12-03
+updated: 2026-12-07
 ---
 
 ---

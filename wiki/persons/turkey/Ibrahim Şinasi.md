@@ -26,8 +26,8 @@ tags:
 related_concepts:
   - "[[Print-Language]]"
   - "[[Reading Coalition]]"
+related_theories:
   - "[[Imagined Community]]"
-related_theories: []
 related_methods: []
 related_instruments: []
 related_persons:

@@ -9,7 +9,7 @@ aliases:
 summary: "埃瓦尔德·特哈特提炼的教学论概念，特指学生克服自我中心视角，将自身认知历程对象化并实施元认知调控（如自身教师般陪伴思考）；在教学效能上体现为高级自我调节学习，在批判视角下则表现为全景敞视式微观规训内化。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 12
+related_count: 10
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -24,21 +24,19 @@ related_concepts:
   - "[[Teacher as Activator]]"
   - "[[Metacognition]]"
   - "[[Self-Regulated Learning]]"
-  - "[[Feedback]]"
-  - "[[Reciprocal Teaching]]"
   - "[[Technologies of Surveillance]]"
 related_theories:
   - "[[Panopticism]]"
-  - "[[Process-Product Paradigm]]"
 related_persons:
   - "[[Ewald Terhart]]"
   - "[[John Hattie]]"
 related_arguments:
   - "[[Argument_Terhart_2014_HolyGrail]]"
+  - "[[Argument_Terhart_2011_JCS]]"
 confidence: high
 status: active
 created: 2026-11-24
-updated: 2026-11-24
+updated: 2026-12-07
 ---
 
 ---

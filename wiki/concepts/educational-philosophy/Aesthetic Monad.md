@@ -17,16 +17,16 @@ tags:
   - theme/critical-theory
 related_concepts:
   - "[[Philosophical Aesthetics]]"
-  - "[[The Nonidentical]]"
   - "[[Aesthetic Autonomy]]"
+  - "[[The Nonidentical]]"
   - "[[Aesthetic Truth]]"
 related_theories: []
 related_methods: []
 related_instruments: []
 related_persons:
   - "[[Alexander Gottlieb Baumgarten]]"
-  - "[[Gottfried Wilhelm Leibniz]]"
   - "[[Theodor Adorno]]"
+  - "[[Gottfried Wilhelm Leibniz]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch01]]"

@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 15
+person_related_count: 12
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -24,11 +24,8 @@ tags:
   - theme/rationalism
   - theme/aesthetics
 related_concepts:
-  - "[[Philosophical Aesthetics]]"
-  - "[[Ontology]]"
   - "[[Sensual Cognition]]"
-  - "[[Epistemology]]"
-  - "[[Aesthetic Truth]]"
+  - "[[Philosophical Aesthetics]]"
   - "[[The Nonidentical]]"
 related_theories:
   - "[[Adorno's Aesthetics]]"
@@ -37,18 +34,18 @@ related_instruments: []
 related_persons:
   - "[[René Descartes]]"
   - "[[Alexander Gottlieb Baumgarten]]"
-  - "[[Moses Mendelssohn]]"
-  - "[[Theodor Adorno]]"
   - "[[Friedrich Schiller]]"
+  - "[[Theodor Adorno]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch01]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch03]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch10]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch02]]"
 confidence: high
 status: draft
 created: "2026-11-14"
-updated: 2026-11-29
+updated: 2026-12-07
 ---
 
 ---

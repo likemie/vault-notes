@@ -9,9 +9,9 @@ summary: "将规则主导的系统性程序与质性诠释深度融合的文本�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 40
-method_related_level: 4
-method_related_stars: "💎⭐"
+method_related_count: 39
+method_related_level: 3
+method_related_stars: "💎"
 method_related_color: "#dbeafe"
 cssclasses:
   - method-manual
@@ -58,7 +58,6 @@ related_methods:
 related_instruments: []
 related_persons: []
 related_facts:
-  - "[[Skills Toward Employment and Productivity]]"
   - "[[European Competence Framework for Research Managers]]"
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch30]]"
@@ -70,7 +69,7 @@ related_arguments:
 confidence: high
 status: stable
 created: 2026-09-08
-updated: 2026-12-03
+updated: 2026-12-07
 ---
 
 ---

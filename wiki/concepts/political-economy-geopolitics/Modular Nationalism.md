@@ -8,7 +8,7 @@ aliases:
 summary: "本尼迪克特·安德森在《想象的共同体》中提出的核心概念，指民族与民族国家作为18世纪末在特定历史力量交汇下生成的文化人造物，一旦定型便具备了可移植的模块化特征，能够被不同历史条件与意识形态星座借用、调整并在全球各类社会土壤中广泛扩散。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 20
+related_count: 21
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -43,11 +43,12 @@ related_arguments:
   - "[[Argument_Anderson_2016_Verso_Ch05]]"
   - "[[Argument_Anderson_2016_Verso_Ch04]]"
   - "[[Argument_Anderson_2016_Verso_Ch06]]"
+  - "[[Argument_Anderson_2016_Verso_Ch09]]"
   - "[[Argument_Anderson_2016_Verso]]"
 confidence: high
 status: active
 created: 2026-11-10
-updated: 2026-11-13
+updated: 2026-12-07
 ---
 
 ---

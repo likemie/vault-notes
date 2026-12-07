@@ -7,7 +7,7 @@ aliases:
 summary: "伽达默尔用以界定艺术作品在场方式的概念，反对将作品拆分为纯粹审美形式与所指涉的外部现实，主张作品本身即让神明或真理直接临在。"
 type: concept
 domain: "educational-philosophy"
-related_count: 0
+related_count: 6
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -15,17 +15,23 @@ tags:
   - field/educational-philosophy
   - theme/aesthetics
   - theme/hermeneutics
-related_concepts: []
-related_theories: []
+related_concepts:
+  - "[[Mimesis]]"
+  - "[[Fusion of Horizons]]"
+related_theories:
+  - "[[Gadamer's Aesthetics]]"
+  - "[[Heidegger's Aesthetics]]"
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Hans-Georg Gadamer]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch09]]"
 confidence: high
 status: draft
 created: "2026-11-16"
-updated: 2026-11-16
+updated: 2026-12-07
 ---
 
 ---

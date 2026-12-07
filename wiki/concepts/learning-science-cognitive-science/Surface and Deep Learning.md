@@ -7,7 +7,7 @@ aliases:
 summary: "区分学生在具体任务中采用的表层与深层学习方式，强调学习取向由学习意图、知识基础、任务活动、课程结构与评估情境共同塑造"
 type: concept
 domain: "learning-science-cognitive-science"
-related_count: 42
+related_count: 49
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -28,6 +28,11 @@ related_concepts:
   - "[[Unit of Analysis]]"
   - "[[Direct Instruction]]"
   - "[[SOLO Taxonomy]]"
+  - "[[Cooperative Learning]]"
+  - "[[Graphic Organizer]]"
+  - "[[Mind Mapping]]"
+  - "[[Concept Mapping]]"
+  - "[[Metacognition]]"
   - "[[Educative Conceptual Change]]"
   - "[[Constructive Alignment]]"
   - "[[Assessment Backwash]]"
@@ -62,13 +67,15 @@ related_arguments:
   - "[[Argument_Li_2012_Cambridge]]"
   - "[[Argument_McPhail_2023_JCS]]"
   - "[[Argument_Knudsen_2017_NordSTEP]]"
+  - "[[Argument_Kremers_2014_CooperativeLearning]]"
   - "[[Argument_Hattie_2015_Paideia]]"
   - "[[Argument_Qvortrup_2015_Paideia]]"
   - "[[Argument_Rømer_2018_EPT]]"
+  - "[[Argument_Reiss_Bernhard_2014_MathematicsEducation]]"
 confidence: medium
 status: draft
 created: '2026-05-04'
-updated: 2026-11-28
+updated: 2026-12-07
 ---
 
 ---

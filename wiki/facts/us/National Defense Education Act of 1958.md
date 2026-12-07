@@ -12,9 +12,9 @@ subtype: policy
 region: us
 fact_region: "us"
 fact_kind: "policy"
-fact_related_count: 20
-fact_related_level: 2
-fact_related_stars: "⭐⭐"
+fact_related_count: 18
+fact_related_level: 1
+fact_related_stars: "⭐"
 fact_related_color: "#dbeafe"
 issuing_organization: "[[United States Congress|美国国会（US Congress）]]"
 tags:
@@ -30,7 +30,6 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Academic Freedom]]"
   - "[[Necessary and Sufficient Conditions]]"
-  - "[[Big Science]]"
   - "[[Development Turn in Comparative Education]]"
 related_theories: []
 related_methods: []
@@ -43,7 +42,6 @@ related_facts:
   - "[[National Science Foundation]]"
   - "[[Higher Education Act of 1965]]"
   - "[[President's Science Advisory Committee]]"
-  - "[[National Education Association]]"
   - "[[Apollo Program]]"
   - "[[Science, The Endless Frontier 1945]]"
 related_arguments:
@@ -53,7 +51,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-02
-updated: 2026-11-20
+updated: 2026-12-07
 ---
 
 ---

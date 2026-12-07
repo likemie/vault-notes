@@ -32,9 +32,9 @@ related_methods: []
 related_instruments: []
 related_persons:
   - "[[Georg Wilhelm Friedrich Hegel]]"
+  - "[[Immanuel Kant]]"
   - "[[Hans-Georg Gadamer]]"
   - "[[Arnold Gehlen]]"
-  - "[[Immanuel Kant]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch05]]"

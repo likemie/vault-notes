@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: thailand
 person_region: "thailand"
-person_related_count: 9
+person_related_count: 8
 person_related_level: 0
 person_related_stars: "☆"
 person_related_color: "#e5e7eb"
@@ -29,8 +29,7 @@ related_concepts:
   - "[[Official Nationalism]]"
 related_theories:
   - "[[Imagined Community]]"
-related_methods:
-  - "[[Historical-Comparative Method]]"
+related_methods: []
 related_instruments: []
 related_persons:
   - "[[Benedict Anderson]]"
@@ -42,7 +41,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-13
-updated: 2026-11-13
+updated: 2026-12-07
 ---
 
 ---

@@ -41,8 +41,8 @@ related_concepts:
   - "[[Competitiveness]]"
   - "[[Research Universities]]"
   - "[[Early-Career Researchers]]"
-  - "[[Linear Model of Innovation]]"
   - "[[Technology-Oriented Social Contract]]"
+  - "[[Linear Model of Innovation]]"
 related_theories:
   - "[[Pasteur's Quadrant]]"
   - "[[Social Contract of Science]]"

@@ -5,10 +5,10 @@ aliases:
 summary: "社会心理学概念，指个体意识到针对自身群体的负面刻板印象时产生的额外情感与认知负担，进而影响表现、参与和认同。"
 type: concept
 domain: "sociology-of-education"
-related_count: 9
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 10
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - metax
   - theme/cross-cultural
@@ -29,10 +29,11 @@ related_persons: []
 related_facts: []
 related_arguments:
   - "[[Argument_Ryan_2010_ChineseLearner]]"
+  - "[[Argument_Xie_2017_PKUER]]"
 confidence: medium
 status: draft
 created: '2026-05-17'
-updated: 2026-10-30
+updated: 2026-12-07
 ---
 
 > [!info] 定义

@@ -7,25 +7,36 @@ aliases:
 summary: "伽达默尔以哲学诠释学消融传统主体主义美学，将艺术界定为“游戏”、视域融合与恢复世界及心灵秩序的毕达哥拉斯式摹仿，确立艺术的认知与本体论优位。"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 0
-theory_related_level: 0
-theory_related_stars: "☆"
-theory_related_color: "#e5e7eb"
+theory_related_count: 11
+theory_related_level: 1
+theory_related_stars: "⭐"
+theory_related_color: "#dbeafe"
 tags:
   - field/educational-philosophy
   - theme/aesthetics
   - theme/hermeneutics
-related_concepts: []
-related_theories: []
+related_concepts:
+  - "[[Philosophical Hermeneutics]]"
+  - "[[Fusion of Horizons]]"
+  - "[[Aesthetic Nondifferentiation]]"
+  - "[[Mimesis]]"
+related_theories:
+  - "[[Heidegger's Aesthetics]]"
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Immanuel Kant]]"
+  - "[[Plato]]"
+  - "[[Georg Wilhelm Friedrich Hegel]]"
+  - "[[Hans-Georg Gadamer]]"
+  - "[[Edmund Husserl]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch09]]"
 confidence: high
 status: draft
 created: "2026-11-16"
-updated: 2026-11-16
+updated: 2026-12-07
 ---
 
 ---

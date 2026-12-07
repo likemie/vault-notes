@@ -32,8 +32,8 @@ related_concepts:
   - "[[Creativity]]"
   - "[[Technological Republic]]"
   - "[[Analytical Stance]]"
-  - "[[Counterculture Computing]]"
   - "[[Consumer Internet]]"
+  - "[[Counterculture Computing]]"
 related_theories: []
 related_methods: []
 related_instruments: []

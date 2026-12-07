@@ -5,24 +5,31 @@ aliases:
 summary: "同一学校教师群体超越孤立授课、围绕课程组织与育人目标建立团队结构并开展教研协同的专业实践。在合作学习持续推进中，教师协作连同教师角色转型为学校发展与民主专业学习共同体建设提供支撑；MetaX 元分析汇总亦显示其与学生学业表现呈正向关联。"
 type: concept
 domain: "teacher-education"
-related_count: 0
+related_count: 7
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
 tags:
   - metax
   - theme/teacher-collaboration
-related_concepts: []
+related_concepts:
+  - "[[Professional Learning Community]]"
+  - "[[Academic Achievement]]"
+  - "[[Co-Teaching]]"
+  - "[[Collective Teacher Efficacy]]"
+  - "[[Cooperative Learning]]"
+  - "[[Democratic Education]]"
 related_theories: []
 related_methods: []
 related_instruments: []
 related_persons: []
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Kremers_2014_CooperativeLearning]]"
 confidence: medium
 status: active
 created: 2026-10-22
-updated: 2026-11-27
+updated: 2026-12-07
 ---
 
 > [!def] Teacher Collaboration

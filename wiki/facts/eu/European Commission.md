@@ -42,11 +42,11 @@ related_concepts:
   - "[[Politics of Knowledge]]"
   - "[[Geopolitics]]"
   - "[[Strategic Compliance]]"
+  - "[[Knowledge Co-production]]"
   - "[[Performance Indicators]]"
   - "[[European Education Space]]"
-  - "[[Knowledge Co-production]]"
-  - "[[Document]]"
   - "[[Experimentalist Governance]]"
+  - "[[Document]]"
 related_theories:
   - "[[Panopticism]]"
   - "[[Human Capital Theory]]"
@@ -66,6 +66,7 @@ related_facts:
   - "[[European Education Area]]"
   - "[[EU Skills Agenda]]"
   - "[[European Chips Act]]"
+  - "[[European Alliance for Apprenticeships]]"
   - "[[Important Projects of Common European Interest]]"
   - "[[European Semester]]"
   - "[[Eurydice]]"
@@ -73,14 +74,13 @@ related_facts:
   - "[[EU Evidence-Informed Education Policy Initiatives]]"
   - "[[CHIPS and Science Act]]"
   - "[[Horizon Europe]]"
-  - "[[European Alliance for Apprenticeships]]"
 related_arguments:
   - "[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon]]"
   - "[[Argument_Grek_2009_JEdPolicy]]"
   - "[[Argument_Bulfone_2024_IAI]]"
+  - "[[Argument_Rohde-Liebenau_Graf_2024_EERJ]]"
   - "[[Argument_Alexiadou_Rambla_2023_EERJ]]"
   - "[[Argument_Burns_Schuller_2022_BrokerageAgencies]]"
-  - "[[Argument_Rohde-Liebenau_Graf_2024_EERJ]]"
 confidence: high
 status: active
 created: 2026-10-26

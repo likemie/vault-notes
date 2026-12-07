@@ -7,7 +7,7 @@ aliases:
 summary: "哈蒂等学者界定的有效教学核心能力构念，通过 16 项典型特征打破教学能力依赖天赋的迷思，确立包括问题解决姿态、多维课堂知觉、形成性反馈与激发自律在内的可习得专业实践素养。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 25
+related_count: 28
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -34,6 +34,7 @@ related_concepts:
   - "[[Variable]]"
   - "[[Effective Teaching]]"
   - "[[Teacher Clarity]]"
+  - "[[Teacher Mindframes]]"
 related_theories: []
 related_methods:
   - "[[Effect Size]]"
@@ -42,15 +43,17 @@ related_instruments: []
 related_persons:
   - "[[John Hattie]]"
   - "[[Eric Hanushek]]"
+  - "[[Klaus Zierer]]"
 related_facts:
   - "[[Australian Council for Educational Research]]"
   - "[[Victorian HITS and Literacy Toolkit]]"
 related_arguments:
   - "[[Argument_Sarbiewska_2019_KiW]]"
+  - "[[Argument_Zierer_2015_KAS]]"
 confidence: high
 status: draft
 created: 2026-11-10
-updated: 2026-12-05
+updated: 2026-12-07
 ---
 
 ---

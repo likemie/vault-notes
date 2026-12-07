@@ -9,10 +9,10 @@ cssclasses:
   - person-page
 nationality: "us"
 person_region: "us"
-person_related_count: 11
-person_related_level: 1
-person_related_stars: "⭐"
-person_related_color: "#dbeafe"
+person_related_count: 6
+person_related_level: 0
+person_related_stars: "☆"
+person_related_color: "#e5e7eb"
 born: "1706"
 died: "1790"
 lifespan: "1706–1790"
@@ -27,24 +27,19 @@ related_concepts:
   - "[[Printer-Journalist]]"
   - "[[Print-Capitalism]]"
   - "[[Creole Nationalism]]"
-  - "[[Horizontal Comradeship]]"
-  - "[[Enlightenment]]"
-related_theories:
-  - "[[Imagined Community]]"
+related_theories: []
 related_methods: []
 related_instruments: []
 related_persons:
   - "[[Thomas Jefferson]]"
   - "[[Benedict Anderson]]"
-related_facts:
-  - "[[Dunmore's Proclamation]]"
+related_facts: []
 related_arguments:
   - "[[Argument_Anderson_2016_Verso_Ch04]]"
-  - "[[Argument_Anderson_2016_Verso]]"
 confidence: high
 status: draft
 created: 2026-11-13
-updated: 2026-11-13
+updated: 2026-12-07
 ---
 
 ---

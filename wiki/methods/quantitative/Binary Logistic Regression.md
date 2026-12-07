@@ -8,9 +8,9 @@ summary: "一种用于预测二分类因变量（如是否陪读、是否获奖�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 21
-method_related_level: 2
-method_related_stars: "⭐⭐"
+method_related_count: 13
+method_related_level: 1
+method_related_stars: "⭐"
 method_related_color: "#dcfce7"
 cssclasses:
   - method-manual
@@ -19,25 +19,17 @@ tags:
   - method/model
 related_concepts:
   - "[[Variable]]"
-  - "[[Peidu]]"
   - "[[Dependent Variable]]"
   - "[[Independent Variable]]"
-  - "[[Unit of Analysis]]"
-  - "[[Study Population and Sample]]"
-  - "[[Epistemology]]"
-  - "[[Positivism]]"
+  - "[[Peidu]]"
 related_theories: []
 related_methods:
   - "[[Statistical Significance]]"
   - "[[Standard Error]]"
-  - "[[Quantitative Research]]"
-  - "[[Mixed Methods Research]]"
-  - "[[Questionnaire]]"
-  - "[[Confidence Interval]]"
-  - "[[Longitudinal Study]]"
-  - "[[Sample Size Determination]]"
-  - "[[Ordinary Least Squares]]"
   - "[[Multiple Regression]]"
+  - "[[Confidence Interval]]"
+  - "[[Sample Size Determination]]"
+  - "[[Mixed Methods Research]]"
   - "[[Qualitative Interview]]"
 related_instruments: []
 related_persons: []
@@ -48,7 +40,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-07-12
-updated: 2026-11-20
+updated: 2026-12-07
 ---
 
 ---

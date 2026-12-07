@@ -7,7 +7,7 @@ aliases:
 summary: "在国际关系与比较教育视域下，主权国家通过学术声誉、价值传播与外交工具三大机制，将高等教育国际化资源转化为塑造他者认同与政策偏好的非强制性权力形态"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 33
+related_count: 35
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -44,9 +44,11 @@ related_persons:
   - "[[Jane Knight]]"
 related_arguments:
   - "[[Argument_Zhu_Yang_2023_HEP]]"
+  - "[[Argument_He_2018_HEP]]"
   - "[[Argument_Velasco_2022_CSJ]]"
   - "[[Argument_Zhu_Yang_2025_HE]]"
   - "[[Argument_Woo_2023_HEP]]"
+  - "[[Argument_Indrarajah_2026_NJCIE]]"
 related_theories:
   - "[[Human Capital Theory]]"
   - "[[Neo-Tributary Perspective]]"
@@ -59,7 +61,7 @@ related_facts:
 confidence: high
 status: draft
 created: 2026-10-25
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---

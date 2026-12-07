@@ -24,10 +24,10 @@ tags:
 related_concepts:
   - "[[Evidence Culture]]"
   - "[[Evidence-Informed Practice]]"
-  - "[[Evidence-Based Teaching]]"
   - "[[Communities of Practice]]"
-  - "[[Document]]"
   - "[[Knowledge Mobilisation]]"
+  - "[[Document]]"
+  - "[[Evidence-Based Teaching]]"
 related_theories: []
 related_methods:
   - "[[Meta-analysis]]"

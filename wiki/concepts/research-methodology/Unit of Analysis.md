@@ -13,9 +13,9 @@ aliases:
 summary: "研究设计、质性编码与内容分析中确定数据切片与分类基本边界的核心概念，涵盖抽样单位、记录单位与语境单位三层体系，量化证据综合中底层独立原始研究与高阶汇聚元分析层级的对齐，以及宏观比较研究中从19世纪以校为中心的孤立办学考察向萨德勒民族国家整体教育体系、世界体系整体、超国家度量网络与流动空间多标度结构位置的历史演进"
 type: concept
 domain: "research-methodology"
-related_count: 109
-related_level: 10
-related_stars: "💎💎💎⭐"
+related_count: 113
+related_level: 11
+related_stars: "💎💎💎⭐⭐"
 related_color: "#ddd6fe"
 tags:
   - research-methodology
@@ -34,6 +34,7 @@ related_concepts:
   - "[[Performance Indicators]]"
   - "[[Space of Flows]]"
   - "[[Discourse]]"
+  - "[[Decentering the Nation-State]]"
   - "[[Causality]]"
   - "[[Sampling Error]]"
   - "[[Literature Search]]"
@@ -81,6 +82,8 @@ related_methods:
   - "[[Transcription in Qualitative Research]]"
   - "[[Fieldwork]]"
   - "[[Comparative Case Study]]"
+  - "[[Multilevel Comparative Analysis]]"
+  - "[[Vertical Case Study]]"
   - "[[Research Synthesis]]"
   - "[[Meta-analysis]]"
   - "[[Effect Size]]"
@@ -131,6 +134,7 @@ related_arguments:
   - "[[Argument_Mitter_2009_Europe]]"
   - "[[Argument_Arnove_2009_WorldSystems]]"
   - "[[Argument_Beech_2009_GlobalGarden]]"
+  - "[[Argument_Vavrus_2006_CICE]]"
   - "[[Argument_Wecker_2016_ZfE]]"
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01]]"
   - "[[Argument_Silova_2009_EE]]"
@@ -141,7 +145,7 @@ related_arguments:
 confidence: high
 status: stable
 created: 2026-09-08
-updated: 2026-11-20
+updated: 2026-12-07
 ---
 
 ---

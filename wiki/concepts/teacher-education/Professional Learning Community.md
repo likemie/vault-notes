@@ -10,7 +10,7 @@ aliases:
 summary: "以改善学生学业与福祉为共享愿景、依托合作探究与反思性对话深化教学实践并制度化研读转化外部证据的学校协同组织形态。"
 type: concept
 domain: "teacher-education"
-related_count: 56
+related_count: 57
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -31,6 +31,8 @@ related_concepts:
   - "[[Reflexivity]]"
   - "[[Document]]"
   - "[[Learning Gain]]"
+  - "[[Cooperative Learning]]"
+  - "[[Teacher Collaboration]]"
   - "[[Tacit Knowledge]]"
   - "[[Problem Solving]]"
   - "[[Activity Traps]]"
@@ -54,12 +56,13 @@ related_arguments:
   - "[[Argument_Rickinson_2022_UsingResearchWell]]"
   - "[[Argument_Hattie_2005_ACER]]"
   - "[[Argument_Brown_Greany_2018_LPS]]"
+  - "[[Argument_Kremers_2014_CooperativeLearning]]"
   - "[[Argument_Ginsberg_2024_EducPolicy]]"
   - "[[Argument_Hagevold_Forsstrom_Keles_2026_ERR]]"
+  - "[[Argument_Rolff_2014_SchoolStructure]]"
   - "[[Argument_Besa_2024_UW]]"
   - "[[Argument_Torres_2022_KMModels]]"
   - "[[Argument_Barrenechea_2023_JEC]]"
-  - "[[Argument_Rolff_2014_SchoolStructure]]"
 related_methods:
   - "[[Classroom Observation]]"
   - "[[Framework Synthesis]]"
@@ -75,17 +78,15 @@ related_persons:
   - "[[Mark Rickinson]]"
   - "[[Toby Greany]]"
   - "[[Alan Daly]]"
-  - "[[Roy Nash]]"
   - "[[Michael Fullan]]"
   - "[[Chris Brown]]"
 related_facts:
-  - "[[Schulen im Team]]"
   - "[[Title I of the Elementary and Secondary Education Act]]"
   - "[[Research Learning Communities]]"
 confidence: high
 status: active
 created: 2026-09-14
-updated: 2026-11-26
+updated: 2026-12-07
 ---
 
 > [!def] Professional Learning Community

@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 11
+person_related_count: 10
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -24,7 +24,6 @@ tags:
 related_concepts:
   - "[[Culture Industry]]"
   - "[[Positivism]]"
-  - "[[Epistemology]]"
 related_theories:
   - "[[Critical Theory]]"
   - "[[Adorno's Aesthetics]]"
@@ -42,7 +41,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-11-16"
-updated: 2026-11-16
+updated: 2026-12-07
 ---
 
 ---

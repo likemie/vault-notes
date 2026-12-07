@@ -27,8 +27,6 @@ related_concepts:
   - "[[Evidence-Informed Practice]]"
   - "[[Research Utilization]]"
   - "[[Operationalization]]"
-  - "[[International Education]]"
-  - "[[Teacher Collaboration]]"
   - "[[Homework]]"
   - "[[Document]]"
   - "[[Further Education]]"
@@ -39,6 +37,8 @@ related_concepts:
   - "[[Academic Achievement]]"
   - "[[Self-Improving School System]]"
   - "[[Peer-Supported Learning]]"
+  - "[[International Education]]"
+  - "[[Teacher Collaboration]]"
   - "[[Variable]]"
   - "[[School Enquiry Cycle]]"
   - "[[Teacher-as-Researcher]]"
@@ -57,8 +57,8 @@ related_methods:
 related_instruments: []
 related_persons: []
 related_facts:
-  - "[[Education Endowment Foundation]]"
   - "[[TIMSS]]"
+  - "[[Education Endowment Foundation]]"
 related_arguments:
   - "[[Argument_Edovald_Nevill_2021_ECNUROE]]"
   - "[[Argument_Brown_Greany_2018_LPS]]"

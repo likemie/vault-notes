@@ -7,7 +7,7 @@ aliases:
 summary: "黑格尔提出的美学命题，指艺术自基督教与反思时代以来不再承担绝对精神最高真理载体的功能。后世衍生出艺术解放、后历史拼贴以及超越孤立自律以重建形而上学真理契约等理论探索。"
 type: concept
 domain: "educational-philosophy"
-related_count: 18
+related_count: 13
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -20,12 +20,9 @@ tags:
 related_concepts:
   - "[[Philosophical Aesthetics]]"
   - "[[Kunstreligion]]"
-  - "[[Kunstformen]]"
-  - "[[Discourse]]"
-  - "[[Emergence]]"
-  - "[[Post-histoire]]"
   - "[[Sittlichkeit]]"
   - "[[Aesthetic Autonomy]]"
+  - "[[Post-histoire]]"
   - "[[Absolute Spirit]]"
   - "[[Faust]]"
 related_theories:
@@ -35,8 +32,6 @@ related_methods: []
 related_instruments: []
 related_persons:
   - "[[Georg Wilhelm Friedrich Hegel]]"
-  - "[[Hans-Georg Gadamer]]"
-  - "[[Arthur Danto]]"
   - "[[Arnold Gehlen]]"
 related_facts: []
 related_arguments:
@@ -45,7 +40,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-15
-updated: 2026-11-16
+updated: 2026-12-07
 ---
 
 ---

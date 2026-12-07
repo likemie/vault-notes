@@ -22,17 +22,17 @@ tags:
   - theme/critical-theory
 related_concepts:
   - "[[Epistemology]]"
+  - "[[Praxis]]"
   - "[[Unit of Analysis]]"
   - "[[Reflexivity]]"
   - "[[Value Neutrality]]"
   - "[[Ideal Speech Situation]]"
   - "[[Conscientization]]"
-  - "[[Praxis]]"
-  - "[[Professional Judgment]]"
   - "[[Teacher-as-Researcher]]"
-  - "[[Positivism]]"
+  - "[[Professional Judgment]]"
   - "[[Typification]]"
   - "[[Theoretical Perspective]]"
+  - "[[Positivism]]"
   - "[[Discourse]]"
 related_theories:
   - "[[Critical Theory]]"

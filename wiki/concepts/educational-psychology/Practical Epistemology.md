@@ -5,63 +5,43 @@ aliases:
 summary: "学生在学校科学探究过程中实际应用于自身知识建构的隐性认识论观念与话语行动规程，与关于专业科学的形式认识论相对立，可通过立足点、意义裂隙与关系搭建等实践认识论分析方法进行微观刻画。"
 type: concept
 domain: "educational-psychology"
-related_count: 37
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 17
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - theme/epistemology
   - theme/inquiry
   - theme/classroom-discourse
   - paradigm/constructivism
 related_concepts:
-  - "[[Epistemology]]"
-  - "[[Discourse]]"
   - "[[Formal Epistemology]]"
   - "[[Knowledge Production]]"
   - "[[Nature of Science]]"
   - "[[Learning Strategies]]"
   - "[[Mnemonic Strategies]]"
-  - "[[Reflexivity]]"
   - "[[Epistemic Resources]]"
   - "[[Epistemic Practices]]"
-  - "[[Construct]]"
-  - "[[Operationalization]]"
-  - "[[Positivism]]"
-  - "[[Epistemological Beliefs]]"
-  - "[[Scientific Literacy]]"
+  - "[[Epistemology]]"
   - "[[Inquiry-Based Learning]]"
-  - "[[Citizen Science]]"
-  - "[[Ontology]]"
-  - "[[Paradigm]]"
-  - "[[Problem Solving]]"
-  - "[[Metacognition]]"
-  - "[[Pragmatic Paradigm]]"
-  - "[[Variable]]"
   - "[[Professional Judgment]]"
-related_theories:
-  - "[[Knowledge Building Theory]]"
-  - "[[Recognition Theory]]"
+  - "[[Scientific Literacy]]"
+related_theories: []
 related_methods:
-  - "[[Questionnaire]]"
-  - "[[Discourse Analysis]]"
   - "[[Practical Epistemology Analysis]]"
-  - "[[Experimental Research]]"
-  - "[[Transcription in Qualitative Research]]"
-  - "[[Ethnography]]"
-  - "[[Effect Size]]"
+  - "[[Discourse Analysis]]"
 related_instruments:
   - "[[Views of Nature of Science Questionnaire]]"
 related_persons: []
 related_facts: []
 related_arguments:
-  - "[[Argument_Brugelmann_2014_LocalPractice]]"
   - "[[Argument_Sandoval_2005_SE]]"
   - "[[Argument_Kelly_Licona_2018_EpistemicPractices]]"
+  - "[[Argument_Brugelmann_2014_LocalPractice]]"
 confidence: high
 status: active
 created: 2026-08-19
-updated: 2026-11-25
+updated: 2026-12-07
 ---
 
 ---
@@ -154,10 +134,10 @@ updated: 2026-11-25
 > [!contrast-table] 所有命题归纳
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
-> | **形式与实践分离** | 揭示近端实践认识论与远端形式认识论的结构性脱节 | 探究学习评价、科学本质信念测评 | [[Argument_Sandoval_2005_SE|Sandoval (2005)]] |
-> | **PEA 意义裂隙跨越** | 运用立足点与意义裂隙刻画微观话语中的原生认识论演进 | 课堂录像分析、师生对话转录、概念探究活动 | [[Argument_Kelly_Licona_2018_EpistemicPractices|Kelly and Licona (2018)]] |
-> | **显性反思与元话语** | 确立显性认识论反思与教师元话语对实践升华的必要性 | 探究教学设计、教师课堂话语引导、科学素养生成 | [[Argument_Sandoval_2005_SE|Sandoval (2005)]]; [[Argument_Kelly_Licona_2018_EpistemicPractices|Kelly and Licona (2018)]] |
-> | **宏观微观尺度脱节** | 阐明微观实践认识论情境归因对宏观统计均值外推的批判 | 证据本位教育应用、教学策略情境调适、专业决策 | [[Argument_Brugelmann_2014_LocalPractice|Brügelmann (2014)]] |
+> | **形式与实践分离** | 揭示近端实践认识论与远端形式认识论的结构性脱节 | 探究学习评价、科学本质信念测评 | [[Argument_Sandoval_2005_SE\|Sandoval (2005)]] |
+> | **PEA 意义裂隙跨越** | 运用立足点与意义裂隙刻画微观话语中的原生认识论演进 | 课堂录像分析、师生对话转录、概念探究活动 | [[Argument_Kelly_Licona_2018_EpistemicPractices\|Kelly and Licona (2018)]] |
+> | **显性反思与元话语** | 确立显性认识论反思与教师元话语对实践升华的必要性 | 探究教学设计、教师课堂话语引导、科学素养生成 | [[Argument_Sandoval_2005_SE\|Sandoval (2005)]]; [[Argument_Kelly_Licona_2018_EpistemicPractices\|Kelly and Licona (2018)]] |
+> | **宏观微观尺度脱节** | 阐明微观实践认识论情境归因对宏观统计均值外推的批判 | 证据本位教育应用、教学策略情境调适、专业决策 | [[Argument_Brugelmann_2014_LocalPractice\|Brügelmann (2014)]] |
 
 ---
 

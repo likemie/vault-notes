@@ -30,16 +30,15 @@ related_concepts:
   - "[[Reflexivity]]"
   - "[[Reliability]]"
   - "[[Discipline-Based Theory]]"
-  - "[[Early-Career Researchers]]"
   - "[[Causality]]"
   - "[[Research Question]]"
   - "[[Institutional Drift]]"
   - "[[Scientific Literacy]]"
   - "[[School Autonomy]]"
-  - "[[Cumulative Knowledge Base]]"
   - "[[External Validity]]"
   - "[[Analytic Generalization]]"
-  - "[[Variable]]"
+  - "[[Professional Support Staff]]"
+  - "[[Blended Professional]]"
 related_theories:
   - "[[Knowledge Integration]]"
   - "[[Organizational Culture]]"
@@ -48,17 +47,18 @@ related_methods:
   - "[[Experimental Research]]"
   - "[[Scale Development]]"
   - "[[Meta-analysis]]"
-  - "[[Effect Size]]"
   - "[[Mixed Methods Research]]"
   - "[[In-depth Interview]]"
 related_instruments: []
 related_persons:
   - "[[Dirk Van Damme]]"
   - "[[Tine S. Prøitz]]"
+  - "[[Celia Whitchurch]]"
   - "[[Jürgen Habermas]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Bangs_2022_PerspectivesOnResearch]]"
+  - "[[Argument_DeJong_2024_SHE]]"
 confidence: high
 status: completed
 created: 2026-09-14

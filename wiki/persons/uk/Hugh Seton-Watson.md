@@ -12,7 +12,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 14
+person_related_count: 17
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Nationalism]]"
   - "[[Geopolitics]]"
+  - "[[Official Nationalism]]"
   - "[[Everyday Plebiscite]]"
   - "[[Modular Nationalism]]"
   - "[[Horizontal Comradeship]]"
@@ -43,11 +44,13 @@ related_persons:
 related_facts: []
 related_arguments:
   - "[[Argument_Anderson_2016_Verso_Ch01]]"
+  - "[[Argument_Anderson_2016_Verso_Ch06]]"
+  - "[[Argument_Anderson_2016_Verso]]"
   - "[[Argument_Anderson_2016_Verso_Ch05]]"
 confidence: high
 status: active
 created: 2026-11-11
-updated: 2026-11-13
+updated: 2026-12-07
 ---
 
 ---

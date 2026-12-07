@@ -9,7 +9,7 @@ aliases:
 summary: "Dan P. McAdams 叙事心理学的核心概念，指个体在成年早期起为整合生活经验而主动建构的内部自传体生命故事，通过赋予过去、现在与未来以时间连贯性与主观目的感，支撑自我的心理统一性；在教育社会学中被引入阐明跨阶层流动者如何通过自传叙事缝合习性裂化并重构自我认同。"
 type: concept
 domain: "educational-psychology"
-related_count: 17
+related_count: 11
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -22,31 +22,25 @@ tags:
 related_concepts:
   - "[[Construct]]"
   - "[[Champ]]"
-  - "[[Cultural Disorientation]]"
-  - "[[Cultural Barrier]]"
-  - "[[Habitus]]"
   - "[[Habitus Divided Against Itself]]"
-  - "[[Alienation]]"
-  - "[[Self-Authorship]]"
-related_theories:
-  - "[[Culture as Toolkit]]"
-related_methods:
-  - "[[In-depth Interview]]"
-  - "[[Qualitative Research]]"
+  - "[[Cultural Disorientation]]"
+  - "[[Habitus]]"
+  - "[[Cultural Barrier]]"
+related_theories: []
+related_methods: []
 related_instruments: []
 related_persons:
   - "[[Dan P. McAdams]]"
   - "[[Yajun Zheng]]"
   - "[[Didier Eribon]]"
-  - "[[Pierre Bourdieu]]"
 related_facts: []
 related_arguments:
-  - "[[Argument_Zheng_2023_ShanghaiSanlian]]"
   - "[[Argument_Zheng_2023_ShanghaiSanlian_Ch06]]"
+  - "[[Argument_Zheng_2023_ShanghaiSanlian]]"
 confidence: high
 status: active
 created: 2026-11-17
-updated: 2026-11-17
+updated: 2026-12-07
 ---
 
 ---

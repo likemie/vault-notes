@@ -32,10 +32,6 @@ related_concepts:
   - "[[Higher-Order Thinking Skills]]"
   - "[[Whole Language]]"
   - "[[Code-Switching]]"
-  - "[[Rote Learning]]"
-  - "[[Reading Strategies]]"
-  - "[[Shared Book Approach]]"
-  - "[[Language Experience Approach]]"
   - "[[Champ]]"
   - "[[Policy Translation]]"
   - "[[Competitiveness]]"
@@ -67,14 +63,14 @@ sources:
 part_of:
 status: draft
 created: 2026-11-18
-updated: 2026-11-19
+updated: 2026-12-07
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Chua_2011_CILP"
 argument_key: "Argument_Chua_2011_CILP"
 argument_display_title: "Singapore’s E(Si)nglish-knowing bilingualism"
 argument_kind: "journal-article"
-argument_related_count: 38
+argument_related_count: 34
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#dbeafe"

@@ -10,7 +10,7 @@ aliases:
 summary: "约翰·哈蒂在《可见的学习》中提出的有效教师行为构念，特指主动主导教学进程、设定高挑战目标、高频提供形成性反馈并透视学生认知进程的教师行为模式；与被动退隐的促进型教师相对立，其实证干预平均效应量达 d=0.60。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 53
+related_count: 56
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -47,6 +47,8 @@ related_concepts:
   - "[[Instructional Design]]"
   - "[[Discourse]]"
   - "[[Euphemism Treadmill]]"
+  - "[[Teacher Mindframes]]"
+  - "[[Effective Factor Bundle]]"
   - "[[Progressive Education]]"
   - "[[Inductive Teaching]]"
   - "[[Heterogeneity]]"
@@ -75,13 +77,14 @@ related_arguments:
   - "[[Argument_Hattie_2005_ACER]]"
   - "[[Argument_Kremers_2014_CooperativeLearning]]"
   - "[[Argument_Beywl_Zierer_2014_TranslationAndRevision]]"
+  - "[[Argument_Zierer_2015_KAS]]"
   - "[[Argument_Pant_2014_VisibleEvidence]]"
   - "[[Argument_Terhart_2011_JCS]]"
   - "[[Argument_VonOlberg_2014_GeneralDidactics]]"
 confidence: high
 status: active
 created: 2026-11-24
-updated: 2026-12-05
+updated: 2026-12-07
 ---
 
 > [!def] Teacher as Activator

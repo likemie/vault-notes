@@ -8,10 +8,10 @@ aliases:
 summary: "教师在专业实践中所持有的关于教学、学习、学生能力与知识本质的认知结构与价值前提，在指导教学决策的同时深受外部高利害评价与制度环境的能动规锁。"
 type: concept
 domain: "teacher-education"
-related_count: 8
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 11
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - teacher-education
   - instruction
@@ -27,15 +27,18 @@ related_concepts:
 related_theories: []
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Hilbert Meyer]]"
+  - "[[John Hattie]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Bergeron_2019_JRIE]]"
   - "[[Argument_Hogan_2013_ROE]]"
+  - "[[Argument_Meyer_2014_InterpretingData]]"
 confidence: high
 status: draft
 created: 2026-08-05
-updated: 2026-12-02
+updated: 2026-12-07
 ---
 
 ---

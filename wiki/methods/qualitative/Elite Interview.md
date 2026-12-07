@@ -10,7 +10,7 @@ summary: "针对政策制定者、高级官员、学术领袖等具有高层决�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 50
+method_related_count: 51
 method_related_level: 5
 method_related_stars: "💎⭐⭐"
 method_related_color: "#dbeafe"
@@ -70,14 +70,15 @@ related_facts:
   - "[[Evidence Network]]"
   - "[[HM Treasury]]"
 related_arguments:
-  - "[[Argument_Nordtveit_2011_IJED]]"
   - "[[Argument_Helgetun_2022_JEdPolicy]]"
   - "[[Argument_Steiner-Khamsi_2024_UNESCO]]"
+  - "[[Argument_Rohde-Liebenau_Graf_2024_EERJ]]"
+  - "[[Argument_Nordtveit_2011_IJED]]"
   - "[[Argument_Grek_2024_EERJ]]"
   - "[[Argument_Alexiadou_Rambla_2023_EERJ]]"
   - "[[Argument_McDonnell_2013_AmJE]]"
   - "[[Argument_Legrand_2012_PolStud]]"
-  - "[[Argument_Rohde-Liebenau_Graf_2024_EERJ]]"
+  - "[[Argument_Cowen_2015_CHESS]]"
 confidence: high
 status: draft
 created: 2026-09-16

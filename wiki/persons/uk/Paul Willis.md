@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 0
+person_related_count: 7
 person_related_level: 0
 person_related_stars: "☆"
 person_related_color: "#e5e7eb"
@@ -25,17 +25,24 @@ tags:
   - counter-school-culture
   - resistance-theory
   - region/uk
-related_concepts: []
+related_concepts:
+  - "[[Counter-School Culture]]"
+  - "[[Hopelessness in Schooling]]"
+  - "[[Habitus]]"
 related_theories: []
-related_methods: []
+related_methods:
+  - "[[Ethnography]]"
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Pierre Bourdieu]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Zheng_2023_ShanghaiSanlian_Ch06]]"
+  - "[[Argument_Xie_2017_PKUER]]"
 confidence: high
 status: draft
 created: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---

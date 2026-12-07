@@ -45,8 +45,8 @@ related_concepts:
   - "[[Theoretical Perspective]]"
   - "[[Heterogeneity]]"
   - "[[Academic Achievement]]"
-  - "[[Document]]"
   - "[[Professional Capital]]"
+  - "[[Document]]"
 related_theories:
   - "[[Human Capital Theory]]"
 related_methods:

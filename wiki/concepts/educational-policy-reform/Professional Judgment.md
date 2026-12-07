@@ -6,7 +6,7 @@ aliases:
 summary: "教师在复杂、非线性的教学情境中整合研究证据、伦理标准、教育学原则与实践经验做出决策的核心专业能力，是 EIP 多源整合的枢纽与抵御技术官僚主义去专业化的关键防线。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 103
+related_count: 105
 related_level: 10
 related_stars: "💎💎💎⭐"
 related_color: "#ddd6fe"
@@ -59,6 +59,7 @@ related_concepts:
   - "[[Technical Rationality]]"
   - "[[School Inspection]]"
   - "[[Paradigm]]"
+  - "[[Didaktik]]"
   - "[[Evidence-Based Education]]"
   - "[[Appropriate Research]]"
   - "[[Reliability]]"
@@ -68,8 +69,8 @@ related_concepts:
   - "[[Typicality]]"
   - "[[Tacit Knowledge]]"
   - "[[Research Literacy]]"
+  - "[[Output-Oriented Governance]]"
   - "[[Clinical Trial]]"
-  - "[[Didaktik]]"
 related_theories:
   - "[[Quality Use of Research Evidence Framework]]"
   - "[[Embodied, Inscribed and Enacted Knowledge]]"
@@ -112,7 +113,9 @@ related_arguments:
   - "[[Argument_Wrigley_2018_BERJ]]"
   - "[[Argument_WorldBank_2019_Teach]]"
   - "[[Argument_Segerholm_Lindgren_Novak_2022_SJER]]"
+  - "[[Argument_Cowen_2015_CHESS]]"
   - "[[Argument_Snook_2009_NZJES]]"
+  - "[[Argument_Brugelmann_2014_LocalPractice]]"
   - "[[Argument_Biesta_2010_SPE]]"
   - "[[Argument_Burns_Schuller_2022_BrokerageAgencies]]"
   - "[[Argument_Johnson_2023_CritEduc]]"
@@ -121,7 +124,6 @@ related_arguments:
   - "[[Argument_Steiner-Khamsi_2024_UNESCO]]"
   - "[[Argument_Hagevold_Forsstrom_Keles_2026_ERR]]"
   - "[[Argument_Ertl_2006_ORE]]"
-  - "[[Argument_Brugelmann_2014_LocalPractice]]"
 related_instruments:
   - "[[Teach Classroom Observation Tool]]"
   - "[[Assessment Tools for Teaching and Learning]]"

@@ -41,7 +41,6 @@ related_theories:
   - "[[Systems of Innovation]]"
 related_methods:
   - "[[Historical-Comparative Method]]"
-  - "[[Instrumental Variables]]"
 related_instruments: []
 related_persons:
   - "[[David C. Mowery]]"
@@ -68,14 +67,14 @@ sources:
 part_of:
 status: active
 created: 2026-10-03
-updated: 2026-11-15
+updated: 2026-12-07
 subtype: report
 publication_type: report
 title: "Argument_Mowery_2011_NBER"
 argument_key: "Argument_Mowery_2011_NBER"
 argument_display_title: "Federal policy and the development of semiconductors, computer hardware, and computer software: A policy model for climate change R&D? In R"
 argument_kind: "report"
-argument_related_count: 35
+argument_related_count: 34
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#dcfce7"

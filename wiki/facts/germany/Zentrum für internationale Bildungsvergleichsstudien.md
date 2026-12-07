@@ -10,7 +10,7 @@ subtype: organization
 region: germany
 fact_region: "germany"
 fact_kind: "organization"
-fact_related_count: 34
+fact_related_count: 35
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#dcfce7"
@@ -55,6 +55,7 @@ related_persons:
   - "[[Gottfried Wilhelm Leibniz]]"
   - "[[Tina Seidel]]"
 related_facts:
+  - "[[Zentrum für internationale Bildungsvergleichsstudien]]"
   - "[[Federal Ministry of Education and Research]]"
   - "[[Standing Conference of the Ministers of Education and Cultural Affairs]]"
   - "[[OECD]]"

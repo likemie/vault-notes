@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 7
+person_related_count: 6
 person_related_level: 0
 person_related_stars: "☆"
 person_related_color: "#e5e7eb"
@@ -24,11 +24,10 @@ tags:
   - theme/nationalism
   - region/germany
 related_concepts:
-  - "[[Print-Capitalism]]"
   - "[[Print-Language]]"
+  - "[[Print-Capitalism]]"
   - "[[Truth-Language]]"
-related_theories:
-  - "[[Imagined Community]]"
+related_theories: []
 related_methods: []
 related_instruments: []
 related_persons:
@@ -40,7 +39,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-11
-updated: 2026-12-01
+updated: 2026-12-07
 ---
 
 ---

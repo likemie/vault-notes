@@ -6,7 +6,7 @@ aliases:
 summary: "以艺术和审美体验为媒介培育感性与理性和谐发展、推动人性趋向完善的教育理念，在 18 世纪德国由门德尔松率先系统衔接于心理学美学与古典主义人性论之间。"
 type: concept
 domain: "educational-philosophy"
-related_count: 24
+related_count: 26
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -17,12 +17,11 @@ related_concepts:
   - "[[Philosophical Aesthetics]]"
   - "[[Epistemology]]"
   - "[[Aesthetic Genius]]"
-  - "[[Perfectionism]]"
   - "[[Aesthetic Truth]]"
   - "[[Judgment of Taste]]"
-  - "[[Aesthetic Semblance]]"
   - "[[Aesthetic State]]"
   - "[[Play Drive]]"
+  - "[[Aesthetic Semblance]]"
   - "[[Aesthetic Autonomy]]"
   - "[[Sensual Cognition]]"
 related_theories:
@@ -37,17 +36,20 @@ related_persons:
   - "[[Alexander Gottlieb Baumgarten]]"
   - "[[Friedrich Hölderlin]]"
   - "[[Georg Wilhelm Friedrich Hegel]]"
+  - "[[Georg Lukács]]"
+  - "[[Herbert Marcuse]]"
   - "[[Johann Gottlieb Fichte]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch01]]"
-  - "[[Argument_Hammermeister_2002_Cambridge_Ch02]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch03]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch02]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch04]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch08]]"
 confidence: high
 status: draft
 created: "2026-11-15"
-updated: 2026-11-22
+updated: 2026-12-07
 ---
 
 ---

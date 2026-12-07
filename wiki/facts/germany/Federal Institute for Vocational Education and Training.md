@@ -27,7 +27,6 @@ related_concepts:
   - "[[Triangular Cooperation]]"
 related_theories:
   - "[[Educational Governance Framework]]"
-  - "[[Varieties of Capitalism]]"
 related_methods: []
 related_instruments: []
 related_persons: []
@@ -37,6 +36,7 @@ related_facts:
   - "[[German Dual Education System]]"
 related_arguments:
   - "[[Argument_Hippach-Schneider_Rieder_2022_RCIE]]"
+  - "[[Argument_Thelen_2007_RegGov]]"
 confidence: high
 status: active
 created: 2026-11-20

@@ -17,21 +17,21 @@ tags:
   - instruction-pedagogy
   - quantitative-research
 related_concepts:
-  - "[[Effective Teaching]]"
-  - "[[Learning Gain]]"
-  - "[[Teacher Subject Matter Knowledge]]"
-  - "[[Visible Learning]]"
-  - "[[Didaktik]]"
   - "[[School Effectiveness]]"
   - "[[Teacher Personality]]"
+  - "[[Unit of Analysis]]"
+  - "[[Teacher Subject Matter Knowledge]]"
+  - "[[Effective Teaching]]"
+  - "[[Learning Gain]]"
+  - "[[Visible Learning]]"
+  - "[[Didaktik]]"
   - "[[Academic Achievement]]"
 related_theories: []
 related_methods:
-  - "[[Analysis of Variance]]"
+  - "[[Quantitative Research]]"
   - "[[Hierarchical Linear Model]]"
+  - "[[Analysis of Variance]]"
   - "[[Value-Added Model]]"
-  - "[[Meta-analysis]]"
-  - "[[Meta-meta-analysis]]"
 related_instruments: []
 related_persons:
   - "[[John Hattie]]"

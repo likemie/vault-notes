@@ -6,7 +6,7 @@ aliases:
 summary: "质疑主流现代化与人力资本发展范式的跨学科批判理论视角，致力于揭露国际发展援助背后的新殖民权力结构、话语排斥与全球不平等"
 type: theory
 theory_field: "comparative-education"
-theory_related_count: 0
+theory_related_count: 7
 theory_related_level: 0
 theory_related_stars: "☆"
 theory_related_color: "#e5e7eb"
@@ -15,10 +15,23 @@ tags:
   - field/comparative-education
   - paradigm/critical
   - theme/development-cooperation
+related_concepts:
+  - "[[Neoliberalism]]"
+related_theories:
+  - "[[Dependency Theory]]"
+related_methods:
+  - "[[Critical Discourse Analysis]]"
+related_persons:
+  - "[[Paulo Freire]]"
+related_facts:
+  - "[[Education for All]]"
+  - "[[OECD]]"
+related_arguments:
+  - "[[Argument_McCormick_2012_CER]]"
 confidence: high
 status: active
 created: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---

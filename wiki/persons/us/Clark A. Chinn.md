@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: "us"
 person_region: "us"
-person_related_count: 40
+person_related_count: 41
 person_related_level: 4
 person_related_stars: "💎⭐"
 person_related_color: "#fce7f3"
@@ -32,13 +32,13 @@ related_concepts:
   - "[[Epistemic Agency]]"
   - "[[Direct Instruction]]"
   - "[[Reflexivity]]"
+  - "[[Authentic Science Practices]]"
   - "[[Practical Epistemology]]"
   - "[[Epistemic Ideals]]"
   - "[[Scaffolding]]"
   - "[[Theory of Knowledge]]"
   - "[[Metacognition]]"
   - "[[Epistemological Beliefs]]"
-  - "[[Authentic Science Practices]]"
   - "[[Co-Teaching]]"
   - "[[Epistemic Aims]]"
   - "[[Reliability]]"
@@ -56,6 +56,7 @@ related_arguments:
   - "[[Argument_Duncan_2025_CI]]"
   - "[[Argument_DeJong_2023_ERR]]"
   - "[[Argument_Chinn_2011_EducPsychol]]"
+  - "[[Argument_Lazonder_2016_RER]]"
 related_facts:
   - "[[PRACCIS]]"
   - "[[National Science Foundation]]"
@@ -72,7 +73,7 @@ related_persons:
 confidence: high
 status: active
 created: 2026-09-10
-updated: 2026-11-28
+updated: 2026-12-07
 ---
 
 ---

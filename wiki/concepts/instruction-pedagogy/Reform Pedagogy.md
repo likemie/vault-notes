@@ -7,7 +7,7 @@ aliases:
 summary: "20世纪初发端于德语区及北欧、并在1960–1970年代被批判教育学者重新激活的教育革新思潮，主张打破传统自上而下的漏斗注入式教学与国家官僚规训，立足儿童内在生命经验倡导问题导向、跨学科小组合作与民主自决。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 32
+related_count: 34
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -40,8 +40,8 @@ related_concepts:
   - "[[Reflexivity]]"
   - "[[Competitiveness]]"
   - "[[Lifelong Learning]]"
-  - "[[Visible Learning]]"
   - "[[Didaktik]]"
+  - "[[Visible Learning]]"
 related_theories:
   - "[[Critical Theory]]"
   - "[[Cognitive Capitalism]]"
@@ -51,15 +51,17 @@ related_persons:
   - "[[John Dewey]]"
   - "[[Wolfgang Klafki]]"
   - "[[Ewald Terhart]]"
+  - "[[Hilbert Meyer]]"
 related_facts:
   - "[[Grammar School]]"
 related_arguments:
   - "[[Argument_Larsen_2019_EducSci]]"
   - "[[Argument_Terhart_2014_HolyGrail]]"
+  - "[[Argument_Meyer_2014_InterpretingData]]"
 confidence: high
 status: completed
 created: 2026-10-18
-updated: 2026-12-02
+updated: 2026-12-07
 ---
 
 ---

@@ -6,23 +6,29 @@ aliases:
 summary: "将游戏机制、规则挑战或数字游戏环境融入学科教学与训练活动的教学取向；在《可见的学习》中呈现中等至显著加速效应（德语版附录 d = 0.50，MetaX 六组子因素汇总 d = 0.28–1.04），尤其在语言、科学与数学领域表现突出。"
 type: concept
 domain: "educational-technology"
-related_count: 0
+related_count: 6
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
 tags:
   - metax
-related_concepts: []
+related_concepts:
+  - "[[Visible Learning]]"
+  - "[[Academic Achievement]]"
+  - "[[Student Motivation]]"
 related_theories: []
-related_methods: []
+related_methods:
+  - "[[Meta-analysis]]"
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[John Hattie]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Zierer_2015_KAS]]"
 confidence: medium
 status: active
 created: 2026-10-22
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 ---

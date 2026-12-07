@@ -12,10 +12,10 @@ cssclasses:
   - person-page
 nationality: greece
 person_region: "greece"
-person_related_count: 10
-person_related_level: 1
-person_related_stars: "⭐"
-person_related_color: "#dbeafe"
+person_related_count: 9
+person_related_level: 0
+person_related_stars: "☆"
+person_related_color: "#e5e7eb"
 born: 1748
 died: 1833
 lifespan: "1748–1833"
@@ -29,22 +29,21 @@ related_concepts:
   - "[[Print-Language]]"
   - "[[Nationalism]]"
   - "[[National Biography]]"
-related_theories:
-  - "[[Imagined Community]]"
-related_methods:
-  - "[[Historical-Comparative Method]]"
+related_theories: []
+related_methods: []
 related_instruments: []
 related_persons:
-  - "[[Benedict Anderson]]"
   - "[[Socrates]]"
+  - "[[Benedict Anderson]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Anderson_2016_Verso_Ch05]]"
   - "[[Argument_Anderson_2016_Verso_Ch11]]"
+  - "[[Argument_Anderson_2016_Verso]]"
 confidence: high
 status: active
 created: 2026-11-13
-updated: 2026-11-14
+updated: 2026-12-07
 ---
 
 ---

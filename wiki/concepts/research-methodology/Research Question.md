@@ -6,10 +6,10 @@ aliases:
 summary: "研究设计中将研究目的收窄为可回答的具体问题或预测的核心工具，涵盖量化、质性与混合方法三种路径及问题类型谱系。"
 type: concept
 domain: "research-methodology"
-related_count: 30
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 27
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - subject/research-methodology
   - source/textbook
@@ -28,7 +28,6 @@ related_concepts:
   - "[[Operationalization]]"
   - "[[Independent Variable]]"
   - "[[Dependent Variable]]"
-  - "[[Alienation]]"
   - "[[Directional and Non-directional Hypotheses]]"
   - "[[Integration in Mixed Methods]]"
   - "[[Literature Review]]"
@@ -40,17 +39,15 @@ related_methods:
   - "[[Statistical Significance]]"
   - "[[Quantitative Research]]"
   - "[[Progressive Focussing]]"
-related_facts:
-  - "[[SPECTRUM]]"
+related_facts: []
 related_arguments:
   - "[[Argument_Creswell_2022_SAGE]]"
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch06]]"
   - "[[Argument_QiMei_2015_EducationalResearchMethods]]"
-  - "[[Argument_Cohen_Manion_Morrison_2011_Routledge]]"
 confidence: medium
 status: active
 created: 2026-05-31
-updated: 2026-11-28
+updated: 2026-12-07
 ---
 
 ---

@@ -7,7 +7,7 @@ aliases:
 summary: "研究社会现实的客观主义取向，持实在论本体论和实证主义认识论，将社会世界视为外在于个体的客观实在，以发现普遍法则为研究目标；在现代教育治理中，其科学决策修辞被超国家机构塑造成客观主义品牌以推进去政治化协调，并在国际统计界形成推崇还原主义而排斥复杂情境的机构文化。"
 type: concept
 domain: "educational-philosophy"
-related_count: 44
+related_count: 45
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -68,10 +68,11 @@ related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge]]"
   - "[[Argument_Grek_2009_JEdPolicy]]"
   - "[[Argument_Vavrus_2006_CICE]]"
+  - "[[Argument_Demantowsky_Waldis_2014_HistoryEducation]]"
 confidence: high
 status: draft
 created: 2026-06-14
-updated: 2026-12-01
+updated: 2026-12-07
 ---
 
 ---

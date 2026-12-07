@@ -9,7 +9,7 @@ aliases:
 summary: "泰国史学家通猜·威尼差恭提出、本尼迪克特·安德森引申发展的政治地理学与民族主义核心概念，指现代民族国家通过近代制图术、边界勘界与领土主权建构出的空间领土有机体。地图先于并塑造空间现实，充当界定国土范围的行动模型，取代前现代曼陀罗朝贡网络与神圣宇宙图景，将国家想象具象化为离散排他的领土身体。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 0
+related_count: 7
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -19,17 +19,24 @@ tags:
   - theme/nationalism
   - theme/geopolitics
   - theme/southeast-asia
-related_concepts: []
-related_theories: []
+related_concepts:
+  - "[[Map-as-Logo]]"
+  - "[[Official Nationalism]]"
+related_theories:
+  - "[[Imagined Community]]"
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Thongchai Winichakul]]"
+  - "[[Benedict Anderson]]"
+  - "[[Chulalongkorn]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Anderson_2016_Verso_Ch10]]"
 confidence: high
 status: active
 created: 2026-11-13
-updated: 2026-11-13
+updated: 2026-12-07
 ---
 
 ---

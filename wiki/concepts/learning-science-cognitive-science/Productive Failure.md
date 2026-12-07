@@ -7,7 +7,7 @@ aliases:
 summary: "学习科学与教学设计中的前置探究时序模型，指在正式直接讲授前让学生先行尝试解决复杂的劣构问题，通过挫折激活先验图式并暴露认知盲区，为后续显性讲授创设最佳认知准备状态，进而促进深层概念理解与长效远迁移"
 type: concept
 domain: "learning-science-cognitive-science"
-related_count: 40
+related_count: 41
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -66,10 +66,11 @@ related_facts: []
 related_arguments:
   - "[[Argument_DeJong_2023_ERR]]"
   - "[[Argument_Lazonder_2016_RER]]"
+  - "[[Argument_Zhang_2022_EPR]]"
 confidence: high
 status: active
 created: 2026-09-21
-updated: 2026-12-05
+updated: 2026-12-07
 ---
 
 ## 定义

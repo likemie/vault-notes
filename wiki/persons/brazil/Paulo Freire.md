@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: brazil
 person_region: "brazil"
-person_related_count: 54
+person_related_count: 52
 person_related_level: 5
 person_related_stars: "💎⭐⭐"
 person_related_color: "#ffedd5"
@@ -42,18 +42,16 @@ related_concepts:
   - "[[Neoliberalism]]"
   - "[[Culture of Silence]]"
   - "[[Problematisation]]"
-  - "[[Politicity of Education]]"
   - "[[Received Knowledge]]"
+  - "[[Politicity of Education]]"
   - "[[Alien Intelligence]]"
   - "[[Epistemic Agency]]"
-  - "[[Ontology]]"
   - "[[Compensatory Legitimation]]"
-  - "[[Technical Rationality]]"
-  - "[[Geopolitics]]"
+  - "[[Ontology]]"
   - "[[Forced Knowledge Transfer]]"
   - "[[Generative Artificial Intelligence]]"
-  - "[[Alienation]]"
   - "[[Cognitive Deskilling]]"
+  - "[[Technical Rationality]]"
   - "[[Knowledge Transfer]]"
   - "[[Central Phenomenon]]"
   - "[[Learned Helplessness]]"
@@ -62,18 +60,18 @@ related_theories:
   - "[[Dependency Theory]]"
   - "[[State Corporatism]]"
   - "[[Formative Epistemic Injustice]]"
-  - "[[Epistemic Injustice]]"
   - "[[Conditioned State Theory]]"
+  - "[[Epistemic Injustice]]"
 related_methods:
   - "[[Participatory Action Research]]"
 related_instruments: []
 related_persons:
   - "[[Henry Giroux]]"
   - "[[Michael W. Apple]]"
+  - "[[Carlos Alberto Torres]]"
   - "[[Liliana Esther Olmos]]"
   - "[[Val D. Rust]]"
   - "[[Remi Adekoya]]"
-  - "[[Carlos Alberto Torres]]"
 related_facts:
   - "[[UNESCO]]"
 related_arguments:
@@ -88,7 +86,7 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-05-10'
-updated: 2026-12-02
+updated: 2026-12-07
 ---
 
 ---

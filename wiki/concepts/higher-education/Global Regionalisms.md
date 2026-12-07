@@ -9,10 +9,10 @@ aliases:
 summary: "指高等教育被整合进跨国区域政治经济项目并成为划定地理合作边界、塑造地缘竞争优势与建构区域身份核心支柱的政治建构现象；在分析视阈上经历了从单纯考察超国家组织对教育的单向影响，向审视教育在想象与建构世界区域本身中的主动性转向，并分化出欧洲全域趋同的旗舰模式与东南亚主权防卫的多轨竞逐模式。"
 type: concept
 domain: "higher-education"
-related_count: 48
-related_level: 4
-related_stars: "💎⭐"
-related_color: "#fdba74"
+related_count: 52
+related_level: 5
+related_stars: "💎⭐⭐"
+related_color: "#fecdd3"
 tags:
   - theme/global-regionalisms
   - level/higher-education
@@ -32,7 +32,6 @@ related_concepts:
   - "[[Geopolitics]]"
   - "[[ASEAN Way]]"
   - "[[Epistemology]]"
-  - "[[Avatar]]"
   - "[[Discourse]]"
   - "[[Interaction Effect]]"
   - "[[Variable]]"
@@ -47,6 +46,9 @@ related_concepts:
   - "[[Geopolitics of Knowledge]]"
   - "[[Europe of Knowledge]]"
   - "[[Public Value]]"
+  - "[[Networked Regionalism]]"
+  - "[[Mutual Learning]]"
+  - "[[Constructivist Paradigm]]"
 related_theories:
   - "[[Pluri-Scalar Governance]]"
   - "[[Discursive Institutionalism]]"
@@ -74,10 +76,12 @@ related_facts:
 related_arguments:
   - "[[Argument_Chou_2017_PolSoc]]"
   - "[[Argument_Parreira do Amaral_2022_geopolitics-knowledge]]"
+  - "[[Argument_Dang_2017_ORE]]"
+  - "[[Argument_Indrarajah_2026_NJCIE]]"
 confidence: high
 status: completed
 created: 2026-05-07
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---

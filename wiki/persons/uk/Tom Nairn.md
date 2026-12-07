@@ -32,12 +32,13 @@ related_concepts:
   - "[[Post-Nationalism]]"
   - "[[Dynastic Realm]]"
   - "[[Horizontal Comradeship]]"
-  - "[[Modular Nationalism]]"
-  - "[[Creole Nationalism]]"
   - "[[Political Baptism of the Lower Classes]]"
   - "[[Colonial Racism]]"
+  - "[[Creole Nationalism]]"
+  - "[[Modular Nationalism]]"
 related_theories:
   - "[[Imagined Community]]"
+  - "[[Law of Uneven and Combined Development]]"
 related_methods: []
 related_instruments: []
 related_persons:
@@ -47,10 +48,9 @@ related_facts:
 related_arguments:
   - "[[Argument_Anderson_2016_Verso_Ch01]]"
   - "[[Argument_Anderson_2016_Verso_Ch02]]"
-  - "[[Argument_Anderson_2016_Verso]]"
-  - "[[Argument_Anderson_2016_Verso_Ch04]]"
   - "[[Argument_Anderson_2016_Verso_Ch08]]"
   - "[[Argument_Anderson_2016_Verso_Ch11]]"
+  - "[[Argument_Anderson_2016_Verso]]"
 confidence: high
 status: active
 created: 2026-11-11

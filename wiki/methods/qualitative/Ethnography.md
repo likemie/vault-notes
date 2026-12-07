@@ -10,9 +10,9 @@ summary: "源自人类学与社会学的质性研究设计，要求研究者在�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 67
-method_related_level: 6
-method_related_stars: "💎💎"
+method_related_count: 71
+method_related_level: 7
+method_related_stars: "💎💎⭐"
 method_related_color: "#dbeafe"
 cssclasses:
   - method-manual
@@ -41,6 +41,7 @@ related_concepts:
   - "[[Informed Consent]]"
   - "[[Dialogue in Education]]"
   - "[[Transnational Education]]"
+  - "[[Professional Support Staff]]"
   - "[[Hawthorne Effect]]"
   - "[[Halo Effect]]"
   - "[[Analytic Generalization]]"
@@ -53,6 +54,8 @@ related_concepts:
 related_theories:
   - "[[Phenomenology]]"
   - "[[Organizational Culture]]"
+  - "[[Actor-Network Theory]]"
+  - "[[Cycle of Credit]]"
   - "[[World-Systems Theory]]"
 related_methods:
   - "[[Qualitative Research]]"
@@ -82,21 +85,22 @@ related_methods:
   - "[[Case Study]]"
   - "[[Fieldwork]]"
 related_persons:
-  - "[[Derek de Solla Price]]"
   - "[[Robin Alexander]]"
 related_facts:
   - "[[Conectar Igualdad]]"
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch11]]"
   - "[[Argument_Arnove_2009_WorldSystems]]"
+  - "[[Argument_DeJong_2024_SHE]]"
   - "[[Argument_Kazamias_2009_HistoricalReflections]]"
   - "[[Argument_Xie_2017_PKUER]]"
   - "[[Argument_Creswell_2022_SAGE]]"
   - "[[Argument_Rust_2009_Reflections]]"
+  - "[[Argument_DeJong_2026_SHE]]"
 confidence: high
 status: completed
 created: 2026-05-30
-updated: 2026-11-26
+updated: 2026-12-07
 ---
 
 > [!def] Ethnography

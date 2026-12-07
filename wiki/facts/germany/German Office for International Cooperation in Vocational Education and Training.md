@@ -10,7 +10,7 @@ subtype: organization
 region: germany
 fact_region: "germany"
 fact_kind: "organization"
-fact_related_count: 13
+fact_related_count: 12
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
@@ -24,29 +24,28 @@ tags:
   - theme/international-cooperation
   - theme/educational-governance
 related_concepts:
+  - "[[Decentralised Cooperation]]"
   - "[[Policy Borrowing]]"
   - "[[Policy Learning]]"
-  - "[[Decentralised Cooperation]]"
   - "[[Work-Based Learning]]"
 related_theories:
   - "[[Collective Skill Formation]]"
   - "[[Multi-Level Governance]]"
   - "[[Policy Transfer Framework]]"
-related_methods:
-  - "[[Process Tracing]]"
+related_methods: []
 related_instruments: []
 related_persons: []
 related_facts:
   - "[[Federal Institute for Vocational Education and Training]]"
-  - "[[German Dual Education System]]"
   - "[[Alliance for Initial and Further Training]]"
   - "[[European Alliance for Apprenticeships]]"
+  - "[[German Dual Education System]]"
 related_arguments:
   - "[[Argument_Rohde-Liebenau_Graf_2024_EERJ]]"
 confidence: high
 status: active
 created: 2026-11-21
-updated: 2026-11-21
+updated: 2026-12-07
 ---
 
 ---

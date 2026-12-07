@@ -10,7 +10,7 @@ subtype: organization
 region: global
 fact_region: "global"
 fact_kind: "organization"
-fact_related_count: 50
+fact_related_count: 51
 fact_related_level: 5
 fact_related_stars: "💎⭐⭐"
 fact_related_color: "#fecdd3"
@@ -80,10 +80,11 @@ related_arguments:
   - "[[Argument_Murray_Moxon-Browne_2013_JCMS]]"
   - "[[Argument_Wang_Liang_Chen_2025_CES]]"
   - "[[Argument_Dang_2017_ORE]]"
+  - "[[Argument_Indrarajah_2026_NJCIE]]"
 confidence: high
 status: active
 created: 2026-10-20
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---

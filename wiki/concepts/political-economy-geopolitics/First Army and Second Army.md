@@ -10,7 +10,7 @@ aliases:
 summary: "本尼迪克特·安德森提出的帝国军事社会学构念，指19世纪下半叶欧洲帝国武装力量在本土与殖民地之间的制度二元分化。第一军队基于全民公民征兵制以保卫祖国主权，使用实用主义军服与工业化火炮战略；第二军队主要招募少数族裔与边陲雇佣兵以维持殖民地内部治安与镇压暴动，保留贵族式华丽军服、骑兵编制与骑士风尚。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 0
+related_count: 7
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -18,10 +18,20 @@ tags:
   - concept/military-sociology
   - theme/colonialism
   - political-philosophy
+related_concepts:
+  - "[[Pragmatic Paradigm]]"
+  - "[[Colonial Racism]]"
+  - "[[Tropical Gothic]]"
+  - "[[Official Nationalism]]"
+related_persons:
+  - "[[Benedict Anderson]]"
+related_arguments:
+  - "[[Argument_Anderson_2016_Verso_Ch08]]"
+  - "[[Argument_Anderson_2016_Verso]]"
 confidence: high
 status: draft
 created: 2026-11-13
-updated: 2026-11-13
+updated: 2026-12-07
 ---
 
 ---

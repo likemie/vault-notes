@@ -41,8 +41,8 @@ related_persons:
 related_facts: []
 related_arguments:
   - "[[Argument_Zheng_2023_ShanghaiSanlian]]"
-  - "[[Argument_Zheng_2023_ShanghaiSanlian_Ch06]]"
   - "[[Argument_Yu_2024_CE]]"
+  - "[[Argument_Zheng_2023_ShanghaiSanlian_Ch06]]"
 ---
 
 ---

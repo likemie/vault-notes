@@ -8,9 +8,9 @@ summary: "质性研究与内容分析中系统记录编码标签、操作化定�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 33
-method_related_level: 3
-method_related_stars: "💎"
+method_related_count: 26
+method_related_level: 2
+method_related_stars: "⭐⭐"
 method_related_color: "#dbeafe"
 cssclasses:
   - method-manual
@@ -19,48 +19,41 @@ tags:
   - qualitative-research
   - coding
 related_concepts:
-  - "[[Emergence]]"
   - "[[Operationalization]]"
   - "[[Construct]]"
   - "[[Qualitative Reliability]]"
   - "[[Rich and Thick Description]]"
-  - "[[Open-Mindedness]]"
   - "[[Reliability]]"
   - "[[Reflexivity]]"
-  - "[[Paradigm]]"
   - "[[Working Memory]]"
   - "[[Generative Artificial Intelligence]]"
-  - "[[Man-Computer Symbiosis]]"
-  - "[[Research Question]]"
 related_theories:
   - "[[Situative Perspective]]"
+  - "[[Cycle of Credit]]"
 related_methods:
   - "[[Coding in Qualitative Research]]"
   - "[[Qualitative Research]]"
   - "[[Content Analysis]]"
   - "[[Data Reduction]]"
-  - "[[External Auditor]]"
   - "[[Intercoder Agreement]]"
-  - "[[Grounded Theory]]"
-  - "[[Memos]]"
-  - "[[Conversation Analysis]]"
-  - "[[Transcription in Qualitative Research]]"
+  - "[[External Auditor]]"
   - "[[Qualitative Content Analysis]]"
+  - "[[Grounded Theory]]"
   - "[[Qualitative Computer Software]]"
+  - "[[Memos]]"
+  - "[[Transcription in Qualitative Research]]"
+  - "[[Conversation Analysis]]"
   - "[[Accounts]]"
-related_persons:
-  - "[[John W. Creswell]]"
-  - "[[Louis Cohen]]"
-  - "[[Miranda Fricker]]"
+related_persons: []
 related_facts: []
 related_arguments:
   - "[[Argument_Creswell_2022_SAGE]]"
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch30]]"
-  - "[[Argument_Cohen_Manion_Morrison_2011_Routledge]]"
+  - "[[Argument_DeJong_2026_SHE]]"
 confidence: high
 status: active
 created: 2026-06-01
-updated: 2026-11-26
+updated: 2026-12-07
 ---
 
 ---

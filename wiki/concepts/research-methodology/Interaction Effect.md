@@ -9,7 +9,7 @@ aliases:
 summary: "指多因子实验或观测研究中一个自变量对因变量的效应依赖于另一个变量或调节变量水平的非可加性现象。作为因果推断与条件异质性分析的核心，它揭示了教学干预在不同学习者认知特征与教学时序中的情境边界。"
 type: concept
 domain: "research-methodology"
-related_count: 46
+related_count: 48
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -44,6 +44,7 @@ related_concepts:
   - "[[Working Memory]]"
   - "[[Paradigm]]"
   - "[[Visible Learning]]"
+  - "[[Expertise Reversal Effect]]"
 related_methods:
   - "[[Randomised Controlled Trials]]"
   - "[[Meta-analysis]]"
@@ -69,6 +70,7 @@ related_arguments:
   - "[[Argument_Nielsen_2021_IRTP]]"
   - "[[Argument_Berliner_2002_ER]]"
   - "[[Argument_Pant_2014_VisibleEvidence]]"
+  - "[[Argument_Zhang_2022_EPR]]"
 confidence: high
 status: active
 created: 2026-07-12

@@ -122,6 +122,7 @@ related_arguments:
   - "[[Argument_Campbell_2026_JPCC]]"
   - "[[Argument_Stone_2020_PolSoc]]"
   - "[[Argument_Xie_Li_Huang_2021_GEO]]"
+  - "[[Argument_Munch_2014_TCR]]"
   - "[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon]]"
   - "[[Argument_Haubrock_2026_NHB]]"
   - "[[Argument_Steiner-Khamsi_2024_UNESCO]]"
@@ -133,7 +134,6 @@ related_arguments:
   - "[[Argument_Deng_2016_CE]]"
   - "[[Argument_Chua_2011_CILP]]"
   - "[[Argument_Vavrus_2006_CICE]]"
-  - "[[Argument_Munch_2014_TCR]]"
 confidence: high
 status: active
 created: 2026-06-01

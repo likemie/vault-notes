@@ -9,10 +9,10 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 12
-person_related_level: 1
-person_related_stars: "⭐"
-person_related_color: "#dbeafe"
+person_related_count: 8
+person_related_level: 0
+person_related_stars: "☆"
+person_related_color: "#e5e7eb"
 born: "1933"
 died: "2018"
 lifespan: "1933–2018"
@@ -23,13 +23,9 @@ tags:
   - school/frankfurt-school
   - region/germany
 related_concepts:
-  - "[[Aesthetic Intuition]]"
   - "[[Aesthetic Idea]]"
-  - "[[Philosophical Aesthetics]]"
-  - "[[The Nonidentical]]"
-  - "[[Aesthetic Negativity]]"
+  - "[[Aesthetic Intuition]]"
 related_theories:
-  - "[[Critical Theory]]"
   - "[[Adorno's Aesthetics]]"
 related_methods: []
 related_instruments: []
@@ -44,7 +40,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-17
-updated: 2026-11-17
+updated: 2026-12-07
 ---
 
 ---

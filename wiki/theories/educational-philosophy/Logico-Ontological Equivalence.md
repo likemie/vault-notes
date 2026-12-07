@@ -6,7 +6,7 @@ aliases:
 summary: "莱布尼茨理性主义形而上学的核心预设，基于上帝创世前提假定现实世界的客观结构与逻辑、物理、数学表达的理性法则完全一致，构成 18 世纪德国早期美学试图补全并最终突破的理论母体。"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 9
+theory_related_count: 6
 theory_related_level: 0
 theory_related_stars: "☆"
 theory_related_color: "#e5e7eb"
@@ -16,17 +16,14 @@ tags:
   - theme/epistemology
   - theme/enlightenment
 related_concepts:
-  - "[[Aesthetic Truth]]"
   - "[[Sensual Cognition]]"
-  - "[[Aesthetic Autonomy]]"
-  - "[[Ontology]]"
-  - "[[Epistemology]]"
+  - "[[Aesthetic Truth]]"
 related_theories: []
 related_methods: []
 related_instruments: []
 related_persons:
-  - "[[Gottfried Wilhelm Leibniz]]"
   - "[[Alexander Gottlieb Baumgarten]]"
+  - "[[Gottfried Wilhelm Leibniz]]"
   - "[[Moses Mendelssohn]]"
 related_facts: []
 related_arguments:
@@ -34,7 +31,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-11-15"
-updated: 2026-11-21
+updated: 2026-12-07
 ---
 
 ---

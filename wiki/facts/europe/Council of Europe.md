@@ -9,7 +9,7 @@ subtype: organization
 region: europe
 fact_region: "europe"
 fact_kind: "organization"
-fact_related_count: 0
+fact_related_count: 5
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#dcfce7"
@@ -24,12 +24,17 @@ related_theories: []
 related_methods: []
 related_instruments: []
 related_persons: []
-related_facts: []
-related_arguments: []
+related_facts:
+  - "[[EU]]"
+  - "[[European Convention on the Equivalence of Diplomas Leading to Admission to Universities 1953]]"
+  - "[[Oxford Council of Europe Studies in Curriculum and Examinations]]"
+  - "[[Bologna Process]]"
+related_arguments:
+  - "[[Argument_Silova_2009_EE]]"
 confidence: high
 status: draft
 created: 2026-11-20
-updated: 2026-11-20
+updated: 2026-12-07
 ---
 
 ---

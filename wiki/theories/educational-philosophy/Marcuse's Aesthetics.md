@@ -7,7 +7,7 @@ aliases:
 summary: "赫伯特·马尔库塞的批判理论美学，以随笔形式融合弗洛伊德冲动学说与古典艺术作品观，经历从反艺术去升华到捍卫自律伟大艺术否定性的转向，并论证艺术在乌托邦中的永存性。"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 0
+theory_related_count: 9
 theory_related_level: 0
 theory_related_stars: "☆"
 theory_related_color: "#e5e7eb"
@@ -16,17 +16,26 @@ tags:
   - field/educational-philosophy
   - theme/aesthetics
   - theme/critical-theory
-related_concepts: []
-related_theories: []
+related_concepts:
+  - "[[Repressive Tolerance]]"
+related_theories:
+  - "[[Lukács's Aesthetics]]"
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Sigmund Freud]]"
+  - "[[Friedrich Schiller]]"
+  - "[[Theodor Adorno]]"
+  - "[[Georg Lukács]]"
+  - "[[Herbert Marcuse]]"
+  - "[[Alexander Gottlieb Baumgarten]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch08]]"
 confidence: high
 status: draft
 created: "2026-11-15"
-updated: 2026-11-16
+updated: 2026-12-07
 ---
 
 ---

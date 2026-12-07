@@ -5,23 +5,29 @@ aliases:
 summary: "面向入小学前儿童开展的制度化早期保教、课程强化与补偿性干预项目的统称，涵盖普通学前班、全日制幼儿园、开端计划及面向高风险儿童的早期干预；在《可见的学习》学习者与学校领域归属学前干预因素（德语版附录 d = 0.45，MetaX 各类学前项目汇总 d = 0.27–0.51）。"
 type: concept
 domain: "educational-leadership-administration"
-related_count: 0
+related_count: 6
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
 tags:
   - metax
-related_concepts: []
+related_concepts:
+  - "[[Visible Learning]]"
+  - "[[Academic Achievement]]"
+  - "[[Prior Achievement]]"
 related_theories: []
-related_methods: []
+related_methods:
+  - "[[Meta-analysis]]"
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[John Hattie]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Zierer_2015_KAS]]"
 confidence: medium
 status: active
 created: 2026-10-22
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 ---

@@ -12,7 +12,7 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 0
+fact_related_count: 8
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#dcfce7"
@@ -22,17 +22,25 @@ tags:
   - area-studies
   - comparative-education
   - region/us
-related_concepts: []
+related_concepts:
+  - "[[Primary and Secondary Documents]]"
+  - "[[Disciplinary Institutionalization]]"
 related_theories: []
 related_methods: []
 related_instruments: []
-related_persons: []
-related_facts: []
-related_arguments: []
+related_persons:
+  - "[[Ursula Springer]]"
+  - "[[William W. Brickman]]"
+  - "[[Iveta Silova]]"
+related_facts:
+  - "[[Sputnik Shock 1957]]"
+  - "[[National Defense Education Act of 1958]]"
+related_arguments:
+  - "[[Argument_Silova_2009_EE]]"
 confidence: high
 status: draft
 created: 2026-11-20
-updated: 2026-11-20
+updated: 2026-12-07
 ---
 
 ---

@@ -9,14 +9,14 @@ aliases:
 summary: "少数族裔或底层弱势学生追求学业优异与采纳主流规范时，遭受原生同辈指责其背叛族群认同的社会心理压力与社群惩戒"
 type: concept
 domain: "sociology-of-education"
-related_count: 12
+related_count: 10
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
 confidence: high
 status: active
 created: 2026-11-18
-updated: 2026-11-18
+updated: 2026-12-07
 tags:
   - acting-white
   - peer-pressure
@@ -27,23 +27,21 @@ tags:
   - race-ethnicity
 related_concepts:
   - "[[Counter-School Culture]]"
-  - "[[Cultural Mismatch]]"
-  - "[[Cultural Barrier]]"
   - "[[Cultural Disembedding]]"
-  - "[[Cultural Disorientation]]"
+  - "[[Hopelessness in Schooling]]"
+  - "[[Cultural Barrier]]"
+  - "[[Cultural Mismatch]]"
   - "[[Habitus Divided Against Itself]]"
-  - "[[Subaltern Cultural Capital]]"
   - "[[Conspiracy of Reflexivity]]"
+  - "[[Subaltern Cultural Capital]]"
 related_theories: []
 related_methods: []
 related_instruments: []
-related_persons:
-  - "[[Pierre Bourdieu]]"
-  - "[[Yajun Zheng]]"
+related_persons: []
 related_facts: []
 related_arguments:
   - "[[Argument_Zheng_2023_ShanghaiSanlian_Ch06]]"
-  - "[[Argument_Zheng_2023_ShanghaiSanlian]]"
+  - "[[Argument_Xie_2017_PKUER]]"
 ---
 
 ---

@@ -8,7 +8,7 @@ aliases:
 summary: "科学探究与实验设计中的核心过程技能，指在检验因果假设时仅系统改变一个焦点自变量并保持其他所有潜在混杂变量恒定，以确立无混淆因果推论。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 25
+related_count: 27
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -48,6 +48,8 @@ related_persons: []
 related_facts: []
 related_arguments:
   - "[[Argument_DeJong_2023_ERR]]"
+  - "[[Argument_Lazonder_2016_RER]]"
+  - "[[Argument_Zhang_2022_EPR]]"
   - "[[Argument_Zhang_2022_SE]]"
 confidence: high
 status: active

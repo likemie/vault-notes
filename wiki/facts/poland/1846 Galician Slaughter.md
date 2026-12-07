@@ -12,7 +12,7 @@ subtype: event
 region: poland
 fact_region: "poland"
 fact_kind: "event"
-fact_related_count: 7
+fact_related_count: 5
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#fef3c7"
@@ -24,10 +24,8 @@ tags:
 related_concepts:
   - "[[Reading Coalition]]"
   - "[[Polyvernacular Empire]]"
-  - "[[Nationalism]]"
 related_theories: []
-related_methods:
-  - "[[Historical-Comparative Method]]"
+related_methods: []
 related_instruments: []
 related_persons:
   - "[[Eric Hobsbawm]]"
@@ -38,7 +36,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-13
-updated: 2026-11-13
+updated: 2026-12-07
 ---
 
 ---

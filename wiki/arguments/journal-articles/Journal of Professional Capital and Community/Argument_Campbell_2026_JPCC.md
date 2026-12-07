@@ -39,7 +39,6 @@ related_concepts:
   - "[[Epistemic Community]]"
   - "[[Conceptual, Instrumental, and Symbolic Use of Research]]"
   - "[[Technical Rationality]]"
-  - "[[Champ]]"
   - "[[Theoretical Perspective]]"
   - "[[Positivism]]"
   - "[[Epistemic Inequality]]"
@@ -71,7 +70,6 @@ related_concepts:
   - "[[Teacher Professional Agency]]"
 related_theories:
   - "[[Good Governance of Evidence]]"
-  - "[[Two-Communities Theory]]"
 related_methods:
   - "[[Interpretive Policy Analysis]]"
   - "[[Analytic Framework]]"
@@ -96,14 +94,14 @@ sources:
 part_of:
 status: completed
 created: 2026-10-23
-updated: 2026-11-20
+updated: 2026-12-07
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Campbell_2026_JPCC"
 argument_key: "Argument_Campbell_2026_JPCC"
 argument_display_title: "Research and evidence use in education policy: supranational discourses, systemic conditions and implications for decision-making communities"
 argument_kind: "journal-article"
-argument_related_count: 59
+argument_related_count: 57
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"

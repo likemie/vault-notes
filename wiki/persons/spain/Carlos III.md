@@ -11,10 +11,10 @@ cssclasses:
   - person-page
 nationality: spain
 person_region: "spain"
-person_related_count: 10
-person_related_level: 1
-person_related_stars: "⭐"
-person_related_color: "#dbeafe"
+person_related_count: 9
+person_related_level: 0
+person_related_stars: "☆"
+person_related_color: "#e5e7eb"
 born: 1716
 died: 1788
 lifespan: "1716–1788"
@@ -28,24 +28,23 @@ tags:
 related_concepts:
   - "[[Creole Nationalism]]"
   - "[[Administrative Pilgrimage]]"
-  - "[[Bureaucracy]]"
-  - "[[Enlightenment]]"
-related_theories:
-  - "[[Imagined Community]]"
+related_theories: []
 related_methods: []
 related_instruments: []
 related_persons:
   - "[[Benedict Anderson]]"
+  - "[[Simón Bolívar]]"
 related_facts:
   - "[[Bourbon Reforms]]"
-  - "[[Royal Decree on Slaves 1789]]"
+  - "[[Pombaline Reforms]]"
   - "[[Túpac Amaru Rebellion]]"
 related_arguments:
   - "[[Argument_Anderson_2016_Verso_Ch04]]"
+  - "[[Argument_Anderson_2016_Verso]]"
 confidence: high
 status: active
 created: 2026-11-12
-updated: 2026-11-12
+updated: 2026-12-07
 ---
 
 ---

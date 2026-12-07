@@ -24,7 +24,6 @@ related_concepts:
   - "[[Technical Rationality]]"
   - "[[Research Universities]]"
   - "[[Complete Organisation]]"
-  - "[[Alienation]]"
   - "[[New Public Management]]"
   - "[[Research Question]]"
   - "[[Unit of Analysis]]"
@@ -34,6 +33,7 @@ related_concepts:
   - "[[Scientific Productivity]]"
   - "[[Scientific Creativity]]"
   - "[[Professional Support Staff]]"
+  - "[[Enabling Bureaucracy]]"
   - "[[Knowledge Production]]"
 related_theories:
   - "[[Bounded Rationality]]"

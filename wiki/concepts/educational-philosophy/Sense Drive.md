@@ -7,17 +7,29 @@ aliases:
 summary: "席勒冲动学说中的第一基本冲动，源于人的肉体与感性存在，受自然因果律和时间流变支配，赋予生命以活力但若放任则会消解自我的独立人格。"
 type: concept
 domain: "educational-philosophy"
-related_count: 0
+related_count: 8
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
 tags:
   - field/educational-philosophy
   - theme/aesthetics
+related_concepts:
+  - "[[Form Drive]]"
+  - "[[Play Drive]]"
+  - "[[Aesthetic Education]]"
+related_theories:
+  - "[[Schiller's Theory of Drives]]"
+related_persons:
+  - "[[Friedrich Schiller]]"
+  - "[[Johann Gottlieb Fichte]]"
+related_arguments:
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch03]]"
+  - "[[Argument_Hammermeister_2002_Cambridge]]"
 confidence: high
 status: draft
 created: "2026-11-15"
-updated: 2026-11-28
+updated: 2026-12-07
 ---
 
 ---

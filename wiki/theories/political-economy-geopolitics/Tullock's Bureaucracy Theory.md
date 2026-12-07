@@ -6,10 +6,10 @@ aliases:
 summary: "戈登·图洛克于 1965 年提出的官僚制信息处理与知识问题模型，将层级制运转困境定位于结构性信息衰减而非单纯下属自利；经考恩等学者扩展至教育领域，揭示了证据本位教育作为对政策制定者透明的过滤机制、以牺牲一线实践情境性理论背景为代价的官僚便利性悖论。"
 type: theory
 theory_field: "political-economy-geopolitics"
-theory_related_count: 25
-theory_related_level: 2
-theory_related_stars: "⭐⭐"
-theory_related_color: "#e0e7ff"
+theory_related_count: 15
+theory_related_level: 1
+theory_related_stars: "⭐"
+theory_related_color: "#dbeafe"
 tags:
   - tullock
   - bureaucracy
@@ -20,29 +20,19 @@ tags:
   - paradigm/rational-choice
   - region/global
 related_concepts:
-  - "[[Bureaucracy]]"
   - "[[Knowledge Questions]]"
-  - "[[General Education]]"
-  - "[[Evidence-Based Education]]"
-  - "[[Formative Assessment]]"
-  - "[[Metacognition]]"
-  - "[[Progressive Education]]"
   - "[[Epistemology]]"
-  - "[[Paradigm]]"
+  - "[[Evidence-Based Education]]"
+  - "[[Bureaucracy]]"
   - "[[Methodological Individualism]]"
-  - "[[Document]]"
-  - "[[Policy Borrowing]]"
-  - "[[Cumulative Innovation]]"
-  - "[[External Validity]]"
-  - "[[Research Utilization]]"
+  - "[[General Education]]"
+  - "[[Metacognition]]"
 related_theories:
   - "[[Bounded Rationality]]"
-  - "[[Historical Institutionalism]]"
 related_methods:
+  - "[[Effect Size]]"
   - "[[Randomised Controlled Trials]]"
   - "[[Systematic Review]]"
-  - "[[Experimental Research]]"
-  - "[[Meta-analysis]]"
 related_instruments: []
 related_persons: []
 related_facts:
@@ -54,7 +44,7 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-05-01'
-updated: 2026-11-24
+updated: 2026-12-07
 ---
 
 ---

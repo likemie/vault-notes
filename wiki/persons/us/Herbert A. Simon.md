@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 20
+person_related_count: 21
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -52,10 +52,11 @@ related_arguments:
   - "[[Argument_Qvortrup_2019_NordSTEP]]"
   - "[[Argument_Karp_Zamiska_2025_Technological_Republic]]"
   - "[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch02]]"
+  - "[[Argument_Ryttberg_Geschwind_2021_TEM]]"
 confidence: high
 status: active
 created: 2026-05-03
-updated: 2026-11-26
+updated: 2026-12-07
 ---
 
 ---

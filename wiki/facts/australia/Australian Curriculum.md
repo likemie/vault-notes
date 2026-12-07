@@ -8,7 +8,7 @@ subtype: policy
 region: australia
 fact_region: "australia"
 fact_kind: "policy"
-fact_related_count: 20
+fact_related_count: 21
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dbeafe"
@@ -43,6 +43,7 @@ related_facts:
   - "[[Victorian HITS and Literacy Toolkit]]"
 related_arguments:
   - "[[Argument_Sarbiewska_2019_KiW]]"
+  - "[[Argument_Zhang_2022_EPR]]"
 confidence: high
 status: completed
 created: '2026-05-05'

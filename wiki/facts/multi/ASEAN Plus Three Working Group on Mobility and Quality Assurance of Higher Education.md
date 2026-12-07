@@ -13,7 +13,7 @@ subtype: organization
 region: multi
 fact_region: "multi"
 fact_kind: "organization"
-fact_related_count: 24
+fact_related_count: 20
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dcfce7"
@@ -28,31 +28,27 @@ tags:
   - theme/geopolitics
 related_concepts:
   - "[[Student Mobility]]"
-  - "[[Early-Career Researchers]]"
-  - "[[Transnational Education]]"
   - "[[Scientific Mobility]]"
+  - "[[Transnational Education]]"
   - "[[Soft Power]]"
-  - "[[Theoretical Standpoint]]"
-  - "[[Epistemic Coloniality]]"
-  - "[[Discourse]]"
   - "[[ASEAN Way]]"
   - "[[Global Regionalisms]]"
+  - "[[Constructivist Paradigm]]"
 related_theories:
   - "[[Decolonial Geopolitics of Knowledge]]"
   - "[[Dependency Theory]]"
-  - "[[Constructivist Paradigm]]"
 related_methods:
   - "[[Critical Policy Analysis]]"
 related_instruments: []
 related_persons: []
 related_facts:
-  - "[[ASEAN]]"
   - "[[Ministry of Education, Culture, Sports, Science and Technology]]"
   - "[[ASEAN University Network]]"
   - "[[SEAMEO RIHED]]"
   - "[[SEAMEO]]"
   - "[[ASEAN Credit Transfer System]]"
   - "[[Ministry of Education of the People's Republic of China]]"
+  - "[[ASEAN]]"
 related_arguments:
   - "[[Argument_Dang_2017_ORE]]"
   - "[[Argument_Indrarajah_2026_NJCIE]]"
@@ -60,7 +56,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---

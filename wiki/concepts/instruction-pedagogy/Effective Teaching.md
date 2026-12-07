@@ -5,9 +5,9 @@ aliases:
 summary: "综合性教学质量概念，关注教师如何通过明确领导、清晰目标、反馈、学习导向气氛和适配学生前提来促进学习；亦在批判视角下聚焦技术清单与管理监视同关系型学习共同体建构之间的深刻张力。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 123
-related_level: 12
-related_stars: "💎💎💎💎"
+related_count: 118
+related_level: 11
+related_stars: "💎💎💎⭐⭐"
 related_color: "#ddd6fe"
 tags:
 - effective-teaching
@@ -61,7 +61,6 @@ related_concepts:
   - "[[Discourse]]"
   - "[[Neo-Taylorism]]"
   - "[[Phronesis]]"
-  - "[[Alienation]]"
   - "[[Performativity]]"
   - "[[Teacher Professional Agency]]"
   - "[[Peer-Supported Learning]]"
@@ -83,8 +82,6 @@ related_concepts:
   - "[[Side Effects]]"
   - "[[Heterogeneity]]"
   - "[[Reliability]]"
-  - "[[Document]]"
-  - "[[Learning Intentions]]"
   - "[[Constructivist Paradigm]]"
   - "[[Central Question]]"
   - "[[Class Size]]"
@@ -116,16 +113,13 @@ related_persons:
   - "[[Eric Hanushek]]"
 related_facts:
   - "[[World Bank]]"
-  - "[[Science Foundation Ireland]]"
   - "[[Success for All]]"
   - "[[Victorian HITS and Literacy Toolkit]]"
   - "[[Thomas B. Fordham Institute]]"
   - "[[COACTIV]]"
   - "[[Every Student Succeeds Act]]"
   - "[[Dimensions]]"
-  - "[[SFI Report]]"
   - "[[Best Evidence Synthesis]]"
-  - "[[CREATES Project]]"
   - "[[Picking Up the Pace]]"
   - "[[The Scott Report]]"
 related_instruments:
@@ -140,13 +134,14 @@ related_arguments:
   - "[[Argument_Snook_2009_NZJES]]"
   - "[[Argument_Terhart_2011_JCS]]"
   - "[[Argument_Terhart_2014_HolyGrail]]"
+  - "[[Argument_Demantowsky_Waldis_2014_HistoryEducation]]"
   - "[[Argument_Sarbiewska_2019_KiW]]"
   - "[[Argument_Abrami_2015_RER]]"
   - "[[Argument_Barrenechea_2023_JEC]]"
 confidence: high
 status: active
 created: '2026-05-05'
-updated: 2026-12-01
+updated: 2026-12-07
 ---
 
 ---

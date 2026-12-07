@@ -9,10 +9,10 @@ aliases:
 summary: "在教学过程中系统收集学生理解与表现证据、提供指向改进的对话式反馈并动态调整教与学行动的评价范式"
 type: concept
 domain: "competency-and-assessment"
-related_count: 46
-related_level: 4
-related_stars: "💎⭐"
-related_color: "#fdba74"
+related_count: 52
+related_level: 5
+related_stars: "💎⭐⭐"
+related_color: "#fecdd3"
 tags:
   - theme/assessment
   - subject/instruction
@@ -35,6 +35,10 @@ related_concepts:
   - "[[Peer Assessment]]"
   - "[[Metacognition]]"
   - "[[Constructive Support]]"
+  - "[[Visible Learning]]"
+  - "[[Three Basic Forms of Instruction]]"
+  - "[[Direct Instruction]]"
+  - "[[Individualised Instruction]]"
   - "[[Mastery Learning]]"
   - "[[Creativity Assessment]]"
   - "[[Alienation]]"
@@ -59,6 +63,7 @@ related_instruments:
   - "[[VALUE Rubrics]]"
   - "[[Assessment Tools for Teaching and Learning]]"
 related_persons:
+  - "[[Hilbert Meyer]]"
   - "[[Dylan Wiliam]]"
   - "[[John Hattie]]"
   - "[[Zongyi Deng]]"
@@ -70,12 +75,13 @@ related_arguments:
   - "[[Argument_Bouckaert_2023_OECD]]"
   - "[[Argument_Hattie_2005_ACER]]"
   - "[[Argument_Koller_2014_WhatWorks]]"
+  - "[[Argument_Meyer_2014_InterpretingData]]"
   - "[[Argument_Deng_2016_CE]]"
   - "[[Argument_Biggs_1999_HERD]]"
 confidence: high
 status: active
 created: 2026-05-25
-updated: 2026-12-03
+updated: 2026-12-07
 ---
 
 > [!def] Formative Assessment

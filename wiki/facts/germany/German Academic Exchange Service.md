@@ -10,7 +10,7 @@ subtype: organization
 region: germany
 fact_region: "germany"
 fact_kind: "organization"
-fact_related_count: 12
+fact_related_count: 10
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
@@ -26,13 +26,12 @@ tags:
   - educational-diplomacy
   - research-security
 related_concepts:
-  - "[[China Competence]]"
-  - "[[Research Security]]"
-  - "[[De-risking]]"
   - "[[Educational Diplomacy]]"
   - "[[Knowledge Diplomacy]]"
+  - "[[Academic Risk Aversion]]"
   - "[[Academic Freedom]]"
-  - "[[Dual-Use Technology]]"
+  - "[[China Competence]]"
+  - "[[Research Security]]"
 related_theories: []
 related_methods: []
 related_instruments: []
@@ -41,13 +40,12 @@ related_facts:
   - "[[Federal Ministry of Education and Research]]"
   - "[[Max Planck Society]]"
   - "[[China Strategy of the Federal Government]]"
-  - "[[Federal Office for Economic Affairs and Export Control]]"
 related_arguments:
   - "[[Argument_Luo_2026_IFDCK]]"
 confidence: high
 status: active
 created: 2026-11-20
-updated: 2026-11-20
+updated: 2026-12-07
 ---
 
 ---

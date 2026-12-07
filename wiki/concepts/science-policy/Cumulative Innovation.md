@@ -9,7 +9,7 @@ aliases:
 summary: "创新经济学与科技政策的核心构念，指科学技术的发展建立在前人所产出知识、技术构件与实验工具的基础之上；上游基础发现不仅具备独立价值，更充当下游后续发明的直接投入品，因而上游知识产权保护范围与许可模式直接决定了下游技术发明的创新速率与拓展方向。"
 type: concept
 domain: "science-policy"
-related_count: 14
+related_count: 11
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -21,10 +21,7 @@ tags:
 related_concepts:
   - "[[Research Tool]]"
   - "[[Flow]]"
-  - "[[Document]]"
   - "[[Data Withholding]]"
-  - "[[Independent Variable]]"
-  - "[[Dependent Variable]]"
   - "[[Material Transfer Agreement]]"
 related_theories:
   - "[[Path Dependence]]"
@@ -42,7 +39,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-05
-updated: 2026-11-20
+updated: 2026-12-07
 ---
 
 ---

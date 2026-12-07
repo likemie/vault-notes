@@ -6,9 +6,9 @@ aliases:
 summary: "围绕证据本位教育（EBE）的认识论前提、方法论基础、实施效果和政治后果形成的多维度批评体系，涵盖民主缺陷、三重缺陷框架、方法论批评、制度政治批评及综合批判框架"
 type: concept
 domain: "educational-policy-reform"
-related_count: 99
-related_level: 9
-related_stars: "💎💎💎"
+related_count: 89
+related_level: 8
+related_stars: "💎💎⭐⭐"
 related_color: "#ddd6fe"
 tags:
   - evidence-based-education
@@ -53,15 +53,7 @@ related_concepts:
   - "[[Material Fallacies]]"
   - "[[Policy Borrowing]]"
   - "[[Visible Learning]]"
-  - "[[PICO Framework]]"
-  - "[[Metascience]]"
   - "[[Realism in International Relations]]"
-  - "[[Document]]"
-  - "[[Educational Evidence Clearinghouses]]"
-  - "[[Construct Validity]]"
-  - "[[Initial Teacher Training]]"
-  - "[[Heterogeneity]]"
-  - "[[Policy Science in Comparative Education]]"
 related_theories:
   - "[[Critical Realism]]"
   - "[[Stability vs. Variability Dilemma]]"
@@ -79,13 +71,11 @@ related_methods:
   - "[[Intervention Research]]"
   - "[[Case Study]]"
   - "[[Systematic Review]]"
-  - "[[Pre-test and Post-test]]"
   - "[[Ethnography]]"
   - "[[Qualitative Content Analysis]]"
   - "[[Participant Observation]]"
   - "[[In-depth Interview]]"
   - "[[Process Tracing]]"
-  - "[[Elite Interview]]"
 related_persons:
   - "[[Dylan Wiliam]]"
   - "[[Adrian Simpson]]"
@@ -116,14 +106,14 @@ related_arguments:
   - "[[Argument_ONeill_2012_NZJES]]"
   - "[[Argument_Blass_2020_JESP]]"
   - "[[Argument_Pampaka_2016_IJRME]]"
-  - "[[Argument_Wadhwa_2024_RER]]"
   - "[[Argument_Kalmendal_2025_PsyArXiv]]"
+  - "[[Argument_Wadhwa_2024_RER]]"
   - "[[Argument_Zapp_2022_Springer]]"
   - "[[Argument_Qvortrup_2019_NordSTEP]]"
 confidence: medium
 status: draft
 created: 2026-07-14
-updated: 2026-11-25
+updated: 2026-12-07
 ---
 
 ---

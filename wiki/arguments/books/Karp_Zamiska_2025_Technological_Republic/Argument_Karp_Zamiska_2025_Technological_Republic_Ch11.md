@@ -11,7 +11,7 @@ title: "Argument_Karp_Zamiska_2025_Technological_Republic_Ch11"
 argument_key: "Argument_Karp_Zamiska_2025_Technological_Republic_Ch11"
 argument_display_title: "“The Improvisational Startup”"
 argument_kind: "book-chapter"
-argument_related_count: 26
+argument_related_count: 25
 argument_related_level: 2
 argument_related_stars: "⭐⭐"
 argument_related_color: "#fef3c7"
@@ -50,7 +50,6 @@ related_concepts:
   - "[[Scientific Method]]"
   - "[[Creativity]]"
   - "[[Determinism]]"
-  - "[[Genius]]"
 related_theories:
   - "[[Organizational Culture]]"
 related_persons:
@@ -68,7 +67,7 @@ related_arguments: []
 confidence: high
 status: draft
 created: 2026-10-08
-updated: 2026-11-15
+updated: 2026-12-07
 ---
 ---
 

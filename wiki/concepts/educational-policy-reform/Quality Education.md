@@ -7,7 +7,7 @@ aliases:
 summary: "中国自 1990 年代后期推行的国家教育改革政策与官方话语范式，旨在克服以考试为中心的应试教育；实践中既面临修辞宣示与高考刚性筛选的双轨脱节，亦呈现为优势名校充沛资源与县中应试苦行的阶层生态分化。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 16
+related_count: 13
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -19,16 +19,12 @@ tags:
   - theme/social-stratification
 related_concepts:
   - "[[Examination-Oriented Education]]"
-  - "[[Recontextualization]]"
-  - "[[Discourse]]"
-  - "[[Rote Learning]]"
-  - "[[Creativity]]"
   - "[[Progressive Education]]"
-  - "[[Sinicisation]]"
-  - "[[Cultural Capital]]"
-  - "[[Habitus]]"
+  - "[[Recontextualization]]"
   - "[[Goal-Controlled Mode]]"
   - "[[Intuition-Dependent Mode]]"
+  - "[[Cultural Capital]]"
+  - "[[Habitus]]"
 related_theories: []
 related_methods: []
 related_instruments: []
@@ -40,10 +36,11 @@ related_arguments:
   - "[[Argument_Wang_2025_CE]]"
   - "[[Argument_Schulte_2009_EncuentrosEducacion]]"
   - "[[Argument_Zheng_2023_ShanghaiSanlian_Ch03]]"
+  - "[[Argument_Zheng_2023_ShanghaiSanlian]]"
 confidence: high
 status: draft
 created: 2026-05-26
-updated: 2026-11-17
+updated: 2026-12-07
 ---
 
 ---

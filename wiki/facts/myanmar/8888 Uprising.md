@@ -12,7 +12,7 @@ subtype: event
 region: myanmar
 fact_region: "myanmar"
 fact_kind: "event"
-fact_related_count: 3
+fact_related_count: 1
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#fef3c7"
@@ -22,9 +22,7 @@ tags:
   - theme/higher-education
   - region/myanmar
   - region/southeast-asia
-related_concepts:
-  - "[[Higher Education Access]]"
-  - "[[Credential Inflation]]"
+related_concepts: []
 related_theories: []
 related_methods: []
 related_instruments: []
@@ -35,7 +33,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---

@@ -9,7 +9,7 @@ aliases:
 summary: "主张教育实践与政策决策应建立在严格的因果识别研究证据之上的政策与实践运动，核心争议在于实验因果识别、知识可迁移性、专业判断与地方语境之间如何平衡"
 type: concept
 domain: "educational-policy-reform"
-related_count: 160
+related_count: 163
 related_level: 16
 related_stars: "💎💎💎💎💎⭐"
 related_color: "#ddd6fe"
@@ -56,7 +56,8 @@ related_concepts:
   - "[[Knowledge Production]]"
   - "[[Informed Consent]]"
   - "[[Evidence-Based Policy-Making]]"
-  - "[[Theory of Knowledge]]"
+  - "[[Complexity Reduction]]"
+  - "[[Latour's Metrology]]"
   - "[[Transfer Science]]"
   - "[[Absorptive Capacity]]"
   - "[[Reflexivity]]"
@@ -66,7 +67,6 @@ related_concepts:
   - "[[PICO Framework]]"
   - "[[Social Science as Legitimation Alibi]]"
   - "[[Educational Evidence Clearinghouses]]"
-  - "[[Deficit Framing]]"
   - "[[Visible Learning]]"
   - "[[Didaktik]]"
   - "[[Knowledge Mobilisation]]"
@@ -84,11 +84,13 @@ related_concepts:
   - "[[Critique of Evidence-Based Education]]"
   - "[[Tacit Knowledge]]"
   - "[[Bildung]]"
+  - "[[Deficit Framing]]"
   - "[[Technical Rationality]]"
 related_theories:
   - "[[Stability vs. Variability Dilemma]]"
   - "[[Critical Realism]]"
   - "[[Cartwright's Three-Stage Knowledge Framework]]"
+  - "[[Transactional Epistemology]]"
   - "[[Realist Evaluation]]"
   - "[[Organizational Culture]]"
   - "[[Didactic Triangle]]"
@@ -186,6 +188,7 @@ related_arguments:
   - "[[Argument_Pampaka_2016_IJRME]]"
   - "[[Argument_Ross_Morrison_2021_ECNUROE]]"
   - "[[Argument_Sarbiewska_2019_KiW]]"
+  - "[[Argument_Pant_2014_VisibleEvidence]]"
   - "[[Argument_Slavin_2021_ECNUROE]]"
 confidence: high
 status: active

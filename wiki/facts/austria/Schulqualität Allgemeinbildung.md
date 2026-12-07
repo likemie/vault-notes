@@ -11,7 +11,7 @@ subtype: policy
 region: "austria"
 fact_region: "austria"
 fact_kind: "policy"
-fact_related_count: 16
+fact_related_count: 17
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dbeafe"
@@ -42,12 +42,13 @@ related_facts:
   - "[[Federal Ministry of Education and Research]]"
   - "[[American Physical Society]]"
   - "[[PISA]]"
+  - "[[Schulqualität Allgemeinbildung]]"
 related_arguments:
   - "[[Argument_Altrichter_2019_ZfB]]"
 confidence: high
 status: draft
 created: 2026-09-18
-updated: 2026-11-11
+updated: 2026-12-07
 ---
 
 ---

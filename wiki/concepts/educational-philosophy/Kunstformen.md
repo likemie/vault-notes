@@ -8,7 +8,7 @@ aliases:
 summary: "黑格尔美学中把历史世界观演变与艺术表达形式绑定的核心分类框架，按象征型、古典型与浪漫型三阶段展开，并与艺术门类的物质性递减序列平行对应。"
 type: concept
 domain: "educational-philosophy"
-related_count: 11
+related_count: 10
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -20,7 +20,6 @@ related_concepts:
   - "[[Philosophical Aesthetics]]"
   - "[[The Sublime]]"
   - "[[Kunstreligion]]"
-  - "[[Flow]]"
   - "[[New Mythology]]"
   - "[[End of Art]]"
 related_theories:
@@ -37,7 +36,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-15
-updated: 2026-11-16
+updated: 2026-12-07
 ---
 
 ---

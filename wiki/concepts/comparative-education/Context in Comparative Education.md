@@ -15,7 +15,7 @@ aliases:
 summary: "比较教育学核心认识论概念，批判将背景视为静态地理疆域或既定制度容器的传统小写背景观，主张将背景理解为由跨国话语、知识证据、专家网络与本土合法化需求相互装配而动态生成的大写背景；同时在学科史脉络中确立深厚历史与制度文脉对抵御去情境化实证量化简化的核心解释功能。"
 type: concept
 domain: "comparative-education"
-related_count: 41
+related_count: 40
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -37,6 +37,7 @@ related_concepts:
   - "[[Document]]"
   - "[[21st Century Skills and Competencies Discourse]]"
   - "[[Positivism]]"
+  - "[[Determinism]]"
   - "[[Politics of Knowledge]]"
   - "[[Transnational Education]]"
   - "[[Paradigm]]"
@@ -45,27 +46,25 @@ related_concepts:
   - "[[Scientization of Politics]]"
   - "[[Policy-Based Evidence-Making]]"
   - "[[Nordic Model of Education]]"
-  - "[[Determinism]]"
   - "[[Research Utilization]]"
 related_theories:
   - "[[Knowledge Building Theory]]"
   - "[[Path Dependence]]"
 related_methods:
   - "[[Systematic Review]]"
-  - "[[Process Tracing]]"
   - "[[Vertical Case Study]]"
+  - "[[Process Tracing]]"
   - "[[Criss-Crossing Comparison]]"
-  - "[[Case Study]]"
 related_persons:
   - "[[Noah Sobe]]"
-  - "[[George Bereday]]"
   - "[[Patricia Broadfoot]]"
+  - "[[George Bereday]]"
 related_facts:
   - "[[OECD]]"
 related_arguments:
+  - "[[Argument_Vavrus_2006_CICE]]"
   - "[[Argument_Volmari_2025_CE]]"
   - "[[Argument_Silova_2009_EE]]"
-  - "[[Argument_Vavrus_2006_CICE]]"
 confidence: high
 status: active
 tags:
@@ -74,7 +73,7 @@ tags:
   - theme/assemblage
   - method/comparative-policy-analysis
 created: 2026-11-09
-updated: 2026-11-20
+updated: 2026-12-07
 ---
 
 ---

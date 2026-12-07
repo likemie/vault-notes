@@ -7,7 +7,7 @@ aliases:
 summary: "毕业出路产生机制中的弱势突围类型，以低策略能力与强体制信念结合为特征，通过内化学校德育话语并对接体制赞助通道实现阶层向上流动。"
 type: concept
 domain: "sociology-of-education"
-related_count: 0
+related_count: 9
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -17,10 +17,22 @@ tags:
   - social-stratification
   - region/china
   - level/higher-ed
+related_concepts:
+  - "[[Graduation Pathway Typology]]"
+  - "[[Intuition-Dependent Mode]]"
+  - "[[First-Generation College Student]]"
+  - "[[Lost Mode]]"
+  - "[[Self-Driven Mode]]"
+  - "[[Work Meaning Schemas]]"
+  - "[[Habitus]]"
+related_persons:
+  - "[[Yajun Zheng]]"
+related_arguments:
+  - "[[Argument_Zheng_2023_ShanghaiSanlian_Ch05]]"
 confidence: medium
 status: draft
 created: 2026-05-09
-updated: 2026-11-17
+updated: 2026-12-07
 ---
 
 ---

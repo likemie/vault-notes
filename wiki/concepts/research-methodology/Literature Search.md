@@ -8,7 +8,7 @@ aliases:
 summary: "运用系统策略与数据库工具从多元渠道定位、筛选和获取相关研究文献的操作性环节（Creswell & Creswell, 2022; Cohen et al., 2011）；服务于理论框架构建与信效度支撑，数字化搜索与平衡前沿经典的知识热点架构显著拓宽了学术共同体记忆并促进重大突破（Wang & Barabási, 2021）。"
 type: concept
 domain: "research-methodology"
-related_count: 104
+related_count: 106
 related_level: 10
 related_stars: "💎💎💎⭐"
 related_color: "#ddd6fe"
@@ -57,13 +57,14 @@ related_concepts:
   - "[[Critical Pedagogy]]"
   - "[[Publication Bias]]"
   - "[[Technical Rationality]]"
+  - "[[Professional Support Staff]]"
   - "[[Central Question]]"
   - "[[Data Infrastructure]]"
 related_methods:
   - "[[Literature Map]]"
+  - "[[Systematic Review]]"
   - "[[Cohort Study]]"
   - "[[Trend Study]]"
-  - "[[Systematic Review]]"
   - "[[Network Analysis]]"
   - "[[Effect Size]]"
   - "[[In-depth Interview]]"
@@ -120,6 +121,7 @@ related_arguments:
   - "[[Argument_QiMei_2015_EducationalResearchMethods]]"
   - "[[Argument_Verger_2019_Discourse]]"
   - "[[Argument_Wang_Barabasi_2021_Cambridge_Unit09]]"
+  - "[[Argument_DeJong_2024_SHE]]"
   - "[[Argument_Kratsios_2026_OSTP]]"
   - "[[Argument_Lin_2023_SciData]]"
   - "[[Argument_Volmari_2025_CE]]"
@@ -130,7 +132,7 @@ related_theories:
 confidence: high
 status: active
 created: 2026-06-21
-updated: 2026-11-26
+updated: 2026-12-07
 ---
 
 ---

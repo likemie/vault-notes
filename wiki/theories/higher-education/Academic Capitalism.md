@@ -5,7 +5,7 @@ aliases:
 summary: "Slaughter & Leslie (1997) 提出的概念，描述大学日益卷入专利商业化、产学合作和竞争性拨款等市场导向活动，学术生产与资本积累逻辑深度绑定的制度转型过程"
 type: theory
 theory_field: "higher-education"
-theory_related_count: 41
+theory_related_count: 40
 theory_related_level: 4
 theory_related_stars: "💎⭐"
 theory_related_color: "#fce7f3"
@@ -25,7 +25,6 @@ related_concepts:
   - "[[Champ]]"
   - "[[Technology Transfer]]"
   - "[[Soft-Money Faculty Model]]"
-  - "[[Alienation]]"
   - "[[Academic Precarity]]"
   - "[[Research Proposal]]"
   - "[[Block Grants]]"
@@ -43,9 +42,9 @@ related_concepts:
   - "[[Discourse]]"
   - "[[Technology Transfer Office]]"
   - "[[Emergence]]"
-  - "[[Cultural Capital]]"
   - "[[Determinism]]"
   - "[[Academic Oligarchy]]"
+  - "[[Cultural Capital]]"
 related_theories:
   - "[[Dependency Theory]]"
   - "[[Varieties of Capitalism]]"
@@ -66,7 +65,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-06-01
-updated: 2026-12-03
+updated: 2026-12-07
 ---
 
 ---

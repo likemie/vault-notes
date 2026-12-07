@@ -8,7 +8,7 @@ aliases:
 summary: "主张削减公共开支、去管制化、推行私有化与市场竞争的经济与政治治理哲学，在教育领域表现为引入准市场、择校竞争与绩效问责机制，将受教育者重塑为理性消费者并优先服务经济生产力"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 20
+related_count: 24
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -25,12 +25,14 @@ related_concepts:
   - "[[Discourse]]"
   - "[[Paradigm]]"
   - "[[Competitiveness]]"
-  - "[[Quasi-market]]"
   - "[[Tactical Marketisation]]"
+  - "[[Quasi-market]]"
   - "[[New Public Management]]"
   - "[[Alienation]]"
   - "[[University-Industry Collaboration]]"
   - "[[Knowledge-Based Economy]]"
+  - "[[Policy Borrowing]]"
+  - "[[Structural Adjustment Programs]]"
 related_theories:
   - "[[Human Capital Theory]]"
   - "[[Developmental State]]"
@@ -39,15 +41,17 @@ related_instruments: []
 related_persons:
   - "[[Saravanan Gopinathan]]"
   - "[[Iveta Silova]]"
+  - "[[Richard Münch]]"
 related_facts:
   - "[[World Bank]]"
 related_arguments:
   - "[[Argument_Gopinathan_2007_GSE]]"
   - "[[Argument_Silova_2009_EE]]"
+  - "[[Argument_Munch_2014_TCR]]"
 confidence: high
 status: active
 created: 2026-11-19
-updated: 2026-11-26
+updated: 2026-12-07
 ---
 
 ---

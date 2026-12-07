@@ -26,6 +26,7 @@ tags:
   - pisa
 related_concepts:
   - "[[Teacher Expertise]]"
+  - "[[Cognitive Activation]]"
   - "[[Classroom Management]]"
   - "[[Socioeconomic Status]]"
   - "[[Variable]]"
@@ -39,7 +40,6 @@ related_concepts:
   - "[[21st Century Skills and Competencies Discourse]]"
   - "[[Teacher Subject Matter Knowledge]]"
   - "[[Document]]"
-  - "[[Cognitive Activation]]"
 related_theories:
   - "[[Stability vs. Variability Dilemma]]"
 related_methods:

@@ -8,7 +8,7 @@ aliases:
 summary: "先完整论述古典哲学层面（杜威等的经验、探究与行动后果），再阐述延伸出的研究方法论层次（混合方法研究的问题驱动与方法自由），并剖析跨国治理中将教育窄化为绩效精算的实用主义范式与紧迫实用主义认知盲区。"
 type: concept
 domain: "educational-philosophy"
-related_count: 74
+related_count: 77
 related_level: 7
 related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
@@ -50,6 +50,7 @@ related_concepts:
   - "[[Global Educational Discourse]]"
   - "[[Educational Meliorism]]"
   - "[[Discursive Field]]"
+  - "[[Bildung]]"
   - "[[Document]]"
   - "[[Commensuration]]"
   - "[[Research Ethics]]"
@@ -58,6 +59,7 @@ related_concepts:
   - "[[Economic Fundamentalism]]"
   - "[[Alienation]]"
 related_theories:
+  - "[[Transactional Epistemology]]"
   - "[[Pluralism]]"
   - "[[Structural Functionalism]]"
   - "[[Human Capital Theory]]"
@@ -89,19 +91,20 @@ related_arguments:
   - "[[Argument_Creswell_2022_SAGE]]"
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge]]"
   - "[[Argument_Snook_2009_NZJES]]"
+  - "[[Argument_Biesta_2010_SPE]]"
   - "[[Argument_Zhou_2024_CE]]"
   - "[[Argument_Schulte_2009_EncuentrosEducacion]]"
   - "[[Argument_Rust_2009_Reflections]]"
   - "[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch14]]"
   - "[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy]]"
   - "[[Argument_Beech_2009_GlobalGarden]]"
+  - "[[Argument_Munch_2014_TCR]]"
   - "[[Argument_Karp_Zamiska_2025_Technological_Republic]]"
   - "[[Argument_Deng_2016_CE]]"
-  - "[[Argument_Munch_2014_TCR]]"
 confidence: high
 status: active
 created: 2026-06-14
-updated: 2026-11-21
+updated: 2026-12-07
 ---
 
 ---
@@ -196,6 +199,9 @@ updated: 2026-11-21
 
 > [!claim] Dewey (1929); [[Argument_Snook_2009_NZJES|Snook et al. (2009)]]
 > **实证证据是明智探究的假设而非行动规则** [[Ivan Snook|斯努克]]等人援引[[John Dewey|杜威]]（Dewey, 1929, *The Sources of a Science of Education*）指出，在实用主义[[Epistemology|认识论]]中，“没有任何经验发现可以直接转化为教育行动的规则；证据所能提供的，仅仅是供教育者进行明智问题求解、审视教育目的之假设”。当当代量化实证研究（如[[John Hattie|哈蒂]]的[[Meta-analysis|元分析]][[Effect Size|效应量]]排名与国家标准政策）试图跳过哲学反思、将实证数据直接转化为自上而下的政策铁律与技术治理规训时，恰恰背叛了古典实用主义对情境性反思与探究[[Open-Mindedness|开放性]]的根本承诺。[[Argument_Snook_2009_NZJES|(Snook et al., 2009, pp. 93, 104)]]
+>
+> [!claim] [[Argument_Biesta_2010_SPE|Biesta (2010)]]
+> **实验介入与杜威实用主义交易认识论的辩护** 比斯塔依据[[John Dewey|杜威]]（Dewey, 1929）的实用主义指出，表象认识论把知识看作对独立静态现实的旁观描摹，从而将实验介入视为对现实的扭曲；唯有承认人类是演化宇宙中的参与者，转向关注行动与后果关系的[[Transactional Epistemology|交易认识论]]，才能自洽地容纳实验方法。由此产生的实验知识严格限定于过去，只能提供使当下问题解决更明智的假设，无法产出未来行动规则（知识缺陷）。[[Argument_Biesta_2010_SPE|(Biesta, 2010, pp. 494–496)]]
 
 ---
 
@@ -344,4 +350,5 @@ updated: 2026-11-21
 > - [[Argument_Snook_2009_NZJES|Snook et al. (2009)]] — 援引杜威论证实证证据仅是明智探究的假设而非行动铁律，批判将量化[[Effect Size|效应量]]排名[[Alienation|异化]]为技术统治处方的做法（pp. 93, 104）。
 > - [[Argument_Munch_2014_TCR|Münch (2014)]] — 揭示 PISA 测评内嵌的英美实用主义基本技能取向如何与德国重视理论深度、文学熏陶与学科自主的教化传统发生规制冲突。
 > - [[Argument_Deng_2016_CE|Deng and Gopinathan (2016)]] — 分析新加坡[[Developmental State|发展型国家]]教育治理中的“实用主义范式”，揭示政策在吸纳全球 21 世纪素养与保持应试分流双轨之间达成的精明平衡。
+> - [[Argument_Biesta_2010_SPE|Biesta (2010)]] — 依托杜威实用主义交易认识论消解表象认识论与实验方法的张力，论证实验知识仅能提供过往可能性假设并揭示循证实践的知识缺陷（pp. 494–496）。
 

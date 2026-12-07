@@ -54,12 +54,12 @@ related_concepts:
 related_theories:
   - "[[Culture as Toolkit]]"
   - "[[Dual Elite Career Paths]]"
-  - "[[Triangle of Coordination]]"
   - "[[Maximally Maintained Inequality]]"
-  - "[[Dual Labor Market Theory]]"
   - "[[Effectively Maintained Inequality]]"
   - "[[Human Capital Theory]]"
+  - "[[Triangle of Coordination]]"
   - "[[Path Dependence]]"
+  - "[[Dual Labor Market Theory]]"
 related_methods:
   - "[[Case Study]]"
   - "[[In-depth Interview]]"
@@ -70,9 +70,9 @@ related_persons:
   - "[[Randall Collins]]"
   - "[[Phillip Brown]]"
   - "[[Andrew G. Walder]]"
-  - "[[Burton R. Clark]]"
   - "[[Yajun Zheng]]"
   - "[[Martin Trow]]"
+  - "[[Burton R. Clark]]"
   - "[[Anthony Abraham Jack]]"
   - "[[James S. Coleman]]"
 related_facts:

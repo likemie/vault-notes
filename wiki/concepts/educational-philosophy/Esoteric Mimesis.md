@@ -8,7 +8,7 @@ aliases:
 summary: "承袭柏拉图与普罗提诺新柏拉图主义的艺术模仿理论，指艺术家超越经验自然表象而直接模仿永恒理念（Urbild），将对象提炼并凝结于其目的论顶点的“完善瞬间”，从而使作品脱离时间流逝而获致永恒显现。"
 type: concept
 domain: "educational-philosophy"
-related_count: 12
+related_count: 11
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -23,7 +23,6 @@ related_concepts:
   - "[[Philosophical Aesthetics]]"
   - "[[Creativity]]"
   - "[[Empiricism]]"
-  - "[[Genius]]"
 related_theories:
   - "[[Schelling's Aesthetics]]"
 related_methods: []
@@ -40,7 +39,7 @@ related_arguments:
 confidence: high
 status: draft
 created: "2026-11-15"
-updated: 2026-11-15
+updated: 2026-12-07
 ---
 
 ---

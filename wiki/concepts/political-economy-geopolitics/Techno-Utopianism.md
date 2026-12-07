@@ -7,7 +7,7 @@ aliases:
 summary: "一种认为前沿科学与数字技术能够自发超越政治冲突、社会层级并解决人类一切生存与治理难题的意识形态信念。在硅谷演进中，它从早期反主流文化的去中心化赋权理想，逐渐异化为回避国家安全责任、退缩至狭隘功利主义与快消消费算法的市场神话。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 17
+related_count: 16
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -22,7 +22,6 @@ related_concepts:
   - "[[Hard Power]]"
   - "[[Public Value]]"
   - "[[Pragmatic Paradigm]]"
-  - "[[Genius]]"
   - "[[Value Neutrality]]"
   - "[[Determinism]]"
   - "[[Alienation]]"
@@ -43,7 +42,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-07
-updated: 2026-11-15
+updated: 2026-12-07
 ---
 
 ---

@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 22
+person_related_count: 26
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -29,10 +29,13 @@ related_concepts:
   - "[[School Effectiveness]]"
   - "[[Document]]"
   - "[[Visible Learning]]"
+  - "[[Classroom Management]]"
   - "[[Metacognition]]"
   - "[[Reliability]]"
   - "[[Paradigm]]"
   - "[[Areas of Knowledge]]"
+  - "[[Student-Teacher Relationship]]"
+  - "[[Cooperative Learning]]"
   - "[[Criterion-Referenced Test]]"
   - "[[Evidence-Based Education]]"
   - "[[Variable]]"
@@ -53,10 +56,11 @@ related_facts:
 related_arguments:
   - "[[Argument_Golovchin_2019_ESC]]"
   - "[[Argument_Higgins_2016_ROE]]"
+  - "[[Argument_Kremers_2014_CooperativeLearning]]"
 confidence: medium
 status: active
 created: '2026-06-08'
-updated: 2026-11-27
+updated: 2026-12-07
 ---
 
 ---

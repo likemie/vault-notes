@@ -11,7 +11,7 @@ title: "Argument_Wang_Barabasi_2021_Cambridge_Unit01"
 argument_key: "Argument_Wang_Barabasi_2021_Cambridge_Unit01"
 argument_display_title: "The Science of Science"
 argument_kind: "book-chapter"
-argument_related_count: 73
+argument_related_count: 70
 argument_related_level: 7
 argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -39,8 +39,6 @@ related_concepts:
   - "[[Little Science]]"
   - "[[Big Science]]"
   - "[[Knowledge Exchange]]"
-  - "[[Conference-Centric Publication Model]]"
-  - "[[Heterogeneity]]"
   - "[[Variable]]"
   - "[[Research Universities]]"
   - "[[Salami Publishing]]"
@@ -69,7 +67,6 @@ related_methods:
   - "[[m-Quotient]]"
   - "[[h-alpha Index]]"
   - "[[Reputation Velocity Threshold Model]]"
-  - "[[Author Name Disambiguation]]"
   - "[[Experimental Research]]"
   - "[[Eddington Number]]"
   - "[[Contemporary h-Index]]"
@@ -77,6 +74,7 @@ related_methods:
   - "[[In-depth Interview]]"
   - "[[Effect Size]]"
   - "[[Random Sampling]]"
+  - "[[Author Name Disambiguation]]"
 related_instruments: []
 related_persons:
   - "[[William Shockley]]"
@@ -101,7 +99,6 @@ related_facts:
   - "[[Microsoft Academic Graph]]"
   - "[[Howard Hughes Medical Institute]]"
   - "[[Web of Science]]"
-  - "[[National Research Council]]"
   - "[[National Academy of Sciences]]"
   - "[[American Physical Society]]"
   - "[[Google Scholar]]"
@@ -113,7 +110,7 @@ sources:
 part_of: "[[Argument_Wang_Barabasi_2021_Cambridge]]"
 status: active
 created: "2026-10-29"
-updated: 2026-11-11
+updated: 2026-12-07
 ---
 
 ---

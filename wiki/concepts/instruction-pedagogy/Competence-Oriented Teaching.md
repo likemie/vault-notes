@@ -7,10 +7,10 @@ aliases:
 summary: "在教育标准与产出导向治理背景下兴起的教学取向，主张课堂教学从逐项完成教材内容清单转向依托学科内容培养可检验的学生能力，在德语区引发了关于是否“抽空内容”的长期争论。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 12
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 6
+related_level: 0
+related_stars: "☆"
+related_color: "#e5e7eb"
 concept_field: "instruction-pedagogy"
 tags:
   - concept/competence-oriented-teaching
@@ -18,18 +18,12 @@ tags:
   - theme/educational-standards
   - region/germany
 related_concepts:
-  - "[[Didaktik]]"
-  - "[[Instructional Psychology]]"
-  - "[[Competence Clash]]"
-  - "[[Output-Oriented Governance]]"
-  - "[[Academic Achievement]]"
   - "[[Achievement and Aptitude Tests]]"
 related_theories: []
 related_methods: []
 related_instruments: []
 related_persons:
   - "[[Ewald Terhart]]"
-  - "[[Eckhard Klieme]]"
 related_facts:
   - "[[PISA]]"
   - "[[Klieme Report]]"

@@ -9,10 +9,10 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 20
-person_related_level: 2
-person_related_stars: "⭐⭐"
-person_related_color: "#e0e7ff"
+person_related_count: 19
+person_related_level: 1
+person_related_stars: "⭐"
+person_related_color: "#dbeafe"
 born: "1948"
 died: ""
 lifespan: 1948–至今
@@ -36,7 +36,6 @@ related_concepts:
   - "[[Positivism]]"
   - "[[Causality]]"
   - "[[Policy Entrepreneur]]"
-  - "[[Document]]"
 related_theories:
   - "[[Governmentality]]"
   - "[[Multiple Streams Framework]]"
@@ -54,7 +53,7 @@ related_arguments:
 confidence: high
 status: stable
 created: 2026-09-26
-updated: 2026-11-02
+updated: 2026-12-07
 ---
 
 ---

@@ -23,10 +23,10 @@ summary: "古希腊历史学家、军人与哲学家，苏格拉底的学生，�
 aliases:
   - 色诺芬
 related_concepts:
-  - "[[Document]]"
   - "[[Liberal Education]]"
   - "[[Transnational Education]]"
   - "[[Scientific Paradigm]]"
+  - "[[Document]]"
   - "[[Philosophical Aesthetics]]"
 related_theories: []
 related_methods: []

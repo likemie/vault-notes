@@ -8,7 +8,7 @@ aliases:
 summary: "学习者在明确目标与支架支持下对自身学习过程主动承担责任、进行批判性反思与元认知调节的能力与意愿。在现代因果试验中，技术辅助的自主学习需与教师主导教学脱钩并析因测量，缺乏支架的放任个别化易诱发认知负荷失控与弱势学童掉队。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 57
+related_count: 59
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -55,6 +55,7 @@ related_concepts:
 related_theories:
   - "[[Knowledge Building Theory]]"
   - "[[Behaviorism]]"
+  - "[[Offer-Use Model]]"
   - "[[Cognitive Load Theory]]"
 related_methods:
   - "[[Factorial Design]]"
@@ -70,14 +71,15 @@ related_facts:
   - "[[Teach Less, Learn More]]"
   - "[[Education Endowment Foundation]]"
 related_arguments:
-  - "[[Argument_Brugelmann_2014_LocalPractice]]"
   - "[[Argument_Lakhani_2012_AKUIED]]"
   - "[[Argument_Edovald_Nevill_2021_ECNUROE]]"
   - "[[Argument_Håkansson_2015_TT]]"
   - "[[Argument_Sahlgren_2015_CPS]]"
   - "[[Argument_Cole_2015_AJE]]"
   - "[[Argument_Li_2026_CEAI]]"
+  - "[[Argument_Brugelmann_2014_LocalPractice]]"
   - "[[Argument_Gopinathan_2007_GSE]]"
+  - "[[Argument_Terhart_2018_AllgemeineDidaktik]]"
   - "[[Argument_Rømer_2018_EPT]]"
 related_instruments:
   - "[[Watson-Glaser Critical Thinking Appraisal]]"

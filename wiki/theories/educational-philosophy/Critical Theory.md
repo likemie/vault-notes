@@ -5,7 +5,7 @@ aliases:
 summary: "以法兰克福学派与哈贝马斯认识兴趣论为基础的规范性社会理论，主张知识与政策均具利益构成性，致力于通过意识形态批判揭示支配结构，推动实践解放与实质民主"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 82
+theory_related_count: 81
 theory_related_level: 8
 theory_related_stars: "💎💎⭐⭐"
 theory_related_color: "#fef3c7"
@@ -82,7 +82,6 @@ related_persons:
   - "[[Immanuel Kant]]"
   - "[[Stephen Kemmis]]"
   - "[[John Hattie]]"
-  - "[[Charles Taylor]]"
   - "[[Sheila Slaughter]]"
   - "[[Friedrich Schiller]]"
 related_facts:
@@ -103,7 +102,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-16
-updated: 2026-12-01
+updated: 2026-12-07
 ---
 
 ---

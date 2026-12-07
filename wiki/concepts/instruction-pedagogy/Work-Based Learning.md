@@ -8,7 +8,7 @@ aliases:
 summary: "职业技术教育学与教育政策的核心构念，由欧洲联盟委员会、欧洲职业培训发展中心（Cedefop）及比较职业教育学者系统界定。工作本位学习指将正规教育课程与真实企业工作场所的实际操作深度结合的教学与技能习得模式，涵盖双元制学徒制、在岗轮训与企业实习等不同组织形态；构念强调工作场所所特有的默会知识传授、真实生产环境浸润与劳动力市场快速过渡功能，被欧盟确立为提升职业教育吸引力与缓解青年失业的核心支柱。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 14
+related_count: 13
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -20,21 +20,20 @@ tags:
   - theme/educational-policy
 related_concepts:
   - "[[Apprenticeship]]"
+  - "[[Decentralised Cooperation]]"
   - "[[Employability]]"
   - "[[Lifelong Learning]]"
-  - "[[Decentralised Cooperation]]"
 related_theories:
   - "[[Collective Skill Formation]]"
   - "[[Human Capital Theory]]"
   - "[[Multi-Level Governance]]"
-related_methods:
-  - "[[Process Tracing]]"
+related_methods: []
 related_instruments: []
 related_persons: []
 related_facts:
-  - "[[German Dual Education System]]"
-  - "[[European Alliance for Apprenticeships]]"
   - "[[Alliance for Initial and Further Training]]"
+  - "[[European Alliance for Apprenticeships]]"
+  - "[[German Dual Education System]]"
   - "[[Pact for Skills]]"
 related_arguments:
   - "[[Argument_Rohde-Liebenau_Graf_2024_EERJ]]"
@@ -42,7 +41,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-21
-updated: 2026-11-21
+updated: 2026-12-07
 ---
 
 ---

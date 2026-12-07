@@ -10,7 +10,7 @@ aliases:
 summary: "源于罗马法的现代国际公法原则，指主权更迭时继承原有帝国行政区划作为新兴国家合法边界。安德森将其阐发为美洲革命的核心准则，揭示了南美新兴共和国为何以1810年殖民地行政边界而非泛美洲大陆为单位分裂独立、固化割裂版图的历史制度机制"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 8
+related_count: 5
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -22,14 +22,11 @@ tags:
 related_concepts:
   - "[[Administrative Pilgrimage]]"
   - "[[Creole Nationalism]]"
-  - "[[Nationalism]]"
-  - "[[Bureaucracy]]"
 related_theories:
   - "[[Imagined Community]]"
 related_methods: []
 related_instruments: []
-related_persons:
-  - "[[Benedict Anderson]]"
+related_persons: []
 related_facts:
   - "[[Bourbon Reforms]]"
 related_arguments:
@@ -37,7 +34,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-12
-updated: 2026-11-12
+updated: 2026-12-07
 ---
 
 ---

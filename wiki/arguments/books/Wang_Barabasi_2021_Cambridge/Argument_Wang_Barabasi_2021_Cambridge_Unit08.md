@@ -11,7 +11,7 @@ title: "Argument_Wang_Barabasi_2021_Cambridge_Unit08"
 argument_key: "Argument_Wang_Barabasi_2021_Cambridge_Unit08"
 argument_display_title: "The Science of Science"
 argument_kind: "book-chapter"
-argument_related_count: 53
+argument_related_count: 52
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -43,7 +43,6 @@ related_concepts:
   - "[[Citation Disparity]]"
   - "[[Determinism]]"
   - "[[Assemblage]]"
-  - "[[Cumulative Innovation]]"
   - "[[Literature Search]]"
   - "[[Matthew Effect in Academia]]"
   - "[[Necessary and Sufficient Conditions]]"
@@ -94,7 +93,7 @@ sources:
 part_of: "[[Argument_Wang_Barabasi_2021_Cambridge]]"
 status: active
 created: "2026-10-31"
-updated: 2026-11-20
+updated: 2026-12-07
 ---
 
 ---

@@ -41,9 +41,9 @@ related_persons: []
 related_facts:
   - "[[EU]]"
   - "[[ASEAN]]"
-  - "[[Asia-Europe Meeting]]"
-  - "[[ASEAN University Network]]"
   - "[[European University Association]]"
+  - "[[ASEAN University Network]]"
+  - "[[Asia-Europe Meeting]]"
   - "[[SEAMEO RIHED]]"
 related_arguments:
   - "[[Argument_Chou_2017_PolSoc]]"

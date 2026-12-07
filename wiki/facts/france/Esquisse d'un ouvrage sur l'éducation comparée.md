@@ -15,7 +15,7 @@ subtype: policy
 region: france
 fact_region: "france"
 fact_kind: "policy"
-fact_related_count: 31
+fact_related_count: 30
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#dbeafe"
@@ -29,21 +29,20 @@ tags:
   - theme/nineteenth-century
 related_concepts:
   - "[[International Education]]"
-  - "[[Document]]"
-  - "[[Scientific Method]]"
-  - "[[The Sublime]]"
   - "[[Faculty Psychology]]"
   - "[[Boarding Schools]]"
+  - "[[Document]]"
   - "[[Normal School]]"
   - "[[Positivism]]"
   - "[[Geisteswissenschaften]]"
   - "[[Paradigm]]"
   - "[[Cosmopolitanism]]"
   - "[[Educational Meliorism]]"
-  - "[[Academicity]]"
+  - "[[Scientific Method]]"
   - "[[Leading Questions]]"
-  - "[[Proto-Scientific Motif]]"
+  - "[[The Sublime]]"
   - "[[Curriculum Ideologies]]"
+  - "[[Proto-Scientific Motif]]"
 related_theories:
   - "[[Behaviorism]]"
 related_methods:
@@ -52,23 +51,23 @@ related_instruments: []
 related_persons:
   - "[[Marc-Antoine Jullien]]"
   - "[[Francis Bacon]]"
-  - "[[Johann Heinrich Pestalozzi]]"
   - "[[Jean Piaget]]"
+  - "[[Johann Heinrich Pestalozzi]]"
   - "[[Victor Cousin]]"
-  - "[[Jean-Jacques Rousseau]]"
   - "[[Robin Alexander]]"
+  - "[[Jean-Jacques Rousseau]]"
 related_facts:
   - "[[Gymnasium]]"
-  - "[[National Institute of Education]]"
   - "[[PISA]]"
   - "[[Learning Metrics Task Force]]"
+  - "[[National Institute of Education]]"
 related_arguments:
   - "[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings]]"
   - "[[Argument_Forestier_2017_Compare]]"
 confidence: high
 status: draft
 created: 2026-09-06
-updated: 2026-12-05
+updated: 2026-12-07
 ---
 
 ---

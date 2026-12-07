@@ -25,7 +25,6 @@ related_concepts:
   - "[[Constructivist Paradigm]]"
   - "[[Fitness for Purpose]]"
   - "[[Reflexivity]]"
-  - "[[Reliability]]"
   - "[[Research Purpose]]"
   - "[[Research Topic]]"
   - "[[Informed Consent]]"
@@ -75,6 +74,7 @@ related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch21]]"
   - "[[Argument_ODwyer_Filieri_OMalley_2023_JTT]]"
   - "[[Argument_Hogan_2013_ROE]]"
+  - "[[Argument_DeJong_2026_SHE]]"
 confidence: high
 status: active
 created: 2026-06-01

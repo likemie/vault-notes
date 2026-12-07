@@ -29,11 +29,11 @@ related_concepts:
   - "[[Educational Soft Power]]"
   - "[[Soft Power]]"
   - "[[Beijing Consensus]]"
-  - "[[Outward-Oriented Internationalization]]"
   - "[[Early-Career Researchers]]"
   - "[[Paradigm]]"
   - "[[Knowledge Transfer]]"
   - "[[Study Abroad]]"
+  - "[[Outward-Oriented Internationalization]]"
   - "[[Public Diplomacy]]"
   - "[[Benevolence]]"
   - "[[Pragmatic Paradigm]]"
@@ -44,9 +44,9 @@ related_concepts:
   - "[[Education Going Global]]"
   - "[[Hard Power]]"
 related_theories:
-  - "[[Educational Soft Power Framework]]"
   - "[[Wight's Three Traditions of International Theory]]"
   - "[[Tianxia Heuristic]]"
+  - "[[Educational Soft Power Framework]]"
 related_persons:
   - "[[Roy Nash]]"
   - "[[Joseph S. Nye Jr.]]"
@@ -56,10 +56,10 @@ related_arguments:
   - "[[Argument_Zhu_Yang_2023_HEP]]"
   - "[[Argument_Zhu_Yang_2025_HE]]"
 related_methods:
-  - "[[Analytic Framework]]"
   - "[[Fieldwork]]"
   - "[[Triangulation]]"
   - "[[Qualitative Research]]"
+  - "[[Analytic Framework]]"
 related_facts:
   - "[[World Council of Comparative Education Societies]]"
   - "[[Confucius Institute]]"

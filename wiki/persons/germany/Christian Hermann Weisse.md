@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 7
+person_related_count: 6
 person_related_level: 0
 person_related_stars: "☆"
 person_related_color: "#e5e7eb"
@@ -25,7 +25,6 @@ tags:
 related_concepts:
   - "[[Aesthetics of Ugliness]]"
   - "[[The Sublime]]"
-  - "[[Philosophical Aesthetics]]"
 related_theories:
   - "[[Hegel's Aesthetics]]"
 related_methods: []
@@ -39,7 +38,7 @@ related_arguments:
 confidence: high
 status: draft
 created: "2026-11-15"
-updated: 2026-11-15
+updated: 2026-12-07
 ---
 
 ---

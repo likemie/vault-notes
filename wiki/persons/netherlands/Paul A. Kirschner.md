@@ -24,13 +24,13 @@ tags:
 related_concepts:
   - "[[Direct Instruction]]"
   - "[[Inquiry-Based Learning]]"
+  - "[[Epistemology]]"
   - "[[Human Cognitive Architecture]]"
   - "[[Working Memory]]"
-  - "[[Epistemology]]"
 related_theories:
   - "[[Cognitive Load Theory]]"
 related_methods:
-  - "[[Experimental Research]]"
+  - "[[Program-Based Studies]]"
 related_instruments: []
 related_persons:
   - "[[John Sweller]]"

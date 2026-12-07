@@ -8,10 +8,10 @@ aliases:
 summary: "教育社会学与批判课程论概念；指将乔治·里兹的麦当劳化理论延伸至教育领域，通过知识单元微型化、考核标准化与教学法预制化，将课程解构为追求短期应试效率的同质化快餐式商品"
 type: concept
 domain: "curriculum"
-related_count: 10
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 7
+related_level: 0
+related_stars: "☆"
+related_color: "#e5e7eb"
 tags:
   - concept/curriculum
   - concept/sociology-of-education
@@ -19,25 +19,22 @@ tags:
   - theme/neoliberalism
 related_concepts:
   - "[[Atomisation of Knowledge and Skills]]"
-  - "[[Technical Rationality]]"
-  - "[[Performance Indicators]]"
-  - "[[New Public Management]]"
-  - "[[Neoliberalism]]"
   - "[[Curricular Form]]"
-related_theories:
-  - "[[Human Capital Theory]]"
+  - "[[Technical Rationality]]"
+  - "[[New Public Management]]"
+  - "[[Institutional Hybridity]]"
+related_theories: []
 related_methods: []
 related_instruments: []
 related_persons: []
 related_facts:
   - "[[PISA]]"
-  - "[[OECD]]"
 related_arguments:
   - "[[Argument_Munch_2014_TCR]]"
 confidence: high
 status: active
 created: 2026-11-21
-updated: 2026-11-21
+updated: 2026-12-07
 ---
 
 ---

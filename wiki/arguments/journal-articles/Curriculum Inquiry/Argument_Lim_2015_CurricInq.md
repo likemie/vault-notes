@@ -51,6 +51,7 @@ related_concepts:
   - "[[Critical Thinking Assessment]]"
 related_theories:
   - "[[Bernstein's Theory of Pedagogic Codes]]"
+  - "[[Paul-Elder Critical Thinking Framework]]"
 related_methods:
   - "[[Purposeful Sampling]]"
   - "[[Case Study]]"
@@ -58,11 +59,10 @@ related_methods:
   - "[[In-depth Interview]]"
 related_instruments: []
 related_persons:
-  - "[[Basil Bernstein]]"
   - "[[Leonel Lim]]"
-  - "[[Michael W. Apple]]"
-  - "[[Richard Paul]]"
+  - "[[Basil Bernstein]]"
   - "[[Matthew Lipman]]"
+  - "[[Richard Paul]]"
   - "[[Karl Popper]]"
 related_facts:
   - "[[Independent Schools Initiative]]"

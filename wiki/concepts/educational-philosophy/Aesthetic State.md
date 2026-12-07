@@ -5,7 +5,7 @@ aliases:
 summary: "席勒历史哲学与审美教育方案中的过渡性政治-审美范畴，最初构想为联结自然国家与道德理想国家的无暴力中介，最终在《审美教育书简》结尾收缩为少数精英的沙龙圈层。"
 type: concept
 domain: "educational-philosophy"
-related_count: 0
+related_count: 8
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -14,10 +14,21 @@ tags:
   - field/political-philosophy
   - theme/aesthetics
   - theme/enlightenment
+related_concepts:
+  - "[[Sense Drive]]"
+  - "[[Play Drive]]"
+  - "[[Aesthetic Semblance]]"
+  - "[[Aesthetic Education]]"
+  - "[[Alienation]]"
+related_theories:
+  - "[[Schiller's Theory of Drives]]"
+related_arguments:
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch03]]"
+  - "[[Argument_Hammermeister_2002_Cambridge]]"
 confidence: high
 status: draft
 created: "2026-11-15"
-updated: 2026-11-28
+updated: 2026-12-07
 ---
 
 ---

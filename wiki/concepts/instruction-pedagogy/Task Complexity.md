@@ -5,19 +5,23 @@ aliases:
 summary: "Visible Learning MetaX 因素任务复杂度的条目，归属教学策略 › 学习意图；目前只收录 MetaX 元分析汇总数据，概念界定待补充。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 0
+related_count: 4
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
 tags:
   - metax
-related_concepts: []
-related_theories: []
+related_concepts:
+  - "[[Working Memory]]"
+  - "[[Direct Instruction]]"
+related_theories:
+  - "[[Cognitive Load Theory]]"
 related_methods: []
 related_instruments: []
 related_persons: []
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Zhang_2022_EPR]]"
 confidence: medium
 status: draft
 created: 2026-10-22

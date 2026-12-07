@@ -31,7 +31,6 @@ related_concepts:
   - "[[Research Utilization]]"
   - "[[School Leadership]]"
   - "[[Tacit Knowledge]]"
-  - "[[Evidence-Based Policy-Making]]"
   - "[[Paradigm]]"
   - "[[Professional Judgment]]"
   - "[[International Education]]"
@@ -85,14 +84,14 @@ sources:
   - "[[sources/Brown_2017_EducRes|Brown_2017_EducRes]]"
 status: draft
 created: 2026-09-15
-updated: 2026-11-20
+updated: 2026-12-07
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Brown_2017_EducRes"
 argument_key: "Argument_Brown_2017_EducRes"
 argument_display_title: "Combining the best of two worlds: A conceptual proposal for evidence-informed school improvement"
 argument_kind: "journal-article"
-argument_related_count: 54
+argument_related_count: 53
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"

@@ -12,7 +12,7 @@ subtype: event
 region: indonesia
 fact_region: "indonesia"
 fact_kind: "event"
-fact_related_count: 7
+fact_related_count: 6
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#fef3c7"
@@ -22,23 +22,22 @@ tags:
   - theme/southeast-asia
   - theme/language-policy
 related_concepts:
+  - "[[Educational Pilgrimage]]"
   - "[[Print-Language]]"
   - "[[Bilingual Intelligentsia]]"
-  - "[[Educational Pilgrimage]]"
   - "[[Horizontal Comradeship]]"
 related_theories:
   - "[[Imagined Community]]"
 related_methods: []
 related_instruments: []
-related_persons:
-  - "[[Benedict Anderson]]"
+related_persons: []
 related_facts: []
 related_arguments:
   - "[[Argument_Anderson_2016_Verso_Ch07]]"
 confidence: high
 status: active
 created: 2026-11-13
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---

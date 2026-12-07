@@ -9,7 +9,7 @@ aliases:
 summary: "国际发展援助中的部门级协调治理机制，旨在整合分散的捐助项目资金并由受援国政府统筹教育部门整体规划与预算支持"
 type: concept
 domain: "comparative-education"
-related_count: 0
+related_count: 5
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -18,10 +18,18 @@ tags:
   - field/comparative-education
   - theme/aid-effectiveness
   - theme/global-governance
+related_concepts:
+  - "[[Country Ownership]]"
+related_facts:
+  - "[[UNICEF]]"
+  - "[[World Bank]]"
+  - "[[Paris Declaration on Aid Effectiveness]]"
+related_arguments:
+  - "[[Argument_McCormick_2012_CER]]"
 confidence: high
 status: active
 created: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---

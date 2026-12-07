@@ -11,14 +11,14 @@ cssclasses:
   - person-page
 nationality: russia
 person_region: "russia"
-person_related_count: 26
+person_related_count: 27
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
 confidence: high
 status: draft
 created: 2026-06-06
-updated: 2026-11-28
+updated: 2026-12-07
 born: "1896"
 died: "1934"
 lifespan: "1896–1934"
@@ -33,8 +33,8 @@ related_concepts:
   - "[[Scaffolding]]"
   - "[[Learner-Centred Education]]"
   - "[[Dialogue in Education]]"
-  - "[[Selective Affinity]]"
   - "[[Theoretical Knowledge]]"
+  - "[[Selective Affinity]]"
   - "[[Discourse]]"
   - "[[Educational Neuroscience]]"
   - "[[Parental Cognitive and Affective Socialization]]"
@@ -58,6 +58,7 @@ related_arguments:
   - "[[Argument_McPhail_2023_JCS]]"
   - "[[Argument_Wang_2025_CE]]"
   - "[[Argument_Li_2012_Cambridge]]"
+  - "[[Argument_Lazonder_2016_RER]]"
   - "[[Argument_Skourdoumbis_2024_AER]]"
 ---
 

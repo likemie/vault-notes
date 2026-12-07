@@ -7,33 +7,19 @@ aliases:
 summary: "Stephen Vaisey 提出的文化社会学理论，引入认知科学双加工视角，调和价值观驱动范式与文化工具箱范式，论证文化在无意识深层驱动行动目的，在有意识浅层提供策略辩护。"
 type: theory
 theory_field: "sociology-of-education"
-theory_related_count: 16
-theory_related_level: 1
-theory_related_stars: "⭐"
-theory_related_color: "#dbeafe"
+theory_related_count: 2
+theory_related_level: 0
+theory_related_stars: "☆"
+theory_related_color: "#e5e7eb"
 tags:
   - dual-process-model
   - cultural-sociology
   - cognitive-sociology
   - paradigm/interpretivist
-related_concepts:
-  - "[[Habitus]]"
-  - "[[Praxis]]"
-  - "[[Goal-Controlled Mode]]"
-  - "[[Intuition-Dependent Mode]]"
-  - "[[Epistemic Stances]]"
-  - "[[Graduation Pathway Typology]]"
-related_theories:
-  - "[[Culture as Toolkit]]"
-  - "[[College Process Model]]"
-related_methods:
-  - "[[Discourse Analysis]]"
-  - "[[Analytic Framework]]"
-related_persons:
-  - "[[Max Weber]]"
-  - "[[Ann Swidler]]"
-  - "[[Pierre Bourdieu]]"
-  - "[[Yajun Zheng]]"
+related_concepts: []
+related_theories: []
+related_methods: []
+related_persons: []
 related_facts: []
 related_arguments:
   - "[[Argument_Zheng_2023_ShanghaiSanlian_Ch02]]"
@@ -41,7 +27,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: "2026-05-08"
-updated: 2026-11-17
+updated: 2026-12-07
 ---
 
 ---

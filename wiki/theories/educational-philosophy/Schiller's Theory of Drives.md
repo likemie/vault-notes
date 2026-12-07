@@ -7,7 +7,7 @@ aliases:
 summary: "席勒改造费希特冲动模型建立的哲学人类学美学理论，以游戏冲动调和感性冲动与形式冲动的对立，将完整人性的复归确立为审美教育的中介根基。"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 18
+theory_related_count: 16
 theory_related_level: 1
 theory_related_stars: "⭐"
 theory_related_color: "#dbeafe"
@@ -22,10 +22,8 @@ related_concepts:
   - "[[Play Drive]]"
   - "[[Aesthetic Education]]"
   - "[[Free Play]]"
-  - "[[Aesthetic Semblance]]"
-  - "[[Aesthetic Autonomy]]"
-  - "[[Alienation]]"
   - "[[Freedom in Appearance]]"
+  - "[[Aesthetic Semblance]]"
 related_theories: []
 related_methods: []
 related_instruments: []
@@ -35,15 +33,15 @@ related_persons:
   - "[[Friedrich Hölderlin]]"
   - "[[Georg Wilhelm Friedrich Hegel]]"
   - "[[Friedrich Schiller]]"
-  - "[[Manfred Frank]]"
   - "[[Herbert Marcuse]]"
+  - "[[Manfred Frank]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch03]]"
 confidence: high
 status: draft
 created: "2026-11-15"
-updated: 2026-11-28
+updated: 2026-12-07
 ---
 
 ---

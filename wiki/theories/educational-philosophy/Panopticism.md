@@ -66,9 +66,9 @@ related_facts:
   - "[[European Commission]]"
 related_arguments:
   - "[[Argument_Terhart_2011_JCS]]"
-  - "[[Argument_Terhart_2014_HolyGrail]]"
   - "[[Argument_Anderson_2016_Verso_Ch10]]"
   - "[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon]]"
+  - "[[Argument_Terhart_2014_HolyGrail]]"
   - "[[Argument_Xie_Li_Huang_2021_GEO]]"
   - "[[Argument_Golovchin_2019_ESC]]"
   - "[[Argument_Johnson_2023_CritEduc]]"

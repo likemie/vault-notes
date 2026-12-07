@@ -18,8 +18,8 @@ tags:
 related_concepts:
   - "[[Sensual Cognition]]"
   - "[[Aesthetic Education]]"
-  - "[[Philosophical Aesthetics]]"
   - "[[Aesthetic Truth]]"
+  - "[[Philosophical Aesthetics]]"
 related_theories: []
 related_methods: []
 related_instruments: []

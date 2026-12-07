@@ -14,9 +14,9 @@ subtype: policy
 region: germany
 fact_region: "germany"
 fact_kind: "policy"
-fact_related_count: 12
-fact_related_level: 1
-fact_related_stars: "⭐"
+fact_related_count: 6
+fact_related_level: 0
+fact_related_stars: "☆"
 fact_related_color: "#dbeafe"
 issuing_organization: "Auswärtiges Amt"
 tags:
@@ -29,28 +29,22 @@ tags:
   - de-risking
   - china-competence
 related_concepts:
-  - "[[China Competence]]"
-  - "[[De-risking]]"
-  - "[[Research Security]]"
-  - "[[Dual-Use Technology]]"
   - "[[Academic Freedom]]"
-  - "[[Knowledge Diplomacy]]"
-  - "[[Academic Risk Aversion]]"
+  - "[[China Competence]]"
+  - "[[Research Security]]"
 related_theories: []
 related_methods: []
 related_instruments: []
 related_persons: []
 related_facts:
-  - "[[Federal Ministry of Education and Research]]"
   - "[[German Academic Exchange Service]]"
-  - "[[Federal Office for Economic Affairs and Export Control]]"
-  - "[[Max Planck Society]]"
+  - "[[Federal Ministry of Education and Research]]"
 related_arguments:
   - "[[Argument_Luo_2026_IFDCK]]"
 confidence: high
 status: active
 created: 2026-11-20
-updated: 2026-11-20
+updated: 2026-12-07
 ---
 
 ---

@@ -35,12 +35,12 @@ related_concepts:
   - "[[Knowledge Exchange]]"
   - "[[Methodological Individualism]]"
   - "[[Self-Improving School System]]"
+  - "[[Document]]"
   - "[[Conceptual, Instrumental, and Symbolic Use of Research]]"
   - "[[Evidence-Informed Practice]]"
   - "[[Activity Traps]]"
   - "[[Dialogue in Education]]"
   - "[[Operationalization]]"
-  - "[[Document]]"
 related_theories:
   - "[[Inquiry Cycle]]"
   - "[[Network Society]]"

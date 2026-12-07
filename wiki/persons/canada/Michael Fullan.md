@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: canada
 person_region: "canada"
-person_related_count: 23
+person_related_count: 26
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -28,8 +28,9 @@ related_concepts:
   - "[[Policy Entrepreneur]]"
   - "[[Educational Management Organisation]]"
   - "[[21st Century Skills and Competencies Discourse]]"
-  - "[[Teacher Collaboration]]"
   - "[[Professional Capital]]"
+  - "[[Teacher Collaboration]]"
+  - "[[Professional Learning Community]]"
   - "[[Co-Design]]"
   - "[[New Public Management]]"
   - "[[Neoliberalism]]"
@@ -37,6 +38,7 @@ related_concepts:
   - "[[Technical Rationality]]"
   - "[[Alienation]]"
   - "[[Cult of the Guru]]"
+  - "[[Second-Order Change]]"
 related_theories:
   - "[[Theory of Change]]"
   - "[[Organizational Culture]]"
@@ -52,10 +54,11 @@ related_facts:
   - "[[CORE Education]]"
 related_arguments:
   - "[[Argument_ONeill_2016_Report]]"
+  - "[[Argument_Rolff_2014_SchoolStructure]]"
   - "[[Argument_Barrenechea_2023_JEC]]"
 status: active
 created: '2026-10-16'
-updated: 2026-11-25
+updated: 2026-12-07
 ---
 
 ---

@@ -16,12 +16,12 @@ tags:
   - theme/aesthetics
   - theme/epistemology
 related_concepts:
-  - "[[Romantic Irony]]"
   - "[[Rhetorical Irony]]"
+  - "[[Romantic Irony]]"
 related_persons:
   - "[[Socrates]]"
-  - "[[Søren Kierkegaard]]"
   - "[[Friedrich Schlegel]]"
+  - "[[Søren Kierkegaard]]"
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch04]]"
 confidence: high

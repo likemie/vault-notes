@@ -9,9 +9,9 @@ subtype: policy
 region: eu
 fact_region: "eu"
 fact_kind: "policy"
-fact_related_count: 23
-fact_related_level: 2
-fact_related_stars: "⭐⭐"
+fact_related_count: 17
+fact_related_level: 1
+fact_related_stars: "⭐"
 fact_related_color: "#dbeafe"
 period: "2002–至今"
 initiator_organization: "[[European Commission]]"
@@ -29,17 +29,11 @@ related_concepts:
   - "[[Open Method of Coordination]]"
   - "[[Competitiveness]]"
   - "[[Lifelong Learning]]"
-  - "[[Discourse]]"
-  - "[[Construct]]"
   - "[[Knowledge-Based Economy]]"
   - "[[Further Education]]"
-  - "[[Paradigm]]"
-  - "[[European Education Space]]"
-  - "[[Operationalization]]"
   - "[[Employability]]"
   - "[[Experimentalist Governance]]"
-related_theories:
-  - "[[Human Capital Theory]]"
+related_theories: []
 related_methods: []
 related_instruments: []
 related_persons: []
@@ -49,15 +43,15 @@ related_facts:
   - "[[Lisbon Strategy]]"
   - "[[Bologna Process]]"
   - "[[European Qualifications Framework]]"
-  - "[[German Dual Education System]]"
   - "[[European Alliance for Apprenticeships]]"
+  - "[[German Dual Education System]]"
 related_arguments:
   - "[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon]]"
   - "[[Argument_Rohde-Liebenau_Graf_2024_EERJ]]"
 confidence: high
 status: completed
 created: 2026-10-28
-updated: 2026-11-21
+updated: 2026-12-07
 ---
 
 ---

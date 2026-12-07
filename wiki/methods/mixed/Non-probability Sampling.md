@@ -26,10 +26,9 @@ related_concepts:
   - "[[Constructivist Paradigm]]"
   - "[[Pragmatic Paradigm]]"
   - "[[Research Purpose]]"
-  - "[[Reliability]]"
   - "[[Gatekeepers]]"
-  - "[[Naturalistic Generalization]]"
   - "[[Rich and Thick Description]]"
+  - "[[Naturalistic Generalization]]"
 related_theories: []
 related_methods:
   - "[[Random Sampling]]"
@@ -41,6 +40,7 @@ related_methods:
   - "[[Survey Research]]"
   - "[[Focus Group]]"
   - "[[Narrative Analysis]]"
+  - "[[Triangulation]]"
   - "[[Convenience Sampling]]"
   - "[[Quota Sampling]]"
   - "[[Purposeful Sampling]]"
@@ -49,11 +49,11 @@ related_methods:
   - "[[Snowball Sampling]]"
   - "[[Volunteer Sampling]]"
   - "[[Theoretical Sampling]]"
-  - "[[Triangulation]]"
   - "[[Randomised Controlled Trials]]"
 related_persons: []
 related_facts: []
 related_arguments:
+  - "[[Argument_Cohen_Manion_Morrison_2011_Routledge]]"
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch08]]"
   - "[[Argument_Hofinghoff_Oliveira_2026_JRMA]]"
 confidence: medium

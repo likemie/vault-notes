@@ -8,7 +8,7 @@ aliases:
 summary: "康德在《判断力批判》中确立的非概念性反思判断，以无利害的快感、主观普遍性、无目的的合目的性与必然共同愉悦界定美，弥合自然必然性与道德自由之间的裂隙。"
 type: concept
 domain: "educational-philosophy"
-related_count: 23
+related_count: 20
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -21,31 +21,28 @@ related_concepts:
   - "[[Free Beauty]]"
   - "[[Adherent Beauty]]"
   - "[[Disinterested Pleasure]]"
-  - "[[Free Play]]"
   - "[[Aesthetic Education]]"
-  - "[[Epoché]]"
+  - "[[World and Earth]]"
   - "[[Philosophical Aesthetics]]"
   - "[[Aesthetic Idea]]"
   - "[[Aesthetic Autonomy]]"
-  - "[[Paradigm]]"
 related_persons:
   - "[[Immanuel Kant]]"
   - "[[Friedrich Schiller]]"
   - "[[Johann Gottlieb Fichte]]"
   - "[[Georg Wilhelm Friedrich Hegel]]"
-  - "[[Friedrich Nietzsche]]"
   - "[[Martin Heidegger]]"
   - "[[Hans-Georg Gadamer]]"
+  - "[[Friedrich Nietzsche]]"
 related_arguments:
-  - "[[Argument_Hammermeister_2002_Cambridge_Ch01]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch02]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch05]]"
-  - "[[Argument_Hammermeister_2002_Cambridge_Ch07]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch09]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch07]]"
 confidence: high
 status: draft
 created: "2026-11-15"
-updated: "2026-11-22"
+updated: 2026-12-07
 ---
 
 ---

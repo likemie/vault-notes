@@ -11,10 +11,10 @@ aliases:
 summary: "18世纪起源于欧洲、19世纪经由法美与拉美跨国流通确立的教师专业化培养专门机构，通过国家垄断资格准入、规范化教学法训练与人道纪律塑造公共教育核心师资"
 type: concept
 domain: "teacher-education"
-related_count: 57
-related_level: 5
-related_stars: "💎⭐⭐"
-related_color: "#fecdd3"
+related_count: 60
+related_level: 6
+related_stars: "💎💎"
+related_color: "#ddd6fe"
 tags:
   - theme/teacher-education
   - theme/comparative-education
@@ -67,6 +67,7 @@ related_persons:
   - "[[Calvin Stowe]]"
   - "[[Jason Beech]]"
   - "[[Alejandro Artopoulos]]"
+  - "[[George Bereday]]"
 related_facts:
   - "[[National Education]]"
   - "[[Guizot Law of 1833]]"
@@ -86,10 +87,12 @@ related_arguments:
   - "[[Argument_Besa_2024_UW]]"
   - "[[Argument_Knogler_2025_BB]]"
   - "[[Argument_Anderson_2016_Verso_Ch07]]"
+  - "[[Argument_Silova_2009_EE]]"
+  - "[[Argument_Terhart_2014_HolyGrail]]"
 confidence: high
 status: completed
 created: 2026-06-07
-updated: 2026-11-23
+updated: 2026-12-07
 ---
 
 ---

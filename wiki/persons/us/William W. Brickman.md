@@ -11,10 +11,10 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 30
-person_related_level: 3
-person_related_stars: "💎"
-person_related_color: "#ede9fe"
+person_related_count: 19
+person_related_level: 1
+person_related_stars: "⭐"
+person_related_color: "#dbeafe"
 born: "1913"
 died: "1986"
 lifespan: "1913–1986"
@@ -26,31 +26,20 @@ tags:
 related_concepts:
   - "[[Primary and Secondary Documents]]"
   - "[[Positivism]]"
-  - "[[Transnational Education]]"
-  - "[[Document]]"
-  - "[[Intercultural Education]]"
   - "[[International Education]]"
-  - "[[Champ]]"
-  - "[[Variable]]"
-  - "[[Typicality]]"
-  - "[[Dissimilar Units]]"
-  - "[[Paradigm]]"
-  - "[[Neoliberalism]]"
-  - "[[Scientific Paradigm]]"
   - "[[Context in Comparative Education]]"
   - "[[The Nation-State as the Unit of Comparison]]"
+  - "[[Scientific Paradigm]]"
 related_theories: []
 related_methods:
   - "[[Historical-Comparative Method]]"
 related_instruments: []
 related_persons:
   - "[[Marc-Antoine Jullien]]"
-  - "[[Friedrich Schneider]]"
-  - "[[Nicholas Hans]]"
-  - "[[Robert Ulich]]"
-  - "[[Andreas Kazamias]]"
-  - "[[Claude A. Eggertsen]]"
   - "[[Isaac Kandel]]"
+  - "[[Andreas Kazamias]]"
+  - "[[Robert Ulich]]"
+  - "[[Claude A. Eggertsen]]"
   - "[[C. Arnold Anderson]]"
   - "[[Harold Noah]]"
   - "[[Max Eckstein]]"
@@ -63,7 +52,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-01
-updated: 2026-11-20
+updated: 2026-12-07
 ---
 
 ---

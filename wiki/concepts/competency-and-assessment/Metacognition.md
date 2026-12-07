@@ -14,9 +14,9 @@ aliases:
 summary: "个体对自己认知过程的意识、评估与主动调节，包括元认知知识与元认知调节两个核心成分。它不仅构成批判性思维与人机协同认识论警觉的防御中介，更是驱动创造性问题解决、策略内化与克服思维定势的核心高阶认知机制。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 96
-related_level: 9
-related_stars: "💎💎💎"
+related_count: 101
+related_level: 10
+related_stars: "💎💎💎⭐"
 related_color: "#ddd6fe"
 tags:
   - theme/metacognition
@@ -74,6 +74,10 @@ related_concepts:
   - "[[Learning Gain]]"
   - "[[Peer Assessment]]"
   - "[[Graphic Organizer]]"
+  - "[[Visible Learning]]"
+  - "[[Three Basic Forms of Instruction]]"
+  - "[[Direct Instruction]]"
+  - "[[Individualised Instruction]]"
   - "[[Construct]]"
   - "[[Domain Specificity]]"
   - "[[Typicality]]"
@@ -88,7 +92,6 @@ related_concepts:
   - "[[Independent Variable]]"
   - "[[Dialogue in Education]]"
   - "[[Algorithmic Bias]]"
-  - "[[Visible Learning]]"
   - "[[Active Learning]]"
   - "[[Epistemic Dependence]]"
 related_theories:
@@ -112,6 +115,7 @@ related_instruments:
   - "[[Motivated Strategies for Learning Questionnaire Critical Thinking Subscale]]"
 related_persons:
   - "[[Alan C. K. Cheung]]"
+  - "[[Hilbert Meyer]]"
   - "[[John Hattie]]"
   - "[[Ewald Terhart]]"
   - "[[Olaf Köller]]"
@@ -125,6 +129,7 @@ related_arguments:
   - "[[Argument_Chen_Cheung_2025_ERR]]"
   - "[[Argument_Du_Yuan_2026_AIS]]"
   - "[[Argument_Kremers_2014_CooperativeLearning]]"
+  - "[[Argument_Meyer_2014_InterpretingData]]"
   - "[[Argument_Cartiff_2021_JEP]]"
   - "[[Argument_Runco_2026_CRJ]]"
   - "[[Argument_Koller_2014_WhatWorks]]"
@@ -133,7 +138,7 @@ related_facts:
 confidence: high
 status: active
 created: 2026-07-01
-updated: 2026-12-03
+updated: 2026-12-07
 ---
 
 > [!def] Metacognition

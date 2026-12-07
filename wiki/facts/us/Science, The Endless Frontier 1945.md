@@ -14,7 +14,7 @@ subtype: event
 region: us
 fact_region: "us"
 fact_kind: "event"
-fact_related_count: 55
+fact_related_count: 54
 fact_related_level: 5
 fact_related_stars: "💎⭐⭐"
 fact_related_color: "#fecdd3"
@@ -29,7 +29,6 @@ related_concepts:
   - "[[Technological Republic]]"
   - "[[Basic-Applied Research Dichotomy]]"
   - "[[Linear Model of Innovation]]"
-  - "[[Genius]]"
   - "[[Paradigm]]"
   - "[[Research Security]]"
   - "[[Reproducibility Crisis]]"
@@ -90,7 +89,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-05-26
-updated: 2026-11-15
+updated: 2026-12-07
 ---
 
 ---

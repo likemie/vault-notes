@@ -35,14 +35,14 @@ related_instruments: []
 related_persons:
   - "[[Georg Wilhelm Friedrich Hegel]]"
   - "[[Moses Mendelssohn]]"
-  - "[[Friedrich Nietzsche]]"
   - "[[Immanuel Kant]]"
+  - "[[Friedrich Nietzsche]]"
 related_facts:
   - "[[Philosophy of Art]]"
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch01]]"
-  - "[[Argument_Hammermeister_2002_Cambridge_Ch02]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch05]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch02]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch07]]"
 confidence: high
 status: active

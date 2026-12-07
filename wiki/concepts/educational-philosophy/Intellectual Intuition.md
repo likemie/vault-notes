@@ -8,10 +8,10 @@ aliases:
 summary: "无需概念中介而直接把握自我事行或绝对者之原初合一的认知能力；在康德处仅属上帝，经费希特与荷尔德林推进后，成为谢林美学中亟待审美直观予以客观化的哲学前提。"
 type: concept
 domain: "educational-philosophy"
-related_count: 9
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 12
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - field/philosophy
   - field/educational-philosophy
@@ -22,6 +22,7 @@ related_concepts:
   - "[[Aesthetic Intuition]]"
   - "[[Document]]"
   - "[[Epoché]]"
+  - "[[Aesthetic Genius]]"
 related_theories:
   - "[[Schelling's Aesthetics]]"
 related_persons:
@@ -29,12 +30,14 @@ related_persons:
   - "[[Johann Gottlieb Fichte]]"
   - "[[Friedrich Wilhelm Joseph Schelling]]"
   - "[[Friedrich Hölderlin]]"
+  - "[[Arthur Schopenhauer]]"
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch04]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch06]]"
 confidence: high
 status: draft
 created: "2026-11-15"
-updated: 2026-11-21
+updated: 2026-12-07
 ---
 
 ---

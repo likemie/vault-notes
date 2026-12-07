@@ -5,7 +5,7 @@ aliases:
 summary: "实证文献中将研究发现转化为采用、调整或避免某种实践的行动建议，用于连接研究结论与政策或教学实践"
 type: concept
 domain: "educational-policy-reform"
-related_count: 15
+related_count: 16
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -15,26 +15,27 @@ tags:
   - evidence-based-education
   - causal-inference
 related_concepts:
-  - "[[Study Population and Sample]]"
-  - "[[Variable]]"
   - "[[Evidence-Based Education]]"
+  - "[[Variable]]"
+  - "[[Study Population and Sample]]"
 related_theories: []
 related_methods:
-  - "[[Trend Study]]"
   - "[[Non-intervention Research]]"
-  - "[[Intervention Research]]"
   - "[[Correlational Research]]"
-  - "[[Qualitative Research]]"
-  - "[[Mixed Methods Research]]"
-  - "[[Multimethod Research]]"
   - "[[Randomised Controlled Trials]]"
   - "[[Random Assignment]]"
   - "[[Experimental Research]]"
+  - "[[Intervention Research]]"
   - "[[Systematic Review]]"
+  - "[[Trend Study]]"
+  - "[[Qualitative Research]]"
+  - "[[Mixed Methods Research]]"
+  - "[[Multimethod Research]]"
 related_persons: []
 related_facts: []
 related_arguments:
   - "[[Argument_Brady_2023_EPR]]"
+  - "[[Argument_Terhart_2018_AllgemeineDidaktik]]"
 confidence: medium
 status: draft
 created: "2026-05-05"

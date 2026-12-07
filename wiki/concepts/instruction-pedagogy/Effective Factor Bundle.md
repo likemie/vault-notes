@@ -8,10 +8,10 @@ aliases:
 summary: "沃尔夫冈·贝伊尔与克劳斯·齐勒在《可见的学习》德译修订版中提出、并由托马斯·克雷默斯系统运用于合作学习分析的教学概念，指具有内在结构关联的多个教学因素通过交互作用产生超越单项效应量机械累加的协同增效整体。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 49
-related_level: 4
-related_stars: "💎⭐"
-related_color: "#fdba74"
+related_count: 52
+related_level: 5
+related_stars: "💎⭐⭐"
+related_color: "#fecdd3"
 tags:
   - instruction/pedagogy
   - visible-learning
@@ -36,11 +36,13 @@ related_concepts:
   - "[[Teacher Collaboration]]"
   - "[[Middle Management in Schools]]"
   - "[[Subject Didactics]]"
+  - "[[Teacher as Activator]]"
+  - "[[Feedback]]"
+  - "[[Teacher Clarity]]"
+  - "[[Direct Instruction]]"
   - "[[Academic Achievement]]"
   - "[[Document]]"
   - "[[Self-reported Grades]]"
-  - "[[Feedback]]"
-  - "[[Teacher Clarity]]"
   - "[[Class Climate Effects]]"
   - "[[Classroom Management]]"
   - "[[Decreasing Disruptive Behavior]]"
@@ -73,10 +75,11 @@ related_arguments:
   - "[[Argument_Beywl_Zierer_2014_TranslationAndRevision]]"
   - "[[Argument_Rolff_2014_SchoolStructure]]"
   - "[[Argument_Terhart_2014_Kallmeyer]]"
+  - "[[Argument_Zierer_2015_KAS]]"
 confidence: high
 status: active
 created: 2026-11-28
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 ---

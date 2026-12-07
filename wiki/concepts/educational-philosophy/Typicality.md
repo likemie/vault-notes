@@ -8,7 +8,7 @@ aliases:
 summary: "格奥尔格·卢卡奇美学中的核心范畴，指在个别与普遍的辩证统一中展现历史客观趋势的艺术呈现方式，以此区分批判性现实主义与琐碎自然主义或现代主义。"
 type: concept
 domain: "educational-philosophy"
-related_count: 0
+related_count: 6
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -16,17 +16,23 @@ tags:
   - field/educational-philosophy
   - theme/aesthetics
   - theme/realism
-related_concepts: []
-related_theories: []
+related_concepts:
+  - "[[Natural Beauty]]"
+  - "[[Mimesis]]"
+related_theories:
+  - "[[Lukács's Aesthetics]]"
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Georg Lukács]]"
+  - "[[Theodor Adorno]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch08]]"
 confidence: high
 status: draft
 created: "2026-11-15"
-updated: 2026-11-15
+updated: 2026-12-07
 ---
 
 ---

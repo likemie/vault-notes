@@ -7,7 +7,7 @@ aliases:
 summary: "将数字设备、网络资源、教师专业发展与学科教学法系统嵌入课堂教学的组织与课程改革。技术融入不同于单一软件干预或孤立设备配发，其评价需区分输入、输出与长短期结果，防范将技术成效狭隘化为短期统考分数的倾向。"
 type: concept
 domain: "educational-technology"
-related_count: 38
+related_count: 35
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -25,12 +25,9 @@ related_concepts:
   - "[[Higher-Order Thinking Skills]]"
   - "[[Academic Achievement]]"
   - "[[Personalized Learning]]"
-  - "[[Formative Assessment]]"
   - "[[Competitiveness]]"
   - "[[Knowledge-Based Economy]]"
   - "[[Alienation]]"
-  - "[[Student Motivation]]"
-  - "[[Homework]]"
   - "[[Man-Computer Symbiosis]]"
   - "[[Generative Artificial Intelligence]]"
   - "[[Cognitive Offloading]]"
@@ -55,8 +52,8 @@ related_persons:
 related_facts:
   - "[[Singapore Ministry of Education]]"
   - "[[Azione LIM]]"
-  - "[[Every Student Succeeds Act]]"
   - "[[Students and Teachers Accessing Tomorrow]]"
+  - "[[Every Student Succeeds Act]]"
   - "[[Thinking Schools, Learning Nation]]"
 related_arguments:
   - "[[Argument_Ross_Morrison_2021_ECNUROE]]"

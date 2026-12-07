@@ -9,7 +9,7 @@ aliases:
 summary: "大学在传统人才培养（第一使命）与科学研究（第二使命）之外承担的创新扩散与经济社会发展职能。涵盖知识交流、技术转移商业化与区域产业服务，历经从19世纪工业服务传统、战后学术脱钩到20世纪末制度化建构的演变，并在当代拓展为兼顾经济商业化与社会创新治理的第四使命。"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 19
+related_count: 12
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -20,33 +20,26 @@ tags:
   - theme/knowledge-exchange
 related_concepts:
   - "[[Knowledge Exchange]]"
+  - "[[Technology Transfer]]"
+  - "[[Fourth Mission of Higher Education]]"
+  - "[[Technology Transfer Office]]"
+  - "[[Innovation Park]]"
   - "[[University-Industry Collaboration]]"
   - "[[Research Universities]]"
-  - "[[Competitiveness]]"
-  - "[[Innovation Park]]"
-  - "[[Fourth Generation University]]"
-  - "[[Discourse]]"
-  - "[[Technology Transfer]]"
-  - "[[University-Based Research Center]]"
-  - "[[Multi-University]]"
-  - "[[Fourth Mission of Higher Education]]"
 related_theories:
   - "[[Systems of Innovation]]"
 related_methods: []
 related_persons: []
 related_facts:
   - "[[Bayh-Dole Act of 1980]]"
-  - "[[National Science Foundation]]"
-  - "[[Engineering Research Centers]]"
   - "[[CHIPS and Science Act]]"
-  - "[[Directorate for Technology, Innovation and Partnerships]]"
 related_arguments:
   - "[[Argument_Ulrichsen_2025_UIR_Evolution]]"
   - "[[Argument_Natario_2025_IndHE]]"
 confidence: high
 status: active
 created: 2026-05-27
-updated: 2026-12-03
+updated: 2026-12-07
 ---
 
 ---

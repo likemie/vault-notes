@@ -9,10 +9,10 @@ aliases:
 summary: "美学史假说，特指现代哲学美学作为弥合科学理性与实践理性断裂的补偿机制而兴起；源自奥多·马夸德对现代性危机的诊断，主张在科学认知无法触及物自体且道德理性空谈善的普遍挫折下，美学在抽象科学理性与具体历史理性之间承担调停与感性补偿功能。"
 type: concept
 domain: "educational-philosophy"
-related_count: 11
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 7
+related_level: 0
+related_stars: "☆"
+related_color: "#e5e7eb"
 tags:
   - theme/aesthetics
   - theme/enlightenment
@@ -22,15 +22,11 @@ related_concepts:
   - "[[Aesthetic Autonomy]]"
   - "[[Aesthetic Education]]"
   - "[[Judgment of Taste]]"
-  - "[[Sensual Cognition]]"
-  - "[[Epistemology]]"
-  - "[[Ontology]]"
 related_theories: []
 related_methods: []
 related_instruments: []
 related_persons:
   - "[[Immanuel Kant]]"
-  - "[[Alexander Gottlieb Baumgarten]]"
   - "[[Friedrich Schiller]]"
 related_facts: []
 related_arguments:
@@ -38,7 +34,7 @@ related_arguments:
 confidence: high
 status: draft
 created: "2026-11-24"
-updated: 2026-11-24
+updated: 2026-12-07
 ---
 
 ---

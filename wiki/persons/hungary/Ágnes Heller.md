@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: hungary
 person_region: "hungary"
-person_related_count: 10
+person_related_count: 11
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -37,13 +37,14 @@ related_instruments: []
 related_persons:
   - "[[Hannah Arendt]]"
   - "[[Georg Lukács]]"
+  - "[[Ágnes Heller]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch06]]"
 confidence: high
 status: draft
 created: 2026-10-08
-updated: 2026-11-15
+updated: 2026-12-07
 ---
 
 ---

@@ -21,11 +21,11 @@ tags:
   - learning-strategies
   - level/k12
 related_concepts:
-  - "[[Practice Testing and Retrieval]]"
-  - "[[Interleaved Practice]]"
-  - "[[Deliberate Practice]]"
   - "[[Working Memory]]"
+  - "[[Interleaved Practice]]"
+  - "[[Practice Testing and Retrieval]]"
   - "[[Illusion of Competence]]"
+  - "[[Deliberate Practice]]"
   - "[[Academic Achievement]]"
   - "[[Visible Learning]]"
 related_theories:

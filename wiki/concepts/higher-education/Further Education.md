@@ -8,7 +8,7 @@ aliases:
 summary: "位于义务教育和正规高等教育之外的中学后非正规教育形态，以非学位证书、职业技能重塑与终身学习为核心，与正规高等教育共同构成后福特经济与跨国产业链协同的技能支柱。"
 type: concept
 domain: "higher-education"
-related_count: 23
+related_count: 27
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Internationalization of Vocational Education]]"
   - "[[Education Going Global]]"
   - "[[Workforce Development]]"
+  - "[[Visible Learning]]"
   - "[[Research Universities]]"
   - "[[Variable]]"
   - "[[Performance Indicators]]"
@@ -36,8 +37,10 @@ related_theories:
   - "[[Human Capital Theory]]"
   - "[[Developmental State]]"
 related_methods:
+  - "[[Meta-analysis]]"
   - "[[Effect Size]]"
-related_persons: []
+related_persons:
+  - "[[Ewald Terhart]]"
 related_facts:
   - "[[EU]]"
   - "[[ASEAN]]"
@@ -47,10 +50,11 @@ related_arguments:
   - "[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon]]"
   - "[[Argument_Gopinathan_2007_GSE]]"
   - "[[Argument_Terhart_2014_HolyGrail]]"
+  - "[[Argument_Hippach-Schneider_Rieder_2022_RCIE]]"
 confidence: high
 status: completed
 created: 2026-05-18
-updated: 2026-11-23
+updated: 2026-12-07
 ---
 
 ---

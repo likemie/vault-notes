@@ -8,10 +8,10 @@ aliases:
 summary: "2011年经合组织釜山高层论坛确立的国际发展合作与跨国政策转移范式，主张摒弃传统西方捐助国附加严苛政治经济条件的单向援助路径，依托主权平等、技术援助与对等知识交流，推动发展中国家之间以及南北国家之间的双向经验转化与制度共创。"
 type: concept
 domain: "comparative-education"
-related_count: 19
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 20
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - concept/cooperation-modality
   - theme/south-south-cooperation
@@ -44,10 +44,11 @@ related_facts:
   - "[[OECD]]"
 related_arguments:
   - "[[Argument_Stone_2020_PolSoc]]"
+  - "[[Argument_Dang_2017_ORE]]"
 confidence: medium
 status: draft
 created: 2026-10-25
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---

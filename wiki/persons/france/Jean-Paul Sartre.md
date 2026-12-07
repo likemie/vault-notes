@@ -9,10 +9,10 @@ cssclasses:
   - person-page
 nationality: france
 person_region: "france"
-person_related_count: 10
-person_related_level: 1
-person_related_stars: "⭐"
-person_related_color: "#dbeafe"
+person_related_count: 6
+person_related_level: 0
+person_related_stars: "☆"
+person_related_color: "#e5e7eb"
 born: "1905"
 died: "1980"
 lifespan: "1905–1980"
@@ -23,18 +23,14 @@ tags:
   - school/existentialism
   - region/france
 related_concepts:
-  - "[[Philosophical Aesthetics]]"
   - "[[Aesthetic Negativity]]"
-  - "[[Culture Industry]]"
 related_theories:
-  - "[[Critical Theory]]"
   - "[[Adorno's Aesthetics]]"
 related_methods: []
 related_instruments: []
 related_persons:
-  - "[[Theodor Adorno]]"
   - "[[Georg Lukács]]"
-  - "[[Walter Benjamin]]"
+  - "[[Theodor Adorno]]"
 related_facts:
   - "[[Aesthetic Theory]]"
 related_arguments:
@@ -42,7 +38,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-17
-updated: 2026-11-17
+updated: 2026-12-07
 ---
 
 ---

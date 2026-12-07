@@ -11,7 +11,7 @@ subtype: program
 region: germany
 fact_region: "germany"
 fact_kind: "program"
-fact_related_count: 5
+fact_related_count: 1
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#ede9fe"
@@ -24,21 +24,17 @@ tags:
   - theme/educational-finance
   - level/primary-secondary
 related_concepts: []
-related_theories:
-  - "[[Educational Governance Framework]]"
+related_theories: []
 related_methods: []
 related_instruments: []
 related_persons: []
-related_facts:
-  - "[[Federal Ministry of Education and Research]]"
-  - "[[Standing Conference of the Ministers of Education and Cultural Affairs]]"
-  - "[[German Dual Education System]]"
+related_facts: []
 related_arguments:
   - "[[Argument_Hippach-Schneider_Rieder_2022_RCIE]]"
 confidence: high
 status: draft
 created: 2026-11-20
-updated: 2026-11-20
+updated: 2026-12-07
 ---
 
 ---

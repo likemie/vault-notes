@@ -13,7 +13,7 @@ subtype: program
 region: china
 fact_region: "china"
 fact_kind: "program"
-fact_related_count: 48
+fact_related_count: 44
 fact_related_level: 4
 fact_related_stars: "💎⭐"
 fact_related_color: "#ede9fe"
@@ -43,8 +43,6 @@ related_concepts:
   - "[[International Education]]"
   - "[[Knowledge Diplomacy]]"
   - "[[Knowledge Power]]"
-  - "[[Engineering Education]]"
-  - "[[Comparative Education as a Cross-Sectional Area]]"
   - "[[Geopolitics]]"
   - "[[Developmentalism]]"
   - "[[Soft Power]]"
@@ -67,8 +65,6 @@ related_facts:
   - "[[University Alliance of the Silk Road]]"
   - "[[Asian Universities Alliance]]"
   - "[[Silk Road Scholarship]]"
-  - "[[ASEAN]]"
-  - "[[World Bank]]"
   - "[[Asia-Africa Growth Corridor]]"
   - "[[Regional University Alliances]]"
 related_arguments:
@@ -77,13 +73,13 @@ related_arguments:
   - "[[Argument_King_2020_ECNUROE]]"
   - "[[Argument_Liu_2025_IndHE]]"
   - "[[Argument_Custer_2021_AidData]]"
+  - "[[Argument_Zhu_Yang_2023_HEP]]"
   - "[[Argument_Zhu_Yang_2025_HE]]"
   - "[[Argument_Wang_Liang_Chen_2025_CES]]"
-  - "[[Argument_Zhu_Yang_2023_HEP]]"
 confidence: high
 status: active
 created: 2026-10-19
-updated: 2026-11-15
+updated: 2026-12-07
 ---
 
 ---

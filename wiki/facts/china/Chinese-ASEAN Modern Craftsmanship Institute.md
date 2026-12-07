@@ -10,7 +10,7 @@ subtype: program
 region: china
 fact_region: "china"
 fact_kind: "program"
-fact_related_count: 14
+fact_related_count: 13
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -30,7 +30,6 @@ related_concepts:
   - "[[Internationalization of Vocational Education]]"
   - "[[Industry-Education Integration Community]]"
   - "[[Emergent Talents]]"
-  - "[[Document]]"
   - "[[Paradigm]]"
 related_theories: []
 related_methods: []
@@ -48,7 +47,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-10-22
-updated: 2026-11-02
+updated: 2026-12-07
 ---
 
 ---

@@ -13,7 +13,7 @@ subtype: event
 region: austria
 fact_region: "austria"
 fact_kind: "event"
-fact_related_count: 9
+fact_related_count: 5
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#fef3c7"
@@ -26,15 +26,11 @@ tags:
   - theme/nationalism
 related_concepts:
   - "[[Official Nationalism]]"
-  - "[[Magyarization]]"
   - "[[Dynastic Realm]]"
-  - "[[Nationalism]]"
 related_theories: []
-related_methods:
-  - "[[Historical-Comparative Method]]"
+related_methods: []
 related_instruments: []
 related_persons:
-  - "[[Benedict Anderson]]"
   - "[[Lajos Kossuth]]"
 related_facts:
   - "[[Magyarization]]"
@@ -43,7 +39,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-11-13
-updated: 2026-11-13
+updated: 2026-12-07
 ---
 
 ---

@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 26
+person_related_count: 20
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -28,24 +28,18 @@ tags:
 related_concepts:
   - "[[Intercultural Education]]"
   - "[[Learnology]]"
-  - "[[Positivism]]"
-  - "[[Paradigm]]"
   - "[[Epistemology]]"
   - "[[Comparative Pedagogy]]"
   - "[[Lifelong Learning]]"
-  - "[[Neoliberalism]]"
   - "[[Creativity]]"
   - "[[Formative Assessment]]"
   - "[[Learner Autonomy]]"
-  - "[[Value Neutrality]]"
   - "[[Champ]]"
   - "[[Intangible Spiritual Forces]]"
   - "[[Protean Episteme]]"
+related_theories:
   - "[[Situative Perspective]]"
-related_theories: []
-related_methods:
-  - "[[Comparative Method]]"
-  - "[[Case Study]]"
+related_methods: []
 related_instruments: []
 related_persons:
   - "[[Robin Alexander]]"
@@ -61,7 +55,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-01
-updated: 2026-11-20
+updated: 2026-12-07
 ---
 
 ---

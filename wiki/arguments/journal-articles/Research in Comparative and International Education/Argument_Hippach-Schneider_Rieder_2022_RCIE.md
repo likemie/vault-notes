@@ -31,6 +31,7 @@ related_concepts:
   - "[[Apprenticeship]]"
   - "[[Triangular Cooperation]]"
   - "[[Lifelong Learning]]"
+  - "[[Berufsprinzip]]"
   - "[[Competitiveness]]"
   - "[[Interactive Whiteboards]]"
   - "[[Blended Learning]]"
@@ -39,15 +40,14 @@ related_concepts:
   - "[[Emergence]]"
   - "[[Institutional Complementarity]]"
   - "[[Employability]]"
-  - "[[Berufsprinzip]]"
 related_theories:
+  - "[[Actor-Centred Institutionalism]]"
   - "[[Educational Governance Framework]]"
   - "[[Varieties of Capitalism]]"
   - "[[Theory of Gradual Institutional Change]]"
   - "[[Theory of Change]]"
   - "[[Neo-Weberian State]]"
   - "[[Path Dependence]]"
-  - "[[Actor-Centred Institutionalism]]"
 related_methods:
   - "[[Documentary Analysis]]"
   - "[[Expert Interview]]"
@@ -62,14 +62,14 @@ related_persons: []
 related_facts:
   - "[[German Dual Education System]]"
   - "[[Swiss Vocational and Professional Education and Training Act]]"
+  - "[[Organisations of the World of Work]]"
   - "[[Federal Institute for Vocational Education and Training]]"
   - "[[Federal Ministry of Education and Research]]"
-  - "[[Standing Conference of the Ministers of Education and Cultural Affairs]]"
   - "[[Kooperationsverbot]]"
-  - "[[Standardberufsbildpositionen]]"
-  - "[[Organisations of the World of Work]]"
-  - "[[Nationaler Bildungsrat]]"
+  - "[[Standing Conference of the Ministers of Education and Cultural Affairs]]"
   - "[[DigitalPakt Schule]]"
+  - "[[Nationaler Bildungsrat]]"
+  - "[[Standardberufsbildpositionen]]"
 related_arguments:
   - "[[Argument_Streeck_Thelen_2005_OUP]]"
 sources:
@@ -77,7 +77,7 @@ sources:
 part_of: ""
 status: draft
 created: 2026-11-20
-updated: 2026-11-21
+updated: 2026-12-07
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Hippach-Schneider_Rieder_2022_RCIE"
@@ -314,7 +314,7 @@ issuing_organization: ""
 ---
 
 > [!sub-claim] 2. 德国不改底层分权框架，通过行业敏捷试验与修宪例外实现渐进修补
-> 德国双元制职教系统受制于科层程序与二元法权隔阂，在系统层面的战略协同成本较高。然而，系统内部行动者通过自下而上的非常规机制弥补了制度刚性，例如金属与电气行业社会伙伴采用敏捷程序联合评估培训大纲、联邦议院设立数字化工作世界中的职业教育与培训调查委员会以凝聚社会共识、以及联邦修改基本法第 104c 条实现专项财政突围。这种通过在既有体制边缘追加例外规则、层叠新协议（Alliance for Initial and Continuing Training）的渐进修补方式，维系了德国技能形成体系在数字时代的整体稳定性（Thelen, 2007）。
+> 德国双元制职教系统受制于科层程序与二元法权隔阂，在系统层面的战略协同成本较高。然而，系统内部行动者通过自下而上的非常规机制弥补了制度刚性，例如金属与电气行业社会伙伴采用敏捷程序联合评估培训大纲、联邦议院设立数字化工作世界中的职业教育与培训调查委员会以凝聚社会共识、以及联邦修改基本法第 104c 条实现专项财政突围。这种通过在既有体制边缘追加例外规则、层叠新协议（Alliance for Initial and Continuing Training）的渐进修补方式，维系了德国技能形成体系在数字时代的整体稳定性（[[Argument_Thelen_2007_RegGov|Thelen, 2007]]）。
 
 > [!feature] 德国职教系统的制度层叠（Institutional Layering）机制（[[Argument_Streeck_Thelen_2005_OUP|Streeck & Thelen, 2005]]）
 > - **软性联盟平台的伞状功能** 2014 年底由联邦政府、各州文教部与四大雇主及工会总会共同签署成立的初等与继续培训联盟（Alliance for Initial and Continuing Training / Allianz für Aus- und Weiterbildung），作为一个超大型公共伞状平台，促成了跨部门数字化培训倡议的松散协调，以此绕开正式法治程序的阻滞。
@@ -340,7 +340,7 @@ issuing_organization: ""
 > | **工会制度权力与政策诉求** | **强共决权与完整职业捍卫者**<br>工会享有法定否决权，坚决捍卫全科[[Berufsprinzip|职业原则]]（Berufsprinzip），抵制模块化削权，倡导设立全国继续培训委员会。 | **弱共决权与咨询建言角色**<br>工会组织（如 Travail.Suisse）在治理机构中席位较少，对行业协会推行的模块化和客制化改革阻击力有限。 |
 > | **公立职业学校之治理地位** | **次等伙伴与行政条块限制**<br>职业学校被视为双元制次等伙伴（Rauner, 2017），教师仅能通过州督导间接表达诉求，软硬件落后于企业车间。 | **次等伙伴与雇主防范阻击**<br>雇主坚决反对将职业学校与教师联合会（BCH）吸纳进入核心决策委员会，学校诉求仅分流至技术咨询论坛。 |
 > | **在岗继续培训法定规制** | **软性战略与劳资成本博弈**<br>依靠软性的《国家继续教育战略》（NWS），企业与工会在带薪进修工时与资金分摊责任上僵持不下。 | **刚性法定义务与公共项目扶持**<br>《联邦继续教育法》（WeBiG Art. 5.2）明确企业促进员工培训的法定义务，digitalinform.swiss 提供公共基金。 |
-> | **系统调适形态与演化机制** | **制度层叠与边际性修宪调适**<br>依靠修改基本法第 104c 条出台数字公约、设立非常规调查委员会与软性联盟，以局部调整实现渐进自我存续（Thelen, 2007）。 | **机制紧密化与多方共识应变**<br>依靠法定的三方紧密合作文化，将技术危机转化为试验项目平台，吸纳苏黎世大都市圈会议等区域行动者敏捷调适（Gonon, 2016a）。 |
+> | **系统调适形态与演化机制** | **制度层叠与边际性修宪调适**<br>依靠修改基本法第 104c 条出台数字公约、设立非常规调查委员会与软性联盟，以局部调整实现渐进自我存续（[[Argument_Thelen_2007_RegGov\|Thelen, 2007]]）。 | **机制紧密化与多方共识应变**<br>依靠法定的三方紧密合作文化，将技术危机转化为试验项目平台，吸纳苏黎世大都市圈会议等区域行动者敏捷调适（Gonon, 2016a）。 |
 
 ---
 

@@ -5,23 +5,28 @@ aliases:
 summary: "视听教学（Audiovisual Instruction）指在课堂教学与学习材料呈现中系统运用音频、图像、影片与多媒体可视化表征支持信息加工的教学方法。Visible Learning MetaX 综合 9 项元分析（487 个效应量）报告其平均效应量为 $d = 0.29$（★★★☆ 加速影响）。"
 type: concept
 domain: "educational-technology"
-related_count: 0
+related_count: 5
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
 tags:
   - metax
-related_concepts: []
-related_theories: []
+related_concepts:
+  - "[[Distance Education]]"
+  - "[[Direct Instruction]]"
+related_theories:
+  - "[[Dual Coding Theory]]"
+  - "[[Cognitive Load Theory]]"
 related_methods: []
 related_instruments: []
 related_persons: []
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Zierer_2015_KAS]]"
 confidence: medium
 status: active
 created: 2026-10-22
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 > [!def] Audiovisual Instruction

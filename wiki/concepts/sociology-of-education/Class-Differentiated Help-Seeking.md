@@ -7,14 +7,14 @@ aliases:
 summary: "不同阶层背景的学生在面对学业困境与制度门槛时，向教师与权威机构求助所展现出的以权利感为导向的主动争取与以受制感为导向的被动回避"
 type: concept
 domain: "sociology-of-education"
-related_count: 15
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 8
+related_level: 0
+related_stars: "☆"
+related_color: "#e5e7eb"
 confidence: high
 status: active
 created: 2026-11-17
-updated: 2026-11-18
+updated: 2026-12-07
 tags:
   - help-seeking
   - social-stratification
@@ -25,26 +25,19 @@ tags:
   - level/higher-ed
 related_concepts:
   - "[[Cultural Capital]]"
-  - "[[Habitus]]"
   - "[[Cultural Mismatch]]"
-  - "[[Cultural Barrier]]"
   - "[[Gatekeepers]]"
-  - "[[First-Generation College Student]]"
-  - "[[Subaltern Cultural Capital]]"
   - "[[Goal-Controlled Mode]]"
   - "[[Intuition-Dependent Mode]]"
-related_theories:
-  - "[[Rational Action Theory]]"
-  - "[[Organizational Culture]]"
+  - "[[Subaltern Cultural Capital]]"
+  - "[[First-Generation College Student]]"
+related_theories: []
 related_methods: []
 related_instruments: []
-related_persons:
-  - "[[Pierre Bourdieu]]"
-  - "[[Yajun Zheng]]"
+related_persons: []
 related_facts: []
 related_arguments:
   - "[[Argument_Zheng_2023_ShanghaiSanlian_Ch06]]"
-  - "[[Argument_Zheng_2023_ShanghaiSanlian]]"
 ---
 
 ---

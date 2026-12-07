@@ -8,9 +8,9 @@ aliases:
 summary: "研究共同体共享的世界观、信念体系与原则集合，涵盖本体论、认识论与方法论承诺，决定何为合法的科学知识；在科学学与社会科学中历经科学革命、实证论战与当代跨学科计量对范式开创成果注意力极化的实证确证。"
 type: concept
 domain: "educational-philosophy"
-related_count: 119
-related_level: 11
-related_stars: "💎💎💎⭐⭐"
+related_count: 120
+related_level: 12
+related_stars: "💎💎💎💎"
 related_color: "#ddd6fe"
 tags:
   - theme/epistemology
@@ -129,10 +129,12 @@ related_arguments:
   - "[[Argument_Wang_Barabasi_2021_Cambridge_Unit07]]"
   - "[[Argument_Fortunato_2018_Science]]"
   - "[[Argument_Segerholm_Lindgren_Novak_2022_SJER]]"
+  - "[[Argument_Brugelmann_2014_LocalPractice]]"
   - "[[Argument_Grek_2009_JEdPolicy]]"
   - "[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon]]"
   - "[[Argument_Ertl_2006_ORE]]"
   - "[[Argument_Lin_2023_SciData]]"
+  - "[[Argument_Terhart_2018_AllgemeineDidaktik]]"
   - "[[Argument_Chou_Demiryol_2024_HE]]"
   - "[[Argument_Chen_2025_HSSC]]"
   - "[[Argument_Haubrock_2026_NHB]]"
@@ -141,7 +143,6 @@ related_arguments:
   - "[[Argument_Larsen_2019_EducSci]]"
   - "[[Argument_Barrenechea_2023_JEC]]"
   - "[[Argument_Gopinathan_2007_GSE]]"
-  - "[[Argument_Brugelmann_2014_LocalPractice]]"
 confidence: high
 status: active
 created: 2026-06-13

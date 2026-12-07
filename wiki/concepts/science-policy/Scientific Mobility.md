@@ -19,7 +19,6 @@ tags:
   - theme/scientific-career
   - theme/academic-mobility
 related_concepts:
-  - "[[Scientific Hegemony]]"
   - "[[Academic Inbreeding]]"
   - "[[Postdoctoral Pileup]]"
   - "[[Early-Career Researchers]]"
@@ -34,6 +33,7 @@ related_concepts:
   - "[[Document]]"
   - "[[Variable]]"
   - "[[Study Abroad]]"
+  - "[[Scientific Hegemony]]"
   - "[[Matthew Effect in Academia]]"
   - "[[International Education Hubs]]"
   - "[[Internationalization of Higher Education]]"

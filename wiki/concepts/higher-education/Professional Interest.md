@@ -8,7 +8,7 @@ aliases:
 summary: "个体对特定学科专业领域长期稳定的内在价值认同、深层探究热情与求知定向，兼具超越情境刺激的认知坚守与学术抱负，构成拔尖创新人才从事深层次知识创造的核心内在动力。"
 type: concept
 domain: "higher-education"
-related_count: 27
+related_count: 28
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -26,7 +26,6 @@ related_concepts:
   - "[[Knowledge Production]]"
   - "[[Heterogeneity]]"
   - "[[Early-Career Researchers]]"
-  - "[[Genius]]"
   - "[[Variable]]"
   - "[[Doctoral Dissertation]]"
   - "[[Mentorship]]"
@@ -49,12 +48,14 @@ related_persons:
 related_facts: []
 related_arguments:
   - "[[Argument_Zhang_Zhao_2026_EDR]]"
-  - "[[Argument_Mo_2026_BNSFC]]"
   - "[[Argument_Zheng_2023_ShanghaiSanlian_Ch03]]"
+  - "[[Argument_Mo_2026_BNSFC]]"
+  - "[[Argument_Zheng_2023_ShanghaiSanlian_Ch04]]"
+  - "[[Argument_Zheng_2023_ShanghaiSanlian]]"
 confidence: high
 status: active
 created: 2026-11-04
-updated: 2026-11-17
+updated: 2026-12-07
 ---
 
 ---

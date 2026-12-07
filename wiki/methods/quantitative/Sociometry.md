@@ -21,8 +21,8 @@ related_concepts:
   - "[[Unit of Analysis]]"
   - "[[Epistemology]]"
 related_methods:
-  - "[[Qualitative Interview]]"
   - "[[Network Analysis]]"
+  - "[[Qualitative Interview]]"
   - "[[Accounts]]"
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch22]]"

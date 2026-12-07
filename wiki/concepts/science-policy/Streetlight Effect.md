@@ -8,10 +8,10 @@ aliases:
 summary: "描述科研人员、资助体制与政策评估在数据可得性与量化指标驱动下，系统性过度聚集于已被照亮的易测成熟领域，进而忽视处于幽暗未测处的重大前沿或不可度量价值的认知与制度偏误机制。"
 type: concept
 domain: "science-policy"
-related_count: 18
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 9
+related_level: 0
+related_stars: "☆"
+related_color: "#e5e7eb"
 tags:
   - theme/science-policy
   - theme/sociology-of-science
@@ -19,26 +19,17 @@ tags:
   - theme/epistemology
   - theme/educational-policy
 related_concepts:
-  - "[[Data Infrastructure]]"
-  - "[[Document]]"
-  - "[[Knowledge Production]]"
   - "[[Publication Bias]]"
-  - "[[Research Problem]]"
-  - "[[Cumulative Innovation]]"
   - "[[Goodhart's Law]]"
-  - "[[Alienation]]"
   - "[[Preregistration]]"
-  - "[[Paradigm]]"
+  - "[[Knowledge Production]]"
   - "[[Visible Learning]]"
-  - "[[Academic Achievement]]"
   - "[[Empirische Unterrichtsforschung]]"
-related_theories:
-  - "[[Path Dependence]]"
-related_methods:
-  - "[[Journal Impact Factor]]"
+  - "[[Academic Achievement]]"
+related_theories: []
+related_methods: []
 related_instruments: []
-related_persons:
-  - "[[Ewald Terhart]]"
+related_persons: []
 related_facts: []
 related_arguments:
   - "[[Argument_Liu_2023_NHB]]"
@@ -46,7 +37,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-11-02
-updated: 2026-11-23
+updated: 2026-12-07
 ---
 
 ---

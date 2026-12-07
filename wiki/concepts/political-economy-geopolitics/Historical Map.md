@@ -8,7 +8,7 @@ aliases:
 summary: "19世纪后期欧洲殖民者与本土统治者创制的编年制图技术，通过将现代排他性几何疆界逆向投影至古代历史，为现代国家领土建构自传式政治叙事。历史地图消除了殖民征服与现代划界的历史断裂，赋予领土深厚的时间纵深，成为后殖民国家论证其领土完整与古老主权的核心依据。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 13
+related_count: 14
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -37,10 +37,11 @@ related_facts:
   - "[[National Education]]"
 related_arguments:
   - "[[Argument_Anderson_2016_Verso_Ch10]]"
+  - "[[Argument_Anderson_2016_Verso]]"
 confidence: high
 status: active
 created: 2026-11-13
-updated: 2026-11-13
+updated: 2026-12-07
 ---
 
 ---

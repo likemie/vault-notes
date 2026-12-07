@@ -11,7 +11,7 @@ subtype: event
 region: asia
 fact_region: "asia"
 fact_kind: "event"
-fact_related_count: 25
+fact_related_count: 21
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#fef3c7"
@@ -24,16 +24,12 @@ tags:
   - knowledge-economy
   - regionalism
 related_concepts:
-  - "[[Knowledge-Based Economy]]"
   - "[[Ability-Driven Education]]"
-  - "[[Higher-Order Thinking Skills]]"
+  - "[[Knowledge-Based Economy]]"
   - "[[Tactical Marketisation]]"
-  - "[[Neoliberalism]]"
   - "[[State Educational Sovereignty]]"
 related_theories:
   - "[[Developmental State]]"
-  - "[[Human Capital Theory]]"
-  - "[[Dependency Theory]]"
   - "[[Comparative Regionalism]]"
 related_methods: []
 related_instruments: []
@@ -44,21 +40,21 @@ related_facts:
   - "[[World Bank]]"
   - "[[Economic Review Committee 2002]]"
   - "[[Manpower 21]]"
-  - "[[Specialised Independent Schools]]"
-  - "[[Integrated Programme]]"
-  - "[[Thinking Schools, Learning Nation]]"
   - "[[ASEAN]]"
   - "[[ASEAN Education Ministers Meeting]]"
+  - "[[Thinking Schools, Learning Nation]]"
+  - "[[Specialised Independent Schools]]"
+  - "[[Integrated Programme]]"
 related_arguments:
   - "[[Argument_Gopinathan_2007_GSE]]"
   - "[[Argument_Dang_2017_ORE]]"
-  - "[[Argument_Murray_Moxon-Browne_2013_JCMS]]"
   - "[[Argument_Mahoney_Thelen_2009_Gradual_Institutional_Change]]"
+  - "[[Argument_Murray_Moxon-Browne_2013_JCMS]]"
   - "[[Argument_Yan_2025_JCS]]"
 confidence: high
 status: completed
 created: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---

@@ -10,7 +10,7 @@ aliases:
 summary: "指学术成果在经历发表初期的迅速上升与随后长期的关注衰退后，因外部重大实验突破、新学科诞生或新范式重振而迎来爆发性二次引用的非典型引文动力学现象。巴丁等人的BCS超导理论是典型代表（发表获诺奖后于1985年触底，1986年因高温超导发现迎来第二峰）；综合期刊中此类非典型成果占比超7%，扩展双峰WSB模型可有效预测约90%的案例（Wang & Barabási, 2021）。"
 type: concept
 domain: "science-policy"
-related_count: 14
+related_count: 13
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -29,7 +29,6 @@ related_concepts:
 related_theories: []
 related_methods:
   - "[[Effect Size]]"
-  - "[[Participatory Research]]"
 related_instruments: []
 related_persons:
   - "[[Dashun Wang]]"
@@ -43,7 +42,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-11-02"
-updated: 2026-11-11
+updated: 2026-12-07
 ---
 
 ---

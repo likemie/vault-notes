@@ -7,9 +7,9 @@ title: "Argument_Terhart_2018_AllgemeineDidaktik"
 argument_key: "Argument_Terhart_2018_AllgemeineDidaktik"
 argument_display_title: "Allgemeine Didaktik und Unterrichtstheorie im deutschsprachigen Raum: Beobachtungen und Einordnungen"
 argument_kind: "book-chapter"
-argument_related_count: 38
-argument_related_level: 3
-argument_related_stars: "💎"
+argument_related_count: 41
+argument_related_level: 4
+argument_related_stars: "💎⭐"
 argument_related_color: "#fef3c7"
 authors:
   - "[[Ewald Terhart|Terhart, E.]]"
@@ -32,9 +32,11 @@ tags:
   - region/germany
 related_concepts:
   - "[[Empirische Unterrichtsforschung]]"
+  - "[[Competence-Oriented Teaching]]"
   - "[[Didaktik]]"
   - "[[Paradigm]]"
   - "[[Subject Didactics]]"
+  - "[[Instructional Psychology]]"
   - "[[Academic Achievement]]"
   - "[[Alienation]]"
   - "[[Bildung]]"
@@ -50,6 +52,7 @@ related_concepts:
   - "[[Class Size]]"
   - "[[Champ]]"
   - "[[International Education]]"
+  - "[[General Subject Didactics]]"
   - "[[Comparative Pedagogy]]"
   - "[[Variable]]"
   - "[[Recommendations for Practice]]"

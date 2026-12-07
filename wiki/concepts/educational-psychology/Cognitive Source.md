@@ -7,7 +7,7 @@ aliases:
 summary: "母亲引导儿童思考学习时所依赖的认知框架与合法性资源，通常表现为心智来源或学习美德来源等不同文化取向。"
 type: concept
 domain: "educational-psychology"
-related_count: 0
+related_count: 7
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -17,13 +17,20 @@ tags:
   - method/discourse-analysis
   - region/east-asia
   - region/western
-related_concepts: []
+related_concepts:
+  - "[[Learning Virtues]]"
+  - "[[Socratic Tutoring Style]]"
+  - "[[Confucian Tutoring Style]]"
+  - "[[Benevolence]]"
+  - "[[Pride in Learning]]"
 related_theories: []
-related_methods: []
+related_methods:
+  - "[[Discourse Analysis]]"
 related_instruments: []
 related_persons: []
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Li_2012_Cambridge]]"
 confidence: medium
 status: active
 created: 2026-05-24

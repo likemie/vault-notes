@@ -6,7 +6,7 @@ aliases:
 summary: "在认知负荷理论中，随着学习者领域专业知识水平提升，样例学习等高指导教学法的优势逐渐减弱、消失并最终反转为问题解决占优的交互效应。"
 type: concept
 domain: "learning-science-cognitive-science"
-related_count: 0
+related_count: 6
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -14,13 +14,19 @@ tags:
   - concept/cognitive-science
   - theory/learning-science
   - theme/instructional-design
-related_concepts: []
-related_theories: []
-related_methods: []
+related_concepts:
+  - "[[Worked Examples]]"
+  - "[[Problem Solving]]"
+  - "[[Working Memory]]"
+related_theories:
+  - "[[Cognitive Load Theory]]"
+related_methods:
+  - "[[Factorial Design]]"
 related_instruments: []
 related_persons: []
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Zhang_2022_EPR]]"
 confidence: medium
 status: draft
 created: 2026-12-07

@@ -12,10 +12,10 @@ subtype: organization
 region: eu
 fact_region: "eu"
 fact_kind: "organization"
-fact_related_count: 51
-fact_related_level: 5
-fact_related_stars: "💎⭐⭐"
-fact_related_color: "#fecdd3"
+fact_related_count: 46
+fact_related_level: 4
+fact_related_stars: "💎⭐"
+fact_related_color: "#dcfce7"
 org_type: supranational
 headquarters: "布鲁塞尔（比利时）"
 established: 1993
@@ -32,7 +32,6 @@ related_concepts:
   - "[[Subsidiarity Principle]]"
   - "[[Student Mobility]]"
   - "[[Open Method of Coordination]]"
-  - "[[Competitiveness]]"
   - "[[Knowledge-Based Economy]]"
   - "[[Lifelong Learning]]"
   - "[[21st Century Skills and Competencies Discourse]]"
@@ -40,11 +39,8 @@ related_concepts:
   - "[[Academic Attrition]]"
   - "[[Peer Pressure]]"
   - "[[Policy Network]]"
-  - "[[Early-Career Researchers]]"
-  - "[[Transnational Education]]"
-  - "[[European Education Space]]"
-  - "[[Governing by Numbers]]"
   - "[[Neoliberalism]]"
+  - "[[European Education Space]]"
   - "[[Champ]]"
   - "[[Document]]"
   - "[[Knowledge Mediation]]"
@@ -61,16 +57,15 @@ related_facts:
   - "[[Eurydice]]"
   - "[[Erasmus Programme]]"
   - "[[Lisbon Strategy]]"
-  - "[[OECD]]"
   - "[[European Education Area]]"
   - "[[EU Skills Agenda]]"
   - "[[European Semester]]"
   - "[[Coreper]]"
+  - "[[OECD]]"
   - "[[European Qualifications Framework]]"
   - "[[European Standards and Guidelines]]"
   - "[[EU Evidence-Informed Education Policy Initiatives]]"
   - "[[Evidence Network]]"
-  - "[[Horizon Europe]]"
   - "[[National Education]]"
   - "[[Marie Skłodowska-Curie Actions]]"
   - "[[Education and Training 2020]]"
@@ -78,17 +73,17 @@ related_arguments:
   - "[[Argument_Beech_2009_GlobalGarden]]"
   - "[[Argument_Grek_2009_JEdPolicy]]"
   - "[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon]]"
+  - "[[Argument_Silova_2009_EE]]"
   - "[[Argument_Pellegrini_2021_ECNUROE]]"
   - "[[Argument_Rambla_2022_Springer]]"
   - "[[Argument_Alexiadou_Rambla_2023_EERJ]]"
-  - "[[Argument_Sobe_Fischer_2009_MobilityMigration]]"
   - "[[Argument_Dang_2017_ORE]]"
   - "[[Argument_Haubrock_2026_NHB]]"
-  - "[[Argument_Silova_2009_EE]]"
+  - "[[Argument_Sobe_Fischer_2009_MobilityMigration]]"
 confidence: high
 status: active
 created: 2026-10-16
-updated: 2026-11-20
+updated: 2026-12-07
 ---
 
 ---

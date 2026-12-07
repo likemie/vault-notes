@@ -29,9 +29,9 @@ related_methods: []
 related_instruments: []
 related_persons:
   - "[[Friedrich Hölderlin]]"
+  - "[[Friedrich Wilhelm Joseph Schelling]]"
   - "[[Johann Gottlieb Fichte]]"
   - "[[Dieter Henrich]]"
-  - "[[Friedrich Wilhelm Joseph Schelling]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch04]]"

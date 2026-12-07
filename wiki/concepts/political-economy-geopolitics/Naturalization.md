@@ -11,7 +11,7 @@ aliases:
 summary: "本尼迪克特·安德森界定的政治文化与法理构念，包含正向的主权法律归化与后革命政权对古代王朝的逆向自然化双重机制：前者指民族构想于语言文化而非生物血统，在法理上确立接纳外来者融入的制度入口，解构生物种族主义；后者揭示后革命政权领导层为继承旧国家机器与宫殿中枢，将前现代专制君主追认为国民先祖，将古老王朝自然化为国家合法性权标，进而诱发国家马基雅维利主义。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 18
+related_count: 13
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -20,18 +20,13 @@ tags:
   - theme/citizenship
   - political-philosophy
 related_concepts:
-  - "[[Construct]]"
-  - "[[Open-Mindedness]]"
-  - "[[Determinism]]"
-  - "[[Paradigm]]"
-  - "[[Inclusive Education]]"
   - "[[Nationalism]]"
-  - "[[Colonial Racism]]"
-  - "[[Horizontal Comradeship]]"
-  - "[[Print-Language]]"
   - "[[Official Nationalism]]"
   - "[[Dynastic Realm]]"
   - "[[Chancellory War]]"
+  - "[[Colonial Racism]]"
+  - "[[Horizontal Comradeship]]"
+  - "[[Print-Language]]"
 related_theories:
   - "[[Imagined Community]]"
 related_persons:
@@ -44,7 +39,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-13
-updated: 2026-11-13
+updated: 2026-12-07
 ---
 
 ---

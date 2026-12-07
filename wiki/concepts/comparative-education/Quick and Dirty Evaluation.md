@@ -8,7 +8,7 @@ aliases:
 summary: "国际发展援助与教育咨询中的批判性构念，指代外部顾问在缺乏扎实理论根基、语言文化储备与深层田野沉浸的情况下开展的仓促调查；此类评估容易沦为出资方政策偏好的注脚并忽视微观实践者的诉求。"
 type: concept
 domain: "comparative-education"
-related_count: 0
+related_count: 7
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -18,17 +18,24 @@ tags:
   - evaluation-methodology
   - qualitative-research
   - policy-analysis
-related_concepts: []
+related_concepts:
+  - "[[Development Expert]]"
 related_theories: []
-related_methods: []
+related_methods:
+  - "[[Vertical Case Study]]"
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Michael Crossley]]"
+  - "[[Joel Samoff]]"
+  - "[[Frances Vavrus]]"
+  - "[[Lesley Bartlett]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Vavrus_2006_CICE]]"
 confidence: high
 status: draft
 created: 2026-11-20
-updated: 2026-11-20
+updated: 2026-12-07
 ---
 
 ---

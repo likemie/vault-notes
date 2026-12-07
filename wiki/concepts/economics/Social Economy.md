@@ -8,7 +8,7 @@ aliases:
 summary: "以满足社会成员或社区公共需求为优先目标、遵循民主自治与互助原则、并将盈余主要再投资于社会使命的经济组织集合，涵盖合作社、互助社、协会、基金会与社会企业；在区域治理与高等教育中构成应用型高校履行第四使命与赋权人口萎缩边缘地区的关键合作载体。"
 type: concept
 domain: "economics"
-related_count: 6
+related_count: 4
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -20,8 +20,6 @@ tags:
 related_concepts:
   - "[[Social Innovation Ecosystem]]"
   - "[[Fourth Mission of Higher Education]]"
-  - "[[Innovation Ecosystem]]"
-  - "[[Public-Private Partnership]]"
 related_theories: []
 related_methods: []
 related_instruments: []
@@ -33,7 +31,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---

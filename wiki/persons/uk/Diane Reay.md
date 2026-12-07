@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 0
+person_related_count: 7
 person_related_level: 0
 person_related_stars: "☆"
 person_related_color: "#e5e7eb"
@@ -25,17 +25,24 @@ tags:
   - higher-education
   - educational-inequality
   - region/uk
-related_concepts: []
+related_concepts:
+  - "[[Habitus]]"
+  - "[[Cultural Capital]]"
+  - "[[Educational Expectations]]"
+  - "[[Hopelessness in Schooling]]"
 related_theories: []
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Pierre Bourdieu]]"
+  - "[[Stephen Ball]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Xie_2017_PKUER]]"
 confidence: high
 status: draft
 created: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---

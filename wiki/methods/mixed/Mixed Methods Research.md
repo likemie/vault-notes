@@ -9,7 +9,7 @@ summary: "结合量化与质性数据并通过特定设计进行系统整合的�
 type: method
 method_type: mixed
 method_family: "mixed"
-method_related_count: 72
+method_related_count: 73
 method_related_level: 7
 method_related_stars: "💎💎⭐"
 method_related_color: "#fef3c7"
@@ -97,11 +97,12 @@ related_arguments:
   - "[[Argument_Metli_2022_IJEdReform]]"
   - "[[Argument_Bergeron_2015_TeachingTOK]]"
   - "[[Argument_Barrenechea_2023_JEC]]"
+  - "[[Argument_Hofinghoff_Oliveira_2026_JRMA]]"
 related_instruments: []
 confidence: high
 status: active
 created: 2026-06-14
-updated: 2026-12-03
+updated: 2026-12-07
 ---
 
 ---

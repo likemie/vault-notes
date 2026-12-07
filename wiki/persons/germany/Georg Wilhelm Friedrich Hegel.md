@@ -9,10 +9,10 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 48
-person_related_level: 4
-person_related_stars: "💎⭐"
-person_related_color: "#fce7f3"
+person_related_count: 33
+person_related_level: 3
+person_related_stars: "💎"
+person_related_color: "#ede9fe"
 born: 1770
 died: 1831
 lifespan: "1770–1831"
@@ -20,7 +20,6 @@ tags:
   - person/philosopher
   - region/germany
 related_concepts:
-  - "[[Grandes Ecoles]]"
   - "[[Bildung]]"
   - "[[Sittlichkeit]]"
   - "[[Empty Knower]]"
@@ -30,29 +29,16 @@ related_concepts:
   - "[[Epistemology]]"
   - "[[Ontology]]"
   - "[[Disciplina and Doctrina]]"
+  - "[[Philosophical Aesthetics]]"
   - "[[Absolute Spirit]]"
-  - "[[International Education]]"
-  - "[[International Baccalaureate]]"
-  - "[[Horizontal Comradeship]]"
-  - "[[Positivism]]"
-  - "[[Geisteswissenschaften]]"
-  - "[[End of Art]]"
-  - "[[Aesthetic Autonomy]]"
-  - "[[Aesthetics of Ugliness]]"
-  - "[[Romantic Irony]]"
-  - "[[Paideia]]"
-  - "[[Print-Capitalism]]"
-  - "[[The Sublime]]"
-  - "[[Critical Pedagogy]]"
-  - "[[Heterogeneity]]"
   - "[[Resonant Oscillation]]"
+  - "[[End of Art]]"
+  - "[[Aesthetics of Ugliness]]"
   - "[[Mimesis]]"
-  - "[[Kunstformen]]"
 related_theories:
   - "[[Phenomenology]]"
   - "[[Imagined Community]]"
   - "[[Hegel's Aesthetics]]"
-  - "[[Critical Theory]]"
 related_methods:
   - "[[Memos]]"
 related_instruments: []
@@ -60,13 +46,11 @@ related_persons:
   - "[[Friedrich Hölderlin]]"
   - "[[Friedrich Wilhelm Joseph Schelling]]"
   - "[[Johann Gottlieb Fichte]]"
-  - "[[Benedict Anderson]]"
-  - "[[Hans-Georg Gadamer]]"
-  - "[[Arthur Danto]]"
-  - "[[Karl Rosenkranz]]"
   - "[[Immanuel Kant]]"
   - "[[Karl Wilhelm Ferdinand Solger]]"
+  - "[[Benedict Anderson]]"
   - "[[Baruch Spinoza]]"
+  - "[[Karl Rosenkranz]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Cole_2005_JRIE]]"
@@ -74,10 +58,11 @@ related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch05]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch04]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch02]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch08]]"
 confidence: high
 status: active
 created: 2026-08-12
-updated: 2026-11-24
+updated: 2026-12-07
 ---
 
 ---

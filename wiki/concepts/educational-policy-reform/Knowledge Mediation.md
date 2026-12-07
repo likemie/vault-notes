@@ -61,7 +61,6 @@ related_theories:
   - "[[Research Knowledge Mobilisation Model]]"
 related_methods:
   - "[[Systematic Review]]"
-  - "[[Effect Size]]"
 related_persons:
   - "[[Ben Levin]]"
   - "[[David C. Mowery]]"
@@ -79,6 +78,7 @@ related_arguments:
   - "[[Argument_Burns_Schuller_2022_BrokerageAgencies]]"
   - "[[Argument_Manitius_vanHolt_2019_BzS]]"
   - "[[Argument_DeJong_2026_SHE]]"
+  - "[[Argument_Hofinghoff_Oliveira_2026_JRMA]]"
   - "[[Argument_Campbell_2026_JPCC]]"
   - "[[Argument_Stone_2020_PolSoc]]"
   - "[[Argument_Fabrizio_Mowery_2005_REI]]"

@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: netherlands
 person_region: "netherlands"
-person_related_count: 43
+person_related_count: 44
 person_related_level: 4
 person_related_stars: "💎⭐"
 person_related_color: "#fce7f3"
@@ -69,6 +69,7 @@ related_facts:
   - "[[PISA]]"
 related_arguments:
   - "[[Argument_Biesta_2010_SPE]]"
+  - "[[Argument_Terhart_2018_AllgemeineDidaktik]]"
   - "[[Argument_Deng_2016_CE]]"
   - "[[Argument_Rømer_2018_EPT]]"
   - "[[Argument_Wrigley_2019_ERE]]"

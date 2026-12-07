@@ -8,7 +8,7 @@ aliases:
 summary: "1990 年代初全球教育治理发生的关键范式转向，指经合组织等超国家机构放弃传统尊重各国历史制度独特性、依赖个案定性协商的国别审议模式，全面转向以标准化、大样本、跨国可比量化指标（INES、PISA、TALIS）为基准的横向联赛测评模式"
 type: concept
 domain: "comparative-education"
-related_count: 36
+related_count: 37
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -61,10 +61,11 @@ related_arguments:
   - "[[Argument_Steiner-Khamsi_2024_CE]]"
   - "[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy]]"
   - "[[Argument_Xie_Li_Huang_2021_GEO]]"
+  - "[[Argument_Barrenechea_2023_JEC]]"
 confidence: high
 status: active
 created: 2026-10-22
-updated: 2026-11-10
+updated: 2026-12-07
 ---
 
 ---

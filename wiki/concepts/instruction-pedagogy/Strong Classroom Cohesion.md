@@ -5,24 +5,32 @@ aliases:
 summary: "班级内部同伴间与师生间所形成的团结归属感及支持性工作氛围，是维持积极课堂气候的关键因素。它在合作学习与同伴互助中得到促进，但其学习效能的实现以先期建立良好的师生关系为前提条件。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 0
+related_count: 8
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
 tags:
   - metax
   - theme/classroom-climate
-related_concepts: []
+related_concepts:
+  - "[[Cooperative Learning]]"
+  - "[[Peer-Supported Learning]]"
+  - "[[Reciprocal Teaching]]"
+  - "[[Student-Teacher Relationship]]"
+  - "[[Classroom Management]]"
+  - "[[Visible Learning]]"
 related_theories: []
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[John Hattie]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Kremers_2014_CooperativeLearning]]"
 confidence: medium
 status: active
 created: 2026-10-22
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 > [!def] Strong Classroom Cohesion

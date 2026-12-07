@@ -10,9 +10,9 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 20
-fact_related_level: 2
-fact_related_stars: "⭐⭐"
+fact_related_count: 16
+fact_related_level: 1
+fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
 org_type: legislature
 headquarters: "Washington, D.C., United States"
@@ -33,26 +33,22 @@ related_methods: []
 related_instruments: []
 related_persons: []
 related_facts:
-  - "[[Bayh-Dole Act of 1980]]"
-  - "[[National Defense Education Act of 1958]]"
-  - "[[National Strategy on Microelectronics Research]]"
-  - "[[Advanced Technology Program]]"
-  - "[[National Institutes of Health]]"
-  - "[[Every Student Succeeds Act]]"
-  - "[[Sputnik Shock 1957]]"
-  - "[[CHIPS and Science Act]]"
   - "[[House Committee on Education and the Workforce]]"
+  - "[[National Defense Education Act of 1958]]"
+  - "[[Bayh-Dole Act of 1980]]"
+  - "[[Every Student Succeeds Act]]"
+  - "[[CHIPS and Science Act]]"
 related_arguments:
   - "[[Argument_Block_2008_PS]]"
-  - "[[Argument_Serpell_2020_EducPsychol]]"
-  - "[[Argument_Stephan_2013_NBER]]"
-  - "[[Argument_NSTC_2024_MicroelectronicsResearch]]"
-  - "[[Argument_Ginsberg_2024_EducPolicy]]"
   - "[[Argument_Silova_2009_EE]]"
+  - "[[Argument_Stephan_2013_NBER]]"
+  - "[[Argument_Ginsberg_2024_EducPolicy]]"
+  - "[[Argument_Serpell_2020_EducPsychol]]"
+  - "[[Argument_NSTC_2024_MicroelectronicsResearch]]"
 confidence: high
 status: active
 created: 2026-10-26
-updated: 2026-11-20
+updated: 2026-12-07
 ---
 
 ---

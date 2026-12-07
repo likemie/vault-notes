@@ -21,9 +21,9 @@ tags:
 related_concepts:
   - "[[Habitus]]"
   - "[[Champ]]"
+  - "[[Cultural Barrier]]"
   - "[[Intuition-Dependent Mode]]"
   - "[[Habitus Divided Against Itself]]"
-  - "[[Cultural Barrier]]"
   - "[[The Shock of the Elite]]"
 related_theories: []
 related_methods: []
@@ -37,7 +37,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-17
-updated: 2026-11-17
+updated: 2026-12-07
 ---
 
 ---
@@ -115,7 +115,7 @@ updated: 2026-11-17
 
 > [!dev-timeline] 概念演变
 > - **1980 — 实践理论系统确立** 布迪厄在《实践感》（*The Logic of Practice*）中提出习性滞后假说，用以弥补结构主义对社会流动中个体微观博弈解释力的不足。
-> - **2000s–2010s — 批判教育社会学深化** 英国学者如 Diane Reay 等将习性滞后引入高等教育阶级研究，刻画工人阶级子弟进入罗素集团名校时的文化隔阂与时滞成本。
+> - **2000s–2010s — 批判教育社会学深化** 英国学者如 Diane Reay et al. 将习性滞后引入高等教育阶级研究，刻画工人阶级子弟进入罗素集团名校时的文化隔阂与时滞成本。
 > - **2023 — 中国精英教育在地实证** 郑雅君在《金榜题名之后》中将习性滞后与直觉依赖模式紧密结合，系统剖析基础教育应试生态对大学出路分化的持久烙印。
 
 ---

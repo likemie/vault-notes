@@ -8,7 +8,7 @@ aliases:
 summary: "整合沃伊丘克的三重教育运作机制与霍利克的五维软实力模型，用于系统解构高等教育跨国实践如何催生文化、经济、人力资本及政治外交软实力资源的分析框架"
 type: theory
 theory_field: "comparative-education"
-theory_related_count: 34
+theory_related_count: 35
 theory_related_level: 3
 theory_related_stars: "💎"
 theory_related_color: "#ede9fe"
@@ -41,6 +41,7 @@ related_concepts:
   - "[[Paradigm]]"
 related_arguments:
   - "[[Argument_Zhu_Yang_2023_HEP]]"
+  - "[[Argument_He_2018_HEP]]"
   - "[[Argument_Zhu_Yang_2025_HE]]"
 related_theories:
   - "[[Human Capital Theory]]"
@@ -61,7 +62,7 @@ related_facts:
 confidence: high
 status: draft
 created: 2026-10-25
-updated: 2026-11-13
+updated: 2026-12-07
 ---
 
 ---

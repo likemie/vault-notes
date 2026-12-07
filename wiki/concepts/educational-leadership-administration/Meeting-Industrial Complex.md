@@ -9,7 +9,7 @@ aliases:
 summary: "批判性组织社会学概念，描述大型科层企业与政府机构中演化为虚妄表演、争夺地位与抢占资源的庞大日常会议机制；揭示政治型员工如何利用漫长无休的例会与预备会排挤实干工程师，导致稀缺创造力严重内耗与员工心理窒息。"
 type: concept
 domain: "educational-leadership-administration"
-related_count: 11
+related_count: 10
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -25,7 +25,6 @@ related_concepts:
   - "[[Discourse]]"
   - "[[Creativity]]"
   - "[[Performativity]]"
-  - "[[Genius]]"
   - "[[Technological Republic]]"
 related_theories: []
 related_methods: []
@@ -39,7 +38,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-08
-updated: 2026-11-15
+updated: 2026-12-07
 ---
 
 ---

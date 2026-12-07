@@ -9,7 +9,7 @@ aliases:
 summary: "指学术文献在发表之初、尚未获得任何引用时所内生具备的基础获引几率常数 c₀。该构念由德里克·德索拉·普赖斯基于波利亚罐子机制引入，修正了纯优先连接模型中新成果因零被引而永远无法获得首引的冷启动困境，并推导出稳态幂律分布指数 γ = 2 + c₀/m；严希范与福图纳托实证测定 c₀ ≈ 7 为学术界富者愈富机制全面开启的客观临界门槛（Price, 1976; Eom & Fortunato, 2011; Wang & Barabási, 2021）。"
 type: concept
 domain: "science-policy"
-related_count: 18
+related_count: 17
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -31,7 +31,6 @@ related_theories:
 related_methods:
   - "[[Bibliometric Analysis]]"
   - "[[Effect Size]]"
-  - "[[Participatory Research]]"
 related_instruments: []
 related_persons:
   - "[[Derek de Solla Price]]"
@@ -46,7 +45,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-11-01"
-updated: 2026-11-11
+updated: 2026-12-07
 ---
 
 ---

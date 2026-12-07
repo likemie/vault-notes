@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: canada
 person_region: "canada"
-person_related_count: 0
+person_related_count: 7
 person_related_level: 0
 person_related_stars: "☆"
 person_related_color: "#e5e7eb"
@@ -24,17 +24,24 @@ tags:
   - critical-ethnography
   - anthropology-of-education
   - epistemology
-related_concepts: []
+related_concepts:
+  - "[[Ways of Knowing]]"
 related_theories: []
-related_methods: []
+related_methods:
+  - "[[Vertical Case Study]]"
 related_instruments: []
-related_persons: []
-related_facts: []
-related_arguments: []
+related_persons:
+  - "[[Frances Vavrus]]"
+  - "[[Lesley Bartlett]]"
+  - "[[Ruth Hayhoe]]"
+related_facts:
+  - "[[Comparative and International Education Society]]"
+related_arguments:
+  - "[[Argument_Vavrus_2006_CICE]]"
 confidence: high
 status: draft
 created: 2026-11-20
-updated: 2026-11-20
+updated: 2026-12-07
 ---
 
 ---

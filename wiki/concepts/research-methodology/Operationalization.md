@@ -4,7 +4,7 @@ aliases: ["操作化", "operationalizing research", "研究操作化"]
 summary: "将一般研究目的逐层分解为具体、可回答的研究问题或可检验的假设的过程，是研究规划中从抽象到具体的关键步骤。"
 type: concept
 domain: "research-methodology"
-related_count: 62
+related_count: 64
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -41,6 +41,7 @@ related_concepts:
   - "[[Positivism]]"
   - "[[Bildung]]"
   - "[[Student-Teacher Relationship]]"
+  - "[[Knowledge Management]]"
 related_theories:
   - "[[Bacchi's WPR Approach]]"
 related_methods:
@@ -78,10 +79,11 @@ related_arguments:
   - "[[Argument_Rømer_2018_EPT]]"
   - "[[Argument_Larsen_2019_EducSci]]"
   - "[[Argument_Ertl_2006_ORE]]"
+  - "[[Argument_Hofinghoff_Oliveira_2026_JRMA]]"
 confidence: high
 status: active
 created: 2026-06-21
-updated: 2026-11-21
+updated: 2026-12-07
 ---
 
 ---

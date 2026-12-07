@@ -10,7 +10,7 @@ aliases:
 summary: "量化研究中研究总体指推论目标全部人群，研究样本指实际检验的受试者子集，抽样目标是以最小化偏差的方式从总体选取样本以保障外部推论有效性。"
 type: concept
 domain: "research-methodology"
-related_count: 16
+related_count: 18
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -19,31 +19,33 @@ tags:
   - quantitative-research
   - survey
 related_concepts:
-  - "[[Research Purpose]]"
-  - "[[Variable]]"
-  - "[[Gatekeepers]]"
-  - "[[External Validity]]"
   - "[[Response Bias]]"
+  - "[[Gatekeepers]]"
+  - "[[Visible Learning]]"
+  - "[[External Validity]]"
   - "[[Internal Validity]]"
 related_theories: []
 related_methods:
   - "[[Quantitative Research]]"
   - "[[Survey Research]]"
+  - "[[Random Sampling]]"
   - "[[Sample Size Determination]]"
   - "[[Sampling Frame]]"
-  - "[[Random Sampling]]"
   - "[[Non-probability Sampling]]"
   - "[[Mixed Methods Research]]"
-  - "[[Convenience Sampling]]"
+  - "[[Meta-analysis]]"
   - "[[Experimental Research]]"
+  - "[[Convenience Sampling]]"
 related_persons: []
-related_facts: []
+related_facts:
+  - "[[Gesamtschule]]"
 related_arguments:
   - "[[Argument_Creswell_2022_SAGE]]"
+  - "[[Argument_Kremers_2014_CooperativeLearning]]"
 confidence: high
 status: completed
 created: 2026-06-01
-updated: 2026-11-26
+updated: 2026-12-07
 ---
 
 ---

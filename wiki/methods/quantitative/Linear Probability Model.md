@@ -7,7 +7,7 @@ summary: "将二元分类因变量直接套用普通最小二乘法进行回归�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 0
+method_related_count: 5
 method_related_level: 0
 method_related_stars: "☆"
 method_related_color: "#dcfce7"
@@ -16,17 +16,22 @@ cssclasses:
 tags:
   - method/quantitative
   - method/model
-related_concepts: []
-related_theories: []
-related_methods: []
+related_concepts:
+  - "[[Higher Education Access]]"
+related_theories:
+  - "[[Maximally Maintained Inequality]]"
+related_methods:
+  - "[[Multiple Regression]]"
+  - "[[Binary Logistic Regression]]"
 related_instruments: []
 related_persons: []
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Phyo_2025_SocSci]]"
 confidence: high
 status: draft
 created: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---

@@ -7,7 +7,7 @@ aliases:
 summary: "教育实践者基于特定时空情境、人际网络与组织约束形成的经验性理解与专业判断，是解释外部科学证据为何在特定学校情境中有效或失效的关键认识论基础，亦是揭示宏观政策修辞与基层实践断层的重要实证来源。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 46
+related_count: 45
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -45,7 +45,6 @@ related_theories:
   - "[[Organizational Culture]]"
   - "[[Cartwright's Three-Stage Knowledge Framework]]"
 related_methods:
-  - "[[Qualitative Research]]"
   - "[[Randomised Controlled Trials]]"
   - "[[Meta-analysis]]"
   - "[[Effect Size]]"

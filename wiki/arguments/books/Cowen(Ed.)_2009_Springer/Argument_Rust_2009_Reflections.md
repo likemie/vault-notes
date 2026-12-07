@@ -7,9 +7,9 @@ title: "Argument_Rust_2009_Reflections"
 argument_key: "Argument_Rust_2009_Reflections"
 argument_display_title: "Reflections on the development of comparative education"
 argument_kind: "book-chapter"
-argument_related_count: 132
-argument_related_level: 13
-argument_related_stars: "💎💎💎💎⭐"
+argument_related_count: 107
+argument_related_level: 10
+argument_related_stars: "💎💎💎⭐"
 argument_related_color: "#fecdd3"
 authors:
   - "[[Val D. Rust|Rust, V. D.]]"
@@ -71,28 +71,13 @@ related_concepts:
   - "[[Development Education]]"
   - "[[Primary and Secondary Documents]]"
   - "[[Interpretivism]]"
-  - "[[Constructivist Paradigm]]"
-  - "[[Pragmatic Paradigm]]"
-  - "[[Structural Coupling]]"
-  - "[[Rationalized Myth]]"
-  - "[[Cognitive Decoupling]]"
-  - "[[Disciplina and Doctrina]]"
-  - "[[Hidden Curriculum]]"
-  - "[[Champ]]"
-  - "[[Conscientization]]"
-  - "[[Epoché]]"
-  - "[[Ontology]]"
-  - "[[Indexicality]]"
-  - "[[Reflexivity]]"
-  - "[[Intercultural Education]]"
-  - "[[Rich and Thick Description]]"
-  - "[[Grand Theory]]"
   - "[[Discipline-Based Theory]]"
   - "[[Commensuration]]"
   - "[[Academic Freedom]]"
   - "[[Politicity of Education]]"
   - "[[Structural Adjustment Programs]]"
   - "[[Performance Indicators]]"
+  - "[[Champ]]"
   - "[[Praxis]]"
   - "[[Developmentalism]]"
   - "[[Unit of Analysis]]"
@@ -104,15 +89,6 @@ related_theories:
   - "[[Modernization Theory]]"
   - "[[Human Capital Theory]]"
   - "[[Critical Theory]]"
-  - "[[Dependency Theory]]"
-  - "[[World-Systems Theory]]"
-  - "[[Phenomenology]]"
-  - "[[Symbolic Interactionism]]"
-  - "[[Post-structuralism]]"
-  - "[[Postmodernism]]"
-  - "[[Hegemony]]"
-  - "[[Thomas Theorem]]"
-  - "[[Ecological Systems Theory]]"
 related_methods:
   - "[[Analytic Framework]]"
   - "[[Questionnaire]]"
@@ -159,7 +135,6 @@ related_persons:
   - "[[John Dewey]]"
   - "[[Robert E. Stake]]"
   - "[[Immanuel Kant]]"
-  - "[[Karl Marx]]"
   - "[[Val D. Rust]]"
 related_facts:
   - "[[Education for All]]"
@@ -177,7 +152,7 @@ related_instruments: []
 confidence: high
 status: active
 created: 2026-09-29
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 > [!question]

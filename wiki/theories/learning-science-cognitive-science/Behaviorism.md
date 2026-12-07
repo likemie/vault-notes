@@ -9,7 +9,7 @@ aliases:
 summary: "主张心理学与学习科学应聚焦于可观察、可测量的外显行为及其与环境刺激的函数关系，通过强化排程、程序化教学与矫正性反馈控制行为习得，构成了当代实证主义技术理性教学工程与输入—输出评价体系的深层心理学源流"
 type: theory
 theory_field: "learning-science-cognitive-science"
-theory_related_count: 59
+theory_related_count: 58
 theory_related_level: 5
 theory_related_stars: "💎⭐⭐"
 theory_related_color: "#ffedd5"
@@ -77,19 +77,18 @@ related_persons:
   - "[[Axel Honneth]]"
   - "[[Charles Taylor]]"
   - "[[Jürgen Habermas]]"
-  - "[[Ewald Terhart]]"
 related_facts:
   - "[[PISA]]"
 related_arguments:
   - "[[Argument_Nielsen_2021_NordPsych]]"
-  - "[[Argument_Terhart_2014_HolyGrail]]"
   - "[[Argument_Ertl_2006_ORE]]"
   - "[[Argument_Jornitz_2022_Bildung_algorithmic]]"
+  - "[[Argument_Terhart_2014_HolyGrail]]"
   - "[[Argument_Nielsen_2021_IRTP]]"
 confidence: high
 status: completed
 created: 2026-10-17
-updated: 2026-11-23
+updated: 2026-12-07
 ---
 
 ---

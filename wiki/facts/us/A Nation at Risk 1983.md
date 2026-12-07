@@ -72,12 +72,12 @@ related_facts:
   - "[[Coleman Report 1966]]"
   - "[[American Attraction to Japanese Education 1980s]]"
 related_arguments:
+  - "[[Argument_Gorur_2014_Discourse]]"
+  - "[[Argument_Steiner-Khamsi_2024_CE]]"
+  - "[[Argument_Rappleye_2006_RCIE]]"
+  - "[[Argument_Peterson_1987_OpenCourt_Ch06]]"
   - "[[Argument_Downey_2016_SoE]]"
   - "[[Argument_Ertl_2006_ORE]]"
-  - "[[Argument_Gorur_2014_Discourse]]"
-  - "[[Argument_Peterson_1987_OpenCourt_Ch06]]"
-  - "[[Argument_Rappleye_2006_RCIE]]"
-  - "[[Argument_Steiner-Khamsi_2024_CE]]"
 confidence: high
 status: draft
 created: '2026-05-01'

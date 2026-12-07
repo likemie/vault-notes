@@ -13,7 +13,7 @@ cssclasses:
   - person-page
 nationality: argentina
 person_region: "argentina"
-person_related_count: 12
+person_related_count: 10
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -30,10 +30,8 @@ tags:
   - region/latin-america
 related_concepts:
   - "[[Creole Nationalism]]"
-  - "[[Nationalism]]"
   - "[[Horizontal Comradeship]]"
   - "[[Administrative Pilgrimage]]"
-  - "[[Modular Nationalism]]"
 related_theories:
   - "[[Imagined Community]]"
 related_methods: []
@@ -41,16 +39,16 @@ related_instruments: []
 related_persons:
   - "[[Simón Bolívar]]"
   - "[[Benedict Anderson]]"
-related_facts:
-  - "[[Bourbon Reforms]]"
+related_facts: []
 related_arguments:
+  - "[[Argument_Anderson_2016_Verso_Ch04]]"
   - "[[Argument_Anderson_2016_Verso]]"
   - "[[Argument_Anderson_2016_Verso_Ch08]]"
   - "[[Argument_Anderson_2016_Verso_Ch11]]"
 confidence: high
 status: active
 created: 2026-11-12
-updated: 2026-11-14
+updated: 2026-12-07
 ---
 
 ---

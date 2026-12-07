@@ -8,7 +8,7 @@ aliases:
 summary: "教师专业胜任力模型中关于执教学科核心事实、概念结构、探究规则与认识论体系的专业知识储备，是发展学科教学知识与实现课堂认知激活的认知前提。"
 type: concept
 domain: "teacher-education"
-related_count: 16
+related_count: 11
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -18,32 +18,27 @@ tags:
   - professional-competence
   - instruction-pedagogy
 related_concepts:
+  - "[[Didaktik]]"
   - "[[Teacher Effects]]"
   - "[[Effective Teaching]]"
   - "[[Visible Learning]]"
-  - "[[Didaktik]]"
-  - "[[Cognitive Activation]]"
-  - "[[Learning Gain]]"
-  - "[[Academic Achievement]]"
 related_theories: []
-related_methods:
-  - "[[Meta-analysis]]"
-  - "[[Hierarchical Linear Model]]"
-  - "[[Structural Equation Modeling]]"
+related_methods: []
 related_instruments: []
 related_persons:
-  - "[[Jürgen Baumert]]"
+  - "[[Olaf Köller]]"
   - "[[Ewald Terhart]]"
-  - "[[John Hattie]]"
+  - "[[Jürgen Baumert]]"
 related_facts:
   - "[[COACTIV]]"
 related_arguments:
   - "[[Argument_Terhart_2011_JCS]]"
   - "[[Argument_Terhart_2014_HolyGrail]]"
+  - "[[Argument_Koller_2014_WhatWorks]]"
 confidence: high
 status: completed
 created: 2026-10-22
-updated: 2026-11-24
+updated: 2026-12-07
 ---
 
 ---

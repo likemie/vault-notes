@@ -9,7 +9,7 @@ aliases:
 summary: "在高度竞争性科研资助、同行评审可行性偏见与短周期考评约束下，科研人员与资助机构系统性偏向选择高确定性、短期可见的渐进型研究，极力规避长周期、高失败率之颠覆性探索的制度性行为偏好。"
 type: concept
 domain: "higher-education"
-related_count: 41
+related_count: 42
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -32,14 +32,15 @@ related_concepts:
   - "[[Return on Investment]]"
   - "[[Soft-Money Faculty Model]]"
   - "[[People, Not Projects]]"
+  - "[[Dual-Use Technology]]"
   - "[[Scientific Autarky]]"
   - "[[Performance Indicators]]"
   - "[[Research Universities]]"
-  - "[[Interaction Effect]]"
-  - "[[Scientific Creativity]]"
   - "[[Research Security]]"
   - "[[De-risking]]"
   - "[[China Competence]]"
+  - "[[Interaction Effect]]"
+  - "[[Scientific Creativity]]"
 related_theories:
   - "[[Hegemony]]"
 related_methods:
@@ -60,17 +61,17 @@ related_facts:
   - "[[National Science Foundation]]"
   - "[[Science, The Endless Frontier 1945]]"
   - "[[National Institutes of Health]]"
-  - "[[DARPA]]"
   - "[[Federal Office for Economic Affairs and Export Control]]"
+  - "[[DARPA]]"
 related_arguments:
   - "[[Argument_Stephan_2013_NBER]]"
   - "[[Argument_Atkinson_2008_TIS]]"
-  - "[[Argument_Haubrock_2026_NHB]]"
   - "[[Argument_Luo_2026_IFDCK]]"
+  - "[[Argument_Haubrock_2026_NHB]]"
 confidence: high
 status: active
 created: 2026-10-02
-updated: 2026-11-20
+updated: 2026-12-07
 ---
 
 ---

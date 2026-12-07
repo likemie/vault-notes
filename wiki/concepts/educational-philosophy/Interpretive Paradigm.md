@@ -11,10 +11,10 @@ aliases:
 summary: "与实证主义相对的研究范式，强调从行动者内部视角理解主观意义、生活世界与情境独特性，以归纳、扎根与自然主义方式整体把握人类意向行动。"
 type: concept
 domain: "educational-philosophy"
-related_count: 60
-related_level: 6
-related_stars: "💎💎"
-related_color: "#ddd6fe"
+related_count: 59
+related_level: 5
+related_stars: "💎⭐⭐"
+related_color: "#fecdd3"
 tags:
   - paradigm/interpretive
   - theme/epistemology
@@ -26,10 +26,8 @@ related_concepts:
   - "[[Normative Paradigm]]"
   - "[[Epistemology]]"
   - "[[Reflexivity]]"
-  - "[[Discourse]]"
-  - "[[Rich and Thick Description]]"
   - "[[Working Hypothesis]]"
-  - "[[Emergence]]"
+  - "[[Rich and Thick Description]]"
   - "[[Indexicality]]"
   - "[[Reliability]]"
   - "[[Student-Teacher Relationship]]"
@@ -45,17 +43,19 @@ related_concepts:
   - "[[Construct]]"
   - "[[Epoché]]"
   - "[[Intentionality]]"
+  - "[[Champ]]"
+  - "[[Discourse]]"
   - "[[Research Tool]]"
   - "[[Tacit Knowledge]]"
+  - "[[Emergence]]"
   - "[[Paradigm Wars]]"
-  - "[[Champ]]"
   - "[[Self Explanation]]"
   - "[[Cultural Capital]]"
-  - "[[Interpretivism]]"
   - "[[Causality]]"
+  - "[[Interpretivism]]"
+  - "[[Emic and Etic]]"
   - "[[Ontology]]"
   - "[[Dialogue in Education]]"
-  - "[[Emic and Etic]]"
 related_theories:
   - "[[Thomas Theorem]]"
   - "[[Phenomenology]]"
@@ -67,7 +67,6 @@ related_methods:
   - "[[Case Study]]"
   - "[[Participant Observation]]"
   - "[[Grounded Theory]]"
-  - "[[Analytic Framework]]"
   - "[[Questionnaire]]"
   - "[[Role-playing]]"
   - "[[Open Coding]]"
@@ -82,15 +81,15 @@ related_persons:
   - "[[Keith Morrison]]"
 related_facts: []
 related_arguments:
-  - "[[Argument_Cohen_Manion_Morrison_2011_Routledge]]"
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01]]"
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch11]]"
+  - "[[Argument_Cohen_Manion_Morrison_2011_Routledge]]"
 related_instruments:
   - "[[Flanders Interaction Analysis Categories]]"
 confidence: high
 status: active
 created: 2026-06-13
-updated: 2026-12-01
+updated: 2026-12-07
 ---
 
 ---

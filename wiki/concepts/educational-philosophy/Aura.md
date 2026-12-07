@@ -6,7 +6,7 @@ aliases:
 summary: "本雅明美学核心概念，指传统艺术品在特定时空中的“此时此地”及不可接近的遥远感；机械复制技术促成灵光消逝，引发本雅明与阿多诺关于大众感知民主化抑或真理丧失的根本分歧。"
 type: concept
 domain: "educational-philosophy"
-related_count: 0
+related_count: 7
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -14,17 +14,24 @@ tags:
   - field/educational-philosophy
   - theme/aesthetics
   - theme/critical-theory
-related_concepts: []
-related_theories: []
+related_concepts:
+  - "[[The Nonidentical]]"
+  - "[[Culture Industry]]"
+related_theories:
+  - "[[Adorno's Aesthetics]]"
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Walter Benjamin]]"
+  - "[[Theodor Adorno]]"
+  - "[[Jürgen Habermas]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch10]]"
 confidence: high
 status: draft
 created: "2026-11-16"
-updated: "2026-11-16"
+updated: 2026-12-07
 ---
 
 ---

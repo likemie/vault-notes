@@ -9,7 +9,7 @@ subtype: program
 region: uk
 fact_region: "uk"
 fact_kind: "program"
-fact_related_count: 17
+fact_related_count: 16
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -24,7 +24,6 @@ related_concepts:
   - "[[Cognitive Deskilling]]"
   - "[[Falsification]]"
   - "[[Learning Styles]]"
-  - "[[Decodification]]"
   - "[[Document]]"
   - "[[Lesson Study]]"
   - "[[Continuing Professional Development]]"

@@ -10,7 +10,7 @@ summary: "将受访者视为具有特定领域专业特权、制度性职能与�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 52
+method_related_count: 53
 method_related_level: 5
 method_related_stars: "💎⭐⭐"
 method_related_color: "#dbeafe"
@@ -64,6 +64,7 @@ related_arguments:
   - "[[Argument_Bozeman_2004_JTT]]"
   - "[[Argument_Grek_2009_JEdPolicy]]"
   - "[[Argument_Hartong_Forschler_2019_BDS]]"
+  - "[[Argument_Hippach-Schneider_Rieder_2022_RCIE]]"
   - "[[Argument_Knudsen_2017_NordSTEP]]"
   - "[[Argument_Volmari_2025_CE]]"
   - "[[Argument_Dang_2017_ORE]]"
@@ -82,7 +83,7 @@ related_persons:
 confidence: high
 status: stable
 created: 2026-09-18
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---

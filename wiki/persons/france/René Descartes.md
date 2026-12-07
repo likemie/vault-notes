@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: france
 person_region: "france"
-person_related_count: 28
+person_related_count: 29
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -39,34 +39,35 @@ related_concepts:
   - "[[Empiricism]]"
   - "[[Reliability]]"
   - "[[Ontology]]"
+  - "[[Sensual Cognition]]"
+  - "[[Philosophical Aesthetics]]"
   - "[[Reflexivity]]"
   - "[[Metacognition]]"
   - "[[Truth-Language]]"
-  - "[[Sensual Cognition]]"
-  - "[[Philosophical Aesthetics]]"
 related_theories:
   - "[[Imagined Community]]"
 related_methods: []
 related_instruments: []
 related_persons:
+  - "[[René Descartes]]"
   - "[[Jin Li]]"
   - "[[Socrates]]"
   - "[[Plato]]"
   - "[[Baruch Spinoza]]"
   - "[[Gottfried Wilhelm Leibniz]]"
   - "[[Immanuel Kant]]"
-  - "[[Alexander Gottlieb Baumgarten]]"
   - "[[Otto Neurath]]"
+  - "[[Alexander Gottlieb Baumgarten]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Li_2012_Cambridge]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch01]]"
   - "[[Argument_Anderson_2016_Verso_Ch02]]"
   - "[[Argument_Zemplen_2007_SciEduc]]"
-  - "[[Argument_Hammermeister_2002_Cambridge_Ch01]]"
 confidence: high
 status: active
 created: 2026-05-22
-updated: 2026-11-21
+updated: 2026-12-07
 ---
 
 ---

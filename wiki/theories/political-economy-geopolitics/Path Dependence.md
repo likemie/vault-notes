@@ -9,7 +9,7 @@ aliases:
 summary: "由 David 与 Arthur 提出、经 Pierson 扩展至制度分析的演化经济学与制度主义核心理论；阐明历史偶然事件在规模报酬递增、自我强化机制、网络外部性与高转换成本驱动下，如何将技术轨道、产业标准或组织制度锁定于特定均衡；在半导体与高教领域，揭示高校通过“教育即标准”将开源架构内生化为全球产业生态路径依赖的微观机制。"
 type: theory
 theory_field: "political-economy-geopolitics"
-theory_related_count: 39
+theory_related_count: 38
 theory_related_level: 3
 theory_related_stars: "💎"
 theory_related_color: "#ede9fe"
@@ -36,9 +36,7 @@ related_concepts:
   - "[[Research Universities]]"
   - "[[Giant Component]]"
   - "[[Determinism]]"
-  - "[[Market Failure]]"
   - "[[Rule Ambiguity]]"
-  - "[[Alienation]]"
 related_theories:
   - "[[Technological Trajectories]]"
   - "[[Evolutionary Economics]]"
@@ -62,13 +60,14 @@ related_arguments:
   - "[[Argument_Castro_2009_MultilateralBanks]]"
   - "[[Argument_Fortunato_2018_Science]]"
   - "[[Argument_Verger_2019_Discourse]]"
+  - "[[Argument_Hippach-Schneider_Rieder_2022_RCIE]]"
   - "[[Argument_VanDerHeijden_2011_Politics]]"
   - "[[Argument_Mahoney_Thelen_2009_Gradual_Institutional_Change]]"
   - "[[Argument_Murray_Moxon-Browne_2013_JCMS]]"
 confidence: high
 status: active
 created: 2026-10-09
-updated: 2026-11-21
+updated: 2026-12-07
 ---
 
 ---

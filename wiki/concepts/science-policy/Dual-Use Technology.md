@@ -39,8 +39,8 @@ related_persons:
 related_facts:
   - "[[Department of Defense]]"
   - "[[ARPANET]]"
-  - "[[Semi-Automatic Ground Environment]]"
   - "[[Federal Office for Economic Affairs and Export Control]]"
+  - "[[Semi-Automatic Ground Environment]]"
 related_arguments:
   - "[[Argument_Fabrizio_Mowery_2005_REI]]"
   - "[[Argument_Luo_2026_IFDCK]]"

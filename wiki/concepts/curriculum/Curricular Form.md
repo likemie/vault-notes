@@ -7,10 +7,10 @@ aliases:
 summary: "批判课程社会学与知识社会学的核心分析构念，指涉知识在学校教育中被选择、分类、组织次序、传递进度及确立评价准则的底层结构性原则与语法关系，区别于显性的课程内容本身，构成阶级文化再生产与主体身份塑造的核心中介机制。"
 type: concept
 domain: "curriculum"
-related_count: 12
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 8
+related_level: 0
+related_stars: "☆"
+related_color: "#e5e7eb"
 tags:
   - theme/curriculum
   - theme/sociology-of-education
@@ -18,16 +18,12 @@ tags:
   - paradigm/critical
 related_concepts:
   - "[[Critical Thinking]]"
-  - "[[Infusion Approach]]"
-  - "[[Immersion Approach]]"
   - "[[Educational Meritocracy]]"
-  - "[[Official Knowledge]]"
   - "[[Hidden Curriculum]]"
-  - "[[Regulative and Instructional Discourse]]"
+  - "[[Official Knowledge]]"
 related_theories:
   - "[[Bernstein's Theory of Pedagogic Codes]]"
-related_methods:
-  - "[[Case Study]]"
+related_methods: []
 related_instruments: []
 related_persons:
   - "[[Basil Bernstein]]"
@@ -38,7 +34,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-11-18
-updated: 2026-11-18
+updated: 2026-12-07
 ---
 
 ---

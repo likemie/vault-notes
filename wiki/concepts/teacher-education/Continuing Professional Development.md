@@ -9,7 +9,7 @@ aliases:
 summary: "面向在职教师与学校教育者的持续性专业学习与能力提升机制；英格兰实证访谈揭示传统一年五天外部集中培训因缺乏巩固时间而效能受限，每周固定嵌入课表的校内行动研究与同伴共议更能支撑研究证据转化为课堂实践。"
 type: concept
 domain: "teacher-education"
-related_count: 14
+related_count: 13
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -23,7 +23,6 @@ related_concepts:
   - "[[Evidence-Based Teaching]]"
   - "[[Initial Teacher Training]]"
   - "[[Class Size]]"
-  - "[[Student Attitude]]"
   - "[[Research Utilization]]"
   - "[[Evaluation Research]]"
   - "[[Document]]"

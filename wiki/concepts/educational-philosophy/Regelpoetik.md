@@ -10,7 +10,7 @@ aliases:
 summary: "17至18世纪欧洲及德国古典主义时期占主导地位的文学与艺术创作范式；主张艺术优劣取决于创作者是否严格恪守预设的语法规则、韵律格律、体裁分界与修辞学规条，后受到狂飙突进运动天才论与康德自由美学范式的根本解构。"
 type: concept
 domain: "educational-philosophy"
-related_count: 12
+related_count: 10
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -21,20 +21,18 @@ tags:
   - theme/poetics
   - theme/enlightenment
 related_concepts:
-  - "[[Philosophical Poetics]]"
   - "[[Aesthetic Genius]]"
+  - "[[Philosophical Poetics]]"
   - "[[Sensual Cognition]]"
   - "[[Clear and Confused Cognition]]"
   - "[[Analogon Rationis]]"
-related_theories:
-  - "[[Logico-Ontological Equivalence]]"
+related_theories: []
 related_methods: []
 related_instruments: []
 related_persons:
-  - "[[Alexander Gottlieb Baumgarten]]"
   - "[[Gotthold Ephraim Lessing]]"
+  - "[[Alexander Gottlieb Baumgarten]]"
   - "[[Moses Mendelssohn]]"
-  - "[[Immanuel Kant]]"
 related_facts:
   - "[[Sturm und Drang]]"
 related_arguments:
@@ -42,7 +40,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-23
-updated: 2026-11-23
+updated: 2026-12-07
 ---
 
 ---

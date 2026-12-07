@@ -28,6 +28,7 @@ related_concepts:
   - "[[Government to Governance Shift]]"
   - "[[Decentralised Cooperation]]"
   - "[[Academisation]]"
+  - "[[Work-Based Learning]]"
 related_theories:
   - "[[Multi-Level Governance]]"
   - "[[Collective Skill Formation]]"
@@ -41,6 +42,8 @@ related_facts:
   - "[[Alliance for Initial and Further Training]]"
   - "[[German Dual Education System]]"
   - "[[National Pact for Training and Young Skilled Staff]]"
+  - "[[Federal Institute for Vocational Education and Training]]"
+  - "[[German Office for International Cooperation in Vocational Education and Training]]"
   - "[[Pact for Skills]]"
 related_arguments: []
 sources:
@@ -48,14 +51,14 @@ sources:
 part_of:
 status: draft
 created: 2026-11-20
-updated: 2026-11-21
+updated: 2026-12-07
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Rohde-Liebenau_Graf_2024_EERJ"
 argument_key: "Argument_Rohde-Liebenau_Graf_2024_EERJ"
 argument_display_title: "Two instruments, one melody: The parallel evolvement of European and German alliances for apprenticeships"
 argument_kind: "journal-article"
-argument_related_count: 13
+argument_related_count: 16
 argument_related_level: 1
 argument_related_stars: "⭐"
 argument_related_color: "#dbeafe"

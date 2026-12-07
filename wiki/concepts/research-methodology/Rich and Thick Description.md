@@ -65,8 +65,8 @@ related_methods:
   - "[[Interactional Ethnography]]"
   - "[[Transcription in Qualitative Research]]"
   - "[[Member Tests]]"
-  - "[[Design-Based Research]]"
   - "[[Comparative Case Study]]"
+  - "[[Design-Based Research]]"
 related_instruments:
   - "[[Flanders Interaction Analysis Categories]]"
 related_persons:
@@ -92,8 +92,8 @@ related_arguments:
   - "[[Argument_Mitter_2009_Europe]]"
   - "[[Argument_Arnove_2009_WorldSystems]]"
   - "[[Argument_Segerholm_Lindgren_Novak_2022_SJER]]"
-  - "[[Argument_Zhang_2022_SE]]"
   - "[[Argument_Vavrus_2006_CICE]]"
+  - "[[Argument_Zhang_2022_SE]]"
 confidence: high
 status: draft
 created: 2026-06-01

@@ -5,7 +5,7 @@ aliases:
 summary: "教师系统组织课堂学习环境的综合机制，涵盖时间在任务利用、积极行为预期、规则常规、非惩罚性重定向与支持性学习文化。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 51
+related_count: 53
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -17,7 +17,6 @@ tags:
   - metax
 related_concepts:
   - "[[Student-Teacher Relationship]]"
-  - "[[Study Abroad]]"
   - "[[Feedback]]"
   - "[[Operationalization]]"
   - "[[Structured Teaching]]"
@@ -32,6 +31,7 @@ related_concepts:
   - "[[Surface and Deep Learning]]"
   - "[[Cognitive Activation]]"
   - "[[Constructive Support]]"
+  - "[[Cooperative Learning]]"
   - "[[Scaffolding]]"
   - "[[Variable]]"
   - "[[International Education]]"
@@ -55,28 +55,30 @@ related_methods:
   - "[[Research Synthesis]]"
   - "[[Meta-analysis]]"
   - "[[Fieldwork]]"
-  - "[[Intraclass Correlation Coefficient]]"
   - "[[Meta-meta-analysis]]"
   - "[[Inter-Rater Reliability]]"
   - "[[Comparative Meta-synthesis]]"
 related_instruments:
   - "[[Teach Classroom Observation Tool]]"
 related_persons:
+  - "[[Robert Marzano]]"
+  - "[[Hilbert Meyer]]"
   - "[[Olaf Köller]]"
   - "[[John Hattie]]"
 related_facts:
   - "[[World Bank]]"
-  - "[[Science Foundation Ireland]]"
 related_arguments:
   - "[[Argument_Håkansson_2015_TT]]"
   - "[[Argument_WorldBank_2019_Teach]]"
   - "[[Argument_Laursen_2015_Paideia]]"
   - "[[Argument_Koller_2014_WhatWorks]]"
+  - "[[Argument_Kremers_2014_CooperativeLearning]]"
   - "[[Argument_Kalmendal_2025_PsyArXiv]]"
+  - "[[Argument_Meyer_2014_InterpretingData]]"
 confidence: high
 status: active
 created: 2026-05-22
-updated: 2026-12-02
+updated: 2026-12-07
 ---
 
 > [!def] Classroom Management

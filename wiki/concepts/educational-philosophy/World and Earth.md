@@ -7,7 +7,7 @@ aliases:
 summary: "海德格尔艺术哲学中揭示真理发生机制的核心二元张力结构：世界敞开历史性的意义视域，大地作为本质的自我遮蔽抵御计算理性的穿透，二者的争执构成艺术作品中的真理事件。"
 type: concept
 domain: "educational-philosophy"
-related_count: 0
+related_count: 7
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -15,17 +15,24 @@ tags:
   - field/educational-philosophy
   - theme/aesthetics
   - theme/phenomenology
-related_concepts: []
-related_theories: []
+related_concepts:
+  - "[[Aesthetic Truth]]"
+  - "[[Aesthetic Idea]]"
+related_theories:
+  - "[[Heidegger's Aesthetics]]"
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Edmund Husserl]]"
+  - "[[Immanuel Kant]]"
+  - "[[Martin Heidegger]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch09]]"
 confidence: high
 status: draft
 created: "2026-11-16"
-updated: 2026-11-16
+updated: 2026-12-07
 ---
 
 ---

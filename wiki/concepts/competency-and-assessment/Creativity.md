@@ -11,7 +11,7 @@ aliases:
 summary: "个体或群体在特定情境中综合调动认知、情绪与环境资源生成新颖且适切成果的心理能力与综合表现，在教育与心理学中兼具预测变量与发展结果的双重属性；在科学学与创新政策视阈下，个体科学创造力呈现显著的早年黄金生命周期，易受学术评价增量偏好与共识评审的体制性抑制。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 133
+related_count: 135
 related_level: 13
 related_stars: "💎💎💎💎⭐"
 related_color: "#ddd6fe"
@@ -74,7 +74,6 @@ related_concepts:
   - "[[Clustering Coefficient]]"
   - "[[Student-Teacher Relationship]]"
   - "[[Heterogeneity]]"
-  - "[[Genius]]"
   - "[[Champ]]"
   - "[[Emergence]]"
   - "[[Early-Career Researchers]]"
@@ -124,6 +123,7 @@ related_persons:
   - "[[Solomon Asch]]"
   - "[[Stanley Milgram]]"
   - "[[Dean Keith Simonton]]"
+  - "[[Ewald Terhart]]"
 related_arguments:
   - "[[Argument_Runco_2026_CRJ]]"
   - "[[Argument_Guo_2025_TSC]]"
@@ -143,6 +143,8 @@ related_arguments:
   - "[[Argument_Karp_Zamiska_2025_Technological_Republic]]"
   - "[[Argument_Chen_2025_HSSC]]"
   - "[[Argument_Haubrock_2026_NHB]]"
+  - "[[Argument_Terhart_2014_HolyGrail]]"
+  - "[[Argument_Zhao_2017_JEC]]"
   - "[[Argument_Park_2026_TSC]]"
   - "[[Argument_Bouckaert_2023_OECD]]"
   - "[[Argument_Gopinathan_2007_GSE]]"
@@ -163,7 +165,7 @@ related_facts:
 confidence: high
 status: active
 created: 2026-08-23
-updated: 2026-11-23
+updated: 2026-12-07
 ---
 
 ---

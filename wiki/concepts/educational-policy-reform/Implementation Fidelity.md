@@ -8,7 +8,7 @@ aliases:
 summary: "教育干预在真实学校中是否按设计要求、足够强度和质量被执行的程度，是打开因果机制黑箱并区分实施失败与理论无效的核心中介"
 type: concept
 domain: "educational-policy-reform"
-related_count: 55
+related_count: 54
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -23,7 +23,6 @@ related_concepts:
   - "[[Causality]]"
   - "[[Epistemology]]"
   - "[[Technical Rationality]]"
-  - "[[Normal School]]"
   - "[[Strategic Compliance]]"
   - "[[Construct]]"
   - "[[Internal Validity]]"
@@ -56,19 +55,18 @@ related_theories:
 related_methods:
   - "[[Randomised Controlled Trials]]"
   - "[[Effect Size]]"
-  - "[[Statistical Significance]]"
-  - "[[Efficacy Trial]]"
   - "[[Formative Program Evaluation]]"
   - "[[Implementation and Process Evaluation]]"
   - "[[Intent-to-Treat Analysis]]"
   - "[[Complier Average Causal Effect]]"
   - "[[Random Assignment]]"
+  - "[[Efficacy Trial]]"
   - "[[Process Tracing]]"
   - "[[Black Box RCTs]]"
   - "[[Classroom Observation]]"
+  - "[[Meta-analysis]]"
   - "[[Sample Size Determination]]"
   - "[[Effectiveness Trial]]"
-  - "[[Meta-analysis]]"
 related_instruments:
   - "[[TIDieR]]"
 related_persons: []
@@ -81,6 +79,7 @@ related_arguments:
   - "[[Argument_Ross_Morrison_2021_ECNUROE]]"
   - "[[Argument_Edovald_Nevill_2021_ECNUROE]]"
   - "[[Argument_Brugelmann_2014_LocalPractice]]"
+  - "[[Argument_Cowen_2015_CHESS]]"
 confidence: high
 status: active
 created: '2026-05-23'

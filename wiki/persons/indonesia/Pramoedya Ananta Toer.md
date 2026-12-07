@@ -12,7 +12,7 @@ cssclasses:
   - person-page
 nationality: indonesia
 person_region: "indonesia"
-person_related_count: 8
+person_related_count: 7
 person_related_level: 0
 person_related_stars: "☆"
 person_related_color: "#e5e7eb"
@@ -27,7 +27,6 @@ tags:
 related_concepts:
   - "[[Print-Language]]"
   - "[[Horizontal Comradeship]]"
-  - "[[Nationalism]]"
 related_theories:
   - "[[Imagined Community]]"
   - "[[Panopticism]]"
@@ -42,7 +41,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-13
-updated: 2026-11-13
+updated: 2026-12-07
 ---
 
 ---

@@ -12,7 +12,7 @@ cssclasses:
   - person-page
 nationality: france
 person_region: "france"
-person_related_count: 14
+person_related_count: 15
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -41,6 +41,7 @@ related_theories:
 related_methods: []
 related_instruments: []
 related_persons:
+  - "[[René Girard]]"
   - "[[Peter Thiel]]"
   - "[[Alexander Karp]]"
   - "[[Nicholas Zamiska]]"
@@ -50,7 +51,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-08
-updated: 2026-10-30
+updated: 2026-12-07
 ---
 
 ---

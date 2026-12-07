@@ -14,7 +14,7 @@ subtype: program
 region: us
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 37
+fact_related_count: 36
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#ede9fe"
@@ -39,7 +39,6 @@ related_concepts:
   - "[[Refined Mastery]]"
   - "[[Seed Funding]]"
   - "[[Innovation Ecosystem]]"
-  - "[[Document]]"
 related_theories:
   - "[[Developmental Network State]]"
 related_methods: []
@@ -72,7 +71,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-29
-updated: 2026-11-02
+updated: 2026-12-07
 ---
 
 ---

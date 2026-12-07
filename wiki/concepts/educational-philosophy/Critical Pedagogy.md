@@ -7,7 +7,7 @@ aliases:
 summary: "一种将课程与教学视为文化政治斗争场域的批判教育哲学，主张以学生的活经验为起点，通过对话式提问、批判意识觉醒与可能性的语言，解构传统储蓄式教育与当代数智异化中的权力压迫，旨在培育具有自主性与社会解放潜能的批判求知者。"
 type: concept
 domain: "educational-philosophy"
-related_count: 63
+related_count: 62
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -33,9 +33,9 @@ related_concepts:
   - "[[Classroom Management]]"
   - "[[Alien Intelligence]]"
   - "[[Commensuration]]"
-  - "[[Positivism]]"
   - "[[Tyler Rationale]]"
   - "[[Epistemology]]"
+  - "[[Positivism]]"
   - "[[Disciplina and Doctrina]]"
   - "[[Cognitive Deskilling]]"
   - "[[Culture of Silence]]"
@@ -51,7 +51,6 @@ related_concepts:
   - "[[Structural Adjustment Programs]]"
   - "[[Hidden Curriculum]]"
   - "[[Paradigm]]"
-  - "[[Philosophical Aesthetics]]"
   - "[[South-South Cooperation]]"
   - "[[Geopolitics of Knowledge]]"
   - "[[Forced Knowledge Transfer]]"
@@ -90,7 +89,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-17
-updated: 2026-11-20
+updated: 2026-12-07
 ---
 
 ---

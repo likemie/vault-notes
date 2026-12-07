@@ -7,7 +7,7 @@ aliases:
 summary: "社会学家 Randall Collins 提出的核心概念，指高等教育规模扩张导致文凭总量过剩后，文凭作为兑换职业地位的通货价值发生萎缩，推动雇主筛选标准向更高学历层级与软实力包装转移的宏观机制。"
 type: concept
 domain: "sociology-of-education"
-related_count: 15
+related_count: 11
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -21,26 +21,22 @@ related_concepts:
   - "[[Employability]]"
   - "[[Cultural Capital]]"
   - "[[Champ]]"
-  - "[[Academic Achievement]]"
 related_theories:
   - "[[Human Capital Theory]]"
-  - "[[Dual Elite Career Paths]]"
-related_methods:
-  - "[[Case Study]]"
-related_persons:
-  - "[[Yajun Zheng]]"
-  - "[[Pierre Bourdieu]]"
+related_methods: []
+related_persons: []
 related_facts:
   - "[[China College Graduate Employment Reform]]"
   - "[[Recommendation-Based Graduate Admission System]]"
 related_arguments:
   - "[[Argument_Zheng_2023_ShanghaiSanlian_Ch01]]"
-  - "[[Argument_Zheng_2023_ShanghaiSanlian]]"
   - "[[Argument_Xie_2017_PKUER]]"
+  - "[[Argument_Zheng_2023_ShanghaiSanlian_Ch04]]"
+  - "[[Argument_Zheng_2023_ShanghaiSanlian]]"
 confidence: high
 status: active
 created: 2026-05-08
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---

@@ -7,7 +7,7 @@ aliases:
 summary: "以随机对照试验与系统证据规范临床干预和医疗指南的实践与政策范式，常被视作循证教育与循证政策的跨领域参照，同时也面临研究议程捕获、方法偏倚与认识论排他性等争议。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 0
+related_count: 8
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -16,13 +16,21 @@ tags:
   - evidence-based-policy
   - epistemology
   - paradigm/positivist
-related_concepts: []
-related_theories: []
-related_methods: []
+related_concepts:
+  - "[[Evidence-Based Policy-Making]]"
+  - "[[Evidence-Based Education]]"
+  - "[[Interpretivism]]"
+  - "[[Positivism]]"
+related_theories:
+  - "[[Critical Theory]]"
+related_methods:
+  - "[[Randomised Controlled Trials]]"
 related_instruments: []
 related_persons: []
-related_facts: []
-related_arguments: []
+related_facts:
+  - "[[National Institute for Health and Care Excellence]]"
+related_arguments:
+  - "[[Argument_Cowen_2015_CHESS]]"
 confidence: medium
 status: draft
 created: 2026-12-07

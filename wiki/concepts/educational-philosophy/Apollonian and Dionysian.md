@@ -37,9 +37,9 @@ related_persons:
   - "[[Plotinus]]"
 related_facts: []
 related_arguments:
-  - "[[Argument_Hammermeister_2002_Cambridge]]"
-  - "[[Argument_Hammermeister_2002_Cambridge_Ch03]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch07]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch03]]"
+  - "[[Argument_Hammermeister_2002_Cambridge]]"
 confidence: high
 status: active
 created: 2026-11-15

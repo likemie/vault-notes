@@ -7,7 +7,7 @@ aliases:
 summary: "源自英美实证教学研究的实践取向，主张依据元分析与效应量数据提炼通用教学原则与课堂行动步骤，但因缺乏目的论证、学校制度维度与课程内容关联而面临成为片面方面教学论的学理限制。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 31
+related_count: 32
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -56,10 +56,11 @@ related_facts:
   - "[[Evidence-Based Teachers Network]]"
 related_arguments:
   - "[[Argument_VonOlberg_2014_GeneralDidactics]]"
+  - "[[Argument_Cowen_2015_CHESS]]"
 confidence: medium
 status: active
 created: 2026-11-25
-updated: 2026-12-05
+updated: 2026-12-07
 ---
 
 ---

@@ -68,7 +68,6 @@ related_instruments: []
 related_persons:
   - "[[Joseph Schumpeter]]"
   - "[[Friedrich Nietzsche]]"
-  - "[[Charles Hirschman]]"
   - "[[Chalmers Johnson]]"
   - "[[Richard Nelson]]"
   - "[[Alvin Weinberg]]"
@@ -95,14 +94,14 @@ sources:
 part_of:
 status: active
 created: 2026-10-03
-updated: 2026-11-20
+updated: 2026-12-07
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Kattel_Mazzucato_2018_ICC"
 argument_key: "Argument_Kattel_Mazzucato_2018_ICC"
 argument_display_title: "Mission-oriented innovation policy and dynamic capabilities in the public sector"
 argument_kind: "journal-article"
-argument_related_count: 65
+argument_related_count: 64
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"

@@ -150,7 +150,7 @@ related_instruments: []
 confidence: high
 status: draft
 created: 2026-05-08
-updated: 2026-11-25
+updated: 2026-12-07
 ---
 
 ---
@@ -274,3 +274,4 @@ updated: 2026-11-25
 > - [[Argument_Silova_2009_EE|Silova (2009)]] — 结合《[[European Education|欧洲教育]]》四十卷出版史，评析[[Thematic Multiple Case-Study Comparison|主题化多案例比较设计]]（multiple case-study comparison）在调和单国历史深描与跨国量化实证两极对立中的方法论桥梁作用（pp. 22–25）。
 > - [[Argument_Vavrus_2006_CICE|Vavrus and Bartlett (2006)]] — 提出垂直案例研究（Vertical Case Study），将个案研究设计从封闭的单一边界系统拓展为贯通微观行动、国家政策与跨国治理的多尺度比较分析[[Paradigm|范式]]。
 > - [[Argument_Brugelmann_2014_LocalPractice|Brügelmann (2014)]] — 确立扎根具体情境的累积性个案研究是检验大样本统计概率假说的终极试金石，打破个案研究仅作为宏观科学研究前置预备阶段的从属地位（p. 46）。
+> - [[Argument_Handley_2021_JFDL|Handley and Hastings (2021)]] — 回溯以哈蒂四项学校可控领域为编码框架开展特许中学质性单案例研究（Hasting & Handley, 2019）的设计迭代与研究者角色反思。

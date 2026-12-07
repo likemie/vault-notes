@@ -8,7 +8,7 @@ aliases:
 summary: "发展中国家之间基于平等互利、不附加政治条件与共同发展原则开展的跨国合作范式，在教育领域强调能力建设、双向人文交流与发展经验互鉴，构成对传统南北援助供求二元结构的制度替代。"
 type: concept
 domain: "comparative-education"
-related_count: 41
+related_count: 43
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -33,6 +33,8 @@ related_concepts:
   - "[[Knowledge Diplomacy]]"
   - "[[Engineering Education]]"
   - "[[Variable]]"
+  - "[[Educational Assistance Modalities]]"
+  - "[[Educational Diplomacy]]"
   - "[[Policy Ambassador]]"
 related_theories:
   - "[[Capability Approach]]"
@@ -69,7 +71,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-10-20
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---

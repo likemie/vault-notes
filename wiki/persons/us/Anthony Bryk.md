@@ -26,7 +26,6 @@ tags:
 related_concepts:
   - "[[Practice-Based Evidence]]"
   - "[[Feedback]]"
-  - "[[Scientific Method]]"
   - "[[Evidence-Based Education]]"
   - "[[Paradigm]]"
   - "[[Evidence-Informed Practice]]"
@@ -36,6 +35,7 @@ related_concepts:
   - "[[Paradigm Wars]]"
   - "[[Internal Validity]]"
   - "[[Variable]]"
+  - "[[Scientific Method]]"
 related_theories: []
 related_methods:
   - "[[Improvement Science]]"

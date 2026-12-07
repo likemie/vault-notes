@@ -16,10 +16,10 @@ tags:
   - theme/critical-thinking
   - theme/epistemology
 related_concepts:
-  - "[[Reflexivity]]"
   - "[[Wicked Problem]]"
   - "[[Epistemology]]"
   - "[[Critical Thinking]]"
+  - "[[Reflexivity]]"
   - "[[Epistemological Theories]]"
   - "[[Justification for Knowing]]"
   - "[[Active Learning]]"

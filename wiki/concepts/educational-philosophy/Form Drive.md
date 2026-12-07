@@ -6,17 +6,29 @@ aliases:
 summary: "席勒冲动学说中的第二基本冲动，源于人不变的理性与精神自我，追求超时间规律、普遍形式与道德自律，但过度扩张则会冻结鲜活的感性生命。"
 type: concept
 domain: "educational-philosophy"
-related_count: 0
+related_count: 8
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
 tags:
   - field/educational-philosophy
   - theme/aesthetics
+related_concepts:
+  - "[[Sense Drive]]"
+  - "[[Play Drive]]"
+  - "[[Aesthetic Education]]"
+related_theories:
+  - "[[Schiller's Theory of Drives]]"
+related_persons:
+  - "[[Friedrich Schiller]]"
+  - "[[Johann Gottlieb Fichte]]"
+related_arguments:
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch03]]"
+  - "[[Argument_Hammermeister_2002_Cambridge]]"
 confidence: high
 status: draft
 created: "2026-11-15"
-updated: 2026-11-28
+updated: 2026-12-07
 ---
 
 ---

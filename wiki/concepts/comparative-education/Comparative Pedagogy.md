@@ -7,22 +7,52 @@ aliases:
 summary: "20世纪末由罗宾·亚历山大等学者开创的比较教育学微观研究进路，主张突破宏观政策与国家制度指标的抽象局限，深入中小学具体课堂话语互动与教学过程，揭示教学法深嵌于民族国家历史、文化传统与认知信念中的社会建构本质。"
 type: concept
 domain: "comparative-education"
-related_count: 0
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 30
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - subject/comparative-education
   - subject/pedagogy
   - theme/classroom-research
   - theme/culture-and-pedagogy
-related_concepts: []
-related_theories: []
-related_methods: []
+related_concepts:
+  - "[[Discourse]]"
+  - "[[Paradigm]]"
+  - "[[Cultural Code]]"
+  - "[[Scholiocentric Approach]]"
+  - "[[Rich and Thick Description]]"
+  - "[[Effective Teaching]]"
+  - "[[Unit of Analysis]]"
+  - "[[Geisteswissenschaften]]"
+  - "[[Dialogue in Education]]"
+  - "[[Neoliberalism]]"
+  - "[[Learnology]]"
+  - "[[Intangible Spiritual Forces]]"
+  - "[[Positivism]]"
+related_theories:
+  - "[[Behaviorism]]"
+  - "[[Human Capital Theory]]"
+  - "[[Organizational Culture]]"
+  - "[[Postmodernism]]"
+related_methods:
+  - "[[Fieldwork]]"
+  - "[[Ethnography]]"
 related_instruments: []
-related_persons: []
-related_facts: []
-related_arguments: []
+related_persons:
+  - "[[Robin Alexander]]"
+  - "[[Patricia Broadfoot]]"
+  - "[[Harold Noah]]"
+  - "[[George Psacharopoulos]]"
+  - "[[Andreas Kazamias]]"
+  - "[[Michael Sadler]]"
+related_facts:
+  - "[[PISA]]"
+  - "[[TIMSS]]"
+  - "[[World Bank]]"
+  - "[[OECD]]"
+related_arguments:
+  - "[[Argument_Kazamias_2009_HistoricalReflections]]"
 confidence: high
 status: active
 created: 2026-10-01

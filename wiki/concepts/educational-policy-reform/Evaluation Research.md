@@ -7,7 +7,7 @@ aliases:
 summary: "运用社会科学研究方法回答特定政策或项目之有效性、实施与效果的应用研究分支；在分类资助驱动下成为政策议程塑形知识生产的重要载体（Cohen et al., 2011），与探索普遍规律的蓝天研究共享方法论工具但以决策效用为归宿，其结论采纳高度受制于政治契合度与方法学因果证据门槛（Berk, 2011）。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 37
+related_count: 38
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -44,6 +44,7 @@ related_arguments:
   - "[[Argument_Berk_2011_EvalRev]]"
   - "[[Argument_Gorard_2020_ROE]]"
   - "[[Argument_Edovald_Nevill_2021_ECNUROE]]"
+  - "[[Argument_Berliner_2002_ER]]"
   - "[[Argument_Volmari_2025_CE]]"
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge]]"
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01]]"
@@ -60,7 +61,7 @@ related_facts:
 confidence: high
 status: active
 created: 2026-06-17
-updated: 2026-12-05
+updated: 2026-12-07
 ---
 
 ---

@@ -8,7 +8,7 @@ aliases:
 summary: "以学校内部组织与教学差异解释学业成就的研究取向，在政策治理中将学校重塑为可量化干预的技术对象，并在全球教育转移中被学术重商主义包装为跨国咨询商品。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 62
+related_count: 60
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -53,14 +53,12 @@ related_concepts:
   - "[[Competitiveness]]"
   - "[[Performance Pay]]"
   - "[[Shape-Shifting]]"
+  - "[[School Autonomy]]"
   - "[[Performativity]]"
-  - "[[Epistemology]]"
   - "[[Policy Borrowing]]"
   - "[[Knowledge Bank]]"
-  - "[[School Autonomy]]"
 related_theories:
   - "[[Governmentality]]"
-  - "[[Punctuated Equilibrium Theory]]"
   - "[[Academic Capitalism]]"
 related_methods:
   - "[[Accounts]]"
@@ -92,7 +90,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-23
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 ---

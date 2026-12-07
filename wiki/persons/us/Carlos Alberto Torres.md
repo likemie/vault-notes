@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 39
+person_related_count: 38
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -32,7 +32,6 @@ related_concepts:
   - "[[Financial-Intellectual Complex]]"
   - "[[Discourse]]"
   - "[[Global Citizenship]]"
-  - "[[Popular Education]]"
   - "[[Epistemology]]"
   - "[[Champ]]"
   - "[[Pact of Domination]]"
@@ -40,6 +39,7 @@ related_concepts:
   - "[[Development Education]]"
   - "[[Positivism]]"
   - "[[Educational Privatisation]]"
+  - "[[Popular Education]]"
   - "[[Conscientization]]"
   - "[[Value Neutrality]]"
   - "[[Dual School System]]"
@@ -54,7 +54,6 @@ related_theories:
 related_methods:
   - "[[Analytic Framework]]"
   - "[[Participatory Action Research]]"
-  - "[[Action Research]]"
 related_persons:
   - "[[Paulo Freire]]"
   - "[[Karl Marx]]"
@@ -73,7 +72,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-07-19
-updated: 2026-12-02
+updated: 2026-12-07
 ---
 
 ---

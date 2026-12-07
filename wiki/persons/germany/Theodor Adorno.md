@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 38
+person_related_count: 36
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -29,49 +29,47 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Mimesis]]"
   - "[[The Nonidentical]]"
-  - "[[Philosophical Aesthetics]]"
+  - "[[Promise of Happiness]]"
   - "[[Kunstformen]]"
   - "[[Enlightenment]]"
   - "[[Instrumental Rationality]]"
   - "[[Alienation]]"
   - "[[Natural Beauty]]"
-  - "[[Promise of Happiness]]"
   - "[[Aura]]"
-  - "[[Aesthetic Education]]"
 related_theories:
   - "[[Critical Theory]]"
   - "[[Adorno's Aesthetics]]"
   - "[[Hegel's Aesthetics]]"
-  - "[[Schiller's Theory of Drives]]"
 related_methods:
   - "[[Analytic Framework]]"
 related_instruments: []
 related_persons:
-  - "[[Georg Wilhelm Friedrich Hegel]]"
   - "[[Max Horkheimer]]"
   - "[[Albrecht Wellmer]]"
   - "[[Jürgen Habermas]]"
-  - "[[Georg Lukács]]"
+  - "[[Friedrich Schiller]]"
   - "[[Walter Benjamin]]"
+  - "[[Georg Wilhelm Friedrich Hegel]]"
   - "[[Karl Rosenkranz]]"
   - "[[Aristotle]]"
+  - "[[Georg Lukács]]"
   - "[[Jean-Paul Sartre]]"
-  - "[[Friedrich Schiller]]"
 related_facts:
   - "[[Philosophy of Art]]"
   - "[[Dialectic of Enlightenment]]"
   - "[[Aesthetic Theory]]"
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch10]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch03]]"
+  - "[[Argument_Hammermeister_2002_Cambridge]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch01]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch02]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch05]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch08]]"
-  - "[[Argument_Hammermeister_2002_Cambridge_Ch02]]"
-  - "[[Argument_Hammermeister_2002_Cambridge_Ch03]]"
 confidence: high
 status: active
 created: "2026-11-15"
-updated: 2026-11-29
+updated: 2026-12-07
 ---
 
 ---

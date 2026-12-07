@@ -25,14 +25,14 @@ tags:
 related_concepts: []
 related_theories:
   - "[[Actor-Centred Institutionalism]]"
-  - "[[Educational Governance Framework]]"
 related_methods: []
 related_instruments: []
 related_persons: []
 related_facts:
+  - "[[Federal Ministry of Education and Research]]"
+  - "[[DigitalPakt Schule]]"
   - "[[Kooperationsverbot]]"
   - "[[Standing Conference of the Ministers of Education and Cultural Affairs]]"
-  - "[[Federal Ministry of Education and Research]]"
 related_arguments:
   - "[[Argument_Hippach-Schneider_Rieder_2022_RCIE]]"
 confidence: high

@@ -41,8 +41,8 @@ related_concepts:
   - "[[Scaffolding]]"
   - "[[Operationalization]]"
   - "[[Determinism]]"
-  - "[[Institutional Exhaustion]]"
   - "[[Document]]"
+  - "[[Institutional Exhaustion]]"
 related_theories:
   - "[[Historical Institutionalism]]"
   - "[[Theory of Gradual Institutional Change]]"

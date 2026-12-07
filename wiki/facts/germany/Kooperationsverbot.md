@@ -11,7 +11,7 @@ subtype: policy
 region: germany
 fact_region: "germany"
 fact_kind: "policy"
-fact_related_count: 6
+fact_related_count: 5
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#dbeafe"
@@ -25,20 +25,19 @@ tags:
 related_concepts: []
 related_theories:
   - "[[Actor-Centred Institutionalism]]"
-  - "[[Educational Governance Framework]]"
 related_methods: []
 related_instruments: []
 related_persons: []
 related_facts:
-  - "[[DigitalPakt Schule]]"
-  - "[[Standing Conference of the Ministers of Education and Cultural Affairs]]"
   - "[[Federal Ministry of Education and Research]]"
+  - "[[Standing Conference of the Ministers of Education and Cultural Affairs]]"
+  - "[[DigitalPakt Schule]]"
 related_arguments:
   - "[[Argument_Hippach-Schneider_Rieder_2022_RCIE]]"
 confidence: high
 status: draft
 created: 2026-11-21
-updated: 2026-11-21
+updated: 2026-12-07
 ---
 
 ---

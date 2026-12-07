@@ -7,7 +7,7 @@ aliases:
 summary: "指一种向内审视自身思维品质、自足且与外在功利目的相对绝缘的批判反思状态；在精英教育中通过强分类与弱框架的独立探究课程将认识论准则内化为自律性心智习惯，塑造具有智力优越感与领袖责任的神圣主体认同"
 type: concept
 domain: "educational-philosophy"
-related_count: 0
+related_count: 8
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -18,10 +18,22 @@ tags:
   - theme/elite-schooling
   - theme/critical-thinking
   - theme/stratification
+related_concepts:
+  - "[[Instrumental Rationality]]"
+  - "[[Curricular Form]]"
+  - "[[Sacred and Profane Knowledge]]"
+  - "[[Community of Inquiry]]"
+related_theories:
+  - "[[Paul-Elder Critical Thinking Framework]]"
+  - "[[Bernstein's Theory of Pedagogic Codes]]"
+related_persons:
+  - "[[Basil Bernstein]]"
+related_arguments:
+  - "[[Argument_Lim_2015_CurricInq]]"
 confidence: high
 status: draft
 created: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---
@@ -76,7 +88,7 @@ updated: 2026-11-19
 > [!concept-proposition] 命题一｜强分类学科绝缘将思维知识转化为神圣自足的阶层象征资本
 > **专门学科壁垒的崇高化机制** 精英学校开设四年制独立专门哲学必修课，将思维训练从常规科目中隔离，确立了独特的认识论壁垒。知识摆脱了对外部经济效益的从属关系，升华为内在自足的神圣知识，赋予学习者深厚的智力优越感。[[Argument_Lim_2015_CurricInq|(Lim & Apple, 2015, p. 484)]]
 
-> [!claim] Lim & Apple (2015)
+> [!claim] [[Argument_Lim_2015_CurricInq|Lim and Apple (2015)]]
 > **学术绝缘屏障** 精英学校通过充沛的办学资源建立起抵御功利经济理性的绝缘屏障，引导学生在形式逻辑、法理学、伦理学与科学哲学的体系化浸润中确立对纯粹智力探索的学科认同，将其毕业生的阶层身份转化为超然中立的学术造诣与社会责任感。[[Argument_Lim_2015_CurricInq|(Lim & Apple, 2015, pp. 482–484)]]
 
 ---
@@ -84,7 +96,7 @@ updated: 2026-11-19
 > [!concept-proposition] 命题二｜弱框架去中心化互动促使认识论评价准则内化为主体自觉的心智习惯
 > **自律性心智习惯的转化机制** 在弱框架控制的研讨课上，教师退居去中心化位置并允许学生自主选定议题与讨论节奏；通过基于多维表现量规的同行互评，评价准则被学生主体深度内化，转化为自恋理性的稳定惯习。[[Argument_Lim_2015_CurricInq|(Lim & Apple, 2015, p. 484)]]
 
-> [!claim] Lim & Apple (2015)
+> [!claim] [[Argument_Lim_2015_CurricInq|Lim and Apple (2015)]]
 > **心智习惯内化** 精英高中哲学系主任指出，除了具体技能与严密思考，更深层的核心在于内化这些过程，使其化为学生思考习惯的一部分。学生在探究共同体中自主论辩，并将基于保罗与埃尔德九项认识论标准的评价准则转化为自我监督的心智习惯，最终在形式平等的唯才考核中被系统性误认为纯粹的个人天资。[[Argument_Lim_2015_CurricInq|(Lim & Apple, 2015, pp. 483–485)]]
 
 ---
@@ -92,8 +104,8 @@ updated: 2026-11-19
 > [!contrast-table] 所有命题归纳
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
-> | **课程绝缘机制** | 强分类隔离外部经济功利，赋予知识自足神圣属性与阶层声望 | 独立哲学必修课程 | Lim & Apple (2015); Bernstein (2000) |
-> | **心智内化机制** | 弱框架去中心化研讨与表现性量规引导反思准则主体化 | 探究共同体同行互评 | Lim & Apple (2015); Beck (2002) |
+> | **课程绝缘机制** | 强分类隔离外部经济功利，赋予知识自足神圣属性与阶层声望 | 独立哲学必修课程 | [[Argument_Lim_2015_CurricInq\|Lim and Apple (2015)]]; Bernstein (2000) |
+> | **心智内化机制** | 弱框架去中心化研讨与表现性量规引导反思准则主体化 | 探究共同体同行互评 | [[Argument_Lim_2015_CurricInq\|Lim and Apple (2015)]]; Beck (2002) |
 
 ---
 
@@ -125,4 +137,4 @@ updated: 2026-11-19
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Lim_2015_CurricInq|Lim & Apple (2015)]] — 实证揭示顶尖精英高中通过独立四年制哲学必修课与探究共同体涵育自恋理性，将特权教养包装为客观个人天资。
+> - [[Argument_Lim_2015_CurricInq|Lim and Apple (2015)]] — 实证揭示顶尖精英高中通过独立四年制哲学必修课与探究共同体涵育自恋理性，将特权教养包装为客观个人天资。

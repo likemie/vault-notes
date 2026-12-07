@@ -6,10 +6,10 @@ aliases:
 summary: "实证研究与社会科学中可被测量或观察且在不同个体、组织或系统之间发生变异的特征或属性，是构建假说与检验因果关系的基本分析单位；比较教育实证主义代际通过以概念变量替代国别专名，奠定了跨系统经验假说检验的科学基石。"
 type: concept
 domain: "research-methodology"
-related_count: 56
-related_level: 5
-related_stars: "💎⭐⭐"
-related_color: "#fecdd3"
+related_count: 61
+related_level: 6
+related_stars: "💎💎"
+related_color: "#ddd6fe"
 tags:
   - subject/research-methodology
   - paradigm/positivist
@@ -41,9 +41,11 @@ related_concepts:
   - "[[Falsification]]"
   - "[[Research Question]]"
   - "[[Cultural Capital]]"
+  - "[[Streetlight Effect]]"
   - "[[Commensuration]]"
   - "[[Counterfactual]]"
-related_theories: []
+related_theories:
+  - "[[Offer-Use Model]]"
 related_methods:
   - "[[Multiple Regression]]"
   - "[[Survey Research]]"
@@ -67,6 +69,7 @@ related_persons:
   - "[[Andreas Kazamias]]"
   - "[[Auguste Comte]]"
   - "[[Gerald Grace]]"
+  - "[[Ewald Terhart]]"
 related_facts:
   - "[[Web of Science]]"
 related_arguments:
@@ -76,6 +79,8 @@ related_arguments:
   - "[[Argument_Wang_Barabasi_2021_Cambridge_Unit07]]"
   - "[[Argument_Sinatra_2016_Science]]"
   - "[[Argument_Grace_2010_NZJES]]"
+  - "[[Argument_Terhart_2014_HolyGrail]]"
+  - "[[Argument_Terhart_2018_AllgemeineDidaktik]]"
   - "[[Argument_Deng_2016_CE]]"
 confidence: high
 status: completed

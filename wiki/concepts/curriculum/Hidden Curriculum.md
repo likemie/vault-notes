@@ -7,7 +7,7 @@ aliases:
 summary: "在学校日常规则、权力关系与社会互动中隐蔽传递的价值观、权威秩序和行为规范，揭示正式学科内容之外的社会学习。"
 type: concept
 domain: "curriculum"
-related_count: 10
+related_count: 11
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -16,6 +16,7 @@ tags:
   - sociology-of-education
   - theme/power
 related_concepts:
+  - "[[Null Curriculum]]"
   - "[[Knowledge Questions]]"
   - "[[Variable]]"
   - "[[Curriculum Ideologies]]"
@@ -32,7 +33,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-10-07
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 ---

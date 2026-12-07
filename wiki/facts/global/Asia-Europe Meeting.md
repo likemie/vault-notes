@@ -34,10 +34,10 @@ related_methods: []
 related_instruments: []
 related_persons: []
 related_facts:
-  - "[[ASEAN]]"
-  - "[[EU]]"
   - "[[Asia-Europe Foundation]]"
   - "[[SHARE Programme]]"
+  - "[[ASEAN]]"
+  - "[[EU]]"
   - "[[European Qualifications Framework]]"
   - "[[Bologna Process]]"
 related_arguments:

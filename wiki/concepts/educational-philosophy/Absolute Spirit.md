@@ -15,8 +15,8 @@ tags:
   - theme/aesthetics
   - theme/idealism
 related_concepts:
-  - "[[End of Art]]"
   - "[[The Nonidentical]]"
+  - "[[End of Art]]"
 related_theories:
   - "[[Hegel's Aesthetics]]"
   - "[[Adorno's Aesthetics]]"

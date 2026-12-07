@@ -9,7 +9,7 @@ aliases:
 summary: "教育与社会科学中建立原因与效果之间关系的推理体系，涵盖概率因果、反事实潜在结果模型、因果识别设计层级（RCT/QED/RDD/SCD）以及生成性因果机制与筛选隔离逻辑。"
 type: concept
 domain: "educational-philosophy"
-related_count: 108
+related_count: 102
 related_level: 10
 related_stars: "💎💎💎⭐"
 related_color: "#ddd6fe"
@@ -52,18 +52,15 @@ related_concepts:
   - "[[Empiricism]]"
   - "[[Policy Borrowing]]"
   - "[[Credibility Revolution]]"
-  - "[[Initial Teacher Training]]"
   - "[[Strategic Compliance]]"
   - "[[Implementation Fidelity]]"
   - "[[Open-Mindedness]]"
   - "[[Emergence]]"
   - "[[Heterogeneity]]"
-  - "[[Alienation]]"
   - "[[Nomothetic]]"
   - "[[Idiographic]]"
   - "[[National Character]]"
   - "[[Visible Learning]]"
-  - "[[Causal Processes]]"
   - "[[Policy Translation]]"
   - "[[External Validity]]"
   - "[[Document]]"
@@ -85,7 +82,6 @@ related_methods:
   - "[[Pretest-Posttest Control Group Design]]"
   - "[[Difference-in-Differences]]"
   - "[[Factorial Design]]"
-  - "[[Pilot Testing]]"
   - "[[Process Tracing]]"
   - "[[Qualitative Research]]"
   - "[[Ethnography]]"
@@ -97,8 +93,6 @@ related_methods:
   - "[[Statistical Significance]]"
   - "[[Meta-analysis]]"
   - "[[Instrumental Variables]]"
-  - "[[Single-Subject Design]]"
-  - "[[ABAB Design]]"
   - "[[Causal Modeling]]"
   - "[[Meta-meta-analysis]]"
 related_instruments: []
@@ -113,7 +107,6 @@ related_facts:
   - "[[Blueprints for Healthy Youth Development]]"
   - "[[Home Visiting Evidence of Effectiveness]]"
   - "[[Top Institute for Evidence-Based Education Research]]"
-  - "[[Advanced Technological Education]]"
   - "[[Howard Hughes Medical Institute]]"
   - "[[NIH R01 Grant]]"
   - "[[United States Congress]]"
@@ -135,6 +128,7 @@ related_arguments:
   - "[[Argument_Golovchin_2019_ESC]]"
   - "[[Argument_Azoulay_2011_RJE]]"
   - "[[Argument_Barrenechea_2023_JEC]]"
+  - "[[Argument_Cowen_2015_CHESS]]"
 confidence: high
 status: active
 created: 2026-05-31

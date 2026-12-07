@@ -7,7 +7,7 @@ summary: "质性研究中研究者在实地现场或观察后尽快记录的文�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 14
+method_related_count: 13
 method_related_level: 1
 method_related_stars: "⭐"
 method_related_color: "#dbeafe"
@@ -20,18 +20,16 @@ tags:
   - method/ethnography
 related_concepts:
   - "[[Unit of Analysis]]"
-  - "[[Note-Taking]]"
-  - "[[Covert Research]]"
   - "[[Reflexivity]]"
   - "[[Rich and Thick Description]]"
+  - "[[Covert Research]]"
 related_theories: []
 related_methods:
-  - "[[Non-participant Observation]]"
   - "[[Participant Observation]]"
+  - "[[Non-participant Observation]]"
   - "[[Case Study]]"
   - "[[Ethnography]]"
   - "[[Transcription in Qualitative Research]]"
-  - "[[Questionnaire]]"
 related_instruments: []
 related_persons: []
 related_facts: []
@@ -39,10 +37,11 @@ related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch14]]"
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch23]]"
   - "[[Argument_Xie_2017_PKUER]]"
+  - "[[Argument_DeJong_2026_SHE]]"
 confidence: medium
 status: draft
 created: 2026-07-11
-updated: 2026-11-26
+updated: 2026-12-07
 ---
 
 ---

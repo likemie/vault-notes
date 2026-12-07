@@ -9,7 +9,7 @@ subtype: program
 region: us
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 13
+fact_related_count: 12
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -26,7 +26,6 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[College and Career Readiness]]"
   - "[[Apprenticeship]]"
-  - "[[Document]]"
 related_theories: []
 related_methods:
   - "[[Questionnaire]]"
@@ -45,7 +44,7 @@ related_arguments:
 confidence: high
 status: stable
 created: 2026-09-26
-updated: 2026-11-02
+updated: 2026-12-07
 ---
 
 ---

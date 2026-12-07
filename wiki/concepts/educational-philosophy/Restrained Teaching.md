@@ -7,14 +7,21 @@ aliases:
 summary: "欧陆教学论（Didaktik）传统的共同核心，主张教学通过审慎克制与最小必要介入，在区分知识内容与教育性意义的前提下，为学生个体性与社会性的自主教化展开保留自由空间。"
 type: concept
 domain: "educational-philosophy"
-related_count: 0
+related_count: 4
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
+related_concepts:
+  - "[[Bildung]]"
+  - "[[Didaktik]]"
+related_persons:
+  - "[[Wolfgang Klafki]]"
+related_arguments:
+  - "[[Argument_Hopmann_2007_EERJ]]"
 confidence: high
 status: draft
 created: 2026-11-20
-updated: 2026-11-20
+updated: 2026-12-07
 ---
 
 ---

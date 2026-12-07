@@ -10,10 +10,10 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 35
-person_related_level: 3
-person_related_stars: "💎"
-person_related_color: "#ede9fe"
+person_related_count: 29
+person_related_level: 2
+person_related_stars: "⭐⭐"
+person_related_color: "#e0e7ff"
 born: "1943"
 died: ""
 lifespan: "1943–至今"
@@ -33,16 +33,11 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Structural Adjustment Programs]]"
   - "[[Policy Borrowing]]"
-  - "[[Knowledge Production]]"
   - "[[Neoliberalism]]"
-  - "[[Theoretical Perspective]]"
-  - "[[Policy Conditionalities]]"
   - "[[Researching Up and Researching Down]]"
-  - "[[Homophily]]"
-  - "[[Heterogeneity]]"
-  - "[[Washington Consensus]]"
   - "[[Disciplina and Doctrina]]"
   - "[[Technical Rationality]]"
+  - "[[Policy Conditionalities]]"
   - "[[Development Education]]"
 related_theories:
   - "[[Pluralism]]"
@@ -62,15 +57,14 @@ related_persons:
 related_facts:
   - "[[World Bank]]"
   - "[[International Monetary Fund]]"
-  - "[[UNESCO]]"
 related_arguments:
   - "[[Argument_Olmos_Torres_2009_StateTheories]]"
-  - "[[Argument_Kazamias_2009_HistoricalReflections]]"
   - "[[Argument_Vavrus_2006_CICE]]"
+  - "[[Argument_Kazamias_2009_HistoricalReflections]]"
 confidence: high
 status: completed
 created: 2026-09-28
-updated: 2026-11-20
+updated: 2026-12-07
 ---
 
 ---

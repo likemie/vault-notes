@@ -9,7 +9,7 @@ subtype: organization
 region: multi
 fact_region: "multi"
 fact_kind: "organization"
-fact_related_count: 15
+fact_related_count: 16
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
@@ -43,11 +43,12 @@ related_facts:
   - "[[ASEAN University Network]]"
 related_arguments:
   - "[[Argument_Chou_2017_PolSoc]]"
+  - "[[Argument_Indrarajah_2026_NJCIE]]"
   - "[[Argument_Dang_2017_ORE]]"
 confidence: high
 status: active
 created: 2026-10-29
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 > [!claim] 核心定位

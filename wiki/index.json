@@ -5474,7 +5474,8 @@
     "type": "concept",
     "path": "wiki/concepts/educational-philosophy/Complexity Reduction.md",
     "aliases": [
-      "复杂性缩减"
+      "复杂性缩减",
+      "复杂性化简"
     ]
   },
   {
@@ -58731,6 +58732,11 @@
     "title": "Argument_Greene_2018_JEP",
     "type": "argument",
     "path": "wiki/arguments/journal-articles/Journal of Educational Psychology/Argument_Greene_2018_JEP.md"
+  },
+  {
+    "title": "Argument_Handley_2021_JFDL",
+    "type": "argument",
+    "path": "wiki/arguments/journal-articles/Journal of Formative Design in Learning/Argument_Handley_2021_JFDL.md"
   },
   {
     "title": "Argument_VanderKloet_Campisi_2023_JHEPM",

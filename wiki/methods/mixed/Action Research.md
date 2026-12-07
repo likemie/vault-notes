@@ -6,9 +6,9 @@ summary: "研究者与实践者平等合作，通过计划—行动—观察—�
 type: method
 method_type: mixed
 method_family: "mixed"
-method_related_count: 47
-method_related_level: 4
-method_related_stars: "💎⭐"
+method_related_count: 50
+method_related_level: 5
+method_related_stars: "💎⭐⭐"
 method_related_color: "#fef3c7"
 cssclasses:
   - method-manual
@@ -57,14 +57,17 @@ related_methods:
 related_persons:
   - "[[Kurt Lewin]]"
   - "[[Stephen Kemmis]]"
+  - "[[Herbert Altrichter]]"
 related_arguments:
   - "[[Argument_QiMei_2015_EducationalResearchMethods]]"
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18]]"
   - "[[Argument_Gorard_2020_ROE]]"
   - "[[Argument_Edmondson_2005_EPAA]]"
+  - "[[Argument_Meyer_2014_InterpretingData]]"
   - "[[Argument_Peterson_1987_OpenCourt_Ch02]]"
   - "[[Argument_Peterson_1987_OpenCourt_Ch04]]"
   - "[[Argument_Bangs_2022_PerspectivesOnResearch]]"
+  - "[[Argument_Cowen_2015_CHESS]]"
 related_facts:
   - "[[Reading Excellence Act]]"
   - "[[International Schools Examination Syndicate]]"

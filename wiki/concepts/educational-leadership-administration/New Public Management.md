@@ -7,7 +7,7 @@ aliases:
 summary: "以企业管理与市场竞争逻辑重塑公共部门的治理范式，强调绩效指标、产出控制、性价比核算、供给竞争与服务外包；经合组织等借“良治”话语将教育治理从目的辩论置换为投入产出效率与比较绩效远处掌舵，在带来微观成本控制的同时导致公共部门去技能化与创新治理的青蛙视角。"
 type: concept
 domain: "educational-leadership-administration"
-related_count: 96
+related_count: 99
 related_level: 9
 related_stars: "💎💎💎"
 related_color: "#ddd6fe"
@@ -66,6 +66,7 @@ related_concepts:
   - "[[Critical Pedagogy]]"
   - "[[Policy Borrowing]]"
   - "[[Normal School]]"
+  - "[[De-coupled Bureaucracy]]"
   - "[[Internationalization of Higher Education]]"
   - "[[Problematisation]]"
   - "[[System-Wide Improvement]]"
@@ -115,15 +116,17 @@ related_arguments:
   - "[[Argument_Schulze-Cleven_2017_HE]]"
   - "[[Argument_Mazzucato_2018_ICC]]"
   - "[[Argument_Sarbiewska_2019_KiW]]"
+  - "[[Argument_Munch_2014_TCR]]"
+  - "[[Argument_Sjøberg_2015_EJMSTE]]"
   - "[[Argument_Verger_2019_Discourse]]"
   - "[[Argument_Kuortti_2025_JEdPolicy]]"
+  - "[[Argument_Maassen_Stensaker_2019_HEQ]]"
   - "[[Argument_Legrand_2012_PolStud]]"
   - "[[Argument_Barrenechea_2023_JEC]]"
-  - "[[Argument_Munch_2014_TCR]]"
 confidence: high
 status: active
 created: 2026-05-02
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 ---

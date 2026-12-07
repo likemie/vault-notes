@@ -12,7 +12,7 @@ subtype: policy
 region: us
 fact_region: "us"
 fact_kind: "policy"
-fact_related_count: 11
+fact_related_count: 10
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dbeafe"
@@ -25,12 +25,9 @@ tags:
   - region/us
   - level/k12
 related_concepts:
-  - "[[Value-Added Model]]"
   - "[[Teacher Effects]]"
-  - "[[Academic Achievement]]"
   - "[[Test-Based Accountability]]"
   - "[[School Accountability Systems]]"
-  - "[[Visible Learning]]"
 related_theories:
   - "[[Process-Product Paradigm]]"
 related_persons:
@@ -40,10 +37,13 @@ related_facts:
   - "[[Tennessee STAR Project 1985-1989]]"
 related_arguments:
   - "[[Argument_Terhart_2014_HolyGrail]]"
+  - "[[Argument_Terhart_2011_JCS]]"
+related_methods:
+  - "[[Value-Added Model]]"
 confidence: high
 status: active
 created: 2026-11-24
-updated: 2026-11-24
+updated: 2026-12-07
 ---
 
 ---

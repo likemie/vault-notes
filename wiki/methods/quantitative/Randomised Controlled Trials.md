@@ -10,7 +10,7 @@ summary: "通过随机分配和变量控制建立因果关系的实验设计，�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 174
+method_related_count: 176
 method_related_level: 17
 method_related_stars: "💎💎💎💎💎⭐⭐"
 method_related_color: "#dcfce7"
@@ -199,6 +199,8 @@ related_arguments:
   - "[[Argument_Legrand_2012_PolStud]]"
   - "[[Argument_Liu_2023_NHB]]"
   - "[[Argument_Berliner_2002_ER]]"
+  - "[[Argument_Zhang_2022_EPR]]"
+  - "[[Argument_Cowen_2015_CHESS]]"
 related_instruments:
   - "[[Study Design and Implementation Assessment Device]]"
 confidence: high

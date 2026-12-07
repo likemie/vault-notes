@@ -9,7 +9,7 @@ aliases:
 summary: "新自由主义高等教育体制中将无家庭负担、全天候投入科研操演且具备无限空间流动性的原子化劳动者预设为理想学者，从而系统性贬抑并边缘化育儿、赡养与情感照料劳动的制度性偏向；揭示了学术界性别不平等与早期科研人员被迫向另类学术岗位转移的深层结构机制。"
 type: concept
 domain: "higher-education"
-related_count: 20
+related_count: 21
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -37,6 +37,7 @@ related_concepts:
   - "[[Academic Freedom]]"
   - "[[Knowledge Production]]"
   - "[[Academicity]]"
+  - "[[Blended Professional]]"
   - "[[Third Space Discourse]]"
 related_theories:
   - "[[Davies' Subjectification Theory]]"
@@ -50,7 +51,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-11-25
-updated: 2026-11-25
+updated: 2026-12-07
 ---
 
 ---

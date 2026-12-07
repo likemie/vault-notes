@@ -7,7 +7,7 @@ aliases:
 summary: "Maxwell 质性效度体系的核心类型之一，指研究忠实捕捉情境与事件对参与者本人的主观意义、术语体系与行动意图的能力；在量化实证与二阶综合中常被延伸指涉推论能否准确反映底层干预与测量真实内涵的解释恰切性。"
 type: concept
 domain: "research-methodology"
-related_count: 47
+related_count: 44
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -20,8 +20,8 @@ related_concepts:
   - "[[Emic and Etic]]"
   - "[[Discourse]]"
   - "[[Metascience]]"
-  - "[[Homophily]]"
   - "[[Descriptive Validity]]"
+  - "[[Double Hermeneutic]]"
   - "[[Theoretical Validity]]"
   - "[[Construct Validity]]"
   - "[[Causality]]"
@@ -31,10 +31,8 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Interpretivism]]"
   - "[[Epistemology]]"
-  - "[[Double Hermeneutic]]"
   - "[[Scientific Explanation]]"
   - "[[Visible Learning]]"
-  - "[[Research Question]]"
   - "[[Writing Programs]]"
   - "[[Document]]"
   - "[[Rich and Thick Description]]"
@@ -46,7 +44,6 @@ related_concepts:
   - "[[Reliability]]"
   - "[[Subjectivism]]"
   - "[[Pragmatic Paradigm]]"
-  - "[[Direct Instruction]]"
   - "[[PICO Framework]]"
 related_methods:
   - "[[Qualitative Research]]"
@@ -70,7 +67,7 @@ related_persons:
 confidence: high
 status: draft
 created: 2026-06-23
-updated: 2026-12-01
+updated: 2026-12-07
 ---
 
 ---

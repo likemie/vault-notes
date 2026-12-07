@@ -12,10 +12,10 @@ cssclasses:
   - person-page
 nationality: hungary
 person_region: "hungary"
-person_related_count: 19
-person_related_level: 1
-person_related_stars: "⭐"
-person_related_color: "#dbeafe"
+person_related_count: 20
+person_related_level: 2
+person_related_stars: "⭐⭐"
+person_related_color: "#e0e7ff"
 born: "1913"
 died: "1996"
 lifespan: "1913–1996"
@@ -43,7 +43,8 @@ related_theories:
 related_methods:
   - "[[Network Analysis]]"
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Paul Erdős]]"
 related_facts:
   - "[[Institute for Advanced Study]]"
   - "[[Web of Science]]"
@@ -53,7 +54,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-10-30"
-updated: 2026-11-11
+updated: 2026-12-07
 ---
 
 ---

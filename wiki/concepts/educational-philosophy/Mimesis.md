@@ -7,17 +7,41 @@ aliases:
 summary: "西方美学史的核心范畴，指艺术对自然或实在的模仿与再现；黑格尔以正确性不等于真理等三重论证拒斥巴洛克以来自然主义摹仿论，与亚里士多德、卡西尔、卢卡奇及阿多诺形成对照。"
 type: concept
 domain: "educational-philosophy"
-related_count: 0
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 20
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - field/educational-philosophy
   - theme/aesthetics
+related_concepts:
+  - "[[Typicality]]"
+  - "[[The Nonidentical]]"
+  - "[[Aesthetics of Ugliness]]"
+related_theories:
+  - "[[Hegel's Aesthetics]]"
+  - "[[Cassirer's Aesthetics]]"
+  - "[[Lukács's Aesthetics]]"
+  - "[[Adorno's Aesthetics]]"
+related_persons:
+  - "[[Georg Wilhelm Friedrich Hegel]]"
+  - "[[Theodor Adorno]]"
+  - "[[Ernst Cassirer]]"
+  - "[[Georg Lukács]]"
+  - "[[Plato]]"
+  - "[[Friedrich Wilhelm Joseph Schelling]]"
+  - "[[Arthur Schopenhauer]]"
+  - "[[Aristotle]]"
+related_arguments:
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch05]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch10]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch08]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch09]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch02]]"
 confidence: high
 status: draft
 created: "2026-11-15"
-updated: 2026-11-28
+updated: 2026-12-07
 ---
 
 ---

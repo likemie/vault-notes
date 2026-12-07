@@ -10,7 +10,7 @@ aliases:
 summary: "因果推断中通过构建与设想原因不存在时的潜在结果以识别真实因果效应的核心推理机制，在实证研究中依托控制组与随机分配构建无偏反事实代理"
 type: concept
 domain: "research-methodology"
-related_count: 64
+related_count: 66
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -41,6 +41,7 @@ related_concepts:
   - "[[Heterogeneity]]"
   - "[[Ontology]]"
   - "[[Hawthorne Effect]]"
+  - "[[Logic Model]]"
   - "[[Cooperative Integrated Reading and Composition]]"
   - "[[Statistical Analysis Plan]]"
   - "[[Researcher Degrees of Freedom]]"
@@ -87,6 +88,7 @@ related_arguments:
   - "[[Argument_Sinatra_2016_Science]]"
   - "[[Argument_Fortunato_2018_Science]]"
   - "[[Argument_Wang_Barabasi_2021_Cambridge_Unit11]]"
+  - "[[Argument_Ross_Morrison_2021_ECNUROE]]"
   - "[[Argument_Barrenechea_2023_JEC]]"
 related_instruments:
   - "[[EEF Padlock Security Rating]]"

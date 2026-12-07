@@ -19,12 +19,12 @@ tags:
 - paradigm/constructivist
 related_concepts:
   - "[[Constructivist Paradigm]]"
-  - "[[Objectivism]]"
   - "[[Goal-Controlled Mode]]"
   - "[[Intuition-Dependent Mode]]"
   - "[[Epistemology]]"
   - "[[Paradigm]]"
   - "[[Research Question]]"
+  - "[[Objectivism]]"
   - "[[Internal Validity]]"
 related_theories: []
 related_methods:
@@ -34,8 +34,8 @@ related_methods:
   - "[[Questionnaire]]"
 related_persons: []
 related_arguments:
-  - "[[Argument_Zheng_2023_ShanghaiSanlian]]"
   - "[[Argument_Zheng_2023_ShanghaiSanlian_Ch02]]"
+  - "[[Argument_Zheng_2023_ShanghaiSanlian]]"
 confidence: low
 status: draft
 created: '2026-05-08'

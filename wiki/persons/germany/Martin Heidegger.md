@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 14
+person_related_count: 13
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -23,14 +23,14 @@ tags:
   - theme/aesthetics
   - theme/phenomenology
 related_concepts:
+  - "[[Philosophical Aesthetics]]"
   - "[[World and Earth]]"
   - "[[Aesthetic Idea]]"
   - "[[Aesthetic Truth]]"
-  - "[[Philosophical Aesthetics]]"
+  - "[[Philosophical Hermeneutics]]"
 related_theories:
   - "[[Heidegger's Aesthetics]]"
   - "[[Schelling's Aesthetics]]"
-  - "[[Philosophical Hermeneutics]]"
 related_methods: []
 related_instruments: []
 related_persons:
@@ -39,14 +39,13 @@ related_persons:
   - "[[Immanuel Kant]]"
   - "[[Friedrich Hölderlin]]"
   - "[[Friedrich Nietzsche]]"
-  - "[[Theodor Adorno]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch09]]"
 confidence: high
 status: active
 created: "2026-11-16"
-updated: 2026-11-16
+updated: 2026-12-07
 ---
 
 ---

@@ -10,7 +10,7 @@ summary: "用于辅助质性研究中文本、音频与图像数据组织、编�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 51
+method_related_count: 53
 method_related_level: 5
 method_related_stars: "💎⭐⭐"
 method_related_color: "#dbeafe"
@@ -77,10 +77,12 @@ related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch28]]"
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch30]]"
   - "[[Argument_Wang_2025_CE]]"
+  - "[[Argument_DeJong_2024_SHE]]"
+  - "[[Argument_DeJong_2026_SHE]]"
 confidence: medium
 status: draft
 created: 2026-06-01
-updated: 2026-11-26
+updated: 2026-12-07
 ---
 
 ---

@@ -10,7 +10,7 @@ subtype: organization
 region: global
 fact_region: "global"
 fact_kind: "organization"
-fact_related_count: 204
+fact_related_count: 207
 fact_related_level: 20
 fact_related_stars: "💎💎💎💎💎💎⭐⭐"
 fact_related_color: "#fecdd3"
@@ -99,6 +99,7 @@ related_concepts:
   - "[[Epistemology]]"
   - "[[Alienation]]"
   - "[[Navigation Metaphor in Comparative Education]]"
+  - "[[Class Size]]"
   - "[[Learning by Doing]]"
   - "[[Total Quality Management]]"
   - "[[Institutional Complementarity]]"
@@ -208,6 +209,7 @@ related_facts:
   - "[[PISA for Schools]]"
   - "[[Building Evidence in Education]]"
   - "[[Learning Data Compact]]"
+  - "[[Pearson Inc]]"
   - "[[World Education Reform Database]]"
   - "[[European Commission]]"
 related_arguments:
@@ -235,13 +237,14 @@ related_arguments:
   - "[[Argument_Barrenechea_2023_JEC]]"
   - "[[Argument_Munch_2014_TCR]]"
   - "[[Argument_Larsen_2019_EducSci]]"
+  - "[[Argument_Sjøberg_2015_EJMSTE]]"
   - "[[Argument_Deng_2016_CE]]"
   - "[[Argument_Ertl_2006_ORE]]"
   - "[[Argument_Nordtveit_2011_IJED]]"
 confidence: high
 status: active
 created: 2026-10-14
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 > [!claim] 核心定位

@@ -10,7 +10,7 @@ aliases:
 summary: "波普尔提出的科学划界与检验标准，主张科学理论的标志在于其承担被经验反驳的风险；在比较教育学中驱动了从古典历史向假说检验与问题解决法的转型，在科学学中通过跨世纪全量文献大数据成功检验并证伪了科学增长饱和假说。"
 type: concept
 domain: "educational-philosophy"
-related_count: 70
+related_count: 71
 related_level: 7
 related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
@@ -33,13 +33,13 @@ related_concepts:
   - "[[Operationalization]]"
   - "[[Transnational Education]]"
   - "[[Heterogeneity]]"
+  - "[[Visible Learning]]"
   - "[[Variable]]"
   - "[[Scientific Explanation]]"
   - "[[Critical Thinking]]"
   - "[[International Baccalaureate]]"
   - "[[Theory of Knowledge]]"
   - "[[Empiricism]]"
-  - "[[Visible Learning]]"
   - "[[Preregistration]]"
   - "[[Primary and Secondary Documents]]"
   - "[[Problem Solving]]"
@@ -69,13 +69,13 @@ related_persons:
   - "[[Derek de Solla Price]]"
   - "[[Crane Brinton]]"
   - "[[Louis Cohen]]"
+  - "[[John Hattie]]"
   - "[[Harold Noah]]"
   - "[[Max Eckstein]]"
   - "[[Michael Sadler]]"
   - "[[Isaac Kandel]]"
   - "[[Brian Holmes]]"
   - "[[Andreas Kazamias]]"
-  - "[[John Hattie]]"
   - "[[Roberta Sinatra]]"
   - "[[Dashun Wang]]"
   - "[[Albert-László Barabási]]"
@@ -89,17 +89,18 @@ related_arguments:
   - "[[Argument_Wang_Barabasi_2021_Cambridge_Unit07]]"
   - "[[Argument_Mattheou_2009_ScientificParadigm]]"
   - "[[Argument_Kazamias_2009_ForgottenThemes]]"
+  - "[[Argument_Demantowsky_Waldis_2014_HistoryEducation]]"
   - "[[Argument_Kazamias_2009_HistoricalReflections]]"
   - "[[Argument_Zemplen_2007_SciEduc]]"
   - "[[Argument_Kalmendal_2025_PsyArXiv]]"
   - "[[Argument_Sinatra_2016_Science]]"
+  - "[[Argument_Brugelmann_2014_LocalPractice]]"
   - "[[Argument_Knudsen_2017_NordSTEP]]"
   - "[[Argument_Barrenechea_2023_JEC]]"
-  - "[[Argument_Brugelmann_2014_LocalPractice]]"
 confidence: high
 status: active
 created: 2026-06-13
-updated: 2026-12-01
+updated: 2026-12-07
 ---
 
 ---

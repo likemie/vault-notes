@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: "ukraine"
 person_region: "ukraine"
-person_related_count: 7
+person_related_count: 6
 person_related_level: 0
 person_related_stars: "☆"
 person_related_color: "#e5e7eb"
@@ -25,22 +25,21 @@ tags:
   - theme/nationalism
 related_concepts:
   - "[[Print-Language]]"
-  - "[[Philological Revolution]]"
   - "[[Reading Coalition]]"
+  - "[[Philological Revolution]]"
   - "[[Modular Nationalism]]"
 related_theories: []
 related_methods: []
 related_instruments: []
 related_persons:
   - "[[Hugh Seton-Watson]]"
-  - "[[Benedict Anderson]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Anderson_2016_Verso_Ch05]]"
 confidence: high
 status: draft
 created: 2026-11-13
-updated: 2026-11-13
+updated: 2026-12-07
 ---
 
 ---

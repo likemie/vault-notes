@@ -7,7 +7,7 @@ aliases:
 summary: "大学教师与学生在追求学术真理、传播思想、开展科研以及自主决定教学与学业评价方式上享有的不受非学术干预的法定与制度化自主权。既是知识生产开放渗透性的基石，也是产学合作知识产权博弈、国家高教政策转译以及发展型国家战略导向的核心制度交汇点。"
 type: concept
 domain: "higher-education"
-related_count: 98
+related_count: 99
 related_level: 9
 related_stars: "💎💎💎"
 related_color: "#ddd6fe"
@@ -67,6 +67,7 @@ related_concepts:
   - "[[Neoliberalism]]"
   - "[[Research Security]]"
   - "[[Dual Appointment]]"
+  - "[[China Competence]]"
   - "[[Big Science]]"
 related_theories:
   - "[[Developmental State]]"
@@ -118,14 +119,14 @@ related_arguments:
   - "[[Argument_Dean_2025_UICollaborationSupport]]"
   - "[[Argument_Zhuo_2026_ICE]]"
   - "[[Argument_Velasco_2022_CSJ]]"
-  - "[[Argument_Luo_2026_IFDCK]]"
   - "[[Argument_Yang_2017_MUE]]"
   - "[[Argument_Bozeman_2004_JTT]]"
   - "[[Argument_Haubrock_2026_NHB]]"
+  - "[[Argument_Luo_2026_IFDCK]]"
 confidence: high
 status: completed
 created: 2026-05-26
-updated: 2026-11-20
+updated: 2026-12-07
 ---
 
 ---

@@ -7,10 +7,10 @@ aliases:
 summary: "Ronald Burt（1992, 2000）提出的社会网络理论核心概念，指网络中互不相连群体之间的拓扑断裂位置，占据该位置的经纪人可获取非冗余信息与控制优势。Fuchs（2010）将其扩展至国家创新系统治理，揭示嵌入型公共代理人超越消极中介套利、主动重组网络架构并封闭结构洞的机制；Cai et al.（2025）则将其拓展至空间生产的三元辩证维度。"
 type: concept
 domain: "sociology-of-education"
-related_count: 18
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 22
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - theme/social-network
   - theme/social-capital
@@ -19,19 +19,22 @@ tags:
 related_concepts:
   - "[[Space Production]]"
   - "[[Innovation Ecosystem]]"
-  - "[[Document]]"
   - "[[Boundary Spanner]]"
   - "[[Embedded Network Governance]]"
   - "[[Open-Mindedness]]"
   - "[[Heterogeneity]]"
   - "[[Vertical Disintegration]]"
+  - "[[Professional Support Staff]]"
   - "[[Paradigm]]"
   - "[[Public Value]]"
 related_theories:
+  - "[[Institutional Logics]]"
   - "[[Lefebvre's Spatial Triad]]"
   - "[[Technological Trajectories]]"
   - "[[Systems of Innovation]]"
-related_methods: []
+  - "[[Institutional Work]]"
+related_methods:
+  - "[[Network Analysis]]"
 related_persons:
   - "[[Erica Fuchs]]"
 related_facts:
@@ -40,10 +43,11 @@ related_facts:
 related_arguments:
   - "[[Argument_Cai_Gao_Liu_2025_HE]]"
   - "[[Argument_Fuchs_2010_RP]]"
+  - "[[Argument_DeJong_2024_SHE]]"
 confidence: high
 status: active
 created: 2026-06-11
-updated: 2026-11-26
+updated: 2026-12-07
 ---
 
 ---

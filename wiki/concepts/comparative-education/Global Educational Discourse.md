@@ -73,10 +73,10 @@ related_facts:
   - "[[Delors Report]]"
 related_arguments:
   - "[[Argument_Beech_2009_GlobalGarden]]"
+  - "[[Argument_Munch_2014_TCR]]"
   - "[[Argument_Beech_2009_CE]]"
   - "[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy]]"
   - "[[Argument_Castro_2009_MultilateralBanks]]"
-  - "[[Argument_Munch_2014_TCR]]"
 confidence: high
 status: active
 created: 2026-10-15

@@ -10,9 +10,9 @@ title: "Argument_Hammermeister_2002_Cambridge_Ch03"
 argument_key: "Argument_Hammermeister_2002_Cambridge_Ch03"
 argument_display_title: "The German aesthetic tradition"
 argument_kind: "book-chapter"
-argument_related_count: 48
-argument_related_level: 4
-argument_related_stars: "💎⭐"
+argument_related_count: 38
+argument_related_level: 3
+argument_related_stars: "💎"
 argument_related_color: "#fef3c7"
 book_title: "The German Aesthetic Tradition"
 publisher: "Cambridge University Press"
@@ -36,25 +36,16 @@ related_concepts:
   - "[[Naïve and Sentimental Poetry]]"
   - "[[Ontology]]"
   - "[[Discourse]]"
+  - "[[Grace and Dignity]]"
   - "[[The Sublime]]"
   - "[[Aesthetic State]]"
   - "[[Praxis]]"
-  - "[[Enlightenment]]"
-  - "[[Sense Drive]]"
-  - "[[Form Drive]]"
-  - "[[Free Play]]"
-  - "[[Natural Beauty]]"
-  - "[[Disinterested Pleasure]]"
-  - "[[Aesthetic Semblance]]"
-  - "[[Absolute Spirit]]"
   - "[[Alienation]]"
-  - "[[Romantic Fragment]]"
-  - "[[Mimesis]]"
-  - "[[Grace and Dignity]]"
+  - "[[Enlightenment]]"
+  - "[[Free Play]]"
   - "[[Apollonian and Dionysian]]"
 related_theories:
   - "[[Schiller's Theory of Drives]]"
-  - "[[Critical Theory]]"
   - "[[Philosophy of Unification]]"
 related_methods: []
 related_instruments: []
@@ -65,27 +56,26 @@ related_persons:
   - "[[Friedrich Wilhelm Joseph Schelling]]"
   - "[[Johann Gottlieb Fichte]]"
   - "[[Plato]]"
+  - "[[Plotinus]]"
+  - "[[Karl Philipp Moritz]]"
   - "[[Friedrich Hölderlin]]"
   - "[[Friedrich Nietzsche]]"
+  - "[[Dieter Henrich]]"
   - "[[Jürgen Habermas]]"
   - "[[Alexander Gottlieb Baumgarten]]"
   - "[[Gottfried Wilhelm Leibniz]]"
+  - "[[Edmund Burke]]"
   - "[[Moses Mendelssohn]]"
   - "[[Jean-Jacques Rousseau]]"
-  - "[[Manfred Frank]]"
   - "[[Georg Lukács]]"
   - "[[Theodor Adorno]]"
   - "[[Hans-Georg Gadamer]]"
-  - "[[Karl Philipp Moritz]]"
-  - "[[Plotinus]]"
-  - "[[Edmund Burke]]"
-  - "[[Dieter Henrich]]"
 related_facts: []
 related_arguments: []
 confidence: high
 status: draft
 created: "2026-11-15"
-updated: 2026-11-29
+updated: 2026-12-07
 ---
 
 ---

@@ -7,10 +7,10 @@ aliases:
 summary: "教育领导力与行政领域对单一权威人物及其研究范式的非批判性接纳与制度化追捧，表现为以量化指标技术化规训复杂教学、排斥替代性方法论并与商业中介深度共谋的知识治理现象。"
 type: concept
 domain: "educational-leadership-administration"
-related_count: 46
-related_level: 4
-related_stars: "💎⭐"
-related_color: "#fdba74"
+related_count: 20
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - cult-of-the-guru
   - school-leadership
@@ -18,61 +18,35 @@ tags:
   - paradigm/critical
   - region/australia
 related_concepts:
+  - "[[Neo-Taylorism]]"
+  - "[[Return on Investment]]"
   - "[[Cult of Efficiency]]"
   - "[[Visible Learning]]"
-  - "[[School Leadership]]"
-  - "[[Document]]"
-  - "[[Transformative Leadership]]"
-  - "[[Instructional Leadership]]"
-  - "[[Return on Investment]]"
-  - "[[Initial Teacher Training]]"
-  - "[[Unit of Analysis]]"
-  - "[[Emergence]]"
-  - "[[Neo-Taylorism]]"
-  - "[[Ontological Complicity]]"
-  - "[[Critic and Conscience of Society]]"
-  - "[[Paradigm]]"
-  - "[[Falsification]]"
-  - "[[Success Criteria]]"
-  - "[[Learning Strategies]]"
-  - "[[Phronesis]]"
-  - "[[Epistemology]]"
   - "[[Performativity]]"
   - "[[Scientism]]"
   - "[[Cargo Cult Science]]"
 related_theories: []
 related_methods:
-  - "[[Analytic Framework]]"
-  - "[[Meta-analysis]]"
   - "[[Effect Size]]"
-  - "[[Meta-meta-analysis]]"
   - "[[Data Display]]"
 related_persons:
   - "[[Scott Eacott]]"
   - "[[John Hattie]]"
-  - "[[Michael Fullan]]"
-  - "[[Pierre Bourdieu]]"
 related_facts:
-  - "[[Corwin Press]]"
   - "[[NAPLAN]]"
   - "[[PISA]]"
-  - "[[TIMSS]]"
-  - "[[New Zealand Quality Teaching Strategy]]"
+  - "[[Corwin Press]]"
   - "[[Australian Institute for Teaching and School Leadership]]"
-  - "[[Melbourne Declaration]]"
 related_arguments:
   - "[[Argument_Eacott_2017_SLM]]"
-  - "[[Argument_Eacott_2019_IJLE]]"
-  - "[[Argument_Hattie_2017_SLM]]"
-  - "[[Argument_Snook_2009_NZJES]]"
-  - "[[Argument_Rømer_2018_EPT]]"
-  - "[[Argument_Larsen_2019_EducSci]]"
   - "[[Argument_Johnson_2023_CritEduc]]"
+  - "[[Argument_Hattie_2017_SLM]]"
+  - "[[Argument_Eacott_2019_IJLE]]"
   - "[[Argument_McKnight_2020_Discourse]]"
 confidence: high
 status: active
 created: 2026-05-03
-updated: 2026-11-24
+updated: 2026-12-07
 ---
 
 ---

@@ -9,7 +9,7 @@ aliases:
 summary: "现代社会分工、专门化知识生产与科层理性造成个体官能分裂、劳动者与其劳动产物及本质相割裂的生存状态；在教育与社会批判中体现为高利害应试规训下学习者主体性受抑与意义感丧失的系统性危机。"
 type: concept
 domain: "educational-philosophy"
-related_count: 41
+related_count: 40
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -31,7 +31,6 @@ related_concepts:
   - "[[Form Drive]]"
   - "[[Play Drive]]"
   - "[[Test-Based Accountability]]"
-  - "[[Rote Learning]]"
   - "[[Dialogue in Education]]"
   - "[[Peer-Supported Learning]]"
   - "[[Metacognition]]"
@@ -69,7 +68,7 @@ related_facts:
 confidence: high
 status: active
 created: 2026-11-15
-updated: 2026-11-28
+updated: 2026-12-07
 ---
 
 ---

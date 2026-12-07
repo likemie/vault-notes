@@ -11,10 +11,10 @@ aliases:
 summary: "发展政治经济学、公共治理与对外援助评估中的经典制度失灵概念；指在分权治理或缺乏独立第三方审计监督的资源配置过程中，处于政治、行政或社会优势地位的地方精英与官僚阶层，利用信息不对称与制度问责漏洞，将本应用于弱势群体、基层学校或偏远乡村的公共资助与外援资源系统性转移、截留并私有化为个人选票筹码、家族亲属利益或派系寻租资本的现象。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 12
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 7
+related_level: 0
+related_stars: "☆"
+related_color: "#e5e7eb"
 tags:
   - concept/political-economy-geopolitics
   - theme/educational-aid
@@ -23,27 +23,22 @@ tags:
   - theme/accountability
 related_concepts:
   - "[[Country Ownership]]"
-  - "[[Policy Conditionalities]]"
-  - "[[Turnkey Project]]"
-  - "[[Tied Aid]]"
   - "[[Principle of Non-Interference]]"
-  - "[[Educational Assistance Modalities]]"
+  - "[[Turnkey Project]]"
+  - "[[Policy Conditionalities]]"
 related_theories:
   - "[[Elite Theory]]"
 related_methods:
   - "[[Audit Trail]]"
-  - "[[Elite Interview]]"
 related_instruments: []
 related_persons: []
-related_facts:
-  - "[[Forum on China-Africa Cooperation]]"
-  - "[[Education for All]]"
+related_facts: []
 related_arguments:
   - "[[Argument_Nordtveit_2011_IJED]]"
 confidence: high
 status: active
 created: 2026-11-20
-updated: 2026-11-20
+updated: 2026-12-07
 ---
 
 ---

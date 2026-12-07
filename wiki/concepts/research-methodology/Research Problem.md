@@ -7,7 +7,7 @@ aliases:
 summary: "学术研究引言中引导探究需求的难题或现实议题，为全篇研究确立存在理由与合法性基石；严格区别于收集分析数据所回答的具体研究问题句，包含个人经验、学术争论与政策讨论三大来源，并在超国家循证治理中面临去政治化议程遮蔽的批判反思。"
 type: concept
 domain: "research-methodology"
-related_count: 28
+related_count: 27
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -34,7 +34,6 @@ related_concepts:
   - "[[Epistemology]]"
   - "[[Technical Rationality]]"
   - "[[Literature Search]]"
-  - "[[Problem Finding]]"
   - "[[Operationalization]]"
 related_theories: []
 related_methods:
@@ -51,7 +50,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-31
-updated: 2026-12-01
+updated: 2026-12-07
 ---
 
 ---

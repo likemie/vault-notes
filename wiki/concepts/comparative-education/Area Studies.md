@@ -7,25 +7,36 @@ aliases:
 summary: "扎根于特定地理、文化与语言区域的跨学科综合研究传统，强调语言能力、历史纵深与地方情境的深厚浸润，在比较教育学中构成了抵御抽象普遍主义与技术实证主义的核心认识论支柱。"
 type: concept
 domain: "comparative-education"
-related_count: 0
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 11
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - comparative-education
   - epistemology
   - methodology
-related_concepts: []
+related_concepts:
+  - "[[International Education]]"
+  - "[[Context in Comparative Education]]"
+  - "[[Ecological Validity]]"
+  - "[[Local Knowledge in Evidence-Based Policy]]"
+  - "[[Decentering the Nation-State]]"
+  - "[[Disciplinary Institutionalization]]"
 related_theories: []
-related_methods: []
+related_methods:
+  - "[[Comparative Case Study]]"
+  - "[[Vertical Case Study]]"
 related_instruments: []
-related_persons: []
-related_facts: []
-related_arguments: []
+related_persons:
+  - "[[Ruth Hayhoe]]"
+related_facts:
+  - "[[Comparative and International Education Society]]"
+related_arguments:
+  - "[[Argument_Vavrus_2006_CICE]]"
 confidence: high
 status: draft
 created: 2026-11-20
-updated: 2026-11-20
+updated: 2026-12-07
 ---
 
 ---

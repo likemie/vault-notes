@@ -11,10 +11,10 @@ aliases:
 summary: "由赫特内与瑟德鲍姆在新区域主义途径中提出的核心分析范畴，用于描述特定地理空间从外在被动划定的地理单元演进为具备独立身份认同、制度化社会互动与战略自决能力的社会建构厚度；由低至高划分为五级连续谱，并概括为由物质塑造的“自在区域”迈向具备主体自觉的“自为区域”的两阶段转变。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 12
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 9
+related_level: 0
+related_stars: "☆"
+related_color: "#e5e7eb"
 tags:
   - concept/comparative-regionalism
   - concept/political-economy
@@ -22,27 +22,24 @@ tags:
   - paradigm/social-constructivism
 related_concepts:
   - "[[Networked Regionalism]]"
-  - "[[Global Regionalisms]]"
   - "[[The Strength of Weak Ties]]"
   - "[[Mosaic Harmonisation]]"
   - "[[State Educational Sovereignty]]"
   - "[[Normative Power Europe]]"
 related_theories:
   - "[[Comparative Regionalism]]"
-  - "[[Constructivist Paradigm]]"
 related_methods: []
 related_instruments: []
 related_persons: []
 related_facts:
   - "[[ASEAN]]"
   - "[[Asia-Europe Meeting]]"
-  - "[[ASEAN Education Ministers Meeting]]"
 related_arguments:
   - "[[Argument_Dang_2017_ORE]]"
 confidence: high
 status: completed
 created: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---

@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: france
 person_region: "france"
-person_related_count: 13
+person_related_count: 10
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -26,28 +26,25 @@ tags:
   - region/france
 related_concepts:
   - "[[Language-of-State]]"
-  - "[[Official Nationalism]]"
-  - "[[Educational Pilgrimage]]"
   - "[[Bilingual Intelligentsia]]"
-  - "[[Nationalism]]"
+  - "[[Official Nationalism]]"
 related_theories:
   - "[[Imagined Community]]"
-related_methods:
-  - "[[Historical-Comparative Method]]"
+related_methods: []
 related_instruments: []
 related_persons:
-  - "[[Benedict Anderson]]"
   - "[[Alexandre de Rhodes]]"
+  - "[[Benedict Anderson]]"
 related_facts:
   - "[[Franco-Vietnamese Schools]]"
-  - "[[Lycée Sisowath]]"
   - "[[Civil Service Examination]]"
+  - "[[Lycée Sisowath]]"
 related_arguments:
   - "[[Argument_Anderson_2016_Verso_Ch07]]"
 confidence: high
 status: draft
 created: 2026-11-13
-updated: 2026-11-13
+updated: 2026-12-07
 ---
 
 ---

@@ -62,7 +62,6 @@ related_concepts:
   - "[[Knowledge-that and Know-how-to]]"
   - "[[21st Century Skills and Competencies Discourse]]"
   - "[[Learner Autonomy]]"
-  - "[[Dynamic Assessment]]"
   - "[[Generative Artificial Intelligence]]"
   - "[[Construct]]"
   - "[[Socioeconomic Status]]"
@@ -124,6 +123,7 @@ related_arguments:
   - "[[Argument_Biesta_2010_SPE]]"
   - "[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon]]"
   - "[[Argument_Alexiadou_Rambla_2023_EERJ]]"
+  - "[[Argument_Hippach-Schneider_Rieder_2022_RCIE]]"
   - "[[Argument_RoyalSociety_2026_ScienceForSociety]]"
 confidence: high
 status: active

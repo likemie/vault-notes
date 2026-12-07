@@ -36,8 +36,8 @@ related_persons:
   - "[[Benedict Anderson]]"
   - "[[Albert Sarraut]]"
 related_facts:
-  - "[[Franco-Vietnamese Schools]]"
   - "[[Civil Service Examination]]"
+  - "[[Franco-Vietnamese Schools]]"
 related_arguments:
   - "[[Argument_Anderson_2016_Verso_Ch07]]"
 confidence: high

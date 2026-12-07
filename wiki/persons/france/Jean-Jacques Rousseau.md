@@ -10,10 +10,10 @@ cssclasses:
   - person-page
 nationality: france
 person_region: "france"
-person_related_count: 21
-person_related_level: 2
-person_related_stars: "⭐⭐"
-person_related_color: "#e0e7ff"
+person_related_count: 18
+person_related_level: 1
+person_related_stars: "⭐"
+person_related_color: "#dbeafe"
 born: 1712
 died: 1778
 lifespan: "1712–1778"
@@ -31,15 +31,12 @@ tags:
 related_concepts:
   - "[[National Character]]"
   - "[[Discourse]]"
-  - "[[Alienation]]"
   - "[[Western Learner]]"
   - "[[Ideal Learner]]"
-  - "[[Learner Autonomy]]"
-  - "[[Progressive Education]]"
   - "[[Climatic Determinism]]"
-  - "[[Enlightenment]]"
   - "[[Experiential Learning]]"
   - "[[Critical Thinking Disposition]]"
+  - "[[Progressive Education]]"
 related_theories:
   - "[[Imagined Community]]"
 related_methods: []
@@ -47,9 +44,9 @@ related_instruments: []
 related_persons:
   - "[[Socrates]]"
   - "[[Francis Bacon]]"
+  - "[[Immanuel Kant]]"
   - "[[John Dewey]]"
   - "[[Jean Piaget]]"
-  - "[[Immanuel Kant]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Li_2012_Cambridge]]"
@@ -59,7 +56,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-05-22
-updated: 2026-11-29
+updated: 2026-12-07
 ---
 
 ---

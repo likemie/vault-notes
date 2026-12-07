@@ -13,7 +13,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 0
+person_related_count: 5
 person_related_level: 0
 person_related_stars: "☆"
 person_related_color: "#e5e7eb"
@@ -26,10 +26,18 @@ tags:
   - theme/colonial-education
   - theme/imperialism
   - theme/nationalism
+related_concepts:
+  - "[[Macaulayism]]"
+  - "[[Whiggism]]"
+  - "[[Official Nationalism]]"
+related_persons:
+  - "[[Benedict Anderson]]"
+related_arguments:
+  - "[[Argument_Anderson_2016_Verso_Ch06]]"
 confidence: high
 status: active
 created: 2026-11-12
-updated: 2026-11-12
+updated: 2026-12-07
 ---
 
 ---

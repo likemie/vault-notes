@@ -9,7 +9,7 @@ aliases:
 summary: "将不同性质的异质事物转化为基于同一通用尺度或公分母的标准化可比量化指标的社会过程，为跨情境绩效评价与资源配置确立形式公平，但伴随着质性情境剥离、统计公平与地域公平冲突及策略性博弈操纵等治理代价"
 type: concept
 domain: "sociology-of-education"
-related_count: 61
+related_count: 60
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -34,6 +34,7 @@ related_concepts:
   - "[[Construct]]"
   - "[[Ontology]]"
   - "[[Heterogeneity]]"
+  - "[[Bildung]]"
   - "[[Transnational Education]]"
   - "[[Higher-Order Thinking Skills]]"
   - "[[Neoliberalism]]"
@@ -47,8 +48,6 @@ related_concepts:
   - "[[Goodhart's Law]]"
   - "[[New Public Management]]"
   - "[[Positivism]]"
-  - "[[Bildung]]"
-  - "[[Student-Teacher Relationship]]"
   - "[[Document]]"
 related_methods:
   - "[[Effect Size]]"
@@ -63,11 +62,11 @@ related_arguments:
   - "[[Argument_Grek_2009_JEdPolicy]]"
   - "[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy]]"
   - "[[Argument_Xie_Li_Huang_2021_GEO]]"
+  - "[[Argument_Munch_2014_TCR]]"
   - "[[Argument_Grek_2024_EERJ]]"
   - "[[Argument_Santos_Silova_2026_Discourse]]"
   - "[[Argument_Larsen_2019_EducSci]]"
   - "[[Argument_Zhang_Zhao_2026_EDR]]"
-  - "[[Argument_Munch_2014_TCR]]"
 related_persons:
   - "[[Alain Desrosières]]"
   - "[[Fazal Rizvi]]"
@@ -89,7 +88,7 @@ related_theories:
 confidence: high
 status: stable
 created: 2026-09-18
-updated: 2026-11-21
+updated: 2026-12-07
 ---
 
 ---

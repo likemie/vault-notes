@@ -13,7 +13,7 @@ cssclasses:
   - person-page
 nationality: france
 person_region: "france"
-person_related_count: 21
+person_related_count: 22
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -49,6 +49,7 @@ related_persons:
   - "[[Karl Marx]]"
   - "[[Liliana Esther Olmos]]"
   - "[[Edward Said]]"
+  - "[[Daniel Bensaïd]]"
   - "[[Jean-Paul Sartre]]"
   - "[[Carlos Alberto Torres]]"
 related_arguments:
@@ -58,7 +59,7 @@ related_facts:
 confidence: high
 status: draft
 created: 2026-09-28
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---

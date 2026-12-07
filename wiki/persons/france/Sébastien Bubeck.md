@@ -11,10 +11,10 @@ cssclasses:
   - person-page
 nationality: france
 person_region: "france"
-person_related_count: 9
-person_related_level: 0
-person_related_stars: "☆"
-person_related_color: "#e5e7eb"
+person_related_count: 10
+person_related_level: 1
+person_related_stars: "⭐"
+person_related_color: "#dbeafe"
 born: "1985"
 lifespan: "1985–至今"
 tags:
@@ -32,6 +32,7 @@ related_theories: []
 related_methods: []
 related_instruments: []
 related_persons:
+  - "[[Sébastien Bubeck]]"
   - "[[Alexander Karp]]"
   - "[[Nicholas Zamiska]]"
 related_facts: []
@@ -40,7 +41,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-07
-updated: 2026-10-25
+updated: 2026-12-07
 ---
 
 > [!person-profile] 人物档案

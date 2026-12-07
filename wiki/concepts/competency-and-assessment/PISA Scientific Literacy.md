@@ -40,8 +40,7 @@ related_concepts:
   - "[[Inquiry-Based Learning]]"
   - "[[Interaction Effect]]"
   - "[[Direct Instruction]]"
-  - "[[Authentic Science Practices]]"
-  - "[[Socioeconomic Status]]"
+  - "[[Ecological Fallacy]]"
   - "[[International Large-Scale Assessments]]"
   - "[[Operationalization]]"
   - "[[Critique of PISA]]"
@@ -60,6 +59,7 @@ related_facts:
 related_arguments:
   - "[[Argument_RoyalSociety_2026_ScienceForSociety_Ch01]]"
   - "[[Argument_DeJong_2023_ERR]]"
+  - "[[Argument_Sjøberg_2015_EJMSTE]]"
 confidence: high
 status: active
 created: '2026-10-11'

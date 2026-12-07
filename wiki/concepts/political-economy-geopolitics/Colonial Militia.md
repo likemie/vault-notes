@@ -8,37 +8,28 @@ aliases:
 summary: "18世纪后半叶西班牙帝国波旁改革中建立的地方武装防御制度，由本尼迪克特·安德森用以揭示土生白人军事巡游与拉美第一代民族主义领袖诞生的组织机制。由于宗主国财力与兵力匮乏而无力常驻大规模半岛正规军，王室授权土生白人军官在所属省区招募并统领本地民兵；这种具有严密地域封闭性的军事巡游不仅塑造了玻利瓦尔等独立军事统帅，更直接构成了各新兴共和国独立军队的骨干与独立后考迪罗军阀割据的制度雏形。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 10
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 1
+related_level: 0
+related_stars: "☆"
+related_color: "#e5e7eb"
 tags:
   - concept/military-sociology
   - concept/institutionalism
   - theme/nationalism
   - theme/colonialism
   - region/latin-america
-related_concepts:
-  - "[[Administrative Pilgrimage]]"
-  - "[[Creole Nationalism]]"
-  - "[[Bureaucracy]]"
-  - "[[Nationalism]]"
-related_theories:
-  - "[[Imagined Community]]"
+related_concepts: []
+related_theories: []
 related_methods: []
 related_instruments: []
-related_persons:
-  - "[[Benedict Anderson]]"
-  - "[[Simón Bolívar]]"
-  - "[[José de San Martín]]"
-related_facts:
-  - "[[Bourbon Reforms]]"
+related_persons: []
+related_facts: []
 related_arguments:
   - "[[Argument_Anderson_2016_Verso_Ch04]]"
 confidence: high
 status: active
 created: 2026-11-12
-updated: 2026-11-12
+updated: 2026-12-07
 ---
 
 ---

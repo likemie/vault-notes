@@ -64,8 +64,8 @@ related_facts:
 related_arguments:
   - "[[Argument_Rust_2009_Reflections]]"
   - "[[Argument_Mattheou_2009_ScientificParadigm]]"
-  - "[[Argument_Cowen_2009_HistoryCreation]]"
   - "[[Argument_Silova_2009_EE]]"
+  - "[[Argument_Cowen_2009_HistoryCreation]]"
 confidence: high
 status: active
 created: 2026-10-01

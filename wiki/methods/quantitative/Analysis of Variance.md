@@ -12,7 +12,7 @@ summary: "基于方差分解比较两组或多组连续变量均值差异的推�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 43
+method_related_count: 42
 method_related_level: 4
 method_related_stars: "💎⭐"
 method_related_color: "#dcfce7"
@@ -66,17 +66,16 @@ related_methods:
   - "[[t-test]]"
   - "[[Chi-Squared Test]]"
 related_instruments: []
-related_persons:
-  - "[[Ewald Terhart]]"
+related_persons: []
 related_facts: []
 related_arguments:
   - "[[Argument_Creswell_2022_SAGE]]"
-  - "[[Argument_Terhart_2014_HolyGrail]]"
   - "[[Argument_Wu_2025_ER]]"
+  - "[[Argument_Terhart_2014_HolyGrail]]"
 confidence: high
 status: active
 created: 2026-05-31
-updated: 2026-11-23
+updated: 2026-12-07
 ---
 
 ---

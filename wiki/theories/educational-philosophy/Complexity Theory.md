@@ -8,10 +8,10 @@ aliases:
 summary: "一种将教育系统视为复杂适应系统的新兴研究范式，以非线性和整体论取代简单的线性因果模型，强调反馈、涌现、连接性和自组织等核心概念"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 56
-theory_related_level: 5
-theory_related_stars: "💎⭐⭐"
-theory_related_color: "#ffedd5"
+theory_related_count: 49
+theory_related_level: 4
+theory_related_stars: "💎⭐"
+theory_related_color: "#fce7f3"
 tags:
   - theory/complexity
   - paradigm/complexity
@@ -24,64 +24,57 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Positivism]]"
   - "[[Interpretivism]]"
+  - "[[Knowledge Mobilisation]]"
+  - "[[Absorptive Capacity]]"
   - "[[Feedback]]"
-  - "[[Causality]]"
   - "[[Unit of Analysis]]"
   - "[[Value Neutrality]]"
-  - "[[Reflexivity]]"
   - "[[Teacher-as-Researcher]]"
+  - "[[Reflexivity]]"
   - "[[Computer Simulation]]"
   - "[[Virtual World]]"
   - "[[Avatar]]"
-  - "[[Knowledge Mobilisation]]"
   - "[[School Inspection]]"
-  - "[[Absorptive Capacity]]"
   - "[[Recontextualization]]"
-  - "[[Technical Rationality]]"
-  - "[[Epistemic Stances]]"
-  - "[[Ontology]]"
-  - "[[Champ]]"
   - "[[Rich and Thick Description]]"
   - "[[External Validity]]"
-  - "[[Theoretical Standpoint]]"
   - "[[Heterogeneity]]"
   - "[[Transfer Science]]"
-  - "[[Scientific Paradigm]]"
 related_theories:
   - "[[Autopoiesis]]"
   - "[[Organizational Culture]]"
   - "[[Typology of Factors Influencing Research Use]]"
 related_methods:
   - "[[Analytic Framework]]"
-  - "[[Randomised Controlled Trials]]"
-  - "[[Case Study]]"
   - "[[Action Research]]"
   - "[[Agent-based Modelling]]"
   - "[[Network Analysis]]"
+  - "[[Randomised Controlled Trials]]"
+  - "[[Case Study]]"
   - "[[Ethnography]]"
 related_persons:
   - "[[Stuart Kauffman]]"
   - "[[Keith Morrison]]"
 related_facts:
-  - "[[German State Educational Institutes and Quality Agencies]]"
-  - "[[Vergleichsarbeiten]]"
   - "[[OECD]]"
+  - "[[German State Educational Institutes and Quality Agencies]]"
   - "[[Gesamtstrategie zum Bildungsmonitoring]]"
+  - "[[Vergleichsarbeiten]]"
   - "[[National Strategy for Educational Research and Enquiry]]"
   - "[[Teaching and Learning Research Initiative]]"
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01]]"
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16]]"
-  - "[[Argument_Cohen_Manion_Morrison_2011_Routledge]]"
+  - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18]]"
   - "[[Argument_Torres_2022_KMModels]]"
   - "[[Argument_Torres_2022_BarriersMechanisms]]"
   - "[[Argument_Manitius_vanHolt_2019_BzS]]"
-  - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18]]"
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch19]]"
+  - "[[Argument_Cohen_Manion_Morrison_2011_Routledge]]"
 confidence: high
 status: active
 created: 2026-06-13
-updated: 2026-12-01
+updated: 2026-12-07
 ---
 
 ---

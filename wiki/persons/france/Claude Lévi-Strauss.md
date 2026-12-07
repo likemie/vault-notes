@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: "france"
 person_region: "france"
-person_related_count: 15
+person_related_count: 16
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -37,6 +37,7 @@ related_methods:
   - "[[Fieldwork]]"
 related_instruments: []
 related_persons:
+  - "[[Claude Lévi-Strauss]]"
   - "[[Kwame Anthony Appiah]]"
   - "[[Edward Said]]"
   - "[[Alexander Karp]]"
@@ -48,7 +49,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-08
-updated: 2026-11-11
+updated: 2026-12-07
 ---
 
 ---

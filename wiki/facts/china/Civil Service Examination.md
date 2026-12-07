@@ -11,28 +11,25 @@ subtype: event
 region: china
 fact_region: "china"
 fact_kind: "event"
-fact_related_count: 17
+fact_related_count: 14
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#fef3c7"
 related_concepts:
   - "[[Truth-Language]]"
-  - "[[Ontology]]"
-  - "[[Academic-Administrator Entrepreneurs]]"
-  - "[[Self-Cultivation]]"
   - "[[Test-Based Accountability]]"
-  - "[[Grit]]"
   - "[[Learner-Centred Education]]"
-  - "[[Chinese Learner]]"
-  - "[[Student Attitude]]"
+  - "[[Ontology]]"
+  - "[[Self-Cultivation]]"
 related_theories:
   - "[[Confucian Learning Tradition]]"
 related_arguments:
   - "[[Argument_Anderson_2016_Verso_Ch02]]"
-  - "[[Argument_Anderson_2016_Verso_Ch03]]"
-  - "[[Argument_Anderson_2016_Verso_Ch07]]"
   - "[[Argument_Li_2012_Cambridge]]"
+  - "[[Argument_Anderson_2016_Verso_Ch07]]"
   - "[[Argument_Wang_2025_CE]]"
+  - "[[Argument_Anderson_2016_Verso_Ch03]]"
+  - "[[Argument_Anderson_2016_Verso]]"
 related_persons:
   - "[[Benedict Anderson]]"
 related_facts:
@@ -42,7 +39,7 @@ related_instruments: []
 confidence: high
 status: active
 created: 2026-05-22
-updated: 2026-11-13
+updated: 2026-12-07
 ---
 
 ---

@@ -13,7 +13,7 @@ subtype: event
 region: asia
 fact_region: "asia"
 fact_kind: "event"
-fact_related_count: 11
+fact_related_count: 14
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#fef3c7"
@@ -28,6 +28,7 @@ related_concepts:
   - "[[Nationalism]]"
   - "[[Paradigm]]"
   - "[[Modular Nationalism]]"
+  - "[[Chancellory War]]"
   - "[[Horizontal Comradeship]]"
   - "[[Geopolitics]]"
 related_theories:
@@ -41,10 +42,12 @@ related_facts:
   - "[[ASEAN]]"
 related_arguments:
   - "[[Argument_Anderson_2016_Verso_Ch01]]"
+  - "[[Argument_Anderson_2016_Verso]]"
+  - "[[Argument_Anderson_2016_Verso_Ch09]]"
 confidence: high
 status: active
 created: 2026-11-11
-updated: 2026-11-11
+updated: 2026-12-07
 ---
 
 ---

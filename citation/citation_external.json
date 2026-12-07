@@ -10887,6 +10887,8 @@
     "Gronn, 1982": "Gronn, 1982",
     "Gropelli (1970)": "Gropelli, 1970",
     "Gropelli, 1970": "Gropelli, 1970",
+    "Gros (2017)": "Gros, 2017",
+    "Gros, 2017": "Gros, 2017",
     "Gross et al. (1999)": "Gross et al., 1999",
     "Gross et al., 1999": "Gross et al., 1999",
     "Grossen (2017)": "Grossen, 2017",
@@ -11695,6 +11697,8 @@
     "Hasselblad & Hedges, 1995": "Hasselblad & Hedges, 1995",
     "Hassinger-Das (2015)": "Hassinger-Das, 2015",
     "Hassinger-Das, 2015": "Hassinger-Das, 2015",
+    "Hasting & Handley (2019)": "Hasting & Handley, 2019",
+    "Hasting & Handley, 2019": "Hasting & Handley, 2019",
     "Hatala et al. (2014)": "Hatala et al., 2014",
     "Hatala et al., 2014": "Hatala et al., 2014",
     "Hatch (2013)": "Hatch, 2013",
@@ -13825,6 +13829,8 @@
     "Jonali Baruah, 2008": "Jonali Baruah, 2008",
     "Jonassen & Rohrer-Murphy (1999)": "Jonassen & Rohrer-Murphy, 1999",
     "Jonassen & Rohrer-Murphy, 1999": "Jonassen & Rohrer-Murphy, 1999",
+    "Jonathan Kozol (2005)": "Jonathan Kozol, 2005",
+    "Jonathan Kozol, 2005": "Jonathan Kozol, 2005",
     "Jonathan Sharples (2013)": "Jonathan Sharples, 2013",
     "Jonathan Sharples, 2013": "Jonathan Sharples, 2013",
     "Jonek-Kowalska & Wolniak (2021)": "Jonek-Kowalska & Wolniak, 2021",
@@ -15261,7 +15267,9 @@
     "Kozlow (2004)": "Kozlow, 2004",
     "Kozlow, 2004": "Kozlow, 2004",
     "Kozol (1992)": "Kozol, 1992",
+    "Kozol (2005)": "Kozol, 2005",
     "Kozol, 1992": "Kozol, 1992",
+    "Kozol, 2005": "Kozol, 2005",
     "Koçoglu & Kanadli (2024)": "Koçoglu & Kanadli, 2024",
     "Koçoglu & Kanadli, 2024": "Koçoglu & Kanadli, 2024",
     "Koçyigit (2017)": "Koçyigit, 2017",
@@ -17941,9 +17949,11 @@
     "Marzano et al. (2000)": "Marzano et al., 2000",
     "Marzano et al. (2001)": "Marzano et al., 2001",
     "Marzano et al. (2004)": "Marzano et al., 2004",
+    "Marzano et al. (2005)": "Marzano et al., 2005",
     "Marzano et al., 2000": "Marzano et al., 2000",
     "Marzano et al., 2001": "Marzano et al., 2001",
     "Marzano et al., 2004": "Marzano et al., 2004",
+    "Marzano et al., 2005": "Marzano et al., 2005",
     "Marzano, 1998": "Marzano, 1998a",
     "Marzano, 1998a": "Marzano, 1998b",
     "Marzano, 1998b": "Marzano, 1998b",
@@ -24766,9 +24776,11 @@
     "Senekal et al. (2022)": "Senekal et al., 2022",
     "Senekal et al., 2022": "Senekal et al., 2022",
     "Senge (1990)": "Senge, 1990",
+    "Senge (2012)": "Senge, 2012",
     "Senge et al. (2012)": "Senge et al., 2012",
     "Senge et al., 2012": "Senge et al., 2012",
     "Senge, 1990": "Senge, 1990",
+    "Senge, 2012": "Senge, 2012",
     "Sennett (1994)": "Sennett, 1994",
     "Sennett, 1994": "Sennett, 1994",
     "Seo & Bryant (2009)": "Seo & Bryant, 2009",
@@ -28233,6 +28245,8 @@
     "Van Raan, 2004": "Van Raan, 2004",
     "Van Steensel et al. (2011)": "Van Steensel et al., 2011",
     "Van Steensel et al., 2011": "Van Steensel et al., 2011",
+    "Van Tiem et al. (2012)": "Van Tiem et al., 2012",
+    "Van Tiem et al., 2012": "Van Tiem et al., 2012",
     "Van Voorhis (2003)": "Van Voorhis, 2003",
     "Van Voorhis (2011a)": "Van Voorhis, 2011a",
     "Van Voorhis (2011b)": "Van Voorhis, 2011b",
@@ -111574,6 +111588,21 @@
       ],
       "title": ""
     },
+    "Gros, 2017": {
+      "aliases": [
+        "Gros, 2017",
+        "Gros (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Gros, 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Formative Design in Learning/Argument_Handley_2021_JFDL.md"
+      ],
+      "title": ""
+    },
     "Gross et al., 1999": {
       "aliases": [
         "Gross et al., 1999",
@@ -117616,6 +117645,23 @@
       "seen_in": [],
       "title": "Reading Stories to Learn Math  Mathematics Vocabulary Instruction for Children with Early Numeracy Difficulties"
     },
+    "Hasting & Handley, 2019": {
+      "aliases": [
+        "Hasting & Handley, 2019",
+        "Hasting & Handley (2019)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Hasting & Handley, 2019"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Formative Design in Learning/Argument_Handley_2021_JFDL.md",
+        "wiki/concepts/instruction-pedagogy/Visible Learning.md",
+        "wiki/methods/qualitative/Case Study.md"
+      ],
+      "title": ""
+    },
     "Hatala et al., 2014": {
       "aliases": [
         "Hatala et al., 2014",
@@ -118075,6 +118121,7 @@
         "wiki/arguments/journal-articles/Educational Philosophy and Theory/Argument_Rømer_2018_EPT.md",
         "wiki/arguments/journal-articles/Journal of Education & Social Policy/Argument_Blass_2020_JESP.md",
         "wiki/arguments/journal-articles/Journal of Education Policy/Argument_Simpson_2017_JEdPolicy.md",
+        "wiki/arguments/journal-articles/Journal of Formative Design in Learning/Argument_Handley_2021_JFDL.md",
         "wiki/arguments/journal-articles/New Zealand Journal of Educational Studies/Argument_Snook_2010_NZJES.md",
         "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md",
         "wiki/arguments/journal-articles/Nordic Psychology/Argument_Nielsen_2021_NordPsych.md",
@@ -118098,8 +118145,7 @@
         "wiki/concepts/educational-technology/Extracurricular Activities.md",
         "wiki/concepts/instruction-pedagogy/Barometer of Achievement.md",
         "wiki/concepts/instruction-pedagogy/Classroom Management.md",
-        "wiki/concepts/instruction-pedagogy/Concept Mapping.md",
-        "wiki/concepts/instruction-pedagogy/Constructivist Instruction.md"
+        "wiki/concepts/instruction-pedagogy/Concept Mapping.md"
       ],
       "title": "Visible Learning: A Synthesis of Over 800 Meta-Analyses Relating to Achievement"
     },
@@ -133205,6 +133251,21 @@
       ],
       "title": ""
     },
+    "Jonathan Kozol, 2005": {
+      "aliases": [
+        "Jonathan Kozol, 2005",
+        "Jonathan Kozol (2005)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Jonathan Kozol, 2005"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Formative Design in Learning/Argument_Handley_2021_JFDL.md"
+      ],
+      "title": ""
+    },
     "Jonathan Sharples, 2013": {
       "aliases": [
         "Jonathan Sharples, 2013",
@@ -143686,6 +143747,21 @@
       ],
       "title": ""
     },
+    "Kozol, 2005": {
+      "aliases": [
+        "Kozol, 2005",
+        "Kozol (2005)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Kozol, 2005"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Formative Design in Learning/Argument_Handley_2021_JFDL.md"
+      ],
+      "title": ""
+    },
     "Koçoglu & Kanadli, 2024": {
       "aliases": [
         "Koçoglu & Kanadli, 2024",
@@ -148132,6 +148208,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Formative Design in Learning/Argument_Handley_2021_JFDL.md",
         "wiki/concepts/comparative-education/Grammar of Schooling.md"
       ],
       "title": ""
@@ -163073,6 +163150,21 @@
         "wiki/concepts/instruction-pedagogy/Classroom Management.md"
       ],
       "title": "Classroom management that works: Facilitator's Guide"
+    },
+    "Marzano et al., 2005": {
+      "aliases": [
+        "Marzano et al., 2005",
+        "Marzano et al. (2005)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Marzano et al., 2005"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Formative Design in Learning/Argument_Handley_2021_JFDL.md"
+      ],
+      "title": ""
     },
     "Marzano, 1998a": {
       "aliases": [
@@ -183591,7 +183683,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Studies in Philosophy and Education/Argument_Biesta_2010_SPE.md"
+        "wiki/arguments/journal-articles/Studies in Philosophy and Education/Argument_Biesta_2010_SPE.md",
+        "wiki/concepts/educational-philosophy/Complexity Reduction.md"
       ],
       "title": "Complexity theory and the politics of education"
     },
@@ -196289,7 +196382,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Studies in Philosophy and Education/Argument_Biesta_2010_SPE.md"
+        "wiki/arguments/journal-articles/Studies in Philosophy and Education/Argument_Biesta_2010_SPE.md",
+        "wiki/concepts/educational-philosophy/Complexity Reduction.md"
       ],
       "title": "Increasing complexity by reducing complexity: A Luhmannian approach to learning"
     },
@@ -213364,6 +213458,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research/Argument_Rickinson_2022_EducRes.md",
+        "wiki/arguments/journal-articles/Journal of Formative Design in Learning/Argument_Handley_2021_JFDL.md",
         "wiki/concepts/educational-policy-reform/Evidence Ecosystem.md"
       ],
       "title": ""
@@ -213383,6 +213478,21 @@
         "wiki/concepts/educational-leadership-administration/Knowledge Management.md"
       ],
       "title": "The Fifth Discipline: The Art and Practice of the Learning Organization"
+    },
+    "Senge, 2012": {
+      "aliases": [
+        "Senge, 2012",
+        "Senge (2012)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Senge, 2012"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Formative Design in Learning/Argument_Handley_2021_JFDL.md"
+      ],
+      "title": ""
     },
     "Sennett, 1994": {
       "aliases": [
@@ -238541,6 +238651,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "How effective are family literacy programs? Results of a meta-analysis"
+    },
+    "Van Tiem et al., 2012": {
+      "aliases": [
+        "Van Tiem et al., 2012",
+        "Van Tiem et al. (2012)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Van Tiem et al., 2012"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Formative Design in Learning/Argument_Handley_2021_JFDL.md"
+      ],
+      "title": ""
     },
     "Van Voorhis, 2003": {
       "aliases": [

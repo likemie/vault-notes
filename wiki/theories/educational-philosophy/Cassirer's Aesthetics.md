@@ -7,26 +7,38 @@ aliases:
 summary: "恩斯特·卡西尔的新康德主义美学理论，将艺术奠基于人类符号表达，通过形式集中、情感变质转化与主观形式建构捍卫艺术相对于科学、语言和道德的自律性。"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 0
-theory_related_level: 0
-theory_related_stars: "☆"
-theory_related_color: "#e5e7eb"
+theory_related_count: 12
+theory_related_level: 1
+theory_related_stars: "⭐"
+theory_related_color: "#dbeafe"
 domain: "educational-philosophy"
 tags:
   - field/educational-philosophy
   - theme/aesthetics
   - theme/neo-kantianism
-related_concepts: []
+related_concepts:
+  - "[[Positivism]]"
+  - "[[Animal Symbolicum]]"
+  - "[[Aesthetic Idea]]"
+  - "[[Catharsis]]"
+  - "[[Mimesis]]"
 related_theories: []
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Friedrich Nietzsche]]"
+  - "[[Immanuel Kant]]"
+  - "[[Ernst Cassirer]]"
+  - "[[Aristotle]]"
+  - "[[Plato]]"
+  - "[[Georg Lukács]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch08]]"
 confidence: high
 status: draft
 created: "2026-11-15"
-updated: 2026-11-16
+updated: 2026-12-07
 ---
 
 ---

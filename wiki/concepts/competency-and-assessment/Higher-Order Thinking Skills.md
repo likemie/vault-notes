@@ -116,11 +116,11 @@ related_arguments:
   - "[[Argument_Chen_Cheung_2025_ERR]]"
   - "[[Argument_Zhao_2025_JIntell]]"
   - "[[Argument_WorldBank_2019_Teach]]"
+  - "[[Argument_Lim_2015_CurricInq]]"
   - "[[Argument_Liu_2026_CHBR]]"
   - "[[Argument_Deng_2016_CE]]"
   - "[[Argument_Gopinathan_2007_GSE]]"
   - "[[Argument_Bouckaert_2023_OECD]]"
-  - "[[Argument_Lim_2015_CurricInq]]"
 status: active
 created: 2026-08-24
 updated: 2026-11-18

@@ -8,7 +8,7 @@ aliases:
 summary: "教学身份（Pedagogic Identity）是巴西尔·伯恩斯坦（Basil Bernstein）晚期教育社会学理论的核心概念，指官方教学话语与课程权力实践在特定历史与社会分工条件下建构、投射并规训出的受教者主体性与道德人格定位。"
 type: concept
 domain: "sociology-of-education"
-related_count: 7
+related_count: 6
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -20,17 +20,17 @@ tags:
 related_concepts:
   - "[[Instrumental Rationality]]"
   - "[[Narcissistic Rationality]]"
-  - "[[Social Reproduction]]"
 related_theories:
   - "[[Bernstein's Theory of Pedagogic Codes]]"
 related_persons:
   - "[[Basil Bernstein]]"
   - "[[Leonel Lim]]"
-  - "[[Michael W. Apple]]"
+related_arguments:
+  - "[[Argument_Lim_2015_CurricInq]]"
 confidence: medium
 status: draft
 created: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---

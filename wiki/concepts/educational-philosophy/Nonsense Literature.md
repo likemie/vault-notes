@@ -9,10 +9,10 @@ aliases:
 summary: "文学美学范畴，特指通过打破语义逻辑与玩弄纯粹语言形式以抗拒确定概念阐释的创作形态；在康德美学脉络中与自由美直接贯通，经温弗里德·梅宁豪斯阐发为抵抗概念强求与维护生命机体快感的反阐释学力量。"
 type: concept
 domain: "educational-philosophy"
-related_count: 10
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 9
+related_level: 0
+related_stars: "☆"
+related_color: "#e5e7eb"
 tags:
   - theme/aesthetics
   - theme/literature
@@ -22,22 +22,21 @@ related_concepts:
   - "[[Aesthetic Idea]]"
   - "[[Free Play]]"
   - "[[Judgment of Taste]]"
-  - "[[Philosophical Aesthetics]]"
-  - "[[Fine Art]]"
 related_theories: []
 related_methods: []
 related_instruments: []
 related_persons:
-  - "[[Immanuel Kant]]"
   - "[[Friedrich Schlegel]]"
   - "[[Novalis]]"
+  - "[[Immanuel Kant]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch02]]"
+  - "[[Argument_Hammermeister_2002_Cambridge]]"
 confidence: high
 status: draft
 created: "2026-11-24"
-updated: 2026-11-24
+updated: 2026-12-07
 ---
 
 ---

@@ -8,10 +8,10 @@ aliases:
 summary: "基于因果分析解释一整套干预措施为何及如何达成特定变化的循证理论框架，通过识别底层假设、活动投入、因果链条与中介行为改变要素，为项目评价与知识中介提供可检验的机制说明"
 type: theory
 theory_field: "educational-policy-reform"
-theory_related_count: 51
-theory_related_level: 5
-theory_related_stars: "💎⭐⭐"
-theory_related_color: "#ffedd5"
+theory_related_count: 42
+theory_related_level: 4
+theory_related_stars: "💎⭐"
+theory_related_color: "#fce7f3"
 tags:
   - theory-of-change
   - program-evaluation
@@ -22,40 +22,31 @@ related_concepts:
   - "[[Knowledge Mobilisation]]"
   - "[[Educational Brokerage Agency]]"
   - "[[Knowledge Mediation]]"
-  - "[[Hypothesis]]"
-  - "[[Document]]"
-  - "[[Academic Achievement]]"
   - "[[Logic Model]]"
-  - "[[Operationalization]]"
+  - "[[Knowledge Co-production]]"
+  - "[[Hypothesis]]"
+  - "[[Academic Achievement]]"
   - "[[Transfer Translation Transformation]]"
   - "[[Research Utilization]]"
-  - "[[School Inspection]]"
   - "[[Recommendations for Practice]]"
   - "[[Scaffolding]]"
+  - "[[School Inspection]]"
   - "[[Philosophy in Schools]]"
-  - "[[Dialogue in Education]]"
-  - "[[Critical Thinking]]"
   - "[[Implementation Fidelity]]"
-  - "[[Epistemic Stances]]"
-  - "[[Ontology]]"
-  - "[[Epistemology]]"
-  - "[[Formative Assessment]]"
-  - "[[Causality]]"
-  - "[[Knowledge Co-production]]"
+  - "[[Evidence Ecosystem]]"
+  - "[[Variable]]"
   - "[[Determinism]]"
   - "[[Emergence]]"
   - "[[Independent Variable]]"
   - "[[Dependent Variable]]"
   - "[[Counterfactual]]"
-  - "[[Variable]]"
-  - "[[Evidence Ecosystem]]"
 related_facts:
-  - "[[Education Endowment Foundation]]"
-  - "[[Literacy Octopus]]"
-  - "[[Ofsted]]"
-  - "[[Research Schools Network]]"
   - "[[World Bank]]"
   - "[[What Works Network]]"
+  - "[[Education Endowment Foundation]]"
+  - "[[Research Schools Network]]"
+  - "[[Literacy Octopus]]"
+  - "[[Ofsted]]"
 related_arguments:
   - "[[Argument_Gough_2022_EvidenceOnEIPP]]"
   - "[[Argument_Edovald_Nevill_2021_ECNUROE]]"
@@ -79,7 +70,7 @@ related_instruments:
 confidence: high
 status: active
 created: 2026-09-13
-updated: 2026-12-01
+updated: 2026-12-07
 ---
 
 ---

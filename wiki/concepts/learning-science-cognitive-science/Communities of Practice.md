@@ -9,7 +9,7 @@ aliases:
 summary: "由一群围绕共同关注的问题、事业或追求，通过持续而规律的社会交往与共享实践，共同深化专业知识并逐步建构专业身份认同的社会化协作群体。"
 type: concept
 domain: "learning-science-cognitive-science"
-related_count: 26
+related_count: 28
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -46,7 +46,9 @@ related_methods:
   - "[[Effect Size]]"
 related_arguments:
   - "[[Argument_Murphy_2026_JTS]]"
+  - "[[Argument_Hofinghoff_Oliveira_2026_JRMA]]"
   - "[[Argument_Sandoval_2016_RRE]]"
+  - "[[Argument_Cowen_2015_CHESS]]"
 confidence: high
 status: active
 created: 2026-10-05

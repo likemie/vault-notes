@@ -19,8 +19,8 @@ tags:
   - governance
   - organizational-theory
 related_concepts:
-  - "[[De-coupled Bureaucracy]]"
   - "[[Bureaucracy]]"
+  - "[[De-coupled Bureaucracy]]"
   - "[[Academic Oligarchy]]"
 related_theories: []
 related_methods:

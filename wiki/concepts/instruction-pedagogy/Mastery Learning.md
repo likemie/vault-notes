@@ -5,7 +5,7 @@ aliases:
 summary: "以明确学习目标、单元达标标准、形成性诊断测评与针对性补救教学为核心的结构化教学模式，旨在通过弹性学习时间与反馈纠错使绝大多数学生达到预定的学科掌握水平。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 0
+related_count: 6
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -13,17 +13,23 @@ tags:
   - metax
   - eef
   - subject/instruction
-related_concepts: []
+related_concepts:
+  - "[[Formative Assessment]]"
+  - "[[Direct Instruction]]"
+  - "[[Individualised Instruction]]"
+  - "[[Visible Learning]]"
 related_theories: []
 related_methods: []
 related_instruments: []
-related_persons: []
-related_facts: []
+related_persons:
+  - "[[John Hattie]]"
+related_facts:
+  - "[[Education Endowment Foundation]]"
 related_arguments: []
 confidence: medium
 status: active
 created: 2026-10-22
-updated: 2026-12-04
+updated: 2026-12-07
 ---
 
 ---

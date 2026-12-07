@@ -10,7 +10,7 @@ title: "Argument_Zheng_2023_ShanghaiSanlian_Ch02"
 argument_key: "Argument_Zheng_2023_ShanghaiSanlian_Ch02"
 argument_display_title: "金榜题名之后：大学生出路分化之谜"
 argument_kind: "book-chapter"
-argument_related_count: 81
+argument_related_count: 80
 argument_related_level: 8
 argument_related_stars: "💎💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -63,7 +63,6 @@ related_concepts:
   - "[[Academic Achievement]]"
   - "[[Homophily]]"
   - "[[Heterogeneity]]"
-  - "[[Smart Specialisation]]"
   - "[[Study Abroad]]"
   - "[[Continuous Doctoral Training]]"
   - "[[Cultural Knowledge]]"
@@ -120,7 +119,7 @@ related_facts:
   - "[[Gaokao]]"
 status: draft
 created: 2026-11-17
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---

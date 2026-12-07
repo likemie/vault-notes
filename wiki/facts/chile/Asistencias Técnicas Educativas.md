@@ -13,7 +13,7 @@ subtype: program
 region: "chile"
 fact_region: "chile"
 fact_kind: "program"
-fact_related_count: 16
+fact_related_count: 17
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -42,6 +42,7 @@ related_methods: []
 related_instruments: []
 related_persons: []
 related_facts:
+  - "[[Asistencias Técnicas Educativas]]"
   - "[[Advanced Technological Education]]"
   - "[[SIMCE]]"
   - "[[Ley SEP]]"
@@ -50,7 +51,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-22
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---

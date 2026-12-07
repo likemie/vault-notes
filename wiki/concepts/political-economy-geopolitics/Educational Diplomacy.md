@@ -10,7 +10,7 @@ alias_reviewed:
 summary: "主权国家将高等教育体系、国际学生流动、海外分校与语言文化机构等教育资源体系化纳入对外政策与公共外交战略，旨在培育他国精英好感、形塑地缘规范认同与构建准外交纽带的权力投射机制。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 57
+related_count: 56
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -43,16 +43,17 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Internationalization of Higher Education]]"
   - "[[Champ]]"
+  - "[[China Competence]]"
   - "[[Development Education]]"
   - "[[Academic Freedom]]"
   - "[[Scientific Mobility]]"
-  - "[[Innovation Hub]]"
+  - "[[STEM Education]]"
+  - "[[Educational Assistance Modalities]]"
+  - "[[South-South Cooperation]]"
   - "[[Emergence]]"
   - "[[Discourse]]"
   - "[[Hard Power]]"
   - "[[Educational Soft Power]]"
-  - "[[South-South Cooperation]]"
-  - "[[Educational Assistance Modalities]]"
 related_facts:
   - "[[Confucius Institute]]"
   - "[[Xiamen University Malaysia]]"
@@ -62,22 +63,20 @@ related_facts:
   - "[[Fulbright Program]]"
   - "[[Study in China]]"
   - "[[Belt and Road Initiative]]"
-  - "[[Silk Road Scholarship]]"
-  - "[[ASEAN]]"
-  - "[[China-ASEAN Federation for Vocational Education]]"
-  - "[[Belt and Road Education Action Plan]]"
   - "[[Forum on China-Africa Cooperation]]"
+  - "[[Belt and Road Education Action Plan]]"
 related_arguments:
   - "[[Argument_Velasco_2022_CSJ]]"
   - "[[Argument_Wang_Liang_Chen_2025_CES]]"
+  - "[[Argument_Nordtveit_2011_IJED]]"
+  - "[[Argument_Luo_2026_IFDCK]]"
   - "[[Argument_Zhu_Yang_2023_HEP]]"
   - "[[Argument_Woo_2023_HEP]]"
   - "[[Argument_Yu_Xie_2025_JHE]]"
-  - "[[Argument_Nordtveit_2011_IJED]]"
-  - "[[Argument_Luo_2026_IFDCK]]"
 related_theories:
   - "[[Human Capital Theory]]"
 related_methods:
+  - "[[Effect Size]]"
   - "[[Analytic Framework]]"
   - "[[Critical Discourse Analysis]]"
 related_persons:
@@ -86,7 +85,7 @@ related_persons:
 confidence: high
 status: draft
 created: 2026-10-22
-updated: 2026-11-20
+updated: 2026-12-07
 ---
 
 ---

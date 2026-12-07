@@ -11,10 +11,10 @@ cssclasses:
   - person-page
 nationality: thailand
 person_region: "thailand"
-person_related_count: 11
-person_related_level: 1
-person_related_stars: "⭐"
-person_related_color: "#dbeafe"
+person_related_count: 9
+person_related_level: 0
+person_related_stars: "☆"
+person_related_color: "#e5e7eb"
 born: "1853"
 died: "1910"
 lifespan: "1853–1910"
@@ -26,19 +26,17 @@ tags:
   - theme/bureaucracy
   - theme/state-formation
 related_concepts:
+  - "[[Geo-Body]]"
   - "[[Beamtenstaat]]"
   - "[[Official Nationalism]]"
   - "[[Dynastic Realm]]"
   - "[[Nationalism]]"
-  - "[[Geo-Body]]"
 related_theories: []
-related_methods:
-  - "[[Historical-Comparative Method]]"
+related_methods: []
 related_instruments: []
 related_persons:
   - "[[Vajiravudh]]"
   - "[[Benedict Anderson]]"
-  - "[[Thongchai Winichakul]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Anderson_2016_Verso_Ch06]]"
@@ -46,7 +44,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-11-13
-updated: 2026-11-13
+updated: 2026-12-07
 ---
 
 ---

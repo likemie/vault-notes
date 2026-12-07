@@ -7,7 +7,7 @@ aliases:
 summary: "学生与教师在教育实践与微观课堂互动中建构的情感支持、道德信任与指导性交往联结。它既是学习参与、心理安全感与学业投入的关键生态条件，也是承载不同文化学习信念与社会资本转化的核心关系中介。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 71
+related_count: 78
 related_level: 7
 related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
@@ -38,6 +38,8 @@ related_concepts:
   - "[[Teacher Clarity]]"
   - "[[Variable]]"
   - "[[Structured Teaching]]"
+  - "[[Cooperative Learning]]"
+  - "[[Reciprocal Teaching]]"
   - "[[Enculturation]]"
   - "[[Self-Cultivation]]"
   - "[[Concept Mapping]]"
@@ -56,6 +58,7 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Pure Evaluation]]"
   - "[[Dependent Variable]]"
+  - "[[Strong Classroom Cohesion]]"
   - "[[Positivism]]"
   - "[[Philosophical Aesthetics]]"
   - "[[Active Learning]]"
@@ -82,6 +85,7 @@ related_persons:
   - "[[Yajun Zheng]]"
   - "[[Pierre Bourdieu]]"
   - "[[Alec Peterson]]"
+  - "[[Hilbert Meyer]]"
 related_facts:
   - "[[Recommendation-Based Graduate Admission System]]"
 related_arguments:
@@ -90,17 +94,20 @@ related_arguments:
   - "[[Argument_Koller_2014_WhatWorks]]"
   - "[[Argument_Håkansson_2015_TT]]"
   - "[[Argument_Golovchin_2019_ESC]]"
+  - "[[Argument_Kremers_2014_CooperativeLearning]]"
   - "[[Argument_Zheng_2023_ShanghaiSanlian]]"
   - "[[Argument_Peterson_1987_OpenCourt_Ch05]]"
   - "[[Argument_Wrigley_2018_BERJ]]"
   - "[[Argument_Eacott_2017_SLM]]"
   - "[[Argument_Rømer_2018_EPT]]"
+  - "[[Argument_Meyer_2014_InterpretingData]]"
   - "[[Argument_Qvortrup_2015_Paideia]]"
   - "[[Argument_Terhart_2014_HolyGrail]]"
+  - "[[Argument_VonOlberg_2014_GeneralDidactics]]"
 confidence: high
 status: active
 created: '2026-05-06'
-updated: 2026-12-02
+updated: 2026-12-07
 ---
 
 > [!def] Student-Teacher Relationship

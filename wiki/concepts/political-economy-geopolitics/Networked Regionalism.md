@@ -6,7 +6,7 @@ aliases:
 summary: "一种以弱制度化安排与多元行动者非正式网络为特征的柔性跨国区域治理模式，依托弱连接优势维系内部信任与外交灵活性，强调开放性、包容性与议题导向领导权，通过协商一致与低度法制化化解不对称权力张力与多元异质性矛盾。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 0
+related_count: 9
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -15,10 +15,23 @@ tags:
   - geopolitics
   - international-relations
   - governance
+related_concepts:
+  - "[[ASEAN Way]]"
+  - "[[Global Regionalisms]]"
+  - "[[Geopolitics]]"
+  - "[[Mutual Learning]]"
+  - "[[Constructivist Paradigm]]"
+related_theories:
+  - "[[Comparative Regionalism]]"
+related_facts:
+  - "[[EU]]"
+  - "[[ASEAN]]"
+related_arguments:
+  - "[[Argument_Dang_2017_ORE]]"
 confidence: high
 status: completed
 created: 2026-11-19
-updated: 2026-11-25
+updated: 2026-12-07
 ---
 
 ---

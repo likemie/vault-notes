@@ -8,7 +8,7 @@ aliases:
 summary: "由创业主体、高等院校、研发机构、资本载体与公共政策部门构成的动态互惠网络，旨在通过资源聚合、互动学习与风险分担促进高成长性新创企业的生成与存活；在高等教育与区域治理中强调突破个体视角，由学术企业家与制度企业家协同推动以真实挑战为导向的共创孵化。"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 8
+related_count: 4
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -20,11 +20,7 @@ tags:
 related_concepts:
   - "[[Innovation Ecosystem]]"
   - "[[Regional Innovation System]]"
-  - "[[Open Innovation]]"
-  - "[[Third Mission]]"
-  - "[[Fourth Mission of Higher Education]]"
-related_theories:
-  - "[[Triple Helix]]"
+related_theories: []
 related_methods: []
 related_instruments: []
 related_persons: []
@@ -35,7 +31,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---

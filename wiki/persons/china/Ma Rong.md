@@ -22,8 +22,8 @@ tags:
   - field/ethnic-studies
 related_concepts:
   - "[[Depoliticalization of Ethnic Policy]]"
-  - "[[Second-generation Ethnic Policy]]"
   - "[[Zhonghua Minzu]]"
+  - "[[Second-generation Ethnic Policy]]"
   - "[[Institutional Conversion]]"
   - "[[Paradigm]]"
 related_theories: []

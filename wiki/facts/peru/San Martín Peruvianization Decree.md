@@ -12,7 +12,7 @@ subtype: policy
 region: peru
 fact_region: "peru"
 fact_kind: "policy"
-fact_related_count: 7
+fact_related_count: 5
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#dbeafe"
@@ -25,10 +25,8 @@ tags:
 related_concepts:
   - "[[Modular Nationalism]]"
   - "[[Nationalism]]"
-  - "[[Imagined Communities]]"
 related_theories: []
-related_methods:
-  - "[[Historical-Comparative Method]]"
+related_methods: []
 related_instruments: []
 related_persons:
   - "[[José de San Martín]]"
@@ -39,7 +37,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-13
-updated: 2026-11-13
+updated: 2026-12-07
 ---
 
 ---

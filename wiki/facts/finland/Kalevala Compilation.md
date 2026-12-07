@@ -12,9 +12,9 @@ subtype: event
 region: finland
 fact_region: "finland"
 fact_kind: "event"
-fact_related_count: 10
-fact_related_level: 1
-fact_related_stars: "⭐"
+fact_related_count: 8
+fact_related_level: 0
+fact_related_stars: "☆"
 fact_related_color: "#fef3c7"
 tags:
   - region/finland
@@ -22,26 +22,24 @@ tags:
   - theme/language
   - theme/nationalism
 related_concepts:
+  - "[[Reading Coalition]]"
   - "[[Philological Revolution]]"
   - "[[Print-Language]]"
-  - "[[Reading Coalition]]"
 related_theories: []
-related_methods:
-  - "[[Historical-Comparative Method]]"
+related_methods: []
 related_instruments: []
 related_persons:
-  - "[[Johann Gottfried von Herder]]"
   - "[[Johan Vilhelm Snellman]]"
+  - "[[Johann Gottfried von Herder]]"
   - "[[Benedict Anderson]]"
 related_facts:
   - "[[Fennoman Movement]]"
-  - "[[Russification of Finland]]"
 related_arguments:
   - "[[Argument_Anderson_2016_Verso_Ch05]]"
 confidence: high
 status: active
 created: 2026-11-13
-updated: 2026-11-13
+updated: 2026-12-07
 ---
 
 ---

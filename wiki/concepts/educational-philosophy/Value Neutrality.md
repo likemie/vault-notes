@@ -10,7 +10,7 @@ aliases:
 summary: "主张科学研究应排除研究者主观价值偏见并保持程序中立的认识论规范；在启蒙发轫期曾服从于道德改良，在韦伯与20世纪实证学派中被法典化为科学基石，在批判理论中被解构为维护统治的意识形态，并在当代公共与科技竞争中凸显为区分描述性经验事实与规范性道德评价的认知脱钩求真能力。"
 type: concept
 domain: "educational-philosophy"
-related_count: 95
+related_count: 99
 related_level: 9
 related_stars: "💎💎💎"
 related_color: "#ddd6fe"
@@ -75,6 +75,7 @@ related_methods:
   - "[[Randomised Controlled Trials]]"
   - "[[Effect Size]]"
   - "[[Ideology Critique]]"
+  - "[[Meta-analysis]]"
 related_instruments: []
 related_persons:
   - "[[Max Weber]]"
@@ -97,6 +98,8 @@ related_persons:
   - "[[Karl Marx]]"
   - "[[Terry Wrigley]]"
   - "[[Gert Biesta]]"
+  - "[[Hilbert Meyer]]"
+  - "[[John Hattie]]"
   - "[[Carol Weiss]]"
   - "[[Zewelanji N. Serpell]]"
   - "[[Niall Ferguson]]"
@@ -118,6 +121,7 @@ related_arguments:
   - "[[Argument_Biesta_2010_SPE]]"
   - "[[Argument_Skourdoumbis_2024_AER]]"
   - "[[Argument_Rambla_2022_Springer]]"
+  - "[[Argument_Meyer_2014_InterpretingData]]"
   - "[[Argument_Serpell_2020_EducPsychol]]"
   - "[[Argument_Karp_Zamiska_2025_Technological_Republic]]"
   - "[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch07]]"
@@ -125,7 +129,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-06-17
-updated: 2026-12-02
+updated: 2026-12-07
 ---
 
 ---

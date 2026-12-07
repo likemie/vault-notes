@@ -7,7 +7,7 @@ aliases:
 summary: "更有经验者通过示范、辅导、支架与支持促进新手专业、认知与职业发展的过程，在科学精英传承、高阶思维教学干预以及产学协同工程人才培育与技术情境化中发挥核心催化作用。"
 type: concept
 domain: "higher-education"
-related_count: 38
+related_count: 36
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -38,7 +38,6 @@ related_concepts:
   - "[[Inquiry-Based Learning]]"
   - "[[Wicked Problem]]"
   - "[[Mentorship Recognition]]"
-  - "[[Genius]]"
   - "[[Variable]]"
   - "[[Critical Thinking Disposition]]"
   - "[[Higher-Order Thinking Skills]]"
@@ -49,7 +48,6 @@ related_theories:
 related_methods:
   - "[[Bibliometric Analysis]]"
   - "[[Meta-analysis]]"
-  - "[[Effect Size]]"
   - "[[Network Analysis]]"
   - "[[In-depth Interview]]"
   - "[[Experimental Research]]"
@@ -67,7 +65,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-07
-updated: 2026-12-03
+updated: 2026-12-07
 ---
 
 ---

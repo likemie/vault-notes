@@ -5,23 +5,28 @@ aliases:
 summary: "远程教育（Distance Education）指教师与学习者在物理空间上分离，依托印刷媒介、广播电视或互联网数字平台开展教学传递、学习交互与学业评价的教育形态。Visible Learning MetaX 综合 20 项元分析（1,178 个效应量）报告其平均效应量为 $d = 0.25$（★★☆☆ 正向影响）。"
 type: concept
 domain: "educational-technology"
-related_count: 0
+related_count: 5
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
 tags:
   - metax
-related_concepts: []
+related_concepts:
+  - "[[Blended Learning]]"
+  - "[[Feedback]]"
+  - "[[Audiovisual Instruction]]"
+  - "[[Programmed Instruction]]"
 related_theories: []
 related_methods: []
 related_instruments: []
 related_persons: []
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Zierer_2015_KAS]]"
 confidence: medium
 status: active
 created: 2026-10-22
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 > [!def] Distance Education

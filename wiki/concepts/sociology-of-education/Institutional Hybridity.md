@@ -8,7 +8,7 @@ aliases:
 summary: "新制度主义社会学概念；指当外来全球趋同规制强行嵌入民族国家既有未触动的制度旧结构时，所催生的既无法满足本土历史传统诉求又未达到新型标准要求的非预期功能失调结构"
 type: concept
 domain: "sociology-of-education"
-related_count: 9
+related_count: 8
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -18,10 +18,9 @@ tags:
   - theme/educational-governance
   - subject/comparative-education
 related_concepts:
-  - "[[Neoliberalism]]"
-  - "[[New Public Management]]"
+  - "[[Pedagogical Hybridity]]"
   - "[[Bildung]]"
-  - "[[Global Educational Discourse]]"
+  - "[[New Public Management]]"
   - "[[Tracking]]"
 related_theories:
   - "[[Institutional Isomorphism]]"
@@ -36,7 +35,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-21
-updated: 2026-11-21
+updated: 2026-12-07
 ---
 
 ---

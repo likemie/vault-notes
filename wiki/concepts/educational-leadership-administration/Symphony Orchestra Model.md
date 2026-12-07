@@ -10,7 +10,7 @@ aliases:
 summary: "由彼得·德鲁克于1988年提出的现代管理学概念模型；主张知识型组织应当同构于大型交响乐团，由数百名高度专业化的专家（乐手与工程师）在无任何中间层副总裁阻隔的情况下，直接与首席执行官兼总指挥建立双向直连，以专业自治与即时视线协同驱动卓越产出。"
 type: concept
 domain: "educational-leadership-administration"
-related_count: 15
+related_count: 14
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -29,7 +29,6 @@ related_concepts:
   - "[[Emergence]]"
   - "[[Alienation]]"
   - "[[Knowledge Production]]"
-  - "[[Genius]]"
   - "[[Technological Republic]]"
   - "[[Meeting-Industrial Complex]]"
 related_theories: []
@@ -45,7 +44,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-08
-updated: 2026-11-15
+updated: 2026-12-07
 ---
 
 ---

@@ -5,24 +5,26 @@ aliases:
 summary: "依托万维网与网络平台传递课程内容、组织在线学习活动并支持异步或同步交互的教学与学习形态，涵盖纯在线课程、网络辅助学习及与面授结合的混合学习场景。"
 type: concept
 domain: "educational-technology"
-related_count: 0
+related_count: 2
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
 tags:
   - metax
   - subject/educational-technology
-related_concepts: []
+related_concepts:
+  - "[[Visible Learning]]"
 related_theories: []
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[John Hattie]]"
 related_facts: []
 related_arguments: []
 confidence: medium
 status: active
 created: 2026-10-22
-updated: 2026-12-04
+updated: 2026-12-07
 ---
 
 ---

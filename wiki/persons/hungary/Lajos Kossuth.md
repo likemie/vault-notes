@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: hungary
 person_region: "hungary"
-person_related_count: 9
+person_related_count: 6
 person_related_level: 0
 person_related_stars: "☆"
 person_related_color: "#e5e7eb"
@@ -26,24 +26,21 @@ tags:
   - theme/revolution
 related_concepts:
   - "[[Nationalism]]"
-  - "[[Magyarization]]"
-  - "[[Official Nationalism]]"
   - "[[Dynastic Realm]]"
 related_theories: []
-related_methods:
-  - "[[Historical-Comparative Method]]"
+related_methods: []
 related_instruments: []
 related_persons:
   - "[[Benedict Anderson]]"
 related_facts:
-  - "[[Ausgleich]]"
   - "[[Magyarization]]"
+  - "[[Ausgleich]]"
 related_arguments:
   - "[[Argument_Anderson_2016_Verso_Ch06]]"
 confidence: high
 status: completed
 created: 2026-11-13
-updated: 2026-11-13
+updated: 2026-12-07
 ---
 
 ---

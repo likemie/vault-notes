@@ -9,10 +9,10 @@ cssclasses:
   - person-page
 nationality: austria
 person_region: "austria"
-person_related_count: 19
-person_related_level: 1
-person_related_stars: "⭐"
-person_related_color: "#dbeafe"
+person_related_count: 21
+person_related_level: 2
+person_related_stars: "⭐⭐"
+person_related_color: "#e0e7ff"
 born: "1856"
 died: "1939"
 lifespan: "1856–1939"
@@ -41,17 +41,19 @@ related_methods: []
 related_instruments: []
 related_persons:
   - "[[Lucian Freud]]"
+  - "[[Herbert Marcuse]]"
   - "[[Karl Popper]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch06]]"
   - "[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch14]]"
   - "[[Argument_Sahlgren_2015_CPS]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch08]]"
   - "[[Argument_Karp_Zamiska_2025_Technological_Republic]]"
 confidence: high
 status: active
 created: 2026-10-08
-updated: 2026-11-16
+updated: 2026-12-07
 ---
 
 ---

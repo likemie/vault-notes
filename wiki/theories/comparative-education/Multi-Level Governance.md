@@ -9,10 +9,10 @@ aliases:
 summary: "多层治理理论由加里·马克斯、丽斯贝特·霍格及弗里茨·沙尔夫等学者在欧洲一体化研究中提出。理论主张公共政策权威垂直分散于超国家、国家与次国家等多个权力层级，并在水平层面由公共部门与私营社会伙伴共同行使。胡格与马克斯区分了通用管辖边界不重叠的 I 型治理与任务导向功能灵活的 II 型治理；在教育治理中，罗德-利贝瑙与格拉夫发展出包含国家示范、超国家协调、双向互鉴与外部危机驱动的四维多层改革分析框架。"
 type: theory
 theory_field: "comparative-education"
-theory_related_count: 14
-theory_related_level: 1
-theory_related_stars: "⭐"
-theory_related_color: "#dbeafe"
+theory_related_count: 6
+theory_related_level: 0
+theory_related_stars: "☆"
+theory_related_color: "#e5e7eb"
 tags:
   - theory/comparative-education
   - theme/educational-governance
@@ -20,29 +20,21 @@ tags:
   - theme/policy-transfer
 related_concepts:
   - "[[Open Method of Coordination]]"
-  - "[[Subsidiarity Principle]]"
   - "[[Experimentalist Governance]]"
-  - "[[European Education Space]]"
-  - "[[Decentralised Cooperation]]"
-related_theories:
-  - "[[Historical Institutionalism]]"
-  - "[[Pluri-Scalar Governance]]"
-  - "[[Collective Skill Formation]]"
-related_methods:
-  - "[[Process Tracing]]"
-  - "[[Elite Interview]]"
+  - "[[Subsidiarity Principle]]"
+related_theories: []
+related_methods: []
 related_instruments: []
 related_persons: []
-related_facts:
-  - "[[EU]]"
-  - "[[European Commission]]"
-  - "[[European Alliance for Apprenticeships]]"
+related_facts: []
 related_arguments:
   - "[[Argument_Rohde-Liebenau_Graf_2024_EERJ]]"
+  - "[[Argument_Alexiadou_Rambla_2023_EERJ]]"
+  - "[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon]]"
 confidence: high
 status: active
 created: 2026-11-21
-updated: 2026-11-21
+updated: 2026-12-07
 ---
 
 ---

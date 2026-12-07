@@ -8,50 +8,44 @@ aliases:
 summary: "贯穿研究全过程的一套伦理原则和实践策略，涵盖研究前 IRB 审批与知情同意、研究中避免欺骗与剥削、研究后诚实报告与数据保护，各专业协会均发布伦理守则作为行业标准"
 type: concept
 domain: "research-methodology"
-related_count: 42
-related_level: 4
-related_stars: "💎⭐"
-related_color: "#fdba74"
+related_count: 36
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - method/research-ethics
   - theme/research-governance
 related_concepts:
-  - "[[Costs Benefits Ratio in Research Ethics]]"
-  - "[[Epistemology]]"
-  - "[[Praxis]]"
   - "[[Institutional Review Board]]"
-  - "[[Gatekeepers]]"
-  - "[[Research Question]]"
-  - "[[Dialogue in Education]]"
-  - "[[Purpose Statement]]"
-  - "[[Research Purpose]]"
-  - "[[Conflict of Interest in Research]]"
-  - "[[Doctoral Dissertation]]"
-  - "[[Guest Authorship]]"
-  - "[[Ghost Authorship]]"
-  - "[[Falsification]]"
-  - "[[Socioeconomic Status]]"
+  - "[[Informed Consent]]"
+  - "[[Sensitive Research]]"
+  - "[[Costs Benefits Ratio in Research Ethics]]"
   - "[[Non-maleficence and Beneficence in Research]]"
   - "[[Computer Simulation]]"
-  - "[[Informed Consent]]"
-  - "[[Absolutist]]"
-  - "[[Multiplist]]"
-  - "[[Betrayal in Research]]"
   - "[[Academic Freedom]]"
-  - "[[Sensitive Research]]"
+  - "[[Gatekeepers]]"
+  - "[[Guest Authorship]]"
+  - "[[Ghost Authorship]]"
+  - "[[Research Question]]"
+  - "[[Purpose Statement]]"
+  - "[[Dialogue in Education]]"
+  - "[[Falsification]]"
+  - "[[Conflict of Interest in Research]]"
+  - "[[Betrayal in Research]]"
   - "[[Guilty Knowledge]]"
   - "[[Covert Research]]"
+  - "[[Consequential Validity]]"
+  - "[[Absolutist]]"
+  - "[[Multiplist]]"
   - "[[Privacy in Research]]"
 related_theories:
   - "[[Situated Ethics]]"
 related_methods:
+  - "[[Quantitative Research]]"
+  - "[[Qualitative Research]]"
   - "[[Mixed Methods Research]]"
   - "[[Pilot Testing]]"
   - "[[Interview Protocol]]"
-  - "[[Questionnaire]]"
-  - "[[Quantitative Research]]"
-  - "[[Qualitative Research]]"
-  - "[[Experimental Research]]"
   - "[[Survey Research]]"
 related_persons: []
 related_facts:
@@ -60,13 +54,13 @@ related_facts:
 related_arguments:
   - "[[Argument_Creswell_2022_SAGE]]"
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch05]]"
+  - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18]]"
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge]]"
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch09]]"
-  - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18]]"
 confidence: high
 status: active
 created: 2026-05-31
-updated: 2026-12-01
+updated: 2026-12-07
 ---
 
 ---

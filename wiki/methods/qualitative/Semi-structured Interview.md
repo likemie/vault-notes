@@ -8,7 +8,7 @@ summary: "在预先准备的话题提纲与开放式追问之间取得平衡的�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 63
+method_related_count: 66
 method_related_level: 6
 method_related_stars: "💎💎"
 method_related_color: "#dbeafe"
@@ -88,10 +88,13 @@ related_arguments:
   - "[[Argument_Santos_Silova_2026_Discourse]]"
   - "[[Argument_Hogan_2013_ROE]]"
   - "[[Argument_McCormick_2012_CER]]"
+  - "[[Argument_Maassen_Stensaker_2019_HEQ]]"
+  - "[[Argument_VanderKloet_Campisi_2023_JHEPM]]"
+  - "[[Argument_Ryttberg_Geschwind_2021_TEM]]"
 confidence: medium
 status: active
 created: 2026-07-22
-updated: 2026-11-25
+updated: 2026-12-07
 ---
 
 ---

@@ -7,10 +7,10 @@ aliases:
 summary: "德国社会学家阿诺德·盖伦针对现代艺术提出的诊断概念，指艺术内在逻辑演变终结后，各种历史风格与可能性同步混杂并存的拼贴状态。哈默迈斯特进一步据此诊断当代美学在感官泛化与孤立沉默之间的无根两难。"
 type: concept
 domain: "educational-philosophy"
-related_count: 13
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 8
+related_level: 0
+related_stars: "☆"
+related_color: "#e5e7eb"
 tags:
   - concept/educational-philosophy
   - field/educational-philosophy
@@ -19,20 +19,15 @@ tags:
   - theme/postmodernism
 related_concepts:
   - "[[Philosophical Aesthetics]]"
-  - "[[Faust]]"
-  - "[[Epoché]]"
   - "[[End of Art]]"
+  - "[[Faust]]"
   - "[[Aesthetic Autonomy]]"
 related_theories:
   - "[[End of History Thesis]]"
-  - "[[Hegel's Aesthetics]]"
 related_methods: []
 related_instruments: []
 related_persons:
   - "[[Arnold Gehlen]]"
-  - "[[Hans-Georg Gadamer]]"
-  - "[[Arthur Danto]]"
-  - "[[Georg Wilhelm Friedrich Hegel]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch05]]"
@@ -40,7 +35,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-15
-updated: 2026-11-16
+updated: 2026-12-07
 ---
 
 ---

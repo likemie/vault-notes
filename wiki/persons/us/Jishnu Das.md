@@ -31,8 +31,8 @@ related_concepts:
   - "[[Development Education]]"
   - "[[International Education]]"
   - "[[Output-Oriented Governance]]"
-  - "[[Knowledge Production]]"
   - "[[Epistemic Governance]]"
+  - "[[Knowledge Production]]"
 related_theories: []
 related_methods:
   - "[[Randomised Controlled Trials]]"

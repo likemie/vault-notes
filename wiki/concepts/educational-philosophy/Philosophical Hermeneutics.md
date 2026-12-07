@@ -7,16 +7,17 @@ aliases:
 summary: "以艺术作品的“问与答”对话结构为核心的当代美学与诠释路径，源起于黑格尔对艺术品向观者发问与呼唤的洞察，并由伽达默尔系统发展。"
 type: concept
 domain: "educational-philosophy"
-related_count: 7
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 10
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - field/educational-philosophy
   - theme/aesthetics
   - theme/hermeneutics
 related_concepts:
   - "[[End of Art]]"
+  - "[[Fusion of Horizons]]"
   - "[[Sittlichkeit]]"
 related_theories:
   - "[[Hegel's Aesthetics]]"
@@ -25,14 +26,16 @@ related_instruments: []
 related_persons:
   - "[[Hans-Georg Gadamer]]"
   - "[[Georg Wilhelm Friedrich Hegel]]"
+  - "[[Martin Heidegger]]"
   - "[[Immanuel Kant]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch05]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch09]]"
 confidence: high
 status: draft
 created: "2026-11-15"
-updated: 2026-11-16
+updated: 2026-12-07
 ---
 
 ---

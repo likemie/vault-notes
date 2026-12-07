@@ -5,23 +5,30 @@ aliases:
 summary: "教师在课堂教学中通过口头或书面提问激发学生注意力、检验概念理解、引导高阶推理并获取学情反馈的教学策略；在《可见的学习》中归属教学策略 › 反馈（德语版附录 d = 0.46，MetaX 9 项元分析汇总 d = 0.49），高阶提问与应答卡等形式成效突出。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 0
+related_count: 7
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
 tags:
   - metax
-related_concepts: []
+related_concepts:
+  - "[[Visible Learning]]"
+  - "[[Feedback]]"
+  - "[[Dialogue in Education]]"
+  - "[[Formative Assessment]]"
 related_theories: []
-related_methods: []
+related_methods:
+  - "[[Meta-analysis]]"
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[John Hattie]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Zierer_2015_KAS]]"
 confidence: medium
 status: active
 created: 2026-10-22
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 ---

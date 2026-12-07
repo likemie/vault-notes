@@ -8,10 +8,10 @@ aliases:
 summary: "当代大国博弈下兴起的一种选择性地缘风险对冲与安全防卫政策范式；不同于全面断裂的冷战式脱钩，去风险主张在维持常规经贸与文教交流的同时，围绕前沿关键技术、军民两用知识与核心科研资产构筑出口管制、背景审查与合规防御体系，但在微观实践中往往诱发学者的学术避险与科研生态收缩。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 14
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 9
+related_level: 0
+related_stars: "☆"
+related_color: "#e5e7eb"
 tags:
   - theme/geopolitics
   - theme/science-policy
@@ -19,30 +19,25 @@ tags:
   - research-security
   - internationalization
 related_concepts:
-  - "[[China Competence]]"
+  - "[[Securitization of Technology]]"
   - "[[Research Security]]"
-  - "[[Academic Freedom]]"
+  - "[[China Competence]]"
   - "[[Academic Risk Aversion]]"
   - "[[Dual-Use Technology]]"
-  - "[[Securitization of Technology]]"
-  - "[[Knowledge Diplomacy]]"
-  - "[[Educational Diplomacy]]"
 related_theories: []
-related_methods:
-  - "[[Qualitative Content Analysis]]"
+related_methods: []
 related_instruments: []
 related_persons: []
 related_facts:
-  - "[[China Strategy of the Federal Government]]"
-  - "[[Federal Ministry of Education and Research]]"
-  - "[[German Academic Exchange Service]]"
   - "[[Federal Office for Economic Affairs and Export Control]]"
+  - "[[China Strategy of the Federal Government]]"
+  - "[[German Academic Exchange Service]]"
 related_arguments:
   - "[[Argument_Luo_2026_IFDCK]]"
 confidence: high
 status: active
 created: 2026-11-20
-updated: 2026-11-20
+updated: 2026-12-07
 ---
 
 ---

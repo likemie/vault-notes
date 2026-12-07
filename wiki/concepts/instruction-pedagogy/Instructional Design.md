@@ -6,7 +6,7 @@ aliases:
 summary: "源自英美经验研究与学习心理学传统的教学过程设计概念，聚焦学习条件的系统安排与效果优化，与德语传统一般教学论在跨大西洋教育学史中呈现并行互补与张力。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 13
+related_count: 14
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -35,6 +35,7 @@ related_persons:
 related_facts: []
 related_arguments:
   - "[[Argument_VonOlberg_2014_GeneralDidactics]]"
+  - "[[Argument_Ross_Morrison_2021_ECNUROE]]"
 confidence: medium
 status: active
 created: 2026-11-25

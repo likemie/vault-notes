@@ -9,7 +9,7 @@ aliases:
 summary: "德语区双元制职业教育的核心制度范式，强调通过全国标准化的综合职业条例培养具备完整职业行动能力的专业人才，反对将整体职业资质拆解为短期碎片化的岗位任务模块。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 8
+related_count: 6
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -23,21 +23,19 @@ related_concepts: []
 related_theories:
   - "[[Actor-Centred Institutionalism]]"
   - "[[Collective Skill Formation]]"
-  - "[[Varieties of Capitalism]]"
 related_methods: []
 related_instruments: []
 related_persons: []
 related_facts:
   - "[[German Dual Education System]]"
-  - "[[Federal Institute for Vocational Education and Training]]"
-  - "[[Standardberufsbildpositionen]]"
+  - "[[Vocational Training Act of 2005]]"
 related_arguments:
   - "[[Argument_Hippach-Schneider_Rieder_2022_RCIE]]"
   - "[[Argument_Thelen_2007_RegGov]]"
 confidence: high
 status: draft
 created: 2026-11-21
-updated: 2026-11-21
+updated: 2026-12-07
 ---
 
 ---

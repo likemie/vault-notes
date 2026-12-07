@@ -11,10 +11,10 @@ cssclasses:
   - person-page
 nationality: thailand
 person_region: "thailand"
-person_related_count: 10
-person_related_level: 1
-person_related_stars: "⭐"
-person_related_color: "#dbeafe"
+person_related_count: 7
+person_related_level: 0
+person_related_stars: "☆"
+person_related_color: "#e5e7eb"
 born: "1862"
 died: "1943"
 lifespan: "1862–1943"
@@ -29,11 +29,8 @@ related_concepts:
   - "[[Geo-Body]]"
   - "[[Official Nationalism]]"
   - "[[Historical Map]]"
-  - "[[Beamtenstaat]]"
-related_theories:
-  - "[[Imagined Community]]"
-related_methods:
-  - "[[Historical-Comparative Method]]"
+related_theories: []
+related_methods: []
 related_instruments: []
 related_persons:
   - "[[Chulalongkorn]]"
@@ -45,7 +42,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-13
-updated: 2026-11-13
+updated: 2026-12-07
 ---
 
 ---

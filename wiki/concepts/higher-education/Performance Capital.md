@@ -7,10 +7,10 @@ aliases:
 summary: "高等教育社会学与劳动力市场筛选构念，由菲利普·布朗（Phillip Brown）与安东尼·赫斯凯斯（Anthony Hesketh, 2004）提出，指求职者在选拔性互动中展现出的涵盖身体仪态、谈吐风度、情绪智力、从容感与即时转化能力的一整套身体化文化资本，构成精英雇主衡量求职者与组织文化契合度的关键凭证。"
 type: concept
 domain: "higher-education"
-related_count: 15
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 9
+related_level: 0
+related_stars: "☆"
+related_color: "#e5e7eb"
 tags:
   - concept/higher-education
   - employability
@@ -21,28 +21,22 @@ tags:
 related_concepts:
   - "[[Narrative Capital]]"
   - "[[Cultural Capital]]"
-  - "[[Economy of Experience]]"
-  - "[[Employability]]"
-  - "[[Goal-Controlled Mode]]"
-  - "[[Habitus]]"
   - "[[Sense of the Game]]"
-  - "[[Extracurricular Activities]]"
-related_theories:
-  - "[[Dual Elite Career Paths]]"
-  - "[[Human Capital Theory]]"
-related_methods:
-  - "[[Case Study]]"
+  - "[[Habitus]]"
+  - "[[Goal-Controlled Mode]]"
+related_theories: []
+related_methods: []
 related_persons:
   - "[[Phillip Brown]]"
-  - "[[Pierre Bourdieu]]"
   - "[[Yajun Zheng]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Zheng_2023_ShanghaiSanlian_Ch04]]"
+  - "[[Argument_Zheng_2023_ShanghaiSanlian]]"
 confidence: high
 status: active
 created: 2026-11-17
-updated: 2026-11-17
+updated: 2026-12-07
 ---
 
 ---

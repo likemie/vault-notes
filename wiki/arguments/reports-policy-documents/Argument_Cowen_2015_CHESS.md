@@ -12,9 +12,9 @@ title: "Argument_Cowen_2015_CHESS"
 argument_key: "Argument_Cowen_2015_CHESS"
 argument_display_title: "Making the most of the evidence: Evidence-based policy in the classroom"
 argument_kind: "report"
-argument_related_count: 64
-argument_related_level: 6
-argument_related_stars: "💎💎"
+argument_related_count: 70
+argument_related_level: 7
+argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
 issuing_organization: Durham University
 citation: "Cowen, N., Cartwright, N., Virk, B., & Mascarenhas-Keyes, S. (2015). Making the most of the evidence: Evidence-based policy in the classroom. CHESS Working Paper No. 2015–03, Durham University."
@@ -41,6 +41,7 @@ related_concepts:
   - "[[Literature Review]]"
   - "[[Middle Management in Schools]]"
   - "[[Paradigm Wars]]"
+  - "[[Evidence-Based Medicine]]"
   - "[[Discourse]]"
   - "[[Interpretivism]]"
   - "[[Epistemology]]"
@@ -50,7 +51,9 @@ related_concepts:
   - "[[Research Question]]"
   - "[[Homework]]"
   - "[[Academic Achievement]]"
+  - "[[Teaching Assistant]]"
   - "[[Social Economy]]"
+  - "[[Tracking]]"
   - "[[Performance Pay]]"
   - "[[School Leadership]]"
   - "[[Creativity]]"
@@ -59,6 +62,7 @@ related_concepts:
   - "[[SOLO Taxonomy]]"
   - "[[Communities of Practice]]"
   - "[[Internal Validity]]"
+  - "[[Metacognition]]"
   - "[[Teaching Test Taking and Coaching]]"
   - "[[Student Engagement]]"
   - "[[Progressive Education]]"
@@ -95,6 +99,8 @@ related_facts:
   - "[[Teach First]]"
   - "[[Department for Education]]"
   - "[[Institute of Education Sciences]]"
+  - "[[Campbell Collaboration]]"
+  - "[[National Institute for Health and Care Excellence]]"
   - "[[Sutton Trust]]"
   - "[[Pupil Premium]]"
 related_arguments: []

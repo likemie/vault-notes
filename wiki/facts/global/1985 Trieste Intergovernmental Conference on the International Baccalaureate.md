@@ -11,7 +11,7 @@ subtype: event
 region: global
 fact_region: "global"
 fact_kind: "event"
-fact_related_count: 9
+fact_related_count: 8
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#fef3c7"
@@ -23,7 +23,6 @@ tags:
 related_concepts:
   - "[[International Baccalaureate]]"
   - "[[Philosophical Aesthetics]]"
-  - "[[International Schools]]"
   - "[[International Qualification Recognition]]"
 related_facts:
   - "[[United World Colleges]]"
@@ -35,7 +34,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-29
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 > [!claim] 核心定性

@@ -9,7 +9,7 @@ aliases:
 summary: "外国教育机构同中国教育机构在中国境内合作举办、以中国公民为主要招生对象的跨境高等教育制度形态。根据《中华人民共和国中外合作办学条例》，中外合作办学分为机构与项目两个层级，以及具有法人资格与不具有法人资格两种法律形态；它作为中国高等教育改革开放与在地国际化的核心载体，在引进境外优质教育资源与推动课程现代化的同时，始终受到中方主导权与国家教育主权的法定约束。"
 type: concept
 domain: "higher-education"
-related_count: 22
+related_count: 21
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -25,7 +25,6 @@ related_concepts:
   - "[[Public-Private Partnership]]"
   - "[[University-Industry Collaboration]]"
   - "[[Cooperative Education]]"
-  - "[[Sinicisation]]"
   - "[[Champ]]"
   - "[[International Baccalaureate]]"
   - "[[Research Universities]]"
@@ -50,7 +49,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-10
-updated: 2026-11-10
+updated: 2026-12-07
 ---
 
 ---

@@ -8,7 +8,7 @@ aliases:
 summary: "治理中的结构性偏向机制，使特定政策选项、行动者和利益更容易获得制度支持与资源配置，而其他替代方案在操作与话语层面被系统性边缘化。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 18
+related_count: 11
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -17,34 +17,27 @@ tags:
   - theme/policy-instruments
   - region/global
 related_concepts:
+  - "[[Scientization of Politics]]"
   - "[[Discourse]]"
   - "[[Performance Indicators]]"
   - "[[Lifelong Learning]]"
   - "[[Operationalization]]"
-  - "[[Innovation Ecosystem]]"
   - "[[Spatial Sortings]]"
-  - "[[Policy Network]]"
-  - "[[Scientization of Politics]]"
 related_theories:
   - "[[Neocorporatism]]"
   - "[[Theory of Change]]"
-related_methods:
-  - "[[Expert Interview]]"
+related_methods: []
 related_instruments: []
 related_persons: []
 related_facts:
   - "[[EU]]"
-  - "[[YOUNG_ADULLLT]]"
-  - "[[Innovation Union]]"
-  - "[[EU Skills Agenda]]"
-  - "[[Europe 2020 Strategy]]"
 related_arguments:
   - "[[Argument_Rambla_2022_Springer]]"
   - "[[Argument_Zapp_2022_Springer]]"
 confidence: high
 status: completed
 created: '2026-05-13'
-updated: 2026-11-21
+updated: 2026-12-07
 ---
 
 ---

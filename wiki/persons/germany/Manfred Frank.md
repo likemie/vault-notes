@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 17
+person_related_count: 14
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -23,33 +23,30 @@ tags:
   - theme/romanticism
   - theme/idealism
 related_concepts:
-  - "[[Philosophical Aesthetics]]"
   - "[[Romantic Irony]]"
   - "[[New Mythology]]"
-  - "[[Paradigm]]"
-  - "[[Freedom in Appearance]]"
+  - "[[Aesthetic Truth]]"
 related_theories:
   - "[[Schelling's Aesthetics]]"
-  - "[[Schiller's Theory of Drives]]"
 related_methods: []
 related_instruments: []
 related_persons:
   - "[[Friedrich Wilhelm Joseph Schelling]]"
-  - "[[Georg Wilhelm Friedrich Hegel]]"
-  - "[[Johann Gottlieb Fichte]]"
   - "[[Friedrich Schiller]]"
   - "[[Friedrich Hölderlin]]"
+  - "[[Immanuel Kant]]"
+  - "[[Jürgen Habermas]]"
   - "[[Søren Kierkegaard]]"
-  - "[[Friedrich Nietzsche]]"
 related_facts: []
 related_arguments:
-  - "[[Argument_Hammermeister_2002_Cambridge_Ch03]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch04]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch03]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch09]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch02]]"
 confidence: high
 status: active
 created: "2026-11-15"
-updated: 2026-11-29
+updated: 2026-12-07
 ---
 
 ---

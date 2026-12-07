@@ -75,14 +75,12 @@ related_methods:
   - "[[I-squared Statistic]]"
   - "[[True Experimental Design]]"
   - "[[Quasi-Experimental Designs]]"
-  - "[[Fail-Safe N]]"
 related_instruments:
   - "[[California Critical Thinking Disposition Inventory]]"
 related_persons:
   - "[[Peter Facione]]"
   - "[[Robert Ennis]]"
   - "[[John Dewey]]"
-  - "[[Gert Biesta]]"
   - "[[Socrates]]"
 related_facts:
   - "[[Education Resources Information Center]]"
@@ -92,14 +90,14 @@ sources:
 part_of:
 status: draft
 created: 2026-08-24
-updated: 2026-11-20
+updated: 2026-12-07
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Abrami_2015_RER"
 argument_key: "Argument_Abrami_2015_RER"
 argument_display_title: "Strategies for teaching students to think critically: A meta-analysis"
 argument_kind: "journal-article"
-argument_related_count: 59
+argument_related_count: 57
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"

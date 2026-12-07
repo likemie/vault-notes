@@ -7,9 +7,9 @@ aliases:
 summary: "知识的创造、建构与合法化过程。在宏观治理与地缘场域揭示资本偏向、跨国指标自指性、国家教育督导对单一范式知识的行政建构与清洗，以及大国脱钩对知识策源地地位的冲击；在微观教学场域指向学习者在协商共同体中依托证据协调自主生成新知并内化审议价值。"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 157
-related_level: 15
-related_stars: "💎💎💎💎💎"
+related_count: 166
+related_level: 16
+related_stars: "💎💎💎💎💎⭐"
 related_color: "#ddd6fe"
 tags:
   - subject/comparative-education
@@ -45,6 +45,7 @@ related_concepts:
   - "[[Dynamic Research Notebook]]"
   - "[[Document]]"
   - "[[Humboldtian Model of Higher Education]]"
+  - "[[Professional Support Staff]]"
   - "[[Scientific Productivity]]"
   - "[[Intellectual Capital]]"
   - "[[Alienation]]"
@@ -107,7 +108,12 @@ related_theories:
   - "[[Pool of Knowledge]]"
   - "[[Governing by Inspection]]"
   - "[[Academic Capitalism]]"
+  - "[[Cycle of Credit]]"
+  - "[[Institutional Isomorphism]]"
   - "[[Post-colonial Theory]]"
+  - "[[Institutional Logics]]"
+  - "[[Institutional Work]]"
+  - "[[Actor-Network Theory]]"
   - "[[Cognitive Load Theory]]"
 related_methods:
   - "[[Peer Debriefing]]"
@@ -175,6 +181,8 @@ related_arguments:
   - "[[Argument_Fan_2026_BCAS]]"
   - "[[Argument_Kratsios_2026_OSTP]]"
   - "[[Argument_Fortunato_2018_Science]]"
+  - "[[Argument_DeJong_2026_SHE]]"
+  - "[[Argument_DeJong_2024_SHE]]"
   - "[[Argument_Stephan_2013_NBER]]"
   - "[[Argument_Mitter_2009_Europe]]"
   - "[[Argument_Beech_2009_GlobalGarden]]"
@@ -185,10 +193,11 @@ related_arguments:
   - "[[Argument_Du_Yuan_2026_AIS]]"
   - "[[Argument_Haubrock_2026_NHB]]"
   - "[[Argument_Hao_2026_Nature]]"
+  - "[[Argument_Dang_2017_ORE]]"
 confidence: high
 status: active
 created: 2026-05-10
-updated: 2026-11-26
+updated: 2026-12-07
 ---
 
 ---

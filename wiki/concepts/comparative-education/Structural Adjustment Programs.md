@@ -71,10 +71,10 @@ related_facts:
   - "[[Inter-American Development Bank]]"
 related_arguments:
   - "[[Argument_Olmos_Torres_2009_StateTheories]]"
+  - "[[Argument_Vavrus_2006_CICE]]"
   - "[[Argument_Arnove_2009_WorldSystems]]"
   - "[[Argument_Castro_2009_MultilateralBanks]]"
   - "[[Argument_Rust_2009_Reflections]]"
-  - "[[Argument_Vavrus_2006_CICE]]"
 confidence: high
 status: active
 created: 2026-09-28

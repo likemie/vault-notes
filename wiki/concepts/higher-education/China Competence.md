@@ -27,6 +27,7 @@ tags:
 related_concepts:
   - "[[Geopolitics]]"
   - "[[Construct]]"
+  - "[[De-risking]]"
   - "[[Paradigm]]"
   - "[[Discourse]]"
   - "[[Strategic Compliance]]"
@@ -42,7 +43,6 @@ related_concepts:
   - "[[Educational Diplomacy]]"
   - "[[Scientific Mobility]]"
   - "[[Academic Risk Aversion]]"
-  - "[[De-risking]]"
 related_theories: []
 related_methods:
   - "[[Analytic Framework]]"

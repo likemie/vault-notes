@@ -7,7 +7,7 @@ aliases:
 summary: "源自古希腊教化与德国精神科学传统的品格陶成与自我形成概念，主张教育指向人（Anthropos）在开放未知未来的自主人格塑造，构成抵御狭隘工具化学校教育（Schooling）与数字化算法预测的本体防线。"
 type: concept
 domain: "educational-philosophy"
-related_count: 90
+related_count: 92
 related_level: 9
 related_stars: "💎💎💎"
 related_color: "#ddd6fe"
@@ -65,6 +65,7 @@ related_concepts:
   - "[[Theory of Knowledge]]"
 related_theories:
   - "[[Human Capital Theory]]"
+  - "[[Offer-Use Model]]"
   - "[[Stability vs. Variability Dilemma]]"
   - "[[Autopoiesis]]"
 related_methods:
@@ -113,6 +114,7 @@ related_arguments:
   - "[[Argument_Mitter_2009_Europe]]"
   - "[[Argument_Ertl_2006_ORE]]"
   - "[[Argument_Munch_2014_TCR]]"
+  - "[[Argument_Terhart_2018_AllgemeineDidaktik]]"
   - "[[Argument_Cowen_2023_CE]]"
 confidence: high
 status: active

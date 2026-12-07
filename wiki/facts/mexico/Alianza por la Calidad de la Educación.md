@@ -11,7 +11,7 @@ subtype: policy
 region: mexico
 fact_region: "mexico"
 fact_kind: "policy"
-fact_related_count: 16
+fact_related_count: 17
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dbeafe"
@@ -44,13 +44,14 @@ related_facts:
   - "[[SNTE]]"
   - "[[PISA]]"
   - "[[OECD]]"
+  - "[[Alianza por la Calidad de la Educación]]"
   - "[[INEE]]"
 related_arguments:
   - "[[Argument_Xie_Li_Huang_2021_GEO]]"
 confidence: high
 status: draft
 created: 2026-10-27
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---

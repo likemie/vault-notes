@@ -11,7 +11,7 @@ aliases:
 summary: "指官僚体制与公共文化中将行政规章、程序合规与道德纯洁性置于实质治理成果之上的教条化倾向。卡普与扎米斯卡以此批判西方公共部门深陷形式主义合规与道德表演、将公职人员预设为无欲苦行僧、并借由微小合规瑕疵对实干领袖发起道德猎巫，从而导致治理能力瘫痪与人才逆向淘汰的深层体制病理。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 22
+related_count: 21
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -28,7 +28,6 @@ related_concepts:
   - "[[Sage]]"
   - "[[Scapegoat Mechanism]]"
   - "[[Alienation]]"
-  - "[[Genius]]"
   - "[[Engineering Mindset]]"
   - "[[Output-Oriented Governance]]"
   - "[[Red Tape]]"
@@ -55,7 +54,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-08
-updated: 2026-11-15
+updated: 2026-12-07
 ---
 
 ---

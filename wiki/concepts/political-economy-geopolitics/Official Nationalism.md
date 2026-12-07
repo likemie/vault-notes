@@ -7,7 +7,7 @@ aliases:
 summary: "本尼迪克特·安德森界定的现代民族主义形态，指19世纪中叶以降欧洲与亚非世袭君主王朝及统治特权集团为应对通俗语言民族主义与大众民主化冲击，自上而下挪用民族语言、族群历史与象征，将君权与优势族群认同强制缝合的先发制人防御战略。核心特征为将狭小紧绷的民族皮囊强套在庞大帝国身躯之上，最终因民族与帝国的内在排他性在殖民地催生不可调和的体制矛盾。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 23
+related_count: 25
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -24,11 +24,11 @@ related_concepts:
   - "[[Macaulayism]]"
   - "[[Paradigm]]"
   - "[[Barmecide Feast]]"
+  - "[[Colonial Racism]]"
   - "[[Construct]]"
   - "[[Dynastic Realm]]"
   - "[[Administrative Pilgrimage]]"
   - "[[Print-Language]]"
-  - "[[Colonial Racism]]"
 related_theories:
   - "[[Imagined Community]]"
 related_methods: []
@@ -43,13 +43,15 @@ related_facts:
   - "[[Meiji Educational Reform]]"
 related_arguments:
   - "[[Argument_Anderson_2016_Verso_Ch06]]"
-  - "[[Argument_Anderson_2016_Verso_Ch07]]"
   - "[[Argument_Anderson_2016_Verso_Ch08]]"
+  - "[[Argument_Anderson_2016_Verso_Ch09]]"
+  - "[[Argument_Anderson_2016_Verso_Ch07]]"
+  - "[[Argument_Anderson_2016_Verso_Ch10]]"
   - "[[Argument_Anderson_2016_Verso]]"
 confidence: high
 status: active
 created: 2026-11-11
-updated: 2026-11-13
+updated: 2026-12-07
 ---
 
 ---

@@ -13,9 +13,9 @@ subtype: program
 region: east-asia
 fact_region: "east-asia"
 fact_kind: "program"
-fact_related_count: 40
-fact_related_level: 4
-fact_related_stars: "💎⭐"
+fact_related_count: 39
+fact_related_level: 3
+fact_related_stars: "💎"
 fact_related_color: "#ede9fe"
 period: "1976–1980"
 initiator_organization: "日本通商产业省（Ministry of International Trade and Industry, MITI）"
@@ -40,7 +40,6 @@ related_concepts:
   - "[[Market Failure]]"
   - "[[Pilot Scale Platform]]"
   - "[[Multi-Project Wafer]]"
-  - "[[Industry Affiliate Program]]"
 related_theories:
   - "[[Developmental Network State]]"
   - "[[Path Dependence]]"
@@ -76,7 +75,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-04
-updated: 2026-11-02
+updated: 2026-12-07
 ---
 
 ---

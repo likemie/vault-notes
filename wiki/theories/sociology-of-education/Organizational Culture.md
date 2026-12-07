@@ -9,7 +9,7 @@ aliases:
 summary: "Schein 提出的组织文化三层次框架（器物、信奉价值观、深层基本假设），揭示了表层可见符号与官方理念如何常与深层防御心理及信任赤字发生结构性断裂，并解释了正式管理文化重构与微观非正式制度之间的脱节与韧性，以及工程实效文化与官僚自保文化对创新生态的决定性塑造。"
 type: theory
 theory_field: "sociology-of-education"
-theory_related_count: 54
+theory_related_count: 56
 theory_related_level: 5
 theory_related_stars: "💎⭐⭐"
 theory_related_color: "#ffedd5"
@@ -32,6 +32,8 @@ related_concepts:
   - "[[Pragmatic Paradigm]]"
   - "[[Evidence Culture]]"
   - "[[Research Impact]]"
+  - "[[Cultural Barrier]]"
+  - "[[Cultural Disembedding]]"
   - "[[Technological Republic]]"
   - "[[Research Utilization]]"
   - "[[Dialogue in Education]]"
@@ -77,14 +79,14 @@ related_arguments:
   - "[[Argument_Hagevold_Forsstrom_Keles_2026_ERR]]"
   - "[[Argument_Castro_2009_MultilateralBanks]]"
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch27]]"
+  - "[[Argument_Zheng_2023_ShanghaiSanlian_Ch06]]"
   - "[[Argument_Karp_Zamiska_2025_Technological_Republic]]"
   - "[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch18]]"
   - "[[Argument_Manitius_vanHolt_2019_BzS]]"
-  - "[[Argument_Zheng_2023_ShanghaiSanlian_Ch06]]"
 confidence: high
 status: draft
 created: 2026-08-05
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---

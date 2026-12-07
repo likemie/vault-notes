@@ -10,7 +10,7 @@ subtype: organization
 region: china
 fact_region: "china"
 fact_kind: "organization"
-fact_related_count: 8
+fact_related_count: 6
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#dcfce7"
@@ -29,24 +29,22 @@ tags:
   - theme/higher-education
   - region/china
 related_concepts:
-  - "[[Confucius Institute]]"
   - "[[Educational Diplomacy]]"
   - "[[Educational Assistance Modalities]]"
   - "[[South-South Cooperation]]"
-  - "[[Study Abroad]]"
 related_theories: []
-related_methods:
-  - "[[Fieldwork]]"
+related_methods: []
 related_instruments: []
 related_persons: []
 related_facts:
+  - "[[Confucius Institute]]"
   - "[[Forum on China-Africa Cooperation]]"
 related_arguments:
   - "[[Argument_Nordtveit_2011_IJED]]"
 confidence: high
 status: active
 created: 2026-11-20
-updated: 2026-11-20
+updated: 2026-12-07
 ---
 
 ---

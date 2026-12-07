@@ -8,7 +8,7 @@ aliases:
 summary: "源自 Clark (1983) 三角协调模型中专业寡头一极并经当代高等教育政治经济学拓展的组织与权力范式，揭示市场化竞争与准市场评估未催生开放平等的学术市场，反而在卓越话语包装下加速了少数精英大学与资深学者对资源分配、价值定义与评估规则的寡头式垄断控制。"
 type: concept
 domain: "higher-education"
-related_count: 16
+related_count: 12
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -22,20 +22,16 @@ tags:
   - theme/governance
   - level/higher-ed
 related_concepts:
-  - "[[Non-monetary Competition]]"
-  - "[[Discourse]]"
   - "[[Bureaucracy]]"
+  - "[[De-coupled Bureaucracy]]"
+  - "[[Non-monetary Competition]]"
   - "[[Matthew Effect in Academia]]"
   - "[[Quasi-market]]"
   - "[[Research Impact]]"
-  - "[[Knowledge Production]]"
-  - "[[Performance Indicators]]"
-  - "[[De-coupled Bureaucracy]]"
 related_theories:
   - "[[Academic Capitalism]]"
   - "[[Neo-feudalism in Higher Education]]"
-related_methods:
-  - "[[Case Study]]"
+related_methods: []
 related_instruments: []
 related_persons:
   - "[[Burton R. Clark]]"
@@ -47,7 +43,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-01
-updated: 2026-11-24
+updated: 2026-12-07
 ---
 
 ---

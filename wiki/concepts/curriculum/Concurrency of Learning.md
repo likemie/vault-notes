@@ -7,7 +7,7 @@ aliases:
 summary: "课程设计原则，指学生在同一阶段内同时学习多门学科并在不同学科（尤其是核心课程组件）之间建立联系，以促进跨学科的整体学习体验。"
 type: concept
 domain: "curriculum"
-related_count: 13
+related_count: 12
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -17,15 +17,14 @@ tags:
 related_concepts:
   - "[[Constructivist Paradigm]]"
   - "[[International Baccalaureate]]"
+  - "[[IB Diploma Programme]]"
   - "[[Theory of Knowledge]]"
   - "[[Extended Essay]]"
   - "[[Creativity, Action, Service]]"
-  - "[[Creativity]]"
   - "[[Critical Thinking]]"
   - "[[Reflexivity]]"
   - "[[Theoretical Knowledge]]"
   - "[[Variable]]"
-  - "[[IB Diploma Programme]]"
 related_theories: []
 related_methods:
   - "[[Mixed Methods Research]]"
@@ -37,7 +36,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-08-06
-updated: 2026-12-01
+updated: 2026-12-07
 ---
 
 ---

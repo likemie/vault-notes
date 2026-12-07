@@ -39,9 +39,9 @@ related_concepts:
   - "[[Variable]]"
   - "[[Innovation Ecosystem]]"
   - "[[University-Industry Collaboration]]"
-  - "[[Sensitive Research]]"
-  - "[[China Competence]]"
   - "[[De-risking]]"
+  - "[[China Competence]]"
+  - "[[Sensitive Research]]"
 related_theories:
   - "[[Social Contract of Science]]"
 related_methods:

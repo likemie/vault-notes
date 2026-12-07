@@ -37,10 +37,10 @@ related_persons:
   - "[[Martin Heidegger]]"
 related_facts: []
 related_arguments:
-  - "[[Argument_Hammermeister_2002_Cambridge_Ch01]]"
-  - "[[Argument_Hammermeister_2002_Cambridge_Ch06]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch07]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch06]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch09]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch01]]"
 confidence: high
 status: active
 created: "2026-11-16"

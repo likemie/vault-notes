@@ -17,9 +17,9 @@ tags:
   - theme/aesthetics
   - theme/idealism
 related_concepts:
+  - "[[Aesthetic Genius]]"
   - "[[Esoteric Mimesis]]"
   - "[[The Sublime]]"
-  - "[[Aesthetic Genius]]"
   - "[[Infinite Interpretability of Art]]"
 related_theories:
   - "[[Schelling's Aesthetics]]"
@@ -28,8 +28,8 @@ related_persons:
   - "[[Georg Wilhelm Friedrich Hegel]]"
   - "[[Manfred Frank]]"
 related_facts:
-  - "[[System of Transcendental Idealism]]"
   - "[[Philosophy of Art]]"
+  - "[[System of Transcendental Idealism]]"
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch04]]"
 confidence: high

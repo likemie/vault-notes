@@ -10,20 +10,17 @@ subtype: event
 region: germany
 fact_region: "germany"
 fact_kind: "event"
-fact_related_count: 12
-fact_related_level: 1
-fact_related_stars: "⭐"
+fact_related_count: 9
+fact_related_level: 0
+fact_related_stars: "☆"
 fact_related_color: "#fef3c7"
 tags:
   - theme/aesthetics
   - theme/idealism
   - region/germany
 related_concepts:
-  - "[[The Sublime]]"
   - "[[Esoteric Mimesis]]"
-  - "[[Genius]]"
-  - "[[Philosophical Aesthetics]]"
-  - "[[New Mythology]]"
+  - "[[The Sublime]]"
 related_theories:
   - "[[Identity Philosophy]]"
   - "[[Schelling's Aesthetics]]"
@@ -31,8 +28,8 @@ related_methods: []
 related_instruments: []
 related_persons:
   - "[[Friedrich Wilhelm Joseph Schelling]]"
-  - "[[Manfred Frank]]"
   - "[[August Wilhelm Schlegel]]"
+  - "[[Manfred Frank]]"
 related_facts:
   - "[[System of Transcendental Idealism]]"
 related_arguments:
@@ -40,7 +37,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-11-15"
-updated: 2026-11-16
+updated: 2026-12-07
 ---
 
 ---

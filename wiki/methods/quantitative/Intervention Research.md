@@ -7,9 +7,9 @@ summary: "通过操纵教育处理、项目或实践条件来检验效果及因�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 28
-method_related_level: 2
-method_related_stars: "⭐⭐"
+method_related_count: 12
+method_related_level: 1
+method_related_stars: "⭐"
 method_related_color: "#dcfce7"
 cssclasses:
   - method-manual
@@ -19,31 +19,15 @@ tags:
   - causal-inference
   - research-methodology
 related_concepts:
-  - "[[Variable]]"
   - "[[Independent Variable]]"
-  - "[[Epistemology]]"
-  - "[[Causality]]"
-  - "[[Recommendations for Practice]]"
-  - "[[Homework]]"
-  - "[[Academic Achievement]]"
-  - "[[Experiential Learning]]"
-  - "[[Reproducibility Crisis]]"
   - "[[Evidence-Based Education]]"
-  - "[[Chain of Evidence]]"
-  - "[[Epistemic Cognition]]"
-  - "[[Inquiry-Based Learning]]"
-  - "[[Source Evaluation]]"
-  - "[[Heterogeneity]]"
-  - "[[Reliability]]"
 related_theories: []
 related_methods:
   - "[[Experimental Research]]"
   - "[[Random Assignment]]"
-  - "[[Correlational Research]]"
   - "[[Non-intervention Research]]"
+  - "[[Correlational Research]]"
   - "[[Meta-analysis]]"
-  - "[[Pre-test and Post-test]]"
-  - "[[Randomised Controlled Trials]]"
   - "[[Questionnaire]]"
 related_persons: []
 related_arguments:
@@ -54,7 +38,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-05-05
-updated: 2026-11-23
+updated: 2026-12-07
 ---
 
 ---

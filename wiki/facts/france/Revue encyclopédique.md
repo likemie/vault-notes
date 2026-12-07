@@ -12,7 +12,7 @@ subtype: event
 region: france
 fact_region: "france"
 fact_kind: "event"
-fact_related_count: 20
+fact_related_count: 21
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#fef3c7"
@@ -45,6 +45,7 @@ related_persons:
   - "[[Johann Heinrich Pestalozzi]]"
   - "[[Thomas Jefferson]]"
 related_facts:
+  - "[[Revue encyclopédique]]"
   - "[[ESPRIT]]"
   - "[[UNESCO]]"
   - "[[Esquisse d'un ouvrage sur l'éducation comparée]]"
@@ -53,7 +54,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-06
-updated: 2026-11-14
+updated: 2026-12-07
 ---
 
 ---

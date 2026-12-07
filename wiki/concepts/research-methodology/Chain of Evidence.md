@@ -6,10 +6,10 @@ aliases:
 summary: "研究方法论与认识论论证的核心原则，指从研究问题、数据收集情境、中间推断到最终结论之间保持完整、透明且可双向追溯的逻辑证据路径；既是个案研究确立信度与效度的基石，也是历史科学回溯推测与学术论证组织认识论层级的核心规程。"
 type: concept
 domain: "research-methodology"
-related_count: 42
-related_level: 4
-related_stars: "💎⭐"
-related_color: "#fdba74"
+related_count: 36
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - theme/methodology
   - theme/research-quality
@@ -28,7 +28,6 @@ related_concepts:
   - "[[Rich and Thick Description]]"
   - "[[Evaluation Research]]"
   - "[[Heterogeneity]]"
-  - "[[Determinism]]"
   - "[[Qualitative Reliability]]"
   - "[[Construct Validity]]"
   - "[[Operationalization]]"
@@ -37,14 +36,12 @@ related_concepts:
   - "[[Engineering Education]]"
   - "[[Epistemic Value]]"
   - "[[Positivism]]"
-  - "[[Paradigm]]"
   - "[[STEM Education]]"
 related_theories:
   - "[[Toulmin's Argumentation Model]]"
 related_methods:
   - "[[Qualitative Research]]"
   - "[[Case Study]]"
-  - "[[Cohort Study]]"
   - "[[Triangulation]]"
   - "[[Audit Trail]]"
   - "[[Mixed Methods Research]]"
@@ -56,11 +53,8 @@ related_methods:
   - "[[Experimental Research]]"
   - "[[Discourse Analysis]]"
   - "[[Analytic Framework]]"
-  - "[[Qualitative Interview]]"
-  - "[[Qualitative Observation]]"
 related_persons: []
-related_facts:
-  - "[[Skills Toward Employment and Productivity]]"
+related_facts: []
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch14]]"
   - "[[Argument_Kelly_Licona_2018_EpistemicPractices]]"
@@ -68,7 +62,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-07-11
-updated: 2026-12-01
+updated: 2026-12-07
 ---
 
 ---

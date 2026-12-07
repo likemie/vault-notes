@@ -10,10 +10,10 @@ aliases:
 summary: "国际组织在学习危机话语中界定的儿童在初小学阶段必须掌握的初级阅读、书写与基础算术技能。虽作为保障基本受教育权的操作化底线，但在全球治理规制中常被作为普世量化通约指标，挤压了艺术、批判思维、社会情感学习与本土语言文化传统的合法空间，将复杂的教育生态窄化为技术官僚的短期干预指标（Schweisfurth, 2022; Santos & Silova, 2026）。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 29
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 31
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - concept/educational-policy-reform
   - theme/learning-crisis
@@ -47,6 +47,7 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[Michele Schweisfurth]]"
+  - "[[Richard Münch]]"
 related_facts:
   - "[[World Bank]]"
   - "[[World Declaration on Education for All]]"
@@ -55,10 +56,11 @@ related_facts:
   - "[[Global Education Monitoring Report]]"
 related_arguments:
   - "[[Argument_Santos_Silova_2026_Discourse]]"
+  - "[[Argument_Munch_2014_TCR]]"
 confidence: high
 status: active
 created: 2026-11-10
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---

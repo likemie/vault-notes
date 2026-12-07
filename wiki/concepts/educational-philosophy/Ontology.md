@@ -10,10 +10,10 @@ aliases:
 summary: "关于实在本质的哲学假设，决定研究者如何看待社会现象的存在方式；在教育心理学中，也指代个体对知识属性进行分类的心智认知系统。"
 type: concept
 domain: "educational-philosophy"
-related_count: 36
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 44
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 tags:
   - theme/epistemology
   - theme/research-philosophy
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Subjectivism]]"
   - "[[Transnational Education]]"
   - "[[Discourse]]"
+  - "[[Complexity Reduction]]"
   - "[[Positivism]]"
   - "[[Variable]]"
   - "[[Interpretive Paradigm]]"
@@ -50,15 +51,22 @@ related_methods:
   - "[[Questionnaire]]"
 related_persons:
   - "[[Thomas Barr Greenfield]]"
+  - "[[Immanuel Kant]]"
+  - "[[Martin Heidegger]]"
+  - "[[Hans-Georg Gadamer]]"
+  - "[[Plato]]"
+  - "[[Gert Biesta]]"
   - "[[Aristotle]]"
 related_facts:
   - "[[Evidence Network]]"
-  - "[[Chinese Academy of Sciences]]"
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01]]"
   - "[[Argument_Greene_2010_JEP]]"
   - "[[Argument_Larsen_2019_EducSci]]"
   - "[[Argument_Chou_Demiryol_2024_HE]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch02]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch09]]"
+  - "[[Argument_Biesta_2010_SPE]]"
   - "[[Argument_Volmari_2025_CE]]"
 confidence: high
 status: active

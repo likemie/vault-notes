@@ -7,23 +7,35 @@ aliases:
 summary: "克劳斯·齐勒提出的概念，指媒体与政策界将约翰·哈蒂《可见的学习》中的 138 项因素当作自助商店，脱离语境与方法口径断章取义地抽取孤立效应量。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 0
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 12
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - concept
   - educational-policy-reform
   - evidence-based-education
   - visible-learning
   - region/germany
-related_concepts: []
+related_concepts:
+  - "[[Visible Learning]]"
+  - "[[Evidence-Based Education]]"
+  - "[[Critiques of Visible Learning]]"
+  - "[[Summer Vacation Length]]"
+  - "[[Inclusive Education]]"
 related_theories: []
-related_methods: []
+related_methods:
+  - "[[Effect Size]]"
+  - "[[Meta-analysis]]"
+  - "[[Meta-meta-analysis]]"
 related_instruments: []
-related_persons: []
-related_facts: []
-related_arguments: []
+related_persons:
+  - "[[Klaus Zierer]]"
+  - "[[John Hattie]]"
+related_facts:
+  - "[[German Translation of Visible Learning]]"
+related_arguments:
+  - "[[Argument_Zierer_2015_KAS]]"
 confidence: high
 status: active
 created: 2026-12-07

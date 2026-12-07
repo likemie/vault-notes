@@ -11,10 +11,10 @@ aliases:
 summary: "德国双元制职业教育中中小微企业克服单独施训技术设备与成本瓶颈的协作机制；多个企业通过分工互补、设立联合实训工坊或向龙头企业购买特定专业模块，共同覆盖国家职业培训条例的全套法定要求。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 12
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 7
+related_level: 0
+related_stars: "☆"
+related_color: "#e5e7eb"
 tags:
   - concept/political-economy
   - theme/vocational-education
@@ -24,14 +24,9 @@ tags:
 related_concepts:
   - "[[Portable Occupational Skills]]"
   - "[[Work-Based Learning]]"
-  - "[[Berufsprinzip]]"
-  - "[[Institutional Complementarity]]"
 related_theories:
   - "[[Collective Skill Formation]]"
-  - "[[Varieties of Capitalism]]"
-  - "[[Theory of Gradual Institutional Change]]"
-related_methods:
-  - "[[Comparative Policy Analysis]]"
+related_methods: []
 related_instruments: []
 related_persons:
   - "[[Kathleen Thelen]]"
@@ -43,7 +38,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-23
-updated: 2026-11-23
+updated: 2026-12-07
 ---
 
 ---

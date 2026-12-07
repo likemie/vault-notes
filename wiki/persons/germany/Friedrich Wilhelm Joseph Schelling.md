@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 27
+person_related_count: 28
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -30,13 +30,11 @@ related_concepts:
   - "[[Aesthetic Intuition]]"
   - "[[Intellectual Intuition]]"
   - "[[Document]]"
-  - "[[Genius]]"
   - "[[New Mythology]]"
   - "[[The Sublime]]"
   - "[[Mimesis]]"
   - "[[Natural Beauty]]"
   - "[[Philosophical Aesthetics]]"
-  - "[[Epistemology]]"
   - "[[Ontology]]"
   - "[[Aesthetic Autonomy]]"
 related_theories:
@@ -49,19 +47,22 @@ related_persons:
   - "[[Novalis]]"
   - "[[Immanuel Kant]]"
   - "[[Karl Wilhelm Ferdinand Solger]]"
+  - "[[Martin Heidegger]]"
+  - "[[Hans-Georg Gadamer]]"
   - "[[Theodor Adorno]]"
   - "[[Friedrich Schlegel]]"
   - "[[Manfred Frank]]"
   - "[[Friedrich Nietzsche]]"
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch04]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch09]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch02]]"
 related_facts:
   - "[[Jena Romantics]]"
 confidence: high
 status: active
 created: "2026-11-15"
-updated: 2026-11-24
+updated: 2026-12-07
 ---
 
 ---

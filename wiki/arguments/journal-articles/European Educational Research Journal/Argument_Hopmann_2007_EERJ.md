@@ -16,11 +16,15 @@ tags:
   - theme/educational-philosophy
   - theme/curriculum
   - theme/comparative-education
-related_concepts: []
+related_concepts:
+  - "[[Restrained Teaching]]"
+  - "[[Bildung]]"
+  - "[[Didaktik]]"
 related_theories: []
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Wolfgang Klafki]]"
 related_facts: []
 related_arguments: []
 sources:
@@ -28,14 +32,14 @@ sources:
 part_of:
 status: draft
 created: 2026-11-20
-updated: 2026-11-20
+updated: 2026-12-07
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Hopmann_2007_EERJ"
 argument_key: "Argument_Hopmann_2007_EERJ"
 argument_display_title: "Restrained teaching: The common core of Didaktik"
 argument_kind: "journal-article"
-argument_related_count: 0
+argument_related_count: 4
 argument_related_level: 0
 argument_related_stars: "☆"
 argument_related_color: "#dbeafe"

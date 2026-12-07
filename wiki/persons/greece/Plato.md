@@ -8,10 +8,10 @@ cssclasses:
   - person-page
 nationality: greece
 person_region: "greece"
-person_related_count: 53
-person_related_level: 5
-person_related_stars: "💎⭐⭐"
-person_related_color: "#ffedd5"
+person_related_count: 45
+person_related_level: 4
+person_related_stars: "💎⭐"
+person_related_color: "#fce7f3"
 born: "c. 428 BCE"
 died: "348 BCE"
 lifespan: "c. 428 BCE – 348 BCE"
@@ -31,27 +31,20 @@ related_concepts:
   - "[[Meno]]"
   - "[[Examined Life]]"
   - "[[Theory of Knowledge]]"
-  - "[[Ontology]]"
-  - "[[Rote Learning]]"
-  - "[[Certainty of Knowledge]]"
   - "[[Paradigm]]"
-  - "[[Positivism]]"
-  - "[[General Education]]"
-  - "[[Intelligent Tutoring Systems]]"
-  - "[[Self-Cultivation]]"
+  - "[[Mimesis]]"
+  - "[[Philosophical Aesthetics]]"
   - "[[Critical Pedagogy]]"
-  - "[[Critical Thinking]]"
-  - "[[Sage]]"
-  - "[[Presence]]"
   - "[[Pragmatic Paradigm]]"
+  - "[[Critical Thinking]]"
   - "[[Epistemic Agency]]"
   - "[[Creativity]]"
   - "[[Technological Republic]]"
+  - "[[Sage]]"
+  - "[[Certainty of Knowledge]]"
   - "[[Western Learner]]"
-  - "[[Alienation]]"
   - "[[Engineering Mindset]]"
   - "[[Red Tape]]"
-  - "[[Mimesis]]"
   - "[[Natural Beauty]]"
 related_theories:
   - "[[Virtue Epistemology]]"
@@ -65,13 +58,12 @@ related_persons:
   - "[[René Descartes]]"
   - "[[Immanuel Kant]]"
   - "[[Noam Chomsky]]"
-  - "[[James Madison]]"
+  - "[[Ernst Cassirer]]"
+  - "[[Theodor Adorno]]"
   - "[[John Dewey]]"
   - "[[Lee Kuan Yew]]"
   - "[[Alexander Karp]]"
   - "[[Nicholas Zamiska]]"
-  - "[[Ernst Cassirer]]"
-  - "[[Theodor Adorno]]"
 related_facts:
   - "[[Education for All]]"
   - "[[Singapore Civil Service Salary Benchmarking Policy]]"
@@ -79,17 +71,17 @@ related_arguments:
   - "[[Argument_Li_2012_Cambridge]]"
   - "[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch16]]"
   - "[[Argument_Naeem_2026_Episteme]]"
-  - "[[Argument_Edmondson_2005_EPAA]]"
-  - "[[Argument_Darwish_2009_Queens]]"
-  - "[[Argument_Karp_Zamiska_2025_Technological_Republic]]"
-  - "[[Argument_Hammermeister_2002_Cambridge_Ch01]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch02]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch08]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch10]]"
+  - "[[Argument_Edmondson_2005_EPAA]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch01]]"
+  - "[[Argument_Darwish_2009_Queens]]"
+  - "[[Argument_Karp_Zamiska_2025_Technological_Republic]]"
 confidence: high
 status: active
 created: 2026-05-22
-updated: 2026-11-24
+updated: 2026-12-07
 ---
 
 ---

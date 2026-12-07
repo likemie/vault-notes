@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: "france"
 person_region: "france"
-person_related_count: 7
+person_related_count: 5
 person_related_level: 0
 person_related_stars: "☆"
 person_related_color: "#e5e7eb"
@@ -27,9 +27,7 @@ tags:
 related_concepts:
   - "[[Colonial Racism]]"
   - "[[Official Nationalism]]"
-  - "[[Nationalism]]"
-related_theories:
-  - "[[Imagined Community]]"
+related_theories: []
 related_methods: []
 related_instruments: []
 related_persons:
@@ -41,7 +39,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-13
-updated: 2026-11-13
+updated: 2026-12-07
 ---
 
 ---

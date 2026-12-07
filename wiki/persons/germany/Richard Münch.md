@@ -10,10 +10,10 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 15
-person_related_level: 1
-person_related_stars: "⭐"
-person_related_color: "#dbeafe"
+person_related_count: 3
+person_related_level: 0
+person_related_stars: "☆"
+person_related_color: "#e5e7eb"
 born: "1945"
 died: ""
 lifespan: "1945–至今"
@@ -24,31 +24,19 @@ tags:
   - theme/sociology-of-education
   - theme/academic-capitalism
 related_concepts:
-  - "[[Academic Capitalism]]"
   - "[[McDonaldization of Curriculum]]"
   - "[[Institutional Hybridity]]"
-  - "[[Bildung]]"
-  - "[[Audit Culture]]"
-  - "[[New Public Management]]"
-related_theories:
-  - "[[Institutional Isomorphism]]"
-  - "[[Human Capital Theory]]"
-  - "[[Critical Theory]]"
+related_theories: []
 related_methods: []
 related_instruments: []
-related_persons:
-  - "[[Pierre Bourdieu]]"
-  - "[[George Ritzer]]"
-related_facts:
-  - "[[PISA Shock in Germany]]"
-  - "[[G8 Reform in Germany]]"
-  - "[[Hauptschule]]"
+related_persons: []
+related_facts: []
 related_arguments:
   - "[[Argument_Munch_2014_TCR]]"
 confidence: high
 status: draft
 created: 2026-11-21
-updated: 2026-11-21
+updated: 2026-12-07
 ---
 
 ---

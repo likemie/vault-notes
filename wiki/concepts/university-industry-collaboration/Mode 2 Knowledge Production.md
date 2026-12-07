@@ -8,7 +8,7 @@ aliases:
 summary: "Gibbons et al.（1994）提出的跨学科知识生产模式，以应用导向和多利益相关者协商为特征，区别于学科中心、学术驱动的 Mode 1，是产学研发合作的理论基础之一"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 8
+related_count: 9
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -20,12 +20,13 @@ tags:
 related_concepts:
   - "[[Knowledge Production]]"
   - "[[Research Question]]"
+  - "[[University-Industry Collaboration]]"
   - "[[Success Criteria]]"
   - "[[Research Translation]]"
 related_theories: []
 related_methods:
-  - "[[Design-Based Research]]"
   - "[[Journal Impact Factor]]"
+  - "[[Design-Based Research]]"
   - "[[Analytic Framework]]"
 related_persons: []
 related_facts: []
@@ -34,7 +35,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-06-05
-updated: 2026-12-03
+updated: 2026-12-07
 ---
 
 ---

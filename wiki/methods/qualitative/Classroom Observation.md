@@ -10,7 +10,7 @@ summary: "研究者或评价者深入真实或录制的课堂教学现场，依�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 55
+method_related_count: 52
 method_related_level: 5
 method_related_stars: "💎⭐⭐"
 method_related_color: "#dbeafe"
@@ -24,8 +24,6 @@ tags:
   - theme/teacher-evaluation
 related_concepts:
   - "[[Time on Task]]"
-  - "[[Effective Teaching]]"
-  - "[[Higher-Order Thinking Skills]]"
   - "[[Unit of Analysis]]"
   - "[[Discourse]]"
   - "[[Academic Achievement]]"
@@ -40,7 +38,6 @@ related_concepts:
   - "[[Informed Consent]]"
   - "[[Professional Judgment]]"
   - "[[Halo Effect]]"
-  - "[[International Education]]"
   - "[[Paradigm]]"
   - "[[Scaffolding]]"
   - "[[Domain Specificity]]"
@@ -51,6 +48,7 @@ related_concepts:
   - "[[Hawthorne Effect]]"
   - "[[Class Size]]"
   - "[[Construct]]"
+  - "[[Effective Teaching]]"
   - "[[Learning Crisis]]"
 related_theories: []
 related_methods:
@@ -61,7 +59,6 @@ related_methods:
   - "[[Item Response Theory]]"
   - "[[Hierarchical Linear Model]]"
   - "[[Covariate Adjustment]]"
-  - "[[Observation Method]]"
   - "[[Random Sampling]]"
   - "[[Structured Observation]]"
   - "[[Observation Protocol]]"
@@ -87,7 +84,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-15
-updated: 2026-11-18
+updated: 2026-12-07
 ---
 
 ---

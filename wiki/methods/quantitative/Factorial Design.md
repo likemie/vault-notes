@@ -11,9 +11,9 @@ summary: "同时操纵两个或多个自变量以检验主效应与交互效应�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 38
-method_related_level: 3
-method_related_stars: "💎"
+method_related_count: 40
+method_related_level: 4
+method_related_stars: "💎⭐"
 method_related_color: "#dcfce7"
 cssclasses:
   - method-manual
@@ -36,6 +36,7 @@ related_concepts:
   - "[[Learner Autonomy]]"
   - "[[Paradigm]]"
   - "[[Realism in International Relations]]"
+  - "[[Expertise Reversal Effect]]"
 related_theories:
   - "[[Realist Evaluation]]"
   - "[[Theory of Change]]"
@@ -60,6 +61,7 @@ related_arguments:
   - "[[Argument_Creswell_2022_SAGE]]"
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16]]"
   - "[[Argument_Edovald_Nevill_2021_ECNUROE]]"
+  - "[[Argument_Zhang_2022_EPR]]"
 related_facts:
   - "[[Literacy Octopus]]"
   - "[[Education Endowment Foundation]]"

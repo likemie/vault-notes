@@ -8,7 +8,7 @@ aliases:
 summary: "19世纪中叶至20世纪殖民宗主国发展出的考古发掘与古迹修复体系。殖民国家将古代宗教圣地世俗化为论证外来统治合法性的政治权标，借由土著退化叙事将自身塑造成古老文明的保护者，并通过机械摄影与大众出版将修复古迹转化为国家祖先系列，最终被后殖民官方民族主义全盘继承。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 13
+related_count: 14
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -38,10 +38,11 @@ related_facts:
   - "[[École française d'Extrême-Orient]]"
 related_arguments:
   - "[[Argument_Anderson_2016_Verso_Ch10]]"
+  - "[[Argument_Anderson_2016_Verso]]"
 confidence: high
 status: active
 created: 2026-11-13
-updated: 2026-11-15
+updated: 2026-12-07
 ---
 
 ---

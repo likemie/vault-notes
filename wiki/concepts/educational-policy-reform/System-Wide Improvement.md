@@ -9,7 +9,7 @@ aliases:
 summary: "指在国家或次国家等整个教育管辖区范围内，通过跨层级战略协同、教师资本投入、宏微观治理桥接与针对性资源配置，持续提升所有学校学业质量并缩小群体差距的系统性改革范式。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 24
+related_count: 23
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -34,7 +34,6 @@ related_concepts:
   - "[[Grammar of Schooling]]"
   - "[[Self-Improving School System]]"
   - "[[Document]]"
-  - "[[Second-Order Change]]"
 related_theories:
   - "[[Organizational Culture]]"
   - "[[Human Capital Theory]]"
@@ -52,7 +51,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-10
-updated: 2026-11-25
+updated: 2026-12-07
 ---
 
 ---

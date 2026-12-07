@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 4
+person_related_count: 6
 person_related_level: 0
 person_related_stars: "☆"
 person_related_color: "#e5e7eb"
@@ -23,6 +23,7 @@ tags:
 related_concepts:
   - "[[Rote Learning]]"
   - "[[Theory of Knowledge]]"
+  - "[[Inquiry-Based Learning]]"
 related_theories: []
 related_methods: []
 related_instruments: []
@@ -30,11 +31,12 @@ related_persons:
   - "[[Bob Darwish]]"
 related_facts: []
 related_arguments:
+  - "[[Argument_Lazonder_2016_RER]]"
   - "[[Argument_Darwish_2009_Queens]]"
 confidence: high
 status: active
 created: 2026-07-26
-updated: 2026-11-28
+updated: 2026-12-07
 ---
 
 ---

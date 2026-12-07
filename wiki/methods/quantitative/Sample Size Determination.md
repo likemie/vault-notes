@@ -10,9 +10,9 @@ summary: "研究设计中确定样本大小的决策过程，权衡统计功效�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 39
-method_related_level: 3
-method_related_stars: "💎"
+method_related_count: 41
+method_related_level: 4
+method_related_stars: "💎⭐"
 method_related_color: "#dcfce7"
 cssclasses:
   - method-manual
@@ -32,10 +32,10 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Purpose Statement]]"
   - "[[Reliability]]"
-  - "[[Independent Variable]]"
-  - "[[Effective Sample Size]]"
-  - "[[Primary and Secondary Documents]]"
   - "[[Study Population and Sample]]"
+  - "[[Effective Sample Size]]"
+  - "[[Independent Variable]]"
+  - "[[Primary and Secondary Documents]]"
   - "[[Visible Learning]]"
   - "[[Preregistration]]"
 related_theories: []
@@ -45,13 +45,15 @@ related_methods:
   - "[[Meta-meta-analysis]]"
   - "[[Effect Size]]"
   - "[[Sampling Frame]]"
-  - "[[Random Sampling]]"
-  - "[[Multiple Regression]]"
-  - "[[Meta-regression]]"
-  - "[[Standard Error]]"
-  - "[[Questionnaire]]"
+  - "[[Survey Research]]"
+  - "[[Experimental Research]]"
+  - "[[Power Analysis]]"
   - "[[Cluster Randomized Trials]]"
   - "[[Intraclass Correlation Coefficient]]"
+  - "[[Random Sampling]]"
+  - "[[Multiple Regression]]"
+  - "[[Standard Error]]"
+  - "[[Questionnaire]]"
   - "[[Quasi-Experimental Designs]]"
   - "[[Multi-phase Sampling]]"
   - "[[Cohort Study]]"
@@ -59,7 +61,6 @@ related_methods:
   - "[[Non-probability Sampling]]"
   - "[[Snowball Sampling]]"
   - "[[Research Synthesis]]"
-  - "[[Power Analysis]]"
   - "[[Inverse-Variance Weighting]]"
   - "[[Quantitative Research]]"
 related_persons: []
@@ -67,10 +68,11 @@ related_facts: []
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch08]]"
   - "[[Argument_Kalmendal_2025_PsyArXiv]]"
+  - "[[Argument_Cohen_Manion_Morrison_2011_Routledge]]"
 confidence: high
 status: active
 created: 2026-06-21
-updated: 2026-12-03
+updated: 2026-12-07
 ---
 
 ---

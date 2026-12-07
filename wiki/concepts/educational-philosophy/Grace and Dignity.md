@@ -7,10 +7,10 @@ aliases:
 summary: "席勒在《论优雅与尊严》中提出的美学-伦理学范畴。借用西塞罗对优雅与尊严的区分调和康德义务伦理学的严酷性，将优雅界定为感性意愿与道德法则和谐共处的身体流露（美丽心灵），将尊严界定为主体在苦难中凭借理性意志坚守道德法则的崇高气魄，二者统一构成完整人性的理想形象。"
 type: concept
 domain: "educational-philosophy"
-related_count: 11
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 8
+related_level: 0
+related_stars: "☆"
+related_color: "#e5e7eb"
 tags:
   - theme/aesthetics
   - theme/ethics
@@ -18,11 +18,9 @@ tags:
   - school/weimar-classicism
 related_concepts:
   - "[[Freedom in Appearance]]"
-  - "[[Philosophical Aesthetics]]"
-  - "[[Aesthetic Education]]"
   - "[[The Sublime]]"
   - "[[Aesthetic State]]"
-  - "[[Free Play]]"
+  - "[[Aesthetic Education]]"
 related_theories:
   - "[[Schiller's Theory of Drives]]"
 related_methods: []
@@ -30,14 +28,13 @@ related_instruments: []
 related_persons:
   - "[[Friedrich Schiller]]"
   - "[[Immanuel Kant]]"
-  - "[[Johann Wolfgang von Goethe]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch03]]"
 confidence: high
 status: active
 created: "2026-11-29"
-updated: 2026-11-29
+updated: 2026-12-07
 ---
 
 ---

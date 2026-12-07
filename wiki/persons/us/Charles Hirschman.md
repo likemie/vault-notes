@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 14
+person_related_count: 13
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -28,7 +28,6 @@ related_concepts:
   - "[[Totalizing Classificatory Grid]]"
   - "[[Paradigm]]"
   - "[[Construct]]"
-  - "[[Doctoral Dissertation]]"
   - "[[Document]]"
   - "[[Discourse]]"
   - "[[Nationalism]]"
@@ -48,7 +47,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-13
-updated: 2026-11-13
+updated: 2026-12-07
 ---
 
 ---

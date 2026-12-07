@@ -8,7 +8,7 @@ aliases:
 summary: "将学生置于模拟现实专业或社会生活的劣构情境中，要求其主动建构、综合应用知识并生成复杂实质作品的教学评价取向"
 type: concept
 domain: "competency-and-assessment"
-related_count: 27
+related_count: 24
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -26,8 +26,8 @@ related_concepts:
   - "[[Problem Solving]]"
   - "[[Higher-Order Thinking Skills]]"
   - "[[Construct]]"
-  - "[[Reliability]]"
   - "[[Scoring Rubrics]]"
+  - "[[Reliability]]"
   - "[[Ecological Validity]]"
   - "[[Formative Assessment]]"
   - "[[Surface and Deep Learning]]"
@@ -35,13 +35,10 @@ related_concepts:
   - "[[Feedback]]"
   - "[[Assessment Backwash]]"
   - "[[Open-Mindedness]]"
-  - "[[Learning Portfolio]]"
-  - "[[Constructive Alignment]]"
   - "[[Philosophy in Schools]]"
 related_theories: []
 related_methods:
   - "[[Multiple-Choice Questions]]"
-  - "[[Systematic Review]]"
 related_instruments:
   - "[[VALUE Rubrics]]"
   - "[[Collegiate Learning Assessment]]"
@@ -51,10 +48,10 @@ related_facts:
   - "[[Centre for Educational Research and Innovation]]"
 related_arguments:
   - "[[Argument_Bouckaert_2023_OECD]]"
-  - "[[Argument_Biggs_1999_HERD]]"
   - "[[Argument_Lim_2015_CurricInq]]"
+  - "[[Argument_Biggs_1999_HERD]]"
 created: 2026-08-26
-updated: 2026-11-18
+updated: 2026-12-07
 ---
 
 ---

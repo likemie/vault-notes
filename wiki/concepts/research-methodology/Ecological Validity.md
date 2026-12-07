@@ -40,16 +40,16 @@ related_concepts:
 related_theories: []
 related_methods:
   - "[[Questionnaire]]"
+  - "[[Accounts]]"
   - "[[Random Sampling]]"
   - "[[Randomised Controlled Trials]]"
   - "[[Meta-meta-analysis]]"
   - "[[Internet-Based Experiments]]"
   - "[[Meta-analysis]]"
   - "[[Experimental Research]]"
-  - "[[Effect Size]]"
-  - "[[Accounts]]"
-  - "[[Case Study]]"
   - "[[Vertical Case Study]]"
+  - "[[Effect Size]]"
+  - "[[Case Study]]"
 related_instruments: []
 related_persons:
   - "[[Elliott Eisner]]"
@@ -58,13 +58,13 @@ related_persons:
 related_facts: []
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch10]]"
+  - "[[Argument_Vavrus_2006_CICE]]"
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16]]"
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch23]]"
   - "[[Argument_Johnson_2023_CritEduc]]"
   - "[[Argument_Snook_2009_NZJES]]"
   - "[[Argument_Hattie_2010_NZJES]]"
   - "[[Argument_Golovchin_2019_ESC]]"
-  - "[[Argument_Vavrus_2006_CICE]]"
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge]]"
 confidence: high
 status: active

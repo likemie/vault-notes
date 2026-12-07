@@ -11,10 +11,10 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 40
-person_related_level: 4
-person_related_stars: "💎⭐"
-person_related_color: "#fce7f3"
+person_related_count: 37
+person_related_level: 3
+person_related_stars: "💎"
+person_related_color: "#ede9fe"
 born: "1947"
 died: ""
 lifespan: "1947–至今"
@@ -52,16 +52,13 @@ related_theories:
 related_methods:
   - "[[Analytic Framework]]"
 related_persons:
-  - "[[Bronwyn Davies]]"
   - "[[Karl Marx]]"
-  - "[[Mark Bray]]"
   - "[[Erica Fuchs]]"
   - "[[Mariana Mazzucato]]"
   - "[[Chalmers Johnson]]"
   - "[[Donald Stokes]]"
 related_facts:
   - "[[Department of Defense]]"
-  - "[[Research in Schools Evaluation]]"
   - "[[Ministry of International Trade and Industry]]"
   - "[[CHIPS and Science Act]]"
   - "[[Inflation Reduction Act]]"
@@ -74,7 +71,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-12
-updated: 2026-12-01
+updated: 2026-12-07
 ---
 
 ---

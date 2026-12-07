@@ -7,7 +7,7 @@ aliases:
 summary: "学校学年中夏季长假持续时间对学生学科成绩的影响构念；二阶元分析汇总呈现微弱负向效应（d = -0.09），但教育学界警示各国假期长度悬殊且暑期承载家庭陪伴、同伴交往与自主休整等超越测验分数的育人价值，不可据此仓促压缩假期。"
 type: concept
 domain: "educational-leadership-administration"
-related_count: 14
+related_count: 16
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -36,6 +36,8 @@ related_persons:
 related_facts: []
 related_arguments:
   - "[[Argument_Beywl_Zierer_2014_TranslationAndRevision]]"
+  - "[[Argument_Zierer_2015_KAS]]"
+  - "[[Argument_Ross_Morrison_2021_ECNUROE]]"
 confidence: medium
 status: active
 created: 2026-10-22

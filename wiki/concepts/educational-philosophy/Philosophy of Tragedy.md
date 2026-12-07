@@ -7,10 +7,10 @@ aliases:
 summary: "探讨悲剧艺术的本体论意义、冲突结构与伦理—认识论价值的哲学理论。在叔本华美学中，悲剧居于一切再现艺术的顶点，通过展现意志与自身的斗争揭示英雄为“生存本身的罪孽”而非具体过失赎罪。"
 type: concept
 domain: "educational-philosophy"
-related_count: 5
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 11
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - field/educational-philosophy
   - theme/aesthetics
@@ -18,19 +18,25 @@ tags:
 related_concepts:
   - "[[Hierarchy of the Arts]]"
   - "[[Catharsis]]"
+  - "[[Apollonian and Dionysian]]"
 related_theories:
   - "[[Schopenhauer's Aesthetics]]"
+  - "[[Kierkegaard's Aesthetics]]"
+  - "[[Nietzsche's Aesthetics]]"
 related_methods: []
 related_instruments: []
 related_persons:
   - "[[Arthur Schopenhauer]]"
+  - "[[Søren Kierkegaard]]"
+  - "[[Friedrich Nietzsche]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch06]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch07]]"
 confidence: high
 status: draft
 created: 2026-11-15
-updated: 2026-11-16
+updated: 2026-12-07
 ---
 
 ---

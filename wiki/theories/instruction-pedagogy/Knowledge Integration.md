@@ -9,10 +9,10 @@ aliases:
 summary: "由 Marcia C. Linn 领衔创立的科学教育建构主义教学设计与认知评估理论，主张学习者通过引出前概念、引入新想法、发展证据判别标准与反思整合四个协同机制，将离散经验演进为连贯的科学因果网络"
 type: theory
 theory_field: "instruction-pedagogy"
-theory_related_count: 30
-theory_related_level: 3
-theory_related_stars: "💎"
-theory_related_color: "#ede9fe"
+theory_related_count: 22
+theory_related_level: 2
+theory_related_stars: "⭐⭐"
+theory_related_color: "#e0e7ff"
 domain: "instruction-pedagogy"
 theory_domain: "instruction-pedagogy"
 tags:
@@ -22,31 +22,24 @@ tags:
   - constructivism
   - cognitive-assessment
 related_concepts:
-  - "[[Constructivist Paradigm]]"
-  - "[[Didaktik]]"
   - "[[Scaffolding]]"
   - "[[Learning Analytics]]"
-  - "[[Epistemology]]"
+  - "[[Direct Instruction]]"
+  - "[[Constructivist Paradigm]]"
+  - "[[Didaktik]]"
   - "[[Topological Spatialisation]]"
   - "[[Discovery Learning]]"
+  - "[[Inquiry-Based Learning]]"
   - "[[Epistemic Scaffolding]]"
-  - "[[Epistemic Stances]]"
   - "[[Computer Simulation]]"
   - "[[Variable]]"
   - "[[Epistemic Ideals]]"
   - "[[Concept Mapping]]"
   - "[[Scientific Explanation]]"
-  - "[[Document]]"
   - "[[Problem Solving]]"
-  - "[[Direct Instruction]]"
-  - "[[Interaction Effect]]"
-  - "[[Scientific Literacy]]"
-  - "[[Citizen Science]]"
-  - "[[Nature of Science]]"
-  - "[[Inquiry-Based Learning]]"
+  - "[[Document]]"
 related_persons:
   - "[[Marcia C. Linn]]"
-  - "[[Kenneth Burke]]"
 related_facts:
   - "[[Web-based Inquiry Science Environment]]"
 related_theories:
@@ -56,12 +49,11 @@ related_arguments:
 related_methods:
   - "[[Cohort Study]]"
   - "[[Effect Size]]"
-related_instruments:
-  - "[[Framework for Teaching]]"
+related_instruments: []
 confidence: high
 status: active
 created: 2026-09-21
-updated: 2026-12-03
+updated: 2026-12-07
 ---
 
 ---

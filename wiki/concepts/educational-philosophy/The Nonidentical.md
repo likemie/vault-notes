@@ -8,7 +8,7 @@ aliases:
 summary: "阿多诺否定辩证法与美学理论的核心范畴，指无法被概念思维收编和同一化、在唯心论总体性综合之外保持独异性的特殊存在，其思想雏形可追溯至鲍姆加登对感性生动性的守护。"
 type: concept
 domain: "educational-philosophy"
-related_count: 14
+related_count: 13
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -18,30 +18,29 @@ tags:
   - theme/aesthetics
   - theme/critical-theory
 related_concepts:
-  - "[[Natural Beauty]]"
   - "[[Mimesis]]"
-  - "[[Aura]]"
+  - "[[Natural Beauty]]"
   - "[[Sensual Cognition]]"
-  - "[[Aesthetic Truth]]"
-  - "[[Aesthetic Idea]]"
+  - "[[Aura]]"
 related_theories:
   - "[[Adorno's Aesthetics]]"
-  - "[[Critical Theory]]"
 related_methods: []
 related_instruments: []
 related_persons:
   - "[[Theodor Adorno]]"
   - "[[Alexander Gottlieb Baumgarten]]"
-  - "[[Georg Wilhelm Friedrich Hegel]]"
   - "[[Immanuel Kant]]"
+  - "[[Georg Wilhelm Friedrich Hegel]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch01]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch10]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch02]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch04]]"
 confidence: high
 status: active
 created: "2026-11-16"
-updated: 2026-11-21
+updated: 2026-12-07
 ---
 
 ---

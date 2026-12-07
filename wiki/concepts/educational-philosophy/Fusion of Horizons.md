@@ -7,7 +7,7 @@ aliases:
 summary: "伽达默尔哲学诠释学的核心概念，指历史艺术作品的过去视域与接受者的当下视域在对话与游戏中相互交融，生成新的意义整体并转化双方存在。"
 type: concept
 domain: "educational-philosophy"
-related_count: 0
+related_count: 7
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -15,17 +15,24 @@ tags:
   - field/educational-philosophy
   - theme/aesthetics
   - theme/hermeneutics
-related_concepts: []
-related_theories: []
+related_concepts:
+  - "[[Philosophical Hermeneutics]]"
+  - "[[Aesthetic Nondifferentiation]]"
+related_theories:
+  - "[[Gadamer's Aesthetics]]"
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Edmund Husserl]]"
+  - "[[Immanuel Kant]]"
+  - "[[Hans-Georg Gadamer]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch09]]"
 confidence: high
 status: draft
 created: "2026-11-16"
-updated: 2026-11-16
+updated: 2026-12-07
 ---
 
 ---

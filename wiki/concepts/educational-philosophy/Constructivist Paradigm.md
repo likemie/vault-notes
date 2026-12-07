@@ -10,9 +10,9 @@ aliases:
 summary: "跨越研究哲学、学习理论与社会理论的概念家族，强调意义、知识和规范在主体活动及社会历史互动中形成，并用于质性研究、课程设计与观念权力分析"
 type: concept
 domain: "educational-philosophy"
-related_count: 77
-related_level: 7
-related_stars: "💎💎⭐"
+related_count: 81
+related_level: 8
+related_stars: "💎💎⭐⭐"
 related_color: "#ddd6fe"
 tags:
   - research-philosophy
@@ -34,7 +34,6 @@ related_concepts:
   - "[[Transformative Paradigm]]"
   - "[[Falsification]]"
   - "[[Research Question]]"
-  - "[[Student Learning Research]]"
   - "[[Classroom Management]]"
   - "[[Constructive Alignment]]"
   - "[[Teaching and Learning Activities]]"
@@ -49,9 +48,11 @@ related_concepts:
   - "[[Necessary and Sufficient Conditions]]"
   - "[[Policy Borrowing]]"
   - "[[Determinism]]"
+  - "[[Student Learning Research]]"
   - "[[Surface and Deep Learning]]"
   - "[[Interpretive Paradigm]]"
   - "[[Visible Learning]]"
+  - "[[Objectivism]]"
   - "[[Brainstorming]]"
   - "[[Powerful Knowledge]]"
   - "[[Outcomes-based Education]]"
@@ -63,8 +64,8 @@ related_concepts:
   - "[[Didaktik]]"
 related_theories:
   - "[[Radical Constructivism]]"
-  - "[[Phenomenography]]"
   - "[[Cultural Models]]"
+  - "[[Phenomenography]]"
   - "[[Pragmatic Constructivism]]"
   - "[[Social Realism]]"
   - "[[Knowledge Building Theory]]"
@@ -96,17 +97,20 @@ related_arguments:
   - "[[Argument_Zapp_2022_Springer]]"
   - "[[Argument_Zheng_2023_ShanghaiSanlian]]"
   - "[[Argument_Wang_2025_CE]]"
+  - "[[Argument_Dang_2017_ORE]]"
   - "[[Argument_Terhart_2011_JCS]]"
+  - "[[Argument_Terhart_2014_HolyGrail]]"
   - "[[Argument_Schaffar_2024_CogentEdu]]"
+  - "[[Argument_Demantowsky_Waldis_2014_HistoryEducation]]"
   - "[[Argument_McPhail_2023_JCS]]"
   - "[[Argument_Murphy_2026_JTS]]"
   - "[[Argument_Rømer_2018_EPT]]"
   - "[[Argument_OConnor_2020_AJLL]]"
-  - "[[Argument_Terhart_2014_HolyGrail]]"
+  - "[[Argument_VonOlberg_2014_GeneralDidactics]]"
 confidence: high
 status: active
 created: 2026-05-30
-updated: 2026-12-01
+updated: 2026-12-07
 ---
 
 ---

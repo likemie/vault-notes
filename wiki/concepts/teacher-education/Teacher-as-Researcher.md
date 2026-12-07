@@ -7,7 +7,7 @@ aliases:
 summary: "由Stenhouse开创并经复杂性理论深化的教育研究范式，主张教师从知识消费者转向自身实践的知识生产者，在复杂自组织教育生态中与外部研究者形成共生探究网络。"
 type: concept
 domain: "teacher-education"
-related_count: 37
+related_count: 30
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -19,50 +19,43 @@ tags:
 related_concepts:
   - "[[Reflexivity]]"
   - "[[Knowledge Production]]"
-  - "[[Professional Learning Community]]"
-  - "[[Phronesis]]"
-  - "[[Praxis]]"
-  - "[[Theoretical Perspective]]"
   - "[[Heterogeneity]]"
+  - "[[Praxis]]"
   - "[[Professional Judgment]]"
   - "[[Teacher Professional Agency]]"
   - "[[Champ]]"
-  - "[[Positivism]]"
-  - "[[Epistemology]]"
   - "[[Tacit Knowledge]]"
+  - "[[Formative Assessment]]"
   - "[[Chain of Evidence]]"
   - "[[Emergence]]"
-  - "[[Paradigm]]"
-  - "[[Open-Mindedness]]"
-  - "[[Formative Assessment]]"
-  - "[[Business as Usual]]"
-  - "[[Ontology]]"
 related_theories:
   - "[[Complexity Theory]]"
-  - "[[Inquiry Cycle]]"
   - "[[Critical Theory]]"
 related_methods:
   - "[[Action Research]]"
-  - "[[Emancipatory Action Research]]"
   - "[[Participatory Action Research]]"
-  - "[[Case Study]]"
+  - "[[Emancipatory Action Research]]"
   - "[[Classroom Observation]]"
-  - "[[Qualitative Research]]"
+  - "[[Case Study]]"
 related_persons:
-  - "[[Jürgen Habermas]]"
   - "[[Donald A. Schön]]"
   - "[[Paulo Freire]]"
+  - "[[Jürgen Habermas]]"
   - "[[Stephen Kemmis]]"
+  - "[[Hilbert Meyer]]"
+  - "[[Herbert Altrichter]]"
+  - "[[John Hattie]]"
 related_arguments:
-  - "[[Argument_Brugelmann_2014_LocalPractice]]"
-  - "[[Argument_Cohen_Manion_Morrison_2011_Routledge]]"
-  - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01]]"
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18]]"
+  - "[[Argument_Brugelmann_2014_LocalPractice]]"
+  - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01]]"
+  - "[[Argument_Cohen_Manion_Morrison_2011_Routledge]]"
+  - "[[Argument_Meyer_2014_InterpretingData]]"
 related_facts: []
 confidence: high
 status: active
 created: 2026-07-19
-updated: 2026-12-02
+updated: 2026-12-07
 ---
 
 ---

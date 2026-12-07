@@ -6,14 +6,14 @@ aliases:
 summary: "弱势群体在艰苦生活与逆境经历中积淀的坚韧奋斗意志、道德义务感、自反性觉醒与跨界沟通潜能等非主导文化资产"
 type: concept
 domain: "sociology-of-education"
-related_count: 16
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 8
+related_level: 0
+related_stars: "☆"
+related_color: "#e5e7eb"
 confidence: high
 status: active
 created: 2026-11-17
-updated: 2026-11-18
+updated: 2026-12-07
 tags:
   - cultural-capital
   - subaltern-cultural-capital
@@ -26,26 +26,18 @@ tags:
 related_concepts:
   - "[[Cultural Capital]]"
   - "[[Cultural Mismatch]]"
-  - "[[Cultural Barrier]]"
   - "[[Cultural Disorientation]]"
-  - "[[Habitus]]"
   - "[[Habitus Divided Against Itself]]"
   - "[[Personal Myth]]"
   - "[[First-Generation College Student]]"
   - "[[Class-Differentiated Help-Seeking]]"
-  - "[[Social Engagement]]"
-related_theories:
-  - "[[Culture as Toolkit]]"
+related_theories: []
 related_methods: []
 related_instruments: []
-related_persons:
-  - "[[Pierre Bourdieu]]"
-  - "[[Didier Eribon]]"
-  - "[[Yajun Zheng]]"
+related_persons: []
 related_facts: []
 related_arguments:
   - "[[Argument_Zheng_2023_ShanghaiSanlian_Ch06]]"
-  - "[[Argument_Zheng_2023_ShanghaiSanlian]]"
 ---
 
 ---

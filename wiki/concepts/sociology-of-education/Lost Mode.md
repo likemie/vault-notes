@@ -7,7 +7,7 @@ aliases:
 summary: "毕业出路产生机制中的弱势困境类型，以低策略能力与弱价值信念结合为特征，缺乏稳定目标与行动方向，出路多为被动权宜性选择。"
 type: concept
 domain: "sociology-of-education"
-related_count: 25
+related_count: 28
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -36,6 +36,7 @@ related_concepts:
   - "[[Habitus]]"
   - "[[Work Meaning Schemas]]"
   - "[[Cultural Barrier]]"
+  - "[[Cultural Disorientation]]"
 related_theories:
   - "[[Culture as Toolkit]]"
 related_methods:
@@ -48,10 +49,12 @@ related_facts:
   - "[[Recommendation-Based Graduate Admission System]]"
 related_arguments:
   - "[[Argument_Zheng_2023_ShanghaiSanlian_Ch05]]"
+  - "[[Argument_Zheng_2023_ShanghaiSanlian]]"
+  - "[[Argument_Zheng_2023_ShanghaiSanlian_Ch06]]"
 confidence: medium
 status: draft
 created: 2026-05-09
-updated: 2026-11-17
+updated: 2026-12-07
 ---
 
 ---

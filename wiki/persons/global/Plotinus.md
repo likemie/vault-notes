@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: global
 person_region: "global"
-person_related_count: 13
+person_related_count: 14
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -38,16 +38,17 @@ related_instruments: []
 related_persons:
   - "[[Plato]]"
   - "[[Friedrich Schiller]]"
-  - "[[Georg Wilhelm Friedrich Hegel]]"
   - "[[Friedrich Wilhelm Joseph Schelling]]"
+  - "[[Georg Wilhelm Friedrich Hegel]]"
 related_facts: []
 related_arguments:
-  - "[[Argument_Hammermeister_2002_Cambridge_Ch03]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch05]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch03]]"
+  - "[[Argument_Hammermeister_2002_Cambridge]]"
 confidence: high
 status: active
 created: "2026-11-15"
-updated: 2026-11-29
+updated: 2026-12-07
 ---
 
 ---

@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 5
+person_related_count: 8
 person_related_level: 0
 person_related_stars: "☆"
 person_related_color: "#e5e7eb"
@@ -23,20 +23,23 @@ tags:
   - theme/romanticism
 related_concepts:
   - "[[Romantic Irony]]"
+  - "[[Ontology]]"
 related_theories: []
 related_methods: []
 related_instruments: []
 related_persons:
   - "[[Friedrich Schlegel]]"
   - "[[Georg Wilhelm Friedrich Hegel]]"
+  - "[[Georg Lukács]]"
   - "[[Johann Gottlieb Fichte]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch04]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch08]]"
 confidence: medium
 status: draft
 created: "2026-11-15"
-updated: 2026-11-16
+updated: 2026-12-07
 ---
 
 ---

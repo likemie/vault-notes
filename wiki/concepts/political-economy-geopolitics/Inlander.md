@@ -9,7 +9,7 @@ aliases:
 summary: "荷属东印度殖民法律体制下界定本土被统治群体的法定身份范畴。语义兼具从属劣等与本土归属双重属性，通过排除欧洲人、外来东方人与荣誉欧洲人凝聚出特定边界，在20世纪初被反殖民精英逆向夺取并转变为享有主权平等的印度尼西亚人。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 6
+related_count: 7
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -31,10 +31,11 @@ related_persons: []
 related_facts: []
 related_arguments:
   - "[[Argument_Anderson_2016_Verso_Ch07]]"
+  - "[[Argument_Anderson_2016_Verso]]"
 confidence: high
 status: active
 created: 2026-11-13
-updated: 2026-11-13
+updated: 2026-12-07
 ---
 
 ---

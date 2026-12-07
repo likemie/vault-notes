@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 12
+person_related_count: 13
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -42,10 +42,11 @@ related_facts:
   - "[[National Academy of Sciences]]"
 related_arguments:
   - "[[Argument_Wang_Barabasi_2021_Cambridge_Unit02]]"
+  - "[[Argument_Sinatra_2016_Science]]"
 confidence: high
 status: active
 created: 2026-10-29
-updated: 2026-11-01
+updated: 2026-12-07
 ---
 
 ---

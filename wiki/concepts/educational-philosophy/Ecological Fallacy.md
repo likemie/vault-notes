@@ -8,7 +8,7 @@ aliases:
 summary: "将群体聚合数据中的统计关系错误推论至个体层面的分析层次混淆，是跨文化比较与国际大规模教育评估中威胁外部效度与政策归因的核心方法论陷阱。"
 type: concept
 domain: "educational-philosophy"
-related_count: 2
+related_count: 6
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -20,10 +20,15 @@ related_facts:
   - "[[PISA]]"
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch10]]"
-related_concepts: []
+  - "[[Argument_Sjøberg_2015_EJMSTE]]"
+related_concepts:
+  - "[[External Validity]]"
+  - "[[Critique of PISA]]"
+related_methods:
+  - "[[Hierarchical Linear Model]]"
 status: active
 created: 2026-06-24
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 ---

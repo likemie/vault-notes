@@ -11,7 +11,7 @@ subtype: policy
 region: france
 fact_region: "france"
 fact_kind: "policy"
-fact_related_count: 8
+fact_related_count: 6
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#dbeafe"
@@ -26,20 +26,18 @@ related_concepts:
   - "[[Print-Capitalism]]"
   - "[[Truth-Language]]"
   - "[[Dynastic Realm]]"
-related_theories:
-  - "[[Imagined Community]]"
+related_theories: []
 related_methods: []
 related_instruments: []
 related_persons:
   - "[[Benedict Anderson]]"
-  - "[[Marc Bloch]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Anderson_2016_Verso_Ch03]]"
 confidence: high
 status: draft
 created: 2026-11-11
-updated: 2026-11-11
+updated: 2026-12-07
 ---
 
 ---

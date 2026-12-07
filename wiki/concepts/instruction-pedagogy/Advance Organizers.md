@@ -5,23 +5,30 @@ aliases:
 summary: "由大卫·奥苏贝尔提出、在新知识讲授前呈现的上位概括性引导材料，旨在激活学习者既有认知结构中的固定点并架设新旧知识衔接桥梁；在《可见的学习》中归属教学策略 › 学习意图（德语版附录 d = 0.41，MetaX 10 项元分析汇总 d = 0.42）。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 0
+related_count: 7
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
 tags:
   - metax
-related_concepts: []
+related_concepts:
+  - "[[Visible Learning]]"
+  - "[[Teacher Clarity]]"
+  - "[[Concept Mapping]]"
+  - "[[Prior Achievement]]"
 related_theories: []
-related_methods: []
+related_methods:
+  - "[[Meta-analysis]]"
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[John Hattie]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Zierer_2015_KAS]]"
 confidence: medium
 status: active
 created: 2026-10-22
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 ---

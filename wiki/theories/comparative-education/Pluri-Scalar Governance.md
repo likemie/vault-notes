@@ -9,7 +9,7 @@ aliases:
 summary: "罗伯逊、博纳尔与戴尔开创的教育全球化批判性空间治理分析框架，通过治理标度、治理实体与治理活动三维矩阵，解构全球化与跨国经贸规则下国家教育主权的再领土化与公共性重组；瓦夫鲁斯与巴特利特将其拓展为连接地方微观与跨国结构的垂直案例研究方法论。"
 type: theory
 theory_field: "comparative-education"
-theory_related_count: 48
+theory_related_count: 47
 theory_related_level: 4
 theory_related_stars: "💎⭐"
 theory_related_color: "#fce7f3"
@@ -46,7 +46,6 @@ related_concepts:
   - "[[Mimesis]]"
   - "[[Theoretical Standpoint]]"
   - "[[Public-Private Partnership]]"
-  - "[[Vertical Case Study]]"
 related_theories:
   - "[[Educational Governance Framework]]"
   - "[[Globally Structured Agenda for Education]]"
@@ -73,12 +72,12 @@ related_facts:
 related_arguments:
   - "[[Argument_Arnove_2009_WorldSystems]]"
   - "[[Argument_Beech_2009_GlobalGarden]]"
-  - "[[Argument_Xie_Li_Huang_2021_GEO]]"
   - "[[Argument_Vavrus_2006_CICE]]"
+  - "[[Argument_Xie_Li_Huang_2021_GEO]]"
 confidence: high
 status: completed
 created: 2026-09-29
-updated: 2026-11-20
+updated: 2026-12-07
 ---
 
 ---

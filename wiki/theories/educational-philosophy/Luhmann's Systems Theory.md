@@ -8,7 +8,7 @@ aliases:
 summary: "将社会理解为由自创生沟通构成的功能分化系统，严格区分社会系统与个体心理系统，以操作封闭、系统结构联结与盲点机制揭示观察界限与自适应生态演化。"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 32
+theory_related_count: 33
 theory_related_level: 3
 theory_related_stars: "💎"
 theory_related_color: "#ede9fe"
@@ -50,6 +50,7 @@ related_arguments:
   - "[[Argument_Larsen_2019_EducSci]]"
   - "[[Argument_Torres_2022_KMModels]]"
   - "[[Argument_Qvortrup_2019_NordSTEP]]"
+  - "[[Argument_Zierer_2015_KAS]]"
 related_methods:
   - "[[Effect Size]]"
 related_facts:
@@ -57,7 +58,7 @@ related_facts:
 confidence: high
 status: active
 created: 2026-05-04
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 （[[Niklas Luhmann|卢曼]]系统理论）

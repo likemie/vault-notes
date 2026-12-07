@@ -5,23 +5,30 @@ aliases:
 summary: "以定义问题空间、探索多种解法路径、监控策略执行并检验方案有效性的问题解决过程为核心的教学方法；在《可见的学习》中归属教学策略 › 教学方法（德语版附录 d = 0.61，MetaX 12 项元分析汇总 d = 0.61），在数学、科学应用题及认知灵活性训练中成效显著。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 0
+related_count: 7
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
 tags:
   - metax
-related_concepts: []
+related_concepts:
+  - "[[Visible Learning]]"
+  - "[[Problem Solving]]"
+  - "[[Metacognition]]"
+  - "[[Direct Instruction]]"
 related_theories: []
-related_methods: []
+related_methods:
+  - "[[Meta-analysis]]"
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[John Hattie]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Zierer_2015_KAS]]"
 confidence: medium
 status: active
 created: 2026-10-22
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 ---

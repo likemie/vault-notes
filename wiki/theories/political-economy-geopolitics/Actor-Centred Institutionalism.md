@@ -8,7 +8,7 @@ aliases:
 summary: "由弗里茨·沙尔夫与雷娜特·迈恩茨建构的制度主义分析框架，将政策产出解释为具有特定偏好、认知与能力的行动者在制度规则约束与赋权的互动场域中博弈协商的产物。"
 type: theory
 theory_field: "political-economy-geopolitics"
-theory_related_count: 9
+theory_related_count: 1
 theory_related_level: 0
 theory_related_stars: "☆"
 theory_related_color: "#e5e7eb"
@@ -17,26 +17,18 @@ tags:
   - political-economy
   - educational-governance
   - policy-analysis
-related_concepts:
-  - "[[Educational Governance Framework]]"
-  - "[[Varieties of Capitalism]]"
-related_theories:
-  - "[[Historical Institutionalism]]"
-  - "[[Rational Choice Theory]]"
-related_methods:
-  - "[[Comparative Policy Analysis]]"
-  - "[[Process Tracing]]"
+related_concepts: []
+related_theories: []
+related_methods: []
 related_instruments: []
 related_persons: []
-related_facts:
-  - "[[German Dual Education System]]"
-  - "[[Swiss Vocational and Professional Education and Training Act]]"
+related_facts: []
 related_arguments:
   - "[[Argument_Hippach-Schneider_Rieder_2022_RCIE]]"
 confidence: high
 status: draft
 created: 2026-11-21
-updated: 2026-11-21
+updated: 2026-12-07
 ---
 
 ---

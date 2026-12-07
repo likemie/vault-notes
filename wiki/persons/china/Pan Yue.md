@@ -22,8 +22,8 @@ tags:
   - field/ethnic-studies
 related_concepts:
   - "[[Zhonghua Minzu]]"
-  - "[[Sinicisation]]"
   - "[[Discourse]]"
+  - "[[Sinicisation]]"
 related_theories: []
 related_methods: []
 related_persons:

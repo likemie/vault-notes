@@ -9,7 +9,7 @@ aliases:
 summary: "康德在《判断力批判》中界定的艺术家先天精神禀赋，指自然借以向艺术赋予规则的造化能力，使人工艺术制品呈现出宛如自然造化的自由风貌。"
 type: concept
 domain: "educational-philosophy"
-related_count: 21
+related_count: 20
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -21,12 +21,11 @@ tags:
 related_concepts:
   - "[[Philosophical Aesthetics]]"
   - "[[Artefact]]"
+  - "[[Philosophical Poetics]]"
   - "[[Creativity]]"
   - "[[Sprezzatura]]"
   - "[[Judgment of Taste]]"
-  - "[[Commensuration]]"
   - "[[Aesthetic Autonomy]]"
-  - "[[Philosophical Poetics]]"
 related_persons:
   - "[[Immanuel Kant]]"
   - "[[Friedrich Wilhelm Joseph Schelling]]"
@@ -37,8 +36,8 @@ related_persons:
 related_facts:
   - "[[Sturm und Drang]]"
 related_arguments:
-  - "[[Argument_Hammermeister_2002_Cambridge_Ch01]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch02]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch01]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch04]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch06]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch07]]"
@@ -46,7 +45,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-11-15"
-updated: "2026-11-22"
+updated: 2026-12-07
 ---
 
 ---

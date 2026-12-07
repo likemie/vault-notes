@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: new-zealand
 person_region: "new-zealand"
-person_related_count: 14
+person_related_count: 13
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -28,7 +28,6 @@ related_concepts:
   - "[[International Education]]"
   - "[[Paradigm]]"
   - "[[Peer-Supported Learning]]"
-  - "[[Document]]"
 related_theories:
   - "[[Popper's Three Worlds Theory]]"
   - "[[Knowledge Building Theory]]"
@@ -46,7 +45,7 @@ related_arguments:
 confidence: medium
 status: stable
 created: 2026-10-19
-updated: 2026-11-02
+updated: 2026-12-07
 ---
 
 （格雷厄姆·纳撒尔）

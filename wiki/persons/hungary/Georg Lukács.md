@@ -10,10 +10,10 @@ cssclasses:
   - person-page
 nationality: hungary
 person_region: "hungary"
-person_related_count: 34
-person_related_level: 3
-person_related_stars: "💎"
-person_related_color: "#ede9fe"
+person_related_count: 23
+person_related_level: 2
+person_related_stars: "⭐⭐"
+person_related_color: "#e0e7ff"
 born: "1885"
 died: "1971"
 lifespan: "1885–1971"
@@ -23,16 +23,11 @@ tags:
   - theme/aesthetics
   - theme/realism
 related_concepts:
-  - "[[Philosophical Aesthetics]]"
-  - "[[Mimesis]]"
-  - "[[Alienation]]"
-  - "[[Aesthetic Education]]"
-  - "[[Aestheticism]]"
   - "[[Typicality]]"
-  - "[[Subjectivism]]"
+  - "[[Mimesis]]"
   - "[[Catharsis]]"
-  - "[[Ways of Knowing]]"
   - "[[Aesthetics of Ugliness]]"
+  - "[[Alienation]]"
   - "[[Aesthetic State]]"
 related_theories:
   - "[[Lukács's Aesthetics]]"
@@ -41,32 +36,26 @@ related_theories:
 related_methods: []
 related_instruments: []
 related_persons:
-  - "[[Karl Marx]]"
-  - "[[Immanuel Kant]]"
-  - "[[Georg Wilhelm Friedrich Hegel]]"
-  - "[[Friedrich Schiller]]"
-  - "[[Friedrich Nietzsche]]"
-  - "[[Aristotle]]"
-  - "[[Gotthold Ephraim Lessing]]"
   - "[[Max Weber]]"
   - "[[Søren Kierkegaard]]"
+  - "[[Friedrich Schiller]]"
+  - "[[Georg Wilhelm Friedrich Hegel]]"
   - "[[Arthur Schopenhauer]]"
+  - "[[Friedrich Nietzsche]]"
   - "[[Theodor Adorno]]"
   - "[[Walter Benjamin]]"
-  - "[[Herbert Marcuse]]"
-  - "[[Friedrich Hölderlin]]"
-related_facts:
-  - "[[Philosophy of Art]]"
+related_facts: []
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch08]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch05]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch03]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch06]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch07]]"
-  - "[[Argument_Hammermeister_2002_Cambridge_Ch03]]"
+  - "[[Argument_Hammermeister_2002_Cambridge]]"
 confidence: high
 status: active
 created: "2026-11-15"
-updated: 2026-11-29
+updated: 2026-12-07
 ---
 
 ---

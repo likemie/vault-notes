@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: portugal
 person_region: "portugal"
-person_related_count: 9
+person_related_count: 6
 person_related_level: 0
 person_related_stars: "☆"
 person_related_color: "#e5e7eb"
@@ -27,11 +27,8 @@ tags:
   - region/brazil
 related_concepts:
   - "[[Brazilian Exceptionalism]]"
-  - "[[Creole Nationalism]]"
   - "[[Administrative Pilgrimage]]"
-  - "[[Enlightenment]]"
-related_theories:
-  - "[[Imagined Community]]"
+related_theories: []
 related_methods: []
 related_instruments: []
 related_persons:
@@ -44,7 +41,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-12
-updated: 2026-11-12
+updated: 2026-12-07
 ---
 
 ---

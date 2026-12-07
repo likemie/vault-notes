@@ -10,7 +10,7 @@ aliases:
 summary: "教学与学习任务在目标清晰度、操作算法、信息充分性与评价标准上的规范化程度。任务沿良构到劣构的连续谱分布，调节着学生的认识论信念与自我调节学习；微观任务结构与师生对话质量构成了超越宏观教学方法粗暴标签化的实质决定机理。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 18
+related_count: 14
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -21,33 +21,29 @@ tags:
   - level/k12
 related_concepts:
   - "[[Reflexivity]]"
-  - "[[Open-Mindedness]]"
   - "[[Epistemological Beliefs]]"
   - "[[Self-Regulated Learning]]"
   - "[[Problem Finding]]"
   - "[[Advance Organizers]]"
+  - "[[Open-Mindedness]]"
   - "[[Scoring Rubrics]]"
   - "[[Epistemology]]"
-  - "[[Simplicity of Knowledge]]"
-  - "[[Student Engagement]]"
-  - "[[Scaffolding]]"
-  - "[[Academic Achievement]]"
-  - "[[Problem Solving]]"
   - "[[Variable]]"
+  - "[[Scaffolding]]"
+  - "[[Problem Solving]]"
   - "[[Learner Autonomy]]"
 related_theories: []
-related_methods:
-  - "[[Experimental Research]]"
+related_methods: []
 related_instruments: []
 related_persons: []
 related_facts: []
 related_arguments:
-  - "[[Argument_Brugelmann_2014_LocalPractice]]"
   - "[[Argument_Lodewyk_2007_EducPsych]]"
+  - "[[Argument_Brugelmann_2014_LocalPractice]]"
 confidence: high
 status: active
 created: 2026-08-19
-updated: 2026-11-25
+updated: 2026-12-07
 ---
 
 ---

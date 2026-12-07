@@ -26,9 +26,9 @@ title: "Argument_Zhang_Zhao_2026_EDR"
 argument_key: "Argument_Zhang_Zhao_2026_EDR"
 argument_display_title: "高等教育如何塑造卓越学术人才——基于1901—2025年诺贝尔奖得主的动态异质性分析"
 argument_kind: "journal-article"
-argument_related_count: 31
-argument_related_level: 3
-argument_related_stars: "💎"
+argument_related_count: 20
+argument_related_level: 2
+argument_related_stars: "⭐⭐"
 argument_related_color: "#dbeafe"
 journal: "教育研究"
 sources:
@@ -47,15 +47,8 @@ related_concepts:
   - "[[Construct]]"
   - "[[Big Science]]"
   - "[[Educational Level]]"
-  - "[[Continuous Doctoral Training]]"
-  - "[[Early-Career Researchers]]"
-  - "[[Competitiveness]]"
-  - "[[Innovation Ecosystem]]"
   - "[[Commensuration]]"
   - "[[Liberal Education]]"
-  - "[[Mentorship]]"
-  - "[[Scientific Paradigm]]"
-  - "[[Document]]"
   - "[[Enculturation]]"
 related_theories:
   - "[[Center and Periphery in Higher Education]]"
@@ -63,17 +56,13 @@ related_theories:
 related_methods:
   - "[[Curriculum Vitae Analysis]]"
   - "[[Analytic Framework]]"
-  - "[[Experimental Research]]"
-  - "[[Randomised Controlled Trials]]"
 related_instruments: []
 related_persons: []
-related_facts:
-  - "[[Nobel Prize in Physiology or Medicine]]"
-  - "[[Cavendish Laboratory]]"
+related_facts: []
 related_arguments: []
 status: draft
 created: 2026-11-04
-updated: 2026-11-11
+updated: 2026-12-07
 ---
 
 ---

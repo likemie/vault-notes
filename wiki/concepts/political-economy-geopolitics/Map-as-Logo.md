@@ -9,7 +9,7 @@ aliases:
 summary: "本尼迪克特·安德森在《想象的共同体》第10章中提出的关键概念，指帝国主义与殖民国家制图学演化出的纯粹符号形态。宗主国在地图上以专属色彩给殖民地染色，使各领地呈现如同拼图碎片般的离散可拆卸轮廓；剥离经纬度、水系、山脉与邻国等地理参照后转化为脱离地理语境的高辨识度图腾徽标，经由机械复制广泛渗透进反殖民反抗与后殖民国家的大众认同想象。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 0
+related_count: 7
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -19,17 +19,24 @@ tags:
   - theme/nationalism
   - theme/colonialism
   - theme/southeast-asia
-related_concepts: []
-related_theories: []
+related_concepts:
+  - "[[Geo-Body]]"
+  - "[[Modular Nationalism]]"
+  - "[[Official Nationalism]]"
+related_theories:
+  - "[[Imagined Community]]"
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Benedict Anderson]]"
+  - "[[Thongchai Winichakul]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Anderson_2016_Verso_Ch10]]"
 confidence: high
 status: active
 created: 2026-11-13
-updated: 2026-11-13
+updated: 2026-12-07
 ---
 
 ---

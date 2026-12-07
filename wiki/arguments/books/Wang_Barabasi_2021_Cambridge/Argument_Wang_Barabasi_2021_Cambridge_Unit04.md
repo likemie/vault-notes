@@ -80,7 +80,6 @@ related_methods:
   - "[[Randomised Controlled Trials]]"
 related_instruments: []
 related_persons:
-  - "[[Paul Erdős]]"
   - "[[Stefan Wuchty]]"
   - "[[Benjamin F. Jones]]"
   - "[[Brian Uzzi]]"
@@ -90,6 +89,7 @@ related_persons:
   - "[[Robert K. Merton]]"
   - "[[Fabian Waldinger]]"
   - "[[Alexander Oettl]]"
+  - "[[Paul Erdős]]"
   - "[[Mark Newman]]"
 related_facts:
   - "[[Web of Science]]"

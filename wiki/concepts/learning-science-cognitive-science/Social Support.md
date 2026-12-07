@@ -6,10 +6,10 @@ aliases:
 summary: "指个体从家庭、师长、同伴与社会网络中获得的包含情感抚慰、信息指引、工具协助与价值确认的互惠性资源系统。在学习科学中，社会支持对学业成就具有稳健促进效应（d = 0.33）；在高等教育社会学中，弱势学子的社会支持壁垒常导致出路信息扫描滞后，而关键师长点拨与同辈互助则构成习性突围的关键社会支架。"
 type: concept
 domain: "learning-science-cognitive-science"
-related_count: 14
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 9
+related_level: 0
+related_stars: "☆"
+related_color: "#e5e7eb"
 tags:
   - metax
   - concept/learning-sciences
@@ -19,18 +19,13 @@ tags:
 related_concepts:
   - "[[Academic Achievement]]"
   - "[[Academic and Social Integration]]"
-  - "[[Student Engagement]]"
-  - "[[Student Involvement]]"
   - "[[First-Generation College Student]]"
   - "[[Goal-Controlled Mode]]"
   - "[[Intuition-Dependent Mode]]"
   - "[[Mentorship]]"
 related_theories:
   - "[[Social Capital Theory]]"
-  - "[[College Process Model]]"
-related_methods:
-  - "[[Meta-analysis]]"
-  - "[[Effect Size]]"
+related_methods: []
 related_facts:
   - "[[Visible Learning Meta-X]]"
 related_arguments:
@@ -38,7 +33,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-22
-updated: 2026-11-17
+updated: 2026-12-07
 ---
 
 ---

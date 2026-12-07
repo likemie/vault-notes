@@ -9,7 +9,7 @@ subtype: organization
 region: multi
 fact_region: "multi"
 fact_kind: "organization"
-fact_related_count: 14
+fact_related_count: 12
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
@@ -25,8 +25,6 @@ related_concepts:
   - "[[Lifelong Learning]]"
   - "[[Dialogue in Education]]"
   - "[[ASEAN Way]]"
-  - "[[Educational Multilateralism]]"
-  - "[[Student Mobility]]"
   - "[[Global Regionalisms]]"
 related_theories: []
 related_methods: []
@@ -36,16 +34,16 @@ related_facts:
   - "[[ASEAN]]"
   - "[[ASEAN University Network]]"
   - "[[SEAMEO]]"
-  - "[[SEAMEO RIHED]]"
   - "[[Master Plan on ASEAN Connectivity]]"
   - "[[Southeast Asian Higher Education Common Space]]"
+  - "[[SEAMEO RIHED]]"
 related_arguments:
   - "[[Argument_Chou_2017_PolSoc]]"
   - "[[Argument_Dang_2017_ORE]]"
 confidence: high
 status: active
 created: 2026-10-29
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---

@@ -9,10 +9,10 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 37
-person_related_level: 3
-person_related_stars: "💎"
-person_related_color: "#ede9fe"
+person_related_count: 24
+person_related_level: 2
+person_related_stars: "⭐⭐"
+person_related_color: "#e0e7ff"
 born: "c. 1971"
 died: ""
 lifespan: "c. 1971–至今"
@@ -24,33 +24,21 @@ tags:
 related_concepts:
   - "[[Normal School]]"
   - "[[International Education]]"
-  - "[[Epistemology]]"
   - "[[Learning Crisis]]"
   - "[[Politics of Knowledge]]"
-  - "[[Paradigm]]"
+  - "[[Crisis Epistemology]]"
   - "[[White Saviour Mentality]]"
   - "[[Aid Volatility in Education]]"
   - "[[State Educational Sovereignty]]"
-  - "[[Crisis Epistemology]]"
-  - "[[Construct]]"
-  - "[[Policy Borrowing]]"
   - "[[Posthumanism]]"
-  - "[[Discourse]]"
-  - "[[Knowledge Production]]"
-  - "[[Neoliberalism]]"
   - "[[Readings of the Global]]"
-  - "[[Ontology]]"
-  - "[[Local Knowledge in Evidence-Based Policy]]"
-  - "[[Dialogue in Education]]"
-  - "[[Reflexivity]]"
-  - "[[Developmentalism]]"
+  - "[[Epistemology]]"
+  - "[[Knowledge Production]]"
+  - "[[Policy Borrowing]]"
 related_theories:
   - "[[Decolonial Geopolitics of Knowledge]]"
 related_methods:
   - "[[Qualitative Content Analysis]]"
-  - "[[In-depth Interview]]"
-  - "[[Qualitative Interview]]"
-  - "[[Expert Interview]]"
   - "[[Historical-Comparative Method]]"
 related_instruments: []
 related_persons:
@@ -59,7 +47,6 @@ related_persons:
   - "[[Harold Noah]]"
 related_facts:
   - "[[Comparative and International Education Society]]"
-  - "[[World Bank]]"
   - "[[World Development Report 2018]]"
   - "[[Transforming Education Summit 2022]]"
 related_arguments:
@@ -68,7 +55,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-10
-updated: 2026-11-20
+updated: 2026-12-07
 ---
 
 ---

@@ -5,23 +5,29 @@ aliases:
 summary: "家庭为儿童提供的认知刺激、沟通支持、读写与数学学习资源及生活秩序等校外成长生态；在《可见的学习》中归属家庭领域（德语版附录“家庭刺激水平” d = 0.57，MetaX 8 项元分析汇总 d = 0.33），属于对学业成就影响显著但难以由学校单方面控制的外部背景因素。"
 type: concept
 domain: "sociology-of-education"
-related_count: 0
+related_count: 6
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
 tags:
   - metax
-related_concepts: []
+related_concepts:
+  - "[[Visible Learning]]"
+  - "[[Academic Achievement]]"
+  - "[[Prior Achievement]]"
 related_theories: []
-related_methods: []
+related_methods:
+  - "[[Meta-analysis]]"
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[John Hattie]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Zierer_2015_KAS]]"
 confidence: medium
 status: active
 created: 2026-10-22
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 ---

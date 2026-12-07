@@ -104,8 +104,8 @@ related_facts:
   - "[[LLECE]]"
   - "[[European Commission]]"
   - "[[Education for All]]"
-  - "[[New Zealand National Standards]]"
   - "[[Thinking Schools, Learning Nation]]"
+  - "[[New Zealand National Standards]]"
 related_arguments:
   - "[[Argument_Gorur_2014_Discourse]]"
   - "[[Argument_Rambla_2022_Springer]]"
@@ -116,11 +116,11 @@ related_arguments:
   - "[[Argument_Verger_2019_Discourse]]"
   - "[[Argument_King_2007_CE]]"
   - "[[Argument_Zapp_2017_IJED]]"
+  - "[[Argument_Munch_2014_TCR]]"
   - "[[Argument_ONeill_2016_Report]]"
   - "[[Argument_Rust_2009_Reflections]]"
-  - "[[Argument_Morgan_Shahjahan_2014_CE]]"
   - "[[Argument_Gopinathan_2007_GSE]]"
-  - "[[Argument_Munch_2014_TCR]]"
+  - "[[Argument_Morgan_Shahjahan_2014_CE]]"
 confidence: high
 status: active
 created: 2026-05-01

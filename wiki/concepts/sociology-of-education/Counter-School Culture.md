@@ -8,14 +8,14 @@ aliases:
 summary: "工薪阶层子弟通过崇尚体力男子气概、鄙视书本知识与反抗校纪建立的非正式亚文化，在主观抵制中吊诡地完成了向体力阶层的社会再生产；区别于弱势群体基于成本与风险权衡的防御性实践理性退缩。"
 type: concept
 domain: "sociology-of-education"
-related_count: 13
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 9
+related_level: 0
+related_stars: "☆"
+related_color: "#e5e7eb"
 confidence: high
 status: active
 created: 2026-11-18
-updated: 2026-11-19
+updated: 2026-12-07
 tags:
   - counter-school-culture
   - resistance-theory
@@ -25,24 +25,20 @@ tags:
   - ethnography
   - habitus
 related_concepts:
+  - "[[Conspiracy of Reflexivity]]"
   - "[[Burden of Acting White]]"
-  - "[[Cultural Mismatch]]"
   - "[[Cultural Barrier]]"
   - "[[Cultural Capital]]"
   - "[[Habitus]]"
-  - "[[Conspiracy of Reflexivity]]"
   - "[[Subaltern Cultural Capital]]"
 related_theories: []
 related_methods:
   - "[[Qualitative Research]]"
 related_instruments: []
-related_persons:
-  - "[[Pierre Bourdieu]]"
-  - "[[Yajun Zheng]]"
+related_persons: []
 related_facts: []
 related_arguments:
   - "[[Argument_Zheng_2023_ShanghaiSanlian_Ch06]]"
-  - "[[Argument_Zheng_2023_ShanghaiSanlian]]"
   - "[[Argument_Xie_2017_PKUER]]"
 ---
 

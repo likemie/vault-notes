@@ -11,7 +11,7 @@ subtype: program
 region: "portugal"
 fact_region: "portugal"
 fact_kind: "program"
-fact_related_count: 12
+fact_related_count: 13
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -37,6 +37,7 @@ related_instruments: []
 related_persons:
   - "[[Socrates]]"
 related_facts:
+  - "[[Programa de Avaliação Externa das Escolas]]"
   - "[[EU]]"
   - "[[OECD]]"
 related_arguments:
@@ -44,7 +45,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-22
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---

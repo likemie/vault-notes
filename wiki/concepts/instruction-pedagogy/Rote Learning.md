@@ -8,7 +8,7 @@ aliases:
 summary: "指单纯依赖机械重复与表层记忆、缺乏深层因果推论与概念重构的认知加工方式。在现代认知心理学与教育测量中构成程序性知识习得的低阶层级，而在跨文化教育研究中，其与理解的非二元对立关系构成了理解东亚学习者成就悖论的关键。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 47
+related_count: 46
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -33,7 +33,6 @@ related_concepts:
   - "[[Virtue-Oriented Learning Process]]"
   - "[[Mimesis]]"
   - "[[Scaffolding]]"
-  - "[[Genius]]"
   - "[[Academic Achievement]]"
   - "[[Justificatory Standards]]"
   - "[[Epistemological Beliefs]]"
@@ -73,7 +72,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-25
-updated: 2026-11-18
+updated: 2026-12-07
 ---
 
 ---

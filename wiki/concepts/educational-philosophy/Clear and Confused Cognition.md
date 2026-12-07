@@ -9,21 +9,20 @@ aliases:
 summary: "莱布尼茨与鲍姆加登认识论与哲学美学中的核心概念；指主体能够整体辨析具体对象的丰富感性特征，但无法将其析解为孤立抽象概念谓词的认知形态，被确立为审美体验与艺术感性认识的自足基础。"
 type: concept
 domain: "educational-philosophy"
-related_count: 11
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 8
+related_level: 0
+related_stars: "☆"
+related_color: "#e5e7eb"
 tags:
   - concept/educational-philosophy
   - field/philosophy
   - theme/aesthetics
   - theme/epistemology
 related_concepts:
-  - "[[Sensual Cognition]]"
   - "[[Aesthetic Truth]]"
+  - "[[Sensual Cognition]]"
   - "[[Analogon Rationis]]"
   - "[[Regelpoetik]]"
-  - "[[Epistemology]]"
 related_theories:
   - "[[Logico-Ontological Equivalence]]"
 related_methods: []
@@ -31,15 +30,13 @@ related_instruments: []
 related_persons:
   - "[[Gottfried Wilhelm Leibniz]]"
   - "[[Alexander Gottlieb Baumgarten]]"
-  - "[[Christian Wolff]]"
-  - "[[Immanuel Kant]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch01]]"
 confidence: high
 status: active
 created: 2026-11-23
-updated: 2026-11-23
+updated: 2026-12-07
 ---
 
 ---

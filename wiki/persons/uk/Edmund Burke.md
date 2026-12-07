@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 10
+person_related_count: 11
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -35,16 +35,17 @@ related_instruments: []
 related_persons:
   - "[[Moses Mendelssohn]]"
   - "[[Immanuel Kant]]"
-  - "[[Alexander Gottlieb Baumgarten]]"
   - "[[Friedrich Schiller]]"
+  - "[[Alexander Gottlieb Baumgarten]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch01]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch03]]"
+  - "[[Argument_Hammermeister_2002_Cambridge]]"
 confidence: high
 status: active
 created: "2026-11-23"
-updated: 2026-11-29
+updated: 2026-12-07
 ---
 
 ---

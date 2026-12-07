@@ -10,10 +10,10 @@ aliases:
 summary: "国际法、南南合作与对外教育援助外交的核心准则；指国家在开展跨国交往与对外援助合作时，严格尊重彼此主权与政治独立，不将受援国内部的政体形式、选举程序、人权指标或特定经济改革方案作为施援的先决条件；该原则在国际教育发展中有效打破了传统西方援助居高临下的政治说教与政策依附，但因主张排除外部政治干预与审计监督，在微观落地中面临治理透明度不足及受援国本土寻租难以约束的制度性两难。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 13
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 9
+related_level: 0
+related_stars: "☆"
+related_color: "#e5e7eb"
 tags:
   - concept/political-economy-geopolitics
   - theme/educational-aid
@@ -23,27 +23,23 @@ tags:
 related_concepts:
   - "[[Policy Conditionalities]]"
   - "[[State Educational Sovereignty]]"
+  - "[[Elite Capture]]"
   - "[[Country Ownership]]"
   - "[[South-South Cooperation]]"
   - "[[Educational Diplomacy]]"
   - "[[Beijing Consensus]]"
-  - "[[Elite Capture]]"
   - "[[Tied Aid]]"
 related_theories: []
-related_methods:
-  - "[[Audit Trail]]"
+related_methods: []
 related_instruments: []
 related_persons: []
-related_facts:
-  - "[[Forum on China-Africa Cooperation]]"
-  - "[[OECD]]"
-  - "[[Development Assistance Committee]]"
+related_facts: []
 related_arguments:
   - "[[Argument_Nordtveit_2011_IJED]]"
 confidence: high
 status: active
 created: 2026-11-20
-updated: 2026-11-20
+updated: 2026-12-07
 ---
 
 ---

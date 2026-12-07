@@ -7,26 +7,43 @@ aliases:
 summary: "格奥尔格·卢卡奇融合席勒美育关切、黑格尔辩证法与马克思列宁主义的系统美学理论，以现实主义摹仿、典型性与理性卡塔西斯为核心，旨在借艺术克服异化并揭示社会历史总体性。"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 0
-theory_related_level: 0
-theory_related_stars: "☆"
-theory_related_color: "#e5e7eb"
+theory_related_count: 17
+theory_related_level: 1
+theory_related_stars: "⭐"
+theory_related_color: "#dbeafe"
 domain: "educational-philosophy"
 tags:
   - field/educational-philosophy
   - theme/aesthetics
   - theme/realism
-related_concepts: []
-related_theories: []
+related_concepts:
+  - "[[Alienation]]"
+  - "[[Typicality]]"
+  - "[[Mimesis]]"
+  - "[[Catharsis]]"
+  - "[[Natural Beauty]]"
+  - "[[Aesthetic Idea]]"
+related_theories:
+  - "[[Marcuse's Aesthetics]]"
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Immanuel Kant]]"
+  - "[[Friedrich Nietzsche]]"
+  - "[[Friedrich Schiller]]"
+  - "[[Aristotle]]"
+  - "[[Gotthold Ephraim Lessing]]"
+  - "[[Georg Wilhelm Friedrich Hegel]]"
+  - "[[Georg Lukács]]"
+  - "[[Walter Benjamin]]"
+  - "[[Theodor Adorno]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch08]]"
 confidence: high
 status: draft
 created: "2026-11-15"
-updated: 2026-11-16
+updated: 2026-12-07
 ---
 
 ---

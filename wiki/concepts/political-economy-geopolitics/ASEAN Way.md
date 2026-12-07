@@ -7,7 +7,7 @@ aliases:
 summary: "东南亚国家联盟确立的区域外交与多边治理行为规范，以不干涉内政、非正式磋商、非对抗性互动与协商一致为核心准则；在教育与社会文化领域，该原则驱动成员国建立多元分散的机构分工以防范超国家集权，维护国家教育主权独立"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 23
+related_count: 25
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -23,11 +23,13 @@ related_concepts:
   - "[[Open Method of Coordination]]"
   - "[[Heterogeneity]]"
   - "[[State Educational Sovereignty]]"
-  - "[[Variable]]"
+  - "[[Sejahtera]]"
+  - "[[Kapwa]]"
+  - "[[Epistemic Coloniality]]"
 related_theories:
   - "[[Comparative Regionalism]]"
-related_methods:
-  - "[[Analytic Framework]]"
+  - "[[Decolonial Geopolitics of Knowledge]]"
+related_methods: []
 related_instruments: []
 related_persons: []
 related_facts:
@@ -41,16 +43,16 @@ related_facts:
   - "[[SEAMEO]]"
   - "[[ASEAN Charter]]"
   - "[[ASEAN Economic Community]]"
-  - "[[Committee of Permanent Representatives to ASEAN]]"
-  - "[[Coreper]]"
   - "[[Southeast Asian Higher Education Common Space]]"
 related_arguments:
   - "[[Argument_Chou_2017_PolSoc]]"
   - "[[Argument_Murray_Moxon-Browne_2013_JCMS]]"
+  - "[[Argument_Dang_2017_ORE]]"
+  - "[[Argument_Indrarajah_2026_NJCIE]]"
 confidence: high
 status: active
 created: 2026-10-29
-updated: 2026-11-25
+updated: 2026-12-07
 ---
 
 ---

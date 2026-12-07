@@ -33,8 +33,7 @@ related_theories:
   - "[[Settler Colonialism]]"
   - "[[Tianxia Heuristic]]"
   - "[[Human Capital Theory]]"
-related_methods:
-  - "[[Fieldwork]]"
+related_methods: []
 related_persons:
   - "[[Fei Xiaotong]]"
   - "[[Zhao Tingyang]]"
@@ -49,14 +48,14 @@ sources:
 part_of:
 status: draft
 created: 2026-05-25
-updated: 2026-11-19
+updated: 2026-12-07
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Bulag_2024_CE"
 argument_key: "Argument_Bulag_2024_CE"
 argument_display_title: "The wheel of history and minorities' 'self-sacrifice' for the Chinese nation"
 argument_kind: "journal-article"
-argument_related_count: 28
+argument_related_count: 27
 argument_related_level: 2
 argument_related_stars: "⭐⭐"
 argument_related_color: "#dbeafe"

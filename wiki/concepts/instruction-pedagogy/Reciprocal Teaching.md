@@ -8,10 +8,10 @@ aliases:
 summary: "由帕林克萨与布朗开创的结构化对话教学模式，依托提问、阐明、总结与预测四项核心元认知策略，在师生角色渐进转移与协作对话中提升文本理解；在可见学习中以d=0.74位居挑战者激活型实践榜首。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 38
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 41
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 tags:
   - metax
   - instruction-pedagogy
@@ -37,13 +37,14 @@ related_concepts:
   - "[[Student-Teacher Relationship]]"
   - "[[Jigsaw]]"
   - "[[Strong Classroom Cohesion]]"
+  - "[[Visible Learning]]"
+  - "[[Three Basic Forms of Instruction]]"
   - "[[Critical Thinking]]"
   - "[[Paradigm]]"
   - "[[Heterogeneity]]"
   - "[[Academic Achievement]]"
   - "[[Zone of Proximal Development]]"
   - "[[Zone of Desired Effects]]"
-  - "[[Visible Learning]]"
 related_theories: []
 related_methods:
   - "[[Effect Size]]"
@@ -56,16 +57,18 @@ related_persons:
   - "[[Ewald Terhart]]"
   - "[[John Hattie]]"
   - "[[Olaf Köller]]"
+  - "[[Hilbert Meyer]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Terhart_2011_JCS]]"
   - "[[Argument_Terhart_2014_HolyGrail]]"
   - "[[Argument_Koller_2014_WhatWorks]]"
   - "[[Argument_Kremers_2014_CooperativeLearning]]"
+  - "[[Argument_Meyer_2014_InterpretingData]]"
 confidence: high
 status: completed
 created: 2026-10-22
-updated: 2026-12-03
+updated: 2026-12-07
 ---
 
 > [!def] Reciprocal Teaching

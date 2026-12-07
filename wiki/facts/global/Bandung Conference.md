@@ -12,7 +12,7 @@ subtype: event
 region: global
 fact_region: "global"
 fact_kind: "event"
-fact_related_count: 8
+fact_related_count: 7
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#fef3c7"
@@ -27,13 +27,12 @@ tags:
   - theme/foreign-aid
   - region/global
 related_concepts:
-  - "[[South-South Cooperation]]"
   - "[[Principle of Non-Interference]]"
-  - "[[State Educational Sovereignty]]"
+  - "[[Policy Conditionalities]]"
+  - "[[South-South Cooperation]]"
   - "[[Educational Diplomacy]]"
-  - "[[Educational Assistance Modalities]]"
-related_theories:
-  - "[[Dependency Theory]]"
+  - "[[State Educational Sovereignty]]"
+related_theories: []
 related_methods: []
 related_instruments: []
 related_persons: []
@@ -44,7 +43,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-20
-updated: 2026-11-20
+updated: 2026-12-07
 ---
 
 ---

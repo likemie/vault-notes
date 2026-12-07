@@ -88,9 +88,6 @@ related_methods:
   - "[[Trim and Fill Method]]"
   - "[[Funnel Plot]]"
   - "[[Correlated and Hierarchical Effects Model]]"
-  - "[[Robust Variance Estimation]]"
-  - "[[Standard Error]]"
-  - "[[Statistical Significance]]"
   - "[[Trend Study]]"
   - "[[Sample Size Determination]]"
 related_instruments:
@@ -106,14 +103,14 @@ sources:
 part_of: ""
 status: draft
 created: 2026-08-24
-updated: 2026-11-11
+updated: 2026-12-07
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Gungor_2026_CP"
 argument_key: "Argument_Gungor_2026_CP"
 argument_display_title: "A second-order meta-analysis on the effects of cooperative learning on students’ academic achievement, higher-order thinking, and affective behaviors"
 argument_kind: "journal-article"
-argument_related_count: 73
+argument_related_count: 70
 argument_related_level: 7
 argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"

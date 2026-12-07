@@ -7,18 +7,37 @@ aliases:
 summary: "超越人类感官尺度极限的审美范畴与主体理性状态，门德尔松借此打破古典宇宙美论，康德确立为主体超感性道德尊严的反思形态，席勒进一步将其与展现道德力量的尊严范畴紧密联结。"
 type: concept
 domain: "educational-philosophy"
-related_count: 0
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 16
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - concept/educational-philosophy
   - field/philosophy
   - theme/aesthetics
+related_concepts:
+  - "[[Philosophical Aesthetics]]"
+  - "[[Judgment of Taste]]"
+  - "[[Free Play]]"
+  - "[[Disinterested Pleasure]]"
+related_persons:
+  - "[[Moses Mendelssohn]]"
+  - "[[Immanuel Kant]]"
+  - "[[Friedrich Schiller]]"
+  - "[[Friedrich Wilhelm Joseph Schelling]]"
+  - "[[Georg Wilhelm Friedrich Hegel]]"
+  - "[[Arthur Schopenhauer]]"
+related_arguments:
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch01]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch02]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch03]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch04]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch06]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch05]]"
 confidence: high
 status: active
 created: "2026-11-14"
-updated: 2026-11-28
+updated: 2026-12-07
 ---
 
 ---

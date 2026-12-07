@@ -23,7 +23,6 @@ tags:
   - theme/aesthetics
   - theme/idealism
 related_concepts:
-  - "[[Philosophical Aesthetics]]"
   - "[[Natural Beauty]]"
   - "[[Reliability]]"
 related_theories:
@@ -34,6 +33,7 @@ related_persons:
   - "[[Georg Wilhelm Friedrich Hegel]]"
   - "[[Friedrich Wilhelm Joseph Schelling]]"
   - "[[Karl Wilhelm Ferdinand Solger]]"
+  - "[[Immanuel Kant]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch05]]"

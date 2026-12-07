@@ -7,10 +7,10 @@ aliases:
 summary: "本尼迪克特·安德森界定现代民族意识形成机制的核心构念，指资本主义商品生产体系与机械复制印刷技术的历史结合。其追求资本增殖与开拓大众市场的内在动力，打破了拉丁文双语精英市场的垄断壁垒，将分散的地方方言装配为跨地域的标准化印刷语言；美洲殖民地经验进一步揭示，报纸商品在齐一空洞时间中塑造共读同胞，而其在地化流通网络界定了分立主权实体的地理边界。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 23
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 18
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 concept_field: "political-economy-geopolitics"
 concept_related_count: 10
 concept_related_level: 1
@@ -25,36 +25,31 @@ related_concepts:
   - "[[Print-Language]]"
   - "[[Truth-Language]]"
   - "[[Homogeneous, Empty Time]]"
-  - "[[Nationalism]]"
-  - "[[Dynastic Realm]]"
-  - "[[Messianic Time]]"
-  - "[[Horizontal Comradeship]]"
-  - "[[Modular Nationalism]]"
   - "[[Creole Nationalism]]"
   - "[[Administrative Pilgrimage]]"
+  - "[[Horizontal Comradeship]]"
+  - "[[Modular Nationalism]]"
 related_theories:
   - "[[Imagined Community]]"
 related_methods: []
 related_instruments: []
 related_persons:
   - "[[Benedict Anderson]]"
-  - "[[Martin Luther]]"
   - "[[Lucien Febvre]]"
-  - "[[Francis Bacon]]"
-  - "[[Walter Benjamin]]"
-related_facts:
-  - "[[Edict of Villers-Cotterêts]]"
+  - "[[Martin Luther]]"
+related_facts: []
 related_arguments:
   - "[[Argument_Anderson_2016_Verso_Ch03]]"
   - "[[Argument_Anderson_2016_Verso_Ch04]]"
   - "[[Argument_Anderson_2016_Verso_Ch05]]"
+  - "[[Argument_Anderson_2016_Verso_Ch11]]"
   - "[[Argument_Anderson_2016_Verso_Ch07]]"
   - "[[Argument_Anderson_2016_Verso_Ch09]]"
-  - "[[Argument_Anderson_2016_Verso_Ch11]]"
+  - "[[Argument_Anderson_2016_Verso]]"
 confidence: high
 status: active
 created: 2026-11-11
-updated: 2026-11-14
+updated: 2026-12-07
 ---
 
 ---

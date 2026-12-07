@@ -6,7 +6,7 @@ aliases:
 summary: "朱利安·尼达-吕梅林提出并由克劳斯·齐勒引入教育讨论的概念，指过度强调有效性、效率与可测产出而忽视主观愉悦与充实生命时间所导致的发展失衡。"
 type: concept
 domain: "educational-philosophy"
-related_count: 0
+related_count: 7
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -15,13 +15,20 @@ tags:
   - educational-philosophy
   - school-quality
   - epistemology
-related_concepts: []
-related_theories: []
+related_concepts:
+  - "[[Effective Teaching]]"
+  - "[[Technical Rationality]]"
+  - "[[Rote Learning]]"
+related_theories:
+  - "[[Wilber's Four-Quadrant Epistemological Model]]"
 related_methods: []
 related_instruments: []
-related_persons: []
-related_facts: []
-related_arguments: []
+related_persons:
+  - "[[Klaus Zierer]]"
+related_facts:
+  - "[[PISA]]"
+related_arguments:
+  - "[[Argument_Zierer_2015_KAS]]"
 confidence: medium
 status: active
 created: 2026-12-07

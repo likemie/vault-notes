@@ -10,9 +10,9 @@ summary: "在研究人类行为或社会现象时综合运用两种或更多资�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 42
-method_related_level: 4
-method_related_stars: "💎⭐"
+method_related_count: 31
+method_related_level: 3
+method_related_stars: "💎"
 method_related_color: "#dbeafe"
 cssclasses:
   - method-manual
@@ -25,16 +25,10 @@ related_concepts:
   - "[[Unit of Analysis]]"
   - "[[Concurrent Validity]]"
   - "[[Epistemology]]"
-  - "[[Epistemic Stances]]"
-  - "[[Constructivist Paradigm]]"
   - "[[Convergent and Discriminant Validity]]"
   - "[[Reliability]]"
-  - "[[Interpretive Paradigm]]"
-  - "[[Research Utilization]]"
   - "[[Positivism]]"
   - "[[Emergence]]"
-  - "[[Reflexivity]]"
-  - "[[Qualitative Validity]]"
   - "[[Virtual World]]"
   - "[[Critical Thinking]]"
   - "[[Man-Computer Symbiosis]]"
@@ -42,28 +36,23 @@ related_concepts:
   - "[[Big Science]]"
 related_theories: []
 related_methods:
-  - "[[Qualitative Research]]"
   - "[[Mixed Methods Research]]"
-  - "[[Member Checking]]"
-  - "[[Experimental Research]]"
-  - "[[Role-playing]]"
   - "[[Cross-sectional Study]]"
   - "[[Longitudinal Study]]"
   - "[[Cohort Study]]"
   - "[[Trend Study]]"
-  - "[[Audiovisual, Social Media, and Digital Materials]]"
-  - "[[Case Study]]"
-  - "[[Questionnaire]]"
-  - "[[Semi-structured Interview]]"
-  - "[[In-depth Interview]]"
+  - "[[Member Checking]]"
   - "[[Process Tracing]]"
+  - "[[Case Study]]"
+  - "[[Qualitative Research]]"
+  - "[[Semi-structured Interview]]"
 related_instruments: []
 related_persons: []
 related_facts: []
 related_arguments:
-  - "[[Argument_Nordtveit_2011_IJED]]"
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch10]]"
   - "[[Argument_Creswell_2022_SAGE]]"
+  - "[[Argument_Nordtveit_2011_IJED]]"
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch19]]"
   - "[[Argument_Cole_2015_AJE]]"
   - "[[Argument_Han_Gutierez_2026_IJSE]]"
@@ -73,7 +62,7 @@ related_arguments:
 confidence: high
 status: stable
 created: 2026-06-01
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---

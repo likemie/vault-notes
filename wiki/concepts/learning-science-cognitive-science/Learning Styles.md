@@ -15,7 +15,7 @@ aliases:
 summary: "关于学习者感官偏好及教学匹配的假说，整合其证据基础、教师信念与媒体传播机制，以及概念转变干预的条件。"
 type: concept
 domain: "learning-science-cognitive-science"
-related_count: 33
+related_count: 34
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -69,6 +69,7 @@ related_arguments:
   - "[[Argument_Wrigley_2019_ERE]]"
   - "[[Argument_Snook_2009_NZJES]]"
   - "[[Argument_Besa_2024_UW]]"
+  - "[[Argument_Cowen_2015_CHESS]]"
 confidence: high
 status: completed
 created: 2026-09-18

@@ -9,9 +9,9 @@ summary: "一种以情境中的语言为焦点的质性资料收集与分析方�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 22
-method_related_level: 2
-method_related_stars: "⭐⭐"
+method_related_count: 15
+method_related_level: 1
+method_related_stars: "⭐"
 method_related_color: "#dbeafe"
 cssclasses:
   - method-manual
@@ -21,34 +21,27 @@ tags:
   - data-collection
 related_concepts:
   - "[[Social Episodes]]"
-  - "[[Unit of Analysis]]"
-  - "[[Epistemology]]"
   - "[[Intentionality]]"
   - "[[Reflexivity]]"
   - "[[Interpretive Paradigm]]"
-  - "[[Dialogue in Education]]"
-  - "[[Falsification]]"
-  - "[[Causality]]"
 related_theories:
   - "[[Ethnomethodology]]"
 related_methods:
-  - "[[Discourse Analysis]]"
-  - "[[Internal Consistency]]"
+  - "[[Cross-checking]]"
   - "[[Member Tests]]"
   - "[[Ethogenic Approach]]"
   - "[[Ethnography]]"
   - "[[Qualitative Experience-Sampling Method]]"
   - "[[Account Gathering]]"
-  - "[[Network Analysis]]"
+  - "[[Discourse Analysis]]"
   - "[[Transcription in Qualitative Research]]"
-  - "[[Cross-checking]]"
   - "[[Triangulation]]"
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch22]]"
 confidence: medium
 status: draft
 created: 2026-07-22
-updated: 2026-11-21
+updated: 2026-12-07
 ---
 
 ---

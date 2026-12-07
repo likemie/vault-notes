@@ -12,9 +12,9 @@ subtype: policy
 region: "spain"
 fact_region: "spain"
 fact_kind: "policy"
-fact_related_count: 14
-fact_related_level: 1
-fact_related_stars: "⭐"
+fact_related_count: 7
+fact_related_level: 0
+fact_related_stars: "☆"
 fact_related_color: "#dbeafe"
 issuing_organization: "西班牙波旁王室"
 tags:
@@ -26,29 +26,22 @@ tags:
   - region/latin-america
 related_concepts:
   - "[[Creole Nationalism]]"
-  - "[[Administrative Pilgrimage]]"
-  - "[[Nationalism]]"
-  - "[[Print-Language]]"
-  - "[[Climatic Determinism]]"
-related_theories:
-  - "[[Imagined Community]]"
+related_theories: []
 related_methods: []
 related_instruments: []
 related_persons:
   - "[[Carlos III]]"
   - "[[Marquis of Pombal]]"
-  - "[[Benedict Anderson]]"
 related_facts:
   - "[[Bourbon Reforms]]"
-  - "[[Pombaline Reforms]]"
   - "[[Jesuit Reductions]]"
+  - "[[Pombaline Reforms]]"
 related_arguments:
   - "[[Argument_Anderson_2016_Verso_Ch04]]"
-  - "[[Argument_Anderson_2016_Verso]]"
 confidence: high
 status: draft
 created: 2026-11-13
-updated: 2026-11-13
+updated: 2026-12-07
 ---
 
 ---

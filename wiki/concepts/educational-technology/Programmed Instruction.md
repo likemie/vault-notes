@@ -5,23 +5,29 @@ aliases:
 summary: "程序教学（Programmed Instruction）将学习内容切分为按逻辑顺序排列的小步子单元，要求学习者主动反应并即时获得正误反馈，以此逐步塑造目标技能与知识掌握。Visible Learning MetaX 综合 7 项元分析（437 个效应量）报告其平均效应量为 $d = 0.24$（★★☆☆ 正向影响）。"
 type: concept
 domain: "educational-technology"
-related_count: 0
+related_count: 6
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
 tags:
   - metax
-related_concepts: []
-related_theories: []
+related_concepts:
+  - "[[Feedback]]"
+  - "[[Mastery Learning]]"
+  - "[[Direct Instruction]]"
+related_theories:
+  - "[[Behaviorism]]"
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[B. F. Skinner]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Zierer_2015_KAS]]"
 confidence: medium
 status: active
 created: 2026-10-22
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 > [!def] Programmed Instruction

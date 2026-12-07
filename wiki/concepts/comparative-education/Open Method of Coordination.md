@@ -7,7 +7,7 @@ aliases:
 summary: "欧盟创设的超国家软性政策治理范式。在恪守辅助性原则、排除强制性立法的前提下，通过确立共同目标、设定量化基准指标（Benchmarks）、促进最佳实践交流并开展同行评议与定期监测，对各成员国施加声誉同侪压力，驱动国家教育与社会政策向超国家战略优先事项自愿靠拢与制度趋同。"
 type: concept
 domain: "comparative-education"
-related_count: 37
+related_count: 35
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -24,7 +24,6 @@ related_concepts:
   - "[[Governing by Numbers]]"
   - "[[Lifelong Learning]]"
   - "[[Academic Attrition]]"
-  - "[[Neoliberalism]]"
   - "[[European Education Space]]"
   - "[[Knowledge-Based Economy]]"
   - "[[Global Educational Discourse]]"
@@ -33,13 +32,12 @@ related_concepts:
   - "[[Policy Mobility]]"
   - "[[Recontextualization]]"
   - "[[Policy Borrowing]]"
-  - "[[Student Mobility]]"
   - "[[Experimentalist Governance]]"
 related_theories:
-  - "[[Neocorporatism]]"
   - "[[Governmentality]]"
   - "[[Human Capital Theory]]"
   - "[[Panopticism]]"
+  - "[[Neocorporatism]]"
 related_methods: []
 related_instruments: []
 related_persons:
@@ -59,12 +57,12 @@ related_arguments:
   - "[[Argument_Beech_2009_GlobalGarden]]"
   - "[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon]]"
   - "[[Argument_Alexiadou_Rambla_2023_EERJ]]"
-  - "[[Argument_Sobe_Fischer_2009_MobilityMigration]]"
   - "[[Argument_Rohde-Liebenau_Graf_2024_EERJ]]"
+  - "[[Argument_Sobe_Fischer_2009_MobilityMigration]]"
 confidence: high
 status: draft
 created: 2026-10-16
-updated: 2026-11-21
+updated: 2026-12-07
 ---
 
 ---

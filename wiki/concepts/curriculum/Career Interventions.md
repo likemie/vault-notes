@@ -5,23 +5,28 @@ aliases:
 summary: "面向青少年与在校生开展的职业探索、升学就业指导与生涯决策教育干预项目的统称；在《可见的学习》课程领域呈现小到中等正向效应（德语版附录 d = 0.38，MetaX 收录 3 项元分析汇总 d = 0.34），早期小样本综合效应偏高而大样本追踪效应趋于温和。"
 type: concept
 domain: "curriculum"
-related_count: 0
+related_count: 5
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
 tags:
   - metax
-related_concepts: []
+related_concepts:
+  - "[[Visible Learning]]"
+  - "[[Academic Achievement]]"
 related_theories: []
-related_methods: []
+related_methods:
+  - "[[Meta-analysis]]"
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[John Hattie]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Zierer_2015_KAS]]"
 confidence: medium
 status: active
 created: 2026-10-22
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 ---

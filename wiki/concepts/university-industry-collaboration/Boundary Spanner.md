@@ -22,9 +22,9 @@ aliases:
 summary: "在异质组织、专业社群或制度系统（如学术研究与产业界、科学共同体与政策决策系统）之间充当沟通桥梁的专业角色或中介机构，通过双重语言转译、制度摩擦缓冲与多边信任建构，促进知识流动、资源对齐与跨界协同。在公共教育治理中，跨界中介者连接科学与政策两社区，在证据过剩与决策歧义性生态下以政策中介平衡公信力与行政两难。"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 79
-related_level: 7
-related_stars: "💎💎⭐"
+related_count: 84
+related_level: 8
+related_stars: "💎💎⭐⭐"
 related_color: "#ddd6fe"
 tags:
   - theme/boundary-spanning
@@ -61,6 +61,8 @@ related_concepts:
   - "[[Educational Brokerage Agency]]"
   - "[[Gatekeepers]]"
   - "[[Evidence Ecosystem]]"
+  - "[[Research Administrator]]"
+  - "[[Knowledge Management]]"
   - "[[Embedded Researcher]]"
   - "[[School Inspection]]"
   - "[[Return on Investment]]"
@@ -96,6 +98,7 @@ related_methods:
   - "[[Statistical Significance]]"
   - "[[Effect Size]]"
   - "[[Questionnaire]]"
+  - "[[Exploratory Sequential Design]]"
   - "[[Case Study]]"
 related_persons:
   - "[[Julie Nelson]]"
@@ -107,6 +110,7 @@ related_facts:
   - "[[OECD]]"
   - "[[Strengthening the Impact of Education Research Project]]"
   - "[[UNESCO]]"
+  - "[[European Competence Framework for Research Managers]]"
   - "[[Elementary Teachers' Federation of Ontario]]"
   - "[[Global Education Monitoring Report]]"
 related_arguments:
@@ -117,12 +121,13 @@ related_arguments:
   - "[[Argument_Hoffman_2025_UI_Alliances_Consortia]]"
   - "[[Argument_Revai_2022_ChangingLandscape]]"
   - "[[Argument_Hill_2022_FacilitatingActors]]"
+  - "[[Argument_Hofinghoff_Oliveira_2026_JRMA]]"
   - "[[Argument_Steiner-Khamsi_2024_UNESCO]]"
   - "[[Argument_Niemann_Martens_2018_GSP]]"
 confidence: medium
 status: draft
 created: 2026-05-27
-updated: 2026-12-03
+updated: 2026-12-07
 ---
 
 ---

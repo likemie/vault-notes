@@ -11,10 +11,10 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 50
-fact_related_level: 5
-fact_related_stars: "💎⭐⭐"
-fact_related_color: "#fecdd3"
+fact_related_count: 48
+fact_related_level: 4
+fact_related_stars: "💎⭐"
+fact_related_color: "#dcfce7"
 org_type: academic-society
 headquarters: "美国"
 established: "1956"
@@ -28,11 +28,10 @@ tags:
 related_concepts:
   - "[[International Education]]"
   - "[[Epistemology]]"
-  - "[[Document]]"
-  - "[[Paradigm]]"
   - "[[Knowledge Production]]"
   - "[[Research Universities]]"
   - "[[Academic Achievement]]"
+  - "[[Paradigm]]"
   - "[[Academic Freedom]]"
   - "[[Policy Borrowing]]"
   - "[[Disciplinary Institutionalization]]"
@@ -53,19 +52,18 @@ related_theories:
   - "[[Postmodernism]]"
   - "[[Governing at a Distance]]"
 related_methods:
-  - "[[Quantitative Research]]"
   - "[[Journal Impact Factor]]"
   - "[[Questionnaire]]"
 related_instruments: []
 related_persons:
+  - "[[William W. Brickman]]"
   - "[[George Bereday]]"
   - "[[Harold Noah]]"
   - "[[Max Eckstein]]"
   - "[[Gita Steiner-Khamsi]]"
+  - "[[Iveta Silova]]"
   - "[[Val D. Rust]]"
   - "[[Robert Cowen]]"
-  - "[[William W. Brickman]]"
-  - "[[Iveta Silova]]"
 related_facts:
   - "[[World Council of Comparative Education Societies]]"
   - "[[Economics of Education Movement]]"
@@ -80,12 +78,12 @@ related_arguments:
   - "[[Argument_Rust_2009_Reflections]]"
   - "[[Argument_Klerides_2023_CE]]"
   - "[[Argument_Cowen_2009_HistoryCreation]]"
-  - "[[Argument_Vavrus_2006_CICE]]"
   - "[[Argument_Silova_2009_EE]]"
+  - "[[Argument_Vavrus_2006_CICE]]"
 confidence: high
 status: active
 created: 2026-07-08
-updated: 2026-11-20
+updated: 2026-12-07
 ---
 
 > [!claim] 核心定位

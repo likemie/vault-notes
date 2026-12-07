@@ -7,14 +7,14 @@ aliases:
 summary: "弱势阶层学生内化的互依型文化规范与高等教育机构预设的独立型文化规范之间产生的结构性脱节，诱发生理应激、认同疏离与学业劣势"
 type: concept
 domain: "sociology-of-education"
-related_count: 13
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 9
+related_level: 0
+related_stars: "☆"
+related_color: "#e5e7eb"
 confidence: high
 status: active
 created: 2026-11-17
-updated: 2026-11-18
+updated: 2026-12-07
 tags:
   - cultural-mismatch
   - higher-education
@@ -24,25 +24,21 @@ tags:
   - region/china
   - level/higher-ed
 related_concepts:
+  - "[[Cultural Disembedding]]"
+  - "[[Cultural Capital]]"
   - "[[First-Generation College Student]]"
   - "[[Cultural Barrier]]"
-  - "[[Cultural Capital]]"
-  - "[[Cultural Disembedding]]"
   - "[[Cultural Disorientation]]"
-  - "[[Habitus]]"
   - "[[Class-Differentiated Help-Seeking]]"
   - "[[Subaltern Cultural Capital]]"
 related_theories:
   - "[[Organizational Culture]]"
 related_methods: []
 related_instruments: []
-related_persons:
-  - "[[Pierre Bourdieu]]"
-  - "[[Yajun Zheng]]"
+related_persons: []
 related_facts: []
 related_arguments:
   - "[[Argument_Zheng_2023_ShanghaiSanlian_Ch06]]"
-  - "[[Argument_Zheng_2023_ShanghaiSanlian]]"
 ---
 
 ---

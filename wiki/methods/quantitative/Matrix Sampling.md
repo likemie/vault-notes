@@ -11,7 +11,7 @@ summary: "大规模教育评估与心理测量中的试卷分本与抽样分配�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 27
+method_related_count: 26
 method_related_level: 2
 method_related_stars: "⭐⭐"
 method_related_color: "#dcfce7"
@@ -27,7 +27,6 @@ related_concepts:
   - "[[Unit of Analysis]]"
   - "[[Epistemology]]"
   - "[[Variable]]"
-  - "[[Document]]"
   - "[[Commensuration]]"
   - "[[Technical Rationality]]"
 related_theories:
@@ -59,7 +58,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-21
-updated: 2026-11-02
+updated: 2026-12-07
 ---
 
 ---

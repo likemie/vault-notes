@@ -6,9 +6,9 @@ summary: "通过汇总多项独立初级研究的效应量来综合定量证据�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 135
-method_related_level: 13
-method_related_stars: "💎💎💎💎⭐"
+method_related_count: 140
+method_related_level: 14
+method_related_stars: "💎💎💎💎⭐⭐"
 method_related_color: "#dcfce7"
 cssclasses:
   - method-manual
@@ -123,6 +123,7 @@ related_persons:
 related_facts:
   - "[[Education Endowment Foundation]]"
   - "[[EEF Teaching and Learning Toolkit]]"
+  - "[[Best Evidence Synthesis]]"
   - "[[Clearing House Unterricht]]"
   - "[[What Works Clearinghouse]]"
   - "[[Gesamtschule]]"
@@ -146,15 +147,19 @@ related_arguments:
   - "[[Argument_Liu_2026_CHBR]]"
   - "[[Argument_Park_2026_TSC]]"
   - "[[Argument_Song_Choi_2026_FPSYG]]"
+  - "[[Argument_Pant_2014_VisibleEvidence]]"
   - "[[Argument_Kalmendal_2025_PsyArXiv]]"
   - "[[Argument_Terhart_2011_JCS]]"
   - "[[Argument_Terhart_2014_HolyGrail]]"
+  - "[[Argument_Meyer_2014_InterpretingData]]"
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge]]"
   - "[[Argument_Knogler_2025_BB]]"
   - "[[Argument_Koller_2014_WhatWorks]]"
   - "[[Argument_Rolff_2014_SchoolStructure]]"
   - "[[Argument_Kremers_2014_CooperativeLearning]]"
+  - "[[Argument_Reiss_Bernhard_2014_MathematicsEducation]]"
   - "[[Argument_Zhao_2025_JIntell]]"
+  - "[[Argument_Lazonder_2016_RER]]"
   - "[[Argument_Cartiff_2021_JEP]]"
   - "[[Argument_Volmari_2025_CE]]"
 related_instruments:
@@ -163,7 +168,7 @@ related_instruments:
 confidence: high
 status: active
 created: 2026-05-01
-updated: 2026-12-04
+updated: 2026-12-07
 ---
 
 ---

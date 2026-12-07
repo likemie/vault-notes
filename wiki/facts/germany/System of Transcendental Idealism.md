@@ -10,7 +10,7 @@ subtype: event
 region: germany
 fact_region: "germany"
 fact_kind: "event"
-fact_related_count: 22
+fact_related_count: 20
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#fef3c7"
@@ -22,12 +22,10 @@ tags:
 related_concepts:
   - "[[Aesthetic Intuition]]"
   - "[[Document]]"
-  - "[[Genius]]"
   - "[[Infinite Interpretability of Art]]"
   - "[[Natural Beauty]]"
   - "[[Intellectual Intuition]]"
   - "[[New Mythology]]"
-  - "[[Poetics]]"
   - "[[Philosophical Aesthetics]]"
   - "[[Paradigm]]"
 related_theories:
@@ -51,7 +49,7 @@ related_arguments:
 confidence: high
 status: draft
 created: "2026-11-15"
-updated: 2026-11-16
+updated: 2026-12-07
 ---
 
 ---

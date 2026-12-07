@@ -4,25 +4,22 @@ aliases: ["波动性-不确定性-复杂性-模糊性", "VUCA 框架", "VUCA环�
 summary: "描述 21 世纪组织与社会环境的四维概念，分别指波动性、不确定性、复杂性和模糊性，也可作为将结构性问题个体化的治理话语工具"
 type: concept
 domain: "educational-leadership-administration"
-related_count: 12
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 9
+related_level: 0
+related_stars: "☆"
+related_color: "#e5e7eb"
 tags: ["theme/global-governance", "theme/21st-century-skills", "theme/risk", "theme/uncertainty"]
 related_concepts:
   - "[[Geopolitics of Knowledge]]"
   - "[[Discourse]]"
-  - "[[Causality]]"
-  - "[[Geopolitics]]"
-  - "[[Problematisation]]"
-  - "[[Neoliberalism]]"
   - "[[Fourth Industrial Revolution]]"
   - "[[21st Century Skills and Competencies Discourse]]"
-  - "[[Alienation]]"
+  - "[[Causality]]"
+  - "[[Problematisation]]"
+  - "[[Neoliberalism]]"
 related_theories:
   - "[[Governmentality]]"
-related_methods:
-  - "[[Single-Case Design]]"
+related_methods: []
 related_persons: []
 related_facts: []
 related_arguments:
@@ -30,7 +27,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-05-21
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---

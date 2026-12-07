@@ -7,7 +7,7 @@ aliases:
 summary: "高等教育社会学与毕业生就业力构念，由菲利普·布朗（Phillip Brown）与安东尼·赫斯凯斯（Anthony Hesketh, 2004）提出，指个体在劳动力市场选拔中，将零散的大学课外活动、实习实践与挫折经历组织并阐释为连贯且具发展潜力的个人叙事的能力，构成文凭通胀下相对就业力的核心软通货。"
 type: concept
 domain: "higher-education"
-related_count: 15
+related_count: 10
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -19,30 +19,25 @@ tags:
   - graduate-employment
   - level/higher-ed
 related_concepts:
-  - "[[Performance Capital]]"
   - "[[Economy of Experience]]"
-  - "[[Employability]]"
+  - "[[Performance Capital]]"
   - "[[Cultural Capital]]"
   - "[[Goal-Controlled Mode]]"
   - "[[Intuition-Dependent Mode]]"
-  - "[[Extracurricular Activities]]"
-  - "[[Credential Inflation]]"
-related_theories:
-  - "[[Dual Elite Career Paths]]"
-  - "[[Human Capital Theory]]"
-related_methods:
-  - "[[Case Study]]"
+  - "[[Employability]]"
+related_theories: []
+related_methods: []
 related_persons:
   - "[[Phillip Brown]]"
   - "[[Yajun Zheng]]"
-related_facts:
-  - "[[Recommendation-Based Graduate Admission System]]"
+related_facts: []
 related_arguments:
   - "[[Argument_Zheng_2023_ShanghaiSanlian_Ch04]]"
+  - "[[Argument_Zheng_2023_ShanghaiSanlian]]"
 confidence: high
 status: active
 created: 2026-11-17
-updated: 2026-11-17
+updated: 2026-12-07
 ---
 
 ---

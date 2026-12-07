@@ -15,10 +15,10 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 21
-person_related_level: 2
-person_related_stars: "⭐⭐"
-person_related_color: "#e0e7ff"
+person_related_count: 12
+person_related_level: 1
+person_related_stars: "⭐"
+person_related_color: "#dbeafe"
 born: "1714"
 died: "1762"
 lifespan: "1714–1762"
@@ -29,37 +29,28 @@ tags:
   - theme/epistemology
   - theme/rationalism
 related_concepts:
-  - "[[Philosophical Aesthetics]]"
   - "[[Sensual Cognition]]"
-  - "[[Epistemology]]"
-  - "[[Ontology]]"
+  - "[[Philosophical Aesthetics]]"
   - "[[Aesthetic Truth]]"
   - "[[Aesthetic Idea]]"
-  - "[[Philosophical Poetics]]"
-  - "[[Aesthetic Genius]]"
-  - "[[Independent Knowing]]"
-  - "[[Scientific Method]]"
-  - "[[Paradigm]]"
 related_theories: []
 related_methods: []
 related_instruments: []
 related_persons:
   - "[[Gottfried Wilhelm Leibniz]]"
-  - "[[Immanuel Kant]]"
-  - "[[Theodor Adorno]]"
   - "[[René Descartes]]"
   - "[[Moses Mendelssohn]]"
+  - "[[Immanuel Kant]]"
   - "[[Friedrich Schiller]]"
-related_facts:
-  - "[[Sturm und Drang]]"
+related_facts: []
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch01]]"
-  - "[[Argument_Hammermeister_2002_Cambridge_Ch02]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch03]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch02]]"
 confidence: high
 status: active
 created: "2026-11-14"
-updated: 2026-11-29
+updated: 2026-12-07
 ---
 
 ---

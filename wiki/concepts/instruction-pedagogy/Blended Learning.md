@@ -27,6 +27,7 @@ related_concepts:
   - "[[Lecturing]]"
   - "[[Flipped Classrooms]]"
   - "[[Paradigm]]"
+  - "[[Hybrid Pedagogy]]"
   - "[[Self-control]]"
   - "[[Scaffolding]]"
   - "[[Constructive Alignment]]"
@@ -43,15 +44,14 @@ related_concepts:
   - "[[Epistemology]]"
   - "[[Evaluative Judgement]]"
   - "[[Cultural Capital]]"
-  - "[[Variable]]"
   - "[[Dialogue in Education]]"
   - "[[Interactive Whiteboards]]"
+  - "[[Variable]]"
 related_arguments:
   - "[[Argument_Zhao_2025_JIntell]]"
-  - "[[Argument_Du_Yuan_2026_AIS]]"
   - "[[Argument_Hippach-Schneider_Rieder_2022_RCIE]]"
+  - "[[Argument_Du_Yuan_2026_AIS]]"
 related_methods:
-  - "[[Statistical Significance]]"
   - "[[Meta-analysis]]"
 confidence: high
 status: active

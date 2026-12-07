@@ -8,10 +8,10 @@ aliases:
 summary: "衡量教师准入与执业资格的静态专业指标体系，涵盖学历层级、学术成绩、执照认证及选拔排位；实证与政策批判研究表明，教师资质构成了队伍建设的基准门槛，但不等同于课堂动态教学质量，严把入口关无法直接决定一线教学规程与学生学业产出。"
 type: concept
 domain: "teacher-education"
-related_count: 10
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 8
+related_level: 0
+related_stars: "☆"
+related_color: "#e5e7eb"
 tags:
   - teacher-education
   - teacher-qualifications
@@ -20,12 +20,9 @@ tags:
 related_concepts:
   - "[[Academic Achievement]]"
   - "[[Direct Instruction]]"
-  - "[[Classroom Observation]]"
-  - "[[School Leadership]]"
   - "[[High-Performing Education Systems]]"
 related_theories: []
 related_methods:
-  - "[[Meta-analysis]]"
   - "[[Classroom Observation]]"
 related_instruments: []
 related_persons:
@@ -34,10 +31,11 @@ related_persons:
 related_facts: []
 related_arguments:
   - "[[Argument_Deng_2016_CE]]"
+  - "[[Argument_Demantowsky_Waldis_2014_HistoryEducation]]"
 confidence: high
 status: active
 created: 2026-10-22
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---

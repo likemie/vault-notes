@@ -13,10 +13,10 @@ cssclasses:
   - person-page
 nationality: venezuela
 person_region: "venezuela"
-person_related_count: 12
-person_related_level: 1
-person_related_stars: "⭐"
-person_related_color: "#dbeafe"
+person_related_count: 9
+person_related_level: 0
+person_related_stars: "☆"
+person_related_color: "#e5e7eb"
 born: 1783
 died: 1830
 lifespan: "1783–1830"
@@ -28,11 +28,8 @@ tags:
   - region/latin-america
 related_concepts:
   - "[[Creole Nationalism]]"
-  - "[[Nationalism]]"
   - "[[Uti Possidetis]]"
   - "[[Horizontal Comradeship]]"
-  - "[[Administrative Pilgrimage]]"
-  - "[[Modular Nationalism]]"
 related_theories:
   - "[[Imagined Community]]"
 related_methods: []
@@ -42,13 +39,13 @@ related_persons:
   - "[[Benedict Anderson]]"
 related_facts:
   - "[[Haitian Revolution]]"
-  - "[[Bourbon Reforms]]"
 related_arguments:
+  - "[[Argument_Anderson_2016_Verso_Ch04]]"
   - "[[Argument_Anderson_2016_Verso]]"
 confidence: high
 status: draft
 created: 2026-11-12
-updated: 2026-11-12
+updated: 2026-12-07
 ---
 
 ---

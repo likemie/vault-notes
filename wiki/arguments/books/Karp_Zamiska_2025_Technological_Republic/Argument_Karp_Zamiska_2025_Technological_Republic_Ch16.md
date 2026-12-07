@@ -11,7 +11,7 @@ title: "Argument_Karp_Zamiska_2025_Technological_Republic_Ch16"
 argument_key: "Argument_Karp_Zamiska_2025_Technological_Republic_Ch16"
 argument_display_title: "“Piety and Its Price”"
 argument_kind: "book-chapter"
-argument_related_count: 27
+argument_related_count: 26
 argument_related_level: 2
 argument_related_stars: "⭐⭐"
 argument_related_color: "#fef3c7"
@@ -42,7 +42,6 @@ related_concepts:
   - "[[Engineering Mindset]]"
   - "[[Paradigm]]"
   - "[[Red Tape]]"
-  - "[[Genius]]"
   - "[[The Sublime]]"
   - "[[Performativity]]"
   - "[[Alienation]]"
@@ -68,7 +67,7 @@ related_facts:
 confidence: high
 status: draft
 created: 2026-10-08
-updated: 2026-11-15
+updated: 2026-12-07
 ---
 ---
 

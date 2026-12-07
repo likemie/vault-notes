@@ -9,7 +9,7 @@ aliases:
 summary: "以经验观察、受控检验与假设证伪为基础的系统性探究程序；传统实证主义将其预设为贯通自然与社会的普适法则，当代科学哲学与科学教育将其重构为多元情境化的社会认识论实践，而在跨国治理中其亦被超国家机构包装为客观中立的科学决策品牌以推行去政治化协调。"
 type: concept
 domain: "educational-philosophy"
-related_count: 103
+related_count: 107
 related_level: 10
 related_stars: "💎💎💎⭐"
 related_color: "#ddd6fe"
@@ -98,6 +98,9 @@ related_instruments: []
 related_persons:
   - "[[Anthony Giddens]]"
   - "[[Andreas Kazamias]]"
+  - "[[David Berliner]]"
+  - "[[Percy Williams Bridgman]]"
+  - "[[Peter Medawar]]"
   - "[[William A. Sandoval]]"
   - "[[Jürgen Habermas]]"
   - "[[Pierre Azoulay]]"
@@ -120,6 +123,7 @@ related_arguments:
   - "[[Argument_Kelly_Licona_2018_EpistemicPractices]]"
   - "[[Argument_Grek_2009_JEdPolicy]]"
   - "[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings]]"
+  - "[[Argument_Berliner_2002_ER]]"
   - "[[Argument_Skourdoumbis_2024_AER]]"
   - "[[Argument_Wecker_2016_ZfE]]"
   - "[[Argument_Kratsios_2026_OSTP]]"
@@ -132,7 +136,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-06-13
-updated: 2026-12-05
+updated: 2026-12-07
 ---
 
 ---

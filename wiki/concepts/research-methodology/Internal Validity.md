@@ -6,7 +6,7 @@ aliases:
 summary: "研究对某一特定事件、问题或数据集的解释实际上能为数据所支撑的程度，在量化研究中关乎因果推断的可信性，在质性研究中转化为可信性、真实性和可确认性等标准"
 type: concept
 domain: "research-methodology"
-related_count: 60
+related_count: 61
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -73,6 +73,7 @@ related_arguments:
   - "[[Argument_Rickinson_2022_EducRes]]"
   - "[[Argument_Wang_Barabasi_2021_Cambridge_Unit11]]"
   - "[[Argument_Wang_Barabasi_2021_Cambridge]]"
+  - "[[Argument_Cowen_2015_CHESS]]"
 related_theories:
   - "[[Quality Use of Research Evidence Framework]]"
 related_persons:
@@ -81,7 +82,7 @@ related_persons:
   - "[[Albert-László Barabási]]"
 status: draft
 created: 2026-05-31
-updated: 2026-11-11
+updated: 2026-12-07
 ---
 
 ---

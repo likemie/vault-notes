@@ -11,10 +11,10 @@ cssclasses:
   - person-page
 nationality: "haiti"
 person_region: "haiti"
-person_related_count: 12
-person_related_level: 1
-person_related_stars: "⭐"
-person_related_color: "#dbeafe"
+person_related_count: 7
+person_related_level: 0
+person_related_stars: "☆"
+person_related_color: "#e5e7eb"
 born: "1770"
 died: "1818"
 lifespan: "1770–1818"
@@ -29,26 +29,21 @@ tags:
 related_concepts:
   - "[[Political Baptism of the Lower Classes]]"
   - "[[Creole Nationalism]]"
-  - "[[Horizontal Comradeship]]"
-related_theories:
-  - "[[Imagined Community]]"
+related_theories: []
 related_methods: []
 related_instruments: []
 related_persons:
   - "[[Simón Bolívar]]"
-  - "[[Benedict Anderson]]"
   - "[[Thomas Jefferson]]"
+  - "[[Benedict Anderson]]"
 related_facts:
   - "[[Haitian Revolution]]"
-  - "[[Royal Decree on Slaves 1789]]"
-  - "[[Dunmore's Proclamation]]"
 related_arguments:
   - "[[Argument_Anderson_2016_Verso_Ch04]]"
-  - "[[Argument_Anderson_2016_Verso]]"
 confidence: high
 status: draft
 created: 2026-11-13
-updated: 2026-11-13
+updated: 2026-12-07
 ---
 
 ---

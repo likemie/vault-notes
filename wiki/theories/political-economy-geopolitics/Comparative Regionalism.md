@@ -27,6 +27,7 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Institutional Mimesis]]"
   - "[[Recontextualization]]"
+  - "[[Networked Regionalism]]"
   - "[[Bologna Process Export Thesis]]"
   - "[[Falsification]]"
   - "[[Habitus]]"
@@ -35,7 +36,6 @@ related_concepts:
   - "[[Heterogeneity]]"
   - "[[Research Question]]"
   - "[[Commensuration]]"
-  - "[[Networked Regionalism]]"
 related_theories:
   - "[[Wight's Three Traditions of International Theory]]"
   - "[[Historical Institutionalism]]"

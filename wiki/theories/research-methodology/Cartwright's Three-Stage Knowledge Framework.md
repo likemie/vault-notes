@@ -6,10 +6,10 @@ aliases:
 summary: "由卡特赖特与门罗提出的因果外推三阶段知识模型，区隔在某处有效、能力判断与对我们有效三个层级，阐明将随机对照试验平均效应转化为本地实践决策必须依托因果机制与支持因素分析。"
 type: theory
 theory_field: "research-methodology"
-theory_related_count: 22
-theory_related_level: 2
-theory_related_stars: "⭐⭐"
-theory_related_color: "#e0e7ff"
+theory_related_count: 16
+theory_related_level: 1
+theory_related_stars: "⭐"
+theory_related_color: "#dbeafe"
 tags:
   - rct
   - causal-inference
@@ -17,27 +17,21 @@ tags:
   - external-validity
   - paradigm/scientific-realism
 related_concepts:
-  - "[[Class Size]]"
   - "[[Evidence-Based Policy-Making]]"
-  - "[[Evidence-Based Education]]"
-  - "[[Paradigm]]"
   - "[[Epistemology]]"
-  - "[[Positivism]]"
-  - "[[Professional Judgment]]"
-  - "[[Programme Fidelity vs Adaptation]]"
   - "[[External Validity]]"
+  - "[[Evidence-Based Education]]"
   - "[[Causality]]"
   - "[[Heterogeneity]]"
+  - "[[Class Size]]"
   - "[[Implementation Fidelity]]"
+  - "[[Programme Fidelity vs Adaptation]]"
   - "[[Local Knowledge in Evidence-Based Policy]]"
 related_theories:
   - "[[Tullock's Bureaucracy Theory]]"
 related_methods:
   - "[[Randomised Controlled Trials]]"
   - "[[Random Assignment]]"
-  - "[[Case Study]]"
-  - "[[Philosophical Analysis in Education]]"
-  - "[[Sample Size Determination]]"
   - "[[Multi-Arm Trial]]"
 related_persons: []
 related_facts: []

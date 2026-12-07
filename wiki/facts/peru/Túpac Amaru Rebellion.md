@@ -11,7 +11,7 @@ subtype: event
 region: peru
 fact_region: "peru"
 fact_kind: "event"
-fact_related_count: 8
+fact_related_count: 6
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#fef3c7"
@@ -24,7 +24,6 @@ tags:
   - region/latin-america
 related_concepts:
   - "[[Creole Nationalism]]"
-  - "[[Nationalism]]"
   - "[[Horizontal Comradeship]]"
 related_theories:
   - "[[Imagined Community]]"
@@ -32,7 +31,6 @@ related_methods: []
 related_instruments: []
 related_persons:
   - "[[Tom Nairn]]"
-  - "[[Benedict Anderson]]"
 related_facts:
   - "[[Bourbon Reforms]]"
 related_arguments:
@@ -40,7 +38,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-12
-updated: 2026-11-12
+updated: 2026-12-07
 ---
 
 ---

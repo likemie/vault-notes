@@ -9,10 +9,10 @@ aliases:
 summary: "学习者在信息加工、理解建构与任务解决过程中为达成特定学习目标而采取的有意识、有计划的心智操作与行为规程；涵盖复述、精细加工、组织等认知策略，计划、监控与调节等元认知策略，以及资源管理与同伴互助策略。"
 type: concept
 domain: "learning-science-cognitive-science"
-related_count: 15
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 25
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - learning-science
   - cognitive-science
@@ -23,27 +23,37 @@ tags:
 related_concepts:
   - "[[Concept Mapping]]"
   - "[[Peer Assessment]]"
+  - "[[Individualised Instruction]]"
+  - "[[Scaffolding]]"
+  - "[[Cooperative Learning]]"
+  - "[[Reciprocal Teaching]]"
+  - "[[Jigsaw]]"
   - "[[Metacognition]]"
   - "[[Self-Regulated Learning]]"
   - "[[Co-regulated Learning]]"
   - "[[Surface and Deep Learning]]"
   - "[[High-Stakes Testing]]"
   - "[[Teaching for Understanding]]"
+  - "[[Visible Learning]]"
 related_theories: []
 related_methods: []
 related_persons:
+  - "[[Hilbert Meyer]]"
   - "[[John Hattie]]"
   - "[[Ewald Terhart]]"
 related_arguments:
   - "[[Argument_Hogan_2013_ROE]]"
+  - "[[Argument_Meyer_2014_InterpretingData]]"
+  - "[[Argument_Kremers_2014_CooperativeLearning]]"
+  - "[[Argument_Terhart_2014_HolyGrail]]"
+  - "[[Argument_Demantowsky_Waldis_2014_HistoryEducation]]"
   - "[[Argument_Li_2012_Cambridge]]"
   - "[[Argument_Greene_2018_JEP]]"
   - "[[Argument_Cartiff_2021_JEP]]"
-  - "[[Argument_Terhart_2014_HolyGrail]]"
 confidence: high
 status: active
 created: 2026-10-22
-updated: 2026-11-28
+updated: 2026-12-07
 ---
 
 > [!def] Learning Strategies

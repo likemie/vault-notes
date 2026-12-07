@@ -8,7 +8,7 @@ aliases:
 summary: "康德哲学美学范畴，指个别直观形象中完全切合最高完满性概念的感性显现；康德断言唯有人体因在自身内部拥有道德目的而成为美的唯一理想，从而在依附美与至高审美价值之间建立起跨越形式与伦理的枢纽。"
 type: concept
 domain: "educational-philosophy"
-related_count: 11
+related_count: 10
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -17,11 +17,10 @@ tags:
   - theme/enlightenment
   - theme/ethics
 related_concepts:
-  - "[[Adherent Beauty]]"
   - "[[Free Beauty]]"
+  - "[[Adherent Beauty]]"
   - "[[Judgment of Taste]]"
   - "[[Aesthetic Idea]]"
-  - "[[Philosophical Aesthetics]]"
   - "[[Sittlichkeit]]"
 related_theories: []
 related_methods: []
@@ -37,7 +36,7 @@ related_arguments:
 confidence: high
 status: draft
 created: "2026-11-24"
-updated: 2026-11-24
+updated: 2026-12-07
 ---
 
 ---

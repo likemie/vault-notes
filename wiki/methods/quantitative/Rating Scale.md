@@ -22,20 +22,20 @@ tags:
   - source/textbook
 related_concepts:
   - "[[Unit of Analysis]]"
+  - "[[Research Tool]]"
   - "[[Epistemology]]"
   - "[[Construct]]"
-  - "[[Research Tool]]"
   - "[[Reliability]]"
   - "[[Halo Effect]]"
 related_methods:
   - "[[Questionnaire]]"
+  - "[[Structured Observation]]"
   - "[[Likert Scale]]"
   - "[[Semantic Differential]]"
+  - "[[Pilot Testing]]"
+  - "[[Inter-Rater Reliability]]"
   - "[[Survey Research]]"
   - "[[Causal Modeling]]"
-  - "[[Pilot Testing]]"
-  - "[[Structured Observation]]"
-  - "[[Inter-Rater Reliability]]"
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch20]]"
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch23]]"

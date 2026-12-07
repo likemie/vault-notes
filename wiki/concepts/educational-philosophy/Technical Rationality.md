@@ -10,7 +10,7 @@ aliases:
 summary: "将专业实践与教育治理窄化为手段-目的因果计算与去情境化技术控制的实证主义模型；在微观教学中剥夺教师专业判断，在宏观政策与比较教育中将教育退化为劳动力技能规训并侵蚀全人教化"
 type: concept
 domain: "educational-philosophy"
-related_count: 157
+related_count: 155
 related_level: 15
 related_stars: "💎💎💎💎💎"
 related_color: "#ddd6fe"
@@ -95,12 +95,10 @@ related_concepts:
   - "[[Mutual Learning]]"
   - "[[Tacit Knowledge]]"
   - "[[Output-Oriented Governance]]"
-  - "[[Concept Mapping]]"
-  - "[[Deductive Rationality]]"
-  - "[[Classroom Debate]]"
   - "[[Effective Teaching]]"
   - "[[Causality]]"
   - "[[Champ]]"
+  - "[[Classroom Debate]]"
   - "[[School Inspection]]"
   - "[[Evidence-Based Policy-Making]]"
 related_theories:
@@ -187,7 +185,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-03
-updated: 2026-11-21
+updated: 2026-12-07
 ---
 
 ---

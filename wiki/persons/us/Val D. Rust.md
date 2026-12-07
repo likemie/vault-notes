@@ -11,10 +11,10 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 42
-person_related_level: 4
-person_related_stars: "💎⭐"
-person_related_color: "#fce7f3"
+person_related_count: 28
+person_related_level: 2
+person_related_stars: "⭐⭐"
+person_related_color: "#e0e7ff"
 born: "1934"
 lifespan: "1934–至今"
 tags:
@@ -23,34 +23,22 @@ tags:
   - theme/educational-borrowing
   - region/us
 related_concepts:
-  - "[[International Education]]"
   - "[[Paradigm]]"
   - "[[Influences Across Cultures]]"
   - "[[Multiplist]]"
-  - "[[Champ]]"
   - "[[Intercultural Education]]"
+  - "[[International Education]]"
   - "[[Epistemology]]"
   - "[[Document]]"
   - "[[Policy Borrowing]]"
   - "[[Theoretical Perspective]]"
-  - "[[Postpositivism]]"
-  - "[[State Educational Sovereignty]]"
-  - "[[Early-Career Researchers]]"
-  - "[[Critical Pedagogy]]"
   - "[[Academic Freedom]]"
-  - "[[Neoliberalism]]"
-  - "[[Commensuration]]"
 related_theories:
   - "[[Pluralism]]"
   - "[[Typology of Educational Responses to Globalization]]"
   - "[[Structural Functionalism]]"
-  - "[[Modernization Theory]]"
-  - "[[Critical Theory]]"
-  - "[[Dependency Theory]]"
 related_methods:
   - "[[Ethnography]]"
-  - "[[Questionnaire]]"
-  - "[[Case Study]]"
 related_instruments: []
 related_persons:
   - "[[Claude A. Eggertsen]]"
@@ -63,8 +51,6 @@ related_persons:
 related_facts:
   - "[[Comparative and International Education Society]]"
   - "[[Research Strategies in Comparative Education]]"
-  - "[[World Bank]]"
-  - "[[International Monetary Fund]]"
   - "[[UNESCO]]"
   - "[[Education for All]]"
   - "[[World Council of Comparative Education Societies]]"
@@ -74,7 +60,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-29
-updated: 2026-11-20
+updated: 2026-12-07
 ---
 
 ---

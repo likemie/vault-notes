@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 13
+person_related_count: 12
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -30,21 +30,20 @@ related_methods: []
 related_instruments: []
 related_persons:
   - "[[Moses Mendelssohn]]"
-  - "[[Plato]]"
+  - "[[Immanuel Kant]]"
   - "[[Friedrich Wilhelm Joseph Schelling]]"
   - "[[Karl Wilhelm Ferdinand Solger]]"
   - "[[Georg Lukács]]"
-  - "[[Immanuel Kant]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch01]]"
-  - "[[Argument_Hammermeister_2002_Cambridge_Ch02]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch04]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch08]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch02]]"
 confidence: high
 status: active
 created: "2026-11-15"
-updated: 2026-11-24
+updated: 2026-12-07
 ---
 
 ---

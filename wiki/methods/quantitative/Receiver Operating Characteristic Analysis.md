@@ -10,7 +10,7 @@ summary: "源自信号检测论与机器学习、用于评估量化指标与分�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 15
+method_related_count: 17
 method_related_level: 1
 method_related_stars: "⭐"
 method_related_color: "#dcfce7"
@@ -44,10 +44,12 @@ related_persons:
 related_facts: []
 related_arguments:
   - "[[Argument_Wang_Barabasi_2021_Cambridge_Unit03]]"
+  - "[[Argument_Sinatra_2016_Science]]"
+  - "[[Argument_Wang_Barabasi_2021_Cambridge_Unit10]]"
 confidence: high
 status: active
 created: "2026-10-30"
-updated: 2026-11-01
+updated: 2026-12-07
 ---
 
 ---

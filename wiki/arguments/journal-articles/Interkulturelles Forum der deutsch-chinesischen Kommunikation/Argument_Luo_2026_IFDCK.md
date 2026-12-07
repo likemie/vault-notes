@@ -22,38 +22,40 @@ tags:
   - germany
 related_concepts:
   - "[[China Competence]]"
-  - "[[Knowledge Diplomacy]]"
-  - "[[Educational Diplomacy]]"
-  - "[[Academic Freedom]]"
-  - "[[Academic Risk Aversion]]"
   - "[[De-risking]]"
-  - "[[Research Security]]"
+  - "[[Academic Freedom]]"
   - "[[Dual-Use Technology]]"
-related_theories: []
+  - "[[University-Industry Collaboration]]"
+  - "[[Research Security]]"
+related_theories:
+  - "[[Creative Problem Solving]]"
 related_methods:
   - "[[Qualitative Content Analysis]]"
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Steven Stahl]]"
 related_facts:
-  - "[[Federal Ministry of Education and Research]]"
-  - "[[China Strategy of the Federal Government]]"
   - "[[German Academic Exchange Service]]"
-  - "[[Federal Office for Economic Affairs and Export Control]]"
+  - "[[China Strategy of the Federal Government]]"
   - "[[Confucius Institute]]"
-related_arguments: []
+  - "[[Chartered College of Teaching]]"
+  - "[[Max Planck Society]]"
+  - "[[Federal Office for Economic Affairs and Export Control]]"
+related_arguments:
+  - "[[Argument_Liu_2025_IndHE]]"
 sources:
   - "[[sources/Luo_2026_IFDCK/Luo_2026_IFDCK|Luo_2026_IFDCK]]"
 part_of:
 status: draft
 created: 2026-11-20
-updated: 2026-11-20
+updated: 2026-12-07
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Luo_2026_IFDCK"
 argument_key: "Argument_Luo_2026_IFDCK"
 argument_display_title: "From cooperation to de-risking: The making of “China Competence” in Germany’s policy transformation (2015–2024)"
 argument_kind: "journal-article"
-argument_related_count: 14
+argument_related_count: 16
 argument_related_level: 1
 argument_related_stars: "⭐"
 argument_related_color: "#dbeafe"

@@ -8,7 +8,7 @@ aliases:
 summary: "18世纪北美印刷资本主义萌生期出现的新型职业主体与公共传播枢纽，兼具工匠印刷业主与报纸主笔双重身份。安德森通过本杰明·富兰克林等典型个案，揭示其与地方邮政局长结盟并以在地化报纸为载体，将孤立市场与行政日常编织为横向想象共同体的微观社会学机制"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 8
+related_count: 7
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -27,15 +27,14 @@ related_theories:
   - "[[Imagined Community]]"
 related_methods: []
 related_instruments: []
-related_persons:
-  - "[[Benedict Anderson]]"
+related_persons: []
 related_facts: []
 related_arguments:
   - "[[Argument_Anderson_2016_Verso_Ch04]]"
 confidence: high
 status: draft
 created: 2026-11-12
-updated: 2026-11-12
+updated: 2026-12-07
 ---
 
 ---

@@ -7,10 +7,10 @@ aliases:
 summary: "由 Hodkinson 和 Sparkes (1997) 创立的社会学生涯决策理论，整合布迪厄习性与场域概念，阐释个体职业选择是嵌入于阶层习性、受场域资源制约并在转折点与常规路径中动态重构的实用主义决策。"
 type: theory
 theory_field: "sociology-of-education"
-theory_related_count: 10
-theory_related_level: 1
-theory_related_stars: "⭐"
-theory_related_color: "#dbeafe"
+theory_related_count: 4
+theory_related_level: 0
+theory_related_stars: "☆"
+theory_related_color: "#e5e7eb"
 tags:
   - theory/sociology-of-education
   - career-decision
@@ -18,25 +18,19 @@ tags:
   - higher-education
 related_concepts:
   - "[[Habitus]]"
-  - "[[Cultural Capital]]"
-  - "[[School Choice]]"
-related_theories:
-  - "[[College Process Model]]"
-  - "[[Rational Action Theory]]"
-  - "[[Culture as Toolkit]]"
-related_methods:
-  - "[[In-depth Interview]]"
-  - "[[Case Study]]"
+related_theories: []
+related_methods: []
 related_instruments: []
 related_persons:
-  - "[[Pierre Bourdieu]]"
+  - "[[Yajun Zheng]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Zheng_2023_ShanghaiSanlian_Ch02]]"
+  - "[[Argument_Zheng_2023_ShanghaiSanlian]]"
 confidence: high
 status: draft
 created: 2026-11-17
-updated: 2026-11-17
+updated: 2026-12-07
 ---
 
 ---

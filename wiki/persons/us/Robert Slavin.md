@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 45
+person_related_count: 44
 person_related_level: 4
 person_related_stars: "💎⭐"
 person_related_color: "#fce7f3"
@@ -38,7 +38,6 @@ related_concepts:
   - "[[Chain of Evidence]]"
   - "[[Paradigm]]"
   - "[[Developer-Made Measures]]"
-  - "[[Philosophical Aesthetics]]"
   - "[[Neoliberalism]]"
   - "[[Phronesis]]"
   - "[[Cognitive Deskilling]]"
@@ -81,7 +80,7 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-05-01'
-updated: 2026-12-04
+updated: 2026-12-07
 ---
 
 ---

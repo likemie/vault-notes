@@ -9,10 +9,10 @@ aliases:
 summary: "鲍姆加登哲学美学中的核心奠基概念；指感知、想象与情感等低级认识机能复合体具备与高级逻辑理性相平行的内在自律性、联想律与感性认知秩序，为美学作为一门独立哲学科学确立了学科合法性。"
 type: concept
 domain: "educational-philosophy"
-related_count: 11
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 8
+related_level: 0
+related_stars: "☆"
+related_color: "#e5e7eb"
 tags:
   - concept/educational-philosophy
   - field/philosophy
@@ -23,23 +23,20 @@ related_concepts:
   - "[[Sensual Cognition]]"
   - "[[Philosophical Aesthetics]]"
   - "[[Aesthetic Education]]"
-  - "[[Regelpoetik]]"
 related_theories:
   - "[[Logico-Ontological Equivalence]]"
 related_methods: []
 related_instruments: []
 related_persons:
   - "[[Alexander Gottlieb Baumgarten]]"
-  - "[[Christian Wolff]]"
   - "[[Moses Mendelssohn]]"
-  - "[[Immanuel Kant]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch01]]"
 confidence: high
 status: active
 created: 2026-11-23
-updated: 2026-11-23
+updated: 2026-12-07
 ---
 
 ---

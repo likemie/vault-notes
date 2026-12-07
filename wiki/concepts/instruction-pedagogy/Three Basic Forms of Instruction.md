@@ -10,7 +10,7 @@ aliases:
 summary: "希尔伯特·迈耶与瓦尔特-拉格尔提出的一般教学论课堂组织构念，将直接教学、合作教学与个别化教学确立为并列互补的三类基本教学形式，主张在学校发展中追求三分均等与按形式配套学习脚手架。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 24
+related_count: 22
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -26,7 +26,6 @@ related_concepts:
   - "[[Scaffolding]]"
   - "[[Metacognition]]"
   - "[[Cooperative Learning]]"
-  - "[[Alienation]]"
   - "[[Formative Assessment]]"
   - "[[Reciprocal Teaching]]"
   - "[[Learning Strategies]]"
@@ -42,7 +41,6 @@ related_theories:
   - "[[Three Basic Dimensions of Teaching Quality]]"
 related_methods:
   - "[[Effect Size]]"
-  - "[[Reinforcement Learning]]"
 related_instruments: []
 related_persons:
   - "[[Hilbert Meyer]]"
@@ -53,7 +51,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-12-02
-updated: 2026-12-02
+updated: 2026-12-07
 ---
 
 > [!def] Three Basic Forms of Instruction

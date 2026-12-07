@@ -12,9 +12,9 @@ subtype: policy
 region: china
 fact_region: "china"
 fact_kind: "policy"
-fact_related_count: 9
-fact_related_level: 0
-fact_related_stars: "☆"
+fact_related_count: 10
+fact_related_level: 1
+fact_related_stars: "⭐"
 fact_related_color: "#dbeafe"
 issuing_organization: '原国家教育委员会'
 tags:
@@ -24,8 +24,8 @@ tags:
   - level/higher-ed
 related_concepts:
   - "[[Credential Inflation]]"
-  - "[[Cultural Capital]]"
   - "[[Economy of Experience]]"
+  - "[[Cultural Capital]]"
   - "[[Academic Engagement]]"
 related_theories:
   - "[[Dual Elite Career Paths]]"
@@ -36,11 +36,12 @@ related_facts:
   - "[[Recommendation-Based Graduate Admission System]]"
   - "[[Gaokao]]"
 related_arguments:
+  - "[[Argument_Zheng_2023_ShanghaiSanlian_Ch01]]"
   - "[[Argument_Zheng_2023_ShanghaiSanlian]]"
 confidence: high
 status: active
 created: '2026-05-08'
-updated: 2026-11-17
+updated: 2026-12-07
 ---
 
 ---

@@ -7,10 +7,10 @@ aliases:
 summary: "谢林围绕绝对者的艺术显现建构的哲学美学体系，前期在《先验唯心论体系》中将艺术确立为哲学的唯一永恒工具与文献，中期在《艺术哲学》中转向新柏拉图主义理念美学并让艺术重归哲学概念阐释之下。"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 28
-theory_related_level: 2
-theory_related_stars: "⭐⭐"
-theory_related_color: "#e0e7ff"
+theory_related_count: 30
+theory_related_level: 3
+theory_related_stars: "💎"
+theory_related_color: "#ede9fe"
 tags:
   - field/philosophy
   - field/educational-philosophy
@@ -26,7 +26,6 @@ related_concepts:
   - "[[Intellectual Intuition]]"
   - "[[Document]]"
   - "[[New Mythology]]"
-  - "[[Genius]]"
   - "[[The Sublime]]"
   - "[[Mimesis]]"
   - "[[Creativity]]"
@@ -43,16 +42,19 @@ related_persons:
   - "[[Friedrich Wilhelm Joseph Schelling]]"
   - "[[Baruch Spinoza]]"
   - "[[Johann Georg Hamann]]"
+  - "[[Martin Heidegger]]"
+  - "[[Hans-Georg Gadamer]]"
   - "[[Manfred Frank]]"
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch04]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch09]]"
   - "[[Argument_Hammermeister_2002_Cambridge]]"
 related_facts:
   - "[[Jena Romantics]]"
 confidence: high
 status: draft
 created: "2026-11-15"
-updated: 2026-11-16
+updated: 2026-12-07
 ---
 
 ---

@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 16
+person_related_count: 13
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -24,31 +24,28 @@ tags:
   - theme/political-economy
 related_concepts:
   - "[[Absolute Spirit]]"
-  - "[[Document]]"
-  - "[[Paradigm]]"
   - "[[Alienation]]"
   - "[[Praxis]]"
 related_theories:
   - "[[Hegel's Aesthetics]]"
   - "[[Critical Theory]]"
-related_methods:
-  - "[[Philosophical Analysis in Education]]"
+related_methods: []
 related_instruments: []
 related_persons:
   - "[[Georg Wilhelm Friedrich Hegel]]"
   - "[[Hans-Georg Gadamer]]"
-  - "[[Theodor Adorno]]"
-  - "[[Max Horkheimer]]"
   - "[[Georg Lukács]]"
+  - "[[Theodor Adorno]]"
 related_facts: []
 related_arguments:
-  - "[[Argument_Hammermeister_2002_Cambridge_Ch01]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch05]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch01]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch08]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch10]]"
 confidence: high
 status: active
 created: "2026-11-15"
-updated: 2026-11-21
+updated: 2026-12-07
 ---
 
 ---

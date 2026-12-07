@@ -13,9 +13,9 @@ subtype: policy
 region: austria
 fact_region: "austria"
 fact_kind: "policy"
-fact_related_count: 11
-fact_related_level: 1
-fact_related_stars: "⭐"
+fact_related_count: 6
+fact_related_level: 0
+fact_related_stars: "☆"
 fact_related_color: "#dbeafe"
 issuing_organization: "Habsburg Monarchy"
 tags:
@@ -28,23 +28,18 @@ related_concepts:
   - "[[Print-Language]]"
   - "[[Truth-Language]]"
   - "[[Bureaucracy]]"
-  - "[[Nationalism]]"
-related_theories:
-  - "[[Imagined Community]]"
-related_methods:
-  - "[[Historical-Comparative Method]]"
+related_theories: []
+related_methods: []
 related_instruments: []
 related_persons:
   - "[[Benedict Anderson]]"
-  - "[[Hugh Seton-Watson]]"
-  - "[[Josef Dobrovský]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Anderson_2016_Verso_Ch05]]"
 confidence: high
 status: active
 created: 2026-11-13
-updated: 2026-11-13
+updated: 2026-12-07
 ---
 
 ---

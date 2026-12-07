@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 12
+person_related_count: 11
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -30,7 +30,6 @@ related_concepts:
   - "[[Progressive Education]]"
   - "[[Inquiry-Based Learning]]"
   - "[[Direct Instruction]]"
-  - "[[Epistemology]]"
   - "[[Silver-Bullet Fallacy]]"
 related_theories:
   - "[[Cuban's Curriculum Change Theory]]"
@@ -47,7 +46,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-05-01
-updated: 2026-11-18
+updated: 2026-12-07
 ---
 
 ---

@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 21
+person_related_count: 20
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -32,7 +32,6 @@ related_concepts:
   - "[[Epistemic Ascent]]"
   - "[[Socioeconomic Status]]"
   - "[[Determinism]]"
-  - "[[Document]]"
 related_theories:
   - "[[Institutional Isomorphism]]"
   - "[[Theory of Mind]]"
@@ -55,7 +54,7 @@ related_arguments:
 confidence: high
 status: stable
 created: 2026-09-26
-updated: 2026-11-02
+updated: 2026-12-07
 ---
 
 ---

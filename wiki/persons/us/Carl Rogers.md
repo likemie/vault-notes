@@ -11,10 +11,10 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 20
-person_related_level: 2
-person_related_stars: "⭐⭐"
-person_related_color: "#e0e7ff"
+person_related_count: 19
+person_related_level: 1
+person_related_stars: "⭐"
+person_related_color: "#dbeafe"
 born: "1902"
 died: "1987"
 lifespan: "1902–1987"
@@ -31,9 +31,9 @@ related_concepts:
   - "[[Voluntarism]]"
   - "[[Paradigm]]"
   - "[[Whole Person Education]]"
+  - "[[Student-Teacher Relationship]]"
   - "[[Ontology]]"
   - "[[Anthropomorphic Model]]"
-  - "[[Student-Teacher Relationship]]"
 related_theories:
   - "[[Behaviorism]]"
   - "[[Phenomenology]]"
@@ -45,7 +45,6 @@ related_persons:
   - "[[B. F. Skinner]]"
   - "[[Abraham Maslow]]"
   - "[[Rom Harré]]"
-  - "[[John Hattie]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01]]"
@@ -53,7 +52,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-09
-updated: 2026-11-24
+updated: 2026-12-07
 ---
 
 ---

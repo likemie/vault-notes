@@ -5,24 +5,30 @@ aliases:
 summary: "学校在正式课程或课外拓展中组织的视觉艺术、音乐、戏剧与舞蹈等艺术教育与审美参与项目；在《可见的学习》（德语版 d = 0.35，MetaX 汇总 d = 0.23）与 EEF 教与学工具包（+3 个月，极低成本，中等证据）中均呈现小到中等正向学业迁移效应。"
 type: concept
 domain: "curriculum"
-related_count: 0
+related_count: 6
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
 tags:
   - metax
   - eef
-related_concepts: []
+related_concepts:
+  - "[[Visible Learning]]"
+  - "[[Creativity]]"
+  - "[[Academic Achievement]]"
 related_theories: []
-related_methods: []
+related_methods:
+  - "[[Meta-analysis]]"
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[John Hattie]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Zierer_2015_KAS]]"
 confidence: medium
 status: active
 created: 2026-10-22
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 ---

@@ -13,7 +13,7 @@ aliases:
 summary: "彼得·A·霍尔与戴维·索斯基斯于2001年提出的比较政治经济学经典分析框架；以企业为核心协调主体，将发达资本主义划分为自由市场经济体（LMEs）与协调型市场经济体（CMEs），强调金融、劳资、职业培训与公司治理间的跨领域制度互补性；施特雷克与希伦等学者后续批判其功能主义与超稳定假定，揭示两类体制在制度互补性遮蔽下共同走向渐进自由化的演化轨迹。"
 type: theory
 theory_field: "political-economy-geopolitics"
-theory_related_count: 35
+theory_related_count: 34
 theory_related_level: 3
 theory_related_stars: "💎"
 theory_related_color: "#ede9fe"
@@ -38,7 +38,6 @@ related_concepts:
   - "[[Research Question]]"
   - "[[University-Industry Collaboration]]"
   - "[[Causal Over-determination]]"
-  - "[[Knowledge Production]]"
 related_theories:
   - "[[Historical Institutionalism]]"
   - "[[Theory of Gradual Institutional Change]]"
@@ -49,7 +48,6 @@ related_theories:
 related_methods:
   - "[[Analytic Framework]]"
   - "[[In-depth Interview]]"
-  - "[[Historical-Comparative Method]]"
 related_instruments: []
 related_persons:
   - "[[Peter A. Hall]]"
@@ -62,12 +60,13 @@ related_facts:
 related_arguments:
   - "[[Argument_Hartmann_2022_CorporateEducation]]"
   - "[[Argument_Streeck_Thelen_2005_OUP]]"
-  - "[[Argument_Schulze-Cleven_2017_HE]]"
   - "[[Argument_Thelen_2007_RegGov]]"
+  - "[[Argument_Schulze-Cleven_2017_HE]]"
+  - "[[Argument_Hippach-Schneider_Rieder_2022_RCIE]]"
 confidence: high
 status: active
 created: 2026-05-18
-updated: 2026-11-21
+updated: 2026-12-07
 ---
 
 ---

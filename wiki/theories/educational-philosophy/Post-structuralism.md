@@ -4,10 +4,10 @@ aliases: [后结构主义, post-structuralist, poststructuralism]
 summary: "对结构功能主义决定论的反驳，强调个体能动性与内在矛盾主体，将数据与人工制品视为表演性话语与文本，主张通过解构揭示多重意义层次与意义特权化机制。"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 32
-theory_related_level: 3
-theory_related_stars: "💎"
-theory_related_color: "#ede9fe"
+theory_related_count: 13
+theory_related_level: 1
+theory_related_stars: "⭐"
+theory_related_color: "#dbeafe"
 domain: "research-methodology"
 related_count: 29
 related_level: 2
@@ -15,46 +15,27 @@ related_stars: "⭐⭐"
 related_color: "#99f6e4"
 tags: [paradigm/poststructural, theme/epistemology, theme/research-philosophy]
 related_concepts:
-  - "[[Determinism]]"
-  - "[[Artefact]]"
-  - "[[Performativity]]"
   - "[[Discourse]]"
-  - "[[Reflective Thinking]]"
-  - "[[Grand Theory]]"
-  - "[[Ontology]]"
-  - "[[Disciplina and Doctrina]]"
-  - "[[Alienation]]"
-  - "[[Open-Mindedness]]"
-  - "[[Institutional Layering]]"
-  - "[[Knowledge Production]]"
-  - "[[Nomothetic]]"
-  - "[[Epistemology]]"
-  - "[[Empiricism]]"
-  - "[[Reflexivity]]"
-  - "[[Document]]"
-  - "[[Heterogeneity]]"
-  - "[[Paradigm]]"
+  - "[[Performativity]]"
+  - "[[Artefact]]"
   - "[[Interpretive Paradigm]]"
   - "[[Dialogue in Education]]"
-  - "[[Emergence]]"
+  - "[[Reflexivity]]"
 related_theories:
-  - "[[Structural Functionalism]]"
+  - "[[Critical Realism]]"
   - "[[Postmodernism]]"
   - "[[Critical Theory]]"
   - "[[Complexity Theory]]"
-  - "[[Critical Realism]]"
 related_persons:
   - "[[Jürgen Habermas]]"
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01]]"
 related_methods:
-  - "[[Qualitative Interview]]"
-  - "[[Qualitative Observation]]"
   - "[[Discourse Analysis]]"
 confidence: high
 status: active
 created: 2026-06-14
-updated: 2026-11-16
+updated: 2026-12-07
 ---
 
 ---

@@ -7,25 +7,38 @@ aliases:
 summary: "海德格尔以“存在真理的自行置入作品”为核心重构艺术哲学，拒斥传统主体主义美学与物性本体论，将艺术界定为世界与大地争执中的历史性真理事件。"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 0
-theory_related_level: 0
-theory_related_stars: "☆"
-theory_related_color: "#e5e7eb"
+theory_related_count: 13
+theory_related_level: 1
+theory_related_stars: "⭐"
+theory_related_color: "#dbeafe"
 tags:
   - field/educational-philosophy
   - theme/aesthetics
   - theme/phenomenology
-related_concepts: []
-related_theories: []
+related_concepts:
+  - "[[World and Earth]]"
+  - "[[Aesthetic Nondifferentiation]]"
+  - "[[Mimesis]]"
+  - "[[Paradigm]]"
+related_theories:
+  - "[[Schelling's Aesthetics]]"
+  - "[[Hegel's Aesthetics]]"
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Friedrich Nietzsche]]"
+  - "[[Edmund Husserl]]"
+  - "[[Friedrich Hölderlin]]"
+  - "[[Friedrich Wilhelm Joseph Schelling]]"
+  - "[[Immanuel Kant]]"
+  - "[[Thomas Kuhn]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch09]]"
 confidence: high
 status: draft
 created: "2026-11-16"
-updated: 2026-11-16
+updated: 2026-12-07
 ---
 
 ---

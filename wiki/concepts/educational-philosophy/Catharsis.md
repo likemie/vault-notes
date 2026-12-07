@@ -7,31 +7,36 @@ aliases:
 summary: "源于亚里士多德悲剧诗学的核心美学概念，指艺术通过再现激情净化或调节观众情绪。黑格尔将其改造为理性主义的反思松弛机制，并引发当代美学的反驳。"
 type: concept
 domain: "educational-philosophy"
-related_count: 6
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 11
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - field/educational-philosophy
   - theme/aesthetics
   - theme/ethics
 related_concepts:
   - "[[Mimesis]]"
-  - "[[Philosophical Aesthetics]]"
 related_theories:
   - "[[Hegel's Aesthetics]]"
+  - "[[Cassirer's Aesthetics]]"
+  - "[[Lukács's Aesthetics]]"
 related_methods: []
 related_instruments: []
 related_persons:
   - "[[Aristotle]]"
   - "[[Georg Wilhelm Friedrich Hegel]]"
+  - "[[Ernst Cassirer]]"
+  - "[[Georg Lukács]]"
+  - "[[Gotthold Ephraim Lessing]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch05]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch08]]"
 confidence: high
 status: draft
 created: "2026-11-15"
-updated: 2026-11-16
+updated: 2026-12-07
 ---
 
 ---

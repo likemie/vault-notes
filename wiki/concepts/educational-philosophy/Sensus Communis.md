@@ -9,7 +9,7 @@ aliases:
 summary: "康德哲学美学范畴，指无概念而普遍可传达的主观情感能力；作为鉴赏判断第四契机（模态）的先验先决条件，解释了纯粹审美快感何以具有普遍必然性，并构成沟通个体与社会共同体的情感纽带。"
 type: concept
 domain: "educational-philosophy"
-related_count: 14
+related_count: 11
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -21,8 +21,6 @@ related_concepts:
   - "[[Judgment of Taste]]"
   - "[[Free Play]]"
   - "[[Disinterested Pleasure]]"
-  - "[[Philosophical Aesthetics]]"
-  - "[[Aesthetic Autonomy]]"
   - "[[Aesthetic Education]]"
   - "[[Discourse]]"
 related_theories: []
@@ -34,14 +32,13 @@ related_persons:
   - "[[Johann Gottlieb Fichte]]"
   - "[[Manfred Frank]]"
   - "[[Jürgen Habermas]]"
-  - "[[Hans-Georg Gadamer]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch02]]"
 confidence: high
 status: draft
 created: "2026-11-24"
-updated: 2026-11-24
+updated: 2026-12-07
 ---
 
 ---

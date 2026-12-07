@@ -7,7 +7,7 @@ aliases:
 summary: "以黑格尔学派为核心发展起来的哲学美学分支，探讨丑作为美的匮乏与否定性存在，如何在艺术形态、伦理缺陷与喜剧转化中构成总体性不可或缺的环节。"
 type: concept
 domain: "educational-philosophy"
-related_count: 19
+related_count: 18
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -20,7 +20,6 @@ related_concepts:
   - "[[Emergence]]"
   - "[[Mimesis]]"
   - "[[Necessary and Sufficient Conditions]]"
-  - "[[Poetics]]"
   - "[[The Sublime]]"
 related_theories:
   - "[[Hegel's Aesthetics]]"
@@ -41,7 +40,7 @@ related_arguments:
 confidence: high
 status: draft
 created: "2026-11-15"
-updated: 2026-11-17
+updated: 2026-12-07
 ---
 
 ---

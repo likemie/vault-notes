@@ -10,7 +10,7 @@ subtype: program
 region: germany
 fact_region: "germany"
 fact_kind: "program"
-fact_related_count: 25
+fact_related_count: 26
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
@@ -45,6 +45,7 @@ related_instruments: []
 related_persons:
   - "[[Tina Seidel]]"
 related_facts:
+  - "[[Qualitätsoffensive Lehrerbildung]]"
   - "[[Federal Ministry of Education and Research]]"
   - "[[Clearing House Unterricht]]"
   - "[[Standing Conference of the Ministers of Education and Cultural Affairs]]"
@@ -57,7 +58,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-18
-updated: 2026-11-21
+updated: 2026-12-07
 ---
 
 ---

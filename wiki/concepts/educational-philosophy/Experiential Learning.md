@@ -7,7 +7,7 @@ aliases:
 summary: "以经验及其重组促进学习与成长的教育概念，借连续性与个体—环境交互判定经验价值，并分析学术学习、社会服务与地方实践如何相互联系。"
 type: concept
 domain: "educational-philosophy"
-related_count: 21
+related_count: 20
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -25,7 +25,6 @@ related_concepts:
   - "[[International Baccalaureate]]"
   - "[[Curriculum Connection]]"
   - "[[Education as Growth]]"
-  - "[[Document]]"
   - "[[Active Learning]]"
 related_theories: []
 related_methods:
@@ -45,7 +44,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-07-26
-updated: 2026-12-03
+updated: 2026-12-07
 ---
 
 ---

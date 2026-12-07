@@ -10,7 +10,7 @@ aliases:
 summary: "鲍姆加登基于莱布尼茨认知谱系确立的独立低级认识官能，以清晰而混淆的感性知觉连接无意识微知觉与明晰理性，构成逻辑认识的必经前提。"
 type: concept
 domain: "epistemology"
-related_count: 15
+related_count: 12
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -21,18 +21,15 @@ tags:
   - theme/rationalism
 related_concepts:
   - "[[Philosophical Aesthetics]]"
-  - "[[Epistemology]]"
   - "[[Necessary and Sufficient Conditions]]"
   - "[[Aesthetic Truth]]"
-  - "[[Natural Beauty]]"
-  - "[[Aesthetic Education]]"
-  - "[[Disinterested Pleasure]]"
+  - "[[Judgment of Taste]]"
 related_persons:
   - "[[Alexander Gottlieb Baumgarten]]"
   - "[[Gottfried Wilhelm Leibniz]]"
   - "[[René Descartes]]"
-  - "[[Immanuel Kant]]"
   - "[[Søren Kierkegaard]]"
+  - "[[Immanuel Kant]]"
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch01]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch02]]"
@@ -40,7 +37,7 @@ related_arguments:
 confidence: high
 status: draft
 created: "2026-11-14"
-updated: 2026-11-21
+updated: 2026-12-07
 ---
 
 ---

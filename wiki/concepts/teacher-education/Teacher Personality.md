@@ -5,24 +5,29 @@ aliases:
 summary: "指教师相对稳定的个体特质、教学热情与表达感染力等心理与行为倾向；在教育实证研究中用于考察教师特质与学生学业成就的关联，并需与可习得、可调整的课堂教学行为模式相区分。"
 type: concept
 domain: "teacher-education"
-related_count: 0
+related_count: 5
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
 tags:
   - metax
   - subject/teacher-education
-related_concepts: []
+related_concepts:
+  - "[[Visible Learning]]"
+  - "[[Teacher as Activator]]"
 related_theories: []
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Hans Anand Pant]]"
+  - "[[John Hattie]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Pant_2014_VisibleEvidence]]"
 confidence: medium
 status: active
 created: 2026-10-22
-updated: 2026-12-04
+updated: 2026-12-07
 ---
 
 ---

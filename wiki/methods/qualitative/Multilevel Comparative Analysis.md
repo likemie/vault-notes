@@ -13,7 +13,7 @@ summary: "由马克·布雷与默里·托马斯于1995年提出的比较教育�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 0
+method_related_count: 9
 method_related_level: 0
 method_related_stars: "☆"
 method_related_color: "#dbeafe"
@@ -23,17 +23,26 @@ tags:
   - method/qualitative
   - comparative-education
   - multi-level
-related_concepts: []
-related_theories: []
-related_methods: []
+related_concepts:
+  - "[[Scale in Higher Education]]"
+  - "[[Unit of Analysis]]"
+  - "[[Decentering the Nation-State]]"
+related_theories:
+  - "[[Pluri-Scalar Governance]]"
+related_methods:
+  - "[[Vertical Case Study]]"
+  - "[[Case Study]]"
+  - "[[Comparative Case Study]]"
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Mark Bray]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Vavrus_2006_CICE]]"
 confidence: high
 status: draft
 created: 2026-11-20
-updated: 2026-11-20
+updated: 2026-12-07
 ---
 
 ---

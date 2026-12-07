@@ -10,7 +10,7 @@ aliases:
 summary: "衡量学生在特定学习阶段、特定学科或特定学术任务中知识、技能与高阶思维掌握程度的多维结果指标。在教育心理学中通常通过课程加权总评成绩（Official Academic Achievement, OAA）、预估总评成绩（Estimated Overall Academic Achievement, EOAA）、标准化测试及良构与劣构任务表现进行操作化测度。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 193
+related_count: 197
 related_level: 19
 related_stars: "💎💎💎💎💎💎⭐"
 related_color: "#ddd6fe"
@@ -102,6 +102,7 @@ related_concepts:
   - "[[Governing by Numbers]]"
   - "[[Evidence Standards]]"
   - "[[Social-Emotional Learning]]"
+  - "[[Multi-Grade Classes]]"
   - "[[Preregistration]]"
   - "[[Professional Learning Community]]"
   - "[[Deficit Framing]]"
@@ -159,6 +160,7 @@ related_persons:
   - "[[Robert Arnove]]"
   - "[[Ivan Snook]]"
   - "[[John Hattie]]"
+  - "[[Hilbert Meyer]]"
   - "[[Gerald Grace]]"
   - "[[Eric Hanushek]]"
 related_facts:
@@ -209,6 +211,8 @@ related_arguments:
   - "[[Argument_Hattie_2010_NZJES]]"
   - "[[Argument_Rømer_2018_EPT]]"
   - "[[Argument_Cartiff_2021_JEP]]"
+  - "[[Argument_Kremers_2014_CooperativeLearning]]"
+  - "[[Argument_Meyer_2014_InterpretingData]]"
   - "[[Argument_Abrami_2015_RER]]"
   - "[[Argument_Gungor_2026_CP]]"
   - "[[Argument_Erdem_2026_SHE]]"
@@ -221,7 +225,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-08-15
-updated: 2026-12-02
+updated: 2026-12-07
 ---
 
 ---

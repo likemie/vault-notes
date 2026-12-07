@@ -24,10 +24,10 @@ tags:
 related_concepts:
   - "[[Big Science]]"
   - "[[Paradigm]]"
-  - "[[Focused Research Organization]]"
   - "[[Research Tool]]"
   - "[[Precompetitive Research]]"
   - "[[Grand Challenges]]"
+  - "[[Focused Research Organization]]"
 related_theories:
   - "[[Pasteur's Quadrant]]"
 related_methods: []

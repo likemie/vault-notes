@@ -24,8 +24,8 @@ related_theories: []
 related_methods: []
 related_instruments: []
 related_persons:
-  - "[[Alexander Gottlieb Baumgarten]]"
   - "[[René Descartes]]"
+  - "[[Alexander Gottlieb Baumgarten]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch01]]"

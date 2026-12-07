@@ -12,7 +12,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 10
+person_related_count: 13
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Document]]"
   - "[[Modular Nationalism]]"
   - "[[Horizontal Comradeship]]"
+  - "[[Creole Nationalism]]"
 related_theories:
   - "[[Imagined Community]]"
 related_methods: []
@@ -39,12 +40,14 @@ related_persons:
   - "[[Ernest Gellner]]"
 related_facts: []
 related_arguments:
+  - "[[Argument_Anderson_2016_Verso_Ch01]]"
+  - "[[Argument_Anderson_2016_Verso_Ch05]]"
   - "[[Argument_Anderson_2016_Verso]]"
   - "[[Argument_Anderson_2016_Verso_Ch11]]"
 confidence: high
 status: active
 created: 2026-11-11
-updated: 2026-11-14
+updated: 2026-12-07
 ---
 
 ---

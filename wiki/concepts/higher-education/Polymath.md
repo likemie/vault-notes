@@ -33,7 +33,7 @@ related_methods:
   - "[[Knowledge Extent]]"
 related_instruments: []
 related_persons:
-  - "[[Michael Fullan]]"
+  - "[[Benjamin Franklin]]"
   - "[[James Madison]]"
 related_facts: []
 related_arguments:

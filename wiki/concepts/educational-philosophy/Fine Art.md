@@ -9,7 +9,7 @@ aliases:
 summary: "美学范畴，特指以反思性无利害快感与心智教化为目的、由天才为之立法的自由艺术创作形态；在康德美学中与自然机制、手工艺及感官适意艺术相对立，标志着近代艺术自律体制与门类体系的哲学确立。"
 type: concept
 domain: "educational-philosophy"
-related_count: 14
+related_count: 10
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -20,12 +20,10 @@ tags:
 related_concepts:
   - "[[Philosophical Aesthetics]]"
   - "[[Aesthetic Genius]]"
+  - "[[Sprezzatura]]"
   - "[[Aesthetic Idea]]"
   - "[[Aesthetic Autonomy]]"
   - "[[Natural Beauty]]"
-  - "[[Free Beauty]]"
-  - "[[Adherent Beauty]]"
-  - "[[Sprezzatura]]"
   - "[[Artefact]]"
 related_theories: []
 related_methods: []
@@ -33,15 +31,13 @@ related_instruments: []
 related_persons:
   - "[[Immanuel Kant]]"
   - "[[Gotthold Ephraim Lessing]]"
-  - "[[Alexander Gottlieb Baumgarten]]"
-  - "[[Georg Wilhelm Friedrich Hegel]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch02]]"
 confidence: high
 status: draft
 created: "2026-11-24"
-updated: 2026-11-24
+updated: 2026-12-07
 ---
 
 ---

@@ -9,7 +9,7 @@ summary: "不操纵自变量而以量化资料分析变量共变、预测模式�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 75
+method_related_count: 77
 method_related_level: 7
 method_related_stars: "💎💎⭐"
 method_related_color: "#dcfce7"
@@ -97,11 +97,13 @@ related_arguments:
   - "[[Argument_Lekhal_2015_Paideia]]"
   - "[[Argument_Bergeron_2017_MJE]]"
   - "[[Argument_Kalmendal_2025_PsyArXiv]]"
+  - "[[Argument_Zhang_2022_EPR]]"
 related_facts:
   - "[[Every Student Succeeds Act]]"
   - "[[What Works Clearinghouse]]"
   - "[[PISA]]"
   - "[[National Assessment of Educational Progress]]"
+  - "[[TIMSS]]"
 confidence: high
 status: active
 created: 2026-05-05

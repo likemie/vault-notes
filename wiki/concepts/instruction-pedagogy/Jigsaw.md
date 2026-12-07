@@ -9,10 +9,10 @@ aliases:
 summary: "由 Elliot Aronson（1978）开创、Robert Slavin 发展的角色互补型合作学习模式。通过任务信息不对称构建高度积极互赖，经历原属组分工、专家组研讨、原属组轮流传授与个体独立测评，实现学业提升、偏见消除与同伴支持。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 19
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 20
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - "instruction/pedagogy"
   - "theme/cooperative-learning"
@@ -29,26 +29,27 @@ related_concepts:
   - "[[21st Century Skills and Competencies Discourse]]"
   - "[[Epistemic Responsibility]]"
   - "[[Higher-Order Thinking Skills]]"
+  - "[[Reciprocal Teaching]]"
+  - "[[Learning Strategies]]"
   - "[[Scaffolding]]"
   - "[[Heterogeneity]]"
   - "[[Student Attitude]]"
   - "[[Creativity]]"
 related_theories: []
 related_methods:
-  - "[[Instrumental Variables]]"
   - "[[Meta-analysis]]"
   - "[[Meta-meta-analysis]]"
   - "[[Randomised Controlled Trials]]"
-  - "[[Effect Size]]"
 related_instruments: []
 related_persons: []
 related_facts: []
 related_arguments:
   - "[[Argument_Gungor_2026_CP]]"
+  - "[[Argument_Kremers_2014_CooperativeLearning]]"
 confidence: high
 status: draft
 created: 2026-08-24
-updated: 2026-11-27
+updated: 2026-12-07
 ---
 
 > [!def] Jigsaw

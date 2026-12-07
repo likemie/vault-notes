@@ -5,23 +5,29 @@ aliases:
 summary: "学生在学业情境中表现出的相对稳定的人格倾向，在实证研究中主要以大五人格（尽责性、开放性、宜人性、外向性与神经质）操作化；在《可见的学习》中整体对学业成就的效应量较小（德语版 d = 0.19，MetaX 汇总 d = 0.14），但各维度方向与幅度分化明显。"
 type: concept
 domain: "educational-psychology"
-related_count: 0
+related_count: 6
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
 tags:
   - metax
-related_concepts: []
+related_concepts:
+  - "[[Visible Learning]]"
+  - "[[Academic Achievement]]"
+  - "[[Student Motivation]]"
 related_theories: []
-related_methods: []
+related_methods:
+  - "[[Meta-analysis]]"
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[John Hattie]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Zierer_2015_KAS]]"
 confidence: medium
 status: active
 created: 2026-10-22
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 ---

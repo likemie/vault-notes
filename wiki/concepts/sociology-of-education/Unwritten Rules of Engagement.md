@@ -9,7 +9,7 @@ aliases:
 summary: "高等教育社会学概念，由 April Yee (2016) 提出，指大学院校中未在规章条文中明文写出、但深刻影响学业评价与资源获取的隐性交往规范与求助策略（如主动联络导师、争取弹性学术安排等）；该规则存在显著的阶层知晓与动员壁垒。"
 type: concept
 domain: "sociology-of-education"
-related_count: 20
+related_count: 21
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -46,11 +46,12 @@ related_facts:
   - "[[Recommendation-Based Graduate Admission System]]"
 related_arguments:
   - "[[Argument_Zheng_2023_ShanghaiSanlian_Ch03]]"
+  - "[[Argument_Zheng_2023_ShanghaiSanlian]]"
   - "[[Argument_Zheng_2023_ShanghaiSanlian_Ch04]]"
 confidence: high
 status: draft
 created: 2026-11-17
-updated: 2026-11-17
+updated: 2026-12-07
 ---
 
 ---

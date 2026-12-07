@@ -9,7 +9,7 @@ summary: "由Rensis Likert于1932年开发的评定量表技术，提供从强�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 16
+method_related_count: 15
 method_related_level: 1
 method_related_stars: "⭐"
 method_related_color: "#dcfce7"
@@ -21,28 +21,27 @@ tags:
   - method/attitude-scale
   - source/textbook
 related_concepts:
-  - "[[Self-Efficacy]]"
   - "[[Construct]]"
-  - "[[Reliability]]"
+  - "[[Self-Efficacy]]"
   - "[[Epistemology]]"
+  - "[[Reliability]]"
 related_methods:
   - "[[Rating Scale]]"
   - "[[Survey Research]]"
-  - "[[Semantic Differential]]"
+  - "[[Internal Consistency]]"
   - "[[Scale Development]]"
+  - "[[Questionnaire]]"
   - "[[Causal Modeling]]"
   - "[[Pilot Testing]]"
-  - "[[Internal Consistency]]"
-  - "[[Sample Size Determination]]"
-  - "[[Questionnaire]]"
+  - "[[Semantic Differential]]"
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch20]]"
-  - "[[Argument_Cohen_Manion_Morrison_2011_Routledge]]"
   - "[[Argument_Brown_Greany_2018_LPS]]"
+  - "[[Argument_Hofinghoff_Oliveira_2026_JRMA]]"
 confidence: medium
 status: draft
 created: 2026-07-20
-updated: 2026-12-03
+updated: 2026-12-07
 ---
 
 ---

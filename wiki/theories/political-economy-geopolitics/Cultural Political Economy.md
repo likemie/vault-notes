@@ -6,7 +6,7 @@ aliases:
 summary: "把符号意义建构与结构物质过程放在同一分析框架中的理论，用于解释经济与政治秩序如何同时由话语和制度共同塑造"
 type: theory
 theory_field: "political-economy-geopolitics"
-theory_related_count: 45
+theory_related_count: 44
 theory_related_level: 4
 theory_related_stars: "💎⭐"
 theory_related_color: "#fce7f3"
@@ -56,21 +56,20 @@ related_persons:
   - "[[Bob Jessop]]"
   - "[[Norman Fairclough]]"
   - "[[Sami Moisio]]"
-  - "[[Iveta Silova]]"
 related_facts:
   - "[[Belt and Road Initiative]]"
   - "[[Luban Workshop]]"
 related_arguments:
   - "[[Argument_Erfurth_2022_education-hubs]]"
+  - "[[Argument_Silova_2009_EE]]"
   - "[[Argument_Moisio_2022_Springer]]"
   - "[[Argument_Woo_2023_HEP]]"
   - "[[Argument_Schulze-Cleven_2017_HE]]"
-  - "[[Argument_Silova_2009_EE]]"
 related_instruments: []
 confidence: medium
 status: active
 created: 2026-05-19
-updated: 2026-11-20
+updated: 2026-12-07
 ---
 
 ---

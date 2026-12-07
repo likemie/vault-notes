@@ -11,10 +11,10 @@ aliases:
 summary: "比较政治经济学与技能形成理论的核心分析概念；指依据国家劳资政共识标准由企业与学校双元培养、经法定行业中介认证并在全行业劳动力市场跨企业自由流通的标准化职业技能凭证，区别于自由市场通用技能与企业专用技能。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 14
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 8
+related_level: 0
+related_stars: "☆"
+related_color: "#e5e7eb"
 tags:
   - concept/political-economy
   - theme/vocational-education
@@ -23,17 +23,11 @@ tags:
   - theme/apprenticeship
 related_concepts:
   - "[[Berufsprinzip]]"
-  - "[[Work-Based Learning]]"
   - "[[Segmentalism]]"
-  - "[[Institutional Complementarity]]"
-  - "[[Competitiveness]]"
 related_theories:
   - "[[Collective Skill Formation]]"
   - "[[Varieties of Capitalism]]"
-  - "[[Human Capital Theory]]"
-  - "[[Theory of Gradual Institutional Change]]"
-related_methods:
-  - "[[Comparative Policy Analysis]]"
+related_methods: []
 related_instruments: []
 related_persons:
   - "[[Kathleen Thelen]]"
@@ -45,7 +39,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-23
-updated: 2026-11-23
+updated: 2026-12-07
 ---
 
 ---

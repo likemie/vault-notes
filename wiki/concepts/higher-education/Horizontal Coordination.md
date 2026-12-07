@@ -10,7 +10,7 @@ aliases:
 summary: "高等教育组织学概念，指大学内部跨学科院系之间以及各类专门化行政支持部门之间在信息互通、权责界定与业务配合上的协同整合机制；马森与斯滕萨克实证揭示纵向层级强控制往往伴随着专门化职能孤岛与数据割裂，从而加剧了横向协调赤字，促成大学解耦型官僚制形态。"
 type: concept
 domain: "higher-education"
-related_count: 12
+related_count: 15
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -21,6 +21,7 @@ tags:
 related_concepts:
   - "[[Knowledge Production]]"
   - "[[Research Universities]]"
+  - "[[Communities of Practice]]"
   - "[[New Public Management]]"
   - "[[Bureaucracy]]"
   - "[[Complete Organisation]]"
@@ -28,19 +29,21 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Heterogeneity]]"
   - "[[Penetrated Hierarchies]]"
+  - "[[Professional Support Staff]]"
 related_theories:
   - "[[Loosely Coupled Systems]]"
 related_methods: []
 related_instruments: []
 related_persons: []
-related_facts:
-  - "[[Gaokao Repetition]]"
+related_facts: []
 related_arguments:
   - "[[Argument_Maassen_Stensaker_2019_HEQ]]"
+  - "[[Argument_DeJong_2024_SHE]]"
+  - "[[Argument_Hofinghoff_Oliveira_2026_JRMA]]"
 confidence: medium
 status: draft
 created: 2026-11-25
-updated: 2026-11-26
+updated: 2026-12-07
 ---
 
 ---

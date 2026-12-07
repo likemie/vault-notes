@@ -31,6 +31,7 @@ related_concepts:
   - "[[Reference Society]]"
   - "[[Policy Borrowing]]"
   - "[[Variable]]"
+  - "[[Null Curriculum]]"
   - "[[Hidden Curriculum]]"
   - "[[Extracurricular Activities]]"
   - "[[Student Attitude]]"
@@ -94,14 +95,14 @@ sources:
 part_of:
 status: draft
 created: 2026-12-05
-updated: 2026-12-06
+updated: 2026-12-07
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Forestier_2017_Compare"
 argument_key: "Argument_Forestier_2017_Compare"
 argument_display_title: "A critique of PISA and what Jullien's plan might offer"
 argument_kind: "journal-article"
-argument_related_count: 63
+argument_related_count: 64
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"

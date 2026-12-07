@@ -81,12 +81,13 @@ related_facts:
   - "[[European Commission]]"
   - "[[Eurydice]]"
 related_arguments:
-  - "[[Argument_Nordtveit_2011_IJED]]"
   - "[[Argument_Zheng_2023_ShanghaiSanlian]]"
   - "[[Argument_Eisenhart_Towne_2003_ER]]"
+  - "[[Argument_Nordtveit_2011_IJED]]"
   - "[[Argument_Zheng_2023_ShanghaiSanlian_Ch02]]"
   - "[[Argument_Zheng_2023_ShanghaiSanlian_Ch03]]"
   - "[[Argument_Zheng_2023_ShanghaiSanlian_Ch04]]"
+  - "[[Argument_Xie_2017_PKUER]]"
   - "[[Argument_Cole_2015_AJE]]"
   - "[[Argument_Cai_Gao_Liu_2025_HE]]"
   - "[[Argument_Yu_2024_CE]]"
@@ -99,7 +100,6 @@ related_arguments:
   - "[[Argument_Heinze_2009_RP]]"
   - "[[Argument_Volmari_2025_CE]]"
   - "[[Argument_Santos_Silova_2026_Discourse]]"
-  - "[[Argument_Xie_2017_PKUER]]"
   - "[[Argument_Dang_2017_ORE]]"
 confidence: medium
 status: draft

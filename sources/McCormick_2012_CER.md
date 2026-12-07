@@ -1,6 +1,7 @@
 ---
 citation: "McCormick, A. (2012). Whose education policies in aid-receiving countries? A critical discourse analysis of quality and normative transfer through Cambodia and Laos. Comparative Education Review, 56(1), 18–47. https://doi.org/10.1086/661252"
-extracted_to: []
+extracted_to:
+  - "[[Argument_McCormick_2012_CER]]"
 processed_date: 2026-11-19
 ---
 

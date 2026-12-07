@@ -11,7 +11,7 @@ subtype: policy
 region: uk
 fact_region: "uk"
 fact_kind: "policy"
-fact_related_count: 29
+fact_related_count: 28
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dbeafe"
@@ -26,24 +26,23 @@ tags:
   - theme/evaluation
   - theme/competition
 related_concepts:
-  - "[[Evaluation Research]]"
-  - "[[Research Impact]]"
-  - "[[Quasi-market]]"
   - "[[Quasi-markets in Higher Education]]"
   - "[[New Public Management]]"
+  - "[[Research Impact]]"
   - "[[Performance Indicators]]"
+  - "[[Evaluation Research]]"
+  - "[[New Professionalism]]"
+  - "[[Quasi-market]]"
   - "[[Matthew Effect in Academia]]"
+  - "[[Shape-Shifting]]"
+  - "[[Curiosity-Driven Research]]"
   - "[[Knowledge Co-production]]"
   - "[[Research-Practice Partnership]]"
   - "[[Knowledge Production]]"
   - "[[Evidence-Based Education]]"
-  - "[[Public Engagement with Science]]"
   - "[[Cumulative Innovation]]"
   - "[[Falsification]]"
-  - "[[Shape-Shifting]]"
-  - "[[New Professionalism]]"
-  - "[[Curiosity-Driven Research]]"
-  - "[[Pragmatic Paradigm]]"
+  - "[[Public Engagement with Science]]"
   - "[[Theory of Knowledge]]"
 related_theories: []
 related_methods:
@@ -57,13 +56,13 @@ related_arguments:
   - "[[Argument_Schulze-Cleven_2017_HE]]"
   - "[[Argument_OxfordUIDP_2019_UIPartnerships]]"
   - "[[Argument_RoyalSociety_2026_ScienceForSociety_Ch06]]"
-  - "[[Argument_Revai_2022_ChangingLandscape]]"
-  - "[[Argument_Gorard_2020_ROE]]"
   - "[[Argument_Cowen_2009_CE]]"
+  - "[[Argument_Gorard_2020_ROE]]"
+  - "[[Argument_Revai_2022_ChangingLandscape]]"
 confidence: high
 status: draft
 created: 2026-06-01
-updated: 2026-11-27
+updated: 2026-12-07
 ---
 
 ---

@@ -59,8 +59,8 @@ related_arguments:
   - "[[Argument_Creswell_2022_SAGE]]"
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch21]]"
   - "[[Argument_Hippach-Schneider_Rieder_2022_RCIE]]"
-related_facts:
-  - "[[Skills Toward Employment and Productivity]]"
+  - "[[Argument_DeJong_2026_SHE]]"
+related_facts: []
 confidence: medium
 status: draft
 created: 2026-06-01

@@ -24,9 +24,9 @@ related_concepts:
   - "[[Epistemology]]"
   - "[[Value Neutrality]]"
   - "[[Conscientization]]"
+  - "[[Chain of Evidence]]"
   - "[[Praxis]]"
   - "[[Reflexivity]]"
-  - "[[Chain of Evidence]]"
   - "[[Problem Solving]]"
 related_theories:
   - "[[Critical Theory]]"
@@ -38,9 +38,9 @@ related_methods:
   - "[[Emancipatory Action Research]]"
 related_instruments: []
 related_persons:
+  - "[[Carlos Alberto Torres]]"
   - "[[Jürgen Habermas]]"
   - "[[Paulo Freire]]"
-  - "[[Carlos Alberto Torres]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18]]"

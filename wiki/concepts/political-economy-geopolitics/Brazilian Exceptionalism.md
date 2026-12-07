@@ -8,10 +8,10 @@ aliases:
 summary: "比较历史社会学与民族主义研究中的核心议题，由若泽·穆里洛·德卡瓦略系统阐发并由本尼迪克特·安德森深入评析。该构念旨在解释为何西属美洲在独立后剧烈碎裂为18个相互割裂的弱小共和国，而葡属美洲（巴西）却成功维系了版图统一的中央集权世袭帝国；其制度机制涵盖葡萄牙对殖民地大学与印刷所的长达三百年绝对禁令、科英布拉大学法学院对帝国精英的均质化法律塑造，以及1808年布拉干萨王室全员南渡里约热内卢赋予的世袭王朝正统。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 10
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 2
+related_level: 0
+related_stars: "☆"
+related_color: "#e5e7eb"
 tags:
   - concept/comparative-politics
   - theme/nationalism
@@ -19,26 +19,18 @@ tags:
   - region/latin-america
   - region/brazil
 related_concepts:
-  - "[[Creole Nationalism]]"
-  - "[[Administrative Pilgrimage]]"
   - "[[Uti Possidetis]]"
-  - "[[Print-Capitalism]]"
-  - "[[Dynastic Realm]]"
-related_theories:
-  - "[[Imagined Community]]"
+related_theories: []
 related_methods: []
 related_instruments: []
-related_persons:
-  - "[[Benedict Anderson]]"
-related_facts:
-  - "[[Pombaline Reforms]]"
-  - "[[Bourbon Reforms]]"
+related_persons: []
+related_facts: []
 related_arguments:
   - "[[Argument_Anderson_2016_Verso_Ch04]]"
 confidence: high
 status: active
 created: 2026-11-12
-updated: 2026-11-12
+updated: 2026-12-07
 ---
 
 ---

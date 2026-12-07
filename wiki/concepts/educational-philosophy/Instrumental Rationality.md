@@ -8,7 +8,7 @@ aliases:
 summary: "指将理性活动限定于计算和优化达成既定目标的有效手段，而悬置对目标本身合理性与伦理价值进行反思的认知取向；在课程与教育中将思维活动降格为服务于劳动力市场与绩效考核的封闭解题技能，维系既有社会分层与权力再生产"
 type: concept
 domain: "educational-philosophy"
-related_count: 12
+related_count: 13
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -22,6 +22,7 @@ related_concepts:
   - "[[Technical Rationality]]"
   - "[[Narcissistic Rationality]]"
   - "[[Sacred and Profane Knowledge]]"
+  - "[[Epistemology]]"
   - "[[Curricular Form]]"
   - "[[Critical Thinking]]"
 related_theories:
@@ -35,12 +36,12 @@ related_persons:
 related_facts: []
 related_arguments:
   - "[[Argument_Lim_2015_CurricInq]]"
-  - "[[Argument_Dang_2017_ORE]]"
   - "[[Argument_Vavrus_2006_CICE]]"
+  - "[[Argument_Dang_2017_ORE]]"
 confidence: high
 status: draft
 created: 2026-11-19
-updated: 2026-11-20
+updated: 2026-12-07
 ---
 
 ---

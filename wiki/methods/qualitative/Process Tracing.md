@@ -10,7 +10,7 @@ summary: "政治学与比较政治学中用于案例内质性因果推断的核�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 28
+method_related_count: 26
 method_related_level: 2
 method_related_stars: "⭐⭐"
 method_related_color: "#dbeafe"
@@ -34,7 +34,6 @@ related_concepts:
   - "[[Chain of Evidence]]"
   - "[[Reliability]]"
   - "[[Internal Validity]]"
-  - "[[Necessary and Sufficient Conditions]]"
   - "[[Document]]"
   - "[[Internal and External Generalizability]]"
 related_theories:
@@ -52,7 +51,6 @@ related_instruments: []
 related_persons: []
 related_facts:
   - "[[Advanced Technological Education]]"
-  - "[[Higher Education and Research Plan]]"
 related_arguments:
   - "[[Argument_McDonnell_2013_AmJE]]"
   - "[[Argument_Dang_2017_ORE]]"
@@ -60,7 +58,7 @@ related_arguments:
 confidence: high
 status: stable
 created: 2026-09-26
-updated: 2026-11-21
+updated: 2026-12-07
 ---
 
 ---

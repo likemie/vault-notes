@@ -8,10 +8,10 @@ aliases:
 summary: "量化研究中将理论构念转化为可分析数据的赋值法则与度量层级，涵盖分类量表（名义、顺序）与连续量表（等距、比率），其心理计量属性与量程灵敏度直接决定了统计模型推断效度与因果评价公信力。"
 type: concept
 domain: "research-methodology"
-related_count: 32
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 18
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - subject/research-methodology
   - paradigm/positivist
@@ -21,45 +21,31 @@ related_concepts:
   - "[[Construct]]"
   - "[[Variable]]"
   - "[[Operationalization]]"
-  - "[[Causality]]"
-  - "[[Construct Validity]]"
   - "[[Developer-Made Measures]]"
   - "[[Floor and Ceiling Effects]]"
+  - "[[Construct Validity]]"
   - "[[Predictive Validity]]"
-  - "[[Document]]"
-  - "[[Reliability]]"
-  - "[[Cross-cultural Validity]]"
-  - "[[Academic Achievement]]"
-  - "[[Norm-Referenced Test]]"
-  - "[[Dependent Variable]]"
-  - "[[Independent Variable]]"
-  - "[[Paradigm]]"
-  - "[[External Validity]]"
 related_theories: []
 related_methods:
   - "[[Quantitative Research]]"
-  - "[[Implementation and Process Evaluation]]"
   - "[[Effect Size]]"
-  - "[[Internal Consistency]]"
   - "[[Chi-Squared Test]]"
   - "[[Analysis of Variance]]"
-  - "[[Ordinary Least Squares]]"
-  - "[[Randomised Controlled Trials]]"
 related_instruments: []
 related_persons:
   - "[[John W. Creswell]]"
   - "[[J. David Creswell]]"
 related_facts:
   - "[[Education Endowment Foundation]]"
-  - "[[SPECTRUM]]"
   - "[[National Pupil Database]]"
+  - "[[SPECTRUM]]"
 related_arguments:
   - "[[Argument_Creswell_2022_SAGE]]"
   - "[[Argument_Edovald_Nevill_2021_ECNUROE]]"
 confidence: high
 status: active
 created: 2026-05-31
-updated: 2026-11-17
+updated: 2026-12-07
 ---
 
 ---

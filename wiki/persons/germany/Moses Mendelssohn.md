@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 18
+person_related_count: 14
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -31,24 +31,20 @@ related_concepts:
   - "[[Aesthetic Education]]"
   - "[[Disinterested Pleasure]]"
   - "[[The Sublime]]"
-  - "[[Aesthetic Autonomy]]"
-  - "[[Ontology]]"
-  - "[[Sensual Cognition]]"
   - "[[Naïve and Sentimental Poetry]]"
 related_persons:
   - "[[Gottfried Wilhelm Leibniz]]"
   - "[[Alexander Gottlieb Baumgarten]]"
-  - "[[Friedrich Schiller]]"
   - "[[Immanuel Kant]]"
-  - "[[Johann Gottfried von Herder]]"
+  - "[[Friedrich Schiller]]"
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch01]]"
-  - "[[Argument_Hammermeister_2002_Cambridge_Ch02]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch03]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch02]]"
 confidence: high
 status: active
 created: "2026-11-14"
-updated: 2026-11-29
+updated: 2026-12-07
 ---
 
 ---

@@ -1,6 +1,78 @@
 {
   "recentFiles": [
     {
+      "basename": "Argument_Zhang_2022_EPR",
+      "path": "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Zhang_2022_EPR.md"
+    },
+    {
+      "basename": "Confirmatory Factor Analysis",
+      "path": "wiki/methods/quantitative/Confirmatory Factor Analysis.md"
+    },
+    {
+      "basename": "Confidence Interval",
+      "path": "wiki/methods/quantitative/Confidence Interval.md"
+    },
+    {
+      "basename": "Composite Reliability",
+      "path": "wiki/methods/quantitative/Composite Reliability.md"
+    },
+    {
+      "basename": "Complier Average Causal Effect",
+      "path": "wiki/methods/quantitative/Complier Average Causal Effect.md"
+    },
+    {
+      "basename": "Common Language Effect Size",
+      "path": "wiki/methods/quantitative/Common Language Effect Size.md"
+    },
+    {
+      "basename": "Combinatorial Novelty Measurement",
+      "path": "wiki/methods/quantitative/Combinatorial Novelty Measurement.md"
+    },
+    {
+      "basename": "Collective Credit Allocation Algorithm",
+      "path": "wiki/methods/quantitative/Collective Credit Allocation Algorithm.md"
+    },
+    {
+      "basename": "Cluster Randomized Trials",
+      "path": "wiki/methods/quantitative/Cluster Randomized Trials.md"
+    },
+    {
+      "basename": "Clique Percolation Method",
+      "path": "wiki/methods/quantitative/Clique Percolation Method.md"
+    },
+    {
+      "basename": "Cochran's Q Test",
+      "path": "wiki/methods/quantitative/Cochran's Q Test.md"
+    },
+    {
+      "basename": "Co-relational Study",
+      "path": "wiki/methods/quantitative/Co-relational Study.md"
+    },
+    {
+      "basename": "Cohort Study",
+      "path": "wiki/methods/quantitative/Cohort Study.md"
+    },
+    {
+      "basename": "Content Validity Index",
+      "path": "wiki/methods/quantitative/Content Validity Index.md"
+    },
+    {
+      "basename": "Combined Weighting AHP-EWM",
+      "path": "wiki/methods/quantitative/Combined Weighting AHP-EWM.md"
+    },
+    {
+      "basename": "Contemporary h-Index",
+      "path": "wiki/methods/quantitative/Contemporary h-Index.md"
+    },
+    {
+      "basename": "03-outline",
+      "path": "output/制度适配如何塑造教育科技人才/03-outline.md"
+    },
+    {
+      "basename": "Argument_Hofinghoff_Oliveira_2026_JRMA",
+      "path": "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md"
+    },
+    {
       "basename": "Argument_Slavin_2002_ER",
       "path": "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md"
     },
@@ -25,10 +97,6 @@
       "path": "wiki/facts/global/PISA.md"
     },
     {
-      "basename": "Argument_Zhang_2022_EPR",
-      "path": "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Zhang_2022_EPR.md"
-    },
-    {
       "basename": "Argument_Cowen_2015_CHESS",
       "path": "wiki/arguments/reports-policy-documents/Argument_Cowen_2015_CHESS.md"
     },
@@ -49,32 +117,8 @@
       "path": "wiki/arguments/journal-articles/Science/Argument_Fortunato_2018_Science.md"
     },
     {
-      "basename": "Confidence Interval",
-      "path": "wiki/methods/quantitative/Confidence Interval.md"
-    },
-    {
-      "basename": "Composite Reliability",
-      "path": "wiki/methods/quantitative/Composite Reliability.md"
-    },
-    {
-      "basename": "Complier Average Causal Effect",
-      "path": "wiki/methods/quantitative/Complier Average Causal Effect.md"
-    },
-    {
-      "basename": "Common Language Effect Size",
-      "path": "wiki/methods/quantitative/Common Language Effect Size.md"
-    },
-    {
       "basename": "Argument_Forestier_2017_Compare",
       "path": "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md"
-    },
-    {
-      "basename": "Combined Weighting AHP-EWM",
-      "path": "wiki/methods/quantitative/Combined Weighting AHP-EWM.md"
-    },
-    {
-      "basename": "Combinatorial Novelty Measurement",
-      "path": "wiki/methods/quantitative/Combinatorial Novelty Measurement.md"
     },
     {
       "basename": "Correlated and Hierarchical Effects Model",
@@ -99,10 +143,6 @@
     {
       "basename": "Argument_VonOlberg_2014_GeneralDidactics",
       "path": "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_VonOlberg_2014_GeneralDidactics.md"
-    },
-    {
-      "basename": "Argument_Hofinghoff_Oliveira_2026_JRMA",
-      "path": "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md"
     },
     {
       "basename": "04 谢林",
@@ -141,10 +181,6 @@
       "path": "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch13.md"
     },
     {
-      "basename": "03-outline",
-      "path": "output/制度适配如何塑造教育科技人才/03-outline.md"
-    },
-    {
       "basename": "03 席勒",
       "path": "output/美学翻译/Hammermeister_2002_Cambridge_英汉对照/03 席勒.md"
     },
@@ -163,42 +199,6 @@
     {
       "basename": "Argument_Wang_Barabasi_2021_Cambridge_Unit03",
       "path": "wiki/arguments/books/Wang_Barabasi_2021_Cambridge/Argument_Wang_Barabasi_2021_Cambridge_Unit03.md"
-    },
-    {
-      "basename": "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch14",
-      "path": "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch14.md"
-    },
-    {
-      "basename": "template-argument-textbook",
-      "path": "wiki/templates/template-argument-textbook.md"
-    },
-    {
-      "basename": "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch17",
-      "path": "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch17.md"
-    },
-    {
-      "basename": "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch11",
-      "path": "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch11.md"
-    },
-    {
-      "basename": "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch09",
-      "path": "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch09.md"
-    },
-    {
-      "basename": "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch05",
-      "path": "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch05.md"
-    },
-    {
-      "basename": "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch06",
-      "path": "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch06.md"
-    },
-    {
-      "basename": "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch07",
-      "path": "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch07.md"
-    },
-    {
-      "basename": "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch08",
-      "path": "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch08.md"
     }
   ],
   "omittedPaths": [],

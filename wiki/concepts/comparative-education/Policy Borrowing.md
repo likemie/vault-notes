@@ -7,9 +7,9 @@ aliases:
 summary: "教育改革选择性参照外部政策经验并在本地重新解释、合法化和变形的过程，是比较教育分析跨国改革流动的核心概念"
 type: concept
 domain: "comparative-education"
-related_count: 139
-related_level: 13
-related_stars: "💎💎💎💎⭐"
+related_count: 140
+related_level: 14
+related_stars: "💎💎💎💎⭐⭐"
 related_color: "#ddd6fe"
 tags:
   - policy-borrowing
@@ -159,6 +159,7 @@ related_arguments:
   - "[[Argument_Silova_2009_EE]]"
   - "[[Argument_Beech_2009_GlobalGarden]]"
   - "[[Argument_Stone_2020_PolSoc]]"
+  - "[[Argument_Ertl_2006_ORE]]"
   - "[[Argument_Grey_2018_CE]]"
   - "[[Argument_Golovchin_2019_ESC]]"
   - "[[Argument_Beech_2015_GSE]]"
@@ -167,7 +168,7 @@ related_arguments:
 confidence: high
 status: stable
 created: '2026-05-01'
-updated: 2026-11-20
+updated: 2026-12-07
 ---
 
 ---

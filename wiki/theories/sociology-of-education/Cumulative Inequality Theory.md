@@ -6,7 +6,7 @@ aliases:
 summary: "由 Ferraro、Shippee 与 Schafer 发展的生命历程社会学理论，论证不平等由优势与劣势在多维系统（经济、地缘、代际）中的累积互动与马太效应共同放大，非孤立或二元决定。"
 type: theory
 theory_field: "sociology-of-education"
-theory_related_count: 7
+theory_related_count: 4
 theory_related_level: 0
 theory_related_stars: "☆"
 theory_related_color: "#e5e7eb"
@@ -17,22 +17,19 @@ tags:
   - higher-education
 related_concepts:
   - "[[First-Generation College Student]]"
-  - "[[Cultural Capital]]"
-  - "[[Horizontal Stratification in Higher Education]]"
-related_theories:
-  - "[[College Process Model]]"
-  - "[[Wisconsin Model of Status Attainment]]"
-related_methods:
-  - "[[Longitudinal Study]]"
+related_theories: []
+related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Yajun Zheng]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Zheng_2023_ShanghaiSanlian_Ch02]]"
+  - "[[Argument_Zheng_2023_ShanghaiSanlian]]"
 confidence: high
 status: draft
 created: 2026-11-17
-updated: 2026-11-17
+updated: 2026-12-07
 ---
 
 ---

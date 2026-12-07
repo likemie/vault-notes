@@ -78,6 +78,7 @@ related_facts:
   - "[[PISA]]"
   - "[[Australian Curriculum]]"
   - "[[Australian Curriculum, Assessment and Reporting Authority]]"
+  - "[[Platform Onderwijs2032]]"
   - "[[Sputnik Shock 1957]]"
   - "[[Kids as Global Scientists]]"
   - "[[Center for Learning Technologies in Urban Schools]]"
@@ -97,7 +98,7 @@ title: "Argument_Zhang_2022_EPR"
 argument_key: "Argument_Zhang_2022_EPR"
 argument_display_title: "There is an evidence crisis in science educational policy"
 argument_kind: "journal-article"
-argument_related_count: 58
+argument_related_count: 59
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"

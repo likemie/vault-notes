@@ -6,7 +6,7 @@ aliases:
 summary: "面向某领域新手学习者、在教学设计中纳入显性教学以降低工作记忆负荷的教学策略；针对逾两千名中学生科学课堂的调查显示，认知负荷减负教学正向关联课堂参与度，进而正向关联科学学业成绩。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 8
+related_count: 7
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -18,9 +18,8 @@ tags:
 related_concepts:
   - "[[Direct Instruction]]"
   - "[[Working Memory]]"
-  - "[[Human Cognitive Architecture]]"
   - "[[Academic Achievement]]"
-  - "[[Student Motivation]]"
+  - "[[Human Cognitive Architecture]]"
 related_theories:
   - "[[Cognitive Load Theory]]"
 related_methods:

@@ -10,7 +10,7 @@ title: "Argument_Anderson_2016_Verso_Ch04"
 argument_key: "Argument_Anderson_2016_Verso_Ch04"
 argument_display_title: "Imagined Communities: Reflections on the Origin and Spread of Nationalism · Ch04"
 argument_kind: "book-chapter"
-argument_related_count: 46
+argument_related_count: 43
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#fef3c7"
@@ -28,6 +28,7 @@ related_concepts:
   - "[[Administrative Pilgrimage]]"
   - "[[Nationalism]]"
   - "[[Creole Nationalism]]"
+  - "[[Nosotros los Americanos]]"
   - "[[Determinism]]"
   - "[[Paradigm]]"
   - "[[Political Baptism of the Lower Classes]]"
@@ -36,10 +37,8 @@ related_concepts:
   - "[[Enlightenment]]"
   - "[[Uti Possidetis]]"
   - "[[Print-Language]]"
-  - "[[Bureaucracy]]"
   - "[[Administrative Vernacular]]"
   - "[[Colonial Militia]]"
-  - "[[Discourse]]"
   - "[[Climatic Determinism]]"
   - "[[National Character]]"
   - "[[Brazilian Exceptionalism]]"
@@ -47,7 +46,6 @@ related_concepts:
   - "[[Epistemology]]"
   - "[[Champ]]"
   - "[[Print-Capitalism]]"
-  - "[[Nosotros los Americanos]]"
 related_theories:
   - "[[Imagined Community]]"
 related_methods: []
@@ -59,30 +57,29 @@ related_persons:
   - "[[Simón Bolívar]]"
   - "[[Thomas Jefferson]]"
   - "[[José de San Martín]]"
+  - "[[Alexandre Pétion]]"
   - "[[Carlos III]]"
   - "[[Jean-Jacques Rousseau]]"
   - "[[Johann Gottfried von Herder]]"
   - "[[Marquis of Pombal]]"
-  - "[[Georg Wilhelm Friedrich Hegel]]"
-  - "[[Benjamin Franklin]]"
   - "[[Pedro I of Brazil]]"
-  - "[[Alexandre Pétion]]"
+  - "[[Benjamin Franklin]]"
+  - "[[Georg Wilhelm Friedrich Hegel]]"
 related_facts:
   - "[[Bourbon Reforms]]"
   - "[[Túpac Amaru Rebellion]]"
   - "[[Haitian Revolution]]"
   - "[[Dunmore's Proclamation]]"
-  - "[[Pombaline Reforms]]"
-  - "[[Royal Decree on Slaves 1789]]"
   - "[[Jesuit Reductions]]"
   - "[[Expulsion of the Jesuits 1767]]"
+  - "[[Pombaline Reforms]]"
 related_arguments: []
 sources:
   - "[[books/Anderson_2016_Verso/Anderson_2016_Verso|Anderson_2016_Verso]]"
 part_of: "[[Argument_Anderson_2016_Verso]]"
 status: draft
 created: 2026-11-11
-updated: 2026-11-25
+updated: 2026-12-07
 ---
 
 ---

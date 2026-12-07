@@ -7,46 +7,30 @@ aliases:
 summary: "荷尔德林在图宾根神学院时期开创的思辨形而上学理论。针对康德先验二元论与费希特反思反题的主客割裂，该理论将“爱”确立为超越反思对立的原初本体论原则，借用柏拉图“富足与匮乏之女”的神话融通形式冲动与感性冲动，主张在对立对抗之中达成辩证和解，成为贯通席勒美育构想与谢林、黑格尔绝对唯心论的关键过渡枢纽。"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 19
-theory_related_level: 1
-theory_related_stars: "⭐"
-theory_related_color: "#dbeafe"
+theory_related_count: 3
+theory_related_level: 0
+theory_related_stars: "☆"
+theory_related_color: "#e5e7eb"
 tags:
   - theme/idealism
   - theme/aesthetics
   - region/germany
   - school/tubingen-stift
   - theme/romanticism
-related_concepts:
-  - "[[Philosophical Aesthetics]]"
-  - "[[Play Drive]]"
-  - "[[Freedom in Appearance]]"
-  - "[[Sense Drive]]"
-  - "[[Form Drive]]"
-  - "[[Absolute Spirit]]"
-related_theories:
-  - "[[Schiller's Theory of Drives]]"
-  - "[[Hegel's Aesthetics]]"
-  - "[[Schelling's Aesthetics]]"
+related_concepts: []
+related_theories: []
 related_methods: []
 related_instruments: []
-related_persons:
-  - "[[Friedrich Hölderlin]]"
-  - "[[Friedrich Schiller]]"
-  - "[[Friedrich Wilhelm Joseph Schelling]]"
-  - "[[Georg Wilhelm Friedrich Hegel]]"
-  - "[[Johann Gottlieb Fichte]]"
-  - "[[Plato]]"
-  - "[[Dieter Henrich]]"
-  - "[[Manfred Frank]]"
+related_persons: []
 related_facts: []
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch03]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch04]]"
+  - "[[Argument_Hammermeister_2002_Cambridge]]"
 confidence: high
 status: active
 created: "2026-11-29"
-updated: 2026-11-29
+updated: 2026-12-07
 ---
 
 ---

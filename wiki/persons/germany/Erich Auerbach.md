@@ -23,18 +23,18 @@ tags:
   - theme/comparative-literature
 related_concepts:
   - "[[Messianic Time]]"
-  - "[[Truth-Language]]"
   - "[[Homogeneous, Empty Time]]"
+  - "[[Truth-Language]]"
 related_theories:
   - "[[Imagined Community]]"
 related_methods: []
 related_instruments: []
 related_persons:
   - "[[Benedict Anderson]]"
-  - "[[Walter Benjamin]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Anderson_2016_Verso_Ch02]]"
+  - "[[Argument_Anderson_2016_Verso]]"
   - "[[Argument_Anderson_2016_Verso_Ch05]]"
 confidence: high
 status: active

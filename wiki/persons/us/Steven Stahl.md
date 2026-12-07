@@ -12,10 +12,10 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 11
-person_related_level: 1
-person_related_stars: "⭐"
-person_related_color: "#dbeafe"
+person_related_count: 7
+person_related_level: 0
+person_related_stars: "☆"
+person_related_color: "#e5e7eb"
 born: 1951
 died: 2005
 lifespan: "1951–2005"
@@ -24,17 +24,13 @@ tags:
   - theme/reading-instruction
   - theme/meta-analysis
 related_concepts:
-  - "[[Whole Language]]"
   - "[[Visible Learning]]"
+  - "[[Whole Language]]"
   - "[[Language Experience Approach]]"
-  - "[[Cumulative Innovation]]"
-related_theories:
-  - "[[Behaviorism]]"
+related_theories: []
 related_methods:
   - "[[Meta-analysis]]"
   - "[[Effect Size]]"
-  - "[[Quantitative Research]]"
-  - "[[Intervention Research]]"
 related_instruments: []
 related_persons:
   - "[[John Hattie]]"
@@ -44,7 +40,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-17
-updated: 2026-11-20
+updated: 2026-12-07
 ---
 
 ---

@@ -75,8 +75,8 @@ related_facts:
 related_arguments:
   - "[[Argument_Edovald_Nevill_2021_ECNUROE]]"
   - "[[Argument_Wadhwa_2024_RER]]"
-  - "[[Argument_Kalmendal_2025_PsyArXiv]]"
   - "[[Argument_Jansen_2026_EPR]]"
+  - "[[Argument_Kalmendal_2025_PsyArXiv]]"
 confidence: high
 status: active
 created: 2026-09-15

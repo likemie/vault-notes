@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 15
+person_related_count: 10
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -25,12 +25,8 @@ tags:
   - theme/aesthetics
   - theme/idealism
 related_concepts:
-  - "[[Aesthetic Education]]"
   - "[[Intellectual Intuition]]"
-  - "[[Play Drive]]"
-  - "[[Aesthetic Autonomy]]"
-  - "[[Sense Drive]]"
-  - "[[Form Drive]]"
+  - "[[Aesthetic Education]]"
 related_theories:
   - "[[Schiller's Theory of Drives]]"
 related_methods: []
@@ -40,16 +36,15 @@ related_persons:
   - "[[Friedrich Schiller]]"
   - "[[Friedrich Wilhelm Joseph Schelling]]"
   - "[[Friedrich Hölderlin]]"
-  - "[[Georg Wilhelm Friedrich Hegel]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch04]]"
-  - "[[Argument_Hammermeister_2002_Cambridge_Ch03]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch02]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch03]]"
 confidence: high
 status: draft
 created: "2026-11-15"
-updated: 2026-11-28
+updated: 2026-12-07
 ---
 
 ---

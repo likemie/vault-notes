@@ -11,37 +11,33 @@ aliases:
 summary: "职业教育与技能评价中突破传统终结性纸笔测试与静态模拟的现代考核模式；要求学员在真实工作现场独立完成贯穿工作计划、实施排障与成果交付的完整工作任务，并将分阶段中期考核成绩按权重折算计入最终结业认证评级。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 11
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 7
+related_level: 0
+related_stars: "☆"
+related_color: "#e5e7eb"
 tags:
   - theme/vocational-education
   - theme/assessment
   - theme/work-based-learning
   - concept/process-oriented-examination
 related_concepts:
+  - "[[Authentic Assessment]]"
   - "[[Berufsprinzip]]"
   - "[[Work-Based Learning]]"
-  - "[[Authentic Assessment]]"
-  - "[[Formative Assessment]]"
-related_theories:
-  - "[[Collective Skill Formation]]"
-  - "[[Theory of Gradual Institutional Change]]"
-related_methods:
-  - "[[In-depth Interview]]"
+related_theories: []
+related_methods: []
 related_instruments: []
 related_persons:
   - "[[Kathleen Thelen]]"
 related_facts:
-  - "[[German Dual Education System]]"
   - "[[Vocational Training Act of 2005]]"
+  - "[[German Dual Education System]]"
 related_arguments:
   - "[[Argument_Thelen_2007_RegGov]]"
 confidence: high
 status: active
 created: 2026-11-22
-updated: 2026-11-22
+updated: 2026-12-07
 ---
 
 ---

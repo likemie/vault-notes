@@ -8,9 +8,9 @@ aliases:
 summary: "对经合组织国际学生评估项目（PISA）的系统性学术反思与理论批判，涵盖未来技能构念拟制与增长神话证伪、统计等值空间对本体效度的消解、“数字即政策”的去政治化规训、单一西方中心主义与狭隘经济主义扭曲、高分低趣低幸福感悖论、美化威权教育机制、比较教育学科航海隐喻侵蚀及本土政治罗生门推诿。"
 type: concept
 domain: "comparative-education"
-related_count: 96
-related_level: 9
-related_stars: "💎💎💎"
+related_count: 102
+related_level: 10
+related_stars: "💎💎💎⭐"
 related_color: "#ddd6fe"
 tags:
   - pisa
@@ -70,6 +70,7 @@ related_concepts:
   - "[[Creativity]]"
   - "[[Scientific Attitude]]"
   - "[[Scientific Literacy]]"
+  - "[[Ecological Fallacy]]"
   - "[[Variable]]"
   - "[[Champ]]"
   - "[[Steering at a Distance]]"
@@ -106,6 +107,10 @@ related_facts:
   - "[[OECD]]"
   - "[[TIMSS]]"
   - "[[2014 Open Letter on PISA]]"
+  - "[[Pearson Inc]]"
+  - "[[PISA for Schools]]"
+  - "[[PISA for Development]]"
+  - "[[Programme for the International Assessment of Adult Competencies]]"
   - "[[Esquisse d'un ouvrage sur l'éducation comparée]]"
   - "[[Learning Metrics Task Force]]"
   - "[[Baby PISA]]"
@@ -118,6 +123,7 @@ related_arguments:
   - "[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy]]"
   - "[[Argument_DeJong_2023_ERR]]"
   - "[[Argument_Deng_2016_CE]]"
+  - "[[Argument_Sjøberg_2015_EJMSTE]]"
   - "[[Argument_Grey_2018_CE]]"
   - "[[Argument_Garcia_Garrido_2009_SpainEU]]"
   - "[[Argument_Munch_2014_TCR]]"
@@ -126,7 +132,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-11
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 ---

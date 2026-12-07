@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: "hungary"
 person_region: "hungary"
-person_related_count: 8
+person_related_count: 7
 person_related_level: 0
 person_related_stars: "☆"
 person_related_color: "#e5e7eb"
@@ -24,16 +24,15 @@ tags:
   - theme/language-reform
   - theme/nationalism
 related_concepts:
-  - "[[Print-Language]]"
-  - "[[Philological Revolution]]"
   - "[[Reading Coalition]]"
+  - "[[Philological Revolution]]"
+  - "[[Print-Language]]"
   - "[[Polyvernacular Empire]]"
 related_theories: []
 related_methods: []
 related_instruments: []
 related_persons:
   - "[[György Bessenyei]]"
-  - "[[Benedict Anderson]]"
 related_facts:
   - "[[Joseph II 1780s Language Decree]]"
 related_arguments:
@@ -41,7 +40,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-13
-updated: 2026-11-13
+updated: 2026-12-07
 ---
 
 ---

@@ -41,6 +41,7 @@ related_concepts:
   - "[[Pragmatic Paradigm]]"
   - "[[Epistemology]]"
   - "[[Problem-Posing Education]]"
+  - "[[Generative Themes]]"
   - "[[Progressive Education]]"
   - "[[General Education]]"
   - "[[Learning by Doing]]"
@@ -51,7 +52,6 @@ related_concepts:
   - "[[Classroom Management]]"
   - "[[Open-Mindedness]]"
   - "[[Variable]]"
-  - "[[Generative Themes]]"
   - "[[Evidence-Based Reform]]"
 related_theories: []
 related_methods:
@@ -64,8 +64,8 @@ related_persons:
   - "[[John Dewey]]"
   - "[[Paulo Freire]]"
   - "[[Robert Slavin]]"
-  - "[[Ben Levin]]"
   - "[[Ewald Terhart]]"
+  - "[[Ben Levin]]"
 related_facts:
   - "[[Success for All]]"
   - "[[Skills Toward Employment and Productivity]]"
@@ -74,8 +74,8 @@ related_facts:
 related_arguments:
   - "[[Argument_Darwish_2009_Queens]]"
   - "[[Argument_Slavin_2019_EducPsychol]]"
-  - "[[Argument_Laursen_2015_Paideia]]"
   - "[[Argument_Terhart_2014_HolyGrail]]"
+  - "[[Argument_Laursen_2015_Paideia]]"
 confidence: high
 status: completed
 created: 2026-07-25

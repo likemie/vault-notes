@@ -10,7 +10,7 @@ aliases:
 summary: "美学范畴，特指以自然丑、道德恶、战祸痛苦或破碎变形等负面对象为表现题材的艺术实践；在康德美学中借助审美意象激发丰富思绪而获得合法性，同时以引起生理作呕之物为绝对消解界限，促使后世美学确立现代艺术包容崇高、残酷与痛苦的深刻特质。"
 type: concept
 domain: "educational-philosophy"
-related_count: 12
+related_count: 11
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -19,13 +19,12 @@ tags:
   - theme/modernity
   - theme/representation
 related_concepts:
+  - "[[Philosophical Aesthetics]]"
   - "[[Fine Art]]"
   - "[[Aesthetic Idea]]"
-  - "[[Free Play]]"
-  - "[[The Sublime]]"
-  - "[[Philosophical Aesthetics]]"
-  - "[[Mimesis]]"
   - "[[Disinterested Pleasure]]"
+  - "[[The Sublime]]"
+  - "[[Free Play]]"
 related_theories: []
 related_methods: []
 related_instruments: []
@@ -40,7 +39,7 @@ related_arguments:
 confidence: high
 status: draft
 created: "2026-11-24"
-updated: 2026-11-24
+updated: 2026-12-07
 ---
 
 ---

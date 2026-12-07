@@ -12,7 +12,7 @@ subtype: program
 region: global
 fact_region: "global"
 fact_kind: "program"
-fact_related_count: 21
+fact_related_count: 23
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
@@ -47,17 +47,19 @@ related_facts:
   - "[[IEA]]"
   - "[[TIMSS]]"
   - "[[PISA]]"
-  - "[[Standing Conference of the Ministers of Education and Cultural Affairs]]"
   - "[[Gesamtstrategie zum Bildungsmonitoring]]"
+  - "[[Standing Conference of the Ministers of Education and Cultural Affairs]]"
   - "[[Vergleichsarbeiten]]"
+  - "[[Gymnasium]]"
   - "[[OECD]]"
 related_arguments:
   - "[[Argument_Dedering_2009_EERJ]]"
   - "[[Argument_Ertl_2006_ORE]]"
+  - "[[Argument_Rolff_2014_SchoolStructure]]"
 confidence: high
 status: stable
 created: 2026-09-18
-updated: 2026-11-26
+updated: 2026-12-07
 ---
 
 ---

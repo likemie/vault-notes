@@ -10,7 +10,7 @@ subtype: policy
 region: global
 fact_region: "global"
 fact_kind: "policy"
-fact_related_count: 0
+fact_related_count: 8
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#dbeafe"
@@ -20,10 +20,21 @@ tags:
   - theme/aid-effectiveness
   - theme/global-governance
   - region/global
+related_concepts:
+  - "[[Sector-Wide Approach]]"
+  - "[[Country Ownership]]"
+related_facts:
+  - "[[OECD]]"
+  - "[[World Declaration on Education for All]]"
+  - "[[Dakar Framework for Action]]"
+  - "[[Education for All]]"
+  - "[[World Bank]]"
+related_arguments:
+  - "[[Argument_McCormick_2012_CER]]"
 confidence: high
 status: active
 created: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---

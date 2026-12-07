@@ -18,8 +18,8 @@ tags:
   - theme/aesthetics
   - theme/enlightenment
 related_concepts:
-  - "[[Aesthetic Autonomy]]"
   - "[[Aesthetic Genius]]"
+  - "[[Aesthetic Autonomy]]"
   - "[[Philosophical Poetics]]"
 related_theories: []
 related_methods: []

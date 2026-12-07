@@ -14396,7 +14396,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md"
       ],
-      "title": ""
+      "title": "Randomized evaluation of a multi-year summer program: Teach Baltimore"
     },
     "Borman et al., 2003": {
       "doi": "",
@@ -14611,7 +14611,7 @@
         "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md",
         "wiki/concepts/research-methodology/Type I and Type II Errors.md"
       ],
-      "title": ""
+      "title": "Randomized experiments for planning and evaluation: A practical guide"
     },
     "Borzekowski, 2009": {
       "datasets": [
@@ -31846,7 +31846,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md"
       ],
-      "title": ""
+      "title": "Controlled trials: The 1948 watershed"
     },
     "Dollinger & Lodge, 2020": {
       "doi": "10.1080/1360080x.2019.1663681",
@@ -40256,7 +40256,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md"
       ],
-      "title": ""
+      "title": "The adequacy of comparison group designs for evaluations of employment-related programs"
     },
     "France, 1993": {
       "datasets": [
@@ -41165,7 +41165,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md"
       ],
-      "title": ""
+      "title": "Evaluating program evaluations: New evidence on commonly used nonexperimental methods"
     },
     "Friedlander et al., 2019": {
       "doi": "",
@@ -42415,7 +42415,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md"
       ],
-      "title": ""
+      "title": "What next for OERI?"
     },
     "Galland et al., 2015": {
       "datasets": [
@@ -47693,6 +47693,14 @@
       ],
       "title": ""
     },
+    "Gros, 2017": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Formative Design in Learning/Argument_Handley_2021_JFDL.md"
+      ],
+      "title": ""
+    },
     "Gross et al., 1999": {
       "doi": "",
       "isbn": "",
@@ -51305,6 +51313,16 @@
       "seen_in": [],
       "title": "Reading Stories to Learn Math  Mathematics Vocabulary Instruction for Children with Early Numeracy Difficulties"
     },
+    "Hasting & Handley, 2019": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Formative Design in Learning/Argument_Handley_2021_JFDL.md",
+        "wiki/concepts/instruction-pedagogy/Visible Learning.md",
+        "wiki/methods/qualitative/Case Study.md"
+      ],
+      "title": ""
+    },
     "Hatala et al., 2014": {
       "datasets": [
         "metax:S1616"
@@ -51586,6 +51604,7 @@
         "wiki/arguments/journal-articles/Educational Philosophy and Theory/Argument_Rømer_2018_EPT.md",
         "wiki/arguments/journal-articles/Journal of Education & Social Policy/Argument_Blass_2020_JESP.md",
         "wiki/arguments/journal-articles/Journal of Education Policy/Argument_Simpson_2017_JEdPolicy.md",
+        "wiki/arguments/journal-articles/Journal of Formative Design in Learning/Argument_Handley_2021_JFDL.md",
         "wiki/arguments/journal-articles/New Zealand Journal of Educational Studies/Argument_Snook_2010_NZJES.md",
         "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md",
         "wiki/arguments/journal-articles/Nordic Psychology/Argument_Nielsen_2021_NordPsych.md",
@@ -51609,8 +51628,7 @@
         "wiki/concepts/educational-technology/Extracurricular Activities.md",
         "wiki/concepts/instruction-pedagogy/Barometer of Achievement.md",
         "wiki/concepts/instruction-pedagogy/Classroom Management.md",
-        "wiki/concepts/instruction-pedagogy/Concept Mapping.md",
-        "wiki/concepts/instruction-pedagogy/Constructivist Instruction.md"
+        "wiki/concepts/instruction-pedagogy/Concept Mapping.md"
       ],
       "title": "Visible Learning: A Synthesis of Over 800 Meta-Analyses Relating to Achievement"
     },
@@ -53121,7 +53139,7 @@
         "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md",
         "wiki/facts/us/Comprehensive School Reform Program.md"
       ],
-      "title": ""
+      "title": "An educator's guide to schoolwide reform"
     },
     "Herman, 2006": {
       "doi": "",
@@ -57514,7 +57532,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md"
       ],
-      "title": ""
+      "title": "Comparison of evidence of treatment effects in randomized and nonrandomized studies"
     },
     "Ioannidis et al., 2014": {
       "doi": "",
@@ -60564,6 +60582,14 @@
       ],
       "title": ""
     },
+    "Jonathan Kozol, 2005": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Formative Design in Learning/Argument_Handley_2021_JFDL.md"
+      ],
+      "title": ""
+    },
     "Jonathan Sharples, 2013": {
       "doi": "",
       "isbn": "",
@@ -61488,7 +61514,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md"
       ],
-      "title": ""
+      "title": "The awful reputation of educational research"
     },
     "Kagan, 1994": {
       "doi": "",
@@ -66887,6 +66913,14 @@
       ],
       "title": ""
     },
+    "Kozol, 2005": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Formative Design in Learning/Argument_Handley_2021_JFDL.md"
+      ],
+      "title": ""
+    },
     "Koçoglu & Kanadli, 2024": {
       "datasets": [
         "metax:S1944"
@@ -68994,7 +69028,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md"
       ],
-      "title": ""
+      "title": "An elusive science: The troubling history of education research"
     },
     "Lai & Schildkamp, 2013": {
       "doi": "",
@@ -69583,6 +69617,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Formative Design in Learning/Argument_Handley_2021_JFDL.md",
         "wiki/concepts/comparative-education/Grammar of Schooling.md"
       ],
       "title": ""
@@ -71865,7 +71900,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md"
       ],
-      "title": ""
+      "title": "Scientific mnemonics: Methods for maximizing more than memory"
     },
     "Levin & O'Donnell, 1999": {
       "doi": "",
@@ -73379,7 +73414,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md"
       ],
-      "title": ""
+      "title": "Stability of school-building accountability scores and gains"
     },
     "Linn & Jöreskog, 1974": {
       "doi": "",
@@ -78548,6 +78583,14 @@
         "wiki/concepts/instruction-pedagogy/Classroom Management.md"
       ],
       "title": "Classroom management that works: Facilitator's Guide"
+    },
+    "Marzano et al., 2005": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Formative Design in Learning/Argument_Handley_2021_JFDL.md"
+      ],
+      "title": ""
     },
     "Marzano, 1998": {
       "doi": "",
@@ -84777,7 +84820,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md"
       ],
-      "title": ""
+      "title": "Evidence matters: Randomized trials in education research"
     },
     "Mosteller et al., 1996": {
       "datasets": [
@@ -86562,7 +86605,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md"
       ],
-      "title": ""
+      "title": "Teaching children to read"
     },
     "National Research Council, 1996": {
       "doi": "",
@@ -90856,7 +90899,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Studies in Philosophy and Education/Argument_Biesta_2010_SPE.md"
+        "wiki/arguments/journal-articles/Studies in Philosophy and Education/Argument_Biesta_2010_SPE.md",
+        "wiki/concepts/educational-philosophy/Complexity Reduction.md"
       ],
       "title": "Complexity theory and the politics of education"
     },
@@ -98367,7 +98411,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Studies in Philosophy and Education/Argument_Biesta_2010_SPE.md"
+        "wiki/arguments/journal-articles/Studies in Philosophy and Education/Argument_Biesta_2010_SPE.md",
+        "wiki/concepts/educational-philosophy/Complexity Reduction.md"
       ],
       "title": "Increasing complexity by reducing complexity: A Luhmannian approach to learning"
     },
@@ -99692,7 +99737,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md"
       ],
-      "title": ""
+      "title": "Making schools more effective: New directions from Follow Through"
     },
     "Rhoades & Slaughter, 1991": {
       "doi": "10.2307/2112879",
@@ -108501,6 +108546,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research/Argument_Rickinson_2022_EducRes.md",
+        "wiki/arguments/journal-articles/Journal of Formative Design in Learning/Argument_Handley_2021_JFDL.md",
         "wiki/concepts/educational-policy-reform/Evidence Ecosystem.md"
       ],
       "title": ""
@@ -108513,6 +108559,14 @@
         "wiki/concepts/educational-leadership-administration/Knowledge Management.md"
       ],
       "title": "The Fifth Discipline: The Art and Practice of the Learning Organization"
+    },
+    "Senge, 2012": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Formative Design in Learning/Argument_Handley_2021_JFDL.md"
+      ],
+      "title": ""
     },
     "Sennett, 1994": {
       "doi": "",
@@ -111376,7 +111430,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md"
       ],
-      "title": ""
+      "title": "One million children: Success for All"
     },
     "Slavin & Smith, 2009": {
       "doi": "",
@@ -111623,7 +111677,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md"
       ],
-      "title": ""
+      "title": "PET and the pendulum: Faddism in education and how to stop it"
     },
     "Slavin, 1990": {
       "datasets": [
@@ -111650,7 +111704,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md"
       ],
-      "title": ""
+      "title": "Design competitions: A proposal for a new federal role in educational research and development"
     },
     "Slavin, 2003": {
       "doi": "",
@@ -111658,7 +111712,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md"
       ],
-      "title": ""
+      "title": "Educational psychology: Theory into practice"
     },
     "Slavin, 2004": {
       "doi": "",
@@ -112376,7 +112430,7 @@
         "wiki/facts/us/National Reading Panel.md",
         "wiki/facts/us/Reading Excellence Act.md"
       ],
-      "title": ""
+      "title": "Preventing reading difficulties in young children"
     },
     "Snyder & Sheehan, 1983": {
       "datasets": [
@@ -113096,7 +113150,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md"
       ],
-      "title": ""
+      "title": "CSRD database of schools"
     },
     "Souvignier, 2006": {
       "datasets": [
@@ -122292,7 +122346,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md"
       ],
-      "title": ""
+      "title": "Guidance on the comprehensive school reform program"
     },
     "U.S. Department of Education, 2002a": {
       "doi": "",
@@ -122300,7 +122354,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md"
       ],
-      "title": ""
+      "title": "2002 application for new grants: Preschool curriculum evaluation research grant program"
     },
     "U.S. Department of Education, 2002b": {
       "doi": "",
@@ -122308,7 +122362,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md"
       ],
-      "title": ""
+      "title": "Strategic plan, 2002–2007"
     },
     "U.S. Department of Education, 2002c": {
       "doi": "",
@@ -122316,7 +122370,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md"
       ],
-      "title": ""
+      "title": "Draft guidance on the Comprehensive School Reform Program"
     },
     "U.S. Department of Education’s, 2016": {
       "doi": "",
@@ -123641,6 +123695,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "How effective are family literacy programs? Results of a meta-analysis"
+    },
+    "Van Tiem et al., 2012": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Formative Design in Learning/Argument_Handley_2021_JFDL.md"
+      ],
+      "title": ""
     },
     "Van Voorhis, 2003": {
       "datasets": [

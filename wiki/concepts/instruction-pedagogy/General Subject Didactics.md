@@ -10,7 +10,7 @@ aliases:
 summary: "在各门学科教学论日益独立并结合学习心理学研究的背景下，自下而上比较各学科教学论共性、试图提炼跨学科通用教学论概念的新兴研究取向。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 6
+related_count: 4
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -21,10 +21,8 @@ tags:
   - region/germany
   - region/france
 related_concepts:
-  - "[[Didaktik]]"
   - "[[Subject Didactics]]"
-  - "[[Instructional Psychology]]"
-  - "[[Comparative Pedagogy]]"
+  - "[[Didaktik]]"
 related_theories: []
 related_methods: []
 related_instruments: []

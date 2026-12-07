@@ -41,7 +41,6 @@ related_theories:
   - "[[Random Impact Rule]]"
   - "[[Hot-Streak Model]]"
   - "[[Constant-Probability-of-Success Model]]"
-  - "[[Hot Hand Fallacy]]"
   - "[[WSB Model]]"
   - "[[R-Model]]"
 related_methods:
@@ -64,15 +63,15 @@ title: "Argument_Liu_2018_Nature"
 argument_key: "Argument_Liu_2018_Nature"
 argument_display_title: "Hot streaks in artistic, cultural, and scientific careers"
 argument_kind: "journal-article"
-argument_related_count: 30
-argument_related_level: 3
-argument_related_stars: "💎"
+argument_related_count: 29
+argument_related_level: 2
+argument_related_stars: "⭐⭐"
 argument_related_color: "#dbeafe"
 journal: "Nature"
 sources:
   - "[[sources/Liu_2018_Nature/Liu_2018_Nature|Liu_2018_Nature]]"
 created: 2026-11-03
-updated: 2026-11-20
+updated: 2026-12-07
 ---
 
 ---

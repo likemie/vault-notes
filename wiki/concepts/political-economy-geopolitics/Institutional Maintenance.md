@@ -9,7 +9,7 @@ aliases:
 summary: "历史制度主义与组织制度理论中解释制度长效存续的核心构念；批判将制度延续归因于静态路径依赖或机械惯性的观点，阐明制度面对外部冲击时，依赖内部受益联盟持续的主动政治调适、资源动员与规则修补以实现功能性再生产。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 14
+related_count: 13
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -19,16 +19,15 @@ tags:
   - theory/historical-institutionalism
   - concept/institutional-maintenance
 related_concepts:
+  - "[[Institutional Drift]]"
   - "[[Institutional Layering]]"
   - "[[Institutional Conversion]]"
-  - "[[Institutional Drift]]"
   - "[[Institutional Complementarity]]"
 related_theories:
-  - "[[Historical Institutionalism]]"
-  - "[[Theory of Gradual Institutional Change]]"
   - "[[Path Dependence]]"
-related_methods:
-  - "[[Comparative Policy Analysis]]"
+  - "[[Theory of Gradual Institutional Change]]"
+  - "[[Historical Institutionalism]]"
+related_methods: []
 related_instruments: []
 related_persons:
   - "[[Kathleen Thelen]]"
@@ -42,7 +41,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-22
-updated: 2026-11-22
+updated: 2026-12-07
 ---
 
 ---

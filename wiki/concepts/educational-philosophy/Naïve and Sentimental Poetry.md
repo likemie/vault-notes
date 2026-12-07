@@ -7,18 +7,33 @@ aliases:
 summary: "席勒1795至1796年提出的历史诗学范畴，区分与自然直接合一的古希腊素朴诗和现代人经由反思寻求失去自然并通向理想人性的感伤诗。"
 type: concept
 domain: "educational-philosophy"
-related_count: 0
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 12
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - field/educational-philosophy
   - theme/aesthetics
   - theme/history-of-philosophy
+related_concepts:
+  - "[[Aesthetic Education]]"
+  - "[[Aesthetic State]]"
+  - "[[Alienation]]"
+  - "[[Apollonian and Dionysian]]"
+  - "[[The Sublime]]"
+related_persons:
+  - "[[Friedrich Schiller]]"
+  - "[[Georg Wilhelm Friedrich Hegel]]"
+  - "[[Friedrich Nietzsche]]"
+related_arguments:
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch03]]"
+  - "[[Argument_Hammermeister_2002_Cambridge]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch01]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch07]]"
 confidence: high
 status: draft
 created: "2026-11-15"
-updated: 2026-11-28
+updated: 2026-12-07
 ---
 
 ---

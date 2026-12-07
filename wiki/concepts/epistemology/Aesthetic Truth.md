@@ -16,17 +16,17 @@ tags:
   - theme/epistemology
   - theme/aesthetics
 related_concepts:
-  - "[[Philosophical Aesthetics]]"
   - "[[Sensual Cognition]]"
   - "[[Aesthetic Idea]]"
   - "[[The Nonidentical]]"
+  - "[[Philosophical Aesthetics]]"
 related_persons:
   - "[[Alexander Gottlieb Baumgarten]]"
-  - "[[Immanuel Kant]]"
   - "[[Theodor Adorno]]"
-  - "[[Marcel Proust]]"
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch01]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch10]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch02]]"
 confidence: high
 status: draft
 created: "2026-11-14"

@@ -8,10 +8,10 @@ aliases:
 summary: "1800 年前后德国早期唯心论与浪漫派提出的乌托邦媒介构想，旨在弥合私人审美直观与现代异化社会政治之间的裂隙，引导哲学与一切科学重新汇入普遍诗学的海洋。"
 type: concept
 domain: "educational-philosophy"
-related_count: 18
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 20
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - field/philosophy
   - field/educational-philosophy
@@ -22,7 +22,6 @@ related_concepts:
   - "[[Alienation]]"
   - "[[Aesthetic Intuition]]"
   - "[[Philosophical Aesthetics]]"
-  - "[[Genius]]"
   - "[[Flow]]"
   - "[[Document]]"
   - "[[Epoché]]"
@@ -32,19 +31,22 @@ related_concepts:
   - "[[Romantic Irony]]"
 related_theories:
   - "[[Schelling's Aesthetics]]"
+  - "[[Nietzsche's Aesthetics]]"
 related_persons:
   - "[[Friedrich Wilhelm Joseph Schelling]]"
   - "[[Friedrich Schlegel]]"
   - "[[Johann Gottfried von Herder]]"
   - "[[Novalis]]"
+  - "[[Friedrich Nietzsche]]"
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch04]]"
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch07]]"
 related_facts:
   - "[[Oldest Systematic Program of German Idealism]]"
 confidence: high
 status: draft
 created: "2026-11-15"
-updated: 2026-11-15
+updated: 2026-12-07
 ---
 
 ---

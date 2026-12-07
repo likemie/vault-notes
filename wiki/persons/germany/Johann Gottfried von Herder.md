@@ -28,27 +28,27 @@ related_concepts:
   - "[[Cultural Nationalism vs. Political Nationalism]]"
   - "[[Document]]"
   - "[[Bildung]]"
+  - "[[Philosophical Aesthetics]]"
   - "[[Nationalism]]"
   - "[[Paradigm]]"
   - "[[Philological Revolution]]"
-  - "[[Philosophical Aesthetics]]"
 related_theories: []
 related_methods: []
 related_instruments: []
 related_persons:
   - "[[Immanuel Kant]]"
   - "[[Johann Georg Hamann]]"
-  - "[[Josef Dobrovský]]"
-  - "[[Benedict Anderson]]"
   - "[[Moses Mendelssohn]]"
+  - "[[Josef Dobrovský]]"
   - "[[Johann Wolfgang von Goethe]]"
+  - "[[Benedict Anderson]]"
 related_facts:
   - "[[Sturm und Drang]]"
 related_arguments:
+  - "[[Argument_Hammermeister_2002_Cambridge_Ch04]]"
   - "[[Argument_Anderson_2016_Verso_Ch05]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch01]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch02]]"
-  - "[[Argument_Hammermeister_2002_Cambridge_Ch04]]"
 confidence: high
 status: active
 created: 2026-11-12

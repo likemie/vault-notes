@@ -11,7 +11,7 @@ title: "Argument_Karp_Zamiska_2025_Technological_Republic_Ch17"
 argument_key: "Argument_Karp_Zamiska_2025_Technological_Republic_Ch17"
 argument_display_title: "“The next thousand years”"
 argument_kind: "book-chapter"
-argument_related_count: 44
+argument_related_count: 43
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#fef3c7"
@@ -53,7 +53,6 @@ related_concepts:
   - "[[National Character]]"
   - "[[Grand Theory]]"
   - "[[Determinism]]"
-  - "[[Genius]]"
   - "[[Discourse]]"
   - "[[Grit]]"
   - "[[Nationalism]]"
@@ -89,7 +88,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-08
-updated: 2026-11-15
+updated: 2026-12-07
 ---
 ---
 

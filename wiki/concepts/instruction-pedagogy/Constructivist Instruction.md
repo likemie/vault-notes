@@ -9,7 +9,7 @@ aliases:
 summary: "以学习者主动建构意义为核心的教学系统，主张通过创设真实情境、激活先备经验、嵌入认知支架与促进社会协作达成概念转变与深层理解。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 66
+related_count: 67
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -83,6 +83,7 @@ related_arguments:
   - "[[Argument_DeJong_2023_ERR]]"
   - "[[Argument_McPhail_2023_JCS]]"
   - "[[Argument_Wang_2025_CE]]"
+  - "[[Argument_Reiss_Bernhard_2014_MathematicsEducation]]"
 status: active
 related_persons:
   - "[[Jean Piaget]]"
@@ -93,7 +94,7 @@ related_instruments:
   - "[[Framework for Teaching]]"
 confidence: high
 created: 2026-09-21
-updated: 2026-11-28
+updated: 2026-12-07
 ---
 
 > [!def] Constructivist Instruction

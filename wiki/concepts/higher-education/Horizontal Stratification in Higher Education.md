@@ -7,10 +7,10 @@ aliases:
 summary: "指高等教育规模扩张后，不平等焦点由是否接受高等教育的“纵向获得”转移至院校层级、学科专业与文凭声望等质的“横向差异”的社会学构念。"
 type: concept
 domain: "higher-education"
-related_count: 11
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 4
+related_level: 0
+related_stars: "☆"
+related_color: "#e5e7eb"
 tags:
   - concept/higher-education
   - social-stratification
@@ -18,26 +18,19 @@ tags:
   - educational-inequality
 related_concepts:
   - "[[Credential Inflation]]"
-  - "[[Cultural Capital]]"
-  - "[[First-Generation College Student]]"
-related_theories:
-  - "[[College Process Model]]"
-  - "[[Wisconsin Model of Status Attainment]]"
-  - "[[Cumulative Inequality Theory]]"
-related_methods:
-  - "[[Quantitative Research]]"
-  - "[[Documentary Analysis]]"
+related_theories: []
+related_methods: []
 related_instruments: []
-related_persons: []
-related_facts:
-  - "[[Project 985]]"
-  - "[[Double First-Class Initiative]]"
+related_persons:
+  - "[[Yajun Zheng]]"
+related_facts: []
 related_arguments:
   - "[[Argument_Zheng_2023_ShanghaiSanlian_Ch02]]"
+  - "[[Argument_Zheng_2023_ShanghaiSanlian]]"
 confidence: high
 status: draft
 created: 2026-11-17
-updated: 2026-11-17
+updated: 2026-12-07
 ---
 
 ---

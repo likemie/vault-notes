@@ -14,10 +14,10 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 11
-person_related_level: 1
-person_related_stars: "⭐"
-person_related_color: "#dbeafe"
+person_related_count: 7
+person_related_level: 0
+person_related_stars: "☆"
+person_related_color: "#e5e7eb"
 born: "1951"
 died: ""
 lifespan: "1951–至今"
@@ -30,24 +30,20 @@ tags:
 related_concepts:
   - "[[Self-Authorship]]"
   - "[[Goal-Controlled Mode]]"
-  - "[[Intuition-Dependent Mode]]"
   - "[[Self-Driven Mode]]"
   - "[[Habitus]]"
 related_theories:
   - "[[Culture as Toolkit]]"
-related_methods:
-  - "[[Qualitative Research]]"
-  - "[[In-depth Interview]]"
+related_methods: []
 related_persons:
   - "[[Yajun Zheng]]"
-  - "[[Pierre Bourdieu]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Zheng_2023_ShanghaiSanlian_Ch03]]"
 confidence: high
 status: draft
 created: 2026-05-08
-updated: 2026-11-17
+updated: 2026-12-07
 ---
 
 ---

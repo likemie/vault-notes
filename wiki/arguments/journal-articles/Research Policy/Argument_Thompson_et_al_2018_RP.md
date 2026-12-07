@@ -36,10 +36,6 @@ related_concepts:
   - "[[Null Hypothesis]]"
   - "[[Causality]]"
   - "[[Reliability]]"
-  - "[[Reach-Through Rights]]"
-  - "[[Public Value]]"
-  - "[[Big Science]]"
-  - "[[Document]]"
 related_theories:
   - "[[Tragedy of the Anticommons]]"
 related_methods:
@@ -50,32 +46,28 @@ related_methods:
   - "[[Difference-in-Differences]]"
   - "[[Statistical Significance]]"
   - "[[Standard Error]]"
-  - "[[Experimental Research]]"
 related_instruments: []
 related_persons:
   - "[[Fiona Murray]]"
 related_facts:
   - "[[Web of Science]]"
   - "[[United States Patent and Trademark Office]]"
-  - "[[Oncomouse]]"
-  - "[[Human Genome Project]]"
-  - "[[National Institutes of Health]]"
 related_arguments: []
 sources:
   - "[[sources/Thompson_et_al_2018_RP/Thompson_et_al_2018_RP|Thompson_et_al_2018_RP]]"
 part_of: ""
 status: completed
 created: 2026-11-04
-updated: 2026-11-11
+updated: 2026-12-07
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Thompson_et_al_2018_RP"
 argument_key: "Argument_Thompson_et_al_2018_RP"
 argument_display_title: "University licensing and the flow of scientific knowledge"
 argument_kind: "journal-article"
-argument_related_count: 34
-argument_related_level: 3
-argument_related_stars: "💎"
+argument_related_count: 26
+argument_related_level: 2
+argument_related_stars: "⭐⭐"
 argument_related_color: "#dbeafe"
 journal: "Research Policy"
 book_title: ""

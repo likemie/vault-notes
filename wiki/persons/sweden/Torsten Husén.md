@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: sweden
 person_region: "sweden"
-person_related_count: 40
+person_related_count: 41
 person_related_level: 4
 person_related_stars: "💎⭐"
 person_related_color: "#fce7f3"
@@ -50,6 +50,7 @@ related_methods:
   - "[[Analytic Framework]]"
 related_instruments: []
 related_persons:
+  - "[[Torsten Husén]]"
   - "[[C. Arnold Anderson]]"
   - "[[Max Eckstein]]"
   - "[[Harold Noah]]"
@@ -72,7 +73,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-08
-updated: 2026-11-21
+updated: 2026-12-07
 ---
 
 ---

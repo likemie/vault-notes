@@ -8,42 +8,22 @@ aliases:
 summary: "由奥斯本与帕内斯创立的经典结构化认知干预模型，通过理解挑战、生成观念与准备行动三大阶段六大循环，交替实施发散思维与聚合思维以系统解决不良结构问题。"
 type: theory
 theory_field: "instruction-pedagogy"
-theory_related_count: 28
-theory_related_level: 2
-theory_related_stars: "⭐⭐"
-theory_related_color: "#e0e7ff"
+theory_related_count: 8
+theory_related_level: 0
+theory_related_stars: "☆"
+theory_related_color: "#e5e7eb"
 tags:
   - field/instruction-pedagogy
   - field/educational-psychology
   - theme/creativity
   - framework/problem-solving
 related_concepts:
-  - "[[Creativity]]"
-  - "[[Problem Solving]]"
-  - "[[Problem Finding]]"
-  - "[[Creativity Training]]"
-  - "[[Divergent Thinking]]"
-  - "[[Problematisation]]"
-  - "[[Scaffolding]]"
-  - "[[Emergence]]"
   - "[[Brainstorming]]"
-  - "[[Habituation]]"
-  - "[[Epistemic Stances]]"
-  - "[[Ontology]]"
-  - "[[Epistemology]]"
-  - "[[Metacognition]]"
-  - "[[Open-Mindedness]]"
-  - "[[Paradigm]]"
-  - "[[Construct]]"
-  - "[[Critical Thinking]]"
+  - "[[Problem Finding]]"
+  - "[[Divergent Thinking]]"
+  - "[[Creativity Training]]"
 related_theories: []
-related_methods:
-  - "[[Meta-analysis]]"
-  - "[[Effect Size]]"
-  - "[[Three-Level Meta-Analysis]]"
-  - "[[Pre-test and Post-test]]"
-  - "[[Implementation and Process Evaluation]]"
-  - "[[Meta-meta-analysis]]"
+related_methods: []
 related_instruments: []
 related_persons:
   - "[[Alex Osborn]]"
@@ -54,7 +34,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-08-24
-updated: 2026-11-20
+updated: 2026-12-07
 ---
 
 ---

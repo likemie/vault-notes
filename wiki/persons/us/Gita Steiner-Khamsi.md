@@ -42,9 +42,9 @@ related_concepts:
   - "[[Pre-Transfer Agency]]"
   - "[[Global Education Governing Complex]]"
   - "[[Heterogeneity]]"
+  - "[[Document]]"
   - "[[Relational Space]]"
   - "[[Methodological Nationalism]]"
-  - "[[Document]]"
 related_theories:
   - "[[Pluri-Scalar Governance]]"
   - "[[World Society Theory]]"

@@ -8,10 +8,10 @@ aliases:
 summary: "欧盟与现代联邦制治理中的核心宪制原则。规定公共决策应在最低有效层级做出，超国家或中央机构仅在成员国与地方无法有效达成目标时方可进行从属性干预；在欧洲教育治理中，其保障了成员国对教学内容与学制组织的核心主权，但批判学者揭示欧盟如何依托数据基础设施外包与软法规训绕开该原则以深度重塑成员国政策空间。"
 type: concept
 domain: "comparative-education"
-related_count: 49
-related_level: 4
-related_stars: "💎⭐"
-related_color: "#fdba74"
+related_count: 50
+related_level: 5
+related_stars: "💎⭐⭐"
+related_color: "#fecdd3"
 tags:
   - concept/comparative-education
   - theme/educational-governance
@@ -40,6 +40,7 @@ related_concepts:
   - "[[Technologies of Surveillance]]"
   - "[[Neoliberalism]]"
   - "[[Variable]]"
+  - "[[Experimentalist Governance]]"
   - "[[Student Mobility]]"
 related_theories:
   - "[[Pluri-Scalar Governance]]"
@@ -77,7 +78,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-16
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---

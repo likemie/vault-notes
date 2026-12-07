@@ -7,22 +7,20 @@ aliases:
 summary: "源自心理学学科脉络、以实证方法研究特定学科或领域内教与学过程及成效的分支学科，在德语区常与一般教学论并称“陌生的姐妹”。"
 type: concept
 domain: "educational-psychology"
-related_count: 11
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 9
+related_level: 0
+related_stars: "☆"
+related_color: "#e5e7eb"
 concept_field: "educational-psychology"
 tags:
   - concept/instructional-psychology
   - field/educational-psychology
   - region/germany
 related_concepts:
-  - "[[Didaktik]]"
   - "[[Empirische Unterrichtsforschung]]"
   - "[[Subject Didactics]]"
-  - "[[Paradigm]]"
+  - "[[Didaktik]]"
   - "[[Variable]]"
-  - "[[Academic Achievement]]"
   - "[[Recommendations for Practice]]"
 related_theories:
   - "[[Offer-Use Model]]"

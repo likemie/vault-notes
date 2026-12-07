@@ -7,7 +7,7 @@ aliases:
 summary: "科学教育与课程论核心概念，指学习者依据学科评价标准与经验证据为自然现象建构因果机制、概念网络与多模态理论模型的认识论实践。"
 type: concept
 domain: "curriculum"
-related_count: 24
+related_count: 23
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -36,7 +36,6 @@ related_concepts:
 related_theories:
   - "[[Knowledge Building Theory]]"
 related_methods:
-  - "[[Effect Size]]"
   - "[[Interactional Ethnography]]"
   - "[[Multimodal Discourse Analysis]]"
   - "[[Transcription in Qualitative Research]]"
@@ -51,7 +50,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-22
-updated: 2026-12-03
+updated: 2026-12-07
 ---
 
 ---

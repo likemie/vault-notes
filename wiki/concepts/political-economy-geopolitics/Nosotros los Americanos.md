@@ -10,39 +10,32 @@ aliases:
 summary: "安德森用以阐释18世纪末西属美洲早期民族意识双重性的政治概念，指克里奥尔精英面对宗主国排斥时基于共享的非欧洲出生地理宿命生成的全大陆泛美认同，后因跨区直航禁令与地方报刊市场的隔绝而碎裂为各自主权国家"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 13
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 6
+related_level: 0
+related_stars: "☆"
+related_color: "#e5e7eb"
 tags:
   - theme/nationalism
   - theme/print-capitalism
   - theme/colonialism
   - region/latin-america
 related_concepts:
-  - "[[Creole Nationalism]]"
   - "[[Administrative Pilgrimage]]"
   - "[[Uti Possidetis]]"
+  - "[[Creole Nationalism]]"
   - "[[Printer-Journalist]]"
-  - "[[Horizontal Comradeship]]"
-  - "[[Print-Capitalism]]"
-related_theories:
-  - "[[Imagined Community]]"
+related_theories: []
 related_methods: []
 related_instruments: []
 related_persons:
-  - "[[Benedict Anderson]]"
   - "[[Simón Bolívar]]"
-  - "[[José de San Martín]]"
-related_facts:
-  - "[[Bourbon Reforms]]"
+related_facts: []
 related_arguments:
   - "[[Argument_Anderson_2016_Verso_Ch04]]"
-  - "[[Argument_Anderson_2016_Verso]]"
 confidence: high
 status: draft
 created: 2026-11-13
-updated: 2026-11-13
+updated: 2026-12-07
 ---
 
 ---

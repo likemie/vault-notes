@@ -7,7 +7,7 @@ aliases:
 summary: "艺术与审美体验脱离逻辑从属、功利欲望与常规道德说教的束缚，依据自身感性规律与内在目的获得自足哲学地位的属性。"
 type: concept
 domain: "educational-philosophy"
-related_count: 34
+related_count: 36
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -23,7 +23,10 @@ related_concepts:
   - "[[Epistemology]]"
   - "[[Aestheticism]]"
   - "[[Disinterested Pleasure]]"
+  - "[[Purposiveness without Purpose]]"
+  - "[[Aesthetic Genius]]"
   - "[[Sensual Cognition]]"
+  - "[[Sittlichkeit]]"
   - "[[Freedom in Appearance]]"
   - "[[Aesthetic Semblance]]"
   - "[[Subjectivism]]"
@@ -33,7 +36,6 @@ related_concepts:
   - "[[Philosophy of Tragedy]]"
   - "[[Philosophical Poetics]]"
   - "[[Champ]]"
-  - "[[Aesthetic Genius]]"
 related_theories: []
 related_methods: []
 related_instruments: []
@@ -59,7 +61,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-11-15"
-updated: 2026-11-21
+updated: 2026-12-07
 ---
 
 ---

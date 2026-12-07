@@ -8,7 +8,7 @@ aliases:
 summary: "描述公共政策与教育管理形态从传统单一科层制统治向多元公私行动者网络化协同治理的系统性演进。国家从直接生产与自上而下指令的中心，转变为依托战略框架、中介平台与自愿承诺进行多层政策编排的网络国家。"
 type: concept
 domain: "comparative-education"
-related_count: 13
+related_count: 10
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -17,14 +17,11 @@ tags:
   - theory/governance
   - theme/comparative-education
 related_concepts:
-  - "[[Bureaucracy]]"
-  - "[[Network Governance]]"
-  - "[[Global-Local Binary]]"
-  - "[[Discourse]]"
   - "[[Policy Borrowing]]"
-  - "[[Policy Network]]"
+  - "[[Network Governance]]"
   - "[[Experimentalist Governance]]"
   - "[[Open Method of Coordination]]"
+  - "[[Bureaucracy]]"
 related_theories:
   - "[[Actor-Network Theory]]"
 related_methods: []
@@ -39,7 +36,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-06-07
-updated: 2026-11-21
+updated: 2026-12-07
 ---
 
 ---

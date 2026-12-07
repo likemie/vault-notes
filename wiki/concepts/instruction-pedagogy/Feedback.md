@@ -5,7 +5,7 @@ aliases:
 summary: "围绕学习表现、理解状态与改进行动的信息交互机制，包含目标、当前表现与未来路径三维度；在宏观循证综合中常被泛化并混杂行为强化、教师亲和力与测验提示，其实践效能深度依赖情境、元认知引导与主体间承认。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 83
+related_count: 86
 related_level: 8
 related_stars: "💎💎⭐⭐"
 related_color: "#ddd6fe"
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Learning Strategies]]"
   - "[[Cooperative Learning]]"
   - "[[Self-reported Grades]]"
+  - "[[Visible Learning]]"
   - "[[Intentionality]]"
   - "[[Alienation]]"
   - "[[Technical Rationality]]"
@@ -42,7 +43,6 @@ related_concepts:
   - "[[Dialogue in Education]]"
   - "[[Scaffolding]]"
   - "[[Analytical Stance]]"
-  - "[[Visible Learning]]"
   - "[[Champ]]"
   - "[[Gamification]]"
   - "[[Data Behaviorism]]"
@@ -73,6 +73,7 @@ related_methods:
   - "[[Meta-meta-analysis]]"
   - "[[Delphi Technique]]"
 related_persons:
+  - "[[Hilbert Meyer]]"
   - "[[Klaus Nielsen]]"
   - "[[John Hattie]]"
   - "[[B. F. Skinner]]"
@@ -91,6 +92,7 @@ related_arguments:
   - "[[Argument_Kremers_2014_CooperativeLearning]]"
   - "[[Argument_Hattie_2015_Paideia]]"
   - "[[Argument_Laursen_2015_Paideia]]"
+  - "[[Argument_Meyer_2014_InterpretingData]]"
   - "[[Argument_Kalmendal_2025_PsyArXiv]]"
   - "[[Argument_Wrigley_2018_BERJ]]"
   - "[[Argument_Simpson_2019_ERE]]"
@@ -104,12 +106,13 @@ related_arguments:
   - "[[Argument_Brugelmann_2014_LocalPractice]]"
   - "[[Argument_Nielsen_2021_IRTP]]"
   - "[[Argument_Barrenechea_2023_JEC]]"
+  - "[[Argument_Demantowsky_Waldis_2014_HistoryEducation]]"
 related_instruments:
   - "[[Visible Classroom]]"
 confidence: high
 status: active
 created: 2026-05-04
-updated: 2026-12-03
+updated: 2026-12-07
 ---
 
 > [!def] Feedback

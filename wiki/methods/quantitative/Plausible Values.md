@@ -9,7 +9,7 @@ summary: "大规模跨国与国家教育评估（如 PISA、NAEP）中用于群�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 31
+method_related_count: 30
 method_related_level: 3
 method_related_stars: "💎"
 method_related_color: "#dcfce7"
@@ -33,7 +33,6 @@ related_concepts:
   - "[[Model Dependency]]"
   - "[[School Effectiveness]]"
   - "[[Paradigm]]"
-  - "[[Heterogeneity]]"
   - "[[Objectivism]]"
 related_theories: []
 related_methods:
@@ -61,7 +60,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-21
-updated: 2026-11-02
+updated: 2026-12-07
 ---
 
 ---

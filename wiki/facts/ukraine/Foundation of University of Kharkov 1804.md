@@ -13,7 +13,7 @@ subtype: event
 region: ukraine
 fact_region: "ukraine"
 fact_kind: "event"
-fact_related_count: 8
+fact_related_count: 7
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#fef3c7"
@@ -27,8 +27,7 @@ related_concepts:
   - "[[Print-Language]]"
   - "[[Reading Coalition]]"
 related_theories: []
-related_methods:
-  - "[[Historical-Comparative Method]]"
+related_methods: []
 related_instruments: []
 related_persons:
   - "[[Ivan Kotlarevsky]]"
@@ -40,7 +39,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-13
-updated: 2026-11-13
+updated: 2026-12-07
 ---
 
 ---

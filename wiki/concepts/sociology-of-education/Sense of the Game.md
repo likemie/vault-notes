@@ -10,7 +10,7 @@ aliases:
 summary: "布迪厄实践社会学构念，指行动者在特定社会场域中经由长期具身化实践形成的一种前反思性、能自如顺应场域客观规律与潜在节奏的实践直觉与即兴应变倾向。"
 type: concept
 domain: "sociology-of-education"
-related_count: 11
+related_count: 10
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -22,14 +22,13 @@ tags:
   - educational-reproduction
   - higher-education
 related_concepts:
-  - "[[Habitus]]"
   - "[[Champ]]"
+  - "[[Habitus]]"
+  - "[[Ontological Complicity]]"
   - "[[Goal-Controlled Mode]]"
   - "[[Intuition-Dependent Mode]]"
-  - "[[Ontological Complicity]]"
-  - "[[Cultural Capital]]"
-  - "[[Habitus Hysteresis]]"
   - "[[Unwritten Rules of Engagement]]"
+  - "[[Habitus Hysteresis]]"
 related_theories: []
 related_methods: []
 related_instruments: []
@@ -42,7 +41,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-17
-updated: 2026-11-17
+updated: 2026-12-07
 ---
 
 ---

@@ -54,7 +54,6 @@ related_concepts:
   - "[[Determinism]]"
   - "[[Epistemic Stances]]"
   - "[[Powerful Knowledge]]"
-  - "[[Concept Mapping]]"
 related_theories:
   - "[[Epistemic Injustice]]"
   - "[[Phenomenology]]"
@@ -83,6 +82,7 @@ related_arguments:
   - "[[Argument_Stone_2020_PolSoc]]"
   - "[[Argument_Volmari_2025_CE]]"
   - "[[Argument_Barrenechea_2023_JEC]]"
+  - "[[Argument_Cowen_2015_CHESS]]"
 confidence: high
 status: completed
 created: 2026-10-14

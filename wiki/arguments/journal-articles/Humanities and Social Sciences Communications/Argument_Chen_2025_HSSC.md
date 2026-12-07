@@ -43,9 +43,9 @@ related_concepts:
   - "[[Big Science]]"
 related_theories:
   - "[[Chance-Configuration Theory]]"
+  - "[[Preferential Attachment in Academia]]"
   - "[[Constant-Probability-of-Success Model]]"
   - "[[Random Impact Rule]]"
-  - "[[Preferential Attachment in Academia]]"
 related_methods:
   - "[[Bibliometric Analysis]]"
   - "[[Discounted Cumulative Gain]]"

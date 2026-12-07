@@ -8,10 +8,10 @@ aliases:
 summary: "家长为子女选择就读学校的实践与政策逻辑，受家庭经济、社会与文化资本的系统筛选；在不同体制下分化为以新自由主义竞争为导向的市场化择校与以行政分流为导向的城镇化择校；多层实证数据显示学校间方差仅占 5–10%，择校难以替代微观教师教学质量。"
 type: concept
 domain: "sociology-of-education"
-related_count: 60
-related_level: 6
-related_stars: "💎💎"
-related_color: "#ddd6fe"
+related_count: 59
+related_level: 5
+related_stars: "💎⭐⭐"
+related_color: "#fecdd3"
 tags:
   - theme/school-choice
   - theme/social-stratification
@@ -31,7 +31,6 @@ related_concepts:
   - "[[Operationalization]]"
   - "[[Social Science as Legitimation Alibi]]"
   - "[[High-Stakes Testing]]"
-  - "[[Alienation]]"
   - "[[Charter Schools]]"
   - "[[School Vouchers]]"
   - "[[New Public Management]]"
@@ -87,7 +86,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-26
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 ---

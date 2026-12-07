@@ -11,7 +11,7 @@ subtype: policy
 region: spain
 fact_region: "spain"
 fact_kind: "policy"
-fact_related_count: 8
+fact_related_count: 5
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#dbeafe"
@@ -25,14 +25,11 @@ tags:
 related_concepts:
   - "[[Administrative Pilgrimage]]"
   - "[[Creole Nationalism]]"
-  - "[[Nationalism]]"
-  - "[[Bureaucracy]]"
 related_theories:
   - "[[Imagined Community]]"
 related_methods: []
 related_instruments: []
-related_persons:
-  - "[[Benedict Anderson]]"
+related_persons: []
 related_facts:
   - "[[Túpac Amaru Rebellion]]"
 related_arguments:
@@ -40,7 +37,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-12
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 > [!policy-context] 政策背景

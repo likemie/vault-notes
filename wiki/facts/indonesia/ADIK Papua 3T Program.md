@@ -12,7 +12,7 @@ subtype: program
 region: indonesia
 fact_region: "indonesia"
 fact_kind: "program"
-fact_related_count: 6
+fact_related_count: 3
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#ede9fe"
@@ -24,10 +24,7 @@ tags:
   - theme/higher-education
   - region/indonesia
   - region/southeast-asia
-related_concepts:
-  - "[[Affirmative Action in Higher Education]]"
-  - "[[Higher Education Access]]"
-  - "[[Maximally Maintained Inequality]]"
+related_concepts: []
 related_theories: []
 related_methods: []
 related_instruments: []
@@ -40,7 +37,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---
