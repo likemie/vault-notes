@@ -1391,14 +1391,6 @@
       ],
       "title": ""
     },
-    "Adrian Simpson, 2017": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
-      ],
-      "title": ""
-    },
     "Aeon et al., 2021": {
       "datasets": [
         "metax:S1310"
@@ -4304,14 +4296,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/research-methodology/Retroduction.md"
-      ],
-      "title": ""
-    },
-    "Andrew Sayer, 2010": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
       ],
       "title": ""
     },
@@ -11167,7 +11151,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
       ],
-      "title": ""
+      "title": "Teacher proof: Why research in education doesn't always mean what it claims, and what you can do about it"
     },
     "Bennett, 2015": {
       "doi": "",
@@ -12246,7 +12230,7 @@
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md",
         "wiki/theories/educational-philosophy/Critical Realism.md"
       ],
-      "title": ""
+      "title": "A realist theory of science"
     },
     "Bhaskar, 1986": {
       "doi": "",
@@ -13059,7 +13043,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
       ],
-      "title": ""
+      "title": "Science/fiction: 'Evidence-based' education, scientific racism, and how learning styles became a myth"
     },
     "Blackburn, 2007": {
       "datasets": [
@@ -16971,7 +16955,7 @@
         "wiki/concepts/higher-education/Economy of Experience.md",
         "wiki/concepts/higher-education/Employability.md"
       ],
-      "title": ""
+      "title": "[Review of the book Visible Learning, by J. Hattie]"
     },
     "Brown, 2014": {
       "doi": "",
@@ -33778,7 +33762,7 @@
         "wiki/persons/uk/Sir Kevan Collins.md",
         "wiki/persons/uk/Steve Higgins.md"
       ],
-      "title": ""
+      "title": "Sports participation"
     },
     "EEF, 2019": {
       "doi": "",
@@ -43017,14 +43001,6 @@
       ],
       "title": ""
     },
-    "Gary Thomas, 2004": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
-      ],
-      "title": ""
-    },
     "Gary-Bobo, 2016": {
       "datasets": [
         "eef:repeating-a-year"
@@ -44503,7 +44479,7 @@
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md",
         "wiki/concepts/research-methodology/Critique of Randomized Controlled Trials.md"
       ],
-      "title": ""
+      "title": "Do randomized controlled trials meet the 'gold standard'? A study of the usefulness of RCTs in the What Works Clearinghouse"
     },
     "Ginsburg, 1978": {
       "doi": "",
@@ -45936,7 +45912,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
       ],
-      "title": ""
+      "title": "Overcoming disadvantage in education"
     },
     "Gorard & Smith, 2006": {
       "doi": "",
@@ -50012,7 +49988,7 @@
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md",
         "wiki/methods/quantitative/Black Box RCTs.md"
       ],
-      "title": ""
+      "title": "Against 'gold standards' in research: On the problem of assessment criteria"
     },
     "Hammerstein et al., 2021": {
       "datasets": [
@@ -53621,7 +53597,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
       ],
-      "title": ""
+      "title": "The teaching and learning toolkit: Technical Appendices"
     },
     "Higgins et al., 2013": {
       "doi": "",
@@ -69218,7 +69194,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
       ],
-      "title": ""
+      "title": "Metaphors we live by"
     },
     "Lakomski, 1999": {
       "doi": "",
@@ -72360,7 +72336,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
       ],
-      "title": ""
+      "title": "The relation between extracurricular activities with academic and social competencies in school age children: A meta-analysis"
     },
     "Lewis, 2005": {
       "doi": "",
@@ -73038,7 +73014,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
       ],
-      "title": ""
+      "title": "Peer reviews of Hattie's Visible Learning (VL)"
     },
     "Lilley, 2022": {
       "doi": "",
@@ -73484,7 +73460,7 @@
         "wiki/arguments/journal-articles/British Educational Research Journal/Argument_Wrigley_2018_BERJ.md",
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
       ],
-      "title": ""
+      "title": "'Proof,' policy & practice: Understanding the role of evidence in improving education"
     },
     "Link & Siegel, 2005": {
       "doi": "",
@@ -87469,7 +87445,7 @@
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md",
         "wiki/concepts/research-methodology/Critique of Effect Size.md"
       ],
-      "title": ""
+      "title": "Understanding the impact of engagement in culture and sport: A systematic review of the learning impacts for young people"
     },
     "Newman et al., 2025": {
       "doi": "",
@@ -90867,7 +90843,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
       ],
-      "title": ""
+      "title": "The age effect which means the 'effect size' is useless"
     },
     "Orben & Przybylski, 2020": {
       "doi": "",
@@ -93223,7 +93199,7 @@
         "wiki/theories/educational-philosophy/Critical Realism.md",
         "wiki/theories/research-methodology/Realist Evaluation.md"
       ],
-      "title": ""
+      "title": "Evidence-based policy: A realist perspective"
     },
     "Payne et al., 1980": {
       "doi": "",
@@ -93394,7 +93370,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
       ],
-      "title": ""
+      "title": "Konkurrencestaten [The competitive state]"
     },
     "Peek, 2005": {
       "doi": "",
@@ -98795,7 +98771,6 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md",
         "wiki/concepts/research-methodology/Critique of Randomized Controlled Trials.md"
       ],
       "title": ""
@@ -101457,13 +101432,13 @@
       "title": "A meta-analysis of the efficacy of classroom management training programs for teachers"
     },
     "Robinson, 2004": {
-      "doi": "",
+      "doi": "https://doi.org/10.3102/0013189X033003026",
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch17.md",
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
       ],
-      "title": ""
+      "title": "An interview with Gene V. Glass"
     },
     "Robinson, 2011": {
       "doi": "",
@@ -102232,7 +102207,7 @@
         "wiki/concepts/learning-science-cognitive-science/Educational Neuroscience.md",
         "wiki/persons/russia/Lev Vygotsky.md"
       ],
-      "title": ""
+      "title": "The politics of neurobiology: Biologism in the service of the state"
     },
     "Rose & Sullivan, 1993": {
       "doi": "",
@@ -102334,7 +102309,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
       ],
-      "title": ""
+      "title": "Lifelines: Life beyond the gene"
     },
     "Rose, 2006": {
       "doi": "",
@@ -103049,14 +103024,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/research-methodology/Retroduction.md"
-      ],
-      "title": ""
-    },
-    "Roy Bhaskar, 1978": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
       ],
       "title": ""
     },
@@ -103975,7 +103942,7 @@
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md",
         "wiki/concepts/educational-philosophy/Research Cage.md"
       ],
-      "title": ""
+      "title": "The relationship between education and evidence"
     },
     "Rømer, 2019": {
       "doi": "",
@@ -105858,7 +105825,7 @@
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md",
         "wiki/theories/educational-philosophy/Critical Realism.md"
       ],
-      "title": ""
+      "title": "Realism and social science"
     },
     "Sayer, 2006": {
       "doi": "",
@@ -105875,7 +105842,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
       ],
-      "title": ""
+      "title": "Reductionism in social science"
     },
     "Saygili & Cetin, 2021": {
       "datasets": [
@@ -109249,7 +109216,7 @@
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md",
         "wiki/facts/uk/Playing for Success.md"
       ],
-      "title": ""
+      "title": "Playing for success: An evaluation of the fourth year"
     },
     "Sharp et al., 2006": {
       "doi": "",
@@ -110065,7 +110032,7 @@
         "wiki/concepts/educational-technology/Extracurricular Activities.md",
         "wiki/concepts/research-methodology/Critique of Effect Size.md"
       ],
-      "title": ""
+      "title": "Do extra-curricular activities in schools improve educational outcomes? A critical review and meta-analysis of the literature"
     },
     "Shulruf, 2010a": {
       "datasets": [
@@ -115267,14 +115234,6 @@
       ],
       "title": ""
     },
-    "Steven Rose, 2005": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
-      ],
-      "title": ""
-    },
     "Steven Strauss, 2001": {
       "doi": "",
       "isbn": "",
@@ -119539,7 +119498,7 @@
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md",
         "wiki/persons/uk/Gary Thomas.md"
       ],
-      "title": ""
+      "title": "Introduction: Evidence and practice"
     },
     "Thomas, 2006": {
       "doi": "10.1177/1098214005283748",
@@ -119556,7 +119515,7 @@
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md",
         "wiki/persons/uk/Gary Thomas.md"
       ],
-      "title": ""
+      "title": "Changing our landscape of inquiry for a new science of education"
     },
     "Thomas, 2015": {
       "datasets": [
@@ -119568,13 +119527,13 @@
       "title": "Leveraging the power of peer-led learning  Investigating effects on STEM performance in urban high schools"
     },
     "Thomas, 2016": {
-      "doi": "",
+      "doi": "https://doi.org/10.17763/1943-5045-86.3.390",
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md",
         "wiki/persons/uk/Gary Thomas.md"
       ],
-      "title": ""
+      "title": "After the gold rush: Questioning the 'gold standard' and reappraising the status of experiment and randomized controlled trials in education"
     },
     "Thomas’s, 1928": {
       "doi": "",
@@ -120519,14 +120478,6 @@
         "wiki/concepts/higher-education/Projectification of Research.md"
       ],
       "title": "New Public Management and Education"
-    },
-    "Tom Bennett, 2013": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md"
-      ],
-      "title": ""
     },
     "Tom Loveless, 2012": {
       "doi": "",

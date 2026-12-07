@@ -125,7 +125,7 @@ updated: 2026-12-07
 > - **为《阅读优先计划》（Reading First）提供法定循证标准** 直接为联邦各州申请 [[No Child Left Behind Act 2001|NCLB]] 阅读专项经费划定了唯合规教材与测评清单。
 
 > [!citation-card] 遴选专家的精英主义准则宣示（Alexandra Wigdor, 1998）
-> 我们的委员会成员纯粹依据其专业知识（expertise）进行选拔，仅此而已……这是首要准则。在此前提下，我们力求在年龄、区域、族裔及相关科学家谱系上保持多元，但最根本的标准始终是专业知识。成员出席委员会并非代表任何团体、利益共同体或既定政策立场；事实上，我们要求所有人把各自的政治主张留在门外。[[Argument_Edmondson_2005_EPAA|(Edmondson, 2005, p. 9)]]
+> 我们的委员会成员纯粹依据其专业知识（expertise）进行选拔，仅此而已……这是首要准则。在此前提下，我们力求在年龄、区域、族裔及相关科学家谱系上保持多元，但最根本的标准始终是专业知识。成员出席委员会不代表任何团体、利益共同体或既定政策立场；事实上，我们要求所有人把各自的政治主张留在门外。[[Argument_Edmondson_2005_EPAA|(Edmondson, 2005, p. 9)]]
 >
 > *Members of our committees are selected for their expertise, period… That is the first criterion. Given that we then select members to try to have a rich and valuable representation of age, region, ethnicity, and obviously the various scientists that need to be there but the primary criterion is always expertise. Members do not sit on our committee as representative of any group or any community of interests, or any policy position and, indeed, we ask that you leave politics at the door.*
 
@@ -155,7 +155,7 @@ updated: 2026-12-07
 > - **独立共识审查面板的政策示范与方法论分歧** [[Argument_Slavin_2002_ER|Slavin (2002, p. 19)]] 对国家阅读委员会（Snow et al., 1998）与国家阅读专家小组（1999）给予高度肯定，指出两者在阅读证据现状上达成了显著共识，产生了难以估量的政策影响力——帮助教育者与政策制定者穿透相互冲突的商业宣称与零散孤立的研究发现，直接把握方法论成熟的学者共同认可的整体证据图景；因此有必要在各类政策议题上常设吸纳不同立场、配备专职研究团队的独立共识面板。相对地，质疑派则担忧该标准排斥了非实验研究与课堂专业裁量。
 
 > [!citation-card] 委员会成员乔安妮·亚特温少数派异见报告（Joanne Yatvin, 2000）
-> 委员会预先设定了极度狭隘的实证标准，系统性忽视了教师在真实课堂中所面临的复杂情境与语言丰富性。将阅读拆解为孤立的机械技能训练并冠以唯一科学真理的头衔，不仅是对阅读教学本质的歪曲，更将剥夺广大一线教育工作者的专业主体性与教学判断力。[[Argument_Edmondson_2005_EPAA|(Edmondson, 2005, p. 10)]]
+> 委员会预先设定了极度狭隘的实证标准，系统性忽视了教师在真实课堂中所面临的复杂情境与语言丰富性。将阅读拆解为孤立的机械技能训练并冠以唯一科学真理的头衔，不仅是对阅读教学本质的歪曲，更将剥夺广大一线教师的专业主体性与教学判断力。[[Argument_Edmondson_2005_EPAA|(Edmondson, 2005, p. 10)]]
 >
 > *The panel adopted a rigid, narrow view of research that excluded valuable qualitative and classroom-based studies, reducing the complex art of reading instruction to isolated, mechanical subskills and stripping teachers of their [[Professional Judgment]].*
 
@@ -166,7 +166,7 @@ updated: 2026-12-07
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
 > | [[Scientifically Based Research]] | Concept | 该委员会核心确立并推向联邦立法中心的科研规范概念。 |
-> | [[Teacher Professional Agency]] | Concept | 该委员会推行的标准化拼读规约直接削弱了一线教师的主体能动性。 |
+> | [[Teacher Professional Agency]] | Concept | 该委员会推行的标准化拼读教学规范直接削弱了一线教师的主体能动性。 |
 > | [[Whole Language]] | Concept | 该委员会审查结论直接针对并压制的核心对立教学流派。 |
 > | [[Elite Theory]] | Theory | 剖析该委员会同质化精英专家结构与[[Discourse\|话语]]垄断的核心政治学理论。 |
 > | [[Subgovernment Theory]] | Theory | 揭示其与国会教育委员会、[[National Institute of Child Health and Human Development\|NICHD]] 官僚及出版商铁三角合谋的理论框架。 |

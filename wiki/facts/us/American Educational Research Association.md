@@ -80,7 +80,7 @@ updated: 2026-12-07
 ---
 
 > [!dev-timeline] 组织发展历程
-> - **1916–1930 — 测量与测验运动奠基期** 伴随 20 世纪初心理测验学与[[Positivism\|实证主义]]教育科学的兴起，早期核心聚焦于标准化测验、[[Academic Achievement\|学业成就]]测评方法与学校行政统计数据的规范化。
+> - **1916–1930 — 测量与测验运动初创期** 伴随 20 世纪初心理测验学与[[Positivism\|实证主义]]教育科学的兴起，早期核心聚焦于标准化测验、[[Academic Achievement\|学业成就]]测评方法与学校行政统计数据的规范化。
 > - **1931–1967 — 跨学科拓展与学术独立建制** 学会逐步吸纳社会学、发展心理学、历史学、哲学与人类学等多元学科视角，于 1968 年正式脱离[[National Education Association\|全美教育协会]]成为完全自治的跨学科全国性联合会，并创办旗舰期刊《美国教育研究杂志》（AERJ）。
 > - **1968–2000 — 政策倡导制度化与方法论多元化** 在华盛顿建立常设政府关系办公室，积极参与联邦民权教育立法与科研拨款审议；在理论上见证了[[Qualitative Research\|质性研究]][[Paradigm\|范式]]与实证量化范式的激烈对话与制度化整合。
 > - **2001–2003 — [[Scientifically Based Research|科学本位研究]]大争鸣与公共审议平台** 面对《不让一个孩子掉队法》（[[No Child Left Behind Act 2001|NCLB]]）与《[[Education Sciences Reform Act 2002|教育科学改革法]]》（ESRA）对“科学本位研究”的硬性界定，AERA 旗舰期刊《教育研究者》（Educational Researcher）成为全美学术共同体抵御单一实验崇拜、捍卫多元探究生态的关键公共讨论平台；学会通过支持[[National Research Council|国家研究委员会]]（NRC）研制六[[Big Science|大科学]]探究原则及积极组织国会听证质证，实质性推动了联邦法律废除对质性研究的贬抑条款，确立了“方法契合[[Research Question|研究问题]]”的法定原则。([[Argument_Eisenhart_Towne_2003_ER|Eisenhart & Towne, 2003, pp. 31–37]])
@@ -103,7 +103,7 @@ updated: 2026-12-07
 
 > [!finding-cards] 核心业务矩阵
 > - **全球旗舰学术出版群** 出版教育学界最高[[Journal Impact Factor|影响因子]]的期刊群，包括《美国教育研究杂志》（AERJ）、《教育研究者》（Educational Researcher）、《教育研究评论》（Review of Educational Research, RER）以及开放获取期刊《AERA Open》。
-> - **年度国际学术盛会（AERA Annual Meeting）** 全球规模最大的教育研究学术会议，每年吸引全球超过 1.5 万名研究者、决策者与实践者就上万篇前沿论文开展研讨交流。
+> - **年度国际学术盛会（AERA Annual Meeting）** 全球规模最大的教育研究学术会议，每年吸引全球超过 1.5 万名研究者、决策者与实践者就上万项前沿研究开展研讨交流。
 > - **AERA [[AERA Congressional Fellowship Program\|国会政策研究员计划]]** 选拔处于职业生涯中前期的优秀教育学者，全额资助其入驻美国参众两院议员或专门委员会办公室担任为期一年的全职立法幕僚，培育兼通高深学问与政策逻辑的领军人才。[[Argument_Serpell_2020_EducPsychol\|(Serpell, 2020, pp. 46–47)]]
 > - **行业黄金标准指南** 与美国心理学会（APA）、全美教育测量学会（NCME）联合研制并定期修订出版《教育与心理测试标准》（Standards for Educational and Psychological Testing），成为全美教育评价、法庭裁判与行政问责的法定技术基石。
 > - **国会山立法参访与政策宣讲（Capitol Hill Days）** 每年组织学者代表团开展数十场与国会两院议员及幕僚的面对面简报会，就联邦科研预算（[[Institute of Education Sciences\|IES]] 与 [[National Science Foundation\|NSF]]）、平权法案与心理健康等紧迫议题输送非党派实证研究支撑。
@@ -117,7 +117,7 @@ updated: 2026-12-07
 
 > [!finding-cards] 关键成效与辐射影响
 > - **确立现代教育科学的研究规范与方法伦理** AERA 制定的同行评议准则、测试标准及科研伦理指南，深刻规范了近一个世纪以来的全球教育研究，成为世界各国教育研究协会参照的核心模板。
-> - **打通象牙塔与国会山的制度化沟通闭环** 通过国会政策研究员机制与常设政府关系管道，AERA 成功帮助教育学界打破了“自我循环、自说自话”的狭隘天地，使研究证据有效嵌入了联邦 [[Elementary and Secondary Education Act of 1965\|ESEA]] 历次重新授权、IDEA 残障学生立法及[[Higher Education Act of 1965\|高等教育法]]案（HEA）的修正案起草中。[[Argument_Serpell_2020_EducPsychol\|(Serpell, 2020, pp. 46–47)]]
+> - **打通象牙塔与国会山的制度化沟通渠道** 通过国会政策研究员机制与常设政府关系管道，AERA 成功帮助教育学界打破了“自我循环、自说自话”的狭隘天地，使研究证据有效嵌入了联邦 [[Elementary and Secondary Education Act of 1965\|ESEA]] 历次重新授权、IDEA 残障学生立法及[[Higher Education Act of 1965\|高等教育法]]案（HEA）的修正案起草中。[[Argument_Serpell_2020_EducPsychol\|(Serpell, 2020, pp. 46–47)]]
 > - **捍卫教育科学研究的联邦预算底线** 在历次联邦财政紧缩与意识形态冲击期间，AERA 联合全美高等教育联盟，持续游说国会捍卫对 [[Institute of Education Sciences\|IES]] 与 [[National Science Foundation\|NSF]] 科学教育研究的拨款规模，确保了全美大规模实证教育科研的财政命脉。
 
 ---
