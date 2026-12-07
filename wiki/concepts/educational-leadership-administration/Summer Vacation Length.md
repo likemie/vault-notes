@@ -71,7 +71,7 @@ updated: 2026-12-07
 ---
 
 > [!warning|limits] 适用局限
-> MetaX 所收录的暑期长度证据仅基于 1 项早期元分析（Cooper et al., 1996），稳健性评级极低（1 星），且不同国家与地区夏季长假制度差异极大，单独依据该合并点估计无法支持跨国通用的校历改革决策。[[Argument_Beywl_Zierer_2014_TranslationAndRevision|(Beywl & Zierer, 2014, p. 153)]] 此外，保罗·冯·希佩尔（Paul von Hippel, 2019）指出，早期关于暑期学习滑坡的经典结论在当代难以复现，主因在于现代计算机自适应标准化测验与传统纸笔测验的测量属性存在实质差异，历史证据同样受限于测验形态演进与测量漂移。[[Argument_Ross_Morrison_2021_ECNUROE|(Ross & Morrison, 2021, p. 111)]]
+> MetaX 所收录的暑期长度证据仅基于 1 项早期元分析（Cooper et al., 1996），稳健性评级极低（1 星），且不同国家与地区夏季长假制度差异极大，单独依据该合并点估计无法支持跨国通用的校历改革决策。[[Argument_Beywl_Zierer_2014_TranslationAndRevision|(Beywl & Zierer, 2014, p. 153)]] 此外，保罗·冯·希佩尔（Paul von Hippel）指出，早期关于暑期学习滑坡的经典结论在当代难以复现，主因在于现代计算机自适应标准化测验与传统纸笔测验的测量属性存在实质差异（von Hippel, 2019），历史证据同样受限于测验形态演进与测量漂移。[[Argument_Ross_Morrison_2021_ECNUROE|(Ross & Morrison, 2021, p. 111)]]
 
 ---
 
