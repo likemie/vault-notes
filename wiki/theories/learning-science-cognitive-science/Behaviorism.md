@@ -95,7 +95,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-17
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
@@ -281,6 +281,12 @@ updated: 2026-12-07
 > >
 > > - **行为主义产出测评导向（英美国家标准模式）** 聚焦终端考试产出与可测量行为指标，将真实的教学生成与认知互动置于黑箱之中。
 > > - **欧陆教学论与行动陶冶传统（[[Argument_Ertl_2006_ORE|Ertl, 2006]]; [[Argument_Terhart_2014_HolyGrail|Terhart, 2014, p. 21]]）** 强调教学内容的选择与[[Didactic Analysis|教学分析]]、师生反思对话及自主探索空间，坚决抵制将教育降格为去情境化的外显行为指标与生产主义量化框架，批判其抑制了学生的创造性与审美体验。
+>
+> > [!axis] 古典输入—输出行为主义 vs 现代认知社会行为主义
+> > 争论以统计关联识别教育影响因素的当代[[Evidence-Based Education|循证教育]]研究（如 [[Visible Learning]]），究竟属于机械因果决定论的复归，还是建基于条件化循环的现代行为科学。
+> >
+> > - **机械行为主义指控立场（Larsen, in Bjerre et al., 2017, p. 104）** 将 [[Visible Learning]] 对教学干预与学业成就统计关联的分析类比为台球游戏或机械清洁系统，指责其把教学还原为线性的刺激—反应因果关系。
+> > - **现代条件化循环辩护立场（[[Argument_Qvortrup_2019_NordSTEP|Qvortrup, 2019]]; Qvortrup, 2013）** 区分 20 世纪初的古典行为主义与受认知、社会科学滋养的现代行为主义：后者以心理因素与社会环境条件中介外部刺激（如 Bandura, 1977 的[[Self-Efficacy|自我效能感]]理论与 Hattie & Timperley, 2008 的[[Feedback|反馈]]机制），因而量化研究只能报告统计概率而非简单因果律（Hattie, 2009, p. 3）。
 
 > [!critique] 批评索引
 > - [[Argument_Nielsen_2021_NordPsych|Nielsen and Klitmøller (2021a)]] — 系统解构可见学习底层的斯金纳—[[Robert Glaser|格拉泽]]行为主义谱系，揭示其如何通过[[Construct|构念]]混淆拼凑虚高反馈效应，并将复杂育人实践异化为[[Neo-Taylorism|新泰勒主义]]控制工具。
@@ -299,3 +305,4 @@ updated: 2026-12-07
 > - [[Argument_Jornitz_2022_Bildung_algorithmic|Jornitz and Klinge (2022)]] — 考察算法教育与数字化学习平台如何复活[[B. F. Skinner|斯金纳]]操作条件反射，指出其以行为控制消解深层理解的教学弊端。
 > - [[Argument_Ertl_2006_ORE|Ertl (2006)]] — 剖析德国 PISA 冲击后外部引进的能力测试行为主义取向对德意志本土欧陆教学论（Didaktik）和全人教化（Bildung）传统的系统性冲击与范式冲突。
 > - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 指出行为主义以动物条件反射与机械奖惩替代文化符号中介，与[[Charles Taylor|泰勒]]制科学管理共同生产出[[Alienation|异化]]学习（p. 118）。
+> - [[Argument_Qvortrup_2019_NordSTEP|Qvortrup (2019)]] — 区分古典输入—输出行为主义与现代条件化循环行为主义，反驳丹麦学界对 [[Visible Learning]] 机械因果论的指控。

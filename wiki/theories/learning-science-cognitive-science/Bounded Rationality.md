@@ -64,7 +64,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-03
-updated: 2026-11-11
+updated: 2026-12-08
 ---
 
 ---
@@ -76,7 +76,7 @@ updated: 2026-11-11
 > - **知识位置** 诞生于行为科学、认知心理学与组织决策学[[Comparative Education as a Cross-Sectional Area|交叉领域]]，随后广泛辐射至比较政治经济学、[[Evolutionary Economics|演化经济学]]、[[National Innovation System|国家创新系统]]学派与教育[[Professional Judgment|专业判断]]理论。
 
 > [!claim] 核心判断
-> 人类理性的边界不是可以通过增加数据或算法计算就能彻底消除的临时性技术缺陷，而是主体所面对的客观环境复杂性结构性超出其神经计算与认知处理能力（“任务的复杂性大于行动者的实践能力”）；在微观教学中，这意味着教师面对课堂不确定性必须依靠经验规则与高频反馈开展[[Professional Judgment|专业判断]]；在宏观经济与技术演化中，有限理性与本地化学习使得不同国家的微观互动网络深植于特定制度母体，直接打破了全球化技术自然趋同神话，决定了制度多样性与发展[[Path Dependence|路径依赖]]的必然性。[[Argument_Qvortrup_2019_NordSTEP|(Qvortrup, 2019, p. 6)]]; [[Argument_Freeman_1995_CJE|(Freeman, 1995, p. 11)]]
+> 人类理性的边界源自客观环境复杂性在结构上超出了主体的神经计算与认知处理能力（“任务的复杂性大于行动者的实践能力”），无法单靠增加数据或算法计算来彻底消除；在微观教学中，这意味着教师面对课堂不确定性必须依靠经验规则与高频反馈开展[[Professional Judgment|专业判断]]；在宏观经济与技术演化中，有限理性与本地化学习使得不同国家的微观互动网络深植于特定制度母体，直接打破了全球化技术自然趋同神话，决定了制度多样性与发展[[Path Dependence|路径依赖]]的必然性。[[Argument_Qvortrup_2019_NordSTEP|(Qvortrup, 2019, p. 6)]]; [[Argument_Freeman_1995_CJE|(Freeman, 1995, p. 11)]]
 
 ---
 
@@ -90,17 +90,17 @@ updated: 2026-11-11
 > - **1969/1996 — 人工科学与复杂任务界定** [[Herbert A. Simon]] 进一步提炼出复杂专业任务的根本属性：任务的内在复杂性天然大于行动者的实践计算能力。[[Argument_Qvortrup_2019_NordSTEP|(Qvortrup, 2019, p. 6)]]
 > - **1978 — 诺贝尔经济学奖肯定** 瑞典皇家科学院授予西蒙诺贝尔经济学奖，表彰其对经济组织内部决策过程的开创性研究。
 > - **1990s — [[Evolutionary Economics|演化经济学]]与[[National Innovation System|国家创新系统]]微观基础重构** [[Bengt-Åke Lundvall|本格特-奥克·伦德瓦尔]]（Lundvall, 1993）与[[Chris Freeman|克里斯·弗里曼]]（[[Argument_Freeman_1995_CJE|Freeman, 1995]]）将有限理性与不确定性确立为演化经济学的微观行为公理，指出正因为主体是有限理性的，技术与知识传播高度依赖面对面的本地化互动学习（Localized Learning）与社会信任网络，从而从微观机理上[[Falsification|证伪]]了技术全球平滑[[Convergence Theory in Comparative Education|趋同论]]。[[Argument_Freeman_1995_CJE|(Freeman, 1995, p. 11)]]
-> - **2019 — 教育哲学与[[Professional Judgment|专业判断]]理论应用** Ane [[Argument_Qvortrup_2019_NordSTEP|Qvortrup (2019)]]将有限理性引入教学与学习关系分析，与[[Niklas Luhmann|卢曼]]（Luhmann）的技术[[Deficit Framing|赤字理论]]结合，论证[[Visible Learning|可见的学习]]（[[Visible Learning]]）提供的仅是概率假设而非确定性配方，捍卫了教师面对不可预测反思循环时的专业判断地位。[[Argument_Qvortrup_2019_NordSTEP|(Qvortrup, 2019, pp. 6–7)]]
+> - **2019 — 教育哲学与[[Professional Judgment|专业判断]]理论应用** [[Lars Qvortrup|拉尔斯·克沃特鲁普]]（Lars Qvortrup）将有限理性引入教学与学习关系分析，与[[Niklas Luhmann|卢曼]]（Luhmann）的[[Technology Deficit of Education|教育技术赤字]]理论结合，论证[[Visible Learning|可见的学习]]提供的仅是概率假设而非确定性配方，捍卫了教师面对不可预测反思循环时的专业判断地位。[[Argument_Qvortrup_2019_NordSTEP|(Qvortrup, 2019)]]
 
 ---
 
-> [!entry-map] 关键概念与理论构件
+> [!theory-constructs] 关键概念与理论构件
 >
 > | 构件 | 类型 | 在理论中的功能 |
 > |:-----|:-----|:--------------|
-> | 复杂性的不可化约性（Irreducible Complexity） | 前提 | 确立专业工作与环境状态不是可机械还原为单向输入—输出因果链条的简单系统。[[Argument_Qvortrup_2019_NordSTEP\|(Qvortrup, 2019, p. 6)]] |
+> | 复杂性的不可化约性（Irreducible Complexity） | 前提 | 确立专业工作与环境状态属于非线性复杂系统，无法机械还原为单向输入—输出因果链条。[[Argument_Qvortrup_2019_NordSTEP\|(Qvortrup, 2019, p. 6)]] |
 > | 理性赤字（Rationality Deficit） | 核心机制 | 描述行动者面临认知处理瓶颈，不可能拥有做出一览无余全局决策所需的全部信息。 |
-> | 反馈作为修正机制（[[Feedback]] as Correction） | 操作机制 | 行动者不依赖僵化预设方案，而是根据行动结果与交互反应开展动态调整与小步试错。[[Argument_Qvortrup_2019_NordSTEP\|(Qvortrup, 2019, pp. 6–7)]] |
+> | 反馈作为修正机制（[[Feedback]] as Correction） | 操作机制 | 行动者依据行动结果与交互反应开展动态调整与小步试错，避免僵化套用预设方案。[[Argument_Qvortrup_2019_NordSTEP\|(Qvortrup, 2019, pp. 6–7)]] |
 > | 本地化互动学习（Localized Interactive Learning） | 宏观延伸机制 | 在不确定性与有限理性下，行动者高度依附地理、文化与制度相近性以降低交往摩擦并建立隐性共识。[[Argument_Freeman_1995_CJE\|(Freeman, 1995, p. 11)]] |
 > | [[Professional Judgment\|专业判断]] | 领域构件 | 教师在教学情境中将宏观实证研究证据与微观情境动态弥合的关键中介能力。[[Argument_Qvortrup_2019_NordSTEP\|(Qvortrup, 2019, p. 7)]] |
 
@@ -139,7 +139,7 @@ updated: 2026-11-11
 > [!theory-boundary] 局限性与适用边界
 > - **适合分析** 高度不确定、非线性、[[Variable|变量]]交织的复杂专业任务（如教育、医疗、公共管理）以及技术变迁与组织制度演化。
 > - **成立条件** 承认行动者具有主观能动性与反思潜能，同时承认环境具有非平稳与开放特征。
-> - **解释不足** 有限理性理论虽然突破了完全理性假设，但其概念内核仍围绕“理性”与“认知计算”展开，对情感冲动、潜意识欲望、无意识社会[[Habitus|惯习]]（[[Habitus]]）以及纯粹权力压迫机制的阐释相对有限。
+> - **解释不足** 有限理性理论虽然突破了完全理性假设，但其理论核心仍围绕“理性”与“认知计算”展开，对情感冲动、潜意识欲望、无意识社会[[Habitus|惯习]]（[[Habitus]]）以及纯粹权力压迫机制的阐释相对有限。
 > - **转化困难** 行动者的具体“认知边界”难以像古典最优点那样通过数学解析解精确标定，往往需要结合质性情境分析与启发式个案重构。
 > - **不能直接推出** 不能单凭有限理性推导出行动者的一切直觉判断必然有效，亦不能据此否定宏观实证研究（如[[Effect Size|效应量]]或计量统计）作为背景参考证据的重要启发价值。[[Argument_Qvortrup_2019_NordSTEP|(Qvortrup, 2019, p. 7)]]
 
@@ -159,6 +159,6 @@ updated: 2026-11-11
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Qvortrup_2019_NordSTEP|Qvortrup, 2019]] — 将西蒙有限理性理论引入教育学，论证复杂教学任务必然存在理性赤字，由此确立了教师依据实证[[Hypothesis|研究假设]]并在反馈中动态修正的“[[Professional Judgment|专业判断]]”合法性。
+> - [[Argument_Qvortrup_2019_NordSTEP|Qvortrup (2019)]] — 将西蒙有限理性理论引入教育学，论证复杂教学任务必然存在理性赤字，由此确立了教师依据实证[[Hypothesis|研究假设]]并在反馈中动态修正的“[[Professional Judgment|专业判断]]”合法性。
 > - [[Argument_Freeman_1995_CJE|Freeman, 1995]] — 援引[[Bengt-Åke Lundvall|伦德瓦尔]]（Lundvall, 1993）关于不确定性、本地化学习与有限理性的微观假说，[[Falsification|证伪]]跨国公司抹平国家差异的全球化神话，论证国家与[[Regional Innovation System|区域创新系统]]在维持制度多样性与试错空间中的决定性功能。
 > - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch19|Cohen et al., 2011, Ch. 19]] — 在基于主体建模（[[Agent-based Modelling|ABM]]）与复杂系统仿真中，以有限理性主体为基本行动单位，模拟微观互动如何自下而上生成宏观复杂网络模式。
