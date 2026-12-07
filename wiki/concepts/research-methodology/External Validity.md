@@ -7,7 +7,7 @@ aliases:
 summary: "研究结果能够推广到更广泛总体、案例、情境、时间或环境的程度，在量化研究中关乎从样本到总体的统计推广，在质性研究中转化为可比较性和可迁移性"
 type: concept
 domain: "research-methodology"
-related_count: 60
+related_count: 61
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -35,6 +35,7 @@ related_concepts:
   - "[[Causality]]"
   - "[[Fade-out Effect]]"
   - "[[Implementation Fidelity]]"
+  - "[[Teacher Quality]]"
   - "[[Reliability]]"
   - "[[Credibility Revolution]]"
   - "[[Paradigm]]"
@@ -156,7 +157,7 @@ updated: 2026-12-07
 > **规模化推进中的培训模式衰减与基线竞争** 在小规模效力试验（Efficacy Trials）阶段，研究团队能够为一线人员提供密集培训与持续指导，[[Implementation Fidelity|实施保真度]]极高，易在理想条件下产生显著正向效应；然而当项目推向大规模实效试验（Effectiveness Trials）时，培训模式被层层稀释，外部督导弱化，且基层机构面临多样化常态活动的高基线竞争，导致效力阶段的积极结果往往在实效阶段无法复现。大规模推广必须建立前置的扩展试点机制。[[Argument_Edovald_Nevill_2021_ECNUROE|(Edovald & Nevill, 2021, p. 57)]]
 
 > [!claim] [[Argument_Wiliam_2019_ERE|Wiliam (2019)]]
-> **样本偏倚、[[Random Assignment|随机化]]受损与师资供给瓶颈** 即使是在教育领域设计最严谨的随机试验，其结论向全州或外州推广仍可能因三重机制受挫：其一，试验准入门槛可能筛选出规模更大或特定群体比例更高的非典型学校；其二，家长施压或跨组流动可能破坏随机分配协议并导致对照组数据缺失；其三，局部试验仅需少量新增教师，而全州规模化推行会迅速耗尽合格师资储备并诱发资深教师向富裕地区流动，从而拉低弱势学校的平均师资质量并逆转原有干预效果。[[Argument_Wiliam_2019_ERE|(Wiliam, 2019)]]
+> **样本偏倚、[[Random Assignment|随机化]]受损与师资供给瓶颈** 即使是在教育领域设计最严谨的随机试验，其结论向全州或外州推广仍可能因三重机制受挫：其一，试验准入门槛可能筛选出规模更大或特定群体比例更高的非典型学校；其二，家长施压或跨组流动可能破坏随机分配协议并导致对照组数据缺失；其三，局部试验仅需少量新增教师，而全州规模化推行会迅速耗尽合格师资储备并诱发资深教师向富裕地区流动，从而拉低弱势学校的平均[[Teacher Quality|师资质量]]并逆转原有干预效果。[[Argument_Wiliam_2019_ERE|(Wiliam, 2019)]]
 
 ---
 

@@ -9,9 +9,9 @@ subtype: organization
 region: uk
 fact_region: "uk"
 fact_kind: "organization"
-fact_related_count: 129
-fact_related_level: 12
-fact_related_stars: "💎💎💎💎"
+fact_related_count: 136
+fact_related_level: 13
+fact_related_stars: "💎💎💎💎⭐"
 fact_related_color: "#fecdd3"
 org_type: "foundation"
 headquarters: "London, UK"
@@ -79,6 +79,10 @@ related_concepts:
   - "[[Public-Private Partnership]]"
   - "[[Venture Philanthropy]]"
   - "[[Transnational Education]]"
+  - "[[Tracking]]"
+  - "[[Teacher Quality]]"
+  - "[[Homework]]"
+  - "[[Research Literacy]]"
 related_theories:
   - "[[Cognitive Load Theory]]"
   - "[[Critical Realism]]"
@@ -136,6 +140,7 @@ related_facts:
   - "[[What Works Clearinghouse]]"
   - "[[Evidence for ESSA]]"
   - "[[Evidence Network]]"
+  - "[[Playing for Success]]"
   - "[[National Center for Education Evaluation and Regional Assistance]]"
   - "[[Strong Beginnings Report]]"
   - "[[EPPI-Centre]]"
@@ -158,7 +163,9 @@ related_arguments:
   - "[[Argument_Cowen_2019_ERE]]"
   - "[[Argument_Kelly_2025_ROE]]"
   - "[[Argument_Wrigley_2018_BERJ]]"
+  - "[[Argument_Wrigley_2019_ERE]]"
   - "[[Argument_Cowen_2015_CHESS]]"
+  - "[[Argument_Wiliam_2019_ERE]]"
 confidence: high
 status: completed
 created: 2026-06-06
@@ -382,7 +389,7 @@ updated: 2026-12-07
 > [!critique-logic] 案例三：实验控制设计与教育能动性（Agency）的[[Ontology\|本体论]]冲突
 > EEF 主导的 RCT [[Paradigm\|范式]]倾向于将教师的主观教学热情、[[Reflexivity\|反思性]]调整以及学生的能动性推理视为需要被严加控制的干扰噪声或混淆[[Variable\|变量]]，盲目追求干预方案的标准化（Teacher-Proof）。
 > 
-> 批判实在论与[[Realist Evaluation\|实在论评估]]（Realist Evaluation）表明，教育干预是否产生积极效果，在本体论上恰恰取决于教师在具体微观情境中的[[Professional Judgment\|专业判断]]（Professional Judgment）以及学生的能动性反应。将能动性视为实验污染物的[[Positivism\|实证主义]]进路，在根本上背离了教育实践的开放系统属性([[Argument_Wrigley_2018_BERJ\|Wrigley, 2018, pp. 6–7]])。[[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] 进一步通过 EEF 工具包“体育参与”条目（将依托足球俱乐部学习中心与一对一辅导的 *Playing for Success* 项目归因于体育活动）及 Fresh Start 试验报告隐去阅读困难成因分析的案例，揭示其实验评价与二阶汇总中的因果机制缺失（pp. 117, 120–122）。
+> 批判实在论与[[Realist Evaluation\|实在论评估]]（Realist Evaluation）表明，教育干预是否产生积极效果，在本体论上恰恰取决于教师在具体微观情境中的[[Professional Judgment\|专业判断]]（Professional Judgment）以及学生的能动性反应。将能动性视为实验污染物的[[Positivism\|实证主义]]进路，在根本上背离了教育实践的开放系统属性([[Argument_Wrigley_2018_BERJ\|Wrigley, 2018, pp. 6–7]])。[[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] 进一步通过 EEF 工具包“体育参与”条目（将依托足球俱乐部学习中心与一对一辅导的 *[[Playing for Success]]* 项目归因于体育活动）及 Fresh Start 试验报告隐去阅读困难成因分析的案例，揭示其实验评价与二阶汇总中的因果机制缺失（pp. 117, 120–122）。
 
 > [!critique-logic] 案例四：内部方法学反思——常态对照基线高企与规模化效应递减（[[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald & Nevill, 2021, pp. 56–57]]）
 > EEF 资深评估团队自述揭示：Lortie-Forgues and Inglis (2019) 重新分析 EEF 与[[National Center for Education Evaluation and Regional Assistance\|国家教育评估与区域援助中心]]（National Center for Education Evaluation and Regional Assistance，NCEE）资助的 141 项 RCT 发现平均效应量仅为 $0.06$ 标准差。面对极少有干预能显著胜过[[Business as Usual\|常态教学]]（business as usual）的质疑，EEF 反思指出：一方面，缺乏显著正效应往往反映了常态学校教学本身的高水准基线，识别哪些流行做法无效对于避免公共资金浪费具有同等重要的价值；另一方面，干预在小规模[[Efficacy Trial\|效力试验]]（efficacy）阶段的显著成效往往难以在大规模效果试验（effectiveness）阶段复现，统计功效所需的大样本迫使提供方过快扩张，从而稀释了教师培训与[[Implementation Fidelity\|实施保真度]]，催生了向现实主义试验与适应性设计演进的迫切诉求。
@@ -437,5 +444,5 @@ updated: 2026-12-07
 > - [[Argument_Bainbridge_2022_ROE|Bainbridge et al. (2022)]] — 批判英国政府在应对疫情学业损失时选择性动员与搁置 EEF 证据的管理主义异化。
 > - [[Argument_Cowen_2019_ERE|Cowen (2019)]] — 分析新自由主义英格兰教育治理中以数字治理合规对学校领导实践的塑造。
 > - [[Argument_Cowen_2015_CHESS|Cowen et al. (2015)]] — 基于英格兰教师访谈评估 EEF 早期证据传递成效，指出工具包缺少离散度与本地实施指引，并建议拓展教师与校长培训及避免将证据单向打包为静态产品（pp. 14–17, 21–22, 39–40）。
-> - [[Argument_Wiliam_2019_ERE|Wiliam (2019)]]：指出 EEF 2019 年数学能力分组项目因学校拒绝随机分配且缺乏师资质量测量，难以区分能力分组效应与师资分配效应；并引述 [[Argument_Cowen_2019_ERE|Cowen (2019)]] 说明 EEF 对反馈的高排名促使督学向教师施压改进作业批改，尽管其综述中鲜有研究直接考察批改作业。
-> - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 追踪 EEF“体育参与”与 Fresh Start 案例，批判其因果机制缺失及单维度“研究素养”导向（pp. 117, 120–124）。
+> - [[Argument_Wiliam_2019_ERE|Wiliam (2019)]]：指出 EEF 2019 年数学[[Tracking|能力分组]]项目因学校拒绝随机分配且缺乏[[Teacher Quality|师资质量]]测量，难以区分能力分组效应与师资分配效应；并引述 [[Argument_Cowen_2019_ERE|Cowen (2019)]] 说明 EEF 对反馈的高排名促使督学向教师施压改进[[Homework|作业]]批改，尽管其综述中鲜有研究直接考察批改作业。
+> - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 追踪 EEF“体育参与”与 Fresh Start 案例，批判其因果机制缺失及单维度“[[Research Literacy|研究素养]]”导向（pp. 117, 120–124）。

@@ -13,7 +13,7 @@ subtype: policy
 region: finland
 fact_region: "finland"
 fact_kind: "policy"
-fact_related_count: 20
+fact_related_count: 21
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dbeafe"
@@ -27,6 +27,7 @@ tags:
   - region/finland
 related_concepts:
   - "[[Research Universities]]"
+  - "[[Teacher Quality]]"
   - "[[Microteaching]]"
   - "[[Lecturing]]"
   - "[[Normal School]]"
@@ -55,7 +56,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-11-08
-updated: 2026-11-21
+updated: 2026-12-07
 ---
 
 ---
@@ -69,7 +70,7 @@ updated: 2026-11-21
 ---
 
 > [!claim] 核心定性
-> 芬兰大学附属教师实习学校体系是维系芬兰高水准师资质量的临床教学实体，通过将高资质资深指导教师的微观带教、前沿教育科研试验与师范生递进式跟岗实践融为一体，确保了严谨教学法与学术研究能力的代际传承。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, pp. 18–19)]]
+> 芬兰大学附属教师实习学校体系是维系芬兰高水准[[Teacher Quality|师资质量]]的临床教学实体，通过将高资质资深指导教师的微观带教、前沿教育科研试验与师范生递进式跟岗实践融为一体，确保了严谨教学法与学术研究能力的代际传承。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, pp. 18–19)]]
 
 > [!policy-design] 临床实训架构与制度机制
 > - **双重职能定位** 实习学校既是服务当地社区、承担完整义务教育与普通高中教学任务的正规公立学校，又是专门为大学师范生提供临床见习、独立试讲、[[Microteaching|微格教学]]与[[Action Research|行动研究]]的实验基地。

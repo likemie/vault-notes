@@ -8,10 +8,10 @@ aliases:
 summary: "刻画学生在特定学科领域中理解与能力从初阶向高阶演进的连续性发展轨迹，为课程标准编制、形成性评价与教学干预提供共同参照语言；在标准研制中呈现出由早期学段经验心理学测绘向高阶学段学科逻辑演绎的证据形态分化"
 type: concept
 domain: "curriculum"
-related_count: 28
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 31
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - theme/curriculum
   - theme/assessment
@@ -21,6 +21,7 @@ related_concepts:
   - "[[Construct]]"
   - "[[Scaffolding]]"
   - "[[Determinism]]"
+  - "[[Learning Outcomes]]"
   - "[[Epistemic Ascent]]"
   - "[[Epistemology]]"
   - "[[Formative Assessment]]"
@@ -36,6 +37,7 @@ related_concepts:
   - "[[Teacher Effects]]"
   - "[[Surface and Deep Learning]]"
   - "[[Professional Judgment]]"
+  - "[[History Didactics]]"
 related_instruments:
   - "[[Assessment Tools for Teaching and Learning]]"
 related_persons:
@@ -44,6 +46,7 @@ related_facts:
   - "[[Common Core State Standards]]"
   - "[[American Federation of Teachers]]"
   - "[[Tennessee Value-Added Assessment System]]"
+  - "[[Gymnasium]]"
 related_arguments:
   - "[[Argument_Hattie_2005_ACER]]"
   - "[[Argument_McDonnell_2013_AmJE]]"
@@ -68,7 +71,7 @@ updated: 2026-12-07
 > [!citation-card] 学业进阶是突破学习提升瓶颈的关键基石
 > 课程产出必须蕴含学业进阶维度。新西兰的研究表明，教师群体对学业进阶缺乏共同理解，很可能是阻碍学生学业成果提升的最严重瓶颈。尽管教师会分享教学活动或学生故事，但极少深入探讨理解水平、挑战难度以及达标所需期望，导致教师每年仅凭未经检验的内隐信念要求学生，造成表现起伏不定。问责系统的核心目的之一正是协助构建进阶的共同语言。[[Argument_Hattie_2005_ACER|(Hattie, 2005, p. 14)]]
 >
-> *Outcomes from curricula must have a sense of achievement progression. From our New Zealand research, it is most defensible to claim that a common understanding among teachers of progression is probably the greatest chokepoint to the enhancement of learning outcomes for students... One of the major purposes of an accountability system is to assist in articulating a common language of progression.*
+> *Outcomes from curricula must have a sense of achievement progression. From our New Zealand research, it is most defensible to claim that a common understanding among teachers of progression is probably the greatest chokepoint to the enhancement of [[Learning Outcomes|learning outcomes]] for students... One of the major purposes of an accountability system is to assist in articulating a common language of progression.*
 
 > [!boundary]- 概念边界
 > - 不等于 [[Epistemic Ascent|认识论上升]]（Epistemic Ascent） — 认识论上升侧重哲学与[[Epistemology|认识论]]层面上学科公理体系由具象向抽象的逻辑演进与认识方式转向（规范性哲学导向）；学业进阶则侧重学生在具体学科内容、核心技能与表现水平上的实际认知发展轨迹与测绘里程碑（实证心理学导向）。
@@ -176,4 +179,4 @@ updated: 2026-12-07
 > - [[Argument_Hattie_2005_ACER|Hattie (2005)]] — 系统阐释学业进阶对于打破学校数据过载与提升教学效能的关键论证。
 > - [[Argument_McDonnell_2013_AmJE|McDonnell and Weatherford (2013)]] — 考证 CCSS 标准研制中学习进阶在不同学段的实证基础分化与同行审查校准机制。
 > - [[Argument_Terhart_2014_HolyGrail|Terhart (2014)]] — 援引田纳西增值追踪数据（TVAAS），论述前 20% 与后 20% 教师对学生学业进阶（提升 52 vs 14 个百分位点）的深远分流效应。
-> - [[Argument_Demantowsky_Waldis_2014_HistoryEducation|Demantowsky and Waldis (2014)]] — 从历史教学论指出精确把握历史学习进阶须依托领域特异性历史学习心理学，并回应小学历史思维启蒙与文理中学批判反思之间的学段差异（pp. 104, 111–112）。
+> - [[Argument_Demantowsky_Waldis_2014_HistoryEducation|Demantowsky and Waldis (2014)]] — 从[[History Didactics|历史教学论]]指出精确把握历史学习进阶须依托领域特异性历史学习心理学，并回应小学历史思维启蒙与[[Gymnasium|文理中学]]批判反思之间的学段差异（pp. 104, 111–112）。

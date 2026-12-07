@@ -7,7 +7,7 @@ title: "Argument_Zierer_2015_KAS"
 argument_key: "Argument_Zierer_2015_KAS"
 argument_display_title: "Kernbotschaften aus John Hatties Visible Learning (2., überarb"
 argument_kind: "report"
-argument_related_count: 106
+argument_related_count: 105
 argument_related_level: 10
 argument_related_stars: "💎💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -44,8 +44,6 @@ related_concepts:
   - "[[Summer Vacation Length]]"
   - "[[Publication Bias]]"
   - "[[Variable]]"
-  - "[[Barometer of Achievement]]"
-  - "[[Zone of Desired Effects]]"
   - "[[Student-Teacher Relationship]]"
   - "[[Effective Teaching]]"
   - "[[School Leadership]]"
@@ -61,8 +59,8 @@ related_concepts:
   - "[[Reflexivity]]"
   - "[[Discourse]]"
   - "[[Language Skills]]"
-  - "[[Rote Learning]]"
   - "[[Optimization Trap]]"
+  - "[[Rote Learning]]"
   - "[[Intercultural Education]]"
   - "[[Self-reported Grades]]"
   - "[[Prior Achievement]]"
@@ -87,6 +85,7 @@ related_concepts:
   - "[[Extracurricular Activities]]"
   - "[[Whole Language]]"
   - "[[Microteaching]]"
+  - "[[Teacher Quality]]"
   - "[[Teacher Expectations]]"
   - "[[Teacher Effects]]"
   - "[[Teacher Subject Matter Knowledge]]"
@@ -239,13 +238,13 @@ issuing_organization: "[[Konrad-Adenauer-Stiftung]]"
 > **方法论定位** 每种研究方法皆有利弊，必须在既定研究目标下权衡其效用，既不可神化数据规模，亦不可因方法局限全盘否定其综合价值（pp. 12, 14）。
 
 > [!def] 效应量与 d = 0.40 基准线
-> 为使不同研究具备可比性，元分析以统计显著关联为前提，采用[[Effect Size|效应量]] $d$ 衡量两[[Variable|变量]]关联的实质强弱（学界称作证据）（p. 12）。单纯区分正负值过于粗糙，哈蒂遂将 800 余项元分析的全部效应量求取总均值，得出 $d = 0.40$ 作为衡量教学干预的基准线，其核心诉求简明直接，即优于平均水平，并在[[Barometer of Achievement|哈蒂气压计]]（Hattie-Barometer）中将效应量划分为四个区间（p. 13）。
+> 为使不同研究具备可比性，元分析以统计显著关联为前提，采用[[Effect Size|效应量]] $d$ 衡量两[[Variable|变量]]关联的实质强弱（学界称作证据）（p. 12）。单纯区分正负值过于粗糙，哈蒂遂将 800 余项元分析的全部效应量求取总均值，得出 $d = 0.40$ 作为衡量教学干预的基准线，其核心诉求简明直接，即优于平均水平，并在哈蒂气压计（Hattie-Barometer）中将效应量划分为四个区间（p. 13）。
 
 > [!spectrum] 哈蒂气压计效应量四级判读谱系（p. 13）
 > - **逆转效应（$d < 0$）** 负向效应，导致学业成绩倒退，界定为有害影响
 > - **发展效应（$0 \le d < 0.20$）** 学生自然生理与认知成熟即可达到的基准进展
 > - **常规就学效应（$0.20 \le d < 0.40$）** 常规在校就读一年通常获得的平均学业增长
-> - **[[Zone of Desired Effects|理想效应]]（$d \ge 0.40$）** 超过全部教学干预总均值（$0.40$）的显著加速增益
+> - **理想效应（$d \ge 0.40$）** 超过全部教学干预总均值（$0.40$）的显著加速增益
 
 > [!figure]- 图1：哈蒂气压计效应量分级示意（以[[Student-Teacher Relationship|师生关系]] d = 0.72 为例，p. 13）
 > ![](https://img.mylikemie.icu/sources/Zierer_2015_KAS/figures/Zierer_2015_KAS_Fig1_Hattie_Barometer.jpg)
@@ -397,7 +396,7 @@ issuing_organization: "[[Konrad-Adenauer-Stiftung]]"
 
 > [!sub-claim] 2. 只抓分数或硬改学制都会失灵，主要中学消亡便是明证
 
-> [!case] 中国 PISA 优胜背后的优化陷阱与德国 G8 改革的内容缺位
+> [!case] 中国 PISA 优胜背后的[[Optimization Trap|优化陷阱]]与德国 G8 改革的内容缺位
 > - **主观象限警示（中国应试课堂）** 作为 PISA 数学、科学与语言测评的全球优胜者，中国拥有世界最高效的教育体系之一；然而走进课堂即可发现高强度[[Rote Learning|死记硬背]]与机械刷题（drilling and killing）占据主导，课堂缺乏沟通、师生互动与各方热情，令观察者感受不到生命活力。此类教学纵然高效，却毫无愉悦感，也未被体验为充实的生命时间。有效时间与充实生命时间并不总是重合，过度迷信效率终将坠入朱利安·尼达-吕梅林（Julian Nida-Rümelin）所警示的[[Optimization Trap|优化陷阱]]（Optimierungsfalle）(Nida-Rümelin, 2011)（p. 28）。
 > - **主体间象限警示（德国 G8 改革）** 德国多州将[[Gymnasium|文理中学]]学制从九年压缩为八年（G8 改革）时，仅从结构层面强行把九年课程塞进八年，未在主体间层面充分商议课程内容应作何删减与重构；恶果迅速显现为学习者课业过载、教师普遍透支以及家长强烈不满，最终迫使各地事后仓促修补（p. 29）。
 
@@ -520,7 +519,7 @@ issuing_organization: "[[Konrad-Adenauer-Stiftung]]"
 > | 教师 | Lehrer-Schüler-Beziehung | 师生关系 | 0.72 |
 > | 教师 | Lehrerfort- und -weiterbildung | 教师在职专业发展 | 0.62 |
 > | 教师 | Nichtetikettieren von Lernenden | 不给学生贴标签 | 0.61 |
-> | 教师 | Qualität der Lehrperson (aus Schülersicht) | 学生视角下的教师质量 | 0.44 |
+> | 教师 | Qualität der Lehrperson (aus Schülersicht) | 学生视角下的[[Teacher Quality\|教师质量]] | 0.44 |
 > | 教师 | Lehrererwartungen | [[Teacher Expectations\|教师期望]] | 0.43 |
 > | 教师 | Lehrpersonen-Effekte | [[Teacher Effects\|教师效应]] | 0.32 |
 > | 教师 | Lehrerbildung | 职前教师教育 | 0.11 |

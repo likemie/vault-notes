@@ -12,7 +12,7 @@ subtype: policy
 region: us
 fact_region: "us"
 fact_kind: "policy"
-fact_related_count: 16
+fact_related_count: 19
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dbeafe"
@@ -29,7 +29,10 @@ tags:
 related_concepts:
   - "[[Normal School]]"
   - "[[Scientifically Based Research]]"
+  - "[[Teacher Quality]]"
   - "[[International Education]]"
+  - "[[Area Studies]]"
+  - "[[First-Generation College Student]]"
   - "[[School Choice]]"
   - "[[Quasi-market]]"
   - "[[Hypothesis]]"
@@ -52,7 +55,7 @@ related_arguments:
 confidence: high
 status: stable
 created: 2026-09-17
-updated: 2026-12-01
+updated: 2026-12-07
 ---
 
 ---
@@ -72,11 +75,11 @@ updated: 2026-12-01
 > - **政策目标** 消除高等教育的经济壁垒，扩大学历获取通道，强化院校资源建设与教学服务质量，促进跨阶层社会流动。
 > - **核心法定分编架构（Titles）**
 >   - **第一分编（[[Title I of the Elementary and Secondary Education Act|Title I]]: General Provisions）** 总则、界定符合资质的高等教育机构法定标准、报告义务与防范滥用规则。
->   - **第二分编（Title II: Teacher Quality Enhancement）** 高校师资培养质量提升与[[Normal School|师范教育]]创新资助。
+>   - **第二分编（Title II: [[Teacher Quality]] Enhancement）** 高校师资培养质量提升与[[Normal School|师范教育]]创新资助。
 >   - **第三分编（Title III: Institutional Aid）** 专门资助历史上黑人大学（HBCUs）与办学资源匮乏的高校，提升其基础设施与科研能力。
 >   - **第四分编（Title IV: Student Assistance）** 全法资金体量最大、影响最深的核心分编，设立并演进出联邦佩尔助学金（Pell Grants）、联邦补充教育机会助学金（FSEOG）、联邦勤工助学（Federal Work-Study）及联邦直接学生贷款计划（William D. Ford Federal Direct Loan Program）。全美高校唯有经法定认证且符合联邦合规标准，其在读学生方能申请 Title IV 资助。
 >   - **第五分编（Title V: Developing Institutions）** 资助服务西班牙裔等少数族裔群体的院校（HSIs）。
->   - **第六分编（Title VI: [[International Education]] Programs）** 资助国家级国际研究、区域研究与外语教学中心。
+>   - **第六分编（Title VI: [[International Education]] Programs）** 资助国家级国际研究、[[Area Studies|区域研究]]与外语教学中心。
 >   - **第七分编（Title VII: Graduate Programs）** 研究生教育与跨学科科研资助。
 > - **约束传导机制** 建立了著名的“认证三方机制”（Triad: 联邦教育部资质审核、州政府办学许可、非政府认证机构独立评估），高校若违规或学贷违约率过高，将被剥夺 Title IV 资助资格。
 
@@ -91,7 +94,7 @@ updated: 2026-12-01
 > - **1965** 约翰逊总统签署高等教育法（HEA, P.L. 89-329），确立第一至第七分编，启动联邦大学生财政资助时代。[[Argument_Serpell_2020_EducPsychol|(Serpell, 2020, p. 41)]]
 > - **1972** 国会通过教育法修正案（Education Amendments of 1972），对 HEA 实施里程碑式再授权，创设基础教育机会助学金（BEOG，后更名为佩尔助学金 Pell Grants），奠定了基于经济需求（Need-Based）的直接无偿助学金支柱；同法包含著名的 Title IX 反性别歧视条款。
 > - **1992** 重新授权中创设直接贷款试点计划（Direct Lending），并推行“全国学生贷款数据系统”（NSLDS）。
-> - **1998** 重新授权下调学生贷款利率，强化对高违约率高校的准入制裁，扩充针对低收入第一代大学生的 TRIO 项目支持。
+> - **1998** 重新授权下调学生贷款利率，强化对高违约率高校的准入制裁，扩充针对低收入[[First-Generation College Student|第一代大学生]]的 TRIO 项目支持。
 > - **2008** 国会通过《高等教育机会法案》（Higher Education Opportunity Act, HEOA 2008），对 HEA 实施迄今最近一次全面再授权，重点强化高校学费增长透明度、打击掠夺性学生借贷行为并健全退伍军人与残障学生教育支持。
 > - **2010年代至今** 围绕 HEA 的下一次全面再授权，国会两党在大学问责制、大学可负担性（College Affordability Act）及债务减免机制上展开了旷日持久的博弈，历经多届国会两会期仍未达成妥协，充分印证了巨型法案立法审议长周期的制度特征。[[Argument_Serpell_2020_EducPsychol|(Serpell, 2020, p. 46)]]
 

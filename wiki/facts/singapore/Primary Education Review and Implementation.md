@@ -14,7 +14,7 @@ subtype: policy
 region: singapore
 fact_region: "singapore"
 fact_kind: "policy"
-fact_related_count: 18
+fact_related_count: 19
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dbeafe"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Socioeconomic Status]]"
   - "[[Academic Achievement]]"
   - "[[Active Learning]]"
+  - "[[Teacher Quality]]"
   - "[[School Autonomy]]"
   - "[[Educational Meritocracy]]"
   - "[[Cultural Capital]]"
@@ -53,7 +54,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-18
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---
@@ -79,7 +80,7 @@ updated: 2026-11-19
 > > | 支柱架构 | 重点政策方案 | 资源投入与考核标准 | 预期均等化功能 |
 > > |:---|:---|:---|:---|
 > > | **平衡知识与技能价值观** | 引入生动教学法（engaging pedagogies）；在小学一二年级推行全面学习计划（Program for [[Active Learning]], PAL），开设体育、户外及表演与视觉艺术；落实整全评价，取消小一期中期末纸笔考试。 | 每年每校最高 17 万新元专款；一次性 9 万新元器材补贴；建立质性评价指引。 | 阻断学前抢跑应试优势，保障全体学童无论家庭背景均享有接受高品质艺体熏陶的普惠机会。 |
-> > | **投资高素质专业师资团队** | 全面推行全员大学学历教师招募；为在职非大学学历教师提供提升通道；扩充教育协作人员（AED）；建立专职英语语言辅导员团队。 | 教师大学学历占比向全员提升；教育协作人员规模扩增至 2,800 名；针对无学前教育经历学童开展小班浸润辅导。 | 平抑名校与邻里小学间的师资质量差距，为弱势学童提供专门课堂辅导与心理健康关怀。 |
+> > | **投资高素质专业师资团队** | 全面推行全员大学学历教师招募；为在职非大学学历教师提供提升通道；扩充教育协作人员（AED）；建立专职英语语言辅导员团队。 | 教师大学学历占比向全员提升；教育协作人员规模扩增至 2,800 名；针对无学前教育经历学童开展小班浸润辅导。 | 平抑名校与邻里小学间的[[Teacher Quality\|师资质量]]差距，为弱势学童提供专门课堂辅导与心理健康关怀。 |
 > > | **改善基础设施与优化时空** | 将全岛所有公立小学改建为单班全日制运营模式；校内普遍配建学生托管中心；赋予[[School Autonomy\|学校自主]]调节上放学作息弹性。 | 彻底改建 2009 年存在的 102 所半日双班制学校；为低收入工薪家庭提供课后校内看护与托管补贴。 | 释放下午校园物理空间与教师工时，为落后学童提供课后针对性补救教学，构筑校内庇护环境。 |
 
 > [!citation-card] 初等教育的整全育人与质量提升

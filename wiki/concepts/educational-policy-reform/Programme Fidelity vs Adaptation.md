@@ -6,10 +6,10 @@ aliases:
 summary: "证据本位方案实施中的核心张力，探讨在学校现场是应严格复制原始研究方案细节，还是根据本地支持因素与校情对方案进行情境化调适。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 13
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 20
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - evidence-based-education
   - implementation
@@ -18,14 +18,21 @@ tags:
   - level/k12
 related_concepts:
   - "[[Evidence-Based Education]]"
+  - "[[School Leadership]]"
   - "[[Local Knowledge in Evidence-Based Policy]]"
+  - "[[Epistemology]]"
   - "[[Homework]]"
+  - "[[Teacher Quality]]"
+  - "[[Necessary and Sufficient Conditions]]"
+  - "[[Class Size]]"
   - "[[Creativity]]"
+  - "[[Professional Judgment]]"
   - "[[Implementation Fidelity]]"
 related_theories:
   - "[[Cartwright's Three-Stage Knowledge Framework]]"
 related_methods:
   - "[[Randomised Controlled Trials]]"
+  - "[[Effect Size]]"
   - "[[Random Assignment]]"
 related_persons: []
 related_facts:
@@ -44,11 +51,11 @@ updated: 2026-12-07
 ---
 
 > [!def] Programme Fidelity vs Adaptation
-> **项目忠实性与适应（Programme Fidelity vs Adaptation）** 指循证教育与社会政策实施中的核心张力：项目忠实度强调在落地过程中尽可能精确复制经试验验证有效的原始方案细节，而本地适应则主张依据目标学校的支持因素、生源特征与组织条件对方案作出情境化调整。两者之间的权衡直接决定外部研究证据能否在异质现场转化为实际成效。[[Argument_Cowen_2015_CHESS|(Cowen et al., 2015, pp. 11–14)]]; [[Argument_Wiliam_2019_ERE|(Wiliam, 2019, pp. 5–7)]]
+> **项目忠实性与适应（Programme Fidelity vs Adaptation）** 指[[Evidence-Based Education|循证教育]]与社会政策实施中的核心张力：项目忠实度强调在落地过程中尽可能精确复制经试验验证有效的原始方案细节，而本地适应则主张依据目标学校的支持因素、生源特征与组织条件对方案作出情境化调整。两者之间的权衡直接决定外部研究证据能否在异质现场转化为实际成效。[[Argument_Cowen_2015_CHESS|(Cowen et al., 2015, pp. 11–14)]]; [[Argument_Wiliam_2019_ERE|(Wiliam, 2019, pp. 5–7)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 界定“照搬原方案细节”与“按校情调整方案”之间的实施张力与决策边界。
-> - **用途** 帮助政策制定者与学校领导识别哪些方案要素属于不可替代的因果核心、哪些属于可寻找功能替代物的本地支持条件。
+> - **用途** 帮助政策制定者与[[School Leadership|学校领导]]识别哪些方案要素属于不可替代的因果核心、哪些属于可寻找功能替代物的本地支持条件。
 > - **边界** 忠实与适应均以理解因果机制为前提；脱离机制理解的盲目复制或随意删改都会削弱干预效能。[[Argument_Cowen_2015_CHESS|(Cowen et al., 2015, pp. 12–13, 24)]]
 
 > [!citation-card] 忠实复制与精准偏离的实施张力
@@ -63,7 +70,7 @@ updated: 2026-12-07
 
 > [!boundary]- 概念边界
 > - 不等于 [[Evidence-Based Education|循证教育]]（EBE） — EBE 侧重“什么有效”的证据生产与汇总；项目忠实性与适应聚焦证据进入学校现场后的执行权衡。
-> - 不等于 [[Local Knowledge in Evidence-Based Policy|地方知识]] — 本地知识是判断何时忠实、何时适应的认识论前提，基于特定时空环境知识支撑现场决策。[[Argument_Wiliam_2019_ERE|(Wiliam, 2019, p. 13)]]
+> - 不等于 [[Local Knowledge in Evidence-Based Policy|地方知识]] — 本地知识是判断何时忠实、何时适应的[[Epistemology|认识论]]前提，基于特定时空环境知识支撑现场决策。[[Argument_Wiliam_2019_ERE|(Wiliam, 2019, p. 13)]]
 
 ---
 
@@ -72,20 +79,20 @@ updated: 2026-12-07
 > |---|---|---|
 > | **核心假定** | 原试验方案已内置促成成效的关键机制，偏离会破坏因果链条 | 原方案奏效依赖特定支持因素，本地缺少这些条件时须功能替代 |
 > | **典型风险** | 照搬表层流程却缺少合格师资或空间等配套条件导致失败 | 随意删改或用廉价部件替换核心环节，失去原有实证依据 |
-> | **典型案例** | [[California Class Size Reduction 1996\|1996 年加州缩班计划]]因缺师资与教室未能复制田纳西成效 | 以课后作业俱乐部替代缺失的家庭学习空间达成同等支持功能 |
+> | **典型案例** | [[California Class Size Reduction 1996\|1996 年加州缩班计划]]因缺师资与教室未能复制田纳西成效 | 以课后[[Homework\|作业]]俱乐部替代缺失的家庭学习空间达成同等支持功能 |
 > | **适用条件** | 新学校具备与原试验高度相似的支持因素与生源结构 | 原方案支持因素在本地不可得，或教师已充分理解底层因果机制 |
 
 ---
 
 > [!feature] 影响忠实与适应权衡的核心要素
 > - **因果核心要素与支持因素区分** 依托[[Cartwright's Three-Stage Knowledge Framework|卡特赖特三阶段知识框架]]，分辨原方案中哪些要素属于因果必需机制、哪些属于可由功能等价物替代的支持因素（Cartwright & Hardie, 2012; Cartwright & Cowen, 2014）。[[Argument_Cowen_2015_CHESS|(Cowen et al., 2015, pp. 12–13)]]
-> - **规模化中的条件不可复制性** 大规模推广时，师资质量等支持因素的分布往往系统性异于小规模试验，导致原试验条件在全系统层面不再成立。[[Argument_Wiliam_2019_ERE|(Wiliam, 2019, p. 7)]]
-> - **同侪相似性与机制观察** 经济学家安格斯·迪顿（Angus Deaton）论证，观察生源与条件相近的邻近学校如何调适方案，往往比直接套用“完美”[[Randomised Controlled Trials|随机对照试验]]（Randomised Controlled Trial, RCT）的平均效应量更具预测价值。[[Argument_Cowen_2015_CHESS|(Cowen et al., 2015, p. 13)]]
+> - **规模化中的条件不可复制性** 大规模推广时，[[Teacher Quality|师资质量]]等支持因素的分布往往系统性异于小规模试验，导致原试验条件在全系统层面不再成立。[[Argument_Wiliam_2019_ERE|(Wiliam, 2019, p. 7)]]
+> - **同侪相似性与机制观察** 经济学家安格斯·迪顿（Angus Deaton）论证，观察生源与条件相近的邻近学校如何调适方案，往往比直接套用“完美”[[Randomised Controlled Trials|随机对照试验]]（Randomised Controlled Trial, RCT）的平均[[Effect Size|效应量]]更具预测价值。[[Argument_Cowen_2015_CHESS|(Cowen et al., 2015, p. 13)]]
 > - **有意识偏离与中间指标检验** 一线教师在理解原方案原理的基础上，通过追踪中间过程指标（如学习目标回忆率）检验本土化调整是否维持了预期因果链条。[[Argument_Cowen_2015_CHESS|(Cowen et al., 2015, p. 24)]]
 
 ---
 
-> [!concept-proposition] 命题一｜忠实执行的前提是支持因素齐备，否则功能替代与情境调适成为必要条件
+> [!concept-proposition] 命题一｜忠实执行的前提是支持因素齐备，否则功能替代与情境调适成为[[Necessary and Sufficient Conditions|必要条件]]
 > **支持因素与功能替代** 阐明盲目要求忠实遵循操作手册隐含了“原方案已包含全部支持条件”的强假设，一旦本地缺乏相应条件，机械复制必然受挫。
 
 > [!claim] [[Argument_Cowen_2015_CHESS|Cowen et al. (2015)]]
@@ -97,7 +104,7 @@ updated: 2026-12-07
 > **试验条件不可复制与方案再造** 揭示了从局部试验向全系统推广时，不仅存在执行偏离，更面临试验前提条件改变以及方案本身可被超越的问题。
 
 > [!claim] [[Argument_Wiliam_2019_ERE|Wiliam (2019)]]
-> **[[Tennessee STAR Project 1985-1989|田纳西 STAR 项目]]与加州缩班的深层对比** 在田纳西 STAR 项目（1985–1989）中，幼儿园学生与教师被[[Random Assignment|随机分配]]至小班（13–17 人）或大班（22–26 人），二年级末小班领先约 3 个月且弱势学生获益翻倍（实际操作中亦存在家长施压转班对随机化的局部破坏）。加州 1996 年全州推广时，未认证教师比例从 1990 年的约 1/200 升至 1997 年的约 1/8，且经验教师流向富裕学区导致全州师资分布恶化。这表明在大规模推广中，试验所依赖的师资质量条件本身不可复制；此外，若将缩班与专为小班设计的教师在职培训结合，班级规模便仅是支持因素，真正促成提分的可能是原 RCT 从未测试过的全新教学方法。[[Argument_Wiliam_2019_ERE|(Wiliam, 2019, pp. 5–7)]]
+> **田纳西 STAR 项目与加州缩班的深层对比** 在田纳西 STAR 项目（1985–1989）中，幼儿园学生与教师被[[Random Assignment|随机分配]]至小班（13–17 人）或大班（22–26 人），二年级末小班领先约 3 个月且弱势学生获益翻倍（实际操作中亦存在家长施压转班对随机化的局部破坏）。加州 1996 年全州推广时，未认证教师比例从 1990 年的约 1/200 升至 1997 年的约 1/8，且经验教师流向富裕学区导致全州师资分布恶化。这表明在大规模推广中，试验所依赖的师资质量条件本身不可复制；此外，若将缩班与专为小班设计的教师在职培训结合，[[Class Size|班级规模]]便仅是支持因素，真正促成提分的可能是原 RCT 从未测试过的全新教学方法。[[Argument_Wiliam_2019_ERE|(Wiliam, 2019, pp. 5–7)]]
 
 ---
 
@@ -119,7 +126,7 @@ updated: 2026-12-07
 
 > [!tension] 严格复制原方案 vs 依托本地知识调适
 > - **忠实执行立场** 任意修改方案等同于实施一个失去原有证据支撑的新方案，且商业供应方难以对偏离操作规程的失败承担责任（Fixsen et al., 2005）。[[Argument_Cowen_2015_CHESS|(Cowen et al., 2015, pp. 11–12)]]
-> - **情境适应立场** 实践者[[Creativity|创造性]]偏离虽可能超出原数据支持范围，但因不存在规定何时忠实、何时适应的通用手册，理解偏离机理并结合专业判断调适往往是成功落地的必由之路。[[Argument_Cowen_2015_CHESS|(Cowen et al., 2015, pp. 13, 35–36)]]; [[Argument_Wiliam_2019_ERE|(Wiliam, 2019, p. 11)]]
+> - **情境适应立场** 实践者[[Creativity|创造性]]偏离虽可能超出原数据支持范围，但因不存在规定何时忠实、何时适应的通用手册，理解偏离机理并结合[[Professional Judgment|专业判断]]调适往往是成功落地的必由之路。[[Argument_Cowen_2015_CHESS|(Cowen et al., 2015, pp. 13, 35–36)]]; [[Argument_Wiliam_2019_ERE|(Wiliam, 2019, p. 11)]]
 
 ---
 

@@ -54881,6 +54881,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md",
         "wiki/concepts/sociology-of-education/Tracking.md",
+        "wiki/concepts/teacher-education/Teacher Quality.md",
         "wiki/theories/educational-philosophy/Goldman's Discrimination Theory of Knowledge.md"
       ],
       "title": "Students' experiences of ability grouping – Disaffection, polarisation and the construction of failure"
@@ -82092,7 +82093,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md",
-        "wiki/concepts/research-methodology/External Validity.md"
+        "wiki/concepts/research-methodology/External Validity.md",
+        "wiki/methods/quantitative/Meta-analysis.md"
       ],
       "title": "Understanding and misunderstanding randomized controlled trials"
     },
@@ -88939,6 +88941,7 @@
         "wiki/concepts/research-methodology/Model Dependency.md",
         "wiki/concepts/research-methodology/Preregistration.md",
         "wiki/concepts/research-methodology/Statistical Analysis Plan.md",
+        "wiki/concepts/teacher-education/Teacher Quality.md",
         "wiki/facts/global/Building a Global Evidence Ecosystem for Teaching.md",
         "wiki/facts/uk/National Pupil Database.md",
         "wiki/instruments/checklists/CONSORT-SPI.md",
@@ -99622,7 +99625,8 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md",
         "wiki/concepts/research-methodology/External Validity.md",
-        "wiki/concepts/research-methodology/Study Population and Sample.md"
+        "wiki/concepts/research-methodology/Study Population and Sample.md",
+        "wiki/methods/quantitative/Meta-analysis.md"
       ],
       "title": "Randomized controlled trials: Do they have external validity for patients with multiple comorbidities?"
     },
@@ -110401,7 +110405,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md"
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md",
+        "wiki/methods/qualitative/Systematic Review.md"
       ],
       "title": "Learning from research: Systematic reviews for informing policy decisions: A quick guide"
     },
@@ -117224,6 +117229,7 @@
         "wiki/arguments/reports-policy-documents/Argument_WorldBank_2019_Teach.md",
         "wiki/concepts/research-methodology/Validity as Inferences.md",
         "wiki/concepts/sociology-of-education/Tracking.md",
+        "wiki/concepts/teacher-education/Teacher Quality.md",
         "wiki/persons/uk/Dylan Wiliam.md"
       ],
       "title": "Generalizations about using value-added measures of teacher quality"
@@ -117300,7 +117306,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md"
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md",
+        "wiki/concepts/teacher-education/Teacher Quality.md"
       ],
       "title": "Teacher characteristics and gains in student achievement: Estimation using micro data"
     },
@@ -132366,6 +132373,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md",
+        "wiki/concepts/teacher-education/Teacher Quality.md",
         "wiki/facts/us/California Class Size Reduction 1996.md"
       ],
       "title": "What is the tradeoff between smaller classes and teacher quality? (NBER Working Paper No. 9205)"
@@ -202752,7 +202760,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md"
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md",
+        "wiki/facts/us/Head Start.md"
       ],
       "title": "James Heckman on facts, evidence, and the state of econometrics"
     },
@@ -205254,7 +205263,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md"
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md",
+        "wiki/concepts/teacher-education/Teacher Quality.md"
       ],
       "title": "How class-size reduction harms kids in poor neighborhoods"
     },
@@ -220005,7 +220015,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md",
-        "wiki/concepts/sociology-of-education/Tracking.md"
+        "wiki/concepts/sociology-of-education/Tracking.md",
+        "wiki/concepts/teacher-education/Teacher Quality.md"
       ],
       "title": "Do teachers matter? Measuring the variation in teacher effectiveness in England"
     },
@@ -224961,7 +224972,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md"
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md",
+        "wiki/concepts/teacher-education/Teacher Quality.md"
       ],
       "title": "Class size reduction in California: Findings from 1999-00 and 2000-01"
     },
@@ -248639,6 +248651,7 @@
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md",
         "wiki/concepts/research-methodology/Validity as Inferences.md",
         "wiki/concepts/sociology-of-education/Tracking.md",
+        "wiki/concepts/teacher-education/Teacher Quality.md",
         "wiki/theories/educational-philosophy/Goldman's Discrimination Theory of Knowledge.md"
       ],
       "title": "It's not which school but which set you're in that matters: The influence of ability grouping practices on student progress in mathematics"

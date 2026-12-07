@@ -9,9 +9,9 @@ aliases:
 summary: "主张教育实践与政策决策应建立在严格的因果识别研究证据之上的政策与实践运动，核心争议在于实验因果识别、知识可迁移性、专业判断与地方语境之间如何平衡"
 type: concept
 domain: "educational-policy-reform"
-related_count: 179
-related_level: 17
-related_stars: "💎💎💎💎💎⭐⭐"
+related_count: 183
+related_level: 18
+related_stars: "💎💎💎💎💎💎"
 related_color: "#ddd6fe"
 tags:
   - evidence-based-education
@@ -62,6 +62,7 @@ related_concepts:
   - "[[Determinism]]"
   - "[[Complexity Reduction]]"
   - "[[Latour's Metrology]]"
+  - "[[Teacher Quality]]"
   - "[[Transfer Science]]"
   - "[[Absorptive Capacity]]"
   - "[[Reflexivity]]"
@@ -76,6 +77,7 @@ related_concepts:
   - "[[Visible Learning]]"
   - "[[Didaktik]]"
   - "[[Knowledge Mobilisation]]"
+  - "[[Bureaucracy]]"
   - "[[Conceptual, Instrumental, and Symbolic Use of Research]]"
   - "[[Positivism]]"
   - "[[Selection Bias]]"
@@ -104,6 +106,7 @@ related_theories:
   - "[[Realist Evaluation]]"
   - "[[Organizational Culture]]"
   - "[[Didactic Triangle]]"
+  - "[[Tullock's Bureaucracy Theory]]"
 related_methods:
   - "[[Randomised Controlled Trials]]"
   - "[[Systematic Review]]"
@@ -200,6 +203,7 @@ related_arguments:
   - "[[Argument_Dedering_2009_EERJ]]"
   - "[[Argument_Peterson_2016_IJRME]]"
   - "[[Argument_Wecker_2016_ZfE]]"
+  - "[[Argument_Cowen_2019_ERE]]"
   - "[[Argument_Hagevold_Forsstrom_Keles_2026_ERR]]"
   - "[[Argument_Pampaka_2016_IJRME]]"
   - "[[Argument_Ross_Morrison_2021_ECNUROE]]"
@@ -353,7 +357,7 @@ updated: 2026-12-07
 > **因果外推的情境支撑因素假定** 实验证据证实的是干预在特定样本和实验情境中发挥作用（It worked there），绝不自动等同于其在其他异质学校中必然有效（It will work here）。从实验室到具体学校的外推，严格受制于本地是否具备支撑因果链条运作的辅助因素，忽视本地支撑条件的机械推广必然导致政策失败。[[Argument_Cowen_2015_CHESS|(Cowen et al., 2015, pp. 40–41)]]
 
 > [!claim] [[Dylan Wiliam|迪伦·威廉]]（Dylan Wiliam）
-> **情境依赖性、未测量混淆与本地判断框架** 在教育中追问什么有效是一个错误的问题，因为在特定情境下几乎任何做法都可能有效，但没有任何做法在所有情境都有效。借助高曼（[[Alvin Goldman]]）的[[Goldman's Discrimination Theory of Knowledge|知识区分理论]]，教育知识本质上具有局部性与临时性：即使在设计最严谨的 RCT 中，若未测量教师质量这一变异巨大的关键变量，所观察到的干预效应便会被师资分配严重混淆；同时，总体平均正效应也可能掩盖大量负向个案，因此脱离作用机制与本地实情的干预推广可能适得其反。实践者与决策者须以问题匹配度、预期改进幅度、实施成本与本地可行性四项问题替代现成的“什么有效”清单。[[Argument_Wiliam_2019_ERE|(Wiliam, 2019)]]
+> **情境依赖性、未测量混淆与本地判断框架** 在教育中追问什么有效是一个错误的问题，因为在特定情境下几乎任何做法都可能有效，但没有任何做法在所有情境都有效。借助高曼（[[Alvin Goldman]]）的[[Goldman's Discrimination Theory of Knowledge|知识区分理论]]，教育知识本质上具有局部性与临时性：即使在设计最严谨的 RCT 中，若未测量[[Teacher Quality|教师质量]]这一变异巨大的关键变量，所观察到的干预效应便会被师资分配严重混淆；同时，总体平均正效应也可能掩盖大量负向个案，因此脱离作用机制与本地实情的干预推广可能适得其反。实践者与决策者须以问题匹配度、预期改进幅度、实施成本与本地可行性四项问题替代现成的“什么有效”清单。[[Argument_Wiliam_2019_ERE|(Wiliam, 2019)]]
 
 > [!claim] 薇拉·玛尼蒂乌斯（[[Vergleichsarbeiten|VERA]] Manitius）与妮娜·范霍尔特（Nina van Holt）
 > **医学类比的本体论不合理性与[[Transfer Science|转移科学]]诉求** 将医学研究成果机械套用于教育领域在本体论上极不合理。医学研究对象具有较高的生理[[Homophily|同质性]]与[[External Validity|可推广性]]，而教育科学面对的是高度情境化且复杂的教育实践。清算中心预设了单向理性的线性供给假设，无法解决基层学校的[[Absorptive Capacity|吸收能力]]赤字；教育科学必须超越被动清算，走向深植于双向对话的转移科学（[[Transfer Science|Transferwissenschaft]]）。[[Argument_Manitius_vanHolt_2019_BzS|(Manitius & van Holt, 2019, pp. 10–13)]]
@@ -408,7 +412,7 @@ updated: 2026-12-07
 > - **2016年 — [[Mechanism Experiments|机制实验]]探索与二阶元分析数学等价性推导** 佩特森（[[Argument_Peterson_2016_IJRME|Peterson, 2016]]）提出机制实验与持续改进网络构想；[[Christof Wecker|韦克尔]]等（[[Argument_Wecker_2016_ZfE|Wecker et al., 2016]]）严格推导二阶[[Fixed-Effect Model|固定效应]]等价性定理与[[Document|文献]]重叠破产，倡议建立中央标准化公共证据库并转向一级直接综合。
 > - **2017年 — [[Evidence-Informed Practice|证据知情实践]]（EIP）[[Knowledge Mobilisation|知识动员]]框架成熟** 纳尔逊与坎贝尔（[[Argument_Nelson_2017_EducRes|Nelson & Campbell, 2017]]）提出肥沃土壤隐喻与知识动员四策略，推动从外在证据驱动向内在[[Professional Judgment|专业判断]]调适演进。
 > - **2018年 — 统计窄化与教师专业自主剥夺批判** 里格利（[[Argument_Wrigley_2018_BERJ|Wrigley, 2018]]）揭示 EBE 在行政收编中的去情境化统计窄化，批判其压制教育价值讨论并消解[[Teacher Professional Agency|教师专业能动性]]。
-> - **2019年 — 认识论大论战与德语区[[Transfer Science|转移科学]]反思** ERE 特刊集中论战，威廉（[[Argument_Wiliam_2019_ERE|Wiliam, 2019]]）论证教育知识的局部性与临时性；考恩（[[Argument_Cowen_2019_ERE|Cowen, 2019]]）从公共选择与图洛克官僚制视角指出，EBE 的制度韧性源于其为主权者提供了表面透明、便于问责的形式化过滤工具；德语区学者（[[Argument_Manitius_vanHolt_2019_BzS|Manitius & van Holt, 2019]]）反思清算中心因果作用假设的贫困，主张构建教育科学作为转移科学（Transferwissenschaft）。
+> - **2019年 — 认识论大论战与德语区[[Transfer Science|转移科学]]反思** ERE 特刊集中论战，威廉（[[Argument_Wiliam_2019_ERE|Wiliam, 2019]]）论证教育知识的局部性与临时性；考恩（[[Argument_Cowen_2019_ERE|Cowen, 2019]]）从公共选择与图洛克[[Bureaucracy|官僚制]]视角指出，EBE 的制度韧性源于其为主权者提供了表面透明、便于问责的形式化过滤工具；德语区学者（[[Argument_Manitius_vanHolt_2019_BzS|Manitius & van Holt, 2019]]）反思清算中心因果作用假设的贫困，主张构建教育科学作为转移科学（Transferwissenschaft）。
 > - **2021年 — EEF 十年中介生态复盘与中美英跨国比较** EEF 确立实践指南、[[Research Schools Network|研究学校网络]]（RSN）与[[Realist Evaluation|现实主义试验]]的现代中介生态；斯拉文等发表中美英首个跨国循证教育改革比较。
 > - **2022年 — 官方证据话语与商业智库政治规训考掘** 贝恩布里奇等（[[Argument_Bainbridge_2022_ROE|Bainbridge et al., 2022]]）揭示商业智库与官方核准清单对大学批判性研究的系统性边缘化机制。
 > - **2025年 — 宏观循证知识库[[Preregistration|预注册]][[Metascience|元科学]]全量审计** 卡尔门达尔等（[[Argument_Kalmendal_2025_PsyArXiv|Kalmendal et al., 2025]]）对《可见的学习》底层证据库开展全量复核，揭示纯净可重复率仅 0.66% 且混杂大量虚构文献，引发对海量证实伪科学幻象的震荡反思。
@@ -545,7 +549,7 @@ updated: 2026-12-07
 > - [[Argument_Nelson_2017_EducRes|Nelson and Campbell (2017)]] — 系统阐释[[Evidence-Informed Practice|证据知情实践]]（EIP）理念，提出肥沃土壤隐喻与[[Knowledge Mobilisation|知识动员]]四策略。
 > - [[Argument_Manitius_vanHolt_2019_BzS|Manitius & van Holt (2019)]] — 反思德语区新治理工具在基层的成效停滞，批判清算中心因果作用假设的贫困，主张将教育科学构建为[[Transfer Science|转移科学]]（Transferwissenschaft）。
 > - [[Argument_Cowen_2015_CHESS|Cowen et al. (2015)]] — 基于教师深入访谈揭示基层学校难以开箱即用套用证据方案的实施困境。
-> - [[Argument_Cowen_2019_ERE|Cowen (2019)]] — 运用图洛克官僚制理论剖析 EBE 的制度韧性，揭示形式透明的实验过滤机制如何服务于高层问责却脱离一线实践。
+> - [[Argument_Cowen_2019_ERE|Cowen (2019)]] — 运用[[Tullock's Bureaucracy Theory|图洛克官僚制理论]]剖析 EBE 的制度韧性，揭示形式透明的实验过滤机制如何服务于高层问责却脱离一线实践。
 > - [[Argument_Bainbridge_2022_ROE|Bainbridge et al. (2022)]] — 考掘英国官方循证清单与商业智库的互动机制，揭示权力利益对批判性大学学术研究的边缘化效应。
 > - [[Argument_Edovald_Nevill_2021_ECNUROE|Edovald and Nevill (2021)]] — 英国 [[Education Endowment Foundation|EEF]] 十年循证改革复盘，展现大规模现场试验动员、独立评估防火墙设立与[[Research Schools Network|研究学校网络]]的现代中介生态。
 > - [[Argument_Wecker_2016_ZfE|Wecker et al. (2016)]] — 从[[Fixed-Effect Model|固定效应模型]]数学推导与实证反例出发解构可见学习神话，提出建立公共中央标准化证据库并转向一级直接综合的制度路径。

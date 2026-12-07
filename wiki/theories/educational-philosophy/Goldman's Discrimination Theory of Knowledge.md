@@ -9,7 +9,7 @@ aliases:
 summary: "由 Alvin Goldman 于 1976 年提出的外部主义认识论理论，主张知识要求主体能够区分实际真实状态与相关可能替代状态；经 Dylan Wiliam 引入教育研究，用于阐明教育因果证据的局部性与临时性。"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 30
+theory_related_count: 31
 theory_related_level: 3
 theory_related_stars: "💎"
 theory_related_color: "#ede9fe"
@@ -28,6 +28,7 @@ related_concepts:
   - "[[Justificatory Standards]]"
   - "[[Evidence-Based Education]]"
   - "[[Tracking]]"
+  - "[[Teacher Quality]]"
   - "[[Emergence]]"
   - "[[Ontology]]"
   - "[[Class Size]]"
@@ -82,7 +83,7 @@ updated: 2026-12-07
 > [!dev-timeline] 理论版本与贡献
 > - **1976 年 — 理论确立** Goldman 提出感知知识的辨识条件，破除传统内在主义反思完备性假定，确立外部主义[[Epistemology|认识论]]基础。
 > - **1986 年 — 融入过程可靠主义** Goldman 出版《认识论与认知》（*Epistemology and Cognition*），将辨识理论整合进过程[[Reliabilism|可靠主义]]框架，强调感知与因果认知过程产生真信念的统计概率。
-> - **2019 年 — 教育研究方法论应用** [[Dylan Wiliam]] 将辨识理论与纸糊谷仓思想实验引入[[Evidence-Based Education|循证教育]]反思，不仅用于解释[[Tracking|能力分组]]研究因教师质量证据[[Emergence|涌现]]而失效，也用于说明缩班风险知识的地域差异与反馈负效应的实践风险，论证教育知识必然局部且临时。[[Argument_Wiliam_2019_ERE|(Wiliam, 2019)]]
+> - **2019 年 — 教育研究方法论应用** [[Dylan Wiliam]] 将辨识理论与纸糊谷仓思想实验引入[[Evidence-Based Education|循证教育]]反思，不仅用于解释[[Tracking|能力分组]]研究因[[Teacher Quality|教师质量]]证据[[Emergence|涌现]]而失效，也用于说明缩班风险知识的地域差异与反馈负效应的实践风险，论证教育知识必然局部且临时。[[Argument_Wiliam_2019_ERE|(Wiliam, 2019)]]
 
 ---
 

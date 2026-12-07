@@ -51,6 +51,7 @@ related_concepts:
   - "[[Educational Level]]"
   - "[[Paradigm]]"
   - "[[Study Population and Sample]]"
+  - "[[Evidence-Based Medicine]]"
   - "[[Side Effects]]"
   - "[[Creativity]]"
   - "[[Co-Teaching]]"
@@ -99,14 +100,14 @@ sources:
 part_of: ""
 status: completed
 created: 2026-05-03
-updated: 2026-11-19
+updated: 2026-12-07
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Snook_2009_NZJES"
 argument_key: "Argument_Snook_2009_NZJES"
 argument_display_title: "Invisible Learnings? A Commentary on John Hattie's book: Visible Learning: A synthesis of over 800 meta-analyses relating to achievement"
 argument_kind: "journal-article"
-argument_related_count: 64
+argument_related_count: 65
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -267,7 +268,7 @@ journal: "New Zealand Journal of Educational Studies"
 
 > [!critique-method] 效应量截断值的武断性与小效应量的实际价值
 > - **大样本随机试验中小效应量的重大价值** 如果[[Study Population and Sample|研究样本]]规模很大且抽样严密，即使效应量较小，在整体人群中也能产生深远的改善；相反，小样本中算出的高效应量往往并不稳定，简单平均后反而具有误导性。
-> - **医学阿司匹林类比的启示** 在循证医学中，每天服用低剂量阿司匹林预防心脏病的效应量仅有区区 0.07，但换算到实际人口中，相当于每 1,000 人中少死 34 人，哈蒂本人也认同这听起来非常值得；然而在教育中，许多同样具有深远价值的举措（如班级规模效应 0.20）却因低于 0.40 而被轻率贴上无效标签。
+> - **医学阿司匹林类比的启示** 在[[Evidence-Based Medicine|循证医学]]中，每天服用低剂量阿司匹林预防心脏病的效应量仅有区区 0.07，但换算到实际人口中，相当于每 1,000 人中少死 34 人，哈蒂本人也认同这听起来非常值得；然而在教育中，许多同样具有深远价值的举措（如班级规模效应 0.20）却因低于 0.40 而被轻率贴上无效标签。
 > - **哈蒂自身标准的不一致** 在讨论户外教育的追踪效果时，哈蒂对仅有 0.17 的数值赞叹不已；这种态度的反差说明，所谓的 0.40 客观门槛在实际应用中具有相当大的主观随意性。
 
 除了门槛设定随意之外，把统计相关性直接当成现实因果关系并推导教学指令，同样存在严重的[[Epistemology|认识论]]缺陷。

@@ -10,9 +10,9 @@ title: "Argument_Skourdoumbis_2024_AER"
 argument_key: "Argument_Skourdoumbis_2024_AER"
 argument_display_title: "A critique of 'Strong Beginnings' initial teacher education reforms: mandating neuroscience as core curriculum within the 'what works' movement"
 argument_kind: "journal-article"
-argument_related_count: 59
-argument_related_level: 5
-argument_related_stars: "💎⭐⭐"
+argument_related_count: 61
+argument_related_level: 6
+argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
 journal: Australian Educational Researcher
 citation: "Skourdoumbis, A., & Rowe, E. (2024). A critique of 'Strong Beginnings' initial teacher education reforms: mandating neuroscience as core curriculum within the 'what works' movement. The Australian Educational Researcher. https://doi.org/10.1007/s13384-024-00743-y"
@@ -37,7 +37,9 @@ related_concepts:
   - "[[Red Tape]]"
   - "[[What Works Movement]]"
   - "[[Knowledge Production]]"
+  - "[[Teacher Quality]]"
   - "[[Epistemology]]"
+  - "[[Scientific Reasoning]]"
   - "[[Determinism]]"
   - "[[Learner Autonomy]]"
   - "[[Inquiry-Based Learning]]"
@@ -94,7 +96,7 @@ part_of: ''
 related_instruments: []
 status: draft
 created: 2026-06-06
-updated: 2026-11-15
+updated: 2026-12-07
 year: 2024
 doi: ""
 citation_aliases:
@@ -125,7 +127,7 @@ citation_aliases:
 > | **Bacchi的WPR分析法**<br>[[Bacchi's WPR Approach]] | “什么是问题表征”（What's the problem represented to be?）[[Analytic Framework\|分析框架]]（Bacchi, 2009）。通过六个递进问题审视《强劲开端》优先改革1及附录D中的核心内容规范和参考文献，解构政策如何建构问题、隐藏假设、制造沉默并产生排他性效果。 |
 
 > [!warrant]- 理论如何支撑论证
-> 批判政策社会学和WPR分析法引导我们打破对“循证改革”的盲目信任。它提供了一套解构工具：首先追踪政策文本中被界定的“问题”（即教师质量缺陷），接着寻找该界定背后的[[Epistemology\|认识论假设]]（即大脑作为中性信息处理器的简化预设），然后通过“寻找沉默”暴露其剔除的历史脉络（优生学与赤字[[Discourse|话语]]风险），最后把视野从文本延伸至[[Policy Network\|政策网络]]，勾勒出[[Australian Education Research Organisation\|AERO]]、[[Australian Institute for Teaching and School Leadership\|AITSL]]、CIS等网络节点如何协同垄断“有效知识”的定义权，从而把政策转化为对教师教育和教师实践的惩罚性控制。
+> 批判政策社会学和WPR分析法引导我们打破对“循证改革”的盲目信任。它提供了一套解构工具：首先追踪政策文本中被界定的“问题”（即[[Teacher Quality|教师质量]]缺陷），接着寻找该界定背后的[[Epistemology\|认识论假设]]（即大脑作为中性信息处理器的简化预设），然后通过“寻找沉默”暴露其剔除的历史脉络（优生学与赤字[[Discourse|话语]]风险），最后把视野从文本延伸至[[Policy Network\|政策网络]]，勾勒出[[Australian Education Research Organisation\|AERO]]、[[Australian Institute for Teaching and School Leadership\|AITSL]]、CIS等网络节点如何协同垄断“有效知识”的定义权，从而把政策转化为对教师教育和教师实践的惩罚性控制。
 
 ---
 
@@ -199,7 +201,7 @@ citation_aliases:
 ---
 
 > [!claim|step] 论证步骤二：神经科学作为“价值中立”知识的生物简化主义偏误
-> 优先改革1强制将“大脑与学习”（脑科学）列为核心课程，预设该学说是客观、[[Value Neutrality\|价值中立]]且能解决教育痛点的“银弹”。然而，这种脑科学推理不仅完全排斥了社会文化与情境维度的教学法，而且极度简化了学习过程，直接违背了国际政策组织（如[[OECD\|经济合作与发展组织]]，Organisation for Economic Co-operation and Development, OECD）对脑科学过度科学化及被滥用风险的历史警示。
+> 优先改革1强制将“大脑与学习”（脑科学）列为核心课程，预设该学说是客观、[[Value Neutrality\|价值中立]]且能解决教育痛点的“银弹”。然而，这种脑[[Scientific Reasoning|科学推理]]不仅完全排斥了社会文化与情境维度的教学法，而且极度简化了学习过程，直接违背了国际政策组织（如[[OECD\|经济合作与发展组织]]，Organisation for Economic Co-operation and Development, OECD）对脑科学过度科学化及被滥用风险的历史警示。
 
 > [!critique-logic] 生物学[[Determinism\|决定论]]与国际组织预警的冲突
 > - **教育的社会性丧失** 脑科学将复杂的、情境化的学习活动约化为脑部神经元的信息处理过程，完全忽视了 [[Lev Vygotsky\|维果茨基]] 社会文化理论所强调的关系和情境维度。Rose and Rose (1976) 批判指出，脑科学不能被用来消解社会学，两者应当是辩证的互动。

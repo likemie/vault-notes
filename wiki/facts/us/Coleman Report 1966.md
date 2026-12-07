@@ -9,9 +9,9 @@ subtype: event
 region: us
 fact_region: "us"
 fact_kind: "event"
-fact_related_count: 24
-fact_related_level: 2
-fact_related_stars: "⭐⭐"
+fact_related_count: 30
+fact_related_level: 3
+fact_related_stars: "💎"
 fact_related_color: "#fef3c7"
 tags:
 - coleman-report
@@ -23,11 +23,15 @@ related_concepts:
   - "[[Teacher Qualifications]]"
   - "[[Academic Achievement]]"
   - "[[Socioeconomic Status]]"
+  - "[[Social Economy]]"
   - "[[Causality]]"
+  - "[[Teacher Quality]]"
+  - "[[Summer Vacation Length]]"
   - "[[Paradigm]]"
   - "[[Variable]]"
   - "[[School Climate Effects]]"
   - "[[Learning Gain]]"
+  - "[[Blaming the Victim]]"
   - "[[Pragmatic Paradigm]]"
   - "[[Alienation]]"
   - "[[Counterfactual]]"
@@ -41,6 +45,8 @@ related_methods:
   - "[[Seasonal Comparison]]"
   - "[[Random Assignment]]"
 related_persons:
+  - "[[James S. Coleman]]"
+  - "[[Karl Marx]]"
   - "[[Eric Hanushek]]"
 related_facts:
   - "[[United States Department of Education]]"
@@ -52,7 +58,7 @@ related_arguments:
 confidence: high
 status: draft
 created: '2026-05-04'
-updated: 2026-11-15
+updated: 2026-12-07
 ---
 
 > [!info] 背景
@@ -66,7 +72,7 @@ updated: 2026-11-15
 >
 > ### 报告全称与性质
 >
-> 报告正式名称为 *Equality of Educational Opportunity*（教育机会平等，简称 EEO），由 Johns Hopkins University 社会学家 **James S. Coleman** 领导的研究团队完成，通常被称为 **Coleman Report**。它不是一份学术期刊论文，而是提交给[[United States Department of Education|美国教育部]]的联邦政府报告([[Argument_Downey_2016_SoE\|Downey & Condron, 2016, p.2]])。
+> 报告正式名称为 *Equality of Educational Opportunity*（教育机会平等，简称 EEO），由 Johns Hopkins University 社会学家 **[[James S. Coleman]]** 领导的研究团队完成，通常被称为 **Coleman Report**。它不是一份学术期刊论文，而是提交给[[United States Department of Education|美国教育部]]的联邦政府报告([[Argument_Downey_2016_SoE\|Downey & Condron, 2016, p.2]])。
 
 > [!note]- 经过
 > ### 研究规模
@@ -92,11 +98,11 @@ updated: 2026-11-15
 >
 > 1. **学业表现与家庭背景强相关** 学生阅读和数学成绩的差异主要可由其家庭[[Socioeconomic Status|社会经济地位]]、种族和家庭结构等非学校因素解释。
 > 2. **学业表现与学校资源弱相关** 生均支出、校舍条件、教科书新旧等可测量的学校特征与学生成绩的关联微乎其微（hardly at all）。
-> 3. **同伴效应显著** 同学群体的社会经济构成比学校物质资源对个人成绩的影响更大——这意味着种族和社会经济隔离本身即是教育不平等的关键机制。
+> 3. **同伴效应显著** 同学群体的[[Social Economy|社会经济]]构成比学校物质资源对个人成绩的影响更大——这意味着种族和社会经济隔离本身即是教育不平等的关键机制。
 >
 > ### 方法论特征
 >
-> 值得注意：Coleman 时代的统计技术（主要是[[Multiple Regression\|多元回归]]）无法像现代[[Causality\|因果推断]]方法那样处理选择偏误。研究测量的是**已可测量**的学校和家庭特征——教师质量、课程内容、教学实践等软性但可能更重要的学校维度并未被纳入。
+> 值得注意：Coleman 时代的统计技术（主要是[[Multiple Regression\|多元回归]]）无法像现代[[Causality\|因果推断]]方法那样处理选择偏误。研究测量的是**已可测量**的学校和家庭特征——[[Teacher Quality|教师质量]]、课程内容、教学实践等软性但可能更重要的学校维度并未被纳入。
 
 > [!quote] 关键文件／声明
 > "One of the most important educational investigations ever carried out." — Frederick Mosteller (1995, p. 113)，哈佛大学顶尖统计学家，对 STAR 项目的评价（引自 Wiliam, 2019, p.6）
@@ -122,7 +128,7 @@ updated: 2026-11-15
 >
 > #### 催生的独立研究路线
 >
-> Coleman Report 影响了一条持续至今的研究传统，其核心特征是将分析焦点从学校内部过程转移到**非学校来源**的儿童教育机会和结果差异：家庭资源、邻里环境、同伴网络、暑期经历等。
+> Coleman Report 影响了一条持续至今的研究传统，其核心特征是将分析焦点从学校内部过程转移到**非学校来源**的儿童教育机会和结果差异：家庭资源、邻里环境、同伴网络、[[Summer Vacation Length|暑期]]经历等。
 >
 > ### 与批判视角的时间线关系
 >
@@ -140,7 +146,7 @@ updated: 2026-11-15
 >
 > Coleman Report 经历了一个引人深思的政治框定翻转：
 >
-> - **1966–1970s** 报告被视为**保守派**立场——因为它将 SES 成就差距的源头归于家庭和社区而非学校，暗示政府无需为教育不平等承担全部责任。与此同时，Bowles and Gintis (1976) 的马克思主义批判——学校是资本主义再生产机器——被视为**激进左派**。
+> - **1966–1970s** 报告被视为**保守派**立场——因为它将 SES 成就差距的源头归于家庭和社区而非学校，暗示政府无需为教育不平等承担全部责任。与此同时，Bowles and Gintis (1976) 的[[Karl Marx|马克思]]主义批判——学校是资本主义再生产机器——被视为**激进左派**。
 > - **1980s 初** 保守派全面接受学校是问题的叙事，标志性事件包括 [[A Nation at Risk 1983]]（National Commission on Excellence in Education, 1984）。具有讽刺意味的是，曾经被视为保守派的 Coleman 立场反而被保守派抛弃。
 > - **1990s–2000s** 批判视角（学校再生产或加剧不平等）在教育社会学中占据主导地位，而 Coleman 传统被边缘化。
 > - **2016** Downey & Condron 在报告 50 周年之际发表反思：两派都在方法论上存在盲点，需要更平衡的[[Refraction Framework\|折射框架]]来理解学校与不平等的关系。
@@ -159,7 +165,7 @@ updated: 2026-11-15
 > 对家庭因素研究的热情因对 **Moynihan Report (1965)** 的敌对反应而受到进一步打击：
 >
 > - 1965 年，Daniel Patrick Moynihan（时任劳工部助理部长）发布 *The Negro Family: The Case for National Action*，将非裔美国人的经济不平等与家庭结构联系起来。
-> - 该报告被广泛批评为**责备受害者（blaming the victim）**——将结构性问题归咎于受害者自身的行为或文化特征（Ryan, 1976）。
+> - 该报告被广泛批评为**责备受害者（[[Blaming the Victim|blaming the victim]]）**——将结构性问题归咎于受害者自身的行为或文化特征（Ryan, 1976）。
 > - Moynihan Report 引发的争议使任何强调家庭因素（而非结构／学校因素）的学术研究在政治上变得敏感——Coleman Report 因同样强调家庭背景的核心作用而受到了间接的连带影响。
 >
 > ### [[Eric Hanushek|Hanushek]] 的政策[[Pragmatic Paradigm\|实用主义]]

@@ -8,7 +8,7 @@ aliases:
 summary: "一种由政治迫切性与媒介逻辑共同驱动的治理形态，指出政策行动者与大众媒体通过选择性建构危机叙事并规避具体方案审视，使全球评估数据转化为推动本土激进改革的合法化工具"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 28
+related_count: 29
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Falling Standards Template]]"
   - "[[Performance Pay]]"
   - "[[Rote Learning]]"
+  - "[[Teacher Quality]]"
   - "[[Neoliberalism]]"
   - "[[Governing by Numbers]]"
   - "[[Data Literacy]]"
@@ -54,7 +55,7 @@ related_methods: []
 confidence: high
 status: draft
 created: 2026-09-11
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---
@@ -141,7 +142,7 @@ updated: 2026-11-19
 > **政治修辞与国际数据的选择性重构** 探讨国内政治精英如何利用国际评估报告的复杂性与多重文本特性，通过系统性过滤与修辞重塑，将实证稳定的学业数据包装为刻不容缓的制度危机。
 
 > [!claim] [[Argument_Grey_2018_CE\|Grey and Morris (2018)]]
-> **评估工具的可塑性与危机修辞建构** 跨国评估数据具有极强的数据可塑性（plasticity）。政治行动者在面对国际测验数据时，是依据本土选举与党派利益实施遗漏[[Discourse|话语]]（discourse of omission），有别于客观汲取政策建议。在英格兰案例中，政府官方声明彻底过滤掉了 [[OECD]] 关于分轨分流损害教育公平、[[Rote Learning\|死记硬背]]属于旧官僚系统、[[Performance Pay\|绩效工资]]无法提升教师质量等关键结论，反而借由停滞、下滑、被全球竞争者甩在身后等高度情绪化的警句，在学业总分实证稳定的客观背景下生造出一场国家教育危机，以此为其私有化与严苛问责的[[Neoliberalism|新自由主义]]改革议程披上国际循证的合法化外衣。（pp. 116–120）
+> **评估工具的可塑性与危机修辞建构** 跨国评估数据具有极强的数据可塑性（plasticity）。政治行动者在面对国际测验数据时，是依据本土选举与党派利益实施遗漏[[Discourse|话语]]（discourse of omission），有别于客观汲取政策建议。在英格兰案例中，政府官方声明彻底过滤掉了 [[OECD]] 关于分轨分流损害教育公平、[[Rote Learning\|死记硬背]]属于旧官僚系统、[[Performance Pay\|绩效工资]]无法提升[[Teacher Quality|教师质量]]等关键结论，反而借由停滞、下滑、被全球竞争者甩在身后等高度情绪化的警句，在学业总分实证稳定的客观背景下生造出一场国家教育危机，以此为其私有化与严苛问责的[[Neoliberalism|新自由主义]]改革议程披上国际循证的合法化外衣。（pp. 116–120）
 
 ---
 

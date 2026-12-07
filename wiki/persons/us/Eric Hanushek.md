@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 23
+person_related_count: 24
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -26,6 +26,7 @@ related_concepts:
   - "[[International Education]]"
   - "[[Learning Gain]]"
   - "[[Academic Achievement]]"
+  - "[[Teacher Quality]]"
   - "[[School Vouchers]]"
   - "[[School Choice]]"
   - "[[Paradigm]]"
@@ -55,7 +56,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-10
-updated: 2026-11-15
+updated: 2026-12-07
 ---
 
 ---
@@ -76,7 +77,7 @@ updated: 2026-11-15
 > - **1965–1968** 美国空军学院理学学士，麻省理工学院（MIT）经济学博士。
 > - **1970–1990年代** 历任耶鲁大学副教授、罗彻斯特大学经济学与公共政策教授，率先将微观计量经济学生产函数引入学校教育效益研究。
 > - **1989/1996** 发表系列著名元分析研究（如 *The Impact of Differential Expenditures on School Performance*），指出单纯增加教育财政投入与降低生师比并未带来学业成就的同步提升。
-> - **2000–至今** 任职于斯坦福大学胡佛研究所，专注于教师质量增值测度、[[School Vouchers|教育券]]与[[School Choice|学校选择]]、以及认知技能对国家长期经济增长的决定性作用。
+> - **2000–至今** 任职于斯坦福大学胡佛研究所，专注于[[Teacher Quality|教师质量]]增值测度、[[School Vouchers|教育券]]与[[School Choice|学校选择]]、以及认知技能对国家长期经济增长的决定性作用。
 
 ---
 

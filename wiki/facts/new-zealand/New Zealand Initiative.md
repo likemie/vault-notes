@@ -11,7 +11,7 @@ subtype: organization
 region: "new-zealand"
 fact_region: "new-zealand"
 fact_kind: "organization"
-fact_related_count: 23
+fact_related_count: 24
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dcfce7"
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Charter Schools]]"
   - "[[Grandes Ecoles]]"
   - "[[Research Problem]]"
+  - "[[Teacher Quality]]"
   - "[[Discourse]]"
   - "[[Performance Pay]]"
   - "[[Public-Private Partnership]]"
@@ -56,7 +57,7 @@ related_arguments:
   - "[[Argument_ONeill_2016_Report]]"
 status: active
 created: '2026-10-16'
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---
@@ -117,7 +118,7 @@ updated: 2026-11-19
 > [!indicators] 影响力维度与指标
 > - **资助财团网络规模** 汇集新西兰 50 余家前沿跨国金融、科技、农业与工业支柱企业作为全额资助会员。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, pp. 52–53)]]
 > - **政策制度转化率** 其倡导的特许学校试点（[[Partnership Schools Kura Hourua|PSKH]]）被新西兰国家党-行动党执政联盟正式立法采纳。
-> - **主流媒体曝光率** 在新西兰主流商业报刊与电视媒体中关于教育改革与师资质量的辩论中占据极高的引用频次。
+> - **主流媒体曝光率** 在新西兰主流商业报刊与电视媒体中关于教育改革与[[Teacher Quality|师资质量]]的辩论中占据极高的引用频次。
 
 > [!finding-cards] 关键成效与辐射影响
 > - **制度突破** 强力打破了新西兰公立基础教育由公立校董会唯一垄断供给的传统格局，催生了特许学校（[[Partnership Schools Kura Hourua]]）的制度落地。

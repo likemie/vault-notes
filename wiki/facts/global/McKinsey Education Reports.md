@@ -8,9 +8,9 @@ subtype: policy
 region: global
 fact_region: "global"
 fact_kind: "policy"
-fact_related_count: 17
-fact_related_level: 1
-fact_related_stars: "⭐"
+fact_related_count: 20
+fact_related_level: 2
+fact_related_stars: "⭐⭐"
 fact_related_color: "#dbeafe"
 period: "2007–2010"
 initiator_organization: "McKinsey & Company"
@@ -22,9 +22,11 @@ tags:
   - comparative-education
   - policy-borrowing
 related_concepts:
+  - "[[High-Performing Education Systems]]"
   - "[[International Large-Scale Assessments]]"
   - "[[Foundational Literacy and Numeracy]]"
   - "[[Instructional Leadership]]"
+  - "[[Teacher Quality]]"
   - "[[Causality]]"
   - "[[Counterfactual]]"
   - "[[Policy Borrowing]]"
@@ -40,6 +42,7 @@ related_persons:
   - "[[Michael Barber]]"
   - "[[Paul Morris]]"
 related_facts:
+  - "[[McKinsey & Company]]"
   - "[[PISA]]"
   - "[[World Bank]]"
   - "[[CORE Education]]"
@@ -48,14 +51,14 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-11
-updated: 2026-11-11
+updated: 2026-12-07
 ---
 
 ---
 
 > [!policy-context] 报告背景
-> - **发布时间与主体** 麦肯锡公司（McKinsey & Company）社会与公共部门实践部分别于 2007 年与 2010 年发布两份旗舰报告，由[[Michael Barber|迈克尔·巴伯]]（Michael Barber）、莫娜·穆尔谢德（Mona Mourshed）与奇尼韦·奇吉奥克（Chinezi Chijioke）等主笔。[[Argument_Barrenechea_2023_JEC|(Barrenechea et al., 2023, pp. 480, 485)]]
-> - **适用地区与样本** 2007 年报告覆盖全球 25 个顶尖教育系统；2010 年报告进一步拓展至 20 个取得显著可比进步的国家与地区系统（涵盖 575 项具体政策干预与 200 场[[In-depth Interview|深度访谈]]）。[[Argument_Barrenechea_2023_JEC|(Barrenechea et al., 2023, p. 485)]]
+> - **发布时间与主体** [[McKinsey & Company|麦肯锡公司]]（McKinsey & Company）社会与公共部门实践部分别于 2007 年与 2010 年发布两份旗舰报告，由[[Michael Barber|迈克尔·巴伯]]（Michael Barber）、莫娜·穆尔谢德（Mona Mourshed）与奇尼韦·奇吉奥克（Chinezi Chijioke）等主笔。[[Argument_Barrenechea_2023_JEC|(Barrenechea et al., 2023, pp. 480, 485)]]
+> - **适用地区与样本** 2007 年报告覆盖全球 25 个[[High-Performing Education Systems|顶尖教育系统]]；2010 年报告进一步拓展至 20 个取得显著可比进步的国家与地区系统（涵盖 575 项具体政策干预与 200 场[[In-depth Interview|深度访谈]]）。[[Argument_Barrenechea_2023_JEC|(Barrenechea et al., 2023, p. 485)]]
 > - **问题背景** 伴随[[International Large-Scale Assessments|国际大规模学生评估]]（[[PISA]]）成为全球教育衡量基准，各国决策者迫切寻求能够快速跨越发展瓶颈的循证改进路径，跨国管理咨询机构全面介入全球教育政策生产。[[Argument_Barrenechea_2023_JEC|(Barrenechea et al., 2023, p. 480)]]
 > - **制度位置** 报告确立了当代国际比较教育中“依据系统初始起点匹配政策包”的干预框架，成为多国教育部与[[World Bank|世界银行]]等国际组织制定教育战略的重要参考蓝本。
 
@@ -78,7 +81,7 @@ updated: 2026-11-11
 ---
 
 > [!timeline] 报告发布与学术争鸣时间线
-> - **2007** 麦肯锡公司发布第一期报告《顶尖学校系统如何脱颖而出》（*How the world’s best-performing school systems come out on top*），确立师资质量决定系统上限的核心命题。
+> - **2007** 麦肯锡公司发布第一期报告《顶尖学校系统如何脱颖而出》（*How the world’s best-performing school systems come out on top*），确立[[Teacher Quality|师资质量]]决定系统上限的核心命题。
 > - **2010** 麦肯锡公司发布第二期报告《世界最佳改善学校系统如何精益求精》（*How the world’s most improved school systems keep getting better*），提出四阶段连续谱演进模型。
 > - **2011–2012** 比较教育学者弗兰克·科菲尔德（Frank Coffield）等人相继发表专题批评，质疑报告将复杂教育过程简化为商业流水线装配的逻辑缺陷。
 > - **2015–2016** [[Paul Morris|保罗·莫里斯]]（Paul Morris）与尤恩·奥尔德（Ewen Auld）在顶尖学术期刊连续发表批判文章，系统剖析报告在[[Causality|因果推断]]、[[Counterfactual|反事实]]论证及[[Policy Borrowing|政策借用]]中的方法学漏洞。[[Argument_Barrenechea_2023_JEC|(Barrenechea et al., 2023, p. 486)]]

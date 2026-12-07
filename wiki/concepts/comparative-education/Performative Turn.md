@@ -7,7 +7,7 @@ aliases:
 summary: "指全球教育治理与比较教育政策研究从传统的入学机会、学制年限与公共财政投入等输入端指标，根本性转向将大规模标准化测评中的可度量学业产出确立为最高评判准则的范式演变，由法兹尔·里兹维与杰森·比奇等学者系统阐述。"
 type: concept
 domain: "comparative-education"
-related_count: 32
+related_count: 33
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -23,6 +23,7 @@ related_concepts:
   - "[[International Large-Scale Assessments]]"
   - "[[Learning Outcomes]]"
   - "[[Document]]"
+  - "[[Teacher Quality]]"
   - "[[Comparative Turn in Education Policy]]"
   - "[[Policy Borrowing]]"
   - "[[Methodology Transfer]]"
@@ -58,7 +59,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-13
-updated: 2026-12-05
+updated: 2026-12-07
 ---
 
 ---
@@ -72,7 +73,7 @@ updated: 2026-12-05
 > - **边界** 聚焦宏观与中观教育治理的价值导向与评价技术演进，不直接描述微观课堂中单个学科具体的教学法创新。
 
 > [!citation-card] 里兹维与比奇论表现主义转向将学生学习确立为政策圣杯（Rizvi & Beech, 2017）
-> 教育系统中的表现主义转向，已经将学生学习结果塑造成现代教育政策无可争议的圣杯。这种探寻学习成效的迫切冲动，全面渗透进了我们在全系统[[Document|文献]]中识别出的所有其他制度要素。举例而言，提升教师质量的诉求被重新框定为必须直接服务于学生学业提升，治理机制的设计也被要求牢牢锚定在将宏观决策对接至学生测验分数这一核心目标上。[[Argument_Barrenechea_2023_JEC|(Barrenechea et al., 2023, p. 495)]]
+> 教育系统中的表现主义转向，已经将学生学习结果塑造成现代教育政策无可争议的圣杯。这种探寻学习成效的迫切冲动，全面渗透进了我们在全系统[[Document|文献]]中识别出的所有其他制度要素。举例而言，提升[[Teacher Quality|教师质量]]的诉求被重新框定为必须直接服务于学生学业提升，治理机制的设计也被要求牢牢锚定在将宏观决策对接至学生测验分数这一核心目标上。[[Argument_Barrenechea_2023_JEC|(Barrenechea et al., 2023, p. 495)]]
 >
 > *The performative turn in educational systems has made student learning the holy grail of education policies (Rizvi & Beech, 2017). The quest to influence learning permeated all the other factors that we identified in the literature... debates on the approach to accountability policies that should be pursued were framed in terms of different ideological stand points. These two approaches could contribute to manage the work on teachers so that they would embrace the responsibility for student learning.*
 

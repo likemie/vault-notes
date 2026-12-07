@@ -9,7 +9,7 @@ aliases:
 summary: "由尤里·布朗芬布伦纳开创的发展心理学与教育学经典理论，主张个体发展与创造力生成是由嵌套于彼此之中的多层环境系统（微系统、中系统、外系统、宏系统及历时系统）共同交互塑造的动态生态过程；在科技与教育政策领域，为解析突发危机驱动的政策制定时间系统以及微观—中观—宏观协同的青年科技人才创新生态提供了整体分析框架。"
 type: theory
 theory_field: "educational-psychology"
-theory_related_count: 26
+theory_related_count: 27
 theory_related_level: 2
 theory_related_stars: "⭐⭐"
 theory_related_color: "#e0e7ff"
@@ -50,14 +50,15 @@ related_persons:
   - "[[Urie Bronfenbrenner]]"
   - "[[Kurt Lewin]]"
   - "[[Lev Vygotsky]]"
-related_facts: []
+related_facts:
+  - "[[Head Start]]"
 related_arguments:
   - "[[Argument_Serpell_2020_EducPsychol]]"
   - "[[Argument_Mo_2026_BNSFC]]"
 confidence: high
 status: active
 created: 2026-09-17
-updated: 2026-11-11
+updated: 2026-12-07
 ---
 
 ---
@@ -76,7 +77,7 @@ updated: 2026-11-11
 > [!theory-origin] 提出者如何形成理论
 > - **提出者与原始文本** 发展心理学家[[Urie Bronfenbrenner|尤里·布朗芬布伦纳]]在开创性专著《The Ecology of Human Development: Experiments by Nature and Design》（1979）中系统确立了理论框架；后续与 Stephen J. Ceci（1994）及在 Bronfenbrenner（2000）中将生物本底与时间动力学深度整合。
 > - **原初问题** 20 世纪中叶主流心理学过度依赖实验室人工受控测试，布朗芬布伦纳批评其演化为“在陌生情境中观察儿童对陌生人的陌生行为”，严重丧失真实生活情境的生态效度，无法解释真实家庭、学校与社会政策如何交织塑造个体。
-> - **理论资源与材料** 汲取[[Kurt Lewin|库尔特·勒温]]（Kurt Lewin）的场论心理学公式 $B = f(P, E)$（行为是个体与环境的函数）、[[Lev Vygotsky|列夫·维果茨基]]（Lev Vygotsky）社会文化历史学派思想，以及全美“开端计划”（Head Start）跨学科公共政策干预经验。
+> - **理论资源与材料** 汲取[[Kurt Lewin|库尔特·勒温]]（Kurt Lewin）的场论心理学公式 $B = f(P, E)$（行为是个体与环境的函数）、[[Lev Vygotsky|列夫·维果茨基]]（Lev Vygotsky）社会文化历史学派思想，以及全美“[[Head Start|开端计划]]”（Head Start）跨学科公共政策干预经验。
 > - **形成路径** 从拓扑学同心圆结构出发，将人类发展环境解构为由内向外多层嵌套的系统，并逐步将理论重心由静态的“层级环境分类”深化为动态的“近端过程（Proximal Processes）”与主体生物特征的互动。
 
 > [!dev-timeline] 理论版本与贡献

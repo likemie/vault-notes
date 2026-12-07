@@ -34,8 +34,10 @@ related_concepts:
   - "[[Axiology]]"
   - "[[Falling Standards Template]]"
   - "[[Chain of Evidence]]"
+  - "[[Teacher Quality]]"
   - "[[Academic Achievement]]"
   - "[[Social Economy]]"
+  - "[[Student Attitude]]"
   - "[[Rote Learning]]"
   - "[[Reflexivity]]"
   - "[[Tracking]]"
@@ -66,20 +68,21 @@ related_facts:
   - "[[Baby PISA]]"
   - "[[Programme for the International Assessment of Adult Competencies]]"
   - "[[PISA for Schools]]"
+  - "[[McKinsey & Company]]"
 related_arguments: []
 sources:
   - "[[sources/Grey_2018_CE/Grey_2018_CE|Grey_2018_CE]]"
 part_of:
 status: draft
 created: 2026-09-11
-updated: 2026-11-21
+updated: 2026-12-07
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Grey_2018_CE"
 argument_key: "Argument_Grey_2018_CE"
 argument_display_title: "PISA: multiple ‘truths’ and mediatised global governance"
 argument_kind: "journal-article"
-argument_related_count: 42
+argument_related_count: 45
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -122,7 +125,7 @@ issuing_organization: ""
 > |---|---|
 > | **话语与叙事分析**<br>[[Discourse Analysis]] & [[Narrative Analysis]] | 综合运用定性话语分析与叙事分析技术，系统审查文本中的隐喻、对比修辞、主观定性词汇以及被策略性剔除的遗漏[[Discourse\|话语]]，重构叙事中责任归属与危机建构的修辞路径。 |
 > | **历时材料追踪** | 严格按照解读公开的时间顺序推进分析：从 2013 年 12 月 3 日上午 [[OECD]] 伦敦发布会材料，到当天下午教育大臣向下议院的口头陈述，再到当日及紧随周期内英国主流媒体的即时报道。 |
-> | **跨主体多维对比** | 将 OECD 提出的教育系统改革五大维度（学生包容、课程教学、教师质量、工作组织、问责制度），逐项与教育大臣推行的政策五大支柱以及媒体报道的核心关注点进行跨维度对照。 |
+> | **跨主体多维对比** | 将 OECD 提出的教育系统改革五大维度（学生包容、课程教学、[[Teacher Quality\|教师质量]]、工作组织、问责制度），逐项与教育大臣推行的政策五大支柱以及媒体报道的核心关注点进行跨维度对照。 |
 
 > [!sample-panel]- 样本与材料快照
 > | 样本层面 | 构成 |
@@ -189,7 +192,7 @@ issuing_organization: ""
 > |---|---|---|
 > | **文本定位与语态风格** | 描述性、中立且客观；呈现排列表、均值及分项统计指标 | 解读性、规范性且极富修辞张力；全彩印刷，配大量图表与图示 |
 > | **核心功能与受众定位** | 供专业记者与研究人员速查英国在各个学科的分数与相对排位 | 面向大众媒体，提炼出易被引用的简短警句与改革分类 |
-> | **对政策倡导的态度** | 明确声明数据本身不直接推导出特定政策处方 | 明确区分旧官僚系统与现代支持型系统，展开强烈政策倡导 |
+> | **对政策倡导的[[Student Attitude\|态度]]** | 明确声明数据本身不直接推导出特定政策处方 | 明确区分旧官僚系统与现代支持型系统，展开强烈政策倡导 |
 
 为了更直观地向媒体与公众推销其改革愿景，OECD 教育总监 [[Andreas Schleicher]] 在伦敦发布会上展示了对比教育体系改革路径的核心框架，向全球媒体与政策受众极力倡导的改革愿景，系统呈现了从旧官僚系统迈向现代支持型系统（The modern enabling systems）在五个关键运营维度（学生包容、课程教学、教师质量、工作组织、问责机制）上的改革轨迹连续体。
 
@@ -347,7 +350,7 @@ issuing_organization: ""
 > - **量化覆盖不足** 未系统量化媒体报道的全部发稿频次、版面面积及广播电视播出总时长，分析偏重于深度质性[[Discourse|话语]]与叙事结构剖析。
 > - **未纳入社交媒体分析** 经验资料局限于主流全国性报刊与专业广播电视，未考察社交网络平台（如 Twitter）上普通受众的民间再解读与互动传播。
 > - **不展开对 [[OECD]] 政策有效性的外部学理批判** 研究重点聚焦于比较不同本土行动者对相同报告信息的阐释差异，未对 OECD 自身倡导的政策建议在教育学上的合理性展开外在系统论证。
-> - **未分析商业咨询机构的衍生话语** 未全面追踪跨国咨询公司（如麦肯锡）及教育学术智库在后期对 2012 年 [[PISA]] 数据的二次解读与游说过程。
+> - **未分析商业咨询机构的衍生话语** 未全面追踪跨国咨询公司（如[[McKinsey & Company|麦肯锡]]）及教育学术智库在后期对 2012 年 [[PISA]] 数据的二次解读与游说过程。
 > - **未深究报业资本所有权的干预机制** 未就默多克新闻集团等英国印刷媒体寡头的所有权结构及其对具体编辑政策的意识形态控制路径展开细致考察。
 
 ---

@@ -9,7 +9,7 @@ aliases:
 summary: "指将知识与创新从研究向实践、行政及政策领域流动的机制、条件与转化过程作为独立经验与理论对象的科学形态，强调突破单向线性传输与医学转化类比，致力于阐明转移对象、行动者网络配置与复杂情境中的作用假设。"
 type: concept
 domain: "science-communication"
-related_count: 33
+related_count: 38
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -31,7 +31,11 @@ related_concepts:
   - "[[Transfer Translation Transformation]]"
   - "[[Educational Science Communication]]"
   - "[[Epistemology]]"
+  - "[[Instructional Design]]"
   - "[[Reflexivity]]"
+  - "[[Evidence-Based Medicine]]"
+  - "[[Typicality]]"
+  - "[[Student Attitude]]"
   - "[[Evidence-Based Education]]"
   - "[[Total War]]"
   - "[[School Inspection]]"
@@ -43,6 +47,7 @@ related_concepts:
   - "[[Knowledge Mobilisation]]"
   - "[[Variable]]"
   - "[[Document]]"
+  - "[[Teacher Quality]]"
   - "[[Neuromyth]]"
 related_methods:
   - "[[Typological Analysis]]"
@@ -58,7 +63,7 @@ related_facts:
 confidence: high
 status: completed
 created: 2026-09-26
-updated: 2026-11-11
+updated: 2026-12-07
 ---
 
 > [!def] Transfer Science
@@ -95,7 +100,7 @@ updated: 2026-11-11
 
 > [!dimension] 转移科学（Transferwissenschaft）的三大核心分析维度
 > - **转移对象（Transfergegenstand）**
->   系统厘清究竟何种知识被转移，是抽象的实证研究因果律、课程教学设计方案、诊断评估工具还是[[Reflexivity|反思性]]实践经验。转移对象本身的[[Epistemology|认识论]]属性与标准化程度，深刻规定了后续转化路径的阻抗点与成败概率。[[Argument_Manitius_vanHolt_2019_BzS|Manitius & van Holt, 2019, p. 12]]
+>   系统厘清究竟何种知识被转移，是抽象的实证研究因果律、课程[[Instructional Design|教学设计]]方案、诊断评估工具还是[[Reflexivity|反思性]]实践经验。转移对象本身的[[Epistemology|认识论]]属性与标准化程度，深刻规定了后续转化路径的阻抗点与成败概率。[[Argument_Manitius_vanHolt_2019_BzS|Manitius & van Holt, 2019, p. 12]]
 > - **行动者网络配置与制度界面（Akteurskonstellationen & Schnittstellen）**
 >   深入解剖科研人员、政策制定者、中层支持实体与基层实践者之间的权力关系、组织边界与相互依存机制，揭示异质系统交会时的结构性矛盾与中介角色。[[Argument_Manitius_vanHolt_2019_BzS|Manitius & van Holt, 2019, pp. 11–12]]
 > - **因果作用假设与转移模型（Wirkannahmen & Transfermodelle）**
@@ -132,10 +137,10 @@ updated: 2026-11-11
 ---
 
 > [!concept-proposition] 命题一｜教育[[Knowledge Transfer|知识转移]]具有非线性与高度情境依赖性，排斥机械医学转化类比
-> **机制复杂性与医学类比批判** 该命题直面教育研究中长期盛行的循证医学移植假定，从[[Epistemology|认识论]]与情境复杂性层面论证为何教育[[Knowledge Transfer|知识转移]]无法遵循单向线性通道。
+> **机制复杂性与医学类比批判** 该命题直面教育研究中长期盛行的[[Evidence-Based Medicine|循证医学]]移植假定，从[[Epistemology|认识论]]与情境复杂性层面论证为何教育[[Knowledge Transfer|知识转移]]无法遵循单向线性通道。
 
 > [!claim] Manitius & van Holt
-> **情境特殊性排斥普适性医学转化** 教育知识转移无法被还原为线性的研究发现到实践措施转化链条，因为转移过程中的因果关联极难预测，且高度受制于实践者的主观态度、价值取向与具体制度情境。尽管[[Evidence-Based Education|循证教育]]倡导者频频援引医学转化经验作为典范，但医学领域的干预结果具备高度的生理普适性与外部有效性，而教育学的研究对象是充满主观建构与多元互动的高度复杂情境，简单的医学机械类比忽视了教育实践对转化转译的质性要求。[[Argument_Manitius_vanHolt_2019_BzS|Manitius & van Holt, 2019, pp. 9, 11]]
+> **情境[[Typicality|特殊性]]排斥普适性医学转化** 教育知识转移无法被还原为线性的研究发现到实践措施转化链条，因为转移过程中的因果关联极难预测，且高度受制于实践者的主观[[Student Attitude|态度]]、价值取向与具体制度情境。尽管[[Evidence-Based Education|循证教育]]倡导者频频援引医学转化经验作为典范，但医学领域的干预结果具备高度的生理普适性与外部有效性，而教育学的研究对象是充满主观建构与多元互动的高度复杂情境，简单的医学机械类比忽视了教育实践对转化转译的质性要求。[[Argument_Manitius_vanHolt_2019_BzS|Manitius & van Holt, 2019, pp. 9, 11]]
 > [[NuBiL]] 项目对中小学在岗教师的动机[[Typological Analysis|类型分析]]表明，教师并不被动消费研究成果，其使用行为高度由解决微观教学困惑的自主反思动机驱动。[[Argument_Manitius_vanHolt_2019_BzS|Manitius & van Holt (2019, p. 12)]]（引 Otto et al., 2019）
 
 ---
@@ -189,7 +194,7 @@ updated: 2026-11-11
 >
 > | 研究 | 样本与情境 | 研究设计与模型 | [[Variable\|变量]]或核心指标 | 关键实证结果 | 不确定性与解释边界 |
 > |---|---|---|---|---|---|
-> | [[Argument_Manitius_vanHolt_2019_BzS\|Manitius & van Holt (2019, pp. 12–13)]] | 德国联邦与 16 州联合教育改革项目 | 宏观政策档案分析与治理[[Document\|文献]]审查 | [[Qualitätsoffensive Lehrerbildung\|教师教育质量攻坚计划]]（Qualitätsoffensive Lehrerbildung, QLB）资助规模 | 联合投入高达 **5 亿欧元（500 Mio. Euro）** 专项经费优化全德三阶段师资质量（联邦-州行政协议 BLV, 2013） | 官方财政协议统计，覆盖全德各高校师训改革 |
+> | [[Argument_Manitius_vanHolt_2019_BzS\|Manitius & van Holt (2019, pp. 12–13)]] | 德国联邦与 16 州联合教育改革项目 | 宏观政策档案分析与治理[[Document\|文献]]审查 | [[Qualitätsoffensive Lehrerbildung\|教师教育质量攻坚计划]]（Qualitätsoffensive Lehrerbildung, QLB）资助规模 | 联合投入高达 **5 亿欧元（500 Mio. Euro）** 专项经费优化全德三阶段[[Teacher Quality\|师资质量]]（联邦-州行政协议 BLV, 2013） | 官方财政协议统计，覆盖全德各高校师训改革 |
 > | [[Argument_Knogler_2025_BB\|Knogler et al. (2025)]] | 德国高校教师教育者与在岗研训主管（$N = 189$） | [[Questionnaire\|问卷调查]]与教学中介效用评价 | [[Clearing House Unterricht\|教学清算中心（Clearing House Unterricht, CHU）]]使用效用评分（1–6 分） | 个人使用效用、自身教学适用性、专业知识拓展与时间精力减负均获 4–5 分高正面评价 | 教师教育者主观接受度与中介减负感知 |
 
 ---

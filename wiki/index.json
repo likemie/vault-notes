@@ -23104,6 +23104,15 @@
     ]
   },
   {
+    "title": "Teacher Quality",
+    "type": "concept",
+    "path": "wiki/concepts/teacher-education/Teacher Quality.md",
+    "aliases": [
+      "教师质量",
+      "师资质量"
+    ]
+  },
+  {
     "title": "Teacher Racial-ethnic Discrimination",
     "type": "concept",
     "path": "wiki/concepts/teacher-education/Teacher Racial-ethnic Discrimination.md",
@@ -56265,6 +56274,16 @@
       "创世任务",
       "美国科学与安全平台",
       "American Science and Security Platform"
+    ],
+    "subtype": "program"
+  },
+  {
+    "title": "Head Start",
+    "type": "fact",
+    "path": "wiki/facts/us/Head Start.md",
+    "aliases": [
+      "开端计划",
+      "Head Start Program"
     ],
     "subtype": "program"
   },

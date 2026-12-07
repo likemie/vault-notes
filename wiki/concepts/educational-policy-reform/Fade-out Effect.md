@@ -11,7 +11,7 @@ aliases:
 summary: "教育与社会干预在停止实施后即时正向效应随时间推移逐渐萎缩直至消失的普遍经验现象，以及方案从理想效力试验走向大规模实效推广时的效应断崖式归零（电压降），构成了现代循证清算与行政大数据长期追踪的核心审查关卡。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 46
+related_count: 48
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -39,6 +39,7 @@ related_concepts:
   - "[[Epistemology]]"
   - "[[Paradigm]]"
   - "[[Cumulative Dosage Principle]]"
+  - "[[Evidence-Based Teaching]]"
   - "[[Effective Teaching]]"
   - "[[Document]]"
   - "[[Sleeper Effect]]"
@@ -60,6 +61,7 @@ related_instruments: []
 related_persons:
   - "[[Robert Slavin]]"
 related_facts:
+  - "[[Head Start]]"
   - "[[Education Endowment Foundation]]"
   - "[[Blueprints for Healthy Youth Development]]"
   - "[[National Pupil Database]]"
@@ -77,7 +79,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-08-22
-updated: 2026-11-15
+updated: 2026-12-07
 ---
 
 ---
@@ -105,7 +107,7 @@ updated: 2026-11-15
 ---
 
 > [!theory-foundation] 理论渊源
-> 效应衰退最早由美国学前干预长期追踪（如 Head Start 与 Perry Preschool 项目）确立，贝利等（Bailey et al., 2017）系统提出了三种微观生成机制；随后，世界卫生组织与 ExpandNet 规模化理论（WHO & ExpandNet, 2009）、英国 [[Education Endowment Foundation\|EEF]] 十年大规模试验反思（[[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald & Nevill, 2021]]）以及[[Robert Slavin\|罗伯特·斯拉文]]（Robert Slavin）的累积剂量理论（[[Argument_Slavin_2019_EducPsychol\|Slavin, 2019]]）进一步揭示了时间衰退与规模化递送损耗的深层机制。
+> 效应衰退最早由美国学前干预长期追踪（如 [[Head Start]] 与 Perry Preschool 项目）确立，贝利等（Bailey et al., 2017）系统提出了三种微观生成机制；随后，世界卫生组织与 ExpandNet 规模化理论（WHO & ExpandNet, 2009）、英国 [[Education Endowment Foundation\|EEF]] 十年大规模试验反思（[[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald & Nevill, 2021]]）以及[[Robert Slavin\|罗伯特·斯拉文]]（Robert Slavin）的累积剂量理论（[[Argument_Slavin_2019_EducPsychol\|Slavin, 2019]]）进一步揭示了时间衰退与规模化递送损耗的深层机制。
 
 > [!concept-lens] 效应衰退的五大生成机制
 > - **对照组自发追赶与自然成熟（Control Group [[Technological Catch-up|catch-up]]）** 干预组学生通过高强度专项集训提前掌握了某些低阶可教技能（如特定字母发音或基础算术规则）；但在后续学期中，对照组学生在[[Business as Usual\|常态教学]]中也逐步自然习得，使得两组之间的相对学业差距被自然抹平（Bailey et al., 2017）。
@@ -139,7 +141,7 @@ updated: 2026-11-15
 > **累积剂量机制与长效课程链** 针对单一学年或短周期干预结束后效应不可避免衰退的批评，[[Evidence-Based Education\|循证教育]]学者提出唯有打破单次干预思维、实施跨学段连贯递送的累积剂量方案，才能实现干预效果的实质留存。
 
 > [!claim] [[Robert Slavin\|Slavin, R.]] E.
-> **[[Cumulative Dosage Principle\|累积剂量原则]]（Cumulative Dosage）破解短期衰减困境** 批评者常以学前或小学低段单次干预后出现的效应衰退为由，质疑循证教学干预的长期价值。罗伯特·斯拉文（Robert Slavin）明确反驳指出，学生在接受 1 年强有效干预后重新回到常规低效教学环境，效应发生衰减是完全符合认知规律的正常现象；解决之道是推行“累积剂量原则”——使处于高危风险的学生在学前班（Pre-K）到 12 年级的整个学业生涯中，连年接受经过严格实验验证的高质量教学方案与分层补救辅导，有别于放弃循证干预。通过年复一年的[[Effective Teaching\|有效教学]]累积，短期测验收益将被固化为深层的学业资本，从根本上阻断效应衰退并终身改变处境不利儿童的学业轨迹。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, p. 28)]]
+> **[[Cumulative Dosage Principle\|累积剂量原则]]（Cumulative Dosage）破解短期衰减困境** 批评者常以学前或小学低段单次干预后出现的效应衰退为由，质疑[[Evidence-Based Teaching|循证教学]]干预的长期价值。罗伯特·斯拉文（Robert Slavin）明确反驳指出，学生在接受 1 年强有效干预后重新回到常规低效教学环境，效应发生衰减是完全符合认知规律的正常现象；解决之道是推行“累积剂量原则”——使处于高危风险的学生在学前班（Pre-K）到 12 年级的整个学业生涯中，连年接受经过严格实验验证的高质量教学方案与分层补救辅导，有别于放弃循证干预。通过年复一年的[[Effective Teaching\|有效教学]]累积，短期测验收益将被固化为深层的学业资本，从根本上阻断效应衰退并终身改变处境不利儿童的学业轨迹。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, p. 28)]]
 
 ---
 

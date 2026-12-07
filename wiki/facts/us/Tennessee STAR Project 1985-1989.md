@@ -11,7 +11,7 @@ subtype: program
 region: us
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 36
+fact_related_count: 37
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#ede9fe"
@@ -34,6 +34,7 @@ related_concepts:
   - "[[Individualised Instruction]]"
   - "[[Achievement and Aptitude Tests]]"
   - "[[Grade Retention]]"
+  - "[[Teacher Quality]]"
   - "[[Epistemology]]"
   - "[[Counterfactual]]"
   - "[[Visible Learning]]"
@@ -147,7 +148,7 @@ updated: 2026-12-07
 > >
 > > - **学校代表性系统偏差** 参与学校规模显著大于全州平均（年级需容纳约 60 人以满足三组分流），且非裔学生比例高出州平均 40% 以上（Hanushek, 1999）。鉴于小班对少数族裔的补偿效应较大，全州普遍推广时预期效应将大幅缩水。
 > > - **[[Random Assignment|随机分配]]受家长施压破坏** 部分分配到大班的高阶层家庭向学校施压转入小班，导致小班中高成就与富裕家庭儿童过度代表（Sohn, 2015），自选择污染侵蚀了纯净随机性。
-> > - **教师劳动力供给质量瓶颈** STAR 仅需在 79 所学校额外增聘约 50 名教师，较易保障师资质量；但在全州推广时（如加州 1996 年[[Class Size|班级规模]]缩减），激增的教师缺口迫使未认证教师比例由 1/200 飙升至 1/8，师资质量大幅滑坡抵消了小班化的物理优势。
+> > - **教师劳动力供给质量瓶颈** STAR 仅需在 79 所学校额外增聘约 50 名教师，较易保障[[Teacher Quality|师资质量]]；但在全州推广时（如加州 1996 年[[Class Size|班级规模]]缩减），激增的教师缺口迫使未认证教师比例由 1/200 飙升至 1/8，师资质量大幅滑坡抵消了小班化的物理优势。
 >
 > > [!axis] 单一过程研究与学校不平等的宏观全貌（[[Argument_Downey_2016_SoE|Downey & Condron, 2016]]）
 > > 社会学学者指出，STAR 类 RCT 即使解决了[[Causality|因果推断]]，也存在[[Epistemology|认识论]]局限。[[Argument_Downey_2016_SoE|(Downey & Condron, 2016, pp. 3–4)]]

@@ -10,7 +10,7 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 17
+fact_related_count: 18
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Policy Network]]"
   - "[[Deprofessionalisation]]"
   - "[[Research Translation]]"
+  - "[[Teacher Quality]]"
   - "[[Research Utilization]]"
   - "[[Teacher Qualifications]]"
 related_theories: []
@@ -87,7 +88,7 @@ updated: 2026-12-07
 
 > [!finding-cards] 核心业务矩阵
 > - **旗舰学术期刊** 创办并出版全球教师教育领域权威期刊《教师教育杂志》（*Journal of Teacher Education*, JTE）。
-> - **国会立法参与与法案修正** 深度介入《[[Higher Education Act of 1965\|高等教育法]]》（HEA Title II 教师质量伙伴资助）与 [[Elementary and Secondary Education Act of 1965\|ESEA]] Title II 的拨款谈判，直接向国会听证会输送大学教育学院院长的专家证词。
+> - **国会立法参与与法案修正** 深度介入《[[Higher Education Act of 1965\|高等教育法]]》（HEA Title II [[Teacher Quality|教师质量]]伙伴资助）与 [[Elementary and Secondary Education Act of 1965\|ESEA]] Title II 的拨款谈判，直接向国会听证会输送大学教育学院院长的专家证词。
 > - **国家教师教育年度大会（AACTE Annual Meeting）** 全美规模最大的教师教育领导者年会，汇聚数千名大学院长与政策决策者磋商师资改革。
 > - **多元师资倡导工程（Diversifying the Teacher Pipeline）** 资助并推广针对非洲裔与拉美裔男性教师的定向培养项目，致力于消除师生族裔比例失衡。
 

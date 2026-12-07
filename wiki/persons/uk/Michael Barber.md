@@ -11,10 +11,10 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 48
-person_related_level: 4
-person_related_stars: "💎⭐"
-person_related_color: "#fce7f3"
+person_related_count: 51
+person_related_level: 5
+person_related_stars: "💎⭐⭐"
+person_related_color: "#ffedd5"
 born: "1955"
 died: ""
 lifespan: "1955–至今"
@@ -49,6 +49,7 @@ related_concepts:
   - "[[Policy Network]]"
   - "[[Venture Philanthropy]]"
   - "[[School Leadership]]"
+  - "[[Teacher Quality]]"
 related_theories: []
 related_methods: []
 related_instruments: []
@@ -61,6 +62,8 @@ related_persons:
   - "[[Saravanan Gopinathan]]"
 related_facts:
   - "[[Department for Education]]"
+  - "[[McKinsey & Company]]"
+  - "[[Pearson Inc]]"
   - "[[Education Endowment Foundation]]"
   - "[[The Importance of Teaching]]"
   - "[[National Institute of Education]]"
@@ -82,13 +85,13 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-07-04
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 英国著名教育政策顾问、政府治理专家与跨国商业咨询领袖。曾任英国教育与就业部（[[Department for Education]] and Employment, DfEE）学校标准与效能组（Standards and Effectiveness Unit, SEU）首席顾问（1997–2001）、托尼·布莱尔（Tony Blair）内阁首相交付组（Prime Minister's Delivery Unit, PDU）首任负责人（2001–2005）、麦肯锡公司（McKinsey & Company）全球教育业务主管兼合伙人（2005–2011）、培生集团（Pearson）首席教育顾问（2011–2017）及英国学生办公室（Office for Students, OfS）创会主席（2017–2021）。
+> - **身份位置** 英国著名教育政策顾问、政府治理专家与跨国商业咨询领袖。曾任英国教育与就业部（[[Department for Education]] and Employment, DfEE）学校标准与效能组（Standards and Effectiveness Unit, SEU）首席顾问（1997–2001）、托尼·布莱尔（Tony Blair）内阁首相交付组（Prime Minister's Delivery Unit, PDU）首任负责人（2001–2005）、[[McKinsey & Company|麦肯锡公司]]（McKinsey & Company）全球教育业务主管兼合伙人（2005–2011）、[[Pearson Inc|培生集团]]（Pearson）首席教育顾问（2011–2017）及英国学生办公室（Office for Students, OfS）创会主席（2017–2021）。
 > - **核心角色** 绩效治理技术“交付学”（[[Deliverology]]）体系的奠基人，[[Transnational Education|跨国教育]]商业咨询网络的核心枢纽。在全球范围内推动基于量化绩效目标、因果实证基准与跨界政策交付的公共部门及教育系统改革；其咨询理念深刻影响了英国保守党与自民党联合政府创设[[Education Endowment Foundation\|教育捐赠基金会]]（Education Endowment Foundation, EEF）的顶层白皮书制度规划。
 > - **代表贡献** 创立“交付学”政府运作与执行监控体系；领衔撰写具有全球政策风向标意义的 2007 年麦肯锡教育报告《顶尖学校体系如何脱颖而出》（*How the World's Best-Performing School Systems Come Out on Top*）；深度参与推动英国[[The Importance of Teaching\|《教学的重要性》]]白皮书规划并催生国家级证据中介 EEF（[[Argument_Rowe_2022_IJER\|Rowe, 2022, p. 6]]；[[Argument_Rowe_2023_ECNUROE\|Rowe, 2023, p. 530]]）。
 
@@ -196,7 +199,7 @@ updated: 2026-11-19
 > | [[Educational Brokerage Agency]] | 概念 | 其咨询理念直接启发了英国 [[Education Endowment Foundation\|EEF]] 等准独立证据中介机构的制度化创设。 |
 > | [[Network Governance]] | 概念 | 串联政府内阁、全球咨询公司与慈善中介的跨界多中心协同治理形态。 |
 > | [[Education Endowment Foundation]] | 组织 | 其麦肯锡咨询报告与理念直接启发了[[Michael Gove\|戈夫]]在白皮书中规划设立该机构。 |
-> | [[The Importance of Teaching]] | 政策 | 2010 年英国政府白皮书，直接吸纳巴伯关于教师质量与独立证据基金会的建议。 |
+> | [[The Importance of Teaching]] | 政策 | 2010 年英国政府白皮书，直接吸纳巴伯关于[[Teacher Quality\|教师质量]]与独立证据基金会的建议。 |
 > | [[Social Ventures Australia]] | 组织 | 麦肯锡校友网络与巴伯倡导的跨国证据模式向澳洲转译的关键承接载体。 |
 > | 培生集团（Pearson plc）与培生可负担学习基金（PALF） | 组织 | 亲任 PALF 董事会主席，与前麦肯锡同事凯特琳·唐纳利（Katelyn Donnelly）主导数千万美元风投资本流向全球南方低收费私立学校；同时依托世界经济论坛（World Economic Forum, WEF）等跨界平台输出全球教育治理框架。[[Argument_ONeill_2016_Report\|(O'Neill et al., 2016, pp. 81–82)]] |
 > | [[Evidence for Learning]] | 组织 | 引入 EEF 工具包并获联合资助的澳洲本土试验平台，深植于巴伯构建的跨国网络。 |

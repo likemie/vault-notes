@@ -13,7 +13,7 @@ subtype: policy
 region: australia
 fact_region: "australia"
 fact_kind: "policy"
-fact_related_count: 6
+fact_related_count: 7
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#dbeafe"
@@ -25,6 +25,7 @@ tags:
   - accreditation
 related_concepts:
   - "[[Initial Teacher Training]]"
+  - "[[Teacher Quality]]"
 related_theories: []
 related_methods: []
 related_persons: []
@@ -38,7 +39,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-06-06
-updated: 2026-10-16
+updated: 2026-12-07
 ---
 
 ---
@@ -46,7 +47,7 @@ updated: 2026-10-16
 > [!policy-context] 政策背景
 > - **发布时间 / 发布主体** 2014年由澳大利亚联邦政府（联邦教育部长）成立教师教育专家咨询小组（Teacher Education Ministerial Advisory Group, TEMAG），并于2015年发布最终审查报告。([[Argument_Skourdoumbis_2024_AER\|Skourdoumbis & Rowe, 2024, pp. 3, 11]])
 > - **适用地区 / 对象** 适用于澳大利亚全国[[Initial Teacher Training\|初始教师教育]]（Initial Teacher Education, ITE）提供商（大学）与职前教师。([[Argument_Skourdoumbis_2024_AER\|Skourdoumbis & Rowe, 2024, p. 11]])
-> - **问题背景** 政策定位于需要“紧急国家行动来提高初始教师教育质量”，以提高“教师质量”与“课堂准备度”（classroom readiness）。该审查是自1979年以来澳大利亚第101次政府主导的教师教育审查。([[Argument_Skourdoumbis_2024_AER\|Skourdoumbis & Rowe, 2024, p. 3, p. 11]])
+> - **问题背景** 政策定位于需要“紧急国家行动来提高初始教师教育质量”，以提高“[[Teacher Quality|教师质量]]”与“课堂准备度”（classroom readiness）。该审查是自1979年以来澳大利亚第101次政府主导的教师教育审查。([[Argument_Skourdoumbis_2024_AER\|Skourdoumbis & Rowe, 2024, p. 3, p. 11]])
 > - **制度位置** 标志着澳大利亚初始教师教育向基于国家标准审计、强制评估与绩效化标准转向的起点，直接催生了[[LANTITE]]等强制统考机制，并为2023年《强劲开端》报告的问责逻辑奠定了基础。
 
 ---

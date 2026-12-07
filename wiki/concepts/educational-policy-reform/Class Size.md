@@ -6,7 +6,7 @@ aliases:
 summary: "班级学生人数这一关键教育组织变量，其对教学互动与学业成果的影响取决于人数变化、教师质量、物质资源、教学方式调整以及跨情境测量精度的系统协同。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 95
+related_count: 96
 related_level: 9
 related_stars: "💎💎💎"
 related_color: "#ddd6fe"
@@ -27,6 +27,7 @@ related_concepts:
   - "[[Interaction Effect]]"
   - "[[Paradigm]]"
   - "[[Differentiated Instruction]]"
+  - "[[Teacher Quality]]"
   - "[[Individualised Instruction]]"
   - "[[Business as Usual]]"
   - "[[Classroom Management]]"
@@ -123,7 +124,7 @@ related_arguments:
 confidence: high
 status: completed
 created: '2026-05-03'
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 > [!def] Class Size
@@ -142,7 +143,7 @@ updated: 2026-12-06
 > [!boundary]- 概念边界
 > - **区别于生师比（Student-Teacher Ratio）** 生师比是学校或宏观系统层面的统计均值，受行政人员、教辅人员和资源教室编制稀释，无法反映学生在具体课堂中面对的真实人数。
 > - **区别于自发教学改进** 班级人数减少不会自动引发教学法升级；若教师依然沿袭大班的全班灌输讲授，缩班的潜在红利将被严重稀释。
-> - **依赖教师质量与教学物质基底** 班级规模的实际效应受制于合格师资储备、教材配备及教室空间等刚性条件。在师资匮乏或教材不足的情境下，单纯削减班额往往无法带来预期收益。
+> - **依赖[[Teacher Quality|教师质量]]与教学物质基底** 班级规模的实际效应受制于合格师资储备、教材配备及教室空间等刚性条件。在师资匮乏或教材不足的情境下，单纯削减班额往往无法带来预期收益。
 
 ---
 

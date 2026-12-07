@@ -9,7 +9,7 @@ subtype: event
 region: us
 fact_region: "us"
 fact_kind: "event"
-fact_related_count: 11
+fact_related_count: 12
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#fef3c7"
@@ -23,6 +23,7 @@ tags:
 related_concepts:
   - "[[Class Size]]"
   - "[[Academic Achievement]]"
+  - "[[Teacher Quality]]"
   - "[[Document]]"
   - "[[Programme Fidelity vs Adaptation]]"
   - "[[Evidence-Based Education]]"
@@ -40,7 +41,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: '2026-05-01'
-updated: 2026-10-30
+updated: 2026-12-07
 ---
 
 > [!info] 背景
@@ -54,7 +55,7 @@ updated: 2026-10-30
 > - 然而，加州面临田纳西州不曾面临的实施条件：缺乏足够的合格教师和足够的教室空间来容纳更多的小班([[Argument_Cowen_2015_CHESS\|Cowen et al., 2015, p.17-18]])
 > - 结果是田纳西州的成功在加州完全没有被复制
 >
-> ### 教师质量的量化后果([[Argument_Wiliam_2019_ERE\|Wiliam, 2019, p.7]])
+> ### [[Teacher Quality|教师质量]]的量化后果([[Argument_Wiliam_2019_ERE\|Wiliam, 2019, p.7]])
 >
 > Wiliam 提供了此前[[Document|文献]]中未充分量化的教师质量恶化数据：
 >

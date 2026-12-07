@@ -378,6 +378,7 @@ updated: 2026-12-07
 > 5. **平均效应掩盖[[Heterogeneity|异质性]]** 平均[[Effect Size|效应量]]不回答“对谁、在何种情境下有效”，Kluger and DeNisi (1996) 的反馈研究中约 38% 的效应为负 ([[Argument_Wiliam_2019_ERE|Wiliam, 2019]])。布吕格尔曼（[[Argument_Brugelmann_2014_LocalPractice|Brügelmann, 2014, pp. 44–45]]）强调教学方法内部的方差离散度远超方法之间的均值差异，且同质性分类标准的自相矛盾（如开放教学 $d = 0.01$ 对比非指导性教学 $d = 0.54$）进一步暴露宏观平均指标的局限。
 > 6. **[[Policy Translation|政策转译]]** 效应量排行榜与二阶聚合会放大上述问题 ([[Argument_Terhart_2011_JCS|Terhart, 2011]]; [[Argument_Wrigley_2019_ERE|Wrigley & McCusker, 2019]])。
 > 7. **双变量简化与排斥高水平多变量研究** 潘特（[[Argument_Pant_2014_VisibleEvidence|Pant, 2014, pp. 138–139]]）指出，效应量 $d$ 只能刻画单一自变量对单一结果变量的双变量关系，致使许多采用多层纵向复杂建模的优质原始研究因未报告双变量统计量而被排除；家庭作业案例（Cooper et al., 2006 对比 Trautwein et al., 2009）证明，忽略学校轨道与先前成绩等多层调节变量会诱发因果反转，须结合 [[Best Evidence Synthesis|最佳证据综合]]（Slavin, 2008）与精细单篇研究交叉校验。
+> 8. **便利抽样与归纳外推困境** 考恩（[[Argument_Cowen_2019_ERE|Cowen, 2019]]）援引迪顿与卡特赖特（Deaton & Cartwright, 2018）指出，在缺乏解释干预如何起作用的机制理论时，潜在影响因素组合在理论上无限，而实际可进入长期随机试验的学校往往具备配合意愿、资源与研究者信任关系，使元分析底层人群更像便利样本而非目标总体的随机样本（Fortin et al., 2006），从而无法解决归纳推理谬误。
 >
 > 各项局限的论证、案例与支持者回应见 [[Critique of Meta-analysis]]；二阶综合特有的问题见 [[Critique of Meta-meta-analysis]]。
 
@@ -449,3 +450,4 @@ updated: 2026-12-07
 > - [[Argument_Wecker_2016_ZfE|Wecker et al. (2016)]] — 推导两级固定效应合成的等价条件，揭示 SE/SD 混淆与伪[[Standard Error|标准误]]对合成结果的影响；详见 [[Critique of Meta-analysis]]。
 > - [[Argument_Terhart_2011_JCS|Terhart (2011)]] — 二阶聚合的信息损耗、时效滞后与稳定性/变异性双重困境；详见 [[Critique of Meta-analysis]]。
 > - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 剖析 EEF 工具包在元分析聚合中合并异质构念（如体育参与与作业辅导）并遮蔽真实因果机制的谬误（pp. 118–123）。
+> - [[Argument_Cowen_2019_ERE|Cowen (2019)]] — 综合迪顿与卡特赖特因果推论批判，论证脱离机制理论时元分析仍受制于便利抽样偏倚与归纳外推谬误，并剖析其服务于官僚问责透明的制度根源。

@@ -36,6 +36,7 @@ related_concepts:
   - "[[Climatic Determinism]]"
   - "[[Paradigm]]"
   - "[[Credential Inflation]]"
+  - "[[Teacher Quality]]"
 related_theories:
   - "[[Human Capital Theory]]"
 related_methods:
@@ -49,6 +50,7 @@ related_methods:
 related_instruments: []
 related_persons: []
 related_facts:
+  - "[[Gymnasium]]"
   - "[[Realschule]]"
   - "[[Hauptschule]]"
   - "[[German Dual Education System]]"
@@ -61,14 +63,14 @@ sources:
 part_of:
 status: active
 created: 2026-11-21
-updated: 2026-11-21
+updated: 2026-12-07
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Dustmann_2017_EconJ"
 argument_key: "Argument_Dustmann_2017_EconJ"
 argument_display_title: "The long-term effects of early track choice"
 argument_kind: "journal-article"
-argument_related_count: 30
+argument_related_count: 32
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#dbeafe"
@@ -85,7 +87,7 @@ issuing_organization: ""
 > 中等教育早期分轨将学生长期隔离于同伴学术水平、师资资质与课程难度差异显著的不同学校环境，是否会对处于分流临界线上的边缘学生（Marginal Students）造成不可逆的长期成人福利损害？学制内部在初中毕业后提供的转轨通道能否有效纠正早期信息不完全导致的资源错配？
 
 > [!claim] 核心主张
-> 基于德国法定小学入学截止日期的拟[[Natural Experiment|自然实验]]证实，10 岁早期分选虽在初中阶段造成了显著的轨道锁定，但对边缘学生的长期劳动力市场结果（经验校正对数工资、就业天数与失业率）及最终完成学业层次均未造成显著因果惩罚或溢价；德国中等教育体系在初中阶段后制度化供给的升轨（尤其是专科高级中学）与降轨通道，通过向后延期选择并纠正初始配置偏差，完全化解了早期分轨的长期不利影响。
+> 基于德国法定小学入学截止日期的拟[[Natural Experiment|自然实验]]证实，10 岁早期分选虽在初中阶段造成了显著的轨道锁定，但对边缘学生的长期劳动力市场结果（经验校正对数工资、就业天数与失业率）及最终完成学业层次均未造成显著因果惩罚或溢价；德国中等教育体系在初中阶段后制度化供给的升轨（尤其是专科[[Gymnasium|高级中学]]）与降轨通道，通过向后延期选择并纠正初始配置偏差，完全化解了早期分轨的长期不利影响。
 
 > [!concept-lens] 阅读透镜
 > - **对象** 德国联邦统计局微观普查（Microcensus 1976–1987，有效样本 37,808 人）、德国就业研究所就业样本（Institut für Arbeitsmarkt- und Berufsforschung Sample, IABS，追踪 1961–1976 年出生男性至 30–47 岁，有效全职日薪记录逾 3,700 万条），以及巴伐利亚与黑森州学校普查档案（School Census 2002–2009，样本量达 99 万人）。
@@ -156,7 +158,7 @@ issuing_organization: ""
 ## 论证步骤
 
 > [!claim|step] 论证步骤一　出生月份决定了初中分流，让边缘学生进入了截然不同的学校环境
-> 德国初中三类学校在教学内容、同伴水平和师资配备上差距极大，且初中阶段几乎无法换校。然而，仅仅因为晚出生几天而在 7 月出生的儿童，入学时比 6 月出生的同龄人年长近一岁，在四年级分流时更有优势，进入文法中学的几率显著更高。
+> 德国初中三类学校在教学内容、同伴水平和师资配备上差距极大，且初中阶段几乎无法换校。然而，仅仅因为晚出生几天而在 7 月出生的儿童，入学时比 6 月出生的同龄人年长近一岁，在四年级分流时更有优势，进入[[Gymnasium|文法中学]]的几率显著更高。
 
 > [!sub-claim] 1. 初中三类学校的条件悬殊，学生一旦分流就很难中途换校
 > 德国在小学四年级末依据能力评估将学生分流至文法中学、[[Realschule|实科中学]]与[[Hauptschule|主要中学]]三轨，轨间在教学大纲、同伴水平和师资待遇上存在巨大鸿沟，且初中阶段跨轨流动年均仅约 2%，各轨学生在长达 5 年的时间内稳定处于悬殊的微观教育环境中。
@@ -385,7 +387,7 @@ issuing_organization: ""
 > *These findings emphasise a core aspect of the basis on which tracking systems should be assessed: the built-in possibilities to correct earlier allocations at a stage when more information is revealed about a student’s true potential.*
 
 > [!citation-card] 边缘学生的学业赶超韧性
-> 计量结果表明，只要边缘学生在后续教育生涯中能够进入高质量学校与大学，即便他们此前长达五至六年处于较弱的学校环境，且学校之间的教学大纲、同伴学力及师资质量差距巨大，他们也能有效弥补早期教育中的实质差距。
+> 计量结果表明，只要边缘学生在后续教育生涯中能够进入高质量学校与大学，即便他们此前长达五至六年处于较弱的学校环境，且学校之间的教学大纲、同伴学力及[[Teacher Quality|师资质量]]差距巨大，他们也能有效弥补早期教育中的实质差距。
 >
 > *Our results suggest that marginal students can make up for substantial weaknesses in earlier education provided they gain access to high quality schools and universities at later stages in their educational careers–even if the exposure to a less challenging school environment is prolonged (in our case 5-6 years) and the differences between school environments in terms of teaching technology and peer and teacher quality are large.*
 

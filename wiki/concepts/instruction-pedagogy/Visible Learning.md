@@ -5,9 +5,9 @@ aliases:
 summary: "John Hattie 发起的教育证据综合与学校改进框架，主张通过汇总海量元分析建立 d=0.40 关节点相对有效性判准，将教师确立为成就变异的核心因果枢纽（30%），依托学业进阶、显性成功标准与形成性反馈重塑教学评价性判断。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 249
-related_level: 24
-related_stars: "💎💎💎💎💎💎💎💎"
+related_count: 250
+related_level: 25
+related_stars: "💎💎💎💎💎💎💎💎⭐"
 related_color: "#ddd6fe"
 tags:
   - visible-learning
@@ -75,6 +75,7 @@ related_concepts:
   - "[[Cargo Cult Science]]"
   - "[[Barometer of Achievement]]"
   - "[[Performativity]]"
+  - "[[Teacher Quality]]"
   - "[[Performance Pay]]"
   - "[[Positivism]]"
   - "[[Technical Rationality]]"
@@ -421,7 +422,7 @@ updated: 2026-12-07
 > **[[Cargo Cult Science|货物崇拜科学]]与行政监控的技术殖民** 约翰逊与詹森进一步从科学哲学与管理学视角指出，VL 具有披着实证外衣的[[Cargo Cult Science|货物崇拜科学]]（Cargo Cult Science）特征；其标志性的[[Barometer of Achievement|气压计图表]]直接脱胎于用于自上而下联网监控教师软件使用进度的 [[Assessment Tools for Teaching and Learning|asTTle]] 行政系统，体现了行政监控诉求对[[Feedback|教学反馈]]工具的规训重塑。通过将教学比附为外科手术或高山救援，文本贬抑教师专业判断为不成熟经验，在维多利亚州等地诱发了强行按清单板书打卡的[[Performativity|表演性]]异化。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, pp. 28–30, 34–36)]]
 
 > [!claim] Snook et al.
-> **[[Class Size|班级规模]]非线性门槛与证据的行政武器化风险** 斯努克等人通过深入剖析班级规模的实证文献指出，哈蒂报告的班级规模极低总体效应量（$d=0.21$）不仅掩盖了微观教学机制，更极易被政策制定者武器化为削减教育投入的工具。真实证据（如田纳西州 STAR 严格随机试验证实低年级小班阅读与数学效应量达 $0.62–0.66$、奥克兰 [[Picking Up the Pace|PACE 项目]]中 15 人小班保障 3 人微型群组密集辅导）表明，班级规模在特定关键学段跨越物理阈值时会产生非线性的突破性收益，并与高频师生互动、个性化反馈形成强交互。然而，新西兰教育部长安妮·托利（Anne Tolley）却迅速在国会与政策辩论中征用哈蒂数据，以“校内教师质量差异远大于班级规模差异”为由抗拒缩减班级规模，并强推历史上屡遭失败的教师[[Performance Pay|绩效工资]]制度。斯努克等人援引[[John Dewey|杜威]]强调，实证证据应当是明智探究的假设而非技术统治的铁律，一旦被剥离情境转化为自上而下的量化排名清单，就会沦为新自由主义官僚推卸财政责任、规训公立学校教师的行政武器。[[Argument_Snook_2009_NZJES|(Snook et al., 2009, pp. 100–104)]]
+> **[[Class Size|班级规模]]非线性门槛与证据的行政武器化风险** 斯努克等人通过深入剖析班级规模的实证文献指出，哈蒂报告的班级规模极低总体效应量（$d=0.21$）不仅掩盖了微观教学机制，更极易被政策制定者武器化为削减教育投入的工具。真实证据（如田纳西州 STAR 严格随机试验证实低年级小班阅读与数学效应量达 $0.62–0.66$、奥克兰 [[Picking Up the Pace|PACE 项目]]中 15 人小班保障 3 人微型群组密集辅导）表明，班级规模在特定关键学段跨越物理阈值时会产生非线性的突破性收益，并与高频师生互动、个性化反馈形成强交互。然而，新西兰教育部长安妮·托利（Anne Tolley）却迅速在国会与政策辩论中征用哈蒂数据，以“校内[[Teacher Quality|教师质量]]差异远大于班级规模差异”为由抗拒缩减班级规模，并强推历史上屡遭失败的教师[[Performance Pay|绩效工资]]制度。斯努克等人援引[[John Dewey|杜威]]强调，实证证据应当是明智探究的假设而非技术统治的铁律，一旦被剥离情境转化为自上而下的量化排名清单，就会沦为新自由主义官僚推卸财政责任、规训公立学校教师的行政武器。[[Argument_Snook_2009_NZJES|(Snook et al., 2009, pp. 100–104)]]
 
 > [!claim] Nielsen, K. & Klitmøller, J.
 > **[[Positivism|实证主义]][[Technical Rationality|技术理性]]、[[Behaviorism|行为主义]]工程论与学习者[[Intentionality|意向性]]消解** 尼尔森与克利特默勒（[[Argument_Nielsen_2021_NordPsych|Nielsen & Klitmøller, 2021a]]）从思想史与科学哲学维度揭示，哈蒂表面上自称为[[Constructivist Paradigm|建构主义]]者，其实质学理底色深深植根于[[B. F. Skinner|斯金纳]]（B.F. Skinner）操作性条件反射与[[Robert Glaser|格拉泽]]（Robert Glaser）[[Instructional Design|教学设计]]的行为主义工程学传统，遵循[[Donald A. Schön|唐纳德·舍恩]]（Donald Schön）所批判的[[Technical Rationality|技术理性]]（Technical Rationality）范式。该范式将复杂的师生互动还原为线性的“输入-产出”因果变量对应关系，试图将教学活动拆解为可量化、可预设的标准技术规程；其致命盲区在于彻底抽空了学习者的主观意向性（Intentionality）以及师生间的主体间性承认，把活生生的学生客体化为被动接受刺激的因果终端。这种将教育简化为原子化技术指标的架构，为自上而下的[[Neo-Taylorism|新泰勒主义]]管理与绩效控制提供了理论掩护。[[Argument_Nielsen_2021_NordPsych|(Nielsen & Klitmøller, 2021a, pp. 47–49, 56–58)]]

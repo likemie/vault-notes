@@ -11,9 +11,9 @@ summary: "一种用于评估公共政策或教育干预因果效应的准实验�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 45
-method_related_level: 4
-method_related_stars: "💎⭐"
+method_related_count: 51
+method_related_level: 5
+method_related_stars: "💎⭐⭐"
 method_related_color: "#dcfce7"
 cssclasses:
   - method-manual
@@ -35,6 +35,9 @@ related_concepts:
   - "[[Internal Validity]]"
   - "[[Performance Indicators]]"
   - "[[Academic Achievement]]"
+  - "[[Selection Bias]]"
+  - "[[Regionness]]"
+  - "[[Brain Drain]]"
   - "[[Invisible College]]"
   - "[[School Choice]]"
   - "[[Reliability]]"
@@ -43,6 +46,8 @@ related_concepts:
   - "[[Reflection Problem]]"
   - "[[Peer Effects in Science]]"
   - "[[Construct]]"
+  - "[[Tracking]]"
+  - "[[Teacher Quality]]"
 related_theories: []
 related_methods:
   - "[[Random Assignment]]"
@@ -74,6 +79,7 @@ related_arguments:
   - "[[Argument_Azoulay_2011_RJE]]"
   - "[[Argument_Liu_2023_NHB]]"
   - "[[Argument_Thompson_et_al_2018_RP]]"
+  - "[[Argument_Wiliam_2019_ERE]]"
 confidence: high
 status: active
 created: 2026-09-15
@@ -167,7 +173,7 @@ updated: 2026-12-07
 > > > - **纵轴** 产出结果均值 $Y$（[[Academic Achievement|学业表现]]或科研产出）
 > > > - **滑块 β_DID** 政策净因果效应（绿色，调节实际事后产出）
 > > > - **滑块 λ (ΔY_C)** 宏观时间趋势与自然增长（蓝色，调节全系统共有演进斜率）
-> > > - **滑块 α** 初始组间基线差距（紫色，呈现固有生源与禀赋选择偏差）
+> > > - **滑块 α** 初始组间基线差距（紫色，呈现固有生源与禀赋[[Selection Bias|选择偏差]]）
 > > > - **滑块 γ** 时变混杂偏误（琥珀色，默认 0.0 为严格平行；非零时呈现平行趋势违背所致估计偏误）
 > > > - **关键轨迹** 蓝色实线为对照组实际演进路径；深红实线为处理组实际观测路径；橙黄虚线为反事实平行推演轨迹（无政策时的潜在产出）
 > > > - **绿色高亮垂直线段** 标注净因果效应 $\beta_{\text{DID}}$，清晰呈现实际产出与反事实推演之间的因果垂直净差
@@ -207,8 +213,8 @@ updated: 2026-12-07
 > [!method-fit] 适用判断
 > - **适合使用**
 >   - 宏观体制与办学机制变革（如英格兰学校转制为多学院信托 MAT、公立学校特许化改革）；
->   - 区域性或全国分批落地的重大教育财政、生均拨款调整（[[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald & Nevill, 2021]]）；
->   - 依托外生突发冲击（如明星学者意外离世、地缘变动人才外流、政治性教员驱逐）的准自然实验，比较关联群体与对照组在冲击前后的动态变化，排除选择效应与同时性混杂，识别学术界同伴溢出效应与[[Invisible College|无形学院]]影响；[[Argument_Wang_Barabasi_2021_Cambridge_Unit04|(Wang & Barabási, 2021, pp. 98–101)]]
+>   - [[Regionness|区域性]]或全国分批落地的重大教育财政、生均拨款调整（[[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald & Nevill, 2021]]）；
+>   - 依托外生突发冲击（如明星学者意外离世、地缘变动[[Brain Drain|人才外流]]、政治性教员驱逐）的准自然实验，比较关联群体与对照组在冲击前后的动态变化，排除选择效应与同时性混杂，识别学术界同伴溢出效应与[[Invisible College|无形学院]]影响；[[Argument_Wang_Barabasi_2021_Cambridge_Unit04|(Wang & Barabási, 2021, pp. 98–101)]]
 >   - 无法实施人为[[Random Assignment\|随机分配]]，但能获取国家级纵向普查面板大数据的评估课题。
 > - **谨慎使用**
 >   - 政策出台前两组已呈现显著发散趋势的研究（严重违反平行趋势假定）；
@@ -269,4 +275,4 @@ updated: 2026-12-07
 > - [[Argument_Wang_Barabasi_2021_Cambridge_Unit04|Wang & Barabási (2021)]] — 综述生命科学家猝逝等准自然实验（Azoulay et al., 2010），运用匹配双重差分模型克服同伴效应中的反射问题与选择偏误，因果识别学术网络对科研伙伴生产力的实质溢出。
 > - [[Argument_Liu_2023_NHB|Liu et al. (2023)]] — 将双重差分法确立为科学学三大准实验方法之一，评析利用学者猝逝等外生突发冲击识别学术合作溢出效应的因果识别逻辑。
 > - [[Argument_Thompson_et_al_2018_RP|Thompson et al. (2018)]] — 结合[[Genetic Matching|遗传匹配]]构建加利福尼亚大学专利与学术出版物配对样本，运用双重差分模型识别大学专利许可对后续学术引用的异质性因果冲击。
-> - [[Argument_Wiliam_2019_ERE|Wiliam (2019)]] — 回溯英格兰 6 校约千名学生五年能力分组交错双重差分研究，说明遗漏教师质量测量如何使原归因失去确定性。
+> - [[Argument_Wiliam_2019_ERE|Wiliam (2019)]] — 回溯英格兰 6 校约千名学生五年[[Tracking|能力分组]]交错双重差分研究，说明遗漏[[Teacher Quality|教师质量]]测量如何使原归因失去确定性。

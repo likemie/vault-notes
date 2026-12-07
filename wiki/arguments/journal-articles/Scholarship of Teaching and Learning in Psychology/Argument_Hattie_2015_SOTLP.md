@@ -9,9 +9,9 @@ title: "Argument_Hattie_2015_SOTLP"
 argument_key: "Argument_Hattie_2015_SOTLP"
 argument_display_title: "The applicability of Visible Learning to higher education"
 argument_kind: "journal-article"
-argument_related_count: 9
-argument_related_level: 0
-argument_related_stars: "☆"
+argument_related_count: 10
+argument_related_level: 1
+argument_related_stars: "⭐"
 argument_related_color: "#dbeafe"
 journal: Scholarship of Teaching and Learning in Psychology
 citation: "Hattie, J. (2015). The applicability of Visible Learning to higher education. Scholarship of Teaching and Learning in Psychology, 1(1), 79–91."
@@ -25,6 +25,7 @@ related_concepts:
   - "[[Success Criteria]]"
   - "[[Surface and Deep Learning]]"
   - "[[Variable]]"
+  - "[[Teacher Quality]]"
   - "[[Feedback]]"
 related_theories: []
 related_methods:
@@ -39,7 +40,7 @@ sources:
 part_of: ''
 status: draft
 created: '2026-05-04'
-updated: 2026-10-23
+updated: 2026-12-07
 year: 2015
 doi: ""
 citation_aliases:
@@ -66,7 +67,7 @@ citation_aliases:
 > - **PBL 的低[[Effect Size\|效应量]]** 9 项[[Meta-analysis\|元分析]]综合得 d≈0.08，PBL 在低年级（学生尚未具备表层知识时）效果尤差；PBL 对知识获取可能产生显著负面效果（d=−0.79, Dochy et al., 2003）
 > - **在线 vs 面授无差异** 17 项元分析综合得 d≈0.12，"方法不重要"——更重要的是教师如何明确[[Success Criteria\|成功标准]]、提供挑战和反馈、确保师生互动的质量
 > - **学生评教的高效度** 7 项元分析综合得 d=0.47，学生评教与教师有效性高度相关。但关键问题不是评教的准确性，而是教师是否实际使用这些信息改进教学
-> - **学习方差分解** 约 50% 的方差来自学生自身因素、20–25% 来自教师质量、其余来自结构因素（讲座 vs 在线等）、同伴效应和领导力
+> - **学习方差分解** 约 50% 的方差来自学生自身因素、20–25% 来自[[Teacher Quality|教师质量]]、其余来自结构因素（讲座 vs 在线等）、同伴效应和领导力
 > - **八项教师思维框架（mind frames）** (1) Know thy impact；(2) I am a change agent；(3) I explicitly inform students what successful impact looks like；(4) I see assessment as providing [[Feedback]] about my impact；(5) I work with other teachers to develop common conceptions of progress；(6) I engage in dialogue not monologue；(7) I strive for challenge and not 'doing your best'；(8) I use the language of learning; I see errors as opportunities for learning
 
 > [!quote] 关键引用
