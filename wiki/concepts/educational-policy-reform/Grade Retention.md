@@ -40,7 +40,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-05-24
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 ---
@@ -54,7 +54,7 @@ updated: 2026-12-06
 > - **边界** 区别于不改变学籍年级的课后辅导与定向补救教学。
 
 > [!citation-card|notitle] 关键表述
-> 留级制度（Sitzenbleiben）的平均效应为负值（d = -0.16），彻底打破了让落后学生重学一年夯实基础的传统设想。[[Argument_Koller_2014_WhatWorks|(Köller, 2014, p. 28)]]
+> 留级制度（Sitzenbleiben）的平均效应为负值（d = -0.16），彻底打破了让落后学生重学一年巩固基础的传统设想。[[Argument_Koller_2014_WhatWorks|(Köller, 2014, p. 28)]]
 >
 > *Sitzenbleiben erweist sich als weitgehend lernunwirksam bzw. sogar schädlich (d = -0.16).*
 
@@ -107,6 +107,14 @@ updated: 2026-12-06
 
 > [!claim] [[Argument_Dachet_2021_ECNUROE|Dachet and Baye (2021)]]
 > **法语比利时公约改革中的循证折中与政治阻力** 在比利时法语区，PISA 2015 显示多达 46% 的学生经历过留级。尽管科学界一致呼吁废除留级，但官方《教育卓越公约》（Pact for Educational Excellence）仅设定到 2030 年将留级率降低 50% 的渐进目标，并保留基础阶段的留级权限。这揭示出证据本位教育在触碰教师群体筛选权与社会大众学业标准焦虑时，所面临的巨大体制惯性与妥协。[[Argument_Dachet_2021_ECNUROE|(Dachet & Baye, 2021, pp. 165, 169, 174)]]
+
+---
+
+> [!contrast-table] 所有命题归纳
+> | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
+> |---|---|---|---|
+> | **负向学业阻碍命题** | 留级仅改变外部年级表层结构，未能改善深层教学支持，反而造成长期认知滞后与辍学风险 | K–12 学业筛选评估、二阶元分析与国际纵向追踪 | [[Argument_Koller_2014_WhatWorks\|Köller (2014)]]; [[Argument_Dachet_2021_ECNUROE\|Dachet and Baye (2021)]] |
+> | **证据与体制惯性断裂命题** | 确凿的负面实证证据在触碰教师筛选权与公众学业焦虑时遭遇强劲政治文化阻力，导致渐进折中 | 教育政策改革、循证治理与欧洲分轨体制转型 | [[Argument_Dachet_2021_ECNUROE\|Dachet and Baye (2021)]] |
 
 ---
 
@@ -252,7 +260,7 @@ updated: 2026-12-06
 > | [[Tracking]] | 概念 | 同属学校层化筛选机制，两者均与社会经济背景隔离及教育不平等紧密关联。 |
 > | [[Socioeconomic Status]] | 概念 | 处境不利家庭与移民后代在留级筛选中承受不成比例的滞留风险。 |
 > | [[Academic Achievement]] | 概念 | 留级制度未能实现预期学业补偿，二阶元分析与追踪研究一致显示其具负向阻碍效应。 |
-> | [[Evidence-Based Education]] | 概念 | 留级政策在确凿负面证据下仍长期存续，凸显循证研究与制度惯性之间的张力。 |
+> | [[Evidence-Based Education]] | 概念 | 留级政策在确凿负面证据下仍长期存续，反映出循证研究与制度惯性之间的张力。 |
 > | [[Grade Retention in French-Speaking Belgium]] | 事实 | 比利时法语区高留级率与渐进减半改革的典型政策案例（[[Argument_Dachet_2021_ECNUROE\|Dachet & Baye, 2021]]）。 |
 > | [[Olaf Köller]] | 人物 | 结合二阶元分析与德国 PISA 追踪数据证伪留级补偿假设的代表学者（[[Argument_Koller_2014_WhatWorks\|Köller, 2014]]）。 |
 

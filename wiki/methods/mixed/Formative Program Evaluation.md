@@ -6,7 +6,7 @@ summary: "在项目实施过程中持续收集多源证据并向利益相关者�
 type: method
 method_type: mixed
 method_family: "mixed"
-method_related_count: 14
+method_related_count: 19
 method_related_level: 1
 method_related_stars: "⭐"
 method_related_color: "#fef3c7"

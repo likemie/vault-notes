@@ -67,7 +67,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-15
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 ---
@@ -157,7 +157,7 @@ updated: 2026-12-06
 > - **偏误来源**
 >   - **[[Hawthorne Effect\|霍桑效应]]与研发者狂热（[[Evaluator Independence\|developer bias]]）** 方案研发者的亲自参与往往带来极强的感染力与额外关注，使得即时效应中混合了不可复制的个人魅力与主观情绪提振。
 >   - **选择性志愿偏误** 参与效力试验的学校通常领导支持度高、校风积极，其经验难以直接外推至薄弱涣散学校。
-> - **适用边界** [[External Validity\|外部效度]]极低。在效力试验中获得成功的方案，走向全系统推广时极易遭遇[[Effectiveness Trial\|实效试验]]的断崖式衰退（Voltage Drop）。
+> - **适用边界** [[External Validity\|外部效度]]极低。在效力试验中获得成功的方案，走向全系统推广时极易遭遇[[Effectiveness Trial\|实效试验]]的断崖式衰退（Voltage Drop）。此外，美国联邦证据审查往往将效力试验与实效试验混同纳入合格评级，对理想条件下高强度师资培训、开发者密集支持或极高使用率一笔带过，导致学校采购者在比照效应量时难以判断常规条件下的可复制性。[[Argument_Ross_Morrison_2021_ECNUROE\|(Ross & Morrison, 2021, p. 112)]]
 > - **补救方式** 必须将效力试验定位为研发管线中的“中间阶梯”而非“终极结论”；强制要求后续开展大规模独立实效试验。
 
 ---
@@ -182,3 +182,4 @@ updated: 2026-12-06
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald and Nevill (2021)]] — 详述英国 [[Education Endowment Foundation\|EEF]] 三级资助体系中效力试验向[[Effectiveness Trial\|实效试验]]演进的制度逻辑，反思大样本统计功效与[[Implementation Fidelity\|实施保真度]]的内在张力。
+> - [[Argument_Ross_Morrison_2021_ECNUROE\|Ross and Morrison (2021)]] — 指出美国证据审查将效力试验与实效试验混同评级而忽略理想实施条件（高强度培训、开发者支持与使用率），削弱学校采购者的外推判断（p. 112）。

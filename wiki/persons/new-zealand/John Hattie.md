@@ -256,7 +256,7 @@ related_instruments:
 confidence: high
 status: active
 created: '2026-05-02'
-updated: 2026-12-05
+updated: 2026-12-07
 ---
 
 ---
@@ -375,6 +375,7 @@ updated: 2026-12-05
 > - [[Argument_Nielsen_2021_IRTP|Nielsen and Klitmøller (2021b)]] — 剖析哈蒂理论中的[[Technical Rationality|技术理性]]为何在丹麦改革中成为化解[[Legitimation Crisis|合法化危机]]的治理工具。
 > - [[Argument_Steiner-Khamsi_2024_CE|Steiner-Khamsi, Martens, et al. (2024)]] — 揭示北欧五国政策咨询网络在法定规制阶段对哈蒂引文的断崖式过滤（pp. 547–548）。
 > - [[Argument_Kelly_2025_ROE|Kelly et al. (2025)]] — 比较英格兰、苏格兰与德国学校领导者对流行循证标签的调适，记录苏格兰依托[[Practitioner Enquiry|实践者探究]]的校准（pp. 20–21）。
+> - [[Argument_Handley_2021_JFDL|Handley and Hastings (2021)]] — 反思将哈蒂四项学校可控领域转化为形成性观察透镜以开展特许中学质性单案例研究的设计迭代与实践经验。
 
 ---
 

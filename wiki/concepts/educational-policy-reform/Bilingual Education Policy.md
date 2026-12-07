@@ -67,7 +67,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-09
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---
@@ -137,7 +137,7 @@ updated: 2026-11-19
 
 ---
 
-> [!concept-proposition] 命题二｜双语政策必须平衡工具性经济赋能与本体性道德文化防御
+> [!concept-proposition] 命题二｜双语政策必须平衡工具性经济效能与本体性道德文化防御
 > **比较教育哲学透镜** 探讨外语世俗教育带来的道德资本流失风险，以及本土母语教育在抵御文化虚无中的不可替代性。
 
 > [!claim] [[Alexander Karp|Karp, A. C.]] & [[Nicholas Zamiska|Zamiska, N. W.]]
@@ -164,9 +164,9 @@ updated: 2026-11-19
 
 > [!dev-timeline] 概念演变
 > - **19 世纪–20 世纪中叶 — 殖民时期放任分流** 英国殖民统治下新加坡维持以马来语为通商语、各族群自办华校、英校、马来校的碎片化格局，华人社会流行 12 种方言。
-> - **1956 — 《[[All-Party Report on Chinese Education|各党派华文教育委员会报告书]]》奠定双语平等等基石** 面对激烈的族群对抗与华校学潮，各党派委员会报告书确立英语、华语、马来语和泰米尔语平等的教育方针，奠定了以英语为通用教学语、母语为必修科目的双语教育制度架构，既消弭了族群语言冲突，又支撑了外向型工业化发展。[[Argument_Deng_2016_CE|(Gopinathan, 1974; Baildon & Sim, 2010; Deng & Gopinathan, 2016)]]
+> - **1956 — 《[[All-Party Report on Chinese Education|各党派华文教育委员会报告书]]》确立双语平等基石** 面对激烈的族群对抗与华校学潮，各党派委员会报告书确立英语、华语、马来语和泰米尔语平等的教育方针，确立了以英语为通用教学语、母语为必修科目的双语教育制度架构，既消弭了族群语言冲突，又支撑了外向型工业化发展。[[Argument_Deng_2016_CE|(Gopinathan, 1974; Baildon & Sim, 2010; Deng & Gopinathan, 2016)]]
 > - **1965 — 建国独立与千年宣誓** 新加坡被迫脱离马来西亚独立，[[Lee Kuan Yew|李光耀]]立足未来一千年确立生存意志。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch17|(Lee, 1965; Karp & Zamiska, 2025, p. 194)]]
-> - **1966 — 全岛推行“英语+1”双语规制** 政府正式确立英语为核心必修语言与各族共同工作语，各族学生必须修习对应的官方指定母语，奠定懂英语双语社会的制度基石。[[Argument_Chua_2011_CILP|(Chua, 2011, pp. 125–126)]]
+> - **1966 — 全岛推行“英语+1”双语规制** 政府正式确立英语为核心必修语言与各族共同工作语，各族学生必须修习对应的官方指定母语，形成懂英语双语社会的制度基础。[[Argument_Chua_2011_CILP|(Chua, 2011, pp. 125–126)]]
 > - **1979 — 《[[Goh Report|吴庆瑞报告]]》与双语法定化** 确立英语为第一教学语言、母语为必修第二语言的全国标准体制，全面启动[[Speak Mandarin Campaign|讲华语运动]]。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch17|(Goh, 1979; Karp & Zamiska, 2025, pp. 195–196)]]
 > - **1986 — 稳固成效与自主选择新阶段** 李光耀在群众大会总结方言修剪成果，宣布进入更加自信和灵活的语言政策新阶段。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch17|(Lee, 1986; Karp & Zamiska, 2025, pp. 196–197)]]
 > - **2000–2010 — 语言生态结构反转与新挑战** 小学会考标准英语及格率维持在 97.5% 以上，家庭主导语言向英语转移；与此同时，年轻一代对[[Singlish|新加坡式英语]]的认同升温，促使官方启动[[Speak Good English Movement|讲正确英语运动]]以应对母语熟练度下滑与本土口语变体的扩散。[[Argument_Chua_2011_CILP|(Chua, 2011, pp. 125–126, 137–140)]]
@@ -174,7 +174,7 @@ updated: 2026-11-19
 
 ---
 
-> [!debates] 学术争议
+> [!debates|notitle] 学术争议
 >
 > > [!axis] 国家高效[[Pragmatic Paradigm|实用主义]] vs 本土方言文化生态多样性
 > > 围绕双语政策推行标准华语是否造成了传统方言文化的急剧萎缩展开学术争鸣。
@@ -215,22 +215,22 @@ updated: 2026-11-19
 
 ---
 
-> [!entry-map] 双语教育政策关联网络
+> [!entry-map] 条目关联
 >
 > | 条目 | 类型 | 关系 |
-> |---|---|---|
-> | [[All-Party Report on Chinese Education]] | 关键制度事实 | 1956 年确立各族语言平等与双语教育架构的奠基性政策报告。 |
-> | [[Goh Report]] | 关键制度事实 | 1979 年诊断语言脱节并确立英语与母语双轨法定化的历史性报告。 |
-> | [[Speak Mandarin Campaign]] | 关联事实 | 配合双语政策推行以消除方言割裂、巩固母语文化认同的社会运动。 |
-> | [[Speak Good English Movement]] | 关联事实 | 配合双语教育纠正本土非规范变体、推广国际标准英语的全国性社会运动。 |
-> | [[STELLAR Program]] | 关联项目 | 推动小学低年段英语课程与教学法改革、提升[[Whole Language\|全语言]]阅读素养的核心工程。 |
-> | [[Primary School Leaving Examination]] | 关联事实 | 检验标准英语达标率与实施教育分流的高利害国家级标准化统考。 |
-> | [[Kaplan and Baldauf's Language-in-Education Planning Framework]] | [[Analytic Framework\|分析框架]] | 解释双语政策在准入、师资、课程与资源等八个维度系统落地的政策分析框架。 |
-> | [[English-Knowing Bilingualism]] | 核心[[Construct\|构念]] | 以英语为共同工作语言与主要教学媒介语、母语为文化纽带的双轨制度形态。 |
-> | [[Singlish]] | 伴生现象 | 多语高强度接触与英语普及环境下自发演化出的本土英语口语变体。 |
-> | [[Language Skills]] | 培育目标 | 塑造兼顾全球技术接轨与本土文化道德传承的复合型能力基础。 |
-> | [[Pragmatic Paradigm]] | 治理[[Paradigm\|范式]] | 将语言政策与外向型经济生存和国家文化安全深度绑定的实用主义逻辑。 |
-> | [[Technological Republic]] | 治理模型 | 依托领袖意志与制度修剪将多方言社会塑造成高科技技术共和国的理论审视。 |
+> |:-----|:-----|:-----|
+> | [[English-Knowing Bilingualism]] | 概念 | 以英语为共同工作语言与主要教学媒介语、母语为文化纽带的双轨制度形态。 |
+> | [[Singlish]] | 概念 | 多语高强度接触与英语普及环境下自发演化出的本土英语口语变体。 |
+> | [[Language Skills]] | 概念 | 塑造兼顾全球技术接轨与本土文化道德传承的复合型能力基础。 |
+> | [[Pragmatic Paradigm]] | 概念 | 将语言政策与外向型经济生存和国家文化安全深度绑定的实用主义逻辑。 |
+> | [[Technological Republic]] | 概念 | 依托领袖意志与制度修剪将多方言社会塑造成高科技技术共和国的理论审视。 |
+> | [[Kaplan and Baldauf's Language-in-Education Planning Framework]] | 理论 | 解释双语政策在准入、师资、课程与资源等八个维度系统落地的政策[[Analytic Framework\|分析框架]]。 |
+> | [[All-Party Report on Chinese Education]] | 事实 | 1956 年确立各族语言平等与双语教育架构的历史性政策报告。 |
+> | [[Goh Report]] | 事实 | 1979 年诊断语言脱节并确立英语与母语双轨法定化的历史性报告。 |
+> | [[Speak Mandarin Campaign]] | 事实 | 配合双语政策推行以消除方言割裂、巩固母语文化认同的社会运动。 |
+> | [[Speak Good English Movement]] | 事实 | 配合双语教育纠正本土非规范变体、推广国际标准英语的全国性社会运动。 |
+> | [[STELLAR Program]] | 事实 | 推动小学低年段英语课程与教学法改革、提升[[Whole Language\|全语言]]阅读素养的核心工程。 |
+> | [[Primary School Leaving Examination]] | 事实 | 检验标准英语达标率与实施教育分流的高利害国家级标准化统考。 |
 
 ---
 
