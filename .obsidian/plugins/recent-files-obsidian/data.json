@@ -1,12 +1,32 @@
 {
   "recentFiles": [
     {
-      "basename": "Argument_Zhang_2022_EPR",
-      "path": "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Zhang_2022_EPR.md"
+      "basename": "Argument_Slavin_2002_ER",
+      "path": "wiki/arguments/journal-articles/Educational Researcher/Argument_Slavin_2002_ER.md"
+    },
+    {
+      "basename": "Argument_Yan_2025_JCS",
+      "path": "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Yan_2025_JCS.md"
     },
     {
       "basename": "Argument_Biesta_2010_SPE",
       "path": "wiki/arguments/journal-articles/Studies in Philosophy and Education/Argument_Biesta_2010_SPE.md"
+    },
+    {
+      "basename": "Argument_Rizvi_Lingard_2009_OECDEducationPolicy",
+      "path": "wiki/arguments/books/Cowen(Ed.)_2009_Springer/Argument_Rizvi_Lingard_2009_OECDEducationPolicy.md"
+    },
+    {
+      "basename": "Argument_Terhart_2018_AllgemeineDidaktik",
+      "path": "wiki/arguments/books/Benner(Ed.)_2018_Klinkhardt/Argument_Terhart_2018_AllgemeineDidaktik.md"
+    },
+    {
+      "basename": "PISA",
+      "path": "wiki/facts/global/PISA.md"
+    },
+    {
+      "basename": "Argument_Zhang_2022_EPR",
+      "path": "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Zhang_2022_EPR.md"
     },
     {
       "basename": "Argument_Cowen_2015_CHESS",
@@ -15,10 +35,6 @@
     {
       "basename": "Education Endowment Foundation",
       "path": "wiki/facts/uk/Education Endowment Foundation.md"
-    },
-    {
-      "basename": "Argument_Rizvi_Lingard_2009_OECDEducationPolicy",
-      "path": "wiki/arguments/books/Cowen(Ed.)_2009_Springer/Argument_Rizvi_Lingard_2009_OECDEducationPolicy.md"
     },
     {
       "basename": "Argument_Ball_2008_SR",
@@ -31,10 +47,6 @@
     {
       "basename": "Argument_Fortunato_2018_Science",
       "path": "wiki/arguments/journal-articles/Science/Argument_Fortunato_2018_Science.md"
-    },
-    {
-      "basename": "Argument_Terhart_2018_AllgemeineDidaktik",
-      "path": "wiki/arguments/books/Benner(Ed.)_2018_Klinkhardt/Argument_Terhart_2018_AllgemeineDidaktik.md"
     },
     {
       "basename": "Confidence Interval",
@@ -67,10 +79,6 @@
     {
       "basename": "Correlated and Hierarchical Effects Model",
       "path": "wiki/methods/quantitative/Correlated and Hierarchical Effects Model.md"
-    },
-    {
-      "basename": "PISA",
-      "path": "wiki/facts/global/PISA.md"
     },
     {
       "basename": "Argument_Berliner_2002_ER",
@@ -191,14 +199,6 @@
     {
       "basename": "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch08",
       "path": "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch08.md"
-    },
-    {
-      "basename": "Argument_Koller_2014_WhatWorks",
-      "path": "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Koller_2014_WhatWorks.md"
-    },
-    {
-      "basename": "制度适配如何塑造教育科技人才",
-      "path": "output/制度适配如何塑造教育科技人才/制度适配如何塑造教育科技人才.md"
     }
   ],
   "omittedPaths": [],
