@@ -9,7 +9,7 @@ aliases:
 summary: "主张教育实践与政策决策应建立在严格的因果识别研究证据之上的政策与实践运动，核心争议在于实验因果识别、知识可迁移性、专业判断与地方语境之间如何平衡"
 type: concept
 domain: "educational-policy-reform"
-related_count: 174
+related_count: 179
 related_level: 17
 related_stars: "💎💎💎💎💎⭐⭐"
 related_color: "#ddd6fe"
@@ -58,6 +58,7 @@ related_concepts:
   - "[[Knowledge Production]]"
   - "[[Informed Consent]]"
   - "[[Evidence-Based Policy-Making]]"
+  - "[[Representational Epistemology]]"
   - "[[Determinism]]"
   - "[[Complexity Reduction]]"
   - "[[Latour's Metrology]]"
@@ -77,6 +78,7 @@ related_concepts:
   - "[[Knowledge Mobilisation]]"
   - "[[Conceptual, Instrumental, and Symbolic Use of Research]]"
   - "[[Positivism]]"
+  - "[[Selection Bias]]"
   - "[[Replication in Education Research]]"
   - "[[Allgemeine Pädagogik]]"
   - "[[Business as Usual]]"
@@ -98,6 +100,7 @@ related_theories:
   - "[[Stability vs. Variability Dilemma]]"
   - "[[Critical Realism]]"
   - "[[Cartwright's Three-Stage Knowledge Framework]]"
+  - "[[Goldman's Discrimination Theory of Knowledge]]"
   - "[[Realist Evaluation]]"
   - "[[Organizational Culture]]"
   - "[[Didactic Triangle]]"
@@ -107,6 +110,7 @@ related_methods:
   - "[[Effect Size]]"
   - "[[Random Assignment]]"
   - "[[Pre-test and Post-test]]"
+  - "[[Delayed Treatment Control Group]]"
   - "[[Ethnography]]"
   - "[[Experimental Research]]"
   - "[[Quasi-Experimental Designs]]"
@@ -129,6 +133,7 @@ related_persons:
   - "[[John Dewey]]"
   - "[[Nancy Cartwright]]"
   - "[[Dylan Wiliam]]"
+  - "[[Alvin Goldman]]"
   - "[[David Hargreaves]]"
   - "[[Bronwyn Davies]]"
   - "[[Christof Wecker]]"
@@ -267,7 +272,7 @@ updated: 2026-12-07
 > [[Robert Slavin|罗伯特·斯拉文]]（[[Argument_Slavin_2002_ER|Slavin, 2002, pp. 18–19]]）指出，法案中出现的基于[[Scientifically Based Research|科学本位研究]]是一个宽松且易被泛化的标准，任何商业项目均能罗列零散[[Document|文献]]作为背书。EBE 要求的关键门槛在于干预项目本身必须经历过严谨对照实验的独立检验并证实有效。这一界定直接促成了美国《每个学生都成功法案》（[[Every Student Succeeds Act|ESSA]]）四级[[Evidence Standards|证据标准]]的分层制度化设计。
 
 > [!warrant]- 随机对照试验（RCT）的方法论辩护与局限反驳
-> - **支持者辩护** 随机对照试验通过[[Random Assignment|随机化]]分配将已知与未知的混淆[[Variable|变量]]均匀分散至各组，是社会科学中排除选择性偏误、确立[[Causality|因果推断]][[Internal Validity|内部效度]]的最有效工具，能够防止因相关虚构而导致的公共教育注资浪费。针对实践可行性，Slavin 区分了学生层面自选择（如课后辅导、资优分班，几乎必须随机分配）与学校或教师层面自选择（控制全校[[Pre-test and Post-test|前测]]与人口特征后的严格匹配实验存在中等偏差，外部效度限于志愿学校），并以延迟处理对照组设计证明随机评估在全校改革、学前、课后辅导与[[Summer School|暑期学校]]中均具实操可能；同时主张常设多元视角的独立共识审查委员会化解学界分歧，并指出循证改革靠每年数十至数百项实验的小步累积起效，且会通过扩大科研经费总量带动相关、描述与[[Ethnography|民族志]]等基础研究同步受益。[[Argument_Slavin_2002_ER|Slavin (2002, pp. 15–20)]]
+> - **支持者辩护** 随机对照试验通过[[Random Assignment|随机化]]分配将已知与未知的混淆[[Variable|变量]]均匀分散至各组，是社会科学中排除选择性偏误、确立[[Causality|因果推断]][[Internal Validity|内部效度]]的最有效工具，能够防止因相关虚构而导致的公共教育注资浪费。针对实践可行性，Slavin 区分了学生层面自选择（如课后辅导、资优分班，几乎必须随机分配）与学校或教师层面自选择（控制全校[[Pre-test and Post-test|前测]]与人口特征后的严格匹配实验存在中等偏差，外部效度限于志愿学校），并以[[Delayed Treatment Control Group|延迟处理对照组设计]]证明随机评估在全校改革、学前、课后辅导与[[Summer School|暑期学校]]中均具实操可能；同时主张常设多元视角的独立共识审查委员会化解学界分歧，并指出循证改革靠每年数十至数百项实验的小步累积起效，且会通过扩大科研经费总量带动相关、描述与[[Ethnography|民族志]]等基础研究同步受益。[[Argument_Slavin_2002_ER|Slavin (2002, pp. 15–20)]]
 > - **批判者反驳** 教育系统属于分层开放体系，缺乏双盲和安慰剂机制；更为重要的是，RCT 往往将[[Teacher Professional Agency|教师能动性]]这一产生效果的必要机制视作需被标准化的混淆误差，且教育 RCT 常常缺乏先验因果机制理论支撑而退化为浅层黑箱测量。[[Argument_Biesta_2010_SPE|Biesta (2010, pp. 496–497)]]; [[Argument_Wrigley_2018_BERJ|Wrigley (2018, pp. 5–6)]]
 
 ---
@@ -342,13 +347,13 @@ updated: 2026-12-07
 > **[[Ontology|本体论]]错位与实践中介约束维度** 该类命题立足[[Critical Realism|批判实在论]]与教育哲学，论证教育实践具有情境依赖、主体反思与价值规范特征，揭示实验平均效应在向微观异质课堂外推时面临的深层[[Epistemology|认识论]]障碍。
 
 > [!claim] [[Gert Biesta|格特·比斯塔]]（Gert Biesta）
-> **证据本位教育的三重结构性缺陷与价值优先** 证据本位实践在三个维度面临结构性缺陷：在认识论上依托表象认识论却推崇介入式实验，转向[[John Dewey|杜威]]交易认识论后可见实验知识只能说明过去什么有效、无法产出未来行动规则（知识缺陷）；在本体论上套用封闭[[Determinism|决定论]]的机械因果观，忽视教育属于开放递归符号系统、课堂秩序源于政治性的[[Complexity Reduction|复杂性化简]]（效力缺陷）；在实践论上沿用知识直接应用叙事，遮蔽了[[Latour's Metrology|拉图尔计量学]]所揭示的外部改造与网络纳入工作（应用缺陷）。由于教育是由目的框定的实践且手段与目的具有内在联系，价值优先于证据并构成教育实践的存在条件。[[Argument_Biesta_2010_SPE|(Biesta, 2010, pp. 494–501)]]
+> **证据本位教育的三重结构性缺陷与价值优先** 证据本位实践在三个维度面临结构性缺陷：在认识论上依托[[Representational Epistemology|表象认识论]]却推崇介入式实验，转向[[John Dewey|杜威]]交易认识论后可见实验知识只能说明过去什么有效、无法产出未来行动规则（知识缺陷）；在本体论上套用封闭[[Determinism|决定论]]的机械因果观，忽视教育属于开放递归符号系统、课堂秩序源于政治性的[[Complexity Reduction|复杂性化简]]（效力缺陷）；在实践论上沿用知识直接应用叙事，遮蔽了[[Latour's Metrology|拉图尔计量学]]所揭示的外部改造与网络纳入工作（应用缺陷）。由于教育是由目的框定的实践且手段与目的具有内在联系，价值优先于证据并构成教育实践的存在条件。[[Argument_Biesta_2010_SPE|(Biesta, 2010, pp. 494–501)]]
 
 > [!claim] [[Nancy Cartwright|南希·卡特赖特]]（Nancy Cartwright）
 > **因果外推的情境支撑因素假定** 实验证据证实的是干预在特定样本和实验情境中发挥作用（It worked there），绝不自动等同于其在其他异质学校中必然有效（It will work here）。从实验室到具体学校的外推，严格受制于本地是否具备支撑因果链条运作的辅助因素，忽视本地支撑条件的机械推广必然导致政策失败。[[Argument_Cowen_2015_CHESS|(Cowen et al., 2015, pp. 40–41)]]
 
 > [!claim] [[Dylan Wiliam|迪伦·威廉]]（Dylan Wiliam）
-> **情境依赖性与未测量混淆变量** 在教育中追问什么有效是一个错误的问题，因为在特定情境下几乎任何做法都可能有效，但没有任何做法在所有情境都有效。教育知识本质上具有局部性与临时性；例如即使在设计最严谨的 RCT 中，如果未对教师质量这一变异巨大的关键变量进行有效测量与控制，所观察到的干预效应往往会被严重混淆。[[Argument_Wiliam_2019_ERE|(Wiliam, 2019, pp. 2, 7–8)]]
+> **情境依赖性、未测量混淆与本地判断框架** 在教育中追问什么有效是一个错误的问题，因为在特定情境下几乎任何做法都可能有效，但没有任何做法在所有情境都有效。借助高曼（[[Alvin Goldman]]）的[[Goldman's Discrimination Theory of Knowledge|知识区分理论]]，教育知识本质上具有局部性与临时性：即使在设计最严谨的 RCT 中，若未测量教师质量这一变异巨大的关键变量，所观察到的干预效应便会被师资分配严重混淆；同时，总体平均正效应也可能掩盖大量负向个案，因此脱离作用机制与本地实情的干预推广可能适得其反。实践者与决策者须以问题匹配度、预期改进幅度、实施成本与本地可行性四项问题替代现成的“什么有效”清单。[[Argument_Wiliam_2019_ERE|(Wiliam, 2019)]]
 
 > [!claim] 薇拉·玛尼蒂乌斯（[[Vergleichsarbeiten|VERA]] Manitius）与妮娜·范霍尔特（Nina van Holt）
 > **医学类比的本体论不合理性与[[Transfer Science|转移科学]]诉求** 将医学研究成果机械套用于教育领域在本体论上极不合理。医学研究对象具有较高的生理[[Homophily|同质性]]与[[External Validity|可推广性]]，而教育科学面对的是高度情境化且复杂的教育实践。清算中心预设了单向理性的线性供给假设，无法解决基层学校的[[Absorptive Capacity|吸收能力]]赤字；教育科学必须超越被动清算，走向深植于双向对话的转移科学（[[Transfer Science|Transferwissenschaft]]）。[[Argument_Manitius_vanHolt_2019_BzS|(Manitius & van Holt, 2019, pp. 10–13)]]
@@ -416,7 +421,7 @@ updated: 2026-12-07
 > > [!axis] 实验因果黄金标准 vs. 教育开放系统与能动推理的[[Ontology|本体论]]错位
 > > 围绕 [[Randomised Controlled Trials|RCT]] 是否应当作为教育实践决策的排他性黄金标准展开激烈争鸣。
 > >
-> > - **[[Positivism|实证主义]]阵营（Slavin, Whitehurst）** 坚持[[Random Assignment|随机分配]]与实验控制是消除选择偏差、确立因果有效性的唯一严谨手段，主张以此作为公共政策准入的硬性门槛。
+> > - **[[Positivism|实证主义]]阵营（Slavin, Whitehurst）** 坚持[[Random Assignment|随机分配]]与实验控制是消除[[Selection Bias|选择偏差]]、确立因果有效性的唯一严谨手段，主张以此作为公共政策准入的硬性门槛。
 > > - **实在论与批判哲学阵营（Biesta, Cartwright, Wrigley, Brügelmann）** 强调教育是包含主体反思的开放系统，干预效果取决于受试者的能动推理与本地支撑环境的交互，强调大样本统计均值内部的高方差离散度，主张尊重临床专长与患者价值，强行套用封闭实验控制会导致严重的效力与应用缺陷。
 >
 > > [!axis] 宏大[[Research Synthesis|证据综合]]的圣杯神话 vs. [[Stability vs. Variability Dilemma|稳定性与变异性假说]]双重困境

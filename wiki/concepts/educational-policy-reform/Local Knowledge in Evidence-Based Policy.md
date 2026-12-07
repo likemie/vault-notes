@@ -7,7 +7,7 @@ aliases:
 summary: "教育实践者基于特定时空情境、人际网络与组织约束形成的经验性理解与专业判断，是解释外部科学证据为何在特定学校情境中有效或失效的关键认识论基础，亦是揭示宏观政策修辞与基层实践断层的重要实证来源。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 45
+related_count: 48
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -35,6 +35,8 @@ related_concepts:
   - "[[Causality]]"
   - "[[Teacher Expectations]]"
   - "[[Home Environment]]"
+  - "[[Free School Meals]]"
+  - "[[Homework]]"
   - "[[Variable]]"
   - "[[Formative Assessment]]"
   - "[[Technical Rationality]]"
@@ -58,6 +60,7 @@ related_persons:
   - "[[Frances Vavrus]]"
   - "[[Lesley Bartlett]]"
   - "[[Dylan Wiliam]]"
+  - "[[Steven M. Ross]]"
   - "[[Joel Samoff]]"
   - "[[David Berliner]]"
 related_facts:
@@ -107,7 +110,7 @@ updated: 2026-12-07
 ---
 
 > [!feature] 本地知识的核心构成
-> - **情境诊断知能** 评估本土群体需求、[[Organizational Culture|组织文化]]、[[Home Environment|家庭环境]]与制度约束，确立政策干预要解决的真实痛点；例如高免费校餐比例学校依据生源专项经费与家庭学习环境反转一对一辅导和家庭作业的优先级，特教教师则需排查教室风扇噪音等感官干扰。[[Argument_Cowen_2015_CHESS|(Cowen et al., 2015, pp. 21–23)]]
+> - **情境诊断知能** 评估本土群体需求、[[Organizational Culture|组织文化]]、[[Home Environment|家庭环境]]与制度约束，确立政策干预要解决的真实痛点；例如高[[Free School Meals|免费校餐]]比例学校依据生源专项经费与家庭学习环境反转一对一辅导和[[Homework|家庭作业]]的优先级，特教教师则需排查教室风扇噪音等感官干扰。[[Argument_Cowen_2015_CHESS|(Cowen et al., 2015, pp. 21–23)]]
 > - **证据转译与赋义能力** 将抽象的均值[[Effect Size|效应量]]或指南指引，结合本校师资水平、课程节奏与设备条件进行可行性解构。[[Argument_Wiliam_2019_ERE|(Wiliam, 2019, pp. 12–13)]]
 > - **实施约束与采购洞察** 掌握产品运维负荷、教师培训时间成本与社区接受度等隐藏实施[[Variable|变量]]，规避纸面有效但落地失败的风险。[[Argument_Ross_Morrison_2021_ECNUROE|(Ross & Morrison, 2021, pp. 120–121)]]
 > - **政策断层反思知能** 识别官方自上而下政策推论与学校日常运作之间的裂隙，为宏观政策调整提供底层实证反馈。[[Argument_Vavrus_2006_CICE|(Vavrus & Bartlett, 2006, p. 96)]]
@@ -123,22 +126,18 @@ updated: 2026-12-07
 
 ---
 
-围绕本地知识在因果外推、改革评价以及宏观政策反思中的功能，学术界确立了三大核心理论命题：
-
----
-
 > [!concept-proposition] 命题一｜本地知识是从“在某处有效”推向“在这里有效”的关键支撑
 > **因果外推与支持因素识别** 阐明宏观统计效应如何依赖微观情境条件发挥作用。
 
 > [!claim] [[Dylan Wiliam|Wiliam, D.]]
-> **特定时空环境的决策逻辑** [[Argument_Wiliam_2019_ERE|Wiliam (2019)]] 引入哈耶克（Hayek, 1945）对“特定时空环境知识”的界定，指出科学研究只能证实某项举措曾在某些地方取得成功，而无法直接推导出其在具体学校必然奏效。例如，小班化政策在教师储备充足的地区能够提升教学质量，但在师资短缺地区盲目铺开则会因被迫录用不合格教师而损害学业产出。一线管理者对本地劳动力市场和学校生态的把握，构成了避免政策南辕北辙的决定性依据。[[Argument_Wiliam_2019_ERE|(Wiliam, 2019, pp. 11–13)]]
+> **特定时空环境的决策逻辑与四项本地判断问题** [[Argument_Wiliam_2019_ERE|Wiliam (2019)]] 引入哈耶克（Hayek, 1945）对特定时空环境知识的界定，指出科学研究只能证实某项举措曾在某些地方取得成功，而无法直接推导出其在具体学校必然奏效。例如，小班化政策在教师储备充足的地区能够提升教学质量，但在师资短缺地区盲目铺开则会因被迫录用不合格教师而损害学业产出。一线管理者与决策者对本地劳动力市场、生源痛点、成本约束与学校生态的把握，须转化为四项核心决策追问（是否解决本地问题、预期改进幅度、实施成本与本地可行性），构成避免政策南辕北辙的决定性依据。[[Argument_Wiliam_2019_ERE|(Wiliam, 2019)]]
 
 ---
 
 > [!concept-proposition] 命题二｜本地知识在复杂改革评价中主导对实证数据的价值赋义
 > **[[Formative Assessment|形成性评价]]与多元利益博弈** 探讨多方主体如何运用在地经验解释评估数据。
 
-> [!claim] Ross, S. M. & Morrison, G. R.
+> [!claim] [[Steven M. Ross|Ross, S. M.]] & Morrison, G. R.
 > **利益相关者的情境化解释** [[Argument_Ross_Morrison_2021_ECNUROE|Ross and Morrison (2021)]] 分析巴尔的摩学区[[Students and Teachers Accessing Tomorrow|STAT]] 数字化转型改革指出，外部研究者产出的评估数据需要经过学区管理层、教师和家长的在地解释。面对标准化测验成绩波动，不同群体结合课堂纪律、技术易用性和学生专注度等本地观察，得出了截然不同的政策满意度结论，证实实证指标的政策意义必须在本土语境中被重新阐释。[[Argument_Ross_Morrison_2021_ECNUROE|(Ross & Morrison, 2021, pp. 122–123)]]
 
 ---

@@ -9307,6 +9307,8 @@
     "Frederick Mosteller, 1995": "Frederick Mosteller, 1995",
     "Frederick W. Taylor (1911)": "Frederick W. Taylor, 1911",
     "Frederick W. Taylor, 1911": "Frederick W. Taylor, 1911",
+    "Fredericksen & Collins (1989)": "Fredericksen & Collins, 1989",
+    "Fredericksen & Collins, 1989": "Fredericksen & Collins, 1989",
     "Frederickson (1996)": "Frederickson, 1996",
     "Frederickson, 1996": "Frederickson, 1996",
     "Frederiksen (1984)": "Frederiksen, 1984",
@@ -77376,6 +77378,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md",
+        "wiki/concepts/competency-and-assessment/Test Validity.md",
         "wiki/concepts/research-methodology/Validity as Inferences.md",
         "wiki/persons/uk/Dylan Wiliam.md"
       ],
@@ -100142,6 +100145,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/educational-leadership-administration/Neo-Taylorism.md"
+      ],
+      "title": ""
+    },
+    "Fredericksen & Collins, 1989": {
+      "aliases": [
+        "Fredericksen & Collins, 1989",
+        "Fredericksen & Collins (1989)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Fredericksen & Collins, 1989"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/competency-and-assessment/Test Validity.md"
       ],
       "title": ""
     },
@@ -168528,6 +168546,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md",
+        "wiki/concepts/competency-and-assessment/Test Validity.md",
         "wiki/concepts/research-methodology/Criterion-related Validity.md",
         "wiki/concepts/research-methodology/Validity as Inferences.md",
         "wiki/persons/uk/Dylan Wiliam.md"

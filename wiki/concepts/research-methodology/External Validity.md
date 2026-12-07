@@ -7,7 +7,7 @@ aliases:
 summary: "研究结果能够推广到更广泛总体、案例、情境、时间或环境的程度，在量化研究中关乎从样本到总体的统计推广，在质性研究中转化为可比较性和可迁移性"
 type: concept
 domain: "research-methodology"
-related_count: 53
+related_count: 57
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -25,6 +25,7 @@ related_concepts:
   - "[[Construct Validity]]"
   - "[[Operationalization]]"
   - "[[Rich and Thick Description]]"
+  - "[[Student Attitude]]"
   - "[[Hawthorne Effect]]"
   - "[[Business as Usual]]"
   - "[[Attrition]]"
@@ -48,22 +49,25 @@ related_methods:
   - "[[Quasi-Experimental Designs]]"
   - "[[Regression Discontinuity Design]]"
   - "[[Random Sampling]]"
+  - "[[Pre-test and Post-test]]"
   - "[[Efficacy Trial]]"
   - "[[Effectiveness Trial]]"
   - "[[Effect Size]]"
+  - "[[Random Assignment]]"
   - "[[Randomised Controlled Trials]]"
   - "[[Research Synthesis]]"
   - "[[Meta-analysis]]"
   - "[[Systematic Review]]"
   - "[[Case Study]]"
   - "[[Action Research]]"
-  - "[[Random Assignment]]"
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch10]]"
   - "[[Argument_Creswell_2022_SAGE]]"
   - "[[Argument_Wang_Barabasi_2021_Cambridge_Unit11]]"
+  - "[[Argument_Slavin_2002_ER]]"
   - "[[Argument_Higgins_2016_ROE]]"
   - "[[Argument_Edovald_Nevill_2021_ECNUROE]]"
+  - "[[Argument_Wiliam_2019_ERE]]"
   - "[[Argument_Ginsberg_2024_EducPolicy]]"
   - "[[Argument_Cowen_2015_CHESS]]"
 related_facts:
@@ -105,13 +109,13 @@ updated: 2026-12-07
 > |---|---|---|---|
 > | **核心概念** | 可推广性（Generalizability，从样本到总体） | 可比较性（Comparability）与可迁移性（Transferability） | 局部平均处理效应（LATE）的外推边界 |
 > | **实现方式** | 依托[[Random Sampling\|随机抽样]]与大样本统计推断 | 依托[[Rich and Thick Description\|厚描述]]由读者自主研判情境相似性 | 检验边界截断样本向全局政策总体的适用性 |
-> | **对情境的态度** | 剥离情境干扰以追求跨场景统计通则 | 情境构成意义之源，拒绝去脉络化抽象概括 | 情境提供制度外生冲击，结论受制于特定截断规则 |
+> | **对情境的[[Student Attitude\|态度]]** | 剥离情境干扰以追求跨场景统计通则 | 情境构成意义之源，拒绝去脉络化抽象概括 | 情境提供制度外生冲击，结论受制于特定截断规则 |
 > | **典型局限** | 受制于选择偏差、[[Hawthorne Effect\|霍桑效应]]与[[Business as Usual\|常态教学]]竞争 | 依赖读者主观反思，缺乏标准化验证指标 | 高因果确定性伴随议题范围的局部狭窄 |
 
 ---
 
 > [!feature] 核心要素
-> - **人群推广性（Population Generalizability）** 研究结论能否从特定实验或调查样本推广到更广泛的目标总体，取决于抽样代表性与[[Attrition|样本流失]]控制（[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch10|Cohen et al., 2011, p. 169]]）。在将自愿实施项目的学校或教师与非自愿对照组匹配的准实验研究中，即使控制了前测与人口学特征，其外部效度仍仅适用于自愿参与的学校或教师（[[Argument_Slavin_2002_ER|Slavin, 2002, p. 17]]）。
+> - **人群推广性（Population Generalizability）** 研究结论能否从特定实验或调查样本推广到更广泛的目标总体，取决于抽样代表性与[[Attrition|样本流失]]控制（[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch10|Cohen et al., 2011, p. 169]]）。在将自愿实施项目的学校或教师与非自愿对照组匹配的准实验研究中，即使控制了[[Pre-test and Post-test|前测]]与人口学特征，其外部效度仍仅适用于自愿参与的学校或教师（[[Argument_Slavin_2002_ER|Slavin, 2002, p. 17]]）。
 > - **情境与生态推广性（Ecological Generalizability）** 在特定人工环境或封闭实验室获得的成效能否在常态机构运作中复现，受制于真实场景的组织惯性与基线竞争（[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch10|Cohen et al., 2011, p. 170]]）。
 > - **时间推广性（Temporal Generalizability）** 特定历史时期确立的因果效应在未来是否依然成立，面临[[Counterfactual|反事实]]环境动态演变的侵蚀（[[Argument_Higgins_2016_ROE|Higgins, 2016, p. 44]]）。
 > - **构念与测验推广性（Outcome Generalizability）** 干预在特定紧密贴合测验上呈现的效应能否推广至独立标准化测验与国家关键考试，防范过度拟合（[[Argument_Edovald_Nevill_2021_ECNUROE|(Edovald & Nevill, 2021, p. 54)]]）。
@@ -147,6 +151,9 @@ updated: 2026-12-07
 
 > [!claim] [[Argument_Edovald_Nevill_2021_ECNUROE|Edovald and Nevill (2021)]]
 > **规模化推进中的培训模式衰减与基线竞争** 在小规模效力试验（Efficacy Trials）阶段，研究团队能够为一线人员提供密集培训与持续指导，[[Implementation Fidelity|实施保真度]]极高，易在理想条件下产生显著正向效应；然而当项目推向大规模实效试验（Effectiveness Trials）时，培训模式被层层稀释，外部督导弱化，且基层机构面临多样化常态活动的高基线竞争，导致效力阶段的积极结果往往在实效阶段无法复现。大规模推广必须建立前置的扩展试点机制。[[Argument_Edovald_Nevill_2021_ECNUROE|(Edovald & Nevill, 2021, p. 57)]]
+
+> [!claim] [[Argument_Wiliam_2019_ERE|Wiliam (2019)]]
+> **样本偏倚、[[Random Assignment|随机化]]受损与师资供给瓶颈** 即使是在教育领域设计最严谨的随机试验，其结论向全州或外州推广仍可能因三重机制受挫：其一，试验准入门槛可能筛选出规模更大或特定群体比例更高的非典型学校；其二，家长施压或跨组流动可能破坏随机分配协议并导致对照组数据缺失；其三，局部试验仅需少量新增教师，而全州规模化推行会迅速耗尽合格师资储备并诱发资深教师向富裕地区流动，从而拉低弱势学校的平均师资质量并逆转原有干预效果。[[Argument_Wiliam_2019_ERE|(Wiliam, 2019)]]
 
 ---
 
@@ -228,3 +235,4 @@ updated: 2026-12-07
 > - [[Argument_Ginsberg_2024_EducPolicy|Ginsberg et al. (2024)]] — 揭示循证政策落地中证据情境迁移衰减与跨学段降维推断对外部推广效度的体制性破坏（pp. 177–178）。
 > - [[Argument_Slavin_2002_ER|Slavin (2002)]] — 指出将自愿实施项目的学校或教师与非自愿对照组匹配的严格实验，即便控制前测与人口特征，其外部效度仍仅适用于自愿参与的学校或教师（p. 17）。
 > - [[Argument_Cowen_2015_CHESS|Cowen et al. (2015)]] — 依托三阶段因果外推与支持因素框架，阐明随机对照试验均值外推至新学校须结合因果机制与本地生源分布（pp. 5–6, 12–13）。
+> - [[Argument_Wiliam_2019_ERE|Wiliam (2019)]] — 以田纳西 STAR 项目与加州 1996 年全州缩班政策对比，揭示选校偏倚、随机化破坏与师资质量稀释对外推效度的制约。

@@ -9,6 +9,10 @@ aliases:
 summary: "指人类意识内在指向特定对象、寻求生存意义与建构社会价值的先在属性；在教育哲学中，主体意向性强调学习者与教师是探求生活世界意义的主动行动者，构成了抵抗行为主义机械因果控制与新泰勒主义量化规训的核心本体论根基。"
 type: concept
 domain: "educational-philosophy"
+related_count: 37
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 concept_field: "educational-philosophy"
 tags:
   - intentionality
@@ -16,13 +20,50 @@ tags:
   - educational-philosophy
   - social-ontology
   - human-agency
-related_concepts: []
-related_theories: []
-related_methods: []
+related_concepts:
+  - "[[Ontology]]"
+  - "[[Critical Pedagogy]]"
+  - "[[Problem Solving]]"
+  - "[[Evidence-Based Education]]"
+  - "[[Technical Rationality]]"
+  - "[[Self-Efficacy]]"
+  - "[[Alienation]]"
+  - "[[Teacher Effects]]"
+  - "[[Operationalization]]"
+  - "[[Variable]]"
+  - "[[Paradigm]]"
+  - "[[Student-Teacher Relationship]]"
+  - "[[Dialogue in Education]]"
+  - "[[Disciplina and Doctrina]]"
+  - "[[Visible Learning]]"
+  - "[[Neo-Taylorism]]"
+  - "[[Construct]]"
+  - "[[Epistemology]]"
+  - "[[Self-control]]"
+  - "[[Evidence-Based Teaching]]"
+  - "[[Incommensurability]]"
+  - "[[Positivism]]"
+  - "[[Independent Variable]]"
+  - "[[Foundational Literacy and Numeracy]]"
+related_theories:
+  - "[[Phenomenology]]"
+  - "[[Critical Theory]]"
+  - "[[Recognition Theory]]"
+  - "[[Behaviorism]]"
+related_methods:
+  - "[[Effect Size]]"
+  - "[[Causal Modeling]]"
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Edmund Husserl]]"
+  - "[[John Hattie]]"
+  - "[[Klaus Nielsen]]"
+  - "[[Charles Taylor]]"
+  - "[[Axel Honneth]]"
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Nielsen_2021_NordPsych]]"
+  - "[[Argument_Wrigley_2019_ERE]]"
 confidence: high
 status: active
 created: 2026-10-17
@@ -40,7 +81,7 @@ updated: 2026-12-07
 > - **边界** 意向性始终嵌入在制度规则与主体间承认的关系网络之中，是具有深刻历史社会性的主体实践能力。
 
 > [!citation-card|notitle] 意向性的放逐与技术问题解决器的[[Alienation|异化]]
-> [[John Hattie|哈蒂]]的体系中彻底缺乏关于人类意向性的概念，对学校在学生生活中扮演的角色亦缺乏理解。他的著作未曾将学生或教师描绘为寻求与诠释意义的主体，学生仅仅被视作对教师影响做出反应的客体。学生的意向性与独特性被一种追求解决问题效率的理解所置换，最终将活生生的人异化为纯粹的技术问题解决器。[[Argument_Nielsen_2021_NordPsych|(Nielsen & Klitmøller, 2021a, p. 14)]]
+> [[John Hattie|哈蒂]]的体系中彻底缺乏关于人类意向性的概念，对学校在学生生活中扮演的角色亦缺乏理解。他的著作未曾将学生或教师描绘为寻求与诠释意义的主体，学生仅仅被视作对[[Teacher Effects|教师影响]]做出反应的客体。学生的意向性与独特性被一种追求解决问题效率的理解所置换，最终将活生生的人异化为纯粹的技术问题解决器。[[Argument_Nielsen_2021_NordPsych|(Nielsen & Klitmøller, 2021a, p. 14)]]
 >
 > *Hattie gives no concept of intentionality, and no understanding of the role that school plays in students' lives. His work does not portray students or teachers as seeking or interpreting meaning... The students' intentionality and uniqueness are replaced by an understanding of their effectiveness in solving problems.*
 
@@ -85,7 +126,7 @@ updated: 2026-12-07
 > **认知概念置换主体意向性导致人被异化为纠错工具** 尼尔森与克利特默勒指出，[[John Hattie|哈蒂]]在《[[Visible Learning|可见的学习]]》中大量借用[[Self-Efficacy|自我效能]]（Self-efficacy）、自我设限（Self-handicapping）与自我调节（[[Self-control|self-regulation]]）等认知心理学术语，将这些概念作为促使学生服从教师意图的调试工具。哈蒂将研究焦点收拢为解决确定性问题的效率指标，忽略了学生理解学习意义与学校在其生命史中承担的角色，导致学生的意向性与独特性遭到消解。学生被剥离了探问存在价值的权利，被固着在被动接受外部代码修正的技术[[Problem Solving|问题解决]]器位置上。[[Argument_Nielsen_2021_NordPsych|(Nielsen & Klitmøller, 2021a, pp. 13–15)]]
 
 > [!claim] [[Argument_Wrigley_2019_ERE|Wrigley, T. & McCusker, S.]]
-> **忽视人类意向性与意志使循证实验沦为非人化控制** 循证教学移植药物试验的双盲控制逻辑，将人的意志视为有待消除的“污染源”；然而教育与社会变革恰恰通过人的能动性、意向性与意义诠释实现。忽视意向性与反思特征会导致泰勒制与行为主义式的控制技术，把学生简化为离散干预的平均接收者，使受控试验在开放教育系统中失去解释效力。[[Argument_Wrigley_2019_ERE|(Wrigley & McCusker, 2019, pp. 113–114)]]
+> **忽视人类意向性与意志使循证实验沦为非人化控制** [[Evidence-Based Teaching|循证教学]]移植药物试验的双盲控制逻辑，将人的意志视为有待消除的“污染源”；然而教育与社会变革恰恰通过人的能动性、意向性与意义诠释实现。忽视意向性与反思特征会导致[[Charles Taylor|泰勒]]制与行为主义式的控制技术，把学生简化为离散干预的平均接收者，使受控试验在开放教育系统中失去解释效力。[[Argument_Wrigley_2019_ERE|(Wrigley & McCusker, 2019, pp. 113–114)]]
 
 ---
 
@@ -100,8 +141,8 @@ updated: 2026-12-07
 > [!contrast-table] 主体意向性理论命题归纳
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
-> | **构念异化与实验控制批判** | [[Technical Rationality\|技术理性]]与受控实验以效率[[Variable\|变量]]置换主体意向性，将人异化为被动响应器 | 循证教学哲学质检、实证教学模型批判 | [[Argument_Nielsen_2021_NordPsych\|Nielsen & Klitmøller (2021a)]]; [[Argument_Wrigley_2019_ERE\|Wrigley & McCusker (2019)]] |
-> | **规范伦理基石** | 承认意向性是防范教育物化与社会异化的底线，教育必须依托主体间承认对话展开 | 批判教育哲学、教育社会[[Ontology\|本体论]]反思 | Honneth (1996); [[Argument_Nielsen_2021_NordPsych\|Nielsen & Klitmøller (2021a)]] |
+> | **构念异化与实验控制批判** | [[Technical Rationality\|技术理性]]与受控实验以效率[[Variable\|变量]]置换主体意向性，将人异化为被动响应器 | 循证教学哲学质检、实证教学模型批判 | [[Argument_Nielsen_2021_NordPsych\|Nielsen and Klitmøller (2021a)]]; [[Argument_Wrigley_2019_ERE\|Wrigley and McCusker (2019)]] |
+> | **规范伦理基石** | 承认意向性是防范教育物化与社会异化的底线，教育必须依托主体间承认对话展开 | 批判教育哲学、教育社会[[Ontology\|本体论]]反思 | Honneth (1996); [[Argument_Nielsen_2021_NordPsych\|Nielsen and Klitmøller (2021a)]] |
 
 ---
 
