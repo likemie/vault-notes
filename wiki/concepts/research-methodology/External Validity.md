@@ -171,6 +171,9 @@ updated: 2026-12-07
 > [!claim] Shadish, W. R.; [[Argument_Edovald_Nevill_2021_ECNUROE|Edovald and Nevill (2021)]]
 > **[[Meta-analysis|元分析]]与[[Systematic Review|系统综述]]平抑单项抽样偏倚** 沙迪什等（Shadish et al., 2002）论证，任何单项随机试验无论设计多么严密，其外部效度天然受制于特定的抽样时间、地点与人群边界，单项结果仅反映特定条件下的历史成效。唯有通过对多情境、多群体试验开展大规模元分析与系统综述（如英国[[Education Endowment Foundation|教育捐赠基金会]]（EEF）[[EEF Teaching and Learning Toolkit|教学与学习工具包]]对数以万计试验的综合），才能平抑单项试验的偶然误差与局部偏倚，提炼出具备稳健外部效度的通则性指引。[[Argument_Edovald_Nevill_2021_ECNUROE|(Edovald & Nevill, 2021, p. 54)]]
 
+> [!claim] [[Argument_Cowen_2019_ERE|Cowen (2019)]]
+> **脱离因果机制理论时，元分析仍受制于便利抽样与归纳谬误** 考恩（[[Argument_Cowen_2019_ERE|Cowen, 2019]]）援引迪顿与卡特赖特（Deaton & Cartwright, 2018）指出，即便汇总大量高质量 RCT，元分析在缺乏干预作用机制理论时依然无法解决外部效度难题：一方面潜在影响因素组合无限，另一方面能够配合长期随机试验的学校往往具备特定资源与信任基础，构成便利样本而非随机样本（Fortin et al., 2006），使推广失利时难以区分执行走样还是干预失效。[[Argument_Cowen_2019_ERE|(Cowen, 2019)]]
+
 ---
 
 > [!concept-proposition] 命题五｜质性可迁移性依赖情境厚描述而非去情境化的统计推断指标
@@ -235,4 +238,5 @@ updated: 2026-12-07
 > - [[Argument_Ginsberg_2024_EducPolicy|Ginsberg et al. (2024)]] — 揭示循证政策落地中证据情境迁移衰减与跨学段降维推断对外部推广效度的体制性破坏（pp. 177–178）。
 > - [[Argument_Slavin_2002_ER|Slavin (2002)]] — 指出将自愿实施项目的学校或教师与非自愿对照组匹配的严格实验，即便控制前测与人口特征，其外部效度仍仅适用于自愿参与的学校或教师（p. 17）。
 > - [[Argument_Cowen_2015_CHESS|Cowen et al. (2015)]] — 依托三阶段因果外推与支持因素框架，阐明随机对照试验均值外推至新学校须结合因果机制与本地生源分布（pp. 5–6, 12–13）。
+> - [[Argument_Cowen_2019_ERE|Cowen (2019)]] — 综合卡特赖特与迪顿因果推论批判，论证脱离机制理论时 RCT 与元分析均无法克服便利抽样偏倚与归纳外推谬误。
 > - [[Argument_Wiliam_2019_ERE|Wiliam (2019)]] — 以田纳西 STAR 项目与加州 1996 年全州缩班政策对比，揭示选校偏倚、随机化破坏与师资质量稀释对外推效度的制约。

@@ -13,6 +13,8 @@
     "AAMC, 2015": "AAMC, 2015",
     "AAW (2019)": "AAW, 2019",
     "AAW, 2019": "AAW, 2019",
+    "ABC (2017)": "ABC, 2017",
+    "ABC, 2017": "ABC, 2017",
     "ABPI (2024)": "ABPI, 2024",
     "ABPI, 2024": "ABPI, 2024",
     "ACARA (2017)": "ACARA, 2017",
@@ -8021,10 +8023,12 @@
     "Eisner (1985)": "Eisner, 1985",
     "Eisner (1991)": "Eisner, 1991",
     "Eisner (1997)": "Eisner, 1997",
+    "Eisner (2017)": "Eisner, 2017",
     "Eisner, 1983": "Eisner, 1983",
     "Eisner, 1985": "Eisner, 1985",
     "Eisner, 1991": "Eisner, 1991",
     "Eisner, 1997": "Eisner, 1997",
+    "Eisner, 2017": "Eisner, 2017",
     "Eissa (2012)": "Eissa, 2012",
     "Eissa, 2012": "Eissa, 2012",
     "Eivers (2010)": "Eivers, 2010",
@@ -8966,8 +8970,6 @@
     "Finnish Defence Forces, 1955": "Finnish Defence Forces, 1955",
     "Finnish Defence Forces, 1980": "Finnish Defence Forces, 1980",
     "Finnish Defence Forces, 1980s": "Finnish Defence Forces, 1980",
-    "Fiona Campbell (2009)": "Fiona Campbell, 2009",
-    "Fiona Campbell, 2009": "Fiona Campbell, 2009",
     "Fiorilli (2021)": "Fiorilli, 2021",
     "Fiorilli, 2021": "Fiorilli, 2021",
     "Firestone & Gonzalez (2007)": "Firestone & Gonzalez, 2007",
@@ -10027,8 +10029,6 @@
     "George Kelly, 1955": "George Kelly, 1955",
     "George Kuh (1991)": "George Kuh, 1991",
     "George Kuh, 1991": "George Kuh, 1991",
-    "George Lakoff & Mark Johnson (1980)": "George Lakoff & Mark Johnson, 1980",
-    "George Lakoff & Mark Johnson, 1980": "George Lakoff & Mark Johnson, 1980",
     "George M. Prince (1970)": "George M. Prince, 1970",
     "George M. Prince, 1970": "George M. Prince, 1970",
     "George Pólya (1949)": "George Pólya, 1949",
@@ -13807,8 +13807,6 @@
     "John Backus, 1977": "John Backus, 1977",
     "John Bangs (2020)": "John Bangs, 2020",
     "John Bangs, 2020": "John Bangs, 2020",
-    "John Berger (1972)": "John Berger, 1972",
-    "John Berger, 1972": "John Berger, 1972",
     "John Dewey (1922)": "John Dewey, 1922",
     "John Dewey (1929)": "John Dewey, 1929",
     "John Dewey, 1922": "John Dewey, 1922",
@@ -15916,7 +15914,9 @@
     "Laing, 1967": "Laing, 1967",
     "Lakatos (1970)": "Lakatos, 1970",
     "Lakatos, 1970": "Lakatos, 1970",
+    "Lakoff & Johnson (1980)": "Lakoff & Johnson, 1980",
     "Lakoff & Johnson (2003)": "Lakoff & Johnson, 2003",
+    "Lakoff & Johnson, 1980": "Lakoff & Johnson, 1980",
     "Lakoff & Johnson, 2003": "Lakoff & Johnson, 2003",
     "Lakomski (1999)": "Lakomski, 1999",
     "Lakomski, 1999": "Lakomski, 1999",
@@ -16120,8 +16120,6 @@
     "Laun & Wolff, 2025": "Laun & Wolff, 2025",
     "Laura Ahearn (2001)": "Laura Ahearn, 2001",
     "Laura Ahearn, 2001": "Laura Ahearn, 2001",
-    "Laura Mulvey (1975)": "Laura Mulvey, 1975",
-    "Laura Mulvey, 1975": "Laura Mulvey, 1975",
     "Laureano (2015)": "Laureano, 2015",
     "Laureano, 2015": "Laureano, 2015",
     "Laurin (2010)": "Laurin, 2010",
@@ -16208,6 +16206,8 @@
     "Layzer et al. (2001)": "Layzer et al., 2001",
     "Layzer et al., 2001": "Layzer et al., 2001",
     "Layzer, 2007": "Layzer, 2007",
+    "Lazar (2007)": "Lazar, 2007",
+    "Lazar, 2007": "Lazar, 2007",
     "Lazarowitz (1988)": "Lazarowitz, 1988",
     "Lazarowitz (1996)": "Lazarowitz, 1996",
     "Lazarowitz, 1988": "Lazarowitz, 1988",
@@ -16858,8 +16858,6 @@
     "Lincoln, 1990": "Lincoln, 1990",
     "Lind (2013)": "Lind, 2013",
     "Lind, 2013": "Lind, 2013",
-    "Linda Williams (1989)": "Linda Williams, 1989",
-    "Linda Williams, 1989": "Linda Williams, 1989",
     "Linda Zagzebski (1996)": "Linda Zagzebski, 1996",
     "Linda Zagzebski, 1996": "Linda Zagzebski, 1996",
     "Lindbeck & Nyberg (2006)": "Lindbeck & Nyberg, 2006",
@@ -17613,8 +17611,6 @@
     "Made in America, 1989": "Made in America, 1989",
     "Madeira (2009)": "Madeira, 2009",
     "Madeira, 2009": "Madeira, 2009",
-    "Madeleine R. Grumet (1988)": "Madeleine R. Grumet, 1988",
-    "Madeleine R. Grumet, 1988": "Madeleine R. Grumet, 1988",
     "Madge (1965)": "Madge, 1965",
     "Madge, 1965": "Madge, 1965",
     "Madigan & Curran (2021)": "Madigan & Curran, 2021",
@@ -18514,7 +18510,9 @@
     "McKinsey & Company (2010)": "McKinsey & Company, 2010",
     "McKinsey & Company, 2007": "McKinsey & Company, 2007",
     "McKinsey & Company, 2010": "McKinsey & Company, 2010",
+    "McKnight & Whitburn (2017)": "McKnight & Whitburn, 2017",
     "McKnight & Whitburn (2018)": "McKnight & Whitburn, 2018",
+    "McKnight & Whitburn, 2017": "McKnight & Whitburn, 2017",
     "McKnight & Whitburn, 2018": "McKnight & Whitburn, 2018",
     "McKnight (2016)": "McKnight, 2016",
     "McKnight, 2016": "McKnight, 2016",
@@ -20006,8 +20004,6 @@
     "Neimeyer & Hagans, 2002": "Neimeyer & Hagans, 2002",
     "Neitzel et al. (2021)": "Neitzel et al., 2021",
     "Neitzel et al., 2021": "Neitzel et al., 2021",
-    "Nel Noddings (1986)": "Nel Noddings, 1986",
-    "Nel Noddings, 1986": "Nel Noddings, 1986",
     "Nelson & Campbell (2019)": "Nelson & Campbell, 2019",
     "Nelson & Campbell, 2019": "Nelson & Campbell, 2019",
     "Nelson & McMaster (2019)": "Nelson & McMaster, 2019",
@@ -23393,8 +23389,6 @@
     "Roger Kimball, 2004": "Roger Kimball, 2004",
     "Roger Scruton (2000)": "Roger Scruton, 2000",
     "Roger Scruton, 2000": "Roger Scruton, 2000",
-    "Roger Slee (2011)": "Roger Slee, 2011",
-    "Roger Slee, 2011": "Roger Slee, 2011",
     "Roger Tourangeau et al. (2000)": "Roger Tourangeau et al., 2000",
     "Roger Tourangeau et al., 2000": "Roger Tourangeau et al., 2000",
     "Rogers & Monsell (1995)": "Rogers & Monsell, 1995",
@@ -24949,8 +24943,10 @@
     "Sellar & Lingard, 2013b": "Sellar & Lingard, 2013a",
     "Sellar & Lingard, 2014": "Sellar & Lingard, 2014",
     "Sellar & Lingard, 2018": "Sellar & Lingard, 2018",
+    "Sellar (2009)": "Sellar, 2009",
     "Sellar et al. (2020)": "Sellar et al., 2020",
     "Sellar et al., 2020": "Sellar et al., 2020",
+    "Sellar, 2009": "Sellar, 2009",
     "Selleck (1991)": "Selleck, 1991",
     "Selleck, 1991": "Selleck, 1991",
     "Sellers (2002)": "Sellers, 2002",
@@ -25460,8 +25456,6 @@
     "Simon Marginson (2025)": "Simon Marginson, 2025",
     "Simon Marginson, 2022": "Simon Marginson, 2022",
     "Simon Marginson, 2025": "Simon Marginson, 2025",
-    "Simon Springer (2016)": "Simon Springer, 2016",
-    "Simon Springer, 2016": "Simon Springer, 2016",
     "Simon, 1945": "Simon, 1945",
     "Simon, 1947": "Simon, 1947",
     "Simon, 1978": "Simon, 1978",
@@ -29617,8 +29611,6 @@
     "William Dalrymple, 2007": "William Dalrymple, 2007",
     "William Davies (2022)": "William Davies, 2022",
     "William Davies, 2022": "William Davies, 2022",
-    "William F. Pinar (2011)": "William F. Pinar, 2011",
-    "William F. Pinar, 2011": "William F. Pinar, 2011",
     "William Foote Whyte (1993)": "William Foote Whyte, 1993",
     "William Foote Whyte, 1993": "William Foote Whyte, 1993",
     "William G. Bowen (1964)": "William G. Bowen, 1964",
@@ -31828,6 +31820,21 @@
         "wiki/arguments/journal-articles/European Educational Research Journal/Argument_Rohde-Liebenau_Graf_2024_EERJ.md"
       ],
       "title": "Allianz für Aus- und Weiterbildung 2019-2021: Gemeinsame Erklärung zur Gründungsoffensive"
+    },
+    "ABC, 2017": {
+      "aliases": [
+        "ABC, 2017",
+        "ABC (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "ABC, 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_McKnight_2020_Discourse.md"
+      ],
+      "title": "Revolution School: Putting education to the test"
     },
     "ABPI, 2024": {
       "aliases": [
@@ -82058,7 +82065,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md"
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md",
+        "wiki/concepts/research-methodology/External Validity.md"
       ],
       "title": "Understanding and misunderstanding randomized controlled trials"
     },
@@ -90846,6 +90854,21 @@
       ],
       "title": ""
     },
+    "Eisner, 2017": {
+      "aliases": [
+        "Eisner, 2017",
+        "Eisner (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Eisner, 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_McKnight_2020_Discourse.md"
+      ],
+      "title": "What does it mean to say a school is doing well?"
+    },
     "Eissa, 2012": {
       "aliases": [
         "Eissa, 2012",
@@ -97792,21 +97815,6 @@
       ],
       "title": ""
     },
-    "Fiona Campbell, 2009": {
-      "aliases": [
-        "Fiona Campbell, 2009",
-        "Fiona Campbell (2009)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Fiona Campbell, 2009"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_McKnight_2020_Discourse.md"
-      ],
-      "title": ""
-    },
     "Fiorilli, 2021": {
       "aliases": [
         "Fiorilli, 2021",
@@ -99570,7 +99578,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md"
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md",
+        "wiki/concepts/research-methodology/External Validity.md"
       ],
       "title": "Randomized controlled trials: Do they have external validity for patients with multiple comorbidities?"
     },
@@ -105520,21 +105529,6 @@
       "seen_in": [
         "wiki/arguments/books/Zheng_2023_ShanghaiSanlian/Argument_Zheng_2023_ShanghaiSanlian_Ch02.md",
         "wiki/concepts/higher-education/Student Engagement.md"
-      ],
-      "title": ""
-    },
-    "George Lakoff & Mark Johnson, 1980": {
-      "aliases": [
-        "George Lakoff & Mark Johnson, 1980",
-        "George Lakoff & Mark Johnson (1980)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "George Lakoff & Mark Johnson, 1980"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_McKnight_2020_Discourse.md"
       ],
       "title": ""
     },
@@ -133394,21 +133388,6 @@
       ],
       "title": ""
     },
-    "John Berger, 1972": {
-      "aliases": [
-        "John Berger, 1972",
-        "John Berger (1972)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "John Berger, 1972"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_McKnight_2020_Discourse.md"
-      ],
-      "title": ""
-    },
     "John Dewey, 1922": {
       "aliases": [
         "John Dewey, 1922",
@@ -148708,6 +148687,21 @@
       ],
       "title": ""
     },
+    "Lakoff & Johnson, 1980": {
+      "aliases": [
+        "Lakoff & Johnson, 1980",
+        "Lakoff & Johnson (1980)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Lakoff & Johnson, 1980"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_McKnight_2020_Discourse.md"
+      ],
+      "title": "Metaphors we live by"
+    },
     "Lakoff & Johnson, 2003": {
       "aliases": [
         "Lakoff & Johnson, 2003",
@@ -150248,21 +150242,6 @@
       ],
       "title": ""
     },
-    "Laura Mulvey, 1975": {
-      "aliases": [
-        "Laura Mulvey, 1975",
-        "Laura Mulvey (1975)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Laura Mulvey, 1975"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_McKnight_2020_Discourse.md"
-      ],
-      "title": ""
-    },
     "Laureano, 2015": {
       "aliases": [
         "Laureano, 2015",
@@ -150898,6 +150877,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Evaluation of child care subsidy strategies: Findings from project upgrade in Miami-Dade County"
+    },
+    "Lazar, 2007": {
+      "aliases": [
+        "Lazar, 2007",
+        "Lazar (2007)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Lazar, 2007"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_McKnight_2020_Discourse.md"
+      ],
+      "title": "Feminist critical discourse analysis"
     },
     "Lazarowitz, 1988": {
       "aliases": [
@@ -155541,21 +155535,6 @@
         "wiki/facts/germany/Gesamtschule.md"
       ],
       "title": "Meta-Analysen als Wegweiser? Zur Rezeption der Studie von Hattie in der Politik"
-    },
-    "Linda Williams, 1989": {
-      "aliases": [
-        "Linda Williams, 1989",
-        "Linda Williams (1989)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Linda Williams, 1989"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_McKnight_2020_Discourse.md"
-      ],
-      "title": ""
     },
     "Linda Zagzebski, 1996": {
       "aliases": [
@@ -161023,21 +161002,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2009_CE.md"
-      ],
-      "title": ""
-    },
-    "Madeleine R. Grumet, 1988": {
-      "aliases": [
-        "Madeleine R. Grumet, 1988",
-        "Madeleine R. Grumet (1988)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Madeleine R. Grumet, 1988"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_McKnight_2020_Discourse.md"
       ],
       "title": ""
     },
@@ -167570,6 +167534,21 @@
         "wiki/persons/uk/Michael Barber.md"
       ],
       "title": ""
+    },
+    "McKnight & Whitburn, 2017": {
+      "aliases": [
+        "McKnight & Whitburn, 2017",
+        "McKnight & Whitburn (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "McKnight & Whitburn, 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_McKnight_2020_Discourse.md"
+      ],
+      "title": "The fetish of the lens: Persistent sexist and ableist metaphor in education research"
     },
     "McKnight & Whitburn, 2018": {
       "aliases": [
@@ -178569,21 +178548,6 @@
       "isbn": "",
       "seen_in": [],
       "title": "NA synthesis of quantitative research on programs for struggling readers in elementary schools."
-    },
-    "Nel Noddings, 1986": {
-      "aliases": [
-        "Nel Noddings, 1986",
-        "Nel Noddings (1986)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Nel Noddings, 1986"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_McKnight_2020_Discourse.md"
-      ],
-      "title": ""
     },
     "Nelson & Campbell, 2019": {
       "aliases": [
@@ -203559,21 +203523,6 @@
       ],
       "title": ""
     },
-    "Roger Slee, 2011": {
-      "aliases": [
-        "Roger Slee, 2011",
-        "Roger Slee (2011)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Roger Slee, 2011"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_McKnight_2020_Discourse.md"
-      ],
-      "title": ""
-    },
     "Roger Tourangeau et al., 2000": {
       "aliases": [
         "Roger Tourangeau et al., 2000",
@@ -215096,6 +215045,21 @@
       ],
       "title": ""
     },
+    "Sellar, 2009": {
+      "aliases": [
+        "Sellar, 2009",
+        "Sellar (2009)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Sellar, 2009"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_McKnight_2020_Discourse.md"
+      ],
+      "title": "The responsible uncertainty of pedagogy"
+    },
     "Selleck, 1991": {
       "aliases": [
         "Selleck, 1991",
@@ -218783,21 +218747,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/theories/comparative-education/World-Systems Theory.md"
-      ],
-      "title": ""
-    },
-    "Simon Springer, 2016": {
-      "aliases": [
-        "Simon Springer, 2016",
-        "Simon Springer (2016)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Simon Springer, 2016"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_McKnight_2020_Discourse.md"
       ],
       "title": ""
     },
@@ -248937,21 +248886,6 @@
         "wiki/arguments/journal-articles/Studies in Philosophy and Education/Argument_Smith_2026_SPE.md",
         "wiki/concepts/educational-policy-reform/Examination-Oriented Education.md",
         "wiki/concepts/educational-policy-reform/High-Stakes Testing.md"
-      ],
-      "title": ""
-    },
-    "William F. Pinar, 2011": {
-      "aliases": [
-        "William F. Pinar, 2011",
-        "William F. Pinar (2011)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "William F. Pinar, 2011"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_McKnight_2020_Discourse.md"
       ],
       "title": ""
     },

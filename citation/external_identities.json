@@ -49,6 +49,14 @@
       ],
       "title": "Allianz für Aus- und Weiterbildung 2019-2021: Gemeinsame Erklärung zur Gründungsoffensive"
     },
+    "ABC, 2017": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_McKnight_2020_Discourse.md"
+      ],
+      "title": "Revolution School: Putting education to the test"
+    },
     "ABPI, 2024": {
       "doi": "",
       "isbn": "",
@@ -29924,7 +29932,8 @@
       "doi": "https://doi.org/10.1016/j.socscimed.2017.12.005",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md"
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md",
+        "wiki/concepts/research-methodology/External Validity.md"
       ],
       "title": "Understanding and misunderstanding randomized controlled trials"
     },
@@ -35138,6 +35147,14 @@
       ],
       "title": ""
     },
+    "Eisner, 2017": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_McKnight_2020_Discourse.md"
+      ],
+      "title": "What does it mean to say a school is doing well?"
+    },
     "Eissa, 2012": {
       "datasets": [
         "eef:reading-comprehension-strategies"
@@ -39260,14 +39277,6 @@
       ],
       "title": ""
     },
-    "Fiona Campbell, 2009": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_McKnight_2020_Discourse.md"
-      ],
-      "title": ""
-    },
     "Fiorilli, 2021": {
       "datasets": [
         "eef:physical-activity"
@@ -40349,7 +40358,8 @@
       "doi": "https://doi.org/10.1370/afm.516",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md"
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md",
+        "wiki/concepts/research-methodology/External Validity.md"
       ],
       "title": "Randomized controlled trials: Do they have external validity for patients with multiple comorbidities?"
     },
@@ -43902,14 +43912,6 @@
       "seen_in": [
         "wiki/arguments/books/Zheng_2023_ShanghaiSanlian/Argument_Zheng_2023_ShanghaiSanlian_Ch02.md",
         "wiki/concepts/higher-education/Student Engagement.md"
-      ],
-      "title": ""
-    },
-    "George Lakoff & Mark Johnson, 1980": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_McKnight_2020_Discourse.md"
       ],
       "title": ""
     },
@@ -60509,14 +60511,6 @@
       ],
       "title": ""
     },
-    "John Berger, 1972": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_McKnight_2020_Discourse.md"
-      ],
-      "title": ""
-    },
     "John Dewey, 1922": {
       "doi": "",
       "isbn": "",
@@ -69748,6 +69742,14 @@
       ],
       "title": ""
     },
+    "Lakoff & Johnson, 1980": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_McKnight_2020_Discourse.md"
+      ],
+      "title": "Metaphors we live by"
+    },
     "Lakoff & Johnson, 2003": {
       "doi": "",
       "isbn": "",
@@ -70657,14 +70659,6 @@
       ],
       "title": ""
     },
-    "Laura Mulvey, 1975": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_McKnight_2020_Discourse.md"
-      ],
-      "title": ""
-    },
     "Laureano, 2015": {
       "datasets": [
         "eef:metacognition-and-self-regulation"
@@ -71045,6 +71039,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "Evaluation of child care subsidy strategies: Findings from project upgrade in Miami-Dade County"
+    },
+    "Lazar, 2007": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_McKnight_2020_Discourse.md"
+      ],
+      "title": "Feminist critical discourse analysis"
     },
     "Lazarowitz, 1988": {
       "datasets": [
@@ -73878,14 +73880,6 @@
         "wiki/facts/germany/Gesamtschule.md"
       ],
       "title": "Meta-Analysen als Wegweiser? Zur Rezeption der Studie von Hattie in der Politik"
-    },
-    "Linda Williams, 1989": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_McKnight_2020_Discourse.md"
-      ],
-      "title": ""
     },
     "Linda Zagzebski, 1996": {
       "doi": "",
@@ -77176,14 +77170,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2009_CE.md"
-      ],
-      "title": ""
-    },
-    "Madeleine R. Grumet, 1988": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_McKnight_2020_Discourse.md"
       ],
       "title": ""
     },
@@ -81079,6 +81065,14 @@
         "wiki/persons/uk/Michael Barber.md"
       ],
       "title": ""
+    },
+    "McKnight & Whitburn, 2017": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_McKnight_2020_Discourse.md"
+      ],
+      "title": "The fetish of the lens: Persistent sexist and ableist metaphor in education research"
     },
     "McKnight & Whitburn, 2018": {
       "doi": "",
@@ -87655,14 +87649,6 @@
       "isbn": "",
       "seen_in": [],
       "title": "NA synthesis of quantitative research on programs for struggling readers in elementary schools."
-    },
-    "Nel Noddings, 1986": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_McKnight_2020_Discourse.md"
-      ],
-      "title": ""
     },
     "Nelson & Campbell, 2019": {
       "doi": "",
@@ -102498,14 +102484,6 @@
       ],
       "title": ""
     },
-    "Roger Slee, 2011": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_McKnight_2020_Discourse.md"
-      ],
-      "title": ""
-    },
     "Roger Tourangeau et al., 2000": {
       "doi": "",
       "isbn": "",
@@ -109337,6 +109315,14 @@
       ],
       "title": ""
     },
+    "Sellar, 2009": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_McKnight_2020_Discourse.md"
+      ],
+      "title": "The responsible uncertainty of pedagogy"
+    },
     "Selleck, 1991": {
       "doi": "",
       "isbn": "",
@@ -111567,14 +111553,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/theories/comparative-education/World-Systems Theory.md"
-      ],
-      "title": ""
-    },
-    "Simon Springer, 2016": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_McKnight_2020_Discourse.md"
       ],
       "title": ""
     },
@@ -129719,14 +129697,6 @@
         "wiki/arguments/journal-articles/Studies in Philosophy and Education/Argument_Smith_2026_SPE.md",
         "wiki/concepts/educational-policy-reform/Examination-Oriented Education.md",
         "wiki/concepts/educational-policy-reform/High-Stakes Testing.md"
-      ],
-      "title": ""
-    },
-    "William F. Pinar, 2011": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_McKnight_2020_Discourse.md"
       ],
       "title": ""
     },

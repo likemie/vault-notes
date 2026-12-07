@@ -451,3 +451,5 @@ updated: 2026-12-07
 > - [[Argument_Pant_2014_VisibleEvidence|Pant (2014)]] — 援引 [[Argument_Berliner_2002_ER|Berliner (2002)]] 三重复杂性界分生物医学 RCT 疗效验证与教育情境，指出严格仅纳 RCT 的因果证实仅适用于极少数窄域标准化项目（如阅读障碍阅读辅导），绝大多数教育改革须依托调节探索（pp. 135–136, 144–145）。
 > - [[Argument_Zhang_2022_EPR|L. Zhang et al. (2022)]] — 批评科学教育标准系统排斥 RCT 证据，澄清其只能脱离课堂或无法处理交互作用的误解，并界分 RCT 确立因果与情境实施检验的互补职责。
 > - [[Argument_Cowen_2015_CHESS|Cowen et al. (2015)]] — 运用卡特赖特三阶段知识框架解构教育 RCT 的外部效度鸿沟与实在主义试验局限，并结合英格兰教师访谈指出应试训练混淆等内部效度疑虑（pp. 5–6, 11–13, 36–37）。
+> - [[Argument_Wiliam_2019_ERE|Wiliam (2019)]] — 以 Head Start 家长行为调适、田纳西 STAR 与加州缩班对比及能力分组师资混淆为例，论证 RCT 结论必然局部且临时。
+> - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 从批判实在论开放系统观出发，剖析医学 RCT 移植至教育场景时因抽离语境与机制而导致的因果失真（pp. 110–115）。

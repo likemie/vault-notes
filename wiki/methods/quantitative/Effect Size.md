@@ -327,3 +327,4 @@ updated: 2026-12-07
 > - [[Argument_Reiss_Bernhard_2014_MathematicsEducation|Reiss and Bernhard (2014)]] — 剖析算术平均汇总正负效应量如何掩盖问题本位学习在深层理解与浅层概念上的结果分化（pp. 90, 95–96）。
 > - [[Argument_Pant_2014_VisibleEvidence|Pant (2014)]] — 剖析双变量效应量 $d$ 排斥多层纵向研究的简化代价（Cooper et al., 2006 对比 Trautwein et al., 2009），并以直接教学加权重算（$0.59 \to 0.39$）揭示未加权均值敏感性（pp. 137–139, 143–144）。
 > - [[Argument_Cowen_2015_CHESS|Cowen et al. (2015)]] — 从因果外推视角指出平均效应量掩盖亚群体正负分化，并批评 EEF 工具包仅以平均进步月数呈现效应而缺失研究间离散度指标（pp. 5–6, 15–16）。
+> - [[Argument_Wiliam_2019_ERE|Wiliam (2019)]] — 指出 Hattie (2009) $d=0.40$ 门槛混淆毛效应与净效应，并以 READY4K! 证明低成本小效应同样具备政策价值。

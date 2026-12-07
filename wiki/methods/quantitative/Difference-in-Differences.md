@@ -77,7 +77,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-15
-updated: 2026-11-11
+updated: 2026-12-07
 ---
 
 ---
@@ -269,3 +269,4 @@ updated: 2026-11-11
 > - [[Argument_Wang_Barabasi_2021_Cambridge_Unit04|Wang & Barabási (2021)]] — 综述生命科学家猝逝等准自然实验（Azoulay et al., 2010），运用匹配双重差分模型克服同伴效应中的反射问题与选择偏误，因果识别学术网络对科研伙伴生产力的实质溢出。
 > - [[Argument_Liu_2023_NHB|Liu et al. (2023)]] — 将双重差分法确立为科学学三大准实验方法之一，评析利用学者猝逝等外生突发冲击识别学术合作溢出效应的因果识别逻辑。
 > - [[Argument_Thompson_et_al_2018_RP|Thompson et al. (2018)]] — 结合[[Genetic Matching|遗传匹配]]构建加利福尼亚大学专利与学术出版物配对样本，运用双重差分模型识别大学专利许可对后续学术引用的异质性因果冲击。
+> - [[Argument_Wiliam_2019_ERE|Wiliam (2019)]] — 回溯英格兰 6 校约千名学生五年能力分组交错双重差分研究，说明遗漏教师质量测量如何使原归因失去确定性。

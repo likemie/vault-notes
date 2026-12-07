@@ -106,7 +106,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-08
-updated: 2026-11-26
+updated: 2026-12-07
 ---
 
 ---
@@ -304,6 +304,7 @@ updated: 2026-11-26
 > - **1995 — [[OECD|经合组织]]《转型中的治理》指责福利国家集权科层制僵化** 经合组织发布《转型中的治理》（*Governance in Transition*），指责战后中央集权科层制过于昂贵、迟钝且与跨国资本流动脱节，全面推动以放权、外包与绩效审计为核心的[[New Public Management|新公共管理]]（NPM）重组。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, pp. 440–441)]]
 > - **2009 — 里兹维与林加德揭示国际官僚机构演变为自主政策行动者** 里兹维与林加德系统考察经合组织教育司演化史，揭示常任秘书处技术官僚如何从政策协商论坛演进为具有独立议程与制度利益的自主政策行动者。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, pp. 441–444)]]
 > - **2016 — 汤普森治理分类学视阈下的去科层化民主危机反思** 奥尼尔等人（[[Argument_ONeill_2016_Report|O'Neill et al., 2016]]）引入汤普森（Thompson, 1991）组织分类学，揭示公立教育去科层化改革并未带来高效市场，反而滑向了以非透明合同与隐性结盟为特征的网络与部落治理，导致传统科层制所维系的代议制民主问责和信息公开制度被系统性架空。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, pp. vii–viii, 3–7, 82–84)]]
+> - **2019 — 科层知识问题模型向循证教育治理拓展** 考恩（[[Argument_Cowen_2019_ERE|Cowen, 2019]]）将图洛克官僚金字塔信息损耗模型引入教育政策，阐明主权者为缓解专家委托与基层监督赤字而偏好去情境化的随机对照试验与系统综述，以管理透明度换取问责便利。
 > - **2019 — 大学治理科层化与脱钩型官僚制确立** 马森与斯滕萨克（Maassen & Stensaker）基于 5 所欧洲公立旗舰大学经验，指出旨在强化战略管控的改革未催生紧密一体化组织，反而在行政领域强化专门化科层并在横向上与学术活动发生结构性脱钩。[[Argument_Maassen_Stensaker_2019_HEQ|(Maassen & Stensaker, 2019, pp. 465–466)]]
 > - **2025 — [[Technological Republic|技术共和国]]工程治理对防卫型科层制的系统解构** 卡普与扎米斯卡在《技术共和国》中尖锐剖析科层制副总裁层级、资历地位固化、[[Meeting-Industrial Complex|会议工业复合体]]、唯命是从顺从偏好以及公共采办定制垄断，揭示礼貌合规与避险机制阻断一线实效的机理，确立以[[Swarm Intelligence|群智能]]、去中介化、[[Constructive Disobedience|建设性不服从]]与[[Commercial Off-The-Shelf|商用现货]]准入为核心的[[Engineering Mindset|工程思维]]作为重构公共治理的替代范式。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch10|(Karp & Zamiska, 2025, p. 121)]]; [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch11|(Karp & Zamiska, 2025, pp. 124–128)]]; [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch12|(Karp & Zamiska, 2025, pp. 132–136)]]; [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch13|(Karp & Zamiska, 2025, pp. 141–154)]]
 > - **2026 — 高等教育研究中的[[Enabling Bureaucracy|赋能型官僚制]]实证转向** [[Argument_DeJong_2026_SHE|de Jong (2026)]] 引入赋能型官僚制与[[Cycle of Credit|信用循环]]框架，基于美国研究型大学 22 位专业支持人员访谈证实科层规则与支持岗位通过促成、塑形、提效与加速资源转化直接助力知识生产，回应了行政膨胀批判与[[De-coupled Bureaucracy|脱钩型官僚制]]判断。[[Argument_DeJong_2026_SHE|(de Jong, 2026, pp. 1241, 1249–1250)]]
@@ -388,4 +389,5 @@ updated: 2026-11-26
 > - [[Argument_Kickert_1995_Governance|Kickert (1995)]] — 剖析韦伯式科层指令在多重理性政策网络中的失灵，阐述荷兰高校转向间接远距离操纵的治理范式重塑。
 > - [[Argument_Dang_2017_ORE|Dang (2017)]] — 考察东亚高等教育治理实践，揭示跨国多中心横向协商网络在缺乏常设科层官僚总署情境下的替代性协调功能（pp. 11–13）。
 > - [[Argument_Maassen_Stensaker_2019_HEQ|Maassen and Stensaker (2019)]] — 比较澳大利亚、比利时、芬兰、荷兰与挪威 5 所公立研究型大学治理转型，揭示纵向科层强化与行政专门化如何与基层教学科研活动发生横向脱钩，提炼脱钩型官僚制理论模型（pp. 465–466）。
+> - [[Argument_Cowen_2019_ERE|Cowen (2019)]] — 运用图洛克官僚制理论解释循证教育的制度韧性，揭示主权者如何借标准化实验过滤机制缓解科层信息损耗与专家委托难题。
 > - [[Argument_DeJong_2026_SHE|de Jong (2026)]] — 访谈美国研究型大学 22 位专业支持人员，依托[[Enabling Bureaucracy|赋能型官僚制]]与信用循环揭示科层支持通过四类资源转化推动知识生产（pp. 1241, 1244–1250）。

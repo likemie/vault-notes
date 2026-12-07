@@ -153,3 +153,4 @@ updated: 2026-12-07
 > - [[Argument_Rømer_2018_EPT|Rømer (2018)]] — 对可见学习开展概念与哲学审视，建立五线批评揭示评价理论、[[Constructivist Instruction|建构主义教学]]论与认识论化简的前提缺陷。
 > - [[Argument_Schaffar_2024_CogentEdu|Schaffar and Wolff (2024)]] — 通过概念史、[[Phenomenology|现象学]]与 [[Bildung]]/[[Didaktik]] 传统，澄清芬兰现象式教学的哲学根源。
 > - [[Argument_Smith_2026_SPE|Smith (2026)]] — 运用教育哲学概念分析，建构“[[Formative Epistemic Injustice|成长性认识不正义]]”的三重检验判据并推导防御性教学规程。
+> - [[Argument_Wiliam_2019_ERE|Wiliam (2019)]] — 整合高曼知识区分理论、休谟归纳难题与效度推论观，解构循证教育“什么有效”预设并提出四项本地决策问题。

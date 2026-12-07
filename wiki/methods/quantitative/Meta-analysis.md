@@ -448,3 +448,4 @@ updated: 2026-12-07
 > - 针对元分析的批判、审计与[[Epistemology|认识论]]反思文献（Wecker et al., 2016；Nielsen & Klitmøller, 2021a；Terhart, 2011；Larsen, 2019；Kalmendal et al., 2025 等）见 [[Critique of Meta-analysis]]。
 > - [[Argument_Wecker_2016_ZfE|Wecker et al. (2016)]] — 推导两级固定效应合成的等价条件，揭示 SE/SD 混淆与伪[[Standard Error|标准误]]对合成结果的影响；详见 [[Critique of Meta-analysis]]。
 > - [[Argument_Terhart_2011_JCS|Terhart (2011)]] — 二阶聚合的信息损耗、时效滞后与稳定性/变异性双重困境；详见 [[Critique of Meta-analysis]]。
+> - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 剖析 EEF 工具包在元分析聚合中合并异质构念（如体育参与与作业辅导）并遮蔽真实因果机制的谬误（pp. 118–123）。

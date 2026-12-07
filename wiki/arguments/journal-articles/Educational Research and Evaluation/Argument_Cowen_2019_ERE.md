@@ -56,7 +56,6 @@ related_concepts:
   - "[[Document]]"
   - "[[Clinical Trial]]"
   - "[[Strategic Compliance]]"
-  - "[[Business as Usual]]"
   - "[[Research Question]]"
   - "[[Theoretical Standpoint]]"
   - "[[Formative Assessment]]"
@@ -75,6 +74,7 @@ related_methods:
   - "[[Meta-analysis]]"
   - "[[Effect Size]]"
   - "[[Experimental Research]]"
+  - "[[Research Synthesis]]"
   - "[[Random Assignment]]"
   - "[[Statistical Significance]]"
   - "[[Convenience Sampling]]"
@@ -138,7 +138,7 @@ updated: 2026-12-07
 > [!framework-table] 理论工具箱
 > | 理论工具 | 解释功能 |
 > |---|---|
-> | **图洛克官僚制理论**<br>[[Tullock's Bureaucracy Theory]] | 戈登·图洛克（Gordon Tullock）将官僚制视作多层级信息处理金字塔，即使全体成员真诚追求公共善，信息在上下传递中的结构性损耗仍使主权者面临知识问题与委托困境，从而偏好形式化的按结果判断（judgement by results, Tullock, 2005）与标准化过滤规则。 |
+> | **图洛克官僚制理论**<br>[[Tullock's Bureaucracy Theory]] | 戈登·图洛克（Gordon Tullock）将官僚制视作多层级信息处理金字塔，即使全体成员真诚追求公共善，信息在上下传递中的结构性损耗仍使主权者面临[[Knowledge Questions\|知识问题]]与委托困境，从而偏好形式化的按结果判断（judgement by results, Tullock, 2005）与标准化过滤规则。 |
 > | **公共选择理论**<br>Public Choice Theory | 立足方法个体主义分析有限知识与有界理性约束下的集体决策与协调难题（Buchanan, 1999; Ostrom, 1993; Pennington, 2011），以此区分认知协调困境与传统的官僚自利或预算最大化模型（Niskanen, 1968, 1994; Dunleavy, 1991）。 |
 > | **因果推论哲学与外部效度批判**<br>[[Cartwright's Three-Stage Knowledge Framework]] | [[Nancy Cartwright\|南希·卡特赖特（Nancy Cartwright）]]与安格斯·迪顿（Angus Deaton）对实验范式的哲学分析，指出 RCT 仅提供特定样本与情境下的无偏估计，脱离因果机制理论时，RCT 与[[Meta-analysis\|元分析]]均无法解决归纳推理谬误与跨人群外推难题（Deaton & Cartwright, 2018; Cartwright, 2013）。 |
 
@@ -180,7 +180,9 @@ updated: 2026-12-07
 
 > [!sub-claim] 1. RCT 只能证明此处有效，无法保证别处也有效
 
-当代理解下的 EBE 主张依据[[Experimental Research|实验研究]]证据的系统综述制定学校政策与课堂实践，其典型研究设计是 RCT，理想的证据综合形式则是给出简化处理效应估计的元分析（Boaz et al., 2002; [[Argument_Slavin_2002_ER|Slavin, 2002]]; Young et al., 2002）。这一复兴虽受[[John Hattie|约翰·哈蒂]]（John Hattie）的研究（Hattie, 2009）与罗伯特·马扎诺（Robert Marzano）等学者（Marzano et al., 2005）推动，其核心灵感却源自[[Evidence-Based Medicine|循证医学]]，并借助行为经济学（Behavioural Insights Team, 2011; Halpern, 2015; Thaler & Sunstein, 2009）与国际发展经济学（Banerjee & Duflo, 2012; Duflo et al., 2008; Reddy, 2012）的实验浪潮向公共政策各部门扩散。区别于教育史上早期的实验研究（Inglis & Foster, 2018），当代实验复兴主要由政策研究者推动，旨在直接确立政策规范并检验特定干预（[[Argument_Eacott_2017_SLM|Eacott, 2017]]），并催生了美国有效干预清算中心与英国 EEF 等政府支持机构（Alexander & Letwin, 2013; Goldacre, 2013）。
+> [!info] EBE 的跨领域源流与政策转向
+> - **跨领域实验浪潮** 当代理解下的 EBE 主张依据[[Experimental Research|实验研究]]证据的系统综述制定学校政策与课堂实践，其典型研究设计是 RCT，理想的[[Research Synthesis|证据综合]]形式则是给出简化处理效应估计的元分析（Boaz et al., 2002; [[Argument_Slavin_2002_ER|Slavin, 2002]]; Young et al., 2002）。这一复兴虽受[[John Hattie|约翰·哈蒂]]（John Hattie）的研究（Hattie, 2009）与[[Robert Marzano|罗伯特·马扎诺]]（Robert Marzano）等学者（Marzano et al., 2005）推动，其核心灵感却源自[[Evidence-Based Medicine|循证医学]]，并借助行为经济学（Behavioural Insights Team, 2011; Halpern, 2015; Thaler & Sunstein, 2009）与国际发展经济学（Banerjee & Duflo, 2012; Duflo et al., 2008; Reddy, 2012）的实验浪潮向公共政策各部门扩散。
+> - **政策研究者主导的复兴** 区别于教育史上早期的实验研究（Inglis & Foster, 2018），当代实验复兴主要由政策研究者推动，旨在直接确立政策规范并检验特定干预（[[Argument_Eacott_2017_SLM|Eacott, 2017]]），并催生了美国有效干预清算中心与英国 EEF 等政府支持机构（Alexander & Letwin, 2013; Goldacre, 2013）。
 
 > [!warrant]- 为何 RCT 的内部优势恰恰构成其外部外推的局限
 > - **实验室与真实社会的差异** 在受控实验室中，研究者可以观测并操纵所有条件，直到精确掌握每个因素对结果的作用，此时无需[[Random Assignment|随机化]]。但在实验室之外的社会环境中，存在无限多变且相互交织的因素，因此采用随机化保持其他条件均衡、仅改变干预[[Variable|变量]]，便能在找到显著差异时给出极具说服力的因果推论（Coe, 2004; Goldacre, 2013; Sanders & Halpern, 2014）。
@@ -198,7 +200,10 @@ updated: 2026-12-07
 
 > [!sub-claim] 3. 观察、准实验和[[Qualitative Research|质性研究]]往往比 RCT 更贴近真实人群
 
-认识到 RCT 在真实世界外推上的有限价值后，选用在其他方法论维度上具备优势的研究设计便具有充分正当性，尤其当这些设计能更有效地对一般目标总体进行抽样时（Cartwright & Hardie, 2012; Deaton & Cartwright, 2018; Donmoyer & Galloway, 2010）。结合背景知识的观察性研究、统计控制混杂变量的回归分析，以及[[Quasi-Experimental Designs|准实验设计]]、[[Natural Experiment|自然实验]]、[[Instrumental Variables|工具变量]]估计、合成控制与[[Difference-in-Differences|双重差分]]等量化方法，在许多公共政策领域能比 RCT 与元分析提供更有用的效应估计。在[[Qualitative Research|质性研究]]一侧，深度调查、参与式观察、访谈、[[Case Study|案例研究]]、事件研究、[[Process Tracing|过程追踪]]与分析性叙事则有助于识别因果机制。尽管这些设计的假设更为复杂且对非专业人士较难理解，但多种进路与证据形态的结合往往能更准确地刻画政策与实践决定的真实后果。
+> [!feature] 实验之外的多元研究设计及其解释优势
+> - **量化非实验与准实验进路** 结合背景知识的观察性研究、统计控制混杂变量的回归分析，以及[[Quasi-Experimental Designs|准实验设计]]、[[Natural Experiment|自然实验]]、[[Instrumental Variables|工具变量]]估计、合成控制与[[Difference-in-Differences|双重差分]]等方法，能够更有效地对一般目标总体抽样，在许多公共政策领域比 RCT 与元分析提供更有用的效应估计（Cartwright & Hardie, 2012; Deaton & Cartwright, 2018; Donmoyer & Galloway, 2010）。
+> - **质性机制识别进路** 深度调查、参与式观察、访谈、[[Case Study|案例研究]]、事件研究、[[Process Tracing|过程追踪]]与分析性叙事有助于识别因果机制。
+> - **多元组合的现实代价与收益** 尽管这些设计的假设更为复杂且对非专业人士较难理解，但多种进路与证据形态的结合往往能更准确地刻画政策与实践决定的真实后果。
 
 ---
 
@@ -220,11 +225,15 @@ updated: 2026-12-07
 
 > [!sub-claim] 3. 专家意见难辨真伪，事前协议让决策者以为结果可信
 
-在复杂公共政策领域，主权者面临更深层的困境：她不仅难以确保下属执行目标，甚至不知晓目标在原则上应如何达成。为此，主权者常需咨询认可的领域专家甚至任命其担任决策职务，建立起专业决策者与基层执行者之间的沟通渠道，但这又引发了专家委托的三重难题（Pritchett, 2002）：专家彼此意见相左而主权者无力甄别谁正确；专家建议过于专业复杂，下属难以理解与落地；专家自身可能怀有不同于主权者目标的价值承诺，信息在层层上传下达中还可能被不同动机者进一步扭曲。
+> [!challenges] 专家委托的三重信息障碍（Pritchett, 2002）
+> 在复杂公共政策领域，主权者不仅难以确保下属执行目标，甚至不知晓目标在原则上应如何达成，因此常需向领域专家咨询或授权制定政策，但由此引发三项委托障碍：
+> 1. **专家分歧难辨** 学者彼此意见相左，主权者缺乏能力甄别哪位专家正确。
+> 2. **建议难以转译** 专家提供的专业建议过于复杂，基层下属难以理解并在实践中落地。
+> 3. **价值偏差与传递失真** 专家可能怀有不同于主权者目标的价值承诺，且信息在层层上传下达中还可能被不同动机者进一步扭曲。
 
 > [!feature] 实验过滤规则的防偏见承诺与自由裁量残留
 > - **事前协议与随机化的制度魅力** 规范实施的 RCT 要求在测试前预先声明结果指标，并通过随机化阻止研究者挑选受试者或事后更换指标；系统综述则要求事前确定检索协议。这套优先规则向警惕专家偏见的主权者承诺，研究数据不会在实施前被研究者操纵指向特定方向（Gough et al., 2013, p. 8）。
-> - **研究者自由裁量权的现实残留** 实际上，这些程序远不能免疫研究者偏见（Every-Palmer & Howick, 2014; Ioannidis, 2017）。研究者仍可自主选择值得检验的假设、采用等待名单等有利对照组、预设多项结果指标以期至少一项显著，或在预先熟悉学术文献分布的情况下设计有利的系统综述检索协议。
+> - **研究者自由裁量权的现实残留** 实际上，这些程序远不能免疫研究者偏见（Every-Palmer & Howick, 2014; Ioannidis, 2017）。研究者仍可自主选择值得检验的假设、采用等待名单等有利对照组、预设多项结果指标以期至少一项显著，或在预先熟悉学术[[Document|文献]]分布的情况下设计有利的系统综述检索协议。
 
 > [!case] 案例：认知行为疗法（CBT）为何在心理健康政策中脱颖而出
 > - **方法论先发优势** 认知行为疗法（Cognitive Behavioural Therapy, CBT）在心理健康政策中获得强力支持，一个重要原因在于其支持者是最早一批采纳实验[[Clinical Trial|临床试验]]方法的心理治疗学派（Hofmann et al., 2012）。这说明哪类干预被认定为有效，往往取决于研究群体是否率先使用了符合政策过滤规则的实验方法，而非其他疗法在机制上必然无效。
@@ -247,11 +256,17 @@ updated: 2026-12-07
 
 > [!sub-claim] 1. 效应量工具箱主要帮学校应付督导，而非指导教学
 
-Major and Higgins (2015, p. 18) 承认，EEF 的部分研究（尤其是对反馈的强调）在实践中已成为督学向教师施加低效压力的依据，但他们仍强调必须确保学校有效使用学生津贴并避免浅层合规（[[Strategic Compliance|strategic compliance]]），这恰恰印证了 EBE 与学校问责督导体系的持续绑定。在这一合规导向下，英国 EBE 的主要产出——EEF 教学与学习工具箱（Higgins et al., 2016）——将基于截然不同测量工具与异质人群的实验干预强行汇总对比。尽管这种对比在方法论上存在深层缺陷（[[Argument_Simpson_2017_JEdPolicy|Simpson, 2017]]），工具箱在官僚体制内依然有用，因为它为校领导提供了一套合法化菜单，使其在使用弱势学生经费时能迅速拼凑出一套可向行政与督导机制交代的理性叙事。
+> [!case] 案例：EEF 教学与学习工具箱如何服务于督导合规
+> - **督导压力与浅层合规** Major and Higgins (2015, p. 18) 承认，EEF 的部分研究（尤其是对反馈的强调）在实践中已成为督学向教师施加低效压力的依据，但他们仍强调必须确保学校有效使用学生津贴并避免浅层合规（[[Strategic Compliance|strategic compliance]]），这恰恰印证了 EBE 与学校问责督导体系的持续绑定。
+> - **跨异质研究强行对比的缺陷** 作为英国 EBE 的核心产出，EEF 教学与学习工具箱（Higgins et al., 2016）将基于截然不同测量工具与异质人群的实验干预强行汇总对比，在方法论上存在深层缺陷（[[Argument_Simpson_2017_JEdPolicy|Simpson, 2017]]）。
+> - **官僚体制内的实用功能** 尽管如此，工具箱在官僚体制内依然有用，因为它为校领导提供了一套合法化菜单，使其在使用弱势学生经费时能迅速拼凑出一套可向行政与督导机制交代的理性叙事。
 
 > [!sub-claim] 2. 讲清学习原理的研究，比干巴巴的效应量数字更实用
 
-若切断或至少放宽 EBE 与行政问责的捆绑并减少对实验证据的依赖，EBE 将摆脱当前量化呈现带来的虚假精确性，转而聚焦有效实践的普遍原则：研究者得以在无需为满足实验设计清晰度而制造外生冲击的前提下，观察当代学校日常教学常态的真实背景与差异，理解促成或阻碍实践变革的真实因素（包括政策制定者的角色），并让[[Research Question|研究问题]]直接反映教师在具体情境中的实际需求。
+> [!pathways] 松绑行政问责后的研究转向
+> - **摆脱虚假精确性** 切断或至少放宽 EBE 与行政问责的捆绑并减少对实验证据的依赖后，EBE 得以摆脱当前量化呈现带来的虚假精确性，转而聚焦有效实践的普遍原则。
+> - **观察日常教学常态** 研究者无需为满足实验设计清晰度而制造外生冲击，得以直接观察当代学校日常教学常态的真实背景与差异，理解促成或阻碍实践变革的真实因素（包括政策制定者的角色）。
+> - **回应教师真实需求** 由此产出的[[Research Question|研究问题]]能够直接反映一线教师在具体情境中的实际需求，而有时这些问题正适合通过实验以外的其他进路来回答。
 
 > [!row-contrast] 实验问责导向 EBE 与理论驱动型循证实践的对照
 > | 比较维度 | 实验与问责导向的 EBE（如 EEF 工具箱） | 理论驱动型循证实践（Deans for Impact、Christodoulou、Ashman） |
@@ -318,7 +333,7 @@ Major and Higgins (2015, p. 18) 承认，EEF 的部分研究（尤其是对反�
 > [!citation-card] 切断 EBE 与行政问责捆绑的改革方向
 > 如果能切断或至少放松循证教育与行政问责之间的捆绑，同时不再一味依赖实验证据，循证教育就会变得有用得多。这样一来，它就能摆脱眼下纯量化呈现带来的虚假精确感，转而帮助人们看清[[Effective Teaching|有效教学]]背后的基本原则。
 >
-> *On my account, EBE could become substantially more useful if this link with administrative accountability was severed, or at least loosened, along with the reliance on experimental evidence. This would have several advantages. EBE would be less associated with the spurious precision that comes with its current quantitative form of presentation. Instead, EBE could be used to pin down the broader principles of what constitutes effective practice.*
+> *On my [[Accounts|account]], EBE could become substantially more useful if this link with administrative accountability was severed, or at least loosened, along with the reliance on experimental evidence. This would have several advantages. EBE would be less associated with the spurious precision that comes with its current quantitative form of presentation. Instead, EBE could be used to pin down the broader principles of what constitutes effective practice.*
 
 ---
 

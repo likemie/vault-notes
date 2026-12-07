@@ -174,7 +174,7 @@ related_persons:
 confidence: high
 status: active
 created: 2026-05-03
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 ---
@@ -614,3 +614,4 @@ updated: 2026-12-06
 > - [[Argument_Gungor_2026_CP|Güngör et al. (2026)]] — 遵循现代伞状二阶元分析规范综合 25 项元分析，控制初级研究重叠并采用剪补法校正发表偏倚。
 > - [[Argument_Erdem_2026_SHE|Erdem and Baş (2026)]] — 采用二阶元分析综合[[Flipped Classrooms|翻转课堂]]在高等教育中的学业成效，系统检验学科与学段调节效应。
 > - [[Argument_Unal_2026_JECR|Ünal et al. (2026)]] — 运用二阶元分析综合网络化学习环境中的[[Self-Regulated Learning|自主调节学习]]成效，评估方法学质量对合并效应的调节作用。
+> - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 批判 [[EEF Teaching and Learning Toolkit|EEF 工具包]]将二阶元分析效应量换算为“进步月数”时掩盖研究离散度、构念混杂与因果机制（pp. 114–123）。
