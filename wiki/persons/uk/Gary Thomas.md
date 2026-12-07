@@ -39,48 +39,53 @@ related_arguments:
 confidence: medium
 status: draft
 created: '2026-05-01'
-updated: 2026-10-22
+updated: 2026-12-07
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** Gary Thomas 是英国伯明翰大学（University of Birmingham）教育与社会包容教授，以其对实验方法和 [[Randomised Controlled Trials\|RCT]] 在教育研究中的"黄金标准"地位的批判而知名。
+> - **身份位置** 英国教育学者，伯明翰大学（University of Birmingham）教育与社会包容教授。
+> - **核心角色** 教育研究方法论批评者与科学哲学反思代表人物，以质疑[[Randomised Controlled Trials|随机对照试验]]（RCT）在教育中的“黄金标准”地位及剖析“民间科学观”著称。[[Argument_Wrigley_2019_ERE|(Wrigley & McCusker, 2019, pp. 111, 113–115)]]
+> - **代表贡献** 提出“民间科学观”（folk-view of science）与科学探究四阶段论，引入最佳解释推理（inference to the best explanation）与 Scriven（2008）多元[[Causality|因果推断]]框架以反思[[Evidence-Based Education|循证教育]]。
 
-> [!info] "民间科学观"概念
-> Thomas (2012, p. 28) 提出了"民间科学观"（folk-view of science）这一关键概念——即 EBT 倡导者通过诉诸一种过分简化的、刻板的日常科学形象来获得修辞效果，但未能深入探讨科学的真正特征([[Argument_Wrigley_2019_ERE\|Wrigley & McCusker, 2019, p. 111]])。
+---
 
+> [!work-line] 主要著作
+> - **2004 — *Introduction: Evidence and practice***（载于 G. Thomas & R. Pring 编 *Evidence-based practice in education*, pp. 1–18, Open University Press）提出[[Research Utilization|证据使用]]四阶段论，剖析循证教学聚焦末端确认阶段的局限。[[Argument_Wrigley_2019_ERE|(Wrigley & McCusker, 2019, pp. 111, 125)]]
+> - **2012 — *Changing our landscape of inquiry for a new science of education***（*Harvard Educational Review*, 82(1), 26–51）提出“民间科学观”概念，论证各科学程序领域的独特性与教育目的（telos）对方法选择的制约。[[Argument_Wrigley_2019_ERE|(Wrigley & McCusker, 2019, pp. 111, 113, 123)]]
+> - **2016 — *After the gold rush: Questioning the 'gold standard' and reappraising the status of experiment and randomized controlled trials in education***（*Harvard Educational Review*, 86(3), 390–411）系统质疑教育 RCT 黄金标准地位，阐发“最佳解释推理”并引介 Scriven 多元因果推断框架。[[Argument_Wrigley_2019_ERE|(Wrigley & McCusker, 2019, pp. 115, 117, 126)]]
 
-> [!info] 证据的阶段论
-> Thomas (2004, pp. 1–6, 10) 区分了科学探究中[[Research Utilization\|证据使用]]的不同阶段：拼凑/直觉阶段（bricolage/hunch）、灵感阶段（inspirational）、发现阶段（discovery）和确认/证实阶段（corroborative/confirmatory）。他的核心观点是 EBT 只关注证据的最后阶段——确认阶段——而忽视了科学发现过程中同样重要的前几个阶段([[Argument_Wrigley_2019_ERE\|Wrigley & McCusker, 2019, p. 111]])。
+---
+
+> [!person-thesis] 主张一｜循证教育依托简化的“民间科学观”，局限于科学探究末端的确认阶段
+> Thomas（2012, p. 28）指出，循证教学倡导者常诉诸过度简化的“民间科学观”（folk-view of science）以获取修辞说服力，忽略了科学发现的实际历史过程：青霉素、尼龙、超导性与飞机等重大发明多源自反思性观察、直觉与试错，实验主要承担检验既有知识的功能。他将科学探究中的[[Research Utilization|证据使用]]划分为拼凑/直觉（bricolage/hunch）、灵感（inspirational）、发现（discovery）与确认/证实（corroborative/confirmatory）四个阶段，认为循证实践片面聚焦于末端的确认阶段，忽视了前三个孕育创新的阶段。[[Argument_Wrigley_2019_ERE|(Wrigley & McCusker, 2019, p. 111)]]
 >
-> > "The notion of evidence-based practice focuses on evidence at the confirmatory stage, on the systematic collation of research studies for use by practitioners and policy-makers." (Thomas, 2004, p. 10, cited in)
+> > [!thesis-quote] *Evidence-based practice in education*（2004）
+> > 循证实践的概念聚焦于确认阶段的证据，即系统汇编研究文献供实践者与政策制定者使用。[[Argument_Wrigley_2019_ERE|(Wrigley & McCusker, 2019, p. 111)]]；引自 Thomas (2004, p. 10)
+> >
+> > *The notion of evidence-based practice focuses on evidence at the confirmatory stage, on the systematic collation of research studies for use by practitioners and policy-makers.*
 
-
-> [!info] 实验验证知识而非推进知识
-> Thomas 论证实验通常用于验证而非推进知识：许多重[[Big Science|大科学]]发现和发明并非来自系统程序——青霉素、尼龙、超导性、飞机等([[Argument_Wrigley_2019_ERE\|Wrigley & McCusker, 2019, p. 111]])。
-
-
-> [!info] 最佳解释推理
-> Thomas (2016) 论证自然科学家并非奴隶式地遵循关于建立[[Causality\|因果性]]的方法论公式——"他们基于先前知识、批判性观察、猜想和对这些猜想的检验进行推断，这一过程被科学哲学家称为'最佳解释推理'（inference to the best explanation）"([[Argument_Wrigley_2019_ERE\|Wrigley & McCusker, 2019, p. 117]])。
+> [!person-thesis] 主张二｜自然科学依赖最佳解释推理与多元因果程序，教育研究须立足自身本体论与目的
+> 针对将因果确立简化为单一实验公式的做法，Thomas（2016）论证自然科学家在实践中依据先验知识、批判性观察、猜想与检验进行推理，即“最佳解释推理”（inference to the best explanation），并援引 Scriven（2008）指出天体物理学、气象学、流行病学、尸检、地质学与工程故障分析均存在超越合理怀疑的多元因果推断程序。与此同时，每个科学领域的程序都高度取决于其研究对象的形式与质地（Thomas, 2012, p. 28），在教育现场照搬农学或药物试验的 [[Randomised Controlled Trials|RCT]] 忽略了双盲的不可能性、霍桑效应、期望效应及教育目的（telos）的[[Ontology|本体论]]特殊性。[[Argument_Wrigley_2019_ERE|(Wrigley & McCusker, 2019, pp. 113, 115, 117, 123)]]
 >
-> > "Natural scientists don't slavishly pursue methodological formulae about establishing causation. They infer, based on their prior knowledge, their critical observation, their conjecture, and their testing of these conjectures, in a process that has come to be called by philosophers of science inference to the best explanation." (Thomas, 2016, p. 406, cited in)
+> > [!thesis-quote] *After the gold rush*（2016）
+> > 自然科学家从不刻板遵循建立因果性的方法论公式；他们基于先验知识、批判性观察、猜想以及对这些猜想的检验进行推断，这一过程被科学哲学家称为“最佳解释推理”。[[Argument_Wrigley_2019_ERE|(Wrigley & McCusker, 2019, p. 117)]]；引自 Thomas (2016, p. 406)
+> >
+> > *Natural scientists don't slavishly pursue methodological formulae about establishing causation. They infer, based on their prior knowledge, their critical observation, their conjecture, and their testing of these conjectures, in a process that has come to be called by philosophers of science inference to the best explanation.*
 
+---
 
-> [!info] 每个科学领域的独特性
-> Thomas (2012, p. 28) 论证"每个科学领域中的每个程序领域都是高度独特的，取决于其对象的形式和质地"([[Argument_Wrigley_2019_ERE\|Wrigley & McCusker, 2019, p. 113]])。将农业、植物科学和药物测试的实验方法直接应用于教育研究，忽视了教育作为人类实践的[[Ontology\|本体论]]特殊性。
+> [!entry-map] 条目关联
+>
+> | 条目 | 类型 | 贡献 |
+> |:-----|:-----|:-----|
+> | [[Evidence-Based Education]] | 概念 | 提出“民间科学观”与科学探究四阶段论，批判循证教育对确认阶段证据的单一依赖。 |
+> | [[Research Utilization]] | 概念 | 区分拼凑直觉、灵感、发现与确认四阶段，拓展证据使用的科学史维度。 |
+> | [[Causality]] | 概念 | 引入“最佳解释推理”与 Scriven 多元因果推断程序，突破实验主义因果垄断。 |
+> | [[Ontology]] | 概念 | 论证研究程序须匹配对象质地与教育目的（telos），反对跨学科机械移植。 |
+> | [[Big Science]] | 概念 | 举证重大科学发现多源自观察、直觉与试错，定位实验在科学史中的验证角色。 |
+> | [[Randomised Controlled Trials]] | 方法 | 剖析教育现场双盲受限与期望效应，质疑 RCT 作为教育研究“黄金标准”的普适性。 |
 
+---
 
-> [!info] 对 [[Randomised Controlled Trials\|RCT]] 的多元批判
-> Thomas (2016, pp. 390–411) 系统质疑 RCT 作为"黄金标准"的地位，包括对双盲在教育中的不可能性、Hawthorne 效应和期望效应的分析([[Argument_Wrigley_2019_ERE\|Wrigley & McCusker, 2019, p. 115]])。
-
-
-> [!info] 教育研究的本体论特殊性
-> Thomas (2012) 论证教育研究方法必须关注"教育本身的性质和目的"——研究方法的适宜性不能脱离对教育目的（telos）的思考([[Argument_Wrigley_2019_ERE\|Wrigley & McCusker, 2019, p. 123]])。
-
-> [!success] 主要贡献
-> - [[Evidence-Based Education]] — 从科学史和科学哲学角度为 EBE 批判提供"民间科学观"和"最佳解释推理"等关键分析概念
-> - **Scriven [[Causality\|因果推断]]框架的引入** — 引用 Scriven (2008) 论证存在"超越合理怀疑建立因果性的多种方式"，包括天体物理学、气象学、流行病学、尸检、地质学和工程故障分析等领域使用的推断程序
-
-> [!abstract] 主要著作
-> - Thomas, G. (2004). Introduction: Evidence and practice. In G. Thomas & R. Pring (Eds.), *Evidence-based practice in education* (pp. 1–18). Maidenhead: Open University Press. — 证据阶段论([[Argument_Wrigley_2019_ERE\|Wrigley & McCusker, 2019, p. 125]])
-> - Thomas, G. (2012). Changing our landscape of inquiry for a new science of education. *Harvard Educational Review*, 82(1), 26–51. — "民间科学观"概念的提出
-> - Thomas, G. (2016). After the gold rush: Questioning the 'gold standard' and reappraising the status of experiment and [[Randomised Controlled Trials\|randomized controlled trials]] in education. *Harvard Educational Review*, 86(3), 390–411. — "最佳解释推理"([[Argument_Wrigley_2019_ERE\|Wrigley & McCusker, 2019, p. 126]])
+> [!evidence-grid-a] 相关研究索引
+> - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 援引 Thomas (2004, 2012, 2016) 的“民间科学观”、证据四阶段论与最佳解释推理，批判医学循证范式向教育的机械移植（pp. 111–126）。

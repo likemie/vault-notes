@@ -128,7 +128,7 @@ updated: 2026-12-07
 > - **替代解释的系统排除（Exclusion of Rival Explanations）** 内部效度的核心在于确立[[Causality|因果推断]]的确定性，通过[[Counterfactual|反事实对照]]证实除了研究设定的处理因素外，没有其他系统性偏差能够解释测量结果。
 > - **结构化威胁清单的诊断与控制（Systematic Threat Diagnostics）** 依托经典威胁矩阵，从受试者特征、实验处理与测量程序三维排查混淆[[Variable|变量]]。
 > - **量化控制与质性建构的双轨互补（Quantitative-Qualitative Complementarity）** 量化[[Paradigm|范式]]通过机械与统计隔离消除外部噪音，质性范式通过[[Rich and Thick Description|深描]]、同伴审查与[[Negative Case Analysis|负面案例分析]]确立内在真实性，二者形成因果解释链互补。
-> - **内部效度与[[External Validity|外部效度]]的非对称奠基（Asymmetric Foundational Priority）** 内部效度构成外部效度的逻辑基石；正如皮利纳（Pilliner, 1973）所阐明：缺乏内部效度的推断无法衍生出可靠的外部效度，但高内部效度的结论未必自动具备跨情境适用性。
+> - **内部效度与[[External Validity|外部效度]]的非对称前提关系（Asymmetric Foundational Priority）** 内部效度构成外部效度的逻辑基石；正如皮利纳（Pilliner, 1973）所阐明：缺乏内部效度的推断无法衍生出可靠的外部效度，但高内部效度的结论未必自动具备跨情境适用性。
 > - **证据治理中与情境适配的动态权衡（Balancing Rigour with Contextual Fit）** 在当代[[Evidence Ecosystem|证据生态系统]]中，内部效度作为方法严谨性维度，与议题适切性、文化契合度共同服务于实践决策，形成动态适配格局（[[Argument_Rickinson_2022_EducRes|Rickinson, Cirkony, et al., 2022]]）。
 
 > [!logic-map]- 内部效度的机制演进与证据治理网络
@@ -192,7 +192,7 @@ updated: 2026-12-07
 ---
 
 > [!dev-timeline] 概念演变
-> - **1963 — 实验因果控制与威胁分类学奠基** 坎贝尔与斯坦利（Campbell & Stanley, 1963）系统提出内部效度概念，开创性归纳了历史、成熟、回归等经典威胁清单，确立了控制组与[[Random Assignment|随机化]]的黄金准则。
+> - **1963 — 实验因果控制与威胁分类学确立** 坎贝尔与斯坦利（Campbell & Stanley, 1963）系统提出内部效度概念，开创性归纳了历史、成熟、回归等经典威胁清单，确立了控制组与[[Random Assignment|随机化]]的黄金准则。
 > - **1973 — 确立与[[External Validity|外部效度]]的非对称优先性** 皮利纳（Pilliner, 1973）确立经典命题：没有内部效度便不可能有外部效度，但具备内部效度的研究未必具备外部[[Ecological Validity|生态效度]]。
 > - **1985 — 质性可信性替代转向** 林肯与古巴（Lincoln & Guba, 1985）针对质性[[Interpretive Paradigm|自然主义探究]]提出“可信性”（Credibility）概念以替代内部效度，建立长期参与、三角互证与成员核查等质性效度标准。
 > - **1992–1993 — 真实性维度与务实层级化体系** 哈默斯利提出合理性与主张类型的务实三层次；勒孔特与[[Derek de Solla Price|普赖斯]]勒系统构建五大真实性与八种质性效度操作类型。

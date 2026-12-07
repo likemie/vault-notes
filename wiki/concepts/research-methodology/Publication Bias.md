@@ -89,7 +89,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-02
-updated: 2026-11-11
+updated: 2026-12-07
 ---
 
 > [!def] Publication Bias
@@ -206,6 +206,7 @@ updated: 2026-11-11
 > [!warning] 统计校正模型的前提假设与适用局限
 > - **权重函数模型与[[Trim and Fill Method|剪补法]]的模型假设** Vevea-Hedges 权重模型高度依赖发表概率与 p 值区间的先验假设；剪补法假定[[Funnel Plot|漏斗图]]不对称完全源于发表偏倚，但在真实研究中，小样本研究质量较差、干预强度更高或研究间实质[[Heterogeneity|异质性]]同样会导致漏斗图不对称，机械剪补可能过度下调真实效应。[[Argument_Wolf_2020_JREE|(Wolf et al., 2020, p. 442)]]
 > - **官方清算机构（[[What Works Clearinghouse|WWC]]）数据的特殊性** 由于美国联邦项目资助合同强制要求提交结题评估报告，美国强效清算中心（WWC）库容中包含了大量独立评估的零效应报告；因此一般商业期刊文献库中的发表偏倚通常远比 WWC 数据严重。
+> - **假阳性随机误差与发表偏倚的叠加** 即使所有单个研究均属无偏估计，按照常规统计显著性检验标准，每 20 个无偏估计中预期仍有 1 个错误拒绝零假设；在发表偏倚筛选下，这类偶然显著的错误结果仍会留存在学术文献中（[[Argument_Cowen_2019_ERE|Cowen, 2019]]）。
 
 > [!critique] 同行评审质控神话与二阶综合中的偏倚累加
 > 围绕宏观[[Research Synthesis|证据综合]]是否有效控制了发表偏倚，学界爆发了尖锐的方法论交锋：
@@ -247,3 +248,4 @@ updated: 2026-11-11
 > - [[Argument_Hattie_2010_NZJES|Hattie (2010)]] — 回应 Snook et al. 批评，援引 Schulze (2004) 阐明元分析对偏倚控制的方法论关切，辩护同行评审对文献库的质量把关功能。
 > - [[Argument_Wang_Barabasi_2021_Cambridge_Unit10|Wang & Barabási (2021)]] — 阐释正结果偏好对前沿空白探索的扭曲，并在[[Argument_Wang_Barabasi_2021_Cambridge_Unit11|第 23 章]]指出科学学依赖发表数据陷入[[Survivorship Bias|幸存者偏差]]，主张打通专利与基金全量申请底表以还原完整科研管线。
 > - [[Argument_Barrenechea_2023_JEC|Barrenechea et al. (2023)]] — 系统性综述反思文献语种局限与发表偏倚，指出仅依赖国际英文数据库可能遗漏非英语国家未翻译的本土实证改革经验（p. 5）。
+> - [[Argument_Cowen_2019_ERE|Cowen (2019)]] — 指出常规显著性检验下 1/20 的假阳性无偏估计会借发表偏倚存留于文献，且 RCT 与系统综述仍受研究者假设与对照组选择偏倚影响。

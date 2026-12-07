@@ -489,6 +489,7 @@ updated: 2026-12-07
 > - **实验清晰度谬误、范围限制与三级聚合失真** 辛普森与里格利批判二阶/三阶排行榜在零干预对照、窄化人群范围限制（[[Floor and Ceiling Effects|range restriction]]）与[[Developer-Made Measures|开发者自编测验]]上的系统偏差，指出高排位因素主要反映低噪声受控实验的测量清晰度，三阶均值跨级过滤了时长、学段与课程上下文。[[Argument_Simpson_2017_JEdPolicy|(Simpson, 2017)]]; [[Argument_Wrigley_2018_BERJ|(Wrigley, 2018)]]; [[Argument_Simpson_2019_ERE|(Simpson, 2019)]]; [[Argument_Wrigley_2019_ERE|(Wrigley & McCusker, 2019)]]
 > - **政策引文过滤与学校研究整合限制** 北欧五国实证追踪显示学术明星引文在法定行政法令阶段被过滤超 95%；109 项研究[[Systematic Review|系统综述]]进一步指出自上而下推行循证指标极易流于象征性合规，学校研究改进依赖信任、可持续结构与[[Third Voice|第三声音]]整合条件。[[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, pp. 547–548)]]; [[Argument_Hagevold_Forsstrom_Keles_2026_ERR|(Hagevold et al., 2026)]]
 > - **[[Cargo Cult Science|货物崇拜科学]]与政治经济学** 约翰逊与詹森系统解构其方法论不透明、简单算术平均与政商旋转门机制。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023)]]
+> - **文化政治、性别与能力主义批判** 麦克奈特（Lucinda McKnight）与惠特伯恩（Ben Whitburn）指出其视觉隐喻结盟新自由主义全景监控、男性化凝视与强制健全主义，通过多平台资本主义将教师智慧商品化后回售，并在本体论与认识论上抹除视障师生与关怀伦理。[[Argument_McKnight_2020_Discourse|(McKnight & Whitburn, 2020, pp. 32–42)]]
 > - **数据与文化局限** 原始元分析主要基于英语国家历史文献，直接跨语境迁移到非英语国家或不同社会文化体制中存在显著适应性障碍。[[Argument_Golovchin_2019_ESC|(Golovchin, 2019, p. 232)]]
 
 > [!warning|limits] 适用局限
@@ -593,4 +594,5 @@ updated: 2026-12-07
 > - [[Argument_Knudsen_2017_NordSTEP|Knudsen (2017)]] — 借助[[Science and Technology Studies|科学技术研究]]（STS）考察 VL 的跨国商业特许专营与脚本化实施规程，揭示客观语音[[Transcription in Qualitative Research|转录]]打破教师 80% 课堂盲区、10 至 12 周大周期[[Success Criteria|成功标准]]与表层至深层认知进阶，直击[[John Hattie|哈蒂]]自称统计测量者与实质推行强固教学模型之间的身份张力。
 > - [[Argument_Sarbiewska_2019_KiW|Sarbiewska (2019)]] — 考察澳大利亚与新西兰证据本位政策采纳史，提出可见学习通过教与学双向显性化机制，在英美经验实证与欧陆教学论（[[Didaktik]]）之间构筑沟通桥梁，重塑课堂师生互动微观过程。
 > - [[Argument_Handley_2021_JFDL|Handley and Hastings (2021)]] — 反思将哈蒂四项学校可控领域作为形成性观察透镜开展特许中学质性单案例研究（Hasting & Handley, 2019）的设计迭代与角色调适。
+> - [[Argument_McKnight_2020_Discourse|McKnight and Whitburn (2020)]] — 从文化政治、视觉文化与包容性教育视角提出七项批判，揭示 VL 如何借全景监控、品牌垄断与能力主义规范去专业化教师并排斥多元学习者（pp. 32–42）。
 
