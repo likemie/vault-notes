@@ -7,7 +7,7 @@ title: "Argument_Lilley_2022_TeacherExpertise"
 argument_key: "Argument_Lilley_2022_TeacherExpertise"
 argument_display_title: "The demise of teacher expertise and agency by the “evidence-based discourse”"
 argument_kind: "book-chapter"
-argument_related_count: 68
+argument_related_count: 69
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -90,6 +90,7 @@ related_facts:
   - "[[PISA]]"
   - "[[Victorian HITS and Literacy Toolkit]]"
   - "[[Middle Years Literacy and Numeracy Support]]"
+  - "[[NSW What Works Best]]"
   - "[[Australian Curriculum]]"
   - "[[Australian Education Union]]"
   - "[[Australian Institute for Teaching and School Leadership]]"
@@ -146,7 +147,7 @@ updated: 2026-12-07
 > | 模块 | 材料与处理方式 |
 > |---|---|
 > | **纵向实践反思与自传性观察** | 依托[[George Lilley\|乔治·利利]]（George Lilley）自 1980 年起在维多利亚州公立学校担任数学与体育教师及多年学校排课员的亲身经历，对比 2017 年推行[[Victorian HITS and Literacy Toolkit\|高影响教学策略]]（High Impact Teaching Strategies, HITS）前后的校内教研、课程自主权变化、[[Middle Years Literacy and Numeracy Support\|中年段读写与算术支持倡议]]（Middle Years Literacy and Numeracy Support, MYLNS）培训体验及课堂督导遭遇（pp. 43, 46–49, 54）。 |
-> | **政策文本与学校制度档案梳理** | 检视维多利亚州教与学模型（Victorian Teaching and Learning Model, VTLM）、10 项 HITS、新南威尔士州 8 项最有效策略（What Works Best）、Buckley Park College 教学框架、[[Australian Curriculum\|澳大利亚国家课程]]及[[Australian Education Union\|澳大利亚教育工会]]（Australian Education Union, AEU）2019 年课程政策文件（pp. 45–46, 49–50）。 |
+> | **政策文本与学校制度档案梳理** | 检视维多利亚州教与学模型（Victorian Teaching and Learning Model, VTLM）、10 项 HITS、[[NSW What Works Best\|新南威尔士州八项最有效策略]]（NSW What Works Best）、Buckley Park College 教学框架、[[Australian Curriculum\|澳大利亚国家课程]]及[[Australian Education Union\|澳大利亚教育工会]]（Australian Education Union, AEU）2019 年课程政策文件（pp. 45–46, 49–50）。 |
 > | **同行评议批判文献汇总** | 系统搜集并整理超过 50 篇针对《[[Visible Learning\|可见的学习]]》（Visible Learning, VL）的同行评议批判文献，涵盖统计方法、概念界定与教育哲学维度的反驳证据（pp. 48–49）。 |
 
 > [!sample-panel]- 样本与材料快照

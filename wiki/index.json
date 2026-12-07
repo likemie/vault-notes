@@ -42354,6 +42354,17 @@
     "subtype": "policy"
   },
   {
+    "title": "NSW What Works Best",
+    "type": "fact",
+    "path": "wiki/facts/australia/NSW What Works Best.md",
+    "aliases": [
+      "New South Wales What Works Best",
+      "新南威尔士州最有效策略",
+      "新南威尔士州八项最有效策略"
+    ],
+    "subtype": "policy"
+  },
+  {
     "title": "Strong Beginnings Report",
     "type": "fact",
     "path": "wiki/facts/australia/Strong Beginnings Report.md",

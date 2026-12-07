@@ -7,7 +7,7 @@ aliases:
 summary: "教师在课程制定、教学法选择与专业发展上的自主判断空间被自上而下的标准化清单、绩效问责与管理主义话语系统压缩，从而从具有自主裁量权的专业主体退化为机械执行指令的技术操作员的过程。"
 type: concept
 domain: "teacher-education"
-related_count: 20
+related_count: 21
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -41,6 +41,7 @@ related_persons:
   - "[[Steen Nepper Larsen]]"
 related_facts:
   - "[[Victorian HITS and Literacy Toolkit]]"
+  - "[[NSW What Works Best]]"
 related_arguments:
   - "[[Argument_Lilley_2022_TeacherExpertise]]"
 confidence: medium
@@ -80,7 +81,7 @@ updated: 2026-12-07
 ---
 
 > [!feature] 核心要素
-> - **课程与教学法决策权上收** 国家与州级统一课程及标准化[[Framework for Teaching|教学框架]]（如维州 [[Victorian HITS and Literacy Toolkit|HITS]]、新南威尔士州最有效策略）将教师从课程创造者降格为形式上的被咨询者，即只负责“划桨而非掌舵”的执行者（AEU, 2019, p. 1；引自 [[Argument_Lilley_2022_TeacherExpertise|Lilley, 2022, pp. 49–50]]）。
+> - **课程与教学法决策权上收** 国家与州级统一课程及标准化[[Framework for Teaching|教学框架]]（如维州 [[Victorian HITS and Literacy Toolkit|HITS]]、[[NSW What Works Best|新南威尔士州最有效策略]]）将教师从课程创造者降格为形式上的被咨询者，即只负责“划桨而非掌舵”的执行者（AEU, 2019, p. 1；引自 [[Argument_Lilley_2022_TeacherExpertise|Lilley, 2022, pp. 49–50]]）。
 > - **专业发展议程的去民主化** 校内与全州层面的专业发展会议由高层预先依据单一教学模型设定议程，缺乏自下而上的协商机制，并将公开质疑与晋升风险挂钩，压缩教师接触多元研究的空间（[[Argument_Lilley_2022_TeacherExpertise|Lilley, 2022, pp. 45, 48]]）。
 > - **清单核查取代专业判断** 将立体的育人实践简化为可勾选的标准化教案与白板抄写学习目标等外在动作，忽视[[Student-Teacher Relationship|师生关系]]、课堂投入与学科情境复杂度，以“未勾选条目”否定整堂课的教学价值（[[Argument_Lilley_2022_TeacherExpertise|Lilley, 2022, pp. 46, 54–55]]）。
 > - **经验知识贬值与替罪羊化** 通过“没有证据的陈述只是个人观点”或将系统资源条件（[[Class Size|班级规模]]、经费、福利）贬为干扰项，把教师建构为昂贵且不可信赖的潜在对手与教育问题替罪羊，从而为强化外在规训提供合法性（Larsen, 2015, p. 11；引自 [[Argument_Lilley_2022_TeacherExpertise|Lilley, 2022, pp. 50–54]]）。
@@ -93,7 +94,7 @@ updated: 2026-12-07
 > [!claim] [[Gert Biesta|Biesta, G.]]
 > **排他性循证政体压制专业判断与专业发展空间** 格特·比斯塔（Gert Biesta）警示，当“循证”议程推动特定形态的证据在教师实践中扮演统治性角色时，便会演变为一种压制多元声音的专制逻辑（2010, pp. 491–492），通过规训与审查不断收窄教师的专业发展空间，最终侵蚀负责任且民主的专业主义（2015, p. 82；引自 [[Argument_Lilley_2022_TeacherExpertise|Lilley, 2022, pp. 47, 52]]）。
 
-> [!claim] [[George Lilley|Lilley]], G.
+> [!claim] Lilley, G.
 > **标准化清单考核瓦解校本协作与教师士气** [[George Lilley|乔治·利利]]（George Lilley）基于自 1980 年起在维多利亚州公立学校任教的纵向观察指出，2017 年推行 HITS 后，促进跨学科交流的校内年末示范课被取消，教师被迫按单一教案格式汇报，甚至在教材标题清晰、学生高度投入的情况下仅因未在黑板抄写学习目标而被判评估不合格，这种只盯未勾选条目的机制直接加剧了教师不满与离职潮（[[Argument_Lilley_2022_TeacherExpertise|Lilley, 2022, pp. 46, 48, 54–55]]）。
 
 > [!claim] [[Steen Nepper Larsen|Larsen, S. N.]]
