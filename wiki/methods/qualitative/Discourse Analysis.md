@@ -90,7 +90,7 @@ related_facts:
 confidence: medium
 status: draft
 created: 2026-07-22
-updated: 2026-11-19
+updated: 2026-12-08
 ---
 
 ---
@@ -201,3 +201,4 @@ updated: 2026-11-19
 > - [[Argument_King_2020_ECNUROE|King (2020)]] — 运用政策话语分析系统比对[[Forum on China-Africa Cooperation|中非合作论坛]]行动计划与教育部《[[Belt and Road Education Action Plan|推进共建“一带一路”教育行动]]》，剖析[[South-South Cooperation|南南合作]]框架下教育与人力资源开发话语由单向奖学金培训向全面能力合作与跨洲互联互通的演进机制。
 > - [[Argument_Xie_Li_Huang_2021_GEO|谢爱磊等 (2021)]] — 结合费尔克拉夫与科森话语权力理论，解构经合组织官方报告与媒体如何通过技术中立化话语将新自由主义权力关系自然化（p. 423）。
 > - [[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|Pasias and Roussakis (2009)]] — 运用政策话语分析解构[[EU|欧盟]] 1993 至 2007 年官方文本，揭示“[[Employability|就业能力]]”与“终身学习”如何被建构为新自由主义真理政制。（pp. 479–481, 484–486, 490–492）
+> - [[Argument_McKnight_2020_Discourse|McKnight and Whitburn (2020)]] — 从文化政治与女性主义视觉文化视角开展理论性话语分析，解构“可见的学习”隐喻背后的全景监控、男性凝视与能力主义排斥机制。（pp. 32–42）

@@ -62,15 +62,15 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-28
-updated: 2026-11-19
+updated: 2026-12-08
 ---
 
 ---
 
 > [!person-profile] 人物档案
 > - **身份位置** 美国当代批判教育社会学与课程理论泰斗级领军人物，威斯康星大学[[James Madison|麦迪逊]]分校（University of Wisconsin-Madison）课程与教学论以及教育政策研究系约翰·巴斯科姆（John Bascom）荣休讲席教授。
-> - **核心角色** [[Critical Pedagogy|批判教育学]]与意识形态课程批判的奠基者；率先系统揭示资本主义国家如何通过学校课程将阶级、种族与性别不平等合法化；深刻剖析从福特制向[[Post-Fordism|后福特制]]转型中劳动[[Cognitive Deskilling|去技能化]]与课程“技术控制逻辑”（Logic of Technical Control）的共谋机制。
-> - **代表贡献** 出版奠基性著作《意识形态与课程》（1979）、《教育与权力》（1982）、《[[Official Knowledge|官方知识]]》（1993）与《受教育的“正确”方式》（2001）；提出[[Curricular Form|课程形态]]技术控制与占有性个人主义（Possessive Individualism）建构命题（1982）；揭示由[[Neoliberalism|新自由主义]]、新保守主义、威权民粹主义和职业中产阶层组成的“右翼霸权联盟”。
+> - **核心角色** [[Critical Pedagogy|批判教育学]]与意识形态课程批判的开创者；率先系统揭示资本主义国家如何通过学校课程将阶级、种族与性别不平等合法化；深刻剖析从福特制向[[Post-Fordism|后福特制]]转型中劳动[[Cognitive Deskilling|去技能化]]与课程“技术控制逻辑”（Logic of Technical Control）的共谋机制。
+> - **代表贡献** 出版代表性著作《意识形态与课程》（1979）、《教育与权力》（1982）、《[[Official Knowledge|官方知识]]》（1993）与《受教育的“正确”方式》（2001）；提出[[Curricular Form|课程形态]]技术控制与占有性个人主义（Possessive Individualism）建构命题（1982）；揭示由[[Neoliberalism|新自由主义]]、新保守主义、威权民粹主义和职业中产阶层组成的“右翼霸权联盟”。
 
 > [!citation-card] [[Liliana Esther Olmos|奥尔莫斯]]与托雷斯论阿普尔的后福特制与课程技术控制
 > 劳动过程的变化与生产方式从福特制向后福特制模型的[[Paradigm|范式]]转型紧密相关，这种转型对劳动力的技能化与去技能化过程，以及课程中的技术控制逻辑产生了深远影响。[[Argument_Olmos_Torres_2009_StateTheories|(Apple, 1982; Olmos & Torres, 2009, p. 79)]]
@@ -105,13 +105,13 @@ updated: 2026-11-19
 
 ---
 
-> [!claim] 核心思想
-> 阿普尔的核心思想在于**彻底解构[[Official Knowledge|官方知识]]的中立假象，揭示课程不仅是权力的分配装置，更是资本积累与国家统识博弈的政治产物**。他断言，在福特制向[[Post-Fordism|后福特制]]的[[Paradigm|范式]]转型中，资本主义国家为了培养顺应弹性资本积累的劳动力，必然引入课程形态的技术控制逻辑——将知识原子化、模块化和技能包化，通过标准测试与责任追究制剥夺教师与学生的批判空间；教育研究者与行动者的根本任务，在于联合工会与底层民众夺回课程民主权，将学校转化为捍卫人类尊严的抵抗阵地。
-
-> [!citation-card] 后福特制劳动转型与课程形态的技术控制
-> 伴随资本主义生产方式向后福特制模型的范式转型，学校课程形态越来越屈从于工业生产中的技术控制逻辑。通过推行高度预先编制、按步考核的模块化技能单元，资本主义国家一方面对劳动力进行灵活的[[Cognitive Deskilling|去技能化]]与再技能化改造，另一方面将受教育者塑造为追求功利竞争、沉溺于消费选择的“占有性个人”。[[Argument_Olmos_Torres_2009_StateTheories|(Apple, 1982; Olmos & Torres, 2009, p. 79)]]
+> [!person-thesis] 主张一｜[[Official Knowledge|官方知识]]受制于[[Post-Fordism|后福特制]]劳动过程与课程技术控制逻辑，具有鲜明的政治属性
+> 阿普尔解构了[[Official Knowledge|官方知识]]的中立假象，揭示课程不仅是权力的分配装置，更是资本积累与国家统识博弈的政治产物。在福特制向[[Post-Fordism|后福特制]]的[[Paradigm|范式]]转型中，资本主义国家为了培养顺应弹性资本积累的劳动力，引入课程形态的技术控制逻辑——将知识原子化、模块化和技能包化，通过标准测试与责任追究制剥夺教师与学生的批判空间；教育研究者与行动者的任务在于联合工会与基层民众夺回课程民主权，将学校转化为捍卫人类尊严的抵抗阵地。[[Argument_Olmos_Torres_2009_StateTheories|(Apple, 1982; Olmos & Torres, 2009, p. 79)]]
 >
-> *Changes in the labor process relate to the move away from a mode of production defined as the transformation of Fordism to a post-Fordist model (with implications for the process of skilling and deskilling of the labor force and the logic of technical control in curriculum) (Apple, 1982).*
+> > [!thesis-quote] 奥尔莫斯与托雷斯转述阿普尔论后福特制与课程技术控制
+> > 伴随资本主义生产方式向后福特制模型的范式转型，学校课程形态越来越屈从于工业生产中的技术控制逻辑。通过推行高度预先编制、按步考核的模块化技能单元，资本主义国家一方面对劳动力进行灵活的[[Cognitive Deskilling|去技能化]]与再技能化改造，另一方面将受教育者塑造为追求功利竞争、沉溺于消费选择的“占有性个人”。[[Argument_Olmos_Torres_2009_StateTheories|(Apple, 1982; Olmos & Torres, 2009, p. 79)]]
+> >
+> > *Changes in the labor process relate to the move away from a mode of production defined as the transformation of Fordism to a post-Fordist model (with implications for the process of skilling and deskilling of the labor force and the logic of technical control in curriculum) (Apple, 1982).*
 
 ---
 
@@ -123,7 +123,7 @@ updated: 2026-11-19
 ---
 
 > [!person-network] 关系网络
-> - **学术合作者** [[Carlos Alberto Torres]] — 长期学术同盟，共同探讨拉美与北美教育政治社会学、[[Critical Pedagogy|批判教育学]]与新自由主义全球化批判。
+> - **主要合作学者** [[Carlos Alberto Torres]] — 长期学术同盟，共同探讨拉美与北美教育政治社会学、[[Critical Pedagogy|批判教育学]]与新自由主义全球化批判。
 > - **理论同盟** [[Martin Carnoy]] — 共同奠定美国战后教育批判政治经济学与国家再生产理论格局。
 > - **理论同盟** [[Stephen Ball]] — 在大西洋两岸共同开创教育市场化作为阶级策略的深度社会学批判。
 > - **思想引路人** [[Paulo Freire]] — 深度吸纳弗莱雷关于[[Politicity of Education|教育的政治性]]与被压迫者解放传统。

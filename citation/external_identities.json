@@ -217,14 +217,6 @@
       ],
       "title": ""
     },
-    "AMA, 2017": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md"
-      ],
-      "title": ""
-    },
     "AMI, 1966": {
       "doi": "",
       "isbn": "",
@@ -271,7 +263,7 @@
       "seen_in": [
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md"
       ],
-      "title": ""
+      "title": "Publication manual of the American Psychological Association (6th ed.)"
     },
     "APA, 2020": {
       "doi": "",
@@ -3810,6 +3802,14 @@
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch05.md"
       ],
       "title": ""
+    },
+    "American Medical Association, 2017": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md"
+      ],
+      "title": "CPT (Current Procedural Terminology)"
     },
     "American Psychological Association, 1973": {
       "doi": "",
@@ -7454,7 +7454,7 @@
       "seen_in": [
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md"
       ],
-      "title": ""
+      "title": "The promise and problems of meta-analysis"
     },
     "Baildon & Ong, 2022": {
       "doi": "",
@@ -24798,7 +24798,7 @@
         "wiki/arguments/journal-articles/British Educational Research Journal/Argument_Wrigley_2018_BERJ.md",
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md"
       ],
-      "title": ""
+      "title": "It’s the effect size, stupid. What effect size is and why it is important"
     },
     "Coe, 2004": {
       "doi": "https://doi.org/10.1080/09500790408668305",
@@ -37564,14 +37564,6 @@
       ],
       "title": ""
     },
-    "FAA, 2016": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md"
-      ],
-      "title": ""
-    },
     "FAZ, 1998": {
       "doi": "",
       "isbn": "",
@@ -38370,6 +38362,14 @@
         "wiki/concepts/political-economy-geopolitics/Printer-Journalist.md"
       ],
       "title": ""
+    },
+    "Federal Aviation Administration, 2016": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md"
+      ],
+      "title": "Airplane flying handbook"
     },
     "Federica Malfatti, 2025": {
       "doi": "",
@@ -45263,6 +45263,7 @@
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch17.md",
         "wiki/arguments/journal-articles/Journal of Formative Design in Learning/Argument_Handley_2021_JFDL.md",
         "wiki/arguments/journal-articles/Review of Education/Argument_Higgins_2016_ROE.md",
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md",
         "wiki/methods/quantitative/Meta-analysis.md",
         "wiki/persons/us/Gene Glass.md"
       ],
@@ -46370,7 +46371,8 @@
       "doi": "https://doi.org/10.1080/01425692.2018.1443432",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md"
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md",
+        "wiki/facts/uk/Grammar School.md"
       ],
       "title": "Grammar schools in England: A new analysis of social segregation and academic outcomes"
     },
@@ -51972,6 +51974,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Education & Social Policy/Argument_Blass_2020_JESP.md",
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md",
         "wiki/concepts/instruction-pedagogy/Teacher as Activator.md",
         "wiki/concepts/instruction-pedagogy/Visible Learning.md",
         "wiki/concepts/learning-science-cognitive-science/Spaced Practice.md",
@@ -52063,7 +52066,7 @@
       "seen_in": [
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md"
       ],
-      "title": ""
+      "title": "10 mindframes for visible learning: Teaching for success"
     },
     "Hattie et al., 1996": {
       "doi": "",
@@ -58828,7 +58831,6 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md",
         "wiki/methods/quantitative/Omega-Squared.md"
       ],
       "title": ""
@@ -67931,7 +67933,8 @@
       "doi": "https://doi.org/10.1080/07853890.2018.1453233",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md"
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md",
+        "wiki/facts/uk/Grammar School.md"
       ],
       "title": "Why all randomised controlled trials produce biased results"
     },
@@ -80987,7 +80990,7 @@
         "wiki/concepts/instruction-pedagogy/Critiques of Visible Learning.md",
         "wiki/methods/quantitative/Effect Size Conversion.md"
       ],
-      "title": ""
+      "title": "A common language effect size statistic"
     },
     "McGregor, 2013": {
       "doi": "",
@@ -88582,6 +88585,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "Preventing a summer slide in reading – the effects of a summer school"
+    },
+    "Nick Gibb, 2017": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/facts/uk/Grammar School.md"
+      ],
+      "title": ""
     },
     "Nick Tilley, 1997": {
       "doi": "",
@@ -101878,14 +101889,6 @@
       ],
       "title": ""
     },
-    "Robert Rosenthal, 1979": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md"
-      ],
-      "title": ""
-    },
     "Robert Slavin, 1978": {
       "doi": "",
       "isbn": "",
@@ -103352,7 +103355,7 @@
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md",
         "wiki/methods/quantitative/Fail-Safe N.md"
       ],
-      "title": ""
+      "title": "The file-drawer problem revisited"
     },
     "Rosenblat et al., 2014": {
       "doi": "",
@@ -103440,11 +103443,12 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Computers in Human Behavior Reports/Argument_Liu_2026_CHBR.md",
         "wiki/arguments/journal-articles/Science/Argument_Fortunato_2018_Science.md",
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md",
         "wiki/methods/quantitative/Fail-Safe N.md",
         "wiki/methods/quantitative/Meta-analysis.md",
         "wiki/methods/quantitative/Meta-meta-analysis.md"
       ],
-      "title": ""
+      "title": "The file drawer problem and tolerance for null results"
     },
     "Rosenthal, 1991": {
       "doi": "",
@@ -117442,7 +117446,7 @@
       "seen_in": [
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md"
       ],
-      "title": ""
+      "title": "Getting off the “gold standard”: Randomized controlled trials and education research"
     },
     "Sum & Jessop, 2013": {
       "doi": "",
@@ -121717,7 +121721,7 @@
         "wiki/concepts/instruction-pedagogy/Critiques of Visible Learning.md",
         "wiki/methods/quantitative/Common Language Effect Size.md"
       ],
-      "title": ""
+      "title": "Kan vi stole på statistikkbruken i utdanningsforskinga? [Can we rely on the use of statistics in education research?]"
     },
     "Topping, 2004": {
       "datasets": [

@@ -87,9 +87,9 @@ related_instruments:
   - "[[EMMIE Framework]]"
   - "[[EEF Padlock Security Rating]]"
 confidence: high
-status: draft
+status: active
 created: 2026-05-01
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
@@ -233,6 +233,7 @@ updated: 2026-12-07
 > [!critique] 外部批评与结构性盲区
 > - **内阁办公室官方治理模型遗漏外层系统的结构性盲区** 官方治理模型（Cabinet Office, 2018）完全遗漏了对外部非证据大系统（政治博弈、高利害督导、短期财政周期）的刻画，暴露出顶层设计的理论盲区与自闭倾向。[[Argument_Gough_2022_EvidenceOnEIPP\|(Gough et al., 2022, p. 151)]]
 > - **中介机构的自我循证赤字与终极因果评估缺失** 绝大多数有效性中心长期停留在监测会议场次或网页点击量等浅层过程指标，极少对其干预活动对最终受益人（学童学业与身心福祉）的实际因果影响开展严肃检验；中介自身在倡导他人循证的同时，自身实践却陷入自我循证赤字。[[Argument_Gough_2022_EvidenceOnEIPP\|(Gough et al., 2022, pp. 147, 156–157)]]
+> - **抽象实验方法的跨界迁移与官僚委托便利性** 源自心理学的实验证据模型相对简明且抽象，使决策者无需深厚的领域专属知识即可在医疗健康、金融与教育等部门之间快速迁移，促成了有效性中心网络的跨界扩张；在中央集权官僚体制下，此类基于事前协议与简化效应量的机构降低了高层主权者审查一线与专家的监督成本，却容易牺牲与一线复杂情境的实质关联性。[[Argument_Cowen_2019_ERE|(Cowen, 2019)]]
 
 > [!warning] 实施局限与现实张力
 > - **与教育标准局（[[Ofsted]]）高利害督导的机制冲突** 政府机构（尤其是 Ofsted）有时支持了与 EEF 证据相矛盾的教学实践（如[[Learning Styles|学习风格]]理论），且学校管理层首要关注应对督导达标，使循证建议面临被边缘化排斥的风险。[[Argument_Cowen_2015_CHESS\|(Cowen et al., 2015, pp. 37–38)]]; [[Argument_Gough_2022_EvidenceOnEIPP\|(Gough et al., 2022, pp. 150–151)]]
@@ -251,6 +252,7 @@ updated: 2026-12-07
 > - [[Argument_Cowen_2015_CHESS\|Cowen et al. (2015)]] — 评估英国有效性网络与[[Education Endowment Foundation\|教育捐赠基金会]]（EEF）的早期实施成效，系统剖析工具包的呈现机制、平均[[Effect Size\|效应量]]变异、地方情境适应性及与 [[Ofsted]] 督导指标的制度冲突。
 > - [[Argument_Gough_2022_EvidenceOnEIPP\|Gough et al. (2022)]] — 深入调研英国 9 大有效性中心与国际 15 个证据门户，提炼出中介自我循证五大支柱、需求拉动生态模型、外层大系统阻抗及三层递进评估架构，系统批判顶层官方治理模型的结构性盲区。
 > - [[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald and Nevill (2021)]] — 阐述英国教育有效性中心（EEF）作为国家有效性网络旗舰成员的运行机制，系统复盘其在 2500 亿英镑公共支出网络中推进学校因果试验、[[EEF Padlock Security Rating\|挂锁安全评级]]与工具包决策转化的实践经验。
+> - [[Argument_Cowen_2019_ERE|Cowen (2019)]] — 从图洛克官僚制模型分析有效性中心网络兴起的跨界扩散动力，指出抽象实验方法虽满足中央集权监督与跨部门迁移需要，却与一线实践需求存在张力。
 
 ---
 

@@ -54,8 +54,6 @@
     "AITSL (2021)": "AITSL, 2021",
     "AITSL, 2017": "AITSL, 2017",
     "AITSL, 2021": "AITSL, 2021",
-    "AMA (2017)": "AMA, 2017",
-    "AMA, 2017": "AMA, 2017",
     "AMI (1966)": "AMI, 1966",
     "AMI, 1966": "AMI, 1966",
     "AMRC (2025)": "AMRC, 2025",
@@ -889,6 +887,8 @@
     "American Council on Education, 2019": "American Council on Education, 2019",
     "American Educational Research Association (2000)": "American Educational Research Association, 2000",
     "American Educational Research Association, 2000": "American Educational Research Association, 2000",
+    "American Medical Association (2017)": "American Medical Association, 2017",
+    "American Medical Association, 2017": "American Medical Association, 2017",
     "American Psychological Association (1973)": "American Psychological Association, 1973",
     "American Psychological Association (2002)": "American Psychological Association, 2002",
     "American Psychological Association (2016)": "American Psychological Association, 2016",
@@ -8579,8 +8579,6 @@
     "F. N., 1986": "F. N., 1986",
     "F. R. Sagasti (1976)": "F. R. Sagasti, 1976",
     "F. R. Sagasti, 1976": "F. R. Sagasti, 1976",
-    "FAA (2016)": "FAA, 2016",
-    "FAA, 2016": "FAA, 2016",
     "FAZ (1998)": "FAZ, 1998",
     "FAZ, 1998": "FAZ, 1998",
     "FFT Education Datalab (2018)": "FFT Education Datalab, 2018",
@@ -8760,6 +8758,8 @@
     "Feather, 1989": "Feather, 1989",
     "Febvre & Martin (1976)": "Febvre & Martin, 1976",
     "Febvre & Martin, 1976": "Febvre & Martin, 1976",
+    "Federal Aviation Administration (2016)": "Federal Aviation Administration, 2016",
+    "Federal Aviation Administration, 2016": "Federal Aviation Administration, 2016",
     "Federica Malfatti (2025)": "Federica Malfatti, 2025",
     "Federica Malfatti, 2025": "Federica Malfatti, 2025",
     "Fedewa & Ahn (2011)": "Fedewa & Ahn, 2011",
@@ -20209,6 +20209,8 @@
     "Nicholson (2019)": "Nicholson, 2019",
     "Nicholson, 1906": "Nicholson, 1906",
     "Nicholson, 2019": "Nicholson, 2019",
+    "Nick Gibb (2017)": "Nick Gibb, 2017",
+    "Nick Gibb, 2017": "Nick Gibb, 2017",
     "Nick Tilley (1997)": "Nick Tilley, 1997",
     "Nick Tilley, 1997": "Nick Tilley, 1997",
     "Nickerson (2003)": "Nickerson, 2003",
@@ -23240,8 +23242,6 @@
     "Robert Putnam (2000)": "Robert Putnam, 2000",
     "Robert Putnam, 1988": "Robert Putnam, 1988",
     "Robert Putnam, 2000": "Robert Putnam, 2000",
-    "Robert Rosenthal (1979)": "Robert Rosenthal, 1979",
-    "Robert Rosenthal, 1979": "Robert Rosenthal, 1979",
     "Robert Slavin (1978)": "Robert Slavin, 1978",
     "Robert Slavin (1986)": "Robert Slavin, 1986",
     "Robert Slavin (2014)": "Robert Slavin, 2014",
@@ -32154,21 +32154,6 @@
       ],
       "title": ""
     },
-    "AMA, 2017": {
-      "aliases": [
-        "AMA, 2017",
-        "AMA (2017)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "AMA, 2017"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md"
-      ],
-      "title": ""
-    },
     "AMI, 1966": {
       "aliases": [
         "AMI, 1966",
@@ -38175,6 +38160,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch05.md"
+      ],
+      "title": ""
+    },
+    "American Medical Association, 2017": {
+      "aliases": [
+        "American Medical Association, 2017",
+        "American Medical Association (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "American Medical Association, 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md"
       ],
       "title": ""
     },
@@ -94977,21 +94977,6 @@
       ],
       "title": ""
     },
-    "FAA, 2016": {
-      "aliases": [
-        "FAA, 2016",
-        "FAA (2016)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "FAA, 2016"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md"
-      ],
-      "title": ""
-    },
     "FAZ, 1998": {
       "aliases": [
         "FAZ, 1998",
@@ -96317,6 +96302,21 @@
         "wiki/arguments/books/Anderson_2016_Verso/Argument_Anderson_2016_Verso_Ch03.md",
         "wiki/concepts/political-economy-geopolitics/Print-Capitalism.md",
         "wiki/concepts/political-economy-geopolitics/Printer-Journalist.md"
+      ],
+      "title": ""
+    },
+    "Federal Aviation Administration, 2016": {
+      "aliases": [
+        "Federal Aviation Administration, 2016",
+        "Federal Aviation Administration (2016)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Federal Aviation Administration, 2016"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md"
       ],
       "title": ""
     },
@@ -107824,6 +107824,7 @@
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch17.md",
         "wiki/arguments/journal-articles/Journal of Formative Design in Learning/Argument_Handley_2021_JFDL.md",
         "wiki/arguments/journal-articles/Review of Education/Argument_Higgins_2016_ROE.md",
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md",
         "wiki/methods/quantitative/Meta-analysis.md",
         "wiki/persons/us/Gene Glass.md"
       ],
@@ -109681,7 +109682,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md"
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md",
+        "wiki/facts/uk/Grammar School.md"
       ],
       "title": "Grammar schools in England: A new analysis of social segregation and academic outcomes"
     },
@@ -119042,6 +119044,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Education & Social Policy/Argument_Blass_2020_JESP.md",
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md",
         "wiki/concepts/instruction-pedagogy/Teacher as Activator.md",
         "wiki/concepts/instruction-pedagogy/Visible Learning.md",
         "wiki/concepts/learning-science-cognitive-science/Spaced Practice.md",
@@ -130608,7 +130611,6 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md",
         "wiki/methods/quantitative/Omega-Squared.md"
       ],
       "title": ""
@@ -145723,7 +145725,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md"
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md",
+        "wiki/facts/uk/Grammar School.md"
       ],
       "title": "Why all randomised controlled trials produce biased results"
     },
@@ -180117,6 +180120,21 @@
       "seen_in": [],
       "title": "Preventing a summer slide in reading – the effects of a summer school"
     },
+    "Nick Gibb, 2017": {
+      "aliases": [
+        "Nick Gibb, 2017",
+        "Nick Gibb (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Nick Gibb, 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/facts/uk/Grammar School.md"
+      ],
+      "title": ""
+    },
     "Nick Tilley, 1997": {
       "aliases": [
         "Nick Tilley, 1997",
@@ -202519,21 +202537,6 @@
       ],
       "title": ""
     },
-    "Robert Rosenthal, 1979": {
-      "aliases": [
-        "Robert Rosenthal, 1979",
-        "Robert Rosenthal (1979)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Robert Rosenthal, 1979"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md"
-      ],
-      "title": ""
-    },
     "Robert Slavin, 1978": {
       "aliases": [
         "Robert Slavin, 1978",
@@ -205118,6 +205121,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Computers in Human Behavior Reports/Argument_Liu_2026_CHBR.md",
         "wiki/arguments/journal-articles/Science/Argument_Fortunato_2018_Science.md",
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md",
         "wiki/methods/quantitative/Fail-Safe N.md",
         "wiki/methods/quantitative/Meta-analysis.md",
         "wiki/methods/quantitative/Meta-meta-analysis.md"
