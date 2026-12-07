@@ -164,13 +164,13 @@ updated: 2026-12-08
 > > [!metax-ma]- 7 项
 > > | ref | var | k | n | m | d | e |
 > > | --- | --- | --- | --- | --- | --- | --- |
-> > | Lee and Genovese (1988) | Spaced vs. massed practice | 52 | NA | 52 | 0.96 |  |
-> > | Donovan and Radosevich (1999) | Spaced vs. massed practice | 63 | NA | 112 | 0.46 |  |
+> > | Lee & Genovese (1988) | Spaced vs. massed practice | 52 | NA | 52 | 0.96 |  |
+> > | Donovan & Radosevich (1999) | Spaced vs. massed practice | 63 | NA | 112 | 0.46 |  |
 > > | Janiszewski et al. (2003) | Spaced vs. massed practice | 61 | NA | 484 | 0.72 |  |
-> > | Hattie and Donoghue (2016) | Distributed practice | 150 | 152,952 | 150 | 0.85 |  |
+> > | Hattie & Donoghue (2016) | Distributed practice | 150 | 152,952 | 150 | 0.85 |  |
 > > | Cepeda et al. (2009) | Spaced vs. massed practice | 184 | 14,811 | 317 | 0.27 |  |
 > > | Latimer et al. (2021) | Spaced vs. massed retrieval | 39 | NA | 39 | 1.01 |  |
-> > | Kim and Webb (2022) | Spaced in L2 learning | 37 | NA | 48 | 0.58 |  |
+> > | Kim & Webb (2022) | Spaced in L2 learning | 37 | NA | 48 | 0.58 |  |
 
 > [!empirical-divider]
 

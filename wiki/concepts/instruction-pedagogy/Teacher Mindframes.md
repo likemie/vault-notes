@@ -41,7 +41,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-08
 ---
 
 ---
@@ -83,6 +83,7 @@ updated: 2026-12-05
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Zierer_2015_KAS|Zierer (2015)]] — 将“关键在于教师的态度与心智框架”确立为《[[Visible Learning|可见的学习]]》第三条核心要义，阐释哈蒂九项 mindframes、导演型教师角色及“知晓你的影响”循证自助原则（pp. 7, 22–25）。
+> - [[Argument_Hattie_Hamilton_2020_AsGoodAsGold|Hattie and Hamilton (2020a)]] — 指出人类固有的 15 类[[Cognitive Bias|认知偏误]]构成教师发展“知晓自身影响”心智框架的主要心理障碍（p. 6）。
 
 ---
 

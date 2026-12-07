@@ -81,7 +81,7 @@ related_arguments:
   - "[[Argument_Terhart_2014_HolyGrail]]"
   - "[[Argument_Morgan_Shahjahan_2014_CE]]"
 created: 2026-08-26
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
@@ -235,3 +235,4 @@ updated: 2026-12-07
 > - [[Argument_Morgan_Shahjahan_2014_CE|Morgan and Shahjahan (2014, p. 199)]] — 揭示经合组织发起 [[OECD AHELO Project|AHELO]] 高教测评项目时，以增值评价（learning gain）作为批判商业排名的核心武器，声称唯有测量教学增值才能提供客观中立的跨国高校质量数据。
 > - [[Argument_Serpell_2020_EducPsychol|Serpell (2020)]] — 援引 Raudenbush (2015) 剖析[[Value-Added Model|增值评价模型]]（VAM）在宏观政策应用中的局限，揭示微观[[Technical Rationality|技术理性]]与宏观学校治理生态之间的深层张力。
 > - [[Argument_Terhart_2014_HolyGrail|Terhart (2014)]] — 述评田纳西增值系统（TVAAS）基于纵向增值评价追踪教师效应累积差异的实证逻辑及其统计方差边界。
+> - [[Argument_Hattie_Hamilton_2020_AsGoodAsGold|Hattie and Hamilton (2020a)]] — 论证高利害测评唯有控制起点差异并追踪从起点到终点的学业增值，方能避免将起点高但增值微弱的教学误判为高效（p. 16）。

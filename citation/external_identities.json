@@ -5400,9 +5400,10 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md",
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_AsGoodAsGold.md"
       ],
-      "title": ""
+      "title": "The IKEA effect: When labor leads to love"
     },
     "Aries & Seider, 2005": {
       "doi": "10.1007/s11133-005-8366-1",
@@ -5445,9 +5446,10 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md",
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_AsGoodAsGold.md"
       ],
-      "title": ""
+      "title": "The psychology of sunk cost"
     },
     "Arksey & Knight, 1999": {
       "doi": "",
@@ -6461,7 +6463,7 @@
       "seen_in": [
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_AsGoodAsGold.md"
       ],
-      "title": ""
+      "title": "Schools Australia"
     },
     "Australian Curriculum Assessment & Reporting Authority, 2018": {
       "doi": "",
@@ -12916,7 +12918,7 @@
         "wiki/concepts/educational-psychology/Cognitive Bias.md",
         "wiki/facts/us/Measures of Effective Teaching Project.md"
       ],
-      "title": ""
+      "title": "Ensuring fair and reliable measures of effective teaching: Culminating findings from the MET project's three-year study"
     },
     "Billig & Good, 2013": {
       "doi": "",
@@ -21891,6 +21893,14 @@
       ],
       "title": ""
     },
+    "Chalmers, 1996": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md"
+      ],
+      "title": ""
+    },
     "Chamberlain, 1969": {
       "doi": "",
       "isbn": "",
@@ -23899,9 +23909,10 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md",
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_AsGoodAsGold.md"
       ],
-      "title": ""
+      "title": "National income, income inequality, and the importance of schools: A hierarchical cross-national comparison"
     },
     "Chung et al., 2018": {
       "datasets": [
@@ -30553,6 +30564,14 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/educational-technology/Presence.md"
+      ],
+      "title": ""
+    },
+    "Dennett, 1991": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md"
       ],
       "title": ""
     },
@@ -38913,6 +38932,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md",
         "wiki/concepts/educational-philosophy/Cargo Cult Science.md",
         "wiki/concepts/educational-philosophy/Scientism.md",
         "wiki/concepts/teacher-education/Teacher Professional Agency.md"
@@ -42358,9 +42378,10 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md",
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_AsGoodAsGold.md"
       ],
-      "title": ""
+      "title": "The origins of political order: From prehuman times to the French Revolution"
     },
     "Fukuyama, 2015": {
       "doi": "",
@@ -42393,7 +42414,7 @@
       "seen_in": [
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_AsGoodAsGold.md"
       ],
-      "title": ""
+      "title": "The meaning of educational change"
     },
     "Fullan, 2007": {
       "doi": "",
@@ -42880,9 +42901,10 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md",
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_AsGoodAsGold.md"
       ],
-      "title": ""
+      "title": "The \"Ostrich Effect\" and the relationship between the liquidity and the yields of financial assets"
     },
     "Galanakis, 2006": {
       "doi": "",
@@ -43977,6 +43999,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md",
         "wiki/concepts/research-methodology/Critique of Meta-meta-analysis.md",
         "wiki/persons/us/Robert Marzano.md"
       ],
@@ -44587,9 +44610,10 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md",
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_AsGoodAsGold.md"
       ],
-      "title": ""
+      "title": "Exaggerated versus representative exemplification in news reports: Perception of issues and personal consequences"
     },
     "Gibson et al., 1968": {
       "doi": "",
@@ -45349,7 +45373,7 @@
         "wiki/methods/quantitative/Meta-analysis.md",
         "wiki/persons/us/Gene Glass.md"
       ],
-      "title": ""
+      "title": "Meta-analysis in social research"
     },
     "Glass, 1976": {
       "doi": "https://doi.org/10.3102/0013189X005010003",
@@ -47270,7 +47294,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/New Zealand Journal of Educational Studies/Argument_Snook_2010_NZJES.md"
+        "wiki/arguments/journal-articles/New Zealand Journal of Educational Studies/Argument_Snook_2010_NZJES.md",
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md"
       ],
       "title": ""
     },
@@ -52084,6 +52109,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Education & Social Policy/Argument_Blass_2020_JESP.md",
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md",
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md",
         "wiki/concepts/instruction-pedagogy/Teacher as Activator.md",
         "wiki/concepts/instruction-pedagogy/Visible Learning.md",
@@ -52145,6 +52171,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Nordic Psychology/Argument_Nielsen_2021_NordPsych.md",
         "wiki/arguments/journal-articles/Review of Education/Argument_Hogan_2013_ROE.md",
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md",
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_AsGoodAsGold.md",
         "wiki/concepts/competency-and-assessment/Proxies for Learning.md",
         "wiki/concepts/instruction-pedagogy/Feedback.md",
@@ -53755,6 +53782,14 @@
         "wiki/concepts/political-economy-geopolitics/Epistemic Community.md",
         "wiki/persons/australia/Bob Lingard.md",
         "wiki/persons/australia/Fazal Rizvi.md"
+      ],
+      "title": ""
+    },
+    "Henry et al., 2011": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md"
       ],
       "title": ""
     },
@@ -58247,6 +58282,14 @@
       ],
       "title": ""
     },
+    "Institute for Statistics, 2013": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md"
+      ],
+      "title": ""
+    },
     "IntHout et al., 2014": {
       "doi": "",
       "isbn": "",
@@ -62361,10 +62404,11 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md",
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_AsGoodAsGold.md",
         "wiki/concepts/educational-psychology/Cognitive Bias.md"
       ],
-      "title": ""
+      "title": "Thinking, fast and slow"
     },
     "Kai Hammermeister, 2002": {
       "doi": "",
@@ -76841,6 +76885,14 @@
       ],
       "title": ""
     },
+    "MET, 2013": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md"
+      ],
+      "title": ""
+    },
     "MEXT, 2004": {
       "doi": "",
       "isbn": "",
@@ -79636,6 +79688,14 @@
       "seen_in": [
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_AsGoodAsGold.md"
       ],
+      "title": "The psychology of science: A reconnaissance"
+    },
+    "Maslow, 1996": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md"
+      ],
       "title": ""
     },
     "Mason & Otero, 2021": {
@@ -81067,9 +81127,10 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md",
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_AsGoodAsGold.md"
       ],
-      "title": ""
+      "title": "How good is Australian school education?"
     },
     "McGee & Lomax, 1990": {
       "doi": "",
@@ -81983,9 +82044,10 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md",
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_AsGoodAsGold.md"
       ],
-      "title": ""
+      "title": "Effects of poll reports on voter preferences"
     },
     "Mehrens & Kaminski, 1989": {
       "doi": "",
@@ -83178,6 +83240,14 @@
       ],
       "title": ""
     },
+    "Michael Scriven, 1967": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md"
+      ],
+      "title": ""
+    },
     "Michael Spence, 1973": {
       "doi": "",
       "isbn": "",
@@ -83517,10 +83587,11 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch05.md",
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md",
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_AsGoodAsGold.md",
         "wiki/concepts/research-methodology/Informed Consent.md"
       ],
-      "title": ""
+      "title": "Behavioral study of obedience"
     },
     "Milgram, 1974": {
       "doi": "",
@@ -88785,9 +88856,10 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md",
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_AsGoodAsGold.md"
       ],
-      "title": ""
+      "title": "Confirmation bias: A ubiquitous phenomenon in many guises"
     },
     "Nickerson, 2003": {
       "datasets": [
@@ -89102,13 +89174,21 @@
       ],
       "title": ""
     },
+    "Nisbett & Timothy, 1977": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md"
+      ],
+      "title": ""
+    },
     "Nisbett & Wilson, 1977": {
       "doi": "",
       "isbn": "",
       "seen_in": [
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_AsGoodAsGold.md"
       ],
-      "title": ""
+      "title": "The halo effect: Evidence for unconscious alteration of judgments"
     },
     "Nisbett, 2003": {
       "doi": "",
@@ -89892,6 +89972,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/New Zealand Journal of Educational Studies/Argument_Snook_2010_NZJES.md",
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md",
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_AsGoodAsGold.md",
         "wiki/concepts/research-methodology/Critique of Meta-analysis.md"
       ],
       "title": ""
@@ -91137,9 +91219,10 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md",
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_AsGoodAsGold.md"
       ],
-      "title": ""
+      "title": "Twenty outstanding primary schools excelling against the odds"
     },
     "Ofsted, 2010": {
       "doi": "",
@@ -93447,9 +93530,10 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md",
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_AsGoodAsGold.md"
       ],
-      "title": ""
+      "title": "Parkinson's law, or the pursuit of progress"
     },
     "Parlett & Hamilton, 1976": {
       "doi": "",
@@ -94752,9 +94836,11 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_AsGoodAsGold.md"
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md",
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_AsGoodAsGold.md",
+        "wiki/concepts/instruction-pedagogy/Visible Learning.md"
       ],
-      "title": ""
+      "title": "The emperor's new mind: Concerning computers, minds, and the laws of physics"
     },
     "Penuel et al., 2002": {
       "datasets": [
@@ -96320,7 +96406,7 @@
       "seen_in": [
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_AsGoodAsGold.md"
       ],
-      "title": ""
+      "title": "Distant search, narrow attention: How crowding alters organizations' filtering of suggestions in crowdsourcing"
     },
     "Pigott et al., 2013": {
       "doi": "",
@@ -97830,7 +97916,7 @@
       "seen_in": [
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_AsGoodAsGold.md"
       ],
-      "title": ""
+      "title": "Mystery customer research: Cognitive processes affecting accuracy"
     },
     "Preston, 2007": {
       "datasets": [
@@ -102891,9 +102977,9 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_AsGoodAsGold.md"
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md"
       ],
-      "title": ""
+      "title": "The emperor's new mind: Concerning computers, minds, and the laws of physics"
     },
     "Roger Scruton, 2000": {
       "doi": "",
@@ -105490,9 +105576,10 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md",
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_AsGoodAsGold.md"
       ],
-      "title": ""
+      "title": "Bias in analytic research"
     },
     "Sacrifice, 2012": {
       "doi": "",
@@ -109332,6 +109419,14 @@
       "seen_in": [],
       "title": "Evaluations of After-School Programs: A Meta-Evaluation of Methodologies and Narrative Synthesis of Findings"
     },
+    "Scriven, 1967": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md"
+      ],
+      "title": ""
+    },
     "Scriven, 1994": {
       "doi": "",
       "isbn": "",
@@ -109400,6 +109495,14 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch31.md"
+      ],
+      "title": ""
+    },
+    "Searle, 1997": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md"
       ],
       "title": ""
     },
@@ -110300,6 +110403,14 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/sociology-of-education/Falling Standards Template.md"
+      ],
+      "title": ""
+    },
+    "Shanahan, 2015": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md"
       ],
       "title": ""
     },
@@ -123564,17 +123675,19 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md",
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_AsGoodAsGold.md"
       ],
-      "title": ""
+      "title": "Judgment under uncertainty: Heuristics and biases"
     },
     "Tversky, 1985": {
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md",
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_AsGoodAsGold.md"
       ],
-      "title": ""
+      "title": "The hot hand in basketball: On the misperception of random sequences"
     },
     "Twemlow, 2001": {
       "datasets": [
@@ -123780,7 +123893,7 @@
       "seen_in": [
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_AsGoodAsGold.md"
       ],
-      "title": ""
+      "title": "School and college performance tables"
     },
     "U.S. Congress, 2001": {
       "doi": "",
@@ -123840,7 +123953,7 @@
       "seen_in": [
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_AsGoodAsGold.md"
       ],
-      "title": ""
+      "title": "Digest for education statistics: 2016"
     },
     "UC Santa Cruz, 2010": {
       "doi": "",
@@ -123965,7 +124078,7 @@
       "seen_in": [
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_AsGoodAsGold.md"
       ],
-      "title": ""
+      "title": "Data for the Sustainable Development Goals"
     },
     "UNESCO International José Martí Prize, 2009": {
       "doi": "",
@@ -124045,9 +124158,10 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md",
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_AsGoodAsGold.md"
       ],
-      "title": ""
+      "title": "Teaching and learning: Achieving quality for all"
     },
     "UPCRC, 2008": {
       "doi": "",
@@ -130047,6 +130161,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md",
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md",
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_AsGoodAsGold.md"
       ],
       "title": "Why teaching will never be a research based profession"
@@ -130490,7 +130605,7 @@
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_AsGoodAsGold.md",
         "wiki/concepts/educational-psychology/Cognitive Bias.md"
       ],
-      "title": ""
+      "title": "When can you trust the experts? How to tell good science from bad in education"
     },
     "Willingham, 2018": {
       "doi": "",
@@ -131017,6 +131132,14 @@
       "seen_in": [
         "wiki/concepts/educational-leadership-administration/Neo-Taylorism.md",
         "wiki/concepts/instruction-pedagogy/Feedback.md"
+      ],
+      "title": ""
+    },
+    "Wittgenstein, 1953": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md"
       ],
       "title": ""
     },
@@ -131715,9 +131838,10 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md",
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_AsGoodAsGold.md"
       ],
-      "title": ""
+      "title": "World Development Indicators Database"
     },
     "World Bank, 2018": {
       "doi": "",
@@ -137620,14 +137744,6 @@
       ],
       "title": ""
     },
-    "整合, 2013": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_AsGoodAsGold.md"
-      ],
-      "title": ""
-    },
     "文东茅, 2005": {
       "doi": "",
       "isbn": "",
@@ -137641,6 +137757,14 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Yu_Xie_2025_JHE.md"
+      ],
+      "title": ""
+    },
+    "斯克里文, 1967": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md"
       ],
       "title": ""
     },

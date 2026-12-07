@@ -6,7 +6,7 @@ aliases:
 summary: "Richard Feynman 提出的科学哲学概念，指具备数据、图表等严密外在形式却缺失认识论诚信与自我证伪诚意的伪科学实践；在教育领域表现为以不透明的量化指标和商业包装实施认知威慑与教条化控制。"
 type: concept
 domain: "educational-philosophy"
-related_count: 55
+related_count: 59
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -51,6 +51,8 @@ related_concepts:
   - "[[PICO Framework]]"
   - "[[Critiques of Visible Learning]]"
   - "[[Causality]]"
+  - "[[Cognitive Bias]]"
+  - "[[Proxies for Learning]]"
 related_theories: []
 related_methods:
   - "[[Meta-analysis]]"
@@ -69,6 +71,7 @@ related_persons:
   - "[[Pierre-Jérôme Bergeron]]"
   - "[[John Hattie]]"
   - "[[Robert K. Merton]]"
+  - "[[Alexander Hamilton]]"
   - "[[Charles Taylor]]"
 related_facts:
   - "[[Corwin Press]]"
@@ -77,12 +80,13 @@ related_facts:
 related_arguments:
   - "[[Argument_Johnson_2023_CritEduc]]"
   - "[[Argument_Bergeron_2017_MJE]]"
+  - "[[Argument_Hattie_Hamilton_2018_Corwin]]"
   - "[[Argument_ONeill_2016_Report]]"
   - "[[Argument_Kalmendal_2025_PsyArXiv]]"
 confidence: high
 status: draft
 created: 2026-05-04
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
@@ -184,6 +188,7 @@ updated: 2026-12-07
 > [!dev-timeline] 概念演变
 > - **1974 — 费曼加州理工学院毕业演讲首创概念** 物理学家理查德·费曼在演讲中回顾南太平洋岛民在二战结束后修建木制跑道和竹制雷达、模仿盟军降落仪式的货物崇拜现象，指出教育学、心理学等领域存在大量模仿物理学实验形式却缺失科学精神的草包族科学（Cargo Cult Science）。
 > - **1980–1990年代 — 科学哲学划界探讨与方法论延展** 学界将货物崇拜科学与波普尔的[[Falsification|证伪主义]]、库恩的[[Paradigm|范式]]理论及[[Robert K. Merton|默顿]]的科学规范相对照，探讨其在社会科学与医学应用中的制度化表现。
+> - **2018 — 教育产品市场批判中的概念挪用** [[John Hattie|约翰·哈蒂]]（John Hattie）与阿兰·[[Alexander Hamilton|汉密尔顿]]（Arran Hamilton）发布白皮书，借用费曼的货物崇拜科学概念界定“教育货物崇拜”（Education Cargo Cults），批判全球每年约 1,400 亿美元教学资源与师资培训支出流向缺乏学生学习影响证据的商业产品，并将[[Meta-analysis|元分析]]与[[Visible Learning|可见的学习]]定位为甄别依据。[[Argument_Hattie_Hamilton_2018_Corwin|(Hattie & Hamilton, 2018, pp. 7, 9, 15–17, 52)]]
 > - **2017–2020 — [[Epistemology|认识论]]诚信研究与真实数据伪科学解构** 伯杰龙与里瓦尔（[[Argument_Bergeron_2017_MJE|Bergeron & Rivard, 2017]]）从数理统计学角度系统阐明如何用真实数据搞伪科学，论证了以形式复杂性掩盖初等计算崩溃与基线颠倒的纸牌屋机制，并确立了对揭露数理缺陷后仍坚持推广之“蓄意盲目”（Willful Blindness）的认识论批判；莫伯格（Moberger, 2020）进一步将费曼的诊断提炼为现代认识论中的认识论诚信（Epistemic Conscientiousness）准则。
 > - **2023 — 教育政策与[[Evidence-Based Teaching|循证教学]]体系的系统解构** 约翰逊与詹森（[[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023]]）在《Critical Education》发表长篇批判文章，将货物崇拜科学作为核心[[Theoretical Standpoint|理论透镜]]，对《[[Visible Learning|可见的学习]]》的方法论不透明性、简单算术平均、商业利益冲突与拒绝证伪[[Discourse|话语]]展开系统解构，标志着该概念深度融入当代教育政治经济学与循证政策批判。
 
@@ -232,6 +237,7 @@ updated: 2026-12-07
 ---
 
 > [!evidence-grid-a] 相关研究索引
+> - [[Argument_Hattie_Hamilton_2018_Corwin|Hattie and Hamilton (2018)]] — 援引费曼的货物崇拜科学概念批判商业教育产品与培训市场中缺乏影响证据的“教育货物崇拜”，并结合行为经济学[[Cognitive Bias|认知偏误]]与[[Proxies for Learning|学习代理指标]]局限论证[[Meta-analysis|元分析]]及[[Visible Learning|可见的学习]]的甄别作用（pp. 7, 9, 15–17, 52）。
 > - [[Argument_Johnson_2023_CritEduc|Johnson and Janzen (2023)]] — 运用理查德·费曼的货物崇拜科学理论，从隐藏计算公式的简单算术平均、新[[Charles Taylor|泰勒]]制全景监控、新自由主义政商利益旋转门以及回避[[Falsification|证伪]]等四个维度，对 [[John Hattie]] 及其 [[Visible Learning]] 商业体系展开系统的科学哲学与政治经济学批判。
 > - [[Argument_Bergeron_2017_MJE|Bergeron and Rivard (2017)]] — 从数理统计学视角审查《可见的学习》，确立了用真实数据构建伪科学纸牌屋的[[Analytic Framework|分析框架]]，并提出抵制学术指错后继续推销的蓄意盲目准则。
 > - [[Argument_Kalmendal_2025_PsyArXiv|Kalmendal et al. (2025)]] — 开展首个全库[[Preregistration|预注册]][[Metascience|元科学]]质量审计，实证揭示 Visible Learning 底层数据链存在 44% [[Effect Size|效应量]]无引证支持、复现率不足 1% 等崩溃性问题，从元科学实证层面验证了货物崇拜科学在教育[[Research Synthesis|证据综合]]中的现实形态。

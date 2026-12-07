@@ -2554,5 +2554,19 @@
       "sentence": "**识别棘手问题** 确定场域内足够多成员有热情共同解决的棘手问题（wicked issues）。",
       "target": "wiki/concepts/sociology-of-education/Champ.md"
     }
+  ],
+  "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_AsGoodAsGold.md": [
+    {
+      "sentence": "从行为经济学与实验心理学已编目的 80 余种偏误中筛选出 15 类核心偏误，逐一界定其心理机制、教育采购与评价表现及对应实证文献出处（pp.",
+      "target": "wiki/concepts/research-methodology/Document.md"
+    },
+    {
+      "sentence": "终端用户直接参与构建或本土化改造产品时，会产生更高的认同与投入（如亲手组装宜家书柜）。",
+      "target": "wiki/concepts/comparative-education/Assemblage.md"
+    },
+    {
+      "sentence": "微格教学（录像并同伴互评）对教师专业发展极具价值；但结合“不存在无瑕的感知” (Nietzsche, 1891) 这一认识论原则，课堂观察绝不可单独用于评判产品或教师的终极效能，而必须与其他三角互证数据协同使用。",
+      "target": "wiki/concepts/instruction-pedagogy/Peer Assessment.md"
+    }
   ]
 }

@@ -186,7 +186,7 @@ updated: 2026-12-08
 ---
 
 > [!dev-timeline] 学生投入概念的理论演变
-> - **1984 — [[Student Involvement\|学生涉入]]理论奠基** [[Alexander Astin|亚历山大·阿斯汀]]（Alexander Astin）提出涉入理论，聚焦个体生理与心理能量的全面投入，为“投入—成效”研究奠定假说基石。
+> - **1984 — [[Student Involvement\|学生涉入]]理论提出** [[Alexander Astin|亚历山大·阿斯汀]]（Alexander Astin）提出涉入理论，聚焦个体生理与心理能量的全面投入，为“投入—成效”研究奠定假说基石。
 > - **1991 — 学生投入理论系统化** 乔治·库（George Kuh）出版 *Involving Colleges*，将投入[[Operationalization\|操作化]]为具体教育性实践的时间与精力测量，并首次将院校制度支持纳入分析。
 > - **2000 年代 — 全国常模与实证巩固** [[National Survey of Student Engagement\|全美学生投入调查]]（NSSE）广泛应用，Pascarella & Terenzini 等学者通过海量实证确立投入对认知增益的稳健促进作用。
 > - **2023 — 质性质态与方向性深化** [[Yajun Zheng\|郑雅君]]引入“投入方向性”与“文化习性”视角，超越“投入越多越好”的线性假设，揭示[[Goal-Controlled Mode\|目标掌控模式]]与[[Intuition-Dependent Mode\|直觉依赖模式]]的机制差异（[[Argument_Zheng_2023_ShanghaiSanlian_Ch02\|第二章]]），并解构学业投入边际管理与社会性投入壁垒的微观博弈（[[Argument_Zheng_2023_ShanghaiSanlian_Ch04\|第四章]]）。
@@ -230,7 +230,7 @@ updated: 2026-12-08
 > > | --- | --- | --- | --- | --- | --- | --- |
 > > | Kumar (1991) | Engagement in science | 16 | 4,518 | 102 | 1.09 |  |
 > > | Aker (2016) | Engagement in science | 79 | 53,971 | 79 | 0.37 |  |
-> > | Lei and Cui (2016) | Engagement | 69 | 196,473 | 163 | 0.56 |  |
+> > | Lei & Cui (2016) | Engagement | 69 | 196,473 | 163 | 0.56 |  |
 > > | Quin (2017) | Engagement | 14 | NA | 14 | 0.67 |  |
 > > | Chang et al. (2016) | Engagement | 33 | NA | 33 | 0.49 |  |
 > > | Mikolashek (2004) | Resilience for at-risk students | 28 | NA | 268 | 0.03 |  |

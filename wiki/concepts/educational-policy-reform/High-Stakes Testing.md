@@ -72,7 +72,7 @@ related_persons:
 confidence: high
 status: active
 created: 2026-07-25
-updated: 2026-11-25
+updated: 2026-12-08
 ---
 
 ---
@@ -220,3 +220,4 @@ updated: 2026-11-25
 > - [[Argument_Barrenechea_2023_JEC|Barrenechea et al. (2023)]] — 对系统改进实证文献开展质性综合，指出新公共管理将高利害测验作为核心问责工具，易催生应试导向与校际分化，背离全人发展目标。
 > - [[Argument_Hogan_2013_ROE|Hogan et al. (2013)]] — 实证揭示新加坡全国统一高利害考试对中学课堂施加的制度性权威，证明其将教学实践规锁于大纲覆盖与机械操练。
 > - [[Argument_Deng_2016_CE|Deng and Gopinathan (2016)]] — 系统阐明以小六会考（[[Primary School Leaving Examination|PSLE]]）与剑桥 O/A 水准为代表的高利害考试体系如何作为终极制度锚点，强力规训微观课堂教学并驱动庞大的校外补习产业，解释了新加坡在国际测验中持续名列前茅的制度动力。
+> - [[Argument_Hattie_Hamilton_2020_AsGoodAsGold|Hattie and Hamilton (2020a)]] — 将高利害测评定位为粗粒度的“星光航海”代理指标，论证单日总分若缺乏起点控制、增值测算与题目级数据，无法归因至教师或教育产品成效（pp. 15–16）。

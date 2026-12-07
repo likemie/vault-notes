@@ -4,10 +4,10 @@ aliases:
 summary: "新公共管理与理性选择理论在教育系统改革中的工具化呈现；依托中央或部门级交付单元、少数聚焦的刚性量化指标、严密的推进时间表与层层问责例会，旨在通过外部目标压力与标准化处方集推动教育系统学业表现的快速突破。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 16
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 21
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - educational-reform
   - new-public-management
@@ -17,8 +17,10 @@ related_concepts:
   - "[[New Public Management]]"
   - "[[Academic Achievement]]"
   - "[[Champ]]"
+  - "[[Learning Outcomes]]"
   - "[[Professional Learning Community]]"
   - "[[Professional Capital]]"
+  - "[[Segmentalism]]"
   - "[[Alienation]]"
   - "[[Variable]]"
   - "[[Transnational Education]]"
@@ -28,7 +30,9 @@ related_concepts:
   - "[[Professional Accountability]]"
 related_theories:
   - "[[Rational Action Theory]]"
+  - "[[Theory of Change]]"
 related_methods:
+  - "[[Meta-analysis]]"
   - "[[Systematic Review]]"
 related_instruments: []
 related_persons:
@@ -36,6 +40,7 @@ related_persons:
 related_facts: []
 related_arguments:
   - "[[Argument_Barrenechea_2023_JEC]]"
+  - "[[Argument_Hattie_Hamilton_2020_Corwin]]"
 confidence: high
 status: draft
 created: 2026-11-10
@@ -55,7 +60,7 @@ updated: 2026-12-08
 > [!citation-card] 成果交付体系对快速见效处方的追逐
 > 交付学在教育决策者群体中产生了广泛影响，许多急于在短时间内改善[[Academic Achievement|学业表现]]的官员将其视作指导改革的操作处方集；该书主张依托标准化测验的绩效压力驱动变革，许诺提供能够突破具体国情限制的快速提质方案。[[Argument_Barrenechea_2023_JEC|(Barrenechea et al., 2023, p. 484)]]
 >
-> *One of the most noteworthy examples of this kind of approach is Barber et al. (2011) “Deliverology 101: A [[Champ|Field]] Guide For Educational Leaders”. The book promotes reforms based on pressures for performance in standardized tests and has been very influential with policymakers looking for recipes to improve learning outcomes, promising rapid results.*
+> *One of the most noteworthy examples of this kind of approach is Barber et al. (2011) “Deliverology 101: A [[Champ|Field]] Guide For Educational Leaders”. The book promotes reforms based on pressures for performance in standardized tests and has been very influential with policymakers looking for recipes to improve [[Learning Outcomes|learning outcomes]], promising rapid results.*
 
 > [!boundary]- 概念边界
 > - 不等于常规公共行政督导 — 常规督导主要关注法律法规依从性与财务预算执行；交付学高度聚焦于少数关键业务产出指标（如达标率、毕业率）的持续数据跟踪。
@@ -70,7 +75,7 @@ updated: 2026-12-08
 > | **核心假设** | 行动者受清晰目标与外部考核驱动，需借强力中枢统筹 | 改革依赖广泛社会共识、深层[[Professional Capital\|专业资本]]与系统信任 | 遵循法定层级程序，按部就班履行既定规程 |
 > | **运行机制** | 专门交付单元、高频例会、轨迹图表与刚性复盘 | 发展横向专业网络、校本随堂教练与双向赋权机制 | 部门分工、文件下发、定期巡查与静态年终考评 |
 > | **核心干预重点** | 选定少数高利害标准化测验达标率实施突破 | 深度介入课堂教学核心、改善微观师生互动质量 | 维持日常行政运转、规范办学行为与资金合规使用 |
-> | **典型实践风险** | 诱发应试训练、课程窄化与指标策略性作弊 | 周期漫长，高度依赖长期政治承诺与充足财政保障 | 容易陷入官僚部门主义、办事拖沓与形式主义应对 |
+> | **典型实践风险** | 诱发应试训练、课程窄化与指标策略性作弊 | 周期漫长，高度依赖长期政治承诺与充足财政保障 | 容易陷入官僚[[Segmentalism\|部门主义]]、办事拖沓与形式主义应对 |
 
 ---
 
@@ -88,8 +93,8 @@ updated: 2026-12-08
 > [!claim] Barber et al.; Barrenechea et al.
 > **交付单元对行政推诿与目标稀释的克服** 传统教育官僚系统面临目标泛化与执行耗散难题；巴伯等学者指出，通过设立直通最高领导层的独立交付单元，锁定少数不可妥协的核心优先事项，并以高频例会持续审议量化进展，能够有效压实各级责任链条，驱动全系统行政资源向首要学业目标倾斜。[[Argument_Barrenechea_2023_JEC|(Barrenechea et al., 2023, p. 484)]]
 >
-> [!claim] [[Argument_Hattie_Hamilton_2020_Corwin|Hattie and Hamilton (2020)]]
-> **循证筛选与实施科学循环的结合** 针对[[Meta-analysis|元分析]]只回答做什么而缺少课堂落地配方的问题，交付学与六步迭代实施循环提供了怎么做的方法论桥梁：先通过研究证据筛选高概率有效的变革理论，再在本土情境中实施、复盘与微调，并在澳大利亚北领地与斯堪的纳维亚的系统级改进项目中得到应用。[[Argument_Hattie_Hamilton_2020_Corwin|(Hattie & Hamilton, 2020, p. 12)]]
+> [!claim] [[Argument_Hattie_Hamilton_2020_Corwin|Hattie and Hamilton (2020b)]]
+> **循证筛选与实施科学循环的结合** 针对[[Meta-analysis|元分析]]只回答做什么而缺少课堂落地配方的问题，交付学与六步迭代实施循环提供了怎么做的方法论桥梁：先通过研究证据筛选高概率有效的[[Theory of Change|变革理论]]，再在本土情境中实施、复盘与微调，并在澳大利亚北领地与斯堪的纳维亚的系统级改进项目中得到应用。[[Argument_Hattie_Hamilton_2020_Corwin|(Hattie & Hamilton, 2020b, p. 12)]]
 
 ---
 
@@ -122,5 +127,5 @@ updated: 2026-12-08
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Hattie_Hamilton_2020_Corwin|Hattie and Hamilton (2020)]] — 借鉴交付学提出六步教育实施科学循环，将元分析的高概率策略筛选与本土课堂迭代落地衔接起来（p. 12）。
+> - [[Argument_Hattie_Hamilton_2020_Corwin|Hattie and Hamilton (2020b)]] — 借鉴交付学提出六步教育实施科学循环，将元分析的高概率策略筛选与本土课堂迭代落地衔接起来（p. 12）。
 > - [[Argument_Barrenechea_2023_JEC|Barrenechea et al. (2023)]] — 系统文献综述深入审视巴伯（Barber et al., 2011）交付学模式，批判其脱离历史文化语境许诺快速见效处方集的局限性（p. 484）。

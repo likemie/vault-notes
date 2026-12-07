@@ -301,3 +301,4 @@ updated: 2026-12-08
 > - [[Argument_Terhart_2014_HolyGrail|Terhart (2014)]] — 批判二阶元分析因缺失文献准入质量评价标准导致底层证据与合成结论可靠性受损的方法学缺陷（p. 14）。
 > - [[Argument_Liu_2025_IndHE|Liu et al. (2025)]] — 遵循奥康纳与约菲规程，在三所高校案例分析中执行多人员独立编码员间信度检验，保障质性归纳与跨案例综合的客观性与透明度（p. 190）。
 > - [[Argument_Xie_Li_Huang_2021_GEO|谢爱磊等 (2021)]] — 梳理[[International Education|国际教育]]政策社会学文献，指出晚近批判探究跳出局限于质疑 PISA 测量信度与效度的技术话语窠臼，深化为对超国家软治理与意识形态规训的深层解构（pp. 74–75）。
+> - [[Argument_Hattie_Hamilton_2020_AsGoodAsGold|Hattie and Hamilton (2020a)]] — 区分课堂观察中二元/频次提问的高一致性与整体质量评定的低评分者间信度（MET 项目单课分歧率达 50%），并主张形成性评价亦须保持高测量信度（pp. 12–14, 16）。

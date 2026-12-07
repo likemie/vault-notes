@@ -5,7 +5,7 @@ aliases:
 summary: "John Hattie 发起的教育证据综合与学校改进框架，主张通过汇总海量元分析建立 d=0.40 关节点相对有效性判准，将教师确立为成就变异的核心因果枢纽（30%），依托学业进阶、显性成功标准与形成性反馈重塑教学评价性判断。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 256
+related_count: 257
 related_level: 25
 related_stars: "💎💎💎💎💎💎💎💎⭐"
 related_color: "#ddd6fe"
@@ -265,6 +265,7 @@ related_arguments:
   - "[[Argument_Hagevold_Forsstrom_Keles_2026_ERR]]"
   - "[[Argument_ONeill_2016_Report]]"
   - "[[Argument_Hattie_2015_Paideia]]"
+  - "[[Argument_Hattie_Hamilton_2018_Corwin]]"
   - "[[Argument_Hattie_Hamilton_2020_AsGoodAsGold]]"
   - "[[Argument_Hansen_2015_Paideia]]"
   - "[[Argument_Laursen_2015_Paideia]]"
@@ -574,6 +575,7 @@ updated: 2026-12-08
 > - [[Argument_Hattie_2005_ACER|Hattie (2005)]] — 奠定 VL 理论与统计框架，提出 $d=0.40$ 关节点、30% 教师方差贡献、[[Assessment Tools for Teaching and Learning|asTTle]] 形成性三提问与[[Learning Progression|学业进阶]]共享语言。
 > - [[Argument_Hattie_2015_SOTLP|Hattie (2015a)]] — 提炼八项教师思维框架、DIE 教学循环及高等教育情境下的六项高影响条件。
 > - [[Argument_Hattie_2015_Paideia|Hattie (2015b)]] — 回应方法学与学习层次质疑，阐明 $d=0.40$ 作为比较起点的语境条件、Rowland 测试反馈分化（$d=0.03$ 至 $0.73$）与三项民主[[Problematisation|问题化]]追问。
+> - [[Argument_Hattie_Hamilton_2018_Corwin|Hattie and Hamilton (2018)]] — 扩展至 1,440 余项元分析、250 项效应、7 个领域与 27 个子领域；援引彭罗斯（Penrose, 1989）四象限分类将其定位在“暂定理论”与“有用理论”下缘之间，并呼吁补充可证伪理论公设（pp. 26, 46, 52）。
 > - [[Argument_Hattie_Hamilton_2020_Corwin|Hattie and Hamilton (2020b)]] — 综合 1,600 余项元分析与 273 项影响因素系统回应方法论批评，取消排名改按七大领域排序，提出“教育版 TripAdvisor”隐喻与 DIIE 实施框架（pp. 1–25）。
 > - [[Argument_Hattie_Hamilton_2020_AsGoodAsGold|Hattie and Hamilton (2020a)]] — 借罗杰·彭罗斯（Roger Penrose）四象限科学理论分类，将 VL 自评为处于“有用理论”底端与“暂定理论”之间，指出其需进一步明晰可证伪理论公设（pp. 10–11）。
 > - [[Argument_Hansen_2015_Paideia|Hansen et al. (2015)]] — 梳理北欧学界接受谱系，将 VL 核心压缩为教师持续评估自身教学影响的专业姿态。

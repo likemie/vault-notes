@@ -4829,6 +4829,24 @@
       "title": "Argument_Hartong_2018_GSE",
       "year": "2018"
     },
+    "Hattie & Hamilton, 2018": {
+      "aliases": [
+        "Hattie & Hamilton, 2018",
+        "Hattie and Hamilton (2018)"
+      ],
+      "argument": "Argument_Hattie_Hamilton_2018_Corwin",
+      "authors": [
+        "[[John Hattie|Hattie, J.]]",
+        "Hamilton, A."
+      ],
+      "citation": "Hattie, J., & Hamilton, A. (2018). Education cargo cults must die. Corwin.",
+      "doi": "",
+      "isbn": "",
+      "path": "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md",
+      "source_language": "en",
+      "title": "Argument_Hattie_Hamilton_2018_Corwin",
+      "year": "2018"
+    },
     "Hattie & Hamilton, 2020a": {
       "aliases": [
         "Hattie & Hamilton, 2020a",
@@ -4837,7 +4855,7 @@
       "argument": "Argument_Hattie_Hamilton_2020_AsGoodAsGold",
       "authors": [
         "[[John Hattie|Hattie, J.]]",
-        "Hamilton, A."
+        "[[Alexander Hamilton|Hamilton, A.]]"
       ],
       "citation": "Hattie, J., & Hamilton, A. (2020). As good as gold? Why we focus on the wrong drivers in education. Corwin.",
       "doi": "",
@@ -4950,6 +4968,24 @@
       "title": "Argument_Hattie_2017_SLM",
       "year": "2017"
     },
+    "Hattie and Hamilton (2018)": {
+      "aliases": [
+        "Hattie & Hamilton, 2018",
+        "Hattie and Hamilton (2018)"
+      ],
+      "argument": "Argument_Hattie_Hamilton_2018_Corwin",
+      "authors": [
+        "[[John Hattie|Hattie, J.]]",
+        "Hamilton, A."
+      ],
+      "citation": "Hattie, J., & Hamilton, A. (2018). Education cargo cults must die. Corwin.",
+      "doi": "",
+      "isbn": "",
+      "path": "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md",
+      "source_language": "en",
+      "title": "Argument_Hattie_Hamilton_2018_Corwin",
+      "year": "2018"
+    },
     "Hattie and Hamilton (2020a)": {
       "aliases": [
         "Hattie & Hamilton, 2020a",
@@ -4958,7 +4994,7 @@
       "argument": "Argument_Hattie_Hamilton_2020_AsGoodAsGold",
       "authors": [
         "[[John Hattie|Hattie, J.]]",
-        "Hamilton, A."
+        "[[Alexander Hamilton|Hamilton, A.]]"
       ],
       "citation": "Hattie, J., & Hamilton, A. (2020). As good as gold? Why we focus on the wrong drivers in education. Corwin.",
       "doi": "",
