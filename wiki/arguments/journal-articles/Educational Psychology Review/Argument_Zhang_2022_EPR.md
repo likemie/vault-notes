@@ -74,7 +74,6 @@ related_facts:
   - "[[Australian Curriculum, Assessment and Reporting Authority]]"
   - "[[Sputnik Shock 1957]]"
   - "[[OECD]]"
-  - "[[Dimensions]]"
 related_arguments:
   - "[[Argument_Slavin_2002_ER]]"
 sources:
@@ -89,10 +88,10 @@ title: "Argument_Zhang_2022_EPR"
 argument_key: "Argument_Zhang_2022_EPR"
 argument_display_title: "There is an evidence crisis in science educational policy"
 argument_kind: "journal-article"
-argument_related_count: 50
-argument_related_level: 5
-argument_related_stars: "💎⭐⭐"
-argument_related_color: "#fecdd3"
+argument_related_count: 49
+argument_related_level: 4
+argument_related_stars: "💎⭐"
+argument_related_color: "#dbeafe"
 journal: "Educational Psychology Review"
 book_title: ""
 publication_place: ""
@@ -287,7 +286,7 @@ issuing_organization: ""
 > [!citation-card] 科学实践与学生主导维度的负向关联
 > 由学生高度主导的探究活动，尤其是自行设计和开展调查的步骤，最难带来高水平的科学学业成绩。
 >
-> *Highly student-driven [[Dimensions|dimensions]] of inquiry, particularly procedural activities associated with investigation, are least frequently associated with high levels of student science achievement. (Forbes et al., 2020, p. 19)*
+> *Highly student-driven dimensions of inquiry, particularly procedural activities associated with investigation, are least frequently associated with high levels of student science achievement. (Forbes et al., 2020, p. 19)*
 
 > [!citation-card] 因果确立与情境实施的互补关系
 > 随机对照试验长期以来是确立因果关系唯一可靠的科学方法；同时，我们还需要检验这些因果关系在各地真实课堂中能否落地，以及哪些地方因素会影响实施效果。这两项工作缺一不可，谁也替代不了谁。

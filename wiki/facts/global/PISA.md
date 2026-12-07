@@ -10,9 +10,9 @@ subtype: program
 region: global
 fact_region: "global"
 fact_kind: "program"
-fact_related_count: 207
-fact_related_level: 20
-fact_related_stars: "💎💎💎💎💎💎⭐⭐"
+fact_related_count: 211
+fact_related_level: 21
+fact_related_stars: "💎💎💎💎💎💎💎"
 fact_related_color: "#fecdd3"
 period: "2000–至今"
 initiator_organization: "[[OECD]]"
@@ -123,6 +123,7 @@ related_concepts:
   - "[[Grade Retention]]"
   - "[[Unit of Analysis]]"
   - "[[Curriculum Ideologies]]"
+  - "[[Variable]]"
 related_methods:
   - "[[Questionnaire]]"
   - "[[Random Sampling]]"
@@ -191,6 +192,7 @@ related_facts:
   - "[[Chilean Educational Reform of 1981]]"
   - "[[SNTE]]"
   - "[[2014 Open Letter on PISA]]"
+  - "[[Pearson Inc]]"
   - "[[Gymnasium]]"
   - "[[Standing Conference of the Ministers of Education and Cultural Affairs]]"
   - "[[PIRLS]]"
@@ -223,6 +225,7 @@ related_arguments:
   - "[[Argument_Wecker_2016_ZfE]]"
   - "[[Argument_Larsen_2019_EducSci]]"
   - "[[Argument_DeJong_2023_ERR]]"
+  - "[[Argument_Sjøberg_2015_EJMSTE]]"
   - "[[Argument_Silova_2009_EE]]"
   - "[[Argument_Munch_2014_TCR]]"
   - "[[Argument_Ertl_2006_ORE]]"
@@ -230,6 +233,7 @@ related_arguments:
   - "[[Argument_Rolff_2014_SchoolStructure]]"
   - "[[Argument_Reiss_Bernhard_2014_MathematicsEducation]]"
   - "[[Argument_Forestier_2017_Compare]]"
+  - "[[Argument_Zhang_2022_EPR]]"
 related_theories:
   - "[[Human Capital Theory]]"
   - "[[Governing at a Distance]]"
@@ -240,7 +244,7 @@ related_theories:
 confidence: high
 status: active
 created: 2026-05-17
-updated: 2026-12-06
+updated: 2026-12-07
 ---
 
 ---
@@ -486,3 +490,4 @@ updated: 2026-12-06
 > - [[Argument_Reiss_Bernhard_2014_MathematicsEducation|Reiss and Bernhard (2014)]] — 援引 PISA 2000 数学素养框架及 PISA 2003 一般问题解决与数学潜相关（$r = 0.89$），论证数学问题解决的深层理解门槛（pp. 92, 96）。
 > - [[Argument_Forestier_2017_Compare|Forestier and Adamson (2017)]] — 以课程为[[Unit of Analysis|分析单位]]，从[[Curriculum Ideologies|课程意识形态]]、探究工具涵盖范围与质量指标三轴对照 PISA 与 1817 年朱利安计划，揭示 PISA 在抽样、翻译、经济效率窄化与校外情境上的局限（pp. 359–371）。
 > - [[Argument_Sjøberg_2015_EJMSTE|Sjøberg (2015)]] — 结合挪威与德国政策档案、北欧三国试题译本逐词比对及雇主能力调查，系统批判 PISA 作为经济治理工程的去情境化矛盾、经济预测脱节、科学教育四重负相关悖论及与培生集团的商业绑定（pp. 111–127）。
+> - [[Argument_Zhang_2022_EPR|L. Zhang et al. (2022)]] — 综合基于 PISA 2015（含 54 国与多国样本）及 TIMSS 的多[[Variable|变量]]相关研究，指出学生主导探究活动频次与科学成绩呈一致负相关，并质疑以“支持不足”为由继续强化探究教学的推论（pp. 1161–1163）。

@@ -9,7 +9,7 @@ subtype: organization
 region: uk
 fact_region: "uk"
 fact_kind: "organization"
-fact_related_count: 126
+fact_related_count: 129
 fact_related_level: 12
 fact_related_stars: "💎💎💎💎"
 fact_related_color: "#fecdd3"
@@ -42,6 +42,7 @@ related_concepts:
   - "[[Social-Emotional Learning]]"
   - "[[Discourse]]"
   - "[[Initial Teacher Training]]"
+  - "[[Evidence-Based Teaching]]"
   - "[[Abstract]]"
   - "[[Evidence-Informed Practice]]"
   - "[[Publication Bias]]"
@@ -108,6 +109,7 @@ related_facts:
   - "[[Impetus]]"
   - "[[Department for Education]]"
   - "[[Research Schools Network]]"
+  - "[[McKinsey & Company]]"
   - "[[The Importance of Teaching]]"
   - "[[Pupil Premium]]"
   - "[[EEF Teaching and Learning Toolkit]]"
@@ -156,10 +158,11 @@ related_arguments:
   - "[[Argument_Cowen_2019_ERE]]"
   - "[[Argument_Kelly_2025_ROE]]"
   - "[[Argument_Wrigley_2018_BERJ]]"
+  - "[[Argument_Cowen_2015_CHESS]]"
 confidence: high
 status: completed
 created: 2026-06-06
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---
@@ -168,7 +171,7 @@ updated: 2026-11-19
 > 教育捐赠基金会（Education Endowment Foundation，EEF）是 2011 年成立于英国伦敦的准独立慈善证据中介旗舰机构，由[[Sutton Trust\|萨顿信托]]（The Sutton Trust）与[[Impetus\|动力基金会]]（Impetus）联合设立并依托[[Department for Education|英国教育部]] 1.25 亿英镑留本基金运营，代表了从传统单向清算中心向因果证据生产 $+$ 综合转译 $+$ [[Research Schools Network\|研究学校网络]]深耕的现代[[Evidence Ecosystem\|教育证据生态系统]]（Evidence Ecosystem）模型的[[Paradigm\|范式]]演进（[[Argument_Burns_Schuller_2022_BrokerageAgencies\|Burns & Schuller, 2022, pp. 58, 62]]；[[Argument_Revai_2022_ChangingLandscape\|Révai, 2022, pp. 20–21]]；[[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald & Nevill, 2021, pp. 47–49]]；[[Argument_Rowe_2022_IJER\|Rowe, 2022, pp. 3, 6]]）。
 
 > [!org-context] 机构背景
-> - **成立时间 / 创设背景** 2010 年末，时任英国教育大臣[[Michael Gove\|迈克尔·戈夫]]（Michael Gove）在前麦肯锡公司（McKinsey & Company）全球总裁[[Michael Barber\|迈克尔·巴伯]]（Michael Barber）理念影响下，依据[[The Importance of Teaching\|《教学的重要性》]]白皮书规划宣布设立独立基金会；其 1.25 亿英镑法定启动资金直接源于英国政府决定不扩大免费学生校餐（[[Free School Meals]]）计划的预算结余；2011 年萨顿信托在公开竞标中胜出，联合 Impetus 共同创立 EEF，设定了 15 年法定运营期并撬动社会配比资金（[[Argument_Helgetun_2022_JEdPolicy\|Helgetun & Menter, 2022, pp. 90–91]]；[[Argument_Rowe_2022_IJER\|Rowe, 2022, pp. 3, 6]]）。
+> - **成立时间 / 创设背景** 2010 年末，时任英国教育大臣[[Michael Gove\|迈克尔·戈夫]]（Michael Gove）在前[[McKinsey & Company|麦肯锡公司]]（McKinsey & Company）全球总裁[[Michael Barber\|迈克尔·巴伯]]（Michael Barber）理念影响下，依据[[The Importance of Teaching\|《教学的重要性》]]白皮书规划宣布设立独立基金会；其 1.25 亿英镑法定启动资金直接源于英国政府决定不扩大免费学生校餐（[[Free School Meals]]）计划的预算结余；2011 年萨顿信托在公开竞标中胜出，联合 Impetus 共同创立 EEF，设定了 15 年法定运营期并撬动社会配比资金（[[Argument_Helgetun_2022_JEdPolicy\|Helgetun & Menter, 2022, pp. 90–91]]；[[Argument_Rowe_2022_IJER\|Rowe, 2022, pp. 3, 6]]）。
 > - **法定定位与清算中心职能** 2013 年 3 月，EEF 与萨顿信托被英国政府正式指定为英国教育领域的有效机构（What Works Centre for Education），纳入覆盖超过 2,500 亿英镑公共开支的国家证据中介网络。
 > - **法人属性与资本网络** 依据英国慈善法注册为独立慈善组织（Charity No. 1142111），受托人理事会（Board of Trustees）由[[Peter Lampl\|彼得·兰普尔爵士]]（Sir Peter Lampl）担任主席；背后母体萨顿信托与 Impetus 深度汇聚了美洲银行（Bank of America）、高盛集团（Goldman Sachs）、摩根大通（JP Morgan）、普华永道（PwC）等跨国投资银行、商业律所与跨国私募股权财团资本（[[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald & Nevill, 2021, p. 47]]；[[Argument_Rowe_2022_IJER\|Rowe, 2022, pp. 6–8]]）。
 > - **核心宗旨与法定职责** 破除家庭收入与[[Academic Achievement\|学业成就]]之间的制度性关联，重点提升 3 至 18 岁处境不利儿童青少年的学业水平与生活技能，指导学校科学分配[[Pupil Premium\|学生津贴]]（Pupil Premium）公共专项资金（[[Argument_Higgins_2016_ROE\|Higgins, 2016, p. 46]]；[[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald & Nevill, 2021, p. 48]]）。
@@ -313,7 +316,7 @@ updated: 2026-11-19
 
 > [!critique-data] 最终受益人评估与[[Research Schools Network\|研究学校网络]]（RSN）3年实证结果
 > - **全球有效机构中的评估例外** 跨国实证综述显示，除英国教育捐赠基金会（EEF）之外，绝大多数有效机构（[[What Works Network\|What Works Centres]]）极少对其推动的证据利用在最终受益人（即学生学业与身心发展）上的长远效益进行独立因果评估。[[Argument_Torres_2022_BarriersMechanisms\|(Torres, 2022a, p. 117)]]; Gough et al. (2018)
-> - **研究学校网络（RSN）三年评估的实证警示** 由第三方独立团队对全英由 EEF 资助的研究学校网络（Research Schools Network，RSN）前三年实施效果开展的大规模评估（Gu et al., 2021）证实：项目虽然在教师与校长的研究意识、循证教学信念与校本教研文化上取得了显著的制度性改变，但在学生客观标准化统考成绩（普通中等教育证书（General Certificate of Secondary Education，GCSE）成绩）上尚未呈现出任何统计学显著改善的证据。[[Argument_Torres_2022_BarriersMechanisms\|(Torres, 2022a, p. 118)]]
+> - **研究学校网络（RSN）三年评估的实证警示** 由第三方独立团队对全英由 EEF 资助的研究学校网络（Research Schools Network，RSN）前三年实施效果开展的大规模评估（Gu et al., 2021）证实：项目虽然在教师与校长的研究意识、[[Evidence-Based Teaching|循证教学]]信念与校本教研文化上取得了显著的制度性改变，但在学生客观标准化统考成绩（普通中等教育证书（General Certificate of Secondary Education，GCSE）成绩）上尚未呈现出任何统计学显著改善的证据。[[Argument_Torres_2022_BarriersMechanisms\|(Torres, 2022a, p. 118)]]
 > - **教育转化的漫长滞后与归因挑战** 医药卫生领域从新证据发表到临床实质采纳的平均时间滞后长达 17 年，而教育领域的因果机制更为曲折弥散；这一实证警示揭示了从教师认知转变到学生统考[[Academic Achievement\|学业成绩]]显著提升之间存在漫长的因果时滞，全系统治理不可期望通过短期干预产生立竿见影的奇迹。[[Argument_Torres_2022_BarriersMechanisms\|(Torres, 2022a, pp. 117–118)]]
 
 > [!finding-cards] 关键成效与[[Paradigm\|范式]]演变
@@ -433,3 +436,4 @@ updated: 2026-11-19
 > - [[Argument_Slavin_2019_EducPsychol|Slavin (2019)]] — 评价 EEF 为全球最具活力的大规模教育因果随机对照试验资助与管理平台之一。
 > - [[Argument_Bainbridge_2022_ROE|Bainbridge et al. (2022)]] — 批判英国政府在应对疫情学业损失时选择性动员与搁置 EEF 证据的管理主义异化。
 > - [[Argument_Cowen_2019_ERE|Cowen (2019)]] — 分析新自由主义英格兰教育治理中以数字治理合规对学校领导实践的塑造。
+> - [[Argument_Cowen_2015_CHESS|Cowen et al. (2015)]] — 基于英格兰教师访谈评估 EEF 早期证据传递成效，指出工具包缺少离散度与本地实施指引，并建议拓展教师与校长培训及避免将证据单向打包为静态产品（pp. 14–17, 21–22, 39–40）。

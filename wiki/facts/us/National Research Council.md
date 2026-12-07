@@ -11,9 +11,9 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 38
-fact_related_level: 3
-fact_related_stars: "💎"
+fact_related_count: 42
+fact_related_level: 4
+fact_related_stars: "💎⭐"
 fact_related_color: "#dcfce7"
 org_type: research-institution
 headquarters: 美国华盛顿哥伦比亚特区
@@ -36,6 +36,7 @@ related_concepts:
   - "[[Disciplinary Institutionalization]]"
   - "[[Tracking]]"
   - "[[Epistemology]]"
+  - "[[Variable]]"
   - "[[Conflict of Interest in Research]]"
   - "[[Policy Entrepreneur]]"
   - "[[Knowledge Production]]"
@@ -59,6 +60,8 @@ related_facts:
   - "[[Swedish National Agency for Education]]"
   - "[[United States Congress]]"
   - "[[Common Core State Standards]]"
+  - "[[National Science Education Standards]]"
+  - "[[Next Generation Science Standards]]"
   - "[[National Assessment of Educational Progress]]"
   - "[[Recommendation-Based Graduate Admission System]]"
   - "[[National Governors Association]]"
@@ -70,10 +73,11 @@ related_arguments:
   - "[[Argument_McDonnell_2013_AmJE]]"
   - "[[Argument_Segerholm_Lindgren_Novak_2022_SJER]]"
   - "[[Argument_Berliner_2002_ER]]"
+  - "[[Argument_Zhang_2022_EPR]]"
 confidence: high
 status: active
 created: 2026-09-26
-updated: 2026-12-05
+updated: 2026-12-07
 ---
 
 ---
@@ -101,7 +105,7 @@ updated: 2026-12-05
 >
 >   连续出台多部关于标准化测验信效度、弱势学生评价与高利害问责的重磅白皮书，形塑美国当代教育测量学界的学术伦理准则。
 >
->   - **1996** 发布《国家科学教育标准》（*National Science Education Standards*），奠定全美 K-12 科学教育框架。
+>   - **1996** 发布《国家科学教育标准》（*[[National Science Education Standards]]*），奠定全美 K-12 科学教育框架。
 >   - **1999** 发布《测验中的高利害：适当使用测验做出教育决策》（*High Stakes: Testing for the [[Tracking]], Promotion, and Graduation of Students*）。
 >
 > - **2000年代–至今** **证据本位治理标准与研究使用深层反思**
@@ -111,6 +115,7 @@ updated: 2026-12-05
 >   - **2002** 发布《教育中的科学研究》（*Scientific Research in Education*），界定教育科学研究的规范原则与多元方法标准；[[David Berliner|大卫·伯林纳]]（David C. Berliner）评述并支持该报告仿照自然科学设立权威学术辩论专家组、通过公开审议凝聚教育研究共识的建议。[[Argument_Berliner_2002_ER|(Berliner, 2002, pp. 18, 20)]]
 >   - **2007–2008** 应北卡罗来纳州前州长詹姆斯·B·亨特（James B. Hunt Jr.）请求，NRC 连续主办两次高规格全国证据研讨会，产出《教育领导力蓝图》（*Blueprint for Education Leadership*）与《K-12 教育通用标准：考量实证证据》（2008），为 [[Common Core State Standards|CCSS]] 运动提供了学术立论基石。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, pp. 8–10)]]
 >   - **2012** 出版标志性综合报告《公共政策中的科学证据使用》（*Using Science as Evidence in Public Policy*），系统剖析科学证据在政策过程中的政治化、象征性挪用与学者面临的伦理焦虑。[[Argument_Segerholm_Lindgren_Novak_2022_SJER|(Segerholm et al., 2022, p. 654)]]
+  - **2012** 发布《K-12 科学教育框架》（*A Framework for K–12 Science Education*），为[[Next Generation Science Standards|新一代科学教育标准]]（NGSS）设定三维框架基础，明确不将核心学科概念作为供学习者直接消费的解释，并将孤立[[Variable|变量]]以识别因果效应的心理学受控研究排除在证据基础之外。[[Argument_Zhang_2022_EPR|(L. Zhang et al., 2022, p. 1160)]]
 
 ---
 
@@ -195,3 +200,4 @@ updated: 2026-12-05
 > - [[Argument_McDonnell_2013_AmJE|McDonnell and Weatherford (2013)]] — 详细记录 NRC 研讨会及 2008 年报告如何将实证[[Research Translation|研究转化]]为议程工具的研究。
 > - [[Argument_Segerholm_Lindgren_Novak_2022_SJER|Segerholm et al. (2022)]] — 援引 NRC（2012）论断，揭示瑞典学校督察局督导中学者经世致用与被政治收编的双重结构性两难。
 > - [[Argument_Berliner_2002_ER|Berliner (2002)]] — 回应 2002 年 NRC 教育科学研究报告，赞同其设立权威学术辩论专家组以通过公开[[Peer Debriefing|同行审议]]达成教育研究共识的制度建议（pp. 18, 20）。
+> - [[Argument_Zhang_2022_EPR|L. Zhang et al. (2022)]] — 检视 NRC 1996 年《国家科学教育标准》与 2012 年《K-12 科学教育框架》，指出前者主要依据概念性文献倡导探究教学，后者则将孤立变量以识别因果效应的心理学受控研究排除在证据基础之外（pp. 1159–1160）。

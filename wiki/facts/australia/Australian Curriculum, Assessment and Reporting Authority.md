@@ -10,7 +10,7 @@ subtype: organization
 region: australia
 fact_region: "australia"
 fact_kind: "organization"
-fact_related_count: 21
+fact_related_count: 25
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dcfce7"
@@ -26,12 +26,15 @@ tags:
 related_concepts:
   - "[[Educational Brokerage Agency]]"
   - "[[Educational Decentralization]]"
+  - "[[Scientific Method]]"
+  - "[[Inquiry-Based Learning]]"
   - "[[Computerized Adaptive Testing]]"
   - "[[Curriculum Connection]]"
   - "[[Teacher Collaboration]]"
   - "[[Creativity]]"
   - "[[Neoliberalism]]"
   - "[[School Choice]]"
+  - "[[New Public Management]]"
 related_theories: []
 related_methods: []
 related_instruments: []
@@ -50,11 +53,12 @@ related_arguments:
   - "[[Argument_Verger_2019_Discourse]]"
   - "[[Argument_Sarbiewska_2019_KiW]]"
   - "[[Argument_Skourdoumbis_2024_AER]]"
+  - "[[Argument_Zhang_2022_EPR]]"
   - "[[Argument_Bouckaert_2023_OECD]]"
 confidence: high
 status: draft
 created: 2026-11-10
-updated: 2026-11-19
+updated: 2026-12-07
 ---
 
 ---
@@ -86,6 +90,7 @@ updated: 2026-11-19
 >   - **2014** 联邦政府委托开展国家课程审查，确认存在学科内容堆叠与“课程过载”（overcrowded curriculum）问题（[[Argument_Sarbiewska_2019_KiW|Sarbiewska, 2019, p. 128]]）。
 >   - **2015** 3 月各州教育部长商定精简方案，ACARA 组织全澳骨干小学教师与专家协作研讨，优化重构初等教育课程结构。
 >   - **2015–2018** 与澳大利亚教育服务社（[[Educational Services Australia|ESA]]）及[[Australian Institute for Teaching and School Leadership|AITSL]]深化底层技术与中介网络协同，构建全国教师与课标数字化基础设施（[[Argument_Skourdoumbis_2024_AER|Skourdoumbis & Rowe, 2024, p. 11]]）。
+>   - **2018** 修订十年级科学课程，强调学生运用[[Scientific Method|科学探究方法]]开展调查；此后发布的各学科课程草案因过度强调[[Inquiry-Based Learning|探究式学习]]引发广泛公众争议并进入修订（[[Argument_Zhang_2022_EPR|L. Zhang et al., 2022, p. 1159]]）。
 > 
 > - **2019–至今** **大纲第九版优化与全数字化统测**
 > 
@@ -143,3 +148,12 @@ updated: 2026-11-19
 > | [[Educational Services Australia]] | Fact (Organization) | 支撑 ACARA 数字化数据系统与行政运行底层架构的非营利母体组织。 |
 > | [[Australian Institute for Teaching and School Leadership]] | Fact (Organization) | 与 ACARA 共同构成澳大利亚教师专业标准与课程测评治理双支柱的国家中介机构。 |
 > | [[Australian Education Research Organisation]] | Fact (Organization) | 承接 ACARA 课程测评数据进行因果循证综合的国家级研究机构。 |
+
+---
+
+> [!evidence-grid-a] 相关研究索引
+> - [[Argument_Verger_2019_Discourse|Verger et al. (2019)]] — 剖析 ACARA 接管 NAPLAN 与上线 My School 平台在澳大利亚[[New Public Management|新公共管理]]与绩效问责转型中的核心作用（p. 259）。
+> - [[Argument_Sarbiewska_2019_KiW|Sarbiewska (2019)]] — 考察 ACARA 课程制定、2014 年课程过载审查及有效性年度监测机制（p. 128）。
+> - [[Argument_Skourdoumbis_2024_AER|Skourdoumbis and Rowe (2024)]] — 分析 ACARA 与 ESA、AITSL 共同构成的国家数字化教育中介网络协同机制（p. 11）。
+> - [[Argument_Bouckaert_2023_OECD|Bouckaert (2023)]] — 梳理《澳大利亚课程》八大学习领域、七项通用能力与三项跨课程优先事项的三维结构（p. 11）。
+> - [[Argument_Zhang_2022_EPR|L. Zhang et al. (2022)]] — 记录 ACARA 2018 年十年级科学课程修订强调科学探究调查及后续课程草案因过度强调探究式学习引发的公众争议（p. 1159）。
