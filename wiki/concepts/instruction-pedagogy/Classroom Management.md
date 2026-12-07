@@ -5,7 +5,7 @@ aliases:
 summary: "教师系统组织课堂学习环境的综合机制，涵盖时间在任务利用、积极行为预期、规则常规、非惩罚性重定向与支持性学习文化。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 53
+related_count: 54
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -75,10 +75,11 @@ related_arguments:
   - "[[Argument_Kremers_2014_CooperativeLearning]]"
   - "[[Argument_Kalmendal_2025_PsyArXiv]]"
   - "[[Argument_Meyer_2014_InterpretingData]]"
+  - "[[Argument_Hattie_Hamilton_2020_Corwin]]"
 confidence: high
 status: active
 created: 2026-05-22
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 > [!def] Classroom Management
@@ -281,4 +282,5 @@ updated: 2026-12-07
 > - [[Argument_Koller_2014_WhatWorks|Köller (2014)]] — 结合德语区实证教育研究与[[John Hattie|哈蒂]]数据，阐明有效班级管理是教学三大基准维度之一，能显著提升在任务时间并减少干扰（$d=0.52$）。
 > - [[Argument_Kremers_2014_CooperativeLearning|Kremers (2014)]] — 以高主导性与高合作性及早期行为干预剖析课堂管理，阐明其对[[Cooperative Learning|合作学习]]“个体—同伴—小组”运作的前置保障（pp. 85–87）。
 > - [[Argument_Meyer_2014_InterpretingData|Meyer (2014, pp. 124–125)]] — 重审《可见的学习》表层与深层变量分类，将贯通一致的班级管理归为高效应表层特征并讨论分类边界。
+> - [[Argument_Hattie_Hamilton_2020_Corwin|Hattie and Hamilton (2020b)]] — 追踪四版数据库效应量回落（$0.52 \to 0.35$，纳入 Korpershoek et al., 2016 的 $d = 0.17$），提示需拆解具体有效成分（p. 18）。
 

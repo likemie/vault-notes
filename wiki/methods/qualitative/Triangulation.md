@@ -62,7 +62,7 @@ related_arguments:
 confidence: high
 status: stable
 created: 2026-06-01
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
@@ -185,3 +185,4 @@ updated: 2026-12-07
 > - [[Argument_Zhu_Yang_2023_HEP|Zhu and Yang (2023)]] — 结合[[Study Abroad|留学]]生统计年鉴、合作备忘录政策文本、跨国民调与媒体报道，对 40 位知情人的[[Semi-structured Interview|半结构化访谈]]口述数据展开多源三角互证。
 > - [[Argument_Heinze_2009_RP|Heinze et al. (2009)]] — 在欧美 20 项重[[Big Science|大科学]]突破的历史回溯案例中，结合 68 场关键知情人半结构化访谈、实验室学术出版物、专利申报书与机构历史档案实施多源数据三角互证。
 > - [[Argument_Dang_2017_ORE|Dang (2017)]] — 结合会议直接观察、30 余场精英深度访谈与多边政策文本实施三角互证，防范官方公关修辞与事后合理化偏差（pp. 3–4）。
+> - [[Argument_Hattie_Hamilton_2020_AsGoodAsGold|Hattie and Hamilton (2020a)]] — 论证单靠课堂观察、高利害测评或元分析等单一学习代理指标易受测量盲区与认知偏误干扰，主张整合多元评估、观察与跨研究证据实施三角互证以逼近真实学习增值（pp. 11–19）。

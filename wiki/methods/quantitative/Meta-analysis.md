@@ -168,7 +168,7 @@ related_instruments:
 confidence: high
 status: active
 created: 2026-05-01
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
@@ -451,3 +451,4 @@ updated: 2026-12-07
 > - [[Argument_Terhart_2011_JCS|Terhart (2011)]] — 二阶聚合的信息损耗、时效滞后与稳定性/变异性双重困境；详见 [[Critique of Meta-analysis]]。
 > - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 剖析 EEF 工具包在元分析聚合中合并异质构念（如体育参与与作业辅导）并遮蔽真实因果机制的谬误（pp. 118–123）。
 > - [[Argument_Cowen_2019_ERE|Cowen (2019)]] — 综合迪顿与卡特赖特因果推论批判，论证脱离机制理论时元分析仍受制于便利抽样偏倚与归纳外推谬误，并剖析其服务于官僚问责透明的制度根源。
+> - [[Argument_Hattie_Hamilton_2020_AsGoodAsGold|Hattie and Hamilton (2020a)]] — 梳理涵盖逾 9 万项研究的元分析证据体量与六项常见挑战，论证设定 $d > 0.40$ 门槛过滤发表偏倚假阳性、建立教育研究预注册机制及结合观测数据完善实施指导的必要性（pp. 17–19）。

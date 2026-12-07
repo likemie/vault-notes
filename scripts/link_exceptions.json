@@ -2567,6 +2567,10 @@
     {
       "sentence": "微格教学（录像并同伴互评）对教师专业发展极具价值；但结合“不存在无瑕的感知” (Nietzsche, 1891) 这一认识论原则，课堂观察绝不可单独用于评判产品或教师的终极效能，而必须与其他三角互证数据协同使用。",
       "target": "wiki/concepts/instruction-pedagogy/Peer Assessment.md"
+    },
+    {
+      "sentence": "现代教育中的中学毕业统考、国际文凭课程（International Baccalaureate, IB）、PISA、国际数学和科学趋势研究（Trends in International Mathematics and Science Study, TIMSS）与国际阅读素养进展研究（Progress in International Reading Literacy Study, PIRLS）延续了这一选拔与信号功能，虽无肉体风险却同样伴随高压力。",
+      "target": "wiki/methods/quantitative/Trend Study.md"
     }
   ]
 }

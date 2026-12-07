@@ -5,7 +5,7 @@ aliases:
 summary: "面向入小学前儿童开展的制度化早期保教、课程强化与补偿性干预项目的统称，涵盖普通学前班、全日制幼儿园、开端计划及面向高风险儿童的早期干预；在《可见的学习》学习者与学校领域归属学前干预因素（德语版附录 d = 0.45，MetaX 各类学前项目汇总 d = 0.27–0.51）。"
 type: concept
 domain: "educational-leadership-administration"
-related_count: 10
+related_count: 11
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -28,10 +28,11 @@ related_facts:
   - "[[Head Start]]"
 related_arguments:
   - "[[Argument_Zierer_2015_KAS]]"
+  - "[[Argument_Hattie_Hamilton_2020_Corwin]]"
 confidence: medium
 status: active
 created: 2026-10-22
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
@@ -45,7 +46,7 @@ updated: 2026-12-07
 > - **边界** 涵盖入学前的早期教育与补偿项目，区别于进入小学后的常态学科教学；不同子项目在目标群体、课程密度与持续时间上差异显著。
 
 > [!warning|limits] 适用局限
-> 如下方 MetaX 收录的五组[[Meta-analysis|元分析]]所示，学前教育项目的[[Effect Size|效应量]]受干预对象与课程内容高度调节：针对高风险或残障儿童的早期干预（$d = 0.51$）及早期读写与数感课程强化（Joo et al., 2019, $d = 0.66$–$0.93$）效应显著高于一般性环境评级或泛化托育比较，且部分[[Cohort Study|追踪研究]]提示早期增益若缺乏后续小学环境衔接易出现衰减（Bailey et al., 2020, $d = 0.02$）。
+> 如下方 MetaX 收录的五组[[Meta-analysis|元分析]]所示，学前教育项目的[[Effect Size|效应量]]受干预对象与课程内容高度调节：针对高风险或残障儿童的早期干预（$d = 0.51$）及早期读写与数感课程强化（Joo et al., 2019, $d = 0.66$–$0.93$）效应显著高于一般性环境评级或泛化托育比较，且部分[[Cohort Study|追踪研究]]提示早期增益若缺乏后续小学环境衔接易出现衰减（Bailey et al., 2020, $d = 0.02$）。[[Argument_Hattie_Hamilton_2020_Corwin|Hattie and Hamilton (2020b)]] 在 2009 至 2019 年四版数据库纵向对比中亦指出，随着近五年新增 5 项元分析，学前教育项目的汇总效应量由 $0.47$（2009）与 $0.45$（2012）回落至 $0.26$（2017）与 $0.28$（2019）；在 12 项元分析中除 La Paro and Pianta (2000, $d = 1.02$) 外其余 11 项均呈中小效应，且未参与者在四至五年级后普遍追平（p. 19）。
 
 ---
 
@@ -171,3 +172,4 @@ updated: 2026-12-07
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Zierer_2015_KAS|Zierer (2015)]] — 在《可见的学习》138 项因素附录表中收录学习者领域“学前教育项目”（$d = 0.45$），作为学生带入学校的先备背景因素之一（p. 33）。
+> - [[Argument_Hattie_Hamilton_2020_Corwin|Hattie and Hamilton (2020b)]] — 追踪学前教育项目在四版数据库中的效应量回落（$0.47 \to 0.45 \to 0.26 \to 0.28$），指出 12 项元分析中 11 项呈中小效应且未参与者常在四至五年级后追平（p. 19）。

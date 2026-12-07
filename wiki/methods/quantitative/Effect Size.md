@@ -137,7 +137,7 @@ related_instruments:
 confidence: high
 status: active
 created: '2026-05-01'
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
@@ -329,3 +329,4 @@ updated: 2026-12-07
 > - [[Argument_Cowen_2015_CHESS|Cowen et al. (2015)]] — 从因果外推视角指出平均效应量掩盖亚群体正负分化，并批评 EEF 工具包仅以平均进步月数呈现效应而缺失研究间离散度指标（pp. 5–6, 15–16）。
 > - [[Argument_Cowen_2019_ERE|Cowen (2019)]] — 从官僚制政治经济学视角阐明单一效应量呈现虽能为高层决策者提供表面透明的问责依据，却制造虚假精确感并抽空教师所需的因果机制背景。
 > - [[Argument_Wiliam_2019_ERE|Wiliam (2019)]] — 指出 Hattie (2009) $d=0.40$ 门槛混淆毛效应与净效应，并以 READY4K! 证明低成本小效应同样具备政策价值。
+> - [[Argument_Hattie_Hamilton_2020_AsGoodAsGold|Hattie and Hamilton (2020a)]] — 在评估教育干预时以 $d > 0.40$ 作为过滤发表偏倚低值假阳性的门槛，同时指出单一均值会掩盖效应离散度与“何地、何时、如何起效”的调节线索（p. 18）。

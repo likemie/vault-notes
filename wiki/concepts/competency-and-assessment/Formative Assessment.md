@@ -9,7 +9,7 @@ aliases:
 summary: "在教学过程中系统收集学生理解与表现证据、提供指向改进的对话式反馈并动态调整教与学行动的评价范式"
 type: concept
 domain: "competency-and-assessment"
-related_count: 52
+related_count: 53
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -78,10 +78,11 @@ related_arguments:
   - "[[Argument_Meyer_2014_InterpretingData]]"
   - "[[Argument_Deng_2016_CE]]"
   - "[[Argument_Biggs_1999_HERD]]"
+  - "[[Argument_Hattie_Hamilton_2020_Corwin]]"
 confidence: high
 status: active
 created: 2026-05-25
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 > [!def] Formative Assessment
@@ -181,6 +182,7 @@ updated: 2026-12-07
 > - **2014 年 — 深层结构归类与跨基本形式脚手架整合** [[Hilbert Meyer|希尔伯特·迈耶]]（[[Argument_Meyer_2014_InterpretingData|Meyer, 2014, pp. 126–127, 129]]）将形成性评价列入高推理教学深层结构前列，并同时将其设为[[Direct Instruction|直接教学]]与[[Individualised Instruction|个别化教学]]的专属脚手架，主张反馈应嵌入作业进行过程之中。
 > - **2016 年 — 高利害选拔体制中的工具性吸纳** [[Zongyi Deng|邓宗怡]]与戈皮纳坦（[[Argument_Deng_2016_CE|Deng & Gopinathan, 2016]]）记录新加坡在实施“[[Teach Less, Learn More|少教多学]]”时引入形成性评价，揭示在统考支配下形成性工具常被教师改造为快速筛查应试盲区的诊断手段。
 > - **2019 年 — 英格兰 AfL 改革成效落空与学习理论反思** [[Argument_Cowen_2019_ERE|Cowen (2019)]] 援引克里斯托杜卢（Christodoulou, 2016）指出，英格兰促进学习的评价（AfL）虽使教师反馈量大幅增加，却因混淆形成性与总结性评价、绩效管理扭曲优先级及忽视将复杂技能拆解为可练习子任务的学习理论而未能提升学生成绩。
+> - **2020 年 — 二阶元分析效应量重估与条件边界明确** [[Argument_Hattie_Hamilton_2020_Corwin|Hattie and Hamilton (2020b)]] 披露，Visible Learning 数据库中的“提供形成性评价”在 2009 与 2012 年版（仅 1 项元分析）效应量为 $d = 0.90$，在纳入 1 项新元分析并将另 1 项重分类后，2017 年降至 $0.48$，2019 年降至 $0.34$；该变化表明形成性评价的成效高度取决于反馈的针对性、具体性以及被教学行动采纳的程度（p. 17）。
 > - **2023 年 — 批判性思维与[[Creativity Assessment|创造力评价]]整合** 布卡尔特（[[Argument_Bouckaert_2023_OECD|Bouckaert, 2023]]）结合 [[OECD]] 跨国项目，倡导将形成性评价作为培养学生高阶思维与创新素养的核心脚手架。
 
 ---
@@ -263,3 +265,5 @@ updated: 2026-12-07
 > - [[Argument_Koller_2014_WhatWorks|Köller (2014)]] — 结合德语区实证教育研究审读可见学习，报告规则性测验结合形成性反馈[[Effect Size|效应量]]达 $d > 0.60$，并将形成性评估确立为落实教学质量三大基准维度与循证教学改进的核心基石（pp. 31, 35–36）。
 > - [[Argument_Meyer_2014_InterpretingData|Meyer (2014, pp. 126–127, 129)]] — 将形成性评价归入高推理教学深层结构前列，并设为直接与个别化教学的过程性反馈脚手架。
 > - [[Argument_Cowen_2019_ERE|Cowen (2019)]] — 援引英格兰促学评价（AfL）高反馈量却零成效案例（Christodoulou, 2016），说明脱离形成性与总结性区分及学习理论的反馈推广难以生效。
+> - [[Argument_Hattie_Hamilton_2020_AsGoodAsGold|Hattie and Hamilton (2020a)]] — 主张以形成性与总结性评价（Evaluation）取代评估（Assessment）二分，指出同一工具视用途而定且形成性评价同样须具备高测量效度与信度（pp. 16–17）。
+> - [[Argument_Hattie_Hamilton_2020_Corwin|Hattie and Hamilton (2020b)]] — 追踪“提供形成性评价”在 Visible Learning 四版数据库中的效应量回落（$0.90 \to 0.90 \to 0.48 \to 0.34$），说明其效能取决于反馈的具体性与采纳度（p. 17）。

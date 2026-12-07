@@ -21899,7 +21899,7 @@
       "seen_in": [
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md"
       ],
-      "title": ""
+      "title": "The conscious mind: In search of a fundamental theory"
     },
     "Chamberlain, 1969": {
       "doi": "",
@@ -27526,7 +27526,9 @@
       ],
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/concepts/instruction-pedagogy/Worked Examples.md"
+      ],
       "title": "The Design and Utilization of Effective Worked Examples: A Meta-Analysis"
     },
     "Crist, 1994": {
@@ -30573,7 +30575,7 @@
       "seen_in": [
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md"
       ],
-      "title": ""
+      "title": "Consciousness explained"
     },
     "Dennis et al., 2016": {
       "datasets": [
@@ -34973,7 +34975,9 @@
       ],
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/concepts/teacher-education/Collective Teacher Efficacy.md"
+      ],
       "title": "Meta-Analysis of the Relationship Between Collective Teacher Efficacy and Student Achievement"
     },
     "Eemeren & Grootendorst, 1984": {
@@ -38937,7 +38941,7 @@
         "wiki/concepts/educational-philosophy/Scientism.md",
         "wiki/concepts/teacher-education/Teacher Professional Agency.md"
       ],
-      "title": ""
+      "title": "Cargo cult science: Some remarks on science, pseudoscience, and learning how to not fool yourself"
     },
     "Feynman, 1999": {
       "doi": "",
@@ -39337,7 +39341,9 @@
       ],
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/concepts/teacher-education/Teacher Credibility.md"
+      ],
       "title": "A meta-analytical review of teacher credibility and its associations with teacher behaviors and student outcomes."
     },
     "Finn, 1991": {
@@ -43999,7 +44005,6 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md",
         "wiki/concepts/research-methodology/Critique of Meta-meta-analysis.md",
         "wiki/persons/us/Robert Marzano.md"
       ],
@@ -45382,6 +45387,7 @@
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch17.md",
         "wiki/arguments/journal-articles/Journal of Formative Design in Learning/Argument_Handley_2021_JFDL.md",
         "wiki/arguments/journal-articles/Review of Education/Argument_Higgins_2016_ROE.md",
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md",
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_AsGoodAsGold.md",
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md",
         "wiki/methods/quantitative/Meta-analysis.md",
@@ -47294,8 +47300,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/New Zealand Journal of Educational Studies/Argument_Snook_2010_NZJES.md",
-        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md"
+        "wiki/arguments/journal-articles/New Zealand Journal of Educational Studies/Argument_Snook_2010_NZJES.md"
       ],
       "title": ""
     },
@@ -52114,10 +52119,11 @@
         "wiki/concepts/instruction-pedagogy/Teacher as Activator.md",
         "wiki/concepts/instruction-pedagogy/Visible Learning.md",
         "wiki/concepts/learning-science-cognitive-science/Spaced Practice.md",
+        "wiki/concepts/learning-science-cognitive-science/Study Skills Programs.md",
         "wiki/facts/new-zealand/Visible Learning Meta-X.md",
         "wiki/persons/new-zealand/John Hattie.md"
       ],
-      "title": ""
+      "title": "Learning strategies: A synthesis and conceptual model"
     },
     "Hattie & Donoghue, 2016a": {
       "datasets": [
@@ -53791,7 +53797,7 @@
       "seen_in": [
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md"
       ],
-      "title": ""
+      "title": "Stayers and leavers: Early-career teacher effectiveness and attrition"
     },
     "Henry, 2012": {
       "doi": "",
@@ -58279,14 +58285,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/instruments/inventories/California Critical Thinking Disposition Inventory.md"
-      ],
-      "title": ""
-    },
-    "Institute for Statistics, 2013": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md"
       ],
       "title": ""
     },
@@ -76891,7 +76889,7 @@
       "seen_in": [
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md"
       ],
-      "title": ""
+      "title": "Ensuring fair and reliable measures of effective teaching: Culminating findings from the MET project's three-year study"
     },
     "MEXT, 2004": {
       "doi": "",
@@ -79696,7 +79694,7 @@
       "seen_in": [
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md"
       ],
-      "title": ""
+      "title": "The psychology of science: A reconnaissance"
     },
     "Mason & Otero, 2021": {
       "datasets": [
@@ -81128,7 +81126,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md",
-        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_AsGoodAsGold.md"
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_AsGoodAsGold.md",
+        "wiki/concepts/competency-and-assessment/Within-School Variance.md"
       ],
       "title": "How good is Australian school education?"
     },
@@ -83246,7 +83245,7 @@
       "seen_in": [
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md"
       ],
-      "title": ""
+      "title": "The methodology of evaluation"
     },
     "Michael Spence, 1973": {
       "doi": "",
@@ -89180,7 +89179,7 @@
       "seen_in": [
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md"
       ],
-      "title": ""
+      "title": "The halo effect: Evidence for unconscious alteration of judgments"
     },
     "Nisbett & Wilson, 1977": {
       "doi": "",
@@ -89976,7 +89975,7 @@
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_AsGoodAsGold.md",
         "wiki/concepts/research-methodology/Critique of Meta-analysis.md"
       ],
-      "title": ""
+      "title": "The hidden lives of learners"
     },
     "Nutley et al., 2002": {
       "doi": "",
@@ -109425,7 +109424,7 @@
       "seen_in": [
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md"
       ],
-      "title": ""
+      "title": "The methodology of evaluation"
     },
     "Scriven, 1994": {
       "doi": "",
@@ -109504,7 +109503,7 @@
       "seen_in": [
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md"
       ],
-      "title": ""
+      "title": "The mystery of consciousness"
     },
     "Sears et al., 1957": {
       "doi": "",
@@ -110412,7 +110411,7 @@
       "seen_in": [
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md"
       ],
-      "title": ""
+      "title": "The technological singularity"
     },
     "Shannon, 1991": {
       "doi": "",
@@ -124076,6 +124075,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md",
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_AsGoodAsGold.md"
       ],
       "title": "Data for the Sustainable Development Goals"
@@ -131141,7 +131141,7 @@
       "seen_in": [
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md"
       ],
-      "title": ""
+      "title": "Philosophical investigations"
     },
     "Wittgenstein, 1974": {
       "doi": "",
@@ -131158,7 +131158,9 @@
       ],
       "doi": "",
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/concepts/instruction-pedagogy/Worked Examples.md"
+      ],
       "title": "How effective are instructional explanations in example-based learning? A meta-analytic review"
     },
     "Witzel, 2000": {
@@ -137757,14 +137759,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Yu_Xie_2025_JHE.md"
-      ],
-      "title": ""
-    },
-    "斯克里文, 1967": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md"
       ],
       "title": ""
     },

@@ -91,7 +91,7 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-05-02'
-updated: 2026-12-06
+updated: 2026-12-08
 ---
 
 ---
@@ -279,4 +279,5 @@ updated: 2026-12-06
 > - [[Argument_Slavin_2019_EducPsychol\|Slavin (2019)]] — 论述[[Evidence-Based Education\|循证教育]]改革如何通过大样本预注册、锁定统计分析计划（SAP）、[[Evaluator Independence\|第三方独立评估]]与独立标准化测验等严格质控标准，从根本上化解教育研究中的[[Replication in Education Research\|复现危机]]与开发者偏倚。
 > - [[Argument_Kalmendal_2025_PsyArXiv\|Kalmendal et al. (2025)]] — 在 OSF 实施预注册开展全量[[Metascience|元科学]]审计，将预注册规程创新性应用于检验宏观证据库《[[Visible Learning|可见的学习]]》，以无偏的事前[[Analytic Framework|分析框架]]实证终结了其数据可[[Reliability|信度]]。
 > - [[Argument_Wang_Barabasi_2021_Cambridge_Unit10|Wang & Barabási (2021)]] — 论述自 2019 年起从医学向心理学等全学科扩展的“预注册革命”，提出将方案预注册与项目拨款及顶刊录用硬性挂钩，全系统化解从众扎堆与负面数据隐匿的治理路径。
+> - [[Argument_Hattie_Hamilton_2020_AsGoodAsGold|Hattie and Hamilton (2020a)]] — 针对元分析面临的文件抽屉问题，倡议效仿医学界建立全球教育研究预注册制度，强制在研究启动前登记方案并记录阴性结果（p. 18）。
 

@@ -168,3 +168,4 @@ updated: 2026-12-08
 > - [[Argument_Freeman_1995_CJE|Freeman, 1995]] — 援引[[Bengt-Åke Lundvall|伦德瓦尔]]（Lundvall, 1993）关于不确定性、本地化学习与有限理性的微观假说，[[Falsification|证伪]]跨国公司抹平国家差异的全球化神话，论证国家与[[Regional Innovation System|区域创新系统]]在维持制度多样性与试错空间中的决定性功能。
 > - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch19|Cohen et al., 2011, Ch. 19]] — 在基于主体建模（[[Agent-based Modelling|ABM]]）与复杂系统仿真中，以有限理性主体为基本行动单位，模拟微观互动如何自下而上生成宏观复杂网络模式。
 > - [[Argument_Cowen_2019_ERE|Cowen (2019)]] — 将有限知识与有限理性作为非机会主义[[Public Choice Theory|公共选择理论]]与[[Tullock's Bureaucracy Theory|图洛克官僚制理论]]的认知前提，解释中央教育官僚为何依赖简化的实验[[Evidence Standards|证据标准]]来缓解跨层级协调与委托监督困境。
+> - [[Argument_Hattie_Hamilton_2020_AsGoodAsGold|Hattie and Hamilton (2020a)]] — 援引行为经济学有限理性与 15 类[[Cognitive Bias|认知偏误]]研究，解释教育采购者为何在时间受限下偏好华而不实的产品并事后合理化选择（pp. 6–9）。
