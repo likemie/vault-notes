@@ -82,7 +82,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-06-14
-updated: 2026-11-16
+updated: 2026-12-07
 ---
 
 ---
@@ -162,7 +162,7 @@ updated: 2026-11-16
 > **个体主观经验对社会世界的建构律** 伯勒尔与摩根指出，主观主义研究取向的核心在于关注个体如何创造、修正和解释其身处的世界。社会世界本质上是一个主观的、相对主义的意义系统，而非独立于人类知觉之外的客观物质实体；研究者绝不能采用自然科学剥离主体经验的外在测量方式，而必须投身于行动者的生活经验中，通过[[Idiographic\|个例式]]进路理解具体情境下社会行动的主观规则。[[Argument_Cohen_Manion_Morrison_2011_Routledge\|Cohen et al. (2011, Ch. 1)]]
 
 > [!claim] [[Thomas Barr Greenfield\|Greenfield, T. B.]]
-> **组织作为被发明的社会实在** 托马斯·巴尔·格林菲尔德（Thomas Barr Greenfield）在反思组织理论时提出，学校和组织绝是特定人群在特定历史时刻发明的社会实在，有别于具有客观生命机能的有机体。组织内部的规则、权力结构与层级秩序，本质上是掌握权力者的价值观的制度化[[Externalization\|外化]]；理解组织的运行机制，关键在于探求组织成员赋予其自身行动的意义网络以及多元利益主体间的价值观冲突，有别于测量其外在产出指标。[[Argument_Cohen_Manion_Morrison_2011_Routledge\|Cohen et al. (2011, Ch. 1)]]
+> **组织作为被发明的社会实在** 托马斯·巴尔·格林菲尔德（Thomas Barr Greenfield）在反思组织理论时提出，学校和组织是特定人群在特定历史时刻发明的社会实在，有别于具有客观生命机能的有机体。组织内部的规则、权力结构与层级秩序，本质上是掌握权力者的价值观的制度化[[Externalization\|外化]]；理解组织的运行机制，关键在于探求组织成员赋予其自身行动的意义网络以及多元利益主体间的价值观冲突，有别于测量其外在产出指标。[[Argument_Cohen_Manion_Morrison_2011_Routledge\|Cohen et al. (2011, Ch. 1)]]
 
 ---
 
@@ -198,7 +198,7 @@ updated: 2026-11-16
 ---
 
 > [!dev-timeline] 概念演变
-> - **19 世纪末–20 世纪初 — 古典人文历史主义奠基** [[Michael Sadler\|迈克尔·萨德勒]]（Michael Sadler）与[[Isaac Kandel\|艾萨克·坎德尔]]（Isaac Kandel）将比较教育学建立在对[[Intangible Spiritual Forces\|无形精神力量]]、民族历史与文化理想的主观同情性理解之上。[[Argument_Mattheou_2009_ScientificParadigm\|Mattheou (2009, pp. 59–60)]]
+> - **19 世纪末–20 世纪初 — 古典人文历史主义确立** [[Michael Sadler\|迈克尔·萨德勒]]（Michael Sadler）与[[Isaac Kandel\|艾萨克·坎德尔]]（Isaac Kandel）将比较教育学建立在对[[Intangible Spiritual Forces\|无形精神力量]]、民族历史与文化理想的主观同情性理解之上。[[Argument_Mattheou_2009_ScientificParadigm\|Mattheou (2009, pp. 59–60)]]
 > - **1950 年代末–1960 年代 — 战[[Postpositivism\|后实证主义]]对主观主义的系统清算** 比较教育学掀起争夺科学地位的运动，坦普尔顿、安德森与诺亚等人强烈要求废除主观主义、印象主义与哲学思辨，代之以大[[Sample Size Determination\|样本量]]化与[[Variable\|变量]]函数共变。[[Argument_Mattheou_2009_ScientificParadigm\|Mattheou (2009, pp. 61–62, 65–66)]]
 > - **1965–1970 年代初 — 霍姆斯[[Critical Dualism\|批判二元论]]的情境折衷** 霍姆斯运用波普尔批判二元论，将人类主观意志与文化信仰界定为“规范法则”，在批判实证派放逐主观精神的同时，实现了主观规范模式与客观社会学法则的综合。[[Argument_Mattheou_2009_ScientificParadigm\|Mattheou (2009, pp. 62–63, 67)]]
 > - **1975–1979 年 — 组织与社会学主观主义理论化** 格林菲尔德（1975）系统提出组织主观主义十维度理论，伯勒尔与摩根（1979）正式在四组假设构架中确立主观主义[[Paradigm\|范式]]（[[Nominalism\|唯名论]]、[[Interpretive Paradigm\|反实证主义]]、意志论与[[Idiographic\|个例式]]）。[[Argument_Cohen_Manion_Morrison_2011_Routledge\|Cohen et al. (2011, Ch. 1)]]
@@ -225,11 +225,18 @@ updated: 2026-11-16
 > - **跨国可比性与概括化难题** 过于执迷于个案的独特性与个别性，导致研究结论难以向更广泛的制度情境迁移，无法满足宏观教育系统政策规划与资源调配的决策需求。
 > - **对结构性力量的漠视** 偏重微观互动与主观意义赋予，容易忽视宏观资本主义经济结构、阶层再生产与国家强制权力对个体行动的客观硬性约束。
 
-> [!warning] 适用局限
+> [!warning|limits] 适用局限
 > 主观主义取向高度契合于微观学校文化剖析、教师与学生主体体验探究、以及政策实施过程中的意义建构研究；但不适宜单独用于需要精确投入产出核算、大样本财政预测或国家级教育质量宏观监测的研究场景。
 
 ---
 
-> [!evidence-grid] 相关研究索引
+> [!entry-map] 条目关联
+> - 上位维度：[[Epistemology|认识论]] / [[Ontology|本体论]]
+> - 对立概念：[[Objectivism|客观主义]]
+> - 关联范式：[[Positivism|实证主义]] / [[Critical Dualism|批判二元论]]
+
+---
+
+> [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Cohen_Manion_Morrison_2011_Routledge\|Cohen et al. (2011)]] — 详述伯勒尔与摩根的主观—客观四组假设构架，以及格林菲尔德组织主观主义十维度分析矩阵。
 > - [[Argument_Mattheou_2009_ScientificParadigm\|Mattheou (2009)]] — 系统考掘战后比较教育学中[[Positivism\|实证主义]]对主观主义的清洗运动、霍姆斯[[Critical Dualism\|批判二元论]]对主观规范的情境整合，以及后现代思潮对多元真理体制与主观阐释进路的重新合法化。
