@@ -33,6 +33,7 @@ related_concepts:
   - "[[Time Management]]"
   - "[[Alt-Ac]]"
   - "[[Performativity]]"
+  - "[[Ethics of Care]]"
   - "[[Research Administrator]]"
   - "[[Academic Freedom]]"
   - "[[Knowledge Production]]"
@@ -51,7 +52,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-11-25
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
@@ -114,7 +115,7 @@ updated: 2026-12-07
 ---
 
 > [!concept-proposition] 命题二｜转向另类学术岗位是女性学者对抗漠视照料特权与守护家庭生活界线的生存策略
-> **生涯转轨能动性与照料伦理捍卫** 探讨学术劳动力面对体制冷漠时的策略选择。
+> **生涯转轨能动性与[[Ethics of Care|照料伦理]]捍卫** 探讨学术劳动力面对体制冷漠时的策略选择。
 >
 > > [!claim] [[Argument_VanderKloet_Campisi_2023_JHEPM|Vander Kloet and Campisi (2023)]]
 > > **走出教职天梯作为捍卫照料边界的务实抗争** 范德克洛特与坎皮西通过加拿大高校[[Research Administrator|科研管理人员]]调查发现，多位拥有博士学位的女性受访者在叙述为何放弃教职时，明确指出常任轨体制对个人生活的无度侵蚀使其无法安心照料家庭与养育幼儿。受访者主动退出学术界教职天梯（stepping off the tenure track），不仅不是学术竞争的失败逃兵，而且构成了抵制学术界漠视照料特权、守护身心健康与家庭责任的策略性自我赋权。科研管理岗位所赋予的相对固定工时与可预测的考评要求，使学者重新获得了在工作之余“安心回家照料家人”的权利。[[Argument_VanderKloet_Campisi_2023_JHEPM|(Vander Kloet & Campisi, 2023, pp. 663–664)]]

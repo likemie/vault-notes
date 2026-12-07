@@ -8,7 +8,7 @@ aliases:
 summary: "教育干预在真实学校中是否按设计要求、足够强度和质量被执行的程度，是打开因果机制黑箱并区分实施失败与理论无效的核心中介"
 type: concept
 domain: "educational-policy-reform"
-related_count: 54
+related_count: 55
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -39,6 +39,7 @@ related_concepts:
   - "[[Meta-Representational Competence]]"
   - "[[Chain of Evidence]]"
   - "[[Technology Infusion]]"
+  - "[[Visible Learning]]"
   - "[[Fade-out Effect]]"
   - "[[Philosophy in Schools]]"
   - "[[Teacher Professional Agency]]"
@@ -47,6 +48,8 @@ related_concepts:
   - "[[Grandes Ecoles]]"
   - "[[Educational Evidence Clearinghouses]]"
   - "[[Attrition]]"
+  - "[[Effective Teaching]]"
+  - "[[Ethics of Care]]"
   - "[[Document]]"
   - "[[Evidence Standards]]"
 related_theories:
@@ -55,6 +58,7 @@ related_theories:
 related_methods:
   - "[[Randomised Controlled Trials]]"
   - "[[Effect Size]]"
+  - "[[Effectiveness Trial]]"
   - "[[Formative Program Evaluation]]"
   - "[[Implementation and Process Evaluation]]"
   - "[[Intent-to-Treat Analysis]]"
@@ -64,14 +68,19 @@ related_methods:
   - "[[Process Tracing]]"
   - "[[Black Box RCTs]]"
   - "[[Classroom Observation]]"
+  - "[[Meta-meta-analysis]]"
   - "[[Meta-analysis]]"
   - "[[Sample Size Determination]]"
-  - "[[Effectiveness Trial]]"
+  - "[[Research Synthesis]]"
 related_instruments:
   - "[[TIDieR]]"
-related_persons: []
+related_persons:
+  - "[[Steven M. Ross]]"
+  - "[[Jennifer R. Morrison]]"
+  - "[[John Hattie]]"
 related_facts:
   - "[[Education Endowment Foundation]]"
+  - "[[Baltimore County Public Schools]]"
   - "[[Students and Teachers Accessing Tomorrow]]"
   - "[[What Works Clearinghouse]]"
   - "[[Every Student Succeeds Act]]"
@@ -80,10 +89,11 @@ related_arguments:
   - "[[Argument_Edovald_Nevill_2021_ECNUROE]]"
   - "[[Argument_Brugelmann_2014_LocalPractice]]"
   - "[[Argument_Cowen_2015_CHESS]]"
+  - "[[Argument_McKnight_2020_Discourse]]"
 confidence: high
 status: active
 created: '2026-05-23'
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
@@ -102,7 +112,7 @@ updated: 2026-12-07
 > *"Evaluation of complex interventions requires a good theoretical understanding of how the intervention causes change... A weak effect in an evaluation may reflect implementation failure (or teething problems) rather than genuine failure of the intervention."*
 
 > [!citation-card] 证据审查中的实施保真度盲区
-> 证据审查与诸多研究报告同样普遍遗漏或仅轻描淡写地带过项目实施保真度。无论在何种试验中，尤其在实效试验中，负向或微弱的干预效应都可能源于实践者未能准确、完整地执行项目（Hill & Erickson, 2019; Jacob et al., 2019）；反之，高度正向的干预效应也可能部分归因于异常优厚的理想实施条件，例如将教师准备的质量或强度、开发者支持或学生项目使用量推至最大化。[[Argument_Ross_Morrison_2021_ECNUROE\|(Ross & Morrison, 2021, p. 112)]]
+> 证据审查与诸多研究报告同样普遍遗漏或仅轻描淡写地带过项目实施保真度。无论在何种试验中，尤其在[[Effectiveness Trial|实效试验]]中，负向或微弱的干预效应都可能源于实践者未能准确、完整地执行项目（Hill & Erickson, 2019; Jacob et al., 2019）；反之，高度正向的干预效应也可能部分归因于异常优厚的理想实施条件，例如将教师准备的质量或强度、开发者支持或学生项目使用量推至最大化。[[Argument_Ross_Morrison_2021_ECNUROE\|(Ross & Morrison, 2021, p. 112)]]
 >
 > *Also missing or given only cursory attention in evidence reviews (and many research reports) is the fidelity of program implementation. ... In either case, but especially in an effectiveness trial, negative or weak intervention effects could be due to practitioners' failure to apply the program correctly or fully (Hill & Erickson, 2019; Jacob et al., 2019). Conversely, highly positive intervention effects could be attributable in part to unusually favorable ("ideal") implementation conditions that maximize, for example, the quality or intensity of teacher preparation, developer support, or student program usage.*
 
@@ -165,11 +175,11 @@ updated: 2026-12-07
 > [!claim] Edovald, T. & Nevill, C.
 > **早期[[Black Box RCTs\|黑箱试验]]的证据困境与 [[Implementation and Process Evaluation\|IPE]] 制度化** 英国[[Education Endowment Foundation\|教育捐赠基金会]]（Education Endowment Foundation，EEF）在早期资助试验中发现，由于缺乏实施保真度测量，大量试验得出零结果后陷入了既道不明执行细节、又无法解释因果机制的黑箱尴尬（Morris et al., 2016）。为此，EEF 强制要求所有后续试验必须将量化 [[Randomised Controlled Trials\|RCT]] 与实施与过程评估（Implementation and Process Evaluation，IPE）深度嵌合，通过[[Classroom Observation|课堂观察]]编码、培训出勤追踪与 [[TIDieR]] 规程，确保[[Chain of Evidence\|证据链]]能够准确回答项目究竟是未被做好还是本身无效。[[Argument_Edovald_Nevill_2021_ECNUROE\|(Edovald & Nevill, 2021, pp. 53–54)]]
 
-> [!claim] Ross, S. M. & Morrison, J. R.
-> **实施进展作为项目质量的独立积极证据** 在对巴尔的摩郡公立学校师生共赴未来（[[Students and Teachers Accessing Tomorrow]]，STAT）项目进行五年纵向[[Formative Program Evaluation\|形成性项目评价]]时发现，尽管因多重外部[[Variable\|变量]]干扰未能检测到明确的学生统考成绩提升，但教师准备度、数字[[Technology Infusion\|技术融入]]课堂以及以学生为中心教学的实施保真度指标展现出极其稳固的增长。评估者强调，高保真度的实施进展本身就是项目质量和组织可持续性的关键积极证据，不能单凭不显著的期末测验全盘否定项目价值。[[Argument_Ross_Morrison_2021_ECNUROE\|(Ross & Morrison, 2021, pp. 118–123)]]
+> [!claim] [[Steven M. Ross|Ross, S. M.]] & [[Jennifer R. Morrison|Morrison, J. R.]]
+> **实施进展作为项目质量的独立积极证据** 在对[[Baltimore County Public Schools|巴尔的摩郡公立学校]][[Students and Teachers Accessing Tomorrow|师生共赴未来]]（[[Students and Teachers Accessing Tomorrow]]，STAT）项目进行五年纵向[[Formative Program Evaluation\|形成性项目评价]]时发现，尽管因多重外部[[Variable\|变量]]干扰未能检测到明确的学生统考成绩提升，但教师准备度、数字[[Technology Infusion\|技术融入]]课堂以及以学生为中心教学的实施保真度指标展现出极其稳固的增长。评估者强调，高保真度的实施进展本身就是项目质量和组织可持续性的关键积极证据，不能单凭不显著的期末测验全盘否定项目价值。[[Argument_Ross_Morrison_2021_ECNUROE\|(Ross & Morrison, 2021, pp. 118–123)]]
 
 > [!claim] Brügelmann
-> **二阶元分析脱离实施保真度诱发的效能误判** 汉斯·布吕格尔曼（Hans Brügelmann）在审读哈蒂《可见的学习》时指出，二阶[[Meta-analysis|元分析]]在汇聚数以百计的研究时，普遍未曾核验具体课堂对干预方案的真实遵循程度（Konzepttreue）。大量被标记为某教学法（如开放教学或计算机辅助教学）的课堂，实际上由缺乏专业素养或动机的一线教师以极低保真度敷衍操作；元分析将此类劣质执行的低分结果粗暴合并，却将效能低下归咎于教学方法本身无效，不仅抹杀了高保真度教师的卓越成效，更导致宏观证据体系对微观教学法作出严重失真的偏误评价。[[Argument_Brugelmann_2014_LocalPractice|(Brügelmann, 2014, p. 43)]]
+> **[[Meta-meta-analysis|二阶元分析]]脱离实施保真度诱发的效能误判** 汉斯·布吕格尔曼（Hans Brügelmann）在审读[[John Hattie|哈蒂]]《[[Visible Learning|可见的学习]]》时指出，二阶[[Meta-analysis|元分析]]在汇聚数以百计的研究时，普遍未曾核验具体课堂对干预方案的真实遵循程度（Konzepttreue）。大量被标记为某教学法（如开放教学或计算机辅助教学）的课堂，实际上由缺乏专业素养或动机的一线教师以极低保真度敷衍操作；元分析将此类劣质执行的低分结果粗暴合并，却将效能低下归咎于教学方法本身无效，不仅抹杀了高保真度教师的卓越成效，更导致宏观证据体系对微观教学法作出严重失真的偏误评价。[[Argument_Brugelmann_2014_LocalPractice|(Brügelmann, 2014, p. 43)]]
 
 ---
 
@@ -241,7 +251,8 @@ updated: 2026-12-07
 
 > [!warning] 适用局限
 > - **官方[[Educational Evidence Clearinghouses\|证据清算中心]]的制度盲区** 如美国有效教育评价所（[[What Works Clearinghouse]]，WWC）等权威机构在对研究评级时，长期过度偏重[[Random Assignment\|随机分配]]与[[Attrition\|样本流失]]等因果[[Internal Validity\|内部效度]]指标，普遍缺乏对实施保真度、教师准备课时、学生实际使用强度与现场成本的结构化采集，导致高星级项目在一线学校采购时常常遭遇落地失败。[[Argument_Ross_Morrison_2021_ECNUROE\|(Ross & Morrison, 2021, pp. 120–122)]]
-> - **元分析与二阶元分析中保真度数据的系统性缺失** 大规模跨研究综合（如哈蒂元分析）通常仅提取不同教学方法的抽象标签与终结性均值，普遍忽视原始研究中的实施遵循度（Konzepttreue）。缺乏保真度控制的元分析极易将劣质操作造成的负面数据等同于方法本身的缺陷，诱发轻率叫停有效教学创新的行政误判。[[Argument_Brugelmann_2014_LocalPractice|(Brügelmann, 2014, p. 43)]]
+> - **元分析与二阶元分析中保真度数据的系统性缺失** 大规模跨[[Research Synthesis|研究综合]]（如哈蒂元分析）通常仅提取不同教学方法的抽象标签与终结性均值，普遍忽视原始研究中的实施遵循度（Konzepttreue）。缺乏保真度控制的元分析极易将劣质操作造成的负面数据等同于方法本身的缺陷，诱发轻率叫停[[Effective Teaching|有效教学]]创新的行政误判。[[Argument_Brugelmann_2014_LocalPractice|(Brügelmann, 2014, p. 43)]]
+> - **程序忠实度对关系性[[Ethics of Care|关怀伦理]]的排挤** 当教育体系将“忠实”界定为对外部循证脚本与研究指标的顺从时，容易挤压诺丁斯（Noddings, 1986）意义上“对人的忠实”与基于地方情境的关怀判断，使一线教师在外部标准与学生实际需要之间陷入张力（[[Argument_McKnight_2020_Discourse|McKnight & Whitburn, 2020, p. 38]]）。
 
 ---
 
@@ -263,3 +274,4 @@ updated: 2026-12-07
 > - [[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald and Nevill (2021)]] — 系统梳理了英国[[Education Endowment Foundation\|教育捐赠基金会]]（EEF）在大规模学校现场试验中推进[[Implementation and Process Evaluation\|实施与过程评估]]（IPE）规范化的制度演进，深入剖析了规模化扩张引发的培训稀释、大样本功效诉求与现场保真度的张力，以及应对实施妥协的方法学规程。
 > - [[Argument_Brugelmann_2014_LocalPractice|Brügelmann (2014)]] — 从二阶元分析对实施遵循程度（Konzepttreue）的系统忽视切入，批判哈蒂数据体系将劣质低保真度操作造成的低效应错误归因于教学方法本身无效的方法论缺陷（p. 43）。
 > - [[Argument_Cowen_2015_CHESS|Cowen et al. (2015)]] — 结合加州缩班失败案例与英格兰 22 位教师访谈，揭示支持因素缺失时忠实执行的局限，提出以“流动性”替代机械忠实度（pp. 11–13, 24, 35–36）。
+> - [[Argument_McKnight_2020_Discourse|McKnight and Whitburn (2020)]] — 对比技术性的程序忠实度与诺丁斯（Noddings, 1986）“对人的忠实”，指出可见学习将教师忠实从回应学生与地方情境转向顺从外部研究脚本（p. 38）。

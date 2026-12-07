@@ -119,7 +119,9 @@ related_concepts:
   - "[[Floor and Ceiling Effects]]"
   - "[[Developer-Made Measures]]"
   - "[[Third Voice]]"
+  - "[[Ableism]]"
   - "[[Ontology]]"
+  - "[[Ethics of Care]]"
   - "[[Critical Thinking]]"
   - "[[Criterion-Referenced Test]]"
   - "[[Primary and Secondary Documents]]"
@@ -135,6 +137,7 @@ related_concepts:
   - "[[Teacher Mindframes]]"
   - "[[Teacher Collaboration]]"
   - "[[Cult of Efficiency]]"
+  - "[[Observing-Position Epistemology]]"
   - "[[Research Utilization]]"
   - "[[Science and Technology Studies]]"
 related_theories:
@@ -197,6 +200,7 @@ related_persons:
   - "[[Klaus Zierer]]"
   - "[[Hilbert Meyer]]"
   - "[[Charles Taylor]]"
+  - "[[Alexander Hamilton]]"
   - "[[Jürgen Habermas]]"
 related_facts:
   - "[[Visible Learning Branding and Global Influences]]"
@@ -249,6 +253,7 @@ related_arguments:
   - "[[Argument_Bates_2017_CognitionEducationTrust]]"
   - "[[Argument_Rømer_2018_EPT]]"
   - "[[Argument_Blass_2020_JESP]]"
+  - "[[Argument_Hattie_Hamilton_2020_Corwin]]"
   - "[[Argument_Jansen_2026_EPR]]"
   - "[[Argument_Qvortrup_2015_Paideia]]"
   - "[[Argument_Sarbiewska_2019_KiW]]"
@@ -458,7 +463,7 @@ updated: 2026-12-08
 > - **2018 — 教育哲学与教学论审查：[[Pure Evaluation|纯粹评价]]与[[Epistemology|认识论]][[Category Mistake|范畴错误]]** 丹麦学者罗默（[[Argument_Rømer_2018_EPT|Rømer, 2018]]）在《教育哲学与理论》（EPT）发表哲学批判，将可见学习定性为教育与教学完全屈从于简陋评价图式（纯粹评价）的产物；通过对反馈概念的[[Philosophical Analysis in Education|哲学分析]]，论证哈蒂将[[Feedback|教学反馈]]窄化为“缩小当前状态与目标差距”在逻辑上混淆了目的、手段与评估，构成范畴错误；并揭示哈蒂试图依托波普尔世界三理论确立客观证据基础，实质理论建构却滑向[[Radical Constructivism|激进建构主义]]与独我论，形成认识论自相矛盾。
 > - **2019 — 变差系数统计检验与本土制度陷阱警告** 俄罗斯学者戈洛夫钦（[[Argument_Golovchin_2019_ESC|Golovchin, 2019]]）首次使用变差系数（$V_\sigma = 56.87\%$）对 Hattie 效应量模型进行数理同质性检验，实证证实其数据集极端不均且缺乏质控，并结合俄教师生存困境（79% 受困于报表、仅 16% 职业声望）警示西方[[Policy Borrowing|政策借用]]可能引发的去专业化危机与制度陷阱。
 > - **2015–2020 — 教学论深化、三阶段转向与批评反思潮** Hattie 进一步提炼八项教师思维框架、DIE 模型与高等教育六大高影响条件，并与 Donoghue (2016) 合作放弃单一线性排行榜、转向“三输入（技能/意愿/激情）—三阶段（表层/深层/迁移）”学习模型；[[Argument_Blass_2020_JESP|Blass (2020)]] 揭示政策建制仍将 1980–1990 年代历史数据当作抵制[[Project-Based Learning|项目式学习]]与[[Inquiry-Based Learning|探究式教学]]的借口，与哈蒂晚期肯定低风险失败探究与学习热情的立场产生显著滞后；同时斯堪的纳维亚学者提出“反馈文化”再诠释，批判学者发起关于[[Neo-Taylorism|新泰勒主义]]与知识形态窄化的深层学理争鸣。[[Argument_Hattie_2015_SOTLP|(Hattie, 2015a)]]; [[Argument_Fredens_2015_Paideia|(Fredens, 2015)]]; [[Argument_Eacott_2019_IJLE|(Eacott, 2019)]]; [[Argument_Blass_2020_JESP|(Blass, 2020)]]
-> - **2020 — 方法论系统回应、取消排名与教育版 TripAdvisor 定位** [[John Hattie|哈蒂]]与汉密尔顿（[[Argument_Hattie_Hamilton_2020_Corwin|Hattie & Hamilton, 2020]]）基于 1,600 余项元分析与 273 项影响因素发布方法论辩护报告，公开承认普通语言效应量编码失误与手提箱式数据重叠缺陷，取消效应量排名并改按七大领域与三十二个子领域字母顺序排列，将二阶元分析界定为概率性教育版 TripAdvisor，并将实践循环拓展为诊断—干预—实施—评估四步行动模型（pp. 1, 13–25）。
+> - **2020 — 方法论系统回应、取消排名与教育版 TripAdvisor 定位** [[John Hattie|哈蒂]]与[[Alexander Hamilton|汉密尔顿]]（[[Argument_Hattie_Hamilton_2020_Corwin|Hattie & Hamilton, 2020]]）基于 1,600 余项元分析与 273 项影响因素发布方法论辩护报告，公开承认普通语言效应量编码失误与手提箱式数据重叠缺陷，取消效应量排名并改按七大领域与三十二个子领域字母顺序排列，将二阶元分析界定为概率性教育版 TripAdvisor，并将实践循环拓展为诊断—干预—实施—评估四步行动模型（pp. 1, 13–25）。
 > - **2021–至今 — 欧洲跨国治理实证与[[Practitioner Enquiry|实践者探究]]校准** 欧洲实证研究（[[Argument_Kelly_2025_ROE|Kelly et al., 2025]]）揭示一线实践者在不同治理体制下对 VL 的差异化吸收：苏格兰依托“实践者探究”对其开展去魅与本土校准，德国作为校本教研参考，打破单一商业化崇拜迷思。
 > - **2021 — 思想史考证与理论根基的批判解构** 丹麦学者尼尔森与克利特默勒（[[Argument_Nielsen_2021_NordPsych|Nielsen & Klitmøller, 2021a]]）发表批判专文，打破哈蒂自诩的客观统计学家形象与[[Radical Constructivism|激进建构主义]]标签，思想史溯源证实其本质承袭自[[B. F. Skinner|斯金纳]]与[[Robert Glaser|格拉泽]]的[[Behaviorism|行为主义]]教学工程论；从舍恩[[Technical Rationality|技术理性]]视角揭示其剔除 [[Socioeconomic Status|SES]] [[Interaction Effect|调节效应]]制造阶级盲假象、自认 $0.40$ 为修辞性“故事”却一刀切抹平学段差异，并对覆盖 92% [[Sample Size Determination|样本量]]的核心反馈一阶元分析进行逐篇文献学细读，确证其底层数据存在严重的[[Construct|构念]]错位与异质拼贴。
 > - **2023 — 政治经济学与[[Cargo Cult Science|货物崇拜科学]]深度解构** 约翰逊与詹森（[[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023]]）从科学哲学与批判政策分析视角，系统揭露 VL 隐藏计算公式的简单算术平均、对 Glass and Smith (1979) [[Class Size|班级规模]]结论的失真提取、新泰勒制全景监控以及兼任商业咨询机构董事的高额版税链条，将其定性为服务于新自由主义财政紧缩的货物崇拜科学。
@@ -504,7 +509,7 @@ updated: 2026-12-08
 > - **实验清晰度谬误、范围限制与三级聚合失真** 辛普森与里格利批判二阶/三阶排行榜在零干预对照、窄化人群范围限制（[[Floor and Ceiling Effects|range restriction]]）与[[Developer-Made Measures|开发者自编测验]]上的系统偏差，指出高排位因素主要反映低噪声受控实验的测量清晰度，三阶均值跨级过滤了时长、学段与课程上下文。[[Argument_Simpson_2017_JEdPolicy|(Simpson, 2017)]]; [[Argument_Wrigley_2018_BERJ|(Wrigley, 2018)]]; [[Argument_Simpson_2019_ERE|(Simpson, 2019)]]; [[Argument_Wrigley_2019_ERE|(Wrigley & McCusker, 2019)]]
 > - **政策引文过滤与学校研究整合限制** 北欧五国实证追踪显示学术明星引文在法定行政法令阶段被过滤超 95%；109 项研究[[Systematic Review|系统综述]]进一步指出自上而下推行循证指标极易流于象征性合规，学校研究改进依赖信任、可持续结构与[[Third Voice|第三声音]]整合条件。[[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, pp. 547–548)]]; [[Argument_Hagevold_Forsstrom_Keles_2026_ERR|(Hagevold et al., 2026)]]
 > - **[[Cargo Cult Science|货物崇拜科学]]与政治经济学** 约翰逊与詹森系统解构其方法论不透明、简单算术平均与政商旋转门机制。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023)]]
-> - **文化政治、性别与能力主义批判** 麦克奈特（Lucinda McKnight）与惠特伯恩（Ben Whitburn）指出其视觉隐喻结盟新自由主义全景监控、男性化凝视与强制健全主义，通过多平台资本主义将教师智慧商品化后回售，并在[[Ontology|本体论]]与认识论上抹除视障师生与关怀伦理。[[Argument_McKnight_2020_Discourse|(McKnight & Whitburn, 2020, pp. 32–42)]]
+> - **文化政治、性别与[[Ableism|能力主义]]批判** 麦克奈特（Lucinda McKnight）与惠特伯恩（Ben Whitburn）指出其视觉隐喻结盟新自由主义全景监控、男性化凝视与强制健全主义，通过多平台资本主义将教师智慧商品化后回售，并在[[Ontology|本体论]]与认识论上抹除视障师生与[[Ethics of Care|关怀伦理]]。[[Argument_McKnight_2020_Discourse|(McKnight & Whitburn, 2020, pp. 32–42)]]
 > - **数据与文化局限** 原始元分析主要基于英语国家历史文献，直接跨语境迁移到非英语国家或不同社会文化体制中存在显著适应性障碍。[[Argument_Golovchin_2019_ESC|(Golovchin, 2019, p. 232)]]
 
 > [!warning|limits] 适用局限
@@ -596,7 +601,7 @@ updated: 2026-12-08
 > - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 检视 EEF 与 VL 跨级均值对实验异质性与窄化证据的放大，警示其对教育民主讨论与多元课程目标的挤压。
 > - [[Argument_Blass_2020_JESP|Blass (2020)]] — 揭示澳大利亚政策建制仍援引 1980–1990 年代数据抵制探究教学，对照哈蒂（Hattie & Donoghue, 2016; Hattie, 2020）放弃排名并转向三阶段学习模型的晚期演变。
 > - [[Argument_Qvortrup_2015_Paideia|Qvortrup (2015)]] — 批判 VL 测量工具对表层技能的偏向，倡导建立区分知识层次的动态学习模型。
-> - [[Argument_Qvortrup_2019_NordSTEP|Qvortrup (2019)]] — 以观察位置认识论与系统论结构耦合为 VL 辩护，论证教师专业判断是连接统计概率与课堂情境的缺失环节。
+> - [[Argument_Qvortrup_2019_NordSTEP|Qvortrup (2019)]] — 以[[Observing-Position Epistemology|观察位置认识论]]与系统论结构耦合为 VL 辩护，论证教师专业判断是连接统计概率与课堂情境的缺失环节。
 > - [[Argument_Wecker_2016_ZfE|Wecker et al. (2016)]] — 推导两级[[Fixed-Effect Model|固定效应模型]]代数等价性定理，基于 Eisenstaedt、Haas 及 Olson & Wisher 等案例实证揭示[[Meta-meta-analysis|二级元分析]]在当前学术发表体制下的不可行性。
 > - [[Argument_Steiner-Khamsi_2024_CE|Steiner-Khamsi, Martens, et al. (2024)]] — 比较北欧五国课程改革引用链，实证揭示法定行政法令阶段对个体学术明星引文过滤超 95%（pp. 547–548）。
 > - [[Argument_Kelly_2025_ROE|Kelly et al. (2025)]] — 比较英格兰、苏格兰与德国[[School Leadership|学校领导]]者的[[Research Utilization|证据使用]]经验，实证指出苏格兰校长面对 VL 等流行概念时，依托“[[Practitioner Enquiry|实践者探究]]”（Practitioner Enquiry）与[[Contributory Expertise|贡献型专长]]进行批判性审视与情境化校准。（pp. 20–21）

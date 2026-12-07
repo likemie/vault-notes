@@ -12,7 +12,7 @@ subtype: policy
 region: uk
 fact_region: "uk"
 fact_kind: "policy"
-fact_related_count: 11
+fact_related_count: 13
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dbeafe"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Research Utilization]]"
   - "[[Evidence-Informed Practice]]"
   - "[[Test-Based Accountability]]"
+  - "[[Output-Oriented Governance]]"
 related_theories: []
 related_methods: []
 related_instruments: []
@@ -40,10 +41,11 @@ related_facts:
   - "[[OECD]]"
 related_arguments:
   - "[[Argument_Brown_Greany_2018_LPS]]"
+  - "[[Argument_Cowen_2019_ERE]]"
 confidence: medium
-status: draft
+status: active
 created: 2026-09-15
-updated: 2026-10-26
+updated: 2026-12-08
 ---
 
 ---
@@ -96,6 +98,7 @@ updated: 2026-10-26
 > - **规模化治理结构已经成型** 多数转制学校进入正式学院链，说明学院链与多学院信托已成为英格兰学校治理的常规组织形式。[[Argument_Brown_Greany_2018_LPS\|(Brown & Greany, 2018, p.120)]]
 > - **参与不均构成结构性风险** 约四分之三的学校未采用学院身份，体系可能分化为转制与未转制两类，从而削弱自我改进取向所依赖的系统整体性。[[Argument_Brown_Greany_2018_LPS\|(Brown & Greany, 2018, pp. 120–121)]]
 > - **自主空间的[[Research Utilization\|证据使用]]效果不确定** 学院获得的自由并未自动转化为[[Evidence-Informed Practice\|证据知情实践]];除却围绕问责框架所看重的指标之外，这类制度并不利于证据知情实践的发展。[[Argument_Brown_Greany_2018_LPS\|(Brown & Greany, 2018, pp. 121–122)]]
+> - **中央集权上收与部长问责负担** 考恩（[[Argument_Cowen_2019_ERE|Cowen, 2019]]）援引 Lawn（2013）与 Whitty（2008）指出，将权力从地方教育当局上收至[[Department for Education|英国教育部]]及直接向其汇报的学院信托，实际上加重了大臣的管理与问责负担，促使中央部门依托简化的实验证据与督导工具来监督学校。
 
 > [!stat-cards]- 核心数据
 > - **≈ 5500** 至 2016 年初英格兰的学院数量（所），接近全部学校的四分之一。
@@ -129,3 +132,9 @@ updated: 2026-10-26
 > | [[Teaching Schools]] | 政策／项目 | 与学院链并行的另一类伙伴结构，侧重专业发展与研究发展的横向网络。 |
 > | [[School Autonomy]] | 概念 | 学院化是英格兰扩大办学自主的代表性制度安排，但其证据使用效果并不确定。[[Argument_Brown_Greany_2018_LPS\|(Brown & Greany, 2018, pp. 121–122)]] |
 > | [[Test-Based Accountability]] | 概念 | 学院自主空间所处的问责环境，构成对其[[Research Utilization\|证据使用]]取向的主要约束。 |
+
+---
+
+> [!evidence-grid-a] 相关研究索引
+> - [[Argument_Brown_Greany_2018_LPS|Brown and Greany (2018)]] — 评估英格兰学院化扩张至约四分之一学校后在自主空间、多学院信托与研究使用之间的制度张力（pp. 119–122）。
+> - [[Argument_Cowen_2019_ERE|Cowen (2019)]] — 指出地方教育当局权力向英国教育部与直属学院信托上收加重了部长问责负担，进而驱动对简化[[Output-Oriented Governance|循证治理]]工具的需求。

@@ -9,7 +9,7 @@ title: "Argument_Cowen_2019_ERE"
 argument_key: "Argument_Cowen_2019_ERE"
 argument_display_title: "For whom does 'what works' work? The political economy of evidence-based education"
 argument_kind: "journal-article"
-argument_related_count: 72
+argument_related_count: 73
 argument_related_level: 7
 argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -68,6 +68,7 @@ related_theories:
   - "[[Public Choice Theory]]"
   - "[[Tullock's Bureaucracy Theory]]"
   - "[[Cartwright's Three-Stage Knowledge Framework]]"
+  - "[[Bounded Rationality]]"
 related_methods:
   - "[[Randomised Controlled Trials]]"
   - "[[Systematic Review]]"
@@ -222,7 +223,7 @@ updated: 2026-12-08
 > [!sub-claim] 2. 科层传递必然丢失信息，常规监管手段各有死角
 
 > [!warrant]- 从纯粹认知协调困境看官僚金字塔的控制难题
-> - **搁置自利假设的认知分析取向** 区别于威廉·尼斯坎南（William Niskanen）的预算最大化模型（Niskanen, 1968, 1994）以及帕特里克·邓利维（Patrick Dunleavy）假设公务员受职业晋升与自利驱动的理论（Dunleavy, 1991），此处搁置利益背离或机会主义假设，聚焦于当认知能力与沟通能力均有限的个体真诚合作追求公共善时，如何跨时空协调行动以实现集体有益结果（Buchanan, 1999; Ostrom, 1993; Meadowcroft, 2005; Pennington, 2011）。
+> - **搁置自利假设的认知分析取向** 区别于威廉·尼斯坎南（William Niskanen）的预算最大化模型（Niskanen, 1968, 1994）以及帕特里克·邓利维（Patrick Dunleavy）假设公务员受职业晋升与自利驱动的理论（Dunleavy, 1991），此处搁置利益背离或机会主义假设，聚焦于具备有限知识与[[Bounded Rationality|有限理性]]（bounded rationality）的个体在真诚合作追求公共善时，如何跨时空协调行动以实现集体有益结果（Buchanan, 1999; Ostrom, 1993; Meadowcroft, 2005; Pennington, 2011）。
 > - **官僚金字塔与主权者的委托难题** [[Gordon Tullock|戈登·图洛克]]（Gordon Tullock, 2005, p. 149）将官僚制描述为主权者与多层级下属构成的标准金字塔：底层信息逐级向上汇总分析，顶层制定基本政策后再逐级向下分解执行。虽然社会科学家并不把这一理想模型当成写实描述，但它构成了公民对政府问责的规范想象——在英国体现为集体部长责任制，英格兰与威尔士教育事务的实际主权者对应首相、内阁及教育大臣与学校事务大臣（Flinders, 2000; Palmer, 1995）；在美国则对应总统与作为首任下属的教育部长。由于信息在上下传递中必然因解读误差与时间精力限制下的刻意删略而丢失，主权者无法获取全景信息并下达完备指令，从而面临普遍的[[Principal-Agent Problem|委托—代理难题]]（McCaughey & Bruning, 2010; Bergman & Lane, 1990; Eisenhardt, 1989）。
 > - **四种常规控制机制的内在权衡** 图洛克指出，个人魅力型领导的感召力受限于人际距离，这正是建立科层制的缘由；通过正式规章分割任务与限制授权虽能约束越权，却使下属在面对意外情境时动弹不得（Meadowcroft, 2003）；随机巡查可作为持续监督的替代，但实践中常让位于更易被巡查者与下属掌控的提前通知检查；而按结果判断（judgement by results, Tullock, 2005, p. 205）看似在结果问责下赋予更多自主权，却极易诱发下属围绕可测量指标博弈系统（Campbell, 1979; Goodhart, 1981），损害实质目标。
 

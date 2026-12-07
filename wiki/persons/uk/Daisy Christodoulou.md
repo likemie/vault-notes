@@ -3,7 +3,7 @@ title: Daisy Christodoulou
 aliases:
   - Christodoulou, D.
   - 黛西·克里斯托杜卢
-summary: "英国教育写作者与评价研究者（获大英帝国员佐勋章 MBE），曾任 Teach First 中学英语教师及 Ark Schools 评价主管，现任 No More Marking 教育总监；以认知心理学与比较判断研究著称，代表作《七个教育神话》与《实现良好进步？》深入剖析英国“促进学习的评价”政策失灵的机制根源。"
+summary: "英国教育研究者与评价专家（1985–，获大英帝国员佐勋章 MBE），曾任 Teach First 中学英语教师及 Ark Schools 评价主管，现任 No More Marking 教育总监；以认知心理学与比较判断研究著称，代表作《七个教育神话》与《实现良好进步？》深入剖析英国“促进学习的评价”政策失灵的机制根源。"
 type: person
 nationality: uk
 person_region: "uk"
@@ -11,6 +11,9 @@ person_related_count: 10
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
+born: "1985"
+died: ""
+lifespan: "1985–至今"
 tags:
   - daisy-christodoulou
   - formative-assessment
@@ -42,7 +45,7 @@ updated: 2026-12-08
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 英国教育研究者与写作者，华威大学英语文学学士，曾通过 [[Teach First]] 项目任教于伦敦[[Gesamtschule|综合中学]]，历任 Ark Schools 学院网络评价主管，现任比较判断（Comparative Judgment）测评机构 No More Marking 教育总监（2019 年获颁大英帝国员佐勋章 MBE）。
+> - **身份位置** 英国教育研究者与教育专著撰稿人，华威大学英语文学学士，曾通过 [[Teach First]] 项目任教于伦敦[[Gesamtschule|综合中学]]，历任 Ark Schools 学院网络评价主管，现任比较判断（Comparative Judgment）测评机构 No More Marking 教育总监（2019 年获颁大英帝国员佐勋章 MBE）。
 > - **核心角色** 以认知心理学与学习科学理论剖析课堂教学与教育评价实务的代表性学者，主张从学习机制出发修正脱离理论的循证政策执行偏差。
 > - **代表贡献** 系统诊断英国“促进学习的评价”（[[Formative Assessment|Assessment for Learning]], AfL）政策在反馈频次激增却未改善学业产出背后的机制根源，提出拆解复杂技能并通过练习内化的反馈实施原则。[[Argument_Cowen_2019_ERE|(Cowen, 2019)]]
 

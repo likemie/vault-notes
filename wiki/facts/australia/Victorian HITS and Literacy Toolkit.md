@@ -11,7 +11,7 @@ subtype: policy
 region: australia
 fact_region: "australia"
 fact_kind: "policy"
-fact_related_count: 43
+fact_related_count: 44
 fact_related_level: 4
 fact_related_stars: "💎⭐"
 fact_related_color: "#dbeafe"
@@ -74,11 +74,12 @@ related_arguments:
   - "[[Argument_Lilley_2022_TeacherExpertise]]"
   - "[[Argument_Bates_2017_CognitionEducationTrust]]"
   - "[[Argument_ONeill_2016_Report]]"
+  - "[[Argument_McKnight_2020_Discourse]]"
 part_of: ""
 confidence: high
 status: stable
 created: 2026-05-03
-updated: 2026-12-07
+updated: 2026-12-08
 year: 2017
 doi: ""
 citation_aliases: []
@@ -191,6 +192,7 @@ citation_aliases: []
 > - **伪科学数据驱动的政策偏误（奥康纳审查）** 奥康纳（[[Argument_OConnor_2020_AJLL|O'Connor, 2020]]）深入拆解[[John Hattie|哈蒂]][[Whole Language|全语言]]与语音教学[[Meta-analysis|元分析]]后发现，哈蒂不仅混淆了研究属性、犯下致命的样本加总错误，而且存在选择性剔除支持全语言研究的严重先验偏见。维州教育部在未经二次同行评审的情况下直接将充满瑕疵的[[Effect Size|效应量]]转化为政策刚性指导，导致公立学校过激压缩全语言阅读空间，损害了儿童整体性阅读能力的发展。
 > - **形式主义表演与专业自主性萎缩** 实地调研（[[Argument_Lilley_2022_TeacherExpertise|Lilley, 2022, pp. 46–47, 54]]; Wescott, 2022; [[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023]]）表明，将 HITS 刚性化的制度设计直接催生了严重的[[Performativity|表演性]]困境：教师被迫将大量精力用于应付课前白板抄写学习目标等外在动作，2017 年前促进跨学科交流的校内示范课被单一教案对标取代，甚至耗资设立的[[Middle Years Literacy and Numeracy Support|中年段读写与算术支持倡议]]（MYLNS）集中培训也因脱离学科教学细节而难以回应一线教师的实际课堂难题，导致教师职业热情与[[Professional Judgment|专业判断力]]遭到侵蚀。
 > - **育人关系的物化与特许加盟化** 约翰逊与詹岑（[[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023]]）指出，HITS 的制度遗产在于将公立学校重塑为由外部清单统一管制的商业加盟店，教师退化为缺乏裁量权的操作技工，学生则沦为单纯生产测验分数的指标载体。
+> - **话语中的外显执迷与职前教师身体规训** 麦克奈特与惠特伯恩（[[Argument_McKnight_2020_Discourse|McKnight & Whitburn, 2020, pp. 36, 39]]）检视维州教育部 2017 年 HITS 宣传册发现，文本全篇提及“explicit”（外显）一词达 53 次；结合数百名澳大利亚职前教师在数百所学校的实习反馈，校方要求教师一进教室便走向黑板写下[[Learning Intentions|学习意图]]，在身体动作与教学想象层面强化顺从。
 
 ---
 
@@ -246,3 +248,4 @@ citation_aliases: []
 > - [[Argument_OConnor_2020_AJLL|O'Connor (2020)]] — 维州教师帕特里克·奥康纳审查 HITS [[Chain of Evidence|证据链]]漏洞与[[Meta-analysis|元分析]]假科学的研究。
 > - [[Argument_Lilley_2022_TeacherExpertise|Lilley (2022)]] — 维州公立学校教师基于四十年从教经验，剖析 HITS 与 VTLM 如何取消校内示范课并强化打卡式清单规训（pp. 45–47, 54）。
 > - [[Argument_Johnson_2023_CritEduc|Johnson and Janzen (2023)]] — 揭示维州 HITS 如何演变为破坏教师专业互信、打造加盟连锁学校的技术规训工具。
+> - [[Argument_McKnight_2020_Discourse|McKnight and Whitburn (2020)]] — 统计维州 2017 年 HITS 宣传册提及 explicit 达 53 次，并结合职前教师实习反馈剖析其对教师身体与教学自主性的规训（pp. 36, 39）。

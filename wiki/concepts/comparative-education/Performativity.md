@@ -48,6 +48,7 @@ related_concepts:
   - "[[Evidence-Based Teaching]]"
   - "[[Visible Learning]]"
   - "[[Success Criteria]]"
+  - "[[Ethics of Care]]"
   - "[[Lifelong Learning]]"
   - "[[Geopolitics of Knowledge]]"
 related_theories:
@@ -81,7 +82,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-09
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
@@ -172,7 +173,7 @@ updated: 2026-12-07
 > **视觉霸权与监控文化** 探讨教育评价对量化视觉景观的依赖如何使实践者陷入时刻处于被审查状态的心理危机。
 
 > [!claim] [[Argument_McKnight_2020_Discourse|McKnight and Whitburn (2020)]]
-> **数据成瘾与文化政治维度的景观操演** 麦克奈特与惠特伯恩指出，视觉作为主导性与殖民性感官，构建出全景式互相窥视的监控文化。教育系统沉溺于国家测试分数与排行榜的瞬间结果，将无法量化的关怀伦理推向边缘；教师始终处于随时被审查的[[Ontology|本体论]]不安全（Ontological Insecurity）状态，迫使教师将教学简化为迎合数字指标的被动防御。[[Argument_McKnight_2020_Discourse|(McKnight & Whitburn, 2020, pp. 34–42)]]
+> **数据成瘾与文化政治维度的景观操演** 麦克奈特与惠特伯恩指出，视觉作为主导性与殖民性感官，构建出全景式互相窥视的监控文化。教育系统沉溺于国家测试分数与排行榜的瞬间结果，将无法量化的[[Ethics of Care|关怀伦理]]推向边缘；教师始终处于随时被审查的[[Ontology|本体论]]不安全（Ontological Insecurity）状态，迫使教师将教学简化为迎合数字指标的被动防御。[[Argument_McKnight_2020_Discourse|(McKnight & Whitburn, 2020, pp. 34–42)]]
 
 ---
 

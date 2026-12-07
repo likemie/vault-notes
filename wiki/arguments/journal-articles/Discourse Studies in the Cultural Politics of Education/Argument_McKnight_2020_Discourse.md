@@ -10,10 +10,10 @@ title: "Argument_McKnight_2020_Discourse"
 argument_key: "Argument_McKnight_2020_Discourse"
 argument_display_title: "Seven reasons to question the hegemony of Visible Learning"
 argument_kind: "journal-article"
-argument_related_count: 47
-argument_related_level: 4
-argument_related_stars: "💎⭐"
-argument_related_color: "#dbeafe"
+argument_related_count: 51
+argument_related_level: 5
+argument_related_stars: "💎⭐⭐"
+argument_related_color: "#fecdd3"
 source_language: en
 journal: "Discourse: Studies in the Cultural Politics of Education"
 year: 2020
@@ -34,6 +34,7 @@ tags:
 related_concepts:
   - "[[Visible Learning]]"
   - "[[Neoliberalism]]"
+  - "[[Ableism]]"
   - "[[Discourse]]"
   - "[[Knowledge Production]]"
   - "[[Progressive Education]]"
@@ -45,6 +46,8 @@ related_concepts:
   - "[[Inclusive Education]]"
   - "[[Ontology]]"
   - "[[Performativity]]"
+  - "[[Ethics of Care]]"
+  - "[[Implementation Fidelity]]"
   - "[[Epistemology]]"
   - "[[Phronesis]]"
   - "[[Lesson Study]]"
@@ -79,6 +82,8 @@ related_persons:
   - "[[Michael W. Apple]]"
 related_facts:
   - "[[Cognition Education]]"
+  - "[[Victorian HITS and Literacy Toolkit]]"
+  - "[[Revolution School]]"
 related_arguments:
   - "[[Argument_Knudsen_2017_NordSTEP]]"
   - "[[Argument_Snook_2009_NZJES]]"
@@ -90,11 +95,11 @@ sources:
 part_of: ""
 status: active
 created: "2026-05-02"
-updated: "2026-12-07"
+updated: 2026-12-08
 ---
 
 > [!question]
-> [[Visible Learning|可见的学习]]（Visible Learning, VL）已进入至少 23 个国家的教育体系（[[Argument_Knudsen_2017_NordSTEP|Knudsen, 2017]]），在澳大利亚获州教育部采纳并被大众媒体塑造成拯救公立教育的方案。既有批评多围绕[[Meta-analysis|元分析]]的数学程序与统计效度展开（[[Argument_Snook_2009_NZJES|Snook et al., 2009]]; [[Argument_Terhart_2011_JCS|Terhart, 2011]]; [[Argument_Wecker_2016_ZfE|Wecker et al., 2016]]），针对其哲学基础与文化政治后果的审视却寥寥无几。VL 这一隐喻在文化政治层面究竟驱动了何种权力关系？它如何与[[Neoliberalism|新自由主义]]、性别歧视及能力主义议程结盟，并在学校中重塑教师主体性与教育排斥？分析对象为 VL 论述的[[Discourse|话语]]建构与政治后果，而非针对[[John Hattie|约翰·哈蒂]]（John Hattie）个人的统计学术贡献。
+> [[Visible Learning|可见的学习]]（Visible Learning, VL）已进入至少 23 个国家的教育体系（[[Argument_Knudsen_2017_NordSTEP|Knudsen, 2017]]），在澳大利亚获州教育部采纳并被大众媒体塑造成拯救公立教育的方案。既有批评多围绕[[Meta-analysis|元分析]]的数学程序与统计效度展开（[[Argument_Snook_2009_NZJES|Snook et al., 2009]]; [[Argument_Terhart_2011_JCS|Terhart, 2011]]; [[Argument_Wecker_2016_ZfE|Wecker et al., 2016]]），针对其哲学基础与文化政治后果的审视却寥寥无几。VL 这一隐喻在文化政治层面究竟驱动了何种权力关系？它如何与[[Neoliberalism|新自由主义]]、性别歧视及[[Ableism|能力主义]]议程结盟，并在学校中重塑教师主体性与教育排斥？分析对象为 VL 论述的[[Discourse|话语]]建构与政治后果，而非针对[[John Hattie|约翰·哈蒂]]（John Hattie）个人的统计学术贡献。
 
 > [!claim] 核心主张
 > Visible Learning 的隐喻与话语体系深度结盟于新自由主义、性别歧视与能力主义议程，通过多层全景监控、男性化凝视、商标垄断与视觉中心主义规范，将教师从[[Knowledge Production|知识生产]]者转化为顺从消费者，并在学校中排斥依赖非视觉感知与关系性照护的多元学习者。这一殖民性隐喻亟需接受公开的文化政治辩论，以免演变为压制教师自主性的教育教条。
@@ -111,8 +116,8 @@ updated: "2026-12-07"
 > |---|---|
 > | **新自由主义治理与全景监控**<br>[[Panopticism]] | 综合[[Stephen Ball\|斯蒂芬·鲍尔（Stephen Ball）]]的新管理全景敞视主义与本体论不安全（Ball, 2003）、米歇尔·福柯（Michel Foucault）的可见性陷阱（Foucault, 1975/1995）以及西蒙·斯普林格（Simon Springer）的新自由主义暴力四问（Springer, 2016），剖析 VL 如何建立多层监控并迫使教师以服从换取专业承认。 |
 > | **女性主义视觉文化与隐喻政治**<br>[[Post-structuralism]] | 结合约翰·伯格（John Berger）的视觉控制史（Berger, 1972）、劳拉·穆尔维（Laura Mulvey）的男性凝视（Mulvey, 1975）、琳达·威廉姆斯（Linda Williams）的可见性狂热（Williams, 1989）以及乔治·莱考夫（George Lakoff）与马克·约翰逊（Mark Johnson）的隐喻政治论（Lakoff & Johnson, 1980），揭示 VL 隐喻的性别化权力结构。 |
-> | **能力主义批判与包容性教育**<br>[[Inclusive Education]] | 依托菲奥娜·坎贝尔（Fiona Campbell）的健全与残障二元[[Ontology\|本体论]]区域（Campbell, 2009）、罗德·米哈尔科（Rod Michalko, 2001）与理查德·罗蒂（Richard Rorty, 1979）对视觉中心主义的批判，以及罗杰·斯利（Roger Slee）对多元学习者集体冷漠的诊断（Slee, 2011），指认 VL 对非视觉感知方式的抹除。 |
-> | **关怀伦理与教育哲学批判**<br>[[Performativity]] | 援引内尔·诺丁斯（Nel Noddings）的关怀伦理与“对学生忠诚”（Noddings, 1986）、[[Gert Biesta\|格特·比斯塔（Gert Biesta）]]对“什么有效”民主赤字的批判（Biesta, 2007），以及威廉·派纳（William F. Pinar）对无理解地套用课程导致法西斯主义的警示（Pinar, 2011），剖析标准化忠实观对关系性教学的排挤。 |
+> | **能力主义批判与包容性教育**<br>[[Inclusive Education]] | 依托菲奥娜·坎贝尔（Fiona Campbell）的[[Ableism\|能力主义]]二元[[Ontology\|本体论]]区域（Campbell, 2009）、罗德·米哈尔科（Rod Michalko, 2001）与理查德·罗蒂（Richard Rorty, 1979）对视觉中心主义的批判，以及罗杰·斯利（Roger Slee）对多元学习者集体冷漠的诊断（Slee, 2011），指认 VL 对非视觉感知方式的抹除。 |
+> | **关怀伦理与教育哲学批判**<br>[[Performativity]] | 援引内尔·诺丁斯（Nel Noddings）的[[Ethics of Care\|关怀伦理]]与“对学生忠诚”（Noddings, 1986）、[[Gert Biesta\|格特·比斯塔（Gert Biesta）]]对“什么有效”民主赤字的批判（Biesta, 2007），以及威廉·派纳（William F. Pinar）对无理解地套用课程导致法西斯主义的警示（Pinar, 2011），剖析标准化[[Implementation Fidelity\|忠实度]]观对关系性教学的排挤。 |
 > | **教师专业主义与女性化劳动政治**<br>[[Neoliberalism]] | 借助[[Michael W. Apple\|迈克尔·阿普尔（Michael W. Apple）]]对女性化教学职业劳动降格的分析（Apple, 1986/2013）、玛德琳·格鲁梅特（Madeleine R. Grumet）对男性工厂隐喻的批判（Grumet, 1988），以及朱迪斯·萨克斯（Judith Sachs, 2003）与特里·洛克（Terry Locke, 2015）的民主专业主义，解释教师知识如何被提取并商品化。 |
 
 > [!warrant]- 理论如何支撑论证
@@ -131,7 +136,7 @@ updated: "2026-12-07"
 > | 样本层面 | 构成 |
 > |---|---|
 > | **核心著作与培训材料** | Hattie（2009）专著、Hattie et al.（2016）国际影响力案例集、Fisher et al.（2016）学科实施系列书籍，以及 2018 年初以前负责全球推广 VL 教师培训项目的商业机构 [[Cognition Education]]。 |
-> | **政策与媒体文本** | 澳大利亚维多利亚州教育与培训部（Department of Education and Training, DET）《高影响力教学策略》宣传册（DET, 2017，全篇提及 explicit 达 53 次），以及澳大利亚广播公司（Australian Broadcasting Corporation, ABC）电视纪录片 *Revolution School: Putting education to the test*（ABC, 2017）。 |
+> | **政策与媒体文本** | 澳大利亚维多利亚州教育与培训部（Department of Education and Training, DET）[[Victorian HITS and Literacy Toolkit\|《高影响力教学策略》宣传册]]（DET, 2017，全篇提及 explicit 达 53 次），以及澳大利亚广播公司（Australian Broadcasting Corporation, ABC）电视纪录片 *[[Revolution School\|Revolution School: Putting education to the test]]*（ABC, 2017）。 |
 > | **访谈与一线经验反馈** | [[Argument_Knudsen_2017_NordSTEP\|Knudsen (2017)]] 对 Hattie 的访谈、Waack（2018）教师问答记录、公开批判 VL 时一线教师的情绪反馈，以及数百名澳大利亚职前教师在数百所实习学校中的课堂规训反馈。 |
 
 ---
@@ -204,7 +209,7 @@ updated: "2026-12-07"
 > [!contrast-table] 青少年男性色情纠偏建议与课程当局纠偏建议对照
 > | 青少年性教育纠偏（Frith & Brooks, 2013, p. 167） | 对沉迷 VL 的课程当局的纠偏建议 |
 > |---|---|
-> | 绝大多数男性和女性并不拥有极其夸张的生殖器或乳房。 | 学习并不总是可见或外显的，维多利亚州教育与培训部（Department of Education and Training, DET）宣传册提及 explicit 达 53 次（DET, 2017）。 |
+> | 绝大多数男性和女性并不拥有极其夸张的生殖器或乳房。 | 学习并不总是可见或外显的，维多利亚州教育与培训部（Department of Education and Training, DET）[[Victorian HITS and Literacy Toolkit\|宣传册]]提及 explicit 达 53 次（DET, 2017）。 |
 > | 绝大多数人不会剃除全部阴毛。 | 重要的事物并不仅限于那些能被看见和计数的对象。 |
 > | 绝大多数伴侣在性交时会彼此拥抱，这意味着他们无法全程直视器官进出过程。 | 并非所有事情都需要被评分或测试。 |
 > | 绝大多数男性在插入过程中射精，而非射在伴侣的脸部或身体上以供展示。 | 最终产出不是教育的重点；数据体量并不等于教学质量。 |
@@ -236,8 +241,8 @@ updated: "2026-12-07"
 > [!sub-claim] 4. 照护学生的关怀伦理难以变现，“忠实”从忠于学生变成忠于外部脚本
 
 > [!tension] 关怀伦理与 VL 品牌控制权的张力
-> - **基于地方情境的关怀伦理** 爱、同僚情谊与慷慨难以测量和变现，也无法围绕它们建立全球培训市场。Noddings（1986, p. 499）追问教学行动“对我们试图建立的关怀社区有何影响”，其核心概念忠实（fidelity）指向对学生的忠诚与对地方情境的回应（Connell, 2013）。
-> - **向外部权威效忠的 VL 体系** VL 将知识控制权从课堂与校本合作转移至能执行元分析与[[Randomised Controlled Trials|随机对照试验]]（Randomised Controlled Trial, RCT）的大学学者手中。忠实被重新定义为对外部概念和既定脚本的效忠，地方性、社会性与情境性知识遭到贬低。
+> - **基于地方情境的关怀伦理** 爱、同僚情谊与慷慨难以测量和变现，也无法围绕它们建立全球培训市场。Noddings（1986, p. 499）追问教学行动“对我们试图建立的关怀社区有何影响”，其[[Ethics of Care|关怀伦理]]的核心概念忠实（fidelity）指向对学生的忠诚与对地方情境的回应（Connell, 2013）。
+> - **向外部权威效忠的 VL 体系** VL 将知识控制权从课堂与校本合作转移至能执行元分析与[[Randomised Controlled Trials|随机对照试验]]（Randomised Controlled Trial, RCT）的大学学者手中。忠实度被重新定义为对外部概念和既定脚本的效忠，地方性、社会性与情境性知识遭到贬低。
 
 > [!warrant]- 资本流向追问：课堂改变的真正源头
 > 当教师在 VL 书单与培训列表中“看见”自己早已熟悉的古老教育智慧被包装得焕然一新时，往往被感召进这一体制。但究竟是 VL 本身改变了课堂，还是这些被唤醒的既有教师智慧在起作用？如果教师能自主支配专业发展经费，课堂又会以何种多元方式发生改变？追问专业学习经费的流向，能够进一步揭示能力主义与性别歧视如何与[[Neocorporatism|法团主义]]、消费主义意识形态合谋，制造需求并引导资本向上集聚（Lazar, 2007）。
@@ -266,7 +271,7 @@ updated: "2026-12-07"
 
 > [!chain-link] 能力主义排除机制的四层推导链
 > 1. **确立视觉的统治性认知地位** 将可见设为知识创造与教学成功的首要手段与证明，延续了 Rorty（1979）与 Michalko（2001）所批判的视觉霸权与正常化符号秩序。
-> 2. **划分二元本体论区域** 能力主义预设了残障与健全两个截然不同的本体论区域（Campbell, 2009, p. 8），将强制健全主义（compulsory ableness）与基于[[Homophily|同质性]]的平等幻觉设定为规范标准（Campbell, 2009, p. 4）。
+> 2. **划分二元本体论区域** [[Ableism|能力主义]]预设了残障与健全两个截然不同的本体论区域（Campbell, 2009, p. 8），将强制健全主义（compulsory ableness）与基于[[Homophily|同质性]]的平等幻觉设定为规范标准（Campbell, 2009, p. 4）。
 > 3. **本体论与认识论双重抹除** 患有视觉障碍的师生以及依赖非视觉多感官资源进行认知的主体，在以视觉缺憾界定的框架下被排除在成功定义之外。
 > 4. **排斥效应隐身于统计之外** 尽管 Hattie 声称元分析通过持续检验追求[[Falsification|可证伪性]]（[[Argument_Knudsen_2017_NordSTEP|Knudsen, 2017]]），此类由教育话语制造的平等损害从未被纳入 VL 效应量计算，最终表现为对多元学习者的集体冷漠（Slee, 2011）。
 

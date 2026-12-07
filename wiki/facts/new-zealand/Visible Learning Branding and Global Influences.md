@@ -95,6 +95,7 @@ related_facts:
   - "[[The New Zealand Curriculum]]"
   - "[[Institute of Education Sciences]]"
   - "[[Victorian HITS and Literacy Toolkit]]"
+  - "[[Revolution School]]"
   - "[[PISA]]"
   - "[[Hattie på dansk]]"
   - "[[Visible Learning in Sweden]]"
@@ -134,7 +135,7 @@ related_instruments:
 confidence: high
 status: stable
 created: '2026-05-04'
-updated: 2026-12-05
+updated: 2026-12-08
 ---
 
 > [!claim] 核心定性
@@ -199,7 +200,7 @@ updated: 2026-12-05
 
 > [!dev-timeline] 各国政策制度化采纳与本土过滤
 > - **新西兰 — 课程改革、财政误用与“投资教育成功”（IES）** 早期深度嵌入教育部《有效教师特征》与《[[The New Zealand Curriculum|新西兰课程]]》（2010），Hattie 出任国家标准技术顾问；新西兰财政部（The Treasury）2011 年甚至直接引用其[[Effect Size|效应量]]数据提出“[[Class Size|班级规模]]不重要”，建议削减师资编制以增加生师比，遭到学界与工会强烈反弹（[[Argument_ONeill_2012_NZJES|O'Neill, 2012, pp. 154–157]]）。2014 年国家党政府投入 **3.59 亿新西兰元** 启动“投资教育成功”（Investing in Educational Success, [[Institute of Education Sciences|IES]]）旗舰计划，设立跨校“学习共同体”（Communities of Learning, CoL / Kāhui Ako）以分享[[Evidence-Based Teaching|循证教学]]实践；其核心政策蓝图直接源于 Hattie 的合作专业精神与可见学习理论框架；在 2015 年新西兰教育节（NZ Festival of Education）上，[[Cognition Education|认知教育信托]]出资赞助 Hattie 与 [[Michael Fullan]] 登台演讲，形成了公共政策重构、私营商业培训与学术领袖互为背书的协同同盟。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, pp. 13, 21–22, 89)]]
-> - **澳大利亚 — 国家标准嵌入与官方背书** Hattie 出任 [[Australian Institute for Teaching and School Leadership|AITSL]] 董事会主席，将 VL 指标要求全面嵌入国家教师与校长专业标准及持续认证体系；维多利亚州教育部官方背书并将 10 项高影响教学策略（[[Victorian HITS and Literacy Toolkit|HITS]]）以 VL 为首选参考；ABC 纪录片《革命学校》将其描绘为公共教育拯救者。[[Argument_Sarbiewska_2019_KiW|(Sarbiewska, 2019, pp. 126–128)]]
+> - **澳大利亚 — 国家标准嵌入与官方背书** Hattie 出任 [[Australian Institute for Teaching and School Leadership|AITSL]] 董事会主席，将 VL 指标要求全面嵌入国家教师与校长专业标准及持续认证体系；维多利亚州教育部官方背书并将 10 项高影响教学策略（[[Victorian HITS and Literacy Toolkit|HITS]]）以 VL 为首选参考；ABC 纪录片《[[Revolution School|革命学校]]》将其描绘为公共教育拯救者。[[Argument_Sarbiewska_2019_KiW|(Sarbiewska, 2019, pp. 126–128)]]
 > - **丹麦与北欧五国 — 公立学校法案采纳、[[Legitimation Crisis|合法化危机]]与法令引文清洗** 丹麦在 2000 年代加入 [[PISA]] 后面临教育合法化压力；2014 年丹麦议会通过小学改革法案（Folkeskole Reform 2014），教育部与地方市镇协会（KL）斥巨资引进[[John Hattie|哈蒂]]模式并绑定延长课时与教师备课时间削减，激化劳资停工对抗并引发学者出版批判文集《[[Hattie på dansk]]》（[[Argument_Qvortrup_2019_NordSTEP|Qvortrup, 2019, pp. 3–5]]；[[Argument_Nielsen_2021_IRTP|Nielsen & Klitmøller, 2021b, pp. 80, 86–87]]）。跨国引文追踪进一步证实，北欧五国课程改革虽然在专家咨询报告中频繁援引哈蒂，但在进入法定行政法令阶段时对个体学术明星的引文过滤超过 95%（[[Argument_Steiner-Khamsi_2024_CE|Steiner-Khamsi, Martens, et al., 2024, pp. 547–548]]）。
 > - **瑞典 — “科学基础”下的学校改进重塑** 瑞典依据学校法对“科学基础与实证证据”的要求，将 VL 转译为聚焦课堂近端策略、同伴观察与[[Teacher Collaboration|教师协作]]的校本改进工作流程（详见 [[Visible Learning in Sweden]]）。
 > - **英国 — 领导层依托[[Practitioner Enquiry|实践者探究]]的批判校准** [[Argument_Kelly_2025_ROE|Kelly et al. (2025, pp. 20–21)]] 对比英格兰、苏格兰与德国学校领导者的[[Research Utilization|证据使用]]机制时指出，苏格兰校长在面对 VL 等外部流行循证标签时，依托“[[Practitioner Enquiry|实践者探究]]”开展校本检验与情境化调适，抵御了直接套用商业清单的倾向。

@@ -7,7 +7,7 @@ aliases:
 summary: "治理与评估社会学中的核心经验定律：当一个量化指标被选定作为决策和控制的目标时，该指标就会立即失去其作为有效衡量尺度的价值；在科研治理与教育评价中表现为学者或机构针对发表篇数、影响因子、升学率与排名等量化指标展开策略性博弈、指标刷量与功利化合规，导致指标数值虚高而实质学术卓越与教育质量倒退。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 43
+related_count: 46
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -44,6 +44,7 @@ related_concepts:
   - "[[Replication in Education Research]]"
   - "[[Gold Standard Science]]"
   - "[[Soft Power]]"
+  - "[[Bureaucracy]]"
 related_theories: []
 related_methods:
   - "[[Bibliometric Analysis]]"
@@ -53,6 +54,7 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[Michael Kratsios]]"
+  - "[[Gordon Tullock]]"
 related_facts:
   - "[[OECD]]"
   - "[[World Bank]]"
@@ -67,10 +69,11 @@ related_arguments:
   - "[[Argument_Kratsios_2026_OSTP]]"
   - "[[Argument_Steiner-Khamsi_2024_CE]]"
   - "[[Argument_Liu_2023_NHB]]"
+  - "[[Argument_Cowen_2019_ERE]]"
 confidence: high
 status: active
 created: 2026-10-07
-updated: 2026-11-15
+updated: 2026-12-08
 ---
 
 ---
@@ -191,3 +194,4 @@ updated: 2026-11-15
 > - [[Argument_Liu_2023_NHB|Liu et al. (2023)]] — 系统剖析科研评价中引文与期刊等代理指标诱发古德哈特定律的博弈机制，倡导引入准实验因果推断与算法审计（p. 10）。
 > - [[Argument_Kratsios_2026_OSTP|Kratsios (2026)]] — 白宫科技战略报告第五章，深刻批判学术期刊出版与文献计量的古德哈特定律异化，提出[[Dynamic Research Notebook|动态研究笔记本]]与去中心化交流核验体系。
 > - [[Argument_Steiner-Khamsi_2024_CE|Steiner-Khamsi, Martens, et al. (2024)]] — 揭示超国家机构量化指标帝国的自指性生产机制及其对比较教育学科[[Paradigm|范式]]的扭曲。
+> - [[Argument_Cowen_2019_ERE|Cowen (2019)]] — 在[[Gordon Tullock|图洛克]][[Bureaucracy|官僚制]]模型中援引古德哈特（Goodhart, 1981）与坎贝尔（Campbell, 1979），论证教育官僚制下单纯按正式结果指标问责会诱发代理者围绕指标博弈系统，损害实质教育目标。

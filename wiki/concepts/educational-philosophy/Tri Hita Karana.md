@@ -21,15 +21,19 @@ tags:
   - theme/sustainability
 related_concepts:
   - "[[Construct]]"
+  - "[[Ethics of Care]]"
   - "[[Neoliberalism]]"
   - "[[Ontology]]"
   - "[[Technical Rationality]]"
   - "[[Epistemology]]"
   - "[[Discourse]]"
+  - "[[Khwan]]"
+  - "[[Inclusive Education]]"
   - "[[Sejahtera]]"
   - "[[Knowledge Production]]"
   - "[[Papuan Social Ecology]]"
   - "[[Buen Vivir]]"
+  - "[[Instrumental Rationality]]"
   - "[[Alienation]]"
   - "[[Paradigm]]"
   - "[[Kapwa]]"
@@ -48,13 +52,13 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-08
 ---
 
 ---
 
 > [!def] Tri Hita Karana
-> **Tri Hita Karana**（梵语与巴厘语合成词，直译为导致繁荣幸福与良好福祉的三大根源，通译“三界和谐”）是印度尼西亚巴厘岛原住民文化与印度教传统深度融合的基石性本土智慧[[Construct|构念]]。该构念确立了维系良善生活的三个不可分割的和谐维度：人类与造物主及神圣精神维度的和谐（*Parahyangan*）、人类与社群同胞之间的和谐（*Pawongan*），以及人类与自然环境生态之间的和谐（*Palemahan*）。在当代比较教育与高等教育去殖民化研究中，三界和谐哲学被视为东南亚本土知识系统关于社群关怀伦理与生态整体共生的典型代表，为抵御[[Neoliberalism|新自由主义]]大学治理中片面追求工具效益与过度个体竞争提供了替代性价值参照。[[Argument_Indrarajah_2026_NJCIE|(Indrarajah, 2026, p. 10)]]
+> **Tri Hita Karana**（梵语与巴厘语合成词，直译为导致繁荣幸福与良好福祉的三大根源，通译“三界和谐”）是印度尼西亚巴厘岛原住民文化与印度教传统深度融合的基石性本土智慧[[Construct|构念]]。该构念确立了维系良善生活的三个不可分割的和谐维度：人类与造物主及神圣精神维度的和谐（*Parahyangan*）、人类与社群同胞之间的和谐（*Pawongan*），以及人类与自然环境生态之间的和谐（*Palemahan*）。在当代比较教育与高等教育去殖民化研究中，三界和谐哲学被视为东南亚本土知识系统关于社群[[Ethics of Care|关怀伦理]]与生态整体共生的典型代表，为抵御[[Neoliberalism|新自由主义]]大学治理中片面追求工具效益与过度个体竞争提供了替代性价值参照。[[Argument_Indrarajah_2026_NJCIE|(Indrarajah, 2026, p. 10)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 指向神圣信仰敬畏、社群人际友爱与自然生态抚育三者有机统一、互相滋养的整体[[Ontology|本体论]]秩序。
@@ -64,7 +68,7 @@ updated: 2026-11-19
 > [!citation-card|notitle] 三界和谐哲学与在地关怀伦理
 > 本土[[Epistemology|认识论]]去殖民框架具有丰富的多元样态。巴厘岛的三界和谐（Tri Hita Karana）理念强调与神圣精神、大自然以及人类同胞和谐共生，是东南亚本土知识体系将关怀伦理与社群互助置于核心的典型范例。将这类原住民哲学融入高等教育学术[[Discourse|话语]]，有助于确立真正反映该区域独特文化规范与历史根基的区域认同。[[Argument_Indrarajah_2026_NJCIE|(Indrarajah, 2026, p. 10)]]
 >
-> *This paper acknowledges that these three philosophies are not the only ones that embody the epistemic decolonial framing this work proposes. The Balinese tri hita karana concept that emphasizes harmonious living with God, Nature, and humans (Pitana, 2010) as well as the Thai khwan philosophy that integrates metaphysical beliefs into daily practice (Rajadhon, 1962) are other examples of localized knowledge systems that center an ethic of care and community. The inclusion of indigenous philosophies in higher educational discourse critically charts regional identities that are reflective of the cultures and norms of that region.*
+> *This paper acknowledges that these three philosophies are not the only ones that embody the epistemic decolonial framing this work proposes. The Balinese tri hita karana concept that emphasizes harmonious living with God, Nature, and humans (Pitana, 2010) as well as the Thai [[Khwan|khwan philosophy]] that integrates metaphysical beliefs into daily practice (Rajadhon, 1962) are other examples of localized knowledge systems that center an ethic of care and community. The [[Inclusive Education|inclusion]] of indigenous philosophies in higher educational discourse critically charts regional identities that are reflective of the cultures and norms of that region.*
 
 > [!boundary]- 概念边界
 > - 区别于 [[Sejahtera]] 马来群岛和乐福祉哲学侧重个人身心健康与在地[[Knowledge Production|知识生产]]自主的全面繁荣；三界和谐哲学包含鲜明的神圣超越维度（Parahyangan），并将精神秩序、社群交往与水土生态明确划分为三大支柱。
@@ -101,7 +105,7 @@ updated: 2026-11-19
 
 ---
 
-> [!concept-proposition] 命题一｜将神圣精神信仰、社群互惠网络与自然生态抚育融通为自足的关怀伦理有助于化解现代高等教育的工具理性[[Alienation|异化]]
+> [!concept-proposition] 命题一｜将神圣精神信仰、社群互惠网络与自然生态抚育融通为自足的关怀伦理有助于化解现代高等教育的[[Instrumental Rationality|工具理性]][[Alienation|异化]]
 > **本土关怀伦理与大学生态治理重塑** 探讨巴厘岛传统智慧如何为反思现代大学的过度科层化与功利化竞争提供全息系统框架。
 
 > [!claim] Indrarajah, T.

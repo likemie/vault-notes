@@ -5929,6 +5929,18 @@
     ]
   },
   {
+    "title": "Ethics of Care",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Ethics of Care.md",
+    "aliases": [
+      "关怀伦理",
+      "照料伦理",
+      "关爱伦理",
+      "ethic of care",
+      "care ethics"
+    ]
+  },
+  {
     "title": "Euphemism Treadmill",
     "type": "concept",
     "path": "wiki/concepts/educational-philosophy/Euphemism Treadmill.md",
@@ -6640,6 +6652,17 @@
       "客观主义",
       "objectivist approach",
       "objectivist paradigm"
+    ]
+  },
+  {
+    "title": "Observing-Position Epistemology",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Observing-Position Epistemology.md",
+    "aliases": [
+      "观察位置认识论",
+      "观察透镜认识论",
+      "Observing Positions",
+      "Observation Optics"
     ]
   },
   {
@@ -21445,6 +21468,16 @@
       "劣构问题",
       "复杂社会难题",
       "wicked problems"
+    ]
+  },
+  {
+    "title": "Ableism",
+    "type": "concept",
+    "path": "wiki/concepts/sociology-of-education/Ableism.md",
+    "aliases": [
+      "能力主义",
+      "健全中心主义",
+      "ableist"
     ]
   },
   {
@@ -42181,6 +42214,18 @@
       "SEA-PLM Assessment"
     ],
     "subtype": "program"
+  },
+  {
+    "title": "Revolution School",
+    "type": "fact",
+    "path": "wiki/facts/australia/Revolution School.md",
+    "aliases": [
+      "Revolution School: Putting education to the test",
+      "Revolution School (2016)",
+      "Revolution School (2017)",
+      "革命学校"
+    ],
+    "subtype": "event"
   },
   {
     "title": "Australian College of Educators",

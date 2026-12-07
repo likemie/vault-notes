@@ -6431,6 +6431,14 @@
       "seen_in": [],
       "title": "Effect of a Counseling Intervention Program on Tenth Grade Students' Attendance, Discipline Referrals, and Academic Achievement"
     },
+    "Australian Broadcasting Corporation, 2017": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/facts/australia/Revolution School.md"
+      ],
+      "title": ""
+    },
     "Australian Curriculum Assessment & Reporting Authority, 2018": {
       "doi": "",
       "isbn": "",
@@ -19904,7 +19912,8 @@
       "doi": "https://doi.org/10.1016/0149-7189(79)90048-X",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md"
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md",
+        "wiki/concepts/educational-policy-reform/Goodhart's Law.md"
       ],
       "title": "Assessing the impact of planned social change"
     },
@@ -19948,7 +19957,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_McKnight_2020_Discourse.md",
-        "wiki/arguments/journal-articles/Politics/Argument_VanDerHeijden_2011_Politics.md"
+        "wiki/arguments/journal-articles/Politics/Argument_VanDerHeijden_2011_Politics.md",
+        "wiki/concepts/sociology-of-education/Ableism.md"
       ],
       "title": ""
     },
@@ -25714,7 +25724,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_McKnight_2020_Discourse.md"
+        "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_McKnight_2020_Discourse.md",
+        "wiki/concepts/educational-philosophy/Ethics of Care.md"
       ],
       "title": ""
     },
@@ -40130,7 +40141,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md"
+        "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md",
+        "wiki/concepts/educational-philosophy/Observing-Position Epistemology.md"
       ],
       "title": "Observing systems"
     },
@@ -46201,7 +46213,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md"
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md",
+        "wiki/concepts/educational-policy-reform/Goodhart's Law.md"
       ],
       "title": "Problems of monetary management"
     },
@@ -48379,7 +48392,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_McKnight_2020_Discourse.md"
+        "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_McKnight_2020_Discourse.md",
+        "wiki/concepts/educational-philosophy/Ethics of Care.md"
       ],
       "title": ""
     },
@@ -51304,7 +51318,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_McKnight_2020_Discourse.md"
+        "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_McKnight_2020_Discourse.md",
+        "wiki/concepts/sociology-of-education/Ableism.md"
       ],
       "title": ""
     },
@@ -68103,7 +68118,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_McKnight_2020_Discourse.md"
+        "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_McKnight_2020_Discourse.md",
+        "wiki/concepts/educational-philosophy/Ethics of Care.md"
       ],
       "title": ""
     },
@@ -71039,6 +71055,7 @@
         "wiki/arguments/journal-articles/Globalisation, Societies and Education/Argument_Hartong_2018_GSE.md",
         "wiki/concepts/comparative-education/Topological Spatialisation.md",
         "wiki/concepts/educational-policy-reform/Rescaling.md",
+        "wiki/facts/uk/Academy Programme in England.md",
         "wiki/facts/uk/Department for Education.md"
       ],
       "title": "A systemless system: Designing the disarticulation of English state education"
@@ -76094,6 +76111,7 @@
         "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md",
         "wiki/concepts/comparative-education/PISA Shock.md",
         "wiki/concepts/educational-philosophy/Epistemology.md",
+        "wiki/concepts/educational-philosophy/Observing-Position Epistemology.md",
         "wiki/persons/germany/Niklas Luhmann.md",
         "wiki/theories/comparative-education/Three-Level Mechanism Model of PISA's Impact on Education Policy.md"
       ],
@@ -83068,7 +83086,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_McKnight_2020_Discourse.md"
+        "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_McKnight_2020_Discourse.md",
+        "wiki/concepts/sociology-of-education/Ableism.md"
       ],
       "title": ""
     },
@@ -89154,9 +89173,11 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_McKnight_2020_Discourse.md"
+        "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_McKnight_2020_Discourse.md",
+        "wiki/concepts/educational-philosophy/Ethics of Care.md",
+        "wiki/concepts/educational-policy-reform/Implementation Fidelity.md"
       ],
-      "title": ""
+      "title": "Caring: A feminine approach to ethics and moral education"
     },
     "Noetel et al., 2021": {
       "datasets": [
@@ -98666,7 +98687,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md"
+        "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md",
+        "wiki/concepts/educational-philosophy/Observing-Position Epistemology.md"
       ],
       "title": "Hvad er sand, brugbar viden? Bemærkninger til uddannelsesforskningens gyldighed og relevans"
     },
@@ -103074,7 +103096,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_McKnight_2020_Discourse.md"
+        "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_McKnight_2020_Discourse.md",
+        "wiki/concepts/sociology-of-education/Ableism.md"
       ],
       "title": ""
     },
@@ -112918,7 +112941,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_McKnight_2020_Discourse.md"
+        "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_McKnight_2020_Discourse.md",
+        "wiki/concepts/sociology-of-education/Ableism.md"
       ],
       "title": ""
     },
@@ -120952,6 +120976,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md",
         "wiki/concepts/educational-philosophy/Epistemology.md",
+        "wiki/concepts/educational-philosophy/Observing-Position Epistemology.md",
         "wiki/concepts/instruction-pedagogy/Critiques of Visible Learning.md"
       ],
       "title": "Det filosofiske blik"
@@ -129288,6 +129313,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md",
+        "wiki/facts/uk/Academy Programme in England.md",
         "wiki/facts/uk/Department for Education.md"
       ],
       "title": "Twenty years of progress?: English education policy 1988 to the present"

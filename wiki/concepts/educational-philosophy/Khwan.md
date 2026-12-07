@@ -23,9 +23,11 @@ tags:
 related_concepts:
   - "[[Construct]]"
   - "[[Alienation]]"
+  - "[[Ethics of Care]]"
   - "[[Ontology]]"
   - "[[Epistemology]]"
   - "[[Discourse]]"
+  - "[[Inclusive Education]]"
   - "[[Tri Hita Karana]]"
   - "[[Sejahtera]]"
   - "[[Knowledge Production]]"
@@ -39,6 +41,7 @@ related_concepts:
   - "[[Neoliberalism]]"
   - "[[Zero-Sum Competition]]"
   - "[[Papuan Social Ecology]]"
+  - "[[Instrumental Rationality]]"
   - "[[Pluriverse]]"
   - "[[Epistemic Coloniality]]"
 related_theories:
@@ -53,13 +56,13 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-08
 ---
 
 ---
 
 > [!def] Khwan
-> **Khwan**（泰语：ขวัญ，直译为魂魄、灵元、福佑或生命元神）是泰国原住民文化与东南亚大陆泛灵论传统的基石性生命哲学[[Construct|构念]]。该构念认为每个人体内都寄居着象征生命活力、理智平衡与道德完满的“魂魄”（Khwan）；当个体遭遇创伤、环境骤变或道德失调时，魂魄易于离散失序，必须依靠亲友社群共同参与的招魂与安魂仪式（*Su Khwan*）实现身心重聚与集体接纳。在当代比较教育与高等教育去殖民化视阈中，Khwan 被视为将形而上精神信仰深度融入日常人际关照与生命陪伴的本土知识典范，为缓解现代大学体制引发的竞争焦虑与精神[[Alienation|异化]]提供了南方关怀伦理支撑。[[Argument_Indrarajah_2026_NJCIE|(Indrarajah, 2026, p. 10)]]
+> **Khwan**（泰语：ขวัญ，直译为魂魄、灵元、福佑或生命元神）是泰国原住民文化与东南亚大陆泛灵论传统的基石性生命哲学[[Construct|构念]]。该构念认为每个人体内都寄居着象征生命活力、理智平衡与道德完满的“魂魄”（Khwan）；当个体遭遇创伤、环境骤变或道德失调时，魂魄易于离散失序，必须依靠亲友社群共同参与的招魂与安魂仪式（*Su Khwan*）实现身心重聚与集体接纳。在当代比较教育与高等教育去殖民化视阈中，Khwan 被视为将形而上精神信仰深度融入日常人际关照与生命陪伴的本土知识典范，为缓解现代大学体制引发的竞争焦虑与精神[[Alienation|异化]]提供了南方[[Ethics of Care|关怀伦理]]支撑。[[Argument_Indrarajah_2026_NJCIE|(Indrarajah, 2026, p. 10)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 指向个体身心整合、精神安定与社群照护网络紧密交织的内在生命[[Ontology|本体论]]状态。
@@ -69,7 +72,7 @@ updated: 2026-11-19
 > [!citation-card|notitle] 魂魄哲学与日常关怀伦理
 > 本土[[Epistemology|认识论]]去殖民框架具有多元样态。泰国的魂魄（Khwan）哲学将形而上精神信仰融入日常世俗实践，是东南亚本土知识体系将关怀伦理与社群互助置于核心的典型范例。将原住民哲学纳入高等教育学术[[Discourse|话语]]，有助于确立真正反映该区域独特文化规范与价值传统的区域高等教育认同。[[Argument_Indrarajah_2026_NJCIE|(Indrarajah, 2026, p. 10)]]
 >
-> *This paper acknowledges that these three philosophies are not the only ones that embody the epistemic decolonial framing this work proposes... as well as the Thai khwan philosophy that integrates metaphysical beliefs into daily practice (Rajadhon, 1962) are other examples of localized knowledge systems that center an ethic of care and community. The inclusion of indigenous philosophies in higher educational discourse critically charts regional identities that are reflective of the cultures and norms of that region.*
+> *This paper acknowledges that these three philosophies are not the only ones that embody the epistemic decolonial framing this work proposes... as well as the Thai khwan philosophy that integrates metaphysical beliefs into daily practice (Rajadhon, 1962) are other examples of localized knowledge systems that center an ethic of care and community. The [[Inclusive Education|inclusion]] of indigenous philosophies in higher educational discourse critically charts regional identities that are reflective of the cultures and norms of that region.*
 
 > [!boundary]- 概念边界
 > - 区别于 [[Tri Hita Karana]] 巴厘岛三界和谐哲学构建了敬神、爱人与护地的宏大宇宙三分法则；泰语 Khwan 哲学更加贴近微观生命个体的身心安顿与日常亲友社群的暖性关爱。
@@ -121,7 +124,7 @@ updated: 2026-11-19
 > | [[Tri Hita Karana]] | 概念 | 共同作为东南亚本土知识系统体现关怀伦理与社群互助的重要哲学范例。 |
 > | [[Sejahtera]] | 概念 | 共同构成东南亚反思功利主义高教、追求身心福祉与全人发展的本土思想源泉。 |
 > | [[Kapwa]] | 概念 | 共同强调东南亚文化中自他互依与社群连带的关系本体特征。 |
-> | [[Papuan Social Ecology]] | 概念 | 共同展示东南亚及邻近岛屿原住民智慧在抗击西方工具理性时的互补视角。 |
+> | [[Papuan Social Ecology]] | 概念 | 共同展示东南亚及邻近岛屿原住民智慧在抗击西方[[Instrumental Rationality\|工具理性]]时的互补视角。 |
 > | [[Pluriverse]] | 概念 | 为泰国魂魄哲学进入多元共存的高等教育知识体系提供合法性空间。 |
 > | [[Epistemic Coloniality]] | 概念 | 本概念所抗击的西方理性至上与去精神化知识霸权。 |
 > | [[Decolonial Geopolitics of Knowledge]] | 理论 | 为挖掘包括泰语魂魄在内的本土哲学提供去殖民理论辩护。 |

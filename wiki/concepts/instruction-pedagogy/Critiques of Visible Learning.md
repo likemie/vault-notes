@@ -76,6 +76,7 @@ related_concepts:
   - "[[Writing Programs]]"
   - "[[Research Tool]]"
   - "[[Predictive Validity]]"
+  - "[[Ableism]]"
   - "[[Floor and Ceiling Effects]]"
   - "[[Developer-Made Measures]]"
   - "[[Measurement Alignment]]"
@@ -115,6 +116,7 @@ related_concepts:
   - "[[Scientific Paradigm]]"
   - "[[Ecological Validity]]"
   - "[[Ontology]]"
+  - "[[Ethics of Care]]"
   - "[[Learning Intentions]]"
   - "[[Reflexivity]]"
   - "[[Cult of the Guru]]"
@@ -571,7 +573,7 @@ updated: 2026-12-08
 > - **结构性证据排除** [[Qualitative Research|质性研究]]被系统性排除；校外因素（阶级、贫困、种族、结构不平等）被置之不顾，以统计相关性替代因果推论。
 > - **生态推广局限** 结论源自英语国家高度受限情境，无法无缝迁移至非西方国家或普通教师的微观课堂。
 > - **测量效度缺失** 缺乏对原始[[Research Tool|研究工具]]效度的审慎核查，未提供清晰的质量准入标准，缺乏实践[[Predictive Validity|预测效度]]。
-> - **文化政治从属** 框架与新自由主义绩效问责、能力主义及性别偏见形成隐秘意识形态结盟。
+> - **文化政治从属** 框架与新自由主义绩效问责、[[Ableism|能力主义]]及性别偏见形成隐秘意识形态结盟。
 
 > [!critique-method] 三级聚合失真、范围限制与实验清晰度谬误（[[Argument_Simpson_2017_JEdPolicy|Simpson, 2017]]; [[Argument_Wrigley_2018_BERJ|Wrigley, 2018]]; [[Argument_Simpson_2019_ERE|Simpson, 2019]]; [[Argument_Wrigley_2019_ERE|Wrigley & McCusker, 2019]]）
 > - **跨三层级逐级失真与课程窄化** 里格利揭示循证排位在从一阶 [[Randomised Controlled Trials|RCT]]（缺失安慰剂与对照组界定模糊）、二阶元分析（违背格拉斯“结果应呈变异图表而非均值”的警示，强行合并“反馈”类目异质研究）走向三阶元-元分析过程中发生三重统计失真；哈蒂 $d=0.40$ 关节点忽视干预时长（短期密集干预高于长期项目）、学生年龄递减趋势及对照组基准差异，迫使学校课程重心向易量化测验领域倾斜。
@@ -776,7 +778,7 @@ updated: 2026-12-08
 >   痴迷于快速见效的量化结果，以国家测试分数与排名表作为新自由主义的金钱镜头，将不可量化的师生关怀边缘化，诱发追逐极端数据的数据成瘾。
 > - **拒绝对话与垄断教师知识**
 >   围绕专有品牌建立教条，将教师知识从原始研究中抽取后包装为专家处方倒卖给基层，甚至在培训中明令禁止教师分享真实的课堂故事。
-> - **忽视关怀伦理与同僚情谊**
+> - **忽视[[Ethics of Care|关怀伦理]]与同僚情谊**
 >   将爱、同僚情谊与慷慨等无法度量的情感推入边缘地位，排斥关怀共同体，将专业忠实性异化为对外部量化指标的盲从。
 > - **景观式霸权与微观规训渗透**
 >   在微观细节渗透规训，例如职前教师被强制要求进教室必须第一时间在白板张贴[[Learning Intentions|学习意图]]，形成机械的形式主义景观。

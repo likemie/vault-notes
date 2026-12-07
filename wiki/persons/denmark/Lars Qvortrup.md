@@ -32,6 +32,7 @@ related_concepts:
   - "[[Didaktik]]"
   - "[[Paideia]]"
   - "[[Surface and Deep Learning]]"
+  - "[[Interpretation Community]]"
   - "[[Paradigm]]"
   - "[[School Effectiveness]]"
   - "[[Constructivist Paradigm]]"
@@ -42,11 +43,12 @@ related_concepts:
   - "[[Paradigm Wars]]"
   - "[[Teacher Professional Development Programs]]"
   - "[[Document]]"
+  - "[[Structural Coupling]]"
   - "[[Reflexivity]]"
   - "[[Epoché]]"
   - "[[Discourse]]"
   - "[[Heterogeneity]]"
-  - "[[Structural Coupling]]"
+  - "[[Observing-Position Epistemology]]"
 related_theories:
   - "[[Dynamic Knowledge and Learning Model]]"
   - "[[Luhmann's Systems Theory]]"
@@ -92,7 +94,7 @@ updated: 2026-12-08
 > - **2013** 联合主编《学习理论与教学论》（*Læringsteori & [[Didaktik]]*），系统梳理[[Behaviorism|行为主义]]与现代教学论的发展脉络。
 > - **2014** 与 Niels Egelund 共同为[[John Hattie|约翰·哈蒂]]著作《[[Visible Learning|可见的学习]]：教师版》（*Visible Learning for Teachers*）丹麦语译本撰写长篇学术导言，开启可见学习在丹麦的官方引介与推广。
 > - **2015** 在 *[[Paideia]]* 发表文章，面对丹麦学界的激烈批评，提出以 Bateson 理论修正哈蒂[[Surface and Deep Learning|表层学习]]局限的动态知识模型（[[Argument_Qvortrup_2015_Paideia|Qvortrup, 2015]]）。
-> - **2019** 在 *Nordic Journal of Studies in Educational Policy* 发表代表性辩护文章（[[Argument_Qvortrup_2019_NordSTEP|Qvortrup, 2019]]），运用“解释社群”、观察透镜[[Epistemology|认识论]]与系统结构联结理论，全面反驳北欧批评阵营。
+> - **2019** 在 *Nordic Journal of Studies in Educational Policy* 发表代表性辩护文章（[[Argument_Qvortrup_2019_NordSTEP|Qvortrup, 2019]]），运用“[[Interpretation Community|解释社群]]”、观察透镜[[Epistemology|认识论]]与系统结构联结理论，全面反驳北欧批评阵营。
 
 ---
 
@@ -156,7 +158,7 @@ updated: 2026-12-08
 > - [[Argument_Rømer_2018_EPT|Rømer (2018)]] — 深入剖析克沃特鲁普对可见学习的引介逻辑，批评其悬置规范性科学、推崇原始数据库存的技术治理倾向。
 
 > [!warning] 未解问题与边界
-> “观察透镜认识论”若缺乏判定不同透镜观察效度的统一外在准绳，在面对相互矛盾的实证结论与规范主张时，容易滑向认识论相对主义；此外，在高度强调量化指标考核的现实政策环境下，系统论辩护的“[[Professional Judgment|专业判断]]”如何抵御被技术官僚矮化为执行处方的风险，仍未获得充分解答。
+> “[[Observing-Position Epistemology|观察透镜认识论]]”若缺乏判定不同透镜观察效度的统一外在准绳，在面对相互矛盾的实证结论与规范主张时，容易滑向认识论相对主义；此外，在高度强调量化指标考核的现实政策环境下，系统论辩护的“[[Professional Judgment|专业判断]]”如何抵御被技术官僚矮化为执行处方的风险，仍未获得充分解答。
 
 ---
 

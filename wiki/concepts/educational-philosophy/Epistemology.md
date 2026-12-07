@@ -65,6 +65,7 @@ related_concepts:
   - "[[Representational Epistemology]]"
   - "[[Falsification]]"
   - "[[Interpretivism]]"
+  - "[[Observing-Position Epistemology]]"
   - "[[Cognitive Decoupling]]"
   - "[[Scientism]]"
   - "[[Technical Rationality]]"
@@ -204,7 +205,7 @@ related_instruments: []
 confidence: high
 status: active
 created: 2026-06-13
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
@@ -297,7 +298,7 @@ updated: 2026-12-07
 > - **[[Mixed Methods Research\|混合方法研究]]** 受[[Pragmatic Paradigm\|实用主义范式]]驱动，以解决问题为导向，综合运用定性与定量知识以充分把握现实。
 
 > [!claim] [[Lars Qvortrup|Qvortrup, L.]]
-> **观察位置认识论与多透镜互补** [[Lars Qvortrup|拉尔斯·克沃特鲁普]]（Lars Qvortrup）整合冯·福斯特（von Foerster, 1984）、[[Niklas Luhmann|卢曼]]（Luhmann, 1990）与蒂森（Thyssen, 2012）的观察系统思想指出，真理属于认识论沟通代码（体现为科学效度与信度）而非本体论实体属性。定量[[Meta-analysis|元分析]]透过统计概率透镜、[[Qualitative Research|定性研究]]透过现象学透镜分别观察教学互动，二者在各自效度与信度准则下形成互补，既消除方法论零和博弈，又避免滑向相对主义。[[Argument_Qvortrup_2019_NordSTEP|(Qvortrup, 2019)]]
+> **[[Observing-Position Epistemology|观察位置认识论]]与多透镜互补** [[Lars Qvortrup|拉尔斯·克沃特鲁普]]（Lars Qvortrup）整合冯·福斯特（von Foerster, 1984）、[[Niklas Luhmann|卢曼]]（Luhmann, 1990）与蒂森（Thyssen, 2012）的观察系统思想指出，真理属于认识论沟通代码（体现为科学效度与信度）而非本体论实体属性。定量[[Meta-analysis|元分析]]透过统计概率透镜、[[Qualitative Research|定性研究]]透过现象学透镜分别观察教学互动，二者在各自效度与信度准则下形成互补，既消除方法论零和博弈，又避免滑向相对主义。[[Argument_Qvortrup_2019_NordSTEP|(Qvortrup, 2019)]]
 
 ---
 

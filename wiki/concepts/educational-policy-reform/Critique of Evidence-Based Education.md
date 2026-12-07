@@ -49,6 +49,7 @@ related_concepts:
   - "[[Implementation Fidelity]]"
   - "[[Practical Epistemology]]"
   - "[[Clinical Trial]]"
+  - "[[Ableism]]"
   - "[[Alienation]]"
   - "[[Bureaucracy]]"
   - "[[Material Fallacies]]"
@@ -129,7 +130,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-07-14
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
@@ -255,7 +256,7 @@ updated: 2026-12-07
 > **地方使用与利益相关者解释权冲突** 证据在自上而下渗透时，一线教师与地方受众往往缺失对复杂统计指标的解读能力，正式证据也缺乏成本与实施细节，最终导致谁有权定义“成功”的政治与利益博弈。[[Argument_Ross_Morrison_2021_ECNUROE\|(Ross & Morrison, 2021, pp. 120–121)]]
 
 > [!claim] [[Argument_McKnight_2020_Discourse\|McKnight and Whitburn (2020)]]
-> **可视化学习中的性别与能力主义隐喻** 批评可视化学习（VL）等超级元分析将以女性为主的教师群体贬低为被动的“效应量交付者”，以技术效率掩盖对教师专业自主能动性的系统性剥夺。[[Argument_McKnight_2020_Discourse\|(McKnight & Whitburn, 2020, pp. 815–818)]]
+> **可视化学习中的性别与[[Ableism|能力主义]]隐喻** 批评可视化学习（VL）等超级元分析将以女性为主的教师群体贬低为被动的“效应量交付者”，以技术效率掩盖对教师专业自主能动性的系统性剥夺。[[Argument_McKnight_2020_Discourse\|(McKnight & Whitburn, 2020, pp. 815–818)]]
 
 ---
 
