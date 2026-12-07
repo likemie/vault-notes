@@ -48,7 +48,7 @@ updated: 2026-12-07
 > 1996 年 4 月，[[David Hargreaves|大卫·哈格里夫斯]]（David Hargreaves）在英国师资培训署（[[Teacher Training Agency]]，TTA）年度讲座上发表 *Teaching as a research-based profession: Possibilities and prospects*，将教育研究对实践的支撑力度与医学作不利对比，呼吁建立研究与教学实践之间更有成效的关联，成为推动英国[[Evidence-Based Education|证据本位教育]]（Evidence-Based Education，EBE）发展的重要政策契机。[[Argument_Wiliam_2019_ERE|(Wiliam, 2019, pp. 3–4)]]
 
 > [!event-context] 事件背景
-> - **时间与地点** 1996 年 4 月，英国（英格兰）。[[Argument_Wiliam_2019_ERE|(Wiliam, 2019, pp. 3–4)]]
+> - **时间与地点** 1996 年 4 月，英国（英格兰）。
 > - **核心当事主体** 主讲人 [[David Hargreaves|David Hargreaves]]、主办方 [[Teacher Training Agency]]（TTA），以及前期推动教师研究综述的 教育标准办公室（[[Ofsted]]）。[[Argument_Wiliam_2019_ERE|(Wiliam, 2019, pp. 3–4)]]
 > - **制度与专业背景** 1990 年代中期，英国教育界日益关注教育研究能否实质性协助教学改进；Ofsted 已提出应让教师获取特定领域的权威研究综述，并委托学者编写系列面向教师的综述（Arnot et al., 1998; Askew & Wiliam, 1995; Gillborn & Gipps, 1996; Reynolds & Farrell, 1996），但教育研究与专业实践之间的系统关联仍有待建立。[[Argument_Wiliam_2019_ERE|(Wiliam, 2019, p. 3)]]
 

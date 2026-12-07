@@ -6650,7 +6650,7 @@ Total entries: **5722**
 
 > [!index-list]- Nordic Journal of Studies in Educational Policy (2)
 > - [[Argument_Knudsen_2017_NordSTEP]] — 围绕 Visible Learning 的跨国特许专营与丹麦本土争议，借助科学技术研究视角审视 John Hattie 的深度论述，剖析其依托商业授权与逐字脚本强制推行教学标准化的机制，揭示其以统计测量者自居规避理论审查、实质推行强固教学模型并获取全球实践数据的多重角色张力。
-> - [[Argument_Qvortrup_2019_NordSTEP]] — 从解释社群、观察位置认识论与系统论结构耦合三条路径为 Hattie 可见的学习辩护，将专业判断确立为教学干预与学习成果之间的缺失环节。
+> - [[Argument_Qvortrup_2019_NordSTEP]] — 从解释社群、观察位置认识论与系统论结构耦合三条路径回应丹麦学界对 Hattie 可见的学习的批判，论证教师专业判断是连接统计概率证据与课堂情境的缺失环节。
 
 > [!index-list]- Nordic Psychology (1)
 > - [[Argument_Nielsen_2021_NordPsych]] — 系统剖析 John Hattie 在《可见的学习》中自诩客观统计学家而隐匿技术理性与行为主义理论预设，揭示其孤立因果归因、阶级盲视角与叙事性截断值偏误，并对覆盖 92% 样本的五大最重反馈元分析进行逐项文献学细读，指出其将行为强化、教师亲和力与动态测验机械混杂导致的证据失真与新泰勒主义规训本质

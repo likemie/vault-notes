@@ -11847,7 +11847,9 @@
     "Hattie & Peddie (2003)": "Hattie & Peddie, 2003",
     "Hattie & Peddie, 2003": "Hattie & Peddie, 2003",
     "Hattie & Timperley (2007)": "Hattie & Timperley, 2007",
+    "Hattie & Timperley (2008)": "Hattie & Timperley, 2008",
     "Hattie & Timperley, 2007": "Hattie & Timperley, 2007",
+    "Hattie & Timperley, 2008": "Hattie & Timperley, 2008",
     "Hattie & Yates (2014)": "Hattie & Yates, 2014",
     "Hattie & Yates, 2014": "Hattie & Yates, 2014",
     "Hattie & Zierer (2017)": "Hattie & Zierer, 2017",
@@ -18788,11 +18790,13 @@
     "Merton (1948)": "Merton, 1948",
     "Merton (1949)": "Merton, 1949",
     "Merton (1968)": "Merton, 1968",
+    "Merton (1982)": "Merton, 1982",
     "Merton et al. (1956)": "Merton et al., 1956",
     "Merton et al., 1956": "Merton et al., 1956",
     "Merton, 1948": "Merton, 1948",
     "Merton, 1949": "Merton, 1949",
     "Merton, 1968": "Merton, 1968",
+    "Merton, 1982": "Merton, 1982",
     "Mesch (1986)": "Mesch, 1986",
     "Mesch (1988)": "Mesch, 1988",
     "Mesch, 1986": "Mesch, 1986",
@@ -22484,7 +22488,9 @@
     "Quílez-Robres et al. (2021)": "Quílez-Robres et al., 2021",
     "Quílez-Robres et al., 2021": "Quílez-Robres et al., 2021",
     "Qvortrup (2013)": "Qvortrup, 2013",
+    "Qvortrup (2018)": "Qvortrup, 2018",
     "Qvortrup, 2013": "Qvortrup, 2013",
+    "Qvortrup, 2018": "Qvortrup, 2018",
     "R Core Team (2018)": "R Core Team, 2018",
     "R Core Team, 2018": "R Core Team, 2018",
     "R. A. W. Rhodes (1996)": "R. A. W. Rhodes, 1996",
@@ -71499,7 +71505,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md"
+        "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md",
+        "wiki/concepts/competency-and-assessment/Formative Assessment.md"
       ],
       "title": "Making good progress? The future of assessment for learning"
     },
@@ -107164,7 +107171,8 @@
       "seen_in": [
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Edovald_Nevill_2021_ECNUROE.md",
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md",
-        "wiki/concepts/research-methodology/Critique of Randomized Controlled Trials.md"
+        "wiki/concepts/research-methodology/Critique of Randomized Controlled Trials.md",
+        "wiki/facts/us/What Works Clearinghouse.md"
       ],
       "title": "Do randomized controlled trials meet the 'gold standard'? A study of the usefulness of RCTs in the What Works Clearinghouse"
     },
@@ -119063,6 +119071,21 @@
         "wiki/theories/learning-science-cognitive-science/Feedback Intervention Theory.md"
       ],
       "title": "The power of feedback"
+    },
+    "Hattie & Timperley, 2008": {
+      "aliases": [
+        "Hattie & Timperley, 2008",
+        "Hattie & Timperley (2008)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Hattie & Timperley, 2008"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md"
+      ],
+      "title": ""
     },
     "Hattie & Yates, 2014": {
       "aliases": [
@@ -149754,7 +149777,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md",
-        "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md",
         "wiki/concepts/educational-philosophy/Research Cage.md"
       ],
       "title": "Know thy impact—Blind spots in John Hattie’s evidence credo"
@@ -159026,7 +159048,6 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md",
         "wiki/concepts/educational-philosophy/Structural Coupling.md"
       ],
       "title": ""
@@ -169621,6 +169642,21 @@
         "wiki/concepts/science-policy/Peer Effects in Science.md"
       ],
       "title": "The Matthew Effect in Science"
+    },
+    "Merton, 1982": {
+      "aliases": [
+        "Merton, 1982",
+        "Merton (1982)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Merton, 1982"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md"
+      ],
+      "title": ""
     },
     "Mesch, 1986": {
       "aliases": [
@@ -196907,6 +196943,21 @@
       "doi": "",
       "identity_keys": [
         "Qvortrup, 2013"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md"
+      ],
+      "title": ""
+    },
+    "Qvortrup, 2018": {
+      "aliases": [
+        "Qvortrup, 2018",
+        "Qvortrup (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Qvortrup, 2018"
       ],
       "isbn": "",
       "seen_in": [
@@ -234199,7 +234250,6 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md",
         "wiki/concepts/instruction-pedagogy/Critiques of Visible Learning.md"
       ],
       "title": ""
