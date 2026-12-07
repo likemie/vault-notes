@@ -3268,6 +3268,8 @@
     "Bonvillian & Van Atta, 2011": "Bonvillian & Van Atta, 2011",
     "Booher et al. (2020)": "Booher et al., 2020",
     "Booher et al., 2020": "Booher et al., 2020",
+    "Boomer (1992)": "Boomer, 1992",
+    "Boomer, 1992": "Boomer, 1992",
     "Booth (2014)": "Booth, 2014",
     "Booth et al. (2008)": "Booth et al., 2008",
     "Booth et al. (2022)": "Booth et al., 2022",
@@ -10152,12 +10154,14 @@
     "Giddens (1976)": "Giddens, 1976",
     "Giddens (1984)": "Giddens, 1984",
     "Giddens (1990)": "Giddens, 1990",
+    "Giddens (1991)": "Giddens, 1991",
     "Giddens (1998)": "Giddens, 1998",
     "Giddens (1999)": "Giddens, 1999",
     "Giddens, 1975": "Giddens, 1975",
     "Giddens, 1976": "Giddens, 1976",
     "Giddens, 1984": "Giddens, 1984",
     "Giddens, 1990": "Giddens, 1990",
+    "Giddens, 1991": "Giddens, 1991",
     "Giddens, 1998": "Giddens, 1998",
     "Giddens, 1999": "Giddens, 1999",
     "Giddings (2006)": "Giddings, 2006",
@@ -11671,6 +11675,8 @@
     "Harman & Stone, 2006": "Harman & Stone, 2006",
     "Harmon & Hedrick (2000)": "Harmon & Hedrick, 2000",
     "Harmon & Hedrick, 2000": "Harmon & Hedrick, 2000",
+    "Harnish (2017)": "Harnish, 2017",
+    "Harnish, 2017": "Harnish, 2017",
     "Harold Garfinkel (1967)": "Harold Garfinkel, 1967",
     "Harold Garfinkel, 1967": "Harold Garfinkel, 1967",
     "Harold Lasswell (1951)": "Harold Lasswell, 1951",
@@ -11681,8 +11687,10 @@
     "Harold Noah, 1973": "Harold Noah, 1973",
     "Harper (2000)": "Harper, 2000",
     "Harper (2016)": "Harper, 2016",
+    "Harper (2018)": "Harper, 2018",
     "Harper, 2000": "Harper, 2000",
     "Harper, 2016": "Harper, 2016",
+    "Harper, 2018": "Harper, 2018",
     "Harrell (1983)": "Harrell, 1983",
     "Harrell, 1983": "Harrell, 1983",
     "Harries (1968)": "Harries, 1968",
@@ -18592,6 +18600,8 @@
     "McQuillin, 2015": "McQuillin, 2015",
     "McQuillin, 2016": "McQuillin, 2016",
     "McQuillin, 2021": "McQuillin, 2021",
+    "McRobbie (2005)": "McRobbie, 2005",
+    "McRobbie, 2005": "McRobbie, 2005",
     "McSweeney (2002)": "McSweeney, 2002",
     "McSweeney, 2002": "McSweeney, 2002",
     "McTaggart (1989)": "McTaggart, 1989",
@@ -26665,6 +26675,8 @@
     "Strobl et al., 2024": "Strobl et al., 2024",
     "Strom & Boster (2007)": "Strom & Boster, 2007",
     "Strom & Boster, 2007": "Strom & Boster, 2007",
+    "Stronach & MacLure (1997)": "Stronach & MacLure, 1997",
+    "Stronach & MacLure, 1997": "Stronach & MacLure, 1997",
     "Stronach & Morris (1994)": "Stronach & Morris, 1994",
     "Stronach & Morris, 1994": "Stronach & Morris, 1994",
     "Strong (1972)": "Strong, 1972",
@@ -28902,6 +28914,8 @@
     "Walker, 2009a": "Walker, 2009b",
     "Walker, 2009b": "Walker, 2009b",
     "Walker, 2011": "Walker, 2011",
+    "Walkerdine & Ringrose (2006)": "Walkerdine & Ringrose, 2006",
+    "Walkerdine & Ringrose, 2006": "Walkerdine & Ringrose, 2006",
     "Walkington et al. (2012)": "Walkington et al., 2012",
     "Walkington et al. (2014)": "Walkington et al., 2014",
     "Walkington et al., 2012": "Walkington et al., 2012",
@@ -55854,6 +55868,21 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research Review/Argument_Hagevold_Forsstrom_Keles_2026_ERR.md",
         "wiki/concepts/educational-policy-reform/Appropriate Research.md"
+      ],
+      "title": ""
+    },
+    "Boomer, 1992": {
+      "aliases": [
+        "Boomer, 1992",
+        "Boomer (1992)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Boomer, 1992"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_McKnight_2020_Discourse.md"
       ],
       "title": ""
     },
@@ -106490,6 +106519,21 @@
       ],
       "title": ""
     },
+    "Giddens, 1991": {
+      "aliases": [
+        "Giddens, 1991",
+        "Giddens (1991)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Giddens, 1991"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_McKnight_2020_Discourse.md"
+      ],
+      "title": ""
+    },
     "Giddens, 1998": {
       "aliases": [
         "Giddens, 1998",
@@ -117729,6 +117773,21 @@
       ],
       "title": ""
     },
+    "Harnish, 2017": {
+      "aliases": [
+        "Harnish, 2017",
+        "Harnish (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Harnish, 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_McKnight_2020_Discourse.md"
+      ],
+      "title": ""
+    },
     "Harold Garfinkel, 1967": {
       "aliases": [
         "Harold Garfinkel, 1967",
@@ -117832,6 +117891,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Effectiveness of a group-based academic tutoring program for children in foster care  A randomized controlled trial"
+    },
+    "Harper, 2018": {
+      "aliases": [
+        "Harper, 2018",
+        "Harper (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Harper, 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_McKnight_2020_Discourse.md"
+      ],
+      "title": ""
     },
     "Harrell, 1983": {
       "aliases": [
@@ -168111,6 +168185,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Pilot randomized trial of brief school‐based mentoring for middle school students with elevated disruptive behavior"
+    },
+    "McRobbie, 2005": {
+      "aliases": [
+        "McRobbie, 2005",
+        "McRobbie (2005)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "McRobbie, 2005"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_McKnight_2020_Discourse.md"
+      ],
+      "title": ""
     },
     "McSweeney, 2002": {
       "aliases": [
@@ -227602,6 +227691,21 @@
       "seen_in": [],
       "title": "Dropping out of high school: a meta-analysis assessing the effect of messages in the home and in school"
     },
+    "Stronach & MacLure, 1997": {
+      "aliases": [
+        "Stronach & MacLure, 1997",
+        "Stronach & MacLure (1997)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Stronach & MacLure, 1997"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_McKnight_2020_Discourse.md"
+      ],
+      "title": ""
+    },
     "Stronach & Morris, 1994": {
       "aliases": [
         "Stronach & Morris, 1994",
@@ -243759,6 +243863,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Contribution of drama-based strategies"
+    },
+    "Walkerdine & Ringrose, 2006": {
+      "aliases": [
+        "Walkerdine & Ringrose, 2006",
+        "Walkerdine & Ringrose (2006)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Walkerdine & Ringrose, 2006"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_McKnight_2020_Discourse.md"
+      ],
+      "title": ""
     },
     "Walkington et al., 2012": {
       "aliases": [

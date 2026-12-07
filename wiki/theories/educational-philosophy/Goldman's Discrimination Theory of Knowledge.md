@@ -74,13 +74,13 @@ updated: 2026-12-07
 ---
 
 > [!theory-origin] 提出者如何形成理论
-> - **提出者与原始文本** 美国哲学家阿尔文·高曼（Alvin Goldman）于 1976 年在《哲学期刊》（*The Journal of Philosophy*）发表论文《区分与感知知识》（*Discrimination and Perceptual Knowledge*），正式创立知识区分理论。
+> - **提出者与原始文本** 美国哲学家阿尔文·高曼（Alvin Goldman）于 1976 年在《哲学期刊》（*The Journal of Philosophy*）发表文章《区分与感知知识》（*Discrimination and Perceptual Knowledge*），正式创立知识区分理论。
 > - **原初问题** 传统 JTB 模型无法有效回应外部环境对知识成立的实质制约：当主体的信念恰好碰巧为真，但主体完全没有能力排除近在咫尺的逼真假象时，这种信念能否被判定为真正的知识。
 > - **理论资源与材料** Goldman 汲取知觉心理学实验与可能世界语义学，设计了纸糊谷仓假立面（Papier-mâché Barn Facsimiles）思想实验：主角亨利（Henry）驾车行驶在乡村道路上，向儿子指认拖拉机、奶牛与筒仓；经过一座谷仓时他判断“那是一座谷仓”，眼前确系真谷仓，且无论周边有无赝品，亨利凭视觉获得的证成完全相同。然而该地区恰好散布着大量外观逼真但不能使用的纸糊假谷仓。若周边假立面林立，即便亨利碰巧看到真谷仓，他也因无法区分真假而不能算作知道；唯有周边不存在假谷仓时，他才真正知道。
 > - **形成路径** 从思想实验提炼出相关替代方案条件（Relevant Alternatives Condition）：主体 $S$ 知道命题 $p$，当且仅当 $S$ 能够将 $p$ 为真的实际状态与该情境中所有相关的可能替代状态区分开来，由此将外部环境结构引入[[Justificatory Standards|确证标准]]。[[Argument_Wiliam_2019_ERE|(Wiliam, 2019)]]
 
 > [!dev-timeline] 理论版本与贡献
-> - **1976 年 — 理论奠基** Goldman 提出感知知识的辨识条件，破除传统内在主义反思完备性假定，奠定外部主义[[Epistemology|认识论]]基石。
+> - **1976 年 — 理论确立** Goldman 提出感知知识的辨识条件，破除传统内在主义反思完备性假定，确立外部主义[[Epistemology|认识论]]基础。
 > - **1986 年 — 融入过程可靠主义** Goldman 出版《认识论与认知》（*Epistemology and Cognition*），将辨识理论整合进过程[[Reliabilism|可靠主义]]框架，强调感知与因果认知过程产生真信念的统计概率。
 > - **2019 年 — 教育研究方法论应用** [[Dylan Wiliam]] 将辨识理论与纸糊谷仓思想实验引入[[Evidence-Based Education|循证教育]]反思，不仅用于解释[[Tracking|能力分组]]研究因教师质量证据[[Emergence|涌现]]而失效，也用于说明缩班风险知识的地域差异与反馈负效应的实践风险，论证教育知识必然局部且临时。[[Argument_Wiliam_2019_ERE|(Wiliam, 2019)]]
 
