@@ -54,9 +54,9 @@ related_arguments:
   - "[[Argument_RoyalSociety_2026_ScienceForSociety_Ch01]]"
   - "[[Argument_RoyalSociety_2026_ScienceForSociety_Ch02]]"
 confidence: medium
-status: draft
+status: active
 created: 2026-10-26
-updated: 2026-10-26
+updated: 2026-12-08
 ---
 
 ---
@@ -92,6 +92,7 @@ updated: 2026-10-26
 > - **政策重心转向需求拉动** 改革目标从政府推送研究转向学校通过专业网络自主探究。[[Argument_Brown_Greany_2018_LPS\|(Brown & Greany, 2018)]]
 > - **白皮书引证的政治性** [[Elite Interview|精英访谈]]显示，白皮书中的研究引证受部内起草程序与外部顾问影响。[[Argument_Helgetun_2022_JEdPolicy\|(Helgetun & Menter, 2022)]]
 > - **部门管辖割裂** 科学探索中心等[[Informal Science Learning|非正式科学教育]]机构处于 DfE、科学创新与技术部和文化媒体体育部之间的管辖空白，缺乏法定财政保障。[[Argument_RoyalSociety_2026_ScienceForSociety_Ch02\|(The Royal Society, 2026, p. 48)]]
+> - **中央集权上收与部长问责负担** 英格兰与威尔士将教育管理权力从地方教育当局上收至 DfE 及直接向 DfE 汇报的学院信托（Academy Trusts）（Lawn, 2013; Whitty, 2008），大幅加重了大臣的管理与问责负担，促使中央部门依托 [[Education Endowment Foundation|EEF]] 等机构提供的简化实验证据与指标工具进行委托监督。[[Argument_Cowen_2019_ERE|(Cowen, 2019)]]
 
 ---
 

@@ -63,7 +63,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-05-14
-updated: 2026-11-21
+updated: 2026-12-08
 ---
 
 ---
@@ -96,7 +96,7 @@ updated: 2026-11-21
 
 ---
 
-> [!entry-map] 关键概念与理论构件
+> [!theory-constructs] 关键概念与理论构件
 >
 > | 构件 | 类型 | 在理论中的功能 |
 > |:-----|:-----|:--------------|

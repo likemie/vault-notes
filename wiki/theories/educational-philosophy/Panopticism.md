@@ -77,7 +77,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-16
-updated: 2026-11-23
+updated: 2026-12-08
 ---
 
 ---
@@ -195,7 +195,7 @@ updated: 2026-11-23
 > > 围绕全景凝视是否彻底消解了受治者的主体性展开交锋。
 > >
 > > - **泛全景批判视角** 倾向于将制度监视刻画为无所逃遁的铁笼，被治者只能陷入被动的[[Performativity|表演性]]异化。[[Argument_Golovchin_2019_ESC|(Golovchin, 2019, p. 120)]]
-> > - **微观政治与能动性视角** 指出一线教师和学生普遍发展出“合规表演”、“策略性伪装”与日常抵抗技巧，在全景缝隙中维护专业自主。[[Argument_McKnight_2020_Discourse|(McKnight & Whitburn, 2020, pp. 295–298)]]
+> > - **微观政治与能动性视角** 指出尽管多数教师因害怕失去专业认可而在公开场合保持沉默，一线教师仍可通过对研究保持批判审视、仅在具体教学情境中选择性与策略性地使用工具来维护专业自主。[[Argument_McKnight_2020_Discourse|(McKnight & Whitburn, 2020, pp. 35, 41)]]
 
 > [!critique] 批评索引
 > - [[Argument_Johnson_2023_CritEduc|Johnson and Janzen (2023)]] — 批评数据全景监控将专业教学窄化为可度量气压计指标，系统压缩了教师的专业能动性。
