@@ -2681,6 +2681,10 @@
     {
       "sentence": "覆盖 Web of Knowledge、FirstSearch、JSTOR、教育资源信息中心（Education Resources Information Center，ERIC）、Google Scholar 与 ProQuest Dissertations；手工检索 *Review of Educational Research* 与 *Education Research Review*；全文检索 Elsevier、Sage、Wiley-Blackwell 平台；回溯既有二阶综合的参考文献（Sipe & Curlette, 1997; Marzano, 1998; Hattie, 2008）。",
       "target": "wiki/concepts/chinese-philosophy/Sage.md"
+    },
+    {
+      "sentence": "*We suggest that comparative meta-analysis has an important role to play in educational research; providing information to inform the field, not about ‘what works’ but as a summary of ‘what has worked’.",
+      "target": "wiki/concepts/sociology-of-education/Champ.md"
     }
   ]
 }
