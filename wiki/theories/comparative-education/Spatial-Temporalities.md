@@ -56,16 +56,16 @@ updated: 2026-12-09
 ---
 
 > [!theory-origin] 提出者如何形成理论
-> - **提出者与原始文本** 比较教育中的空间-时间性进路汇集了多条理论脉络：[[Bob Lingard|鲍勃·林加德（Bob Lingard）]]与格雷格·汤普森（Greg Thompson, 2017）提出教育社会学中的“时空”（timespace）概念，Lingard (2022) 进一步界定空间-时间性（spatio-temporality）；同时吸收了真木悠介（Maki Yusuke）的循环时间观、[[Iveta Silova|伊维塔·西洛娃（Iveta Silova, 2019）]]的拉脱维亚季节循环时间观、原住民螺旋时间宇宙观（Wright et al., 2020）及吉尔·德勒兹（Gilles Deleuze, 1994）关于记忆与习惯的主观时间哲学（转引自 [[Argument_Beech_2025_CE|Beech et al., 2025, pp. 186–188]]）。
+> - **提出者与原始文本** 比较教育中的空间-时间性进路汇集了多条理论脉络：[[Bob Lingard|鲍勃·林加德（Bob Lingard）]]与格雷格·汤普森（Greg Thompson）提出教育社会学中的“时空”（timespace）概念（Lingard & Thompson, 2017），Lingard (2022) 进一步界定空间-时间性（spatio-temporality）；同时吸收了真木悠介（Maki Yusuke）的循环时间观、[[Iveta Silova|伊维塔·西洛娃（Iveta Silova）]]的拉脱维亚季节循环时间观（Silova, 2019）、原住民螺旋时间宇宙观（Wright et al., 2020）及吉尔·德勒兹（Gilles Deleuze）关于记忆与习惯的主观时间哲学（Deleuze, 1994；转引自 [[Argument_Beech_2025_CE|Beech et al., 2025, pp. 186–188]]）。
 > - **原初问题** 现代教育体系与实证研究长期受困于线性、普世的进步时间逻辑，将教育成功等同于服务无限经济增长的标准化数据积累，忽视自然资源的有限性以及不同群体对时空的多元切身体验。
 > - **理论资源与材料** 整合非西方与原住民宇宙观（日本循环时间、拉脱维亚季节文化、澳大利亚原住民巴瓦卡地区歌谣螺旋时间）、国际大规模评估（[[PISA]]）同步施测实践、欧洲教育数字化战略文件与学习分析平台（Learning Analytic Platforms，LAPs）案例（转引自 [[Argument_Beech_2025_CE|Beech et al., 2025, pp. 187, 191, 193–194]]）。
 > - **形成路径** 学者通过批判现代主义单一时间霸权，将空间关系分析与多元时间机制编织起来，进而发展出考察跨国同步评估、前瞻性政策想象与居家在线学习时空重构的综合视角。[[Argument_Beech_2025_CE|(Beech et al., 2025, pp. 186–188, 191, 193–194)]]
 
 > [!dev-timeline] 理论版本与贡献
-> - **1994 / 2011 — 主观体验与绵延时间哲学** Deleuze (1994) 与詹姆斯·威廉姆斯（James Williams, 2011）论证时间作为通过生活经验、记忆与习惯感知的绵延过程，突破将时间视为“事件容器”的机械观（转引自 [[Argument_Beech_2025_CE|Beech et al., 2025, p. 188]]）。
-> - **2016–2017 — 教育数字化前瞻时间与“时空”概念** 马蒂亚斯·德库佩尔（Mathias Decuypere）与马尔滕·西蒙斯（Maarten Simons, 2016）剖析欧洲数字化战略如何将充满风险的未来纳入当下设计；Lingard and Thompson (2017) 提出“时空”（timespace）刻画跨国评估的同步测试与实时分析（转引自 [[Argument_Beech_2025_CE|Beech et al., 2025, p. 187]]）。
-> - **2019–2020 — 非线性循环时间与预期治理扩展** Silova (2019)、[[Jeremy Rappleye|杰里米·拉普利（Jeremy Rappleye）]]与小松光（Hikaru Komatsu, 2020）以及 Wright et al. (2020) 将循环与螺旋时间观引入比较教育与气候讨论；P. Taylor Webb、[[Sam Sellar|山姆·塞拉（Sam Sellar）]]与卡勒沃·古尔森（Kalervo N. Gulson, 2020）揭示 LAPs 如何借由编年计算建构[[Anticipatory Governance|预期治理]]（转引自 [[Argument_Beech_2025_CE|Beech et al., 2025, pp. 187, 193]]）。
-> - **2022–2025 — 比较教育空间-时间性系统整合** Lingard (2022) 阐明时空互构的多尺度效应；苏珊·罗伯逊（Susan L. Robertson）与[[Jason Beech|杰森·比奇（Jason Beech, 2023）]]分析国际组织以虚构预期获取[[Promissory Legitimacy|承诺合法性]]；[[Argument_Beech_2025_CE|Beech et al. (2025)]] 将空间-时间性确立为扩展比较教育空间理论的三大支柱之一。[[Argument_Beech_2025_CE|(Beech et al., 2025, pp. 186–188, 193–194)]]
+> - **1994 / 2011 — 主观体验与绵延时间哲学** Deleuze (1994) 与詹姆斯·威廉姆斯（James Williams）论证时间作为通过生活经验、记忆与习惯感知的绵延过程，突破将时间视为“事件容器”的机械观（Williams, 2011；转引自 [[Argument_Beech_2025_CE|Beech et al., 2025, p. 188]]）。
+> - **2016–2017 — 教育数字化前瞻时间与“时空”概念** 马蒂亚斯·德库佩尔（Mathias Decuypere）与马尔滕·西蒙斯（Maarten Simons）剖析欧洲数字化战略如何将充满风险的未来纳入当下设计（Decuypere & Simons, 2016）；Lingard and Thompson (2017) 提出“时空”（timespace）刻画跨国评估的同步测试与实时分析（转引自 [[Argument_Beech_2025_CE|Beech et al., 2025, p. 187]]）。
+> - **2019–2020 — 非线性循环时间与预期治理扩展** Silova (2019)、[[Jeremy Rappleye|杰里米·拉普利（Jeremy Rappleye）]]与小松光（Hikaru Komatsu）（Rappleye & Komatsu, 2020）以及 Wright et al. (2020) 将循环与螺旋时间观引入比较教育与气候讨论；P. Taylor Webb、[[Sam Sellar|山姆·塞拉（Sam Sellar）]]与卡勒沃·古尔森（Kalervo N. Gulson）揭示 LAPs 如何借由编年计算建构[[Anticipatory Governance|预期治理]]（Webb et al., 2020；转引自 [[Argument_Beech_2025_CE|Beech et al., 2025, pp. 187, 193]]）。
+> - **2022–2025 — 比较教育空间-时间性系统整合** Lingard (2022) 阐明时空互构的多尺度效应；苏珊·罗伯逊（Susan L. Robertson）与[[Jason Beech|杰森·比奇（Jason Beech）]]分析国际组织以虚构预期获取[[Promissory Legitimacy|承诺合法性]]（Robertson & Beech, 2023）；[[Argument_Beech_2025_CE|Beech et al. (2025)]] 将空间-时间性确立为扩展比较教育空间理论的三大支柱之一。[[Argument_Beech_2025_CE|(Beech et al., 2025, pp. 186–188, 193–194)]]
 
 ---
 

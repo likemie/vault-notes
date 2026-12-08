@@ -58,16 +58,16 @@ updated: 2026-12-09
 ---
 
 > [!theory-origin] 提出者如何形成理论
-> - **提出者与原始文本** 该进路汇聚了跨学科理论资源：[[Bruno Latour|布鲁诺·拉图尔（Bruno Latour, 1993, 2005, 2018）]]关于对称性原则、装配与“新地理-社会问题”（new geo-social question）的论述，利维·布莱恩特（Levi R. Bryant, 2014）的《本体制图学》（*Onto-cartography*），迪佩什·查克拉巴蒂（Dipesh Chakrabarty, 2021）在行星时代对非人类政治范畴的追问，以及[[Iveta Silova|伊维塔·西洛娃（Iveta Silova, 2021）]]援引唐娜·哈拉维（Donna Haraway）引入比较教育的[[Sympoiesis|共生成]]（sympoiesis）视角。
+> - **提出者与原始文本** 该进路汇聚了跨学科理论资源：[[Bruno Latour|布鲁诺·拉图尔（Bruno Latour）]]关于对称性原则、装配与“新地理-社会问题”（new geo-social question）的论述（Latour, 1993, 2005, 2018），利维·布莱恩特（Levi R. Bryant）的《本体制图学》（*Onto-cartography*，Bryant, 2014），迪佩什·查克拉巴蒂（Dipesh Chakrabarty）在行星时代对非人类政治范畴的追问（Chakrabarty, 2021），以及[[Iveta Silova|伊维塔·西洛娃（Iveta Silova）]]援引唐娜·哈拉维（Donna Haraway）引入比较教育的[[Sympoiesis|共生成]]（sympoiesis）视角（Silova, 2021）。
 > - **原初问题** 传统社会科学把政治与教育范畴局限于人类内部并与自然隔绝；即便 ANT 与基础设施研究关注了非人类行动者，仍多聚焦于人造技术物，弱化或忽视了自然界独立的物质能动性。
 > - **理论资源与材料** 结合 STS 对国际大规模评估与数据基础设施的经验研究（Gorur, 2011; Piattoeva, 2018; Gulson & Sellar, 2019），新物质主义对后结构主义“物质话语化”的批判（Bryant, 2014），以及气候变化、煤炭石油开采、数字硬件钴矿童工与电子垃圾等地球生态危机证据（Latour, 2018; McKenzie & Gulson, 2023; Werse, 2023）（转引自 [[Argument_Beech_2025_CE|Beech et al., 2025, pp. 188–190, 195–196]]）。
 > - **形成路径** 理论演进呈现两级推进：先由 ANT 与基础设施路径把人造物纳入社会空间分析，再经新物质主义与后人类主义突破人类中心主义，将自然物质、多物种关系与行星生态伦理置于比较教育空间范畴的核心。[[Argument_Beech_2025_CE|(Beech et al., 2025, pp. 188–190)]]
 
 > [!dev-timeline] 理论版本与贡献
 > - **1993–2005 — ANT 对称性与异质装配提出** Latour (1993, 2005) 批判科学与社会之间的人为本体界限，提出对称性原则与由人类及非人类共同构成的社会装配（转引自 [[Argument_Beech_2025_CE|Beech et al., 2025, p. 188]]）。
-> - **2011–2019 — 比较教育中的政策装配与基础设施转向** [[Radhika Gorur|拉迪卡·戈鲁尔（Radhika Gorur, 2011）]]提出“政策即装配”（policy as assemblage），内莉·皮亚托耶娃（Nelli Piattoeva, 2018）揭示评估工具如何联合维系跨国政策网络，卡勒沃·古尔森（Kalervo N. Gulson）与[[Sam Sellar|山姆·塞拉（Sam Sellar, 2019）]]引入基础设施视角剖析数据化治理（转引自 [[Argument_Beech_2025_CE|Beech et al., 2025, pp. 188–189]]）。
+> - **2011–2019 — 比较教育中的政策装配与基础设施转向** [[Radhika Gorur|拉迪卡·戈鲁尔（Radhika Gorur）]]提出“政策即装配”（policy as assemblage，Gorur, 2011），内莉·皮亚托耶娃（Nelli Piattoeva）揭示评估工具如何联合维系跨国政策网络（Piattoeva, 2018），卡勒沃·古尔森（Kalervo N. Gulson）与[[Sam Sellar|山姆·塞拉（Sam Sellar）]]引入基础设施视角剖析数据化治理（Gulson & Sellar, 2019；转引自 [[Argument_Beech_2025_CE|Beech et al., 2025, pp. 188–189]]）。
 > - **2014–2021 — 新物质主义、地理-社会问题与共生成转向** Bryant (2014) 批评将物质化约为语言和话语的倾向；Latour (2018) 提出“新地理-社会问题”；Chakrabarty (2021) 追问如何扩展政治范畴以纳入非人类生命与河流冰川；Silova (2021) 引入[[Sympoiesis|共生成]]批判教育中的人类例外论（转引自 [[Argument_Beech_2025_CE|Beech et al., 2025, pp. 188–190]]）。
-> - **2023–2025 — 教育技术生态正义与行星伦理整合** 玛西亚·麦肯齐（Marcia McKenzie）与 Gulson (2023) 以及尼古拉斯·沃斯（Nicholas R. Werse, 2023）揭示教育数字化与气候治理目标的冲突及生态正义（ecojustice）议题；[[Jason Beech|杰森·比奇（Jason Beech）]]、[[Marianne Larsen|玛丽安娜·拉森（Marianne A. Larsen）]]与魏巍（Wei Wei, 2025）将超越人类的空间性系统整合进比较教育空间理论框架。[[Argument_Beech_2025_CE|(Beech et al., 2025, pp. 188–190, 195–197)]]
+> - **2023–2025 — 教育技术生态正义与行星伦理整合** 玛西亚·麦肯齐（Marcia McKenzie）与 Gulson（McKenzie & Gulson, 2023）以及尼古拉斯·沃斯（Nicholas R. Werse，Werse, 2023）揭示教育数字化与气候治理目标的冲突及生态正义（ecojustice）议题；[[Jason Beech|杰森·比奇（Jason Beech）]]、[[Marianne Larsen|玛丽安娜·拉森（Marianne A. Larsen）]]与魏巍（Wei Wei）将超越人类的空间性系统整合进比较教育空间理论框架。[[Argument_Beech_2025_CE|(Beech et al., 2025, pp. 188–190, 195–197)]]
 
 ---
 

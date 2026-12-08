@@ -71,7 +71,7 @@ updated: 2026-12-09
 > **技术中介与规范建构** 探讨人工智能与数据基础设施如何在貌似中立的可视化表象下介入教育政策制定并重塑教育实践。
 
 > [!claim] Sellar, S.; Gulson, K. N.; Lewis, S.; Holloway, J.; Lingard, B.
-> **从数据表征到主体建构** [[Sam Sellar|山姆·塞拉（Sam Sellar）]]与卡勒沃·古尔森（Kalervo N. Gulson, 2021）指出，数字平台和人工智能构成的认知基础设施产生了改变人类教育政策决策方式的自动化思维，进而推动结合人类价值语言与算法决策的合成治理（Gulson et al., 2022）。史蒂文·刘易斯（Steven Lewis）、杰西卡·霍洛韦（Jessica Holloway）与[[Bob Lingard|鲍勃·林加德（Bob Lingard, 2022）]]进一步表明，这些基础设施生产的数据集与可视化治理装置在投影客观中立光环的同时，积极建构而非被动反映教育行动者与教学实践（转引自 [[Argument_Beech_2025_CE|Beech et al., 2025, pp. 192–193]]）。
+> **从数据表征到主体建构** [[Sam Sellar|山姆·塞拉（Sam Sellar）]]与卡勒沃·古尔森（Kalervo N. Gulson）指出，数字平台和人工智能构成的认知基础设施产生了改变人类教育政策决策方式的自动化思维（Sellar & Gulson, 2021），进而推动结合人类价值语言与算法决策的合成治理（Gulson et al., 2022）。史蒂文·刘易斯（Steven Lewis）、杰西卡·霍洛韦（Jessica Holloway）与[[Bob Lingard|鲍勃·林加德（Bob Lingard）]]进一步表明，这些基础设施生产的数据集与可视化治理装置在投影客观中立光环的同时，积极建构教育行动者与教学实践（Lewis et al., 2022；转引自 [[Argument_Beech_2025_CE|Beech et al., 2025, pp. 192–193]]）。
 
 ---
 

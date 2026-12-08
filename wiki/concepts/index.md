@@ -936,7 +936,7 @@ Total entries: **2303**
 > - [[Adjustment to College]] — Visible Learning MetaX 因素大学适应的条目，归属学生 › 毅力与自信；目前只收录 MetaX 元分析汇总数据，概念界定待补充。
 > - [[Adverse Childhood Experiences]] — Visible Learning MetaX 因素童年不良经历的条目，归属学生 › 生理因素；目前只收录 MetaX 元分析汇总数据，概念界定待补充。
 > - [[Affective Outcomes]] — 教育心理学与教学干预研究中指称学生情感领域可观测、可测量产出的操作化概念，涵盖自信心、学科态度、内在动机与一般学习感知等非认知结果变量。理论渊源根植于 Krathwohl et al.（1964）的情感分类学，与学业成就、高阶思维构成学习产出的三大支柱；实证研究表明其在合作学习中具有稳健正向响应（ES = 0.51），但受学科与测量工具影响具有高度情境依赖性。
-> - [[Aspiration Interventions]] — EEF 教与学工具包策略抱负干预的条目；目前只收录 EEF 证据汇总数据，概念界定待补充。
+> - [[Aspiration Interventions]] — 旨在通过提升学生教育志向与学习态度以改善学业成绩的干预策略；EEF 工具包将其作为低观测效应与极弱证据基础并存的典型案例，用以说明同步呈现证据安全评级而非直接剔除薄弱领域的必要性
 > - [[Attitude to Math and Science]] — Visible Learning MetaX 因素数学／科学态度的条目，归属学生 › 动机取向；目前只收录 MetaX 元分析汇总数据，概念界定待补充。
 > - [[Attitude Towards Content Domains]] — Visible Learning MetaX 因素学科态度的条目，归属学生 › 动机取向；目前只收录 MetaX 元分析汇总数据，概念界定待补充。
 > - [[Autism Spectrum Disorder]] — Visible Learning MetaX 因素孤独症的条目，归属学生 › 生理因素；目前只收录 MetaX 元分析汇总数据，概念界定待补充。

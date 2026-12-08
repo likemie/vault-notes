@@ -10,10 +10,10 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 35
-person_related_level: 3
-person_related_stars: "💎"
-person_related_color: "#ede9fe"
+person_related_count: 40
+person_related_level: 4
+person_related_stars: "💎⭐"
+person_related_color: "#fce7f3"
 born: "c. 1958"
 died: ""
 lifespan: "c. 1958–至今"
@@ -33,9 +33,10 @@ related_concepts:
   - "[[Evidence-Based Policy-Making]]"
   - "[[Paradigm]]"
   - "[[Heterogeneity]]"
-  - "[[Statistical Analysis Plan]]"
-  - "[[Causality]]"
+  - "[[Professional Judgment]]"
+  - "[[Counterfactual]]"
   - "[[Preregistration]]"
+  - "[[Statistical Analysis Plan]]"
   - "[[Educational Brokerage Agency]]"
   - "[[International Education]]"
   - "[[Implementation Fidelity]]"
@@ -47,13 +48,16 @@ related_methods:
   - "[[Randomised Controlled Trials]]"
   - "[[Statistical Significance]]"
   - "[[Meta-meta-analysis]]"
+  - "[[Cost-Effectiveness Analysis]]"
   - "[[Analysis of Covariance]]"
   - "[[Generalized Estimating Equations]]"
   - "[[Hierarchical Linear Model]]"
   - "[[Experimental Research]]"
   - "[[Confidence Interval]]"
+  - "[[Comparative Meta-synthesis]]"
 related_instruments: []
 related_persons:
+  - "[[Gert Biesta]]"
   - "[[Adrian Simpson]]"
 related_facts:
   - "[[Sutton Trust]]"
@@ -65,12 +69,13 @@ related_facts:
   - "[[What Works Network]]"
 related_arguments:
   - "[[Argument_Edovald_Nevill_2021_ECNUROE]]"
+  - "[[Argument_Higgins_2016_IJRME]]"
   - "[[Argument_Higgins_2016_ROE]]"
   - "[[Argument_Simpson_2017_JEdPolicy]]"
 confidence: high
 status: completed
 created: 2026-09-15
-updated: 2026-11-15
+updated: 2026-12-09
 ---
 
 ---
@@ -91,7 +96,7 @@ updated: 2026-11-15
 > - **2000s** 任教于杜伦大学教育学院，深耕教育技术、[[Meta-analysis\|元分析]]与[[Systematic Review\|系统综述]]方法，主导开发多项关于信息技术与课堂互动成效的二阶综合研究。
 > - **2011** 受[[Sutton Trust\|萨顿信托]]（[[Sutton Trust]]）委托，领衔杜伦大学研究团队编制指导学校有效使用“[[Pupil Premium\|学生津贴]]”（[[Pupil Premium]]）的[[Abstract\|研究摘要]]，成为后续国家级工具包的雏形。
 > - **2011–2016** 伴随英国[[Education Endowment Foundation\|教育捐赠基金会]]（[[Education Endowment Foundation\|EEF]]）设立，担任[[EEF Teaching and Learning Toolkit\|教学与学习工具包]]首席主持学者，开创了将抽象标准化[[Effect Size\|效应量]]转化为通俗“进展月数”的[[Evidence-Based Policy-Making|循证决策]]转译[[Paradigm\|范式]]。
-> - **2016** 在 *Review of Education* 发表专题长文，系统阐述[[Meta-meta-analysis\|元综合]]与跨元分析比较的方法论风险与决策价值，为工具包的整合逻辑构建了辩护框架（[[Argument_Higgins_2016_ROE\|Higgins, 2016]]）。
+> - **2016** 与玛丽亚·卡齐帕塔基（Maria Katsipataki）在 *International Journal of Research & Method in Education* 发表专题研究，系统拆解《教学与学习工具包》的六维检索加权、保守月度折算、五级挂锁与 25 人班成本模型，将比较性元分析定位于“过去有效过什么”的概率指南，回应[[Gert Biesta|比斯塔]]的认识论与民主参与质疑（[[Argument_Higgins_2016_IJRME|Higgins & Katsipataki, 2016, pp. 237–254]]）；同年亦在 *Review of Education* 追溯元综合发展脉络与风险收益（[[Argument_Higgins_2016_ROE|Higgins, 2016]]）。
 > - **2016** 与齐·肖（ZhiMin Xiao）及阿迪特·卡西姆（Adetayo Kasim）利用[[National Pupil Database\|国家学生数据库]]微观数据，全量复算 17 项 EEF 试验，揭示[[Model Dependency\|模型依赖性]]现象，成果直接转化为《EEF 评估统计分析指南》（*Statistical Analysis Guidance for EEF Evaluations*; The EEF, 2018）的制度约束（[[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald & Nevill, 2021, p. 52]]）。
 > - **2017** 其领衔的工具包受到杜伦大学同僚[[Adrian Simpson\|阿德里安·辛普森]]（Adrian Simpson）在 *Journal of Education Policy* 上的尖锐技术批判，引发关于效应量灵敏度操纵与干预联盟表有效性的广泛方法论大讨论（[[Argument_Simpson_2017_JEdPolicy\|Simpson, 2017]]）。
 
@@ -99,23 +104,27 @@ updated: 2026-11-15
 
 > [!work-line] 主要著作
 > - **2013 — *[[Sutton Trust\|The Sutton Trust]]-[[EEF Teaching and Learning Toolkit]]*** 领衔编制覆盖 30 余类通用教学策略的[[Meta-meta-analysis\|二阶元分析]]决策工具，首创结合学习进展月数、实施成本与证据安全性星级的三维呈现框架。[[Argument_Simpson_2017_JEdPolicy\|(Simpson, 2017, p. 450)]]
-> - **2016 — *Meta-synthesis and comparative metaanalysis of education research findings: some risks and benefits*** 追溯从皮尔逊 1904 年到现代元综合的演进，系统论证跨[[Meta-analysis\|元分析]]比较虽然面临“苹果与橙子”不可比的技术风险，但在控制[[Heterogeneity\|异质性]]前提下仍是回答教育干预相对成效的最佳可用手段。[[Argument_Higgins_2016_ROE\|(Higgins, 2016, pp. 31–53)]]
-> - **2016 — *A re-analysis of 17 [[Education Endowment Foundation]] evaluations*** 对 17 项教育[[Randomised Controlled Trials\|随机对照试验]]微观数据应用 4 种主流统计模型进行并行复算，证实 12 项试验存在严重的[[Model Dependency\|模型依赖性]]漂移，为国际循证试验规范提供了关键实证预警。[[Argument_Edovald_Nevill_2021_ECNUROE\|(Edovald & Nevill, 2021, p. 52)]]
+> - **2016 — *Meta-synthesis and comparative metaanalysis of education research findings: some risks and benefits*** 追溯从皮尔逊 1904 年到现代元综合的演进，系统论证跨[[Meta-analysis|元分析]]比较虽然面临“苹果与橙子”不可比的技术风险，但在控制[[Heterogeneity|异质性]]前提下仍是回答教育干预相对成效的最佳可用手段。[[Argument_Higgins_2016_ROE|(Higgins, 2016, pp. 31–53)]]
+> - **2016 — *Communicating comparative findings from meta-analysis in educational research: some examples and suggestions* (with M. Katsipataki)** 以《[[EEF Teaching and Learning Toolkit|教学与学习工具包]]》为例拆解检索加权、保守月度折算、1–5 锁证据安全评级与 25 人班成本持续期模型，论证比较性元分析应作为“过去有效过什么”的高低胜算概率指南服务于学校[[Professional Judgment|专业判断]]与校本检验。[[Argument_Higgins_2016_IJRME|(Higgins & Katsipataki, 2016, pp. 237–254)]]
+> - **2016 — *A re-analysis of 17 [[Education Endowment Foundation]] evaluations*** 对 17 项教育[[Randomised Controlled Trials|随机对照试验]]微观数据应用 4 种主流统计模型进行并行复算，证实 12 项试验存在严重的[[Model Dependency|模型依赖性]]漂移，为国际循证试验规范提供了关键实证预警。[[Argument_Edovald_Nevill_2021_ECNUROE|(Edovald & Nevill, 2021, p. 52)]]
 
 ---
 
-> [!claim] 核心思想
-> Higgins 坚持[[Evidence-Based Education\|循证教育]]必须兼顾科学严密性与实践可操作性。他主张面对海量[[Heterogeneity\|异质性]]研究，[[Meta-meta-analysis\|二阶元分析]]与跨干预综合是打破信息孤岛、辅助[[Evidence-Based Policy-Making|循证决策]]的最佳工具；通过“进展月数”将抽象统计[[Effect Size\|效应量]]转译为教师与校长的通用日常语言，能够有效降低决策门槛。同时，他高度警惕统计推断中的“[[Model Dependency\|模型依赖性]]”，主张通过透明公开微观数据、执行独立二次审计和前置确立[[Statistical Analysis Plan\|统计分析计划]]（SAP），以方法学制度化来防范分析偏倚。
-
-> [!citation-card] 跨[[Meta-analysis\|元分析]]比较在教育决策中的最佳可用性（[[Argument_Higgins_2016_ROE\|Higgins, 2016]]）
-> 追溯元分析从 1904 年到现代元综合的发展脉络，跨元分析比较虽然面临“将苹果和橙子混为一谈”的根本困境与异质性风险，但在现实政策制定中，如果完全放弃比较，决策者将被迫依赖主观臆断或商业游说。因此，在明确提示证据质量与边界的前提下，系统二阶综合仍是当前回答教育干预相对效果的最佳可用工具。[[Argument_Higgins_2016_ROE\|(Higgins, 2016, pp. 31–33)]]
+> [!person-thesis] 主张一｜比较性元分析应界定为“过去有效过什么”的概率指南，支持专业判断与校本检验
+> 面对海量异质性教育研究，跨[[Meta-analysis|元分析]]比较虽面临“苹果与橙子”难题，但在缺乏直接头对头试验时仍是回答相对成效的最佳可用工具；然而这类约 30 年累积的证据反映的是干预相对于当时常规教学[[Counterfactual|反事实]]的“过去有效过什么（what has worked）”，用于标示持续正向的“高胜算选项”与平均成效偏低的“低胜算选项”，须在易懂性、准确性与适用性之间建立务实平衡，并交由学校结合[[Cost-Effectiveness Analysis|成本-效果分析]]与校本主动探究作出[[Professional Judgment|专业判断]]，借此回应[[Gert Biesta|格特·比斯塔]]（Gert Biesta）关于循证教育限制民主参与的质疑。[[Argument_Higgins_2016_ROE|(Higgins, 2016, pp. 31–33)]]; [[Argument_Higgins_2016_IJRME|(Higgins & Katsipataki, 2016, pp. 242–243, 250–251)]]
 >
-> *“Cross-meta-analysis comparisons, despite risks of comparing apples and oranges, remain the best available tool for answering comparative questions in education policy and practice.”*
+> > [!thesis-quote] *Communicating comparative findings from meta-analysis in educational research*（2016）
+> > 教育研究本身差异很大，再加上汇总平均的处理方式，这些信息放到新学校里只代表成功概率，无法保证必然奏效。要把这些发现用好，实践者必须主动探究、边用边评，既要凭专业判断认真对待证据，也要敢于解读、质疑和检验具体结论，确认它真能帮上忙。[[Argument_Higgins_2016_IJRME|(Higgins & Katsipataki, 2016, p. 251)]]
+> >
+> > *The variation in findings in education and aggregation process means that applicability of this information to a new context is going to be a probability rather than a certainty... We think interpretation and application is always likely to need active enquiry and evaluation to ensure it can achieve the desired effects in a new context.*
 
-> [!citation-card] 统计模型依赖性对试验[[Causality\|因果推断]]的系统性挑战（Xiao, Higgins, & Kasim, 2016）
-> 当采用 [[Analysis of Covariance\|ANCOVA]]、[[Generalized Estimating Equations\|GEE]]、两级 [[Hierarchical Linear Model\|HLM]] 与贝叶斯分层模型分别对相同的 17 项试验微观数据进行复算时，超过三分之二的干预其效应量估计或[[Statistical Significance\|统计显著性]]发生了质变。这证明即便原始数据完全真实透明，最终推断仍高度依赖研究者设定的统计模型。唯有在试验开展前强制制定统计分析计划并规范主要分析模型，才能保障循证科学的公信力。[[Argument_Edovald_Nevill_2021_ECNUROE\|(Edovald & Nevill, 2021, p. 52)]]
+> [!person-thesis] 主张二｜统计模型依赖性要求以预注册统计分析计划与公开复算制度防范分析偏倚
+> 即便原始试验数据完全真实透明，不同统计模型（[[Analysis of Covariance|ANCOVA]]、[[Generalized Estimating Equations|GEE]]、两级 [[Hierarchical Linear Model|HLM]] 与贝叶斯分层模型）仍会使超过三分之二试验的效应量估计或[[Statistical Significance|统计显著性]]发生实质漂移；唯有在试验开展前强制制定[[Preregistration|预注册]][[Statistical Analysis Plan|统计分析计划]]（SAP）、公开微观数据并开展独立二次审计，才能保障教育因果推断的公信力。[[Argument_Edovald_Nevill_2021_ECNUROE|(Edovald & Nevill, 2021, p. 52)]]
 >
-> *“Twelve of the 17 evaluations were sensitive to the model used... demonstrating that causal conclusions are vulnerable to analytical model dependency unless rigorously pre-specified.”*
+> > [!thesis-quote] Edovald & Nevill 转述 Xiao, Higgins, & Kasim（2016）17 项试验复算审计
+> > 当采用 ANCOVA、GEE、两级 HLM 与贝叶斯分层模型分别对相同的 17 项试验微观数据进行复算时，超过三分之二的干预其效应量估计或统计显著性发生了质变。这证明即便原始数据完全真实透明，最终推断仍高度依赖研究者设定的统计模型。[[Argument_Edovald_Nevill_2021_ECNUROE|(Edovald & Nevill, 2021, p. 52)]]
+> >
+> > *Twelve of the 17 evaluations were sensitive to the model used... demonstrating that causal conclusions are vulnerable to analytical model dependency unless rigorously pre-specified.*
 
 ---
 
@@ -131,7 +140,7 @@ updated: 2026-11-15
 ---
 
 > [!person-network] 关系网络
-> - **共事者** 齐·肖（ZhiMin Xiao）、阿迪特·卡西姆（Adetayo Kasim） — 杜伦大学方法学合作团队，共同完成 17 项早期 [[Randomised Controlled Trials\|RCT]] 复算审计。
+> - **共事者** 玛丽亚·卡齐帕塔基（Maria Katsipataki） — 杜伦大学研究伙伴，共同发表 2016 年 *IJRME* 比较性元分析传播研究；齐·肖（ZhiMin Xiao）、阿迪特·卡西姆（Adetayo Kasim） — 杜伦大学方法学合作团队，共同完成 17 项早期 [[Randomised Controlled Trials|RCT]] 复算审计。
 > - **批评者 / 方法论敌** [[Adrian Simpson]] — 杜伦大学数学教育教授，系统批评其工具包联盟表犯下“类别错误”与测量设计混淆。
 
 ---
@@ -154,6 +163,9 @@ updated: 2026-11-15
 >
 > | 条目 | 类型 | 贡献 |
 > |:-----|:-----|:-----|
-> | [[Education Endowment Foundation]] | 组织 | 依托机构与平台。 |
-> | [[Sutton Trust]] | 组织 | 依托机构与平台。 |
-> | 杜伦大学教育学院 | 组织 | 依托机构与平台。 |
+> | [[Months of Progress]] | 概念 | 首创将标准化效应量按保守基准折算为额外学习月数的实践传播指标。 |
+> | [[Model Dependency]] | 概念 | 通过 17 项 EEF 试验并行复算揭示统计模型选择对效应量与显著性的实质影响。 |
+> | [[Comparative Meta-synthesis]] | 方法 | 系统阐述跨元分析比较的风险边界及“过去有效过什么”的概率指南定位。 |
+> | [[EEF Teaching and Learning Toolkit]] | 政策 | 领衔研发并持续维护英国旗舰教育循证决策工具包。 |
+> | [[Education Endowment Foundation]] | 组织 | 工具包依托与资助机构，其复算审计直接推动出台 2018 年统计分析指南。 |
+> | [[Sutton Trust]] | 组织 | 2011 年初版学生津贴工具包委托发起方与共同冠名机构。 |

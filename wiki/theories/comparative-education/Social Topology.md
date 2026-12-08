@@ -62,7 +62,7 @@ updated: 2026-12-09
 > [!theory-origin] 提出者如何形成理论
 > - **提出者与原始文本** 数学根源可追溯至 18 世纪拓扑学；社会与文化拓扑学的早期核心界定见于西莉亚·卢里（Celia Lury）、露西娅娜·帕里西（Luciana Parisi）与蒂齐亚娜·泰拉诺瓦（Tiziana Terranova）的《导论：文化的拓扑化》（*Introduction: The Becoming Topological of Culture*，2012）。
 > - **原初问题** 传统以测量、尺度与静态边界为核心的几何空间观，难以捕捉全球化与数字技术条件下文化、知识与权力关系如何跨距离建立等价连续性并持续重组。
-> - **理论资源与材料** 借用数学拓扑学中“橡皮膜几何”（geometry of rubber sheets）与流形概念，结合史蒂文·康纳（Steven Conner, 2004）对米歇尔·塞尔（Michel Serres）“几何加时间”的阐释，以及现代人口普查、登记簿、档案系统和数字平台等文化技术案例（转引自 [[Argument_Beech_2025_CE|Beech et al., 2025, pp. 185, 190–191]]）。
+> - **理论资源与材料** 借用数学拓扑学中“橡皮膜几何”（geometry of rubber sheets）与流形概念，结合史蒂文·康纳（Steven Conner）对米歇尔·塞尔（Michel Serres）“几何加时间”的阐释（Conner, 2004），以及现代人口普查、登记簿、档案系统和数字平台等文化技术案例（转引自 [[Argument_Beech_2025_CE|Beech et al., 2025, pp. 185, 190–191]]）。
 > - **形成路径** 学者观察到列表、模型、网络与流动等拓扑文化形式在社会组织中普遍扩散，进而提出拓扑既是当代社会生活的存在方式（本体论），也是理解现代社会关系生成与维系的方法（认识论）（转引自 [[Argument_Beech_2025_CE|Beech et al., 2025, pp. 185, 191]]）。
 
 > [!dev-timeline] 理论版本与贡献

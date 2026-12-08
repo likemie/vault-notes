@@ -9720,7 +9720,8 @@
     "type": "concept",
     "path": "wiki/concepts/educational-psychology/Aspiration Interventions.md",
     "aliases": [
-      "抱负干预"
+      "抱负干预",
+      "志向干预"
     ]
   },
   {
@@ -52461,6 +52462,18 @@
       "敦莫尔公告",
       "Lord Dunmore's Proclamation",
       "Dunmore Proclamation 1775"
+    ],
+    "subtype": "policy"
+  },
+  {
+    "title": "Early Years Toolkit",
+    "type": "fact",
+    "path": "wiki/facts/uk/Early Years Toolkit.md",
+    "aliases": [
+      "早期教育工具包",
+      "学前教育工具包",
+      "EEF Early Years Toolkit",
+      "EEF 早期教育工具包"
     ],
     "subtype": "policy"
   },

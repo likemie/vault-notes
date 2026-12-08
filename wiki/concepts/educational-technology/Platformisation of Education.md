@@ -74,7 +74,7 @@ updated: 2026-12-09
 > **拓扑重构与结构存续** 探讨在线教育平台如何改变物理在场与日常时间秩序，却在知识打包与文化霸权层面维持既有结构。
 
 > [!claim] Decuypere, M.; Hartong, S.; van de Oudeweetering, K.; Dussel, I.; Ferrante, P.
-> **在场重构与核心属性存续** 马蒂亚斯·德库佩尔（Mathias Decuypere）、[[Sigrid Hartong|西格丽德·哈通（Sigrid Hartong）]]与卡尔迈恩·范德奥德韦特林（Karmijn van de Oudeweetering, 2022）表明，在线平台挑战了关于“此时此地”、远近距离及教育实践内外界限的既有预设。伊内斯·杜塞尔（Inés Dussel）与帕特里夏·费兰特（Patricia Ferrante, 2023）进一步指出，学习平台虽在进入地方文化时发生调适，仍保留其打包知识的核心属性；社会拓扑学视域下，平台化以在线形式延续了规定课程、班级学生与教师讲授的现代学校结构，并继续在民族国家内部与国家之间再生产英语与西方知识作为“优越知识”的不平等秩序（转引自 [[Argument_Beech_2025_CE|Beech et al., 2025, pp. 191, 195]]）。
+> **在场重构与核心属性存续** 马蒂亚斯·德库佩尔（Mathias Decuypere）、[[Sigrid Hartong|西格丽德·哈通（Sigrid Hartong）]]与卡尔迈恩·范德奥德韦特林（Karmijn van de Oudeweetering）表明，在线平台挑战了关于“此时此地”、远近距离及教育实践内外界限的既有预设（Decuypere et al., 2022）。伊内斯·杜塞尔（Inés Dussel）与帕特里夏·费兰特（Patricia Ferrante）进一步指出，学习平台虽在进入地方文化时发生调适，仍保留其打包知识的核心属性（Dussel & Ferrante, 2023）；社会拓扑学视域下，平台化以在线形式延续了规定课程、班级学生与教师讲授的现代学校结构，并继续在民族国家内部与国家之间再生产英语与西方知识作为“优越知识”的不平等秩序（转引自 [[Argument_Beech_2025_CE|Beech et al., 2025, pp. 191, 195]]）。
 
 ---
 
@@ -82,7 +82,7 @@ updated: 2026-12-09
 > **商业扩张与行星生态代价** 从超越人类的空间性视角审视教育平台化对地球可持续性与全球不平等的结构性影响。
 
 > [!claim] McKenzie, M.; Gulson, K. N.; Werse, N. R.
-> **教育数字化的全生命周期生态正义** 玛西亚·麦肯齐（Marcia McKenzie）与卡勒沃·古尔森（Kalervo N. Gulson, 2023）以及尼古拉斯·沃斯（Nicholas R. Werse, 2023）指出，评估教育平台化与数字技术扩散必须纳入全生命周期成本，包括数字硬件与“云端”所需的矿产开采、数据存储空间占用、电子垃圾污染及温室气体排放，以及钴矿童工等开采社会代价。Apple、Google、Meta 与 Microsoft 等教育科技巨头的扩张，既意味着教育实践控制权的转移，也在全球范围内不平等地分配技术收益与生态不可持续代价（转引自 [[Argument_Beech_2025_CE|Beech et al., 2025, pp. 195–196]]）。
+> **教育数字化的全生命周期生态正义** 玛西亚·麦肯齐（Marcia McKenzie）与卡勒沃·古尔森（Kalervo N. Gulson）（McKenzie & Gulson, 2023）以及尼古拉斯·沃斯（Nicholas R. Werse，Werse, 2023）指出，评估教育平台化与数字技术扩散必须纳入全生命周期成本，包括数字硬件与“云端”所需的矿产开采、数据存储空间占用、电子垃圾污染及温室气体排放，以及钴矿童工等开采社会代价。Apple、Google、Meta 与 Microsoft 等教育科技巨头的扩张，既意味着教育实践控制权的转移，也在全球范围内不平等地分配技术收益与生态不可持续代价（转引自 [[Argument_Beech_2025_CE|Beech et al., 2025, pp. 195–196]]）。
 
 ---
 
