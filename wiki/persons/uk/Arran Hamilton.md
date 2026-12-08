@@ -13,6 +13,9 @@ person_related_count: 22
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
+born: "c. 1975"
+died: ""
+lifespan: "c. 1975–至今"
 tags:
   - person/uk
   - theme/implementation-science
@@ -57,7 +60,7 @@ updated: 2026-12-08
 
 > [!person-profile] 人物档案
 > - **身份位置** 英国教育学博士与[[International Education|国际教育]]改革顾问，现任[[Cognition Education|认知教育集团]]（Cognition Education）教育总监（Group Director of Education），统筹英国、澳大利亚、新西兰及太平洋岛国的教育改进项目交付。[[Argument_Hamilton_Hattie_2021_Corwin|(Hamilton & Hattie, 2021, p. v)]]
-> - **核心角色** [[John Hattie|约翰·哈蒂]]（John Hattie）近年在教育实施与证据应用领域的长期合作者；致力于将卫生健康[[Implementation Science|实施科学]]、行为经济学[[Cognitive Bias|认知偏误]]分析与教育改进工具整合为可操作的跨校改革流程。[[Argument_Hattie_Hamilton_2020_AsGoodAsGold|(Hattie & Hamilton, 2020a, p. 6)]]; [[Argument_Hamilton_Hattie_2021_Corwin|(Hamilton & Hattie, 2021, pp. v, 7–10)]]
+> - **核心角色** [[John Hattie|约翰·哈蒂]]（John Hattie）近年在教育实施与证据应用领域的长期研究伙伴；致力于将卫生健康[[Implementation Science|实施科学]]、行为经济学[[Cognitive Bias|认知偏误]]分析与教育改进工具整合为可操作的跨校改革流程。[[Argument_Hattie_Hamilton_2020_AsGoodAsGold|(Hattie & Hamilton, 2020a, p. 6)]]; [[Argument_Hamilton_Hattie_2021_Corwin|(Hamilton & Hattie, 2021, pp. v, 7–10)]]
 > - **代表贡献** 与约翰·哈蒂共同撰写“黄金系列”四部政策报告，批判教育领域的[[Cargo Cult Science|货物崇拜科学]]现象与采购[[Cognitive Bias|认知偏误]]，重构 [[Visible Learning|可见的学习]] 数据库的字母序与领域分类呈现方式，并提出 G.O.L.D. 四阶段教育改进模型。
 
 ---
@@ -97,7 +100,7 @@ updated: 2026-12-08
 ---
 
 > [!person-network] 关系网络
-> - **长期合作者** [[John Hattie]] — 2018 至 2021 年间连续合著四部教育证据与实施科学报告，共同推进可见的学习从元分析数据库向学校实施科学转型（[[Argument_Hamilton_Hattie_2021_Corwin|Hamilton & Hattie, 2021]]）。
+> - **研究伙伴** [[John Hattie]] — 2018 至 2021 年间连续合著四部教育证据与实施科学报告，共同推进可见的学习从元分析数据库向学校实施科学转型（[[Argument_Hamilton_Hattie_2021_Corwin|Hamilton & Hattie, 2021]]）。
 > - **理论借鉴对象** [[Viviane Robinson]] — 在 G.O.L.D. 模型方案设计阶段直接采用其“介入与绕开”对话理论，用于排查变革落地前教师行动理论与认知偏误冲突（[[Argument_Hamilton_Hattie_2021_Corwin|Hamilton & Hattie, 2021, p. 26]]）。
 
 ---
