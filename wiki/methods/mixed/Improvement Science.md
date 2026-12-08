@@ -2,23 +2,23 @@
 title: Improvement Science
 aliases:
   - 改进科学
-summary: "把教育改进视为在真实系统中持续测试、反馈和迭代优化的研究与实践方法，强调变异性、情境差异和集体学习"
+summary: "将教育改进视为在真实系统中持续测试、反馈与迭代优化的混合研究与实践方法，通过研究跨情境变异性生成关于互动与过程如何促成改进的证据。"
 type: method
 method_type: mixed
 method_family: "mixed"
-method_related_count: 18
-method_related_level: 1
-method_related_stars: "⭐"
+method_related_count: 22
+method_related_level: 2
+method_related_stars: "⭐⭐"
 method_related_color: "#fef3c7"
 cssclasses:
   - method-manual
 tags:
-- improvement-science
-- evidence-based-education
-- networked-improvement
-- teacher-inquiry
-- implementation
-- paradigm/interpretivist
+  - improvement-science
+  - evidence-based-education
+  - networked-improvement
+  - teacher-inquiry
+  - implementation
+  - paradigm/interpretivist
 related_concepts:
   - "[[Paradigm]]"
   - "[[Internal Validity]]"
@@ -27,12 +27,15 @@ related_concepts:
   - "[[Evidence-Based Education]]"
   - "[[Evidence-Informed Practice]]"
   - "[[Paradigm Wars]]"
+  - "[[Implementation Science]]"
+  - "[[Implementation Fidelity]]"
 related_theories: []
 related_methods:
   - "[[Randomised Controlled Trials]]"
   - "[[Effect Size]]"
   - "[[Mechanism Experiments]]"
   - "[[Practitioner Enquiry]]"
+  - "[[Visible Learning G.O.L.D. Model]]"
 related_persons: []
 related_facts:
   - "[[OECD]]"
@@ -43,92 +46,112 @@ related_facts:
   - "[[What Works Network]]"
 related_arguments:
   - "[[Argument_Peterson_2016_IJRME]]"
+  - "[[Argument_Hamilton_Hattie_2021_Corwin]]"
 confidence: medium
 status: draft
 created: '2026-05-02'
-updated: 2026-10-29
+updated: 2026-12-08
 ---
 
-> [!info] 定义
-> 改进科学（Improvement Science）是一套源自组织研究领域（Langley et al., 2009）的方法集合，被倡导为教育研究中一个高杠杆的替代[[Paradigm\|范式]]（Bryk et al., 2015; Lewis, 2015）。其核心特征是将教育实践作为**系统**来研究，关注**跨情境的变异性**，并从变异性中学习——变异的实例代表了生成关于"什么在什么情境中导致更多改进"洞见的可能性([[Argument_Peterson_2016_IJRME\|Peterson, 2016, p. 306]])。
+---
+
+> [!def] Improvement Science
+> **改进科学（Improvement Science）** 是一套源自组织研究（Langley et al., 2009）并被引入教育改革的研究与实践方法体系（Bryk et al., 2015; Lewis, 2015）。该方法将教育实践视为相互关联的复杂系统，重点考察跨情境的变异性，并从这种变异性中提炼“什么在何种条件下促成更多改进”的机制洞见。改进科学聚焦人类行动者的具体情境与视角，旨在生成关于互动与过程如何推动变革的证据，以弥补单一项目有效性检验的不足。[[Argument_Peterson_2016_IJRME|(Peterson, 2016, p. 306)]]; [[Argument_Hamilton_Hattie_2021_Corwin|(Hamilton & Hattie, 2021, p. 6)]]
+
+> [!method-scope] 方法范围
+> - **研究对象** 真实学校与学区系统中的教学实践、实施过程、跨校变异性以及参与变革的教师与学生互动动态。
+> - **问题类型** 适合回答“什么对谁在何种条件下有效”“互动与实施过程如何促成改进”以及“如何将有效实践推广至异质情境”等过程机制与实施优化问题。[[Argument_Hamilton_Hattie_2021_Corwin|(Hamilton & Hattie, 2021, p. 6)]]
+> - **分析单位** 教师个人实践、课堂反馈循环、网络化改进社区（Networked Improvement Communities, NIC）内的学校群组或学区改进系统。[[Argument_Peterson_2016_IJRME|(Peterson, 2016, p. 306)]]
+> - **输出形式** 关于实施互动与因果机制的过程洞见、经小规模迭代测试检验的改进规程，以及面向本地情境调适的元适应方案。
+
+> [!citation-card] 改进科学的系统视角与过程转向
+> 改进科学的关键特征在于将教育实践作为系统来研究，关注跨情境的变异性，并从这种变异性中学习。[[Argument_Peterson_2016_IJRME|(Peterson, 2016, p. 306)]]
 >
-> > "Key aspects of improvement science involve studying educational practice as a system, and attending to variability across contexts, and learning from this variability."
+> *Key aspects of improvement science involve studying educational practice as a system, and attending to variability across contexts, and learning from this variability.*
+
+> [!citation-card] 从“什么有效”转向教育改进科学
+> 为了克服传统循证干预在实施环节的失灵，教育界需要将关注点从“什么有效”扩展到“如何使其奏效”，追问什么对谁最有效、在什么条件下有效，以及此前为何有效并如何使其再次有效；教育需要一门涵盖有效实施的改进科学。[[Argument_Hamilton_Hattie_2021_Corwin|(Hamilton & Hattie, 2021, p. 6)]]
 >
-> 改进科学强调需要关注参与变革的**人类行动者**的情境和视角（Langley et al., 2009），生成关于**互动和过程**如何产生变革（改进）的证据，而非关于**项目**是否有效的证据。
+> *To overcome these challenges, we need to widen our focus from what works to how we can make it work. We need to ask what works best for whom and under what conditions; or why it worked earlier and how we can make it work again. In short, we need a science of improvement (including effective implementation of those improvements) for education.*
 
-> [!note-] 历史沿革
-> - 改进科学的方法论起源于**组织研究**领域（Langley et al., 2009）
-> - **公共健康领域**的广泛应用为改进科学积累了关于识别和追踪机制的专业知识([[Argument_Peterson_2016_IJRME\|Peterson, 2016, p. 307]])
-> - 近年来在美国，Carnegie Foundation for the Advancement of Teaching 推动了改进科学在教育中的系统应用（Bryk et al., 2015）
-> - [[Argument_Peterson_2016_IJRME\|Peterson (2016)]] 将改进科学定位为"什么有效"[[Paradigm\|范式]]的**主要替代方案**——两者各有弱点但高度互补
+---
 
-> [!abstract] 关键原则
-> 1. **系统视角** 教育实践不是离散的干预而是互相关联的系统
-> 2. **关注变异性** 跨情境的差异不是噪音而是学习机会——揭示什么在什么条件下起作用
-> 3. **人类行动者中心** 变革通过人的能动性实现，研究需关注参与者的情境和视角
-> 4. **持续小改进** 通过反馈和适应做连续小决策，而非一次性采纳或拒绝整个项目
-> 5. **反馈循环** 教师研究学生如何响应新实践，将注意力集中在真实的变化机制——学习者对其环境的感知变化及随之而来的行为变化([[Argument_Peterson_2016_IJRME\|Peterson, 2016, p. 307]])
+> [!method-position] [[Epistemology|认识论]]与方法定位
+> - **知识观** 将跨情境差异视为理解[[Causality|因果]]机制的学习契机，认为教育改进依赖于持续的局部调试与反馈循环，重视学习者对环境感知变化及其引发的行为改变。[[Argument_Peterson_2016_IJRME|(Peterson, 2016, pp. 306–307)]]
+> - **研究者角色** 研究者与一线教师、学校领导构成协作探究共同体，共同界定问题、设计并检验小步迭代方案，并评估参与者对变革的主观体验与行动逻辑。
+> - **有效性标准** 改进实践在多情境中的可复现成效、跨学校网络共享的实践共识、实时过程数据的诊断精确度以及对预期成效的“成效保真度”。[[Argument_Hamilton_Hattie_2021_Corwin|(Hamilton & Hattie, 2021, pp. 37–40)]]
+> - **不声称回答的问题** 单靠改进科学自身的迭代测试缺乏强[[Internal Validity|内部效度]]控制，不能独立提供替代[[Randomised Controlled Trials|随机对照试验]]（Randomised Controlled Trials, RCT）的大样本[[Causality|因果]]净效应估计。[[Argument_Peterson_2016_IJRME|(Peterson, 2016, p. 307)]]
 
+> [!method-stack] 方法层级
+> - **研究设计** 网络化改进社区（NIC）、设计本位实施研究（Design-Based Implementation Research, DBIR）、[[Spirals of Inquiry|探究螺旋]]以及 [[Visible Learning G.O.L.D. Model|可见的学习 G.O.L.D. 模型]]等元流程设计。
+> - **数据收集** 教师课堂观察与调试记录、学生反馈访谈、前[[Pre-test and Post-test|后测]]学业成绩及过程实施监测数据。
+> - **分析方法** 计划—执行—研究—行动（Plan–Do–Study–Act, PDSA）快速循环检验、跨情境变异性对比、因果路径分析与实时过程调试。
+> - **辅助技术** 共同商定的系统目标框架、机制实验（Mechanism Experiments）产出的“活性成分”模块，以及促进跨网络学习的协调平台。[[Argument_Peterson_2016_IJRME|(Peterson, 2016, pp. 306–307)]]
 
-> [!abstract] 与"什么有效"的互补性
-> [[Argument_Peterson_2016_IJRME\|Peterson (2016, pp. 306–307)]] 论证改进科学与实验科学并非对立而是互补：
->
-> | | 实验科学（[[Randomised Controlled Trials\|RCT]]） | 改进科学 |
+---
+
+> [!dev-timeline] 方法渊源与教育演进
+> - **组织研究与公共健康起源** 改进科学的方法论源自组织研究领域（Langley et al., 2009），并在公共健康领域积累了识别与追踪干预机制的系统经验。
+> - **2015 年 — 教育领域的系统建制化** 卡内基教学促进基金会（Carnegie Foundation for the Advancement of Teaching）推动改进科学在教育中的系统应用，确立了网络化改进社区（NIC）的核心组织形态（Bryk et al., 2015）。[[Argument_Peterson_2016_IJRME|(Peterson, 2016, p. 306)]]
+> - **2016 年 — 与实验科学的互补整合** 彼得森（[[Argument_Peterson_2016_IJRME|Peterson, 2016, pp. 306–307]]）提出将[[Mechanism Experiments|机制实验]]产出的“活性成分”输入改进网络，再由网络反馈新机制假设以供实验检验，打破“什么有效”与改进科学之间的[[Paradigm Wars|范式战争]]。
+> - **2021 年 — 元流程整合与成效保真度转向** 汉密尔顿与哈蒂（[[Argument_Hamilton_Hattie_2021_Corwin|Hamilton & Hattie, 2021, pp. 6–10, 37–40]]）指出改进科学需与[[Implementation Science|实施科学]]及探究方法互补，据此建构 G.O.L.D. 四阶段元流程，主张规模化推广能够因地制宜调适方案的改进元流程，以实现“成效保真度”（Fidelity of Impact）而非机械复制单一项目。
+
+---
+
+> [!proc] 通用程序与主要变体
+> 1. **组织学习与问题聚焦** 在网络化改进社区（NIC）中围绕共同商定的核心问题协作，或通过[[Spirals of Inquiry|探究螺旋]]（扫描、聚焦、直觉、学习、行动、检查六阶段）识别具体教学痛点（Timperley et al., 2014）。[[Argument_Peterson_2016_IJRME|(Peterson, 2016, p. 306)]]
+> 2. **设计小步迭代改进** 依据已有机制证据与本地情境特征，设计可快速试行并持续调适的小规模实践改变，替代一次性采纳或拒绝整个固化项目。
+> 3. **开展快速循环测试与实时评估** 运用 PDSA 循环或“清晰箱”实时过程评估，观察学生对新实践的反应，追踪学习者环境感知变化及其引发的行为改进，及时剔除无效做法并保留有效改变。[[Argument_Peterson_2016_IJRME|(Peterson, 2016, pp. 306–307)]]; [[Argument_Hamilton_Hattie_2021_Corwin|(Hamilton & Hattie, 2021, pp. 36–37)]]
+> 4. **跨网络综合与本地适配（DBIR）** 借鉴设计本位实施研究（DBIR；Fishman et al., 2013）的跨项目条件分析方法，提炼不同情境下成功实施的前提条件与“活性成分”。
+
+> [!method-stack] 整合设计
+> - **设计类型** 实践嵌入式多阶段混合方法设计，将实时过程诊断数据与阶段性成效测量嵌入连续改进周期。
+> - **先后顺序** 机制实验产出方向性因果假设先行，随后在改进网络中同步开展小步测试、质性互动观察与定量成效追踪。
+> - **整合点** 将[[Mechanism Experiments|机制实验]]确立的因果“活性成分”转化为网络试行假设，并把改进网络生成的现场机制洞见反馈至新一轮实验检验。[[Argument_Peterson_2016_IJRME|(Peterson, 2016, p. 307)]]
+> - **整合逻辑** 通过实验因果估计与改进科学过程洞见的双向互证与机制生成，克服单一范式在效力或实施层面上的局限。
+
+---
+
+> [!contrast-table] 改进科学与实验科学（[[Randomised Controlled Trials|RCT]]）的互补比较
+> | 比较维度 | 实验科学（RCT） | 改进科学（Improvement Science） |
 > |---|---|---|
-> | 目的 | 建立高[[Internal Validity\|内部效度]]的因果主张 | 在真实情境中持续改进实践 |
-> | 证据形式 | 因果效应估计（[[Effect Size\|效应量]]） | 关于互动和过程的洞见 |
-> | 决策模式 | 一次性二选一 | 持续小决策 |
-> | 研究阶段 | 前期"效力研究" | 后期实施和规模扩展 |
-> | 核心弱点 | 生成仅适用于二选一决策的证据（Cartwright & Hardie, 2012） | 缺乏稳健可靠的[[Causality\|因果]]估计来指导改进方向 |
+> | **核心目的** | 建立高[[Internal Validity|内部效度]]的因果主张 | 在真实情境中持续改进实践 |
+> | **证据形式** | 因果效应估计（[[Effect Size\|效应量]]） | 关于互动、变异性与实施过程的洞见 |
+> | **决策模式** | 一次性二选一（采纳或拒绝项目） | 依托反馈与适应的持续小决策 |
+> | **研究阶段** | 前期“效力研究” | 后期实施与规模扩展 |
+> | **核心局限** | 仅生成二选一决策证据（Cartwright & Hardie, 2012） | 缺乏稳健可靠的[[Causality\|因果]]估计以指明改进方向 |
+
+---
+
+> [!method-fit] 适用判断
+> - **适合使用** 针对复杂教育系统开展持续实践改进、探索干预在异质学校中的本地调适条件，以及在已有因果机制线索的基础上推进规模化实施（如 [[OECD]] 2015 年推广探究螺旋支持创新学习系统规模化）。[[Argument_Peterson_2016_IJRME|(Peterson, 2016, pp. 306–307)]]; [[Argument_Hamilton_Hattie_2021_Corwin|(Hamilton & Hattie, 2021, pp. 6–10)]]
+> - **谨慎使用** 教师研究方法素养与时间资源严重匮乏的薄弱学校系统（此时须同步改进试验证据的可用性，降低一线教师的研发负担）。[[Argument_Peterson_2016_IJRME|(Peterson, 2016, p. 301)]]
+> - **不适合使用** 需要在严格控制混淆变量条件下独立确立新干预净因果效应的初始效力检验。
+
+---
+
+> [!method-limits] 方法局限
+> - **因果归因薄弱** 缺乏对照组与随机分配设计，难以单独确立可靠的因果效应估计，必须依赖前置或并行的机制实验提供方向性输入。[[Argument_Peterson_2016_IJRME|(Peterson, 2016, p. 307)]]
+> - **跨情境积累困难** 过度强调本地情境与持续改编可能阻碍跨情境知识积累；以[[Mechanism Experiments|机制实验]]产出的共享“构建块”作为跨网络媒介的整合构想尚待大规模实证检验。[[Argument_Peterson_2016_IJRME|(Peterson, 2016, pp. 306–307)]]
+> - **实施资源门槛高** 网络化改进与持续探究高度依赖教师时间、经费与研究专业知识，在资源受限的学校中难以持续。[[Argument_Peterson_2016_IJRME|(Peterson, 2016, p. 301)]]
+> - **缺乏跨方法元分析验证** 尽管已有个案研究支持探究螺旋与改进科学的有效性，目前研究文献与 [[Visible Learning Meta-X]] 数据库中仍缺乏横向比较不同改进方法规模化成效的元分析。[[Argument_Hamilton_Hattie_2021_Corwin|(Hamilton & Hattie, 2021, p. 9)]]
+> - **制度生态阻力** 在以 [[Education Endowment Foundation|EEF]]、[[Institute of Education Sciences|IES]] 与 [[What Works Clearinghouse|WWC]] 等机构为主导的“什么有效”证据基础设施中，为改进科学争取制度资源与话语空间仍面临政治与组织障碍（如建议 [[EEF Teaching and Learning Toolkit]] 从排名项目转向编目“活性成分”，由 [[What Works Network]] 担任跨网络召集人）。[[Argument_Peterson_2016_IJRME|(Peterson, 2016, pp. 301, 306–307)]]
+
+---
+
+> [!entry-map] 相关理论与方法
 >
-> Peterson 的整合方案：**[[Mechanism Experiments\|机制实验]]** 的因果估计为改进网络中的[[Practitioner Enquiry\|教师探究]]提供方向性输入；改进网络的实践洞见反馈回新的机制假设以进行实验测试([[Argument_Peterson_2016_IJRME\|Peterson, 2016, p. 307]])。
+> | 条目 | 类型 | 关系 |
+> |:-----|:-----|:-----|
+> | [[Evidence-Based Education]] | 概念 | 对比参照：EBE 侧重项目层面的“什么有效”证据，改进科学侧重过程与互动层面的改进证据，二者在机制实验与改进网络中形成互补（[[Argument_Peterson_2016_IJRME\|Peterson, 2016, pp. 306–307]]）。 |
+> | [[Evidence-Informed Practice]] | 概念 | 对比参照：EIP 将证据作为教师专业判断的多元输入之一，改进科学则将教师组织为系统生成并检验改进假设的探究主体。 |
+> | [[Randomised Controlled Trials]] | 替代方法 | 互补分工：RCT 用于前期高内部效度因果检验，改进科学用于后期真实系统中的持续迭代与规模扩展（[[Argument_Peterson_2016_IJRME\|Peterson, 2016, pp. 306–307]]）。 |
+> | [[Mechanism Experiments]] | 补充方法 | 双向接口：机制实验产出关于因果“活性成分”的估计作为改进科学的方向输入，改进网络的现场洞见则反馈生成新的机制假设（[[Argument_Peterson_2016_IJRME\|Peterson, 2016, p. 307]]）。 |
+> | [[Spirals of Inquiry]] | 补充方法 | 分散化变体：不要求全体教师聚焦单一共同问题，更适于需求多元且外部研究投入有限的社区开展持续探究（[[Argument_Peterson_2016_IJRME\|Peterson, 2016, p. 306]]）。 |
+> | [[Visible Learning G.O.L.D. Model]] | 补充方法 | 整合拓展：吸收改进科学“目标—诊断—小步试行—持续评估”思想并补充实施科学与人为因素分析的四阶段元流程（[[Argument_Hamilton_Hattie_2021_Corwin\|Hamilton & Hattie, 2021, pp. 7–10]]）。 |
 
+---
 
-> [!abstract] 网络化改进社区（Networked Improvement Communities）
-> 网络化改进社区是改进科学在教育中的核心组织形式（Bryk et al., 2015）。在社区中，学校群组（或其他组织，如社区学院）围绕一个**共同商定的问题**协作，分享关于他们正在做出的小改变的所学。某些改变逐渐被所有伙伴接受为"改进"，其他改变则在尝试后因失败被拒绝。随时间推移，社区发展出产生更好学生成果的改进实践([[Argument_Peterson_2016_IJRME\|Peterson, 2016, p. 306]])。
-
-
-> [!abstract] 设计本位实施研究（Design-Based Implementation Research, DBIR）
-> DBIR（Fishman et al., 2013）研究干预措施"在什么条件下"有效。与改进科学类似，DBIR 假设任何完整规模的项目要在给定情境中"有效"都需要高度改编。DBIR 研究者正在开发跨不同项目建立成功实施条件知识的方法（Means & Harris, 2013），说明需要学习**实施作为一个持续过程**的有效性，与学习单个项目的有效性同样重要([[Argument_Peterson_2016_IJRME\|Peterson, 2016, p. 306]])。
-
-
-> [!abstract] [[Spirals of Inquiry\|探究螺旋]]（Spirals of Inquiry）
-> 探究螺旋（Timperley, Halbert, & Kaser, 2014）是一种更分散的教师探究模型——不要求所有教师聚焦同一问题，适合挑战更多样化的社区，且需要较少的研究伙伴投入。
->
-> **六个阶段([[Argument_Peterson_2016_IJRME\|Peterson, 2016, p. 306]]; Halbert & Kaser, 2014)**
-> 1. **扫描（Scanning）** 理解学生如何体验他们的教育
-> 2. **聚焦（Focusing）** 发展一个探究焦点
-> 3. **直觉（Hunch）** 提出关于哪些教师行动可以改变观察模式的假设
-> 4. **学习（Learning）** 查阅已发表证据来指导实践
-> 5. **行动（Taking Action）** 实施改变
-> 6. **检查（Checking）** 检查行动是否产生预期效果——可能通过调查学生，但核心过程涉及教师与学生的个别或小团体对话
->
-> > "When teachers are involved in ongoing inquiry work, they are more likely to find out about new evidence and to incorporate into their practice in an ongoing way."
->
-> 实证研究已为探究螺旋底层的行动理论提供了证据（McGregor, 2013; Timperley, Parr, & Meisel, 2010）。[[OECD]] (2015) 特别强调探究螺旋支持新学习和教学方法规模化实施的能力。
-
-> [!example] 与相关概念的区别
-> - **vs [[Evidence-Based Education]]** — EBE 关注"什么有效"（项目层面证据）；改进科学关注"什么在什么情境中导致改进"（过程和互动层面证据）。Peterson 论证两者互补而非竞争
-> - **vs [[Evidence-Informed Practice]]** — EIP 将证据定位为多种因素之一供教师判断；改进科学将教师定位于系统性地生成和检验关于改进的假设
-
-> [!success] 实证发现
-> - 在美国，改进科学在教育中的系统性应用仍处于早期阶段，主要通过 Carnegie Foundation 推进([[Argument_Peterson_2016_IJRME\|Peterson, 2016, p. 306]])
-> - [[Spirals of Inquiry\|探究螺旋]]模型已通过新西兰和加拿大不列颠哥伦比亚省的实证研究获得支持（McGregor, 2013; Timperley, Parr, & Meisel, 2010）
-> - [[OECD]] (2015) 在 *Schooling Redesigned* 报告中正式推广探究螺旋作为支持创新学习系统规模化的方法
-> - [[Argument_Peterson_2016_IJRME\|Peterson (2016)]] 的论证主要是**概念性和方法论性的**——改进科学与实验科学的整合效果尚未经过大规模实证检验
-
-> [!warning] 方法论碎片化的风险
-> 改进科学强调本地情境和持续改编，可能使跨情境知识积累变得更加困难。[[Argument_Peterson_2016_IJRME\|Peterson (2016)]] 的整合方案——以[[Mechanism Experiments\|机制实验]]产生的共享"构建块"作为跨网络的学习媒介——试图直接回应此批评，但这一方案本身尚待实证检验。
-
-
-> [!warning] 对教师时间与专业能力的高要求
-> 改进科学和探究网络假定教师具备研究方法素养和充足的时间参与持续探究——在资源不足的学校系统中这些条件可能不成立。[[Argument_Peterson_2016_IJRME\|Peterson (2016, p. 301)]] 承认"这需要时间、资源和专业知识，这些可能并不可用"，并将其作为为何也应改革试验设计的论点——产出更可用的证据以降低对教师专业研究能力的依赖。
-
-
-> [!warning] 与"什么有效"[[Paradigm\|范式]]的[[Paradigm Wars\|范式战争]]
-> [[Argument_Peterson_2016_IJRME\|Peterson (2016, p. 301)]] 将此文定位为"避免另一场范式战争"的努力，而非倒向任一范式。但整合方案是否在政治上可行——在一方主导的制度基础设施（[[Education Endowment Foundation\|EEF]]、[[Institute of Education Sciences\|IES]]、[[What Works Clearinghouse\|WWC]]）中为改进科学争取空间——仍待观察。
-
-> [!example] 相关案例／政策
-> - [[EEF Teaching and Learning Toolkit]] — Peterson 建议 Toolkit 的未来迭代从排名项目转向编目机制（"活性成分"）
-> - [[What Works Network]] — 建议 What Works 中心承担跨领域学习召集人和网络协调人的新角色
-
+> [!evidence-grid-a] 相关研究索引
+> - [[Argument_Peterson_2016_IJRME|Peterson (2016)]] — 界定改进科学作为“什么有效”范式互补方案的核心原则、NIC/DBIR/探究螺旋三大变体，并提出以机制实验整合两类范式的理论框架（pp. 301, 306–307）。
+> - [[Argument_Hamilton_Hattie_2021_Corwin|Hamilton and Hattie (2021)]] — 呼吁将教育研究重心从“什么有效”转向“如何使其奏效”的教育改进科学，并吸收改进科学方法构建以成效保真度为核心的 G.O.L.D. 四阶段元流程（pp. 6–10, 37–40）。

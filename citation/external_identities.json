@@ -50193,14 +50193,6 @@
       ],
       "title": ""
     },
-    "Halbert & Kaser, 2014": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/methods/mixed/Improvement Science.md"
-      ],
-      "title": ""
-    },
     "Halbert et al., 2011": {
       "doi": "",
       "isbn": "",
@@ -81432,8 +81424,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/concepts/instruction-pedagogy/Spirals of Inquiry.md",
-        "wiki/methods/mixed/Improvement Science.md"
+        "wiki/concepts/instruction-pedagogy/Spirals of Inquiry.md"
       ],
       "title": ""
     },
@@ -82084,14 +82075,6 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research/Argument_Rickinson_2022_EducRes.md",
         "wiki/concepts/educational-policy-reform/Evidence Ecosystem.md"
-      ],
-      "title": ""
-    },
-    "Means & Harris, 2013": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/methods/mixed/Improvement Science.md"
       ],
       "title": ""
     },
@@ -121892,7 +121875,8 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Leadership and Policy in Schools/Argument_Brown_Greany_2018_LPS.md",
         "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md",
-        "wiki/concepts/instruction-pedagogy/Spirals of Inquiry.md"
+        "wiki/concepts/instruction-pedagogy/Spirals of Inquiry.md",
+        "wiki/methods/mixed/Improvement Science.md"
       ],
       "title": "A framework for transforming learning in schools: Innovation and the spiral of inquiry"
     },

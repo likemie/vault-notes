@@ -11442,8 +11442,6 @@
     "Haladyna et al. (1991)": "Haladyna et al., 1991",
     "Haladyna et al., 1991": "Haladyna et al., 1991",
     "Haladyna, 1997": "Haladyna, 1997",
-    "Halbert & Kaser (2014)": "Halbert & Kaser, 2014",
-    "Halbert & Kaser, 2014": "Halbert & Kaser, 2014",
     "Halbert et al. (2011)": "Halbert et al., 2011",
     "Halbert et al., 2011": "Halbert et al., 2011",
     "Halbertal (2012)": "Halbertal, 2012",
@@ -18729,8 +18727,6 @@
     "Meadowcroft, 2005": "Meadowcroft, 2005",
     "Meadows (2014)": "Meadows, 2014",
     "Meadows, 2014": "Meadows, 2014",
-    "Means & Harris (2013)": "Means & Harris, 2013",
-    "Means & Harris, 2013": "Means & Harris, 2013",
     "Means & Penuel (2005)": "Means & Penuel, 2005",
     "Means & Penuel, 2005": "Means & Penuel, 2005",
     "Means et al. (2009)": "Means et al., 2009",
@@ -116251,21 +116247,6 @@
       ],
       "title": ""
     },
-    "Halbert & Kaser, 2014": {
-      "aliases": [
-        "Halbert & Kaser, 2014",
-        "Halbert & Kaser (2014)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Halbert & Kaser, 2014"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/methods/mixed/Improvement Science.md"
-      ],
-      "title": ""
-    },
     "Halbert et al., 2011": {
       "aliases": [
         "Halbert et al., 2011",
@@ -168378,8 +168359,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/concepts/instruction-pedagogy/Spirals of Inquiry.md",
-        "wiki/methods/mixed/Improvement Science.md"
+        "wiki/concepts/instruction-pedagogy/Spirals of Inquiry.md"
       ],
       "title": ""
     },
@@ -169465,21 +169445,6 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research/Argument_Rickinson_2022_EducRes.md",
         "wiki/concepts/educational-policy-reform/Evidence Ecosystem.md"
-      ],
-      "title": ""
-    },
-    "Means & Harris, 2013": {
-      "aliases": [
-        "Means & Harris, 2013",
-        "Means & Harris (2013)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Means & Harris, 2013"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/methods/mixed/Improvement Science.md"
       ],
       "title": ""
     },
@@ -236213,7 +236178,8 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Leadership and Policy in Schools/Argument_Brown_Greany_2018_LPS.md",
         "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md",
-        "wiki/concepts/instruction-pedagogy/Spirals of Inquiry.md"
+        "wiki/concepts/instruction-pedagogy/Spirals of Inquiry.md",
+        "wiki/methods/mixed/Improvement Science.md"
       ],
       "title": "A framework for transforming learning in schools: Innovation and the spiral of inquiry"
     },

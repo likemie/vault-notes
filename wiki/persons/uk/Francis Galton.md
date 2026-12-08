@@ -45,15 +45,15 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-08
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
 
 > [!person-profile] 人物档案
 > - **身份位置** 英国维多利亚时代著名博学家、人类学家、探险家与统计学先驱，查尔斯·达尔文（Charles Darwin）的表弟，[[The Royal Society|英国皇家学会]]会士。
-> - **核心角色** 现代统计学（相关系数与回归均值概念）与差异心理学的奠基人；在社会[[Epistemology|认识论]]领域，通过著名的普利茅斯估重实验开创了关于[[Wisdom of Crowds|群体智慧]]（Wisdom of Crowds）的实证研究传统。
-> - **代表贡献** 确立指纹作为法庭科学唯一身份识别工具；开创标准差、相关与线性回归统计方法；1907 年发表经典论文《大众之声》（*Vox Populi*），论证独立个体汇聚的民主判断具有高度精确性。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch15|(Karp & Zamiska, 2025, p. 171)]]
+> - **核心角色** 现代统计学（相关系数与回归均值概念）与差异心理学的开创者；在社会[[Epistemology|认识论]]领域，通过著名的普利茅斯估重实验开创了关于[[Wisdom of Crowds|群体智慧]]（Wisdom of Crowds）的实证研究传统。
+> - **代表贡献** 确立指纹作为法庭科学唯一身份识别工具；开创标准差、相关与线性回归统计方法；1907 年发表经典文章《大众之声》（*Vox Populi*），论证独立个体汇聚的民主判断具有高度精确性。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch15|(Karp & Zamiska, 2025, p. 171)]]
 
 ---
 
@@ -80,18 +80,18 @@ updated: 2026-12-07
 
 ---
 
-> [!claim] 核心思想
+> [!person-thesis] 主张一｜独立分散个体的集体汇聚判断具有高度精确性
 > 高尔顿在晚年通过家畜集市实验指出，当大量互不串通的独立个体对某一客观未知量进行分散估算时，个体的极端偏差与随机噪声会在群体汇聚过程中相互抵消，使得所有估计值的中位数或平均值表现出超越绝大多数个别专家的惊人精确度。高尔顿将这一现象视为民主判断可[[Reliability|信度]]（the [[Trustworthiness]] of a democratic judgment）的实证基石，并由此引发了关于[[Collective Intelligence|集体智慧]]与群体预测能力的百年学术探讨。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch15|(Karp & Zamiska, 2025, p. 171)]]
-
-> [!citation-card] 高尔顿论普利茅斯公牛估重实验与民主判断的可信度
-> 实验结果似乎指向了民主判断的可信度，其表现远比人们普遍预期的更为优异。
 >
-> *The result seems more creditable to the trustworthiness of a democratic judgment than might have been expected.*（p. 171）
+> > [!thesis-quote] 《大众之声》（*Vox Populi*, 1907）
+> > 实验结果似乎指向了民主判断的可信度，其表现远比人们普遍预期的更为优异。
+> >
+> > *The result seems more creditable to the trustworthiness of a democratic judgment than might have been expected.*
 
 ---
 
 > [!influence-path] 影响路径
-> - **统计学与心理学** 奠定了现代[[Quantitative Research|定量研究]]不可或缺的回归与相关分析工具，开创了差异心理学与心理测量学。
+> - **统计学与心理学** 确立了现代[[Quantitative Research|定量研究]]不可或缺的回归与相关分析工具，开创了差异心理学与心理测量学。
 > - **集体智能与社会[[Epistemology|认识论]]** 1906 年实验成为詹姆斯·苏罗威基（James Surowiecki）《群体的大智慧》等集体智能研究的源头活水，被广泛应用于预测市场、群智决策与大众众包算法设计。
 > - **市场哲学与政治经济学批判** 21 世纪学者（如卡普与扎米斯卡）在肯定高尔顿经验发现的同时，反思盲目将“[[Wisdom of Crowds|群体智慧]]”等同于资本市场价格有效性所带来的消费主义脱嵌与投机风险。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch15|(Karp & Zamiska, 2025, pp. 171–172)]]
 
@@ -112,4 +112,4 @@ updated: 2026-12-07
 >
 > | 条目 | 类型 | 贡献 |
 > |:-----|:-----|:-----|
-> | [[Wisdom of Crowds]] | 概念 | 开创者，1906 年家畜估重实验奠定了群体智慧的实证研究传统。 |
+> | [[Wisdom of Crowds]] | 概念 | 开创者，1906 年家畜估重实验确立了群体智慧的实证研究传统。 |

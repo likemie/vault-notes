@@ -329,8 +329,8 @@ updated: 2026-12-08
 >   - **阶段转向** 结合认知科学阐释学习机制，将学术[[Research Translation|研究转化]]为连锁经营式的培训、评估工具（asTTle）与学校认证系统，强调将效应量结合学段解释，把[[Heterogeneity|异质性]]转化为[[Research Question|研究问题]]。
 >
 > - **2016 至今 — 排名反思、三阶段学习模型与跨国治理批判阶段** 此阶段主要回应学界关于伪科学、[[Neo-Taylorism|新泰勒主义]]监控的指控以及在北欧等国政策咨询中的治理落差。
->   - **代表著作** Hattie and Donoghue (2016) *[[Learning Strategies|Learning strategies]]: a synthesis and conceptual model*；Hattie (2020) *Lessons from Lockdown*；Hattie (2023) *Visible Learning: The Sequel*。[[Argument_Blass_2020_JESP|(Blass, 2020, pp. 95–96)]]
->   - **关键概念／方法** 三输入（技能/意愿/激情）三阶段（表层/深层/迁移）模型、“结果的暴政”（Tyranny of Outcomes）、[[Structural Coupling|结构耦合]]、法定行政法令引文过滤。[[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, pp. 547–548)]]
+>   - **代表著作** Hattie and Donoghue (2016) *[[Learning Strategies|Learning strategies]]: a synthesis and conceptual model*；Hattie (2020) *Lessons from Lockdown*；[[Argument_Hamilton_Hattie_2021_Corwin|Hamilton and Hattie (2021)]] *Getting to G.O.L.D.: The Visible Learning approach to unleashing education improvement*；Hattie (2023) *Visible Learning: The Sequel*。[[Argument_Blass_2020_JESP|(Blass, 2020, pp. 95–96)]]; [[Argument_Hamilton_Hattie_2021_Corwin|(Hamilton & Hattie, 2021, pp. 7–11)]]
+>   - **关键概念／方法** 三输入（技能/意愿/激情）三阶段（表层/深层/迁移）模型、“结果的暴政”（Tyranny of Outcomes）、[[Structural Coupling|结构耦合]]、法定行政法令引文过滤、[[Visible Learning G.O.L.D. Model]]。[[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, pp. 547–548)]]
 >   - **阶段转向** 放弃单一线性排行榜，承认教学干预的阶段变异与[[Problem-Based Learning|基于问题的学习]]（Problem-Based Learning，PBL）在迁移阶段的价值，反思证据本位对教育复杂性的遮蔽；跨国实证进一步解构了其作为个体学术权威在主权国家硬性规制中的制度穿透局限。
 
 ---
@@ -543,6 +543,7 @@ updated: 2026-12-08
 > | [[Governing by Numbers]] | 概念 | 其指标排序为国家与学区实施基于数字的学校绩效问责与远处规制提供了操作[[Scaffolding\|脚手架]]。 |
 > | [[Effect Size]] | 方法 | 确立 $d=0.40$ 关节点与影响气压计作为教育干预效果的通用比较标尺。 |
 > | [[Meta-meta-analysis]] | 方法 | 开创并将教育领域大规模元综合发展为系统化证据生产方法论。 |
+> | [[Visible Learning G.O.L.D. Model]] | 方法 | 与 Arran Hamilton 合作整合实施科学与一线改进工具，提出包含四阶段的教育改进元流程（[[Argument_Hamilton_Hattie_2021_Corwin\|Hamilton & Hattie, 2021]]）。 |
 > | [[Visible Classroom]] | 测量工具 | 主导推出并获 EEF 资助试点的实时语音[[Transcription in Qualitative Research\|转录]]与教学行为编码课堂反馈应用。 |
 > | [[Assessment Tools for Teaching and Learning]] | 测量工具 | 受新西兰教育部委托主导开发的标准化识字与算术诊断测评系统，后依托 [[Cognition Education]] 实现跨国商业化延展。 |
 > | [[Visible Learning Meta-X]] | 事实 | 亲自创建并持续维护的底层[[Meta-meta-analysis\|二阶元分析]]数据库（收录 2,100+ 项[[Meta-analysis\|元分析]]），为可见的学习提供实证基础设施。 |

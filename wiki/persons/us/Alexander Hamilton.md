@@ -35,14 +35,14 @@ related_facts:
 confidence: high
 status: active
 created: 2026-10-05
-updated: 2026-10-26
+updated: 2026-12-08
 ---
 
 ---
 
 > [!person-profile] 人物档案
 > - **身份位置** 美国开国元勋、第一任财政部长（1789–1795）、联邦党领袖与政治经济学家。
-> - **核心角色** 后发国家战略性产业政策、国家协调工业化与保护幼稚产业思想的奠基人。
+> - **核心角色** 后发国家战略性产业政策、国家协调工业化与保护幼稚产业思想的开创者。
 > - **代表贡献** 1791 年向[[United States Congress|美国国会]]提交《关于制造业的报告》（*Report on Manufactures*），奠定了美国早期依托高关税与国家基础设施推动制造业起飞的体制框架，直接启发了[[Friedrich List|弗里德里希·李斯特]]的国家政治经济学。
 
 > [!citation-card] 人物定位的关键来源
@@ -63,7 +63,7 @@ updated: 2026-10-26
 ---
 
 > [!thought-timeline] 思想发展
-> - **1780s — 强国家与主权信用奠基阶段** 主张建立强有力的联邦行政权力与中央财政体系，反对杰斐逊式的农业小农浪漫主义。
+> - **1780s — 强国家与主权信用确立阶段** 主张建立强有力的联邦行政权力与中央财政体系，反对杰斐逊式的农业小农浪漫主义。
 >   - **代表著作** *The Federalist Papers* (1787–1788); *Report on Public Credit* (1790)。
 >   - **关键概念／方法** 联邦信用、主权公债、国家银行。
 >   - **阶段转向** 将金融与货币主权确立为政治独立的经济先决条件。
@@ -74,13 +74,13 @@ updated: 2026-10-26
 
 ---
 
-> [!claim] 核心思想
+> [!person-thesis] 主张一｜后发国家须以积极产业政策培育本土制造业
 > 后发国家如果放任自由贸易，必然被拥有先发规模与技术优势的成熟工业国长期锁定在农业与初级原料输出的依附地位；主权国家必须采取包括保护关税、资助关键设备引进、保护技术发明与兴建国家级基础设施在内的全套积极产业政策，系统培育本土高端制造业与生产力。[[Argument_Freeman_1995_CJE|(Freeman, 1995, pp. 7–8)]]
-
-> [!citation-card] 汉密尔顿论国家干预对新兴制造业培育的不可替代性
-> 要使一个国家成功建立起本国原本不具备的新兴制造门类，仅凭个人自发的利益驱动是远远不够的；面对外国早已成熟的产业壁垒与官方重奖补贴，后发国家的政府必须挺身而出，通过非凡的关税扶持、技术奖励与公共资本支持，赋予本国新兴产业试错与成长的必要保护。
 >
-> *To produce the desirable changes... the incitement and patronage of government are indispensable. The fear of failure in a new undertaking and the competition of existing manufactures in other countries are obstacles that must be overcome by public support.*
+> > [!thesis-quote] 《关于制造业的报告》（1791）
+> > 要使一个国家成功建立起本国原本不具备的新兴制造门类，仅凭个人自发的利益驱动是远远不够的；面对外国早已成熟的产业壁垒与官方重奖补贴，后发国家的政府必须挺身而出，通过非凡的关税扶持、技术奖励与公共资本支持，赋予本国新兴产业试错与成长的必要保护。
+> >
+> > *To produce the desirable changes... the incitement and patronage of government are indispensable. The fear of failure in a new undertaking and the competition of existing manufactures in other countries are obstacles that must be overcome by public support.*
 
 ---
 
