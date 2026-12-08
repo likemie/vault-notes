@@ -2633,6 +2633,18 @@
     {
       "sentence": "整合英国科研评估政策数据、循证实践批评文献与知识转译指南，建构由七个互依环节组成的 BSIC 框架，并以一项跨专业教育（Interprofessional Education, IPE）综述传播方案展示应用形态。",
       "target": "wiki/methods/mixed/Implementation and Process Evaluation.md"
+    },
+    {
+      "sentence": "科研质量评价已从文献计量转向可证实的社会经济效益，但健康专业教育领域大量系统综述极少转化为可审计的社会影响案例，且将综述视作静态终结产品放大了影响追踪与归因的困难。",
+      "target": "wiki/concepts/economics/Social Economy.md"
+    },
+    {
+      "sentence": "**抽象化双难困境** 系统综述虽被视作弥合鸿沟的桥梁（Hammersley, 2013），但综合行为本身制造了双难：相较单个研究，综合结论固然更稳健，却也更加抽象，反而远离了原始研究的生成情境，使实践者更难看清如何在自身场域落地。",
+      "target": "wiki/concepts/sociology-of-education/Champ.md"
+    },
+    {
+      "sentence": "伴随综述类型多元化，学界形成了系统综述和元分析优先报告条目（Preferred Reporting Items for Systematic Reviews and Meta-Analyses, PRISMA；Liberati et al., 2009）、实在论与元叙事证据综合演化标准（Realist and Meta-narrative Evidence Syntheses: Evolving Standards, RAMESES; Wong et al., 2013a; Wong et al., 2013b）、提升质性研究综合报告透明度指南（Enhancing Transparency in Reporting the Synthesis of Qualitative Research, ENTREQ; Tong et al., 2012）以及 BEME 协作网下的医疗卫生教育证据综合结构化报告声明（Structured Approach to the Reporting in Healthcare Education of Evidence Synthesis, STORIES; Gordon & Gibbs, 2014）。",
+      "target": "wiki/concepts/sociology-of-education/Grand Theory.md"
     }
   ],
   "wiki/theories/research-methodology/Beyond Synthesis Impact Chain.md": [

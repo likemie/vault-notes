@@ -574,3 +574,4 @@ updated: 2026-12-08
 > - [[Argument_Torres_2022_KMModels|Torres (2022b)]] — 比较四大主流[[Knowledge Mobilisation|知识动员]]模型与微观创新动力学，提炼研究转化从[[Technology Transfer|技术转移]]向系统自适应转型的演化规律。
 > - [[Argument_Wang_Barabasi_2021_Cambridge_Unit07|Wang & Barabási (2021)]] — 结合知识重组与工业摩尔定律递减，剖析基础科学思想向工业技术转化的[[Epistemic Friction|认知摩擦]]与周期特征（Ch. 7, pp. 166–169, 180）。
 > - [[Argument_Wang_Barabasi_2021_Cambridge_Unit11|Wang & Barabási (2021)]] — 构建全口径学术论著与专利双层网络，实证揭示 80% 基础科学成果在级联拓扑中支撑产业技术专利，量化测度科学向商业实体的转化渗透（Ch. 11, pp. 247–248）。
+> - [[Argument_Green_2016_IJRME|Green et al. (2016)]] — 借用推送、拉取与交流三分法，论证将持续[[Knowledge Exchange|知识交流]]嵌入[[Systematic Review|系统综述]]全流程以提升教育政策与实践采纳。

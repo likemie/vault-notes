@@ -139,7 +139,7 @@ updated: 2026-12-08
 ---
 
 > [!dev-timeline] 参与式学术的概念演变历程
-> - **2006 — 理论奠基与三大框架确立** Andrew H. Van de Ven 与 Paul E. Johnson 发表文章，系统区分理论—实践脱节的转移问题、形态异质问题与生产方式问题，正式奠定“参与式学术”的概念基石。
+> - **2006 — 理论提出与三大框架确立** Andrew H. Van de Ven 与 Paul E. Johnson 发表文章，系统区分理论—实践脱节的转移问题、形态异质问题与生产方式问题，正式奠定“参与式学术”的概念基石。
 > - **2007 — 专著体系化与[[National Competitive Advantage|钻石模型]]问世** Van de Ven 出版专著 *Engaged Scholarship: A Guide for Organizational and Social Research*（牛津大学出版社），系统构建由[[Problem Finding\|问题界定]]、理论建构、研究设计与解决问题组成的四大钻石循环模型。
 > - **2010s — 拓展至基础教育与社会治理全域** 参与式学术思想被广泛引入教育科学领域，成为理解英国[[Teaching and Learning Research Programme\|教与学研究计划]]（TLRP）、加拿大[[Knowledge Mobilisation\|知识动员]]网络以及美国[[Research-Practice Partnership\|研究-实践伙伴关系]]（RPP）的统领性[[Epistemology\|认识论]]。
 > - **2022 — 复杂系统研究生态视角的整合** [[OECD]] [[Centre for Educational Research and Innovation\|教育研究与创新中心]]（CERI）在 [[Argument_Revai_2022_ChangingLandscape|Révai (2022)]] 中将参与式学术置于[[International Education\|国际教育]][[Research Utilization\|研究利用]]的复杂系统网络之中，揭示其作为超越线性转移、达成全系统[[Knowledge Production\|知识生产]]与使用良性循环的关键纽带。
@@ -175,3 +175,4 @@ updated: 2026-12-08
 > - **Van de Ven (2007)** — 专著 *Engaged Scholarship: A Guide for Organizational and Social Research*，系统化参与式学术的钻石设计模型。
 > - **Cherney et al. (2012)** — 实证揭示大学内部同行评审与期刊偏好如何对学者参与教育决策与一线共创产生结构性抑制。
 > - **Burkhardt and Schoenfeld (2021)** — 探讨教育工程学研发路径中研究与实践的协同整合，批判传统学术生产文化对[[Design-Based Research\|设计研究]]的边缘化。
+> - [[Argument_Green_2016_IJRME|Green et al. (2016)]] — 将参与式学术引入教育[[Systematic Review|系统综述]]，论证研究者与使用者的全流程双向交流是提升综述采纳的关键机制。

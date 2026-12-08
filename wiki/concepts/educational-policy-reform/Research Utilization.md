@@ -174,7 +174,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-06-17
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
@@ -523,4 +523,5 @@ updated: 2026-12-07
 > - [[Argument_Cowen_2015_CHESS|Cowen et al. (2015)]] — 基于英格兰 12 校 22 位教师访谈，揭示研究证据在校园中被流动性重构的形态，以及课时挤压与外部督导对证据使用的制度性扭曲（pp. 18–20, 32–38）。
 > - [[Argument_Cowen_2019_ERE|Cowen (2019)]] — 剖析决策者对研究证据的选择性使用与生产议程界定，并指出一线教师通过自身理论透镜创造性转译而非高保真照搬实验结论。
 > - [[Argument_Ross_Morrison_2021_ECNUROE|Ross and Morrison (2021)]] — 揭示学区采购者转向同伴推荐与本地试点的四重正式证据障碍，并以 STAT 案例说明价值排序与组织吸收能力如何塑造证据解读。
+> - [[Argument_Green_2016_IJRME|Green et al. (2016)]] — 剖析系统综述难以自动转化为政策与实践的六项症结，提出超越综合影响链以增强研究利用。
 

@@ -66,7 +66,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-08-03
-updated: 2026-11-03
+updated: 2026-12-08
 ---
 
 ---
@@ -162,7 +162,7 @@ updated: 2026-11-03
 ---
 
 > [!dev-timeline] 概念演变
-> - **BC 350 — 哲学奠基** [[Aristotle|亚里士多德]]在《尼各马可伦理学》卷六中系统区分[[Theoretical Knowledge|理论知识]]（Episteme）、制作技术（Techne）与实践明智（Phronesis），将后者确立为指导伦理政治行动的核心德性。
+> - **BC 350 — 哲学源起** [[Aristotle|亚里士多德]]在《尼各马可伦理学》卷六中系统区分[[Theoretical Knowledge|理论知识]]（Episteme）、制作技术（Techne）与实践明智（Phronesis），将后者确立为指导伦理政治行动的核心德性。
 > - **1969/1987 — 课程与教育哲学复兴** 施瓦布发表《实践：课程的语言》，葛兰蒂出版《课程：产品、过程与实践》，将 *Phronesis* 引入教育学，批判[[Tyler Rationale|泰勒原理]]式的技术控制主义。[[Argument_Darwish_2009_Queens|(Grundy, 1987, p. 61, 引自 Darwish, 2009)]]
 > - **2000s — 教师专业临床判断与实践探究** [[Stephen Kemmis|凯米斯]]（Stephen Kemmis）等倡导[[Practitioner Enquiry|实践者探究]]（Practitioner Enquiry），强调教师作为具备实践明智的专业实践者而非教条执行者。
 > - **2020s 至今 — 智能时代手艺传承与反纯算力迷思** 面对大语言模型与自动化系统的普及，科学哲学与科技政策学者重新发现 *Phronesis* 在实体工程排障、复杂实验仪器研制与人机共创中的独特价值，强调机器算法无法替代具身实践智慧。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 51, 56)]]
@@ -184,6 +184,7 @@ updated: 2026-11-03
 > - [[Argument_Campbell_2026_JPCC\|Campbell et al. (2026)]] — 批判超国家循证体系以量化因果标准边缘化教师实践智慧的认识等级制，提出确立实践智慧合法性与认识论正义的包容性生态主张（pp. 347–350）。
 > - [[Argument_Darwish_2009_Queens|Darwish (2009)]] — 系统考证了[[Aristotle|亚里士多德]]实践明智（Phronesis）在斯滕豪斯过程模式与 [[Theory of Knowledge|TOK]] 课程对话审议中的[[Epistemology|认识论]]功能。
 > - [[Argument_Kratsios_2026_OSTP|Kratsios (2026)]] — 白宫科技政策办公室战略报告，将熟练技师与工程师在现场排障与实验装置建造中的实践智慧，确立为国家创新公地与[[Engineering Education|工程教育]]不可分割的基石。
+> - [[Argument_Green_2016_IJRME|Green et al. (2016)]] — 主张将系统综述的严谨程序与实践智慧的灵活性和反思性相结合，提出超越综合影响链以弥合研究与实践落差。
 
 ---
 
