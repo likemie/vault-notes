@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 23
+person_related_count: 25
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -38,6 +38,7 @@ related_concepts:
   - "[[Operationalization]]"
   - "[[Validity as Inferences]]"
   - "[[Epistemic Stances]]"
+  - "[[Instructional Sensitivity]]"
 related_theories: []
 related_methods:
   - "[[Difference-in-Differences]]"
@@ -48,13 +49,14 @@ related_persons: []
 related_arguments:
   - "[[Argument_Wiliam_2019_ERE]]"
   - "[[Argument_Cowen_2019_ERE]]"
+  - "[[Argument_Hattie_Hamilton_2020_Corwin]]"
 related_facts:
   - "[[National Institute of Education]]"
   - "[[Education Endowment Foundation]]"
 confidence: medium
 status: active
 created: '2026-05-01'
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
@@ -93,6 +95,7 @@ updated: 2026-12-07
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Wiliam_2019_ERE|Wiliam (2019)]] — 以其《教育研究与评价》长文为蓝本，系统梳理其教育知识局部性理论、四个决策问题框架及对元-元分析政策用途的批判。
 > - [[Argument_Cowen_2019_ERE|Cowen (2019)]] — 评述并回应威廉对循证教育的认识论批判，论证在官僚委托-代理约束下循证体制仍具有制度韧性。
+> - [[Argument_Hattie_Hamilton_2020_Corwin|Hattie and Hamilton (2020b)]] — 援引威廉对《黑箱之内》使用效应量的回顾，说明跨实验效应量比较须以时长、群体与[[Instructional Sensitivity|教学敏感性]]相近为前提（Appendix, pp. 9–10）。
 
 ---
 

@@ -10,7 +10,7 @@ aliases:
 summary: "测量工具因题项难度分布或量程受限导致得分在最高端或最低端过度聚集的数据截断缺陷，会导致方差缩减并人为低估干预的真实因果效应量，是导致教育试验微弱效应的关键测量学根源"
 type: concept
 domain: "research-methodology"
-related_count: 32
+related_count: 33
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -59,11 +59,12 @@ related_facts:
 related_arguments:
   - "[[Argument_Edovald_Nevill_2021_ECNUROE]]"
   - "[[Argument_Lei_Ding_Chiu_2026_ERR]]"
+  - "[[Argument_Hattie_Hamilton_2020_Corwin]]"
 related_instruments: []
 confidence: high
 status: completed
 created: 2026-09-15
-updated: 2026-12-06
+updated: 2026-12-08
 ---
 
 ---
@@ -164,6 +165,8 @@ updated: 2026-12-06
 
 > [!warning] 适用局限
 > 在自适应测试（[[Computerized Adaptive Testing]], CAT）或具备高低水平自动分支跳转的现代多阶段测验中，天花板与地板效应可通过算法动态派发适宜难度题目得到极大缓解。
+>
+> 此外，在反向的**全距限制（Restriction of Range）** 情形下，若将同一均等有效的干预仅施测于能力分布较窄的子样本（如总体上半区学生），标准差缩减会导致标准化[[Effect Size|效应量]]发生统计性放大（例如总体标准差 10 分、均值增益 5 分对应 $d = 0.5$，仅在半区施测则膨胀至 $d > 0.8$），从而使亚组干预显得尤为有效（Andrade & Cizek, 2010, p. 20；Black & Wiliam, 1998，引自 [[Argument_Hattie_Hamilton_2020_Corwin|Hattie & Hamilton, 2020b, Appendix, p. 11]]）。
 
 ---
 
@@ -182,3 +185,4 @@ updated: 2026-12-06
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald and Nevill (2021)]] — 结合 [[Catch Up Numeracy]] 等实证案例，系统剖析商业测验天花板与地板效应如何侵蚀 [[Randomised Controlled Trials\|RCT]] [[Causality\|因果推断]]效度，并阐述 [[Education Endowment Foundation\|EEF]] 建立前置测量工具库的治理经验。
 > - [[Argument_Lei_Ding_Chiu_2026_ERR\|Lei et al. (2026)]] — 在跨学段[[Meta-analysis\|元分析]]中反思学业测评工具难度受限对认知干预[[Effect Size\|效应量]]的潜在衰减效应。
+> - [[Argument_Hattie_Hamilton_2020_Corwin|Hattie and Hamilton (2020b)]] — 援引 Andrade 与 Cizek (2010) 说明全距限制如何因方差缩减而统计性放大子样本效应量（Appendix, p. 11）。

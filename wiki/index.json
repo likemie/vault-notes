@@ -2965,6 +2965,16 @@
     ]
   },
   {
+    "title": "Instructional Sensitivity",
+    "type": "concept",
+    "path": "wiki/concepts/competency-and-assessment/Instructional Sensitivity.md",
+    "aliases": [
+      "教学敏感性",
+      "测评教学敏感度",
+      "教学敏感度"
+    ]
+  },
+  {
     "title": "Language Skills",
     "type": "concept",
     "path": "wiki/concepts/competency-and-assessment/Language Skills.md",
@@ -13143,6 +13153,15 @@
     ]
   },
   {
+    "title": "Goldilocks Principle",
+    "type": "concept",
+    "path": "wiki/concepts/instruction-pedagogy/Goldilocks Principle.md",
+    "aliases": [
+      "金发姑娘原则",
+      "最优挑战区间"
+    ]
+  },
+  {
     "title": "Graphic Organizer",
     "type": "concept",
     "path": "wiki/concepts/instruction-pedagogy/Graphic Organizer.md",
@@ -14207,7 +14226,9 @@
     "type": "concept",
     "path": "wiki/concepts/learning-science-cognitive-science/Aptitude-treatment Interactions.md",
     "aliases": [
-      "能力与教学交互作用"
+      "能力与教学交互作用",
+      "性向-处理交互作用",
+      "ATI"
     ]
   },
   {
@@ -28325,6 +28346,17 @@
       "design study",
       "设计实验",
       "design-based study"
+    ]
+  },
+  {
+    "title": "DIIE Framework",
+    "type": "method",
+    "path": "wiki/methods/mixed/DIIE Framework.md",
+    "aliases": [
+      "DIIE 框架",
+      "DIIE 四步循环",
+      "DIIE 行动循环",
+      "Diagnose, Intervene, Implement, Evaluate"
     ]
   },
   {

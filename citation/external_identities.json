@@ -4263,6 +4263,14 @@
       "seen_in": [],
       "title": "Subjective versus objective incentives and teacher productivity"
     },
+    "Andrade & Cizek, 2010": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/research-methodology/Floor and Ceiling Effects.md"
+      ],
+      "title": ""
+    },
     "Andrade et al., 2019": {
       "doi": "",
       "isbn": "",
@@ -8733,7 +8741,8 @@
         "wiki/arguments/journal-articles/Journal of Educational Change/Argument_Barrenechea_2023_JEC.md",
         "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md",
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md",
-        "wiki/concepts/educational-policy-reform/Deliverology.md"
+        "wiki/concepts/educational-policy-reform/Deliverology.md",
+        "wiki/methods/mixed/DIIE Framework.md"
       ],
       "title": "How the World’s Most Improved School Systems Keep Getting Better"
     },
@@ -13202,6 +13211,7 @@
         "wiki/concepts/curriculum/Learning Intentions.md",
         "wiki/concepts/educational-policy-reform/High-Stakes Testing.md",
         "wiki/concepts/instruction-pedagogy/Peer Assessment.md",
+        "wiki/concepts/research-methodology/Floor and Ceiling Effects.md",
         "wiki/theories/educational-policy-reform/Research Utilization Models.md"
       ],
       "title": "Assessment and classroom learning"
@@ -27639,6 +27649,14 @@
       ],
       "title": ""
     },
+    "Cronbach & Snow, 1977": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/learning-science-cognitive-science/Aptitude-treatment Interactions.md"
+      ],
+      "title": ""
+    },
     "Cronbach et al., 1980": {
       "doi": "",
       "isbn": "",
@@ -31594,6 +31612,15 @@
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch09.md",
         "wiki/concepts/research-methodology/Sensitive Research.md"
+      ],
+      "title": ""
+    },
+    "Didau, 2014": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md",
+        "wiki/concepts/competency-and-assessment/Instructional Sensitivity.md"
       ],
       "title": ""
     },
@@ -66697,6 +66724,14 @@
       "seen_in": [],
       "title": "Goal commitment and the goal-setting process: conceptual clarification and empirical synthesis"
     },
+    "Klein, 2002": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/competency-and-assessment/Instructional Sensitivity.md"
+      ],
+      "title": ""
+    },
     "Klein, 2005a": {
       "doi": "",
       "isbn": "",
@@ -97402,6 +97437,15 @@
       "seen_in": [],
       "title": "The difference in mathematics and reading performance between children attending half-day and full-day Parochial kindergarten programs"
     },
+    "Popham, 2007": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md",
+        "wiki/concepts/competency-and-assessment/Instructional Sensitivity.md"
+      ],
+      "title": ""
+    },
     "Popkewitz & Lindblad, 2000": {
       "doi": "",
       "isbn": "",
@@ -104818,6 +104862,15 @@
       "isbn": "",
       "seen_in": [],
       "title": "Active commuting to and from school, cognitive performance, and academic achievement in children and adolescents: A systematic review and meta-analysis of observational studies."
+    },
+    "Ruiz-Primo et al., 2002": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md",
+        "wiki/concepts/competency-and-assessment/Instructional Sensitivity.md"
+      ],
+      "title": ""
     },
     "Rumberger, 2003": {
       "doi": "",

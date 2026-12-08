@@ -992,6 +992,8 @@
     "Anderson-Levitt, 2004": "Anderson-Levitt, 2004",
     "Andrabi (2022)": "Andrabi, 2022",
     "Andrabi, 2022": "Andrabi, 2022",
+    "Andrade & Cizek (2010)": "Andrade & Cizek, 2010",
+    "Andrade & Cizek, 2010": "Andrade & Cizek, 2010",
     "Andrade (2008)": "Andrade, 2008",
     "Andrade et al. (2019)": "Andrade et al., 2019",
     "Andrade et al., 2019": "Andrade et al., 2019",
@@ -6297,6 +6299,8 @@
     "Crockett, 2017": "Crockett, 2017",
     "Cronbach & Meehl (1955)": "Cronbach & Meehl, 1955",
     "Cronbach & Meehl, 1955": "Cronbach & Meehl, 1955",
+    "Cronbach & Snow (1977)": "Cronbach & Snow, 1977",
+    "Cronbach & Snow, 1977": "Cronbach & Snow, 1977",
     "Cronbach (1949)": "Cronbach, 1949",
     "Cronbach (1970)": "Cronbach, 1970",
     "Cronbach (1971)": "Cronbach, 1971",
@@ -7201,6 +7205,8 @@
     "Dickler, 2019": "Dickler, 2019",
     "Dickson-Swift et al. (2006)": "Dickson-Swift et al., 2006",
     "Dickson-Swift et al., 2006": "Dickson-Swift et al., 2006",
+    "Didau (2014)": "Didau, 2014",
+    "Didau, 2014": "Didau, 2014",
     "Diehl & Stroebe (1987)": "Diehl & Stroebe, 1987",
     "Diehl & Stroebe, 1987": "Diehl & Stroebe, 1987",
     "Diem et al. (2014)": "Diem et al., 2014",
@@ -15203,12 +15209,14 @@
     "Kleibert, 2018": "Kleibert, 2018",
     "Klein & Verhulst (2017)": "Klein & Verhulst, 2017",
     "Klein & Verhulst, 2017": "Klein & Verhulst, 2017",
+    "Klein (2002)": "Klein, 2002",
     "Klein (2005a)": "Klein, 2005a",
     "Klein (2005b)": "Klein, 2005b",
     "Klein (2008)": "Klein, 2008",
     "Klein (2012)": "Klein, 2012",
     "Klein et al. (1999)": "Klein et al., 1999",
     "Klein et al., 1999": "Klein et al., 1999",
+    "Klein, 2002": "Klein, 2002",
     "Klein, 2005a": "Klein, 2005b",
     "Klein, 2005b": "Klein, 2005a",
     "Klein, 2008": "Klein, 2008",
@@ -22205,6 +22213,8 @@
     "Popay et al., 2006": "Popay et al., 2006",
     "Pope (1995)": "Pope, 1995",
     "Pope, 1995": "Pope, 1995",
+    "Popham (2007)": "Popham, 2007",
+    "Popham, 2007": "Popham, 2007",
     "Popkewitz & Lindblad (2000)": "Popkewitz & Lindblad, 2000",
     "Popkewitz & Lindblad, 2000": "Popkewitz & Lindblad, 2000",
     "Popkewitz & Pereyra (1993)": "Popkewitz & Pereyra, 1993",
@@ -23899,6 +23909,8 @@
     "Rui, 2009": "Rui, 2009",
     "Ruiz-Hermosa et al. (2019)": "Ruiz-Hermosa et al., 2019",
     "Ruiz-Hermosa et al., 2019": "Ruiz-Hermosa et al., 2019",
+    "Ruiz-Primo et al. (2002)": "Ruiz-Primo et al., 2002",
+    "Ruiz-Primo et al., 2002": "Ruiz-Primo et al., 2002",
     "Rumberger (2003)": "Rumberger, 2003",
     "Rumberger, 2003": "Rumberger, 2003",
     "Rummel (1983)": "Rummel, 1983",
@@ -39131,6 +39143,21 @@
       "seen_in": [],
       "title": "Subjective versus objective incentives and teacher productivity"
     },
+    "Andrade & Cizek, 2010": {
+      "aliases": [
+        "Andrade & Cizek, 2010",
+        "Andrade & Cizek (2010)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Andrade & Cizek, 2010"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/research-methodology/Floor and Ceiling Effects.md"
+      ],
+      "title": ""
+    },
     "Andrade et al., 2019": {
       "aliases": [
         "Andrade et al., 2019",
@@ -46663,7 +46690,8 @@
         "wiki/arguments/journal-articles/Journal of Educational Change/Argument_Barrenechea_2023_JEC.md",
         "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md",
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md",
-        "wiki/concepts/educational-policy-reform/Deliverology.md"
+        "wiki/concepts/educational-policy-reform/Deliverology.md",
+        "wiki/methods/mixed/DIIE Framework.md"
       ],
       "title": "How the World’s Most Improved School Systems Keep Getting Better"
     },
@@ -54182,6 +54210,7 @@
         "wiki/concepts/curriculum/Learning Intentions.md",
         "wiki/concepts/educational-policy-reform/High-Stakes Testing.md",
         "wiki/concepts/instruction-pedagogy/Peer Assessment.md",
+        "wiki/concepts/research-methodology/Floor and Ceiling Effects.md",
         "wiki/theories/educational-policy-reform/Research Utilization Models.md"
       ],
       "title": "Assessment and classroom learning"
@@ -78321,6 +78350,21 @@
       ],
       "title": ""
     },
+    "Cronbach & Snow, 1977": {
+      "aliases": [
+        "Cronbach & Snow, 1977",
+        "Cronbach & Snow (1977)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Cronbach & Snow, 1977"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/learning-science-cognitive-science/Aptitude-treatment Interactions.md"
+      ],
+      "title": ""
+    },
     "Cronbach et al., 1980": {
       "aliases": [
         "Cronbach et al., 1980",
@@ -85059,6 +85103,22 @@
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch09.md",
         "wiki/concepts/research-methodology/Sensitive Research.md"
+      ],
+      "title": ""
+    },
+    "Didau, 2014": {
+      "aliases": [
+        "Didau, 2014",
+        "Didau (2014)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Didau, 2014"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md",
+        "wiki/concepts/competency-and-assessment/Instructional Sensitivity.md"
       ],
       "title": ""
     },
@@ -143900,6 +143960,21 @@
       "seen_in": [],
       "title": "Goal commitment and the goal-setting process: conceptual clarification and empirical synthesis"
     },
+    "Klein, 2002": {
+      "aliases": [
+        "Klein, 2002",
+        "Klein (2002)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Klein, 2002"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/competency-and-assessment/Instructional Sensitivity.md"
+      ],
+      "title": ""
+    },
     "Klein, 2005a": {
       "aliases": [
         "Klein, 2005a",
@@ -195163,6 +195238,22 @@
       "seen_in": [],
       "title": "The difference in mathematics and reading performance between children attending half-day and full-day Parochial kindergarten programs"
     },
+    "Popham, 2007": {
+      "aliases": [
+        "Popham, 2007",
+        "Popham (2007)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Popham, 2007"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md",
+        "wiki/concepts/competency-and-assessment/Instructional Sensitivity.md"
+      ],
+      "title": ""
+    },
     "Popkewitz & Lindblad, 2000": {
       "aliases": [
         "Popkewitz & Lindblad, 2000",
@@ -207646,6 +207737,22 @@
       "isbn": "",
       "seen_in": [],
       "title": "Active commuting to and from school, cognitive performance, and academic achievement in children and adolescents: A systematic review and meta-analysis of observational studies."
+    },
+    "Ruiz-Primo et al., 2002": {
+      "aliases": [
+        "Ruiz-Primo et al., 2002",
+        "Ruiz-Primo et al. (2002)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Ruiz-Primo et al., 2002"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md",
+        "wiki/concepts/competency-and-assessment/Instructional Sensitivity.md"
+      ],
+      "title": ""
     },
     "Rumberger, 2003": {
       "aliases": [
