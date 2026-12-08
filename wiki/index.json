@@ -8397,6 +8397,16 @@
     ]
   },
   {
+    "title": "Implementation Science",
+    "type": "concept",
+    "path": "wiki/concepts/educational-policy-reform/Implementation Science.md",
+    "aliases": [
+      "实施科学",
+      "教育实施科学",
+      "Implementation Science in Education"
+    ]
+  },
+  {
     "title": "Inclusive Evidence Validation Typology",
     "type": "concept",
     "path": "wiki/concepts/educational-policy-reform/Inclusive Evidence Validation Typology.md",
@@ -28588,6 +28598,17 @@
     ]
   },
   {
+    "title": "Visible Learning G.O.L.D. Model",
+    "type": "method",
+    "path": "wiki/methods/mixed/Visible Learning G.O.L.D. Model.md",
+    "aliases": [
+      "G.O.L.D. Model",
+      "G.O.L.D.模型",
+      "可见的学习G.O.L.D.模型",
+      "GOLD模型"
+    ]
+  },
+  {
     "title": "Account Gathering",
     "type": "method",
     "path": "wiki/methods/qualitative/Account Gathering.md",
@@ -37282,6 +37303,15 @@
       "安东尼·吉登斯",
       "Giddens, A.",
       "A. Giddens"
+    ]
+  },
+  {
+    "title": "Arran Hamilton",
+    "type": "person",
+    "path": "wiki/persons/uk/Arran Hamilton.md",
+    "aliases": [
+      "阿兰·汉密尔顿",
+      "汉密尔顿（Arran）"
     ]
   },
   {
@@ -59703,6 +59733,11 @@
     "title": "Argument_Sahlgren_2015_CPS",
     "type": "argument",
     "path": "wiki/arguments/reports-policy-documents/Argument_Sahlgren_2015_CPS.md"
+  },
+  {
+    "title": "Argument_Hamilton_Hattie_2021_Corwin",
+    "type": "argument",
+    "path": "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md"
   },
   {
     "title": "Argument_Hattie_Hamilton_2020_AsGoodAsGold",

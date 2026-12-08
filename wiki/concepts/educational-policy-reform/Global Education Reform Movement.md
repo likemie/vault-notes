@@ -99,7 +99,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-04
-updated: 2026-11-21
+updated: 2026-12-08
 ---
 
 ---
@@ -239,6 +239,7 @@ updated: 2026-11-21
 > [!critique] 外部批评
 > - **去情境化指标剥夺教师专业裁量权** 强行推行如澳大利亚维多利亚州 [[Victorian HITS and Literacy Toolkit|HITS]] 等固定技术清单，迫使教师在课堂白板上开展形式主义打卡，严重挫伤了教学的即兴[[Creativity|创造力]]与教育直觉（[[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023, pp. 29–30]]）。
 > - **制造虚假的学术合法性** 借用不可[[Falsification|证伪]]的[[Cargo Cult Science|货物崇拜科学]]为政府削减教育经费推脱责任，掩饰校外[[Socioeconomic Status|社会经济背景]]对学业差距高达 80% 的解释力（[[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023, pp. 27–28]], 34–36）。
+> - **系统表层工具与课堂深层实践脱节** GERM 将改革重心置于国家课程标准、市场竞争、标准化测试问责与读写算术课时等系统表层结构，却与教师在课堂深层结构中的教学信念及微教学法各自独立运转，难以转化为学习者持久成效（[[Argument_Hamilton_Hattie_2021_Corwin|Hamilton & Hattie, 2021, pp. 4–5]]）。
 
 > [!warning] 适用局限
 > GERM 作为批判性概念，主要适用于剖析追求测验问责、市场竞争与财政紧缩的新自由主义教育政策；在跨国因果归因中，研究者应避免将反 GERM 的政策标签（如完全取消外部测试与视导）直接视为教育卓越的[[Necessary and Sufficient Conditions|充分条件]]，警惕将截面特征误判为历史因果。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, pp. 7–11)]]
@@ -293,6 +294,7 @@ updated: 2026-11-21
 > - [[Argument_Verger_2019_Discourse|Verger et al. (2019)]] — 结合[[Historical Institutionalism|历史制度主义]]与[[Policy Instrumentation Theory|政策工具社会学]]，通过 158 篇文献的[[Systematic Review|系统综述]]解构 GERM 政策工具包在全球三大行政传统下的中介调节与分化轨迹。
 > - [[Argument_Johnson_2023_CritEduc|Johnson and Janzen (2023)]] — 结合新西兰公共教育市场化改制、企业财报与词频统计，系统解构了《[[Visible Learning|可见的学习]]》如何充当 GERM 的政治经济工具与财政紧缩挡箭牌（pp. 23–41）。
 > - [[Argument_Li_2025_HSSC|Li et al. (2025)]] — [[Systematic Review|系统综述]]了 [[PISA]] 如何作为 GERM 的核心驱动力运作，揭示了 PISA 在宏观、中观与微观三层决策上推动 GERM 全球扩散的具体机制和国别案例。
+> - [[Argument_Hamilton_Hattie_2021_Corwin|Hamilton and Hattie (2021)]] — 提出教育改进五层模型，指出 GERM 政策组合局限于系统表层结构，未能穿透教师深层课堂信念与行为（pp. 4–5）。
 > - [[Victorian HITS and Literacy Toolkit]] — 澳大利亚维多利亚州教育部推行 10 项标准化教学策略并实施白板检查，展现了 GERM 在地方教育系统中的技术官僚控制。
 > - [[No Child Left Behind Act 2001]] — 引入高利害标准化测试与惩罚性问责的美国联邦立法，构成 GERM 在北美的标志性实践。
 > - [[Rose Report]] — 英国政府通过国家教学标准强制普及系统拼读法，体现了新保守主义与新自由主义结盟的 GERM 控制议程。

@@ -139,7 +139,7 @@ related_facts:
 confidence: high
 status: active
 created: 2026-06-08
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
@@ -411,3 +411,4 @@ updated: 2026-12-07
 > - [[Argument_Berliner_2002_ER|Berliner (2002)]] — 援引[[Follow-Through Study|跟进研究]]（项目内方差大于项目间方差）与赫尔姆克 93 班评价焦虑研究（相关系数 −0.80 至 +0.45），论证均值结论对课堂异质性的遮蔽。
 > - [[Argument_Cowen_2015_CHESS|Cowen et al. (2015, pp. 5–6, 15–16)]] — 指出同一干预在不同亚群间可能呈现从正向到负向的相反效果，并批评 EEF 工具包仅报告平均效应量而缺乏离散度指标。
 > - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 结合 Simpson 对同质受限样本放大效应量的批判与 EEF 体育参与案例，揭示二阶平均对干预与情境异质性的抹除（pp. 118–122）。
+> - [[Argument_Hattie_Hamilton_2018_Corwin|Hattie and Hamilton (2018)]] — 承认元分析均值会遮蔽效应量的研究间离散度，主张在存在实质性异质性时深入检索调节变量并提高分析精度（pp. 47–48）。

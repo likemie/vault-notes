@@ -27849,6 +27849,14 @@
       ],
       "title": ""
     },
+    "Cuban, 1998": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md"
+      ],
+      "title": ""
+    },
     "Cui & Zheng, 2018": {
       "datasets": [
         "metax:S1665"
@@ -35773,6 +35781,14 @@
         "wiki/arguments/journal-articles/Journal of Educational Change/Argument_Barrenechea_2023_JEC.md",
         "wiki/facts/us/New York City Community School District 2.md",
         "wiki/persons/us/Richard Elmore.md"
+      ],
+      "title": ""
+    },
+    "Elmore, 1996": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md"
       ],
       "title": ""
     },
@@ -97902,6 +97918,14 @@
       ],
       "title": ""
     },
+    "Pressman & Wildawsky, 1984": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/educational-policy-reform/Implementation Science.md"
+      ],
+      "title": ""
+    },
     "Pressman et al., 2022": {
       "doi": "",
       "isbn": "",
@@ -105795,7 +105819,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/International and Comparative Education/Argument_Yang_2023_ICE.md"
+        "wiki/arguments/journal-articles/International and Comparative Education/Argument_Yang_2023_ICE.md",
+        "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md"
       ],
       "title": ""
     },
@@ -117834,7 +117859,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md"
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md",
+        "wiki/methods/quantitative/Blinding.md"
       ],
       "title": "Getting off the “gold standard”: Randomized controlled trials and education research"
     },
@@ -127484,6 +127510,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "Continuing the Conversation About Face-to-Face, Online, and Blended Learning a Meta-Analysis of Empirical Literature 2006-2017"
+    },
+    "Wandersman et al., 2008": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/educational-policy-reform/Implementation Science.md"
+      ],
+      "title": ""
     },
     "Wang & Baker, 1985": {
       "datasets": [

@@ -86,7 +86,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-14
-updated: 2026-11-11
+updated: 2026-12-08
 ---
 
 ---
@@ -187,3 +187,4 @@ updated: 2026-11-11
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald and Nevill (2021)]] — 回顾 [[Education Endowment Foundation\|EEF]] 在 [[Randomised Controlled Trials\|RCT]] 中规范实施与过程评估（IPE）的历程，从早期缺乏机制解释到发布 IPE 指南（2019），确立 [[TIDieR]] 等规范。
 > - [[Argument_Rickinson_2022_EducRes\|Rickinson, Cirkony, et al. (2022)]] — 在提出[[Quality Use of Research Evidence Framework\|高质量研究证据使用框架]]的同时，倡导将实施与过程评估拓展应用于学校组织[[Research Utilization\|证据使用]]的[[Formative Assessment\|形成性评价]]，主张超越静态产出指标，系统追踪专业审议、探究心智与[[Reflexivity\|反思性]][[Organizational Culture\|组织文化]]等深层动态机制（p. 145）。
+> - [[Argument_Hamilton_Hattie_2021_Corwin\|Hamilton and Hattie (2021)]] — 在 [[Visible Learning G.O.L.D. Model\|G.O.L.D. 模型]]中对比黑箱、灰箱与清晰箱评估，主张将形成性过程评估嵌入实施全周期以实现实时微调迭代（pp. 34–37）。

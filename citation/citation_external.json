@@ -6337,10 +6337,12 @@
     "Cuban (1986)": "Cuban, 1986",
     "Cuban (1988)": "Cuban, 1988",
     "Cuban (1992)": "Cuban, 1992",
+    "Cuban (1998)": "Cuban, 1998",
     "Cuban, 1984": "Cuban, 1984",
     "Cuban, 1986": "Cuban, 1986",
     "Cuban, 1988": "Cuban, 1988",
     "Cuban, 1992": "Cuban, 1992",
+    "Cuban, 1998": "Cuban, 1998",
     "Cui & Zheng (2018)": "Cui & Zheng, 2018",
     "Cui & Zheng, 2018": "Cui & Zheng, 2018",
     "Cui et al. (2022)": "Cui et al., 2022",
@@ -8167,8 +8169,10 @@
     "Elmonayer, 2013": "Elmonayer, 2013",
     "Elmore & Burney (1998)": "Elmore & Burney, 1998",
     "Elmore & Burney, 1998": "Elmore & Burney, 1998",
+    "Elmore (1996)": "Elmore, 1996",
     "Elmore (2000)": "Elmore, 2000",
     "Elmore (2007)": "Elmore, 2007",
+    "Elmore, 1996": "Elmore, 1996",
     "Elmore, 2000": "Elmore, 2000",
     "Elmore, 2007": "Elmore, 2007",
     "Elnegar & Darwazeh (2018)": "Elnegar & Darwazeh, 2018",
@@ -22315,6 +22319,8 @@
     "Prenzel, 2009": "Prenzel, 2009",
     "Pressman & Wildavsky (1975)": "Pressman & Wildavsky, 1975",
     "Pressman & Wildavsky, 1975": "Pressman & Wildavsky, 1975",
+    "Pressman & Wildawsky (1984)": "Pressman & Wildawsky, 1984",
+    "Pressman & Wildawsky, 1984": "Pressman & Wildawsky, 1984",
     "Pressman et al. (2022)": "Pressman et al., 2022",
     "Pressman et al., 2022": "Pressman et al., 2022",
     "Preston (1997)": "Preston, 1997",
@@ -29073,6 +29079,8 @@
     "Wan, 2023": "Wan, 2023",
     "Wandera (2017)": "Wandera, 2017",
     "Wandera, 2017": "Wandera, 2017",
+    "Wandersman et al. (2008)": "Wandersman et al., 2008",
+    "Wandersman et al., 2008": "Wandersman et al., 2008",
     "Wang & Baker (1985)": "Wang & Baker, 1985",
     "Wang & Baker, 1985": "Wang & Baker, 1985",
     "Wang & Cheung (2024)": "Wang & Cheung, 2024",
@@ -78596,6 +78604,21 @@
       ],
       "title": ""
     },
+    "Cuban, 1998": {
+      "aliases": [
+        "Cuban, 1998",
+        "Cuban (1998)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Cuban, 1998"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md"
+      ],
+      "title": ""
+    },
     "Cui & Zheng, 2018": {
       "aliases": [
         "Cui & Zheng, 2018",
@@ -92016,6 +92039,21 @@
         "wiki/arguments/journal-articles/Journal of Educational Change/Argument_Barrenechea_2023_JEC.md",
         "wiki/facts/us/New York City Community School District 2.md",
         "wiki/persons/us/Richard Elmore.md"
+      ],
+      "title": ""
+    },
+    "Elmore, 1996": {
+      "aliases": [
+        "Elmore, 1996",
+        "Elmore (1996)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Elmore, 1996"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md"
       ],
       "title": ""
     },
@@ -195900,6 +195938,21 @@
       ],
       "title": ""
     },
+    "Pressman & Wildawsky, 1984": {
+      "aliases": [
+        "Pressman & Wildawsky, 1984",
+        "Pressman & Wildawsky (1984)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Pressman & Wildawsky, 1984"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/educational-policy-reform/Implementation Science.md"
+      ],
+      "title": ""
+    },
     "Pressman et al., 2022": {
       "aliases": [
         "Pressman et al., 2022",
@@ -209259,7 +209312,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/International and Comparative Education/Argument_Yang_2023_ICE.md"
+        "wiki/arguments/journal-articles/International and Comparative Education/Argument_Yang_2023_ICE.md",
+        "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md"
       ],
       "title": ""
     },
@@ -229293,7 +229347,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md"
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md",
+        "wiki/methods/quantitative/Blinding.md"
       ],
       "title": "Getting off the “gold standard”: Randomized controlled trials and education research"
     },
@@ -245351,6 +245406,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Continuing the Conversation About Face-to-Face, Online, and Blended Learning a Meta-Analysis of Empirical Literature 2006-2017"
+    },
+    "Wandersman et al., 2008": {
+      "aliases": [
+        "Wandersman et al., 2008",
+        "Wandersman et al. (2008)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Wandersman et al., 2008"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/educational-policy-reform/Implementation Science.md"
+      ],
+      "title": ""
     },
     "Wang & Baker, 1985": {
       "aliases": [
