@@ -145,7 +145,7 @@ related_arguments:
 confidence: high
 status: stable
 created: 2026-09-08
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 ---
@@ -202,7 +202,7 @@ updated: 2026-12-08
 > [!taxonomy] 量化[[Research Synthesis|证据综合]]与[[Meta-analysis|元分析]]中的分析单位层级（[[Argument_Wecker_2016_ZfE|Wecker et al., 2016]]; Cooper & Koenka, 2012）
 > - **微观层级：个体受试者（Individual Participant / Micro-unit）** 实证实验的最底层数据源，对应于个体受试者数据（Individual Participant Data, IPD）元分析；能最精确地控制协[[Variable|变量]]与被试[[Heterogeneity|异质性]]，但通常在汇总报告中已被聚合。
 > - **基准因果层级：独立原始实证研究（Independent Primary Study / Meso-unit）** 证据综合的法定基准因果与抽样单位。所有关于[[Causality|因果推断]]、[[Sampling Error|抽样误差]]、[[Effect Size|效应量]]分布与统计检验的数学公理，其独立性假定均建立在此层级之上。[[Argument_Wecker_2016_ZfE|(Wecker et al., 2016, pp. 24–25)]]
-> - **宏观汇聚层级：一级元分析汇总项（First-Order Meta-Analysis / Macro-unit）** [[Meta-meta-analysis|二级元分析]]（[[Umbrella Review|伞状综述]]）的[[Literature Search|文献检索]]与提取载体。它仅属于[[Document|文献]]分类与阶段性报告的选择单位（unit of selection），有别于天然独立的统计分析单位；若未剔除重复的底层主要研究，直接以元分析为分析单位进行统计聚合，将犯下严重的“分析单位错位（Unit-of-Analysis Error）”。[[Argument_Wecker_2016_ZfE|(Wecker et al., 2016, pp. 24–25, 29–30)]]
+> - **宏观汇聚层级：一级元分析汇总项（First-Order Meta-Analysis / Macro-unit）** [[Meta-meta-analysis|二级元分析]]（[[Umbrella Review|伞状综述]]）的[[Literature Search|文献检索]]与提取载体。它仅属于[[Document|文献]]分类与阶段性报告的选择单位（unit of selection），有别于天然独立的统计分析单位；若未剔除重复的底层主要研究，直接以元分析为分析单位进行统计聚合，将犯下严重的“分析单位错位（Unit-of-Analysis Error）”。[[Argument_Wecker_2016_ZfE|(Wecker et al., 2016, pp. 24–25, 29–30)]]不过，在聚焦元分析方法学过程与统计共性（如偏倚检验表现）的元分析过程研究中（如 Lipsey & Wilson, 1993；Ioannidis & Trikalinos, 2007），一级元分析本身可合法充当分析单位（[[Argument_Higgins_2016_IJRME|Higgins & Katsipataki, 2016, pp. 242–243]]）。
 
 > [!feature] 五类抽样与记录单位形态（Krippendorff, 2004）
 > - **物理单位（Physical units）** 以时间、空间、篇幅或物理尺寸界定（如报纸版面尺寸、电视广播时长、社交媒体单条推文）。
@@ -482,3 +482,4 @@ updated: 2026-12-08
 > - [[Argument_Barrenechea_2023_JEC|Barrenechea et al. (2023)]] — 梳理系统改进研究历程，阐明全国统测如何推动分析单位从单体学校拓展至以学区和国家为独立分析单元的纵向实证追踪。
 > - [[Argument_Vavrus_2006_CICE|Vavrus and Bartlett (2006)]] — 汲取 Bray and Thomas (1995) 与 Marginson and Mollis (2001) 理论，批判将民族国家作为孤立基本分析单位的局限，确立贯通微观地方经验与宏观全球权力的垂直案例多尺度分析单位（pp. 95–97）。
 > - [[Argument_Hattie_Hamilton_2018_Corwin|Hattie and Hamilton (2018)]] — 援引 McGaw (2008) 指出学习成果的最大变异存在于同校不同教师之间，主张以教师作为教育改进的核心分析单位（p. 38）。
+> - [[Argument_Higgins_2016_IJRME|Higgins and Katsipataki (2016)]] — 区分三类元分析的元分析，指出在探究方法学过程与偏倚共性的过程研究中，一级元分析本身可作为分析单位（pp. 242–243）。

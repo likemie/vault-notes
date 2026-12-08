@@ -47,7 +47,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-05-31
-updated: 2026-12-07
+updated: 2026-12-09
 ---
 
 ---
@@ -120,6 +120,9 @@ updated: 2026-12-07
 > [!claim] [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch06|Cohen et al. (2011)]]
 > **[[Mixed Methods Question|混合方法研究问题]]的双重复杂性建构** Cohen et al. 转引 Onwuegbuzie and Leech (2006) 指出，混合方法研究问题的界定难度显著高于单一范式，要求研究者在同一提问框架中兼顾量化变量相关（What）与质性质态探索（Why），通过将测验数值与感知叙事紧密咬合，实现探究深度的整体提升。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch06|(Cohen et al., 2011, Ch. 6; 引 Onwuegbuzie & Leech, 2006)]]
 
+> [!claim] [[Argument_Higgins_2016_IJRME|Higgins and Katsipataki (2016)]]
+> **研究问题界定比较元分析的归类边界** 在[[Meta-analysis|元分析]]与跨干预比较综合中，研究问题的性质直接决定干预的概念等价性、归类方式与文献纳入标准。询问自然拼读干预对初学阅读者是否有效，仅需归入同一类拼读干预研究；询问自然拼读是否为最佳阅读教学方案，则必须将其与整词法、理解导向法及全语言教学等替代方案并置比较，以避免将不具可比性的研究强行合并（Lipsey & Wilson, 1993；[[Argument_Higgins_2016_IJRME|Higgins & Katsipataki, 2016, pp. 239–240]]）。
+
 ---
 
 > [!contrast-table] 所有命题归纳
@@ -129,6 +132,7 @@ updated: 2026-12-07
 > | **边界反思** | **自然主义涌现对抗问题预设** | 归纳式[[Ethnography\|人种志]]避免以刚性预设问题框限田野观察 | 田野资料涌现焦点、规避问题独裁 | [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch06\|Cohen et al. (2011, Ch. 6)]] |
 > | **陈述操作** | **文献收窄与变量清晰界定** | 明确的研究问题需依托文献梳理收窄范围并含两类以上[[Variable\|变量]] | 文献缺口定位、可检验操作化提问 | [[Argument_QiMei_2015_EducationalResearchMethods\|齐梅 (2015, Ch. 1)]] |
 > | **整合设计** | **混合方法提问的双重衔接** | 混合问题在同一框架内结合因果量化（What）与质性解释（Why） | 数值与叙事双向结合、提升解释深度 | [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch06\|Cohen et al. (2011, Ch. 6)]] |
+> | **综合边界** | **问题性质决定元分析归类标准** | 研究问题界定比较元分析的概念等价性与纳入范围 | 区分单一有效性检验与替代方案横向比较 | [[Argument_Higgins_2016_IJRME\|Higgins and Katsipataki (2016)]] |
 
 ---
 
@@ -162,3 +166,4 @@ updated: 2026-12-07
 > - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch06|Cohen et al. (2011)]] — 梳理研究问题六类谱系及混合方法问题特征，反思预设研究问题对民族志涌现性的限制（Ch. 6）。
 > - [[Argument_QiMei_2015_EducationalResearchMethods|齐梅 (2015)]] — 从文献回顾收窄、变量界定与经验可检验性角度阐明教育研究问题的规范化路径（Ch. 1）。
 > - [[Argument_Creswell_2022_SAGE|Creswell and Creswell (2022)]] — 比较量化、质性与混合方法研究中研究问题的范式分工及其与研究目的、假设的衔接结构。
+> - [[Argument_Higgins_2016_IJRME|Higgins and Katsipataki (2016)]] — 以自然拼读阅读干预为例说明研究问题性质如何决定比较元分析的概念等价性、归类方式与纳入边界（pp. 239–240）。

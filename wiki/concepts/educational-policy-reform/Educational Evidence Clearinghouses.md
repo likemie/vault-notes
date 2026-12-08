@@ -201,7 +201,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-05
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 ---
@@ -434,6 +434,7 @@ updated: 2026-12-08
 > [!tension] 核心治理哲学张力：宽进（Inclusiveness） vs 严出（[[Selectivity]]）
 > - **宽进导向（NDPC / 实践支持型）** 降低准入门槛（单项 [[Quasi-Experimental Designs\|QED]] 或现场运行 3 年即可认证），最大化网罗一线实践项目，避免学校无项目可选。[[Argument_Wadhwa_2024_RER\|(Wadhwa et al., 2024, pp. 15–16)]]
 > - **严出导向（[[Blueprints for Healthy Youth Development\|Blueprints]] / 临床医学型）** 设立极高过滤门槛（独立第三方评估 + 12 个月随访 + 零[[Iatrogenic Effects in Education\|医源性伤害]]），宁缺毋滥，严防财政浪费与不良[[Side Effects|副作用]]。[[Argument_Wadhwa_2024_RER\|(Wadhwa et al., 2024, pp. 14–15)]]
+> - **弱证据议题的排除与留存分歧** 美国 [[What Works Clearinghouse\|WWC]] 将证据不足的干预领域直接排除在推荐清单之外，而英国 [[Education Endowment Foundation\|EEF]] [[EEF Teaching and Learning Toolkit\|教学与学习工具箱]]保留学校常采用但证据薄弱的领域（如志向干预），通过五级挂锁证据安全评级明示证据强弱，将历史比较均值界定为“曾经有效”的起点并交由教师结合本土情境判断（Slavin, 2002；[[Argument_Higgins_2016_IJRME\|Higgins & Katsipataki, 2016, pp. 241–242, 249–250]]）。
 
 > [!critique] 外部批评与异化风险
 > - **底层转移模型与因果作用假设的理论化匮乏** 德语区及国际清算平台建设普遍将工作重心置于将实证[[Meta-analysis|元分析]]提炼为通俗简评，却普遍缺乏对底层转移模型、中介策略与因果作用假设（Wirkannahmen）的学术反省；且此类机构能否切实达成预期的实践改进目标，国际范围内的实证成效证据依然极度匮乏([[Argument_Manitius_vanHolt_2019_BzS|Manitius & van Holt, 2019, p. 10]])。
@@ -479,5 +480,6 @@ updated: 2026-12-08
 > - [[Argument_Slavin_2019_EducPsychol\|Slavin (2019)]] — 从循证教育改革实践者视角，对[[What Works Clearinghouse\|WWC]]、[[Best Evidence Encyclopedia\|BEE]]、[[Evidence for ESSA]] 三大美国平台的目标受众、审查取向与更新响应周期作出功能性比较，并系统论证以 ESSA 强证据方案填充[[Response to Proven Instruction\|循证干预反应]]（RTPI）三层谱系的改革路径。
 > - [[Argument_Cowen_2015_CHESS|Cowen et al. (2015)]] — 结合英格兰 22 位教师访谈剖析 EEF 工具包在效应方差、学生特征披露与本地实施指导上的信息缺口（pp. 14–17, 35–40）。
 > - [[Argument_Cowen_2019_ERE|Cowen (2019)]] — 从图洛克官僚制视角剖析 WWC 与 EEF 工具箱的制度功能，揭示其如何以表面透明便利高层问责却助长浅层合规并遮蔽结构性议题。
+> - [[Argument_Higgins_2016_IJRME|Higgins and Katsipataki (2016)]] — 对比美国 WWC 严审排除模式与英国 EEF 工具箱包容呈现并附挂锁评级的转译策略，分析二者在外部效度主张上的差异（pp. 241–242, 249–250）。
 
 ---

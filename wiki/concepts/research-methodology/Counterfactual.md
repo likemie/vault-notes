@@ -99,7 +99,7 @@ related_instruments:
 confidence: high
 status: draft
 created: 2026-06-17
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 ---
@@ -247,6 +247,7 @@ updated: 2026-12-08
 > - **对照组污染与[[Hawthorne Effect\|霍桑效应]]** 在学校实地研究中，控制组教师可能通过非正式交流[[Mimesis|模仿]]实验组做法（对照污染），或因意识到处于对照状态而改变日常行为（霍桑效应/补偿性均等），从而扭曲真实的反事实基准。[[Argument_Edovald_Nevill_2021_ECNUROE\|(Edovald & Nevill, 2021, pp. 54–55)]]
 > - **非实验情境下的混淆假设风险** 在缺乏[[Random Assignment\|随机分配]]的观察性研究中，反事实推论极度依赖“可忽略性假设”（Ignorability），若遗漏关键未测[[Variable\|变量]]，反事实估计将产生严重系统性偏倚。
 > - **反事实对照组强度盲区** 现行教育证据审查机制严审研究的[[Internal Validity\|内部效度]]与偏倚控制，却普遍未审查反事实对照组本身是否具备证据支持、清晰[[Logic Model\|逻辑模型]]或足够使用强度（Jacob et al., 2019）；与低质量、低强度常规方案对照的干预在实验评比中天然占优，而与成熟高强度方案竞争的项目反而更难达标。[[Argument_Ross_Morrison_2021_ECNUROE\|(Ross & Morrison, 2021, p. 112)]]
+> - **历史演变的反事实与元分析平均化约束** 跨约 30 年积累的元分析证据反映的是干预相对于当时常规教学反事实的效果（Lemons et al., 2014; Bracht & Glass, 1968），且文献往往较少详述对照组做法；在累积元分析中，不同情境的反事实与干预实例化被一同平均，因此只能提示高胜算与低胜算的相对概率，若本校日常教学与原研究对照组差异较大，实际成效可能大相径庭。[[Argument_Higgins_2016_IJRME\|(Higgins & Katsipataki, 2016)]]
 
 ---
 
@@ -288,3 +289,4 @@ updated: 2026-12-08
 > - [[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald and Nevill (2021)]] — 解构英国[[Education Endowment Foundation\|教育捐赠基金会]]（EEF）大规模学校实地试验中的反事实构建与质量评估规范，实证分析自编测验扭曲反事实反差的风险及独立标准化测量的治理价值。
 > - [[Argument_Barrenechea_2023_JEC|Barrenechea et al. (2023)]] — 结合批评[[Document|文献]]指出[[McKinsey & Company|麦肯锡]][[System-Wide Improvement|全系统改进]]阶段论缺乏严格的因果检验与反事实对照，将横向经验类比包装为具有普适指导力的因果法则。
 > - [[Argument_Ross_Morrison_2021_ECNUROE|Ross and Morrison (2021)]] — 指出美国正式教育证据审查普遍忽视反事实对照组自身的证据基础、逻辑模型与使用强度（引述 Jacob et al., 2019），导致对照基线质量差异直接扭曲项目有效性评级（p. 112）。
+> - [[Argument_Higgins_2016_IJRME|Higgins and Katsipataki (2016)]] — 指出跨 30 年累积元分析将演变中的常规教学反事实与干预一同平均，故工具包只反映过去有效的高低胜算概率，落地须核对本校常规实践。

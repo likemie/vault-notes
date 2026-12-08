@@ -89,7 +89,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-02
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 > [!def] Publication Bias
@@ -231,6 +231,7 @@ updated: 2026-12-08
 > | [[Argument_Cartiff_2021_JEP\|Cartiff et al. (2021)]] | 认识论认知干预文献库，26 项实验与准实验（28 个独立样本、$N = 4,373$） | [[Random-Effects Model\|随机效应]]元分析多重偏倚诊断 | [[Funnel Plot\|漏斗图]]、Egger 检验、Duval & Tweedie [[Trim and Fill Method\|剪补法]]、Rosenthal 与 Orwin [[Fail-Safe N\|失安全数]] | 漏斗图呈现不对称且 Egger 检验显著；剪补法虚拟填补 6 项研究后效应量从 $d = 0.509$ 下调为 $d = 0.342$；失安全数 $N_{fs} = 2{,}593$；Orwin $N_{fs} = 46$（目标 $d = 0.20$） | 剪补后 $95\% \text{ CI } [0.155, 0.528], p < .001$，仍高度显著 | 严谨的多工具互证证实认识论干预即使扣除潜在发表偏倚后，依然保持稳健的中等因果促进效应（pp. 484–485） |
 > | [[Argument_Zhao_2025_JIntell\|Zhao et al. (2025)]] | 生成式 AI 促进[[Higher-Order Thinking Skills\|高阶思维]]的 29 项实验与准[[Experimental Research\|实验研究]]（59 个[[Effect Size\|效应量]]） | 一阶元分析偏倚审计 | 漏斗图目视诊断结合 Egger 线性回归截距检验 | 漏斗图散点大体围绕均值对称分布；Egger 回归截距检验统计量 $t = 1.871, p = 0.066$ | $p > 0.05$ 未达统计显著水平 | 参数检验排除了严重发表偏倚对合并促学效应（$g = 0.609$）的实质性扭曲（pp. 9–10） |
 > | [[Argument_Wolf_2020_JREE\|Wolf et al. (2020)]] | [[What Works Clearinghouse\|WWC]] 收录的中小学数学与阅读干预 [[Randomised Controlled Trials\|RCT]]/[[Quasi-Experimental Designs\|QED]] 研究库 | 权重函数模型校正 | Vevea-Hedges 权重函数模型、亚组效应对比 | 开发者研究原始 $ES = +0.292$，校正后 $+0.276$；独立研究原始 $ES = +0.177$，校正后 $+0.200$；组间差异由 0.115 降为 0.076 | 独立研究校正前后差异达显著（$p < .05$） | 证实发表偏倚约解释 66% 的[[Developer Effect\|开发者效应]]，且独立评估更容易受制于期刊选择性发表（p. 442） |
+> | [[Argument_Higgins_2016_IJRME\|Higgins and Katsipataki (2016)]]（引 Polanin et al., 2016） | 教育与心理学领域[[Meta-analysis\|元分析]]中的已发表与未发表研究比较 | 二阶综述与发表偏倚幅度汇总 | 已发表研究与未发表研究[[Effect Size\|效应量]]差值 | 已发表与未发表研究之间的典型发表偏倚约为 $0.18$ | $95\% \text{ CI } [0.10, 0.25]$ | 提示未经未发表文献检索或偏倚校正的公开文献综合可能系统性高估干预成效（p. 240） |
 
 ---
 
@@ -251,3 +252,4 @@ updated: 2026-12-08
 > - [[Argument_Cowen_2019_ERE|Cowen (2019)]] — 指出常规显著性检验下 1/20 的假阳性无偏估计会借发表偏倚存留于文献，且 RCT 与系统综述仍受研究者假设与对照组选择偏倚影响。
 > - [[Argument_Hattie_Hamilton_2018_Corwin|Hattie and Hamilton (2018)]] — 指出期刊偏好显著正向结果导致教育元分析易产生假阳性，主张建立研究预注册库并以 $d > 0.40$ 过滤噪声（pp. 47–48）。
 > - [[Argument_Hattie_Hamilton_2020_AsGoodAsGold|Hattie and Hamilton (2020a)]] — 承认文件抽屉问题是《[[Visible Learning|可见的学习]]》将显著门槛设在 $d > 0.40$ 以过滤假阳性的重要原因，并呼吁建立类似医学界的全球教育研究预注册库（p. 18）。
+> - [[Argument_Higgins_2016_IJRME|Higgins and Katsipataki (2016)]] — 援引 Polanin et al. (2016) 指出教育与心理学元分析中已发表与未发表研究的典型发表偏倚约为 0.18（95% CI 0.10–0.25），说明文件抽屉问题会推高公开综合效应量（p. 240）。

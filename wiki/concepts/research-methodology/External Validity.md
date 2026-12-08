@@ -84,7 +84,7 @@ related_persons:
   - "[[Egon G. Guba]]"
 status: active
 created: 2026-05-31
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 ---
@@ -179,6 +179,9 @@ updated: 2026-12-08
 > [!claim] [[Nick Cowen|Cowen, N.]]
 > **脱离因果机制理论时，元分析仍受制于[[Convenience Sampling|便利抽样]]与归纳谬误** 考恩援引迪顿与卡特赖特（Deaton & Cartwright, 2018）指出，即便汇总大量高质量 RCT，元分析在缺乏干预作用机制理论时依然无法解决外部效度难题：一方面潜在影响因素组合无限，另一方面能够配合长期随机试验的学校往往具备特定资源与信任基础，构成便利样本而非随机样本（Fortin et al., 2006），使推广失利时难以区分执行走样还是干预失效。[[Argument_Cowen_2019_ERE|(Cowen, 2019)]]
 
+> [!claim] [[Argument_Higgins_2016_IJRME|Higgins and Katsipataki (2016)]]
+> **教育外部效度困境与“过去有效”的概率界定** 针对美国 [[What Works Clearinghouse|WWC]] 依托底层研究内部效度作出的较强外部效度宣称，[[Steve Higgins|希金斯]]与卡齐帕塔基援引布拉赫特和格拉斯（Bracht & Glass, 1968）及重复研究匮乏的实证（Ahn et al., 2012）指出，教育领域的外部效度历来困难。由于历史证据依赖当时常规教学反事实（Lemons et al., 2014）与特定实例化条件（Bassey, 2001），比较性元分析只适合界定为反映过去有效经验的概率指南，由学校对照本校常规做法与因果路径（Cartwright & Hardie, 2012）审慎转化。[[Argument_Higgins_2016_IJRME|(Higgins & Katsipataki, 2016)]]
+
 ---
 
 > [!concept-proposition] 命题五｜质性可迁移性依赖情境厚描述而非去情境化的统计推断指标
@@ -245,3 +248,4 @@ updated: 2026-12-08
 > - [[Argument_Cowen_2015_CHESS|Cowen et al. (2015)]] — 依托三阶段因果外推与支持因素框架，阐明随机对照试验均值外推至新学校须结合因果机制与本地生源分布（pp. 5–6, 12–13）。
 > - [[Argument_Cowen_2019_ERE|Cowen (2019)]] — 综合卡特赖特与迪顿因果推论批判，论证脱离机制理论时 RCT 与元分析均无法克服便利抽样偏倚与归纳外推谬误。
 > - [[Argument_Wiliam_2019_ERE|Wiliam (2019)]] — 以田纳西 STAR 项目与加州 1996 年全州缩班政策对比，揭示选校偏倚、随机化破坏与师资质量稀释对外推效度的制约。
+> - [[Argument_Higgins_2016_IJRME|Higgins and Katsipataki (2016)]] — 对比美国 WWC 外部效度宣称与英国 EEF 工具包“过去有效”定位，指出教育缺乏重复研究与反事实演变限制直接外推。

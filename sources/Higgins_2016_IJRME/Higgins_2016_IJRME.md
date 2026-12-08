@@ -1,6 +1,7 @@
 ---
 citation: "Higgins, S., & Katsipataki, M. (2016). Communicating comparative findings from meta-analysis in educational research: Some examples and suggestions. International Journal of Research & Method in Education, 39(3), 237–254. https://doi.org/10.1080/1743727X.2016.1166486"
-extracted_to: []
+extracted_to:
+  - "[[Argument_Higgins_2016_IJRME]]"
 processed_date: 2026-12-08
 ---
 

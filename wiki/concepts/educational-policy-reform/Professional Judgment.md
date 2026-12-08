@@ -146,7 +146,7 @@ related_instruments:
 confidence: high
 status: completed
 created: 2026-05-03
-updated: 2026-12-07
+updated: 2026-12-09
 ---
 
 ---
@@ -248,6 +248,9 @@ updated: 2026-12-07
 
 > [!claim] Brügelmann
 > **统计均值的举证责任属性与临床决策三要素平衡** 汉斯·布吕格尔曼（Hans Brügelmann）在审读[[John Hattie|哈蒂]][[Meta-meta-analysis|二阶元分析]]时强调，从大样本均值直接推导个案操作禁令在认识论上违背了教育实践的情境特异性。借用[[Andreas Helmke|安德烈亚斯·赫尔姆克]]提出的“均值陷阱”概念，布吕格尔曼指出大样本统计成果至多提供一种专业举证参考（Beweislast），即要求教师在选择差异化方案时给出情境化合理解释，绝不能充当剥夺一线教学探索的刚性行政指令。重溯戴维·萨克特（Sackett et al., 2000）关于[[Evidence-Based Medicine|循证医学]]的经典原则，现场权衡与决策的主体始终是一线实践者，其临床专业专长（Clinical Expertise）与患者个体价值在地位上与外部科研证据平起平坐。结合劳伦斯·斯滕豪斯（Stenhouse, 1975）的“[[Teacher-as-Researcher|教师即研究者]]”构想，教师必须将外部研究假说置于本土复杂课堂中开展反思性检验，培育一线情境下的感知与解读胜任力（Wahrnehmungs- und Deutungskompetenz vor Ort），将微观个案经验确立为裁决宏观理论的终极试金石。[[Argument_Brugelmann_2014_LocalPractice|(Brügelmann, 2014, pp. 40, 45–47)]]
+
+> [!claim] [[Argument_Higgins_2016_IJRME|Higgins and Katsipataki (2016)]]
+> **比较性元分析的概率图谱与校本主动探究责任** 跨元分析综合汇总的是历史反事实对照下过去有效的平均表现，用于帮学校识别持续见效的高胜算选项与平均偏低的低胜算选项。由于聚合过程呈现的是均值、难以展现各情境的波动幅度与成因，信息迁移至新学校只代表成功概率；解读与应用始终需要实践者凭借专业判断开展校本主动探究、质疑并检验具体发现，从而主动承担策略落地的专业责任，回应[[Gert Biesta|比斯塔]]关于循证研究挤压民主决策参与的批评。[[Argument_Higgins_2016_IJRME|(Higgins & Katsipataki, 2016)]]
 
 ---
 
@@ -451,3 +454,4 @@ updated: 2026-12-07
 > - [[Argument_Brugelmann_2014_LocalPractice|Brügelmann (2014)]] — 重溯循证医学临床专长、最佳证据与患者价值三维对等平衡模型，确立大样本统计指标仅能充当专业举证责任而非一刀切行政禁令，倡导确立教师即研究者与微观个案检验的实践探究主体地位（pp. 40, 45–47）。
 > - [[Argument_Cowen_2015_CHESS|Cowen et al. (2015)]] — 基于英格兰 12 校 22 位教师访谈，论证循证政策无法化约为标准操作指令，依赖教师结合本地校情与因果机制行使专业判断（pp. 10, 18–25, 35–36）。
 > - [[Argument_McKnight_2020_Discourse|McKnight and Whitburn (2020)]] — 揭示 VL 以逐字脚本化培训（禁止分享课堂故事）与多平台资本主义抽离教师智慧，以外部顺从取代民主专业判断（pp. 37–39）。
+> - [[Argument_Higgins_2016_IJRME|Higgins and Katsipataki (2016)]] — 论证工具包比较性元分析仅提供过去有效的概率指南，须依托教师专业判断与校本主动探究检验落地成效，回应民主参与质疑。

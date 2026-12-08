@@ -1706,7 +1706,8 @@
       "doi": "https://doi.org/10.3102/0034654312458162",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Higgins_2016_IJRME.md"
+        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Higgins_2016_IJRME.md",
+        "wiki/concepts/research-methodology/External Validity.md"
       ],
       "title": "A Review of Meta-Analyses in Education: Methodological Strengths and Weaknesses"
     },
@@ -9675,7 +9676,8 @@
       "doi": "https://doi.org/10.1080/03054980123773",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Higgins_2016_IJRME.md"
+        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Higgins_2016_IJRME.md",
+        "wiki/concepts/research-methodology/External Validity.md"
       ],
       "title": "A Solution to the Problem of Generalisation in Educational Research: Fuzzy Prediction"
     },
@@ -15857,6 +15859,8 @@
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch10.md",
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Higgins_2016_IJRME.md",
+        "wiki/concepts/research-methodology/Counterfactual.md",
+        "wiki/concepts/research-methodology/External Validity.md",
         "wiki/concepts/research-methodology/Threats to External Validity.md",
         "wiki/concepts/research-methodology/Threats to Internal Validity.md"
       ],
@@ -21184,6 +21188,7 @@
         "wiki/arguments/reports-policy-documents/Argument_Cowen_2015_CHESS.md",
         "wiki/concepts/educational-policy-reform/Evidence-Based Education.md",
         "wiki/concepts/educational-policy-reform/Programme Fidelity vs Adaptation.md",
+        "wiki/concepts/research-methodology/External Validity.md",
         "wiki/facts/us/California Class Size Reduction 1996.md",
         "wiki/methods/mixed/Improvement Science.md",
         "wiki/methods/quantitative/Black Box RCTs.md",
@@ -58789,7 +58794,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Higgins_2016_IJRME.md",
-        "wiki/arguments/journal-articles/Review of Education/Argument_Higgins_2016_ROE.md"
+        "wiki/arguments/journal-articles/Review of Education/Argument_Higgins_2016_ROE.md",
+        "wiki/concepts/research-methodology/Unit of Analysis.md"
       ],
       "title": "The Appropriateness of Asymmetry Tests for Publication Bias in Meta-Analyses: A Large Survey"
     },
@@ -72971,7 +72977,9 @@
       "doi": "https://doi.org/10.3102/0013189X14539189",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Higgins_2016_IJRME.md"
+        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Higgins_2016_IJRME.md",
+        "wiki/concepts/research-methodology/Counterfactual.md",
+        "wiki/concepts/research-methodology/External Validity.md"
       ],
       "title": "Evidence-Based Practices in a Changing World: Reconsidering the Counterfactual in Education Research"
     },
@@ -75042,6 +75050,8 @@
       "seen_in": [
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Higgins_2016_IJRME.md",
         "wiki/arguments/journal-articles/Review of Education/Argument_Higgins_2016_ROE.md",
+        "wiki/concepts/research-methodology/Research Question.md",
+        "wiki/concepts/research-methodology/Unit of Analysis.md",
         "wiki/methods/quantitative/Meta-meta-analysis.md"
       ],
       "title": "Practical Meta-Analysis"
@@ -97613,7 +97623,8 @@
       "seen_in": [
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Higgins_2016_IJRME.md",
         "wiki/arguments/journal-articles/International Review of Theoretical Psychologies/Argument_Nielsen_2021_IRTP.md",
-        "wiki/arguments/journal-articles/Journal of Research on Educational Effectiveness/Argument_Wolf_2020_JREE.md"
+        "wiki/arguments/journal-articles/Journal of Research on Educational Effectiveness/Argument_Wolf_2020_JREE.md",
+        "wiki/concepts/research-methodology/Publication Bias.md"
       ],
       "title": "Estimating the Difference Between Published and Unpublished Effect Sizes: A Meta-Review"
     },
