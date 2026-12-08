@@ -59,7 +59,7 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-06-08'
-updated: 2026-12-05
+updated: 2026-12-08
 ---
 
 > [!def] Moderator Analysis
@@ -79,7 +79,7 @@ updated: 2026-12-05
 ---
 
 > [!method-position] [[Epistemology|认识论]]与方法定位
-> - **知识观** 承认社会与教育干预嵌在多重情境与普遍[[Interaction Effect|交互作用]]构成的多层因果网络中（Berliner, 2002）；反对追寻脱离语境的单一“真实效应量”，主张将平均效应量作为考察条件变异的探索性起点（[[Argument_Pant_2014_VisibleEvidence|Pant, 2014, pp. 135–138, 145]]）。
+> - **知识观** 承认社会与教育干预嵌在多重情境与普遍[[Interaction Effect|交互作用]]构成的多层因果网络中（[[Argument_Berliner_2002_ER|Berliner, 2002]]）；反对追寻脱离语境的单一“真实效应量”，主张将平均效应量作为考察条件变异的探索性起点（[[Argument_Pant_2014_VisibleEvidence|Pant, 2014, pp. 135–138, 145]]）。
 > - **研究者判断** 候选调节变量的理论遴选、编码口径界定（如测验类型、实施时长、对照基线）、亚组切分方式及亚组对比模型选择高度依赖研究者的领域理论判断。
 > - **有效性标准** 研究间异质性是否经统计检验确证存在、调节模型是否具备足够样本统计功效，以及调节发现能否经受高水平多变量或[[Hierarchical Linear Model|多层线性模型]]单篇研究的交叉验证（[[Argument_Higgins_2016_ROE|Higgins, 2016, p. 38]]; [[Argument_Pant_2014_VisibleEvidence|Pant, 2014, p. 139]]）。
 > - **不声称回答的问题** 调节分析本质上检视的是研究特征与效应量之间的观察性相关，不能自动等同于调节变量自身的[[Random Assignment|随机化]]因果效应，常面临多个研究特征彼此共线混淆的限制。
@@ -103,7 +103,7 @@ updated: 2026-12-05
 > [!method-fit] 适用判断
 > - **适合使用**
 >   - 当[[Meta-analysis|元分析]]发现研究间存在实质性[[Heterogeneity|异质性]]、需要辨明“在何种条件下效果更好”时；例如针对语音教学的三项元分析分别得出 $0.41$、$0.27$ 与 $0.30$ 的汇总效应量，分歧主要源自对起始年龄以及综合语音与分析语音对比等调节变量的不同发现（[[Argument_Higgins_2016_ROE|Higgins, 2016, p. 32]]）。
->   - 在具备多重背景因素、普遍交互作用与短半衰期的教育研究中（Berliner, 2002），将调节分析作为探讨实施边界条件和打破什么有效单一处方迷思的探索性起点（[[Argument_Pant_2014_VisibleEvidence|Pant, 2014, pp. 135–138, 144–145]]）。
+>   - 在具备多重背景因素、普遍交互作用与短半衰期的教育研究中（[[Argument_Berliner_2002_ER|Berliner, 2002]]），将调节分析作为探讨实施边界条件和打破什么有效单一处方迷思的探索性起点（[[Argument_Pant_2014_VisibleEvidence|Pant, 2014, pp. 135–138, 144–145]]）。
 >   - Hattie (2015) 亦主张元分析的价值在于迫使教育者追问哪些年龄、学段、文化、先前成绩与结果测量类型会改变效应量，有别于停留在单一总均值上（[[Argument_Higgins_2016_ROE|Higgins, 2016, p. 42]]）。
 > - **谨慎使用**
 >   - 纳入研究数量偏少（统计功效不足）或原始研究报告调节特征缺失严重时（Valentine et al., 2010；[[Argument_Higgins_2016_ROE|Higgins, 2016, p. 38]]）。
@@ -140,3 +140,4 @@ updated: 2026-12-05
 > - [[Argument_Pant_2014_VisibleEvidence|Pant (2014)]] — 确立高异质性下开展调节分析的必要性，批判《可见的学习》在二阶层面跳过元分析间调节与年代检验（pp. 138–145）。
 > - [[Argument_Park_2026_TSC|Park et al. (2026)]] — 在三水平元分析中通过元回归检验测量类型、学段、年龄、地区与发表年份对[[Creativity|创造力]]与[[Critical Thinking|批判性思维]]相关的调节作用。
 > - [[Argument_Cartiff_2021_JEP|Cartiff et al. (2021)]] — 运用 [[Cochran's Q Test|Q 检验]]比较[[Framework for Teaching|教学框架]]、理论模型、[[Measurement Alignment|测量对齐]]程度与学段对[[Epistemic Cognition|认识论认知]]干预效应的调节差异。
+> - [[Argument_Hattie_Hamilton_2018_Corwin|Hattie and Hamilton (2018)]] — 强调元分析须引入调节变量检验跨年龄、学科与国别差异，并在效应量存在实质性离散时深入检索调节变量以提高分析精度（pp. 45–47）。

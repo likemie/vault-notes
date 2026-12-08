@@ -1,6 +1,10 @@
 {
   "recentFiles": [
     {
+      "basename": "Goldilocks Principle",
+      "path": "wiki/concepts/instruction-pedagogy/Goldilocks Principle.md"
+    },
+    {
       "basename": "Argument_Hattie_Hamilton_2020_Corwin",
       "path": "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md"
     },
@@ -195,10 +199,6 @@
     {
       "basename": "Argument_Terhart_2018_AllgemeineDidaktik",
       "path": "wiki/arguments/books/Benner(Ed.)_2018_Klinkhardt/Argument_Terhart_2018_AllgemeineDidaktik.md"
-    },
-    {
-      "basename": "Argument_Zhang_2022_EPR",
-      "path": "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Zhang_2022_EPR.md"
     }
   ],
   "omittedPaths": [],
