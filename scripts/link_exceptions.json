@@ -2685,6 +2685,10 @@
     {
       "sentence": "*We suggest that comparative meta-analysis has an important role to play in educational research; providing information to inform the field, not about ‘what works’ but as a summary of ‘what has worked’.",
       "target": "wiki/concepts/sociology-of-education/Champ.md"
+    },
+    {
+      "sentence": "在共同人群与结果测量基准下横向比较多个元分析，区分元分析过程研究与实质性主题综合，为缺乏直接头对头试验的策略提供相对成效基准。",
+      "target": "wiki/methods/qualitative/Thematic Synthesis.md"
     }
   ]
 }

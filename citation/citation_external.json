@@ -8002,8 +8002,6 @@
     "Education Cannot Compensate for Society, 1970": "Education Cannot Compensate for Society, 1970",
     "Education Datalab (2019)": "Education Datalab, 2019",
     "Education Datalab, 2019": "Education Datalab, 2019",
-    "Education Endowment Foundation (2019)": "Education Endowment Foundation, 2019",
-    "Education Endowment Foundation, 2019": "Education Endowment Foundation, 2019",
     "Education Media Centre (2013)": "Education Media Centre, 2013",
     "Education Media Centre, 2013": "Education Media Centre, 2013",
     "Education Scotland & The Wood Foundation (2022)": "Education Scotland & The Wood Foundation, 2022",
@@ -29152,8 +29150,6 @@
     "Wakefield et al. (1998)": "Wakefield et al., 1998",
     "Wakefield et al., 1998": "Wakefield et al., 1998",
     "Wakefield, 1961": "Wakefield, 1961",
-    "Walberg & Hattie (1987)": "Walberg & Hattie, 1987",
-    "Walberg & Hattie, 1987": "Walberg & Hattie, 1987",
     "Walberg (1982)": "Walberg, 1982",
     "Walberg (1984)": "Walberg, 1984",
     "Walberg (2010)": "Walberg, 2010",
@@ -91084,21 +91080,6 @@
       ],
       "title": ""
     },
-    "Education Endowment Foundation, 2019": {
-      "aliases": [
-        "Education Endowment Foundation, 2019",
-        "Education Endowment Foundation (2019)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Education Endowment Foundation, 2019"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/instruments/checklists/EEF Padlock Security Rating.md"
-      ],
-      "title": ""
-    },
     "Education Media Centre, 2013": {
       "aliases": [
         "Education Media Centre, 2013",
@@ -112312,7 +112293,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Review of Education/Argument_Higgins_2016_ROE.md",
-        "wiki/methods/qualitative/Comparative Meta-synthesis.md",
         "wiki/methods/quantitative/Meta-meta-analysis.md"
       ],
       "title": ""
@@ -120628,7 +120608,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Review of Education/Argument_Higgins_2016_ROE.md",
-        "wiki/methods/qualitative/Comparative Meta-synthesis.md",
         "wiki/methods/quantitative/Meta-meta-analysis.md",
         "wiki/persons/new-zealand/John Hattie.md",
         "wiki/theories/learning-science-cognitive-science/Walberg's Educational Productivity Model.md"
@@ -120703,7 +120682,6 @@
         "wiki/concepts/instruction-pedagogy/Peer-Supported Learning.md",
         "wiki/concepts/learning-science-cognitive-science/Learning Styles.md",
         "wiki/concepts/teacher-education/Teacher Knowledge Base.md",
-        "wiki/methods/qualitative/Comparative Meta-synthesis.md",
         "wiki/persons/china/Alan C. K. Cheung.md",
         "wiki/persons/us/John Dewey.md"
       ],
@@ -129705,8 +129683,7 @@
       "seen_in": [
         "wiki/concepts/instruction-pedagogy/Individualised Instruction.md",
         "wiki/concepts/instruction-pedagogy/Student-Teacher Relationship.md",
-        "wiki/facts/global/PISA.md",
-        "wiki/methods/qualitative/Comparative Meta-synthesis.md"
+        "wiki/facts/global/PISA.md"
       ],
       "title": ""
     },
@@ -166457,7 +166434,6 @@
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Higgins_2016_IJRME.md",
         "wiki/arguments/journal-articles/Journal of Education Policy/Argument_Simpson_2017_JEdPolicy.md",
         "wiki/arguments/journal-articles/Review of Education/Argument_Higgins_2016_ROE.md",
-        "wiki/methods/qualitative/Comparative Meta-synthesis.md",
         "wiki/methods/quantitative/Meta-meta-analysis.md"
       ],
       "title": "A theory-based meta-analysis of research on instruction"
@@ -213534,7 +213510,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Higgins_2016_IJRME.md"
+        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Higgins_2016_IJRME.md",
+        "wiki/methods/quantitative/Pre-test and Post-test.md"
       ],
       "title": "How Much Difference Does it Make? Notes on Understanding, using, and Calculating Effect Sizes for Schools"
     },
@@ -246269,21 +246246,6 @@
       ],
       "title": ""
     },
-    "Walberg & Hattie, 1987": {
-      "aliases": [
-        "Walberg & Hattie, 1987",
-        "Walberg & Hattie (1987)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Walberg & Hattie, 1987"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/methods/qualitative/Comparative Meta-synthesis.md"
-      ],
-      "title": ""
-    },
     "Walberg, 1982": {
       "aliases": [
         "Walberg, 1982",
@@ -255402,6 +255364,7 @@
         "wiki/concepts/research-methodology/Model Dependency.md",
         "wiki/concepts/research-methodology/Preregistration.md",
         "wiki/facts/uk/National Pupil Database.md",
+        "wiki/methods/quantitative/Effect Size Conversion.md",
         "wiki/methods/quantitative/Generalized Estimating Equations.md",
         "wiki/methods/quantitative/Hierarchical Linear Model.md",
         "wiki/methods/quantitative/Ordinary Least Squares.md",

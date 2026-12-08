@@ -62,7 +62,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-08-24
-updated: 2026-11-11
+updated: 2026-12-09
 ---
 
 ---
@@ -80,6 +80,20 @@ updated: 2026-11-11
 > 为了在统一尺度上进行元分析聚合，所有提取的一阶效应量均统一转换为皮尔逊相关系数 $r$，并进一步通过费舍尔 $z$ 变换实现方差稳定化与正态化。[[Argument_Runco_2026_CRJ\|(Runco et al., 2026, p. 5)]]
 >
 > *All effect sizes were converted to Pearson’s r to maintain consistency across studies... and Fisher’s z transformation was applied to normalize the distribution.*
+
+---
+
+> [!method-position] [[Epistemology|认识论]]与方法定位
+> - **知识观** 将不同研究设计与测量工具报告的统计量视为同一潜在效应维度在不同量纲上的投影，通过严密的分布假定与代数变换建立跨研究可通约的量化基准。
+> - **研究者角色** 承担统计口径审定与公式匹配职责，需核查原始文献报告的变异指标（SD 与 SE）、组间与组内设计差异及样本分配平衡度，防止机械套用换算公式造成量级失真或排序颠倒。
+> - **有效性标准** 分布假定满足度（正态性与方差齐性）、小样本无偏性、方差稳定化精度以及与原始研究设计逻辑的一致性。
+> - **不声称回答的问题** 数学换算本身无法将横向相关性转化为因果干预效应，也无法消除原始研究在构念定义、测量敏感度或对照基线上的实质差异。
+
+> [!method-stack] 方法层级
+> - **上位方法** [[Meta-analysis]]、[[Meta-meta-analysis]]与定量[[Research Synthesis|研究综合]]。
+> - **前置步骤** 原始统计量提取（均值、标准差、样本量、$t$/$F$/$\chi^2$ 值、比值比等）与研究设计类型核查（组间对照 vs 组内前后测 vs 相关研究）。
+> - **核心变换** Cohen's $d$ 至 Hedges' $g$ 小样本校正、$d$ 与 $r$ 双向方差分解换算、Logit 尺度 $OR \to d$ 变换、Fisher's $z$ 方差稳定化变换及面向实践传播的[[Common Language Effect Size|普通语言效应量]]（CLES）或[[Months of Progress|额外学习月数]]转译。
+> - **下游应用** [[Inverse-Variance Weighting|逆方差加权]]聚合、[[Robust Variance Estimation|稳健方差估计]]（RVE）与[[Meta-regression|元回归]]调节分析。
 
 ---
 
@@ -220,8 +234,8 @@ updated: 2026-11-11
 > 2. **[[Jacob Cohen|雅各布·科恩]]（Jacob Cohen）的 Cohen's $d$** 假定两组总体方差齐性（$\sigma_1^2 = \sigma_2^2$），采用合并加权标准差 $S_{\text{pooled}}$ 作为除数，充分利用了两组样本信息以提高估计精度。
 > 3. **拉里·赫奇斯（Larry Hedges）的 Hedges' $g$** 在 Cohen's $d$ 基础上引入伽马函数近似纠偏因子 $J(df) \approx 1 - \frac{3}{4(n_1+n_2)-9}$，消除了小样本条件下的正向高估偏倚。
 >
-> **方法学失范与警示案例**
-> [[Argument_Wecker_2016_ZfE|Wecker et al. (2016, pp. 26–27)]] 指出，未经核算与转换直接混用三者属于严重的分析失范。例如在[[Concept Mapping|概念图]]（Concept Mapping）元分析中，Nesbit and Adesope (2006) 汇报的是以对照组标准差作除数的 Glass' $\Delta$，而 Horton et al. (1993) 汇报的是以合并标准差作除数的 Cohen's $d$；二者除数口径差异悬殊，[[John Hattie|哈蒂]]在《[[Visible Learning|可见的学习]]》中未做任何标准化转换便直接混入同一数据池求均值，违背了计量统计的[[Commensuration|通约]]性公理。
+> **方法学失范与实证对照**
+> [[Argument_Wecker_2016_ZfE|Wecker et al. (2016, pp. 26–27)]] 指出，未经核算与转换直接混用三者属于严重的分析失范。例如在[[Concept Mapping|概念图]]（Concept Mapping）元分析中，Nesbit and Adesope (2006) 汇报的是以对照组标准差作除数的 Glass' $\Delta$，而 Horton et al. (1993) 汇报的是以合并标准差作除数的 Cohen's $d$；二者除数口径差异悬殊，[[John Hattie|哈蒂]]在《[[Visible Learning|可见的学习]]》中未做任何标准化转换便直接混入同一数据池求均值，违背了计量统计的[[Commensuration|通约]]性公理。不过在教育试验实践中，Xiao et al. (2016) 的实测比较表明 Hedges' $g$、Cohen's $d$ 与 Glass' $\Delta$ 的估计差异通常非常微小（引自 [[Argument_Higgins_2016_IJRME|Higgins & Katsipataki, 2016, p. 247]]），但跨研究综合仍须披露分母口径以防方差齐性严重违背时的局部偏差。
 
 ---
 
@@ -367,25 +381,33 @@ updated: 2026-11-11
 
 ---
 
-> [!warning] 局限与方法学边界
-> 1. **总体分布形态假设限制** $d$ 与 $r$ 的数学转换基于两组数据服从正态分布且方差齐性的假定；若原始数据存在极端偏态或[[Floor and Ceiling Effects|天花板效应]]，转换后关联系数可能产生失真。
-> 2. **人工二分[[Variable|变量]]导致的衰减偏倚** 将原本连续的变量人为划分为二分类（如高低分组）计算 $d$ 再转为 $r$ 时，会系统性低估真实的相关强度（需运用连续校正公式进行矫正）。
-> 3. **群聚依赖效应（Clustering Dependency）** 若单项研究报告多个非独立[[Effect Size|效应量]]，直接进行公式转换会造成抽样方差低估，必须结合[[Robust Variance Estimation|稳健方差估计]]（RVE）进行协方差修正。
-> 4. **分母除数混淆与伪[[Standard Error|标准误]]滥用风险** 必须严格审查[[Primary and Secondary Documents|原始文献]]汇报的离散量是标准差（SD）还是均值标准误（SE），防止除数混淆引发 $\sqrt{n}$ 倍量级灾难；严禁直接拿效应量跨研究离散度 $\text{SD}_d / \sqrt{k}$ 拼凑伪标准误。[[Argument_Wecker_2016_ZfE|(Wecker et al., 2016, p. 27)]]
-> 5. **测度分母不可直接[[Commensuration|通约]]风险** Glass' $\Delta$、Cohen's $d$ 与 Hedges' $g$ 具有不同的分母假设，在未统一转换前直接混入同一池求平均属于范畴通约失范。[[Argument_Wecker_2016_ZfE|(Wecker et al., 2016, p. 26)]]
-> 6. **换算公式选择依赖与排序颠倒风险** 均值差效应量换算高度依赖具体的[[Covariate Adjustment|协变量控制]]与标准差选择模型。在受控数值实验中，针对同一组多条件实证数据，选择不同的合法换算公式不仅会导致数值巨幅波动，甚至会诱发排名的完全颠倒（如从严格递增逆转为严格递减）。研究者不得在未检验公式适用边界的前提下进行跨研究排序。[[Argument_Bergeron_2017_MJE|(Bergeron & Rivard, 2017, p. 242)]]
+> [!method-fit] 适用判断
+> - **适合使用** [[Meta-analysis|元分析]]与[[Meta-meta-analysis|二阶元分析]]需要整合报告不同统计指标（均值差、相关系数、比值比）的同构实证研究，并在统一量尺上计算加权合并效应量；或需将标准化均值差转译为普通语言效应量（CLES）与[[Months of Progress|额外学习月数]]以服务学校实践传播（[[Argument_Runco_2026_CRJ|Runco et al., 2026, p. 5]]；[[Argument_Higgins_2016_IJRME|Higgins & Katsipataki, 2016, pp. 246–247]]）。
+> - **谨慎使用** 两组样本量严重失衡（须代入实际平衡常数 $a$）、样本量极小（需用 Hedges' $g$ 或 Hotelling 修正）或原始分布偏态显著的情境；将效应量进一步折算为额外学习月数时，须明示高年级段年度标准差收窄与精度损耗边界（[[Argument_Higgins_2016_IJRME|Higgins & Katsipataki, 2016, p. 247]]）。
+> - **不适合使用** 将横向[[Correlational Research|相关性研究]]、组内前后测设计与独立组间实验的换算结果未经区分地混入同一效应量池排序，或在未核查 SD 与 SE 口径的情况下直接套用公式（[[Argument_Wecker_2016_ZfE|Wecker et al., 2016, pp. 26–27]]；[[Argument_Bergeron_2017_MJE|Bergeron & Rivard, 2017, pp. 242–245]]）。
 
 ---
 
-> [!entry-map] 条目关联
+> [!method-limits] 方法局限
+> - **总体分布形态假设限制** $d$ 与 $r$ 的数学转换基于两组数据服从正态分布且方差齐性的假定；若原始数据存在极端偏态或[[Floor and Ceiling Effects|天花板效应]]，转换后关联系数可能产生失真。
+> - **人工二分[[Variable|变量]]导致的衰减偏倚** 将原本连续的变量人为划分为二分类（如高低分组）计算 $d$ 再转为 $r$ 时，会系统性低估真实的相关强度（需运用连续校正公式进行矫正）。
+> - **群聚依赖效应（Clustering Dependency）** 若单项研究报告多个非独立[[Effect Size|效应量]]，直接进行公式转换会造成抽样方差低估，必须结合[[Robust Variance Estimation|稳健方差估计]]（RVE）进行协方差修正。
+> - **分母除数混淆与伪[[Standard Error|标准误]]滥用风险** 必须严格审查[[Primary and Secondary Documents|原始文献]]汇报的离散量是标准差（SD）还是均值标准误（SE），防止除数混淆引发 $\sqrt{n}$ 倍量级灾难；严禁直接拿效应量跨研究离散度 $\text{SD}_d / \sqrt{k}$ 拼凑伪标准误。[[Argument_Wecker_2016_ZfE|(Wecker et al., 2016, p. 27)]]
+> - **测度分母不可直接[[Commensuration|通约]]风险** Glass' $\Delta$、Cohen's $d$ 与 Hedges' $g$ 具有不同的分母假设，在未统一转换前直接混入同一池求平均属于范畴通约失范。[[Argument_Wecker_2016_ZfE|(Wecker et al., 2016, p. 26)]]
+> - **换算公式选择依赖与排序颠倒风险** 均值差效应量换算高度依赖具体的[[Covariate Adjustment|协变量控制]]与标准差选择模型。在受控数值实验中，针对同一组多条件实证数据，选择不同的合法换算公式不仅会导致数值巨幅波动，甚至会诱发排名的完全颠倒（如从严格递增逆转为严格递减）。研究者不得在未检验公式适用边界的前提下进行跨研究排序。[[Argument_Bergeron_2017_MJE|(Bergeron & Rivard, 2017, p. 242)]]
+
+---
+
+> [!entry-map] 相关理论与方法
 >
-> | 条目 | 类型 | 关联方向 | 说明 |
-> |:-----|:-----|:---------|:-----|
-> | [[Effect Size]] | 概念 | 上位概念 | 效应量转换是实现效应量跨设计比较的基础计算工具。 |
-> | [[Common Language Effect Size]] | 方法 | 概率化衍生 | 将连续均值差效应量 $d$ 映射为二元随机抽样胜率的非标准化表达，在违背正态假定或极端效应下存在概率崩溃风险。 |
-> | [[Meta-analysis]] | 方法 | 应用场景 | 元分析依赖效应量转换构建统一的数据矩阵。 |
-> | [[Robust Variance Estimation]] | 方法 | 统计进阶 | 效应量转换后常需结合 RVE 校正依赖数据的方差结构。 |
-> | [[Category Mistake]] | 概念 | 方法学批判 | 未作标准化转换直接混用异质分母测度构成范畴[[Commensuration\|通约]]失范。 |
+> | 条目 | 类型 | 关系 |
+> |:-----|:-----|:-----|
+> | [[Effect Size]] | 上位方法 | 效应量转换是实现效应量跨设计比较的基础计算工具。 |
+> | [[Common Language Effect Size]] | 衍生表达 | 将连续均值差效应量 $d$ 映射为二元随机抽样胜率的概率化表达，在违背正态假定或极端效应下存在概率崩溃风险。 |
+> | [[Months of Progress]] | 实践转译 | 英国 EEF 工具包将标准化均值差按低龄保守基准换算为学年内额外学习月数的传播量尺。 |
+> | [[Meta-analysis]] | 应用场景 | 元分析依赖效应量转换构建统一的数据矩阵。 |
+> | [[Robust Variance Estimation]] | 统计进阶 | 效应量转换后常需结合 RVE 校正依赖数据的方差结构。 |
+> | [[Category Mistake]] | 方法学批判 | 未作标准化转换直接混用异质分母测度构成范畴[[Commensuration\|通约]]失范。 |
 
 ---
 
@@ -393,3 +415,4 @@ updated: 2026-11-11
 > - [[Argument_Runco_2026_CRJ|Runco et al. (2026)]] — 在[[Creativity|创造力]][[Meta-meta-analysis|二阶元分析]]中将 164 个一阶效应量统一转换为 $r$ 并行 Fisher's $z$ 变换。
 > - [[Argument_Wecker_2016_ZfE|Wecker et al. (2016)]] — 系统揭示[[Standard Error|标准误]]当作标准差导致效应量虚增十倍、三大均值差测度混用以及伪标准误拼凑失范等典型灾难案例。
 > - [[Argument_Bergeron_2017_MJE|Bergeron and Rivard (2017)]] — 揭示 CLES 负概率失范，并以数值实验证实 $r \to d$ 极值爆炸及三类公式导致完全矛盾排名。
+> - [[Argument_Higgins_2016_IJRME|Higgins and Katsipataki (2016)]] — 详述 EEF 工具包将标准化均值差保守换算为 0–12 个月额外学习进展的依据，并指出教育试验中 $g$、$d$ 与 $\Delta$ 差异微小（pp. 246–247）。

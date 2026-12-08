@@ -137,7 +137,7 @@ related_instruments:
 confidence: high
 status: active
 created: '2026-05-01'
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 ---
@@ -331,3 +331,4 @@ updated: 2026-12-08
 > - [[Argument_Wiliam_2019_ERE|Wiliam (2019)]] — 指出 Hattie (2009) $d=0.40$ 门槛混淆毛效应与净效应，并以 READY4K! 证明低成本小效应同样具备政策价值。
 > - [[Argument_Hattie_Hamilton_2018_Corwin|Hattie and Hamilton (2018)]] — 将科恩 $d$ 值界定为跨测验工具的通用翻译器，指出单组前后测与实验—对照两种计算口径的解释差异及原始测验信度约束（pp. 43–45）。
 > - [[Argument_Hattie_Hamilton_2020_AsGoodAsGold|Hattie and Hamilton (2020a)]] — 在评估教育干预时以 $d > 0.40$ 作为过滤发表偏倚低值假阳性的门槛，同时指出单一均值会掩盖效应离散度与“何地、何时、如何起效”的调节线索（p. 18）。
+> - [[Argument_Higgins_2016_IJRME|Higgins and Katsipataki (2016)]] — 阐释效应量保守折算为额外学习月数的转译逻辑，并剖析年龄衰减、测验敏感度、设计聚类与规模化缩水四类效应量失真来源（pp. 245–248）。

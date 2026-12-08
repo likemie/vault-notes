@@ -53,7 +53,7 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-05-05'
-updated: 2026-12-07
+updated: 2026-12-09
 ---
 
 ---
@@ -145,3 +145,4 @@ updated: 2026-12-07
 > - [[Argument_Allerup_2015_Paideia|Allerup (2015)]] — 推导显著性检验量与效应量在给定样本量下的代数关联，指出显著性受制于样本规模的数学机制。
 > - [[Argument_Terhart_2011_JCS|Terhart (2011)]] — 强调统计显著性仅说明结果不属于随机噪音，不能直接等同于教育实践的重要程度。
 > - [[Argument_Ross_Morrison_2021_ECNUROE|Ross and Morrison (2021)]] — 分析 141 项大型教育 RCT 发现仅 23% 达到统计显著，反思严格[[Evidence Standards|证据标准]]对项目采纳的过度约束。
+- [[Argument_Higgins_2016_IJRME|Higgins and Katsipataki (2016)]] — 以志愿辅导[[Meta-analysis|元分析]]（20 项小样本研究均值仅 41 人、仅 3 项单独显著但合并效应量达 0.30）为例，说明在教育研究中单靠统计显著性计票容易低估干预成效，主张以标准化均值差[[Effect Size|效应量]]摆脱[[Sample Size Determination|样本量]]对显著性检验的混杂（pp. 239, 246）。
