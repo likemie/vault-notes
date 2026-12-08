@@ -7803,8 +7803,6 @@
     "Dyer, 2001": "Dyer, 2001",
     "Dykstra (2006)": "Dykstra, 2006",
     "Dykstra, 2006": "Dykstra, 2006",
-    "Dylan Wiliam (2010)": "Dylan Wiliam, 2010",
-    "Dylan Wiliam, 2010": "Dylan Wiliam, 2010",
     "Dynarski & Kainz (2015)": "Dynarski & Kainz, 2015",
     "Dynarski & Kainz, 2015": "Dynarski & Kainz, 2015",
     "Dynarski (2004)": "Dynarski, 2004",
@@ -10125,8 +10123,6 @@
     "Gene Glass (2000)": "Gene Glass, 2000",
     "Gene Glass, 1976": "Gene Glass, 1976",
     "Gene Glass, 2000": "Gene Glass, 2000",
-    "Gene V. Glass (1976)": "Gene V. Glass, 1976",
-    "Gene V. Glass, 1976": "Gene V. Glass, 1976",
     "Gennetian et al. (2002)": "Gennetian et al., 2002",
     "Gennetian et al., 2002": "Gennetian et al., 2002",
     "Gentilcore (2002)": "Gentilcore, 2002",
@@ -10202,9 +10198,7 @@
     "Gersten et al., 2009": "Gersten et al., 2009",
     "Gersten, 2015": "Gersten, 2015",
     "Gersten, 2020": "Gersten, 2020",
-    "Gert Biesta (2007)": "Gert Biesta, 2007",
     "Gert Biesta (2010)": "Gert Biesta, 2010",
-    "Gert Biesta, 2007": "Gert Biesta, 2007",
     "Gert Biesta, 2010": "Gert Biesta, 2010",
     "Gerth & Mills (1948)": "Gerth & Mills, 1948",
     "Gerth & Mills, 1948": "Gerth & Mills, 1948",
@@ -12457,8 +12451,8 @@
     "Higgins et al. (2016)": "Higgins et al., 2016",
     "Higgins et al. (2019)": "Higgins et al., 2019",
     "Higgins et al., 2003": "Higgins et al., 2003",
-    "Higgins et al., 2005": "Higgins et al., 2005a",
-    "Higgins et al., 2005a": "Higgins et al., 2005b",
+    "Higgins et al., 2005": "Higgins et al., 2005b",
+    "Higgins et al., 2005a": "Higgins et al., 2005a",
     "Higgins et al., 2005b": "Higgins et al., 2005b",
     "Higgins et al., 2009": "Higgins et al., 2009",
     "Higgins et al., 2011": "Higgins et al., 2011",
@@ -26095,8 +26089,8 @@
     "Smith, 1975": "Smith, 1975",
     "Smith, 1980": "Smith, 1980",
     "Smith, 1981": "Smith, 1981",
-    "Smith, 1982": "Smith, 1982a",
-    "Smith, 1982a": "Smith, 1982b",
+    "Smith, 1982": "Smith, 1982b",
+    "Smith, 1982a": "Smith, 1982a",
     "Smith, 1982b": "Smith, 1982b",
     "Smith, 1983": "Smith, 1983",
     "Smith, 1986": "Smith, 1986",
@@ -29895,9 +29889,11 @@
     "Wiliam & Bartholomew (2004)": "Wiliam & Bartholomew, 2004",
     "Wiliam & Bartholomew, 2004": "Wiliam & Bartholomew, 2004",
     "Wiliam (2007)": "Wiliam, 2007",
+    "Wiliam (2010)": "Wiliam, 2010",
     "Wiliam (2014)": "Wiliam, 2014",
     "Wiliam (2016)": "Wiliam, 2016",
     "Wiliam, 2007": "Wiliam, 2007",
+    "Wiliam, 2010": "Wiliam, 2010",
     "Wiliam, 2014": "Wiliam, 2014",
     "Wiliam, 2016": "Wiliam, 2016",
     "Wilkens-King (1984)": "Wilkens-King, 1984",
@@ -34795,7 +34791,7 @@
         "Aguinis et al., 2011",
         "Aguinis et al. (2011)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1177/1094428110375720",
       "identity_keys": [
         "Aguinis et al., 2011"
       ],
@@ -34803,7 +34799,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Higgins_2016_IJRME.md"
       ],
-      "title": ""
+      "title": "Debunking Myths and Urban Legends About Meta-Analysis"
     },
     "Aguirre, 1997": {
       "aliases": [
@@ -35011,7 +35007,7 @@
         "Ahn et al., 2012",
         "Ahn et al. (2012)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.3102/0034654312458162",
       "identity_keys": [
         "Ahn et al., 2012"
       ],
@@ -35019,7 +35015,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Higgins_2016_IJRME.md"
       ],
-      "title": ""
+      "title": "A Review of Meta-Analyses in Education: Methodological Strengths and Weaknesses"
     },
     "Ahsan & Smith, 2016": {
       "aliases": [
@@ -48418,7 +48414,7 @@
         "Bassey, 2001",
         "Bassey (2001)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1080/03054980123773",
       "identity_keys": [
         "Bassey, 2001"
       ],
@@ -48426,7 +48422,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Higgins_2016_IJRME.md"
       ],
-      "title": ""
+      "title": "A Solution to the Problem of Generalisation in Educational Research: Fuzzy Prediction"
     },
     "Bastié, 2023": {
       "aliases": [
@@ -50476,7 +50472,7 @@
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Higgins_2016_IJRME.md",
         "wiki/concepts/teacher-education/Engagement in and with Research.md"
       ],
-      "title": ""
+      "title": "Report of Professional Practitioner Use of Research Review: Practitioner Engagement in and/or with Research"
     },
     "Bell, 1959": {
       "aliases": [
@@ -53702,6 +53698,7 @@
         "wiki/concepts/research-methodology/Counterfactual.md",
         "wiki/concepts/sociology-of-education/Interactional Expertise.md",
         "wiki/concepts/teacher-education/Teacher Knowledge Base.md",
+        "wiki/facts/uk/EEF Teaching and Learning Toolkit.md",
         "wiki/theories/educational-philosophy/Transactional Epistemology.md",
         "wiki/theories/educational-policy-reform/Research Utilization Models.md"
       ],
@@ -55397,7 +55394,7 @@
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Higgins_2016_IJRME.md",
         "wiki/arguments/journal-articles/Review of Education/Argument_Higgins_2016_ROE.md"
       ],
-      "title": ""
+      "title": "The 2 Sigma Problem: The Search for Methods of Group Instruction as Effective as One-To-One Tutoring"
     },
     "Bloom, 1987": {
       "aliases": [
@@ -58784,7 +58781,7 @@
         "wiki/concepts/research-methodology/Threats to External Validity.md",
         "wiki/concepts/research-methodology/Threats to Internal Validity.md"
       ],
-      "title": ""
+      "title": "The External Validity of Experiments"
     },
     "Brackett, 2012": {
       "aliases": [
@@ -65833,7 +65830,7 @@
         "Campbell et al., 2012",
         "Campbell et al. (2012)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1136/bmj.e5661",
       "identity_keys": [
         "Campbell et al., 2012"
       ],
@@ -65843,7 +65840,7 @@
         "wiki/arguments/journal-articles/Review of Education/Argument_Higgins_2016_ROE.md",
         "wiki/concepts/research-methodology/Critique of Meta-analysis.md"
       ],
-      "title": ""
+      "title": "Consort 2010 Statement: Extension to Cluster Randomised Trials"
     },
     "Campbell et al., 2017": {
       "aliases": [
@@ -69377,7 +69374,7 @@
         "Chan & Arvey, 2012",
         "Chan & Arvey (2012)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1177/1745691611429355",
       "identity_keys": [
         "Chan & Arvey, 2012"
       ],
@@ -69385,7 +69382,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Higgins_2016_IJRME.md"
       ],
-      "title": ""
+      "title": "Meta-Analysis and the Development of Knowledge"
     },
     "Chan & Elliot, 2002": {
       "aliases": [
@@ -71187,7 +71184,7 @@
         "wiki/concepts/educational-policy-reform/Months of Progress.md",
         "wiki/concepts/research-methodology/Critique of Meta-analysis.md"
       ],
-      "title": ""
+      "title": "How Methodological Features Affect Effect Sizes in Education"
     },
     "Cheung & Slavin, 2016": {
       "aliases": [
@@ -76983,7 +76980,7 @@
         "Cordingley, 2008",
         "Cordingley (2008)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1080/03057640801889964",
       "identity_keys": [
         "Cordingley, 2008"
       ],
@@ -76992,7 +76989,7 @@
         "wiki/arguments/journal-articles/Educational Research Review/Argument_Mausethagen_2025_ERR.md",
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Higgins_2016_IJRME.md"
       ],
-      "title": ""
+      "title": "Research and Evidence-Informed Practice: Focusing on Practice and Practitioners"
     },
     "Cordingley, 2013": {
       "aliases": [
@@ -78748,7 +78745,7 @@
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Higgins_2016_IJRME.md",
         "wiki/arguments/journal-articles/Review of Education/Argument_Higgins_2016_ROE.md"
       ],
-      "title": ""
+      "title": "Toward Reform of Program Evaluation: Aims, Methods, and Institutional Arrangements"
     },
     "Cronbach, 1949": {
       "aliases": [
@@ -79367,7 +79364,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Higgins_2016_IJRME.md"
       ],
-      "title": ""
+      "title": "Can Changing Aspirations and Attitudes Impact on Educational Attainment? A Review of Interventions"
     },
     "Cummings, 1985": {
       "aliases": [
@@ -85982,7 +85979,7 @@
         "Dillon, 1982",
         "Dillon (1982)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1177/109821408200300411",
       "identity_keys": [
         "Dillon, 1982"
       ],
@@ -85992,7 +85989,7 @@
         "wiki/arguments/journal-articles/Review of Education/Argument_Higgins_2016_ROE.md",
         "wiki/methods/quantitative/Meta-meta-analysis.md"
       ],
-      "title": ""
+      "title": "Superanalysis"
     },
     "Dillon, 1990": {
       "aliases": [
@@ -89584,21 +89581,6 @@
       ],
       "title": ""
     },
-    "Dylan Wiliam, 2010": {
-      "aliases": [
-        "Dylan Wiliam, 2010",
-        "Dylan Wiliam (2010)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Dylan Wiliam, 2010"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Higgins_2016_IJRME.md"
-      ],
-      "title": ""
-    },
     "Dynarski & Kainz, 2015": {
       "aliases": [
         "Dynarski & Kainz, 2015",
@@ -89951,7 +89933,7 @@
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Higgins_2016_IJRME.md",
         "wiki/facts/uk/EEF Teaching and Learning Toolkit.md"
       ],
-      "title": ""
+      "title": "Annual Report 2013–4"
     },
     "EEF, 2015": {
       "aliases": [
@@ -106687,21 +106669,6 @@
       ],
       "title": ""
     },
-    "Gene V. Glass, 1976": {
-      "aliases": [
-        "Gene V. Glass, 1976",
-        "Gene V. Glass (1976)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Gene V. Glass, 1976"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Higgins_2016_IJRME.md"
-      ],
-      "title": ""
-    },
     "Gennetian et al., 2002": {
       "aliases": [
         "Gennetian et al., 2002",
@@ -107253,21 +107220,6 @@
       "isbn": "",
       "seen_in": [],
       "title": "Meta-analysis of the impact of reading interventions for students in the primary grades."
-    },
-    "Gert Biesta, 2007": {
-      "aliases": [
-        "Gert Biesta, 2007",
-        "Gert Biesta (2007)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Gert Biesta, 2007"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/facts/uk/EEF Teaching and Learning Toolkit.md"
-      ],
-      "title": ""
     },
     "Gert Biesta, 2010": {
       "aliases": [
@@ -109036,7 +108988,7 @@
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Higgins_2016_IJRME.md",
         "wiki/concepts/educational-policy-reform/Months of Progress.md"
       ],
-      "title": ""
+      "title": "Meta-Analysis in Social Research"
     },
     "Glass, 1976": {
       "aliases": [
@@ -109050,6 +109002,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch17.md",
+        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Higgins_2016_IJRME.md",
         "wiki/arguments/journal-articles/Journal of Formative Design in Learning/Argument_Handley_2021_JFDL.md",
         "wiki/arguments/journal-articles/Review of Education/Argument_Higgins_2016_ROE.md",
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md",
@@ -109105,7 +109058,7 @@
         "wiki/arguments/journal-articles/Paideia/Argument_Qvortrup_2015_Paideia.md",
         "wiki/arguments/journal-articles/Review of Education/Argument_Higgins_2016_ROE.md"
       ],
-      "title": ""
+      "title": "Meta-Analysis at 25"
     },
     "Glassman, 1989": {
       "aliases": [
@@ -110980,7 +110933,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Higgins_2016_IJRME.md"
       ],
-      "title": ""
+      "title": "The Impact of Attitudes and Aspirations on Educational Attainment and Participation"
     },
     "Gorard et al., 2015": {
       "aliases": [
@@ -111766,7 +111719,7 @@
         "Gough et al., 2012",
         "Gough et al. (2012)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1186/2046-4053-1-28",
       "identity_keys": [
         "Gough et al., 2012"
       ],
@@ -111777,7 +111730,7 @@
         "wiki/methods/mixed/Aggregative and Configurative Synthesis.md",
         "wiki/methods/qualitative/Critical Review.md"
       ],
-      "title": ""
+      "title": "Clarifying Differences Between Review Designs and Methods"
     },
     "Gough et al., 2013": {
       "aliases": [
@@ -112727,7 +112680,7 @@
         "Grant & Booth, 2009",
         "Grant & Booth (2009)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1111/j.1471-1842.2009.00848.x",
       "identity_keys": [
         "Grant & Booth, 2009"
       ],
@@ -112738,7 +112691,7 @@
         "wiki/methods/qualitative/Critical Review.md",
         "wiki/methods/qualitative/Umbrella Review.md"
       ],
-      "title": ""
+      "title": "A Typology of Reviews: An Analysis of 14 Review Types and Associated Methodologies"
     },
     "Grant, 1995": {
       "aliases": [
@@ -120748,7 +120701,7 @@
         "wiki/persons/china/Alan C. K. Cheung.md",
         "wiki/persons/us/John Dewey.md"
       ],
-      "title": ""
+      "title": "Visible Learning"
     },
     "Hattie, 2009a": {
       "aliases": [
@@ -121898,7 +121851,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Higgins_2016_IJRME.md"
       ],
-      "title": ""
+      "title": "Statistical Method for Meta-Analysis"
     },
     "Hedges & Pigott, 2004": {
       "aliases": [
@@ -122846,7 +122799,7 @@
         "Hemsley-Brown & Sharp, 2004",
         "Hemsley-Brown & Sharp (2004)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1080/0305498032000153025",
       "identity_keys": [
         "Hemsley-Brown & Sharp, 2004"
       ],
@@ -122854,7 +122807,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Higgins_2016_IJRME.md"
       ],
-      "title": ""
+      "title": "The Use of Research to Improve Professional Practice: A Systematic Review of the Literature"
     },
     "Hemsley-Brown, 2005": {
       "aliases": [
@@ -124002,7 +123955,7 @@
         "Higgins & Simpson, 2011",
         "Higgins & Simpson (2011)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1080/00071005.2011.584660",
       "identity_keys": [
         "Higgins & Simpson, 2011"
       ],
@@ -124012,7 +123965,7 @@
         "wiki/arguments/journal-articles/Review of Education/Argument_Higgins_2016_ROE.md",
         "wiki/arguments/journal-articles/School Leadership & Management/Argument_Eacott_2017_SLM.md"
       ],
-      "title": ""
+      "title": "Visible Learning: A Synthesis of Over 800 Meta-Analyses Relating to Achievement. By John AC Hattie: Book Review"
     },
     "Higgins & Thompson, 2002": {
       "aliases": [
@@ -124055,14 +124008,11 @@
       ],
       "doi": "",
       "identity_keys": [
-        "Higgins et al., 2005"
+        "Higgins et al., 2005a"
       ],
       "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Higgins_2016_IJRME.md",
-        "wiki/arguments/journal-articles/Journal of Education Policy/Argument_Simpson_2017_JEdPolicy.md"
-      ],
-      "title": ""
+      "seen_in": [],
+      "title": "A meta-analysis of the impact of the implementation o thinking skills approaches on pupils"
     },
     "Higgins et al., 2005b": {
       "aliases": [
@@ -124071,11 +124021,14 @@
       ],
       "doi": "",
       "identity_keys": [
-        "Higgins et al., 2005a"
+        "Higgins et al., 2005"
       ],
       "isbn": "",
-      "seen_in": [],
-      "title": "A meta-analysis of the impact of the implementation o thinking skills approaches on pupils"
+      "seen_in": [
+        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Higgins_2016_IJRME.md",
+        "wiki/arguments/journal-articles/Journal of Education Policy/Argument_Simpson_2017_JEdPolicy.md"
+      ],
+      "title": "A Meta-Analysis of the Impact of the Implementation of Thinking Skills Approaches on Pupils"
     },
     "Higgins et al., 2009": {
       "aliases": [
@@ -124106,7 +124059,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Higgins_2016_IJRME.md"
       ],
-      "title": ""
+      "title": "Toolkit of Strategies to Improve Learning: Summary for Schools Spending the Pupil Premium"
     },
     "Higgins et al., 2012": {
       "aliases": [
@@ -124404,7 +124357,7 @@
         "Hill et al., 2008",
         "Hill et al. (2008)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1111/j.1750-8606.2008.00061.x",
       "identity_keys": [
         "Hill et al., 2008"
       ],
@@ -124413,7 +124366,7 @@
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Higgins_2016_IJRME.md",
         "wiki/instruments/observation-tools/Mathematical Quality of Instruction.md"
       ],
-      "title": ""
+      "title": "Empirical Benchmarks for Interpreting Effect Sizes in Research"
     },
     "Hill et al., 2016": {
       "aliases": [
@@ -130899,7 +130852,7 @@
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Higgins_2016_IJRME.md",
         "wiki/arguments/journal-articles/Review of Education/Argument_Higgins_2016_ROE.md"
       ],
-      "title": ""
+      "title": "The Appropriateness of Asymmetry Tests for Publication Bias in Meta-Analyses: A Large Survey"
     },
     "Ioannidis et al., 2001": {
       "aliases": [
@@ -130940,7 +130893,7 @@
         "Ioannidis, 2009",
         "Ioannidis (2009)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1503/cmaj.060410",
       "identity_keys": [
         "Ioannidis, 2009"
       ],
@@ -130948,7 +130901,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Higgins_2016_IJRME.md"
       ],
-      "title": ""
+      "title": "Integration of Evidence from Multiple Meta-Analyses: A Primer on Umbrella Reviews, Treatment Networks and Multiple Treatments Meta-Analyses"
     },
     "Ioannidis, 2017": {
       "aliases": [
@@ -140365,7 +140318,7 @@
         "Kazrin et al., 1979",
         "Kazrin et al. (1979)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1016/0005-7967(79)90011-1",
       "identity_keys": [
         "Kazrin et al., 1979"
       ],
@@ -140375,7 +140328,7 @@
         "wiki/arguments/journal-articles/Review of Education/Argument_Higgins_2016_ROE.md",
         "wiki/methods/quantitative/Meta-meta-analysis.md"
       ],
-      "title": ""
+      "title": "Meta-Meta Analysis: A New Method for Evaluating Therapy Outcome"
     },
     "Kazu & Yalçin, 2022": {
       "aliases": [
@@ -154479,7 +154432,7 @@
         "Lemons et al., 2014",
         "Lemons et al. (2014)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.3102/0013189X14539189",
       "identity_keys": [
         "Lemons et al., 2014"
       ],
@@ -154487,14 +154440,14 @@
       "seen_in": [
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Higgins_2016_IJRME.md"
       ],
-      "title": ""
+      "title": "Evidence-Based Practices in a Changing World: Reconsidering the Counterfactual in Education Research"
     },
     "Lendrum & Humphrey, 2012": {
       "aliases": [
         "Lendrum & Humphrey, 2012",
         "Lendrum & Humphrey (2012)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1080/03054985.2012.734800",
       "identity_keys": [
         "Lendrum & Humphrey, 2012"
       ],
@@ -154503,7 +154456,7 @@
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Higgins_2016_IJRME.md",
         "wiki/methods/quantitative/Black Box RCTs.md"
       ],
-      "title": ""
+      "title": "The Importance of Studying the Implementation of Interventions in School Settings"
     },
     "Lenhard, 2013": {
       "aliases": [
@@ -157919,7 +157872,7 @@
         "wiki/arguments/journal-articles/Review of Education/Argument_Higgins_2016_ROE.md",
         "wiki/methods/quantitative/Meta-meta-analysis.md"
       ],
-      "title": ""
+      "title": "Practical Meta-Analysis"
     },
     "Lipsey & Wilson, 2001": {
       "aliases": [
@@ -161245,7 +161198,7 @@
         "Luyten, 2006",
         "Luyten (2006)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1080/03054980600776589",
       "identity_keys": [
         "Luyten, 2006"
       ],
@@ -161254,7 +161207,7 @@
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Higgins_2016_IJRME.md",
         "wiki/concepts/educational-policy-reform/Months of Progress.md"
       ],
-      "title": ""
+      "title": "An Empirical Assessment of the Absolute Effect of Schooling: Regression/Discontinuity Applied to TIMSS-95"
     },
     "Luyten, 2014": {
       "aliases": [
@@ -178976,7 +178929,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Higgins_2016_IJRME.md"
       ],
-      "title": ""
+      "title": "Funding for Disadvantaged Pupils"
     },
     "NASEM, 2021": {
       "aliases": [
@@ -186576,7 +186529,7 @@
         "Olejnik & Algina, 2000",
         "Olejnik & Algina (2000)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1006/ceps.2000.1040",
       "identity_keys": [
         "Olejnik & Algina, 2000"
       ],
@@ -186584,7 +186537,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Higgins_2016_IJRME.md"
       ],
-      "title": ""
+      "title": "Measures of Effect Size for Comparative Studies: Applications, Interpretations, and Limitations"
     },
     "Olesen, 2000": {
       "aliases": [
@@ -195731,7 +195684,7 @@
         "Polanin et al., 2016",
         "Polanin et al. (2016)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.3102/0034654315582067",
       "identity_keys": [
         "Polanin et al., 2016"
       ],
@@ -195741,7 +195694,7 @@
         "wiki/arguments/journal-articles/International Review of Theoretical Psychologies/Argument_Nielsen_2021_IRTP.md",
         "wiki/arguments/journal-articles/Journal of Research on Educational Effectiveness/Argument_Wolf_2020_JREE.md"
       ],
-      "title": ""
+      "title": "Estimating the Difference Between Published and Unpublished Effect Sizes: A Meta-Review"
     },
     "Polanin et al., 2020": {
       "aliases": [
@@ -200599,7 +200552,7 @@
         "Raudenbush, 1997",
         "Raudenbush (1997)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1037/1082-989X.2.2.173",
       "identity_keys": [
         "Raudenbush, 1997"
       ],
@@ -200609,7 +200562,7 @@
         "wiki/arguments/journal-articles/Review of Education/Argument_Higgins_2016_ROE.md",
         "wiki/concepts/research-methodology/Critique of Meta-analysis.md"
       ],
-      "title": ""
+      "title": "Statistical Analysis and Optimal Design for Cluster Randomized Trials"
     },
     "Raudenbush, 2015": {
       "aliases": [
@@ -213444,7 +213397,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Higgins_2016_IJRME.md"
       ],
-      "title": ""
+      "title": "Publication Bias (The File-Drawer Problem) in Scientific Inference"
     },
     "Schacter, 2003": {
       "aliases": [
@@ -213570,7 +213523,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Higgins_2016_IJRME.md"
       ],
-      "title": ""
+      "title": "How Much Difference Does it Make? Notes on Understanding, using, and Calculating Effect Sizes for Schools"
     },
     "Schaik et al., 2018": {
       "aliases": [
@@ -217829,7 +217782,7 @@
         "Sellström & Bremberg, 2006",
         "Sellström & Bremberg (2006)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1136/jech.2005.036707",
       "identity_keys": [
         "Sellström & Bremberg, 2006"
       ],
@@ -217837,7 +217790,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Higgins_2016_IJRME.md"
       ],
-      "title": ""
+      "title": "Is there a School Effect on Pupil Outcomes? A Review of Multilevel Studies"
     },
     "Selltiz et al., 1976": {
       "aliases": [
@@ -222106,7 +222059,7 @@
         "Sipe & Curlette, 1997",
         "Sipe & Curlette (1997)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1016/S0883-0355(96)80001-2",
       "identity_keys": [
         "Sipe & Curlette, 1997"
       ],
@@ -222117,7 +222070,7 @@
         "wiki/methods/qualitative/Comparative Meta-synthesis.md",
         "wiki/theories/learning-science-cognitive-science/Walberg's Educational Productivity Model.md"
       ],
-      "title": ""
+      "title": "A Meta-Synthesis of Factors Related to Educational Achievement: A Methodological Approach to Summarizing and Synthesizing Meta-Analyses"
     },
     "Siqin et al., 2015": {
       "aliases": [
@@ -222823,7 +222776,7 @@
         "Slavin & Smith, 2009",
         "Slavin & Smith (2009)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.3102/0162373709352369",
       "identity_keys": [
         "Slavin & Smith, 2009"
       ],
@@ -222836,7 +222789,7 @@
         "wiki/methods/quantitative/Effect Size.md",
         "wiki/persons/us/Robert Slavin.md"
       ],
-      "title": ""
+      "title": "The Relationship Between Sample Sizes and Effect Sizes in Systematic Reviews in Education"
     },
     "Slavin et al., 2007": {
       "aliases": [
@@ -223874,7 +223827,20 @@
         "Smith, 1982a",
         "Smith (1982a)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1080/00224545.1982.9922781",
+      "identity_keys": [
+        "Smith, 1982a"
+      ],
+      "isbn": "",
+      "seen_in": [],
+      "title": "Effects of Cooperative and Individualistic Instruction on the Achievement of Handicapped, Regular, and Gifted Students"
+    },
+    "Smith, 1982b": {
+      "aliases": [
+        "Smith, 1982b",
+        "Smith (1982b)"
+      ],
+      "doi": "https://doi.org/10.1177/109821408200300412",
       "identity_keys": [
         "Smith, 1982"
       ],
@@ -223884,20 +223850,7 @@
         "wiki/arguments/journal-articles/Review of Education/Argument_Higgins_2016_ROE.md",
         "wiki/methods/quantitative/Meta-meta-analysis.md"
       ],
-      "title": ""
-    },
-    "Smith, 1982b": {
-      "aliases": [
-        "Smith, 1982b",
-        "Smith (1982b)"
-      ],
-      "doi": "https://doi.org/10.1080/00224545.1982.9922781",
-      "identity_keys": [
-        "Smith, 1982a"
-      ],
-      "isbn": "",
-      "seen_in": [],
-      "title": "Effects of Cooperative and Individualistic Instruction on the Achievement of Handicapped, Regular, and Gifted Students"
+      "title": "Evaluative Applications of Meta- and Mega-Analysis"
     },
     "Smith, 1983": {
       "aliases": [
@@ -246346,7 +246299,7 @@
         "wiki/arguments/journal-articles/Review of Education/Argument_Higgins_2016_ROE.md",
         "wiki/theories/learning-science-cognitive-science/Walberg's Educational Productivity Model.md"
       ],
-      "title": ""
+      "title": "Improving the Productivity of America’s Schools"
     },
     "Walberg, 2010": {
       "aliases": [
@@ -247001,7 +246954,7 @@
         "Walsh et al., 2013",
         "Walsh et al. (2013)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1111/medu.12214",
       "identity_keys": [
         "Walsh et al., 2013"
       ],
@@ -247009,7 +246962,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Higgins_2016_IJRME.md"
       ],
-      "title": ""
+      "title": "Cost Analyses Approaches in Medical Education: There are no Simple Solutions"
     },
     "Walsh, 2009": {
       "aliases": [
@@ -250433,7 +250386,7 @@
         "White & Thomas, 2005",
         "White & Thomas (2005)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1191/1740774505cn081oa",
       "identity_keys": [
         "White & Thomas, 2005"
       ],
@@ -250441,7 +250394,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Higgins_2016_IJRME.md"
       ],
-      "title": ""
+      "title": "Standardized Mean Differences in Individually-Randomized and Cluster-Randomized Trials, with Applications to Meta-Analysis"
     },
     "White & Wade, 1988": {
       "aliases": [
@@ -251211,7 +251164,7 @@
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Higgins_2016_IJRME.md",
         "wiki/concepts/educational-policy-reform/Months of Progress.md"
       ],
-      "title": ""
+      "title": "The Impact of Trial Stage, Developer Involvement and International Transferability on Universal Social and Emotional Learning Programmes’ Outcomes: A Meta-Analysis"
     },
     "Wigelsworth et al., 2017": {
       "aliases": [
@@ -251666,6 +251619,21 @@
         "wiki/arguments/journal-articles/Review of Education/Argument_Hogan_2013_ROE.md"
       ],
       "title": "Keeping learning on track: Classroom learning and the regulation of assessment"
+    },
+    "Wiliam, 2010": {
+      "aliases": [
+        "Wiliam, 2010",
+        "Wiliam (2010)"
+      ],
+      "doi": "https://doi.org/10.1080/00461521003703060",
+      "identity_keys": [
+        "Wiliam, 2010"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Higgins_2016_IJRME.md"
+      ],
+      "title": "Standardized Testing and School Accountability"
     },
     "Wiliam, 2014": {
       "aliases": [
@@ -253515,7 +253483,7 @@
         "Wolf, 1978",
         "Wolf (1978)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1901/jaba.1978.11-203",
       "identity_keys": [
         "Wolf, 1978"
       ],
@@ -253523,7 +253491,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Higgins_2016_IJRME.md"
       ],
-      "title": ""
+      "title": "Social Validity: The Case for Subjective Measurement or How Applied Behavior Analysis is Finding its Heart"
     },
     "Wolf, 1986": {
       "aliases": [
@@ -255409,7 +255377,7 @@
         "Xiao et al., 2016",
         "Xiao et al. (2016)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1016/j.ijer.2016.02.001",
       "identity_keys": [
         "Xiao et al., 2016"
       ],
@@ -255425,7 +255393,7 @@
         "wiki/methods/quantitative/Ordinary Least Squares.md",
         "wiki/methods/quantitative/Simple Difference in Means Model.md"
       ],
-      "title": ""
+      "title": "Same Difference? Understanding Variation in the Estimation of Effect Sizes from Educational Trials"
     },
     "Xiao et al., 2023": {
       "aliases": [
