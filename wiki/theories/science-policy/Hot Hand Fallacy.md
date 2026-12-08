@@ -70,7 +70,7 @@ updated: 2026-12-08
 ---
 
 > [!theory-origin] 提出者如何形成理论
-> - **提出者与原始文本** 认知心理学者托马斯·吉洛维奇（Thomas Gilovich）、罗伯特·瓦隆（Robert Vallone）与阿莫斯·特沃斯基（Amos Tversky）于 1985 年在 *Cognitive Psychology* 发表奠基论著《篮球中的热手：关于随机序列的认知错觉》（The Hot Hand in Basketball: On the Misperception of Random Sequences），正式提出热手错觉假说。[[Argument_Wang_Barabasi_2021_Cambridge_Unit03|(Wang & Barabási, 2021, pp. 71–72)]]
+> - **提出者与原始文本** 认知心理学者托马斯·吉洛维奇（Thomas Gilovich）、罗伯特·瓦隆（Robert Vallone）与阿莫斯·特沃斯基（Amos Tversky）于 1985 年在 *Cognitive Psychology* 发表开创性论著《篮球中的热手：关于随机序列的认知错觉》（The Hot Hand in Basketball: On the Misperception of Random Sequences），正式提出热手错觉假说。[[Argument_Wang_Barabasi_2021_Cambridge_Unit03|(Wang & Barabási, 2021, pp. 71–72)]]
 > - **原初问题** 体育竞技教练、球员与球迷普遍坚信运动员在命中一次投篮后，下一次投篮命中的概率显著提高（即手感发热）；认知科学需要检验这一强烈直觉究竟源于客观运动生理状态，还是人类认知系统的归因偏差。
 > - **理论资源与材料** 分析美国职业篮球联赛（NBA）费城 76 人队连续多场比赛真实投篮时序数据、罚球命中记录以及受控投篮实验，结合特沃斯基与[[Daniel Kahneman|卡尼曼]]（Tversky & Kahneman, 1971）关于小数定律与代表性启发式[[Cognitive Bias|认知偏误]]理论。
 > - **形成路径** 提出者通过[[Streak Length Analysis|游程检验]]（Wald-Wolfowitz Runs Test）与序列二项分布比对，发现球员连续命中与连续投失的游程频次与独立伯努利试验序列完全一致；由此判定人类大脑倾向于将随机序列中不可避免出现的局部成簇误读为因果连续性，确立了热手错觉理论。
