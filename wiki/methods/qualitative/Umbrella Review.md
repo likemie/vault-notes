@@ -74,7 +74,7 @@ related_arguments:
 confidence: high
 status: draft
 created: '2026-06-08'
-updated: 2026-11-11
+updated: 2026-12-08
 ---
 
 ---
@@ -131,7 +131,7 @@ updated: 2026-11-11
 > [!warning] 核心批判维度导览
 > 1. **底层综述质量制约与偏倚逐级放大** 伞状综述的稳健性受限于底层综述的规范性。如果纳入的一阶综述存在公式计算混淆（如 SE 与 SD 混淆）、未加权平均或[[Publication Bias|发表偏倚]]遗漏，顶层汇总不仅无法消除这些缺陷，反而会将其固化为具有欺骗性的宏观结论（[[Argument_Wrigley_2019_ERE|Wrigley & McCusker, 2019]]）。
 > 2. **初级研究交叉重叠（Overlap Crisis）** 针对同一主题的多项一阶综述往往高度共享底层经典试验文献。若未通过 [[Corrected Covered Area|校正覆盖面积]]（CCA）进行矩阵去重，相同的被试样本会在伞状综述中被反复多次重复计算，导致[[Standard Error|标准误]]人为大幅缩减，形成虚假的高度显著性结论。
-> 3. **[[PICO Framework|PICO]] [[Construct|构念]]混淆与因果[[Interpretive Validity|解释效度]]崩溃** [[Argument_Kalmendal_2025_PsyArXiv|Kalmendal et al. (2025)]] 依据伞状综述规范（Campbell MECCIR 标准）对全球知名的教育二阶证据体系《[[Visible Learning|可见的学习]]》进行了首个[[Preregistration|预注册]]全库审计。审计实证表明，该项目在综述入口严重违背 PICO 准入控制：全库 322 个影响因素中仅 19% 严格满足 PICO 四项标准；超过 54% 的因素混入了与干预名称完全不符的研究，近 60% 混入了非学业测试或不当对照组；全库 301 项可查证因素中仅有 2 项（<1%）能够精确复现底层[[Meta-analysis|元分析]]数据，44% 报告的[[Effect Size|效应量]]在原文中完全缺失。这表明，**若缺乏严格的 PICO 前置门禁与透明的逐项数据核验，伞状综述极易退化为混杂苹果、橙子乃至石头的统计噪音发生器**。
+> 3. **[[PICO Framework|PICO]] [[Construct|构念]]混淆与因果[[Interpretive Validity|解释效度]]崩溃** [[Argument_Kalmendal_2025_PsyArXiv|Kalmendal et al. (2025)]] 依据伞状综述规范（Campbell MECCIR 标准）对全球知名的教育二阶证据体系《[[Visible Learning|可见的学习]]》进行了首个[[Preregistration|预注册]]全库审计。审计实证表明，该项目在综述入口严重违背 PICO 准入控制：全库 322 个影响因素中仅 19% 严格满足 PICO 四项标准；超过 54% 的因素混入了与干预名称完全不符的研究，近 60% 混入了非学业测试或不当对照组；全库 301 项可查证因素中仅有 2 项（<1%）能够精确复现底层[[Meta-analysis|元分析]]数据，44% 报告的[[Effect Size|效应量]]在原始文献中完全缺失。这表明，**若缺乏严格的 PICO 前置门禁与透明的逐项数据核验，伞状综述极易退化为混杂苹果、橙子乃至石头的统计噪音发生器**。
 
 ---
 
@@ -151,5 +151,6 @@ updated: 2026-11-11
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Higgins_2016_ROE|Higgins (2016)]] — 阐述英国 [[Education Endowment Foundation|EEF]] 工具包如何整合一系列伞状综述，以共同方法论为教育决策提供可及的相对有效性证据与挂锁安全分级。
+> - [[Argument_Higgins_2016_IJRME|Higgins and Katsipataki (2016)]] — 将 EEF 工具包界定为一系列相关伞状综述，详述其检索纳入、效应量折算、挂锁评级与成本估算，并平衡可及性、准确性与适用性张力。
 > - [[Argument_Kalmendal_2025_PsyArXiv|Kalmendal et al. (2025)]] — 依据系统评价与伞状综述规范（Campbell MECCIR 与 [[PRISMA]] 声明），对《[[Visible Learning|可见的学习]]》全库开展[[Preregistration|预注册]][[Metascience|元科学]]质量审计，证实 [[PICO Framework|PICO]] 严重错配（仅 19% 全合规）与二阶数据提取危机（<1% 复现率），确立了伞状综述严格门禁的必要性。
 > - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 结合[[Realist Evaluation|实在论评估]]批判伞状综述脱离因果机制的局限，指出体育参与等条目仅依赖极其稀疏的底层[[Meta-analysis|元分析]]，难以支持坚实的宏观推论。

@@ -544,7 +544,7 @@ updated: 2026-12-08
 > - **[[Visible Learning]]** Hattie (2009) 综合 800 多项[[Meta-analysis|元分析]]的开创性巨型综合项目。[[Argument_Terhart_2011_JCS|(Terhart, 2011)]]
 > - **Visible Learning 方法论更新与批评回应** [[Argument_Hattie_Hamilton_2020_Corwin|Hattie and Hamilton (2020b)]] 将数据库扩展至 1,600 余项元分析（9.6 万项研究、逾 3 亿名学生、273 项影响因素），取消排名并改按七大领域与三十二个子领域组织，结合 2009–2019 年效应量演变回应七类元分析批评与七类体系批评（pp. 1–25）。
 > - **二阶综合[[Epistemology|认识论]]审计与修补金字塔批判** [[Argument_Terhart_2011_JCS|Terhart (2011)]] 与 [[Argument_Terhart_2014_HolyGrail|Terhart (2014)]] 对《可见的学习》816 项元分析开展方法学审读与认识论解构，剖析底层文献 10–20 年时滞脱节与质控标准缺位，指出粗放累加导致的经验信息损耗，并论证巨型综合筑起的是需无休止局部修补的庞大金字塔，破除终极圣杯神话。
-> - **[[EEF Teaching and Learning Toolkit]]** 英国[[Education Endowment Foundation|教育捐赠基金会]]以[[Effect Size|效应量]]与额外学习月数排名 30+ 类教育干预的循证政策工具。[[Argument_Wrigley_2019_ERE|(Wrigley & McCusker, 2019)]]
+> - **[[EEF Teaching and Learning Toolkit]]** 英国[[Education Endowment Foundation|教育捐赠基金会]]以[[Effect Size|效应量]]与额外学习月数排名 30+ 类教育干预的循证政策工具，通过逆方差加权整合一阶元分析，辅以挂锁证据评级与成本估算支持学校专业决策。[[Argument_Higgins_2016_IJRME|(Higgins & Katsipataki, 2016)]]; [[Argument_Wrigley_2019_ERE|(Wrigley & McCusker, 2019)]]
 > - **[[Creativity\|创造力]]全领域二阶元分析** [[Argument_Runco_2026_CRJ\|Runco et al. (2026)]] 综合 52 项一阶元分析（2,609 项原始研究、124 万被试），运用 [[Correlated and Hierarchical Effects Model\|CHE]] 与 [[Robust Variance Estimation\|RVE]] 确立创造力[[Predictive Validity\|预测效度]]与教育干预效应。
 > - **[[Cooperative Learning\|合作学习]]全领域二阶元分析** [[Argument_Gungor_2026_CP\|Güngör et al. (2026)]] 综合 15 项一阶元分析（403 项原始实证研究），在[[Umbrella Review\|伞状综述]]框架下采用单水平经典[[Inverse-Variance Weighting\|逆方差加权]][[Random-Effects Model\|随机效应模型]]（Cooper & Koenka $\le 25\%$ 重叠率准则）评估合作学习对[[Academic Achievement\|学业成就]]、[[Higher-Order Thinking Skills\|高阶思维]]与[[Affective Outcomes\|情感行为]]的综合促进效应（$ES = 0.71$），并检验教学技术、学科领域与研究设计的[[Interaction Effect\|调节效应]]。
 > - **[[Problem-Based Learning\|问题本位学习]]高等教育二阶元分析** [[Argument_Erdem_2026_SHE\|Erdem et al. (2026)]] 综合 20 项一阶元分析（469 项原始实证研究、47 个独立[[Effect Size\|效应量]]），在[[Random-Effects Model\|随机效应模型]]下采用经典[[Inverse-Variance Weighting\|逆方差加权法]]，依据 Cooper & Koenka $\le 25\%$ 重叠率准则与 R-[[AMSTAR]] 质量评级控制文献重叠与质量偏倚，报告问题本位学习对学生[[Theoretical Knowledge\|理论性知识]]、[[Clinical Skills\|临床技能]]、[[Critical Thinking\|批判性思维]]、[[Student Attitude|态度]]与满意度的总体效应（调整后 $ES = 0.60$），并检验结果类型、地域、抽样方法、质量、报告类型与年份的[[Interaction Effect\|调节效应]]。
@@ -612,6 +612,7 @@ updated: 2026-12-08
 > - [[Argument_Demantowsky_Waldis_2014_HistoryEducation|Demantowsky and Waldis (2014)]] — 从历史教学论剖析《可见的学习》二阶元分析的英语文化偏倚、1985–2000 年数据滞后于学科教学论转向及学科内容因素空白（pp. 104–108）。
 > - [[Argument_Pant_2014_VisibleEvidence|Pant (2014)]] — 从异质性检验与研究数加权标准审视《可见的学习》二阶汇总，以[[Direct Instruction|直接教学]]重算（$d = 0.59 \to 0.39$）揭示未加权平均的敏感性（pp. 142–145）。
 > - [[Argument_Wecker_2016_ZfE|Wecker et al. (2016)]] — 对二阶元分析开展方法学与统计计算审计，揭露伪标准误与 SE/SD 混淆等数学违规，提出构建中央标准化数据库的一级直接综合替代方案（pp. 29–36）。
+> - [[Argument_Higgins_2016_IJRME|Higgins and Katsipataki (2016)]] — 以英国 EEF 教学与学习工具包为例阐述比较性元分析的检索加权、月度进步折算、证据评级与成本分析，主张以“有效过什么”指导实践。
 > - [[Argument_Runco_2026_CRJ|Runco et al. (2026)]] — 运用多水平稳健二阶元分析（SOMA）综合关于创造力与[[Divergent Thinking|发散思维]]的元分析，采用 CHE 模型与 RVE 控制效应量依赖性（pp. 2–5）。
 > - [[Argument_Kalmendal_2025_PsyArXiv|Kalmendal et al. (2025)]] — 审计二阶元分析中跨研究设计聚合的数理有效性，实证检验组间与组内设计混杂带来的系统性参数扭曲。
 > - [[Argument_Golovchin_2019_ESC|Golovchin (2019)]] — 运用变差系数检验《可见的学习》二阶综合效应量分布，证实全库离散度严重超标（$V_\sigma = 56.87\%$），击穿宏观综合的统计同质性前提。

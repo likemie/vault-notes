@@ -135,7 +135,8 @@ updated: 2026-12-08
 >   1. **教学策略（Pedagogical approaches）** 如[[Metacognition\|元认知]]与自我调节、同伴辅导、反馈策略、拼读教学；
 >   2. **组织与制度策略（Institutional approaches）** 如[[Extending School Time|延长在校时间]]、小班化教学、[[Tracking\|能力分组]]设置；
 >   3. **人际与关系策略（Relational approaches）** 如家长参与、行为干预策略、导师指导计划。[[Argument_Torres_2022_BarriersMechanisms\|(Torres, 2022a, p. 111)]]
-> - **学段与非学业指标横向扩充（2014 年拓展）** EEF 后续将工具包范畴系统延伸至学前早期教育阶段，开发独立的“早期教育工具包”（Early Years Toolkit）；同时突破单一统考成绩（attainment）限制，将[[Self-control\|自我控制]]、身心韧性与社会情感发展等非学业产出纳入综合评价视野。[[Argument_Edovald_Nevill_2021_ECNUROE\|(Edovald & Nevill, 2021, p. 54)]]
+> - **学段与非学业指标横向扩充（2014 年拓展）** EEF 后续将工具包范畴系统延伸至学前早期教育阶段，开发独立的“早期教育工具包”（Early Years Toolkit）；同时突破单一统考成绩（attainment）限制，将[[Self-control\|自我控制]]、身心韧性与社会情感发展等非学业产出纳入综合评价视野。[[Argument_Edovald_Nevill_2021_ECNUROE\|(Edovald & Nevill, 2021, p. 54)]] 截至 2016 年，工具包已涵盖 34 项学校学业提升主题，配套早期教育工具包覆盖 12 项主题，并以“25 人标准班级年度额外支出”（含无新增物资时的教师培训成本）为口径估算从 £（不高于 2,000 英镑）至 £££££（超过 30,000 英镑）的五级成本，结合投资持续期（如小班化仅在资助期内有效、技术设备持续 3 至 5 年、教师专业发展效应更持久）支持学校权衡成本效益。
+> - **认识论定位与近端/远端效应格局** 工具包以“有效过什么（what has worked）”界定比较性元分析的证据性质，强调累计结果反映的是过去约 30 年相对于当时常规教学[[Counterfactual\|反事实]]（counterfactual）的历史表现，为学校识别一致正向的“高胜算选项（good bets）”与平均成效较低的“低胜算选项（long odds）”，服务于专业判断与校本探究，从而回应[[Gert Biesta\|格特·比斯塔]]（Gert Biesta, 2007, 2010）在认识论、实践与民主参与层面的质疑。跨主题汇总同时显示，直接作用于教与学互动的近端干预（如反馈、元认知与自我调节、同伴辅导、一对一辅导与合作学习）平均效应量集中在 0.4 至 0.6 区间，而绩效工资、班级规模、能力分组与校服等远端结构因素平均效应明显偏低。[[Argument_Higgins_2016_IJRME\|(Higgins & Katsipataki, 2016)]]
 > - **三大设计灵感来源** 承袭[[John Hattie\|约翰·哈蒂]]（[[John Hattie]], 2008）的做法将多元异质发现置于统一量表横向比较；借鉴 Sipe and Curlette (1996) 优先采纳具有清晰[[Causality\|因果推断]]基础的实验与准[[Experimental Research\|实验研究]]；汲取[[Robert Marzano\|罗伯特·马扎诺]]（[[Robert Marzano]], 1998）的实践导向提供直接指导课堂行动的常识化表述。[[Argument_Higgins_2016_ROE\|(Higgins, 2016, p. 47)]]
 
 > [!dimension] 六维信息结构与三层解析框架（[[Argument_Higgins_2016_ROE\|Higgins, 2016]]; [[Argument_Torres_2022_BarriersMechanisms\|Torres, 2022a]]）
@@ -189,9 +190,9 @@ updated: 2026-12-08
 ---
 
 > [!indicators] 核心指标与采纳率
-> - **学校采纳率** [[OECD\|经合组织]]（OECD）跨国政策调查数据显示，截至 2017 年，英格兰已有 **70% 的中学校长**在校本决策中常规参考 Toolkit，使其成为全球覆盖面最广的循证信息平台之一。[[Argument_Torres_2022_BarriersMechanisms\|(Torres, 2022a, pp. 110–111)]]
+> - **学校采纳率** 英国国家审计署（National Audit Office, NAO, 2015）报告英格兰已有 **64% 的学校**参考该工具包；[[OECD\|经合组织]]（OECD）跨国政策调查数据显示，截至 2017 年，英格兰已有 **70% 的中学校长**在校本决策中常规参考 Toolkit，使其成为全球覆盖面最广的循证信息平台之一。[[Argument_Torres_2022_BarriersMechanisms\|(Torres, 2022a, pp. 110–111)]]
 > - **实证体量储备** 汇总全球超过 5,500 项教育实证研究，涵盖 30 余类中小学关键教学与管理策略。[[Argument_Cowen_2015_CHESS\|(Cowen et al., 2015, p. 19)]]
-> - **资助联动杠杆** 推动 [[Education Endowment Foundation\|EEF]] 自主资助超过 200 项学校现场大规模 [[Randomised Controlled Trials\|RCT]] 试验，并将最新本土因果发现实时回填至工具包矩阵。
+> - **资助试验回填** 2011 至 2015 年间 EEF 已委托开展 115 项新实验试验，覆盖英格兰超过 75 万名学生，用于回填工具包并检验既有元分析模式对后续干预成效的预测力（EEF, 2014; [[Argument_Higgins_2016_IJRME\|Higgins & Katsipataki, 2016]]）；此后自主资助试验累计超过 200 项，持续动态更新工具包矩阵。
 
 > [!finding-cards] 实践价值与效能甄别
 > - **挤出缺乏实证支持的伪科学干预** 在破除[[Learning Styles|学习风格]]理论、脑科学骗局等教育神话方面发挥了关键筛选作用，被一线教师誉为“通往高质量证据的捷径”。[[Argument_Cowen_2015_CHESS\|(Cowen et al., 2015, pp. 20, 40)]]
@@ -242,6 +243,7 @@ updated: 2026-12-08
 > - [[Argument_Gough_2022_EvidenceOnEIPP\|Gough et al. (2022)]] — 调查国际 15 个证据门户，将 Toolkit 确立为通用策略类[[Systematic Review\|系统综述]]标杆，剖析单向传播失效（[[Literacy Octopus\|识字八爪鱼]] [[Randomised Controlled Trials\|RCT]]）及向 [[Research Schools Network\|RSN]] 深度护航的演进逻辑。
 > - [[Argument_Torres_2022_BarriersMechanisms\|Torres (2022a)]] — 呈现[[OECD\|经合组织]]政策调查中 Toolkit 的 70% 采纳率与信息促成机制，并援引顾青团队（Gu et al., 2021）实证剖析最终学业产出的时间滞后。
 > - [[Argument_Higgins_2016_ROE\|Higgins (2016)]] — 系统拆解 Toolkit 的方法论架构、[[Umbrella Review\|伞状综述]]设计、六维信息结构及与 Hattie、Marzano 传统的渊源。
+> - [[Argument_Higgins_2016_IJRME\|Higgins and Katsipataki (2016)]] — 详述工具包比较性元分析的检索加权、月度进步折算、五级挂锁与 25 人班成本假设，主张以“有效过什么”支持专业判断。
 > - [[Argument_Simpson_2017_JEdPolicy\|Simpson (2017)]] — 批判 Toolkit [[Effect Size\|效应量]]计算在对照组基线、样本范围与定制测验敏感度上的三重系统偏差。
 > - [[Argument_Wrigley_2018_BERJ\|Wrigley (2018)]] — 批评 Toolkit 范畴聚合中的苹果与橙子问题，指出过度抽象抹杀了课堂复杂情境。
 > - [[Argument_Wrigley_2019_ERE\|Wrigley and McCusker (2019)]] — 穿透式剖析“体育参与”条目，揭示[[Meta-meta-analysis\|二阶元分析]]如何抹杀 [[Playing for Success]] 项目的独特因果机制。

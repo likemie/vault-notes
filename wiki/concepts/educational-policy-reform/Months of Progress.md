@@ -48,7 +48,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-09-16
-updated: 2026-11-11
+updated: 2026-12-08
 ---
 
 ---
@@ -84,7 +84,7 @@ updated: 2026-11-11
 
 > [!feature] 核心要素
 > - **常模成长标定（Normative Growth Benchmark）** 假定一个学年包含约 9 至 10 个教学月；学生在常规无特殊干预教学下，一学年的自然认知成长量约为 1.0 个标准差（$SD pprox 1.0$），因此每 $0.1$ 个标准差的增益被折算为约“+1 个月的额外进展”。
-> - **分级映射梯度** [[Education Endowment Foundation\|EEF]] 工具包建立了标准转换阶梯：$0 \sim 0.09$ 折算为 0–1 个月；$0.10 \sim 0.18$ 折算为 2 个月；$0.19 \sim 0.26$ 折算为 3 个月；$0.45 \sim 0.53$ 折算为 6 个月；高于 $0.63$ 折算为 8 个月及以上。
+> - **分级映射梯度与保守估计依据** 依据 Glass et al. (1984, p. 103) 关于小学学业测验 1.0 个标准差约等于一年级等值进步的观察，[[Education Endowment Foundation\|EEF]] 工具包建立了从 0 至 12 个月的 13 档标准转换阶梯：$-0.01\text{–}0.01$ 对应 0 个月（极低或无效应），$0.02\text{–}0.09$ 对应 1 个月，$0.10\text{–}0.18$ 对应 2 个月（低），$0.19\text{–}0.44$ 对应 3–5 个月（中），$0.45\text{–}0.69$ 对应 6–8 个月（高），$0.70$ 至 $>1.0$ 对应 9–12 个月（极高）。研发团队同时承认 1 个标准差对应一学年进步的关系随年龄递减（Hill et al., 2008 估计美国从幼儿园至十二年级，阅读年均进步由 1.52 降至 0.06 SD，数学由 1.14 降至 0.01 SD；Wiliam, 2010 估计除首尾年级外典型年增长为 0.3 至 0.4 SD），仍基于四项方法学考量选择以低龄学习者为锚的保守估计：研究情境往往最优化实施条件从而引发超实现偏倚（super-realisation bias, Cronbach et al., 1980）；干预推广与规模化后效应量通常会衰减（Wigelsworth et al., 2016）；教育研究中样本量越小往往效应量越大（Slavin & Smith, 2009; Cheung & Slavin, 2015）；一学年观测到的学业进步包含独立于学校教学的自然成熟增长（Luyten, 2006）。[[Argument_Higgins_2016_IJRME\|(Higgins & Katsipataki, 2016)]]
 > - **成本效能矩阵嵌入** 在工具包设计中，月度进展通常与“实施成本英镑符号（£ 至 £££££）”和“因果证据评级挂锁（Padlocks）”并行展示，形成多维决策矩阵。
 
 ---
@@ -125,7 +125,7 @@ updated: 2026-11-11
 > > [!axis] 通俗化传播效率 vs 科学测量保真度
 > > [[Educational Brokerage Agency\|证据中介机构]]与因果方法学者之间围绕证据交付尺度的长期冲突。
 > >
-> > - **[[Education Endowment Foundation\|EEF]] 工具包研发团队（Higgins et al., 2014）** 坚持认为普通中小学校长面临严重的专业统计认知门槛，直接抛出 Cohen's $d$ 会导致[[Evidence-Based Policy-Making|循证决策]]彻底受阻；月度进步指标提供了极其高效的跨干预横向沟通锚点。
+> > - **[[Education Endowment Foundation\|EEF]] 工具包研发团队（Higgins et al., 2014; [[Argument_Higgins_2016_IJRME\|Higgins & Katsipataki, 2016]]）** 认为实践者与学校管理者通常缺乏完整的统计学效应量背景，将效应量折算为额外学习月数是以一定精确性代价换取跨干预沟通可及性的权衡，并因超实现偏倚、规模化衰减与成熟效应而刻意采用偏保守的转换标准。
 > > - **定量因果学者团队（[[Argument_Gorard_2020_ROE\|Gorard et al., 2020]]; Baird & Pane, 2019）** 坚持认为通俗化不能以牺牲科学真实性为代价；简化的衍生隐喻掩盖了证据本身的脆弱性，诱发了对微弱效应项目的过度投资。
 
 > [!warning] 适用局限
@@ -134,4 +134,5 @@ updated: 2026-11-11
 ---
 
 > [!evidence-grid-a] 相关研究索引
+> - [[Argument_Higgins_2016_IJRME\|Higgins and Katsipataki (2016)]] — 阐释 EEF 工具包 0–12 个月效应量转换表的保守估计依据（超实现偏倚、规模化衰减、小样本效应与成熟增长），讨论可及性与精确性的权衡。
 > - [[Argument_Gorard_2020_ROE\|Gorard et al. (2020)]] — 系统评述并批评了 [[Education Endowment Foundation\|EEF]] 工具包所采用的月度进步指标，主张回归透明的组别均值、标准差与未调整[[Effect Size\|效应量]]报告。
