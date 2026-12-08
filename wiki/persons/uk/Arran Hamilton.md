@@ -1,9 +1,8 @@
 ---
 title: Arran Hamilton
 aliases:
-  - Hamilton, A.
   - 阿兰·汉密尔顿
-  - 汉密尔顿
+  - Hamilton, Arran
 summary: "英国教育咨询专家与政策研究者，Cognition Education 集团教育总监；曾任职于剑桥评估、诺德安达教育、教育发展信托与英国文化协会，长期与约翰·哈蒂合作撰写“可见的学习”系列白皮书，并将行为经济学认知偏误与实施科学引入教育改进工程（G.O.L.D. 模型）。"
 type: person
 cssclasses:
@@ -14,6 +13,9 @@ person_related_count: 32
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
+born: "c. 1975"
+died: ""
+lifespan: "c. 1975–至今"
 tags:
   - person/uk
   - visible-learning
@@ -85,7 +87,7 @@ updated: 2026-12-08
 > - **2018 — *Education cargo cults must die***（与 John Hattie 合著） 提出“教育货物崇拜”批判，揭露全球每年约 1,400 亿美元可自由支配教育预算流向缺乏学习影响证据之产品与培训的制度失灵。[[Argument_Hattie_Hamilton_2018_Corwin|(Hattie & Hamilton, 2018, pp. 7, 9)]]
 > - **2020 — *As good as gold? Why we focus on the wrong drivers in education***（与 John Hattie 合著） 系统映射 15 类行为经济学[[Cognitive Bias|认知偏误]]至教育采购与评价场景，厘清[[Classroom Observation|课堂观察]]、高利害测评与[[Meta-analysis|元分析]]三类[[Proxies for Learning|学习代理指标]]的分辨率局限。[[Argument_Hattie_Hamilton_2020_AsGoodAsGold|(Hattie & Hamilton, 2020a, pp. 6–19)]]
 > - **2020 — *Real gold versus fool's gold***（与 John Hattie 合著） 进一步探讨将教育产品与实践直接映射至有效证据以及有效实施方法的转换机制。[[Argument_Hattie_Hamilton_2020_Corwin|(Hattie & Hamilton, 2020b)]]
-> - **2021 — *Implementation science: The [[Visible Learning G.O.L.D. Model]]***（第一作者，与 John Hattie 合著） 整合卫生健康[[Implementation Science|实施科学]]、七种教育改进方法与行动理论对话，构建“目标搜寻—机会筛选—启动交付—回溯评估”四阶段教育改进元流程。[[Argument_Hamilton_Hattie_2021_Corwin|(Hamilton & Hattie, 2021, pp. 10, 41)]]
+> - **2021 — *Implementation science: The [[Visible Learning G.O.L.D. Model]]***（领衔撰写，与 John Hattie 合著） 整合卫生健康[[Implementation Science|实施科学]]、七种教育改进方法与行动理论对话，构建“目标搜寻—机会筛选—启动交付—回溯评估”四阶段教育改进元流程。[[Argument_Hamilton_Hattie_2021_Corwin|(Hamilton & Hattie, 2021, pp. 10, 41)]]
 
 ---
 
@@ -109,7 +111,7 @@ updated: 2026-12-08
 ---
 
 > [!person-network] 关系网络
-> - **核心合作者** [[John Hattie]] — 长期学术与政策写作伙伴，自 2018 年起共同撰写多份面向全球决策者与[[School Leadership|学校领导]]者的 Corwin 白皮书与实施科学指南。[[Argument_Hattie_Hamilton_2018_Corwin|(Hattie & Hamilton, 2018)]]; [[Argument_Hamilton_Hattie_2021_Corwin|(Hamilton & Hattie, 2021)]]
+> - **研究伙伴** [[John Hattie]] — 长期学术与政策写作伙伴，自 2018 年起共同撰写多份面向全球决策者与[[School Leadership|学校领导]]者的 Corwin 白皮书与实施科学指南。[[Argument_Hattie_Hamilton_2018_Corwin|(Hattie & Hamilton, 2018)]]; [[Argument_Hamilton_Hattie_2021_Corwin|(Hamilton & Hattie, 2021)]]
 > - **理论借鉴对象** [[Graham Nuthall]]（课堂三文化域理论）、[[Viviane Robinson]]（介入与绕开教师行动理论模型）、[[Herbert A. Simon]]（[[Bounded Rationality|有限理性]]研究）。[[Argument_Hattie_Hamilton_2020_AsGoodAsGold|(Hattie & Hamilton, 2020a, pp. 6, 13)]]; [[Argument_Hamilton_Hattie_2021_Corwin|(Hamilton & Hattie, 2021, p. 26)]]
 
 ---
@@ -122,6 +124,6 @@ updated: 2026-12-08
 > | [[Cognitive Bias]] | 概念 | 系统将 15 类行为经济学认知偏误映射至教育资源采购、课堂观察与元分析解读场景。 |
 > | [[Proxies for Learning]] | 概念 | 梳理课堂观察、高利害测评与元分析三类间接学习代理指标的分辨率边界。 |
 > | [[Implementation Science]] | 概念 | 将卫生健康实施科学引入教育改进，强调本地因果条件、教师信念与共同问责。 |
-> | [[Visible Learning G.O.L.D. Model]] | 方法 | 作为第一作者与约翰·哈蒂联合提出四阶段结构化教育改进与规模化实施流程。 |
+> | [[Visible Learning G.O.L.D. Model]] | 方法 | 与约翰·哈蒂联合提出四阶段结构化教育改进与规模化实施流程。 |
 > | [[Cognition Education]] | 事实 | 出任该教育咨询集团教育总监，主导跨国教育改进项目交付与可见学习商业化推广。 |
 > | [[John Hattie]] | 人物 | 长期合著伙伴，共同推动可见的学习阵营从效应量排序转向证据筛选与实施工程。 |

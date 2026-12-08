@@ -7,7 +7,7 @@ aliases:
 summary: "测评工具或结果指标对实际课程与课堂教学实施差异产生响应的程度，是元分析与因果评估中跨测验比较效应量时决定测量有效性的关键调节属性。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 18
+related_count: 17
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -36,7 +36,6 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[John Hattie]]"
-  - "[[Alexander Hamilton]]"
   - "[[Arran Hamilton]]"
   - "[[Dylan Wiliam]]"
 related_facts: []
@@ -82,7 +81,7 @@ updated: 2026-12-08
 > [!concept-proposition] 命题一｜测评教学敏感性差异直接约束[[Meta-analysis|元分析]]效应量的跨研究可比性
 > **测验敏感度[[Interaction Effect|调节效应]]** 若忽视底层研究结果测评在教学敏感性上的层级差异，元分析汇总与跨干预横向比较极易将测验贴近度误判为干预自身效力。
 
-> [!claim] [[John Hattie|Hattie, J.]], & [[Alexander Hamilton|Hamilton, A.]]
+> [!claim] [[John Hattie|Hattie, J.]], & Hamilton, A.
 > **将教学敏感性纳入元分析调节变量** [[John Hattie|约翰·哈蒂]]与[[Arran Hamilton|阿兰·汉密尔顿]]指出，结果测验对教学的敏感性不均是解读元分析实践意涵时的主要制约；若元分析在编码阶段系统纳入 Ruiz-Primo 等人的五级课程距离分类作为调节变量，将能大幅提高对效应量变异的解释精度（[[Argument_Hattie_Hamilton_2020_Corwin|Hattie & Hamilton, 2020b, Appendix, p. 9]]）。
 
 > [!claim] [[Dylan Wiliam|Wiliam, D.]]

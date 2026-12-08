@@ -2,15 +2,13 @@
 title: Alexander Hamilton
 aliases:
   - 亚历山大·汉密尔顿
-  - 汉密尔顿
-  - Hamilton, A.
 summary: "美国建国先驱、首任美国财政部长，国家干预主义与幼稚工业保护论的鼻祖；1791 年向美国国会呈递纲领性文献《关于制造业的报告》，主张以保护关税、奖励先进设备引进、设立发明特许权及国家资助基础设施等系统手段培育新兴制造工业，其工业追赶思想深刻启蒙了弗里德里希·李斯特（Friedrich List），成为后发国家技术赶超与国家创新系统学派的早期思想渊源。"
 type: person
 cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 8
+person_related_count: 7
 person_related_level: 0
 person_related_stars: "☆"
 person_related_color: "#e5e7eb"
@@ -28,7 +26,6 @@ related_concepts:
 related_methods: []
 related_persons:
   - "[[Friedrich List]]"
-  - "[[Arran Hamilton]]"
   - "[[Thomas Jefferson]]"
 related_arguments:
   - "[[Argument_Freeman_1995_CJE]]"
@@ -50,7 +47,7 @@ updated: 2026-12-08
 > - **代表贡献** 1791 年向[[United States Congress|美国国会]]提交《关于制造业的报告》（*Report on Manufactures*），奠定了美国早期依托高关税与国家基础设施推动制造业起飞的体制框架，直接启发了[[Friedrich List|弗里德里希·李斯特]]的国家政治经济学。
 
 > [!citation-card] 人物定位的关键来源
-> 在 19 世纪后半叶超越英国方面，美国当然比德国更加成功；而李斯特在旅居美国期间获益良多，尤其是从[[Arran Hamilton|汉密尔顿]] 1791 年的《关于制造业的报告》中汲取了极其深厚的思想养分。[[Argument_Freeman_1995_CJE|(Freeman, 1995, pp. 7–8)]]
+> 在 19 世纪后半叶超越英国方面，美国当然比德国更加成功；而李斯特在旅居美国期间获益良多，尤其是从汉密尔顿 1791 年的《关于制造业的报告》中汲取了极其深厚的思想养分。[[Argument_Freeman_1995_CJE|(Freeman, 1995, pp. 7–8)]]
 >
 > *The United States was of course even more successful than Germany in overtaking Britain in the second half of the nineteenth century and List had learnt a great deal from his residence in the United States and especially from Hamilton's (1791) Report on Manufactures.*
 

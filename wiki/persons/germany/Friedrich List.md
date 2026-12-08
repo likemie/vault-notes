@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 13
+person_related_count: 12
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -36,7 +36,6 @@ related_methods: []
 related_persons:
   - "[[Bengt-Åke Lundvall]]"
   - "[[Alexander Hamilton]]"
-  - "[[Arran Hamilton]]"
   - "[[Chris Freeman]]"
 related_arguments:
   - "[[Argument_Freeman_1995_CJE]]"
@@ -50,11 +49,11 @@ updated: 2026-12-08
 
 > [!person-profile] 人物档案
 > - **身份位置** 德国（普鲁士与德意志关税同盟时期）著名经济学家、政治家，历史学派先驱；历任蒂宾根大学教授、德意志工商同盟代表。
-> - **核心角色** 后发国家[[Technological Catch-up|技术赶超]]与[[National Innovation System|国家创新系统]]理论思想雏形的奠基者；从生产力论出发挑战英国古典自由放任[[Paradigm|范式]]。
+> - **核心角色** 后发国家[[Technological Catch-up|技术赶超]]与[[National Innovation System|国家创新系统]]理论思想雏形的开创者；从生产力论出发挑战英国古典自由放任[[Paradigm|范式]]。
 > - **代表贡献** 创立国家政治经济学体系（The National System of Political Economy），提出[[Intellectual Capital|智力资本]]与国家生产力积累学说，倡导依托关税保护与国家技术教育体系实现工业追赶。
 
 > [!citation-card] 人物定位的关键来源
-> 该作者记忆所及，最早使用“国家[[Systems of Innovation|创新系统]]”表述的是[[Bengt-Åke Lundvall|本格特-奥克·伦德瓦尔]]（Bengt-Åke Lundvall, 1992）；然而正如他及其同事首先承认的那样，这一思想实际上至少可以追溯至弗里德里希·李斯特在 1841 年提出的《政治经济学的国民体系》，该书完全可以被冠以《国家创新系统》之名。[[Argument_Freeman_1995_CJE|(Freeman, 1995, p. 5)]]
+> 就本人记忆所及，最早使用“国家[[Systems of Innovation|创新系统]]”表述的是[[Bengt-Åke Lundvall|本格特-奥克·伦德瓦尔]]（Bengt-Åke Lundvall, 1992）；然而正如他及其同事首先承认的那样，这一思想实际上至少可以追溯至弗里德里希·李斯特在 1841 年提出的《政治经济学的国民体系》，该书完全可以被冠以《国家创新系统》之名。[[Argument_Freeman_1995_CJE|(Freeman, 1995, p. 5)]]
 >
 > *According to this author's recollections, the first person to use the expression 'National System of Innovation' was Bengt-Åke Lundvall... However, as he and his colleagues would be the first to agree, the idea actually goes back at least to Friedrich List's conception of 'The National System of Political Economy' (1841), which might just as well have been called 'The National System of Innovation'.*
 
@@ -115,11 +114,11 @@ updated: 2026-12-08
 ---
 
 > [!person-network] 关系网络
-> - **思想前驱** [[Alexander Hamilton]] — [[Arran Hamilton|汉密尔顿]]《制造业报告》（1791）关于保护新兴制造工业的思想深刻启发了李斯特。
+> - **思想前驱** [[Alexander Hamilton]] — 汉密尔顿《制造业报告》（1791）关于保护新兴制造工业的思想深刻启发了李斯特。
 > - **理论论敌** Adam Smith — 李斯特系统批判斯密将财富等同于商品与实物资本的狭隘视角，确立生产力学说。
 > - **理论论敌** Jean-Baptiste Say — 批判萨伊关于政府干预只能带来负面影响的自由放任论调。
 > - **思想继承者** [[Chris Freeman]] — 弗里德里希·李斯特的国家政治经济学被弗里德里希追溯为[[National Innovation System|国家创新系统]]的真正理论母体。
-> - **思想继承者** [[Bengt-Åke Lundvall]] — 伦德瓦尔等当代学者公认李斯特是国家[[Systems of Innovation|创新系统]]与互动学习的思想奠基人。
+> - **思想继承者** [[Bengt-Åke Lundvall]] — 伦德瓦尔等当代学者公认李斯特是国家[[Systems of Innovation|创新系统]]与互动学习的思想先驱。
 
 ---
 

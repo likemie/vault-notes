@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: "us"
 person_region: "us"
-person_related_count: 16
+person_related_count: 15
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -45,8 +45,7 @@ related_theories:
 related_methods: []
 related_instruments:
   - "[[Torrance Tests of Creative Thinking]]"
-related_persons:
-  - "[[Alexander Hamilton]]"
+related_persons: []
 related_facts: []
 related_arguments:
   - "[[Argument_Guo_2025_TSC]]"
@@ -59,8 +58,8 @@ updated: 2026-12-08
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 美国广告家、应用创造学奠基人、BBDO 广告公司联合创始人、纽约州立大学布法罗分校[[Creativity\|创造力]]研究先驱。
-> - **核心角色** 20 世纪应用创造力运动（Applied Creativity Movement）的奠基人，打破了创造力仅属少数[[Aesthetic Genius|艺术天才]]的唯心神话，将[[Divergent Thinking\|发散思维]]与创新构想转化为大众可学、可练、可操作的标准化规程。
+> - **身份位置** 美国广告家、应用创造学开创者、BBDO 广告公司联合创始人、纽约州立大学布法罗分校[[Creativity\|创造力]]研究先驱。
+> - **核心角色** 20 世纪应用创造力运动（Applied Creativity Movement）的开创者，打破了创造力仅属少数[[Aesthetic Genius|艺术天才]]的唯心神话，将[[Divergent Thinking\|发散思维]]与创新构想转化为大众可学、可练、可操作的标准化规程。
 > - **代表贡献** 创立[[Brainstorming\|头脑风暴]]法、联合开创[[Creative Problem Solving\|创造性问题解决]]（Osborn-Parnes CPS）模型雏形、提出包含 73 问的创造力设问检核表（[[SCAMPER]] 雏形）。
 
 > [!citation-card] 人物定位的关键来源
@@ -69,10 +68,10 @@ updated: 2026-12-08
 ---
 
 > [!timeline] 生平与职涯
-> - **1888 年** 出生于美国纽约州布朗克斯，后考入[[Alexander Hamilton|汉密尔顿]]学院获得文学学士学位，早期从事新闻报道与营销企划。
+> - **1888 年** 出生于美国纽约州布朗克斯，后考入汉密尔顿学院获得文学学士学位，早期从事新闻报道与营销企划。
 > - **1919–1928 年** 与布鲁斯·巴顿等合伙创立广告代理机构，后合并壮大为全球知名广告巨头 BBDO（Batten, Barton, Durstine & Osborn），担任执行副总裁。
 > - **1939–1942 年** 在 BBDO 内部为克服员工开会时相互批评导致的灵感萎缩，正式开发并推行“有组织的[[Brainstorming\|头脑风暴]]（Brainstorming）”工作坊。
-> - **1948–1953 年** 出版《Your Creative Power》与奠基性代表作《Applied Imagination》，系统阐明头脑风暴四大法则与 73 问检核表。
+> - **1948–1953 年** 出版《Your Creative Power》与代表作《Applied Imagination》，系统阐明头脑风暴四大法则与 73 问检核表。
 > - **1954 年** 创立非营利性学术机构“[[Creativity\|创造性]]教育基金会（CEF）”，与悉尼·帕内斯（Sidney Parnes）合作建立布法罗创造力研究学派，创立全球首个应用创造力学术研讨会（CPSI）。
 > - **1966 年** 逝世于纽约州布法罗，其思想由帕内斯、埃伯尔（Eberle）与伊萨克森（Isaksen）等学者进一步发展为严密学术体系。
 
@@ -127,7 +126,7 @@ updated: 2026-12-08
 > | 条目 | 类型 | 贡献 |
 > |:-----|:-----|:-----|
 > | [[Brainstorming]] | 概念 | 创始人，提出四大基本原则与头脑风暴操作规程。 |
-> | [[Creative Problem Solving]] | 理论 | 共同奠基人，创立 Osborn-Parnes CPS 模型雏形。 |
+> | [[Creative Problem Solving]] | 理论 | 共同创立者，创立 Osborn-Parnes CPS 模型雏形。 |
 > | [[SCAMPER]] | 概念 | 思想源头，提供最初的 73 项设问创新检核清单。 |
 > | [[Creativity Training]] | 概念 | 实践先驱，开创全球首批系统化[[Creativity\|创造力]]教学与演练项目。 |
 > | [[Creativity\|创造性]]教育基金会（Creative Education Foundation, CEF） | 组织 | 奥斯本创立的学术传播与实践组织。 |

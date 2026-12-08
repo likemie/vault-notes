@@ -10,7 +10,7 @@ summary: "实验研究中使实验者或受试者不知道受试者所属研究�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 23
+method_related_count: 22
 method_related_level: 2
 method_related_stars: "⭐⭐"
 method_related_color: "#dcfce7"
@@ -46,7 +46,6 @@ related_arguments:
   - "[[Argument_Wrigley_2019_ERE]]"
 related_persons:
   - "[[John Hattie]]"
-  - "[[Arran Hamilton]]"
 status: active
 created: 2026-05-31
 updated: 2026-12-08
@@ -116,7 +115,7 @@ updated: 2026-12-08
 > [!method-limits] 方法局限
 > - **教育现场双盲与单盲的实施困境** 医学试验可通过糖丸实现双盲，而教育研究连单盲也往往难以落实（Sullivan, 2011）：交付新读写项目的教师清楚自己正在尝试新方案并常伴随额外热忱，不同班级的学生在课间相互交流，加之许多干预由研究者亲自设计与示范，极易将安慰剂效应、[[Hawthorne Effect|霍桑效应]]与研究者期望偏倚混入处理效应（[[Argument_Hattie_Hamilton_2020_Corwin|Hattie & Hamilton, 2020b, pp. 9–10]]；[[Argument_Wrigley_2019_ERE|Wrigley & McCusker, 2019, pp. 114–115]]）。
 > - **掩饰策略的伦理张力** 通过“误导”参与者[[Research Topic|研究主题]]来降低需求特征，与[[Informed Consent|知情同意]]原则存在张力，须满足严格的伦理正当性条件（[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16|Cohen et al., 2011, Ch16, p. 315]]）。
-> - **补救方式** 除在单研究层面采用客观结果测量、第三方盲评及透明报告局限外，[[John Hattie|约翰·哈蒂]]（[[John Hattie]]）与阿里尔·[[Arran Hamilton|汉密尔顿]]（Arriel Hamilton）指出，这正是格拉斯（Glass）创立[[Meta-analysis|元分析]]的动因之一：通过汇集大规模研究群体（[[Wisdom of Crowds|群体智慧]]），在宏观层面稀释个别研究者的期望声量与局部偏倚（[[Argument_Hattie_Hamilton_2020_Corwin|Hattie & Hamilton, 2020b, p. 10]]）。
+> - **补救方式** 除在单研究层面采用客观结果测量、第三方盲评及透明报告局限外，[[John Hattie|约翰·哈蒂]]（[[John Hattie]]）与阿里尔·汉密尔顿（Arriel Hamilton）指出，这正是格拉斯（Glass）创立[[Meta-analysis|元分析]]的动因之一：通过汇集大规模研究群体（[[Wisdom of Crowds|群体智慧]]），在宏观层面稀释个别研究者的期望声量与局部偏倚（[[Argument_Hattie_Hamilton_2020_Corwin|Hattie & Hamilton, 2020b, p. 10]]）。
 
 ---
 

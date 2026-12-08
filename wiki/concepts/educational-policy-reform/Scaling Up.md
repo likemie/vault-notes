@@ -9,7 +9,7 @@ aliases:
 summary: "将已被证实有效的教育改进方案、教学实践或改进元流程从单一试点学校推广至多所学校乃至全系统的过程；其成败取决于变革幅度与传播机制的匹配程度，核心目标在于实现跨站点的成效保真度。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 15
+related_count: 14
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -34,7 +34,6 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[John Hattie]]"
-  - "[[Alexander Hamilton]]"
   - "[[Richard Elmore]]"
   - "[[Arran Hamilton]]"
 related_facts: []
@@ -56,7 +55,7 @@ updated: 2026-12-08
 > - **用途** 用于诊断各类教育改革项目在跨校推广时为何出现“试点有效、推广失灵”的现象，并指导政策制定者在方案标准化与本地自主改编之间作出策略选择。
 > - **边界** 教育改进中的规模化不等同于单纯的行政扩编或院校合并，其关注焦点在于教学成效与改进行动机制在异质情境中的再生能力。
 
-> [!citation-card] [[John Hattie|哈蒂]]与[[Alexander Hamilton|汉密尔顿]]论以元适应实现规模化成效保真度
+> [!citation-card] [[John Hattie|哈蒂]]与汉密尔顿论以元适应实现规模化成效保真度
 > G.O.L.D. 或许属于元适应类别：一组（可调整的）建议流程，旨在帮助教育者发现本地需求，并设计、实施和评估适合本地的干预措施。我们认为，规模化推广类似 G.O.L.D. 的方法可能比推广某项特定干预措施更有前景，因为特定干预往往只适用于部分情境。由此我们获得的是成效保真度，而非对在本地几乎不增加价值的方法进行统一实施。[[Argument_Hamilton_Hattie_2021_Corwin|(Hamilton & Hattie, 2021, p. 40)]]
 >
 > *G.O.L.D. would perhaps fit into the category of meta-adaption: A set of suggested processes (which can be varied) that have been fashioned to help educators discover local needs and then design, implement, and evaluate locally suitable interventions. Our belief is that there might be more mileage in scaling up G.O.L.D.-like approaches than in scaling up a specific intervention that may be suitable for some contexts but not for others. We then get fidelity of impact rather than uniform implementation of approaches that add little value in the local context.*

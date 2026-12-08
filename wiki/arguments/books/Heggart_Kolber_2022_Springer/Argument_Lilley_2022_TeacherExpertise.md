@@ -7,7 +7,7 @@ title: "Argument_Lilley_2022_TeacherExpertise"
 argument_key: "Argument_Lilley_2022_TeacherExpertise"
 argument_display_title: "The demise of teacher expertise and agency by the “evidence-based discourse”"
 argument_kind: "book-chapter"
-argument_related_count: 69
+argument_related_count: 68
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -81,7 +81,6 @@ related_persons:
   - "[[Sir Kevan Collins]]"
   - "[[Robert Marzano]]"
   - "[[Dylan Wiliam]]"
-  - "[[Alexander Hamilton]]"
   - "[[Robert Slavin]]"
   - "[[Adrian Simpson]]"
 related_facts:
@@ -111,7 +110,7 @@ sources:
 part_of: "[[Heggart_Kolber_2022_Springer]]"
 status: draft
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
@@ -226,7 +225,7 @@ updated: 2026-12-07
 > [!critique-method] 针对哈蒂与二阶元分析的四重方法论反证（pp. 51–52）
 > - **高排名策略内部的负效应与高失效率** [[Dylan Wiliam|迪伦·威廉]]（Wiliam, 2014）与 Nielsen and Klitmøller（2017）指出，哈蒂自身引用的报告显示 **38%** 的研究证明反馈并不起作用；哈蒂详述的大多数影响因素均包含大量报告负向效应量的原始研究，说明干预措施往往在特定情境下失效。
 > - **美国官方清算中心的相反结论** 美国规模最大的教育证据机构 WWC 的审查结果与哈蒂截然相反，指出大多数教育干预缺乏可靠证据支持，以致丹尼尔·威林厄姆（Willingham, 2018）戏称其应改名为无效干预清算中心（The What Does NOT Work Clearing House）。
-> - **面对压力后的立场退缩** 在基层教师与学术界同行评议的双重压力下，哈蒂与[[Alexander Hamilton|汉密尔顿]]（Hattie & Hamilton, 2020, p. 3）退守称课堂中大多数做法“勉强算有点用”（'sorta' work），与此前宣称可通过效应量锁定“最有效方法”的确定性立场形成鲜明反差。
+> - **面对压力后的立场退缩** 在基层教师与学术界同行评议的双重压力下，哈蒂与汉密尔顿（Hattie & Hamilton, 2020, p. 3）退守称课堂中大多数做法“勉强算有点用”（'sorta' work），与此前宣称可通过效应量锁定“最有效方法”的确定性立场形成鲜明反差。
 > - **教育复杂性与多目标冲突** [[Robert Slavin|罗伯特·斯莱文]]（Slavin, 2018）批评将复杂教学拆解为孤立因素并按效应量排名的做法既错误又具误导性；比斯塔（[[Argument_Biesta_2010_SPE|Biesta, 2010, p. 494]]; 2015, p. 82）指出教育远超单纯的学业成绩，狭隘聚焦学业成绩会侵蚀负责任的民主专业主义；本·戈德克雷（Goldacre, 2016）亦提醒现实“远比那复杂得多”。
 
 > [!example]- 知识普及实践：整理 50+ 篇同行评议批判文献博客

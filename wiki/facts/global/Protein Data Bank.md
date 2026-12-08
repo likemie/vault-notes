@@ -11,7 +11,7 @@ subtype: program
 region: global
 fact_region: "global"
 fact_kind: "program"
-fact_related_count: 17
+fact_related_count: 16
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -35,7 +35,6 @@ related_theories: []
 related_methods: []
 related_instruments: []
 related_persons:
-  - "[[Alexander Hamilton]]"
   - "[[Michael Kratsios]]"
 related_facts:
   - "[[National Science Foundation]]"
@@ -51,7 +50,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-07
-updated: 2026-11-14
+updated: 2026-12-08
 ---
 
 ---
@@ -83,7 +82,7 @@ updated: 2026-11-14
 ---
 
 > [!dev-timeline] PDB 半个世纪的发展演变脉络
-> - **1971 — 布鲁克海文国家实验室创设初期** 瓦尔特·[[Alexander Hamilton|汉密尔顿]]（Walter Hamilton）与[[Cold Spring Harbor Laboratory|冷泉港实验室]]共同推动建立 PDB，最初仅收录包括肌红蛋白、血红蛋白在内的 7 个晶体结构。
+> - **1971 — 布鲁克海文国家实验室创设初期** 瓦尔特·汉密尔顿（Walter Hamilton）与[[Cold Spring Harbor Laboratory|冷泉港实验室]]共同推动建立 PDB，最初仅收录包括肌红蛋白、血红蛋白在内的 7 个晶体结构。
 > - **1980s–1990s — 晶体衍射与核磁共振数据爆发** 随着同步辐射光源与多维 NMR 技术的普及，收录结构突破万件，正式确立国际期刊强制交存准则。
 > - **2003 — 组建全球蛋白质数据库联盟（wwPDB）** 形成由美国 RCSB PDB、欧洲 PDBe、日本 PDBj 及后来加入的生物核磁共振数据银行（BMRB）构成的四方联合治理架构。
 > - **2010s–至今 — 冷冻电镜革命与 AI 蛋白质折叠颠覆** 冷冻电镜（Cryo-EM）使复杂超大分子机器解析呈现爆炸式增长；PDB 累积的 20 余万个高质量原子级结构，直接成为 DeepMind 训练 [[AlphaFold|AlphaFold 1]]/2/3 及 ESMFold 的决定性金矿。
@@ -101,7 +100,7 @@ updated: 2026-11-14
 ---
 
 > [!indicators] 影响力与科学贡献维度
-> - **AI 赋能生命科学的奠基石** 没有 PDB 五十年积累的高纯度实验数据，AlphaFold 等 AI 预测模型根本无法习得复杂的量子力学与生物立体化学规律。
+> - **AI 赋能生命科学的基础设施** 没有 PDB 五十年积累的高纯度实验数据，AlphaFold 等 AI 预测模型根本无法习得复杂的量子力学与生物立体化学规律。
 > - **全球新药靶点发现枢纽** 全球绝大多数新型抗癌药物、抗病毒药物与酶抑制剂的分子对接与靶点设计均基于 PDB 提供的空间三维结构。
 > - **开放科学典范** 确立了现代生物医学领域“纳税人资助的实验数据必须无条件向全球开源”的伦理与制度共识。
 

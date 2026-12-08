@@ -54,7 +54,7 @@ updated: 2026-12-08
 ---
 
 > [!def] Wiggle Tool
-> **微调工具（Wiggle Tool）** 是由[[Cognition Education|认知教育集团]]（Cognition Education, 2020）开发、并由阿兰·[[Arran Hamilton|汉密尔顿]]（Arran Hamilton）与[[John Hattie|约翰·哈蒂]]（John Hattie）嵌入 [[Visible Learning|可见的学习]] G.O.L.D. 模型的结构化方案设计与迭代分析方法。该方法将一项备选教育改进活动拆解为若干关键实施特征，为每项特征枚举多个可替代的操作变体，结合实证研究证据与本地资源条件完成预评估筛选，并在后续实施期间配合[[Clear Box Evaluation|清晰箱评估]]进行“边走边调”（Wiggle on the Go）。[[Argument_Hamilton_Hattie_2021_Corwin|(Hamilton & Hattie, 2021, pp. 24–25, 36–37, 40)]]
+> **微调工具（Wiggle Tool）** 是由[[Cognition Education|认知教育集团]]（Cognition Education, 2020）开发、并由[[Arran Hamilton|阿兰·汉密尔顿]]（Arran Hamilton）与[[John Hattie|约翰·哈蒂]]（John Hattie）嵌入 [[Visible Learning|可见的学习]] G.O.L.D. 模型的结构化方案设计与迭代分析方法。该方法将一项备选教育改进活动拆解为若干关键实施特征，为每项特征枚举多个可替代的操作变体，结合实证研究证据与本地资源条件完成预评估筛选，并在后续实施期间配合[[Clear Box Evaluation|清晰箱评估]]进行“边走边调”（Wiggle on the Go）。[[Argument_Hamilton_Hattie_2021_Corwin|(Hamilton & Hattie, 2021, pp. 24–25, 36–37, 40)]]
 
 > [!method-scope] 方法范围
 > - **研究对象** 教育改进方案或培训项目的具体操作特征（如参与选拔机制、师资交付主体、激励方式、训后支持及周期排布）。
@@ -91,7 +91,7 @@ updated: 2026-12-08
 > 5. **结合清晰箱评估动态再调校** 在实施过程中追踪关键特征变动对评估指标的影响，及时保留有效微调并舍弃失效做法，并在跨校[[Scaling Up|规模化]]时授权他校重新开展本地微调。[[Argument_Hamilton_Hattie_2021_Corwin|(Hamilton & Hattie, 2021, pp. 37, 40)]]
 
 > [!method-stack] 整合设计
-> - **设计类型** 设计推演与实时评估双向耦合的混合迭代框架。
+> - **设计类型** 设计推演与实时评估双向联动的混合迭代框架。
 > - **先后顺序** 在方案筛选阶段先开展基于文献与本地能力的前瞻性矩阵推演，随后在实施阶段通过[[Mixed Methods Research|混合方法]]评估数据验证或修正既有变体选择。
 > - **整合点** 将每项可微调特征直接映射至[[Clear Box Evaluation|清晰箱评估]]中的过程观测指标与[[Dependent Variable|结果变量]]。
 > - **整合逻辑** 既利用前端推演避免盲目试错和低效投入，又通过后端实时数据克服复杂教育系统中的不可预先判定性。
@@ -118,7 +118,7 @@ updated: 2026-12-08
 
 > [!method-limits] 方法局限
 > - **组合复杂度上升** 当特征数量与变体数量增加时，全排列组合迅速膨胀，无法在单一周期内对所有组合开展实证对比。
-> - **证据覆盖不均** 并非所有特征维度都有高质量[[Meta-analysis|元分析]]或实证研究明确指引变体优劣，部分特征仍需依赖[[Clear Box Evaluation|清晰箱评估]]中的实时试错。
+> - **证据覆盖不均** 仅有部分特征维度拥有高质量[[Meta-analysis|元分析]]或实证研究明确指引变体优劣，其余特征仍需依赖[[Clear Box Evaluation|清晰箱评估]]中的实时试错。
 > - **过度改编风险** 若在本地微调中修改了干预的核心作用机制，可能导致成效保真度丧失。
 
 ---

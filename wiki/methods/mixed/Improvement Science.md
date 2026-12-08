@@ -6,7 +6,7 @@ summary: "将教育改进视为在真实系统中持续测试、反馈与迭代�
 type: method
 method_type: mixed
 method_family: "mixed"
-method_related_count: 44
+method_related_count: 43
 method_related_level: 4
 method_related_stars: "💎⭐"
 method_related_color: "#fef3c7"
@@ -56,7 +56,6 @@ related_methods:
   - "[[Case Study]]"
   - "[[Visible Learning G.O.L.D. Model]]"
 related_persons:
-  - "[[Alexander Hamilton]]"
   - "[[John Hattie]]"
 related_facts:
   - "[[OECD]]"
@@ -116,7 +115,7 @@ updated: 2026-12-08
 > - **组织研究与公共健康起源** 改进科学的方法论源自组织研究领域（Langley et al., 2009），并在公共健康领域积累了识别与追踪干预机制的系统经验。
 > - **2015 年 — 教育领域的系统建制化** 卡内基教学促进基金会（Carnegie Foundation for the Advancement of Teaching）推动改进科学在教育中的系统应用，确立了网络化改进社区（NIC）的核心组织形态（Bryk et al., 2015）。[[Argument_Peterson_2016_IJRME|(Peterson, 2016, p. 306)]]
 > - **2016 年 — 与实验科学的互补整合** 彼得森（[[Argument_Peterson_2016_IJRME|Peterson, 2016, pp. 306–307]]）提出将[[Mechanism Experiments|机制实验]]产出的“活性成分”输入改进网络，再由网络反馈新机制假设以供实验检验，打破“什么有效”与改进科学之间的[[Paradigm Wars|范式战争]]。
-> - **2021 年 — 元流程整合与成效保真度转向** [[Alexander Hamilton|汉密尔顿]]与[[John Hattie|哈蒂]]（[[Argument_Hamilton_Hattie_2021_Corwin|Hamilton & Hattie, 2021, pp. 6–10, 37–40]]）指出改进科学需与[[Implementation Science|实施科学]]及探究方法互补，据此建构 G.O.L.D. 四阶段元流程，主张[[Scaling Up|规模化推广]]能够因地制宜调适方案的改进元流程，以实现“成效保真度”（Fidelity of Impact）而非机械复制单一项目。
+> - **2021 年 — 元流程整合与成效保真度转向** 汉密尔顿与[[John Hattie|哈蒂]]（[[Argument_Hamilton_Hattie_2021_Corwin|Hamilton & Hattie, 2021, pp. 6–10, 37–40]]）指出改进科学需与[[Implementation Science|实施科学]]及探究方法互补，据此建构 G.O.L.D. 四阶段元流程，主张[[Scaling Up|规模化推广]]能够因地制宜调适方案的改进元流程，以实现“成效保真度”（Fidelity of Impact）而非机械复制单一项目。
 
 ---
 

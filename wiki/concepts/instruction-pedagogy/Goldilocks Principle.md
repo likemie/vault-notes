@@ -6,7 +6,7 @@ aliases:
 summary: "教学设计中将学习目标与任务难度控制在“既不太难也不无聊”的最适挑战区间，以激发学生学习投入、学习动机并最大化学习产出的教学原则。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 13
+related_count: 12
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -30,7 +30,6 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[John Hattie]]"
-  - "[[Alexander Hamilton]]"
   - "[[Arran Hamilton]]"
 related_facts: []
 related_arguments:
@@ -65,7 +64,7 @@ updated: 2026-12-08
 > [!concept-proposition] 命题一｜难度居于最适挑战区间的学习目标能够最大化[[Student Engagement|学习投入]]与产出
 > **适度挑战的激励机制** 只有当课堂目标同时满足高期望与动态适切性时，学生才会在认知上持续投入并产出更高的[[Learning Gain|学习增益]]。
 
-> [!claim] [[John Hattie|Hattie, J.]], & [[Alexander Hamilton|Hamilton, A.]]
+> [!claim] [[John Hattie|Hattie, J.]], & Hamilton, A.
 > **作为“六个大信息”之一的高期望与适度挑战** [[John Hattie|约翰·哈蒂]]与[[Arran Hamilton|阿兰·汉密尔顿]]在汇总逾 1,600 项[[Meta-analysis|元分析]]后指出，持高期望并落实金发姑娘原则（使挑战既不过难也不流于乏味）能够显著提升学生的学习投入与动机，并与了解先备学习、明确[[Success Criteria|成功标准]]、欢迎错误反馈及表层向深层学习建构共同构成高影响力教学的核心条件（[[Argument_Hattie_Hamilton_2020_Corwin|Hattie & Hamilton, 2020b, p. 23]]）。
 
 ---
