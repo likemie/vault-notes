@@ -2599,6 +2599,22 @@
     {
       "sentence": "**数据置信度**",
       "target": "wiki/concepts/research-methodology/Reliability.md"
+    },
+    {
+      "sentence": "为什么未能差异化？",
+      "target": "wiki/concepts/educational-philosophy/Alienation.md"
+    },
+    {
+      "sentence": "变革项目在启动前必须经过严格的目标搜寻，以确保所选挑战确实值得投入资源、获得各方共识、查明真实因果机制并锁定可测量的成功标准（p.",
+      "target": "wiki/concepts/competency-and-assessment/Success Criteria.md"
+    },
+    {
+      "sentence": "为青春期男生开设职业教育选修（如合作组装汽车项目）；提供学生自选主题的项目式学习（Project-Based Learning，PBL）课程",
+      "target": "wiki/concepts/comparative-education/Assemblage.md"
+    },
+    {
+      "sentence": "人工智能（Artificial Intelligence，AI）高风险学生早期预警系统；现金或实物出勤奖励；针对性毅力与自我调节训练",
+      "target": "wiki/concepts/educational-technology/Generative Artificial Intelligence.md"
     }
   ]
 }
