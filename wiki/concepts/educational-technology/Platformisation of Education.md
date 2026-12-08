@@ -7,28 +7,36 @@ aliases:
 summary: "由数据驱动并经由算法组织的在线平台生态系统全面介入教育实践的过程，与数字化、数据化协同重塑课堂空间边界、公私时空秩序、教育治理权力与全球生态代价。"
 type: concept
 domain: "educational-technology"
-related_count: 8
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 16
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - concept/educational-technology
   - theme/datafication
   - theme/educational-governance
   - theme/spatial-theory
 related_concepts:
-  - "[[Datafication of Learning]]"
+  - "[[Knowledge Management]]"
+  - "[[Massive Open Online Courses]]"
   - "[[Learning Analytics]]"
+  - "[[Theoretical Perspective]]"
+  - "[[Informationalization]]"
+  - "[[Research Translation]]"
+  - "[[Datafication of Learning]]"
+  - "[[Online Education]]"
   - "[[Data Infrastructure]]"
 related_theories:
+  - "[[Hegemony]]"
   - "[[Social Topology]]"
-  - "[[Spatial-Temporalities]]"
   - "[[Beyond-Human Spatialities]]"
+  - "[[Spatial-Temporalities]]"
 related_methods: []
 related_instruments: []
 related_persons:
   - "[[Sigrid Hartong]]"
-related_facts: []
+related_facts:
+  - "[[UNESCO]]"
 related_arguments:
   - "[[Argument_Beech_2025_CE]]"
 confidence: medium
@@ -40,15 +48,17 @@ updated: 2026-12-09
 ---
 
 > [!def] Platformisation of Education
-> 教育平台化（Platformisation of Education）是指以数据为燃料、以算法为组织机制的全球在线平台生态系统深入介入知识管理、教学互动与教育治理的结构性过程，这一转变在学界与联合国教科文组织（United Nations Educational, Scientific and Cultural Organization，UNESCO）的研究中得到重点剖析（van Dijck et al., 2017; UNESCO, 2021，转引自 [[Argument_Beech_2025_CE|Beech et al., 2025, pp. 190–192]]）。该过程通常与数字化（将信息转化为离散数字格式）及数据化（将既往质性信息量化并使其可见、可追踪和可监控）协同运作，合称平台化、数字化与数据化（Platformisation, Digitisation, and Datafication，PDD）。教育平台化涵盖大规模开放在线课程（Massive Open Online Courses，MOOCs）、Moodle 与 Google Classrooms 等学习平台，以及学习管理系统（Learning Management Systems，LMSs）和学习分析平台（Learning Analytic Platforms，LAPs），从空间构型、时空边界、治理权力与生态正义多重维度重塑当代教育。[[Argument_Beech_2025_CE|(Beech et al., 2025, pp. 190–192, 195–196)]]
+> 教育平台化（Platformisation of Education）是指以数据为燃料、以算法为组织机制的全球在线平台生态系统深入介入[[Knowledge Management|知识管理]]、教学互动与教育治理的结构性过程，这一转变在学界与[[UNESCO|联合国教科文组织]]（United Nations Educational, Scientific and Cultural Organization，UNESCO）的研究中得到重点剖析（van Dijck et al., 2017; UNESCO, 2021，转引自 [[Argument_Beech_2025_CE|Beech et al., 2025, pp. 190–192]]）。
+>
+> 该过程通常与数字化（将信息转化为离散数字格式）及数据化（将既往质性信息量化并使其可见、可追踪和可监控）协同运作，合称平台化、数字化与数据化（Platformisation, Digitisation, and Datafication，PDD）。教育平台化涵盖[[Massive Open Online Courses|大规模开放在线课程]]（Massive Open Online Courses，MOOCs）、Moodle 与 Google Classrooms 等学习平台，以及学习管理系统（Learning Management Systems，LMSs）和[[Learning Analytics|学习分析]]平台（Learning Analytic Platforms，LAPs），从空间构型、时空边界、治理权力与生态正义多重维度重塑当代教育。[[Argument_Beech_2025_CE|(Beech et al., 2025, pp. 190–192, 195–196)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 揭示数字平台作为组织社会与教育关系的基础架构，如何借由数据采集与算法排序重构教学与治理。
-> - **用途** 从空间理论视角穿透技术中立便利工具表象，剖析在线平台对此时此地课堂概念、公私时空边界、文化知识霸权与环境代价的深层影响。
-> - **边界** 区别于校园硬件信息化配备；平台化重点指向跨国平台生态、数据循环提取与算法化治理逻辑。
+> - **用途** 从空间[[Theoretical Perspective|理论视角]]穿透技术中立便利工具表象，剖析在线平台对此时此地课堂概念、公私时空边界、文化知识霸权与环境代价的深层影响。
+> - **边界** 区别于校园硬件[[Informationalization|信息化]]配备；平台化重点指向跨国平台生态、数据循环提取与算法化治理逻辑。
 
 > [!boundary]- 概念边界
-> - 不等于 数字化 — 数字化指把信息转换为离散数字数据格式的技术转化；平台化则涉及由算法与数据流组织的全球在线生态系统及其对社会与教育关系的重塑。
+> - 不等于 数字化 — 数字化指把信息转换为离散数字数据格式的[[Research Translation|技术转化]]；平台化则涉及由算法与数据流组织的全球在线生态系统及其对社会与教育关系的重塑。
 > - 不等于 [[Datafication of Learning|学习数据化]] — 学习数据化聚焦将质性学习过程量化为可追踪监控的数据；教育平台化构成数据采集、聚合、计算与跨空间流通的生态系统载体。
 
 ---
@@ -71,15 +81,15 @@ updated: 2026-12-09
 ---
 
 > [!concept-proposition] 命题一｜教育平台化通过拓扑文化形式重塑课堂时空边界，同时在在线形态下延续现代学校的核心属性与不平等
-> **拓扑重构与结构存续** 探讨在线教育平台如何改变物理在场与日常时间秩序，却在知识打包与文化霸权层面维持既有结构。
+> **拓扑重构与结构存续** 探讨[[Online Education|在线教育]]平台如何改变物理在场与日常时间秩序，却在知识打包与[[Hegemony|文化霸权]]层面维持既有结构。
 
-> [!claim] Decuypere, M.; Hartong, S.; van de Oudeweetering, K.; Dussel, I.; Ferrante, P.
-> **在场重构与核心属性存续** 马蒂亚斯·德库佩尔（Mathias Decuypere）、[[Sigrid Hartong|西格丽德·哈通（Sigrid Hartong）]]与卡尔迈恩·范德奥德韦特林（Karmijn van de Oudeweetering）表明，在线平台挑战了关于此时此地、远近距离及教育实践内外界限的既有预设（Decuypere et al., 2022）。伊内斯·杜塞尔（Inés Dussel）与帕特里夏·费兰特（Patricia Ferrante）进一步指出，学习平台虽在进入地方文化时发生调适，仍保留其打包知识的核心属性（Dussel & Ferrante, 2023）；社会拓扑学视域下，平台化以在线形式延续了规定课程、班级学生与教师讲授的现代学校结构，并继续在民族国家内部与国家之间再生产英语与西方知识作为优越知识的不平等秩序（转引自 [[Argument_Beech_2025_CE|Beech et al., 2025, pp. 191, 195]]）。
+> [!claim] Decuypere, M.; [[Sigrid Hartong|Hartong, S.]]; van de Oudeweetering, K.; Dussel, I.; Ferrante, P.
+> **在场重构与核心属性存续** 马蒂亚斯·德库佩尔（Mathias Decuypere）、西格丽德·哈通（Sigrid Hartong）与卡尔迈恩·范德奥德韦特林（Karmijn van de Oudeweetering）表明，在线平台挑战了关于此时此地、远近距离及教育实践内外界限的既有预设（Decuypere et al., 2022）。伊内斯·杜塞尔（Inés Dussel）与帕特里夏·费兰特（Patricia Ferrante）进一步指出，学习平台虽在进入地方文化时发生调适，仍保留其打包知识的核心属性（Dussel & Ferrante, 2023）；[[Social Topology|社会拓扑学]]视域下，平台化以在线形式延续了规定课程、班级学生与教师讲授的现代学校结构，并继续在民族国家内部与国家之间再生产英语与西方知识作为优越知识的不平等秩序（转引自 [[Argument_Beech_2025_CE|Beech et al., 2025, pp. 191, 195]]）。
 
 ---
 
 > [!concept-proposition] 命题二｜教育平台化联结商业科技巨头并产生跨越全球空间的生态正义与资源开采代价
-> **商业扩张与行星生态代价** 从超越人类的空间性视角审视教育平台化对地球可持续性与全球不平等的结构性影响。
+> **商业扩张与行星生态代价** 从[[Beyond-Human Spatialities|超越人类的空间性]]视角审视教育平台化对地球可持续性与全球不平等的结构性影响。
 
 > [!claim] McKenzie, M.; Gulson, K. N.; Werse, N. R.
 > **教育数字化的全生命周期生态正义** 玛西亚·麦肯齐（Marcia McKenzie）与卡勒沃·古尔森（Kalervo N. Gulson）（McKenzie & Gulson, 2023）以及尼古拉斯·沃斯（Nicholas R. Werse，Werse, 2023）指出，评估教育平台化与数字技术扩散必须纳入全生命周期成本，包括数字硬件与云端服务所需的矿产开采、数据存储空间占用、电子垃圾污染及温室气体排放，以及钴矿童工等开采社会代价。Apple、Google、Meta 与 Microsoft 等教育科技巨头的扩张，既意味着教育实践控制权的转移，也在全球范围内不平等地分配技术收益与生态不可持续代价（转引自 [[Argument_Beech_2025_CE|Beech et al., 2025, pp. 195–196]]）。

@@ -5,10 +5,10 @@ aliases:
 summary: "人类价值、语言与实践同数据基础设施及算法决策相结合的新型教育治理形态，依托认知基础设施中的自动化思维重塑教育政策制定并主动建构教育主体。"
 type: concept
 domain: "comparative-education"
-related_count: 7
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 13
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - concept/comparative-education
   - theme/educational-governance
@@ -16,15 +16,21 @@ tags:
   - theme/artificial-intelligence
 related_concepts:
   - "[[Data Infrastructure]]"
+  - "[[Epistemic Infrastructure]]"
+  - "[[Generative Artificial Intelligence]]"
+  - "[[Pedagogical Subject]]"
+  - "[[Determinism]]"
   - "[[Anticipatory Governance]]"
+  - "[[Center of Calculation]]"
+  - "[[Learning Analytics]]"
 related_theories:
   - "[[Beyond-Human Spatialities]]"
   - "[[Social Topology]]"
 related_methods: []
 related_instruments: []
 related_persons:
-  - "[[Sam Sellar]]"
   - "[[Bob Lingard]]"
+  - "[[Sam Sellar]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Beech_2025_CE]]"
@@ -37,12 +43,14 @@ updated: 2026-12-09
 ---
 
 > [!def] Synthetic Governance
-> 合成治理（Synthetic Governance）是指人类价值、语言和实践与[[Data Infrastructure|数据基础设施]]及算法决策深度结合而形成的新型教育治理形态（Gulson et al., 2022，转引自 [[Argument_Beech_2025_CE|Beech et al., 2025, p. 193]]）。该概念与认知基础设施（cognitive infrastructures）密切相连：数字平台与人工智能（Artificial Intelligence，AI）生成的新型自动化思维改变了人类制定教育政策的方式，使原本彼此分离的教育空间与营利性科技企业及其他治理行动者连通起来，其产出的数据集与可视化界面主动建构教育主体、优质教育愿景与师生行为规范。[[Argument_Beech_2025_CE|(Beech et al., 2025, pp. 192–193)]]
+> 合成治理（Synthetic Governance）是指人类价值、语言和实践与[[Data Infrastructure|数据基础设施]]及算法决策深度结合而形成的新型教育治理形态（Gulson et al., 2022，转引自 [[Argument_Beech_2025_CE|Beech et al., 2025, p. 193]]）。
+>
+> 该概念与[[Epistemic Infrastructure|认知基础设施]]（cognitive infrastructures）密切相连：数字平台与人工智能（[[Generative Artificial Intelligence|Artificial Intelligence]]，AI）生成的新型自动化思维改变了人类制定教育政策的方式，使原本彼此分离的教育空间与营利性科技企业及其他治理行动者连通起来，其产出的数据集与可视化界面主动建构[[Pedagogical Subject|教育主体]]、优质教育愿景与师生行为规范。[[Argument_Beech_2025_CE|(Beech et al., 2025, pp. 192–193)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 刻画人类判断与非人类算法计算相互交织、共同生产教育政策决策的混合治理机制。
 > - **用途** 穿透数字仪表盘与可视化数据的客观中立外观，揭示科技企业、数据基础设施与自动化思维如何重塑教育价值与权力分配。
-> - **边界** 区别于纯粹的人类科层治理或完全脱离人类的技术决定论；合成治理强调人类规范与算法基础设施的共生合成。
+> - **边界** 区别于纯粹的人类科层治理或完全脱离人类的技术[[Determinism|决定论]]；合成治理强调人类规范与算法基础设施的共生合成。
 
 > [!boundary]- 概念边界
 > - 不等于 单纯的技术辅助工具 — 合成治理中的算法与数据基础设施主动界定什么知识有价值及好教师与好学生的行为标准，超越被动呈现统计信息的工具角色。
@@ -54,7 +62,7 @@ updated: 2026-12-09
 > | 维度 | 本概念：合成治理 | [[Data Infrastructure\|数据基础设施]] | [[Anticipatory Governance\|预期治理]] |
 > |------|--------|----------------|----------------|
 > | **分析重心** | 人类价值语言与算法决策融合形成的新型治理模式 | 支撑数据采集、校验、建模与呈现的社会-技术网络 | 利用算法预测与未来情景管理当下政策与实践 |
-> | **关键媒介** | 认知基础设施、AI 自动化思维与可视化治理界面 | 数据库、互操作协议、计算中心与指标体系 | 学习分析预测模型、概率建模与前瞻情景报告 |
+> | **关键媒介** | 认知基础设施、AI 自动化思维与可视化治理界面 | 数据库、互操作协议、[[Center of Calculation\|计算中心]]与指标体系 | [[Learning Analytics\|学习分析]]预测模型、概率建模与前瞻情景报告 |
 > | **主体效应** | 主动建构好教育愿景与师生行为规范 | 将微观教学活动转译为可流动、可比较的治理知识 | 通过压缩过去、现在与未来预先限定行动选项 |
 
 ---
@@ -70,8 +78,8 @@ updated: 2026-12-09
 > [!concept-proposition] 命题一｜认知基础设施驱动的合成治理通过人机混合决策主动建构教育主体与价值规范
 > **技术中介与规范建构** 探讨人工智能与数据基础设施如何在貌似中立的可视化表象下介入教育政策制定并重塑教育实践。
 
-> [!claim] Sellar, S.; Gulson, K. N.; Lewis, S.; Holloway, J.; Lingard, B.
-> **从数据表征到主体建构** [[Sam Sellar|山姆·塞拉（Sam Sellar）]]与卡勒沃·古尔森（Kalervo N. Gulson）指出，数字平台和人工智能构成的认知基础设施产生了改变人类教育政策决策方式的自动化思维（Sellar & Gulson, 2021），进而推动结合人类价值语言与算法决策的合成治理（Gulson et al., 2022）。史蒂文·刘易斯（Steven Lewis）、杰西卡·霍洛韦（Jessica Holloway）与[[Bob Lingard|鲍勃·林加德（Bob Lingard）]]进一步表明，这些基础设施生产的数据集与可视化治理装置在投影客观中立光环的同时，积极建构教育行动者与教学实践（Lewis et al., 2022；转引自 [[Argument_Beech_2025_CE|Beech et al., 2025, pp. 192–193]]）。
+> [!claim] Sellar, S.; Gulson, K. N.; Lewis, S.; Holloway, J.; [[Bob Lingard|Lingard, B.]]
+> **从数据表征到主体建构** 山姆·塞拉（[[Sam Sellar]]）与卡勒沃·古尔森（Kalervo N. Gulson）指出，数字平台和人工智能构成的认知基础设施产生了改变人类教育政策决策方式的自动化思维（Sellar & Gulson, 2021），进而推动结合人类价值语言与算法决策的合成治理（Gulson et al., 2022）。史蒂文·刘易斯（Steven Lewis）、杰西卡·霍洛韦（Jessica Holloway）与鲍勃·林加德（Bob Lingard）进一步表明，这些基础设施生产的数据集与可视化治理装置在投影客观中立光环的同时，积极建构教育行动者与教学实践（Lewis et al., 2022；转引自 [[Argument_Beech_2025_CE|Beech et al., 2025, pp. 192–193]]）。
 
 ---
 

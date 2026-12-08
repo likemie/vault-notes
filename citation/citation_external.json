@@ -28570,7 +28570,8 @@
     "UNESCO (2013)": "UNESCO, 2013",
     "UNESCO (2014)": "UNESCO, 2014",
     "UNESCO (2021)": "UNESCO, 2021",
-    "UNESCO (2023)": "UNESCO, 2023",
+    "UNESCO (2023a)": "UNESCO, 2023a",
+    "UNESCO (2023b)": "UNESCO, 2023b",
     "UNESCO Dakar (2025)": "UNESCO Dakar, 2025",
     "UNESCO Dakar, 2025": "UNESCO Dakar, 2025",
     "UNESCO Faure (1972)": "UNESCO Faure, 1972",
@@ -28596,8 +28597,8 @@
     "UNESCO, 2013": "UNESCO, 2013",
     "UNESCO, 2014": "UNESCO, 2014",
     "UNESCO, 2021": "UNESCO, 2021",
-    "UNESCO, 2023": "UNESCO, 2023",
-    "UNESCO, 2023a": "UNESCO, 2023",
+    "UNESCO, 2023a": "UNESCO, 2023b",
+    "UNESCO, 2023b": "UNESCO, 2023a",
     "UPCRC (2008)": "UPCRC, 2008",
     "UPCRC, 2008": "UPCRC, 2008",
     "US Copyright Office (1992)": "US Copyright Office, 1992",
@@ -242441,10 +242442,25 @@
       ],
       "title": "The Platformization of Education: A Framework to Map the New Directions of Hybrid Education Systems"
     },
-    "UNESCO, 2023": {
+    "UNESCO, 2023a": {
       "aliases": [
-        "UNESCO, 2023",
-        "UNESCO (2023)"
+        "UNESCO, 2023a",
+        "UNESCO (2023a)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "UNESCO, 2023b"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Beech_2025_CE.md"
+      ],
+      "title": "Dashboards on the Global Monitoring of School Closures Caused by the COVID-19 Pandemic"
+    },
+    "UNESCO, 2023b": {
+      "aliases": [
+        "UNESCO, 2023b",
+        "UNESCO (2023b)"
       ],
       "doi": "",
       "identity_keys": [
