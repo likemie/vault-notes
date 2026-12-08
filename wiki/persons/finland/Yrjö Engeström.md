@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: finland
 person_region: "finland"
-person_related_count: 8
+person_related_count: 6
 person_related_level: 0
 person_related_stars: "☆"
 person_related_color: "#e5e7eb"
@@ -25,99 +25,83 @@ related_concepts:
   - "[[Unit of Analysis]]"
   - "[[Test-Based Accountability]]"
   - "[[Learner-Centred Education]]"
-  - "[[Development Turn in Comparative Education]]"
   - "[[Transformative Change]]"
 related_theories:
   - "[[Third Generation Activity Theory]]"
 related_methods: []
-related_persons:
-  - "[[Yrjö Engeström]]"
+related_persons: []
 related_facts: []
 related_arguments:
   - "[[Argument_Wang_2025_CE]]"
 confidence: low
 status: draft
 created: 2026-05-26
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
-
+---
 
 > [!person-profile] 人物档案
-> - **身份位置** [[Yrjö Engeström|于尔约·恩格斯特罗姆]]（Yrjö Engeström）是芬兰组织学习与教育研究者，以其对[[Third Generation Activity Theory\|活动理论]]的发展而知名。他继承 Vygotsky 的第一代文化-历史活动理论，在 *Learning by Expanding*（1987）中发展为第二代集体活动系统模型，进而在 2001 年提出第三代活动理论，聚焦多个活动系统之间的互动、边界跨越和扩展性改造([[Argument_Wang_2025_CE\|Wang & McLaughlin, 2025, pp.590-591]])。
+> - **身份位置** 于尔约·恩格斯特罗姆（Yrjö Engeström，1948–），芬兰组织学习与教育研究者，活跃于工作场所变革与教育研究领域。
+> - **核心角色** [[Third Generation Activity Theory|第三代活动理论]]与拓展性学习理论的主要提出者，将活动理论从解释个体认知发展的框架拓展为分析多系统互动与集体变革的工具。
+> - **代表贡献** 发展集体活动系统模型（Engeström, 1987），提出第三代活动理论、边界跨越、扩展性学习（expansive learning）与扩展性改造（expansive transformation）（Engeström, 2001；[[Argument_Wang_2025_CE|Wang & McLaughlin, 2025, pp. 590–591]]）。
 
 > [!warning] 来源边界
-> 当前正文仅基于 [[Argument_Wang_2025_CE|Wang and McLaughlin（2025）]]中引用的 Engeström 理论贡献。生平与职涯信息不足，标注为"待核"。后续若有 Engeström 原典或传记 source record，可补全。
+> 当前正文主要基于 [[Argument_Wang_2025_CE|Wang and McLaughlin (2025)]] 与 [[Argument_Green_2016_IJRME|Green et al. (2016)]] 中引用的 Engeström 理论贡献，生平与职涯细节待核。
 
 ---
 
-> [!note] 生平与职涯
-> 资料不足。以下仅记录论文中可确认的信息；生平细节待核。
-
-- 芬兰研究者，活跃于组织学习、工作场所变革与教育研究领域（待核）。
-- 1987 年出版 *Learning by Expanding*，在 Vygotsky 中介三角模型基础上增加共同体、规则和劳动分工三个社会维度，将活动概念化为集体性的、对象导向的文化形构([[Argument_Wang_2025_CE|Wang & McLaughlin, 2025, p.590]])。
-
----
-
-> [!abstract] 主要著作
-
-- Engeström, Y. (1987). *Learning by Expanding: An Activity-Theoretical Approach to Developmental Research*. Orienta-Konsultit. — 提出第二代[[Third Generation Activity Theory|活动理论]]，在 Vygotsky 主体-中介工具-客体三角基础上增加共同体、规则和劳动分工维度，将[[Unit of Analysis|分析单元]]从个体行为扩展为集体活动系统([[Argument_Wang_2025_CE|Wang & McLaughlin, 2025, p.590]])。
-- Engeström, Y. (2001). Expansive learning at work: Toward an activity theoretical reconceptualization. *Journal of Education and Work*, 14(1), 133–156. — 提出第三代活动理论，聚焦多个活动系统之间的互动与边界跨越，引入扩展性学习（expansive learning）和扩展性改造（expansive transformation）概念([[Argument_Wang_2025_CE|Wang & McLaughlin, 2025, pp.590-591]])。
+> [!timeline] 生平与职涯
+> - **1948** 出生于芬兰，长期从事组织学习、工作场所变革与教育研究（具体生平细节待核）。
+> - **1987** 出版 *Learning by Expanding*，在维果茨基（Vygotsky）中介三角模型基础上引入共同体、规则与劳动分工三个社会维度，确立集体活动系统模型（[[Argument_Wang_2025_CE|Wang & McLaughlin, 2025, p. 590]]）。
+> - **2001** 在 *Journal of Education and Work* 发表扩展性学习研究，提出聚焦多系统互动与边界跨越的第三代活动理论（[[Argument_Wang_2025_CE|Wang & McLaughlin, 2025, pp. 590–591]]）。
 
 ---
 
-> [!tip] 核心思想
-> Engeström 的核心贡献在于将[[Third Generation Activity Theory\|活动理论]]从一个解释个体认知发展的框架，扩展为分析集体活动系统互动和变革的理论工具。
-
-### 从个体中介到集体活动系统
-
-Engeström（1987）认识到人类行为与所处社群之间的复杂交互关系，在 Vygotsky 的第一代中介三角模型（主体—中介工具—客体）基础上增加了三个社会维度，将[[Unit of Analysis|分析单元]]扩展为集体活动系统([[Argument_Wang_2025_CE|Wang & McLaughlin, 2025, p.590]])：
-
-- **主体（Subject）** 参与活动的个体或群体
-- **客体（Object）** 活动的目标
-- **中介工具（Mediating artefacts）** 主体为实现客体所使用的文化工具
-- **共同体（Community）** 活动所嵌入的社会情境
-- **规则（Rules）** 活动的显性或隐性规范
-- **劳动分工（Division of labour）** 不同层级行动者之间的责任分配
-
-> 举例：一个学校的[[Test-Based Accountability\|考试问责]]系统构成一个活动系统——教师（主体）追求提升考试成绩（客体），通过教师主导教学法（中介工具），在学校评价制度（规则）、家长支持（共同体）和自上而下的目标分解（劳动分工）的共同作用下运作。
-
-### 多系统互动与矛盾作为变革动力
-
-Engeström（2001）的第三代活动理论聚焦于跨越不同活动系统边界的过程。其核心假设包括([[Argument_Wang_2025_CE|Wang & McLaughlin, 2025, pp.590-591]])：
-
-1. 活动系统是开放的、动态的——一个活动系统可以与其他系统互动并吸收新元素。
-2. 当不同系统互动时，矛盾（contradictions）会出现——这些矛盾既可以是变革的障碍，也可以是扩展性改造的动力。
-3. 解决矛盾需要每个系统打破自身边界，朝向一个集体有意义的目标移动。
-4. 当共享目标建立后，原有系统的关键元素可能被重构——这就是扩展性改造。
-
-> 举例：在中国学校中，考试问责系统和 [[Learner-Centred Education\|LCE]] 改革系统是两个并存的活动系统。当学校将"显著提升考试成绩"和"通过 LCE 培养学生分析能力"建立为共享目标后，教师主导教学与考试成绩之间的既有绑定被松解，评价标准被分散——这就是 Engeström 所说的扩展性改造([[Argument_Wang_2025_CE\|Wang & McLaughlin, 2025, pp.598-601]])。
-
-> [!quote|notitle]
-> "活动理论将人类实践概念化为集体活动，'活动'——定义为'一个有对象导向和文化形塑的结构'——成为分析单元"（Engeström, 1999, p.21，引自 [[Argument_Wang_2025_CE\|Wang & McLaughlin, 2025, p.590]]）
+> [!thought-timeline] 思想发展
+> - **1987 — 第二代活动理论：集体活动系统** 回应第一代文化-历史活动理论侧重个体中介行为的局限，将活动概念化为集体性的、对象导向的文化形构。
+>   - **代表著作** *Learning by Expanding: An Activity-Theoretical Approach to Developmental Research*（1987，Orienta-Konsultit 出版）。[[Argument_Wang_2025_CE|(Wang & McLaughlin, 2025, p. 590)]]
+>   - **关键概念／方法** [[Third Generation Activity Theory|活动理论]]、[[Unit of Analysis|分析单元]]（集体活动系统）、共同体、规则、劳动分工。
+>   - **阶段转向** 将分析单元从个体中介三角扩展至包含社会共同体、显隐性规则与劳动分工的集体活动系统。
+> - **2001–2010 — 第三代活动理论：多系统互动与扩展性改造** 回应多元制度体系并存时的跨界冲突与协同需求，研究重心转向多系统互动与扩展性学习。
+>   - **代表著作** *Expansive learning at work: Toward an activity theoretical reconceptualization* (*Journal of Education and Work*, 2001, 14(1), 133–156)；与 Annalisa Sannino 合著 *Studies of expansive learning: Foundations, findings and future challenges* (*Educational Research Review*, 2010)。[[Argument_Wang_2025_CE|(Wang & McLaughlin, 2025, pp. 590–591)]]; [[Argument_Green_2016_IJRME|(Green et al., 2016)]]
+>   - **关键概念／方法** [[Third Generation Activity Theory|第三代活动理论]]、边界跨越、扩展性学习、扩展性改造。
+>   - **阶段转向** 从单个系统的内部结构分析转向多个活动系统之间的互动、矛盾识别与共享目标建构；Engeström (2001, p. 137) 将扩展性改造界定为系统间矛盾被识别和解决时，原有系统关键元素被重构的过程。
 
 ---
 
-> [!note] 思想发展
+> [!person-thesis] 主张一｜人类实践应以包含社会共同体、规则与劳动分工的集体活动系统作为分析单元
+> Engeström (1987) 认识到人类行为与所处社群之间的复杂交互关系，在维果茨基第一代中介三角模型（主体—中介工具—客体）基础上增加三个社会维度，将[[Unit of Analysis|分析单元]]扩展为六要素构成的集体活动系统：参与活动的个体或群体（主体）、活动目标（客体）、主体使用的文化工具（中介工具）、活动嵌入的社会情境（共同体）、显性或隐性规范（规则）以及不同层级行动者之间的责任分配（劳动分工）。例如，学校的[[Test-Based Accountability|考试问责]]系统即构成一个活动系统，由教师（主体）借助教师主导教学法（中介工具），在学校评价制度（规则）、家长支持（共同体）与自上而下的目标分解（劳动分工）作用下追求提升考试成绩（客体）。[[Argument_Wang_2025_CE|(Wang & McLaughlin, 2025, p. 590)]]
+>
+> > [!thesis-quote] Engeström (1999, p. 21)
+> > 活动理论将人类实践概念化为集体活动，“活动”——定义为“一个有对象导向和文化形塑的结构”——成为分析单元。（Engeström, 1999, p. 21，引自 [[Argument_Wang_2025_CE|Wang & McLaughlin, 2025, p. 590]]）
+> >
+> > *Activity theory conceptualizes human practice as collective activity, making 'activity'—defined as an object-oriented and culturally mediated structure—the unit of analysis.*
 
-### 1987 — 第二代活动理论：集体活动系统
+> [!person-thesis] 主张二｜多个开放活动系统之间的矛盾能够通过边界跨越与共享目标建构触发扩展性改造
+> Engeström (2001) 提出第三代活动理论，聚焦跨越不同活动系统边界的动态过程。该理论认为活动系统开放且动态，能够与其他系统互动并吸收新元素；系统互动时产生的矛盾既可能成为变革阻力，也可转化为扩展性改造的动力；解决矛盾需要各系统打破自身边界并朝向集体有意义的目标移动，当共享目标确立后，原有系统的关键元素将被重构，形成扩展性改造。例如，在中国学校中，考试问责系统与[[Learner-Centred Education|学习者中心教育]]（LCE）改革系统并存，当学校将显著提升考试成绩与通过 LCE 培养分析能力确立为共享目标后，教师主导教学与考试成绩之间的既有绑定得以松解，评价标准随之分散。[[Argument_Wang_2025_CE|(Wang & McLaughlin, 2025, pp. 590–591, 598–601)]]
+>
+> > [!thesis-quote] [[Argument_Wang_2025_CE|Wang and McLaughlin (2025)]]转述第三代活动理论对矛盾与改造的界定
+> > 当不同活动系统之间的矛盾被识别并加以解决时，原有系统的关键元素会围绕新的共享目标发生重构，从而实现扩展性改造。[[Argument_Wang_2025_CE|(Wang & McLaughlin, 2025, pp. 590–591)]]
+> >
+> > *When contradictions between interacting activity systems are identified and resolved toward a shared object, key elements of the existing systems are reconceptualized into expansive transformation.*
 
-- 核心内容：在 Vygotsky 的第一代中介三角基础上增加共同体、规则和劳动分工，将活动概念化为集体性的、对象导向的文化形构([[Argument_Wang_2025_CE|Wang & McLaughlin, 2025, p.590]])。
-- 思想发展：从解释个体认知[[Development Turn in Comparative Education|发展转向]]分析集体活动系统，[[Unit of Analysis|分析单元]]从个体行为变为活动系统。
-- 相关概念／理论：[[Third Generation Activity Theory]]
+---
 
-### 2001 — 第三代活动理论：多系统互动与扩展性改造
+> [!influence-path] 影响路径
+> - **理论路径** 发展出第二代与[[Third Generation Activity Theory|第三代活动理论]]及扩展性学习框架，为分析多元制度目标张力与跨系统协同提供了概念工具。
+> - **方法路径** 发展性工作研究（developmental work research）方法论以活动理论为基础，用于介入和推动工作场所的[[Transformative Change|转型性变革]]（待核）；在研究综合方法论中，[[Argument_Green_2016_IJRME|Green et al. (2016)]] 依托 Engeström and Sannino (2010) 的拓展性学习理论，说明研究者与证据使用者之间的持续[[Knowledge Exchange|知识交流]]如何将立场分歧转化为共同生产实用知识的动力。
+> - **政策与教育路径** 在教育改革研究中，第三代活动理论被用于分析不同教育目标系统之间的张力与协同机制（[[Argument_Wang_2025_CE|Wang & McLaughlin, 2025, pp. 590–601]]）。
 
-- 核心内容：聚焦多个活动系统之间的互动与边界跨越，提出矛盾可以是变革的来源，并引入扩展性学习与扩展性改造概念([[Argument_Wang_2025_CE|Wang & McLaughlin, 2025, pp.590-591]])。
-- 思想发展：活动理论从单个系统的内部结构分析，转向多个系统之间的互动、矛盾和协同。Engeström（2001, p.137）将扩展性改造定义为：当系统之间的矛盾被识别和解决时，原有系统的关键元素被重构的过程。
-- 相关概念／理论：[[Third Generation Activity Theory]]
+> [!evidence-grid-a] 相关研究索引
+> - [[Argument_Wang_2025_CE|Wang and McLaughlin (2025)]] — 以[[Third Generation Activity Theory|第三代活动理论]]为分析框架，剖析中国学校中[[Test-Based Accountability|考试问责]]系统与 [[Learner-Centred Education|LCE]] 改革系统之间的互动与共享目标建构（pp. 590–601）。
 
 ---
 
-> [!success] 影响
-
-- 在教育改革研究中，[[Third Generation Activity Theory|第三代活动理论]]被用于分析不同教育目标系统之间的张力与可能的协同。[[Argument_Wang_2025_CE|Wang and McLaughlin (2025)]]以该理论为框架，分析了中国学校中[[Test-Based Accountability|考试问责]]系统与 [[Learner-Centred Education|LCE]] 改革系统之间的互动和共享目标的建立（pp.590-601）。
-- 在组织学习与工作场所变革研究中，Engeström 的活动理论被用于分析不同专业团队之间的边界跨越和协作创新（待核）。
-- 发展性工作研究（developmental work research）方法论以活动理论为基础，用于介入和推动工作场所的[[Transformative Change|转型性变革]]（待核）。
-
----
+> [!entry-map] 条目关联
+>
+> | 条目 | 类型 | 关系 |
+> |:-----|:-----|:-----|
+> | [[Third Generation Activity Theory]] | 理论 | Engeström 在第二代集体活动系统基础上提出的核心理论体系。 |
+> | [[Beyond Synthesis Impact Chain]] | 理论 | 借用 Engeström and Sannino (2010) 的拓展性学习理论解释研究者与使用者的协同知识生产。 |
+> | [[Unit of Analysis]] | 概念 | 活动理论将分析单元从个体行为扩展为集体活动系统与多系统互动网络。 |
