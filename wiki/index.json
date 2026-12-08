@@ -27322,6 +27322,16 @@
     ]
   },
   {
+    "title": "Beyond Synthesis Impact Chain",
+    "type": "theory",
+    "path": "wiki/theories/research-methodology/Beyond Synthesis Impact Chain.md",
+    "aliases": [
+      "超越综合影响链",
+      "BSIC",
+      "Beyond Synthesis Impact Chain framework"
+    ]
+  },
+  {
     "title": "Campbellian Validity Framework",
     "type": "theory",
     "path": "wiki/theories/research-methodology/Campbellian Validity Framework.md",
@@ -59114,6 +59124,11 @@
     "title": "Argument_Keddie_2020_IJLE",
     "type": "argument",
     "path": "wiki/arguments/journal-articles/International Journal of Leadership in Education/Argument_Keddie_2020_IJLE.md"
+  },
+  {
+    "title": "Argument_Green_2016_IJRME",
+    "type": "argument",
+    "path": "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
   },
   {
     "title": "Argument_Pampaka_2016_IJRME",

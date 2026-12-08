@@ -1,38 +1,98 @@
 ---
-title: Argument_Green_2016_IJRME
 summary: "剖析教育系统综述难以影响政策与实践的六项结构性症结，引入超越综合影响链（BSIC）框架，论证将七个实践导向环节与持续知识交流融入综述全流程的增效路径。"
 type: argument
 authors:
   - Green, C.
-  - Taylor, C.
+  - "[[Charles Taylor|Taylor, C.]]"
   - Buckley, S.
   - Hean, S.
 source_language: en
 citation: "Green, C., Taylor, C., Buckley, S., & Hean, S. (2016). Beyond synthesis: Augmenting systematic review procedures with practical principles to optimise impact and uptake in educational policy and practice. International Journal of Research & Method in Education, 39(3), 329–344. https://doi.org/10.1080/1743727X.2016.1146668"
 year: 2016
 doi: "https://doi.org/10.1080/1743727X.2016.1146668"
+citation_aliases:
+  - "Green et al., 2016"
+  - "Green et al. (2016)"
 isbn: ""
-citation_aliases: []
 tags:
   - theme/evidence-based-practice
   - theme/research-impact
   - method/systematic-review
   - theme/knowledge-exchange
   - level/higher-education
-related_concepts: []
-related_theories: []
-related_methods: []
-related_instruments: []
-related_persons: []
-related_facts: []
-related_arguments: []
-sources: []
+related_concepts:
+  - "[[Evidence-Based Policy-Making]]"
+  - "[[Technical Rationality]]"
+  - "[[Phronesis]]"
+  - "[[Knowledge Exchange]]"
+  - "[[Discourse]]"
+  - "[[Engaged Scholarship]]"
+  - "[[Research Translation]]"
+  - "[[Experiential Learning]]"
+  - "[[Reflexivity]]"
+  - "[[Paradigm]]"
+  - "[[Epistemology]]"
+  - "[[Document]]"
+  - "[[Social Economy]]"
+  - "[[Heterogeneity]]"
+  - "[[Research-Practice Gap]]"
+  - "[[Research Utilization]]"
+  - "[[Primary and Secondary Documents]]"
+  - "[[Academic Achievement]]"
+  - "[[Problem Finding]]"
+  - "[[Literature Search]]"
+  - "[[Publication Bias]]"
+  - "[[Research Topic]]"
+  - "[[Deliberate Practice]]"
+  - "[[Grand Theory]]"
+  - "[[Abstract]]"
+  - "[[Research Question]]"
+  - "[[Knowledge Transfer]]"
+  - "[[Evaluation Research]]"
+  - "[[Neoliberalism]]"
+related_theories:
+  - "[[Beyond Synthesis Impact Chain]]"
+  - "[[Realist Evaluation]]"
+related_methods:
+  - "[[Systematic Review]]"
+  - "[[Meta-analysis]]"
+  - "[[Research Synthesis]]"
+  - "[[Implementation and Process Evaluation]]"
+  - "[[Effect Size]]"
+  - "[[Random-Effects Model]]"
+  - "[[Funnel Plot]]"
+  - "[[Qualitative Research]]"
+related_instruments:
+  - "[[PRISMA]]"
+related_persons:
+  - "[[Yrjö Engeström]]"
+  - "[[Donald A. Schön]]"
+  - "[[Ray Pawson]]"
+  - "[[John Hattie]]"
+related_facts:
+  - "[[Research Excellence Framework]]"
+  - "[[Campbell Collaboration]]"
+  - "[[EPPI-Centre]]"
+  - "[[What Works Network]]"
+  - "[[Reach]]"
+related_arguments:
+  - "[[Argument_Biesta_2010_SPE]]"
+sources:
+  - "[[sources/Green_2016_IJRME/Green_2016_IJRME|Green_2016_IJRME]]"
 part_of:
 status: active
 created: 2026-12-08
 updated: 2026-12-08
 subtype: journal-article
 publication_type: journal-article
+title: "Argument_Green_2016_IJRME"
+argument_key: "Argument_Green_2016_IJRME"
+argument_display_title: "Beyond synthesis: Augmenting systematic review procedures with practical principles to optimise impact and uptake in educational policy and practice"
+argument_kind: "journal-article"
+argument_related_count: 50
+argument_related_level: 5
+argument_related_stars: "💎⭐⭐"
+argument_related_color: "#fecdd3"
 journal: "International Journal of Research & Method in Education"
 book_title: ""
 publication_place: ""
@@ -43,29 +103,29 @@ issuing_organization: ""
 ---
 
 > [!question]
-> 尽管[[Systematic Review|系统综述]]与[[Meta-analysis|元分析]]被普遍视为循证决策中价值最高的研究证据形式，其在教育政策与实践中的实际影响力却始终有限。这一反差背后存在哪些隐含前提与程序障碍，综述团队又应如何通过实践导向原则优化研究综合的政策与实践采纳？
+> 尽管[[Systematic Review|系统综述]]与[[Meta-analysis|元分析]]被普遍视为[[Evidence-Based Policy-Making|循证决策]]中价值最高的研究证据形式，其在教育政策与实践中的实际影响力却始终有限。这一反差背后存在哪些隐含前提与程序障碍，综述团队又应如何通过实践导向原则优化[[Research Synthesis|研究综合]]的政策与实践采纳？
 
 > [!claim] 核心主张
-> 系统综述难以稳定影响教育政策与实践，根源于技术理性预设、抽象化双难困境以及将发表报告视为终点的静态产品思维。将严谨透明的综述程序与实践智慧相结合，通过[[Beyond Synthesis Impact Chain|超越综合影响链]]（Beyond Synthesis Impact Chain, BSIC）在选题规划、检索综合、报告撰写与定向传播全周期嵌入研究者与使用者的持续知识交流，能够系统提升综述的实用价值与可证实影响。
+> 系统综述难以稳定影响教育政策与实践，根源于[[Technical Rationality|技术理性]]预设、抽象化双难困境以及将发表报告视为终点的静态产品思维。将严谨透明的综述程序与[[Phronesis|实践智慧]]相结合，通过[[Beyond Synthesis Impact Chain|超越综合影响链]]（Beyond Synthesis Impact Chain, BSIC）在选题规划、检索综合、报告撰写与定向传播全周期嵌入研究者与使用者的持续[[Knowledge Exchange|知识交流]]，能够系统提升综述的实用价值与可证实影响。
 
 > [!concept-lens] 阅读透镜
 > - **对象** 教育与健康专业教育领域的系统综述、元分析及其他证据综合实践及其政策与实践转化过程。
 > - **张力** 系统综述追求程序严谨、透明与抽象汇总，而一线教育政策制定者与实践者面临即时、复杂、情境化的行动决策诉求。
-> - **贡献** 超越对“研究—实践鸿沟”的单向弥合话语，将其重构为可激发拓展性学习的辩证张力，并提出七环互依的 BSIC 实践策略框架。
+> - **贡献** 超越对“研究—实践鸿沟”的单向弥合[[Discourse|话语]]，将其重构为可激发拓展性学习的辩证张力，并提出七环互依的 BSIC 实践策略框架。
 
 ---
 
 > [!framework-table] 理论工具箱
 > | 理论工具 | 解释功能 |
 > |----------|----------|
-> | **辩证张力与拓展性学习**<br>Dialectic Tension & Expansive Learning | 借用 Bartunek and Rynes (2014) 将学界与实践界在逻辑、时间视野与沟通习惯上的分歧界定为辩证张力，并依托于尔约·恩格斯特伦（Yrjö Engeström）与安娜丽莎·桑尼诺（Annalisa Sannino）的拓展性学习理论（Engeström & Sannino, 2010），说明双方互动如何催生新的综述实践知识。 |
-> | **知识转译三分法与参与式学术**<br>[[Knowledge Exchange\|Knowledge Exchange]] & [[Engaged Scholarship\|Engaged Scholarship]] | 运用 Grimshaw et al. (2012) 对知识转译“推送（push）”“拉取（pull）”与“交流（exchange）”的区分，结合安德鲁·范德芬（Andrew van de Ven）的参与式学术（van de Ven, 2007），确立研究者与使用者共同生产综述的协作基础。 |
-> | **实践问题与教育目的论**<br>Practical Problems & Teleological Education | 结合托马斯·施万特（Thomas Schwandt）对行动导向实践问题与解释性问题的区分（Schwandt, 2014, p. 232），以及格特·比斯塔（Gert Biesta）关于证据须经教育价值目的过滤的论断（Biesta, 2010, p. 501），界定综述选题的实用标准。 |
-> | **反思性实践与经验学习循环**<br>Reflective Practice & [[Experiential Learning\|Experiential Learning]] | 依托唐纳德·舍恩（Donald Schön）的反思性实践（Schön, 1983）与大卫·科尔布（David Kolb）的经验学习循环（Kolb, 1984），定位由实践者兼研究者双重身份生成的反思观察与抽象概念化路径。 |
-> | **实在论综合**<br>[[Realist Evaluation\|Realist Synthesis]] | 引入雷·鲍森（Ray Pawson）将“什么有效”重构为“什么对谁在何种条件下有效”的机制视角（Pawson, 2006），作为克服传统聚合式综述去情境化局限的关键对照范式。 |
+> | **辩证张力与拓展性学习**<br>Dialectic Tension & Expansive Learning | 借用 Bartunek and Rynes (2014) 将学界与实践界在逻辑、时间视野与沟通习惯上的分歧界定为辩证张力，并依托于尔约·恩格斯特伦（[[Yrjö Engeström]]）与安娜丽莎·桑尼诺（Annalisa Sannino）的拓展性学习理论（Engeström & Sannino, 2010），说明双方互动如何催生新的综述实践知识。 |
+> | **知识转译三分法与参与式学术**<br>[[Knowledge Exchange\|Knowledge Exchange]] & [[Engaged Scholarship\|Engaged Scholarship]] | 运用 Grimshaw et al. (2012) 对[[Research Translation\|知识转译]]“推送（push）”“拉取（pull）”与“交流（exchange）”的区分，结合安德鲁·范德芬（Andrew van de Ven）的参与式学术（van de Ven, 2007），确立研究者与使用者共同生产综述的协作基础。 |
+> | **实践问题与教育目的论**<br>Practical Problems & Teleological Education | 结合托马斯·施万特（Thomas Schwandt）对行动导向实践问题与解释性问题的区分（Schwandt, 2014, p. 232），以及格特·比斯塔（Gert Biesta）关于证据须经教育价值目的过滤的论断（[[Argument_Biesta_2010_SPE\|Biesta, 2010, p. 501]]），界定综述选题的实用标准。 |
+> | **反思性实践与经验学习循环**<br>Reflective Practice & [[Experiential Learning\|Experiential Learning]] | 依托[[Donald A. Schön\|唐纳德·舍恩]]（Donald Schön）的[[Reflexivity\|反思性]]实践（Schön, 1983）与大卫·科尔布（David Kolb）的经验学习循环（Kolb, 1984），定位由实践者兼研究者双重身份生成的反思观察与抽象概念化路径。 |
+> | **实在论综合**<br>[[Realist Evaluation\|Realist Synthesis]] | 引入雷·鲍森（[[Ray Pawson]]）将“什么有效”重构为“什么对谁在何种条件下有效”的机制视角（Pawson, 2006），作为克服传统聚合式综述去情境化局限的关键对照[[Paradigm\|范式]]。 |
 
 > [!warrant]- 理论如何支撑论证
-> 上述理论共同支撑从问题诊断到策略建构的完整推演：辩证张力与知识交流理论瓦解了单向传递的技术理性预设，为使用者全程参与提供认识论依据；实践问题二分与教育目的论界定了选题与规划阶段应当锚定的价值判断；实在论综合与反思性实践则为平衡方法严谨性与实践相关性提供具体操作方向。
+> 上述理论共同支撑从问题诊断到策略建构的完整推演：辩证张力与知识交流理论瓦解了单向传递的技术理性预设，为使用者全程参与提供[[Epistemology|认识论]]依据；实践问题二分与教育目的论界定了选题与规划阶段应当锚定的价值判断；实在论综合与反思性实践则为平衡方法严谨性与实践相关性提供具体操作方向。
 
 ---
 
@@ -74,12 +134,12 @@ issuing_organization: ""
 > |------|----------------|
 > | **实践者反思性分析**<br>Reflective Analysis | 明确声明未采用系统检索、筛选或统计合并程序，转而依托四位兼具健康专业教育实践者与系统综述生产者双重身份的经验反思（Schön, 1983; Kolb, 1984），提炼影响综述采纳的结构症结与实践原则。 |
 > | **典型综述对比剖析**<br>Comparative Exemplar Analysis | 选取健康专业教育领域多组代表性系统综述开展成对比较（如网络教学的元分析与实在论综合、医学模拟教学的质性综合与定量元分析、纵向实习与榜样教学综述），具体阐释方法与报告选择对实用性的影响。 |
-> | **概念框架建构**<br>Framework Construction | 整合英国科研评估政策数据、循证实践批评文献与知识转译指南，建构由七个互依环节组成的 BSIC 框架，并以一项跨专业教育（Interprofessional Education, IPE）综述传播方案展示应用形态。 |
+> | **概念框架建构**<br>Framework Construction | 整合英国科研评估政策数据、循证实践批评[[Document\|文献]]与知识转译指南，建构由七个互依环节组成的 BSIC 框架，并以一项跨专业教育（Interprofessional Education, [[Implementation and Process Evaluation\|IPE]]）综述传播方案展示应用形态。 |
 
 > [!sample-panel]- 样本与材料快照
 > | 样本层面 | 构成 |
 > |----------|------|
-> | **政策与评估材料** | 英国科研卓越框架（Research Excellence Framework, REF）2014 年 6,975 项影响力案例统计、英国研究理事会（Research Councils UK, RCUK）影响路径指南及多套出版报告标准（PRISMA、RAMESES、ENTREQ、STORIES）。 |
+> | **政策与评估材料** | 英国科研卓越框架（[[Research Excellence Framework]], REF）2014 年 6,975 项影响力案例统计、英国研究理事会（Research Councils UK, RCUK）影响路径指南及多套出版报告标准（[[PRISMA]]、RAMESES、ENTREQ、STORIES）。 |
 > | **对比综述案例** | Cook et al. (2008) 与 Wong et al. (2010) 网络健康教育综述；Woolf et al. (2011) 医学生族裔成绩元分析；Issenberg et al. (2005) 与 McGaghie et al. (2011) 医学模拟教学综述；Thistlethwaite et al. (2013) 与 Passi et al. (2013) 临床教育综述。 |
 > | **传播策略案例** | 正在开展的健康与社会照护学院跨专业教育（IPE）系统综述面向教师与课程负责人的定向影响与外展计划。 |
 
@@ -101,11 +161,11 @@ issuing_organization: ""
 ---
 
 > [!claim|step] 论证步骤一　社会影响评估转向凸显系统综述的实践转化缺口与归因困境
-> 科研质量评价已从文献计量转向可证实的社会经济效益，但健康专业教育领域大量系统综述极少转化为可审计的社会影响案例，且将综述视作静态终结产品放大了影响追踪与归因的困难。
+> 科研质量评价已从文献计量转向可证实的[[Social Economy|社会经济]]效益，但健康专业教育领域大量系统综述极少转化为可审计的社会影响案例，且将综述视作静态终结产品放大了影响追踪与归因的困难。
 
 > [!sub-claim] 1. 英国科研评估确立社会影响权重，而健康专业教育综述的申报转化率极低
 
-20 世纪 90 年代末以来，公共政策与教育实践普遍要求以“什么有效”的严谨研究为基础（Wells, 2007; Rubin & Bellamy, 2012）。系统综述从医学领域的科克伦协作网（Cochrane Collaboration）扩展至社会政策领域的[[Campbell Collaboration|坎贝尔协作网]]（Campbell Collaboration）、英国[[EPPI-Centre|政策与实践证据信息协调中心]]（EPPI-Centre）、[[What Works Network|有效性网络]]（What Works Network）以及健康专业教育领域的最佳证据医学与健康专业教育协作网（Best Evidence Medical and Health Professions Education, BEME; Harden et al., 1999）。伴随对引文率等文献计量指标的批评（David, 2008），英国研究理事会（Research Councils UK, RCUK）将[[Research Impact|研究影响]]重新界定为研究对社会与经济作出的可证实贡献（Research Councils UK, 2014），英国[[Research Excellence Framework|科研卓越框架]]（REF）更将非学术社会影响案例纳入 20% 评价权重，按显著性（significance，影响强度）与覆盖面（reach，影响广度）进行评定（REF, 2011, 2012）。
+20 世纪 90 年代末以来，公共政策与教育实践普遍要求以“什么有效”的严谨研究为基础（Wells, 2007; Rubin & Bellamy, 2012）。系统综述从医学领域的科克伦协作网（Cochrane Collaboration）扩展至社会政策领域的坎贝尔协作网（[[Campbell Collaboration]]）、英国[[EPPI-Centre|政策与实践证据信息协调中心]]（EPPI-Centre）、[[What Works Network|有效性网络]]（What Works Network）以及健康专业教育领域的最佳证据医学与健康专业教育协作网（Best Evidence Medical and Health Professions Education, BEME; Harden et al., 1999）。伴随对引文率等文献计量指标的批评（David, 2008），英国研究理事会（Research Councils UK, RCUK）将研究影响重新界定为研究对社会与经济作出的可证实贡献（Research Councils UK, 2014），英国科研卓越框架（REF）更将非学术社会影响案例纳入 20% 评价权重，按显著性（significance，影响强度）与覆盖面（[[Reach|reach]]，影响广度）进行评定（REF, 2011, 2012）。
 
 > [!stat-cards] REF2014 影响力案例提交分布
 > - **6,975 项** REF2014 全英高校提交的社会影响案例总数。
@@ -124,11 +184,11 @@ issuing_organization: ""
 > [!claim|step] 论证步骤二　技术理性假定与程序化抽象制造双难困境，须以辩证张力与持续交流重构综述实践
 > 证据生产者与使用者相互指责的背后，隐藏着将研究与实践视作同质技术理性活动的误判以及综述抽象化的内在双难；将这一分歧重构为辩证张力，才能支撑七环互依的 BSIC 框架。
 
-> [!sub-claim] 1. 证据生产者与使用者陷入六类相互指责，根源于无视研究与实践的异质性
+> [!sub-claim] 1. 证据生产者与使用者陷入六类相互指责，根源于无视研究与实践的[[Heterogeneity|异质性]]
 
-在[[Research-Practice Gap|研究-实践鸿沟]]引发转化乏力时，证据生产者与使用者常彼此归咎（Hammersley, 2005, 2013; Giluk & Rynes, 2012）。一线决策同时受情境、时间、经济与实用条件约束：约翰·哈蒂（John Hattie）指出政策制定者常偏爱政治上讨喜却缺乏充分依据的“速效方案”（Hattie, 2015），实践者则主要依托经验判断与实践智慧，仅偶尔采纳研究证据（Gabbay & Le May, 2011）。传统循证实践把证据生产与使用预设为单向线性过程，暗含研究与实践同属技术理性活动的假定；实际上，研究具有受控、从容与抽象的特征，实践则呈现杂乱、复杂、即时与情境化的特质。
+在[[Research-Practice Gap|研究-实践鸿沟]]引发转化乏力时，证据生产者与使用者常彼此归咎（Hammersley, 2005, 2013; Giluk & Rynes, 2012）。一线决策同时受情境、时间、经济与实用条件约束：[[John Hattie|约翰·哈蒂]]（John Hattie）指出政策制定者常偏爱政治上讨喜却缺乏充分依据的“速效方案”（Hattie, 2015），实践者则主要依托经验判断与实践智慧，仅偶尔采纳研究证据（Gabbay & Le May, 2011）。传统循证实践把证据生产与使用预设为单向线性过程，暗含研究与实践同属技术理性活动的假定；实际上，研究具有受控、从容与抽象的特征，实践则呈现杂乱、复杂、即时与情境化的特质。
 
-> [!contrast-table] 证据使用者与生产者围绕循证实践失效的相互指责（Table 1）
+> [!contrast-table] [[Research Utilization|证据使用]]者与生产者围绕循证实践失效的相互指责
 > | 维度 | 使用者对研究的批评 | 生产者对实践的批评 |
 > |------|--------------------|--------------------|
 > | **问题契合度与变革意愿** | 未聚焦日常工作中的具体实践问题（不相关、不实用） | 墨守成规、不愿接受挑战、抵制新视角（抗拒变革） |
@@ -139,7 +199,7 @@ issuing_organization: ""
 
 > [!critique-method] 传统系统综述程序的实践效用局限
 > - **抽象化双难困境（double-bind）** 综合多项研究虽提升了结论稳健性，却使结论更远离原始研究的生成情境，导致实践者难以判断如何在本土场景中落地。
-> - **严苛纳入标准与空洞结语** 偏重特定研究设计的严格筛选常使最终纳入文献寥寥无几，催生“需要更多研究”或“证据不足”的套话结语。Petticrew (2003) 指出研究设计越严格，观察到的效应量往往越不明显；玛吉·麦克卢尔（Maggie Maclure）更尖锐批评这种筛出极少数文献的做法，易将责任归咎于教育研究报告质量低劣与“学科惨淡现状”（Maclure, 2005, p. 402）。
+> - **严苛纳入标准与空洞结语** 偏重特定研究设计的严格筛选常使最终纳入文献寥寥无几，催生“需要更多研究”或“证据不足”的套话结语。Petticrew (2003) 指出研究设计越严格，观察到的[[Effect Size|效应量]]往往越不明显；玛吉·麦克卢尔（Maggie Maclure）更尖锐批评这种筛出极少数文献的做法，易将责任归咎于教育研究报告质量低劣与“学科惨淡现状”（Maclure, 2005, p. 402）。
 > - **机械聚合假定抹杀情境差异** 部分综述假定原始研究仅以累积方式关联，可把证据视作静态、透明且服从学科边界的“知识块（nuggets of knowledge）”加以提取汇总（Hammersley, 2013; Maclure, 2005, pp. 394, 399），由此消解了模糊性、细微差异与情境条件。Pawson (2006) 的实在论综合通过将证据重塑为不同情境下机制引发多元结果的拼图，把问题转化为“什么对谁在何种条件下有效”，展现出更强的弥合潜力。
 
 > [!sub-claim] 3. 以辩证张力与六大症结诊断为前提，提出七环互依的超越综合影响链
@@ -151,7 +211,7 @@ issuing_organization: ""
 > - **评估与归因艰难** 影响监测与评估耗时费力，直接因果归因尤为困难。
 > - **单方实施责任** 证据应用与循证落地被主要归为使用者职责，缺乏生产者与使用者的共担机制。
 > - **程序挤压相关性** 综述方法偏重最大化透明度与严谨性的技术规程，无意间削弱了对使用者的实践相关性。
-> - **错位指责原始文献** 评审者动辄指责原始研究开展或报告不佳，忽视了综述方法本身与特定领域文献形态的不适配。
+> - **错位指责[[Primary and Secondary Documents|原始文献]]** 评审者动辄指责原始研究开展或报告不佳，忽视了综述方法本身与特定领域文献形态的不适配。
 > - **静态终结产品观** 综述完成与报告发表被视为流程终点，缺乏后续传播与持续互动安排。
 
 为回应这六项症结，[[Beyond Synthesis Impact Chain|超越综合影响链]]（BSIC）将实用问题选择、审慎规划、相关检索、反思性综合、有意义报告、可及性传播与可证实影响整合为相互依存的七环结构（框架图示见 [[Beyond Synthesis Impact Chain]]），以研究者与使用者之间时机恰当、高质量的双向交流贯穿全程。
@@ -164,13 +224,13 @@ issuing_organization: ""
 > [!sub-claim] 1. 教育实践的目的论属性要求综述兼顾实践问题与解释性问题
 
 > [!warrant] 选题为何必须回应行动诉求与价值判断
-> 实践者面临的问题本质上要求采取行动，形式为“面对当前处境，我现在该做什么，以及如何做得最好”（Schwandt, 2014, p. 232）。教育实践具有鲜明的目的论特征，任何决策都依赖对理想结果的价值判断；正如 Biesta (2010, p. 501) 所言，在决定实践的目标与目的之前无从生成或收集证据，证据必须经过“何种结果具有教育可欲性”的决策过滤。Schwandt (2014) 将上述要求行动的实践问题区别于追问“为何此法在此情境更有效”的解释性问题。Stevens et al. (2009) 对儿童服务领域的比较显示，资助方偏好“为什么”的解释性问题，实践者则迫切需要“做什么/如何做”的实效问题。两类问题各有贡献，唯有通过研究者与使用者聚焦效用的坦诚对话，方能确立最具价值的综述议题。
+> 实践者面临的问题本质上要求采取行动，形式为“面对当前处境，我现在该做什么，以及如何做得最好”（Schwandt, 2014, p. 232）。教育实践具有鲜明的目的论特征，任何决策都依赖对理想结果的价值判断；正如 [[Argument_Biesta_2010_SPE|Biesta (2010, p. 501)]] 所言，在决定实践的目标与目的之前无从生成或收集证据，证据必须经过“何种结果具有教育可欲性”的决策过滤。Schwandt (2014) 将上述要求行动的实践问题区别于追问“为何此法在此情境更有效”的解释性问题。Stevens et al. (2009) 对儿童服务领域的比较显示，资助方偏好“为什么”的解释性问题，实践者则迫切需要“做什么/如何做”的实效问题。两类问题各有贡献，唯有通过研究者与使用者聚焦效用的坦诚对话，方能确立最具价值的综述议题。
 
 > [!sub-claim] 2. 四项审慎规划策略将多元使用者协作嵌入协议拟定与传播前置设计
 
-科克伦协作网强调“追求相关性”原则（Cochrane Collaboration, 2015），既有证据亦证实使用者参与综述过程在议题聚焦、相关性提升与后续采纳方面具有可归因效益（Cottrell et al., 2014）。即使在受托开展的综述中，也须警惕议题仅反映委托方利益而忽视其他多元使用者需求；同时，研究者自发开展的综述亦可产生显著影响，例如 Woolf et al. (2011) 关于医学生与医生族裔学业表现差异的元分析促使英国医学总会（General Medical Council）分析并公开国家受训医生调查的族裔数据。在问题界定与规划阶段，综述团队可采用四项具体策略：
+科克伦协作网强调“追求相关性”原则（Cochrane Collaboration, 2015），既有证据亦证实使用者参与综述过程在议题聚焦、相关性提升与后续采纳方面具有可归因效益（Cottrell et al., 2014）。即使在受托开展的综述中，也须警惕议题仅反映委托方利益而忽视其他多元使用者需求；同时，研究者自发开展的综述亦可产生显著影响，例如 Woolf et al. (2011) 关于医学生与医生族裔[[Academic Achievement|学业表现]]差异的元分析促使英国医学总会（General Medical Council）分析并公开国家受训医生调查的族裔数据。在[[Problem Finding|问题界定]]与规划阶段，综述团队可采用四项具体策略：
 
-> [!proc] 实用问题界定与审慎规划的四项核心策略（Figure 2）
+> [!proc] 实用问题界定与审慎规划的四项核心策略
 > 1. **确保综述目标与问题聚焦实践** 借助使用者实践专长识别最迫切的政策或实践变革需求并据此框定问题；若旨在评估干预有效性，须增设补充问题以阐明取得理想成效的条件，将议题置于使用者语境中，并反思性报告团队信念、背景与偏好对问题框定的影响。
 > 2. **规划使用者全流程实践参与机制** 探索依托既有参与渠道、地方条件或组建评审团队与使用者指导小组（user steering group）的伙伴关系，借助使用者网络建立互惠联络，协同制定综述研究协议。
 > 3. **预先设想最惠及使用者的建议形态** 识别实践情境、基础设施与制度结构如何阻碍或促进证据采纳，据此设计综述结构，并与使用者共同商定建议的呈现方式。
@@ -184,7 +244,7 @@ issuing_organization: ""
 > | 比较维度 | Cook et al. (2008) 元分析 | Wong et al. (2010) 实在论综合 |
 > |----------|---------------------------|-------------------------------|
 > | **核心目标** | 汇总网络教学相较无干预或非网络教学是否更有效 | 解释何种网络医学教育对谁在何种条件下有效，并为课程设计者与学习者提供实用指南 |
-> | **方法处理** | 尽管纳入研究存在异质性，仍采用随机效应模型合并效应量 | 围绕柯克帕特里克结局识别候选解释理论，并借助文献证据加以检验 |
+> | **方法处理** | 尽管纳入研究存在异质性，仍采用[[Random-Effects Model\|随机效应模型]]合并效应量 | 围绕柯克帕特里克结局识别候选解释理论，并借助文献证据加以检验 |
 > | **主要结论** | 相较无干预呈大效应；相较非网络教学总体无差异，研究间变异显示有时更优有时更劣 | 识别出优化网络课程参与度与互动性的情境条件（如学习者需求与课程背景），虽未能检验全部候选理论 |
 > | **实践与学术价值** | 对研究界贡献显著（证实后续无需再做“网络教学 vs 无干预”对照；Cook, 2012），但合并平均掩盖了变异，难以回应一线“做什么/如何做/为什么”问题 | 直接呼应解释性“为什么”与实践性“做什么/如何做”问题，为教育者课程优化提供更大决策与行动空间 |
 
@@ -195,9 +255,9 @@ issuing_organization: ""
 
 > [!sub-claim] 1. 综述全流程存在五类证据流失节点，须依托多源检索与协同复核加以缓释
 
-系统综述的前置程序涵盖文献检索、按纳入标准筛选与数据提取，各环节均可能使本应纳入的证据层层折损。虽然[[Publication Bias|发表偏倚]]可通过漏斗图估计并建模评估，但评审团队无法纳入从未撰写发表的研究；同时，质量评估标准并无统一共识（Armijo-Olivo et al., 2012），评审者施加的主观标准亦需审慎反思。此外，因资源有限或回应利益相关者“快速出结果”诉求而设定的严苛标准可能牺牲相关性，而脱离使用者参与的自发全量综述同样难以优化影响。
+系统综述的前置程序涵盖[[Literature Search|文献检索]]、按纳入标准筛选与数据提取，各环节均可能使本应纳入的证据层层折损。虽然[[Publication Bias|发表偏倚]]可通过[[Funnel Plot|漏斗图]]估计并建模评估，但评审团队无法纳入从未撰写发表的研究；同时，质量评估标准并无统一共识（Armijo-Olivo et al., 2012），评审者施加的主观标准亦需审慎反思。此外，因资源有限或回应利益相关者“快速出结果”诉求而设定的严苛标准可能牺牲相关性，而脱离使用者参与的自发全量综述同样难以优化影响。
 
-> [!row-contrast] 系统综述各阶段的证据流失原因与检索优化策略（Table 2）
+> [!row-contrast] 系统综述各阶段的证据流失原因与检索优化策略
 > | 证据所处状态 | 证据流失原因 | 优化证据获取与保留的策略 |
 > |--------------|--------------|--------------------------|
 > | **本应存在的证据** | 发表偏倚 | 估计并建模评估发表偏倚的潜在影响 |
@@ -213,13 +273,13 @@ issuing_organization: ""
 
 > [!sub-claim] 3. 医学模拟教学两项同源综述表明，综合方法选择直接重塑结论说服力与行动导向
 
-即便面对相同或高度重合的研究主题，不同综合方法也会塑造截然不同的论证力度与政策回响：
+即便面对相同或高度重合的[[Research Topic|研究主题]]，不同综合方法也会塑造截然不同的论证力度与政策回响：
 
 > [!contrast-table] 医学模拟教学两项同源系统综述的方法差异与影响比较
 > | 比较维度 | Issenberg et al. (2005) 质性综合 | McGaghie et al. (2011) 定量元分析 |
 > |----------|----------------------------------|-----------------------------------|
 > | **研究背景与动因** | 探讨高仿真医学模拟促进有效学习的条件 | 同一团队回应 2007 年美国医学院领导者关于模拟教学效能证据不足的呼吁 |
-> | **核心结论** | 明确指出高仿真模拟在恰当条件下（反馈、课程整合、反复练习，其中 43 篇涉及反复练习）可促进学习 | 得出模拟医学教育结合刻意练习相较传统方法呈现强力、一致且无一例外的优势 |
+> | **核心结论** | 明确指出高仿真模拟在恰当条件下（反馈、课程整合、反复练习，其中 43 篇涉及反复练习）可促进学习 | 得出模拟医学教育结合[[Deliberate Practice\|刻意练习]]相较传统方法呈现强力、一致且无一例外的优势 |
 > | **影响力与局限** | 虽呈现清晰机制条件，却未能向医学院管理者提供足够具说服力的效能证明 | 医学课程中模拟教学随后大幅扩张（Pelletier, 2015），但仍难以把扩张直接归因于综述本身，且仍缺成本效益与组织影响研究 |
 
 ---
@@ -229,24 +289,24 @@ issuing_organization: ""
 
 > [!sub-claim] 1. 现有报告标准偏重方法透明度，须以五项策略增强报告的实践意义
 
-伴随综述类型多元化，学界形成了系统综述和元分析优先报告条目（Preferred Reporting Items for Systematic Reviews and Meta-Analyses, [[PRISMA]]；Liberati et al., 2009）、实在论与元叙事证据综合演化标准（Realist and Meta-narrative Evidence Syntheses: Evolving Standards, RAMESES; Wong et al., 2013a, 2013b）、提升质性研究综合报告透明度指南（Enhancing Transparency in Reporting the Synthesis of Qualitative Research, ENTREQ; Tong et al., 2012）以及 BEME 协作网下的医疗卫生教育证据综合结构化报告声明（Structured Approach to the Reporting in Healthcare Education of Evidence Synthesis, STORIES; Gordon & Gibbs, 2014）。这些规范重在统一格式与透明评判方法质量，唯独 ENTREQ 明确倡导呈现超越原始研究摘要的“丰富、具说服力且有用的结果”（Tong et al., 2012, p. 4）。僵化遵循规范可能将实用洞见淹没于技术程序之中。例如 Thistlethwaite et al. (2013) 关于纵向实习的实在论综述与 Passi et al. (2013) 关于临床医生榜样作用的主题综述因纳入使用者参与并结合实施案例，提供了更具指导价值的建议。
+伴随综述类型多元化，学界形成了系统综述和元分析优先报告条目（Preferred Reporting Items for Systematic Reviews and Meta-Analyses, [[PRISMA]]；Liberati et al., 2009）、实在论与[[Grand Theory|元叙事]]证据综合演化标准（Realist and Meta-narrative Evidence Syntheses: Evolving Standards, RAMESES; Wong et al., 2013a, 2013b）、提升[[Qualitative Research|质性研究]]综合报告透明度指南（Enhancing Transparency in Reporting the Synthesis of Qualitative Research, ENTREQ; Tong et al., 2012）以及 BEME 协作网下的医疗卫生教育证据综合结构化报告声明（Structured Approach to the Reporting in Healthcare Education of Evidence Synthesis, STORIES; Gordon & Gibbs, 2014）。这些规范重在统一格式与透明评判方法质量，唯独 ENTREQ 明确倡导呈现超越原始[[Abstract|研究摘要]]的“丰富、具说服力且有用的结果”（Tong et al., 2012, p. 4）。僵化遵循规范可能将实用洞见淹没于技术程序之中。例如 Thistlethwaite et al. (2013) 关于纵向实习的实在论综述与 Passi et al. (2013) 关于临床医生榜样作用的主题综述因纳入使用者参与并结合实施案例，提供了更具指导价值的建议。
 
-> [!feature] 提升系统综述报告实用意义的五项策略（Figure 3）
+> [!feature] 提升系统综述报告实用意义的五项策略
 > - **展示建议的实施路径** 运用纳入研究中的实例说明相关做法在其他情境中的落地方式，并引导读者查阅含丰富实施细节的具体研究。
 > - **吸纳目标使用者贡献** 联合实践者与政策制定者，确保结论附带实施建议、工具或指南，并将综述发现与互补性实施文献相衔接。
-> - **提出具体的未来研究议程** 避免以“证据有限”或“需要更多研究”作为核心结论；若严苛标准导致入选文献极少，应指明替代综述设计的潜力，并提出满足领域实质需求的具体一手与二手研究问题。
+> - **提出具体的未来研究议程** 避免以“证据有限”或“需要更多研究”作为核心结论；若严苛标准导致入选文献极少，应指明替代综述设计的潜力，并提出满足领域实质需求的具体一手与二手[[Research Question|研究问题]]。
 > - **避免指责或贬低既有文献** 不对现有证据基础贴负面标签，体谅原始研究者开展研究时并未预设当前综述标准，转而向研究者与期刊编辑提出更适配综述方法的报告改进建议。
 > - **征求目标使用者的批判性反馈** 邀请实践者与政策制定者对报告草稿提出批判意见，据此调整表达以增强实践导向与可及性，定制贴合情境的建议并防止有用发现被技术细节掩埋。
 
 > [!sub-claim] 2. 借助障碍映射、定向外展与更新协议，将报告转化为持续知识交流机制
 
-Grimshaw et al. (2012) 将知识转译区分为“推送”（研究者主动公开成果）、“拉取”（决策者主动搜寻证据）与“交流”（研究者与决策者建立持续关系促进知识转移），BSIC 依托参与式学术（van de Ven, 2007; McCormack, 2011）明确倡导以持续“交流”推动综述共创。依据 RCUK (2014) 影响路径指南与临床实施经验，报告完成后须系统开展定向传播与持续维护：
+Grimshaw et al. (2012) 将知识转译区分为“推送”（研究者主动公开成果）、“拉取”（决策者主动搜寻证据）与“交流”（研究者与决策者建立持续关系促进[[Knowledge Transfer|知识转移]]），BSIC 依托参与式学术（van de Ven, 2007; McCormack, 2011）明确倡导以持续“交流”推动综述共创。依据 RCUK (2014) 影响路径指南与临床实施经验，报告完成后须系统开展定向传播与持续维护：
 
 > [!proc] 综述发布后的可及性传播、更新与影响评估路径（含 Figure 4 IPE 案例）
 > 1. **分析基础设施条件并映射障碍与促进因素** 考察不同受众群体与机构的特征、优先事项及信念，系统绘制证据采纳的障碍与促进因素图谱，据此制定分众传播方案，并以对使用者的意义、收益及清晰实施指南增强说服力。
 > 2. **策划定向知识交流外展与多渠道扩散** 组织实践者工作坊、编制公开通俗摘要与可操作实施指南、选择开放获取发表、向传播中心与专业数据库寄存，并利用社交媒体（如医学教育领域的 `#MedEd` 标签；Micieli et al., 2015）扩大触达。例如在一项面向健康与社会照护学院跨专业教育（IPE）教师与课程负责人的综述中，团队计划于报告完成一个月后举办外展活动，联合 IPE 机构与临床实习基地招募代表，结合综合照护新立法与师资培训改革探讨实施障碍与促进条件，将现场形成的实施案例作为附录随报告通过定向邮件、社交媒体、英国国家健康研究所传播中心与效果综述摘要数据库（Database of Abstracts of Reviews of Effects, DARE）及开放获取平台发布。
 > 3. **将综述重构为可更新的证据“抽检点”** 摒弃一次性静态报告观念，在综述完成后尽早拟定后续文献监测与定期更新协议，以持续反映最新最佳证据。
-> 4. **在资源允许范围内嵌入影响评估** 参照显著性与覆盖面维度评估可证实影响；Milat et al. (2015) 对 31 项影响评估研究的综述指出影响评估耗时耗技且工具匮乏（仅 4 项尝试获取最终使用者视角），持续的知识交流活动本身既能促成影响，也有助于同步记录与衡量影响。
+> 4. **在资源允许范围内嵌入影响评估** 参照显著性与覆盖面维度评估可证实影响；Milat et al. (2015) 对 31 项影响[[Evaluation Research|评估研究]]的综述指出影响评估耗时耗技且工具匮乏（仅 4 项尝试获取最终使用者视角），持续的知识交流活动本身既能促成影响，也有助于同步记录与衡量影响。
 
 ---
 
@@ -283,7 +343,7 @@ Grimshaw et al. (2012) 将知识转译区分为“推送”（研究者主动公
 > [!warning] 自述局限
 > - **缺乏整套框架的实证检验** 尚无实证研究检验 BSIC 所整合的这组策略集群的整体成效，相关主张目前停留在科尔布经验学习循环的“反思观察”与“抽象概念化”阶段，仍具一定推测性质，有待在未来系统综述中通过“积极实验”加以检验。
 > - **额外资源投入压力** 实施 BSIC 各项参与、报告与传播策略必然增加时间与经费成本，尽管缺乏影响力的综述本身亦构成根本性的资源浪费，较小的增量投入有望带来更高的可证实影响回报。
-> - **程序纯粹性争议与影响评估尚处早期** 部分批评者可能担忧将实践导向原则融入严谨综述程序会“搅浑水”，此类质疑与框架倡导本身同样有待实证检验；同时，研究影响评估仍属新兴领域，在一定程度上受新自由主义机构问责诉求驱动，文献计量指标在学术界依然占据强势地位，面向最终使用者的多维影响评估工具仍较为匮乏。
+> - **程序纯粹性争议与影响评估尚处早期** 部分批评者可能担忧将实践导向原则融入严谨综述程序会“搅浑水”，此类质疑与框架倡导本身同样有待实证检验；同时，研究影响评估仍属新兴领域，在一定程度上受[[Neoliberalism|新自由主义]]机构问责诉求驱动，文献计量指标在学术界依然占据强势地位，面向最终使用者的多维影响评估工具仍较为匮乏。
 
 ---
 

@@ -1,6 +1,18 @@
 {
   "recentFiles": [
     {
+      "basename": "Confirmatory Factor Analysis",
+      "path": "wiki/methods/quantitative/Confirmatory Factor Analysis.md"
+    },
+    {
+      "basename": "01 第一章 绪论",
+      "path": "output/博士后写作计划/博士后出站报告/01 第一章 绪论.md"
+    },
+    {
+      "basename": "Argument_Hofinghoff_Oliveira_2026_JRMA",
+      "path": "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md"
+    },
+    {
       "basename": "Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18",
       "path": "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18.md"
     },
@@ -187,14 +199,6 @@
     {
       "basename": "Argument_Zierer_2015_KAS",
       "path": "wiki/arguments/reports-policy-documents/Argument_Zierer_2015_KAS.md"
-    },
-    {
-      "basename": "Zierer_2015_KAS",
-      "path": "sources/Zierer_2015_KAS/Zierer_2015_KAS.md"
-    },
-    {
-      "basename": "Argument_Berliner_2002_ER",
-      "path": "wiki/arguments/journal-articles/Educational Researcher/Argument_Berliner_2002_ER.md"
     }
   ],
   "omittedPaths": [],

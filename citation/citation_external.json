@@ -1275,10 +1275,14 @@
     "Arkes & Blumer, 1985": "Arkes & Blumer, 1985",
     "Arksey & Knight (1999)": "Arksey & Knight, 1999",
     "Arksey & Knight, 1999": "Arksey & Knight, 1999",
+    "Arksey & O'Malley (2005)": "Arksey & O'Malley, 2005",
+    "Arksey & O'Malley, 2005": "Arksey & O'Malley, 2005",
     "Arlin (1983)": "Arlin, 1983",
     "Arlin, 1983": "Arlin, 1983",
     "Armagan et al. (2010)": "Armagan et al., 2010",
     "Armagan et al., 2010": "Armagan et al., 2010",
+    "Armijo-Olivo et al. (2012)": "Armijo-Olivo et al., 2012",
+    "Armijo-Olivo et al., 2012": "Armijo-Olivo et al., 2012",
     "Armingeon (2004)": "Armingeon, 2004",
     "Armingeon, 2004": "Armingeon, 2004",
     "Armitage et al. (2013)": "Armitage et al., 2013",
@@ -2169,6 +2173,8 @@
     "Barton, 2023": "Barton, 2023",
     "Bartram (2018)": "Bartram, 2018",
     "Bartram, 2018": "Bartram, 2018",
+    "Bartunek & Rynes (2014)": "Bartunek & Rynes, 2014",
+    "Bartunek & Rynes, 2014": "Bartunek & Rynes, 2014",
     "Baruah & Paulus (2008)": "Baruah & Paulus, 2008",
     "Baruah & Paulus, 2008": "Baruah & Paulus, 2008",
     "Barwick et al. (2009)": "Barwick et al., 2009",
@@ -2213,6 +2219,8 @@
     "Bassey, 1998": "Bassey, 1998",
     "Bastié (2023)": "Bastié, 2023",
     "Bastié, 2023": "Bastié, 2023",
+    "Bastow et al. (2014)": "Bastow et al., 2014",
+    "Bastow et al., 2014": "Bastow et al., 2014",
     "Batdi (2014)": "Batdi, 2014",
     "Batdi, 2014": "Batdi, 2014",
     "Bates (2010)": "Bates, 2010",
@@ -5661,6 +5669,8 @@
     "Cochran-Smith & Lytle (2009)": "Cochran-Smith & Lytle, 2009",
     "Cochran-Smith & Lytle, 2006": "Cochran-Smith & Lytle, 2006",
     "Cochran-Smith & Lytle, 2009": "Cochran-Smith & Lytle, 2009",
+    "Cochrane Collaboration (2015)": "Cochrane Collaboration, 2015",
+    "Cochrane Collaboration, 2015": "Cochrane Collaboration, 2015",
     "Cockerill (2021)": "Cockerill, 2021",
     "Cockerill, 2021": "Cockerill, 2021",
     "Cockx (2019)": "Cockx, 2019",
@@ -5953,6 +5963,7 @@
     "Cook (2002)": "Cook, 2002",
     "Cook (2004)": "Cook, 2004",
     "Cook (2007)": "Cook, 2007",
+    "Cook (2012)": "Cook, 2012",
     "Cook (2014)": "Cook, 2014",
     "Cook (2015)": "Cook, 2015",
     "Cook (2018)": "Cook, 2018",
@@ -5978,6 +5989,7 @@
     "Cook, 2002": "Cook, 2002",
     "Cook, 2004": "Cook, 2004",
     "Cook, 2007": "Cook, 2007",
+    "Cook, 2012": "Cook, 2012",
     "Cook, 2014": "Cook, 2014",
     "Cook, 2015": "Cook, 2015",
     "Cook, 2018": "Cook, 2018",
@@ -6118,6 +6130,8 @@
     "Costigan, 2016": "Costigan, 2016a",
     "Costigan, 2016a": "Costigan, 2016b",
     "Costigan, 2016b": "Costigan, 2016b",
+    "Cottrell et al. (2014)": "Cottrell et al., 2014",
+    "Cottrell et al., 2014": "Cottrell et al., 2014",
     "Coughlan et al. (2009)": "Coughlan et al., 2009",
     "Coughlan et al., 2009": "Coughlan et al., 2009",
     "Coughlin (2011)": "Coughlin, 2011",
@@ -6665,6 +6679,7 @@
     "David (1990)": "David, 1990",
     "David (2002)": "David, 2002",
     "David (2004)": "David, 2004",
+    "David (2008)": "David, 2008",
     "David Baker (2014)": "David Baker, 2014",
     "David Baker, 2014": "David Baker, 2014",
     "David Berliner (2002)": "David Berliner, 2002",
@@ -6721,6 +6736,7 @@
     "David, 1990": "David, 1990",
     "David, 2002": "David, 2002",
     "David, 2004": "David, 2004",
+    "David, 2008": "David, 2008",
     "Davidson & Nowicki (2012)": "Davidson & Nowicki, 2012",
     "Davidson & Nowicki, 2012": "Davidson & Nowicki, 2012",
     "Davidson & Rees-Mogg (1999)": "Davidson & Rees-Mogg, 1999",
@@ -6742,8 +6758,10 @@
     "Davies (2011)": "Davies, 2011",
     "Davies (2020)": "Davies, 2020",
     "Davies (2022)": "Davies, 2022",
+    "Davies et al. (2005)": "Davies et al., 2005",
     "Davies et al. (2006)": "Davies et al., 2006",
     "Davies et al. (2008)": "Davies et al., 2008",
+    "Davies et al., 2005": "Davies et al., 2005",
     "Davies et al., 2006": "Davies et al., 2006",
     "Davies et al., 2008": "Davies et al., 2008",
     "Davies, 1997": "Davies, 1997",
@@ -8253,6 +8271,8 @@
     "Engelen et al., 2014": "Engelen et al., 2014",
     "Engelmann et al. (2016)": "Engelmann et al., 2016",
     "Engelmann et al., 2016": "Engelmann et al., 2016",
+    "Engeström & Sannino (2010)": "Engeström & Sannino, 2010",
+    "Engeström & Sannino, 2010": "Engeström & Sannino, 2010",
     "Engeström (1987)": "Engeström, 1987",
     "Engeström (1999)": "Engeström, 1999",
     "Engeström (2001)": "Engeström, 2001",
@@ -9806,6 +9826,8 @@
     "GOS, 2023": "GOS, 2023",
     "GRI (2019)": "GRI, 2019",
     "GRI, 2019": "GRI, 2019",
+    "Gabbay & Le May (2011)": "Gabbay & Le May, 2011",
+    "Gabbay & Le May, 2011": "Gabbay & Le May, 2011",
     "Gadamer (1960)": "Gadamer, 1960",
     "Gadamer (1975)": "Gadamer, 1975",
     "Gadamer (1990)": "Gadamer, 1990",
@@ -10310,6 +10332,8 @@
     "Gilson (2005)": "Gilson, 2005",
     "Gilson, 2004": "Gilson, 2004",
     "Gilson, 2005": "Gilson, 2005",
+    "Giluk & Rynes (2012)": "Giluk & Rynes, 2012",
+    "Giluk & Rynes, 2012": "Giluk & Rynes, 2012",
     "Ginns (2005)": "Ginns, 2005",
     "Ginns, 2005": "Ginns, 2005",
     "Ginsberg (2011)": "Ginsberg, 2011",
@@ -10685,6 +10709,8 @@
     "Gorard, 2015b": "Gorard, 2015b",
     "Gorard, 2015c": "Gorard, 2015c",
     "Gorard, 2020": "Gorard, 2020",
+    "Gordon & Gibbs (2014)": "Gordon & Gibbs, 2014",
+    "Gordon & Gibbs, 2014": "Gordon & Gibbs, 2014",
     "Gordon & Lahelma (1996)": "Gordon & Lahelma, 1996",
     "Gordon & Lahelma (2003)": "Gordon & Lahelma, 2003",
     "Gordon & Lahelma, 1996": "Gordon & Lahelma, 1996",
@@ -11032,6 +11058,8 @@
     "Griggs et al., 2016": "Griggs et al., 2016",
     "Grimen (2008)": "Grimen, 2008",
     "Grimen, 2008": "Grimen, 2008",
+    "Grimshaw et al. (2012)": "Grimshaw et al., 2012",
+    "Grimshaw et al., 2012": "Grimshaw et al., 2012",
     "Grimson (2006)": "Grimson, 2006",
     "Grimson, 2006": "Grimson, 2006",
     "Grindal et al. (2016)": "Grindal et al., 2016",
@@ -11564,6 +11592,7 @@
     "Hammersley (2006)": "Hammersley, 2006",
     "Hammersley (2008)": "Hammersley, 2008",
     "Hammersley (2009)": "Hammersley, 2009",
+    "Hammersley (2013)": "Hammersley, 2013",
     "Hammersley (2015)": "Hammersley, 2015",
     "Hammersley, 1992a": "Hammersley, 1992a",
     "Hammersley, 1992b": "Hammersley, 1992b",
@@ -11571,6 +11600,7 @@
     "Hammersley, 2006": "Hammersley, 2006",
     "Hammersley, 2008": "Hammersley, 2008",
     "Hammersley, 2009": "Hammersley, 2009",
+    "Hammersley, 2013": "Hammersley, 2013",
     "Hammersley, 2015": "Hammersley, 2015",
     "Hammerstein et al. (2021)": "Hammerstein et al., 2021",
     "Hammerstein et al., 2021": "Hammerstein et al., 2021",
@@ -11709,6 +11739,8 @@
     "Harbison & Myers, 1964": "Harbison & Myers, 1964",
     "Hardegree (2012)": "Hardegree, 2012",
     "Hardegree, 2012": "Hardegree, 2012",
+    "Harden et al. (1999)": "Harden et al., 1999",
+    "Harden et al., 1999": "Harden et al., 1999",
     "Harding (1976)": "Harding, 1976",
     "Harding (2011)": "Harding, 2011",
     "Harding, 1976": "Harding, 1976",
@@ -13378,6 +13410,8 @@
     "Israel & Hay, 2006": "Israel & Hay, 2006",
     "Issakyan & Ozga (2008)": "Issakyan & Ozga, 2008",
     "Issakyan & Ozga, 2008": "Issakyan & Ozga, 2008",
+    "Issenberg et al. (2005)": "Issenberg et al., 2005",
+    "Issenberg et al., 2005": "Issenberg et al., 2005",
     "Issues in Science & Technology (2009)": "Issues in Science & Technology, 2009",
     "Issues in Science & Technology, 2009": "Issues in Science & Technology, 2009",
     "Istrate (2025)": "Istrate, 2025",
@@ -14500,6 +14534,8 @@
     "Kasper & Roever, 2005": "Kasper & Roever, 2005",
     "Kassim & Le Galès (2010)": "Kassim & Le Galès, 2010",
     "Kassim & Le Galès, 2010": "Kassim & Le Galès, 2010",
+    "Kastner et al. (2012)": "Kastner et al., 2012",
+    "Kastner et al., 2012": "Kastner et al., 2012",
     "Kasvi et al. (2003)": "Kasvi et al., 2003",
     "Kasvi et al., 2003": "Kasvi et al., 2003",
     "Kates et al. (2018)": "Kates et al., 2018",
@@ -15108,8 +15144,10 @@
     "Kirkland (2019)": "Kirkland, 2019",
     "Kirkland, 2019": "Kirkland, 2019",
     "Kirkpatrick (2004)": "Kirkpatrick, 2004",
+    "Kirkpatrick (2007)": "Kirkpatrick, 2007",
     "Kirkpatrick (2010)": "Kirkpatrick, 2010",
     "Kirkpatrick, 2004": "Kirkpatrick, 2004",
+    "Kirkpatrick, 2007": "Kirkpatrick, 2007",
     "Kirkpatrick, 2010": "Kirkpatrick, 2010",
     "Kirschner & Erkens (2013)": "Kirschner & Erkens, 2013",
     "Kirschner & Erkens, 2013": "Kirschner & Erkens, 2013",
@@ -15385,6 +15423,8 @@
     "Kolada, 2013": "Kolada, 2013",
     "Kolakowski (1978)": "Kolakowski, 1978",
     "Kolakowski, 1978": "Kolakowski, 1978",
+    "Kolb (1984)": "Kolb, 1984",
+    "Kolb, 1984": "Kolb, 1984",
     "Kolić-Vehovec (2002)": "Kolić-Vehovec, 2002",
     "Kolić-Vehovec, 2002": "Kolić-Vehovec, 2002",
     "Koller et al. (2012)": "Koller et al., 2012",
@@ -16857,6 +16897,8 @@
     "Liao, 1992": "Liao, 1992",
     "Liao, 1999": "Liao, 1999",
     "Liao, 2021": "Liao, 2021",
+    "Liberati et al. (2009)": "Liberati et al., 2009",
+    "Liberati et al., 2009": "Liberati et al., 2009",
     "Licklider & Taylor (1968)": "Licklider & Taylor, 1968",
     "Licklider & Taylor, 1968": "Licklider & Taylor, 1968",
     "Licklider (1960)": "Licklider, 1960",
@@ -17690,6 +17732,8 @@
     "Mackinder, 1904": "Mackinder, 1904",
     "Macleod (2007)": "Macleod, 2007",
     "Macleod, 2007": "Macleod, 2007",
+    "Maclure (2005)": "Maclure, 2005",
+    "Maclure, 2005": "Maclure, 2005",
     "Macnamara & Burgoyne (2022)": "Macnamara & Burgoyne, 2022",
     "Macnamara & Burgoyne (2023)": "Macnamara & Burgoyne, 2023",
     "Macnamara & Burgoyne, 2022": "Macnamara & Burgoyne, 2022",
@@ -18501,6 +18545,8 @@
     "McCord, 1978": "McCord, 1978",
     "McCorkle-Benz (1994)": "McCorkle-Benz, 1994",
     "McCorkle-Benz, 1994": "McCorkle-Benz, 1994",
+    "McCormack (2011)": "McCormack, 2011",
+    "McCormack, 2011": "McCormack, 2011",
     "McCormick & James (1988)": "McCormick & James, 1988",
     "McCormick & James, 1988": "McCormick & James, 1988",
     "McCowan (2007)": "McCowan, 2007",
@@ -18555,6 +18601,8 @@
     "McFarlane, 2015": "McFarlane, 2015",
     "McField (2002)": "McField, 2002",
     "McField, 2002": "McField, 2002",
+    "McGaghie et al. (2011)": "McGaghie et al., 2011",
+    "McGaghie et al., 2011": "McGaghie et al., 2011",
     "McGaw (1997)": "McGaw, 1997",
     "McGaw (2008)": "McGaw, 2008",
     "McGaw, 1997": "McGaw, 1997",
@@ -19065,6 +19113,8 @@
     "Michie et al., 2013": "Michie et al., 2013",
     "Michko (2007)": "Michko, 2007",
     "Michko, 2007": "Michko, 2007",
+    "Micieli et al. (2015)": "Micieli et al., 2015",
+    "Micieli et al., 2015": "Micieli et al., 2015",
     "Mickelson (1994)": "Mickelson, 1994",
     "Mickelson et al. (2013)": "Mickelson et al., 2013",
     "Mickelson et al., 2013": "Mickelson et al., 2013",
@@ -19097,6 +19147,8 @@
     "Mikk, 2015": "Mikk, 2015",
     "Mikolashek (2004)": "Mikolashek, 2004",
     "Mikolashek, 2004": "Mikolashek, 2004",
+    "Milat et al. (2015)": "Milat et al., 2015",
+    "Milat et al., 2015": "Milat et al., 2015",
     "Milburn (2017)": "Milburn, 2017",
     "Milburn, 2017": "Milburn, 2017",
     "Miles & Huberman (1984)": "Miles & Huberman, 1984",
@@ -21440,6 +21492,8 @@
     "Pasnak (1996)": "Pasnak, 1996",
     "Pasnak, 1991": "Pasnak, 1991",
     "Pasnak, 1996": "Pasnak, 1996",
+    "Passi et al. (2013)": "Passi et al., 2013",
+    "Passi et al., 2013": "Passi et al., 2013",
     "Passin (1965)": "Passin, 1965",
     "Passin, 1965": "Passin, 1965",
     "Pat Thomson (1999)": "Pat Thomson, 1999",
@@ -21639,6 +21693,8 @@
     "Pellegrini, 1982": "Pellegrini, 1982",
     "Pellegrino & Hilton (2012)": "Pellegrino & Hilton, 2012",
     "Pellegrino & Hilton, 2012": "Pellegrino & Hilton, 2012",
+    "Pelletier (2015)": "Pelletier, 2015",
+    "Pelletier, 2015": "Pelletier, 2015",
     "Pelz (1978)": "Pelz, 1978",
     "Pelz, 1978": "Pelz, 1978",
     "Pempel (2010)": "Pempel, 2010",
@@ -21860,6 +21916,8 @@
     "Petticrew & Roberts (2006)": "Petticrew & Roberts, 2006",
     "Petticrew & Roberts, 2003": "Petticrew & Roberts, 2003",
     "Petticrew & Roberts, 2006": "Petticrew & Roberts, 2006",
+    "Petticrew (2003)": "Petticrew, 2003",
+    "Petticrew, 2003": "Petticrew, 2003",
     "Petty (2009)": "Petty, 2009",
     "Petty, 2009": "Petty, 2009",
     "Peurach & Neumerski (2015)": "Peurach & Neumerski, 2015",
@@ -22653,6 +22711,10 @@
     "R. V. Allen, 1964": "R. V. Allen, 1964",
     "R. et al. (2024)": "R. et al., 2024",
     "R. et al., 2024": "R. et al., 2024",
+    "RCUK (2014)": "RCUK, 2014",
+    "RCUK, 2014": "RCUK, 2014",
+    "REF (2011)": "REF, 2011",
+    "REF, 2011": "REF, 2011",
     "REPGRID 2 (1993)": "REPGRID 2, 1993",
     "REPGRID 2, 1993": "REPGRID 2, 1993",
     "RGC (1993)": "RGC, 1993",
@@ -23046,6 +23108,8 @@
     "Resaland (2018)": "Resaland, 2018",
     "Resaland, 2016": "Resaland, 2016",
     "Resaland, 2018": "Resaland, 2018",
+    "Research Councils UK (2014)": "Research Councils UK, 2014",
+    "Research Councils UK, 2014": "Research Councils UK, 2014",
     "Resh (2001)": "Resh, 2001",
     "Resh, 2001": "Resh, 2001",
     "Resnick (1987)": "Resnick, 1987",
@@ -23885,6 +23949,8 @@
     "Ruangkanchanasetr, 1993": "Ruangkanchanasetr, 1993",
     "Rubenson (2018)": "Rubenson, 2018",
     "Rubenson, 2018": "Rubenson, 2018",
+    "Rubin & Bellamy (2012)": "Rubin & Bellamy, 2012",
+    "Rubin & Bellamy, 2012": "Rubin & Bellamy, 2012",
     "Rubin (1974)": "Rubin, 1974",
     "Rubin (1986)": "Rubin, 1986",
     "Rubin (1987)": "Rubin, 1987",
@@ -24500,10 +24566,12 @@
     "Sayer (2000)": "Sayer, 2000",
     "Sayer (2006)": "Sayer, 2006",
     "Sayer (2010)": "Sayer, 2010",
+    "Sayer (2015)": "Sayer, 2015",
     "Sayer, 1992": "Sayer, 1992",
     "Sayer, 2000": "Sayer, 2000",
     "Sayer, 2006": "Sayer, 2006",
     "Sayer, 2010": "Sayer, 2010",
+    "Sayer, 2015": "Sayer, 2015",
     "Saygili & Cetin (2021)": "Saygili & Cetin, 2021",
     "Saygili & Cetin, 2021": "Saygili & Cetin, 2021",
     "Sayre (1997)": "Sayre, 1997",
@@ -26678,12 +26746,14 @@
     "Stevens et al. (1987)": "Stevens et al., 1987",
     "Stevens et al. (1991)": "Stevens et al., 1991",
     "Stevens et al. (2008)": "Stevens et al., 2008",
+    "Stevens et al. (2009)": "Stevens et al., 2009",
     "Stevens et al. (2018)": "Stevens et al., 2018",
     "Stevens et al. (2019)": "Stevens et al., 2019",
     "Stevens et al. (2021)": "Stevens et al., 2021",
     "Stevens et al., 1987": "Stevens et al., 1987",
     "Stevens et al., 1991": "Stevens et al., 1991",
     "Stevens et al., 2008": "Stevens et al., 2008",
+    "Stevens et al., 2009": "Stevens et al., 2009",
     "Stevens et al., 2018": "Stevens et al., 2018",
     "Stevens et al., 2019": "Stevens et al., 2019",
     "Stevens et al., 2021": "Stevens et al., 2021",
@@ -27586,6 +27656,8 @@
     "Thirakunkovit & Chamcharatsri, 2019": "Thirakunkovit & Chamcharatsri, 2019",
     "Thissen (1990)": "Thissen, 1990",
     "Thissen, 1990": "Thissen, 1990",
+    "Thistlethwaite et al. (2013)": "Thistlethwaite et al., 2013",
+    "Thistlethwaite et al., 2013": "Thistlethwaite et al., 2013",
     "Thody (1997)": "Thody, 1997",
     "Thody, 1997": "Thody, 1997",
     "Thomas & Harden (2008)": "Thomas & Harden, 2008",
@@ -27903,8 +27975,10 @@
     "Tonetti et al. (2015)": "Tonetti et al., 2015",
     "Tonetti et al., 2015": "Tonetti et al., 2015",
     "Tong (2022)": "Tong, 2022",
+    "Tong et al. (2012)": "Tong et al., 2012",
     "Tong et al. (2024)": "Tong et al., 2024",
     "Tong et al. (2025)": "Tong et al., 2025",
+    "Tong et al., 2012": "Tong et al., 2012",
     "Tong et al., 2024": "Tong et al., 2024",
     "Tong et al., 2025": "Tong et al., 2025",
     "Tong, 2022": "Tong, 2022",
@@ -29496,7 +29570,9 @@
     "Wellmer (1983)": "Wellmer, 1983",
     "Wellmer, 1983": "Wellmer, 1983",
     "Wells (1962)": "Wells, 1962",
+    "Wells (2007)": "Wells, 2007",
     "Wells, 1962": "Wells, 1962",
+    "Wells, 2007": "Wells, 2007",
     "Wen & Dubé (2022)": "Wen & Dubé, 2022",
     "Wen & Dubé, 2022": "Wen & Dubé, 2022",
     "Wen & Hu (2019)": "Wen & Hu, 2019",
@@ -30060,7 +30136,12 @@
     "Wong (2004)": "Wong, 2004",
     "Wong (2008)": "Wong, 2008",
     "Wong (2021)": "Wong, 2021",
+    "Wong et al. (2010)": "Wong et al., 2010",
+    "Wong et al. (2013)": "Wong et al., 2013",
     "Wong et al. (2023)": "Wong et al., 2023",
+    "Wong et al., 2010": "Wong et al., 2010",
+    "Wong et al., 2013": "Wong et al., 2013",
+    "Wong et al., 2013a": "Wong et al., 2013",
     "Wong et al., 2023": "Wong et al., 2023",
     "Wong, 2004": "Wong, 2004",
     "Wong, 2008": "Wong, 2008",
@@ -30115,6 +30196,8 @@
     "Wooffitt, 1993": "Wooffitt, 1993",
     "Woolf & Regian (2000)": "Woolf & Regian, 2000",
     "Woolf & Regian, 2000": "Woolf & Regian, 2000",
+    "Woolf et al. (2011)": "Woolf et al., 2011",
+    "Woolf et al., 2011": "Woolf et al., 2011",
     "Woolfolk & Perry (2012)": "Woolfolk & Perry, 2012",
     "Woolfolk & Perry, 2012": "Woolfolk & Perry, 2012",
     "Woolgar (1991)": "Woolgar, 1991",
@@ -41217,6 +41300,21 @@
       ],
       "title": "Interviewing for Social Scientists: An Introductory Resource with Examples"
     },
+    "Arksey & O'Malley, 2005": {
+      "aliases": [
+        "Arksey & O'Malley, 2005",
+        "Arksey & O'Malley (2005)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Arksey & O'Malley, 2005"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
+      ],
+      "title": ""
+    },
     "Arlin, 1983": {
       "aliases": [
         "Arlin, 1983",
@@ -41242,6 +41340,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Effectiveness of conceptual change texts: a Meta analysis"
+    },
+    "Armijo-Olivo et al., 2012": {
+      "aliases": [
+        "Armijo-Olivo et al., 2012",
+        "Armijo-Olivo et al. (2012)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Armijo-Olivo et al., 2012"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
+      ],
+      "title": ""
     },
     "Armingeon, 2004": {
       "aliases": [
@@ -47877,6 +47990,23 @@
       "seen_in": [],
       "title": "The sublimated grief of the left behind"
     },
+    "Bartunek & Rynes, 2014": {
+      "aliases": [
+        "Bartunek & Rynes, 2014",
+        "Bartunek & Rynes (2014)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Bartunek & Rynes, 2014"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md",
+        "wiki/concepts/educational-policy-reform/Research-Practice Gap.md",
+        "wiki/theories/research-methodology/Beyond Synthesis Impact Chain.md"
+      ],
+      "title": ""
+    },
     "Baruah & Paulus, 2008": {
       "aliases": [
         "Baruah & Paulus, 2008",
@@ -48193,6 +48323,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Karp_Zamiska_2025_Technological_Republic/Argument_Karp_Zamiska_2025_Technological_Republic_Ch17.md"
+      ],
+      "title": ""
+    },
+    "Bastow et al., 2014": {
+      "aliases": [
+        "Bastow et al., 2014",
+        "Bastow et al. (2014)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Bastow et al., 2014"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
       ],
       "title": ""
     },
@@ -73663,6 +73808,21 @@
       ],
       "title": ""
     },
+    "Cochrane Collaboration, 2015": {
+      "aliases": [
+        "Cochrane Collaboration, 2015",
+        "Cochrane Collaboration (2015)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Cochrane Collaboration, 2015"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
+      ],
+      "title": ""
+    },
     "Cockerill, 2021": {
       "aliases": [
         "Cockerill, 2021",
@@ -75800,7 +75960,10 @@
         "Cook et al., 2008"
       ],
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md",
+        "wiki/theories/research-methodology/Beyond Synthesis Impact Chain.md"
+      ],
       "title": "Internet-based learning in the health professions: a meta-analysis."
     },
     "Cook et al., 2010": {
@@ -75956,6 +76119,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/educational-policy-reform/Educational Brokerage Agency.md"
+      ],
+      "title": ""
+    },
+    "Cook, 2012": {
+      "aliases": [
+        "Cook, 2012",
+        "Cook (2012)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Cook, 2012"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
       ],
       "title": ""
     },
@@ -77020,6 +77198,22 @@
       "isbn": "",
       "seen_in": [],
       "title": "High-intensity interval training on cognitive and mental health in adolescents"
+    },
+    "Cottrell et al., 2014": {
+      "aliases": [
+        "Cottrell et al., 2014",
+        "Cottrell et al. (2014)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Cottrell et al., 2014"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md",
+        "wiki/theories/research-methodology/Beyond Synthesis Impact Chain.md"
+      ],
+      "title": ""
     },
     "Coughlan et al., 2009": {
       "aliases": [
@@ -81516,6 +81710,21 @@
       ],
       "title": ""
     },
+    "David, 2008": {
+      "aliases": [
+        "David, 2008",
+        "David (2008)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "David, 2008"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
+      ],
+      "title": ""
+    },
     "Davidson & Nowicki, 2012": {
       "aliases": [
         "Davidson & Nowicki, 2012",
@@ -81623,6 +81832,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Governmentality and academic work: Shaping the hearts and minds of academic workers"
+    },
+    "Davies et al., 2005": {
+      "aliases": [
+        "Davies et al., 2005",
+        "Davies et al. (2005)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Davies et al., 2005"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
+      ],
+      "title": ""
     },
     "Davies et al., 2006": {
       "aliases": [
@@ -92751,6 +92975,23 @@
       "isbn": "",
       "seen_in": [],
       "title": "Fostering scientific reasoning in education – meta-analytic evidence from intervention studies"
+    },
+    "Engeström & Sannino, 2010": {
+      "aliases": [
+        "Engeström & Sannino, 2010",
+        "Engeström & Sannino (2010)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Engeström & Sannino, 2010"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md",
+        "wiki/concepts/educational-policy-reform/Research-Practice Gap.md",
+        "wiki/theories/research-methodology/Beyond Synthesis Impact Chain.md"
+      ],
+      "title": ""
     },
     "Engeström, 1987": {
       "aliases": [
@@ -104171,6 +104412,21 @@
       ],
       "title": ""
     },
+    "Gabbay & Le May, 2011": {
+      "aliases": [
+        "Gabbay & Le May, 2011",
+        "Gabbay & Le May (2011)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Gabbay & Le May, 2011"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
+      ],
+      "title": ""
+    },
     "Gadamer, 1960": {
       "aliases": [
         "Gadamer, 1960",
@@ -107890,6 +108146,21 @@
       ],
       "title": "New interregionalism? The EU and East Asia"
     },
+    "Giluk & Rynes, 2012": {
+      "aliases": [
+        "Giluk & Rynes, 2012",
+        "Giluk & Rynes (2012)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Giluk & Rynes, 2012"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
+      ],
+      "title": ""
+    },
     "Ginns, 2005": {
       "aliases": [
         "Ginns, 2005",
@@ -110676,6 +110947,21 @@
       ],
       "title": ""
     },
+    "Gordon & Gibbs, 2014": {
+      "aliases": [
+        "Gordon & Gibbs, 2014",
+        "Gordon & Gibbs (2014)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Gordon & Gibbs, 2014"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
+      ],
+      "title": ""
+    },
     "Gordon & Lahelma, 1996": {
       "aliases": [
         "Gordon & Lahelma, 1996",
@@ -113234,6 +113520,23 @@
         "wiki/concepts/teacher-education/Profession-Sensitive Conceptualisations of Research Use.md",
         "wiki/concepts/teacher-education/Teacher Knowledge Base.md",
         "wiki/theories/educational-policy-reform/Four Generations of Research Use.md"
+      ],
+      "title": ""
+    },
+    "Grimshaw et al., 2012": {
+      "aliases": [
+        "Grimshaw et al., 2012",
+        "Grimshaw et al. (2012)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Grimshaw et al., 2012"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md",
+        "wiki/concepts/educational-policy-reform/Research-Practice Gap.md",
+        "wiki/theories/research-methodology/Beyond Synthesis Impact Chain.md"
       ],
       "title": ""
     },
@@ -117184,6 +117487,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md",
         "wiki/arguments/journal-articles/Studies in Philosophy and Education/Argument_Biesta_2010_SPE.md"
       ],
       "title": "The myth of research-based practice: The critical case of educational inquiry"
@@ -117239,6 +117543,21 @@
         "wiki/concepts/research-methodology/Research Ethics.md"
       ],
       "title": "What is evidence for evidence-based practice?"
+    },
+    "Hammersley, 2013": {
+      "aliases": [
+        "Hammersley, 2013",
+        "Hammersley (2013)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Hammersley, 2013"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
+      ],
+      "title": ""
     },
     "Hammersley, 2015": {
       "aliases": [
@@ -118278,6 +118597,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Peer mentoring  Effects on ninth grade student achievement"
+    },
+    "Harden et al., 1999": {
+      "aliases": [
+        "Harden et al., 1999",
+        "Harden et al. (1999)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Harden et al., 1999"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
+      ],
+      "title": ""
     },
     "Harding, 1976": {
       "aliases": [
@@ -120316,6 +120650,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md",
+        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md",
         "wiki/arguments/journal-articles/Journal of Educational Psychology/Argument_Cartiff_2021_JEP.md",
         "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md",
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_AsGoodAsGold.md",
@@ -130667,6 +131002,22 @@
       ],
       "title": ""
     },
+    "Issenberg et al., 2005": {
+      "aliases": [
+        "Issenberg et al., 2005",
+        "Issenberg et al. (2005)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Issenberg et al., 2005"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md",
+        "wiki/theories/research-methodology/Beyond Synthesis Impact Chain.md"
+      ],
+      "title": ""
+    },
     "Issues in Science & Technology, 2009": {
       "aliases": [
         "Issues in Science & Technology, 2009",
@@ -138744,6 +139095,21 @@
       ],
       "title": ""
     },
+    "Kastner et al., 2012": {
+      "aliases": [
+        "Kastner et al., 2012",
+        "Kastner et al. (2012)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Kastner et al., 2012"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
+      ],
+      "title": ""
+    },
     "Kasvi et al., 2003": {
       "aliases": [
         "Kasvi et al., 2003",
@@ -143165,6 +143531,21 @@
       ],
       "title": ""
     },
+    "Kirkpatrick, 2007": {
+      "aliases": [
+        "Kirkpatrick, 2007",
+        "Kirkpatrick (2007)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Kirkpatrick, 2007"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
+      ],
+      "title": ""
+    },
     "Kirkpatrick, 2010": {
       "aliases": [
         "Kirkpatrick, 2010",
@@ -145275,6 +145656,22 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch02.md"
+      ],
+      "title": ""
+    },
+    "Kolb, 1984": {
+      "aliases": [
+        "Kolb, 1984",
+        "Kolb (1984)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Kolb, 1984"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md",
+        "wiki/theories/research-methodology/Beyond Synthesis Impact Chain.md"
       ],
       "title": ""
     },
@@ -155833,6 +156230,21 @@
       ],
       "title": "Creating and Mobilizing “Syonan” Youth: Youth and the Japanese Occupation of Singapore, 1942- 1945"
     },
+    "Liberati et al., 2009": {
+      "aliases": [
+        "Liberati et al., 2009",
+        "Liberati et al. (2009)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Liberati et al., 2009"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
+      ],
+      "title": ""
+    },
     "Licklider & Taylor, 1968": {
       "aliases": [
         "Licklider & Taylor, 1968",
@@ -161934,6 +162346,21 @@
       "seen_in": [],
       "title": "‘Listening to myself’  improving oracy and literacy among children who fall behind"
     },
+    "Maclure, 2005": {
+      "aliases": [
+        "Maclure, 2005",
+        "Maclure (2005)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Maclure, 2005"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
+      ],
+      "title": ""
+    },
     "Macnamara & Burgoyne, 2022": {
       "aliases": [
         "Macnamara & Burgoyne, 2022",
@@ -165328,6 +165755,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md",
         "wiki/methods/mixed/Agent-based Modelling.md"
       ],
       "title": ""
@@ -167832,6 +168260,21 @@
       "seen_in": [],
       "title": "The effects of early grade retention on academic achievement at subsequent grades."
     },
+    "McCormack, 2011": {
+      "aliases": [
+        "McCormack, 2011",
+        "McCormack (2011)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "McCormack, 2011"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
+      ],
+      "title": ""
+    },
     "McCormick & James, 1988": {
       "aliases": [
         "McCormick & James, 1988",
@@ -168220,6 +168663,22 @@
       "isbn": "",
       "seen_in": [],
       "title": "Does program quality matter? A meta-analysis of select bilingual education studies"
+    },
+    "McGaghie et al., 2011": {
+      "aliases": [
+        "McGaghie et al., 2011",
+        "McGaghie et al. (2011)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "McGaghie et al., 2011"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md",
+        "wiki/theories/research-methodology/Beyond Synthesis Impact Chain.md"
+      ],
+      "title": ""
     },
     "McGaw, 1997": {
       "aliases": [
@@ -171948,6 +172407,21 @@
       "seen_in": [],
       "title": "A meta-analysis of the effects of teaching and learning with technology on student outcomes in undergraduate engineering education"
     },
+    "Micieli et al., 2015": {
+      "aliases": [
+        "Micieli et al., 2015",
+        "Micieli et al. (2015)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Micieli et al., 2015"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
+      ],
+      "title": ""
+    },
     "Mickelson et al., 2013": {
       "aliases": [
         "Mickelson et al., 2013",
@@ -172192,6 +172666,22 @@
       "isbn": "",
       "seen_in": [],
       "title": "A meta-analysis of empirical research studies on resilience among students at-risk for school failure"
+    },
+    "Milat et al., 2015": {
+      "aliases": [
+        "Milat et al., 2015",
+        "Milat et al. (2015)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Milat et al., 2015"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md",
+        "wiki/concepts/university-industry-collaboration/Research Impact.md"
+      ],
+      "title": ""
     },
     "Milburn, 2017": {
       "aliases": [
@@ -189491,6 +189981,22 @@
       "seen_in": [],
       "title": "Differential results of instruction at the preoperational/concrete operational transition"
     },
+    "Passi et al., 2013": {
+      "aliases": [
+        "Passi et al., 2013",
+        "Passi et al. (2013)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Passi et al., 2013"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md",
+        "wiki/theories/research-methodology/Beyond Synthesis Impact Chain.md"
+      ],
+      "title": ""
+    },
     "Passin, 1965": {
       "aliases": [
         "Passin, 1965",
@@ -190417,6 +190923,7 @@
         "wiki/arguments/journal-articles/British Educational Research Journal/Argument_Wrigley_2018_BERJ.md",
         "wiki/arguments/journal-articles/Comparative Education/Argument_Volmari_2025_CE.md",
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wrigley_2019_ERE.md",
+        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md",
         "wiki/concepts/educational-philosophy/Folk-View of Science.md",
         "wiki/concepts/educational-policy-reform/Evidence-Based Education.md",
         "wiki/concepts/educational-policy-reform/Professional Judgment.md",
@@ -190998,6 +191505,21 @@
       "seen_in": [
         "wiki/concepts/higher-education/Employability.md",
         "wiki/concepts/political-economy-geopolitics/Fourth Industrial Revolution.md"
+      ],
+      "title": ""
+    },
+    "Pelletier, 2015": {
+      "aliases": [
+        "Pelletier, 2015",
+        "Pelletier (2015)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Pelletier, 2015"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
       ],
       "title": ""
     },
@@ -192626,6 +193148,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/research-methodology/Literature Review.md"
+      ],
+      "title": ""
+    },
+    "Petticrew, 2003": {
+      "aliases": [
+        "Petticrew, 2003",
+        "Petticrew (2003)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Petticrew, 2003"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
       ],
       "title": ""
     },
@@ -198511,6 +199048,36 @@
       ],
       "title": ""
     },
+    "RCUK, 2014": {
+      "aliases": [
+        "RCUK, 2014",
+        "RCUK (2014)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "RCUK, 2014"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
+      ],
+      "title": ""
+    },
+    "REF, 2011": {
+      "aliases": [
+        "REF, 2011",
+        "REF (2011)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "REF, 2011"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
+      ],
+      "title": ""
+    },
     "REPGRID 2, 1993": {
       "aliases": [
         "REPGRID 2, 1993",
@@ -201390,6 +201957,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Gender-specific effects of physical activity on children's academic performance  The Active Smarter Kids cluster randomized controlled trial."
+    },
+    "Research Councils UK, 2014": {
+      "aliases": [
+        "Research Councils UK, 2014",
+        "Research Councils UK (2014)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Research Councils UK, 2014"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
+      ],
+      "title": ""
     },
     "Resh, 2001": {
       "aliases": [
@@ -207572,6 +208154,21 @@
       ],
       "title": ""
     },
+    "Rubin & Bellamy, 2012": {
+      "aliases": [
+        "Rubin & Bellamy, 2012",
+        "Rubin & Bellamy (2012)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Rubin & Bellamy, 2012"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
+      ],
+      "title": ""
+    },
     "Rubin, 1974": {
       "aliases": [
         "Rubin, 1974",
@@ -212184,6 +212781,21 @@
       ],
       "title": "Reductionism in social science"
     },
+    "Sayer, 2015": {
+      "aliases": [
+        "Sayer, 2015",
+        "Sayer (2015)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Sayer, 2015"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
+      ],
+      "title": ""
+    },
     "Saygili & Cetin, 2021": {
       "aliases": [
         "Saygili & Cetin, 2021",
@@ -215176,7 +215788,9 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Creswell_2022_SAGE/Argument_Creswell_2022_SAGE.md"
+        "wiki/arguments/books/Creswell_2022_SAGE/Argument_Creswell_2022_SAGE.md",
+        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md",
+        "wiki/theories/research-methodology/Beyond Synthesis Impact Chain.md"
       ],
       "title": ""
     },
@@ -215524,6 +216138,7 @@
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18.md",
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Meyer_2014_InterpretingData.md",
+        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md",
         "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md",
         "wiki/arguments/journal-articles/Nordic Psychology/Argument_Nielsen_2021_NordPsych.md",
         "wiki/concepts/educational-philosophy/Positivism.md",
@@ -215531,7 +216146,8 @@
         "wiki/concepts/instruction-pedagogy/Critiques of Visible Learning.md",
         "wiki/concepts/political-economy-geopolitics/State Simplification.md",
         "wiki/persons/us/Donald A. Schön.md",
-        "wiki/theories/learning-science-cognitive-science/Behaviorism.md"
+        "wiki/theories/learning-science-cognitive-science/Behaviorism.md",
+        "wiki/theories/research-methodology/Beyond Synthesis Impact Chain.md"
       ],
       "title": "The Reflective Practitioner: How Professionals Think in Action"
     },
@@ -228050,6 +228666,21 @@
       ],
       "title": "Sieve, Incubator, Temple, Hub: Empirical and Theoretical Advances in the Sociology of Higher Education"
     },
+    "Stevens et al., 2009": {
+      "aliases": [
+        "Stevens et al., 2009",
+        "Stevens et al. (2009)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Stevens et al., 2009"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
+      ],
+      "title": ""
+    },
     "Stevens et al., 2018": {
       "aliases": [
         "Stevens et al., 2018",
@@ -234686,6 +235317,22 @@
       ],
       "title": ""
     },
+    "Thistlethwaite et al., 2013": {
+      "aliases": [
+        "Thistlethwaite et al., 2013",
+        "Thistlethwaite et al. (2013)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Thistlethwaite et al., 2013"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md",
+        "wiki/theories/research-methodology/Beyond Synthesis Impact Chain.md"
+      ],
+      "title": ""
+    },
     "Thody, 1997": {
       "aliases": [
         "Thody, 1997",
@@ -237014,6 +237661,22 @@
       "isbn": "",
       "seen_in": [],
       "title": "Association Between Circadian Preference and Academic Achievement: A systematic Review and Meta-Analysis"
+    },
+    "Tong et al., 2012": {
+      "aliases": [
+        "Tong et al., 2012",
+        "Tong et al. (2012)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Tong et al., 2012"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md",
+        "wiki/theories/research-methodology/Beyond Synthesis Impact Chain.md"
+      ],
+      "title": ""
     },
     "Tong et al., 2024": {
       "aliases": [
@@ -248538,6 +249201,21 @@
       ],
       "title": ""
     },
+    "Wells, 2007": {
+      "aliases": [
+        "Wells, 2007",
+        "Wells (2007)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Wells, 2007"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
+      ],
+      "title": ""
+    },
     "Wen & Dubé, 2022": {
       "aliases": [
         "Wen & Dubé, 2022",
@@ -252626,6 +253304,37 @@
       ],
       "title": ""
     },
+    "Wong et al., 2010": {
+      "aliases": [
+        "Wong et al., 2010",
+        "Wong et al. (2010)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Wong et al., 2010"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md",
+        "wiki/theories/research-methodology/Beyond Synthesis Impact Chain.md"
+      ],
+      "title": ""
+    },
+    "Wong et al., 2013": {
+      "aliases": [
+        "Wong et al., 2013",
+        "Wong et al. (2013)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Wong et al., 2013a"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
+      ],
+      "title": ""
+    },
     "Wong et al., 2023": {
       "aliases": [
         "Wong et al., 2023",
@@ -253055,6 +253764,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Knowledge-based Training Systems and the Engineering of Instruction"
+    },
+    "Woolf et al., 2011": {
+      "aliases": [
+        "Woolf et al., 2011",
+        "Woolf et al. (2011)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Woolf et al., 2011"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
+      ],
+      "title": ""
     },
     "Woolfolk & Perry, 2012": {
       "aliases": [
