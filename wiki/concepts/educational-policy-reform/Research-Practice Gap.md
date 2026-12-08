@@ -120,6 +120,9 @@ updated: 2026-12-08
 
 > [!claim] Hagevold, C. G., et al.
 > **互惠伙伴与开放对话** 依靠科研成果出版后的单向扩散无法消除深层鸿沟；通过正式课程、[[Continuing Professional Development|持续专业发展]]以及[[Research-Practice Partnership\|研究-实践伙伴关系]]（RPP）等互惠制度安排，在尊重彼此专业管辖权、基于信任与好奇的开放对话中共同界定问题，是缩小或弥合鸿沟的核心关系性前提。[[Argument_Hagevold_Forsstrom_Keles_2026_ERR\|(Hagevold et al., 2026, p. 17)]]
+>
+> [!claim] Green, C., et al.
+> **将鸿沟重构为辩证张力与持续知识交流** 传统循证实践把研究与实践预设为同质的技术理性活动，由此引发证据生产者与使用者之间的六类相互指责（使用者批评研究脱离日常问题、结论矛盾且晦涩难及；生产者批评实践保守抗拒、缺乏学术能力且规避风险）。依据 Bartunek and Rynes (2014) 将这一分歧重构为辩证张力，有助于借助 Grimshaw et al. (2012) 的持续“交流”路径与[[Engaged Scholarship|参与式学术]]（van de Ven, 2007），在[[Beyond Synthesis Impact Chain|超越综合影响链]]的协同实践中激发拓展性学习（Engeström & Sannino, 2010）。[[Argument_Green_2016_IJRME|(Green et al., 2016)]]
 
 ---
 
@@ -169,3 +172,4 @@ updated: 2026-12-08
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Hagevold_Forsstrom_Keles_2026_ERR\|Hagevold et al. (2026)]] 把研究-实践鸿沟作为系统层面障碍（$k = 13$）记录，并在关系治理机制中将其识别为贯穿各层级的核心表现。
 > - [[Argument_Knogler_2025_BB\|Knogler et al. (2025)]] 深入剖析德语区教育研究与教师教育之间的转移困境（Transferproblem），系统论证了[[Clearing House Unterricht\|慕尼黑工业大学教学清算中心]]（CHU）以[[Meta-analysis\|元分析]]为证据基底、通过受众适配加工与乘数群体专业支持弥合鸿沟的运行架构与实证成效。
+> - [[Argument_Green_2016_IJRME|Green et al. (2016)]] — 梳理证据生产者与使用者相互指责的六类批评，主张将研究-实践鸿沟重构为激发拓展性学习与持续知识交流的辩证张力。

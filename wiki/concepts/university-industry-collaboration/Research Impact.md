@@ -206,6 +206,7 @@ updated: 2026-11-14
 > | [[Argument_RoyalSociety_2026_ScienceForSociety_Ch06\|The Royal Society (2026)]] | 英国科研卓越框架（REF 2014 与 REF 2021）提交的全量影响力案例库 | 国家级研究评估数据挖掘 | 涉及公众参与的影响力案例比例与学科分布 | 约 50% 的提交案例将公众参与作为促成社会影响的核心路径；人文与社会科学领域案例比例显著高于理工医（STEMM） | — | 评估因果链微妙弥散，缺乏线性硬证据，部分案例申报积极性受抑制 |
 > | [[Argument_Torres_2022_BarriersMechanisms\|Torres (2022a)]] | [[OECD\|经合组织]] 37 个教育系统跨国调查数据（2021–2022年） | 跨国政策体系制度普查 | 政策端与教学实践端研究利用常态化监测机制覆盖率 | 政策端研究利用监测覆盖率为 22%；教学实践端研究利用监测覆盖率仅为 17% | 普查统计指标 | 证实绝大多数教育系统缺乏对研究利用与社会影响的系统化监测 |
 > | [[Argument_Torres_2022_BarriersMechanisms\|Gu et al. (2021) via Torres (2022a, p. 118)]] | 英国“[[Research Schools Network\|研究学校网络]]”（RSN）3年大规模实证干预评估 | 准实验对照追踪设计 | 教师研究素养与学生 GCSE 统考学业表现 | 教师研究意识与校本教研文化显著提升；学生 GCSE 考试统考成绩无统计学显著改善（效应量接近零） | 差异不显著（$p > .05$） | 证实中间过程改善难以在短期内直接线性转化为最终受益人学业成效提升 |
+> | [[Argument_Green_2016_IJRME\|Green et al. (2016)]] | 英国 REF2014 全量影响力案例库及 Milat et al. (2015) 影响评估模型综述（31 项研究） | 二手统计汇报与方法反思 | 教育与健康专业教育案例占比；评估模型中纳入最终使用者视角的比例 | REF2014 共提交 6,975 项影响力案例，教育领域占 368 项（5%），健康专业教育仅 4 项；Milat et al. (2015) 综述的 31 项影响评估研究中仅 4 项尝试获取最终使用者观点 | 描述性计数 | 反映系统综述等教育研究成果转化为可审计社会影响案例及纳入使用者视角的现实缺口 |
 
 ---
 
@@ -215,3 +216,4 @@ updated: 2026-11-14
 > - [[Argument_Torres_2022_KMModels|Torres (2022b)]] — 系统评析[[Knowledge Mobilisation|知识动员]]模型，揭示教育科研影响力的间接缓慢渗透属性，提出乌托邦之喻以强化崇高教育终极目标对生态治理的牵引价值。
 > - [[Argument_OxfordUIDP_2019_UIPartnerships|Oxford and UIDP (2019)]] — 阐述英国研究评估从单纯资助科学向催化社会经济效益转型的国际政策脉络，分析高校在[[Knowledge Exchange|知识交流]]与产学伙伴中的影响力测度。
 > - [[Argument_Schulze-Cleven_2017_HE|Schulze-Cleven et al. (2017)]] — 从[[New Public Management|新公共管理]]与[[Quasi-markets in Higher Education|高等教育准市场]]视角，剖析国家评估机制通过量化[[Performance Indicators|绩效指标]]控制高校资源配置的制度后果。
+> - [[Argument_Green_2016_IJRME|Green et al. (2016)]] — 结合英国 REF2014 教育与健康专业教育案例占比及回溯与前瞻追踪困境，提出将影响力考量融入系统综述全流程的[[Beyond Synthesis Impact Chain|超越综合影响链]]。

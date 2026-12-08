@@ -110,7 +110,7 @@ updated: 2026-12-07
 > [!indicators] 评价指标
 > - **投入与环境指标** 研究环境（Environment，占 15%）；REF 2029 进一步纳入“战略、人才与科研环境”规划及全职公众参与专业支持人员数量。
 > - **过程与参与指标** 项目申报中的影响路径（pathways to impact）阐述，以及 REF 2014 与 REF 2021 影响力案例中提及公众科学参与的比例（约 50%，人文社科领域显著高于理工医领域；[[Argument_RoyalSociety_2026_ScienceForSociety_Ch06|The Royal Society, 2026, p. 101]]）。
-> - **产出与结果指标** 研究产出质量（Outputs，占 60%）与研究影响（Impact，占 25%），并按“世界领先”“国际卓越”等声誉等级直接决定数亿英镑 QR 拨款分配（[[Argument_OxfordUIDP_2019_UIPartnerships|Oxford & UIDP, 2019, pp. 5–6]]；[[Argument_Schulze-Cleven_2017_HE|Schulze-Cleven et al., 2017, p. 801]]）。
+> - **产出与结果指标** 研究产出质量（Outputs，占 60%）与研究影响（Impact，2014 周期占 20%，2021 周期升至 25%），影响力按显著性（significance，影响强度）与覆盖面（reach，受众广度）评定，并按“世界领先”“国际卓越”等声誉等级直接决定数亿英镑 QR 拨款分配（[[Argument_OxfordUIDP_2019_UIPartnerships|Oxford & UIDP, 2019, pp. 5–6]]；[[Argument_Schulze-Cleven_2017_HE|Schulze-Cleven et al., 2017, p. 801]]；[[Argument_Green_2016_IJRME|Green et al., 2016]]）。在 REF2014 提交的 6,975 项影响力案例中，教育领域占 368 项（5%），健康专业教育仅占 4 项（[[Argument_Green_2016_IJRME|Green et al., 2016]]）。
 
 > [!finding-cards] 效果与评价
 > - **[[Quasi-market|准市场]]资源分配与[[Matthew Effect in Academia|学术马太效应]]** REF 是高等教育准市场最成熟的制度实践，通过量化考核决定数亿英镑 QR 拨款流向；Russell Group（罗素大学集团）凭借更多科研岗位、博士后及发表资源持续垄断高分顶端并获取最大拨款份额，进一步拉大与非精英大学的经费差距（[[Argument_Schulze-Cleven_2017_HE|Schulze-Cleven et al., 2017, pp. 801, 809]]）。
@@ -163,3 +163,4 @@ updated: 2026-12-07
 > - [[Argument_Gorard_2020_ROE|Gorard et al. (2020)]] — 从方法学与[[Theory of Knowledge|知识论]]视角审视 REF 单项研究影响力考核机制，揭露影响力评价对无效干预的逆向激励漏洞，并论证研究证据的最佳转化路径是将其工程化封装嵌入技术工件之中（pp. 571–574, 596–597）。
 > - [[Argument_Revai_2022_ChangingLandscape|Révai (2022)]] — 揭示了 REF 等国家科研卓越评估框架下学术激励与实践需求的结构性错位：大学考评依然向高影响因子期刊倾斜，导致学者缺乏投身[[Evidence-Based Education|循证教育]]知识共创与跨界协作的制度支持（p. 22）。
 > - [[Argument_RoyalSociety_2026_ScienceForSociety_Ch06|The Royal Society (2026, Ch. 6)]] — 系统解构了 REF 影响力评估机制对大学[[Public Engagement with Science|公众科学参与]]的双重效应，揭示约 50% 案例涉及参与背后的微观量化困境，并阐释 REF 2029 设立独立“参与与影响”维度的制度改革意涵（p. 101）。
+> - [[Argument_Green_2016_IJRME|Green et al. (2016)]] — 引用 REF2014 显著性与覆盖面评定标准及教育（368/6,975）与健康专业教育（4/6,975）案例占比，说明系统综述转化为可申报社会影响案例的现实困境。
