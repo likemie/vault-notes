@@ -23,21 +23,6 @@
             }
           },
           {
-            "id": "dd0f11c09359037f",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "output/博士后写作计划/博士后出站报告/03 第三章 高阶能力的循证影响因素与核心教学策略.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
-              "icon": "lucide-file",
-              "title": "03 第三章 高阶能力的循证影响因素与核心教学策略"
-            }
-          },
-          {
             "id": "59b9b3f09c1825e8",
             "type": "leaf",
             "state": {
@@ -285,13 +270,25 @@
       "ai-usage-float:显示或隐藏额度浮窗": false
     }
   },
-  "active": "dd0f11c09359037f",
+  "active": "59b9b3f09c1825e8",
   "lastOpenFiles": [
-    "output/博士后写作计划/博士后出站报告/华南师范大学博士后研究工作报告_伍绍杨.docx.tmp.zip",
-    "raw/博士后写作计划/~$杨 博士毕业论文_副本.docx",
-    "output/可见的学习课题和案例/~$可见的学习”视域下中学生高阶能力培育的学校探索》结题报告 优化版.docx",
-    "output/博士后写作计划/博士后出站报告/~$师范大学博士后研究工作报告_伍绍杨.docx",
-    "output/博士后写作计划/博士后出站报告/华南师范大学博士后研究工作报告_伍绍杨.docx",
+    "output/self-info/伍绍杨_个人资料.md",
+    "output/博士后写作计划/博士后出站报告/03 第三章 高阶能力的循证影响因素与核心教学策略.md",
+    "output/self-info/outputs/01a1e7a7-5bef-78c2-a889-8f8cc5575e9c/科研人员论文自查表_伍绍杨_已签名.xlsx",
+    "output/self-info/outputs/01a1e7a7-5bef-78c2-a889-8f8cc5575e9c",
+    "output/self-info/微信图片_20260911092959_10_782.jpg",
+    "output/self-info/outputs",
+    "output/self-info",
+    "self-info/outputs/01a1e7a7-5bef-78c2-a889-8f8cc5575e9c/科研人员论文自查表_伍绍杨_已签名.xlsx",
+    "self-info/outputs/01a1e7a7-5bef-78c2-a889-8f8cc5575e9c",
+    "self-info/微信图片_20260911092959_10_782.jpg",
+    "self-info/伍绍杨_个人资料.md",
+    "self-info/outputs",
+    "self-info",
+    "填表/outputs/01a1e7a7-5bef-78c2-a889-8f8cc5575e9c/科研人员论文自查表_伍绍杨_已签名.xlsx",
+    "填表/outputs/01a1e7a7-5bef-78c2-a889-8f8cc5575e9c",
+    "填表/微信图片_20260911092959_10_782.jpg",
+    "填表/伍绍杨_个人资料.md",
     "output/博士后写作计划/博士后出站报告/华南师范大学博士后研究工作报告_伍绍杨.md",
     "output/博士后写作计划/博士后出站报告/07 附录.md",
     "output/博士后写作计划/博士后出站报告/06 结语.md",
@@ -303,21 +300,11 @@
     "output/博士后写作计划/博士后出站报告/assets/fig5-5_chinese_transfer_drafts.jpeg",
     "output/博士后写作计划/博士后出站报告/assets/fig5-4_physics_ray_diagram.png",
     "output/博士后写作计划/博士后出站报告/assets/fig5-3_writing_versions.jpeg",
-    "output/博士后写作计划/博士后出站报告/assets/fig5-2_writing_ai_comparison.png",
-    "output/博士后写作计划/博士后出站报告/assets/fig5-1_collaborative_model_2.png",
     "output/博士后写作计划/博士后出站报告/05 第五章 本土实践与中国中学高阶能力培育探索.md",
-    "output/博士后写作计划/博士后出站报告/assets/fig4-1_global_migration_mechanism.png",
     "output/博士后写作计划/博士后出站报告/04 第四章 国际比较与教育知识的全球重构.md",
     "output/博士后写作计划/博士后出站报告/01 第一章 绪论.md",
     "output/博士后写作计划/博士后出站报告/02 第二章 理论基础与学习科学机制.md",
-    "output/博士后写作计划/博士后出站报告/03 第三章 高阶能力的循证影响因素与核心教学策略.md",
-    "output/related-updates/Argument_Green_2016_IJRME-483ba921/batch-005/result.json",
-    "output/related-updates/Argument_Green_2016_IJRME-483ba921/batch-004/result.json",
-    "output/related-updates/Argument_Green_2016_IJRME-483ba921/batch-003/result.json",
-    "output/related-updates/Argument_Green_2016_IJRME-483ba921/batch-002/result.json",
-    "output/related-updates/Argument_Green_2016_IJRME-483ba921/batch-001/result.json",
     "output/related-updates/Argument_Green_2016_IJRME-483ba921/batch-013/prompt.md",
-    "output/related-updates/Argument_Green_2016_IJRME-483ba921/batch-013/batch-result.schema.json",
     "output/related-updates/Argument_Green_2016_IJRME-483ba921/batch-012/prompt.md",
     "output/related-updates/Argument_Green_2016_IJRME-483ba921/batch-011/prompt.md",
     "output/related-updates/Argument_Green_2016_IJRME-483ba921/batch-010/prompt.md",
@@ -330,9 +317,6 @@
     "output/related-updates/Argument_Green_2016_IJRME-483ba921/batch-003/prompt.md",
     "output/related-updates/Argument_Green_2016_IJRME-483ba921/batch-001/prompt.md",
     "output/related-updates/Argument_Green_2016_IJRME-483ba921/batch-002/prompt.md",
-    "wiki/methods/quantitative/Confirmatory Factor Analysis.md",
-    "wiki/arguments/journal-articles/Journal of Research Management and Administration/Argument_Hofinghoff_Oliveira_2026_JRMA.md",
-    "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18.md",
     "未命名.canvas"
   ]
 }
