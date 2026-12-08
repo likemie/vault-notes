@@ -9,7 +9,7 @@ aliases:
 summary: "围绕教育数据的去情境化抽取、算法通约折算与选择性再呈现而动态装配的社会-技术网络；是充斥算法选择性与即兴调配的实验性系统，深陷简化、通约、时效、公开与博弈五维张力，通过次级代表表象生产分布式治理权力。"
 type: concept
 domain: "sociology-of-education"
-related_count: 62
+related_count: 66
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -37,6 +37,7 @@ related_arguments:
   - "[[Argument_Grek_2024_EERJ]]"
   - "[[Argument_Hartong_2018_GSE]]"
   - "[[Argument_Lin_2023_SciData]]"
+  - "[[Argument_Beech_2025_CE]]"
 related_concepts:
   - "[[Assemblage]]"
   - "[[Recontextualization]]"
@@ -59,6 +60,7 @@ related_concepts:
   - "[[Topological Spatialisation]]"
   - "[[Heterogeneity]]"
   - "[[Variable]]"
+  - "[[Synthetic Governance]]"
   - "[[Clinical Trial]]"
   - "[[Center of Calculation]]"
 related_persons:
@@ -87,10 +89,12 @@ related_facts:
   - "[[European Education Area]]"
 related_theories:
   - "[[Governing at a Distance]]"
+  - "[[Social Topology]]"
+  - "[[Beyond-Human Spatialities]]"
 confidence: high
 status: stable
 created: 2026-09-18
-updated: 2026-11-15
+updated: 2026-12-09
 ---
 
 ---
@@ -127,7 +131,7 @@ updated: 2026-11-15
 
 > [!feature] 数据基础设施的技术流转与社会实践构件
 > - **全域数据吸纳与标准化采集（Input & Ingestion）** 依托互操作标准与统一接口，定期自基层学校与学区学生信息系统抽取学生学籍与教职员微观记录，学区在此扮演核心数据中介。[[Argument_Hartong_Forschler_2019_BDS|(Hartong & Förschler, 2019, p. 4)]]
-> - **双轨质量核验与法定时间冻结（Validation & Warehousing）** 人机结合实施多重质检，运用自动化逻辑规则过滤异常值，并在法定截止节点强行闭锁数据库，确立作为公文权威依据的单一事实来源（Single Point of Truth）。[[Argument_Hartong_Forschler_2019_BDS|(Hartong & Förschler, 2019, pp. 4, 7)]]
+> - **双轨质量核验与法定时间冻结（Validation & Warehousing）** 人机结合实施多重质检，运用自动化逻辑规则过滤异常值，并在法定截止节点强行锁定数据库，确立作为公文权威依据的单一事实来源（Single Point of Truth）。[[Argument_Hartong_Forschler_2019_BDS|(Hartong & Förschler, 2019, pp. 4, 7)]]
 > - **算法模型加工与二次[[Commensuration|通约]]加权（Analysis & Modelling）** 业务处室协同外部统计专家，运用特定检索程序运行指标加权、早警预测建模、[[Socioeconomic Status|社会经济背景]]测算及统计同类校匹配。[[Argument_Hartong_Forschler_2019_BDS|(Hartong & Förschler, 2019, pp. 4–5)]]
 > - **分权定向呈报与界面化规训（Reporting & Interface）** 形成差[[Alienation|异化]]知识输出格局：向上呈报至联邦或跨州治理中枢，向社会公布综合报表，向学校和公众推送扁平化数据仪表盘以引导改进。[[Argument_Hartong_Forschler_2019_BDS|(Hartong & Förschler, 2019, pp. 4–6)]]
 > - **超国家数据共生与跨境接口嵌入（Supranational Data Symbiosis & Inter-agency Interfaces）** 缺乏直接立法管辖权的超国家实体通过资金分担、指标采购（如[[EU|欧盟]]采购[[OECD|经合组织]] 50%–60% 数据）与常态席位嵌入，依托外部成熟数据基础设施实现跨尺度软性协调。[[Argument_Grek_2009_JEdPolicy|(Grek, 2009, pp. 32–33)]]
@@ -252,6 +256,7 @@ updated: 2026-11-15
 ---
 
 > [!evidence-grid-a] 相关研究索引
+> - [[Argument_Beech_2025_CE|Beech et al. (2025)]] — 从[[Social Topology|社会拓扑学]]与[[Beyond-Human Spatialities|超越人类的空间性]]出发，剖析数据基础设施、认知基础设施与[[Synthetic Governance|合成治理]]如何联结科技企业并主动建构教育主体。
 > - [[Argument_Lin_2023_SciData|Lin et al. (2023)]] — 开源构建覆盖 1.34 亿篇文献的 [[SciSciNet]] 数据基础设施，打通联邦资助、学术发表与专利/[[Clinical Trial|临床试验]]全链条链接并预计算颠覆性等核心指标，为科学学提供兼具高复现性与低准入门槛的公共实证基石。
 > - [[Argument_Grek_2024_EERJ|Grek and Russell (2024)]] — 考察欧洲高等教育机构注册库（ETER）与质保结果数据库（DEQAR）的系统互联，阐明跨国数据基础设施如何从底层打通机构识别与质保认证，支撑[[European Education Area|欧洲教育区]]一体化治理。
 > - [[Argument_Grek_2009_JEdPolicy|Grek (2009)]] — 揭示欧盟如何通过资助 80% 成本、采购 50%–60% 统计数据并嵌入 INES 委员会，依托经合组织数据基础设施在缺乏立法权下协调欧洲教育空间。

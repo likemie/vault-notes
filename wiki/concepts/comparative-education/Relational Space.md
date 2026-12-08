@@ -7,7 +7,7 @@ aliases:
 summary: "将空间理解为社会网络、制度安排与耐用材料构成的动态拓扑构型而非静态领土容器；在教育政策研究中用于解构全球与国家二元对立，透视政策网络中的策略性外在化以及耐用客体构建的异层支配秩序。"
 type: concept
 domain: "comparative-education"
-related_count: 50
+related_count: 54
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -53,6 +53,9 @@ related_concepts:
 related_theories:
   - "[[Actor-Network Theory]]"
   - "[[Lefebvre's Spatial Triad]]"
+  - "[[Social Topology]]"
+  - "[[Spatial-Temporalities]]"
+  - "[[Beyond-Human Spatialities]]"
 related_methods:
   - "[[Network Analysis]]"
   - "[[Effect Size]]"
@@ -73,10 +76,11 @@ related_arguments:
   - "[[Argument_Steiner-Khamsi_2024_CE]]"
   - "[[Argument_Rowe_2022_IJER]]"
   - "[[Argument_Rowe_2023_ECNUROE]]"
+  - "[[Argument_Beech_2025_CE]]"
 confidence: high
 status: stable
 created: 2026-06-07
-updated: 2026-11-19
+updated: 2026-12-09
 ---
 
 ---
@@ -182,6 +186,7 @@ updated: 2026-11-19
 > - **2020–2023 — 跨国[[Policy Network\|政策网络]]与[[Transfer Space\|转移空间]]概念化** Diane Stone 提倡跨国政策研究的[[Methodological Transnationalism\|方法论跨国主义]]；Porto de Oliveira and Osorio Gonnet (2023) 提出“转移空间”（Transfer Space），使关系性空间在政策分析中具备可操作的中介载体。
 > - **2022–2023 — 批判政策网络与社会-物质装配实证应用** 埃玛·罗威（Emma Rowe）结合社会-物质理论（Law, 1992; Murdoch, 2006），将关系性空间拓展至[[Philanthrocapitalism\|慈善资本主义]]与国家科研机构治理分析，揭示立法修正案、法人实体与证据阶梯等耐用客体如何在关系性网络拓扑中形塑“防野狗围栏”式的排他秩序与超流动异层权力。[[Argument_Rowe_2022_IJER\|Rowe (2022)]]; [[Argument_Rowe_2023_ECNUROE\|Rowe (2023)]]
 > - **2024 — [[Governing by Numbers\|数字治理]] 2.0 时代的关系性空间理论升华** [[Argument_Steiner-Khamsi_2024_CE\|Steiner-Khamsi, Martens, et al. (2024)]] 进一步发展关系性空间论，确立国家与全球为相互依存空间，系统解析国际组织[[Policy Brokerage\|政策中介]]与国家政府多阶段过滤在转移空间中的动态博弈。
+> - **2025 — 空间理论向时间、物质性与超越人类维度的拓展** [[Argument_Beech_2025_CE|Beech et al. (2025)]] 回顾 2014 年以来比较教育空间转向的成果，主张将关系性空间进一步拓展至[[Social Topology|社会拓扑学]]、[[Spatial-Temporalities|空间-时间性]]与[[Beyond-Human Spatialities|超越人类的空间性]]三个方向，以应对平台化、治理转型与行星生态危机。
 
 ---
 
@@ -200,7 +205,7 @@ updated: 2026-11-19
 > > - **结构霸权论** 指出五大国际组织与资本构成的治理复合体垄断了转移空间内的指标工具，使得所谓本土转译最终仍被锁定在去情境化的[[Governing by Numbers\|数字治理]]轨道之内。[[Argument_Steiner-Khamsi_2024_CE\|(Steiner-Khamsi, Martens, et al., 2024, pp. 539, 549)]]
 
 > [!warning] 适用局限
-> 关系性空间[[Paradigm\|范式]]最适用于分析多边互动频繁、信息开放度高且积极参与国际治理对话的政策[[Champ\|场域]]；对于制度极度闭锁、严厉限制跨国网络交往的极权或孤立环境，其实证适用性会受到物理行政边界的强力挤压。
+> 关系性空间[[Paradigm\|范式]]最适用于分析多边互动频繁、信息开放度高且积极参与国际治理对话的政策[[Champ\|场域]]；对于制度极度封闭、严厉限制跨国网络交往的极权或孤立环境，其实证适用性会受到物理行政边界的强力挤压。
 
 ---
 
@@ -217,9 +222,10 @@ updated: 2026-11-19
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Beech_2015_GSE\|Beech and Artopoulos (2015)]] — 比较教育学中系统运用关系性空间[[Paradigm\|范式]]的奠基之作，论述空间如何由社会行动者网络[[Assemblage\|组装]]和沟通过程所构建。
+> - [[Argument_Beech_2015_GSE\|Beech and Artopoulos (2015)]] — 比较教育学中系统运用关系性空间[[Paradigm\|范式]]的早期代表作，论述空间如何由社会行动者网络[[Assemblage\|组装]]和沟通过程所构建。
 > - [[Argument_Steiner-Khamsi_2024_CE\|Steiner-Khamsi, Martens, et al. (2024)]] — 提出[[Governing by Numbers\|数字治理]] 2.0 框架，将国家与全球置于相互依存的关系性空间中，实证解构[[Transfer Space\|转移空间]]中的[[Policy Brokerage\|政策中介]]与行政两阶段过滤。
 > - [[Argument_Rowe_2022_IJER\|Rowe (2022)]] — 结合社会-物质理论与关系空间视角，揭示澳大利亚国家教育科研组织如何借由耐用客体与公私董事网络构筑排他性证据空间。
 > - [[Argument_Rowe_2023_ECNUROE\|Rowe (2023)]] — 运用关系性空间与政策装配视角，剖析由 [[Social Ventures Australia\|SVA]] 辐射的澳大利亚[[Venture Philanthropy\|风险慈善]]网络如何跨越行政边界并重塑国家实践。
+> - [[Argument_Beech_2025_CE|Beech et al. (2025)]] — 承接 2014 年关系性空间倡议，将其拓展至[[Social Topology|社会拓扑学]]、[[Spatial-Temporalities|空间-时间性]]与[[Beyond-Human Spatialities|超越人类的空间性]]，分析平台化治理与全球危机。
 
 

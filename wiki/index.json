@@ -545,6 +545,15 @@
     ]
   },
   {
+    "title": "Anticipatory Governance",
+    "type": "concept",
+    "path": "wiki/concepts/comparative-education/Anticipatory Governance.md",
+    "aliases": [
+      "预期治理",
+      "前瞻性治理"
+    ]
+  },
+  {
     "title": "Area Studies",
     "type": "concept",
     "path": "wiki/concepts/comparative-education/Area Studies.md",
@@ -2355,6 +2364,14 @@
       "辅助原则",
       "Subsidiarity",
       "Principle of Subsidiarity"
+    ]
+  },
+  {
+    "title": "Synthetic Governance",
+    "type": "concept",
+    "path": "wiki/concepts/comparative-education/Synthetic Governance.md",
+    "aliases": [
+      "合成治理"
     ]
   },
   {
@@ -10993,6 +11010,16 @@
     ]
   },
   {
+    "title": "Platformisation of Education",
+    "type": "concept",
+    "path": "wiki/concepts/educational-technology/Platformisation of Education.md",
+    "aliases": [
+      "教育平台化",
+      "Platformisation",
+      "Platformization"
+    ]
+  },
+  {
     "title": "Presence",
     "type": "concept",
     "path": "wiki/concepts/educational-technology/Presence.md",
@@ -13650,6 +13677,17 @@
       "基于项目的学习",
       "项目本位学习",
       "PjBL"
+    ]
+  },
+  {
+    "title": "Proximal and Distal Effects",
+    "type": "concept",
+    "path": "wiki/concepts/instruction-pedagogy/Proximal and Distal Effects.md",
+    "aliases": [
+      "近端与远端效应",
+      "近端与远端教学效应",
+      "Proximal vs. Distal Effects",
+      "近端干预与远端结构安排"
     ]
   },
   {
@@ -19061,6 +19099,18 @@
     ]
   },
   {
+    "title": "Regression to the Mean",
+    "type": "concept",
+    "path": "wiki/concepts/research-methodology/Regression to the Mean.md",
+    "aliases": [
+      "回归均值",
+      "回归均数",
+      "均值回归",
+      "统计回归",
+      "Statistical Regression"
+    ]
+  },
+  {
     "title": "Reliability",
     "type": "concept",
     "path": "wiki/concepts/research-methodology/Reliability.md",
@@ -19401,6 +19451,16 @@
       "目标总体",
       "研究样本",
       "target population"
+    ]
+  },
+  {
+    "title": "Super-realisation Bias",
+    "type": "concept",
+    "path": "wiki/concepts/research-methodology/Super-realisation Bias.md",
+    "aliases": [
+      "超实现偏倚",
+      "过度实现偏差",
+      "Super-realization Bias"
     ]
   },
   {
@@ -24697,6 +24757,16 @@
     ]
   },
   {
+    "title": "Beyond-Human Spatialities",
+    "type": "theory",
+    "path": "wiki/theories/comparative-education/Beyond-Human Spatialities.md",
+    "aliases": [
+      "超越人类的空间性",
+      "超人类空间性",
+      "More-than-Human Spatialities"
+    ]
+  },
+  {
     "title": "Center and Periphery in Higher Education",
     "type": "theory",
     "path": "wiki/theories/comparative-education/Center and Periphery in Higher Education.md",
@@ -24960,6 +25030,27 @@
       "Theory of Post-Imperialism",
       "Post-Imperialism",
       "后帝国主义"
+    ]
+  },
+  {
+    "title": "Social Topology",
+    "type": "theory",
+    "path": "wiki/theories/comparative-education/Social Topology.md",
+    "aliases": [
+      "社会拓扑学",
+      "文化拓扑学",
+      "Cultural Topology"
+    ]
+  },
+  {
+    "title": "Spatial-Temporalities",
+    "type": "theory",
+    "path": "wiki/theories/comparative-education/Spatial-Temporalities.md",
+    "aliases": [
+      "空间-时间性",
+      "时空性",
+      "Spatio-Temporality",
+      "Spatial-Temporality"
     ]
   },
   {
@@ -30723,6 +30814,18 @@
     ]
   },
   {
+    "title": "Cost-Effectiveness Analysis",
+    "type": "method",
+    "path": "wiki/methods/quantitative/Cost-Effectiveness Analysis.md",
+    "aliases": [
+      "成本-效果分析",
+      "成本效果分析",
+      "教育成本效益分析",
+      "CEA",
+      "Cost-Effectiveness Estimates"
+    ]
+  },
+  {
     "title": "Coupling Coordination Model",
     "type": "method",
     "path": "wiki/methods/quantitative/Coupling Coordination Model.md",
@@ -32776,6 +32879,18 @@
     "aliases": [
       "小提琴图",
       "核密度小提琴图"
+    ]
+  },
+  {
+    "title": "Vote Counting",
+    "type": "method",
+    "path": "wiki/methods/quantitative/Vote Counting.md",
+    "aliases": [
+      "计票法",
+      "显著性计票法",
+      "显著性计票",
+      "Vote-Counting",
+      "显著性计数法"
     ]
   },
   {
@@ -58545,6 +58660,11 @@
     "title": "Argument_Beech_2009_CE",
     "type": "argument",
     "path": "wiki/arguments/journal-articles/Comparative Education/Argument_Beech_2009_CE.md"
+  },
+  {
+    "title": "Argument_Beech_2025_CE",
+    "type": "argument",
+    "path": "wiki/arguments/journal-articles/Comparative Education/Argument_Beech_2025_CE.md"
   },
   {
     "title": "Argument_Bulag_2024_CE",

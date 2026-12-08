@@ -13,7 +13,7 @@ aliases:
 summary: "人文地理学与批判政策社会学的核心空间概念，指打破传统欧几里得几何与层级化行政疆界的连续、关系性空间构型。在教育治理中，它揭示数据基础设施与算法通约如何压缩时空距离，将分散微观的学校实践与跨区域甚至跨国计算中心折叠进即时连通的拓扑网络中。"
 type: concept
 domain: "comparative-education"
-related_count: 35
+related_count: 38
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -43,6 +43,7 @@ related_theories:
   - "[[Lefebvre's Spatial Triad]]"
   - "[[Actor-Network Theory]]"
   - "[[Governing at a Distance]]"
+  - "[[Social Topology]]"
   - "[[Post-structuralism]]"
   - "[[Historical Institutionalism]]"
 related_methods:
@@ -62,12 +63,14 @@ related_facts:
   - "[[TIMSS]]"
   - "[[IQB-Bildungstrend]]"
   - "[[EU]]"
+  - "[[PISA for Schools]]"
 related_arguments:
   - "[[Argument_Hartong_2018_GSE]]"
+  - "[[Argument_Beech_2025_CE]]"
 confidence: high
 status: stable
 created: 2026-09-18
-updated: 2026-11-03
+updated: 2026-12-09
 ---
 
 ---
@@ -149,6 +152,7 @@ updated: 2026-11-03
 > - **2010 年代初 — 数字社会学与数据库拓扑学** 伊芙琳·鲁珀特（Evelyn Ruppert, 2012）提出数据库的治理拓扑学（Governmental Topologies of Database Devices），论证人口普查与社会数据库如何重组现代国家的治理空间。
 > - **2013–2015 年 — 欧洲教育治理的拓扑学引入** 马丁·朗（Martin Lawn, 2013）与[[Bob Lingard\|鲍勃·林加德]]（Bob Lingard）等将拓扑学引入全球教育政策研究，分析[[European Education Space\|欧洲教育空间]]（EES）与 [[PISA]] 测评如何构造超越[[EU|欧盟]]成员国边界的拓扑治理网络。
 > - **2018 年 — 联邦制国家内部[[Data Infrastructure\|数据基础设施]]的拓扑重组** [[Sigrid Hartong\|西格丽德·哈通]]（[[Argument_Hartong_2018_GSE\|Hartong, 2018]]）将拓扑空间与[[Assemblage|装配理论]]结合，深入剖析德国在 PISA 震荡（[[PISA Shock]]）后建立 [[Institute for Educational Quality Improvement\|IQB]] 与跨州数据基础设施的过程，揭示去排名共识下潜藏的拓扑计算权力。
+> - **2025 年 — 比较教育拓扑空间理论的系统整合** [[Argument_Beech_2025_CE|Beech et al. (2025)]] 梳理[[Social Topology|社会拓扑学]]在比较教育政策流动、[[PISA for Schools|学校版 PISA]]、美国 EDFacts 监测基础设施与疫情不平等分析中的进展，强调连续性与形变并存的拓扑机制。
 
 ---
 
@@ -179,6 +183,7 @@ updated: 2026-11-03
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Hartong_2018_GSE\|Hartong (2018)]] — 结合拓扑空间化与[[Assemblage\|政策装配]]理论，深入考察德国 [[PISA]] 震荡后[[Institute for Educational Quality Improvement\|IQB]] 作为[[Center of Calculation\|计算中心]]与跨州[[Data Infrastructure\|数据基础设施]]如何重塑联邦教育治理格局。
+> - [[Argument_Beech_2025_CE|Beech et al. (2025)]] — 以[[Social Topology|社会拓扑学]]整合分析教育平台化、[[PISA for Schools|学校版 PISA]]、美国 EDFacts 数据基础设施及疫情期间不平等结构的形变与存续。
 > - Allen (2011) — 奠定拓扑权力与空间性理论基石，系统阐释基于连接、触达与折叠的新型空间权力形式。
 > - Ruppert (2012) — 考察国家数据库设备的治理拓扑学，阐释数字数据如何重新划定治理客体与主体边界。
 > - Lawn (2013) — 剖析[[European Education Space\|欧洲教育空间]]（European Education Space）中基于数据与指标的新型拓扑治理形态。

@@ -27,6 +27,7 @@ related_concepts:
   - "[[Epistemology]]"
   - "[[Counterfactual]]"
   - "[[Months of Progress]]"
+  - "[[Proximal and Distal Effects]]"
   - "[[Heterogeneity]]"
   - "[[Educational Evidence Clearinghouses]]"
   - "[[Document]]"
@@ -50,8 +51,10 @@ related_concepts:
   - "[[Ecological Validity]]"
   - "[[Scale of Measurement]]"
   - "[[Achievement and Aptitude Tests]]"
+  - "[[Super-realisation Bias]]"
   - "[[Fade-out Effect]]"
   - "[[Developer-Made Measures]]"
+  - "[[Regression to the Mean]]"
   - "[[Self-Regulated Learning]]"
   - "[[Oral Language Interventions]]"
   - "[[Cooperative Learning]]"
@@ -75,8 +78,10 @@ related_methods:
   - "[[Thematic Synthesis]]"
   - "[[Sample Size Determination]]"
   - "[[Statistical Significance]]"
+  - "[[Cost-Effectiveness Analysis]]"
   - "[[Standard Error]]"
   - "[[Systematic Review]]"
+  - "[[Vote Counting]]"
   - "[[Confidence Interval]]"
   - "[[Randomised Controlled Trials]]"
   - "[[Regression Discontinuity Design]]"
@@ -118,9 +123,9 @@ title: "Argument_Higgins_2016_IJRME"
 argument_key: "Argument_Higgins_2016_IJRME"
 argument_display_title: "Communicating comparative findings from meta-analysis in educational research: Some examples and suggestions"
 argument_kind: "journal-article"
-argument_related_count: 79
-argument_related_level: 7
-argument_related_stars: "💎💎⭐"
+argument_related_count: 84
+argument_related_level: 8
+argument_related_stars: "💎💎⭐⭐"
 argument_related_color: "#fecdd3"
 journal: "International Journal of Research & Method in Education"
 book_title: ""
@@ -150,8 +155,8 @@ issuing_organization: ""
 > | **比较性元分析与伞状综述**<br>[[Meta-meta-analysis]] / [[Umbrella Review]] | 在共同人群与结果测量基准下横向比较多个元分析，区分元分析过程研究与实[[Thematic Synthesis\|质性主题综合]]，为缺乏直接头对头试验的策略提供相对成效基准。 |
 > | **反事实与外部效度视角**<br>[[Counterfactual]] / [[External Validity]] | 强调历史效应量取决于干预相较于当时常规教学的对照基线及特定实例化条件，把综合结论界定为概率性的有效过什么经验，回应比斯塔的认识论与实践质疑。 |
 > | **效应量与月度进步折算**<br>[[Effect Size]] / [[Months of Progress]] | 以标准化均值差（Standardized Mean Difference，SMD）摆脱[[Sample Size Determination\|样本量]]对[[Statistical Significance\|显著性检验]]的干扰，并基于低龄学习者保守基准换算为学年额外学习月数以降低沟通门槛。 |
-> | **近端与远端教学效应框架**<br>Proximal and Distal Effects | 参照[[Tina Seidel\|蒂娜·赛德尔]]（Tina Seidel）与[[Richard J. Shavelson\|理查德·沙维尔森]]（Richard J. Shavelson）对教学有效性研究的区分，解释直接改善师生互动的近端策略为何持续高于结构性远端策略。 |
-> | **成本效益与投资持续期分析**<br>Cost-Effectiveness & Duration | 按 25 人标准班级的年度额外支出与投资存续年限综合评估，说明廉价易行的低效应策略在真实预算约束下可能优于高昂投入。 |
+> | **[[Proximal and Distal Effects|近端与远端教学效应]]框架**<br>Proximal and Distal Effects | 参照[[Tina Seidel\|蒂娜·赛德尔]]（Tina Seidel）与[[Richard J. Shavelson\|理查德·沙维尔森]]（Richard J. Shavelson）对教学有效性研究的区分，解释直接改善师生互动的近端策略为何持续高于结构性远端策略。 |
+> | **[[Cost-Effectiveness Analysis|成本效益]]与投资持续期分析**<br>Cost-Effectiveness & Duration | 按 25 人标准班级的年度额外支出与投资存续年限综合评估，说明廉价易行的低效应策略在真实预算约束下可能优于高昂投入。 |
 
 > [!warrant]- 理论如何支撑论证
 > 论证先确立一阶元分析合并小样本研究、揭示[[Heterogeneity|异质性]]的累积价值及四重方法边界，再借助伞状综述与反事实视角界定跨元分析比较的证据地位。随后以工具包的检索加权、五级挂锁、保守月度折算、近端与远端效应格局及 25 人班成本估算为依托，说明比较性综合如何在易懂性、准确性与适用性之间取得平衡，最终落脚于教师专业判断与校本评估责任。
@@ -195,7 +200,7 @@ issuing_organization: ""
 > [!strength] 元分析相较于传统综述的三项核心优势
 > - **跨研究合并估计量** 将相似研究合并为总体合并效应估计量（pooled estimate of effect）（Borenstein et al., 2009），既适用于相关研究汇总（如 Voyer & Voyer, 2014 对学业成绩性别差异的综合），也适用于干预成效评估（如 Torgerson et al., 2006 对自然拼读促进阅读的综合）。
 > - **透明可重复的统计规则与调节分析** 传统综述容易被海量文献淹没，元分析则提供了一套透明、可重复的统计规则（Chan & Arvey, 2012; Aguinis et al., 2011），能识别研究间变异是否超出抽样预期，并通过调节分析检验学习时长、教师培训支持或特定资源对具体效应的影响。
-> - **摆脱小样本显著性计数误导** 教育研究普遍面临大样本抽样困难，单靠统计显著研究的数量来下判断会严重扭曲领域认知，合并估计量则能呈现整体模式（Gorard, 2014）。
+> - **摆脱小样本[[Vote Counting|显著性计票]]误导** 教育研究普遍面临大样本抽样困难，单靠统计显著研究的数量来下判断会严重扭曲领域认知，合并估计量则能呈现整体模式（Gorard, 2014）。
 
 > [!case] 志愿辅导元分析案例：小样本显著性计票为何会误判领域证据（Ritter et al., 2009）
 > - **研究困境** 志愿辅导的项目形态使研究者难以招募大样本，Ritter et al. (2009) 纳入的 20 项研究平均样本量仅为 41 人。
@@ -328,7 +333,7 @@ issuing_organization: ""
 
 > [!factors] 选择低龄学习者保守转换基准的五项依据
 > - **年龄增长导致的年进展标准差递减** 1 个标准差对应一学年进步的关系随年龄与测验类型变化极大。Hill et al. (2008) 估计美国从幼儿园至十二年级，阅读年度进展由 1.52 SD 降至 0.06 SD，数学由 1.14 SD 降至 0.01 SD；[[Dylan Wiliam|迪伦·威廉]]（Dylan Wiliam）估计，除最早与最晚年级外，典型年度成就增长位于 0.3 至 0.4 SD 之间（Wiliam, 2010）。因此，保守基准可能低估高年级学生的可获收益；但在中学高年级段，相邻年龄组的成绩差异相对于组内离散度本就极小，将效应量换算为月数反而易产生误导，令温和效应看似等同于漫长教学周期的收获。
-> - **超实现偏倚（Super-realisation bias）** 研究试验往往最优化实施条件以展现理想成效，很少反映日常学校的典型条件，期望普通学校直接复制研究里被拉高的效应并不现实（Cronbach et al., 1980）。
+> - **[[Super-realisation Bias|超实现偏倚]]（Super-realisation bias）** 研究试验往往最优化实施条件以展现理想成效，很少反映日常学校的典型条件，期望普通学校直接复制研究里被拉高的效应并不现实（Cronbach et al., 1980）。
 > - **规模化推广中的[[Fade-out Effect|效应衰减]]** 实证表明干预从局部试验走向大规模推广落地时，效应量通常会显著收窄（Wigelsworth et al., 2016）。
 > - **样本量与干预阶段的负相关规律** 教育研究中较小样本研究普遍报告更大效应量（Slavin & Smith, 2009; Cheung & Slavin, 2015），这与干预所处的试点、效能（efficacy）与实效（effectiveness）阶段密切相关。
 > - **独立于学校教学的自然成熟增长** 学生在一学年内观测到的学业进步中，有相当一部分源于与学校学习经历无关的自然成熟增长（Luyten, 2006），进一步支持采取偏保守的转换口径。
@@ -359,7 +364,7 @@ issuing_organization: ""
 > - **正态分布假设与样本标准差扭曲** 效应量假定分数服从正态分布，偏离正态将导致比较失真；样本未覆盖完整总体范围会缩窄标准差并虚增效应量，使用低信度测验则会拉大标准差并压低效应量。
 > - **标准差口径选择与指标实测差异** 选择对照组标准差还是实验组与对照组的合并标准差直接决定效应量可比性（Hill et al., 2008; Coe, 2002; White & Thomas, 2005; Olejnik & Algina, 2000）；不过在教育试验实践中，Hedges' $g$、Cohen's $d$ 与 Glass' $\Delta$ 的估计差异非常微小（Xiao et al., 2016）。
 > - **学科与测量工具敏感度差异** 数学与科学领域通常报告比英语更大的效应量（Higgins et al., 2005）；[[Developer-Made Measures|研究者自编测验]]与教师评定往往产生比标准化测验和公开考试更大的效应量（Hill et al., 2008, p. 7; Cheung & Slavin, 2015）。
-> - **极端群体中的回归均值偏差** 针对高分或低分学习者群体若未与同等学业水平组对照，会受回归均值（regression to the mean）严重影响：低分学生重测更易提分而虚增效应量，高分学生与普通学生比较时效应量则被压低。前[[Pre-test and Post-test|后测]]相关为 0.8 时，回归均值在低分与中等学生测试差值变异中占比可高达 20%（Schagen & Hodgen, 2009）。
+> - **极端群体中的[[Regression to the Mean|回归均值]]偏差** 针对高分或低分学习者群体若未与同等学业水平组对照，会受回归均值（regression to the mean）严重影响：低分学生重测更易提分而虚增效应量，高分学生与普通学生比较时效应量则被压低。前[[Pre-test and Post-test|后测]]相关为 0.8 时，回归均值在低分与中等学生测试差值变异中占比可高达 20%（Schagen & Hodgen, 2009）。
 
 > [!assumptions] 工具包比较的经验前提与两条校准路径
 > 工具包的跨主题比较建立在一项经验前提之上：各领域纳入研究的总体分布足够相似，使综合呈现的相对格局代表当前最佳的相对效应指示。这一前提可以在经验上加以检验，并沿着两条路径不断改进：
