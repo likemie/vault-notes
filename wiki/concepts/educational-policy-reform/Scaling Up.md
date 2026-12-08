@@ -42,7 +42,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 ---
@@ -83,6 +83,7 @@ updated: 2026-12-08
 > - **传统规模化模型的衰减困境** [[Richard Elmore|理查德·埃尔莫尔]]（Elmore, 1996）归纳的四种传统教育规模化路径——包括“逐步增补核心团队成员”“单点突破后直接外推”“试点学校复制”以及“独立研发后推广”——在脱离初期强力资源支持或进入异质学校后，均普遍出现效能衰减或难以持续的问题。[[Argument_Hamilton_Hattie_2021_Corwin|(Hamilton & Hattie, 2021, pp. 38–39)]]
 > - **变革幅度与教师信念张力** 变革幅度越细微、越不违背教师既有教育价值观，规模化成功概率越高；反之，要求教师全盘弃用原有经验、按统一脚本授课的“推倒重来”式变革，往往在课堂深层结构中遭遇强烈抵制。
 > - **本地改编与所有权认同** 允许一线教师借助[[Wiggle Tool|微调工具]]（Wiggle Tool）或本土化工作坊改写方案术语与实施细节，能够借助[[IKEA Effect|宜家效应]]激发实践者的所有权认同，进而转化为更高的执行稳定性与成效保真度。[[Argument_Hamilton_Hattie_2021_Corwin|(Hamilton & Hattie, 2021, pp. 28, 40)]]
+> - **规模化效应衰减与效能阶段前置识别** 教育干预在从受控小规模效能试验走向常态大规模推广时，效应量普遍呈下降趋势（Wigelsworth et al., 2016；Cheung & Slavin, 2015）；因此须先在效能阶段识别关键实施影响因素，在自然情境中允许适度调适的同时持续监测保真度（Lendrum & Humphrey, 2012；[[Argument_Higgins_2016_IJRME|Higgins & Katsipataki, 2016, p. 244]]）。
 
 > [!warning] 实施局限与边界条件
 > 规模化策略面临“易推广性与高影响力”的权衡：小幅度调整虽易于在多校快速复制，却往往难以撬动深层的教育质量难题；而未经规划的口碑式扩散虽能迅速提高知名度，却因缺乏清晰操作规程与实时评估反馈而导致各地成效落差悬殊。[[Argument_Hamilton_Hattie_2021_Corwin|(Hamilton & Hattie, 2021, pp. 38–39)]]
@@ -104,3 +105,4 @@ updated: 2026-12-08
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Hamilton_Hattie_2021_Corwin|Hamilton and Hattie (2021)]] — 辨析规模化定义争议，整合 Elmore (1996) 传统模型批评，并提出“变革幅度 × 传播机制”[[Analytic Framework|分析框架]]与元适应规模化路径（pp. 38–40）。
+> - [[Argument_Higgins_2016_IJRME|Higgins and Katsipataki (2016)]] — 援引 Wigelsworth et al. (2016) 与 Cheung and Slavin (2015) 警示干预规模化推广中的效应衰减规律，主张在效能阶段前置识别关键实施因素（p. 244）。

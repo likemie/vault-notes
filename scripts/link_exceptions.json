@@ -2669,6 +2669,18 @@
     {
       "sentence": "项目从创建到交付各阶段的实施过程会直接左右结果（Lendrum & Humphrey, 2012），深入剖析实施环节方能理解并复制背后的因果机制（Cartwright & Hardie, 2012）；同时须关注学校层面效应对学生产出的差异化影响（Sellström & Bremberg, 2006）。",
       "target": "wiki/concepts/educational-philosophy/Alienation.md"
+    },
+    {
+      "sentence": "**跨领域与跨学科的一致性模式** 若元认知干预系列元分析的效应量普遍落在 0.6 至 0.8，而个别化教学系列元分析普遍落在 −0.1 至 0.2，即便缺乏直接对照研究，这一显著落差仍具说服力地提示学校优先探索元认知策略。",
+      "target": "wiki/concepts/learning-science-cognitive-science/Learning Strategies.md"
+    },
+    {
+      "sentence": "**多网关与手工系统检索** 在既有 ESRC 元分析数据库基础上，围绕各主题反复检索含定量数据的系统综述（报告效应量但未合并）与元分析（合并估计总体效应），覆盖 Web of Knowledge、FirstSearch、JSTOR、ERIC、Google Scholar 与 ProQuest Dissertations，手工翻检 *Review of Educational Research* 与 *Education Research Review*，在 Elsevier、Sage、Wiley-Blackwell 平台全文检索，并追踪既有二阶综合的参考文献（Sipe & Curlette, 1997; Marzano, 1998; Hattie, 2008）；全程留存各主题检索策略与命中记录，同时参阅检索中发现的其他文献补充情境信息。",
+      "target": "wiki/concepts/chinese-philosophy/Sage.md"
+    },
+    {
+      "sentence": "覆盖 Web of Knowledge、FirstSearch、JSTOR、教育资源信息中心（Education Resources Information Center，ERIC）、Google Scholar 与 ProQuest Dissertations；手工检索 *Review of Educational Research* 与 *Education Research Review*；全文检索 Elsevier、Sage、Wiley-Blackwell 平台；回溯既有二阶综合的参考文献（Sipe & Curlette, 1997; Marzano, 1998; Hattie, 2008）。",
+      "target": "wiki/concepts/chinese-philosophy/Sage.md"
     }
   ]
 }
