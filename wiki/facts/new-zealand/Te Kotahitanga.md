@@ -11,9 +11,9 @@ subtype: program
 region: new-zealand
 fact_region: "new-zealand"
 fact_kind: "program"
-fact_related_count: 9
-fact_related_level: 0
-fact_related_stars: "☆"
+fact_related_count: 10
+fact_related_level: 1
+fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
 period: "2001–2013"
 initiator_organization: "新西兰教育部（Ministry of Education, New Zealand）"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Teacher Professional Agency]]"
   - "[[Reflexivity]]"
   - "[[Presence]]"
+  - "[[Scaling Up]]"
 related_theories: []
 related_methods: []
 related_instruments: []
@@ -41,7 +42,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-16
-updated: 2026-10-22
+updated: 2026-12-08
 ---
 
 ---
@@ -75,7 +76,7 @@ updated: 2026-10-22
 
 > [!dev-timeline] 项目推进历程
 > - **2001–2003 — 叙事调研与先导试验期** 比肖普团队开展深度叙事调研，出版具有划时代意义的调研报告，并在 4 所中学的 11 位教师课堂中开展先导干预试验，证实教学转变对毛利学生表现的显著拉动。[[Argument_Hattie_2005_ACER\|(Hattie, 2005, pp. 17–18)]]
-> - **2004–2009 — 规模化拓展与分期实施期** 新西兰教育部将项目立项为国家重点改革工程，先后分三期（Phase 1 至 Phase 3）扩展至全纽 33 所中学，覆盖逾千名教师。
+> - **2004–2009 — [[Scaling Up|规模化]]拓展与分期实施期** 新西兰教育部将项目立项为国家重点改革工程，先后分三期（Phase 1 至 Phase 3）扩展至全纽 33 所中学，覆盖逾千名教师。
 > - **2010–2013 — 制度化深化与国家课程融合** 进一步推广至第 4 期与第 5 期（共计近 50 所学校），建立完备的校本辅导长效机制，其实施经验深度融入新西兰国家教师专业标准与土著教育战略（Ka Hikitia）。
 
 ---

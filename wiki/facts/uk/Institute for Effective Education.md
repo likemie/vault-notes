@@ -9,7 +9,7 @@ subtype: organization
 region: uk
 fact_region: "uk"
 fact_kind: "organization"
-fact_related_count: 36
+fact_related_count: 39
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#dcfce7"
@@ -34,11 +34,13 @@ related_concepts:
   - "[[Knowledge Mobilisation]]"
   - "[[Internal Validity]]"
   - "[[Reliability]]"
+  - "[[Area Studies]]"
   - "[[Paradigm]]"
   - "[[Epistemic Governance]]"
   - "[[Reusability Paradox]]"
   - "[[Document]]"
   - "[[Heterogeneity]]"
+  - "[[Scaling Up]]"
   - "[[Educational Evidence Clearinghouses]]"
   - "[[Evidence-Informed Practice]]"
   - "[[Evidence-Informed Decision-Making]]"
@@ -50,6 +52,7 @@ related_persons:
   - "[[Robert Slavin]]"
   - "[[Ben Levin]]"
 related_facts:
+  - "[[Center for Research and Reform in Education]]"
   - "[[EU Evidence-Informed Education Policy Initiatives]]"
   - "[[Department for Education]]"
   - "[[Evidence Network]]"
@@ -68,7 +71,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-05-23
-updated: 2026-11-11
+updated: 2026-12-08
 ---
 
 ---
@@ -77,7 +80,7 @@ updated: 2026-11-11
 > 有效教育研究所（Institute for Effective Education, IEE）是英国约克大学（University of York）设立的独立慈善科研与中介机构，由国际知名[[Evidence-Based Education\|循证教育]]学者[[Robert Slavin\|罗伯特·斯莱文]]（Robert Slavin）等领衔创立；机构定位于连接“高标准实证因果生产”与“一线学校实践转化”的综合[[Knowledge Mediation\|知识中介]]纽带，致力于通过促进教育政策与实践中的[[Research Utilization\|研究利用]]（[[Research Utilization]]），系统改善处境不利儿童的教育成效。[[Argument_Pellegrini_2021_ECNUROE\|(Pellegrini & Vivanet, 2021, p. 33)]]; [[Argument_Gough_2022_EvidenceOnEIPP\|(Gough et al., 2022, pp. 149–150)]]
 
 > [!org-context] 机构背景
-> - **成立时间 / 创设背景** 机构于 2008 年前后由约克大学联合慈善基金会出资创立，其深层学术血脉承接了美国约翰霍普金斯大学教育研究与改革中心（CRRE）及斯[[Ben Levin|莱文]]倡导的[[Evidence-Based Reform\|证据本位改革]]（[[Evidence-Based Reform]]）理念，旨在将严密因果证据引入英国中小学教育体系。
+> - **成立时间 / 创设背景** 机构于 2008 年前后由约克大学联合慈善基金会出资创立，其深层学术血脉承接了美国约翰霍普金斯大学教育研究与改革中心（[[Center for Research and Reform in Education|CRRE]]）及斯[[Ben Levin|莱文]]倡导的[[Evidence-Based Reform\|证据本位改革]]（[[Evidence-Based Reform]]）理念，旨在将严密因果证据引入英国中小学教育体系。
 > - **总部地点 / 业务辐射** 总部设于英国约克大学教育系，业务全面辐射英格兰及联合王国中小学教育系统，并在欧洲证据知情[[Policy Network\|政策网络]]（[[EU Evidence-Informed Education Policy Initiatives\|EIPPEE]]）中担任核心研究与清算节点。
 > - **法人属性与经费基础** 注册为大学依托型独立慈善组织（Independent Charity）；运营资金依托大学科研支持、独立慈善信托基金捐赠（如 Bowland Trust）、[[Department for Education|英国教育部]]及政府专项课题资助。
 > - **核心宗旨与法定职责** 打破学术界象牙塔研究与课堂真实教学之间的脱节壁垒，既开展严格的独立因果评估（[[Randomised Controlled Trials\|RCT]]）与[[Systematic Review\|系统综述]]（[[Systematic Review]]），又开发面向[[School Leadership\|学校领导]]者与教师的通俗化决策支持工具。[[Argument_Pellegrini_2021_ECNUROE\|(Pellegrini & Vivanet, 2021, p. 33)]]
@@ -119,7 +122,7 @@ updated: 2026-11-11
 ---
 
 > [!indicators] 影响力维度与指标
-> - **网络覆盖规模** 创设并协同管理全英近 40 所区域研究学校，间接辐射周边数千所基础教育公立薄弱学校。[[Argument_Burns_Schuller_2022_BrokerageAgencies\|(Burns & Schuller, 2022, p. 62)]]
+> - **网络覆盖规模** 创设并协同管理全英近 40 所[[Area Studies|区域研究]]学校，间接辐射周边数千所基础教育公立薄弱学校。[[Argument_Burns_Schuller_2022_BrokerageAgencies\|(Burns & Schuller, 2022, p. 62)]]
 > - **清算平台收录** E4I 数据库收录并独立评定逾百项中小学读写、数学及科技干预方案，成为英格兰学校管理层采购教学资源的重要参考源。
 > - **欧洲证据基础设施典范** 在 [[Argument_Pellegrini_2021_ECNUROE\|Pellegrini and Vivanet (2021)]] 欧洲证据生态全景调研中，IEE 被列为全欧少数兼具“证据生产（Generation）”与“[[Knowledge Mobilisation\|知识动员]]（Mobilisation）”双重机能的国家级典范机构之一。（pp. 32–33）
 
@@ -154,7 +157,7 @@ updated: 2026-11-11
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Pellegrini_2021_ECNUROE\|Pellegrini and Vivanet (2021)]] — 系统评析欧洲证据基础设施的演进格局，将 IEE 确立为证据生成与转化兼备的混合型组织典范，并提出知识[[Reusability Paradox\|可重用性悖论]]对跨国循证迁移的制约。
 > - [[Argument_Gough_2022_EvidenceOnEIPP\|Gough et al. (2022)]] — 考察英国[[What Works Network\|有效性网络]]（WWN）与中介生态，阐释 IEE 与 [[Education Endowment Foundation\|EEF]] 联合创设[[Research Schools Network\|研究学校网络]]（RSN）以打通证据应用最后一公里的历史经验。
-> - [[Argument_Burns_Schuller_2022_BrokerageAgencies\|Burns and Schuller (2022)]] — 剖析现代教育[[Knowledge Mediation\|知识中介]]组织形态演化，将 IEE 与 EEF 孵化的 RSN 确立为中介向校际[[Communities of Practice|实践共同体]]规模化下沉的标杆案例。
+> - [[Argument_Burns_Schuller_2022_BrokerageAgencies\|Burns and Schuller (2022)]] — 剖析现代教育[[Knowledge Mediation\|知识中介]]组织形态演化，将 IEE 与 EEF 孵化的 RSN 确立为中介向校际[[Communities of Practice|实践共同体]][[Scaling Up|规模化]]下沉的标杆案例。
 
 ---
 

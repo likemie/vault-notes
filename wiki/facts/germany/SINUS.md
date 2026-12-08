@@ -11,7 +11,7 @@ subtype: program
 region: germany
 fact_region: "germany"
 fact_kind: "program"
-fact_related_count: 42
+fact_related_count: 43
 fact_related_level: 4
 fact_related_stars: "💎⭐"
 fact_related_color: "#ede9fe"
@@ -28,6 +28,7 @@ tags:
 related_concepts:
   - "[[Teacher Collaboration]]"
   - "[[Paradigm]]"
+  - "[[Scaling Up]]"
   - "[[Cognitive Activation]]"
   - "[[Business as Usual]]"
   - "[[Recontextualization]]"
@@ -77,7 +78,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-27
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
@@ -86,7 +87,7 @@ updated: 2026-12-07
 > “提高数理教学效率联合改革试验”（Steigerung der Effizienz des mathematisch-naturwissenschaftlichen Unterrichts, SINUS）是由德国[[Bund-Länder-Kommission für Bildungsplanung und Forschungsförderung|联邦与各州教育规划与科研促进委员会]]（BLK）于 1998 年设立的国家级大型教学改革与转移试验项目。该项目直面德国在 1997 年第三次国际数学与科学研测（[[TIMSS]]）及后续 [[PISA]] 中暴露的理科素养低迷危机，依托基尔大学[[Gottfried Wilhelm Leibniz|莱布尼茨]]科学与数学教育研究所（[[Leibniz Institute for Science and Mathematics Education|IPN]]）统筹学术研发，开创了通过跨校[[Teacher Collaboration|教师协作]]网络与校本模块化实践推动学科教学改进的新[[Paradigm|范式]]。[[Argument_Manitius_vanHolt_2019_BzS|(Manitius & van Holt, 2019, pp. 9, 11)]]
 
 > [!program-context] 项目背景
-> - **立项时间 / 周期** 1998 年正式立项启动先导试验（1998–2003 年）；因成效显著，随后扩展为面向全德的规模化推广计划“SINUS-Transfer”（2003–2007 年），并进一步延伸至小学阶段（2009–2013 年）。
+> - **立项时间 / 周期** 1998 年正式立项启动先导试验（1998–2003 年）；因成效显著，随后扩展为面向全德的[[Scaling Up|规模化推广]]计划“SINUS-Transfer”（2003–2007 年），并进一步延伸至小学阶段（2009–2013 年）。
 > - **发起方与资助机制** 由 BLK 统筹确立联邦-州联合资助架构，由联邦教育与研究部（[[Federal Ministry of Education and Research|BMBF]]）与各参与联邦州财政共同注资配比；在 PISA 震荡后，BMBF 追加专项研究资助支持其全德扩张，基尔大学 IPN 研究所牵头学术研发与效果评估。[[Argument_Grek_2009_JEdPolicy|(Grek, 2009, pp. 29–30)]]
 > - **覆盖范围与对象** 首期试点覆盖全德 180 所中学，至 SINUS-Transfer 阶段扩展至数千所学校与上万名数理教师，形成了辐射全德的多层级教研网络。
 > - **核心问题导向** 破除德国传统数理课堂中过度依赖孤立计算、缺乏[[Cognitive Activation|认知激活]]、排斥错误探索以及各校教师闭门单打独斗的体制弊端，探索如何将前沿教学实证发现转化为广大中小学可吸收的[[Business as Usual|常态教学]]行为。

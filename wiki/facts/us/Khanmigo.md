@@ -10,7 +10,7 @@ subtype: program
 region: us
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 16
+fact_related_count: 17
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -24,6 +24,7 @@ related_concepts:
   - "[[General Purpose Technology]]"
   - "[[Cognitive Offloading]]"
   - "[[Socratic Dialogue]]"
+  - "[[Scaling Up]]"
   - "[[Business as Usual]]"
   - "[[Epistemic Agency]]"
   - "[[Man-Computer Symbiosis]]"
@@ -46,7 +47,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-22
-updated: 2026-10-30
+updated: 2026-12-08
 ---
 
 ---
@@ -55,7 +56,7 @@ updated: 2026-10-30
 > Khanmigo 是非营利教育组织可汗学院（Khan Academy）于 2023 年基于 OpenAI [[General Purpose Technology|GPT]]-4 大语言模型与检索增强生成（RAG）技术研发的教育专用人工智能导师（AI Tutor）与助教系统。其核心宗旨在于打破传统通用大模型“直接给出答案”的[[Cognitive Offloading\|认知卸载]]风险，通过严密内嵌[[Socrates\|苏格拉底]]式追问（[[Socratic Dialogue]]）与目标导向反馈，为全球学习者提供一对一的个性化自适应探究支架。[[Argument_Wu_2025_ER\|(Wu et al., 2025, pp. 358–359)]]
 
 > [!program-context] 项目背景
-> - **立项时间 / 周期** 2023 年 3 月随 GPT-4 同步发布先导测试版，2024 年起逐步在全美多州学区及全球开展规模化[[Business as Usual\|常态教学]]部署。
+> - **立项时间 / 周期** 2023 年 3 月随 GPT-4 同步发布先导测试版，2024 年起逐步在全美多州学区及全球开展[[Scaling Up|规模化]][[Business as Usual\|常态教学]]部署。
 > - **发起方与技术生态** 由可汗学院发起，深度融合 OpenAI 大语言模型技术、可汗学院全学科标准化知识图谱与检索增强生成算法（RAG）。
 > - **核心问题导向** 解决生成式 AI 介入教育时容易诱发的“不假思索获取答案”、“算法事实幻觉”与“人类[[Epistemic Agency\|认识主体性]]让渡”危机，探索符合教育伦理的[[Man-Computer Symbiosis|人机共生]]教学系统[[Paradigm\|范式]]。
 

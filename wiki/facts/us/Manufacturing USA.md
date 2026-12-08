@@ -12,7 +12,7 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 36
+fact_related_count: 38
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#dcfce7"
@@ -31,6 +31,7 @@ tags:
 related_concepts:
   - "[[Public-Private Partnership]]"
   - "[[Research and Technology Organisation]]"
+  - "[[Scaling Up]]"
   - "[[Technology Readiness Level]]"
   - "[[Valley of Death]]"
   - "[[Industrial Commons]]"
@@ -65,6 +66,7 @@ related_facts:
   - "[[Joint University Microelectronics Program 2.0]]"
   - "[[National Aeronautics and Space Administration]]"
   - "[[National Science Foundation]]"
+  - "[[Recommendation-Based Graduate Admission System]]"
   - "[[Albany NanoTech Complex]]"
   - "[[ROI Initiative for Unleashing American Innovation]]"
 related_arguments:
@@ -74,13 +76,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-10
-updated: 2026-10-26
+updated: 2026-12-08
 ---
 
 ---
 
 > [!claim] 核心定位
-> **制造美国网络（Manufacturing USA，原国家制造创新网络 NNMI）** 是美国联邦政府通过[[Public-Private Partnership|公私伙伴关系]]（PPP）设立的国家级先进制造业研发与技术扩散基础设施网络。作为美国版的[[Research and Technology Organisation|研究与技术组织]]（RTO），Manufacturing USA 旨在对标德国[[Fraunhofer Society Model|弗劳恩霍夫学会]]与英国弹射器网络（Catapult Centres），通过在特定关键使能技术领域设立跨部门制造创新研究所（Manufacturing Innovation Institutes, MIIs），将大学前沿基础研究与私营工业界的规模化生产无缝连接，系统跨越技术准备度（[[Technology Readiness Level|TRL]]）4–7 阶段的“[[Valley of Death|死亡之谷]]”，重建美国的[[Industrial Commons|制造业公地]]与供应链韧性。[[Argument_OxfordUIDP_2019_UIPartnerships|(Oxford & UIDP, 2019, pp. 6–7, 33)]]; [[Argument_NIST_2023_NSTC|(NIST, 2023, pp. 8–11)]]
+> **制造美国网络（Manufacturing USA，原国家制造创新网络 NNMI）** 是美国联邦政府通过[[Public-Private Partnership|公私伙伴关系]]（PPP）设立的国家级先进制造业研发与技术扩散基础设施网络。作为美国版的[[Research and Technology Organisation|研究与技术组织]]（RTO），Manufacturing USA 旨在对标德国[[Fraunhofer Society Model|弗劳恩霍夫学会]]与英国弹射器网络（Catapult Centres），通过在特定关键使能技术领域设立跨部门制造创新研究所（Manufacturing Innovation Institutes, MIIs），将大学前沿基础研究与私营工业界的[[Scaling Up|规模化]]生产无缝连接，系统跨越技术准备度（[[Technology Readiness Level|TRL]]）4–7 阶段的“[[Valley of Death|死亡之谷]]”，重建美国的[[Industrial Commons|制造业公地]]与供应链韧性。[[Argument_OxfordUIDP_2019_UIPartnerships|(Oxford & UIDP, 2019, pp. 6–7, 33)]]; [[Argument_NIST_2023_NSTC|(NIST, 2023, pp. 8–11)]]
 
 > [!org-context] 机构背景
 > - **成立时间 / 创设背景** 2012 年由奥巴马总统提议试点（首个研究所 America Makes 聚焦 3D 打印），2014 年[[United States Congress|美国国会]]正式通过《振兴美国制造业与创新法案》（RAMI Act），将其制度化为国家级法定网络。
@@ -105,7 +107,7 @@ updated: 2026-10-26
 > - **多元会员网络（Multi-Tier Industry Membership）** 涵盖跨国工业巨头、中小微制造企业、高校科研团队及社区学院，按会员层级缴纳会费并享有知识产权优先使用权与中试打样设备使用配额。
 
 > [!pathways] 研发中试与知识转化运行机制
-> - **对等出资与风险共担（Cost-Sharing Model）** 实行硬性 1:1 匹配规则，联邦每一美元拨款必须撬动至少一美元的产业界会费、实物捐赠或州政府[[Counterpart Funds|配套资金]]，确保研发议题紧密锚定真实工业需求。
+> - **对等出资与风险共担（Cost-Sharing Model）** 实行硬性 1:1 匹配规则，联邦每一美元拨款必须撬动至少一美元的产业界会费、实物捐赠或州政府[[Counterpart Funds|配套资金]]，确[[Recommendation-Based Graduate Admission System|保研]]发议题紧密锚定真实工业需求。
 > - **开放共享中试设施与测试床（Shared Pilot Facilities & Testbeds）** 建设工业级先导中试生产线与测试验证平台，允许初创企业和中小制造商以极低边际成本进行工艺参数优化与小批量打样。
 > - **前竞争共性知识产权池（Pre-Competitive IP Licensing）** 研究所产出的前竞争共性技术归联盟共有，会员企业享有非排他性、优惠费率的商业化实施许可，降低专利诉讼壁垒。
 > - **产教融合与制造业劳动力管道** 联合全美社区学院开发微证书与[[Apprenticeship|学徒培训]]课程，将最新中试产线工艺快速转化为产业工人的实操技能。[[Argument_NSTC_2024_MicroelectronicsResearch|(NSTC, 2024, pp. 31–37)]]

@@ -10,9 +10,9 @@ subtype: policy
 region: uk
 fact_region: "uk"
 fact_kind: "policy"
-fact_related_count: 79
-fact_related_level: 7
-fact_related_stars: "💎💎⭐"
+fact_related_count: 81
+fact_related_level: 8
+fact_related_stars: "💎💎⭐⭐"
 fact_related_color: "#fecdd3"
 issuing_organization: "[[Education Endowment Foundation]]"
 tags:
@@ -37,6 +37,8 @@ related_concepts:
   - "[[Causality]]"
   - "[[Months of Progress]]"
   - "[[Output-Oriented Governance]]"
+  - "[[Implementation Science]]"
+  - "[[Scaling Up]]"
   - "[[Literature Search]]"
   - "[[Unit of Analysis]]"
   - "[[External Validity]]"
@@ -112,7 +114,7 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-05-01'
-updated: 2026-11-11
+updated: 2026-12-08
 ---
 
 ---
@@ -160,7 +162,7 @@ updated: 2026-11-11
 > - **2015 — 早期实施质询与使用模式调研** Cowen and Cartwright (2015) 开展[[In-depth Interview\|深度访谈]]，识别出 5 类典型使用模式，并警示工具包去情境化、平均效应误读及与教育标准局（[[Ofsted]]）督导指标脱节的矛盾。[[Argument_Cowen_2015_CHESS\|(Cowen et al., 2015, pp. 19–22, 37–40)]]
 > - **2016 — 突破单向推介与创设[[Research Schools Network\|研究学校网络]]（RSN）** 意识到单纯挂网无法撬动课堂深层变革，EEF 联合约克大学[[Institute for Effective Education\|有效教育研究所]]（IEE）发起设立研究学校网络，推动工具包向校际同伴实践下沉。[[Argument_Burns_Schuller_2022_BrokerageAgencies\|(Burns & Schuller, 2022, p. 62)]]; [[Argument_Gough_2022_EvidenceOnEIPP\|(Gough et al., 2022, pp. 149–150)]]
 > - **2018–2021 — 跨国证据生态扩散与全球本土化网络** 获得[[BHP Foundation\|必和必拓基金会]]（BHP Foundation）资助开展为期 5 年的全球教育证据生态计划，支持智利 [[SUMMA]] 将工具箱翻译为西语与葡语并在拉美加勒比地区开展本土因果试验，支持澳大利亚实证学习组织（[[Evidence for Learning]], E4L）构建澳洲本土化工具包。[[Argument_Edovald_Nevill_2021_ECNUROE\|(Edovald & Nevill, 2021, p. 49)]]
-> - **2018–2022 — 国际证据门户调查与实施科学深化** 高夫团队（Gough & White, 2018; [[Argument_Gough_2022_EvidenceOnEIPP\|Gough et al., 2022]]）将 Toolkit 确立为国际 15 个证据门户中“通用策略类”的系统综述典范；EEF 配套出台实施指南并开展助教配置等区域规模化战役。[[Argument_Gough_2022_EvidenceOnEIPP\|(Gough et al., 2022, pp. 150, 154–155)]]
+> - **2018–2022 — 国际证据门户调查与[[Implementation Science|实施科学]]深化** 高夫团队（Gough & White, 2018; [[Argument_Gough_2022_EvidenceOnEIPP\|Gough et al., 2022]]）将 Toolkit 确立为国际 15 个证据门户中“通用策略类”的系统综述典范；EEF 配套出台实施指南并开展助教配置等区域[[Scaling Up|规模化]]战役。[[Argument_Gough_2022_EvidenceOnEIPP\|(Gough et al., 2022, pp. 150, 154–155)]]
 
 ---
 

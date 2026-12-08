@@ -13,7 +13,7 @@ subtype: policy
 region: china
 fact_region: "china"
 fact_kind: "policy"
-fact_related_count: 37
+fact_related_count: 38
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#dbeafe"
@@ -49,6 +49,7 @@ related_concepts:
   - "[[People-to-People Connectivity]]"
   - "[[Academic Freedom]]"
   - "[[International Education Hubs]]"
+  - "[[Scaling Up]]"
 related_theories: []
 related_methods:
   - "[[Critical Discourse Analysis]]"
@@ -72,7 +73,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-22
-updated: 2026-11-15
+updated: 2026-12-08
 ---
 
 ---
@@ -186,4 +187,4 @@ updated: 2026-11-15
 > - [[Argument_Velasco_2022_CSJ|Velasco (2022)]] — 系统梳理中国高教政策演进，剖析科研扩张与财政投入如何支撑国家教育外交与软实力战略。
 > - [[Argument_Woo_2023_HEP|Woo (2023)]] — 结合[[Critical Discourse Analysis|批判话语分析]]，揭示高水平大学在国家对外大战略中充当科技研发与软实力输出的顶层政策工具。
 > - [[Argument_Zhu_Yang_2025_HE|Zhu and Yang (2025)]] — 考察中国顶尖大学在东南亚跨境办学中展示科技卓越与工程应用能力的协同逻辑。
-> - [[Argument_Qu_2024_IJED|Qu and Dai (2024)]] — 阐明中国高等教育规模化与“双一流”战略如何为新一代国际教育枢纽（长三角海宁、大湾区、海南）奠定资源基底与主力合作阵容。
+> - [[Argument_Qu_2024_IJED|Qu and Dai (2024)]] — 阐明中国高等[[Scaling Up|教育规模化]]与“双一流”战略如何为新一代国际教育枢纽（长三角海宁、大湾区、海南）奠定资源基底与主力合作阵容。

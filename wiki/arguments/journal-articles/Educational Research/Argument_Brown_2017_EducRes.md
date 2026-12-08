@@ -40,6 +40,7 @@ related_concepts:
   - "[[Classroom Management]]"
   - "[[Grade Retention]]"
   - "[[Data Literacy]]"
+  - "[[Scaling Up]]"
   - "[[Reliability]]"
   - "[[Academic Achievement]]"
   - "[[Brainstorming]]"
@@ -93,7 +94,7 @@ title: "Argument_Brown_2017_EducRes"
 argument_key: "Argument_Brown_2017_EducRes"
 argument_display_title: "Combining the best of two worlds: A conceptual proposal for evidence-informed school improvement"
 argument_kind: "journal-article"
-argument_related_count: 55
+argument_related_count: 56
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -213,7 +214,7 @@ RITP 的行动理论涵盖教师教学轨与学校领导轨两条平行主线，
 在实践层面，如何让一线教师有效接触并利用高质量学术研究，成为 RITP 模式探索的核心议题。
 
 > [!case] 案例：英格兰[[Research Learning Communities\|研究学习共同体]]（RLC）与多校协作网络
-> 针对教师难以直接消化期刊学术论文的问题，伦敦大学学院教育学院 [[Chris Brown]] 主持开发了[[Research Learning Communities\|研究学习共同体]]（Research Learning Communities, RLC）干预模型，旨在实现研究知情实践的规模化落地。RLC 在一个学年内组织四次跨校专业工作坊（10月至次年6月），由大学研究者提供经过转译的研究成果总结、评估工具与结构化研讨协议。
+> 针对教师难以直接消化期刊学术论文的问题，伦敦大学学院教育学院 [[Chris Brown]] 主持开发了[[Research Learning Communities\|研究学习共同体]]（Research Learning Communities, RLC）干预模型，旨在实现研究知情实践的[[Scaling Up|规模化]]落地。RLC 在一个学年内组织四次跨校专业工作坊（10月至次年6月），由大学研究者提供经过转译的研究成果总结、评估工具与结构化研讨协议。
 > 结对学校派出由校领导与中层骨干组成的研习团队，经历研读实证研究、结合本校经验深化理解、共同开发教学干预方案、班级试点至全校规模化推广的完整过程。对英格兰43所小学的跟踪调查显示，RLC 显著提升了教师将学术研究与实践知识相融合的能力，促进了教学策略革新与专业自信，并帮助学校从依赖浮躁“小妙招”的浅层学习转向深入探究何种做法在何种情境下有效的学习文化（Brown, Daly, and Liou, 2016; Brown, in press; Godfrey, 2016; Sharp et al., 2006）。
 > 然而，RLC 模式在实践中同样暴露出局限：由于选题时缺乏前期严谨的校本数据诊断，部分学校往往根据政策流行风向或领导个人偏好选择“热门话题”，导致精心开发的研究方案与本校最真实的学情痛点脱节，陷入方案科学却不对症的尴尬境地（Brown, 2015b; Stoll and Brown, 2015）。
 

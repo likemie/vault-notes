@@ -12,9 +12,9 @@ subtype: program
 region: "us"
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 17
-fact_related_level: 1
-fact_related_stars: "⭐"
+fact_related_count: 21
+fact_related_level: 2
+fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
 period: "2015–至今"
 initiator_organization: "Department of Energy"
@@ -24,31 +24,36 @@ related_concepts:
   - "[[Establishing One's Will]]"
   - "[[Technology Readiness Level]]"
   - "[[Nation Branding]]"
+  - "[[Horizontal Coordination]]"
   - "[[Megascience Installations]]"
   - "[[Study Abroad]]"
   - "[[Technology Transfer]]"
+  - "[[Scaling Up]]"
   - "[[Patient Capital]]"
   - "[[Research Translation]]"
 related_facts:
   - "[[Department of Energy]]"
   - "[[Activate Fellowship]]"
+  - "[[Recommendation-Based Graduate Admission System]]"
   - "[[DARPA]]"
   - "[[National Science Foundation]]"
   - "[[SBIR and STTR Programs]]"
 related_arguments:
   - "[[Argument_NSTC_2024_MicroelectronicsResearch]]"
   - "[[Argument_Kratsios_2026_OSTP]]"
+related_persons:
+  - "[[Edmund Burke]]"
 confidence: high
 status: active
 created: 2026-10-10
-updated: 2026-11-19
+updated: 2026-12-08
 ---
 
 > [!claim] 项目定位
 > 实验室嵌入式创业计划（Lab-Embedded Entrepreneurship Program, LEEP）是由[[Department of Energy|美国能源部]]（Department of Energy, DOE）能源效率与可再生能源办公室（EERE）下属先进材料与制造技术办公室（Advanced Materials and Manufacturing Technologies Office, AMMTO）设立的旗舰级深科技（Deep Tech）成果商业化加速计划。该计划通过为极具创业潜力的科学家与工程师提供全额薪资保障、导师指导，以及直接使用国家实验室世界级科研仪器与洁净室设施的特许权限，支持早期硬科技团队跨越成果转化[[Valley of Death|死亡之谷]]。[[Argument_NSTC_2024_MicroelectronicsResearch|(NSTC, 2024, p. 45)]]
 
 > [!program-context] 项目背景
-> - **立项时间 / 周期** 2014 年底在劳伦斯伯克利国家实验室以“气旋路”（[[Activate Fellowship|Cyclotron Road]]）试点形式发起，2015 年正式启动资助，随后制度化扩展为涵盖全美四大国家实验室节点的常态化国家级转化平台。
+> - **立项时间 / 周期** 2014 年底在劳伦斯[[Edmund Burke|伯克]]利国家实验室以“气旋路”（[[Activate Fellowship|Cyclotron Road]]）试点形式发起，2015 年正式启动资助，随后制度化扩展为涵盖全美四大国家实验室节点的常态化国家级转化平台。
 > - **发起方与资助机制** 由 DOE 牵头出资设立，联合非营利组织与国家实验室共同运营，为入选创业学者提供为期两年、每年十余万美元的非稀释性个人生活薪资与科研专项验证经费。
 > - **覆盖范围与对象** 依托伯克利、阿贡、橡树岭与国家可再生能源实验室四大中枢节点，面向全美遴选在先进制程半导体、新型量子材料、储能器件及先进制造领域的早期硬科技创业学者。
 > - **核心问题导向** 针对硬科技创投初期“重资产、高门槛、长研发周期”导致私营风险投资望而却步的结构性困境，解决大学与国家实验室颠覆性科研突破因缺乏中试制造设施与商业培育而难以走向市场的难题。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, p. 43)]]
@@ -62,7 +67,7 @@ updated: 2026-11-19
 > - **项目目标** 帮助早期硬科技科研人员建立独立运营的初创企业，在两年入驻期内完成关键概念验证、样机试制与首轮外部市场融资对接。[[Argument_NSTC_2024_MicroelectronicsResearch|(NSTC, 2024, p. 45)]]
 > - **覆盖对象** 拥有前沿发明专利或原创物理原理、[[Establishing One's Will|立志]]创办硬科技企业的青年博士学者、博士后研究员及资深科研工程师。
 > - **干预措施** 提供免稀释股权的生活津贴与医疗保险；开放价值数十亿美元的国家实验室重大科研装置、超算资源与洁净室；由专业加速器网络配备商业拓展导师，开展目标市场客户发现与投资人闭门路演。
-> - **实施控制** 实行季度里程碑考核制度，评估技术成熟度（[[Technology Readiness Level|TRL]]）与商业就绪度（CRL）的协同提升，确保研发成果稳步向产品级制造标准演进。
+> - **实施控制** 实行季度里程碑考核制度，评估技术成熟度（[[Technology Readiness Level|TRL]]）与商业就绪度（CRL）的协同提升，确[[Recommendation-Based Graduate Admission System|保研]]发成果稳步向产品级制造标准演进。
 
 > [!citation-card] 能源部实验室嵌入式创业计划对微电子初创企业的支持
 > [[DARPA|国防高级研究计划局]]还利用了能源部实验室嵌入式创业计划的“气旋路”基地，专门为微电子初创企业提供创业奖学金资助。[[Argument_NSTC_2024_MicroelectronicsResearch|(NSTC, 2024, p. 46)]]
@@ -74,7 +79,7 @@ updated: 2026-11-19
 > [!dev-timeline] 项目推进历程
 > - **2014–2015 — 模式首创与气旋路先导试验期** 能源部先进制造办公室在劳伦斯伯克利国家实验室（LBNL）启动气旋路项目试点，首创“驻场创业学者”（Fellow）制度，允许发明人利用国家实验室设施试制原型，孕育了其后的 [[Activate Fellowship]] 孵化架构。
 > - **2016–2020 — 跨实验室网络化扩张期** 能源部正式确立“实验室嵌入式创业计划”（LEEP）[[Nation Branding|国家品牌]]，先后在阿贡国家实验室（ANL）设立“链式反应创新”（Chain Reaction Innovations）、橡树岭国家实验室（ORNL）设立“创新十字路口”（Innovation Crossroads），构建起覆盖中西部与东南部制造业基地的创新网络。
-> - **2021–至今 — 新节点纳入与跨部门协同深化期** 在国家可再生能源实验室（NREL）启动“西大门”（West Gate）节点；同时与[[DARPA]]等联邦国防研发机构展开跨部门联动，直接借调 LEEP 基地设立微电子硬件专项，成为美国关键核心技术产业链自主创新的制度样板。[[Argument_NSTC_2024_MicroelectronicsResearch|(NSTC, 2024, p. 46)]]
+> - **2021–至今 — 新节点纳入与[[Horizontal Coordination|跨部门协同]]深化期** 在国家可再生能源实验室（NREL）启动“西大门”（West Gate）节点；同时与[[DARPA]]等联邦国防研发机构展开跨部门联动，直接借调 LEEP 基地设立微电子硬件专项，成为美国关键核心技术产业链自主创新的制度样板。[[Argument_NSTC_2024_MicroelectronicsResearch|(NSTC, 2024, p. 46)]]
 
 ---
 
@@ -94,7 +99,7 @@ updated: 2026-11-19
 > [!indicators] 评估指标体系
 > - **投入指标** 联邦年度资助额度、国家实验室[[Big Science|大科学]]设施与机台机时利用率、商业导师配备比。
 > - **过程与依从性指标** 驻场期间原型样机研制进度、专利申请与知识产权许可达成率。
-> - **产出与结果指标** 入选企业存活率、后续获得的私营风险资本跟投总额、小企业创新研发与[[Technology Transfer|技术转移]]（[[SBIR and STTR Programs|SBIR]]/STTR）资助转化率、产品规模化试产落地率。
+> - **产出与结果指标** 入选企业存活率、后续获得的私营风险资本跟投总额、小企业创新研发与[[Technology Transfer|技术转移]]（[[SBIR and STTR Programs|SBIR]]/STTR）资助转化率、产品[[Scaling Up|规模化]]试产落地率。
 
 > [!finding-cards] 核心实证结论
 > - **资本带动放大效应显著** 统计表明，LEEP 平台投入的每 1 美元联邦研发资金，平均能够为所孵化的硬科技初创企业撬动超过数十美元的私营后续投资，充分展现了[[Patient Capital|耐心资本]]的前端引导效应。

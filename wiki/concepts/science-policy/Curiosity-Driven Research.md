@@ -11,7 +11,7 @@ aliases:
 summary: "由研究者好奇心驱动并自主设定议程的开放式探索，涉及原创知识生产、同行问责，以及教育研究和科学资助中的自主性条件。"
 type: concept
 domain: "science-policy"
-related_count: 48
+related_count: 49
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -45,6 +45,7 @@ related_concepts:
   - "[[Avatar]]"
   - "[[Research Security]]"
   - "[[Valley of Death]]"
+  - "[[Scaling Up]]"
   - "[[Translational Research]]"
   - "[[Variable]]"
   - "[[Patent Citation]]"
@@ -78,7 +79,7 @@ related_methods:
 confidence: high
 status: active
 created: 2026-10-05
-updated: 2026-11-14
+updated: 2026-12-08
 ---
 
 ---
@@ -215,7 +216,7 @@ updated: 2026-11-14
 > > - **中试导向论** 认为美国高校并不缺乏基础发现，关键瓶颈在于缺乏将 [[Technology Readiness Level|TRL]] 1–3 自由探索成果放大至 TRL 4–7 的共享中试基础设施。[[Argument_NSTC_2024_MicroelectronicsResearch|(NSTC, 2024, pp. 19–21)]]
 
 > [!critique] 外部批评
-> - **缺乏应对现实危机的敏捷性** 批评者指出，自由探索往往由于学者个人兴趣的分散性，在面对重大公共卫生紧急状态或地缘突发竞争时无法迅速形成规模化攻坚。
+> - **缺乏应对现实危机的敏捷性** 批评者指出，自由探索往往由于学者个人兴趣的分散性，在面对重大公共卫生紧急状态或地缘突发竞争时无法迅速形成[[Scaling Up|规模化]]攻坚。
 
 > [!warning] 适用局限
 > 自由探索型研究高度依赖稳定的长效经费环境与宽容失败的评价机制，在财政紧缩或即时地缘对抗情境下其生存空间极易受到剧烈压缩。

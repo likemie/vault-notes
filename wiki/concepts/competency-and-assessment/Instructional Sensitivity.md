@@ -7,7 +7,7 @@ aliases:
 summary: "测评工具或结果指标对实际课程与课堂教学实施差异产生响应的程度，是元分析与因果评估中跨测验比较效应量时决定测量有效性的关键调节属性。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 10
+related_count: 18
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -18,19 +18,27 @@ tags:
   - effect-size
   - research-methodology
 related_concepts:
-  - "[[Academic Achievement]]"
-  - "[[Construct Validity]]"
-  - "[[Reliability]]"
   - "[[Heterogeneity]]"
+  - "[[Variable]]"
+  - "[[Reliability]]"
+  - "[[Construct Validity]]"
+  - "[[Academic Achievement]]"
+  - "[[Interaction Effect]]"
   - "[[Formative Assessment]]"
+  - "[[Causality]]"
+  - "[[Achievement and Aptitude Tests]]"
 related_theories: []
 related_methods:
   - "[[Meta-analysis]]"
   - "[[Effect Size]]"
+  - "[[Internal Consistency]]"
+  - "[[Meta-regression]]"
 related_instruments: []
 related_persons:
-  - "[[Dylan Wiliam]]"
   - "[[John Hattie]]"
+  - "[[Alexander Hamilton]]"
+  - "[[Arran Hamilton]]"
+  - "[[Dylan Wiliam]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Hattie_Hamilton_2020_Corwin]]"
@@ -47,8 +55,8 @@ updated: 2026-12-08
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 测验分数随真实课堂教学与课程实施差异而发生系统性变化的灵敏程度。
-> - **用途** 解释为何同一种教学干预在不同测验口径下产出悬殊效应量，并在元分析跨研究比较与亚组检验中作为调节变量加以控制。
-> - **边界** 教学敏感性描述测验对特定教学干预的响应梯度，有别于测验本身的内部一致性[[Reliability|信度]]或一般意义上的[[Construct Validity|构念效度]]。
+> - **用途** 解释为何同一种教学干预在不同测验口径下产出悬殊效应量，并在元分析跨研究比较与亚组检验中作为调节[[Variable|变量]]加以控制。
+> - **边界** 教学敏感性描述测验对特定教学干预的响应梯度，有别于测验本身的[[Internal Consistency|内部一致性]][[Reliability|信度]]或一般意义上的[[Construct Validity|构念效度]]。
 
 > [!citation-card|notitle] 测评对教学实施的距离敏感性
 > 不同结果测量对教学的敏感性并不相等（Popham, 2007）。在元分析中控制对教学的敏感性能够显著提升结论解释的适切性；Ruiz-Primo、Shavelson、Hamilton 与 Klein（2002）依据测评与课程实施之间的距离提出了五级分类体系。[[Argument_Hattie_Hamilton_2020_Corwin|(Hattie & Hamilton, 2020b, Appendix, p. 9)]]
@@ -72,18 +80,18 @@ updated: 2026-12-08
 ---
 
 > [!concept-proposition] 命题一｜测评教学敏感性差异直接约束[[Meta-analysis|元分析]]效应量的跨研究可比性
-> **测验敏感度调节效应** 若忽视底层研究结果测评在教学敏感性上的层级差异，元分析汇总与跨干预横向比较极易将测验贴近度误判为干预自身效力。
+> **测验敏感度[[Interaction Effect|调节效应]]** 若忽视底层研究结果测评在教学敏感性上的层级差异，元分析汇总与跨干预横向比较极易将测验贴近度误判为干预自身效力。
 
-> [!claim] Hattie, J., & Hamilton, A.
-> **将教学敏感性纳入元分析调节变量** [[John Hattie|约翰·哈蒂]]与阿兰·汉密尔顿指出，结果测验对教学的敏感性不均是解读元分析实践意涵时的主要制约；若元分析在编码阶段系统纳入 Ruiz-Primo 等人的五级课程距离分类作为调节变量，将能大幅提高对效应量变异的解释精度（[[Argument_Hattie_Hamilton_2020_Corwin|Hattie & Hamilton, 2020b, Appendix, p. 9]]）。
+> [!claim] [[John Hattie|Hattie, J.]], & [[Alexander Hamilton|Hamilton, A.]]
+> **将教学敏感性纳入元分析调节变量** [[John Hattie|约翰·哈蒂]]与[[Arran Hamilton|阿兰·汉密尔顿]]指出，结果测验对教学的敏感性不均是解读元分析实践意涵时的主要制约；若元分析在编码阶段系统纳入 Ruiz-Primo 等人的五级课程距离分类作为调节变量，将能大幅提高对效应量变异的解释精度（[[Argument_Hattie_Hamilton_2020_Corwin|Hattie & Hamilton, 2020b, Appendix, p. 9]]）。
 
-> [!claim] Wiliam, D.
-> **跨研究比较的同质敏感度前提** [[Dylan Wiliam|迪伦·威利厄姆]]在反思《黑箱之内》（*Inside the Black Box*）[[Formative Assessment|形成性评价]]效应量估计时指出，只有当所比较的实验在持续时长、受试群体以及结果测评对教学效果的敏感性上保持相近时，[[Effect Size|效应量]]之间的横向比较才具备解释合理性（Didau, 2014，引自 [[Argument_Hattie_Hamilton_2020_Corwin|Hattie & Hamilton, 2020b, Appendix, p. 10]]）。
+> [!claim] [[Dylan Wiliam|Wiliam, D.]]
+> **跨研究比较的同质敏感度前提** 迪伦·威利厄姆在反思《黑箱之内》（*Inside the Black Box*）[[Formative Assessment|形成性评价]]效应量估计时指出，只有当所比较的实验在持续时长、受试群体以及结果测评对教学效果的敏感性上保持相近时，[[Effect Size|效应量]]之间的横向比较才具备解释合理性（Didau, 2014，引自 [[Argument_Hattie_Hamilton_2020_Corwin|Hattie & Hamilton, 2020b, Appendix, p. 10]]）。
 
 ---
 
 > [!warning|limits] 适用局限
-> 多数一阶研究与元分析报告未按课程实施距离对测验工具进行标准化编码，使事后元回归控制受限；此外，若仅采用“一英里宽、一英寸深”的短时窄化测验（如 40 至 120 分钟阅读与算术测验）比较不同学段，会将测评敏感度差异误读为学龄对效应量的调节作用（[[Argument_Hattie_Hamilton_2020_Corwin|Hattie & Hamilton, 2020b, Appendix, pp. 7, 9]]）。
+> 多数一阶研究与元分析报告未按课程实施距离对测验工具进行标准化编码，使事后[[Meta-regression|元回归]]控制受限；此外，若仅采用“一英里宽、一英寸深”的短时窄化测验（如 40 至 120 分钟阅读与算术测验）比较不同学段，会将测评敏感度差异误读为学龄对效应量的调节作用（[[Argument_Hattie_Hamilton_2020_Corwin|Hattie & Hamilton, 2020b, Appendix, pp. 7, 9]]）。
 
 ---
 
@@ -93,9 +101,9 @@ updated: 2026-12-08
 > |:-----|:-----|:-----|
 > | [[Meta-analysis]] | 方法 | 教学敏感性是元分析编码与异质性调节分析中应重点控制的测验特征。 |
 > | [[Effect Size]] | 方法 | 同一干预在不同教学敏感度测验上会产出幅度差异显著的效应量。 |
-> | [[Construct Validity]] | 概念 | 与构念效度共同构成教育测评工具在因果推断中的核心质量维度。 |
+> | [[Construct Validity]] | 概念 | 与构念效度共同构成教育测评工具在[[Causality\|因果推断]]中的核心质量维度。 |
 > | [[Reliability]] | 概念 | 与信度各自独立刻画测验属性，高信度标准化统考仍可能呈低教学敏感性。 |
-> | [[Academic Achievement]] | 概念 | 极远端标准化成就测验通常代表学业成就元分析中敏感性较低的一端。 |
+> | [[Academic Achievement]] | 概念 | 极远端标准化[[Achievement and Aptitude Tests\|成就测验]]通常代表学业成就元分析中敏感性较低的一端。 |
 > | [[Dylan Wiliam]] | 人物 | 明确以结果测评教学敏感性相近作为跨实验比较效应量的前提条件。 |
 
 ---

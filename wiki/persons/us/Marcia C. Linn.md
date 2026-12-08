@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: "us"
 person_region: "us"
-person_related_count: 26
+person_related_count: 27
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -38,6 +38,7 @@ related_concepts:
   - "[[Business as Usual]]"
   - "[[Instructional Design]]"
   - "[[Paradigm]]"
+  - "[[Scaling Up]]"
   - "[[Formative Assessment]]"
   - "[[Artificial Intelligence in Education]]"
   - "[[Computer Simulation]]"
@@ -59,7 +60,7 @@ related_persons:
 confidence: high
 status: active
 created: 2026-09-21
-updated: 2026-12-06
+updated: 2026-12-08
 ---
 
 ---
@@ -109,7 +110,7 @@ updated: 2026-12-06
 
 > [!influence-path] 影响路径
 > - **理论体系建构** 创立的“[[Knowledge Integration\|知识整合]]”（Knowledge Integration）理论成为当代国际学习科学中最具影响力的科学[[Instructional Design|教学设计]][[Paradigm\|范式]]之一。
-> - **规模化实践创新** 历时二十余年研发的开源 WISE 平台直接服务于全球数十万师生，成为 [[National Science Foundation\|NSF]] 资助教育科研向常态课堂转化的国家级标杆。
+> - **[[Scaling Up|规模化]]实践创新** 历时二十余年研发的开源 WISE 平台直接服务于全球数十万师生，成为 [[National Science Foundation\|NSF]] 资助教育科研向常态课堂转化的国家级标杆。
 > - **技术前沿开拓** 率先将自然语言处理与机器学习算法应用于课堂开放式科学论述的自动化[[Formative Assessment\|形成性评价]]，开创了[[Artificial Intelligence in Education|教育人工智能]]（AIED）在科学教育领域的先驱实践。
 
 ---

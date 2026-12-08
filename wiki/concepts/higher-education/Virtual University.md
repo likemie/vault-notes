@@ -8,7 +8,7 @@ aliases:
 summary: "指依托现代信息通信技术开展纯线上或混合式高等教育教学、跨国学位授予与课程特许经营的高等教育机构形态，它打破了实体校园的地理边界，但同时也引发了学术商品化、文凭去脉络化以及大学公共民主职能流失的深刻危机。"
 type: concept
 domain: "higher-education"
-related_count: 24
+related_count: 28
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -25,10 +25,13 @@ related_concepts:
   - "[[Massive Open Online Courses]]"
   - "[[Transnational Education]]"
   - "[[Research Universities]]"
+  - "[[Scaling Up]]"
   - "[[Lifelong Learning]]"
   - "[[Paradigm]]"
   - "[[Knowledge Production]]"
   - "[[Time-Space Compression]]"
+  - "[[Educational Diplomacy]]"
+  - "[[Soft Power]]"
   - "[[Champ]]"
   - "[[Alienation]]"
   - "[[Online Education]]"
@@ -46,6 +49,7 @@ related_persons:
 related_facts:
   - "[[GATS and Trade in Education Services]]"
   - "[[Higher Education Act of 1965]]"
+  - "[[ASEAN]]"
   - "[[World Trade Organization]]"
 related_arguments:
   - "[[Argument_Arnove_2009_WorldSystems]]"
@@ -53,7 +57,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-09-29
-updated: 2026-11-19
+updated: 2026-12-08
 ---
 
 ---
@@ -81,7 +85,7 @@ updated: 2026-11-19
 > | 维度 | 虚拟大学（Virtual University） | 传统实体[[Research Universities\|研究型大学]]（Campus University） | 国家开放大学（Open University） |
 > |---|---|---|---|
 > | **空间与载体** | 纯数字化网络空间、跨国特许经营服务器 | 实体校园、物理实验室、教室与图书馆 | 区域学习中心网络配合广播电视与网络媒介 |
-> | **首要组织逻辑** | 跨国教育服务交付、规模化收益与资本积累 | 知识发现、通识陶冶、专业训练与公共服务 | 补偿性大众高等教育普及与[[Lifelong Learning\|终身学习]]福利 |
+> | **首要组织逻辑** | 跨国教育服务交付、[[Scaling Up\|规模化]]收益与资本积累 | 知识发现、通识陶冶、专业训练与公共服务 | 补偿性大众高等教育普及与[[Lifelong Learning\|终身学习]]福利 |
 > | **文凭与主权关系** | 跨境直销文凭，易脱离受援国主权监管 | 受民族国家法律法规、办学资质与拨款严格规制 | 国家主导设立的公共正规教育补偿渠道 |
 
 ---
@@ -113,7 +117,7 @@ updated: 2026-11-19
 > **跨国教育特许经营的不平等交换** 虚拟大学作为[[Time-Space Compression|时空压缩]]的极端产物，实质上复制了中心国家对边缘国家的文化与经济依附关系；中心大都市大学凭借品牌特许跨国吸纳高额学费，而受援国学生所获得的文凭往往与本土产业发展需求脱节，沦为全球教育不平等交换的新形式。[[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, p. 112)]]
 
 > [!claim] [[Argument_Dang_2017_ORE|Dang (2017)]]
-> **区域教育外交与网络大学辐射** 在东亚次区域合作框架下，虚拟大学不仅充当跨国资本与教育服务的载体，也是国家实施教育外交的战略机制。韩国牵头设立东盟—韩国网络大学（ASEAN-Korea Cyber University），依托自身信息技术基建与数字教育服务优势向东南亚输出数字高教资源，通过拓展区域教育市场和培育中下层青年群体的文化亲和力，服务于国家的软实力与区域地缘战略目标。[[Argument_Dang_2017_ORE|(Dang, 2017, p. 12)]]
+> **区域[[Educational Diplomacy|教育外交]]与网络大学辐射** 在东亚次区域合作框架下，虚拟大学不仅充当跨国资本与教育服务的载体，也是国家实施教育外交的战略机制。韩国牵头设立[[ASEAN|东盟]]—韩国网络大学（ASEAN-Korea Cyber University），依托自身信息技术基建与数字教育服务优势向东南亚输出数字高教资源，通过拓展区域教育市场和培育中下层青年群体的文化亲和力，服务于国家的[[Soft Power|软实力]]与区域地缘战略目标。[[Argument_Dang_2017_ORE|(Dang, 2017, p. 12)]]
 
 ---
 

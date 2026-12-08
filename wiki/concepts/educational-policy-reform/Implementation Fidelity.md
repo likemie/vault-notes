@@ -8,7 +8,7 @@ aliases:
 summary: "教育干预在真实学校中是否按设计要求、足够强度和质量被执行的程度，是打开因果机制黑箱并区分实施失败与理论无效的核心中介"
 type: concept
 domain: "educational-policy-reform"
-related_count: 64
+related_count: 66
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -40,9 +40,11 @@ related_concepts:
   - "[[Chain of Evidence]]"
   - "[[Technology Infusion]]"
   - "[[Visible Learning]]"
+  - "[[Scaling Up]]"
   - "[[Fade-out Effect]]"
   - "[[Philosophy in Schools]]"
   - "[[Teacher Professional Agency]]"
+  - "[[Implementation Science]]"
   - "[[Paradigm]]"
   - "[[Heterogeneity]]"
   - "[[Grandes Ecoles]]"
@@ -183,7 +185,7 @@ updated: 2026-12-08
 
 ---
 
-> [!concept-proposition] 命题二｜干预规模化扩张极易因多层级培训稀释导致实施保真度断崖式崩溃
+> [!concept-proposition] 命题二｜干预[[Scaling Up|规模化]]扩张极易因多层级培训稀释导致实施保真度断崖式崩溃
 > **规模化外推的脆弱性** 围绕干预从小规模实验走向全系统推广时的[[Fade-out Effect\|效应衰减]]现象，研究者揭示了盲目扩大[[Sample Size Determination\|样本量]]与维持高保真度之间不可避免的组织冲突。
 
 > [!claim] Kitmitto, E. et al.
@@ -227,7 +229,7 @@ updated: 2026-12-08
 ---
 
 > [!dev-timeline] 实施保真度的理论与规程演变
-> - **2008 — 实施科学实证元分析与评估指南发布** Durlak and DuPre (2008) 在 *American Journal of Community Psychology* 发表系统元分析，确立了实施质量对预防性与青年干预成效的显著决定作用；同年英国医学研究理事会（Craig et al., 2008）发布复杂干预评估指南，正式确立[[Implementation and Process Evaluation\|过程评估]]在打开因果黑箱中的法定地位。
+> - **2008 — [[Implementation Science|实施科学]]实证元分析与评估指南发布** Durlak and DuPre (2008) 在 *American Journal of Community Psychology* 发表系统元分析，确立了实施质量对预防性与青年干预成效的显著决定作用；同年英国医学研究理事会（Craig et al., 2008）发布复杂干预评估指南，正式确立[[Implementation and Process Evaluation\|过程评估]]在打开因果黑箱中的法定地位。
 > - **2014 — [[TIDieR]] 国际规范建立** Hoffmann 等学者（2014）在《英国医学杂志》（BMJ）联合发布干预描述与复制模板（TIDieR），为社会科学与医学干预如何标准化拆解活性成分与保真度界限提供了行业标尺。
 > - **2016 — 早期黑箱教育试验反思** Connolly et al. (2018) 调查揭示历史试验中过程评估覆盖率仅为 38%；Morris et al. (2016) 针对 [[Education Endowment Foundation\|EEF]] 早期大量零结果试验提出严肃反思，推动英美教育评估机构系统性引入过程评估工具。
 > - **2019 — EEF 制度化《实施与过程评估指南》** EEF 委托曼彻斯特大学（Humphrey et al., 2016）并正式发布官方 IPE 评估指引（EEF, 2019b），将 TIDieR 规程、对照组常态活动调查与依从者因果效应（[[Complier Average Causal Effect\|CACE]]）列为标准操作规程。

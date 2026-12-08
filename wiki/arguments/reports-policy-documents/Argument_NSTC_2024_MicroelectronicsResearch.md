@@ -31,6 +31,7 @@ related_concepts:
   - "[[Technology Readiness Level]]"
   - "[[Valley of Death]]"
   - "[[Securitization of Technology]]"
+  - "[[Horizontal Coordination]]"
   - "[[Process Design Kit]]"
   - "[[Document]]"
   - "[[Assemblage]]"
@@ -43,6 +44,7 @@ related_concepts:
   - "[[Digital Twin in Manufacturing]]"
   - "[[Megascience Installations]]"
   - "[[Multi-Project Wafer]]"
+  - "[[Scaling Up]]"
   - "[[Apprenticeship]]"
   - "[[Informal Science Learning]]"
   - "[[Public-Private Partnership]]"
@@ -55,7 +57,8 @@ related_theories:
 related_methods:
   - "[[Analytic Framework]]"
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Edmund Burke]]"
 related_facts:
   - "[[National Strategy on Microelectronics Research]]"
   - "[[National Science and Technology Council]]"
@@ -93,14 +96,14 @@ sources:
 part_of:
 status: active
 created: 2026-10-10
-updated: 2026-10-29
+updated: 2026-12-08
 subtype: report
 publication_type: report
 title: "Argument_NSTC_2024_MicroelectronicsResearch"
 argument_key: "Argument_NSTC_2024_MicroelectronicsResearch"
 argument_display_title: "National strategy on microelectronics research (as amended April 2025)"
 argument_kind: "report"
-argument_related_count: 62
+argument_related_count: 65
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -132,7 +135,7 @@ publisher: "Executive Office of the President of the United States"
 > | **[[Securitization of Technology\|技术安全化与国家安全战略]]**<br>[[Securitization of Technology]] | 阐述将微电子硬件确立为主权安全底座的内在逻辑，论证硬件完整性、防篡改与供应链韧性对现代国家安全的关键作用。 |
 
 > [!warrant]- 理论如何支撑论证
-> 现代产业政策与创新[[Ecological Systems Theory|生态系统理论]]为战略提出的全政府跨部门协同机制与共性中试基础设施建设提供了[[Analytic Framework|分析框架]]。先进芯片制造具有极高的研发强度，单次流片验证成本高达数千万美元，普通市场机制无法自发解决大学实验室前沿突破与工业量产之间的技术断层。通过引入转化研究模型与技术安全化视角，战略将国家支持重点精准放置在物理中试试验线、云端芯片设计工具、全生命周期[[Hardware Security|硬件安全]]验证与多层次工程人才培养上，进而建立起从科学原理到实体制造的顺畅转化通道。（pp. 1–3, 8–13, 20–28, 38–48）
+> 现代产业政策与创新[[Ecological Systems Theory|生态系统理论]]为战略提出的全政府[[Horizontal Coordination|跨部门协同]]机制与共性中试基础设施建设提供了[[Analytic Framework|分析框架]]。先进芯片制造具有极高的研发强度，单次流片验证成本高达数千万美元，普通市场机制无法自发解决大学实验室前沿突破与工业量产之间的技术断层。通过引入转化研究模型与技术安全化视角，战略将国家支持重点精准放置在物理中试试验线、云端芯片设计工具、全生命周期[[Hardware Security|硬件安全]]验证与多层次工程人才培养上，进而建立起从科学原理到实体制造的顺畅转化通道。（pp. 1–3, 8–13, 20–28, 38–48）
 
 ---
 
@@ -259,7 +262,7 @@ publisher: "Executive Office of the President of the United States"
 
 > [!sub-claim] 2. 国家半导体技术中心与先进封装计划弥合商业量产前的工艺匹配差距
 
-打通从原理验证样机到商业规模化生产的中间工程环节。
+打通从原理验证样机到商业[[Scaling Up|规模化]]生产的中间工程环节。
 
 > [!case] 极紫外光刻（EUV）四十年中试研发历程
 > 先进半导体制造技术的商业化通常需要漫长的研发与验证。普通科学突破从论文发表到走向量产通常需要 10 至 15 年，而涉及极端制造装备的突破耗时更久。以支撑当前 3 纳米芯片量产的极紫外光刻（EUV）技术为例，从最初的基础物理概念提出和实验室光源试验，到解决光源功率衰减、多层反射镜缺陷与高灵敏度光刻胶等一系列复杂工程难题并在商业晶圆厂中普及，前后历经了 40 余年。这一历史过程说明，必须依靠国家级共性中试设施提供长期稳定的资金与实验环境，颠覆性硬件技术才能跨越产业化前的中试鸿沟。（p. 38）
@@ -283,7 +286,7 @@ publisher: "Executive Office of the President of the United States"
 > - **非学位技能认证与快速实训（Non-Degree Pathways, 3.3）** 依托国家科学基金会[[Advanced Technological Education|先进技术教育计划]]（Advanced Technological Education, ATE），联合社区学院与行业工会，推行短期技能认证、洁净室实操培训与学徒制，帮助退役军人与转岗工人进入芯片制造生产线。（pp. 33, 35–36）
 > - **高层次科研与工程人才培养（Research Capacity, 3.4）** 设立微电子专项研究生与博士后奖学金，支持跨学科联合培养，并在国家实验室与[[Pilot Scale Platform|中试基地]]中提供真实的工程实践环境。（pp. 36–37）
 
-> [!case] 宾州州立大学与加州大学伯克利分校非学位技能实训方案
+> [!case] 宾州州立大学与加州大学[[Edmund Burke|伯克]]利分校非学位技能实训方案
 > 宾夕法尼亚州立大学纳米技术教育中心推行的微电子与纳米制造证书（MNCP）项目，为全美数十所社区学院学生与退役军人提供集中的洁净室实操培训。在加州大学伯克利分校，退役军人学员在单学期密集训练中直接学习操作光刻机台与真空刻蚀设备，考核合格后直接入职半导体制造企业担任设备维护主管与资深技师，形成了快速缓解制造业技术工人短缺的实用模式。（p. 33）
 
 > [!case] 全美非正式科学教育网络（NISE Network）科普实践

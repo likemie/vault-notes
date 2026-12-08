@@ -11,7 +11,7 @@ aliases:
 summary: "基于大学研究项目产生的知识产权而创建的初创企业，区别于学生宿舍创业，面临 IP 所有权约束、风险融资缺口和技术就绪度不足等结构性挑战"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 8
+related_count: 9
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -26,6 +26,7 @@ related_concepts:
   - "[[Sponsored Research Agreement]]"
   - "[[Performance Indicators]]"
   - "[[Corporate Venture Capital]]"
+  - "[[Scaling Up]]"
   - "[[Technology Readiness Level]]"
   - "[[Entrepreneur in Residence]]"
 related_theories: []
@@ -37,7 +38,7 @@ related_arguments: []
 confidence: medium
 status: draft
 created: 2026-05-29
-updated: 2026-10-30
+updated: 2026-12-08
 ---
 
 > [!info] 定义
@@ -57,7 +58,7 @@ updated: 2026-10-30
 
 > [!warning] 风险融资缺口
 > 大学衍生企业面临显著的风险融资缺口（pp.144-146）：
-> - **[[Corporate Venture Capital\|企业风投]]（CVC）偏好后期阶段** 企业风投基金通常同时应用战略和财务标准进行投资决策，只投资于拥有合适团队和市场策略、能帮助初创企业规模化发展的项目，而非仅能推进到下一个早期开发里程碑的项目（p.145）
+> - **[[Corporate Venture Capital\|企业风投]]（CVC）偏好后期阶段** 企业风投基金通常同时应用战略和财务标准进行投资决策，只投资于拥有合适团队和市场策略、能帮助初创企业[[Scaling Up|规模化]]发展的项目，而非仅能推进到下一个早期开发里程碑的项目（p.145）
 > - **传统风投要求成熟团队** 风投基金偏好经验丰富的团队、已验证的技术和巨大的市场机会。至少 75% 的风投投资会失败（Pullman, 2023），因此投资者需要足够的回报潜力来证明风险是合理的（pp.145-146）
 > - **天使投资人的局限性** 天使投资人通常兼职投资、不主动寻找交易、只在本地区域投资，使得在正确的时间找到匹配的投资人很困难（p.146）
 

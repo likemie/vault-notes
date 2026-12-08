@@ -22,6 +22,7 @@ related_concepts:
   - "[[Industry Affiliate Program]]"
   - "[[University-Based Research Center]]"
   - "[[Innovation Hub]]"
+  - "[[Scaling Up]]"
   - "[[Learning Analytics]]"
   - "[[Artificial Intelligence in Education]]"
   - "[[Master Agreement]]"
@@ -39,10 +40,12 @@ related_concepts:
   - "[[Necessary and Sufficient Conditions]]"
 related_theories: []
 related_methods:
+  - "[[Analytic Framework]]"
   - "[[Case Study]]"
 related_persons: []
 related_facts:
   - "[[University Industry Demonstration Partnership]]"
+  - "[[McKinsey & Company]]"
   - "[[Advanced Manufacturing Research Centre]]"
   - "[[National Science Foundation]]"
   - "[[Engineering Research Centers]]"
@@ -57,14 +60,14 @@ sources:
 part_of: "[[Argument_Hall(Ed.)_2025_Springer]]"
 status: draft
 created: 2026-05-28
-updated: 2026-12-06
+updated: 2026-12-08
 subtype: book-chapter
 publication_type: book
 title: "Argument_Hoffman_2025_UI_Alliances_Consortia"
 argument_key: "Argument_Hoffman_2025_UI_Alliances_Consortia"
 argument_display_title: "University-Industry Alliances and Consortia"
 argument_kind: "book"
-argument_related_count: 33
+argument_related_count: 36
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#ede9fe"
@@ -83,10 +86,10 @@ citation_aliases:
 ---
 
 > [!abstract] 理论框架
-> Hoffman、Radasch 与 Thorsell 均来自[[University-Industry Collaboration\|产学合作]]管理一线：Hoffman 在波音任职 36 年，曾任知识产权管理副总裁；Radasch 有 40 年航空航天产业技术合作经验；Thorsell 在 [[University Industry Demonstration Partnership\|UIDP]] 从事跨部门创新合作。该分析框架从实践经验中归纳，区别于理论演绎。
+> Hoffman、Radasch 与 Thorsell 均来自[[University-Industry Collaboration\|产学合作]]管理一线：Hoffman 在波音任职 36 年，曾任知识产权管理副总裁；Radasch 有 40 年航空航天产业技术合作经验；Thorsell 在 [[University Industry Demonstration Partnership\|UIDP]] 从事跨部门创新合作。该[[Analytic Framework|分析框架]]从实践经验中归纳，区别于理论演绎。
 >
 > - **[[University-Industry Collaboration]]** — 在该总概念下区分出两种组织形态：联盟（alliance）是双边综合伙伴关系，涵盖赞助研究、人才培养、设施共享等多重互动；联合体（consortium）则是多所大学与多家企业共同投入资源支持共同利益(pp.103–104)
-> - **McKinsey 7S 框架(Peters & Waterman, 1984)**— 从战略、结构、系统、共享价值观、技能、风格、人员七个维度理解组织有效性。[[Advanced Manufacturing Research Centre\|AMRC]] 案例的分析暗中运用了这套框架，尤其是"共享价值观"（成员对[[Precompetitive Research\|前竞争研究]]的共识）和"人员"（领导选择和[[Boundary Spanner\|关系经理]]）(p.108)
+> - **[[McKinsey & Company|McKinsey]] 7S 框架(Peters & Waterman, 1984)**— 从战略、结构、系统、共享价值观、技能、风格、人员七个维度理解组织有效性。[[Advanced Manufacturing Research Centre\|AMRC]] 案例的分析暗中运用了这套框架，尤其是"共享价值观"（成员对[[Precompetitive Research\|前竞争研究]]的共识）和"人员"（领导选择和[[Boundary Spanner\|关系经理]]）(p.108)
 > - **Partnernomics 原则**(2022)— 强调高管层支持、清晰目标和适当资源，与所归纳的三个成功要素（价值主张、关系经理、法律协议）形成实践层面的相互印证
 
 ---
@@ -103,7 +106,7 @@ citation_aliases:
 > [!example] 核心论证
 > 论证可以拆解为"一层区分 → 四个模式 → 一个案例 → 九条教训"的逻辑链。先界定联盟和联合体是什么以及它们需要什么基本条件；再按组织化程度从低到高排列四种可选模式；然后用 [[Advanced Manufacturing Research Centre\|AMRC]] 的二十年发展检验这些模式在实践中的可行性；最后从 AMRC 的全球复制经验中归纳出可迁移的操作原则。
 >
-> ### 第一层：联盟与联合体的区分——规模化带来的管理逻辑变化
+> ### 第一层：联盟与联合体的区分——[[Scaling Up|规模化]]带来的管理逻辑变化
 >
 > 这是论证的"地基"——如果不先理清"管一个项目"和"管一个联盟"之间的根本区别，后续四种模式的讨论就没有参照系。
 >

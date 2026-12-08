@@ -8,7 +8,7 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 12
+fact_related_count: 15
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
@@ -24,10 +24,13 @@ tags:
 related_concepts:
   - "[[Document]]"
   - "[[Socioeconomic Status]]"
+  - "[[Scaling Up]]"
   - "[[Curriculum Coherence]]"
   - "[[Higher-Order Thinking Skills]]"
+  - "[[Curriculum Alignment]]"
   - "[[Academic Achievement]]"
   - "[[Instructional Core]]"
+  - "[[Multi-Grade Classes]]"
   - "[[Professional Accountability]]"
   - "[[Paradigm]]"
   - "[[System-Wide Improvement]]"
@@ -43,7 +46,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-11
-updated: 2026-11-11
+updated: 2026-12-08
 ---
 
 ---
@@ -66,7 +69,7 @@ updated: 2026-11-11
 >   - **1996** 建立基于课程标准的学区形成性学业进度定期评估系统。
 >   - **2002** 荣获首届博德城市教育奖（Broad Prize for Urban Education），确立全国声誉。
 >
-> - **2002–2020 — 教学规模化深耕与协作文化成熟**
+> - **2002–2020 — 教学[[Scaling Up|规模化]]深耕与协作文化成熟**
 >
 >   总监斯坦豪瑟延续前任战略路线，进一步推进学区各年级课程连贯性（[[Curriculum Coherence]]），构建扎根课堂的学科教练支持体系，将数据诊断转化为非惩罚性的专业反馈。[[Argument_Barrenechea_2023_JEC|(Barrenechea et al., 2023, pp. 492, 493)]]
 >
@@ -88,7 +91,7 @@ updated: 2026-11-11
 > [!pathways] 业务运行机制
 > - **长周期战略定力** 无论外部政党轮替或教育思潮如何更迭，学区始终坚守少而精的核心学术指标，杜绝频繁变更改革口号造成的组织折腾。[[Argument_Barrenechea_2023_JEC|(Barrenechea et al., 2023, p. 490)]]
 > - **支持性数据治理中枢** 将数据监测严格定位为专业诊断工具而非惩戒工具。当某所学校数据下滑时，学区派遣教研专家进驻提供专项支持，而非公开谴责或惩戒校长。[[Argument_Barrenechea_2023_JEC|(Barrenechea et al., 2023, pp. 492, 493)]]
-> - **全系统课程一致性** 依托统一且连贯的课程指南与教材，确保转学生跨校流动时无缝衔接，为薄弱学校提供兜底性的教学内容保障。
+> - **全系统[[Curriculum Alignment|课程一致性]]** 依托统一且连贯的课程指南与教材，确保转学生跨校流动时无缝衔接，为薄弱学校提供兜底性的教学内容保障。
 
 ---
 
@@ -108,7 +111,7 @@ updated: 2026-11-11
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
 > | [[Instructional Core]] | Concept | 长滩学区一切专业支持与行政资源投入所聚焦的课堂教学核心。 |
-> | [[Curriculum Coherence]] | Concept | 长滩学区实现跨校跨年级教学无缝衔接的核心制度支柱。 |
+> | [[Curriculum Coherence]] | Concept | 长滩学区实现跨校[[Multi-Grade Classes\|跨年级教学]]无缝衔接的核心制度支柱。 |
 > | [[Professional Accountability]] | Concept | 该学区推行的非惩戒、以能力建设为导向的支持性问责[[Paradigm\|范式]]。 |
 > | [[Blueprint for Student Success]] | Fact | 呈现鲜明反差对照的加州城市学区激进顶层改革案例。 |
 > | [[New York City Community School District 2]] | Fact | 共同被[[System-Wide Improvement\|全系统改进]]综述列为美国城市学区提质代表案例。 |

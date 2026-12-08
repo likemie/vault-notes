@@ -12,7 +12,7 @@ subtype: program
 region: "us"
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 12
+fact_related_count: 14
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -22,10 +22,12 @@ related_concepts:
   - "[[Technology Transfer]]"
   - "[[Non-dilutive Funding]]"
   - "[[Valley of Death]]"
+  - "[[Scaling Up]]"
   - "[[Counterpart Funds]]"
   - "[[Technology Readiness Level]]"
   - "[[Research Translation]]"
   - "[[Patient Capital]]"
+  - "[[Horizontal Coordination]]"
 related_facts:
   - "[[SBIR and STTR Programs]]"
   - "[[Department of Defense]]"
@@ -36,7 +38,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-10
-updated: 2026-11-19
+updated: 2026-12-08
 ---
 
 > [!claim] 项目定位
@@ -46,7 +48,7 @@ updated: 2026-11-19
 > - **立项时间 / 周期** 2018 年作为美国空军“敏捷采办”（Agile Acquisition）改革举措正式启动试点，2020 年伴随 AFWERX 体系重构全面制度化，作为空军常态化商业投资工具持续运转。
 > - **发起方与资助机制** 由美国空军部（Department of the Air Force）牵头主导，依托国会授权的 SBIR/STTR 研发预算，联合私营风险投资基金与空军各主要司令部（MAJCOMs）采办项目办公室协同出资。
 > - **覆盖范围与对象** 重点覆盖在微电子硬件、人工智能算法、自主无人系统、先进航空推进及太空技术领域具备重大军民双用潜力的非传统国防承包商与早期高科技初创企业。
-> - **核心问题导向** 扭转传统国防研发采购周期动辄长达数年导致前沿科技公司因现金流枯竭而破产的弊端，破解军工科研资助与商业规模化应用严重脱节的体制障碍。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, p. 42)]]
+> - **核心问题导向** 扭转传统国防研发采购周期动辄长达数年导致前沿科技公司因现金流枯竭而破产的弊端，破解军工科研资助与商业[[Scaling Up|规模化]]应用严重脱节的体制障碍。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, p. 42)]]
 
 ---
 
@@ -81,7 +83,7 @@ updated: 2026-11-19
 
 > [!pathways] 实施路径与管理
 > - **纵向传导与支持** 构建从一阶段（Phase I，概念验证）到二阶段（Phase II，原型试制）再到 TACFI/STRATFI（过渡匹配）的三级进阶通道。
-> - **横向跨部门协同** 与美国国防部创新协同办公室（DIU）、海军 NavalX、陆军应用实验室（AAL）共享项目清单与风险评估数据库，形成全军联动的投资生态。
+> - **横向[[Horizontal Coordination|跨部门协同]]** 与美国国防部创新协同办公室（DIU）、海军 NavalX、陆军应用实验室（AAL）共享项目清单与风险评估数据库，形成全军联动的投资生态。
 > - **动态反馈与调整** 针对国防领域芯片制造中试周期长的问题，适度延长战略融资执行周期，并配套商业知识产权保护与安全审查绿色通道。
 
 ---

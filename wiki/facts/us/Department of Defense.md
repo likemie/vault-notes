@@ -13,7 +13,7 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 32
+fact_related_count: 34
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#dcfce7"
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Research Universities]]"
   - "[[Academic Freedom]]"
   - "[[Innovation Hub]]"
+  - "[[Scaling Up]]"
   - "[[Scientific Autarky]]"
   - "[[Grandes Ecoles]]"
   - "[[Hard Power]]"
@@ -40,6 +41,7 @@ related_concepts:
   - "[[Mission-Oriented Research]]"
   - "[[Paradigm]]"
   - "[[Dual-Use Technology]]"
+  - "[[Alienation]]"
 related_theories: []
 related_facts:
   - "[[DARPA]]"
@@ -67,7 +69,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-26
-updated: 2026-11-11
+updated: 2026-12-08
 ---
 
 ---
@@ -116,7 +118,7 @@ updated: 2026-11-11
 
 > [!pathways] 业务运行机制
 > - **任务导向型定向发包** 紧扣国防战略挑战制定专项技术指标，通过定向采购合同、前沿原型开发直接向大学和工业界注入研发资金。[[Argument_Yang_2017_MUE|(杨九斌, 2017, p. 36)]]
-> - **首购溢价与早期规模化兜底** 在新技术萌芽期（如早期集成电路），以高额采购定价为企业分摊固定研发开销，通过大批量采购稳定产业化生产线。[[Argument_Bown_2024_JEconPersp|(Bown & Wang, 2024)]]
+> - **首购溢价与早期[[Scaling Up|规模化]]兜底** 在新技术萌芽期（如早期集成电路），以高额采购定价为企业分摊固定研发开销，通过大批量采购稳定产业化生产线。[[Argument_Bown_2024_JEconPersp|(Bown & Wang, 2024)]]
 > - **竞争性采购与技术溢出** 通过推行竞争性招标防范单一垄断，并通过技术授权促进军用雷达、网络通信与晶圆工艺向民用经济外溢。[[Argument_Lecuyer_1999_HT|(Lécuyer, 1999)]]
 
 ---
@@ -186,5 +188,5 @@ updated: 2026-11-11
 > - [[Argument_Lecuyer_1999_HT|Lécuyer (1999)]] — 探讨 1960 年代国防部推行竞争性采购改革如何打破军品高额溢价，倒逼仙童半导体等公司转向民用市场。
 > - [[Argument_Bown_2024_JEconPersp|Bown and Wang (2024)]] — 分析战后初期国防部与 [[National Aeronautics and Space Administration|NASA]] 的早期规模化芯片采购如何为私营半导体企业分摊研发固定成本。
 > - [[Argument_Logar_2014_Minerva|Logar et al. (2014)]] — 考察国防部 DARPA 在 1980 年代与私营企业联合出资成立 Sematech 半导体制造技术联合体的产业干预成效。
-> - [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch03|Karp and Zamiska (2025)]] — 评述硅谷科技精英在梅文项目等防务合作中的道德疏离与胜者谬误，论证国防硬实力与现代算法软件紧密协同的必要性。
+> - [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch03|Karp and Zamiska (2025)]] — 评述硅谷科技精英在梅文项目等防务合作中的道德[[Alienation|疏离]]与胜者谬误，论证国防硬实力与现代算法软件紧密协同的必要性。
 > - [[Argument_NSTC_2024_MicroelectronicsResearch|NSTC (2024)]] — 阐述国防部在国家微电子战略中统领微电子共用体（Microelectronics Commons）并布局全链条中试转化的顶层设计。

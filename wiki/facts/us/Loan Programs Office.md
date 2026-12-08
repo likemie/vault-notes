@@ -12,7 +12,7 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 22
+fact_related_count: 23
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dcfce7"
@@ -37,6 +37,7 @@ related_concepts:
   - "[[Modern Industrial Policy]]"
   - "[[Public Dynamic Capabilities]]"
   - "[[Consultocracy]]"
+  - "[[Shared Book Approach]]"
 related_theories: []
 related_methods: []
 related_instruments: []
@@ -58,7 +59,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-06
-updated: 2026-10-22
+updated: 2026-12-08
 ---
 
 ---
@@ -121,7 +122,7 @@ updated: 2026-10-22
 > [!finding-cards] 关键成效与辐射影响
 > 1. **重塑美国新能源汽车与电池超级工厂版图** 密集支持了 Ultium Cells（通用与 LG 合资）、BlueOval SK（福特与 SK 合资）、Redwood Materials（电池回收）等一系列百亿级超级工厂，加速了北美电池供应链闭环。
 > 2. **建立[[Public Dynamic Capabilities|公共部门动态能力]]标杆** 证明了公共官僚机构不仅能够克服传统的“[[Consultocracy|顾问统治]]与外包依赖”，更能通过内部专业化建设成为具备高超金融与技术研判能力的“敏捷型投资者”。[[Argument_Reynolds_2024_JICT|(Reynolds, 2024, pp. 6–7)]]
-> 3. **拓展国家战略硬科技中试转化金融通道** 在跨部门科技战略中与 SBA、[[SBIR and STTR Programs|SBIR]] 及战略风投（如 In-Q-Tel、BARDA Ventures）形成梯度资金支持链条，协同跨越重资产制造的资本[[Valley of Death|死亡之谷]]。[[Argument_NSTC_2024_MicroelectronicsResearch|(NSTC, 2024, pp. 46–47)]]
+> 3. **拓展国家战略硬科技中试转化金融通道** 在跨部门科技战略中与 [[Shared Book Approach|SBA]]、[[SBIR and STTR Programs|SBIR]] 及战略风投（如 In-Q-Tel、BARDA Ventures）形成梯度资金支持链条，协同跨越重资产制造的资本[[Valley of Death|死亡之谷]]。[[Argument_NSTC_2024_MicroelectronicsResearch|(NSTC, 2024, pp. 46–47)]]
 
 > [!stat-cards]- 核心规模数据
 > - **\$400B+** 《[[Inflation Reduction Act|通胀削减法案]]》与 [[Infrastructure Investment and Jobs Act|IIJA]] 赋予 LPO 的总放贷与贷款担保法定授权总额。[[Argument_Reynolds_2024_JICT|(Reynolds, 2024, p. 12)]]

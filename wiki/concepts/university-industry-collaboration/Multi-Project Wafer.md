@@ -11,7 +11,7 @@ aliases:
 summary: "通过在单片物理晶圆上拼版整合多个独立设计团队的掩模图案，以分摊昂贵光罩与代工制造成本的集成电路先导中试与样片制造共享机制；作为发展型网络国家打破重资产制造壁垒的核心基础设施，使去中心化的学术界与初创企业得以低成本流片验证激进芯片架构。"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 25
+related_count: 27
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -20,11 +20,13 @@ related_concepts:
   - "[[Innovation Ecosystem]]"
   - "[[Pilot Scale Platform]]"
   - "[[Heterogeneous Integration]]"
+  - "[[Scaling Up]]"
   - "[[Champ]]"
   - "[[Process Design Kit]]"
   - "[[Valley of Death]]"
   - "[[Computer Simulation]]"
   - "[[Technology Readiness Level]]"
+  - "[[Regionness]]"
   - "[[Variable]]"
   - "[[Electronic Design Automation]]"
 related_theories:
@@ -50,7 +52,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-10
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
@@ -85,7 +87,7 @@ updated: 2026-12-07
 > | **光罩与晶圆归属** | 多家机构共享同一套光刻掩模版与晶圆面积 | 单一客户独占整套光罩所有曝光视场 | 无物理晶圆与光罩，完全存在于计算集群中 |
 > | **成本与试错门槛** | 极低（仅需支付单芯片面积比例的拼版费用） | 极高（需全额垫付数百万元光罩制作费与最低开机费） | 仅产生计算资源与设计软件授权消耗 |
 > | **交付产出** | 几十片至数百颗裸片（Die）样品 | 数十至数万片整片晶圆，适合商业放量 | 仿真报表、眼图与波形数据，无实体硅片 |
-> | **主要应用场景** | 大学教学科研、算法可行性验证、初创公司工程样片 | 商业化芯片规模化量产与大宗供货 | 架构空间探索、功能前仿与系统级时序验证 |
+> | **主要应用场景** | 大学教学科研、算法可行性验证、初创公司工程样片 | 商业化芯片[[Scaling Up\|规模化]]量产与大宗供货 | 架构空间探索、功能前仿与系统级时序验证 |
 
 ---
 
@@ -146,7 +148,7 @@ updated: 2026-12-07
 
 > [!dev-timeline] 概念演变
 > - **1979–1981 — [[MOSIS]] 创立与拼圆机制奠定** [[DARPA|美国国防高级研究计划局]]（[[DARPA]]）在战略计算倡议中设立 MOSIS 计划，首次将全美多所顶尖大学的 [[VLSI Project|VLSI]] 设计版图合并至单片晶圆流片；布洛克（2008）指出这一微小公共开支成功打破了芯片制造瓶颈，开启了全美高校激进芯片设计革命。[[Argument_Block_2008_PS|(Block, 2008, p. 189)]]
-> - **1989–1995 — 欧洲与亚洲区域性中试网络铺设** 欧洲设立 Eurochip（后更名为 Europractice），中国台湾地区设立国家晶片系统设计制作中心（[[Kendall Square|CIC]]），广泛推行政府补贴的 MPW 班车，支撑了全球无晶圆厂设计公司群落的爆炸式增长。
+> - **1989–1995 — 欧洲与亚洲[[Regionness|区域性]]中试网络铺设** 欧洲设立 Eurochip（后更名为 Europractice），中国台湾地区设立国家晶片系统设计制作中心（[[Kendall Square|CIC]]），广泛推行政府补贴的 MPW 班车，支撑了全球无晶圆厂设计公司群落的爆炸式增长。
 > - **2000s — 纯代工厂商业化班车制度成熟** [[Taiwan Semiconductor Manufacturing Corporation|台积电]]（TSMC）推出 CyberShuttle 商业化拼圆服务，中芯国际（SMIC）等主流晶圆代工厂跟进，将 MPW 从纯公共科研补贴机制拓展为半导体产业链的标准商业服务。
 > - **2024 — 国家[[CHIPS and Science Act|芯片法案]]框架下的战略升级** [[National Science and Technology Council|NSTC]] 将 MPW 服务提升为重振美国半导体[[Innovation Ecosystem|创新生态]]的核心基础设施，要求将拼圆范围从成熟逻辑制程扩展至[[Heterogeneous Integration|三维异构集成]]（3DHI）、小芯片先进封装与宽禁带半导体领域。[[Argument_NSTC_2024_MicroelectronicsResearch|(NSTC, 2024, pp. 23–24, 27–28)]]
 

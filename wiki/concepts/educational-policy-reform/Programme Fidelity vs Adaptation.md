@@ -6,7 +6,7 @@ aliases:
 summary: "证据本位方案实施中的核心张力，探讨在学校现场是应严格复制原始研究方案细节，还是根据本地支持因素与校情对方案进行情境化调适。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 20
+related_count: 24
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -22,9 +22,12 @@ related_concepts:
   - "[[Local Knowledge in Evidence-Based Policy]]"
   - "[[Epistemology]]"
   - "[[Homework]]"
+  - "[[Scaling Up]]"
   - "[[Teacher Quality]]"
   - "[[Necessary and Sufficient Conditions]]"
   - "[[Class Size]]"
+  - "[[Implementation Science]]"
+  - "[[Champ]]"
   - "[[Creativity]]"
   - "[[Professional Judgment]]"
   - "[[Implementation Fidelity]]"
@@ -42,6 +45,7 @@ related_facts:
 related_arguments:
   - "[[Argument_Cowen_2015_CHESS]]"
   - "[[Argument_Wiliam_2019_ERE]]"
+  - "[[Argument_Hamilton_Hattie_2021_Corwin]]"
 confidence: medium
 status: draft
 created: "2026-05-01"
@@ -86,7 +90,7 @@ updated: 2026-12-08
 
 > [!feature] 影响忠实与适应权衡的核心要素
 > - **因果核心要素与支持因素区分** 依托[[Cartwright's Three-Stage Knowledge Framework|卡特赖特三阶段知识框架]]，分辨原方案中哪些要素属于因果必需机制、哪些属于可由功能等价物替代的支持因素（Cartwright & Hardie, 2012; Cartwright & Cowen, 2014）。[[Argument_Cowen_2015_CHESS|(Cowen et al., 2015, pp. 12–13)]]
-> - **规模化中的条件不可复制性** 大规模推广时，[[Teacher Quality|师资质量]]等支持因素的分布往往系统性异于小规模试验，导致原试验条件在全系统层面不再成立。[[Argument_Wiliam_2019_ERE|(Wiliam, 2019, p. 7)]]
+> - **[[Scaling Up|规模化]]中的条件不可复制性** 大规模推广时，[[Teacher Quality|师资质量]]等支持因素的分布往往系统性异于小规模试验，导致原试验条件在全系统层面不再成立。[[Argument_Wiliam_2019_ERE|(Wiliam, 2019, p. 7)]]
 > - **同侪相似性与机制观察** 经济学家安格斯·迪顿（Angus Deaton）论证，观察生源与条件相近的邻近学校如何调适方案，往往比直接套用“完美”[[Randomised Controlled Trials|随机对照试验]]（Randomised Controlled Trial, RCT）的平均[[Effect Size|效应量]]更具预测价值。[[Argument_Cowen_2015_CHESS|(Cowen et al., 2015, p. 13)]]
 > - **有意识偏离与中间指标检验** 一线教师在理解原方案原理的基础上，通过追踪中间过程指标（如学习目标回忆率）检验本土化调整是否维持了预期因果链条。[[Argument_Cowen_2015_CHESS|(Cowen et al., 2015, p. 24)]]
 
@@ -119,9 +123,9 @@ updated: 2026-12-08
 > [!dev-timeline] 概念演变
 > - **1985–1989 — 田纳西 STAR 项目建立小班实证基准** 美国田纳西州通过随机试验验证小班化在低年级及弱势群体中的显著收益，成为后续缩班政策复制的参照蓝本。[[Argument_Wiliam_2019_ERE|(Wiliam, 2019, pp. 5–6)]]
 > - **1996 — 加州缩班复制失败引发支持因素反思** 加州全州推行缩班却因合格教师与教室短缺受挫，凸显脱离配套条件的机械复制局限。[[Argument_Cowen_2015_CHESS|(Cowen et al., 2015, p. 12)]]; [[Argument_Wiliam_2019_ERE|(Wiliam, 2019, p. 7)]]
-> - **2005 — 早期实施科学强调方案忠实度** Fixsen et al. (2005) 综合实施研究指出，在部分项目中忠实执行比随意修改更能取得预期成效，并提出需通过实施支持系统保障忠实度。[[Argument_Cowen_2015_CHESS|(Cowen et al., 2015, pp. 11–12)]]
+> - **2005 — 早期[[Implementation Science|实施科学]]强调方案忠实度** Fixsen et al. (2005) 综合实施研究指出，在部分项目中忠实执行比随意修改更能取得预期成效，并提出需通过实施支持系统保障忠实度。[[Argument_Cowen_2015_CHESS|(Cowen et al., 2015, pp. 11–12)]]
 > - **2012–2015 — 因果机制与流动性转向** Cartwright and Hardie (2012) 挑战“原方案内置全部支持因素”的预设；[[Argument_Cowen_2015_CHESS|Cowen et al. (2015)]] 基于一线访谈提出以流动性替代机械忠实度，[[Argument_Wiliam_2019_ERE|Wiliam (2019)]] 进一步结合哈耶克地方知识阐明不存在通用操作手册。
-> - **2021 — 从方案复制转向元适应与影响保真度** [[Argument_Hamilton_Hattie_2021_Corwin|Hamilton and Hattie (2021)]] 在 [[Visible Learning G.O.L.D. Model|G.O.L.D. 模型]]中区分“复制”与“适应”，提出教育规模化应追求跨场域的“影响保真度”（fidelity of impact），通过微调工具推广元适应流程而非机械复制单一方案（pp. 38–40）。
+> - **2021 — 从方案复制转向元适应与影响保真度** [[Argument_Hamilton_Hattie_2021_Corwin|Hamilton and Hattie (2021)]] 在 G.O.L.D. 模型中区分“复制”与“适应”，提出教育规模化应追求跨[[Champ|场域]]的“影响保真度”（fidelity of impact），通过微调工具推广元适应流程而非机械复制单一方案（pp. 38–40）。
 
 ---
 

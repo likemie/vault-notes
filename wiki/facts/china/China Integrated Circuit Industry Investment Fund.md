@@ -12,7 +12,7 @@ subtype: program
 region: china
 fact_region: "china"
 fact_kind: "program"
-fact_related_count: 13
+fact_related_count: 16
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -25,12 +25,15 @@ tags:
   - theme/semiconductor
   - theme/science-policy
 related_concepts:
+  - "[[Scaling Up]]"
   - "[[Vertical Disintegration]]"
+  - "[[De-risking]]"
   - "[[Geopolitics]]"
   - "[[Agglomeration Externalities]]"
   - "[[Modern Industrial Policy]]"
   - "[[Market Failure]]"
 related_theories:
+  - "[[Developmental State]]"
   - "[[Path Dependence]]"
   - "[[Three Generations of Mission-Oriented Policy]]"
 related_methods: []
@@ -47,7 +50,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-04
-updated: 2026-10-22
+updated: 2026-12-08
 ---
 
 ---
@@ -112,7 +115,7 @@ updated: 2026-10-22
 > [!finding-cards] 核心实证结论
 > 1. **培育本土制造巨头与全产业链自主集群** 大基金的持续注资使得中芯国际跃居全球前五大晶圆代工厂，长江存储跻身全球主流 3D NAND 闪存供应商，有力打破了外资厂商在高端芯片制造上的完全垄断。[[Argument_Bown_2024_JEconPersp|(Bown & Wang, 2024, pp. 93–94)]]
 > 2. **成熟制程晶圆产能规模急剧扩张** 推动中国在 28nm 及以上成熟制程领域形成巨大规模优势，成为支撑全球汽车电子、白色家电与工业控制芯片的关键制造枢纽。
-> 3. **先进制程受制于外部多边技术封锁** 尽管研发端取得突破，但美国联合日荷切断极紫外（EUV）及先进深紫外（DUV）光刻机出口后，由于缺乏先进制程装备支持，先进制程的规模化商业量产与良率爬坡遭遇严峻外部瓶颈。[[Argument_Bown_2024_JEconPersp|(Bown & Wang, 2024, pp. 99–101)]]
+> 3. **先进制程受制于外部多边技术封锁** 尽管研发端取得突破，但美国联合日荷切断极紫外（EUV）及先进深紫外（DUV）光刻机出口后，由于缺乏先进制程装备支持，先进制程的[[Scaling Up|规模化]]商业量产与良率爬坡遭遇严峻外部瓶颈。[[Argument_Bown_2024_JEconPersp|(Bown & Wang, 2024, pp. 99–101)]]
 > 4. **催生全球成熟制程结构性产能过剩风险** Bown 与 Wang（2024）指出，在外部先进制程封锁与国内补贴双重驱动下，中国半导体投资高度向成熟制程扎堆，可能在未来数年引发全球成熟芯片市场的产能严重过剩与剧烈价格下行压力。[[Argument_Bown_2024_JEconPersp|(Bown & Wang, 2024, pp. 101–103)]]
 
 > [!stat-cards]- 关键实证数据
@@ -129,12 +132,12 @@ updated: 2026-10-22
 > > 依靠国家大基金集中配置巨额资本是否必然带来低效投资与监管寻租？
 > >
 > > - **批评与制度审视** 巨额资金注入催生了一批缺乏核心技术储备的造芯企业与重复建设烂尾项目，引发了严重的资本浪费与后续反腐风暴。
-> > - **发展型国家辩护** 面对尖端半导体百亿美元级的沉没资本与跨国技术壁垒，私营风投资本无法承担长达数十年的战略亏损，主权资本集中托底是打破外资[[Path Dependence|技术锁定]]与实现产业从无到有的唯一可行途径。[[Argument_Bown_2024_JEconPersp|(Bown & Wang, 2024, pp. 93–94)]]
+> > - **[[Developmental State|发展型国家]]辩护** 面对尖端半导体百亿美元级的沉没资本与跨国技术壁垒，私营风投资本无法承担长达数十年的战略亏损，主权资本集中托底是打破外资[[Path Dependence|技术锁定]]与实现产业从无到有的唯一可行途径。[[Argument_Bown_2024_JEconPersp|(Bown & Wang, 2024, pp. 93–94)]]
 >
 > > [!axis] 全面自主可控诉求与[[Vertical Disintegration|纵向离散]]跨国网络的不兼容性
 > > 在高度细分的全球半导体网络中，依靠单一国家资本实现全产业链自给自足是否符合经济规律？
 > >
-> > - **供应链去风险与安全至上论** [[Geopolitics|地缘政治]]围堵表明外部技术随时可能被武器化切断，必须不惜代价建立从 EDA、制造设备到材料的端到端备份。
+> > - **供应链[[De-risking|去风险]]与安全至上论** [[Geopolitics|地缘政治]]围堵表明外部技术随时可能被武器化切断，必须不惜代价建立从 EDA、制造设备到材料的端到端备份。
 > > - **全球纵向离散与效率稀释论（[[Argument_Bown_2024_JEconPersp|Bown & Wang, 2024]]）** 半导体产业具有极高的专业化细分与全球[[Agglomeration Externalities|集聚经济]]特征；任何单一国家试图脱离跨国多阶段网络打造封闭全产业链，都将面临巨大的研发效率折损、重复投资成本与创新能力稀释。[[Argument_Bown_2024_JEconPersp|(Bown & Wang, 2024, pp. 86–90, 101–103)]]
 
 ---

@@ -12,7 +12,7 @@ subtype: program
 region: us
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 26
+fact_related_count: 28
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
@@ -33,7 +33,9 @@ related_concepts:
   - "[[Process Design Kit]]"
   - "[[Heterogeneous Integration]]"
   - "[[Dual-Use Technology]]"
+  - "[[Scaling Up]]"
   - "[[Generative Artificial Intelligence]]"
+  - "[[Sector-Wide Approach]]"
   - "[[Valley of Death]]"
   - "[[Multi-Project Wafer]]"
   - "[[Research Translation]]"
@@ -61,7 +63,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-09
-updated: 2026-11-11
+updated: 2026-12-08
 ---
 
 ---
@@ -78,7 +80,7 @@ updated: 2026-11-11
 ---
 
 > [!claim] 核心干预／机制假说
-> 通过在 6 大关键技术方向上部署区域共享中试试验线（Prototyping Facilities），为大学与初创企业提供低成本、高效率的早期芯片流片、开放[[Process Design Kit|工艺设计套件]]（PDK）与[[Heterogeneous Integration|异构集成]]通道，实现颠覆性[[Dual-Use Technology|军民两用技术]]向[[National Semiconductor Technology Center|国家半导体技术中心]]（[[National Science and Technology Council|NSTC]]）及商业规模化制造的无缝接力。[[Argument_NIST_2023_NSTC|(NIST, 2023, pp. 8–11)]]; [[Argument_NSTC_2024_MicroelectronicsResearch|(NSTC, 2024, pp. 21–24)]]
+> 通过在 6 大关键技术方向上部署区域共享中试试验线（Prototyping Facilities），为大学与初创企业提供低成本、高效率的早期芯片流片、开放[[Process Design Kit|工艺设计套件]]（PDK）与[[Heterogeneous Integration|异构集成]]通道，实现颠覆性[[Dual-Use Technology|军民两用技术]]向[[National Semiconductor Technology Center|国家半导体技术中心]]（[[National Science and Technology Council|NSTC]]）及商业[[Scaling Up|规模化]]制造的无缝接力。[[Argument_NIST_2023_NSTC|(NIST, 2023, pp. 8–11)]]; [[Argument_NSTC_2024_MicroelectronicsResearch|(NSTC, 2024, pp. 21–24)]]
 
 > [!policy-design] 方案设计
 > - **六大战略技术赛道**
@@ -92,7 +94,7 @@ updated: 2026-11-11
 >   - 东北微电子联盟枢纽（NEMC Hub，马萨诸塞州牵头，专攻射频、光子学与量子）；
 >   - 硅十字路口微电子联盟（Silicon Crossroads Hub，印第安纳州牵头，专攻先进封装与边缘 AI）；
 >   - 中大西洋商业飞跃国防枢纽（CLAD Hub，北卡罗来纳州牵头，专攻宽禁带功率器件）；
->   - 西南先进原型设计枢纽（SWAP Hub，亚利桑那州牵头，专攻 5G/6G 与雷达射频）；
+>   - 西南先进原型设计枢纽（[[Sector-Wide Approach|SWAP]] Hub，亚利桑那州牵头，专攻 5G/6G 与雷达射频）；
 >   - 中西部微电子联盟枢纽（MMEC Hub，俄亥俄州牵头，专攻可信智能制造）；
 >   - 加州国防微电子枢纽（California DMEA Hubs）等辐射全美的专业化试验网络。
 > - **全流程创新流水线衔接**

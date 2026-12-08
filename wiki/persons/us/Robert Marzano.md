@@ -10,10 +10,10 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 26
-person_related_level: 2
-person_related_stars: "⭐⭐"
-person_related_color: "#e0e7ff"
+person_related_count: 30
+person_related_level: 3
+person_related_stars: "💎"
+person_related_color: "#ede9fe"
 born: "1946"
 died: ""
 lifespan: "1946–至今"
@@ -26,11 +26,13 @@ tags:
 - evidence-based-education
 - region/us
 related_concepts:
+  - "[[Scaling Up]]"
   - "[[School Effectiveness]]"
   - "[[Document]]"
   - "[[Visible Learning]]"
   - "[[Classroom Management]]"
   - "[[Metacognition]]"
+  - "[[Instructional Psychology]]"
   - "[[Reliability]]"
   - "[[Paradigm]]"
   - "[[Areas of Knowledge]]"
@@ -38,7 +40,9 @@ related_concepts:
   - "[[Cooperative Learning]]"
   - "[[Criterion-Referenced Test]]"
   - "[[Evidence-Based Education]]"
+  - "[[Social Economy]]"
   - "[[Variable]]"
+  - "[[Theoretical Perspective]]"
   - "[[Primary and Secondary Documents]]"
   - "[[Heterogeneity]]"
 related_theories:
@@ -60,14 +64,14 @@ related_arguments:
 confidence: medium
 status: active
 created: '2026-06-08'
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
 
 > [!person-profile] 人物档案
 > - **身份位置** 罗伯特·J·马扎诺（Robert J. Marzano, 1946–）是美国当代教育研究者、教育评价专家，Marzano Resources 创始人，曾长期任职于美国中大陆地区教育与学习实验室（Mid-Continent Research for Education and Learning, McREL）。
-> - **核心角色** 马扎诺是将[[Meta-analysis|元分析]]方法规模化引入基础教育与[[School Effectiveness|学校效能]]研究的开创性学者。他在 2000 年率先将数理元分析工具全面运用于学校改革实证[[Document|文献]]的量化综合，提出了“学校效应”（school effects）的分析概念与五层级学校效能模型，为后续[[John Hattie]]《[[Visible Learning|可见的学习]]》等[[Meta-meta-analysis|二阶元分析]]提供直接先例；同时在[[Classroom Management|课堂管理]]研究中提出高主导性与高合作性协同模型。
+> - **核心角色** 马扎诺是将[[Meta-analysis|元分析]]方法[[Scaling Up|规模化]]引入基础教育与[[School Effectiveness|学校效能]]研究的开创性学者。他在 2000 年率先将数理元分析工具全面运用于学校改革实证[[Document|文献]]的量化综合，提出了“学校效应”（school effects）的分析概念与五层级学校效能模型，为后续[[John Hattie]]《[[Visible Learning|可见的学习]]》等[[Meta-meta-analysis|二阶元分析]]提供直接先例；同时在[[Classroom Management|课堂管理]]研究中提出高主导性与高合作性协同模型。
 > - **代表贡献** 首创理论驱动的教学策略元综合框架；在《学校改革新纪元》（2000）中综合 4,057 项效应维度提出学校效能五层级；发展马扎诺教育目标新分类学（Marzano Taxonomy），扩展传统[[Bloom's Taxonomy|布鲁姆分类学]]中的[[Metacognition|元认知]]与自我系统；提出高主导性与高合作性统一的[[Classroom Management|课堂管理]]框架。
 
 > [!citation-card] 人物定位的关键来源
@@ -78,7 +82,7 @@ updated: 2026-12-07
 ---
 
 > [!timeline] 生平与职涯
-> - **1946** 出生于美国，早年深耕课堂教学心理学与课程大纲开发。
+> - **1946** 出生于美国，早年深耕课堂[[Instructional Psychology|教学心理学]]与课程大纲开发。
 > - **1990s** 担任美国中大陆地区教育与学习实验室（McREL）资深研究员，致力于将认知科学、[[Metacognition|元认知]]理论与课堂教学策略的量化实证相结合。
 > - **1998** 发表里程碑式[[Meta-meta-analysis|元综合]]报告 *A Theory-Based [[Meta-analysis]] of Research on Instruction*，综合逾百项元分析与4000多个对照实验，构建理论驱动的教学策略四层分类。[[Argument_Higgins_2016_ROE|(Higgins, 2016, p. 43)]]
 > - **2000** 出版专著《学校改革新纪元》（*A New Era of School Reform*），汇总4,057项效应维度，首次确立宏观教育改革与[[School Effectiveness|学校效能]]评估的五级标准。[[Argument_Golovchin_2019_ESC|(Golovchin, 2019, p. 232)]]
@@ -137,9 +141,9 @@ updated: 2026-12-07
 > [!debates] 学术争议
 >
 > > [!axis] 学校结构因素的覆盖局限
-> > 尽管马扎诺在 2000 年构建了[[School Effectiveness|学校效能]]五层级体系，但后继研究者与方法论专家指出，马扎诺的指标依然偏重校内管理行为与技术性流程控制，对深层次学校[[Organizational Culture|组织文化]]、校外社会经济不平等及弱势生源家庭背景等结构性[[Variable|变量]]覆盖不足。[[Argument_Golovchin_2019_ESC|(Golovchin, 2019, p. 232)]]
+> > 尽管马扎诺在 2000 年构建了[[School Effectiveness|学校效能]]五层级体系，但后继研究者与方法论专家指出，马扎诺的指标依然偏重校内管理行为与技术性流程控制，对深层次学校[[Organizational Culture|组织文化]]、校外[[Social Economy|社会经济]]不平等及弱势生源家庭背景等结构性[[Variable|变量]]覆盖不足。[[Argument_Golovchin_2019_ESC|(Golovchin, 2019, p. 232)]]
 > >
-> > - **教育社会学与组织理论视角** 强调不能仅以校内可控流程替代对社区生态与制度结构因素的分析。
+> > - **教育社会学与组织[[Theoretical Perspective|理论视角]]** 强调不能仅以校内可控流程替代对社区生态与制度结构因素的分析。
 
 > [!warning] 未解问题与边界
 > 马扎诺的元综合虽然强调理论驱动，但由于其底层仍然依赖[[Primary and Secondary Documents|次级文献]]与各异的对照组实验报告，同样面临[[Meta-analysis|元分析]]固有的输入文献质量[[Heterogeneity|异质性]]、分类标准带有研究者主观先验偏好，以及[[Effect Size|效应量]]跨学科领域对照时的可比性限制。

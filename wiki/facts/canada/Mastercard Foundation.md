@@ -8,7 +8,7 @@ subtype: organization
 region: canada
 fact_region: "canada"
 fact_kind: "organization"
-fact_related_count: 8
+fact_related_count: 9
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#dcfce7"
@@ -24,6 +24,7 @@ tags:
   - theme/philanthropy
   - theme/policy-brokerage
 related_concepts:
+  - "[[Scaling Up]]"
   - "[[Educational Brokerage Agency]]"
   - "[[Absorptive Capacity]]"
 related_theories: []
@@ -41,7 +42,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-23
-updated: 2026-10-26
+updated: 2026-12-08
 ---
 
 ---
@@ -59,7 +60,7 @@ updated: 2026-10-26
 ---
 
 > [!dev-timeline] 组织发展历程
-> - **2006–2017 规模化资助与中高等教育奖学金奠基期** 启动十亿美元规模的万事达卡学者计划（Mastercard Foundation Scholars Program），资助数万名来自撒哈拉以南非洲弱势背景的优秀青年进入顶尖大学接受高等教育。
+> - **2006–2017 [[Scaling Up|规模化]]资助与中高等教育奖学金奠基期** 启动十亿美元规模的万事达卡学者计划（Mastercard Foundation Scholars Program），资助数万名来自撒哈拉以南非洲弱势背景的优秀青年进入顶尖大学接受高等教育。
 > - **2018–2021 战略转型与组织深度本土化变革** 发布 Young Africa Works 战略框架，全面启动去中心化组织变革，将运营重心、高管职位与赠款审批权大规模迁往卢旺达基加利与非洲各区域枢纽；深度资助[[Education Sub Saharan Africa|撒哈拉以南非洲教育倡议]]（[[Every Student Succeeds Act|ESSA]]）等在地[[Educational Brokerage Agency|知识中介机构]]，支持共建非洲教育研究数据库（AERD）与高校师资人口统计（DAF）。
 > - **2022–至今 全球治理倡导与多边长效协同期** 在教科文组织全球战略审查中被选树为资助本土化的国际样本；联合比尔及梅琳达·[[Bill & Melinda Gates Foundation|盖茨基金会]]、[[Jacobs Foundation|雅各布斯基金会]]等组建跨国长效资助联盟，扭转传统短期项目式援助对非洲政策系统的撕裂。[[Argument_Steiner-Khamsi_2024_UNESCO|(Steiner-Khamsi, Faul, et al., 2024, pp. 42, 46–48, 59)]]
 

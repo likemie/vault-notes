@@ -12,7 +12,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 10
+person_related_count: 12
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -31,12 +31,14 @@ related_concepts:
   - "[[Causality]]"
   - "[[Clinical Trial]]"
   - "[[Disciplinary Institutionalization]]"
+  - "[[Scaling Up]]"
   - "[[Paradigm]]"
 related_theories: []
 related_methods:
   - "[[Literature-Based Discovery]]"
 related_instruments: []
 related_persons:
+  - "[[Edmund Burke]]"
   - "[[Dashun Wang]]"
   - "[[Albert-László Barabási]]"
 related_facts: []
@@ -45,7 +47,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-02
-updated: 2026-11-11
+updated: 2026-12-08
 ---
 
 ---
@@ -66,7 +68,7 @@ updated: 2026-11-11
 > - **1924** 出生于美国加利福尼亚州。
 > - **1945** 获得加州理工学院物理学学士学位。
 > - **1947** 获得莱斯大学物理学硕士学位。
-> - **1952** 获得加利福尼亚大学伯克利分校理论物理学博士学位。
+> - **1952** 获得加利福尼亚大学[[Edmund Burke|伯克]]利分校理论物理学博士学位。
 > - **1955–1963** 在汤普森·拉莫·伍尔德里奇公司（TRW）担任物理学家与信息系统研究部门主管，主持早期计算机全文本检索实验。
 > - **1963–1972** 出任芝加哥大学研究生图书馆学院院长，推动图书馆学向计算情报学与信息科学转型。
 > - **1986** 在《图书馆学季刊》（*Library Quarterly*）发表开创性专论，正式确立未发现公共知识与非相关文献发现理论。
@@ -84,7 +86,7 @@ updated: 2026-11-11
 ---
 
 > [!claim] 核心思想
-> 唐·斯旺森的核心论断在于：由于[[Disciplinary Institutionalization|学科建制]]的过度狭窄与学术交流的孤岛效应，人类公开发表的文献库中潜藏着海量彼此独立但逻辑互补的知识片段；这些尚未被任何单个学者同时知晓的逻辑组合构成了未发现的公共知识。科学发现不仅依赖于实验室物理操作，更能直接通过形式化信息检索与语义因果拓扑挖掘规模化生成。
+> 唐·斯旺森的核心论断在于：由于[[Disciplinary Institutionalization|学科建制]]的过度狭窄与学术交流的孤岛效应，人类公开发表的文献库中潜藏着海量彼此独立但逻辑互补的知识片段；这些尚未被任何单个学者同时知晓的逻辑组合构成了未发现的公共知识。科学发现不仅依赖于实验室物理操作，更能直接通过形式化信息检索与语义因果拓扑挖掘[[Scaling Up|规模化]]生成。
 
 ---
 

@@ -54,6 +54,7 @@ related_concepts:
   - "[[Separate Orbits Metaphor]]"
   - "[[Alienation]]"
   - "[[Data Literacy]]"
+  - "[[Scaling Up]]"
   - "[[Phronesis]]"
   - "[[Research Problem]]"
   - "[[Geopolitics]]"
@@ -67,6 +68,7 @@ related_concepts:
   - "[[Local Knowledge in Evidence-Based Policy]]"
   - "[[Epistemic Governance]]"
   - "[[Policy Window]]"
+  - "[[Champ]]"
   - "[[Teacher Professional Agency]]"
 related_theories:
   - "[[Good Governance of Evidence]]"
@@ -74,6 +76,7 @@ related_methods:
   - "[[Interpretive Policy Analysis]]"
   - "[[Analytic Framework]]"
   - "[[Coding in Qualitative Research]]"
+  - "[[Thematic Analysis]]"
   - "[[Meta-analysis]]"
   - "[[Effect Size]]"
   - "[[Qualitative Research]]"
@@ -94,16 +97,16 @@ sources:
 part_of:
 status: completed
 created: 2026-10-23
-updated: 2026-12-07
+updated: 2026-12-08
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Campbell_2026_JPCC"
 argument_key: "Argument_Campbell_2026_JPCC"
 argument_display_title: "Research and evidence use in education policy: supranational discourses, systemic conditions and implications for decision-making communities"
 argument_kind: "journal-article"
-argument_related_count: 57
-argument_related_level: 5
-argument_related_stars: "💎⭐⭐"
+argument_related_count: 60
+argument_related_level: 6
+argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
 journal: "Journal of Professional Capital and Community"
 book_title: ""
@@ -165,7 +168,7 @@ issuing_organization: ""
 > | 模块 | 材料与处理方式 |
 > |---|---|
 > | **文本分析方法**<br>Interpretive Policy Analysis | 遵循 Yanow (2000) 的解释性政策分析架构与 Campbell (2025) 的分析进路，在段落与章节层级展开多轮[[Coding in Qualitative Research\|质性编码]]。 |
-> | **编码分析策略**<br>Framework Method & Inductive Coding | 结合归纳式主题分析与框架法矩阵 (Gale et al., 2013)，横向按文本来源建行，纵向按关键词、引文、理论维度与隐喻类别建列，交叉校验分析深度。 |
+> | **编码分析策略**<br>Framework Method & Inductive Coding | 结合归纳式[[Thematic Analysis\|主题分析]]与框架法矩阵 (Gale et al., 2013)，横向按文本来源建行，纵向按关键词、引文、理论维度与隐喻类别建列，交叉校验分析深度。 |
 > | **抽样与纳入准则**<br>Curated Document Corpus | 针对经合组织、联合国教科文组织与世界银行官方门户，设定关键词（“evidence”、“[[Knowledge Mobilisation\|knowledge mobilisation]]”、“policy”），严格纳入包含明确政策操作指引与丰富修辞特征的核心战略文献。 |
 
 > [!sample-panel]- 样本与材料快照：六份超国家核心政策文本（Table 1: Key texts）
@@ -258,7 +261,7 @@ issuing_organization: ""
 > [!sub-claim] 1. 独立量化实验标准排斥了本土经验与质性证据
 
 > [!critique-method] 普遍主义实证指标对本土情境的排斥
-> 全球教育证据咨询小组（GEEAP）在其职责规程中强调其建议“纯粹基于证据，不受任何实施机构或政府利益影响”。这种[[Technical Rationality|技术理性]]取向将科研严谨性等同于量化实验评估与[[Meta-analysis|元分析]][[Effect Size|效应量]]，在确立跨国可比性与规模化潜力的同时，排斥了深植于特定历史文化土壤的[[Qualitative Research|质性研究]]、一线教师实践[[Phronesis|实践智慧]]与本土传统。联合国教科文组织达喀尔办事处的研究显示，全球顶层实证供给与地方实际需求之间存在深刻的认识论鸿沟，单纯依赖技术性转译工具无法弥合这种结构性断层。
+> 全球教育证据咨询小组（GEEAP）在其职责规程中强调其建议“纯粹基于证据，不受任何实施机构或政府利益影响”。这种[[Technical Rationality|技术理性]]取向将科研严谨性等同于量化实验评估与[[Meta-analysis|元分析]][[Effect Size|效应量]]，在确立跨国可比性与[[Scaling Up|规模化]]潜力的同时，排斥了深植于特定历史文化土壤的[[Qualitative Research|质性研究]]、一线教师实践[[Phronesis|实践智慧]]与本土传统。联合国教科文组织达喀尔办事处的研究显示，全球顶层实证供给与地方实际需求之间存在深刻的认识论鸿沟，单纯依赖技术性转译工具无法弥合这种结构性断层。
 >
 > - **去政治化假象** 宣称基于纯粹客观证据，掩盖了[[Research Problem|研究议题]]设定、资助分配以及指标遴选背后的[[Geopolitics|地缘政治]]偏好。
 > - **实践经验被边缘化** 严格偏重量化因果模型，导致一线教师在真实课堂中积累的实践[[Tacit Knowledge|默会知识]]被贬低为缺乏科学效度的次级经验。
@@ -335,7 +338,7 @@ issuing_organization: ""
 > | **工具性 vs 象征性利用** | 实质解决政策难题与后置政治合理化辩护的动机冲突 | 预设技术理性的直线决策链条，将证据视作理性选优依据 | 政治博弈驱使证据沦为公关工具，要求开辟独立、包容的反思审议空间 |
 
 > [!chain-link] 证据知情治理从象征表演走向实质创新的因果推导链
-> - **前提：政治周期与实证生产的时间错位** 决策场域的政治应急需求与严谨科研的生产周期存在根本性节奏脱节。
+> - **前提：政治周期与实证生产的时间错位** 决策[[Champ|场域]]的政治应急需求与严谨科研的生产周期存在根本性节奏脱节。
 > - **机制：去情境化实证被异化为公关盾牌** 在缺乏制度使能环境与深层审议空间的情境下，标准化的量化因果指标必然被异化为政治合法化的修辞资源。
 > - **机制：权力失衡加剧本土认识论不平等** 全球普遍主义标准的单向推行挤压了在地实践智慧，造成教育系统重复诊断而执行持续落空的空转怪圈。
 > - **结论：认识论正义与制度赋权是实质治理的前提** 必须在基层决策社群确立专业缓冲机制并重塑包含多向反馈的证据生态，方能实现研究证据从象征性表演向实质性教育变革的转化。

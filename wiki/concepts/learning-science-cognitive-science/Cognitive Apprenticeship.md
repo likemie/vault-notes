@@ -6,7 +6,7 @@ aliases:
 summary: "学习科学中的经典教学范式，通过示范、辅导、支架、阐明、反思与探索六大方法将专家的隐性认知与问题解决过程外显化，使新手逐步获得高阶思维能力"
 type: concept
 domain: "learning-science-cognitive-science"
-related_count: 18
+related_count: 19
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Authentic Instruction]]"
   - "[[Variable]]"
   - "[[Instructional Design]]"
+  - "[[Scaling Up]]"
   - "[[Blind Spot in Observation]]"
 related_theories: []
 related_methods: []
@@ -43,7 +44,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-08-25
-updated: 2026-11-28
+updated: 2026-12-08
 ---
 
 ---
@@ -99,7 +100,7 @@ updated: 2026-11-28
 
 ---
 
-> [!critique-method] [[Instructional Design|教学设计]]与规模化挑战
+> [!critique-method] [[Instructional Design|教学设计]]与[[Scaling Up|规模化]]挑战
 > - **专家盲点（Expert [[Blind Spot in Observation|Blind Spot]]）** 资深导师的许多[[Higher-Order Thinking Skills\|高阶思维]]已高度自动化，难以完全意识到自身隐性推理步骤，导致示范不够详尽。
 > - **高师生比与资源成本** 认知[[Apprenticeship|学徒制]]依赖精准的实时观察与个性化支架撤退，在大班化常规教学中面临规模化落地难度。
 

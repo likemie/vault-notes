@@ -9,7 +9,7 @@ aliases:
 summary: "贯穿研究规划与循证治理的核心方法论与认识论原则；主张研究设计、方法选择、效应量解释与证据评价必须由具体的研究与实践目的决定，而非受制于研究者个人偏好或去情境化的单一证据等级制"
 type: concept
 domain: "research-methodology"
-related_count: 45
+related_count: 48
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Epistemology]]"
   - "[[Pragmatic Paradigm]]"
   - "[[Positivism]]"
+  - "[[Student Attitude]]"
   - "[[Professional Judgment]]"
   - "[[Technical Rationality]]"
   - "[[Cultural Validity]]"
@@ -38,6 +39,7 @@ related_concepts:
   - "[[Rich and Thick Description]]"
   - "[[Evaluation Research]]"
   - "[[Evidence-Based Education]]"
+  - "[[Scaling Up]]"
   - "[[Critique of Effect Size]]"
   - "[[Heterogeneity]]"
   - "[[Variable]]"
@@ -62,6 +64,7 @@ related_methods:
   - "[[Meta-analysis]]"
 related_persons: []
 related_facts:
+  - "[[Recommendation-Based Graduate Admission System]]"
   - "[[Education Endowment Foundation]]"
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch06]]"
@@ -72,7 +75,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-19
-updated: 2026-11-15
+updated: 2026-12-08
 ---
 
 ---
@@ -86,7 +89,7 @@ updated: 2026-11-15
 > - **适用边界** 目的适配性提供的是排除明显设计失配与证据错位的审议框架，有别于自动生成具体方案的技术算法；它坚决反对以“适配”为托词滑向缺乏方法学规范与论证严谨性的方法相对主义。
 
 > [!citation-card] Cohen et al. 论研究设计由目的适配性支配
-> 研究设计没有唯一的标准蓝图，是受到目的适配性概念的支配。研究的目的决定了随后的方法选择，有别于相反。研究者必须确保研究的每一阶段——从[[Problem Finding\|问题界定]]、抽样、资料收集到数据分析——都与核心目的保持高度契合。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch06\|(Cohen et al., 2011, Ch. 6)]]; [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch07\|(Cohen et al., 2011, Ch. 7, p. 118)]]
+> 研究设计没有唯一的标准蓝图，是受到目的适配性概念的支配。研究的目的决定了随后的方法选择，有别于相反。研究者必须确[[Recommendation-Based Graduate Admission System|保研]]究的每一阶段——从[[Problem Finding\|问题界定]]、抽样、资料收集到数据分析——都与核心目的保持高度契合。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch06\|(Cohen et al., 2011, Ch. 6)]]; [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch07\|(Cohen et al., 2011, Ch. 7, p. 118)]]
 >
 > *There is no single blueprint for planning research. Research design is governed by the notion of 'fitness for purpose'. The purposes of the research determine the methodology and design of the research... Fitness for purpose must guide the entire research process.*
 
@@ -108,7 +111,7 @@ updated: 2026-11-15
 > |---|---|---|---|
 > | **[[Epistemology\|认识论]]前设** | [[Pragmatic Paradigm\|实用主义]]与情境认识论；问题导向 | 纯粹[[Positivism\|实证主义]]；普遍黄金标准因果律 | 主观偏好或单一学科技能习惯垄断 |
 > | **核心评判标准** | 方法与证据类型是否契合所欲达成的实质目的与情境脉络 | 研究设计所处的先验方法学层级（RCT $\to$ 准实验 $\to$ 观察） | 研究者对特定技术手段的熟悉度或操作便利性 |
-> | **证据多样性态度** | 包容并蓄：多元方法各司其职，视问题类型而定 | 排斥贬低：将质性描述与观察性研究视作低级证据 | 偏狭排他：固守单一方法并排斥其他[[Paradigm\|范式]] |
+> | **证据多样性[[Student Attitude\|态度]]** | 包容并蓄：多元方法各司其职，视问题类型而定 | 排斥贬低：将质性描述与观察性研究视作低级证据 | 偏狭排他：固守单一方法并排斥其他[[Paradigm\|范式]] |
 > | **实践决策导向** | 审慎调和有效性与情境适切性，依托[[Professional Judgment\|专业判断]] | 机械套用实验处方与[[Effect Size\|效应量]]排行榜（[[Technical Rationality\|技术理性]]） | 让研究设计迁就自身技术库存（“尾巴摇狗”） |
 
 ---
@@ -163,7 +166,7 @@ updated: 2026-11-15
 > **证据品质的去等级制重构** 优质[[Research Utilization\|证据使用]]是通过目的适配性评估多元证据与具体教育问题的拟合度，有别于对单一实验等级制处方的机械依从。
 
 > [!claim] 适切证据对单一证据等级制的学理破除
-> **打破证据等级制与确立适切证据基准** 长期以来，[[Evidence-Based Education\|循证教育]]陷入将单一黄金标准（[[Randomised Controlled Trials\|RCT]]）置于塔尖的[[Technical Rationality\|技术理性]]误区。纳特利等（Nutley et al., 2013）与里克森等学者在构建 [[Quality Use of Research Evidence Framework\|QURE]] 框架时指出，高质量证据使用的核心在于“适切研究证据”（Appropriate Research Evidence），而“适切性”的核心灵魂正是目的适配性。面对不同的教育目的（如诊断复杂学情、理解师生互动体验、评估规模化项目效能），适配的方法论类型完全不同；质性深度个案对于理解教学机制同样具有至高价值。在跨领域[[Systematic Review\|系统综述]]与综合质评中，依据目的适配性而非固定工具标尺，能够有效兼容并包质性与量化[[Document|文献]]，确保证据使用真正扎根于教育现实。[[Argument_Rickinson_2022_EducRes\|(Rickinson, Cirkony, et al., 2022, pp. 140–141, 148)]]
+> **打破证据等级制与确立适切证据基准** 长期以来，[[Evidence-Based Education\|循证教育]]陷入将单一黄金标准（[[Randomised Controlled Trials\|RCT]]）置于塔尖的[[Technical Rationality\|技术理性]]误区。纳特利等（Nutley et al., 2013）与里克森等学者在构建 [[Quality Use of Research Evidence Framework\|QURE]] 框架时指出，高质量证据使用的核心在于“适切研究证据”（Appropriate Research Evidence），而“适切性”的核心灵魂正是目的适配性。面对不同的教育目的（如诊断复杂学情、理解师生互动体验、评估[[Scaling Up|规模化]]项目效能），适配的方法论类型完全不同；质性深度个案对于理解教学机制同样具有至高价值。在跨领域[[Systematic Review\|系统综述]]与综合质评中，依据目的适配性而非固定工具标尺，能够有效兼容并包质性与量化[[Document|文献]]，确保证据使用真正扎根于教育现实。[[Argument_Rickinson_2022_EducRes\|(Rickinson, Cirkony, et al., 2022, pp. 140–141, 148)]]
 
 ---
 

@@ -9,7 +9,7 @@ aliases:
 summary: "指通过整合中高等职业教育、企业在职培训、学徒制通道、微凭证与公共就业服务，系统提升劳动者技能以匹配产业升级需求、促进高质量就业与区域经济转型的公共政策与制度体系；在现代战略产业中演进为与重大资本补贴前置绑定的法定附加条件，并依托“微凭证技术员—卓越本科—拔尖博士”三级梯队与高校组织专班构建国家战略人才蓄水池。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 41
+related_count: 42
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Modern Industrial Policy]]"
   - "[[Further Education]]"
   - "[[Engineering Education]]"
+  - "[[Scaling Up]]"
   - "[[STEM Education]]"
   - "[[Innovation Hub]]"
   - "[[Securitization of Technology]]"
@@ -71,7 +72,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-06
-updated: 2026-11-19
+updated: 2026-12-08
 ---
 
 ---
@@ -159,7 +160,7 @@ updated: 2026-11-19
 > **全谱系教育贯通、标准共享与全包式支持机制** 探讨国家级产教治理中枢如何打破从基础启蒙到高端研发的学段分割，并依托课程共享与包容性照护配套重塑战略产业人才蓄水池。
 
 > [!claim] [[Argument_NIST_2023_NSTC|NIST (2023)]]
-> **全谱系技能通道与国家劳动力卓越中心治理** 面对半导体等战略硬科技产业高度复合的人才需求，单纯依靠单一学段或个别企业零星培训无法满足规模化技能供给。《[[National Semiconductor Technology Center|国家半导体技术中心]]愿景与战略》通过设立国家半导体劳动力卓越中心（Workforce Center of Excellence, WCoE），建立了横跨“K-12 阶段 [[STEM Education|STEM]] 启蒙 — 社区学院技术员微凭证与[[Apprenticeship|学徒制]] — 本科生 300mm 洁净室动手实训 — 硕博士全额研发奖学金”的全谱系贯通培养网络。同时，WCoE 构建全国微电子课程与证书资源共享库，促进跨院校学分与技能标准互认，并将全包式支持服务（Wrap-around Services，如托儿服务、交通补贴）与少数族裔服务机构（Minority-Serving Institutions, MSI）深度整合，消除边缘群体参与战略工种的现实阻碍，从根本上维系了制造产能落地所需的劳动力生态。[[Argument_NIST_2023_NSTC|(NIST, 2023, pp. 4–5, 18–19)]]
+> **全谱系技能通道与国家劳动力卓越中心治理** 面对半导体等战略硬科技产业高度复合的人才需求，单纯依靠单一学段或个别企业零星培训无法满足[[Scaling Up|规模化]]技能供给。《[[National Semiconductor Technology Center|国家半导体技术中心]]愿景与战略》通过设立国家半导体劳动力卓越中心（Workforce Center of Excellence, WCoE），建立了横跨“K-12 阶段 [[STEM Education|STEM]] 启蒙 — 社区学院技术员微凭证与[[Apprenticeship|学徒制]] — 本科生 300mm 洁净室动手实训 — 硕博士全额研发奖学金”的全谱系贯通培养网络。同时，WCoE 构建全国微电子课程与证书资源共享库，促进跨院校学分与技能标准互认，并将全包式支持服务（Wrap-around Services，如托儿服务、交通补贴）与少数族裔服务机构（Minority-Serving Institutions, MSI）深度整合，消除边缘群体参与战略工种的现实阻碍，从根本上维系了制造产能落地所需的劳动力生态。[[Argument_NIST_2023_NSTC|(NIST, 2023, pp. 4–5, 18–19)]]
 
 ---
 

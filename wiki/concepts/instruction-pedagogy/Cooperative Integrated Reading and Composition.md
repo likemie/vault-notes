@@ -8,7 +8,7 @@ aliases:
 summary: "由 Stevens et al.（1987）开发的综合性语言与读写合作学习模式。该技术将教师主导的阅读理解策略精讲与异质性同伴配对朗读、词汇协商、故事语法图解、同伴互评修改及故事续写系统整合，是合作学习中干预效应最为突出的技术模式（ES = 2.04）。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 25
+related_count: 27
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -20,13 +20,15 @@ tags:
   - "level/k12"
 related_concepts:
   - "[[Cooperative Learning]]"
+  - "[[Reading Strategies]]"
   - "[[Heterogeneity]]"
   - "[[Decodification]]"
   - "[[Peer-Supported Learning]]"
-  - "[[Reading Strategies]]"
+  - "[[Instructional Design]]"
   - "[[Feedback]]"
   - "[[Scaffolding]]"
   - "[[Peer Assessment]]"
+  - "[[Scaling Up]]"
   - "[[Teacher Professional Agency]]"
   - "[[Implementation Fidelity]]"
   - "[[Classroom Management]]"
@@ -53,18 +55,18 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-08-24
-updated: 2026-11-11
+updated: 2026-12-08
 ---
 
 ---
 
 > [!def] Cooperative Integrated Reading and Composition
-> 合作整合阅读与写作（Cooperative Integrated Reading and Composition, CIRC）是由 [[Robert Slavin]]、Robert Stevens 与 [[Nancy Madden]] 于 1987 年在约翰霍普金斯大学系统开发的一种针对中小学语言与读写教育的综合性[[Cooperative Learning\|合作学习]]教学模式。该模式将教师主导的显性阅读理解策略精讲与[[Heterogeneity\|异质性]]同伴协作深度融合，通过配对朗读、生字词汇协商、故事语法图解、同伴审阅修改及读写一体化迁移，构建语言输入与输出高频互动的教学流程。[[Argument_Gungor_2026_CP\|(Güngör et al., 2026, p. 3)]]; [[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, p. 24)]]
+> 合作整合阅读与写作（Cooperative Integrated Reading and Composition, CIRC）是由 [[Robert Slavin]]、Robert Stevens 与 [[Nancy Madden]] 于 1987 年在约翰霍普金斯大学系统开发的一种针对中小学语言与读写教育的综合性[[Cooperative Learning\|合作学习]]教学模式。该模式将教师主导的显性[[Reading Strategies|阅读理解策略]]精讲与[[Heterogeneity\|异质性]]同伴协作深度融合，通过配对朗读、生字词汇协商、故事语法图解、同伴审阅修改及读写一体化迁移，构建语言输入与输出高频互动的教学流程。[[Argument_Gungor_2026_CP\|(Güngör et al., 2026, p. 3)]]; [[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, p. 24)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 通过高度结构化的读写任务链，将个体的语言[[Decodification\|解码]]、语义建构与书面表达嵌入[[Peer-Supported Learning\|同伴互助]]与个体责任考核之中。
 > - **用途** 针对小学与初中阶段的阅读理解、词汇掌握、语法应用、批判性写作与故事创作提供标准化教学架构，并作为全校改革项目的核心读写课程。
-> - **边界** 专为语言与文学读写教学设计，依赖成套的阅读材料与结构化写作支架，不直接适用于非语言类符号学科。
+> - **边界** 专为语言与文学读写[[Instructional Design|教学设计]]，依赖成套的阅读材料与结构化写作支架，不直接适用于非语言类符号学科。
 
 > [!citation-card] CIRC 的核心机制与读写一体化
 > 合作整合阅读与写作（CIRC）将教师直接指导[[Reading Strategies|阅读策略]]与学生团队内的异质结对操练紧密结合，通过故事结构分析、配对轮流朗读、词汇意义协商以及同伴编辑清单，使阅读理解与写作表达形成反馈回路。[[Argument_Gungor_2026_CP\|(Güngör et al., 2026, p. 3)]]
@@ -115,7 +117,7 @@ updated: 2026-11-11
 ---
 
 > [!concept-proposition] 命题二｜作为 [[Success for All|SFA]] 旗舰课程基座，CIRC 构成循证改革中全校 Tier 1 读写教学的核心支柱
-> **循证课程规模化与全校改革架构** CIRC 不仅是单项课堂教学法，更作为全美标志性全校改革方案的核心读写引擎，经受住了长期大规模实验的严苛检验。
+> **循证课程[[Scaling Up|规模化]]与全校改革架构** CIRC 不仅是单项课堂教学法，更作为全美标志性全校改革方案的核心读写引擎，经受住了长期大规模实验的严苛检验。
 
 > [!claim] [[Robert Slavin\|Slavin, R.]] E.
 > **作为全校性改革项目的全班核心课程** 在全员成功（[[Success for All]], SFA）方案中，CIRC 被深度整合为小学中高年级（2–6 年级）的全班核心阅读与写作教学体系（TIER 1）。通过全校每天固定 90 分钟的结构化读写操练，配合 80% 教师匿名投票准入与全员专业发展培训，CIRC 支撑了 SFA 在全美 1,000 余所学校的规模化成功落地，并在联邦全面学校改革计划（Comprehensive School Reform, CSR）和《让每个学生都成功法案》（[[Every Student Succeeds Act]], ESSA）中获得最高等级的强有力实证评价（Strong Evidence, $ES = +0.41$）。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, pp. 24–25, 27)]]

@@ -9,7 +9,7 @@ aliases:
 summary: "将民主参与原则拓展至教育研究证据生产与利用全过程的学术思潮与治理议程，主张终结学者与资助者对科研议程的排他性垄断，将实践者与边缘社群确立为议程设定与知识转化的平等主体，同时反思功利主义实用性修辞对离群弱势群体的潜在排斥"
 type: concept
 domain: "educational-policy-reform"
-related_count: 37
+related_count: 39
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -37,6 +37,7 @@ related_concepts:
   - "[[Operationalization]]"
   - "[[Research Problem]]"
   - "[[Causality]]"
+  - "[[Scaling Up]]"
   - "[[Academic Achievement]]"
   - "[[Research Universities]]"
   - "[[Research Literacy]]"
@@ -54,6 +55,7 @@ related_methods:
 related_persons:
   - "[[Vivian Tseng]]"
 related_facts:
+  - "[[Recommendation-Based Graduate Admission System]]"
   - "[[William T. Grant Foundation]]"
   - "[[OECD]]"
   - "[[Complex Instruction Programme]]"
@@ -64,13 +66,13 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-14
-updated: 2026-11-15
+updated: 2026-12-08
 ---
 
 ---
 
 > [!def] Democratising Evidence
-> 证据民主化（Democratising Evidence）指将民主参与、协商与赋权原则系统应用于教育研究证据生产、解释、资助与利用全链条的制度主张与治理行动。该理念强调打破由学术研究者与科研资助机构单向主导的精英化研究模式，主张由政策制定者、一线教育者、青年学生以及历史上遭受排斥的边缘社区共同界定研究议程，确保研究成果服务于教育公平与社会福祉。[[Argument_Bangs_2022_PerspectivesOnResearch\|(Bangs et al., 2022, pp. 220–222)]]
+> 证据民主化（Democratising Evidence）指将民主参与、协商与赋权原则系统应用于教育研究证据生产、解释、资助与利用全链条的制度主张与治理行动。该理念强调打破由学术研究者与科研资助机构单向主导的精英化研究模式，主张由政策制定者、一线教育者、青年学生以及历史上遭受排斥的边缘社区共同界定研究议程，确[[Recommendation-Based Graduate Admission System|保研]]究成果服务于教育公平与社会福祉。[[Argument_Bangs_2022_PerspectivesOnResearch\|(Bangs et al., 2022, pp. 220–222)]]
 
 > [!concept-lens] 概念透镜
 > - **指向对象** 科研立项主导权、资源分配规则、利益相关者协作网络以及学术成果的价值评价标准。
@@ -170,7 +172,7 @@ updated: 2026-11-15
 > > [!axis] 统计均值因果控制 vs 离群弱势群体的受托照护
 > > 争论大规模量化实验追求的平均[[Effect Size\|效应量]]是否以牺牲特殊弱势群体为代价。
 > >
-> > - **官方科学资助派（Schneider, 2022）** 强调严格[[Causality\|因果推断]]与统计效度是确保纳税人资金不被浪费的根本底线，主张通过通用测量工具与规模化复现来服务全系统。[[Argument_Bangs_2022_PerspectivesOnResearch\|(Bangs et al., 2022, pp. 206–209)]]
+> > - **官方科学资助派（Schneider, 2022）** 强调严格[[Causality\|因果推断]]与统计效度是确保纳税人资金不被浪费的根本底线，主张通过通用测量工具与[[Scaling Up|规模化]]复现来服务全系统。[[Argument_Bangs_2022_PerspectivesOnResearch\|(Bangs et al., 2022, pp. 206–209)]]
 > > - **批判伦理学者（Yurita, 2022）** 指出因果实验所追求的均值显著性在数学本质上是以牺牲两极离群群体为代价的，过度推崇物有所值将导致公共资金进一步加剧弱势阶层的边缘化。[[Argument_Bangs_2022_PerspectivesOnResearch\|(Bangs et al., 2022, pp. 224–227)]]
 
 > [!tension] 核心张力

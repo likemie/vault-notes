@@ -13,7 +13,7 @@ subtype: program
 region: us
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 22
+fact_related_count: 23
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
@@ -35,6 +35,7 @@ related_concepts:
   - "[[Open-Mindedness]]"
   - "[[Problem Solving]]"
   - "[[Rote Learning]]"
+  - "[[Scaling Up]]"
   - "[[Feedback]]"
   - "[[School Bullying]]"
   - "[[Self-Efficacy]]"
@@ -59,7 +60,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-14
-updated: 2026-10-30
+updated: 2026-12-08
 ---
 
 ---
@@ -84,7 +85,7 @@ updated: 2026-10-30
 > - **教师显性地位处理（Status Treatment）** 教师在课堂巡视中敏锐捕捉低地位弱势学童在某一任务维度展现的真实亮点，并在全班面前进行客观、公开且实质性的表扬与指认，直接重塑同伴群体对该学生的智力期望。
 
 > [!citation-card] 复合教学方案的本土化诊断与校本共生
-> 一所国内顶尖大学在学校启动了一项旨在进行组织诊断并将成果融入学校的科研项目。该项研究对学校规模化推广一项重大创新至关重要。学校引进了斯坦福大学开发的复合教学计划（CIP），将其改造为一项全新的校本创新，并开始向其他学校推广。大学研究团队根据学校管理层和一线教师的持续反馈制定[[Questionnaire\|问卷]]，防止工具过于宽泛而产生误导，为项目的稳固生根奠定了坚实的科学基础。[[Argument_Bangs_2022_PerspectivesOnResearch\|(Bangs et al., 2022, p. 214)]]
+> 一所国内顶尖大学在学校启动了一项旨在进行组织诊断并将成果融入学校的科研项目。该项研究对学校[[Scaling Up|规模化推广]]一项重大创新至关重要。学校引进了斯坦福大学开发的复合教学计划（CIP），将其改造为一项全新的校本创新，并开始向其他学校推广。大学研究团队根据学校管理层和一线教师的持续反馈制定[[Questionnaire\|问卷]]，防止工具过于宽泛而产生误导，为项目的稳固生根奠定了坚实的科学基础。[[Argument_Bangs_2022_PerspectivesOnResearch\|(Bangs et al., 2022, p. 214)]]
 >
 > *The school had adapted the Complex Instruction Programme developed by Stanford University, transformed it into a new innovation, and began to disseminate it to other schools... University researchers prepared a questionnaire based on continuous [[Feedback]] received from school management and teachers to help ensure that the measurement could be conducted in other schools as well.* (Nagy, 2022; cited in Bangs et al., 2022, p. 214)
 

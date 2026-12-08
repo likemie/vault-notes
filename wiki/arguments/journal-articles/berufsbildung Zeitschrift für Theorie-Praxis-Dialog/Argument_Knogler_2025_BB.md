@@ -49,6 +49,7 @@ related_concepts:
   - "[[Student Attitude]]"
   - "[[Interaction Effect]]"
   - "[[Intelligent Tutoring Systems]]"
+  - "[[Scaling Up]]"
   - "[[Effective Teaching]]"
   - "[[Further Education]]"
 related_theories: []
@@ -77,14 +78,14 @@ sources:
 part_of: ""
 status: draft
 created: 2026-09-18
-updated: 2026-11-25
+updated: 2026-12-08
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Knogler_2025_BB"
 argument_key: "Argument_Knogler_2025_BB"
 argument_display_title: "Clearing House Unterricht: Ein innovativer Ansatz zur Stärkung des Wissenschaft-Praxis-Transfers in der Lehrkräftebildung"
 argument_kind: "journal-article"
-argument_related_count: 42
+argument_related_count: 43
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -225,7 +226,7 @@ Hillmayr et al. (2020) 在国际学术期刊 *Computers & Education* 上发表�
 ---
 
 > [!claim|step] 论证步骤三　以师资培训者为辐射支点并健全双向反馈机制，推动循证理念深层融入教学常态
-> 知识转移并非面向个别分散实践者的单向技术输出，必须以师资培训者这一骨干群体为中枢支点实现规模化扩散，并建立包含持续评估与多层级支持的双向反馈迭代机制。
+> 知识转移并非面向个别分散实践者的单向技术输出，必须以师资培训者这一骨干群体为中枢支点实现[[Scaling Up|规模化]]扩散，并建立包含持续评估与多层级支持的双向反馈迭代机制。
 
 > [!sub-claim] 1. 教师教育者作为核心乘数的杠杆放大机制
 

@@ -22,6 +22,8 @@ tags:
   - method/documentary-analysis
 related_concepts:
   - "[[Market Fundamentalism]]"
+  - "[[Horizontal Coordination]]"
+  - "[[Shared Book Approach]]"
   - "[[National Innovation System]]"
   - "[[Valley of Death]]"
   - "[[Document]]"
@@ -89,14 +91,14 @@ sources:
 part_of:
 status: active
 created: 2026-10-12
-updated: 2026-11-19
+updated: 2026-12-08
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Block_2008_PS"
 argument_key: "Argument_Block_2008_PS"
 argument_display_title: "Swimming against the current: The rise of a hidden developmental state in the United States"
 argument_kind: "journal-article"
-argument_related_count: 57
+argument_related_count: 59
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -112,10 +114,10 @@ issuing_organization: ""
 > 在过去三十年[[Market Fundamentalism|市场原教旨主义]]（Market Fundamentalism）意识形态占据统治地位的政治语境下，奉行反政府干预和自由放任修辞的美国，究竟如何演变出规模庞大、深度渗透并实质性重塑高科技产业商业化创新的公共支持网络；两党政治博弈如何使这一国家创新机器隐匿于主流公共视野之外，以及这种在暗处生长的制度形态究竟产生了何种深层结构性弊端与治理危机。
 
 > [!claim] 核心主张
-> 自 1980 年代以来，美国在自由市场意识形态的逆流中实质性崛起了一个高度去中心化、跨部门协同的[[Developmental Network State|发展型网络国家]]（Developmental Network State, DNS）。两党政治博弈与自由市场教条合谋迫使该机制以隐藏的[[Developmental State|发展型国家]]形态运作。尽管该网络在托底早期高风险研发与重塑创新组织生态上成效显著，但其隐形运作也内生出五重严重制度弊端：创新与本土实体生产脱节、漠视劳工制造技能培育、知识过度商品化阻断研发合作、易受意识形态围剿与政治破坏、以及深层民主问责与战略统筹赤字。
+> 自 1980 年代以来，美国在自由市场意识形态的逆流中实质性崛起了一个高度去中心化、[[Horizontal Coordination|跨部门协同]]的[[Developmental Network State|发展型网络国家]]（Developmental Network State, DNS）。两党政治博弈与自由市场教条合谋迫使该机制以隐藏的[[Developmental State|发展型国家]]形态运作。尽管该网络在托底早期高风险研发与重塑创新组织生态上成效显著，但其隐形运作也内生出五重严重制度弊端：创新与本土实体生产脱节、漠视劳工制造技能培育、知识过度商品化阻断研发合作、易受意识形态围剿与政治破坏、以及深层民主问责与战略统筹赤字。
 
 > [!concept-lens] 阅读透镜
-> - **对象** 1980 至 2000 年代美国联邦关键科技立法、涵盖[[DARPA|国防高级研究计划局]]（Defense Advanced Research Projects Agency, DARPA）、国立卫生研究院（[[National Institutes of Health]], NIH）、国家科学基金会（[[National Science Foundation]], NSF）、[[National Institute of Standards and Technology|国家标准与技术研究院]]（National Institute of Standards and Technology, NIST）、能源部（[[Department of Energy]], DOE）及小企业管理局（Small Business Administration, SBA）等跨部门公共研发网络、产学研联合体及[[National Innovation System|国家创新系统]]组织形态演变。
+> - **对象** 1980 至 2000 年代美国联邦关键科技立法、涵盖[[DARPA|国防高级研究计划局]]（Defense Advanced Research Projects Agency, DARPA）、国立卫生研究院（[[National Institutes of Health]], NIH）、国家科学基金会（[[National Science Foundation]], NSF）、[[National Institute of Standards and Technology|国家标准与技术研究院]]（National Institute of Standards and Technology, NIST）、能源部（[[Department of Energy]], DOE）及小企业管理局（Small Business Administration, [[Shared Book Approach|SBA]]）等跨部门公共研发网络、产学研联合体及[[National Innovation System|国家创新系统]]组织形态演变。
 > - **张力** 自由市场放任教条与客观上空前扩张的联邦技术商业化干预能力之间的认知断裂；国家巨额公帑托底[[Valley of Death|死亡之谷]]与私人资本独吞商业暴利之间的制度冲突；技术创新繁荣与制造业蓝领岗位外流之间的结构矛盾。
 > - **贡献** 开创性提出发展型网络国家（DNS）与隐藏的发展型国家分析架构，打破了传统规制型国家与东亚集权科层发展型国家（Developmental Bureaucratic State, DBS）的二元分类；以详实的政策[[Document|文献]]、早期资金流向数据与 R&D 100 获奖成果纵向演变，实证还原了美国后工业国家干预模式的微观机制与制度限度。
 

@@ -7,7 +7,7 @@ title: "Argument_Gough_2022_EvidenceOnEIPP"
 argument_key: "Argument_Gough_2022_EvidenceOnEIPP"
 argument_display_title: "Evidence on evidence-informed policy and practice"
 argument_kind: "book-chapter"
-argument_related_count: 85
+argument_related_count: 87
 argument_related_level: 8
 argument_related_stars: "💎💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -79,6 +79,7 @@ related_concepts:
   - "[[Area Studies]]"
   - "[[Continuing Professional Development]]"
   - "[[Teaching Assistant]]"
+  - "[[Scaling Up]]"
   - "[[Recommendations for Practice]]"
   - "[[Scaffolding]]"
   - "[[Knowledge Mobilisation]]"
@@ -95,6 +96,7 @@ related_concepts:
   - "[[Internal Validity]]"
   - "[[Classroom Management]]"
   - "[[Sage]]"
+  - "[[Implementation Science]]"
   - "[[Output-Oriented Governance]]"
   - "[[Causality]]"
   - "[[Metascience]]"
@@ -128,7 +130,7 @@ related_instruments:
   - "[[EMMIE Framework]]"
 status: draft
 created: 2026-09-13
-updated: 2026-12-07
+updated: 2026-12-08
 sources:
   - "[[books/Revai(Ed.)_2022_OECD/Ch07_Gough_2022|Ch07_Gough_2022]]"
 ---
@@ -323,7 +325,7 @@ sources:
 > - **[[Education Endowment Foundation\|EEF]] [[Research Schools Network\|研究学校网络]]（Research Schools Network, RSN；Gu et al., 2020）**
 >   - **背景与痛点** 英国教育捐赠基金会（EEF）尽管通过《[[EEF Teaching and Learning Toolkit\|教学与学习工具包]]》（Teaching and Learning Toolkit）在中小学管理层建立了极高知名度，但纸面证据无法跨越中央发布与课堂实践之间的鸿沟，偏远与薄弱学校难以自主消化抽象的实证结论。
 >   - **干预机制** EEF 联合“有效性教育研究所”（[[Institute for Effective Education]], IEE）在全英格兰分批遴选数十所高绩效学校设立[[Area Studies|区域研究]]学校网络。该网络由经受严格循证培训的本地一线骨干教师兼任“实证大使（Evidence Champions）”，代替外部科研人员直接介入；通过建立校际合作共同体，面向周边数百所薄弱校提供基于证据的阶梯式专业发展（[[Continuing Professional Development|CPD]]）、同侪进校诊断与长效实施陪伴，畅通了循证方案从中央平台向地方学校落地的实施路径。
-> - **EEF 助教（[[Teaching Assistant|Teaching Assistants]], TAs）循证配置指南的区域规模化推广（Maxwell et al., 2019; Sibieta & Sianesi, 2019）**
+> - **EEF 助教（[[Teaching Assistant|Teaching Assistants]], TAs）循证配置指南的区域[[Scaling Up|规模化推广]]（Maxwell et al., 2019; Sibieta & Sianesi, 2019）**
 >   - **背景与痛点** 英格兰中小学每年投入巨额公共经费雇佣逾 38 万名助教，但实证研究证实常规配置下助教往往被消极用作学困生的“低成本隔离看护者”，导致接受助教辅导越多的学生学业进步反而越慢。
 >   - **干预机制** EEF 提炼出 7 项核心[[Recommendations for Practice\|实践建议]]，在发布指南报告之外，还在南约克郡、西约克郡等地区启动大规模区域动员活动。中介团队联合地方教育局与示范学校，深入重塑学校排课机制、保障主辅教师课前协同备课时间、推行阶梯支架式提问教学（[[Scaffolding]]）及经过验证的结构化小班干预方案，并配套开展跨区域因果评估，推动助教资源实现结构性优化。
 > - **[[Early Intervention Foundation\|早期干预基金会]]（Early Intervention Foundation, EIF）行为科学[[Knowledge Mobilisation\|知识动员]]项目（Waddell & Sharples, 2020; Wadell, 2021）**
@@ -542,7 +544,7 @@ sources:
 >   在 1990 年代英国暴发的牛脑海绵状病（BSE，即疯牛病）与新型克雅氏病公共卫生危机中，官方科学顾问委员会运作暴露出深层制度失范：专家遴选缺乏显性标准、潜在利益冲突未予披露、委员会审议过程高度保密，且顾问委员会将科学上高度不确定的早期推断包装为“食用英国牛肉绝对安全”的确定性政治断言。随后的调查揭示，政府官员对科学建议进行高度投机性的选择性采纳（Cherry-picking），将科学咨询作为掩盖行政迟缓与转嫁政治责任的工具，而全过程中没有任何制度化机制评估顾问建议对公共卫生治理产生的真实因果影响。
 > - **新冠疫情应对与议会科技委员会对 [[Sage]] 机制的深度质询（Gough, 2020; UK Parliament, 2021）**
 >   在英国应对新冠疫情危机的过程中，[[Scientific Advisory Group for Emergencies\|紧急情况科学咨询小组]]（Scientific Advisory Group for Emergencies, SAGE）成为国家最高决策的核心证据依托。然而英国下议院科学与技术特别委员会（House of Commons Science and Technology Committee）针对其运作机制启动的调查质询指出了深刻的治理盲区：
->   1. **顾问遴选与学科代表性失衡** SAGE 在初期缺乏公开透明的遴选规程，学科背景过度偏向传统流行病学建模与临床医学，严重忽视了实施科学、行为心理学与社会学学者，导致早期防控建议严重脱离基层执行现实；
+>   1. **顾问遴选与学科代表性失衡** SAGE 在初期缺乏公开透明的遴选规程，学科背景过度偏向传统流行病学建模与临床医学，严重忽视了[[Implementation Science|实施科学]]、行为心理学与社会学学者，导致早期防控建议严重脱离基层执行现实；
 >   2. **决策转化黑箱与政治推诿** 政府内阁对外宣称决策“始终遵循科学（Follow the science）”，实则在幕后黑箱中对顾问意见进行政治取舍；公众与学界无从获知究竟哪些具体建议被内阁采纳、哪些建议被行政裁决否决或篡改；
 >   3. **终极因果影响后验追踪缺位** 国家投入巨额资源维系庞大的科学咨询网络，但对于被采纳或被驳回的顾问决策究竟在多大程度上减缓了病毒传播、挽救了生命，或造成了何种次生社会经济代价，始终缺乏制度化的因果成效评估。
 > - **元学科警示**

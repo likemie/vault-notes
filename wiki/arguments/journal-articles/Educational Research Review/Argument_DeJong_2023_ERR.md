@@ -7,9 +7,9 @@ title: "Argument_DeJong_2023_ERR"
 argument_key: "Argument_DeJong_2023_ERR"
 argument_display_title: "Let’s talk evidence – The case for combining inquiry-based and direct instruction"
 argument_kind: "journal-article"
-argument_related_count: 75
-argument_related_level: 7
-argument_related_stars: "💎💎⭐"
+argument_related_count: 84
+argument_related_level: 8
+argument_related_stars: "💎💎⭐⭐"
 argument_related_color: "#fecdd3"
 journal: "Educational Research Review"
 authors:
@@ -49,10 +49,12 @@ related_concepts:
   - "[[Document]]"
   - "[[Business as Usual]]"
   - "[[Control of Variables Strategy]]"
+  - "[[Evidence-Based Teaching]]"
   - "[[Epistemic Agency]]"
   - "[[Problem Solving]]"
   - "[[Productive Failure]]"
   - "[[Variable]]"
+  - "[[Scientific Reasoning]]"
   - "[[Authentic Science Practices]]"
   - "[[Epistemology]]"
   - "[[Self Explanation]]"
@@ -72,18 +74,22 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Nature of Science]]"
   - "[[Inhibitory Control]]"
+  - "[[Instructional Design]]"
   - "[[Areas of Knowledge]]"
   - "[[Scaffolding]]"
   - "[[Executive Function]]"
   - "[[Wicked Problem]]"
+  - "[[Scaling Up]]"
   - "[[Generative Artificial Intelligence]]"
   - "[[Avatar]]"
   - "[[Intelligent Tutoring Systems]]"
   - "[[Scientific Explanation]]"
   - "[[Inquisitive Mode of Governance]]"
   - "[[Interaction Effect]]"
+  - "[[Learning Outcomes]]"
   - "[[Feedback]]"
   - "[[Worked Examples]]"
+  - "[[Theoretical Knowledge]]"
   - "[[Self-Efficacy]]"
 related_theories:
   - "[[Cognitive Load Theory]]"
@@ -104,11 +110,13 @@ related_methods:
   - "[[Questionnaire]]"
   - "[[Cohort Study]]"
   - "[[Experimental Research]]"
+  - "[[Program-Based Studies]]"
 related_instruments: []
 related_persons:
   - "[[John Sweller]]"
   - "[[Clark A. Chinn]]"
   - "[[Ton de Jong]]"
+  - "[[Paul A. Kirschner]]"
   - "[[Cindy E. Hmelo-Silver]]"
   - "[[Richard E. Mayer]]"
   - "[[Socrates]]"
@@ -126,9 +134,10 @@ sources:
   - "[[sources/DeJong_2023_ERR|DeJong_2023_ERR]]"
 related_arguments:
   - "[[Argument_Zhang_2022_SE]]"
+  - "[[Argument_Lazonder_2016_RER]]"
 status: active
 created: 2026-09-20
-updated: 2026-10-29
+updated: 2026-12-08
 ---
 ---
 
@@ -147,7 +156,7 @@ updated: 2026-10-29
 > [!concept-lens] 阅读透镜
 > - **对象** K-12 与大学阶段科学教育与 STEM 学科实证文献，涵盖微观实验室受控实验、[[PISA\|国际学生评估项目]]（Programme for International Student Assessment, PISA）跨国调查以及为期数周至数年的宏观课程改革项目。
 > - **张力** [[Cognitive Load Theory\|认知负荷理论]]（Cognitive Load Theory, CLT）派对直接教学的排他性推崇与对探究教学极简指导属性的断言，对抗学习科学派与科学教育界对指导式探究深层概念建构价值的系统辩护。
-> - **贡献** 系统解构了直接教学派制造的无指导纯发现假想对象，纠正了对[[Control of Variables Strategy\|变量控制策略]]与指导效应元分析的学术误读，构建了整合知识目标、个体认知特质与时序编排的现代循证教学设计框架。
+> - **贡献** 系统解构了直接教学派制造的无指导纯发现假想对象，纠正了对[[Control of Variables Strategy\|变量控制策略]]与指导效应元分析的学术误读，构建了整合知识目标、个体认知特质与时序编排的现代[[Evidence-Based Teaching|循证教学]]设计框架。
 
 ---
 
@@ -157,7 +166,7 @@ updated: 2026-10-29
 > | **[[Cognitive Load Theory\|认知负荷理论]]（Cognitive Load Theory, CLT）** | 由 [[John Sweller]] 等人提出。直接教学倡导者据此强调人类工作记忆容量极其狭窄，主张初学者必须依赖显性讲授与样例解析以控制外在认知负荷；但该理论在面对脚手架支持与复杂概念转变时具有明确的适用边界。 |
 > | **[[Inquiry-Based Learning\|探究式学习]]六要素框架** | 由 [[Clark A. Chinn]] 与 Ravit Golan Duncan 提出。从自主生成新知、高阶主动加工、依托经验证据、[[Epistemic Agency\|认识能动性]]、复杂推理协调与共同体批判协商六个维度规范界定真实课堂探究的完整内涵。 |
 > | **[[Inquiry Cycle\|Pedaste 探究循环模型]]** | 由 Margus Pedaste 与 [[Ton de Jong]] 等人通过元分析综述确立。将探究划分为定向、概念化、调查、结论与讨论五阶段，确立探究具备高结构化阶段推进与指导连续谱属性。 |
-> | **基于[[Direct Instruction\|直接教学]]的四组分教学设计模型（4C/ID）** | 由 Jeroen van Merriënboer 与 Paul A. Kirschner 提出。将复杂学习划分为学习任务、支持性信息、即时信息与专项练习，作为系统化直接教学与练习编排的代表性理论架构。 |
+> | **基于[[Direct Instruction\|直接教学]]的四组分教学设计模型（4C/ID）** | 由 Jeroen van Merriënboer 与 [[Paul A. Kirschner]] 提出。将复杂学习划分为学习任务、支持性信息、即时信息与专项练习，作为系统化直接教学与练习编排的代表性理论架构。 |
 > | **基于[[Problem Solving\|问题解决]]的[[Productive Failure\|生产性失败]]与未来学习准备理论** | 由 [[Cindy E. Hmelo-Silver]] 与 Manu Kapur 以及 Daniel L. Schwartz 与 John D. Bransford 等人提出。阐明学习者在先行面对劣构问题探究中遭遇挫折能够有效激活先验图式、辨明概念差异，为后续直接讲授创造最佳认知准备状态。 |
 
 > [!warrant]- 理论如何支撑论证
@@ -169,7 +178,7 @@ updated: 2026-10-29
 > | 模块 | 材料与处理方式 |
 > |---|---|
 > | **[[Critical Review\|批判性文献综述]]** | 系统检视 [[Argument_Zhang_2022_SE\|Zhang et al. (2022)]] 所依据的三类实证支柱（受控实验、[[Correlational Research\|相关性研究]]、基于项目的课程研究），深度辨析其论证推导中的选择性引证、逻辑跳跃、断章取义与对照组混淆问题。 |
-> | **多项[[Meta-analysis\|元分析]]二次综合与检验** | 汇总并交叉对比科学教育领域 8 项具有里程碑意义的权威元分析与[[Systematic Review\|系统综述]]（涵盖 Minner et al., 2010; Alfieri et al., 2011; Furtak et al., 2012; Lazonder & Harmsen, 2016; Schwichow et al., 2016 等），核验[[Effect Size\|效应量]]分布与调节[[Variable\|变量]]。 |
+> | **多项[[Meta-analysis\|元分析]]二次综合与检验** | 汇总并交叉对比科学教育领域 8 项具有里程碑意义的权威元分析与[[Systematic Review\|系统综述]]（涵盖 Minner et al., 2010; Alfieri et al., 2011; Furtak et al., 2012; [[Argument_Lazonder_2016_RER\|Lazonder & Harmsen, 2016]]; Schwichow et al., 2016 等），核验[[Effect Size\|效应量]]分布与调节[[Variable\|变量]]。 |
 > | **跨国大规模调查[[Correlational Research\|非线性建模]]审视** | 深入剖析 [[PISA]] 2015 与[[TIMSS\|国际数学与科学趋势研究]]（Trends in International Mathematics and Science Study, TIMSS）跨国数据库中关于课堂探究活动频次、教师指导与科学成就的多层线性与非线性模型。 |
 
 > [!sample-panel]- 样本与证据材料快照
@@ -194,7 +203,7 @@ updated: 2026-10-29
 ---
 
 > [!claim|step] 论证步骤一　受控实验与元分析证实：指导式探究在概念知识获得与远迁移上整体优于直接教学
-> 受控实验与权威[[Meta-analysis\|元分析]]全景表明，辅以支架与指导的[[Inquiry-Based Learning\|探究式教学]]在促进概念知识获得与科学推理能力上显著优于单一[[Direct Instruction\|直接教学]]；直接教学倡导者宣称的绝对优势源于对个别初级实验的片面选择以及对教师指导内涵的曲解。
+> 受控实验与权威[[Meta-analysis\|元分析]]全景表明，辅以支架与指导的[[Inquiry-Based Learning\|探究式教学]]在促进概念知识获得与[[Scientific Reasoning|科学推理能力]]上显著优于单一[[Direct Instruction\|直接教学]]；直接教学倡导者宣称的绝对优势源于对个别初级实验的片面选择以及对教师指导内涵的曲解。
 
 > [!sub-claim] 1. [[Authentic Science Practices|真实科学探究]]依托规范认知结构与指导连续谱运作，而非毫无辅助的纯发现试错
 
@@ -225,7 +234,7 @@ Pedaste et al. (2015) 总结的[[Inquiry Cycle|探究循环]]涵盖定向、概�
 > | 争议维度 | [[Argument_Zhang_2022_SE\|Zhang et al. (2022)]] 的断言与证据选择 | 全面元分析文献的实际实证全景 |
 > |---|---|---|
 > | **总体有效性对比** | 仅援引 Stockard et al. (2018) 的元分析，声称直接教学在所有受控比较中全面胜出。 | 该元分析考察的是阅读、算术与拼写，完全脱离 STEM 科学概念探究；且其对照组仅区分为模糊的常规课程。而在理科领域，Minner et al. (2010) 综述 138 项研究（含 42 项受控实验），55% 证实高探究饱和度显著优于低探究，仅 1 项（2%）低探究占优；Alfieri et al. (2011) 对 164 项实证研究的元分析进一步解构了[[Discovery Learning\|发现学习]]（Discovery Learning），证实无指导纯发现成效低下（$d = -0.38$），而增强型引导式发现显著超越直接教学（$d = +0.30$）。 |
-> | **教师指导的功能定位** | 引用 Lazonder and Harmsen (2016)，声称[[Learning Gain\|学习增益]]完全来自实验程序中追加的直接讲解。 | 原文明确指出：六种指导类型（过程约束、状态提示、启发线索、概念模板、直接解释、反思提示）在促进学习成效上完全等价（无显著调节效应），指导使探究成效平均提升半个标准差（$d = 0.50$）；同时，研究设计类型（[[Randomised Controlled Trials\|随机对照试验]] vs 准实验）对效应量大小没有统计学显著影响；直接解释仅占六分之一，声称增益全归功于直接讲授纯属断章取义。 |
+> | **教师指导的功能定位** | 引用 [[Argument_Lazonder_2016_RER\|Lazonder and Harmsen (2016)]]，声称[[Learning Gain\|学习增益]]完全来自实验程序中追加的直接讲解。 | 原文明确指出：六种指导类型（过程约束、状态提示、启发线索、概念模板、直接解释、反思提示）在促进学习成效上完全等价（无显著调节效应），指导使探究成效平均提升半个标准差（$d = 0.50$）；同时，研究设计类型（[[Randomised Controlled Trials\|随机对照试验]] vs 准实验）对效应量大小没有统计学显著影响；直接解释仅占六分之一，声称增益全归功于直接讲授纯属断章取义。 |
 > | **[[Control of Variables Strategy\|变量控制策略]]（CVS）** | 引用 Schwichow et al. (2016) 元分析，宣称探究调查未能带来更好的[[Variable\|变量]]控制学习。 | 原文明确报告：显性讲授 CVS 规则的研究（$g = 0.58$ [0.46, 0.70]）与未显性讲授规则的探究研究（$g = 0.65$ [0.51, 0.79]）效应量无显著差异，直接教学并无相对优势。 |
 > | **[[Computer Simulation\|计算机模拟]]与虚拟实验** | 完全忽略现代数字化与计算机仿真探究文献。 | Smetana and Bell (2012) 综述 61 项研究，80% 证实配备支持结构的虚拟仿真探究优于传统讲授；d'Angelo et al. (2014) 59 篇文献（128 个[[Effect Size\|效应量]]）证实仿真探究在内容知识、推理技能与情意态度上全面显著优于非仿真传统教学，诸如[[PhET Interactive Simulations\|PhET 交互式仿真]]与虚拟实验室展现出坚实促学效能。 |
 
@@ -280,7 +289,7 @@ Pedaste et al. (2015) 总结的[[Inquiry Cycle|探究循环]]涵盖定向、概�
 
 > [!sub-claim] 1. 表层事实与常规程序适合直接讲授，深层概念转变与远迁移更依赖探究教学
 
-并非所有值得学习的内容都适合开展探究。教学设计的基本原则是教学策略与预期学习产出的严格对齐。
+并非所有值得学习的内容都适合开展探究。[[Instructional Design|教学设计]]的基本原则是教学策略与预期学习产出的严格对齐。
 
 > [!contrast-table] 认知目标层级、知识属性与最优教学取向的匹配模型
 > | 认知目标层级 | [[Areas of Knowledge\|知识领域]]属性 | 典型学科任务示例 | 最优教学取向与内在认知机制 |
@@ -324,7 +333,7 @@ Pedaste et al. (2015) 总结的[[Inquiry Cycle|探究循环]]涵盖定向、概�
 
 研究特别强调，脱离了持续探究与情境化演练的孤立直接教学，在面对延迟测验时遗忘率极高（Vitale et al., 2016）；唯有与探究活动时序融合，方能实现知识的长效保持与深层内化。
 
-> [!sub-claim] 2. 机器视觉、智能代理与实时看板等自适应技术为规模化开展高质量指导式探究提供了可行支持
+> [!sub-claim] 2. 机器视觉、智能代理与实时看板等自适应技术为[[Scaling Up|规模化]]开展高质量指导式探究提供了可行支持
 
 针对常态课堂中教师难以同时兼顾班级所有学生个性化探究进度的客观现实，数字化工具与人工智能（[[Generative Artificial Intelligence|Artificial Intelligence]], AI）技术提供了重要的自适应辅助路径。
 
@@ -348,7 +357,7 @@ Pedaste et al. (2015) 总结的[[Inquiry Cycle|探究循环]]涵盖定向、概�
 
 > [!stat-cards]- 核心实证统计数据汇总
 > - **55%** Minner et al. (2010) 分析的 42 项受控比较研究中，高探究饱和度显著优于低探究的比例（仅 2% 劣于对照）。
-> - **0.50 SD** （0.50 个标准差（Standard Deviation, SD）） Lazonder and Harmsen (2016) 针对 72 项实验与准[[Experimental Research\|实验研究]]元分析确证的指导支架对探究学习成效的提升幅度。
+> - **0.50 SD** （0.50 个标准差（Standard Deviation, SD）） [[Argument_Lazonder_2016_RER|Lazonder and Harmsen (2016)]] 针对 72 项实验与准[[Experimental Research\|实验研究]]元分析确证的指导支架对探究学习成效的提升幅度。
 > - **0.58 vs 0.65** Schwichow et al. (2016) 72 项[[Control of Variables Strategy\|变量控制策略]][[Intervention Research\|干预研究]]元分析中，显性讲授规则组与非显性探究组[[Effect Size\|效应量]]无统计差异。
 > - **80%** Smetana and Bell (2012) 梳理的 61 项[[Computer Simulation\|计算机模拟]]探究研究中，模拟探究组具有学业优势的比例。
 > - **0.34** Gerard et al. (2015) 元分析（41 项研究，57 个效应量）证实的自动化自适应指导对比常规课堂指导的效应量增益。
@@ -359,12 +368,12 @@ Pedaste et al. (2015) 总结的[[Inquiry Cycle|探究循环]]涵盖定向、概�
 > [!citation-card] 关于[[Inquiry-Based Learning\|指导式探究]]与[[Direct Instruction\|直接教学]]成效的实证结论
 > 全面审视文献表明，对于获取概念知识而言，探究式教学的整体成效显著优于直接教学。受控实验、相关性调查与课程级项目研究一致支持该结论。探究式教学在辅以因人而异的指导（甚至包含局部直接教学）时成效最为显著。教育政策制定者在课程标准中倡导探究式教学完全基于扎实的实证基础。
 >
-> *We review the evidence and argue that a more complete and correct interpretation of the literature demonstrates that inquiry-based instruction produces better overall results for acquiring conceptual knowledge than does direct instruction. We show that this conclusion holds for controlled, correlational, and program-based studies... We conclude that policy makers rightfully advocate inquiry-based instruction, particularly when students' investigations are supplemented with direct instruction at appropriate junctures.*
+> *We review the evidence and argue that a more complete and correct interpretation of the literature demonstrates that inquiry-based instruction produces better overall results for acquiring conceptual knowledge than does direct instruction. We show that this conclusion holds for controlled, correlational, and [[Program-Based Studies|program-based studies]]... We conclude that policy makers rightfully advocate inquiry-based instruction, particularly when students' investigations are supplemented with direct instruction at appropriate junctures.*
 
-> [!citation-card] Lazonder and Harmsen (2016) [[Meta-analysis\|元分析]]中教师指导类型的实证发现
+> [!citation-card] [[Argument_Lazonder_2016_RER|Lazonder and Harmsen (2016)]] [[Meta-analysis\|元分析]]中教师指导类型的实证发现
 > [[Argument_Zhang_2022_SE|Zhang et al. (2022)]] 声称学生的[[Learning Gain\|学习增益]]并非来自像科学家一样探索，而是源自程序中追加的直接解释，这是对该研究核心结论的片面且错误的概括。原文分析表明，指导类型并未呈现显著的[[Interaction Effect\|调节效应]]，意味着全部六种指导类型无论其具体程度如何，在促进学习成效上都同样有效。直接教学仅是六种指导类型之一，声称增益完全源于直接解释完全背离事实。
 >
-> *Lazonder and Harmsen (2016, p. 702) concluded from their analyses that 'The type of guidance had no significant moderation effect, meaning that all six types of guidance, regardless of their specificity, were equally effective in promoting learning outcomes.' Only one of the six types of guidance was direct instruction, so it is misleading to claim that the learning gains resulted solely from direct explanations.*
+> *[[Argument_Lazonder_2016_RER|Lazonder and Harmsen (2016, p. 702)]] concluded from their analyses that 'The type of guidance had no significant moderation effect, meaning that all six types of guidance, regardless of their specificity, were equally effective in promoting [[Learning Outcomes|learning outcomes]].' Only one of the six types of guidance was direct instruction, so it is misleading to claim that the learning gains resulted solely from direct explanations.*
 
 > [!citation-card] 转向[[Scaffolding\|教学支架]]与时序编排实证探索的研究倡议
 > 正如 Alfieri et al. (2011) 所指出的，元分析的发现应当帮助我们将学术讨论从对无辅助纯发现的虚妄攻击中解脱出来，转向富有建设性的实证探索：如何在课堂情境中最佳地搭建脚手架？如何提供有效反馈？如何为多样化内容创设样例？以及在探究任务的何种时序节点上应当提供直接教学？
@@ -374,7 +383,7 @@ Pedaste et al. (2015) 总结的[[Inquiry Cycle|探究循环]]涵盖定向、概�
 ---
 
 > [!warning] 自述局限
-> - **关注焦点主要局限于概念性知识** 核心论辩聚焦于作为主要学业产出的概念性领域知识；尽管[[Inquiry-Based Learning\|探究式学习]]在培养[[Nature of Science\|科学本质观]]（Nature of Science, NOS）、探究实践素养、科学学习兴趣、[[Self-Efficacy\|自我效能感]]以及团队协作能力等其他[[CORE Education|核心教育]]成果上展现出独特价值，但受限于篇幅未作全景式展开。
+> - **关注焦点主要局限于[[Theoretical Knowledge|概念性知识]]** 核心论辩聚焦于作为主要学业产出的概念性领域知识；尽管[[Inquiry-Based Learning\|探究式学习]]在培养[[Nature of Science\|科学本质观]]（Nature of Science, NOS）、探究实践素养、科学学习兴趣、[[Self-Efficacy\|自我效能感]]以及团队协作能力等其他[[CORE Education|核心教育]]成果上展现出独特价值，但受限于篇幅未作全景式展开。
 > - **调节[[Variable\|变量]]指导模型尚需进一步细化** 基于调节因素提出的教学设计与时序编排建议仍具有一定探索性，未来研究需要进一步深入探明各调节变量（如特定[[Inhibitory Control\|抑制控制]]亚型、具体学科子领域）与特定指导干预形式之间的微观因果交互机制。
 > - **微观时序最优编排边界仍待实证深挖** 关于何时应当采取先行讲授、何时应当运用[[Productive Failure\|生产性失败]]策略、何时应当提供即时按需解释，目前的实证边界条件依然错综复杂，亟需未来开展更具针对性的微观[[Design-Based Research\|设计实验]]加以系统拆解。
 

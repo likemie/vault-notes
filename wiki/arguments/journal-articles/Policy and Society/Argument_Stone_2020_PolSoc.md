@@ -44,6 +44,7 @@ related_concepts:
   - "[[Washington Consensus]]"
   - "[[Early-Career Researchers]]"
   - "[[Neoliberalism]]"
+  - "[[Scaling Up]]"
   - "[[Knowledge Production]]"
   - "[[Intellectual Capital]]"
   - "[[Heterogeneity]]"
@@ -52,6 +53,7 @@ related_concepts:
   - "[[Technology Transfer]]"
   - "[[Knowledge Power]]"
   - "[[Epistemology]]"
+  - "[[Instrumental Rationality]]"
   - "[[Value Neutrality]]"
   - "[[Liberation Theology]]"
   - "[[Critical Pedagogy]]"
@@ -79,20 +81,21 @@ related_facts:
   - "[[World Social Forum]]"
   - "[[Bolsa Familia]]"
   - "[[Development Assistance Committee]]"
+  - "[[McKinsey & Company]]"
 related_arguments: []
 sources:
   - "[[sources/Stone_2020_PolSoc|Stone_2020_PolSoc]]"
 part_of: ''
 status: draft
 created: 2026-10-23
-updated: 2026-11-19
+updated: 2026-12-08
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Stone_2020_PolSoc"
 argument_key: "Argument_Stone_2020_PolSoc"
 argument_display_title: "Transnational policy transfer: The circulation of ideas, power and development models"
 argument_kind: "journal-article"
-argument_related_count: 54
+argument_related_count: 57
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -255,7 +258,7 @@ journal: Policy and Society
 >
 > - **跨国布道与多边推广**
 >
->   智利学者以传教士热情被拉美多国聘为改革顾问，掀起全地区养老金私有化浪潮；该模式在乔治·W·布什（George W. Bush）执政时期被美国官方誉为典范，世界银行随后在贷款和援助项目中强力推介，实现了全球规模化扩散。
+>   智利学者以传教士热情被拉美多国聘为改革顾问，掀起全地区养老金私有化浪潮；该模式在乔治·W·布什（George W. Bush）执政时期被美国官方誉为典范，世界银行随后在贷款和援助项目中强力推介，实现了全球[[Scaling Up|规模化]]扩散。
 
 > [!sub-claim] 2. 国际组织与跨国智库能推广南方方案，但容易强加标准化模板
 
@@ -268,7 +271,7 @@ journal: Policy and Society
 
 > [!org-context] 跨国智库、咨询巨头与城市自治网络的组织功能
 > - **专业智库的政策经纪功能** 对哥伦比亚波哥大快速公交系统的[[Cohort Study|追踪研究]]（Ardila, 2020）揭示了智库的关键经纪功能。智库架起了国际金融组织、地方市政当局与跨国设备商之间的桥梁，把原本复杂的市政工程与运营技术包装成清晰好懂的标准化操作手册。
-> - **管理咨询公司的工业化输出** 麦肯锡（McKinsey）、普华永道（PwC）与埃森哲（Accenture）等跨国管理咨询公司（Morgan et al., 2019）在各国政府推广“[[New Public Management|新公共管理]]”技术，并深度参与联合国森林碳汇项目（REDD+）等全球倡议的顶层设计，将私营企业的管理哲学打包推向各国公共部门。
+> - **管理咨询公司的工业化输出** [[McKinsey & Company|麦肯锡]]（McKinsey）、普华永道（PwC）与埃森哲（Accenture）等跨国管理咨询公司（Morgan et al., 2019）在各国政府推广“[[New Public Management|新公共管理]]”技术，并深度参与联合国森林碳汇项目（REDD+）等全球倡议的顶层设计，将私营企业的管理哲学打包推向各国公共部门。
 > - **全球城市跨国自治网络** 各国城市自发组建了世界城市和地方政府联合会（United Cities and Local Governments, UCLG）、世界市长大会等横向平台，摆脱了过去必须由中央外交部委牵头的繁琐官僚程序，直接促成全球城市之间面对面的治理经验互访与[[Technology Transfer|技术转让]]。
 
 > [!contrast-table] 世界银行与经合组织公共治理话语演进的对比
@@ -294,7 +297,7 @@ journal: Policy and Society
 > [!tension-table] 技术官僚专长与代表性知识的核心区别
 > | 比较维度 | 技术官僚专长（Technocratic Expertise） | 代表性知识（Representational Knowledge） |
 > |---|---|---|
-> | **[[Epistemology\|认识论]]基础** | 工具理性、通用学科规范、计量因果模型与抽象指标体系。 | 扎根地方的生存体验、生活感知以及与受压迫群体同甘共苦的道义连带。 |
+> | **[[Epistemology\|认识论]]基础** | [[Instrumental Rationality\|工具理性]]、通用学科规范、计量因果模型与抽象指标体系。 | 扎根地方的生存体验、生活感知以及与受压迫群体同甘共苦的道义连带。 |
 > | **合法性来源** | 正规学术文凭、同行评议背书与[[Value Neutrality\|价值中立]]的客观主义修辞。 | 长期沉浸在发展一线所积累的实践威望与捍卫社会正义的道德感召力。 |
 > | **典型代表人物** | 国际金融组织外派的计量经济学家、跨国商业管理咨询顾问。 | [[Paulo Freire\|保罗·弗莱雷]]式批判教育学者、草根社会运动领袖与拉美[[Liberation Theology\|解放神学]]神职人员。 |
 > | **核心治理功能** | 推行标准化、程序化的管理干预，强化出资方对受援国的政策掌控权。 | 揭露被宏观量化数据掩盖的深层社会不公，为本土替代性制度设计据理力争。 |

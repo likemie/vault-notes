@@ -9,7 +9,7 @@ subtype: program
 region: us
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 23
+fact_related_count: 25
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
@@ -26,9 +26,11 @@ related_concepts:
   - "[[Intelligent Tutoring Systems]]"
   - "[[Inquiry-Based Learning]]"
   - "[[Learning Analytics]]"
+  - "[[Scientific Reasoning]]"
   - "[[Formative Assessment]]"
   - "[[Class Size]]"
   - "[[Individualised Instruction]]"
+  - "[[Scaling Up]]"
   - "[[Control of Variables Strategy]]"
   - "[[Avatar]]"
   - "[[Computer Simulation]]"
@@ -55,19 +57,19 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-21
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
 
 > [!claim] 项目定位
-> 探究[[Intelligent Tutoring Systems\|智能导师系统]]（Inquiry Intelligent Tutoring System, Inq-ITS）是由美国罗格斯大学（Rutgers University）贾妮斯·戈伯特（Janice D. Gobert）教授领衔研发、获[[National Science Foundation\|美国国家科学基金会]]（NSF）持续数千万美元重大资助的人工智能科学[[Inquiry-Based Learning\|探究学习]]与评价环境。系统致力于将前沿教育数据挖掘（[[Learning Analytics\|Educational Data Mining]], EDM）与自适应辅导算法深度融入中小学科学虚拟微世界，实现对学生探究技能与科学推理的实时自动诊断、[[Formative Assessment\|形成性评价]]与按需微观支架推送。（Gobert et al., 2013, 2023；[[Argument_DeJong_2023_ERR\|De Jong et al., 2023, p. 9]]）
+> 探究[[Intelligent Tutoring Systems\|智能导师系统]]（Inquiry Intelligent Tutoring System, Inq-ITS）是由美国罗格斯大学（Rutgers University）贾妮斯·戈伯特（Janice D. Gobert）教授领衔研发、获[[National Science Foundation\|美国国家科学基金会]]（NSF）持续数千万美元重大资助的人工智能科学[[Inquiry-Based Learning\|探究学习]]与评价环境。系统致力于将前沿教育数据挖掘（[[Learning Analytics\|Educational Data Mining]], EDM）与自适应辅导算法深度融入中小学科学虚拟微世界，实现对学生探究技能与[[Scientific Reasoning|科学推理]]的实时自动诊断、[[Formative Assessment\|形成性评价]]与按需微观支架推送。（Gobert et al., 2013, 2023；[[Argument_DeJong_2023_ERR\|De Jong et al., 2023, p. 9]]）
 
 > [!program-context] 项目背景
 > - **立项时间 / 周期** 2010 年代初启动核心算法模型构建，2013 年确立从操作日志到评价指标的算法架构，随后创立 Apprendis 公司实现科研成果转化与全国常态化部署，持续活跃至今。
 > - **发起方与资助机制** 由罗格斯大学、伍斯特理工学院（WPI）跨学科团队协同攻关，获得美国国家科学基金会（NSF）信息与智能系统处（IIS）、教育与人力资源处（EHR）以及[[Institute of Education Sciences\|美国教育部教育科学研究院]]（IES）多项重大科研基金资助。
 > - **覆盖范围与对象** 覆盖全美逾千所初高中的物理、化学、生物与地球科学课堂，支持数十万名学生开展虚拟探究实验。
-> - **核心问题导向** 破解传统大[[Class Size\|班额]]科学探究中教师无法分身对每名学生的探究行为进行实时精准诊断与[[Individualised Instruction|个别化指导]]的痛点，依托 AI 算法实现规模化的高精度因材施教。（Luan et al., 2020）
+> - **核心问题导向** 破解传统大[[Class Size\|班额]]科学探究中教师无法分身对每名学生的探究行为进行实时精准诊断与[[Individualised Instruction|个别化指导]]的痛点，依托 AI 算法实现[[Scaling Up|规模化]]的高精度因材施教。（Luan et al., 2020）
 
 ---
 

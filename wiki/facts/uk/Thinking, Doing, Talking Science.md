@@ -11,7 +11,7 @@ subtype: program
 region: uk
 fact_region: "uk"
 fact_kind: "program"
-fact_related_count: 25
+fact_related_count: 27
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
@@ -28,11 +28,13 @@ tags:
 related_concepts:
   - "[[Higher-Order Thinking Skills]]"
   - "[[Academic Achievement]]"
+  - "[[Student Attitude]]"
   - "[[Causality]]"
   - "[[Variable]]"
   - "[[Dialogue in Education]]"
   - "[[Business as Usual]]"
   - "[[Counterfactual]]"
+  - "[[Scaling Up]]"
   - "[[Evidence-Based Education]]"
   - "[[Self-Efficacy]]"
   - "[[Free School Meals]]"
@@ -60,7 +62,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-15
-updated: 2026-11-11
+updated: 2026-12-08
 ---
 
 ---
@@ -80,7 +82,7 @@ updated: 2026-11-11
 > TDTS 假定：小学科学教学必须超越“单纯动手做实验”的表层活动，通过系统训练教师在课堂中提出引发认知冲突的高阶问题（Thinking）、设计目标聚焦且具挑战性的动手操作（Doing），以及组织基于证据的同伴对话与论证（Talking），从而深层激发学童对科学原理的本质理解与探究兴趣。[[Argument_Edovald_Nevill_2021_ECNUROE\|(Edovald & Nevill, 2021, p. 57)]]
 
 > [!policy-design] 方案设计
-> - **项目目标** 提升小学五年级学童的科学[[Academic Achievement\|学业成就]]、[[Higher-Order Thinking Skills\|高阶思维]]能力以及对科学探究的积极情感态度。
+> - **项目目标** 提升小学五年级学童的科学[[Academic Achievement\|学业成就]]、[[Higher-Order Thinking Skills\|高阶思维]]能力以及对科学探究的积极情感[[Student Attitude|态度]]。
 > - **教师专业培训规程** 参与项目的教师在一个学年内接受为期 5 天的脱产强化研讨培训，辅以配套教研手册、策略指引卡片与课例资源包。
 > - **课堂教学三大支柱**
 >   1. **思考（Thinking）** 运用布鲁姆认知目标分类法，设计“大问题”（Big Questions）与认知冲突情境，引导学童自主推理[[Causality\|因果关系]]；
@@ -97,7 +99,7 @@ updated: 2026-11-11
 
 > [!dev-timeline] 项目推进历程
 > - **2013–2015 — 开发者主导的[[Efficacy Trial\|效力试验]]期（Efficacy Trial）** 由约克大学与杜伦大学作为独立评估方，对牛津郡及周边 42 所小学（Year 5，1,240 名学生）实施整群 [[Randomised Controlled Trials\|RCT]]。课程原创研发者直接对教师进行 5 天面授培训。评估显示干预组科学成绩取得显著进步（$ES = +0.22$，相当于额外多学 3 个月），弱势群体更达 $+8$ 个月进步，成为当年 [[Education Endowment Foundation\|EEF]] 的明星示范项目（Hanley et al., 2015）。
-> - **2016–2018 — 跨区域规模化[[Effectiveness Trial\|实效试验]]期（Effectiveness Trial）** 为检验方案在全英大范围复制的可行性，美国研究学会（[[AIR Model of Epistemic Cognition\|AIR]]）与纳特森社会研究中心（NatCen）受托开展跨地区实效试验，覆盖英格兰 205 所学校、逾 8,000 名学生。由于规模庞大，项目由研发者亲自授课转为“培训培训者”（Train-the-Trainer）级联模式（Kitmitto et al., 2018）。
+> - **2016–2018 — 跨区域[[Scaling Up|规模化]][[Effectiveness Trial\|实效试验]]期（Effectiveness Trial）** 为检验方案在全英大范围复制的可行性，美国研究学会（[[AIR Model of Epistemic Cognition\|AIR]]）与纳特森社会研究中心（NatCen）受托开展跨地区实效试验，覆盖英格兰 205 所学校、逾 8,000 名学生。由于规模庞大，项目由研发者亲自授课转为“培训培训者”（Train-the-Trainer）级联模式（Kitmitto et al., 2018）。
 > - **2018–至今 — 评估反思与证据库沉淀** 终期独立评估报告正式发布，实效试验显示干预[[Effect Size\|效应量]]净值为零（$ES = 0.00$）。该结果在国际[[Evidence-Based Education\|循证教育]]界引发震动，成为剖析教育干预“效力到实效电压降（Voltage Drop）”与[[Business as Usual\|常态教学]]（BAU）动态演进的经典范例。
 
 ---

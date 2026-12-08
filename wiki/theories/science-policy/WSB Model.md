@@ -10,7 +10,7 @@ aliases:
 summary: "由 Dashun Wang、Chaoming Song 与 Albert-László Barabási (2013) 提出的单篇文献引文动力学最小模型；系统整合文献指数增长、优先连接、内生适应度与对数正态衰老，推导出累积被引轨迹的封闭解析解与跨学科普适主曲线，证明成果长程终极影响仅由相对适应度支配（Wang & Barabási, 2021）。"
 type: theory
 theory_field: "science-policy"
-theory_related_count: 32
+theory_related_count: 33
 theory_related_level: 3
 theory_related_stars: "💎"
 theory_related_color: "#ede9fe"
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Research Question]]"
   - "[[Second Act in Science]]"
   - "[[Paradigm]]"
+  - "[[Scaling Up]]"
 related_theories:
   - "[[Price Cumulative Advantage Model]]"
   - "[[Bianconi-Barabási Model]]"
@@ -61,7 +62,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-31
-updated: 2026-11-11
+updated: 2026-12-08
 ---
 
 ---
@@ -197,5 +198,5 @@ updated: 2026-11-11
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Liu_2018_Nature|Liu et al. (2018)]] — 将 WSB 引文动力学模型与爆发期模型相结合，推导出个体学者生涯累积被引影响力的封闭解析解（pp. 398–399）。
 > - [[Argument_Fortunato_2018_Science|Fortunato et al. (2018)]] — 在《科学》综述中系统评述 WSB 引文动力学模型，指出其整合优先连接、知识老化与内在适合度，能够精确预测成果全生命周期引文累积轨迹（p. 4）。
-> - [[Argument_Lin_2023_SciData|Lin et al. (2023)]] — 在 SciSciNet 中规模化预解算数千万篇成果的 WSB 模型参数（$\mu, \sigma, c_\infty$），基于 3.68 万篇物理学论著稳健复现了引文动力学主曲线坍缩与长程低误差预测（MAPE < 0.15）。
+> - [[Argument_Lin_2023_SciData|Lin et al. (2023)]] — 在 SciSciNet 中[[Scaling Up|规模化]]预解算数千万篇成果的 WSB 模型参数（$\mu, \sigma, c_\infty$），基于 3.68 万篇物理学论著稳健复现了引文动力学主曲线坍缩与长程低误差预测（MAPE < 0.15）。
 > - [[Argument_Wang_Barabasi_2021_Cambridge_Unit09|Wang & Barabási (2021)]] — 系统推导 WSB 最小引文模型解析方程，确立跨学科普适曲线坍缩，并实证揭示终极影响由相对适应度决定的物理极限。

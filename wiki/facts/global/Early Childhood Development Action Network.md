@@ -9,7 +9,7 @@ subtype: organization
 region: global
 fact_region: "global"
 fact_kind: "organization"
-fact_related_count: 11
+fact_related_count: 13
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
@@ -28,8 +28,10 @@ related_concepts:
   - "[[Knowledge Exchange]]"
   - "[[Knowledge Mediation]]"
   - "[[Research Translation]]"
+  - "[[Scaling Up]]"
   - "[[Communities of Practice]]"
   - "[[Research Topic]]"
+  - "[[Social Economy]]"
 related_theories: []
 related_methods: []
 related_instruments: []
@@ -45,7 +47,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-23
-updated: 2026-10-26
+updated: 2026-12-08
 ---
 
 ---
@@ -65,7 +67,7 @@ updated: 2026-10-26
 > [!dev-timeline] 组织发展历程
 > - **2016–2018 跨部门倡导与网络架构初创期** 聚合跨部门全球伙伴，建立由指导委员会主导的分布式工作机制，确立以实证为导向的全球宣传议程。
 > - **2019–2021 [[Knowledge Mediation|知识中介]]与双向学习深化期** 设立“[[Research Translation|知识转译]]与学习工作组”，定期发布政策实务简报，组织跨国政策同伴研讨，并在教科文组织全球战略审查中作为关系型中介典型接受深度调研。
-> - **2022–至今 系统性政策嵌入与国家能力支持期** 协同各参涉国教育部推动将早期儿童实证指标纳入国家中期预算，联合推进优质早期发展规模化项目。[[Argument_Steiner-Khamsi_2024_UNESCO|(Steiner-Khamsi, Faul, et al., 2024, pp. 15, 51)]]
+> - **2022–至今 系统性政策嵌入与国家能力支持期** 协同各参涉国教育部推动将早期儿童实证指标纳入国家中期预算，联合推进优质早期发展[[Scaling Up|规模化]]项目。[[Argument_Steiner-Khamsi_2024_UNESCO|(Steiner-Khamsi, Faul, et al., 2024, pp. 15, 51)]]
 
 ---
 
@@ -90,4 +92,4 @@ updated: 2026-10-26
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Steiner-Khamsi_2024_UNESCO|Steiner-Khamsi, Faul, et al. (2024)]] — 确立 ECDAN 作为连接政策、科研、多边与第三部门，推进关系型知识交流的代表性网络中介（pp. 8, 15, 51）。
+> - [[Argument_Steiner-Khamsi_2024_UNESCO|Steiner-Khamsi, Faul, et al. (2024)]] — 确立 ECDAN 作为连接政策、科研、多边与[[Social Economy|第三部门]]，推进关系型知识交流的代表性网络中介（pp. 8, 15, 51）。

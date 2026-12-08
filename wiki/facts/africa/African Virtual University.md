@@ -11,7 +11,7 @@ subtype: program
 region: africa
 fact_region: "africa"
 fact_kind: "program"
-fact_related_count: 14
+fact_related_count: 16
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -31,8 +31,10 @@ related_concepts:
   - "[[Knowledge Bank]]"
   - "[[Grandes Ecoles]]"
   - "[[STEM Education]]"
+  - "[[Scaling Up]]"
   - "[[Normal School]]"
   - "[[Multilateral Development Bank]]"
+  - "[[Teacher Qualifications]]"
   - "[[Epistemic Dependence]]"
   - "[[Determinism]]"
   - "[[South-South Cooperation]]"
@@ -45,7 +47,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-22
-updated: 2026-10-30
+updated: 2026-12-08
 ---
 
 # African Virtual University
@@ -69,7 +71,7 @@ updated: 2026-10-30
 ## 方案设计与运行机制
 
 > [!claim] 核心机制假说
-> 该项目确立了“技术跨越与跨国优质资源共享”的[[Distance Education|远程教育]]干预假说：在实体高教基础设施极度滞后且新建校园成本高昂的情境下，依托卫星广播与互联网开放数字基础设施，能够以边际成本递减的模式跨国交付高水平大学课程，实现稀缺优质师资的规模化利用。[[Argument_Zapp_2017_IJED|(Zapp, 2017, pp. 4, 5)]]
+> 该项目确立了“技术跨越与跨国优质资源共享”的[[Distance Education|远程教育]]干预假说：在实体高教基础设施极度滞后且新建校园成本高昂的情境下，依托卫星广播与互联网开放数字基础设施，能够以边际成本递减的模式跨国交付高水平大学课程，实现稀缺优质师资的[[Scaling Up|规模化]]利用。[[Argument_Zapp_2017_IJED|(Zapp, 2017, pp. 4, 5)]]
 
 > [!policy-design] 方案设计
 > - **方案目标** 扩大非洲高等教育尤其是理科[[Normal School|师范教育]]的公平可及性，增强本土高校数字化教学与课程开发能力。
@@ -112,10 +114,10 @@ updated: 2026-10-30
 > [!indicators] 评估指标体系
 > - **投入指标** 跨国[[Multilateral Development Bank|多边开发银行]]累计注资数千万美元，在各参与大学配置了数百个多媒体卫星接收站与微型机房。
 > - **过程与依从性指标** 课程注册率、期末网络考勤合规率与各校学习中心技术设备常态可用率。
-> - **产出与赋权指标** 理工科教师资格考试通过率、多语种数字开放教材下载量及跨国联合学位授予总人数。
+> - **产出与赋权指标** 理工科[[Teacher Qualifications|教师资格]]考试通过率、多语种数字开放教材下载量及跨国联合学位授予总人数。
 
 > [!finding-cards] 核心实证结论
-> - **规模化跨国高教可及性突破** 扎普（[[Argument_Zapp_2017_IJED|Zapp, 2017]]）指出，该项目通过远程数字化网络累计培养了超过 4.3 万名非洲学生，覆盖 27 个国家的 53 所机构，成为全球南方规模最大、持续时间最长的跨国[[Virtual University|虚拟大学]]实验。[[Argument_Zapp_2017_IJED|(Zapp, 2017, p. 5)]]
+> - **[[Scaling Up|规模化]]跨国高教可及性突破** 扎普（[[Argument_Zapp_2017_IJED|Zapp, 2017]]）指出，该项目通过远程数字化网络累计培养了超过 4.3 万名非洲学生，覆盖 27 个国家的 53 所机构，成为全球南方规模最大、持续时间最长的跨国[[Virtual University|虚拟大学]]实验。[[Argument_Zapp_2017_IJED|(Zapp, 2017, p. 5)]]
 > - **缓解基础教育 [[STEM Education|STEM]] 师资匮乏** 专门针对中学数理师资短缺研制的在职进修体系，直接为十余个撒哈拉以南非洲国家批量补充了数万名合格的数理化专任教师。
 > - **推动非洲高校开放教育资源建设** 推动构建了包含数百门多语种同行评议课程的[[Open Knowledge Repository|开放知识库]]，显著降低了非洲本土高校自研数字化教学资源的门槛。
 

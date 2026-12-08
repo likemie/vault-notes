@@ -20,6 +20,7 @@ related_concepts:
   - "[[Placemaking]]"
   - "[[Document]]"
   - "[[Technology Transfer]]"
+  - "[[Social Economy]]"
   - "[[Theoretical Validity]]"
   - "[[Determinism]]"
   - "[[Necessary and Sufficient Conditions]]"
@@ -27,6 +28,7 @@ related_concepts:
   - "[[Clinical Trial]]"
   - "[[Informationalization]]"
   - "[[Intentionality]]"
+  - "[[Entrepreneurial Ecosystem]]"
   - "[[University-Industry Co-location]]"
   - "[[Further Education]]"
   - "[[Industrial District]]"
@@ -34,6 +36,7 @@ related_concepts:
   - "[[International Education]]"
   - "[[Research Universities]]"
   - "[[Learning Analytics]]"
+  - "[[Scaling Up]]"
   - "[[Seed Funding]]"
   - "[[Workforce Development]]"
   - "[[Research Question]]"
@@ -45,7 +48,8 @@ related_theories:
 related_methods:
   - "[[Analytic Framework]]"
   - "[[Questionnaire]]"
-related_persons: []
+related_persons:
+  - "[[Edmund Burke]]"
 related_facts:
   - "[[TUFF]]"
   - "[[Tech Square at Georgia Tech]]"
@@ -69,14 +73,14 @@ part_of: "[[Argument_Hall(Ed.)_2025_Springer]]"
 related_instruments: []
 status: draft
 created: 2026-05-28
-updated: 2026-11-15
+updated: 2026-12-08
 subtype: book-chapter
 publication_type: book
 title: "Argument_Byrne_2025_InnovationCenters"
 argument_key: "Argument_Byrne_2025_InnovationCenters"
 argument_display_title: "Innovation centers and economic development"
 argument_kind: "book"
-argument_related_count: 45
+argument_related_count: 49
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#ede9fe"
@@ -121,7 +125,7 @@ citation_aliases:
 >
 > 本章引用了利益相关者理论(Stakeholder Theory, Freeman, 1984)，借以说明创新中心采取整体性网络建设方式的合理性，但未将其作为正式[[Analytic Framework\|分析框架]](pp.125–126)。
 >
-> TUFF 的实践框架有相当规模的[[Document|文献]]支持。Battelle 技术合作实践（Battelle Technology Partnership Practice）2013 年对北美大学[[Innovation Park\|研究园区]]的调查显示，研究园区附属企业相比非附属企业在就业增长、初创成功率和长期留存收益方面表现显著更好(p.125)。在学术产出方面，Dooley and Kirk(2007)证明了创新中心对大学研发和[[Technology Transfer\|技术转移]]的净正面影响；Chai and Shih(2016)发现产学合作同时提升了中小企业和大型企业的整体研究产出和专利数量。Katz and Ordover(1990)指出，创新园区能够打破大学内部各院系之间的孤岛，或创造出原本不存在的跨学科研发合作激励。区域经济政策层面，Cullum Clark(2022)的研究表明，支持创新的区域政策吸引了移民，移民又推动了本地财富增长和社会经济指标的相对提升，形成正向增长循环。不过，关于较新的产学合作的研究尚不充分，指向利益相关者[[Theoretical Validity\|理论有效性]]的证据目前"更加定性和轶事性"（more qualitative and anecdotal, p.126）。
+> TUFF 的实践框架有相当规模的[[Document|文献]]支持。Battelle 技术合作实践（Battelle Technology Partnership Practice）2013 年对北美大学[[Innovation Park\|研究园区]]的调查显示，研究园区附属企业相比非附属企业在就业增长、初创成功率和长期留存收益方面表现显著更好(p.125)。在学术产出方面，Dooley and Kirk(2007)证明了创新中心对大学研发和[[Technology Transfer\|技术转移]]的净正面影响；Chai and Shih(2016)发现产学合作同时提升了中小企业和大型企业的整体研究产出和专利数量。Katz and Ordover(1990)指出，创新园区能够打破大学内部各院系之间的孤岛，或创造出原本不存在的跨学科研发合作激励。区域经济政策层面，Cullum Clark(2022)的研究表明，支持创新的区域政策吸引了移民，移民又推动了本地财富增长和[[Social Economy|社会经济]]指标的相对提升，形成正向增长循环。不过，关于较新的产学合作的研究尚不充分，指向利益相关者[[Theoretical Validity\|理论有效性]]的证据目前"更加定性和轶事性"（more qualitative and anecdotal, p.126）。
 
 ---
 
@@ -219,7 +223,7 @@ citation_aliases:
 ---
 ### 案例：肯德尔广场 / 剑桥创新中心
 
-16. [[Kendall Square|肯德尔广场]]（[[Kendall Square]]）位于麻省理工学院（MIT）周边，是[[Intentionality|意向性]]网络建设（intentional networking）的典型案例。其核心组织剑桥创新中心（Cambridge Innovation Center, CIC）于 1999 年作为独立机构成立，推动联合办公和跨校跨机构的协同研发。CIC 同时是一个协调化的创业生态系统，通过创建社交和专业活动中心来推动早期开发与投资(p.128)。
+16. [[Kendall Square|肯德尔广场]]（[[Kendall Square]]）位于麻省理工学院（MIT）周边，是[[Intentionality|意向性]]网络建设（intentional networking）的典型案例。其核心组织剑桥创新中心（Cambridge Innovation Center, CIC）于 1999 年作为独立机构成立，推动联合办公和跨校跨机构的协同研发。CIC 同时是一个协调化的[[Entrepreneurial Ecosystem|创业生态系统]]，通过创建社交和专业活动中心来推动早期开发与投资(p.128)。
 
 > [!success|notitle]
 > 据 CIC 网站数据，经过近三十年发展，CIC 已拥有超过 10,000 家客户组织，在全球举办超过 4,000 场活动，其客户累计吸引投资超过 170 亿美元。这些成果同时惠及大波士顿社区和各成员高校，催生了一个产业与创业伙伴之间自我强化的投资与共驻（[[University-Industry Co-location\|co-location]]）循环(p.128)。
@@ -309,7 +313,7 @@ citation_aliases:
 
 19. 联邦资金近年来大幅增加，且呈现明确的两党共同支持（bipartisan support）态势，技术开发和转移已被广泛认可为经济增长和流动性的驱动力(pp.133–134)。
 
-    2022 年《[[CHIPS and Science Act|创造有益激励以生产半导体法案]]》（Creating Helpful Incentives to Produce Semiconductors Act，CHIPS 法案）拨款超过 100 亿美元用于"技术枢纽"（[[Regional Technology and Innovation Hubs|Tech Hubs]]）计划，期限长达五年。2023 年，5 亿美元被正式拨付启动该计划。2024 年 2 月，12 个地点被选定接受能力建设资助（capacity-building grants），用于扩大新兴技术的规模化应用(pp.133–134)。
+    2022 年《[[CHIPS and Science Act|创造有益激励以生产半导体法案]]》（Creating Helpful Incentives to Produce Semiconductors Act，CHIPS 法案）拨款超过 100 亿美元用于"技术枢纽"（[[Regional Technology and Innovation Hubs|Tech Hubs]]）计划，期限长达五年。2023 年，5 亿美元被正式拨付启动该计划。2024 年 2 月，12 个地点被选定接受能力建设资助（capacity-building grants），用于扩大新兴技术的[[Scaling Up|规模化]]应用(pp.133–134)。
 
     [[National Science Foundation|美国国家科学基金会]]（National Science Foundation, NSF）通过其[[Directorate for Technology, Innovation and Partnerships|技术、创新与合作理事会]]（Technology, Innovation, and Partnerships, TIP）也从 2022 年《CHIPS 与科学法案》（CHIPS and Science Act）获得了联邦拨款。2024 年 1 月，NSF TIP 向 10 个区域创新合作体授予了高达 1.6 亿美元的十年期资助，此前已向全国各地的团队授予了 44 项不同的能力建设资助(p.134)。根据[[Brookings Institution|布鲁金斯学会]]（Brookings Institution）的分析，联邦新增创新支出的很大比例将指向基础设施和产业基础较弱、历史上联邦研发资金份额较低的地区(p.137)。这意味着新一批创新中心将面临与硅谷或波士顿截然不同的挑战。
 
@@ -321,7 +325,7 @@ citation_aliases:
 
     特拉华大学（University of Delaware）的教师团队于 2016 年成功争取到[[National Institute of Standards and Technology|美国国家标准与技术研究院]]（National Institute of Standards and Technology, NIST）7000 万美元的资助，建立了国家生物制药制造创新研究所（The National Institute for Innovation in Manufacturing Biopharmaceuticals）。2020 年，一座 1.65 亿美元的最先进设施在其 STAR 园（STAR Park）内落成开放。
 
-    新墨西哥州阿尔伯克基的桑迪亚科技园（Sandia Science and Technology Park）提供了一个创新性创收案例。该园通过向租户和合作伙伴提供光纤数据和通信服务来产生收入，用共享基础设施覆盖行政与管理的运营成本(p.134)。
+    新墨西哥州阿尔[[Edmund Burke|伯克]]基的桑迪亚科技园（Sandia Science and Technology Park）提供了一个创新性创收案例。该园通过向租户和合作伙伴提供光纤数据和通信服务来产生收入，用共享基础设施覆盖行政与管理的运营成本(p.134)。
 
     费城的大学城科学中心建立了全面的整合传播策略，官网面向学生、研究者、初创企业、大公司、投资者和社区居民，每天在全部社交媒体渠道发布内容，同时出版月报和年报(p.133)。
 

@@ -8,9 +8,9 @@ aliases:
 summary: "以多元行动者横向协作、关系协调与异层结构替代垂直科层或纯粹市场的公共治理方式；在批判教育政策与演化科技政策中，阐明国家积极运用特许赋权、资助中介并缔造市场以充当异层担保人，并通过去中心化探索网络引领使命导向的跨部门创新。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 99
-related_level: 9
-related_stars: "💎💎💎"
+related_count: 100
+related_level: 10
+related_stars: "💎💎💎⭐"
 related_color: "#ddd6fe"
 tags:
   - subject/policy-studies
@@ -45,6 +45,7 @@ related_concepts:
   - "[[Apprenticeship]]"
   - "[[Selectivity]]"
   - "[[Quasi-market]]"
+  - "[[Scaling Up]]"
   - "[[Charter Schools]]"
   - "[[International Baccalaureate]]"
   - "[[Educational Management Organisation]]"
@@ -131,7 +132,7 @@ related_arguments:
 confidence: high
 status: stable
 created: 2026-05-04
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
@@ -222,7 +223,7 @@ updated: 2026-12-07
 > |---|---|---|---|
 > | **部落契约合作** | **Ngāi Tahu MoU (2001)** | 教育部与 Te Rūnanga o Ngāi Tahu 签署合作备忘录，发布 60 余个 rohe 部落教育概况 | 打破全国均质行政，将毛利部族（iwi）正式制度化为教育治理核心节点 |
 > | **公共软件商业化** | **[[Assessment Tools for Teaching and Learning\|asTTle]] / e-asTTle 商业化** | 原由奥克兰大学公费开发，后将培训支持外包给私营公司，招标私营资本出资现代化 | 投资伙伴享有收费权并可开发海外商业版，公共资产转为[[Quasi-market\|准市场]]专利产品 |
-> | **慈善信托规模化** | **[[Manaiakalani Education Trust]] (2011)** | 由教育者与商界受托人混合组成，获 [[Foundation North\|ASB 社区信托]]、Spark 基金会与三星资助 | 通过 Manaiakalani Outreach 将技术增强学习推广全国，运营成本转由家庭分摊 |
+> | **慈善信托[[Scaling Up\|规模化]]** | **[[Manaiakalani Education Trust]] (2011)** | 由教育者与商界受托人混合组成，获 [[Foundation North\|ASB 社区信托]]、Spark 基金会与三星资助 | 通过 Manaiakalani Outreach 将技术增强学习推广全国，运营成本转由家庭分摊 |
 > | **咨询联合体竞标** | **Te Toi Tupu 领导力网络 (2009)** | 政府将高校整笔资助改为竞争性合同，由 [[Cognition Education]]、NZCER 等联合中标 | 促成跨国商业咨询公司与大学联合注册 PLD 行业协会，确立商业服务标准 |
 > | **跨国特许教师计划** | **[[Teach First New Zealand]] (TFNZ 2011)** | 纽约 [[Teach Classroom Observation Tool\|Teach]] for All、奥克兰大学、教育部与美资 Robertson 对冲基金会三方合作 | 将英美基于就业的两年制短期师资培养模式植入本土，对接[[Charter Schools\|特许学校]]需求 |
 > | **公费私立[[Partnership Schools Kura Hourua\|伙伴学校]]** | **[[Partnership Schools Kura Hourua]] (PSKH)** | 政府设立授权委员会，批准营利或非营利私营实体运营公费私立特许学校 | 设立慈善支持实体 E Tipu E Rea 承接政府资助，使私营办学获得公法特许 |

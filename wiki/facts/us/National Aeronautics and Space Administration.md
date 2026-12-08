@@ -11,9 +11,9 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 29
-fact_related_level: 2
-fact_related_stars: "⭐⭐"
+fact_related_count: 30
+fact_related_level: 3
+fact_related_stars: "💎"
 fact_related_color: "#dcfce7"
 org_type: government-agency
 headquarters: "Washington, D.C., USA"
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Research Universities]]"
   - "[[Technology Readiness Level]]"
   - "[[Grit]]"
+  - "[[Scaling Up]]"
   - "[[General Purpose Technology]]"
   - "[[Knowledge Production]]"
   - "[[The Sublime]]"
@@ -63,7 +64,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-07
-updated: 2026-11-25
+updated: 2026-12-08
 ---
 
 ---
@@ -128,7 +129,7 @@ updated: 2026-11-25
 > - **载人航天与月球/深空探索** [[Apollo Program|阿波罗计划]]（1969 登月）、航天飞机计划、国际空间站（ISS）及阿尔忒弥斯（Artemis）登月计划。
 > - **深空探测与空间天文望远镜** 哈勃空间望远镜（HST）、詹姆斯·韦布空间望远镜（JWST）、旅行者 1 号与 2 号、好奇号与[[Grit|毅力]]号火星漫游车。
 > - **地球系统科学与气候监测** 运营庞大的对地观测卫星星座，提供全人类共享的大气、海洋、冰盖与生态环境实证监测数据。
-> - **基础工程技术溢出** 早期登月计划直接拉动了集成电路与微芯片的规模化采购，催生了高分子材料、太阳能光伏电池与数字图像传感器（CMOS）等现代[[General Purpose Technology|通用技术]]。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch01|(Karp & Zamiska, 2025, p. 3)]]
+> - **基础工程技术溢出** 早期登月计划直接拉动了集成电路与微芯片的[[Scaling Up|规模化]]采购，催生了高分子材料、太阳能光伏电池与数字图像传感器（CMOS）等现代[[General Purpose Technology|通用技术]]。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch01|(Karp & Zamiska, 2025, p. 3)]]
 
 > [!citation-card] 斯普特尼克危机、科学家互信与 NASA 的创立
 > 1957 年 10 月苏联发射人造卫星后不久，物理学家汉斯·贝特与伊西多·拉比会见了德怀特·艾森豪威尔总统。拉比直言，只要赋予科学家真正的权力并允许其直接接触总统，科学家随时准备提供指引。艾森豪威尔当即对助手下令“务必确保落实”。当时的变革与行动节奏极其迅速，NASA 于次年应运而生。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch01|(Karp & Zamiska, 2025, pp. 7–8)]]

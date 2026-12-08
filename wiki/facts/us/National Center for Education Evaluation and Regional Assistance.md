@@ -11,7 +11,7 @@ subtype: organization
 region: "us"
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 47
+fact_related_count: 49
 fact_related_level: 4
 fact_related_stars: "💎⭐"
 fact_related_color: "#dcfce7"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Evidence Standards]]"
   - "[[Knowledge Mobilisation]]"
   - "[[Heterogeneity]]"
+  - "[[Scaling Up]]"
   - "[[Evidence-Based Education]]"
   - "[[Document]]"
   - "[[Evaluator Independence]]"
@@ -68,6 +69,7 @@ related_facts:
   - "[[MDRC]]"
   - "[[No Child Left Behind Act 2001]]"
   - "[[Title I of the Elementary and Secondary Education Act]]"
+  - "[[Reading First]]"
   - "[[OECD]]"
   - "[[Australian Education Research Organisation]]"
   - "[[Education Innovation and Research]]"
@@ -81,7 +83,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-14
-updated: 2026-10-30
+updated: 2026-12-08
 ---
 
 ---
@@ -99,7 +101,7 @@ updated: 2026-10-30
 
 > [!dev-timeline] 组织发展历程
 > - **2002–2008 — 奠基与金标准确立期** [[Education Sciences Reform Act 2002|ESRA]] 法案通过后设立 NCEE，启动[[What Works Clearinghouse\|有效干预清算中心]]（WWC），明确将高质量[[Randomised Controlled Trials\|随机对照试验]]（RCT）确立为识别因果有效性的黄金标准。2007 年资助并发布全美大规模教育软件现场实验（Dynarski et al., 2007），系统测试 16 款主流阅读与数学软件，首次在国家级评估中揭示了因果效应的高度情境[[Heterogeneity\|异质性]]。[[Argument_Serpell_2020_EducPsychol\|(Serpell, 2020, p. 42)]]
-> - **2009–2015 — 规模化扩张与分层证据驱动** 配合奥巴马政府《美国复苏与再投资法案》（ARRA）和[[Race to the Top|争向顶峰]]（Race to the Top）计划，受托承担总规模达 14 亿美元的投资创新项目（i3）独立评价监督，全面确立分层因果证据审查体系。[[Argument_Edovald_Nevill_2021_ECNUROE\|(Edovald & Nevill, 2021, p. 50)]]
+> - **2009–2015 — [[Scaling Up|规模化]]扩张与分层证据驱动** 配合奥巴马政府《美国复苏与再投资法案》（ARRA）和[[Race to the Top|争向顶峰]]（Race to the Top）计划，受托承担总规模达 14 亿美元的投资创新项目（i3）独立评价监督，全面确立分层因果证据审查体系。[[Argument_Edovald_Nevill_2021_ECNUROE\|(Edovald & Nevill, 2021, p. 50)]]
 > - **2016–至今 — 证据法典深化与英美跨国互鉴** 对接《每个学生都成功法案》（[[Every Student Succeeds Act\|ESSA]]）四大证据层级要求，持续升级 WWC 评价手册至第 5 版；与英国[[Education Endowment Foundation\|教育捐赠基金会]]（EEF）共同构成全球教育现场因果评估的最大双引擎，其资助的试验构成了国际[[Evidence-Based Education\|循证教育]][[Meta-analysis\|元分析]]的基石。[[Argument_Edovald_Nevill_2021_ECNUROE\|(Edovald & Nevill, 2021, p. 56)]]
 
 ---
@@ -121,7 +123,7 @@ updated: 2026-10-30
 
 > [!finding-cards] 核心产品与业务矩阵
 > - **[[What Works Clearinghouse\|WWC]] [[Evidence Standards\|证据标准]]体系** 研制并发布全球教育界采纳最广泛的因果实证审查手册（Handbook v1.0–v5.0），确立包括无保留达到标准（Meets without Reservations）、有保留达到标准（Meets with Reservations）及未达到标准的判定体系。
-> - **全美重大教育法案与项目独立评估** 组织完成对《不让一个孩子掉队法》（[[No Child Left Behind Act 2001\|NCLB]]）、[[Title I of the Elementary and Secondary Education Act\|Title I]] 补偿性资助、全美教育软件效能评估（Dynarski et al., 2007）、[[Charter Schools|特许学校]]扩张、阅读优先（Reading First）、干预响应模型（[[Response to Intervention\|RTI]]）以及 i3 创新基金的数十项全国性因果影响评估报告。[[Argument_Serpell_2020_EducPsychol\|(Serpell, 2020, p. 42)]]; [[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, p. 23)]]
+> - **全美重大教育法案与项目独立评估** 组织完成对《不让一个孩子掉队法》（[[No Child Left Behind Act 2001\|NCLB]]）、[[Title I of the Elementary and Secondary Education Act\|Title I]] 补偿性资助、全美教育软件效能评估（Dynarski et al., 2007）、[[Charter Schools|特许学校]]扩张、[[Reading First|阅读优先]]（Reading First）、干预响应模型（[[Response to Intervention\|RTI]]）以及 i3 创新基金的数十项全国性因果影响评估报告。[[Argument_Serpell_2020_EducPsychol\|(Serpell, 2020, p. 42)]]; [[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, p. 23)]]
 > - **WWC [[Recommendations for Practice\|实践建议]]指南（Practice Guides）** 汇集顶尖专家小组，结合[[Systematic Review\|系统综述]]评级，为学校一线校长和教师提炼关于阅读、数学教学、行为干预及高中防辍学的实证操作指南。
 > - **区域教育实验室网络（REL Network）** 维系全美 10 大区域伙伴联盟，解决各州教育厅与公立学区提出的紧迫地方实证研究需求。
 

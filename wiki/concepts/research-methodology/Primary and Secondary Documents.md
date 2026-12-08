@@ -15,7 +15,7 @@ aliases:
 summary: "一手文献是由事件直接亲历者记录或原始实证研究生成的原始数据材料；二手文献是通过对一手文献的选择、分析、改写或综合形成的派生阐述。在循证教育与社会科学中，一手与二手文献在理解门槛、信息保真度与实践转化效能上呈现出显著的方法学差异。"
 type: concept
 domain: "research-methodology"
-related_count: 50
+related_count: 51
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -44,6 +44,7 @@ related_concepts:
   - "[[Evidence-Based Education]]"
   - "[[Knowledge Mediation]]"
   - "[[Engineered Evidence]]"
+  - "[[Scaling Up]]"
   - "[[Attrition]]"
   - "[[Variable]]"
 related_theories:
@@ -85,7 +86,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-24
-updated: 2026-11-15
+updated: 2026-12-08
 ---
 
 ---
@@ -195,7 +196,7 @@ updated: 2026-11-15
 > > 争论焦点在于是否应当鼓励教育实践者直接阅读一手实证原著。
 > >
 > > - **一手文献坚守者** 担忧二手改写会稀释原始研究的方法学严谨性、情境细节与效度边界。
-> > - **二手转译倡导者** 强调一线教师面临压倒性的时间赤字，结构化转译简报是实现证据规模化通达的现实阶梯。[[Argument_Brown_2017_EducRes|(Brown et al., 2017, pp. 161–162)]]
+> > - **二手转译倡导者** 强调一线教师面临压倒性的时间赤字，结构化转译简报是实现证据[[Scaling Up|规模化]]通达的现实阶梯。[[Argument_Brown_2017_EducRes|(Brown et al., 2017, pp. 161–162)]]
 >
 > > [!axis] 文本转译局限 vs 工件工程化转向
 > > 争论焦点在于优化文本改写能否打破转化瓶颈。

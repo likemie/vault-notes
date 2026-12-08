@@ -11,7 +11,7 @@ subtype: policy
 region: eu
 fact_region: "eu"
 fact_kind: "policy"
-fact_related_count: 13
+fact_related_count: 14
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dbeafe"
@@ -26,6 +26,7 @@ tags:
 related_concepts:
   - "[[Learning Outcomes]]"
   - "[[State Educational Sovereignty]]"
+  - "[[Scaling Up]]"
   - "[[Epistemic Infrastructure]]"
 related_theories: []
 related_methods: []
@@ -46,7 +47,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-28
-updated: 2026-12-05
+updated: 2026-12-08
 ---
 
 ---
@@ -99,7 +100,7 @@ updated: 2026-12-05
 > [!finding-cards] 制度成效与治理影响
 > - **打破主权认证分割** 改变了以往受制于[[State Educational Sovereignty|国家教育主权]]的逐国分散审核体制，建立起超越国界的统一质保流程。[[Argument_Grek_2024_EERJ|(Grek & Russell, 2024, pp. 229–230)]]
 > - **催生质保跨国市场** 赋予联合办学高校跨国选聘质保机构的自主权，推动各成员国质保机构在全欧范围内展开专业声誉竞争，加速了欧洲质保服务的市场化形成（Cone & Brøgger, 2020）。[[Argument_Grek_2024_EERJ|(Grek & Russell, 2024, p. 230)]]
-> - **支撑欧洲大学倡议运转** 为[[European Education Area|欧洲教育区]]框架下的跨国大学联盟提供制度化认证工具，使跨国联合学位的规模化授予成为可操作的现实。[[Argument_Grek_2024_EERJ|(Grek & Russell, 2024, pp. 229–230)]]
+> - **支撑欧洲大学倡议运转** 为[[European Education Area|欧洲教育区]]框架下的跨国大学联盟提供制度化认证工具，使跨国联合学位的[[Scaling Up|规模化]]授予成为可操作的现实。[[Argument_Grek_2024_EERJ|(Grek & Russell, 2024, pp. 229–230)]]
 
 ---
 

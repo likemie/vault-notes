@@ -11,7 +11,7 @@ aliases:
 summary: "面向基础教育一线教师发行的商业化教学实务指南、备课手册与行业期刊，具备极高的实践使用率与即时操作性，但普遍缺乏实证审查并成为教育神经神话与非科学经验的关键传播载体"
 type: concept
 domain: "science-communication"
-related_count: 31
+related_count: 32
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -35,6 +35,7 @@ related_concepts:
   - "[[Empiricism]]"
   - "[[Pragmatic Paradigm]]"
   - "[[Operationalization]]"
+  - "[[Scaling Up]]"
   - "[[Educational Science Communication]]"
   - "[[Knowledge Mediation]]"
   - "[[Student Attitude]]"
@@ -61,7 +62,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-18
-updated: 2026-11-25
+updated: 2026-12-08
 ---
 
 ---
@@ -133,7 +134,7 @@ updated: 2026-11-25
 > **证据中介渠道的质量失控与迷思再生产** 揭示商业出版渠道在缺乏方法学把关的情况下，如何成为[[Learning Styles|学习风格]]等被[[Falsification\|证伪]]假说的避风港与放大器。
 
 > [!claim] [[Argument_Besa_2024_UW\|Besa, 2024]]
-> **指南文献对伪科学[[Neuromyth|神经神话]]的规模化推波助澜** 对德语区在售的 410 部教师实践指南的实证[[Content Analysis\|内容分析]]显示，高达 32%（Krüger & Konrad, 2022）至 40%（Mohajerzad et al., 2022）的指南读物毫无批判性地大肆推介“[[Learning Styles\|学习风格神话]]”（如将学生划分为视觉型、听觉型、动觉型并要求分类施教）。甚至在广为流传的经典教学法手册中（如 Paradies & Linser, 2003），依然将已被心理学界彻底证伪的 Vester（1975）四分法作为正统因材施教方案；商业出版的质量审查缺失使伪科学在基础教育体系中获得了持久的制度化生命力。[[Argument_Besa_2024_UW\|(Besa, 2024, p. 255)]]
+> **指南文献对伪科学[[Neuromyth|神经神话]]的[[Scaling Up|规模化]]推波助澜** 对德语区在售的 410 部教师实践指南的实证[[Content Analysis\|内容分析]]显示，高达 32%（Krüger & Konrad, 2022）至 40%（Mohajerzad et al., 2022）的指南读物毫无批判性地大肆推介“[[Learning Styles\|学习风格神话]]”（如将学生划分为视觉型、听觉型、动觉型并要求分类施教）。甚至在广为流传的经典教学法手册中（如 Paradies & Linser, 2003），依然将已被心理学界彻底证伪的 Vester（1975）四分法作为正统因材施教方案；商业出版的质量审查缺失使伪科学在基础教育体系中获得了持久的制度化生命力。[[Argument_Besa_2024_UW\|(Besa, 2024, p. 255)]]
 
 ---
 

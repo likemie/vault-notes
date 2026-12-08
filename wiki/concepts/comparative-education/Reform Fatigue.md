@@ -8,7 +8,7 @@ aliases:
 summary: "由帕特丽夏·布罗姆利等学者基于全球147国6700项教育改革大数据计量证实、并在施泰纳-哈姆西报告中用于诊断证据利用转型的宏观理论构念，揭示全球新自由主义教育改革浪潮在2000年前后达峰并在2017年前后陷入停滞的全球现象，解释了国际多边组织近年来从倡导自上而下宏观制度立法转向投资中观与基层学校创新规模化的治理转向。"
 type: concept
 domain: "comparative-education"
-related_count: 16
+related_count: 17
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -19,6 +19,7 @@ tags:
   - theme/evidence-informed-policy
 related_concepts:
   - "[[Institutional Exhaustion]]"
+  - "[[Scaling Up]]"
   - "[[Neoliberalism]]"
   - "[[Construct]]"
   - "[[Absorptive Capacity]]"
@@ -43,14 +44,14 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-23
-updated: 2026-11-19
+updated: 2026-12-08
 ---
 
 ---
 
 > [!concept-lens] 概念透镜
 > - **含义** 指主权国家在经历密集的多轮跨国政策引进、自上而下宏观立法与标准规训后，政策系统、行政官僚与一线学校出现吸收过载、抵触懈怠及实质停滞的[[Institutional Exhaustion|制度耗竭]]状态。
-> - **用途** 帮助比较教育与公共政策学者透视为何全球自上而下的政策趋同浪潮在 2017 年前后陷入停滞，并解释国际组织为何转向投资中观（meso-level）与基层学校的具体教学创新规模化。
+> - **用途** 帮助比较教育与公共政策学者透视为何全球自上而下的政策趋同浪潮在 2017 年前后陷入停滞，并解释国际组织为何转向投资中观（meso-level）与基层学校的具体教学创新[[Scaling Up|规模化]]。
 > - **边界** 区别于国家放弃所有渐进式改良，特指[[Neoliberalism|新自由主义]]式大包大揽、根本性宏观制度推倒重来的退潮与微观务实化。
 
 > [!def] Reform Fatigue

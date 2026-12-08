@@ -12,9 +12,9 @@ aliases:
 summary: "连接科学研究发现与实际应用的跨界转化过程。在产学合作中体现为成果商业化漏斗，在学校教育中体现为基于行动理论的再脉络化课例探究，在行政督导中体现为将成功学校研究编码为法定评估常模并服务于国家简化，在宏观立法中体现为依托政策简报的法条采纳，在前沿科技中体现为公共代理人依托嵌入型网络治理引导颠覆性轨道，在硬科技与安全治理中体现为依托共享试验场与首要买家拉动将前沿突破转化为本土实体制造与战略交付能力。"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 139
-related_level: 13
-related_stars: "💎💎💎💎⭐"
+related_count: 140
+related_level: 14
+related_stars: "💎💎💎💎⭐⭐"
 related_color: "#ddd6fe"
 tags:
   - theme/university-industry-collaboration
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Knowledge Mobilisation]]"
   - "[[Champ]]"
   - "[[University-Industry Collaboration]]"
+  - "[[Scaling Up]]"
   - "[[Recontextualization]]"
   - "[[Document]]"
   - "[[Paradigm]]"
@@ -176,7 +177,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-06-03
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
@@ -185,7 +186,7 @@ updated: 2026-12-07
 > **研究转化（Research Translation，在社会科学与教育学中亦称知识转译 Knowledge Translation）** 指将科学研究发现、理论假说和实验室成果转化为实际技术产品、教学干预方案、法定督导常模、国家重大战略[[Technological Trajectories|技术轨道]]、宏观公共政策条文、本土实体制造能力或国家安全与公共治理战略交付的多阶段跨界过渡系统。
 >
 > 该[[Construct|构念]]在当代跨学科[[Knowledge Mobilisation|知识动员]]与国家创新治理研究中包含七个互补的应用[[Champ|场域]]：
-> 1. **高等教育与[[University-Industry Collaboration|产学合作]]场域** 特指从大学实验室科学发现到企业可规模化交付的商业化产品与服务的漏斗转化管道，核心在于克服技术工程风险、市场匹配风险与商业化销售风险。[[Argument_Ramming_2025_CorporateSupport|(Ramming, 2025, pp. 231–232)]]
+> 1. **高等教育与[[University-Industry Collaboration|产学合作]]场域** 特指从大学实验室科学发现到企业可[[Scaling Up|规模化]]交付的商业化产品与服务的漏斗转化管道，核心在于克服技术工程风险、市场匹配风险与商业化销售风险。[[Argument_Ramming_2025_CorporateSupport|(Ramming, 2025, pp. 231–232)]]
 > 2. **微观与中观学校教学场域** 特指将教育实证证据“转译”为一线学校教学策略与校本教研载体的互动过程。这一过程依托因果机制与行动理论（Theories of Action）对外部证据展开本土[[Recontextualization|再脉络化]]与课堂探究试验，区别于去情境化的“剪贴式照搬”（Cutting and Pasting）。[[Argument_Brown_Greany_2018_LPS|(Brown & Greany, 2018, p. 123)]]; [[Argument_Hill_2022_FacilitatingActors|(Hill, 2022, pp. 76–78)]]
 > 3. **教育行政规程与质量审计场域** 特指国家督导机构在法律条文缺乏教学实质指引时，定向查阅并挑选国内外成功学校实证[[Document|文献]]，经行政裁量将其转译编码为十项法定评估常模；以及在专题质量审计中预先编制单一[[Paradigm|范式]]知识综述，由传播秘书处终审定稿清洗对宏观课程缺陷的批判，将研究证据转译为服务于[[State Simplification|国家简化]]与既定行政指控的问责工具。[[Argument_Segerholm_Lindgren_Novak_2022_SJER|(Segerholm et al., 2022, pp. 647–653)]]
 > 4. **国家宏观立法与联邦治理场域** 特指教育学者立足于突发事件驱动的[[Policymaking Chronosystem|政策制定时间系统]]，突破传统学术审慎与过度免责的文化壁垒，通过[[Legislative Policy Brief|立法政策简报]]起草法定示范条文、在国会常设委员会听证会作证，将实证研究实质性嵌入国家法律与规章的政治转化过程。[[Argument_Serpell_2020_EducPsychol|(Serpell, 2020, pp. 39–42, 45–46)]]

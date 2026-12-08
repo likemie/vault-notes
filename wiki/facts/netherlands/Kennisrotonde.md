@@ -10,7 +10,7 @@ subtype: organization
 region: netherlands
 fact_region: "netherlands"
 fact_kind: "organization"
-fact_related_count: 22
+fact_related_count: 23
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dcfce7"
@@ -35,6 +35,7 @@ related_concepts:
   - "[[Research Utilization]]"
   - "[[Research Question]]"
   - "[[Research-Practice Gap]]"
+  - "[[Scaling Up]]"
   - "[[Cumulative Knowledge Base]]"
   - "[[Educational Brokerage Agency]]"
   - "[[Evidence-Informed Practice]]"
@@ -55,7 +56,7 @@ related_arguments:
 confidence: high
 status: draft
 created: '2026-09-13'
-updated: 2026-11-02
+updated: 2026-12-08
 ---
 
 ---
@@ -99,7 +100,7 @@ updated: 2026-11-02
 
 > [!tension] 实践中介的制度优势与张力（[[Argument_Burns_Schuller_2022_BrokerageAgencies\|Burns & Schuller, 2022, p. 62]]）
 > - **制度优势：语言适配与需求驱动** Kennisrotonde 以母语运作且完全响应实践者需求，使证据距离"实践可用性"大为缩短，是对"[[Research-Practice Gap\|研究-实践鸿沟]]"的直接制度响应。相比依托国际英语文献的大型清算中心（如 [[What Works Clearinghouse\|WWC]]），其本土语言优势与需求驱动机制使其能触达更广泛的基层教师群体。
-> - **制度局限：情境稀释与规模化风险** 高度情境化的定制问答服务在规模复制时面临"情境稀释"的系统性风险：当问答覆盖范围扩展至全国不同教育文化情境时，通用化回答的实践针对性可能下降；此外，响应所有来自基层的问题可能使机构疲于应付具体细节，从而挤压对更宏观知识累积与二阶综述的投入。
+> - **制度局限：情境稀释与[[Scaling Up|规模化]]风险** 高度情境化的定制问答服务在规模复制时面临"情境稀释"的系统性风险：当问答覆盖范围扩展至全国不同教育文化情境时，通用化回答的实践针对性可能下降；此外，响应所有来自基层的问题可能使机构疲于应付具体细节，从而挤压对更宏观知识累积与二阶综述的投入。
 > - **与"元中介"目标的配合关系** [[Argument_Burns_Schuller_2022_BrokerageAgencies\|Burns and Schuller (2022)]]指出，Kennisrotonde 等基层中介工具代表了"单体机构层面的深耕基石"，但仍须与跨国元中介协作网络（"中介的中介"）相互嵌套，才能共同支撑[[Cumulative Knowledge Base\|累积性知识库]]的系统建构。
 
 ---

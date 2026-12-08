@@ -12,9 +12,9 @@ subtype: policy
 region: brazil
 fact_region: "brazil"
 fact_kind: "policy"
-fact_related_count: 9
-fact_related_level: 0
-fact_related_stars: "☆"
+fact_related_count: 10
+fact_related_level: 1
+fact_related_stars: "⭐"
 fact_related_color: "#dbeafe"
 issuing_organization: "巴西联邦政府社会发展与消除饥饿部（MDS）"
 tags:
@@ -26,6 +26,7 @@ tags:
 related_concepts:
   - "[[Conditional Cash Transfers]]"
   - "[[Champ]]"
+  - "[[Scaling Up]]"
   - "[[South-South Cooperation]]"
   - "[[Triangular Cooperation]]"
   - "[[Paradigm]]"
@@ -39,7 +40,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-25
-updated: 2026-10-25
+updated: 2026-12-08
 ---
 
 ---
@@ -71,7 +72,7 @@ updated: 2026-10-25
 > [!dev-timeline] 政策时间线
 > - **2003 年 10 月 — 制度创立** 巴西联邦政府整合学校补助金（Bolsa Escola）、食品补助金等设立统一的 Bolsa Família。[[Argument_Stone_2020_PolSoc|(Stone et al., 2020, p. 13)]]
 > - **2004 年 1 月 — 立法确立** 巴西国会通过第 10836 号联邦法律确立长期法定地位，建立覆盖全国的统一登记册。
-> - **2006–2010 年 — 规模化与全球辐射** 覆盖家庭突破 1200 万户，巴西基尼系数出现显著持续下降，被[[World Bank|世界银行]]等跨国多边机构评选为全球社会保护旗舰案例，成为[[South-South Cooperation|南南合作]]与[[Triangular Cooperation|三方合作]]的主要输出产品。[[Argument_Stone_2020_PolSoc|(Stone et al., 2020, pp. 12–13)]]
+> - **2006–2010 年 — [[Scaling Up|规模化]]与全球辐射** 覆盖家庭突破 1200 万户，巴西基尼系数出现显著持续下降，被[[World Bank|世界银行]]等跨国多边机构评选为全球社会保护旗舰案例，成为[[South-South Cooperation|南南合作]]与[[Triangular Cooperation|三方合作]]的主要输出产品。[[Argument_Stone_2020_PolSoc|(Stone et al., 2020, pp. 12–13)]]
 > - **2021–2023 年 — 调整与制度恢复** 经历博索纳罗政府更名为 Auxílio Brasil，2023 年卢拉重返执政后恢复原名并强化儿童早期营养与教育进阶考核。
 
 ---

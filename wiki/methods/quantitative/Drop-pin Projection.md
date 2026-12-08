@@ -12,7 +12,7 @@ summary: "一种用于测度与可视化科研人员全生命周期学术发表�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 16
+method_related_count: 17
 method_related_level: 1
 method_related_stars: "⭐"
 method_related_color: "#dcfce7"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Document]]"
   - "[[Heterogeneity]]"
   - "[[Creativity]]"
+  - "[[Scaling Up]]"
   - "[[Sleeping Beauty in Science]]"
 related_theories:
   - "[[Random Impact Rule]]"
@@ -49,7 +50,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-30
-updated: 2026-11-11
+updated: 2026-12-08
 ---
 
 ---
@@ -156,7 +157,7 @@ updated: 2026-11-11
 ---
 
 > [!method-fit] 适用场景与比较优势
-> - **克服精英名单抽样偏差** 既往[[Creativity|创造力]]研究主要局限于诺贝尔奖得主等极少数名家，图钉投影依托算法消歧可规模化应用于普通科研人员，完整还原学术共同体的全景样态。[[Argument_Wang_Barabasi_2021_Cambridge_Unit02|(Wang & Barabási, 2021, pp. 51–53)]]
+> - **克服精英名单抽样偏差** 既往[[Creativity|创造力]]研究主要局限于诺贝尔奖得主等极少数名家，图钉投影依托算法消歧可[[Scaling Up|规模化]]应用于普通科研人员，完整还原学术共同体的全景样态。[[Argument_Wang_Barabasi_2021_Cambridge_Unit02|(Wang & Barabási, 2021, pp. 51–53)]]
 > - **无缝连接反事实打乱算法** 图钉坐标的形式化使得研究者能够在保持图钉横向位置与数量（生产力）完全不变的前提下，通过对图钉高度进行蒙特卡洛洗牌，快速构建生涯序列置换反事实零模型。[[Argument_Wang_Barabasi_2021_Cambridge_Unit02|(Wang & Barabási, 2021, pp. 52–54)]]
 
 ---

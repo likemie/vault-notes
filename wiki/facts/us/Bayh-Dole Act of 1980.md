@@ -11,7 +11,7 @@ subtype: policy
 region: us
 fact_region: "us"
 fact_kind: "policy"
-fact_related_count: 42
+fact_related_count: 44
 fact_related_level: 4
 fact_related_stars: "💎⭐"
 fact_related_color: "#dbeafe"
@@ -37,11 +37,13 @@ related_concepts:
   - "[[Institutional Review Board]]"
   - "[[Clinical Trial]]"
   - "[[Research Translation]]"
+  - "[[De-risking]]"
   - "[[Academic Freedom]]"
   - "[[Alienation]]"
   - "[[Financialization of Higher Education]]"
   - "[[Academic Engagement]]"
   - "[[Market Fundamentalism]]"
+  - "[[Scaling Up]]"
 related_theories:
   - "[[Developmental Network State]]"
   - "[[Academic Capitalism]]"
@@ -74,7 +76,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-05-26
-updated: 2026-11-15
+updated: 2026-12-08
 ---
 
 ---
@@ -170,7 +172,7 @@ updated: 2026-11-15
 > - **400%** （专利激增） 1988–2003 年间全美大学教师年专利授权量由 800 项上升至 3200 项。[[Argument_Atkinson_2008_TIS|(Atkinson & Blanpied, 2008, p. 40)]]
 > - **\$7.1B** （规模） 2023 年美国大学获得的产业界合作研发资助总额突破 71 亿美元。[[Argument_Susalka_Carbone_2025_IP_Web|(Susalka & Carbone, 2025, p. 273)]]
 > - **~70% → <60%** （联邦资助占比下降） 联邦研发拨款占高校研究总支出的比重由 1991 年的 ~70% 持续滑落至 2021 年的 <60%。
-> - **\$35m vs \$500m+** 紫杉醇案例中 NIH 收回的全部版税总额（3500 万美元）对比仅联邦医保 Medicare 购买该药支出的总额（超 5 亿美元），量化揭示了公共去风险与私人暴利的悬殊反差。[[Argument_Block_2008_PS|(Block, 2008, pp. 195–196)]]
+> - **\$35m vs \$500m+** 紫杉醇案例中 NIH 收回的全部版税总额（3500 万美元）对比仅联邦医保 Medicare 购买该药支出的总额（超 5 亿美元），量化揭示了公共[[De-risking|去风险]]与私人暴利的悬殊反差。[[Argument_Block_2008_PS|(Block, 2008, pp. 195–196)]]
 
 ---
 
@@ -207,4 +209,4 @@ updated: 2026-11-15
 > - **对话 三螺旋理论** 该法案是政府通过“国家立法”激活大学与产业界重叠交织的经典政策工具，标志着国家[[Systems of Innovation|创新系统]]从单向分工向动态螺旋演进的关键转折点。[[Argument_Boccanfuso_Hall_2025_OrgStrategy|(Boccanfuso & Hall, 2025b, p. 52)]]
 > - **对话 [[Academic Capitalism|学术资本主义]]理论** 法案构成了学术界向市场靠拢、高校主动探索创收与资本积累的最核心法律基础设施，直接加速了高等教育机构的组织转型。[[Argument_Schulze-Cleven_2017_HE|(Schulze-Cleven et al., 2017, pp. 800–801)]]
 > - **对话 [[Developmental Network State|发展型网络国家]]理论** 该法案虽然赋予大学与小企业专利自主权以激发商业化动力，但在[[Market Fundamentalism|市场原教旨主义]]主导下将知识窄化为排他性私有商品，催生了阻碍产学研深度协作的制度藩篱。[[Argument_Block_2008_PS|(Block, 2008, pp. 177, 196–198)]]
-> - **对话 [[Science, The Endless Frontier 1945|布什报告]]与战后科学契约** 布什报告奠定了战后联邦对大学基础研究的公共财政支持契约；而三十五年后的《拜杜法案》则完成了这一契约的商业化闭环，解决了纯科学知识如何规模化转化为国家实体生产力的制度堵点。[[Argument_Atkinson_2008_TIS|(Atkinson & Blanpied, 2008, pp. 40–42)]]
+> - **对话 [[Science, The Endless Frontier 1945|布什报告]]与战后科学契约** 布什报告奠定了战后联邦对大学基础研究的公共财政支持契约；而三十五年后的《拜杜法案》则完成了这一契约的商业化闭环，解决了纯科学知识如何[[Scaling Up|规模化]]转化为国家实体生产力的制度堵点。[[Argument_Atkinson_2008_TIS|(Atkinson & Blanpied, 2008, pp. 40–42)]]

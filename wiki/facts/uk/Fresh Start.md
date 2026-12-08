@@ -9,7 +9,7 @@ subtype: program
 region: uk
 fact_region: "uk"
 fact_kind: "program"
-fact_related_count: 14
+fact_related_count: 15
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -22,6 +22,7 @@ tags:
   - evidence-based-education
   - random-assignment
 related_concepts:
+  - "[[Scaling Up]]"
   - "[[Positivism]]"
   - "[[Empiricism]]"
   - "[[Causality]]"
@@ -45,13 +46,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
 
 > [!claim] 项目定位
-> Fresh Start 是英国[[Education Endowment Foundation|教育捐赠基金会]]（EEF）资助、由[[Stephen Gorard|斯蒂芬·戈拉德]]等学者（Gorard, Siddiqui, & See, 2016）独立评估的中学一年级（11–12 岁）阅读滞后学生合成拼读（Read Write Inc. Fresh Start）补救干预项目；该项目既成为 EEF 早期规模化现场 [[Randomised Controlled Trials|RCT]] 的代表案例，也因[[Pre-test and Post-test|前测]]基线失衡与因果机制追问缺席而受到[[Critical Realism|批判实在论]]学者的深度审计。[[Argument_Wrigley_2018_BERJ|(Wrigley, 2018, p. 5)]]; [[Argument_Wrigley_2019_ERE|(Wrigley & McCusker, 2019, p. 117)]]
+> Fresh Start 是英国[[Education Endowment Foundation|教育捐赠基金会]]（EEF）资助、由[[Stephen Gorard|斯蒂芬·戈拉德]]等学者（Gorard, Siddiqui, & See, 2016）独立评估的中学一年级（11–12 岁）阅读滞后学生合成拼读（Read Write Inc. Fresh Start）补救干预项目；该项目既成为 EEF 早期[[Scaling Up|规模化]]现场 [[Randomised Controlled Trials|RCT]] 的代表案例，也因[[Pre-test and Post-test|前测]]基线失衡与因果机制追问缺席而受到[[Critical Realism|批判实在论]]学者的深度审计。[[Argument_Wrigley_2018_BERJ|(Wrigley, 2018, p. 5)]]; [[Argument_Wrigley_2019_ERE|(Wrigley & McCusker, 2019, p. 117)]]
 
 > [!program-context] 项目背景
 > - **目标群体与介入时机** 针对刚升入英国中学一年级（11–12 岁）、存在阅读困难或读写能力未达预期标准的学业滞后学生，提供集中拼读补习。[[Argument_Wrigley_2019_ERE|(Wrigley & McCusker, 2019, p. 117)]]

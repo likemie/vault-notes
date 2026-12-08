@@ -12,7 +12,7 @@ aliases:
 summary: "由皮埃尔·阿祖莱、本杰明·F·琼斯、金丹·J与哈维尔·米兰达（Azoulay, Jones, Kim & Miranda, 2020）基于 270 万家企业全量普查税收微观数据揭示的经验构念；指在极速成长与颠覆性商业创业中，创始人成功概率随实际生理年龄呈现单调递增并于中年成熟期（45 至 50 岁后期）达到顶峰，彻底否定了风险投资界与大众传媒中盲目崇拜青年神童的认知偏差。"
 type: concept
 domain: "science-policy"
-related_count: 18
+related_count: 19
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -25,6 +25,7 @@ tags:
 related_concepts:
   - "[[Creativity]]"
   - "[[Cognitive Bias]]"
+  - "[[Scaling Up]]"
   - "[[Citation Distribution]]"
   - "[[Paradigm]]"
   - "[[Falsification]]"
@@ -69,7 +70,7 @@ updated: 2026-12-08
 > *The youth=creative dogma is not limited to science – it is deeply ingrained in the world of entrepreneurship as well. Indeed, the average age of the winner of the TechCrunch awards in Silicon Valley is 31, and those named "Top Entrepreneurs" by Inc. and Entrepreneur magazines have an average age of 29. Similarly, the average age of the founders backed by one of the best-known VC firms, Sequoia, is 33, and those supported by Matrix Ventures were on average 36. But does youth imply success in Silicon Valley? By combining tax-filing data, US Census information, and other federal datasets, researchers compiled a list of 2.7 million company founders. Their analysis revealed that, contrary to popular thinking, the best entrepreneurs tend to be middle-aged. Among the fastest-growing new tech companies, the average founder was 45 at the time of founding. Furthermore, a 50-year-old entrepreneur is nearly twice as likely to have a runaway success as a 30 year old... you would do better, on average, by betting on the older one.*
 
 > [!boundary]- 概念边界
-> - 不等于普通低门槛生活服务型个体自雇（如社区便利店、本地外包维修）。该概念严格针对具备跨地域扩张潜能、技术专利转化能力与极端规模化雇佣增量的极速成长企业。
+> - 不等于普通低门槛生活服务型个体自雇（如社区便利店、本地外包维修）。该概念严格针对具备跨地域扩张潜能、技术专利转化能力与极端[[Scaling Up|规模化]]雇佣增量的极速成长企业。
 > - 不等于年长学者仅凭个人发表成果数量即可实现创业成功。概念强调的是经过多年产业前沿探索所积累的团队组织、资金筹措与市场洞察等综合实践资本，单纯学院式资历不自动转化为商业成长胜率。
 
 ---

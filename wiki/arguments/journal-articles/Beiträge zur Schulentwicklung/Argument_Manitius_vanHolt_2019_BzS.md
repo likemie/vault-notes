@@ -7,7 +7,7 @@ title: "Argument_Manitius_vanHolt_2019_BzS"
 argument_key: "Argument_Manitius_vanHolt_2019_BzS"
 argument_display_title: "Transfer als Gegenstand von Programmatik und Forschung. Einige Diskursbeobachtungen"
 argument_kind: "journal-article"
-argument_related_count: 74
+argument_related_count: 77
 argument_related_level: 7
 argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -48,6 +48,7 @@ related_concepts:
   - "[[Student Attitude]]"
   - "[[Variable]]"
   - "[[Recontextualization]]"
+  - "[[Scaling Up]]"
   - "[[Subject Didactics]]"
   - "[[Regionness]]"
   - "[[Heterogeneity]]"
@@ -57,6 +58,7 @@ related_concepts:
   - "[[Total War]]"
   - "[[International Education]]"
   - "[[Ontology]]"
+  - "[[Evidence-Based Medicine]]"
   - "[[Evidence-Based Education]]"
   - "[[External Validity]]"
   - "[[Instructional Design]]"
@@ -78,6 +80,7 @@ related_concepts:
   - "[[Praxis]]"
   - "[[Philosophical Aesthetics]]"
   - "[[Research Scope]]"
+  - "[[Implementation Science]]"
 related_theories:
   - "[[Complexity Theory]]"
   - "[[Organizational Culture]]"
@@ -112,7 +115,7 @@ related_arguments:
   - "[[Argument_Burns_Schuller_2022_BrokerageAgencies]]"
 status: completed
 created: 2026-09-26
-updated: 2026-12-03
+updated: 2026-12-08
 ---
 ---
 
@@ -200,7 +203,7 @@ updated: 2026-12-03
 > [!row-contrast] 德语区历史模型试验与新治理工具转移成效实证横向对比
 > | 改革计划或治理工具 | 核心设计与干预载体 | 转移模式与组织路径 | 基层成效反馈与实践局限 | 关键文献与案例来源 |
 > |---|---|---|---|---|
-> | **[[SINUS]] 与 Sinus-Transfer** | [[Bund-Länder-Kommission für Bildungsplanung und Forschungsförderung\|联邦与各州教育规划与科研促进委员会（BLK）]]数理教学联合改进模型试验 | 跨校教研网络与学科教师同侪共研 | 形成局部优质教学单元，但全域规模化扩散阻力显著 | Krebs and Prenzel (2008); Stadler et al. (2007) |
+> | **[[SINUS]] 与 Sinus-Transfer** | [[Bund-Länder-Kommission für Bildungsplanung und Forschungsförderung\|联邦与各州教育规划与科研促进委员会（BLK）]]数理教学联合改进模型试验 | 跨校教研网络与学科教师同侪共研 | 形成局部优质教学单元，但全域[[Scaling Up\|规模化]]扩散阻力显著 | Krebs and Prenzel (2008); Stadler et al. (2007) |
 > | **[[Chemie im Kontext\|CHiK]]（Chemie im Kontext）** | 中学化学情境化教学大纲创新扩散 | 高校[[Subject Didactics\|学科教学论]]专家指导校本教研组 | 教师概念转变周期长，依赖持续外部专家支持 | Demuth et al. (2008) |
 > | **[[Schulen im Team]]** | 鲁尔区[[Regionness\|区域性]]多校网络协同发展项目 | 自组织干预、校际同侪结对与共同备课 | 揭示学校组织[[Heterogeneity\|异质性]]对转移[[Absorptive Capacity\|吸收能力]]的差异化制约 | van Holt (2014) |
 > | **外部学校督导（Schulinspektion）** | [[Output-Oriented Governance\|产出导向治理]]下的普查式办学质量核查 | 自上而下行政视导、量规打分与视导报告反馈 | 报告在单体学校常被搁置，难以自发转化为内涵发展行动 | Demski (2017); |
@@ -246,7 +249,7 @@ updated: 2026-12-03
 
 面对理论空白，部分循证倡导者试图直接从医学转化模式中寻找现成答案，但这种跨学科类比掩盖了教育现场的[[Ontology|本体论]]独特性。
 
-> [!sub-claim] 1. 教育实践充满情境复杂性与多元价值诉求，无法照搬循证医学的标准化临床转化模式
+> [!sub-claim] 1. 教育实践充满情境复杂性与多元价值诉求，无法照搬[[Evidence-Based Medicine|循证医学]]的标准化临床转化模式
 
 在[[Evidence-Based Education|循证教育]]讨论中，人们常借用循证医学（Evidence-Based Medicine, EBM）经验，主张教师应依照实证指南开展标准化施教。然而，两类学科在研究对象与转化机制上存在深刻的本体论张力：
 
@@ -376,7 +379,7 @@ updated: 2026-12-03
 
 > [!warning] 自述局限与[[Research Scope|研究边界]]
 > - **[[Discourse|话语]]观察的探索性与概览性定位** 作为编著全书的导论性综述，论证侧重于勾勒德语区教育转移的宏观政策话语与实证研究现状，并未开展独立的大[[Sample Size Determination|样本量]]化或深入个案质性调查。
-> - **德语区中层中介实体实证数据的不足** 虽然中层机构（各州立研究所与[[School Inspection|学校督导]]）在制度设计中居于枢纽地位，但受制于德语区既有实证研究的严重空白，对中层界面微观运作的论述仍主要依托政策文本与英美实施科学理论的间接观照。
+> - **德语区中层中介实体实证数据的不足** 虽然中层机构（各州立研究所与[[School Inspection|学校督导]]）在制度设计中居于枢纽地位，但受制于德语区既有实证研究的严重空白，对中层界面微观运作的论述仍主要依托政策文本与英美[[Implementation Science|实施科学]]理论的间接观照。
 > - **未直接消解转移研究的既有缺口** 文集各章在反映转移议题多样性的同时，德语区转移研究在理论建构、概念精确化与国际成果吸收上的诸多历史欠账并不会因单一部文集而彻底消除，仍需学界展开持久的学科自觉与跨界研究。
 
 ---

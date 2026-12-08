@@ -10,9 +10,9 @@ aliases:
 summary: "以学习者自主生成新知、依托经验证据推论、行使认识能动性并参与共同体批判协商为核心的教学取向，在适切支架与指导协同下对促进概念理解与远迁移显著优于单一直接讲授"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 88
-related_level: 8
-related_stars: "💎💎⭐⭐"
+related_count: 90
+related_level: 9
+related_stars: "💎💎💎"
 related_color: "#ddd6fe"
 tags:
   - concept/pedagogy
@@ -61,6 +61,7 @@ related_concepts:
   - "[[Heterogeneity]]"
   - "[[Dependent Variable]]"
   - "[[Literature Review]]"
+  - "[[Scaling Up]]"
   - "[[Causality]]"
   - "[[Scientific Reasoning]]"
   - "[[Teacher Expectations]]"
@@ -100,6 +101,7 @@ related_facts:
   - "[[PISA]]"
   - "[[Thinking Schools, Learning Nation]]"
   - "[[Teach Less, Learn More]]"
+  - "[[Baltimore County Public Schools]]"
   - "[[Students and Teachers Accessing Tomorrow]]"
   - "[[TIMSS]]"
   - "[[Web-based Inquiry Science Environment]]"
@@ -119,7 +121,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-20
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 > [!def] Inquiry-Based Learning
@@ -250,7 +252,7 @@ updated: 2026-12-07
 > [!warning|limits] 适用局限
 > 探究式教学的顺利实施对师资专业素养与教学环境设计提出了极高要求。若教师缺乏实时诊断学生推理困境的能力，或数字化平台缺乏自适应[[Scaffolding\|脚手架]]，探究活动极易退化为低效的形式主义或造成严重认知超载。[[Argument_DeJong_2023_ERR\|(De Jong et al., 2023, pp. 8–9)]]
 >
-> 此外，探究式教学的常态化落地深度受制于宏观制度环境与评价机制。在新加坡“[[Thinking Schools, Learning Nation|思考型学校，学习型国家]]”（Thinking Schools, Learning Nation, TSLN）与“[[Teach Less, Learn More|少教多学]]”（Teach Less, Learn More, TLLM）改革实证中，尽管国家削减教学大纲并投入丰富探究资源，但在高利害升学统考与严密[[Performance Indicators|绩效指标]]锁定的制度约束下，基层教师普遍采取避险策略，倾向于将探究思维矮化为可操练的答题技巧，使探究实践边缘化并退回机械讲授模式。[[Argument_Gopinathan_2007_GSE\|(Gopinathan, 2007, pp. 60–63)]] 美国巴尔的摩郡公立学校（BCPS）全学区 [[Students and Teachers Accessing Tomorrow|STAT]] [[Technology Infusion|技术整合]]项目的五年纵向观察（1,162 次课堂观摩）亦显示，即使课堂形态大幅转向学生中心并广泛使用数字设备，探究式学习与[[Project-Based Learning|项目式学习]]在历年观摩中出现频率依然偏低；评价者将其归因于课标覆盖的实践上限，即在不忽视州与学区课程标准要求的基础知识与技能前提下，单节教案可容纳的高耗时高阶策略存在上限，直接讲授与个别化学习在覆盖宽广课程时更省时且更易执行。[[Argument_Ross_Morrison_2021_ECNUROE\|(Ross & Morrison, 2021, pp. 118–119)]]
+> 此外，探究式教学的常态化落地深度受制于宏观制度环境与评价机制。在新加坡“[[Thinking Schools, Learning Nation|思考型学校，学习型国家]]”（Thinking Schools, Learning Nation, TSLN）与“[[Teach Less, Learn More|少教多学]]”（Teach Less, Learn More, TLLM）改革实证中，尽管国家削减教学大纲并投入丰富探究资源，但在高利害升学统考与严密[[Performance Indicators|绩效指标]]锁定的制度约束下，基层教师普遍采取避险策略，倾向于将探究思维矮化为可操练的答题技巧，使探究实践边缘化并退回机械讲授模式。[[Argument_Gopinathan_2007_GSE\|(Gopinathan, 2007, pp. 60–63)]] 美国[[Baltimore County Public Schools|巴尔的摩郡公立学校]]（BCPS）全学区 [[Students and Teachers Accessing Tomorrow|STAT]] [[Technology Infusion|技术整合]]项目的五年纵向观察（1,162 次课堂观摩）亦显示，即使课堂形态大幅转向学生中心并广泛使用数字设备，探究式学习与[[Project-Based Learning|项目式学习]]在历年观摩中出现频率依然偏低；评价者将其归因于课标覆盖的实践上限，即在不忽视州与学区课程标准要求的基础知识与技能前提下，单节教案可容纳的高耗时高阶策略存在上限，直接讲授与个别化学习在覆盖宽广课程时更省时且更易执行。[[Argument_Ross_Morrison_2021_ECNUROE\|(Ross & Morrison, 2021, pp. 118–119)]]
 
 ---
 
@@ -329,7 +331,7 @@ updated: 2026-12-07
 > | [[Argument_DeJong_2023_ERR\|De Jong et al. (2023, p. 4)]]<br>（引述 Minner et al., 2010） | 138 项包含探究要素的实证研究（42 项严格受控比较研究） | [[Systematic Review\|系统综述]]与受控实验亚组分析 | 概念知识习得与探究饱和度 | 全样本中 51% 报告正向效应，仅 2% 为负向；42 项受控研究中 55% 证实高探究饱和度显著优于低探究，仅 1 项（2%）低探究占优 | 具有统计学显著性 | 跨越数十年理科实证研究，推翻了直接教学在概念知识上普遍优于探究的断言 |
 > | [[Argument_DeJong_2023_ERR\|De Jong et al. (2023, pp. 4–5)]]<br>（引述 Smetana & Bell, 2012） | 61 项[[Computer Simulation\|计算机模拟]]探究与讲授/实验对比研究 | 系统[[Literature Review\|文献综述]] | 科学理解与概念掌握 | 49 项研究（80%）表明计算机模拟探究组具有明显学业优势 | 定性实证梳理 | 强调计算机模拟必须配套高质量支持结构方能充分发挥探究效能 |
 > | [[Argument_DeJong_2023_ERR\|De Jong et al. (2023, pp. 5–6)]]<br>（引述 PISA 2015 / Chen et al., 2017; Teig, 2022） | [[PISA\|国际学生评估项目]]（PISA）2015 与[[TIMSS\|国际数学与科学趋势研究]]（TIMSS）跨国大规模评估数据（数十万中学生） | 大规模横截面多层相关分析与非线性多项式回归 | 探究教学频次与科学[[Academic Achievement\|学业成绩]] | 探究活动频次与科学成绩呈显著倒 U 型曲线（Curvilinear）；探究与教师直接指导融合时增益最大 | 跨国跨数据库高度稳健 | 证明过度开放的高频探究或单一机械灌输均非最优，最佳效益来自直接指导与探究的有机结合 |
-> | [[Argument_DeJong_2023_ERR\|De Jong et al. (2023, p. 6)]]<br>（引述 Linn et al., 2014; Krajcik et al., 2014; Songer et al., 2009） | 涵盖全州与学区数万名学生的多年期课程改革项目（如基于网络的探究科学环境 [[Web-based Inquiry Science Environment\|WISE]]、全要素科学调查课程 IQWST） | 课程级长周期准实验与全州统考追踪 | 标准化科学统考成绩与概念理解表现 | 接受完整探究课程的学生在全州标准化科学统考中的及格率与高分率显著超越学区对照组 | 跨多年、跨学校大规模队列效应稳健 | 强力反驳了探究教学无法提升宏观标准化测验成绩的质疑，证实结构化探究课程的规模化优势 |
+> | [[Argument_DeJong_2023_ERR\|De Jong et al. (2023, p. 6)]]<br>（引述 Linn et al., 2014; Krajcik et al., 2014; Songer et al., 2009） | 涵盖全州与学区数万名学生的多年期课程改革项目（如基于网络的探究科学环境 [[Web-based Inquiry Science Environment\|WISE]]、全要素科学调查课程 IQWST） | 课程级长周期准实验与全州统考追踪 | 标准化科学统考成绩与概念理解表现 | 接受完整探究课程的学生在全州标准化科学统考中的及格率与高分率显著超越学区对照组 | 跨多年、跨学校大规模队列效应稳健 | 强力反驳了探究教学无法提升宏观标准化测验成绩的质疑，证实结构化探究课程的[[Scaling Up\|规模化]]优势 |
 > | [[Argument_Wecker_2016_ZfE\|Wecker et al. (2016, p. 30)]] | 方法学审计：《[[Visible Learning\|可见的学习]]》对探究式教学元分析[[Standard Error\|标准误]]的计算审查 | [[Meta-meta-analysis\|二级元分析]]算法审计 | 汇总[[Standard Error\|标准误]]计算准确性 | 报告的标准误 $0.092$ 系两项一阶元分析标准误 $0.154$ 与 $0.030$ 的未加权简单算术均值 $(0.154+0.030)/2$ | 比高精度子研究误差虚假放大 3 倍以上 | 揭露二级综合严重违反样本聚合提高精度的公理，证实粗放平均对探究教学统计精度的扭曲 |
 > | [[Argument_DeJong_2023_ERR\|Strand-Cary & Klahr (2008, cited in De Jong et al., 2023, p. 3)]] | 小学三、四年级学生 | 变量控制策略教学：显性直接教学 vs. 探究式主动发现 | 变量控制策略掌握率与跨情境迁移成绩 | 即时后测与延迟迁移测试两组得分高度均等 | 组间差异无统计学显著性（等效） | 受控课堂实验；表明探究教学与直接教学在程序与概念掌握上均具同等有效性 |
 > | [[Argument_DeJong_2023_ERR\|Chase & Klahr (2017, cited in De Jong et al., 2023, p. 3)]] | 小学高年级学生 | 物理概念学习：学生自主设计与探究 vs. 教师直接讲授方案 | 深度概念理解与跨情境远迁移测验 | 自主设计探究组在解释性因果机制与迁移任务得分显著占优 | 显著高于直接讲授组 | 实验室受控实验；证实自主权衡[[Variable\|变量]]关系有助于深层认知表征的重构 |

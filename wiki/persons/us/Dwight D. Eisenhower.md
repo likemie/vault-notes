@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 20
+person_related_count: 22
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -25,9 +25,11 @@ tags:
   - theme/science-policy
   - theme/democracy
 related_concepts:
+  - "[[Elite Capture]]"
   - "[[Grandes Ecoles]]"
   - "[[Academic Freedom]]"
   - "[[Document]]"
+  - "[[Scaling Up]]"
   - "[[Big Science]]"
   - "[[Technological Republic]]"
   - "[[Paradigm]]"
@@ -54,14 +56,14 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-08
-updated: 2026-11-11
+updated: 2026-12-08
 ---
 
 ---
 
 > [!person-profile] 人物档案
 > - **身份位置** 美国陆军五星上将、第 34 任美国总统（1953–1961），哥伦比亚大学前校长（1948–1953）。
-> - **核心角色** 二战盟军欧洲远征军最高统帅，领导诺曼底登陆；冷战时期因应[[Sputnik Shock 1957|苏联卫星危机]]，搭建[[President's Science Advisory Committee|总统科学顾问委员会]]（PSAC）直通最高决策层，推动联邦科研资助格局向民用自由基础探索转移；在 1961 年告别演说中深刻预警军工复合体与技术官僚精英俘获公共政策的双重治理风险。
+> - **核心角色** 二战盟军欧洲远征军最高统帅，领导诺曼底登陆；冷战时期因应[[Sputnik Shock 1957|苏联卫星危机]]，搭建[[President's Science Advisory Committee|总统科学顾问委员会]]（PSAC）直通最高决策层，推动联邦科研资助格局向民用自由基础探索转移；在 1961 年告别演说中深刻预警军工复合体与技术官僚[[Elite Capture|精英俘获]]公共政策的双重治理风险。
 > - **代表贡献** 签署法案创建[[National Aeronautics and Space Administration|美国国家航空航天局]]（NASA）与国防部高级研究计划局（[[DARPA]]）；签署《[[National Defense Education Act of 1958|国防教育法]]》（NDEA）；重组[[President's Science Advisory Committee|总统科学顾问委员会]]（PSAC）；首次提出并系统警示军工复合体与科技精英俘获公共政策的宪政危机。
 
 > [!citation-card] 科技精英俘获公共政策的宪政危险
@@ -111,7 +113,7 @@ updated: 2026-11-11
 ---
 
 > [!influence-path] 影响路径
-> - **科技政策与资助路径** 因应苏联卫星危机重构白宫科学咨询建制（PSAC），推动立法出台《国防教育法》，打通了联邦财政对大学自由基础科学的长期规模化拨款通道。[[Argument_Yang_2017_MUE|(杨九斌, 2017, pp. 37–38)]]
+> - **科技政策与资助路径** 因应苏联卫星危机重构白宫科学咨询建制（PSAC），推动立法出台《国防教育法》，打通了联邦财政对大学自由基础科学的长期[[Scaling Up|规模化]]拨款通道。[[Argument_Yang_2017_MUE|(杨九斌, 2017, pp. 37–38)]]
 > - **[[Big Science|大科学]]与国家工程路径** 签署法案创建 NASA 与 DARPA，确立了太空竞赛与前沿国防颠覆性技术研发的战略组织平台。
 > - **民主治理与宪政反思路径** 告别演说关于“军工复合体”与“科技精英俘获”的诊断，成为批判技术官僚专断与审视现代科技治理制度张力的经典理论基准。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch06|(Karp & Zamiska, 2025, p. 71)]]
 

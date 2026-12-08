@@ -13,7 +13,7 @@ aliases:
 summary: "指未达到学术合署最低贡献标准，仅因行政职权、实验室空间提供、资金获取或人际礼遇而被列入正式署名名单的学术失范现象；其发生率随团队规模膨胀呈显著非线性上升，在依赖位次贡献序的学科中尤为普遍，主要受学术职称晋升激励与科层权力交换驱动。"
 type: concept
 domain: "science-policy"
-related_count: 21
+related_count: 22
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Alienation]]"
   - "[[Heterogeneity]]"
   - "[[Alphabetical Authorship]]"
+  - "[[Scaling Up]]"
   - "[[Science Programs]]"
   - "[[Author Contribution Disclosures]]"
   - "[[Creativity]]"
@@ -52,7 +53,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-10-30"
-updated: 2026-11-15
+updated: 2026-12-08
 ---
 
 ---
@@ -130,7 +131,7 @@ updated: 2026-11-15
 ---
 
 > [!dev-timeline] 概念演变
-> - **20 世纪中叶 — 团队规模化萌生阶段** 随着大[[Science Programs|科学项目]]兴起，合著人数迅速递增，资助人挂名与教研室主任惯例列名现象初现端倪。
+> - **20 世纪中叶 — 团队[[Scaling Up|规模化]]萌生阶段** 随着大[[Science Programs|科学项目]]兴起，合著人数迅速递增，资助人挂名与教研室主任惯例列名现象初现端倪。
 > - **2000s — 实证调查与伦理规训阶段** 国际医学期刊编辑委员会（ICMJE）出台四项合署资格标准，实证研究证实 33% 成果存在不当合署。[[Argument_Wang_Barabasi_2021_Cambridge_Unit06|(Wang & Barabási, 2021, p. 143)]]
 > - **2010s — 细粒度[[Author Contribution Disclosures|贡献声明]]推行阶段** 期刊通过强制自陈各个具体任务分工，试图利用信息透明度遏制纯粹名义挂名空间。[[Argument_Wang_Barabasi_2021_Cambridge_Unit06|(Wang & Barabási, 2021, p. 137)]]
 > - **2026 — 学术门阀网络与成果向上摄取批判** 豪布罗克等系统批判学术领主庇护体系下的赠礼署名（Gift Authorship）与互引卡特尔，揭示资深学术权威对青年学者[[Creativity|创造力]]成果的无偿向上摄取机制。[[Argument_Haubrock_2026_NHB|(Haubrock et al., 2026)]]

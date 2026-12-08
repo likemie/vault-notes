@@ -11,9 +11,9 @@ subtype: program
 region: us
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 19
-fact_related_level: 1
-fact_related_stars: "⭐"
+fact_related_count: 21
+fact_related_level: 2
+fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
 period: "2002–至今"
 initiator_organization: "科罗拉多大学博尔德分校（University of Colorado Boulder）与卡尔·威曼（Carl E. Wieman，获 NSF 等资助）"
@@ -30,8 +30,10 @@ related_concepts:
   - "[[Independent Variable]]"
   - "[[Counterfactual]]"
   - "[[Rote Learning]]"
+  - "[[Scientific Reasoning]]"
   - "[[Computer Simulation]]"
   - "[[Academic Achievement]]"
+  - "[[Student Attitude]]"
   - "[[Self-Efficacy]]"
   - "[[Variable]]"
   - "[[Causality]]"
@@ -54,7 +56,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-21
-updated: 2026-12-01
+updated: 2026-12-08
 ---
 
 ---
@@ -94,9 +96,9 @@ updated: 2026-12-01
 ---
 
 > [!finding-cards] 核心实证结论
-> - **跨学科概念理解与科学推理的全面领先** 权威[[Meta-analysis\|元分析]]与系列对照实验（d'Angelo et al., 2014；Wieman et al., 2008）表明，在相同教学时长下，使用 PhET 开展探究的学生在定性概念测试与因果推理能力上显著超越仅听讲传统课件或观看教师板书的学生（$p < .05$）。
+> - **跨学科概念理解与[[Scientific Reasoning|科学推理]]的全面领先** 权威[[Meta-analysis\|元分析]]与系列对照实验（d'Angelo et al., 2014；Wieman et al., 2008）表明，在相同教学时长下，使用 PhET 开展探究的学生在定性概念测试与因果推理能力上显著超越仅听讲传统课件或观看教师板书的学生（$p < .05$）。
 > - **实体实验与[[Computer Simulation\|虚拟仿真]]的协同增效** 对比研究发现，纯实体实验因器材接触不良或读数误差常导致学生忽视核心规律；而“先用 PhET 探索纯净因果规律、再开展实体实验连接现实噪音”的组合，取得了最高的[[Academic Achievement\|学业成就]]与动手技能。（Moore & Perkins, 2018）
-> - **显著提升情意态度与科学兴趣** 视觉化与高交互性显著改善了学生对物理化学的恐惧心理，提升了学习[[Self-Efficacy\|自我效能感]]。
+> - **显著提升情意[[Student Attitude|态度]]与科学兴趣** 视觉化与高交互性显著改善了学生对物理化学的恐惧心理，提升了学习[[Self-Efficacy\|自我效能感]]。
 
 ---
 

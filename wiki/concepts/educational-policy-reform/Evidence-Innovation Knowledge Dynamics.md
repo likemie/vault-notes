@@ -8,7 +8,7 @@ aliases:
 summary: "由 Noémi Révai (2020) 在 OECD 提出的知识动力学模型，旨在修复证据动员与教育创新长期割裂的断层，将知识动员重塑为面向教学难题解决与创新的知识创生全流程。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 24
+related_count: 26
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -18,6 +18,7 @@ tags:
   - theme/educational-innovation
   - theme/teacher-knowledge
 related_concepts:
+  - "[[Scaling Up]]"
   - "[[Knowledge Mobilisation]]"
   - "[[Problem Solving]]"
   - "[[Knowledge Production]]"
@@ -42,6 +43,7 @@ related_methods:
   - "[[Randomised Controlled Trials]]"
 related_persons: []
 related_facts:
+  - "[[AIMS Programme]]"
   - "[[OECD]]"
 related_arguments:
   - "[[Argument_Torres_2022_KMModels]]"
@@ -50,13 +52,13 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-09-12'
-updated: 2026-11-03
+updated: 2026-12-08
 ---
 
 ---
 
 > [!def] Evidence-Innovation Knowledge Dynamics
-> 证据-创新知识动力学（Evidence-Innovation Knowledge Dynamics）指在教育生态系统中，教师直面实践难题时，将外部学术研究证据与本土教学情境深度嵌合，经由实验、调试与再创造生成实践新知识，并推动新知识向全系统扩散的动态循环模型（Révai, 2020; [[Argument_Torres_2022_KMModels\|Torres, 2022b, pp. 49–51]]）。该模型的核心理论贡献在于 **“修复”（repair）** 了教育政策中长期存在的体制断层——政策制定者往往一方面孤立谈论规模化推广教育创新（Scaling Innovation），另一方面片面强调提高证据利用率（Increasing Evidence Use），而知识动力学模型证明两者本质上是不可分割、相互共生的有机统一体。
+> 证据-创新知识动力学（Evidence-Innovation Knowledge Dynamics）指在教育生态系统中，教师直面实践难题时，将外部学术研究证据与本土教学情境深度嵌合，经由实验、调试与再创造生成实践新知识，并推动新知识向全系统扩散的动态循环模型（Révai, 2020; [[Argument_Torres_2022_KMModels\|Torres, 2022b, pp. 49–51]]）。该模型的核心理论贡献在于 **“修复”（repair）** 了教育政策中长期存在的体制断层——政策制定者往往一方面孤立谈论[[Scaling Up|规模化推广]]教育创新（Scaling Innovation），另一方面片面强调提高证据利用率（Increasing Evidence Use），而知识动力学模型证明两者本质上是不可分割、相互共生的有机统一体。
 
 > [!concept-lens] 概念透镜
 > - **含义** 指向证据利用与教学创新交融发生时的知识生命周期，将[[Knowledge Mobilisation\|知识动员]]实质界定为**面向[[Problem Solving\|问题解决]]的“知识创生”（Knowledge Creation）过程**。
@@ -66,7 +68,7 @@ updated: 2026-11-03
 > [!citation-card] Révai 论修复证据动员与教育创新的体制断层
 > 这项工作旨在‘修复’教育领域中为了证据而进行的知识动员与为了创新而进行的[[Knowledge Building Theory|知识建构]]之间断裂的纽带。当今的政策问题往往要么关注扩大创新努力的规模，要么关注提高证据的使用率，而未能认识到两者在实践中往往且确实应当相伴而行。[[Argument_Torres_2022_KMModels\|Torres, 2022b, p. 49; Révai, 2020, p. 18]]
 >
-> *This work aims to 'repair' the broken link in education between knowledge mobilisation for evidence and knowledge construction for innovation. It notes that policy questions today tend to relate to scaling innovation efforts or to increasing evidence use instead of acknowledging that the two often do and, indeed, should go together.*
+> *This work [[AIMS Programme|aims]] to 'repair' the broken link in education between knowledge mobilisation for evidence and knowledge construction for innovation. It notes that policy questions today tend to relate to scaling innovation efforts or to increasing evidence use instead of acknowledging that the two often do and, indeed, should go together.*
 
 > [!boundary]- 概念边界
 > - 不等于机械照搬的循证处方（Prescriptive Evidence Use） — 模型拒绝自上而下的脚本化教学，强调研究证据必须在教师的课堂调试与试验中被重塑。

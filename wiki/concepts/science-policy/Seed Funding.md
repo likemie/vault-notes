@@ -10,7 +10,7 @@ aliases:
 summary: "科技与教育政策中的敏捷启动与制度培育机制。涵盖公共机构在早期基于概念验证给予的小额启动资金，以重大产学中心为载体、依托日落条款促使自建多元造血功能的引导工具，以及直接拨发基层的校本创新种子资金。"
 type: concept
 domain: "science-policy"
-related_count: 20
+related_count: 23
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -24,18 +24,21 @@ related_concepts:
   - "[[Proof of Concept Programs]]"
   - "[[University-Industry Collaboration]]"
   - "[[Sunset Provisions]]"
+  - "[[Scaling Up]]"
   - "[[Technology Transfer]]"
   - "[[Knowledge Production]]"
   - "[[Chain of Evidence]]"
   - "[[Funding Exit Mechanism]]"
   - "[[Institutional Complementarity]]"
   - "[[Star Scientists]]"
+  - "[[Inquiry-Based Learning]]"
   - "[[University-Based Research Center]]"
   - "[[Network Governance]]"
 related_theories: []
 related_methods: []
 related_instruments: []
 related_persons:
+  - "[[Saravanan Gopinathan]]"
   - "[[Erich Bloch]]"
   - "[[Erica Fuchs]]"
 related_facts:
@@ -50,7 +53,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-04
-updated: 2026-11-18
+updated: 2026-12-08
 ---
 
 ---
@@ -64,7 +67,7 @@ updated: 2026-11-18
 > [!concept-lens] 概念透镜
 > - **含义** 标识了公共资本从单纯的“终身包办供养”转向“阶段性启动催化与手段放大”的资助理念转变。
 > - **用途** 解释颠覆性早期探索如何跨越“0到1”门槛，以及国家重大科研中心如何通过日落条款防范对公帑的永久性制度依赖。
-> - **边界** 区别于面向成熟课题的大额规模化项目拨款（Scale-up Grant）与不带问责考核的常规行政经费包干。
+> - **边界** 区别于面向成熟课题的大额[[Scaling Up|规模化]]项目拨款（Scale-up Grant）与不带问责考核的常规行政经费包干。
 
 > [!citation-card] 种子资助作为国家创新的第一波筛选器
 > 一旦你获得了 DARPA 的种子资助并攻克了一个关键疑点，你就可以直接去申请 NSF 资助。到那时你的点子已经被学界知晓，你已经发表了一两篇文章，NSF 的评审专家就会认可这是个好方向。NSF 的资助通常处于第二波，而 DARPA 提供了至关重要的初始种子资助。[[Argument_Fuchs_2010_RP|(Fuchs, 2010, p. 1142)]]
@@ -124,8 +127,8 @@ updated: 2026-11-18
 > [!concept-proposition] 命题四｜自下而上的定额种子基金能够赋能基层专业自主并激发微观教学创新
 > **基层赋能与微观实验生态** 探讨教育公共治理如何通过去中心化的定额种子基金跳过层层科层审批，直接激活学校基层的创新活力。
 
-> [!claim] Gopinathan, S.
-> **校本创新种子基金对基层活力的激活** 戈皮纳坦考察新加坡“少教多学”改革指出，为破除自上而下行政规训对教学探索的抑制，教育部向每所公立小学定额拨发十万新元校本创新种子基金（seed money），赋予基层教研团队充分的微观试验裁量权。这种小额、非竞争性的种子资助机制，有效降低了教师尝试探究式教学与校本特色课程的试错成本，构成了自下而上催化微观教学法创新的制度支架。[[Argument_Gopinathan_2007_GSE|(Gopinathan, 2007, p. 62)]]
+> [!claim] [[Saravanan Gopinathan|Gopinathan, S.]]
+> **校本创新种子基金对基层活力的激活** 戈皮纳坦考察新加坡“[[Teach Less, Learn More|少教多学]]”改革指出，为破除自上而下行政规训对教学探索的抑制，教育部向每所公立小学定额拨发十万新元校本创新种子基金（seed money），赋予基层教研团队充分的微观试验裁量权。这种小额、非竞争性的种子资助机制，有效降低了教师尝试[[Inquiry-Based Learning|探究式教学]]与校本特色课程的试错成本，构成了自下而上催化微观教学法创新的制度支架。[[Argument_Gopinathan_2007_GSE|(Gopinathan, 2007, p. 62)]]
 
 ---
 

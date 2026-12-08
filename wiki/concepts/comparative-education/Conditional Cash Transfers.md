@@ -8,7 +8,7 @@ aliases:
 summary: "一种起源于拉美并广泛扩散至全球的社会与教育干预政策模式，通过向低收入家庭定期发放现金补贴，强制要求其履行儿童入园入学出勤率、定期接受基础健康检查等明确的教育与人力资本投资义务。"
 type: concept
 domain: "comparative-education"
-related_count: 11
+related_count: 12
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -25,6 +25,7 @@ related_concepts:
   - "[[School Choice]]"
   - "[[Paradigm]]"
   - "[[Policy Network]]"
+  - "[[Scaling Up]]"
 related_theories:
   - "[[Human Capital Theory]]"
 related_facts:
@@ -36,7 +37,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-10-25
-updated: 2026-11-03
+updated: 2026-12-08
 ---
 
 ---
@@ -93,7 +94,7 @@ updated: 2026-11-03
 ---
 
 > [!concept-proposition] 命题二｜官僚与专家网络的跨国穿梭加速了有条件现金转移支付的多边扩散
-> **[[Policy Network|政策网络]]与跨国机构吸纳** 探讨全球南方本土设计专家如何通过身份转换打通多边通道，推动方案的全球规模化落地。
+> **[[Policy Network|政策网络]]与跨国机构吸纳** 探讨全球南方本土设计专家如何通过身份转换打通多边通道，推动方案的全球[[Scaling Up|规模化]]落地。
 
 > [!claim] Stone, D., Porto de Oliveira, O., & Pal, L. A.
 > **专家流动驱动全球输出** 深度参与拉美 CCTs 方案设计与实操的一线专家与官僚，通过进入[[World Bank|世界银行]]、美洲开发银行等国际多边系统任职，将源于拉美本土的治理模型迅速推向撒哈拉以南非洲和东南亚数十个国家。[[Argument_Stone_2020_PolSoc|(Stone et al., 2020, pp. 12–13)]]

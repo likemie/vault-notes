@@ -9,10 +9,10 @@ aliases:
 summary: "卡罗尔·巴奇提出的批判政策分析框架，主张政策通过特定问题表征主动建构治理对象而非中立解决既定客观问题；依托六个递进问题解构政策底层假设、历史谱系、话语沉默、主体化效果与抗争可能。"
 type: theory
 theory_field: "sociology-of-education"
-theory_related_count: 28
-theory_related_level: 2
-theory_related_stars: "⭐⭐"
-theory_related_color: "#e0e7ff"
+theory_related_count: 30
+theory_related_level: 3
+theory_related_stars: "💎"
+theory_related_color: "#ede9fe"
 related_count: 22
 related_level: 2
 related_stars: "⭐⭐"
@@ -36,9 +36,11 @@ related_concepts:
   - "[[Education Export]]"
   - "[[Competition State]]"
   - "[[Document]]"
+  - "[[Scaling Up]]"
   - "[[Doxa]]"
   - "[[Epistemological Beliefs]]"
   - "[[Epoché]]"
+  - "[[Social Economy]]"
   - "[[Research Question]]"
   - "[[Policy Network]]"
   - "[[Neoliberalism]]"
@@ -60,7 +62,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-06
-updated: 2026-11-19
+updated: 2026-12-08
 ---
 
 ---
@@ -87,7 +89,7 @@ updated: 2026-11-19
 > - **2009 — 六步分析框架形式化** 巴奇出版《政策分析：问题被表征为什么？》，将 WPR 正式确立为包含六个递进问题与自我反思准则（Question 7）的系统[[Operationalization|操作化]]框架。
 > - **2016 — 后结构政策分析方法论深化** 巴奇与古德温出版专著，进一步阐明 WPR 与生命政治、空间技术及主体化实践的[[Ontology|本体论]]衔接。
 > - **2024 — 教师教育标准化政策解构** [[Argument_Skourdoumbis_2024_AER|Skourdoumbis and Rowe (2024)]] 运用 WPR 框架分析澳大利亚《强劲开端》教师教育改革报告，揭示政策如何将教师短缺表征为师范培训质量缺陷，并通过对过度工作量的系统性沉默为外部商业审计铺路。
-> - **2025 — [[Education Export|教育出口]]政策中[[Competition State|竞争国家]]治理理性与主体性企业化剖析** [[Argument_Kuortti_2025_JEdPolicy|Kuortti (2025)]] 运用 WPR 框架对芬兰教育出口政策[[Document|文献]]进行系统解构，通过提炼六大子问题表征分析矩阵，揭示政策如何将公立教育表征为缺乏商业技能与可规模化产品的管理缺陷，并分析其如何消解福利国家法治底线并推动教职人员向教育型企业家自我规训。
+> - **2025 — [[Education Export|教育出口]]政策中[[Competition State|竞争国家]]治理理性与主体性企业化剖析** [[Argument_Kuortti_2025_JEdPolicy|Kuortti (2025)]] 运用 WPR 框架对芬兰教育出口政策[[Document|文献]]进行系统解构，通过提炼六大子问题表征分析矩阵，揭示政策如何将公立教育表征为缺乏商业技能与可[[Scaling Up|规模化]]产品的管理缺陷，并分析其如何消解福利国家法治底线并推动教职人员向教育型企业家自我规训。
 
 ---
 
@@ -114,7 +116,7 @@ updated: 2026-11-19
 ---
 
 > [!theory-proposition] 命题二｜政策表征依赖特定话语沉默与二元范畴以排除竞争性解释
-> 特定问题表征之所以能维持统治地位，关键在于其对替代性视角施加的“系统性沉默”。政策文本通过二元对立分类（如公立垄断对立于市场活力、封闭停滞对立于开放竞争），把结构性社会经济矛盾与公共福利责任排除在审议议程之外。此命题属于 Bacchi (2009) 话语权力分析的核心机制。[[Argument_Kuortti_2025_JEdPolicy|(Kuortti, 2025, pp. 384–385)]]
+> 特定问题表征之所以能维持统治地位，关键在于其对替代性视角施加的“系统性沉默”。政策文本通过二元对立分类（如公立垄断对立于市场活力、封闭停滞对立于开放竞争），把结构性[[Social Economy|社会经济]]矛盾与公共福利责任排除在审议议程之外。此命题属于 Bacchi (2009) 话语权力分析的核心机制。[[Argument_Kuortti_2025_JEdPolicy|(Kuortti, 2025, pp. 384–385)]]
 
 > [!example|notitle]
 > [[Argument_Kuortti_2025_JEdPolicy|Kuortti (2025)]] 发现，芬兰教育出口政策将公立教育缺乏出口表征为“现行法律法规僵化阻碍”，其代价是系统性遮蔽了法律作为公民基本受教育权法定屏障的宪制功能，对教育在社会福利网络中的深层情境嵌入性保持绝对沉默。

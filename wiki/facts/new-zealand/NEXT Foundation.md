@@ -9,7 +9,7 @@ subtype: organization
 region: "new-zealand"
 fact_region: "new-zealand"
 fact_kind: "organization"
-fact_related_count: 21
+fact_related_count: 22
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dcfce7"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[School Leadership]]"
   - "[[Charter Schools]]"
   - "[[Academic-Administrator Entrepreneurs]]"
+  - "[[Scaling Up]]"
   - "[[Indirect Costs of Research]]"
   - "[[Informationalization]]"
   - "[[Document]]"
@@ -52,7 +53,7 @@ related_arguments:
   - "[[Argument_ONeill_2016_Report]]"
 status: active
 created: '2026-10-16'
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
@@ -98,7 +99,7 @@ updated: 2026-12-07
 
 > [!finding-cards] 核心产品与业务矩阵
 > - **[[Springboard Trust|跳板信托]]战略领导力项目** 全额资助低阶学区公立校长接受[[McKinsey & Company|麦肯锡]]商业咨询模式的战略规划辅导。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, p. 56)]]
-> - **马奈卡拉尼推广倡议（Manaiakalani Outreach）** 资助贫困学区 1:1 Chromebook 数字化教学试验向基督城、西海岸及北地大区规模化复制。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, p. 56)]]
+> - **马奈卡拉尼推广倡议（Manaiakalani Outreach）** 资助贫困学区 1:1 Chromebook 数字化教学试验向基督城、西海岸及北地大区[[Scaling Up|规模化]]复制。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, p. 56)]]
 > - **先行者教育领航资助** 设立专项奖学金吸引名校优秀毕业生赴薄弱中学任教。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, p. 72)]]
 > - **教育科技文凭奖学金（The Mind Lab）** 全额补贴公立教师攻读数字化教育技术应用研究生证书。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, pp. 56–57)]]
 

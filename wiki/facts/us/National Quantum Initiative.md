@@ -11,19 +11,21 @@ subtype: program
 region: "us"
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 18
-fact_related_level: 1
-fact_related_stars: "⭐"
+fact_related_count: 21
+fact_related_level: 2
+fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
 period: "2018–至今"
 initiator_organization: "National Science and Technology Council"
 related_concepts:
   - "[[Big Science]]"
   - "[[Research Universities]]"
+  - "[[Scaling Up]]"
   - "[[Megascience Installations]]"
   - "[[Industry Affiliate Program]]"
   - "[[Early-Career Researchers]]"
   - "[[Engineering Education]]"
+  - "[[Horizontal Coordination]]"
   - "[[Open-Mindedness]]"
 related_methods:
   - "[[Quasi-Experimental Designs]]"
@@ -39,10 +41,12 @@ related_facts:
   - "[[Materials Genome Initiative]]"
 related_arguments:
   - "[[Argument_NSTC_2024_MicroelectronicsResearch]]"
+related_persons:
+  - "[[Edmund Burke]]"
 confidence: high
 status: active
 created: 2026-10-10
-updated: 2026-11-19
+updated: 2026-12-08
 ---
 
 ---
@@ -54,7 +58,7 @@ updated: 2026-11-19
 > - **立项时间 / 周期** 2018 财年通过联邦立法正式启动，首期授权为期 10 年的顶层协调机制与为期 5 年的重点资助预算，2023 年后进入法案重新授权与深化推进阶段。
 > - **发起方与资助机制** 由白宫[[National Science and Technology Council|国家科学技术委员会]]（National Science and Technology Council, NSTC）量子信息科学小组委员会统领设立，能源部、国家科学基金会与商务部国家标准与技术研究院共同出资，累计动用逾数十亿美元跨部门联邦研发专项资金。
 > - **覆盖范围与对象** 辐射全美数十所顶尖[[Research Universities|研究型大学]]、17 所能源部国家实验室、工业界量子科技联盟企业及联邦计量研究机构。
-> - **核心问题导向** 应对全球在量子科学领域的激烈地缘科技竞争，打破传统学科孤岛与微纳制造壁垒，解决量子比特规模化扩展依赖的基础物理机理、超导与自旋芯片制造工艺、极低温界面电子学及精密计量标准的系统性瓶颈。[[Argument_NSTC_2024_MicroelectronicsResearch|(NSTC, 2024, p. 16)]]
+> - **核心问题导向** 应对全球在量子科学领域的激烈地缘科技竞争，打破传统学科孤岛与微纳制造壁垒，解决量子比特[[Scaling Up|规模化]]扩展依赖的基础物理机理、超导与自旋芯片制造工艺、极低温界面电子学及精密计量标准的系统性瓶颈。[[Argument_NSTC_2024_MicroelectronicsResearch|(NSTC, 2024, p. 16)]]
 
 ---
 
@@ -83,13 +87,13 @@ updated: 2026-11-19
 
 > [!actor-grid] 实施协同矩阵
 > - **顶层统筹与政策协调** 白宫 [[National Science and Technology Council|NSTC]] 量子信息科学小组委员会（SCQIS）与国家量子协调办公室负责跨机构战略规划与外交多边合作。
-> - **能源部（[[Department of Energy|DOE]]）** 统领阿贡、布鲁克海文、费米、橡树岭及劳伦斯伯克利等国家实验室，建设大尺度量子计算与材料表征中心。
+> - **能源部（[[Department of Energy|DOE]]）** 统领阿贡、布鲁克海文、费米、橡树岭及劳伦斯[[Edmund Burke|伯克]]利等国家实验室，建设大尺度量子计算与材料表征中心。
 > - **国家科学基金会（[[National Science Foundation|NSF]]）** 资助高校跨学科前沿探索、跨校研究中心、[[Early-Career Researchers|青年学者]]与[[Engineering Education|工程教育]]梯队建设。
 > - **国家标准与技术研究院（NIST）** 研制量子度量与精密基准，管理 [[Quasi-Experimental Designs|QED]]-C [[Industry Affiliate Program|产业联盟]]以培育本土量子元器件制造生态。
 
 > [!pathways] 实施路径与管理
 > - **纵向传导与支持** 联邦各机构依据法案编制专项预算并定期汇报国会，[[Big Science|大科学]]中心采取 5 年期滚动支持并引入严格的中期国际同行评议。
-> - **横向跨部门协同** 与[[National Nanotechnology Initiative|国家纳米技术倡议]]（NNI）、[[Materials Genome Initiative|材料基因组计划]]（MGI）共享微纳加工设备与材料计算平台，打通从微纳制造到量子比特流片的全链条。
+> - **横向[[Horizontal Coordination|跨部门协同]]** 与[[National Nanotechnology Initiative|国家纳米技术倡议]]（NNI）、[[Materials Genome Initiative|材料基因组计划]]（MGI）共享微纳加工设备与材料计算平台，打通从微纳制造到量子比特流片的全链条。
 > - **动态反馈与调整** 针对量子硬件向实用工程转化面临的机台与材料瓶颈，动态增设极低温 CMOS 驱动电路与专用装配套件课题。
 
 ---

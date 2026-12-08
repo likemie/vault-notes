@@ -10,10 +10,10 @@ cssclasses:
   - person-page
 nationality: "netherlands"
 person_region: "netherlands"
-person_related_count: 17
-person_related_level: 1
-person_related_stars: "⭐"
-person_related_color: "#dbeafe"
+person_related_count: 21
+person_related_level: 2
+person_related_stars: "⭐⭐"
+person_related_color: "#e0e7ff"
 born: "1956"
 died: ""
 lifespan: "1956–至今"
@@ -33,8 +33,12 @@ related_concepts:
   - "[[Scaffolding]]"
   - "[[Problem Solving]]"
   - "[[Variable]]"
+  - "[[Instructional Design]]"
+  - "[[Scaling Up]]"
+  - "[[Evidence-Based Teaching]]"
   - "[[Epistemic Agency]]"
   - "[[Document]]"
+  - "[[Theoretical Knowledge]]"
   - "[[Dialogue in Education]]"
 related_theories:
   - "[[Cognitive Load Theory]]"
@@ -49,7 +53,7 @@ related_persons:
 confidence: high
 status: active
 created: 2026-09-21
-updated: 2026-11-15
+updated: 2026-12-08
 ---
 
 ---
@@ -80,10 +84,10 @@ updated: 2026-11-15
 > - **1990 年代 — [[Computer Simulation\|计算机模拟]]探究与[[Discovery Learning\|发现学习]]机理奠基** 系统揭示学生在开放模拟中容易陷入的假设生成偏差与[[Variable\|变量]]控制混乱，确立单纯模拟不足以自发保证学习成效，必须提供[[Scaffolding\|认知支架]]。
 >   - **代表著作** *Scientific discovery learning with computer simulations of conceptual domains* (1998, 与 W. R. van Joolingen 合著).
 > - **2000–2010 年代 — 支架类型学与数字化微世界架构** 提炼出过程约束、状态提示、概念模板等规范支架谱系，主持建设系统化探究支持环境。
->   - **代表著作** *Technological advances for supporting student inquiry in science* (2006); *[[Cognitive Load Theory]], educational research, and instructional design* (2010).
-> - **2014–2021 年代 — 引导式发现原则与欧洲 Go-Lab 生态建设** 提出多媒体学习中的引导式探究原则，将微观认知理论转化为全欧洲跨国规模化开源虚拟实验平台。
+>   - **代表著作** *Technological advances for supporting student inquiry in science* (2006); *[[Cognitive Load Theory]], educational research, and [[Instructional Design|instructional design]]* (2010).
+> - **2014–2021 年代 — 引导式发现原则与欧洲 Go-Lab 生态建设** 提出多媒体学习中的引导式探究原则，将微观认知理论转化为全欧洲跨国[[Scaling Up|规模化]]开源虚拟实验平台。
 >   - **代表著作** *The guided discovery principle in multimedia learning* (2014); *The [[Inquiry-Based Learning\|guided inquiry]] learning principle in multimedia learning* (2021); *Go-Lab: Sharing online labs and inquiry learning applications for science education* (2021).
-> - **2022 年代至今 — 循证教学大辩论与时序协同模型集大成** 领衔反驳认知负荷派将探究矮化为纯发现的不实批评，构建知识目标、认知特质与时序编排三位一体的现代教学[[Paradigm\|范式]]。
+> - **2022 年代至今 — [[Evidence-Based Teaching|循证教学]]大辩论与时序协同模型集大成** 领衔反驳认知负荷派将探究矮化为纯发现的不实批评，构建知识目标、认知特质与时序编排三位一体的现代教学[[Paradigm\|范式]]。
 >   - **代表著作** *Let’s talk evidence – The case for combining inquiry-based and [[Direct Instruction]]* (2023, 第一作者).
 
 ---
@@ -92,7 +96,7 @@ updated: 2026-11-15
 > [[Inquiry-Based Learning\|探究式教学]]与[[Direct Instruction\|直接教学]]绝非水火不容的二元对立。无指导的[[Discovery Learning\|纯发现学习]]固然违背认知负荷规律，但剥夺了学生试错与[[Epistemic Agency\|认识能动性]]的纯直接灌输同样无法达成抗遗忘的深层理解。教学设计的最优路径是将精心设计的[[Scaffolding\|认知支架]]与虚拟微世界深度整合，让学生在有结构约束的环境中体验探索与挫折，并在最适宜的时机精准嵌入直接讲授，实现两种取向的功能互补与时序协同。
 
 > [!citation-card] 论探究教学与直接教学的功能互补性
-> [[Document|文献]]全面且正确地证明，对于获取概念性知识而言，指导式探究教学在总体成效上显著优于单一直接教学。最成功的教学实践往往是将探究置于中心，并在适当时机伴随教师精准的直接解释与模型整合。[[Argument_DeJong_2023_ERR\|(De Jong et al., 2023, p. 1)]]
+> [[Document|文献]]全面且正确地证明，对于获取[[Theoretical Knowledge|概念性知识]]而言，指导式探究教学在总体成效上显著优于单一直接教学。最成功的教学实践往往是将探究置于中心，并在适当时机伴随教师精准的直接解释与模型整合。[[Argument_DeJong_2023_ERR\|(De Jong et al., 2023, p. 1)]]
 >
 > *A more complete and correct interpretation of the literature demonstrates that inquiry-based instruction produces better overall results for acquiring conceptual knowledge than does direct instruction... particularly when students' investigations are supplemented with direct instruction at appropriate junctures.*
 

@@ -28,10 +28,12 @@ related_concepts:
   - "[[Agglomeration Externalities]]"
   - "[[Market Failure]]"
   - "[[Learning by Doing]]"
+  - "[[De-risking]]"
   - "[[Vertical Disintegration]]"
   - "[[Electronic Design Automation]]"
   - "[[Document]]"
   - "[[Market Shaping and Creating]]"
+  - "[[Scaling Up]]"
   - "[[Fair Market Value]]"
   - "[[Assemblage]]"
   - "[[Mobile Devices]]"
@@ -45,7 +47,8 @@ related_methods:
   - "[[Analytic Framework]]"
   - "[[Historical-Comparative Method]]"
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Charles Taylor]]"
 related_facts:
   - "[[CHIPS and Science Act]]"
   - "[[European Chips Act]]"
@@ -71,16 +74,16 @@ sources:
 part_of:
 status: active
 created: 2026-10-04
-updated: 2026-10-29
+updated: 2026-12-08
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Bown_2024_JEconPersp"
 argument_key: "Argument_Bown_2024_JEconPersp"
 argument_display_title: "Semiconductors and modern industrial policy"
 argument_kind: "journal-article"
-argument_related_count: 38
-argument_related_level: 3
-argument_related_stars: "💎"
+argument_related_count: 41
+argument_related_level: 4
+argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
 journal: "Journal of Economic Perspectives"
 book_title: ""
@@ -94,7 +97,7 @@ issuing_organization: ""
 > 半导体产业在全球化分工重组与[[Geopolitics|地缘政治]]竞争加剧的双重背景下，各国政府的产业政策发生了何种[[Paradigm|范式]]转变？面对跨国高度细分的供应链网络与极端地理集中风险，2020 年代以美欧中日为代表的[[Modern Industrial Policy|现代产业政策]]在目标设定、工具组合（巨额补贴、出口管制、投资审查与友岸外包）与实施机制上有何本质特征，又将带来怎样的经济效率损失、[[Agglomeration Externalities|集聚外部性]]稀释与长期结构性风险？
 
 > [!claim] 核心主张
-> 当代半导体产业政策已发生根本性范式演进：由 20 世纪 80 年代以纠正[[Market Failure|市场失灵]]（集聚外部性与[[Learning by Doing|干中学]]）和追求经济效率为导向的传统贸易与补贴政策，全面转变为由国家安全、地缘政治博弈与供应链去风险主导的 [[Modern Industrial Policy|现代产业政策]]；然而，在高度 [[Vertical Disintegration|纵向离散]] 的跨国供应链网络中，试图通过补贴重建本土制造或遏制对手技术扩散的政策干预，不可避免地会削弱集聚经济红利、推高全球生产成本，并可能在成熟制程领域诱发严重的全球结构性产能过剩。
+> 当代半导体产业政策已发生根本性范式演进：由 20 世纪 80 年代以纠正[[Market Failure|市场失灵]]（集聚外部性与[[Learning by Doing|干中学]]）和追求经济效率为导向的传统贸易与补贴政策，全面转变为由国家安全、地缘政治博弈与供应链[[De-risking|去风险]]主导的 [[Modern Industrial Policy|现代产业政策]]；然而，在高度 [[Vertical Disintegration|纵向离散]] 的跨国供应链网络中，试图通过补贴重建本土制造或遏制对手技术扩散的政策干预，不可避免地会削弱集聚经济红利、推高全球生产成本，并可能在成熟制程领域诱发严重的全球结构性产能过剩。
 
 > [!concept-lens] 阅读透镜
 > - **对象** 全球半导体产业从 20 世纪中叶至今的产业组织演进、供应链地理分布与主要大国产业政策实践。
@@ -158,7 +161,7 @@ issuing_organization: ""
 在产业起步期，半导体制造具有高昂的固定研发成本与显著的[[Learning by Doing|干中学]]效应，美国政府通过大规模政府采购充当了首要市场培育者。
 
 > [!policy-context] 早期美国产业政策特征
-> - **政府采购承担前期高额研发** [[Department of Defense|美国国防部]]与航空航天局（如美国空军民兵导弹制导系统与阿波罗登月计划）以高价稳定收购早期芯片，直接为企业分摊了高昂的固定研发开支，加速企业通过生产规模化降低平均制造成本。
+> - **政府采购承担前期高额研发** [[Department of Defense|美国国防部]]与航空航天局（如美国空军民兵导弹制导系统与阿波罗登月计划）以高价稳定收购早期芯片，直接为企业分摊了高昂的固定研发开支，加速企业通过生产[[Scaling Up|规模化]]降低平均制造成本。
 > - **政策外溢催生民用市场繁荣** 早期军工订单培育了完整的芯片设计与制造工艺能力，为随后个人电脑与消费电子芯片的民用商业化爆发奠定了坚实技术储备。
 
 > [!sub-claim] 2. 日本通过政府研发财团与廉价资本支持抢占存储芯片市场，引发美日半导体贸易摩擦
@@ -286,7 +289,7 @@ issuing_organization: ""
 > [!proc] 美国现代产业政策的攻守兼备组合
 > 1. **单边制裁与实体清单** 特朗普政府将华为、中芯国际列入实体清单，扩充外国直接产品规则（FDPR），禁止台积电等代工厂使用含有美国技术的设备和软件为华为代工。
 > 2. **全面先进制程出口管制** 拜登政府于 2022 年 10 月发布 2022 年 10 月[[October 2022 US Semiconductor Export Controls|美国半导体出口管制]]新规，设立先进制程技术阈值（逻辑芯片 $\le 16/14\,\text{nm}$、DRAM $\le 18\,\text{nm}$、与非闪存（NAND Flash Memory, NAND）$\ge 128$ 层），全面禁止先进芯片、制造设备及设计软件对华出口，限制美国公民与永久居民支持在华先进晶圆厂运营，并游说荷兰（ASML）与日本（东京电子）在 2023 年建立三边制造设备禁运同盟。
-> 3. **巨额本土制造补贴** 2022 年[[United States Congress|美国国会]]通过 [[CHIPS and Science Act|芯片与科学法案]]（CHIPS and Science Act），提供 390 亿美元直接建厂补贴与 25% 投资税收抵免，吸引台积电（亚利桑那州）、三星（德州泰勒）、美光（纽约州）与英特尔在本土建设先进制程晶圆厂。
+> 3. **巨额本土制造补贴** 2022 年[[United States Congress|美国国会]]通过 [[CHIPS and Science Act|芯片与科学法案]]（CHIPS and Science Act），提供 390 亿美元直接建厂补贴与 25% 投资税收抵免，吸引台积电（亚利桑那州）、三星（德州[[Charles Taylor|泰勒]]）、美光（纽约州）与英特尔在本土建设先进制程晶圆厂。
 > 4. **前沿研发与[[Workforce Development|劳动力发展]]专项拨款** 法案在 527 亿美元直接资金中专列 130 亿美元用于先进研发与劳动力技能培训（Workforce Development），汲取 SEMATECH 及欧洲大学微电子中心（IMEC）的产学研发枢纽经验，着力补齐本土工程技术人才短板，并创新性设立托儿服务（Childcare）配套要求与超额利润分享条款。
 > 5. **严格护栏条款（Guardrails）** 规定接受美国补贴的企业在未来 10 年内严禁在被列为关切国家（特别是中国）大幅扩建或升级先进制程产能（扩产比例严格限制在 5% 以内）。
 > 6. **友岸外包与区域协作** 设立 5 亿美元国际技术安全与创新基金（International Technology Security and Innovation Fund, ITSI），与越南、哥斯达黎加、巴拿马等建立伙伴关系，推动封装测试产线的分散转移。

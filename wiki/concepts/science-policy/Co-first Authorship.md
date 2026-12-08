@@ -12,10 +12,10 @@ aliases:
 summary: "学术成果署名列表中由两位或多位学者并列享有首位署名同等贡献地位的制度实践；兴起于跨学科合作与高复杂度科研团队，以解决实验与智力分工的对等承认难题；但受制于引文索引与文本格式中“et al.”惯例的折叠遮蔽，在文献传播与声誉分配中面临结构性承认赤字。"
 type: concept
 domain: "science-policy"
-related_count: 9
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 10
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - concept/science-policy
   - theme/scientometrics
@@ -25,6 +25,7 @@ related_concepts:
   - "[[Alphabetical Authorship]]"
   - "[[Grand Challenges]]"
   - "[[Team Science]]"
+  - "[[Scaling Up]]"
   - "[[Comparative Education as a Cross-Sectional Area]]"
   - "[[Variable]]"
 related_theories: []
@@ -39,7 +40,7 @@ related_arguments:
 confidence: high
 status: draft
 created: "2026-10-30"
-updated: 2026-11-03
+updated: 2026-12-08
 ---
 
 ---
@@ -119,7 +120,7 @@ updated: 2026-11-03
 
 > [!dev-timeline] 概念演变
 > - **1990 — 制度萌芽阶段** 欧美生物医学学术期刊中几乎不存在并列首席署名手稿，学术界遵循单一首位署名传统。[[Argument_Wang_Barabasi_2021_Cambridge_Unit06|(Wang & Barabási, 2021, p. 140)]]
-> - **1990–2012 — 规模化普及阶段** 伴随团队规模与[[Comparative Education as a Cross-Sectional Area|交叉学科]]爆发，临床与生物医学期刊共同第一署名占比突破 30%，在《细胞》、《自然》与《科学》等顶刊达到 25%–37%。[[Argument_Wang_Barabasi_2021_Cambridge_Unit06|(Wang & Barabási, 2021, p. 140)]]
+> - **1990–2012 — [[Scaling Up|规模化]]普及阶段** 伴随团队规模与[[Comparative Education as a Cross-Sectional Area|交叉学科]]爆发，临床与生物医学期刊共同第一署名占比突破 30%，在《细胞》、《自然》与《科学》等顶刊达到 25%–37%。[[Argument_Wang_Barabasi_2021_Cambridge_Unit06|(Wang & Barabási, 2021, p. 140)]]
 > - **2010s — 引文格式改革倡议** 《胃肠病学》（*Gastroenterology*）与《细胞分子生物学》（*Molecular Biology of the Cell*）等期刊率先推行引文粗体标示规则，力求在被引目录中给予并列首位署名人对等能见度。[[Argument_Wang_Barabasi_2021_Cambridge_Unit06|(Wang & Barabási, 2021, p. 141)]]
 
 ---

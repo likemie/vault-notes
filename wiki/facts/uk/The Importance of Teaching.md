@@ -11,7 +11,7 @@ subtype: policy
 region: uk
 fact_region: "uk"
 fact_kind: "policy"
-fact_related_count: 34
+fact_related_count: 35
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#dbeafe"
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Policy Borrowing]]"
   - "[[Mutual Learning]]"
   - "[[Strategic Compliance]]"
+  - "[[Scaling Up]]"
   - "[[Activity Traps]]"
   - "[[Policy-Based Evidence-Making]]"
   - "[[Continuing Professional Development]]"
@@ -68,7 +69,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-15
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
@@ -105,7 +106,7 @@ updated: 2026-12-07
 > [!timeline] 政策时间线
 > - **2010 年 11 月** 英国教育部正式颁布《教学的重要性》白皮书，确立[[Self-Improving School System\|自我改进学校系统]]四项核心准则，开启[[Evidence Era\|证据时代]]。
 > - **2011 年** 依据白皮书战略设想，英国设立[[Education Endowment Foundation\|教育捐赠基金会]]（EEF），启动首批[[Teaching Schools\|教学学校]]（Teaching Schools）国家评审与指定。
-> - **2014–2015 年** 横向网络规模化成型：至 2014 年 10 月全英 32% 的学校已链接进教学学校联盟；至 2015 年 3 月 58% 的学院已组建正式学院链；[[Carter Review of Initial Teacher Training\|卡特审查]]（Carter Review）进一步强化校本培训路径。
+> - **2014–2015 年** 横向网络[[Scaling Up|规模化]]成型：至 2014 年 10 月全英 32% 的学校已链接进教学学校联盟；至 2015 年 3 月 58% 的学院已组建正式学院链；[[Carter Review of Initial Teacher Training\|卡特审查]]（Carter Review）进一步强化校本培训路径。
 > - **2016–2022 年** 实证评估反思期：[[Argument_Brown_Greany_2018_LPS\|Brown and Greany (2018)]] 揭示第三准则（从研究中学习）落地面临结构性阻碍并诱发[[Activity Traps\|活动陷阱]]；[[Argument_Helgetun_2022_JEdPolicy\|Helgetun and Menter (2022)]] 揭示白皮书开启的学术引证热潮演变为教育部把关下的[[Policy-Based Evidence-Making\|基于政策的证据制造]]（PBEM）。
 
 ---

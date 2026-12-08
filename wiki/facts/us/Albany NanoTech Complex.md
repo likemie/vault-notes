@@ -12,7 +12,7 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 16
+fact_related_count: 17
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Valley of Death]]"
   - "[[Paradigm]]"
   - "[[University-Industry Co-location]]"
+  - "[[Scaling Up]]"
   - "[[Technology Readiness Level]]"
   - "[[Research Universities]]"
 related_theories: []
@@ -51,7 +52,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-09
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
@@ -82,7 +83,7 @@ updated: 2026-12-07
 
 > [!pathways] 洁净室空间共置与中试推进机制
 > - **学者与工程师物理共置（[[University-Industry Co-location|co-location]]）** 高校科学家与企业资深工程师在同一个超净间内共同穿戴防尘服协同操作设备，打破了高校“理论论文”与企业“工厂量产”的组织与文化隔阂。
-> - **全流程工艺放大测试（Scale-up Protocol）** 将大学实验室在较小晶片上发现的新型半导体材料或器件结构，直接导入标准的 300 毫米工业级硅片流水线进行全尺寸工艺验证，极大压缩工厂导入周期。[[Argument_Zhuo_2026_ICE|(卓泽林, 2026, p. 22)]]
+> - **全流程工艺放大测试（[[Scaling Up|Scale-up]] Protocol）** 将大学实验室在较小晶片上发现的新型半导体材料或器件结构，直接导入标准的 300 毫米工业级硅片流水线进行全尺寸工艺验证，极大压缩工厂导入周期。[[Argument_Zhuo_2026_ICE|(卓泽林, 2026, p. 22)]]
 
 ---
 

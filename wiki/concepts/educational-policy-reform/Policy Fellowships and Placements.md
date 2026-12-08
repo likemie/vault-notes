@@ -11,7 +11,7 @@ aliases:
 summary: "由联合国教科文组织等机构在跨国教育循证治理战略中倡导的关系型知识转化机制，通过推行科研学者进入政府决策部门挂职研修、公务人员入驻高校科研院所进修以及学者官员结对配对，促进两种文化深层互动，破除学术界与决策界在时间节奏与价值取向上的隔阂。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 23
+related_count: 24
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Output-Oriented Governance]]"
   - "[[Educational Brokerage Agency]]"
+  - "[[Scaling Up]]"
   - "[[Three Pathways of Research Utilization]]"
   - "[[Fast and Slow Lanes Model]]"
   - "[[Boundary Spanner]]"
@@ -54,7 +55,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-23
-updated: 2026-11-11
+updated: 2026-12-08
 ---
 
 ---
@@ -108,7 +109,7 @@ updated: 2026-11-11
 > [!theory-boundary] 局限性与适用边界
 > - **适合分析** 国家教育部委与顶尖教育科研机构的人才交流机制规划、跨国组织智力支持项目的制度设计、[[Educational Brokerage Agency|知识中介机构]]的组织孵化。
 > - **适用条件** 政府部门具备开放透明的用人机制与对外部研究建议的包容度；高校科研机构具备支持学者参与公共政策服务的评价激励制度。
-> - **局限性** 培养一名合格的政策研修员需消耗大量时间与资金成本，短期内难以规模化复制；在政治极化或行政派系斗争严重的体制下，学者中立地位易受侵蚀。
+> - **局限性** 培养一名合格的政策研修员需消耗大量时间与资金成本，短期内难以[[Scaling Up|规模化]]复制；在政治极化或行政派系斗争严重的体制下，学者中立地位易受侵蚀。
 
 ---
 

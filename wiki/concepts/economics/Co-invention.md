@@ -9,7 +9,7 @@ aliases:
 summary: "指通用技术或信息技术在下游各行业扩散与应用时，用户端为适应新技术所必须开展的组织重构、流程调整、技能重塑与互补性二次发明过程；是通用目的技术释放全要素生产率收益的必要中介。"
 type: concept
 domain: "economics"
-related_count: 16
+related_count: 18
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -21,6 +21,7 @@ tags:
 related_concepts:
   - "[[General Purpose Technology]]"
   - "[[Tacit Knowledge]]"
+  - "[[Scaling Up]]"
   - "[[Creativity]]"
   - "[[Total Factor Productivity]]"
   - "[[Application Engineering]]"
@@ -36,6 +37,7 @@ related_methods:
   - "[[Effect Size]]"
 related_instruments: []
 related_persons:
+  - "[[Mark Bray]]"
   - "[[David C. Mowery]]"
 related_facts:
   - "[[Education Resources Information Center]]"
@@ -44,13 +46,13 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-03
-updated: 2026-11-15
+updated: 2026-12-08
 ---
 
 ---
 
 > [!def] Co-invention
-> **共同发明（Co-invention / 用户协同发明）** 是指当[[General Purpose Technology|通用目的技术]]（General Purpose Technology, GPT）或重大信息技术平台引入下游应用部门时，采用该技术的企业与用户组织为了使新技术适应自身特定的业务场景、工作流程与组织架构，必须自主开展的一系列互补性二次研发、流程再造、软件定制与组织制度创新活动（Bresnahan & Greenstein, 1996）。蒂莫西·布雷斯纳汉（Timothy Bresnahan）与谢恩·格林斯坦（Shane Greenstein）指出，信息技术供应商所提供的标准化硬件或基础软件仅仅是未完成的半成品，技术潜能无法自动转化为经济绩效；只有当下游用户投入大量[[Tacit Knowledge|隐性知识]]与资本进行共同发明时，通用技术才能真正嵌入现实生产系统。[[David C. Mowery|大卫·莫厄里]]（David C. Mowery）进一步强调，由于信息技术创新高度依赖用户与供应商之间的双向共同发明，大规模部署与先导应用能够催化海量的用户端试错与试验，从而显著反哺和加速基础技术的演进与改良。[[Argument_Mowery_2011_NBER|(Mowery, 2011, p. 185)]]
+> **共同发明（Co-invention / 用户协同发明）** 是指当[[General Purpose Technology|通用目的技术]]（General Purpose Technology, GPT）或重大信息技术平台引入下游应用部门时，采用该技术的企业与用户组织为了使新技术适应自身特定的业务场景、工作流程与组织架构，必须自主开展的一系列互补性二次研发、流程再造、软件定制与组织制度创新活动（Bresnahan & Greenstein, 1996）。蒂莫西·[[Mark Bray|布雷]]斯纳汉（Timothy Bresnahan）与谢恩·格林斯坦（Shane Greenstein）指出，信息技术供应商所提供的标准化硬件或基础软件仅仅是未完成的半成品，技术潜能无法自动转化为经济绩效；只有当下游用户投入大量[[Tacit Knowledge|隐性知识]]与资本进行共同发明时，通用技术才能真正嵌入现实生产系统。[[David C. Mowery|大卫·莫厄里]]（David C. Mowery）进一步强调，由于信息技术创新高度依赖用户与供应商之间的双向共同发明，大规模部署与先导应用能够催化海量的用户端试错与试验，从而显著反哺和加速基础技术的演进与改良。[[Argument_Mowery_2011_NBER|(Mowery, 2011, p. 185)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 指向技术扩散中用户端不可或缺的定制化开发、流程再造与互补性资产重组过程。
@@ -58,7 +60,7 @@ updated: 2026-11-15
 > - **边界** 不等于供应商主导的售后调试或被动技术采纳，亦不等于纯粹从零开始的独立用户发明。
 
 > [!citation-card] 用户共同发明对技术改良与演进的加速
-> 正如布雷斯纳汉与格林斯坦所指出的，信息技术领域的绝大部分创新过程都包含着技术用户与技术供应商共同参与的共同发明。这种共同发明的重要性意味着，某一新技术的规模化部署能够激发更多由用户驱动的试验，进而加速该技术的精细化、创新与改进。
+> 正如布雷斯纳汉与格林斯坦所指出的，信息技术领域的绝大部分创新过程都包含着技术用户与技术供应商共同参与的共同发明。这种共同发明的重要性意味着，某一新技术的[[Scaling Up|规模化]]部署能够激发更多由用户驱动的试验，进而加速该技术的精细化、创新与改进。
 >
 > *As Bresnahan and Greenstein (1996) have pointed out, much of the innovation process in IT involves "co-invention" on the part of users as well as technology suppliers. The importance of this co-invention means that large-scale deployment of a given new technology can spark more user-driven experimentation, thereby accelerating refinement, innovation, and improvement.* [[Argument_Mowery_2011_NBER|(Mowery, 2011, p. 185)]]
 

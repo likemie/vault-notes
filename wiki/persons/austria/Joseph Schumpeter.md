@@ -5,7 +5,7 @@ cssclasses:
   - person-page
 nationality: austria
 person_region: "austria"
-person_related_count: 14
+person_related_count: 15
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -26,6 +26,7 @@ related_concepts:
   - "[[Creative Destruction]]"
   - "[[Public Dynamic Capabilities]]"
   - "[[Paradigm]]"
+  - "[[Scaling Up]]"
   - "[[Document]]"
   - "[[Organizational Ambidexterity]]"
 related_theories:
@@ -43,7 +44,7 @@ related_facts:
 confidence: high
 status: active
 created: 2026-10-03
-updated: 2026-11-11
+updated: 2026-12-08
 title: Joseph Schumpeter
 aliases:
   - "Schumpeter, J."
@@ -75,7 +76,7 @@ aliases:
 >   5. 实现一种工业的全新组织形态（如打破垄断或建立新托拉斯）。
 > - **熊彼特两代创新演化模型（Mark I vs. Mark II）**
 >   - **Mark I（早年企业家模式）** 强调具有超凡意志与冒险精神的**个体企业家**以颠覆性新创企业打破旧垄断；
->   - **Mark II（晚年大企业组织模式）** 强调大公司内部制度化、规模化的**工业研发实验室与组织学习例规**，奠定了现代企业动态能力的分析雏形。
+>   - **Mark II（晚年大企业组织模式）** 强调大公司内部制度化、[[Scaling Up|规模化]]的**工业研发实验室与组织学习例规**，奠定了现代企业动态能力的分析雏形。
 > - **经济周期与非均衡演化（Business Cycles & Non-equilibrium Dynamics）** 结合[[Immanuel Kant|康德]]拉季耶夫长波，论证创新“成群出现”（Swarm-like Clusters）所引发的产业集群兴起与衰退浪潮。
 
 ---

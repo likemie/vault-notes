@@ -8,7 +8,7 @@ aliases:
 summary: "由高校、社会企业、合作社、非营利组织与地方政府等利益相关者构成的协作网络，围绕特定区域的复杂社会挑战共创解决方案并推动可持续内生发展。"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 10
+related_count: 11
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -22,6 +22,7 @@ related_concepts:
   - "[[Social Economy]]"
   - "[[Performance Indicators]]"
   - "[[Knowledge Transfer]]"
+  - "[[Scaling Up]]"
   - "[[Local Knowledge in Evidence-Based Policy]]"
   - "[[Knowledge Management]]"
   - "[[Fourth Mission of Higher Education]]"
@@ -37,7 +38,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-11-19
-updated: 2026-12-03
+updated: 2026-12-08
 ---
 
 ---
@@ -59,7 +60,7 @@ updated: 2026-12-03
 
 > [!feature] 核心要素
 > - **社会经济组织枢纽（Social Economy Organizations）** 包括社会企业、合作社、社会团结机构与非营利组织，在吸纳弱势群体、提供社区服务与维持地方经济韧性中发挥基础作用（Baxter et al., 2020; Cerdeira et al., 2023）。
-> - **高校社区赋权与[[Knowledge Transfer|知识转移]]** 高等教育机构通过科技支撑、职业培训、技能认证与共同治理，协助周边社区设计并规模化社会创新项目（Cortese et al., 2023）。
+> - **高校社区赋权与[[Knowledge Transfer|知识转移]]** 高等教育机构通过科技支撑、职业培训、技能认证与共同治理，协助周边社区设计并[[Scaling Up|规模化]]社会创新项目（Cortese et al., 2023）。
 > - **跨部门与跨境资源联动** 依托欧洲社会基金等国际或国家资助计划，联合地方政府与跨境学术伙伴开展小微投资咨询与社会影响评估（OECD, 2013）。[[Argument_Natario_2025_IndHE|(Natário & Oliveira, 2025)]]
 
 ---

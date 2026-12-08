@@ -10,7 +10,7 @@ subtype: program
 region: netherlands
 fact_region: "netherlands"
 fact_kind: "program"
-fact_related_count: 15
+fact_related_count: 17
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -25,8 +25,10 @@ tags:
 related_concepts:
   - "[[Knowledge Production]]"
   - "[[Research Question]]"
+  - "[[Scaling Up]]"
   - "[[Doctoral Dissertation]]"
   - "[[Mentorship]]"
+  - "[[Evidence-Based Teaching]]"
   - "[[Research Literacy]]"
   - "[[Ecological Validity]]"
   - "[[Output-Oriented Governance]]"
@@ -47,7 +49,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-13
-updated: 2026-11-11
+updated: 2026-12-08
 ---
 
 ---
@@ -81,7 +83,7 @@ updated: 2026-11-11
 
 > [!dev-timeline] 项目推进历程
 > - **2010 — 计划正式启动** 荷兰科学研究组织（NWO）启动教师博士资助第一轮国家申报，探索国家科研基金向基层专任教师常态化开放申报机制。[[Argument_Hill_2022_FacilitatingActors\|(Hill, 2022, p. 89)]]
-> - **2011–2020 — 规模化扩张与跨学段辐射** 申报学段从普通中小学迅速扩展至高等职业教育（HBO）与特殊教育领域，每年形成相对稳定的评审与入选批次，累计资助规模突破数百项。
+> - **2011–2020 — [[Scaling Up|规模化]]扩张与跨学段辐射** 申报学段从普通中小学迅速扩展至高等职业教育（HBO）与特殊教育领域，每年形成相对稳定的评审与入选批次，累计资助规模突破数百项。
 > - **2021至今 — 制度化沉淀与生态协同** 累计资助项目接近 500 项，受资助学者广泛结成校际学术网络，成为荷兰国家教育研究生态中连接大学教育学院与中小学实践的骨干桥梁。[[Argument_Hill_2022_FacilitatingActors\|(Hill, 2022, p. 90)]]
 
 ---
@@ -95,7 +97,7 @@ updated: 2026-11-11
 > [!pathways] 实施路径与管理
 > - **工时制度保障** 通过劳动合同补充协议明确豁免课时，严防学校因临时师资紧缺而随意挤占教师法定科研时间。
 > - **双[[Mentorship\|导师制]]协同** 部分项目采取大学学术导师与教育一线特级专家/教研督导联合指导机制，确保论文兼具学术严密性与教学应用价值。
-> - **成果校际共享** 鼓励毕业博士在校内组建[[Practitioner Enquiry\|教师探究]]共同体，协助学区开展循证教学改良。
+> - **成果校际共享** 鼓励毕业博士在校内组建[[Practitioner Enquiry\|教师探究]]共同体，协助学区开展[[Evidence-Based Teaching|循证教学]]改良。
 
 ---
 

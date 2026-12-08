@@ -13,7 +13,7 @@ argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
 authors:
   - "[[John Hattie|Hattie, J.]]"
-  - "[[Alexander Hamilton|Hamilton, A.]]"
+  - "[[Arran Hamilton|Hamilton, A.]]"
 source_language: en
 citation: "Hattie, J., & Hamilton, A. (2020). As good as gold? Why we focus on the wrong drivers in education. Corwin."
 year: 2020

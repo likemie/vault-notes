@@ -10,7 +10,7 @@ subtype: program
 region: us
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 26
+fact_related_count: 27
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
@@ -38,6 +38,7 @@ related_concepts:
   - "[[Co-Design]]"
   - "[[Technology Readiness Level]]"
   - "[[Research Translation]]"
+  - "[[Scaling Up]]"
   - "[[Open-Mindedness]]"
   - "[[Modern Industrial Policy]]"
 related_theories: []
@@ -59,7 +60,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-09
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
@@ -126,7 +127,7 @@ updated: 2026-12-07
 > [!finding-cards] 核心实证结论与战略预期
 > - **打破单片晶圆微缩物理瓶颈** 推动芯片设计向模块化芯粒系统解耦演进，显著降低大芯片制造缺陷率与流片成本。[[Argument_NIST_2023_NSTC|(NIST, 2023, pp. 8–10, 15)]]; [[Argument_NSTC_2024_MicroelectronicsResearch|(NSTC, 2024, pp. 10, 17)]]
 > - **构筑软硬件[[Co-Design|协同设计]]生态** 联合 EDA 厂商建立支持 3D 异构封装的热、电、磁多物理场联合仿真与 ADK 标准，攻克高功率密度芯片散热瓶颈。[[Argument_NIST_2023_NSTC|(NIST, 2023, pp. 16–17)]]; [[Argument_NSTC_2024_MicroelectronicsResearch|(NSTC, 2024, pp. 17–18)]]
-> - **形成跨部门[[Research Translation|技术转化]]接力** 承接国防部 [[Microelectronics Commons]] 与 [[National Science Foundation|NSF]] 用户设施的军事与商用原型，并导入本土 300 毫米规模化制造。[[Argument_NIST_2023_NSTC|(NIST, 2023, pp. 8–11)]]; [[Argument_NSTC_2024_MicroelectronicsResearch|(NSTC, 2024, pp. 21–23)]]
+> - **形成跨部门[[Research Translation|技术转化]]接力** 承接国防部 [[Microelectronics Commons]] 与 [[National Science Foundation|NSF]] 用户设施的军事与商用原型，并导入本土 300 毫米[[Scaling Up|规模化]]制造。[[Argument_NIST_2023_NSTC|(NIST, 2023, pp. 8–11)]]; [[Argument_NSTC_2024_MicroelectronicsResearch|(NSTC, 2024, pp. 21–23)]]
 
 > [!stat-cards]- 关键规模数据
 > - **\$3B** 《[[CHIPS and Science Act|芯片与科学法案]]》专属于先进微电子封装研发与设施建设的法定直接拨款。

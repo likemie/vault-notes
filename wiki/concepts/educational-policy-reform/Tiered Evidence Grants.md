@@ -12,7 +12,7 @@ aliases:
 summary: "公共部门依据干预方案现存实证证据的成熟度与因果效力，梯度匹配资助规模与评估要求的政策资助工具，旨在通过开发、验证与规模化三级研发管线降低公共投资风险并培育循证教育市场"
 type: concept
 domain: "educational-policy-reform"
-related_count: 10
+related_count: 11
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -24,6 +24,7 @@ tags:
   - rct
   - essa
 related_concepts:
+  - "[[Scaling Up]]"
   - "[[Logic Model]]"
   - "[[Formative Assessment]]"
   - "[[Replication in Education Research]]"
@@ -43,13 +44,13 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-09-17'
-updated: 2026-11-03
+updated: 2026-12-08
 ---
 
 ---
 
 > [!def] Tiered Evidence Grants
-> 分层证据资助机制（Tiered Evidence Grants）是指政府公共部门或大型慈善基金会依据教育干预方案既有实证证据的严谨度与成熟度，梯度匹配财政资助体量、实施范围与方法学评估要求的政策工具。其核心架构将资助划分为早期开发（Development）、中期验证（Validation）与规模化扩展（Scale-up / Expansion）三个阶梯，要求项目在晋级更高资助梯次时必须提供更高等级的因果实证支持。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, pp. 23–24)]]
+> 分层证据资助机制（Tiered Evidence Grants）是指政府公共部门或大型慈善基金会依据教育干预方案既有实证证据的严谨度与成熟度，梯度匹配财政资助体量、实施范围与方法学评估要求的政策工具。其核心架构将资助划分为早期开发（Development）、中期验证（Validation）与[[Scaling Up|规模化]]扩展（Scale-up / Expansion）三个阶梯，要求项目在晋级更高资助梯次时必须提供更高等级的因果实证支持。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, pp. 23–24)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 将风险投资的分轮注资逻辑与循证因果阶梯相结合的公共财政拨款规程。

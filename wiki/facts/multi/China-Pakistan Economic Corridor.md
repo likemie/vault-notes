@@ -9,7 +9,7 @@ subtype: program
 region: multi
 fact_region: "multi"
 fact_kind: "program"
-fact_related_count: 12
+fact_related_count: 13
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -25,6 +25,7 @@ tags:
   - policy/belt-and-road
 related_concepts:
   - "[[Industrial District]]"
+  - "[[Scaling Up]]"
   - "[[Student Mobility]]"
   - "[[Study Abroad]]"
   - "[[Financial Diplomacy]]"
@@ -45,7 +46,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-22
-updated: 2026-11-11
+updated: 2026-12-08
 ---
 
 ---
@@ -62,7 +63,7 @@ updated: 2026-11-11
 ---
 
 > [!claim] 核心干预／机制假说
-> 走廊采取“以重大基建为先导、以能源电力为基础、以重点工业园区为支撑、以深水港口为门户、以技术技能培训为缓冲保障”的协同推进假说，旨在通过规模化基础设施投入突破低收入国家发展瓶颈，并依托本土技术工人培养与留[[Student Mobility|学生流动]]缓解劳动力外部挤压矛盾。[[Argument_Custer_2021_AidData|(Custer et al., 2021, pp. 9–10, 26–28)]]
+> 走廊采取“以重大基建为先导、以能源电力为基础、以重点工业园区为支撑、以深水港口为门户、以技术技能培训为缓冲保障”的协同推进假说，旨在通过[[Scaling Up|规模化]]基础设施投入突破低收入国家发展瓶颈，并依托本土技术工人培养与留[[Student Mobility|学生流动]]缓解劳动力外部挤压矛盾。[[Argument_Custer_2021_AidData|(Custer et al., 2021, pp. 9–10, 26–28)]]
 
 > [!policy-design] 方案设计
 > - **项目目标** 建设高标准跨国综合经济走廊，打造联通中国西部与印度洋的贸易物流新动脉，提升巴基斯坦自主工业制造能力与劳动力技能水平。[[Argument_Custer_2021_AidData|(Custer et al., 2021, pp. 9–10)]]

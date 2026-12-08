@@ -12,7 +12,7 @@ subtype: policy
 region: us
 fact_region: "us"
 fact_kind: "policy"
-fact_related_count: 77
+fact_related_count: 78
 fact_related_level: 7
 fact_related_stars: "💎💎⭐"
 fact_related_color: "#fecdd3"
@@ -35,6 +35,7 @@ related_concepts:
   - "[[Research Translation]]"
   - "[[Assemblage]]"
   - "[[Use-Inspired Basic Research]]"
+  - "[[Scaling Up]]"
   - "[[Multi-Project Wafer]]"
   - "[[Heterogeneous Integration]]"
   - "[[Innovation Hub]]"
@@ -112,7 +113,7 @@ related_persons:
 confidence: high
 status: active
 created: 2026-05-28
-updated: 2026-11-25
+updated: 2026-12-08
 ---
 
 ---
@@ -141,7 +142,7 @@ updated: 2026-11-25
 >   - **直接制造建厂补贴（390 亿美元）** 由联邦商务部集中裁决发放，单项目补贴最高可达资本支出的 15%，用于新建或扩建半导体制造、[[Assemblage|组装]]与封装设施（其中专门划拨 20 亿美元用于保障汽车与军工成熟制程）；[[Argument_Reynolds_2024_JICT|(Reynolds, 2024, pp. 7–8)]]
 >   - **先进制造投资税收抵免（25% ITC）** 提供为期四年的 25% 联邦投资税收抵免（Section 48D），预估支持规模达 240 亿美元，辅以行政审批提速；[[Argument_Bown_2024_JEconPersp|(Bown & Wang, 2024, pp. 97–98)]]
 >   - **国家科研机构扩容与大学角色重塑** 为[[National Science Foundation|美国国家科学基金会]]（NSF）授权 810 亿美元预算并增设[[Directorate for Technology, Innovation and Partnerships|技术、创新与伙伴关系理事会]]（TIP），专门加速[[Use-Inspired Basic Research|应用启发的基础研究]]与成果转化；为[[Department of Energy|美国能源部]]（DOE）科学办公室授权 305 亿美元增量预算支持前沿技术攻关；[[Argument_Brint_2023_IHE|(Brint, 2023, p. 9)]]; [[Argument_Zhuo_2026_ICE|(卓泽林, 2026, pp. 19–20)]]
->   - **先进研发四大支柱专项（110 亿美元直接研发拨款）** 由商务部与国防部联合统筹，构建贯通从基础科学到规模化量产的中试转化体系：
+>   - **先进研发四大支柱专项（110 亿美元直接研发拨款）** 由商务部与国防部联合统筹，构建贯通从基础科学到[[Scaling Up|规模化]]量产的中试转化体系：
 >     1. **[[National Semiconductor Technology Center|国家半导体技术中心]]（[[National Science and Technology Council|NSTC]]）** 研发预算核心中枢，依托独立非营利运营商 [[Natcast]] 运营，布局 300 毫米先进 CMOS 基线线、极紫外（EUV）光刻机时共享、全国[[Multi-Project Wafer|多项目晶圆]]（MPW）流片、云端设计网关（DEG）与劳动力卓越中心（WCoE）；[[Argument_NIST_2023_NSTC|(NIST, 2023, pp. 2–5, 14–20)]]
 >     2. **[[National Advanced Packaging Manufacturing Program|国家先进封装制造计划]]（NAPMP，30 亿美元）** 专攻 2.5D/3D [[Heterogeneous Integration|异构集成]]、芯粒互连标准（UCIe）、共封装光学（CPO）与微流控散热；[[Argument_NIST_2023_NSTC|(NIST, 2023, pp. 8, 26)]]
 >     3. **[[Microelectronics Commons|微电子共用体]]（20 亿美元）** 国防部在全美设立 8 大[[Innovation Hub|区域创新枢纽]]，专攻射频、量子、安全边缘计算及 AI 原型验证，构建军民两用转化走廊；[[Argument_NIST_2023_NSTC|(NIST, 2023, p. 11)]]

@@ -9,10 +9,10 @@ aliases:
 summary: "一种具有跨部门广泛渗透性、内在持续技术动态性以及能诱发下游互补性创新与系统性生产率提升的基础技术范式。"
 type: concept
 domain: "economics"
-related_count: 57
-related_level: 5
-related_stars: "💎⭐⭐"
-related_color: "#fecdd3"
+related_count: 60
+related_level: 6
+related_stars: "💎💎"
+related_color: "#ddd6fe"
 tags:
   - theme/innovation-economics
   - theme/technological-change
@@ -25,6 +25,8 @@ related_concepts:
   - "[[Assemblage]]"
   - "[[Co-Design]]"
   - "[[Knowledge Transfer]]"
+  - "[[Horizontal Coordination]]"
+  - "[[Scaling Up]]"
   - "[[Research Translation]]"
   - "[[Dual In-Line Package]]"
   - "[[Co-invention]]"
@@ -58,6 +60,7 @@ related_methods:
   - "[[Effect Size]]"
 related_instruments: []
 related_persons:
+  - "[[Mark Bray]]"
   - "[[David C. Mowery]]"
   - "[[Chris Freeman]]"
   - "[[Fred Block]]"
@@ -85,7 +88,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-03
-updated: 2026-11-15
+updated: 2026-12-08
 ---
 
 ---
@@ -142,11 +145,11 @@ updated: 2026-11-15
 > **[[Application Engineering|应用工程]]驱动的下游用户建构** 克里斯托夫·莱屈耶（Christophe Lécuyer）指出，硅微电子技术向商用市场的扩散是依赖[[Fairchild Semiconductor|仙童半导体]]等先驱企业主动建立应用工程部，招聘来自收音机、电视机与计算机行业的系统工程师，针对潜在客户痛点开发系统级元器件并免费发放详尽的应用说明书（Application Notes）与原型设计，有别于单纯由价格下降自动引发。这种深度介入下游系统架构设计的知识外溢模式，使上游厂商实质上充当了下游众多整机厂商的外部研发部门，极大地加速了通用目的技术的行业渗透。[[Argument_Lecuyer_1999_HT|(Lécuyer, 1999, pp. 188–194)]]
 
 > [!claim] Bresnahan, T., & Trajtenberg, M.
-> **战略互补性与跨部门协调失灵克服** 蒂莫西·布雷斯纳汉（Timothy Bresnahan）与曼纽尔·特拉伊滕贝格（Manuel Trajtenberg）论证了通用目的技术与下游使用部门之间存在双向正反馈机制。上游研发投入提高了通用目的技术的质量与性价比，从而提高了下游互补性创新的收益；然而由于跨部门外部性与协调壁垒，上游必须承担跨行业技术知识扩散与标准化的中介协调职能。（Bresnahan & Trajtenberg, 1995）
+> **战略互补性与[[Horizontal Coordination|跨部门协调]]失灵克服** 蒂莫西·[[Mark Bray|布雷]]斯纳汉（Timothy Bresnahan）与曼纽尔·特拉伊滕贝格（Manuel Trajtenberg）论证了通用目的技术与下游使用部门之间存在双向正反馈机制。上游研发投入提高了通用目的技术的质量与性价比，从而提高了下游互补性创新的收益；然而由于跨部门外部性与协调壁垒，上游必须承担跨行业技术知识扩散与标准化的中介协调职能。（Bresnahan & Trajtenberg, 1995）
 
 ---
 
-> [!concept-proposition] 命题二｜制造[[Paradigm|范式]]革新与标准化物理封装是通用目的技术实现工业规模化普及的物质载体
+> [!concept-proposition] 命题二｜制造[[Paradigm|范式]]革新与标准化物理封装是通用目的技术实现工业[[Scaling Up|规模化]]普及的物质载体
 > **制造工程与封装标准化** 探讨实验室尖端[[Research Translation|技术转化]]为通用产业基础过程中，混合制造组织、[[Statistical Process Control|统计过程控制]]与低成本系统级封装方案的决定性支撑作用。
 
 > [!claim] Lécuyer, C.

@@ -11,7 +11,7 @@ aliases:
 summary: "技术创新与商业化过程中从实验室基础研究原型（TRL 3）向规模化产业应用（TRL 7）过渡时面临的资金断裂与开发鸿沟；需依赖研究与技术组织（RTOs）、耐心资本与使命导向公共采购等系统性机制进行桥接。"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 53
+related_count: 55
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -22,6 +22,7 @@ tags:
   - theme/patient-capital
   - level/higher-education
 related_concepts:
+  - "[[Scaling Up]]"
   - "[[Technology Readiness Level]]"
   - "[[Research and Technology Organisation]]"
   - "[[Innovation Ecosystem]]"
@@ -31,6 +32,7 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Technology Transfer]]"
   - "[[Technology Transfer Office]]"
+  - "[[De-risking]]"
   - "[[Public Value]]"
   - "[[Proof of Concept Programs]]"
   - "[[University-Industry Collaboration]]"
@@ -83,13 +85,13 @@ related_persons:
 confidence: high
 status: active
 created: 2026-06-10
-updated: 2026-11-03
+updated: 2026-12-08
 ---
 
 ---
 
 > [!def] Valley of Death
-> **死亡之谷（Valley of Death）** 指技术创新与商业化过程中，从学术实验室的基础研究成果与原理验证阶段向规模化产业应用与市场扩散过渡时面临的关键断裂期。在此阶段，技术成果通常已突破概念验证（[[Technology Readiness Level|TRL]] 3），但尚未达到可吸引传统私人风险资本或产业伙伴进行大规模商业化投产的成熟度（TRL 7），致使大量极具潜力的前沿科技在学术界与产业界之间的制度缝隙中停滞甚至夭折。[[Argument_OxfordUIDP_2019_UIPartnerships|(Oxford & UIDP, 2019, pp. 8, 11)]]；[[Argument_Mazzucato_2018_ICC|(Mazzucato, 2018, pp. 805–807)]]
+> **死亡之谷（Valley of Death）** 指技术创新与商业化过程中，从学术实验室的基础研究成果与原理验证阶段向[[Scaling Up|规模化]]产业应用与市场扩散过渡时面临的关键断裂期。在此阶段，技术成果通常已突破概念验证（[[Technology Readiness Level|TRL]] 3），但尚未达到可吸引传统私人风险资本或产业伙伴进行大规模商业化投产的成熟度（TRL 7），致使大量极具潜力的前沿科技在学术界与产业界之间的制度缝隙中停滞甚至夭折。[[Argument_OxfordUIDP_2019_UIPartnerships|(Oxford & UIDP, 2019, pp. 8, 11)]]；[[Argument_Mazzucato_2018_ICC|(Mazzucato, 2018, pp. 805–807)]]
 
 > [!concept-lens] 概念透镜
 > - **微观组织视阈** 表征大学科研人员在工程放大、中试验证及商业模式设计上的能力短板与学术激励错位。
@@ -111,7 +113,7 @@ updated: 2026-11-03
 > | **成因诊断** | 私人资本信息不对称与正外部性溢出导致的暂时性资本供给不足。 | 私人风投 3 至 5 年短期退出期限与深度科技长研发周期的根本结构性错配。 |
 > | **干预逻辑** | 间接税收减免、研发补贴、专利中介撮合，假定私人部门自然会承接商业化。 | 国家充当第一推动者与引领投资者，主动承担早期极端不确定性并塑造新兴市场。 |
 > | **核心治理主体** | [[Technology Transfer\|大学技术转移]]办公室（[[Technology Transfer Office\|TTO]]）、商业天使投资与早期风险投资。 | [[Research and Technology Organisation\|研究与技术组织]]、公共开发银行（如德国复兴信贷银行 KfW、巴西国家经济社会开发银行 BNDES）与使命导向型战略机构。 |
-> | **风险收益结构** | 财政单向去风险化（De-risking），资本收益由私营实体完全捕获。 | 风险与回报共担机制（黄金股、附条件贷款、公共采购回购），实现[[Public Value\|公共价值]]共享。 |
+> | **风险收益结构** | 财政单向[[De-risking\|去风险]]化（De-risking），资本收益由私营实体完全捕获。 | 风险与回报共担机制（黄金股、附条件贷款、公共采购回购），实现[[Public Value\|公共价值]]共享。 |
 
 ---
 

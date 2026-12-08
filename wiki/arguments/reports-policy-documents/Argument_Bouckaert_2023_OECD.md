@@ -7,7 +7,7 @@ title: "Argument_Bouckaert_2023_OECD"
 argument_key: "Argument_Bouckaert_2023_OECD"
 argument_display_title: "The assessment of students' creative and critical thinking skills in higher education across OECD countries: A review of policies and related practices (OECD Education Working Papers No"
 argument_kind: "report"
-argument_related_count: 122
+argument_related_count: 123
 argument_related_level: 12
 argument_related_stars: "💎💎💎💎"
 argument_related_color: "#fecdd3"
@@ -74,6 +74,7 @@ related_concepts:
   - "[[Necessary and Sufficient Conditions]]"
   - "[[Problem Finding]]"
   - "[[Homework]]"
+  - "[[Scaling Up]]"
   - "[[Chain of Evidence]]"
   - "[[Scaffolding]]"
   - "[[Peer Assessment]]"
@@ -163,7 +164,7 @@ sources:
 issuing_organization: "[[OECD]]"
 status: draft
 created: 2026-08-26
-updated: 2026-12-05
+updated: 2026-12-08
 ---
 ---
 
@@ -445,7 +446,7 @@ updated: 2026-12-05
 > - **全美 AAC&U VALUE 量规套件（2009–至今）：校本真实性评价标准共享**
 >   - **全美跨校协作研发** 全美大学与学院协会（AAC&U）组织数百所高校跨学科教师团队，历时多年研制出 16 套面向本科通用核心素养的“本科生教育学习成果有效评估”（VALUE）质性评分量规。
 >   - **4 级阶梯表现描述符** 建立从基准（Benchmark 1）、里程碑（Milestones 2–3）到顶峰（Capstone 4）的可观察阶梯指标，直接嵌入课程大作业、毕业设计、科研论文与反思档案袋。
->   - **规模化制度影响** 全美超过 40% 的高校正式采纳或参考 VALUE 量规，在全美高校掀起了依托校内及跨校教师评分校准（Calibration）研讨提升评价素养的改革浪潮，成功化解了外部通用统考脱离学科课程的危机。（pp. 26–27）
+>   - **[[Scaling Up|规模化]]制度影响** 全美超过 40% 的高校正式采纳或参考 VALUE 量规，在全美高校掀起了依托校内及跨校教师评分校准（Calibration）研讨提升评价素养的改革浪潮，成功化解了外部通用统考脱离学科课程的危机。（pp. 26–27）
 
 > [!contrast-table] 高等教育高阶思维评价的三种技术路径对比
 > | 评价技术路径 | 代表工具与案例 | 构念代表性与生态效度 | 实施成本与跨校可比性 | 教学反拨与促学指导力 |

@@ -11,19 +11,21 @@ subtype: program
 region: "us"
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 20
+fact_related_count: 22
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
 period: "2011–至今"
 initiator_organization: "National Science and Technology Council"
 related_concepts:
+  - "[[Scaling Up]]"
   - "[[Megascience Installations]]"
   - "[[Research Universities]]"
   - "[[Research Tool]]"
   - "[[Generative Artificial Intelligence]]"
   - "[[Ontology]]"
   - "[[Big Science]]"
+  - "[[Horizontal Coordination]]"
   - "[[Pilot Scale Platform]]"
   - "[[Digital Twin in Manufacturing]]"
   - "[[Translational Research]]"
@@ -44,13 +46,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-10
-updated: 2026-11-11
+updated: 2026-12-08
 ---
 
 ---
 
 > [!claim] 项目定位
-> 材料基因组计划（Materials Genome Initiative, MGI）是由美国[[National Science and Technology Council|国家科学技术委员会]]（National Science and Technology Council, NSTC）与白宫科技政策办公室（[[Office of Science and Technology Policy|OSTP]]）于 2011 年联合启动的跨部门国家重大科技倡议，旨在通过构建材料创新基础设施（Materials Innovation Infrastructure, MII），将尖端先进材料从实验室理论发现、工艺优化到工业规模化部署的研发周期与成本削减一半。[[Argument_NSTC_2024_MicroelectronicsResearch|(NSTC, 2024, pp. 14, 21)]]
+> 材料基因组计划（Materials Genome Initiative, MGI）是由美国[[National Science and Technology Council|国家科学技术委员会]]（National Science and Technology Council, NSTC）与白宫科技政策办公室（[[Office of Science and Technology Policy|OSTP]]）于 2011 年联合启动的跨部门国家重大科技倡议，旨在通过构建材料创新基础设施（Materials Innovation Infrastructure, MII），将尖端先进材料从实验室理论发现、工艺优化到工业[[Scaling Up|规模化]]部署的研发周期与成本削减一半。[[Argument_NSTC_2024_MicroelectronicsResearch|(NSTC, 2024, pp. 14, 21)]]
 
 > [!program-context] 项目背景
 > - **立项时间 / 周期** 2011 年由美国联邦政府正式设立，历经 2014 年与 2021 年两轮战略规划更新，目前作为常态化跨部门科技基础设施持续推进。[[Argument_NSTC_2024_MicroelectronicsResearch|(NSTC, 2024, p. 14)]]
@@ -91,7 +93,7 @@ updated: 2026-11-11
 
 > [!pathways] 实施路径与管理
 > - **纵向传导与支持** 基础计算模型与数据库向高校和初创企业开源开放，通过云端高性能计算接口降低使用门槛。
-> - **横向跨部门协同** 建立 DOE、NSF、[[Department of Defense|DOD]] 与 DOC 联合评审机制，确保微电子关键材料需求直接传导至材料基因组计算课题。
+> - **横向[[Horizontal Coordination|跨部门协同]]** 建立 DOE、NSF、[[Department of Defense|DOD]] 与 DOC 联合评审机制，确保微电子关键材料需求直接传导至材料基因组计算课题。
 > - **动态反馈与调整** 针对从算法预测到晶圆厂实际生长工艺之间的断层，建立材料样品快速分发与中试线原位工艺验证通道。[[Argument_NSTC_2024_MicroelectronicsResearch|(NSTC, 2024, pp. 20, 24)]]
 
 ---

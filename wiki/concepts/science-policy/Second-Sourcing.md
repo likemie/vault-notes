@@ -9,7 +9,7 @@ aliases:
 summary: "冷战时期美国国防部在半导体与集成电路采购中强制推行的制度性采购规程，要求中标主承包商必须向竞争对手交叉许可全部专利与制造工艺诀窍以保障供应链安全；该需求侧政策在客观上打破了技术垄断壁垒，加速了默会工艺知识的跨企业流动，奠定了战后硅谷去中心化、高竞争性的微电子产业生态"
 type: concept
 domain: "science-policy"
-related_count: 20
+related_count: 21
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -28,6 +28,7 @@ related_concepts:
   - "[[Technological Catch-up]]"
   - "[[Innovation Ecosystem]]"
   - "[[Geopolitics]]"
+  - "[[Scaling Up]]"
   - "[[Variable]]"
   - "[[Emergence]]"
 related_theories:
@@ -49,7 +50,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-03
-updated: 2026-11-03
+updated: 2026-12-08
 ---
 
 ---
@@ -148,7 +149,7 @@ updated: 2026-11-03
 > > 探讨强制转让专有技术是否侵蚀企业的原发性研发动力。
 > >
 > > - **产权保护派批评** 认为强制向直接竞争对手移交核心工艺削弱了先发企业承担极早期高额 R&D 投资的预期回报，可能诱发行业内部的“搭便车”（Free-rider）投机行为。
-> > - **[[Evolutionary Economics|演化经济学]]派辩护** Mowery et al. 演化经济学者指出，军品采购给予了极其丰厚的高溢价合同与规模化首发订单，完全足以补偿先发者的研发开支；而第二货源机制带来的全行业知识外溢与动态竞争，最终反哺了整个[[Technological Trajectories|技术轨道]]的爆发式演进。[[Argument_Fabrizio_Mowery_2005_REI|(Fabrizio & Mowery, 2005, p. 34)]]; [[Argument_Mowery_2011_NBER|(Mowery, 2011, pp. 164–168)]]
+> > - **[[Evolutionary Economics|演化经济学]]派辩护** Mowery et al. 演化经济学者指出，军品采购给予了极其丰厚的高溢价合同与[[Scaling Up|规模化]]首发订单，完全足以补偿先发者的研发开支；而第二货源机制带来的全行业知识外溢与动态竞争，最终反哺了整个[[Technological Trajectories|技术轨道]]的爆发式演进。[[Argument_Fabrizio_Mowery_2005_REI|(Fabrizio & Mowery, 2005, p. 34)]]; [[Argument_Mowery_2011_NBER|(Mowery, 2011, pp. 164–168)]]
 
 > [!warning] 适用局限
 > 第二货源机制仅在政府作为占支配地位的核心采购客户、且技术处于物理和工艺标准未定型的早期阶段时最为有效。当民用商业市场规模远超政府采购（如 1970 年代后集成电路军购降至 10% 以下）、或者产品设计高度复杂且受严密专利丛林保护时，政府强制推行第二货源将遭遇强烈的法律与市场阻力。[[Argument_Fabrizio_Mowery_2005_REI|(Fabrizio & Mowery, 2005, pp. 33–34)]]; [[Argument_Mowery_2011_NBER|(Mowery, 2011, pp. 180–182)]]

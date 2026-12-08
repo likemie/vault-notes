@@ -11,7 +11,7 @@ subtype: policy
 region: uk
 fact_region: "uk"
 fact_kind: "policy"
-fact_related_count: 62
+fact_related_count: 63
 fact_related_level: 6
 fact_related_stars: "💎💎"
 fact_related_color: "#fecdd3"
@@ -37,6 +37,7 @@ related_concepts:
   - "[[Scientific Method]]"
   - "[[Implementation Fidelity]]"
   - "[[Continuing Professional Development]]"
+  - "[[Scaling Up]]"
   - "[[Recommendations for Practice]]"
   - "[[Knowledge Mobilisation]]"
   - "[[Discourse]]"
@@ -161,7 +162,7 @@ updated: 2026-12-08
 > - **从单向文献综合向扎根区域生态的深度护航转向**
 >   有效性中心在创设初期多将资源集中于证据综合与信息发布（七大初期核心目标分布：初级研究、科研共创、证据综合、打通渠道、支持采纳、循证指南、落地护航）。实践表明单纯提供证据摘要难以驱动系统性变革，促使各中心探索扎根区域生态的深度实施与行为动员机制：
 >   1. **EEF 研究学校网络（Research Schools Network, RSN）** EEF 联合有效性教育研究所（[[Institute for Effective Education\|IEE]]）在全英格兰分批遴选数十所高绩效学校设立区域网络，由一线骨干教师兼任“实证大使”，通过校际共同体向周边数百所薄弱校提供阶梯式专业发展（[[Continuing Professional Development|CPD]]）与长效陪伴（Gu et al., 2020; [[Argument_Gough_2022_EvidenceOnEIPP\|Gough et al., 2022]]）。
->   2. **EEF 助教（TAs）循证配置指南的区域规模化推广** 针对英格兰每年投入巨额资金雇佣 38 万助教却因使用不当导致学困生学业落后的痛点，EEF 提炼 7 项[[Recommendations for Practice\|实践建议]]并深入南约克郡与西约克郡开展区域动员，系统再造学校排课机制与师徒协同规程，并通过独立因果试验证实达成显著学业增益（Maxwell et al., 2019; Sibieta & Sianesi, 2019）。
+>   2. **EEF 助教（TAs）循证配置指南的区域[[Scaling Up|规模化推广]]** 针对英格兰每年投入巨额资金雇佣 38 万助教却因使用不当导致学困生学业落后的痛点，EEF 提炼 7 项[[Recommendations for Practice\|实践建议]]并深入南约克郡与西约克郡开展区域动员，系统再造学校排课机制与师徒协同规程，并通过独立因果试验证实达成显著学业增益（Maxwell et al., 2019; Sibieta & Sianesi, 2019）。
 >   3. **早期干预基金会（EIF）行为科学[[Knowledge Mobilisation\|知识动员]]项目** 深入地方政府诊断官员信息超载与预算周期心理，运用选择架构（Choice Architecture）护航决策（Waddell & Sharples, 2020）。
 > - **两大治理战略范式的实践分化（[[Argument_Gough_2022_EvidenceOnEIPP\|Gough et al., 2022, p. 151]]）**
 >   1. **广泛拓展下沉范式（Broad Remit）** 以 EEF 为代表。面对宏观系统统筹缺位，中介机构主动下沉业务版图，自建研究学校网络与区域推广战役。其优势在于组织自主性强，能敏捷补足生态链条中的断裂环节；挑战在于运营成本高昂，边界无序膨胀，容易与既有地方师训体系发生摩擦。

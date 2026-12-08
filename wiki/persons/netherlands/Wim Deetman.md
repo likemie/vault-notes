@@ -12,7 +12,7 @@ cssclasses:
   - person-page
 nationality: "netherlands"
 person_region: "netherlands"
-person_related_count: 21
+person_related_count: 22
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -40,6 +40,7 @@ related_concepts:
   - "[[Strategic Autonomy]]"
   - "[[Policy Network]]"
   - "[[Document]]"
+  - "[[Scaling Up]]"
 related_theories: []
 related_methods:
   - "[[Critical Discourse Analysis]]"
@@ -56,7 +57,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-12
-updated: 2026-10-30
+updated: 2026-12-08
 ---
 
 ---
@@ -130,7 +131,7 @@ updated: 2026-10-30
 > |:-----|:-----|:-----|
 > | [[Higher Education Autonomy and Quality]] | 事实 | 签署并主导发布 1985 年 HOAK 白皮书，确立[[Steering at a Distance\|远距离操纵]]政策原则。 |
 > | [[Steering at a Distance]] | 概念 | 将远距离操纵公共治理[[Paradigm\|范式]]从学术理论转化为国家级政策实践。 |
-> | [[Scale Enlargement]] | 概念 | 顶住政治压力委托行业自组织完成全荷 350 所 HBO 院校规模化大兼并。 |
+> | [[Scale Enlargement]] | 概念 | 顶住政治压力委托行业自组织完成全荷 350 所 HBO 院校[[Scaling Up\|规模化]]大兼并。 |
 > | [[Block Grants]] | 概念 | 在内阁全面确立总额预算划拨模式以替代旧细项报销机制。 |
 > | [[Higher Education and Research Act 1992]] | 事实 | 奠定并推动 1992 年 WHW 统一框架立法的政治出台。 |
 > | [[VSNU\|荷兰大学联合会]] | 组织 | 在预算削减与院校兼并中开展紧密闭门协商的中介领袖。[[Argument_Kickert_1995_Governance\|(Kickert, 1995, pp. 145–146)]] |

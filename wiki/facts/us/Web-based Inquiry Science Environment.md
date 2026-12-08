@@ -9,7 +9,7 @@ subtype: program
 region: us
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 21
+fact_related_count: 24
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
@@ -27,7 +27,9 @@ related_concepts:
   - "[[Rote Learning]]"
   - "[[Variable]]"
   - "[[Business as Usual]]"
+  - "[[Instructional Design]]"
   - "[[Academic Achievement]]"
+  - "[[Scaling Up]]"
   - "[[Dependent Variable]]"
   - "[[Man-Computer Symbiosis]]"
   - "[[Inquiry-Based Learning]]"
@@ -44,6 +46,7 @@ related_methods:
 related_instruments:
   - "[[Framework for Teaching]]"
 related_persons:
+  - "[[Edmund Burke]]"
   - "[[Marcia C. Linn]]"
 related_facts:
   - "[[National Science Foundation]]"
@@ -52,13 +55,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-21
-updated: 2026-11-02
+updated: 2026-12-08
 ---
 
 ---
 
 > [!claim] 项目定位
-> 基于网络的探究科学环境（Web-based Inquiry Science Environment, WISE）是由加州大学伯克利分校[[Marcia C. Linn\|马西娅·琳]]（Marcia C. Linn）教授领衔、[[National Science Foundation\|美国国家科学基金会]]（NSF）长期持续资助的开源数字化科学教育研发平台。平台专注于为 K-12 阶段提供将动态交互可视化、基于证据的科学探究、协同论证与自适应反馈深度整合的课程单元，是全球学习科学与教育技术领域应用最广、历时最长、循证证据最为扎实的代表性平台之一。（Slotta & Linn, 2009；[[Argument_DeJong_2023_ERR\|De Jong et al., 2023, p. 3]]）
+> 基于网络的探究科学环境（Web-based Inquiry Science Environment, WISE）是由加州大学[[Edmund Burke|伯克]]利分校[[Marcia C. Linn\|马西娅·琳]]（Marcia C. Linn）教授领衔、[[National Science Foundation\|美国国家科学基金会]]（NSF）长期持续资助的开源数字化科学教育研发平台。平台专注于为 K-12 阶段提供将动态交互可视化、基于证据的科学探究、协同论证与自适应反馈深度整合的课程单元，是全球学习科学与教育技术领域应用最广、历时最长、循证证据最为扎实的代表性平台之一。（Slotta & Linn, 2009；[[Argument_DeJong_2023_ERR\|De Jong et al., 2023, p. 3]]）
 
 > [!program-context] 项目背景
 > - **立项时间 / 周期** 1997 年启动早期原型开发（源自计算机作为学习伙伴 CLP 及[[Knowledge Integration\|知识整合]]环境 KIE 项目），2000 年代初正式确立 WISE 平台架构并持续迭代至今，处于长期活跃的全球常态化运行状态。
@@ -81,7 +84,7 @@ updated: 2026-11-02
 >   4. **教师实时监控与干预仪表盘** 将系统后台挖掘的学生困难转化为直观的教师看板，赋能教师实施按需精准介入（Linn et al., 2023）。
 > - **实施控制** 采用严格的学校队列比较设计与[[Randomised Controlled Trials\|随机对照试验]]（RCT），对照组通常维持由资深教师实施的传统优质教材与常规教学（[[Business as Usual\|BAU]]），以验证技术的净增益。
 
-> [!citation-card] 琳等论知识整合框架与 WISE 教学设计原则
+> [!citation-card] 琳等论知识整合框架与 WISE [[Instructional Design|教学设计]]原则
 > 科学教学必须尊重学习者直觉观点的丰富性。WISE 并不试图直接抹去学生的初始观念，而是提供交互式可视化工具让隐性现象显性化，促使学生生成替代性解释，在证据协调中完成观念的区分与整合。（Slotta & Linn, 2009）
 >
 > *The Knowledge Integration framework guides the design of WISE curricula by helping learners elicit their repertoire of ideas, add new normative concepts through interactive visualizations, develop criteria to distinguish between ideas, and reflect to integrate their understanding.*
@@ -106,7 +109,7 @@ updated: 2026-11-02
 
 > [!finding-cards] 核心实证结论
 > - **宏观长周期课程实验的全面优势** Linn et al. (2006) 针对逾 8,000 名中学生、涵盖 6 门独立理科课程的宏观对比证实：在两轮完整队列测试中，接受为期 2–10 天技术增强探究单元的学生，在总体科学[[Academic Achievement\|学业成就]]上显著超越维持常态传统课程（[[Business as Usual\|BAU]]）的对照组队列，并在 6 门课程中的 4 门取得统计显著的学业突破（$p < .05$）。（[[Argument_DeJong_2023_ERR\|De Jong et al., 2023, p. 6]]）
-> - **自动化自适应指导的附加[[Effect Size\|效应量]]** Gerard et al. (2015) 针对 41 项研究、57 个独立效应量的系统[[Meta-analysis\|元分析]]表明：在 WISE 平台上利用算法提供的自动化、自适应指导，对比常规课堂指导展现出显著的附加增益（$g = 0.34$），有力证明了自适应技术对规模化因材施教的关键价值。（p. 9）
+> - **自动化自适应指导的附加[[Effect Size\|效应量]]** Gerard et al. (2015) 针对 41 项研究、57 个独立效应量的系统[[Meta-analysis\|元分析]]表明：在 WISE 平台上利用算法提供的自动化、自适应指导，对比常规课堂指导展现出显著的附加增益（$g = 0.34$），有力证明了自适应技术对[[Scaling Up|规模化]]因材施教的关键价值。（p. 9）
 > - **促进教育弱势群体的大幅提升** 实证追踪揭示，WISE 平台提供的动态可视化微世界与即时语言提示，对先验基础薄弱和英语学习者（ELL）的促进幅度最为显著，有效遏制了传统纯讲授模式下弱势学生的掉队现象。（Linn et al., 2023）
 
 > [!stat-cards]- 关键实证数据快照

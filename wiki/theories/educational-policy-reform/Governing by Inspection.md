@@ -9,7 +9,7 @@ aliases:
 summary: "索蒂里亚·格雷克与约阿基姆·林德格伦主编的比较教育研究确立的核心理论；分析现代国家在分权化与办学市场化后，放弃传统的直接行政命令，转而依托外部学校督导、专项质量审计、统一评估常模与公开评级，建立起新型的远程治理网络；督察人员被赋予知识中介与中继站功能，借助循证修辞与合规问责，促使学校在自主假象下达成对国家宏观目标的自我规训。"
 type: theory
 theory_field: "educational-policy-reform"
-theory_related_count: 25
+theory_related_count: 27
 theory_related_level: 2
 theory_related_stars: "⭐⭐"
 theory_related_color: "#e0e7ff"
@@ -33,6 +33,7 @@ related_concepts:
   - "[[School Autonomy]]"
   - "[[Text Generation]]"
   - "[[State Simplification]]"
+  - "[[Scaling Up]]"
   - "[[Forensic Style of Inspection]]"
   - "[[Juridification of Education]]"
 related_theories:
@@ -46,6 +47,7 @@ related_instruments: []
 related_persons:
   - "[[Jenny Ozga]]"
 related_facts:
+  - "[[European Education]]"
   - "[[Bologna Process]]"
   - "[[PISA]]"
   - "[[Ofsted]]"
@@ -55,7 +57,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-21
-updated: 2026-11-19
+updated: 2026-12-08
 ---
 
 ---
@@ -72,7 +74,7 @@ updated: 2026-11-19
 ---
 
 > [!theory-origin] 提出者如何形成理论
-> - **提出者与原始文本** 欧洲教育治理学者索蒂里亚·格雷克与约阿基姆·林德格伦（Sotiria Grek & Joakim Lindgren, 2015）主编出版跨国比较里程碑著作《借督导治理》（*Governing by Inspection*，Routledge 出版社）。
+> - **提出者与原始文本** [[European Education|欧洲教育]]治理学者索蒂里亚·格雷克与约阿基姆·林德格伦（Sotiria Grek & Joakim Lindgren, 2015）主编出版跨国比较里程碑著作《借督导治理》（*Governing by Inspection*，Routledge 出版社）。
 > - **原初问题** 21 世纪初，伴随[[European Education Space|欧洲教育空间]]（[[Bologna Process|EHEA]]）形成与 [[PISA]] 测验冲击，英国、瑞典、荷兰等国纷纷重建或大幅升级国家学校督导局，学者急需一套能够整合[[Neoliberalism|新自由主义]]叙事、知识数据化与制度比较的宏观[[Analytic Framework|分析框架]]。
 > - **理论资源与材料** 汲取[[Jenny Ozga|珍妮·奥兹加]]（[[Jenny Ozga]]）的治理知识转型理论、约翰·克拉克（John Clarke）的远程督导理论，以及瑞典与英国大规模督察田野实证材料。
 > - **形成路径** 从英格兰、苏格兰与瑞典三国督导体制的跨国比较中提炼出“借督导治理”[[Paradigm|范式]]，系统揭示督导如何成为欧洲教育软治理与硬问责的核心枢纽。
@@ -128,7 +130,7 @@ updated: 2026-11-19
 > |:-----|:-----|:-----|
 > | [[School Inspection]] | Concept | 借督导治理理论所聚焦研究的核心制度载体与实务现象。 |
 > | [[Governing at a Distance]] | Theory | 借督导治理在政治社会学层面的基础宏观母理论。 |
-> | [[State Simplification]] | Concept | 借督导治理为了实现规模化调控而必须倚重的核心技术逻辑。 |
+> | [[State Simplification]] | Concept | 借督导治理为了实现[[Scaling Up\|规模化]]调控而必须倚重的核心技术逻辑。 |
 > | [[Forensic Style of Inspection]] | Concept | 借督导治理在微观审计调查中表现出的典型工作形态。 |
 > | [[Juridification of Education]] | Concept | 借督导治理演进过程中与国家法律制度结合所呈现出的刚性形态。 |
 > | [[Ofsted]] | Fact (Organization) | 借督导治理理论所重点剖析的全球新自由主义督察先驱案例。 |

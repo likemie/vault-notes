@@ -9,7 +9,7 @@ aliases:
 summary: "指国家或公共部门通过具有法律约束力的采购协议与前瞻性预算承诺，全额或大比例包揽新兴颠覆性技术初创阶段的产能，从而消除早期商业化买单不确定性并释放微观学习经济的创新政策机制。"
 type: concept
 domain: "science-policy"
-related_count: 25
+related_count: 26
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Second-Sourcing]]"
   - "[[Pull Mechanisms for Innovation]]"
+  - "[[Scaling Up]]"
   - "[[Variable]]"
   - "[[Demonstration Effect]]"
   - "[[Mission-Oriented Innovation Policy]]"
@@ -129,7 +130,7 @@ updated: 2026-12-08
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
 > | **死亡之谷跨越命题** | 100% 首发采购包揽早期高昂成本，为颠覆性技术提供初始生存空间 | 战略新兴产业技术突破后的商业化萌芽阶段 | [[Argument_Schnee_1978_RP\|Schnee (1978)]]; [[Argument_Mowery_2011_NBER\|Mowery (2011)]] |
-> | **[[Learning Economy\|学习经济]]释放命题** | 规模化确定订单推动累计产量倍增，释放 20%–30% 成本下降的学习曲线动力学 | 制造工艺与良率高度依赖生产实践经验的硬件产业 | [[John E. Tilton\|Tilton (1971)]] |
+> | **[[Learning Economy\|学习经济]]释放命题** | [[Scaling Up\|规模化]]确定订单推动累计产量倍增，释放 20%–30% 成本下降的学习曲线动力学 | 制造工艺与良率高度依赖生产实践经验的硬件产业 | [[John E. Tilton\|Tilton (1971)]] |
 
 ---
 

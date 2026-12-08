@@ -9,7 +9,7 @@ aliases:
 summary: "UIDP（2012）提出的产学合作五领域三层级分类框架，将合作形式按学生参与、研究者互动、资源获取、专业中心与学院、经济发展五个领域和交易-协作-联盟三个层级排列为连续体，用于诊断合作盲区和识别策略机会"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 15
+related_count: 16
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -26,6 +26,7 @@ related_concepts:
   - "[[Academic Health System]]"
   - "[[Academic Medical Center]]"
   - "[[Clinical Trial]]"
+  - "[[Scaling Up]]"
   - "[[Return on Investment]]"
 related_theories:
   - "[[Triple Helix]]"
@@ -41,7 +42,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-05-27
-updated: 2026-10-30
+updated: 2026-12-08
 ---
 
 ---
@@ -111,7 +112,7 @@ updated: 2026-10-30
 > [!note] 互补视角：合作光谱（[[SPECTRUM]] of Partnerships）
 > Swick and Jones（2025, p.187, Fig. 10.4）在同一语境中提出了另一种互补框架——合作光谱（Spectrum of Partnerships），位于从"交易型"（transactional）到"创新型"（innovative）的连续谱上：
 > - **交易型** 创新由产业伙伴带入——例如产业开发新药，AHS 作为理想的[[Clinical Trial\|临床试验]]场所和临床专家聚集地。优先是催化患者诊疗改善、验证增值效应并迅速部署
-> - **创新型** 创新源自 AHS 内部——例如教师研究员拥有创新和专利但需要伙伴支持规模化。优先在患者诊疗改善之外还包括知识产权（Intellectual Property, IP）保护和[[Return on Investment\|投资回报]]
+> - **创新型** 创新源自 AHS 内部——例如教师研究员拥有创新和专利但需要伙伴支持[[Scaling Up|规模化]]。优先在患者诊疗改善之外还包括知识产权（Intellectual Property, IP）保护和[[Return on Investment\|投资回报]]
 >
 > AHS 对每个新合作都以创新型姿态进入，以备知识产权出现时确保投入已到位（p.187）。
 >

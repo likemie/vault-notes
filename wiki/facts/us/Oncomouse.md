@@ -11,7 +11,7 @@ subtype: event
 region: us
 fact_region: "us"
 fact_kind: "event"
-fact_related_count: 22
+fact_related_count: 24
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#fef3c7"
@@ -34,7 +34,9 @@ related_concepts:
   - "[[Cumulative Innovation]]"
   - "[[Research Universities]]"
   - "[[Alienation]]"
+  - "[[Scaling Up]]"
   - "[[Engineering Pragmatism]]"
+  - "[[Philosophy of Tragedy]]"
   - "[[Data Withholding]]"
 related_theories:
   - "[[Tragedy of the Anticommons]]"
@@ -53,7 +55,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-05
-updated: 2026-11-19
+updated: 2026-12-08
 ---
 
 > [!claim] 核心定性
@@ -127,7 +129,7 @@ updated: 2026-11-19
 > > [!axis] 商业激励与资本投资必要性 vs 基础工具垄断阻碍公共健康
 > > 探讨将基础模型小鼠独占化究竟是推动产业投资的良策还是对医学进步的沉重打击。
 > >
-> > - **产业专利辩护视角** 杜邦公司承担了早期高风险的研究资助，若无法获得排他性商业控制权，企业将缺乏动力投入数百万美元用于小鼠的标准化繁育、品系纯化与规模化生产。
+> > - **产业专利辩护视角** 杜邦公司承担了早期高风险的研究资助，若无法获得排他性商业控制权，企业将缺乏动力投入数百万美元用于小鼠的标准化繁育、品系纯化与[[Scaling Up|规模化]]生产。
 > > - **公共卫生与科学学批评（Murray, 2010; [[Argument_Thompson_et_al_2018_RP|Thompson et al., 2018]]）** 致癌小鼠本质上是基础研究工具而非最终上市药物，将其排他垄断直接破坏了全球科学界对抗癌症的协同探索网络，造成了严重的知识闲置与效率损失。[[Argument_Thompson_et_al_2018_RP|(Thompson et al., 2018, p. 1062)]]
 >
 > > [!axis] 生命专利伦理争鸣与公共价值边界
@@ -143,7 +145,7 @@ updated: 2026-11-19
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
 > | [[Research Tool]] | 概念 | 致癌小鼠是全球科技政策史上最著名、引发争议最广泛的实体生物医学研究工具。 |
-> | [[Tragedy of the Anticommons]] | 理论 | 致癌小鼠商业排他许可直接充当了反公地悲剧理论关于上游产权阻塞下游创新的经典证据。 |
+> | [[Tragedy of the Anticommons]] | 理论 | 致癌小鼠商业排他许可直接充当了反公地[[Philosophy of Tragedy\|悲剧理论]]关于上游产权阻塞下游创新的经典证据。 |
 > | [[Data Withholding]] | 概念 | 发明人以杜邦许可协议为防御盾牌，拒绝向同行提供实验小鼠的典型行为体现。 |
 > | [[Material Transfer Agreement]] | 概念 | 该事件推动了统一生物材料转移协议（UBMTA）的制定与学术无偿共享机制的确立。 |
 > | [[National Institutes of Health]] | 事实 (Org) | 1998 年成立科研工具工作组并在 1999 年出面与杜邦签署备忘录解决学术阻塞的联邦主管机构。 |

@@ -33,6 +33,7 @@ related_concepts:
   - "[[Study Abroad]]"
   - "[[Student Mobility]]"
   - "[[Transnational Education]]"
+  - "[[Scaling Up]]"
   - "[[Classical Geopolitics]]"
   - "[[Community of Shared Future for Mankind]]"
 related_theories: []
@@ -59,14 +60,14 @@ sources:
 part_of:
 status: draft
 created: 2026-10-20
-updated: 2026-11-11
+updated: 2026-12-08
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_King_2020_ECNUROE"
 argument_key: "Argument_King_2020_ECNUROE"
 argument_display_title: "China–Africa education cooperation: From FOCAC to Belt and Road"
 argument_kind: "journal-article"
-argument_related_count: 26
+argument_related_count: 27
 argument_related_level: 2
 argument_related_stars: "⭐⭐"
 argument_related_color: "#dbeafe"
@@ -235,7 +236,7 @@ issuing_organization: ""
 这些措施使[[Transnational Education|跨国教育]]合作跳出了单纯的人文学术交流，成为重大走廊经济建设中不可或缺的技能人才支撑。
 
 > [!case] 吉布提与埃及鲁班工坊产教协同出海案例
-> - **峰会承诺与规划对接** 2018 年中非合作论坛北京峰会承诺在非洲建设 10 所鲁班工坊，开启了中国高水平职业教育规模化出海的进程。
+> - **峰会承诺与规划对接** 2018 年中非合作论坛北京峰会承诺在非洲建设 10 所鲁班工坊，开启了中国高水平职业[[Scaling Up|教育规模化]]出海的进程。
 > - **精准匹配重大基建工程** 2019 年 3 月非洲首所鲁班工坊在吉布提工商学校揭牌运营，由天津职业院校牵头共建，实训设施与课程体系定向对接亚吉铁路与吉布提港口现代物流产业，定向培养铁道机车车辆、铁道工程技术与现代商贸物流等专业人才，有效缓解了跨国电气化铁路在非洲运营中的本土技术工人短缺难题。
 > - **项目复制与网络扩展** 紧随吉布提工坊之后，第二所非洲鲁班工坊依托埃及开罗艾因夏姆斯大学迅速落地，形成面向北非先进制造业的技能培训网络。
 >

@@ -27,6 +27,7 @@ related_concepts:
   - "[[Disciplinary Institutionalization]]"
   - "[[Co-invention]]"
   - "[[Demand-side Innovation Policy]]"
+  - "[[Scaling Up]]"
   - "[[Reliability]]"
   - "[[Market Shaping and Creating]]"
   - "[[Second-Sourcing]]"
@@ -67,14 +68,14 @@ sources:
 part_of:
 status: active
 created: 2026-10-03
-updated: 2026-12-07
+updated: 2026-12-08
 subtype: report
 publication_type: report
 title: "Argument_Mowery_2011_NBER"
 argument_key: "Argument_Mowery_2011_NBER"
 argument_display_title: "Federal policy and the development of semiconductors, computer hardware, and computer software: A policy model for climate change R&D? In R"
 argument_kind: "report"
-argument_related_count: 34
+argument_related_count: 35
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#dcfce7"
@@ -103,7 +104,7 @@ issuing_organization: "[[National Bureau of Economic Research]]"
 > | 理论工具 | 解释功能 |
 > |----------|----------|
 > | **[[General Purpose Technology\|通用目的技术（GPT）]]**<br>Bresnahan and Trajtenberg (1995) | 解释半导体元器件、计算硬件与软件三大产业如何通过层叠式互补演进，共同催生互联网这一贯穿全社会的通用技术平台。（pp.159–160） |
-> | **[[Demand-side Innovation Policy\|需求侧创新政策]]**<br>Edler and Georghiou (2007) | 阐明政府采购合同如何通过早期高价托底、规模化订单与技术指标要求，发挥类似创新竞赛奖金与先导用户的强激励功能。（pp.163–168, 184–185） |
+> | **[[Demand-side Innovation Policy\|需求侧创新政策]]**<br>Edler and Georghiou (2007) | 阐明政府采购合同如何通过早期高价托底、[[Scaling Up\|规模化]]订单与技术指标要求，发挥类似创新竞赛奖金与先导用户的强激励功能。（pp.163–168, 184–185） |
 > | **[[Co-invention\|共同发明]]**<br>Bresnahan and Greenstein (1996) | 揭示通用技术扩散过程中下游用户端所开展的大规模定制开发、流程再造与组织调整，论证大规模部署对技术迭代的反哺价值。（p.185） |
 
 > [!warrant]- 理论如何支撑论证

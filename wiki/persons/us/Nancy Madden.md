@@ -12,7 +12,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 15
+person_related_count: 18
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -27,12 +27,14 @@ tags:
   - region/us
 related_concepts:
   - "[[Cooperative Learning]]"
+  - "[[Evidence-Based Teaching]]"
   - "[[Cooperative Integrated Reading and Composition]]"
   - "[[Evidence Standards]]"
   - "[[Small Group Tuition]]"
   - "[[Champ]]"
   - "[[Paradigm]]"
   - "[[Structured Teaching]]"
+  - "[[Scaling Up]]"
 related_theories: []
 related_methods:
   - "[[Randomised Controlled Trials]]"
@@ -41,6 +43,7 @@ related_persons:
   - "[[Robert Slavin]]"
   - "[[Ben Levin]]"
 related_facts:
+  - "[[Center for Research and Reform in Education]]"
   - "[[Success for All]]"
   - "[[Lightning Squad]]"
   - "[[Every Student Succeeds Act]]"
@@ -50,14 +53,14 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-09-17'
-updated: 2026-11-11
+updated: 2026-12-08
 ---
 
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 美国当代著名教育心理学家与阅读干预专家，约翰斯·霍普金斯大学教育学院教授、教育研究与改革中心（CRRE）核心研究员，全员成功方案基金会（[[Success for All]] Foundation）联合创始人兼首席执行官。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, p. 25)]]
-> - **核心角色** [[Cooperative Learning\|合作学习]]理论与全校循证教学方案的核心架构师，与[[Robert Slavin\|罗伯特·斯莱文]]（Robert E. Slavin）共同开创了全美最具实证影响力的全校阅读改革模型。
+> - **身份位置** 美国当代著名教育心理学家与阅读干预专家，约翰斯·霍普金斯大学教育学院教授、教育研究与改革中心（[[Center for Research and Reform in Education|CRRE]]）核心研究员，全员成功方案基金会（[[Success for All]] Foundation）联合创始人兼首席执行官。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, p. 25)]]
+> - **核心角色** [[Cooperative Learning\|合作学习]]理论与全校[[Evidence-Based Teaching|循证教学]]方案的核心架构师，与[[Robert Slavin\|罗伯特·斯莱文]]（Robert E. Slavin）共同开创了全美最具实证影响力的全校阅读改革模型。
 > - **代表贡献** 联合研发了全员成功方案（SFA）、[[Cooperative Integrated Reading and Composition\|合作整合阅读与写作]]（CIRC）以及技术辅助小组阅读辅导项目（[[Lightning Squad]]），在 [[Every Student Succeeds Act\|ESSA]] 强[[Evidence Standards\|证据标准]]下取得显著成效。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, pp. 27–28)]]
 
 > [!citation-card] 全校改革与[[Small Group Tuition|小组辅导]]的联合研发
@@ -88,5 +91,5 @@ updated: 2026-11-11
 ---
 
 > [!influence-path] 影响路径
-> - **实践路径** 创立并领导 [[Success for All\|SFA]] 基金会，开创了全美公立学校“教师民主投票准入”（80% 赞成率）与常态化驻校教练支持的规模化落地模式。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, p. 25)]]
+> - **实践路径** 创立并领导 [[Success for All\|SFA]] 基金会，开创了全美公立学校“教师民主投票准入”（80% 赞成率）与常态化驻校教练支持的[[Scaling Up|规模化]]落地模式。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, p. 25)]]
 > - **政策路径** 其研发的 SFA 与 [[Cooperative Integrated Reading and Composition\|CIRC]] 成为美国全面学校改革计划（CSR）、i3 与 [[Every Student Succeeds Act\|ESSA]] 强证据目录中的标杆项目。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, pp. 24–28)]]

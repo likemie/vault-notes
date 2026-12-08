@@ -11,7 +11,7 @@ subtype: policy
 region: china
 fact_region: "china"
 fact_kind: "policy"
-fact_related_count: 14
+fact_related_count: 16
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dbeafe"
@@ -26,9 +26,11 @@ related_concepts:
   - "[[Emergence]]"
   - "[[Sino-Foreign Cooperation in Running Schools]]"
   - "[[Transnational Education]]"
+  - "[[Scaling Up]]"
   - "[[Research Universities]]"
   - "[[Internationalization at Home]]"
   - "[[Academic Freedom]]"
+  - "[[Student Attitude]]"
 related_theories: []
 related_methods: []
 related_instruments: []
@@ -46,7 +48,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-10
-updated: 2026-11-10
+updated: 2026-12-08
 ---
 
 ---
@@ -104,7 +106,7 @@ updated: 2026-11-10
 
 > [!finding-cards] 效果与评价
 > - **确立中国[[Transnational Education|跨境教育]]合法化治理基石** 条例终结了早期涉外办学的无序乱象，将中外合作办学纳入国家规范法制轨道，有力保障了国家教育涉外主权底线。
-> - **推动优质高教资源规模化落地中国** 规范的法律预期吸引了大量世界一流[[Research Universities|研究型大学]]赴华合作，为国内数以百万计的青年学子提供了高质量的[[Internationalization at Home|在地国际化]]替代方案。[[Argument_Qu_2024_IJED|(Qu & Dai, 2024, p. 3)]]
+> - **推动优质高教资源[[Scaling Up|规模化]]落地中国** 规范的法律预期吸引了大量世界一流[[Research Universities|研究型大学]]赴华合作，为国内数以百万计的青年学子提供了高质量的[[Internationalization at Home|在地国际化]]替代方案。[[Argument_Qu_2024_IJED|(Qu & Dai, 2024, p. 3)]]
 > - **成为国家重大区域战略的核心抓手** 条例支持下的合作办学深度嵌入长三角一体化（浙大国际校区）、[[Guangdong-Hong Kong-Macau Greater Bay Area|粤港澳大湾区]]（港澳高校合作集群）等国家战略，发挥产学政三螺旋高能级链接功能。[[Argument_Qu_2024_IJED|(Qu & Dai, 2024, pp. 4, 8)]]
 
 > [!stat-cards]- 核心数据
@@ -120,7 +122,7 @@ updated: 2026-11-10
 > > [!axis] 中方主导权刚性限制与境外顶尖名校合作门槛
 > > 探讨条例中强制要求的“中方成员不少于半数”、“外方不得独立办学”等红线要求，是否客观上阻碍了部分重视绝对学术独立的世界超一流名校的深度合作意愿。
 > >
-> > - **制度刚性阻力观** 部分比较高等教育学者指出，欧美少数顶尖私立名校因担忧理事会治理主导权与[[Academic Freedom|学术自由]]受制，对以合作形式在华设立实体校区持审慎观望态度。
+> > - **制度刚性阻力观** 部分比较高等教育学者指出，欧美少数顶尖私立名校因担忧理事会治理主导权与[[Academic Freedom|学术自由]]受制，对以合作形式在华设立实体校区持审慎观望[[Student Attitude|态度]]。
 > > - **主权与安全辩护** 法学界与政策制定者坚决强调，教育关乎国家文化安全与主权意识形态，任何主权国家均对跨境教育服务设立强制准入规则，中方主导是确保社会主义办学方向的根本保证。
 >
 > > [!axis] 独资独立办学特许破冰与全国普及适用性

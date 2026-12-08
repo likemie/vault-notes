@@ -28,6 +28,7 @@ related_concepts:
   - "[[Epistemic Virtues and Vices]]"
   - "[[Homework]]"
   - "[[Learner Autonomy]]"
+  - "[[Scaling Up]]"
   - "[[Intellectual Emotions]]"
   - "[[Open-Mindedness]]"
   - "[[Creativity]]"
@@ -49,6 +50,7 @@ related_concepts:
   - "[[Working Memory]]"
   - "[[Concept Mapping]]"
   - "[[Brainstorming]]"
+  - "[[Mimesis]]"
   - "[[Critical Thinking]]"
   - "[[Epistemic Value]]"
   - "[[Reflexivity]]"
@@ -71,7 +73,9 @@ related_persons:
   - "[[Socrates]]"
   - "[[René Descartes]]"
   - "[[Lev Vygotsky]]"
+  - "[[Mark Bray]]"
 related_facts:
+  - "[[AIMS Programme]]"
   - "[[ASEAN Credit Transfer System]]"
   - "[[CREATES Project]]"
 related_arguments: []
@@ -80,17 +84,17 @@ sources:
 part_of:
 status: draft
 created: 2026-09-22
-updated: 2026-11-11
+updated: 2026-12-08
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Naeem_2026_Episteme"
 argument_key: "Argument_Naeem_2026_Episteme"
 argument_display_title: "Teaching skills and intellectual virtues with generative AI"
 argument_kind: "journal-article"
-argument_related_count: 48
-argument_related_level: 4
-argument_related_stars: "💎⭐"
-argument_related_color: "#dbeafe"
+argument_related_count: 52
+argument_related_level: 5
+argument_related_stars: "💎⭐⭐"
+argument_related_color: "#fecdd3"
 journal: Episteme
 book_title: ""
 publication_place: ""
@@ -109,7 +113,7 @@ issuing_organization: ""
 >   全球教育科技领域对语言模型研发的资本投入极为庞大，人工智能深度嵌入未来教育生态已是大势所趋。
 > - **课后[[Homework|作业]]与[[Learner Autonomy|自主学习]]场景中禁令的不可执行性**
 >   在课后家庭作业与自主学习场景中，学校与教师在物理和技术层面均极难实质性监控并禁止学生调用算法。
-> - **规模化个性化辅导与弥合师资不均的积极潜能**
+> - **[[Scaling Up|规模化]]个性化辅导与弥合师资不均的积极潜能**
 >   生成式 AI 具备强大的个性化适配潜力，能够依据个体节奏因材施教，有助于缓解全球优质教师匮乏与师资参差不齐的结构性困境。
 
 因此，教育认识论的核心使命绝非消极排斥技术，而是从底层重塑人机交互规则，使其切实服务于育人目标。
@@ -259,7 +263,7 @@ issuing_organization: ""
 > - **Halina (2021) 人工智能领域局限性分析**
 >   AI 的跨领域迁移与发散联想机制从根本上受制于训练语料的高频概率分布，倾向于输出统计平均值，无法像人类机体心智那样实现真正的概念突破。
 > - **Ali and Breazeal (2023) 创作者动机消解实证**
->   创作者在意识到生成模型对其作品的大规模抓取与机械模仿后，表现出强烈的无力感与创作动机退化，进而加速了人类创造性技能练习的自我放弃。
+>   创作者在意识到生成模型对其作品的大规模抓取与机械[[Mimesis|模仿]]后，表现出强烈的无力感与创作动机退化，进而加速了人类创造性技能练习的自我放弃。
 > - **Nyholm (2024) 人类智力丧失预警**
 >   过度依赖算法不仅导致具体技能退化，更构成人类整体智力在演化维度上的退化威胁。
 
@@ -415,7 +419,7 @@ issuing_organization: ""
 > > [!axis] 质疑二：生动故事所唤起的着迷感，能否真正转化为持久稳定的求真品格？
 > > 怀疑论者提出，儿童在听故事时感受到的着迷与惊奇可能只是一种稍纵即逝的娱乐消遣心理；当面对枯燥艰深的硬核学习任务时，这种短暂的情感极易消散，无法可靠沉淀为克服认知挫折的坚毅求真品格。
 > >
-> > - **纳伊姆回应立场（理论自洽与实证接轨）** 布雷迪与巴塔利的情感认识论在理论层面上严谨论证了情感对动机重塑的决定性机理；为了在现实中检验这一转化成效，教育界完全可以在[[Cumulative Innovation|后续研究]]中引入先进的纵向实证测量工具，例如奥罗纳等人（Orona et al., 2024）开发的理智品格多维测评框架，对长期使用 Q-Tutor 系统的儿童进行追踪评估。哲学规范推演与实证心理测量相辅相成，共同构成了验证美德养成假说的完整科学进路。
+> > - **纳伊姆回应立场（理论自洽与实证接轨）** [[Mark Bray|布雷]]迪与巴塔利的情感认识论在理论层面上严谨论证了情感对动机重塑的决定性机理；为了在现实中检验这一转化成效，教育界完全可以在[[Cumulative Innovation|后续研究]]中引入先进的纵向实证测量工具，例如奥罗纳等人（Orona et al., 2024）开发的理智品格多维测评框架，对长期使用 Q-Tutor 系统的儿童进行追踪评估。哲学规范推演与实证心理测量相辅相成，共同构成了验证美德养成假说的完整科学进路。
 
 ---
 
@@ -436,7 +440,7 @@ issuing_organization: ""
 > [!citation-card] 教育[[Epistemology|认识论]]终极目标与生成式 AI 盲目依赖的规范性冲突
 > 教育的[[Epistemic Aims|认识论目标]]在于增强我们生物机体固有的认知能力，帮助我们习得关键的智力技能，并通过培育[[Open-Mindedness|思想开放]]、[[Creativity|创造力]]等[[Epistemic Virtues and Vices|理智美德]]来塑造具有健全品格的人。然而，尽管教育旨在向学生传授智力技能，对[[Generative Artificial Intelligence|生成式人工智能]]的盲目依赖却正在使他们[[Cognitive Deskilling|去技能化]]。
 >
-> *Epistemic goals of education are to improve our onboard cognitive abilities, help us acquire new skills, and cultivate an intellectually virtuous character by instilling intellectual virtues such as open-mindedness, creativity, and more. While education aims to Teach students intellectual skills, relying on generative AI is deskilling them.*
+> *Epistemic goals of education are to improve our onboard cognitive abilities, help us acquire new skills, and cultivate an intellectually virtuous character by instilling intellectual virtues such as open-mindedness, creativity, and more. While education [[AIMS Programme|aims]] to Teach students intellectual skills, relying on generative AI is deskilling them.*
 
 > [!citation-card] [[Skill of Questioning|善于提问技能]]对把握解释性关联与深层理解的建构功能
 > 善于提问能够开启更深层次的理解。所谓理解，意味着把握解释性关联——即能够看清各个知识片段是如何以一种连贯且具解释力的方式有机拼合在一起的。善于提问宛如一束聚光灯，照亮了学生正在努力领会的概念的多元维度。它推动学生超越浮于表面的事实信息，去深度探寻观念背后的为什么与如何发生。

@@ -11,7 +11,7 @@ subtype: program
 region: us
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 17
+fact_related_count: 18
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -28,6 +28,7 @@ tags:
   - metax
 related_concepts:
   - "[[Response to Intervention]]"
+  - "[[Scaling Up]]"
   - "[[Evidence Standards]]"
   - "[[Evidence-Based Education]]"
   - "[[Evaluation Research]]"
@@ -53,7 +54,7 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-09-17'
-updated: 2026-10-22
+updated: 2026-12-08
 ---
 
 ---
@@ -63,7 +64,7 @@ updated: 2026-10-22
 
 > [!program-context] 项目背景
 > - **立项时间 / 周期** 1984 年由俄亥俄州立大学引入全美推广，历经数十年发展成为英语国家覆盖最广泛的早期阅读个别化干预项目之一。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, pp. 27–28)]]
-> - **发起方与资助机制** 由俄亥俄州立大学与阅读恢复北美委员会主导运营，多次获得美国联邦[[Investing in Innovation Program\|创新投资项目]]（i3）数千万美元的规模化扩展（Scale-up）资助。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, pp. 23–24, 28)]]
+> - **发起方与资助机制** 由俄亥俄州立大学与阅读恢复北美委员会主导运营，多次获得美国联邦[[Investing in Innovation Program\|创新投资项目]]（i3）数千万美元的[[Scaling Up|规模化]]扩展（Scale-up）资助。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, pp. 23–24, 28)]]
 > - **覆盖范围与对象** 全美及英联邦国家数千所小学的一年级后进生，干预周期通常为 12–20 周。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, p. 28)]]
 > - **核心问题导向** 阻断处境不利儿童由于早期阅读障碍导致的持续性学业失败，在儿童转入高成本特殊教育之前通过密集干预恢复其常规阅读轨迹。
 

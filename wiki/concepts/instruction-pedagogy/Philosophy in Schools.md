@@ -8,7 +8,7 @@ aliases:
 summary: "以哲学对话与探究共同体为核心、旨在提升儿童与青少年批判性、创造性与关怀性思维能力的教学取向与课程实践"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 21
+related_count: 22
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -27,6 +27,7 @@ related_concepts:
   - "[[Student-Teacher Relationship]]"
   - "[[Authentic Assessment]]"
   - "[[Implementation Fidelity]]"
+  - "[[Scaling Up]]"
   - "[[Academic Achievement]]"
   - "[[Paradigm]]"
   - "[[Socratic Dialogue]]"
@@ -47,7 +48,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-10-22
-updated: 2026-11-19
+updated: 2026-12-08
 ---
 
 ---
@@ -97,7 +98,7 @@ updated: 2026-11-19
 ---
 
 > [!concept-proposition] 命题二｜儿童哲学对学业与认知技能具有跨学科的普遍促进效应，但其实际效果高度依赖现场[[Implementation Fidelity|实施保真度]]
-> **实证成效与规模化实施** 实证[[Meta-analysis|元分析]]普遍支持儿童哲学对认知能力的促进作用，但大规模推广过程中的培训衰减构成了关键边界条件。
+> **实证成效与[[Scaling Up|规模化]]实施** 实证[[Meta-analysis|元分析]]普遍支持儿童哲学对认知能力的促进作用，但大规模推广过程中的培训衰减构成了关键边界条件。
 >
 > > [!claim] Hattie
 > > **元分析汇总的认知加速效应** [[Visible Learning Meta-X|Visible Learning MetaX]] 汇总多项元分析结果显示，学校儿童哲学干预对学生综合认知与学业发展具有积极加速效应（汇总[[Effect Size|效应量]] $d = 0.54$），验证了系统开展哲学对话对学生智力探究能力的积极贡献。

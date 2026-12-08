@@ -10,7 +10,7 @@ subtype: program
 region: global
 fact_region: "global"
 fact_kind: "program"
-fact_related_count: 44
+fact_related_count: 45
 fact_related_level: 4
 fact_related_stars: "💎⭐"
 fact_related_color: "#ede9fe"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Knowledge Mobilisation]]"
   - "[[Evidence Ecosystem]]"
   - "[[Evidence-Based Education]]"
+  - "[[Scaling Up]]"
   - "[[Operationalization]]"
   - "[[Knowledge Co-production]]"
   - "[[Heterogeneity]]"
@@ -78,7 +79,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-12
-updated: 2026-11-19
+updated: 2026-12-08
 ---
 
 > [!claim] 项目定位
@@ -93,7 +94,7 @@ updated: 2026-11-19
 ---
 
 > [!claim] 核心机制假说
-> 项目确立的核心假说指出：局部的中介机构扩建或单向证据推送无法打破转化壁垒；唯有通过结构、关系、质量、文化与技能五维协同，激活包含动态反馈与学术考核激励重构的[[Evidence Ecosystem\|证据生态系统]]，才能实现教育[[Research Impact\|研究影响力]]的全系统规模化释放。[[Argument_Revai_2022_ChangingLandscape\|(Révai, 2022, pp. 18–25)]]
+> 项目确立的核心假说指出：局部的中介机构扩建或单向证据推送无法打破转化壁垒；唯有通过结构、关系、质量、文化与技能五维协同，激活包含动态反馈与学术考核激励重构的[[Evidence Ecosystem\|证据生态系统]]，才能实现教育[[Research Impact\|研究影响力]]的全系统[[Scaling Up|规模化]]释放。[[Argument_Revai_2022_ChangingLandscape\|(Révai, 2022, pp. 18–25)]]
 
 > [!policy-design] 方案设计与多层[[Operationalization\|操作化]]指标体系
 > - **项目目标** 绘制跨国政策制定中教育研究应用的行动者与关系图谱；诊断政策官员与一线教师有效获取和利用证据的系统性阻碍；探索促进研究者与实践者[[Knowledge Co-production\|知识共创]]（Co-production）的制度改革路径。

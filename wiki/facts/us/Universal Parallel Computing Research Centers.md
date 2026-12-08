@@ -10,7 +10,7 @@ subtype: program
 region: us
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 21
+fact_related_count: 23
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Academic Engagement]]"
   - "[[University-Industry Collaboration]]"
   - "[[Generative Artificial Intelligence]]"
+  - "[[Scaling Up]]"
   - "[[Research Translation]]"
   - "[[Technology Transfer]]"
   - "[[Return on Investment]]"
@@ -42,7 +43,8 @@ related_concepts:
 related_theories: []
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Edmund Burke]]"
 related_facts:
   - "[[National Science Foundation]]"
   - "[[CHIPS and Science Act]]"
@@ -53,13 +55,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-03
-updated: 2026-11-15
+updated: 2026-12-08
 ---
 
 ---
 
 > [!claim] 项目定位
-> 通用并行计算研究中心（Universal Parallel Computing Research Centers, UPCRC）是 2008 年 3 月由芯片制造寡头英特尔（Intel Corporation, Intel）与操作系统巨头微软（Microsoft Corporation, Microsoft）联合注资发起的重大大学科研倡议。该项目在加州大学伯克利分校（University of California, Berkeley, UC Berkeley）与伊利诺伊大学厄巴纳-香槟分校（University of Illinois Urbana-Champaign, UIUC）联合设立专属研发中心，旨在汇聚软硬件顶尖力量，攻坚半导体底层物理极限引发的全行业多核并发软件编程危机。[[Argument_Ramming_2025_CorporateSupport|(Ramming, 2025, pp. 234–235)]]
+> 通用并行计算研究中心（Universal Parallel Computing Research Centers, UPCRC）是 2008 年 3 月由芯片制造寡头英特尔（Intel Corporation, Intel）与操作系统巨头微软（Microsoft Corporation, Microsoft）联合注资发起的重大大学科研倡议。该项目在加州大学[[Edmund Burke|伯克]]利分校（University of California, Berkeley, UC Berkeley）与伊利诺伊大学厄巴纳-香槟分校（University of Illinois Urbana-Champaign, UIUC）联合设立专属研发中心，旨在汇聚软硬件顶尖力量，攻坚半导体底层物理极限引发的全行业多核并发软件编程危机。[[Argument_Ramming_2025_CorporateSupport|(Ramming, 2025, pp. 234–235)]]
 
 > [!program-context] 项目背景
 > - **立项时间与运行周期** 2008 年 3 月正式对外公布启动，一期执行周期为 2008–2013 年，历时 5 年集中攻坚后结项，其技术成果与实验室组织模式被后续长期联合科研机构全面继承。(Green, 2008，转引自 [[Argument_Ramming_2025_CorporateSupport|Ramming, 2025, p. 234]])
@@ -117,7 +119,7 @@ updated: 2026-11-15
 > [!finding-cards] 核心技术突破与产业外溢成效
 > - **成功重塑全球编程社区技术[[Paradigm|范式]]** UPCRC 的研究成果与学术推广，消除了多核硬件架构与单线程软件思维之间的严重断层，推动全球软件工程界形成基于多核并发的编程思维与架构设计规范。[[Argument_Ramming_2025_CorporateSupport|(Ramming, 2025, p. 235)]]
 > - **催生世界级开源基础设施与万亿生态** 从 UC Berkeley UPCRC 的攻关团队与后续实验室体系中，直接走出了两大改变全球信息产业的技术架构：一是通用大数据分布式计算系统 Apache Spark（催生了独角兽企业 Databricks）；二是高性能分布式人工智能调度编排系统 Ray（催生了独角兽企业 Anyscale，并成为支持 OpenAI ChatGPT 等超大规模[[Generative Artificial Intelligence|生成式人工智能]]模型的关键底层基础设施）。(Databricks, 2013; McManus, 2023; [[Argument_Ramming_2025_CorporateSupport|Ramming, 2025, p. 232]])
-> - **确立企业先导突破向政府接力放大的序列协同范式** UPCRC 证明了在颠覆性技术转折点上，企业界由于身处市场最前沿能够敏锐发现系统性危机并率先注资试点；随后联邦政府通过 NSF 等国家资助渠道跟进并规模化放大，形成了极具成效的公私协同序列。[[Argument_Ramming_2025_CorporateSupport|(Ramming, 2025, pp. 235, 237–238)]]
+> - **确立企业先导突破向政府接力放大的序列协同范式** UPCRC 证明了在颠覆性技术转折点上，企业界由于身处市场最前沿能够敏锐发现系统性危机并率先注资试点；随后联邦政府通过 NSF 等国家资助渠道跟进并[[Scaling Up|规模化]]放大，形成了极具成效的公私协同序列。[[Argument_Ramming_2025_CorporateSupport|(Ramming, 2025, pp. 235, 237–238)]]
 > - **彻底完成全球计算机高等教育的大纲再造** 并发与并行计算不再是少数超级计算机研究生的专业选修课，而是全面下沉普及为全球高校计算机科学专业本科生必修的通识工程能力，达成了生态系统层面的彻底[[Research Translation|技术转化]]。
 
 > [!stat-cards]- 关键实证与产业规模数据

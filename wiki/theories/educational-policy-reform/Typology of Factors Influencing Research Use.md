@@ -10,10 +10,10 @@ aliases:
 summary: "整合 Humphries et al. (2014) 跨领域综述与 Best & Holmes (2010) 三代模型构建的教育研究利用影响因素分析框架，将促成机制与阻碍障壁划分为信息、互动、个体特征、结构与组织、文化五大维度，并揭示供需倒挂与系统性协调机制"
 type: theory
 theory_field: "educational-policy-reform"
-theory_related_count: 38
-theory_related_level: 3
-theory_related_stars: "💎"
-theory_related_color: "#ede9fe"
+theory_related_count: 41
+theory_related_level: 4
+theory_related_stars: "💎⭐"
+theory_related_color: "#fce7f3"
 tags:
   - theory/research-use
   - theme/knowledge-mobilisation
@@ -26,17 +26,20 @@ related_concepts:
   - "[[Document]]"
   - "[[Operationalization]]"
   - "[[Research Utilization]]"
+  - "[[Student Attitude]]"
   - "[[Dependent Variable]]"
   - "[[Evidence Ecosystem]]"
   - "[[Alienation]]"
   - "[[Heterogeneity]]"
   - "[[Research Literacy]]"
+  - "[[Scaling Up]]"
   - "[[Categorical Funding]]"
   - "[[Epistemic Stances]]"
   - "[[Ontology]]"
   - "[[Epistemology]]"
   - "[[Pragmatic Paradigm]]"
   - "[[Professional Judgment]]"
+  - "[[Evidence-Based Medicine]]"
   - "[[Paradigm]]"
   - "[[Positivism]]"
   - "[[Emergence]]"
@@ -67,7 +70,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-13
-updated: 2026-11-15
+updated: 2026-12-08
 ---
 
 ---
@@ -79,7 +82,7 @@ updated: 2026-11-15
 > - **知识位置** 渊源于卫生政策、公共管理与司法等跨行业证据利用[[Document|文献]]（Humphries et al., 2014; Oliver et al., 2014; Nutley et al., 2009），由[[OECD\|经济合作与发展组织]]（Organisation for Economic Co-operation and Development，OECD，简称经合组织）研究员 [[José Manuel Torres]] 在教育知识动员研究中拓展并系统[[Operationalization\|操作化]]为涵盖政策制定与学校实践的双情境类型学。
 
 > [!claim] 核心主张
-> 教育[[Research Utilization\|研究利用]]并非由单一的研究供给质量或个体态度单向决定，而是深嵌于由信息、互动、个体特征、结构与组织、文化五大维度交织构成的复杂生态之中；孤立、单向的线性干预（如单纯增加研究成果摘要分发）无法自主驱动实质性采纳，必须依托结构性制度保障、持续能力建设与高位系统协调战略，将微观促成机制与宏观科研生产协同对齐，方能有效化解现实阻碍。[[Argument_Torres_2022_BarriersMechanisms\|(Torres, 2022a, pp. 105–108, 118–120)]]
+> 教育[[Research Utilization\|研究利用]]并非由单一的研究供给质量或个体[[Student Attitude|态度]]单向决定，而是深嵌于由信息、互动、个体特征、结构与组织、文化五大维度交织构成的复杂生态之中；孤立、单向的线性干预（如单纯增加研究成果摘要分发）无法自主驱动实质性采纳，必须依托结构性制度保障、持续能力建设与高位系统协调战略，将微观促成机制与宏观科研生产协同对齐，方能有效化解现实阻碍。[[Argument_Torres_2022_BarriersMechanisms\|(Torres, 2022a, pp. 105–108, 118–120)]]
 
 > [!citation-card] 概念心智模型与影响因素本质
 > 影响教育研究利用的要素存在严密的逻辑层级：因素（Factors）是特定活动影响研究利用的深层过程或手段；机制（Mechanisms）起到促成作用，障壁（Barriers）起到阻碍作用；这些因素既可能是为了弥合研用脱节而有意设立的正式机制，也可能是组织结构与文化中无意形成的非正式阻滞。干预（Interventions）则是针对真实障壁并借助有效机制而制定的明确行动方案；战略（Strategies）则是整合多项干预、旨在推动更优研究利用的宏观综合行动规划。[[Argument_Torres_2022_BarriersMechanisms\|(Torres, 2022a, pp. 105–106)]]
@@ -121,7 +124,7 @@ updated: 2026-11-15
 > [!proposition-chain] 核心命题二｜单维信息与互动机制具有非充分性，其转化效能严格依附于组织结构与能力建设支撑
 > - **前提一（行为动力学三元协同假说）** 依据行为改变理论（Langer et al., 2016），采纳外部研究证据的行为转化严格依赖于动机（Motivation）、机会（Opportunity）与能力（Capacity）的三元协同。单纯提供易读的信息分发工具（如研究综述或工具包）仅解决部分认知机会，若组织结构不给予专用时间（机会赤字）且不开展证据评估培训（能力赤字），政策与教学实践将继续沿袭经验惯性。[[Argument_Torres_2022_BarriersMechanisms\|(Torres, 2022a, pp. 108–110, 118)]]
 > - **前提二（机制作用的三层级分化）** 促成机制可清晰划分为三个作用层级：
->   - **个体层级（Individual level）** 松散、自发的人际互动，依赖个人善意与非正式网络，易于启动但脆弱且不可规模化（Boh, 2007）。
+>   - **个体层级（Individual level）** 松散、自发的人际互动，依赖个人善意与非正式网络，易于启动但脆弱且不可[[Scaling Up|规模化]]（Boh, 2007）。
 >   - **组织层级（Organisational level）** 内嵌于组织常规流程、工作职责与实体机构，制度成本高昂但具有高度稳定性与抗波动性。
 >   - **系统层级（System level）** 跨部门宏观政策统筹与治理协同战略（Burns & Köster, 2016）。
 > - **推导** ① 单纯依靠微观个体善意无法维系长效循证实践；② 唯有将信息分发与互动机制深度嵌入组织规程与系统支持架构，方能跨越从“知道”到“行动”的鸿沟。
@@ -202,7 +205,7 @@ updated: 2026-11-15
 ---
 
 > [!dev-timeline] 发展脉络
-> - **2000s — 循证医学与公共政策跨领域综述** Nutley et al. (2003, 2009) 梳理跨行业证据利用干预，提出个体、组织与系统三层作用机制，并指出单向传递的局限。
+> - **2000s — [[Evidence-Based Medicine|循证医学]]与公共政策跨领域综述** Nutley et al. (2003, 2009) 梳理跨行业证据利用干预，提出个体、组织与系统三层作用机制，并指出单向传递的局限。
 > - **2010 — 三代模型透镜确立** Best and Holmes (2010) 归纳[[Knowledge Mobilisation\|知识动员]]的线性、关系与系统三大理论[[Paradigm\|范式]]，奠定机制分类的方法论基础。
 > - **2014 — 跨行业[[Systematic Review\|系统综述]]与类型学雏形** Humphries et al. (2014) 与 Oliver et al. (2014) 通过对公共卫生及公共管理领域海量文献的系统综述，提炼出阻碍与促成[[Research Utilization\|证据使用]]的核心维度，成为教育领域直接移植的母本。
 > - **2022 — [[OECD\|经合组织]][[Strengthening the Impact of Education Research Project\|强化教育研究影响力项目]]跨国实证拓展** [[Argument_Torres_2022_BarriersMechanisms\|Torres (2022a)]] 将类型学全面拓展至教育系统，划定五维框架，并利用经合组织 29 国 37 个教育系统调查数据进行跨国检验，揭示机制数量与障壁感知的非线性错配以及供需倒挂机制。

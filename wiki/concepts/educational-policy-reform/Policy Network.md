@@ -12,7 +12,7 @@ aliases:
 summary: "由政府部门、中介组织、智库、高校与私有资本等多元行动者交织构成的网状治理结构。在批判政策社会学中揭示国家作为市场缔造者与私营中介协同重构再分配与理念编排的异层治理，在实证治理中测度政务网络规模与互动深度的非线性脱节。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 95
+related_count: 96
 related_level: 9
 related_stars: "💎💎💎"
 related_color: "#ddd6fe"
@@ -71,6 +71,7 @@ related_concepts:
   - "[[Analytical Stance]]"
   - "[[Professional Judgment]]"
   - "[[Epistemic Coloniality]]"
+  - "[[Scaling Up]]"
   - "[[Research Impact]]"
   - "[[South-South Cooperation]]"
 related_theories:
@@ -127,7 +128,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-06-17
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
@@ -407,7 +408,7 @@ updated: 2026-12-07
 > > 探讨政策网络广泛采纳金融投行从业术语对教育本质的重构。
 > >
 > > - **批判学者立场** 埃玛·罗威（Emma Rowe）揭露政策网络将“证据经纪人”、“买入”以及“金钱是我们对话的通用货币”升格为通用语言，实质是资本逻辑对教育公共性、批判性与教师[[Professional Judgment\|专业判断]]的[[Epistemic Coloniality\|认识论殖民]]。（[[Argument_Rowe_2022_IJER\|Rowe, 2022, pp. 3–4]]）
-> > - **网络资助者立场** 坚称引入金融度量衡与风险投资纪律是杜绝公共资源浪费、实现规模化社会影响力的客观科学工具。
+> > - **网络资助者立场** 坚称引入金融度量衡与风险投资纪律是杜绝公共资源浪费、实现[[Scaling Up|规模化]]社会影响力的客观科学工具。
 >
 > > [!axis] 专业咨询独立性 vs 政策网络适宜性合谋
 > > 探讨学者与外部顾问在进入政府咨询网络时是否会丧失批判独立性。

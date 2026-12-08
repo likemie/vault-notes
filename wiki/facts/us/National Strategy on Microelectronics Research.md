@@ -9,7 +9,7 @@ subtype: policy
 region: us
 fact_region: "us"
 fact_kind: "policy"
-fact_related_count: 46
+fact_related_count: 49
 fact_related_level: 4
 fact_related_stars: "💎⭐"
 fact_related_color: "#dbeafe"
@@ -24,6 +24,7 @@ related_concepts:
   - "[[Research Universities]]"
   - "[[Assemblage]]"
   - "[[Translational Research]]"
+  - "[[Horizontal Coordination]]"
   - "[[Innovation Ecosystem]]"
   - "[[Multi-Project Wafer]]"
   - "[[Process Design Kit]]"
@@ -36,6 +37,7 @@ related_concepts:
   - "[[Competitiveness]]"
   - "[[Champ]]"
   - "[[Megascience Installations]]"
+  - "[[Scaling Up]]"
   - "[[Public-Private Partnership]]"
   - "[[Technology Readiness Level]]"
   - "[[Valley of Death]]"
@@ -52,6 +54,7 @@ related_facts:
   - "[[National Science and Technology Council]]"
   - "[[Subcommittee on Microelectronics Leadership]]"
   - "[[National Aeronautics and Space Administration]]"
+  - "[[Demographic and Health Surveys]]"
   - "[[CHIPS and Science Act]]"
   - "[[National Semiconductor Technology Center]]"
   - "[[Microelectronics Commons]]"
@@ -76,21 +79,21 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-10
-updated: 2026-10-26
+updated: 2026-12-08
 ---
 
 ---
 
 > [!policy-context] 政策背景
 > - **发布时间 / 发布主体** 2024 年 3 月正式发布，2025 年 4 月根据最新科技行政指令完成修订；发布主体为美国[[National Science and Technology Council|国家科学技术委员会]]（National Science and Technology Council, NSTC）国土与国家安全委员会下属的[[Subcommittee on Microelectronics Leadership|微电子领导力小组委员会]]（Subcommittee on Microelectronics Leadership, SML）。[[Argument_NSTC_2024_MicroelectronicsResearch|(NSTC, 2024, pp. ii, 1–2)]]
-> - **适用地区 / 对象** 全美微电子与半导体相关联邦机构（涵盖商务部、国防部、能源部、国家科学基金会、[[National Aeronautics and Space Administration|NASA]]、DHS等）、[[Research Universities|研究型大学]]、国家实验室、半导体制造与封测企业、初创公司及国际盟友与合作伙伴。（pp. iv–v, 1–2）
+> - **适用地区 / 对象** 全美微电子与半导体相关联邦机构（涵盖商务部、国防部、能源部、国家科学基金会、[[National Aeronautics and Space Administration|NASA]]、[[Demographic and Health Surveys|DHS]]等）、[[Research Universities|研究型大学]]、国家实验室、半导体制造与封测企业、初创公司及国际盟友与合作伙伴。（pp. iv–v, 1–2）
 > - **问题背景** 全球半导体制造产能与先进封装高度向东亚集中，美国本土制造份额从 1990 年的 37% 降至 12%，[[Assemblage|组装]]封装测试份额不足 2%–3%；传统摩尔定律物理微缩面临瓶颈，且学术界与初创企业硬件创新深陷“实验室到代工厂”（[[Translational Research|lab-to-fab]]）中试转化断层。（pp. iv, 1–2, 9）
 > - **制度位置** 依据 2021 财年《威廉·M·(麦克)·索恩伯里国防授权法案》（NDAA 2021, P.L. 116-283）第 9906(a) 条法定授权制定，与 2022 年《[[CHIPS and Science Act|芯片与科学法案]]》（CHIPS and Science Act）研发资助计划形成战略衔接与全政府协同框架。（pp. ii, 1–2, 9–10）
 
 ---
 
 > [!claim] 政策核心
-> 《国家微电子研究战略》确立了未来五年美国微电子技术领域的四大互联战略支柱（加速前沿突破、构建跨越中试的基础设施、培育全谱系技术劳动力、营造繁荣的产业转化生态），旨在通过全政府跨部门协同整合联邦研发资源与《[[CHIPS and Science Act|芯片法案]]》历史性投资，重塑美国在下一代半导体领域的全球技术主导地位。[[Argument_NSTC_2024_MicroelectronicsResearch|(NSTC, 2024, pp. iv–v, 2)]]
+> 《国家微电子研究战略》确立了未来五年美国微电子技术领域的四大互联战略支柱（加速前沿突破、构建跨越中试的基础设施、培育全谱系技术劳动力、营造繁荣的产业转化生态），旨在通过全政府[[Horizontal Coordination|跨部门协同]]整合联邦研发资源与《[[CHIPS and Science Act|芯片法案]]》历史性投资，重塑美国在下一代半导体领域的全球技术主导地位。[[Argument_NSTC_2024_MicroelectronicsResearch|(NSTC, 2024, pp. iv–v, 2)]]
 
 > [!policy-design] 政策设计
 > - **政策目标** 突破后摩尔时代物理极限，跨越从实验室到代工厂的中试断层，培育全谱系工程人才，建立自生型微电子国家[[Innovation Ecosystem|创新生态]]。（pp. 2, 10–48）
@@ -136,7 +139,7 @@ updated: 2026-10-26
 > - **高权力 · 高利益 — 关键引领者** [[Subcommittee on Microelectronics Leadership|SML]]、DOC（[[National Science and Technology Council|NSTC]]/[[National Advanced Packaging Manufacturing Program|NAPMP]]）与 DOD（[[Microelectronics Commons]]）— 掌握立法赋权与数百亿美元研发中试资源，统筹技术主导权。（pp. ii, 2, 9–10）
 > - **高权力 · 低/中利益 — 支撑与平衡者** [[Department of Energy|DOE]] 与 [[National Science Foundation|NSF]] — 维护自由探索基金与国家实验室[[Megascience Installations|大科学装置]]，对将学术过度导向产业中试保持平衡考量。（pp. 21–25, 41）
 > - **低权力 · 高利益 — 核心受益与受制群体** 大学实验室、硬件初创企业与非学位技师学员 — 迫切需要廉价流片中试资源与实训证书，但缺乏政策制定议价权。（pp. 23–25, 33–36）
-> - **高权力 · 外部协同者 — 商业代工厂与国际盟友** 商业晶圆巨头与日欧韩盟友 — 承接最终规模化量产并开展多边供应链备份协作。（pp. v, 47–48）
+> - **高权力 · 外部协同者 — 商业代工厂与国际盟友** 商业晶圆巨头与日欧韩盟友 — 承接最终[[Scaling Up|规模化]]量产并开展多边供应链备份协作。（pp. v, 47–48）
 
 > [!prop-table]- 关键行动者属性
 > | 行动者 | 资源类型 | 核心利益 | 立场 | 策略 |

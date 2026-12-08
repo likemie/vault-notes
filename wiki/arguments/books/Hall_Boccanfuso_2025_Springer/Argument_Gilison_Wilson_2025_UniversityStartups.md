@@ -26,6 +26,8 @@ related_concepts:
   - "[[Technology Transfer Office]]"
   - "[[Corporate Venture Capital]]"
   - "[[Technology Readiness Level]]"
+  - "[[Scaling Up]]"
+  - "[[De-risking]]"
   - "[[Mentorship]]"
   - "[[Professional Judgment]]"
   - "[[Entrepreneur in Residence]]"
@@ -66,14 +68,14 @@ sources:
 part_of: "[[Argument_Hall(Ed.)_2025_Springer]]"
 status: draft
 created: 2026-05-29
-updated: 2026-10-26
+updated: 2026-12-08
 subtype: book-chapter
 publication_type: book
 title: "Argument_Gilison_Wilson_2025_UniversityStartups"
 argument_key: "Argument_Gilison_Wilson_2025_UniversityStartups"
 argument_display_title: "University-based startups and entrepreneurship: A practical guide for industry collaboration"
 argument_kind: "book"
-argument_related_count: 43
+argument_related_count: 45
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#ede9fe"
@@ -208,7 +210,7 @@ citation_aliases:
 
 14. 传统 VC 同样不匹配，原因如下(pp.145-146)：
 
-   - **VC 的商业模式决定了它的偏好**。至少 75% 的风投投资会失败(Pullman, 2023,转引自 p.145)。一个 VC 基金要存活，需要少数成功案例产生足够高的回报来覆盖多数的失败。这就迫使 VC 寻找"本垒打"型的项目——巨大的市场机会、经验丰富的团队、经过验证的技术、可规模化的商业模式。衍生企业在所有这些维度上都处于劣势。
+   - **VC 的商业模式决定了它的偏好**。至少 75% 的风投投资会失败(Pullman, 2023,转引自 p.145)。一个 VC 基金要存活，需要少数成功案例产生足够高的回报来覆盖多数的失败。这就迫使 VC 寻找"本垒打"型的项目——巨大的市场机会、经验丰富的团队、经过验证的技术、可[[Scaling Up|规模化]]的商业模式。衍生企业在所有这些维度上都处于劣势。
    - **精品技术转移风投——数量太少**。确实存在专注投资大学衍生企业的精品风投基金，但它们数量极其有限，且聚焦狭窄的行业领域。文中提到 Freeflow Ventures 是一个典型案例：这只基金的管理资产规模（Assets Under Management, AUM）为 9000 万美元（第二个基金），已投资超过 30 家衍生企业，几乎全部来自 Caltech(p.146)。这样的基金之所以能成功，是因为合伙人拥有深厚的科学领域知识——他们能在科学还在演变、商业可行性尚不明确的最早阶段做出判断。但这样的基金在美国屈指可数，且通常只聚焦生物技术或深度科技，不会覆盖教育技术或社会科学领域的衍生企业。
    - **天使投资人：匹配效率太低**。天使投资人（angel investors），即用自己的钱投资早期初创企业的富有个人，带来了宝贵的行业经验和早期资金。但天使投资存在严重的"匹配摩擦"：多数天使投资人兼职做投资，不主动寻找交易，只在本地投资(p.146)。一个在波士顿做了一辈子教育出版的天使投资人，恰好认识一位在亚特兰大的教育学院教授正在做教育 AI 创业，这种匹配纯属巧合。不是没有合适的天使，而是在正确的时间找到对的人太难。
 
@@ -217,7 +219,7 @@ citation_aliases:
 
 ---
 
-15. 一个坦诚的观察是：如果大学衍生企业真的代表有吸引力的投资机会，"更多基金和更大规模的基金就会出现"(p.146)。市场不是傻瓜。衍生企业的融资困境不仅仅是"偏见"或"不理解"的问题，它们在客观上确实风险更高、回报周期更长、成功概率更低。除非通过系统性的去风险策略——更多产业合作带来市场验证、更多政府非稀释性投资填补早期资金缺口、更高质量的创业[[Mentorship|导师制]]帮助教授们补上商业知识短板——来改善这个基本面，否则"资金供给将始终低于需求"。
+15. 一个坦诚的观察是：如果大学衍生企业真的代表有吸引力的投资机会，"更多基金和更大规模的基金就会出现"(p.146)。市场不是傻瓜。衍生企业的融资困境不仅仅是"偏见"或"不理解"的问题，它们在客观上确实风险更高、回报周期更长、成功概率更低。除非通过系统性的[[De-risking|去风险]]策略——更多产业合作带来市场验证、更多政府非稀释性投资填补早期资金缺口、更高质量的创业[[Mentorship|导师制]]帮助教授们补上商业知识短板——来改善这个基本面，否则"资金供给将始终低于需求"。
 
 > [!quote|notitle]
 > “你问他们要钱，他们会给你建议。你问他们要建议，他们会给你钱。”

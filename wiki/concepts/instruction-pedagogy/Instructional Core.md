@@ -5,7 +5,7 @@ aliases:
 summary: "指在具体学习任务情境下教师、学生与学科知识三者之间不可分割的微观互动网络；全系统教育改进理论视其为检验一切政策干预实质效能的终极基准，强调任何宏观结构变革若无法穿透并改善核心内的任务难度与互动质量，改革必然陷入表层仪式化空转。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 14
+related_count: 15
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -20,6 +20,7 @@ related_concepts:
   - "[[Academic Achievement]]"
   - "[[System-Wide Improvement]]"
   - "[[Variable]]"
+  - "[[Scaling Up]]"
   - "[[Professional Capital]]"
   - "[[Curricular Governance]]"
   - "[[Instructional Leadership]]"
@@ -38,7 +39,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-10
-updated: 2026-11-11
+updated: 2026-12-08
 ---
 
 ---
@@ -101,7 +102,7 @@ updated: 2026-11-11
 >
 > | 研究 | 样本与情境 | 研究设计 | 核心[[Variable\|变量]]与维度 | 核心实证结论 | 解释边界 |
 > |---|---|---|---|---|---|
-> | [[Argument_Barrenechea_2023_JEC\|Barrenechea et al. (2023)]]（引自 Fleisch, 2016） | 南非豪登省全系统阅读教学改进改革 | 纵向政策追踪与田野[[Classroom Observation\|教学观察]] | 教学核心介入（脚本化教案、图书材料配发、随堂教练辅导） | 针对教学核心三要素实施高结构化干预，使薄弱学校在师资底子落后情境下实现课堂教学质量与阅读成绩的规模化提升 | 强规制干预在弱势情境中效果显著，但在高自主专业文化中需向灵活教研过渡 |
+> | [[Argument_Barrenechea_2023_JEC\|Barrenechea et al. (2023)]]（引自 Fleisch, 2016） | 南非豪登省全系统阅读教学改进改革 | 纵向政策追踪与田野[[Classroom Observation\|教学观察]] | 教学核心介入（脚本化教案、图书材料配发、随堂教练辅导） | 针对教学核心三要素实施高结构化干预，使薄弱学校在师资底子落后情境下实现课堂教学质量与阅读成绩的[[Scaling Up\|规模化]]提升 | 强规制干预在弱势情境中效果显著，但在高自主专业文化中需向灵活教研过渡 |
 > | [[Argument_Barrenechea_2023_JEC\|Barrenechea et al. (2023)]]（引自 Levin, 2012） | 加拿大安大略省基础教育全系统改进计划 | 系统性改革实证案例分析与跨层级追踪 | 宏观政策向微观教学核心穿透度（重点目标、情境化学习、实施反馈环） | 证实唯有建立连接宏观决策与微观课堂的常态化沟通机制，将能力建设聚焦于教学现场，才能突破行政指令与课堂实践脱节的瓶颈 | 高度依托稳定的政治支持与持续的[[Professional Capital\|专业资本]]投资 |
 
 ---

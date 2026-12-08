@@ -11,7 +11,7 @@ title: "Argument_Wang_Barabasi_2021_Cambridge_Unit10"
 argument_key: "Argument_Wang_Barabasi_2021_Cambridge_Unit10"
 argument_display_title: "The Science of Science"
 argument_kind: "book-chapter"
-argument_related_count: 53
+argument_related_count: 55
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -46,6 +46,7 @@ related_concepts:
   - "[[Big Science]]"
   - "[[Knowledge Production]]"
   - "[[Falsification]]"
+  - "[[Scaling Up]]"
   - "[[Abstract]]"
   - "[[Operationalization]]"
   - "[[Algorithmic Bias]]"
@@ -85,6 +86,7 @@ related_facts:
   - "[[Bell Labs]]"
   - "[[Howard Hughes Medical Institute]]"
   - "[[AlphaZero]]"
+  - "[[Gaokao Repetition]]"
   - "[[National Science Foundation]]"
   - "[[Achieve]]"
 related_arguments: []
@@ -93,7 +95,7 @@ sources:
 part_of: "[[Argument_Wang_Barabasi_2021_Cambridge]]"
 status: active
 created: "2026-10-31"
-updated: 2026-11-11
+updated: 2026-12-08
 ---
 
 ---
@@ -215,7 +217,7 @@ updated: 2026-11-11
 
 > [!feature] 机器科学家的三重生产力优势
 > - **摆脱生理疲劳限制** 突破生物昼夜节律与体能约束，保持全天候高强度、高一致性的连续实验推进。
-> - **低成本规模化复制** 标准化软硬件架构支持工业化量产，能够快速复制并低成本部署至全球实验室。
+> - **低成本[[Scaling Up|规模化]]复制** 标准化软硬件架构支持工业化量产，能够快速复制并低成本部署至全球实验室。
 > - **指数级算力算法进化** 驱动硬件与算法遵循技术演进规律高速迭代，突破人类大脑生理认知的平台期。
 
 > [!warrant] 自动化假说生成与实体检验的结合打破了科学发现的产能瓶颈
@@ -324,7 +326,7 @@ updated: 2026-11-11
 > |---|---|---|
 > | **对标现实类比** | 类似于搜索引擎（Google）重构互联网信息分发 | 类似于 AlphaGo 与 AlphaFold 突破传统棋力与生物极限 |
 > | **核心应用场景** | 跨学科文献个性化检索、文献要点自动摘要提炼、资助机构前沿态势感知（Horizon Scanning）、同行审稿人智能匹配与文本缺陷初筛 | 视网膜眼底病变多分类、皮肤恶性病变图像鉴别、急诊脑卒中快速筛查、复杂蛋白质三维构象预测 |
-> | **科学效能增益** | 自动化繁重琐碎的事务性流程，解放人类学术精力以专注核心创造 | 处理人类专家无法消化的超高维数据，识别隐藏于高复杂度系统的深层非线性关联 |
+> | **科学效能增益** | 自动化繁重琐碎的事务性流程，解放人类学术精力以专注核心创造 | 处理人类专家无法消化的超高维数据，识别隐藏于[[Gaokao Repetition\|高复]]杂度系统的深层非线性关联 |
 > | **现实落地瓶颈** | 资助与投稿系统技术基础严重老化（如[[National Science Foundation\|美国国家科学基金会]]（National Science Foundation, NSF）申报系统与 ScholarOne 评审系统界面陈旧） | 严格依赖海量优质训练数据与边界清晰的分类标签（兼具深度与窄度约束） |
 
 > [!case] 深度学习筛查眼底病变与急性脑卒中达到专家级水平

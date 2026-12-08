@@ -8,7 +8,7 @@ aliases:
 summary: "高科技元器件厂商与下游整机用户之间的知识转移与协同设计接口机制，通过招募具备系统架构经验的工程师、免费输出开源应用说明书、研制示范系统原型并联合定制专用器件，在技术革命早期实质性扮演客户的外部研发与工程教育机构，消除通用技术扩散的知识与应用壁垒。"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 21
+related_count: 23
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -28,8 +28,10 @@ related_concepts:
   - "[[Problem Solving]]"
   - "[[Document]]"
   - "[[Reliability]]"
+  - "[[Student Attitude]]"
   - "[[Champ]]"
   - "[[Massive Open Online Courses]]"
+  - "[[Mimesis]]"
   - "[[Variable]]"
   - "[[Dual In-Line Package]]"
   - "[[Co-invention]]"
@@ -49,7 +51,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-03
-updated: 2026-11-03
+updated: 2026-12-08
 ---
 
 ---
@@ -88,7 +90,7 @@ updated: 2026-11-03
 > - **跨行业系统人才引育与知识内化（In-House System Expertise Aggregation）** 基础技术供应商主动从下游终端行业（如 IBM、通用电气、Philco 等整机厂商）招募资深系统与电路工程师，将外部终端应用知识吸纳进内部研发与市场营销体系中。[[Argument_Lecuyer_1999_HT|(Lécuyer, 1999, pp. 190–191)]]
 > - **逆向需求传导与定制组件定义（Application-Driven Component Definition）** 应用工程师作为上游制造与下游应用之间的纽带，根据下游整机系统的特定性能痛点（如超算高速逻辑开关、电视高频中放电路）与研发实验室协同定义并定制专用硅器件。
 > - **开源应用说明书与开源工程教程（Open Application Notes & Pedagogical Media）** 编制刊印包含完整电路原理图、1:1 实际尺寸印刷电路板（PCB）布线图、数学分析与装配要点的应用说明书（Application Notes），免费向全行业工程师分发。
-> - **全功能系统样机研制与现场技术布道（Full-Scale Prototype Demonstration）** 针对汽车机电、全晶体管电视、调频立体声收音机等领域研制高[[Reliability|可靠性]]示范样机，通过直观的现场技术演示破除下游客户对新技术的观望与怀疑态度。
+> - **全功能系统样机研制与现场技术布道（Full-Scale Prototype Demonstration）** 针对汽车机电、全晶体管电视、调频立体声收音机等领域研制高[[Reliability|可靠性]]示范样机，通过直观的现场技术演示破除下游客户对新技术的观望与怀疑[[Student Attitude|态度]]。
 
 > [!logic-map]- 应用工程在[[General Purpose Technology|通用技术]]扩散中的知识循环逻辑
 > ```mermaid
@@ -142,7 +144,7 @@ updated: 2026-11-03
 > > 针对企业免费向全行业公开详尽电路与 PCB 布线图纸的商业得失分析。
 > >
 > > - **生态扩容与标准确立论** 强调免费公开参考设计能够以极低边际成本培育庞大的下游工程师用户粘性，迅速扩大底层芯片的市场需求并确立事实上的技术标准。[[Argument_Lecuyer_1999_HT|(Lécuyer, 1999, pp. 191–194)]]
-> > - **模仿套利与研发搭便车批评** 认为将高成本研发的电路方案完全公开，容易使海外竞争对手和无自主研发能力的仿制厂商以极低成本进行逆向工程和价格战。
+> > - **[[Mimesis|模仿]]套利与研发搭便车批评** 认为将高成本研发的电路方案完全公开，容易使海外竞争对手和无自主研发能力的仿制厂商以极低成本进行逆向工程和价格战。
 
 ---
 

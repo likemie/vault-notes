@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 36
+person_related_count: 37
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Knowledge Production]]"
   - "[[Citation Distribution]]"
+  - "[[Scaling Up]]"
   - "[[Causality]]"
   - "[[Ultimate Impact]]"
   - "[[Research Topic]]"
@@ -69,7 +70,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-10-30"
-updated: 2026-11-15
+updated: 2026-12-08
 ---
 
 ---
@@ -114,7 +115,7 @@ updated: 2026-11-15
 > 科学探索与创新产出蕴含着高度普适的复杂系统动力学机理。个体在科研生涯中的突破时间点在统计上服从随机分布，但创造力的爆发期高度聚类成簇；团队规模的组织架构直接约束了[[Knowledge Production|知识生产]]的认知拓扑结构，微小团队开辟学科赛道，庞大团队推进工程化延展；微观层面的单篇引文时序演化服从内生适应度与注意力衰减的最小动力学方程，宏观层面的科学[[Citation Distribution|成果引文分布]]呈现跨学科对数正态普适性坍缩。通过对海量经验文献开展全景建模，政策制定者与学术界能够理解科研生态的内生演进边界。
 
 > [!citation-card] 王大顺论团队规模的分工定律
-> 小型团队在科研构思中具有跨越传统学科界限的结构灵活性，更倾向于提出颠覆既有学术共识的新构想；大型团队则依托充裕的专业化分工与资源冗余，更适合快速跟进并规模化发展已被初步验证的研究方向。二者共同构成了健康科学知识生态不可或缺的双重支柱。[[Argument_Wang_Barabasi_2021_Cambridge_Unit04|(Wang & Barabási, 2021, pp. 92–95)]]
+> 小型团队在科研构思中具有跨越传统学科界限的结构灵活性，更倾向于提出颠覆既有学术共识的新构想；大型团队则依托充裕的专业化分工与资源冗余，更适合快速跟进并[[Scaling Up|规模化]]发展已被初步验证的研究方向。二者共同构成了健康科学知识生态不可或缺的双重支柱。[[Argument_Wang_Barabasi_2021_Cambridge_Unit04|(Wang & Barabási, 2021, pp. 92–95)]]
 >
 > *Small teams tend to disrupt science and technology by creating new ideas and opportunities, whereas large teams tend to develop existing ones... Both small and large teams are essential to a flourishing ecology of science and technology.*
 

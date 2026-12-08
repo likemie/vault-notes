@@ -9,7 +9,7 @@ subtype: program
 region: us
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 21
+fact_related_count: 22
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
@@ -23,6 +23,7 @@ tags:
   - region/us
 related_concepts:
   - "[[Sage]]"
+  - "[[Scaling Up]]"
   - "[[Cold War University]]"
   - "[[Co-invention]]"
   - "[[General Purpose Technology]]"
@@ -52,7 +53,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-03
-updated: 2026-10-22
+updated: 2026-12-08
 ---
 
 ---
@@ -78,7 +79,7 @@ updated: 2026-10-22
 > - **人机交互接口** 研发带有光笔（Light Gun）与字符生成器的阴极射线管（CRT）交互显示控制台，操作员可直接在屏幕上圈定雷达目标并下发拦截指令。
 
 > [!citation-card] Mowery 论 [[Sage]] 对计算产业的奠基作用
-> SAGE 工程不仅代表了冷战时期国防采购对硬件制造能力的巨额注资，更构成了战后计算机软件开发与实时在线操作系统的发源地；它为 IBM 提供了无与伦比的规模化工程制造与复杂系统集成经验。[[Argument_Mowery_2011_NBER|(Mowery, 2011, pp. 174–176)]]
+> SAGE 工程不仅代表了冷战时期国防采购对硬件制造能力的巨额注资，更构成了战后计算机软件开发与实时在线操作系统的发源地；它为 IBM 提供了无与伦比的[[Scaling Up|规模化]]工程制造与复杂系统集成经验。[[Argument_Mowery_2011_NBER|(Mowery, 2011, pp. 174–176)]]
 >
 > *The SAGE project was one of the largest military R&D programs of the Cold War... It provided IBM with enormous manufacturing and engineering experience, while establishing the foundation for real-time computing and software engineering.*
 

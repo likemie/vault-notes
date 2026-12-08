@@ -23,6 +23,7 @@ tags:
 related_concepts:
   - "[[Metascience]]"
   - "[[Clinical Trial]]"
+  - "[[Social Economy]]"
   - "[[Reliability]]"
   - "[[Data Infrastructure]]"
   - "[[Document]]"
@@ -35,6 +36,8 @@ related_concepts:
   - "[[Patent Citation]]"
   - "[[Altmetrics]]"
   - "[[Citation Distribution]]"
+  - "[[Scaling Up]]"
+  - "[[Typicality]]"
   - "[[Study Abroad]]"
   - "[[Research Translation]]"
   - "[[Team Science]]"
@@ -58,6 +61,7 @@ related_persons:
   - "[[Benjamin F. Jones]]"
 related_facts:
   - "[[SciSciNet]]"
+  - "[[Gaokao Repetition]]"
   - "[[Web of Science]]"
   - "[[Scopus]]"
   - "[[Dimensions]]"
@@ -73,14 +77,14 @@ sources:
   - "[[sources/Lin_2023_SciData/Lin_2023_SciData|Lin_2023_SciData]]"
 status: active
 created: 2026-11-01
-updated: 2026-11-11
+updated: 2026-12-08
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Lin_2023_SciData"
 argument_key: "Argument_Lin_2023_SciData"
 argument_display_title: "SciSciNet: A large-scale open data lake for the science of science research"
 argument_kind: "journal-article"
-argument_related_count: 42
+argument_related_count: 46
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -91,12 +95,12 @@ journal: Scientific Data
 
 > [!question]
 > 科学学（[[Metascience|Science of Science]]）与[[Metascience|元科学]]的实证研究长期面临三重结构性瓶颈：
-> 1. **数据源分散孤立与缺乏互联** 学术出版物、学者、机构、科研资助、发明专利、[[Clinical Trial|临床试验]]与公众媒体数据散落于数十个独立平台，缺乏跨域统一标识符，使得全景追踪科学向社会经济转化的研究严重受限。
+> 1. **数据源分散孤立与缺乏互联** 学术出版物、学者、机构、科研资助、发明专利、[[Clinical Trial|临床试验]]与公众媒体数据散落于数十个独立平台，缺乏跨域统一标识符，使得全景追踪科学向[[Social Economy|社会经济]]转化的研究严重受限。
 > 2. **预处理决策隐蔽与规则不透明** 原始海量图谱中混杂着预印本多版本重复、撤稿、非学术产出以及统计畸变，各研究团队往往依靠私有脚本进行即兴清洗，清洗过程因缺乏公开规范而不可复现。
 > 3. **前沿测度指标计算成本极其高昂** [[Disruption Index|颠覆性指数]]、引文网络重组新颖性、王-宋-[[Albert-László Barabási|巴拉巴西]]引文动力学模型（[[WSB Model|Wang-Song-Barabási Model]], WSB 模型）等前沿指标涉及全库零模型置换与复杂非线性拟合，巨大的算力门槛导致学界产生严重的重复计算与准入壁垒。
 
 > [!claim] 核心主张
-> 构建大规模开放学术数据湖 [[SciSciNet]]，以规范化清洗与成果家族去重后的 134,129,188 篇核心主出版物为支柱，依托多源[[Record Linkage|记录链接]]贯通上游公共资助与下游专利、临床及媒体应用网络，并全量预计算科学学经典前沿测度指标，能够显著降低实证准入门槛，免除研究团队在数据预处理中的重复投入，为科学学研究提供兼具高复现性、高[[Reliability|可靠性]]与高拓展性的公共实证[[Data Infrastructure|数据基础设施]]。
+> 构建大规模开放学术数据湖 [[SciSciNet]]，以规范化清洗与成果家族去重后的 134,129,188 篇核心主出版物为支柱，依托多源[[Record Linkage|记录链接]]贯通上游公共资助与下游专利、临床及媒体应用网络，并全量预计算科学学经典前沿测度指标，能够显著降低实证准入门槛，免除研究团队在数据预处理中的重复投入，为科学学研究提供兼具[[Gaokao Repetition|高复]]现性、高[[Reliability|可靠性]]与高拓展性的公共实证[[Data Infrastructure|数据基础设施]]。
 
 > [!concept-lens] 阅读透镜
 > - **对象** 全球跨学科多源科研大数据，涵盖 134,129,188 篇学术出版物、4.14 亿条学者-机构关系、15.89 亿条引文对、上游资助与下游社会经济应用关联。
@@ -177,7 +181,7 @@ journal: Scientific Data
 > |---|---|
 > | **原始图谱过滤与家族整合**<br>[[Bibliometric Analysis]] | 以微软学术图谱（Microsoft Academic Graph, MAG）2021 年 12 月 6 日终版（2.7 亿条记录）为底库，剔除专利与无 DOI/类别记录，按预印本-正式出版等成果家族聚合主论著，重算 134,129,188 篇文献的[[Citation Distribution\|引文分布]]。 |
 > | **跨源多模态记录链接**<br>[[Record Linkage]] | 采用多级对齐方案：DOI 精确对齐、题名标准化精确对齐、基于 Elasticsearch 的置换零模型检索与双 Z 分数差异模糊匹配，辅以发表年份时间窗约束（$t-1 \le t_{\text{pub}} \le t+5$）与 [[Crossref]] 基金数据补充。 |
-> | **指标规模化工程计算** | 依托分布式计算管道全量解算近 5000 万篇论著的颠覆性得分、共引非典型性 Z 分数、睡美人指数与 WSB 动力学拟合参数。 |
+> | **指标[[Scaling Up\|规模化]]工程计算** | 依托分布式计算管道全量解算近 5000 万篇论著的颠覆性得分、共引非[[Typicality\|典型性]] Z 分数、睡美人指数与 WSB 动力学拟合参数。 |
 > | **基准交叉核验** | 以商业数据库 [[Dimensions]] 为外部基准，从文献重合率、引文相关性、资助匹配度等维度建立混淆矩阵与相关分析，检验数据完整性与可靠性。 |
 
 > [!sample-panel]- 样本与材料快照

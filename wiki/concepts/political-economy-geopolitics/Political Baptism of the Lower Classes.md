@@ -10,7 +10,7 @@ aliases:
 summary: "苏格兰政治理论家汤姆·内恩提出的民族主义动员假说，后由本尼迪克特·安德森在《想象的共同体》中系统讨论与批评。该假说指出，现代民族主义的兴起有赖于新兴中产阶级知识分子在资本主义不平衡发展压力下，以大众方言与民粹意识形态将下层阶级引入政治生活；安德森则以美洲克里奥尔先锋为反例，指出拉美独立运动实际上由大地产奴隶主主导，其核心动力在于防范底层暴动与阶级自保，揭示出民族主义起源的寡头防卫维度。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 14
+related_count: 15
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -22,6 +22,7 @@ tags:
 related_concepts:
   - "[[Nationalism]]"
   - "[[Creole Nationalism]]"
+  - "[[Scaling Up]]"
   - "[[Official Nationalism]]"
   - "[[Administrative Pilgrimage]]"
   - "[[Sacred and Profane Knowledge]]"
@@ -43,7 +44,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-12
-updated: 2026-11-20
+updated: 2026-12-08
 ---
 
 ---
@@ -63,7 +64,7 @@ updated: 2026-11-20
 
 > [!boundary]- 概念边界
 > - 不等于 [[Creole Nationalism]] — 土生白人民族主义体现为美洲种植园奴隶主与大商人的阶级自保夺权，其核心动力在于防范黑奴与原住民起义，具有鲜明的寡头属性。
-> - 不适用于 前工业化殖民地社会 — 在缺乏规模化欧洲式中产阶级与知识分子阶层的社会结构中，政治动员往往难以依托民粹语言大众媒介展开。
+> - 不适用于 前工业化殖民地社会 — 在缺乏[[Scaling Up|规模化]]欧洲式中产阶级与知识分子阶层的社会结构中，政治动员往往难以依托民粹语言大众媒介展开。
 
 ---
 

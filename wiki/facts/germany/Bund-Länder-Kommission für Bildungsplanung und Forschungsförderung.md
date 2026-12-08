@@ -32,6 +32,7 @@ related_concepts:
   - "[[Teacher Beliefs]]"
   - "[[Paradigm]]"
   - "[[Knowledge Transfer]]"
+  - "[[Scaling Up]]"
   - "[[Transfer Science]]"
   - "[[Document]]"
 related_theories: []
@@ -40,7 +41,6 @@ related_instruments: []
 related_persons:
   - "[[Max Planck]]"
 related_facts:
-  - "[[Bund-Länder-Kommission für Bildungsplanung und Forschungsförderung]]"
   - "[[Max Planck Society]]"
   - "[[Gesamtschule]]"
   - "[[TIMSS]]"
@@ -57,7 +57,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-27
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
@@ -123,7 +123,7 @@ updated: 2026-12-07
 
 > [!debates] 核心争议交锋
 >
-> > [!axis] “试验田繁荣”与“规模化扩散断裂”的制度反思
+> > [!axis] “试验田繁荣”与“[[Scaling Up|规模化]]扩散断裂”的制度反思
 > > 针对 BLK 模型试验资助机制，学术界长期反思其是否存在脱离常态学校土壤的局限。
 > >
 > > - **扩散瓶颈批判** 实证研究指出，多数模型试验在享受专项资助、高校专家密集进驻与优秀骨干教师聚集时成效显著；但一旦资助周期结束或尝试向普通非试点学校推广时，往往因缺乏中层研训机构的制度化承接而陷入“试验田繁荣、全域贫瘠”的扩散断裂，促使德国学界在 2010 年代后确立以中层制度化研训为枢纽的[[Transfer Science|转移科学]]纲领。[[Argument_Manitius_vanHolt_2019_BzS|(Manitius & van Holt, 2019, pp. 9–11)]]

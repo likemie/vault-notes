@@ -5,7 +5,7 @@ subtype: organization
 region: japan
 fact_region: "japan"
 fact_kind: "organization"
-fact_related_count: 43
+fact_related_count: 47
 fact_related_level: 4
 fact_related_stars: "💎⭐"
 fact_related_color: "#dcfce7"
@@ -27,6 +27,8 @@ related_concepts:
   - "[[Market Failure]]"
   - "[[Patient Capital]]"
   - "[[Return on Investment]]"
+  - "[[Mimesis]]"
+  - "[[Scaling Up]]"
   - "[[Valley of Death]]"
   - "[[Epistemology]]"
   - "[[Discourse]]"
@@ -34,12 +36,14 @@ related_concepts:
   - "[[Technological Catch-up]]"
   - "[[National Innovation System]]"
   - "[[Network Governance]]"
+  - "[[Social Economy]]"
   - "[[Public Dynamic Capabilities]]"
   - "[[Directionality of Innovation]]"
   - "[[Modern Industrial Policy]]"
   - "[[Vertical Disintegration]]"
   - "[[Document]]"
 related_theories:
+  - "[[Developmental State]]"
   - "[[Organizational Culture]]"
   - "[[Technological Trajectories]]"
   - "[[Developmental Network State]]"
@@ -69,7 +73,7 @@ related_facts:
 confidence: high
 status: active
 created: 2026-10-03
-updated: 2026-11-14
+updated: 2026-12-08
 title: Ministry of International Trade and Industry
 aliases:
   - MITI
@@ -81,7 +85,7 @@ aliases:
 ---
 
 > [!claim] 核心定位
-> **日本通商产业省（Ministry of International Trade and Industry / MITI，简称通产省）** 是 1949 至 2001 年间日本中央政府统辖对外贸易、工业结构调整、科技研发攻坚与能源政策的核心超级部委（2001 年中央省厅重组后改组为经济产业省 [METI]）；作为政治学者[[Chalmers Johnson|查默斯·约翰逊]]（Chalmers Johnson, 1982）奠定“发展型国家”（Developmental State）理论的核心经验载体，MITI 依托高素质功绩制文官队伍与密集的政企协同网络，践行[[Embedded Autonomy|嵌入式自主性]]（Embedded Autonomy），引领了二战后日本从废墟中实现钢铁、汽车、造船以及半导体微电子产业的全面奇迹追赶，是第一代使命导向政策（骆驼形态）中后发国家能力的经典[[Paradigm|范式]]。[[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, pp. 793, 796)]]
+> **日本通商产业省（Ministry of International Trade and Industry / MITI，简称通产省）** 是 1949 至 2001 年间日本中央政府统辖对外贸易、工业结构调整、科技研发攻坚与能源政策的核心超级部委（2001 年中央省厅重组后改组为经济产业省 [METI]）；作为政治学者[[Chalmers Johnson|查默斯·约翰逊]]（Chalmers Johnson, 1982）奠定“[[Developmental State|发展型国家]]”（Developmental State）理论的核心经验载体，MITI 依托高素质功绩制文官队伍与密集的政企协同网络，践行[[Embedded Autonomy|嵌入式自主性]]（Embedded Autonomy），引领了二战后日本从废墟中实现钢铁、汽车、造船以及半导体微电子产业的全面奇迹追赶，是第一代使命导向政策（骆驼形态）中后发国家能力的经典[[Paradigm|范式]]。[[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, pp. 793, 796)]]
 
 > [!org-context] 机构背景
 > - **运行历史** 1949 年 5 月由商工省与贸易厅合并成立，直属日本内阁；主导战后日本三十余年年均近 10% 的高速经济增长，2001 年改组为经济产业省。
@@ -110,7 +114,7 @@ aliases:
 >
 > | 比较维度 | 科层发展型国家（DBS，以 MITI 为代表） | 发展型网络国家（DNS，以美国当代联邦网络为代表） |
 > |:---|:---|:---|
-> | **核心发展任务** | 技术模仿追赶与成熟产业规模化；通过低息信贷与关税壁垒扶植本土企业进入已知全球市场 | 催化未有先例的前沿突破与高风险技术；协助新构想跨越概念验证走向原型应用（跨越[[Valley of Death\|死亡之谷]]） |
+> | **核心发展任务** | 技术[[Mimesis\|模仿]]追赶与成熟产业[[Scaling Up\|规模化]]；通过低息信贷与关税壁垒扶植本土企业进入已知全球市场 | 催化未有先例的前沿突破与高风险技术；协助新构想跨越概念验证走向原型应用（跨越[[Valley of Death\|死亡之谷]]） |
 > | **决策权力结构** | 高度集权的单一中央经济企划部委（MITI）；层级严格、自上而下发布行政指令 | 高度分散的专业机构网络（如 [[DARPA]]、[[National Science Foundation\|NSF]]、NIST、DOE）；各部门自主决策、灵活协作 |
 > | **支持企业方式** | 官方自上而下挑选特定的国家龙头企业并给予专属特权与信贷配给（挑选赢家） | 通过公开竞标、同行评议与阶段性匹配资助，向广泛的科研团队和中小创新企业开放支持通道 |
 > | **技术[[Epistemology\|认识论]]假定** | 线性递进观：假定从基础科学到工业量产有一条固定的前后单向链条 | [[Stokes' Quadrant Model of Scientific Research\|巴斯德象限模型]] 假定基础探索与应用开发紧密交织，重大突破依赖产学研各方的双向互动反馈与多元试错 |
@@ -145,7 +149,7 @@ aliases:
 > | 条目 | 类型 | 关联与贡献 |
 > |:-----|:-----|:-----------|
 > | [[Embedded Autonomy]] | 概念 | MITI 是埃文斯界定发展型国家嵌入式自主性的最典型机构原型。 |
-> | [[Three Generations of Mission-Oriented Policy]] | 理论 | MITI 构成了第一代骆驼形态社会经济追赶使命政策的实践标杆。 |
+> | [[Three Generations of Mission-Oriented Policy]] | 理论 | MITI 构成了第一代骆驼形态[[Social Economy\|社会经济]]追赶使命政策的实践标杆。 |
 > | [[Developmental Network State]] | 理论 | [[Fred Block\|布洛克]]以 MITI 作为科层发展型国家（DBS）的历史对照，论证后工业发展型网络国家的兴起。 |
 > | [[Stokes' Quadrant Model of Scientific Research]] | 理论 | 阐明后工业创新立足于[[Pasteur's Quadrant\|巴斯德象限]]，解释了 MITI 线性指令模式遭遇的[[Epistemology\|认识论]]边界。 |
 > | [[Public Dynamic Capabilities]] | 概念 | 展现了公共机构在国家战略与政策协调层级主动塑造产业结构的动态能力。 |

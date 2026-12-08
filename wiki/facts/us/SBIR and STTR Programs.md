@@ -14,7 +14,7 @@ subtype: program
 region: us
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 36
+fact_related_count: 38
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#ede9fe"
@@ -30,13 +30,15 @@ related_concepts:
   - "[[Technology Transfer]]"
   - "[[University Spin-Out]]"
   - "[[Non-dilutive Funding]]"
+  - "[[Shared Book Approach]]"
+  - "[[Horizontal Coordination]]"
   - "[[Competitiveness]]"
   - "[[Valley of Death]]"
+  - "[[Scaling Up]]"
   - "[[Feedback]]"
   - "[[Engineering Education]]"
   - "[[Research Universities]]"
   - "[[Research Translation]]"
-  - "[[Refined Mastery]]"
   - "[[Seed Funding]]"
   - "[[Innovation Ecosystem]]"
 related_theories:
@@ -71,7 +73,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-29
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
@@ -81,7 +83,7 @@ updated: 2026-12-07
 
 > [!program-context] 项目背景
 > - **立项时间与法律依据** 1977 年由[[National Science Foundation|美国国家科学基金会]]（NSF）项目经理罗兰·蒂贝茨（Roland Tibbetts）首创 SBIR 模式试点；1982 年国会通过《小企业创新发展法》（Small Business Innovation Development Act of 1982, P.L. 97-219）在全联邦正式确立 SBIR；1992 年通过《小企业研发促进法》（P.L. 102-564）增设 STTR 计划。
-> - **发起方与统筹架构** 由美国小企业管理局（Small Business Administration, SBA）负责宏观政策指南制定与跨部门协调，国防部（[[Department of Defense|DoD]]）、卫生与公众服务部（HHS/[[National Institutes of Health|NIH]]）、能源部（[[Department of Energy|DOE]]）、[[National Aeronautics and Space Administration|国家航空航天局]]（NASA）及 NSF 等 11 个年度外包研发预算超过 1 亿美元的联邦机构分别独立组织项目申报与评审。
+> - **发起方与统筹架构** 由美国小企业管理局（Small Business Administration, [[Shared Book Approach|SBA]]）负责宏观政策指南制定与[[Horizontal Coordination|跨部门协调]]，国防部（[[Department of Defense|DoD]]）、卫生与公众服务部（HHS/[[National Institutes of Health|NIH]]）、能源部（[[Department of Energy|DOE]]）、[[National Aeronautics and Space Administration|国家航空航天局]]（NASA）及 NSF 等 11 个年度外包研发预算超过 1 亿美元的联邦机构分别独立组织项目申报与评审。
 > - **覆盖范围与资助对象** 面向全美员工少于 500 人、由美国公民控股的科技型中小企业，以及由大学教授和研究生创办的硬科技衍生企业（Spin-outs）。
 > - **核心问题导向** 应对 1970 年代末至 1980 年代初美国国家工业[[Competitiveness|竞争力]]危机，解决大学前沿基础研究成果难以跨越“实验室概念验证向商业化产品转化[[Valley of Death|死亡之谷]]”的体制瓶颈。[[Argument_Bozeman_2004_JTT|(Bozeman & Boardman, 2004, pp. 365, 369)]]
 
@@ -95,7 +97,7 @@ updated: 2026-12-07
 > - **三阶段阶梯推进机制**
 >   - **第一阶段（Phase I，可行性验证）** 资助 15–25 万美元（周期 6–12 个月），用于探索科学、技术及商业可行性。
 >   - **第二阶段（Phase II，原型研发）** 仅向第一阶段成功者开放，资助 100–150 万美元（周期 24 个月），用于深度研发与工程样机制造。
->   - **第三阶段（Phase III，商业化落地）** 联邦不再提供 SBIR/STTR 专项基金，企业转为向联邦政府采购合同交付产品，或对接私人风险投资（VC）进行规模化市场扩张。项目经理常利用采购网络担当首发客户。[[Argument_Block_2008_PS|(Block, 2008, p. 190)]]
+>   - **第三阶段（Phase III，商业化落地）** 联邦不再提供 SBIR/STTR 专项基金，企业转为向联邦政府采购合同交付产品，或对接私人风险投资（VC）进行[[Scaling Up|规模化]]市场扩张。项目经理常利用采购网络担当首发客户。[[Argument_Block_2008_PS|(Block, 2008, p. 190)]]
 > - **STTR 强制产学结盟要求** STTR 强制规定小企业必须将至少 30% 的研发工作分包给一所非营利研究机构（如大学），且小企业承担不少于 40% 的研发，构建制度化的产学利益捆绑。
 > - **客户声音验证前置** 申请指南强制要求申请团队在立项前即开展真实行业访谈，收集“客户声音”（Voice of the Customer），严禁纯象牙塔式的闭门技术构想。[[Argument_Gilison_Wilson_2025_UniversityStartups|(Gilison & Wilson, 2025, p. 149)]]
 
@@ -147,7 +149,7 @@ updated: 2026-12-07
 > [!debates] 核心争议与政策张力
 >
 > > [!axis] “SBIR 专业户”套利陷阱 vs 真实商业化转化率
-> > 学界与政策界长期批评部分科研机构衍生出专门依靠申报 SBIR 第一与第二阶段资助维持生存的“SBIR 专业户”（SBIR Mills）——这些企业[[Refined Mastery|精通]]学术申请书修饰技巧，反复获取研发经费却极少真正推向市场或实现第三阶段产业化。为此，国会近年来逐步强化了对既往商业化成功率的追溯审查门槛。[[Argument_Gilison_Wilson_2025_UniversityStartups|(Gilison & Wilson, 2025, p. 149)]]
+> > 学界与政策界长期批评部分科研机构衍生出专门依靠申报 SBIR 第一与第二阶段资助维持生存的“SBIR 专业户”（SBIR Mills）——这些企业精通学术申请书修饰技巧，反复获取研发经费却极少真正推向市场或实现第三阶段产业化。为此，国会近年来逐步强化了对既往商业化成功率的追溯审查门槛。[[Argument_Gilison_Wilson_2025_UniversityStartups|(Gilison & Wilson, 2025, p. 149)]]
 >
 > > [!axis] 繁琐行政合规负担 vs 早期初创的敏捷生存诉求
 > > 联邦严格的财务审计与采购合规程序（如 DCAA 审计）常常对缺乏成熟管理经验的微型大学初创团队构成巨大的行政摩擦成本，促使 [[National Science Foundation|NSF]] 等机构通过精简格式与加速评审流程进行适应性改良。

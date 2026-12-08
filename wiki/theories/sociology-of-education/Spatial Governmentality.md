@@ -7,7 +7,7 @@ aliases:
 summary: "空间治理术是尼古拉斯·罗斯对福柯治理术理论的空间化拓展，指出治理不仅是对身体与时间的规训，更本质地依赖于空间的构想、划界与操控；该理论通过领地化划界、空间化统治之眸与空间质地建模三大轴线，揭示了现代学校如何作为封闭性空间容器与资格筛选装置，规制不同人口群体的物理与社会流动。"
 type: theory
 theory_field: "sociology-of-education"
-theory_related_count: 27
+theory_related_count: 29
 theory_related_level: 2
 theory_related_stars: "⭐⭐"
 theory_related_color: "#e0e7ff"
@@ -23,6 +23,7 @@ related_concepts:
   - "[[Space Production]]"
   - "[[Migrant Children]]"
   - "[[Industrial District]]"
+  - "[[Methexis]]"
   - "[[Knowledge Questions]]"
   - "[[Sedentarism]]"
   - "[[Student Mobility]]"
@@ -30,6 +31,7 @@ related_concepts:
   - "[[Discourse]]"
   - "[[School Choice]]"
   - "[[Bureaucracy]]"
+  - "[[Scaling Up]]"
   - "[[Determinism]]"
 related_theories:
   - "[[Governmentality]]"
@@ -54,7 +56,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-10
-updated: 2026-11-15
+updated: 2026-12-08
 ---
 
 ---
@@ -136,7 +138,7 @@ graph TD
 > 在美国《[[No Child Left Behind Act 2001|不让一个孩子掉队法案]]》实施背景下，公立学校既通过考勤与安全门禁将底层流动儿童约束在校舍内，又在学校报告卡中将频繁中途转学的学生标记为拉低学业达标率的负面指标，使其在事实上面临隐性劝退与分流排斥。
 
 > [!theory-proposition] 命题四｜空间实践是统合教育制度准入与深层文化分类的核心纽带
-> 传统教育研究长久割裂了关注宏观资源分配与法律代表性的“公平-参与问题式”（Equity-Participation Problematic）和关注微观思维理性与身份评判的“[[Knowledge Questions|知识问题]]式”（Problematic of Knowledge）。空间治理术表明，学校的日常运作本质上是一系列具体的“空间实践”（Spatial Practices）：通过对物理边界的构筑、对人口流动的催化或阻滞（Flows and Stoppages），学校既在物质层面硬性决定谁能进入校园空间，又在文化层面根据[[Sedentarism|定居主义]]规范裁定何种流动是合法的时代美德、何种流动是需要矫正的病态偏常。[[Argument_Sobe_Fischer_2009_MobilityMigration|(Sobe & Fischer, 2009, pp. 367–368)]]
+> 传统教育研究长久割裂了关注宏观资源分配与法律代表性的“公平-[[Methexis|参与问题]]式”（Equity-Participation Problematic）和关注微观思维理性与身份评判的“[[Knowledge Questions|知识问题]]式”（Problematic of Knowledge）。空间治理术表明，学校的日常运作本质上是一系列具体的“空间实践”（Spatial Practices）：通过对物理边界的构筑、对人口流动的催化或阻滞（Flows and Stoppages），学校既在物质层面硬性决定谁能进入校园空间，又在文化层面根据[[Sedentarism|定居主义]]规范裁定何种流动是合法的时代美德、何种流动是需要矫正的病态偏常。[[Argument_Sobe_Fischer_2009_MobilityMigration|(Sobe & Fischer, 2009, pp. 367–368)]]
 
 > [!example|notitle]
 > 在对待[[Student Mobility|学生流动性]]时，[[EU|欧盟]]将精英大学生通过[[Erasmus Programme|伊拉斯谟计划]]或[[TEMPUS|天普计划]]的跨国求学赞许为培育欧洲认同的文明资产（平滑流动），而美国学校报告卡与中国[[Hukou System|户籍制度]]则将底层家庭因生计搬迁造成的中途转校界定为破坏教学秩序的异类并设置行政阻隔（空间阻断）。
@@ -166,7 +168,7 @@ graph TD
 > - **适合分析** 民族国家利用初等与中等教育体系实施人口调控、阶层固化、学区隔离、少数族裔定居同化以及[[Migrant Children|流动儿童]]排斥的制度过程。
 > - **成立条件** 研究对象须处于具有一定[[Bureaucracy|官僚科层制]]水平与空间规划权力的现代治理体系之下，且存在明确的制度化学校教育形态。
 > - **解释不足** 容易过度强调权力技术的无所不在与结构性严密性，相对低估受规训群体（如移民家庭、游牧民族、流动学生）的日常生活反抗、非正式网络支持以及利用制度缝隙实现的能动超越。
-> - **不能直接推出** 不能仅凭学校存在围墙或制度化考试就断定其必然发挥专制压迫作用；物理空间管理是群体教育规模化实施的技术前提，不能等同于纯粹的阶级规训。
+> - **不能直接推出** 不能仅凭学校存在围墙或制度化考试就断定其必然发挥专制压迫作用；物理空间管理是群体[[Scaling Up|教育规模化]]实施的技术前提，不能等同于纯粹的阶级规训。
 
 ---
 

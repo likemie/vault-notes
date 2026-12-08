@@ -11,7 +11,7 @@ subtype: program
 region: us
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 34
+fact_related_count: 35
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#ede9fe"
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Philosophical Aesthetics]]"
   - "[[Counterfactual]]"
   - "[[Paradigm]]"
+  - "[[Scaling Up]]"
   - "[[Academic Achievement]]"
   - "[[Evidence Standards]]"
   - "[[Attrition]]"
@@ -67,7 +68,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-01
-updated: 2026-12-01
+updated: 2026-12-08
 ---
 
 ---
@@ -89,7 +90,7 @@ updated: 2026-12-01
 > [!ref-table] i3 分层拨款结构与准入条件对照表
 > | 资助层级 | 英文层级 | 单项资助额度 | 前期证据门槛（准入条件） | 试验设计要求 | 累计资助项目数 |
 > |:---|:---|:---|:---|:---|:---|
-> | **规模化** | Scale-up | 最高达 2,500 万–3,000 万美元 | 已具备由独立评估产出的强因果证据（达到 [[What Works Clearinghouse\|强效清算中心（WWC）]]无保留标准的多地点 RCT）。 | 必须开展跨州、多学区的大规模现场 RCT [[Effectiveness Trial\|有效性试验]]。 | 11 项 |
+> | **[[Scaling Up\|规模化]]** | Scale-up | 最高达 2,500 万–3,000 万美元 | 已具备由独立评估产出的强因果证据（达到 [[What Works Clearinghouse\|强效清算中心（WWC）]]无保留标准的多地点 RCT）。 | 必须开展跨州、多学区的大规模现场 RCT [[Effectiveness Trial\|有效性试验]]。 | 11 项 |
 > | **验证** | Validation | 最高达 1,200 万–1,500 万美元 | 已具备支持干预有效性的中等证据（具备基线等值的准实验或单地点 [[Randomised Controlled Trials\|RCT]]）。 | 必须开展严谨的功效检验（[[Efficacy Trial]]）以验证复制效能。 | 45 项 |
 > | **开发** | Development | 最高达 300 万–500 万美元 | 具备明确的[[Theory of Change\|变革理论]]与初步研究逻辑（有理论依据但未经验证）。 | 开展形成性试验并建立未来因果评估的测量基线。 | 115 项 |
 

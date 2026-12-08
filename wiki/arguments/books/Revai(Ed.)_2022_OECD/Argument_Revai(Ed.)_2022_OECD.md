@@ -7,7 +7,7 @@ title: "Argument_Revai(Ed.)_2022_OECD"
 argument_key: "Argument_Revai(Ed.)_2022_OECD"
 argument_display_title: "Who cares about using education research in policy and practice?: Strengthening research engagement"
 argument_kind: "edited-volume"
-argument_related_count: 67
+argument_related_count: 69
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -35,6 +35,7 @@ related_concepts:
   - "[[Concept Mapping]]"
   - "[[Evidence-Informed Decision-Making]]"
   - "[[Evidence-Based Policy-Making]]"
+  - "[[Scaling Up]]"
   - "[[Knowledge Transfer]]"
   - "[[Discipline-Based Theory]]"
   - "[[Paradigm]]"
@@ -46,6 +47,7 @@ related_concepts:
   - "[[Epistemic Stances]]"
   - "[[Habitus]]"
   - "[[Knowledge Production]]"
+  - "[[Evidence-Based Medicine]]"
   - "[[Cumulative Knowledge Base]]"
   - "[[Evidence Standards]]"
   - "[[School Leadership]]"
@@ -107,7 +109,7 @@ sources:
 part_of: null
 status: draft
 created: 2026-09-12
-updated: 2026-12-03
+updated: 2026-12-08
 ---
 
 ---
@@ -121,7 +123,7 @@ updated: 2026-12-03
 ---
 
 > [!question] 编者问题
-> 为什么在各国持续扩大教育研究投资并大范围提倡[[Evidence-Based Policy-Making|循证决策]]的背景下，教育研究依然难以在政策与课堂教学实践中得到系统化、规模化应用？究竟是何种机制、制度障碍与行动者互动模式决定了教育证据能否真正进入决策与实践？（pp.3, 11, 16）
+> 为什么在各国持续扩大教育研究投资并大范围提倡[[Evidence-Based Policy-Making|循证决策]]的背景下，教育研究依然难以在政策与课堂教学实践中得到系统化、[[Scaling Up|规模化]]应用？究竟是何种机制、制度障碍与行动者互动模式决定了教育证据能否真正进入决策与实践？（pp.3, 11, 16）
 
 > [!volume-argument] 编者组织主张
 > - **共同问题** 将分散的知识传播孤岛、中介机构职能分化、教师与政策制定者参与不足，以及学术评价体制对跨界合作的阻碍，整合于“[[Evidence Ecosystem\|证据生态系统]]的系统性激活与质量治理”这一统一问题框架之下。（pp.11–13）
@@ -199,7 +201,7 @@ updated: 2026-12-03
 > - **已处理章节**
 >   - Ch. 01 [[Argument_Revai_2022_ChangingLandscape]]。Nóra Révai 梳理证据知情[[Discourse|话语]]与[[Knowledge Mobilisation\|知识动员]]概念演进，界定研究、证据与知识边界，批判线性模型并引入复杂系统论视角，确立 [[OECD]] 政策调查设计与全书分析架构。
 >   - Ch. 02 [[Argument_Torres_2022_KMModels]]。[[José Manuel Torres]] 借助 Best & Holmes 三代模型透镜，横向比较跨领域四大主流知识动员模型（Lavis、Graham KTA、Levin [[Research Knowledge Mobilisation Model\|RKM]]、Gough 证据生态），结合微观行为改变与教师声音前沿，确立未来[[Evidence Ecosystem\|证据生态系统]]模型的建构路标。
->   - Ch. 03 [[Argument_Burns_Schuller_2022_BrokerageAgencies]]。[[Tracey Burns]] & [[Tom Schuller]] 考证 2007–2022 年全球[[Educational Brokerage Agency\|教育中介机构]]演进史，揭示后真相时代挑战与实践倾斜诱发的政策脱责隐忧，借助循证医学危机剖析证据商业化与刚性指南的负面效应，指出机构受制于 2–3 年政治预算周期的存续悖论，并倡导推进“中介的中介”（Brokering the Brokers）以建构跨国[[Cumulative Knowledge Base\|累积性知识库]]。
+>   - Ch. 03 [[Argument_Burns_Schuller_2022_BrokerageAgencies]]。[[Tracey Burns]] & [[Tom Schuller]] 考证 2007–2022 年全球[[Educational Brokerage Agency\|教育中介机构]]演进史，揭示后真相时代挑战与实践倾斜诱发的政策脱责隐忧，借助[[Evidence-Based Medicine|循证医学]]危机剖析证据商业化与刚性指南的负面效应，指出机构受制于 2–3 年政治预算周期的存续悖论，并倡导推进“中介的中介”（Brokering the Brokers）以建构跨国[[Cumulative Knowledge Base\|累积性知识库]]。
 >   - Ch. 04 [[Argument_Hill_2022_FacilitatingActors]]。Jordan Hill 基于 OECD 跨国政策调查（29 国 37 个教育系统）实证数据，全景刻画促进研究应用的 17 类组织行动者与个体专业角色，揭示大学垄断生产、实践组织边缘化、部委依附生产而非促成转化、教师被局限为被动数据收集客体，以及政策制定者人际网络沦为狭隘“交易型”接触等系统性结构断层。
 >   - Ch. 05 [[Argument_Torres_2022_BarriersMechanisms]]。José Manuel Torres 基于 OECD 政策调查（29 国 37 个教育系统）数据，构建信息、互动、个体、结构与文化五维影响因素类型学（[[Typology of Factors Influencing Research Use]]），实证映射机制与障壁分布，揭示互动与资助高企而能力与战略匮乏的结构性失衡，解构“机制短缺”的认知悖论，剖析科研委托倒置于需求识别的供给驱动病理，并倡导复杂系统协同治理战略。
 >   - Ch. 07 [[Argument_Gough_2022_EvidenceOnEIPP]]。[[David Gough]]、[[Jonathan Sharples]] 与 Chris Maidment 深入反思知识中介机构自身的“循证赤字”，提出指导中介实践的五大支柱：既有生态需求分析、外层社会政治系统整合、基于行为改变机制的[[Theory of Change\|变革理论]]、透明严谨的六维[[Evidence Standards\|证据标准]]与适切功效主张，以及针对最终受益人成效的因果评估与元研究积累。

@@ -7,13 +7,13 @@ title: "Argument_Hattie_Hamilton_2018_Corwin"
 argument_key: "Argument_Hattie_Hamilton_2018_Corwin"
 argument_display_title: "Education cargo cults must die"
 argument_kind: "report"
-argument_related_count: 60
-argument_related_level: 6
-argument_related_stars: "💎💎"
+argument_related_count: 58
+argument_related_level: 5
+argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
 authors:
   - "[[John Hattie|Hattie, J.]]"
-  - "[[Alexander Hamilton|Hamilton, A.]]"
+  - "[[Arran Hamilton|Hamilton, A.]]"
 source_language: en
 citation: "Hattie, J., & Hamilton, A. (2018). Education cargo cults must die. Corwin."
 year: 2018
@@ -40,12 +40,10 @@ related_concepts:
   - "[[Preregistration]]"
   - "[[Falsification]]"
   - "[[Cargo Cult Science]]"
-  - "[[Mimesis]]"
   - "[[Epistemology]]"
   - "[[Document]]"
-  - "[[Public-Private Partnership]]"
+  - "[[Mimesis]]"
   - "[[School Effectiveness]]"
-  - "[[Creativity, Action, Service]]"
   - "[[Halo Effect]]"
   - "[[Microteaching]]"
   - "[[International Baccalaureate]]"
@@ -123,7 +121,7 @@ updated: 2026-12-08
 > [!framework-table] 理论工具箱
 > | 理论工具 | 解释功能 |
 > |---|---|
-> | **货物崇拜科学**<br>[[Cargo Cult Science]] | 源自 Feynman (1974) 对南太平洋塔纳岛民[[Mimesis\|模仿]]盟军仪式的类比，用于批判只模仿有效教育表象、却回避检验真实学生影响与反面证据的教育产品与干预。 |
+> | **货物崇拜科学**<br>[[Cargo Cult Science]] | 源自 Feynman (1974) 对南太平洋塔纳岛民模仿盟军仪式的类比，用于批判只模仿有效教育表象、却回避检验真实学生影响与反面证据的教育产品与干预。 |
 > | **行为经济学认知偏误与双系统思维**<br>[[Cognitive Bias]] | 援引 Kahneman (2011) 的快思考与慢思考理论及权威偏误、确认偏误、沉没成本谬误等 15 类偏误，解释教育者为何在市场采购与课堂评价中持续偏离理性证据。 |
 > | **科学理论四象限分类**<br>Penrose (1989) | 将科学理论划分为极佳、有用、暂定与误导四类，用以评估当代教育理论及[[Visible Learning\|可见的学习]]的认识论成熟度与可证伪性缺口。 |
 > | **课堂三文化域与学习代理指标**<br>[[Proxies for Learning]] | 结合[[Graham Nuthall\|格雷厄姆·纳撒尔]]（Nuthall, 2007）的公共域、学生社交域与私人心理世界三分法，说明常规观察与单次统考仅能间接捕捉局部表层学习线索。 |
@@ -158,7 +156,7 @@ updated: 2026-12-08
 > [!claim|step] 论证步骤一　全球 4% 可自由支配教育预算正大量流向无效产品
 > 尽管全球教育年度总支出超过 3.5 万亿美元，但 96% 的经费被固定成本锁定；真正决定教学改进空间的 4%（约 1,400 亿美元）资金常因市场信息不对称与教育货物崇拜心理而流向低效产品，造成巨大的时间与机会成本（pp. 6–7, 9, 12–17）。
 
-> [!sub-claim] 1. 教育界正重演塔纳岛民式的表面模仿
+> [!sub-claim] 1. 教育界正重演塔纳岛民式的表面[[Mimesis|模仿]]
 
 > [!case] 历史与科学哲学案例：1945 年塔纳岛货物崇拜与费曼的货物崇拜科学
 > 1960 年英国纪录片制作人戴维·爱登堡（David Attenborough）造访南太平洋瓦努阿图塔纳岛。1940 年代前，当地岛民过着石器时代水平的自给农耕生活；二战爆发后，盟军将塔纳岛建成军事基地，岛民首次接触罐头食品、巧克力、步枪、现代织物、吉普车与螺旋桨飞机，并以劳务协作换取物资。1945 年 9 月太平洋战争结束、盟军撤离后，岛民试图构建[[Theory of Change|变革理论]]召回物资：他们推断士兵拥有强大的祖先神灵赐予货物，只要精准模仿士兵的行为仪式便可重获补给。于是岛民在丛林中辟出跑道，用竹子制作步枪与望远镜，用椰壳制作无线电耳机，并编队操练、频频仰望天空，但飞机始终没有降落。岛民的逻辑推理自洽，但前提建立在对资本主义、大规模工业生产、空气动力学与内燃机原理的无知之上，当货物未至时，只归咎于操练队列或跑道形状不够标准（pp. 6–7）。
@@ -170,7 +168,7 @@ updated: 2026-12-08
 > [!evidence-grid] 全球教育预算结构与投入产出脱钩（pp. 12–14）
 > - **宏观支出规模** 根据[[World Bank|世界银行]]（World Bank, 2017）数据，全球生产总值（Gross World Product, GWP）超过 75 万亿美元；按[[UNESCO Institute for Statistics|联合国教科文组织统计研究所]]（UNESCO Institute for Statistics, 2013）统计，全球约 4.7% 的 GWP（每年约 3.5 万亿美元）投入教育，总额超过俄罗斯与印度两国（合计 14 亿人口）的经济活动总和。
 > - **96% 刚性与 4% 弹性划分** 按 G20 国家公共教育预算分类拆解后，96% 属于在政治与制度上极难短期调整的固定及经常性支出，真正可供学校与决策者灵活配置的仅有占比约 4%（每年约 1,400 亿美元，超过卢森堡与阿曼两国国内生产总值（Gross Domestic Product, GDP）之和）的课堂教育产品采购与在职教师专业学习预算。
-> - **投入总额与成绩脱钩** 经购买力平价（Purchasing Power Parity, [[Public-Private Partnership|PPP]]）调整后，各国教育总投入与[[PISA|国际学生评估项目]]（Programme for International Student Assessment, PISA）成绩之间并无必然正相关，决定成效的关键在于资金的具体投向（p. 14, 脚注 3）。
+> - **投入总额与成绩脱钩** 经购买力平价（Purchasing Power Parity, PPP）调整后，各国教育总投入与[[PISA|国际学生评估项目]]（Programme for International Student Assessment, PISA）成绩之间并无必然正相关，决定成效的关键在于资金的具体投向（p. 14, 脚注 3）。
 
 > [!ref-table]- 全球教育支出构成估算（基于 G20 公共教育预算分类，p. 13）
 > | 序号 | 支出领域 | 估算占比* | 估算全球年均总额（取整） | 预算属性 |
@@ -207,7 +205,7 @@ updated: 2026-12-08
 
 > [!tension] 传统理性人假定 vs 行为经济学[[Bounded Rationality|有限理性]]（p. 19）
 > - **传统经济学完全理性假定（蓝方）** 假定人类是完全理性的计算者，能够逐项审慎权衡每种行动方案的正负收益并据此作出最优决策。
-> - **行为经济学实证发现（红方）** 1970 至 1980 年代，阿莫斯·特沃斯基（Amos Tversky）、丹尼尔·卡尼曼（Daniel Kahneman）、[[Herbert A. Simon|赫伯特·西蒙]]（Herbert Simon）、理查德·塞勒（Richard Thaler）与卡斯·桑斯坦（[[Creativity, Action, Service|Cass]] Sunstein）等学者推翻了该假定，指出只有受过专门训练的经济学家才接近理性计算模式，绝大多数人在信息有限时即时决策，并在事后通过认知失调合理化错误选择。
+> - **行为经济学实证发现（红方）** 1970 至 1980 年代，阿莫斯·特沃斯基（Amos Tversky）、丹尼尔·卡尼曼（Daniel Kahneman）、[[Herbert A. Simon|赫伯特·西蒙]]（Herbert Simon）、理查德·塞勒（Richard Thaler）与卡斯·桑斯坦（Cass Sunstein）等学者推翻了该假定，指出只有受过专门训练的经济学家才接近理性计算模式，绝大多数人在信息有限时即时决策，并在事后通过认知失调合理化错误选择。
 
 > [!sub-claim] 2. 15 类偏误会扭曲教育采购、培训评价与项目止损
 

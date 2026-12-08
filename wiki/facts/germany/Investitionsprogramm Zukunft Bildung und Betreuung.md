@@ -12,9 +12,9 @@ subtype: program
 region: germany
 fact_region: "germany"
 fact_kind: "program"
-fact_related_count: 27
-fact_related_level: 2
-fact_related_stars: "⭐⭐"
+fact_related_count: 30
+fact_related_level: 3
+fact_related_stars: "💎"
 fact_related_color: "#ede9fe"
 period: "2003–2009"
 initiator_organization: "[[Federal Ministry of Education and Research]]"
@@ -31,6 +31,8 @@ related_concepts:
   - "[[Social Economy]]"
   - "[[Immigrant Status]]"
   - "[[Homework]]"
+  - "[[Scaling Up]]"
+  - "[[Horizontal Coordination]]"
   - "[[Sense of School Belonging]]"
   - "[[Tripartite School System]]"
   - "[[Comprehensive Education]]"
@@ -48,6 +50,7 @@ related_facts:
   - "[[Federal Ministry of Education and Research]]"
   - "[[Hauptschule]]"
   - "[[Realschule]]"
+  - "[[Gymnasium]]"
   - "[[Gesamtschule]]"
   - "[[PISA]]"
   - "[[OECD]]"
@@ -63,7 +66,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-21
-updated: 2026-11-21
+updated: 2026-12-08
 ---
 
 ---
@@ -74,7 +77,7 @@ updated: 2026-11-21
 > [!program-context] 项目背景
 > - **立项时间 / 周期** 2003 年由施[[Alexandre de Rhodes|罗德]]（Gerhard Schröder）红绿联盟联邦政府正式设立启动，跨越至默克尔（Angela Merkel）大联合政府任期，执行周期为 2003 年至 2009 年。[[Argument_Niemann_Martens_2018_GSP|(Niemann & Martens, 2018, p. 275)]]
 > - **发起方与资助机制** 由联邦教研部全额出资 40 亿欧元专项财政拨款，16 个联邦州政府签署行政协定共同执行；联邦资金定向用于各州受资助学校的基建扩建与活动空间物理改造，各州政府自行承担后续常规教学人员编制与运营经常费。[[Argument_Ertl_2006_ORE|(Ertl, 2006, pp. 623–624)]]
-> - **覆盖范围与对象** 面向德意志联邦共和国全部 16 个联邦州的基础教育学校（涵盖小学、[[Hauptschule|主要中学]]、[[Realschule|实科中学]]、文理中学与[[Gesamtschule|综合中学]]），重点支持处境不利学区学校与社会薄弱学校。
+> - **覆盖范围与对象** 面向德意志联邦共和国全部 16 个联邦州的基础教育学校（涵盖小学、[[Hauptschule|主要中学]]、[[Realschule|实科中学]]、[[Gymnasium|文理中学]]与[[Gesamtschule|综合中学]]），重点支持处境不利学区学校与社会薄弱学校。
 > - **核心问题导向** 首届 [[PISA]] 2000 测评暴露出德国中等教育深陷学业平庸与严重的社会阶层再生产困境，[[Academic Achievement|学业成绩]]对家庭[[Social Economy|社会经济]]与[[Immigrant Status|移民背景]]的依赖度在[[OECD|经合组织]]国家中居于首位；而当时全德仅约 5% 的学校提供下午正规教学与看护服务，传统的半日制学校（Halbtagsschule）中午放学制度将学生的学业巩固与语言习得完全外包给家庭，造成工薪阶层与移民子女的系统性学业劣势。[[Argument_Ertl_2006_ORE|(Ertl, 2006, pp. 620, 623)]]
 
 ---
@@ -99,7 +102,7 @@ updated: 2026-11-21
 > - **2001–2003 — 政策危机动员与联邦立项论证期** PISA 2000 震荡引发朝野对半日制教学与阶层固化的反思，联邦总理施罗德宣布投入 40 亿欧元专项基金设立 IZBB 计划，并与各州达成行政合作意向。[[Argument_Ertl_2006_ORE|(Ertl, 2006, pp. 620, 623)]]
 >   - 2001-12 首届 PISA 测评成绩公布，德国排名落后与移民学童劣势引发政界空前危机感。
 >   - 2003-02 联邦内阁正式审议通过未来教育与照护投资计划（IZBB）行政框架协议。
-> - **2003–2007 — 规模化基建推进与全日制网络成型期** 联邦 40 亿欧元资金按既定公式向 16 州下达，全德数千所中小学展开食堂与活动空间物理改造。[[Argument_Niemann_Martens_2018_GSP|(Niemann & Martens, 2018, p. 275)]]
+> - **2003–2007 — [[Scaling Up|规模化]]基建推进与全日制网络成型期** 联邦 40 亿欧元资金按既定公式向 16 州下达，全德数千所中小学展开食堂与活动空间物理改造。[[Argument_Niemann_Martens_2018_GSP|(Niemann & Martens, 2018, p. 275)]]
 >   - 2005 联邦教研部委托开展多中心实证追踪调查（StEG），对全日制学校教学质量与学生发展开展长期效应评估。
 > - **2008–2009 — 项目终期结项与制度化成型** 顺利完成 5,000 所学校新建与扩建目标，联邦资金按期执行完毕，全日制办学形态在各州法律与组织制度中确立常态化地位。
 >   - 2009 联邦资助执行终期，全德全日制学校比例由 2002 年不足 10% 提升至 30% 以上，为后续联邦主导的教育基础设施专项提供了协作范例。
@@ -114,7 +117,7 @@ updated: 2026-11-21
 
 > [!pathways] 实施路径与管理
 > - **纵向传导与支持** 联邦与各州签订双边行政协定，明确资金限定用于学校建筑翻新、食堂建设与多功能空间拓展，严禁挪用于日常人员经常费。
-> - **横向跨部门协同** 推动普通学校与地方青年福利局、校外教育机构、社区文体社团签订合作协议，引入校外专业力量分担下午看护与兴趣指导。
+> - **横向[[Horizontal Coordination|跨部门协同]]** 推动普通学校与地方青年福利局、校外教育机构、社区文体社团签订合作协议，引入校外专业力量分担下午看护与兴趣指导。
 > - **联邦制张力协调** 面对《基本法》中的文化主权与合作禁止（[[Kooperationsverbot]]）宪制阻力，联邦将投资严格限定为促进公共基础设施平衡发展的财政专项，避免直接侵犯各州教学大纲与师资管理的宪法职权。[[Argument_Niemann_Martens_2018_GSP|(Niemann & Martens, 2018, p. 275)]]
 
 ---

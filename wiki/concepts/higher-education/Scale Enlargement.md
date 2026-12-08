@@ -9,7 +9,7 @@ aliases:
 summary: "在高等教育治理与公共部门分权改革中，通过跨机构自组织兼并与横向整合，将分散的小型、单科性院校重组为具备多学科综合架构与临界规模的办学实体，旨在建立能够承接整笔总额预算与战略自主治理能力的制度载体。"
 type: concept
 domain: "higher-education"
-related_count: 13
+related_count: 14
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -19,6 +19,7 @@ tags:
   - level/higher-education
   - region/europe
 related_concepts:
+  - "[[Scaling Up]]"
   - "[[Block Grants]]"
   - "[[Strategic Autonomy]]"
   - "[[Steering at a Distance]]"
@@ -41,13 +42,13 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-12
-updated: 2026-11-15
+updated: 2026-12-08
 ---
 
 ---
 
 > [!def] Scale Enlargement
-> 规模扩充（Scale Enlargement，荷文：*Schaalvergroting*），指在高等教育去规制化与公共治理转型背景下，政府通过设定政策激励与自愿协商机制，推动大量分散、微型、单科性院校跨越阵营与学科边界开展横向合并，重组为具备多学科综合架构与战略自律能力的规模化高等学府的制度变革过程。这一过程构成了基层院校承接整笔[[Block Grants|总额预算]]与践行[[Strategic Autonomy|战略自主]]治理能力的组织前提。[[Argument_Kickert_1995_Governance|(Kickert, 1995, pp. 145–146)]]
+> 规模扩充（Scale Enlargement，荷文：*Schaalvergroting*），指在高等教育去规制化与公共治理转型背景下，政府通过设定政策激励与自愿协商机制，推动大量分散、微型、单科性院校跨越阵营与学科边界开展横向合并，重组为具备多学科综合架构与战略自律能力的[[Scaling Up|规模化]]高等学府的制度变革过程。这一过程构成了基层院校承接整笔[[Block Grants|总额预算]]与践行[[Strategic Autonomy|战略自主]]治理能力的组织前提。[[Argument_Kickert_1995_Governance|(Kickert, 1995, pp. 145–146)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 是以“培育承接自主权的临界组织规模”为导向的自组织结构重塑，有别于简单的行政合并撤并。

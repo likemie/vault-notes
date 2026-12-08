@@ -8,10 +8,10 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 28
-person_related_level: 2
-person_related_stars: "⭐⭐"
-person_related_color: "#e0e7ff"
+person_related_count: 32
+person_related_level: 3
+person_related_stars: "💎"
+person_related_color: "#ede9fe"
 born: "c. 1946"
 died: ""
 lifespan: "c. 1946–至今"
@@ -24,6 +24,7 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Internal Validity]]"
   - "[[Implementation Fidelity]]"
+  - "[[Scaling Up]]"
   - "[[School Choice]]"
   - "[[Academic Attrition]]"
   - "[[Return on Investment]]"
@@ -43,9 +44,12 @@ related_methods:
 related_facts:
   - "[[United States Department of Education]]"
   - "[[Institute of Education Sciences]]"
+  - "[[National Institute of Education]]"
   - "[[EdStats]]"
   - "[[National Assessment of Educational Progress]]"
+  - "[[Recommendation-Based Graduate Admission System]]"
 related_persons:
+  - "[[Giambattista Vico]]"
   - "[[Ben Levin]]"
   - "[[Robert Slavin]]"
   - "[[Vivian Tseng]]"
@@ -57,15 +61,15 @@ related_theories:
 confidence: high
 status: draft
 created: 2026-09-14
-updated: 2026-11-15
+updated: 2026-12-08
 ---
 
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 美国政治学者、教育科研管理高官。曾任[[United States Department of Education|美国教育部]][[Institute of Education Sciences\|美国教育科学院]]（Institute of Education Sciences, [[Institute of Education Sciences\|IES]]）第四任院长（2018–2024）、美国国家教育统计中心（National Center for [[EdStats|Education Statistics]], NCES）专员（2005–2008）、美国研究学会（American Institutes for Research, [[AIR Model of Epistemic Cognition\|AIR]]）副总裁兼杰出研究员。
-> - **核心角色** 主持管理全美规模最大的联邦官方教育科研竞争性资助体系（年专属投资约 1.5 亿美元），主导制定并全面推行教育研究卓越标准（Standards for Excellence in Education Research, SEER），推动美国教育科研[[Paradigm\|范式]]从单纯追求[[Randomised Controlled Trials\|随机对照试验]]（Randomised Controlled Trials, [[Randomised Controlled Trials\|RCT]]）的[[Internal Validity\|内部效度]]，拓展为兼顾干预构件明晰化、[[Implementation Fidelity\|实施保真度]]与反差、成本收益核算、通用工具测量、敏捷复现与社会公平的多维科学卓越架构。
-> - **代表贡献** 创立并制度化推进教育研究卓越标准（SEER 九大原则），系统解决干预黑箱（药丸袋隐喻）、测量工具过度匹配（Over-alignment）导致的[[Effect Size\|效应量]]虚高，以及推广规模化瓶颈。[[Argument_Bangs_2022_PerspectivesOnResearch\|(Bangs et al., 2022, pp. 206–209)]]
+> - **身份位置** 美国政治学者、教育科研管理高官。曾任[[United States Department of Education|美国教育部]][[Institute of Education Sciences\|美国教育科学院]]（[[National Institute of Education|Institute of Education]] Sciences, [[Institute of Education Sciences\|IES]]）第四任院长（2018–2024）、美国国家教育统计中心（National Center for [[EdStats|Education Statistics]], NCES）专员（2005–2008）、美国研究学会（American Institutes for Research, [[AIR Model of Epistemic Cognition\|AIR]]）副总裁兼杰出研究员。
+> - **核心角色** 主持管理全美规模最大的联邦官方教育科研竞争性资助体系（年专属投资约 1.5 亿美元），主导制定并全面推行教育研究卓越标准（Standards for Excellence in Education Research, SEER），推动美国教育科研[[Paradigm\|范式]]从单纯追求[[Randomised Controlled Trials\|随机对照试验]]（Randomised Controlled Trials, [[Randomised Controlled Trials\|RCT]]）的[[Internal Validity\|内部效度]]，拓展为兼顾干预构件明晰化、[[Implementation Fidelity\|实施保真度]]与反差、成本收益核算、通用工具测量、敏捷复现与社会公平的多[[Giambattista Vico|维科]]学卓越架构。
+> - **代表贡献** 创立并制度化推进教育研究卓越标准（SEER 九大原则），系统解决干预黑箱（药丸袋隐喻）、测量工具过度匹配（Over-alignment）导致的[[Effect Size\|效应量]]虚高，以及推广[[Scaling Up|规模化]]瓶颈。[[Argument_Bangs_2022_PerspectivesOnResearch\|(Bangs et al., 2022, pp. 206–209)]]
 
 > [!citation-card] 人物定位的关键来源
 > 仅仅知道某项干预有效是远远不够的。要产生真正的变革性影响，研究必须直面更广泛的实践问题。我们在全院范围内发起了一项强调变革性因素的战略行动，即教育研究卓越标准（SEER）。（p. 206）
@@ -108,7 +112,7 @@ updated: 2026-11-15
 > *Imagine a medical trial where the intervention consisted of a bag of pills – some green, some red, some yellow. Patients take these pills and at the end of the experiment, we find that these pills improved outcomes. It is unlikely that any medical review board would ever approve such a treatment and the results would likely (and deservedly) be denied publication. Yet, far too many education interventions are exactly like the bag of pills – a collection of parts, many of which have never been clearly identified, let alone evaluated.*
 
 > [!citation-card] 警惕自编测验过度对齐造成的[[Effect Size\|效应量]]虚高
-> 正如斯[[Ben Levin|莱文]]（Robert Slavin, 2014）所指出，由干预措施开发者自身设计的测验往往出现过度匹配（over-aligned），其效应量经常数倍于使用独立测验所获得的结果。这常常营造出干预成功的假象。为了确保研究结果真实可靠并具跨研究可比性，[[Institute of Education Sciences\|IES]] 资助建立了 EdInstruments 开放测验工具库，积极鼓励研究者采用高质量的第三方通用测量。（pp. 207–208）
+> 正如斯[[Ben Levin|莱文]]（Robert Slavin, 2014）所指出，由干预措施开发者自身设计的测验往往出现过度匹配（over-aligned），其效应量经常数倍于使用独立测验所获得的结果。这常常营造出干预成功的假象。为了确[[Recommendation-Based Graduate Admission System|保研]]究结果真实可靠并具跨研究可比性，[[Institute of Education Sciences\|IES]] 资助建立了 EdInstruments 开放测验工具库，积极鼓励研究者采用高质量的第三方通用测量。（pp. 207–208）
 >
 > *Slavin (2014) pointed out that tests made by the developers of interventions are often over-aligned, producing effect sizes often several times larger than those found with independent tests. This can create an illusion of success. To address this, IES supported the creation of EdInstruments, encouraging the use of high-quality, independent measures.*
 

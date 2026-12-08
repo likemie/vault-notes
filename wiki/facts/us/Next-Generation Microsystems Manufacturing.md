@@ -12,7 +12,7 @@ subtype: program
 region: "us"
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 15
+fact_related_count: 17
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -24,7 +24,9 @@ related_concepts:
   - "[[Hardware Security]]"
   - "[[Research Universities]]"
   - "[[Open-Mindedness]]"
+  - "[[Horizontal Coordination]]"
   - "[[Paradigm]]"
+  - "[[Scaling Up]]"
   - "[[Pilot Scale Platform]]"
 related_methods: []
 related_facts:
@@ -40,7 +42,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-10
-updated: 2026-10-26
+updated: 2026-12-08
 ---
 
 ---
@@ -87,7 +89,7 @@ updated: 2026-10-26
 
 > [!pathways] 实施路径与管理
 > - **纵向传导与支持** 建立面向外部用户的“开放准入协议（Open-Access Policy）”，杜绝传统国防设施过度保密导致的排外现象，确保商业初创公司与学术界平权使用。
-> - **横向跨部门协同** 与[[Department of Defense|美国国防部]][[Microelectronics Commons|微电子共用体]] 8 大枢纽及商务部 [[National Advanced Packaging Manufacturing Program|NAPMP]] 建立跨平台数据接口与流片转接机制。
+> - **横向[[Horizontal Coordination|跨部门协同]]** 与[[Department of Defense|美国国防部]][[Microelectronics Commons|微电子共用体]] 8 大枢纽及商务部 [[National Advanced Packaging Manufacturing Program|NAPMP]] 建立跨平台数据接口与流片转接机制。
 > - **动态反馈与调整** 针对多材料键合时的热膨胀系数（CTE）失配难题，依托在位计量与数字孪生实时优化反应温度与键合压力曲线。[[Argument_NSTC_2024_MicroelectronicsResearch|(NSTC, 2024, pp. 20, 27)]]
 
 ---
@@ -119,7 +121,7 @@ updated: 2026-10-26
 
 > [!lessons] 经验教训与启示
 > - **封装与微架构协同必须走在物理流片之前** 3D [[Heterogeneous Integration|异构集成]]的成败不仅取决于物理键合精度，更取决于系统级多物理场仿真与热管理工具的预先成熟。[[Argument_NSTC_2024_MicroelectronicsResearch|(NSTC, 2024, p. 15)]]
-> - **避免与商务部 [[National Advanced Packaging Manufacturing Program|NAPMP]] 重复建设** 国防部与商务部在先进封装平台建设上必须明晰分工，NGMM 主攻前沿极端跨材料探索，NAPMP 主攻工业规模化与高密度基板制造。[[Argument_NSTC_2024_MicroelectronicsResearch|(NSTC, 2024, pp. 27–28)]]
+> - **避免与商务部 [[National Advanced Packaging Manufacturing Program|NAPMP]] 重复建设** 国防部与商务部在先进封装平台建设上必须明晰分工，NGMM 主攻前沿极端跨材料探索，NAPMP 主攻工业[[Scaling Up|规模化]]与高密度基板制造。[[Argument_NSTC_2024_MicroelectronicsResearch|(NSTC, 2024, pp. 27–28)]]
 
 ---
 

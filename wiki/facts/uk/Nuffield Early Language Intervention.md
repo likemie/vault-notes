@@ -8,7 +8,7 @@ subtype: "program"
 region: "uk"
 fact_region: "uk"
 fact_kind: "program"
-fact_related_count: 4
+fact_related_count: 5
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#ede9fe"
@@ -24,6 +24,7 @@ tags:
 related_concepts:
   - "[[Language Skills]]"
   - "[[Phonological Awareness]]"
+  - "[[Scaling Up]]"
 related_theories: []
 related_methods: []
 related_instruments: []
@@ -35,7 +36,7 @@ related_arguments: []
 confidence: "medium"
 status: "draft"
 created: "2026-10-28"
-updated: 2026-10-30
+updated: 2026-12-08
 ---
 
 ---
@@ -139,7 +140,7 @@ updated: 2026-10-30
 ---
 
 > [!lessons] 实施条件与适用范围
-> - **实施条件** 早期研究另含三十周方案；规模化评估中平均完成十一周，低于计划的二十周。
+> - **实施条件** 早期研究另含三十周方案；[[Scaling Up|规模化]]评估中平均完成十一周，低于计划的二十周。
 
 [项目实施资料](https://educationendowmentfoundation.org.uk/projects-and-evaluation/promising-programmes/nuffield-early-language-intervention#nav-how-is-it-implemented)
 

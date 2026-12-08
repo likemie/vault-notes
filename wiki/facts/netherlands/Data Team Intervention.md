@@ -11,7 +11,7 @@ subtype: program
 region: netherlands
 fact_region: "netherlands"
 fact_kind: "program"
-fact_related_count: 24
+fact_related_count: 26
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
@@ -26,6 +26,7 @@ tags:
   - region/netherlands
   - region/sweden
 related_concepts:
+  - "[[Middle Management in Schools]]"
   - "[[Data-Based Decision Making]]"
   - "[[Grade Retention]]"
   - "[[Teacher Collaboration]]"
@@ -37,6 +38,7 @@ related_concepts:
   - "[[Feedback]]"
   - "[[Homework]]"
   - "[[Reliability]]"
+  - "[[Scaling Up]]"
   - "[[Research-Informed Teaching Practice]]"
   - "[[School Enquiry Cycle]]"
   - "[[Academic Achievement]]"
@@ -58,7 +60,7 @@ related_theories:
 confidence: high
 status: active
 created: 2026-09-15
-updated: 2026-10-30
+updated: 2026-12-08
 ---
 
 ---
@@ -69,7 +71,7 @@ updated: 2026-10-30
 > [!program-context] 项目背景
 > - **立项时间 / 周期** 始于 2010 年代初，单校干预周期通常为 1 至 2 年，目前已常态化推广并发展为国际性学校改进框架。
 > - **发起方与资助机制** 由荷兰特温特大学行为、管理与社会科学学院主导，联合荷兰国家教育研究促进机构与地方教育局，依托政府科研基金与校本项目经费协同推进。
-> - **覆盖范围与对象** 覆盖荷兰与瑞典超过 80 所初中与小学，直接受训对象为各校骨干教师与中层管理人员，辐射全校学科教学。
+> - **覆盖范围与对象** 覆盖荷兰与瑞典超过 80 所初中与小学，直接受训对象为各校骨干教师与[[Middle Management in Schools|中层管理]]人员，辐射全校学科教学。
 > - **核心问题导向** 针对传统[[Data-Based Decision Making\|基于数据的决策]]（DBDM）中教师缺乏结构化指导、数据分析脱离课堂真实痛点以及单纯依赖行政问责排名的现实弊端，解决学校面临的高[[Grade Retention\|留级]]率及数学、语言学业不良等顽疾。[[Argument_Brown_2017_EducRes\|(Brown et al., 2017, p. 158)]]
 
 ---
@@ -102,7 +104,7 @@ updated: 2026-10-30
 
 > [!dev-timeline] 推进历程
 > - **2010–2012 — 原型开发与荷兰试点** 希尔德坎普团队在荷兰中学系统确立八步规程与教练手册，初步完成单校试点，验证了模型的可行性。
-> - **2013–2016 — 规模化实验与 [[Randomised Controlled Trials\|RCT]] 评估** 在荷兰与瑞典超过 80 所中小学系统铺开，通过多项[[Randomised Controlled Trials\|随机对照试验]]（RCT）检验数据团队对教师[[Data Literacy\|数据素养]]与学生成绩的干预效能（Carlson et al., 2011; Faber & Visscher, 2014; Van Geel et al., 2016）。
+> - **2013–2016 — [[Scaling Up|规模化]]实验与 [[Randomised Controlled Trials\|RCT]] 评估** 在荷兰与瑞典超过 80 所中小学系统铺开，通过多项[[Randomised Controlled Trials\|随机对照试验]]（RCT）检验数据团队对教师[[Data Literacy\|数据素养]]与学生成绩的干预效能（Carlson et al., 2011; Faber & Visscher, 2014; Van Geel et al., 2016）。
 > - **2017 — 遭遇干预设计瓶颈与理论反思** 评估实证表明，教师在完成前六步（诊断病因）后，在第七步“采取行动”时普遍苦于研制不出科学有效的教学改进举措；[[Argument_Brown_2017_EducRes\|Brown et al. (2017)]] 提出将数据团队与外部[[Research-Informed Teaching Practice\|研究知情教学实践]]（RITP）结合，构建 [[School Enquiry Cycle\|ESTI]] 整合模型。
 > - **2018 至今 — 跨国扩散与数字化工具赋能** 数据团队模式被引入英国、德国及美国部分学区，开发了配套的数据仪表盘与数字化探究工作台。
 

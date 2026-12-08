@@ -11,9 +11,9 @@ subtype: organization
 region: global
 fact_region: "global"
 fact_kind: "organization"
-fact_related_count: 139
-fact_related_level: 13
-fact_related_stars: "💎💎💎💎⭐"
+fact_related_count: 141
+fact_related_level: 14
+fact_related_stars: "💎💎💎💎⭐⭐"
 fact_related_color: "#fecdd3"
 org_type: multilateral-development-bank
 headquarters: "华盛顿特区（美国）"
@@ -56,6 +56,7 @@ related_concepts:
   - "[[Refined Mastery]]"
   - "[[Foundational Literacy and Numeracy]]"
   - "[[Policy Borrowing]]"
+  - "[[Learning Organization]]"
   - "[[Alienation]]"
   - "[[Smart Buys]]"
   - "[[Causality]]"
@@ -80,6 +81,7 @@ related_concepts:
   - "[[Aidland]]"
   - "[[Policy Mobility]]"
   - "[[Intellectual Capital]]"
+  - "[[Scaling Up]]"
   - "[[Social Imaginary]]"
   - "[[Soft Power by Hard Facts]]"
   - "[[Educational Privatisation]]"
@@ -177,7 +179,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-12
-updated: 2026-12-03
+updated: 2026-12-08
 ---
 
 ---
@@ -274,7 +276,7 @@ updated: 2026-12-03
 在实际借贷生命周期中，世界银行在组织学习能力与评估链条上面临深刻的结构性失调：
 
 > [!tension] 项目设计端敏捷学习与执行管理端系统失调的组织分裂（Castro & Verdisco, 2000 实证）
-> - **项目设计端（Project Design）** 每一项新贷款均能系统吸纳过往同类项目的成败经验，迅速将前沿政策理念（如 [[Systems Approach for Better Education Results|SABER]]、培训券）与成功样板融入新文本，表现为高度敏捷的学习型组织。[[Argument_Castro_2009_MultilateralBanks|(Castro, 2009, p. 471)]]
+> - **项目设计端（Project Design）** 每一项新贷款均能系统吸纳过往同类项目的成败经验，迅速将前沿政策理念（如 [[Systems Approach for Better Education Results|SABER]]、培训券）与成功样板融入新文本，表现为高度敏捷的[[Learning Organization|学习型组织]]。[[Argument_Castro_2009_MultilateralBanks|(Castro, 2009, p. 471)]]
 > - **项目执行与管理端（Implementation）** 导致项目搁浅的经典痼疾（[[Counterpart Funds|配套资金]]短缺、报销审计僵化、领导力真空）在数十年的项目中反复重演，未见任何实质改善，深陷执行泥潭。[[Argument_Castro_2009_MultilateralBanks|(Castro, 2009, pp. 471–472)]]
 
 > [!chain-link] 投入合规替代实质成效的制度[[Alienation|异化]]链条（[[Argument_Castro_2009_MultilateralBanks|Castro, 2009, pp. 470–471]]）
@@ -385,7 +387,7 @@ updated: 2026-12-03
 > > 探讨世界银行等国际多边机构在吸纳南方政策创新时究竟是促进了全球扩散，还是造成了本土经验的技术化剪裁与异质性抹平。
 > >
 > > - **批判[[Policy Mobility|政策流动]]视角（Mosse, 2011; [[Argument_Stone_2020_PolSoc|Stone et al., 2020]]）** 指出世行虽然投入庞大[[Intellectual Capital|智力资本]]搜寻与筛选全球前沿方案并赋予其全球合法性，但往往将复杂多元的地方实践强行剪裁为标准化的“最佳实践清单”（Best Practice），抹平了本土制度情境的异质性；同时滋生“援助国度”（Aidland）封闭官僚文化，将南方政策大使收编入主流新自由主义话语体系，导致扎根基层的原初经验被技术化稀释。[[Argument_Stone_2020_PolSoc|(Stone et al., 2020, pp. 237–239)]]
-> > - **多边机构治理辩护** 强调将地方创新提炼为标准化操作手册与量规是跨国规模化推广、确保项目可问责性与防范治理失败的必要技术手段。
+> > - **多边机构治理辩护** 强调将地方创新提炼为标准化操作手册与量规是跨国[[Scaling Up|规模化推广]]、确保项目可问责性与防范治理失败的必要技术手段。
 >
 > > [!axis] 初等教育指标集聚与国家整体教育生态失衡
 > > 考证世界银行将贷款重点全面锁定于初等教育对全球南方国家中高等教育与经济生产能力的结构性影响。[[Argument_King_2007_CE|(King, 2007, pp. 383–384, 387–389)]]

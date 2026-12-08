@@ -7,10 +7,10 @@ title: "Argument_Ramming_2025_CorporateSupport"
 argument_key: "Argument_Ramming_2025_CorporateSupport"
 argument_display_title: "Gaining support within companies for collaboration"
 argument_kind: "book"
-argument_related_count: 45
-argument_related_level: 4
-argument_related_stars: "💎⭐"
-argument_related_color: "#ede9fe"
+argument_related_count: 50
+argument_related_level: 5
+argument_related_stars: "💎⭐⭐"
+argument_related_color: "#fecdd3"
 authors:
   - "Ramming, C."
 source_language: en
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Incommensurability]]"
   - "[[Polymath]]"
   - "[[Academic Engagement Team]]"
+  - "[[Middle Management in Schools]]"
   - "[[Document]]"
   - "[[Technology Transfer Office]]"
   - "[[Research Translation]]"
@@ -41,6 +42,7 @@ related_concepts:
   - "[[Discourse]]"
   - "[[Counterpart Funds]]"
   - "[[Doctoral Dissertation]]"
+  - "[[Scaling Up]]"
   - "[[Corporate R&D Labs]]"
   - "[[Alienation]]"
   - "[[Corporate Venture Capital]]"
@@ -54,6 +56,7 @@ related_concepts:
   - "[[Innovation Hub]]"
   - "[[Public-Private Partnership]]"
   - "[[Commensuration]]"
+  - "[[Horizontal Coordination]]"
   - "[[Competitiveness]]"
   - "[[STEM Education]]"
   - "[[Recommendations for Practice]]"
@@ -65,13 +68,15 @@ related_methods:
   - "[[Peer Debriefing]]"
   - "[[Questionnaire]]"
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Edmund Burke]]"
 related_facts:
   - "[[DARPA]]"
   - "[[University Industry Demonstration Partnership]]"
   - "[[Universal Parallel Computing Research Centers]]"
   - "[[National Science Board]]"
   - "[[National Academy of Sciences]]"
+  - "[[Recommendation-Based Graduate Admission System]]"
   - "[[Semiconductor Research Corporation]]"
   - "[[CHIPS and Science Act]]"
   - "[[National Semiconductor Technology Center]]"
@@ -83,7 +88,7 @@ sources:
 part_of: "[[Hall_Boccanfuso_2025_Springer_overview]]"
 status: active
 created: 2026-06-03
-updated: 2026-11-20
+updated: 2026-12-08
 book_title: "University-Industry Collaboration: Innovation at the Interface"
 publication_place: "Cham"
 publisher: "Springer"
@@ -100,7 +105,7 @@ publisher: "Springer"
 
 > [!concept-lens] 阅读透镜
 > - **对象** 聚焦跨国高科技企业内部负责大学合作的[[Academic Engagement Team|学术参与团队]]（AET）、中层业务部门（BU）管理层、企业首席技术官（CTO）及研发骨干等企业侧核心行动者。
-> - **张力** 企业按季度追求经营利润的节奏与大学按多年开展学术研究的周期冲突；中层管理者单一维度的考核压力与产学合作多维收益无法简单折算之间的度量矛盾；分散业务团队的局部利益与跨部门长期前沿布局之间的协调阻力。
+> - **张力** 企业按季度追求经营利润的节奏与大学按多年开展学术研究的周期冲突；[[Middle Management in Schools|中层管理]]者单一维度的考核压力与产学合作多维收益无法简单折算之间的度量矛盾；分散业务团队的局部利益与跨部门长期前沿布局之间的协调阻力。
 > - **贡献** 改变了以往[[Document|文献]]主要从大学管理部门或[[Technology Transfer Office|技术转移办公室]]（TTO）出发的单一视角，系统总结了企业内部推动产学合作的九维实践框架，并揭示了成熟企业在行业底层技术遭遇瓶颈时依托大学合作推动行业转型的机制。
 
 ---
@@ -138,7 +143,7 @@ publisher: "Springer"
 > | 样本层面 | 构成与核心参数 |
 > |---|---|
 > | **工业实践案例范围** | 涵盖计算机体系结构、通信网络、云计算、系统安全、数据隐私与人工智能等前沿工程领域的长期科研资助、校企联合实验室及[[Industry Affiliate Program\|产业联盟]]。 |
-> | **重点解构案例** | 英特尔与微软共同资助加利福尼亚大学伯克利分校（UC Berkeley）与伊利诺伊大学厄巴纳-香槟分校（UIUC）设立 UPCRC 计划；斯坦福大学 PageRank 网页排序算法的技术转化历程；UC Berkeley RISELab 产学协同生态。 |
+> | **重点解构案例** | 英特尔与微软共同资助加利福尼亚大学[[Edmund Burke\|伯克]]利分校（UC Berkeley）与伊利诺伊大学厄巴纳-香槟分校（UIUC）设立 UPCRC 计划；斯坦福大学 PageRank 网页排序算法的技术转化历程；UC Berkeley RISELab 产学协同生态。 |
 > | **宏观统计基准** | 美国科学与工程（S&E）领域人才储备结构（约 50% 研究生为美国公民、约 30% 持临时签证）；基础研究资助格局变化（联邦政府资助占比由 2011 年的 65% 降至 40%，工业界占比上升至 35%）；全球知识与技术密集型产业产出格局变迁。 |
 
 ---
@@ -188,7 +193,7 @@ publisher: "Springer"
 > - **自上而下动员** 从 CTO、研发副总裁等高管利益相关者切入，借由顶层战略诉求自顶向下指派业务部门配合；优势在于资源调动迅速、能承接跨部门战略项目，但极易在执行层遭遇被动应付或形式主义抵触。
 > - **自下而上动员** 从一线工程师、产品经理的具体痛点切入，通过联合解决小型技术故障建立互信，再逐步向高层汇报沉淀为正式项目；优势在于业务贴合度高、转化阻力小，但受制于基层视野往往难以发起具有全行业影响力的突破性议程。（p. 218）
 
-> [!sub-claim] 2. 产学合作总价值的多维[[Incommensurability|不可通约性]]与中层管理考核短视引发结构性度量赤字
+> [!sub-claim] 2. 产学合作总价值的多维[[Incommensurability|不可通约性]]与[[Middle Management in Schools|中层管理]]考核短视引发结构性度量赤字
 
 在争取内部预算支持时，最为普遍的难题在于财务部门往往要求给出明确的定量[[Return on Investment|投资回报率]]（ROI），而大学合作的综合价值通常无法直接折算为统一的货币金额（pp. 220–221）。
 
@@ -253,7 +258,7 @@ publisher: "Springer"
 > [!interdependence] 中央研发基金与业务部门[[Counterpart Funds|配套资金]]的双向绑定机制
 > **中央研发基金** ⇄ **业务部门配套资金**
 >
-> - **中央战略基金注资（提供 50% 预算）** `中央基金 → 业务部门` 确保研发课题契合公司跨领域的长期前沿布局，使前瞻性研究不受单一产品线短期指标的狭隘限制。
+> - **中央战略基金注资（提供 50% 预算）** `中央基金 → 业务部门` 确[[Recommendation-Based Graduate Admission System|保研]]发课题契合公司跨领域的长期前沿布局，使前瞻性研究不受单一产品线短期指标的狭隘限制。
 > - **业务部门配套出资（配套资金 50%）** `业务部门 → 中央基金` 以真金白银的预算共担检验业务团队后续跟进的真实承诺，从立项源头杜绝成果无人认领的断层风险。（p. 228）
 
 > [!sub-claim] 3. 设立技术咨询理事会以决策权力共享换取利益相关者的实质所有权与推广动能
@@ -294,7 +299,7 @@ publisher: "Springer"
 
 > [!sub-claim] 2. 六阶段转化漏斗将技术成熟度拆解为渐进里程碑，为长周期合作提供可验证的过程证据
 
-将一项大学实验室里的学术发明培育为在市场上规模化盈利的产品创新，需要跨越技术可行性、市场需求匹配与商业化推广等多重考验。实践者应当运用漏斗模型对项目实施阶段性筛选与管理（pp. 231–232）。
+将一项大学实验室里的学术发明培育为在市场上[[Scaling Up|规模化]]盈利的产品创新，需要跨越技术可行性、市场需求匹配与商业化推广等多重考验。实践者应当运用漏斗模型对项目实施阶段性筛选与管理（pp. 231–232）。
 
 > [!figure]- 图 12-1　研究转化阶段性指标漏斗
 > ![](https://img.mylikemie.icu/books/Hall_Boccanfuso_2025_Springer/figures/Figure_12-1_Research_translation_indicators.jpg)
@@ -422,7 +427,7 @@ UPCRC 的成功不仅解决了多核初期的软件生态瓶颈，更展现了[[
 >
 > *The practitioner who can anticipate strategic inflection points in an industry and in a company will be better positioned to navigate change and shape productive outcomes. UI engagement naturally provides the practitioner with the advanced insights needed to anticipate and address such change.*
 
-> [!citation-card] 国家科技战略转型与跨部门协同伙伴关系呼吁
+> [!citation-card] 国家科技战略转型与[[Horizontal Coordination|跨部门协同]]伙伴关系呼吁
 > 为了保持国家的科技[[Competitiveness|竞争力]]，我们必须在政府、学术界与产业界之间建立更高维度的深度协调与紧密伙伴关系，以此加快基础研究向现实应用的转化速率，在事关国家迫切需求的战略领域培育顶尖科技人才，在全国范围内激发基于科学、技术、工程与数学（Science, Technology, Engineering, and Mathematics, [[STEM Education|STEM]]）领域的区域经济繁荣，并将前沿关键技术源源不断地注入国家防务生态系统之中。（[[National Science Board|国家科学委员会]]主任达林·里德（Darin Reed）2024 年国会证词，pp. 237–238）
 >
 > *To stay competitive, we will need more coordination and partnership among government, academia, and industry to speed the translation of research, develop talent in areas of national need, seed STEM-based economic development nationwide, and inject critical technologies into our national defense ecosystem.*

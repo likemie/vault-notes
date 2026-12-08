@@ -9,7 +9,7 @@ summary: "大规模跨国与国家教育评估（如 PISA、NAEP）中用于群�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 30
+method_related_count: 33
 method_related_level: 3
 method_related_stars: "💎"
 method_related_color: "#dcfce7"
@@ -25,13 +25,16 @@ related_concepts:
   - "[[Socioeconomic Status]]"
   - "[[Student Motivation]]"
   - "[[Unit of Analysis]]"
+  - "[[Immigrant Status]]"
   - "[[Epistemology]]"
   - "[[Construct]]"
   - "[[Sampling Error]]"
+  - "[[Social Economy]]"
   - "[[Independent Variable]]"
   - "[[Document]]"
   - "[[Model Dependency]]"
   - "[[School Effectiveness]]"
+  - "[[Scaling Up]]"
   - "[[Paradigm]]"
   - "[[Objectivism]]"
 related_theories: []
@@ -60,7 +63,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-21
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
@@ -71,7 +74,7 @@ updated: 2026-12-07
 > [!method-scope] 方法范围
 > - **研究对象** 矩阵抽样下受试者的不完全作答反应矩阵、背景问卷协变量向量及潜在特质连续量尺。
 > - **问题类型** 消除个体能力点估计测量误差导致的群体方差低估与回归系数衰减偏差。
-> - **[[Unit of Analysis|分析单位]]** 宏观受试群体、亚群体（如按性别、移民背景或社会经济地位划分）及多层嵌套数据单元。
+> - **[[Unit of Analysis|分析单位]]** 宏观受试群体、亚群体（如按性别、[[Immigrant Status|移民背景]]或社会经济地位划分）及多层嵌套数据单元。
 > - **输出形式** 多重插补潜在能力数据集（PV1 至 PV10）、合并群体均值、合并方差与两级误差分解估计。
 
 > [!citation-card] 测量误差矫正与群体推断
@@ -126,7 +129,7 @@ updated: 2026-12-07
 > [!method-fit] 适用判断
 > - **适合使用**
 >   1. **宏观教育均值与极差测度** 计算国家、地区、公私立学校之间的阅读、数学或科学平均表现与能力等级百分比分布。
->   2. **教育公平与背景差距回归** 构建以学生家庭社会经济文化地位指数（ESCS）为[[Independent Variable|自变量]]的多元线性回归或[[Hierarchical Linear Model|分层线性模型]]（HLM）。
+>   2. **教育公平与背景差距回归** 构建以学生家庭[[Social Economy|社会经济]]文化地位指数（ESCS）为[[Independent Variable|自变量]]的多元线性回归或[[Hierarchical Linear Model|分层线性模型]]（HLM）。
 >   3. **历时教育质量趋势追踪** 依托统一量表，对比国家在多次测验周期中的整体学术素养升降态势。
 > - **谨慎使用**
 >   - 在二级分析中使用潜在回归模型未纳入的全新背景[[Variable|变量]]；若原始插补模型未包含该变量，可能导致二级回归系数受到向零收缩的轻微偏误。
@@ -152,7 +155,7 @@ updated: 2026-12-07
 > | [[Differential Item Functioning]] | 方法 | 确保跨群体题目参数恒常、为似真值后验生成提供无偏题项参数的方法。 |
 > | [[Secondary Analysis]] | 方法 | 运用 [[PISA]]、[[National Assessment of Educational Progress\|NAEP]] 等公开数据库中使用似真值开展研究的通用方法。 |
 > | [[Hierarchical Linear Model]] | 方法 | 结合似真值与学生—学校两层结构开展[[School Effectiveness\|学校效能]]分析的经典分析工具。 |
-> | [[PISA]] | 事实 | 似真值技术最为系统化、规模化运用的跨国评估标杆工程。 |
+> | [[PISA]] | 事实 | 似真值技术最为系统化、[[Scaling Up\|规模化]]运用的跨国评估标杆工程。 |
 > | [[National Assessment of Educational Progress]] | 事实 | 在 1980 年代率先开发并正式确立似真值技术[[Paradigm\|范式]]的国家评估体系。 |
 > | [[Educational Testing Service]] | 事实 | 阿尔伯特·贝顿（Albert Beaton）与罗伯特·米斯莱维（Robert Mislevy）等 ETS 统计学家奠定了似真值理论。 |
 

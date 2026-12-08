@@ -9,7 +9,7 @@ aliases:
 summary: "教育政策社会学与全球知识治理的核心概念，指在循证决策与国际教育改革议程中，不同认识论来源的知识（量化因果实验、质性田野调查、一线教学默会智慧及本土传统）在合法性、评价特权与资源配置上形成的宏观结构性不对称；全球实证主义指标体系将因果效应量奉为黄金准绳，系统性边缘化地方情境与实践智慧，导致全球南方与基层教育社群陷入被动的治理依附。"
 type: concept
 domain: "sociology-of-education"
-related_count: 36
+related_count: 37
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -43,6 +43,7 @@ related_concepts:
   - "[[Data Infrastructure]]"
   - "[[Evidence-Based Education]]"
   - "[[External Validity]]"
+  - "[[Scaling Up]]"
   - "[[Operationalization]]"
 related_theories:
   - "[[Epistemic Injustice]]"
@@ -65,7 +66,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-25
-updated: 2026-12-01
+updated: 2026-12-08
 ---
 
 ---
@@ -158,7 +159,7 @@ updated: 2026-12-01
 > > [!axis] 普遍主义实证准则 vs 本土情境认识自主
 > > 争论政策证据治理应优先遵循跨国统一的因果实验标准，还是保障本土情境智慧的平等认知地位。
 > >
-> > - **普遍主义进路** 强调实验因果证据的跨国[[External Validity|可推广性]]与规模化效益，推崇经过严格综合的干预清单。
+> > - **普遍主义进路** 强调实验因果证据的跨国[[External Validity|可推广性]]与[[Scaling Up|规模化]]效益，推崇经过严格综合的干预清单。
 > > - **[[Situative Perspective|情境主义]]进路** 强调教育实践的高度情境依存性与文化独特性，捍卫一线[[Phronesis|实践智慧]]与本土经验的合法地位。
 
 > [!critique|notitle] 外部批评

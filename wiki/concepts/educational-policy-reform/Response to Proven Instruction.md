@@ -6,7 +6,7 @@ aliases:
 summary: "罗伯特·斯莱文于 2019 年提出的循证教育改革实施方案，主张以达到 ESSA 强与中等证据标准的经验证具体干预产品刚性填充干预反应模型（RTI）三层架构，从根本上解决传统 RTI 因缺乏具体方案支撑而流于形式的系统失效问题。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 47
+related_count: 48
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -27,6 +27,7 @@ related_concepts:
   - "[[Implementation Fidelity]]"
   - "[[Cooperative Integrated Reading and Composition]]"
   - "[[Small Group Tuition]]"
+  - "[[Scaling Up]]"
   - "[[Necessary and Sufficient Conditions]]"
   - "[[Evidence-Based Reform]]"
 related_theories: []
@@ -75,7 +76,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-17
-updated: 2026-11-03
+updated: 2026-12-08
 ---
 
 ---
@@ -143,7 +144,7 @@ updated: 2026-11-03
 > **政策[[Implementation Fidelity\|实施保真度]]与教学内容具体性** 探讨通用组织流程与具体教学内容之间的裂缝如何导致大型联邦干预政策在全国推广中流于形式。
 
 > [!claim] [[Argument_Slavin_2019_EducPsychol\|Slavin (2019)]]
-> **抽象框架无法转化为课堂效能** 美国联邦政府虽在 IDEA 2004 中确立了 [[Response to Intervention\|RTI]] 多层支持框架，但[[National Center for Education Evaluation and Regional Assistance\|国家教育评估与区域援助中心]]（NCEE）2015 年全国追踪评估报告证实，传统 RTI 实施未能显著提升后进学生的阅读成绩，部分层级甚至出现负效应。根本原因在于：政策仅提供了抽象的分层筛选原则，而未为各层级配备具体可操作的循证课程材料与培训规程；一线教师在繁重日常教学负担下，面对抽象原则既无力研发配套工具，也极易在初次尝试受挫后退回传统无效惯性。研究与实践之间的"最后一公里"断裂，使 RTI 在规模化推广中转变为行政打勾而非真实学业改善。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, pp. 27–28)]]
+> **抽象框架无法转化为课堂效能** 美国联邦政府虽在 IDEA 2004 中确立了 [[Response to Intervention\|RTI]] 多层支持框架，但[[National Center for Education Evaluation and Regional Assistance\|国家教育评估与区域援助中心]]（NCEE）2015 年全国追踪评估报告证实，传统 RTI 实施未能显著提升后进学生的阅读成绩，部分层级甚至出现负效应。根本原因在于：政策仅提供了抽象的分层筛选原则，而未为各层级配备具体可操作的循证课程材料与培训规程；一线教师在繁重日常教学负担下，面对抽象原则既无力研发配套工具，也极易在初次尝试受挫后退回传统无效惯性。研究与实践之间的"最后一公里"断裂，使 RTI 在[[Scaling Up|规模化推广]]中转变为行政打勾而非真实学业改善。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, pp. 27–28)]]
 
 ---
 

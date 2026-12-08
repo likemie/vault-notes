@@ -17,13 +17,17 @@ related_concepts:
   - "[[Grand Challenges]]"
   - "[[Translational Research]]"
   - "[[Academic Freedom]]"
+  - "[[Brain Drain]]"
   - "[[Document]]"
   - "[[Normal School]]"
   - "[[Data Infrastructure]]"
   - "[[Grandes Ecoles]]"
   - "[[Generative Artificial Intelligence]]"
+  - "[[Sensus Communis]]"
   - "[[Industry Affiliate Program]]"
+  - "[[Learning Strategies]]"
   - "[[University-Industry Co-location]]"
+  - "[[Scaling Up]]"
   - "[[Paradigm]]"
   - "[[Technology Transfer]]"
   - "[[Valley of Death]]"
@@ -56,16 +60,16 @@ sources:
 part_of: "[[Argument_Hall(Ed.)_2025_Springer]]"
 status: draft
 created: 2026-05-28
-updated: 2026-12-06
+updated: 2026-12-08
 subtype: book-chapter
 publication_type: book
 title: "Argument_Narayan_Spohrer_2025_Metrics"
 argument_key: "Argument_Narayan_Spohrer_2025_Metrics"
 argument_display_title: "Metrics, incentives, rewards, and culture for impact"
 argument_kind: "book"
-argument_related_count: 37
-argument_related_level: 3
-argument_related_stars: "💎"
+argument_related_count: 41
+argument_related_level: 4
+argument_related_stars: "💎⭐"
 argument_related_color: "#ede9fe"
 book_title: "University-Industry Collaboration: Innovation at the Interface"
 year: 2025
@@ -131,7 +135,7 @@ citation_aliases:
 
 ### 前提一：产学合作的风险恰好说明了度量、激励、奖励和文化为何必要
 
-3. 产学合作的成功案例固然令人瞩目，但挑战同样真实。三个典型摩擦领域(pp.86–87)：知识产权（IP），企业希望保护商业机密，大学则需要发表以维持学术声誉，当一方要求发表审查权而另一方坚持[[Academic Freedom|学术自由]]时，协议谈判可能耗时数月乃至数年。人才争端，企业从大学招聘不仅是正常的毕业生流动，当企业大规模挖走顶尖教师时，就构成了"脑力流失"（brain-drain），损害大学的教学和研究能力。优先事项和关键人物的更迭，大学换了校长、企业换了研发副总裁，原来推动合作的人走了，合作就可能无人接续。
+3. 产学合作的成功案例固然令人瞩目，但挑战同样真实。三个典型摩擦领域(pp.86–87)：知识产权（IP），企业希望保护商业机密，大学则需要发表以维持学术声誉，当一方要求发表审查权而另一方坚持[[Academic Freedom|学术自由]]时，协议谈判可能耗时数月乃至数年。人才争端，企业从大学招聘不仅是正常的毕业生流动，当企业大规模挖走顶尖教师时，就构成了"[[Brain Drain|脑力流失]]"（brain-drain），损害大学的教学和研究能力。优先事项和关键人物的更迭，大学换了校长、企业换了研发副总裁，原来推动合作的人走了，合作就可能无人接续。
 
 4. 这些风险恰好说明了度量、激励、奖励和文化为何必须存在。每一类摩擦都对应一个管理功能：IP 争端对应的是"哪些成果算合作产出、怎么度量"的度量设计问题。人才争端对应的是"企业从大学获得人才的同时能给大学回报什么"的激励设计问题。关键人物更迭对应的是"合作关系能不能从个人信赖升级为制度信赖"的文化建设问题。没有这些机制，合作完全依赖个人关系和运气；有了它们，合作才可能一代一代地传承下去(p.86)。
 
@@ -197,7 +201,7 @@ citation_aliases:
 15. 中型项目（$250K–$1M/年）的特征是涉及一个科系的多位教授和研究生，目标是帮助企业实验室启动一个新研究领域并建立能力中心。Rensselaer-IBM 人工智能研究合作（[[Generative Artificial Intelligence|Artificial Intelligence]] Research Collaboration, AIRC）暨计算未来研究所（Future of Computing Institute, FOCI）是这一规模的代表性案例。
 
 > [!example] Rensselaer-IBM AIRC/FOCI（中型 · 能力中心建设）
-> 致力于推进 AI 科学并促进 AI 和机器学习在双方共同感兴趣的研究调查、创新和应用中的使用(p.92)。这类广泛合作的成功依赖于双方高层的承诺。AIRC 项目由一位 IBM 高管和伦斯勒理工学院（Rensselaer Polytechnic Institute, RPI）的研究副校长共同推动；技术议程由一位 IBM Fellow and RPI 的首席信息官联合监督；另设项目管理者负责推进日常运行和度量产出。这种三层治理结构（高管驱动 → 技术专家监督 → 项目经理执行）是中型项目区别于小型项目的关键特征：小型项目靠研究者个人关系运转，中型项目需要制度化的治理才能协调多位教授和研究生的产出。
+> 致力于推进 AI 科学并促进 AI 和机器学习在双方[[Sensus Communis|共同感]]兴趣的研究调查、创新和应用中的使用(p.92)。这类广泛合作的成功依赖于双方高层的承诺。AIRC 项目由一位 IBM 高管和伦斯勒理工学院（Rensselaer Polytechnic Institute, RPI）的研究副校长共同推动；技术议程由一位 IBM Fellow and RPI 的首席信息官联合监督；另设项目管理者负责推进日常运行和度量产出。这种三层治理结构（高管驱动 → 技术专家监督 → 项目经理执行）是中型项目区别于小型项目的关键特征：小型项目靠研究者个人关系运转，中型项目需要制度化的治理才能协调多位教授和研究生的产出。
 >
 > 合作产生了近 50 篇出版物。该项目的创新元素是 IBM 为一定数量的 RPI 学生提供实习保障，且实习在 IBM 全球多个实验室进行。"实习保障"是一个重要的制度设计信号。在小型项目中，招聘成功是理想的附带结果；在中型项目中，招聘承诺变成了正式的合作条款。这意味着企业不仅把合作视为研究投入，也将其视为人才招聘的战略投资。中型项目的核心度量因此包括出版物数量、建立能力中心所需的时间、以及研究生管道的规模和质量。
 
@@ -209,7 +213,7 @@ citation_aliases:
 > 伊利诺伊-IBM 发现加速器研究所（IBM-Illinois Discovery Accelerator Institute, IIDAI）于 2021 年秋季成立，最初设有四个研究推进方向：混合云与 AI、量子计算、材料发现、可持续性，每个方向旨在加速对复杂全球挑战的解决方案发现(p.93)。2023 年，研究所进入新阶段，将活动重新聚焦于开发一个开放式高性能计算平台以支持 AI 注入的应用。该平台将在基础设施层连接经典计算和量子计算，同时提供优化的 AI 模型训练和推理能力。这一平台战略有一个重要的组织后果：它为项目选择提供了筛选标准。每个与 AI 相关的项目都可以申请资助，但只有能够利用或贡献于这个开放计算平台的项目才被优先考虑。平台既是技术基础设施，也是项目组合的管理工具。IIDAI 的度量体系跨越了六 R 框架中的多个领域：联合出版物和研究生论文属于 Research and Readiness，外部实习和博士后派驻 IBM 属于 Recruiting，IBM 研究人员在大学授课和影响课程设置属于 Responsibility，联合申请外部资金则涉及 Revenue and Regions(pp.93–94)。
 
 > [!example] MIT-IBM Watson AI Lab（大型 · [[Industry Affiliate Program\|产业联盟]]型）
-> 该实验室成立于 2017 年，目前管理超过 80 个项目，重点是基于数据驱动的深度学习方法理解语言和视觉世界，以及使大规模 AI 系统更高效和鲁棒的技术(p.93)。实验室还开发面向医疗保健和各种决策应用的 AI 系统。2021 年，IBM 研究团队搬入 MIT 校园内 [[Kendall Square]] 的新办公室，与 MIT 师生同址办公(p.94)。这种物理共址（[[University-Industry Co-location\|co-location]]）旨在降低日常沟通的摩擦成本。该案例最显著的创新是其产业成员模式：Shell、Evonik、Wells Fargo、Boston Scientific、Nexplore、Woodside 等大企业作为成员加入，在顾问委员会中拥有席位，通过领域知识影响研究组合(pp.94–95)。成员企业的收益分三个层次：第一，可商用 IP 条款——与通常只能非商业使用的开源代码不同，该合作中开发的 IP 可用于构建专有技术以产生商业影响；第二，IBM 科学家为成员企业提供战略咨询和规模化路径建议；第三，成员企业可参加研讨会、教程和网络研讨会以发展内部 AI 技能。度量的核心是成员企业数量、成员企业对价值的反馈、以及 IP 被产业采纳的案例数，这些都是论文数之外的新维度。
+> 该实验室成立于 2017 年，目前管理超过 80 个项目，重点是基于数据驱动的深度[[Learning Strategies|学习方法]]理解语言和视觉世界，以及使大规模 AI 系统更高效和鲁棒的技术(p.93)。实验室还开发面向医疗保健和各种决策应用的 AI 系统。2021 年，IBM 研究团队搬入 MIT 校园内 [[Kendall Square]] 的新办公室，与 MIT 师生同址办公(p.94)。这种物理共址（[[University-Industry Co-location\|co-location]]）旨在降低日常沟通的摩擦成本。该案例最显著的创新是其产业成员模式：Shell、Evonik、Wells Fargo、Boston Scientific、Nexplore、Woodside 等大企业作为成员加入，在顾问委员会中拥有席位，通过领域知识影响研究组合(pp.94–95)。成员企业的收益分三个层次：第一，可商用 IP 条款——与通常只能非商业使用的开源代码不同，该合作中开发的 IP 可用于构建专有技术以产生商业影响；第二，IBM 科学家为成员企业提供战略咨询和[[Scaling Up|规模化]]路径建议；第三，成员企业可参加研讨会、教程和网络研讨会以发展内部 AI 技能。度量的核心是成员企业数量、成员企业对价值的反馈、以及 IP 被产业采纳的案例数，这些都是论文数之外的新维度。
 
 > [!example] [[Albany NanoTech Complex|Albany NanoTech]] / NY [[CREATES Project\|CREATES]]（大型 · 国家战略型）
 > 这是 IBM、纽约州政府与多所学术机构之间持续超过 20 年的半导体研发合作伙伴关系(pp.94–95)。该设施由纽约研究、经济促进、技术、工程与科学中心（Center for Research, Economic Advancement, Technology, Engineering and Science, NY CREATES）拥有和运营，是美国最大和最先进的非营利半导体研发设施之一。自成立以来，Albany NanoTech 园区的资本投资已超过 \$150 亿，NY CREATES 的年度运营预算约 \$3 亿且仍在增长(p.95)。园区企业合作伙伴包括 GlobalFoundries、Samsung、Applied Materials、Tokyo Electron、ASML and Lam Research，形成了完整的半导体制造生态。最新的技术突破是纳米片（nanosheet），铺平了通向 2 纳米节点的道路。该合作还包含大量的劳动力培训维度，纽约州政府的重大投资正是出于这一考量。除了学术出版物和专利之外，州政府更看重半导体产业在纽约州创造的就业机会和技术人才储备。度量的重点因利益相关方而异：对企业，看先进制程的研发进展；对州政府，看就业和经济带动效应；对大学，看研究机会和学生就业。这种多利益相关方、多度量维度的复杂性，正是大型项目区别于中型项目的根本特征。

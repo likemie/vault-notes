@@ -9,7 +9,7 @@ aliases:
 summary: "Freeman 与 Lundvall 等人发展的理论框架，将创新理解为多行动者在特定制度环境下通过网络与市场互动进行的集体学习活动；主张创新绩效取决于行动者能力、网络连接密度与制度规则适配性，推动公共政策从弥补市场失灵转向修复系统失灵。"
 type: theory
 theory_field: "university-industry-collaboration"
-theory_related_count: 93
+theory_related_count: 95
 theory_related_level: 9
 theory_related_stars: "💎💎💎"
 theory_related_color: "#fef3c7"
@@ -54,7 +54,9 @@ related_concepts:
   - "[[Document]]"
   - "[[Research Translation]]"
   - "[[Industrial District]]"
+  - "[[Horizontal Coordination]]"
   - "[[Open-Mindedness]]"
+  - "[[Scaling Up]]"
   - "[[General Purpose Technology]]"
   - "[[Lean Production]]"
   - "[[Emergence]]"
@@ -121,7 +123,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-27
-updated: 2026-11-15
+updated: 2026-12-08
 ---
 
 ---
@@ -190,7 +192,7 @@ updated: 2026-11-15
 > 欠发达地区即使全额引进跨国高科技企业研发专利，若本地企业缺乏具备研发经验的技术骨干（缺乏吸收能力），相关专利将长期闲置；而具备深厚工程技艺积累的成熟[[Industrial District|工业区]]（如德国巴伐利亚或中国长三角），即使仅获得初步构想，也能迅速通过本地工匠与工程师网络完成工程化落地。
 
 > [!theory-proposition] 命题三｜公共政策的重心必须从弥补“[[Market Failure|市场失灵]]”转向识别并修复多维度的“系统失灵”
-> 新古典政策[[Paradigm|范式]]将政府职能局限于通过基础科研资助和税收补贴来弥补私营部门对公共品投资不足的“市场失灵”。创新系统理论指出，创新受阻往往根源于系统内部的结构性断裂，研发资金规模难以单独保障创新绩效。政府的核心使命是采取跨部门协同手段（涵盖科技、产业、教育与金融政策），诊断并修复网络链接、制度规则、[[Path Dependence|技术锁定]]及吸收能力层面的“系统失灵”。[[Argument_Ulrichsen_2025_UIR_Evolution|(Ulrichsen, 2025, pp. 30–31)]]; [[Argument_Freeman_1995_CJE|(Freeman, 1995, pp. 8–12)]]
+> 新古典政策[[Paradigm|范式]]将政府职能局限于通过基础科研资助和税收补贴来弥补私营部门对公共品投资不足的“市场失灵”。创新系统理论指出，创新受阻往往根源于系统内部的结构性断裂，研发资金规模难以单独保障创新绩效。政府的核心使命是采取[[Horizontal Coordination|跨部门协同]]手段（涵盖科技、产业、教育与金融政策），诊断并修复网络链接、制度规则、[[Path Dependence|技术锁定]]及吸收能力层面的“系统失灵”。[[Argument_Ulrichsen_2025_UIR_Evolution|(Ulrichsen, 2025, pp. 30–31)]]; [[Argument_Freeman_1995_CJE|(Freeman, 1995, pp. 8–12)]]
 
 > [!example|notitle]
 > 某区域政府若仅通过科研基金向大学实验室注入研发经费，而忽视产学之间缺乏中介技术经纪人（网络失灵）、传统高耗能产业占据政策资源拒绝接纳新技术（锁定失灵）、以及本地中小企业无力招募硕博研发人才（能力失灵），那么高额科技投资将难以转化为现实生产力。
@@ -202,7 +204,7 @@ updated: 2026-11-15
 > 在挪威斯塔万格石油工业转型中，地方技术学院立足针对性职业与工程培训课程、为本地老旧造船厂提供技术改装咨询，并作为产业协调中介促成外国石油巨头与本地供应商对接，催化了整个北海油气产业集群的崛起。
 
 > [!theory-proposition] 命题五｜公共先导采购与[[Open-Mindedness|开放性]]规制在产业萌芽期具有最大系统催化效应，系统成熟后呈现逆向技术溢出
-> 创新系统的公共政策干预效能高度受制于产业生命周期与规制设计。在颠覆性技术初生期，公共部门（如国防采购）通过承担早期高昂试错成本、提供规模化学习订单以及推行“第二货源”（[[Second-Sourcing]]）强制技术解密与开放公共协议，能打破传统寡头技术垄断，培育去中心化、高度动态的新创企业竞争网络；但当民用商业市场规模反超且技术规范分化后，公共部门对系统[[Technological Trajectories|技术轨迹]]的塑造力规律性递减，创新系统内部的知识流动演变为由商业民用向公共部门的“逆向技术溢出”（Reverse Spillovers），此时强推专用封闭规格反将导致系统失灵。[[Argument_Fabrizio_Mowery_2005_REI|(Fabrizio & Mowery, 2005, pp. 30–34, 38, 41)]]
+> 创新系统的公共政策干预效能高度受制于产业生命周期与规制设计。在颠覆性技术初生期，公共部门（如国防采购）通过承担早期高昂试错成本、提供[[Scaling Up|规模化]]学习订单以及推行“第二货源”（[[Second-Sourcing]]）强制技术解密与开放公共协议，能打破传统寡头技术垄断，培育去中心化、高度动态的新创企业竞争网络；但当民用商业市场规模反超且技术规范分化后，公共部门对系统[[Technological Trajectories|技术轨迹]]的塑造力规律性递减，创新系统内部的知识流动演变为由商业民用向公共部门的“逆向技术溢出”（Reverse Spillovers），此时强推专用封闭规格反将导致系统失灵。[[Argument_Fabrizio_Mowery_2005_REI|(Fabrizio & Mowery, 2005, pp. 30–34, 38, 41)]]
 
 > [!example|notitle]
 > 美国战后半导体与互联网的崛起印证了这一规律：冷战早期军方采购德州仪器芯片并强制推行第二货源授权，加上 [[DARPA]] 将 TCP/IP 协议置于公共领域，催生了硅谷繁荣；而 1980 年代国防部试图耗资 9 亿美元推行超高速集成电路（VHSIC）和强推 Ada 编程语言时，由于商业微电子与民用软件生态已高度成熟，军用专用计划全面受挫，军工系统转而深度依赖商业采购。

@@ -12,7 +12,7 @@ subtype: program
 region: us
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 15
+fact_related_count: 16
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Evidence-Based Education]]"
   - "[[Document]]"
   - "[[Self-Efficacy]]"
+  - "[[Scaling Up]]"
   - "[[Fade-out Effect]]"
   - "[[Academic Achievement]]"
   - "[[Educational Evidence Clearinghouses]]"
@@ -51,7 +52,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-05
-updated: 2026-10-30
+updated: 2026-12-08
 ---
 
 ---
@@ -79,7 +80,7 @@ updated: 2026-10-30
 > | **改良版 EQOP 底线评级** | 归入主干方案推荐 | 未独立审查 EQOP | **Promising（有望）**<br>(基于 Curtis 2015 报告认证) | **Insufficient Evidence**<br>(未找到已发表期刊文献·不推荐) |
 > | **核心证据池与文献采纳** | 依赖 2 项声称在单一试点显示毕业正效应的多中心 [[Randomised Controlled Trials\|RCT]]（未公开篇目） | 审查 2 项研究；仅 Schirm et al. (2006) 达标（有保留），但效果不显著 | 原始 QOP 判定无合格研究；EQOP 采纳 1 项 Child Trends 技术报告 | 检索截至 2019 年初因缺乏同行评审期刊文献直接否决 |
 > | **文献可得性规则门槛** | 宽容采纳内部评估报告 | 严格因果审查，采纳达标政府评估报告 | **允许采纳未发表评估报告**（但核查研究严谨性） | **刚性排斥灰色文献**（仅限同行评审期刊发表文章） |
-> | **规模化复制效应审视** | 聚焦早期小规模试点高效应 | 聚焦全国 7 城市大规模集群 RCT（揭示[[Fade-out Effect\|效应衰减]]） | 关注最新单中心评估结果 | 关注学术期刊公开出版物 |
+> | **[[Scaling Up\|规模化]]复制效应审视** | 聚焦早期小规模试点高效应 | 聚焦全国 7 城市大规模集群 RCT（揭示[[Fade-out Effect\|效应衰减]]） | 关注最新单中心评估结果 | 关注学术期刊公开出版物 |
 
 ---
 

@@ -34,6 +34,7 @@ related_concepts:
   - "[[Disciplinary Institutionalization]]"
   - "[[Epistemic Infrastructure]]"
   - "[[Knowledge Mediation]]"
+  - "[[Scaling Up]]"
   - "[[Learning Economy]]"
   - "[[Learning by Doing]]"
   - "[[Open-Mindedness]]"
@@ -72,14 +73,14 @@ sources:
 part_of:
 status: draft
 created: 2026-10-05
-updated: 2026-12-07
+updated: 2026-12-08
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Fabrizio_Mowery_2005_REI"
 argument_key: "Argument_Fabrizio_Mowery_2005_REI"
 argument_display_title: "Defense-related R&D and the growth of the postwar information technology industrial complex in the United States"
 argument_kind: "journal-article"
-argument_related_count: 37
+argument_related_count: 38
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#dbeafe"
@@ -174,7 +175,7 @@ issuing_organization: ""
 > [!theory-position] 国防研发资助对大学科研基础设施的制度塑造
 > 联邦对大学基础与应用研究的持续注资，不仅推动了高校前沿科学理论与工程原型的产出，更在客观上将斯坦福大学和麻省理工学院等顶尖学府塑造成连接政府、军方与产业界的[[Knowledge Mediation|知识中介]]，源源不断地为全美新兴信息产业培养出大批高素质的青年科学家与工程技术专家。
 
-> [!sub-claim] 2. 公共资金通过科学知识供给、早期产品溢出与规模化采购学习向民用经济渗透
+> [!sub-claim] 2. 公共资金通过科学知识供给、早期产品溢出与[[Scaling Up|规模化]]采购学习向民用经济渗透
 
 国防公共投资并非直接以商业化为导向，而是通过独特的制度中介机制向民用经济外溢。
 

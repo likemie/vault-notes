@@ -13,7 +13,7 @@ subtype: program
 region: "us"
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 15
+fact_related_count: 18
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -21,9 +21,12 @@ period: "1992–至今"
 initiator_organization: "National Science Foundation"
 related_concepts:
   - "[[Apprenticeship]]"
+  - "[[Reciprocal Teaching]]"
   - "[[Research Universities]]"
+  - "[[Scaling Up]]"
   - "[[Computer Simulation]]"
   - "[[Total War]]"
+  - "[[Horizontal Coordination]]"
   - "[[Inclusive Education]]"
   - "[[Scientific Literacy]]"
   - "[[Engineering Education]]"
@@ -42,7 +45,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-10
-updated: 2026-10-26
+updated: 2026-12-08
 ---
 
 ---
@@ -64,7 +67,7 @@ updated: 2026-10-26
 > [!policy-design] 方案设计
 > - **项目目标** 建设敏捷响应半导体制造前沿工艺变革的现代职业技术教育生态，建立全国性课程共享库与技师专业胜任力标准。
 > - **覆盖对象** 社区学院副学士学位在读生、寻求转岗的产业工人、退役军人以及中学科学技术教育师资。
-> - **干预措施** 资助建设校企共享的实训洁净室与“无晶圆”数字化交互教学课件；推行“培训师资（Train the Trainer）”国家级研讨班；推行模块化可堆叠微证书与带薪实操[[Apprenticeship|学徒制]]。[[Argument_NSTC_2024_MicroelectronicsResearch|(NSTC, 2024, pp. 32–33)]]
+> - **干预措施** 资助建设校企共享的实训洁净室与“无晶圆”数字化[[Reciprocal Teaching|交互教学]]课件；推行“培训师资（Train the Trainer）”国家级研讨班；推行模块化可堆叠微证书与带薪实操[[Apprenticeship|学徒制]]。[[Argument_NSTC_2024_MicroelectronicsResearch|(NSTC, 2024, pp. 32–33)]]
 > - **实施控制** 实行校企联合立项审查，要求所有获资助项目必须设立由工业界技术专家组成的咨询委员会，定期评估教学大纲与产线实际需求的匹配度。
 
 > [!citation-card] 社区学院与技术工人培养在微电子战略中的核心地位
@@ -77,7 +80,7 @@ updated: 2026-10-26
 > [!dev-timeline] 项目推进历程
 > - **1992–2000 — 立法奠基与体系搭建期** 国会法案生效，[[National Science Foundation|NSF]] 首次打破只资助[[Research Universities|研究型大学]]的传统惯例，向社区学院开辟专项资助渠道，确立了先进制造、电子与生物技术三大优先资助领域。
 > - **2001–2020 — 纳米与微电子专项中心扩展期** 资助成立宾夕法尼亚州立大学纳米技术教育中心（CNEU）等国家级标杆中心，开发微电子与纳米制造证书（MNCP）课程，在全美数十所社区学院铺开洁净室短期密集实训。
-> - **2021–至今 — [[CHIPS and Science Act|芯片法案]]驱动的规模化跃升期** 紧密衔接《芯片与科学法案》对本土晶圆制造扩产的劳动力需求，白宫《[[National Strategy on Microelectronics Research|国家微电子研究战略]]》明确将 ATE 计划作为全美微电子技术工人培养的核心抓手，大力推行数字化[[Computer Simulation|虚拟仿真]]教学与跨区域学分互认。[[Argument_NSTC_2024_MicroelectronicsResearch|(NSTC, 2024, pp. 31–33, 35)]]
+> - **2021–至今 — [[CHIPS and Science Act|芯片法案]]驱动的[[Scaling Up|规模化]]跃升期** 紧密衔接《芯片与科学法案》对本土晶圆制造扩产的劳动力需求，白宫《[[National Strategy on Microelectronics Research|国家微电子研究战略]]》明确将 ATE 计划作为全美微电子技术工人培养的核心抓手，大力推行数字化[[Computer Simulation|虚拟仿真]]教学与跨区域学分互认。[[Argument_NSTC_2024_MicroelectronicsResearch|(NSTC, 2024, pp. 31–33, 35)]]
 
 ---
 
@@ -89,7 +92,7 @@ updated: 2026-10-26
 
 > [!pathways] 实施路径与管理
 > - **纵向传导与支持** 建立从国家级资源中心（National Centers）向区域中心（Regional Centers）再到地方教学项目的金字塔式教学资源扩散流水线。
-> - **横向跨部门协同** 与美国劳工部（DOL）[[Apprenticeship|注册学徒制]]体系无缝对接，使学生获得的微证书能够直接折算为行业认可的职业等级资质。
+> - **横向[[Horizontal Coordination|跨部门协同]]** 与美国劳工部（DOL）[[Apprenticeship|注册学徒制]]体系无缝对接，使学生获得的微证书能够直接折算为行业认可的职业等级资质。
 > - **动态反馈与调整** 针对先进制程晶圆厂对极端洁净度与自动化派工软件的高阶要求，动态引入“无晶圆”数字化仿真与虚拟现实（VR）机台运维课程。[[Argument_NSTC_2024_MicroelectronicsResearch|(NSTC, 2024, p. 32)]]
 
 ---

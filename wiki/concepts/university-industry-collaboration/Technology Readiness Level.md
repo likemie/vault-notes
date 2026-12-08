@@ -10,7 +10,7 @@ aliases:
 summary: "由美国国家航空航天局（NASA）于 1970 年代创设并在全球科技与产业政策中广泛应用的 9 级技术成熟度标准化评估架构（从 TRL 1 基础原理观察到 TRL 9 真实环境运行验证）。在国家微电子战略中，TRL 4–7 构成大学实验室与规模化量产之间的核心中试断层；通过全要素中试平台、共享设计赋能网关（DEG）与洁净室跨界共置，能够有效桥接早期科学突破向工业级成熟度的演进并实现双向反馈。"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 43
+related_count: 45
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -34,9 +34,11 @@ related_concepts:
   - "[[Pilot Scale Platform]]"
   - "[[Corporate Venture Capital]]"
   - "[[Patient Capital]]"
+  - "[[Scaling Up]]"
   - "[[Research Universities]]"
   - "[[University-Industry Co-location]]"
   - "[[Innovation Hub]]"
+  - "[[De-risking]]"
   - "[[Paradigm]]"
   - "[[Innovation Ecosystem]]"
   - "[[Cost of Ownership]]"
@@ -74,7 +76,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-29
-updated: 2026-11-03
+updated: 2026-12-08
 ---
 
 ---
@@ -113,7 +115,7 @@ updated: 2026-11-03
 > | **TRL 5** | 组件在相关模拟环境中验证 | 原型在接近真实的模拟工业/任务环境下开展[[Reliability\|可靠性]]测试 | [[Pilot Scale Platform\|中试验证平台]]、国家实验室共享设施 | SBIR Phase II、大学-企业联合研发中心 |
 > | **TRL 6** | 系统/子系统模型在相关环境中演示 | 制造工程级样机并在模拟或受控真实工况下完成全功能演示 | 300mm 晶圆中试线、中试基地、示范工程 | [[Corporate Venture Capital\|企业风险投资]]（CVC）、国家重大中试专项（NSTC） |
 > | **TRL 7** | 系统原型在实际运行环境中演示 | 在真实工业生产线或任务环境中完成全尺寸原型测试 | 工业级中试厂房、领先用户实地试用 | 首台套示范采购、政策性[[Patient Capital\|耐心资本]]、产业战略投资 |
-> | **TRL 8** | 实际系统完成并通过测试与认证 | 最终定型设计完成，通过所有工程制造、安全性与行业标准认证 | 工业规模化产线、企业量产工厂 | 商业成长期股权投资、商业银行信贷 |
+> | **TRL 8** | 实际系统完成并通过测试与认证 | 最终定型设计完成，通过所有工程制造、安全性与行业标准认证 | 工业[[Scaling Up\|规模化]]产线、企业量产工厂 | 商业成长期股权投资、商业银行信贷 |
 > | **TRL 9** | 实际系统通过成功的任务运行检验 | 产品实现满负荷商业量产，系统在全生命周期内稳定服役 | 全球市场商业流通、国家国防在役列装 | 商业销售收入、公开资本市场（IPO） |
 
 > [!feature] 核心运行特征
@@ -150,7 +152,7 @@ updated: 2026-11-03
 ---
 
 > [!concept-proposition] 命题三｜概念验证计划与非稀释性资助为 TRL 3–5 早期跨越提供减震缓冲
-> **概念验证资助、技术去风险与非稀释性资本** 探讨高校如何通过小额非稀释性公共资金支持，帮助初创团队在不被过早稀释股权的前提下提升 TRL 等级。
+> **概念验证资助、技术[[De-risking|去风险]]与非稀释性资本** 探讨高校如何通过小额非稀释性公共资金支持，帮助初创团队在不被过早稀释股权的前提下提升 TRL 等级。
 
 > [!claim] [[Argument_Gilison_Wilson_2025_UniversityStartups|Gilison and Wilson (2025, pp. 148–149)]]
 > **概念验证基金有效降低早期 TRL 爬升阻力** 面对 TRL 3–5 阶段企业试点缺位的死结，大学设立的[[Proof of Concept Programs|概念验证项目]]（Proof of Concept Programs）与联邦非稀释性资助（如 [[SBIR and STTR Programs|SBIR]]/STTR Phase I）为初创团队提供了关键的“去风险”（De-risking）缓冲资金。通过资助 5–20 万美元完成实验室原型的可重复性测试与初步工程化参数测定，初创企业得以在不丧失核心股权的前提下将技术推进至 TRL 5，从而显著增强吸引外部 [[Corporate Venture Capital|CVC]] 和产业战略投资者的议价能力。

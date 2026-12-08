@@ -7,7 +7,7 @@ aliases:
 summary: "由教师主动主导、以明确目标说明、分步示范、有指导练习、理解检查与即时反馈为核心的高结构化教学模式，在程序性知识与基础技能教学中成效显著，但在高阶思维培养中需与情境探究结合以避免教育副作用"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 104
+related_count: 105
 related_level: 10
 related_stars: "💎💎💎⭐"
 related_color: "#ddd6fe"
@@ -71,6 +71,7 @@ related_concepts:
   - "[[Heterogeneity]]"
   - "[[Variable]]"
   - "[[Evidence Standards]]"
+  - "[[Scaling Up]]"
   - "[[Interaction Effect]]"
   - "[[Document]]"
   - "[[Infusion Approach]]"
@@ -132,7 +133,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-04
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
@@ -356,7 +357,7 @@ updated: 2026-12-07
 > |---|---|---|---|---|---|---|
 > | [[Argument_Zhao_2017_JEC\|Zhao (2017, p. 7)]] | 美国联邦 Project Follow Through（史上最大规模教育实验，涵盖数万名弱势儿童） | 大规模准实验长期追踪对比（20余种教学模式） | 基础技能、认知理解与自尊情感 | 脚本化直接教学（DI）在基础学业技能上显著夺冠，但在自主探索与情感维度未显优势 | 跨学区一致显著 | 奠定了直接教学在基础技能补救教学中的历史标杆地位 |
 > | [[Argument_Zhao_2017_JEC\|Zhao (2017, p. 8)]] | 可见学习综合实证数据库（涵盖数百项元分析） | [[Meta-meta-analysis\|二阶元分析]]汇总 | 直接教学对综合[[Academic Achievement\|学业成就]]的影响 | $d = 0.59$（排名前列） | 远超发展铰接点 $d = 0.40$ | 主要反映标准化知识与常规学科考试成绩，未能测查创造力与非认知副作用 |
-> | [[Argument_Slavin_2019_EducPsychol\|Slavin (2019)]] | 美国全面学校改革计划（Comprehensive School Reform, CSR）及 [[Every Student Succeeds Act\|ESSA]] 项目库 | 联邦政策实证审查 | 达到联邦法定强/中[[Evidence Standards\|证据标准]]的全校与学科方案 | Direct Instruction 作为全美少数经受住长期实验检验的 [[Top Institute for Evidence-Based Education Research\|TIER]] 1 全班核心方案之一 | 经受住多轮独立审查 | 证实其在全美规模化推广中的因果有效性 |
+> | [[Argument_Slavin_2019_EducPsychol\|Slavin (2019)]] | 美国全面学校改革计划（Comprehensive School Reform, CSR）及 [[Every Student Succeeds Act\|ESSA]] 项目库 | 联邦政策实证审查 | 达到联邦法定强/中[[Evidence Standards\|证据标准]]的全校与学科方案 | Direct Instruction 作为全美少数经受住长期实验检验的 [[Top Institute for Evidence-Based Education Research\|TIER]] 1 全班核心方案之一 | 经受住多轮独立审查 | 证实其在全美[[Scaling Up\|规模化推广]]中的因果有效性 |
 > | [[Argument_DeJong_2023_ERR\|De Jong et al. (2023, pp. 5–6)]]<br>（引述 PISA 2015 / Chen et al., 2017; Oliver et al., 2021） | [[PISA\|国际学生评估项目]]（PISA）2015 跨国大规模数据（数十万学生） | 多层非线性多项式回归分析 | 教师直接指导与学生探究对科学成绩的[[Interaction Effect\|交互作用]] | 教师直接指导与探究活动呈显著倒 U 型交互增益；单一孤立的超高强度直接讲授呈现收益递减甚至负向关联 | 跨国分析高度一致 | 证明直接教学的最优效能取决于其与探究实践的动态结合（Sweet Spot） |
 > | [[Argument_Wecker_2016_ZfE\|Wecker et al. (2016, pp. 29–30)]]<br>（审计 Haas, 2005 与 Hattie 数据库） | Haas (2005) 直接教学元分析（19 个效应量，$\text{SD} = 0.59$） | 统计审计与[[Inverse-Variance Weighting\|逆方差加权]]复核 | 二级元分析[[Standard Error\|标准误]]计算与权重分配 | Hattie 伪造标准误 $\text{SE} = 0.135$（$W = 54.9$），真实标准误 $\text{SE} = 0.092$（$W = 118.1$） | 权重被削减 53.5% | 揭示 Hattie 数据处理错误导致直接教学大样本高精度研究在总库中的权重被严重压低 |
 > | [[Argument_Pant_2014_VisibleEvidence\|Pant (2014, pp. 143–144)]]<br>（复核 Hattie, 2009 与 Borman et al., 2003） | Hattie (2009, p. 205) 直接教学 4 项元分析（304 项研究、597 个效应量、42,618 人） | 按原始研究数加权复算 | 二阶效应量加权敏感性与样本背景 | 无加权均值为 $d = 0.59$（第 26 位，SE = 0.096）；最大元分析 Borman et al. (2003) 含 232 项研究而效应量最低（$d = 0.21$）；按原始研究数加权后降至 $d = 0.39$ | 跌出 $d = 0.40$ 期望效应区 | 最大元分析底层研究多采自高比例社会弱势学生学校，揭示无加权二阶均值支撑“激活者”模型的敏感性 |

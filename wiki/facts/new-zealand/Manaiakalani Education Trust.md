@@ -9,7 +9,7 @@ subtype: organization
 region: new-zealand
 fact_region: "new-zealand"
 fact_kind: "organization"
-fact_related_count: 22
+fact_related_count: 23
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dcfce7"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Exogenous Privatisation]]"
   - "[[Socioeconomic Status]]"
   - "[[Venture Philanthropy]]"
+  - "[[Scaling Up]]"
   - "[[Policy Network]]"
   - "[[One-on-one Laptops]]"
   - "[[Homework]]"
@@ -56,7 +57,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-04
-updated: 2026-11-19
+updated: 2026-12-08
 ---
 
 ---
@@ -89,7 +90,7 @@ updated: 2026-11-19
 >
 > - **2015 年至今** **[[Venture Philanthropy|风险慈善]]赋能与全国网络化扩张**
 >
->   依托大型风险慈善基金的战略注资与跨国科技巨头的硬件赞助，走出奥克兰单一社区，启动全国规模化输出工程。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, pp. 27, 56, 108)]]
+>   依托大型风险慈善基金的战略注资与跨国科技巨头的硬件赞助，走出奥克兰单一社区，启动全国[[Scaling Up|规模化]]输出工程。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, pp. 27, 56, 108)]]
 >
 >   - **2015 年** 获得新西兰最大风险慈善基金[[NEXT Foundation|内克斯特基金会]]（NEXT Foundation）战略级数百万资助，正式启动全国外展项目（Manaiakalani Outreach）；同年引入跨国消费电子企业三星电子（Samsung Electronics）的商业赞助。
 >   - **2016 年** 获得由商业化教育咨询公司派生的[[Cognition Education|认知教育信托]]（Cognition Education Trust）资助，合作开展教师专业学习与发展规程研发。

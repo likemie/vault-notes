@@ -8,7 +8,7 @@ aliases:
 summary: "欧洲联盟外交与安全政策高级代表何塞普·博雷利（Josep Borrell）提出的地缘战略诊断概念，指冷战后欧洲多国长期依靠美国安全保护伞搭便车、大幅削减军费预算所导致的多国零碎采办、规模萎缩且缺乏独立实战防御能力的军队形态与产业生态。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 13
+related_count: 14
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -21,6 +21,7 @@ tags:
 related_concepts:
   - "[[Geopolitics]]"
   - "[[Strategic Autonomy]]"
+  - "[[Scaling Up]]"
   - "[[Hard Power]]"
   - "[[Technological Republic]]"
   - "[[AI Deterrence]]"
@@ -39,7 +40,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-08
-updated: 2026-11-03
+updated: 2026-12-08
 ---
 
 ---
@@ -74,7 +75,7 @@ updated: 2026-11-03
 > |:---|:---|:---|
 > | **兵力与建制规模** | 门类齐全但员额高度微缩，缺乏大规模高强度持续消耗战能力。 | 维持充沛的常备军员额、梯次预备役与高韧性后勤动员网络。 |
 > | **弹药与战备库存** | 库存仅能支撑数天至数周的高烈度交战，深度依赖外部紧急补给。 | 维持数月至数年战略物资储备与分布式弹药产能储备。 |
-> | **防务采办与产业** | 近三十国碎片化分散采购，培育出高成本、小批量的盆景产业。 | 统一技术标准、规模化集中采购，依托本国先进工程制造业生态。 |
+> | **防务采办与产业** | 近三十国碎片化分散采购，培育出高成本、小批量的盆景产业。 | 统一技术标准、[[Scaling Up\|规模化]]集中采购，依托本国先进工程制造业生态。 |
 > | **战略安全依赖** | 长期依赖美国情报、战略空运、防空反导与核保护伞安全搭便车。 | 具备独立全维度的战役侦察、战略打击与远程力量投送能力。 |
 
 ---

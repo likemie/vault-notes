@@ -11,7 +11,7 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 18
+fact_related_count: 19
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Research Universities]]"
   - "[[Valley of Death]]"
   - "[[Broad Agency Announcement]]"
+  - "[[Scaling Up]]"
   - "[[Market Failure]]"
   - "[[Industrial Commons]]"
   - "[[Strategic Autonomy]]"
@@ -54,7 +55,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-07
-updated: 2026-11-13
+updated: 2026-12-08
 ---
 
 ---
@@ -92,7 +93,7 @@ updated: 2026-11-13
 ---
 
 > [!finding-cards] 标志性技术攻关专项
-> - **先进电网与电池储能（IONICS & GRIDS）** 研发全固态锂电池、液流电池与超长时铁空气电池，将规模化储能系统的循环寿命与安全裕度提升一个数量级。
+> - **先进电网与电池储能（IONICS & GRIDS）** 研发全固态锂电池、液流电池与超长时铁空气电池，将[[Scaling Up|规模化]]储能系统的循环寿命与安全裕度提升一个数量级。
 > - **深层地热与极端环境钻探（OPEN & GEODRILL）** 攻克在数千米高温高压硬岩环境下低成本毫米波与等离子体非接触式破岩技术。
 > - **先进核裂变与模块化反应堆（MEITNER & GEMINA）** 运用数字孪生与先进传感器，大幅压减先进微型反应堆的现场运维人员与安全合规成本。
 > - **高效农业与生物固碳（ROOTS & MARINER）** 利用深根系作物育种与海洋大型藻类养殖实现万亿吨级生态碳封存。

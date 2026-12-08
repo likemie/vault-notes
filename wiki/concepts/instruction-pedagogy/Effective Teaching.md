@@ -5,7 +5,7 @@ aliases:
 summary: "综合性教学质量概念，关注教师如何通过明确领导、清晰目标、反馈、学习导向气氛和适配学生前提来促进学习；亦在批判视角下聚焦技术清单与管理监视同关系型学习共同体建构之间的深刻张力。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 125
+related_count: 127
 related_level: 12
 related_stars: "💎💎💎💎"
 related_color: "#ddd6fe"
@@ -80,6 +80,7 @@ related_concepts:
   - "[[Subject Didactics]]"
   - "[[Evidence Standards]]"
   - "[[Ontology]]"
+  - "[[Scaling Up]]"
   - "[[Working Memory]]"
   - "[[Determinism]]"
   - "[[School Leadership]]"
@@ -90,6 +91,7 @@ related_concepts:
   - "[[Constructivist Paradigm]]"
   - "[[Central Question]]"
   - "[[Class Size]]"
+  - "[[Implementation Science]]"
 related_theories:
   - "[[Three Basic Dimensions of Teaching Quality]]"
   - "[[Stability vs. Variability Dilemma]]"
@@ -148,7 +150,7 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-05-05'
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
@@ -305,7 +307,7 @@ updated: 2026-12-07
 > > 探讨提升教育质量究竟应当依赖培训教师掌握通用教学原则，还是向学校提供经过实验验证的具体课程产品。
 > >
 > > - **原则派（Hattie, Meyer）** 强调教师是专业反思者，只要掌握目标、反馈与激活等通用原则，便能根据学情自主生成有效教学。
-> > - **方案派（Slavin）** 指出教师日常备课精力有限，要求教师自行转化抽象原则是不切实际的幻想，只有经验证的具体方案才能实现规模化托底。[[Argument_Slavin_2019_EducPsychol|(Slavin, 2019, pp. 22–23)]]
+> > - **方案派（Slavin）** 指出教师日常备课精力有限，要求教师自行转化抽象原则是不切实际的幻想，只有经验证的具体方案才能实现[[Scaling Up|规模化]]托底。[[Argument_Slavin_2019_EducPsychol|(Slavin, 2019, pp. 22–23)]]
 >
 > > [!axis] 教师显性控制（Direct Leadership） vs 学生自主探究（Constructivism）
 > > 争论有效课堂应当以教师清晰讲授主导为主，还是以学生自组织探究为主。
@@ -449,7 +451,7 @@ updated: 2026-12-07
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Laursen_2015_Paideia|Laursen (2015)]] — 比较 Hattie、Meyer 与 Helmke 国际综合与丹麦 SFI 报告，系统论证有效教学核心质量的普适性及其受学生社会背景的调节。
-> - [[Argument_Slavin_2019_EducPsychol|Slavin (2019)]] — 从循证改革与实施科学视角，批判抽象有效教学原则的实践困境，论证具体结构化方案对课堂质量提升的决定性支撑。
+> - [[Argument_Slavin_2019_EducPsychol|Slavin (2019)]] — 从循证改革与[[Implementation Science|实施科学]]视角，批判抽象有效教学原则的实践困境，论证具体结构化方案对课堂质量提升的决定性支撑。
 > - [[Argument_Terhart_2011_JCS|Terhart (2011)]] — 从德语教学论视角审视有效教学[[Meta-meta-analysis|二阶元分析]]，量化激活者（$d = 0.60$）与促进者（$d = 0.17$）实证分化，批判其抽空学科实质内容与[[Bildung|精神教化]]维度的形式化弊端（pp. 425–438）。
 > - [[Argument_Terhart_2014_HolyGrail|Terhart (2014)]] — 评析可见的学习对德语区优质教学规范传统的冲击与重构，界定教师效应的胜任力机制与方差边界。
 > - [[Argument_Koller_2014_WhatWorks|Köller (2014)]] — 结合德语区实证教育研究审读可见学习，将高成效教学策略系统统整于教学质量三大基准维度（班级管理、认知激活、建设性支持），提出以学生为中心的循证教学改进规程（pp. 35–36）。

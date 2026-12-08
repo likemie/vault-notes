@@ -8,7 +8,7 @@ aliases:
 summary: "指科学家在实验研究中用作后续探索输入的实体材料、生物样本、试剂与分析程序。在科学知识产权与创新政策中，科研工具兼具基础科学输入与潜在商业资产双重属性；其专利排他许可与实物获取限制容易引发反公地悲剧并阻滞累积性科学发现。"
 type: concept
 domain: "science-policy"
-related_count: 17
+related_count: 18
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -21,6 +21,7 @@ related_concepts:
   - "[[Material Transfer Agreement]]"
   - "[[Reach-Through Rights]]"
   - "[[Technology Transfer]]"
+  - "[[Scaling Up]]"
   - "[[Variable]]"
   - "[[Operationalization]]"
   - "[[Patent Citation]]"
@@ -43,7 +44,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-04
-updated: 2026-11-11
+updated: 2026-12-08
 ---
 
 ---
@@ -120,7 +121,7 @@ updated: 2026-11-11
 > > [!axis] 科研工具产权化效能：[[Technology Transfer|技术转移]]激励 vs [[Tragedy of the Anticommons|反公地悲剧]]阻碍
 > > 围绕大学对科研工具申请专利并进行商业许可究竟是促进了产业应用还是抑制了后续科学探索的争鸣。
 > >
-> > - **商业转化激励派** 认为专利与独家许可能够为企业投资工艺放大、质量标准化与规模化生产提供制度保障，使复杂实验工具更稳定地供应给全社会。
+> > - **商业转化激励派** 认为专利与独家许可能够为企业投资工艺放大、质量标准化与[[Scaling Up|规模化]]生产提供制度保障，使复杂实验工具更稳定地供应给全社会。
 > > - **科学公地保护派** 认为科研工具是基础探索的原料，过度设置专利与繁琐许可协议将产生碎片化产权堆叠，形成反公地悲剧并削弱累积性创新步伐。[[Argument_Thompson_et_al_2018_RP|(Thompson et al., 2018, pp. 1061–1062)]]
 
 > [!warning|limits] 适用局限

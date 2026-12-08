@@ -9,10 +9,10 @@ aliases:
 summary: "起源于日本的校本协同教研范式，通过集体备课、授课观课、基于学童证据的研讨与教学微调循环提升教学质量；在证据知情体系中被确立为融通内部实践探究与外部研究使用、支撑专业学习共同体落地的联合实践发展（JPD）核心载体，同时其有效性高度依赖制度化课时保障与高位专业引领。"
 type: concept
 domain: "teacher-education"
-related_count: 37
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 41
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 tags:
   - theme/lesson-study
   - theme/teacher-professional-development
@@ -24,8 +24,9 @@ related_concepts:
   - "[[Epistemology]]"
   - "[[Joint Practice Development]]"
   - "[[Professional Learning Community]]"
-  - "[[Evidence-Informed Practice]]"
   - "[[Research Utilization]]"
+  - "[[Instructional Design]]"
+  - "[[Evidence-Informed Practice]]"
   - "[[Operationalization]]"
   - "[[Homework]]"
   - "[[Document]]"
@@ -35,8 +36,11 @@ related_concepts:
   - "[[Intercultural Education]]"
   - "[[Normal School]]"
   - "[[Academic Achievement]]"
+  - "[[Mimesis]]"
   - "[[Self-Improving School System]]"
+  - "[[Evidence-Based Teaching]]"
   - "[[Peer-Supported Learning]]"
+  - "[[Scaling Up]]"
   - "[[International Education]]"
   - "[[Teacher Collaboration]]"
   - "[[Variable]]"
@@ -65,7 +69,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-15
-updated: 2026-12-03
+updated: 2026-12-08
 ---
 
 ---
@@ -77,8 +81,8 @@ updated: 2026-12-03
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 聚焦微观真实课堂、以特定个案学童（Case Pupils）的学习反应为核心证据、全员协同研讨与[[Inquiry Cycle\|探究循环]]迭代，并在证据知情学校体系中充当 **[[Joint Practice Development\|联合实践发展]]（Joint Practice Development, JPD）** 的典范机制。
-> - **用途** 协助[[Professional Learning Community\|专业学习共同体]]（PLC）将抽象研究证据在真实课堂中进行测试、实施与微调，使实践者探究与外部研究使用相衔接。[[Argument_Brown_Greany_2018_LPS\|(Brown & Greany, 2018, p. 125)]]
-> - **边界** 不同于行政考核性的公开课评优或自上而下的教研听评课；其评价焦点在于教学设计对学生思维认知路径的实际影响，有别于授课教师的个人表演技巧。
+> - **用途** 协助[[Professional Learning Community\|专业学习共同体]]（PLC）将抽象研究证据在真实课堂中进行测试、实施与微调，使[[Practitioner Enquiry|实践者探究]]与外部[[Research Utilization|研究使用]]相衔接。[[Argument_Brown_Greany_2018_LPS\|(Brown & Greany, 2018, p. 125)]]
+> - **边界** 不同于行政考核性的公开课评优或自上而下的教研听评课；其评价焦点在于[[Instructional Design|教学设计]]对学生思维认知路径的实际影响，有别于授课教师的个人表演技巧。
 
 > [!citation-card|notitle] 布朗与格里尼论课例研究作为融通证据与实践的 JPD 载体
 > 教师参与[[Evidence-Informed Practice\|证据知情实践]]存在两条路径：一是开展自身的[[Practitioner Enquiry\|实践者探究]]，二是搜寻外部已被验证的成熟策略；在现实中，若专业发展依托联合实践发展（JPD）如课例研究展开，这两项活动将高度重叠。学校必须建立起能与 PLC 学习进程相契合的[[Research Utilization\|证据使用]][[Operationalization\|操作化]]系统，使教师得以协同测试、实施并完善改进教学的拟议方案；这通过 JPD 及课例研究等方法得到最有效实现。[[Argument_Brown_Greany_2018_LPS\|(Brown & Greany, 2018, pp. 122, 125)]]
@@ -147,7 +151,7 @@ updated: 2026-12-03
 
 > [!dev-timeline] 概念演变
 > - **1870s–1950s — 日本[[Normal School\|师范教育]]萌芽与制度化** 明治维新时期从西方引入师范学堂，结合本土寺子屋研讨传统发展出“公开授業”；战后成为日本各级公立学校不可动摇的法定义务教研体系（校内研修）。
-> - **1999 — 《教学差距》出版与全球引介狂潮** 斯蒂格勒与希伯特在 [[TIMSS]] 录像分析中系统总结课例研究，将其塑造为揭示东亚高[[Academic Achievement\|学业表现]]秘密的“灵丹妙药”，欧美各国掀起大规模模仿引进浪潮。
+> - **1999 — 《教学差距》出版与全球引介狂潮** 斯蒂格勒与希伯特在 [[TIMSS]] 录像分析中系统总结课例研究，将其塑造为揭示东亚高[[Academic Achievement\|学业表现]]秘密的“灵丹妙药”，欧美各国掀起大规模[[Mimesis|模仿]]引进浪潮。
 > - **2000s–2010s — 西方本土化改造与手册化普及** 英国、美国等相继开发本土课例研究操作规程（如 Dudley 模式），被政府教育部门与教师专业协会广泛背书，成为公认的优质专业发展标志。
 > - **2017–2021 — 循证去魅与因果实证反思** 英国 [[Education Endowment Foundation\|EEF]] 资助开展 181 所学校的大规模整群 [[Randomised Controlled Trials\|RCT]]（Murphy et al., 2017; [[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald & Nevill, 2021]]），证实其在西方学校情境中对学生统考成绩零效应。学术界开始深入反思“制度保障脱嵌”、“缺乏专业引领”与“时间挤出”等移植边界条件。
 > - **2018 — [[Self-Improving School System\|SISS]] 视阈下 [[Joint Practice Development\|JPD]] 证据融通载体的定位重塑** [[Argument_Brown_Greany_2018_LPS\|Brown and Greany (2018)]] 在自我改进学校系统研究中，赋予课例研究以全新的循证定位：将其界定为联合实践发展（JPD）的典范机制，能够消除实践者自主探究与外部[[Research Utilization\|研究使用]]的鸿沟，为 [[Professional Learning Community\|PLC]] 提供了在课堂情境中协同“测试、实施与微调”外部循证方案的正式制度载体。
@@ -155,7 +159,7 @@ updated: 2026-12-03
 ---
 
 > [!tension|notitle] 核心张力：深层[[Joint Practice Development\|联合实践开发]]（JPD 赋能） vs 缺乏支撑下的形式化空转与时间挤出
-> - **JPD 赋能立场（蓝方）** 强调课例研究是将抽象循证教学策略转化为课堂微观实践的最强操作载体，通过协同测试与微调赋予教师真正的专业主体性。[[Argument_Brown_Greany_2018_LPS\|(Brown & Greany, 2018, p. 125)]]
+> - **JPD 赋能立场（蓝方）** 强调课例研究是将抽象[[Evidence-Based Teaching|循证教学]]策略转化为课堂微观实践的最强操作载体，通过协同测试与微调赋予教师真正的专业主体性。[[Argument_Brown_Greany_2018_LPS\|(Brown & Greany, 2018, p. 125)]]
 > - **时间挤出与形式主义立场（红方）** 强调课例研究需要极高的制度成本；在没有课时豁免与高位专家指导的环境下强行推行，不仅无法提升学业产出，还会严重挤占备课与个别辅导时间。[[Argument_Edovald_Nevill_2021_ECNUROE\|(Edovald & Nevill, 2021, p. 56)]]
 
 > [!debates|notitle] 学术争议
@@ -172,7 +176,7 @@ updated: 2026-12-03
 > > - **自下而上草根论** 主张教师应当拥有教学自主权，去中心化的平级探讨最能激发教师的内在反思动能。
 > > - **学科深水区警告** 日本传统研究极其强调“講師”（Kōshi）的作用；缺乏高水平学科专家的指引，平级教师极易对教学误区达成错误共识，难以实现专业突破。
 
-> [!citation-card|notitle] 课例研究在西方规模化试验中的去魅与实证警示
+> [!citation-card|notitle] 课例研究在西方[[Scaling Up|规模化]]试验中的去魅与实证警示
 > 课例研究源自日本，长期被[[International Education\|国际教育]]界推崇为促进教师专业发展与教研协作的最理想范式。然而，[[Education Endowment Foundation\|EEF]] 资助开展的大规模两级整群 [[Randomised Controlled Trials\|RCT]]（Murphy et al., 2017）为这一流行风尚带来了沉重的实证检验。[[Implementation and Process Evaluation\|过程评估]]显示，干预组教师普遍对课例研究表达了极高的满意度与协作热情；然而，当评估团队以英国国家统考的数学与阅读客观成绩作为主要结局指标时，干预[[Effect Size\|效应量]]净值为零，没有任何统计学显著的学业增益。深入分析揭示，教师在主观协作层面的良好感受未能穿透至微观课堂认知互动，且密集研讨产生了挤占常态备课与个别辅导的负面时间替代效应。[[Argument_Edovald_Nevill_2021_ECNUROE\|(Edovald & Nevill, 2021, p. 56)]]
 >
 > *“Lesson Study originated in Japan and is widely celebrated internationally as a model for [[Teacher Collaboration\|teacher collaboration]]. However, in an EEF trial involving 181 schools, Lesson Study produced no evidence of an effect on pupils' reading or maths attainment (Murphy et al., 2017)... While teachers valued the collaborative process highly, this enthusiasm did not translate into pupil attainment gains, and the intensive meetings risked displacing other essential teaching preparations.”*

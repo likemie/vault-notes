@@ -9,7 +9,7 @@ aliases:
 summary: "指由研究生产者、政策制定者、教育实践者、中介机构与资助方等多方行动者共同构成，通过评价、综合、翻译、中介动员与实践应用等多向交互与动态反馈回路，驱动研究证据协同演化的复杂自适应系统。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 101
+related_count: 103
 related_level: 10
 related_stars: "💎💎💎⭐"
 related_color: "#ddd6fe"
@@ -48,6 +48,7 @@ related_concepts:
   - "[[Evidence-Based Teaching]]"
   - "[[Professional Learning Community]]"
   - "[[Knowledge Production]]"
+  - "[[Scaling Up]]"
   - "[[Recommendations for Practice]]"
   - "[[Document]]"
   - "[[Evidence-Based Policy-Making]]"
@@ -55,6 +56,7 @@ related_concepts:
   - "[[Knowledge Co-production]]"
   - "[[Professional Judgment]]"
   - "[[Epistemic Stances]]"
+  - "[[Evidence-Based Medicine]]"
   - "[[Phronesis]]"
   - "[[Champ]]"
   - "[[Pragmatic Paradigm]]"
@@ -131,7 +133,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-12
-updated: 2026-12-03
+updated: 2026-12-08
 ---
 
 ---
@@ -271,7 +273,7 @@ updated: 2026-12-03
 > - **英国[[Teaching and Learning Research Programme\|教学与学习研究项目]]（Teaching and Learning Research Programme，TLRP，2000–2011）** 将教师与决策官员作为平等研究伙伴嵌入立项与执行全过程，跨越高校与中小学校际边界组建跨[[Professional Learning Community\|专业学习共同体]]，联合界定实践难题并协同完成研究设计与成果转化，为全系统培育兼具学术洞察与实践敏感度的跨界人才。[[Argument_Revai_2022_ChangingLandscape\|(Révai, 2022, pp. 20–21)]]
 > - **斯洛文尼亚与挪威教育部常设内部中介单元** 斯洛文尼亚教育部质量与分析处及挪威教育与研究部政策分析处设立于行政中枢内部，充当常驻专职[[Boundary Spanner\|知识经纪人]]。团队由高级公务员与科研人员混合组成，快速响应决策官员的实证需求，分发研究要报并开展定制化量化分析，有效突破外部中介响应滞后的制度壁垒。[[Argument_Hill_2022_FacilitatingActors\|(Hill, 2022, pp. 80–81)]]
 > - **荷兰与匈牙利一线教师科研制度化支撑机制** 荷兰科学研究组织（NWO）教师博士资助计划常态化资助学前至高职一线教师开展课堂实证研究，全额承担代课聘用成本以保障最高 0.4 全职当量的法定带薪科研工时；匈牙利 pedagogical career 模式设立研究型教师（Researcher Teacher）终身职级，为通过博士考核的教师配备 5 年可续规划与法定专项津贴，打破大学对[[Knowledge Production\|知识生产]]的垄断，在行政中枢与微观教学间构筑起独立造血的中介支点。[[Argument_Hill_2022_FacilitatingActors\|(Hill, 2022, pp. 89–92)]]
-> - **EEF 助教循证配置指南的区域规模化推广（Maxwell et al., 2019; Sibieta & Sianesi, 2019）** 针对英格兰每年巨额聘用 38 万名助教却因隔离看护导致学困生学业受损的顽疾，EEF 提炼出 7 项核心[[Recommendations for Practice\|实践建议]]，在南约克郡等地区联合地方教育局与示范校开展区域动员。中介团队重塑排课机制、保障主辅协同备课时间、推行支架式提问教学与结构化小班干预方案，并配套跨区域因果评估，使纸面证据落地为学校常态制度。[[Argument_Gough_2022_EvidenceOnEIPP\|(Gough et al., 2022, p. 150)]]
+> - **EEF 助教循证配置指南的区域[[Scaling Up|规模化推广]]（Maxwell et al., 2019; Sibieta & Sianesi, 2019）** 针对英格兰每年巨额聘用 38 万名助教却因隔离看护导致学困生学业受损的顽疾，EEF 提炼出 7 项核心[[Recommendations for Practice\|实践建议]]，在南约克郡等地区联合地方教育局与示范校开展区域动员。中介团队重塑排课机制、保障主辅协同备课时间、推行支架式提问教学与结构化小班干预方案，并配套跨区域因果评估，使纸面证据落地为学校常态制度。[[Argument_Gough_2022_EvidenceOnEIPP\|(Gough et al., 2022, p. 150)]]
 > - **[[Early Intervention Foundation\|早期干预基金会]]行为科学[[Knowledge Mobilisation\|知识动员]]项目（Waddell & Sharples, 2020; Wadell, 2021）** 针对地方当局在儿童服务采购中高度依赖商业宣传与人际熟络的弊端，早期干预基金会（EIF）打破传统[[Document|文献]]汇总模式，深入地方政府诊断公职人员面临的信息超载、财政预算周期约束与问责风险等心理特征，量身设计决策架构（Choice Architecture）与互动式干预工具，以微观行为引导保障宏观[[Evidence-Based Policy-Making|循证决策]]落地。[[Argument_Gough_2022_EvidenceOnEIPP\|(Gough et al., 2022, pp. 150–151)]]
 
 ---
@@ -293,7 +295,7 @@ updated: 2026-12-03
 ---
 
 > [!concept-proposition] 命题三｜研究证据的核心功能在于启发[[Professional Judgment|专业判断]]而非提供机械化处方
-> **[[Epistemic Stances\|认识论立场]]与专业裁量权保障** 围绕循证医学有效性金标准对教育情境的过度简化展开反思，探讨研究证据与教师及决策者[[Phronesis\|实践智慧]]的互构关系。
+> **[[Epistemic Stances\|认识论立场]]与专业裁量权保障** 围绕[[Evidence-Based Medicine|循证医学]]有效性金标准对教育情境的过度简化展开反思，探讨研究证据与教师及决策者[[Phronesis\|实践智慧]]的互构关系。
 
 > [!claim] Révai, N.; Nutley, S.
 > **证据启发而非替代[[Professional Judgment\|专业判断]]** 教育[[Champ\|场域]]具有高度的情境[[Heterogeneity\|异质性]]与价值多元性，[[Randomised Controlled Trials\|随机对照试验]]（Randomised Controlled Trials，RCT）等量化证据仅能回答干预是否有效，无法解释为何有效以及在何种微观情境下有效。研究证据绝不替代专业裁量权，也不排斥基于价值立场的抉择；其核心功能在于作为启发专业反思的概念性资源，与教师的实践经验双向互构。[[Argument_Revai_2022_ChangingLandscape\|(Révai, 2022, pp. 17–18)]]

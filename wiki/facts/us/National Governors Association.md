@@ -11,7 +11,7 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 15
+fact_related_count: 16
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
@@ -27,6 +27,7 @@ tags:
 related_concepts:
   - "[[Philosophical Aesthetics]]"
   - "[[College and Career Readiness]]"
+  - "[[Scaling Up]]"
   - "[[Paradigm]]"
 related_theories:
   - "[[Punctuated Equilibrium Theory]]"
@@ -49,7 +50,7 @@ related_arguments:
 confidence: high
 status: stable
 created: 2026-09-26
-updated: 2026-11-14
+updated: 2026-12-08
 ---
 
 ---
@@ -101,7 +102,7 @@ updated: 2026-11-14
 > [!finding-cards] 关键成效与辐射影响
 > - **突破百年分权垄断** 成功瓦解了自 19 世纪以来美国各州在学术课程标准上各自为政、互不相通的体制壁垒，在不到两年时间内推动 45 个州与特区完成法定采纳。[[Argument_McDonnell_2013_AmJE|(McDonnell & Weatherford, 2013, pp. 1, 16)]]
 > - **确立[[College and Career Readiness|大学与职业就绪]]新标杆** 将全美公立中小学的办学目标从简单的“最低及格”全面拉升至[[College and Career Readiness|大学与职业就绪]]（CCR）的深层思维高度。
-> - **重塑联邦-州教育权力平衡** 开创了通过州际自愿联合制定行业准则、再借助联邦竞争性财政拨款（如[[Race to the Top|力争上游]]）规模化撬动地方采纳的新型府际治理[[Paradigm|范式]]。
+> - **重塑联邦-州教育权力平衡** 开创了通过州际自愿联合制定行业准则、再借助联邦竞争性财政拨款（如[[Race to the Top|力争上游]]）[[Scaling Up|规模化]]撬动地方采纳的新型府际治理[[Paradigm|范式]]。
 
 ---
 

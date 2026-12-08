@@ -9,7 +9,7 @@ subtype: program
 region: us
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 16
+fact_related_count: 17
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -22,6 +22,7 @@ tags:
   - innovation-diffusion
   - region/us
 related_concepts:
+  - "[[Scaling Up]]"
   - "[[School Autonomy]]"
   - "[[Paradigm]]"
   - "[[Tiered Evidence Grants]]"
@@ -47,7 +48,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-17
-updated: 2026-11-11
+updated: 2026-12-08
 ---
 
 ---
@@ -59,7 +60,7 @@ updated: 2026-11-11
 > - **立项时间 / 周期** 1974 年由联邦教育修正案授权设立，经历 1980 年代的大规模全美推广，直至 1995 年国会预算重构结项，长达 20 余年。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, p. 6)]]
 > - **发起方与资助机制** 由美国联邦教育部牵头出资，为经过严格认定的优质示范项目提供“开发者示范经费”，同时为各州竞争性配置“州促进员”专项专项行政经费。
 > - **覆盖范围与对象** 累计在全美 50 个州推广收录了超过 500 项具体教学模式与辅导项目，累计触达并协助数以万计的公立中小学校完成外部创新采纳。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, pp. 6–7)]]
-> - **核心问题导向** 攻克美国教育高度分权体制下“千校千面、重复发明轮子”与优秀教学方案难以规模化落地的系统性转化障碍。
+> - **核心问题导向** 攻克美国教育高度分权体制下“千校千面、重复发明轮子”与优秀教学方案难以[[Scaling Up|规模化]]落地的系统性转化障碍。
 
 ---
 

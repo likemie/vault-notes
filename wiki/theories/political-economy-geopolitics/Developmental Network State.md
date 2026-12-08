@@ -10,7 +10,7 @@ aliases:
 summary: "Fred Block（2008）与 Christopher Ansell（2000）提出的科技创新政治经济学理论，指区别于东亚集权科层发展型国家与英美放任规制国家的全新国家形态，强调国家通过分布式、去中心化的联邦机构网络与产学研多方协同促进颠覆性创新。Fuchs（2010）在此基础上提出批判性修正，证明国家公共代理人超越消极中介撮合，通过嵌入型网络治理主动引导国家战略技术轨道。"
 type: theory
 theory_field: "political-economy-geopolitics"
-theory_related_count: 55
+theory_related_count: 56
 theory_related_level: 5
 theory_related_stars: "💎⭐⭐"
 theory_related_color: "#ffedd5"
@@ -43,6 +43,7 @@ related_concepts:
   - "[[Market Failure]]"
   - "[[Market Fundamentalism]]"
   - "[[Bureaucracy]]"
+  - "[[Scaling Up]]"
   - "[[Research Question]]"
   - "[[Broad Agency Announcement]]"
   - "[[Innovation Ecosystem]]"
@@ -85,7 +86,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-04
-updated: 2026-11-19
+updated: 2026-12-08
 ---
 
 ---
@@ -162,7 +163,7 @@ updated: 2026-11-19
 > | **国家核心角色** | 市场中立裁判员、产权界定与反垄断规制 | 中央战略指挥官、垂直层级产业规划者 | 分布式创新网络架构师、前沿技术催化者与跨界经纪人 |
 > | **科技干预工具** | 通用税收抵免、不设战略方向的无差别补贴 | 产业准入管制、特许信贷配给、指定赢家企业（Picking Winners） | 颠覆性前沿发包、共性平台搭建、开辟自下而上窗口、[[Embedded Network Governance\|嵌入型网络治理]] |
 > | **组织治理形态** | 规则导向型行政文官[[Bureaucracy\|官僚制]] | 纵向层级集权部委（如日本通产省 [[Ministry of International Trade and Industry\|MITI]]） | 去中心化、跨部门分权协同的敏捷专业机构与项目经理网络 |
-> | **对创新的基本假定** | 市场自发调节能自发满足技术需求 | 线性模仿追赶假定；由技术引进走向规模化放量 | **[[Stokes' Quadrant Model of Scientific Research\|巴斯德象限模型]]**；基础探索与应用目标高度交织，需要产学研双向循环 |
+> | **对创新的基本假定** | 市场自发调节能自发满足技术需求 | 线性模仿追赶假定；由技术引进走向[[Scaling Up\|规模化]]放量 | **[[Stokes' Quadrant Model of Scientific Research\|巴斯德象限模型]]**；基础探索与应用目标高度交织，需要产学研双向循环 |
 > | **典型代表案例** | 19 世纪英国、传统新自由主义政策倡议 | 战后日本（1950–1980s）、韩国早期重化工业化 | 当代美国（[[DARPA]]、[[National Science Foundation\|NSF]]、[[National Institutes of Health\|NIH]]、[[SBIR and STTR Programs\|SBIR]] 协同生态） |
 
 ---

@@ -6,7 +6,7 @@ aliases:
 summary: "以严格实验研究有效性证据作为选择教育项目和产品核心标准的政策治理框架，强调已验证项目存量、独立证据审查与政府财政激励三者的联动循环"
 type: concept
 domain: "educational-policy-reform"
-related_count: 86
+related_count: 89
 related_level: 8
 related_stars: "💎💎⭐⭐"
 related_color: "#ddd6fe"
@@ -36,6 +36,7 @@ related_concepts:
   - "[[Formative Assessment]]"
   - "[[Tiered Evidence Grants]]"
   - "[[Policy Borrowing]]"
+  - "[[Scaling Up]]"
   - "[[Evidence Standards]]"
   - "[[Response to Proven Instruction]]"
   - "[[External Validity]]"
@@ -47,9 +48,10 @@ related_concepts:
   - "[[Business as Usual]]"
   - "[[Problem Solving]]"
   - "[[Variable]]"
-  - "[[Entrepreneur in Residence]]"
   - "[[Output-Oriented Governance]]"
   - "[[Evidence-Based School Development]]"
+  - "[[Selection Bias]]"
+  - "[[Instrumental Rationality]]"
 related_theories:
   - "[[Critical Realism]]"
 related_methods:
@@ -69,10 +71,10 @@ related_methods:
   - "[[Analysis of Variance]]"
 related_persons:
   - "[[Robert Slavin]]"
-  - "[[Ben Levin]]"
   - "[[John Hattie]]"
   - "[[Alan C. K. Cheung]]"
   - "[[Tengteng Zhuang]]"
+  - "[[Ben Levin]]"
 related_facts:
   - "[[Every Student Succeeds Act]]"
   - "[[What Works Clearinghouse]]"
@@ -97,6 +99,7 @@ related_facts:
   - "[[Fraction Face-Off!]]"
   - "[[ROOTS Math]]"
   - "[[Numbers Count]]"
+  - "[[Comprehensive School Reform Program]]"
 related_arguments:
   - "[[Argument_Slavin_2002_ER]]"
   - "[[Argument_Slavin_2019_EducPsychol]]"
@@ -113,7 +116,7 @@ related_arguments:
   - "[[Argument_Altrichter_2019_ZfB]]"
 status: active
 created: '2026-05-01'
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
@@ -213,13 +216,13 @@ updated: 2026-12-07
 ---
 
 > [!dev-timeline] 概念演变
-> - **1974–1980 年代 — 联邦早期技术扩散先驱** [[United States Department of Education|美国联邦教育部]]设立[[National Diffusion Network\|国家扩散网络]]（NDN），通过各州设立“州促进员”网络跨辖区推广 500+ 个经审查的模型，覆盖数万所学校，初步证明了基层学校规模化采纳外部优质方案的可行性。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, pp. 6–7)]]
+> - **1974–1980 年代 — 联邦早期技术扩散先驱** [[United States Department of Education|美国联邦教育部]]设立[[National Diffusion Network\|国家扩散网络]]（NDN），通过各州设立“州促进员”网络跨辖区推广 500+ 个经审查的模型，覆盖数万所学校，初步证明了基层学校[[Scaling Up|规模化]]采纳外部优质方案的可行性。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, pp. 6–7)]]
 > - **1997–1998 年 — 联邦萌芽与 CSR 项目** [[United States Congress|美国国会]]通过 Obey-Porter 修正案设立全面学校改革计划（Comprehensive School Reform, CSR），首次将联邦专项资金与采纳经实证检验的全校方案（如 [[Success for All]]）挂钩。[[Argument_Slavin_2002_ER\|(Slavin, 2002, p. 15)]]
 > - **2001–2002 年 — 理论提出与 [[No Child Left Behind Act 2001|NCLB]] 立法** 《不让一个孩子掉队法案》（No Child Left Behind Act, NCLB）全文 110 次提及“[[Scientifically Based Research|科学本位研究]]”；Slavin 在 [[American Educational Research Association|AERA]] 发表杰出讲座，正式提出“[[Evidence-Based Education|证据本位教育]]改革”理论纲领与开发-评估-推广[[Paradigm|范式]]。[[Argument_Slavin_2002_ER|(Slavin, 2002, pp. 15–19)]]
 > - **2009–2011 年 — 研发管线与跨国旗舰创设** 美国设立 14 亿美元[[Investing in Innovation Program\|创新投资项目]]（i3）分层研发管线；英国政府出资 1.25 亿英镑设立[[Education Endowment Foundation\|教育捐赠基金会]]（EEF），开启大规模学校现场实验时代。
 > - **2015 年 — [[Every Student Succeeds Act\|ESSA]] 四级法定[[Evidence Standards\|证据标准]]确立** 美国通过《每一个学生成功法》（ESSA 2015），正式在联邦法典中确立 TIER 1–4 证据等级，并将 [[Title I of the Elementary and Secondary Education Act\|Title I]] 改进基金与强/中/有希望证据刚性绑定。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, p. 23)]]
 > - **2017 年 — 审查中枢上线与跨国扩散** [[Evidence for ESSA]] 评级平台正式上线；中国发布《华东师范大学宣言》，开启大规模教育实证研究倡导。[[Argument_Slavin_2021_ECNUROE\|(Slavin et al., 2021, p. 14)]]
-> - **2019–2021 年 — [[Response to Proven Instruction\|RTPI]] 方案成型与全球反思对话** 斯莱文提出以循证方案充实三层支持的循证干预反应（Response to Tutoring/Proven Intervention, RTPI）蓝图；国际特刊系统总结美、英、中、比等七国实践与学术反思。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, pp. 27–29)]]; [[Argument_Cheung_2021_ECNUROE\|(Cheung & Xie, 2021)]]
+> - **2019–2021 年 — [[Response to Proven Instruction\|RTPI]] 方案成型与全球反思对话** 斯[[Ben Levin|莱文]]提出以循证方案充实三层支持的循证干预反应（Response to Tutoring/Proven Intervention, RTPI）蓝图；国际特刊系统总结美、英、中、比等七国实践与学术反思。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, pp. 27–29)]]; [[Argument_Cheung_2021_ECNUROE\|(Cheung & Xie, 2021)]]
 
 ---
 
@@ -281,7 +284,7 @@ updated: 2026-12-07
 >
 > | 研究 | 样本与情境 | 研究设计 | [[Variable\|变量]]或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
 > |---|---|---|---|---|---|---|
-> | [[Argument_Slavin_2002_ER\|Slavin (2002, p. 15)]] | 1998–2002 年美国联邦综合学校改革项目（CSR）2,665 项拨款（覆盖逾 2,600 所学校） | 政策拨款记录与证据评级交叉统计 | 按美国研究院四级证据评级划分的拨款占比 | 仅 20.8% 流向强证据模型，16.0% 流向有前景或边缘效果模型，63.2% 流向混合、无研究或自创模型 | — | 揭示 EBR 早期推进阶段州级自由裁量导致的资金流向落差 |
+> | [[Argument_Slavin_2002_ER\|Slavin (2002, p. 15)]] | 1998–2002 年美国联邦[[Comprehensive School Reform Program\|综合学校改革项目]]（CSR）2,665 项拨款（覆盖逾 2,600 所学校） | 政策拨款记录与证据评级交叉统计 | 按美国研究院四级证据评级划分的拨款占比 | 仅 20.8% 流向强证据模型，16.0% 流向有前景或边缘效果模型，63.2% 流向混合、无研究或自创模型 | — | 揭示 EBR 早期推进阶段州级自由裁量导致的资金流向落差 |
 > | [[Argument_Slavin_2019_EducPsychol\|Slavin (2019)]] | 美国 i3/[[Education Innovation and Research\|EIR]] 资助项目（171 项）与英国 [[Education Endowment Foundation\|EEF]] 资助项目（180+ 项） | 政策项目库统计与系统评价 | 达到 [[Every Student Succeeds Act\|ESSA]] 强与中等标准的阅读与数学方案数 | 约 100 个合规方案（阅读与数学） | — | 仅涵盖达标审查的 K-12 阅读与数学方案，科学/艺术领域依然匮乏 |
 > | [[Argument_Dachet_2021_ECNUROE\|Dachet and Baye (2021)]] | 法语比利时《[[Pact for Educational Excellence\|教育卓越公约]]》证据库（70 项教育资源） | 本土证据库分类普查 | 本土因果实验方案占比 | 本土严谨实验设计仅占 3%（2 项） | — | 说明非英美国家在推进 EBR 初期面临严重的本土实验方案存量不足瓶颈 |
 > | [[Argument_Altrichter_2019_ZfB\|Altrichter et al. (2019)]] | 奥地利施泰尔马克州 362 名公立义务教育学校校长 | 问卷调查与 $k$ 均值[[Cluster Analysis\|聚类分析]]（22 项治理工具评价） | 证据本位与[[Output-Oriented Governance\|产出导向治理]]工具（标准测试、国家报告、国际比较）的校长认同比例 | 仅 27.5% 校长高度认同循证治理（[[Evidence-Based School Development\|循证学校发展]]型），多数仍倾向资源驱动（37.5%）或弱发展取向（35.0%） | [[Intraclass Correlation Coefficient\|组内相关系数]]（ICC）介于 0.09 至 0.41；[[Analysis of Variance\|方差分析]]显著 | 揭示德语区欧陆语境下证据本位治理面临一线校长的认知分化与文化惯性制约 |
@@ -310,8 +313,8 @@ updated: 2026-12-07
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Slavin_2002_ER|Slavin (2002)]] — 提出证据本位改革纲领，系统阐释研发-评估-推广循环、选择偏差分层、经严格评估标准与渐进累积改进机制（pp. 15–20）。
-> - [[Argument_Biesta_2010_SPE|Biesta (2010)]] — 对将教育简化为分层因果干预的技术主义与工具理性提出哲学反思。
+> - [[Argument_Slavin_2002_ER|Slavin (2002)]] — 提出证据本位改革纲领，系统阐释研发-评估-推广循环、[[Selection Bias|选择偏差]]分层、经严格评估标准与渐进累积改进机制（pp. 15–20）。
+> - [[Argument_Biesta_2010_SPE|Biesta (2010)]] — 对将教育简化为分层因果干预的技术主义与[[Instrumental Rationality|工具理性]]提出哲学反思。
 > - [[Argument_Peterson_2016_IJRME|Peterson (2016)]] — 从微观实施机制与活性成分视角批判预包装完整项目的采纳假设。
 > - [[Argument_Wrigley_2018_BERJ|Wrigley (2018)]] — 对 [[Randomised Controlled Trials|RCT]] 概化力、[[Effect Size|效应量]]失真与助教去情境化评价提出批判性考察。
 > - [[Argument_Altrichter_2019_ZfB|Altrichter et al. (2019)]] — 探究奥地利基础教育阶段证据本位与产出导向改革在学校微观层面的受纳现状，证实高度认同循证治理的校长仅占 27.5%。

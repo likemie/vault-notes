@@ -10,7 +10,7 @@ title: "Argument_Anderson_2016_Verso_Ch03"
 argument_key: "Argument_Anderson_2016_Verso_Ch03"
 argument_display_title: "Imagined Communities: Reflections on the Origin and Spread of Nationalism · Ch03"
 argument_kind: "book-chapter"
-argument_related_count: 27
+argument_related_count: 29
 argument_related_level: 2
 argument_related_stars: "⭐⭐"
 argument_related_color: "#fef3c7"
@@ -30,10 +30,12 @@ related_concepts:
   - "[[Language-of-Power]]"
   - "[[Paradigm]]"
   - "[[The Sublime]]"
+  - "[[Mimesis]]"
   - "[[Administrative Vernacular]]"
   - "[[Emergence]]"
   - "[[Dynastic Realm]]"
   - "[[Nationalism]]"
+  - "[[Scaling Up]]"
   - "[[Determinism]]"
   - "[[Commensuration]]"
   - "[[Truth-Language]]"
@@ -63,7 +65,7 @@ sources:
 part_of: "[[Argument_Anderson_2016_Verso]]"
 status: draft
 created: 2026-11-11
-updated: 2026-11-14
+updated: 2026-12-08
 ---
 
 ---
@@ -137,7 +139,7 @@ updated: 2026-11-14
 
 > [!factors] 瓦解神圣拉丁文垄断地位的三大外部力量
 > 1. **西塞罗式古典拉丁文过于深奥晦涩**
->    人文主义文人热衷模仿前基督教时期的典雅修辞，把拉丁文改造成了仅供书斋鉴赏的高雅雅语，反而剥离了它在中世纪作为教会公用与市井交流的鲜活实用基础（p. 41）。
+>    人文主义文人热衷[[Mimesis|模仿]]前基督教时期的典雅修辞，把拉丁文改造成了仅供书斋鉴赏的高雅雅语，反而剥离了它在中世纪作为教会公用与市井交流的鲜活实用基础（p. 41）。
 > 2. **宗教改革掀起大众方言出版战**
 >    新教阵营主动与印刷商结盟，用廉价的德语圣经与宣传手册争夺平民读者，重创罗马教廷并催生出摆脱王朝依附的新型国家形态（pp. 41–42）。
 > 3. **绝对君主出于政务实用确立[[Administrative Vernacular|行政方言]]**
@@ -185,7 +187,7 @@ updated: 2026-11-14
 > [!sub-claim] 1. 人类口语天生互不相通且无法完全统一
 
 > [!factors] 印刷媒介普及的客观语言界限与纸张载体
-> - **人类口语多样性是无法抹平的自然现实** 资本主义再强大，在“死亡”和“全人类语言天生各异”这两堵高墙面前也必须止步。个别小语种或许会消亡，但全人类在口头交谈中绝不可能统一为同一种语言；在印刷术发明前，欧洲民间口语支离破碎、十里不同音。如果印书商试图给每一种乡音口音都专门印书，作坊就只能永远停留在零碎小作坊的水平，根本成不了现代规模化大产业（pp. 44–45）。
+> - **人类口语多样性是无法抹平的自然现实** 资本主义再强大，在“死亡”和“全人类语言天生各异”这两堵高墙面前也必须止步。个别小语种或许会消亡，但全人类在口头交谈中绝不可能统一为同一种语言；在印刷术发明前，欧洲民间口语支离破碎、十里不同音。如果印书商试图给每一种乡音口音都专门印书，作坊就只能永远停留在零碎小作坊的水平，根本成不了现代[[Scaling Up|规模化]]大产业（pp. 44–45）。
 > - **光滑平整的纸张提供了量产的物理基础** 廉价纸张的大规模应用为书籍批量复制创造了条件。造纸技术源于中国，经过伊斯兰世界中转于14世纪末传入欧洲；唯有纸张这样表面光滑平整、成本低廉的材质，才能让铅字油墨均匀印出成千上万张一模一样的书页（p. 45, n. 18）。
 
 > [!tension] 生产关系优先性：为什么中国更早发明印刷术却没有引发同类社会变革

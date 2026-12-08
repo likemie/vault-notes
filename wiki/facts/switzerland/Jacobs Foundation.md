@@ -8,7 +8,7 @@ subtype: organization
 region: switzerland
 fact_region: "switzerland"
 fact_kind: "organization"
-fact_related_count: 10
+fact_related_count: 11
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
@@ -24,6 +24,7 @@ tags:
   - theme/philanthropy
   - theme/policy-brokerage
 related_concepts:
+  - "[[Scaling Up]]"
   - "[[Evidence-Based Education]]"
   - "[[International Education]]"
   - "[[Communities of Practice]]"
@@ -43,7 +44,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-23
-updated: 2026-10-26
+updated: 2026-12-08
 ---
 
 ---
@@ -55,7 +56,7 @@ updated: 2026-10-26
 > - **成立时间 / 创设背景** 1989 年由瑞士著名商界领袖克劳斯·J·雅各布斯将家族企业收益投入设立，确立以跨学科学习科学实证为基石推动青年发展的长期愿景。
 > - **总部地点 / 业务辐射** 总部设于瑞士苏黎世，在科特迪瓦、加纳、哥伦比亚、瑞士及全球数十个国家开展实地项目与政策研究合作。
 > - **法人属性与经费基础** 瑞士独立注册非营利慈善法人，资产规模超过数亿瑞士法郎，资金来自创始家族捐赠收益与专业信托投资。
-> - **核心宗旨与法定职责** 资助严谨的学习科学基础研究，支持教育干预证据的合成、转译与规模化应用，协助政府重塑[[Evidence-Based Education|循证教育]]政策。[[Argument_Steiner-Khamsi_2024_UNESCO|(Steiner-Khamsi, Faul, et al., 2024, pp. 14, 59)]]
+> - **核心宗旨与法定职责** 资助严谨的学习科学基础研究，支持教育干预证据的合成、转译与[[Scaling Up|规模化]]应用，协助政府重塑[[Evidence-Based Education|循证教育]]政策。[[Argument_Steiner-Khamsi_2024_UNESCO|(Steiner-Khamsi, Faul, et al., 2024, pp. 14, 59)]]
 > - **官方平台与在线门户** 官方门户为 [Jacobs Foundation](https://jacobsfoundation.org/)，提供核心业务信息与公开资源检索。
 
 ---

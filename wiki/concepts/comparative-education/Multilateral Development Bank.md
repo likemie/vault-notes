@@ -8,7 +8,7 @@ aliases:
 summary: "由多个主权国家共同创立持股的超国家开发性金融机构；其金融本质是依托发达出资国的最高信用评级在国际债券市场极低息筹集资金、以保本微利原则向发展中借款国发放长期优惠贷款的主权信用合作社；在教育治理中，其通过信贷资金注入、对等资金绑定、政策附加条件与技术建议施加深层影响，但深陷繁琐官僚报销与评估重投入轻产出的执行困境。"
 type: concept
 domain: "comparative-education"
-related_count: 34
+related_count: 36
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -24,6 +24,7 @@ related_concepts:
   - "[[Neoliberalism]]"
   - "[[International Education]]"
   - "[[Policy Conditionalities]]"
+  - "[[Scaling Up]]"
   - "[[Foundational Literacy and Numeracy]]"
   - "[[Zone of Discretion]]"
   - "[[Alienation]]"
@@ -31,6 +32,7 @@ related_concepts:
   - "[[Academic Achievement]]"
   - "[[Development Education]]"
   - "[[Learning Outcomes]]"
+  - "[[Learning Organization]]"
   - "[[Red Tape]]"
   - "[[Habitus]]"
   - "[[Knowledge Bank]]"
@@ -63,7 +65,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-14
-updated: 2026-12-05
+updated: 2026-12-08
 ---
 
 ---
@@ -95,7 +97,7 @@ updated: 2026-12-05
 > | **信贷风险机制** | **依托 [[International Monetary Fund\|IMF]] 违约黑名单机制，享有事实上的零违约率保障** | 不涉及借贷资本回收与偿付风险 | 由本国纳税人承担违约或项目失败成本 |
 > | **政策干预手段** | **大额资金流 ＋ 刚性借贷法权契约 ＋ [[Policy Conditionalities\|政策附加条件]]** | 国际公约倡议、自愿同行审查与规范性建议 | 双边外交谈判、地缘战略绑定与采购回扣限制 |
 > | **对借款国施加压力** | **极强；能够迫使借款国打破国内阻力推行痛苦改革** | 极弱；受制于成员国共识，多采取不具约束力的折衷表述 | 较强但高度受制于双边外交关系的政治波动 |
-> | **典型教育业务重心** | **学校规模化改扩建、系统级课程改革、全套测评体系、职业培训** | [[Education for All\|全民教育]]规范宣示、弱势群体包容、和平教育指南 | [[Foundational Literacy and Numeracy\|基础读写算]]试点项目、奖学金、特定地缘目标国援助 |
+> | **典型教育业务重心** | **学校[[Scaling Up\|规模化]]改扩建、系统级课程改革、全套测评体系、职业培训** | [[Education for All\|全民教育]]规范宣示、弱势群体包容、和平教育指南 | [[Foundational Literacy and Numeracy\|基础读写算]]试点项目、奖学金、特定地缘目标国援助 |
 
 ---
 
@@ -144,7 +146,7 @@ updated: 2026-12-05
 > **组织学习的双重断裂与考核异化** 探讨多边开发银行在内部项目设计知识积累与基层实际执行管理之间存在的鲜明悖论，揭示其重投入轻产出的官僚激励机制。
 
 > [!claim] [[Argument_Castro_2009_MultilateralBanks|Castro (2009)]]
-> **设计端敏捷吸收与执行端制度性失聪的二元悖论** 卡斯特罗与维尔迪斯科（Castro & Verdisco, 2000）针对[[Inter-American Development Bank|泛美开发银行]]全量教育项目组合的实证研究揭示了一个触目惊心的体制割裂：在“项目设计”（Project Design）维度，多边开发银行展现出高度成熟的学习型组织特征，新贷款项目总是能够迅速吸纳过往同类贷款的成败教训，并在文本中融入最前沿的教育政策构想；然而在“项目执行与管理”（Implementation）维度，多边银行却呈现出惊人的非学习型组织僵化。繁复冗长的报销凭证审核、对小额贪腐的极度恐慌、机械死板的会计核查以及配套资金拨付卡壳等老问题，在长达几十年的借贷周期中反复重演。更为严重的是，银行内部的官僚激励完全绑定于“资金拨付率”（Disbursement）与“物理投入指标”（学校是否建成、计算机与教材是否买足）；一旦资金耗尽、硬件验收合格，管理层便宣布大功告成，而对于学生学业是否提升、教师课堂教学是否改善等真正关乎教育发展的产出指标，各方均缺乏追问与问责动力，导致最关键的体制改革成分往往在执行中名存实亡。[[Argument_Castro_2009_MultilateralBanks|(Castro, 2009, pp. 470–472)]]
+> **设计端敏捷吸收与执行端制度性失聪的二元悖论** 卡斯特罗与维尔迪斯科（Castro & Verdisco, 2000）针对[[Inter-American Development Bank|泛美开发银行]]全量教育项目组合的实证研究揭示了一个触目惊心的体制割裂：在“项目设计”（Project Design）维度，多边开发银行展现出高度成熟的[[Learning Organization|学习型组织]]特征，新贷款项目总是能够迅速吸纳过往同类贷款的成败教训，并在文本中融入最前沿的教育政策构想；然而在“项目执行与管理”（Implementation）维度，多边银行却呈现出惊人的非学习型组织僵化。繁复冗长的报销凭证审核、对小额贪腐的极度恐慌、机械死板的会计核查以及配套资金拨付卡壳等老问题，在长达几十年的借贷周期中反复重演。更为严重的是，银行内部的官僚激励完全绑定于“资金拨付率”（Disbursement）与“物理投入指标”（学校是否建成、计算机与教材是否买足）；一旦资金耗尽、硬件验收合格，管理层便宣布大功告成，而对于学生学业是否提升、教师课堂教学是否改善等真正关乎教育发展的产出指标，各方均缺乏追问与问责动力，导致最关键的体制改革成分往往在执行中名存实亡。[[Argument_Castro_2009_MultilateralBanks|(Castro, 2009, pp. 470–472)]]
 
 ---
 

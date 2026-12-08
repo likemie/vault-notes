@@ -9,7 +9,7 @@ title: "Argument_Slavin_2019_EducPsychol"
 argument_key: "Argument_Slavin_2019_EducPsychol"
 argument_display_title: "How evidence-based reform will transform research and practice in education"
 argument_kind: "journal-article"
-argument_related_count: 102
+argument_related_count: 105
 argument_related_level: 10
 argument_related_stars: "💎💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -36,7 +36,9 @@ related_concepts:
   - "[[Response to Intervention]]"
   - "[[Response to Proven Instruction]]"
   - "[[Tiered Evidence Grants]]"
+  - "[[Scaling Up]]"
   - "[[Clinical Trial]]"
+  - "[[Evidence-Based Medicine]]"
   - "[[Variable]]"
   - "[[Operationalization]]"
   - "[[Construct]]"
@@ -108,6 +110,7 @@ related_facts:
   - "[[Best Evidence Encyclopedia]]"
   - "[[Evidence for ESSA]]"
   - "[[Institute of Education Sciences]]"
+  - "[[Center for Research and Reform in Education]]"
   - "[[National Diffusion Network]]"
   - "[[Title I of the Elementary and Secondary Education Act]]"
   - "[[National Center for Education Evaluation and Regional Assistance]]"
@@ -139,7 +142,7 @@ related_persons:
   - "[[Nancy Madden]]"
 status: draft
 created: 2026-05-01
-updated: 2026-11-11
+updated: 2026-12-08
 ---
 ---
 
@@ -162,10 +165,10 @@ updated: 2026-11-11
 > | **[[Evidence-Based Reform\|证据本位改革理论]]**<br>[[Evidence-Based Reform]] | 将实证证据确立为教育产品与服务采购准入核心标准的政策理论框架。 |
 > | **良性循环模型**<br>Virtuous Cycle Model | 借鉴医学与农业发展史，阐释政策激励、采纳循证方案、驱动研发投资与产出更优方案之间的自我强化演进机制。 |
 > | **[[Response to Intervention\|干预反应模型]]**<br>[[Response to Intervention]] | 剖析传统 RTI 实施失效的症结，提供以三层金字塔（[[Top Institute for Evidence-Based Education Research\|TIER]] 1/2/3）组织预防与干预方案的结构化蓝图。 |
-> | **[[Tiered Evidence Grants\|分层资助管线理论]]**<br>Tiered Evidence Framework | 阐明按研发成熟度（开发、验证与规模化阶段）梯度匹配公共财政资源的机制设计。 |
+> | **[[Tiered Evidence Grants\|分层资助管线理论]]**<br>Tiered Evidence Framework | 阐明按研发成熟度（开发、验证与[[Scaling Up\|规模化]]阶段）梯度匹配公共财政资源的机制设计。 |
 
 > [!warrant]- 理论如何支撑论证
-> [[Robert Slavin\|罗伯特·斯莱文]]（Robert E. Slavin）以医学[[Clinical Trial\|临床试验]]与循证医学的制度演进为参照，将教育决策从政治信念与人际口碑转向因果效能实证。通过将政策杠杆（[[Every Student Succeeds Act\|ESSA]] 证据分级）与具体的教学干预谱系（[[Response to Proven Instruction\|RTPI]] 金字塔）相结合，论证了只有当证据被内嵌于具体的教材、技术与教师专业发展方案中时，大规模提升教学质量才具备现实可行性。
+> [[Robert Slavin\|罗伯特·斯莱文]]（Robert E. Slavin）以医学[[Clinical Trial\|临床试验]]与[[Evidence-Based Medicine|循证医学]]的制度演进为参照，将教育决策从政治信念与人际口碑转向因果效能实证。通过将政策杠杆（[[Every Student Succeeds Act\|ESSA]] 证据分级）与具体的教学干预谱系（[[Response to Proven Instruction\|RTPI]] 金字塔）相结合，论证了只有当证据被内嵌于具体的教材、技术与教师专业发展方案中时，大规模提升教学质量才具备现实可行性。
 
 > [!index-table] 核心[[Variable\|变量]][[Operationalization\|操作化]]定义与编码规程
 > | [[Variable\|变量]]维度与分类 | [[Construct\|理论构念]]与操作化定义 | 核心教学规程、典型测量工具与纳入案例 |
@@ -275,7 +278,7 @@ updated: 2026-11-11
 > | 平台名称 | 主管/运营机构 | 核心目标受众 | 审查标准与特征 | 响应与更新周期 |
 > |---|---|---|---|---|
 > | **[[What Works Clearinghouse\|强效清算中心（WWC）]]** | 美国教育部 [[Institute of Education Sciences\|IES]] | 政策制定者、研究者 | 官方权威基准；侧重因果效度评级；未直接对齐 ESSA 拨款法条 | 较慢（更新周期常以年计） |
-> | **[[Best Evidence Encyclopedia\|最佳证据百科全书（BEE）]]** | 约翰斯·霍普金斯大学 CRRE | 学术界、高等教育学者 | 全面学术性[[Systematic Review\|系统综述]]；覆盖各学段学科有效性综合 | 稳定学术发表周期 |
+> | **[[Best Evidence Encyclopedia\|最佳证据百科全书（BEE）]]** | 约翰斯·霍普金斯大学 [[Center for Research and Reform in Education\|CRRE]] | 学术界、高等教育学者 | 全面学术性[[Systematic Review\|系统综述]]；覆盖各学段学科有效性综合 | 稳定学术发表周期 |
 > | **[[Evidence for ESSA\|Evidence for ESSA 平台]]** | 约翰斯·霍普金斯大学 CRRE | 校长、学区总监、州教育厅 | 专为[[School Leadership\|学校领导]]者设计；直观呈现项目简介、人口特征、成本与 ESSA 证据等级徽章；月活跃用户超 7 万 | 极快（新研究发布 1 个月内入库） |
 
 > [!sub-claim] 3. 法定证据标准与财政杠杆重塑采纳激励

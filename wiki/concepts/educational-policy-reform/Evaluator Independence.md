@@ -10,10 +10,10 @@ aliases:
 summary: "要求实证干预评估由与项目开发者无经济利益或学术隶属关联的独立团队完成的方法学准则，用于消除研发者自研自评导致的效应量夸大并确立循证最高认证。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 49
-related_level: 4
-related_stars: "💎⭐"
-related_color: "#fdba74"
+related_count: 51
+related_level: 5
+related_stars: "💎⭐⭐"
+related_color: "#fecdd3"
 tags:
   - subject/educational-policy-reform
   - research-ethics
@@ -24,9 +24,11 @@ related_concepts:
   - "[[Hawthorne Effect]]"
   - "[[Implementation Fidelity]]"
   - "[[Evidence-Based Education]]"
+  - "[[Student Attitude]]"
   - "[[Conflict of Interest in Research]]"
   - "[[Proof of Concept Programs]]"
   - "[[Developer-Made Measures]]"
+  - "[[Selection Bias]]"
   - "[[Publication Bias]]"
   - "[[Causality]]"
   - "[[Statistical Analysis Plan]]"
@@ -79,7 +81,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-08-22
-updated: 2026-11-11
+updated: 2026-12-08
 ---
 
 ---
@@ -95,7 +97,7 @@ updated: 2026-11-11
 > - **边界** 独立性并不完全排除研发者；研发者通常需要深度参与方案理论阐述、师资培训与[[Implementation Fidelity\|实施保真度]]监控，但严禁干涉[[Random Assignment\|随机化]]分配、主效应测量与统计分析。
 
 > [!citation-card] 独立评估的防偏倚核心价值
-> 评估者独立性是防止[[Evidence-Based Education\|循证教育]]沦为商业课程推销与学术声誉合谋的核心安全阀。当且仅当一个项目能在没有原撰写者悉心呵护、由持怀疑态度的独立团队在常态学校中成功复制时，其因果有效性才真正具备向全社会推广的公信力。[[Argument_Wadhwa_2024_RER\|(Wadhwa et al., 2024, pp. 11–15)]]
+> 评估者独立性是防止[[Evidence-Based Education\|循证教育]]沦为商业课程推销与学术声誉合谋的核心安全阀。当且仅当一个项目能在没有原撰写者悉心呵护、由持怀疑[[Student Attitude|态度]]的独立团队在常态学校中成功复制时，其因果有效性才真正具备向全社会推广的公信力。[[Argument_Wadhwa_2024_RER\|(Wadhwa et al., 2024, pp. 11–15)]]
 >
 > *Evaluator independence requires that [[Efficacy Trial\|Efficacy Trials]] be conducted by researchers with no financial, intellectual property, or personal ties to program developers. It protects evidence systems against developer bias, selective outcome reporting, and artificially inflated effect sizes.*
 
@@ -121,7 +123,7 @@ updated: 2026-11-11
 > [!feature] 研发者自评导致[[Effect Size\|效应量]]系统性虚高的四大偏倚机制
 > - **定制化与自编测验偏好（[[Developer-Made Measures]]）** 开发者倾向于采用与自身课程大纲高度贴合的自编测验，导致表观效应量较独立统考夸大 50% 至 100%。[[Argument_Wadhwa_2024_RER\|(Wadhwa et al., 2024, pp. 11–15)]]
 > - **超常规实施投入与[[Hawthorne Effect\|霍桑效应]]溢出（Super-Realization & Hawthorne Effect）** 开发者亲自下场提供高频现场督导与情感支持，激发出非典型教学热情，常态采购中不可复制。
-> - **隐性选择偏差与标杆校筛选（Cooperation Selection Bias）** 开发者倾向于挑选对自身理念高度认同的标杆学校参与试验，人为回避薄弱校的常态实施阻力。
+> - **隐性[[Selection Bias|选择偏差]]与标杆校筛选（Cooperation Selection Bias）** 开发者倾向于挑选对自身理念高度认同的标杆学校参与试验，人为回避薄弱校的常态实施阻力。
 > - **[[Publication Bias\|发表偏倚]]与选择性报告（Selective Outcome Reporting）** 面对商业化与学术声誉压力，不利或不显著的测验子项更易被隐匿，仅汇报显著的正向结果。[[Argument_Edovald_Nevill_2021_ECNUROE\|(Edovald & Nevill, 2021, p. 53)]]
 
 > [!logic-map]- 独立评估全流程防护机制

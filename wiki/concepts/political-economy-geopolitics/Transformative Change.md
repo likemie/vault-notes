@@ -10,7 +10,7 @@ aliases:
 summary: "Schot and Steinmueller（2018）提出的第三个创新政策范式，认为创新系统范式在面对气候变化等棘手问题时过于被动，政策应从修复系统失灵升级为主动推动方向性变革"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 14
+related_count: 16
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -28,8 +28,10 @@ related_concepts:
   - "[[Absorptive Capacity]]"
   - "[[Directionality of Innovation]]"
   - "[[Reflexivity]]"
+  - "[[Scaling Up]]"
   - "[[Mission-Oriented Innovation Policy]]"
   - "[[Emergence]]"
+  - "[[Horizontal Coordination]]"
 related_theories:
   - "[[Systems of Innovation]]"
 related_methods:
@@ -42,7 +44,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-05-27
-updated: 2026-10-22
+updated: 2026-12-08
 ---
 
 > [!info] 定义
@@ -79,7 +81,7 @@ updated: 2026-10-22
 > 与系统范式的关键区别：系统范式关注的是"阻碍创新发生的障碍是什么"（诊断问题）；变革转型范式关注的是"创新应该被引导到哪里"（设定方向）。前者像修理工，后者像导航员。
 
 此外，变革转型范式的核心操作机制包括（pp.33–34）：
-- **实验与学习** 系统各层面的实验、多样化行动者的经验积累、实验成果的规模化路径——这些是变革转型的中心活动
+- **实验与学习** 系统各层面的实验、多样化行动者的经验积累、实验成果的[[Scaling Up|规模化]]路径——这些是变革转型的中心活动
 - **多路径并存** 没有"唯一正确"的转型路径——颠覆性变革将涉及多方行动者协商替代路径
 - **深度学习** 不仅是技术学习，还包括对自身根深蒂固的偏好和惯例进行批判性反思——认识到人们倾向于维持现状而非追求变革机会
 
@@ -106,7 +108,7 @@ updated: 2026-10-22
 
 > [!warning] 争议与批评
 > - **实施证据不足** 变革转型目前更多是一种规范性愿景（normative vision）而非已验证的政策框架——"仍处于起步阶段，几乎没有广泛实施的实例"（Lindner et al., 2024）（p.34）
-> - **对政府能力的要求可能过高** 主动引导方向性变革要求政府具备远超传统政策工具的战略规划、跨部门协调和社会选择能力——这在政治极化和短期选举周期下是否可行存在疑问
+> - **对政府能力的要求可能过高** 主动引导方向性变革要求政府具备远超传统政策工具的战略规划、[[Horizontal Coordination|跨部门协调]]和社会选择能力——这在政治极化和短期选举周期下是否可行存在疑问
 > - **民主合法性问题** 谁来决定"正确"的方向？变革转型隐含的"政府引导"逻辑可能与多元民主中的利益协商过程存在张力
 > - **与传统创新政策的兼容性** 如何在实践中平衡"自由探索"与"方向引导"——如果所有研究都要求服务于特定社会目标，可能挤压好奇心驱动的基础研究空间
 

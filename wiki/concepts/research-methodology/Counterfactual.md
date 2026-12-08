@@ -10,9 +10,9 @@ aliases:
 summary: "因果推断中通过构建与设想原因不存在时的潜在结果以识别真实因果效应的核心推理机制，在实证研究中依托控制组与随机分配构建无偏反事实代理"
 type: concept
 domain: "research-methodology"
-related_count: 66
-related_level: 6
-related_stars: "💎💎"
+related_count: 70
+related_level: 7
+related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
 tags:
   - subject/research-methodology
@@ -23,6 +23,7 @@ related_concepts:
   - "[[Causality]]"
   - "[[Variable]]"
   - "[[Order Effects]]"
+  - "[[Selection Bias]]"
   - "[[Internal Validity]]"
   - "[[Independent Variable]]"
   - "[[Operationalization]]"
@@ -33,6 +34,7 @@ related_concepts:
   - "[[Homophily]]"
   - "[[Preregistration]]"
   - "[[Philosophical Aesthetics]]"
+  - "[[Scaling Up]]"
   - "[[Clinical Trial]]"
   - "[[Evidence-Based Education]]"
   - "[[Evidence Standards]]"
@@ -41,6 +43,7 @@ related_concepts:
   - "[[Heterogeneity]]"
   - "[[Ontology]]"
   - "[[Hawthorne Effect]]"
+  - "[[Mimesis]]"
   - "[[Logic Model]]"
   - "[[Cooperative Integrated Reading and Composition]]"
   - "[[Statistical Analysis Plan]]"
@@ -80,6 +83,7 @@ related_facts:
   - "[[Education Endowment Foundation]]"
   - "[[National Institutes of Health]]"
   - "[[ISRCTN]]"
+  - "[[McKinsey & Company]]"
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch04]]"
   - "[[Argument_Slavin_2019_EducPsychol]]"
@@ -95,7 +99,7 @@ related_instruments:
 confidence: high
 status: draft
 created: 2026-06-17
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
@@ -115,7 +119,7 @@ updated: 2026-12-07
 
 > [!boundary]- 概念边界
 > - 不等于 单纯前[[Pre-test and Post-test\|后测]]对比（Pre-post Comparison） — 前后测只记录了干预组自身随时间推移的变化，混杂了学生生理心理自然成熟、测试[[Order Effects\|练习效应]]与外部环境干扰，缺乏真正的无干预反事实对照。
-> - 不等于 观察性统计相关与[[Covariate Adjustment\|协变量调整]] — 统计回归控制虽然能在数学上调整已知可测混淆因素，但无法排除未观测混淆变量（Unobserved Confounders）与选择偏差，不能等同于实验诱导的反事实状态。
+> - 不等于 观察性统计相关与[[Covariate Adjustment\|协变量调整]] — 统计回归控制虽然能在数学上调整已知可测混淆因素，但无法排除未观测混淆变量（Unobserved Confounders）与[[Selection Bias|选择偏差]]，不能等同于实验诱导的反事实状态。
 > - 不等于 纯思辨性哲学思想实验 — 现代实证科学中的反事实要求通过大样本[[Randomised Controlled Trials\|随机对照试验]]（Randomised Controlled Trial, RCT）或高质量准实验，在真实世界中构建可度量、可复现的实体对照组代理。
 
 ---
@@ -197,7 +201,7 @@ updated: 2026-12-07
 > **学校组织生态下的宏观反事实与多层统计结构** 探讨教育改革如何突破微观个体反事实的局限，在学校与班级整群层面构建具有政策意义的常态对照基准。
 
 > [!claim] [[Robert Slavin\|Slavin, R.]] E.
-> **整群试验中常规教学对照（[[Business as Usual\|BAU]]）的反事实实质与多层嵌套校正** 教育政策改革中的因果验证不能依赖抽象教学原则，而必须依托整校层面的整群[[Randomised Controlled Trials\|随机对照试验]]。在整校改革中，控制组所代表的反事实确立为各校正在实施的真实常规教学（[[Business as Usual]], BAU）。由于学生嵌套于班级、班级嵌套于学校，反事实比较必须采用[[Hierarchical Linear Model\|多层线性模型]]（Hierarchical Linear Modeling, HLM）进行方差分解，纠正群聚效应导致的自由度虚高；只有在全校生态中经受住与 BAU 的反事实对照检验，干预措施才具备真正向全[[Philosophical Aesthetics|美学]]校规模化推广的有效性。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, pp. 22–23, 26–27)]]
+> **整群试验中常规教学对照（[[Business as Usual\|BAU]]）的反事实实质与多层嵌套校正** 教育政策改革中的因果验证不能依赖抽象教学原则，而必须依托整校层面的整群[[Randomised Controlled Trials\|随机对照试验]]。在整校改革中，控制组所代表的反事实确立为各校正在实施的真实常规教学（[[Business as Usual]], BAU）。由于学生嵌套于班级、班级嵌套于学校，反事实比较必须采用[[Hierarchical Linear Model\|多层线性模型]]（Hierarchical Linear Modeling, HLM）进行方差分解，纠正群聚效应导致的自由度虚高；只有在全校生态中经受住与 BAU 的反事实对照检验，干预措施才具备真正向全[[Philosophical Aesthetics|美学]]校[[Scaling Up|规模化推广]]的有效性。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, pp. 22–23, 26–27)]]
 
 ---
 
@@ -240,7 +244,7 @@ updated: 2026-12-07
 
 > [!warning|limits] 适用局限
 > - **[[Causality\|因果推断]]基本问题的[[Ontology\|本体论]]限制** 任何个体层面的反事实状态均无法被直接观测，所有实证估计本质上都是基于群体可比性假设的统计近似（Holland, 1986）。
-> - **对照组污染与[[Hawthorne Effect\|霍桑效应]]** 在学校实地研究中，控制组教师可能通过非正式交流模仿实验组做法（对照污染），或因意识到处于对照状态而改变日常行为（霍桑效应/补偿性均等），从而扭曲真实的反事实基准。[[Argument_Edovald_Nevill_2021_ECNUROE\|(Edovald & Nevill, 2021, pp. 54–55)]]
+> - **对照组污染与[[Hawthorne Effect\|霍桑效应]]** 在学校实地研究中，控制组教师可能通过非正式交流[[Mimesis|模仿]]实验组做法（对照污染），或因意识到处于对照状态而改变日常行为（霍桑效应/补偿性均等），从而扭曲真实的反事实基准。[[Argument_Edovald_Nevill_2021_ECNUROE\|(Edovald & Nevill, 2021, pp. 54–55)]]
 > - **非实验情境下的混淆假设风险** 在缺乏[[Random Assignment\|随机分配]]的观察性研究中，反事实推论极度依赖“可忽略性假设”（Ignorability），若遗漏关键未测[[Variable\|变量]]，反事实估计将产生严重系统性偏倚。
 > - **反事实对照组强度盲区** 现行教育证据审查机制严审研究的[[Internal Validity\|内部效度]]与偏倚控制，却普遍未审查反事实对照组本身是否具备证据支持、清晰[[Logic Model\|逻辑模型]]或足够使用强度（Jacob et al., 2019）；与低质量、低强度常规方案对照的干预在实验评比中天然占优，而与成熟高强度方案竞争的项目反而更难达标。[[Argument_Ross_Morrison_2021_ECNUROE\|(Ross & Morrison, 2021, p. 112)]]
 
@@ -282,5 +286,5 @@ updated: 2026-12-07
 > - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch04\|Cohen et al. (2011)]] — 阐述教育研究中[[Causality\|因果推断]]的[[Epistemology\|认识论]]演进，系统辨析休谟时间先后性与麦基反事实判准，界定实验控制组作为反事实代理的操作逻辑。
 > - [[Argument_Slavin_2019_EducPsychol\|Slavin (2019)]] — 论证全校教育改革在真实学校生态中以常规教学（[[Business as Usual\|BAU]]）为反事实基准的重要性，确立整群[[Randomised Controlled Trials\|随机对照试验]]与[[Hierarchical Linear Model\|多层线性模型]]在循证改革中的方法学支柱地位。
 > - [[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald and Nevill (2021)]] — 解构英国[[Education Endowment Foundation\|教育捐赠基金会]]（EEF）大规模学校实地试验中的反事实构建与质量评估规范，实证分析自编测验扭曲反事实反差的风险及独立标准化测量的治理价值。
-> - [[Argument_Barrenechea_2023_JEC|Barrenechea et al. (2023)]] — 结合批评[[Document|文献]]指出麦肯锡[[System-Wide Improvement|全系统改进]]阶段论缺乏严格的因果检验与反事实对照，将横向经验类比包装为具有普适指导力的因果法则。
+> - [[Argument_Barrenechea_2023_JEC|Barrenechea et al. (2023)]] — 结合批评[[Document|文献]]指出[[McKinsey & Company|麦肯锡]][[System-Wide Improvement|全系统改进]]阶段论缺乏严格的因果检验与反事实对照，将横向经验类比包装为具有普适指导力的因果法则。
 > - [[Argument_Ross_Morrison_2021_ECNUROE|Ross and Morrison (2021)]] — 指出美国正式教育证据审查普遍忽视反事实对照组自身的证据基础、逻辑模型与使用强度（引述 Jacob et al., 2019），导致对照基线质量差异直接扭曲项目有效性评级（p. 112）。

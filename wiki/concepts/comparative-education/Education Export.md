@@ -8,7 +8,7 @@ aliases:
 summary: "主权国家或教育机构将课程、学位、师资培训与教育科技等要素打包为商业产品面向国际市场有偿输出的跨国实践。在竞争国家与整合营销语境下，政策制定者借助 PISA 等测评声誉构建国家品牌与商业需求赤字，推动公立教育从福利公物向市场化出口资产重组，但伴生着优劣他者建构与不可证伪话术神话等伦理张力。"
 type: concept
 domain: "comparative-education"
-related_count: 41
+related_count: 43
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Educational Privatisation]]"
   - "[[Student Mobility]]"
   - "[[Competition State]]"
+  - "[[Scaling Up]]"
   - "[[International Education Hubs]]"
   - "[[Document]]"
   - "[[Falsification]]"
@@ -56,6 +57,7 @@ related_persons: []
 related_facts:
   - "[[Finnish Government Education Export Programme]]"
   - "[[PISA]]"
+  - "[[Organisations of the World of Work]]"
   - "[[EU]]"
   - "[[Education Finland]]"
   - "[[GATS and Trade in Education Services]]"
@@ -69,7 +71,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-08
-updated: 2026-11-19
+updated: 2026-12-08
 ---
 
 ---
@@ -97,13 +99,13 @@ updated: 2026-11-19
 > | 维度 | 教育出口（Education Export） | 教育国际援助（Educational Aid） | 跨境[[Student Mobility\|学生流动]]（International Student Mobility） |
 > |---|---|---|---|
 > | **核心动机** | 创造外汇收入、拓展国家产业腹地、服务[[Competition State\|竞争国家]]战略 | 履行人道主义责任、推进全球教育公平与外交结盟 | 个体获取优质文凭、国际社会资本与移民机会 |
-> | **交易机制** | 市场化合同交付、服务定价、商业授权或许可 | 官方发展援助（ODA）、赠款或低息项目贷款 | 自费学费支付、奖学金赞助与跨境签证许可 |
+> | **交易机制** | 市场化合同交付、服务定价、商业授权或许可 | 官方发展援助（[[Organisations of the World of Work\|ODA]]）、赠款或低息项目贷款 | 自费学费支付、奖学金赞助与跨境签证许可 |
 > | **制度影响** | 推动公立学校建立企业法人、松绑学费立法限制 | 强化受援国对外部标准的依赖与合规问责 | 推动高校国际化排名、迎合留学生消费偏好 |
 
 ---
 
 > [!feature] 核心要素
-> - **教育服务产品化（Productisation）** 将高度情境化的学校教学、课程大纲、教师培训规程与数字教学平台解构为可独立交付、可规模化复制的标准化商品模块，规划出教师培训、考察旅游、学校管理咨询、环境与课程设计标准、海外校区办学及教育科技六大产品序列。[[Argument_Kuortti_2025_JEdPolicy|(Kuortti, 2025, pp. 388–389)]]; [[Argument_Yang_2023_ICE|(杨明全和邓丽, 2023, p. 7)]]
+> - **教育服务产品化（Productisation）** 将高度情境化的学校教学、课程大纲、教师培训规程与数字教学平台解构为可独立交付、可[[Scaling Up|规模化]]复制的标准化商品模块，规划出教师培训、考察旅游、学校管理咨询、环境与课程设计标准、海外校区办学及教育科技六大产品序列。[[Argument_Kuortti_2025_JEdPolicy|(Kuortti, 2025, pp. 388–389)]]; [[Argument_Yang_2023_ICE|(杨明全和邓丽, 2023, p. 7)]]
 > - **法规松绑与法律豁免** 破除免费公立教育立法限制，允许公立院校对非[[EU|欧盟]]或非本国公民收取全额学费，并允许公立学校设立商业化外围公司。[[Argument_Kuortti_2025_JEdPolicy|(Kuortti, 2025, pp. 382–383)]]
 > - **公私混合产业生态建构** 构建由教育与文化部、外交部、私营中介公司与公立院校共同参与的集群网络（如 [[Education Finland]]），统一实施质量认证与品牌协同。[[Argument_Kuortti_2025_JEdPolicy|(Kuortti, 2025, pp. 390–392)]]; [[Argument_Yang_2023_ICE|(杨明全和邓丽, 2023, p. 7)]]
 > - **教职人员主体化重塑（Subjectification）** 通过官方资助的商业化微专业培训，促使公立教师与教育管理者习得商业谈判、成本核算与海外市场推广技能，向教育企业家角色转型。[[Argument_Kuortti_2025_JEdPolicy|(Kuortti, 2025, pp. 389–390)]]

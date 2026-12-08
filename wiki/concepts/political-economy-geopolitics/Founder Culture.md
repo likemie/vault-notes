@@ -8,7 +8,7 @@ aliases:
 summary: "指源自高科技创业生态与国家战略工程实践的组织治理范式；其核心特征在于确立权责对称与切身利益担当（Skin in the Game），破除公职禁欲主义与程序合规迷思，倡导以物理世界实质战略产出（如建造潜艇、降低疾病、消除犯罪）为最高判准，被卡普与扎米斯卡视为重塑公共治理、打破创新荒漠与重建技术共和国的核心制度手段。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 35
+related_count: 38
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -32,7 +32,10 @@ related_concepts:
   - "[[Competitiveness]]"
   - "[[Social Regime]]"
   - "[[Alienation]]"
+  - "[[Entrepreneurial Ecosystem]]"
   - "[[Hard Power]]"
+  - "[[Asceticism]]"
+  - "[[Scaling Up]]"
   - "[[Consumer Internet]]"
   - "[[Sage]]"
   - "[[Epistemology]]"
@@ -63,7 +66,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-08
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
@@ -147,7 +150,7 @@ updated: 2026-12-07
 ---
 
 > [!concept-proposition] 命题二｜将创始人文化引入政府是消灭[[Innovation Desert|创新荒漠]]与重建[[Technological Republic|技术共和国]]的组织先决条件
-> **体制改革与技术重塑探讨** 探讨如何将科技创业生态中的创新精神迁移至公共管理，打通国家机器与前沿技术生态之间的体制壁垒。
+> **体制改革与技术重塑探讨** 探讨如何将科技[[Entrepreneurial Ecosystem|创业生态]]中的创新精神迁移至公共管理，打通国家机器与前沿技术生态之间的体制壁垒。
 
 > [!claim] Karp, A. & Zamiska, N.
 > **所有权社会重塑公共部门断言** 卡普与扎米斯卡强调，光靠呼吁技术投资无法拯救公共部门，必须从根本上改造政府文化。通过吸纳科技界最具效能的创始人文化与建立所有权社会，公共部门才能打破视技术为风险的防卫壁垒，主动部署前沿工程方案，最终重建兼具民主价值与硬核国家能力的[[Technological Republic|技术共和国]]。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch01|(Karp & Zamiska, 2025, pp. 14–15)]]; [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch15|(Karp & Zamiska, 2025, p. 178)]]
@@ -183,7 +186,7 @@ updated: 2026-12-07
 > |---|---|---|---|
 > | **权责对称命题** | 领导权必须与切身成败利益深度捆绑，反对免责型官僚避险 | 公共部门人事改革、行政问责制重塑 | [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch15\|Karp & Zamiska (2025, p. 178)]] |
 > | **组织重塑命题** | 将科技界创始人文化引入公共管理是打破[[Innovation Desert\|创新荒漠]]的体制前提 | 智慧城市治理、国防与治安技术采办 | [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch01\|Karp & Zamiska (2025, pp. 14–15)]] |
-> | **实干激励与包容命题** | 破除公职禁欲主义与合规猎巫，以权责对称薪酬与容错空间保护实干领袖 | 国家战略工程采办、高精尖公共部门薪酬改革 | [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch16\|Karp & Zamiska (2025, pp. 181–183, 187–189)]] |
+> | **实干激励与包容命题** | 破除公职[[Asceticism\|禁欲主义]]与合规猎巫，以权责对称薪酬与容错空间保护实干领袖 | 国家战略工程采办、高精尖公共部门薪酬改革 | [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch16\|Karp & Zamiska (2025, pp. 181–183, 187–189)]] |
 > | **长期创新溢价命题** | 创始人治理通过长程托管与奥德修斯自我约束创造显著超额回报与突破性专利 | 高科技产业创新、资本市场长期治理评估 | [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch18\|Karp & Zamiska (2025, pp. 209–210)]] |
 > | **所有权社会体制命题** | 全员股权激励打破传统劳资雇佣异化，构建利益攸关的共同所有者体制 | 现代企业治理机制、公共创新公社体制设计 | [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch18\|Karp & Zamiska (2025, pp. 210–212)]] |
 
@@ -194,7 +197,7 @@ updated: 2026-12-07
 > - **1970s–1990s — 硅谷高科技创业生态的“商业创始人[[Paradigm|范式]]”** 随着风险投资与车库创业兴起，创始人文化作为对抗东海岸传统[[Bureaucracy|科层制]]公司的敏捷创新模式确立，强调股权激励、极度扁平化与使命驱动。
 > - **1990s — 硅谷全员股权与“所有权社会”微观体制确立** 硅谷科技创业生态打破少数合伙人分红传统，广泛推行全员股权激励，将普通雇员转变为共同所有者，奠定现代科技创新公社的微观制度基石。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch18|(Karp & Zamiska, 2025, pp. 210–212)]]
 > - **1990s — 新加坡[[Lee Kuan Yew|李光耀]]的“创始人国家治理模式”** 李光耀将高科技与现代企业的创始人治理逻辑引入国家建构，确立部长与高级公务员顶尖市场薪酬对标机制，打造全球最高效廉洁的公共管理体系。
-> - **2000s–2010s — 科技巨头规模化与公关避险异化** 硅谷成熟后部分大企业陷入官僚化与公关避险，创始人精神在[[Consumer Internet|消费互联网]]轻应用中部分退化为纯粹的公关表演。
+> - **2000s–2010s — 科技巨头[[Scaling Up|规模化]]与公关避险异化** 硅谷成熟后部分大企业陷入官僚化与公关避险，创始人精神在[[Consumer Internet|消费互联网]]轻应用中部分退化为纯粹的公关表演。
 > - **2025 年 — 国家政治哲学与[[Technological Republic|技术共和国]]维度的系统重塑** 卡普与扎米斯卡（[[Argument_Karp_Zamiska_2025_Technological_Republic|Karp & Zamiska, 2025]]）将创始人文化从纯粹商业语境提升为国家治理与文明重构工具；通过融合创始人长期审美裁量、奥德修斯式制度自我约束、斯文森 300 年长程资产托管哲学与全员股权制度，主张打破公职禁欲迷思与[[Procedural Piety|程序虔敬]]，以权责对称重塑公共部门，消灭[[Innovation Desert|创新荒漠]]。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch01|(Karp & Zamiska, 2025, pp. 14–15)]]; [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch15|(Karp & Zamiska, 2025, p. 178)]]; [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch16|(Karp & Zamiska, 2025, pp. 181–189)]]; [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch18|(Karp & Zamiska, 2025, pp. 209–212)]]
 
 ---

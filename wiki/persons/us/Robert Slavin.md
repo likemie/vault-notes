@@ -10,10 +10,10 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 44
-person_related_level: 4
-person_related_stars: "💎⭐"
-person_related_color: "#fce7f3"
+person_related_count: 50
+person_related_level: 5
+person_related_stars: "💎⭐⭐"
+person_related_color: "#ffedd5"
 born: "1950"
 died: "2021"
 lifespan: "1950–2021"
@@ -35,14 +35,17 @@ related_concepts:
   - "[[Cooperative Learning]]"
   - "[[Evidence Standards]]"
   - "[[Positivism]]"
-  - "[[Chain of Evidence]]"
+  - "[[Scaling Up]]"
   - "[[Paradigm]]"
+  - "[[Selection Bias]]"
+  - "[[Scientifically Based Research]]"
   - "[[Developer-Made Measures]]"
   - "[[Neoliberalism]]"
   - "[[Phronesis]]"
   - "[[Cognitive Deskilling]]"
   - "[[Internal Validity]]"
   - "[[Response to Proven Instruction]]"
+  - "[[Determinism]]"
   - "[[Publication Bias]]"
 related_theories: []
 related_methods:
@@ -52,6 +55,7 @@ related_methods:
   - "[[Baseline Standardized Mean Difference]]"
   - "[[Effect Size]]"
   - "[[Random Assignment]]"
+  - "[[Ethnography]]"
   - "[[Meta-meta-analysis]]"
 related_instruments: []
 related_persons:
@@ -61,6 +65,7 @@ related_persons:
   - "[[Gert Biesta]]"
   - "[[Robert Cowen]]"
 related_facts:
+  - "[[Center for Research and Reform in Education]]"
   - "[[Success for All]]"
   - "[[Best Evidence Encyclopedia]]"
   - "[[Evidence for ESSA]]"
@@ -77,16 +82,17 @@ related_arguments:
   - "[[Argument_Slavin_2002_ER]]"
   - "[[Argument_Slavin_2019_EducPsychol]]"
   - "[[Argument_Slavin_2021_ECNUROE]]"
+  - "[[Argument_Biesta_2010_SPE]]"
 confidence: high
 status: active
 created: '2026-05-01'
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 美国约翰霍普金斯大学（Johns Hopkins University）教育研究与改革中心（CRRE）主任，教育心理学家，2018 年美国心理学会（APA）第 15 分会 **E. L. Thorndike 终身成就奖** 获得者。
+> - **身份位置** 美国约翰霍普金斯大学（Johns Hopkins University）教育研究与改革中心（[[Center for Research and Reform in Education|CRRE]]）主任，教育心理学家，2018 年美国心理学会（APA）第 15 分会 **E. L. Thorndike 终身成就奖** 获得者。
 > - **核心角色** 当代 **[[Evidence-Based Education\|证据本位教育]]改革（[[Evidence-Based Reform\|EBR]]）运动的最核心倡导者与开创者**，[[Success for All]] 整体学校改革联合创始人；推动教育实证研究摆脱“主观时尚钟摆”，确立以医学[[Clinical Trial\|临床试验]]为蓝本的[[Causality\|因果推断]]、实验评估与[[Meta-analysis\|元分析]]标准体系。
 > - **代表贡献** 创立全美实施规模最大的循证[[Reading Programs|阅读项目]]之一 [[Success for All]]；创办[[Best Evidence Encyclopedia\|最佳证据百科全书]]（[[Best Evidence Encyclopedia\|BEE]]）与 [[Evidence for ESSA]] 平台；确立元分析方法学准入标准（[[Sample Size Determination\|样本量]] $\ge 15$、基线等效 $d < 0.25$、严禁自利性测验）（Slavin & Smith, 2009; Cheung & Slavin, 2013, 2016）；深远影响了包括 [[Argument_Chen_Cheung_2025_ERR\|Chen and Cheung (2025)]] 在内的新一代智能教育循证评价。
 
@@ -111,7 +117,7 @@ updated: 2026-12-07
 >   - **核心问题** 如何切实提高弱势家庭儿童（At-Risk Students）的早期读写能力与学业留存率。
 >   - **代表著作** Slavin, R. E., & Madden, N. A. (2013). *[[Success for All]] at 27: New developments in whole-school reform*.
 >   - **关键概念／方法** [[Success for All]]、合作学习（Cooperative Learning）。
->   - **阶段转向** 针对当时教育研究中“只做短时实验室研究、少做整学年项目评估”的断层，以[[Success for All]]在全美 48 个州逾 1,500 所学校的规模化实践验证结构化干预效果（$ES = +0.41$）。
+>   - **阶段转向** 针对当时教育研究中“只做短时实验室研究、少做整学年项目评估”的断层，以[[Success for All]]在全美 48 个州逾 1,500 所学校的[[Scaling Up|规模化]]实践验证结构化干预效果（$ES = +0.41$）。
 > - **2000–2015 年 — [[Evidence-Based Reform\|证据本位改革]]（EBR）体系确立与方法学规范建构**
 >   - **代表著作**
 >     - Slavin, R. E. (2002). Evidence-based education policies: Transforming educational practice and research. *Educational Researcher*, 31(7), 15–21. [[Argument_Slavin_2002_ER\|(Slavin, 2002)]]
@@ -119,7 +125,7 @@ updated: 2026-12-07
 >     - Slavin, R. E., & Smith, D. (2009). The prospective principal investigator's guide to [[What Works Clearinghouse]].
 >     - [[Alan C. K. Cheung\|Cheung, A. C. K.]], & Slavin, R. E. (2013). The effectiveness of educational technology applications for enhancing mathematics achievement in K-12 classrooms.
 >   - **关键概念／方法** [[Evidence-Based Reform]]、[[Randomised Controlled Trials]]、[[Baseline Standardized Mean Difference]]、[[Best Evidence Encyclopedia]]。
->   - **阶段转向** 回应教育研究中长期存在的理论争论与风尚钟摆，提出“开发 $\to$ 严格评估 $\to$ 复制 $\to$ 推广”[[Paradigm\|范式]]；系统区分学生与学校层面选择偏差、立法中“基于科学研究”与“经严格评估”的界线，并制定[[Meta-analysis\|元分析]]质控规则（排除[[Developer-Made Measures\|研究者自编测验]]、要求[[Sample Size Determination\|样本量]] $\ge 15$、控制基线差异 $d < 0.25$）。
+>   - **阶段转向** 回应教育研究中长期存在的理论争论与风尚钟摆，提出“开发 $\to$ 严格评估 $\to$ 复制 $\to$ 推广”[[Paradigm\|范式]]；系统区分学生与学校层面[[Selection Bias|选择偏差]]、立法中“[[Scientifically Based Research|基于科学研究]]”与“经严格评估”的界线，并制定[[Meta-analysis\|元分析]]质控规则（排除[[Developer-Made Measures\|研究者自编测验]]、要求[[Sample Size Determination\|样本量]] $\ge 15$、控制基线差异 $d < 0.25$）。
 > - **2016–2021 年 — [[Every Student Succeeds Act\|ESSA]] 证据法治化与全球多元对话**
 >   - **代表著作**
 >     - Slavin, R. E. (2019). How evidence-based reform will transform research and practice in education. *Educational Psychologist*, 55(1), 1–13. [[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019)]]
@@ -189,7 +195,7 @@ updated: 2026-12-07
 > > - **Slavin 的回应** 坚持“没有高保真度实施，就没有效果”，主张将专业培训与过程性质量监控内置于项目本身，提出 [[Response to Proven Instruction\|RTPI]] 综合干预框架。
 
 > [!critique] 批评索引
-> - [[Argument_Biesta_2010_SPE|Biesta (2010)]] — 针对斯莱文（2002）以医学与农业类比倡导教育转向随机对照试验的修辞，论证教育属于开放递归符号系统，指出其隐含的封闭决定论假设与拉图尔意义上的“应用缺陷”（pp. 495–498）。
+> - [[Argument_Biesta_2010_SPE|Biesta (2010)]] — 针对斯莱文（2002）以医学与农业类比倡导教育转向随机对照试验的修辞，论证教育属于开放递归符号系统，指出其隐含的封闭[[Determinism|决定论]]假设与拉图尔意义上的“应用缺陷”（pp. 495–498）。
 
 > [!warning] 未解问题与边界
 > Slavin 承认大规模 RCT 昂贵且周期漫长；如何在面对像生成式 AI 这样瞬息万变的技术爆发时，既坚守严格基线等效与[[Publication Bias\|发表偏倚]]校正，又加快证据产出节奏，是其学术继承者们持续探索的前沿难题。[[Argument_Chen_Cheung_2025_ERR\|(Chen & Cheung, 2025, pp. 8, 15)]]

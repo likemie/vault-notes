@@ -12,10 +12,10 @@ aliases:
 summary: "由Brown et al. 提出的证据知情学校改进模型，将校内基于数据的决策（DBDM）与校外研究知情教学实践（RITP）整合为八步探究反馈回路；并在证据知情学校系统中确立为防止活动陷阱、依托专业学习共同体检验干预成效的关键迭代引擎。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 48
-related_level: 4
-related_stars: "💎⭐"
-related_color: "#fdba74"
+related_count: 50
+related_level: 5
+related_stars: "💎⭐⭐"
+related_color: "#fecdd3"
 tags:
   - theme/evidence-informed-practice
   - theme/school-improvement
@@ -34,6 +34,7 @@ related_concepts:
   - "[[Academic Achievement]]"
   - "[[Phronesis]]"
   - "[[Reliability]]"
+  - "[[Scaling Up]]"
   - "[[Reflexivity]]"
   - "[[Joint Practice Development]]"
   - "[[Lesson Study]]"
@@ -45,6 +46,7 @@ related_concepts:
   - "[[Community of Inquiry]]"
   - "[[Alienation]]"
   - "[[Activity Traps]]"
+  - "[[Evidence-Based Teaching]]"
   - "[[Self-Improving School System]]"
   - "[[Knowledge Mobilisation]]"
   - "[[Data Literacy]]"
@@ -79,7 +81,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-09-02
-updated: 2026-11-19
+updated: 2026-12-08
 ---
 
 ---
@@ -128,7 +130,7 @@ updated: 2026-11-19
 > - **步骤五：综合论证并得出成因结论（Drawing Conclusions）** 将分析结果与教师专业理解深度融合，明确引发学情问题的确切根因。
 > - **步骤六：依托实证文献搜寻解决方案（Seeking Solutions）** 针对已证实的根本原因，借助[[Research Learning Communities\|研究学习共同体]]（RLC）等中介协议与工具，检索并筛选经过验证的外部实证干预策略。
 > - **步骤七：研制情境化校本行动计划（Develop an Action Plan）** 结合校本数据、本土教师经验与学校文化价值观，对外部研究策略进行情境化改编，研制具体行动方案。
-> - **步骤八：试验、微调与全校推广评估（Evaluation & Scaling）** 经历班级试点、动态微调与全校规模化推广过程，评估行动方案是否真正解决了步骤一确立的核心问题。[[Argument_Brown_2017_EducRes\|(Brown et al., 2017, p. 166)]]
+> - **步骤八：试验、微调与全校推广评估（Evaluation & Scaling）** 经历班级试点、动态微调与全校[[Scaling Up|规模化推广]]过程，评估行动方案是否真正解决了步骤一确立的核心问题。[[Argument_Brown_2017_EducRes\|(Brown et al., 2017, p. 166)]]
 
 > [!logic-map]- ESTI 证据知情学校探究循环流程图
 > ```mermaid
@@ -186,7 +188,7 @@ updated: 2026-11-19
 > [!contrast-table] 所有命题归纳
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
-> | **系统互补命题** | 阐明 DBDM 诊断与 RITP 实证干预在探究循环中的双轮反馈回路机制 | 校本教研改革、学校诊断改进、循证教学设计 | [[Argument_Brown_2017_EducRes\|Brown et al. (2017)]]; [[Julie Nelson\|Nelson]] 等 |
+> | **系统互补命题** | 阐明 DBDM 诊断与 RITP 实证干预在探究循环中的双轮反馈回路机制 | 校本教研改革、学校诊断改进、[[Evidence-Based Teaching\|循证教学]]设计 | [[Argument_Brown_2017_EducRes\|Brown et al. (2017)]]; [[Julie Nelson\|Nelson]] 等 |
 > | **组织领导命题** | 论证中层领导与协作网络对维持探究循环运作的决定性支撑功能 | 专业学习共同体（PLC）建设、中层领导力培训 | LaPointe-McEwan et al. (2017); [[Carol Campbell\|Campbell]] 等 |
 > | **专业审议命题** | 强调教师[[Professional Judgment\|专业判断]]在探究循环方案情境化改编中的枢纽地位 | 循证策略本地化转译、反对脚本化教学倡导 | [[Jonathan Sharples]] (2013); [[Argument_Nelson_2017_EducRes\|Nelson and Campbell (2017)]] |
 > | **评价防陷命题** | 揭示评价环节缺失导致探究循环断裂并滑入[[Activity Traps\|活动陷阱]]的组织病理 | 探究循环终期评估、循证干预退出机制设计 | [[Argument_Brown_Greany_2018_LPS\|Brown and Greany (2018)]]; Datnow and Hubbard (2015) |

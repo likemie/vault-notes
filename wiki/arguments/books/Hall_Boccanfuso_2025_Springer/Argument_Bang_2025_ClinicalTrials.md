@@ -13,6 +13,7 @@ tags:
 related_concepts:
   - "[[Clinical Trial]]"
   - "[[University-Industry Collaboration]]"
+  - "[[Scaling Up]]"
   - "[[Academic Medical Center]]"
   - "[[Fair Market Value]]"
   - "[[Master Protocol]]"
@@ -33,7 +34,8 @@ related_concepts:
   - "[[Emergence]]"
   - "[[Generative Artificial Intelligence]]"
   - "[[Literature Review]]"
-related_theories: []
+related_theories:
+  - "[[Institutional Logics]]"
 related_methods:
   - "[[Analytic Framework]]"
   - "[[Typological Analysis]]"
@@ -41,6 +43,7 @@ related_persons: []
 related_facts:
   - "[[Clinical Trials Transformation Initiative]]"
   - "[[ClinicalTrials.gov]]"
+  - "[[Recommendation-Based Graduate Admission System]]"
   - "[[Sunshine Act]]"
 related_arguments: []
 sources:
@@ -49,16 +52,16 @@ part_of: "[[Hall_Boccanfuso_2025_Springer]]"
 related_instruments: []
 status: draft
 created: 2026-06-03
-updated: 2026-12-01
+updated: 2026-12-08
 subtype: book-chapter
 publication_type: book
 title: "Argument_Bang_2025_ClinicalTrials"
 argument_key: "Argument_Bang_2025_ClinicalTrials"
 argument_display_title: "University–industry relations in clinical trials"
 argument_kind: "book"
-argument_related_count: 27
-argument_related_level: 2
-argument_related_stars: "⭐⭐"
+argument_related_count: 30
+argument_related_level: 3
+argument_related_stars: "💎"
 argument_related_color: "#ede9fe"
 book_title: "University-Industry Collaboration: Innovation at the Interface"
 year: 2025
@@ -70,7 +73,7 @@ citation_aliases:
 ---
 
 > [!question] 核心关切与实践难题
-> 生物制药行业的[[Clinical Trial\|临床试验]]是[[University-Industry Collaboration\|产学合作]]中资金规模最大的交汇领域——产业方提供资金、监管专长和规模化能力，大学及[[Academic Medical Center\|学术医学中心]]贡献前沿研究、方法论创新和多样化患者人群。然而，在实际运作中，学术机构的预算结构、多层审查制度和漫长的启动周期，与产业方对速度和成本效率的追求之间，存在持续的结构性摩擦。
+> 生物制药行业的[[Clinical Trial\|临床试验]]是[[University-Industry Collaboration\|产学合作]]中资金规模最大的交汇领域——产业方提供资金、监管专长和[[Scaling Up|规模化]]能力，大学及[[Academic Medical Center\|学术医学中心]]贡献前沿研究、方法论创新和多样化患者人群。然而，在实际运作中，学术机构的预算结构、多层审查制度和漫长的启动周期，与产业方对速度和成本效率的追求之间，存在持续的结构性摩擦。
 >
 > 具体而言，三组矛盾构成了核心追问：
 > - 为什么产业方按[[Fair Market Value\|公平市场价值]]编制的预算，在进入学术机构后会被管理费（间接成本）显著推高，以至于国际基地以六分之一的价格就构成替代方案？
@@ -221,7 +224,7 @@ citation_aliases:
 
 > [!warning] 利益冲突的三个层面
 > - **个人层面** 产业方向教师的直接支付（如演讲费）的管理；启动相关的利益冲突
-> - **机构层面** 当大学持有专利或在试验性疗法商业化后有望获得经济利益时，出现机构性利益冲突。随着临床试验向市场批准推进，大学应仔细评估和积极管理这些冲突，以确保研究过程的诚信(p.209)
+> - **机构层面** 当大学持有专利或在试验性疗法商业化后有望获得经济利益时，出现机构性利益冲突。随着临床试验向市场批准推进，大学应仔细评估和积极管理这些冲突，以确[[Recommendation-Based Graduate Admission System|保研]]究过程的诚信(p.209)
 > - **披露层面** 《[[Sunshine Act\|阳光法案]]》（Sunshine Act）作为《平价医疗法案》（Affordable Care Act）的一部分，要求制药和医疗器械公司向美国卫生与公众服务部报告向医生和教学医院支付的款项——包括咨询费、研究资助和差旅费。这些支付可通过公开支付数据库（Open Payments database）查询。法律的目标是通过信息公开来增加透明度并防止利益冲突。临床试验支付虽需披露，但某些研究相关支付可申请延迟公开以保护发表前的保密信息(pp.208–209)
 
 > [!note] 其他影响因素
@@ -395,7 +398,7 @@ Table 11.2 提供了临床试验启动度量指标的详细对比，揭示学术
 ---
 
 > [!warning] 自述局限
-> 全文为单一位从业者的行业经验分析，未采用系统性的[[Literature Review\|文献综述]]或实证研究方法。所有数据和使用案例来自 Soo Bang 在 Pfizer、Celgene、Bristol Myers Squibb 等公司的管理经验及公开行业报告（包括 [[Clinical Trials Transformation Initiative\|CTTI]] 项目报告和 IQVIA 研究所数据），论证视角偏向产业方。大学行政管理方的立场、应对策略和内部制度逻辑未被同等呈现。此外，文中引用的启动时间和成本数据主要基于美国市场，未必适用于其他国家的[[Clinical Trial\|临床试验]]生态。
+> 全文为单一位从业者的行业经验分析，未采用系统性的[[Literature Review\|文献综述]]或实证研究方法。所有数据和使用案例来自 Soo Bang 在 Pfizer、Celgene、Bristol Myers Squibb 等公司的管理经验及公开行业报告（包括 [[Clinical Trials Transformation Initiative\|CTTI]] 项目报告和 IQVIA 研究所数据），论证视角偏向产业方。大学行政管理方的立场、应对策略和内部[[Institutional Logics|制度逻辑]]未被同等呈现。此外，文中引用的启动时间和成本数据主要基于美国市场，未必适用于其他国家的[[Clinical Trial\|临床试验]]生态。
 
 ---
 

@@ -6,7 +6,7 @@ aliases:
 summary: "跨越单一国家教育体系、服务跨国流动家庭或本地国际课程需求的学校类型。从早期侨民通道发展出跨国资格协调、市场化连锁与国家调控规制形态。"
 type: concept
 domain: "comparative-education"
-related_count: 41
+related_count: 42
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -23,6 +23,7 @@ related_concepts:
   - "[[Charter Schools]]"
   - "[[International Education]]"
   - "[[Alienation]]"
+  - "[[Scaling Up]]"
   - "[[Discourse]]"
   - "[[Policy Borrowing]]"
   - "[[Knowledge-Based Economy]]"
@@ -37,6 +38,7 @@ related_concepts:
 related_theories:
   - "[[Developmental State]]"
   - "[[Human Capital Theory]]"
+  - "[[Institutional Logics]]"
 related_methods: []
 related_persons:
   - "[[Alec Peterson]]"
@@ -48,7 +50,6 @@ related_facts:
   - "[[National Education]]"
   - "[[Education City Doha]]"
   - "[[International School of Geneva]]"
-  - "[[Global Campaign for Education]]"
   - "[[International Schools Examination Syndicate]]"
   - "[[Science Technology and Social Change Curriculum Pilot]]"
   - "[[Singapore Ministry of Education]]"
@@ -65,7 +66,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-17
-updated: 2026-11-19
+updated: 2026-12-08
 ---
 
 ---
@@ -126,7 +127,7 @@ flowchart TD
 
 > [!evidence-grid-a|notitle]
 > - 影响机制：跨国大学承认的共同课程（如 IB）克服了单校师资重复配置危机，通过统一的学术标准促进了多元文化背景学生的共同学习。
-> - 证据支撑：亚历克·彼得森（[[Argument_Peterson_1987_OpenCourt|Peterson, 1987]], Ch. 2, pp. 15–22）记录，[[International School of Geneva|日内瓦国际学校]]高级物理课一度需同时应对瑞士联邦成熟证书、英国 [[Global Campaign for Education|GCE]] A-Level、法国业士文凭与美国 AP 四类考试；这一不可持续的教学危机直接催生了[[International Schools Examination Syndicate|国际学校考试辛迪加]]（ISES）与 IB 文凭。
+> - 证据支撑：亚历克·彼得森（[[Argument_Peterson_1987_OpenCourt|Peterson, 1987]], Ch. 2, pp. 15–22）记录，[[International School of Geneva|日内瓦国际学校]]高级物理课一度需同时应对瑞士联邦成熟证书、英国 GCE A-Level、法国业士文凭与美国 AP 四类考试；这一不可持续的教学危机直接催生了[[International Schools Examination Syndicate|国际学校考试辛迪加]]（ISES）与 IB 文凭。
 
 ### 命题二：跨国生源与国际课程不能自动保证学校与在地社会产生真实联系
 
@@ -141,7 +142,7 @@ flowchart TD
 一项具备先进教育理念的国际课程即使获得广泛价值认同，若缺乏合格的专业师资支持体系以及在大学准入文凭中的法定科目位置，其推广实践依然会遭遇严重阻碍。
 
 > [!evidence-grid-a|notitle]
-> - 影响机制：国际教育的跨学科特征对教师综合素养提出了极高要求；若缺乏系统性的师资职前培训与学分认证，课程试验往往局限于个别先锋学校而难以规模化。
+> - 影响机制：国际教育的跨学科特征对教师综合素养提出了极高要求；若缺乏系统性的师资职前培训与学分认证，课程试验往往局限于个别先锋学校而难以[[Scaling Up|规模化]]。
 > - 证据支撑：彼得森（[[Argument_Peterson_1987_OpenCourt|Peterson, 1987, pp. 205–206]]）指出营养科学课程在远东多所国际学校推广受挫，核心症结在于缺乏胜任教师且推广预算匮乏；后续[[Science Technology and Social Change Curriculum Pilot|科学、技术与社会变迁]]试点（Science Technology and Social Change Curriculum Pilot）吸取教训，将教师培训与资格协调同步推进。
 
 ### 命题四：跨国教育管理财团的连锁扩张催生全球精英再生产并重塑政策咨询网络
@@ -234,5 +235,5 @@ flowchart TD
 > - [[Argument_Peterson_1987_OpenCourt|Peterson (1987)]] — 系统分析国际学校的国家课程并行与共同资格创制（[[Argument_Peterson_1987_OpenCourt_Ch02|Ch. 2]]），以及地方社会联系、创新课程实施与 UWC 多样化实践（[[Argument_Peterson_1987_OpenCourt_Ch08|Ch. 8]]）。
 > - [[Argument_Slethaug_2010_InternationalEducation|Slethaug (2010)]] — 梳理国际学校全球规模增长、生源从侨民向本地精英的转变，以及第四文化认同与师资短缺问题。
 > - [[Argument_Beech_2009_GlobalGarden|Beech (2009b)]] — 论述 GEMS 等跨国教育财团的连锁扩张，揭示国际学校作为全球精英再生产与政府政策咨询中介的深层机制。
-> - [[Argument_Gopinathan_2007_GSE|Gopinathan (2007)]] — 剖析新加坡强发展型国家在特许名校创办国际学校时，运用 50% 公民配额、强制双语与国民教育大纲实施国家规制的制度逻辑。
+> - [[Argument_Gopinathan_2007_GSE|Gopinathan (2007)]] — 剖析新加坡强发展型国家在特许名校创办国际学校时，运用 50% 公民配额、强制双语与国民教育大纲实施国家规制的[[Institutional Logics|制度逻辑]]。
 > - [[Argument_Chua_2011_CILP|Chua (2011)]] — 阐述新加坡双语教育规划与英语[[Language-of-State|国家语言]]地位对国际涉外人才吸引及本土学校涉外延伸的宏观支撑。

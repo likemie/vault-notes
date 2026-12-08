@@ -9,9 +9,9 @@ subtype: program
 region: us
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 19
-fact_related_level: 1
-fact_related_stars: "⭐"
+fact_related_count: 22
+fact_related_level: 2
+fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
 period: "2010–至今"
 initiator_organization: "俄勒冈大学（University of Oregon）"
@@ -29,7 +29,10 @@ related_concepts:
   - "[[Decodification]]"
   - "[[Small Group Tuition]]"
   - "[[Evidence Standards]]"
+  - "[[Instructional Design]]"
+  - "[[Scaling Up]]"
   - "[[Heterogeneity]]"
+  - "[[Evidence-Based Teaching]]"
   - "[[Response to Proven Instruction]]"
 related_theories: []
 related_methods:
@@ -52,7 +55,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-17
-updated: 2026-11-11
+updated: 2026-12-08
 ---
 
 ---
@@ -89,8 +92,8 @@ updated: 2026-11-11
 ---
 
 > [!dev-timeline] ECRI 发展历程
-> - **2010–2015 — 规程开发与首轮整群 [[Randomised Controlled Trials\|RCT]] [[Efficacy Trial\|效力试验]]** 俄勒冈大学团队将显性教学设计理念与主流商业阅读教材对接，在数十所小学开展大规模多中心整群 RCT（Baker et al., 2015），证实其对一年级学生文字阅读流畅度与[[Decodification\|解码]]的显著正向因果作用。
-> - **2016–2021 — 跨州[[Effectiveness Trial\|有效性试验]]与规模化扩张** 团队获得 [[Institute of Education Sciences\|IES]] 进一步资助（Fien et al., 2021），在多州数百间教室开展常态化有效性试验，验证普通一线教师在缺乏高校研究人员全天候驻点协助时，依然能够高保真执行规程并产生稳健[[Effect Size\|效应量]]。
+> - **2010–2015 — 规程开发与首轮整群 [[Randomised Controlled Trials\|RCT]] [[Efficacy Trial\|效力试验]]** 俄勒冈大学团队将显性[[Instructional Design|教学设计]]理念与主流商业阅读教材对接，在数十所小学开展大规模多中心整群 RCT（Baker et al., 2015），证实其对一年级学生文字阅读流畅度与[[Decodification\|解码]]的显著正向因果作用。
+> - **2016–2021 — 跨州[[Effectiveness Trial\|有效性试验]]与[[Scaling Up|规模化]]扩张** 团队获得 [[Institute of Education Sciences\|IES]] 进一步资助（Fien et al., 2021），在多州数百间教室开展常态化有效性试验，验证普通一线教师在缺乏高校研究人员全天候驻点协助时，依然能够高保真执行规程并产生稳健[[Effect Size\|效应量]]。
 > - **2021–至今 — 被评定为 [[Every Student Succeeds Act\|ESSA]] 强证据方案与国家级推荐** 凭借严密的多中心整群随机对照设计，被美国权威循证数据库一致评定为最高等级的强证据方案，成为全美多层支持系统（MTSS）建设的标志性范本。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, p. 28)]]
 
 ---
@@ -106,7 +109,7 @@ updated: 2026-11-11
 > [!finding-cards] 核心实证结论
 > - **显著的全国标准化阅读[[Effect Size\|效应量]]** 在大规模多校整群[[Randomised Controlled Trials\|随机对照试验]]中，接受 ECRI 干预的学校在全美独立标准化阅读测试（如 DIBELS 流畅度测验、SAT-10）上取得了平均 $+0.22$ 的显著因果效应量，达 [[Every Student Succeeds Act\|ESSA]] 强[[Evidence Standards\|证据标准]]。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, p. 28)]]
 > - **对处于阅读困难边缘儿童的超常保护力** [[Heterogeneity\|异质性]]分析显示，ECRI 对入组时处于全班后 20% 的高危弱势儿童成效最为显著，其语音分割与无意义假词[[Decodification\|解码]]能力大幅追平同龄常模。
-> - **极低的教材重置成本与高可行性** 由于不需要学区推翻已采购的数百万美元核心教材，各学区引入 ECRI 的组织阻力极小，显著化解了循证教学改革与地方采购政治之间的矛盾。
+> - **极低的教材重置成本与高可行性** 由于不需要学区推翻已采购的数百万美元核心教材，各学区引入 ECRI 的组织阻力极小，显著化解了[[Evidence-Based Teaching|循证教学]]改革与地方采购政治之间的矛盾。
 
 > [!stat-cards]- 关键实证数据
 > - **+0.22** 大规模多校整群试验测得的综合平均阅读效应量（$ES$），获 ESSA Strong 强证据最高等级。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, p. 28)]]

@@ -11,7 +11,7 @@ subtype: program
 region: uk
 fact_region: "uk"
 fact_kind: "program"
-fact_related_count: 36
+fact_related_count: 37
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#ede9fe"
@@ -29,6 +29,7 @@ tags:
   - region/uk
 related_concepts:
   - "[[Tutoring Interventions]]"
+  - "[[Scaling Up]]"
   - "[[Free School Meals]]"
   - "[[Business as Usual]]"
   - "[[Floor and Ceiling Effects]]"
@@ -73,7 +74,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-15
-updated: 2026-12-06
+updated: 2026-12-08
 ---
 
 ---
@@ -83,7 +84,7 @@ updated: 2026-12-06
 
 > [!program-context] 项目背景
 > - **立项时间与周期** 2012 年启动早期[[Efficacy Trial\|效力试验]]探索；2016 年立项开展大规模多学区[[Cluster Randomized Trials\|集群随机对照试验]]，由诺丁汉大学杰里米·霍奇森（Jeremy Hodgen）团队独立评估，于 2019 年发布终期评估报告（Hodgen et al., 2019）。
-> - **发起方与资助机制** 由英国注册慈善机构 Catch Up Trust 研发运营；由英国[[Education Endowment Foundation\|EEF]] 提供独立因果评估与规模化实施资助。
+> - **发起方与资助机制** 由英国注册慈善机构 Catch Up Trust 研发运营；由英国[[Education Endowment Foundation\|EEF]] 提供独立因果评估与[[Scaling Up|规模化]]实施资助。
 > - **覆盖范围与对象** 面向英格兰数十所公立小学中在关键学段 2（Key Stage 2）数学表现滞后于同龄人 6 个月至 2 年的弱势小学生。
 > - **核心问题导向** 破解英国初等教育阶段处境不利学生早期数学基础薄弱的累积劣势，探索以低成本助教替代高成本专业教师开展高频一对一辅导的有效性与可行性。
 

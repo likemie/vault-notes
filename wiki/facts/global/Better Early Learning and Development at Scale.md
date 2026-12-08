@@ -10,7 +10,7 @@ subtype: program
 region: global
 fact_region: "global"
 fact_kind: "program"
-fact_related_count: 11
+fact_related_count: 12
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -25,6 +25,7 @@ tags:
   - theme/sdg-4
 related_concepts:
   - "[[Knowledge Mediation]]"
+  - "[[Horizontal Coordination]]"
   - "[[South-South Cooperation]]"
   - "[[Evidence-Based Policy-Making]]"
 related_theories: []
@@ -44,7 +45,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-23
-updated: 2026-10-26
+updated: 2026-12-08
 ---
 
 ---
@@ -62,7 +63,7 @@ updated: 2026-10-26
 
 > [!dev-timeline] 发展历程
 > - **2019–2020 顶层设计与诊断工具研发期** 确立“国家需求驱动与系统嵌入”原则，研制出台《早期儿童教育加速器工具包》（ECE Accelerator Toolkit），在试点国家开展教育部门规划中 ECE 政策覆盖度的系统基线诊断。
-> - **2021–2022 国家试点与跨部门协同推进期** 联合各国教育部、财政部与地方管理人员组建联合工作组，将学前教育实证指标与成本预算模型系统纳入新一期 ESP 编制流程，并在 [[UNESCO]] 全球战略审查中作为系统型中介典型接受深度调阅。
+> - **2021–2022 国家试点与[[Horizontal Coordination|跨部门协同]]推进期** 联合各国教育部、财政部与地方管理人员组建联合工作组，将学前教育实证指标与成本预算模型系统纳入新一期 ESP 编制流程，并在 [[UNESCO]] 全球战略审查中作为系统型中介典型接受深度调阅。
 > - **2023–至今 区域枢纽扩散与长效机制巩固期** 依托 GPE KIX 欧洲、亚洲与太平洋（EAP）及撒哈拉以南非洲等区域枢纽，推行同伴政策互学与[[South-South Cooperation|南南合作]]机制，推动各成员国建立长效儿童早期发展数据追踪系统。[[Argument_Steiner-Khamsi_2024_UNESCO|(Steiner-Khamsi, Faul, et al., 2024, pp. 15, 57, 74)]]
 
 ---

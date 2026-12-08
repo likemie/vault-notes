@@ -6,7 +6,7 @@ aliases:
 summary: "教育经济学与循证教育研究中用于表征教师促进学生学业成长与学习进展的综合执教能力水平的概念，既体现为显著的校内师资效能分布差异，也常在缩班、能力分组等政策评估中构成关键混淆变量与劳动力供给约束。"
 type: concept
 domain: "teacher-education"
-related_count: 23
+related_count: 24
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -18,6 +18,7 @@ tags:
 related_concepts:
   - "[[Academic Achievement]]"
   - "[[Teacher Effects]]"
+  - "[[Scaling Up]]"
   - "[[Variable]]"
   - "[[Learning Gain]]"
   - "[[Class Size]]"
@@ -48,13 +49,13 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
 
 > [!def] Teacher Quality
-> **教师质量（Teacher Quality）** 指教师在实际教学情境中有效促进学生[[Academic Achievement|学业成就]]提升与学习进展的综合专业能力水平，以及不同教师之间在执教效能上的系统性差异（between-[[Teacher Effects|teacher effects]]）。在教育政策分析与实证评估中，教师质量既是决定学生学习进步幅度的核心要素，也是规模化教育改革中制约政策外推有效性与干预归因准确性的关键[[Variable|变量]]。[[Argument_Wiliam_2019_ERE|(Wiliam, 2019, pp. 6–8)]]
+> **教师质量（Teacher Quality）** 指教师在实际教学情境中有效促进学生[[Academic Achievement|学业成就]]提升与学习进展的综合专业能力水平，以及不同教师之间在执教效能上的系统性差异（between-[[Teacher Effects|teacher effects]]）。在教育政策分析与实证评估中，教师质量既是决定学生学习进步幅度的核心要素，也是[[Scaling Up|规模化]]教育改革中制约政策外推有效性与干预归因准确性的关键[[Variable|变量]]。[[Argument_Wiliam_2019_ERE|(Wiliam, 2019, pp. 6–8)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 聚焦个体教师在真实课堂中产出学生[[Learning Gain|学习增值]]的实际能力差异，以及师资在学校与班级间的分布结构。

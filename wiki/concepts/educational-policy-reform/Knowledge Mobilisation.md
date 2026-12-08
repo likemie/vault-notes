@@ -12,9 +12,9 @@ aliases:
 summary: "教育研究利用领域的全系统构念，指研究知识通过沟通传播、能力建设、伙伴关系与系统化方法进入政策与实践的社会交互与多方共创过程，旨在克服证据供需脱节与双向能力赤字。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 69
-related_level: 6
-related_stars: "💎💎"
+related_count: 73
+related_level: 7
+related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
 tags:
   - knowledge-mobilisation
@@ -53,6 +53,7 @@ related_concepts:
   - "[[Technical Rationality]]"
   - "[[Recontextualization]]"
   - "[[Practice-Based Evidence]]"
+  - "[[Scaling Up]]"
   - "[[Research Utilization]]"
   - "[[Teacher Professional Agency]]"
   - "[[Reflexivity]]"
@@ -68,7 +69,10 @@ related_concepts:
   - "[[Heterogeneity]]"
   - "[[Literature Review]]"
   - "[[Evidence-Based Policy-Making]]"
-related_theories: []
+  - "[[Construct]]"
+  - "[[Champ]]"
+related_theories:
+  - "[[Multi-Level Governance]]"
 related_methods:
   - "[[Process Tracing]]"
   - "[[Systematic Review]]"
@@ -101,7 +105,7 @@ related_arguments:
 confidence: high
 status: draft
 created: "2026-05-21"
-updated: 2026-11-25
+updated: 2026-12-08
 ---
 
 ---
@@ -298,12 +302,12 @@ updated: 2026-11-25
 > 1. **一线同行网络占据主渠道** 教师在日常教学与课堂评估改进中，最首要的信息搜寻与采纳渠道是校内及校际同行，对实践本位经验的信赖度显著高于学术[[Document|文献]]。[[Argument_Nelson_2017_EducRes\|(Nelson & Campbell, 2017, p. 130)]]
 > 2. **原始学术期刊直接辐射极其有限** 跨国[[Systematic Review\|系统综述]]证实正式同行评议期刊是实践者使用频率最低的渠道，去情境化文本存在天然壁垒。[[Argument_Hagevold_Forsstrom_Keles_2026_ERR\|(Hagevold et al., 2026, p. 14)]]
 > 3. **[[Boundary Spanner\|跨界中介者]]承担社会资本桥接功能** 证据流动高度依赖中层领导、教研员与专业中介机构扮演跨界中介角色，在学术与实践界域间建立转译与信任通道。[[Argument_Pellegrini_2021_ECNUROE\|(Pellegrini & Vivanet, 2021, pp. 28–31)]]
-> 4. **非正式信任同伴主导与孤立小组风险** 教师主要向“值得信赖的亲密同行”（trusted peers）寻求证据解释（82% 教师经常非正式讨论教学）；若缺乏全员包容性正式分享结构，教研共同体易退化为少数人的孤立小组，阻碍全校规模化动员。[[Argument_Brown_Greany_2018_LPS\|(Brown & Greany, 2018, pp. 124–125, 129)]]
+> 4. **非正式信任同伴主导与孤立小组风险** 教师主要向“值得信赖的亲密同行”（trusted peers）寻求证据解释（82% 教师经常非正式讨论教学）；若缺乏全员包容性正式分享结构，教研共同体易退化为少数人的孤立小组，阻碍全校[[Scaling Up|规模化]]动员。[[Argument_Brown_Greany_2018_LPS\|(Brown & Greany, 2018, pp. 124–125, 129)]]
 
 ---
 
 > [!concept-proposition] 命题四｜全系统知识动员必须由自上而下的机械实施转向内生多维整合
-> **整合治理与专业能动性** 传统的方案依从度模式将教师视为被动执行者，现代动员转向以能动性为基石、由多层治理机制协调的整合[[Paradigm|范式]]。
+> **整合治理与专业能动性** 传统的方案依从度模式将教师视为被动执行者，现代动员转向以能动性为基石、由[[Multi-Level Governance|多层治理]]机制协调的整合[[Paradigm|范式]]。
 
 > [!claim] [[Argument_Hagevold_Forsstrom_Keles_2026_ERR\|Hagevold et al. (2026)]]; Campbell et al. (2017)
 > **从实施转向整合与跨层治理** 传统的[[Research Utilization\|知识利用]]研究存在个体层面偏向与机械实施取向，将教师视为被动执行干预的载体；跨国[[Systematic Review\|系统综述]]证实自上而下的技术灌输难以产生可持续变革。现代知识动员必须转向整合范式（Integration Paradigm），以[[Teacher Professional Agency\|教师专业能动性]]为基础，依托信任、技能、组织结构与关系网络四大跨层治理机制，实现优质产品、协作关系与全系统承诺的有机整合。[[Argument_Hagevold_Forsstrom_Keles_2026_ERR\|(Hagevold et al., 2026, pp. 12–18)]]; [[Argument_Nelson_2017_EducRes\|(Nelson & Campbell, 2017, p. 131)]]
@@ -418,10 +422,10 @@ updated: 2026-11-25
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
 > | [[Evidence-Informed Practice]] | 概念 | 知识动员所要服务的决策取向与多源证据整合应用结果。 |
-> | [[Knowledge Transfer]] | 概念 | 预设单向推送的早期对照构念，由知识动员的双向共创视角予以补充和超越。 |
+> | [[Knowledge Transfer]] | 概念 | 预设单向推送的早期对照[[Construct\|构念]]，由知识动员的双向共创视角予以补充和超越。 |
 > | [[Knowledge Co-production]] | 概念 | 体现研究生产者、决策者与实践者共同界定问题与共创知识的核心原则。 |
 > | [[Knowledge Mediation]] | 概念 | 聚焦跨界沟通、语言转译与信任网络搭桥的微观中介机制。 |
-> | [[Boundary Spanner]] | 概念 | 在学术研究与学校/政策场域间承担转译与连接职责的关键中介行动者。 |
+> | [[Boundary Spanner]] | 概念 | 在学术研究与学校/政策[[Champ\|场域]]间承担转译与连接职责的关键中介行动者。 |
 > | [[Research-Practice Partnership]] | 概念 | 承载关系网络模型与全系统长期协同研发的制度化组织载体。 |
 > | [[Evidence Ecosystem]] | 概念 | 第三代复杂系统动员模型所嵌套运行的自适应系统环境与反馈生态。 |
 > | [[Engineered Evidence]] | 概念 | 将高确定性证据固化为标准化工具或制度规程以突破被动传递瓶颈的转化路径。 |

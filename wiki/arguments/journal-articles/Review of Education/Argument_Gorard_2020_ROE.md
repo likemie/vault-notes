@@ -7,7 +7,7 @@ title: "Argument_Gorard_2020_ROE"
 argument_key: "Argument_Gorard_2020_ROE"
 argument_display_title: "What is the evidence on the best way to get evidence into use in education? Review of Education, 8(2), 570–610"
 argument_kind: "journal-article"
-argument_related_count: 90
+argument_related_count: 91
 argument_related_level: 9
 argument_related_stars: "💎💎💎"
 argument_related_color: "#fecdd3"
@@ -16,6 +16,7 @@ related_concepts:
   - "[[Primary and Secondary Documents]]"
   - "[[Knowledge Mediation]]"
   - "[[Academic Achievement]]"
+  - "[[Scaling Up]]"
   - "[[Engineered Evidence]]"
   - "[[Document]]"
   - "[[Evidence-Based Education]]"
@@ -108,7 +109,7 @@ related_facts:
   - "[[Strategic School Improvement Fund]]"
 status: completed
 created: 2026-09-15
-updated: 2026-12-07
+updated: 2026-12-08
 journal: Review of Education
 citation: "Gorard, S., See, B. H., & Siddiqui, N. (2020). What is the evidence on the best way to get evidence into use in education? Review of Education, 8(2), 570–610."
 authors:
@@ -139,7 +140,7 @@ sources:
 > 过去二十年来，全球政府与科研资助机构持续投入巨资强化教育因果证据的生产体系。然而，关于如何以最优路径促使高质量实证证据在教育政策制定与学校日常教学中投入使用，学界究竟拥有哪些真正稳固的因果实证证据？现存各类证据转化与[[Knowledge Mobilisation\|知识动员]]模式在真实因果检验中的成效究竟如何？
 
 > [!claim] 核心主张
-> 关于如何促成研究证据有效投入使用的因果实证研究极其匮乏；单纯被动分发[[Primary and Secondary Documents\|原始文献]]或通俗改写摘要（如证据工具包、政策简报、[[Knowledge Mediation\|知识中介]]人、短期工作坊）在严格的因果评估中均无法实质改变专业人员行为或提升学生[[Academic Achievement\|学业成绩]]；最具因果成效与规模化可行性的路径是将高质量研究成果深度封装为[[Engineered Evidence\|工程化证据]]（如预制结构化教案与操作工件），并在宏观制度层面通过法定立法将公共财政拨款与高等级独立因果证据进行硬性绑定。
+> 关于如何促成研究证据有效投入使用的因果实证研究极其匮乏；单纯被动分发[[Primary and Secondary Documents\|原始文献]]或通俗改写摘要（如证据工具包、政策简报、[[Knowledge Mediation\|知识中介]]人、短期工作坊）在严格的因果评估中均无法实质改变专业人员行为或提升学生[[Academic Achievement\|学业成绩]]；最具因果成效与[[Scaling Up|规模化]]可行性的路径是将高质量研究成果深度封装为[[Engineered Evidence\|工程化证据]]（如预制结构化教案与操作工件），并在宏观制度层面通过法定立法将公共财政拨款与高等级独立因果证据进行硬性绑定。
 
 > [!concept-lens] 阅读透镜
 > - **审查对象** 公共政策与教育领域关于证据转化应用的全部可获取[[Document|文献]]，横跨 7 大学术数据库检索到的 3,353,213 条记录与 323 篇核心报告全文。

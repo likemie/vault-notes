@@ -4,7 +4,7 @@ aliases:
 summary: "新公共管理与理性选择理论在教育系统改革中的工具化呈现；依托中央或部门级交付单元、少数聚焦的刚性量化指标、严密的推进时间表与层层问责例会，旨在通过外部目标压力与标准化处方集推动教育系统学业表现的快速突破。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 21
+related_count: 24
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -21,7 +21,9 @@ related_concepts:
   - "[[Professional Learning Community]]"
   - "[[Professional Capital]]"
   - "[[Segmentalism]]"
+  - "[[Implementation Science]]"
   - "[[Alienation]]"
+  - "[[Scaling Up]]"
   - "[[Variable]]"
   - "[[Transnational Education]]"
   - "[[Literature Review]]"
@@ -41,6 +43,7 @@ related_facts: []
 related_arguments:
   - "[[Argument_Barrenechea_2023_JEC]]"
   - "[[Argument_Hattie_Hamilton_2020_Corwin]]"
+  - "[[Argument_Hamilton_Hattie_2021_Corwin]]"
 confidence: high
 status: draft
 created: 2026-11-10
@@ -94,7 +97,7 @@ updated: 2026-12-08
 > **交付单元对行政推诿与目标稀释的克服** 传统教育官僚系统面临目标泛化与执行耗散难题；巴伯等学者指出，通过设立直通最高领导层的独立交付单元，锁定少数不可妥协的核心优先事项，并以高频例会持续审议量化进展，能够有效压实各级责任链条，驱动全系统行政资源向首要学业目标倾斜。[[Argument_Barrenechea_2023_JEC|(Barrenechea et al., 2023, p. 484)]]
 >
 > [!claim] [[Argument_Hattie_Hamilton_2020_Corwin|Hattie and Hamilton (2020b)]]
-> **循证筛选与实施科学循环的结合** 针对[[Meta-analysis|元分析]]只回答做什么而缺少课堂落地配方的问题，交付学与六步迭代实施循环提供了怎么做的方法论桥梁：先通过研究证据筛选高概率有效的[[Theory of Change|变革理论]]，再在本土情境中实施、复盘与微调，并在澳大利亚北领地与斯堪的纳维亚的系统级改进项目中得到应用。[[Argument_Hattie_Hamilton_2020_Corwin|(Hattie & Hamilton, 2020b, p. 12)]]
+> **循证筛选与[[Implementation Science|实施科学]]循环的结合** 针对[[Meta-analysis|元分析]]只回答做什么而缺少课堂落地配方的问题，交付学与六步迭代实施循环提供了怎么做的方法论桥梁：先通过研究证据筛选高概率有效的[[Theory of Change|变革理论]]，再在本土情境中实施、复盘与微调，并在澳大利亚北领地与斯堪的纳维亚的系统级改进项目中得到应用。[[Argument_Hattie_Hamilton_2020_Corwin|(Hattie & Hamilton, 2020b, p. 12)]]
 
 ---
 
@@ -105,7 +108,7 @@ updated: 2026-12-08
 > **现成处方对复杂教育系统的水土不服** 交付学许诺一套独立于各国历史、经济与文化条件的通用提质处方；[[Systematic Review|系统综述]]指出，教育改进需要改善课堂教学并投入专业资本。脱离微观课堂教学法改善与深层专业资本投资的高压交付，容易刺激学校采取针对测试样本的定向操练与排除后进生等策略性应对，削弱教育系统长期改进的条件。[[Argument_Barrenechea_2023_JEC|(Barrenechea et al., 2023, pp. 484, 495)]]
 
 > [!claim] [[Argument_Hamilton_Hattie_2021_Corwin|Hamilton and Hattie (2021)]]
-> **治理交付优势与干预筛选、信念对话短板** 从[[Implementation Science|实施科学]]视角看，交付学在治理架构、保真执行与规模化监控方面表现突出，适合自上而下的改革及大型项目启动交付阶段；但其缺乏筛选恰当干预的规程，也较少回应实践者的信念与价值观，因此需要与前期诊断及方案筛选流程结合使用。[[Argument_Hamilton_Hattie_2021_Corwin|(Hamilton & Hattie, 2021, pp. 7, 32)]]
+> **治理交付优势与干预筛选、信念对话短板** 从[[Implementation Science|实施科学]]视角看，交付学在治理架构、保真执行与[[Scaling Up|规模化]]监控方面表现突出，适合自上而下的改革及大型项目启动交付阶段；但其缺乏筛选恰当干预的规程，也较少回应实践者的信念与价值观，因此需要与前期诊断及方案筛选流程结合使用。[[Argument_Hamilton_Hattie_2021_Corwin|(Hamilton & Hattie, 2021, pp. 7, 32)]]
 
 ---
 

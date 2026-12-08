@@ -6,16 +6,35 @@ aliases:
 summary: "围绕扫描、聚焦、形成直觉、学习、采取行动与检查六个阶段展开的教师探究循环模型，将外部研究证据与校本证据生成结合，推动以学习者体验为中心的持续学校改进。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 0
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 14
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - spirals-of-inquiry
   - teacher-inquiry
   - improvement-science
   - professional-development
   - evidence-informed-practice
+related_concepts:
+  - "[[School Leadership]]"
+  - "[[Teacher Beliefs]]"
+  - "[[Scaling Up]]"
+  - "[[Champ]]"
+  - "[[Evidence-Informed Practice]]"
+  - "[[Implementation Science]]"
+related_theories:
+  - "[[Inquiry Cycle]]"
+related_methods:
+  - "[[Practitioner Enquiry]]"
+  - "[[Action Research]]"
+  - "[[Improvement Science]]"
+  - "[[Visible Learning G.O.L.D. Model]]"
+related_facts:
+  - "[[OECD]]"
+related_arguments:
+  - "[[Argument_Peterson_2016_IJRME]]"
+  - "[[Argument_Hamilton_Hattie_2021_Corwin]]"
 confidence: medium
 status: active
 created: "2026-05-02"
@@ -25,12 +44,12 @@ updated: 2026-12-08
 ---
 
 > [!def] Spirals of Inquiry
-> **探究螺旋（Spirals of Inquiry）** 是由海伦·廷珀利（Helen Timperley）、朱迪·哈尔伯特（Judy Halbert）与琳达·凯瑟（Linda Kaser）于 2014 年开发的[[Practitioner Enquiry|实践者探究]]循环模型（Timperley et al., 2014）。该模型通过六个相互衔接的探究阶段引导教师与学校领导围绕学生的真实学习体验开展系统探究，将外部已发表研究证据与校本证据生成过程整合起来，以改进教学实践与学生学习结果。[[Argument_Peterson_2016_IJRME|(Peterson, 2016, p. 306)]]; [[Argument_Hamilton_Hattie_2021_Corwin|(Hamilton & Hattie, 2021, p. 8)]]
+> **探究螺旋（Spirals of Inquiry）** 是由海伦·廷珀利（Helen Timperley）、朱迪·哈尔伯特（Judy Halbert）与琳达·凯瑟（Linda Kaser）于 2014 年开发的[[Practitioner Enquiry|实践者探究]]循环模型（Timperley et al., 2014）。该模型通过六个相互衔接的探究阶段引导教师与[[School Leadership|学校领导]]围绕学生的真实学习体验开展系统探究，将外部已发表研究证据与校本证据生成过程整合起来，以改进教学实践与学生学习结果。[[Argument_Peterson_2016_IJRME|(Peterson, 2016, p. 306)]]; [[Argument_Hamilton_Hattie_2021_Corwin|(Hamilton & Hattie, 2021, p. 8)]]
 
 > [!concept-lens|notitle] 概念透镜
-> - **含义** 一种以学生学习体验为起点、由一线教育者主导的六阶段螺旋式行动研究与改进循环。
+> - **含义** 一种以学生学习体验为起点、由一线教育者主导的六阶段螺旋式[[Action Research|行动研究]]与改进循环。
 > - **用途** 帮助学校在无需大规模外部研究团队介入的情况下，持续识别本地改进重点并将外部证据融入日常教学。
-> - **边界** 强于本地问题识别、行动研究与尊重教师信念，但对具体项目实施流程与跨校规模化推进缺乏细化设计（[[Argument_Hamilton_Hattie_2021_Corwin|Hamilton & Hattie, 2021, p. 8]]）。
+> - **边界** 强于本地问题识别、行动研究与尊重[[Teacher Beliefs|教师信念]]，但对具体项目实施流程与跨校[[Scaling Up|规模化]]推进缺乏细化设计（[[Argument_Hamilton_Hattie_2021_Corwin|Hamilton & Hattie, 2021, p. 8]]）。
 
 > [!citation-card|notitle] 彼得森概述探究螺旋的六阶段循环
 > 这种方法让教师参与一系列循环：扫描以了解学生如何体验教育；确立探究焦点并形成关于自身哪些行动能改变所见模式的直觉假设；查阅已发表的研究证据以指导实践；采取行动；最后检查行动是否产生了预期效果。[[Argument_Peterson_2016_IJRME|(Peterson, 2016, p. 306)]]
@@ -39,8 +58,8 @@ updated: 2026-12-08
 
 > [!boundary]- 概念边界
 > - 不等于 网络化改进社区（Networked Improvement Communities，NIC） — 探究螺旋以更分散的方式运作，不要求所有教师聚焦同一问题，运营成本较低，适合挑战多样化的地区，且所需外部研究伙伴投入较少（[[Argument_Peterson_2016_IJRME|Peterson, 2016, p. 306]]）。
-> - 不等于 [[Implementation Science|改进科学]]整体 — 改进科学是更广泛的方法论框架，探究螺旋是改进科学原则在学校场域的具体操作模型之一。
-> - 不等于 [[Evidence-Informed Practice|循证知情实践]]（Evidence-Informed Practice，EIP） — EIP 关注教师在决策中如何整合证据，探究螺旋则提供具体的循环过程结构。
+> - 不等于 [[Improvement Science|改进科学]]整体 — 改进科学是更广泛的方法论框架，探究螺旋是改进科学原则在学校[[Champ|场域]]的具体操作模型之一。
+> - 不等于 循证知情实践（[[Evidence-Informed Practice]]，EIP） — EIP 关注教师在决策中如何整合证据，探究螺旋则提供具体的循环过程结构。
 
 ---
 
@@ -54,7 +73,7 @@ updated: 2026-12-08
 
 ---
 
-> [!concept-proposition] 命题一｜持续的分散式探究循环有助于一线教师吸纳外部证据并推动本地改进
+> [!concept-proposition] 命题一｜持续的分散式[[Inquiry Cycle|探究循环]]有助于一线教师吸纳外部证据并推动本地改进
 > **证据整合与行动理论对齐** 阐明探究螺旋如何通过尊重教师直觉与学生体验，使外部研究证据与自上而下的改进策略形成互补。
 
 > [!claim] [[Argument_Peterson_2016_IJRME|Peterson (2016)]]
@@ -69,7 +88,7 @@ updated: 2026-12-08
 > - **2010–2013 — 早期行动理论实证基础** 实证研究（Timperley, Parr, & Meisel, 2010; McGregor, 2013）为探究螺旋底层的行动理论提供了初步证据支持（[[Argument_Peterson_2016_IJRME|Peterson, 2016, p. 306]]）。
 > - **2014 — 模型正式提出** 廷珀利（Helen Timperley）、凯瑟（Linda Kaser）与哈尔伯特（Judy Halbert）系统提出包含六项子程序的探究螺旋框架（Timperley et al., 2014）。
 > - **2015–2016 — 国际政策认可与证据整合定位** [[OECD]]（2015）在 *Schooling Redesigned* 报告中强调探究螺旋支持新教学方法规模化实施的潜力；[[Argument_Peterson_2016_IJRME|Peterson (2016)]] 将其界定为连接研究证据与实践改进的分散式循环模型。
-> - **2021 — 纳入综合实施科学框架** [[Argument_Hamilton_Hattie_2021_Corwin|Hamilton and Hattie (2021)]] 在构建 [[Visible Learning G.O.L.D. Model]] 时吸纳探究螺旋在目标诊断与信念尊重上的优势，并补足其项目管理与规模化评估短板（pp. 8–10）。
+> - **2021 — 纳入综合[[Implementation Science|实施科学]]框架** [[Argument_Hamilton_Hattie_2021_Corwin|Hamilton and Hattie (2021)]] 在构建 [[Visible Learning G.O.L.D. Model]] 时吸纳探究螺旋在目标诊断与信念尊重上的优势，并补足其项目管理与规模化评估短板（pp. 8–10）。
 
 ---
 

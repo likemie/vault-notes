@@ -10,7 +10,7 @@ summary: "循证教育研究中用于评估干预方案在高度理想化、严�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 36
+method_related_count: 39
 method_related_level: 3
 method_related_stars: "💎"
 method_related_color: "#dcfce7"
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Central Question]]"
   - "[[External Validity]]"
   - "[[Business as Usual]]"
+  - "[[Scaling Up]]"
   - "[[Variable]]"
   - "[[Proof of Concept Programs]]"
   - "[[Educational Evidence Clearinghouses]]"
@@ -40,6 +41,7 @@ related_concepts:
   - "[[Evaluator Independence]]"
 related_theories:
   - "[[Theory of Change]]"
+  - "[[Institutional Logics]]"
 related_methods:
   - "[[Randomised Controlled Trials]]"
   - "[[Effect Size]]"
@@ -64,10 +66,11 @@ related_facts:
   - "[[Thinking, Doing, Talking Science]]"
 related_arguments:
   - "[[Argument_Edovald_Nevill_2021_ECNUROE]]"
+  - "[[Argument_Ross_Morrison_2021_ECNUROE]]"
 confidence: high
 status: active
 created: 2026-09-15
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
@@ -105,7 +108,7 @@ updated: 2026-12-07
 > | **支持督导强度** | 密集面对面督导、定制化教具、即时答疑纠偏 | 标准化操作手册、中介级联式（培训培训者）间接培训 |
 > | **样本规模与性质** | [[Sample Size Determination\|样本量]]较小（20–40 所学校），多为志愿积极校 | 超大样本（50–200+ 所学校），跨区域代表性公立学校 |
 > | **[[Business as Usual\|常态教学]]对照** | 对照组处于较纯净、易于隔离的基线状态 | 对照组面临复杂的[[Business as Usual\|常态教学（BAU）]]竞争 |
-> | **资助管线对应** | [[Education Endowment Foundation\|EEF]] 效力资助 / 美国 i3 验证资助（Validation） | EEF 实效资助 / 美国 i3 规模化资助（Scale-up） |
+> | **资助管线对应** | [[Education Endowment Foundation\|EEF]] 效力资助 / 美国 i3 验证资助（Validation） | EEF 实效资助 / 美国 i3 [[Scaling Up\|规模化]]资助（Scale-up） |
 
 > [!method-stack] 方法层级
 > - **研究设计** 双臂[[Pre-test and Post-test\|前测]]-后测[[Randomised Controlled Trials\|随机对照试验]]（RCT）、两级整群随机对照试验（[[Cluster Randomized Trials\|Cluster RCT]]）。
@@ -181,5 +184,5 @@ updated: 2026-12-07
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald and Nevill (2021)]] — 详述英国 [[Education Endowment Foundation\|EEF]] 三级资助体系中效力试验向[[Effectiveness Trial\|实效试验]]演进的制度逻辑，反思大样本统计功效与[[Implementation Fidelity\|实施保真度]]的内在张力。
+> - [[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald and Nevill (2021)]] — 详述英国 [[Education Endowment Foundation\|EEF]] 三级资助体系中效力试验向[[Effectiveness Trial\|实效试验]]演进的[[Institutional Logics|制度逻辑]]，反思大样本统计功效与[[Implementation Fidelity\|实施保真度]]的内在张力。
 > - [[Argument_Ross_Morrison_2021_ECNUROE\|Ross and Morrison (2021)]] — 指出美国证据审查将效力试验与实效试验混同评级而忽略理想实施条件（高强度培训、开发者支持与使用率），削弱学校采购者的外推判断（p. 112）。

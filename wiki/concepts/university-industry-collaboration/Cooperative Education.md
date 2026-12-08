@@ -10,7 +10,7 @@ aliases:
 summary: "将课堂学术学习与有薪、专业相关的产业工作经验定期交替进行的结构化教育模式（Dean et al., 2025）；以滑铁卢大学为代表，不仅为学生提供实践与收入，更通过常态化产学互动为大学科研合作构建人才管道、文化认同与制度基础设施。"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 15
+related_count: 16
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Innovation Ecosystem]]"
   - "[[Research Universities]]"
   - "[[Engineering Education]]"
+  - "[[Scaling Up]]"
   - "[[Problem Solving]]"
   - "[[Process Knowledge]]"
 related_theories:
@@ -43,7 +44,7 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-06-03'
-updated: 2026-11-11
+updated: 2026-12-08
 ---
 
 ---
@@ -113,7 +114,7 @@ updated: 2026-11-11
 
 > [!dev-timeline] 概念演变
 > - **1906 — 概念肇始** 美国辛辛那提大学赫尔曼·施奈德（Herman Schneider）首次在工程学科创立合作教育制度，开创现代工学交替先河。
-> - **1959 — 规模化与制度立校** 加拿大滑铁卢大学建校，首任校长将合作教育确立为全校办学基石，开创北美最大规模的 Co-op 教育体系。[[Argument_Dean_2025_UICollaborationSupport|(Dean et al., 2025, p. 242)]]
+> - **1959 — [[Scaling Up|规模化]]与制度立校** 加拿大滑铁卢大学建校，首任校长将合作教育确立为全校办学基石，开创北美最大规模的 Co-op 教育体系。[[Argument_Dean_2025_UICollaborationSupport|(Dean et al., 2025, p. 242)]]
 > - **1980s–2000s — 全球推广与工作整合学习（WIL）框架建立** 合作教育被纳入更广义的“工作整合学习”（Work-Integrated Learning）理论体系，由工科向商科、文理科全面扩散。
 > - **2020s 至今 — 产学研深度融合与创新生态制度基础再认识** 学界超越单纯的学生就业导向，将合作教育重新概念化为驱动现代研究型大学构建产学协同创新生态的核心制度基础设施。[[Argument_Dean_2025_UICollaborationSupport|(Dean et al., 2025)]]
 

@@ -6,7 +6,7 @@ aliases:
 summary: "Swick and Jones（2025）区分的学术机构类型，不同于传统学术医学中心，它在优先患者诊疗之后同时追求学术研究与产业创新目标，兼具科研、教学、临床和产业化能力，是产学合作中医用创新的独特组织载体"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 6
+related_count: 7
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -21,6 +21,7 @@ related_concepts:
   - "[[Academicity]]"
   - "[[Applied Medical Innovation]]"
   - "[[Valley of Death]]"
+  - "[[Scaling Up]]"
 related_theories: []
 related_methods: []
 related_persons: []
@@ -29,7 +30,7 @@ related_arguments: []
 confidence: medium
 status: draft
 created: 2026-06-02
-updated: 2026-11-25
+updated: 2026-12-08
 ---
 
 > [!info] 定义
@@ -52,7 +53,7 @@ AMC 的传统定义是"大学或医学院及其合作教学医院"，核心是�
 > [!success] 产学合作中的独特角色
 > AHS 在[[University-Industry Collaboration\|产学合作]]中扮演**促进者（facilitator）** 的角色（pp.181, 190–191）：
 > - **将各方汇聚到患者中心** 以患者需求和患者安全为核心，可以将大学的研究兴趣、产业的商业回报和医院的患者保护重新对齐到共同目标上（pp.190–191）。
-> - **弥合"[[Valley of Death\|死亡之谷]]"** 可以建立专门的基础设施（如项目管理、内部转化基金、临床前验证设施），帮助创新从概念阶段跨越到人体验证和规模化阶段（p.182）。
+> - **弥合"[[Valley of Death\|死亡之谷]]"** 可以建立专门的基础设施（如项目管理、内部转化基金、临床前验证设施），帮助创新从概念阶段跨越到人体验证和[[Scaling Up|规模化]]阶段（p.182）。
 > - **承担风险与部署能力** 可以在真实临床环境中测试和验证创新，并利用区域性网络将已验证的解决方案部署到不同诊疗环境和患者群体中（pp.180–181）。
 
 > [!warning] 挑战

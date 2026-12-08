@@ -7,9 +7,9 @@ title: "Argument_Torres_2022_BarriersMechanisms"
 argument_key: "Argument_Torres_2022_BarriersMechanisms"
 argument_display_title: "Facilitating research use: Scary barriers (and super mechanisms)"
 argument_kind: "book-chapter"
-argument_related_count: 58
-argument_related_level: 5
-argument_related_stars: "💎⭐⭐"
+argument_related_count: 60
+argument_related_level: 6
+argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
 authors:
   - "[[José Manuel Torres|Torres, J. M.]]"
@@ -36,6 +36,7 @@ tags:
   - region/global
 related_concepts:
   - "[[Research Utilization]]"
+  - "[[Student Attitude]]"
   - "[[Evidence Ecosystem]]"
   - "[[Emergence]]"
   - "[[Epistemology]]"
@@ -43,6 +44,7 @@ related_concepts:
   - "[[Document]]"
   - "[[International Education]]"
   - "[[Knowledge Mobilisation]]"
+  - "[[Scaling Up]]"
   - "[[Research Literacy]]"
   - "[[Research-Practice Gap]]"
   - "[[Research-Policy Gap]]"
@@ -100,7 +102,7 @@ related_persons:
   - "[[José Manuel Torres]]"
 status: draft
 created: 2026-09-13
-updated: 2026-11-15
+updated: 2026-12-08
 ---
 ---
 
@@ -108,7 +110,7 @@ updated: 2026-11-15
 > 自 20 世纪初 [[John Dewey]] 倡导科学知识指引教学实践以来，历经百余年的呼吁与探索，为何教育研究在政策与实践中依然长期处于利用不足状态？在[[OECD\|经济合作与发展组织]]（Organisation for Economic Co-operation and Development, OECD，简称经合组织）各国教育系统中，究竟存在哪些促进教育研究在政策制定与教学实践中应用的机制？又存在哪些阻碍研究采纳的结构性壁垒？各系统如何协调科研生产与实际需求？为何大量设立促进项目的教育系统依然普遍面临严重的证据利用停滞与机制短缺困境？（pp. 103–105）
 
 > [!claim] 核心主张
-> 教育[[Research Utilization\|研究利用]]并非由孤立的信息分发或单纯的个体态度所决定，而是深嵌于由信息、互动、个体特征、结构与组织、文化五大维度交织构成的复杂生态体系中。跨国实证调查表明，当前各国在促进研究利用上面临深刻的结构性错配：政策制定与学校实践端高度依赖于分散、短期的互动促进项目与成果分发工具，但严重匮乏持续的能力建设、专用时间保障与全局统筹战略；声称缺乏促进机制的系统在实证上往往拥有更多碎片化机制，揭示了孤立项目无法替代系统协调的深层悖论；唯有克服供给驱动的科研委托惯性，建立以真实需求为牵引、跨机制有机协同的宏观治理战略，方能释放[[Evidence Ecosystem\|教育证据生态系统]]的整体活力。（pp. 103–106, 118–120）
+> 教育[[Research Utilization\|研究利用]]并非由孤立的信息分发或单纯的个体[[Student Attitude|态度]]所决定，而是深嵌于由信息、互动、个体特征、结构与组织、文化五大维度交织构成的复杂生态体系中。跨国实证调查表明，当前各国在促进研究利用上面临深刻的结构性错配：政策制定与学校实践端高度依赖于分散、短期的互动促进项目与成果分发工具，但严重匮乏持续的能力建设、专用时间保障与全局统筹战略；声称缺乏促进机制的系统在实证上往往拥有更多碎片化机制，揭示了孤立项目无法替代系统协调的深层悖论；唯有克服供给驱动的科研委托惯性，建立以真实需求为牵引、跨机制有机协同的宏观治理战略，方能释放[[Evidence Ecosystem\|教育证据生态系统]]的整体活力。（pp. 103–106, 118–120）
 
 > [!concept-lens] 阅读透镜
 > - **对象** 经合组织（[[OECD]]）[[Centre for Educational Research and Innovation\|教育研究与创新中心]]（Centre for Educational Research and Innovation, CERI）[[Strengthening the Impact of Education Research Project\|强化教育研究影响力项目]]（Strengthening the Impact of Education Research, SIER）2021 年对 29 国 37 个教育系统教育部委开展的政策调查（[[Strengthening the Impact of Education Research Policy Survey]]）量化数据，以及针对 6 个典型国家开展的跟进[[Semi-structured Interview\|半结构化访谈]]。（pp. 105–107）
@@ -189,7 +191,7 @@ updated: 2026-11-15
 > | 比较维度 | 组织制度化机制 | 个体机制 |
 > |---|---|---|
 > | **形式化程度** | 正式嵌入组织的流程、制度架构与日常文化之中 | 偶然、非结构化且高度非正式，依赖个体主观意愿 |
-> | **覆盖面与规模化** | 覆盖广泛主体，可由组织主动筛选拟动员的知识，具有高可扩展性 | 仅局限于个人或微型小组，难以向全系统规模化扩散 |
+> | **覆盖面与[[Scaling Up\|规模化]]** | 覆盖广泛主体，可由组织主动筛选拟动员的知识，具有高可扩展性 | 仅局限于个人或微型小组，难以向全系统规模化扩散 |
 > | **制度重构成本** | 建设周期长，需要耗费巨大的时间成本、资金支持与政治资源 | 灵活便捷，不受科层利益束缚，无显性制度建构门槛 |
 > | **代表性表现** | 法定在职研修制度、专设研读时间、同行评议成果库、绩效激励 | 学者个人社交圈、教师非正式沙龙、偶发性微信或邮件咨询 |
 >

@@ -7,7 +7,7 @@ title: "Argument_Revai_2022_ChangingLandscape"
 argument_key: "Argument_Revai_2022_ChangingLandscape"
 argument_display_title: "The changing landscape of research use in education"
 argument_kind: "book-chapter"
-argument_related_count: 73
+argument_related_count: 75
 argument_related_level: 7
 argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -32,12 +32,14 @@ tags:
   - source/book-chapter
   - region/global
 related_concepts:
+  - "[[Scaling Up]]"
   - "[[Knowledge Mobilisation]]"
   - "[[Paradigm]]"
   - "[[Evidence Ecosystem]]"
   - "[[Evidence-Based Education]]"
   - "[[Discourse]]"
   - "[[Transnational Education]]"
+  - "[[Evidence-Based Medicine]]"
   - "[[Phronesis]]"
   - "[[Knowledge Co-production]]"
   - "[[Research Utilization]]"
@@ -115,19 +117,19 @@ sources:
   - "[[books/Revai(Ed.)_2022_OECD/Ch01_Revai_2022|Ch01_Revai_2022]]"
 status: draft
 created: 2026-09-12
-updated: 2026-12-03
+updated: 2026-12-08
 ---
 ---
 
 > [!question]
-> 在各国持续扩大教育研究投资并大范围推行循证政策的二十年间，为什么教育研究依然难以在政策制定与日常教学中被系统化、规模化地使用？学术界与政策界对[[Knowledge Mobilisation\|知识动员]]本质的理解经历了怎样的[[Paradigm\|范式]]变迁，我们又该如何以复杂系统论视角诊断阻碍证据流动的深层体制根源？（pp.16–17）
+> 在各国持续扩大教育研究投资并大范围推行循证政策的二十年间，为什么教育研究依然难以在政策制定与日常教学中被系统化、[[Scaling Up|规模化]]地使用？学术界与政策界对[[Knowledge Mobilisation\|知识动员]]本质的理解经历了怎样的[[Paradigm\|范式]]变迁，我们又该如何以复杂系统论视角诊断阻碍证据流动的深层体制根源？（pp.16–17）
 
 > [!claim] 核心主张
 > 解决教育研究、政策与实践长期脱节的根本出路，在于超越将知识视为现成货品的单向线性转移思维，转向以多方共创与动态反馈为核心的[[Evidence Ecosystem\|证据生态系统]]（Evidence Ecosystem）；唯有重塑学术研究评价体制、激活多元行动者关系网络并建立国家级协调战略，才能真正释放教育研究在公共治理与学校改进中的变革潜能。（pp.18–22）
 
 > [!concept-lens] 阅读透镜
 > - **对象** [[OECD\|经济合作与发展组织]]（Organisation for Economic Co-operation and Development, [[OECD]]）成员国[[Evidence-Based Education\|循证教育]]政策与实践（Evidence-Informed Policy and Practice in Education, EIPP）[[Discourse|话语]]演进、知识动员模型演变及[[Transnational Education|跨国教育]]研发体制。
-> - **张力** 狭隘循证医学金标准对教育复杂现实的裁剪 vs [[Phronesis\|实践智慧]]的包容性诉求；学术期刊发表导向的传统激励 vs 实践导向[[Knowledge Co-production\|知识共创]]的时间与信任成本。
+> - **张力** 狭隘[[Evidence-Based Medicine|循证医学]]金标准对教育复杂现实的裁剪 vs [[Phronesis\|实践智慧]]的包容性诉求；学术期刊发表导向的传统激励 vs 实践导向[[Knowledge Co-production\|知识共创]]的时间与信任成本。
 > - **贡献** 厘清了研究、证据与知识的边界，构建了线性-关系-复杂系统三层嵌套的动员模型[[Analytic Framework\|分析框架]]，并为 OECD 跨国政策调查确立了多维度评估路标。
 
 ---

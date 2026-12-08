@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: new-zealand
 person_region: "new-zealand"
-person_related_count: 14
+person_related_count: 16
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -35,6 +35,7 @@ related_methods:
   - "[[Ethnography]]"
   - "[[Classroom Observation]]"
   - "[[Transcription in Qualitative Research]]"
+  - "[[Analytic Framework]]"
 related_instruments:
   - "[[Visible Classroom]]"
 related_persons:
@@ -43,6 +44,7 @@ related_facts: []
 related_arguments:
   - "[[Argument_Knudsen_2017_NordSTEP]]"
   - "[[Argument_Hattie_Hamilton_2020_AsGoodAsGold]]"
+  - "[[Argument_Hattie_Hamilton_2018_Corwin]]"
 confidence: medium
 status: stable
 created: 2026-10-19
@@ -90,6 +92,7 @@ updated: 2026-12-08
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Knudsen_2017_NordSTEP|Knudsen (2017)]] — 记录哈蒂自述纳撒尔关于教师遗漏 80% 课堂事件的实证发现如何直接启发其确立可见性概念。
+> - [[Argument_Hattie_Hamilton_2018_Corwin|Hattie and Hamilton (2018)]] — 运用纳撒尔（Nuthall, 2007）的公共域、社交域与私人心理世界三分法作为[[Analytic Framework|分析框架]]，论证课堂观察无法直接触及学习者隐秘认知加工的局限（pp. 30–31）。
 
 ---
 

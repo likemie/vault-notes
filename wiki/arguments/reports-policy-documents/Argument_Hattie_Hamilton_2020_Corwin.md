@@ -7,13 +7,13 @@ title: "Argument_Hattie_Hamilton_2020_Corwin"
 argument_key: "Argument_Hattie_Hamilton_2020_Corwin"
 argument_display_title: "Real gold versus fool's gold: The Visible Learning methodology for finding what works best in education"
 argument_kind: "report"
-argument_related_count: 81
+argument_related_count: 82
 argument_related_level: 8
 argument_related_stars: "💎💎⭐⭐"
 argument_related_color: "#fecdd3"
 authors:
   - "[[John Hattie|Hattie, J.]]"
-  - "Hamilton, A."
+  - "[[Arran Hamilton|Hamilton, A.]]"
 source_language: en
 citation: "Hattie, J., & Hamilton, A. (2020). Real gold versus fool's gold: The Visible Learning methodology for finding what works best in education. Corwin."
 year: 2020
@@ -44,10 +44,12 @@ related_concepts:
   - "[[Constructivist Paradigm]]"
   - "[[Literature Review]]"
   - "[[Publication Bias]]"
+  - "[[Implementation Science]]"
   - "[[Commensuration]]"
   - "[[Variable]]"
   - "[[Hawthorne Effect]]"
   - "[[Wisdom of Crowds]]"
+  - "[[Collective Teacher Efficacy]]"
   - "[[Wicked Problem]]"
   - "[[Research Utilization]]"
   - "[[Zone of Desired Effects]]"
@@ -55,6 +57,7 @@ related_concepts:
   - "[[Barometer of Achievement]]"
   - "[[Teacher Effects]]"
   - "[[Educational Evidence Clearinghouses]]"
+  - "[[Instructional Sensitivity]]"
   - "[[Teacher Credibility]]"
   - "[[Falsification]]"
   - "[[Student-Teacher Relationship]]"
@@ -63,7 +66,6 @@ related_concepts:
   - "[[Worked Examples]]"
   - "[[Classroom Management]]"
   - "[[Preschool Education Programs]]"
-  - "[[Collective Teacher Efficacy]]"
   - "[[Socioeconomic Status]]"
   - "[[Implementation Fidelity]]"
   - "[[Class Size]]"
@@ -71,12 +73,12 @@ related_concepts:
   - "[[Charter Schools]]"
   - "[[Surface and Deep Learning]]"
   - "[[Problem-Based Learning]]"
+  - "[[Goldilocks Principle]]"
   - "[[Student Engagement]]"
   - "[[Evaluative Judgement]]"
-  - "[[Instructional Sensitivity]]"
   - "[[Aptitude-treatment Interactions]]"
-  - "[[Floor and Ceiling Effects]]"
-  - "[[Goldilocks Principle]]"
+  - "[[Interaction Effect]]"
+  - "[[Homework]]"
 related_theories:
   - "[[Behaviorism]]"
   - "[[Theory of Change]]"
@@ -84,6 +86,7 @@ related_methods:
   - "[[Meta-analysis]]"
   - "[[Meta-meta-analysis]]"
   - "[[Effect Size]]"
+  - "[[DIIE Framework]]"
   - "[[Randomised Controlled Trials]]"
   - "[[Common Language Effect Size]]"
   - "[[Sample Size Determination]]"
@@ -96,8 +99,6 @@ related_methods:
   - "[[Fail-Safe N]]"
   - "[[Pre-test and Post-test]]"
   - "[[Experimental Research]]"
-  - "[[Ranking Questions]]"
-  - "[[DIIE Framework]]"
 related_instruments: []
 related_persons:
   - "[[Michael Barber]]"
@@ -130,7 +131,7 @@ updated: "2026-12-08"
 > 当教育研究积累了覆盖逾 3 亿名学生的 1,600 余项[[Meta-analysis|元分析]]后，[[Meta-meta-analysis|二阶元分析]]究竟能识别出提升[[Academic Achievement|学业成就]]的真金干预，还是因初级研究质量参差、统计合并瑕疵与情境剥离而沦为愚人金？在方法论质疑持续增长的背景下，教育者与政策制定者应如何界定二阶元分析可支持与不可支持的推论边界？
 
 > [!claim] 核心主张
-> [[Visible Learning|可见的学习]]（Visible Learning）所依托的[[Meta-meta-analysis|二阶元分析]]提供的是概率性证据线索，用于帮助教育者筛选高概率有效的干预方向并结合本土情境实施，其方法论局限可通过透明度分级、取消[[Effect Size|效应量]]排名及构建诊断—干预—实施—评估四步循环（Diagnose, Intervene, Implement, Evaluate, DIIE）加以约束，整体证据价值类同不完美却具参考意义的教育版 TripAdvisor。
+> [[Visible Learning|可见的学习]]（Visible Learning）所依托的[[Meta-meta-analysis|二阶元分析]]提供的是概率性证据线索，用于帮助教育者筛选高概率有效的干预方向并结合本土情境实施，其方法论局限可通过透明度分级、取消[[Effect Size|效应量]]排名及构建诊断—干预—实施—评估四步循环（[[DIIE Framework|Diagnose, Intervene, Implement, Evaluate]], DIIE）加以约束，整体证据价值类同不完美却具参考意义的教育版 TripAdvisor。
 
 > [!concept-lens] 阅读透镜
 > - **对象** 从 2009 年逾 800 项元分析、约 8,000 万名学生与 150 项影响因素扩充至 2020 年逾 1,600 项[[Meta-analysis|元分析]]、96,000 项原始研究、逾 3 亿名学生与 273 项影响因素的可见的学习证据库，以及针对元分析与可见的[[Learning Strategies|学习方法]]论的十四项系统批评。
@@ -224,7 +225,7 @@ updated: "2026-12-08"
 ---
 
 > [!claim|step] 论证步骤二　元分析确实存在七大硬伤，但把海量研究合起来看仍比盯着一两项小规模研究更可靠
-> 批评者从过度简化、异质合并、缺乏双盲、[[Publication Bias|发表偏倚]]、统计合法性、数据陈旧与实施脱节七个方面质疑元分析（包括 Eysenck, 1978 称之为“超级愚蠢”及 Feinstein, 1995 称之为“21 世纪的统计炼金术”）；逐项拆解表明这些局限确实制约了机械套用，但可通过调节分析、提高阈值与实施科学协议予以缓释。
+> 批评者从过度简化、异质合并、缺乏双盲、[[Publication Bias|发表偏倚]]、统计合法性、数据陈旧与实施脱节七个方面质疑元分析（包括 Eysenck, 1978 称之为“超级愚蠢”及 Feinstein, 1995 称之为“21 世纪的统计炼金术”）；逐项拆解表明这些局限确实制约了机械套用，但可通过调节分析、提高阈值与[[Implementation Science|实施科学]]协议予以缓释。
 
 > [!sub-claim] 1. 把课堂压成一个数字确实会丢细节，但它就像体温计和水果总称一样能帮人先看清大局
 
@@ -240,7 +241,7 @@ updated: "2026-12-08"
 > [!sub-claim] 2. 教育实验做不到双盲、阴性结果也常压箱底，正因如此才需要大样本汇总和更高的门槛来纠偏
 
 > [!critique-method] 认知偏倚、抽屉问题、效应量合法性与数据陈旧的攻防拆解（pp. 9–11）
-> - **认知偏倚与双盲不可能** 医学试验可通过糖丸实现双盲，而教育研究连单盲都几乎无法实现 (Sullivan, 2011)：交付新读写项目的教师无法对自己正在尝试新事物保持[[Blinding|盲态]]，且往往伴随额外热忱；除非把学生关在课间地下室里，否则不同班级的学生必然互相交流；加上许多干预由研究者本人设计并亲自示范，极易把安慰剂效应、[[Hawthorne Effect\|霍桑效应]]与研究者期望偏倚当成真金白银（200 吨教育愚人金）。然而这恰是格拉斯发明元分析的原因：汇集大样本[[Wisdom of Crowds|群体智慧]]可稀释个别研究者的声量；数据库中排名极高的集体教师效能感（$d = 1.57$）与学生[[Self-Efficacy|自我效能]]（$d = 0.92$）本身即证明信念正是驱动教学成效的核心机制（pp. 9–10）。
+> - **认知偏倚与双盲不可能** 医学试验可通过糖丸实现双盲，而教育研究连单盲都几乎无法实现 (Sullivan, 2011)：交付新读写项目的教师无法对自己正在尝试新事物保持[[Blinding|盲态]]，且往往伴随额外热忱；除非把学生关在课间地下室里，否则不同班级的学生必然互相交流；加上许多干预由研究者本人设计并亲自示范，极易把安慰剂效应、[[Hawthorne Effect\|霍桑效应]]与研究者期望偏倚当成真金白银（200 吨教育愚人金）。然而这恰是格拉斯发明元分析的原因：汇集大样本[[Wisdom of Crowds|群体智慧]]可稀释个别研究者的声量；数据库中排名极高的[[Collective Teacher Efficacy|集体教师效能感]]（$d = 1.57$）与学生[[Self-Efficacy|自我效能]]（$d = 0.92$）本身即证明信念正是驱动教学成效的核心机制（pp. 9–10）。
 > - **抽屉问题（[[Publication Bias\|发表偏倚]]）** 阴性或零结果往往被锁在文件抽屉里难以发表 (Rosenberg, 2005)，元分析作为被动收集者亦受制于学界选题偏好（部分领域过度挖掘，部分领域毫无开采）。应对方案包括采用罗伯特·罗森塔尔（Robert Rosenthal）的[[Fail-Safe N\|失安全数]]（Fail-Safe N）估算推翻现有结论所需的未发表零效应研究数量 (Rosenthal, 1979)，以及将筛选门槛抬高至 $d > 0.40$ 以过滤低效应假阳性（pp. 10–11）。
 > - **效应量统计偏见** 针对早期统计教材、软件与入门课程缺席效应量公式的批评 (Coe, 2002)，将流通度等同于科学价值犹如因鲜有人拥有伦勃朗画作而贬低其艺术水准。效应量计算已有逾 75 年历史，美国心理学会（American Psychological Association, APA）自 1990 年代中期起正式鼓励报告 (APA, 2009)，Hedges and Olkin (1985) 早已奠定严密数理基础，医学领域元分析数量更是教育学的五倍以上。
 > - **倒车驾驶（数据陈旧）** 早期教育元分析的部分被试如今已成祖父母，1950 至 1990 年代数据在当今尤其需要谨慎对待；但研究年代是否影响效应量是一个可检验的经验问题（如按年代切分均值或计算效应量与发表年份的相关）。例如在教育技术领域，尽管硬件与软件剧烈更迭，过去 35 年的平均效应量却几乎未曾变化（p. 11）。
@@ -333,7 +334,7 @@ updated: "2026-12-08"
 
 > [!sub-claim] 2. 教师在课堂走通诊断、干预、实施、评估四步，就能把宏观证据变成学生的真实进步
 
-> [!proc] 有效教育者的 [[DIIE Framework|DIIE]] 四步课堂行动循环（p. 25）
+> [!proc] 有效教育者的 DIIE 四步课堂行动循环（p. 25）
 > 1. **诊断** 在每节课开始时精准诊断学生当前的学习状态与起点。
 > 2. **多手干预** 储备多种教学干预策略，当当前做法未能产生预期影响时及时切换。
 > 3. **把控实施** 关注干预在学生学习生活中的剂量与实施保真度。
@@ -344,9 +345,9 @@ updated: "2026-12-08"
 ## 主要发现
 
 > [!finding-cards] 核心发现
-> 1. **[[Meta-meta-analysis|二阶元分析]]的证据定位是概率性参考，需配合本土实施落地** 教育研究不存在自然科学式的普遍预测律，二阶[[Meta-analysis|元分析]]如同教育版 TripAdvisor，可帮助识别高概率有效方向，但必须结合本土实施科学与教师[[Evaluative Judgement|评价性判断]]。
+> 1. **[[Meta-meta-analysis|二阶元分析]]的证据定位是概率性参考，需配合本土实施落地** 教育研究不存在自然科学式的普遍预测律，二阶[[Meta-analysis|元分析]]如同教育版 TripAdvisor，可帮助识别高概率有效方向，但必须结合本土[[Implementation Science|实施科学]]与教师[[Evaluative Judgement|评价性判断]]。
 > 2. **体系重构直面排名误导、[[Common Language Effect Size|CLES]] 失误与数据重叠缺陷** 数据库取消[[Effect Size|效应量]]排名并按七大领域与三十二个子领域字母序重构，删除存在编码错误的 CLES，并在 MetaX 中引入置[[Reliability|信度]]评分与研究国别标签以警示低证据密度与外推风险。
-> 3. **逾九成五干预大于零，核心差异落在教学思维与课堂结构** 数据库扩充至逾 1,600 项元分析后平均效应量仍为 $d = 0.40$；在[[Academic Achievement|学业成就]]变异中，集体教师效能感、先备学习诊断、显性[[Success Criteria|成功标准]]、信任氛围下的反馈、表层向深层迁移及适度挑战产生的影响远大于[[Class Size|班额]]、学校类型与一般技术设备。
+> 3. **逾九成五干预大于零，核心差异落在教学思维与课堂结构** 数据库扩充至逾 1,600 项元分析后平均效应量仍为 $d = 0.40$；在[[Academic Achievement|学业成就]]变异中，[[Collective Teacher Efficacy|集体教师效能感]]、先备学习诊断、显性[[Success Criteria|成功标准]]、信任氛围下的反馈、表层向深层迁移及适度挑战产生的影响远大于[[Class Size|班额]]、学校类型与一般技术设备。
 
 > [!stat-cards]- 核心数据
 > - **1,600+** 截至 2020 年[[Visible Learning|可见的学习]]数据库累计纳入的教育一阶元分析数量（p. 1）。
@@ -355,13 +356,13 @@ updated: "2026-12-08"
 > - **95%+** 数据库中平均效应量大于零（$d > 0$）的影响因素占比，构成几乎所有做法都多少有效的证据背景（p. 22）。
 > - **0.40** 跨越 800 项至 1,600 余项元分析后保持不变的全域平均效应量[[Zone of Desired Effects|铰接点]]（p. 14）。
 
-> [!ref-table]- 配套附录《常见可见的学习方法论批评与回应》（38 条）补充要点（Appendix, pp. 1–15）
+> [!ref-table]- 配套附录《常见可见的[[Learning Strategies|学习方法]]论批评与回应》（38 条）补充要点（Appendix, pp. 1–15）
 > 同卷附带的 15 页配套文本 *Common VISIBLE LEARNING™ Methodology Critiques and Responses* 按元分析问题（1–12）、效应量（13–18）、效应量解读（19–32）与可见的学习模型（33–38）四类逐条回应方法论质疑，补充了正文未展开的实证基准与边界条件：
-> - **研究质量与发表状态调节基准（Critique #5, p. 3）** 援引 Lipsey 与 Wilson (1993) 对 302 项心理学与教育元分析的汇总，显示仅随机设计与非随机设计均值相近（$d = 0.46$ vs. $d = 0.41$），高质量与低质量研究亦相近（$d = 0.40$ vs. $d = 0.37$），而发表偏倚表现为已发表研究高于未发表研究（$d = 0.53$ vs. $d = 0.39$）；Sipe 与 Curlette (1996) 对 97 项元分析（总均值 $d = 0.34$）亦呈现相似格局（已发表 $d = 0.46$ vs. 未发表 $d = 0.36$）。
+> - **研究质量与发表状态调节基准（Critique #5, p. 3）** 援引 Lipsey 与 Wilson (1993) 对 302 项心理学与教育元分析的汇总，显示仅随机设计与非随机设计均值相近（$d = 0.46$ vs. $d = 0.41$），高质量与低质量研究亦相近（$d = 0.40$ vs. $d = 0.37$），而[[Publication Bias|发表偏倚]]表现为已发表研究高于未发表研究（$d = 0.53$ vs. $d = 0.39$）；Sipe 与 Curlette (1996) 对 97 项元分析（总均值 $d = 0.34$）亦呈现相似格局（已发表 $d = 0.46$ vs. 未发表 $d = 0.36$）。
 > - **1,600 项元分析的口径与因果类型拆解（Critique #13, p. 5）** 截至 2020 年的 1,600 项元分析中，基于相关系数换算与基于均值差计算的效应量均值同为 $0.40$；按研究属性拆解，“因果—干预”类因素均值达 $0.50$，高于相关类因素（$0.30$）、无干预因果因素（$0.28$）与情境性因果干预（$0.28$）。
-> - **[[Aptitude-treatment Interactions|性向-处理交互作用]]与调节变量稀缺（Critique #22, pp. 7–8）** 呼应 Cronbach 与 Snow (1977) 对“性向-处理交互作用”普遍规律稀缺的经典结论，强调仍需持续追问干预对何人、以何方式、何时及何种幅度生效，并以家庭作业均值（$0.29$）掩盖小学（$0.15$）与高中（$0.64$）差异作为例证。
+> - **[[Aptitude-treatment Interactions|性向-处理交互作用]]与调节[[Variable|变量]]稀缺（Critique #22, pp. 7–8）** 呼应 Cronbach 与 Snow (1977) 对“性向-处理[[Interaction Effect|交互作用]]”普遍规律稀缺的经典结论，强调仍需持续追问干预对何人、以何方式、何时及何种幅度生效，并以[[Homework|家庭作业]]均值（$0.29$）掩盖小学（$0.15$）与高中（$0.64$）差异作为例证。
 > - **[[Instructional Sensitivity|教学敏感性]]五级分类与比较边界（Critiques #26, #28, pp. 9–10）** 援引 Popham (2007) 与 Ruiz-Primo et al. (2002) 将测评与课程实施的距离划分为即时、贴近、近端、远端与极远端五级，并引述[[Dylan Wiliam|迪伦·威廉]]对 *Inside the Black Box* 的回顾（Didau, 2014），指出只有当实验时长、受试群体与结果测验教学敏感性相近时，效应量比较方具解释力。
-> - **[[Floor and Ceiling Effects|全距限制]]造成的效应量统计放大（Critique #32, p. 11）** 引述 Andrade 与 Cizek (2010, p. 20) 对 Black 与 Wiliam (1998) 的讨论，说明若总体标准差为 10 分、均值增益 5 分对应 $d = 0.50$，同一干预若仅在方差缩减的总体上半区施测，效应量会因全距限制统计性放大至 $> 0.80$（例如 Fuchs & Fuchs, 1986 特殊教育形成性评价研究）。
+> - **全距限制造成的效应量统计放大（Critique #32, p. 11）** 引述 Andrade 与 Cizek (2010, p. 20) 对 Black 与 Wiliam (1998) 的讨论，说明若总体标准差为 10 分、均值增益 5 分对应 $d = 0.50$，同一干预若仅在方差缩减的总体上半区施测，效应量会因全距限制统计性放大至 $> 0.80$（例如 Fuchs & Fuchs, 1986 特殊教育形成性评价研究）。
 
 ---
 
@@ -375,7 +376,7 @@ updated: "2026-12-08"
 > [!citation-card] 取消[[Effect Size|效应量]]排名的方法论转向
 > 因此，在研究数据库的最新版本中，我们取消了按效应量排序的做法，转而将各项影响因素归入七个领域与三十二个子领域之下。在每个子领域内部，我们均按字母顺序列出每项影响因素，不论其效应量大小。（p. 13）
 >
-> *Consequently, in the latest publication of the research database, we have dispensed with [[Ranking Questions|rank ordering]] and instead organized the influences under seven domains and thirty-two subdomains. Within each subdomain, we listed each influence in alphabetical order, regardless of its effect size.*
+> *Consequently, in the latest publication of the research database, we have dispensed with rank ordering and instead organized the influences under seven domains and thirty-two subdomains. Within each subdomain, we listed each influence in alphabetical order, regardless of its effect size.*
 
 > [!citation-card] 广纳多元研究与置[[Reliability|信度]]分级的权衡
 > 事实上，仅允许纳入[[Randomised Controlled Trials|随机对照试验]]及同等高质量设计的[[Effective Teaching|有效教学]]信息中心，其 500 篇综述中每篇纳入研究的中位数仅为两项。仅凭两项研究很难得出结论。……我们宁愿能够对所有领域说出一些带有细微差别的判断，也不愿对极窄范围说出许多结论。（p. 15）
@@ -388,9 +389,9 @@ updated: "2026-12-08"
 
 > [!warning] 自述局限
 > - **发达英语国家样本偏倚** 底层 1,600 余项[[Meta-analysis|元分析]]中的原始研究绝大多数源自 G20 发达英语国家，教育政策重点在于供给质量与结果公平；若直接外推至以入学机会与基础设施为核心挑战的发展中国家（如撒哈拉以南非洲或南亚），证据适用性极其有限（p. 16）。
-> - **部分影响因素证据基础薄弱** 如[[Jean Piaget|皮亚杰]]项目（$d = 1.28$）、[[Teacher Credibility|教师可信度]]（$d = 0.91$）、一对一笔记本电脑（$d = 0.16$）与集体教师效能感（仅 1 项含 26 项研究的元分析）等仍属于证据池较小的推测性结论（pp. 16, 19）。
+> - **部分影响因素证据基础薄弱** 如[[Jean Piaget|皮亚杰]]项目（$d = 1.28$）、[[Teacher Credibility|教师可信度]]（$d = 0.91$）、一对一笔记本电脑（$d = 0.16$）与[[Collective Teacher Efficacy|集体教师效能感]]（仅 1 项含 26 项研究的元分析）等仍属于证据池较小的推测性结论（pp. 16, 19）。
 > - **手提箱式影响因素数据重叠** 273 项影响因素中存在类似俄罗斯套娃的嵌套与重叠现象，子影响因素或调节[[Variable|变量]]同时被独立记录为影响因素，易造成理解混淆（pp. 19–20）。
-> - **缺乏开箱即用的课堂实施细则** 元分析处于梯子顶端的宏观视角，不能直接提供分步操作处方，必须配合本土实施科学与教师的现场调整能力（pp. 11–12）。
+> - **缺乏开箱即用的课堂实施细则** 元分析处于梯子顶端的宏观视角，不能直接提供分步操作处方，必须配合本土[[Implementation Science|实施科学]]与教师的现场调整能力（pp. 11–12）。
 > - **历史数据滞后与出版盲区** 部分底层研究收集于 1950 至 1990 年代，且元分析受限于原始学界选题偏好，存在过度挖掘与长期无人问津的空白领域（p. 11）。
 
 ---

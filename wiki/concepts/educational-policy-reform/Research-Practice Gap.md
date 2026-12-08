@@ -9,7 +9,7 @@ aliases:
 summary: "指教育研究与学校实践之间的系统性脱节：研究者与实践者常被形容为在两个分离的世界里工作，既是系统层面的常见障碍，也是贯穿各层级的跨层关系机制"
 type: concept
 domain: "educational-policy-reform"
-related_count: 32
+related_count: 33
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -34,6 +34,7 @@ related_concepts:
   - "[[Knowledge Transfer]]"
   - "[[Educational Evidence Clearinghouses]]"
   - "[[Normal School]]"
+  - "[[Scaling Up]]"
   - "[[Deficit Framing]]"
   - "[[School Inspection]]"
   - "[[Philosophical Aesthetics]]"
@@ -60,7 +61,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-08-26
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
@@ -135,7 +136,7 @@ updated: 2026-12-07
 > |---|---|---|---|
 > | **结构性归因** | 鸿沟源于学术理论生产与教学现场操作诉求之间的逻辑不对称与资源挤压 | 解释为何实证研究繁荣却不易自然进入课堂 | Gräsel (2010); Shavelson (2020) |
 > | **关系性弥合** | 弥合依赖互惠研究-实践伙伴关系、管辖权尊重与开放信任对话 | 设计学校层面的协同改进与[[Knowledge Mobilisation\|知识动员]]体系 | [[Argument_Hagevold_Forsstrom_Keles_2026_ERR\|Hagevold et al. (2026)]] |
-> | **中介转译与骨干辐射** | 依托第三方清算中介开展元分析通俗化转译，以师资培训者为支点实现规模化扩散 | 区域或国家级教师教育体系循证中介机构建设 | [[Argument_Knogler_2025_BB\|Knogler et al. (2025)]] |
+> | **中介转译与骨干辐射** | 依托第三方清算中介开展元分析通俗化转译，以师资培训者为支点实现[[Scaling Up\|规模化]]扩散 | 区域或国家级教师教育体系循证中介机构建设 | [[Argument_Knogler_2025_BB\|Knogler et al. (2025)]] |
 
 ---
 

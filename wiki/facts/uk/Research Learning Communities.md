@@ -10,7 +10,7 @@ subtype: program
 region: uk
 fact_region: "uk"
 fact_kind: "program"
-fact_related_count: 34
+fact_related_count: 36
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#ede9fe"
@@ -25,10 +25,12 @@ tags:
   - professional-learning-community
   - region/uk
 related_concepts:
+  - "[[Scaling Up]]"
   - "[[Research-Informed Teaching Practice]]"
   - "[[Evaluator Independence]]"
   - "[[Research Literacy]]"
   - "[[Analytical Stance]]"
+  - "[[Evidence-Based Teaching]]"
   - "[[Tacit Knowledge]]"
   - "[[Peer-Supported Learning]]"
   - "[[Reliability]]"
@@ -68,13 +70,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-15
-updated: 2026-10-30
+updated: 2026-12-08
 ---
 
 ---
 
 > [!claim] 项目定位
-> **研究学习共同体（Research Learning Communities, RLC）** 是由伦敦大学学院教育学院[[Chris Brown\|克里斯·布朗]]（[[Chris Brown]]）主持研发的循证专业发展干预模型，旨在通过跨校专业学习网络与结构化转译支架，协助中小学规模化推进[[Research-Informed Teaching Practice\|研究知情教学实践]]（RITP）。[[Argument_Brown_2017_EducRes\|(Brown et al., 2017, p. 161)]]
+> **研究学习共同体（Research Learning Communities, RLC）** 是由伦敦大学学院教育学院[[Chris Brown\|克里斯·布朗]]（[[Chris Brown]]）主持研发的循证专业发展干预模型，旨在通过跨校专业学习网络与结构化转译支架，协助中小学[[Scaling Up|规模化]]推进[[Research-Informed Teaching Practice\|研究知情教学实践]]（RITP）。[[Argument_Brown_2017_EducRes\|(Brown et al., 2017, p. 161)]]
 
 > [!program-context] 项目背景
 > - **立项时间与周期** 始于 2014 年，单轮项目以一学年为完整实施周期，涵盖跨学年的持续跟踪与终期评估。
@@ -88,7 +90,7 @@ updated: 2026-10-30
 > 项目假定：通过结构化的中介转译简报、结对跨校网络研讨以及校内二次扩散机制，能够有效降低教师阅读学术证据的认知负荷，激活指向教学法改进与领导力发展的双轨行动理论，促成学术证据向校本教学行动的深度转化。[[Argument_Brown_2017_EducRes\|(Brown et al., 2017, pp. 160–161)]]
 
 > [!policy-design] 方案设计
-> - **项目目标** 培育教师的[[Analytical Stance\|批判性分析立场]]与[[Research Literacy\|研究素养]]，打破校际孤岛，建立跨校知识共享与循证教学文化。
+> - **项目目标** 培育教师的[[Analytical Stance\|批判性分析立场]]与[[Research Literacy\|研究素养]]，打破校际孤岛，建立跨校知识共享与[[Evidence-Based Teaching|循证教学]]文化。
 > - **参与架构与集群规模** 采取校际集群研讨机制，干预组 60 所小学被划分为 10 个 RLC 集群（每组 5–6 所学校），每校选派 2 名“证据带头人”（Evidence Champions，学科骨干）与 1 名校级领导（校长或副校长）组成三人攻关组，统筹学术转译与校内资源协调。[[Argument_Brown_Greany_2018_LPS\|(Brown & Greany, 2018, p. 126)]]
 > - **外部协调支架** 由大学研究者担任外部协调员（Facilitators），在两年项目期内每学年主持 4 次全天跨校工作坊（共 8 次），提供经过提炼转译的学术成果综述、分析协议与课堂[[Experimental Research|实验设计]]模板。
 > - **实施控制** 采用[[Network Analysis\|社会网络分析]]（SNA）与[[Longitudinal Study\|纵向调查]]量表追踪信息流动态势，监测研究证据在教师人际网络中的扩散深度。

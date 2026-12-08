@@ -12,7 +12,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 13
+person_related_count: 14
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -27,6 +27,7 @@ related_concepts:
   - "[[Knowledge Production]]"
   - "[[Big Science]]"
   - "[[Team Science]]"
+  - "[[Scaling Up]]"
   - "[[Little Science]]"
   - "[[Heterogeneity]]"
   - "[[Scientific Productivity]]"
@@ -46,7 +47,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-30
-updated: 2026-11-11
+updated: 2026-12-08
 ---
 
 ---
@@ -90,7 +91,7 @@ updated: 2026-11-11
 > - **政策路径** 为科研资助机构规划核心研究室与项目流动聘用人员的梯队经费配比提供定量支撑。
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Wang_Barabasi_2021_Cambridge_Unit05|Wang & Barabási (2021)]] — 深度评述米洛耶维奇的团队规模双模演化模型，揭示核心团队与扩展团队在稳定性与规模化上的分工互补（pp. 125–127）。
+> - [[Argument_Wang_Barabasi_2021_Cambridge_Unit05|Wang & Barabási (2021)]] — 深度评述米洛耶维奇的团队规模双模演化模型，揭示核心团队与扩展团队在稳定性与[[Scaling Up|规模化]]上的分工互补（pp. 125–127）。
 
 ---
 

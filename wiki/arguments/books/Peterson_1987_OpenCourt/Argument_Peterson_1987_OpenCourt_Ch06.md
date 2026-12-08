@@ -10,10 +10,10 @@ title: "Argument_Peterson_1987_OpenCourt_Ch06"
 argument_key: "Argument_Peterson_1987_OpenCourt_Ch06"
 argument_display_title: "Schools Across Frontiers: The Story of the International Baccalaureate and the United World Colleges · Ch06"
 argument_kind: "book-chapter"
-argument_related_count: 47
-argument_related_level: 4
-argument_related_stars: "💎⭐"
-argument_related_color: "#fef3c7"
+argument_related_count: 53
+argument_related_level: 5
+argument_related_stars: "💎⭐⭐"
+argument_related_color: "#fecdd3"
 book_title: "Schools Across Frontiers: The Story of the International Baccalaureate and the United World Colleges"
 publication_place: "La Salle, IL"
 publisher: "Open Court Publishing Company"
@@ -44,6 +44,7 @@ related_concepts:
   - "[[International Education]]"
   - "[[Liberal Education]]"
   - "[[Study Abroad]]"
+  - "[[Opportunity Structure]]"
   - "[[Achievement and Aptitude Tests]]"
   - "[[Foreign Languages]]"
   - "[[Hawthorne Effect]]"
@@ -61,6 +62,7 @@ related_concepts:
   - "[[School Choice]]"
   - "[[Boarding Schools]]"
   - "[[Teacher Collaboration]]"
+  - "[[Scaling Up]]"
 related_persons:
   - "[[Louis Mountbatten]]"
   - "[[Hyman Rickover]]"
@@ -68,6 +70,7 @@ related_persons:
   - "[[Gilbert Nicol]]"
   - "[[Fred Block]]"
   - "[[James Madison]]"
+  - "[[Georg Friedrich Meier]]"
 related_facts:
   - "[[International Baccalaureate North America]]"
   - "[[United World Colleges]]"
@@ -77,14 +80,17 @@ related_facts:
   - "[[Sputnik Shock 1957]]"
   - "[[Gaokao]]"
   - "[[China Integrated Circuit Industry Investment Fund]]"
+  - "[[Independent Schools Initiative]]"
   - "[[Education International]]"
+  - "[[Zhongkao]]"
+  - "[[AIMS Programme]]"
 sources:
   - "[[books/Peterson_1987_OpenCourt/Peterson_1987_OpenCourt|Peterson_1987_OpenCourt]]"
 related_theories:
   - "[[Theory of Mind]]"
 status: draft
 created: 2026-09-01
-updated: 2026-11-15
+updated: 2026-12-08
 ---
 ---
 
@@ -243,7 +249,7 @@ updated: 2026-11-15
 ### 主题二　分权、外部考试先例与质量危机形成制度机会结构
 
 > [!claim] 北美扩张需要“采用权限、制度接口与改革需求”同时出现
-> 北美公立高中大规模采用 IB，并不能只用课程质量解释。地方分权使单个学校和学区拥有引入外部课程的权限；大学理事会、SAT 与 AP 为私人机构跨越高中—大学边界建立了先例；持续数十年的学术标准焦虑，又让学校主动寻找比单科加深更完整的改革方案。三者分别回答“能不能采用”“如何获得外部承认”和“为什么此时愿意采用”，共同构成 IB 从少数试验点扩展为公立高中项目的制度机会结构（pp. 134–140）。
+> 北美公立高中大规模采用 IB，并不能只用课程质量解释。地方分权使单个学校和学区拥有引入外部课程的权限；大学理事会、SAT 与 AP 为私人机构跨越高中—大学边界建立了先例；持续数十年的学术标准焦虑，又让学校主动寻找比单科加深更完整的改革方案。三者分别回答“能不能采用”“如何获得外部承认”和“为什么此时愿意采用”，共同构成 IB 从少数试验点扩展为公立高中项目的制度[[Opportunity Structure|机会结构]]（pp. 134–140）。
 
 > [!contrast-table] 分权程度决定 IB 是少数试验还是多点扩散
 > | 教育治理结构 | 课程控制 | 成绩标准控制 | IB 可以采取的进入方式 | 实际扩散形态 |
@@ -505,7 +511,7 @@ updated: 2026-11-15
 ---
 
 > [!claim] 介绍会把未知项目转化为学校申请选项
-> 一日介绍会主要面向管理者和教师，说明课程、授权和学校实施要求。1978 学年末，IBNA 向 6,600 个学区寄送通知，收件人为课程与教学副学监；另向 1,500 所独立学校发送通知。早期活动依赖纽约办公室人员和本地学校代表，随后逐步转入全国教师、校长和学校董事会协会年会，以一次接触更多已经聚集的潜在采用者（pp. 149–150）。
+> 一日介绍会主要面向管理者和教师，说明课程、授权和学校实施要求。1978 学年末，IBNA 向 6,600 个学区寄送通知，收件人为课程与教学副学监；另向 1,500 所[[Independent Schools Initiative|独立学校]]发送通知。早期活动依赖纽约办公室人员和本地学校代表，随后逐步转入全国教师、校长和学校董事会协会年会，以一次接触更多已经聚集的潜在采用者（pp. 149–150）。
 
 > [!ref-table] 1979 年 IBNA 介绍会出席人数
 > | 城市 | 出席人数 | 城市 | 出席人数 |
@@ -611,7 +617,7 @@ updated: 2026-11-15
 
 > [!case] Southfield High School：1979 年在富裕郊区形成 IB 与 AP 并行轨道
 > - **学校背景** 密歇根 Southfield Senior High School 创办于 1951 年，学生超过 3,000 人，具有多族群、多种族和多宗教构成；十一、十二年级近 700 人，开设法语、德语、希伯来语、西班牙语和拉丁语。
-> - **采用动机** 1979 年，在课程副学监威廉·克里茨迈尔（William Kritzmire）建议下加入 IB，以满足学术能力较强学生的需要。IB 与学校五项目标相配，包括扎实学术基础、学会学习、完整[[Extracurricular Activities|课外活动]]、政治意识、社会化及职业经验。
+> - **采用动机** 1979 年，在课程副学监威廉·克里茨[[Georg Friedrich Meier|迈尔]]（William Kritzmire）建议下加入 IB，以满足学术能力较强学生的需要。IB 与学校五项目标相配，包括扎实学术基础、学会学习、完整[[Extracurricular Activities|课外活动]]、政治意识、社会化及职业经验。
 > - **课程嵌入** 学校同时提供 IB 和 AP，完整文凭只覆盖十二年级较小比例。1984 年最大 AP 科目为美国史 25 人，最大 IB 科目为高级第一语言英语 19 人。
 > - **结果记录** 1984 年 11 名完整文凭考生中 8 人通过，另有 9 人参加单科证书；约 65% 毕业生进入高等教育或培训。学校同年成为联邦政府认定的 202 所“示范高中”之一。
 > - **升学去向** 多数 IB 或 AP 毕业生进入密歇根大学安娜堡分校，少数前往康奈尔、达特茅斯或哈佛；当地学生主要在美国国内升学，IB 的国际性并不必然表现为跨国大学流动。
@@ -704,13 +710,13 @@ updated: 2026-11-15
 > 1. **扩张路径通过失败被发现** 精英预科学校与社区学院没有形成规模，地方自主的公立高中才成为北美增长的主要载体（pp. 131–140）。
 > 2. **制度适配先于课程吸引力** 地方课程权、外部考试先例、学校改革需求和大学关系共同决定 IB 能否进入公立体系（pp. 134–142）。
 > 3. **区域组织与国际标准相互依赖** [[International Baccalaureate North America\|IBNA]] 提供本地筹资和推广能力，日内瓦维持课程与考试控制；费用分配和身份疑虑必须持续协商（pp. 140–147）。
-> 4. **资金与教师网络共同构成规模化基础设施** 限期资助承担学校收入形成前的启动成本，介绍会带来申请，工作坊再把经验教师和考官知识传播给新校；扩张速度同时受筹资、教师投入和培训可及性约束（pp. 148–152）。
+> 4. **资金与教师网络共同构成[[Scaling Up|规模化]]基础设施** 限期资助承担学校收入形成前的启动成本，介绍会带来申请，工作坊再把经验教师和考官知识传播给新校；扩张速度同时受筹资、教师投入和培训可及性约束（pp. 148–152）。
 
 > [!stat-cards]- 北美扩张的规模
 > - **10 / 126** 北美授权学校 1977 年与 1984 年的数量（所），其中加拿大 36 所；同年欧洲为 66 所（p. 131）。
 > - **5 / 1 / 22** 1977 年社区学院与公立高中的数量（所），及 1980 年公立高中增至十州的数量（所）；1980 年社区学院全部退出（p. 134）。
 > - **97 / 283 / 579** 1978、1982、1984 年参加培训的教师数量（名），分别来自 26、54、106 所授权学校；1984 年另有 7 所候选学校的 19 人参加（pp. 151–152）。
-> - **27.0% / 51.5% / 10.3%** 1984/85 年 [[International Baccalaureate|IBO]] 收入中考试费、学校订阅与政府贡献的占比（p. 147）。
+> - **27.0% / 51.5% / 10.3%** 1984/85 年 [[International Baccalaureate|IBO]] 收入[[Zhongkao|中考]]试费、学校订阅与政府贡献的占比（p. 147）。
 
 > [!citation-card] 完整课程与单科挑战的区别
 > 学生选择擅长的 AP 科目参加考试是一种挑战；准备覆盖完整课程的外部考试、以知识论整合学习、撰写[[Extended Essay\|拓展论文]]并参加社区服务，则是另一种挑战。（p. 139）
@@ -720,7 +726,7 @@ updated: 2026-11-15
 > [!citation-card] 教师共同兴趣是学校间最稳定的共同点
 > 北美 IB 学校在地域、规模、社区财富和既有课程上差异极大，最稳定的共同点是教师和管理者对 IB 目标具有共识性兴趣。（pp. 152–153）
 >
-> *IB Schools in North America seem to have little in common except a consensual interest among teachers and administrators in the aims of the IB program.*
+> *IB Schools in North America seem to have little in common except a consensual interest among teachers and administrators in the [[AIMS Programme|aims]] of the IB program.*
 
 > [!boundary]- 史料与推断边界
 > - **参与者叙事** 扩张机制主要依据彼得森回忆、[[International Baccalaureate North America\|IBNA]] 进展报告、学校材料和少量新闻报道，能重建组织决策，不能替代独立评价。

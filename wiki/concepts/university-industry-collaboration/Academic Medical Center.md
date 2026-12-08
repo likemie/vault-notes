@@ -6,7 +6,7 @@ aliases:
 summary: "大学医学院及其合作教学医院组成的高教与医疗研究实体，以学术-临床二元结构为核心特征；在产学合作与临床试验中既是前沿转化研究与专有生物模型验证的不可替代基石，也因多重串行审查、高管理费率与漫长启动周期面临系统性效率挑战。"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 14
+related_count: 15
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -23,6 +23,7 @@ related_concepts:
   - "[[Academic Health System]]"
   - "[[Contract Research Organization]]"
   - "[[Advance Market Commitments]]"
+  - "[[Scaling Up]]"
   - "[[Institutional Review Board]]"
   - "[[Translational Research]]"
   - "[[Competitiveness]]"
@@ -39,7 +40,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-02
-updated: 2026-11-03
+updated: 2026-12-08
 ---
 
 ---
@@ -69,7 +70,7 @@ updated: 2026-11-03
 > |:---|:---|:---|:---|:---|
 > | **核心组织逻辑** | 学术-临床二元结构 | 学术-临床-产业三元生态 | 纯临床诊疗与医疗服务 | 纯商业化研发外包与项目管理 |
 > | **核心机构构成** | 大学医学院 + 教学医院 | 旗舰医院 + 研究所 + 区域医疗网 + 产业孵化器 | 社区医院 / 私人专科诊所 | 商业外包公司与专业监查团队 |
-> | **前沿转化能力** | 极强（掌握专有疾病模型与前沿学术 PI） | 极强（具备系统内临床数据与技术规模化部署） | 较弱（仅执行成熟标准化临床方案） | 无原创研发能力（仅提供执行支持） |
+> | **前沿转化能力** | 极强（掌握专有疾病模型与前沿学术 PI） | 极强（具备系统内临床数据与技术[[Scaling Up\|规模化]]部署） | 较弱（仅执行成熟标准化临床方案） | 无原创研发能力（仅提供执行支持） |
 > | **试验启动速度** | 较慢（中位数 $> 120$ 天，多重委员会串行审查） | 较快（集成化治理与敏捷审批通道） | 极快（$45 \sim 90$ 天，单一集中 IRB 审查） | 极快（标准化商业流程驱动） |
 > | **间接管理费率** | 较高（$20\% \sim 35\%$ 机构管理费率） | 适中至较高 | 较低（仅收取基础服务费） | 商业合同固定报价 |
 

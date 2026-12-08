@@ -74,6 +74,7 @@ related_concepts:
   - "[[Technology Transfer]]"
   - "[[Entrepreneurial Ecosystem]]"
   - "[[Clinical Trial]]"
+  - "[[Scaling Up]]"
   - "[[Megascience Installations]]"
   - "[[Pilot Scale Platform]]"
   - "[[Cooperative Research and Development Agreement]]"
@@ -115,6 +116,7 @@ related_persons:
   - "[[Vannevar Bush]]"
   - "[[Donald Stokes]]"
   - "[[Max Planck]]"
+  - "[[Edmund Burke]]"
   - "[[Charles Taylor]]"
 related_facts:
   - "[[Science A New Golden Age 2026]]"
@@ -155,14 +157,14 @@ sources:
 part_of:
 status: active
 created: 2026-10-07
-updated: 2026-11-25
+updated: 2026-12-08
 subtype: report
 publication_type: report
 title: "Argument_Kratsios_2026_OSTP"
 argument_key: "Argument_Kratsios_2026_OSTP"
 argument_display_title: "Science: A new golden age (Report to the President)"
 argument_kind: "report"
-argument_related_count: 125
+argument_related_count: 127
 argument_related_level: 12
 argument_related_stars: "💎💎💎💎"
 argument_related_color: "#fecdd3"
@@ -568,7 +570,7 @@ NSF [[Directorate for Technology, Innovation and Partnerships|技术、创新与
 > [!challenges] 实体技术从实验室走向产业部署的测试瓶颈
 > 1. **原型制造与验证高成本** 硬件创新必须经历极端环境测试与安全标准验证，自建测试设施成本动辄数千万美元。（pp. 39–40）
 > 2. **人才资本向轻资产流失** 实体产业规制过重与试验场缺乏，导致拔尖工程人才过度流向轻资产纯软件领域。（pp. 39–40）
-> 3. **中试标准与制造规模化** 缺乏开放的中试线与工程工艺验证平台，致使实验室突破长期停留在论文形态。（p. 40）
+> 3. **中试标准与制造[[Scaling Up|规模化]]** 缺乏开放的中试线与工程工艺验证平台，致使实验室突破长期停留在论文形态。（p. 40）
 
 > [!sub-claim] 5. 调整国家实验室用户设施准入标准以吸纳产业创新者
 
@@ -598,7 +600,7 @@ NSF [[Directorate for Technology, Innovation and Partnerships|技术、创新与
 
 > [!pathways] 产研人才双向流动与产业博士培养路径
 > - **扩大产业博士资助规模** 支持美国公民在顶尖企业实验室或国家实验室完成博士培养，提供全额津贴与产业实战课题。（pp. 42–43）
-> - **推广伯克利 [[Activate Fellowship|Activate]] 创业科学家模式** 选拔具备创业潜力的青年科学家进驻国家实验室，提供科研设施、商业指导与薪资保障。（p. 43）
+> - **推广[[Edmund Burke|伯克]]利 [[Activate Fellowship|Activate]] 创业科学家模式** 选拔具备创业潜力的青年科学家进驻国家实验室，提供科研设施、商业指导与薪资保障。（p. 43）
 > - **打破学术与产业晋升壁垒** 消除学者在不同机构间流动的制度惩罚，使跨部门职业经历成为学术晋升的加分项。（p. 43）
 
 > [!sub-claim] 7. 联邦政府牵头组织解决跨行业共享技术瓶颈的前竞争联合体

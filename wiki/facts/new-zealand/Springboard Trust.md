@@ -9,7 +9,7 @@ subtype: organization
 region: "new-zealand"
 fact_region: "new-zealand"
 fact_kind: "organization"
-fact_related_count: 17
+fact_related_count: 18
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
@@ -24,6 +24,7 @@ tags:
   - theme/policy-network
 related_concepts:
   - "[[Venture Philanthropy]]"
+  - "[[Scaling Up]]"
   - "[[Deficit Framing]]"
   - "[[Deprofessionalisation]]"
   - "[[Alienation]]"
@@ -48,7 +49,7 @@ related_arguments:
   - "[[Argument_ONeill_2016_Report]]"
 status: active
 created: '2026-10-16'
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
@@ -72,7 +73,7 @@ updated: 2026-12-07
 >   - **2007 年** 跳板信托正式成立并确立“能力伙伴”结对机制。
 >   - **2010 年** 建立学校三年战略规划评估基准量规。
 >
-> - **2014 年–至今** **风险资本注资与全国规模化扩张**
+> - **2014 年–至今** **风险资本注资与全国[[Scaling Up|规模化]]扩张**
 >
 >   获得新设立的 1 亿纽币 [[NEXT Foundation|NEXT 基金会]]的战略性全额项目资助，项目规模迅速向全国各学区扩张。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, p. 38)]]
 >

@@ -8,7 +8,7 @@ aliases:
 summary: "英格兰基础教育治理转型中的核心政策取向，主张学校与教师承担自我改进的第一责任，依托多学院信托与教学学校联盟实现校际互助与证据扩散，将中央干预降至最低；其实践成效高度依赖学校的研究使用能力，并与延续的高压绩效问责体制存在深层结构性张力。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 34
+related_count: 38
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -30,8 +30,10 @@ related_concepts:
   - "[[School Choice]]"
   - "[[Performance Indicators]]"
   - "[[Research Utilization]]"
+  - "[[Scaling Up]]"
   - "[[Necessary and Sufficient Conditions]]"
   - "[[Recontextualization]]"
+  - "[[Area Studies]]"
   - "[[Activity Traps]]"
   - "[[Alienation]]"
   - "[[Grandes Ecoles]]"
@@ -39,8 +41,10 @@ related_concepts:
   - "[[School Leadership]]"
   - "[[Neoliberalism]]"
   - "[[Discourse]]"
+  - "[[Evidence-Based Teaching]]"
   - "[[Variable]]"
   - "[[Evidence Culture]]"
+  - "[[Student Attitude]]"
 related_theories: []
 related_methods:
   - "[[Analytic Framework]]"
@@ -63,7 +67,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-15
-updated: 2026-11-19
+updated: 2026-12-08
 ---
 
 ---
@@ -106,7 +110,7 @@ updated: 2026-11-19
 > - **政府行政微观干预与支持最小化** 中央政府将日常微观干预降至最低限度，仅保留宏观法律框架与底线监管。[[Argument_Brown_Greany_2018_LPS\|(Brown & Greany, 2018, p. 120)]]
 
 > [!factors] 支撑自我改进系统的两大组织载体
-> - **多学院信托与学院链（Multi-Academy Trusts, MATs）** 通过单一法人信托统筹管理一组转制学院，成为校际资源共享、管理集约与规模化专业改进的制度载体；至 2016 年初英格兰已有约 5500 所学院（占学校总数近 25%）。
+> - **多学院信托与学院链（Multi-Academy Trusts, MATs）** 通过单一法人信托统筹管理一组转制学院，成为校际资源共享、管理集约与[[Scaling Up|规模化]]专业改进的制度载体；至 2016 年初英格兰已有约 5500 所学院（占学校总数近 25%）。
 > - **[[Teaching Schools\|教学学校联盟]]（Teaching School Alliances, TSAs）** 由国家评定卓越学校领衔组建的区域协作网络，统筹职前培训、在职进修、校际帮扶及研发推广（R&D）；至 2015 年 10 月全英建立 692 所教学学校，连接逾 7144 所学校（占学校总数 32%）。[[Argument_Brown_Greany_2018_LPS\|(Brown & Greany, 2018, p. 120)]]
 
 > [!challenges] 自我改进学校系统在实践中面临的三重结构性障碍
@@ -152,7 +156,7 @@ updated: 2026-11-19
 > **研究使用构成系统自我改进的必要支撑条件** 自我改进系统的第三条支柱明确要求学校“从研究中学习”。在缺乏中央行政指令供给方案的背景下，学校必须具备自主定位教学问题、甄别证据稳健性、进行[[Recontextualization|再情境化]]调适及科学评价干预成效的多维能力，并建立受保护的工时排程与正式研讨论坛；若学校在能力素养与结构资源上存在断裂，系统的自我改进便会沦为空谈。[[Argument_Brown_Greany_2018_LPS\|(Brown & Greany, 2018, pp. 120, 122–126, 133)]]
 
 > [!claim] Gu, Q. 等
-> **[[Teaching Schools\|教学学校联盟]]的研发承载能力面临严峻瓶颈** 教学学校虽被法律赋予统筹区域研究与发展（R&D）的核心职责，但在实践中普遍受制于不可持续的工作量和专项经费匮乏；不同联盟之间实施质量悬殊，表明自下而上的自我改进系统若缺乏持续的能力建设投资，其网络扩散效能将迅速衰减。[[Argument_Brown_Greany_2018_LPS\|(Brown & Greany, 2018, pp. 121–122)]]
+> **[[Teaching Schools\|教学学校联盟]]的研发承载能力面临严峻瓶颈** 教学学校虽被法律赋予统筹[[Area Studies|区域研究]]与发展（R&D）的核心职责，但在实践中普遍受制于不可持续的工作量和专项经费匮乏；不同联盟之间实施质量悬殊，表明自下而上的自我改进系统若缺乏持续的能力建设投资，其网络扩散效能将迅速衰减。[[Argument_Brown_Greany_2018_LPS\|(Brown & Greany, 2018, pp. 121–122)]]
 
 ---
 
@@ -207,7 +211,7 @@ updated: 2026-11-19
 > > - **系统评估数据** 约四分之三学校初期未转制为学院，体系存在滑向分层双轨制的系统风险。[[Argument_Brown_Greany_2018_LPS\|(Brown & Greany, 2018, pp. 120–121)]]
 
 > [!tension] 自主探究与高压问责的二元冲突
-> - **自下而上的专业探究逻辑（SISS 理想）** 强调基于信任、充裕工时、同行协作与容错试错，依据多源证据开展持续深度的循证教学改进。
+> - **自下而上的专业探究逻辑（SISS 理想）** 强调基于信任、充裕工时、同行协作与容错试错，依据多源证据开展持续深度的[[Evidence-Based Teaching|循证教学]]改进。
 > - **自上而下的行政惩戒逻辑（[[Ofsted]] 现实）** 强调基于指标、统一排名、高压督导与即时问责，迫使学校优先追求短期测验分数的安全达标。
 
 > [!warning] 适用局限
@@ -223,7 +227,7 @@ updated: 2026-11-19
 >
 > | 研究 | 样本与情境 | 研究设计 | [[Variable\|变量]]或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
 > |---|---|---|---|---|---|---|
-> | [[Argument_Brown_Greany_2018_LPS\|Brown and Greany (2018)]] | 英格兰 79 所公立小学，696 名教师与[[School Leadership\|学校领导]]者 | 横断面基线[[Questionnaire\|问卷]]（14 题项，5 级[[Likert Scale\|李克特量表]]） | 不支持在缺乏研究支撑时推行全校性变革（Q4，衡量[[Evidence Culture\|证据文化]]态度） | 非常同意 13%、同意 37%、不确定 38%、不同意 12%、非常不同意 1%（合计同意率 50%） | — | 高达 50%（正文按未坚定支持计为 61%）持不确定或否定态度，揭示学校在问责压力下极易盲从流行做法或行政偏好 |
+> | [[Argument_Brown_Greany_2018_LPS\|Brown and Greany (2018)]] | 英格兰 79 所公立小学，696 名教师与[[School Leadership\|学校领导]]者 | 横断面基线[[Questionnaire\|问卷]]（14 题项，5 级[[Likert Scale\|李克特量表]]） | 不支持在缺乏研究支撑时推行全校性变革（Q4，衡量[[Evidence Culture\|证据文化]]态度） | 非常同意 13%、同意 37%、不确定 38%、不同意 12%、非常不同意 1%（合计同意率 50%） | — | 高达 50%（正文按未坚定支持计为 61%）持不确定或否定[[Student Attitude\|态度]]，揭示学校在问责压力下极易盲从流行做法或行政偏好 |
 > | 同上 | 同上 | 同上 | 过去一年曾与同事深入讨论过相关研究发现（Q12） | 非常同意 25%、同意 57%、不确定 11%、不同意 6%、非常不同意 1%（合计同意率 82%） | — | 虽有 82% 的高频讨论，但仅 61% 确认学校设有正式论坛（Q13），表明横向学习高度依赖非正式聊天，缺乏制度化探究架构 |
 > | 同上 | 同上 | 同上 | 本校建有供教职工分享与研讨信息的正式论坛（Q13，n = 694） | 非常同意 14%、同意 47%、不确定 21%、不同意 10%、非常不同意 7%（合计同意率 61%） | — | 正式研讨平台的匮乏直接阻碍了自我改进系统中实践经验的显性化与规模化扩散 |
 > | 同上 | 同上 | 同上 | 本校经常讨论可能影响关键决策的底层假设（Q8，n = 694） | 非常同意 11%、同意 44%、不确定 30%、不同意 10%、非常不同意 4%（合计同意率 55%） | — | 全卷 14 项中得分最低项，表明学校自我改进极易跳过成因诊断直接扑向解法，深陷[[Activity Traps\|活动陷阱]] |

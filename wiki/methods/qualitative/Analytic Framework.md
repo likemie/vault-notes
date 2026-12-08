@@ -9,9 +9,9 @@ summary: "质性研究与比较教育研究中超越参与者日常语言、运�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 107
-method_related_level: 10
-method_related_stars: "💎💎💎⭐"
+method_related_count: 116
+method_related_level: 11
+method_related_stars: "💎💎💎⭐⭐"
 method_related_color: "#dbeafe"
 cssclasses:
   - method-manual
@@ -51,19 +51,25 @@ related_concepts:
   - "[[Evidence Culture]]"
   - "[[Policy Ambassador]]"
   - "[[Representational Knowledge]]"
+  - "[[Institutional Hybridity]]"
+  - "[[Mimesis]]"
   - "[[Central Question]]"
   - "[[Causality]]"
   - "[[Policy Science in Comparative Education]]"
   - "[[Knowledge Diplomacy]]"
   - "[[Knowledge Power]]"
   - "[[Scientific Creativity]]"
+  - "[[Scaling Up]]"
   - "[[Evidence-Based Education]]"
   - "[[Policy Conditionalities]]"
   - "[[Soft Privatisation]]"
   - "[[Policy Network]]"
+  - "[[Opportunity Structure]]"
   - "[[Open Method of Coordination]]"
   - "[[System-Wide Improvement]]"
   - "[[Pedagogical Hybridity]]"
+  - "[[Discipline-Based Theory]]"
+  - "[[Variable]]"
 related_theories:
   - "[[Phenomenology]]"
   - "[[Organizational Culture]]"
@@ -71,6 +77,8 @@ related_theories:
   - "[[Conditioned State Theory]]"
   - "[[Critical Realism]]"
   - "[[Tianxia Heuristic]]"
+  - "[[Institutional Isomorphism]]"
+  - "[[Historical Institutionalism]]"
   - "[[Panopticism]]"
   - "[[Governmentality]]"
   - "[[Policy Transfer Framework]]"
@@ -104,6 +112,7 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[Basil Bernstein]]"
+  - "[[Pierre Bourdieu]]"
 related_facts:
   - "[[OECD]]"
   - "[[UNESCO]]"
@@ -137,7 +146,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-01
-updated: 2026-11-21
+updated: 2026-12-08
 ---
 
 ---
@@ -208,7 +217,7 @@ updated: 2026-11-21
 > | **超国家证据利用五维分析框架** | 涵盖研究与证据界定、行动者定位、[[Research Utilization\|证据使用]]形态（工具/概念/象征）、整合与转译机制、系统与制度条件五大维度，追踪政策话语建构 | 解构超国家组织如何战略性推介特定证据形态、建构[[Evidence Culture\|证据文化]]并形塑各层决策社群 | [[Argument_Campbell_2026_JPCC\|Campbell et al. (2026, pp. 342–344)]] |
 > | **多标量跨国政策循环分析框架** | 引入发展合作透镜，整合[[Policy Ambassador\|政策大使]]、[[Representational Knowledge\|代表性知识]]与南南技术协作，追踪政策模型在多标量与多向度网络中的循环流动 | 跨国政策流动如何超越西方中心与国家主义假设、全球南方制度创新如何实现跨国扩散 | [[Argument_Stone_2020_PolSoc\|Stone et al. (2020, pp. 2–4, 15–16)]] |
 > | **政策反应二维四象限分析框架** | 以政策指引程度（高/低）与政策背书强度（强/弱）为双轴建立类型学矩阵，系统映射主权国家应对跨国治理工具的差异化吸纳与防御策略 | 跨国比较教育治理中主权国家对全球评估工具的多元政策回应机制与本土制度重构 | [[Argument_Xie_Li_Huang_2021_GEO\|谢爱磊等 (2021, pp. 419–420)]] |
-> | **制度同构与制度混杂体分析框架** | 整合新制度主义制度同构（规范/模仿）、布迪厄符号权力与历史制度主义制度混杂体理论，追踪全球测评规制、课程快餐化与本土历史三轨体制的深层冲突 | 跨国评估规制对主权国家教育体制的合法性垄断与微观功能失调混杂体生成 | [[Argument_Munch_2014_TCR\|Münch (2014, pp. 1–32)]] |
+> | **[[Institutional Isomorphism\|制度同构]]与[[Institutional Hybridity\|制度混杂]]体分析框架** | 整合新制度主义制度同构（规范/[[Mimesis\|模仿]]）、[[Pierre Bourdieu\|布迪厄]]符号权力与[[Historical Institutionalism\|历史制度主义]]制度混杂体理论，追踪全球测评规制、课程快餐化与本土历史三轨体制的深层冲突 | 跨国评估规制对主权国家教育体制的合法性垄断与微观功能失调混杂体生成 | [[Argument_Munch_2014_TCR\|Münch (2014, pp. 1–32)]] |
 > | **超国家教育[[Panopticism\|全景敞视]]分析框架** | 融合福柯权力-知识理论、[[Governmentality\|治理术]]与全景敞视机制，从欧洲教育空间、知识社会与经济、知识政治及全景敞视建筑四层级拆解软治理技术规程 | 解构超国家一体化中非民选专家如何借助软法协调、指标监测与同行排位构建跨国规训监控网络 | [[Argument_Pasias_Roussakis_2009_EuropeanPanopticon\|Pasias and Roussakis (2009, pp. 480–481, 486–487)]] |
 
 > [!proc] 质性分析程序
@@ -251,14 +260,14 @@ updated: 2026-11-21
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Campbell_2026_JPCC|Campbell et al. (2026)]] — 构建涵盖证据概念界定、行动者角色、证据使用形态、整合转译机制与系统制度条件的五维分析框架，系统解构[[OECD|经合组织]]、[[UNESCO|联合国教科文组织]]与[[World Bank|世界银行]]官方话语对证据文化的战略性塑造（pp. 342–344）。
 > - [[Argument_Haubrock_2026_NHB|Haubrock et al. (2026)]] — 确立以系统生态学视角审视[[Scientific Creativity|学术创造力]]异化的分析框架，将宏观资助分配与雇佣结构、中观量化同行评审认知防御偏误以及微观学者策略性从众耦联为完整的制度因果链条。
-> - [[Argument_Steiner-Khamsi_2024_UNESCO|Steiner-Khamsi, Faul, et al. (2024)]] — 援引 McLean and Gargani (2019) 规模化分析框架，从向上拓展（制度化）、向外拓展（覆盖面扩大）与向深拓展（规范文化重塑）三维维度，系统解构[[Evidence-Based Education|循证教育]]改革在规划与实施阶段的结构性赤字（p. 17）。
+> - [[Argument_Steiner-Khamsi_2024_UNESCO|Steiner-Khamsi, Faul, et al. (2024)]] — 援引 McLean and Gargani (2019) [[Scaling Up|规模化]]分析框架，从向上拓展（制度化）、向外拓展（覆盖面扩大）与向深拓展（规范文化重塑）三维维度，系统解构[[Evidence-Based Education|循证教育]]改革在规划与实施阶段的结构性赤字（p. 17）。
 > - [[Argument_Creswell_2022_SAGE|Creswell and Creswell (2022)]] — 系统梳理[[Qualitative Research|质性研究]]中五大经典分析框架（叙事、[[Phenomenology|现象学]]、[[Grounded Theory|扎根理论]]、[[Ethnography|民族志]]、[[Case Study|案例研究]]）的特征与操作规范。
 > - [[Argument_Olmos_Torres_2009_StateTheories|Olmos and Torres (2009)]] — 综合[[Dependency Theory|依附理论]]、历史唯物主义与[[Conditioned State Theory|受限国家理论]]，建构了用于剖析拉美教育扩张与国家政权演变的宏观政治经济学分析框架。
 > - [[Argument_Fan_2026_BCAS|樊春良 (2026)]] — 构建涵盖合法性基础、制度与资源支持、自治空间、功能期待与责任结构的五维分析框架，系统考察二战后至 2025 年美国[[Social Contract of Science|科学的社会契约]]在稳定期、再协商期、危机重构期与技术型契约转型期的制度演进。
 > - [[Argument_Bulfone_2024_IAI|Bulfone et al. (2024)]] — 提炼产业政策文献中行动主体、政策目标、资金规模、政策工具与[[Policy Conditionalities|制度化附加条件]]五大核心维度构建分析框架，系统对比美欧半导体产业干预战略。
 > - [[Argument_Beech_2009_GlobalGarden|Beech (2009b)]] — 融合[[Basil Bernstein|伯恩斯坦]]与卡斯特理论构建五位置分析框架，实证剖析国际组织推销普遍模型时引发的拉美[[Gatekeepers|守门人]]垄断与阿根廷课程自主异化（pp. 349–355）。
 > - [[Argument_ONeill_2016_Report|O'Neill et al. (2016)]] — 整合内生与[[Exogenous Privatisation|外生私有化]]、四重治理形态（市场、科层、网络、部族）与历年财务审计档案，构建宏观[[Educational Privatisation|教育私有化]]与[[Network Governance|网络治理]]分析框架，全面解剖新西兰基础教育的[[Soft Privatisation|隐性私有化]]与[[Policy Network|政策网络]]拓扑。
-> - [[Argument_Legrand_2012_PolStud|Legrand (2012)]] — 结合政策转移理论与[[Evidence-Based Policy-Making|循证政策制定]]机会结构建构两阶段分析框架，系统解构英国新工党跨国搜寻福利模式与成套引入美国[[Random Assignment|随机分配]]评估技术的动力机制（pp. 333–336）。
+> - [[Argument_Legrand_2012_PolStud|Legrand (2012)]] — 结合政策转移理论与[[Evidence-Based Policy-Making|循证政策制定]][[Opportunity Structure|机会结构]]建构两阶段分析框架，系统解构英国新工党跨国搜寻福利模式与成套引入美国[[Random Assignment|随机分配]]评估技术的动力机制（pp. 333–336）。
 > - [[Argument_Woo_2023_HEP|Woo (2023)]] — 构建融合[[Critical Discourse Analysis|批判话语分析]]、[[Policy Framing|政策框架化]]、政策三维视角及[[Explanatory Critique|解释性批判]]的四维分析框架，系统解构中国“[[Belt and Road Initiative|一带一路]]”跨国高教政策的深层因果机制（pp. 680–687）。
 > - [[Argument_Chou_Demiryol_2024_HE|Chou and Demiryol (2024)]] — 结合[[Tianxia Heuristic|天下启发式]]秩序观与批判性[[Epistemic Governance|知识治理]]框架，解构大国如何依托双轨跨国大学联盟同时开展[[Knowledge Diplomacy|知识外交]]与[[Knowledge Power|知识权力]]运作（pp. 1699–1700, 1704）。
 > - [[Argument_Zhu_Yang_2025_HE|Zhu and Yang (2025)]] — 采用四支柱高等教育[[Neo-Tributary Perspective|新朝贡分析框架]]检验中柬合作案例，修正原框架的文化同化预设并揭示地缘经贸制度张力（pp. 1045–1046, 1050–1054）。
@@ -270,4 +279,4 @@ updated: 2026-11-21
 > - [[Argument_Deng_2016_CE|Deng and Gopinathan (2016)]] — 构建整合跨国政策批判、五十年历史制度演化考证与千余节常态课堂录像实证的三维分析框架，系统解构高绩效神话并阐释[[Pedagogical Hybridity|教学杂糅]]机理。（pp. 450–452）
 > - [[Argument_Chua_2011_CILP|Chua (2011)]] — 运用卡普兰与鲍尔道夫（Kaplan & Baldauf, 1997）的八维语言教育规划分析框架，系统解构新加坡从非英语社会转型为懂英语国家的政策协同机制与非预期语言接触后果（pp. 127–130）。
 > - [[Argument_Munch_2014_TCR|Münch (2014)]] — 整合新制度主义制度同构、布迪厄符号权力与制度混杂体分析框架，系统解构经合组织 PISA 测评对教育合法性定义的垄断及其在德国中等教育体制中催生的功能失调病理。
-> - [[Argument_Vavrus_2006_CICE|Vavrus and Bartlett (2006)]] — 阐明比较教育学者如何依托学科基础理论确立概念分析框架，并结合跨学科方法以把握微观、国家与国际多尺度变量的复杂互动机制（p. 100）。
+> - [[Argument_Vavrus_2006_CICE|Vavrus and Bartlett (2006)]] — 阐明比较教育学者如何依托[[Discipline-Based Theory|学科基础理论]]确立概念分析框架，并结合跨学科方法以把握微观、国家与国际多尺度[[Variable|变量]]的复杂互动机制（p. 100）。

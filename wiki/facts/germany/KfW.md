@@ -11,7 +11,7 @@ subtype: organization
 region: germany
 fact_region: "germany"
 fact_kind: "organization"
-fact_related_count: 12
+fact_related_count: 14
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
@@ -28,6 +28,8 @@ related_concepts:
   - "[[Patient Capital]]"
   - "[[Market Shaping and Creating]]"
   - "[[Valley of Death]]"
+  - "[[Scaling Up]]"
+  - "[[De-risking]]"
   - "[[Mission-Oriented Innovation Policy]]"
   - "[[Picking the Willing]]"
   - "[[Document]]"
@@ -44,7 +46,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-03
-updated: 2026-11-02
+updated: 2026-12-08
 ---
 
 ---
@@ -83,7 +85,7 @@ updated: 2026-11-02
 
 > [!finding-cards] 核心业务矩阵与成效
 > - **建筑能效改造与低碳人居** 累计资助数百万套德国住宅与公共建筑推行绿色隔热、热泵替代与屋顶光伏改造，成为德国建筑脱碳的核心抓手。
-> - **可再生能源规模化投资** 在风电、太阳能与氢能产业发展初期，商业银行因技术不确定性拒绝介入时，KfW 率先提供 15 至 20 年期固定低息信贷，推动德国可再生能源发电占比历史性突破 50%。[[Argument_Mazzucato_2018_ICC|(Mazzucato, 2018, pp. 807–808)]]
+> - **可再生能源[[Scaling Up|规模化]]投资** 在风电、太阳能与氢能产业发展初期，商业银行因技术不确定性拒绝介入时，KfW 率先提供 15 至 20 年期固定低息信贷，推动德国可再生能源发电占比历史性突破 50%。[[Argument_Mazzucato_2018_ICC|(Mazzucato, 2018, pp. 807–808)]]
 > - **反周期危机托底救援** 在 2008 年全球金融危机与 2020 年新冠疫情冲击期间，KfW 迅速启动千亿欧元级别的国家特别纾困贷款计划，为数十万家德国中小企业提供了救命流动性，发挥了决定性的宏观稳定器功能。
 
 > [!stat-cards]- 核心规模数据（[[Argument_Mazzucato_2018_ICC|Mazzucato, 2018, pp. 807–808]]）
@@ -101,7 +103,7 @@ updated: 2026-11-02
 > > - **批评视角** 指出部分商业银行出于自身利润考量，可能对手续复杂的小微企业贴息贷款缺乏积极性，造成政策资金在中间环节沉淀。
 > > - **官方辩护** 强调转贷机制能充分利用庞大的基层网点降低尽调成本，并有效规避了由国家单一机构直接放贷可能带来的道德风险与信用膨胀。
 > >
-> > - **去风险化与收益不对称** 经济学者指出，虽然 KfW 在绿色信贷中表现卓越，但若缺乏对突破性成功企业的股权红利分享机制，公共部门依然面临“承担转型早期高风险而商业资本坐享其成”的分配挑战。[[Argument_Mazzucato_2018_ICC|(Mazzucato, 2018, pp. 809–810)]]
+> > - **[[De-risking|去风险]]化与收益不对称** 经济学者指出，虽然 KfW 在绿色信贷中表现卓越，但若缺乏对突破性成功企业的股权红利分享机制，公共部门依然面临“承担转型早期高风险而商业资本坐享其成”的分配挑战。[[Argument_Mazzucato_2018_ICC|(Mazzucato, 2018, pp. 809–810)]]
 
 ---
 

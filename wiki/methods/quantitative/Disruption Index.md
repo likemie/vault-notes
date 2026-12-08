@@ -11,9 +11,9 @@ summary: "一种用于量化科研成果或发明专利是开拓新方向还是�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 28
-method_related_level: 2
-method_related_stars: "⭐⭐"
+method_related_count: 30
+method_related_level: 3
+method_related_stars: "💎"
 method_related_color: "#dcfce7"
 cssclasses:
   - method-manual
@@ -27,7 +27,9 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Unit of Analysis]]"
   - "[[Construct Validity]]"
+  - "[[Social Economy]]"
   - "[[Altmetrics]]"
+  - "[[Scaling Up]]"
   - "[[Hot Streak]]"
   - "[[Value Neutrality]]"
   - "[[Knowledge Production]]"
@@ -60,7 +62,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-30
-updated: 2026-11-11
+updated: 2026-12-08
 ---
 
 ---
@@ -86,7 +88,7 @@ updated: 2026-11-11
 > - **[[Construct Validity|构念效度]]** 传统被引频次仅反映成果所受关注总量，无法区分技术巩固与[[Paradigm|范式]]更替；颠覆性指数通过引入共引结构捕捉知识流动方向，有效弥补了引文数量指标的结构性盲区。
 > - **研究者判断** 需确定施引文献的统计时间窗口（如发表后 5 年或 10 年）、学科引文归一化基准以及对参考文献极少或无引文作品的处理规则。
 > - **有效性标准** 在物理学、生物医学、软件工程与专利发明等不同语境中，颠覆性高值成果系统对应于诺贝尔奖原创新概念或改变行业技术路线的开创性专利。
-> - **不声称回答的问题** 颠覆性指数不直接等同于科学质量或社会经济价值；高发展型成果同样具备重大价值（例如实验证实重要理论预言的诺奖级成果常表现为高度发展型）。
+> - **不声称回答的问题** 颠覆性指数不直接等同于科学质量或[[Social Economy|社会经济]]价值；高发展型成果同样具备重大价值（例如实验证实重要理论预言的诺奖级成果常表现为高度发展型）。
 
 > [!method-stack] 方法层级
 > - **上位方法** [[Bibliometric Analysis|文献计量分析]]、复杂网络引文[[Network Analysis|网络分析]]。
@@ -98,7 +100,7 @@ updated: 2026-11-11
 > - **2018 — 团队分工规律整合与科学官僚化反思** [[Santo Fortunato|桑托·福图纳托]]（Santo Fortunato）等在《科学》（*Science*）科学学综述中，将颠覆与发展指标确立为团队规模分工的核心证据：小型团队颠覆既有范式、大型团队发展成熟技术路径，指出资助机制必须平衡各类规模团队以防止科学建制官僚化。[[Argument_Fortunato_2018_Science|(Fortunato et al., 2018, p. 3)]]
 > - **2019 — 大数据扩展与规律发现** [[Lingfei Wu|吴令飞]]、[[Dashun Wang|王大顺]]与[[James A. Evans|詹姆斯·埃文斯]]（Wu, Wang, & Evans, 2019）将该指标推广至 6,000 万篇论著、专利与软件项目，揭示小团队倾向于颠覆科学而大团队倾向于发展科学的组织规模分化规律。[[Argument_Wang_Barabasi_2021_Cambridge_Unit05|(Wang & Barabási, 2021, pp. 128–132)]]
 > - **2021 — 多维影响力度量体系整合** 王大顺与[[Albert-László Barabási|巴拉巴西]]在《科学学》中将颠覆性指数确立为深挖引文网络拓扑结构、超越狭隘引文计数的关键方法，与[[Altmetrics|替代计量学]]和产业专利转化共同构成多维评价体系。[[Argument_Wang_Barabasi_2021_Cambridge_Unit11|(Wang & Barabási, 2021, pp. 245–248)]]
-> - **2023 — 开放数据湖全量工程化解算与规律复现** [[Argument_Lin_2023_SciData|Lin et al. (2023)]] 在 [[SciSciNet]] 中建立分布式高效算力管道，完成 48,582,311 篇文献的颠覆性得分规模化解算，在 1.34 亿篇全量多源异构数据湖中稳健复现了小团队开拓颠覆、大团队巩固发展的组织规模分化规律。
+> - **2023 — 开放数据湖全量工程化解算与规律复现** [[Argument_Lin_2023_SciData|Lin et al. (2023)]] 在 [[SciSciNet]] 中建立分布式高效算力管道，完成 48,582,311 篇文献的颠覆性得分[[Scaling Up|规模化]]解算，在 1.34 亿篇全量多源异构数据湖中稳健复现了小团队开拓颠覆、大团队巩固发展的组织规模分化规律。
 > - **2025 — 学者职业生涯动态演化与折损增益聚合** [[Argument_Chen_2025_HSSC|Chen et al. (2025)]] 针对 21,271 位经济学家的长周期生涯数据，引入共引阈值修正指标 $D_5$ 与无参考分母变体 $D_{noR}^5$，并采用折损累积增益（DCG）算法解决多篇成果颠覆度聚合偏差，证实学者[[Hot Streak|学术爆发期]]内的颠覆度显著超越其他时期，且颠覆峰值年系统性领先引文峰值年。
 
 ---

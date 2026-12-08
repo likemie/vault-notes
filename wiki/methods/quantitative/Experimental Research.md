@@ -10,9 +10,9 @@ summary: "通过主动操纵自变量并随机分配处理组与对照组以严�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 68
-method_related_level: 6
-method_related_stars: "💎💎"
+method_related_count: 76
+method_related_level: 7
+method_related_stars: "💎💎⭐"
 method_related_color: "#dcfce7"
 cssclasses:
   - method-manual
@@ -43,12 +43,16 @@ related_concepts:
   - "[[Informed Consent]]"
   - "[[Institutional Review Board]]"
   - "[[Definition of Terms]]"
+  - "[[Selection Bias]]"
   - "[[Attrition]]"
   - "[[Ecological Validity]]"
+  - "[[Scaling Up]]"
   - "[[Hawthorne Effect]]"
   - "[[Causality]]"
   - "[[Open-Mindedness]]"
   - "[[Class Size]]"
+  - "[[Educational Evidence Clearinghouses]]"
+  - "[[Academic Achievement]]"
   - "[[Objectivism]]"
   - "[[Falsification]]"
   - "[[Evidence-Based Education]]"
@@ -57,6 +61,7 @@ related_concepts:
   - "[[My-Baby Bias]]"
   - "[[Paradigm]]"
   - "[[Banality of Evil]]"
+  - "[[Bureaucracy]]"
 related_theories: []
 related_methods:
   - "[[Random Assignment]]"
@@ -91,13 +96,16 @@ related_arguments:
   - "[[Argument_Creswell_2022_SAGE]]"
   - "[[Argument_Snook_2009_NZJES]]"
   - "[[Argument_Wang_Barabasi_2021_Cambridge_Unit11]]"
+  - "[[Argument_Slavin_2002_ER]]"
+  - "[[Argument_Ross_Morrison_2021_ECNUROE]]"
+  - "[[Argument_Cowen_2019_ERE]]"
   - "[[Argument_Wang_Barabasi_2021_Cambridge]]"
   - "[[Argument_Wang_Barabasi_2021_Cambridge_Unit07]]"
   - "[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch12]]"
 confidence: high
 status: active
 created: 2026-05-30
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
@@ -154,7 +162,7 @@ updated: 2026-12-07
 > |---|---|---|
 > | **历史威胁（History）** | 实验期间发生的外部突发事件干扰因变量 | 设置严格对等的同期对照组以抵消外部环境影响。 |
 > | **成熟威胁（Maturation）** | 受试者随时间自然成长、疲劳或衰老导致分数变化 | 缩短实验周期，设立随机对照组分离自然成熟效应。 |
-> | **选择偏差（Selection）** | 处理组与对照组受试者在基线特征上存在系统性差异 | 必须采用严格的[[Random Assignment\|随机分配]]以确保组间初始等价。 |
+> | **[[Selection Bias\|选择偏差]]（Selection）** | 处理组与对照组受试者在基线特征上存在系统性差异 | 必须采用严格的[[Random Assignment\|随机分配]]以确保组间初始等价。 |
 > | **受试者流失（[[Attrition]]）** | 实验过程中某一组受试者不成比例地退出研究 | 追踪流失原因，开展[[Intent-to-Treat Analysis\|意向性分析]]（Intention-to-Treat, ITT）与敏感性检验。 |
 > | **实验者偏差（[[Experimenter Bias]]）** | 主试的主观期望无意识地影响受试者表现或评分 | 采用双盲设计（Blinding），使主试与受试者均不知晓分组情况。 |
 > | **情境交互（Setting Interaction）** | 人工实验室环境过于狭隘，结论无法向真实学校/职场推广 | 开展现场实验（Field Experiments）以增强[[Ecological Validity\|生态效度]]。 |
@@ -162,7 +170,7 @@ updated: 2026-12-07
 ---
 
 > [!method-fit] 适用判断
-> - **适合使用** 适合用于评估明确的干预因果效应、验证认知与学习理论假设、测试新型数字教学软件或心理干预的净增益（[[Argument_Creswell_2022_SAGE|Creswell & Creswell, 2022, 第 8 章]]）；在教育改革中，面向持续整学年及以上的可复制项目开展规模化随机或严格匹配实验，能够通过小步累积推动稳步改进（[[Argument_Slavin_2002_ER|Slavin, 2002, pp. 16, 19–20]]）。
+> - **适合使用** 适合用于评估明确的干预因果效应、验证认知与学习理论假设、测试新型数字教学软件或心理干预的净增益（[[Argument_Creswell_2022_SAGE|Creswell & Creswell, 2022, 第 8 章]]）；在教育改革中，面向持续整学年及以上的可复制项目开展[[Scaling Up|规模化]]随机或严格匹配实验，能够通过小步累积推动稳步改进（[[Argument_Slavin_2002_ER|Slavin, 2002, pp. 16, 19–20]]）。
 > - **谨慎使用** 在真实学校与课堂中开展研究时，因行政阻力往往难以实现完全[[Random Assignment|随机分配]]，需按选择偏差层级区分策略：学生层面自选择几乎必须随机分配，学校或教师层面可在控制前测后以事前周密规划的严格匹配设计补充，但须摒弃事后对照与单组前后测（[[Argument_Slavin_2002_ER|Slavin, 2002, pp. 17–18]]）。
 > - **不适合使用** 不适合用于探索复杂的社会文化意义建构、宏观历史制度演进，以及因伦理限制无法人为施加伤害性操纵的议题（如贫困或心理虐待研究）。
 
@@ -173,8 +181,8 @@ updated: 2026-12-07
 > - **伦理审查与操作边界约束** 现代[[Institutional Review Board|机构审查委员会]]（IRB）对涉及人类受试者的实验设置了严格的伦理门槛，高强度的情境施压或情绪操纵受到严厉限制。
 > - **需求特征与[[Hawthorne Effect|霍桑效应]]** 受试者在感知到自己被观察与测试时，往往主动猜测实验意图并改变自然行为反应，从而污染真实[[Causality|因果推断]]。
 > - **短时实验室实验与整学年项目评估的鸿沟** 教育研究虽不乏面向大学生的短时、人工、理论导向实验（如记忆术短时实验；Levin & Levin, 1990），却极少对持续整学年及以上的可复制实用项目开展严格实验评估；缺乏面向政策的大规模应用评估是教育研究陷入经费低迷下降螺旋的关键症结（[[Argument_Slavin_2002_ER|Slavin, 2002, pp. 16–17]]）。
-> - **复杂教育系统中的[[Variable|变量]]分离困境与因果交互掩盖** 真实课堂具有高度开放性与情境嵌套性，有别于医学临床实验中可严格隔离药物 A 与药物 B 的封闭受控环境。教育干预中的核心变量（如[[Class Size|班级规模]]、教学技术、教师专业发展）具有极强的[[Interaction Effect|交互效应]]；孤立操纵单一变量的实验室思维极易在生态情境中失效，而对底层实验研究缺乏质控的粗糙[[Meta-analysis|元分析]]更会诱发严重的“垃圾进，垃圾出”（Garbage in, garbage out）政策误导。[[Argument_Snook_2009_NZJES|(Snook et al., 2009, pp. 97, 102–103)]]
-> - **实验证据向学区采购转化的结构性落差** 正式[[Educational Evidence Clearinghouses|教育证据清算中心]]虽以严格实验为筛选门槛，但周均使用数小时的补充性教育技术产品在常规样本规模下极难显现统计显著的成就增益；对 141 项大型教育 RCT 的汇总显示，学业成就平均[[Effect Size|效应量]]仅为 $0.06$ 个标准差且仅 23% 显著大于零（Lortie-Forgues & Inglis, 2019）。同时，仅报告内部效度与显著性的实验综述往往遗漏实施要求、成本、对照组强度与用户体验，促使学区决策者转向同伴推荐与本地试点。[[Argument_Ross_Morrison_2021_ECNUROE|(Ross & Morrison, 2021, pp. 110–113, 120–122)]]
+> - **复杂教育系统中的[[Variable|变量]]分离困境与因果交互掩盖** 真实课堂具有高度[[Open-Mindedness|开放性]]与情境嵌套性，有别于医学临床实验中可严格隔离药物 A 与药物 B 的封闭受控环境。教育干预中的核心变量（如[[Class Size|班级规模]]、教学技术、教师专业发展）具有极强的[[Interaction Effect|交互效应]]；孤立操纵单一变量的实验室思维极易在生态情境中失效，而对底层实验研究缺乏质控的粗糙[[Meta-analysis|元分析]]更会诱发严重的“垃圾进，垃圾出”（Garbage in, garbage out）政策误导。[[Argument_Snook_2009_NZJES|(Snook et al., 2009, pp. 97, 102–103)]]
+> - **实验证据向学区采购转化的结构性落差** 正式[[Educational Evidence Clearinghouses|教育证据清算中心]]虽以严格实验为筛选门槛，但周均使用数小时的补充性教育技术产品在常规样本规模下极难显现统计显著的成就增益；对 141 项大型教育 [[Randomised Controlled Trials|RCT]] 的汇总显示，[[Academic Achievement|学业成就]]平均[[Effect Size|效应量]]仅为 $0.06$ 个标准差且仅 23% 显著大于零（Lortie-Forgues & Inglis, 2019）。同时，仅报告内部效度与显著性的实验综述往往遗漏实施要求、成本、对照组强度与用户体验，促使学区决策者转向同伴推荐与本地试点。[[Argument_Ross_Morrison_2021_ECNUROE|(Ross & Morrison, 2021, pp. 110–113, 120–122)]]
 > - **政策议程窄化与结构性因素排除** 当代由政策研究者主导的实验研究复兴（不同于早期教育心理实验室传统），倾向于围绕可直接交付实验检验的学校与课堂微观干预设立标准；而教育财政拨款、师资流失、选拔性学校制度与社区配套环境等无法在课堂尺度实施实验操纵的宏观结构性因素，则容易被系统性排除在证据议程之外 [[Argument_Cowen_2019_ERE|(Cowen, 2019)]]。
 
 ---

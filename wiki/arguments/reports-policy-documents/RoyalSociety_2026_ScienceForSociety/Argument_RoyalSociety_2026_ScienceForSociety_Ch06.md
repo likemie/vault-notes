@@ -10,7 +10,7 @@ title: "Argument_RoyalSociety_2026_ScienceForSociety_Ch06"
 argument_key: "Argument_RoyalSociety_2026_ScienceForSociety_Ch06"
 argument_display_title: "Chapter six: Academic scientific community"
 argument_kind: "book-chapter"
-argument_related_count: 50
+argument_related_count: 55
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -33,6 +33,7 @@ sources:
 part_of: "[[Argument_RoyalSociety_2026_ScienceForSociety]]"
 related_concepts:
   - "[[Public Engagement with Science]]"
+  - "[[Social Economy]]"
   - "[[Competitiveness]]"
   - "[[Social License to Operate]]"
   - "[[Emergence]]"
@@ -54,8 +55,10 @@ related_concepts:
   - "[[STEM Education]]"
   - "[[The Sublime]]"
   - "[[Early-Career Researchers]]"
+  - "[[Student Attitude]]"
   - "[[Knowledge Co-production]]"
   - "[[Research Impact]]"
+  - "[[Professional Support Staff]]"
   - "[[Research Proposal]]"
   - "[[Seed Funding]]"
   - "[[Chain of Evidence]]"
@@ -63,6 +66,8 @@ related_concepts:
   - "[[Evidence Standards]]"
   - "[[Social Support]]"
   - "[[Big Science]]"
+  - "[[Regionness]]"
+  - "[[Scaling Up]]"
   - "[[Academic Engagement]]"
   - "[[Knowledge Transfer]]"
 related_theories:
@@ -90,7 +95,7 @@ related_facts:
 related_arguments: []
 status: draft
 created: 2026-09-04
-updated: 2026-11-19
+updated: 2026-12-08
 ---
 ---
 
@@ -132,7 +137,7 @@ updated: 2026-11-19
 
 ### 论证步骤一：科学传播基层生态繁荣与科研人员多维参与动力机制（pp. 91–93）
 
-[[Public Engagement with Science|公众科学参与]]的开展根本上取决于科研人员自身的参与意愿与专业行动能力。这亟需在科学界内部建立一种积极的科研文化，使一线科学家在大学及科研雇主的支持下，拥有充分的信心与资源，与多元公众社群、政策制定者、大众媒体以及产业与第三部门开展深度交流。（pp. 91–92）
+[[Public Engagement with Science|公众科学参与]]的开展根本上取决于科研人员自身的参与意愿与专业行动能力。这亟需在科学界内部建立一种积极的科研文化，使一线科学家在大学及科研雇主的支持下，拥有充分的信心与资源，与多元公众社群、政策制定者、大众媒体以及产业与[[Social Economy|第三部门]]开展深度交流。（pp. 91–92）
 
 > [!claim|lead] 步骤一核心主张
 > 科研人员投身[[Public Engagement with Science\|公众科学参与]]能够获得学术反哺、资助[[Competitiveness|竞争力]]、伦理践行、工作乐趣与综合技能等多维实质增益；与此同时，高等教育机构（Higher Education Institutions, HEIs）亦迫切需要依托公众参与维系大学开展科研与教学的核心制度契约——[[Social License to Operate\|社会运营许可]]（Licence to Operate），两者在战略目标上高度互构。（pp. 91–93）
@@ -236,7 +241,7 @@ updated: 2026-11-19
 
 最引人瞩目的变化在于参与主体的“去精英化”与“全员化”——认为公众参与“最适合由资深研究人员承担”（Best done by senior researchers）的受访者比例，从 2006 年的 44% 骤降至 2015 年的 21%，并在 2025 年彻底跌至 9% 的冰点；同时，认为参与应由“受训专业人员全权承担”（Best done by trained professionals）的比例亦回落至 20%。这充分表明，广大早期职业研究人员（[[Early-Career Researchers]], ECRs）、博士后与普通教职学者已经普遍建立起直面公众的自主信心，彻底终结了“科普是资深学者专利”的旧有范式（图 7，p. 95）。
 
-> [!example] 图7：英国科研人员对公众参与的态度演进分布（2006–2025，p. 95）
+> [!example] 图7：英国科研人员对公众参与的[[Student Attitude|态度]]演进分布（2006–2025，p. 95）
 > ![](https://img.mylikemie.icu/sources/RoyalSociety_2026_ScienceForSociety/figures/RoyalSociety_2026_ScienceForSociety_Fig7_Attitudes_toward_Public_Engagement.jpg)
 > *(基于近二十年纵向追踪调查数据绘制，展示认为公众参与是不可推卸道德义务的比例升至 83%，而认为“仅限资深学者”的比例从 44% 断崖式跌至 9% 的去精英化认知跃迁)*
 
@@ -340,7 +345,7 @@ updated: 2026-11-19
 外部资助机构的经费分配机制与国家级科研评估框架，是决定大学管理层是否愿意对公众参与进行长线制度投资的终极决定性杠杆。（p. 100）
 
 > [!claim|lead] 步骤四核心主张
-> 依托单项分散课题划拨短期经费的传统机制无法激发大学的长期战略承诺；现行科研卓越框架（REF）在测度公众参与的长周期、微妙[[Research Impact\|科研影响力]]上存在量化归因失真，导致大学资源过度向短期商业化倾斜；唯有通过即将实行的 REF 2029 改革设立专属性的“参与与影响”独立考评剖面，并将专职专业支持人员编制纳入科研共同体数据核算，才能从根本上矫正制度扭曲。（pp. 100–101）
+> 依托单项分散课题划拨短期经费的传统机制无法激发大学的长期战略承诺；现行科研卓越框架（REF）在测度公众参与的长周期、微妙[[Research Impact\|科研影响力]]上存在量化归因失真，导致大学资源过度向短期商业化倾斜；唯有通过即将实行的 REF 2029 改革设立专属性的“参与与影响”独立考评剖面，并将专职[[Professional Support Staff|专业支持人员]]编制纳入科研共同体数据核算，才能从根本上矫正制度扭曲。（pp. 100–101）
 
 > [!sub-claim] 主题一：课题制资助的分散性与上游深度嵌入诉求（p. 100）
 
@@ -419,7 +424,7 @@ REF 作为决定英国各大学每年数十亿英镑质量相关（Quality-Relat
 > - **彻底改革职称晋升、招聘准则与工作量核算分配（Workload allocation）** 打破单一发表导向，确保公众参与成果在教师职称晋升评审、绩效表彰、教职招聘准则以及校内评奖计划中得到清晰、正式的制度化认定；建立法定工作量核算机制，将参与活动正式计入工作时长，为学者实质性松绑减负。
 > - **长效投资公众参与专业支持团队与基础设施** 向大学公众参与专职支持人员（Engagement Professionals）及物理支持设施投入稳定经费，由专业团队协助深陷时间紧迫困境的学者处理行政、媒体联络、外展物流与伦理审查等事务。
 > - **构建覆盖学者全职业生涯阶段的系统能力建设规划** 开发贯穿研究生、博士后、中青年教职至资深教授的全职业生涯参与能力发展课程，优先将其作为博士生培养与导师培训的必修模块。
-> - **探索跨校区域联盟以共享参与基础设施** 积极探索与其他邻近高校共建区域性公众参与学术基础设施，提高专业投资的规模经济效应。
+> - **探索跨校区域联盟以共享参与基础设施** 积极探索与其他邻近高校共建[[Regionness|区域性]]公众参与学术基础设施，提高专业投资的规模经济效应。
 > - **深化与地方雇主、中小学、慈善基金会及文化场馆的跨界共生伙伴关系** 与地方企业、慈善机构、中小学以及博物馆、科学探索中心等校外文化基建建立制度化合作网络。（p. 103）
 
 > [!sub-claim] 主题三：建议十八：国家科研资助委员会确立高校参与基准对标与财政激励（p. 104）
@@ -433,7 +438,7 @@ REF 作为决定英国各大学每年数十亿英镑质量相关（Quality-Relat
 
 > [!sub-claim] 主题四：建议十九：资助机构设立支出占比目标与多年期团队专项资助（p. 104）
 
-科研资助机构与皇家学会等国家学术中枢必须打破分散微薄的课题附带预算模式，构建长效、稳定、规模化的参与资助生态（p. 104）：
+科研资助机构与皇家学会等国家学术中枢必须打破分散微薄的课题附带预算模式，构建长效、稳定、[[Scaling Up|规模化]]的参与资助生态（p. 104）：
 
 > [!pathways] 建议十九：资助机构设立支出占比目标与多年期团队专项资助（Recommendation 19, p. 104）
 > 各科研资助机构（Research funders）应系统重塑公众参与的资助规程与培训生态：

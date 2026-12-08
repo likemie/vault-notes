@@ -9,7 +9,7 @@ title: "Argument_Cowen_2019_ERE"
 argument_key: "Argument_Cowen_2019_ERE"
 argument_display_title: "For whom does 'what works' work? The political economy of evidence-based education"
 argument_kind: "journal-article"
-argument_related_count: 73
+argument_related_count: 74
 argument_related_level: 7
 argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -50,6 +50,7 @@ related_concepts:
   - "[[Publication Bias]]"
   - "[[Study Population and Sample]]"
   - "[[Student Attitude]]"
+  - "[[Scaling Up]]"
   - "[[Academic Achievement]]"
   - "[[Scientific Method]]"
   - "[[Principal-Agent Problem]]"
@@ -200,7 +201,7 @@ updated: 2026-12-08
 > [!feature] 多重试验汇总的三大认识论瓶颈
 > - **影响因素组合无限** 离开理论指导时，影响干预效果的潜在因素及其交互组合在数量上是无限的，导致研究真正关心的[[Study Population and Sample|目标总体]]边界开放且界定不清。
 > - **便利样本重新引入偏倚** 现实中有条件接受长期随机试验的学校或人群，往往具备配合实验的[[Student Attitude|态度]]、资源以及与研究者之间的个人信任关系。即使在最大规模的元分析中，实际可及的研究人群也更像便利样本而非目标总体的[[Random Sampling|随机样本]]，从而把 RCT 本欲消除的选择偏倚重新带回整体推论（Fortin et al., 2006）。
-> - **归纳谬误与归因困境** 即便汇总大量高质量 RCT，元分析对将结论外推至新人群提供的认识论保证依然微弱。当规模化推广或执行保真度令人失望时，研究者无法分辨究竟是实施过程出错，还是干预在新环境中本身已丧失起作用的能力，表明 RCT 与元分析的组合并未解决归纳推理谬误（Deaton & Cartwright, 2018）。
+> - **归纳谬误与归因困境** 即便汇总大量高质量 RCT，元分析对将结论外推至新人群提供的认识论保证依然微弱。当[[Scaling Up|规模化推广]]或执行保真度令人失望时，研究者无法分辨究竟是实施过程出错，还是干预在新环境中本身已丧失起作用的能力，表明 RCT 与元分析的组合并未解决归纳推理谬误（Deaton & Cartwright, 2018）。
 
 > [!sub-claim] 3. 观察、准实验和[[Qualitative Research|质性研究]]往往比 RCT 更贴近真实人群
 

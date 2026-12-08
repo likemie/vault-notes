@@ -8,7 +8,7 @@ aliases:
 summary: "企业通过设立独立风险投资基金对初创企业进行股权投资的协同创新机制。决策时同时应用战略对齐与财务回报双重标准，既充当企业防范外部颠覆性创新与获取前沿技术洞察的战略雷达，又因其偏好后期阶段、成熟团队与高技术就绪度（TRL），与大学早期衍生企业存在系统性错配。"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 21
+related_count: 22
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -25,6 +25,7 @@ related_concepts:
   - "[[Subversives]]"
   - "[[Sponsored Research Agreement]]"
   - "[[Non-dilutive Funding]]"
+  - "[[Scaling Up]]"
   - "[[Paradigm]]"
   - "[[Document]]"
   - "[[Corporate R&D Labs]]"
@@ -48,7 +49,7 @@ related_instruments: []
 confidence: high
 status: active
 created: 2026-05-29
-updated: 2026-11-15
+updated: 2026-12-08
 ---
 
 ---
@@ -80,7 +81,7 @@ updated: 2026-11-15
 > | **决策核心准绳** | 战略协同价值 ＋ 财务[[Return on Investment\|投资回报]] | 单纯财务投资回报（IRR / MOIC） | 主营业务扩张、控股整合或消灭竞品 | 技术孵化、概念验证、地方经济赋能 |
 > | **组织控制程度** | 少数股权（通常不谋求控股，设观察员） | 少数股权（重度依赖董事会治理与估值） | 多数控股或 100% 全资吞并整合 | 极早期[[Non-dilutive Funding\|非稀释性资助]]或极小比例期权 |
 > | **典型投资阶段** | 成长期、扩张期（Series A 及以后） | 种子轮至成长期全周期覆盖 | 成熟期、商业化验证完毕阶段 | 种子前（Pre-seed）、实验室概念验证期 |
-> | **[[Technology Readiness Level\|技术就绪度]]门槛** | TRL 6–8（具备原型验证与试点场景） | TRL 4–7（具备产品原型与市场牵引力） | TRL 8–9（具备规模化生产与成熟收入） | TRL 2–4（实验室原理至概念原型阶段） |
+> | **[[Technology Readiness Level\|技术就绪度]]门槛** | TRL 6–8（具备原型验证与试点场景） | TRL 4–7（具备产品原型与市场牵引力） | TRL 8–9（具备[[Scaling Up\|规模化]]生产与成熟收入） | TRL 2–4（实验室原理至概念原型阶段） |
 > | **对待[[University Spin-Out\|大学衍生企业]]** | 极少涉足早期轮次，存在阶段与能力错配 | 审慎评估团队商业背景，依赖辛迪加联合领投 | 待其成熟后进行收购整合，避免早期研发风险 | 重点孵化对象，提供首笔概念验证资金与导师 |
 
 ---

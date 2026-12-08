@@ -8,7 +8,7 @@ aliases:
 summary: "教育社会学与批判课程论概念；指将乔治·里兹的麦当劳化理论延伸至教育领域，通过知识单元微型化、考核标准化与教学法预制化，将课程解构为追求短期应试效率的同质化快餐式商品"
 type: concept
 domain: "curriculum"
-related_count: 22
+related_count: 23
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -28,6 +28,7 @@ related_concepts:
   - "[[Test-Based Accountability]]"
   - "[[Cultural Capital]]"
   - "[[Professional Judgment]]"
+  - "[[Scaling Up]]"
   - "[[Transnational Education]]"
   - "[[The Sublime]]"
   - "[[Technical Rationality]]"
@@ -49,7 +50,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-21
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
@@ -86,7 +87,7 @@ updated: 2026-12-07
 > - **知识微型化与模块化（Small Parcels of Knowledge）** 将深厚完整的学科体系切碎为相互脱节的微型考核要点，确保学生能在最短时间内完成应试记忆。
 > - **短期应试效率最大化（Short-Term Exam Maximization）** 教学全过程围绕测试题型展开高频微型循环演练，彻底服从于即时排位指标。
 > - **教学法的预制化与去专业化（Didactic Scientization）** 通过所谓科学化的教学法培训，向教师强行灌输机械统一的操作模板，剥夺教师根据课堂生成性情境展开[[Professional Judgment|专业判断]]的空间。
-> - **跨国工业化商业封装（Transnational Commercial Packaging）** 跨国出版商与评估巨头将预制课程与诊断软件以低成本向全球学校体系规模化兜售，实现教育供给的跨国垄断。[[Argument_Munch_2014_TCR|(Münch, 2014, pp. 9–10)]]
+> - **跨国工业化商业封装（Transnational Commercial Packaging）** 跨国出版商与评估巨头将预制课程与诊断软件以低成本向全球学校体系[[Scaling Up|规模化]]兜售，实现教育供给的跨国垄断。[[Argument_Munch_2014_TCR|(Münch, 2014, pp. 9–10)]]
 
 > [!logic-map]- 要素关系
 > ```mermaid

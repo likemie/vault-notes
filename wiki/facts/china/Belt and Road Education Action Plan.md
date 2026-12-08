@@ -11,7 +11,7 @@ subtype: policy
 region: china
 fact_region: "china"
 fact_kind: "policy"
-fact_related_count: 36
+fact_related_count: 37
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#dbeafe"
@@ -40,6 +40,7 @@ related_concepts:
   - "[[Hard Power]]"
   - "[[Public Diplomacy]]"
   - "[[Policy Framing]]"
+  - "[[Scaling Up]]"
   - "[[Technology Transfer]]"
   - "[[Document]]"
 related_theories:
@@ -67,7 +68,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-10-19
-updated: 2026-11-19
+updated: 2026-12-08
 ---
 
 ---
@@ -197,7 +198,7 @@ updated: 2026-11-19
 > | [[Soft Power]] | 概念 | 本政策被官方定位为提升国家文化软实力与[[People-to-People Connectivity\|民心相通]]的核心载体。 |
 > | [[Hard Power]] | 概念 | 本政策的实际推展与留学生吸引力深度依附于国家经济与基建硬实力。 |
 > | [[Policy Framing]] | 概念 | 政策文本通过诊断性、处方性与激励性框架构建起跨国教育行动的正当性叙事。 |
-> | [[Student Mobility]] | 概念 | 设立丝绸之路专项奖学金直接驱动沿线国家学生流动的规模化扩张。 |
+> | [[Student Mobility]] | 概念 | 设立丝绸之路专项奖学金直接驱动沿线国家学生流动的[[Scaling Up\|规模化]]扩张。 |
 > | [[Research Universities]] | 概念 | 统辖部属重点高校攻坚关键核心技术并共建高水平跨国联合实验室。 |
 > | [[Technology Transfer]] | 概念 | 政策推进高科技成果跨国商业化转化与沿线产业技术转移。 |
 > | [[South-South Cooperation]] | 概念 | 本政策所植根并试图在超大陆多边空间深化实践的南南合作理念。 |

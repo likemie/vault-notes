@@ -7,10 +7,10 @@ aliases:
 summary: "在国际关系与比较教育视域下，主权国家通过学术声誉、价值传播与外交工具三大机制，将高等教育国际化资源转化为塑造他者认同与政策偏好的非强制性权力形态"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 35
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 43
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 tags:
   - concept/political-economy-geopolitics
   - theme/educational-soft-power
@@ -31,13 +31,15 @@ related_concepts:
   - "[[Study Abroad]]"
   - "[[Technology Transfer]]"
   - "[[Research Universities]]"
+  - "[[Scaling Up]]"
   - "[[Engineering Education]]"
+  - "[[Hard Power]]"
   - "[[Discourse]]"
+  - "[[Education Going Global]]"
   - "[[Operationalization]]"
   - "[[Transnational Education]]"
-  - "[[Hard Power]]"
   - "[[Champ]]"
-  - "[[Education Going Global]]"
+  - "[[Document]]"
 related_persons:
   - "[[Joseph S. Nye Jr.]]"
   - "[[Rui Yang]]"
@@ -54,14 +56,20 @@ related_theories:
   - "[[Neo-Tributary Perspective]]"
 related_methods:
   - "[[Analytic Framework]]"
+  - "[[Critical Policy Analysis]]"
   - "[[Critical Discourse Analysis]]"
 related_facts:
   - "[[Confucius Institute]]"
   - "[[Belt and Road Initiative]]"
+  - "[[Soochow University in Laos]]"
+  - "[[Xiamen University Malaysia]]"
+  - "[[Bangkok Business School]]"
+  - "[[EU]]"
+  - "[[ASEAN]]"
 confidence: high
 status: draft
 created: 2026-10-25
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
@@ -140,7 +148,7 @@ updated: 2026-12-07
 > **[[Human Capital Theory|人力资本]]与硬核科技吸纳** 剖析发展中国家青年与专业精英对留学目的国的选择逻辑如何由单纯的语言学习转向高精尖工程技术攻坚与产业[[Technology Transfer|技术转移]]。
 
 > [!claim] Zhu, K. & Yang, R.
-> **理工科教育声誉与产业技术辐射拉动学术认同** 伴随国家高水平[[Research Universities|研究型大学]]在世界工程与科学排名中的提升，国际生源结构呈现出由传统语言研修向科学、技术、工程与数学专业规模化转移的特征。发展中国家高校与政府部门表现出同新兴大国开展工程科学合作研究的强烈意愿，期望通过吸收先进技术装备与[[Engineering Education|工程教育]]标准推动本土产业升级，确立了以科技能力为基石的人力资本软实力。[[Argument_Zhu_Yang_2023_HEP|(Zhu & Yang, 2023, pp. 646–648)]]
+> **理工科教育声誉与产业技术辐射拉动学术认同** 伴随国家高水平[[Research Universities|研究型大学]]在世界工程与科学排名中的提升，国际生源结构呈现出由传统语言研修向科学、技术、工程与数学专业[[Scaling Up|规模化]]转移的特征。发展中国家高校与政府部门表现出同新兴大国开展工程科学合作研究的强烈意愿，期望通过吸收先进技术装备与[[Engineering Education|工程教育]]标准推动本土产业升级，确立了以科技能力为基石的人力资本软实力。[[Argument_Zhu_Yang_2023_HEP|(Zhu & Yang, 2023, pp. 646–648)]]
 
 ---
 
@@ -152,11 +160,11 @@ updated: 2026-12-07
 
 ---
 
-> [!concept-proposition] 命题四｜境外办学分校以借用既有软实力存量为主导，深层依附母国经贸硬实力支撑
+> [!concept-proposition] 命题四｜境外办学分校以借用既有软实力存量为主导，深层依附母国经贸[[Hard Power|硬实力]]支撑
 > **存量借用与硬实力依附机制** 探讨跨国高教办学如何依托东道国千百年积淀的历史文化底蕴与实用中文需求稳固立足，揭示求学动力深层依附于经贸硬实力与中企海外投资带来的就业溢价。
 
 > [!claim] [[Argument_He_2018_HEP|He and Wilkins (2018)]]
-> **借用文化存量与经贸硬实力支撑** 何岚（Lan He）与斯蒂芬·威尔金斯（Stephen Wilkins）结合东南亚三所中国境外实体分校实证指出，海外实体分校直接回流并借用东道国既有的历史文化与语言认知存量；驱动当地学生入学的根本动力来自母国经贸硬实力和跨国投资创造的高薪就业溢价；分校创设源于高校自主市场扩张，在运营中策略性借用服务国家软实力的政治话语以获取体制内支持。[[Argument_He_2018_HEP|(He & Wilkins, 2018, pp. 325–326, 333–335)]]
+> **借用文化存量与经贸硬实力支撑** 何岚（Lan He）与斯蒂芬·威尔金斯（Stephen Wilkins）结合东南亚三所中国境外实体分校实证指出，海外实体分校直接回流并借用东道国既有的历史文化与语言认知存量；驱动当地学生入学的根本动力来自母国经贸硬实力和跨国投资创造的高薪就业溢价；分校创设源于高校自主市场扩张，在运营中策略性借用服务国家软实力的政治[[Discourse|话语]]以获取体制内支持。[[Argument_He_2018_HEP|(He & Wilkins, 2018, pp. 325–326, 333–335)]]
 
 ---
 
@@ -166,7 +174,7 @@ updated: 2026-12-07
 > | **命题一：现代生活文化吸引** | 移动互联生活便利性与现代技术生态替代传统历史符号成为文化吸纳新载体 | 留学生在地生活经验与当代国家形象建构 | [[Argument_Zhu_Yang_2023_HEP\|Zhu and Yang (2023)]] |
 > | **命题二：硬核科技教育认同** | 工程科学学科声誉与实验技术外溢驱动发展中国家精英寻求实质科技合作 | 国际学生专业结构演进与高教科技创新合作 | [[Argument_Zhu_Yang_2023_HEP\|Zhu and Yang (2023)]] |
 > | **命题三：微观机制转化瓶颈** | 教学法被动灌输与校际协议形式化削弱宏观高教软实力投射的可持续性 | [[International Branch Campus\|跨境合作办学]]与受援国高校制度化对接 | [[Argument_Zhu_Yang_2023_HEP\|Zhu and Yang (2023)]] |
-> | **命题四：文化存量借用与硬实力依附** | 海外分校借用东道国既有文化存量确立合法性，生源吸附根本依赖经贸硬实力就业溢价 | 跨境实体分校办学、教育出海与软硬实力互动 | [[Argument_He_2018_HEP\|He and Wilkins (2018)]] |
+> | **命题四：文化存量借用与硬实力依附** | 海外分校借用东道国既有文化存量确立合法性，生源吸附根本依赖经贸硬实力就业溢价 | 跨境实体分校办学、[[Education Going Global\|教育出海]]与软硬实力互动 | [[Argument_He_2018_HEP\|He and Wilkins (2018)]] |
 
 ---
 
@@ -212,8 +220,8 @@ updated: 2026-12-07
 > | **东南亚高教外交实践** | 教育部、海外分校、孔子学院与定向奖学金 | 东南亚在华留学生约 8 万人；设立 31 所孔院与海外分校；软实力指数呈现教育维度下滑 | 促发短期校友积极情感与长期准外交中介，但受南海争端与地缘戒心制约面临转化阻滞 | [[Argument_Velasco_2022_CSJ\|(Velasco, 2022)]] |
 > | **一带一路[[Education Going Global\|高教出海]]话语** | 一带一路教育行动倡议与政府专项奖学金 | 沿线超 60% 留学生依赖专项资助；过度依赖经济硬实力诱因与工程经贸功利需求 | 缺乏深层制度与文化认同，面临经济放缓时的吸引力退潮与民间社会防御性抵制 | [[Argument_Woo_2023_HEP\|(Woo, 2023)]] |
 > | **中柬新朝贡模式探索** | 综合性大学跨国分校、科研工坊与高教援助 | 柬埔寨工程学科师资与实验设备中方占比逾 70%；双边校际协议多沦为纸面形式 | 展现科技卓越与国家治理经验探索，但经贸外交主导压制微观学术机制与平等交往 | [[Argument_Zhu_Yang_2025_HE\|(Zhu & Yang, 2025)]] |
-> | **东南亚境外办学分校** | 中国高校海外实体分校（老挝苏大、厦大马校、曼谷商学院） | 3 所部批分校，16 位知情人访谈，涵盖 7 项教育软实力指标 | 证明分校依靠借用既有文化存量稳固办学，中文求学动力直接来自经贸硬实力与中企岗位溢价 | [[Argument_He_2018_HEP\|(He & Wilkins, 2018)]] |
-> | **东南亚高教去殖民化视阈** | 欧盟与东亚大国（中、日）在东盟的高等教育制度标准输出与单向留学生吸纳 | 批判性政策分析（CPA）与文献综合考察；仅约 10% 留学生在东盟内部流动，本区域奖学金与人才严重外流 | 揭示外部大国通过博洛尼亚标准移植与单向奖学金维系新殖民性软实力支配，阻滞了东盟内部自主高教共同体建设 | [[Argument_Indrarajah_2026_NJCIE\|(Indrarajah, 2026)]] |
+> | **东南亚境外办学分校** | 中国高校海外实体分校（[[Soochow University in Laos\|老挝苏大]]、[[Xiamen University Malaysia\|厦大马校]]、[[Bangkok Business School\|曼谷商学院]]） | 3 所部批分校，16 位知情人访谈，涵盖 7 项教育软实力指标 | 证明分校依靠借用既有文化存量稳固办学，中文求学动力直接来自经贸硬实力与中企岗位溢价 | [[Argument_He_2018_HEP\|(He & Wilkins, 2018)]] |
+> | **东南亚高教去殖民化视阈** | [[EU\|欧盟]]与东亚大国（中、日）在[[ASEAN\|东盟]]的高等教育制度标准输出与单向留学生吸纳 | [[Critical Policy Analysis\|批判性政策分析]]（CPA）与[[Document\|文献]]综合考察；仅约 10% 留学生在东盟内部流动，本区域奖学金与人才严重外流 | 揭示外部大国通过博洛尼亚标准移植与单向奖学金维系新殖民性软实力支配，阻滞了东盟内部自主高教共同体建设 | [[Argument_Indrarajah_2026_NJCIE\|(Indrarajah, 2026)]] |
 
 ---
 

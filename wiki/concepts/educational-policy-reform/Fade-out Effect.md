@@ -11,7 +11,7 @@ aliases:
 summary: "教育与社会干预在停止实施后即时正向效应随时间推移逐渐萎缩直至消失的普遍经验现象，以及方案从理想效力试验走向大规模实效推广时的效应断崖式归零（电压降），构成了现代循证清算与行政大数据长期追踪的核心审查关卡。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 48
+related_count: 49
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -22,6 +22,7 @@ tags:
   - theme/scale-up
   - theme/longitudinal-evaluation
 related_concepts:
+  - "[[Scaling Up]]"
   - "[[Evidence-Based Education]]"
   - "[[Educational Evidence Clearinghouses]]"
   - "[[Scaffolding]]"
@@ -79,13 +80,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-08-22
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
 
 > [!def] Fade-out Effect
-> **效应衰退（Fade-out Effect）**，亦称**效应消退**、**干预后持续性衰减**或**规模化电压降（Voltage Drop）**，是指教育、心理与社会干预方案在干预当期或小范围受控状态下虽然展现出显著的即时正向效应（Immediate Post-test Gains），但随着时间推移、外部密集支持撤除，或从理想小规模试验推向全系统常规运行，该正向因果优势逐步萎缩、衰减甚至完全归零的普遍经验现象（[[Argument_Wadhwa_2024_RER\|Wadhwa et al., 2024, pp. 11–15]]；[[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald & Nevill, 2021, p. 57]]；[[Argument_Slavin_2019_EducPsychol\|Slavin, 2019, p. 28]]）。
+> **效应衰退（Fade-out Effect）**，亦称**效应消退**、**干预后持续性衰减**或**[[Scaling Up|规模化]]电压降（Voltage Drop）**，是指教育、心理与社会干预方案在干预当期或小范围受控状态下虽然展现出显著的即时正向效应（Immediate Post-test Gains），但随着时间推移、外部密集支持撤除，或从理想小规模试验推向全系统常规运行，该正向因果优势逐步萎缩、衰减甚至完全归零的普遍经验现象（[[Argument_Wadhwa_2024_RER\|Wadhwa et al., 2024, pp. 11–15]]；[[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald & Nevill, 2021, p. 57]]；[[Argument_Slavin_2019_EducPsychol\|Slavin, 2019, p. 28]]）。
 >
 > 效应衰退在现代[[Evidence-Based Education\|循证教育]]中展现为双重视角：其一是**时间维度的后效衰减（Temporal Fade-out）**，即受试者离开干预环境后优势的自发衰减；其二是**空间与组织维度的规模化衰减（Scale-up Voltage Drop）**，即干预由[[Efficacy Trial\|效力试验]]走向大规模[[Effectiveness Trial\|实效试验]]时[[Effect Size\|效应量]]的断崖式缩水。两者共同构成了区分浅层测验提分与实质性重塑发展轨迹的试金石。
 

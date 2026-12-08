@@ -13,7 +13,7 @@ subtype: policy
 region: us
 fact_region: "us"
 fact_kind: "policy"
-fact_related_count: 12
+fact_related_count: 13
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dbeafe"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Electronic Design Automation]]"
   - "[[Paradigm]]"
   - "[[Modern Industrial Policy]]"
+  - "[[Scaling Up]]"
   - "[[Vertical Disintegration]]"
   - "[[Market Failure]]"
   - "[[Strategic Autonomy]]"
@@ -47,7 +48,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-04
-updated: 2026-10-26
+updated: 2026-12-08
 ---
 
 ---
@@ -146,7 +147,7 @@ updated: 2026-10-26
 > > 彻底切断对华先进制程销售是否会因损害美国企业的研发资本飞轮而适得其反？
 > >
 > > - **国家安全强硬派立场** 认为民用商业利润必须服从于压倒性的国家安全与地缘竞争利益，放任先进算力流向战略对手将造成不可逆的军事不对称。
-> > - **产业界与经济学家反思（[[Argument_Bown_2024_JEconPersp|Bown & Wang, 2024]]）** 芯片设计与制造设备研发极度依赖全球大市场带来的规模化利润支撑；切断中国这一最大采购市场将降低美企研发再投资能力，反而削弱其维系技术代差的内生动能。[[Argument_Bown_2024_JEconPersp|(Bown & Wang, 2024, pp. 90–92, 101–103)]]
+> > - **产业界与经济学家反思（[[Argument_Bown_2024_JEconPersp|Bown & Wang, 2024]]）** 芯片设计与制造设备研发极度依赖全球大市场带来的[[Scaling Up|规模化]]利润支撑；切断中国这一最大采购市场将降低美企研发再投资能力，反而削弱其维系技术代差的内生动能。[[Argument_Bown_2024_JEconPersp|(Bown & Wang, 2024, pp. 90–92, 101–103)]]
 >
 > > [!axis] 单边长臂管辖与多边同盟韧性张力
 > > 依靠 FDPR 长臂管辖与小多边协调能否长期维持设备封锁联盟的稳定性？

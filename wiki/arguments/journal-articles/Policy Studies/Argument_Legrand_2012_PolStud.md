@@ -29,12 +29,15 @@ related_concepts:
   - "[[Output-Oriented Governance]]"
   - "[[Epistemology]]"
   - "[[Hard Policy Transfer]]"
+  - "[[Opportunity Structure]]"
   - "[[Chain of Evidence]]"
   - "[[Policy Learning]]"
   - "[[Policy Borrowing]]"
   - "[[Scientific Method]]"
   - "[[Demonstration Effect]]"
   - "[[New Public Management]]"
+  - "[[Scaling Up]]"
+  - "[[Regionness]]"
   - "[[Typicality]]"
   - "[[Heterogeneity]]"
 related_theories:
@@ -68,16 +71,16 @@ sources:
 part_of:
 status: draft
 created: 2026-10-19
-updated: 2026-11-18
+updated: 2026-12-08
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Legrand_2012_PolStud"
 argument_key: "Argument_Legrand_2012_PolStud"
 argument_display_title: "Overseas and over here: policy transfer and evidence-based policy-making"
 argument_kind: "journal-article"
-argument_related_count: 38
-argument_related_level: 3
-argument_related_stars: "💎"
+argument_related_count: 41
+argument_related_level: 4
+argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
 journal: "Policy Studies"
 book_title: ""
@@ -108,7 +111,7 @@ issuing_organization: ""
 > | **硬政策转移**<br>[[Hard Policy Transfer]] | 特指技术工具、评估设计、操作规程跨国直接复制的过程；用于界定英国从美国引进[[Random Assignment\|随机分配]]实验规程与评估合同的制度属性。 |
 
 > [!warrant]- 理论如何支撑论证
-> 政策转移深刻受制于国家治理范式所重构的机会结构（Opportunity Structure）。当新工党将何者有效确立为施政合法性基石时，政策官员在时间紧迫的执政初期，必然沿着[[Chain of Evidence|证据链]]条进行理性搜寻，从而使积淀了数十年社会实验与随机化评估数据的美国福利政策脱颖而出，进而打通了实体政策设计与底层评估技术的双重流动通道。
+> 政策转移深刻受制于国家治理范式所重构的[[Opportunity Structure|机会结构]]（Opportunity Structure）。当新工党将何者有效确立为施政合法性基石时，政策官员在时间紧迫的执政初期，必然沿着[[Chain of Evidence|证据链]]条进行理性搜寻，从而使积淀了数十年社会实验与随机化评估数据的美国福利政策脱颖而出，进而打通了实体政策设计与底层评估技术的双重流动通道。
 
 ---
 
@@ -214,7 +217,7 @@ issuing_organization: ""
 > | **美国** | 强调工作优先（work-first）与严格求职面谈规程；以短期救济推动快速就业 | 普遍推行[[Randomised Controlled Trials\|随机对照试验]]（RCT）与长期追踪，评估数据极其充沛 | **全面采纳** 拥有详尽因果实证数据，官员可直接借用现成证据向大臣论证政策成效。 |
 > | **瑞典** | 强调通过深度公共教育与职业技能培训提升失业人员[[Human Capital Theory\|人力资本]] | 评估方法论不发达，缺乏针对特定干预因果影响（impact）的严密量化追踪手段 | **实质放弃** 英国官员明确指出瑞典缺乏成熟的影响力评估手段，无法为决策提供直接实证依据。 |
 > | **新西兰** | 推进[[New Public Management\|新公共管理]]式市场化契约、行政重组与经办机构分离 | 偏向行政运营效率监测与财务指标审计，缺乏个体层面的失业转化因果实验 | **有限参考** 在管理与经办体制重构上具启发性，但在因果干预评估数据上不及美国系统。 |
-> | **澳大利亚** | 先行探索积极劳动力市场中介、个案管理（case management）与互惠责任制度 | 具备部分实证评估记录与政策试点经验，但规模化量化实验的严密性稍逊 | **部分借鉴** 政策理念具备高度亲和力，但在作为硬证据支持的大规模实验数据上逊于美国。 |
+> | **澳大利亚** | 先行探索积极劳动力市场中介、个案管理（case management）与互惠责任制度 | 具备部分实证评估记录与政策试点经验，但[[Scaling Up\|规模化]]量化实验的严密性稍逊 | **部分借鉴** 政策理念具备高度亲和力，但在作为硬证据支持的大规模实验数据上逊于美国。 |
 
 决策官僚在筛选海外模式时，必须兼顾科学证据的因果严谨性与政治辩护的高效性，因而在备选经验中产生了鲜明的分化取舍。
 
@@ -229,7 +232,7 @@ issuing_organization: ""
 
 > [!sub-claim] 1. 循证导向推动随机分配实验规程突破本土政治伦理争议
 
-1997 年底，英国下议院社会保障特别委员会赴美调研后建议，英国应当引入更具弹性的试点与区域性实验，以实现更加聚焦集约的因果评估 (House of Commons Social Security Select Committee, 1998)。然而，将[[Experimental Research|实验设计]]植入社会政策领域必然遭遇深刻的价值冲突。
+1997 年底，英国下议院社会保障特别委员会赴美调研后建议，英国应当引入更具弹性的试点与[[Regionness|区域性]]实验，以实现更加聚焦集约的因果评估 (House of Commons Social Security Select Committee, 1998)。然而，将[[Experimental Research|实验设计]]植入社会政策领域必然遭遇深刻的价值冲突。
 
 > [!policy-context] 社会实验引入过程中的伦理张力与制度突破
 > - **残障人士项目评估受阻** 2002 年，DWP 尝试在残障人士新政（New Deal for Disabled People, NDDP）中采用美式随机对照实验，但因设置不享受补贴的对照组而遭到社会倡导团体强烈抗议，被指责违背伦理、歧视弱势群体，导致项目一度搁浅 (Prasad, 2002)。

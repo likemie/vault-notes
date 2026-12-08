@@ -8,7 +8,7 @@ aliases:
 summary: "2010年代以来在心理学、生物医学、实验经济学及社会科学中集中爆发的已发表经典研究无法被独立复现的方法论危机；在科学学与国家科技政策视阈下，危机根源于学术出版激励偏倚、统计自由度滥用与生成-核验成本脱节，不仅动摇了科学的内在认知权威，更推动了开放科学与‘金标准科学’评价制度的重塑。"
 type: concept
 domain: "science-policy"
-related_count: 37
+related_count: 39
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Variable]]"
   - "[[Big Science]]"
   - "[[Alienation]]"
+  - "[[Scaling Up]]"
   - "[[Man-Computer Symbiosis]]"
   - "[[Research-Practice Partnership]]"
   - "[[Replication in Education Research]]"
@@ -41,6 +42,7 @@ related_theories: []
 related_facts:
   - "[[Restoring Gold Standard Science Executive Order]]"
   - "[[Reproducibility Project Psychology]]"
+  - "[[Gaokao Repetition]]"
   - "[[Office of Science and Technology Policy]]"
 related_arguments:
   - "[[Argument_Fan_2026_BCAS]]"
@@ -64,7 +66,7 @@ related_persons:
 confidence: high
 status: active
 created: 2026-10-05
-updated: 2026-11-15
+updated: 2026-12-08
 ---
 
 ---
@@ -141,7 +143,7 @@ updated: 2026-11-15
 > **生成与核验不对称** 讨论人工智能降低成果产出与生成假说的成本后，不可重复[[Document|文献]]被加速放大的系统性风险。
 
 > [!claim] [[Argument_Kratsios_2026_OSTP|Kratsios (2026)]]
-> **核验能力必须与生成能力同规模建设** 新发现享有经费和声望，确认别人的工作几乎没有学术荣耀。手工核验能力远远配不上全球年均数百万篇的发表量。人工智能使得看似可信的论著与假说极易规模化生产；若训练它的知识库本身充满不可复现的虚假结论，生产率的提高将把错误向下游成倍传递。因此，必须将开源数据、机器可读的方法学记录以及自动化形式核验基础设施建设作为国家科研资助的基石。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 64–65)]]
+> **核验能力必须与生成能力同规模建设** 新发现享有经费和声望，确认别人的工作几乎没有学术荣耀。手工核验能力远远配不上全球年均数百万篇的发表量。人工智能使得看似可信的论著与假说极易[[Scaling Up|规模化]]生产；若训练它的知识库本身充满不可复现的虚假结论，生产率的提高将把错误向下游成倍传递。因此，必须将开源数据、机器可读的方法学记录以及自动化形式核验基础设施建设作为国家科研资助的基石。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 64–65)]]
 
 ---
 
@@ -159,7 +161,7 @@ updated: 2026-11-15
 > | **认知权威动摇** | 可重复性危机动摇了科学共同体的内在认知权威，瓦解了战后默认信任契约 | 实证社会科学、生物医药以及气候科学公共公信力危机 | [[Argument_Fan_2026_BCAS\|樊春良 (2026, p. 1060)]] |
 > | **政治借用与治理重塑** | 方法论危机被行政权力借用为收紧学术自治、推行可验证性审计的行政规范工具 | 当代科学政策转型、黄金标准行政令与政府—大学关系博弈 | [[Argument_Fan_2026_BCAS\|樊春良 (2026, p. 1062)]] |
 > | **生成与核验脱节** | 生成变便宜之后，不可重复文献会被 AI 放大，必须同步建设大规模自动化核验基础设施 | 联邦科研资助改革、AI for Science 与形式化验证基建 | [[Argument_Kratsios_2026_OSTP\|Kratsios (2026, pp. 64–65)]] |
-> | **语言网络人机协同预测** | 挖掘全文语言网络特征超越传统评审指标，人机融合模型达到最高复现性判别精度 | 论著可复现性前瞻研判、AI 辅助审稿与学术质量诊断 | [[Argument_Wang_Barabasi_2021_Cambridge_Unit10\|Wang & Barabási (2021, pp. 237–238)]] |
+> | **语言网络人机协同预测** | 挖掘全文语言网络特征超越传统评审指标，人机融合模型达到最[[Gaokao Repetition\|高复]]现性判别精度 | 论著可复现性前瞻研判、AI 辅助审稿与学术质量诊断 | [[Argument_Wang_Barabasi_2021_Cambridge_Unit10\|Wang & Barabási (2021, pp. 237–238)]] |
 
 ---
 

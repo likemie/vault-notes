@@ -11,7 +11,7 @@ subtype: program
 region: new-zealand
 fact_region: "new-zealand"
 fact_kind: "program"
-fact_related_count: 33
+fact_related_count: 34
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#ede9fe"
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Incubation]]"
   - "[[Grandes Ecoles]]"
   - "[[STEM Education]]"
+  - "[[Scaling Up]]"
   - "[[Venture Philanthropy]]"
   - "[[Neoliberalism]]"
   - "[[Summer Vacation Length]]"
@@ -66,7 +67,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-04
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
@@ -97,7 +98,7 @@ updated: 2026-12-07
 >   - **2013 年** 第一批 39 名毕业生入校执教，录取率仅为 7%（464 名申请者中选拔 35 人），重点强化科学、技术、工程与数学（[[STEM Education|STEM]]）短缺学科供给。
 >   - **2014 年** 信托年收入攀升至 81.1 万新西兰元，正式建立起三层级企业与慈善赞助人网络。
 >
-> - **2015 年至今** **全球网络嵌入与战略规模化**
+> - **2015 年至今** **全球网络嵌入与战略[[Scaling Up|规模化]]**
 >
 >   深化与跨国[[Venture Philanthropy|风险慈善]]基金和国际[[OECD|经合组织]]的连接，成为[[Neoliberalism|新自由主义]]教师教育改革的样板节点。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, pp. 54, 57)]]
 >

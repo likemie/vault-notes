@@ -10,7 +10,7 @@ aliases:
 summary: "以人为研究对象、按预设试验方案分阶段评估新药、医疗器械或前沿疗法安全性、有效性与风险收益比的前瞻性干预研究。在产学合作中构成生物医药领域资金体量最大、规制约束最严苛的转化载体；当代规制科学正通过接受真实世界证据、推行单项高统计效力确证性研究、设立受控监管沙盒以及搭建公私伙伴加速平台重塑临床试验范式。"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 50
+related_count: 53
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -24,12 +24,14 @@ related_concepts:
   - "[[Evaluation Research]]"
   - "[[Necessary and Sufficient Conditions]]"
   - "[[University-Industry Collaboration]]"
+  - "[[Scaling Up]]"
   - "[[Academic Medical Center]]"
   - "[[Regulatory Sandbox]]"
   - "[[Internal Validity]]"
   - "[[Contract Research Organization]]"
   - "[[Public-Private Partnership]]"
   - "[[Paradigm]]"
+  - "[[De-risking]]"
   - "[[Valley of Death]]"
   - "[[Cooperative Research and Development Agreement]]"
   - "[[Preregistration]]"
@@ -38,6 +40,7 @@ related_concepts:
   - "[[Meta-Representational Competence]]"
   - "[[Informed Consent]]"
   - "[[Neoliberalism]]"
+  - "[[Evidence-Based Medicine]]"
   - "[[Professional Judgment]]"
   - "[[Variable]]"
   - "[[External Validity]]"
@@ -79,7 +82,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-03
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
@@ -91,7 +94,7 @@ updated: 2026-12-07
 
 > [!concept-lens|notitle] 概念透镜
 > - **核心功能** 充当基础生物医学发现与临床患者安全用药之间的因果验证闸门，将实验室细胞与动物模型转化为经统计学确证的人体治疗方案。
-> - **产学分工** 生物制药企业提供研发资本、法规事务与规模化商业推广能力；大学与[[Academic Medical Center|学术医学中心]]（AMCs）提供顶尖临床研究者、专有疾病生物标志物及多样化患者队列。
+> - **产学分工** 生物制药企业提供研发资本、法规事务与[[Scaling Up|规模化]]商业推广能力；大学与[[Academic Medical Center|学术医学中心]]（AMCs）提供顶尖临床研究者、专有疾病生物标志物及多样化患者队列。
 > - **规制转型** 面对传统多中心试验周期冗长（动辄 10 年以上、耗资数亿美元）导致的“审批延迟与技术停滞”，当代规制科学正引入真实世界证据（RWE）、单项高功效确证性研究与受控[[Regulatory Sandbox|监管沙盒]]进行系统性重构。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, p. 38)]]
 
 > [!citation-card|notitle] 关键表述
@@ -143,7 +146,7 @@ updated: 2026-12-07
 ---
 
 > [!concept-proposition] 命题三｜独立公私伙伴平台有效化解早期临床试验的高失败率风险
-> **前竞争联合与靶点共性去风险** 探讨通过非营利法定基金会汇聚公共与私人资本，在临床前与早期临床中共享数据如何降低转化试错成本。
+> **前竞争联合与靶点共性[[De-risking|去风险]]** 探讨通过非营利法定基金会汇聚公共与私人资本，在临床前与早期临床中共享数据如何降低转化试错成本。
 
 > [!claim] Kratsios, M.
 > **前竞争联合体分摊靶点验证共性风险** 依托独立法定基金会聚合公共财政与制药龙头资本，在临床前和早期临床阶段共享数据与样本库（如加速药物伙伴关系 AMP），能够显著提高 II/III 期临床试验的成功概率，大幅降低全行业试错成本。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, p. 42)]]
@@ -184,7 +187,7 @@ updated: 2026-12-07
 > - **2000–2005 — 强制预注册与顶刊出版准入联动** 面对制药企业隐匿负面结果的挑战，2000 年 ClinicalTrials.gov 设立；2005 年国际医学期刊编辑委员会（ICMJE）实行铁律，对未预先公开注册的临床试验严格拒收后续三期报告，树立了前置防范发表偏倚的制度标杆。[[Argument_Wang_Barabasi_2021_Cambridge_Unit10|(Wang & Barabási, 2021, pp. 228–229)]]
 > - **2000s–2010s — 产学网络扩张与 [[Contract Research Organization|CRO]] 全球化崛起** [[Academic Medical Center|学术医学中心]]与合同研究组织（CRO）形成庞大外包生态；[[Clinical Trials Transformation Initiative]]（CTTI）等跨界联盟成立，发布 30 余套提升试验质量与启动效率的循证框架。
 > - **2008 年 — 早期临床试验公共风险托底与利益倒挂批判** [[Fred Block|弗雷德·布洛克]]（Fred Block）基于紫杉醇等重大医药案例，系统揭示联邦公共资金在临床试验早期去风险（De-risking）中的决定性支撑，批判[[Neoliberalism|新自由主义]]下“公共承担临床风险、私人垄断商业暴利”的制度失衡，呼吁建立公共收益分享信托机制。[[Argument_Block_2008_PS|(Block, 2008, pp. 196–198)]]
-> - **2024 年 — 循证医学层级局限与[[Complex Systems Model of Evidence|复杂系统证据模型]]反思** 施泰纳-哈姆西等学者（[[Argument_Steiner-Khamsi_2024_UNESCO|Steiner-Khamsi, Faul, et al., 2024, pp. 28–29]]）系统梳理公共卫生循证演进历程，反思过度套用临床试验因果金字塔对临床医师[[Professional Judgment|专业判断]]的边缘化、试验招募内置的社会不平等与对健康社会决定因素的忽视，提出向包容多元学科经验的复杂系统模型演进。
+> - **2024 年 — [[Evidence-Based Medicine|循证医学]]层级局限与[[Complex Systems Model of Evidence|复杂系统证据模型]]反思** 施泰纳-哈姆西等学者（[[Argument_Steiner-Khamsi_2024_UNESCO|Steiner-Khamsi, Faul, et al., 2024, pp. 28–29]]）系统梳理公共卫生循证演进历程，反思过度套用临床试验因果金字塔对临床医师[[Professional Judgment|专业判断]]的边缘化、试验招募内置的社会不平等与对健康社会决定因素的忽视，提出向包容多元学科经验的复杂系统模型演进。
 > - **2026 年 — 真实世界证据、单项确证研究与[[Regulatory Sandbox|监管沙盒]]新[[Paradigm|范式]]** 白宫 [[Office of Science and Technology Policy|OSTP]] 发布《[[Science A New Golden Age 2026|科学：新的黄金时代]]》（[[Argument_Kratsios_2026_OSTP|Kratsios, 2026]]），推动 FDA 实质性监管改革：推行单项高功效确证试验、接受真实世界证据、设立前沿生物医疗监管沙盒，并深化公私伙伴（[[Accelerating Medicines Partnership|AMP]]）协同开发机制。
 
 ---

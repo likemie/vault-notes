@@ -8,7 +8,7 @@ aliases:
 summary: "美国《联邦技术转移法》（1986）确立的公私研发合作机制；允许联邦政府直属国家实验室与私营企业、大学在不适用联邦政府采购法规（FAR）的前提下，共享人员、设备设施、实验装置与知识产权，通过联合攻关将国家级前沿科研能力与大科学装置向民间创新生态深度开放；但因缺乏利润分享与定价规制，亦面临公共研发成果私人垄断与财政可持续性张力。"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 30
+related_count: 33
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -24,6 +24,7 @@ related_concepts:
   - "[[Big Science]]"
   - "[[Pre-negotiated IP Rights]]"
   - "[[Megascience Installations]]"
+  - "[[Scaling Up]]"
   - "[[Industrial Commons]]"
   - "[[National Innovation System]]"
   - "[[Strategic Autonomy]]"
@@ -33,11 +34,13 @@ related_concepts:
   - "[[Document]]"
   - "[[Competitiveness]]"
   - "[[Regulatory Sandbox]]"
+  - "[[Open Innovation]]"
   - "[[Technology Transfer Office]]"
   - "[[General Purpose Technology]]"
   - "[[Clinical Trial]]"
 related_theories:
   - "[[Developmental Network State]]"
+  - "[[Developmental State]]"
 related_methods: []
 related_instruments: []
 related_persons:
@@ -58,7 +61,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-07
-updated: 2026-11-03
+updated: 2026-12-08
 ---
 
 ---
@@ -113,7 +116,7 @@ updated: 2026-11-03
 > **治理敏捷化与防外溢机制** 探讨协议谈判时效如何直接决定实体技术的本土产业转化效率。
 
 > [!claim] [[Argument_Kratsios_2026_OSTP|Kratsios (2026)]]
-> **标准化绿色通道与时效保障** 传统定制化 CRADA 往往陷入长达数月乃至数年的知识产权条款拉锯战，导致缺乏法务资本的小微企业望而却步，甚至迫使初创企业将原型测试转向海外。白宫报告提出在全美推行“30 天标准化绿色通道 CRADA 示范协议”，预先固化标准的知识产权分配与责任豁免条款，使前沿技术能够在本土实体产线上以极低摩擦完成规模化中试，打破“美国资助发明、海外承接量产”的外溢陷阱。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 41–42)]]
+> **标准化绿色通道与时效保障** 传统定制化 CRADA 往往陷入长达数月乃至数年的知识产权条款拉锯战，导致缺乏法务资本的小微企业望而却步，甚至迫使初创企业将原型测试转向海外。白宫报告提出在全美推行“30 天标准化绿色通道 CRADA 示范协议”，预先固化标准的知识产权分配与责任豁免条款，使前沿技术能够在本土实体产线上以极低摩擦完成[[Scaling Up|规模化]]中试，打破“美国资助发明、海外承接量产”的外溢陷阱。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 41–42)]]
 
 ---
 
@@ -163,14 +166,14 @@ updated: 2026-11-03
 > > [!axis] 转化激励排他性 vs 公共收益分享与价格约束（Taxol 困境）
 > > 争论 CRADA 是否应当强制要求私营企业向联邦政府返还部分商业利润或接受公共采购限价。
 > >
-> > - **[[Argument_Block_2008_PS|Block (2008)]]** 论证指出，CRADA 缺乏利润分享机制和定价规制是隐蔽发展型国家制度设计的根本缺陷，导致纳税人既承担前期高风险研发成本又承担终端垄断高价，应当立法设立 5% 左右的收益反哺基金或实施合理定价条款。
+> > - **[[Argument_Block_2008_PS|Block (2008)]]** 论证指出，CRADA 缺乏利润分享机制和定价规制是隐蔽[[Developmental State|发展型国家]]制度设计的根本缺陷，导致纳税人既承担前期高风险研发成本又承担终端垄断高价，应当立法设立 5% 左右的收益反哺基金或实施合理定价条款。
 > > - **自由市场激励与产业界代表** 坚持认为任何利润提取或价格管制要求都会严重削弱私营企业签署 CRADA 的商业意愿，迫使其放弃对国家实验室不确定性技术的后续工程转化，最终导致科研成果沉睡在实验室。
 >
 > > [!axis] 国家安全出口管制 vs 开放科学跨国合作
 > > 探讨在国家实验室高精尖仪器合作中，如何平衡前沿技术的跨国人才参与和防范敏感技术外溢。
 > >
 > > - **技术封锁安全派** 主张对 CRADA 合作方的资本背景与雇员国籍进行严格审查，防止关键技术流失。
-> > - **开放创新活力派** 警告过度政治化审查会扼杀国家实验室对全球顶尖工程人才的吸引力，反而削弱本土[[Innovation Ecosystem|创新生态]]。
+> > - **[[Open Innovation|开放创新]]活力派** 警告过度政治化审查会扼杀国家实验室对全球顶尖工程人才的吸引力，反而削弱本土[[Innovation Ecosystem|创新生态]]。
 
 ---
 

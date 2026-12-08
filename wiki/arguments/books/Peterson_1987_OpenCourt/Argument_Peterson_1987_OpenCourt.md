@@ -10,7 +10,7 @@ title: "Argument_Peterson_1987_OpenCourt"
 argument_key: "Argument_Peterson_1987_OpenCourt"
 argument_display_title: "Schools Across Frontiers: The Story of the International Baccalaureate and the United World Colleges"
 argument_kind: "book"
-argument_related_count: 43
+argument_related_count: 45
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#ede9fe"
@@ -48,6 +48,8 @@ related_concepts:
   - "[[International Schools]]"
   - "[[Reliability]]"
   - "[[Advanced Placement Program]]"
+  - "[[Scaling Up]]"
+  - "[[Student Attitude]]"
 related_theories: []
 related_methods: []
 related_instruments: []
@@ -83,7 +85,7 @@ sources:
 part_of:
 status: draft
 created: 2026-08-17
-updated: 2026-11-11
+updated: 2026-12-08
 ---
 ---
 
@@ -184,7 +186,7 @@ updated: 2026-11-11
 ### 扩展依靠共同规则与地方适应，公共身份还需要持续出资
 
 > [!book-synthesis] 网络增长改变了治理与资源责任
-> - **规模化需要区域实施基础** 第4章基金会退出和财务危机促成考试费、学校订阅、政府出资与业务分权。第6章北美增长则依赖地方课程权、AP先例、质量焦虑、大学关系，以及[[International Baccalaureate North America|IBNA]]本地筹资和[[Gilbert Nicol|吉尔伯特·尼科尔]]（Gilbert Nicol）建立的教师网络。增长由制度环境和实施支持共同促成，不是课程吸引力的自动结果（pp. 83–97, 131–152）。
+> - **[[Scaling Up|规模化]]需要区域实施基础** 第4章基金会退出和财务危机促成考试费、学校订阅、政府出资与业务分权。第6章北美增长则依赖地方课程权、AP先例、质量焦虑、大学关系，以及[[International Baccalaureate North America|IBNA]]本地筹资和[[Gilbert Nicol|吉尔伯特·尼科尔]]（Gilbert Nicol）建立的教师网络。增长由制度环境和实施支持共同促成，不是课程吸引力的自动结果（pp. 83–97, 131–152）。
 > - **地方差异使单校复制转为身份治理** 第5章皮尔逊、东南亚、沃特福德和亚得里亚海书院形成寄宿、奖学金、课程、服务、政府支持与自治的不同组合；第7章农业和美国西部项目扩大使命，也增加许可、财政和学术准备的协调。国际网络维持共同方向，各校承担地方责任，成员身份因而需要持续判断（pp. 99–129, 169–178）。
 > - **成熟制度把冲突纳入常设协商** 政府会议、学校付费、区域办公室、考试中心与课程专家，共同处理公共与私人、中央与区域、国际与国家的关系。第8章将这种治理进一步连接到文化平衡、择优录取与资助规则：通过支持其他地区增长增加文化贡献，同时区分不因贫困失去机会、人人受助与全员全额免费。接受政府资助的民间组织还需协调出资责任与政策影响（pp. 161–168, 186–191, 207–216）。
 
@@ -194,7 +196,7 @@ updated: 2026-11-11
 
 > [!book-synthesis] 全书的制度解释强于宏观效果判断
 > - **持续回检开放程度** 第1章的跨文化共同生活与第8章的多层爱国归属，共同把[[International Education|国际教育]]指向对自身和他者的理解；服务与学术整合、文化平衡及公共资助，则回应升学和财政压力对教育机会的限制（pp. 1–13, 193–216）。
-> - **证据强度需要分层** 创校、正式课程采用、考试运行、大学承认及组织延续，能够说明制度的形成和存续。校园活力、校友人数或学校扩张，不能直接证明合作态度的长期改变或避免战争的贡献；参与者对失败原因的解释也需与经检验的因果结论区分（pp. 57–59, 204–206, 216–217）。
+> - **证据强度需要分层** 创校、正式课程采用、考试运行、大学承认及组织延续，能够说明制度的形成和存续。校园活力、校友人数或学校扩张，不能直接证明合作[[Student Attitude|态度]]的长期改变或避免战争的贡献；参与者对失败原因的解释也需与经检验的因果结论区分（pp. 57–59, 204–206, 216–217）。
 
 ---
 

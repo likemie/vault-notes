@@ -11,9 +11,9 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 67
-fact_related_level: 6
-fact_related_stars: "💎💎"
+fact_related_count: 70
+fact_related_level: 7
+fact_related_stars: "💎💎⭐"
 fact_related_color: "#fecdd3"
 org_type: government-research-agency
 headquarters: "Washington, D.C., USA"
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Evidence Standards]]"
   - "[[Internal Validity]]"
   - "[[Heterogeneity]]"
+  - "[[Scaling Up]]"
   - "[[Evaluator Independence]]"
   - "[[Hypothesis]]"
   - "[[Publication Bias]]"
@@ -72,6 +73,7 @@ related_persons:
   - "[[Robert Slavin]]"
   - "[[William H. Schmidt]]"
 related_facts:
+  - "[[National Institute of Education]]"
   - "[[United States Department of Education]]"
   - "[[Education Sciences Reform Act 2002]]"
   - "[[Office of Educational Research and Improvement]]"
@@ -90,6 +92,7 @@ related_facts:
   - "[[Common Core State Standards]]"
   - "[[Education Innovation and Research]]"
   - "[[Best Evidence Encyclopedia]]"
+  - "[[Center for Research and Reform in Education]]"
   - "[[Evidence for ESSA]]"
 related_arguments:
   - "[[Argument_Bangs_2022_PerspectivesOnResearch]]"
@@ -100,13 +103,13 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-14
-updated: 2026-11-14
+updated: 2026-12-08
 ---
 
 ---
 
 > [!claim] 核心定位
-> **美国教育科学研究院（Institute of Education Sciences, IES）** 是[[United States Department of Education|美国教育部]]下辖的核心官方科学与统计管理机构，依据《[[Education Sciences Reform Act 2002|2002年教育科学改革法]]案》（Education Sciences Reform Act of 2002）组建，旨在通过资助与推行严格、客观、透明且具有实践行动力的因果实证研究与大规模教育统计，重塑全美教育决策的科学基石，促进学生[[Academic Achievement\|学业成就]]的实质改善。[[Argument_Bangs_2022_PerspectivesOnResearch\|(Bangs et al., 2022, pp. 206–207, 209)]]; [[Argument_Gorard_2020_ROE\|(Gorard et al., 2020, p. 571)]]
+> **美国教育科学研究院（[[National Institute of Education|Institute of Education]] Sciences, IES）** 是[[United States Department of Education|美国教育部]]下辖的核心官方科学与统计管理机构，依据《[[Education Sciences Reform Act 2002|2002年教育科学改革法]]案》（Education Sciences Reform Act of 2002）组建，旨在通过资助与推行严格、客观、透明且具有实践行动力的因果实证研究与大规模教育统计，重塑全美教育决策的科学基石，促进学生[[Academic Achievement\|学业成就]]的实质改善。[[Argument_Bangs_2022_PerspectivesOnResearch\|(Bangs et al., 2022, pp. 206–207, 209)]]; [[Argument_Gorard_2020_ROE\|(Gorard et al., 2020, p. 571)]]
 
 > [!org-context] 机构背景
 > - **成立时间与创设背景** 2002 年依据美国联邦立法创设，取代原有的[[Office of Educational Research and Improvement|教育研究与改进办公室]]（Office of Educational Research and Improvement, OERI），旨在从制度层面确立教育科学研究的专业独立性，摆脱党派政治与意识形态对教育科研立项与数据发布的干预。[[Argument_Bangs_2022_PerspectivesOnResearch|(Bangs et al., 2022, p. 206)]]
@@ -118,7 +121,7 @@ updated: 2026-11-14
 
 > [!dev-timeline] 组织发展历程
 > - **2002–2008 — 创设奠基与因果[[Evidence Standards\|证据标准]]确立** 成立初期确立以[[Internal Validity\|内部效度]]为基石的研究评价体系，创设[[What Works Clearinghouse\|有效干预清算中心]]（WWC），将[[Randomised Controlled Trials\|随机对照试验]]（RCT）确立为因果干预评估的黄金标准。2007 年，旗下 [[National Center for Education Evaluation and Regional Assistance\|NCEE]] 资助实施了全美首批跨校大规模阅读与数学教育软件随机对照试验（Dynarski et al., 2007），首次以国家级严谨实验确证了干预成效的高度情境敏感性与组织[[Heterogeneity\|异质性]]。[[Argument_Serpell_2020_EducPsychol\|(Serpell, 2020, p. 42)]]
-> - **2008–2015 — 投资创新计划（i3）与分级证据资助模型成型** 依托《美国复苏与再投资法案》，IES 与联邦教育部推行投资创新计划（[[Investing in Innovation Program\|Investing in Innovation]], i3），开创性地将竞争性资助与前期实证证据等级（起步级、验证级、规模化级）深度绑定，资助了全美上百项大规模整校改革与课程整群 RCT 评估。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, pp. 22–24)]]
+> - **2008–2015 — 投资创新计划（i3）与分级证据资助模型成型** 依托《美国复苏与再投资法案》，IES 与联邦教育部推行投资创新计划（[[Investing in Innovation Program\|Investing in Innovation]], i3），开创性地将竞争性资助与前期实证证据等级（起步级、验证级、[[Scaling Up|规模化]]级）深度绑定，资助了全美上百项大规模整校改革与课程整群 RCT 评估。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, pp. 22–24)]]
 > - **2015–2018 — [[Every Student Succeeds Act\|ESSA]] 四级法定标准与重大后端因果评估** 《每个学生成功法案》（ESSA 2015）将 IES/WWC 四级证据标准正式上升为国家法定采购门槛；同时，IES 资助了佛罗里达 [[Using Data Intervention\|Using Data]] 数据使用干预等重大试验，推动学界反思纯认知培训与真实学业增益脱节的转化瓶颈。[[Argument_Gorard_2020_ROE\|(Gorard et al., 2020, pp. 571, 592)]]
 > - **2018–至今 — SEER 循证卓越标准与全域数据治理转型** 在院长[[Mark Schneider\|马克·施奈德]]（Mark Schneider）领导下启动 SEER 卓越标准改革，从单纯强调因果内部效度转向九维治理生态；2019 年随《[[Foundations for Evidence-Based Policymaking Act of 2018\|2018年循证决策基础法案]]》（FEBPA）生效，IES 受托牵头编制联邦教育部跨部门系统化“学习议程”（Learning Agendas）与年度评价计划，协同设立评价官与首席数据官，推动国家教育实证体系由孤立实验项目向开放微观行政数据治理纵深演进。[[Argument_Bangs_2022_PerspectivesOnResearch\|(Bangs et al., 2022, pp. 206–209)]]
 
@@ -262,7 +265,7 @@ updated: 2026-11-14
 > |:---|:---|:---|
 > | [[Common Core State Standards]] | 政策事实 | IES 创始院长怀特赫斯特就标准与 NAEP 成绩零相关提出批评，成为 CCSS 采纳后学术争议的关键焦点。[[Argument_McDonnell_2013_AmJE\|(McDonnell & Weatherford, 2013, pp. 21–22)]] |
 > | [[What Works Clearinghouse]] | Fact (Organization) | IES 下辖的核心[[Educational Evidence Clearinghouses\|证据清算中心]]，负责因果实证审查与实践指南发布。 |
-> | [[Best Evidence Encyclopedia]] | Fact (Organization) | IES 长期资助的大学学术型专精清算中心（JHU CRRE 创设）。 |
+> | [[Best Evidence Encyclopedia]] | Fact (Organization) | IES 长期资助的大学学术型专精清算中心（JHU [[Center for Research and Reform in Education\|CRRE]] 创设）。 |
 > | [[Evidence for ESSA]] | Fact (Program) | 依托 IES 资助学术成果孵化、对齐 [[Every Student Succeeds Act\|ESSA]] 法定标准的敏捷循证决策平台。 |
 > | [[Evidence Standards]] | Concept | IES 与 SEER 框架倡导的核心[[Causality\|因果推断]]与循证评价准则。 |
 > | [[Using Data Intervention]] | Fact (Program) | IES 资助的 4 级最高因果等级证据利用试验，揭示教师培训与学业增益的解耦。 |

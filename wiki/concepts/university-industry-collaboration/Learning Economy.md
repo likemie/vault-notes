@@ -10,7 +10,7 @@ aliases:
 summary: "涵盖微观制造经验积累与宏观创新系统演进的双重经济分析范式。微观上指累计产量翻番带来单位生产成本下降20%–30%的动态学习效应；宏观上指在全球化与技术快速变迁中，竞争力取决于动态学习与知识吸收能力而非静态要素存量；在新增长理论与经合组织政策框架中，更指财富创造取决于沟通性互动学习与全生命周期技能更新，驱动经济体向终身学习形态转型。"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 35
+related_count: 36
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Intellectual Capital]]"
   - "[[Absorptive Capacity]]"
   - "[[Lifelong Learning]]"
+  - "[[Scaling Up]]"
   - "[[Variable]]"
   - "[[Document]]"
   - "[[Creativity]]"
@@ -65,7 +66,7 @@ related_facts:
 confidence: high
 status: active
 created: 2026-06-09
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
@@ -96,7 +97,7 @@ updated: 2026-12-07
 > [!boundary]- 概念边界
 > - **不等于 静态规模经济（Economies of Scale）** 静态规模经济取决于企业在特定时间节点建立的工厂产能与瞬时生产规模，表现为单批次固定资产折旧分摊；而学习经济取决于自开工以来的**历史累计总产量**，体现为技术人员试错经验累积、生产良率提升与工艺改进。
 > - **不等于 静态知识经济（Knowledge-Based Economy）** 知识经济聚焦知识作为一种生产要素的静态资产价值与专利存量；学习经济聚焦知识流动、吸收、重组与陈旧惯例遗忘的动态过程。
-> - **不等于 纯科学实验室研发（Pure R&D）** 研发侧重于前沿原理的发现与原理样机开发；微观学习经济必须在真实规模化生产车间中通过反复制造才能释放。
+> - **不等于 纯科学实验室研发（Pure R&D）** 研发侧重于前沿原理的发现与原理样机开发；微观学习经济必须在真实[[Scaling Up|规模化]]生产车间中通过反复制造才能释放。
 
 ---
 

@@ -9,10 +9,10 @@ aliases:
 summary: "源自福柯后结构主义谱系学与批判政策分析的核心认识论概念。主张政策通过话语与实践主动生产、界定并框定“问题何以成为问题”的治理技术；通过解构政策文本中隐含的问题表征及其底层预设、历史渊源与政策沉默，揭示统治知识与主体化效应的生成机制。"
 type: concept
 domain: "sociology-of-education"
-related_count: 29
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 31
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - concept
   - subject/sociology-of-education
@@ -30,9 +30,11 @@ related_concepts:
   - "[[Ontology]]"
   - "[[Epistemic Stances]]"
   - "[[Positivism]]"
+  - "[[Student Attitude]]"
   - "[[Paradigm]]"
   - "[[Commensuration]]"
   - "[[Document]]"
+  - "[[Scaling Up]]"
   - "[[Quasi-market]]"
   - "[[Heterogeneity]]"
   - "[[Neoliberalism]]"
@@ -58,7 +60,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-11-09
-updated: 2026-11-19
+updated: 2026-12-08
 ---
 
 ---
@@ -87,7 +89,7 @@ updated: 2026-11-19
 > |:---|:---|:---|:---|
 > | **[[Epistemic Stances\|认识论立场]]** | 后结构主义批判建构论 | 经验[[Positivism\|实证主义]]与功能主义 | 自由主义政治学与多元精英论 |
 > | **核心研究对象** | 政策如何建构问题表征及其深层权力效果 | 识别隐藏在现实系统中的客观瓶颈与矛盾 | 议题在政治决策漏斗中的排队与注意力分配 |
-> | **对待政策方案态度** | 视方案为反向推导问题表征与治理理性的密码 | 视方案为消除客观问题的中立技术工具 | 视方案为不同利益集团妥协博弈的政策产物 |
+> | **对待政策方案[[Student Attitude\|态度]]** | 视方案为反向推导问题表征与治理理性的密码 | 视方案为消除客观问题的中立技术工具 | 视方案为不同利益集团妥协博弈的政策产物 |
 > | **对权力的理解** | 弥散性毛细血管权力，塑造主体性与合法性知识 | 外在于认知过程的中立行政管理权 | 显性的制度决策权、否决权与游说资源 |
 
 ---
@@ -116,7 +118,7 @@ updated: 2026-11-19
 > > **[[Knowledge Building Theory|知识建构]]与反向解构路径** 政府与公共机构通过政策主动管治（govern）人口；现代管治依托不断生产“什么是社会问题”的官方表征得以推行。通过对政策建议进行反向考古，研究者能够准确还原出政策制定者在无意识或策略性层面所认同的治理理性；问题化因此构成了透视现代权力运作最敏感的分析切口。
 > 
 > > [!claim] [[Argument_Kuortti_2025_JEdPolicy|Kuortti (2025)]]
-> > **教育出口政策中的六重问题表征网络** 芬兰教育出口政策[[Document|文献]]系统展示了问题化的运作逻辑：政策通过制造“质量与财政赤字”、“无法满足外部商业需求”、“缺乏标准化可规模化产品”、“现行法律构成绊脚石”、“教职人员商业技能匮乏”以及“国内公立生态封闭”六大子问题表征，合谋将追求平等公平的公立教育系统，重构为必须接受商业化改造与[[Quasi-market|准市场]]重组的客体。[[Argument_Kuortti_2025_JEdPolicy|(Kuortti, 2025, pp. 385–386, 391–393)]]
+> > **教育出口政策中的六重问题表征网络** 芬兰教育出口政策[[Document|文献]]系统展示了问题化的运作逻辑：政策通过制造“质量与财政赤字”、“无法满足外部商业需求”、“缺乏标准化可[[Scaling Up|规模化]]产品”、“现行法律构成绊脚石”、“教职人员商业技能匮乏”以及“国内公立生态封闭”六大子问题表征，合谋将追求平等公平的公立教育系统，重构为必须接受商业化改造与[[Quasi-market|准市场]]重组的客体。[[Argument_Kuortti_2025_JEdPolicy|(Kuortti, 2025, pp. 385–386, 391–393)]]
 
 ---
 

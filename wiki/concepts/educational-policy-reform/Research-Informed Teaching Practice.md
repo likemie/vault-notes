@@ -7,7 +7,7 @@ aliases:
 summary: "以学术研究成果为依据组织课堂教学决策的专业取向，强调外部实证文献对教学与领导力的启发与应对能力提升，是证据知情实践（EIP）的关键拼图之一；在现实中常与基于数据的决策（DBDM）割裂，亟需依托教师研究素养与学校探究循环实现双轮整合。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 56
+related_count: 58
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -34,11 +34,13 @@ related_concepts:
   - "[[Practice-Based Evidence]]"
   - "[[School Enquiry Cycle]]"
   - "[[Third Voice]]"
+  - "[[Scaling Up]]"
   - "[[Research Translation]]"
   - "[[Reflexivity]]"
   - "[[Epistemology]]"
   - "[[Knowledge Mobilisation]]"
   - "[[Phronesis]]"
+  - "[[Evidence-Based Teaching]]"
   - "[[Professional Learning Community]]"
   - "[[Research Utilization]]"
   - "[[Evidence-Based Education]]"
@@ -82,7 +84,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-08-26
-updated: 2026-11-11
+updated: 2026-12-08
 ---
 
 ---
@@ -128,7 +130,7 @@ updated: 2026-11-11
 > - **审议协商中的[[Third Voice|三种声音]]对话（Three Voices in Teacher Deliberation）** 承认教师个人经验信念（第一声音）、同行学校文化（第二声音）与外来学术研究（第三声音）在课堂决策中的多维碰撞与深度对话（Cain, 2015; [[Argument_Torres_2022_KMModels\|Torres, 2022b, pp. 47–49]]）。
 
 > [!exegesis]- 实践理解与应用示例
-> 1. **英格兰研究学习共同体（RLC）干预模型（Brown et al.）** 伦敦大学学院教育学院 [[Chris Brown]] 在英格兰 43 所小学实施了 RLC 干预。每学年开展四次跨校工作坊，由大学研究者提供转译的研究成果总结、评估工具与研讨协议，支持教师团队经历“研读实证研究→结合本校经验深化理解→共同开发教学干预方案→班级试点→全校规模化推广”的完整过程。实证调查表明，RLC 显著提升了教师将研究与实践相融合的能力，促进了教学策略革新；但同时也警示若缺乏前置校本数据诊断，学校易根据流行风向盲目选择热门话题，陷入方案科学却不对症的困境。[[Argument_Brown_2017_EducRes\|(Brown et al., 2017, pp. 161–162)]]
+> 1. **英格兰研究学习共同体（RLC）干预模型（Brown et al.）** 伦敦大学学院教育学院 [[Chris Brown]] 在英格兰 43 所小学实施了 RLC 干预。每学年开展四次跨校工作坊，由大学研究者提供转译的研究成果总结、评估工具与研讨协议，支持教师团队经历“研读实证研究→结合本校经验深化理解→共同开发教学干预方案→班级试点→全校[[Scaling Up|规模化推广]]”的完整过程。实证调查表明，RLC 显著提升了教师将研究与实践相融合的能力，促进了教学策略革新；但同时也警示若缺乏前置校本数据诊断，学校易根据流行风向盲目选择热门话题，陷入方案科学却不对症的困境。[[Argument_Brown_2017_EducRes\|(Brown et al., 2017, pp. 161–162)]]
 > 2. **安大略小学教师同行网络与实践证据偏好（Cooper et al.）** Cooper et al. 对加拿大安大略省小学教师联合会（[[Elementary Teachers' Federation of Ontario\|ETFO]]）的大规模调查发现，在课堂评估这一高度依赖实践经验的领域，教师搜寻[[Effective Teaching\|有效教学]]信息时绝大多数依赖同行人际交流，对实践本位证据的信任度远超大学发表的原始学术期刊。该案例说明推进 RITP 不能走单向推送路线，而必须借助教师专业网络与中介机构的力量，将学术[[Research Translation\|研究转译]]为接地气的实践语言。[[Argument_Nelson_2017_EducRes\|(Nelson & Campbell, 2017, p. 130)]]
 > 3. **[[Reflexivity\|反思性]]审议中的三种声音与五类能动反应（Cain, 2015; [[Argument_Torres_2022_KMModels\|Torres, 2022b]]）** 教师在审视外部研究时是通过反思性审议平衡自身个人信念（第一声音）、同行学校文化（第二声音）与学术文献主张（第三声音），形成直接忽略、证实既有经验、策略性利用、概念性启发与批判性拒绝等多元反应模式，有别于机械照搬。[[Argument_Torres_2022_KMModels\|(Torres, 2022b, pp. 47–49)]]
 
@@ -186,7 +188,7 @@ updated: 2026-11-11
 > [!contrast-table] 所有命题归纳
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
-> | **认识论界定命题** | 确立研究证据作为证据知情拼图的关键碎片地位，划定其与 EIP 的本质区别 | 教师教研培训、循证教学设计、反对脚本化与教条化教学 | Jonathan Sharples (2013); [[Julie Nelson]] 等 |
+> | **认识论界定命题** | 确立研究证据作为证据知情拼图的关键碎片地位，划定其与 EIP 的本质区别 | 教师教研培训、[[Evidence-Based Teaching\|循证教学]]设计、反对脚本化与教条化教学 | Jonathan Sharples (2013); [[Julie Nelson]] 等 |
 > | **系统整合命题** | 揭示 RITP 与 DBDM 的结构性割裂，倡导依托学校[[Inquiry Cycle\|探究循环]]实现双轮嵌合 | 校本教研改革、学校持续改进计划、跨校协作网络 | [[Argument_Brown_2017_EducRes\|Brown et al. (2017)]]; [[Carol Campbell]] 等 |
 > | **社会动员与素养命题** | 阐明同行中介网络对证据流动的决定性作用，强调教师分析立场与研究素养建设 | 流行教育创新甄别、全系统知识动员、[[Professional Learning Community\|专业学习共同体]]建设 | Cooper et al. (2017); Carrier (2017); Campbell et al. (2017) |
 > | **微观认知能动命题** | 阐明三种声音碰撞与五类能动反应模式，揭示教师作为反思审议主体的微观采纳机制 | 教师专业发展设计、研究文本转译、校本教研反思研讨 | Tim Cain (2015); [[Argument_Torres_2022_KMModels\|Torres (2022b)]] |

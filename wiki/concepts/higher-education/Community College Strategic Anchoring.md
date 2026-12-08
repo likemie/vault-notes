@@ -10,7 +10,7 @@ aliases:
 summary: "指将覆盖大众的高等教育与社区学院网络深度嵌入区域重大先进制造产业集聚区，通过设备共建、定制实训与学分互认构筑国家战略技能基底的发展模式。"
 type: concept
 domain: "higher-education"
-related_count: 10
+related_count: 13
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -23,6 +23,8 @@ related_concepts:
   - "[[Industrial Commons]]"
   - "[[University-Industry Collaboration]]"
   - "[[Research Universities]]"
+  - "[[Curriculum Alignment]]"
+  - "[[Scaling Up]]"
   - "[[General Education]]"
   - "[[Innovation Ecosystem]]"
   - "[[Variable]]"
@@ -30,7 +32,8 @@ related_theories: []
 related_methods:
   - "[[Effect Size]]"
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Charles Taylor]]"
 related_facts:
   - "[[Workforce Pell Grants 2025]]"
   - "[[CHIPS and Science Act]]"
@@ -39,7 +42,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-10-07
-updated: 2026-11-03
+updated: 2026-12-08
 ---
 
 ---
@@ -90,10 +93,10 @@ updated: 2026-11-03
 ---
 
 > [!concept-proposition] 命题一｜大众化社区学院与战略产业集聚区的深度嵌合是维系国家[[Industrial Commons|产业公地]]的关键劳动力支柱
-> **区域高教与[[Industrial Commons|产业公地]]培育** 探讨地方高教网络如何通过空间集聚与课程对齐，将分散的劳动力人口转化为尖端制造产业所依赖的熟练技师网络。
+> **区域高教与[[Industrial Commons|产业公地]]培育** 探讨地方高教网络如何通过空间集聚与[[Curriculum Alignment|课程对齐]]，将分散的劳动力人口转化为尖端制造产业所依赖的熟练技师网络。
 
 > [!claim] [[Argument_Kratsios_2026_OSTP|Kratsios (2026)]]
-> **大众高教与产业公地共生** 先进制造业的本土回流不仅需要研发顶层设计，更取决于能否在制造集聚区内迅速形成高密度的熟练工程技术工人网络。通过政策引导将社区学院与重大产业项目空间锚定，依托真实设备与定制课程实现即时规模化技能供给，是保障数十亿美元半导体与先进制造投资顺利实现产能爬坡并形成持久工程文化的根本制度支柱。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 53–55)]]
+> **大众高教与产业公地共生** 先进制造业的本土回流不仅需要研发顶层设计，更取决于能否在制造集聚区内迅速形成高密度的熟练工程技术工人网络。通过政策引导将社区学院与重大产业项目空间锚定，依托真实设备与定制课程实现即时[[Scaling Up|规模化]]技能供给，是保障数十亿美元半导体与先进制造投资顺利实现产能爬坡并形成持久工程文化的根本制度支柱。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 53–55)]]
 
 ---
 
@@ -118,7 +121,7 @@ updated: 2026-11-03
 >
 > | 研究 | 样本与情境 | 研究设计 | [[Variable\|变量]]或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
 > |---|---|---|---|---|---|---|
-> | [[Argument_Kratsios_2026_OSTP\|Kratsios (2026)]] | 全美本科生群体与地方高等教育体系（2025–2026） | 宏观政策与案例评估 | 社区学院占全美本科生比例、产业投资与高校联盟规模 | 社区学院覆盖全美 40% 本科生；俄亥俄统筹 23 所社区学院开发芯片技术员课程；得克萨斯泰勒依托产教合作吸引近 50 亿美元投资 | — | 说明社区学院在国家劳动力存量中的巨大规模，以及区域锚定模式在吸引巨额产业投资中的关键支撑作用 |
+> | [[Argument_Kratsios_2026_OSTP\|Kratsios (2026)]] | 全美本科生群体与地方高等教育体系（2025–2026） | 宏观政策与案例评估 | 社区学院占全美本科生比例、产业投资与高校联盟规模 | 社区学院覆盖全美 40% 本科生；俄亥俄统筹 23 所社区学院开发芯片技术员课程；得克萨斯[[Charles Taylor\|泰勒]]依托产教合作吸引近 50 亿美元投资 | — | 说明社区学院在国家劳动力存量中的巨大规模，以及区域锚定模式在吸引巨额产业投资中的关键支撑作用 |
 
 ---
 

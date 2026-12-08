@@ -11,10 +11,10 @@ aliases:
 summary: "资助方或放贷方在提供公共资金、优惠贷款或产业补贴时，依法或依契约向受助方施加的前置准入门槛、合规义务与制度重构约束。在超国家开发治理中，表现为主权借贷捆绑的宏观紧缩与体制改革条款（如世行与IMF的结构调整条件），其实际成效取决于借款国本土政治意愿而非外源性强制（Castro, 2009）；在现代国家产业战略中，表现为主权政府向受补贴私营企业绑定的公共价值护栏（劳工技能、托儿保障、禁止股票回购、超额利润分享与国家安全限制），旨在防范资本寻租并重塑公私社会契约（Reynolds, 2024）。"
 type: concept
 domain: "science-policy"
-related_count: 52
-related_level: 5
-related_stars: "💎⭐⭐"
-related_color: "#fecdd3"
+related_count: 60
+related_level: 6
+related_stars: "💎💎"
+related_color: "#ddd6fe"
 tags:
   - concept/science-policy
   - industrial-policy
@@ -33,21 +33,27 @@ related_concepts:
   - "[[Washington Consensus]]"
   - "[[Modern Industrial Policy]]"
   - "[[Geopolitics]]"
+  - "[[Inclusive Education]]"
   - "[[Assemblage]]"
   - "[[Precompetitive Research]]"
   - "[[Neoliberalism]]"
   - "[[Public-Private Partnership]]"
+  - "[[De-risking]]"
   - "[[Alienation]]"
   - "[[Orchestrator State]]"
   - "[[Innovation Hub]]"
   - "[[Strategic Autonomy]]"
   - "[[Multilateral Development Bank]]"
+  - "[[South-South Cooperation]]"
+  - "[[Discourse]]"
   - "[[Pilot Scale Platform]]"
   - "[[Liberalization]]"
+  - "[[Turnkey Project]]"
   - "[[Operationalization]]"
   - "[[Competitiveness]]"
   - "[[Embedded Autonomy]]"
-  - "[[South-South Cooperation]]"
+  - "[[Scaling Up]]"
+  - "[[Social Economy]]"
 related_theories:
   - "[[World-Systems Theory]]"
 related_methods:
@@ -55,6 +61,7 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[Claudio de Moura Castro]]"
+  - "[[Mark Bray]]"
   - "[[Mariana Mazzucato]]"
   - "[[Alexandre de Rhodes]]"
 related_facts:
@@ -74,6 +81,7 @@ related_facts:
   - "[[Infrastructure Investment and Jobs Act]]"
   - "[[International Reading Association]]"
   - "[[Inter-American Development Bank]]"
+  - "[[Confucius Institute]]"
   - "[[Inflation Reduction Act]]"
   - "[[National Semiconductor Technology Center]]"
 related_arguments:
@@ -86,7 +94,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-06
-updated: 2026-12-01
+updated: 2026-12-08
 ---
 
 ---
@@ -151,7 +159,7 @@ updated: 2026-12-01
 ---
 
 > [!feature] [[Modern Industrial Policy|现代产业政策]]附加条件的核心构件分类学
-> - **劳动力与社会包容附加条件（Workforce & Social Inclusion）** 强制要求受资助企业提交[[Workforce Development|劳动力发展计划]]，与工会[[Apprenticeship|注册学徒制]]及社区学院合作，并为一线工人与建筑工人提供可负担托儿保障（CHIPS 要求 >1.5 亿美元项目）。[[Argument_Reynolds_2024_JICT|(Reynolds, 2024, pp. 9–10)]]
+> - **劳动力与社会包容附加条件（Workforce & Social [[Inclusive Education|Inclusion]]）** 强制要求受资助企业提交[[Workforce Development|劳动力发展计划]]，与工会[[Apprenticeship|注册学徒制]]及社区学院合作，并为一线工人与建筑工人提供可负担托儿保障（CHIPS 要求 >1.5 亿美元项目）。[[Argument_Reynolds_2024_JICT|(Reynolds, 2024, pp. 9–10)]]
 > - **资本纪律与公共收益分享机制（Capital Discipline & Profit-Sharing）** 明确禁止受资助企业动用补贴资金回购本公司股票，并对超出商业预期的超额利润设置公共返还机制，实现公共与私人部门的风险收益对等。[[Argument_Reynolds_2024_JICT|(Reynolds, 2024, pp. 8–9)]]
 > - **国家安全与地缘护栏条款（National Security Guardrails）** 设立 10 年期具有法律约束力的“护栏条款”，严禁受资助芯片制造企业在特定受关切国家扩大先进制程产能超过 5%，防范技术外溢与地缘反噬。[[Argument_Reynolds_2024_JICT|(Reynolds, 2024, p. 8)]]
 > - **需求拉动与本土采购含量要求（Domestic Content & Demand Pull）** 通过立法（如《[[Build America, Buy America Act|以美国制造为荣法案]]》BABA）硬性要求联邦资助项目使用本土钢铁与建材，或将最高清洁税收抵免与本土[[Assemblage|组装]]配额绑定。[[Argument_Reynolds_2024_JICT|(Reynolds, 2024, pp. 12–14)]]
@@ -189,7 +197,7 @@ updated: 2026-12-01
 > **政府与市场关系重塑与[[Public Value|公共价值]]** 探讨[[Modern Industrial Policy|现代产业政策]]为何必须打破传统[[Neoliberalism|新自由主义]]对企业的无条件救济，以附加条件构建平等的[[Public-Private Partnership|公私伙伴关系]]。
 
 > [!claim] [[Argument_Reynolds_2024_JICT|Reynolds (2024)]] & Mazzucato (2022)
-> **公私社会契约的重塑** 产业政策是国家引导经济实现结构性转型的[[Strategic Compact|战略契约]]，有别于单纯向私营企业发放补助金。通过将公共资金与明确的社会及经济附加条件相挂钩，政府不再充当被动的去风险者，是作为公共价值的共同塑造者；附加条件确保了私营企业在享受巨额公共支持的同时，必须在技能培养、职工福利和产业生态建设上承担对等的公共责任。[[Argument_Reynolds_2024_JICT|(Reynolds, 2024, pp. 4–6)]]
+> **公私社会契约的重塑** 产业政策是国家引导经济实现结构性转型的[[Strategic Compact|战略契约]]，有别于单纯向私营企业发放补助金。通过将公共资金与明确的社会及经济附加条件相挂钩，政府不再充当被动的[[De-risking|去风险]]者，是作为公共价值的共同塑造者；附加条件确保了私营企业在享受巨额公共支持的同时，必须在技能培养、职工福利和产业生态建设上承担对等的公共责任。[[Argument_Reynolds_2024_JICT|(Reynolds, 2024, pp. 4–6)]]
 
 ---
 
@@ -233,7 +241,7 @@ updated: 2026-12-01
 
 ---
 
-> [!concept-proposition] 命题七｜南南合作“不附加政治条件”话语重构了受援国主权合作规范但滋生微观项目运维真空
+> [!concept-proposition] 命题七｜[[South-South Cooperation|南南合作]]“不附加政治条件”[[Discourse|话语]]重构了受援国主权合作规范但滋生微观项目运维真空
 > **无附加条件发展合作与治理悖论** 探讨免除政策附加条件如何降低受援国的制度交易成本，以及在缺乏治理护栏与后续配套机制下带来的执行风险。
 >
 > [!claim] [[Argument_Nordtveit_2011_IJED|Nordtveit (2011)]]
@@ -255,8 +263,8 @@ updated: 2026-12-01
 ---
 
 > [!dev-timeline] 概念演变
-> - **20 世纪下半叶 — 传统宏观结构调整与主权借贷附加条件** 伴随布雷顿森林体系的演变，[[International Monetary Fund|国际货币基金组织]]（IMF）与[[World Bank|世界银行]]将政策附加条件系统应用于发展中国家的主权纾困与结构调整贷款中，要求借款国必须严格实行财政紧缩、削减教育等公共支出、推行贸易与资本[[Liberalization|自由化]]以及私有化改革，带有强烈的[[Washington Consensus|华盛顿共识]]新自由主义色彩。但外源性强加的条件常因借款国缺乏本土意愿而陷入执行停摆。[[Argument_Castro_2009_MultilateralBanks|(Castro, 2009, pp. 465–466)]]; [[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, pp. 104–106)]]
-> - **2011 年 — 南南合作“不附加政治条件”话语与交钥匙治理** [[Argument_Nordtveit_2011_IJED|Nordtveit (2011)]] 考察中国对非教育援助，剖析“不附加任何政治条件”话语如何作为对西方干预性附加条件的替代范式，并实证揭示交钥匙工程缺乏后续运维约束所引发的制度性困境。
+> - **20 世纪下半叶 — 传统宏观结构调整与主权借贷附加条件** 伴随[[Mark Bray|布雷]]顿森林体系的演变，[[International Monetary Fund|国际货币基金组织]]（IMF）与[[World Bank|世界银行]]将政策附加条件系统应用于发展中国家的主权纾困与结构调整贷款中，要求借款国必须严格实行财政紧缩、削减教育等公共支出、推行贸易与资本[[Liberalization|自由化]]以及私有化改革，带有强烈的[[Washington Consensus|华盛顿共识]]新自由主义色彩。但外源性强加的条件常因借款国缺乏本土意愿而陷入执行停摆。[[Argument_Castro_2009_MultilateralBanks|(Castro, 2009, pp. 465–466)]]; [[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, pp. 104–106)]]
+> - **2011 年 — 南南合作“不附加政治条件”话语与交钥匙治理** [[Argument_Nordtveit_2011_IJED|Nordtveit (2011)]] 考察中国对非教育援助，剖析“不附加任何政治条件”话语如何作为对西方干预性附加条件的替代范式，并实证揭示[[Turnkey Project|交钥匙工程]]缺乏后续运维约束所引发的制度性困境。
 > - **2010 年代 — 使命导向创新与[[Public Value|公共价值]]重塑** [[Mariana Mazzucato|玛丽安娜·马祖卡托]]（Mazzucato, 2022）与丹尼·[[Alexandre de Rhodes|罗德]]里克（Rodrik, 2023）系统构建[[Modern Industrial Policy|现代产业政策]]附加条件分类学，主张通过条件设定将创新转化为包容、绿色与公共利益。
 > - **2021–2024 年 — 美国现代产业战略的法典化与[[Operationalization|操作化]]** 拜登政府在 [[Infrastructure Investment and Jobs Act|IIJA]]（[[Build America, Buy America Act|BABA]] 条款）、CHIPS（劳工/托儿/利润分享/地缘护栏）及 [[International Reading Association|IRA]]（[[Apprenticeship|学徒制]]与现行工资抵免）中全面落地附加条件机制，并将其延伸至 [[National Science and Technology Council|NSTC]] 研发联合体开放准入与非排他 IP 规范，使其成为 21 世纪国家产业战略治理的标准配置。[[Argument_Reynolds_2024_JICT|(Reynolds, 2024, pp. 4–6, 8–14)]]; [[Argument_NIST_2023_NSTC|(NIST, 2023, pp. 2–5, 10–11)]]
 
@@ -301,10 +309,10 @@ updated: 2026-12-01
 > | 立法支柱与政策载体 | 核心资金/工具规模 | 主要附加条件与护栏条款类型 | 具体执行要求与机制 | 政策效应与面临挑战 | 来源 |
 > |:---|:---|:---|:---|:---|:---|
 > | [[Multilateral Development Bank\|多边开发银行]]主权教育贷款附加条件 | [[World Bank\|世界银行]] / [[Inter-American Development Bank\|美洲开发银行]]教育与社会领域贷款组合 | 财政约束、结构性机构调整、政策改革承诺 | 借款国必须承诺削减财政开支或重组管理体制，否则暂缓或终止贷款拨款 | 缺乏本土改革意愿导致高达 1/3 的项目彻底陷入停摆；但在本土部长主动将其用作外部借口时成效显著 | [[Argument_Castro_2009_MultilateralBanks\|(Castro, 2009, pp. 465–466)]] |
-> | 南南双边教育合作“不附加政治条件”援助 | 奖学金、短训、孔院与援建友好小学组合 | 免除政治与宏观改革附加条件（No political conditionalities） | 承诺不干涉受援国内政，直接以交钥匙形式交付教育硬件工程与人才指标 | 广受受援国官方欢迎并高效交付，但交钥匙移交后缺乏配套运维资金与用工约束，导致学校陷入运转脱节 | [[Argument_Nordtveit_2011_IJED\|(Nordtveit, 2011, pp. 100–105)]] |
+> | 南南双边教育合作“不附加政治条件”援助 | 奖学金、短训、[[Confucius Institute\|孔院]]与援建友好小学组合 | 免除政治与宏观改革附加条件（No political conditionalities） | 承诺不干涉受援国内政，直接以交钥匙形式交付教育硬件工程与人才指标 | 广受受援国官方欢迎并高效交付，但交钥匙移交后缺乏配套运维资金与用工约束，导致学校陷入运转脱节 | [[Argument_Nordtveit_2011_IJED\|(Nordtveit, 2011, pp. 100–105)]] |
 > | 《[[CHIPS and Science Act\|芯片与科学法案]]》（CHIPS Act 制造补贴） | 390 亿美元制造补贴 | 劳动力培育、资本纪律、利润分享、地缘护栏 | 申请 >1.5 亿美元项目需提供托儿计划与[[Apprenticeship\|注册学徒制]]；10 年内禁止关切国先进制程扩产 >5%；禁止回购股票 | 成功拉动全球巨头在美投资超 2000 亿美元，但早期面临代工厂文化与合规磨合 | [[Argument_Reynolds_2024_JICT\|(Reynolds, 2024, pp. 8–10)]] |
 > | 《[[CHIPS and Science Act\|CHIPS]] 研发与 NSTC 联合体》 (2023) | 110 亿美元研发基金 | 开放准入、知识产权非排他许可、多元造血自负盈亏 | 设立中立非营利运营实体（[[Natcast]]）；强制面向全美高校与初创企业开放 300mm 基线中试线与 DEG；基线成果实行非独占许可 | 确立国家级研发中试公共品防范寡头垄断与维持长期活力的治理框架 | [[Argument_NIST_2023_NSTC\|(NIST, 2023, pp. 2–5, 10–11)]] |
-> | 《[[Inflation Reduction Act\|通胀削减法案]]》（IRA） | 3690 亿美元清洁能源与气候转型税收激励 | 现行工资（Prevailing Wage）、注册学徒工时 | 清洁能源项目满足法定现行工资及注册学徒工时比例，可获得基准税率 5 倍（最高 30%）的投资/生产税收抵免 | 极大调动私营清洁能源投资，同时推动工会高薪与注册学徒培训规模化增长 | [[Argument_Reynolds_2024_JICT\|(Reynolds, 2024, pp. 9, 13)]] |
+> | 《[[Inflation Reduction Act\|通胀削减法案]]》（IRA） | 3690 亿美元清洁能源与气候转型税收激励 | 现行工资（Prevailing Wage）、注册学徒工时 | 清洁能源项目满足法定现行工资及注册学徒工时比例，可获得基准税率 5 倍（最高 30%）的投资/生产税收抵免 | 极大调动私营清洁能源投资，同时推动工会高薪与注册学徒培训[[Scaling Up\|规模化]]增长 | [[Argument_Reynolds_2024_JICT\|(Reynolds, 2024, pp. 9, 13)]] |
 > | 《[[Infrastructure Investment and Jobs Act\|两党基础设施法]]》（IIJA） | 1.2 万亿美元联邦基础设施专项拨款 | 《[[Build America, Buy America Act\|以美国制造为荣法案]]》（BABA） | 所有联邦资助项目使用的钢铁、制造品与建材必须 100% 在本土生产；推行分阶段豁免过渡期 | 创造数百亿美元本土采购内生需求，需妥善处理特定高端部件短期供给瓶颈 | [[Argument_Reynolds_2024_JICT\|(Reynolds, 2024, pp. 12–14)]] |
 > | 美欧半导体法案附加条件对比 | 美国 CHIPS Act vs. [[EU\|欧盟]] Chips Act | 美方全面硬性绑定（地缘护栏、劳工标准、分红回购禁令、超额利润分成）；欧方去中心化弱约束（[[Important Projects of Common European Interest\|IPCEI]] 利润回缴、危机期应急优先订单） | 揭示美国集中式法定强约束与欧盟去中心化弱约束的制度分水岭，指出多层级治理制约了欧盟附加条件的规制效能 | [[Argument_Bulfone_2024_IAI\|(Bulfone et al., 2024, pp. 14–17)]] |  |
 
@@ -314,7 +322,7 @@ updated: 2026-12-01
 >
 > | 条目 | 类型 | 关系 |
 > |:---|:---|:---|
-> | [[Public Value]] | 概念 | 附加条件是将产业补贴由私人股东利润导向转化为广泛社会经济效益的核心治理机制。 |
+> | [[Public Value]] | 概念 | 附加条件是将产业补贴由私人股东利润导向转化为广泛[[Social Economy\|社会经济]]效益的核心治理机制。 |
 > | [[Modern Industrial Policy]] | 概念 | 21 世纪现代产业政策区别于传统补贴的核心特征在于普遍引入制度化附加条件与护栏。 |
 > | [[Embedded Autonomy]] | 概念 | 专业化执行团队践行嵌入式自主性，是有效推行附加条件谈判、防范企业俘获的制度保障。 |
 > | [[Apprenticeship]] | 概念 | 注册学徒制是现代产业政策附加条件中要求企业承担劳动力技能储备责任的标志性工具。 |

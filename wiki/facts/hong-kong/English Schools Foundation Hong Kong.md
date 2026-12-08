@@ -11,7 +11,7 @@ subtype: organization
 region: hong-kong
 fact_region: "hong-kong"
 fact_kind: "organization"
-fact_related_count: 11
+fact_related_count: 12
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
@@ -27,6 +27,7 @@ related_concepts:
   - "[[International Baccalaureate]]"
   - "[[Champ]]"
   - "[[Fourth Culture]]"
+  - "[[Scaling Up]]"
   - "[[International Schools]]"
   - "[[Educational Expectations]]"
   - "[[Chinese Learner]]"
@@ -43,7 +44,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: '2026-05-16'
-updated: 2026-11-19
+updated: 2026-12-08
 ---
 
 ---
@@ -99,7 +100,7 @@ updated: 2026-11-19
 ---
 
 > [!finding-cards] 关键成效与辐射影响
-> - **突破传统二元划分的“[[Fourth Culture|第四文化]]”空间** 华人学习者的规模化融入，消解了“传统外籍侨生”与“本地公立生”的刻板二分法，促成学生处于兼具本土中国认同与跨国流动特征的“[[Fourth Culture|第四文化]]”认同生态。[[Argument_Slethaug_2010_InternationalEducation|(Slethaug, 2010, p. 4)]]
+> - **突破传统二元划分的“[[Fourth Culture|第四文化]]”空间** 华人学习者的[[Scaling Up|规模化]]融入，消解了“传统外籍侨生”与“本地公立生”的刻板二分法，促成学生处于兼具本土中国认同与跨国流动特征的“[[Fourth Culture|第四文化]]”认同生态。[[Argument_Slethaug_2010_InternationalEducation|(Slethaug, 2010, p. 4)]]
 > - **重塑香港国际化人才培养格局** 为跨国企业派驻人员、内地新移民精英与本地专业人士家庭提供了稳定的高质量英语教育选择，巩固了香港作为跨国商业枢纽的引才吸引力。
 
 ---

@@ -15,7 +15,7 @@ aliases:
 summary: "关于人类能力与智力可塑性的内隐认知信念系统，区分视智力为固定不变的天赋实体观（固定型思维）与视智力为可通过学习、努力与策略持续拓展的增量发展观（成长型思维），深层影响学业动机、面对失败的韧性、同伴文化的评价机制以及大规模现场干预的转化效度"
 type: theory
 theory_field: "learning-science-cognitive-science"
-theory_related_count: 41
+theory_related_count: 45
 theory_related_level: 4
 theory_related_stars: "💎⭐"
 theory_related_color: "#fce7f3"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Learned Helplessness]]"
   - "[[Intercultural Education]]"
   - "[[Evidence-Based Education]]"
+  - "[[Scaling Up]]"
   - "[[Deliberate Practice]]"
   - "[[The Sublime]]"
   - "[[Construct]]"
@@ -42,7 +43,10 @@ related_concepts:
   - "[[Confucian Heritage Cultures]]"
   - "[[Self-Cultivation]]"
   - "[[Academic Achievement]]"
+  - "[[Code-Switching]]"
+  - "[[Student Attitude]]"
   - "[[Business as Usual]]"
+  - "[[Social Economy]]"
   - "[[Epistemic Stances]]"
   - "[[Ontology]]"
   - "[[Epistemology]]"
@@ -77,7 +81,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-05-23
-updated: 2026-11-19
+updated: 2026-12-08
 ---
 
 ---
@@ -86,7 +90,7 @@ updated: 2026-11-19
 > - **解释对象** 学习者对智力与人类能力本质的内隐信念（Implicit Beliefs），及其对成就动机、挫折应对、努力评价、同伴互动与长期学业轨迹的深层调节机制。
 > - **理论问题** 回应为何能力水平相当的学生在面临学术挫折时会表现出截然相反的行为模式（即有的陷入[[Learned Helplessness\|习得性无助]]并迅速放弃，有的则坚持不懈并视失败为掌握契机），以及文化信念与同伴生态如何型构个体对“努力”与“聪明”的社会知觉。
 > - **理论类型** 中层认知心理与动机成就理论、社会文化[[Analytic Framework\|分析框架]]。
-> - **知识位置** 认知心理学、动机心理学与学习科学；代表人物为卡罗尔·德韦克（Carol Dweck），后经文化心理学学者拓展至[[Intercultural Education|跨文化教育]]比较领域，并在当代[[Evidence-Based Education\|循证教育]]试验中成为规模化复制与去魅反思的焦点议题。
+> - **知识位置** 认知心理学、动机心理学与学习科学；代表人物为卡罗尔·德韦克（Carol Dweck），后经文化心理学学者拓展至[[Intercultural Education|跨文化教育]]比较领域，并在当代[[Evidence-Based Education\|循证教育]]试验中成为[[Scaling Up|规模化]]复制与去魅反思的焦点议题。
 
 > [!claim] 核心主张
 > 个体持有的智力内隐信念构成了组织其成就动机与解释学习体验的核心心理架构：持有智力实体观（固定型思维）者将智力视作天赋给予且难以变更的固定实体，倾向于将努力视作能力匮乏的负面表征，面对挑战易诱发防御性放弃与[[Learned Helplessness\|习得性无助]]；持有智力增长观（成长型思维）者视智力为可通过[[Deliberate Practice|刻意练习]]、策略探索与持续投入而不断拓展的发展性属性，视挫折为掌握过程中的信息反馈，表现出更高的韧性与抗逆力。然而，成长型思维在常态教育体系中的规模化落地受制于学校既有教学基线与微观生态，并非能够自动消除处境不利学业鸿沟的独立灵丹妙药。[[Argument_Li_2012_Cambridge\|(Li, 2012, pp. 58–59)]]; [[Argument_Edovald_Nevill_2021_ECNUROE\|(Edovald & Nevill, 2021, pp. 54, 57)]]
@@ -134,9 +138,9 @@ updated: 2026-11-19
 > - **前提一** 在由[[Talent Assumption\|天赋假设]]与[[Zero-Sum Competition\|零和竞争]]支配的西方校园生态中，公开的学业努力被同伴知觉为对不可变更智力秩序的打破，或者对他人自尊构成立即威胁。[[Argument_Li_2012_Cambridge\|(Li, 2012, pp. 94–96)]]
 >   > [!evidence-grid]- 证据
 >   > - **同伴制裁实证** 凭借天赋无需努力取得高分的学生很少遭受惩罚，而刻苦用功试图提升成绩的学生最先沦为同伴嘲讽与语言霸凌的对象，被贬斥为 [[Nerd]]。[[Argument_Li_2012_Cambridge\|(Li, 2012, p. 91)]]
-> - **前提二** 为了防范被同伴孤立并维持社交接纳，学生不得不采取“代码切换”（Code-Switching）的防御策略。
+> - **前提二** 为了防范被同伴孤立并维持社交接纳，学生不得不采取“代码切换”（[[Code-Switching]]）的防御策略。
 >   > [!evidence-grid]- 证据
->   > - **知性-社交撕裂** 学生在校内公开展现漫不经心、对学业嗤之以鼻的态度，将真实的学习努力隐蔽转移至私下家庭空间。[[Argument_Li_2012_Cambridge\|(Li, 2012, p. 98)]]
+>   > - **知性-社交撕裂** 学生在校内公开展现漫不经心、对学业嗤之以鼻的[[Student Attitude|态度]]，将真实的学习努力隐蔽转移至私下家庭空间。[[Argument_Li_2012_Cambridge\|(Li, 2012, p. 98)]]
 > - **推导** 实体信念一旦在班级生态中固化，将直接滋生排斥勤勉的亚文化，导致追求学业进步成为高社交风险行为。
 
 > [!proposition-chain] 核心命题四｜[[Business as Usual\|常态教学]]高基线与实施稀释制约成长型思维干预的大规模现场转化
@@ -172,7 +176,7 @@ updated: 2026-11-19
 
 > [!exegesis]- 教育研究例子
 > - **例一：东亚文化中增长信念对高成就同伴接纳的保护功能（[[Argument_Li_2012_Cambridge\|Li, 2012]]）** 在东亚中学环境中，普遍共享的“智力可通过持续努力提升”信念使得优秀学生的学业成功不会对同伴产生内在存在性威胁；相反，高分学生被视为“付出了超凡辛劳的典范”，从而避免了西方校园中针对用功学生的系统性排挤与语言暴力。
-> - **例二：英格兰“改变思维”大规模试验的现实主义去魅（Foliano et al., 2019; [[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald & Nevill, 2021]]）** 尽管专业培训机构向数百名教师提供了成套将成长型思维融入批改评语与课堂鼓励的手册，但在真实的学校日常中，教师繁重的备课任务与学生长期的社会经济逆境使得这种表层言语鼓励难以穿透至微观认知结构，最终在全国统一考试中呈现出统计学零结果，证明改善思维必须与学科内容深度教学紧密结合。
+> - **例二：英格兰“改变思维”大规模试验的现实主义去魅（Foliano et al., 2019; [[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald & Nevill, 2021]]）** 尽管专业培训机构向数百名教师提供了成套将成长型思维融入批改评语与课堂鼓励的手册，但在真实的学校日常中，教师繁重的备课任务与学生长期的[[Social Economy|社会经济]]逆境使得这种表层言语鼓励难以穿透至微观认知结构，最终在全国统一考试中呈现出统计学零结果，证明改善思维必须与学科内容深度教学紧密结合。
 
 ---
 

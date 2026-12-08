@@ -10,10 +10,10 @@ aliases:
 summary: "以改善学生学业与福祉为共享愿景、依托合作探究与反思性对话深化教学实践并制度化研读转化外部证据的学校协同组织形态。"
 type: concept
 domain: "teacher-education"
-related_count: 57
-related_level: 5
-related_stars: "💎⭐⭐"
-related_color: "#fecdd3"
+related_count: 62
+related_level: 6
+related_stars: "💎💎"
+related_color: "#ddd6fe"
 tags:
   - field/teacher-education
   - field/educational-leadership-administration
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Teacher Professional Agency]]"
   - "[[Alienation]]"
   - "[[Reflexivity]]"
+  - "[[Learning Organization]]"
   - "[[Document]]"
   - "[[Learning Gain]]"
   - "[[Cooperative Learning]]"
@@ -39,6 +40,7 @@ related_concepts:
   - "[[Heterogeneity]]"
   - "[[Research Translation]]"
   - "[[Knowledge Mobilisation]]"
+  - "[[Scaling Up]]"
   - "[[Research Literacy]]"
   - "[[Paradigm]]"
   - "[[Operationalization]]"
@@ -74,19 +76,22 @@ related_methods:
   - "[[In-depth Interview]]"
   - "[[Likert Scale]]"
 related_persons:
+  - "[[Andy Hargreaves]]"
   - "[[John Hattie]]"
   - "[[Mark Rickinson]]"
   - "[[Toby Greany]]"
   - "[[Alan Daly]]"
   - "[[Michael Fullan]]"
+  - "[[Roy Nash]]"
   - "[[Chris Brown]]"
 related_facts:
+  - "[[Schulen im Team]]"
   - "[[Title I of the Elementary and Secondary Education Act]]"
   - "[[Research Learning Communities]]"
 confidence: high
 status: active
 created: 2026-09-14
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 > [!def] Professional Learning Community
@@ -100,7 +105,7 @@ updated: 2026-12-07
 > [!citation-card] Rickinson et al. 论 PLC 专有时间对[[Research Utilization\|研究使用]]的庇护功能
 > 我们拥有围坐在一起探讨问题、解释要义并研读研究要点的专门时间……这让大家有机会在不确定时主动发问……有别于在全校教职工大会上被仓促挤兑过去。[[Argument_Rickinson_2022_UsingResearchWell\|(Rickinson, Walsh, et al., 2022, p. 188)]]
 >
-> *Having designated time to sit together, unpick things, talk about what the research meant ... gave people the opportunity to question if they were unsure ... rather than having it rushed through in a staff meeting.*
+> *Having designated time to [[Schulen im Team|sit]] together, unpick things, talk about what the research meant ... gave people the opportunity to question if they were unsure ... rather than having it rushed through in a staff meeting.*
 
 > [!citation-card] Rickinson et al. 论审慎参与的集体审议与社会化学习实质
 > 审慎参与和实施体现了教育从业者对研究证据的批判性研读、对其内涵与教育意义的共同审议（shared deliberation），以及将证据要素有效整合进日常教学的过程。这种使用是在团队与共同体中依托互信人际关系展开的去私密化社会学习实践，有别于孤立个体的技术性消费。[[Argument_Rickinson_2022_EducRes\|(Rickinson, Cirkony, et al., 2022, pp. 141–143)]]
@@ -110,7 +115,7 @@ updated: 2026-12-07
 > [!boundary]- 概念边界
 > - **不等于 全校教职工行政例会（Staff Meeting）** 行政会议以科层信息通报、规章制度宣讲与事务性布置为核心，缺乏平等的专业反思与证据研判空间；PLC 则是以学生学习证据与教学调适为中心的专业审议。
 > - **不等于 传统的年级组/单科行政教研组** 传统教研组往往侧重统一备课进度与应试练习卷编制；PLC 聚焦于围绕学生真实认知难点开展循证探究、互评课堂教学并追踪持续改善。
-> - **不等于 伪合作或表面合群（Contrived Collegiality）** 安迪·哈格里夫斯（Andy Hargreaves）指出，若 PLC 沦为管理层自上而下强制规训的流水线工具，剥夺[[Teacher Professional Agency\|教师专业能动性]]，便[[Alienation|异化]]为行政问责的监控外衣。
+> - **不等于 伪合作或表面合群（Contrived Collegiality）** [[Andy Hargreaves|安迪·哈格里夫斯]]（Andy Hargreaves）指出，若 PLC 沦为管理层自上而下强制规训的流水线工具，剥夺[[Teacher Professional Agency\|教师专业能动性]]，便[[Alienation|异化]]为行政问责的监控外衣。
 
 ---
 
@@ -164,13 +169,13 @@ updated: 2026-12-07
 > **协同文化与去私有化机制** 探讨教师工作长期存在的“蛋格箱（Egg-crate）”隔离结构，论证 PLC 如何通过共享愿景与反思对话重塑职业生态。
 
 > [!claim] DuFour; Stoll et al.
-> **去私有化机制** 传统学校组织架构往往将教师分割在彼此封闭的独立教室空间中，形成了各自为政的职业孤岛。理查德·杜福尔（Richard DuFour）与路易丝·斯托尔（Louise Stoll）等学者指出，专业学习共同体通过确立以学生实质学习成效为导向的共同承诺，将分散的教学经验转化为集体共享的专业资产；通过定期的公开观摩、[[Reflexivity\|反思性]]对话与共同归因，PLC 促成了教学实践的去私有化（De-privatisation），使学校由松散的个体联合体转型为具有自省与适应能力的学习型组织。
+> **去私有化机制** 传统学校组织架构往往将教师分割在彼此封闭的独立教室空间中，形成了各自为政的职业孤岛。理查德·杜福尔（Richard DuFour）与路易丝·斯托尔（Louise Stoll）等学者指出，专业学习共同体通过确立以学生实质学习成效为导向的共同承诺，将分散的教学经验转化为集体共享的专业资产；通过定期的公开观摩、[[Reflexivity\|反思性]]对话与共同归因，PLC 促成了教学实践的去私有化（De-privatisation），使学校由松散的个体联合体转型为具有自省与适应能力的[[Learning Organization|学习型组织]]。
 
 > [!claim] Timperley, H. & [[John Hattie\|Hattie, J.]]
 > **以学生学习增进为成功条件的实证共同体模型** 海伦·廷珀利（Helen Timperley）与约翰·哈蒂（John Hattie）在综合教师专业发展实证[[Document|文献]]时指出，绝大多数外部培训成效匮乏的症结在于脱离了对学生实际学习结果的考察。真正的专业学习共同体必须确立以学生实质[[Learning Gain\|学习增益]]为硬性成功条件；通过去私密化教学实践与多时点学情数据反馈，制造打破防御性图式的“数据意外（Surprise）”，促使教师从归咎生源缺陷转向反思自身教学策略。[[Argument_Hattie_2005_ACER\|(Hattie, 2005, pp. 16–19)]]
 
 > [!claim] Kremers, T.
-> **合作学习实践驱动全校民主共同体建构** 托马斯·克雷默斯（Thomas Kremers）综合诺姆·格林与凯西·格林（Norm Green & Kathy Green; Green & Green, 2005, p. 27）及布吕宁与绍姆（Brüning & Saum, 2009, pp. 154–165）的学校发展研究指出，超越零散教学技巧的持续性[[Cooperative Learning|合作学习]]伴随教师角色转型、同事[[Teacher Collaboration|教师协作]]强化与教研团队结构发育，为全校组织变革提供持续动力，推进学校演进为民主的专业学习共同体。[[Argument_Kremers_2014_CooperativeLearning|(Kremers, 2014, p. 81)]]
+> **[[Cooperative Learning|合作学习]]实践驱动全校民主共同体建构** 托马斯·克雷默斯（Thomas Kremers）综合诺姆·格林与凯西·格林（Norm Green & Kathy Green; Green & Green, 2005, p. 27）及布吕宁与绍姆（Brüning & Saum, 2009, pp. 154–165）的学校发展研究指出，超越零散教学技巧的持续性[[Cooperative Learning|合作学习]]伴随教师角色转型、同事[[Teacher Collaboration|教师协作]]强化与教研团队结构发育，为全校组织变革提供持续动力，推进学校演进为民主的专业学习共同体。[[Argument_Kremers_2014_CooperativeLearning|(Kremers, 2014, p. 81)]]
 
 ---
 
@@ -201,7 +206,7 @@ updated: 2026-12-07
 > **全员包容性、信任网络与探究质态** 剖析 PLC 在微观学校生态中可能面临的组织病理，揭示全员参与、非正式信任渠道与结构化探究协议的三位一体保障。
 
 > [!claim] Brown, C. & [[Toby Greany\|Greany, T.]]; [[Alan Daly\|Daly, A. J.]]
-> **全员包容性参与与防范任务小组异化** 最有效的[[Knowledge Mobilisation\|知识动员]]发生在 PLC 实现全员包容性参与（fully inclusive）之时；然而[[School Leadership\|学校领导]]者常视全员参与为低效之举，倾向于将 PLC 窄化为少数骨干组成的攻关“任务小组”（task forces），导致研究知识被封锁在少数精英圈层中，无法实现全校规模化渗透。同时，实证[[Network Analysis\|社会网络分析]]表明，教师唯有在信息来自“值得信赖的亲密同行”（trusted peers）时才会真正接纳并转化；因此 PLC 必须作为正式制度桥梁，主动贯通校内非正式人际信任网络。[[Argument_Brown_Greany_2018_LPS\|(Brown & Greany, 2018, pp. 124–125)]]
+> **全员包容性参与与防范任务小组异化** 最有效的[[Knowledge Mobilisation\|知识动员]]发生在 PLC 实现全员包容性参与（fully inclusive）之时；然而[[School Leadership\|学校领导]]者常视全员参与为低效之举，倾向于将 PLC 窄化为少数骨干组成的攻关“任务小组”（task forces），导致研究知识被封锁在少数精英圈层中，无法实现全校[[Scaling Up|规模化]]渗透。同时，实证[[Network Analysis\|社会网络分析]]表明，教师唯有在信息来自“值得信赖的亲密同行”（trusted peers）时才会真正接纳并转化；因此 PLC 必须作为正式制度桥梁，主动贯通校内非正式人际信任网络。[[Argument_Brown_Greany_2018_LPS\|(Brown & Greany, 2018, pp. 124–125)]]
 
 ---
 
@@ -222,7 +227,7 @@ updated: 2026-12-07
 > - **2014 — 德语学校发展视域下的合作学习与同伴教练共建路径** [[Argument_Rolff_2014_SchoolStructure|Rolff (2014, pp. 75–76)]] 结合[[Michael Fullan|富兰]]提出专家同行教练与集体听课建构 PLC 的领导路径；[[Argument_Kremers_2014_CooperativeLearning|Kremers (2014, p. 81)]] 则阐明[[Cooperative Learning|合作学习]]的长期实施如何促进教研协作并构建民主专业学习共同体。
 > - **2018 — 自完善学校系统（[[Self-Improving School System]], SISS）视阈下 PLC 学习环境定位与[[Activity Traps\|活动陷阱]]实证诊断** [[Argument_Brown_Greany_2018_LPS\|Brown and Greany (2018)]] 把 PLC 确立为学校推进[[Evidence-Informed Practice\|证据知情实践]]的关键学习环境支柱，揭示英格兰小学高频非正式研讨（82%）与正式论坛匮乏（61%）、深层假设反思脱节（55%）的反差，提出全员包容性参与及防范“任务小组”异化与[[Activity Traps\|活动陷阱]]的组织防御机制。
 > - **2022 — [[Quality Use of Research Evidence Framework\|QURE]] 框架确立 PLC 作为“审慎参与”共同审议与多层使能交汇中枢** [[Argument_Rickinson_2022_EducRes\|Rickinson, Cirkony, et al. (2022)]] 在《教育研究者》（Educational Researcher）系统阐发高质量研究[[Research Utilization\|证据使用]]框架（[[Quality Use of Research Evidence Framework\|QURE]]），将“审慎参与与实施”界定为发生在团队与 PLC 内的社会化批判审议，论证 PLC 作为个体使能因素（信任、探究心智）与组织使能因素（领导、反思文化、制度化工时）微观交汇中枢的不可替代性（pp. 141–144）。
-> - **2022 — 证据知情视阈下组织使能中枢的实证检验证明** 莫纳什大学 Q 项目实证调查（[[Argument_Rickinson_2022_UsingResearchWell\|Rickinson, Walsh, et al., 2022]]）对澳大利亚 4 州 906 名教育者进行列联与精确检验，证实校内 PLC 的充分提供显著正向预测了教师常规使用大学研究与指导的行为（$p < .05$），确立了其作为破除时间赤字与提供实践庇护的制度支柱功能（pp. 188, 191–192）。
+> - **2022 — 证据知情视阈下组织使能中枢的实证检验证明** 莫[[Roy Nash|纳什]]大学 Q 项目实证调查（[[Argument_Rickinson_2022_UsingResearchWell\|Rickinson, Walsh, et al., 2022]]）对澳大利亚 4 州 906 名教育者进行列联与精确检验，证实校内 PLC 的充分提供显著正向预测了教师常规使用大学研究与指导的行为（$p < .05$），确立了其作为破除时间赤字与提供实践庇护的制度支柱功能（pp. 188, 191–192）。
 > - **2024 — 穿透式财务审计与复合实践的循证锚点确认** [[Argument_Ginsberg_2024_EducPolicy\|Ginsberg et al. (2024)]] 首创将特大型城市学区 [[Title I of the Elementary and Secondary Education Act\|Title I]] 财务支出与四大证据库逐笔映射，在拆解复合教学培训时量化证实：PLC 在小学学段独家获得全量“积极”证据评级，而宽泛的专业发展呈混合效应。这一实证审计确立了 PLC 作为校本复合专业发展项目获取循证政策合规支持的关键实证基准。
 > - **2024 — 数字化转型与跨校虚拟共同体（Virtual Staffroom / #[[Virtual Teacher Staffroom\|twlz]]）网络形态拓展** 贝萨（[[Argument_Besa_2024_UW\|Besa, 2024, pp. 257–258]]）等学者探讨了 PLC 在社交媒体时代向去中心化线上社群（如 Twitter-Lehrerzimmer `#twlz`）的延伸，揭示其在打破校舍物理隔绝、激发同侪数字化微创新中的独特价值，并呼吁教育科研人员主动融入虚拟教研室开展双向递归对话。
 > - **2026 — 组织结构中 PLC 研讨常规的制度化定位** [[Argument_Hagevold_Forsstrom_Keles_2026_ERR\|Hagevold et al. (2026)]] 框架综合 109 项研究，量化确立专业学习共同体（PLC）作为学校研究使用组织结构（$k = 32$）核心研讨常规的支柱地位（p. 14）。
@@ -271,7 +276,7 @@ updated: 2026-12-07
 > | [[Educational Science Communication]] | 概念 | 共同体为开展双向递归式教育科学传播提供了微观组织与在线社群[[Champ\|场域]]。 |
 > | [[Quality Use of Research Evidence Framework]] | 理论 | QURE 框架将 PLC 确立为承载“审慎参与”共同审议与凝聚个体/组织使能构件的核心微观载体。 |
 > | [[Mark Rickinson]] | 人物 | 莫纳什大学教授，Q 项目领衔专家，论证 PLC 作为研究使用实践庇护所与审议载体。 |
-> | [[Chris Brown]] | 人物 | 研发 RLC 模型并实证诊断英格兰小学 PLC 运作短板的主持学者。 |
+> | [[Chris Brown]] | 人物 | 研发 [[Research Learning Communities\|RLC]] 模型并实证诊断英格兰小学 PLC 运作短板的主持学者。 |
 > | [[Research Learning Communities]] | 事实 | 依托跨校 PLC 集群网络规模化推进教师循证探究的旗舰干预模型。 |
 
 ---

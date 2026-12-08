@@ -8,7 +8,7 @@ aliases:
 summary: "个体、组织与公共治理系统通过实际行动、工程实践、政策试错与自适应排障获取并内化深层知识的认识与生产率演进机制。在杜威进步主义教育中指通过真实探究建构批判性思维的核心教学法；在产业组织与创新经济学中指随累积产量爬坡带来的动态良率提升与单位成本下降（学习曲线效应）；在现代产业战略中指通过执行中的自适应规制调整、审批改革与反馈纠偏实现政策实效的关键过程准则。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 46
+related_count: 48
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Agglomeration Externalities]]"
   - "[[Market Failure]]"
   - "[[Intellectual Capital]]"
+  - "[[Horizontal Coordination]]"
   - "[[Problem Solving]]"
   - "[[Reflexivity]]"
   - "[[Variable]]"
@@ -38,6 +39,7 @@ related_concepts:
   - "[[Epistemology]]"
   - "[[Higher-Order Thinking Skills]]"
   - "[[Reflective Thinking]]"
+  - "[[Scaling Up]]"
   - "[[Second-Sourcing]]"
   - "[[Reliability]]"
   - "[[National Innovation System]]"
@@ -75,7 +77,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-07-26
-updated: 2026-11-18
+updated: 2026-12-08
 ---
 
 ---
@@ -103,7 +105,7 @@ updated: 2026-11-18
 > [!contrast-table] 概念辨析
 > | 维度 | 教育哲学中的“在做中学” | 工业制造中的“干中学” | 公共治理中的“干中学”（自适应规制） | 静态规模经济（Scale Economies） |
 > |---|---|---|---|---|
-> | **分析载体** | 课堂学生心智与[[Critical Thinking\|批判性思维]] | 车间工程团队、制造良率与工时 | 监管机构、跨部门协调办公室与执行网络 | 工业厂房与物理设备的瞬时产能规模 |
+> | **分析载体** | 课堂学生心智与[[Critical Thinking\|批判性思维]] | 车间工程团队、制造良率与工时 | 监管机构、[[Horizontal Coordination\|跨部门协调]]办公室与执行网络 | 工业厂房与物理设备的瞬时产能规模 |
 > | **核心机制** | 真实任务挑战触发假设检验与经验重组 | 跨期累积产量爬坡触发工艺排障与缺陷消除 | 面对实体落地瓶颈开展行政审批改革与动态豁免复核 | 当期产出增加摊薄固定资产折旧与管理费 |
 > | **产出形态** | [[Problem Solving\|问题解决能力]]与自适应专长 | 晶圆良率从 10% 提升至 90%+、单位芯片成本骤降 | 破除并网与土地迟滞瓶颈、规则持续优化与防范僵化 | 单件产品即时边际成本曲线沿短期成本线下移 |
 > | **政策与教学意涵** | PBL 项目化探究、动手制作与实验验证 | 为战略新兴产业提供首发采购以越过成本门槛 | 确立干中学调整弹性、建立常态化信息反馈与[[Reflexivity\|反思性]]纠偏 | 鼓励企业兼并重组以达到最小有效规模 |
@@ -131,7 +133,7 @@ updated: 2026-11-18
 > **产业经济学与动态规模报酬递增** 阐明高科技制造业为何具有强烈的[[Path Dependence|路径依赖]]，以及政府通过公共补贴分担早期生产规模积累风险的正当性。
 
 > [!claim] [[Argument_Bown_2024_JEconPersp|Bown and Wang (2024)]]
-> **半导体良率学习曲线与产业政策的效率假说** 查德·博恩（Chad P. Bown）与汪智（Zhi Wang）指出，芯片制造不仅要求百亿美元级的沉没研发支出，更具有极度陡峭的干中学学习曲线。新一代尖端制程在刚投产时良率往往极低（甚至不足 20%），企业唯有通过连续大规模生产才能暴露出微观工艺缺陷并完成良率爬坡。这一机制意味着先发扩大产能的企业能以最快速度降低平均成本并挤垮对手。由于早期高缺陷率造成的亏损构成了巨大的私人投资壁垒，政府动用直接采购或建厂补贴支持本土企业承担早期规模化风险，在经济学上具备纠正[[Market Failure|市场失灵]]、培育动态比较优势的理论正当性。[[Argument_Bown_2024_JEconPersp|(Bown & Wang, 2024, pp. 81, 102)]]
+> **半导体良率学习曲线与产业政策的效率假说** 查德·博恩（Chad P. Bown）与汪智（Zhi Wang）指出，芯片制造不仅要求百亿美元级的沉没研发支出，更具有极度陡峭的干中学学习曲线。新一代尖端制程在刚投产时良率往往极低（甚至不足 20%），企业唯有通过连续大规模生产才能暴露出微观工艺缺陷并完成良率爬坡。这一机制意味着先发扩大产能的企业能以最快速度降低平均成本并挤垮对手。由于早期高缺陷率造成的亏损构成了巨大的私人投资壁垒，政府动用直接采购或建厂补贴支持本土企业承担早期[[Scaling Up|规模化]]风险，在经济学上具备纠正[[Market Failure|市场失灵]]、培育动态比较优势的理论正当性。[[Argument_Bown_2024_JEconPersp|(Bown & Wang, 2024, pp. 81, 102)]]
 
 > [!claim] [[Argument_Lecuyer_1999_HT|Lécuyer (1999)]]
 > **微观车间排障与主动组织化干中学的实证确证** 克里斯托夫·莱居耶（Christophe Lécuyer）实证考察[[Fairchild Semiconductor|仙童半导体]]在 1960 年代量产硅晶体管与集成电路的历史表明，良率从不足 10% 提升至 80% 是工程技术团队在车间实操中主动开展假设检验——通过排查加州光化学烟雾对光刻胶的硬化影响、设计高纯氮气保护装置以及推行[[Statistical Process Control|统计过程控制]]（SPC），在试错与排障实践中完成了深度组织化工艺知识积累，有别于被动伴随产量增加而发生的机械熟练。[[Argument_Lecuyer_1999_HT|(Lécuyer, 1999, pp. 195–199)]]

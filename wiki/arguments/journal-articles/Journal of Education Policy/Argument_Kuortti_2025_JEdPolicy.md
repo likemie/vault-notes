@@ -36,6 +36,7 @@ related_concepts:
   - "[[Epistemology]]"
   - "[[Policy Network]]"
   - "[[Competitiveness]]"
+  - "[[Scaling Up]]"
   - "[[New Public Management]]"
   - "[[Further Education]]"
   - "[[Public-Private Partnership]]"
@@ -83,14 +84,14 @@ sources:
 part_of: ""
 status: completed
 created: 2026-11-08
-updated: 2026-11-21
+updated: 2026-12-08
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Kuortti_2025_JEdPolicy"
 argument_key: "Argument_Kuortti_2025_JEdPolicy"
 argument_display_title: "Repurposing public education: Governmental rationality of education export in Finland through public education problematisations"
 argument_kind: "journal-article"
-argument_related_count: 52
+argument_related_count: 53
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -169,7 +170,7 @@ issuing_organization: ""
 > |---|---|---|---|---|---|
 > | **质量、财政与国际化赤字** | 质量等同于国际[[Competitiveness\|竞争力]]和财政回报；将排名成功与本土质量不足进行反差叙事 | 延续既有质量问责与高校拨款竞争话语；将国际化定位为创收渠道 | 忽视教育系统自身公平价值；回避高投入对维持公立质量的决定性支撑 | 催生以出口质量标签和认证标准为导向的公立质量重新诠释 | [[Finnish National Board of Education\|国家教育局]]、[[Finnish Education Evaluation Centre\|芬兰教育评估中心]]（Finnish Education Evaluation Centre, KARVI）、议会预算听证会 |
 > | **无法满足外部商业需求** | 供需关系被视为教育的自然属性；外部对[[Finnish PISA Miracle\|国际学生评估项目]]（Programme for International Student Assessment, PISA）测评表现的兴趣等同于商业市场需求 | 源自古典经济学供需理论；吸纳高校自费生政策讨论历史 | 排除除商业买卖之外的国际互惠、学术交流与公共援助等替代性回应 | 公共教育被界定为反应迟缓的主体；重构公立教育的国际交流语境 | FGEE 战略文件、高校拨款公式谈判、教育部专项咨询组 |
-> | **缺乏可规模化产品** | 教育必须被视为可解构、可封装的标准化产品；产品应具备模块化与可扩展性 | 公共部门[[New Public Management\|新公共管理]]与商业化演进；将芬兰特质简化为品牌符号 | 掩盖教育在社会整体福利网络中的高度嵌入性，忽视文化情境不可移植性 | 推动学校与大学设立产品开发部门，简化复杂教学为技术解决方案 | 官方认证培训项目、国家创新基金会、教育科技商业孵化器 |
+> | **缺乏可[[Scaling Up\|规模化]]产品** | 教育必须被视为可解构、可封装的标准化产品；产品应具备模块化与可扩展性 | 公共部门[[New Public Management\|新公共管理]]与商业化演进；将芬兰特质简化为品牌符号 | 掩盖教育在社会整体福利网络中的高度嵌入性，忽视文化情境不可移植性 | 推动学校与大学设立产品开发部门，简化复杂教学为技术解决方案 | 官方认证培训项目、国家创新基金会、教育科技商业孵化器 |
 > | **现行法律规制构成阻碍** | 法律被表征为束缚商业活力的僵化障碍；呼吁简政放权与弹性监管 | 2015 年西皮莱政府规制松绑运动；将国家定位为消除商业壁垒的服务者 | 法律作为公民基本权利屏障的法治功能被系统性遮蔽 | 推动修改职业教育法与高等教育法，解除公立机构设立营利子公司的属地限制 | 议会法案委员会、教育部法务司、[[Education Finland]] 产业游说团 |
 > | **教育从业人员商业技能匮乏** | 教师与管理人员被假定为缺乏市场运作意识；教育被等同于劳动力与产业生产环节 | 教师专业化历史的商业化转折；企业培训机制向公立教育领域的渗透 | 排除教育学专业智慧与教学伦理，仅将商业技能界定为发展资本 | 启动国家资助的教育出口微专业培训，促使教师向教育型企业家角色靠拢 | 哈梅应用科学大学（Häme University of Applied Sciences, HAMK）、[[Omnia Education Partnerships\|Omnia]] 职业学院、各公立[[Further Education\|继续教育]]学院 |
 > | **封闭受保护的国内公立生态** | 将公立垄断表征为效率低下；主张构建公私合作模式（[[Public-Private Partnership\|Public-Private Partnerships]], PPP）生态与国内准市场 | [[GATS and Trade in Education Services\|服务贸易总协定]]（General Agreement on Trade in Services, GATS）话语；私营教育提供者要求公平竞争的诉求 | 规避私营资本侵蚀公共福利基础的结构性风险，忽视公私合作的不对称性 | 依托公办经费扶持商业网络，为本土教育科技公司搭建产品测试平台 | 《教育政策报告 2020》、城市教育局创新采购试点、行业公会 |

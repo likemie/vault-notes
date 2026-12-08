@@ -9,7 +9,7 @@ aliases:
 summary: "将学术实验室的基础科学发现转化为可商业化产品、临床治疗或规模化工程制造的研究与工艺放大过程；在生物医学体现为从实验室到临床（bench-to-bedside），在微电子与硬科技体现为从实验室到代工厂（lab-to-fab），依赖于专有实验模型、中试验证平台、设计使能网关与跨界工程技能的系统协同。"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 44
+related_count: 45
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -21,6 +21,7 @@ tags:
   - theme/clinical-trials
   - theme/science-policy
 related_concepts:
+  - "[[Scaling Up]]"
   - "[[Valley of Death]]"
   - "[[Technology Readiness Level]]"
   - "[[Engineering Education]]"
@@ -73,13 +74,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-28
-updated: 2026-11-14
+updated: 2026-12-08
 ---
 
 ---
 
 > [!def] Translational Research
-> **转化研究（Translational Research）** 指将学术实验室的基础科学发现与概念验证转化为可商业化产品、临床治疗方案或工业规模化制造的研究与工程化过渡过程。在生物医药领域，转化研究表现为从实验室台架到病床边（bench-to-bedside）的临床前验证；在半导体与硬科技制造领域，转化研究表现为从实验室到晶圆代工厂（lab-to-fab）的工艺参数匹配与中试放大，其核心功能在于消除早期原理样机向规模化生产转向时的工程风险，跨越技术商业化的[[Valley of Death|死亡之谷]]。[[Argument_Bang_2025_ClinicalTrials|(Bang, 2025, pp. 202–203)]]; [[Argument_Narayan_Spohrer_2025_Metrics|(Narayan & Spohrer, 2025, pp. 95–96)]]; [[Argument_NIST_2023_NSTC|(NIST, 2023, pp. 6–10)]]; [[Argument_NSTC_2024_MicroelectronicsResearch|(NSTC, 2024, pp. 6, 20–28)]]
+> **转化研究（Translational Research）** 指将学术实验室的基础科学发现与概念验证转化为可商业化产品、临床治疗方案或工业[[Scaling Up|规模化]]制造的研究与工程化过渡过程。在生物医药领域，转化研究表现为从实验室台架到病床边（bench-to-bedside）的临床前验证；在半导体与硬科技制造领域，转化研究表现为从实验室到晶圆代工厂（lab-to-fab）的工艺参数匹配与中试放大，其核心功能在于消除早期原理样机向规模化生产转向时的工程风险，跨越技术商业化的[[Valley of Death|死亡之谷]]。[[Argument_Bang_2025_ClinicalTrials|(Bang, 2025, pp. 202–203)]]; [[Argument_Narayan_Spohrer_2025_Metrics|(Narayan & Spohrer, 2025, pp. 95–96)]]; [[Argument_NIST_2023_NSTC|(NIST, 2023, pp. 6–10)]]; [[Argument_NSTC_2024_MicroelectronicsResearch|(NSTC, 2024, pp. 6, 20–28)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 转化研究聚焦连接基础科学探索（[[Technology Readiness Level|技术就绪度]]，TRL 1–3）与工业规模化制造（TRL 8–9）之间的中试放大、原型工程化、工艺基线匹配与可制造性验证（TRL 4–7）。
