@@ -8,7 +8,7 @@ aliases:
 summary: "人类在信息有限与时间受压的日常决策中偏离完全理性计算的心理倾向，由行为经济学通过实验室实验与心理测量系统编目，并深刻影响教育产品采购、课堂教学观察与干预成效评估。"
 type: concept
 domain: "educational-psychology"
-related_count: 18
+related_count: 19
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -21,6 +21,7 @@ related_concepts:
   - "[[Teacher Expectations]]"
   - "[[Hawthorne Effect]]"
   - "[[Halo Effect]]"
+  - "[[IKEA Effect]]"
   - "[[Market Failure]]"
   - "[[Publication Bias]]"
   - "[[Reliability]]"
@@ -69,7 +70,7 @@ updated: 2026-12-08
 > - **权威与从众类偏误** 包括权威偏误（Authority Bias，Milgram, 1963）与从众效应、虚幻真相效应及单纯曝光效应（Bandwagon Effect / Illusory Truth Effect / Mere Exposure Effect，Mehrabian, 1998），表现为受知名专家头衔或多数人采纳所影响，未加检验便接受干预主张。[[Argument_Hattie_Hamilton_2020_AsGoodAsGold|(Hattie & Hamilton, 2020a, pp. 7–8)]]
 > - **信念维持与信息回避类偏误** 包括确认偏误、购后合理化与选择支持偏误（Confirmation Bias / Post-Purchase Rationalization / Choice-Support Bias，Nickerson, 1998）、保守主义（Conservativism，Kahneman, Slovic, & Tversky, 1982）与鸵鸟效应（Ostrich Effect，Galai & Sade, 2006），使决策者按既有观念解释证据、回避令人不适的监测数据，并在充分反证面前维持信念坚持（Belief Perseverance）。[[Argument_Hattie_Hamilton_2020_AsGoodAsGold|(Hattie & Hamilton, 2020a, pp. 7, 9)]]
 > - **观察与归因失真类偏误** 包括观察者[[Teacher Expectations|期望效应]]、[[Hawthorne Effect|霍桑效应]]与安慰剂效应（Observer Expectancy Effect / Hawthorne Effect / Placebo Effect，Sackett, 1979）、[[Halo Effect|光环效应]]（Halo Effect，Nisbett & Wilson, 1977）、轶事谬误（Anecdotal Fallacy，Gibson & Zillman, 1994）、聚类错觉与樱桃采摘（Clustering Illusion / Cherry Picking，Gilovich, Vallone, & Tversky, 1985）及礼貌偏误（Courtesy Bias，Morrison, Colman, & Preston, 1997），导致人们将局部印象、个案口碑或随机波动误判为系统性教学成效。[[Argument_Hattie_Hamilton_2020_AsGoodAsGold|(Hattie & Hamilton, 2020a, pp. 7–9)]]
-> - **工具锁定与[[Path Dependence|路径依赖]]类偏误** 包括本地发明偏见（Invented Here vs. Not Invented Here，Piezunka & Dahlander, 2014）、宜家效应（IKEA Effect，Norton, Mochon, & Ariely, 2011）、工具法则（Law of the Instrument，Maslow, 1966）、自行车棚效应（Bike-Shedding，Parkinson, 1958）与沉没成本谬误（Sunk Cost Fallacy，Arkes & Blumer, 1985），使组织拒绝外部成熟方案、围绕既有工具寻找问题、回避复杂核心难题，并因前期投入而继续维持无效项目。[[Argument_Hattie_Hamilton_2020_AsGoodAsGold|(Hattie & Hamilton, 2020a, pp. 8–9)]]
+> - **工具锁定与[[Path Dependence|路径依赖]]类偏误** 包括本地发明偏见（Invented Here vs. Not Invented Here，Piezunka & Dahlander, 2014）、[[IKEA Effect|宜家效应]]（IKEA Effect，Norton, Mochon, & Ariely, 2011）、工具法则（Law of the Instrument，Maslow, 1966）、自行车棚效应（Bike-Shedding，Parkinson, 1958）与沉没成本谬误（Sunk Cost Fallacy，Arkes & Blumer, 1985），使组织拒绝外部成熟方案、围绕既有工具寻找问题、回避复杂核心难题，并因前期投入而继续维持无效项目。[[Argument_Hattie_Hamilton_2020_AsGoodAsGold|(Hattie & Hamilton, 2020a, pp. 8–9)]]
 
 ---
 

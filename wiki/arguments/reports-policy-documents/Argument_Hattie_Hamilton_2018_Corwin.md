@@ -7,7 +7,7 @@ title: "Argument_Hattie_Hamilton_2018_Corwin"
 argument_key: "Argument_Hattie_Hamilton_2018_Corwin"
 argument_display_title: "Education cargo cults must die"
 argument_kind: "report"
-argument_related_count: 58
+argument_related_count: 59
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -44,6 +44,7 @@ related_concepts:
   - "[[Document]]"
   - "[[Mimesis]]"
   - "[[School Effectiveness]]"
+  - "[[IKEA Effect]]"
   - "[[Halo Effect]]"
   - "[[Microteaching]]"
   - "[[International Baccalaureate]]"
@@ -261,7 +262,7 @@ updated: 2026-12-08
 > [!evidence-grid] 有效教学测量项目（MET, 2013）揭示的观察信度与四类认知偏误（pp. 32–33）
 > - **一致率上限低（Figure 2）** 比尔及梅琳达·盖茨基金会资助的 MET 项目（2013）发现，单人观察单节 45 分钟课堂的评分者间一致率仅为 0.51（近 50% 分歧率）；两位本校管理者各看 1 节升至 0.58，加入 3 位同伴各看 15 分钟切片后为 0.67，即便 5 名不同观察员合计观察 6 节课，一致率也仅达 0.72，仍存在 28% 的量规判断错位风险。
 > - **礼貌偏误** 观察员极少使用评价量表两端的不合格与卓越极端等级。
-> - **宜家效应** 相较于同行评分者，校领导对教师的评分分化度显著更高（标准差比同行高出 50%，打分更为严苛）。
+> - **[[IKEA Effect|宜家效应]]** 相较于同行评分者，校领导对教师的评分分化度显著更高（标准差比同行高出 50%，打分更为严苛）。
 > - **本地发明偏见与[[Halo Effect|光环效应]]** 校领导对自己学校教师的评分高于外校领导；一旦对某教师形成正面印象，即便其后续表现下滑，该正面印象仍倾向于持续残留。
 
 > [!tension] 教师专业成长曲线与卡尼曼双系统思维转换（Henry et al., 2011; Kahneman, 2011, p. 35）

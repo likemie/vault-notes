@@ -9,7 +9,7 @@ aliases:
 summary: "将已被证实有效的教育改进方案、教学实践或改进元流程从单一试点学校推广至多所学校乃至全系统的过程；其成败取决于变革幅度与传播机制的匹配程度，核心目标在于实现跨站点的成效保真度。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 13
+related_count: 15
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -24,10 +24,12 @@ related_concepts:
   - "[[Scale Enlargement]]"
   - "[[Teacher Beliefs]]"
   - "[[Deprofessionalisation]]"
+  - "[[IKEA Effect]]"
   - "[[Programme Fidelity vs Adaptation]]"
 related_theories: []
 related_methods:
   - "[[Visible Learning G.O.L.D. Model]]"
+  - "[[Wiggle Tool]]"
   - "[[Analytic Framework]]"
 related_instruments: []
 related_persons:
@@ -81,7 +83,7 @@ updated: 2026-12-08
 > [!feature] 规模化推广的传统模式与关键机制
 > - **传统规模化模型的衰减困境** [[Richard Elmore|理查德·埃尔莫尔]]（Elmore, 1996）归纳的四种传统教育规模化路径——包括“逐步增补核心团队成员”“单点突破后直接外推”“试点学校复制”以及“独立研发后推广”——在脱离初期强力资源支持或进入异质学校后，均普遍出现效能衰减或难以持续的问题。[[Argument_Hamilton_Hattie_2021_Corwin|(Hamilton & Hattie, 2021, pp. 38–39)]]
 > - **变革幅度与教师信念张力** 变革幅度越细微、越不违背教师既有教育价值观，规模化成功概率越高；反之，要求教师全盘弃用原有经验、按统一脚本授课的“推倒重来”式变革，往往在课堂深层结构中遭遇强烈抵制。
-> - **本地改编与所有权认同** 允许一线教师借助微调工具（Wiggle Tool）或本土化工作坊改写方案术语与实施细节，能够借助宜家效应激发实践者的所有权认同，进而转化为更高的执行稳定性与成效保真度。[[Argument_Hamilton_Hattie_2021_Corwin|(Hamilton & Hattie, 2021, pp. 28, 40)]]
+> - **本地改编与所有权认同** 允许一线教师借助[[Wiggle Tool|微调工具]]（Wiggle Tool）或本土化工作坊改写方案术语与实施细节，能够借助[[IKEA Effect|宜家效应]]激发实践者的所有权认同，进而转化为更高的执行稳定性与成效保真度。[[Argument_Hamilton_Hattie_2021_Corwin|(Hamilton & Hattie, 2021, pp. 28, 40)]]
 
 > [!warning] 实施局限与边界条件
 > 规模化策略面临“易推广性与高影响力”的权衡：小幅度调整虽易于在多校快速复制，却往往难以撬动深层的教育质量难题；而未经规划的口碑式扩散虽能迅速提高知名度，却因缺乏清晰操作规程与实时评估反馈而导致各地成效落差悬殊。[[Argument_Hamilton_Hattie_2021_Corwin|(Hamilton & Hattie, 2021, pp. 38–39)]]

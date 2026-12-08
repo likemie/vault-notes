@@ -6,7 +6,7 @@ aliases:
 summary: "学校教师团队对自身通过协作教学共同促进所有学生学业成长的共享信念；在 Visible Learning 中位居高影响力首位（2012–2019 年 d = 1.32–1.57，MetaX 当前 3 项元分析汇总 d = 1.34），但早期判断主要依托单篇元分析，仍需更多独立证据检验。"
 type: concept
 domain: "teacher-education"
-related_count: 11
+related_count: 15
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -15,21 +15,25 @@ tags:
   - teacher-education
   - visible-learning
 related_concepts:
-  - "[[Self-Efficacy]]"
-  - "[[Visible Learning]]"
-  - "[[Teacher Effects]]"
-  - "[[School Leadership]]"
   - "[[Academic Achievement]]"
+  - "[[Visible Learning]]"
+  - "[[Self-Efficacy]]"
+  - "[[School Leadership]]"
+  - "[[Teacher Collaboration]]"
+  - "[[Reliability]]"
+  - "[[Teacher Effects]]"
 related_theories: []
 related_methods:
   - "[[Meta-analysis]]"
   - "[[Effect Size]]"
+  - "[[Correlational Research]]"
+  - "[[Sample Size Determination]]"
 related_instruments: []
 related_persons:
   - "[[John Hattie]]"
-  - "[[Albert Bandura]]"
-related_facts:
-  - "[[Visible Learning Meta-X]]"
+  - "[[Arran Hamilton]]"
+  - "[[Alexander Hamilton]]"
+related_facts: []
 related_arguments:
   - "[[Argument_Hattie_Hamilton_2020_Corwin]]"
 confidence: medium
@@ -39,20 +43,20 @@ updated: 2026-12-08
 ---
 
 > [!def] Collective Teacher Efficacy
-> **集体教师效能感（Collective Teacher Efficacy，MetaX 译作教师集体效能）** 指学校教师群体共享的一种信念，即全体教师能够通过共同规划、协作实践与互相评估教学影响，合力应对挑战并促进学生取得[[Academic Achievement|学业成就]]。在[[John Hattie|约翰·哈蒂]]（John Hattie）与汉密尔顿（Arra Hamilton）整理的[[Visible Learning|可见的学习]]（Visible Learning）体系中，集体教师效能感被列为高概率有效改进举措首位（[[Argument_Hattie_Hamilton_2020_Corwin|Hattie & Hamilton, 2020b, pp. 22–23]]），目前 [[Visible Learning Meta-X|MetaX]] 收录 3 项[[Meta-analysis|元分析]]（$k = 85, n = 3{,}489, d = 1.34$）。
+> **集体教师效能感（Collective Teacher Efficacy，MetaX 译作教师集体效能）** 指学校教师群体共享的一种信念，即全体教师能够通过共同规划、协作实践与互相评估教学影响，合力应对挑战并促进学生取得[[Academic Achievement|学业成就]]。在[[John Hattie|约翰·哈蒂]]（John Hattie）与[[Arran Hamilton|汉密尔顿]]（Arra Hamilton）整理的[[Visible Learning|可见的学习]]（Visible Learning）体系中，集体教师效能感被列为高概率有效改进举措首位（[[Argument_Hattie_Hamilton_2020_Corwin|Hattie & Hamilton, 2020b, pp. 22–23]]），目前 MetaX 收录 3 项[[Meta-analysis|元分析]]（$k = 85, n = 3{,}489, d = 1.34$）。
 
 > [!concept-lens|notitle] 概念透镜
-> - **含义** 聚焦教师团队层面的共享胜任信念与协作反思机制，区别于教师个体的孤立自我效能感。
+> - **含义** 聚焦教师团队层面的共享胜任信念与协作反思机制，区别于教师个体的孤立[[Self-Efficacy|自我效能感]]。
 > - **用途** 指导[[School Leadership|学校领导]]营造信任环境、保障教师集体规划与互评时间，推动团队共同收集学生反馈并迭代教学。
-> - **边界** 尽管效应量极高，但 2020 年前该结论仅依托单一元分析，属于证据池尚待扩充的推测性结论，且主要来自相关性研究。[[Argument_Hattie_Hamilton_2020_Corwin|(Hattie & Hamilton, 2020b, p. 19)]]
+> - **边界** 尽管[[Effect Size|效应量]]极高，但 2020 年前该结论仅依托单一元分析，属于证据池尚待扩充的推测性结论，且主要来自[[Correlational Research|相关性研究]]。[[Argument_Hattie_Hamilton_2020_Corwin|(Hattie & Hamilton, 2020b, p. 19)]]
 
 ---
 
-> [!concept-proposition] 命题一｜校领导支持下的教师协作与集体反思构成高成效学校的核心机制，但早期元分析证据池仍较窄
-> **协同实践机制与证据置信度边界** 集体教师效能感需要学校领导营造信任氛围并赋予协作时间，同时其极高[[Effect Size|效应量]]在方法论上仍需审慎看待。
+> [!concept-proposition] 命题一｜校领导支持下的[[Teacher Collaboration|教师协作]]与集体反思构成高成效学校的核心机制，但早期元分析证据池仍较窄
+> **协同实践机制与证据置[[Reliability|信度]]边界** 集体教师效能感需要学校领导营造信任氛围并赋予协作时间，同时其极高[[Effect Size|效应量]]在方法论上仍需审慎看待。
 
 > [!claim] [[Argument_Hattie_Hamilton_2020_Corwin|Hattie and Hamilton (2020b)]]
-> **高影响协作实践与推测性结论边界** [[John Hattie|哈蒂]]与汉密尔顿将集体教师效能感列为可见的学习十大高影响举措首位：校领导营造信任环境并赋予协作时间，教师集体规划、分享教学、互相评价影响并主动收集学生反馈（pp. 22–23）。在 2012 至 2019 年历次数据库中，该因素的汇总效应量依次为 $1.57$、$1.32$ 与 $1.39$，跨学科均与学业成就高度正相关；不过报告明确警示，截至 2019 版该结论仍仅依托 1 项包含 26 项研究的元分析（Eells, 2011；理论溯源至 [[Albert Bandura|Bandura]], 1987），在置信度上仍属推测性结论（p. 19）。
+> **高影响协作实践与推测性结论边界** [[John Hattie|哈蒂]]与[[Alexander Hamilton|汉密尔顿]]将集体教师效能感列为可见的学习十大高影响举措首位：校领导营造信任环境并赋予协作时间，教师集体规划、分享教学、互相评价影响并主动收集学生反馈（pp. 22–23）。在 2012 至 2019 年历次数据库中，该因素的汇总效应量依次为 $1.57$、$1.32$ 与 $1.39$，跨学科均与学业成就高度正相关；不过报告明确警示，截至 2019 版该结论仍仅依托 1 项包含 26 项研究的元分析（Eells, 2011；理论溯源至 Bandura, 1987），在置信度上仍属推测性结论（p. 19）。
 
 ---
 
@@ -62,7 +66,7 @@ updated: 2026-12-08
 > - **2017–2018 — 后续跨国元分析补充** Çogaltay and Karadag (2017, $k = 35, d = 1.22$) 与 Norris (2018, $k = 24, d = 1.28$) 进一步进入 MetaX，使汇总元分析增至 3 项（$d = 1.34$，稳健性评级 `●●●○○`）。
 
 > [!warning|limits] 适用局限
-> 现有 3 项元分析（总研究数 $k = 85$）样本量仍相对有限（$n = 3{,}489$），且主要反映群体信念与学业成就之间的相关性，落地成效高度依赖学校层面的信任文化与协作时间保障。[[Argument_Hattie_Hamilton_2020_Corwin|(Hattie & Hamilton, 2020b, pp. 19, 22–23)]]
+> 现有 3 项元分析（总研究数 $k = 85$）[[Sample Size Determination|样本量]]仍相对有限（$n = 3{,}489$），且主要反映群体信念与学业成就之间的相关性，落地成效高度依赖学校层面的信任文化与协作时间保障。[[Argument_Hattie_Hamilton_2020_Corwin|(Hattie & Hamilton, 2020b, pp. 19, 22–23)]]
 
 ---
 

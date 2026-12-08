@@ -11,7 +11,7 @@ summary: "在教育干预试验与复杂项目评价中与量化成效评估并�
 type: method
 method_type: mixed
 method_family: "mixed"
-method_related_count: 54
+method_related_count: 57
 method_related_level: 5
 method_related_stars: "💎⭐⭐"
 method_related_color: "#fef3c7"
@@ -38,6 +38,7 @@ related_concepts:
   - "[[Preregistration]]"
   - "[[Counterfactual]]"
   - "[[Homework]]"
+  - "[[Social Economy]]"
   - "[[Evidence Ecosystem]]"
   - "[[Champ]]"
   - "[[Attrition]]"
@@ -74,6 +75,7 @@ related_methods:
   - "[[Semi-structured Interview]]"
   - "[[Sample Size Determination]]"
   - "[[Random Assignment]]"
+  - "[[Clear Box Evaluation]]"
 related_instruments:
   - "[[TIDieR]]"
 related_persons: []
@@ -83,6 +85,7 @@ related_facts:
 related_arguments:
   - "[[Argument_Edovald_Nevill_2021_ECNUROE]]"
   - "[[Argument_Rickinson_2022_EducRes]]"
+  - "[[Argument_Hamilton_Hattie_2021_Corwin]]"
 confidence: high
 status: completed
 created: 2026-09-14
@@ -151,7 +154,7 @@ updated: 2026-12-08
 > | **干预剂量与参与依从性** | 记录参与者实际接受干预的时长、频次与完成比例；测量从意向性分析（Intention-to-Treat Analysis，[[Intent-to-Treat Analysis\|ITT]]）到实际接受处理的依从衰减。 | 线上平台打卡日志、学生签到表、[[Homework\|作业]]提交记录。 |
 > | **对照组常态活动追踪** | 详尽调查对照组学校在实验期间开展的[[Business as Usual\|常态教学]]（business as usual）具体内容，排查是否存在对照组自发引入类似干预的污染现象。 | 对照组教师[[Questionnaire\|问卷调查]]、课程表核查、替代项目访谈。 |
 > | **因果机制与中介路径** | 检验理论预设的中介[[Variable\|变量]]是否被干预激活；探究干预如何通过改变师生互动、认知负荷或学习动机最终转化为成绩提升。 | 过程测验、师生[[Semi-structured Interview\|半结构化访谈]]、中介效应统计分析。 |
-> | **情境适应性与实施成本** | 探究不同学校类型、学段、生源背景对干预落地的制约；核算方案在时间、物资与财政上的真实实施成本。 | 财务审计账目、校长深入访谈、区域社会经济指标。 |
+> | **情境适应性与实施成本** | 探究不同学校类型、学段、生源背景对干预落地的制约；核算方案在时间、物资与财政上的真实实施成本。 | 财务审计账目、校长深入访谈、区域[[Social Economy\|社会经济]]指标。 |
 
 ---
 
@@ -187,4 +190,4 @@ updated: 2026-12-08
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald and Nevill (2021)]] — 回顾 [[Education Endowment Foundation\|EEF]] 在 [[Randomised Controlled Trials\|RCT]] 中规范实施与过程评估（IPE）的历程，从早期缺乏机制解释到发布 IPE 指南（2019），确立 [[TIDieR]] 等规范。
 > - [[Argument_Rickinson_2022_EducRes\|Rickinson, Cirkony, et al. (2022)]] — 在提出[[Quality Use of Research Evidence Framework\|高质量研究证据使用框架]]的同时，倡导将实施与过程评估拓展应用于学校组织[[Research Utilization\|证据使用]]的[[Formative Assessment\|形成性评价]]，主张超越静态产出指标，系统追踪专业审议、探究心智与[[Reflexivity\|反思性]][[Organizational Culture\|组织文化]]等深层动态机制（p. 145）。
-> - [[Argument_Hamilton_Hattie_2021_Corwin\|Hamilton and Hattie (2021)]] — 在 [[Visible Learning G.O.L.D. Model\|G.O.L.D. 模型]]中对比黑箱、灰箱与清晰箱评估，主张将形成性过程评估嵌入实施全周期以实现实时微调迭代（pp. 34–37）。
+> - [[Argument_Hamilton_Hattie_2021_Corwin\|Hamilton and Hattie (2021)]] — 在 G.O.L.D. 模型中对比黑箱、灰箱与[[Clear Box Evaluation|清晰箱评估]]，主张将形成性过程评估嵌入实施全周期以实现实时微调迭代（pp. 34–37）。

@@ -7,7 +7,7 @@ title: "Argument_Hattie_Hamilton_2020_AsGoodAsGold"
 argument_key: "Argument_Hattie_Hamilton_2020_AsGoodAsGold"
 argument_display_title: "As good as gold? Why we focus on the wrong drivers in education"
 argument_kind: "report"
-argument_related_count: 51
+argument_related_count: 54
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -48,6 +48,7 @@ related_concepts:
   - "[[Homework]]"
   - "[[Reliability]]"
   - "[[School Leadership]]"
+  - "[[IKEA Effect]]"
   - "[[Microteaching]]"
   - "[[Epistemology]]"
   - "[[High-Stakes Testing]]"
@@ -71,13 +72,15 @@ related_methods:
   - "[[Research Synthesis]]"
 related_instruments: []
 related_persons:
+  - "[[John Hattie]]"
+  - "[[Arran Hamilton]]"
   - "[[Graham Nuthall]]"
   - "[[Mark Bray]]"
   - "[[Michael Fullan]]"
   - "[[Herbert A. Simon]]"
-  - "[[John Hattie]]"
   - "[[Gene Glass]]"
 related_facts:
+  - "[[Cognition Education]]"
   - "[[World Bank]]"
   - "[[UNESCO Institute for Statistics]]"
   - "[[PISA]]"
@@ -110,7 +113,7 @@ issuing_organization: "[[Corwin Press|Corwin]]"
 > 教育产品与培训市场普遍存在淘金热式的虚假承诺，教育从业者与政策制定者受制于固有[[Cognitive Bias|认知偏误]]，在缺乏严谨[[Proxies for Learning|学习代理指标]][[Triangulation|三角互证]]的情况下，极易将外观亮眼却无实际影响的愚人金误判为有效干预；唯有正视[[Classroom Observation|课堂观察]]、高利害测评与[[Meta-analysis|元分析]]各自的证据边界，并依托系统化的证据筛选程序，方能将这关键的 4% 资源精准投向真正促进学生成长的实践。
 
 > [!concept-lens] 阅读透镜
-> - **对象** 全球二十国集团（Group of Twenty, G20）教育支出结构、教育产品与师资培训市场、15 类行为经济学认知偏误，以及课堂观察、测评与元分析三类教育证据工具。
+> - **对象** 全球二十国集团（Group of Twenty, G20）教育支出结构、教育产品与师资培训市场、15 类行为经济学认知偏误，以及课堂观察、测评与元分析三类教育证据工具；由[[John Hattie|约翰·哈蒂]]（John Hattie）与[[Cognition Education|认知教育集团]]（Cognition Education）教育总监[[Arran Hamilton|阿兰·汉密尔顿]]（Arran Hamilton）联合撰写（p. v）。
 > - **张力** 教育供应商与从业者对亮眼方案的直觉偏好与营销叙事，同严谨检验学生[[Learning Gain|学习增值]]与因果归因所需的高成本证据门槛之间的冲突。
 > - **贡献** 将行为经济学偏误清单系统映射至教育采购与教学评价场景，梳理 15 类偏误的机制与教育纠偏对照表，并通过彭罗斯科学理论象限对[[Visible Learning|可见的学习]]自身的理论成熟度作出克制定位。
 
@@ -270,7 +273,7 @@ issuing_organization: "[[Corwin Press|Corwin]]"
 
 > [!critique-method] 课堂观察作为成效评价工具的三重结构性障碍
 > - **课堂三文化域与感官窄化** 格雷厄姆·努索尔 (Nuthall, 2007) 指出，课堂同时存在教师可控的公共领域、教师常无从知晓的社会领域以及师生皆无法直接触及的私密心理世界；加之神经科学证实意识每秒仅处理极少部分感官输入，观察者往往紧盯局部细节而错过穿着大猩猩服装在教室跳舞的人，最终如解读罗夏墨迹图（有人看出母亲、有人看出肯尼迪）般看到自己想看的内容，把教得像我当作好课标准。
-> - **MET 项目揭示的低信度与四类偏误** 比尔及梅琳达·[[Bill & Melinda Gates Foundation|盖茨基金会]] (Bill & Melinda Gates Foundation, 2013) 三年期 MET 研究显示，单名观察员评定单节课时，另一名观察员给出不同等级的概率高达 50%；即便在 5 名观察员观察 6 节课的最佳配置下，一致性也仅 72%（仍有近三分之一的 28% 错位）。MET 同时实证发现：观察员回避两端极端分（礼貌偏误）；[[School Leadership|学校领导]]评分标准差比同行高 50%（宜家效应）；领导给本校教师评分高于外校领导（本地发明偏见）；早期正面印象在教师表现下滑后仍持续残留（[[Halo Effect|光环效应]]）（p. 13）。
+> - **MET 项目揭示的低信度与四类偏误** 比尔及梅琳达·[[Bill & Melinda Gates Foundation|盖茨基金会]] (Bill & Melinda Gates Foundation, 2013) 三年期 MET 研究显示，单名观察员评定单节课时，另一名观察员给出不同等级的概率高达 50%；即便在 5 名观察员观察 6 节课的最佳配置下，一致性也仅 72%（仍有近三分之一的 28% 错位）。MET 同时实证发现：观察员回避两端极端分（礼貌偏误）；[[School Leadership|学校领导]]评分标准差比同行高 50%（[[IKEA Effect|宜家效应]]）；领导给本校教师评分高于外校领导（本地发明偏见）；早期正面印象在教师表现下滑后仍持续残留（[[Halo Effect|光环效应]]）（p. 13）。
 > - **教师学习曲线趋平与快思考锁定** 教师在入职第一年掌握约半数教学知识，第二年再增长一半，此后趋于平缓（且职前培养几乎未提供有效增量；Henry, Bastian, & Fortner, 2011），未达快速提升者多在五年内流失。借用丹尼尔·卡尼曼 (Kahneman, 2011) 的双系统框架，新手教师如同学习外语、驾驶或高效教学，处于刻意、反思且耗神的慢思考阶段，对成效证据高度开放；约三年后转入自动、省力的快思考，容易停止反思与自我评估，在学生未学会时归咎于学生（例如认为该方法对以前学生有效而责怪当前学生）（p. 14）。
 
 > [!implication]- 课堂观察的适用边界与三角互证要求（pp. 14–15）

@@ -8318,7 +8318,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md"
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md",
+        "wiki/concepts/teacher-education/Collective Teacher Efficacy.md"
       ],
       "title": ""
     },
@@ -25006,6 +25007,14 @@
         "wiki/concepts/curriculum/Curricular Governance.md",
         "wiki/concepts/curriculum/Curriculum Coherence.md",
         "wiki/facts/global/TIMSS.md"
+      ],
+      "title": ""
+    },
+    "Cognition Education, 2020": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/methods/mixed/Wiggle Tool.md"
       ],
       "title": ""
     },
@@ -50670,6 +50679,14 @@
       ],
       "title": ""
     },
+    "Hammer, 2013": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/methods/mixed/Wiggle Tool.md"
+      ],
+      "title": ""
+    },
     "Hammermeister, 1999": {
       "doi": "",
       "isbn": "",
@@ -55397,7 +55414,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md"
+        "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md",
+        "wiki/methods/mixed/Clear Box Evaluation.md"
       ],
       "title": "Gödel, Escher, Bach: An eternal golden braid"
     },
@@ -98366,7 +98384,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md"
+        "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md",
+        "wiki/methods/mixed/Clear Box Evaluation.md"
       ],
       "title": "It’s all about MeE: Using structured experiential learning (“e”) to crawl the design space"
     },

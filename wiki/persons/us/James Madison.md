@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 12
+person_related_count: 14
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -28,9 +28,11 @@ tags:
 related_concepts:
   - "[[Technological Republic]]"
   - "[[The Sublime]]"
+  - "[[Student Attitude]]"
   - "[[Document]]"
   - "[[Civic Religion]]"
   - "[[Procedural Piety]]"
+  - "[[Asceticism]]"
   - "[[Side Effects]]"
 related_theories: []
 related_methods: []
@@ -47,7 +49,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-08
-updated: 2026-11-14
+updated: 2026-12-08
 ---
 
 ---
@@ -58,7 +60,7 @@ updated: 2026-11-14
 > - **代表贡献** 起草弗吉尼亚方案与美国宪法核心条款；论述派系治理与复合共和制机制；在《[[Technological Republic|技术共和国]]》中被作为反思美国公职补偿历史起源与防腐戒条的关键思想坐标。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch16|(Karp & Zamiska, 2025, pp. 181–182)]]
 
 > [!citation-card] 人物定位的关键来源
-> 自共和国建国以来，我们一直坚守这样一种希望：有抱负且才华横溢的人会出于个人致富以外的[[The Sublime|崇高]]原因竞选公职以报效国家。1787 年在一场关于国会薪酬的辩论中，后来成为美国第四任总统的詹姆斯·麦迪逊对允许国会议员掌控自身薪酬持怀疑态度。他主张，国会议员“为了自肥而将手伸进公款是不体面的”。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch16|(Karp & Zamiska, 2025, pp. 181–182)]]
+> 自共和国建国以来，我们一直坚守这样一种希望：有抱负且才华横溢的人会出于个人致富以外的[[The Sublime|崇高]]原因竞选公职以报效国家。1787 年在一场关于国会薪酬的辩论中，后来成为美国第四任总统的詹姆斯·麦迪逊对允许国会议员掌控自身薪酬持怀疑[[Student Attitude|态度]]。他主张，国会议员“为了自肥而将手伸进公款是不体面的”。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch16|(Karp & Zamiska, 2025, pp. 181–182)]]
 >
 > *Since the founding of the republic, we have sought to hold on to the hope that well-meaning and talented people would run for office to serve their country for reasons other than their personal enrichment. In 1787, at a debate regarding congressional salaries, James Madison, who would become the fourth president of the United States, was skeptical of allowing members of Congress to have control over their own compensation. He argued that it would “be indecent to put their hands into the public purse for the sake of their own pockets.”*
 
@@ -96,7 +98,7 @@ updated: 2026-11-14
 
 > [!influence-path] 影响路径
 > - **宪政与制度设计路径** 确立的宪政分权与制衡机制成为全球现代民主宪制设计的典范标准。
-> - **现代国家能力与薪酬治理反思路径** 麦迪逊关于“议员不得自肥”的严苛道德警惕，在近代西方演化为一种僵化的[[Procedural Piety|程序虔敬]]与公职禁欲主义；卡普与扎米斯卡在《[[Technological Republic|技术共和国]]》中指出，麦迪逊时期的防腐设想在 21 世纪催生了意想不到的[[Side Effects|副作用]]——导致美联储主席年薪仅 19 万美元，直接阻断了无产阶级与中产专业英才参政通道，迫使现代治国者必须将麦迪逊的防腐审慎与[[Lee Kuan Yew|李光耀]]的市场化务实激励重新统合。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch16|(Karp & Zamiska, 2025, pp. 181–183)]]
+> - **现代国家能力与薪酬治理反思路径** 麦迪逊关于“议员不得自肥”的严苛道德警惕，在近代西方演化为一种僵化的[[Procedural Piety|程序虔敬]]与公职[[Asceticism|禁欲主义]]；卡普与扎米斯卡在《[[Technological Republic|技术共和国]]》中指出，麦迪逊时期的防腐设想在 21 世纪催生了意想不到的[[Side Effects|副作用]]——导致美联储主席年薪仅 19 万美元，直接阻断了无产阶级与中产专业英才参政通道，迫使现代治国者必须将麦迪逊的防腐审慎与[[Lee Kuan Yew|李光耀]]的市场化务实激励重新统合。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch16|(Karp & Zamiska, 2025, pp. 181–183)]]
 
 ---
 

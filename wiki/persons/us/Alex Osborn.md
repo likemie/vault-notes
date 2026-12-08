@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: "us"
 person_region: "us"
-person_related_count: 14
+person_related_count: 16
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -29,6 +29,7 @@ tags:
   - theme/instruction
 related_concepts:
   - "[[Creativity]]"
+  - "[[Aesthetic Genius]]"
   - "[[Divergent Thinking]]"
   - "[[Brainstorming]]"
   - "[[SCAMPER]]"
@@ -38,6 +39,7 @@ related_concepts:
   - "[[Emergence]]"
   - "[[Convergent Thinking]]"
   - "[[Paradigm]]"
+  - "[[Academisation]]"
 related_theories:
   - "[[Creative Problem Solving]]"
 related_methods: []
@@ -51,14 +53,14 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-03
-updated: 2026-11-15
+updated: 2026-12-08
 ---
 
 ---
 
 > [!person-profile] 人物档案
 > - **身份位置** 美国广告家、应用创造学奠基人、BBDO 广告公司联合创始人、纽约州立大学布法罗分校[[Creativity\|创造力]]研究先驱。
-> - **核心角色** 20 世纪应用创造力运动（Applied Creativity Movement）的奠基人，打破了创造力仅属少数艺术天才的唯心神话，将[[Divergent Thinking\|发散思维]]与创新构想转化为大众可学、可练、可操作的标准化规程。
+> - **核心角色** 20 世纪应用创造力运动（Applied Creativity Movement）的奠基人，打破了创造力仅属少数[[Aesthetic Genius|艺术天才]]的唯心神话，将[[Divergent Thinking\|发散思维]]与创新构想转化为大众可学、可练、可操作的标准化规程。
 > - **代表贡献** 创立[[Brainstorming\|头脑风暴]]法、联合开创[[Creative Problem Solving\|创造性问题解决]]（Osborn-Parnes CPS）模型雏形、提出包含 73 问的创造力设问检核表（[[SCAMPER]] 雏形）。
 
 > [!citation-card] 人物定位的关键来源
@@ -104,7 +106,7 @@ updated: 2026-11-15
 ---
 
 > [!person-network] 关系网络
-> - **共事者／继承者** 悉尼·帕内斯（Sidney Parnes） — 共同创立布法罗学派，将奥斯本直觉模型学术化为严谨的 [[Creative Problem Solving\|Osborn-Parnes CPS]] 模型。
+> - **共事者／继承者** 悉尼·帕内斯（Sidney Parnes） — 共同创立布法罗学派，将奥斯本直觉模型[[Academisation|学术化]]为严谨的 [[Creative Problem Solving\|Osborn-Parnes CPS]] 模型。
 > - **继承者** 罗伯特·埃伯尔（Robert Eberle） — 将奥斯本的检核表重构为家喻户晓的 [[SCAMPER]] 技法。
 > - **理论对话者** 埃利斯·保罗·托兰斯（E. Paul Torrance） — 借鉴奥斯本理念开发[[Torrance Tests of Creative Thinking\|托兰斯创造性思维测验]]（[[Torrance Tests of Creative Thinking\|TTCT]]）。
 

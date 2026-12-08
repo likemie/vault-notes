@@ -10084,6 +10084,14 @@
     ]
   },
   {
+    "title": "IKEA Effect",
+    "type": "concept",
+    "path": "wiki/concepts/educational-psychology/IKEA Effect.md",
+    "aliases": [
+      "宜家效应"
+    ]
+  },
+  {
     "title": "Illusion of Competence",
     "type": "concept",
     "path": "wiki/concepts/educational-psychology/Illusion of Competence.md",
@@ -28323,6 +28331,16 @@
     ]
   },
   {
+    "title": "Clear Box Evaluation",
+    "type": "method",
+    "path": "wiki/methods/mixed/Clear Box Evaluation.md",
+    "aliases": [
+      "清晰箱评估",
+      "白箱评估",
+      "Clear-Box Evaluation"
+    ]
+  },
+  {
     "title": "Convergent Design",
     "type": "method",
     "path": "wiki/methods/mixed/Convergent Design.md",
@@ -28651,6 +28669,16 @@
       "G.O.L.D.模型",
       "可见的学习G.O.L.D.模型",
       "GOLD模型"
+    ]
+  },
+  {
+    "title": "Wiggle Tool",
+    "type": "method",
+    "path": "wiki/methods/mixed/Wiggle Tool.md",
+    "aliases": [
+      "微调工具",
+      "摇摆工具",
+      "Cognition Education Wiggle Tool"
     ]
   },
   {
@@ -37355,8 +37383,9 @@
     "type": "person",
     "path": "wiki/persons/uk/Arran Hamilton.md",
     "aliases": [
+      "Hamilton, A.",
       "阿兰·汉密尔顿",
-      "Hamilton, Arran"
+      "汉密尔顿"
     ]
   },
   {

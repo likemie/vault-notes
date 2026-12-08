@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 5
+person_related_count: 8
 person_related_level: 0
 person_related_stars: "☆"
 person_related_color: "#e5e7eb"
@@ -28,10 +28,14 @@ related_concepts:
 related_methods: []
 related_persons:
   - "[[Friedrich List]]"
+  - "[[Arran Hamilton]]"
+  - "[[Thomas Jefferson]]"
 related_arguments:
   - "[[Argument_Freeman_1995_CJE]]"
 related_facts:
   - "[[United States Congress]]"
+related_theories:
+  - "[[Developmental State]]"
 confidence: high
 status: active
 created: 2026-10-05
@@ -46,7 +50,7 @@ updated: 2026-12-08
 > - **代表贡献** 1791 年向[[United States Congress|美国国会]]提交《关于制造业的报告》（*Report on Manufactures*），奠定了美国早期依托高关税与国家基础设施推动制造业起飞的体制框架，直接启发了[[Friedrich List|弗里德里希·李斯特]]的国家政治经济学。
 
 > [!citation-card] 人物定位的关键来源
-> 在 19 世纪后半叶超越英国方面，美国当然比德国更加成功；而李斯特在旅居美国期间获益良多，尤其是从汉密尔顿 1791 年的《关于制造业的报告》中汲取了极其深厚的思想养分。[[Argument_Freeman_1995_CJE|(Freeman, 1995, pp. 7–8)]]
+> 在 19 世纪后半叶超越英国方面，美国当然比德国更加成功；而李斯特在旅居美国期间获益良多，尤其是从[[Arran Hamilton|汉密尔顿]] 1791 年的《关于制造业的报告》中汲取了极其深厚的思想养分。[[Argument_Freeman_1995_CJE|(Freeman, 1995, pp. 7–8)]]
 >
 > *The United States was of course even more successful than Germany in overtaking Britain in the second half of the nineteenth century and List had learnt a great deal from his residence in the United States and especially from Hamilton's (1791) Report on Manufactures.*
 
@@ -63,11 +67,11 @@ updated: 2026-12-08
 ---
 
 > [!thought-timeline] 思想发展
-> - **1780s — 强国家与主权信用确立阶段** 主张建立强有力的联邦行政权力与中央财政体系，反对杰斐逊式的农业小农浪漫主义。
+> - **1780s — 强国家与主权信用确立阶段** 主张建立强有力的联邦行政权力与中央财政体系，反对[[Thomas Jefferson|杰斐逊]]式的农业小农浪漫主义。
 >   - **代表著作** *The Federalist Papers* (1787–1788); *Report on Public Credit* (1790)。
 >   - **关键概念／方法** 联邦信用、主权公债、国家银行。
 >   - **阶段转向** 将金融与货币主权确立为政治独立的经济先决条件。
-> - **1790s — 幼稚工业保护与国家主导产业追赶阶段** 系统考察欧美制造业差距，构建以国家扶植新兴工业为核心的发展型国家理论框架。
+> - **1790s — 幼稚工业保护与国家主导产业追赶阶段** 系统考察欧美制造业差距，构建以国家扶植新兴工业为核心的[[Developmental State|发展型国家理论]]框架。
 >   - **代表著作** *Report on Manufactures* (1791)。[[Argument_Freeman_1995_CJE|(Freeman, 1995, pp. 7–8)]]
 >   - **关键概念／方法** 幼稚产业保护（Infant Industry）、制造补贴、机器进口奖励、国家特许权。
 >   - **阶段转向** 突破自由贸易教条，将国家安全与经济自主绑定在先进制造业实力之上。

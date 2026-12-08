@@ -9,7 +9,7 @@ summary: "由阿兰·汉密尔顿与约翰·哈蒂于 2021 年提出的四阶段
 type: method
 method_type: mixed
 method_family: "mixed"
-method_related_count: 35
+method_related_count: 38
 method_related_level: 3
 method_related_stars: "💎"
 method_related_color: "#fef3c7"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Reliability]]"
   - "[[Logic Model]]"
   - "[[Variable]]"
+  - "[[IKEA Effect]]"
   - "[[Champ]]"
   - "[[Socioeconomic Status]]"
   - "[[Alienation]]"
@@ -40,6 +41,8 @@ related_concepts:
   - "[[Cognitive Bias]]"
   - "[[Deliverology]]"
 related_methods:
+  - "[[Wiggle Tool]]"
+  - "[[Clear Box Evaluation]]"
   - "[[Effect Size]]"
   - "[[Randomised Controlled Trials]]"
   - "[[Meta-analysis]]"
@@ -69,7 +72,7 @@ updated: 2026-12-08
 ---
 
 > [!def] Visible Learning G.O.L.D. Model
-> **[[Visible Learning|可见的学习]] G.O.L.D. 模型（Visible Learning® G.O.L.D. Model）** 是由[[Arran Hamilton|阿兰·汉密尔顿]]（Arran Hamilton）与[[John Hattie|约翰·哈蒂]]（John Hattie）于 2021 年提出的结构化教育改进与实施方法论。该模型围绕**目标搜寻（Goal Hunt, G）**、**机会筛选（Opportunity Sift, O）**、**启动交付（Lift Off, L）** 与 **回溯评估（Double Back, D）** 四个阶段展开，融合了全球循证数据库检索、本地因果诊断、利益相关者行动理论对话、方案微调工具、项目管理及实时清晰箱评估，旨在解决大规模教育改进中“有证据但难落地、难[[Scaling Up|规模化]]”的核心难题。[[Argument_Hamilton_Hattie_2021_Corwin|(Hamilton & Hattie, 2021, pp. 10, 41)]]
+> **[[Visible Learning|可见的学习]] G.O.L.D. 模型（Visible Learning® G.O.L.D. Model）** 是由[[Arran Hamilton|阿兰·汉密尔顿]]（Arran Hamilton）与[[John Hattie|约翰·哈蒂]]（John Hattie）于 2021 年提出的结构化教育改进与实施方法论。该模型围绕**目标搜寻（Goal Hunt, G）**、**机会筛选（Opportunity Sift, O）**、**启动交付（Lift Off, L）** 与 **回溯评估（Double Back, D）** 四个阶段展开，融合了全球循证数据库检索、本地因果诊断、利益相关者行动理论对话、方案[[Wiggle Tool|微调工具]]、项目管理及实时[[Clear Box Evaluation|清晰箱评估]]，旨在解决大规模教育改进中“有证据但难落地、难[[Scaling Up|规模化]]”的核心难题。[[Argument_Hamilton_Hattie_2021_Corwin|(Hamilton & Hattie, 2021, pp. 10, 41)]]
 
 > [!method-scope] 方法范围
 > - **研究对象** 跨校或全系统层面的复杂教育挑战（如学生长期缺勤、学业公平差距）、本地因果驱动机制、改进方案设计及组织实施过程。
@@ -100,7 +103,7 @@ updated: 2026-12-08
 
 > [!proc] G.O.L.D. 四阶段核心程序
 > 1. **第一阶段：目标搜寻（Goal Hunt）** 识别并筛选值得全员投入的重大教育挑战（区别于日常课堂“教育增强”与校内局部“教育改进”）；动员利益相关者通过[[Five Whys|五问法]]与路径分析构建因果驱动模型，并利用本地数据逐项核验因果[[Variable|变量]]，最终锁定可量化的改进目标与参照基准。[[Argument_Hamilton_Hattie_2021_Corwin|(Hamilton & Hattie, 2021, pp. 11–18)]]
-> 2. **第二阶段：机会筛选（Opportunity Sift）** 针对已验证的因果驱动因素，结合全球实证证据库与本地实践提出多项干预“机会草图”，按影响证据、可复制性、本地实施能力与生均成本四维度排序；随后构建多个竞争性改进理论（Theory of Improvement），运用微调工具（Wiggle Tool）测试参与对象、培训师、激励、后续支持与时长等要素变体，开展“人为因素分析”（结合[[Viviane Robinson|维维安·罗宾逊]]的对话介入模型与宜家效应）以缓解执行阻力，最终绘制分阶段成功地图（Success Map）。[[Argument_Hamilton_Hattie_2021_Corwin|(Hamilton & Hattie, 2021, pp. 19–31)]]
+> 2. **第二阶段：机会筛选（Opportunity Sift）** 针对已验证的因果驱动因素，结合全球实证证据库与本地实践提出多项干预“机会草图”，按影响证据、可复制性、本地实施能力与生均成本四维度排序；随后构建多个竞争性改进理论（Theory of Improvement），运用微调工具（Wiggle Tool）测试参与对象、培训师、激励、后续支持与时长等要素变体，开展“人为因素分析”（结合[[Viviane Robinson|维维安·罗宾逊]]的对话介入模型与[[IKEA Effect|宜家效应]]）以缓解执行阻力，最终绘制分阶段成功地图（Success Map）。[[Argument_Hamilton_Hattie_2021_Corwin|(Hamilton & Hattie, 2021, pp. 19–31)]]
 > 3. **第三阶段：启动交付（Lift Off）** 建立项目管理办公室（大型项目）或采用轻量化敏捷看板（小型学校项目），依托项目章程、治理框架、风险与问题登记册、沟通计划与产品验收标准，对投入与产出里程碑实施严格监控。[[Argument_Hamilton_Hattie_2021_Corwin|(Hamilton & Hattie, 2021, pp. 32–33)]]
 > 4. **第四阶段：回溯评估与倍增推广（Double Back to Double Up）** 区分产出完成与真实结果改善，将评估嵌入前三个阶段，优先采用能够追问“对谁、在何种情境、以何种程度、如何有效”的**清晰箱评估（Clear Box Evaluation）**，实时根据监测数据在实施过程中微调方案；在规模化阶段，综合考量变革幅度（小幅度调整、局部重构、推倒重来）与传播机制（口碑扩散、复制、元复制、适应、元适应），以达成跨[[Champ|场域]]的成效保真度。[[Argument_Hamilton_Hattie_2021_Corwin|(Hamilton & Hattie, 2021, pp. 34–40)]]
 

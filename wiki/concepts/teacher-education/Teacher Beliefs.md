@@ -8,7 +8,7 @@ aliases:
 summary: "教师在专业实践中所持有的关于教学、学习、学生能力与知识本质的认知结构与价值前提，在指导教学决策的同时深受外部高利害评价与制度环境的能动规锁。"
 type: concept
 domain: "teacher-education"
-related_count: 36
+related_count: 37
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -26,6 +26,7 @@ related_concepts:
   - "[[International Baccalaureate]]"
   - "[[Epistemology]]"
   - "[[Critical Thinking]]"
+  - "[[IKEA Effect]]"
   - "[[Inquiry-Based Learning]]"
   - "[[Reflexivity]]"
   - "[[Constructivist Paradigm]]"
@@ -126,7 +127,7 @@ updated: 2026-12-08
 > **好教学的个人理论主导课堂感知与决策** [[Hilbert Meyer|希尔伯特·迈耶]]（Hilbert Meyer）将定期评估自身教学视为持续打磨“好教学的个人理论”（persönliche Theorie guten Unterrichts）的过程，并指出该个人理论属于数十年来以“教师信念”（teacher beliefs；参见 Reusser et al., 2011; Fives & Buehl, 2012）为名加以研究的教师知识核心组成部分。在日常教学中，教师个人理论对课堂感知与即时教学决策的支配力远强于学术理论家的理论体系，这具有实践功能性；[[John Hattie|约翰·哈蒂]]（Hattie, 2012, p. 181）亦认可教师的经验知识，主张将教师自身理论作为修正与深化的起点并反对自上而下机械套用研究结论。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, p. 130)]]
 
 > [!claim] [[Argument_Hamilton_Hattie_2021_Corwin|Hamilton and Hattie (2021)]]
-> **深层课堂信念构成教育系统实施变革的关键中介** 在教育改进五层模型中，教师在课堂中的实际行动与真实信念（宣称理论与实践理论）居于系统深层结构；表层政策工具若绕开教师行动理论，即便形式推广也只会引发表面顺从或抵制。通过对话式介入教师外显与隐含的信念，并借助本土化改造释放宜家效应（Ikea Effect），才能降低大规模改革的执行阻力。[[Argument_Hamilton_Hattie_2021_Corwin|(Hamilton & Hattie, 2021, pp. 5, 26–28)]]
+> **深层课堂信念构成教育系统实施变革的关键中介** 在教育改进五层模型中，教师在课堂中的实际行动与真实信念（宣称理论与实践理论）居于系统深层结构；表层政策工具若绕开教师行动理论，即便形式推广也只会引发表面顺从或抵制。通过对话式介入教师外显与隐含的信念，并借助本土化改造释放[[IKEA Effect|宜家效应]]（Ikea Effect），才能降低大规模改革的执行阻力。[[Argument_Hamilton_Hattie_2021_Corwin|(Hamilton & Hattie, 2021, pp. 5, 26–28)]]
 
 ---
 

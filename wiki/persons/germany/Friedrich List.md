@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 12
+person_related_count: 13
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -36,13 +36,14 @@ related_methods: []
 related_persons:
   - "[[Bengt-Åke Lundvall]]"
   - "[[Alexander Hamilton]]"
+  - "[[Arran Hamilton]]"
   - "[[Chris Freeman]]"
 related_arguments:
   - "[[Argument_Freeman_1995_CJE]]"
 confidence: high
 status: active
 created: 2026-10-05
-updated: 2026-11-11
+updated: 2026-12-08
 ---
 
 ---
@@ -114,7 +115,7 @@ updated: 2026-11-11
 ---
 
 > [!person-network] 关系网络
-> - **思想前驱** [[Alexander Hamilton]] — 汉密尔顿《制造业报告》（1791）关于保护新兴制造工业的思想深刻启发了李斯特。
+> - **思想前驱** [[Alexander Hamilton]] — [[Arran Hamilton|汉密尔顿]]《制造业报告》（1791）关于保护新兴制造工业的思想深刻启发了李斯特。
 > - **理论论敌** Adam Smith — 李斯特系统批判斯密将财富等同于商品与实物资本的狭隘视角，确立生产力学说。
 > - **理论论敌** Jean-Baptiste Say — 批判萨伊关于政府干预只能带来负面影响的自由放任论调。
 > - **思想继承者** [[Chris Freeman]] — 弗里德里希·李斯特的国家政治经济学被弗里德里希追溯为[[National Innovation System|国家创新系统]]的真正理论母体。

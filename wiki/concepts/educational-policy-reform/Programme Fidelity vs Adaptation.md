@@ -6,7 +6,7 @@ aliases:
 summary: "证据本位方案实施中的核心张力，探讨在学校现场是应严格复制原始研究方案细节，还是根据本地支持因素与校情对方案进行情境化调适。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 24
+related_count: 25
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -37,6 +37,7 @@ related_methods:
   - "[[Randomised Controlled Trials]]"
   - "[[Effect Size]]"
   - "[[Random Assignment]]"
+  - "[[Wiggle Tool]]"
 related_persons: []
 related_facts:
   - "[[California Class Size Reduction 1996]]"
@@ -125,7 +126,7 @@ updated: 2026-12-08
 > - **1996 — 加州缩班复制失败引发支持因素反思** 加州全州推行缩班却因合格教师与教室短缺受挫，凸显脱离配套条件的机械复制局限。[[Argument_Cowen_2015_CHESS|(Cowen et al., 2015, p. 12)]]; [[Argument_Wiliam_2019_ERE|(Wiliam, 2019, p. 7)]]
 > - **2005 — 早期[[Implementation Science|实施科学]]强调方案忠实度** Fixsen et al. (2005) 综合实施研究指出，在部分项目中忠实执行比随意修改更能取得预期成效，并提出需通过实施支持系统保障忠实度。[[Argument_Cowen_2015_CHESS|(Cowen et al., 2015, pp. 11–12)]]
 > - **2012–2015 — 因果机制与流动性转向** Cartwright and Hardie (2012) 挑战“原方案内置全部支持因素”的预设；[[Argument_Cowen_2015_CHESS|Cowen et al. (2015)]] 基于一线访谈提出以流动性替代机械忠实度，[[Argument_Wiliam_2019_ERE|Wiliam (2019)]] 进一步结合哈耶克地方知识阐明不存在通用操作手册。
-> - **2021 — 从方案复制转向元适应与影响保真度** [[Argument_Hamilton_Hattie_2021_Corwin|Hamilton and Hattie (2021)]] 在 G.O.L.D. 模型中区分“复制”与“适应”，提出教育规模化应追求跨[[Champ|场域]]的“影响保真度”（fidelity of impact），通过微调工具推广元适应流程而非机械复制单一方案（pp. 38–40）。
+> - **2021 — 从方案复制转向元适应与影响保真度** [[Argument_Hamilton_Hattie_2021_Corwin|Hamilton and Hattie (2021)]] 在 G.O.L.D. 模型中区分“复制”与“适应”，提出教育规模化应追求跨[[Champ|场域]]的“影响保真度”（fidelity of impact），通过[[Wiggle Tool|微调工具]]推广元适应流程而非机械复制单一方案（pp. 38–40）。
 
 ---
 

@@ -22,6 +22,7 @@ related_concepts:
   - "[[Directionality of Innovation]]"
   - "[[Market Failure]]"
   - "[[New Public Management]]"
+  - "[[Horizontal Coordination]]"
   - "[[Complexity Paradox]]"
   - "[[Mission-Oriented Innovation Policy]]"
   - "[[Public Dynamic Capabilities]]"
@@ -35,6 +36,7 @@ related_concepts:
   - "[[Tilting the Playing Field]]"
   - "[[Patient Capital]]"
   - "[[Demand-side Innovation Policy]]"
+  - "[[Social Economy]]"
   - "[[Alienation]]"
   - "[[Distributed Agency]]"
   - "[[Agile Governance]]"
@@ -48,9 +50,11 @@ related_concepts:
   - "[[Operationalization]]"
   - "[[Ontology]]"
   - "[[Nature of Innovation]]"
+  - "[[De-risking]]"
   - "[[Externalization]]"
   - "[[Market Shaping and Creating]]"
   - "[[Feedback]]"
+  - "[[Learning Strategies]]"
   - "[[Open-Mindedness]]"
   - "[[Social Engagement]]"
 related_theories:
@@ -60,6 +64,7 @@ related_theories:
   - "[[Ergas Taxonomy of Technology Policy]]"
   - "[[Unbalanced Growth Theory]]"
   - "[[Organizational Culture]]"
+  - "[[Developmental State]]"
 related_methods:
   - "[[Historical-Comparative Method]]"
   - "[[Randomised Controlled Trials]]"
@@ -69,7 +74,9 @@ related_persons:
   - "[[Joseph Schumpeter]]"
   - "[[Friedrich Nietzsche]]"
   - "[[Chalmers Johnson]]"
+  - "[[Mark Bray]]"
   - "[[Richard Nelson]]"
+  - "[[Charles Hirschman]]"
   - "[[Alvin Weinberg]]"
   - "[[Andrew Schonfield]]"
   - "[[Rainer Kattel]]"
@@ -94,16 +101,16 @@ sources:
 part_of:
 status: active
 created: 2026-10-03
-updated: 2026-12-07
+updated: 2026-12-08
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Kattel_Mazzucato_2018_ICC"
 argument_key: "Argument_Kattel_Mazzucato_2018_ICC"
 argument_display_title: "Mission-oriented innovation policy and dynamic capabilities in the public sector"
 argument_kind: "journal-article"
-argument_related_count: 64
-argument_related_level: 6
-argument_related_stars: "💎💎"
+argument_related_count: 71
+argument_related_level: 7
+argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
 journal: Industrial and Corporate Change
 book_title: ""
@@ -114,7 +121,7 @@ issuing_organization: ""
 ---
 
 > [!question]
-> 当代世界各国致力于追求智慧型（创新引领）、包容性与可持续的经济增长，这一目标表明经济增长不仅包含发生速率，更包含明确的发展方向（[[Directionality of Innovation]]）。然而，为何基于新古典福利经济学的[[Market Failure|市场失灵]]（Market Failure）修补模式与[[New Public Management|新公共管理]]（New Public Management, NPM）改革会导致政府陷入治理能力的认知瘫痪与跨部门协调失灵的[[Complexity Paradox|复杂性悖论]]？面对气候变化、老龄化与公共卫生等 21 世纪重大社会挑战，公共部门需要构建何种组织能力以有效设计、实施和评估新一代[[Mission-Oriented Innovation Policy|使命导向创新政策]]？
+> 当代世界各国致力于追求智慧型（创新引领）、包容性与可持续的经济增长，这一目标表明经济增长不仅包含发生速率，更包含明确的发展方向（[[Directionality of Innovation]]）。然而，为何基于新古典福利经济学的[[Market Failure|市场失灵]]（Market Failure）修补模式与[[New Public Management|新公共管理]]（New Public Management, NPM）改革会导致政府陷入治理能力的认知瘫痪与[[Horizontal Coordination|跨部门协调]]失灵的[[Complexity Paradox|复杂性悖论]]？面对气候变化、老龄化与公共卫生等 21 世纪重大社会挑战，公共部门需要构建何种组织能力以有效设计、实施和评估新一代[[Mission-Oriented Innovation Policy|使命导向创新政策]]？
 
 > [!claim] 核心主张
 > 使命导向创新政策（Mission-Oriented Innovation Policy, MOIP）的本质是通过协调公共投资与主动塑造市场以引导技术发展方向；应对 21 世纪重大社会挑战，必须将企业层面的[[Joseph Schumpeter|熊彼特]]式双元动态能力与国家层面的韦伯式科层能力相综合，在国家政治合法性、政策协同组合与行政敏捷流动三个层级重塑[[Public Dynamic Capabilities|公共部门动态能力]]，从而推动公共治理从被动的支持与衡量（Support-and-Measure）向主动的[[Lead-and-Learn Paradigm|引领与学习]]（Lead-and-Learn）[[Paradigm|范式]]转变。
@@ -177,9 +184,9 @@ issuing_organization: ""
 
 > [!feature] [[Mission-Oriented Innovation Policy|使命导向创新政策]]的两大支柱与运行机制
 > - **确立公共投资的战略目的** 将[[Big Science|大科学]]（Big Science）研究攻关能力与社会面临的重大难题深度对接，打破新古典市场失灵框架，通过长期[[Patient Capital|耐性资本]]为国家发展锚定前沿方向。
-> - **开辟与塑造新市场条件** 通过[[Demand-side Innovation Policy|需求侧创新政策]]（如战略性公共采购）、前沿大科学资助与规制重塑创造协同效应，在供给端与需求端产生广泛外溢，引导与撬动私营企业与第三部门开展自发探索与商业化投资。
+> - **开辟与塑造新市场条件** 通过[[Demand-side Innovation Policy|需求侧创新政策]]（如战略性公共采购）、前沿大科学资助与规制重塑创造协同效应，在供给端与需求端产生广泛外溢，引导与撬动私营企业与[[Social Economy|第三部门]]开展自发探索与商业化投资。
 
-> [!voice] 约翰·肯尼思·加尔布雷思（John Kenneth Galbraith）论创新价值的审慎评估
+> [!voice] 约翰·肯尼思·加尔[[Mark Bray|布雷]]思（John Kenneth Galbraith）论创新价值的审慎评估
 > 创新的价值不能被简单预设为必然增进社会福利，而必须受到审慎的公共评估；在缺乏方向引导的市场环境中，技术探索极易被短期商业利润俘获，导致公共部门在面对深层社会转型时陷入制度阻滞。（Galbraith, 1973; p. 788）
 
 > [!sub-claim] 2. 现代公共政策面临复杂性悖论，统摄性国家使命是打破条块分割的关键
@@ -195,7 +202,7 @@ issuing_organization: ""
 > | **[[New Public Management\|新公共管理]]的青蛙视角** | 1980 年代 NPM 改革推行广泛外包与短期绩效考核，将所有公共行为塞入微观成本效率框架，形成只看基层可见指标的青蛙视角（Frog View）。 | 论证传统评估工具如何抹杀长期高风险使命的合理性。 |
 
 > [!warrant]- 推理桥梁：为何使命政策能够打破协调僵局
-> [[Richard Nelson|理查德·纳尔逊]]（Richard Nelson, 1959）与肯尼斯·阿罗（Kenneth Arrow, 1962）证明，福利经济学能识别研发投资不足，却无法指引社会效益最大的领域；阿伯特·赫希曼（Albert Hirschman, 1958）的[[Unbalanced Growth Theory|非均衡增长理论]]进一步指出，通过使命政策有意识地推进重点领域发展，能够倒逼跨部门学习与资源重组；历史经验（如阿波罗登月计划）证实，唯有通过设立具有统摄性、明确时间表与高辨识度的重大使命，才能打破部门壁垒，将分散的科技、财政与规制工具重新聚焦于统一方向。
+> [[Richard Nelson|理查德·纳尔逊]]（Richard Nelson, 1959）与肯尼斯·阿罗（Kenneth Arrow, 1962）证明，福利经济学能识别研发投资不足，却无法指引社会效益最大的领域；阿伯特·[[Charles Hirschman|赫希曼]]（Albert Hirschman, 1958）的[[Unbalanced Growth Theory|非均衡增长理论]]进一步指出，通过使命政策有意识地推进重点领域发展，能够倒逼跨部门学习与资源重组；历史经验（如阿波罗登月计划）证实，唯有通过设立具有统摄性、明确时间表与高辨识度的重大使命，才能打破部门壁垒，将分散的科技、财政与规制工具重新聚焦于统一方向。
 
 ---
 
@@ -256,7 +263,7 @@ issuing_organization: ""
 
 > [!sub-claim] 2. 历史实证案例印证了国家政治共识、政策组合协同与行政团队流动性的不可或缺性
 
-> [!taxonomy] 发展型国家与行政能力三分法的[[Operationalization|操作化]]衔接
+> [!taxonomy] [[Developmental State|发展型国家]]与行政能力三分法的[[Operationalization|操作化]]衔接
 > 马丁·品特与乔恩·皮埃尔（Painter & Pierre, 2005）提出的国家、政策与行政能力三分法，为解析美欧亚各国的历史成败与制度能力提供了清晰的操作化矩阵。
 
 > [!dimension] 三层公共部门动态能力的历史实证案例印证
@@ -285,7 +292,7 @@ issuing_organization: ""
 > |:---|:---|:---|
 > | **理论基准** | 新古典福利经济学与新公共管理（NPM）。 | 演化经济学与公共部门动态能力理论。 |
 > | **政策逻辑** | 寻找[[Market Failure\|市场失灵]] ➔ 运用孤立工具修补 ➔ 静态衡量短期影响。 | 主动开辟与塑造市场 ➔ 设立开放影响视野 ➔ 通过社会参与持续学习。 |
-> | **战略视野** | 聚焦微观项目的去风险（De-risking）与维持现状。 | 主动引导发展方向，推动长期系统结构转型。 |
+> | **战略视野** | 聚焦微观项目的[[De-risking\|去风险]]（De-risking）与维持现状。 | 主动引导发展方向，推动长期系统结构转型。 |
 > | **评估取向** | 狭隘的微观项目级[[Cost-Benefit Analysis\|成本收益分析]]（Cost-Benefit Analysis, CBA）。 | 用户研究、社会实验与系统级反思性评估。 |
 > | **组织结构** | 条块分割的科层等级制与核心职能[[Externalization\|外部化]]外包。 | 多学科融合、跨职能流动团队与敏捷实验特区。 |
 > | **容错文化** | 零容忍失败，将项目受挫视为财政与行政失职。 | 将探索性失败视为组织学习的必要对价与演化资产。 |
@@ -322,7 +329,7 @@ issuing_organization: ""
 > *Dynamic capabilities focus on skills within firms that enable change amid uncertain environment, and public sector capacities concentrate on structures within public organizations... We propose a new synthesis that includes both “cultures” of capabilities and capacities... Dynamic capabilities within each level of capacities provide the drive for change that in turn feedbacks into capacities through sociopolitical [[Feedback]] mechanisms... that act as selection environment.*
 
 > [!citation-card] 从支持与衡量向[[Lead-and-Learn Paradigm|引领与学习范式]]转变
-> 应对21世纪的[[Grand Challenges|重大挑战]]，创新政策必须从既有的支持与衡量方法（寻找市场失灵、用扶持工具修补并衡量其影响）转向引领与学习方法（运用多样化政策工具开辟与塑造具有[[Open-Mindedness|开放性]]影响视野的市场，并通过广泛的社会参与和协调实现组织学习）。
+> 应对21世纪的[[Grand Challenges|重大挑战]]，创新政策必须从既有的支持与衡量方法（寻找市场失灵、用扶持工具修补并衡量其影响）转向引领与[[Learning Strategies|学习方法]]（运用多样化政策工具开辟与塑造具有[[Open-Mindedness|开放性]]影响视野的市场，并通过广泛的社会参与和协调实现组织学习）。
 >
 > *To tackle the grand challenges of the 21st century, innovation policy needs to shift from the existing support-and-measure approach (find market failure; fix it with a support instrument; and measure the impact) to innovation policy to lead-and-learn approach (create and shape markets with variety of policy instruments with open-ended impact horizons, and learn through wider [[Social Engagement]] and coordination).*
 

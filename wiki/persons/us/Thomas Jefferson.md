@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 13
+person_related_count: 14
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -40,6 +40,7 @@ related_persons:
   - "[[Benedict Anderson]]"
   - "[[Simón Bolívar]]"
   - "[[Alexander Hamilton]]"
+  - "[[Karl Marx]]"
 related_facts:
   - "[[Dunmore's Proclamation]]"
 related_arguments:
@@ -47,7 +48,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-12
-updated: 2026-11-14
+updated: 2026-12-08
 ---
 
 ---
@@ -119,7 +120,7 @@ updated: 2026-11-14
 > > 争论杰斐逊究竟是开创普世民主价值的自由使徒，还是以普遍人权口号掩盖奴隶制剥削特权的伪善地主。
 > >
 > > - **传统[[Whiggism|辉格史观]]与自由主义学者** 强调其写下“人人生而平等”为后续全球民主解放运动提供了具有自我超越性的道德原则与制度标尺。
-> > - **新马克思主义与批判种族理论学者（如Morgan、Anderson）** 强调其文字表述背后的奴隶主阶级自保实质，指出其终生保有数百名奴隶的事实折射出早期美洲民族主义保护种植园私有财产的阶级诉求。[[Argument_Anderson_2016_Verso_Ch04|(Anderson, 2016, p. 51, n. 10)]]
+> > - **新[[Karl Marx|马克思]]主义与批判种族理论学者（如Morgan、Anderson）** 强调其文字表述背后的奴隶主阶级自保实质，指出其终生保有数百名奴隶的事实折射出早期美洲民族主义保护种植园私有财产的阶级诉求。[[Argument_Anderson_2016_Verso_Ch04|(Anderson, 2016, p. 51, n. 10)]]
 
 ---
 

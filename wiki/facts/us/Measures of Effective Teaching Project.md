@@ -10,7 +10,7 @@ subtype: program
 region: us
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 10
+fact_related_count: 11
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -24,6 +24,7 @@ tags:
 related_concepts:
   - "[[Effective Teaching]]"
   - "[[School Leadership]]"
+  - "[[IKEA Effect]]"
   - "[[Halo Effect]]"
   - "[[Cognitive Bias]]"
   - "[[Reliability]]"
@@ -59,7 +60,7 @@ updated: 2026-12-08
 > [!finding-cards] 核心实证结论
 > - **低评分者间一致性** 即使采用成熟的课堂观察量规，不同观察员之间仍存在显著的评分分歧，单次观察结果具有高度偶然性。
 > - **礼貌偏误导致极端分缺失** 观察员很少使用观察量表两端的最高等级（卓越）与最低等级（不满意），反映出礼貌偏误（Courtesy Bias）。
-> - **角色差异与宜家效应** 相较于同行评审员，学校领导在教师评分上表现出更高的分化度（IKEA Effect）。
+> - **角色差异与[[IKEA Effect|宜家效应]]** 相较于同行评审员，学校领导在教师评分上表现出更高的分化度（IKEA Effect）。
 > - **本地偏私与光环延续** 学校领导给予本校教师的评分高于外校领导（本地发明偏见），且观察员一旦对教师形成正面印象，即便该教师后续表现下滑，正面印象仍会持续保留（[[Halo Effect|光环效应]]）。[[Argument_Hattie_Hamilton_2020_AsGoodAsGold|(Hattie & Hamilton, 2020a, p. 13)]]
 
 > [!stat-cards]- 关键实证数据

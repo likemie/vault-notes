@@ -6,7 +6,7 @@ aliases:
 summary: "围绕学校方向设定、人员发展、组织改进与信任建立展开的教育实践，在证据知情视域下依托榜样示范与制度化排程促成高质量研究使用与学校变革。"
 type: concept
 domain: "educational-leadership-administration"
-related_count: 71
+related_count: 76
 related_level: 7
 related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
@@ -51,6 +51,7 @@ related_concepts:
   - "[[Test-Based Accountability]]"
   - "[[Doxa]]"
   - "[[Cult of Efficiency]]"
+  - "[[IKEA Effect]]"
 related_theories:
   - "[[Organizational Culture]]"
   - "[[Quality Use of Research Evidence Framework]]"
@@ -68,6 +69,8 @@ related_arguments:
   - "[[Argument_Koller_2014_WhatWorks]]"
   - "[[Argument_Rolff_2014_SchoolStructure]]"
   - "[[Argument_Cowen_2015_CHESS]]"
+  - "[[Argument_Hattie_Hamilton_2018_Corwin]]"
+  - "[[Argument_Hattie_Hamilton_2020_AsGoodAsGold]]"
 related_facts:
   - "[[OECD]]"
   - "[[Monash Q Project]]"
@@ -83,6 +86,8 @@ related_methods:
   - "[[Mixed Methods Research]]"
   - "[[Analysis of Variance]]"
   - "[[Systematic Review]]"
+  - "[[Meta-analysis]]"
+  - "[[Classroom Observation]]"
 related_persons:
   - "[[Jorunn Møller]]"
   - "[[James C. Scott]]"
@@ -353,5 +358,5 @@ updated: 2026-12-08
 > - [[Argument_Koller_2014_WhatWorks|Köller (2014)]] — 结合实证教育研究与邦森等路径模型，阐明学校领导（$d = 0.36$）通过促进教学创新与同侪协作间接驱动课堂因材施教（pp. 29–31）。
 > - [[Argument_Rolff_2014_SchoolStructure|Rolff (2014)]] — 论证校内质量依赖校长协调中层管理（年级与学科组发言人）及专业学习共同体协同推进（pp. 74–76）。
 > - [[Argument_Cowen_2015_CHESS|Cowen et al. (2015, p. 18)]] — 呈现英格兰学校领导结合哈蒂研究与 [[Education Endowment Foundation|EEF]] 工具包打破家长对一对一专属助教预期并重组学科专职助教的治理个案。
-> - [[Argument_Hattie_Hamilton_2018_Corwin|Hattie and Hamilton (2018)]] — 指出教育领域缺乏将商业产品对应至实证的证据分拣平台与实施理论，致使学校领导在将宏观元分析落地课堂时常被迫凭运气摸索（p. 48）。
-> - [[Argument_Hattie_Hamilton_2020_AsGoodAsGold|Hattie and Hamilton (2020a)]] — 援引 [[Measures of Effective Teaching Project|MET 项目]]揭示学校领导在课堂观察中受宜家效应与本地发明偏见影响，评分标准差比同行大 50% 且倾向高估本校教师（p. 13）。
+> - [[Argument_Hattie_Hamilton_2018_Corwin|Hattie and Hamilton (2018)]] — 指出教育领域缺乏将商业产品对应至实证的证据分拣平台与实施理论，致使学校领导在将宏观[[Meta-analysis|元分析]]落地课堂时常被迫凭运气摸索（p. 48）。
+> - [[Argument_Hattie_Hamilton_2020_AsGoodAsGold|Hattie and Hamilton (2020a)]] — 援引 MET 项目揭示学校领导在[[Classroom Observation|课堂观察]]中受[[IKEA Effect|宜家效应]]与本地发明偏见影响，评分标准差比同行大 50% 且倾向高估本校教师（p. 13）。

@@ -5703,6 +5703,8 @@
     "Coffield & Williamson, 2011": "Coffield & Williamson, 2011",
     "Cogan et al. (2001)": "Cogan et al., 2001",
     "Cogan et al., 2001": "Cogan et al., 2001",
+    "Cognition Education (2020)": "Cognition Education, 2020",
+    "Cognition Education, 2020": "Cognition Education, 2020",
     "Cogo-Moreira (2013)": "Cogo-Moreira, 2013",
     "Cogo-Moreira, 2013": "Cogo-Moreira, 2013",
     "Cohen & Dacanay (1992)": "Cohen & Dacanay, 1992",
@@ -11547,7 +11549,9 @@
     "Hammer & Elby (2002)": "Hammer & Elby, 2002",
     "Hammer & Elby, 2002": "Hammer & Elby, 2002",
     "Hammer (1994)": "Hammer, 1994",
+    "Hammer (2013)": "Hammer, 2013",
     "Hammer, 1994": "Hammer, 1994",
+    "Hammer, 2013": "Hammer, 2013",
     "Hammermeister (1999)": "Hammermeister, 1999",
     "Hammermeister, 1999": "Hammermeister, 1999",
     "Hammersley & Atkinson (1983)": "Hammersley & Atkinson, 1983",
@@ -45972,7 +45976,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md"
+        "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md",
+        "wiki/concepts/teacher-education/Collective Teacher Efficacy.md"
       ],
       "title": ""
     },
@@ -73963,6 +73968,21 @@
         "wiki/concepts/curriculum/Curricular Governance.md",
         "wiki/concepts/curriculum/Curriculum Coherence.md",
         "wiki/facts/global/TIMSS.md"
+      ],
+      "title": ""
+    },
+    "Cognition Education, 2020": {
+      "aliases": [
+        "Cognition Education, 2020",
+        "Cognition Education (2020)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Cognition Education, 2020"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/methods/mixed/Wiggle Tool.md"
       ],
       "title": ""
     },
@@ -117046,6 +117066,21 @@
       ],
       "title": ""
     },
+    "Hammer, 2013": {
+      "aliases": [
+        "Hammer, 2013",
+        "Hammer (2013)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Hammer, 2013"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/methods/mixed/Wiggle Tool.md"
+      ],
+      "title": ""
+    },
     "Hammermeister, 1999": {
       "aliases": [
         "Hammermeister, 1999",
@@ -124999,7 +125034,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md"
+        "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md",
+        "wiki/methods/mixed/Clear Box Evaluation.md"
       ],
       "title": "Gödel, Escher, Bach: An eternal golden braid"
     },
@@ -196799,7 +196835,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md"
+        "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md",
+        "wiki/methods/mixed/Clear Box Evaluation.md"
       ],
       "title": "It’s all about MeE: Using structured experiential learning (“e”) to crawl the design space"
     },

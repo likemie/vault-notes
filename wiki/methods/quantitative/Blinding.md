@@ -10,9 +10,9 @@ summary: "实验研究中使实验者或受试者不知道受试者所属研究�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 16
-method_related_level: 1
-method_related_stars: "⭐"
+method_related_count: 23
+method_related_level: 2
+method_related_stars: "⭐⭐"
 method_related_color: "#dcfce7"
 cssclasses:
   - method-manual
@@ -21,24 +21,32 @@ tags:
   - quantitative-research
   - bias-control
 related_concepts:
-  - "[[Internal Validity]]"
   - "[[Hawthorne Effect]]"
   - "[[Experimenter Bias]]"
-  - "[[Informed Consent]]"
-  - "[[Epistemology]]"
+  - "[[Internal Validity]]"
   - "[[Unit of Analysis]]"
+  - "[[Epistemology]]"
+  - "[[Research Purpose]]"
+  - "[[Variable]]"
+  - "[[Dependent Variable]]"
+  - "[[Research Topic]]"
+  - "[[Informed Consent]]"
   - "[[Wisdom of Crowds]]"
 related_methods:
   - "[[Experimental Research]]"
   - "[[Random Assignment]]"
   - "[[Randomised Controlled Trials]]"
+  - "[[True Experimental Design]]"
   - "[[Meta-analysis]]"
 related_arguments:
   - "[[Argument_Creswell_2022_SAGE]]"
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16]]"
   - "[[Argument_Wang_Barabasi_2021_Cambridge_Unit01]]"
-  - "[[Argument_Wrigley_2019_ERE]]"
   - "[[Argument_Hattie_Hamilton_2020_Corwin]]"
+  - "[[Argument_Wrigley_2019_ERE]]"
+related_persons:
+  - "[[John Hattie]]"
+  - "[[Arran Hamilton]]"
 status: active
 created: 2026-05-31
 updated: 2026-12-08
@@ -69,10 +77,10 @@ updated: 2026-12-08
 > - **不声称回答的问题** 盲法控制的是知晓分配条件后的人为反应。组间初始基线等价性由[[Random Assignment|随机分配]]控制；安慰剂用于使受试者相信自己在接受处理，盲法则使受试者不知晓自身所处组别。
 
 > [!method-stack] 方法层级
-> - **研究设计** [[Randomised Controlled Trials|随机对照试验]]、真实验设计、随机双盲同行评审实验。
+> - **研究设计** [[Randomised Controlled Trials|随机对照试验]]、[[True Experimental Design|真实验设计]]、随机双盲同行评审实验。
 > - **数据收集** 标准化客观测验、独立第三方盲评打分、匿名化评审记录。
 > - **分析方法** 组间处理效应比较、单盲与双盲组间录用率或得分差异检验。
-> - **辅助技术** 独立第三方组别托管、外观一致的安慰剂对照、客观结果测量替代、伦理正当性论证下的研究目的掩饰（"误导"策略）。
+> - **辅助技术** 独立第三方组别托管、外观一致的安慰剂对照、客观结果测量替代、伦理正当性论证下的[[Research Purpose|研究目的]]掩饰（"误导"策略）。
 
 ---
 
@@ -82,10 +90,10 @@ updated: 2026-12-08
 > 3. **部署现场防串扰与替代策略** 若施测者知晓分组可能以更具暗示性的方式施测，应改派不知情的独立施测者，或采用标准化测验替代主观评分；在满足伦理正当性的前提下，也可告知所有受试者研究关注另一中性主题（put them off the scent），使额外努力指向同一方向（[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16|Cohen et al., 2011, Ch16, pp. 314–315]]）。
 > 4. **测量完成后揭盲与局限披露** 待全部结果测量完毕后再行揭盲；若使用掩饰策略，需在结束后开展事后说明，并在方法部分诚实说明无法实施完全盲法的局限。
 
-> [!method-stack] 数据与变量
+> [!method-stack] 数据与[[Variable|变量]]
 > - **数据结构** 实验处理组与对照组配对或独立样本观测数据，以及单盲与双盲对照组评审数据。
 > - **样本与单位** 随机分配的个体受试者、课堂班级或学术投稿文稿与审稿人。
-> - **变量或测量** 分组条件（盲态或知情状态）作为设计或控制因素，结果变量优先采用受评分者期望影响较小的客观测量指标。
+> - **变量或测量** 分组条件（盲态或知情状态）作为设计或控制因素，[[Dependent Variable|结果变量]]优先采用受评分者期望影响较小的客观测量指标。
 
 > [!contrast-table] 单盲、双盲与无盲法的控制机制对比
 > | 类型 | 参与者知情 | 研究者知情 | 控制哪些偏差 | 教育研究中的可行性 |
@@ -107,8 +115,8 @@ updated: 2026-12-08
 
 > [!method-limits] 方法局限
 > - **教育现场双盲与单盲的实施困境** 医学试验可通过糖丸实现双盲，而教育研究连单盲也往往难以落实（Sullivan, 2011）：交付新读写项目的教师清楚自己正在尝试新方案并常伴随额外热忱，不同班级的学生在课间相互交流，加之许多干预由研究者亲自设计与示范，极易将安慰剂效应、[[Hawthorne Effect|霍桑效应]]与研究者期望偏倚混入处理效应（[[Argument_Hattie_Hamilton_2020_Corwin|Hattie & Hamilton, 2020b, pp. 9–10]]；[[Argument_Wrigley_2019_ERE|Wrigley & McCusker, 2019, pp. 114–115]]）。
-> - **掩饰策略的伦理张力** 通过“误导”参与者研究主题来降低需求特征，与[[Informed Consent|知情同意]]原则存在张力，须满足严格的伦理正当性条件（[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16|Cohen et al., 2011, Ch16, p. 315]]）。
-> - **补救方式** 除在单研究层面采用客观结果测量、第三方盲评及透明报告局限外，约翰·哈蒂（[[John Hattie]]）与阿里尔·汉密尔顿（Arriel Hamilton）指出，这正是格拉斯（Glass）创立[[Meta-analysis|元分析]]的动因之一：通过汇集大规模研究群体（[[Wisdom of Crowds|群体智慧]]），在宏观层面稀释个别研究者的期望声量与局部偏倚（[[Argument_Hattie_Hamilton_2020_Corwin|Hattie & Hamilton, 2020b, p. 10]]）。
+> - **掩饰策略的伦理张力** 通过“误导”参与者[[Research Topic|研究主题]]来降低需求特征，与[[Informed Consent|知情同意]]原则存在张力，须满足严格的伦理正当性条件（[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch16|Cohen et al., 2011, Ch16, p. 315]]）。
+> - **补救方式** 除在单研究层面采用客观结果测量、第三方盲评及透明报告局限外，[[John Hattie|约翰·哈蒂]]（[[John Hattie]]）与阿里尔·[[Arran Hamilton|汉密尔顿]]（Arriel Hamilton）指出，这正是格拉斯（Glass）创立[[Meta-analysis|元分析]]的动因之一：通过汇集大规模研究群体（[[Wisdom of Crowds|群体智慧]]），在宏观层面稀释个别研究者的期望声量与局部偏倚（[[Argument_Hattie_Hamilton_2020_Corwin|Hattie & Hamilton, 2020b, p. 10]]）。
 
 ---
 
