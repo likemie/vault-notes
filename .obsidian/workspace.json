@@ -21,8 +21,19 @@
               "icon": "lucide-file",
               "title": "Confirmatory Factor Analysis"
             }
+          },
+          {
+            "id": "3bd4b4964cbfb062",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "新标签页"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -239,8 +250,9 @@
       "ai-usage-float:显示或隐藏额度浮窗": false
     }
   },
-  "active": "3ac2639cc8584945",
+  "active": "3bd4b4964cbfb062",
   "lastOpenFiles": [
+    "wiki/methods/quantitative/Confirmatory Factor Analysis.md",
     "sources/Higgins_2016_IJRME/figures/Higgins_2016_IJRME_Fig5_Toolkit_Approaches_Ranked_by_Effect_Size.jpg",
     "sources/Higgins_2016_IJRME/figures/Higgins_2016_IJRME_Fig2_Search_and_Inclusion_Strategy.jpg",
     "sources/Higgins_2016_IJRME/figures",
@@ -275,7 +287,6 @@
     "output/博士后写作计划/博士后出站报告/assets/fig5-7_water_data_card.png",
     "output/博士后写作计划/博士后出站报告/assets/fig5-6_english_peer_review.png",
     "output/博士后写作计划/博士后出站报告/assets/fig5-5_chinese_transfer_drafts.jpeg",
-    "output/博士后写作计划/博士后出站报告/assets/fig5-4_physics_ray_diagram.png",
     "output/博士后写作计划/博士后出站报告/05 第五章 本土实践与中国中学高阶能力培育探索.md",
     "output/博士后写作计划/博士后出站报告/04 第四章 国际比较与教育知识的全球重构.md",
     "output/related-updates/Argument_Green_2016_IJRME-483ba921/batch-013/prompt.md",
