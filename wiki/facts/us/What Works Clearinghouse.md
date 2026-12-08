@@ -131,7 +131,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-05
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 ---
@@ -326,3 +326,4 @@ updated: 2026-12-08
 > - [[Argument_Manitius_vanHolt_2019_BzS|Manitius & van Holt (2019)]] — 批判以 WWC 为首的国际清算中心底层转移模型与因果作用假设的反思贫困及实证检验赤字。
 > - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 援引 Ginsburg and Smith (2016) 揭示 WWC 高评分的 27 项数学课程 RCT 中有 26 项存在严重效度缺陷（p. 116）。
 > - [[Argument_Hattie_Hamilton_2020_Corwin|Hattie and Hamilton (2020b)]] — 以 WWC 500 项综述每项研究数中位数仅 2 项为例，对照反思严格实验准入门槛对可综合证据池规模的限制（pp. 15–16）。
+> - [[Argument_Higgins_2016_IJRME|Higgins and Katsipataki (2016)]] — 对比美国 WWC 仅报告达标项目的严格排除模式与英国 EEF 工具包 1–5 锁全谱系评级，指出前者易令缺乏随机对照试验的学校关切议题（如志向干预）落入盲区（pp. 243, 246）。

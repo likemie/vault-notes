@@ -172,7 +172,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-06-06
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 ---
@@ -282,7 +282,7 @@ updated: 2026-12-08
 > 
 >     %% 跨国扩张与网络辐射
 >     EXEC -->|出资与模式授权| SVA_E4L
->     SVA_E4L -.政策演进与人事闭环.-> AERO
+>     SVA_E4L -.政策演进与人事联动.-> AERO
 >     EXEC -->|全球生态共建| SUMMA
 >     BHP -->|全球生态共建| SUMMA
 >     EXEC -->|常设协调多边网络| GLOBAL_ECO
@@ -443,6 +443,7 @@ updated: 2026-12-08
 > - [[Argument_Wrigley_2018_BERJ|Wrigley (2018)]] — 从[[Critical Realism|批判实在论]]视阈核查 EEF 新起点拼读试验的数据包装缺陷与助教排行榜的去情境化误区。
 > - [[Argument_Ginsberg_2024_EducPolicy|Ginsberg et al. (2024)]] — 美国联邦级财务审计将 EEF 列为 4 个全球核心证据库之一，实证验证其在北美循证教育决策中的国际权威地位。
 > - [[Argument_Higgins_2016_ROE|Higgins (2016)]] — 阐明《教学与学习工具包》如何将元分析效应量折算为学习月数并建立[[EEF Padlock Security Rating|挂锁安全评级]]体系。
+> - [[Argument_Higgins_2016_IJRME|Higgins and Katsipataki (2016)]] — 拆解 EEF 工具包六维筛选、方差倒数加权、保守月度折算与 25 人班成本模型，并记录 EEF 2011–2015 年委托 115 项新试验（逾 75 万名学生）回填检验历史元分析预测效力的机制（pp. 244–251）。
 > - [[Argument_Slavin_2019_EducPsychol|Slavin (2019)]] — 评价 EEF 为全球最具活力的大规模教育因果随机对照试验资助与管理平台之一。
 > - [[Argument_Bainbridge_2022_ROE|Bainbridge et al. (2022)]] — 批判英国政府在应对疫情学业损失时选择性动员与搁置 EEF 证据的管理主义异化。
 > - [[Argument_Cowen_2019_ERE|Cowen (2019)]] — 分析新自由主义英格兰教育治理中以数字治理合规对学校领导实践的塑造。
