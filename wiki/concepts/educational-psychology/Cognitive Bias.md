@@ -8,10 +8,10 @@ aliases:
 summary: "人类在信息有限与时间受压的日常决策中偏离完全理性计算的心理倾向，由行为经济学通过实验室实验与心理测量系统编目，并深刻影响教育产品采购、课堂教学观察与干预成效评估。"
 type: concept
 domain: "educational-psychology"
-related_count: 19
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 20
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - theme/cognitive-bias
   - theme/decision-making
@@ -34,6 +34,7 @@ related_methods:
   - "[[Meta-analysis]]"
 related_instruments: []
 related_persons:
+  - "[[Daniel Kahneman]]"
   - "[[Herbert A. Simon]]"
   - "[[John Hattie]]"
   - "[[Arran Hamilton]]"
@@ -89,7 +90,7 @@ updated: 2026-12-08
 ---
 
 > [!dev-timeline] 概念演变
-> - **1970s–1980s — 行为经济学兴起** 阿莫斯·特沃斯基（Amos Tversky）、丹尼尔·卡尼曼（Daniel Kahneman）、[[Herbert A. Simon|赫伯特·西蒙]]（Herbert Simon）、卡斯·桑斯坦（C. R. Sunstein）与理查德·塞勒（Richard Thaler）等学者挑战传统经济学完全理性人假定，奠定启发式与偏误研究框架。[[Argument_Hattie_Hamilton_2020_AsGoodAsGold|(Hattie & Hamilton, 2020a, p. 6)]]
+> - **1970s–1980s — 行为经济学兴起** 阿莫斯·特沃斯基（Amos Tversky）、[[Daniel Kahneman|丹尼尔·卡尼曼]]（Daniel Kahneman）、[[Herbert A. Simon|赫伯特·西蒙]]（Herbert Simon）、卡斯·桑斯坦（C. R. Sunstein）与理查德·塞勒（Richard Thaler）等学者挑战传统经济学完全理性人假定，奠定启发式与偏误研究框架。[[Argument_Hattie_Hamilton_2020_AsGoodAsGold|(Hattie & Hamilton, 2020a, p. 6)]]
 > - **1980s–2010s — 偏误清单化与心理测量验证** 行为经济学与实验心理学通过实验室实验和心理测量累计编目超过 80 种认知偏误，并区分“慢思考”（刻意、反思）与“快思考”（自动、惯性）双系统加工机制（Kahneman, 2011）。[[Argument_Hattie_Hamilton_2020_AsGoodAsGold|(Hattie & Hamilton, 2020a, pp. 6, 14)]]
 > - **2020 — 教育采购与教学评价应用** [[John Hattie|约翰·哈蒂]]（John Hattie）与 [[Arran Hamilton]] 将 15 类固有认知偏误引入教育产品甄别、课堂观察与[[Meta-analysis|元分析]]解读框架，主张通过系统数据收集、预设置止损门槛与四步检验法（Willingham, 2012）对抗判断失真。[[Argument_Hattie_Hamilton_2020_AsGoodAsGold|(Hattie & Hamilton, 2020a, pp. 6–9, 20)]]
 

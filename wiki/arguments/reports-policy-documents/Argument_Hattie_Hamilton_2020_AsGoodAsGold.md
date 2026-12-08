@@ -7,7 +7,7 @@ title: "Argument_Hattie_Hamilton_2020_AsGoodAsGold"
 argument_key: "Argument_Hattie_Hamilton_2020_AsGoodAsGold"
 argument_display_title: "As good as gold? Why we focus on the wrong drivers in education"
 argument_kind: "report"
-argument_related_count: 54
+argument_related_count: 56
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -63,6 +63,7 @@ related_concepts:
   - "[[Formative Assessment]]"
 related_theories:
   - "[[Bounded Rationality]]"
+  - "[[Penrose's Four-Quadrant Framework]]"
   - "[[Theory of Change]]"
 related_methods:
   - "[[Triangulation]]"
@@ -75,6 +76,7 @@ related_persons:
   - "[[John Hattie]]"
   - "[[Arran Hamilton]]"
   - "[[Graham Nuthall]]"
+  - "[[Daniel Kahneman]]"
   - "[[Mark Bray]]"
   - "[[Michael Fullan]]"
   - "[[Herbert A. Simon]]"
@@ -123,9 +125,9 @@ issuing_organization: "[[Corwin Press|Corwin]]"
 > | 理论工具 | 解释功能 |
 > |---|---|
 > | **[[Cognitive Bias\|认知偏误]]与行为经济学**<br>Cognitive Bias | 依托 Tversky、Kahneman、Simon、Sunstein 与 Thaler 的[[Bounded Rationality\|有限理性]]研究，解释教育从业者在时间受压与信息不全时为何偏好符合既有世界观的方案并在事后合理化错误选择（pp. 6–9）。 |
-> | **科学理论四象限分类**<br>Penrose's Four-Quadrant Framework | 借用罗杰·彭罗斯 (Penrose, 1989) 对科学理论（卓越、有用、暂定、误导）的划分，评估当代教育理论及[[Visible Learning\|可见的学习]]的经验支撑程度与可证伪性缺口（pp. 10–11）。 |
+> | **科学理论四象限分类**<br>[[Penrose's Four-Quadrant Framework\|Penrose's Four-Quadrant Framework]] | 借用罗杰·彭罗斯 (Penrose, 1989) 对科学理论（卓越、有用、暂定、误导）的划分，评估当代教育理论及[[Visible Learning\|可见的学习]]的经验支撑程度与可证伪性缺口（pp. 10–11）。 |
 > | **课堂三文化域理论**<br>Nuthall's Three Cultural Spheres | 援引格雷厄姆·努索尔 ([[Graham Nuthall\|Nuthall]], 2007) 对公共领域、社会领域与私密心理世界的区分，揭示外部观察者无法直接观测学生真实认知加工的结构性盲区（p. 13）。 |
-> | **快思考与慢思考双系统**<br>Dual-Process Thinking | 运用丹尼尔·卡尼曼 (Kahneman, 2011) 的双系统理论，解释教师在入职前三年经历陡峭学习曲线后如何转入自动化的“快思考”并丧失对反证的[[Open-Mindedness\|开放性]]（p. 14）。 |
+> | **快思考与慢思考双系统**<br>Dual-Process Thinking | 运用[[Daniel Kahneman\|丹尼尔·卡尼曼]] (Kahneman, 2011) 的双系统理论，解释教师在入职前三年经历陡峭学习曲线后如何转入自动化的“快思考”并丧失对反证的[[Open-Mindedness\|开放性]]（p. 14）。 |
 > | **专家证据四步检验法**<br>Willingham's Four-Step Sifting Process | 采用丹尼尔·威灵厄姆 (Willingham, 2012) 的剥离、溯源、分析与决策四步框架，为忙碌的教师与政策制定者提供可操作的干预甄别规程（p. 20）。 |
 
 > [!warrant]- 理论如何支撑论证

@@ -25709,6 +25709,8 @@
     "Sipe & Curlette, 1997": "Sipe & Curlette, 1997",
     "Siqin et al. (2015)": "Siqin et al., 2015",
     "Siqin et al., 2015": "Siqin et al., 2015",
+    "Sir Roger Penrose (1989)": "Sir Roger Penrose, 1989",
+    "Sir Roger Penrose, 1989": "Sir Roger Penrose, 1989",
     "Siregar (2020)": "Siregar, 2020",
     "Siregar et al. (2019)": "Siregar et al., 2019",
     "Siregar et al., 2019": "Siregar et al., 2019",
@@ -191257,7 +191259,8 @@
       "seen_in": [
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md",
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_AsGoodAsGold.md",
-        "wiki/concepts/instruction-pedagogy/Visible Learning.md"
+        "wiki/concepts/instruction-pedagogy/Visible Learning.md",
+        "wiki/theories/educational-philosophy/Penrose's Four-Quadrant Framework.md"
       ],
       "title": "The emperor's new mind: Concerning computers, minds, and the laws of physics"
     },
@@ -221071,6 +221074,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/instruction-pedagogy/Opportunistic Collaboration.md"
+      ],
+      "title": ""
+    },
+    "Sir Roger Penrose, 1989": {
+      "aliases": [
+        "Sir Roger Penrose, 1989",
+        "Sir Roger Penrose (1989)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Sir Roger Penrose, 1989"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/theories/educational-philosophy/Penrose's Four-Quadrant Framework.md"
       ],
       "title": ""
     },

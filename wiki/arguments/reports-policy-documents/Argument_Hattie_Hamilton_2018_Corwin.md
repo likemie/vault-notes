@@ -7,9 +7,9 @@ title: "Argument_Hattie_Hamilton_2018_Corwin"
 argument_key: "Argument_Hattie_Hamilton_2018_Corwin"
 argument_display_title: "Education cargo cults must die"
 argument_kind: "report"
-argument_related_count: 59
-argument_related_level: 5
-argument_related_stars: "💎⭐⭐"
+argument_related_count: 61
+argument_related_level: 6
+argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
 authors:
   - "[[John Hattie|Hattie, J.]]"
@@ -64,6 +64,7 @@ related_concepts:
   - "[[Primary and Secondary Documents]]"
   - "[[Student Engagement]]"
 related_theories:
+  - "[[Penrose's Four-Quadrant Framework]]"
   - "[[Theory of Change]]"
   - "[[Bounded Rationality]]"
 related_methods:
@@ -83,6 +84,7 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[Graham Nuthall]]"
+  - "[[Daniel Kahneman]]"
   - "[[Herbert A. Simon]]"
   - "[[Gene Glass]]"
 related_facts:
@@ -115,7 +117,7 @@ updated: 2026-12-08
 > [!concept-lens] 阅读透镜
 > - **对象** 全球 3.5 万亿美元教育总支出中占比约 4%（约 1,400 亿美元）的可自由支配采购与培训预算、商业教育产品市场，以及课堂观察、高利害测评与元分析三类学习代理工具。
 > - **张力** 一方是教育从业者在时间与信息受限下依赖习惯、品牌认同与市场包装做决策的认知惯性，另一方是识别真实学习影响所需的系统性实证检验、[[Preregistration|预注册]]规范与自我[[Falsification|证伪]]诚意。
-> - **贡献** 将理查德·费曼（Richard Feynman）的[[Cargo Cult Science|货物崇拜科学]]引入教育产品与培训市场批判，逐项映射 15 类认知偏误的教育纠偏处方，对照罗杰·彭罗斯（Roger Penrose）科学理论四象限分类坦承《可见的学习》仍属暂定理论，并系统回应元分析面临的五项方法论批评。
+> - **贡献** 将理查德·费曼（Richard Feynman）的[[Cargo Cult Science|货物崇拜科学]]引入教育产品与培训市场批判，逐项映射 15 类认知偏误的教育纠偏处方，对照罗杰·彭罗斯（Roger Penrose）[[Penrose's Four-Quadrant Framework|科学理论四象限分类]]坦承《可见的学习》仍属暂定理论，并系统回应元分析面临的五项方法论批评。
 
 ---
 
@@ -206,7 +208,7 @@ updated: 2026-12-08
 
 > [!tension] 传统理性人假定 vs 行为经济学[[Bounded Rationality|有限理性]]（p. 19）
 > - **传统经济学完全理性假定（蓝方）** 假定人类是完全理性的计算者，能够逐项审慎权衡每种行动方案的正负收益并据此作出最优决策。
-> - **行为经济学实证发现（红方）** 1970 至 1980 年代，阿莫斯·特沃斯基（Amos Tversky）、丹尼尔·卡尼曼（Daniel Kahneman）、[[Herbert A. Simon|赫伯特·西蒙]]（Herbert Simon）、理查德·塞勒（Richard Thaler）与卡斯·桑斯坦（Cass Sunstein）等学者推翻了该假定，指出只有受过专门训练的经济学家才接近理性计算模式，绝大多数人在信息有限时即时决策，并在事后通过认知失调合理化错误选择。
+> - **行为经济学实证发现（红方）** 1970 至 1980 年代，阿莫斯·特沃斯基（Amos Tversky）、[[Daniel Kahneman|丹尼尔·卡尼曼]]（Daniel Kahneman）、[[Herbert A. Simon|赫伯特·西蒙]]（Herbert Simon）、理查德·塞勒（Richard Thaler）与卡斯·桑斯坦（Cass Sunstein）等学者推翻了该假定，指出只有受过专门训练的经济学家才接近理性计算模式，绝大多数人在信息有限时即时决策，并在事后通过认知失调合理化错误选择。
 
 > [!sub-claim] 2. 15 类偏误会扭曲教育采购、培训评价与项目止损
 
