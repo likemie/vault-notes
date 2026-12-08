@@ -31,7 +31,7 @@ related_arguments: []
 sources: []
 status: active
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Higgins_2016_IJRME"
@@ -179,7 +179,7 @@ issuing_organization: ""
 
 > [!phase] 从 ESRC 数据库到英格兰 64% 学校查阅的工具包
 >
-> - **数据库奠基**
+> - **ESRC 数据库起步**
 >
 >   杜伦大学团队依托 ESRC 研究者发展计划（教育与社会科学干预研究量化综合培训项目）建立了教育干预元分析数据库，为跨主题比较积累底层证据池。
 >
