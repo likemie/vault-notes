@@ -38,7 +38,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-08-05
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
@@ -97,8 +97,11 @@ updated: 2026-12-07
 > [!claim] Bergeron, L., & Rogers, L.
 > **探究式课程经历能动强化高阶教学效能** 执教开放探究型课程（如国际文凭课程认识论课）的经历能够显著改变教师的认识论信念，显著提升其培育学生批判性思维与跨学科整合的教学效能感。[[Argument_Bergeron_2019_JRIE|(Bergeron & Rogers, 2019, p. 171)]]
 
-> [!claim] [[Hilbert Meyer|Meyer, H.]]
+> [!claim] [[Argument_Meyer_2014_InterpretingData|Meyer (2014)]]
 > **好教学的个人理论主导课堂感知与决策** [[Hilbert Meyer|希尔伯特·迈耶]]（Hilbert Meyer）将定期评估自身教学视为持续打磨“好教学的个人理论”（persönliche Theorie guten Unterrichts）的过程，并指出该个人理论属于数十年来以“教师信念”（teacher beliefs；参见 Reusser et al., 2011; Fives & Buehl, 2012）为名加以研究的教师知识核心组成部分。在日常教学中，教师个人理论对课堂感知与即时教学决策的支配力远强于学术理论家的理论体系，这具有实践功能性；[[John Hattie|约翰·哈蒂]]（Hattie, 2012, p. 181）亦认可教师的经验知识，主张将教师自身理论作为修正与深化的起点并反对自上而下机械套用研究结论。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, p. 130)]]
+
+> [!claim] [[Argument_Hamilton_Hattie_2021_Corwin|Hamilton and Hattie (2021)]]
+> **深层课堂信念构成教育系统实施变革的关键中介** 在教育改进五层模型中，教师在课堂中的实际行动与真实信念（宣称理论与实践理论）居于系统深层结构；表层政策工具若绕开教师行动理论，即便形式推广也只会引发表面顺从或抵制。通过对话式介入教师外显与隐含的信念，并借助本土化改造释放宜家效应（Ikea Effect），才能降低大规模改革的执行阻力。[[Argument_Hamilton_Hattie_2021_Corwin|(Hamilton & Hattie, 2021, pp. 5, 26–28)]]
 
 ---
 
@@ -125,6 +128,7 @@ updated: 2026-12-07
 > - **2013 — 高利害评价对信念规锁的大规模实证测查** David Hogan et al. 通过对新加坡近千名教师的调查，定量刻画了全国统考如何深度规锁教师对大纲控制、应试效能与专业自主权的信念分布。[[Argument_Hogan_2013_ROE|(Hogan et al., 2013, pp. 95–97)]]
 > - **2014 — 个人教学理论与行动反思起点定位** [[Hilbert Meyer|迈耶]]（[[Argument_Meyer_2014_InterpretingData|Meyer, 2014, p. 130]]）将德国教学论中的“好教学个人理论”（Meyer, 2007）与国际教师信念研究（Reusser et al., 2011; Fives & Buehl, 2012）对接，结合[[John Hattie|哈蒂]]观点（Hattie, 2012, p. 181）与生命历程发展任务（Hericks, 2006）指出，反思型教师通过评估实践持续建构个人教学论，借此摆脱指导者与上级的单向控制。
 > - **2019 — 探究性特色课程中信念重塑的实证检验** Bergeron 与 Rogers 证实教授跨学科反思课程能够实质性重塑教师的批判性思维信念与效能感。[[Argument_Bergeron_2019_JRIE|(Bergeron & Rogers, 2019)]]
+> - **2021 — 实施科学框架下的信念对话与人为因素分析** [[Argument_Hamilton_Hattie_2021_Corwin|Hamilton and Hattie (2021)]] 综合医疗实施科学与[[Viviane Robinson|维维安·罗宾逊]]（Viviane Robinson）的介入模型，将教师信念置于教育改进深层结构与规模化人为因素分析的核心（pp. 5, 26–28）。
 
 ---
 
@@ -176,3 +180,4 @@ updated: 2026-12-07
 > - [[Argument_Bergeron_2019_JRIE|Bergeron and Rogers (2019)]] — 调查国际文凭项目 TOK 教师的认识论信念，揭示教授开放反思课程对提升批判性思维教学自我效能感的积极互塑机制。
 > - [[Argument_Hogan_2013_ROE|Hogan et al. (2013)]] — 通过对新加坡近千名中学教师的大规模调查，实证揭示高利害统一考试对教师大纲依从信念与专业自主权的结构性规锁。
 > - [[Argument_Meyer_2014_InterpretingData|Meyer (2014, pp. 130–131)]] — 将“好教学的个人理论”纳入教师信念谱系，论证教师个人理论主导课堂感知与决策，并在行动反思螺旋中充当自我发展起点。
+> - [[Argument_Hamilton_Hattie_2021_Corwin|Hamilton and Hattie (2021)]] — 将教师信念定位为教育系统深层结构，主张在实施设计中通过介入对话与宜家效应缓解执行阻力（pp. 5, 26–28）。

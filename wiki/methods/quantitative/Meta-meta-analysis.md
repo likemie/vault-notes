@@ -620,4 +620,5 @@ updated: 2026-12-08
 > - [[Argument_Unal_2026_JECR|Ünal et al. (2026)]] — 运用二阶元分析综合网络化学习环境中的[[Self-Regulated Learning|自主调节学习]]成效，评估方法学质量对合并效应的调节作用。
 > - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 批判 EEF 工具包将二阶元分析效应量换算为“进步月数”时掩盖研究离散度、构念混杂与因果机制（pp. 114–123）。
 > - [[Argument_Wiliam_2019_ERE|Wiliam (2019)]] — 明确断言元-元分析在教育政策制定中毫无作用，并将 Wrigley 与 McCusker 的批判转化为审查单篇元分析可[[Reliability|信度]]的十一项核查清单。
+> - [[Argument_Hattie_Hamilton_2018_Corwin|Hattie and Hamilton (2018)]] — 梳理三层证据综合架构（至 2018 年整合逾 1,440 项元分析与 250 项效应），强调机制叙事比单纯汇总更决定其理论定位并回应五项方法质疑（pp. 45–52）。
 > - [[Argument_Hattie_Hamilton_2020_Corwin|Hattie and Hamilton (2020b)]] — 基于 1,600 余项元分析系统回应二阶元分析方法论争议，以“教育版 TripAdvisor”隐喻界定概率性证据边界并取消效应量排名（pp. 7–21）。

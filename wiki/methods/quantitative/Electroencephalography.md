@@ -4,61 +4,93 @@ aliases:
   - 脑电图
   - 脑电描记术
   - EEG
-summary: "脑电图（EEG）：通过测量相邻神经元群落激活记录脑活动，可测毫秒级增量，时间分辨率优于空间分辨率，便携式 EEG 扩大了对年幼儿童的研究可能"
+summary: "脑电图（EEG）通过在头皮放置电极测量相邻神经元群落的同步电活动，可记录毫秒级时间增量，时间分辨率优于空间分辨率，便携式 EEG 扩大了对年幼儿童脑发育的研究可能"
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 5
+method_related_count: 4
 method_related_level: 0
 method_related_stars: "☆"
 method_related_color: "#dcfce7"
 cssclasses:
   - method-manual
 tags:
-- eeg
-- neuroimaging
-- neuroscience
-- paradigm/positivist
+  - eeg
+  - neuroimaging
+  - neuroscience
+  - paradigm/positivist
 related_concepts:
   - "[[Prefrontal Cortex]]"
   - "[[Research Utilization]]"
-related_theories:
-  - "[[Punctuated Equilibrium Theory]]"
+related_theories: []
 related_methods:
   - "[[Functional Magnetic Resonance Imaging]]"
+related_instruments: []
 related_persons: []
+related_facts: []
 related_arguments:
   - "[[Argument_Bolton_2017_ArchPsych]]"
 confidence: medium
-status: draft
+status: active
 created: '2026-05-04'
-updated: 2026-10-29
+updated: 2026-12-08
 ---
 
-> [!info] 定义
-> 脑电图（Electroencephalography, EEG）是一种功能神经影像技术，通过测量相邻神经元群落的激活来记录脑活动([[Argument_Bolton_2017_ArchPsych\|Bolton & Hattie, 2017, p.2]])。
+---
+
+> [!def] Electroencephalography
+> 脑电图（Electroencephalography, EEG）是一种功能神经影像方法，通过在头皮表面放置电极，测量相邻神经元群落同步激活所产生的电位变化以记录脑活动。多通道脑电图（Multichannel EEG）能够同时从多个头皮位置捕获毫秒级增量的脑活动，因此在确定时间信息方面优于空间信息（[[Argument_Bolton_2017_ArchPsych|Bolton & Hattie, 2017, p. 2]]）。
+
+> [!method-scope] 方法范围
+> - **研究对象** 相邻神经元群落的同步电活动与毫秒级电位波动，尤其是执行功能任务期间[[Prefrontal Cortex|前额叶皮层]]（PFC）的神经激活。
+> - **问题类型** 适合回答认知任务中的毫秒级神经反应时序问题，以及年幼儿童早期脑发育假设检验问题（[[Argument_Bolton_2017_ArchPsych|Bolton & Hattie, 2017, pp. 2, 9]]）。
+> - **分析单位** 个体头皮电极通道的毫秒级电位变化序列及任务表现对照数据。
+> - **输出形式** 跨时间窗口的脑电激活记录，用于关联认知任务（如 A-not-B 任务、物体检索任务、Go/No-Go 抑制任务）表现。
+
+---
+
+> [!method-position] 认识论与方法定位
+> - **知识观** 将头皮电极捕获的神经元群落同步电位变化视作大脑即时认知加工的可测信号。
+> - **研究者角色** 实验室或便携场景下的神经电生理采集与任务设计者，负责电极布设、信号放大记录及任务行为关联。
+> - **有效性标准** 毫秒级时间分辨精度以及头皮电位变化与特定认知任务表现的一致性。
+> - **不声称回答的问题** 空间定位精度弱于[[Functional Magnetic Resonance Imaging|功能性磁共振成像]]（fMRI）和正电子发射断层扫描（PET），不能单独提供高精度的深部脑区解剖定位（[[Argument_Bolton_2017_ArchPsych|Bolton & Hattie, 2017, p. 2]]）。
+
+> [!method-stack] 方法层级
+> - **研究设计** 实验室任务态神经电生理实验、便携式儿童自然场景脑发育测验。
+> - **数据收集** 在头皮多个位置放置电极并放大记录同步电活动，支持多通道同步采集与便携式移动采集（[[Argument_Bolton_2017_ArchPsych|Bolton & Hattie, 2017, pp. 2, 9]]）。
+> - **分析方法** 将毫秒级脑电活动增量与认知功能任务（如 A-not-B、物体检索、Go/No-Go 任务）表现进行关联分析（[[Argument_Bolton_2017_ArchPsych|Bolton & Hattie, 2017, pp. 9, 12]]）。
+> - **辅助技术** 多通道头皮电极阵列、信号放大器、便携式 EEG 设备；可与 fMRI 或 PET 联合使用（[[Argument_Bolton_2017_ArchPsych|Bolton & Hattie, 2017, p. 2]]）。
+
+---
+
+> [!proc] 通用程序
+> 1. **选定认知任务与布设电极** 依据研究假设选择执行功能任务（如抑制控制 Go/No-Go 任务或婴儿 A-not-B 任务），在受试者头皮预设位置放置单通道或多通道电极。
+> 2. **同步放大并记录脑电信号** 在受试者执行任务期间，实时捕获并放大相邻神经元群落激活产生的微弱电位变化，记录毫秒级时间动态。
+> 3. **关联任务表现与神经激活** 将脑电激活模式与认知任务行为表现对接，检验特定年龄或任务条件下的 PFC 激活假设（[[Argument_Bolton_2017_ArchPsych|Bolton & Hattie, 2017, pp. 2, 9, 12]]）。
+
+---
+
+> [!method-fit] 适用判断
+> - **适合使用** 需要毫秒级时间分辨率的任务态脑活动追踪、关联执行功能任务与神经激活，以及使用便携式设备在更自然场景中检验年幼儿童脑发育假设（[[Argument_Bolton_2017_ArchPsych|Bolton & Hattie, 2017, pp. 2, 9, 12]]）。
+> - **谨慎使用** 需要精确区分深部解剖脑区定位时，应谨慎单独依赖 EEG，需结合空间分辨率更高的影像技术（[[Argument_Bolton_2017_ArchPsych|Bolton & Hattie, 2017, p. 2]]）。
+> - **不适合使用** 追求高空间分辨率解剖定位的单一测量任务。
+
+---
+
+> [!method-limits] 方法局限
+> - **空间分辨率较弱** 空间定位精度弱于[[Functional Magnetic Resonance Imaging|fMRI]]与 PET，难以精确分辨空间邻近的深部脑区活动。
+> - **补救方式** 与 fMRI 或 PET 联合使用以同时获得时间与空间维度的神经信息（[[Argument_Bolton_2017_ArchPsych|Bolton & Hattie, 2017, p. 2]]）。
+
+---
+
+> [!entry-map] 相关理论与方法
 >
-> 多通道脑电图（Multichannel EEG）可测量毫秒级增量的脑活动，因此在确定时间信息方面优于空间信息。
+> | 条目 | 类型 | 关系 |
+> |:-----|:-----|:-----|
+> | [[Functional Magnetic Resonance Imaging]] | 补充方法 | 空间分辨率优于 EEG，两者可联合使用以互补时空分辨率局限，且便携式 EEG 弥补了 fMRI 在年幼儿童研究中的限制（[[Argument_Bolton_2017_ArchPsych\|Bolton & Hattie, 2017, pp. 2, 9]]）。 |
+> | [[Prefrontal Cortex]] | 概念 | EEG 在 A-not-B、物体检索与 Go/No-Go 等执行功能任务中重点监测的核心脑区（[[Argument_Bolton_2017_ArchPsych\|Bolton & Hattie, 2017, pp. 9, 12]]）。 |
 
-## 操作原理
-
-EEG 通过在头皮上放置电极，测量相邻神经元群落的同步电活动。神经元激活产生的电位变化被电极捕获并放大记录。多通道配置允许同时从多个头皮位置记录([[Argument_Bolton_2017_ArchPsych|Bolton & Hattie, 2017, p.2]])。
-
-> [!success] 适用场景
-> - 将认知功能任务和测试期间的表现与特定脑区联系起来([[Argument_Bolton_2017_ArchPsych\|Bolton & Hattie, 2017, p.2]])
-> - 检验年幼儿童的脑发育假设。便携式 EEG 的引入扩大了在年幼儿童中测试脑发育假设的机会([[Argument_Bolton_2017_ArchPsych\|Bolton & Hattie, 2017, p.9,引用 Trainor, 2012]])
-> - 研究 [[Prefrontal Cortex\|PFC]] 在 EF 任务中的激活，如 A not B 任务和物体检索任务中 PFC 激活的 EEG 证据([[Argument_Bolton_2017_ArchPsych\|Bolton & Hattie, 2017, p.9]])
-> - 连接抑制任务期间的 PFC 激活，如在 Go/No Go 任务中的 EEG 研究([[Argument_Bolton_2017_ArchPsych\|Bolton & Hattie, 2017, p.12]])
-
-> [!warning] 局限性
-> - 空间分辨率弱于 [[Functional Magnetic Resonance Imaging\|fMRI]] 和 [[Punctuated Equilibrium Theory|PET]]([[Argument_Bolton_2017_ArchPsych\|Bolton & Hattie, 2017, p.2]])
-
-## 与其他技术的比较
-
-- **vs [[Functional Magnetic Resonance Imaging|fMRI]]** — EEG 时间分辨率优于空间分辨率；fMRI and [[Punctuated Equilibrium Theory|PET]] 在空间分辨率上更佳。EEG 可测量毫秒级脑活动增量([[Argument_Bolton_2017_ArchPsych|Bolton & Hattie, 2017, p.2]])
-- EEG 可与 fMRI 或 PET 单独或联合使用，以关联认知功能表现与大脑特定区域([[Argument_Bolton_2017_ArchPsych|Bolton & Hattie, 2017, p.2]])
-- 便携式 EEG 的发展使研究者能在更自然的场景中测试年幼儿童，克服了 fMRI 对年幼儿童研究的限制([[Argument_Bolton_2017_ArchPsych|Bolton & Hattie, 2017, p.9]])
+---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Bolton_2017_ArchPsych|Bolton & Hattie, 2017]] — 综述中引用的多项[[Research Utilization|研究使用]] EEG 检验 EF 发展中的 [[Prefrontal Cortex|PFC]] 激活
-
+> - [[Argument_Bolton_2017_ArchPsych|Bolton and Hattie (2017)]] — 综述多项[[Research Utilization|研究使用]] EEG 及便携式 EEG 检验年幼儿童脑发育与执行功能任务中的[[Prefrontal Cortex|PFC]]激活（pp. 2, 9, 12）。

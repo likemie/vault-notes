@@ -12,7 +12,7 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 92
+fact_related_count: 93
 fact_related_level: 9
 fact_related_stars: "💎💎💎"
 fact_related_color: "#fecdd3"
@@ -127,10 +127,11 @@ related_arguments:
   - "[[Argument_Wolf_2020_JREE]]"
   - "[[Argument_Manitius_vanHolt_2019_BzS]]"
   - "[[Argument_Ginsberg_2024_EducPolicy]]"
+  - "[[Argument_Hattie_Hamilton_2020_Corwin]]"
 confidence: high
 status: active
 created: 2026-05-05
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
@@ -284,6 +285,7 @@ updated: 2026-12-07
 > - **对[[Quasi-Experimental Designs\|准实验设计]]的严苛降级** 导致大量在现实课堂中行之有效的本土渐进性创新因缺乏大规模 [[Randomised Controlled Trials\|RCT]] 而被排斥于联邦资助之外。
 > - **既有认证的“准终身制”滞后效应** 项目一旦通过 WWC 审查即近乎获得长期认证资格，即便仅依托多年前在迥异问责与测验体制（如传统纸笔测验而非当代计算机自适应测验）下完成的单项研究，亦较少随时间推移被重新剔除，导致部分已脱节或难以复现的旧项目继续留在推荐库中（Farley-Ripple et al., 2018; [[Argument_Ross_Morrison_2021_ECNUROE|Ross & Morrison, 2021, p. 111]]）。
 > - **高评分 RCT 内部效度审计隐患** [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] 援引 Ginsburg and Smith（2016）对 WWC 给出高评分的 27 项数学课程 [[Randomised Controlled Trials|RCT]] 的复核指出，其中 26 项存在多重严重方法学问题（如研究周期过短、采用高度对齐测验、随机化等价未充分核验），致使高评分结果并不可靠（p. 116）。
+> - **严格筛选门槛导致纳入研究池狭小** 由于仅允许 [[Randomised Controlled Trials|RCT]] 及同类高质量研究纳入，WWC 约 500 项综述每项所含研究数的中位数仅为 2 项，使多数教育实践面临可综合样本过少的困境（[[Argument_Hattie_Hamilton_2020_Corwin|Hattie & Hamilton, 2020b, p. 15]]）。
 
 ---
 
@@ -323,3 +325,4 @@ updated: 2026-12-07
 > - [[Argument_Eisenhart_Towne_2003_ER|Eisenhart and Towne (2003)]] — 系统考证 WWC 创设初期的 1850 万美元合同及 [[Study Design and Implementation Assessment Device|Study DIAD]] 规程在 47 项公共评议推动下的制度调整。
 > - [[Argument_Manitius_vanHolt_2019_BzS|Manitius & van Holt (2019)]] — 批判以 WWC 为首的国际清算中心底层转移模型与因果作用假设的反思贫困及实证检验赤字。
 > - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 援引 Ginsburg and Smith (2016) 揭示 WWC 高评分的 27 项数学课程 RCT 中有 26 项存在严重效度缺陷（p. 116）。
+> - [[Argument_Hattie_Hamilton_2020_Corwin|Hattie and Hamilton (2020b)]] — 以 WWC 500 项综述每项研究数中位数仅 2 项为例，对照反思严格实验准入门槛对可综合证据池规模的限制（pp. 15–16）。

@@ -1,6 +1,7 @@
 ---
 citation: "Hamilton, A., & Hattie, J. (2021). Getting to G.O.L.D.: The Visible Learning approach to unleashing education improvement. Corwin."
-extracted_to: []
+extracted_to:
+  - "[[Argument_Hamilton_Hattie_2021_Corwin]]"
 processed_date: 2026-12-08
 ---
 

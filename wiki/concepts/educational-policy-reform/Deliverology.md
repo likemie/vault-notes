@@ -101,8 +101,11 @@ updated: 2026-12-08
 > [!concept-proposition] 命题二｜处方化交付模式对本土历史文化语境的剥离极易引发指标[[Alienation|异化]]与表层达标
 > **去情境化技术移植风险** 揭示将教育简化为流水线式指标交付时面临的教学法异化与可持续性困境。
 
-> [!claim] Barrenechea et al.
+> [!claim] [[Argument_Barrenechea_2023_JEC|Barrenechea et al. (2023)]]
 > **现成处方对复杂教育系统的水土不服** 交付学许诺一套独立于各国历史、经济与文化条件的通用提质处方；[[Systematic Review|系统综述]]指出，教育改进需要改善课堂教学并投入专业资本。脱离微观课堂教学法改善与深层专业资本投资的高压交付，容易刺激学校采取针对测试样本的定向操练与排除后进生等策略性应对，削弱教育系统长期改进的条件。[[Argument_Barrenechea_2023_JEC|(Barrenechea et al., 2023, pp. 484, 495)]]
+
+> [!claim] [[Argument_Hamilton_Hattie_2021_Corwin|Hamilton and Hattie (2021)]]
+> **治理交付优势与干预筛选、信念对话短板** 从[[Implementation Science|实施科学]]视角看，交付学在治理架构、保真执行与规模化监控方面表现突出，适合自上而下的改革及大型项目启动交付阶段；但其缺乏筛选恰当干预的规程，也较少回应实践者的信念与价值观，因此需要与前期诊断及方案筛选流程结合使用。[[Argument_Hamilton_Hattie_2021_Corwin|(Hamilton & Hattie, 2021, pp. 7, 32)]]
 
 ---
 
@@ -129,3 +132,4 @@ updated: 2026-12-08
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Hattie_Hamilton_2020_Corwin|Hattie and Hamilton (2020b)]] — 借鉴交付学提出六步教育实施科学循环，将元分析的高概率策略筛选与本土课堂迭代落地衔接起来（p. 12）。
 > - [[Argument_Barrenechea_2023_JEC|Barrenechea et al. (2023)]] — 系统文献综述深入审视巴伯（Barber et al., 2011）交付学模式，批判其脱离历史文化语境许诺快速见效处方集的局限性（p. 484）。
+> - [[Argument_Hamilton_Hattie_2021_Corwin|Hamilton and Hattie (2021)]] — 评析交付学强于治理与规模化监控但弱于干预筛选和信念介入的定位，并将其纳入 G.O.L.D. 启动交付阶段工具箱（pp. 7, 32）。

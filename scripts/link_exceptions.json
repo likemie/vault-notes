@@ -2594,5 +2594,11 @@
       "sentence": "**行为经济学实证发现（红方）** 1970 至 1980 年代，阿莫斯·特沃斯基（Amos Tversky）、丹尼尔·卡尼曼（Daniel Kahneman）、赫伯特·西蒙（Herbert Simon）、理查德·塞勒（Richard Thaler）与卡斯·桑斯坦（Cass Sunstein）等学者推翻了该假定，指出只有受过专门训练的经济学家才接近理性计算模式，绝大多数人在信息有限时即时决策，并在事后通过认知失调合理化错误选择。",
       "target": "wiki/concepts/curriculum/Creativity, Action, Service.md"
     }
+  ],
+  "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md": [
+    {
+      "sentence": "**数据置信度**",
+      "target": "wiki/concepts/research-methodology/Reliability.md"
+    }
   ]
 }

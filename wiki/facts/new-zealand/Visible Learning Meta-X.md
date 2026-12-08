@@ -10,7 +10,7 @@ subtype: program
 region: new-zealand
 fact_region: "new-zealand"
 fact_kind: "program"
-fact_related_count: 50
+fact_related_count: 51
 fact_related_level: 5
 fact_related_stars: "💎⭐⭐"
 fact_related_color: "#fecdd3"
@@ -81,10 +81,11 @@ related_arguments:
   - "[[Argument_Demantowsky_Waldis_2014_HistoryEducation]]"
   - "[[Argument_Pant_2014_VisibleEvidence]]"
   - "[[Argument_Johnson_2023_CritEduc]]"
+  - "[[Argument_Hattie_Hamilton_2020_Corwin]]"
 confidence: medium
 status: active
 created: 2026-09-18
-updated: 2026-12-05
+updated: 2026-12-08
 ---
 
 > [!claim] 数据库定位
@@ -868,6 +869,7 @@ updated: 2026-12-05
 > [!dev-timeline] 数据库发展历程
 > - **2009 — 初版发布** [[John Hattie|哈蒂]]出版《[[Visible Learning|可见的学习]]》，首次系统汇聚数百项[[Meta-analysis|元分析]]（精确清点为 736 至 816 项）并提取 138 项影响因素，确立 $d = 0.40$ 关节点基准，数据库以附录与工作文件形式伴随出版物发布。[[Argument_Beywl_Zierer_2014_TranslationAndRevision|(Beywl & Zierer, 2014, p. 148)]]
 > - **2012–2014 — 教师版扩展与德译本联合校勘** 2012 年出版《教师可见的学习》（*Visible Learning for Teachers*，德文版 2014 年出版），附录扩充至约 900 项元分析与 150 项因素；2013 年德译修订本《[[German Translation of Visible Learning|让学习可见]]》团队与哈蒂协作重校全书全部[[Common Language Effect Size|通用语言效应量]]（CLE）数值并修正第 11 章总结表，同年 7 月哈蒂在布里斯班首届国际可见学习大会上预告 2015 年扩充至逾 1,000 项元分析。[[Argument_Beywl_Zierer_2014_TranslationAndRevision|(Beywl & Zierer, 2014, pp. 148, 156–157)]]
+> - **2020 — 取消排名、移除 CLES 与引入置信度评级** 哈蒂与阿里尔·汉密尔顿（Arriel Hamilton）在数据库扩展至 1,600 余项元分析（9.6 万项研究、逾 3 亿名学生、273 项影响因素）之际，正式取消效应量排名并改按七大领域与三十二个子领域字母序排列，彻底移除 [[Common Language Effect Size|CLES]] 指标，同时借鉴 [[Education Endowment Foundation|EEF]] 挂锁机制引入置信度评分与研究国别标签以提示外推边界。[[Argument_Hattie_Hamilton_2020_Corwin|(Hattie & Hamilton, 2020b, pp. 13–16, 21)]]
 > - **2015 至 2023 — 持续滚动更新** 数据库随哈蒂团队的持续文献监测同步更新，元分析数量稳步增长，主题分类体系随证据积累调整精化；至 2023 年前后已超过 2,100 项。[[Argument_Jansen_2026_EPR|(Jansen et al., 2026, p. 7)]]
 > - **2024 至今 — [[Meta-meta-analysis|二阶元分析]]研究平台** Meta-X 数据库逐步成为国际研究团队开展二阶元分析与[[Automated Data Extraction|自动化数据提取]]方法学研究的标准测试平台，[[Argument_Jansen_2026_EPR|Jansen et al. (2026)]] 即以其[[Random Sampling|随机抽样]]的 156 项元分析开展大语言模型（Large Language Models, LLMs）数据提取准确性评估。
 
@@ -887,6 +889,7 @@ updated: 2026-12-05
 > - [[Argument_Pant_2014_VisibleEvidence|Pant (2014)]] — 审计《可见的学习》二阶汇总算法，揭示省略元分析间异质性披露、无加权忽略缺失标准误以及未按研究数加权导致[[Direct Instruction|直接教学]]跌破 $0.40$ 门槛（$0.59 \to 0.39$）（pp. 136–144）。
 > - [[Argument_Beywl_Zierer_2014_TranslationAndRevision|Beywl and Zierer (2014)]] — 记录初版 736–816 项元分析至逾千项的扩充轨迹，以及德译本联合哈蒂重校全书 CLE 数值与总结表但无法回溯重算底层均值的校勘边界（pp. 148, 156–157）。
 > - [[Argument_Johnson_2023_CritEduc|Johnson and Janzen (2023)]] — 系统批判 Meta-X 的均值稀释效应、缺乏文献淘汰机制及课堂非人化研发实验室导向。
+> - [[Argument_Hattie_Hamilton_2020_Corwin|Hattie and Hamilton (2020b)]] — 宣布 MetaX 扩展至 1,600 余项元分析后取消效应量排名与 CLES，并引入置信度评分与研究国别标签（pp. 13–16, 21）。
 
 ---
 
