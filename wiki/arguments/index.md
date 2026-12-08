@@ -541,7 +541,7 @@ Total entries: **505**
 > - [[Argument_Keddie_2020_IJLE]] — 以 Dolan 悖论框架分析 42 位澳大利亚教育利益相关者访谈，识别市场驱动的学校自主权改革的四大社会正义悖论
 
 > [!index-list]- International Journal of Research & Method in Education (3)
-> - [[Argument_Green_2016_IJRME]] — 剖析教育系统综述难以影响政策与实践的六项结构性症结，引入超越综合影响链（BSIC）框架，论证将七个实践导向环节与持续知识交流融入综述全流程的增效路径。
+> - [[Argument_Green_2016_IJRME]] — 从实践者与综述生产者的双重反思出发，剖析教育系统综述因技术理性假定、抽象化双难与静态产品思维而影响乏力的六项症结，提出整合七个互依环节与持续知识交流的超越综合影响链（BSIC）以提升政策与实践采纳。
 > - [[Argument_Pampaka_2016_IJRME]] — IJRME 特刊导言：诊断大规模有效干预缺失与“萎靡感“，识别 agency 分配为核心哲学分歧，主张从“什么有效“转向“什么曾经有效，在哪里，如何，对谁
 > - [[Argument_Peterson_2016_IJRME]] — 以文献综述和美英 What Works 倡议对话为基础，提出以机制实验和改进网络为双重支柱的“什么有效 2.0“整合框架
 

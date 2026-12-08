@@ -1569,7 +1569,9 @@
     "Ayres, 2008": "Ayres, 2008",
     "Ayutthaya & Damrongpanit (2022)": "Ayutthaya & Damrongpanit, 2022",
     "Ayutthaya & Damrongpanit, 2022": "Ayutthaya & Damrongpanit, 2022",
+    "Azer (2015)": "Azer, 2015",
     "Azer (2017)": "Azer, 2017",
+    "Azer, 2015": "Azer, 2015",
     "Azer, 2017": "Azer, 2017",
     "Azevedo & Bernard (1995)": "Azevedo & Bernard, 1995",
     "Azevedo & Bernard, 1995": "Azevedo & Bernard, 1995",
@@ -4405,6 +4407,7 @@
     "Cabinet Office (2001)": "Cabinet Office, 2001",
     "Cabinet Office (2003)": "Cabinet Office, 2003",
     "Cabinet Office (2011)": "Cabinet Office, 2011",
+    "Cabinet Office (2014)": "Cabinet Office, 2014",
     "Cabinet Office (2018)": "Cabinet Office, 2018",
     "Cabinet Office, 1999a": "Cabinet Office, 1999a",
     "Cabinet Office, 1999b": "Cabinet Office, 1999b",
@@ -4412,6 +4415,7 @@
     "Cabinet Office, 2003": "Cabinet Office, 2003",
     "Cabinet Office, 2003a": "Cabinet Office, 2003",
     "Cabinet Office, 2011": "Cabinet Office, 2011",
+    "Cabinet Office, 2014": "Cabinet Office, 2014",
     "Cabinet Office, 2018": "Cabinet Office, 2018",
     "Cabral (1987)": "Cabral, 1987",
     "Cabral, 1987": "Cabral, 1987",
@@ -21614,7 +21618,9 @@
     "Pawson & Tilley (1997)": "Pawson & Tilley, 1997",
     "Pawson & Tilley, 1997": "Pawson & Tilley, 1997",
     "Pawson (2006)": "Pawson, 2006",
+    "Pawson (2010)": "Pawson, 2010",
     "Pawson, 2006": "Pawson, 2006",
+    "Pawson, 2010": "Pawson, 2010",
     "Payne (1992)": "Payne, 1992",
     "Payne (2008)": "Payne, 2008",
     "Payne et al. (1980)": "Payne et al., 1980",
@@ -43483,6 +43489,21 @@
       ],
       "title": ""
     },
+    "Azer, 2015": {
+      "aliases": [
+        "Azer, 2015",
+        "Azer (2015)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Azer, 2015"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
+      ],
+      "title": ""
+    },
     "Azer, 2017": {
       "aliases": [
         "Azer, 2017",
@@ -64708,6 +64729,21 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Policy Studies/Argument_Legrand_2012_PolStud.md",
         "wiki/facts/uk/Modernising Government.md"
+      ],
+      "title": ""
+    },
+    "Cabinet Office, 2014": {
+      "aliases": [
+        "Cabinet Office, 2014",
+        "Cabinet Office (2014)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Cabinet Office, 2014"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
       ],
       "title": ""
     },
@@ -190938,6 +190974,21 @@
         "wiki/theories/research-methodology/Realist Evaluation.md"
       ],
       "title": "Evidence-based policy: A realist perspective"
+    },
+    "Pawson, 2010": {
+      "aliases": [
+        "Pawson, 2010",
+        "Pawson (2010)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Pawson, 2010"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
+      ],
+      "title": ""
     },
     "Payne et al., 1980": {
       "aliases": [
