@@ -110,6 +110,8 @@
     "Aarnoutse, 1998": "Aarnoutse, 1998",
     "Aaron (2008)": "Aaron, 2008",
     "Aaron, 2008": "Aaron, 2008",
+    "Aarons et al. (2012)": "Aarons et al., 2012",
+    "Aarons et al., 2012": "Aarons et al., 2012",
     "Aarrevaara & Dobson (2016)": "Aarrevaara & Dobson, 2016",
     "Aarrevaara & Dobson, 2016": "Aarrevaara & Dobson, 2016",
     "Abadie (2005)": "Abadie, 2005",
@@ -275,6 +277,8 @@
     "Adekoya, 2023": "Adekoya, 2023",
     "Adelantado-Renau et al. (2019)": "Adelantado-Renau et al., 2019",
     "Adelantado-Renau et al., 2019": "Adelantado-Renau et al., 2019",
+    "Adelman & Taylor (1997)": "Adelman & Taylor, 1997",
+    "Adelman & Taylor, 1997": "Adelman & Taylor, 1997",
     "Adelman et al. (1980)": "Adelman et al., 1980",
     "Adelman et al., 1980": "Adelman et al., 1980",
     "Ademoglu et al. (2021)": "Ademoglu et al., 2021",
@@ -2706,6 +2710,8 @@
     "Berliner, 2007": "Berliner, 2007",
     "Berlinski (2009)": "Berlinski, 2009",
     "Berlinski, 2009": "Berlinski, 2009",
+    "Berman & McLaughlin (1975)": "Berman & McLaughlin, 1975",
+    "Berman & McLaughlin, 1975": "Berman & McLaughlin, 1975",
     "Berman & Pitman (2010)": "Berman & Pitman, 2010",
     "Berman & Pitman, 2010": "Berman & Pitman, 2010",
     "Berman (2000)": "Berman, 2000",
@@ -2984,8 +2990,10 @@
     "Bishop & Green, 2008": "Bishop & Green, 2008",
     "Bishop (2019)": "Bishop, 2019",
     "Bishop et al. (2003)": "Bishop et al., 2003",
+    "Bishop et al. (2010)": "Bishop et al., 2010",
     "Bishop et al. (2024)": "Bishop et al., 2024",
     "Bishop et al., 2003": "Bishop et al., 2003",
+    "Bishop et al., 2010": "Bishop et al., 2010",
     "Bishop et al., 2024": "Bishop et al., 2024",
     "Bishop, 2019": "Bishop, 2019",
     "Bisra et al. (2014)": "Bisra et al., 2014",
@@ -3060,6 +3068,8 @@
     "Blase & Fixsen, 2013": "Blase & Fixsen, 2013",
     "Blase & Fixsen, 2013a": "Blase & Fixsen, 2013",
     "Blase (1989)": "Blase, 1989",
+    "Blase et al. (2013)": "Blase et al., 2013",
+    "Blase et al., 2013": "Blase et al., 2013",
     "Blase, 1989": "Blase, 1989",
     "Blass (2001)": "Blass, 2001",
     "Blass, 2001": "Blass, 2001",
@@ -3671,7 +3681,9 @@
     "Brazziel & Terrell (1962)": "Brazziel & Terrell, 1962",
     "Brazziel & Terrell, 1962": "Brazziel & Terrell, 1962",
     "Breakspear (2012)": "Breakspear, 2012",
+    "Breakspear (2017)": "Breakspear, 2017",
     "Breakspear, 2012": "Breakspear, 2012",
+    "Breakspear, 2017": "Breakspear, 2017",
     "Breakwell (2000)": "Breakwell, 2000",
     "Breakwell, 2000": "Breakwell, 2000",
     "Brecher et al. (2000)": "Brecher et al., 2000",
@@ -5530,6 +5542,8 @@
     "Clark, 2025": "Clark, 2025",
     "Clarke & Dawson (1999)": "Clarke & Dawson, 1999",
     "Clarke & Dawson, 1999": "Clarke & Dawson, 1999",
+    "Clarke & Dede (2009)": "Clarke & Dede, 2009",
+    "Clarke & Dede, 2009": "Clarke & Dede, 2009",
     "Clarke & Thom (2011)": "Clarke & Thom, 2011",
     "Clarke & Thom, 2011": "Clarke & Thom, 2011",
     "Clarke (2005)": "Clarke, 2005",
@@ -5699,6 +5713,8 @@
     "Cohen & Levinthal, 1990": "Cohen & Levinthal, 1990",
     "Cohen & Manion (1994)": "Cohen & Manion, 1994",
     "Cohen & Manion, 1994": "Cohen & Manion, 1994",
+    "Cohen & Moffitt (2009)": "Cohen & Moffitt, 2009",
+    "Cohen & Moffitt, 2009": "Cohen & Moffitt, 2009",
     "Cohen & Nagel (1934)": "Cohen & Nagel, 1934",
     "Cohen & Nagel (1961)": "Cohen & Nagel, 1961",
     "Cohen & Nagel, 1934": "Cohen & Nagel, 1934",
@@ -6337,11 +6353,13 @@
     "Cuban (1986)": "Cuban, 1986",
     "Cuban (1988)": "Cuban, 1988",
     "Cuban (1992)": "Cuban, 1992",
+    "Cuban (1993)": "Cuban, 1993",
     "Cuban (1998)": "Cuban, 1998",
     "Cuban, 1984": "Cuban, 1984",
     "Cuban, 1986": "Cuban, 1986",
     "Cuban, 1988": "Cuban, 1988",
     "Cuban, 1992": "Cuban, 1992",
+    "Cuban, 1993": "Cuban, 1993",
     "Cuban, 1998": "Cuban, 1998",
     "Cui & Zheng (2018)": "Cui & Zheng, 2018",
     "Cui & Zheng, 2018": "Cui & Zheng, 2018",
@@ -9223,8 +9241,10 @@
     "Ford & Forman, 2006": "Ford & Forman, 2006",
     "Ford (2009)": "Ford, 2009",
     "Ford (2010)": "Ford, 2010",
+    "Ford (2017)": "Ford, 2017",
     "Ford, 2009": "Ford, 2009",
     "Ford, 2010": "Ford, 2010",
+    "Ford, 2017": "Ford, 2017",
     "Fordham & Ogbu (1986)": "Fordham & Ogbu, 1986",
     "Fordham & Ogbu, 1986": "Fordham & Ogbu, 1986",
     "Forestier et al. (2016)": "Forestier et al., 2016",
@@ -9683,12 +9703,16 @@
     "Fullan & Langworthy, 2014": "Fullan & Langworthy, 2014",
     "Fullan & Rincon-Gallardo (2016)": "Fullan & Rincon-Gallardo, 2016",
     "Fullan & Rincon-Gallardo, 2016": "Fullan & Rincon-Gallardo, 2016",
+    "Fullan & Scott (2014)": "Fullan & Scott, 2014",
+    "Fullan & Scott, 2014": "Fullan & Scott, 2014",
     "Fullan (1982)": "Fullan, 1982",
+    "Fullan (2000)": "Fullan, 2000",
     "Fullan (2007)": "Fullan, 2007",
     "Fullan (2010)": "Fullan, 2010",
     "Fullan (2011)": "Fullan, 2011",
     "Fullan (2016)": "Fullan, 2016",
     "Fullan, 1982": "Fullan, 1982",
+    "Fullan, 2000": "Fullan, 2000",
     "Fullan, 2007": "Fullan, 2007",
     "Fullan, 2010": "Fullan, 2010",
     "Fullan, 2011": "Fullan, 2011",
@@ -9831,8 +9855,10 @@
     "Galloway, 2003": "Galloway, 2003",
     "Galton & Simon (1980)": "Galton & Simon, 1980",
     "Galton & Simon, 1980": "Galton & Simon, 1980",
+    "Galton (1907)": "Galton, 1907",
     "Galton (2007)": "Galton, 2007",
     "Galton (2012)": "Galton, 2012",
+    "Galton, 1907": "Galton, 1907",
     "Galton, 2007": "Galton, 2007",
     "Galton, 2012": "Galton, 2012",
     "Galtung & Ruge (1965)": "Galtung & Ruge, 1965",
@@ -9973,7 +9999,9 @@
     "Gautschi, 2013": "Gautschi, 2013",
     "Gavin Brown (2004)": "Gavin Brown, 2004",
     "Gavin Brown, 2004": "Gavin Brown, 2004",
+    "Gawande (2010)": "Gawande, 2010",
     "Gawande (2012)": "Gawande, 2012",
+    "Gawande, 2010": "Gawande, 2010",
     "Gawande, 2012": "Gawande, 2012",
     "Gawer & Cusumano (2002)": "Gawer & Cusumano, 2002",
     "Gawer & Cusumano, 2002": "Gawer & Cusumano, 2002",
@@ -11665,6 +11693,8 @@
     "Hao et al., 2021": "Hao et al., 2021",
     "Harald Haarmann (1990)": "Harald Haarmann, 1990",
     "Harald Haarmann, 1990": "Harald Haarmann, 1990",
+    "Harari (2019)": "Harari, 2019",
+    "Harari, 2019": "Harari, 2019",
     "Haraway (2016)": "Haraway, 2016",
     "Haraway, 2016": "Haraway, 2016",
     "Harbison & Myers (1964)": "Harbison & Myers, 1964",
@@ -12565,7 +12595,9 @@
     "Hofmann & Ilie, 2022": "Hofmann & Ilie, 2022",
     "Hofmann et al. (2012)": "Hofmann et al., 2012",
     "Hofmann et al., 2012": "Hofmann et al., 2012",
+    "Hofstadter (1999)": "Hofstadter, 1999",
     "Hofstadter (2023)": "Hofstadter, 2023",
+    "Hofstadter, 1999": "Hofstadter, 1999",
     "Hofstadter, 2023": "Hofstadter, 2023",
     "Hofstede & Bond (1984)": "Hofstede & Bond, 1984",
     "Hofstede & Bond, 1984": "Hofstede & Bond, 1984",
@@ -13634,6 +13666,8 @@
     "Jeff Sommers, 2011": "Jeff Sommers, 2011",
     "Jeffers (1990)": "Jeffers, 1990",
     "Jeffers, 1990": "Jeffers, 1990",
+    "Jefferson & Anderson (2017)": "Jefferson & Anderson, 2017",
+    "Jefferson & Anderson, 2017": "Jefferson & Anderson, 2017",
     "Jeffes (2013)": "Jeffes, 2013",
     "Jeffes (2016)": "Jeffes, 2016",
     "Jeffes, 2013": "Jeffes, 2013",
@@ -14330,6 +14364,8 @@
     "Kang et al., 2007": "Kang et al., 2007",
     "Kang et al., 2021": "Kang et al., 2021",
     "Kang, 2002": "Kang, 2002",
+    "Kania & Kramer (2011)": "Kania & Kramer, 2011",
+    "Kania & Kramer, 2011": "Kania & Kramer, 2011",
     "Kaniel (1992)": "Kaniel, 1992",
     "Kaniel (2000)": "Kaniel, 2000",
     "Kaniel, 1992": "Kaniel, 1992",
@@ -14680,6 +14716,7 @@
     "Kelly (1987)": "Kelly, 1987",
     "Kelly (1989)": "Kelly, 1989",
     "Kelly (2007)": "Kelly, 2007",
+    "Kelly (2012)": "Kelly, 2012",
     "Kelly (2014a)": "Kelly, 2014a",
     "Kelly (2014b)": "Kelly, 2014b",
     "Kelly (2016)": "Kelly, 2016",
@@ -14693,6 +14730,7 @@
     "Kelly, 1989": "Kelly, 1989",
     "Kelly, 1989a": "Kelly, 1989",
     "Kelly, 2007": "Kelly, 2007",
+    "Kelly, 2012": "Kelly, 2012",
     "Kelly, 2014a": "Kelly, 2014a",
     "Kelly, 2014b": "Kelly, 2014b",
     "Kelly, 2016": "Kelly, 2016",
@@ -15269,6 +15307,8 @@
     "Knorr Cetina (1999)": "Knorr Cetina, 1999",
     "Knorr Cetina, 1999": "Knorr Cetina, 1999",
     "Knorr, 1977": "Knorr, 1977",
+    "Knoster (1991)": "Knoster, 1991",
+    "Knoster, 1991": "Knoster, 1991",
     "Knott & Wildavsky (1991)": "Knott & Wildavsky, 1991",
     "Knott & Wildavsky, 1991": "Knott & Wildavsky, 1991",
     "Knudsen et al. (1993)": "Knudsen et al., 1993",
@@ -16309,6 +16349,8 @@
     "LeJeune, 2002": "LeJeune, 2002",
     "LeLorier et al. (1997)": "LeLorier et al., 1997",
     "LeLorier et al., 1997": "LeLorier et al., 1997",
+    "LeMahieu et al. (2017)": "LeMahieu et al., 2017",
+    "LeMahieu et al., 2017": "LeMahieu et al., 2017",
     "LeNoir (1989)": "LeNoir, 1989",
     "LeNoir, 1989": "LeNoir, 1989",
     "LePine et al. (2005)": "LePine et al., 2005",
@@ -18683,6 +18725,8 @@
     "Meadows, 2014": "Meadows, 2014",
     "Means & Harris (2013)": "Means & Harris, 2013",
     "Means & Harris, 2013": "Means & Harris, 2013",
+    "Means & Penuel (2005)": "Means & Penuel, 2005",
+    "Means & Penuel, 2005": "Means & Penuel, 2005",
     "Means et al. (2009)": "Means et al., 2009",
     "Means et al. (2013)": "Means et al., 2013",
     "Means et al., 2009": "Means et al., 2009",
@@ -18955,6 +18999,8 @@
     "Meyer, 2019": "Meyer, 2019",
     "Meyerhöfer (2005)": "Meyerhöfer, 2005",
     "Meyerhöfer, 2005": "Meyerhöfer, 2005",
+    "Meyers et al. (2012)": "Meyers et al., 2012",
+    "Meyers et al., 2012": "Meyers et al., 2012",
     "Mezcua-Hidalgo (2019)": "Mezcua-Hidalgo, 2019",
     "Mezcua-Hidalgo, 2019": "Mezcua-Hidalgo, 2019",
     "Mezirow (1991)": "Mezirow, 1991",
@@ -19399,6 +19445,8 @@
     "Morandi, 2013": "Morandi, 2013",
     "Moravcsik (1998)": "Moravcsik, 1998",
     "Moravcsik, 1998": "Moravcsik, 1998",
+    "Morel et al. (2019)": "Morel et al., 2019",
+    "Morel et al., 2019": "Morel et al., 2019",
     "Moreno (1934)": "Moreno, 1934",
     "Moreno (1939)": "Moreno, 1939",
     "Moreno (2004)": "Moreno, 2004",
@@ -20813,7 +20861,9 @@
     "Ohmae, 1990": "Ohmae, 1990",
     "Ohmae, 1996": "Ohmae, 1996",
     "Ohno (1978)": "Ohno, 1978",
+    "Ohno (1988)": "Ohno, 1988",
     "Ohno, 1978": "Ohno, 1978",
+    "Ohno, 1988": "Ohno, 1988",
     "Ohtani & Hisasaka (2018)": "Ohtani & Hisasaka, 2018",
     "Ohtani & Hisasaka, 2018": "Ohtani & Hisasaka, 2018",
     "Oja & Smulyan (1989)": "Oja & Smulyan, 1989",
@@ -21361,6 +21411,8 @@
     "Parviainen et al., 2017": "Parviainen et al., 2017",
     "Pascal Bruckner (1986)": "Pascal Bruckner, 1986",
     "Pascal Bruckner, 1986": "Pascal Bruckner, 1986",
+    "Pascale et al. (2010)": "Pascale et al., 2010",
+    "Pascale et al., 2010": "Pascale et al., 2010",
     "Pascarella & Terenzini (2005)": "Pascarella & Terenzini, 2005",
     "Pascarella & Terenzini, 2005": "Pascarella & Terenzini, 2005",
     "Paschal et al. (1984)": "Paschal et al., 1984",
@@ -22364,6 +22416,8 @@
     "Pritchard, 2009": "Pritchard, 2009",
     "Pritchard, 2014": "Pritchard, 2014",
     "Pritchett (2002)": "Pritchett, 2002",
+    "Pritchett et al. (2013)": "Pritchett et al., 2013",
+    "Pritchett et al., 2013": "Pritchett et al., 2013",
     "Pritchett, 2002": "Pritchett, 2002",
     "Pro Bono Economics (2016)": "Pro Bono Economics, 2016",
     "Pro Bono Economics, 2016": "Pro Bono Economics, 2016",
@@ -23403,6 +23457,7 @@
     "Robinson (2004)": "Robinson, 2004",
     "Robinson (2011)": "Robinson, 2011",
     "Robinson (2016)": "Robinson, 2016",
+    "Robinson (2018)": "Robinson, 2018",
     "Robinson et al. (2007)": "Robinson et al., 2007",
     "Robinson et al. (2008a)": "Robinson et al., 2008a",
     "Robinson et al. (2008b)": "Robinson et al., 2008b",
@@ -23423,6 +23478,7 @@
     "Robinson, 2004": "Robinson, 2004",
     "Robinson, 2011": "Robinson, 2011",
     "Robinson, 2016": "Robinson, 2016",
+    "Robinson, 2018": "Robinson, 2018",
     "Robinson-Smith (2019)": "Robinson-Smith, 2019",
     "Robinson-Smith, 2019": "Robinson-Smith, 2019",
     "Robitaille (1990)": "Robitaille, 1990",
@@ -23767,6 +23823,8 @@
     "Rouvroy, 2013": "Rouvroy, 2013",
     "Rowan Williams (2018)": "Rowan Williams, 2018",
     "Rowan Williams, 2018": "Rowan Williams, 2018",
+    "Rowan et al. (2009)": "Rowan et al., 2009",
+    "Rowan et al., 2009": "Rowan et al., 2009",
     "Rowe & Perry (2019)": "Rowe & Perry, 2019",
     "Rowe & Perry (2020)": "Rowe & Perry, 2020",
     "Rowe & Perry (2021)": "Rowe & Perry, 2021",
@@ -24674,6 +24732,7 @@
     "Schneider (1961)": "Schneider, 1961",
     "Schneider (1992)": "Schneider, 1992",
     "Schneider (2000)": "Schneider, 2000",
+    "Schneider (2014)": "Schneider, 2014",
     "Schneider (2018)": "Schneider, 2018",
     "Schneider (2020)": "Schneider, 2020",
     "Schneider (2021)": "Schneider, 2021",
@@ -24688,6 +24747,7 @@
     "Schneider, 1961": "Schneider, 1961",
     "Schneider, 1992": "Schneider, 1992",
     "Schneider, 2000": "Schneider, 2000",
+    "Schneider, 2014": "Schneider, 2014",
     "Schneider, 2018": "Schneider, 2018",
     "Schneider, 2020": "Schneider, 2020",
     "Schneider, 2021": "Schneider, 2021",
@@ -25835,6 +25895,8 @@
     "Sloane & Dilger, 2005": "Sloane & Dilger, 2005",
     "Sloane & Gorard (2003)": "Sloane & Gorard, 2003",
     "Sloane & Gorard, 2003": "Sloane & Gorard, 2003",
+    "Sloane (2005)": "Sloane, 2005",
+    "Sloane, 2005": "Sloane, 2005",
     "Slotta & Linn (2009)": "Slotta & Linn, 2009",
     "Slotta & Linn, 2009": "Slotta & Linn, 2009",
     "Smale-Jacobse et al. (2019)": "Smale-Jacobse et al., 2019",
@@ -26758,6 +26820,8 @@
     "Strike, 1990": "Strike, 1990",
     "Stringer et al. (2008)": "Stringer et al., 2008",
     "Stringer et al., 2008": "Stringer et al., 2008",
+    "Stringfield & Datnow (1998)": "Stringfield & Datnow, 1998",
+    "Stringfield & Datnow, 1998": "Stringfield & Datnow, 1998",
     "Strobel & Van Barneveld (2009)": "Strobel & Van Barneveld, 2009",
     "Strobel & Van Barneveld, 2009": "Strobel & Van Barneveld, 2009",
     "Strobl et al. (2024)": "Strobl et al., 2024",
@@ -28281,6 +28345,8 @@
     "UIDP, 2012": "UIDP, 2012",
     "UIDP, 2019": "UIDP, 2019",
     "UIDP, 2024": "UIDP, 2024",
+    "UIS (2019)": "UIS, 2019",
+    "UIS, 2019": "UIS, 2019",
     "UK Parliament (2021)": "UK Parliament, 2021",
     "UK Parliament, 2021": "UK Parliament, 2021",
     "UNCTAD (2016)": "UNCTAD, 2016",
@@ -28309,6 +28375,8 @@
     "UNESCO Institute for Statistics, 2013": "UNESCO Institute for Statistics, 2013",
     "UNESCO International José Martí Prize (2009)": "UNESCO International José Martí Prize, 2009",
     "UNESCO International José Martí Prize, 2009": "UNESCO International José Martí Prize, 2009",
+    "UNESCO UIS (2018)": "UNESCO UIS, 2018",
+    "UNESCO UIS, 2018": "UNESCO UIS, 2018",
     "UNESCO, 1945": "UNESCO, 1945",
     "UNESCO, 1974": "UNESCO, 1974",
     "UNESCO, 1990": "UNESCO, 1990",
@@ -32662,6 +32730,21 @@
       "seen_in": [],
       "title": "Diagnosis and treatment of reading disabilities based on the component model of reading  An alternative to the discrepancy model of LD"
     },
+    "Aarons et al., 2012": {
+      "aliases": [
+        "Aarons et al., 2012",
+        "Aarons et al. (2012)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Aarons et al., 2012"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md"
+      ],
+      "title": ""
+    },
     "Aarrevaara & Dobson, 2016": {
       "aliases": [
         "Aarrevaara & Dobson, 2016",
@@ -33858,6 +33941,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Association between screen media use and academic performance among children and adolescents: a systematic review and meta-analysis"
+    },
+    "Adelman & Taylor, 1997": {
+      "aliases": [
+        "Adelman & Taylor, 1997",
+        "Adelman & Taylor (1997)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Adelman & Taylor, 1997"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md"
+      ],
+      "title": ""
     },
     "Adelman et al., 1980": {
       "aliases": [
@@ -46565,6 +46663,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Deng_2016_CE.md",
         "wiki/arguments/journal-articles/Journal of Educational Change/Argument_Barrenechea_2023_JEC.md",
+        "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md",
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md",
         "wiki/concepts/educational-policy-reform/Deliverology.md"
       ],
@@ -51787,6 +51886,21 @@
       "seen_in": [],
       "title": "The effect of pre-primary education on primary school performance"
     },
+    "Berman & McLaughlin, 1975": {
+      "aliases": [
+        "Berman & McLaughlin, 1975",
+        "Berman & McLaughlin (1975)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Berman & McLaughlin, 1975"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md"
+      ],
+      "title": ""
+    },
     "Berman & Pitman, 2010": {
       "aliases": [
         "Berman & Pitman, 2010",
@@ -53869,6 +53983,21 @@
       ],
       "title": ""
     },
+    "Bishop et al., 2010": {
+      "aliases": [
+        "Bishop et al., 2010",
+        "Bishop et al. (2010)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Bishop et al., 2010"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md"
+      ],
+      "title": ""
+    },
     "Bishop et al., 2024": {
       "aliases": [
         "Bishop et al., 2024",
@@ -54398,6 +54527,21 @@
         "wiki/arguments/reports-policy-documents/Argument_Cowen_2015_CHESS.md"
       ],
       "title": "ImpleMap: Exploring the Implementation Landscape"
+    },
+    "Blase et al., 2013": {
+      "aliases": [
+        "Blase et al., 2013",
+        "Blase et al. (2013)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Blase et al., 2013"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md"
+      ],
+      "title": ""
     },
     "Blase, 1989": {
       "aliases": [
@@ -59030,6 +59174,21 @@
       ],
       "title": "The Policy Impact of PISA: An Exploration of the Normative Effects of International Benchmarking in School System Performance"
     },
+    "Breakspear, 2017": {
+      "aliases": [
+        "Breakspear, 2017",
+        "Breakspear (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Breakspear, 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md"
+      ],
+      "title": ""
+    },
     "Breakwell, 2000": {
       "aliases": [
         "Breakwell, 2000",
@@ -61573,6 +61732,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/British Educational Research Journal/Argument_Wrigley_2018_BERJ.md",
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Peterson_2016_IJRME.md",
+        "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md",
         "wiki/concepts/educational-philosophy/Technical Rationality.md",
         "wiki/concepts/educational-policy-reform/Practice-Based Evidence.md",
         "wiki/methods/mixed/Improvement Science.md",
@@ -72645,6 +72805,21 @@
       ],
       "title": ""
     },
+    "Clarke & Dede, 2009": {
+      "aliases": [
+        "Clarke & Dede, 2009",
+        "Clarke & Dede (2009)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Clarke & Dede, 2009"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md"
+      ],
+      "title": ""
+    },
     "Clarke & Thom, 2011": {
       "aliases": [
         "Clarke & Thom, 2011",
@@ -73857,6 +74032,21 @@
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18.md"
       ],
       "title": "Research Methods in Education"
+    },
+    "Cohen & Moffitt, 2009": {
+      "aliases": [
+        "Cohen & Moffitt, 2009",
+        "Cohen & Moffitt (2009)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Cohen & Moffitt, 2009"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md"
+      ],
+      "title": ""
     },
     "Cohen & Nagel, 1934": {
       "aliases": [
@@ -78601,6 +78791,21 @@
         "wiki/concepts/educational-philosophy/Progressive Education.md",
         "wiki/persons/us/Larry Cuban.md",
         "wiki/theories/curriculum/Cuban's Curriculum Change Theory.md"
+      ],
+      "title": ""
+    },
+    "Cuban, 1993": {
+      "aliases": [
+        "Cuban, 1993",
+        "Cuban (1993)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Cuban, 1993"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md"
       ],
       "title": ""
     },
@@ -99832,6 +100037,21 @@
       "seen_in": [],
       "title": "Impact of a school-based behavioral modification program on indicators of academic achievement for secondary students with serious emotional disturbance"
     },
+    "Ford, 2017": {
+      "aliases": [
+        "Ford, 2017",
+        "Ford (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Ford, 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md"
+      ],
+      "title": ""
+    },
     "Fordham & Ogbu, 1986": {
       "aliases": [
         "Fordham & Ogbu, 1986",
@@ -103181,6 +103401,21 @@
       ],
       "title": ""
     },
+    "Fullan & Scott, 2014": {
+      "aliases": [
+        "Fullan & Scott, 2014",
+        "Fullan & Scott (2014)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Fullan & Scott, 2014"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md"
+      ],
+      "title": ""
+    },
     "Fullan, 1982": {
       "aliases": [
         "Fullan, 1982",
@@ -103195,6 +103430,21 @@
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_AsGoodAsGold.md"
       ],
       "title": "The meaning of educational change"
+    },
+    "Fullan, 2000": {
+      "aliases": [
+        "Fullan, 2000",
+        "Fullan (2000)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Fullan, 2000"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md"
+      ],
+      "title": ""
     },
     "Fullan, 2007": {
       "aliases": [
@@ -104258,6 +104508,21 @@
       ],
       "title": ""
     },
+    "Galton, 1907": {
+      "aliases": [
+        "Galton, 1907",
+        "Galton (1907)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Galton, 1907"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md"
+      ],
+      "title": ""
+    },
     "Galton, 2007": {
       "aliases": [
         "Galton, 2007",
@@ -105283,6 +105548,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/reports-policy-documents/Argument_Hattie_2005_ACER.md"
+      ],
+      "title": ""
+    },
+    "Gawande, 2010": {
+      "aliases": [
+        "Gawande, 2010",
+        "Gawande (2010)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Gawande, 2010"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md"
       ],
       "title": ""
     },
@@ -117863,6 +118143,21 @@
       ],
       "title": ""
     },
+    "Harari, 2019": {
+      "aliases": [
+        "Harari, 2019",
+        "Harari (2019)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Harari, 2019"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md"
+      ],
+      "title": ""
+    },
     "Haraway, 2016": {
       "aliases": [
         "Haraway, 2016",
@@ -118040,6 +118335,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md",
         "wiki/concepts/comparative-education/Professional Capital.md"
       ],
       "title": ""
@@ -119436,7 +119732,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md"
+        "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md",
+        "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md"
       ],
       "title": ""
     },
@@ -119944,6 +120241,7 @@
       "seen_in": [
         "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md",
         "wiki/arguments/journal-articles/Journal of Educational Psychology/Argument_Cartiff_2021_JEP.md",
+        "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md",
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_AsGoodAsGold.md",
         "wiki/concepts/educational-policy-reform/Class Size.md",
         "wiki/concepts/instruction-pedagogy/Feedback.md",
@@ -124648,6 +124946,21 @@
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md"
       ],
       "title": "The efficacy of cognitive behavioral therapy: A review of meta-analyses"
+    },
+    "Hofstadter, 1999": {
+      "aliases": [
+        "Hofstadter, 1999",
+        "Hofstadter (1999)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Hofstadter, 1999"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md"
+      ],
+      "title": ""
     },
     "Hofstadter, 2023": {
       "aliases": [
@@ -132442,6 +132755,21 @@
       "seen_in": [],
       "title": "A comparative study of metacognitive strategies in eighth-grade reading improvement students"
     },
+    "Jefferson & Anderson, 2017": {
+      "aliases": [
+        "Jefferson & Anderson, 2017",
+        "Jefferson & Anderson (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Jefferson & Anderson, 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md"
+      ],
+      "title": ""
+    },
     "Jeffes, 2013": {
       "aliases": [
         "Jeffes, 2013",
@@ -137420,6 +137748,21 @@
       "seen_in": [],
       "title": "A meta-analysis of graphic organizer interventions for students with learning disabilities"
     },
+    "Kania & Kramer, 2011": {
+      "aliases": [
+        "Kania & Kramer, 2011",
+        "Kania & Kramer (2011)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Kania & Kramer, 2011"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md"
+      ],
+      "title": ""
+    },
     "Kaniel, 1992": {
       "aliases": [
         "Kaniel, 1992",
@@ -140042,6 +140385,21 @@
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch21.md",
         "wiki/methods/qualitative/Projection Technique.md"
+      ],
+      "title": ""
+    },
+    "Kelly, 2012": {
+      "aliases": [
+        "Kelly, 2012",
+        "Kelly (2012)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Kelly, 2012"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md"
       ],
       "title": ""
     },
@@ -144322,6 +144680,21 @@
         "wiki/arguments/journal-articles/European Educational Research Journal/Argument_Dedering_2009_EERJ.md",
         "wiki/concepts/educational-policy-reform/Conceptual, Instrumental, and Symbolic Use of Research.md",
         "wiki/persons/us/Carol Weiss.md"
+      ],
+      "title": ""
+    },
+    "Knoster, 1991": {
+      "aliases": [
+        "Knoster, 1991",
+        "Knoster (1991)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Knoster, 1991"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md"
       ],
       "title": ""
     },
@@ -151871,6 +152244,21 @@
       "seen_in": [
         "wiki/concepts/research-methodology/Critique of Meta-analysis.md",
         "wiki/concepts/research-methodology/Critique of Meta-meta-analysis.md"
+      ],
+      "title": ""
+    },
+    "LeMahieu et al., 2017": {
+      "aliases": [
+        "LeMahieu et al., 2017",
+        "LeMahieu et al. (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "LeMahieu et al., 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md"
       ],
       "title": ""
     },
@@ -169037,6 +169425,21 @@
       ],
       "title": ""
     },
+    "Means & Penuel, 2005": {
+      "aliases": [
+        "Means & Penuel, 2005",
+        "Means & Penuel (2005)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Means & Penuel, 2005"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md"
+      ],
+      "title": ""
+    },
     "Means et al., 2009": {
       "aliases": [
         "Means et al., 2009",
@@ -171024,6 +171427,21 @@
         "wiki/arguments/journal-articles/European Educational Research Journal/Argument_Hopmann_2007_EERJ.md"
       ],
       "title": "Tests im Test: Das Beispiel PISA"
+    },
+    "Meyers et al., 2012": {
+      "aliases": [
+        "Meyers et al., 2012",
+        "Meyers et al. (2012)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Meyers et al., 2012"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md"
+      ],
+      "title": ""
     },
     "Mezcua-Hidalgo, 2019": {
       "aliases": [
@@ -174302,6 +174720,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/theories/comparative-education/Multi-Level Governance.md"
+      ],
+      "title": ""
+    },
+    "Morel et al., 2019": {
+      "aliases": [
+        "Morel et al., 2019",
+        "Morel et al. (2019)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Morel et al., 2019"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md"
       ],
       "title": ""
     },
@@ -184087,6 +184520,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Humanities and Social Sciences Communications/Argument_Li_2025_HSSC.md",
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md",
+        "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md",
         "wiki/concepts/educational-policy-reform/21st Century Skills and Competencies Discourse.md"
       ],
       "title": ""
@@ -184844,6 +185278,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/persons/japan/Taiichi Ohno.md"
+      ],
+      "title": ""
+    },
+    "Ohno, 1988": {
+      "aliases": [
+        "Ohno, 1988",
+        "Ohno (1988)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Ohno, 1988"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md"
       ],
       "title": ""
     },
@@ -188815,6 +189264,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Karp_Zamiska_2025_Technological_Republic/Argument_Karp_Zamiska_2025_Technological_Republic_Ch05.md"
+      ],
+      "title": ""
+    },
+    "Pascale et al., 2010": {
+      "aliases": [
+        "Pascale et al., 2010",
+        "Pascale et al. (2010)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Pascale et al., 2010"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md"
       ],
       "title": ""
     },
@@ -195949,6 +196413,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md",
         "wiki/concepts/educational-policy-reform/Implementation Science.md"
       ],
       "title": ""
@@ -196276,6 +196741,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Episteme/Argument_Naeem_2026_Episteme.md"
+      ],
+      "title": ""
+    },
+    "Pritchett et al., 2013": {
+      "aliases": [
+        "Pritchett et al., 2013",
+        "Pritchett et al. (2013)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Pritchett et al., 2013"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md"
       ],
       "title": ""
     },
@@ -203928,6 +204408,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md",
         "wiki/facts/new-zealand/Best Evidence Synthesis.md"
       ],
       "title": ""
@@ -204065,6 +204546,21 @@
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Edovald_Nevill_2021_ECNUROE.md",
         "wiki/facts/uk/Teensleep.md",
         "wiki/methods/quantitative/Randomised Controlled Trials.md"
+      ],
+      "title": ""
+    },
+    "Robinson, 2018": {
+      "aliases": [
+        "Robinson, 2018",
+        "Robinson (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Robinson, 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md"
       ],
       "title": ""
     },
@@ -206602,6 +207098,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Karp_Zamiska_2025_Technological_Republic/Argument_Karp_Zamiska_2025_Technological_Republic_Ch17.md"
+      ],
+      "title": ""
+    },
+    "Rowan et al., 2009": {
+      "aliases": [
+        "Rowan et al., 2009",
+        "Rowan et al. (2009)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Rowan et al., 2009"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md"
       ],
       "title": ""
     },
@@ -213371,6 +213882,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Training phonological skills and letter knowledge in children at risk for dyslexia: A comparison of three kindergarten intervention programs"
+    },
+    "Schneider, 2014": {
+      "aliases": [
+        "Schneider, 2014",
+        "Schneider (2014)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Schneider, 2014"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md"
+      ],
+      "title": ""
     },
     "Schneider, 2018": {
       "aliases": [
@@ -221808,6 +222334,21 @@
       ],
       "title": ""
     },
+    "Sloane, 2005": {
+      "aliases": [
+        "Sloane, 2005",
+        "Sloane (2005)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Sloane, 2005"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md"
+      ],
+      "title": ""
+    },
     "Slotta & Linn, 2009": {
       "aliases": [
         "Slotta & Linn, 2009",
@@ -228591,6 +229132,21 @@
         "wiki/concepts/science-policy/Citation Distribution.md",
         "wiki/concepts/science-policy/Citation Expiration Date.md",
         "wiki/methods/quantitative/Prospective Citation Analysis.md"
+      ],
+      "title": ""
+    },
+    "Stringfield & Datnow, 1998": {
+      "aliases": [
+        "Stringfield & Datnow, 1998",
+        "Stringfield & Datnow (1998)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Stringfield & Datnow, 1998"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md"
       ],
       "title": ""
     },
@@ -235565,7 +236121,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Leadership and Policy in Schools/Argument_Brown_Greany_2018_LPS.md"
+        "wiki/arguments/journal-articles/Leadership and Policy in Schools/Argument_Brown_Greany_2018_LPS.md",
+        "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md"
       ],
       "title": ""
     },
@@ -239615,6 +240172,21 @@
       ],
       "title": ""
     },
+    "UIS, 2019": {
+      "aliases": [
+        "UIS, 2019",
+        "UIS (2019)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "UIS, 2019"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md"
+      ],
+      "title": ""
+    },
     "UK Parliament, 2021": {
       "aliases": [
         "UK Parliament, 2021",
@@ -239768,6 +240340,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/persons/argentina/Atilio Borón.md"
+      ],
+      "title": ""
+    },
+    "UNESCO UIS, 2018": {
+      "aliases": [
+        "UNESCO UIS, 2018",
+        "UNESCO UIS (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "UNESCO UIS, 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md"
       ],
       "title": ""
     },
@@ -245418,6 +246005,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md",
         "wiki/concepts/educational-policy-reform/Implementation Science.md"
       ],
       "title": ""

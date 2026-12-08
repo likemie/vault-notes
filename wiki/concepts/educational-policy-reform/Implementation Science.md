@@ -4,7 +4,7 @@ aliases:
   - 实施科学
   - 教育实施科学
   - Implementation Science in Education
-summary: "研究循证干预与政策方案如何在真实组织和课堂环境中被采纳、调适、实施与规模化的跨学科领域，关注实施过程、实践者信念及多方协同问责。"
+summary: "研究循证干预与政策方案如何在真实学校和课堂环境中落地、维持与规模化的跨学科领域，关注表层政策与深层课堂的贯通、实施过程质量、实践者信念对话及研究者与执行者的共同问责。"
 type: concept
 domain: "educational-policy-reform"
 related_count: 0
@@ -63,7 +63,18 @@ updated: 2026-12-08
 > - **1960 年代起 — 卫生健康领域的实施科学兴起** 由于实证有效的医疗干预在初级保健实践中屡屡未能产生预期成效，卫生健康领域率先系统化发展出推广与规模化实施方法（Pressman & Wildawsky, 1984; Wandersman et al., 2008）。
 > - **2012 年 — 教育心理学实施科学专著出版** 凯利（B. Kelly）与珀金斯（D. F. Perkins）主编的《教育心理学实施科学手册》出版，标志着教育领域开始系统整理实施心理学研究[[Argument_Hamilton_Hattie_2021_Corwin|(Hamilton & Hattie, 2021, p. 7)]]。
 > - **2010–2018 年 — 多种教育改进方法论涌现** [[Deliverology|交付学]]、[[Spirals of Inquiry|探究螺旋]]、积极偏差（Positive Deviance）、教育敏捷方法（Agile for Education）、减少变革以增进改进（Reduce Change to Increase Improvement）、六边形工具（Hexagon Tool）与改进科学《学习改进》（Learning to Improve）等在多国试点，但尚缺乏跨方法论规模化成效的元分析对比。[[Argument_Hamilton_Hattie_2021_Corwin|(Hamilton & Hattie, 2021, pp. 7–9)]]
-> - **2021 年 — 整合为结构化改进流程** [[Arran Hamilton|阿兰·汉密尔顿]]（Arran Hamilton）与[[John Hattie|约翰·哈蒂]]（John Hattie）综合上述方法论的核心要素，提出[[Visible Learning G.O.L.D. Model|可见的学习 G.O.L.D. 模型]]，尝试为大规模教育改进提供兼顾本地诊断、方案微调与实时评估的操作框架。[[Argument_Hamilton_Hattie_2021_Corwin|(Hamilton & Hattie, 2021, pp. 9–10)]]
+> - **2021 年 — 整合为结构化改进流程** 阿兰·汉密尔顿（Arran Hamilton）与[[John Hattie|约翰·哈蒂]]（John Hattie）综合上述方法论的核心要素，提出[[Visible Learning G.O.L.D. Model|可见的学习 G.O.L.D. 模型]]，尝试为大规模教育改进提供兼顾本地诊断、方案微调与实时评估的操作框架。[[Argument_Hamilton_Hattie_2021_Corwin|(Hamilton & Hattie, 2021, pp. 9–10)]]
+
+> [!row-contrast] 教育实施科学中的七类典型改进方法论比较（pp. 7–9）
+> | 方法论 | 核心侧重 | 优势与局限 |
+> |---|---|---|
+> | **[[Deliverology\|交付学]]** | 自上而下的规模化保真交付 | 强于治理与执行监控，弱于干预筛选与信念对话。 |
+> | **积极偏差** | 挖掘并复制基层积极异类 | 善于推广局部亮点，缺乏问题筛选与跨校复制机制。 |
+> | **[[Spirals of Inquiry\|探究螺旋]]** | 一线六步行动研究循环 | 强于问题识别与尊重信念，弱于系统实施与规模化。 |
+> | **教育敏捷方法** | 教学冲刺等快速迭代循环 | 利于校本或学科团队快速试错，驱动全系统改革效力有限。 |
+> | **减少变革以增进改进** | 高选择性聚焦与行动理论对话 | 深刻介入教师信念，缺少具体落地、评估与规模化流程。 |
+> | **六边形工具** | 六维度筛选预设循证项目 | 适合单校选型，不涵盖选定后的实施与评估支持。 |
+> | **学习改进** | 本地起步、假设检验与敏捷周期 | 工具链完整且引入外部教练，跨方法规模化成效仍缺元分析。 |
 
 ---
 
@@ -78,7 +89,6 @@ updated: 2026-12-08
 > | [[Spirals of Inquiry]] | 概念 | 面向一线教育者的六步改进循环，强于问题识别与利益相关者信念吸纳。 |
 > | [[Visible Learning G.O.L.D. Model]] | 方法 | 整合多类教育改进方法论与实施科学原则的四阶段操作框架。 |
 > | [[Implementation and Process Evaluation]] | 方法 | 实施科学在项目评估阶段依赖的混合方法诊断设计。 |
-> | [[Arran Hamilton]] | 人物 | 推动实施科学原则融入可见的学习改进体系的核心研究者与顾问。 |
 > | [[John Hattie]] | 人物 | 将可见的学习实证数据库与教育实施科学结合的共同提出者。 |
 
 ---
