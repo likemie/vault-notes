@@ -33,9 +33,7 @@ related_concepts:
   - "[[Epistemology]]"
   - "[[Reflexivity]]"
   - "[[Document]]"
-  - "[[Social Economy]]"
   - "[[Research Utilization]]"
-  - "[[Champ]]"
   - "[[Primary and Secondary Documents]]"
   - "[[Problem Finding]]"
   - "[[Theories of Policy Change]]"
@@ -44,7 +42,6 @@ related_concepts:
   - "[[Literature Search]]"
   - "[[Publication Bias]]"
   - "[[Deliberate Practice]]"
-  - "[[Grand Theory]]"
   - "[[Abstract]]"
   - "[[Research Question]]"
   - "[[Knowledge Transfer]]"
@@ -56,13 +53,14 @@ related_methods:
   - "[[Systematic Review]]"
   - "[[Meta-analysis]]"
   - "[[Research Synthesis]]"
-  - "[[Implementation and Process Evaluation]]"
   - "[[Effect Size]]"
   - "[[Experimental Research]]"
   - "[[Random-Effects Model]]"
+  - "[[Scoping Review]]"
   - "[[Funnel Plot]]"
   - "[[Qualitative Research]]"
   - "[[Case Study]]"
+  - "[[Implementation and Process Evaluation]]"
 related_instruments:
   - "[[PRISMA]]"
 related_persons:
@@ -92,7 +90,7 @@ title: "Argument_Green_2016_IJRME"
 argument_key: "Argument_Green_2016_IJRME"
 argument_display_title: "Beyond synthesis: Augmenting systematic review procedures with practical principles to optimise impact and uptake in educational policy and practice"
 argument_kind: "journal-article"
-argument_related_count: 53
+argument_related_count: 51
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -144,7 +142,7 @@ issuing_organization: ""
 > |----------|------|
 > | **政策与评估材料** | 英国[[Research Excellence Framework\|科研卓越框架]]（Research Excellence Framework, REF）2014 年 6,975 项影响力案例统计、英国研究理事会（Research Councils UK, RCUK）影响路径指南及四套出版报告标准（系统综述与元分析、实在论与元叙事综合、质性研究综合、医疗卫生教育证据综合）。 |
 > | **对比综述案例** | Cook et al. (2008) 与 Wong et al. (2010) 网络健康教育综述；Woolf et al. (2011) 医学生族裔成绩元分析；Issenberg et al. (2005) 与 McGaghie et al. (2011) 医学模拟教学综述；Thistlethwaite et al. (2013) 与 Passi et al. (2013) 临床教育综述。 |
-> | **传播策略案例** | 正在开展的健康与社会照护学院跨专业教育（[[Implementation and Process Evaluation\|IPE]]）系统综述面向教师与课程负责人的定向影响与外展计划。 |
+> | **传播策略案例** | 正在开展的健康与社会照护学院跨专业教育（IPE）系统综述面向教师与课程负责人的定向影响与外展计划。 |
 
 ---
 
@@ -164,7 +162,7 @@ issuing_organization: ""
 ---
 
 > [!claim|step] 论证步骤一　系统综述数量很多，却很少真正转化为可核查的社会影响
-> 科研质量评价已从文献计量转向可证实的[[Social Economy|社会经济]]效益，但健康专业教育领域大量系统综述极少转化为可审计的社会影响案例，且将综述视作静态终结产品放大了影响追踪与归因的困难。
+> 科研质量评价已从文献计量转向可证实的社会经济效益，但健康专业教育领域大量系统综述极少转化为可审计的社会影响案例，且将综述视作静态终结产品放大了影响追踪与归因的困难。
 
 > [!sub-claim] 1. 英国科研评估看重社会影响，但健康专业教育综述很少进入案例库
 
@@ -204,7 +202,7 @@ issuing_organization: ""
 > [!sub-claim] 2. 综述越追求严谨和抽象，一线就越难看出怎么用
 
 > [!critique-method] 传统系统综述程序的实践效用局限
-> - **抽象化双难困境** 系统综述虽被视作弥合鸿沟的桥梁（Hammersley, 2013），但综合行为本身制造了双难：相较单个研究，综合结论固然更稳健，却也更加抽象，反而远离了原始研究的生成情境，使实践者更难看清如何在自身[[Champ|场域]]落地。
+> - **抽象化双难困境** 系统综述虽被视作弥合鸿沟的桥梁（Hammersley, 2013），但综合行为本身制造了双难：相较单个研究，综合结论固然更稳健，却也更加抽象，反而远离了原始研究的生成情境，使实践者更难看清如何在自身场域落地。
 > - **严苛纳入标准与空洞结语** 许多综述以唯有最严谨设计才能产出有效发现为由偏重特定研究方法，严苛筛选往往导致极少数文献入围，进而频繁得出需要更多研究或证据不足的套话结语。Petticrew (2003) 指出研究设计越严谨，观察到的[[Effect Size|效应量]]往往越不明显；玛吉·麦克卢尔（Maggie Maclure）更尖锐批评这种筛出极少数文献的做法，易将责任归咎于教育研究报告质量低劣与“学科惨淡现状”（Maclure, 2005, p. 402）。
 > - **机械聚合假定抹杀情境差异** 部分综述假定原始研究仅以累积方式关联，可把证据视作静态、透明且服从学科边界的知识块（nuggets of knowledge）加以提取汇总（Hammersley, 2013; Maclure, 2005, pp. 394, 399）。这一预设忽略了部分实践问题确需严格[[Experimental Research|实验设计]]的前提，却也掩盖了稳健证据中的模糊性、细微差异与情境条件。Pawson (2006) 的实在论综合通过将证据重塑为不同情境下机制引发多元结果的拼图，把什么有效重构为“什么对谁在何种条件下有效”，展现出更强的弥合潜力。
 
@@ -267,7 +265,7 @@ issuing_organization: ""
 ---
 
 > [!claim|step] 论证步骤四　检索筛选要尽量留住有用证据，综合方法要看问题而定
-> 综述过程在检索、筛选、质评与提取各节点均潜藏证据流失风险；借助范围综述管理预期、反思性匹配综合方法并公开立场考量，可避免程序僵化或方法惯性损害实用价值。
+> 综述过程在检索、筛选、质评与提取各节点均潜藏证据流失风险；借助[[Scoping Review|范围综述]]管理预期、反思性匹配综合方法并公开立场考量，可避免程序僵化或方法惯性损害实用价值。
 
 > [!sub-claim] 1. 综述每一步都会漏掉证据，需要多渠道检索和双人核对来补救
 
@@ -286,7 +284,7 @@ issuing_organization: ""
 > [!sub-claim] 2. 先做范围综述能提前发现文献空白，避免硬套自己习惯的方法
 
 > [!warrant] 为何需要范围综述与方法选择的反思透明度
-> 当严格纳入标准筛掉过多文献或原始研究确实缺位时，可能出现空综述（empty review）。若源于原始研究空白，空综述若能推动后续实证研究开展仍具长期影响；通过先期开展范围综述（scoping review），团队既可预估空综述概率、与使用者共同协商调整检索边界并开展预期管理，也能在 Kastner et al. (2012) 梳理的 25 种知识综合方法中，基于实际资料特征缩窄候选范围，避免受制于研究者的惯用方法偏好。Arksey and O'Malley (2005) 亦证实，结合关键知情者咨询的范围综述能及时校准焦点并产出更实用结果。综合过程除了程序透明，还必须做到反思性透明，明确说明团队成员的信念、背景与偏好如何影响了综合方法选择。
+> 当严格纳入标准筛掉过多文献或原始研究确实缺位时，可能出现空综述（empty review）。若源于原始研究空白，空综述若能推动后续实证研究开展仍具长期影响；通过先期开展[[Scoping Review|范围综述]]（scoping review），团队既可预估空综述概率、与使用者共同协商调整检索边界并开展预期管理，也能在 Kastner et al. (2012) 梳理的 25 种知识综合方法中，基于实际资料特征缩窄候选范围，避免受制于研究者的惯用方法偏好。Arksey and O'Malley (2005) 亦证实，结合关键知情者咨询的范围综述能及时校准焦点并产出更实用结果。综合过程除了程序透明，还必须做到反思性透明，明确说明团队成员的信念、背景与偏好如何影响了综合方法选择。
 
 > [!sub-claim] 3. 同样的模拟教学文献，换用定量元分析后明显增强了决策说服力
 
@@ -310,7 +308,7 @@ issuing_organization: ""
 > [!sub-claim] 1. 现有报告标准只管过程透明，还需用具体案例和可行建议把报告写活
 
 > [!warrant] 现有出版报告标准的透明度偏重与实用空白
-> 伴随综述类型多元化，学界形成了系统综述和元分析优先报告条目（Preferred Reporting Items for Systematic Reviews and Meta-Analyses, [[PRISMA]]；Liberati et al., 2009）、实在论与[[Grand Theory|元叙事]]证据综合演化标准（Realist and Meta-narrative Evidence Syntheses: Evolving Standards, RAMESES; Wong et al., 2013a; Wong et al., 2013b）、提升[[Qualitative Research|质性研究]]综合报告透明度指南（Enhancing Transparency in Reporting the Synthesis of Qualitative Research, ENTREQ; Tong et al., 2012）以及 BEME 协作网下的医疗卫生教育证据综合结构化报告声明（Structured Approach to the Reporting in Healthcare Education of Evidence Synthesis, STORIES; Gordon & Gibbs, 2014）。这些规范重在统一格式与透明评判方法质量，唯独 ENTREQ 明确倡导呈现超越原始[[Abstract|研究摘要]]的“丰富、具说服力且有用的结果”（Tong et al., 2012, p. 4）。僵化遵循规范可能将实用洞见淹没于技术程序之中。
+> 伴随综述类型多元化，学界形成了系统综述和元分析优先报告条目（Preferred Reporting Items for Systematic Reviews and Meta-Analyses, [[PRISMA]]；Liberati et al., 2009）、实在论与元叙事证据综合演化标准（Realist and Meta-narrative Evidence Syntheses: Evolving Standards, RAMESES; Wong et al., 2013a; Wong et al., 2013b）、提升[[Qualitative Research|质性研究]]综合报告透明度指南（Enhancing Transparency in Reporting the Synthesis of Qualitative Research, ENTREQ; Tong et al., 2012）以及 BEME 协作网下的医疗卫生教育证据综合结构化报告声明（Structured Approach to the Reporting in Healthcare Education of Evidence Synthesis, STORIES; Gordon & Gibbs, 2014）。这些规范重在统一格式与透明评判方法质量，唯独 ENTREQ 明确倡导呈现超越原始[[Abstract|研究摘要]]的“丰富、具说服力且有用的结果”（Tong et al., 2012, p. 4）。僵化遵循规范可能将实用洞见淹没于技术程序之中。
 
 > [!feature] 提升系统综述报告实用意义的五项策略
 > - **展示建议的实施路径** 运用纳入研究中的实例说明相关做法在其他情境中的落地方式，并引导读者查阅含丰富实施细节的具体研究。
@@ -331,7 +329,7 @@ issuing_organization: ""
 > - **多渠道定向传播** 传播策略包括组织实践者工作坊、发布通俗摘要与可操作实施指南、开放获取发表、向传播中心与数据库寄存，以及借助社交媒体扩大触达（如医学教育领域的 `#MedEd` 标签；Micieli et al., 2015）。
 > - **定期更新与嵌入式影响评估** 将综述报告从静态孤立产品重构为定期检验现有最佳证据的阶段性节点，在完成后尽快拟定更新协议，并在资源允许范围内结合显著性与覆盖面评估可证实影响（Milat et al., 2015 综述的 31 项影响评估研究中仅 4 项尝试获取最终使用者视角）。
 
-> [!case] 案例五：跨专业教育（IPE）系统综述定向传播影响策略
+> [!case] 案例五：跨专业教育（[[Implementation and Process Evaluation|IPE]]）系统综述定向传播影响策略
 > - **目标受众** 健康与社会照护学院中的跨专业教育（Interprofessional Education, IPE）教师与课程负责人。
 > - **外展时间与招募渠道** 于综述报告完成后一个月举办知识交流外展活动，依托致力于 IPE 的专业组织、高等教育机构与临床实习基地网络招募参会代表。
 > - **互动议程与情境嵌入** 面向职前健康专业教育项目的教师与课程负责人，提升对最有效 IPE 模式的认知，围绕综合照护最新立法、变革提案及师资队伍发展议题情境化探讨实施建议，并组织代表互动探索如何在各自院校障碍与促进条件下落地有效模式。

@@ -10,7 +10,7 @@ aliases:
 summary: "指优秀学术研究对学术共同体之外的经济、社会、公共政策、医疗健康、文化、教育及生态环境等领域所产生的可证实、可测度的实质性积极贡献与变革；在循证教育中涵盖中间过程产出、使用者行为变革与最终受益人成效三层评价阶梯。"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 40
+related_count: 46
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -31,8 +31,10 @@ related_concepts:
   - "[[School Leadership]]"
   - "[[Output-Oriented Governance]]"
   - "[[Research Literacy]]"
+  - "[[Student Attitude]]"
   - "[[Early-Career Researchers]]"
   - "[[The Sublime]]"
+  - "[[Typicality]]"
   - "[[Knowledge Mobilisation]]"
   - "[[Research Utilization]]"
   - "[[Academic Achievement]]"
@@ -40,11 +42,14 @@ related_concepts:
   - "[[Public Value]]"
   - "[[Curiosity-Driven Research]]"
   - "[[Variable]]"
+  - "[[Evaluation Research]]"
   - "[[Transnational Education]]"
+  - "[[Social Economy]]"
   - "[[New Public Management]]"
   - "[[Quasi-markets in Higher Education]]"
   - "[[Performance Indicators]]"
-related_theories: []
+related_theories:
+  - "[[Beyond Synthesis Impact Chain]]"
 related_methods:
   - "[[Journal Impact Factor]]"
   - "[[Case Study]]"
@@ -66,12 +71,13 @@ related_arguments:
   - "[[Argument_RoyalSociety_2026_ScienceForSociety_Ch06]]"
   - "[[Argument_Torres_2022_BarriersMechanisms]]"
   - "[[Argument_Torres_2022_KMModels]]"
+  - "[[Argument_Green_2016_IJRME]]"
   - "[[Argument_OxfordUIDP_2019_UIPartnerships]]"
   - "[[Argument_Schulze-Cleven_2017_HE]]"
 confidence: high
 status: active
 created: 2026-09-04
-updated: 2026-11-14
+updated: 2026-12-08
 ---
 
 ---
@@ -108,7 +114,7 @@ updated: 2026-11-14
 > - **科研影响力评估的三层进阶阶梯（Three Tiers of Impact Evaluation）** 将科研影响力的度量自下而上划分为三个相互嵌套的因果层级：
 >   1. **最终受益人群体成效（Ultimate Beneficiary Outcomes）** 处于因果链顶端，指学生学业进展、身心健康、教育公平与长远福祉等最终受益人层面的实质性积极改变；
 >   2. **预定使用者的行为与实践变革（Behaviours of Intended Users）** 处于因果链中游，指一线教师教学行为革新、[[School Leadership|学校领导]]层[[Output-Oriented Governance|循证治理]]常规与教育行政部门政策制定流程转型；
->   3. **中间过程产出（Intermediate Outcomes）** 处于因果链基底，涵盖研究证据的获取渠道通畅度、使用者对研究的认知与[[Research Literacy|研究素养]]提升以及对科学证据的信任态度。[[Argument_Torres_2022_BarriersMechanisms|(Torres, 2022a, pp. 117–118)]]
+>   3. **中间过程产出（Intermediate Outcomes）** 处于因果链基底，涵盖研究证据的获取渠道通畅度、使用者对研究的认知与[[Research Literacy|研究素养]]提升以及对科学证据的信任[[Student Attitude|态度]]。[[Argument_Torres_2022_BarriersMechanisms|(Torres, 2022a, pp. 117–118)]]
 
 > [!logic-map]- 科研影响力评估的三层因果递进逻辑
 > ```mermaid
@@ -153,7 +159,7 @@ updated: 2026-11-14
 ---
 
 > [!concept-proposition] 命题三｜教育科研影响力具有间接性与缓慢渗透性，系统治理需依托[[The Sublime|崇高]]目标指引（乌托邦之喻）
-> **间接缓慢特征与系统导向价值** 探讨教育人文与社会科学科研影响力的特殊性。与生物医药或工业技术产生直接、线性的产出不同，教育科学对真实课堂和学生学习的影响往往是高度间接、潜移默化且极其缓慢的。
+> **间接缓慢特征与系统导向价值** 探讨教育人文与社会科学科研影响力的[[Typicality|特殊性]]。与生物医药或工业技术产生直接、线性的产出不同，教育科学对真实课堂和学生学习的影响往往是高度间接、潜移默化且极其缓慢的。
 
 > [!claim] Galeano (2012); [[Argument_Torres_2022_KMModels|Torres (2022b)]]
 > **终极目标在系统治理中的导向价值：乌托邦之喻** 绝大多数[[Knowledge Mobilisation|知识动员]]框架仅将促发[[Research Utilization|证据使用]]视作终点，忽略了系统追求的终极目标。如果将教育研究视为对学生学习产生间接而缓慢影响的事物，那么学生学习可能看起来就像地平线上遥不可及的目标；无论我们走多远，都无法真正触及那个地平线。然而正如作家 Eduardo Galeano (2012) 的乌托邦之喻所指出的，遥不可及目标的真正意义在于指引系统前行；承诺一个明确目标并在图示和文字中清晰表达，能让教育系统及其行动者在应对缓慢复杂的因果链条时始终锁定终极方向。[[Argument_Torres_2022_KMModels|(Torres, 2022b, p. 51)]]
@@ -192,7 +198,7 @@ updated: 2026-11-14
 > - **[[Public Value|公共价值]]与社会参与导向（红方）** 强调深层社会信任、[[Citizen Science|公民科学]]素养提升与前瞻伦理对话，认为其虽见效缓慢且难以线性度量，却是维系科学社会存续的基石。[[Argument_RoyalSociety_2026_ScienceForSociety_Ch06|(The Royal Society, 2026, Ch. 6, pp. 100–101)]]
 
 > [!warning|limits] 适用局限
-> 科研影响力概念容易导致将学术研究的价值狭隘化为短期功利效益；若对基础研究强行套用线性因果归因指标，可能严重扼杀自由探索类研究（[[Curiosity-Driven Research|Blue Skies Research]]），且忽视了科学思想在历史长河中渐进、跨学科渗透的非线性规律。
+> 科研影响力概念容易导致将学术研究的价值狭隘化为短期功利效益；若对基础研究强行套用线性因果归因指标，可能严重扼杀自由探索类研究（[[Curiosity-Driven Research|Blue Skies Research]]），且忽视了科学思想在历史长河中渐进、跨学科渗透的非线性规律。在具体评估操作中，无论是从既有政策或实践回溯证据源头的回溯法，还是从研究效用出发追踪非学术场景应用的前瞻法，均耗时费力且难以将特定社会变化直接归因于单项研究（Davies et al., 2005; Martin, 2011; Sayer, 2015; [[Argument_Green_2016_IJRME|Green et al., 2016, pp. 330–331]]）。
 
 ---
 
@@ -206,7 +212,7 @@ updated: 2026-11-14
 > | [[Argument_RoyalSociety_2026_ScienceForSociety_Ch06\|The Royal Society (2026)]] | 英国科研卓越框架（REF 2014 与 REF 2021）提交的全量影响力案例库 | 国家级研究评估数据挖掘 | 涉及公众参与的影响力案例比例与学科分布 | 约 50% 的提交案例将公众参与作为促成社会影响的核心路径；人文与社会科学领域案例比例显著高于理工医（STEMM） | — | 评估因果链微妙弥散，缺乏线性硬证据，部分案例申报积极性受抑制 |
 > | [[Argument_Torres_2022_BarriersMechanisms\|Torres (2022a)]] | [[OECD\|经合组织]] 37 个教育系统跨国调查数据（2021–2022年） | 跨国政策体系制度普查 | 政策端与教学实践端研究利用常态化监测机制覆盖率 | 政策端研究利用监测覆盖率为 22%；教学实践端研究利用监测覆盖率仅为 17% | 普查统计指标 | 证实绝大多数教育系统缺乏对研究利用与社会影响的系统化监测 |
 > | [[Argument_Torres_2022_BarriersMechanisms\|Gu et al. (2021) via Torres (2022a, p. 118)]] | 英国“[[Research Schools Network\|研究学校网络]]”（RSN）3年大规模实证干预评估 | 准实验对照追踪设计 | 教师研究素养与学生 GCSE 统考学业表现 | 教师研究意识与校本教研文化显著提升；学生 GCSE 考试统考成绩无统计学显著改善（效应量接近零） | 差异不显著（$p > .05$） | 证实中间过程改善难以在短期内直接线性转化为最终受益人学业成效提升 |
-> | [[Argument_Green_2016_IJRME\|Green et al. (2016)]] | 英国 REF2014 全量影响力案例库及 Milat et al. (2015) 影响评估模型综述（31 项研究） | 二手统计汇报与方法反思 | 教育与健康专业教育案例占比；评估模型中纳入最终使用者视角的比例 | REF2014 共提交 6,975 项影响力案例，教育领域占 368 项（5%），健康专业教育仅 4 项；Milat et al. (2015) 综述的 31 项影响评估研究中仅 4 项尝试获取最终使用者观点 | 描述性计数 | 反映系统综述等教育研究成果转化为可审计社会影响案例及纳入使用者视角的现实缺口 |
+> | [[Argument_Green_2016_IJRME\|Green et al. (2016)]] | 英国 REF2014 全量影响力案例库及 Milat et al. (2015) 影响评估模型综述（31 项研究） | 二手统计汇报与方法反思 | 教育与健康专业教育案例占比；评估模型中纳入最终使用者视角的比例 | REF2014 共提交 6,975 项影响力案例，教育领域占 368 项（5%），健康专业教育仅 4 项；Milat et al. (2015) 综述的 31 项影响[[Evaluation Research\|评估研究]]中仅 4 项尝试获取最终使用者观点 | 描述性计数 | 反映系统综述等教育研究成果转化为可审计社会影响案例及纳入使用者视角的现实缺口 |
 
 ---
 
@@ -214,6 +220,6 @@ updated: 2026-11-14
 > - [[Argument_RoyalSociety_2026_ScienceForSociety_Ch06|The Royal Society (2026)]] — 系统解构英国科研卓越框架（REF）中科研影响力的评价机制，揭示约 50% 案例依赖[[Public Engagement with Science|公众科学参与]]的事实，指出商业化挤出效应与归因困难，并提出 REF 2029 设立“参与与影响”独立考评剖面的改革路径。
 > - [[Argument_Torres_2022_BarriersMechanisms|Torres (2022a)]] — [[OECD|经合组织]]编著第五章，系统提出科研影响力评估的三层阶梯，并实证测度[[Transnational Education|跨国教育]]系统对[[Research Utilization|研究利用]]的监测机制覆盖率，揭示“有效机构”面临的最终受益人评估赤字。
 > - [[Argument_Torres_2022_KMModels|Torres (2022b)]] — 系统评析[[Knowledge Mobilisation|知识动员]]模型，揭示教育科研影响力的间接缓慢渗透属性，提出乌托邦之喻以强化崇高教育终极目标对生态治理的牵引价值。
-> - [[Argument_OxfordUIDP_2019_UIPartnerships|Oxford and UIDP (2019)]] — 阐述英国研究评估从单纯资助科学向催化社会经济效益转型的国际政策脉络，分析高校在[[Knowledge Exchange|知识交流]]与产学伙伴中的影响力测度。
+> - [[Argument_OxfordUIDP_2019_UIPartnerships|Oxford and UIDP (2019)]] — 阐述英国研究评估从单纯资助科学向催化[[Social Economy|社会经济]]效益转型的国际政策脉络，分析高校在[[Knowledge Exchange|知识交流]]与产学伙伴中的影响力测度。
 > - [[Argument_Schulze-Cleven_2017_HE|Schulze-Cleven et al. (2017)]] — 从[[New Public Management|新公共管理]]与[[Quasi-markets in Higher Education|高等教育准市场]]视角，剖析国家评估机制通过量化[[Performance Indicators|绩效指标]]控制高校资源配置的制度后果。
 > - [[Argument_Green_2016_IJRME|Green et al. (2016)]] — 结合英国 REF2014 教育与健康专业教育案例占比及回溯与前瞻追踪困境，提出将影响力考量融入系统综述全流程的[[Beyond Synthesis Impact Chain|超越综合影响链]]。

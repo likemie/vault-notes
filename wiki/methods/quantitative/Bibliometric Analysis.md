@@ -12,7 +12,7 @@ summary: "运用数学与统计学方法对学术文献外部特征、引文网�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 41
+method_related_count: 43
 method_related_level: 4
 method_related_stars: "💎⭐"
 method_related_color: "#dcfce7"
@@ -55,6 +55,7 @@ related_instruments: []
 related_persons:
   - "[[Lingfei Wu]]"
 related_facts:
+  - "[[AIMS Programme]]"
   - "[[Web of Science]]"
   - "[[Scopus]]"
   - "[[Dimensions]]"
@@ -67,6 +68,7 @@ related_arguments:
   - "[[Argument_Haubrock_2026_NHB]]"
   - "[[Argument_Lin_2023_SciData]]"
   - "[[Argument_Sinatra_2016_Science]]"
+  - "[[Argument_Green_2016_IJRME]]"
   - "[[Argument_Wang_Barabasi_2021_Cambridge_Unit01]]"
   - "[[Argument_Wang_Barabasi_2021_Cambridge_Unit07]]"
   - "[[Argument_Wang_Barabasi_2021_Cambridge_Unit09]]"
@@ -74,7 +76,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-22
-updated: 2026-11-11
+updated: 2026-12-08
 ---
 
 ---
@@ -91,7 +93,7 @@ updated: 2026-11-11
 > [!citation-card] 科学图谱与文献计量的计算定位
 > 文献计量分析旨在运用文本分析与引文分析计算技术，生成研究领域的全景图景。该方法是识别核心[[Research Problem|研究议题]]并利用计算途径呈现学术宏观图景的标准化[[Paradigm|范式]]。通过关键词分析识别核心主题演进，借助共被引分析生成学科领域全景并提取知识聚类。[[Argument_Steiner-Khamsi_2024_UNESCO|(Steiner-Khamsi, Faul, et al., 2024, p. 64)]]
 >
-> *Bibliometric analysis aims to generate a picture of a research [[Champ|field]] using both text analysis and citation analysis. It is a way of identifying core research topics and illustrating an academic landscape using a computational approach. Here, we used a keyword analysis to identify important themes in education and public health research and how those have changed over time. We also used a co-citation analysis to generate an overview of the field and to extract research clusters.*
+> *Bibliometric analysis [[AIMS Programme|aims]] to generate a picture of a research [[Champ|field]] using both text analysis and citation analysis. It is a way of identifying core research topics and illustrating an academic landscape using a computational approach. Here, we used a keyword analysis to identify important themes in education and public health research and how those have changed over time. We also used a co-citation analysis to generate an overview of the field and to extract research clusters.*
 
 ---
 
@@ -158,5 +160,6 @@ updated: 2026-11-11
 > - [[Argument_Lin_2023_SciData|Lin et al. (2023)]] — 对[[Microsoft Academic Graph|微软学术图谱]] 1.34 亿篇核心出版物与 15.89 亿条引文网络实施规范化清洗与指标预计算，构建多源关联的大规模开放科学学[[Data Infrastructure|数据基础设施]]。
 > - [[Argument_Sinatra_2016_Science|Sinatra et al. (2016)]] — 依托跨世纪文献计量全量引文网络与高精度学者消歧追踪，构建长周期物理学家与跨学科学者发表序列，实证解构个体学术生产力与影响力的生命周期演变机制。
 > - [[Argument_Steiner-Khamsi_2024_UNESCO|Steiner-Khamsi, Faul, et al. (2024, pp. 29–32)]] — 运用文献计量分析比对公共卫生与教育循证政策研究发文增长率，揭示教育证据社群自指与碎片化的结构特征。
+> - [[Argument_Green_2016_IJRME|Green et al. (2016)]] — 指出引文率等文献计量指标作为科研社会影响代理指标存在局限，但在学术界评价中依然占据强势地位（pp. 330, 341–342；引 David, 2008; Azer, 2015）。
 > - [[Argument_Wang_Barabasi_2021_Cambridge_Unit01|Wang & Barabási (2021)]] — 测定科研生产力分布（Unit 01），反思流产团队幸存者盲区（Unit 05），解构[[Citation Disparity|引文差距]]与相对标准化（[[Argument_Wang_Barabasi_2021_Cambridge_Unit07|Unit 07]]），并在 [[Argument_Wang_Barabasi_2021_Cambridge_Unit09|Unit 09]] 建立引文动力学模型与知识热点架构。
 > - [[Argument_Volmari_2025_CE|Volmari et al. (2025)]] — 提取丹麦、芬兰与挪威 16 份基础教育改革核心官方文献中的 1,314 条参考文献展开文献计量分析，量化揭示同行评议学术期刊在政策引证网络中仅占 9.45%–16.02% 的边缘地位（pp. 535–538）。

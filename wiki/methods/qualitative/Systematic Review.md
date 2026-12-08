@@ -7,9 +7,9 @@ summary: "通过明确的纳入标准和系统搜索策略识别、筛选与评�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 91
-method_related_level: 9
-method_related_stars: "💎💎💎"
+method_related_count: 100
+method_related_level: 10
+method_related_stars: "💎💎💎⭐"
 method_related_color: "#dbeafe"
 cssclasses:
   - method-manual
@@ -25,12 +25,14 @@ related_concepts:
   - "[[Heterogeneity]]"
   - "[[Publication Bias]]"
   - "[[Unit of Analysis]]"
+  - "[[Inclusive Education]]"
   - "[[Epistemology]]"
   - "[[Positivism]]"
   - "[[Postpositivism]]"
   - "[[Variable]]"
   - "[[Interpretivism]]"
   - "[[Causality]]"
+  - "[[Evidence-Based Medicine]]"
   - "[[Paradigm]]"
   - "[[Constructivist Paradigm]]"
   - "[[Central Question]]"
@@ -43,15 +45,19 @@ related_concepts:
   - "[[Chain of Evidence]]"
   - "[[Ecological Validity]]"
   - "[[Visible Learning]]"
+  - "[[Zone of Discretion]]"
+  - "[[Knowledge Exchange]]"
   - "[[Research Utilization]]"
   - "[[Profession-Sensitive Conceptualisations of Research Use]]"
   - "[[Generative Artificial Intelligence]]"
   - "[[Counterfactual]]"
   - "[[Evaluation Research]]"
   - "[[Test-Based Accountability]]"
+  - "[[Alienation]]"
 related_theories:
   - "[[Critical Realism]]"
   - "[[Realist Evaluation]]"
+  - "[[Beyond Synthesis Impact Chain]]"
   - "[[Quality Use of Research Evidence Framework]]"
 related_methods:
   - "[[Research Synthesis]]"
@@ -73,6 +79,7 @@ related_methods:
   - "[[Case Study]]"
   - "[[Pilot Testing]]"
   - "[[Implementation and Process Evaluation]]"
+  - "[[Scoping Review]]"
   - "[[Meta-meta-analysis]]"
   - "[[Critical Review]]"
   - "[[Narrative Synthesis]]"
@@ -85,6 +92,8 @@ related_arguments:
   - "[[Argument_Gough_2022_EvidenceOnEIPP]]"
   - "[[Argument_Kalmendal_2025_PsyArXiv]]"
   - "[[Argument_Segerholm_Lindgren_Novak_2022_SJER]]"
+  - "[[Argument_Cowen_2019_ERE]]"
+  - "[[Argument_Green_2016_IJRME]]"
   - "[[Argument_Steiner-Khamsi_2024_UNESCO]]"
   - "[[Argument_Rickinson_2022_UsingResearchWell]]"
   - "[[Argument_Li_2025_HSSC]]"
@@ -120,7 +129,7 @@ related_instruments:
 confidence: high
 status: active
 created: 2026-06-08
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 ---
@@ -141,7 +150,7 @@ updated: 2026-12-07
 > [!citation-card] Evans and Benefield (2001) 的系统综述规范界定
 > 系统综述要求使用最小化偏差的技术、遵循搜索相关原始研究（通常为实证研究）的协议和标准、明确纳入排除标准、规定可接受的方法论严谨性标准、界定纳入研究的范围、采用团队方法减少偏差、采用一致且明确的方法综合来自不同研究的信息，并得出谨慎的结论和建议。（Evans & Benefield, 2001, p. 529; Hemsley-Brown & Sharp, 2003）
 >
-> *Systematic reviews require the use of techniques to minimize bias, they follow protocols and criteria for searching for relevant primary, usually empirical, studies, their inclusion and exclusion, the standards for acceptable methodological rigour, their relevance to the topic in question, the scope of the studies included, team approaches to reviewing in order to reduce bias, the adoption of a consistent and clearly stated approach to combining information from across different studies, and the careful, relevant conclusions and recommendations drawn.*
+> *Systematic reviews require the use of techniques to minimize bias, they follow protocols and criteria for searching for relevant primary, usually empirical, studies, their [[Inclusive Education|inclusion]] and exclusion, the standards for acceptable methodological rigour, their relevance to the topic in question, the scope of the studies included, team approaches to reviewing in order to reduce bias, the adoption of a consistent and clearly stated approach to combining information from across different studies, and the careful, relevant conclusions and recommendations drawn.*
 
 ---
 
@@ -149,7 +158,7 @@ updated: 2026-12-07
 > - **知识观** [[Positivism|实证主义]]（Positivism）与[[Postpositivism|后实证主义]]为主轴，强调知识的可积累性与真理逼近；通过系统化规程消除研究者主观偏倚。但在纳入标准界定、质性概念提炼与情境调节[[Variable|变量]]解释中，亦高度融合[[Critical Realism|批判实在论]]（Critical Realism）与[[Interpretivism|解释主义]]视角。
 > - **研究者角色** 中立审慎的证据检验员与知识架构师。强制要求双人独立筛选与多研究者团队协同，以制度化消除单一研究者的理论偏见。
 > - **有效性标准** 方法透明度、全流程可审计性与可重复性；检索穷尽性；双人筛选与提取的[[Intercoder Agreement|编码者间信度]]（[[Inter-Rater Reliability]]）；偏倚风险评估（Risk of Bias Assessment）严谨性。
-> - **不声称回答的问题** 不能替代一手实证研究凭空生成初级原始数据；不能依靠综述过程直接修正原始研究内在的设计硬伤；若底层研究缺乏因果识别设计，系统综述绝不能凭空得出强[[Causality|因果推断]]。此外，系统综述不能直接越俎代庖替代微观现场的实践决策；布吕格尔曼（[[Argument_Brugelmann_2014_LocalPractice|Brügelmann, 2014, pp. 45–47]]）援引萨克特（Sackett et al., 2000）循证医学三维平衡模型指出，系统综述提炼的最佳研究证据仅提供概率性线索与实践假说，必须与一线教师的实践专长及学生的个体价值诉求平起平坐，绝不能充当排他性的唯一教学处方。
+> - **不声称回答的问题** 不能替代一手实证研究凭空生成初级原始数据；不能依靠综述过程直接修正原始研究内在的设计硬伤；若底层研究缺乏因果识别设计，系统综述绝不能凭空得出强[[Causality|因果推断]]。此外，系统综述不能直接越俎代庖替代微观现场的实践决策；布吕格尔曼（[[Argument_Brugelmann_2014_LocalPractice|Brügelmann, 2014, pp. 45–47]]）援引萨克特（Sackett et al., 2000）[[Evidence-Based Medicine|循证医学]]三维平衡模型指出，系统综述提炼的最佳研究证据仅提供概率性线索与实践假说，必须与一线教师的实践专长及学生的个体价值诉求平起平坐，绝不能充当排他性的唯一教学处方。
 
 > [!contrast-table] 证据生态中的两大系统综述[[Paradigm|范式]]（Gough, Thomas, & Oliver, 2019）
 > | 比较维度 | 聚合型 / 证实型综述（Aggregative / Confirmatory） | 配置型 / 探索型综述（Configurative / Exploratory） |
@@ -218,8 +227,8 @@ updated: 2026-12-07
 >   - **规避预注册与国际规范的质量塌陷** 该巨型二阶综合完全未遵循坎贝尔协作网（[[Campbell Collaboration]]）针对干预综述制定的方法学规范（MECCIR）与系统综述预注册规程，既未公开完整的检索式、筛选流图与排除清单，亦未执行双人双盲质量评价，导致底层文献中高达 44%（928 项）根本不包含可提取效应量或统计数据。缺乏协议锁定的伪系统综述无法消除偏倚，反而会借由海量引文的表象赋予严重方法学硬伤以“权威科学”的合法性包装。
 > - **临床医学标准（Cochrane / GRADE）的跨学科移植张力与决策越位** 系统综述发轫于受控环境下的循证医学领域。当其偏倚评估与 GRADE 分级体系被机械移植至教育与复杂社会政策领域时，往往导致过度推崇受控实验环境下的干预试验（如[[Pilot Testing|预实验]]），进而贬低具备生态效度的复杂质性研究与[[Implementation and Process Evaluation|过程评估]]，诱发方法学削足适履（[[Argument_Gough_2022_EvidenceOnEIPP|Gough et al., 2022, p. 154]]）。汉斯·布吕格尔曼（[[Argument_Brugelmann_2014_LocalPractice|Brügelmann, 2014, pp. 45–47]]）进一步指出，教育循证倡导者常以医学为标杆指责教学缺乏科学性，却曲解了循证医学经典原则（Sackett et al., 2000）：系统综述产出的宏观证据仅提供探索线索与实践假说，若脱离一线教师的专业反思裁量与本土个案检验，将其直接硬化为自上而下的行政统一步调，就会导致宏观循证对微观复杂教学情境的粗暴规训。
 > - **官方机构对综述的单一范式规训（[[Argument_Segerholm_Lindgren_Novak_2022_SJER|Segerholm et al., 2022]]）** 国家监管机构在委托或编制“知识综述”（Knowledge Review）时，出于消除法律诉讼与维护行政规制无可辩驳性的诉求，往往主动采取单一实证范式组织文献，系统性排斥学界内部存在冲突或批评视角的科学研究，使综述沦为服务于科层简化的技术规程。
-> - **官僚委托透明度与检索协议裁量空间（[[Argument_Cowen_2019_ERE|Cowen, 2019]]）** 事前声明检索协议使系统综述看似能够防备专家偏见并为高层主权者提供免于实质审查的行政透明度（Gough et al., 2013, p. 8）；但熟悉文献分布的研究者仍可借检索协议微调纳入有利研究，且脱离因果机制理论时，即便汇总高质量 RCT 的系统综述仍无法为新人群外推提供认识论保证。
-> - **抽象化双难困境与实践相关性损耗（[[Argument_Green_2016_IJRME|Green et al., 2016]]）** 系统综述在汇总跨研究证据提升稳健性的同时，也会使结论进一步抽离原始实践情境，削弱一线教育者的可操作感；过于严苛的纳入标准与方法论偏好易导致“空综述（empty review）”或反复得出“需要更多研究”的空泛结论，且在发表偏倚、检索遗漏、误筛、原始数据缺失、质评淘汰与数据提取各环节均存在证据流失风险。应对上述局限需借助范围综述预判证据体量、反思性匹配综合方法，并以[[Beyond Synthesis Impact Chain|超越综合影响链]]（BSIC）将使用者协同与定向传播嵌入综述全流程。
+> - **官僚委托透明度与检索协议[[Zone of Discretion|裁量空间]]（[[Argument_Cowen_2019_ERE|Cowen, 2019]]）** 事前声明检索协议使系统综述看似能够防备专家偏见并为高层主权者提供免于实质审查的行政透明度（Gough et al., 2013, p. 8）；但熟悉文献分布的研究者仍可借检索协议微调纳入有利研究，且脱离因果机制理论时，即便汇总高质量 RCT 的系统综述仍无法为新人群外推提供认识论保证。
+> - **抽象化双难困境与实践相关性损耗（[[Argument_Green_2016_IJRME|Green et al., 2016]]）** 系统综述在汇总跨研究证据提升稳健性的同时，也会使结论进一步抽离原始实践情境，削弱一线教育者的可操作感；过于严苛的纳入标准与方法论偏好易导致“空综述（empty review）”或反复得出“需要更多研究”的空泛结论，且在发表偏倚、检索遗漏、误筛、原始数据缺失、质评淘汰与数据提取各环节均存在证据流失风险。应对上述局限需借助[[Scoping Review|范围综述]]预判证据体量、反思性匹配综合方法，并以[[Beyond Synthesis Impact Chain|超越综合影响链]]（BSIC）将使用者协同与定向传播嵌入综述全流程。
 
 ---
 
@@ -237,7 +246,7 @@ updated: 2026-12-07
 > | [[Critical Review]] | 替代方法 | 借鉴系统综述的规范检索，但侧重对核心概念假定、理论张力与[[Epistemology\|认识论]]基础进行深度解构。 |
 > | [[Realist Evaluation]] | 理论 | 为配置型系统综述提供“情境—机制—结果”（CMO）的因果解释理论框架。 |
 > | [[Quality Use of Research Evidence Framework]] | 理论 | 将系统综述定位为高质量证据生产与转译的核心技术基底。 |
-> | [[Beyond Synthesis Impact Chain]] | 理论 | 提出通过七个互依实践环节与持续知识交流增强系统综述政策与实践影响的方法论框架。 |
+> | [[Beyond Synthesis Impact Chain]] | 理论 | 提出通过七个互依实践环节与持续[[Knowledge Exchange\|知识交流]]增强系统综述政策与实践影响的方法论框架。 |
 
 ---
 
@@ -257,8 +266,8 @@ updated: 2026-12-07
 > - [[Argument_Kalmendal_2025_PsyArXiv|Kalmendal et al. (2025)]] — 对《可见的学习》2,111 项元分析开展预注册审计，对照 PRISMA 与 MECCIR 规范发现仅 19.3% 满足 PICO 要求，并存在严重数据缺失。
 > - [[Argument_Segerholm_Lindgren_Novak_2022_SJER|Segerholm et al. (2022)]] — 追踪[[Swedish Schools Inspectorate|瑞典学校督察局]]在开展质量审计时对“知识综述”（Knowledge Review）的编制与使用机制，揭示官方如何依托单一片面范式组织综述并规训学术多元性（pp. 648–650）。
 > - [[Argument_Verger_2019_Discourse|Verger et al. (2019)]] — 基于 Scopus 数据库检索并筛选 158 篇教育治理实证文献，采用国别提取表聚合跨期碎片研究，系统分析国家评估与[[Test-Based Accountability|考试问责]]在全球三大行政传统下的扩散演进。（pp. 252–253）
-> - [[Argument_Volmari_2025_CE|Volmari et al. (2025)]] — 实证揭示北欧教育改革起草中系统综述的差异化动员机制：改革委员会在学习科学领域优先依托系统综述构筑政策合法性，而在课程领域则因跨国情境变异转向非经验分析与混合知识库（pp. 535–538）。
+> - [[Argument_Volmari_2025_CE|Volmari et al. (2025)]] — 实证揭示北欧教育改革起草中系统综述的差[[Alienation|异化]]动员机制：改革委员会在学习科学领域优先依托系统综述构筑政策合法性，而在课程领域则因跨国情境变异转向非经验分析与混合知识库（pp. 535–538）。
 > - [[Argument_Brugelmann_2014_LocalPractice|Brügelmann (2014)]] — 援引萨克特循证医学三维平衡模型，论证系统综述产出的外部统计证据仅构成实践探索假说，必须与一线教师专业专长及学生个体价值平起平坐，由累积性个案检验其实践适用性（pp. 45–47）。
-> - [[Argument_DeJong_2024_SHE|de Jong and del Junco (2024)]] — 联合 WoS 与 Scopus 篇名检索、多轮前后向引文滚雪球追踪及替代词补检测试，从 2,917 篇去重记录中筛选 54 篇英语一手实证研究开展 Gioia 归纳编码（pp. 1045–1047, 1059–1060）。
+> - [[Argument_DeJong_2024_SHE|de Jong & del Junco (2024)]] — 联合 WoS 与 Scopus 篇名检索、多轮前后向引文滚雪球追踪及替代词补检测试，从 2,917 篇去重记录中筛选 54 篇英语一手实证研究开展 Gioia 归纳编码（pp. 1045–1047, 1059–1060）。
 > - [[Argument_Cowen_2019_ERE|Cowen (2019)]] — 剖析系统综述事前检索协议作为官僚防偏见过滤机制的制度吸引力，指出其在缺乏机制理论时仍受制于检索裁量与跨人群外推局限。
 > - [[Argument_Green_2016_IJRME|Green et al. (2016)]] — 剖析系统综述难以影响教育政策与实践的六项症结及多阶段证据流失风险，提出[[Beyond Synthesis Impact Chain|超越综合影响链]]以强化实践相关性与定向传播。

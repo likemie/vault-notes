@@ -31,7 +31,6 @@ related_concepts:
   - "[[Publication Bias]]"
   - "[[Document]]"
   - "[[Deliberate Practice]]"
-  - "[[Grand Theory]]"
   - "[[Abstract]]"
   - "[[Primary and Secondary Documents]]"
   - "[[Cumulative Innovation]]"
@@ -43,6 +42,7 @@ related_methods:
   - "[[Systematic Review]]"
   - "[[Research Synthesis]]"
   - "[[Meta-analysis]]"
+  - "[[Scoping Review]]"
   - "[[Qualitative Research]]"
   - "[[Implementation and Process Evaluation]]"
 related_instruments:
@@ -114,7 +114,7 @@ updated: 2026-12-08
 > 同为健康专业网络教学的证据综合，Cook et al. (2008) 的[[Meta-analysis|元分析]]虽证实网络教学优于无干预、且与非网络教学平均无差异，但合并效应掩盖了研究间变异，难以告诉课程开发者如何设计；Wong et al. (2010) 随后采用[[Realist Evaluation|实在论综合]]回应“何种网络教育对谁、在何种条件下有效”，产出针对课程设计者与学习者的实用指南，大幅拓展了实践决策空间。[[Argument_Green_2016_IJRME|(Green et al., 2016)]]
 
 > [!theory-proposition] 命题三｜系统综述必须在防止相关证据流失与反思性选择综合方法之间取得平衡，避免因程序僵化削弱实践相关性
-> 综述过程在[[Publication Bias|发表偏倚]]、检索遗漏、误筛、纳入标准过严、原始研究未报告数据、质评淘汰及提取失误等节点均会造成证据流失；过于严苛的纳入标准还容易导致空综述（empty review）或反复得出需要更多研究的空洞结论。BSIC 要求综述团队通过范围综述（scoping review）预判证据体量并管理利益相关者预期，同时避免套用个人偏好的惯用方法，结合数据特征与实践需求反思性选择并公开说明综合方法的适切性。[[Argument_Green_2016_IJRME|(Green et al., 2016)]]
+> 综述过程在[[Publication Bias|发表偏倚]]、检索遗漏、误筛、纳入标准过严、原始研究未报告数据、质评淘汰及提取失误等节点均会造成证据流失；过于严苛的纳入标准还容易导致空综述（empty review）或反复得出需要更多研究的空洞结论。BSIC 要求综述团队通过[[Scoping Review|范围综述]]（scoping review）预判证据体量并管理利益相关者预期，同时避免套用个人偏好的惯用方法，结合数据特征与实践需求反思性选择并公开说明综合方法的适切性。[[Argument_Green_2016_IJRME|(Green et al., 2016)]]
 
 > [!example|notitle]
 > 在高仿真医学模拟教学领域，Issenberg et al. (2005) 的质性综合已从 43 篇[[Document|文献]]中识别出“反复练习”等有效条件，但美国医学院领导者于 2007 年仍呼吁提供更具说服力的效能证据；同一团队随后开展定量元分析（McGaghie et al., 2011），得出模拟教学结合[[Deliberate Practice|刻意练习]]显著优于传统方法的结论，表明不同综合方法即便处理相近文献也会塑造截然不同的说服力与行动建议。[[Argument_Green_2016_IJRME|(Green et al., 2016)]]
