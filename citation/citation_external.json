@@ -21618,9 +21618,7 @@
     "Pawson & Tilley (1997)": "Pawson & Tilley, 1997",
     "Pawson & Tilley, 1997": "Pawson & Tilley, 1997",
     "Pawson (2006)": "Pawson, 2006",
-    "Pawson (2010)": "Pawson, 2010",
     "Pawson, 2006": "Pawson, 2006",
-    "Pawson, 2010": "Pawson, 2010",
     "Payne (1992)": "Payne, 1992",
     "Payne (2008)": "Payne, 2008",
     "Payne et al. (1980)": "Payne et al., 1980",
@@ -22717,10 +22715,10 @@
     "R. V. Allen, 1964": "R. V. Allen, 1964",
     "R. et al. (2024)": "R. et al., 2024",
     "R. et al., 2024": "R. et al., 2024",
-    "RCUK (2014)": "RCUK, 2014",
-    "RCUK, 2014": "RCUK, 2014",
     "REF (2011)": "REF, 2011",
+    "REF (2012)": "REF, 2012",
     "REF, 2011": "REF, 2011",
+    "REF, 2012": "REF, 2012",
     "REPGRID 2 (1993)": "REPGRID 2, 1993",
     "REPGRID 2, 1993": "REPGRID 2, 1993",
     "RGC (1993)": "RGC, 1993",
@@ -30143,11 +30141,12 @@
     "Wong (2008)": "Wong, 2008",
     "Wong (2021)": "Wong, 2021",
     "Wong et al. (2010)": "Wong et al., 2010",
-    "Wong et al. (2013)": "Wong et al., 2013",
+    "Wong et al. (2013a)": "Wong et al., 2013a",
+    "Wong et al. (2013b)": "Wong et al., 2013b",
     "Wong et al. (2023)": "Wong et al., 2023",
     "Wong et al., 2010": "Wong et al., 2010",
-    "Wong et al., 2013": "Wong et al., 2013",
-    "Wong et al., 2013a": "Wong et al., 2013",
+    "Wong et al., 2013a": "Wong et al., 2013b",
+    "Wong et al., 2013b": "Wong et al., 2013a",
     "Wong et al., 2023": "Wong et al., 2023",
     "Wong, 2004": "Wong, 2004",
     "Wong, 2008": "Wong, 2008",
@@ -41311,7 +41310,7 @@
         "Arksey & O'Malley, 2005",
         "Arksey & O'Malley (2005)"
       ],
-      "doi": "",
+      "doi": "10.1080/1364557032000119616",
       "identity_keys": [
         "Arksey & O'Malley, 2005"
       ],
@@ -41319,7 +41318,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
       ],
-      "title": ""
+      "title": "Scoping Studies: Towards a Methodological Framework"
     },
     "Arlin, 1983": {
       "aliases": [
@@ -41352,7 +41351,7 @@
         "Armijo-Olivo et al., 2012",
         "Armijo-Olivo et al. (2012)"
       ],
-      "doi": "",
+      "doi": "10.1111/j.1365-2753.2010.01516.x",
       "identity_keys": [
         "Armijo-Olivo et al., 2012"
       ],
@@ -41360,7 +41359,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
       ],
-      "title": ""
+      "title": "Assessment of Study Quality for Systematic Reviews: A Comparison of the Cochrane Collaboration Risk of Bias Tool and the Effective Public Health Practice Project Quality Assessment Tool: Methodological Research"
     },
     "Armingeon, 2004": {
       "aliases": [
@@ -43502,7 +43501,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
       ],
-      "title": ""
+      "title": "The Top-cited Articles in Medical Education: A Bibliometric Analysis"
     },
     "Azer, 2017": {
       "aliases": [
@@ -48026,7 +48025,7 @@
         "wiki/concepts/educational-policy-reform/Research-Practice Gap.md",
         "wiki/theories/research-methodology/Beyond Synthesis Impact Chain.md"
       ],
-      "title": ""
+      "title": "Academics and Practitioners Are Alike and Unalike: The Paradoxes of Academic-Practitioner Relationships"
     },
     "Baruah & Paulus, 2008": {
       "aliases": [
@@ -48360,7 +48359,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
       ],
-      "title": ""
+      "title": "The Impact of the Social Sciences: How Academics and Their Research Make a Difference"
     },
     "Batdi, 2014": {
       "aliases": [
@@ -64745,7 +64744,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
       ],
-      "title": ""
+      "title": "What Works? Evidence for Decision Makers"
     },
     "Cabinet Office, 2018": {
       "aliases": [
@@ -73857,7 +73856,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
       ],
-      "title": ""
+      "title": "Our Vision, Mission and Principles"
     },
     "Cockerill, 2021": {
       "aliases": [
@@ -75991,7 +75990,7 @@
         "Cook et al., 2008",
         "Cook et al. (2008)"
       ],
-      "doi": "",
+      "doi": "10.1001/jama.300.10.1181",
       "identity_keys": [
         "Cook et al., 2008"
       ],
@@ -76163,7 +76162,7 @@
         "Cook, 2012",
         "Cook (2012)"
       ],
-      "doi": "",
+      "doi": "10.1007/s10459-012-9381-0",
       "identity_keys": [
         "Cook, 2012"
       ],
@@ -76171,7 +76170,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
       ],
-      "title": ""
+      "title": "If you Teach Them, They Will Learn: Why Medical Education Needs Comparative Effectiveness Research"
     },
     "Cook, 2014": {
       "aliases": [
@@ -77249,7 +77248,7 @@
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md",
         "wiki/theories/research-methodology/Beyond Synthesis Impact Chain.md"
       ],
-      "title": ""
+      "title": "Defining the Benefits of Stakeholder Engagement in Systematic Reviews"
     },
     "Coughlan et al., 2009": {
       "aliases": [
@@ -81751,7 +81750,7 @@
         "David, 2008",
         "David (2008)"
       ],
-      "doi": "",
+      "doi": "10.1057/palgrave.eps.2210176",
       "identity_keys": [
         "David, 2008"
       ],
@@ -81759,7 +81758,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
       ],
-      "title": ""
+      "title": "Research Quality Assessment and the Metrication of the Social Sciences"
     },
     "Davidson & Nowicki, 2012": {
       "aliases": [
@@ -81882,7 +81881,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
       ],
-      "title": ""
+      "title": "Assessing the Impact of Social Science Research: Conceptual, Methodological and Practical Issues"
     },
     "Davies et al., 2006": {
       "aliases": [
@@ -93017,7 +93016,7 @@
         "Engeström & Sannino, 2010",
         "Engeström & Sannino (2010)"
       ],
-      "doi": "",
+      "doi": "10.1016/j.edurev.2009.12.002",
       "identity_keys": [
         "Engeström & Sannino, 2010"
       ],
@@ -93027,7 +93026,7 @@
         "wiki/concepts/educational-policy-reform/Research-Practice Gap.md",
         "wiki/theories/research-methodology/Beyond Synthesis Impact Chain.md"
       ],
-      "title": ""
+      "title": "Studies of Expansive Learning: Foundations, Findings and Future Challenges"
     },
     "Engeström, 1987": {
       "aliases": [
@@ -104461,7 +104460,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
       ],
-      "title": ""
+      "title": "Practice-based Evidence for Healthcare: Clinical Mindlines"
     },
     "Gadamer, 1960": {
       "aliases": [
@@ -108195,7 +108194,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
       ],
-      "title": ""
+      "title": "Research Findings Practitioners Resist: Lessons for Management Academics from Evidence-based Medicine"
     },
     "Ginns, 2005": {
       "aliases": [
@@ -110988,7 +110987,7 @@
         "Gordon & Gibbs, 2014",
         "Gordon & Gibbs (2014)"
       ],
-      "doi": "",
+      "doi": "10.1186/s12916-014-0143-0",
       "identity_keys": [
         "Gordon & Gibbs, 2014"
       ],
@@ -110996,7 +110995,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
       ],
-      "title": ""
+      "title": "Stories Statement: Publication Standards for Healthcare Education Evidence Synthesis"
     },
     "Gordon & Lahelma, 1996": {
       "aliases": [
@@ -113564,7 +113563,7 @@
         "Grimshaw et al., 2012",
         "Grimshaw et al. (2012)"
       ],
-      "doi": "",
+      "doi": "10.1186/1748-5908-7-50",
       "identity_keys": [
         "Grimshaw et al., 2012"
       ],
@@ -113574,7 +113573,7 @@
         "wiki/concepts/educational-policy-reform/Research-Practice Gap.md",
         "wiki/theories/research-methodology/Beyond Synthesis Impact Chain.md"
       ],
-      "title": ""
+      "title": "Knowledge Translation of Research Findings"
     },
     "Grimson, 2006": {
       "aliases": [
@@ -117517,7 +117516,7 @@
         "Hammersley, 2005",
         "Hammersley (2005)"
       ],
-      "doi": "",
+      "doi": "10.1080/1364557042000232844",
       "identity_keys": [
         "Hammersley, 2005"
       ],
@@ -117593,7 +117592,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
       ],
-      "title": ""
+      "title": "The Myth of Research-based Policy and Practice"
     },
     "Hammersley, 2015": {
       "aliases": [
@@ -118647,7 +118646,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
       ],
-      "title": ""
+      "title": "BEME Guide No 1: Best Evidence Medical Education"
     },
     "Harding, 1976": {
       "aliases": [
@@ -131043,7 +131042,7 @@
         "Issenberg et al., 2005",
         "Issenberg et al. (2005)"
       ],
-      "doi": "",
+      "doi": "10.1080/01421590500046924",
       "identity_keys": [
         "Issenberg et al., 2005"
       ],
@@ -131052,7 +131051,7 @@
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md",
         "wiki/theories/research-methodology/Beyond Synthesis Impact Chain.md"
       ],
-      "title": ""
+      "title": "Features and Uses of High-fidelity Medical Simulations that Lead to Effective Learning: A BEME Systematic Review"
     },
     "Issues in Science & Technology, 2009": {
       "aliases": [
@@ -139136,7 +139135,7 @@
         "Kastner et al., 2012",
         "Kastner et al. (2012)"
       ],
-      "doi": "",
+      "doi": "10.1186/1471-2288-12-114",
       "identity_keys": [
         "Kastner et al., 2012"
       ],
@@ -139144,7 +139143,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
       ],
-      "title": ""
+      "title": "What is the Most Appropriate Knowledge Synthesis Method to Conduct a Review? Protocol for a Scoping Review"
     },
     "Kasvi et al., 2003": {
       "aliases": [
@@ -143580,7 +143579,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
       ],
-      "title": ""
+      "title": "The Four Levels of Evaluation: Measurement and Evaluation"
     },
     "Kirkpatrick, 2010": {
       "aliases": [
@@ -145709,7 +145708,7 @@
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md",
         "wiki/theories/research-methodology/Beyond Synthesis Impact Chain.md"
       ],
-      "title": ""
+      "title": "Experiential Learning: Experience as the Source of Learning and Development"
     },
     "Kolić-Vehovec, 2002": {
       "aliases": [
@@ -156271,7 +156270,7 @@
         "Liberati et al., 2009",
         "Liberati et al. (2009)"
       ],
-      "doi": "",
+      "doi": "10.1136/bmj.b2700",
       "identity_keys": [
         "Liberati et al., 2009"
       ],
@@ -156279,7 +156278,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
       ],
-      "title": ""
+      "title": "The PRISMA Statement for Reporting Systematic Reviews and Meta-analyses of Studies that Evaluate Healthcare Interventions: Explanation and Elaboration"
     },
     "Licklider & Taylor, 1968": {
       "aliases": [
@@ -162387,7 +162386,7 @@
         "Maclure, 2005",
         "Maclure (2005)"
       ],
-      "doi": "",
+      "doi": "10.1080/02680930500131801",
       "identity_keys": [
         "Maclure, 2005"
       ],
@@ -162395,7 +162394,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
       ],
-      "title": ""
+      "title": "Clarity Bordering on Stupidity: Where's the Quality in Systematic Review?"
     },
     "Macnamara & Burgoyne, 2022": {
       "aliases": [
@@ -165794,7 +165793,7 @@
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md",
         "wiki/methods/mixed/Agent-based Modelling.md"
       ],
-      "title": ""
+      "title": "The Research Excellence Framework and the 'Impact Agenda': Are we Creating a Frankenstein Monster?"
     },
     "Martin, 2012": {
       "aliases": [
@@ -168301,7 +168300,7 @@
         "McCormack, 2011",
         "McCormack (2011)"
       ],
-      "doi": "",
+      "doi": "10.1177/1744987110393419",
       "identity_keys": [
         "McCormack, 2011"
       ],
@@ -168309,7 +168308,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
       ],
-      "title": ""
+      "title": "Engaged Scholarship and Research Impact: Integrating the Doing and Using of Research in Practice"
     },
     "McCormick & James, 1988": {
       "aliases": [
@@ -168705,7 +168704,7 @@
         "McGaghie et al., 2011",
         "McGaghie et al. (2011)"
       ],
-      "doi": "",
+      "doi": "10.1097/ACM.0b013e318217e119",
       "identity_keys": [
         "McGaghie et al., 2011"
       ],
@@ -168714,7 +168713,7 @@
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md",
         "wiki/theories/research-methodology/Beyond Synthesis Impact Chain.md"
       ],
-      "title": ""
+      "title": "Does Simulation-based Medical Education with Deliberate Practice Yield Better Results than Traditional Clinical Education? A Meta-Analytic Comparative Review of the Evidence"
     },
     "McGaw, 1997": {
       "aliases": [
@@ -172448,7 +172447,7 @@
         "Micieli et al., 2015",
         "Micieli et al. (2015)"
       ],
-      "doi": "",
+      "doi": "10.1097/ACM.0000000000000776",
       "identity_keys": [
         "Micieli et al., 2015"
       ],
@@ -172456,7 +172455,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
       ],
-      "title": ""
+      "title": "A Medical Educator's Guide to #MedEd"
     },
     "Mickelson et al., 2013": {
       "aliases": [
@@ -172708,7 +172707,7 @@
         "Milat et al., 2015",
         "Milat et al. (2015)"
       ],
-      "doi": "",
+      "doi": "10.1186/s12961-015-0003-1",
       "identity_keys": [
         "Milat et al., 2015"
       ],
@@ -172717,7 +172716,7 @@
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md",
         "wiki/concepts/university-industry-collaboration/Research Impact.md"
       ],
-      "title": ""
+      "title": "A Narrative Review of Research Impact Assessment Models and Methods"
     },
     "Milburn, 2017": {
       "aliases": [
@@ -190022,7 +190021,7 @@
         "Passi et al., 2013",
         "Passi et al. (2013)"
       ],
-      "doi": "",
+      "doi": "10.3109/0142159X.2013.806982",
       "identity_keys": [
         "Passi et al., 2013"
       ],
@@ -190031,7 +190030,7 @@
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md",
         "wiki/theories/research-methodology/Beyond Synthesis Impact Chain.md"
       ],
-      "title": ""
+      "title": "Doctor Role Modelling in Medical Education: BEME Guide No.27"
     },
     "Passin, 1965": {
       "aliases": [
@@ -190975,21 +190974,6 @@
       ],
       "title": "Evidence-based policy: A realist perspective"
     },
-    "Pawson, 2010": {
-      "aliases": [
-        "Pawson, 2010",
-        "Pawson (2010)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Pawson, 2010"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
-      ],
-      "title": ""
-    },
     "Payne et al., 1980": {
       "aliases": [
         "Payne et al., 1980",
@@ -191572,7 +191556,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
       ],
-      "title": ""
+      "title": "Use of Simulation Expands in Medical Education"
     },
     "Pelz, 1978": {
       "aliases": [
@@ -193207,7 +193191,7 @@
         "Petticrew, 2003",
         "Petticrew (2003)"
       ],
-      "doi": "",
+      "doi": "10.1136/bmj.326.7392.756",
       "identity_keys": [
         "Petticrew, 2003"
       ],
@@ -193215,7 +193199,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
       ],
-      "title": ""
+      "title": "Why Certain Systematic Reviews Reach Uncertain Conclusion"
     },
     "Petty, 2009": {
       "aliases": [
@@ -199099,21 +199083,6 @@
       ],
       "title": ""
     },
-    "RCUK, 2014": {
-      "aliases": [
-        "RCUK, 2014",
-        "RCUK (2014)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "RCUK, 2014"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
-      ],
-      "title": ""
-    },
     "REF, 2011": {
       "aliases": [
         "REF, 2011",
@@ -199127,7 +199096,22 @@
       "seen_in": [
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
       ],
-      "title": ""
+      "title": "Assessment Framework and Guidance on Submissions"
+    },
+    "REF, 2012": {
+      "aliases": [
+        "REF, 2012",
+        "REF (2012)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "REF, 2012"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
+      ],
+      "title": "Panel Criteria and Working Methods"
     },
     "REPGRID 2, 1993": {
       "aliases": [
@@ -202022,7 +202006,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
       ],
-      "title": ""
+      "title": "Pathways to Impact"
     },
     "Resh, 2001": {
       "aliases": [
@@ -208218,7 +208202,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
       ],
-      "title": ""
+      "title": "Practitioner's Guide to Using Research for Evidence-based Practice"
     },
     "Rubin, 1974": {
       "aliases": [
@@ -212845,7 +212829,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
       ],
-      "title": ""
+      "title": "Why the £246m Tab for the REF is Over Three Times as Much as the RAE (it's not Just Because of Impact)"
     },
     "Saygili & Cetin, 2021": {
       "aliases": [
@@ -215833,7 +215817,7 @@
         "Schwandt, 2014",
         "Schwandt (2014)"
       ],
-      "doi": "",
+      "doi": "10.1177/1098214013503703",
       "identity_keys": [
         "Schwandt, 2014"
       ],
@@ -215843,7 +215827,7 @@
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md",
         "wiki/theories/research-methodology/Beyond Synthesis Impact Chain.md"
       ],
-      "title": ""
+      "title": "On the Mutually Informing Relationship Between Practice and Theory in Evaluation"
     },
     "Schwankl, 2013": {
       "aliases": [
@@ -228722,7 +228706,7 @@
         "Stevens et al., 2009",
         "Stevens et al. (2009)"
       ],
-      "doi": "",
+      "doi": "10.1332/174426409X463820",
       "identity_keys": [
         "Stevens et al., 2009"
       ],
@@ -228730,7 +228714,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
       ],
-      "title": ""
+      "title": "What do Practitioners Want from Research, What Do Funders Fund and What Needs to be Done to Know More About What Works in the New World of Children's Services?"
     },
     "Stevens et al., 2018": {
       "aliases": [
@@ -235373,7 +235357,7 @@
         "Thistlethwaite et al., 2013",
         "Thistlethwaite et al. (2013)"
       ],
-      "doi": "",
+      "doi": "10.3109/0142159X.2013.806981",
       "identity_keys": [
         "Thistlethwaite et al., 2013"
       ],
@@ -235382,7 +235366,7 @@
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md",
         "wiki/theories/research-methodology/Beyond Synthesis Impact Chain.md"
       ],
-      "title": ""
+      "title": "A Review of Longitudinal Community and Hospital Placements in Medical Education: BEME Guide No.26"
     },
     "Thody, 1997": {
       "aliases": [
@@ -237718,7 +237702,7 @@
         "Tong et al., 2012",
         "Tong et al. (2012)"
       ],
-      "doi": "",
+      "doi": "10.1186/1471-2288-12-181",
       "identity_keys": [
         "Tong et al., 2012"
       ],
@@ -237727,7 +237711,7 @@
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md",
         "wiki/theories/research-methodology/Beyond Synthesis Impact Chain.md"
       ],
-      "title": ""
+      "title": "Enhancing Transparency in Reporting the Synthesis of Qualitative Research: ENTREQ"
     },
     "Tong et al., 2024": {
       "aliases": [
@@ -249257,7 +249241,7 @@
         "Wells, 2007",
         "Wells (2007)"
       ],
-      "doi": "",
+      "doi": "10.3351/ppp.0001.0001.0004",
       "identity_keys": [
         "Wells, 2007"
       ],
@@ -249265,7 +249249,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
       ],
-      "title": ""
+      "title": "New Labour and Evidence-based Policy-making: 1997–2007"
     },
     "Wen & Dubé, 2022": {
       "aliases": [
@@ -253360,7 +253344,7 @@
         "Wong et al., 2010",
         "Wong et al. (2010)"
       ],
-      "doi": "",
+      "doi": "10.1186/1472-6920-10-12",
       "identity_keys": [
         "Wong et al., 2010"
       ],
@@ -253369,14 +253353,29 @@
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md",
         "wiki/theories/research-methodology/Beyond Synthesis Impact Chain.md"
       ],
-      "title": ""
+      "title": "Internet-based Medical Education: A Realist Review of what Works, for Whom and in What Circumstances"
     },
-    "Wong et al., 2013": {
+    "Wong et al., 2013a": {
       "aliases": [
-        "Wong et al., 2013",
-        "Wong et al. (2013)"
+        "Wong et al., 2013a",
+        "Wong et al. (2013a)"
       ],
-      "doi": "",
+      "doi": "10.1186/1741-7015-11-20",
+      "identity_keys": [
+        "Wong et al., 2013b"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
+      ],
+      "title": "RAMASES Publication Standards: Meta-narrative Reviews"
+    },
+    "Wong et al., 2013b": {
+      "aliases": [
+        "Wong et al., 2013b",
+        "Wong et al. (2013b)"
+      ],
+      "doi": "10.1186/1741-7015-11-21",
       "identity_keys": [
         "Wong et al., 2013a"
       ],
@@ -253384,7 +253383,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
       ],
-      "title": ""
+      "title": "RAMESES Publication Standards: Realist Syntheses"
     },
     "Wong et al., 2023": {
       "aliases": [
@@ -253821,7 +253820,7 @@
         "Woolf et al., 2011",
         "Woolf et al. (2011)"
       ],
-      "doi": "",
+      "doi": "10.1136/bmj.d901",
       "identity_keys": [
         "Woolf et al., 2011"
       ],
@@ -253829,7 +253828,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Green_2016_IJRME.md"
       ],
-      "title": ""
+      "title": "Ethnicity and Academic Performance in UK Trained Doctors and Medical Students: Systematic Review and Meta-analysis"
     },
     "Woolfolk & Perry, 2012": {
       "aliases": [
