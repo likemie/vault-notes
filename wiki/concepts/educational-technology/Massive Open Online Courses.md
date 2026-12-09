@@ -48,7 +48,7 @@ related_methods:
 confidence: medium
 status: draft
 created: 2026-10-22
-updated: 2026-11-03
+updated: 2026-12-09
 ---
 
 ---
@@ -91,7 +91,7 @@ updated: 2026-11-03
 > [!logic-map]- 要素关系
 > ```mermaid
 > flowchart LR
->     A["开放准入机制"] --> D["在线学习闭环"]
+>     A["开放准入机制"] --> D["在线学习过程"]
 >     B["大规模并发社区"] --> D
 >     C["微单元视频与即时自测"] --> D
 >     D --> E["跨国多语种共享与技能认证"]
@@ -127,12 +127,28 @@ updated: 2026-11-03
 > - **2008年 — 概念诞生** 西门思（George Siemens）与唐斯（Stephen Downes）开设《[[Connectivism|联通主义]]与联通性知识》（CCK08）网络课程，Dave Cormier 首次提出 MOOC 术语，确立早期 cMOOC [[Paradigm|范式]]。
 > - **2012年 — 慕课元年与 xMOOC 兴起** 斯坦福大学等顶尖高校推出大规模开放在线课程平台（Coursera、edX、Udacity），确立了以名校讲授与微视频测试为主导的 xMOOC 商业与高校联盟格局。
 > - **2015–2020年 — 学分互认与职业微证书拓展** 慕课平台逐步探索与高校正规学分衔接，并联合跨国企业推出微专业与职业技能认证项目。
-> - **2021年至今 — 跨国数字走廊与多语种共享枢纽** 在“数字丝绸之路”与区域教育开放合作中，慕课与[[Computer Simulation|虚拟仿真]]实训融合，成为支撑跨国多语种培训与无界化技能协作的数字化基础设施。[[Argument_Wang_Liang_Chen_2025_CES|(Wang et al., 2025, pp. 299–300)]]
+> - **2021年至今 — 跨国数字走廊与拓扑时空重构** 在“数字丝绸之路”与区域教育开放合作中，慕课与[[Computer Simulation|虚拟仿真]]实训融合，成为支撑跨国多语种培训与无界化技能协作的数字化基础设施[[Argument_Wang_Liang_Chen_2025_CES|(Wang et al., 2025, pp. 299–300)]]；同时 [[Argument_Beech_2025_CE|Beech et al. (2025, p. 191)]] 结合 Decuypere et al. (2022) 指出，2020 年后 MOOCs 等在线平台的指数级增长使身处不同物理地点和时区的学生经由数字设备同时在场，动摇了此时此地、远近以及教育活动内外边界的固有认知。
 
 ---
 
 > [!warning] 适用局限
 > 慕课对学习者的自主[[Student Motivation|学习动机]]与数字网络环境具有较高要求；在网络通信基础设施薄弱或数字素养欠缺的区域，单纯依赖在线课程容易加剧教育不平等；此外，缺乏现场动手操作环境限制了慕课在高精机械装备实操训练中的独立使用，必须结合线下工坊或虚拟仿真实训基地方能达成完整育人目标。
+
+---
+
+> [!entry-map] 条目关联
+>
+> | 条目 | 类型 | 关系 |
+> |:-----|:-----|:-----|
+> | [[Distance Education]] | 概念 | 传统封闭学籍的远程教育形态，与慕课的开放准入与海量并发形成对比 |
+> | [[Collaborative Learning]] | 概念 | 慕课融合开放教育资源与网络互动的核心学习方式（[[Argument_Wang_Liang_Chen_2025_CES\|Wang et al., 2025]]） |
+> | [[Blended Learning]] | 概念 | 线下课堂与在线学习结合的教学形态，常与慕课资源整合运用 |
+> | [[Flipped Classrooms]] | 概念 | 借助慕课微视频前置知识讲授以释放课堂深度研讨时间的教学模式 |
+> | [[Connectivism]] | 理论 | 支撑早期 cMOOC 去中心化与分布式网络共创的学习理论基础 |
+> | [[Behaviorism]] | 理论 | 支撑 xMOOC 微视频讲授与标准化即时自测的经典学习理论取向 |
+> | [[Social Topology]] | 理论 | 解释 2020 年后慕课与在线平台如何动摇远近与内外教育空间边界（[[Argument_Beech_2025_CE\|Beech et al., 2025]]） |
+> | [[Spatial-Temporalities]] | 理论 | 阐释慕课跨时区同时在场对传统课堂“此时此地”时间性的重塑（[[Argument_Beech_2025_CE\|Beech et al., 2025]]） |
+> | [[Meta-analysis]] | 方法 | 量化综合慕课对知识理解与学业成就中等正向效应（$d = 0.40$）的证据合成方法 |
 
 > [!metax-divider]
 
@@ -150,8 +166,9 @@ updated: 2026-11-03
 
 ---
 
-> [!evidence-grid-a] 相关研究索引
+> [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Wang_Liang_Chen_2025_CES|Wang et al. (2025)]] — 探讨多语种慕课空间作为跨国数字教育资源共享枢纽与远程实训载体的功能定位（pp. 299–300）。
+> - [[Argument_Beech_2025_CE|Beech et al. (2025)]] — 结合 Decuypere et al. (2022) 从拓扑与时空视角指出，2020 年后 MOOCs 的指数级增长重塑了跨时区同时在场与教育内外边界（p. 191）。
 
 ---
 

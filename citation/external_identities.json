@@ -30479,6 +30479,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Beech_2025_CE.md",
+        "wiki/concepts/educational-technology/Massive Open Online Courses.md",
         "wiki/concepts/educational-technology/Platformisation of Education.md"
       ],
       "title": "Introduction: Space- and Time-Making in Education: Towards a Topological Lens"
@@ -49438,7 +49439,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Beech_2025_CE.md",
-        "wiki/concepts/comparative-education/Synthetic Governance.md"
+        "wiki/concepts/comparative-education/Synthetic Governance.md",
+        "wiki/concepts/sociology-of-education/Epistemic Infrastructure.md"
       ],
       "title": "Spatial Theories, Methods and Education Policy"
     },
@@ -73947,7 +73949,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Beech_2025_CE.md",
-        "wiki/concepts/comparative-education/Synthetic Governance.md"
+        "wiki/concepts/comparative-education/Synthetic Governance.md",
+        "wiki/concepts/sociology-of-education/Epistemic Infrastructure.md"
       ],
       "title": "Emergent Developments in the Datafication and Digitalization of Education"
     },
@@ -110989,7 +110992,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Beech_2025_CE.md",
-        "wiki/concepts/comparative-education/Synthetic Governance.md"
+        "wiki/concepts/comparative-education/Synthetic Governance.md",
+        "wiki/concepts/sociology-of-education/Epistemic Infrastructure.md"
       ],
       "title": "Becoming Information Centric: The Emergence of new Cognitive Infrastructures in Education Policy"
     },
@@ -129758,6 +129762,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Beech_2025_CE.md",
         "wiki/concepts/comparative-education/Anticipatory Governance.md",
+        "wiki/concepts/educational-technology/Learning Analytics.md",
         "wiki/theories/comparative-education/Spatial-Temporalities.md"
       ],
       "title": "Anticipating Education: Governing Habits, Memories and Policy-Futures"

@@ -56,7 +56,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-28
-updated: 2026-11-11
+updated: 2026-12-09
 ---
 
 ---
@@ -132,6 +132,7 @@ updated: 2026-11-11
 > [!dev-timeline] 概念演变
 > - **2022 — 全球治理分析提出** [[Sotiria Grek|索蒂丽亚·格雷克]]（Sotiria Grek）等学者在研究[[UN Sustainable Development Goals|联合国可持续发展目标]]（SDGs）量化指标体系时提出认识论基础设施概念，用于解析全球公共政策中的度量政治与[[Knowledge Production|知识生产]]。
 > - **2024 — 高等教育跨国治理深化** Grek 与 Ian Russell 将该分析视角引入欧洲高等教育质量保障研究，系统拆解物质载体、行动者互联与政策空间演进的三层动态机制。[[Argument_Grek_2024_EERJ|(Grek & Russell, 2024, pp. 216, 219–220)]]
+> - **2025 — 人工智能认知基础设施与[[Synthetic Governance|合成治理]]转向** [[Argument_Beech_2025_CE|Beech et al. (2025, pp. 192–193)]] 结合 Sellar and Gulson (2021) 与 Gulson et al. (2022) 指出，数字平台和人工智能构成的认知基础设施（cognitive infrastructures）催生了改变教育决策方式的自动化思维，促成人机混合的合成治理，并依托可视化界面主动建构教育主体与规范（Lewis et al., 2022）。
 
 ---
 
@@ -158,6 +159,8 @@ updated: 2026-11-11
 > | [[Data Infrastructure]] | 概念 | 底层技术载体，为认识论基础设施提供数据抽取、存储与管道流转支撑。 |
 > | [[Policy Network]] | 概念 | 组织关系网络，跨国专家社群与质保机构在此网络中协商并维系标准。 |
 > | [[Transnational Education]] | 概念 | 关键应用场域，在缺乏超国家法定管辖权时依托基础设施实现柔性协调。 |
+> | [[Synthetic Governance]] | 概念 | 认知基础设施与自动化思维同人类价值语言结合形成的新型治理模式（[[Argument_Beech_2025_CE\|Beech et al., 2025]]）。 |
+> | [[Beyond-Human Spatialities]] | 理论 | 将人工智能与认知基础设施视作参与政策制定与主体建构的超越人类行动要素（[[Argument_Beech_2025_CE\|Beech et al., 2025]]）。 |
 > | [[European Education Area]] | 事实 | 治理政策空间，欧洲委员会依托质保基础设施推进高等教育深层一体化。 |
 > | [[Bologna Process]] | 事实 | 历史制度发端，促成欧洲学分转换系统与质量保障准则的建立与扩散。 |
 > | [[Sotiria Grek]] | 人物 | 政策社会学者，系统提出并阐述认识论基础设施的三层分析框架。 |
@@ -166,3 +169,4 @@ updated: 2026-11-11
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Grek_2024_EERJ|Grek and Russell (2024)]] — 以欧洲高等教育质量保障为切入点，系统论证度量物质载体、行动者互联与超国家治理技术三层互动如何构建认识论基础设施（pp. 216, 219–220）。
+> - [[Argument_Beech_2025_CE|Beech et al. (2025)]] — 结合 Sellar and Gulson (2021) 与 Gulson et al. (2022) 阐明人工智能与数字平台认知基础设施如何驱动[[Synthetic Governance|合成治理]]，并通过可视化数据界面建构优质教育与师生规范（pp. 192–193）。
