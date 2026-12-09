@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 55
+person_related_count: 56
 person_related_level: 5
 person_related_stars: "💎⭐⭐"
 person_related_color: "#ffedd5"
@@ -78,6 +78,7 @@ related_persons:
   - "[[Michael Sadler]]"
 related_facts:
   - "[[Comparative and International Education Society]]"
+  - "[[Toward a Science of Comparative Education 1969]]"
   - "[[IEA]]"
   - "[[Research in Schools Evaluation]]"
   - "[[World Bank]]"
@@ -89,14 +90,14 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-05
-updated: 2026-11-11
+updated: 2026-12-09
 ---
 
 ---
 
 > [!person-profile] 人物档案
 > - **身份位置** 美籍德裔/英裔比较教育学家，纽约城市大学皇后学院（Queens College, City University of New York, CUNY）教育学教授，美国[[Comparative and International Education Society|比较与国际教育学会]]（Comparative and [[International Education]] Society, CIES）前会长（1988–1989）。
-> - **核心角色** 战后第三代际“实证[[Scientism|科学主义]]运动”（Discourse 3, 1960–1980）三大核[[Flow|心流]]派之一——哥伦比亚大学学派（哥大学派/TC 学派）的代表人物与奠基者之一。与[[Harold Noah|哈罗德·诺亚]]（[[Harold Noah]]）组成长达三十余年的学术双子星，系统推动比较教育从古典历史-哲学定性描述向跨国定量[[Causal Modeling|因果建模]]与假设检验转型。卡扎米亚斯（[[Andreas Kazamias]]）指出，埃克斯坦与诺亚在 1969 年《走向比较教育科学》中主张以严谨的[[Positivism|实证主义]]重塑学科，其核心纲领在于“以抽象[[Variable|变量]]名称替代具体的社会系统或国家名称”，通过[[IEA|国际教育成就评价协会]]（[[IEA]]）等大规模跨国调查数据和多元统计分析寻找跨国通则。[[Argument_Kazamias_2009_HistoricalReflections|(Kazamias, 2009a, pp. 147–149)]]
+> - **核心角色** 战后第三代际“实证[[Scientism|科学主义]]运动”（Discourse 3, 1960–1980）三大核[[Flow|心流]]派之一——哥伦比亚大学学派（哥大学派/TC 学派）的代表人物与奠基者之一。与[[Harold Noah|哈罗德·诺亚]]（[[Harold Noah]]）组成长达三十余年的学术双子星，系统推动比较教育从古典历史-哲学定性描述向跨国定量[[Causal Modeling|因果建模]]与假设检验转型。卡扎米亚斯（[[Andreas Kazamias]]）指出，埃克斯坦与诺亚在 1969 年《[[Toward a Science of Comparative Education 1969|走向比较教育科学]]》中主张以严谨的[[Positivism|实证主义]]重塑学科，其核心纲领在于“以抽象[[Variable|变量]]名称替代具体的社会系统或国家名称”，通过[[IEA|国际教育成就评价协会]]（[[IEA]]）等大规模跨国调查数据和多元统计分析寻找跨国通则。[[Argument_Kazamias_2009_HistoricalReflections|(Kazamias, 2009a, pp. 147–149)]]
 > - **代表贡献** 与诺亚合著里程碑专著《走向比较教育科学》（*Toward a Science of Comparative Education*, 1969）与《比较教育的科学调查》（*Scientific Investigations in Comparative Education*, 1969）；构建[[Independent Variable|自变量]]与[[Dependent Variable|因变量]]函数共变[[Analytic Framework|分析框架]]；领衔国际教育成就评价协会（IEA）跨国测评数据挖掘与中等学校考试选拔机制比较研究。
 
 > [!citation-card] 考恩论埃克斯坦与诺亚的学术接纳与学科合法性

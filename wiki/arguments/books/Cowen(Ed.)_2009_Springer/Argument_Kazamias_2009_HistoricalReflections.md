@@ -7,7 +7,7 @@ title: "Argument_Kazamias_2009_HistoricalReflections"
 argument_key: "Argument_Kazamias_2009_HistoricalReflections"
 argument_display_title: "Comparative education: Historical reflections"
 argument_kind: "book-chapter"
-argument_related_count: 94
+argument_related_count: 95
 argument_related_level: 9
 argument_related_stars: "💎💎💎"
 argument_related_color: "#fecdd3"
@@ -66,6 +66,7 @@ related_concepts:
   - "[[Liberal Education]]"
   - "[[Causality]]"
   - "[[Philosophical Aesthetics]]"
+  - "[[Regression to the Mean]]"
   - "[[Big Science]]"
   - "[[Return on Investment]]"
   - "[[Problem Solving]]"
@@ -138,7 +139,7 @@ sources:
 part_of: "[[Cowen(Ed.)_2009_Springer]]"
 status: draft
 created: 2026-10-01
-updated: 2026-12-07
+updated: 2026-12-09
 ---
 ---
 
@@ -285,7 +286,7 @@ updated: 2026-12-07
 ---
 
 > [!claim|step] 论证步骤三　战后实证科学化运动追求量化规律与政策预测，但过度依赖技术手段导致脱离文化情境与人文价值
-> 二战后英[[Philosophical Aesthetics|美学]]界掀起将比较教育改造成严密科学的风潮，试图用统计回归、[[Variable|变量]]测算和假说演绎彻底替代历史研究；然而这种做法预设了单一通用科学方法的迷思，把复杂的教育现象缩减为抽象的数字指标，不仅割裂了教育背后的历史文化脉络，还往往沦为政府官员推卸教育决策责任的工具。（pp.144–152）
+> 二战后英[[Philosophical Aesthetics|美学]]界掀起将比较教育改造成严密科学的风潮，试图用[[Regression to the Mean|统计回归]]、[[Variable|变量]]测算和假说演绎彻底替代历史研究；然而这种做法预设了单一通用科学方法的迷思，把复杂的教育现象缩减为抽象的数字指标，不仅割裂了教育背后的历史文化脉络，还往往沦为政府官员推卸教育决策责任的工具。（pp.144–152）
 
 20 世纪 50 年代末至 60 年代，战后成长起来的一批年轻学者对历史-哲学传统发起猛烈批评，指责其主观性强、缺乏严密的实证检验，且无法为战后迅速扩张的国家教育规划提供精确的预测数据。比较教育学由此掀起了一场将自身重塑为实证社会科学的激烈争鸣。
 

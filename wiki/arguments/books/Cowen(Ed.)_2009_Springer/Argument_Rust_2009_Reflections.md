@@ -7,7 +7,7 @@ title: "Argument_Rust_2009_Reflections"
 argument_key: "Argument_Rust_2009_Reflections"
 argument_display_title: "Reflections on the development of comparative education"
 argument_kind: "book-chapter"
-argument_related_count: 107
+argument_related_count: 109
 argument_related_level: 10
 argument_related_stars: "💎💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -67,13 +67,14 @@ related_concepts:
   - "[[Value Neutrality]]"
   - "[[Going Native]]"
   - "[[Theoretical Standpoint]]"
+  - "[[Discipline-Based Theory]]"
   - "[[Knowledge Production]]"
   - "[[Development Education]]"
   - "[[Primary and Secondary Documents]]"
   - "[[Interpretivism]]"
-  - "[[Discipline-Based Theory]]"
   - "[[Commensuration]]"
   - "[[Academic Freedom]]"
+  - "[[Hidden Curriculum]]"
   - "[[Politicity of Education]]"
   - "[[Structural Adjustment Programs]]"
   - "[[Performance Indicators]]"
@@ -148,11 +149,12 @@ related_facts:
   - "[[World Council of Comparative Education Societies]]"
   - "[[Research Strategies in Comparative Education]]"
   - "[[UNESCO]]"
+  - "[[AIMS Programme]]"
 related_instruments: []
 confidence: high
 status: active
 created: 2026-09-29
-updated: 2026-12-07
+updated: 2026-12-09
 ---
 
 > [!question]
@@ -371,7 +373,7 @@ updated: 2026-12-07
 ---
 
 > [!claim|step] 论证步骤三　战后单一功能主义正统的瓦解促成了健康的理论多元主义，全球学会网络打破了西方封闭垄断
-> 1969 年诺亚（[[Harold Noah]]）与埃克斯坦（[[Max Eckstein]]）的《比较教育科学探索》（*[[Toward a Science of Comparative Education 1969|Toward a Science of Comparative Education]]*）曾以乐观姿态宣布学科终于确立为合法科学；然而此后数十年的发展恰好证明了相反的趋势——转而走向涵盖 26 种[[Theoretical Standpoint|理论立场]]的多元并存格局，并通过全球学会联合会网络打破了西方中心主义的地域封闭。这一演变体现了学科理论心智走向成熟。（pp.129–133）
+> 1969 年诺亚（[[Harold Noah]]）与埃克斯坦（[[Max Eckstein]]）的《比较教育科学探索》（*[[Toward a Science of Comparative Education 1969|Toward a Science of Comparative Education]]*）曾以乐观姿态宣布学科终于确立为合法科学；然而此后数十年的发展恰好证明了相反的趋势——转而走向涵盖 26 种[[Theoretical Standpoint|理论立场]]的多元并存格局，并通过全球学会联合会网络打破了西方中心主义的地域封闭。这一演变体现了[[Discipline-Based Theory|学科理论]]心智走向成熟。（pp.129–133）
 
 > [!sub-claim] 1. 世界学会联合会成立与非西方学者群体的兴起，推动学科[[Knowledge Production|知识生产]]从英美中心走向全球多中心
 
@@ -416,7 +418,7 @@ updated: 2026-12-07
 ---
 
 > [!claim|step] 论证步骤四　将教育等同于资本主义现代性掩盖了跨国霸权强加，比较教育学必须转向以主权自决与人类解放为本位的实践
-> [[Henry Giroux|亨利·吉鲁]]（[[Henry Giroux]]，1983）将强制再生产（reproduction）概念引入教育政治分析，揭示核心国家通过"隐蔽课程"对被支配社会实施非自愿的制度植入。合著者约翰斯通与阿拉夫在此基础上指出，主流比较教育学将追求西方工业现代性视为教育发展的普世标准，实质上为这种霸权强加提供了合法性；古巴能够在[[Education for All|全民教育]]目标上独立达成成就，恰恰证明了摆脱市场化依附、立足人道主义动员的可行性。（pp.133–135）
+> [[Henry Giroux|亨利·吉鲁]]（[[Henry Giroux]]，1983）将强制再生产（reproduction）概念引入教育政治分析，揭示核心国家通过"[[Hidden Curriculum|隐蔽课程]]"对被支配社会实施非自愿的制度植入。合著者约翰斯通与阿拉夫在此基础上指出，主流比较教育学将追求西方工业现代性视为教育发展的普世标准，实质上为这种霸权强加提供了合法性；古巴能够在[[Education for All|全民教育]]目标上独立达成成就，恰恰证明了摆脱市场化依附、立足人道主义动员的可行性。（pp.133–135）
 
 > [!sub-claim] 1. 全球化响应涵盖接受、抵制、恢复与强制再生产四维机制，不可简化为自愿对等的良性互动
 
@@ -491,7 +493,7 @@ updated: 2026-12-07
 > [!citation-card] [[Isaac Kandel|艾萨克·坎德尔]]论教育折射国家深层政治文化抱负
 > 正因为一个民族试图通过教育来塑造其国民的性格，并由此映照其政治、社会、经济与文化的深层目标，因此，对本研究界定的教育体系展开探究，便如同直接剖析其国家大政方针一样，能极为深刻地增进对该国整体抱负与历史诉求的理解。（p.135）
 >
-> *Because a nation seeks through education to mould the character of its citizens and so reflects its aims – political, social, economic, and cultural – a study of its educational system, as here defined, can contribute as richly to an understanding of its aims in general as a direct study of its political policies.*
+> *Because a nation seeks through education to mould the character of its citizens and so reflects its [[AIMS Programme|aims]] – political, social, economic, and cultural – a study of its educational system, as here defined, can contribute as richly to an understanding of its aims in general as a direct study of its political policies.*
 
 ---
 

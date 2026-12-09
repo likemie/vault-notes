@@ -7,7 +7,7 @@ summary: "通过明确的纳入标准和系统搜索策略识别、筛选与评�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 100
+method_related_count: 101
 method_related_level: 10
 method_related_stars: "💎💎💎⭐"
 method_related_color: "#dbeafe"
@@ -83,7 +83,8 @@ related_methods:
   - "[[Meta-meta-analysis]]"
   - "[[Critical Review]]"
   - "[[Narrative Synthesis]]"
-related_persons: []
+related_persons:
+  - "[[Nicholas Hans]]"
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch17]]"
   - "[[Argument_Brugelmann_2014_LocalPractice]]"
@@ -129,7 +130,7 @@ related_instruments:
 confidence: high
 status: active
 created: 2026-06-08
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 ---
@@ -225,7 +226,7 @@ updated: 2026-12-08
 >   系统综述与 PRISMA 规程的生命线在于严格执行以 [[PICO Framework|PICO]] 为核心的入选标准与研究协议预注册。然而，卡尔门达尔等对覆盖 2,111 项元分析的《[[Visible Learning|可见的学习]]》展开系统审计时发现，当宏观综合背离这一方法学底线时，系统综述极易退化为制造“虚假有效性”的伪科学工具：
 >   - **PICO 严重违规与无关变量混入** 经独立编码核验，《可见的学习》中仅有 19.3% 的所谓元分析满足基本的干预针对性要求；高达 80.7% 的纳入文献违背 PICO 原则，将大量与学校教学干预完全无关的描述性相关（如吸烟、抑郁、体重指数、自杀倾向）甚至虚构发表物（63 项）硬性池化，完全摧毁了[[Causality|因果推断]]的基础；
 >   - **规避预注册与国际规范的质量塌陷** 该巨型二阶综合完全未遵循坎贝尔协作网（[[Campbell Collaboration]]）针对干预综述制定的方法学规范（MECCIR）与系统综述预注册规程，既未公开完整的检索式、筛选流图与排除清单，亦未执行双人双盲质量评价，导致底层文献中高达 44%（928 项）根本不包含可提取效应量或统计数据。缺乏协议锁定的伪系统综述无法消除偏倚，反而会借由海量引文的表象赋予严重方法学硬伤以“权威科学”的合法性包装。
-> - **临床医学标准（Cochrane / GRADE）的跨学科移植张力与决策越位** 系统综述发轫于受控环境下的循证医学领域。当其偏倚评估与 GRADE 分级体系被机械移植至教育与复杂社会政策领域时，往往导致过度推崇受控实验环境下的干预试验（如[[Pilot Testing|预实验]]），进而贬低具备生态效度的复杂质性研究与[[Implementation and Process Evaluation|过程评估]]，诱发方法学削足适履（[[Argument_Gough_2022_EvidenceOnEIPP|Gough et al., 2022, p. 154]]）。汉斯·布吕格尔曼（[[Argument_Brugelmann_2014_LocalPractice|Brügelmann, 2014, pp. 45–47]]）进一步指出，教育循证倡导者常以医学为标杆指责教学缺乏科学性，却曲解了循证医学经典原则（Sackett et al., 2000）：系统综述产出的宏观证据仅提供探索线索与实践假说，若脱离一线教师的专业反思裁量与本土个案检验，将其直接硬化为自上而下的行政统一步调，就会导致宏观循证对微观复杂教学情境的粗暴规训。
+> - **临床医学标准（Cochrane / GRADE）的跨学科移植张力与决策越位** 系统综述发轫于受控环境下的循证医学领域。当其偏倚评估与 GRADE 分级体系被机械移植至教育与复杂社会政策领域时，往往导致过度推崇受控实验环境下的干预试验（如[[Pilot Testing|预实验]]），进而贬低具备生态效度的复杂质性研究与[[Implementation and Process Evaluation|过程评估]]，诱发方法学削足适履（[[Argument_Gough_2022_EvidenceOnEIPP|Gough et al., 2022, p. 154]]）。[[Nicholas Hans|汉斯]]·布吕格尔曼（[[Argument_Brugelmann_2014_LocalPractice|Brügelmann, 2014, pp. 45–47]]）进一步指出，教育循证倡导者常以医学为标杆指责教学缺乏科学性，却曲解了循证医学经典原则（Sackett et al., 2000）：系统综述产出的宏观证据仅提供探索线索与实践假说，若脱离一线教师的专业反思裁量与本土个案检验，将其直接硬化为自上而下的行政统一步调，就会导致宏观循证对微观复杂教学情境的粗暴规训。
 > - **官方机构对综述的单一范式规训（[[Argument_Segerholm_Lindgren_Novak_2022_SJER|Segerholm et al., 2022]]）** 国家监管机构在委托或编制“知识综述”（Knowledge Review）时，出于消除法律诉讼与维护行政规制无可辩驳性的诉求，往往主动采取单一实证范式组织文献，系统性排斥学界内部存在冲突或批评视角的科学研究，使综述沦为服务于科层简化的技术规程。
 > - **官僚委托透明度与检索协议[[Zone of Discretion|裁量空间]]（[[Argument_Cowen_2019_ERE|Cowen, 2019]]）** 事前声明检索协议使系统综述看似能够防备专家偏见并为高层主权者提供免于实质审查的行政透明度（Gough et al., 2013, p. 8）；但熟悉文献分布的研究者仍可借检索协议微调纳入有利研究，且脱离因果机制理论时，即便汇总高质量 RCT 的系统综述仍无法为新人群外推提供认识论保证。
 > - **抽象化双难困境与实践相关性损耗（[[Argument_Green_2016_IJRME|Green et al., 2016]]）** 系统综述在汇总跨研究证据提升稳健性的同时，也会使结论进一步抽离原始实践情境，削弱一线教育者的可操作感；过于严苛的纳入标准与方法论偏好易导致“空综述（empty review）”或反复得出“需要更多研究”的空泛结论，且在发表偏倚、检索遗漏、误筛、原始数据缺失、质评淘汰与数据提取各环节均存在证据流失风险。应对上述局限需借助[[Scoping Review|范围综述]]预判证据体量、反思性匹配综合方法，并以[[Beyond Synthesis Impact Chain|超越综合影响链]]（BSIC）将使用者协同与定向传播嵌入综述全流程。

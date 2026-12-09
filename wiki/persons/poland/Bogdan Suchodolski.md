@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: poland
 person_region: "poland"
-person_related_count: 15
+person_related_count: 16
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -36,6 +36,7 @@ related_persons:
   - "[[Wolfgang Mitter]]"
   - "[[Nicholas Hans]]"
   - "[[Friedrich Schneider]]"
+  - "[[Karl Marx]]"
 related_facts:
   - "[[Comparative Education Society in Europe]]"
   - "[[UNESCO]]"
@@ -46,7 +47,7 @@ related_theories:
 confidence: high
 status: active
 created: 2026-09-29
-updated: 2026-11-15
+updated: 2026-12-09
 ---
 
 ---
@@ -56,7 +57,7 @@ updated: 2026-11-15
 > - **核心角色** 战后欧洲比较教育思想界坚守历史哲学与文化理想主义的旗帜性人物。[[Wolfgang Mitter|沃尔夫冈·米特]]（Wolfgang Mitter）在其学科史梳理中，将苏霍多尔斯基与英格兰的[[Nicholas Hans|尼古拉斯·汉斯]]（Nicholas Hans）及德国的[[Friedrich Schneider|弗里德里希·施奈德]]（Friedrich Schneider）并尊为 20 世纪中叶捍卫“欧洲维度”（European Dimension）与宏大历史文化理想的“三位欧洲大师”（three grand Europeans）。
 > - **代表贡献**
 >   - **捍卫欧洲比较教育的哲学理想主义维度** 抵御冷战极化思维与早期[[Empiricism|经验主义]]浅层化倾向，将比较教育牢固奠基于欧洲自文艺复兴与[[Enlightenment|启蒙运动]]以来的文化哲学与精神史基础之上。
->   - **开创马克思主义人文主义教育哲学** 突破传统教条斯大林主义教育学的狭隘框架，将历史唯物主义与人本主义文化哲学相融合，提出以人的全面发展、文化创造与自由个性为核心的教育哲学纲领。
+>   - **开创[[Karl Marx|马克思]]主义人文主义教育哲学** 突破传统教条斯大林主义教育学的狭隘框架，将历史唯物主义与人本主义文化哲学相融合，提出以人的全面发展、文化创造与自由个性为核心的教育哲学纲领。
 >   - **奠基国际[[Lifelong Learning|终身教育]]理论体系** 深度参与 UNESCO 终身教育理论奠基，强调[[Lifelong Learning|终身学习]]本质上是抵抗现代工业文明[[Alienation|异化]]、维系全生命周期文化教化的解放力量。
 
 > [!citation-card] 坚守欧洲维度历史哲学的三大师之一

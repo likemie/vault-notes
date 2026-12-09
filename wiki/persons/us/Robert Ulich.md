@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 44
+person_related_count: 45
 person_related_level: 4
 person_related_stars: "💎⭐"
 person_related_color: "#fce7f3"
@@ -38,6 +38,7 @@ related_concepts:
   - "[[Operationalization]]"
   - "[[Variable]]"
   - "[[Scientism]]"
+  - "[[Student Attitude]]"
   - "[[Epistemology]]"
   - "[[Historical-Philosophical-Cultural Motif]]"
   - "[[Instrumental Rationality]]"
@@ -76,7 +77,7 @@ related_theories:
 confidence: high
 status: active
 created: 2026-09-06
-updated: 2026-11-20
+updated: 2026-12-09
 ---
 
 ---
@@ -192,7 +193,7 @@ updated: 2026-11-20
 > - [[Argument_Kazamias_2009_ForgottenThemes|Kazamias (2009b)]] — 卡扎米亚斯客观指出乌利希文明史进路中横向比较维度的相对不足与经验变量对照的缺位。
 
 > [!warning] 未解问题与边界
-> 乌利希晚年对新兴计算机数据分析与大规模跨国实证调查持高度审慎态度，其研究范式在 1960 年代量化行为革命冲击下曾被实证派边缘化，但在世纪之交的学科[[Epistemology|认识论]]反思浪潮中重新展现出人文价值防线的独特光芒。
+> 乌利希晚年对新兴计算机数据分析与大规模跨国实证调查持高度审慎[[Student Attitude|态度]]，其研究范式在 1960 年代量化行为革命冲击下曾被实证派边缘化，但在世纪之交的学科[[Epistemology|认识论]]反思浪潮中重新展现出人文价值防线的独特光芒。
 
 ---
 

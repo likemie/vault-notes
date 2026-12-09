@@ -13,7 +13,7 @@ subtype: policy
 region: germany
 fact_region: "germany"
 fact_kind: "policy"
-fact_related_count: 38
+fact_related_count: 39
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#dbeafe"
@@ -54,6 +54,7 @@ related_instruments: []
 related_persons:
   - "[[Andreas Schleicher]]"
   - "[[John Hattie]]"
+  - "[[Nicholas Hans]]"
   - "[[Hans-Günter Rolff]]"
 related_facts:
   - "[[Standing Conference of the Ministers of Education and Cultural Affairs]]"
@@ -75,7 +76,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-21
-updated: 2026-12-07
+updated: 2026-12-09
 ---
 
 ---
@@ -165,7 +166,7 @@ updated: 2026-12-07
 > > 围绕国际循证研究（如哈蒂[[Meta-analysis|元分析]]中宏观学校结构效应微弱）是否证明综合学制与多轨分流的制度差异无足轻重展开的论辩。
 > >
 > > - **学制虚无论** 部分学者与政策评论者援引哈蒂元分析中宏观学校[[Variable|变量]]的低[[Effect Size|效应量]]（$d=0.23$），主张学制改革劳民伤财，教师课堂教学才是决定性因素，以此为维持传统分流、拒绝综合中学改革提供循证辩护。
-> > - **结构制约论（[[Argument_Brugelmann_2014_LocalPractice|Brügelmann, 2014]]; [[Argument_Rolff_2014_SchoolStructure|Rolff, 2014]]; [[Argument_Kremers_2014_CooperativeLearning|Kremers, 2014]]; Lind, 2013）** 汉斯·布吕格尔曼（[[Argument_Brugelmann_2014_LocalPractice|Brügelmann, 2014, pp. 47–48]]）、[[Hans-Günter Rolff|罗尔夫]]（[[Argument_Rolff_2014_SchoolStructure|Rolff, 2014, pp. 67–69]]）与克雷默斯（[[Argument_Kremers_2014_CooperativeLearning|Kremers, 2014, p. 79]]）均指出，哈蒂数据底层主要来自早已普及一体化综合学制（在德国对应综合中学）的英语国家，其能力分流研究更接近德国合作型综合中学内部分层，缺乏九年级前早期校际分流样本，因此不能据此判定德国学校结构争论多余或否定学制改革的必要性。德语区四年级升学统考分流（如巴伐利亚州的小学升学考）对微观师生的教学节奏造成了直接的行政支配与心理压力，宏观组织学制直接制约并塑造了优质教学能够施展的实践空间。
+> > - **结构制约论（[[Argument_Brugelmann_2014_LocalPractice|Brügelmann, 2014]]; [[Argument_Rolff_2014_SchoolStructure|Rolff, 2014]]; [[Argument_Kremers_2014_CooperativeLearning|Kremers, 2014]]; Lind, 2013）** [[Nicholas Hans|汉斯]]·布吕格尔曼（[[Argument_Brugelmann_2014_LocalPractice|Brügelmann, 2014, pp. 47–48]]）、[[Hans-Günter Rolff|罗尔夫]]（[[Argument_Rolff_2014_SchoolStructure|Rolff, 2014, pp. 67–69]]）与克雷默斯（[[Argument_Kremers_2014_CooperativeLearning|Kremers, 2014, p. 79]]）均指出，哈蒂数据底层主要来自早已普及一体化综合学制（在德国对应综合中学）的英语国家，其能力分流研究更接近德国合作型综合中学内部分层，缺乏九年级前早期校际分流样本，因此不能据此判定德国学校结构争论多余或否定学制改革的必要性。德语区四年级升学统考分流（如巴伐利亚州的小学升学考）对微观师生的教学节奏造成了直接的行政支配与心理压力，宏观组织学制直接制约并塑造了优质教学能够施展的实践空间。
 
 ---
 

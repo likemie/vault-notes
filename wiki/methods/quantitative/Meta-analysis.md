@@ -6,9 +6,9 @@ summary: "通过汇总多项独立初级研究的效应量来综合定量证据�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 140
-method_related_level: 14
-method_related_stars: "💎💎💎💎⭐⭐"
+method_related_count: 152
+method_related_level: 15
+method_related_stars: "💎💎💎💎💎"
 method_related_color: "#dcfce7"
 cssclasses:
   - method-manual
@@ -52,7 +52,10 @@ related_concepts:
   - "[[Research Contribution]]"
   - "[[Primary and Secondary Documents]]"
   - "[[Professional Judgment]]"
+  - "[[Visible Learning]]"
   - "[[Policy Translation]]"
+  - "[[Homework]]"
+  - "[[Study Population and Sample]]"
   - "[[Critique of Meta-meta-analysis]]"
   - "[[Class Size]]"
   - "[[Academic Achievement]]"
@@ -60,7 +63,6 @@ related_concepts:
   - "[[Attitude Towards Content Domains]]"
   - "[[Intelligent Tutoring Systems]]"
   - "[[Reliability]]"
-  - "[[Visible Learning]]"
   - "[[Cooperative Learning]]"
   - "[[Effective Factor Bundle]]"
   - "[[Generative Artificial Intelligence]]"
@@ -71,8 +73,10 @@ related_concepts:
   - "[[Authentic Instruction]]"
   - "[[Mentorship]]"
   - "[[Critical Thinking]]"
+  - "[[Inquiry-Based Learning]]"
   - "[[Creativity]]"
   - "[[Epistemic Cognition]]"
+  - "[[Preregistration]]"
 related_theories:
   - "[[Punctuated Equilibrium Theory]]"
   - "[[Critical Realism]]"
@@ -114,10 +118,14 @@ related_methods:
   - "[[Correlational Research]]"
   - "[[Pilot Testing]]"
   - "[[Questionnaire]]"
+  - "[[Qualitative Research]]"
+  - "[[Convenience Sampling]]"
+  - "[[Random Sampling]]"
   - "[[Pre-test and Post-test]]"
 related_persons:
   - "[[Gene Glass]]"
   - "[[Karl Pearson]]"
+  - "[[Nicholas Hans]]"
   - "[[John Hattie]]"
   - "[[Ewald Terhart]]"
 related_facts:
@@ -152,6 +160,7 @@ related_arguments:
   - "[[Argument_Terhart_2011_JCS]]"
   - "[[Argument_Terhart_2014_HolyGrail]]"
   - "[[Argument_Meyer_2014_InterpretingData]]"
+  - "[[Argument_Cowen_2019_ERE]]"
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge]]"
   - "[[Argument_Knogler_2025_BB]]"
   - "[[Argument_Koller_2014_WhatWorks]]"
@@ -162,6 +171,9 @@ related_arguments:
   - "[[Argument_Lazonder_2016_RER]]"
   - "[[Argument_Cartiff_2021_JEP]]"
   - "[[Argument_Volmari_2025_CE]]"
+  - "[[Argument_Hattie_Hamilton_2018_Corwin]]"
+  - "[[Argument_Hattie_Hamilton_2020_AsGoodAsGold]]"
+  - "[[Argument_Higgins_2016_IJRME]]"
 related_instruments:
   - "[[PRISMA]]"
   - "[[Framework for Teaching]]"
@@ -210,7 +222,7 @@ updated: 2026-12-09
 > - **1979–1986 — 统计理论成形** Rosenthal (1979) 提出[[Fail-Safe N|失安全数]]；Hedges (1981) 给出效应量的抽样分布与小样本校正 $g$；Hedges (1983) 提出效应量的[[Random-Effects Model|随机效应模型]]；Orwin (1983) 提出基于效应量阈值的失安全数；Hedges and Olkin (1985) 出版系统的统计方法专著；DerSimonian and Laird (1986) 提出 $\tau^2$ 的矩估计。
 > - **1990s–2000s — 系统综述的制度化** Cochrane 协作网于 1993 年成立；QUOROM 声明 (1999) 及其后继 [[PRISMA]] 声明 (2009, 2020) 规范了[[Systematic Review|系统综述]]与元分析的报告；Higgins and Thompson (2002) 提出 $I^2$ 统计量。
 > - **2010s — 依赖效应量的建模** Hedges et al. (2010) 将[[Robust Variance Estimation|稳健方差估计]]（RVE）引入元分析；Van den Noortgate et al. (2013) 与 Cheung (2014) 建立[[Three-Level Meta-Analysis|三水平元分析]]；R 的 metafor 等软件形成完整计算生态。
-> - **2014 — 证据库历史断代与[[Implementation Fidelity|实施保真度]]反思** 汉斯·布吕格尔曼（[[Argument_Brugelmann_2014_LocalPractice|Brügelmann, 2014, pp. 42–45]]）在评析[[John Hattie|哈蒂]]证据库时指出，元分析若纳入跨越数十年历史断代的老旧文献（如计算机辅助教学中过半文献来自 2000 年前），将产生时代错位；且宏观粗线条标签抽空了课堂[[Implementation Fidelity|实施保真度]]，掩盖了干预内部的离散方差。
+> - **2014 — 证据库历史断代与[[Implementation Fidelity|实施保真度]]反思** [[Nicholas Hans|汉斯]]·布吕格尔曼（[[Argument_Brugelmann_2014_LocalPractice|Brügelmann, 2014, pp. 42–45]]）在评析[[John Hattie|哈蒂]]证据库时指出，元分析若纳入跨越数十年历史断代的老旧文献（如计算机辅助教学中过半文献来自 2000 年前），将产生时代错位；且宏观粗线条标签抽空了课堂[[Implementation Fidelity|实施保真度]]，掩盖了干预内部的离散方差。
 > - **2010s–2020s — 教育证据的转译与再编码** 英国[[Education Endowment Foundation|教育捐赠基金会]]（EEF）在《[[EEF Teaching and Learning Toolkit|教学与学习工具包]]》中以额外学习月数（[[Months of Progress]]）转译元分析结果，并对工具包底层的初级研究逐项再编码，建立可持续更新的数据库，以便按研究特征拆解[[Heterogeneity|异质性]] ([[Argument_Edovald_Nevill_2021_ECNUROE|Edovald & Nevill, 2021]])。
 
 ---
@@ -372,13 +384,13 @@ updated: 2026-12-09
 
 > [!method-limits] 方法局限
 > 1. **可比性（“苹果与橙子”）** 干预定义、测量工具、比较组与情境差异过大时，平均[[Effect Size|效应量]]缺乏明确含义 (Eysenck, 1978; [[Argument_Higgins_2016_ROE|Higgins, 2016]]; [[Argument_Simpson_2017_JEdPolicy|Simpson, 2017]])。
-> 2. **输入质量（“垃圾进，垃圾出”）** 合并有偏的初级研究得到的是更精确的有偏估计 (Eysenck, 1978; Slavin, 1984; [[Argument_Berk_2011_EvalRev|Berk, 2011]])。[[Ewald Terhart|特哈特]]（[[Argument_Terhart_2014_HolyGrail|Terhart, 2014, p. 14]]）指出，缺乏严格方法学准入质控门槛时，控制严谨的干[[Pilot Testing|预实验]]与宽泛粗疏的[[Questionnaire|问卷调查]]在计算中被一视同仁，导致底层证据库异质性失控。布吕格尔曼（[[Argument_Brugelmann_2014_LocalPractice|Brügelmann, 2014, pp. 42–44]]）进一步指出文献历史断代滞后（如计算机辅助教学底层文献过半早于 2000 年）与抽空微观课堂[[Implementation Fidelity|实施保真度]]会导致元分析表面标签与实际教学现实脱节。迈耶（[[Argument_Meyer_2014_InterpretingData|Meyer, 2014, pp. 121–122]]）在审视对《可见的学习》的六项方法学批评时进一步指出，二阶合成需明确披露因方法缺陷被剔除的底层元分析，并承认系统排斥质性研究、偏重认知产出以及假设异质校情可比（Hartmann, 2012）属于实质限制，故需等待本土元分析积累以补齐跨体制空白。
+> 2. **输入质量（“垃圾进，垃圾出”）** 合并有偏的初级研究得到的是更精确的有偏估计 (Eysenck, 1978; Slavin, 1984; [[Argument_Berk_2011_EvalRev|Berk, 2011]])。[[Ewald Terhart|特哈特]]（[[Argument_Terhart_2014_HolyGrail|Terhart, 2014, p. 14]]）指出，缺乏严格方法学准入质控门槛时，控制严谨的干[[Pilot Testing|预实验]]与宽泛粗疏的[[Questionnaire|问卷调查]]在计算中被一视同仁，导致底层证据库异质性失控。布吕格尔曼（[[Argument_Brugelmann_2014_LocalPractice|Brügelmann, 2014, pp. 42–44]]）进一步指出文献历史断代滞后（如计算机辅助教学底层文献过半早于 2000 年）与抽空微观课堂[[Implementation Fidelity|实施保真度]]会导致元分析表面标签与实际教学现实脱节。迈耶（[[Argument_Meyer_2014_InterpretingData|Meyer, 2014, pp. 121–122]]）在审视对《[[Visible Learning|可见的学习]]》的六项方法学批评时进一步指出，二阶合成需明确披露因方法缺陷被剔除的底层元分析，并承认系统排斥[[Qualitative Research|质性研究]]、偏重认知产出以及假设异质校情可比（Hartmann, 2012）属于实质限制，故需等待本土元分析积累以补齐跨体制空白。
 > 3. **证据库偏倚** [[Publication Bias|发表偏倚]]、选择性报告与数据提取错误会系统扭曲合并结果 ([[Argument_Wecker_2016_ZfE|Wecker et al., 2016]]; [[Argument_Kalmendal_2025_PsyArXiv|Kalmendal et al., 2025]])。
 > 4. **统计独立性** 同一研究的多个效应量相关，按独立处理会低估[[Standard Error|标准误]] (Cheung, 2014)。
 > 5. **平均效应掩盖[[Heterogeneity|异质性]]** 平均[[Effect Size|效应量]]不回答“对谁、在何种情境下有效”，Kluger and DeNisi (1996) 的反馈研究中约 38% 的效应为负 ([[Argument_Wiliam_2019_ERE|Wiliam, 2019]])。布吕格尔曼（[[Argument_Brugelmann_2014_LocalPractice|Brügelmann, 2014, pp. 44–45]]）强调教学方法内部的方差离散度远超方法之间的均值差异，且同质性分类标准的自相矛盾（如开放教学 $d = 0.01$ 对比非指导性教学 $d = 0.54$）进一步暴露宏观平均指标的局限。
 > 6. **[[Policy Translation|政策转译]]** 效应量排行榜与二阶聚合会放大上述问题 ([[Argument_Terhart_2011_JCS|Terhart, 2011]]; [[Argument_Wrigley_2019_ERE|Wrigley & McCusker, 2019]])。
-> 7. **双变量简化与排斥高水平多变量研究** 潘特（[[Argument_Pant_2014_VisibleEvidence|Pant, 2014, pp. 138–139]]）指出，效应量 $d$ 只能刻画单一自变量对单一结果变量的双变量关系，致使许多采用多层纵向复杂建模的优质原始研究因未报告双变量统计量而被排除；家庭作业案例（Cooper et al., 2006 对比 Trautwein et al., 2009）证明，忽略学校轨道与先前成绩等多层调节变量会诱发因果反转，须结合 [[Best Evidence Synthesis|最佳证据综合]]（Slavin, 2008）与精细单篇研究交叉校验。
-> 8. **便利抽样与归纳外推困境** 考恩（[[Argument_Cowen_2019_ERE|Cowen, 2019]]）援引迪顿与卡特赖特（Deaton & Cartwright, 2018）指出，在缺乏解释干预如何起作用的机制理论时，潜在影响因素组合在理论上无限，而实际可进入长期随机试验的学校往往具备配合意愿、资源与研究者信任关系，使元分析底层人群更像便利样本而非目标总体的随机样本（Fortin et al., 2006），从而无法解决归纳推理谬误。
+> 7. **双变量简化与排斥高水平多变量研究** 潘特（[[Argument_Pant_2014_VisibleEvidence|Pant, 2014, pp. 138–139]]）指出，效应量 $d$ 只能刻画单一自变量对单一结果变量的双变量关系，致使许多采用多层纵向复杂建模的优质原始研究因未报告双变量统计量而被排除；[[Homework|家庭作业]]案例（Cooper et al., 2006 对比 Trautwein et al., 2009）证明，忽略学校轨道与先前成绩等多层调节变量会诱发因果反转，须结合 [[Best Evidence Synthesis|最佳证据综合]]（Slavin, 2008）与精细单篇研究交叉校验。
+> 8. **[[Convenience Sampling|便利抽样]]与归纳外推困境** 考恩（[[Argument_Cowen_2019_ERE|Cowen, 2019]]）援引迪顿与卡特赖特（Deaton & Cartwright, 2018）指出，在缺乏解释干预如何起作用的机制理论时，潜在影响因素组合在理论上无限，而实际可进入长期随机试验的学校往往具备配合意愿、资源与研究者信任关系，使元分析底层人群更像便利样本而非[[Study Population and Sample|目标总体]]的[[Random Sampling|随机样本]]（Fortin et al., 2006），从而无法解决归纳推理谬误。
 >
 > 各项局限的论证、案例与支持者回应见 [[Critique of Meta-analysis]]；二阶综合特有的问题见 [[Critique of Meta-meta-analysis]]。
 
@@ -437,7 +449,7 @@ updated: 2026-12-09
 > - [[Argument_Lei_Ding_Chiu_2026_ERR|Lei et al. (2026)]] — 运用[[Random-Effects Model|随机效应模型]]综合 66 项实验与准[[Experimental Research|实验研究]]（72 个[[Effect Size|效应量]]，$N = 4{,}824$），评估[[Graphic Organizer|图形组织器]]对学生[[Higher-Order Thinking Skills|高阶思维]]的促进效应（$g = 0.778$），并结合 Wald 检验与[[Meta-regression|元回归]]系统考察导图类型、思维层级及学段等调节[[Variable|变量]]。
 > - [[Argument_Liu_2026_CHBR|Liu et al. (2026)]] — 采用随机效应模型综合 34 项实验研究（$g = 0.404$），评估 AI [[AI Agent in Education|智能体]]对认知成果的促进效应并检验学段与学科调节效应。
 > - [[Argument_Abrami_2015_RER|Abrami et al. (2015)]] — 综合 341 项实验与准实验研究，运用随机效应模型与混合效应亚组调节检验，确立对话、[[Authentic Instruction|真实性教学]]与[[Mentorship|导师制]]对[[Critical Thinking|批判性思维]]的三维复合干预效应（$g+ = 0.57$）。
-> - [[Argument_Lazonder_2016_RER|Lazonder and Harmsen (2016)]] — 采用转换分析单位法与随机效应逆方差加权综合 72 项探究学习研究，结合 Hochberg 步升校正、组间 $Q_b$ 检验与计划对比分析六类指导的调节效应。
+> - [[Argument_Lazonder_2016_RER|Lazonder and Harmsen (2016)]] — 采用转换分析单位法与随机效应逆方差加权综合 72 项[[Inquiry-Based Learning|探究学习]]研究，结合 Hochberg 步升校正、组间 $Q_b$ 检验与计划对比分析六类指导的调节效应。
 > - [[Argument_Park_2026_TSC|Park et al. (2026)]] — 采用三水平随机效应元分析模型综合 51 个样本（$N = 12{,}548$），估计[[Creativity|创造力]]与批判性思维的整体相关（$r = 0.386$），并配合元回归检验测量类型等调节变量。
 > - [[Argument_Greene_2018_JEP|Greene et al. (2018)]] — 对 132 项非实验研究中的 752 个效应量执行随机效应元分析，系统考察[[Epistemic Cognition|认识论认知]]与[[Academic Achievement|学业成就]]的关联及调节变量。
 > - [[Argument_Cartiff_2021_JEP|Cartiff et al. (2021)]] — 运用随机效应模型综合 26 项实验评估认识论认知干预对学业成就的效应（$d = 0.509$），并检验[[Framework for Teaching|教学框架]]与学段调节变量。
@@ -452,5 +464,5 @@ updated: 2026-12-09
 > - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 剖析 EEF 工具包在元分析聚合中合并异质构念（如体育参与与作业辅导）并遮蔽真实因果机制的谬误（pp. 118–123）。
 > - [[Argument_Cowen_2019_ERE|Cowen (2019)]] — 综合迪顿与卡特赖特因果推论批判，论证脱离机制理论时元分析仍受制于便利抽样偏倚与归纳外推谬误，并剖析其服务于官僚问责透明的制度根源。
 > - [[Argument_Hattie_Hamilton_2018_Corwin|Hattie and Hamilton (2018)]] — 阐述初级研究、一级元分析与《可见的学习》二阶元分析的三层综合架构，并针对离散度、文件抽屉问题、西方样本、实施脱节与被动议题五项质疑提出回应（pp. 43–53）。
-> - [[Argument_Hattie_Hamilton_2020_AsGoodAsGold|Hattie and Hamilton (2020a)]] — 梳理涵盖逾 9 万项研究的元分析证据体量与六项常见挑战，论证设定 $d > 0.40$ 门槛过滤发表偏倚假阳性、建立教育研究预注册机制及结合观测数据完善实施指导的必要性（pp. 17–19）。
+> - [[Argument_Hattie_Hamilton_2020_AsGoodAsGold|Hattie and Hamilton (2020a)]] — 梳理涵盖逾 9 万项研究的元分析证据体量与六项常见挑战，论证设定 $d > 0.40$ 门槛过滤发表偏倚假阳性、建立教育研究[[Preregistration|预注册]]机制及结合观测数据完善实施指导的必要性（pp. 17–19）。
 > - [[Argument_Higgins_2016_IJRME|Higgins and Katsipataki (2016)]] — 梳理教育元分析合并小样本与探索调节变量的三项优势，并系统剖析概念等价性、实施变异、发表偏倚（约 0.18）与聚类权重四重局限（pp. 238–244）。

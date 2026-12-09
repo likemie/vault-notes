@@ -8,7 +8,7 @@ aliases:
 summary: "沃尔夫冈·贝伊尔与克劳斯·齐勒在《可见的学习》德译修订版中提出、并由托马斯·克雷默斯系统运用于合作学习分析的教学概念，指具有内在结构关联的多个教学因素通过交互作用产生超越单项效应量机械累加的协同增效整体。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 52
+related_count: 54
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -37,12 +37,13 @@ related_concepts:
   - "[[Middle Management in Schools]]"
   - "[[Subject Didactics]]"
   - "[[Teacher as Activator]]"
-  - "[[Feedback]]"
   - "[[Teacher Clarity]]"
   - "[[Direct Instruction]]"
   - "[[Academic Achievement]]"
+  - "[[Instructional Psychology]]"
   - "[[Document]]"
   - "[[Self-reported Grades]]"
+  - "[[Feedback]]"
   - "[[Class Climate Effects]]"
   - "[[Classroom Management]]"
   - "[[Decreasing Disruptive Behavior]]"
@@ -69,6 +70,7 @@ related_persons:
 related_facts:
   - "[[Complex Instruction Programme]]"
   - "[[German Translation of Visible Learning]]"
+  - "[[Konrad-Adenauer-Stiftung]]"
 related_arguments:
   - "[[Argument_Kremers_2014_CooperativeLearning]]"
   - "[[Argument_Reiss_Bernhard_2014_MathematicsEducation]]"
@@ -79,7 +81,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-28
-updated: 2026-12-07
+updated: 2026-12-09
 ---
 
 ---
@@ -154,7 +156,7 @@ updated: 2026-12-07
 > [!dev-timeline] 概念演变
 > - **2013 — 概念提出（《[[German Translation of Visible Learning|让学习可见]]》德译修订版导言）** 贝伊尔与齐勒在为[[John Hattie|哈蒂]]著述撰写的德文版导言中提出“强效因子束”（wirkstarkes Faktorenbündel），并以团队教学与同伴辅导组合为例批评孤立读榜误区。[[Argument_Kremers_2014_CooperativeLearning|(Kremers, 2014, p. 83)]]
 > - **2014 — 合作学习操作化与德语区跨领域汇流** 克雷默斯（Thomas Kremers）确立因子束的“结构内生性”标准并将合作学习特征因子区分为持久与情境两类维度；同期赖斯与伯恩哈德（[[Argument_Reiss_Bernhard_2014_MathematicsEducation|Reiss & Bernhard, 2014]]）及罗尔夫（[[Argument_Rolff_2014_SchoolStructure|Rolff, 2014]]）在[[Argument_Terhart_2014_Kallmeyer|特哈特主编文集]]中分别从数学问题解决与学校系统结构角度呼应转向“因素协同”分析。[[Argument_Kremers_2014_CooperativeLearning|(Kremers, 2014, pp. 83–87)]]
-> - **2015 — 延伸至激活型教师角色画像** 齐勒在康拉德·阿登纳基金会政策报告中将因子束框架用于刻画作为导演（[[Teacher as Activator|激活型教师]]）的课堂实践，将[[Student-Teacher Relationship|师生关系]]（$d = 0.72$）、信任导向的纠错文化、双向[[Feedback|反馈]]（$d = 0.73$）、[[Teacher Clarity|教师清晰度]]（$d = 0.75$）、同伴影响（$d = 0.53$）、[[Cooperative Learning|合作学习]]（$d = 0.41$）与基于学情调整的[[Direct Instruction|直接教学]]（$d = 0.59$）整合为协同发挥作用的整体组合。[[Argument_Zierer_2015_KAS|(Zierer, 2015, p. 24)]]
+> - **2015 — 延伸至[[Teacher as Activator|激活型教师]]角色画像** 齐勒在[[Konrad-Adenauer-Stiftung|康拉德·阿登纳基金会]]政策报告中将因子束框架用于刻画作为导演（[[Teacher as Activator|激活型教师]]）的课堂实践，将[[Student-Teacher Relationship|师生关系]]（$d = 0.72$）、信任导向的纠错文化、双向反馈（$d = 0.73$）、[[Teacher Clarity|教师清晰度]]（$d = 0.75$）、同伴影响（$d = 0.53$）、[[Cooperative Learning|合作学习]]（$d = 0.41$）与基于学情调整的[[Direct Instruction|直接教学]]（$d = 0.59$）整合为协同发挥作用的整体组合。[[Argument_Zierer_2015_KAS|(Zierer, 2015, p. 24)]]
 
 ---
 
@@ -169,7 +171,7 @@ updated: 2026-12-07
 > > 围绕元分析排行榜应当拆解为单项策略独立比较，还是必须在教学系统与因子束协同中加以诠释。
 > >
 > > - **强效因子束与系统协同立场（[[Argument_Kremers_2014_CooperativeLearning|Kremers, 2014]]; [[Argument_Reiss_Bernhard_2014_MathematicsEducation|Reiss & Bernhard, 2014]]; [[Argument_Rolff_2014_SchoolStructure|Rolff, 2014]]）** 主张课堂与学校要素共时嵌套，只有从内生因子配合与“人—结构”系统交互切入，才能解释[[Cooperative Learning|合作学习]]等复杂安排的真实教学效力并避免孤立查榜误读。
-> > - **实证量化检验审慎立场** 指出强效因子束目前主要依托单因素二阶[[Meta-analysis|元分析]]均值与教学心理学推理推演，组合后的净交互效应量大小尚缺乏大规模因子实验或[[Meta-meta-analysis|二阶元分析]]调节模型直接定量验证。
+> > - **实证量化检验审慎立场** 指出强效因子束目前主要依托单因素二阶[[Meta-analysis|元分析]]均值与[[Instructional Psychology|教学心理学]]推理推演，组合后的净交互效应量大小尚缺乏大规模因子实验或[[Meta-meta-analysis|二阶元分析]]调节模型直接定量验证。
 
 > [!warning|limits] 适用局限
 > 目前[[Document|文献]]对强效因子束的论证主要建立在单因素二阶[[Meta-analysis|元分析]]均值与教学心理学结构推理的结合之上；各项因素组合后的净交互效应量大小目前缺乏直接大规模因子实验或[[Meta-meta-analysis|二阶元分析]]调节模型加以精确量化，因此使用该概念时须严格警惕将无关技巧拼贴为伪因子束。[[Argument_Kremers_2014_CooperativeLearning|(Kremers, 2014, pp. 83, 87)]]

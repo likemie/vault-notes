@@ -89,6 +89,7 @@ related_persons:
   - "[[John Dewey]]"
   - "[[Jacob S. Hacker]]"
   - "[[Roy Nash]]"
+  - "[[Nicholas Hans]]"
   - "[[David K. Cohen]]"
 related_facts:
   - "[[The Scott Report]]"
@@ -100,14 +101,14 @@ sources:
 part_of: ""
 status: completed
 created: 2026-05-03
-updated: 2026-12-07
+updated: 2026-12-09
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Snook_2009_NZJES"
 argument_key: "Argument_Snook_2009_NZJES"
 argument_display_title: "Invisible Learnings? A Commentary on John Hattie's book: Visible Learning: A synthesis of over 800 meta-analyses relating to achievement"
 argument_kind: "journal-article"
-argument_related_count: 65
+argument_related_count: 66
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -204,7 +205,7 @@ journal: "New Zealand Journal of Educational Studies"
 
 
 > [!critique-method] 缺乏质量筛选导致劣质研究混入[[Meta-analysis|元分析]]
-> - **质量是元分析的基石** 任何不剔除低质量研究的元分析都会得出误导性结论，正如心理学家汉斯·艾森克（Hans Eysenck）所批评的粗糙输入导致荒谬输出（Garbage in, garbage out）；将严谨实验与粗糙调查简单平均在一起，在政策制定中具有很大的风险。
+> - **质量是元分析的基石** 任何不剔除低质量研究的元分析都会得出误导性结论，正如心理学家[[Nicholas Hans|汉斯]]·艾森克（Hans Eysenck）所批评的粗糙输入导致荒谬输出（Garbage in, garbage out）；将严谨实验与粗糙调查简单平均在一起，在政策制定中具有很大的风险。
 > - **筛选标准的随意性** 哈蒂在提到[[Extracurricular Activities|课外活动]]（报告 $d = 0.47$）时提醒读者[[Random-Effects Model|随机效应模型]]容易虚增效应量，但在其他很多领域却对粗糙设计全盘采纳；这种标准的不一致破坏了二阶综合的客观性。
 > - **质量把关责任不可推卸** 忽视对原始研究的效度甄别，庞大的文献库就会退化为难以检验的数字，无法为决策提供可靠依据。
 

@@ -10,7 +10,7 @@ aliases:
 summary: "比较教育学历史-哲学传统与实证科学化的基石性认识论假定，将主权清晰、制度与文化边界同质的民族国家及其国民教育体系视为首要比较分析基准，在战后历经批判国家理论、多案例主题比较与反思方法论民族主义的范式重构。"
 type: concept
 domain: "comparative-education"
-related_count: 42
+related_count: 46
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -44,6 +44,7 @@ related_theories:
   - "[[Institutional Isomorphism]]"
   - "[[Transitology]]"
 related_methods:
+  - "[[Thematic Multiple Case-Study Comparison]]"
   - "[[Criss-Crossing Comparison]]"
 related_instruments: []
 related_persons:
@@ -54,25 +55,28 @@ related_persons:
   - "[[Plato]]"
   - "[[Aristotle]]"
   - "[[Andreas Kazamias]]"
+  - "[[Ursula Springer]]"
   - "[[George Bereday]]"
   - "[[Matthew Arnold]]"
   - "[[Victor Cousin]]"
   - "[[Martin Carnoy]]"
   - "[[Joel Samoff]]"
   - "[[Karl Marx]]"
+  - "[[Mark Bray]]"
   - "[[Roger Dale]]"
 related_facts:
   - "[[National Education]]"
   - "[[OECD]]"
   - "[[World Bank]]"
   - "[[EU]]"
+  - "[[European Education]]"
 related_arguments:
   - "[[Argument_Kazamias_2009_ForgottenThemes]]"
   - "[[Argument_Silova_2009_EE]]"
 confidence: high
 status: draft
 created: 2026-09-07
-updated: 2026-11-20
+updated: 2026-12-09
 ---
 
 ---
@@ -152,7 +156,7 @@ updated: 2026-11-20
 > **超越容器式国家分析走向空间转译与形态突变** 考恩指出在晚期现代性与全球化背景下，将民族国家作为静态自足比较单位的框架被动摇。教育制度与政策的思想跨国移动呈现为转移、转译与突变（Transfer, Translation, Transformation）的动态空间化过程；比较教育应警惕[[Methodological Nationalism|方法论民族主义]]的盲区，在地方历史惯性、国家中介过滤与全球[[Neoliberalism|新自由主义意识形态]]的互动[[Champ|场域]]中界定分析空间。[[Argument_Kazamias_2009_ForgottenThemes|(Kazamias, 2009b, pp. 47–48)]]
 
 > [!claim] Springer, U.
-> **主题化多案例跨国比较突破单国容器孤立局限** 施普林格在《西欧教育新课程》（1969）中指出，传统比较研究将分析单位局限于孤立的单一民族国家叙述，容易陷入个案特殊主义与经验零碎化；通过对法国、西德与意大利等西欧多国课程改革展开系统的主题化横向比较，既保留了具体国家深厚的制度与历史文脉，又超越了单一民族国家的自足封闭性，在多国互动网络中提炼共通的发展逻辑与结构性差异。[[Argument_Silova_2009_EE|(Silova, 2009, pp. 22–24; Springer, 1969)]]
+> **主题化多案例跨国比较突破单国容器孤立局限** [[Ursula Springer|施普林格]]在《[[European Education|西欧教育]]新课程》（1969）中指出，传统比较研究将分析单位局限于孤立的单一民族国家叙述，容易陷入个案特殊主义与经验零碎化；通过对法国、西德与意大利等西欧多国课程改革展开系统的主题化横向比较，既保留了具体国家深厚的制度与历史文脉，又超越了单一民族国家的自足封闭性，在多国互动网络中提炼共通的发展逻辑与结构性差异。[[Argument_Silova_2009_EE|(Silova, 2009, pp. 22–24; Springer, 1969)]]
 
 ---
 
@@ -168,9 +172,9 @@ updated: 2026-11-20
 > [!dev-timeline] 概念演变
 > - **19 世纪中后期 — 现代民族国家公立教育创建与官方考察源起** 维多利亚时代皇家学校督学[[Matthew Arnold|马修·阿诺德]]（Arnold, 1864）与法国哲学家[[Victor Cousin|库森]]将考察单位锚定于中央集权制的法国与普鲁士国家体系，论证国家公共权威与主权干预对普遍国民教化的制度支撑。[[Argument_Kazamias_2009_ForgottenThemes|(Kazamias, 2009b, p. 38)]]
 > - **1900–1950 年代 — 历史-哲学传统与民族国家认识论[[Paradigm|范式]]确立** [[Michael Sadler|萨德勒]]（1900）、[[Isaac Kandel|坎德尔]]（1933）与汉斯（1949）将民族国家及其国民教育体系确立为跨国比较的首要认识论单位，以国家政治制度与[[National Character|国民性格]]作为核心因果机制。[[Argument_Kazamias_2009_ForgottenThemes|(Kazamias, 2009b, pp. 40, 47–50)]]
-> - **1960 年代 — 主题化多案例比较对单国容器的拓展** 贝雷迪（Bereday, 1964）与施普林格（Springer, 1969）倡导主题化多案例跨国比较，在保留具体国家历史文脉的同时拓展比较单位，打破单一国家的孤立描述。[[Argument_Silova_2009_EE|(Silova, 2009, pp. 22–24; Springer, 1969)]]
+> - **1960 年代 — [[Thematic Multiple Case-Study Comparison|主题化多案例比较]]对单国容器的拓展** 贝雷迪（Bereday, 1964）与施普林格（Springer, 1969）倡导主题化多案例跨国比较，在保留具体国家历史文脉的同时拓展比较单位，打破单一国家的孤立描述。[[Argument_Silova_2009_EE|(Silova, 2009, pp. 22–24; Springer, 1969)]]
 > - **1960–1970 年代 — 战后新兴国家冲击与批判性国家理论重塑** 亚非拉大批脱离殖民统治的新兴国家崛起；[[Martin Carnoy|马丁·卡诺伊]]、[[Joel Samoff|萨莫夫]]与戴尔引入新[[Karl Marx|马克思]]主义批判国家理论，将国家重构为调和资本积累、阶级利益与合法性危机的冲突场域。[[Argument_Kazamias_2009_ForgottenThemes|(Kazamias, 2009b, pp. 48, 52–53)]]
-> - **1990 年代至今 — 布雷-托马斯多层分析立方体与反思方法论民族主义** 马克·布雷与 R. 默里·托马斯（Bray & Thomas, 1995）提出打破单一国家容器的多层级比较分析立方体；[[Roger Dale|罗杰·戴尔]]、考恩与诺沃亚等学者系统反思方法论民族主义，推动比较教育走向全球治理与超国家空间分析。
+> - **1990 年代至今 — [[Mark Bray|布雷]]-托马斯多层分析立方体与反思方法论民族主义** 马克·布雷与 R. 默里·托马斯（Bray & Thomas, 1995）提出打破单一国家容器的多层级比较分析立方体；[[Roger Dale|罗杰·戴尔]]、考恩与诺沃亚等学者系统反思方法论民族主义，推动比较教育走向全球治理与超国家空间分析。
 
 ---
 

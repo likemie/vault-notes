@@ -9,7 +9,7 @@ aliases:
 summary: "源自古希腊城邦文明的整全公民培育与灵魂转向哲学，整合智性沉思、伦理德性与审美和谐，是西方全人教育与比较教育以人为本（anthropos）思想史传统的始源母题。"
 type: concept
 domain: "educational-philosophy"
-related_count: 35
+related_count: 39
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -33,8 +33,10 @@ related_concepts:
   - "[[Alienation]]"
   - "[[Epistemology]]"
   - "[[Pragmatic Paradigm]]"
+  - "[[Ideal of Beauty]]"
   - "[[Transnational Education]]"
   - "[[Technical Rationality]]"
+  - "[[Instrumental Rationality]]"
   - "[[Disciplinary Institutionalization]]"
   - "[[Educational Meliorism]]"
   - "[[Neoliberalism]]"
@@ -52,10 +54,12 @@ related_persons:
   - "[[Andreas Kazamias]]"
   - "[[Michael Sadler]]"
   - "[[Isaac Kandel]]"
+  - "[[Nicholas Hans]]"
   - "[[Robert Cowen]]"
   - "[[Aristotle]]"
 related_facts:
   - "[[Gaokao]]"
+  - "[[Zhongkao]]"
   - "[[Sturm und Drang]]"
 related_arguments:
   - "[[Argument_Mattheou_2009_ScientificParadigm]]"
@@ -64,7 +68,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-07
-updated: 2026-11-19
+updated: 2026-12-09
 ---
 
 ---
@@ -139,7 +143,7 @@ updated: 2026-11-19
 > **灵魂转向作为教化的最高本体** 柏拉图在《理想国》第七卷中指出，教化是让整个灵魂伴随着视线发生根本性的转向（*periagoge*），从变动不居的感官生灭之物转向对真实存在与至善之光（*to agathon*）的智性观照，有别于像某些智者所宣称的那样将知识硬塞进空无一物的灵魂。唯有经历这种深层心智洗礼的哲人，才具备为城邦执政的公义品格。
 
 > [!claim] Mattheou, D.
-> **希腊古典教化对现代中等教育的奠基** 马修指出，在现代希腊公共教育体系确立之初，古典教化（*Klassiki Paedeia*）被赋予了同西欧大国教化传统同等[[The Sublime|崇高]]的地位。它植根于古希腊哲学沉思与审美理想，致力于培养在智力、道德与审美上全面协调发展的个体，以其高洁品格与卓越才能忠诚服务于民族国家复兴与人类文明演进。[[Argument_Mattheou_2009_ScientificParadigm\|(Mattheou, 2009, p. 59)]]
+> **希腊古典教化对现代中等教育的奠基** 马修指出，在现代希腊公共教育体系确立之初，古典教化（*Klassiki Paedeia*）被赋予了同西欧大国教化传统同等[[The Sublime|崇高]]的地位。它植根于古希腊哲学沉思与[[Ideal of Beauty|审美理想]]，致力于培养在智力、道德与审美上全面协调发展的个体，以其高洁品格与卓越才能忠诚服务于民族国家复兴与人类文明演进。[[Argument_Mattheou_2009_ScientificParadigm\|(Mattheou, 2009, p. 59)]]
 
 ---
 
@@ -147,10 +151,10 @@ updated: 2026-11-19
 > **比较教育[[Epistemology\|认识论]]与学科史维度** 该命题探讨比较教育历史学派大师如何借用 *Paideia* 概念，建立以人（*Anthropos*）为中心的宏大思想史比较[[Paradigm\|范式]]。
 
 > [!claim] [[Andreas Kazamias\|Kazamias, A.]] M.
-> **超越微观学校教育的人本科学传统** 卡扎米亚斯回顾[[Michael Sadler\|萨德勒]]、[[Isaac Kandel\|坎德尔]]、汉斯与[[Robert Ulich\|乌利希]]等学科奠基者的历史母题时指出：大师们始终坚持从广义的文化教化（*paideia/culture*）而非狭隘的学校教学（*schooling*）审视[[Transnational Education|跨国教育]]现象。他们将比较教育确立为以人为本的人文科学（[[Humanistic Episteme]]），时刻保持着对人类政治、社会与道德危机的敏锐洞察，坚决抗拒将教育研究退化为纯粹行政管理和技术控制的处方手册。[[Argument_Kazamias_2009_ForgottenThemes\|(Kazamias, 2009b, pp. 56–57)]]
+> **超越微观学校教育的人本科学传统** 卡扎米亚斯回顾[[Michael Sadler\|萨德勒]]、[[Isaac Kandel\|坎德尔]]、[[Nicholas Hans|汉斯]]与[[Robert Ulich\|乌利希]]等学科奠基者的历史母题时指出：大师们始终坚持从广义的文化教化（*paideia/culture*）而非狭隘的学校教学（*schooling*）审视[[Transnational Education|跨国教育]]现象。他们将比较教育确立为以人为本的人文科学（[[Humanistic Episteme]]），时刻保持着对人类政治、社会与道德危机的敏锐洞察，坚决抗拒将教育研究退化为纯粹行政管理和技术控制的处方手册。[[Argument_Kazamias_2009_ForgottenThemes\|(Kazamias, 2009b, pp. 56–57)]]
 
 > [!claim] [[Robert Ulich\|Ulich, R.]]
-> **抵御[[Technical Rationality\|技术理性]]异化的两千年文明长河防线** 乌利希在《民族教育》中考证西方教育史演进，指出工业化大生产与科技极权使得现代社会充斥着工具理性的异化危险；唯有重拾古希腊 *Paideia* 与早期基督教人文精神所赋予的人性尊严尺度，现代比较研究才能超越主权国家的狭隘功利利益，成为促进人类相互理解与自我净化的崇高事业。[[Argument_Kazamias_2009_ForgottenThemes\|(Kazamias, 2009b, pp. 51–52)]]
+> **抵御[[Technical Rationality\|技术理性]]异化的两千年文明长河防线** 乌利希在《民族教育》[[Zhongkao|中考]]证西方教育史演进，指出工业化大生产与科技极权使得现代社会充斥着[[Instrumental Rationality|工具理性]]的异化危险；唯有重拾古希腊 *Paideia* 与早期基督教人文精神所赋予的人性尊严尺度，现代比较研究才能超越主权国家的狭隘功利利益，成为促进人类相互理解与自我净化的崇高事业。[[Argument_Kazamias_2009_ForgottenThemes\|(Kazamias, 2009b, pp. 51–52)]]
 
 ---
 

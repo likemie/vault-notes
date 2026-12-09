@@ -8,9 +8,9 @@ aliases:
 summary: "研究共同体共享的世界观、信念体系与原则集合，涵盖本体论、认识论与方法论承诺，决定何为合法的科学知识；在科学学与社会科学中历经科学革命、实证论战与当代跨学科计量对范式开创成果注意力极化的实证确证。"
 type: concept
 domain: "educational-philosophy"
-related_count: 120
-related_level: 12
-related_stars: "💎💎💎💎"
+related_count: 130
+related_level: 13
+related_stars: "💎💎💎💎⭐"
 related_color: "#ddd6fe"
 tags:
   - theme/epistemology
@@ -36,6 +36,10 @@ related_concepts:
   - "[[Value Neutrality]]"
   - "[[Postpositivism]]"
   - "[[School Inspection]]"
+  - "[[Epistemological Break]]"
+  - "[[Visible Learning]]"
+  - "[[Evidence-Based Medicine]]"
+  - "[[Teacher-as-Researcher]]"
   - "[[Alienation]]"
   - "[[National Character]]"
   - "[[Governing by Numbers]]"
@@ -79,6 +83,7 @@ related_theories:
   - "[[Panopticism]]"
   - "[[Human Capital Theory]]"
   - "[[World-Systems Theory]]"
+  - "[[Offer-Use Model]]"
   - "[[Tianxia Heuristic]]"
   - "[[Phenomenology]]"
 related_methods:
@@ -87,20 +92,25 @@ related_methods:
   - "[[Coding in Qualitative Research]]"
   - "[[Problem Approach]]"
   - "[[Disruption Index]]"
+  - "[[Sample Size Determination]]"
+  - "[[Meta-meta-analysis]]"
+  - "[[Effect Size]]"
   - "[[Network Analysis]]"
   - "[[Mixed Methods Research]]"
   - "[[Follow-on Engagement]]"
   - "[[Vertical Case Study]]"
   - "[[Case Study]]"
-  - "[[Effect Size]]"
   - "[[Discounted Cumulative Gain]]"
   - "[[Fixed-Effect Model]]"
+  - "[[Meta-analysis]]"
 related_persons:
   - "[[Thomas Kuhn]]"
+  - "[[Nicholas Hans]]"
   - "[[Santo Fortunato]]"
   - "[[Louis Cohen]]"
   - "[[Dashun Wang]]"
   - "[[Albert-László Barabási]]"
+  - "[[John Hattie]]"
   - "[[Wolfgang Mitter]]"
   - "[[Friedrich Schneider]]"
   - "[[Karl Popper]]"
@@ -146,7 +156,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-13
-updated: 2026-12-07
+updated: 2026-12-09
 ---
 
 ---
@@ -189,7 +199,7 @@ updated: 2026-12-07
 > - **[[Ontology|本体论]]承诺（Ontological Commitments）** 规定研究对象实在的根本属性，现实是独立于主观意识的客观实体（[[Positivism|实证主义]]），还是由社会主体主观建构、由语言和意义赋形的互为主体世界（解释学/[[Constructivist Paradigm|建构主义]]）。[[Argument_Cohen_Manion_Morrison_2011_Routledge|(Cohen et al., 2011, Ch. 1)]]
 > - **[[Epistemology|认识论]]确证（Epistemological Stance）** 界定知识与求知者之间的合法关系，主客二分、追求中立客观与普遍规律发现（实证主义[[Critical Dualism|批判二元论]]），还是主客交融、强调历史情境化[[Rich and Thick Description|深描]]与价值反思（文化主义与历史传统）。[[Argument_Mitter_2009_Europe|(Mitter, 2009, pp. 92–94)]]
 > - **方法论规程（Methodological Axioms）** 决定了获取有效证据的正当通道与逻辑路径，推导假设、量化测量与因果法则检验，抑或是阐释学理解、制度发生学考证与意义[[Externalization|外化]]追踪。
-> - **典型范例（Exemplars）与学科基质** 库恩所指的科学共同体公认的经典[[Problem Solving|问题解决]]方案。在比较教育中，汉斯的历史文化因素分析、霍姆斯的[[Problem Approach|问题法]]以及施里维尔的世界体系系统论构成了各自范式的标志性范例。[[Argument_Mitter_2009_Europe|(Mitter, 2009, pp. 92–93)]]
+> - **典型范例（Exemplars）与学科基质** 库恩所指的科学共同体公认的经典[[Problem Solving|问题解决]]方案。在比较教育中，[[Nicholas Hans|汉斯]]的历史文化因素分析、霍姆斯的[[Problem Approach|问题法]]以及施里维尔的世界体系系统论构成了各自范式的标志性范例。[[Argument_Mitter_2009_Europe|(Mitter, 2009, pp. 92–93)]]
 > - **团队规模与范式创新职能分工（Team-Scale Paradigm Specialization）** [[Santo Fortunato|福图纳托]]等（[[Argument_Fortunato_2018_Science|Fortunato et al., 2018]]）揭示，小型科研团队倾向于通过引述分散、早期的冷门成果颠覆既有范式并提出全新假说（具有显著更高的[[Disruption Index|颠覆性指数]]）；大型团队则倾向于跟进近期热门成果以深化成熟主流范式，形成颠覆与工程化完善的互补生态（p. 3）。
 > - **宏观注意力极化载体（Focal Attractors of Attention）** 在知识网络演化中，开创范式的关键突破在发表后数十年内持续吸纳高比例引用，构成共同体解谜的理论基石。[[Argument_Wang_Barabasi_2021_Cambridge_Unit07|(Wang & Barabási, 2021, pp. 180–181)]]
 
@@ -236,7 +246,7 @@ updated: 2026-12-07
 > **行政审计通过锁定单一范式消除知识争议与制造确定性** 在国家[[School Inspection|教育督导]]与质量审计实践中，官僚机构面对学术界的多范式分歧，倾向于在外部学者介入前预先编制仅锚定于单一研究范式的学术综述；通过排斥竞争性范式与异质视角，机构人为建构起“无可争议的当前知识状态”与确定性幻觉，以迎合行政规程的统一性与标准化问责需求。[[Argument_Segerholm_Lindgren_Novak_2022_SJER|(Segerholm et al., 2022, pp. 649–650)]]
 
 > [!claim] Brügelmann
-> **大样本量化技术范式与微观本土实践探究范式的认识论断裂** 汉斯·布吕格尔曼（Hans Brügelmann）在剖析哈蒂《可见的学习》所掀起的循证热潮时指出，教育学界正深陷于大样本标准化测验与二阶元分析所主导的量化技术主义范式。该范式预设教学活动可以脱离学科内容与复杂课堂情境进行客体中立评价，企图以宏观效应量均值推导微观一刀切操作指令。借用课程测不准原理与循证医学三要素平衡原则，布吕格尔曼指出大样本统计关联对于微观课堂仅构成待检验的假说，微观个案的真实成效无法被宏观均值所吞噬；他倡导从自上而下的技术控制范式，转向确立一线实践者为主体、累积性个案检验为试金石的“教师即研究者”实践探究范式。[[Argument_Brugelmann_2014_LocalPractice|(Brügelmann, 2014, pp. 38–47)]]
+> **大[[Sample Size Determination|样本量]]化技术范式与微观本土实践探究范式的[[Epistemological Break|认识论断裂]]** 汉斯·布吕格尔曼（Hans Brügelmann）在剖析[[John Hattie|哈蒂]]《[[Visible Learning|可见的学习]]》所掀起的循证热潮时指出，教育学界正深陷于大样本标准化测验与[[Meta-meta-analysis|二阶元分析]]所主导的量化技术主义范式。该范式预设教学活动可以脱离学科内容与复杂课堂情境进行客体中立评价，企图以宏观[[Effect Size|效应量]]均值推导微观一刀切操作指令。借用课程测不准原理与[[Evidence-Based Medicine|循证医学]]三要素平衡原则，布吕格尔曼指出大样本统计关联对于微观课堂仅构成待检验的假说，微观个案的真实成效无法被宏观均值所吞噬；他倡导从自上而下的技术控制范式，转向确立一线实践者为主体、累积性个案检验为试金石的“[[Teacher-as-Researcher|教师即研究者]]”实践探究范式。[[Argument_Brugelmann_2014_LocalPractice|(Brügelmann, 2014, pp. 38–47)]]
 
 ---
 
@@ -286,7 +296,7 @@ updated: 2026-12-07
 > - **2018 — 团队规模在范式颠覆与深化中的功能分工确立** [[Argument_Fortunato_2018_Science|Fortunato et al. (2018)]] 系统量化跨学科成果，确立小团队颠覆既有范式、大团队深化主流成熟路径的功能生态位分工（pp. 3–4）。
 > - **2021 — 科学学引文网络与范式成果注意力极化** 王大顺与巴拉巴西基于跨越百年的物理学[[Document|文献]]追踪，量化证实了开辟新范式的顶尖 1% 成果在次年所占引文份额从 20% 稳步攀升至 35%，为库恩科学革命论提供了长周期经验文献计量证据。[[Argument_Wang_Barabasi_2021_Cambridge_Unit07|(Wang & Barabási, 2021, pp. 180–181)]]
 > - **2023 — [[SciSciNet|科学学数据湖]]对范式颠覆与[[Combinatorial Novelty|组合新颖性]]的实证度量（[[Argument_Lin_2023_SciData|Lin et al., 2023]]）** 林泽、尹亚楠、刘鲁与王大顺开源构建覆盖 1.34 亿篇跨学科文献的 SciSciNet 数据湖，大规模预计算 2,800 万篇颠覆性指数与 4,500 万篇组合新颖性测度，实证再现了小团队开辟新范式探索（颠覆性显著更高）与高引突破兼顾常规性基底与尾部新颖性的普遍规律，为宏观范式演进与知识拓扑重构提供了计算实证基底。
-> - **2018 — 德语一般教学论三大范式划分** [[Argument_Terhart_2018_AllgemeineDidaktik|Terhart (2018)]] 将当代德语区一般教学论整合为教化范式（Bildungsparadigma）、生产-效能激活范式（Produktions-/Effektivierungsparadigma）与互动范式（Interaktionsparadigma），并论证供给-使用模型在放弃机械因果预设后具备充当跨范式共同对话基础的潜力（pp. 83–85, 92–95）。
+> - **2018 — 德语一般教学论三大范式划分** [[Argument_Terhart_2018_AllgemeineDidaktik|Terhart (2018)]] 将当代德语区一般教学论整合为教化范式（Bildungsparadigma）、生产-效能激活范式（Produktions-/Effektivierungsparadigma）与互动范式（Interaktionsparadigma），并论证[[Offer-Use Model|供给-使用模型]]在放弃机械因果预设后具备充当跨范式共同对话基础的潜力（pp. 83–85, 92–95）。
 > - **2020s 至今 — [[Geopolitics|地缘政治]]竞争中的范式对立与整合突破** 在[[Transnational Education|跨国高等教育]]与地缘[[Politics of Knowledge|知识政治]]研究中，现实主义[[Knowledge Power|知识权力]]范式与自由主义[[Knowledge Diplomacy|知识外交]]范式呈现出明显的解释张力；学者引入辩证整合框架（如[[Tianxia Heuristic|天下启发式]]体系），旨在超越单一范式的[[Incommensurability|不可通约性]]与认知盲区，解释开放大众化与精英排他性网络的双轨并存。[[Argument_Chou_Demiryol_2024_HE|(Chou & Demiryol, 2024, pp. 1702–1705)]]
 > - **2020s — [[Output-Oriented Governance|循证治理]]与教育审计中的单一范式锁定与反思** [[Argument_Segerholm_Lindgren_Novak_2022_SJER|Segerholm et al. (2022)]] 揭示国家质量审计机构通过在[[Literature Review|文献综述]]中定向锚定单一研究范式来消解学术争议、制造确定性幻觉；而受邀学者在审议研讨中通过揭示教学情境性与教师真实生存环境，打破了单一范式的规范性垄断（pp. 649–651）。
 > - **2025 — 库恩范式革命微观[[Operationalization|操作化]]与常规科学挤出效应** [[Argument_Chen_2025_HSSC|Chen et al. (2025)]] 基于 19,152 位经济学家全生命周期产出，以颠覆度指标实证操作化库恩科学革命（开启新轨迹）与常规解谜（巩固旧传统）分工，发现颠覆突破集中于[[Hot Streak|学术爆发期]]且峰值（入行 14–16 年）显著早于引文峰值，证实爆发期内追求常规高引论著对范式颠覆突破产生净挤出效应（边际贡献 −0.097）。
@@ -367,5 +377,5 @@ updated: 2026-12-07
 > - [[Argument_Gopinathan_2007_GSE|Gopinathan (2007)]] — 阐明新加坡教育政策从生存与效率驱动范式向能力驱动与知识经济范式的转型历程，揭示旧范式留存的统考机制对新范式落地的制度性摩擦。
 > - [[Argument_Vavrus_2006_CICE|Vavrus and Bartlett (2006)]] — 批判将范式争论降格为方法操作技术争端，构建贯通微观深描与宏观政治经济学的垂直案例研究多尺度比较范式（pp. 95–97）。
 > - [[Argument_Ertl_2006_ORE|Ertl (2006)]] — 系统剖析后 PISA 时代德语教育学界从人文学科思辨（普通教学论）向定量心理测量与实证[[Lesson Study|课堂研究]]的急剧经验范式转向（scharfe empirische Wende），揭示产出导向治理对传统陶冶范式的深层冲击（pp. 627–629）。
-> - [[Argument_Brugelmann_2014_LocalPractice|Brügelmann (2014)]] — 审读哈蒂二阶元分析所依凭的大样本标准化范式，批判从统计均值推导微观个案指令的均值陷阱，倡导确立教师即研究者与累积性个案检验的实践探究范式（pp. 38–47）。
+> - [[Argument_Brugelmann_2014_LocalPractice|Brügelmann (2014)]] — 审读哈蒂二阶[[Meta-analysis|元分析]]所依凭的大样本标准化范式，批判从统计均值推导微观个案指令的均值陷阱，倡导确立教师即研究者与累积性个案检验的实践探究范式（pp. 38–47）。
 > - [[Argument_Terhart_2018_AllgemeineDidaktik|Terhart (2018)]] — 将德语一般教学论归整为教化、生产-效能激活与互动三大范式，剖析其交叠边界与实践转化困境，并论证供给-使用模型的跨范式对话潜力（pp. 83–85, 92–95）。

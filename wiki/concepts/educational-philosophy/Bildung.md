@@ -7,7 +7,7 @@ aliases:
 summary: "源自古希腊教化与德国精神科学传统的品格陶成与自我形成概念，主张教育指向人（Anthropos）在开放未知未来的自主人格塑造，构成抵御狭隘工具化学校教育（Schooling）与数字化算法预测的本体防线。"
 type: concept
 domain: "educational-philosophy"
-related_count: 92
+related_count: 95
 related_level: 9
 related_stars: "💎💎💎"
 related_color: "#ddd6fe"
@@ -57,6 +57,7 @@ related_concepts:
   - "[[Foundational Literacy and Numeracy]]"
   - "[[Institutional Hybridity]]"
   - "[[Paradigm]]"
+  - "[[Achievement and Aptitude Tests]]"
   - "[[Positivism]]"
   - "[[The Sublime]]"
   - "[[Ontology]]"
@@ -85,6 +86,7 @@ related_persons:
   - "[[John Hattie]]"
   - "[[Michael Sadler]]"
   - "[[Isaac Kandel]]"
+  - "[[Nicholas Hans]]"
   - "[[Matthew Arnold]]"
   - "[[Xenophon]]"
   - "[[Franz Hilker]]"
@@ -116,10 +118,11 @@ related_arguments:
   - "[[Argument_Munch_2014_TCR]]"
   - "[[Argument_Terhart_2018_AllgemeineDidaktik]]"
   - "[[Argument_Cowen_2023_CE]]"
+  - "[[Argument_Wrigley_2019_ERE]]"
 confidence: high
 status: active
 created: 2026-05-04
-updated: 2026-12-07
+updated: 2026-12-09
 ---
 
 ---
@@ -245,7 +248,7 @@ updated: 2026-12-07
 > **文明思想史中抵御技术异化的全人防线与德国教化悲剧** 科技革命与工业化大生产打破了古典[[Liberal Education\|文雅教育]]对社会生活的垄断，带来了[[Instrumental Rationality|工具理性]]的恶性膨胀与人的深层异化。德国历史的发展呈现出洪堡新人文主义全人教化（*Bildung*）理想与军国主义威权国家机器之间的悲剧性分裂；比较研究必须立足两千年西方思想史长河，将教育定位于抵御技术机械化、唤醒人（*Anthropos*）之神圣尊严的最后屏障。[[Argument_Kazamias_2009_ForgottenThemes\|(Kazamias, 2009b, pp. 51–52)]]；引自 Ulich (1961)
 
 > [!claim] Kazamias, A. M.
-> **以广义文化教化超越狭隘学校教育与[[Technical Rationality|技术理性]]** [[Michael Sadler|萨德勒]]、[[Isaac Kandel|坎德尔]]、汉斯与乌利希等早期先驱学者将教育锚定在希腊古风教化（*Paideia*）与新人文主义全人培育的宏阔视野中，拒绝将教育窄化为微观课堂、技能训练与考试选拔（Schooling）；比较教育学本质上是以人为中心的“人文科学”（[[Humanistic Episteme]]），在技术官僚理性主义将学校降格为[[Human Capital Theory|人力资本]]加工厂的浪潮中，维系了对人类政治、社会与伦理危机的根本哲学关怀。[[Argument_Kazamias_2009_ForgottenThemes|(Kazamias, 2009b, pp. 56–57)]]
+> **以广义文化教化超越狭隘学校教育与[[Technical Rationality|技术理性]]** [[Michael Sadler|萨德勒]]、[[Isaac Kandel|坎德尔]]、[[Nicholas Hans|汉斯]]与乌利希等早期先驱学者将教育锚定在希腊古风教化（*Paideia*）与新人文主义全人培育的宏阔视野中，拒绝将教育窄化为微观课堂、技能训练与考试选拔（Schooling）；比较教育学本质上是以人为中心的“人文科学”（[[Humanistic Episteme]]），在技术官僚理性主义将学校降格为[[Human Capital Theory|人力资本]]加工厂的浪潮中，维系了对人类政治、社会与伦理危机的根本哲学关怀。[[Argument_Kazamias_2009_ForgottenThemes|(Kazamias, 2009b, pp. 56–57)]]
 
 > [!claim] [[Matthew Arnold|Arnold, M.]]
 > **国家干预与古典教化作为抵御庸俗放任的屏障** 面对维多利亚时代自由放任资本主义所滋生的缺乏甜蜜与光明（Sweetness and Light）的市侩庸人（Philistines），马修·阿诺德（Matthew Arnold）论证指出，唯有依靠现代国家的积极干预，将涵盖古典人文精神的普遍教化确立为公共教育的灵魂，才能抵御社会的野蛮化堕落。[[Argument_Kazamias_2009_ForgottenThemes\|(Kazamias, 2009b, pp. 38–39)]]
@@ -274,7 +277,7 @@ updated: 2026-12-07
 > - **1960s–1990s — 欧陆母体学科依托与两德制度比较** 在欧洲比较教育[[Disciplinary Institutionalization|学科建制化]]过程中，安维勒与米特将教化（Bildung）及其母体学科[[Allgemeine Pädagogik|普通教育学]]（Allgemeine Pädagogik）确立为学科根基；通过将比较教育定义为横切历史与社会学的“[[Comparative Education as a Cross-Sectional Area\|交叉领域]]”，成功开展了跨越冷战意识形态对立的两德教化与教育制度宏大比较工程（Anweiler, 1990），确立了教化作为欧陆比较研究核心规范价值的地位。[[Argument_Mitter_2009_Europe\|(Mitter, 2009, pp. 96–98)]]
 > - **2006 — [[PISA]] 冲击与德国教育研究的“急剧经验转向”** [[Argument_Ertl_2006_ORE|Ertl (2006)]] 揭示德国在应对 PISA 冲击时以英美“素养”（Literacy）与能力标准（Bildungsstandards）全面取代传统以洪堡教化（*Bildung*）为导向的内容教学大纲（Lehrpläne），导致以精神科学为根基的德意志教学论（Didaktik）传统被边缘化，引发了从哲学教化向[[Experiential Learning|经验教育]]研究（[[Empirische Unterrichtsforschung|Empirische Bildungsforschung]]）的“急剧经验转向”（scharfe empirische Wende）。
 > - **2014 — 德国 PISA 规制下通用[[Foundational Literacy and Numeracy|基础素养]]对学科教化传统的解构与[[Institutional Hybridity|制度混杂]]危机** [[Argument_Munch_2014_TCR|Münch (2014)]] 揭示 PISA 规制推行浅层通用的标准化基础素养与人力资本[[Paradigm|范式]]，同德国注重深层学科分化的人文教养（Bildung）传统和达伦多夫（Dahrendorf, 1965）“教育即公民权”的民主基石形成深层认识论对立，并在与三轨分流体制的冲突中瓦解了本土教养生态。
-> - **2018 — 教化范式与[[Offer-Use Model|供给-使用模型]]的跨范式兼容性** [[Argument_Terhart_2018_AllgemeineDidaktik|Terhart (2018)]] 将围绕“教化”集结的取向归为德语区一般教学论的三大范式之一（代表如克拉夫基），重申“在普遍的媒介中向所有人开放一切”的教化使命，并论证供给-使用模型在摒弃机械因果观及接纳非成绩测验结果后，与教化理论主导的解放性教学观高度兼容（pp. 83–84, 93–95）。
+> - **2018 — 教化范式与[[Offer-Use Model|供给-使用模型]]的跨范式兼容性** [[Argument_Terhart_2018_AllgemeineDidaktik|Terhart (2018)]] 将围绕“教化”集结的取向归为德语区一般教学论的三大范式之一（代表如克拉夫基），重申“在普遍的媒介中向所有人开放一切”的教化使命，并论证供给-使用模型在摒弃机械因果观及接纳非[[Achievement and Aptitude Tests|成绩测验]]结果后，与教化理论主导的解放性教学观高度兼容（pp. 83–84, 93–95）。
 > - **21世纪初至今 — 抵抗数字化算法治理与技能原子化** 面临[[Learnification\|学习化]]（Learnification）、[[Visible Learning\|可见的学习]]（Hattie）及在线自我评估（[[Online Self-Assessment\|OSA]]）的算法挤压，学界重拾教化哲学以捍卫不可度量的生命体验与开放未来。[[Argument_Larsen_2019_EducSci\|(Larsen, 2019, p. 8)]]；[[Argument_Thompson_2022_Promising_Student\|(Thompson et al., 2022, p. 227)]]
 
 ---

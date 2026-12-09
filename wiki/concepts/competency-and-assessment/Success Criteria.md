@@ -8,10 +8,10 @@ aliases:
 summary: "伴随学习意图向学生显性呈现的具体质性表现指标、证据特征与进阶阶梯，用于判定学生在何种程度上达成了预期的认知理解与能力目标"
 type: concept
 domain: "competency-and-assessment"
-related_count: 33
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 44
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 tags:
   - theme/formative-assessment
   - theme/instruction
@@ -24,30 +24,41 @@ related_concepts:
   - "[[Operationalization]]"
   - "[[Rote Learning]]"
   - "[[Scoring Rubrics]]"
+  - "[[Formative Assessment]]"
   - "[[Dialogue in Education]]"
   - "[[Chain of Evidence]]"
-  - "[[Scaffolding]]"
+  - "[[Self-control]]"
   - "[[Variable]]"
+  - "[[Scaffolding]]"
   - "[[Learning Progression]]"
   - "[[Evidence-Based Teaching]]"
-  - "[[Formative Assessment]]"
+  - "[[Experiential Learning]]"
+  - "[[Teacher Effects]]"
+  - "[[Surface and Deep Learning]]"
+  - "[[Paradigm]]"
   - "[[Creativity]]"
+  - "[[Open-Mindedness]]"
   - "[[Higher-Order Thinking Skills]]"
   - "[[Heterogeneity]]"
   - "[[Academic Achievement]]"
   - "[[Visible Learning]]"
+  - "[[Falsification]]"
 related_theories: []
 related_methods:
   - "[[Meta-analysis]]"
+  - "[[Pre-test and Post-test]]"
+  - "[[Classroom Observation]]"
   - "[[Meta-meta-analysis]]"
 related_instruments:
   - "[[Assessment Tools for Teaching and Learning]]"
   - "[[Visible Classroom]]"
 related_persons:
   - "[[John Hattie]]"
+  - "[[Hans-Joachim von Olberg]]"
   - "[[Olaf Köller]]"
 related_facts:
   - "[[Visible Learning Branding and Global Influences]]"
+  - "[[Education Endowment Foundation]]"
 related_arguments:
   - "[[Argument_Hattie_2005_ACER]]"
   - "[[Argument_Koller_2014_WhatWorks]]"
@@ -61,7 +72,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-16
-updated: 2026-12-05
+updated: 2026-12-09
 ---
 
 > [!def] Success Criteria
@@ -81,7 +92,7 @@ updated: 2026-12-05
 > - 不等于 [[Learning Intentions|学习意图]]：学习意图界定“学什么（What is being learned）”；成功标准界定“何为学好的证据（What success looks like）”。
 > - 不等于 终结性[[Scoring Rubrics|评分量规]]（Summative Rubrics）：评分量规常用于期末定级与甄别；成功标准侧重于过程中的形成性自评、互评与教学微调。
 > - 不等于表面格式规范：成功标准聚焦于逻辑严密性、证据相关性与解释深度，有别于页面整洁或字数要求。
-> - 不等于 广义项目评估或公共政策“成功标准”：在研究方法论试验或科研政策战略报告中，“成功标准”常泛指项目结项或政策达成的检验尺度；本条目聚焦课堂形成性评价情境下师生共享的学习质量与进阶证据阶梯。
+> - 不等于 广义项目评估或公共政策“成功标准”：在研究方法论试验或科研政策战略报告中，“成功标准”常泛指项目结项或政策达成的检验尺度；本条目聚焦课堂[[Formative Assessment|形成性评价]]情境下师生共享的学习质量与进阶证据阶梯。
 
 ---
 
@@ -99,7 +110,7 @@ updated: 2026-12-05
 > - **阶段性进阶梯级（Progressive Milestones）** 针对长周期复杂单元，设立中间节点（如第 3 周过程标准）与终期目标标准，帮助学生建立循序渐进的掌握路径。[[Argument_Hattie_2005_ACER|(Hattie, 2005, p. 17)]]
 > - **质性证据显性化（Observable Evidence of Understanding）** 清晰列出高水平理解所必须包含的核心[[Chain of Evidence|证据链]]条与因果机制。
 > - **去模糊化共同语言（De-mystified Shared Language）** 摒弃“有深刻见解”、“条理清晰”等主观模糊词汇，采用具体的操作性行为与逻辑描述。
-> - **[[Scaffolding|支架]]支持自我与同伴调节（Self-regulation）** 使学生在无教师干预时，能够独立比对草稿与标准，自主发现缺漏并实施修订。
+> - **支架支持自我与同伴调节（[[Self-control|Self-regulation]]）** 使学生在无教师干预时，能够独立比对草稿与标准，自主发现缺漏并实施修订。
 
 > [!dimension] 成功标准的阶段分层架构（Clarke et al., 2003；Hattie, 2005）
 > - **初阶过程标准（Process / Mid-point Criteria）** 聚焦基础事实梳理、趋势描述与核心概念准确再现（如正确识别历史人口变迁曲线）。
@@ -123,7 +134,7 @@ updated: 2026-12-05
 > [!concept-proposition] 命题一｜阶梯式分层成功标准能够将长周期认知任务转化为可见的自我调节支架
 > **[[Scaffolding|认知支架]]与自我监控机制** 探讨阶段性成功标准如何降低认知负荷，支持学生在复杂学习中保持持续的方向感与自我校准。
 
-> [!claim] Clarke, S., Timperley, H., & Hattie, J.
+> [!claim] Clarke, S., Timperley, H., & [[John Hattie|Hattie, J.]]
 > **拆解进阶阶梯以促进自我调节** 在面对复杂的长周期高阶认知任务时，单一的终期目标容易引发学生的认知超载与挫败感；通过设立清晰的阶段性成功标准（如从中期趋势描述到终期因果解释），学生能够直观感知自身在 [[Learning Progression|学业进阶]] 轨迹上的确切位置，从而依托标准开展精准的自我监控与策略修正。[[Argument_Hattie_2005_ACER|(Hattie, 2005, p. 17)]]
 
 ---
@@ -139,11 +150,11 @@ updated: 2026-12-05
 > [!concept-proposition] 命题三｜成功标准是确立预期产出与落实[[Evidence-Based Teaching|循证教学]]改进规程的首要锚点
 > **教学目标与评价匹配的起点功能** 探讨在以学生为中心的教学质量改进中，清晰界定成功标准如何作为逆向设计与精准评价的基准。
 
-> [!claim] Köller; von Olberg, H.-J.
-> **循证教学改进规程的目标锚定与五要素准备** 德语区实证教育研究审读指出，学校教学改进必须建立在以学生为中心的循证行动链条之上，而该链条的第一步即是在教学单元伊始清晰界定学习目标与具体的成功标准（[[Argument_Koller_2014_WhatWorks|Köller, 2014, p. 35]]）。汉斯-约阿希姆·冯·奥尔贝格（Hans-Joachim von Olberg）进一步拆解哈蒂课堂五环节设计规程中的“教学准备”指出，成功标准须与适切挑战、高期望、信心建构及学生自主设定目标协同配合，并依托常态化的经验学习诊断标定预期基准。[[Argument_VonOlberg_2014_GeneralDidactics|(von Olberg, 2014, pp. 53–54)]]
+> [!claim] Köller; [[Hans-Joachim von Olberg|von Olberg, H.-J.]]
+> **循证教学改进规程的目标锚定与五要素准备** 德语区实证教育研究审读指出，学校教学改进必须建立在以学生为中心的循证行动链条之上，而该链条的第一步即是在教学单元伊始清晰界定学习目标与具体的成功标准（[[Argument_Koller_2014_WhatWorks|Köller, 2014, p. 35]]）。汉斯-约阿希姆·冯·奥尔贝格（Hans-Joachim von Olberg）进一步拆解哈蒂课堂五环节设计规程中的“教学准备”指出，成功标准须与适切挑战、高期望、信心建构及学生自主设定目标协同配合，并依托常态化的[[Experiential Learning|经验学习]]诊断标定预期基准。[[Argument_VonOlberg_2014_GeneralDidactics|(von Olberg, 2014, pp. 53–54)]]
 
 > [!claim] [[Argument_Hattie_2015_SOTLP|Hattie (2015a)]]; [[Argument_Hattie_2015_Paideia|Hattie (2015b)]]
-> **开端明示成功标准与表层/深层认知平衡** [[John Hattie|哈蒂]]在基于大规模[[Meta-analysis|元分析]]综合的高校与基础教育教师影响模型中，将“在系列课程伊始即明确告知学生成功标准”确立为提升教学影响力的六项核心条件之一。成功标准与精准评估先前学习、匹配适切挑战以及保持表层与深层学习的合理比例相辅相成，使评价重点超越空洞的鼓励而落实为清晰可见的达成依据。[[Argument_Hattie_2015_SOTLP|(Hattie, 2015a)]]; [[Argument_Hattie_2015_Paideia|(Hattie, 2015b)]]
+> **开端明示成功标准与表层/深层认知平衡** [[John Hattie|哈蒂]]在基于大规模[[Meta-analysis|元分析]]综合的高校与基础教育[[Teacher Effects|教师影响]]模型中，将“在系列课程伊始即明确告知学生成功标准”确立为提升教学影响力的六项核心条件之一。成功标准与精准评估先前学习、匹配适切挑战以及保持表层与[[Surface and Deep Learning|深层学习]]的合理比例相辅相成，使评价重点超越空洞的鼓励而落实为清晰可见的达成依据。[[Argument_Hattie_2015_SOTLP|(Hattie, 2015a)]]; [[Argument_Hattie_2015_Paideia|(Hattie, 2015b)]]
 
 ---
 
@@ -152,7 +163,7 @@ updated: 2026-12-05
 > |---|---|---|---|
 > | **阶梯式自我调节支架** | 分阶段成功标准能将长周期任务转化为可见的进阶台阶，支持学生自主监控 | 在单元设计中区分中间过程标准与终期达标标准 | Clarke, Timperley, & Hattie (2003) |
 > | **深层因果证据牵引** | 明确因果证据链要求的标准能抑制机械记忆，牵引高阶整合思维 | 将评分与评估关注点聚焦于因果论证的逻辑严密性 | [[Argument_Hattie_2005_ACER\|Hattie (2005)]]；Sadler (1989) |
-> | **循证改进目标锚点** | 单元伊始界定成功标准为终结核验、前测诊断与增值测量确立客观基准 | 落实以学生为中心的循证教学改进规程与课程逆向设计 | [[Argument_Koller_2014_WhatWorks\|Köller (2014, p. 35)]]；[[Argument_VonOlberg_2014_GeneralDidactics\|von Olberg (2014, pp. 53–54)]]；Hattie (2012) |
+> | **循证改进目标锚点** | 单元伊始界定成功标准为终结核验、[[Pre-test and Post-test\|前测]]诊断与增值测量确立客观基准 | 落实以学生为中心的循证教学改进规程与课程逆向设计 | [[Argument_Koller_2014_WhatWorks\|Köller (2014, p. 35)]]；[[Argument_VonOlberg_2014_GeneralDidactics\|von Olberg (2014, pp. 53–54)]]；Hattie (2012) |
 
 ---
 
@@ -160,7 +171,7 @@ updated: 2026-12-05
 > - **1980 年代 — [[Formative Assessment|形成性评价]]萌芽与目标显性化** 针对传统课堂评价标准模糊、学生处于被动猜测教师意图的弊端，学者提出在教学前出示具体表现标准以促进学生自我评估与同伴反思。
 > - **2003–2005 年 — 阶梯式进阶架构确立与 [[Assessment Tools for Teaching and Learning|asTTle]] 工具整合** Clarke, Timperley 与 Hattie 将成功标准操作化为贯穿单元始终的分层进阶阶梯，并系统整合入新西兰 [[Assessment Tools for Teaching and Learning|asTTle]] 形成性诊断评价平台。[[Argument_Hattie_2005_ACER|(Hattie, 2005, p. 17)]]
 > - **2014–2015 年 — 德语区实证审读与六大教师影响条件整合** [[Olaf Köller|奥拉夫·克勒]]（[[Argument_Koller_2014_WhatWorks|Köller, 2014, p. 35]]）与冯·奥尔贝格（[[Argument_VonOlberg_2014_GeneralDidactics|von Olberg, 2014, pp. 53–54]]）将界定成功标准确立为教学准备与循证改进规程的首要步骤；[[Argument_Hattie_2015_SOTLP|Hattie (2015a)]] 与 [[Argument_Hattie_2015_Paideia|Hattie (2015b)]] 进一步将其列为提升教师影响力的六项核心条件之一。
-> - **2015–2017 年 — 课堂观察编码操作化与大周期卓越范式转向** 英国 [[Visible Classroom]] 试点将“说明并重访目标与成功标准”设为课堂行为编码准则第 16 项（[[Argument_Skipp_Tanner_2015_EEF|Skipp & Tanner, 2015]]）；[[John Hattie|哈蒂]]随后反思原子化学习意图易流于形式，主张以 10 至 12 周大周期成功标准呈现优秀作品范式（[[Argument_Knudsen_2017_NordSTEP|Knudsen, 2017, pp. 256–257]]）。
+> - **2015–2017 年 — [[Classroom Observation|课堂观察]]编码操作化与大周期卓越[[Paradigm|范式]]转向** 英国 [[Visible Classroom]] 试点将“说明并重访目标与成功标准”设为课堂行为编码准则第 16 项（[[Argument_Skipp_Tanner_2015_EEF|Skipp & Tanner, 2015]]）；[[John Hattie|哈蒂]]随后反思原子化学习意图易流于形式，主张以 10 至 12 周大周期成功标准呈现优秀作品范式（[[Argument_Knudsen_2017_NordSTEP|Knudsen, 2017, pp. 256–257]]）。
 
 ---
 
@@ -169,7 +180,7 @@ updated: 2026-12-05
 > > [!axis] 精细化标准指引 vs 限制[[Creativity|创造性]]发散
 > >
 > > - **标准化促进论** 认为标准越具体透明，弱势学生的学业差距缩小越明显，能最大限度消除隐性特权与认知模糊。
-> > - **过度规范批判论** 担忧过于微观具体的成功标准会将开放性探究矮化为机械照方抓药，削弱学生突破既定框架的探索精神与独创性。
+> > - **过度规范批判论** 担忧过于微观具体的成功标准会将[[Open-Mindedness|开放性]]探究矮化为机械照方抓药，削弱学生突破既定框架的探索精神与独创性。
 >
 > > [!axis] 原子化目标偏狭 vs 大周期成功标准的卓越具象化
 > >
@@ -231,7 +242,7 @@ updated: 2026-12-05
 > - [[Argument_Koller_2014_WhatWorks|Köller (2014)]] — 结合德语区实证教育研究审读可见学习，将制定预期成果与成功标准确立为以学生为中心循证教学改进规程的第一步（p. 35）。
 > - [[Argument_Hattie_2015_SOTLP|Hattie (2015a)]] — 基于 1,200 项元分析综合将课程开端明确成功标准列为提升教师教学影响力的核心条件。
 > - [[Argument_Hattie_2015_Paideia|Hattie (2015b)]] — 重申开端明示成功标准与平衡表层/深层学习的协同定位，反对将其缩水为空洞的“尽力而为”口号。
-> - [[Argument_Skipp_Tanner_2015_EEF|Skipp and Tanner (2015)]] — 在英国教育捐赠基金会 [[Visible Classroom]] 试点观察编码中将“说明并回到目标与成功标准”操作化为第 16 项核心指标（p. 30）。
+> - [[Argument_Skipp_Tanner_2015_EEF|Skipp and Tanner (2015)]] — 在英国[[Education Endowment Foundation|教育捐赠基金会]] [[Visible Classroom]] 试点观察编码中将“说明并回到目标与成功标准”操作化为第 16 项核心指标（p. 30）。
 > - [[Argument_Knudsen_2017_NordSTEP|Knudsen (2017, pp. 256–257)]] — 记录[[John Hattie|哈蒂]]对原子化[[Learning Intentions|学习意图]]误用的反思，主张以 10 至 12 周大周期成功标准呈现优秀样例，融合表层与深层认知进阶。
-> - [[Argument_Hattie_2017_SLM|Hattie (2017)]] — 将清晰界定成功标准列为可见学习尚未被经验研究证伪的核心猜想之一，强调其与课堂信任及反馈循环的协同定位。
+> - [[Argument_Hattie_2017_SLM|Hattie (2017)]] — 将清晰界定成功标准列为可见学习尚未被经验研究[[Falsification|证伪]]的核心猜想之一，强调其与课堂信任及反馈循环的协同定位。
 > - [[Argument_Ross_Morrison_2021_ECNUROE|Ross and Morrison (2021)]] — 指出教育证据解释高度依赖“什么结果最重要”，若各方设定的成功标准不同，即便面对相同实证数据也会得出截然相反的政策结论。

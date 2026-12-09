@@ -10,9 +10,9 @@ aliases:
 summary: "主张科学研究应排除研究者主观价值偏见并保持程序中立的认识论规范；在启蒙发轫期曾服从于道德改良，在韦伯与20世纪实证学派中被法典化为科学基石，在批判理论中被解构为维护统治的意识形态，并在当代公共与科技竞争中凸显为区分描述性经验事实与规范性道德评价的认知脱钩求真能力。"
 type: concept
 domain: "educational-philosophy"
-related_count: 99
-related_level: 9
-related_stars: "💎💎💎"
+related_count: 101
+related_level: 10
+related_stars: "💎💎💎⭐"
 related_color: "#ddd6fe"
 tags:
   - method/research-methods
@@ -60,6 +60,7 @@ related_concepts:
   - "[[Social Science as Legitimation Alibi]]"
   - "[[Analytical Stance]]"
   - "[[Subjectivism]]"
+  - "[[Construct Validity]]"
   - "[[Reflexivity]]"
   - "[[Document]]"
 related_theories:
@@ -83,6 +84,7 @@ related_persons:
   - "[[Andreas Kazamias]]"
   - "[[Michael Sadler]]"
   - "[[Isaac Kandel]]"
+  - "[[Nicholas Hans]]"
   - "[[Marc-Antoine Jullien]]"
   - "[[C. Arnold Anderson]]"
   - "[[Brian Holmes]]"
@@ -129,7 +131,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-06-17
-updated: 2026-12-07
+updated: 2026-12-09
 ---
 
 ---
@@ -174,7 +176,7 @@ updated: 2026-12-07
 > - **事实与价值严格二分（Fact-Value Dichotomy）** 在逻辑上严格区分“实然”（What is，客观描述世界规律）与“应然”（What ought to be，道德与伦理评判），主张[[Scientific Method|经验科学]]探究仅对前者负责。
 > - **程序控制与研究者超然（Procedural Rigour & Detachment）** 依靠标准化[[Questionnaire|问卷]]、双盲实验、[[Random Assignment|随机分配]]、统计协方差控制以及同行评议机制，将研究者主观偏见对数据结论的渗入降至最低。
 > - **技术官僚免责与去政治化合法性外衣（Technocratic Alibi & Depoliticized Legitimation）** 价值中立往往被政府机构、跨国组织（[[World Bank|世界银行]]、[[OECD|经合组织]]）与技术官僚借用为推行预定政策的客观性屏障；通过宣称研究结果“价值无涉”，决策者将充满阶级利益矛盾的政治决断包装为中立自然规律，以此规避公众道德审议与行政问责。[[Argument_Kazamias_2009_HistoricalReflections|Kazamias (2009a, pp. 147–148, 153–154)]]
-> - **古典人文与改良传统的价值关切[[Incommensurability|不可通约性]]（Incommensurability with Humanist-Meliorist Values）** 价值中立在[[Epistemology|认识论]]上与启蒙及历史哲学传统存在根本断裂：启蒙初期的比较教育（朱利安、曼）天然承载着道德改良（[[Educational Meliorism]]）与人道解放使命，而历史-哲学学派（[[Michael Sadler|萨德勒]]、[[Isaac Kandel|坎德尔]]、汉斯）则视民主价值防卫为核心志业，两代学者皆明确拒斥将教育研究矮化为冰冷、去价值的[[Variable|变量]]运算。[[Argument_Kazamias_2009_HistoricalReflections|Kazamias (2009a, pp. 140–144)]]
+> - **古典人文与改良传统的价值关切[[Incommensurability|不可通约性]]（Incommensurability with Humanist-Meliorist Values）** 价值中立在[[Epistemology|认识论]]上与启蒙及历史哲学传统存在根本断裂：启蒙初期的比较教育（朱利安、曼）天然承载着道德改良（[[Educational Meliorism]]）与人道解放使命，而历史-哲学学派（[[Michael Sadler|萨德勒]]、[[Isaac Kandel|坎德尔]]、[[Nicholas Hans|汉斯]]）则视民主价值防卫为核心志业，两代学者皆明确拒斥将教育研究矮化为冰冷、去价值的[[Variable|变量]]运算。[[Argument_Kazamias_2009_HistoricalReflections|Kazamias (2009a, pp. 140–144)]]
 > - **去政治化客观修辞（Depoliticized Scientific [[Discourse]]）** 在学术文本中采用去人称化表达、数据图表与概率陈述，构建无党派立场、中立客观的科学权威形象。
 > - **量化效度的实证主义前提（Positivist Validity Premise）** 该传统将价值中立列为实证主义[[Quantitative Research|量化研究]]效度的九大基石之一——与可控性、可复制性、去情境化、随机化和可观测性并列，构成研究者对“价值无涉”的方法论承诺。[[Argument_Cohen_Manion_Morrison_2011_Routledge|(Cohen et al., 2011, Ch. 10, pp. 158–159)]]
 > - **手段-目的工程学分离（Means-Ends Separation）** 将研究职责严格限定为评估“手段的技术有效性”，而将“目标的价值正当性”剥离并推给政治家与公众决定，奠定了现代技术官僚治理模式的理论基础。
@@ -354,7 +356,7 @@ updated: 2026-12-07
 > | [[Cognitive Decoupling]] | 概念 | 当代认识论转向：要求在评估描述性事实真伪时暂悬道德立场预设。 |
 > | [[Critical Theory]] | 理论 | 批判解构阵营：揭露所谓中立知识生产背后隐藏的知识旨趣与阶级支配。 |
 > | [[Critical Realism]] | 理论 | 哲学替代立场：主张事实探究不可摆脱价值预设，需兼顾客观机制与规范反思。 |
-> | [[Quantitative Research]] | 方法 | 方法论要求：实证量化研究将价值无涉与程序控制列为构念效度前提。 |
+> | [[Quantitative Research]] | 方法 | 方法论要求：实证量化研究将价值无涉与程序控制列为[[Construct Validity\|构念效度]]前提。 |
 > | [[Max Weber]] | 人物 | 规范提出者：提出社会学“价值自由”（Wertfreiheit）原则以区隔讲台学术与党派倡议。 |
 > | [[John Hattie]] | 人物 | 实证综合代表：以“计数”自居维持中立表象，其教学准则实则隐含规范导向（[[Argument_Meyer_2014_InterpretingData\|Meyer, 2014, p. 118]]）。 |
 > | [[Hilbert Meyer]] | 人物 | 教学论批评者：拆解哈蒂统计表象下的规范导向，重申事实无法直接推导应然（[[Argument_Meyer_2014_InterpretingData\|Meyer, 2014, pp. 118, 121]]）。 |

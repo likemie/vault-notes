@@ -12,7 +12,7 @@ subtype: program
 region: us
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 26
+fact_related_count: 27
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
@@ -49,6 +49,7 @@ related_persons:
   - "[[Charles Taylor]]"
   - "[[William W. Brickman]]"
   - "[[Susanne Shafer]]"
+  - "[[Nicholas Hans]]"
   - "[[Iveta Silova]]"
   - "[[Saul B. Robinsohn]]"
   - "[[Philip J. Idenburg]]"
@@ -62,7 +63,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-20
-updated: 2026-11-20
+updated: 2026-12-09
 ---
 
 ---
@@ -95,7 +96,7 @@ updated: 2026-11-20
 > - **1969–1971 — 创刊与主题化多案例[[Paradigm|范式]]确立** 创刊主编乌苏拉·施普林格确立跨大西洋合作框架，以五国中等教育课改为主题创办首期，确立同题多案例质性比较范式。[[Argument_Silova_2009_EE|(Silova, 2009, pp. 24–26)]]
 > - **1970s–1980s — 单篇导言考证与历史主义深度挖掘** 接任主编[[William W. Brickman|威廉·W·布里克曼]]（[[William W. Brickman]]）革新体例，为刊发文献逐篇撰写深入的古典历史制度导言，辨析原始档案语境。
 > - **1980s–1990s — 女性视野与当代福利国家社会政策聚焦** 主编[[Susanne Shafer|苏珊娜·谢弗]]（[[Susanne Shafer]]）将[[Research Problem|研究议题]]大幅拓宽至女性受教育权、职业教育变迁、青年失业与多元文化融合等当代紧迫政策领域。
-> - **1997–2004 — 由翻译期刊转型为原创同行评审学术刊物** 主编汉斯·林根斯（Hans Lingens）确立双轨出版规程，推动刊物并入现代国际规范学术期刊体系。
+> - **1997–2004 — 由翻译期刊转型为原创同行评审学术刊物** 主编[[Nicholas Hans|汉斯]]·林根斯（Hans Lingens）确立双轨出版规程，推动刊物并入现代国际规范学术期刊体系。
 > - **2008–2014 — 后冷战地理东扩与批判地缘理论重构** 主编[[Iveta Silova|伊薇塔·西洛娃]]（[[Iveta Silova]]）顺应后冷战变局，拓展后社会主义转型、[[Policy Borrowing|政策借用]]反思与批判[[Politics of Knowledge|知识政治]]前沿。
 
 ---

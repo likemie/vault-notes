@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 5
+person_related_count: 6
 person_related_level: 0
 person_related_stars: "☆"
 person_related_color: "#e5e7eb"
@@ -23,6 +23,7 @@ tags:
   - theme/idealism
 related_concepts:
   - "[[Philosophical Aesthetics]]"
+  - "[[Agendas of Attention]]"
 related_theories:
   - "[[Schelling's Aesthetics]]"
 related_methods: []
@@ -36,14 +37,14 @@ related_arguments:
 confidence: medium
 status: draft
 created: "2026-11-15"
-updated: 2026-11-15
+updated: 2026-12-09
 ---
 
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 安德鲁·鲍伊（Andrew Bowie），当代哲学家与[[Friedrich Wilhelm Joseph Schelling|谢林]]（Friedrich Wilhelm Joseph Schelling）哲学及现代欧洲哲学研究者。
-> - **核心角色** 从现代语言哲学与反“完全在场”形而上学批判的视角重读谢林美学，引发关于“再现”（representation）含义的当代方法论辩论。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, p. 226 n.14)]]
+> - **身份位置** 安德鲁·鲍伊（Andrew Bowie），当代哲学家与谢林（[[Friedrich Wilhelm Joseph Schelling]]）哲学及现代欧洲哲学研究者。
+> - **核心角色** 从现代语言哲学与反“完全在场”形而上学批判的视角重读[[Schelling's Aesthetics|谢林美学]]，引发关于“再现”（representation）含义的当代方法论辩论。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, p. 226 n.14)]]
 
 ---
 
@@ -53,14 +54,14 @@ updated: 2026-11-15
 ---
 
 > [!claim] 核心思想
-> 鲍伊认为，[[Friedrich Wilhelm Joseph Schelling|谢林]]的[[Philosophical Aesthetics|美学]]与现代语言哲学之间存在紧密亲缘性，因为二者都颠覆了预设“被再现物完全在场”的传统“再现”观念。按照他的解读，语言与概念无法说出绝对者究竟是什么，艺术作品也仅仅“显示”（shows）绝对者，却并不使其成为可被概念认知的对象。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, p. 226 n.14)]]
+> 鲍伊认为，谢林的[[Philosophical Aesthetics|美学]]与现代语言哲学之间存在紧密亲缘性，因为二者都颠覆了预设“被再现物完全在场”的传统“再现”观念。按照他的解读，语言与概念无法说出绝对者究竟是什么，艺术作品也仅仅“显示”（shows）绝对者，却并不使其成为可被概念认知的对象。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, p. 226 n.14)]]
 
 ---
 
 > [!debates] 学术争议
 >
 > > [!axis] “再现”的现代批判 vs 法律代理原意
-> > 凯·哈默迈斯特（Kai Hammermeister）指出，鲍伊所批判的是晚近哲学中预设“被再现物完全在场”的再现观；而若依[[Hans-Georg Gadamer|汉斯-格奥尔格·伽达默尔]]（Hans-Georg Gadamer）对“再现”古罗马法律原意的考据，再现本来就指缺席本人与在场代理人之间的情境中介——代理人既具有自身的物理与心理在场，又必须退隐到所代表之缺席者背后，这一在场与缺席的奇特混合恰恰能够说明艺术如何象征绝对者。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, p. 226 n.14)]]
+> > 凯·哈默迈斯特（Kai Hammermeister）指出，鲍伊所批判的是晚近哲学中预设“被再现物完全在场”的再现观；而若依[[Hans-Georg Gadamer|汉斯-格奥尔格·伽达默尔]]（Hans-Georg Gadamer）对“再现”古罗马法律原意的考据，再现本来就指缺席本人与在场代理人之间的情境中介——代理人既具有自身的物理与心理在场，又必须退隐到所代表之缺席者背后，这一[[Agendas of Attention|在场与缺席]]的奇特混合恰恰能够说明艺术如何象征绝对者。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, p. 226 n.14)]]
 
 ---
 

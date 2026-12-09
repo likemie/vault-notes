@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 34
+person_related_count: 35
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -56,6 +56,7 @@ related_persons:
   - "[[C. Arnold Anderson]]"
   - "[[Michael Sadler]]"
   - "[[Isaac Kandel]]"
+  - "[[Nicholas Hans]]"
   - "[[Crane Brinton]]"
 related_facts:
   - "[[Comparative Education Center at Chicago 1958]]"
@@ -67,7 +68,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-07
-updated: 2026-11-25
+updated: 2026-12-09
 ---
 
 ---
@@ -125,7 +126,7 @@ updated: 2026-11-25
 > 该命题探讨战[[Postpositivism|后实证主义]]学者如何通过对历史个殊性的批判，确立经验社会科学在比较教育中的合法性。
 
 > [!claim] Foster, P.
-> **历史个殊现象无法支撑跨国理论抽象与通则建构** 福斯特论证指出，科学的本质在于提炼超越特定情境的普遍规律，而历史学派学者（如[[Michael Sadler\|迈克尔·萨德勒]]、[[Isaac Kandel\|艾萨克·坎德尔]]与汉斯）沉迷于对特定国家时空个殊事件的历史考掘。由于独一无二的事件缺乏可重复性，历史方法无法完成科学比较所需的抽象与归纳；比较教育学者必须摆脱历史学家的身份认同，全面拥抱以假说检验、统计抽样与因果回归为标志的经验社会[[Scientific Paradigm|科学范式]]。[[Argument_Kazamias_2009_ForgottenThemes\|(Foster, 1960; Kazamias, 2009b: 54, 56)]]
+> **历史个殊现象无法支撑跨国理论抽象与通则建构** 福斯特论证指出，科学的本质在于提炼超越特定情境的普遍规律，而历史学派学者（如[[Michael Sadler\|迈克尔·萨德勒]]、[[Isaac Kandel\|艾萨克·坎德尔]]与[[Nicholas Hans|汉斯]]）沉迷于对特定国家时空个殊事件的历史考掘。由于独一无二的事件缺乏可重复性，历史方法无法完成科学比较所需的抽象与归纳；比较教育学者必须摆脱历史学家的身份认同，全面拥抱以假说检验、统计抽样与因果回归为标志的经验社会[[Scientific Paradigm|科学范式]]。[[Argument_Kazamias_2009_ForgottenThemes\|(Foster, 1960; Kazamias, 2009b: 54, 56)]]
 
 ---
 

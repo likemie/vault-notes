@@ -10,7 +10,7 @@ aliases:
 summary: "沃尔夫冈·米特等学者对当代比较教育学学科边界模糊与专业品质下降提出的警示性概念。指随着全球化与跨国数据热潮，出现“人人都在比较并自称比较学者”的实务蔓延现象，大量研究缺乏对比较哲学、历史脉络与方法论的系统学术训练，放弃了对学科认识论身份的持续界定，致使比较教育学面临丧失鲜明学科轮廓与批判深度、沦为浅层政策对照与技术工具的危机。"
 type: concept
 domain: "comparative-education"
-related_count: 23
+related_count: 25
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -24,6 +24,7 @@ related_concepts:
   - "[[Rich and Thick Description]]"
   - "[[Policy Borrowing]]"
   - "[[Doxa]]"
+  - "[[Student Attitude]]"
   - "[[National Character]]"
   - "[[Performance Indicators]]"
   - "[[Navigation Metaphor in Comparative Education]]"
@@ -39,6 +40,7 @@ related_methods:
 related_persons:
   - "[[Wolfgang Mitter]]"
   - "[[Michael Sadler]]"
+  - "[[Nicholas Hans]]"
 related_facts:
   - "[[PISA]]"
   - "[[IEA]]"
@@ -49,7 +51,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-29
-updated: 2026-11-19
+updated: 2026-12-09
 ---
 
 ---
@@ -79,7 +81,7 @@ updated: 2026-11-19
 > |---|---|---|
 > | **[[Epistemology\|认识论]]根基** | 具备自觉的[[Epistemology\|认识论]]身份反思，扎根文化脉络与历史发生学阐释 | 缺乏认识论自觉，视跨国比较为[[Doxa\|不言自明]]的经验常识或技术操作 |
 > | **理论与方法训练** | 严格受过比较哲学、概念对等性与因果推演训练 | 缺乏比较方法论规范，停留于单向度的数据拼贴与表象罗列 |
-> | **对脉络的态度** | 强调“校外的事情比校内的事情更重要”，深挖[[National Character\|国民性格]]与社会结构 | 脱离社会历史土壤，将[[Performance Indicators\|教育指标]]从整体文化网络中抽离 |
+> | **对脉络的[[Student Attitude\|态度]]** | 强调“校外的事情比校内的事情更重要”，深挖[[National Character\|国民性格]]与社会结构 | 脱离社会历史土壤，将[[Performance Indicators\|教育指标]]从整体文化网络中抽离 |
 > | **政策服务取向** | 遵循劳威斯式的[[Navigation Metaphor in Comparative Education\|航海隐喻]]，保持批判距离与审慎预警 | 急于产出立竿见影的干预处方，迎合技术官僚指标工程 |
 > | **学术主体认知** | 自觉维系学科历史学统与专业共同体规范 | “人人皆可比较”，缺乏学科认同与专业归宿 |
 
@@ -106,7 +108,7 @@ updated: 2026-11-19
 ---
 
 > [!dev-timeline] 学科边界与泛化危机的历史演进
-> - **19 世纪至 20 世纪初 — 学科奠基时期的轮廓确立** 朱利安、[[Michael Sadler|萨德勒]]、汉斯等先驱确立了以历史学、哲学与社会学为底色的规范传统，将比较教育建制为高门槛的学术志业。
+> - **19 世纪至 20 世纪初 — 学科奠基时期的轮廓确立** 朱利安、[[Michael Sadler|萨德勒]]、[[Nicholas Hans|汉斯]]等先驱确立了以历史学、哲学与社会学为底色的规范传统，将比较教育建制为高门槛的学术志业。
 > - **1960s–1980s — [[Paradigm|范式]]论战中的专业性坚守** 霍姆斯（Holmes）、安维勒（Anweiler）与施里维尔（Schriewer）等学者就[[Positivism|实证主义]]、[[Problem Approach|问题法]]与系统论展开严肃学统辩论，巩固了学科独特的理论轮廓。
 > - **1990s 至今 — 全球化测评与泛化稀释危机** 随着冷战终结与[[EU|欧盟]]超国家治理深化，[[OECD|经合组织]]（[[OECD]]）等国际组织主导的大规模测评成为全球显学，“人人称比较学者”的实务浪潮席卷全球。米特（2009）在世纪之交发出警世危言，呼吁重振历史哲学考证与文化脉络[[Rich and Thick Description|深描]]，捍卫学科核心灵魂。[[Argument_Mitter_2009_Europe|(Mitter, 2009, pp. 98–99)]]
 

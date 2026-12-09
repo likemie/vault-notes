@@ -2195,6 +2195,14 @@
       ],
       "title": ""
     },
+    "Alan Tudge, 2021": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
+      ],
+      "title": ""
+    },
     "Alasdair MacIntyre, 2007": {
       "doi": "",
       "isbn": "",
@@ -5400,6 +5408,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md",
         "wiki/concepts/comparative-education/Anthropocene Educational Space.md"
       ],
       "title": ""
@@ -11621,14 +11630,6 @@
       ],
       "title": ""
     },
-    "Bereday, 1966": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/persons/us/Isaac Kandel.md"
-      ],
-      "title": ""
-    },
     "Bereday, 1969": {
       "doi": "10.2753/EUE1056-4934010106",
       "isbn": "",
@@ -16632,7 +16633,6 @@
         "wiki/facts/us/National Education in Europe.md",
         "wiki/persons/france/Victor Cousin.md",
         "wiki/persons/us/Harold Noah.md",
-        "wiki/persons/us/Isaac Kandel.md",
         "wiki/persons/us/Max Eckstein.md"
       ],
       "title": ""
@@ -18653,6 +18653,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "The effects of a mastery learning strategy on achievement."
+    },
+    "Burson, 2013": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
+      ],
+      "title": ""
     },
     "Burston & Giannakou, 2022": {
       "datasets": [
@@ -27392,6 +27400,22 @@
       ],
       "title": ""
     },
+    "Cowen, 2018b": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
+      ],
+      "title": ""
+    },
+    "Cowen, 2020": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
+      ],
+      "title": ""
+    },
     "Cowen, 2022": {
       "doi": "",
       "isbn": "",
@@ -28089,6 +28113,14 @@
         "wiki/concepts/research-methodology/Ecological Validity.md"
       ],
       "title": "Case study research methods and comparative education"
+    },
+    "Crossley, 2009": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
+      ],
+      "title": ""
     },
     "Crossley, 2014": {
       "doi": "",
@@ -28937,6 +28969,14 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/comparative-education/The Nation-State as the Unit of Comparison.md"
+      ],
+      "title": ""
+    },
+    "Dale, 2001": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
       ],
       "title": ""
     },
@@ -36068,6 +36108,14 @@
       ],
       "title": ""
     },
+    "Elfert, 2023": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
+      ],
+      "title": ""
+    },
     "Elhusseini et al., 2022": {
       "datasets": [
         "metax:S1427"
@@ -36851,6 +36899,14 @@
       "isbn": "",
       "seen_in": [
         "wiki/methods/qualitative/Social Cartography.md"
+      ],
+      "title": ""
+    },
+    "Epstein, 2016": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
       ],
       "title": ""
     },
@@ -41671,8 +41727,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cowen(Ed.)_2009_Springer/Argument_Rust_2009_Reflections.md",
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
-        "wiki/persons/us/Horace Mann.md"
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
       ],
       "title": "A History of International and Comparative Education: Nineteenth-Century Documents"
     },
@@ -43741,6 +43796,14 @@
         "wiki/arguments/books/Zheng_2023_ShanghaiSanlian/Argument_Zheng_2023_ShanghaiSanlian_Ch06.md"
       ],
       "title": "Were They Pushed or Did They Jump?: Individual Decision Mechanisms in Education"
+    },
+    "Game & Metcalf, 2006": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
+      ],
+      "title": ""
     },
     "Gamson, 2000": {
       "doi": "",
@@ -45841,6 +45904,14 @@
       ],
       "title": ""
     },
+    "Gita Steiner-Khamsi, 2012": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
+      ],
+      "title": ""
+    },
     "Gita Steiner-Khamsi, 2014": {
       "doi": "",
       "isbn": "",
@@ -47566,7 +47637,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
       ],
       "title": "Comparative Methodology in the Era of Big Data and Global Networks, World Yearbook of Education 2019"
     },
@@ -48274,6 +48346,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md",
         "wiki/concepts/political-economy-geopolitics/Network Plasticity.md"
       ],
       "title": ""
@@ -50038,6 +50111,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md",
         "wiki/methods/qualitative/Memory Work.md"
       ],
       "title": ""
@@ -51236,6 +51310,14 @@
       "isbn": "",
       "seen_in": [
         "wiki/methods/qualitative/Data Reduction.md"
+      ],
+      "title": ""
+    },
+    "Hamilton, 1989": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
       ],
       "title": ""
     },
@@ -56493,8 +56575,7 @@
         "wiki/facts/us/National Education in Europe.md",
         "wiki/methods/qualitative/Problem Approach.md",
         "wiki/persons/uk/Brian Holmes.md",
-        "wiki/persons/us/Henry Barnard.md",
-        "wiki/persons/us/Isaac Kandel.md"
+        "wiki/persons/us/Henry Barnard.md"
       ],
       "title": ""
     },
@@ -56503,6 +56584,14 @@
       "isbn": "",
       "seen_in": [
         "wiki/persons/uk/Brian Holmes.md"
+      ],
+      "title": ""
+    },
+    "Holmes, 1974": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
       ],
       "title": ""
     },
@@ -58754,14 +58843,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/comparative-education/Comparative Turn in Education Policy.md"
-      ],
-      "title": ""
-    },
-    "IPCC, 2023": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
       ],
       "title": ""
     },
@@ -71852,6 +71933,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md",
         "wiki/concepts/educational-philosophy/Posthumanism.md",
         "wiki/persons/france/Bruno Latour.md",
         "wiki/theories/comparative-education/Actor-Network Theory.md"
@@ -72062,6 +72144,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Revai(Ed.)_2022_OECD/Argument_Torres_2022_KMModels.md",
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md",
         "wiki/arguments/journal-articles/Journal of Technology Studies/Argument_Murphy_2026_JTS.md",
         "wiki/arguments/journal-articles/Scandinavian Journal of Educational Research/Argument_Segerholm_Lindgren_Novak_2022_SJER.md",
         "wiki/concepts/learning-science-cognitive-science/Communities of Practice.md"
@@ -72226,6 +72309,14 @@
         "wiki/facts/uk/Department for Education.md"
       ],
       "title": "A systemless system: Designing the disarticulation of English state education"
+    },
+    "Lawn, 2018": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
+      ],
+      "title": ""
     },
     "Lawrence & Suddaby, 2006": {
       "doi": "",
@@ -80723,6 +80814,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md",
         "wiki/concepts/comparative-education/Societalisation.md"
       ],
       "title": ""
@@ -81082,7 +81174,6 @@
       "isbn": "9781412903622",
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Beech_2025_CE.md",
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md",
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Marginson_2025_ECNUROE.md",
         "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Yu_Xie_2025_JHE.md",
         "wiki/concepts/comparative-education/Methodological Nationalism.md",
@@ -83276,6 +83367,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md",
         "wiki/facts/global/World Yearbook of Education.md"
       ],
       "title": ""
@@ -88097,6 +88189,14 @@
       ],
       "title": ""
     },
+    "Musgrave, 1988": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
+      ],
+      "title": ""
+    },
     "Musselin, 2009": {
       "doi": "",
       "isbn": "",
@@ -89807,6 +89907,14 @@
       ],
       "title": "Understanding the impact of engagement in culture and sport: A systematic review of the learning impacts for young people"
     },
+    "Newman et al., 2014": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
+      ],
+      "title": ""
+    },
     "Newman et al., 2025": {
       "doi": "",
       "isbn": "",
@@ -90368,6 +90476,14 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Global Social Policy/Argument_Niemann_Martens_2018_GSP.md",
         "wiki/concepts/comparative-education/Soft Power by Hard Facts.md"
+      ],
+      "title": ""
+    },
+    "Niemeyer & Seddon, 2018": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
       ],
       "title": ""
     },
@@ -93205,7 +93321,7 @@
       ],
       "title": ""
     },
-    "Oodgeroo, 1970": {
+    "Oodgeroo Noonuccal, 1970": {
       "doi": "",
       "isbn": "",
       "seen_in": [
@@ -98689,6 +98805,14 @@
         "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
       ],
       "title": "PISA: Numbers, standardizing conduct, and the alchemy of school subjects"
+    },
+    "Popkewitz, 2013": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
+      ],
+      "title": ""
     },
     "Popma et al., 2019": {
       "doi": "",
@@ -108518,6 +108642,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md",
         "wiki/concepts/comparative-education/Educational Space.md"
       ],
       "title": ""
@@ -108538,14 +108663,6 @@
       "isbn": "",
       "seen_in": [],
       "title": "Promoting Middle School Students’ Science Text Comprehension via Two Self-Generated “Linking” Questioning Methods"
-    },
-    "Sassen, 2003": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
-      ],
-      "title": ""
     },
     "Sassen, 2010": {
       "doi": "",
@@ -111210,15 +111327,40 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
       ],
       "title": "Educators, Professionalism and Politics, World Yearbook of Education 2013"
+    },
+    "Seddon et al., 2010": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
+      ],
+      "title": ""
     },
     "Seddon et al., 2018": {
       "doi": "",
       "isbn": "",
       "seen_in": [
         "wiki/methods/qualitative/Criss-Crossing Comparison.md"
+      ],
+      "title": ""
+    },
+    "Seddon, 2014": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
+      ],
+      "title": ""
+    },
+    "Seddon, 2021": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
       ],
       "title": ""
     },
@@ -111541,6 +111683,14 @@
         "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_McKnight_2020_Discourse.md"
       ],
       "title": "The responsible uncertainty of pedagogy"
+    },
+    "Selleck, 1989": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
+      ],
+      "title": ""
     },
     "Selleck, 1991": {
       "doi": "",
@@ -116013,6 +116163,14 @@
       ],
       "title": "The contribution of action research to development in social endeavours: a position paper on action research methodology"
     },
+    "Somers & Block, 2005": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
+      ],
+      "title": ""
+    },
     "Somers & Haider, 2017": {
       "doi": "",
       "isbn": "",
@@ -117921,6 +118079,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md",
         "wiki/concepts/comparative-education/Policy Translation.md"
       ],
       "title": ""
@@ -120474,6 +120633,14 @@
         "wiki/arguments/journal-articles/Asia Pacific Journal of Education/Argument_Lim_2013_APJE.md"
       ],
       "title": "How Not to Be a Hypocrite: School Choice for the morally Perplexed Parent"
+    },
+    "Swing, 2016": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
+      ],
+      "title": ""
     },
     "Sykes, 2024": {
       "doi": "",
@@ -124750,8 +124917,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cowen(Ed.)_2009_Springer/Argument_Kazamias_2009_ForgottenThemes.md",
-        "wiki/concepts/comparative-education/Factorial Interpretive Framework.md",
-        "wiki/persons/uk/Nicholas Hans.md"
+        "wiki/concepts/comparative-education/Factorial Interpretive Framework.md"
       ],
       "title": ""
     },
@@ -124968,7 +125134,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
       ],
       "title": "World Yearbook of Education 2022: Education, Schooling and the Global Universalization of Nationalism"
     },
@@ -124980,6 +125147,14 @@
         "wiki/facts/us/Economics of Education Movement.md"
       ],
       "title": "The OECD and Cold War Culture: Thinking Historically about PISA"
+    },
+    "Tröhler, 2022": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
+      ],
+      "title": ""
     },
     "Tröhler, 2023": {
       "doi": "",
@@ -125223,7 +125398,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md",
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md",
         "wiki/facts/australia/NAPLAN.md"
       ],
       "title": "Ministers speech"
@@ -126435,6 +126609,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "The Effects of Explicit Instruction on Critical Reading and Argumentative Writing: The TASK of Reading and Writing"
+    },
+    "Unterhalter & Kadiwal, 2022": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
+      ],
+      "title": ""
     },
     "Unterhalter, 2009": {
       "doi": "",
@@ -133003,6 +133185,14 @@
       "seen_in": [],
       "title": "Training Phonological Awareness with and without Explicit Attention to Articulation"
     },
+    "Wiseman & Matherly, 2016": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
+      ],
+      "title": ""
+    },
     "Wiseman, 2002": {
       "datasets": [
         "metax:S0507"
@@ -134053,6 +134243,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "Teaching Phonological Awareness and Metacognitive Strategies to Children with Reading Difficulties  A comparison of two instructional methods"
+    },
+    "Wright, 2021": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
+      ],
+      "title": ""
     },
     "Wu & Davidson, 1989": {
       "doi": "",

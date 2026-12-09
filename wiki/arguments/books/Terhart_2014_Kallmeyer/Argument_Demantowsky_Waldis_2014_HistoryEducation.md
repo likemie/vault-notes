@@ -7,7 +7,7 @@ title: "Argument_Demantowsky_Waldis_2014_HistoryEducation"
 argument_key: "Argument_Demantowsky_Waldis_2014_HistoryEducation"
 argument_display_title: "Wirksamer Fachunterricht: Visible Learning in geschichtsdidaktischer Perspektive"
 argument_kind: "book-chapter"
-argument_related_count: 52
+argument_related_count: 53
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -85,6 +85,7 @@ related_persons:
   - "[[Wolfgang Beywl]]"
   - "[[Klaus Zierer]]"
   - "[[Karl Marx]]"
+  - "[[Nicholas Hans]]"
   - "[[Andreas Helmke]]"
   - "[[Alexandre de Rhodes]]"
 related_facts:
@@ -95,7 +96,7 @@ related_arguments:
 related_theories: []
 status: draft
 created: "2026-11-28"
-updated: 2026-12-05
+updated: 2026-12-09
 ---
 
 ---
@@ -186,7 +187,7 @@ updated: 2026-12-05
 >
 > - **1970 年代：西德早期实证研究的教法套路化阴影**
 >
->   除汉斯·米勒（Hans Müller）与比尔克·格里斯哈默（Birke Grieshammer）的少数早期探索外（Müller, 1972; Grieshammer, 1976），西德历史教学论几乎全面回避效率测定，而这些早期实证尝试自身也流于固定教法套路，未能建立可信的实证传统。
+>   除[[Nicholas Hans|汉斯]]·米勒（Hans Müller）与比尔克·格里斯哈默（Birke Grieshammer）的少数早期探索外（Müller, 1972; Grieshammer, 1976），西德历史教学论几乎全面回避效率测定，而这些早期实证尝试自身也流于固定教法套路，未能建立可信的实证传统。
 >
 > - **2010 年代以降：以开放与反思偏见的姿态重返效率讨论**
 >

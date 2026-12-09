@@ -9,10 +9,10 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 8
-person_related_level: 0
-person_related_stars: "☆"
-person_related_color: "#e5e7eb"
+person_related_count: 57
+person_related_level: 5
+person_related_stars: "💎⭐⭐"
+person_related_color: "#ffedd5"
 born: "1927"
 died: "2020"
 lifespan: "1927–2020"
@@ -31,6 +31,60 @@ related_arguments:
   - "[[Argument_Kazamias_2009_HistoricalReflections]]"
   - "[[Argument_Mattheou_2009_ScientificParadigm]]"
   - "[[Argument_Cowen(Ed.)_2009_Springer]]"
+related_concepts:
+  - "[[Educational Meliorism]]"
+  - "[[Champ]]"
+  - "[[Study Abroad]]"
+  - "[[Paideia]]"
+  - "[[Whiggism]]"
+  - "[[National Character]]"
+  - "[[Working Hypothesis]]"
+  - "[[Positivism]]"
+  - "[[Epistemology]]"
+  - "[[Historical-Philosophical-Cultural Motif]]"
+  - "[[Paradigm]]"
+  - "[[Variable]]"
+  - "[[Protean Episteme]]"
+  - "[[Historical Amnesia]]"
+  - "[[Postpositivism]]"
+  - "[[Hypothesis]]"
+  - "[[Scientific Method]]"
+  - "[[Value Neutrality]]"
+  - "[[Geopolitics of Knowledge]]"
+  - "[[Pragmatic Paradigm]]"
+  - "[[Disciplinary Institutionalization]]"
+  - "[[Technical Rationality]]"
+  - "[[Construct]]"
+  - "[[Comparative History of Comparative Education]]"
+  - "[[Four Forms of Understanding of Comparative Education]]"
+  - "[[Geisteswissenschaften]]"
+related_theories:
+  - "[[Pluralism]]"
+  - "[[Structural Functionalism]]"
+  - "[[Postmodernism]]"
+related_methods:
+  - "[[Historical-Comparative Method]]"
+  - "[[Ideology Critique]]"
+  - "[[Problem Approach]]"
+related_persons:
+  - "[[James Madison]]"
+  - "[[Robert Cowen]]"
+  - "[[Robert Ulich]]"
+  - "[[Isaac Kandel]]"
+  - "[[Crane Brinton]]"
+  - "[[Roy Nash]]"
+  - "[[Michael Sadler]]"
+  - "[[Nicholas Hans]]"
+  - "[[Brian Holmes]]"
+  - "[[George Bereday]]"
+  - "[[Eleftherios Klerides]]"
+  - "[[Harold Noah]]"
+  - "[[Max Eckstein]]"
+  - "[[Val D. Rust]]"
+related_facts:
+  - "[[Comparative Education Society in Europe]]"
+  - "[[Comparative and International Education Society]]"
+  - "[[European Education]]"
 confidence: high
 status: completed
 created: '2026-06-06'
@@ -38,7 +92,7 @@ updated: 2026-12-09
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 希腊裔比较教育历史学家，威斯康星大学麦迪逊分校教授，[[Comparative Education Society in Europe|欧洲比较教育学会]]（Comparative Education Society in Europe, CESE）荣誉会员，古典希腊人文主义教育哲学代表学者。
+> - **身份位置** 希腊裔比较教育历史学家，威斯康星大学[[James Madison|麦迪逊]]分校教授，[[Comparative Education Society in Europe|欧洲比较教育学会]]（[[Comparative and International Education Society|Comparative Education Society]] in Europe, CESE）荣誉会员，古典希腊人文主义教育哲学代表学者。
 > - **核心角色** 坚守历史与人文主义取向，倡导渐进主义、现代主义、[[Educational Meliorism|改良主义]]与普罗米修斯式比较教育，是比较教育求同存异传统的核心代表学者。
 > - **代表贡献** 与[[Robert Cowen|罗伯特·考恩]]（Robert Cowen）联合主编《比较教育学国际手册》（*International Handbook of Comparative Education*, 2009）；在历史诠释学中确立“每一代人必须重写其历史”的治学原则；构建比较教育学科创建与再造板块的历史学基石。
 
@@ -57,7 +111,7 @@ updated: 2026-12-09
 > - **1960 年代–1970 年代** 长期任教于威斯康星大学麦迪逊分校，任比较教育学与教育政策教授，捍卫[[Historical-Comparative Method|历史比较法]]，抵制[[Positivism|实证主义]]技术官僚化。
 > - **2001** 获选为[[Comparative Education Society in Europe|欧洲比较教育学会]]（CESE）荣誉会员，表彰其在跨大西洋与跨欧洲比较教育学术共同体建设中的持久贡献。
 > - **2009** 与[[Robert Cowen|罗伯特·考恩]]共同主编《比较教育学国际手册》（*International Handbook of Comparative Education*），主持并撰写学科创建与再造板块的多篇关键篇章，确立“未来重塑过去”的比较史学[[Epistemology|认识论]]（[[Argument_Cowen_2009_HistoryCreation|Cowen, 2009a, pp. 7–10]]）。
-> - **2018** 在 CESE 塞浦路斯会议上，卡扎米亚斯的学术生涯成为大会特别讲座的主题，引发学界关于先知化人文主义与半个世纪学科体制成就之间的理论辨析；同年《欧洲教育》（*European Education*，第 50 卷第 2 期）出版纪念专刊（[[Argument_Cowen_2023_CE|Cowen, 2023, p. 327]]）。
+> - **2018** 在 CESE 塞浦路斯会议上，卡扎米亚斯的学术生涯成为大会特别讲座的主题，引发学界关于先知化人文主义与半个世纪学科体制成就之间的理论辨析；同年《[[European Education|欧洲教育]]》（*European Education*，第 50 卷第 2 期）出版纪念专刊（[[Argument_Cowen_2023_CE|Cowen, 2023, p. 327]]）。
 
 ---
 
@@ -78,10 +132,10 @@ updated: 2026-12-09
 ---
 
 > [!person-thesis] 主张一｜比较教育必须以广义人文科学观捍卫历史比较法的认识论合法性
-> 卡扎米亚斯指出，战后[[Postpositivism|实证主义]]者对历史比较教育“非科学”的指责，建立在对英语“科学”（science）一词的狭隘解释之上，仅指涉自然科学或经验实证社会科学；但在德语广义科学（*Wissenschaft*）与希腊语理知（*Episteme*）传统中，科学同样指涉对社会、文化和人类现象的系统化研究。他主张历史比较研究完全正当，其本体根基在于对人的整全教化（*[[Paideia]]*）与人（*Anthropos*）的终极关怀，同时他也检讨了早期历史学派混淆实然与应然的“[[Whiggism|辉格史观]]”以及将差异轻率归因于“[[National Character|国民性格]]”的循环论证（[[Argument_Kazamias_2009_ForgottenThemes|Kazamias, 2009b, pp. 54–56]]）。
+> 卡扎米亚斯指出，战[[Postpositivism|后实证主义]]者对历史比较教育“非科学”的指责，建立在对英语“科学”（science）一词的狭隘解释之上，仅指涉自然科学或经验实证社会科学；但在德语广义科学（*Wissenschaft*）与希腊语理知（*Episteme*）传统中，科学同样指涉对社会、文化和人类现象的系统化研究。他主张历史比较研究完全正当，其本体根基在于对人的整全教化（*[[Paideia]]*）与人（*Anthropos*）的终极关怀，同时他也检讨了早期历史学派混淆实然与应然的“[[Whiggism|辉格史观]]”以及将差异轻率归因于“[[National Character|国民性格]]”的循环论证（[[Argument_Kazamias_2009_ForgottenThemes|Kazamias, 2009b, pp. 54–56]]）。
 >
 > > [!thesis-quote] 《被遗忘的人，被遗忘的主题》（2009b）
-> > 实证主义者对历史比较教育“非科学”的批评，本身是建立在对英语“科学”（science）一词的狭隘解释之上，这种狭隘理解往往仅仅指涉自然科学或经验实证社会科学。然而，科学在其他语言中（如德语的 Wissenschaft 或希腊语的 Episteme）同样指涉对社会、文化和人类现象的系统化研究及其认识策略。若在广义人文科学的意义上理解，[[Michael Sadler|萨德勒]]、[[Isaac Kandel|坎德尔]]、汉斯与[[Robert Ulich|乌利希]]的历史比较研究完全有资格被称为科学研究（[[Argument_Kazamias_2009_ForgottenThemes|Kazamias, 2009b, p. 56]]）。
+> > 实证主义者对历史比较教育“非科学”的批评，本身是建立在对英语“科学”（science）一词的狭隘解释之上，这种狭隘理解往往仅仅指涉自然科学或经验实证社会科学。然而，科学在其他语言中（如德语的 Wissenschaft 或希腊语的 Episteme）同样指涉对社会、文化和人类现象的系统化研究及其认识策略。若在广义人文科学的意义上理解，[[Michael Sadler|萨德勒]]、[[Isaac Kandel|坎德尔]]、[[Nicholas Hans|汉斯]]与[[Robert Ulich|乌利希]]的历史比较研究完全有资格被称为科学研究（[[Argument_Kazamias_2009_ForgottenThemes|Kazamias, 2009b, p. 56]]）。
 > >
 > > *The criticism that historical comparative education was 'unscientific' was itself based on the restrictive interpretation of the English term 'science'... But the word 'science' might also refer, as indeed it does in other languages, to the 'human sciences' or to the systematic study of social, cultural and human phenomena... If 'science' is interpreted in the broader sense of episteme or Wissenschaft, then Sadler's, Kandel's, Hans' and Ulich's versions of historical comparative education could legitimately be called 'scientific'.*
 
@@ -93,8 +147,8 @@ updated: 2026-12-09
 > >
 > > *Historians could generalise from unique, spatially and temporally located events, and did so by establishing 'working hypotheses'... The comparative educator, like the comparative historian, could legitimately formulate limited working hypotheses from historical materials.*
 
-> [!person-thesis] 主张三｜比较教育在方法论上面临描述与规范、改良与批判、价值中立之间的三重价值抉择
-> 在梳理战后比较教育范式演进时，卡扎米亚斯指出[[Structural Functionalism|结构功能主义]]强调社会功能、共识与[[Value Neutrality|价值中立]]，而比较教育学科本身长期带有强烈的[[Educational Meliorism|改良主义]]传统，既致力于转变教育，也试图通过教育改造社会。由此，比较教育方法论始终围绕研究究竟应当偏向描述、解释还是规范处方，以及应当秉持改良主义、意识形态批判还是严格价值中立而展开持续论争（[[Argument_Rust_2009_Reflections|Rust et al., 2009, pp. 129, 134–135]]）。
+> [!person-thesis] 主张三｜比较教育在方法论上面临描述与规范、改良与批判、[[Value Neutrality|价值中立]]之间的三重价值抉择
+> 在梳理战后比较教育范式演进时，卡扎米亚斯指出[[Structural Functionalism|结构功能主义]]强调社会功能、共识与[[Value Neutrality|价值中立]]，而比较教育学科本身长期带有强烈的[[Educational Meliorism|改良主义]]传统，既致力于转变教育，也试图通过教育改造社会。由此，比较教育方法论始终围绕研究究竟应当偏向描述、解释还是规范处方，以及应当秉持改良主义、[[Ideology Critique|意识形态批判]]还是严格价值中立而展开持续论争（[[Argument_Rust_2009_Reflections|Rust et al., 2009, pp. 129, 134–135]]）。
 >
 > > [!thesis-quote] 卡扎米亚斯论三重方法论定位（Rust et al., 2009 征引）
 > > 比较教育方法论的核心议题在于探讨研究究竟应当具有何种程度的描述性、解释性或规范性，以及它应当秉持改良主义、意识形态立场还是严格的价值中立（[[Argument_Rust_2009_Reflections|Rust et al., 2009, p. 129]]，引 Kazamias, 1961）。

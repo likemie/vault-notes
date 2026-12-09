@@ -9,10 +9,10 @@ aliases:
 summary: "安德烈亚斯·卡扎米亚斯用希腊神话普罗透斯隐喻界定的比较教育学认识论特征，指学科在两百余年演进中因应不同时代的认识论、方法论与意识形态风尚而持续变换形态与论述代际"
 type: concept
 domain: "comparative-education"
-related_count: 59
-related_level: 5
-related_stars: "💎⭐⭐"
-related_color: "#fecdd3"
+related_count: 60
+related_level: 6
+related_stars: "💎💎"
+related_color: "#ddd6fe"
 tags:
   - subject/comparative-education
   - theme/epistemology
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Geisteswissenschaften]]"
   - "[[Variable]]"
   - "[[Positivism]]"
+  - "[[Student Attitude]]"
   - "[[Research Topic]]"
   - "[[Inquisitive Mode of Governance]]"
   - "[[Proto-Scientific Motif]]"
@@ -86,7 +87,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-01
-updated: 2026-12-01
+updated: 2026-12-09
 ---
 
 ---
@@ -116,7 +117,7 @@ updated: 2026-12-01
 > | **学科形态认知** | 流动的、多代际更迭的多学科[[Geisteswissenschaften\|人文科学]] | 单一、公理化、超越时空的统一经验社会科学 | 从前科学迷蒙走向现代高度成熟的单向线性阶梯 |
 > | **时代语境角色** | 决定性塑造者：方法论装束由时代思潮与政治需求编织 | 外部干扰项：必须通过严格[[Variable\|变量]]控制予以排除 | 过去落后阶段的背景板：越靠近当下越理性先进 |
 > | **方法论立场** | [[Paradigm\|范式]]多元共存与历史人文综合纲领 | 唯方法论主义（[[Positivism\|实证主义]]、假设检验与量化预测） | 将早期探索视为当代科学成果的不成熟雏形 |
-> | **历史传统态度** | 警惕学科“[[Historical Amnesia\|历史健忘症]]”，主张每一代人必须重写其历史 | 判定传统历史学派为主观、不科学且已随先驱入土 | 剪裁历史以证成当下特定制度或政策正统的合法性 |
+> | **历史传统[[Student Attitude\|态度]]** | 警惕学科“[[Historical Amnesia\|历史健忘症]]”，主张每一代人必须重写其历史 | 判定传统历史学派为主观、不科学且已随先驱入土 | 剪裁历史以证成当下特定制度或政策正统的合法性 |
 
 ---
 

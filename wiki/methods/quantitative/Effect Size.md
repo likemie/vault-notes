@@ -6,9 +6,9 @@ summary: "比较不同干预或变量影响强度的标准化统计指标，被�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 109
-method_related_level: 10
-method_related_stars: "💎💎💎⭐"
+method_related_count: 120
+method_related_level: 12
+method_related_stars: "💎💎💎💎"
 method_related_color: "#dcfce7"
 cssclasses:
   - method-manual
@@ -27,7 +27,6 @@ related_concepts:
   - "[[Construct Validity]]"
   - "[[Sampling Error]]"
   - "[[Causality]]"
-  - "[[Didaktik]]"
   - "[[Bildung]]"
   - "[[Category Mistake]]"
   - "[[Academic Achievement]]"
@@ -45,22 +44,26 @@ related_concepts:
   - "[[Reliability]]"
   - "[[Floor and Ceiling Effects]]"
   - "[[Effective Sample Size]]"
+  - "[[Rote Learning]]"
   - "[[Developer-Made Measures]]"
   - "[[Publication Bias]]"
   - "[[Public Value]]"
   - "[[Effective Factor Bundle]]"
-  - "[[Subject Didactics]]"
   - "[[External Validity]]"
   - "[[Achievement and Aptitude Tests]]"
   - "[[Evaluation Research]]"
   - "[[Professional Learning Community]]"
   - "[[Direct Instruction]]"
   - "[[Critique of Effect Size]]"
+  - "[[Selection Bias]]"
   - "[[Co-regulated Learning]]"
   - "[[Developer Effect]]"
   - "[[Implementation Fidelity]]"
   - "[[Teacher as Activator]]"
   - "[[Cooperative Learning]]"
+  - "[[Problem-Based Learning]]"
+  - "[[Bureaucracy]]"
+  - "[[Scaling Up]]"
 related_theories:
   - "[[Phenomenology]]"
   - "[[Cognitive Capitalism]]"
@@ -86,6 +89,7 @@ related_methods:
   - "[[Effect Size Conversion]]"
   - "[[Coding in Qualitative Research]]"
   - "[[Meta-regression]]"
+  - "[[Longitudinal Study]]"
 related_persons:
   - "[[Gene Glass]]"
   - "[[John Hattie]]"
@@ -93,6 +97,7 @@ related_persons:
   - "[[Ivan Snook]]"
   - "[[Ewald Terhart]]"
   - "[[Olaf Köller]]"
+  - "[[Nicholas Hans]]"
   - "[[Hilbert Meyer]]"
   - "[[Adrian Simpson]]"
 related_facts:
@@ -122,6 +127,7 @@ related_arguments:
   - "[[Argument_Golovchin_2019_ESC]]"
   - "[[Argument_Kraft_2023_ER]]"
   - "[[Argument_Wecker_2016_ZfE]]"
+  - "[[Argument_Slavin_2002_ER]]"
   - "[[Argument_Kremers_2014_CooperativeLearning]]"
   - "[[Argument_Pant_2014_VisibleEvidence]]"
   - "[[Argument_Johnson_2023_CritEduc]]"
@@ -131,6 +137,11 @@ related_arguments:
   - "[[Argument_Rolff_2014_SchoolStructure]]"
   - "[[Argument_Reiss_Bernhard_2014_MathematicsEducation]]"
   - "[[Argument_Cowen_2015_CHESS]]"
+  - "[[Argument_Cowen_2019_ERE]]"
+  - "[[Argument_Wiliam_2019_ERE]]"
+  - "[[Argument_Hattie_Hamilton_2018_Corwin]]"
+  - "[[Argument_Hattie_Hamilton_2020_AsGoodAsGold]]"
+  - "[[Argument_Higgins_2016_IJRME]]"
 related_instruments:
   - "[[EEF Padlock Security Rating]]"
   - "[[Assessment Tools for Teaching and Learning]]"
@@ -162,7 +173,7 @@ updated: 2026-12-09
 > - **知识观** 将经验证据视为可跨情境、跨测验量表相对度量的标准化数量关系；通过消除原始测量单位，追求实证干预效果在宏观层面的聚合与横向对比。
 > - **研究者角色** [[Quantitative Research|量化研究]]者在测验工具选取（研究者自编 vs 独立标准化统考）、对照条件设定（常规教学 vs 积极替代方案）、[[Covariate Adjustment|协变量调整]]以及设计类型抉择中具有高度裁量权，这些方法学判断直接塑造了效应量大小（[[Argument_Wolf_2020_JREE|Wolf et al., 2020]]; [[Argument_Kalmendal_2025_PsyArXiv|Kalmendal et al., 2025]]）。
 > - **有效性标准** [[Internal Validity|内部效度]]（组间初始[[Baseline Standardized Mean Difference|基线等效性]]）、[[Construct Validity|构念效度]]（测验工具与教学干预的对齐程度，防范自编测验虚增）、统计结论效度（避免除数混淆与[[Sampling Error|抽样误差]]造成的假性显著）。
-> - **不声称回答的问题** ① 效应量不等于[[Causality|因果关系]]，其因果推断效力完全受制于产生它的前置研究设计（实验、准实验或非实验；[[Argument_Allerup_2015_Paideia|Allerup, 2015]]）；② 效应量反映的是试验清晰度与信噪比，不直接等同于教育实质有效性（[[Argument_Simpson_2017_JEdPolicy|Simpson, 2017]], [[Argument_Simpson_2019_ERE|Simpson, 2019]]）；③ 元分析平均效应量只反映既成教学现状（Ist-Stand），不能测量某项教学措施自身蕴含而尚未发挥的[[Didaktik|教学论]]潜能（[[Argument_Meyer_2014_InterpretingData|Meyer, 2014, pp. 123–124]]）；④ 效应量无法衡量学生在存在性时间中的长周期质性教化（[[Bildung]]）与终身能力转变，脱离具体情境的即时效应量快照容易导致将认识论指标混淆为存在论实体的[[Category Mistake|范畴错误]]（[[Argument_Larsen_2019_EducSci|Larsen, 2019, pp. 1–3, 10]]）。
+> - **不声称回答的问题** ① 效应量不等于[[Causality|因果关系]]，其因果推断效力完全受制于产生它的前置研究设计（实验、准实验或非实验；[[Argument_Allerup_2015_Paideia|Allerup, 2015]]）；② 效应量反映的是试验清晰度与信噪比，不直接等同于教育实质有效性（[[Argument_Simpson_2017_JEdPolicy|Simpson, 2017]], [[Argument_Simpson_2019_ERE|Simpson, 2019]]）；③ 元分析平均效应量只反映既成教学现状（Ist-Stand），不能测量某项教学措施自身蕴含而尚未发挥的教学论潜能（[[Argument_Meyer_2014_InterpretingData|Meyer, 2014, pp. 123–124]]）；④ 效应量无法衡量学生在存在性时间中的长周期质性教化（[[Bildung]]）与终身能力转变，脱离具体情境的即时效应量快照容易导致将认识论指标混淆为存在论实体的[[Category Mistake|范畴错误]]（[[Argument_Larsen_2019_EducSci|Larsen, 2019, pp. 1–3, 10]]）。
 
 > [!method-stack] 方法层级
 > - **研究设计** [[Randomised Controlled Trials|随机对照试验]]（RCT）、[[Quasi-Experimental Designs|准实验设计]]（QED）、前[[Pre-test and Post-test|后测]]实验、[[Correlational Research|相关性研究]]。
@@ -178,8 +189,8 @@ updated: 2026-12-09
 > - **2009** — [[Ivan Snook|斯努克]]等学者展开批判，援引低剂量阿司匹林试验（$d = 0.07$ 每千人净拯救 34 条生命）反证 $d = 0.40$ 截断值的武断性，揭示单一平均值掩盖微观亚组[[Heterogeneity|异质性]]（[[Homework|家庭作业]]小学 0.15 vs 高中 0.64）与小班化非线性突破门槛（STAR 试验 $d = 0.62–0.66$；[[Argument_Snook_2009_NZJES|Snook et al., 2009]]）。
 > - **2014** — [[Ewald Terhart|特哈特]]（[[Argument_Terhart_2014_HolyGrail|Terhart, 2014, pp. 12–13]]）厘清[[Statistical Significance|统计显著性]]（偶然性检验）与效应量 $d$（标准差差距度量）的实践分野，借助科恩身高类比（$d = 1.0$ 相当于 160 cm 与 183 cm 的差距，将受试者均值位移至未受训者的第 84 百分位数）直观阐释正态分布位移，并指出在 95% 教育因素均呈正向效应的前提下，$d = 0.40$ 仅代表常规教学的自然基准而非终极法则。
 > - **2014** — [[Olaf Köller|奥拉夫·科勒]]（[[Argument_Koller_2014_WhatWorks|Köller, 2014, pp. 25, 28, 35]]）基于德语区[[Cohort Study|追踪研究]]指出，效应量解释必须参照初中常态学年成长基准（$d = 0.30 \sim 0.50$）；二阶综合中[[Class Size|班级规模]]等宏观结构干预效应（$d = 0.10 \sim 0.20$）远低于常态成长，而深层形成性反馈（$d = 0.73$）展现显著加速效应。
-> - **2014** — 汉斯·布吕格尔曼（[[Argument_Brugelmann_2014_LocalPractice|Brügelmann, 2014, pp. 42, 44–45]]）审读哈蒂[[Meta-meta-analysis|二阶元分析]]时揭示，教学干预内部的效应方差离散度（Streuung）远超干预之间的均值差异；并指出指标谱系内部将开放教学列为平庸举措（$d = 0.01$）却将同属学生自主调节情境的非指导性教学列为高效因素（$d = 0.54$），暴露出评价标准自相矛盾。
-> - **2014** — [[Hilbert Meyer|希尔伯特·迈耶]]（[[Argument_Meyer_2014_InterpretingData|Meyer, 2014, pp. 119–120, 123–124, 131]]）提出“现状（Ist-Stand）不等于潜能（Potenzial）”的效应量解读准则，指出低效应量常源于配套条件与[[Scaffolding|学习脚手架]]未落实，不能从现行统计表现反向否定教学措施的潜在价值；并区分政策统筹与一线教师检验假说的双重读法。
+> - **2014** — [[Nicholas Hans|汉斯]]·布吕格尔曼（[[Argument_Brugelmann_2014_LocalPractice|Brügelmann, 2014, pp. 42, 44–45]]）审读哈蒂[[Meta-meta-analysis|二阶元分析]]时揭示，教学干预内部的效应方差离散度（Streuung）远超干预之间的均值差异；并指出指标谱系内部将开放教学列为平庸举措（$d = 0.01$）却将同属学生自主调节情境的非指导性教学列为高效因素（$d = 0.54$），暴露出评价标准自相矛盾。
+> - **2014** — [[Hilbert Meyer|希尔伯特·迈耶]]（[[Argument_Meyer_2014_InterpretingData|Meyer, 2014, pp. 119–120, 123–124, 131]]）提出“现状（Ist-Stand）不等于潜能（Potenzial）”的效应量解读准则，指出低效应量常源于配套条件与学习[[Scaffolding|脚手架]]未落实，不能从现行统计表现反向否定教学措施的潜在价值；并区分政策统筹与一线教师检验假说的双重读法。
 > - **2014–2019** — [[EEF Teaching and Learning Toolkit]] 创立“额外学习月数”转换，英国 [[Education Endowment Foundation|EEF]] 确立效应量与[[EEF Padlock Security Rating|挂锁安全评级]]双轨呈现机制（[[Argument_Edovald_Nevill_2021_ECNUROE|Edovald & Nevill, 2021]]）；[[Adrian Simpson]]（2017, 2019）提出匈牙利单词思想实验，论证效应量测量的是试验灵敏度而非教学有效性；戈洛夫钦（[[Argument_Golovchin_2019_ESC|Golovchin, 2019]]）检验《可见学习》133 项效应量数据集，证实全库变差系数超标（$V_\sigma = 56.87\% > 33\%$），击穿统计同质性前提。
 > - **2019** — 丹麦学者拉森（[[Argument_Larsen_2019_EducSci|Larsen, 2019]]）立足德意志教化传统与身体[[Phenomenology|现象学]]，深入解构可见学习[[Paradigm|范式]]将学习降维为即时效应量可见快照的[[Positivism|实证主义]]迷思，揭示其混淆认识论与存在论的范畴错误。
 > - **2023** — Kraft 建立基于 3,426 个教育 RCT 效应量的实证分布（中位数 0.10，36% 的效应量 $< 0.05$），提倡以因果评估经验基准与失败频率取代 Cohen 抽象法则（[[Argument_Kraft_2023_ER|Kraft, 2023]]）。
@@ -252,7 +263,7 @@ updated: 2026-12-09
 > [!method-fit] 适用判断
 > - **适合使用** 评估因果实验干预对[[Academic Achievement|学业成就]]的相对改善幅度、为一阶[[Meta-analysis|元分析]]提供加权合并的标准化输入单元、在大规模 [[Randomised Controlled Trials|RCT]] 评估中对比不同干预方案的投入产出效能（[[Argument_Kraft_2023_ER|Kraft, 2023]]）。
 > - **谨慎使用** 跨不同研究设计（组间试验 vs 重复测量前[[Pre-test and Post-test|后测]]）的简单混装合并、使用开发者自编敏感测验的研究，以及未经[[Baseline Standardized Mean Difference|基线等效性]]校正的准实验数据（Slavin & Smith, 2009; [[Argument_Wolf_2020_JREE|Wolf et al., 2020]]）。
-> - **不适合使用** 无法量化的质性教育教化（[[Bildung]]）过程、长周期存在性生命体验转变（[[Argument_Larsen_2019_EducSci|Larsen, 2019]]）；不适合脱离[[Sample Size Determination|样本量]]、干预成本与实施环境孤立进行行政化“绩效排行榜”[[Coding in Qualitative Research|贴标签]]，或充当一线教师死记硬背的课堂操作教条（[[Argument_Meyer_2014_InterpretingData|Meyer, 2014, pp. 119–120, 131]]）。
+> - **不适合使用** 无法量化的质性教育教化（[[Bildung]]）过程、长周期存在性生命体验转变（[[Argument_Larsen_2019_EducSci|Larsen, 2019]]）；不适合脱离[[Sample Size Determination|样本量]]、干预成本与实施环境孤立进行行政化“绩效排行榜”[[Coding in Qualitative Research|贴标签]]，或充当一线教师[[Rote Learning|死记硬背]]的课堂操作教条（[[Argument_Meyer_2014_InterpretingData|Meyer, 2014, pp. 119–120, 131]]）。
 
 ---
 
@@ -269,7 +280,7 @@ updated: 2026-12-09
 >   4. **双变量压缩与排除多层原始研究** 潘特（[[Argument_Pant_2014_VisibleEvidence|Pant, 2014, pp. 138–139]]）指出，效应量 $d$ 只能刻画单一自变量对单一因变量的双变量关联，导致许多采用多层纵向复杂建模的高水平研究因未报告双变量统计量而被元分析排除，如家庭作业领域在控制瑞士学校轨道与先前成绩后即发生效应消失与因果反转（Cooper et al., 2006 对比 Trautwein et al., 2009）。
 > - **误用风险与[[Category Mistake|范畴错误]]批判** 
 >   1. **[[Epistemology|认识论]]与存在论范畴错误** 将学习简化为可见的即时效应量快照，混淆了短期测验表现与长周期终身心智成长，演化为[[Cognitive Capitalism|认知资本主义]]对教师与学生的数字规训（[[Argument_Larsen_2019_EducSci|Larsen, 2019, pp. 1–4, 10]]；[[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023]]）。
->   2. **现状均值误读与处方化移植** 将高聚合效应量均值直接等同于既定教学发展潜能，或在缺乏本土检验与[[Subject Didactics|学科教学法]]转译的情况下当作直接操作配方照搬（[[Argument_Meyer_2014_InterpretingData|Meyer, 2014, pp. 119–120, 123–124, 131]]）。
+>   2. **现状均值误读与处方化移植** 将高聚合效应量均值直接等同于既定教学发展潜能，或在缺乏本土检验与学科教学法转译的情况下当作直接操作配方照搬（[[Argument_Meyer_2014_InterpretingData|Meyer, 2014, pp. 119–120, 123–124, 131]]）。
 > - **补救方式** 采用[[EEF Padlock Security Rating|挂锁安全评级]]与效应量双轨呈现（[[Education Endowment Foundation|EEF]]）；采用因果 [[Randomised Controlled Trials|RCT]] 经验分布与失败频率作为政策解释基准（[[Argument_Kraft_2023_ER|Kraft, 2023]]）；选用高[[External Validity|外部效度]]、对接国家统考的标准化测验（[[Argument_Edovald_Nevill_2021_ECNUROE|Edovald & Nevill, 2021]]）；严格执行[[Baseline Standardized Mean Difference|基线等效性]]筛查（$|d_{\text{baseline}}| \le 0.25$）；在课堂层面向行动—反思螺旋导入宏观均值作为待检验的工作假设（[[Argument_Meyer_2014_InterpretingData|Meyer, 2014, pp. 120, 131]]）。
 
 > [!ref-table]- 参照基准与阈值
@@ -304,7 +315,7 @@ updated: 2026-12-09
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Slavin_2002_ER|Slavin (2002)]] — 引述跨领域对比综述指出匹配实验报告的效应量通常大于随机实验（效应方向大多一致），论证随机实验控制选择偏差的必要性（p. 17）。
+> - [[Argument_Slavin_2002_ER|Slavin (2002)]] — 引述跨领域对比综述指出匹配实验报告的效应量通常大于随机实验（效应方向大多一致），论证随机实验控制[[Selection Bias|选择偏差]]的必要性（p. 17）。
 > - [[Argument_Terhart_2014_HolyGrail|Terhart (2014)]] — 厘清统计显著性与效应量 $d$ 的度量分野，借助科恩身高类比阐释正态分布位移，并指出 95% 教育因素呈正向效应的前提下 $d = 0.40$ 仅代表常规教学的自然基准（pp. 12–13）。
 > - [[Argument_Koller_2014_WhatWorks|Köller (2014)]] — 结合德语区实证教育研究审视二阶元分析效应量分布，确立初中全学年常态成长基准（$d = 0.30 \sim 0.50$），并据此对比表层结构与深层互动变量的实质促学效能（pp. 25, 28, 35）。
 > - [[Argument_Meyer_2014_InterpretingData|Meyer (2014)]] — 界定效应量为特定历史条件下的现状均值（Ist-Stand），用以提示潜在问题域并服务课堂行动—反思螺旋中的假设检验（pp. 119–120, 123–124, 131）。
@@ -324,11 +335,11 @@ updated: 2026-12-09
 > - [[Argument_Brugelmann_2014_LocalPractice|Brügelmann (2014)]] — 揭示干预内部高方差离散度远超干预间均值差异，指出哈蒂对开放教学（$d = 0.01$）与非指导性教学（$d = 0.54$）的数据评价自相矛盾（pp. 42, 44–45）。
 > - [[Argument_Rolff_2014_SchoolStructure|Rolff (2014)]] — 剖析孤立变量效应量（如能力分流 $d = 0.11$、班级规模 $d = 0.21$）在制度语境、教育公平后果、学段阈值与学校系统协同效应上的解释盲区（pp. 68–76）。
 > - [[Argument_Kremers_2014_CooperativeLearning|Kremers (2014)]] — 解析[[Cooperative Learning|合作学习]]效应量（$d = 0.41\text{–}0.59$）在成就测度窄化下的解释局限，并论证单一因子效应量不可简单算术相加，须置于非加性“强效因子束”交互机制中理解（pp. 78–79, 82–84）。
-> - [[Argument_Reiss_Bernhard_2014_MathematicsEducation|Reiss and Bernhard (2014)]] — 剖析算术平均汇总正负效应量如何掩盖问题本位学习在深层理解与浅层概念上的结果分化（pp. 90, 95–96）。
-> - [[Argument_Pant_2014_VisibleEvidence|Pant (2014)]] — 剖析双变量效应量 $d$ 排斥多层纵向研究的简化代价（Cooper et al., 2006 对比 Trautwein et al., 2009），并以直接教学加权重算（$0.59 \to 0.39$）揭示未加权均值敏感性（pp. 137–139, 143–144）。
+> - [[Argument_Reiss_Bernhard_2014_MathematicsEducation|Reiss and Bernhard (2014)]] — 剖析算术平均汇总正负效应量如何掩盖[[Problem-Based Learning|问题本位学习]]在深层理解与浅层概念上的结果分化（pp. 90, 95–96）。
+> - [[Argument_Pant_2014_VisibleEvidence|Pant (2014)]] — 剖析双变量效应量 $d$ 排斥多层[[Longitudinal Study|纵向研究]]的简化代价（Cooper et al., 2006 对比 Trautwein et al., 2009），并以直接教学加权重算（$0.59 \to 0.39$）揭示未加权均值敏感性（pp. 137–139, 143–144）。
 > - [[Argument_Cowen_2015_CHESS|Cowen et al. (2015)]] — 从因果外推视角指出平均效应量掩盖亚群体正负分化，并批评 EEF 工具包仅以平均进步月数呈现效应而缺失研究间离散度指标（pp. 5–6, 15–16）。
-> - [[Argument_Cowen_2019_ERE|Cowen (2019)]] — 从官僚制政治经济学视角阐明单一效应量呈现虽能为高层决策者提供表面透明的问责依据，却制造虚假精确感并抽空教师所需的因果机制背景。
+> - [[Argument_Cowen_2019_ERE|Cowen (2019)]] — 从[[Bureaucracy|官僚制]]政治经济学视角阐明单一效应量呈现虽能为高层决策者提供表面透明的问责依据，却制造虚假精确感并抽空教师所需的因果机制背景。
 > - [[Argument_Wiliam_2019_ERE|Wiliam (2019)]] — 指出 Hattie (2009) $d=0.40$ 门槛混淆毛效应与净效应，并以 READY4K! 证明低成本小效应同样具备政策价值。
 > - [[Argument_Hattie_Hamilton_2018_Corwin|Hattie and Hamilton (2018)]] — 将科恩 $d$ 值界定为跨测验工具的通用翻译器，指出单组前后测与实验—对照两种计算口径的解释差异及原始测验信度约束（pp. 43–45）。
 > - [[Argument_Hattie_Hamilton_2020_AsGoodAsGold|Hattie and Hamilton (2020a)]] — 在评估教育干预时以 $d > 0.40$ 作为过滤发表偏倚低值假阳性的门槛，同时指出单一均值会掩盖效应离散度与“何地、何时、如何起效”的调节线索（p. 18）。
-> - [[Argument_Higgins_2016_IJRME|Higgins and Katsipataki (2016)]] — 阐释效应量保守折算为额外学习月数的转译逻辑，并剖析年龄衰减、测验敏感度、设计聚类与规模化缩水四类效应量失真来源（pp. 245–248）。
+> - [[Argument_Higgins_2016_IJRME|Higgins and Katsipataki (2016)]] — 阐释效应量保守折算为额外学习月数的转译逻辑，并剖析年龄衰减、测验敏感度、设计聚类与[[Scaling Up|规模化]]缩水四类效应量失真来源（pp. 245–248）。

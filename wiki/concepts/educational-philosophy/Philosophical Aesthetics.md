@@ -7,9 +7,9 @@ aliases:
 summary: "以感性认识、美与艺术的本体论、认识论及实践功能为研究对象的独立哲学分支，18世纪中期由鲍姆加登在德国首次命名并开创体系。"
 type: concept
 domain: "educational-philosophy"
-related_count: 89
-related_level: 8
-related_stars: "💎💎⭐⭐"
+related_count: 95
+related_level: 9
+related_stars: "💎💎💎"
 related_color: "#ddd6fe"
 tags:
   - field/philosophy
@@ -21,7 +21,9 @@ related_concepts:
   - "[[Epistemic Value]]"
   - "[[Sensual Cognition]]"
   - "[[Aesthetic Autonomy]]"
-  - "[[Philosophical Poetics]]"
+  - "[[Epistemology]]"
+  - "[[Analogon Rationis]]"
+  - "[[Regelpoetik]]"
   - "[[Independent Knowing]]"
   - "[[Mimesis]]"
   - "[[Document]]"
@@ -37,6 +39,7 @@ related_concepts:
   - "[[Principle of Sufficient Reason]]"
   - "[[Aestheticism]]"
   - "[[Aestheticization of Philosophy]]"
+  - "[[Student Attitude]]"
   - "[[Apollonian and Dionysian]]"
   - "[[Positivism]]"
   - "[[Natural Beauty]]"
@@ -53,10 +56,10 @@ related_concepts:
   - "[[Aesthetic Nondifferentiation]]"
   - "[[The Nonidentical]]"
   - "[[Instrumental Rationality]]"
-  - "[[Epistemology]]"
   - "[[Voluntarism]]"
   - "[[Perspectivism]]"
   - "[[The Sublime]]"
+  - "[[Phronesis]]"
   - "[[Play Drive]]"
   - "[[Principium Individuationis]]"
   - "[[Judgment of Taste]]"
@@ -66,6 +69,7 @@ related_persons:
   - "[[Alexander Gottlieb Baumgarten]]"
   - "[[Moses Mendelssohn]]"
   - "[[Gottfried Wilhelm Leibniz]]"
+  - "[[Christian Wolff]]"
   - "[[Immanuel Kant]]"
   - "[[Plato]]"
   - "[[Martin Heidegger]]"
@@ -82,6 +86,8 @@ related_persons:
   - "[[Hans-Georg Gadamer]]"
   - "[[Friedrich Wilhelm Joseph Schelling]]"
   - "[[Friedrich Schlegel]]"
+  - "[[Georg Friedrich Meier]]"
+  - "[[Johann Gottfried von Herder]]"
   - "[[Gotthold Ephraim Lessing]]"
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch01]]"
@@ -113,7 +119,7 @@ related_facts:
 confidence: high
 status: active
 created: "2026-11-14"
-updated: "2026-11-22"
+updated: 2026-12-09
 ---
 
 ---
@@ -127,14 +133,14 @@ updated: "2026-11-22"
 > - **边界** 18 世纪德国理性主义美学尚未彻底确立艺术自主性，且早期定义深受修辞学生产阶段（构思、布局、措辞）和理性主义形而上学的双重制约。
 
 > [!citation-card|notitle] 鲍姆加登论美学的学科界定
-> 美学（自由艺术之理论、低级认识论、优美思维之艺术、理性类似物之艺术）乃是感性认知之科学。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, p. 7)]]
+> 美学（自由艺术之理论、低级[[Epistemology|认识论]]、优美思维之艺术、[[Analogon Rationis|理性类似物]]之艺术）乃是感性认知之科学。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, p. 7)]]
 >
 > *Aesthetics (as the theory of the liberal arts, as inferior cognition, as the art of beautiful thinking and as the art of thinking analogous to reason) is the science of sensual cognition.*
 
 > [!boundary]- 概念边界
 > - 不等于 艺术批评（Art Criticism）— 艺术批评侧重对具体作品的价值判断与文本细读，哲学美学侧重对美、艺术与感性认识的本体论地位与认识论合法性展开先验探究。
 > - 不等于 实验心理美学（Empirical Aesthetics）— 实验心理学运用生理与量化测量分析审美快感与反应，哲学美学聚焦审美经验的意义建构、真理承诺与伦理维度。
-> - 不等于 传统规则[[Philosophical Poetics|诗学]]（Regelpoetik）— 规则诗学提供规范性的创作技法指南，哲学美学将感性提升为与理性并立的[[Independent Knowing|独立认知]]方式。
+> - 不等于 传统[[Regelpoetik|规则诗学]]（Regelpoetik）— 规则诗学提供规范性的创作技法指南，哲学美学将感性提升为与理性并立的[[Independent Knowing|独立认知]]方式。
 
 ---
 
@@ -169,14 +175,14 @@ updated: "2026-11-22"
 ---
 
 > [!concept-proposition] 命题一｜德国哲学美学起源于对感性认识的辩护，并在发展中突破了理性主义母体
-> **从理性附庸到独立批判** 早期德国美学意在以感性认识补全[[Gottfried Wilhelm Leibniz|莱布尼茨]]与沃尔夫的理性主义体系，但赋予感性以独立真理后反而动摇了抽象理性的独尊地位。
+> **从理性附庸到独立批判** 早期德国美学意在以感性认识补全[[Gottfried Wilhelm Leibniz|莱布尼茨]]与[[Christian Wolff|沃尔夫]]的理性主义体系，但赋予感性以独立真理后反而动摇了抽象理性的独尊地位。
 
 > [!claim] Hammermeister, K.
 > **感性辩护的自我超越** 鲍姆加登创立美学的初衷在于巩固传统理性主义形而上学，主张感性认识是通向理性认识的必经桥梁；然而一旦确立了感性真理的独立性，艺术真理便不再甘于充当逻辑真理的婢女，最终使美学脱离理性主义母体而成为批判抽象理性的独立学科。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, pp. 3–4, 13)]]
 
 ---
 
-> [!concept-proposition] 命题二｜18世纪德国美学经历了从规则[[Philosophical Poetics|诗学]]向情感心理美学的重心转移
+> [!concept-proposition] 命题二｜18世纪德国美学经历了从规则诗学向情感心理美学的重心转移
 > **从客观规则转向主体感受** 早期德国美学先后由认识论与情感心理学两种取向推进，推动审美评价标准从遵循客观创作规则转向考察主体感受与心理官能，但仍处于[[Immanuel Kant|康德]]之前的前[[Paradigm|范式]]阶段。
 
 > [!claim] Hammermeister, K.
@@ -212,7 +218,7 @@ updated: "2026-11-22"
 > **存在主义与生命哲学的双向拆解** 克尔凯郭尔与尼采均试图越过德国唯心论体系，将美学重新建立在感性知觉（*aisthesis*）或身体生理学之上，却分别走向把审美降格为初级生存阶段与把美学扩张为取代形而上学的第一哲学。
 
 > [!claim] Hammermeister, K.
-> **回溯前唯心论的理论代价与“恐怖美学”** [[Søren Kierkegaard|索伦·克尔凯郭尔]]（Søren Kierkegaard）将审美拆分为超历史古典艺术与受瞬间心境支配的感官生活态度，虽揭示了自我创造摧毁悲剧共同体根基的困境，却因将感性窄化为情欲而丧失感性认知功能，在论证深度上不及[[Friedrich Schiller|席勒]]。[[Friedrich Nietzsche|弗里德里希·尼采]]（Friedrich Nietzsche）历经《悲剧的诞生》[[Apollonian and Dionysian|日神与酒神]]美学及[[Positivism|实证主义]]插曲后，在 1880 年代借古希腊广义制作（*techne*）概念把美学还原为应用生理学并推向全部哲学根基，却因排斥[[Natural Beauty|自然美]]与理性尺度而滑向拒绝承认他者视角的“恐怖美学”，直接激起新康德主义与[[Georg Lukács|格奥尔格·卢卡奇]]（Georg Lukács）的双重反弹。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, pp. 128–150)]]
+> **回溯前唯心论的理论代价与“恐怖美学”** [[Søren Kierkegaard|索伦·克尔凯郭尔]]（Søren Kierkegaard）将审美拆分为超历史古典艺术与受瞬间心境支配的感官生活[[Student Attitude|态度]]，虽揭示了自我创造摧毁悲剧共同体根基的困境，却因将感性窄化为情欲而丧失感性认知功能，在论证深度上不及[[Friedrich Schiller|席勒]]。[[Friedrich Nietzsche|弗里德里希·尼采]]（Friedrich Nietzsche）历经《悲剧的诞生》[[Apollonian and Dionysian|日神与酒神]]美学及[[Positivism|实证主义]]插曲后，在 1880 年代借古希腊广义制作（*techne*）概念把美学还原为应用生理学并推向全部哲学根基，却因排斥[[Natural Beauty|自然美]]与理性尺度而滑向拒绝承认他者视角的“恐怖美学”，直接激起新康德主义与[[Georg Lukács|格奥尔格·卢卡奇]]（Georg Lukács）的双重反弹。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, pp. 128–150)]]
 
 ---
 
@@ -257,9 +263,9 @@ updated: "2026-11-22"
 
 > [!dev-timeline] 概念演变
 > - **1735 — 学科命名** 鲍姆加登在《关于诗的若干哲学沉思》中首次提出“美学（aesthetics）”作为独立哲学学科的名称，意指感性知觉理论。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, p. 4)]]
-> - **1750–1758 — 体系创立** 鲍姆加登出版《美学》，将其界定为感性认识科学和自由艺术理论；其学生迈尔于 1748 年率先以德文出版讲义使之广为传播。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, pp. 6–7)]]
+> - **1750–1758 — 体系创立** 鲍姆加登出版《美学》，将其界定为感性认识科学和自由艺术理论；其学生[[Georg Friedrich Meier|迈尔]]于 1748 年率先以德文出版讲义使之广为传播。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, pp. 6–7)]]
 > - **1755–1761 — 情感与心理转向** 门德尔松发表《论情感的书信》与《狂想曲》，将美学从认识论转向主体愉悦、[[The Sublime|崇高]]与审美教育。[[Argument_Hammermeister_2002_Cambridge_Ch01|(Hammermeister, 2002, pp. 14–19)]]
-> - **1781–1790 — 语义定型与独立学科确立** [[Immanuel Kant|康德]]在《纯粹理性批判》（1781）“先验感性论”中沿用感性经验先验条件之旧义，而在 1790 年《判断力批判》中正式将其转为关于鉴赏、美与艺术的哲学（同时区分哲学的“批判”即可能性条件探究与约翰·戈特弗里德·赫尔德（Johann Gottfried Herder）、[[Gotthold Ephraim Lessing|莱辛]]的艺术批评），借由论证美独立于理论与道德两方面的概念知识，首次将哲学美学确立为一门独立学科，开启以形式主义、主观化及脱离认知与道德为特征的首个强美学范式；奥多·马夸德（Odo Marquard）将 18 世纪哲学美学的兴起解释为科学理性无法把握现实总体（物自体不可知）与实践理性脱离善的具体存在之双重挫折下的居间调停。[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, pp. 23–24, 39–41, 219 n.2)]]
+> - **1781–1790 — 语义定型与独立学科确立** [[Immanuel Kant|康德]]在《纯粹理性批判》（1781）“先验感性论”中沿用感性经验先验条件之旧义，而在 1790 年《判断力批判》中正式将其转为关于鉴赏、美与艺术的哲学（同时区分哲学的“批判”即可能性条件探究与[[Johann Gottfried von Herder|约翰·戈特弗里德·赫尔德]]（Johann Gottfried Herder）、[[Gotthold Ephraim Lessing|莱辛]]的艺术批评），借由论证美独立于理论与道德两方面的概念知识，首次将哲学美学确立为一门独立学科，开启以形式主义、主观化及脱离认知与道德为特征的首个强美学范式；奥多·马夸德（Odo Marquard）将 18 世纪哲学美学的兴起解释为科学理性无法把握现实总体（物自体不可知）与[[Phronesis|实践理性]]脱离善的具体存在之双重挫折下的居间调停。[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, pp. 23–24, 39–41, 219 n.2)]]
 > - **1795 — 历史化与人类学转向** [[Friedrich Schiller|席勒]]在《[[Aesthetic Education|审美教育]]书简》中批判康德美学的主观与非历史局限，引入历史维度、[[Schiller's Theory of Drives|冲动学说]]与[[Play Drive|游戏冲动]]，将美学重塑为应对现代性分裂与通向道德共同体的中介桥梁，开启从先验唯心论向[[Georg Wilhelm Friedrich Hegel|黑格尔]]客观唯心论的过渡。[[Argument_Hammermeister_2002_Cambridge_Ch03|(Hammermeister, 2002, pp. 42–44, 51–54)]]
 > - **1800–1807 — 浪漫派美学与认识论中心主义** 谢林在《先验唯心论体系》（1800）中以[[Aesthetic Intuition|审美直观]]确立艺术高于概念哲学的地位，随后在《艺术哲学》（1802–1805）转向新柏拉图主义理念[[Mimesis|模仿]]并交由哲学阐释；浪漫派将艺术认识论功能绝对化的范式深远启发了海德格尔与阿多诺，并引发黑格尔对哲学地位的反转。[[Argument_Hammermeister_2002_Cambridge_Ch04|(Hammermeister, 2002, pp. 62–66, 74–86)]]
 > - **1817–1835 — 绝对精神体系与历史化转向** [[Georg Wilhelm Friedrich Hegel|黑格尔]]在《哲学全书纲要》与《美学讲演录》中将美界定为理念的感性显现，把艺术安置在[[Absolute Spirit|绝对精神]]的初级环节，反转浪漫派“艺术高于哲学”的秩序，并以历史三阶段与媒介谱系开启现代艺术史学科。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, pp. 87–95, 97–103)]]

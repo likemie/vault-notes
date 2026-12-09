@@ -7,7 +7,7 @@ aliases:
 summary: "学生对特定学科、学习方法或教育环境的持久性认知评价与情感倾向，构成学习成果的关键非认知维度。问题本位学习通过主动探索能有效培育积极态度；而循证量化评价若过度偏执于标准化纸笔测验，极易在指标体系中放逐态度维度的育人价值。"
 type: concept
 domain: "educational-psychology"
-related_count: 31
+related_count: 32
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -47,6 +47,7 @@ related_methods:
   - "[[Effect Size]]"
 related_instruments: []
 related_persons:
+  - "[[Nicholas Hans]]"
   - "[[John Hattie]]"
 related_facts:
   - "[[Complex Instruction Programme]]"
@@ -56,7 +57,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-08-24
-updated: 2026-12-05
+updated: 2026-12-09
 ---
 
 ---
@@ -122,7 +123,7 @@ updated: 2026-12-05
 > **实证综合评价的指标窄化批判** 揭示仅依赖纸笔测验分数的大规模元分析在评估教学效能时的盲区，重申情感与态度指标的方法论地位。
 
 > [!claim] Brügelmann, H.
-> **大样本元分析中的成就测度窄化与态度盲区** 汉斯·布吕格尔曼指出，流行于循证政策界的宏观元分析（如[[John Hattie|哈蒂]]的《[[Visible Learning|可见的学习]]》）存在严重的指标[[Streetlight Effect|路灯效应]]：研究成果完全依赖标准化纸笔测验能够直接度量的学科认知分数，而跨学科高阶素养、学习态度、探究兴趣以及长远社会适应成效则全盘缺席。这种指标窄化不仅割裂了教育活动促进学生全面成长与人格健全的深层本质，更诱发了微观课堂为了追逐短期[[Effect Size|效应量]]而牺牲学生长效学习热情的功利导向。[[Argument_Brugelmann_2014_LocalPractice|(Brügelmann, 2014, p. 43)]]
+> **大样本元分析中的成就测度窄化与态度盲区** [[Nicholas Hans|汉斯]]·布吕格尔曼指出，流行于循证政策界的宏观元分析（如[[John Hattie|哈蒂]]的《[[Visible Learning|可见的学习]]》）存在严重的指标[[Streetlight Effect|路灯效应]]：研究成果完全依赖标准化纸笔测验能够直接度量的学科认知分数，而跨学科高阶素养、学习态度、探究兴趣以及长远社会适应成效则全盘缺席。这种指标窄化不仅割裂了教育活动促进学生全面成长与人格健全的深层本质，更诱发了微观课堂为了追逐短期[[Effect Size|效应量]]而牺牲学生长效学习热情的功利导向。[[Argument_Brugelmann_2014_LocalPractice|(Brügelmann, 2014, p. 43)]]
 
 ---
 

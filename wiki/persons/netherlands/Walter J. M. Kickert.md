@@ -13,7 +13,7 @@ cssclasses:
   - person-page
 nationality: "netherlands"
 person_region: "netherlands"
-person_related_count: 22
+person_related_count: 25
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -41,6 +41,7 @@ related_concepts:
 related_theories:
   - "[[Neocorporatism]]"
   - "[[Neo-Weberian State]]"
+  - "[[Institutional Logics]]"
   - "[[Educational Governance Framework]]"
 related_facts:
   - "[[Erasmus Programme]]"
@@ -53,11 +54,13 @@ related_arguments:
 related_methods:
   - "[[Analytic Framework]]"
 related_persons:
+  - "[[Nicholas Hans]]"
   - "[[Wim Deetman]]"
+  - "[[Alexandre de Rhodes]]"
 confidence: high
 status: completed
 created: 2026-10-12
-updated: 2026-11-15
+updated: 2026-12-09
 ---
 
 ---
@@ -122,16 +125,16 @@ updated: 2026-11-15
 ---
 
 > [!citation-card] 比较行政学界论基克特与[[Steering at a Distance|远距离操纵]]的奠基意义
-> 基克特 1995 年在 *Governance* 发表的国别研究不仅是对荷兰高等教育改革的最权威历史记录，更成为国际比较公共行政学界界定“远距离操纵”概念的最核心引证基准。他揭示出在不放弃公共责任的前提下赋予专业机构实质自主权的制度逻辑，深刻改写了战后欧洲福利国家与公共专业组织的关系[[Paradigm|范式]]。[[Argument_Kickert_1995_Governance|(Kickert, 1995, pp. 135–157)]]
+> 基克特 1995 年在 *Governance* 发表的国别研究不仅是对荷兰高等教育改革的最权威历史记录，更成为国际比较公共行政学界界定“远距离操纵”概念的最核心引证基准。他揭示出在不放弃公共责任的前提下赋予专业机构实质自主权的[[Institutional Logics|制度逻辑]]，深刻改写了战后欧洲福利国家与公共专业组织的关系[[Paradigm|范式]]。[[Argument_Kickert_1995_Governance|(Kickert, 1995, pp. 135–157)]]
 >
 > *Kickert's 1995 analysis has served as the seminal international benchmark for conceptualizing 'steering at a distance' in public administration, demonstrating that governments could retreat from micro-regulation while safeguarding public tasks through ex-post systemic quality control.*
 
 ---
 
 > [!person-network] 关系网络
-> - **学术合作者** 埃里克-汉斯·克莱因（Erik-Hans Klijn）、约普·科彭扬（Joop Koppenjan）— 鹿特丹伊拉斯谟大学公共[[Policy Network|政策网络]]学派核心成员，合著《管理复杂网络》（1997）。
+> - **学术合作者** 埃里克-[[Nicholas Hans|汉斯]]·克莱因（Erik-Hans Klijn）、约普·科彭扬（Joop Koppenjan）— 鹿特丹伊拉斯谟大学公共[[Policy Network|政策网络]]学派核心成员，合著《管理复杂网络》（1997）。
 > - **政策领袖** [[Wim Deetman|维姆·德特曼]]（Wim Deetman）— 1980 年代荷兰教育与科学大臣，[[Higher Education Autonomy and Quality|HOAK]] 白皮书与[[Steering at a Distance|远距离操纵]]改革的关键政务领袖，为[[Reflexivity|反思性]]实践提供了体制平台。
-> - **理论学术渊源** 罗德斯（R. A. W. Rhodes）、菲利普·施密特（Philippe Schmitter）、格雷厄姆·艾利森（Graham Allison）— 政策网络、[[Neocorporatism|新法团主义]]与官僚政治理论的对话先驱。
+> - **理论学术渊源** [[Alexandre de Rhodes|罗德]]斯（R. A. W. Rhodes）、菲利普·施密特（Philippe Schmitter）、格雷厄姆·艾利森（Graham Allison）— 政策网络、[[Neocorporatism|新法团主义]]与官僚政治理论的对话先驱。
 > - **制度实践阵地** 荷兰教育与科学部（Dutch Ministry of Education and Science）— 亲身参与六年改革规划、直接起草 HOAK 白皮书的反思性实践阵地。
 
 ---

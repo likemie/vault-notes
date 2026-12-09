@@ -7,10 +7,10 @@ aliases:
 summary: "德国学者 Hans-Joachim von Olberg 提出的四层教学知识认识论框架，区分日常知识、职业规则知识、科学知识与在教师职业传记中整合而成的教学专业知识，用以反对将科学实证结论社会技术主义地直接套用于课堂教学。"
 type: concept
 domain: "educational-philosophy"
-related_count: 18
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 20
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - didaktik
   - epistemology
@@ -23,7 +23,9 @@ related_concepts:
   - "[[Reflexivity]]"
   - "[[Evidence-Based Teaching]]"
   - "[[Teacher Knowledge Base]]"
+  - "[[Instructional Psychology]]"
   - "[[Scientific Method]]"
+  - "[[Subject Didactics]]"
   - "[[Professional Judgment]]"
   - "[[Knowledge Framework]]"
 related_theories:
@@ -44,7 +46,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-25
-updated: 2026-11-25
+updated: 2026-12-09
 ---
 
 ---
@@ -63,7 +65,7 @@ updated: 2026-11-25
 > *Man muss dem eine epistemologisch reflektierte Perspektive entgegenstellen, die a) den Eigenwert von lebensweltlich, zum Beispiel aus der Schülerperspektive erworbenem Didaktik-Wissen über Lehr-Lern-Situationen mit b) der Dignität von dem in der Geschichte der Lehrerarbeit an Schulen zusammengetragenen und weitergegebenen Berufs- und Regelwissen über die Gestaltung von Lehr-Lern-Prozessen und c) den systematisch und methodisch kontrolliert gewonnenen Erkenntnissen der Erziehungswissenschaft, Psychologie und Neurowissenschaften produktiv miteinander in Beziehung setzt. Es ist d) die Aufgabe einer didaktischen Erkenntniskritik, diese drei auch historisch unterscheidbaren Wissensebenen dauerhaft in einem auch biografisch zur Professionalität sich steigernden Prozess zu verknüpfen.*
 
 > [!boundary]- 概念边界
-> - **有别于 [[Teacher Knowledge Base|教师知识基础]]** 教师知识基础多从英美课程与教学心理学出发分类（如学科知识、一般教学法知识、学科教学知识 PCK），而教学论的知识形式侧重德国教学认识论中“生活世界经验—职业传统规则—[[Scientific Method|科学方法]]知识—职业传记反思整合”的层级张力与合法性地位。
+> - **有别于 [[Teacher Knowledge Base|教师知识基础]]** 教师知识基础多从英美课程与[[Instructional Psychology|教学心理学]]出发分类（如学科知识、一般教学法知识、学科教学知识 PCK），而教学论的知识形式侧重德国教学认识论中“生活世界经验—职业传统规则—[[Scientific Method|科学方法]]知识—职业传记反思整合”的层级张力与合法性地位。
 > - **有别于社会技术主义循证应用观** 后者将前科学经验知识视为有待大型实证研究加以纠正的起点，而教学论的知识形式承认日常知识与职业规则知识的独立认识论尊严。
 
 ---
@@ -73,7 +75,7 @@ updated: 2026-11-25
 > |---|---|---|---|
 > | **日常知识** | Alltagswissen | 生活世界与亲身学习经历（如学生视角） | 具有独立价值，构成教师理解课堂情境与学习者经验的前理解基础。[[Argument_VonOlberg_2014_GeneralDidactics\|(von Olberg, 2014, pp. 63–64)]] |
 > | **职业知识** | Berufswissen | 学校教师工作历史中的实践积累与代际传递 | 包含经过历史检验的教与学过程设计规则与职业尊严，承载行业经验遗产。 |
-> | **科学知识** | Wissenschaftliches Wissen | 学校教育学、学习心理学、神经科学等 | 系统且受方法控制的研究成果，为跨学科教学论提供实证与生理学基础。 |
+> | **科学知识** | Wissenschaftliches Wissen | 学校教育学、学习心理学、神经科学等 | 系统且受方法控制的研究成果，为跨[[Subject Didactics\|学科教学论]]提供实证与生理学基础。 |
 > | **专业知识** | Professionswissen | 教师作为反思性实践者的职业传记成长过程 | 在应对课堂不可避免的情境性与复杂性时，持久融汇前三类知识的最高整合形态。 |
 
 ---

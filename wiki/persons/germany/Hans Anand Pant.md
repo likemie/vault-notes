@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 23
+person_related_count: 24
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -28,6 +28,7 @@ related_concepts:
   - "[[Visible Learning]]"
   - "[[Heterogeneity]]"
   - "[[Interaction Effect]]"
+  - "[[Decade-by-Findings Interaction]]"
   - "[[Variable]]"
   - "[[Class Size]]"
   - "[[Zone of Desired Effects]]"
@@ -52,7 +53,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-12-04
-updated: 2026-12-04
+updated: 2026-12-09
 ---
 
 > [!person-profile] 人物档案
@@ -74,7 +75,7 @@ updated: 2026-12-04
 ---
 
 > [!person-thesis] 主张一｜教育研究中的元分析受多重情境与[[Interaction Effect|交互作用]]制约，应以调节分析与探索性描述为核心功能
-> 课堂教与学嵌入在高度复杂的多层因果结构中，面临多重情境效应、普遍交互作用与实证发现短半衰期的制约。与生物医学通过[[Randomised Controlled Trials|随机对照试验]]（Randomised Controlled Trials, RCT）验证单一疗法不同，教育元分析被迫采用双[[Variable|变量]][[Effect Size|效应量]]简化，常难以纳入方法更精细的多层纵向原始研究。因此，元分析在教育领域的主要价值在于借助[[Moderator Analysis|调节变量分析]]识别干预生效的条件，充当讨论情境机制的起点，用以破除缺乏实证支撑的政策迷思（如单纯缩小[[Class Size|班级规模]]必然提分），而非提供脱离情境的单一“真实效应”定论。[[Argument_Pant_2014_VisibleEvidence|(Pant, 2014, pp. 135–139, 144–145)]]
+> 课堂教与学嵌入在高度复杂的多层因果结构中，面临多重情境效应、普遍交互作用与实证[[Decade-by-Findings Interaction|发现短半衰期]]的制约。与生物医学通过[[Randomised Controlled Trials|随机对照试验]]（Randomised Controlled Trials, RCT）验证单一疗法不同，教育元分析被迫采用双[[Variable|变量]][[Effect Size|效应量]]简化，常难以纳入方法更精细的多层纵向原始研究。因此，元分析在教育领域的主要价值在于借助[[Moderator Analysis|调节变量分析]]识别干预生效的条件，充当讨论情境机制的起点，用以破除缺乏实证支撑的政策迷思（如单纯缩小[[Class Size|班级规模]]必然提分），而非提供脱离情境的单一“真实效应”定论。[[Argument_Pant_2014_VisibleEvidence|(Pant, 2014, pp. 135–139, 144–145)]]
 >
 > > [!thesis-quote] 《可见的证据？对约翰·哈蒂元-元分析的方法审视》（2014）
 > > 因此，元分析主要应发挥其描述性与探索性潜力，作为讨论和认识调节性情境因素的起点，而非终点。[[Argument_Pant_2014_VisibleEvidence|(Pant, 2014, p. 145)]]

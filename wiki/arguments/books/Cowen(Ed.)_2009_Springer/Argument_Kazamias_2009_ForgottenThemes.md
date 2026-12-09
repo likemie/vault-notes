@@ -7,7 +7,7 @@ title: "Argument_Kazamias_2009_ForgottenThemes"
 argument_key: "Argument_Kazamias_2009_ForgottenThemes"
 argument_display_title: "Forgotten men, forgotten themes: The historical-philosophical-cultural and liberal humanist motif in comparative education"
 argument_kind: "book-chapter"
-argument_related_count: 103
+argument_related_count: 104
 argument_related_level: 10
 argument_related_stars: "💎💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -140,10 +140,11 @@ related_theories:
   - "[[Structural Functionalism]]"
   - "[[Situative Perspective]]"
   - "[[Human Capital Theory]]"
+  - "[[Spatial-Temporalities]]"
   - "[[Behaviorism]]"
 status: draft
 created: 2026-09-06
-updated: 2026-11-26
+updated: 2026-12-09
 ---
 ---
 
@@ -491,7 +492,7 @@ updated: 2026-11-26
 
 > [!sub-claim] 2. 援引布林顿比较史学确立非普适探索性假说归纳法，破除历史个殊不可比较的实证教条
 
-针对 Foster (1960) 与 Anderson (1961) 所谓历史个案具有唯一时空性因而不具备比较价值的论断，卡扎米亚斯援引著名比较史学家 Brinton (1938/1952) 在 *The Anatomy of Revolution* 中提出的史学理论予以反驳。（p.56）
+针对 Foster (1960) 与 Anderson (1961) 所谓历史个案具有唯一[[Spatial-Temporalities|时空性]]因而不具备比较价值的论断，卡扎米亚斯援引著名比较史学家 Brinton (1938/1952) 在 *The Anatomy of Revolution* 中提出的史学理论予以反驳。（p.56）
 
 > [!proc] 基于非普适探索性假说（Working [[Hypothesis\|hypotheses]] of a Limited Nature）的历史归纳循环
 > 1. **深耕具体与个殊事实（The Particular & The Concrete）** 历史比较学者首先对特定时空坐标下的具体制度、法案、政策与文化语境展开严密考证。

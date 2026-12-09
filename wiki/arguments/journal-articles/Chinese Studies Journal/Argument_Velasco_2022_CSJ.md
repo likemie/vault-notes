@@ -55,6 +55,7 @@ related_methods:
   - "[[Documentary Analysis]]"
 related_persons:
   - "[[Joseph S. Nye Jr.]]"
+  - "[[Nicholas Hans]]"
   - "[[Confucius]]"
   - "[[Johann Wolfgang von Goethe]]"
 related_facts:
@@ -71,14 +72,14 @@ related_facts:
 confidence: high
 status: draft
 created: 2026-10-22
-updated: 2026-12-08
+updated: 2026-12-09
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Velasco_2022_CSJ"
 argument_key: "Argument_Velasco_2022_CSJ"
 argument_display_title: "China’s soft power strategy: Education as an apparatus of influence in Southeast Asia"
 argument_kind: "journal-article"
-argument_related_count: 45
+argument_related_count: 46
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -166,7 +167,7 @@ sources:
 > | **典型载体** | 好莱坞影视、商业流行品牌与英语全球普及（Hunter, 2009） | 社会主义核心价值观建设、传统文化传承与高尚文化生活 | [[Belt and Road Initiative\|一带一路倡议]]（Belt and Road Initiative, BRI）、国家丝绸之路奖学金与海外基建（Turcsanyi & Kachlikova, 2020） |
 > | **对内功能** | 维持自由民主阵营的规范合法性与盟友凝聚力 | 巩固国内执政合法性与社会主义精神文明根基（Callahan, 2015） | 动员国内高等教育与科技资源服务国家大战略（Pan, 2013） |
 
-学界批评指出，硬实力与软实力在实际运作中很难截然分开；爱德华·霍列特·卡尔（E. H. Carr）强调的民意力量、汉斯·摩根索（Hans Morgenthau）对国际舆论的关注，以及肯尼思·沃尔兹（Kenneth Waltz）对单纯依赖硬实力的反思，都表明无形影响与物质力量始终密不可分（Kartikasari, 2018; Lee, 2011; Rawnsley, 2016, p. 73）。
+学界批评指出，硬实力与软实力在实际运作中很难截然分开；爱德华·霍列特·卡尔（E. H. Carr）强调的民意力量、[[Nicholas Hans|汉斯]]·摩根索（Hans Morgenthau）对国际舆论的关注，以及肯尼思·沃尔兹（Kenneth Waltz）对单纯依赖硬实力的反思，都表明无形影响与物质力量始终密不可分（Kartikasari, 2018; Lee, 2011; Rawnsley, 2016, p. 73）。
 
 > [!critique] 约瑟夫·奈传统软实力理论的学理反思与批判视阈
 > - **硬实力与软实力界限模糊** 军事实力和经济援助在特定情境下同样能够产生吸引力和威望，生硬割裂两者不符合外交实际。（Zheng & Zhang, 2012, pp. 74–75）

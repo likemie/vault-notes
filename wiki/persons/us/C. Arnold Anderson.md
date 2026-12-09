@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 31
+person_related_count: 33
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Transnational Education]]"
   - "[[Variable]]"
   - "[[Scientific Method]]"
+  - "[[Typicality]]"
   - "[[Objectivism]]"
   - "[[Epistemology]]"
   - "[[Social Science as Legitimation Alibi]]"
@@ -50,6 +51,7 @@ related_persons:
   - "[[Philip Foster]]"
   - "[[Harold Noah]]"
   - "[[Isaac Kandel]]"
+  - "[[Nicholas Hans]]"
   - "[[Michael Sadler]]"
   - "[[Val D. Rust]]"
 related_facts:
@@ -65,7 +67,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-07
-updated: 2026-11-15
+updated: 2026-12-09
 ---
 
 ---
@@ -126,7 +128,7 @@ updated: 2026-11-15
 > 探讨比较研究如何脱离具体历史时态，提炼普遍社会学法则。
 
 > [!claim] Anderson, C. A.
-> **拒斥个殊经验，探求结构恒常模式** 安德森断言，真正的科学比较不能停留在对某一国家具体制度细节或历史沿革的特殊性描述上。比较学者的首要任务是将教育系统抽象为可操作的社会学分析构架，通过隔离与控制关键社会[[Variable\|变量]]，探索教育机构与外部政治经济矩阵之间在本质上跨越具体年代、具有恒常稳定性的结构性规律（Invariant Relationships）。[[Argument_Mattheou_2009_ScientificParadigm\|(Anderson, 1961; Mattheou, 2009, p. 62)]]; [[Argument_Kazamias_2009_HistoricalReflections\|(Kazamias, 2009a, pp. 146–147)]]
+> **拒斥个殊经验，探求结构恒常模式** 安德森断言，真正的科学比较不能停留在对某一国家具体制度细节或历史沿革的[[Typicality|特殊性]]描述上。比较学者的首要任务是将教育系统抽象为可操作的社会学分析构架，通过隔离与控制关键社会[[Variable\|变量]]，探索教育机构与外部政治经济矩阵之间在本质上跨越具体年代、具有恒常稳定性的结构性规律（Invariant Relationships）。[[Argument_Mattheou_2009_ScientificParadigm\|(Anderson, 1961; Mattheou, 2009, p. 62)]]; [[Argument_Kazamias_2009_HistoricalReflections\|(Kazamias, 2009a, pp. 146–147)]]
 
 ---
 
@@ -192,7 +194,7 @@ updated: 2026-11-15
 > [!person-network] 关系网络
 > - **芝加哥学派学术搭档与门生** 福斯特 — 芝加哥中心副主任、核心搭档与学生；玛丽·让·鲍曼（Mary Jean Bowman） — [[Human Capital Theory|人力资本]]与教育经济学长期研究伙伴；
 > - **跨大西洋实证科学化同盟** 诺亚、埃克斯坦（哥大学派）、霍姆斯（伦敦学派） — 共同构成第三代际社会科学化运动的三大重镇；
-> - **方法论论辩对手** 传统历史学派（[[Isaac Kandel\|坎德尔]]、汉斯、[[Michael Sadler\|萨德勒]]）及历史比较史学家（卡扎米亚斯）；
+> - **方法论论辩对手** 传统历史学派（[[Isaac Kandel\|坎德尔]]、[[Nicholas Hans|汉斯]]、[[Michael Sadler\|萨德勒]]）及历史比较史学家（卡扎米亚斯）；
 > - **学术史评价者** [[Val D. Rust\|瓦尔·D·拉斯特]]（Val D. Rust） — 考据安德森将常规社会科学规范引入学科的奠基地位。
 
 ---

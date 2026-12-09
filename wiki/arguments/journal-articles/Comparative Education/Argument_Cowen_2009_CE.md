@@ -9,9 +9,9 @@ title: "Argument_Cowen_2009_CE"
 argument_key: "Argument_Cowen_2009_CE"
 argument_display_title: "The transfer, translation and transformation of educational processes: and their shape‐shifting? Comparative Education, 45(3), 315–327"
 argument_kind: "journal-article"
-argument_related_count: 59
-argument_related_level: 5
-argument_related_stars: "💎⭐⭐"
+argument_related_count: 60
+argument_related_level: 6
+argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
 journal: Comparative Education
 citation: "Cowen, R. (2009). The transfer, translation and transformation of educational processes: and their shape‐shifting? Comparative Education, 45(3), 315–327."
@@ -72,6 +72,7 @@ related_methods:
   - "[[External Auditor]]"
 related_persons:
   - "[[Michael Sadler]]"
+  - "[[Nicholas Hans]]"
   - "[[Charles Taylor]]"
   - "[[Auguste Comte]]"
   - "[[John Dewey]]"
@@ -90,7 +91,7 @@ sources:
 part_of: ''
 status: draft
 created: 2026-06-06
-updated: 2026-12-05
+updated: 2026-12-09
 year: 2009
 doi: ""
 citation_aliases:
@@ -173,7 +174,7 @@ citation_aliases:
 >   - **学术语言演变** Waquet (2001) 关于拉丁语作为学术支配符号的历史考察。
 >   - **支配类型与身份类型** Weber 关于教养者与专家两种支配身份类型的对比（Gerth & Mills, 1948）。
 > - **情境描述执迷**
-> 将对特定国家（如智利、加纳、印度、日本、苏联、美国等）的详尽历史、文化与社会背景描摹，作为建构学科身份的核心标准。学界热衷于语言学习、海外考察与“[[Area Studies|区域研究]]技能”，虽然继承了[[Michael Sadler\|萨德勒]]（Sadler, 1900）和汉斯（Hans, 1964）关于外部“力量与因素”影响学校内部配置的洞察，但对细节的过度沉溺使学科退化为零散区域知识的堆砌，缺乏提炼具有宏观理论解释力的通用概念的能力，导致比较教育学系沦为地理和智识取向混乱的巴别塔。
+> 将对特定国家（如智利、加纳、印度、日本、苏联、美国等）的详尽历史、文化与社会背景描摹，作为建构学科身份的核心标准。学界热衷于语言学习、海外考察与“[[Area Studies|区域研究]]技能”，虽然继承了[[Michael Sadler\|萨德勒]]（Sadler, 1900）和[[Nicholas Hans|汉斯]]（Hans, 1964）关于外部“力量与因素”影响学校内部配置的洞察，但对细节的过度沉溺使学科退化为零散区域知识的堆砌，缺乏提炼具有宏观理论解释力的通用概念的能力，导致比较教育学系沦为地理和智识取向混乱的巴别塔。
 
 > [!claim] 步骤主张
 > 转移是更广泛的跨国流动性的一部分。历史与现实中的教育流动性包含三种层层递进的形态，它们展示了教育与社会变迁之间深刻的交互网络。

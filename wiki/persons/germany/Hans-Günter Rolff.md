@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 20
+person_related_count: 21
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -40,6 +40,7 @@ related_theories: []
 related_methods: []
 related_instruments: []
 related_persons:
+  - "[[Nicholas Hans]]"
   - "[[John Hattie]]"
   - "[[Michael Fullan]]"
   - "[[Olaf Köller]]"
@@ -52,7 +53,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-11-25
-updated: 2026-12-04
+updated: 2026-12-09
 ---
 
 > [!person-profile] 人物档案
@@ -63,7 +64,7 @@ updated: 2026-12-04
 ---
 
 > [!work-line] 主要著作
-> - **2008 — *Schulentwicklung durch Gestaltungsautonomie*** 与汉斯·京特·霍尔塔佩尔斯（Hans Günter Holtappels）、克劳斯·克莱姆（Klaus Klemm）合编，总结北莱茵-威斯特法伦州“自主学校”试点项目经验，指出单纯的方法训练不足以提升学生成绩。[[Argument_Rolff_2014_SchoolStructure|(Rolff, 2014, p. 75)]]
+> - **2008 — *Schulentwicklung durch Gestaltungsautonomie*** 与[[Nicholas Hans|汉斯]]·京特·霍尔塔佩尔斯（Hans Günter Holtappels）、克劳斯·克莱姆（Klaus Klemm）合编，总结北莱茵-威斯特法伦州“自主学校”试点项目经验，指出单纯的方法训练不足以提升学生成绩。[[Argument_Rolff_2014_SchoolStructure|(Rolff, 2014, p. 75)]]
 > - **2011 — *Qualität mit System*** 提出学校质量属于系统属性，受制于学校内部结构要素及其相互关系。[[Argument_Rolff_2014_SchoolStructure|(Rolff, 2014, p. 76)]]
 > - **2014 — *Sind schulische Strukturfaktoren wirklich nicht so wichtig? Hattie und das deutsche Schulsystem*** 针对德国学界与媒体对[[John Hattie|哈蒂]]研究的解读，系统论证外部与内部学校结构对教育公平、学习氛围与教学质量的作用。[[Argument_Rolff_2014_SchoolStructure|(Rolff, 2014, pp. 67–77)]]
 

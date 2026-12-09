@@ -17,9 +17,9 @@ tags:
   - theme/school-management
   - region/germany
 related_concepts:
-  - "[[School Leadership]]"
   - "[[Total Quality Management]]"
   - "[[Professional Learning Community]]"
+  - "[[School Leadership]]"
   - "[[Capacity for Change]]"
   - "[[Evidence-Based School Development]]"
   - "[[Whole-School Improvement]]"
@@ -34,13 +34,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-26
-updated: 2026-11-26
+updated: 2026-12-09
 ---
 
 ---
 
 > [!def] Middle Management in Schools
-> 学校中层管理（mittleres Management）是[[Hans-Günter Rolff|汉斯-京特·罗尔夫]]（Hans-Günter Rolff；Rolff, 2011, 2014）在“质量是一种系统属性”框架下提出的中观组织概念，指在学校内部由年级组发言人（Jahrgangsgruppensprecher）与学科组发言人（Fachgruppensprecher）组成、由称职的[[School Leadership|校长]]发起并协调的中间管理与协调层级。该层级在校长室、校务委员会与指导小组（Steuergruppe）之下承接一线教师团队，使集体听课、同行教练与[[Total Quality Management|全面质量管理]]得以日常化运作。[[Argument_Rolff_2014_SchoolStructure|(Rolff, 2014, pp. 74, 76)]]
+> 学校中层管理（mittleres Management）是[[Hans-Günter Rolff|汉斯-京特·罗尔夫]]（Hans-Günter Rolff；Rolff, 2011, 2014）在“质量是一种系统属性”框架下提出的中观组织概念，指在学校内部由年级组发言人（Jahrgangsgruppensprecher）与学科组发言人（Fachgruppensprecher）组成、由称职的校长发起并协调的中间管理与协调层级。该层级在校长室、校务委员会与指导小组（Steuergruppe）之下承接一线教师团队，使集体听课、同行教练与[[Total Quality Management|全面质量管理]]得以日常化运作。[[Argument_Rolff_2014_SchoolStructure|(Rolff, 2014, pp. 74, 76)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 指向连接学校顶层领导与个体教师课堂实践的学科组和年级组协调结构，属于决定学校系统质量的关键内部结构要素。

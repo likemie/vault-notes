@@ -10,7 +10,7 @@ subtype: program
 region: global
 fact_region: "global"
 fact_kind: "program"
-fact_related_count: 17
+fact_related_count: 18
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -37,6 +37,7 @@ related_methods: []
 related_instruments: []
 related_persons:
   - "[[James Wolfensohn]]"
+  - "[[Nicholas Hans]]"
   - "[[Maris O'Rourke]]"
 related_facts:
   - "[[World Bank]]"
@@ -50,7 +51,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-23
-updated: 2026-12-03
+updated: 2026-12-09
 ---
 
 ---
@@ -62,7 +63,7 @@ updated: 2026-12-03
 > - **立项时间与周期** 1997 年 4 月经世行执董会正式批准立项，原定执行周期为 1997–2000 财年（为期 3 年），后续延续至 2001 年完成终期独立评估。[[Argument_Zapp_2017_IJED|(Zapp, 2017, p. 4)]]
 > - **发起方与资助机制** 由世行行长沃尔芬森亲自倡议发起，执董会批准调拨 2.5 亿美元专项行政与改革预算，专款用于人员技能更新、信息技术基础设施升级与业务流程重构。[[Argument_Zapp_2017_IJED|(Zapp, 2017, p. 4)]]
 > - **覆盖范围与对象** 覆盖世界银行华盛顿总部所有职能局、专业技术网络以及分布在全球各借款国的国别代表处和借贷业务线。
-> - **核心问题导向** 深刻回应 1990 年代初期国际社会对世行官僚结构僵化、项目失败率高企（如《瓦彭汉斯报告》所指出的质量危机）以及忽视软性[[Intellectual Capital|智力资本]]的广泛批评，推动全行由重信贷规模转向重知识产出与治理成效。
+> - **核心问题导向** 深刻回应 1990 年代初期国际社会对世行官僚结构僵化、项目失败率高企（如《瓦彭[[Nicholas Hans|汉斯]]报告》所指出的质量危机）以及忽视软性[[Intellectual Capital|智力资本]]的广泛批评，推动全行由重信贷规模转向重知识产出与治理成效。
 
 ---
 

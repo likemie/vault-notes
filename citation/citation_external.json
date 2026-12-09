@@ -518,6 +518,8 @@
     "Alan H. Schoenfeld, 1985": "Alan H. Schoenfeld, 1985",
     "Alan Jacobs (2009)": "Alan Jacobs, 2009",
     "Alan Jacobs, 2009": "Alan Jacobs, 2009",
+    "Alan Tudge (2021)": "Alan Tudge, 2021",
+    "Alan Tudge, 2021": "Alan Tudge, 2021",
     "Alasdair MacIntyre (2007)": "Alasdair MacIntyre, 2007",
     "Alasdair MacIntyre, 2007": "Alasdair MacIntyre, 2007",
     "Alatas (2024)": "Alatas, 2024",
@@ -2658,7 +2660,6 @@
     "Bereday (1960)": "Bereday, 1960",
     "Bereday (1964)": "Bereday, 1964",
     "Bereday (1965)": "Bereday, 1965",
-    "Bereday (1966)": "Bereday, 1966",
     "Bereday (1969)": "Bereday, 1969",
     "Bereday's book (1964)": "Bereday's book, 1964",
     "Bereday's book, 1964": "Bereday's book, 1964",
@@ -2666,7 +2667,6 @@
     "Bereday, 1960": "Bereday, 1960",
     "Bereday, 1964": "Bereday, 1964",
     "Bereday, 1965": "Bereday, 1965",
-    "Bereday, 1966": "Bereday, 1966",
     "Bereday, 1969": "Bereday, 1969",
     "Bereiter & Scardamalia (2005)": "Bereiter & Scardamalia, 2005",
     "Bereiter & Scardamalia, 2005": "Bereiter & Scardamalia, 2005",
@@ -4238,6 +4238,8 @@
     "Burroughs-Lange, 2007": "Burroughs-Lange, 2007",
     "Burrows (1975)": "Burrows, 1975",
     "Burrows, 1975": "Burrows, 1975",
+    "Burson (2013)": "Burson, 2013",
+    "Burson, 2013": "Burson, 2013",
     "Burston & Giannakou (2022)": "Burston & Giannakou, 2022",
     "Burston & Giannakou, 2022": "Burston & Giannakou, 2022",
     "Burt (1992)": "Burt, 1992",
@@ -6216,6 +6218,8 @@
     "Cowen (2014b)": "Cowen, 2014b",
     "Cowen (2018a)": "Cowen, 2018a",
     "Cowen (2018b)": "Cowen, 2018b",
+    "Cowen (2018c)": "Cowen, 2018c",
+    "Cowen (2020)": "Cowen, 2020",
     "Cowen (2022)": "Cowen, 2022",
     "Cowen 1996 (2000)": "Cowen 1996, 2000",
     "Cowen 1996, 2000": "Cowen 1996, 2000",
@@ -6238,7 +6242,9 @@
     "Cowen, 2014b": "Cowen, 2014b",
     "Cowen, 2018": "Cowen, 2018a",
     "Cowen, 2018a": "Cowen, 2018b",
-    "Cowen, 2018b": "Cowen, 2018b",
+    "Cowen, 2018b": "Cowen, 2018c",
+    "Cowen, 2018c": "Cowen, 2018c",
+    "Cowen, 2020": "Cowen, 2020",
     "Cowen, 2022": "Cowen, 2022",
     "Cox & Verbaan (2016)": "Cox & Verbaan, 2016",
     "Cox & Verbaan, 2016": "Cox & Verbaan, 2016",
@@ -6397,7 +6403,9 @@
     "Crosby, 2004": "Crosby, 2004",
     "Crossley & Vulliamy (1984)": "Crossley & Vulliamy, 1984",
     "Crossley & Vulliamy, 1984": "Crossley & Vulliamy, 1984",
+    "Crossley (2009)": "Crossley, 2009",
     "Crossley (2014)": "Crossley, 2014",
+    "Crossley, 2009": "Crossley, 2009",
     "Crossley, 2014": "Crossley, 2014",
     "Crotty (1998)": "Crotty, 1998",
     "Crotty (2016)": "Crotty, 2016",
@@ -6590,6 +6598,7 @@
     "Dale & Robertson, 2009": "Dale & Robertson, 2009",
     "Dale (1999)": "Dale, 1999",
     "Dale (2000)": "Dale, 2000",
+    "Dale (2001)": "Dale, 2001",
     "Dale (2002)": "Dale, 2002",
     "Dale (2005)": "Dale, 2005",
     "Dale (2006)": "Dale, 2006",
@@ -6597,6 +6606,7 @@
     "Dale (2018)": "Dale, 2018",
     "Dale, 1999": "Dale, 1999",
     "Dale, 2000": "Dale, 2000",
+    "Dale, 2001": "Dale, 2001",
     "Dale, 2002": "Dale, 2002",
     "Dale, 2005": "Dale, 2005",
     "Dale, 2006": "Dale, 2006",
@@ -8227,9 +8237,11 @@
     "Elfert (2015)": "Elfert, 2015",
     "Elfert (2017)": "Elfert, 2017",
     "Elfert (2019)": "Elfert, 2019",
+    "Elfert (2023)": "Elfert, 2023",
     "Elfert, 2015": "Elfert, 2015",
     "Elfert, 2017": "Elfert, 2017",
     "Elfert, 2019": "Elfert, 2019",
+    "Elfert, 2023": "Elfert, 2023",
     "Elhusseini et al. (2022)": "Elhusseini et al., 2022",
     "Elhusseini et al., 2022": "Elhusseini et al., 2022",
     "Elicker (1997)": "Elicker, 1997",
@@ -8402,6 +8414,7 @@
     "Epstein (1994)": "Epstein, 1994",
     "Epstein (1996)": "Epstein, 1996",
     "Epstein (2006)": "Epstein, 2006",
+    "Epstein (2016)": "Epstein, 2016",
     "Epstein (2019)": "Epstein, 2019",
     "Epstein (2020)": "Epstein, 2020",
     "Epstein, 1970": "Epstein, 1970",
@@ -8409,6 +8422,7 @@
     "Epstein, 1994": "Epstein, 1994",
     "Epstein, 1996": "Epstein, 1996",
     "Epstein, 2006": "Epstein, 2006",
+    "Epstein, 2016": "Epstein, 2016",
     "Epstein, 2019": "Epstein, 2019",
     "Epstein, 2020": "Epstein, 2020",
     "Epting et al. (1971)": "Epting et al., 1971",
@@ -9983,6 +9997,8 @@
     "Galvao et al., 2014": "Galvao et al., 2014",
     "Gambetta (1987)": "Gambetta, 1987",
     "Gambetta, 1987": "Gambetta, 1987",
+    "Game & Metcalf (2006)": "Game & Metcalf, 2006",
+    "Game & Metcalf, 2006": "Game & Metcalf, 2006",
     "Gamson (2000)": "Gamson, 2000",
     "Gamson, 2000": "Gamson, 2000",
     "Gan et al. (2024)": "Gan et al., 2024",
@@ -10455,8 +10471,10 @@
     "Giroux, 1988": "Giroux, 1988",
     "Giroux, 1989": "Giroux, 1989",
     "Gita Steiner-Khamsi (2004)": "Gita Steiner-Khamsi, 2004",
+    "Gita Steiner-Khamsi (2012)": "Gita Steiner-Khamsi, 2012",
     "Gita Steiner-Khamsi (2014)": "Gita Steiner-Khamsi, 2014",
     "Gita Steiner-Khamsi, 2004": "Gita Steiner-Khamsi, 2004",
+    "Gita Steiner-Khamsi, 2012": "Gita Steiner-Khamsi, 2012",
     "Gita Steiner-Khamsi, 2014": "Gita Steiner-Khamsi, 2014",
     "Gladney (1991)": "Gladney, 1991",
     "Gladney, 1991": "Gladney, 1991",
@@ -11671,8 +11689,10 @@
     "Hamid (2010)": "Hamid, 2010",
     "Hamid, 2010": "Hamid, 2010",
     "Hamilton (1976)": "Hamilton, 1976",
+    "Hamilton (1989)": "Hamilton, 1989",
     "Hamilton (1995)": "Hamilton, 1995",
     "Hamilton, 1976": "Hamilton, 1976",
+    "Hamilton, 1989": "Hamilton, 1989",
     "Hamilton, 1995": "Hamilton, 1995",
     "Hamlin (2013)": "Hamlin, 2013",
     "Hamlin, 2013": "Hamlin, 2013",
@@ -12840,6 +12860,7 @@
     "Holmes & Matthews, 1984": "Holmes & Matthews, 1984",
     "Holmes (1965)": "Holmes, 1965",
     "Holmes (1969)": "Holmes, 1969",
+    "Holmes (1974)": "Holmes, 1974",
     "Holmes (1981)": "Holmes, 1981",
     "Holmes (1983)": "Holmes, 1983",
     "Holmes (1984)": "Holmes, 1984",
@@ -12851,6 +12872,7 @@
     "Holmes et al., 2006": "Holmes et al., 2006",
     "Holmes, 1965": "Holmes, 1965",
     "Holmes, 1969": "Holmes, 1969",
+    "Holmes, 1974": "Holmes, 1974",
     "Holmes, 1981": "Holmes, 1981",
     "Holmes, 1983": "Holmes, 1983",
     "Holmes, 1984": "Holmes, 1984",
@@ -13366,8 +13388,6 @@
     "INCITE, 2010": "INCITE, 2010",
     "INES (1988)": "INES, 1988",
     "INES, 1988": "INES, 1988",
-    "IPCC (2023)": "IPCC, 2023",
-    "IPCC, 2023": "IPCC, 2023",
     "IPN (2004)": "IPN, 2004",
     "IPN, 2004": "IPN, 2004",
     "IQB (2006)": "IQB, 2006",
@@ -16454,8 +16474,10 @@
     "Lawn & Grek, 2012": "Lawn & Grek, 2012",
     "Lawn (2006)": "Lawn, 2006",
     "Lawn (2013)": "Lawn, 2013",
+    "Lawn (2018)": "Lawn, 2018",
     "Lawn, 2006": "Lawn, 2006",
     "Lawn, 2013": "Lawn, 2013",
+    "Lawn, 2018": "Lawn, 2018",
     "Lawrence & Suddaby (2006)": "Lawrence & Suddaby, 2006",
     "Lawrence & Suddaby, 2006": "Lawrence & Suddaby, 2006",
     "Lawrence Herson (1961)": "Lawrence Herson, 1961",
@@ -20068,6 +20090,8 @@
     "Murray, 2010": "Murray, 2010",
     "Murthy et al. (2012)": "Murthy et al., 2012",
     "Murthy et al., 2012": "Murthy et al., 2012",
+    "Musgrave (1988)": "Musgrave, 1988",
+    "Musgrave, 1988": "Musgrave, 1988",
     "Musselin (2009)": "Musselin, 2009",
     "Musselin (2013)": "Musselin, 2013",
     "Musselin, 2009": "Musselin, 2009",
@@ -20476,8 +20500,10 @@
     "Newman (2009)": "Newman, 2009",
     "Newman (2025)": "Newman, 2025",
     "Newman et al. (2010)": "Newman et al., 2010",
+    "Newman et al. (2014)": "Newman et al., 2014",
     "Newman et al. (2025)": "Newman et al., 2025",
     "Newman et al., 2010": "Newman et al., 2010",
+    "Newman et al., 2014": "Newman et al., 2014",
     "Newman et al., 2025": "Newman et al., 2025",
     "Newman, 1986": "Newman, 1986",
     "Newman, 1989": "Newman, 1989",
@@ -20599,6 +20625,8 @@
     "Niemann et al., 2017": "Niemann et al., 2017",
     "Niemann, 2014": "Niemann, 2014",
     "Niemann, 2014a": "Niemann, 2014",
+    "Niemeyer & Seddon (2018)": "Niemeyer & Seddon, 2018",
+    "Niemeyer & Seddon, 2018": "Niemeyer & Seddon, 2018",
     "Niemiec et al. (1987)": "Niemiec et al., 1987",
     "Niemiec et al. (1996)": "Niemiec et al., 1996",
     "Niemiec et al., 1987": "Niemiec et al., 1987",
@@ -21231,8 +21259,8 @@
     "Onwuegbuzie & Leech, 2006b": "Onwuegbuzie & Leech, 2006b",
     "Onwuegbuzie & Leech, 2006c": "Onwuegbuzie & Leech, 2006c",
     "Onwuegbuzie & Leech, 2007": "Onwuegbuzie & Leech, 2007",
-    "Oodgeroo (1970)": "Oodgeroo, 1970",
-    "Oodgeroo, 1970": "Oodgeroo, 1970",
+    "Oodgeroo Noonuccal (1970)": "Oodgeroo Noonuccal, 1970",
+    "Oodgeroo Noonuccal, 1970": "Oodgeroo Noonuccal, 1970",
     "Oostdam (2014)": "Oostdam, 2014",
     "Oostdam, 2014": "Oostdam, 2014",
     "Opalinski (2006)": "Opalinski, 2006",
@@ -22482,9 +22510,11 @@
     "Popkewitz (1998)": "Popkewitz, 1998",
     "Popkewitz (2000)": "Popkewitz, 2000",
     "Popkewitz (2011)": "Popkewitz, 2011",
+    "Popkewitz (2013)": "Popkewitz, 2013",
     "Popkewitz, 1998": "Popkewitz, 1998",
     "Popkewitz, 2000": "Popkewitz, 2000",
     "Popkewitz, 2011": "Popkewitz, 2011",
+    "Popkewitz, 2013": "Popkewitz, 2013",
     "Popma et al. (2019)": "Popma et al., 2019",
     "Popma et al., 2019": "Popma et al., 2019",
     "Popova et al. (2018)": "Popova et al., 2018",
@@ -24734,9 +24764,7 @@
     "Saskia Sassen, 2013": "Saskia Sassen, 2013",
     "Sason (2020)": "Sason, 2020",
     "Sason, 2020": "Sason, 2020",
-    "Sassen (2003)": "Sassen, 2003",
     "Sassen (2010)": "Sassen, 2010",
-    "Sassen, 2003": "Sassen, 2003",
     "Sassen, 2010": "Sassen, 2010",
     "Sato (1996)": "Sato, 1996",
     "Sato, 1996": "Sato, 1996",
@@ -25337,8 +25365,14 @@
     "Secord, 2000": "Secord, 2000",
     "Seddon & Levin (2013)": "Seddon & Levin, 2013",
     "Seddon & Levin, 2013": "Seddon & Levin, 2013",
+    "Seddon (2014)": "Seddon, 2014",
+    "Seddon (2021)": "Seddon, 2021",
+    "Seddon et al. (2010)": "Seddon et al., 2010",
     "Seddon et al. (2018)": "Seddon et al., 2018",
+    "Seddon et al., 2010": "Seddon et al., 2010",
     "Seddon et al., 2018": "Seddon et al., 2018",
+    "Seddon, 2014": "Seddon, 2014",
+    "Seddon, 2021": "Seddon, 2021",
     "Sedgwick (1990)": "Sedgwick, 1990",
     "Sedgwick, 1990": "Sedgwick, 1990",
     "Sedlmeier et al. (2012)": "Sedlmeier et al., 2012",
@@ -25412,7 +25446,9 @@
     "Sellar et al. (2020)": "Sellar et al., 2020",
     "Sellar et al., 2020": "Sellar et al., 2020",
     "Sellar, 2009": "Sellar, 2009",
+    "Selleck (1989)": "Selleck, 1989",
     "Selleck (1991)": "Selleck, 1991",
+    "Selleck, 1989": "Selleck, 1989",
     "Selleck, 1991": "Selleck, 1991",
     "Sellers (2002)": "Sellers, 2002",
     "Sellers, 2002": "Sellers, 2002",
@@ -26428,6 +26464,8 @@
     "Somaa et al., 2021": "Somaa et al., 2021",
     "Somekh (1995)": "Somekh, 1995",
     "Somekh, 1995": "Somekh, 1995",
+    "Somers & Block (2005)": "Somers & Block, 2005",
+    "Somers & Block, 2005": "Somers & Block, 2005",
     "Somers & Haider (2017)": "Somers & Haider, 2017",
     "Somers & Haider, 2017": "Somers & Haider, 2017",
     "Somers (1994)": "Somers, 1994",
@@ -27445,6 +27483,8 @@
     "Swidler, 1986": "Swidler, 1986",
     "Swift (2003)": "Swift, 2003",
     "Swift, 2003": "Swift, 2003",
+    "Swing (2016)": "Swing, 2016",
+    "Swing, 2016": "Swing, 2016",
     "Sykes (2024)": "Sykes, 2024",
     "Sykes, 2024": "Sykes, 2024",
     "Sylva (2008)": "Sylva, 2008",
@@ -28477,11 +28517,13 @@
     "Truss (2001)": "Truss, 2001",
     "Truss, 2001": "Truss, 2001",
     "Tröhler (2013)": "Tröhler, 2013",
+    "Tröhler (2022)": "Tröhler, 2022",
     "Tröhler (2023a)": "Tröhler, 2023a",
     "Tröhler (2023b)": "Tröhler, 2023b",
     "Tröhler et al. (2022)": "Tröhler et al., 2022",
     "Tröhler et al., 2022": "Tröhler et al., 2022",
     "Tröhler, 2013": "Tröhler, 2013",
+    "Tröhler, 2022": "Tröhler, 2022",
     "Tröhler, 2023": "Tröhler, 2023a",
     "Tröhler, 2023a": "Tröhler, 2023b",
     "Tröhler, 2023b": "Tröhler, 2023b",
@@ -28818,6 +28860,8 @@
     "Unrau et al. (2018)": "Unrau et al., 2018",
     "Unrau et al., 2018": "Unrau et al., 2018",
     "Unrau, 1991": "Unrau, 1991",
+    "Unterhalter & Kadiwal (2022)": "Unterhalter & Kadiwal, 2022",
+    "Unterhalter & Kadiwal, 2022": "Unterhalter & Kadiwal, 2022",
     "Unterhalter (2009)": "Unterhalter, 2009",
     "Unterhalter, 2009": "Unterhalter, 2009",
     "Unwin (2000)": "Unwin, 2000",
@@ -30316,6 +30360,8 @@
     "Wise, 1992": "Wise, 1992",
     "Wise, 1996": "Wise, 1996",
     "Wise, 1999": "Wise, 1999",
+    "Wiseman & Matherly (2016)": "Wiseman & Matherly, 2016",
+    "Wiseman & Matherly, 2016": "Wiseman & Matherly, 2016",
     "Wiseman (2002)": "Wiseman, 2002",
     "Wiseman (2010)": "Wiseman, 2010",
     "Wiseman, 2002": "Wiseman, 2002",
@@ -30551,11 +30597,13 @@
     "Wright (1985)": "Wright, 1985",
     "Wright (1990)": "Wright, 1990",
     "Wright (2003)": "Wright, 2003",
+    "Wright (2021)": "Wright, 2021",
     "Wright et al. (2020)": "Wright et al., 2020",
     "Wright et al., 2020": "Wright et al., 2020",
     "Wright, 1985": "Wright, 1985",
     "Wright, 1990": "Wright, 1990",
     "Wright, 2003": "Wright, 2003",
+    "Wright, 2021": "Wright, 2021",
     "Wu & Davidson (1989)": "Wu & Davidson, 1989",
     "Wu & Davidson, 1989": "Wu & Davidson, 1989",
     "Wu & Hawkins (2018)": "Wu & Hawkins, 2018",
@@ -36029,6 +36077,21 @@
       ],
       "title": ""
     },
+    "Alan Tudge, 2021": {
+      "aliases": [
+        "Alan Tudge, 2021",
+        "Alan Tudge (2021)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Alan Tudge, 2021"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
+      ],
+      "title": ""
+    },
     "Alasdair MacIntyre, 2007": {
       "aliases": [
         "Alasdair MacIntyre, 2007",
@@ -41438,6 +41501,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md",
         "wiki/concepts/comparative-education/Anthropocene Educational Space.md"
       ],
       "title": ""
@@ -51925,21 +51989,6 @@
       ],
       "title": ""
     },
-    "Bereday, 1966": {
-      "aliases": [
-        "Bereday, 1966",
-        "Bereday (1966)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Bereday, 1966"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/persons/us/Isaac Kandel.md"
-      ],
-      "title": ""
-    },
     "Bereday, 1969": {
       "aliases": [
         "Bereday, 1969",
@@ -60310,7 +60359,6 @@
         "wiki/facts/us/National Education in Europe.md",
         "wiki/persons/france/Victor Cousin.md",
         "wiki/persons/us/Harold Noah.md",
-        "wiki/persons/us/Isaac Kandel.md",
         "wiki/persons/us/Max Eckstein.md"
       ],
       "title": ""
@@ -63711,6 +63759,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "The effects of a mastery learning strategy on achievement."
+    },
+    "Burson, 2013": {
+      "aliases": [
+        "Burson, 2013",
+        "Burson (2013)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Burson, 2013"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
+      ],
+      "title": ""
     },
     "Burston & Giannakou, 2022": {
       "aliases": [
@@ -78325,6 +78388,36 @@
       ],
       "title": ""
     },
+    "Cowen, 2018c": {
+      "aliases": [
+        "Cowen, 2018c",
+        "Cowen (2018c)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Cowen, 2018b"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
+      ],
+      "title": ""
+    },
+    "Cowen, 2020": {
+      "aliases": [
+        "Cowen, 2020",
+        "Cowen (2020)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Cowen, 2020"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
+      ],
+      "title": ""
+    },
     "Cowen, 2022": {
       "aliases": [
         "Cowen, 2022",
@@ -79486,6 +79579,21 @@
         "wiki/concepts/research-methodology/Ecological Validity.md"
       ],
       "title": "Case study research methods and comparative education"
+    },
+    "Crossley, 2009": {
+      "aliases": [
+        "Crossley, 2009",
+        "Crossley (2009)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Crossley, 2009"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
+      ],
+      "title": ""
     },
     "Crossley, 2014": {
       "aliases": [
@@ -80953,6 +81061,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/comparative-education/The Nation-State as the Unit of Comparison.md"
+      ],
+      "title": ""
+    },
+    "Dale, 2001": {
+      "aliases": [
+        "Dale, 2001",
+        "Dale (2001)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Dale, 2001"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
       ],
       "title": ""
     },
@@ -93016,6 +93139,21 @@
       ],
       "title": ""
     },
+    "Elfert, 2023": {
+      "aliases": [
+        "Elfert, 2023",
+        "Elfert (2023)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Elfert, 2023"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
+      ],
+      "title": ""
+    },
     "Elhusseini et al., 2022": {
       "aliases": [
         "Elhusseini et al., 2022",
@@ -94327,6 +94465,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/methods/qualitative/Social Cartography.md"
+      ],
+      "title": ""
+    },
+    "Epstein, 2016": {
+      "aliases": [
+        "Epstein, 2016",
+        "Epstein (2016)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Epstein, 2016"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
       ],
       "title": ""
     },
@@ -102436,8 +102589,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cowen(Ed.)_2009_Springer/Argument_Rust_2009_Reflections.md",
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
-        "wiki/persons/us/Horace Mann.md"
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
       ],
       "title": "A History of International and Comparative Education: Nineteenth-Century Documents"
     },
@@ -105894,6 +106046,21 @@
         "wiki/arguments/books/Zheng_2023_ShanghaiSanlian/Argument_Zheng_2023_ShanghaiSanlian_Ch06.md"
       ],
       "title": "Were They Pushed or Did They Jump?: Individual Decision Mechanisms in Education"
+    },
+    "Game & Metcalf, 2006": {
+      "aliases": [
+        "Game & Metcalf, 2006",
+        "Game & Metcalf (2006)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Game & Metcalf, 2006"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
+      ],
+      "title": ""
     },
     "Gamson, 2000": {
       "aliases": [
@@ -109411,6 +109578,21 @@
       ],
       "title": ""
     },
+    "Gita Steiner-Khamsi, 2012": {
+      "aliases": [
+        "Gita Steiner-Khamsi, 2012",
+        "Gita Steiner-Khamsi (2012)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Gita Steiner-Khamsi, 2012"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
+      ],
+      "title": ""
+    },
     "Gita Steiner-Khamsi, 2014": {
       "aliases": [
         "Gita Steiner-Khamsi, 2014",
@@ -112307,7 +112489,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
       ],
       "title": "Comparative Methodology in the Era of Big Data and Global Networks, World Yearbook of Education 2019"
     },
@@ -113468,6 +113651,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md",
         "wiki/concepts/political-economy-geopolitics/Network Plasticity.md"
       ],
       "title": ""
@@ -116395,6 +116579,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md",
         "wiki/methods/qualitative/Memory Work.md"
       ],
       "title": ""
@@ -118412,6 +118597,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/methods/qualitative/Data Reduction.md"
+      ],
+      "title": ""
+    },
+    "Hamilton, 1989": {
+      "aliases": [
+        "Hamilton, 1989",
+        "Hamilton (1989)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Hamilton, 1989"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
       ],
       "title": ""
     },
@@ -127253,8 +127453,7 @@
         "wiki/facts/us/National Education in Europe.md",
         "wiki/methods/qualitative/Problem Approach.md",
         "wiki/persons/uk/Brian Holmes.md",
-        "wiki/persons/us/Henry Barnard.md",
-        "wiki/persons/us/Isaac Kandel.md"
+        "wiki/persons/us/Henry Barnard.md"
       ],
       "title": ""
     },
@@ -127270,6 +127469,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/persons/uk/Brian Holmes.md"
+      ],
+      "title": ""
+    },
+    "Holmes, 1974": {
+      "aliases": [
+        "Holmes, 1974",
+        "Holmes (1974)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Holmes, 1974"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
       ],
       "title": ""
     },
@@ -131034,21 +131248,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/comparative-education/Comparative Turn in Education Policy.md"
-      ],
-      "title": ""
-    },
-    "IPCC, 2023": {
-      "aliases": [
-        "IPCC, 2023",
-        "IPCC (2023)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "IPCC, 2023"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
       ],
       "title": ""
     },
@@ -152888,6 +153087,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md",
         "wiki/concepts/educational-philosophy/Posthumanism.md",
         "wiki/persons/france/Bruno Latour.md",
         "wiki/theories/comparative-education/Actor-Network Theory.md"
@@ -153248,6 +153448,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Revai(Ed.)_2022_OECD/Argument_Torres_2022_KMModels.md",
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md",
         "wiki/arguments/journal-articles/Journal of Technology Studies/Argument_Murphy_2026_JTS.md",
         "wiki/arguments/journal-articles/Scandinavian Journal of Educational Research/Argument_Segerholm_Lindgren_Novak_2022_SJER.md",
         "wiki/concepts/learning-science-cognitive-science/Communities of Practice.md"
@@ -153513,6 +153714,21 @@
         "wiki/facts/uk/Department for Education.md"
       ],
       "title": "A systemless system: Designing the disarticulation of English state education"
+    },
+    "Lawn, 2018": {
+      "aliases": [
+        "Lawn, 2018",
+        "Lawn (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Lawn, 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
+      ],
+      "title": ""
     },
     "Lawrence & Suddaby, 2006": {
       "aliases": [
@@ -167684,6 +167900,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md",
         "wiki/concepts/comparative-education/Societalisation.md"
       ],
       "title": ""
@@ -168271,7 +168488,6 @@
       "isbn": "9781412903622",
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Beech_2025_CE.md",
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md",
         "wiki/arguments/journal-articles/ECNU Review of Education/Argument_Marginson_2025_ECNUROE.md",
         "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Yu_Xie_2025_JHE.md",
         "wiki/concepts/comparative-education/Methodological Nationalism.md",
@@ -171898,6 +172114,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md",
         "wiki/facts/global/World Yearbook of Education.md"
       ],
       "title": ""
@@ -179876,6 +180093,21 @@
       ],
       "title": ""
     },
+    "Musgrave, 1988": {
+      "aliases": [
+        "Musgrave, 1988",
+        "Musgrave (1988)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Musgrave, 1988"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
+      ],
+      "title": ""
+    },
     "Musselin, 2009": {
       "aliases": [
         "Musselin, 2009",
@@ -182825,6 +183057,21 @@
       ],
       "title": "Understanding the impact of engagement in culture and sport: A systematic review of the learning impacts for young people"
     },
+    "Newman et al., 2014": {
+      "aliases": [
+        "Newman et al., 2014",
+        "Newman et al. (2014)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Newman et al., 2014"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
+      ],
+      "title": ""
+    },
     "Newman et al., 2025": {
       "aliases": [
         "Newman et al., 2025",
@@ -183773,6 +184020,21 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Global Social Policy/Argument_Niemann_Martens_2018_GSP.md",
         "wiki/concepts/comparative-education/Soft Power by Hard Facts.md"
+      ],
+      "title": ""
+    },
+    "Niemeyer & Seddon, 2018": {
+      "aliases": [
+        "Niemeyer & Seddon, 2018",
+        "Niemeyer & Seddon (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Niemeyer & Seddon, 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
       ],
       "title": ""
     },
@@ -188512,14 +188774,14 @@
       ],
       "title": ""
     },
-    "Oodgeroo, 1970": {
+    "Oodgeroo Noonuccal, 1970": {
       "aliases": [
-        "Oodgeroo, 1970",
-        "Oodgeroo (1970)"
+        "Oodgeroo Noonuccal, 1970",
+        "Oodgeroo Noonuccal (1970)"
       ],
       "doi": "",
       "identity_keys": [
-        "Oodgeroo, 1970"
+        "Oodgeroo Noonuccal, 1970"
       ],
       "isbn": "",
       "seen_in": [
@@ -197798,6 +198060,21 @@
         "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
       ],
       "title": "PISA: Numbers, standardizing conduct, and the alchemy of school subjects"
+    },
+    "Popkewitz, 2013": {
+      "aliases": [
+        "Popkewitz, 2013",
+        "Popkewitz (2013)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Popkewitz, 2013"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
+      ],
+      "title": ""
     },
     "Popma et al., 2019": {
       "aliases": [
@@ -214407,6 +214684,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md",
         "wiki/concepts/comparative-education/Educational Space.md"
       ],
       "title": ""
@@ -214438,21 +214716,6 @@
       "isbn": "",
       "seen_in": [],
       "title": "Promoting Middle School Students’ Science Text Comprehension via Two Self-Generated “Linking” Questioning Methods"
-    },
-    "Sassen, 2003": {
-      "aliases": [
-        "Sassen, 2003",
-        "Sassen (2003)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Sassen, 2003"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
-      ],
-      "title": ""
     },
     "Sassen, 2010": {
       "aliases": [
@@ -218909,9 +219172,25 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
       ],
       "title": "Educators, Professionalism and Politics, World Yearbook of Education 2013"
+    },
+    "Seddon et al., 2010": {
+      "aliases": [
+        "Seddon et al., 2010",
+        "Seddon et al. (2010)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Seddon et al., 2010"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
+      ],
+      "title": ""
     },
     "Seddon et al., 2018": {
       "aliases": [
@@ -218925,6 +219204,36 @@
       "isbn": "",
       "seen_in": [
         "wiki/methods/qualitative/Criss-Crossing Comparison.md"
+      ],
+      "title": ""
+    },
+    "Seddon, 2014": {
+      "aliases": [
+        "Seddon, 2014",
+        "Seddon (2014)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Seddon, 2014"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
+      ],
+      "title": ""
+    },
+    "Seddon, 2021": {
+      "aliases": [
+        "Seddon, 2021",
+        "Seddon (2021)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Seddon, 2021"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
       ],
       "title": ""
     },
@@ -219471,6 +219780,21 @@
         "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_McKnight_2020_Discourse.md"
       ],
       "title": "The responsible uncertainty of pedagogy"
+    },
+    "Selleck, 1989": {
+      "aliases": [
+        "Selleck, 1989",
+        "Selleck (1989)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Selleck, 1989"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
+      ],
+      "title": ""
     },
     "Selleck, 1991": {
       "aliases": [
@@ -226839,6 +227163,21 @@
       ],
       "title": "The contribution of action research to development in social endeavours: a position paper on action research methodology"
     },
+    "Somers & Block, 2005": {
+      "aliases": [
+        "Somers & Block, 2005",
+        "Somers & Block (2005)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Somers & Block, 2005"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
+      ],
+      "title": ""
+    },
     "Somers & Haider, 2017": {
       "aliases": [
         "Somers & Haider, 2017",
@@ -230052,6 +230391,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md",
         "wiki/concepts/comparative-education/Policy Translation.md"
       ],
       "title": ""
@@ -234267,6 +234607,21 @@
         "wiki/arguments/journal-articles/Asia Pacific Journal of Education/Argument_Lim_2013_APJE.md"
       ],
       "title": "How Not to Be a Hypocrite: School Choice for the morally Perplexed Parent"
+    },
+    "Swing, 2016": {
+      "aliases": [
+        "Swing, 2016",
+        "Swing (2016)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Swing, 2016"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
+      ],
+      "title": ""
     },
     "Sykes, 2024": {
       "aliases": [
@@ -241407,8 +241762,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cowen(Ed.)_2009_Springer/Argument_Kazamias_2009_ForgottenThemes.md",
-        "wiki/concepts/comparative-education/Factorial Interpretive Framework.md",
-        "wiki/persons/uk/Nicholas Hans.md"
+        "wiki/concepts/comparative-education/Factorial Interpretive Framework.md"
       ],
       "title": ""
     },
@@ -241776,7 +242130,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
       ],
       "title": "World Yearbook of Education 2022: Education, Schooling and the Global Universalization of Nationalism"
     },
@@ -241795,6 +242150,21 @@
         "wiki/facts/us/Economics of Education Movement.md"
       ],
       "title": "The OECD and Cold War Culture: Thinking Historically about PISA"
+    },
+    "Tröhler, 2022": {
+      "aliases": [
+        "Tröhler, 2022",
+        "Tröhler (2022)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Tröhler, 2022"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
+      ],
+      "title": ""
     },
     "Tröhler, 2023a": {
       "aliases": [
@@ -242204,7 +242574,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md",
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md",
         "wiki/facts/australia/NAPLAN.md"
       ],
       "title": "Ministers speech"
@@ -244290,6 +244659,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "The Effects of Explicit Instruction on Critical Reading and Argumentative Writing: The TASK of Reading and Writing"
+    },
+    "Unterhalter & Kadiwal, 2022": {
+      "aliases": [
+        "Unterhalter & Kadiwal, 2022",
+        "Unterhalter & Kadiwal (2022)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Unterhalter & Kadiwal, 2022"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
+      ],
+      "title": ""
     },
     "Unterhalter, 2009": {
       "aliases": [
@@ -255135,6 +255519,21 @@
       "seen_in": [],
       "title": "Training Phonological Awareness with and without Explicit Attention to Articulation"
     },
+    "Wiseman & Matherly, 2016": {
+      "aliases": [
+        "Wiseman & Matherly, 2016",
+        "Wiseman & Matherly (2016)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Wiseman & Matherly, 2016"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
+      ],
+      "title": ""
+    },
     "Wiseman, 2002": {
       "aliases": [
         "Wiseman, 2002",
@@ -256909,6 +257308,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Teaching Phonological Awareness and Metacognitive Strategies to Children with Reading Difficulties  A comparison of two instructional methods"
+    },
+    "Wright, 2021": {
+      "aliases": [
+        "Wright, 2021",
+        "Wright (2021)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Wright, 2021"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
+      ],
+      "title": ""
     },
     "Wu & Davidson, 1989": {
       "aliases": [

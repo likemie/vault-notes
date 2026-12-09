@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 62
+person_related_count: 63
 person_related_level: 6
 person_related_stars: "💎💎"
 person_related_color: "#fef3c7"
@@ -23,10 +23,10 @@ tags:
   - theme/knowledge-transfer
   - theme/educational-reform
 related_concepts:
+  - "[[Transfer Translation Transformation]]"
   - "[[Four Sins of Comparative Education]]"
   - "[[Heroic, Strange, and Barbaric]]"
   - "[[Comparative History of Comparative Education]]"
-  - "[[Transfer Translation Transformation]]"
   - "[[Shape-Shifting]]"
   - "[[Educated Identity]]"
   - "[[Generative Artificial Intelligence]]"
@@ -35,29 +35,28 @@ related_concepts:
   - "[[Technical Rationality]]"
   - "[[Discourse]]"
   - "[[Scientific Method]]"
+  - "[[School Effectiveness]]"
   - "[[Vergegenkunft]]"
-  - "[[Reflexivity]]"
-  - "[[Ontology]]"
   - "[[Transnational Education]]"
   - "[[Geometries of Insertion]]"
-  - "[[Document]]"
   - "[[Academic Iconography]]"
   - "[[Philosophical Hermeneutics]]"
-  - "[[Policy Borrowing]]"
-  - "[[Epistemology]]"
   - "[[Deductive Rationality]]"
   - "[[Totally Pedagogised Society]]"
-  - "[[Problematisation]]"
+  - "[[Postpositivism]]"
   - "[[Policy Mobility]]"
+  - "[[Topological Spatialisation]]"
+  - "[[Problematisation]]"
+  - "[[Positivism]]"
+  - "[[Epistemology]]"
+  - "[[Policy Borrowing]]"
   - "[[Policy Science in Comparative Education]]"
   - "[[Assemblage]]"
-  - "[[Positivism]]"
-  - "[[School Effectiveness]]"
   - "[[Neoliberalism]]"
   - "[[Champ]]"
+  - "[[Educational Space]]"
   - "[[Cognitive Bias]]"
   - "[[Hierarchy of Future Issues in Comparative Education]]"
-  - "[[Topological Spatialisation]]"
 related_theories:
   - "[[Behaviorism]]"
   - "[[Transitology]]"
@@ -71,25 +70,27 @@ related_persons:
   - "[[Andreas Kazamias]]"
   - "[[António Nóvoa]]"
   - "[[Jurgen Schriewer]]"
-  - "[[John Dewey]]"
   - "[[Nicholas Hans]]"
   - "[[Friedrich Schneider]]"
+  - "[[John Dewey]]"
   - "[[Paul Morris]]"
   - "[[Jason Beech]]"
 related_facts:
   - "[[National Institute of Education]]"
   - "[[Comparative Education Society in Europe]]"
+  - "[[Skills Toward Employment and Productivity]]"
+  - "[[CREATES Project]]"
   - "[[PISA]]"
   - "[[Regional University Alliances]]"
 related_arguments:
   - "[[Argument_Mitter_2009_Europe]]"
+  - "[[Argument_Beech_2025_CE]]"
   - "[[Argument_Cowen_2009_CE]]"
   - "[[Argument_Cowen_2009_HistoryCreation]]"
   - "[[Argument_Cowen_2023_CE]]"
   - "[[Argument_Beech_2009_GlobalGarden]]"
   - "[[Argument_Amos_2022_Springer]]"
   - "[[Argument_Zhou_2024_CE]]"
-  - "[[Argument_Beech_2025_CE]]"
 confidence: high
 status: draft
 created: 2026-05-08
@@ -106,7 +107,7 @@ updated: 2026-12-09
 ---
 
 > [!timeline] 生平与职涯
-> - **1990 年代** 长期任职于伦敦大学学院教育学院（IOE），承继[[Michael Sadler|萨德勒]]、汉斯以来的文化主义传统，提出现代／晚期现代教育的双轴比较模型。[[Argument_Mitter_2009_Europe|(Mitter, 2009, pp. 89–90)]]
+> - **1990 年代** 长期任职于伦敦大学学院教育学院（IOE），承继[[Michael Sadler|萨德勒]]、[[Nicholas Hans|汉斯]]以来的文化主义传统，提出现代／晚期现代教育的双轴比较模型。[[Argument_Mitter_2009_Europe|(Mitter, 2009, pp. 89–90)]]
 > - **2000** 担任[[Comparative Education Society in Europe|欧洲比较教育学会]]会长期间，在 *Comparative Education* 发表专论正式奠定教育[[Transitology|转型学]]的定义。[[Argument_Cowen_2009_CE|(Cowen, 2009b, p. 315)]]
 > - **2009** 与[[Andreas Kazamias]]共同主编《比较教育学国际手册》，并在第 2 章系统反思学科史编纂的三重困境，倡导走向[[Comparative History of Comparative Education|比较教育学的比较史]]；同年发表专论提出教育过程的[[Transfer Translation Transformation|3T 框架]]，将“[[Shape-Shifting|形变]]”引入跨国比较。[[Argument_Cowen_2009_HistoryCreation|(Cowen, 2009a, pp. 7–10)]]
 > - **2023** 针对学科陷入的技术官僚管理主义与理论空洞危机发表诊断性文章，呼吁学科回归转移形态学与[[Educated Identity|受教育身份]]的伦理本质，回应人工智能（[[Generative Artificial Intelligence|Artificial Intelligence]]，AI）教学与生态危机等紧迫议题。[[Argument_Cowen_2023_CE|(Cowen, 2023, pp. 326, 330)]]
@@ -128,7 +129,7 @@ updated: 2026-12-09
 >   将关注点转向教育在社会突变与剧变中的动态位置，并界定教育转移在学科实践中的本体地位。
 >   - **代表著作** *Comparing futures or comparing pasts* (2000); *Acting comparatively upon the educational world: puzzles and possibilities* (2006)。（引自 [[Argument_Amos_2022_Springer|Amos, 2022, p. 56]] / [[Argument_Beech_2009_GlobalGarden|Beech, 2009b, p. 341]]）
 >   - **关键概念／方法** [[Transitology|转型学]]、应用比较教育（Applied Comparative Education）。
->   - **阶段转向** 将教育定位为社会剧变中重构过去与未来的力量（呼应[[Vergegenkunft]]概念），明确跨国教育转移始终是应用比较教育的立身之本。
+>   - **阶段转向** 将教育定位为社会剧变中重构过去与未来的力量（呼应[[Vergegenkunft]]概念），明确[[Transnational Education|跨国教育]]转移始终是应用比较教育的立身之本。
 > - **2009 — [[Transfer Translation Transformation|3T 框架]]与[[Comparative History of Comparative Education|比较教育学比较史]]**
 >   同时推进跨国流动的“形变”理论与学科内部史学反思。
 >   - **代表著作** *The transfer, translation, and transformation of educational processes: And their shape-shifting?* (2009); *On History and on The Creation of Comparative Education* (2009)。[[Argument_Cowen_2009_CE|(Cowen, 2009b, pp. 315–327)]][[Argument_Cowen_2009_HistoryCreation|(Cowen, 2009a, pp. 7–10)]]
@@ -137,20 +138,20 @@ updated: 2026-12-09
 > - **2023 — 学科学术与伦理重组**
 >   针对当代大学绩效管理主义的腐蚀与全球生态政治危机，重塑学科道德与智识议程。
 >   - **代表著作** *Comparative education: and now?* (2023)。[[Argument_Cowen_2023_CE|(Cowen, 2023, pp. 326–340)]]
->   - **关键概念／方法** [[Four Sins of Comparative Education|比较教育的四种罪过]]、[[Hierarchy of Future Issues in Comparative Education|未来议题层级]]、[[Deductive Rationality|演绎理性]]、[[Heroic, Strange, and Barbaric|英雄、陌生与野蛮]]、[[Totally Pedagogised Society|全盘教育化社会]]。
+>   - **关键概念／方法** [[Four Sins of Comparative Education|比较教育的四种罪过]]、未来议题层级、[[Deductive Rationality|演绎理性]]、[[Heroic, Strange, and Barbaric|英雄、陌生与野蛮]]、[[Totally Pedagogised Society|全盘教育化社会]]。
 >   - **阶段转向** 批评学科对历史陈词滥调的寄生与对生态、冲突议题的“重大沉默”，提出以转移形态学和[[Educated Identity|受教育身份]]的伦理见证作为重建支点。[[Argument_Beech_2025_CE|(Beech et al., 2025, p. 196)]]
 
 ---
 
 > [!person-thesis] 主张一｜教育理念与政策在跨国流动中必然发生“移动即变形”，比较教育应以 3T 框架追踪转移、转译与转化
-> 考恩拒绝将教育转移视为在封闭国家间原封不动的机械搬运，也反对战后实证主义“作为贷方是善行、借用便无危险”的盲目自信。他以“移动即变形”（As it moves, it morphs）概括跨国教育流动的本质，并将这一过程拆解为空间移动（Transfer）、意义重释（Translation）与权力结构重塑（Transformation）三重阶段，进而追问[[Geometries of Insertion|嵌入几何学]]的规范伦理后果。这一洞察后来成为当代[[Policy Mobility|政策流动]]与[[Topological Spatialisation|拓扑空间化]]研究把握流形扭转与弯曲的重要理论起点。[[Argument_Cowen_2009_CE|(Cowen, 2009b, p. 315)]][[Argument_Beech_2009_GlobalGarden|(Beech, 2009b, pp. 344–345)]][[Argument_Beech_2025_CE|(Beech et al., 2025, p. 187)]]
+> 考恩拒绝将教育转移视为在封闭国家间原封不动的机械搬运，也反对战[[Postpositivism|后实证主义]]“作为贷方是善行、借用便无危险”的盲目自信。他以“移动即变形”（As it moves, it morphs）概括跨国教育流动的本质，并将这一过程拆解为空间移动（Transfer）、意义重释（Translation）与权力结构重塑（Transformation）三重阶段，进而追问[[Geometries of Insertion|嵌入几何学]]的规范伦理后果。这一洞察后来成为当代[[Policy Mobility|政策流动]]与[[Topological Spatialisation|拓扑空间化]]研究把握流形扭转与弯曲的重要理论起点。[[Argument_Cowen_2009_CE|(Cowen, 2009b, p. 315)]][[Argument_Beech_2009_GlobalGarden|(Beech, 2009b, pp. 344–345)]][[Argument_Beech_2025_CE|(Beech et al., 2025, p. 187)]]
 >
 > > [!thesis-quote] *The transfer, translation, and transformation of educational processes* (2009)
 > > 移动即变形。[[Argument_Cowen_2009_CE|(Cowen, 2009b, p. 315)]]
 > >
 > > *As it moves, it morphs.*
 
-> [!person-thesis] 主张二｜战后比较教育长期陷入方法论拜物教与去政治化，必须在学科史与知识社会学层面加以问题化
+> [!person-thesis] 主张二｜战后比较教育长期陷入方法论拜物教与去政治化，必须在学科史与知识社会学层面加以[[Problematisation|问题化]]
 > 考恩指出，20 世纪五六十年代比较教育学极度匮乏实质理论思考，所谓的理论化往往只是强硬方法论话语与流派的建构，文化议题被迫屈从于实证[[Scientific Method|科学方法]]讨论而未得到政治维度的[[Problematisation|问题化]]。这种智识与政治上的自信催生了“贷方行善、借方无害”的迷思，为国际组织及高校咨询部门的跨国扩张铺平了道路。[[Argument_Beech_2009_GlobalGarden|(Beech, 2009b, pp. 344–345)]]
 >
 > > [!thesis-quote] 比奇转述《比较教育与世界体系》（1994）
@@ -164,7 +165,7 @@ updated: 2026-12-09
 > > [!thesis-quote] *Comparative education: and now?* (2023)
 > > 我们积累了过多惯例化的自我合法化方式；是时候摆脱关于我们过去的舒适陈词滥调，注意到未来至少在隐喻意义上已经是现在，而且是紧迫的。我们能否通过对“受教育身份”的追问，给予我们足够的道德清晰性和确定性，来见证我们以“教育”之名对世界上的孩子们做了什么？[[Argument_Cowen_2023_CE|(Cowen, 2023, pp. 326, 336)]]
 > >
-> > *We have accumulated too many routinised ways to legitimate our academic identity; it is time to step away from comfortable clichés about our past; and to notice that the future is, at least metaphorically, now and urgent. ... what is an 'educated identity' – does that give us enough moral clarity and certitude to bear witness about what we do to the children of the world in the name of 'education'?*
+> > *We have accumulated too many routinised ways to legitimate our academic identity; it is time to [[Skills Toward Employment and Productivity|step]] away from comfortable clichés about our past; and to notice that the future is, at least metaphorically, now and urgent. ... what is an 'educated identity' – does that give us enough moral clarity and certitude to bear witness about what we do to the children of the world in the name of 'education'?*
 
 ---
 
@@ -176,12 +177,12 @@ updated: 2026-12-09
 > [!citation-card] 比奇论考恩对学术重商主义与高校海外咨询扩张的批判定性
 > 考恩早在 1996 年就指出，许多国家的大学面临着必须设法补充政府拨款的巨大改革压力。这种财政处境促发了类似十六世纪以来推动欧洲帝国主义开拓新市场的重商主义（mercantilism）：英国等国的高校设立专门的国际发展部门，以强烈的制度激励奔赴欠发达国家开辟咨询市场，将[[School Effectiveness|学校效能]]与绩效方案打包为商业咨询方案，成为推动全球教育政策转移的新型强力行动者。[[Argument_Beech_2009_GlobalGarden|(Beech, 2009b, pp. 342–343)]]
 >
-> *...the current situation in the financing of universities in places such as the UK creates compelling incentives for the 'colonisation' of new markets in which to sell consultancy, especially in the less 'developed' countries...*
+> *...the current situation in the financing of universities in places such as the UK [[CREATES Project|creates]] compelling incentives for the 'colonisation' of new markets in which to sell consultancy, especially in the less 'developed' countries...*
 
 ---
 
 > [!influence-path] 影响路径
-> - **理论路径** [[Transitology|转型学]]与[[Transfer Translation Transformation|3T 框架]]已经成为比较教育学和全球教育[[Policy Mobility|政策流动]]的经典理论基础，将学界关注点从政策的行政成败拉回对本土意义[[Shape-Shifting|形变]]与权力解构的批判审视，并为当代[[Topological Spatialisation|拓扑空间化]]和[[Beyond-Human Spatialities|超越人类空间性]]转向提供直接的问题意识。[[Argument_Beech_2025_CE|(Beech et al., 2025, pp. 187, 196)]]
+> - **理论路径** [[Transitology|转型学]]与[[Transfer Translation Transformation|3T 框架]]已经成为比较教育学和全球教育[[Policy Mobility|政策流动]]的经典理论基础，将学界关注点从政策的行政成败拉回对本土意义[[Shape-Shifting|形变]]与权力解构的批判审视，并为当代[[Topological Spatialisation|拓扑空间化]]和超越人类空间性转向提供直接的问题意识。[[Argument_Beech_2025_CE|(Beech et al., 2025, pp. 187, 196)]]
 > - **政策与咨询批判** 极力抵制将比较教育简化为服务[[Policy Borrowing|政策借用]]和[[PISA|国际学生评估项目]]（PISA）等国际评测的技术官僚“[[Policy Science in Comparative Education|政策科学]]”；揭示高校由公共财政紧缩诱发的“学术重商主义”海外咨询输出倾向。
 > - **跨国传播与应用** 3T 框架被广泛应用于分析包括[[John Dewey|杜威]]思想在民国中国的本土转译与碎片化[[Assemblage|组装]]等教育史与[[Comparative Policy Analysis|比较政策分析]]中。[[Argument_Zhou_2024_CE|(Zhou & Westberg, 2024, p. 611)]]
 
@@ -196,7 +197,7 @@ updated: 2026-12-09
 
 > [!person-network] 关系网络
 > - **学术传承与合作学者** [[Paul Morris]] — 共同致力于[[Neoliberalism|新自由主义]]全球测试（[[PISA]]）与[[Policy Science in Comparative Education|政策科学]]的意识形态解构。
-> - **学术传承与思想拓展** [[Jason Beech|杰森·比奇]] — UCL IOE 门生、合作学者与《手册》撰稿人，将考恩的[[Transfer Translation Transformation|3T 框架]]、学术重商主义与转移批判深化为全球教育[[Champ|场域]]五位置[[Discourse|话语]]流通模型，并在 2025 年进一步以考恩的形变命题与“重大沉默”之问拓展比较教育空间理论。[[Argument_Beech_2009_GlobalGarden|(Beech, 2009b, pp. 341–345)]][[Argument_Beech_2025_CE|(Beech et al., 2025, pp. 187, 196)]]
+> - **学术传承与思想拓展** [[Jason Beech|杰森·比奇]] — UCL IOE 门生、合作学者与《手册》撰稿人，将考恩的[[Transfer Translation Transformation|3T 框架]]、学术重商主义与转移批判深化为全球教育[[Champ|场域]]五位置[[Discourse|话语]]流通模型，并在 2025 年进一步以考恩的形变命题与“重大沉默”之问拓展比较[[Educational Space|教育空间]]理论。[[Argument_Beech_2009_GlobalGarden|(Beech, 2009b, pp. 341–345)]][[Argument_Beech_2025_CE|(Beech et al., 2025, pp. 187, 196)]]
 > - **学术前人 / 纪念对象** [[Andreas Kazamias]] — 继承了其人文主义比较教育与历史社会学关切，但在 2023 年批评了学界将 Kazamias “哲学先知化”以逃避现实政治与方法论创新的倾向。[[Argument_Cowen_2023_CE|(Cowen, 2023, p. 327)]]
 > - **史学评价者与学会同行** [[Wolfgang Mitter]] — 界定考恩在欧洲比较教育文化主义主干中的当代代表地位，并共同主编与撰写《比较教育学国际手册》（2009）。
 

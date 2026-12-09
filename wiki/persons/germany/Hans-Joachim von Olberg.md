@@ -11,10 +11,10 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 19
-person_related_level: 1
-person_related_stars: "⭐"
-person_related_color: "#dbeafe"
+person_related_count: 20
+person_related_level: 2
+person_related_stars: "⭐⭐"
+person_related_color: "#e0e7ff"
 born: "c. 1950"
 died: ""
 lifespan: "c. 1950–至今"
@@ -28,6 +28,7 @@ related_concepts:
   - "[[Evidence-Based Teaching]]"
   - "[[Epistemology]]"
   - "[[Empirische Unterrichtsforschung]]"
+  - "[[Wissensformen der Didaktik]]"
   - "[[Bildung]]"
   - "[[Didaktik]]"
   - "[[Philosophical Aesthetics]]"
@@ -52,7 +53,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-11-25
-updated: 2026-11-25
+updated: 2026-12-09
 ---
 
 ---
@@ -63,7 +64,7 @@ updated: 2026-11-25
 > - **代表贡献** 剖析教育科学教学论的经验研究缺口（2004），并从跨大西洋教学论史、弗里德里希·W. 克朗（Friedrich W. Kron）范围分类与四层教学知识结构出发，评判[[Evidence-Based Teaching|循证教学]]的学理定位（2014）。[[Argument_VonOlberg_2014_GeneralDidactics|(von Olberg, 2014, pp. 51, 61–65)]]
 
 > [!citation-card] 人物定位的关键来源
-> 教学的实证基础必须超越所有已发表实验[[Intervention Research|干预研究]]中的[[Effect Size|效应量]]汇总，进一步纳入关于教学的[[Qualitative Research|定性研究]]，并自主开展关于所有教学知识形式在日常教学中如何被运用的研究，以及在教师职业培养传记进程中作为优质教学基础的教学专业知识如何生成的研究。[[Argument_VonOlberg_2014_GeneralDidactics|(von Olberg, 2014, p. 64)]]
+> 教学的实证基础必须超越所有已发表实验[[Intervention Research|干预研究]]中的[[Effect Size|效应量]]汇总，进一步纳入关于教学的[[Qualitative Research|定性研究]]，并自主开展关于所有[[Wissensformen der Didaktik|教学知识形式]]在日常教学中如何被运用的研究，以及在教师职业培养传记进程中作为优质教学基础的教学专业知识如何生成的研究。[[Argument_VonOlberg_2014_GeneralDidactics|(von Olberg, 2014, p. 64)]]
 >
 > *Fundierung von didaktischem Handeln durch Empirie hätte also über die Auswertung von Effektstärken in allen bislang publizierten experimentellen Interventionsstudien hinaus auch qualitative Studien über Unterricht zu berücksichtigen und selbst Forschung zur Verwendung von allen didaktischen Wissensformen im Unterrichtsalltag sowie zur Genese von didaktisch-professionellem Wissen als Basis guten Unterrichts im biografischen Prozess beruflicher [[Bildung]] von Lehrkräften zu betreiben.*
 

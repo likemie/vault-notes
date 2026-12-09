@@ -7,7 +7,7 @@ title: "Argument_Pant_2014_VisibleEvidence"
 argument_key: "Argument_Pant_2014_VisibleEvidence"
 argument_display_title: "Visible Evidence? Eine methodisch orientierte Auseinandersetzung mit John Hatties Meta-Metaanalysen"
 argument_kind: "book-chapter"
-argument_related_count: 63
+argument_related_count: 65
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -72,6 +72,7 @@ related_concepts:
   - "[[Grade Retention]]"
   - "[[Zone of Desired Effects]]"
   - "[[Research Utilization]]"
+  - "[[Decade-by-Findings Interaction]]"
   - "[[Hypothesis]]"
   - "[[Problem Solving]]"
 related_methods:
@@ -97,13 +98,14 @@ related_facts:
   - "[[German Translation of Visible Learning]]"
   - "[[Federal Ministry of Education and Research]]"
 related_arguments:
+  - "[[Argument_Berliner_2002_ER]]"
   - "[[Argument_Snook_2009_NZJES]]"
   - "[[Argument_Terhart_2011_JCS]]"
   - "[[Argument_Terhart_2014_HolyGrail]]"
   - "[[Argument_Brugelmann_2014_LocalPractice]]"
 status: active
 created: 2026-12-04
-updated: 2026-12-05
+updated: 2026-12-09
 ---
 
 > [!question]
@@ -122,14 +124,14 @@ updated: 2026-12-05
 > [!framework-table] 理论工具箱
 > | 理论工具 | 解释功能 |
 > |---|---|
-> | **教育研究三重复杂性特征**<br>Berliner (2002) | 提出多重情境效应、普遍交互作用与发现短半衰期三项特征，论证教育领域的什么有效问题在[[Epistemology\|认识论]]上根本区别于生物医学的单因素疗效验证。（pp. 135–136） |
+> | **教育研究三重复杂性特征**<br>[[Argument_Berliner_2002_ER\|Berliner (2002)]] | 提出多重情境效应、普遍交互作用与发现短半衰期三项特征，论证教育领域的什么有效问题在[[Epistemology\|认识论]]上根本区别于生物医学的单因素疗效验证。（pp. 135–136） |
 > | **科恩 $d$ 指数与加权聚合规范**<br>[[Jacob Cohen\|Cohen]] (1988); Beelmann and Bliesener (1994) | 阐明标准化[[Effect Size\|效应量]] $d$ 的组间差与组内异质性构成、按样本量加权的精度逻辑及同质性/高方差下的解释分岔。（pp. 137–138） |
 > | **元分析调节与探索定位**<br>[[Tina Seidel\|Seidel]] and [[Richard J. Shavelson\|Shavelson]] (2007) | 界定教学效能元分析的核心任务在于捕捉情境与结果差异、呈现细致的调节发现，以取代对单一真实教学效应的追寻。（p. 138） |
 > | **最佳证据综合（Best Evidence Synthesis）**<br>[[Robert Slavin\|Slavin]] (2008) | 主张将元分析汇总结论与方法严谨的高水平单篇研究交叉比对，借此规避双变量简化引发的因果误判。（p. 139） |
 > | **可见教学与激活者/促进者模型**<br>[[Visible Learning]] / [[Teacher as Activator]] | 作为哈蒂整理 138 项影响因素的解释框架，以师生双向视角转换与[[Feedback\|反馈]]为核心，将教师行为区分为激活者（activator）与促进者（facilitator）。（pp. 140–141） |
 
 > [!warrant]- 理论如何支撑论证
-> [[Hans Anand Pant|汉斯·阿南德·潘特]]（Hans Anand Pant）的论证分三层推进：首先借助[[David Berliner|戴维·伯林纳]]（David Berliner）关于教育研究三重复杂性的论述（Berliner, 2002），破除将生物医学随机对照疗效标准直接套用到课堂教学的前提；其次结合雅各布·科恩（Jacob Cohen）的效应量定义（Cohen, 1988）、赛德尔与沙维尔森（Seidel & Shavelson, 2007）的调节分析定位及斯拉文（Slavin, 2008）的最佳证据综合思路，确立异质性调节分析与研究规模加权两项检验标准，并以家庭作业多层研究展示双变量汇总的简化代价；最后用这两项标准逐一审计《可见的学习》的二阶汇总程序、标准误计算与激活者模型，揭示其原则表态与统计实践之间的断层。（pp. 135–145）
+> [[Hans Anand Pant|汉斯·阿南德·潘特]]（Hans Anand Pant）的论证分三层推进：首先借助[[David Berliner|戴维·伯林纳]]（David Berliner）关于教育研究三重复杂性的论述（[[Argument_Berliner_2002_ER|Berliner, 2002]]），破除将生物医学随机对照疗效标准直接套用到课堂教学的前提；其次结合雅各布·科恩（Jacob Cohen）的效应量定义（Cohen, 1988）、赛德尔与沙维尔森（Seidel & Shavelson, 2007）的调节分析定位及斯拉文（Slavin, 2008）的最佳证据综合思路，确立异质性调节分析与研究规模加权两项检验标准，并以家庭作业多层研究展示双变量汇总的简化代价；最后用这两项标准逐一审计《可见的学习》的二阶汇总程序、标准误计算与激活者模型，揭示其原则表态与统计实践之间的断层。（pp. 135–145）
 
 ---
 
@@ -145,7 +147,7 @@ updated: 2026-12-05
 > | 样本层面 | 构成 |
 > |---|---|
 > | **评析[[Document\|文献]]** | Hattie (2009)《可见的学习》（涵盖 800 余项元分析与 138 项影响因素）、Hattie (2012) 教师版（扩充至 150 项因素）及 Beywl 与 Zierer 译介的[[German Translation of Visible Learning\|德文修订版]] Hattie (2013)。（pp. 134, 140） |
-> | **参照[[Document\|文献]]** | Berliner (2002)、Beelmann and Bliesener (1994)、Cohen (1988)、Seidel and Shavelson (2007)、Slavin (2008)、Cooper et al. (2006)、Trautwein et al. (2009)、Borman et al. (2003)、Klauer and Phye (2008)、[[Argument_Snook_2009_NZJES\|Snook et al. (2009)]]。（pp. 135–146） |
+> | **参照[[Document\|文献]]** | [[Argument_Berliner_2002_ER\|Berliner (2002)]]、Beelmann and Bliesener (1994)、Cohen (1988)、Seidel and Shavelson (2007)、Slavin (2008)、Cooper et al. (2006)、Trautwein et al. (2009)、Borman et al. (2003)、Klauer and Phye (2008)、[[Argument_Snook_2009_NZJES\|Snook et al. (2009)]]。（pp. 135–146） |
 > | **出版背景** | 最初为德国[[Federal Ministry of Education and Research\|联邦教育与研究部]]（Bundesministerium für Bildung und Forschung, BMBF）会议文集《教育研究 2020：挑战与前景》（*Bildungsforschung 2020 – Herausforderungen und Perspektiven*）撰写，收入《哈蒂研究讨论》时作了删节与修订。（p. 134, fn. 1） |
 
 ---
@@ -339,7 +341,7 @@ updated: 2026-12-05
 ---
 
 > [!finding-cards] 核心发现
-> 1. **教育与生物医学的证据分野** 多重情境效应、普遍交互作用与发现短半衰期决定了教育元分析无法照搬生物医学的单因素疗效验证逻辑，而应以调节分析、探索性描述与破除政治迷思为核心功能。（pp. 135–138, 144–145）
+> 1. **教育与生物医学的证据分野** 多重情境效应、普遍交互作用与[[Decade-by-Findings Interaction|发现短半衰期]]决定了教育元分析无法照搬生物医学的单因素疗效验证逻辑，而应以调节分析、探索性描述与破除政治迷思为核心功能。（pp. 135–138, 144–145）
 > 2. **双变量汇总的简化代价** 效应量 $d$ 的双变量结构常迫使元分析排除更精细的多层纵向原始研究；家庭作业案例（Cooper et al., 2006 对比 Trautwein et al., 2009）证明忽视分析层级与学校轨道、先前成绩等调节变量会诱发因果反转与误判。（pp. 138–139）
 > 3. **《可见的学习》二阶操作的质控断层** 哈蒂在二阶聚合中省略元分析间异质性披露与调节检验、对标准误作无加权忽略处理，且未按原始研究数加权，致使[[Direct Instruction|直接教学]]加权重算后由 $d = 0.59$ 跌至 $d = 0.39$（低于 $d = 0.40$ 门槛），并存在[[Inductive Teaching|归纳教学]]数值矛盾（$0.06$ 对比 $0.33$，遗漏 Klauer & Phye, 2008）。（pp. 141–144）
 > 4. **标准共识与打破证据垄断** 高度敏感的效应量排行榜不应未经方法评注直接交付政策与实践使用；教育界应确立量化综合行业标准、提升使用者方法素养并打破元分析对教育证据的垄断。（pp. 144–145）

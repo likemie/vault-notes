@@ -9,7 +9,7 @@ aliases:
 summary: "主张教育实践与政策决策应建立在严格的因果识别研究证据之上的政策与实践运动，核心争议在于实验因果识别、知识可迁移性、专业判断与地方语境之间如何平衡"
 type: concept
 domain: "educational-policy-reform"
-related_count: 185
+related_count: 186
 related_level: 18
 related_stars: "💎💎💎💎💎💎"
 related_color: "#ddd6fe"
@@ -137,6 +137,7 @@ related_persons:
   - "[[Nancy Cartwright]]"
   - "[[Dylan Wiliam]]"
   - "[[Alvin Goldman]]"
+  - "[[Nicholas Hans]]"
   - "[[David Hargreaves]]"
   - "[[Bronwyn Davies]]"
   - "[[Christof Wecker]]"
@@ -215,7 +216,7 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-05-01'
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 ---
@@ -365,7 +366,7 @@ updated: 2026-12-08
 > **医学类比的本体论不合理性与[[Transfer Science|转移科学]]诉求** 将医学研究成果机械套用于教育领域在本体论上极不合理。医学研究对象具有较高的生理[[Homophily|同质性]]与[[External Validity|可推广性]]，而教育科学面对的是高度情境化且复杂的教育实践。清算中心预设了单向理性的线性供给假设，无法解决基层学校的[[Absorptive Capacity|吸收能力]]赤字；教育科学必须超越被动清算，走向深植于双向对话的转移科学（[[Transfer Science|Transferwissenschaft]]）。[[Argument_Manitius_vanHolt_2019_BzS|(Manitius & van Holt, 2019, pp. 10–13)]]
 
 > [!claim] Brügelmann
-> **循证医学三维平衡模型的窄化与[[Practitioner Enquiry|教师探究]]主体性** 汉斯·布吕格尔曼（Hans Brügelmann）指出，倡导循证教育的阵营常以医学为标杆指责教育缺乏科学性，然而这一类比普遍建立在对循证医学经典原则的严重窄化之上。依据戴维·萨克特（Sackett et al., 2000）的经典界定，循证医学是将当前最佳研究证据、临床专业知识以及患者个人价值观相互整合的实践过程；现场权衡决策的主体始终是身处一线的医师，实践经验与患者视界在地位上与科研结论平起平坐。教育领域的循证倡导者抽空了教师临床专长与学生独特价值，将宏观统计均值推演为自上而下的行政指令。真正的循证要求确立一线教师的课堂探究主体地位，将教师在本土课堂开展的累积性个案追踪与[[Reflexivity|反思性]]实验作为检验宏观理论假说的最终试金石。[[Argument_Brugelmann_2014_LocalPractice|(Brügelmann, 2014, pp. 45–47)]]
+> **循证医学三维平衡模型的窄化与[[Practitioner Enquiry|教师探究]]主体性** [[Nicholas Hans|汉斯]]·布吕格尔曼（Hans Brügelmann）指出，倡导循证教育的阵营常以医学为标杆指责教育缺乏科学性，然而这一类比普遍建立在对循证医学经典原则的严重窄化之上。依据戴维·萨克特（Sackett et al., 2000）的经典界定，循证医学是将当前最佳研究证据、临床专业知识以及患者个人价值观相互整合的实践过程；现场权衡决策的主体始终是身处一线的医师，实践经验与患者视界在地位上与科研结论平起平坐。教育领域的循证倡导者抽空了教师临床专长与学生独特价值，将宏观统计均值推演为自上而下的行政指令。真正的循证要求确立一线教师的课堂探究主体地位，将教师在本土课堂开展的累积性个案追踪与[[Reflexivity|反思性]]实验作为检验宏观理论假说的最终试金石。[[Argument_Brugelmann_2014_LocalPractice|(Brügelmann, 2014, pp. 45–47)]]
 
 ---
 

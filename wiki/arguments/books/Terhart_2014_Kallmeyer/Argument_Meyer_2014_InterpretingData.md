@@ -7,7 +7,7 @@ title: "Argument_Meyer_2014_InterpretingData"
 argument_key: "Argument_Meyer_2014_InterpretingData"
 argument_display_title: "Auf den Unterricht kommt es an! Hatties Daten deuten lernen"
 argument_kind: "book-chapter"
-argument_related_count: 65
+argument_related_count: 66
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -80,6 +80,7 @@ related_concepts:
   - "[[Constructivist Paradigm]]"
   - "[[Reflexivity]]"
   - "[[Subject Didactics]]"
+  - "[[Reliability]]"
 related_theories:
   - "[[Three Basic Dimensions of Teaching Quality]]"
 related_methods:
@@ -108,7 +109,7 @@ related_arguments:
   - "[[Argument_Terhart_2011_JCS]]"
 status: active
 created: 2026-12-02
-updated: 2026-12-05
+updated: 2026-12-09
 ---
 
 > [!question]
@@ -388,7 +389,7 @@ updated: 2026-12-05
 
 > [!finding-cards] 核心发现
 > 1. **读数据先看具体语境** 德语区掀起的哈蒂热夹杂着省心和自我印证心理，但效应量只测查既有教学现状，既测不出教法潜能，也推导不出教育规范，读每个数字都须放回研究和课堂语境。
-> 2. **抓深层功夫、守三分混交林** 重组 150 项变量证实，教师可信度（$d = 0.90$）与形成性评价（$d = 0.90$）、课堂讨论（$d = 0.82$）等软性深层互动明显强过表层组织形式；学校应保持直接、合作与个别化三种基本形式的三分均等，并给各自配置专属学习脚手架。
+> 2. **抓深层功夫、守三分混交林** 重组 150 项变量证实，教师可[[Reliability|信度]]（$d = 0.90$）与形成性评价（$d = 0.90$）、课堂讨论（$d = 0.82$）等软性深层互动明显强过表层组织形式；学校应保持直接、合作与个别化三种基本形式的三分均等，并给各自配置专属学习脚手架。
 > 3. **用教学论补缺、靠反思成长** 补齐哈蒂体系在内容挑选、民主教育与师生关系上的空白，须引入克拉夫基教学分析与教育重构模型；践行自我影响评估有赖教师在行动反思螺旋中更新个人教学理论，并借由一二阶段融合培养制度保障教师自主试错空间。
 
 > [!stat-cards]- 核心数据

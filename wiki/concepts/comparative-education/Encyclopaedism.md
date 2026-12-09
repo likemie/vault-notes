@@ -5,7 +5,7 @@ aliases:
 summary: "一种以广泛覆盖既定学科知识和准确复现事实为通识教育标准的课程范式，可解释多科目课程的浅层学习、考试反拨以及能力改革中旧有分科结构的延续。"
 type: concept
 domain: "comparative-education"
-related_count: 21
+related_count: 24
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -17,10 +17,12 @@ tags:
 related_concepts:
   - "[[General Education]]"
   - "[[Paradigm]]"
+  - "[[Curricular Form]]"
   - "[[Educated Identity]]"
   - "[[Recontextualization]]"
   - "[[Paradigmatic Learning]]"
   - "[[International Baccalaureate]]"
+  - "[[Ability-Driven Education]]"
   - "[[Encyclopaedic Definition of Knowledge]]"
   - "[[Discourse]]"
   - "[[Theory of Knowledge]]"
@@ -34,6 +36,7 @@ related_persons:
   - "[[Jason Beech]]"
   - "[[Nicholas Hans]]"
 related_facts:
+  - "[[Gymnasium]]"
   - "[[OECD]]"
   - "[[World Bank]]"
   - "[[UNESCO]]"
@@ -44,7 +47,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-06-09
-updated: 2026-11-11
+updated: 2026-12-09
 ---
 
 ---
@@ -52,7 +55,7 @@ updated: 2026-11-11
 > [!def] Encyclopaedism
 > 百科全书主义（Encyclopaedism）是一种以广泛覆盖既定知识为[[General Education\|通识教育]]标准的课程[[Paradigm\|范式]]。知识按离散学科分类，课程通过增加科目和内容扩大覆盖范围，教师传递事实与预先组织的解释，考试要求学生准确复现。它既指一种知识观，也指由多科目课程、短课时、记忆性教学和内容型考试相互强化的制度形态。[[Argument_Beech_2009_CE\|Beech (2009a, pp. 347–348, 354–356)]]；[[Argument_Peterson_1987_OpenCourt_Ch03\|Peterson (1987, pp. 38–39, 43–44)]]
 
-> [!concept-lens] 知识观、课程形态与分析用途
+> [!concept-lens] 知识观、[[Curricular Form|课程形态]]与分析用途
 > - **含义** 通识性来自学生接触的学科和事实范围，受教育程度因而容易由知道多少内容来衡量。
 > - **课程机制** 学科持续增加，每科获得的时间随之缩短；内容覆盖、教师讲授、记忆复现和考试抽查共同维持这种课程。
 > - **分析用途** 可用于识别欧陆及拉丁美洲教育传统中的深层课程惯性，也能解释政策宣称转向能力或跨学科以后，旧有分科结构为何仍会保留。
@@ -72,7 +75,7 @@ updated: 2026-11-11
 > | **教学与评价** | 教师传递既定信息，学生记忆并在考试中复现，答案边界较明确。 | 深度较高，但考试压力使未计分的通识经验被挤压。 | 学生在范例或情境任务中运用证据、解释和判断；评价关注理解、表现与迁移。 |
 > | **主要风险** | 广度挤压深度，事实与教师预制解释成为难以运用的惰性观念。 | 深度以牺牲跨领域经验为代价。 | 选材必然留下知识空白；教师若仍追求完整覆盖，课程会重新百科全书化。 |
 >
-> 欧洲课程传统与[[International Baccalaureate\|国际文凭]]（International Baccalaureate，IB）的比较见 [[Argument_Peterson_1987_OpenCourt_Ch03\|Peterson (1987, pp. 38–45)]]；百科全书主义与能力导向教育（Competency-Based Education）的比较见 [[Argument_Beech_2009_CE\|Beech (2009a, pp. 353–356)]]。
+> 欧洲课程传统与[[International Baccalaureate\|国际文凭]]（International Baccalaureate，IB）的比较见 [[Argument_Peterson_1987_OpenCourt_Ch03\|Peterson (1987, pp. 38–45)]]；百科全书主义与[[Ability-Driven Education|能力导向教育]]（Competency-Based Education）的比较见 [[Argument_Beech_2009_CE\|Beech (2009a, pp. 353–356)]]。
 
 ---
 
@@ -83,7 +86,7 @@ updated: 2026-11-11
 > - **制度惯性** 科目建制、教师专长、课表和考试已经围绕分科内容形成。能力改革即使采用跨学科语言，也可能在领域内部完整保留原有科目。[[Argument_Beech_2009_CE\|Beech (2009a, pp. 356–357)]]
 
 > [!chain-link] 从课程扩张到浅层学习
-> **通识等于广泛知识**使课程不断增加学科和内容。**总时间有限**使每科只能分得少量课时，学生在相互无关的内容间频繁切换。**考试需要从庞大范围中抽查**又推动教师预先整理可复现的信息和解释。学习最终集中于短期记忆，学生缺少把学科方法转化为个人判断并应用于新情境的时间。德国文理中学在高峰时期形成十三科课程，每科每周仅一至两课时，集中呈现了这条机制链。[[Argument_Peterson_1987_OpenCourt_Ch03\|Peterson (1987, pp. 38–39)]]
+> **通识等于广泛知识**使课程不断增加学科和内容。**总时间有限**使每科只能分得少量课时，学生在相互无关的内容间频繁切换。**考试需要从庞大范围中抽查**又推动教师预先整理可复现的信息和解释。学习最终集中于短期记忆，学生缺少把学科方法转化为个人判断并应用于新情境的时间。德国[[Gymnasium|文理中学]]在高峰时期形成十三科课程，每科每周仅一至两课时，集中呈现了这条机制链。[[Argument_Peterson_1987_OpenCourt_Ch03\|Peterson (1987, pp. 38–39)]]
 
 ---
 

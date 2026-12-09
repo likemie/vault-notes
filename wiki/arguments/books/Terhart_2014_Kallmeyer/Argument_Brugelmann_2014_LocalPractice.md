@@ -7,7 +7,7 @@ title: "Argument_Brugelmann_2014_LocalPractice"
 argument_key: "Argument_Brugelmann_2014_LocalPractice"
 argument_display_title: "Gilt nach Hattie: Je häufiger, desto besser? Zur Bedeutung von „Evidenzbasierung“ für pädagogisches Handeln vor Ort"
 argument_kind: "book-chapter"
-argument_related_count: 35
+argument_related_count: 37
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#fef3c7"
@@ -44,23 +44,25 @@ related_concepts:
   - "[[Teacher-as-Researcher]]"
   - "[[Practical Epistemology]]"
   - "[[Critique of Evidence-Based Education]]"
+  - "[[Evidence-Based Medicine]]"
   - "[[Positivism]]"
   - "[[Document]]"
+  - "[[Multi-Grade Classes]]"
   - "[[Immigrant Status]]"
-  - "[[Alienation]]"
   - "[[Individualised Instruction]]"
   - "[[Hypothesis]]"
   - "[[Variable]]"
   - "[[Inquiry-Based Learning]]"
+  - "[[Instructional Design]]"
   - "[[Student Attitude]]"
   - "[[Learner Autonomy]]"
   - "[[Task Structure]]"
   - "[[Academic Achievement]]"
   - "[[Evidence-Based Education]]"
   - "[[Clinical Trial]]"
+  - "[[Alienation]]"
   - "[[Reflexivity]]"
   - "[[Falsification]]"
-  - "[[Typicality]]"
 related_persons:
   - "[[John Hattie]]"
   - "[[Andreas Helmke]]"
@@ -75,7 +77,7 @@ related_facts:
   - "[[Gesamtschule]]"
 status: completed
 created: 2026-11-24
-updated: 2026-12-01
+updated: 2026-12-09
 ---
 
 ---
@@ -105,7 +107,7 @@ updated: 2026-12-01
 > | **[[Teacher-as-Researcher\|教师即研究者理论]]**<br>Teacher-as-Researcher (Stenhouse) | 逆转外部宏观研究与本土实践的科层等级，将一线经验与个案检验确立为评判科学证据真实效能的试金石。 |
 
 > [!warrant]- 理论如何支撑论证
-> 均值陷阱与课程测不准原理阐明了[[Meta-meta-analysis|二阶元分析]]所追求的大样本统计概括与微观课堂教学决策之间的尺度错位。教学情境交互理论与实施保真度理论进一步破除了教学方法可以脱离具体内容与情境进行客体中立评价的技术主义假象。循证医学三要素平衡模型将临床经验与患者意愿确立为与科研证据平等的决策支柱，进而依托教师即研究者理论完成从自上而下技术控制到实践者反思探究的[[Epistemology|认识论]]重构。
+> 均值陷阱与课程测不准原理阐明了[[Meta-meta-analysis|二阶元分析]]所追求的大样本统计概括与微观课堂教学决策之间的尺度错位。教学情境交互理论与实施保真度理论进一步破除了教学方法可以脱离具体内容与情境进行客体中立评价的技术主义假象。[[Evidence-Based Medicine|循证医学]]三要素平衡模型将临床经验与患者意愿确立为与科研证据平等的决策支柱，进而依托教师即研究者理论完成从自上而下技术控制到实践者反思探究的[[Epistemology|认识论]]重构。
 
 ---
 
@@ -116,14 +118,14 @@ updated: 2026-12-01
 > |---|---|
 > | **概念批判与认识论解构**<br>Conceptual Critique | 深度审视[[Meta-meta-analysis\|二阶元分析]]背后的[[Positivism\|实证主义]][[Epistemology\|认识论假设]]，解构频数越高则指导效力越强的量化技术归纳逻辑。 |
 > | **典型案例对质分析**<br>Counter-Case Confrontation | 选取德国小学由写促读教学法与汉堡书写测试（Hamburger Schreibprobe, HSP）的一线实证追踪案例，对质实证研究者提出的普遍禁止令。 |
-> | **跨学科范式比照**<br>Cross-Disciplinary Comparison | 比照循证医学（Evidence-Based Medicine, EBM）原始定义原则与临床决策逻辑，剖析教育学界对医学类比的机械误读与教条化倾向。 |
+> | **跨学科范式比照**<br>Cross-Disciplinary Comparison | 比照[[Evidence-Based Medicine\|循证医学]]（Evidence-Based Medicine, EBM）原始定义原则与临床决策逻辑，剖析教育学界对医学类比的机械误读与教条化倾向。 |
 > | **治理尺度边界划分**<br>Governance Demarcation | 比照宏观政策规划与微观教学执行的信息需求差异，划定中央统筹决策与一线自主裁量的合理边界。 |
 
 > [!sample-panel]- 样本与材料快照
 > | 样本层面 | 构成 |
 > |---|---|
 > | **审读书目** | 审读哈蒂（2009, 2013）《[[Visible Learning\|可见的学习]]》及其德文编译本（Beywl & Zierer 译注版）、800 余项[[Meta-analysis\|元分析]]综合及德语区关联争鸣[[Document\|文献]]。 |
-> | **经验材料** | 涵盖德国小学混合年级班级汉堡书写测试（HSP）标准化测验追踪数据、跨年级教学个案与计算机辅助教学（Computer-Assisted Instruction, CAI）元分析历史跨度样本。 |
+> | **经验材料** | 涵盖德国小学混合年级班级汉堡书写测试（HSP）标准化测验追踪数据、[[Multi-Grade Classes\|跨年级教学]]个案与计算机辅助教学（Computer-Assisted Instruction, CAI）元分析历史跨度样本。 |
 > | **文献跨度** | 跨越 1960 年代至 2010 年代，涵盖普通教学论（Rumpf, Bauersfeld）、循证医学早期文献（Sackett et al.）与当代实证反思。 |
 
 ---
@@ -163,7 +165,7 @@ updated: 2026-12-01
 > 德语区狩猎谚语有云：左偏一枪、右偏一枪，平均正中靶心（Weidmannsregel）。若在教育决策中迷信大样本统计平均，就会抹杀微观个案的真实成效。教育探究应当从抽象追问何种方法有效（Was wirkt?）转向具体审视何时何法在何种情境下对何人有效（Wann wirkt was für wen?）(p. 40)。
 
 > [!sub-claim] 2. 宏观统计概览必然以牺牲微观课堂细节为代价
-> [[Andreas Helmke|安德烈亚斯·赫尔姆克]]（Helmke, 2013, pp. 12–13; p. 40）将从大样本均值推导个案强制指令的方法论漏洞界定为均值陷阱（Durchschnittsfalle）。大样本统计成果至多提供一种专业举证参考（Beweislast），要求实践者在选择差[[Alienation|异化]]方案时给出情境说明，不能充当剥夺一线教学探索的刚性禁令。海因里希·鲍尔斯费尔德（Bauersfeld, 1972, p. 243; p. 40）提出的课程测不准原理（curriculare Unschärferelation）揭示了这一认知局限：
+> [[Andreas Helmke|安德烈亚斯·赫尔姆克]]（Helmke, 2013, pp. 12–13; p. 40）将从大样本均值推导个案强制指令的方法论漏洞界定为均值陷阱（Durchschnittsfalle）。大样本统计成果至多提供一种专业举证参考（Beweislast），要求实践者在选择差异化方案时给出情境说明，不能充当剥夺一线教学探索的刚性禁令。海因里希·鲍尔斯费尔德（Bauersfeld, 1972, p. 243; p. 40）提出的课程测不准原理（curriculare Unschärferelation）揭示了这一认知局限：
 
 > [!tension] 全景概览与微观聚焦的[[Epistemology|认识论]]变焦张力
 > - **宏观广角视界** 能够呈现宽广的森林全貌，便于教育政策制定者掌握宏观频率分布与概率估计，代价是抹杀具体树木的纹理与生境细节 (pp. 40–41)。
@@ -192,7 +194,7 @@ updated: 2026-12-01
 > [!row-contrast] 二阶元分析遮蔽微观真实效能的六重系统性缺陷 (pp. 42–44)
 > | 缺陷维度 | 缺陷机制与具体表现 | 真实课堂后果 |
 > |---|---|---|
-> | **概念外延异质化** | 同一方法标签（如小组合作、[[Inquiry-Based Learning\|探究学习]]、计算机辅助教学）包含截然不同的教学形态与软件类型 (pp. 42–43)。 | 独坐微机房、全班面对交互白板与便携笔记本自主探究被合并同类项，掩盖具体教学设计的关键作用。 |
+> | **概念外延异质化** | 同一方法标签（如小组合作、[[Inquiry-Based Learning\|探究学习]]、计算机辅助教学）包含截然不同的教学形态与软件类型 (pp. 42–43)。 | 独坐微机房、全班面对交互白板与便携笔记本自主探究被合并同类项，掩盖具体[[Instructional Design\|教学设计]]的关键作用。 |
 > | **成就测度极度窄化** | 仅收录标准化纸笔测验可测得的主干学科认知成绩，跨学科素养、[[Student Attitude\|学习态度]]、长远成效全盘缺席 (p. 43)。 | 无法反映教育促进学生全面成长与人格健全的深层价值。 |
 > | **测试格式引发偏差** | 采用字词图画配对、选词填空或文本问答等不同格式测定阅读素养，儿童表现出截然不同的成绩分布 (pp. 43–44)。 | 单一技能上的优势无法换算为综合素养，不同题型的合并导致效能数值虚假同质化。 |
 > | **完全脱离实施保真度** | 原始研究普遍未曾检验教学干预在实施过程中的真实遵循程度（Konzepttreue），抹杀教师素养与信念动机 (p. 43)。 | 测量到的往往是未按规范实施的劣质操作，却将其归咎于教学法本身无效。 |
@@ -200,7 +202,7 @@ updated: 2026-12-01
 > | **组内方差被粗暴抹杀** | 仅聚焦于不同方法之间的均值对比，忽视同一方法内部展现出的巨大效应离散度（Streuung）(p. 42, p. 44)。 | 组内变异远超组间均值差异，抽象优劣排序彻底失去实践指导价值。 |
 
 > [!sub-claim] 3. 哈蒂的数据体系对同类教学的评价自相矛盾
-> 德语区学者在引述哈蒂效应排名时产生显著分歧。[[Andreas Helmke|安德烈亚斯·赫尔姆克]]（Helmke, 2012; p. 44）警告学界切忌据此推导出叫停开放教学的轻率结论，但[[Olaf Köller|奥拉夫·克勒]]（Köller, 2012a, p. 1; p. 44）仍据此宣称开放教学（offener Unterricht）与跨年级教学缺乏显著学业促学效果。然而哈蒂所收录的开放教学元分析均源于数十年以前的英语国家文献，无法反映当代欧洲开放教学的实践演进 (Peschel, 2002, 2003, 2013; Brügelmann, 2009; pp. 44–45)。更为关键的是，哈蒂自身的数据体系内部存在评价标准的自相矛盾：
+> 德语区学者在引述哈蒂效应排名时产生显著分歧。[[Andreas Helmke|安德烈亚斯·赫尔姆克]]（Helmke, 2012; p. 44）警告学界切忌据此推导出叫停开放教学的轻率结论，但[[Olaf Köller|奥拉夫·克勒]]（Köller, 2012a, p. 1; p. 44）仍据此宣称开放教学（offener Unterricht）与[[Multi-Grade Classes|跨年级教学]]缺乏显著学业促学效果。然而哈蒂所收录的开放教学元分析均源于数十年以前的英语国家文献，无法反映当代欧洲开放教学的实践演进 (Peschel, 2002, 2003, 2013; Brügelmann, 2009; pp. 44–45)。更为关键的是，哈蒂自身的数据体系内部存在评价标准的自相矛盾：
 
 > [!contrast-table] 哈蒂指标谱系内部开放教学与人本主义教学的不可调和数据对立 (pp. 44–45)
 > | 比较维度 | 哈蒂排名中的开放教学指标 | 哈蒂报告中的以人为本或非指导性教学指标 |
@@ -214,10 +216,10 @@ updated: 2026-12-01
 ---
 
 > [!claim|step] 论证步骤三　真正的循证必须确立一线教师的课堂探究主体地位 (pp. 45–47)
-> 倡导[[Evidence-Based Education|循证教育]]的阵营热衷于将现代医学树立为专业标杆，然而这一类比普遍建立在对循证医学经典原则的严重窄化之上；唯有重建实践者的探究主体地位，才能实现证据与实践的有机融合。
+> 倡导[[Evidence-Based Education|循证教育]]的阵营热衷于将现代医学树立为专业标杆，然而这一类比普遍建立在对[[Evidence-Based Medicine|循证医学]]经典原则的严重窄化之上；唯有重建实践者的探究主体地位，才能实现证据与实践的有机融合。
 
 > [!sub-claim] 1. 循证医学经典原则要求临床经验与科研证据平起平坐
-> 倡导者常以医学为标杆指责教育实践缺乏科学专业性 (p. 45)。然而在临床医学内部，单纯依托大样本均值开展诊疗决策同样饱受争议 (Weßling, 2011; Albrecht, 2012; p. 45)。即便某种新药在[[Clinical Trial|临床试验]]中以 85% 的胜率优于对照组药物，专业医生仍须审慎评估每位患者的个体特质以保留差异化方案；诊疗过程必须考量患者的身体指标（体重、肝功能状态、血压）、急性诱因（肠胃不适、生活压力）以及医患互动中的信任与心理效应 (pp. 45–46)。
+> 倡导者常以医学为标杆指责教育实践缺乏科学专业性 (p. 45)。然而在临床医学内部，单纯依托大样本均值开展诊疗决策同样饱受争议 (Weßling, 2011; Albrecht, 2012; p. 45)。即便某种新药在[[Clinical Trial|临床试验]]中以 85% 的胜率优于对照组药物，专业医生仍须审慎评估每位患者的个体特质以保留差[[Alienation|异化]]方案；诊疗过程必须考量患者的身体指标（体重、肝功能状态、血压）、急性诱因（肠胃不适、生活压力）以及医患互动中的信任与心理效应 (pp. 45–46)。
 
 > [!framework-table] 戴维·萨克特（Sackett et al., 2000）循证医学三维平衡模型
 > | 构成支柱 | 核心内涵与实践要求 | 对教育循证的修正启示 |
@@ -292,7 +294,7 @@ updated: 2026-12-01
 > [!citation-card] 伦普夫论教学活动的不可客体中立性
 > 教学是高度依附于情境的复杂活动，无法进行客体中立观察；师生作为积极的意义建构者，在主体意向与情境脉络的深度交织中共同形塑教学成效。
 >
-> *Sachneutrale Unterrichtsbeobachtung: Unterricht ist eben nicht „sachneutral“ zu erfassen... Die Auswertung von Großstudien bestimmt die Fragestellung, dem Einzelfall in seiner [[Typicality|Besonderheit]] kann man mit allgemeinen Aussagen und Regelungen nur sehr eingeschränkt gerecht werden.* (Rumpf, 1969; cit. p. 40, p. 42)
+> *Sachneutrale Unterrichtsbeobachtung: Unterricht ist eben nicht „sachneutral“ zu erfassen... Die Auswertung von Großstudien bestimmt die Fragestellung, dem Einzelfall in seiner Besonderheit kann man mit allgemeinen Aussagen und Regelungen nur sehr eingeschränkt gerecht werden.* (Rumpf, 1969; cit. p. 40, p. 42)
 
 ---
 

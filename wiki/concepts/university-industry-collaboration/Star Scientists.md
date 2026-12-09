@@ -8,7 +8,7 @@ aliases:
 summary: "指在颠覆性科学突破与国家重大战略工程中掌握不可编码隐性专有知识（自然知识资本）并享有崇高学术声望的极少数领军学者。该理论揭示了明星科学家在技术早期倾向于构建专有壁垒、需公共代理人网络撮合；在成熟期易形成注意力锁定与范式垄断；同时在国家战略史上构成了技术共和国政权与科学界深度结盟的核心中枢。"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 48
+related_count: 49
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -50,6 +50,7 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[J. Robert Oppenheimer]]"
+  - "[[Nicholas Hans]]"
   - "[[Dwight D. Eisenhower]]"
   - "[[Alexander Karp]]"
   - "[[Nicholas Zamiska]]"
@@ -77,7 +78,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-04
-updated: 2026-11-14
+updated: 2026-12-09
 ---
 
 ---
@@ -91,7 +92,7 @@ updated: 2026-11-14
 > - **行为特征** 在技术演进初期，明星科学家往往天然具有构建学术圈子、保护专有工艺诀窍的防御倾向；在国家危机时刻，其崇高公信力使之能直接参与国家最高战略咨询并驱动体制敏捷变革。
 
 > [!citation-card|notitle] 明星科学家与国家最高决策层的深度互信
-> 1930年代末[[J. Robert Oppenheimer|奥本海默]]及其数十位同侪的崛起，将科学家和工程师牢固地确立在美国核心生活与民主制度防卫的中枢。1957年10月苏联发射人造卫星后不久，诺贝尔物理学奖得主汉斯·贝特与伊西多·拉比在白宫面见[[Dwight D. Eisenhower|艾森豪威尔]]总统。拉比直言，只要赋予科学家真正的战略权威，科学界随时准备倾力相助。艾森豪威尔当即对助手下令确保落实，并在次年迅速创设了[[National Aeronautics and Space Administration|国家航空航天局]]与总统科学顾问体制。政治领袖与明星科学家之间在当时享有深厚而直接的战略互信。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch01|(Karp & Zamiska, 2025, pp. 7–8)]]
+> 1930年代末[[J. Robert Oppenheimer|奥本海默]]及其数十位同侪的崛起，将科学家和工程师牢固地确立在美国核心生活与民主制度防卫的中枢。1957年10月苏联发射人造卫星后不久，诺贝尔物理学奖得主[[Nicholas Hans|汉斯]]·贝特与伊西多·拉比在白宫面见[[Dwight D. Eisenhower|艾森豪威尔]]总统。拉比直言，只要赋予科学家真正的战略权威，科学界随时准备倾力相助。艾森豪威尔当即对助手下令确保落实，并在次年迅速创设了[[National Aeronautics and Space Administration|国家航空航天局]]与总统科学顾问体制。政治领袖与明星科学家之间在当时享有深厚而直接的战略互信。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch01|(Karp & Zamiska, 2025, pp. 7–8)]]
 >
 > *The [[Research in Schools Evaluation|RISE]] of J. Robert Oppenheimer and dozens of his colleagues in the late 1930s only further situated scientists and engineers at the heart of American life and the defense of the democratic experiment. There was a closeness, and significant degree of trust, in the relationships between political leaders and the scientists on whom they relied for guidance and direction.*
 

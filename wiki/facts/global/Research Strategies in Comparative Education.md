@@ -13,7 +13,7 @@ subtype: event
 region: global
 fact_region: "global"
 fact_kind: "event"
-fact_related_count: 23
+fact_related_count: 26
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#fef3c7"
@@ -27,7 +27,9 @@ related_concepts:
   - "[[Scientific Method]]"
   - "[[Knowledge Production]]"
   - "[[International Education]]"
+  - "[[Document]]"
   - "[[Literature Review]]"
+  - "[[Champ]]"
   - "[[Positivism]]"
   - "[[Paradigm]]"
   - "[[Discourse]]"
@@ -48,6 +50,7 @@ related_instruments: []
 related_persons:
   - "[[Val D. Rust]]"
   - "[[Isaac Kandel]]"
+  - "[[Nicholas Hans]]"
 related_facts:
   - "[[Comparative and International Education Society]]"
 related_arguments:
@@ -55,7 +58,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-01
-updated: 2026-12-01
+updated: 2026-12-09
 ---
 
 ---
@@ -72,7 +75,7 @@ updated: 2026-12-01
 ---
 
 > [!dev-timeline] 调查推进历程
-> - **1990年代中 — 研究设计与期刊全样本抽取** 确定以英美主流比较教育三大旗舰刊物——《比较教育评论》（*Comparative Education Review*, CER）、《比较教育》（*Comparative Education*, CE）以及《[[International Education|国际教育]]发展杂志》（*International Journal of Educational Development*, IJED）为分析对象，建立跨越三十余年的刊载文献全息数据库。
+> - **1990年代中 — 研究设计与期刊全样本抽取** 确定以英美主流比较教育三大旗舰刊物——《比较教育评论》（*Comparative Education Review*, CER）、《比较教育》（*Comparative Education*, CE）以及《[[International Education|国际教育]]发展杂志》（*International Journal of Educational Development*, IJED）为分析对象，建立跨越三十余年的刊载[[Document|文献]]全息数据库。
 > - **1996–1998 — 编码开发与实证[[Content Analysis|内容分析]]** 制定涵盖研究设计类型、数据搜集手段（一手访谈、[[Ethnography|民族志]]、观察、[[Questionnaire|问卷]]、[[Primary and Secondary Documents|二手文献]]）、数据分析策略（定性解释、[[Descriptive Analysis|描述统计]]、高级推断统计）及母学科认同的严密类目体系，实施多轮双盲编码与评分者一致性校准。
 > - **1999 — 调查报告发表与国际反响** 成果以《比较教育中的研究策略》（*Research Strategies in Comparative Education*）为题在 CER 刊发，引发全球比较教育学界关于学科方法论转型的热烈讨论。[[Argument_Rust_2009_Reflections|Rust et al. (2009, p. 136 注 6)]]
 > - **2000年代至今 — 学科史引据标准** 该调查数据成为此后二十余年间各类比较教育教科书、学术手册及总统演说中评述战后学科演变不可绕过的权威量化基准。
@@ -82,7 +85,7 @@ updated: 2026-12-01
 > [!citation-card] 拉斯特论比较教育研究策略调查的核心发现
 > 尽管几十年前的数据收集研究策略基本局限于[[Literature Review|文献综述]]和历史资料，但随着时间的推移，它们急剧增加。所谓文献综述，我们指的是仅凭[[Primary and Secondary Documents|二手文献]]展开论证的研究，因此可被视为阐释性文章。而更为常规的社会科学进路，如访谈、[[Ethnography|民族志]]、[[Participant Observation|参与观察]]、[[Questionnaire|问卷调查]]以及其他类型的[[Fieldwork|田野研究]]，均呈现出极为显著的激增。[[Argument_Rust_2009_Reflections|Rust et al. (2009, pp. 130–131)]]
 >
-> *"Although data collection research strategies several decades ago were limited to literature reviews and historical data, they increased dramatically over time. By literature reviews, we mean studies that are argued on the basis of secondary literature and could therefore be seen as interpretive essays. The more conventional social science approaches, such as interviews, ethnographies, participation/observation, questionnaires, and other types of field research has increased dramatically (see Rust et al., 1999)."*
+> *"Although data collection research strategies several decades ago were limited to literature reviews and historical data, they increased dramatically over time. By literature reviews, we mean studies that are argued on the basis of secondary literature and could therefore be seen as interpretive essays. The more conventional social science approaches, such as interviews, ethnographies, participation/observation, questionnaires, and other types of [[Champ|field]] research has increased dramatically (see Rust et al., 1999)."*
 
 ---
 
@@ -100,7 +103,7 @@ updated: 2026-12-01
 
 > [!tension] [[Scientific Method|经验科学]]化的成熟标志 vs. 人文历史底色的消解忧虑
 > - **实证科学派（蓝方）** 欢呼调查结果证实了比较教育学历经数十年艰苦努力，终于彻底摆脱业余见闻与主观漫谈，成熟为一门具备现代社科严密研究设计与可验证[[Evidence Standards|证据标准]]的合法科学。
-> - **人文批判派（红方）** 担忧非实证思辨文章的大幅减少意味着学科失去了早期[[Isaac Kandel|坎德尔]]、汉斯等人深厚的哲学宏大关照与历史批判反思力，可能导致学科沦为沉溺于琐碎技术指标与去语境化统计测度的新[[Positivism|实证主义]]附庸。[[Argument_Rust_2009_Reflections|Rust et al. (2009, pp. 129, 131)]]
+> - **人文批判派（红方）** 担忧非实证思辨文章的大幅减少意味着学科失去了早期[[Isaac Kandel|坎德尔]]、[[Nicholas Hans|汉斯]]等人深厚的哲学宏大关照与历史批判反思力，可能导致学科沦为沉溺于琐碎技术指标与去语境化统计测度的新[[Positivism|实证主义]]附庸。[[Argument_Rust_2009_Reflections|Rust et al. (2009, pp. 129, 131)]]
 
 > [!warning] 适用边界
 > 该调查样本仅覆盖英语世界主流同行评审核心期刊，未能完全涵括非英语国家（如德语、法语、中文圈）本土期刊中可能更为持久的人文历史与教学论思辨传统。

@@ -9,7 +9,7 @@ title: "Argument_OConnor_2020_AJLL"
 argument_key: "Argument_OConnor_2020_AJLL"
 argument_display_title: "Visible Learning and whole language: revisiting the 'garbage in, garbage out' problem"
 argument_kind: "journal-article"
-argument_related_count: 34
+argument_related_count: 35
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#dbeafe"
@@ -39,6 +39,7 @@ related_concepts:
   - "[[Language Experience Approach]]"
   - "[[Document]]"
   - "[[Socioeconomic Status]]"
+  - "[[Student Attitude]]"
   - "[[Adjunct Aids]]"
   - "[[Positivism]]"
   - "[[Class Size]]"
@@ -68,7 +69,7 @@ sources:
 part_of: ''
 status: draft
 created: '2026-05-03'
-updated: 2026-11-19
+updated: 2026-12-09
 year: 2020
 doi: ""
 citation_aliases:
@@ -179,7 +180,7 @@ citation_aliases:
 
 > [!warning] 第一作者威廉·杰恩斯的宗教与右翼政治镜头
 > 第一作者 威廉·杰恩斯（William H. Jeynes） 是一位福音派传教士，与美国共和党保守派关系密切（曾位列特朗普教育部长候选名单），他公开表示其进入学术界是为了在公立学校施加基督教影响力。
-> 1990 年代反全语言运动正是由美国宗教右翼发起并促成了强制拼读的政策。哈蒂对如此明显的作者潜在偏见（研究者“透镜”）采取了完全忽视的态度。
+> 1990 年代反全语言运动正是由美国宗教右翼发起并促成了强制拼读的政策。哈蒂对如此明显的作者潜在偏见（研究者“透镜”）采取了完全忽视的[[Student Attitude|态度]]。
 
 > [!warrant]- 推理桥梁
 > 哈蒂极力主张研究者的“透镜”对数据选择的影响，却在面对一个具有强烈保守派宗教与政治背景作者所做的、存在重大计算争议且结果极其反常的元分析时，放弃了基本的学术警惕，直接将其纳入算术平均，这说明哈蒂自身具有选择性接受数据的先验倾向。

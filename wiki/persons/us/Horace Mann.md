@@ -9,6 +9,11 @@ type: person
 cssclasses:
   - person-page
 nationality: us
+person_region: "us"
+person_related_count: 37
+person_related_level: 3
+person_related_stars: "💎"
+person_related_color: "#ede9fe"
 born: "1796"
 died: "1859"
 lifespan: "1796–1859"
@@ -18,19 +23,55 @@ tags:
   - theme/common-school
   - region/us
 related_arguments:
-  - "[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings]]"
   - "[[Argument_Kazamias_2009_HistoricalReflections]]"
-  - "[[Argument_Rust_2009_Reflections]]"
-  - "[[Argument_Beech_2009_GlobalGarden]]"
   - "[[Argument_Cowen_2023_CE]]"
+  - "[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings]]"
+  - "[[Argument_Beech_2009_GlobalGarden]]"
+  - "[[Argument_Rust_2009_Reflections]]"
+related_concepts:
+  - "[[Scholiocentric Approach]]"
+  - "[[Normal School]]"
+  - "[[Popular Education]]"
+  - "[[Rote Learning]]"
+  - "[[Policy Borrowing]]"
+  - "[[Educational Meliorism]]"
+  - "[[Discourse]]"
+  - "[[Auslandspadagogik]]"
+  - "[[Paradigm]]"
+  - "[[Unit of Analysis]]"
+  - "[[Epistemology]]"
+  - "[[Inclusive Education]]"
+  - "[[Postpositivism]]"
+  - "[[Influences Across Cultures]]"
+  - "[[Protean Episteme]]"
+  - "[[Knowledge Production]]"
+related_theories:
+  - "[[Situative Perspective]]"
+related_persons:
+  - "[[Victor Cousin]]"
+  - "[[Henry Barnard]]"
+  - "[[Johann Heinrich Pestalozzi]]"
+  - "[[Benjamin Franklin]]"
+  - "[[Calvin Stowe]]"
+  - "[[Andreas Kazamias]]"
+  - "[[Val D. Rust]]"
+  - "[[Jason Beech]]"
+  - "[[Michael Sadler]]"
+related_facts:
+  - "[[United States Congress]]"
+  - "[[Common School Movement]]"
+  - "[[Seventh Annual Report of the Massachusetts Board of Education]]"
+  - "[[Boston Schoolmasters Controversy]]"
+  - "[[Grammar School]]"
+  - "[[European Education]]"
 confidence: high
 status: completed
 created: '2026-09-06'
-updated: '2026-12-09'
+updated: 2026-12-09
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 美国 19 世纪自由共和主义社会改革家、政治家与律师，马萨诸塞州教育委员会首任秘书（1837–1848）、美国国会众议员（1848–1853）、安提阿学院首任校长（1853–1859），美国公立学校运动（[[Common School Movement]]）核心领袖。
+> - **身份位置** 美国 19 世纪自由共和主义社会改革家、政治家与律师，马萨诸塞州教育委员会首任秘书（1837–1848）、[[United States Congress|美国国会]]众议员（1848–1853）、安提阿学院首任校长（1853–1859），美国公立学校运动（[[Common School Movement]]）核心领袖。
 > - **核心角色** 比较教育第一重论述代际（启蒙准科学与行政改良代际）美洲代表；与[[Victor Cousin|维克多·库森]]、[[Henry Barnard|亨利·巴纳德]]共同形成“[[Scholiocentric Approach|以校为中心]]”（Scholiocentric）描述性考察外国办学经验、并以之作为游说立法机关和争取公共财政建立国民学校体系之政治合法化依据（Legitimating Rationale）的模式（[[Argument_Kazamias_2009_HistoricalReflections|Kazamias, 2009a, pp. 140–141]]; [[Argument_Cowen_2023_CE|Cowen, 2023, p. 331]]）。
 > - **代表贡献** 推动建立由公共税收维持、面向全体平民且无宗派偏见的公共学校；创立马萨诸塞州列克星敦全美首所州立公立[[Normal School|师范学校]]（1839）；发表《[[Seventh Annual Report of the Massachusetts Board of Education|第七次年度报告]]》（1844），系统考察欧洲与普鲁士初等学校并推行[[Johann Heinrich Pestalozzi|裴斯泰洛齐]]直观教学法与温和人道纪律。
 
@@ -42,7 +83,7 @@ updated: '2026-12-09'
 ---
 
 > [!timeline] 生平与职涯
-> - **1796** 出生于马萨诸塞州富兰克林农户，靠自学考入布朗大学并以优等生毕业，后入读利奇菲尔德法学院成为执业律师。
+> - **1796** 出生于马萨诸塞州[[Benjamin Franklin|富兰克林]]农户，靠自学考入布朗大学并以优等生毕业，后入读利奇菲尔德法学院成为执业律师。
 > - **1827–1837** 步入政坛，历任马萨诸塞州众议员与参议院议长，推动设立伍斯特州立精神病院等人道主义改革法案。
 > - **1837** 接受任命出任马萨诸塞州教育委员会首任秘书，创办并主编《普通学校学报》（*Common School Journal*）（[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|Kaloyannaki & Kazamias, 2009, p. 31]]）。
 > - **1839** 在马萨诸塞州列克星敦建立全美第一所由州资助的公立[[Normal School|师范学校]]，开启美国教师职业专业化进程。
@@ -70,7 +111,7 @@ updated: '2026-12-09'
 ---
 
 > [!person-thesis] 主张一｜普及公共教育是自由共和政体存续的唯一基石，公共学校是消弭阶层固化的“伟大平等发生器”
-> 曼主张知识在民众中的普遍分配是自由共和政体存续的前提：自由与愚昧无法共存，任何宪政架构若缺乏普及大众教育，都难以抵御寡头僭政或民粹动荡。公共学校由全社会共同纳税与管理，让富人与穷人子弟同室受教，超越阶层与财富界限，因而是“全人类境况最伟大的平等发生器”（Cremin, 1957, p. 7；Downs, 1974, p. 88；[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|Kaloyannaki & Kazamias, 2009, pp. 31–32]]）。
+> 曼主张知识在民众中的普遍分配是自由共和政体存续的前提：自由与愚昧无法共存，任何宪政架构若缺乏普及大众教育，都难以抵御寡头僭政或民粹动荡。公共学校由全社会共同纳税与管理，让富人与穷人子弟同室受教，超越阶层与财富界限，成为“全人类境况最伟大的平等发生器”（Cremin, 1957, p. 7；Downs, 1974, p. 88；[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|Kaloyannaki & Kazamias, 2009, pp. 31–32]]）。
 >
 > > [!thesis-quote] 《第十二次年度报告》（1848，克雷明转述）
 > > 曼深刻理解自由、大众教育与共和政府之间的内在必然关联：一个国家无法在愚昧无知中长久维系自由，全民普及教育是共和政府赖以安身立命的唯一基石（[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|Kaloyannaki & Kazamias, 2009, p. 32]]，引 Cremin, 1957, p. 7）。
@@ -86,10 +127,10 @@ updated: '2026-12-09'
 > > *The celebrity of institutions in foreign countries had attracted his attention, filling him with 'an intensive desire of knowing whether, in any respect, those institutions were superior to our own; and if anything were found in them worthy of adoption, of transferring it for our improvement' ... Of first importance to Mann was to find 'beacons' to terrify as well as lights to guide.*
 
 > [!person-thesis] 主张三｜美洲改革者的海外借用实质在于构建推进国内公共教育立法的政治合法化依据
-> 针对美国联邦分权与民主协商体制，曼考察欧陆教育实绩的核心目的有别于[[Marc-Antoine Jullien|朱利安]]或[[Victor Cousin|库森]]式的制度移植，而是将域外优良办学成果转译为国内改革的“政治合法化依据”（legitimating rationales），用以击溃国内保守学监与宗派势力的阻挠，游说州立法机关拨款建立公税公立学校（[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|Kaloyannaki & Kazamias, 2009, p. 34]]）。
+> 针对美国联邦分权与民主协商体制，曼考察欧陆教育实绩的核心目的有别于朱利安或[[Victor Cousin|库森]]式的制度移植，主要在于将域外优良办学成果转译为国内改革的“政治合法化依据”（legitimating rationales），用以击溃国内保守学监与宗派势力的阻挠，游说州立法机关拨款建立公税公立学校（[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|Kaloyannaki & Kazamias, 2009, p. 34]]）。
 >
 > > [!thesis-quote] 卡洛扬纳基与卡扎米亚斯论美洲借用机制的实质（2009）
-> > 与欧洲人一样，美国的决策者和行政官员同样受到从海外汲取有益教训之愿望的驱动，但其目的有别于朱利安和[[Victor Cousin|库森]]所理解的教育借用或制度移植；美国的[[Educational Meliorism|改良主义]]者远赴海外寻找教训，主要是为了将其用作推进美国国家公共教育改革的合法化依据（[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|Kaloyannaki & Kazamias, 2009, p. 34]]）。
+> > 与欧洲人一样，美国的决策者和行政官员同样受到从海外汲取有益教训之愿望的驱动，但其目的有别于朱利安和[[Victor Cousin|库森]]所理解的[[Policy Borrowing|教育借用]]或制度移植；美国的[[Educational Meliorism|改良主义]]者远赴海外寻找教训，主要是为了将其用作推进美国国家公共教育改革的合法化依据（[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|Kaloyannaki & Kazamias, 2009, p. 34]]）。
 > >
 > > *It is, of course, the case that, like the Europeans, the American policy-makers and administrators were motivated 'by a desire to gain useful lessons from abroad', but not for the purpose of 'educational borrowing' or 'transplantation' as understood by Jullien and Cousin. It would be more accurate to say that the American meliorists sought 'lessons' from abroad to use as legitimating rationales for the reform of national public education in the United States.*
 
@@ -151,7 +192,7 @@ updated: '2026-12-09'
 > > - **Horace Mann (1837–1848)** 论证儿童受教育是不可剥夺的权利，公税公立学校是消除宗派攻讦、弥合贫富鸿沟的公共制度。
 
 > [!critique] 批评索引
-> - [[Argument_Rust_2009_Reflections|Rust et al. (2009)]] — 驳斥战后实证主义派将 19 世纪曼等人的跨大西洋考察贬为粗糙游记的断裂叙事，确立其作为[[Policy Borrowing|政策借用]]与[[Influences Across Cultures|跨文化影响]]实证史学源流的地位（pp. 124–126）。
+> - [[Argument_Rust_2009_Reflections|Rust et al. (2009)]] — 驳斥战[[Postpositivism|后实证主义]]派将 19 世纪曼等人的跨大西洋考察贬为粗糙游记的断裂叙事，确立其作为[[Policy Borrowing|政策借用]]与[[Influences Across Cultures|跨文化影响]]实证史学源流的地位（pp. 124–126）。
 
 > [!warning] 未解问题与边界
 > - **新教文化偏向与多元文化张力** 曼构想的“超宗派基督教共同道德”植根于新英格兰自由派新教语境；随着 19 世纪中后期天主教移民涌入，这一理念遭到天主教会的抗议，最终推动美国公立教育走向更严格的政教分离。

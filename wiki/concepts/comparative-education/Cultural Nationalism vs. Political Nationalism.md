@@ -9,10 +9,10 @@ aliases:
 summary: "比较教育学在两次世界大战之间形成的政治哲学二元类型学，深刻区分以国家强权、意识形态灌输与政治极权动员为特征的政治民族主义，与以文化传统传承、公民健全心智发展及国际主义理解为导向的文化民族主义。"
 type: concept
 domain: "comparative-education"
-related_count: 19
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 21
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - comparative-education
   - political-philosophy
@@ -21,9 +21,11 @@ tags:
   - internationalism
 related_concepts:
   - "[[Nationalism]]"
+  - "[[Sittlichkeit]]"
   - "[[Cosmopolitanism]]"
   - "[[National Character]]"
   - "[[Disciplina and Doctrina]]"
+  - "[[Student Attitude]]"
   - "[[Democratic Education]]"
   - "[[Bildung]]"
   - "[[Academic Freedom]]"
@@ -48,13 +50,13 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-07
-updated: 2026-11-15
+updated: 2026-12-09
 ---
 
 ---
 
 > [!def] Cultural Nationalism vs. Political Nationalism
-> **文化[[Nationalism|民族主义]]与政治民族主义（Cultural Nationalism vs. Political Nationalism）** 是指[[Isaac Kandel\|艾萨克·坎德尔]]在 20 世纪 30 至 40 年代直面欧洲极权主义扩张与世界大战危机时确立的比较教育政治哲学核心类型学区分。**政治民族主义**将国家抽象为主权目的本身与外在强权，依托国家官僚机器推行军国主义、侵略性排外狂热与教条化意识形态灌输，将学校完全降格为政权进行政治动员与控制臣民的工具；**文化民族主义**则植根于民族独特的语言文学、艺术遗产与伦理生活传统，以滋养个体内在整全人格（教化）与保障公民文化自由为旨归。坎德尔明确指出，唯有依靠文化民族主义对本国精神传统的深度自觉，人类才能建立起超越狭隘沙文主义、真正建立在彼此欣赏与尊重之上的良性国际主义秩序。[[Argument_Kazamias_2009_ForgottenThemes\|(Kandel, 1933; Herzog, 1960; Kazamias, 2009, p. 49, 引自 Kazamias, 2009b)]]
+> **文化[[Nationalism|民族主义]]与政治民族主义（Cultural Nationalism vs. Political Nationalism）** 是指[[Isaac Kandel\|艾萨克·坎德尔]]在 20 世纪 30 至 40 年代直面欧洲极权主义扩张与世界大战危机时确立的比较教育政治哲学核心类型学区分。**政治民族主义**将国家抽象为主权目的本身与外在强权，依托国家官僚机器推行军国主义、侵略性排外狂热与教条化意识形态灌输，将学校完全降格为政权进行政治动员与控制臣民的工具；**文化民族主义**则植根于民族独特的语言文学、艺术遗产与[[Sittlichkeit|伦理生活]]传统，以滋养个体内在整全人格（教化）与保障公民文化自由为旨归。坎德尔明确指出，唯有依靠文化民族主义对本国精神传统的深度自觉，人类才能建立起超越狭隘沙文主义、真正建立在彼此欣赏与尊重之上的良性国际主义秩序。[[Argument_Kazamias_2009_ForgottenThemes\|(Kandel, 1933; Herzog, 1960; Kazamias, 2009, p. 49, 引自 Kazamias, 2009b)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 指向民族国家教育体系中两种根本截然相反的价值取向与政治哲学逻辑：将教育作为国家政权的政治动员工具，还是作为涵养民族文化精神与个体自由的培育土壤。
@@ -79,7 +81,7 @@ updated: 2026-11-15
 > | **国家角色** | 国家作为全民族文化传统的受托人与文明环境的保障者 | 国家作为至高无上的绝对实体与垄断一切权力的极权巨兽 |
 > | **教育使命** | 培育具有批判理性、道德自觉与文化素养的健全公民（教化） | 实施政治[[Disciplina and Doctrina\|规训]]、神话灌输与盲从动员，制造意识形态工具人 |
 > | **对待个性** | 高度尊重个体自由、个人责任与思想学术多元性 | 彻底扼杀个性自主，视个人为国家机器上微不足道的齿轮零件 |
-> | **国际态度** | 抱持开放、欣赏与反思的包容姿态，走向建设性国际主义 | 充满军国主义傲慢、排外狂热与地缘掠夺冲动，滑向战争与撕裂 |
+> | **国际[[Student Attitude\|态度]]** | 抱持开放、欣赏与反思的包容姿态，走向建设性国际主义 | 充满军国主义傲慢、排外狂热与地缘掠夺冲动，滑向战争与撕裂 |
 > | **典型案例** | 战前英格兰与法国自由[[Democratic Education\|民主教育]]；纽曼与阿诺德的博雅传统 | 纳粹德国《纳粹的塑造》、法西斯意大利与斯大林主义极权教育 |
 
 ---

@@ -8,7 +8,7 @@ aliases:
 summary: "指 1970 年代中叶以降，由于战后实证主义单一全包容科学范式在治理现实、物理学量子转向与后现代思潮中全面破裂，比较教育学演进为多个理论学派、研究取向与多元真理体制并存竞争的复数化学科格局。"
 type: concept
 domain: "comparative-education"
-related_count: 32
+related_count: 34
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -29,10 +29,12 @@ related_concepts:
   - "[[Agendas of Attention]]"
   - "[[Policy Borrowing]]"
   - "[[Geopolitics]]"
+  - "[[Mimesis]]"
   - "[[Grand Theory]]"
   - "[[Social Science as Legitimation Alibi]]"
   - "[[Creativity]]"
   - "[[Falsification]]"
+  - "[[Verschulung]]"
   - "[[Spatial Sortings]]"
   - "[[Champ]]"
   - "[[Ontology]]"
@@ -60,7 +62,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-08
-updated: 2026-11-03
+updated: 2026-12-09
 ---
 
 ---
@@ -95,10 +97,10 @@ updated: 2026-11-03
 
 > [!feature] 单一全包容[[Paradigm\|范式]]衰落与复数化演进的三重机制
 > - **现实治理承诺的全面破灭** 实证科学规划与量化技术曾许诺带来社会公正、阶层流动、持续经济增长并消除不发达，但 1970 年代西方经济滞胀与第三世界危机的冷酷现实粉碎了这些保证，证明实证科学规划方案有别于万无一失（Husén, 1982; [[Argument_Mattheou_2009_ScientificParadigm\|Mattheou, 2009, p. 68]]）。
-> - **自然科学量子[[Epistemology\|认识论]]转向** 自然科学内部的范式转换直接动摇了社会科学[[Positivism\|实证主义]]的合法性基石；量子力学表明“上帝可能确实掷骰子”，自然界底层秩序充斥着不确定性与混沌而非机械铁律；既然物理学尚且如此，模仿物理学经验铁律的比较教育学便丧失了独尊霸权的认识论依据（[[Argument_Mattheou_2009_ScientificParadigm\|Mattheou, 2009, p. 68]]）。
+> - **自然科学量子[[Epistemology\|认识论]]转向** 自然科学内部的范式转换直接动摇了社会科学[[Positivism\|实证主义]]的合法性基石；量子力学表明“上帝可能确实掷骰子”，自然界底层秩序充斥着不确定性与混沌而非机械铁律；既然物理学尚且如此，[[Mimesis|模仿]]物理学经验铁律的比较教育学便丧失了独尊霸权的认识论依据（[[Argument_Mattheou_2009_ScientificParadigm\|Mattheou, 2009, p. 68]]）。
 > - **后现代学术气候与真理体制探索** [[Grand Theory\|宏大理论]]（Grand Theories）被后现代思潮降解为宏大叙事（Grand Narratives），定性、参与式、主观性进路获得了同等的学术正当性，驱使学者打破实证主义垄断，转而探索多元真理体制（Regimes of Truth, Altbach, 1991; [[Argument_Mattheou_2009_ScientificParadigm\|Mattheou, 2009, p. 68]]）。
 
-> [!citation-card] 汉斯的大厦隐喻：比较教育学科演进的建筑学空间剖析
+> [!citation-card] [[Nicholas Hans|汉斯]]的大厦隐喻：比较教育学科演进的建筑学空间剖析
 > [[Nicholas Hans\|尼古拉斯·汉斯]]（Nicholas Hans, 1958）曾指出每个国家的教育系统都对应一座包含不同历史时期建筑风格的复杂大厦……希腊学者迪米特里奥斯·马修（Dimitrios Mattheou）将该隐喻推广至比较教育学科本身：先驱在 19 世纪借用的泥沼中奠基，后继者用新的“科学技术”建造看似更坚固的庄园；此后不断林立不同风格的新建筑。大厦的部分居所从一开始就被政策制定者占据（充当[[Social Science as Legitimation Alibi\|合法化借口]]），而其余部分则始终掌握在学术共同体手中，构成了批判、创新思维与[[Creativity\|创造力]]的栖息地，是人类探索真理与学问（episteme）的殿堂。[[Argument_Mattheou_2009_ScientificParadigm\|(Mattheou, 2009, pp. 69–70)]]
 >
 > *Referring to the development of national systems of education Hans had argued that every system corresponds to a complex edifice of various architectural styles, each related to the historical period its different apartments were built... Ever since, new buildings have been erected, each following different architectural styles... From the very beginning some of those buildings were occupied by tenants related to policy making. Yet the rest remain in the hands of the academic community... the place where episteme, the art of endless, laborious but intellectually rewarding search for truth resides.*
@@ -128,7 +130,7 @@ updated: 2026-11-03
 > **外在治理失败与内在[[Epistemology\|认识论]]质变的双重动因** 马修指出，单一[[Scientific Paradigm\|科学范式]]的衰退是现实世界危机与自然科学哲学断裂协同作用的产物，有别于偶然。在实践层面，实证规划不仅未兑现消除不发达与促进代际流动的诺言，反而在 1970 年代西方经济滞胀面前暴露出其方案的虚妄；在认识论层面，物理学量子力学范式证明了不确定性与混沌才是自然法则的常态，彻底终结了社会科学通过模仿物理学确立普遍必然因果律的独断论调。[[Argument_Mattheou_2009_ScientificParadigm\|(Mattheou, 2009, p. 68)]]
 
 > [!claim] Husén, T.
-> **实证科学规划承诺的系统性[[Falsification\|证伪]]** [[Torsten Husén\|托斯滕·胡森]]指出，战后西方将实证规划作为解决一切教育与社会矛盾的万灵丹，但冷酷的社会事实证明，过度学校化与机械规划非但未能消除阶级壁垒，反而引发了深刻的合法性危机，使得实证研究作为客观无误政策良方的学术声誉荡然无存。（Husén, 1982; 引自 [[Argument_Mattheou_2009_ScientificParadigm\|(Mattheou, 2009, p. 68)]]）
+> **实证科学规划承诺的系统性[[Falsification\|证伪]]** [[Torsten Husén\|托斯滕·胡森]]指出，战后西方将实证规划作为解决一切教育与社会矛盾的万灵丹，但冷酷的社会事实证明，过度[[Verschulung|学校化]]与机械规划非但未能消除阶级壁垒，反而引发了深刻的合法性危机，使得实证研究作为客观无误政策良方的学术声誉荡然无存。（Husén, 1982; 引自 [[Argument_Mattheou_2009_ScientificParadigm\|(Mattheou, 2009, p. 68)]]）
 
 ---
 

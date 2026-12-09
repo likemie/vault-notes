@@ -48,8 +48,8 @@ related_persons:
   - "[[Andreas Kazamias]]"
   - "[[Michael Sadler]]"
   - "[[Isaac Kandel]]"
-  - "[[Robert Ulich]]"
   - "[[Nicholas Hans]]"
+  - "[[Robert Ulich]]"
   - "[[Harold Noah]]"
   - "[[Max Eckstein]]"
   - "[[Brian Holmes]]"
@@ -63,7 +63,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-07
-updated: 2026-11-15
+updated: 2026-12-09
 ---
 
 ---
@@ -77,7 +77,7 @@ updated: 2026-11-15
 > - **边界** 不等于脱离制度现实的主观抒情或无根文学叙述；它要求研究者将历史制度考掘、社会结构分析与深层哲学反思有机融为一体。
 
 > [!citation-card] 卡扎米亚斯论以人为中心的人本认识论与全人文化关怀
-> [[Michael Sadler\|萨德勒]]、[[Isaac Kandel\|坎德尔]]、汉斯与[[Robert Ulich\|乌利希]]这四位历史学派最杰出的代表人物，对教育的考察从广义的教化与文化（paideia/culture）出发，超出狭隘的“学校规训”（schooling）；他们将比较教育构想为一种以“人”（anthropos）为主要关切的“人本认识论”（humanistic episteme）。正因如此，这一传统具有鲜明的以人为中心（anthropocentric）取向；它浸润着人文主义哲学精神，并深切关怀人类所面临的政治、社会以及根本的伦理问题。[[Argument_Kazamias_2009_ForgottenThemes\|(Kazamias, 2009b, pp. 56–57)]]
+> [[Michael Sadler\|萨德勒]]、[[Isaac Kandel\|坎德尔]]、[[Nicholas Hans|汉斯]]与[[Robert Ulich\|乌利希]]这四位历史学派最杰出的代表人物，对教育的考察从广义的教化与文化（paideia/culture）出发，超出狭隘的“学校规训”（schooling）；他们将比较教育构想为一种以“人”（anthropos）为主要关切的“人本认识论”（humanistic episteme）。正因如此，这一传统具有鲜明的以人为中心（anthropocentric）取向；它浸润着人文主义哲学精神，并深切关怀人类所面临的政治、社会以及根本的伦理问题。[[Argument_Kazamias_2009_ForgottenThemes\|(Kazamias, 2009b, pp. 56–57)]]
 >
 > *Sadler, Kandel, Hans, and Ulich, four of its most noted exponents, approached education not just from the narrow sense of 'schooling' but from the broader sense of paideia/culture, and comparative education as a 'humanistic episteme' whose major concern should be with the 'human being', the anthropos ('man'). As such, it should therefore be anthropocentric ('man-centred'); it should be pervaded by a 'humanistic' philosophy, and it should be concerned with the great problems—political, social but also ethical—which 'mankind' faces.*
 
@@ -136,7 +136,7 @@ updated: 2026-11-15
 > **击碎[[Positivism\|实证主义]]对“科学”概念的经验垄断** 针对战[[Postmodernism\|后现代主义]]实证派对历史学派“非科学、主观臆断”的攻讦，人本认识论确立了广义科学的[[The Sublime|崇高]]合法性。
 
 > [!claim] [[Andreas Kazamias\|Kazamias, A.]]
-> **广义科学观（Wissenschaft）为人文历史比较确立严谨合法性** 卡扎米亚斯论证指出，将科学等同于自然科学式的统计度量、实验控制与机械预测，是英语语境下实证主义的狭隘偏见。在欧陆思想史上，德语 *Wissenschaft* 与古希腊语 *Episteme* 均指代对人类文化、社会与精神现象的严谨系统性知识探究；萨德勒、[[Isaac Kandel\|坎德尔]]、汉斯与乌利希的历史人文比较研究完全具备科学合法性，为人文主义学术传统在现代量化浪潮中捍卫了崇高的尊严。[[Argument_Kazamias_2009_ForgottenThemes\|(Kazamias, 2009b, pp. 56–57)]]
+> **广义科学观（Wissenschaft）为人文历史比较确立严谨合法性** 卡扎米亚斯论证指出，将科学等同于自然科学式的统计度量、实验控制与机械预测，是英语语境下实证主义的狭隘偏见。在欧陆思想史上，德语 *Wissenschaft* 与古希腊语 *Episteme* 均指代对人类文化、社会与精神现象的严谨系统性知识探究；萨德勒、[[Isaac Kandel\|坎德尔]]、[[Nicholas Hans|汉斯]]与乌利希的历史人文比较研究完全具备科学合法性，为人文主义学术传统在现代量化浪潮中捍卫了崇高的尊严。[[Argument_Kazamias_2009_ForgottenThemes\|(Kazamias, 2009b, pp. 56–57)]]
 
 ---
 

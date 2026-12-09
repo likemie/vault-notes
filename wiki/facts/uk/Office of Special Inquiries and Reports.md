@@ -13,7 +13,7 @@ subtype: organization
 region: uk
 fact_region: "uk"
 fact_kind: "organization"
-fact_related_count: 20
+fact_related_count: 22
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dcfce7"
@@ -39,11 +39,13 @@ related_concepts:
   - "[[Rich and Thick Description]]"
 related_theories: []
 related_methods:
+  - "[[Inference to the Best Explanation]]"
   - "[[Analytic Framework]]"
 related_instruments: []
 related_persons:
   - "[[Michael Sadler]]"
   - "[[Isaac Kandel]]"
+  - "[[Nicholas Hans]]"
   - "[[Wolfgang Mitter]]"
 related_facts:
   - "[[National Education]]"
@@ -57,7 +59,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-07
-updated: 2026-11-11
+updated: 2026-12-09
 ---
 
 ---
@@ -108,12 +110,12 @@ updated: 2026-11-11
 ---
 
 > [!finding-cards] 历史影响与遗产
-> - **现代国家级教育智库的制度先驱** OSIR 彻底告别了 19 世纪私人业余游记式的[[Policy Borrowing|政策借用]]，开创了国家资助、跨国数据与制度情境深度结合的智库模型，是[[UNESCO]] [[International Education|国际教育]]局（IBE）、[[OECD]] [[Centre for Educational Research and Innovation|教育研究与创新中心]]（CERI）及当代国家教育科学研究机构的制度始祖。
+> - **现代国家级教育智库的制度先驱** OSIR 彻底告别了 19 世纪私人业余游记式的[[Policy Borrowing|政策借用]]，开创了国家资助、跨国数据与制度情境深度结合的智库模型，是[[UNESCO]] [[International Education|国际教育]]局（[[Inference to the Best Explanation|IBE]]）、[[OECD]] [[Centre for Educational Research and Innovation|教育研究与创新中心]]（CERI）及当代国家教育科学研究机构的制度始祖。
 > - **从行政视察迈向大学建制化的历史桥梁** 米特深刻指出，[[Michael Sadler|萨德勒]]主政的 OSIR 搭建起了 19 世纪督学行政考察与 20 世纪大学比较教育教席之间的关键桥梁，直接奠定了英国在欧洲比较教育学术建制中的双核领先地位。[[Argument_Mitter_2009_Europe|(Mitter, 2009, pp. 88, 89–90)]]
 > - **孕育 20 世纪历史文化学派** 萨德勒在 OSIR 的研究直接哺育了[[Isaac Kandel|艾萨克·坎德尔]]（Isaac Kandel），后者将这一传统带往美国哥伦比亚大学并成为 20 世纪前半叶的主流[[Paradigm|范式]]。
 
 > [!citation-card] 米特论特别调查与报告办公室的[[Disciplinary Institutionalization|学科建制]]奠基意义
-> 现代大学比较教育首先在英国生根。迈克尔·萨德勒推动英国政府设立特别查询与报告办公室，以德国为核心参照系开启了系统性的比较研究；伦敦大学教育研究院（IOE）随后全面发扬了萨德勒的这一遗产，汇聚了汉斯、劳威斯、霍姆斯等学者，形成了全欧学术重镇。[[Argument_Mitter_2009_Europe|(Mitter, 2009, pp. 88, 89–90)]]
+> 现代大学比较教育首先在英国生根。迈克尔·萨德勒推动英国政府设立特别查询与报告办公室，以德国为核心参照系开启了系统性的比较研究；伦敦大学教育研究院（IOE）随后全面发扬了萨德勒的这一遗产，汇聚了[[Nicholas Hans|汉斯]]、劳威斯、霍姆斯等学者，形成了全欧学术重镇。[[Argument_Mitter_2009_Europe|(Mitter, 2009, pp. 88, 89–90)]]
 >
 > *Modern university comparative education first took root in the United Kingdom. Michael Sadler stimulated the British Government to set up the Office of Special Inquiries and Reports, initiating systematic comparative studies with Germany as the core system of reference... The IOE in London continued Sadler's legacy.*
 

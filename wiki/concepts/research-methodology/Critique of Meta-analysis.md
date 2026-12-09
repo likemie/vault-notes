@@ -5,9 +5,9 @@ aliases:
 summary: "围绕元分析方法论前提、证据库与操作程序、统计推断、聚合后的政策用途和认识论立场形成的批评体系，并对照各项批评的方法学回应与遗留问题"
 type: concept
 domain: "research-methodology"
-related_count: 88
-related_level: 8
-related_stars: "💎💎⭐⭐"
+related_count: 90
+related_level: 9
+related_stars: "💎💎💎"
 related_color: "#ddd6fe"
 tags:
   - meta-analysis
@@ -87,6 +87,7 @@ related_arguments:
   - "[[Argument_OConnor_2020_AJLL]]"
   - "[[Argument_Snook_2010_NZJES]]"
   - "[[Argument_Hattie_2010_NZJES]]"
+  - "[[Argument_Berliner_2002_ER]]"
   - "[[Argument_Pant_2014_VisibleEvidence]]"
   - "[[Argument_Wecker_2016_ZfE]]"
   - "[[Argument_Wrigley_2019_ERE]]"
@@ -102,6 +103,7 @@ related_arguments:
   - "[[Argument_Larsen_2019_EducSci]]"
   - "[[Argument_Hattie_2015_Paideia]]"
   - "[[Argument_Wrigley_2018_BERJ]]"
+  - "[[Argument_Hattie_Hamilton_2020_Corwin]]"
 related_theories:
   - "[[Behaviorism]]"
   - "[[Critical Realism]]"
@@ -112,7 +114,7 @@ related_persons:
 confidence: medium
 status: draft
 created: 2026-07-13
-updated: 2026-12-07
+updated: 2026-12-09
 ---
 
 ---
@@ -407,6 +409,6 @@ updated: 2026-12-07
 > - [[Argument_Golovchin_2019_ESC\|Golovchin (2019)]] — 以变差系数检验[[Effect Size|效应量]]数据集的离散度。
 > - [[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald and Nevill (2021)]] — 大规模试验的小效应与[[Business as Usual|常态教学]]基线。
 > - [[Argument_Larsen_2019_EducSci\|Larsen (2019)]] — 元分析[[Discourse|话语]]的观察者盲点。
-> - [[Argument_Hattie_Hamilton_2020_Corwin\|Hattie and Hamilton (2020)]] — 逐一回应归谬、苹果与橘子、缺乏双盲、抽屉问题、效应量合法性、数据陈旧与实施鸿沟七项元分析批评（pp. 7–12）。
+> - [[Argument_Hattie_Hamilton_2020_Corwin\|Hattie and Hamilton (2020b)]] — 逐一回应归谬、苹果与橘子、缺乏双盲、抽屉问题、效应量合法性、数据陈旧与实施鸿沟七项元分析批评（pp. 7–12）。
 > - [[Meta-analysis]] — 方法定义、统计程序与适用场景；其局限性一节以本条目为展开。
 > - [[Critique of Meta-meta-analysis]] — 二阶综合特有问题的完整论证。

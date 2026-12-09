@@ -6,10 +6,10 @@ aliases:
 summary: "指宗教的救赎功能在世俗化语境下转移至艺术领域，使艺术为失去宗教慰藉或政治行动力的个体提供姑息性解脱。哈默迈斯特指出，叔本华的个人主义救赎美学使艺术成为1848年后资产阶级的替代性宗教。"
 type: concept
 domain: "educational-philosophy"
-related_count: 9
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 10
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - field/educational-philosophy
   - theme/aesthetics
@@ -25,6 +25,7 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[Arthur Schopenhauer]]"
+  - "[[Nicholas Hans]]"
   - "[[Karl Marx]]"
   - "[[Arnold Gehlen]]"
 related_facts: []
@@ -33,7 +34,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-15
-updated: 2026-11-17
+updated: 2026-12-09
 ---
 
 ---
@@ -64,7 +65,7 @@ updated: 2026-11-17
 > **避世转向与意识形态批判** 把艺术确立为个人慰藉的替代性宗教，在推动现代审美自律的同时，也招致了逃避现实的批评。
 >
 > > [!claim] Hammermeister, K.
-> > **从救赎美学到唯美主义的社会后果** 凯·哈默迈斯特（Kai Hammermeister）援引布丽吉特·舍尔（Brigitte Scheer, 1997, p. 152）指出，叔本华的个人主义转向使艺术成为脱离道德、共同体与实践考量的替代性宗教，并将艺术体验置于作品自身之上；该立场既在理论层面预示了印象派等现代艺术的主观化潮流，也因取消政治与社会参与而受到汉斯-迪特·巴尔（Hans-Dieter Bahr, 1970）等[[Karl Marx|马克思]]主义者的意识形态批判。[[Argument_Hammermeister_2002_Cambridge_Ch06|(Hammermeister, 2002, pp. 126–127, 232 n.16, 19)]]
+> > **从救赎美学到唯美主义的社会后果** 凯·哈默迈斯特（Kai Hammermeister）援引布丽吉特·舍尔（Brigitte Scheer, 1997, p. 152）指出，叔本华的个人主义转向使艺术成为脱离道德、共同体与实践考量的替代性宗教，并将艺术体验置于作品自身之上；该立场既在理论层面预示了印象派等现代艺术的主观化潮流，也因取消政治与社会参与而受到[[Nicholas Hans|汉斯]]-迪特·巴尔（Hans-Dieter Bahr, 1970）等[[Karl Marx|马克思]]主义者的意识形态批判。[[Argument_Hammermeister_2002_Cambridge_Ch06|(Hammermeister, 2002, pp. 126–127, 232 n.16, 19)]]
 
 ---
 

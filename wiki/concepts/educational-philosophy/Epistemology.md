@@ -8,9 +8,9 @@ aliases:
 summary: "关于知识本质、形式与获取方式的哲学假设，在研究哲学中决定不同范式的有效知识判准；在教育心理学与学习科学中，表现为个体心智协调主观与客观维度的认识论理解演进。"
 type: concept
 domain: "educational-philosophy"
-related_count: 178
-related_level: 17
-related_stars: "💎💎💎💎💎⭐⭐"
+related_count: 180
+related_level: 18
+related_stars: "💎💎💎💎💎💎"
 related_color: "#ddd6fe"
 tags:
   - theme/epistemology
@@ -102,6 +102,7 @@ related_concepts:
   - "[[Evidence Standards]]"
   - "[[Scientific Attitude]]"
   - "[[Pure Evaluation]]"
+  - "[[Educational Space]]"
   - "[[Learning Strategies]]"
   - "[[Policy Learning]]"
   - "[[Opportunity Structure]]"
@@ -157,6 +158,7 @@ related_persons:
   - "[[Lars Qvortrup]]"
   - "[[Niklas Luhmann]]"
   - "[[Jürgen Habermas]]"
+  - "[[Nicholas Hans]]"
   - "[[Plato]]"
   - "[[René Descartes]]"
   - "[[John Locke]]"
@@ -205,7 +207,7 @@ related_instruments: []
 confidence: high
 status: active
 created: 2026-06-13
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 ---
@@ -312,7 +314,7 @@ updated: 2026-12-08
 > **行政审计中“静态知识状态”的技术官僚认识论幻觉** 针对[[Swedish Schools Inspectorate|瑞典学校督察局]]的实证研究表明，官僚机构宣称其督导标准建立在客观中立的“当前知识状态”（the current state of knowledge）之上，这一假设在科学哲学上无法成立。教育学兼具[[Horizontal Knowledge Structure|弱语法]]结构与动态演进特征，缺乏自然科学的强层级公理；将特定流派（如成功学校研究）的暂定性实证结论固化为法定的质量常模，本质上是技术官僚权力对动态认识论过程的政治截断与静态虚构（[[Argument_Segerholm_Lindgren_Novak_2022_SJER|Segerholm et al., 2022, pp. 654–655]]）。
 
 > [!claim] Brügelmann
-> **宏观实证概括与微观课堂决策的认识论尺度张力** 汉斯·布吕格尔曼（Hans Brügelmann）立足德国初等教育实证反思指出，大样本标准化测验与[[Meta-meta-analysis|二阶元分析]]所依赖的实证主义客观中立假设在微观课堂中难以成立。霍斯特·伦普夫（Rumpf, 1969）早已证明教学活动是深度价值涉入与师生主动建构意义的情境化过程，不存在客体中立的教学方法；海因里希·鲍尔斯费尔德（Bauersfeld, 1972）提出的“课程测不准原理”揭示了认识论上的变焦两难：追求宏观全景概览必然以抹杀微观课堂细节为代价，而微观长焦聚焦则无法直接外推为全局行政禁令。布吕格尔曼据此提出[[Practical Epistemology|实践认识论]]转向：大样本统计关联仅构成待检验的实践假说，一线实践者的反思性经验与累积性[[Case Study|个案研究]]才是检验宏观推论的终极试金石。[[Argument_Brugelmann_2014_LocalPractice|(Brügelmann, 2014, pp. 40–46)]]
+> **宏观实证概括与微观课堂决策的认识论尺度张力** [[Nicholas Hans|汉斯]]·布吕格尔曼（Hans Brügelmann）立足德国初等教育实证反思指出，大样本标准化测验与[[Meta-meta-analysis|二阶元分析]]所依赖的实证主义客观中立假设在微观课堂中难以成立。霍斯特·伦普夫（Rumpf, 1969）早已证明教学活动是深度价值涉入与师生主动建构意义的情境化过程，不存在客体中立的教学方法；海因里希·鲍尔斯费尔德（Bauersfeld, 1972）提出的“课程测不准原理”揭示了认识论上的变焦两难：追求宏观全景概览必然以抹杀微观课堂细节为代价，而微观长焦聚焦则无法直接外推为全局行政禁令。布吕格尔曼据此提出[[Practical Epistemology|实践认识论]]转向：大样本统计关联仅构成待检验的实践假说，一线实践者的反思性经验与累积性[[Case Study|个案研究]]才是检验宏观推论的终极试金石。[[Argument_Brugelmann_2014_LocalPractice|(Brügelmann, 2014, pp. 40–46)]]
 
 ---
 
@@ -430,7 +432,7 @@ updated: 2026-12-08
 > | 研究 | 样本与情境 | 研究设计 | [[Variable\|变量]]或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
 > |---|---|---|---|---|---|---|
 > | [[Argument_Kuhn_2000_CD\|Kuhn et al. (2000)]] | N=129名成人/青少年（含五年级、八年级、十二年级学生、本科生、MBA高管组及哲学专业专家组） | 跨领域的认识论评估工具（15题标准化情境测试，覆盖审美、价值、社会事实、物理事实四大领域） | 评价论在不同群体的达成比例及[[Pure Evaluation\|纯粹评价]]论模式（EEEE）比例 | 专家组（教育哲学专业）在各项评价论指标上达到 80%–100% 的绝对高位；而非专家组成人（含高学历EMBA高管等）能全面进入纯粹评价论模式（EEEE）的仅占 13%。在价值观领域，高管达到评价论的比例低至 22%。 | 专家组与其他群体差异极其显著（$p < .001$） | 证实高阶认识论素养（评价论）高度依赖系统性哲学思辨与智识反思训练，而非随生理年龄或职业资历自然发育。 |
-> | [[Argument_Grek_2009_JEdPolicy\|Grek (2009, pp. 26–27, 35)]] | 欧洲教育空间治理与 OECD PISA 测评机制（英国、德国、芬兰案例） | 政策社会学与[[Comparative Case Study\|比较案例研究]]（专家[[In-depth Interview\|深度访谈]]与[[Documentary Analysis\|政策文献分析]]） | 评价认识论取向（课程知识再现 vs 生活情境通用能力）、学生非认知自我规制指标 | 揭使 OECD 确立脱离国家具体课程大纲的通用胜任力评价标准，将 15 岁学生的学习动机、自我效能感与[[Learning Strategies\|学习策略]]等非认知维度制度化为衡量教育有效性的关键认识论指标 | — | 质性政策社会学分析，揭示国际组织指标建构背后的认识论范式更替机制 |
+> | [[Argument_Grek_2009_JEdPolicy\|Grek (2009, pp. 26–27, 35)]] | 欧洲[[Educational Space\|教育空间]]治理与 OECD PISA 测评机制（英国、德国、芬兰案例） | 政策社会学与[[Comparative Case Study\|比较案例研究]]（专家[[In-depth Interview\|深度访谈]]与[[Documentary Analysis\|政策文献分析]]） | 评价认识论取向（课程知识再现 vs 生活情境通用能力）、学生非认知自我规制指标 | 揭使 OECD 确立脱离国家具体课程大纲的通用胜任力评价标准，将 15 岁学生的学习动机、自我效能感与[[Learning Strategies\|学习策略]]等非认知维度制度化为衡量教育有效性的关键认识论指标 | — | 质性政策社会学分析，揭示国际组织指标建构背后的认识论范式更替机制 |
 
 ---
 

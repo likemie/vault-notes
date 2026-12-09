@@ -7,7 +7,7 @@ aliases:
 summary: "围绕 John Hattie Visible Learning 展开的批评谱系，集中讨论效应量排名、元-元分析、教学理论、教育哲学、可见性政治和商业化政策扩张等争议。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 250
+related_count: 251
 related_level: 25
 related_stars: "💎💎💎💎💎💎💎💎⭐"
 related_color: "#ddd6fe"
@@ -193,6 +193,7 @@ related_methods:
 related_persons:
   - "[[John Hattie]]"
   - "[[Ivan Snook]]"
+  - "[[Nicholas Hans]]"
   - "[[Gene Glass]]"
   - "[[Niklas Luhmann]]"
   - "[[Thomas Fuchs]]"
@@ -277,7 +278,7 @@ related_instruments:
 confidence: medium
 status: active
 created: 2026-05-21
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 > [!tip] 知识网络与批评条目维护分流指引
@@ -351,7 +352,7 @@ updated: 2026-12-08
 #### 二阶聚合中的加权缺失与简单算术平均算法的不透明性
 
 > [!critique-method] 底层初级研究质控缺位与粗糙输入导致荒谬输出（[[Argument_Snook_2009_NZJES|Snook et al., 2009, pp. 94–96]]）
-> [[Ivan Snook|伊万·斯努克]]等新西兰学者指出，依据证据知情[[Policy Network|政策网络]]（[[EVIPNet|Evidence-Informed Policy Network]], EVIPNet）标准，严谨的[[Research Synthesis|研究综合]]（Research Synthesis）必须包含系统且显式的[[Primary and Secondary Documents|初级文献]]质量评估规程。[[John Hattie|哈蒂]]在《[[Visible Learning|可见的学习]]》中公开声明不评价原始研究优劣，导致低质研究被无差别纳入二阶聚合，陷入心理学界汉斯·艾森克所批驳的粗糙输入导致荒谬输出（Garbage in, garbage out, GIGO）困境。更严重的是，哈蒂在正文实践中呈现出双重标准：在[[Charter Schools|特许学校]]（报告 $d=0.20$）中承认剔除劣质研究后效应降至零；在[[Learning Styles|学习风格]]（报告 $d=0.41$）中又因商业动机断然否定该数据。这证实纯粹数字效应量根本无法脱离研究设计质量单独讨论，缺乏客观准入标准的二阶聚合严重破坏了科学客观性。
+> [[Ivan Snook|伊万·斯努克]]等新西兰学者指出，依据证据知情[[Policy Network|政策网络]]（[[EVIPNet|Evidence-Informed Policy Network]], EVIPNet）标准，严谨的[[Research Synthesis|研究综合]]（Research Synthesis）必须包含系统且显式的[[Primary and Secondary Documents|初级文献]]质量评估规程。[[John Hattie|哈蒂]]在《[[Visible Learning|可见的学习]]》中公开声明不评价原始研究优劣，导致低质研究被无差别纳入二阶聚合，陷入心理学界[[Nicholas Hans|汉斯]]·艾森克所批驳的粗糙输入导致荒谬输出（Garbage in, garbage out, GIGO）困境。更严重的是，哈蒂在正文实践中呈现出双重标准：在[[Charter Schools|特许学校]]（报告 $d=0.20$）中承认剔除劣质研究后效应降至零；在[[Learning Styles|学习风格]]（报告 $d=0.41$）中又因商业动机断然否定该数据。这证实纯粹数字效应量根本无法脱离研究设计质量单独讨论，缺乏客观准入标准的二阶聚合严重破坏了科学客观性。
 
 > [!critique-method] [[Publication Bias|发表偏倚]]与[[Document|文献]]时效的独立审查
 > 验证有效的研究较容易发表，无显著效果的尝试可能没有进入公开文献；汇总已发表研究因而可能高估效果。这一问题需要在原始研究质量审查之外单独考虑。[[Argument_Snook_2009_NZJES|(Snook et al., 2009, p. 97)]]

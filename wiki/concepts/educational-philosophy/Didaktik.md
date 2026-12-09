@@ -6,7 +6,7 @@ aliases:
 summary: "作为德语教学理论传统的欧陆教学论（Didaktik），关注课程内容的选择价值、人性的教化目的与教学判断，在教育研究中用于协调规训与生成、内容与规范之间的复杂张力。"
 type: concept
 domain: "educational-philosophy"
-related_count: 67
+related_count: 68
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -45,6 +45,7 @@ related_concepts:
   - "[[Subject Didactics]]"
   - "[[Constructivist Paradigm]]"
   - "[[Streetlight Effect]]"
+  - "[[Instructional Psychology]]"
   - "[[Curriculum Ideologies]]"
   - "[[Lesson Design]]"
 related_theories:
@@ -86,7 +87,7 @@ related_arguments:
 confidence: medium
 status: active
 created: '2026-05-06'
-updated: 2026-12-06
+updated: 2026-12-09
 ---
 
 ---
@@ -205,7 +206,7 @@ updated: 2026-12-06
 > - **2014年 — 循证教学的“方面教学论”定性与知识层级批判** 冯·奥尔贝格（[[Argument_VonOlberg_2014_GeneralDidactics|von Olberg, 2014]]）将英美[[Evidence-Based Teaching|循证教学]]纳入跨大西洋教学论对话史，指出其虽对应克朗五级分类中的学习过程调控层级，但因缺少目标论证、学校理论与课程内容关联而难以成为完整的一般教学论，并提出四层教学知识整合框架。
 > - **2014年 — 一般教学论论证脉络、教育重构与个人教学论整合** [[Hilbert Meyer|希尔伯特·迈耶]]（[[Argument_Meyer_2014_InterpretingData|Meyer, 2014]]）强调[[Visible Learning|可见的学习]]缺少内容结构化、民主教育与师生关系理论阐明，主张引入“作为反思性实践的教学论”（Westbury et al., 2000）、克拉夫基教学分析与教育重构模型（Duit et al., 2012）建设性转译实证发现，并在师资专业化中经由发展任务（Hericks, 2006）培育“个人教学论”。
 > - **2014年 — 芬兰跨学科课程改革的理论整合** 教学论传统的时代危机意识与[[Phenomenon-Based Learning|现象本位学习]]取向融合，成为芬兰核心课程政策的哲学底色。[[Argument_Schaffar_2024_CogentEdu|Schaffar & Wolff, 2024, p. 7]]
-> - **2018年 — 德语一般教学论三大范式划分与四大结构性困境** 特哈特（[[Argument_Terhart_2018_AllgemeineDidaktik|Terhart, 2018]]）将当代德语区一般教学论整合为教化范式（Bildungsparadigma）、生产-效能激活范式（Produktions-/Effektivierungsparadigma）与互动范式（Interaktionsparadigma），指出其在学校中心主义、与[[Subject Didactics|学科教学论]]张力、与教学心理学“陌生的姐妹”关系及国际影响力有限四方面的结构性困境，并提出以[[Offer-Use Model|供给-使用模型]]作为跨范式对话基础（pp. 83–95）。
+> - **2018年 — 德语一般教学论三大范式划分与四大结构性困境** 特哈特（[[Argument_Terhart_2018_AllgemeineDidaktik|Terhart, 2018]]）将当代德语区一般教学论整合为教化范式（Bildungsparadigma）、生产-效能激活范式（Produktions-/Effektivierungsparadigma）与互动范式（Interaktionsparadigma），指出其在学校中心主义、与[[Subject Didactics|学科教学论]]张力、与[[Instructional Psychology|教学心理学]]“陌生的姐妹”关系及国际影响力有限四方面的结构性困境，并提出以[[Offer-Use Model|供给-使用模型]]作为跨范式对话基础（pp. 83–95）。
 
 ---
 

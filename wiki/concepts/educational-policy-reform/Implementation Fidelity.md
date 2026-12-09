@@ -8,7 +8,7 @@ aliases:
 summary: "教育干预在真实学校中是否按设计要求、足够强度和质量被执行的程度，是打开因果机制黑箱并区分实施失败与理论无效的核心中介"
 type: concept
 domain: "educational-policy-reform"
-related_count: 66
+related_count: 67
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -79,6 +79,7 @@ related_instruments:
 related_persons:
   - "[[Steven M. Ross]]"
   - "[[Jennifer R. Morrison]]"
+  - "[[Nicholas Hans]]"
   - "[[John Hattie]]"
 related_facts:
   - "[[Education Endowment Foundation]]"
@@ -95,7 +96,7 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-05-23'
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 ---
@@ -181,7 +182,7 @@ updated: 2026-12-08
 > **实施进展作为项目质量的独立积极证据** 在对[[Baltimore County Public Schools|巴尔的摩郡公立学校]][[Students and Teachers Accessing Tomorrow|师生共赴未来]]（[[Students and Teachers Accessing Tomorrow]]，STAT）项目进行五年纵向[[Formative Program Evaluation\|形成性项目评价]]时发现，尽管因多重外部[[Variable\|变量]]干扰未能检测到明确的学生统考成绩提升，但教师准备度、数字[[Technology Infusion\|技术融入]]课堂以及以学生为中心教学的实施保真度指标展现出极其稳固的增长。评估者强调，高保真度的实施进展本身就是项目质量和组织可持续性的关键积极证据，不能单凭不显著的期末测验全盘否定项目价值。[[Argument_Ross_Morrison_2021_ECNUROE\|(Ross & Morrison, 2021, pp. 118–123)]]
 
 > [!claim] Brügelmann
-> **[[Meta-meta-analysis|二阶元分析]]脱离实施保真度诱发的效能误判** 汉斯·布吕格尔曼（Hans Brügelmann）在审读[[John Hattie|哈蒂]]《[[Visible Learning|可见的学习]]》时指出，二阶[[Meta-analysis|元分析]]在汇聚数以百计的研究时，普遍未曾核验具体课堂对干预方案的真实遵循程度（Konzepttreue）。大量被标记为某教学法（如开放教学或计算机辅助教学）的课堂，实际上由缺乏专业素养或动机的一线教师以极低保真度敷衍操作；元分析将此类劣质执行的低分结果粗暴合并，却将效能低下归咎于教学方法本身无效，不仅抹杀了高保真度教师的卓越成效，更导致宏观证据体系对微观教学法作出严重失真的偏误评价。[[Argument_Brugelmann_2014_LocalPractice|(Brügelmann, 2014, p. 43)]]
+> **[[Meta-meta-analysis|二阶元分析]]脱离实施保真度诱发的效能误判** [[Nicholas Hans|汉斯]]·布吕格尔曼（Hans Brügelmann）在审读[[John Hattie|哈蒂]]《[[Visible Learning|可见的学习]]》时指出，二阶[[Meta-analysis|元分析]]在汇聚数以百计的研究时，普遍未曾核验具体课堂对干预方案的真实遵循程度（Konzepttreue）。大量被标记为某教学法（如开放教学或计算机辅助教学）的课堂，实际上由缺乏专业素养或动机的一线教师以极低保真度敷衍操作；元分析将此类劣质执行的低分结果粗暴合并，却将效能低下归咎于教学方法本身无效，不仅抹杀了高保真度教师的卓越成效，更导致宏观证据体系对微观教学法作出严重失真的偏误评价。[[Argument_Brugelmann_2014_LocalPractice|(Brügelmann, 2014, p. 43)]]
 
 ---
 

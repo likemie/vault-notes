@@ -6,7 +6,7 @@ aliases:
 summary: "赖欣巴哈在因果分析与概率哲学中提出的核心构念，指当给定第三个共同原因变量时，原本显著相关的两个变量之间呈现条件独立，用于识别虚假相关并确证单向因果机制。"
 type: concept
 domain: "educational-philosophy"
-related_count: 15
+related_count: 16
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -30,7 +30,8 @@ related_methods:
   - "[[Causal Modeling]]"
   - "[[Quantitative Research]]"
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Nicholas Hans]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch04]]"
@@ -38,13 +39,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-17
-updated: 2026-11-11
+updated: 2026-12-09
 ---
 
 ---
 
 > [!def] Screening Off
-> 筛选隔离（Screening Off / 屏蔽）是科学哲学与[[Causal Modeling|因果建模]]中的核心概念，最早由汉斯·赖欣巴哈（Hans Reichenbach, 1956）在共同原因原理（Common Cause Principle）中形式化提出，并由韦斯利·萨蒙（Wesley Salmon, 1998）等在因果解释理论中进一步发展。该概念指涉一种概率条件独立状态：当两个[[Variable|变量]] $A$ 与 $B$ 之间存在表面统计相关，但二者实系由第三个共同原因 $C$ 所引发时，在控制或给定 $C$ 的条件下，$A$ 与 $B$ 之间的统计相关彻底消失（即满足条件独立性 $P(A|B, C) = P(A|C)$）。此时，共同原因 $C$ 对 $A$ 与 $B$ 构成了“筛选隔离”，证实 $A$ 与 $B$ 之间不存在直接[[Causality|因果关系]]。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch04|(Cohen et al., 2011, Ch. 4, pp. 59–60, 68)]]
+> 筛选隔离（Screening Off / 屏蔽）是科学哲学与[[Causal Modeling|因果建模]]中的核心概念，最早由[[Nicholas Hans|汉斯]]·赖欣巴哈（Hans Reichenbach, 1956）在共同原因原理（Common Cause Principle）中形式化提出，并由韦斯利·萨蒙（Wesley Salmon, 1998）等在因果解释理论中进一步发展。该概念指涉一种概率条件独立状态：当两个[[Variable|变量]] $A$ 与 $B$ 之间存在表面统计相关，但二者实系由第三个共同原因 $C$ 所引发时，在控制或给定 $C$ 的条件下，$A$ 与 $B$ 之间的统计相关彻底消失（即满足条件独立性 $P(A|B, C) = P(A|C)$）。此时，共同原因 $C$ 对 $A$ 与 $B$ 构成了“筛选隔离”，证实 $A$ 与 $B$ 之间不存在直接[[Causality|因果关系]]。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch04|(Cohen et al., 2011, Ch. 4, pp. 59–60, 68)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 指涉共同原因介入后消除表层虚假相关的概率条件独立结构。

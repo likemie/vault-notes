@@ -9,9 +9,9 @@ aliases:
 summary: "一种主张真正知识唯独建立在感官经验、观察与实验基础之上的认识论立场，预设自然与社会遵循同质客观法则；在启蒙发轫期曾从属于全人道德教化与社会改良，而在20世纪演化为追求价值中立与法则概括的统治性实证范式。"
 type: concept
 domain: "educational-philosophy"
-related_count: 167
-related_level: 16
-related_stars: "💎💎💎💎💎⭐"
+related_count: 170
+related_level: 17
+related_stars: "💎💎💎💎💎⭐⭐"
 related_color: "#ddd6fe"
 tags:
   - paradigm/positivism
@@ -25,20 +25,22 @@ related_concepts:
   - "[[Empiricism]]"
   - "[[Causality]]"
   - "[[Variable]]"
+  - "[[Scientific Method]]"
   - "[[Geisteswissenschaften]]"
   - "[[Value Neutrality]]"
   - "[[Reliability]]"
   - "[[Source of Knowledge]]"
+  - "[[Epistemology]]"
   - "[[Scientism]]"
   - "[[Alienation]]"
   - "[[Avatar]]"
   - "[[Postpositivism]]"
   - "[[Interpretive Paradigm]]"
+  - "[[Ontology]]"
   - "[[Falsification]]"
   - "[[Dialogue in Education]]"
   - "[[Epoché]]"
   - "[[External Validity]]"
-  - "[[Scientific Method]]"
   - "[[Principle of Parsimony]]"
   - "[[Operationalization]]"
   - "[[Hypothesis]]"
@@ -49,7 +51,6 @@ related_concepts:
   - "[[Educational Meliorism]]"
   - "[[Intangible Spiritual Forces]]"
   - "[[Scientific Paradigm]]"
-  - "[[Ontology]]"
   - "[[Critical Dualism]]"
   - "[[Instrumental Rationality]]"
   - "[[Evidence-Based Education]]"
@@ -62,6 +63,8 @@ related_concepts:
   - "[[Output-Oriented Governance]]"
   - "[[Smart Buys]]"
   - "[[Epistemic Inequality]]"
+  - "[[Heterogeneity]]"
+  - "[[Professional Judgment]]"
   - "[[Social Science as Legitimation Alibi]]"
   - "[[Knowledge Production]]"
   - "[[Comparative Educations]]"
@@ -70,7 +73,6 @@ related_concepts:
   - "[[Historical Amnesia]]"
   - "[[Document]]"
   - "[[Critique of Evidence-Based Education]]"
-  - "[[Epistemology]]"
   - "[[Independent Variable]]"
   - "[[Dependent Variable]]"
   - "[[Technological Republic]]"
@@ -132,6 +134,7 @@ related_persons:
   - "[[Harold Noah]]"
   - "[[Max Eckstein]]"
   - "[[Isaac Kandel]]"
+  - "[[Nicholas Hans]]"
   - "[[Michael Sadler]]"
   - "[[C. Arnold Anderson]]"
   - "[[Philip Foster]]"
@@ -195,7 +198,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-06-13
-updated: 2026-12-07
+updated: 2026-12-09
 ---
 
 > [!def] Positivism
@@ -212,7 +215,7 @@ updated: 2026-12-07
 > *All genuine knowledge is based on sense experience and can only be advanced by means of observation and experiment... following the lead of the empiricists and lodging all inquiry and all belief within the framework of what can be solidly established by experience.*
 
 > [!citation-card] 启蒙现代性发轫期的准实证科学构想
-> 与其同时代的法国实证主义哲学家社会学家[[Auguste Comte\|奥古斯特·孔德]]相似，朱利安坚信科学方法可以应用于人类与社会事务。作为一门实证科学，比较教育学应聚焦于客观可测定且系统收集的事实与观察。朱利安构建分析图表以推进事实分类，但这一早期准实证构想归属于欧陆二级[[Geisteswissenschaften|精神科学]]，有别于现代[[Value Neutrality\|价值无涉]]的技术论，全面服从于全人教化与社会改良。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings\|(Kaloyannaki & Kazamias, 2009, pp. 13–14)]]
+> 与其同时代的法国实证主义哲学家社会学家[[Auguste Comte\|奥古斯特·孔德]]相似，朱利安坚信[[Scientific Method|科学方法]]可以应用于人类与社会事务。作为一门实证科学，比较教育学应聚焦于客观可测定且系统收集的事实与观察。朱利安构建分析图表以推进事实分类，但这一早期准实证构想归属于欧陆二级[[Geisteswissenschaften|精神科学]]，有别于现代[[Value Neutrality\|价值无涉]]的技术论，全面服从于全人教化与社会改良。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings\|(Kaloyannaki & Kazamias, 2009, pp. 13–14)]]
 >
 > *Like his contemporary French scientific positivist philosopher-sociologist Auguste Comte (1798–1857), Jullien believed that the scientific method could be applied to human and social affairs. As a positive science, therefore, comparative education should focus on objectively determinable and systematically collected facts and observations.*
 
@@ -222,7 +225,7 @@ updated: 2026-12-07
 > *Modernist view of science assumes an objective, value-free inquiry where reliability, precision and certitude can be attained by the dutiful application of specific methods and techniques, separating science from values and humanities... Stephen Toulmin critiqued this as the monistic view of an all-purpose scientific method.*
 
 > [!boundary]- 概念边界
-> - **不等于纯粹经验主义（Empiricism）** 经验主义是一种主张[[Source of Knowledge\|知识来源]]于感官体验的认识论哲学，而实证主义则是一种更为庞大的系统性社会科学学说，它将经验主义与自然主义因果律、数学模型化以及社会重组的政治工程深度绑定。
+> - **不等于纯粹经验主义（Empiricism）** 经验主义是一种主张[[Source of Knowledge\|知识来源]]于感官体验的[[Epistemology|认识论]]哲学，而实证主义则是一种更为庞大的系统性社会科学学说，它将经验主义与自然主义因果律、数学模型化以及社会重组的政治工程深度绑定。
 > - **不等于[[Scientism\|科学主义]]（[[Scientism]]）** 实证主义是一种特定哲学传统，而科学主义则是实证主义发生意识形态[[Alienation|异化]]后的极端形态——狂妄地将经验科学方法奉为全人类真理的唯一[[Avatar\|化身]]，贬斥一切人文艺术、批判哲学与存在关切。
 > - **不等于[[Critical Realism\|批判实在论]]（[[Critical Realism]]）** 批判实在论同样承认外部世界的独立实在，但坚决拒绝实证主义将实在等同于“可感知的经验表象”（实证经验主义），主张实在分为经验层、实际层与产生因果力量的深层真实机制。
 
@@ -231,7 +234,7 @@ updated: 2026-12-07
 > [!contrast-table|notitle] 概念辨析
 > | 维度 | 实证主义（Positivism） | 后实证主义（[[Postpositivism]]） | 诠释学范式（[[Interpretive Paradigm]]） | 批判理论（[[Critical Theory]]） |
 > |:---|:---|:---|:---|:---|
-> | **本体论前提** | 实在独立存在，遵循确定不变的客观因果律（幼稚实在论） | 实在客观存在，但由于人类局限只能被不完美地把握（[[Critical Realism\|批判实在论]]） | 现实由具有能动性的人类主体主观建构，具有多元情境意义 | 现实被历史、阶级、性别与权力结构所扭曲和固化 |
+> | **[[Ontology\|本体论]]前提** | 实在独立存在，遵循确定不变的客观因果律（幼稚实在论） | 实在客观存在，但由于人类局限只能被不完美地把握（[[Critical Realism\|批判实在论]]） | 现实由具有能动性的人类主体主观建构，具有多元情境意义 | 现实被历史、阶级、性别与权力结构所扭曲和固化 |
 > | **认识论关系** | 主客严格二元分离，研究者保持中立客观镜像 | 观察带有理论负荷，追求渐进逼近真理与概率[[Falsification\|证伪]] | 研究者与对象处于“主体-主体”[[Dialogue in Education\|对话]]交往中，意义共生 | 认识论与政治利益不可分割，以反思批判与意识形态解构为导向 |
 > | **研究旨趣与目标** | 解释（Erklären）、预测与有效[[Societies of Control\|控制社会]]规律 | 检验假说、证伪错误假设与构建概率模型 | 理解（Verstehen）、深度阐释与主观经验复原 | 解放（Emanzipation）、揭示压迫机制并促进社会正义变革 |
 > | **典型方法论** | 大规模[[Questionnaire\|问卷调查]]、受控实验、统计回归与测量 | [[Quasi-Experimental Designs\|准实验设计]]、结构方程模型、[[Mixed Methods Research\|混合方法]]多重[[Triangulation\|三角互证]] | 参与式观察、[[In-depth Interview\|深度访谈]]、[[Narrative Analysis\|叙事分析]]与[[Epoché\|现象学还原]] | 批判性[[Discourse Analysis\|话语分析]]、[[Action Research\|行动研究]]、[[Ideology Critique\|意识形态批判]]与历史考掘 |
@@ -297,7 +300,7 @@ updated: 2026-12-07
 > **战后比较教育科学化运动与历史主义围剿** 该维度关注 20 世纪 60 年代英美实证学派如何以自然科学化的假设演绎与量化检验为标尺，对历史-哲学比较传统发起[[Paradigm\|范式]]围剿，将理解因果渊源贬斥为缺乏实证标准的不可预测的前科学。
 
 > [!claim] [[Harold Noah\|Noah, H. J.]] & [[Max Eckstein\|Eckstein, M. A.]]
-> **学科演进前科学阶段定性与私人洞察力批判** 历史比较学派（如[[Isaac Kandel\|坎德尔]]与汉斯）的学术进路属于学科演进中不成熟的“前科学”（Pre-scientific）因素与力量分析阶段；其研究结论过度依赖学者个人的“私人洞察力”（private insights），不仅在判定范畴有效性与数据相关性上缺乏客观实证判准，也无法衡量各因素之间的相对重要性。历史学派看似令人信服的定性结论，本质上充其量只是有待严格经验测试的开放假说（open [[Hypothesis|hypotheses]]）。比较教育学唯有引入量化交叉分析、假设检验与受控测量，才能真正走向“比较教育科学”（A Science of Comparative Education）。[[Argument_Kazamias_2009_ForgottenThemes\|(Kazamias, 2009b, pp. 53–54; Noah & Eckstein, 1969, pp. 51, 188)]]
+> **学科演进前科学阶段定性与私人洞察力批判** 历史比较学派（如[[Isaac Kandel\|坎德尔]]与[[Nicholas Hans|汉斯]]）的学术进路属于学科演进中不成熟的“前科学”（Pre-scientific）因素与力量分析阶段；其研究结论过度依赖学者个人的“私人洞察力”（private insights），不仅在判定范畴有效性与数据相关性上缺乏客观实证判准，也无法衡量各因素之间的相对重要性。历史学派看似令人信服的定性结论，本质上充其量只是有待严格经验测试的开放假说（open [[Hypothesis|hypotheses]]）。比较教育学唯有引入量化交叉分析、假设检验与受控测量，才能真正走向“比较教育科学”（A Science of Comparative Education）。[[Argument_Kazamias_2009_ForgottenThemes\|(Kazamias, 2009b, pp. 53–54; Noah & Eckstein, 1969, pp. 51, 188)]]
 
 > [!claim] [[Brian Holmes\|Holmes, B.]]
 > **概括性科学与基于预测而非因果渊源的科学比较观** 历史比较教育无法替代真正的“科学比较教育”；作为社会科学的比较教育学必须是一门“概括性科学”（generalising science），其本质特征在于具备对未来行动后果的“预测”（prediction）能力，而非仅仅回溯既往原因的“解释”（explanation）。教育改革者首要关切的是政策干预的未来实际后果，而非历史渊源或现状不满的远因；真正的学术理解来自于成功的经验预测，历史分析唯有作为提供指导性或预测性权力的实用工具时才具有辅助价值。[[Argument_Kazamias_2009_ForgottenThemes\|(Kazamias, 2009b, p. 54; Holmes, 1965, pp. 19–21, 30)]]
@@ -338,7 +341,7 @@ updated: 2026-12-07
 > **超国家[[Output-Oriented Governance|循证治理]]中的绝对客观性神话与实证主义采购清单批判** 坎贝尔等（[[Argument_Campbell_2026_JPCC|Campbell et al., 2026]]）基于对[[World Bank|世界银行]]、[[OECD|经合组织]]与全球教育证据顾问小组（[[Global Education Evidence Advisory Panel]], GEEAP）政策文本的解构指出，当代跨国治理深陷将证据视作价值中立输入的实证主义假定中；GEEAP 宣称其建议完全基于实证证据且免于任何利益干预，凭借成本效益比率将干预划分为“[[Smart Buys|智能购买]]”（Smart Buys）等投资等级。这种实证主义取向剥离了政策落地所需的制度情境与文化土壤，将复杂的教育变革降格为去情境化的商品采购清单，并通过技术中立修辞掩盖了[[Epistemic Inequality|认识论不平等]]与权力博弈。[[Argument_Campbell_2026_JPCC|(Campbell et al., 2026, pp. 341, 346–348)]]
 
 > [!claim] Brügelmann, H.
-> **课程不确定性原理与平均数陷阱对实证主义机械决定论的解构** 汉斯·布吕格尔曼指出，循证教育中的新实证主义预设教学情境遵循线性因果规律，试图以宏观统计平均数为地方课堂制定通用操作法则。然而，教育实践受制于微观生态的复杂异质性与课程不确定性原理（curriculares Unschärfeprinzip）；任何课程干预在特定课堂的实际效能均取决于教师的专业判断、生源结构与互动动态，总体统计平均数掩盖了局部课堂的离散效应（平均数陷阱，Durchschnittsfalle）。实证主义对客观因果中立性的追求，在面对生态异质性时无法直接推导出适用于微观现场的行动必然性。[[Argument_Brugelmann_2014_LocalPractice|(Brügelmann, 2014, pp. 38–41, 46)]]
+> **课程不确定性原理与平均数陷阱对实证主义机械决定论的解构** 汉斯·布吕格尔曼指出，循证教育中的新实证主义预设教学情境遵循线性因果规律，试图以宏观统计平均数为地方课堂制定通用操作法则。然而，教育实践受制于微观生态的复杂[[Heterogeneity|异质性]]与课程不确定性原理（curriculares Unschärfeprinzip）；任何课程干预在特定课堂的实际效能均取决于教师的[[Professional Judgment|专业判断]]、生源结构与互动动态，总体统计平均数掩盖了局部课堂的离散效应（平均数陷阱，Durchschnittsfalle）。实证主义对客观因果中立性的追求，在面对生态异质性时无法直接推导出适用于微观现场的行动必然性。[[Argument_Brugelmann_2014_LocalPractice|(Brügelmann, 2014, pp. 38–41, 46)]]
 
 ---
 

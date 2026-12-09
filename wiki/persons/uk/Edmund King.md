@@ -11,10 +11,10 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 3
-person_related_level: 0
-person_related_stars: "☆"
-person_related_color: "#e5e7eb"
+person_related_count: 32
+person_related_level: 3
+person_related_stars: "💎"
+person_related_color: "#ede9fe"
 born: "1914"
 died: "2002"
 lifespan: "1914–2002"
@@ -26,6 +26,39 @@ related_arguments:
   - "[[Argument_Mitter_2009_Europe]]"
   - "[[Argument_Cowen_2023_CE]]"
   - "[[Argument_Mattheou_2009_ScientificParadigm]]"
+related_concepts:
+  - "[[Policy Science in Comparative Education]]"
+  - "[[Epistemology]]"
+  - "[[Typification]]"
+  - "[[Positivism]]"
+  - "[[Critical Dualism]]"
+  - "[[Paradigm]]"
+  - "[[Transnational Education]]"
+  - "[[Scientism]]"
+  - "[[Scientific Paradigm]]"
+  - "[[Determinism]]"
+  - "[[Knowledge Production]]"
+  - "[[Early-Career Researchers]]"
+  - "[[Gatekeepers]]"
+  - "[[Disciplina and Doctrina]]"
+  - "[[Falsification]]"
+related_methods:
+  - "[[Problem Approach]]"
+  - "[[Historical-Comparative Method]]"
+related_persons:
+  - "[[Wolfgang Mitter]]"
+  - "[[Brian Holmes]]"
+  - "[[Robert Cowen]]"
+  - "[[James C. Scott]]"
+  - "[[Michael Sadler]]"
+  - "[[Nicholas Hans]]"
+related_facts:
+  - "[[Comparative Education Society in Europe]]"
+  - "[[Comparative and International Education Society]]"
+  - "[[British Association for International and Comparative Education]]"
+  - "[[1970s Methodology Debates in Comparative Education]]"
+  - "[[Positivist Dispute in German Sociology]]"
+  - "[[National Institute of Education]]"
 confidence: high
 status: draft
 created: '2026-06-06'
@@ -33,7 +66,7 @@ updated: 2026-12-09
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 英国比较教育学家，伦敦大学国王学院（King's College London, KCL）比较教育学讲座教授与比较教育研究中心主任，[[Comparative Education Society in Europe|欧洲比较教育学会]]（Comparative Education Society in Europe, CESE）创始人之一。
+> - **身份位置** 英国比较教育学家，伦敦大学国王学院（King's College London, KCL）比较教育学讲座教授与比较教育研究中心主任，[[Comparative Education Society in Europe|欧洲比较教育学会]]（[[Comparative and International Education Society|Comparative Education Society]] in Europe, CESE）创始人之一。
 > - **核心角色** 战后英国比较教育[[Policy Science in Comparative Education|政策科学]]（Policy Science）理解形式的领航人物。[[Wolfgang Mitter|沃尔夫冈·米特]]（Wolfgang Mitter）指出，金在伦敦大学国王学院开辟了与伦敦教育学院（IOE）并肩的英国学术双子中枢，坚守文化语境主义与历史传统，在 1960–1980 年代与 IOE 的[[Brian Holmes|布赖恩·霍姆斯]]（Brian Holmes）就假说演绎预测展开长达十余年的[[Epistemology|认识论]]大论辩（[[Argument_Mitter_2009_Europe|Mitter, 2009, pp. 89–90, 92–93]]）。
 > - **代表贡献** 提出关键决策时刻（critical points of decision）理论；著有《其他学校与我们》（*Other Schools and Ours*, 1958）；在 1967 年论战中对物理学式实证预测发起[[Epistemology|认识论]]批判；在 1970 年代英格兰方法论大分裂中试图规训新兴结构社会学视角。
 
@@ -48,11 +81,11 @@ updated: 2026-12-09
 > - **1914** 出生于英国曼彻斯特，先后在曼彻斯特大学与伦敦大学接受古典人文学与教育学训练。
 > - **1953** **执教伦敦国王学院** 进入伦敦大学国王学院教育系任教，开辟国王学院比较教育学教研中心并升任讲座教授，与伦敦大学教育研究院（IOE）共同构成战后英国比较教育教学与科研的核心网络（[[Argument_Mitter_2009_Europe|Mitter, 2009, pp. 89–90]]）。
 > - **1958** 出版跨国导论教材《其他学校与我们》（*Other Schools and Ours*），以文化语境主义为导向，成为战后欧美最具影响力的比较教育著作之一。
-> - **1961–1963** **参与创立学会建制** 参与创立[[Comparative Education Society in Europe|欧洲比较教育学会]]（CESE），坚守跨国学者个人会员制；后主导建立英国比较与国际教育学会（BCIES）（[[Argument_Mitter_2009_Europe|Mitter, 2009, pp. 91–92]]）。
+> - **1961–1963** **参与创立学会建制** 参与创立[[Comparative Education Society in Europe|欧洲比较教育学会]]（CESE），坚守跨国学者个人会员制；后主导建立[[British Association for International and Comparative Education|英国比较与国际教育学会]]（BCIES）（[[Argument_Mitter_2009_Europe|Mitter, 2009, pp. 91–92]]）。
 > - **1967** **发表反预测长文挑起英格兰实证论辩** 在《比较教育》（*Comparative Education*）发表长文，对[[Brian Holmes|布赖恩·霍姆斯]]的[[Problem Approach|问题法]]与预测划界标准发起批判，拉开“金—霍姆斯预测大论战”序幕（[[Argument_Mattheou_2009_ScientificParadigm|Mattheou, 2009, pp. 63–64]]; [[Argument_Mitter_2009_Europe|Mitter, 2009, pp. 92–93]]）。
 > - **1968** 出版方法论代表作《比较研究与教育决策》（*Comparative Studies and Educational Decision*），确立[[Policy Science in Comparative Education|政策科学]]与关键决策时刻操作框架。
 > - **1970 年代初** 领衔大规模跨国后义务教育研究项目（Post-Compulsory Education），为西欧多国政府与国际组织提供政策咨询。
-> - **1979–1980** 在英格兰比较教育“方法论大分裂”（the fracturing）中公开撰文规训玛格丽特·斯科特福德·阿彻（Margaret Scotford Archer）的结构社会学研究，引发学界关于学科边界守旧性的反思（[[Argument_Cowen_2023_CE|Cowen, 2023, p. 329]]）。
+> - **1979–1980** 在英格兰比较教育“方法论大分裂”（the fracturing）中公开撰文规训玛格丽特·[[James C. Scott|斯科特]]福德·阿彻（Margaret Scotford Archer）的结构社会学研究，引发学界关于学科边界守旧性的反思（[[Argument_Cowen_2023_CE|Cowen, 2023, p. 329]]）。
 > - **2002** 逝世于英国，享年 88 岁。
 
 ---
@@ -68,7 +101,7 @@ updated: 2026-12-09
 >   - **阶段转向** 从单纯文化描摹转向面向国家公共决策的政策科学咨询。
 > - **1970 年代至 1980 年代 — 跨国后义务教育咨询与学科边界守门** 投身跨国政策咨询项目，同时固守传统比较教育学科边界以抵制结构社会学冲击。
 >   - **代表著作** *Post-Compulsory Education* (1974–1975); "The Sociology of Education: A New Approach" (1979); King and Archer (1980)（[[Argument_Cowen_2023_CE|Cowen, 2023, p. 329]]）。
->   - **关键概念／方法** 青年过渡政策分析、学科[[Gatekeepers|守门]]规训。
+>   - **关键概念／方法** 青年过渡政策分析、学科守门规训。
 >   - **阶段转向** 在社会学跨学科冲击下转向对既有学科正统边界的防御性维护。
 
 ---
@@ -80,7 +113,7 @@ updated: 2026-12-09
 > > 金提出关键决策时刻概念，强调自由民主国家在面临重大教育危机与体制调整时，应当主动寻求比较教育学者的专业诊断与政策咨询，以跨国制度比较为公共决策提供行动参考（[[Argument_Cowen_2023_CE|Cowen, 2023, p. 333]]）。
 
 > [!person-thesis] 主张二｜人类行动者的自由意志与历史偶然性决定了社会研究无法照搬物理学式机械预测
-> 在 1967 年与[[Brian Holmes|霍姆斯]]的方法论大论战中，金拒绝将物理学式的精准预测作为比较教育科学性的划界标准。他指出，人类社会充满行动者的自由意志、道德反思、历史偶然性与非机械复杂性，比较研究必须深植于具体生态与文化情境之中，企图对人类事务作物理学式的机械预测属于不切实际的[[Positivism|实证主义]]幻想（King, 1967；引自 [[Argument_Mattheou_2009_ScientificParadigm|Mattheou, 2009, pp. 63–64, 67]]）。
+> 在 1967 年与霍姆斯的方法论大论战中，金拒绝将物理学式的精准预测作为比较教育科学性的划界标准。他指出，人类社会充满行动者的自由意志、道德反思、历史偶然性与非机械复杂性，比较研究必须深植于具体生态与文化情境之中，企图对人类事务作物理学式的机械预测属于不切实际的[[Positivism|实证主义]]幻想（King, 1967；引自 [[Argument_Mattheou_2009_ScientificParadigm|Mattheou, 2009, pp. 63–64, 67]]）。
 >
 > > [!thesis-quote] 《比较研究与政策决策》（1967，马修 2009 转述）
 > > 在 1967 年与霍姆斯的方法论大论战中，金断然拒绝将物理学式的预测视作比较教育科学性的划界标准。他指出，人类社会充满不可预测的复杂性、历史偶然性与行动者的自由意志，将物理学式的精准预测强加于比较教育学，是不切实际的[[Positivism|实证主义]]幻想（[[Argument_Mattheou_2009_ScientificParadigm|Mattheou, 2009, pp. 63–64, 67]]，引 King, 1967）。
@@ -95,9 +128,9 @@ updated: 2026-12-09
 > *The [[1970s Methodology Debates in Comparative Education|1970s methodology debates]] was a fractured tragedy... A classic event was Edmund King's attempt to discipline Margaret Scotford Archer... confirming the lack of sympathy in that generation of English comparativists for structural sociology.*
 
 > [!citation-card] 米特论金代表的伦敦文化主义传统与实证论争
-> 米特（[[Wolfgang Mitter]]）指出，受[[Positivist Dispute in German Sociology|德国社会学实证主义争论]]影响，战后伦敦比较教育学界内部爆发了[[Epistemology|认识论]]博弈。伦敦大学教育研究院与国王学院由汉斯、劳威斯以及国王学院的埃德蒙·金维系着文化主义传统；而在 1960 至 1980 年代，霍姆斯力推以[[Critical Dualism|批判二元论]]为基础的实证主义[[Problem Approach|问题法]]，金对物理学式预测的抵制维系了英格兰学界对文化背景与行动者复杂性的敏感性（[[Argument_Mitter_2009_Europe|Mitter, 2009, pp. 89–90, 92–93]]）。
+> 米特（[[Wolfgang Mitter]]）指出，受[[Positivist Dispute in German Sociology|德国社会学实证主义争论]]影响，战后伦敦比较教育学界内部爆发了[[Epistemology|认识论]]博弈。伦敦大学教育研究院与国王学院由[[Nicholas Hans|汉斯]]、劳威斯以及国王学院的埃德蒙·金维系着文化主义传统；而在 1960 至 1980 年代，霍姆斯力推以[[Critical Dualism|批判二元论]]为基础的实证主义[[Problem Approach|问题法]]，金对物理学式预测的抵制维系了英格兰学界对文化背景与行动者复杂性的敏感性（[[Argument_Mitter_2009_Europe|Mitter, 2009, pp. 89–90, 92–93]]）。
 >
-> *The Institute of Education and King's College London had long held a culturalist tradition represented by Hans, Lauwerys, and Edmund King at King's College; however, in the 1960s to 1980s, [[Brian Holmes]] promoted a positivist 'critical dualism' and problem approach, igniting continuous epistemological controversies across London.*
+> *The [[National Institute of Education|Institute of Education]] and King's College London had long held a culturalist tradition represented by Hans, Lauwerys, and Edmund King at King's College; however, in the 1960s to 1980s, [[Brian Holmes]] promoted a positivist 'critical dualism' and problem approach, igniting continuous epistemological controversies across London.*
 
 ---
 

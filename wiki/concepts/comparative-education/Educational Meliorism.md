@@ -7,7 +7,7 @@ aliases:
 summary: "源自拉丁语更好之意且以改善社会与人类境况为根本导向的探究旨趣，是贯穿19世纪比较与国际教育发端的统治性认识论母题"
 type: concept
 domain: "comparative-education"
-related_count: 80
+related_count: 82
 related_level: 8
 related_stars: "💎💎⭐⭐"
 related_color: "#ddd6fe"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Scientism]]"
   - "[[Discourse]]"
   - "[[Falsification]]"
+  - "[[Student Attitude]]"
   - "[[Intangible Spiritual Forces]]"
   - "[[Enlightenment]]"
   - "[[Scholiocentric Approach]]"
@@ -78,6 +79,7 @@ related_persons:
   - "[[George Bereday]]"
   - "[[Michael Sadler]]"
   - "[[Isaac Kandel]]"
+  - "[[Nicholas Hans]]"
   - "[[Robert Ulich]]"
   - "[[Wolfgang Mitter]]"
   - "[[Niklas Luhmann]]"
@@ -106,7 +108,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-06
-updated: 2026-11-19
+updated: 2026-12-09
 ---
 
 ## 定义
@@ -169,7 +171,7 @@ updated: 2026-11-19
 > |------|--------------------------------------|-----------------------------|---------------------------------------|-----------------------------------------|
 > | **核心旨趣** | 以实现人类福祉、社会善治与制度改进为探究的先验合法性 | 探讨政策决策者在立法博弈中策略性动用外部经验的[[Discourse\|话语]]过程 | 追求剔除研究者主观价值，寻求普遍共变的因果法则 | 狭隘地将科学等同于定量建模，崇拜数理技术工具 |
 > | **[[Epistemology\|认识论]]动力** | 应对现代性危机、启蒙人道主义关怀与国家政治建制 | 解决本土政客的正当性赤字、寻求改革的合法化背书 | 假设演绎检验、经验数据[[Falsification\|证伪]]与中立规律发现 | 官僚问责驱动、指标量化竞赛与跨国排名竞争 |
-> | **对事实的态度** | 经验事实调查全面从属于伦理规范与全人道德教化 | 战略性抽取有利于本土改革论证的特定实绩或条文 | 事实与价值截然二分，追求价值中立的数据集演算 | 事实被降维为可测量的标准化脱水指标 |
+> | **对事实的[[Student Attitude\|态度]]** | 经验事实调查全面从属于伦理规范与全人道德教化 | 战略性抽取有利于本土改革论证的特定实绩或条文 | 事实与价值截然二分，追求价值中立的数据集演算 | 事实被降维为可测量的标准化脱水指标 |
 > | **代表人物** | 朱利安、[[Victor Cousin\|库森]]、[[Horace Mann\|曼]]、斯托、巴纳德 | 菲利普斯、厄克斯、施泰纳-汉姆西 | [[Harold Noah\|诺亚]]、[[Max Eckstein\|埃克斯坦]]、[[George Bereday\|贝雷迪]] | 战后[[Behaviorism\|行为主义]]实证派学者、现代跨国测试官僚 |
 
 ---
@@ -188,7 +190,7 @@ updated: 2026-11-19
 > - **应对现代性危机（Crisis of Modernity）的国家整合诉求**
 >   深嵌于 19 世纪大革命创伤、普鲁士耶拿惨败重建、美利坚独立后自由共和体制维系等重大危机之中，充当现代民族国家重构公共领域与社会整合的核心纽带。（pp. 24–26, 31–32）
 > - **唯心主义、历史整体主义与[[Intangible Spiritual Forces|无形精神力量]]的共生互嵌（Idealist & Holistic Meliorism）**
->   在[[Michael Sadler|萨德勒]]、[[Isaac Kandel|坎德尔]]、汉斯与[[Robert Ulich|乌利希]]等古典历史比较学派手中，改良主义与唯心主义哲学（思想观念支配人类行动）、历史整体主义以及不可捉摸的精神力量紧密交织；坚信教育是推动文明进步与道德净化的崇高事业，比较探究的终极抱负在于通过对文化理想与无形力量的人文洞察，促进民族间的精神理解，并在剧烈政治危机中捍卫民主制度的人道主义根基。[[Argument_Mattheou_2009_ScientificParadigm|(Mattheou, 2009, pp. 59–60)]]
+>   在[[Michael Sadler|萨德勒]]、[[Isaac Kandel|坎德尔]]、[[Nicholas Hans|汉斯]]与[[Robert Ulich|乌利希]]等古典历史比较学派手中，改良主义与唯心主义哲学（思想观念支配人类行动）、历史整体主义以及不可捉摸的精神力量紧密交织；坚信教育是推动文明进步与道德净化的崇高事业，比较探究的终极抱负在于通过对文化理想与无形力量的人文洞察，促进民族间的精神理解，并在剧烈政治危机中捍卫民主制度的人道主义根基。[[Argument_Mattheou_2009_ScientificParadigm|(Mattheou, 2009, pp. 59–60)]]
 > - **四重论述代际演进与批判解放型改良主义（Four [[Discourse]] Generations & Critical-Emancipatory Meliorism）**
 >   [[Andreas Kazamias|安德烈亚斯·卡扎米亚斯]]（[[Argument_Kazamias_2009_HistoricalReflections|Kazamias, 2009a]]）以两百年学科史为跨度，系统梳理了改良主义形态的四重历史代际演变：从第一代[[Enlightenment|启蒙运动]]下[[Scholiocentric Approach|以校为中心]]（scholiocentric）的“道德教育改良主义”，到第二代萨德勒与坎德尔的“历史-文化哲学有机改良主义”，再到第三代被战[[Postpositivism|后实证主义]][[Alienation|异化]]为服务国家规划与技术援助的“行政治理[[Social Science as Legitimation Alibi|合法化借口]]（Legitimation Alibi）”；最终在 1970–1990 年代第四代批判冲突[[Paradigm|范式]]（Carnoy, Arnove, Paulston）中升华为“批判解放型改良主义（Critical-Emancipatory Meliorism）”——打破国家中立假设，将改良主义转化为解构资本主义意识形态再生产、揭露文化帝国主义并赋权被压迫阶级参与社会变革的批判解放工程。（pp. 139–156）
 > - **话语流通视阈下的制度性改良主义（Institutional Meliorism in Discourse Circulation）**
@@ -251,13 +253,13 @@ updated: 2026-11-19
 
 ---
 
-> [!concept-proposition] 命题四｜历史改良主义将外国探究转化为涵养本土哲学态度与民主自省的思想资源
+> [!concept-proposition] 命题四｜历史改良主义将外国探究转化为涵养本土哲学[[Student Attitude|态度]]与民主自省的思想资源
 > **历史哲学涵养与去技术化改良维度** 该命题探讨历史-哲学学派如何将行政官员短视的直接[[Policy Borrowing\|政策借用]]，升华为通过理解外国历史来涵养本国国民与决策者哲学态度的“历史改良主义”。
 
 > [!claim] [[Michael Sadler|Sadler, M.]]
 > **通过理解外国教育精神进入本土传统** 萨德勒在吉尔福德演讲中指出，研究外国教育系统的实践价值，是使我们能够更好地研究、理解本国教育，并进入我们自身国家教育的精神与传统之中，促进关于国家教育最明智发展路线的广泛共识，有别于为了直接照搬外国具体做法。[[Argument_Kazamias_2009_ForgottenThemes|(Kazamias, 2009b, pp. 44–45)]]
 
-> [!claim] [[Isaac Kandel|Kandel, I. L.]]
+> [!claim] Kandel, I. L.
 > **发展哲学态度以超越狭隘[[Nationalism|民族主义]]** 坎德尔论证指出，妥善开展的比较教育探究能处理基本原则并促成“哲学态度的获得”，使教育者更好地体悟本国教育体系的精神与传统；同时，通过对其他国家真实历史与文化传统的同情性理解，培育基于理智而非盲目激情的国际主义，抵御极权主义威胁。[[Argument_Kazamias_2009_ForgottenThemes|(Kazamias, 2009b, pp. 46–49)]]
 
 > [!claim] Kazamias, A. M.
@@ -332,7 +334,7 @@ updated: 2026-11-19
 > [!dev-timeline] 概念演变
 > - **1817 — 准科学人道主义道德改良萌芽阶段** 朱利安发表《计划》，将教育改良主义与居维叶比较解剖学分类、全人道德教化与世界和平共同体蓝图深度交织，奠定学科最初的[[Epistemology|认识论]][[Paradigm|范式]]。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|(Kaloyannaki & Kazamias, 2009, pp. 11–14, 21–24)]]
 > - **1830–1850 — 民族国家建制与行政-政治改良双轨分化阶段** [[Victor Cousin|库森]]以国家公共资源法哲学主笔 1833 年[[Guizot Law of 1833|基佐法案]]，开创欧陆实定法直接转置范式；[[Horace Mann|霍勒斯·曼]]发表《[[Seventh Annual Report of the Massachusetts Board of Education|第七次年度报告]]》，开创北美动用外部实绩作为国内改革政治合法化依据的范式。（pp. 24–34）
-> - **1900–1950 — 历史改良主义与哲学涵养阶段** [[Michael Sadler|萨德勒]]、[[Isaac Kandel|坎德尔]]、汉斯与[[Robert Ulich|乌利希]]开创[[Historical-Philosophical-Cultural Motif|历史-哲学-文化母题]]，将改良主义由直接行政借用转向探寻[[Intangible Spiritual Forces|校外无形精神力量]]，主张通过比较理解涵养哲学态度以服务民主自省与国际主义。[[Argument_Kazamias_2009_ForgottenThemes|(Kazamias, 2009b, pp. 40, 44–46)]]
+> - **1900–1950 — 历史改良主义与哲学涵养阶段** [[Michael Sadler|萨德勒]]、[[Isaac Kandel|坎德尔]]、[[Nicholas Hans|汉斯]]与[[Robert Ulich|乌利希]]开创[[Historical-Philosophical-Cultural Motif|历史-哲学-文化母题]]，将改良主义由直接行政借用转向探寻[[Intangible Spiritual Forces|校外无形精神力量]]，主张通过比较理解涵养哲学[[Student Attitude|态度]]以服务民主自省与国际主义。[[Argument_Kazamias_2009_ForgottenThemes|(Kazamias, 2009b, pp. 40, 44–46)]]
 > - **1960年代 — 行为[[Positivism|实证主义]]批判与“技术改良主义”[[Social Science as Legitimation Alibi|合法化借口]]阶段** 贝雷迪、诺亚、埃克斯坦与霍姆斯等学者指责历史学派充斥主观愿望与道德说教；但实证[[Scientific Paradigm|科学范式]]并未放弃改良，是将改良主义重构为服务国家五年计划、[[Human Capital Theory|人力资本]]预测与外援工程的“技术改良主义（Technocratic Meliorism）”，沦为技术官僚推卸决策责任的行政治理合法化借口。[[Argument_Mattheou_2009_ScientificParadigm|(Mattheou, 2009, pp. 60–64)]]；[[Argument_Kazamias_2009_HistoricalReflections|(Kazamias, 2009a, pp. 144–151)]]
 > - **1970s–1990s — 批判冲突范式与“批判解放型改良主义”兴起** 新[[Karl Marx|马克思]]主义、[[World-Systems Theory|世界体系分析]]与依赖理论学者（卡诺伊、[[Robert Arnove|阿诺夫]]、[[Rolland Paulston|保尔斯顿]]）打破国家中立假象，揭示学校作为阶级矛盾博弈竞技场，将改良主义升华为解构资本主义再生产不平等与赋权第三世界草根社会变革的“批判解放型改良主义”。[[Argument_Kazamias_2009_HistoricalReflections|(Kazamias, 2009a, pp. 152–155)]]
 > - **1970s–1990s — 欧洲政策咨询光谱中的适度改良功能** 面对两德分裂与冷战现实，欧洲主流比较教育学者（如米特、安维勒）在[[Niklas Luhmann|卢曼]]激进[[Alienation|疏离]]与罗宾逊激进干预之间确立温和立场，明确接受比较教育的“适度改良功能（melioristic function）”，以[[Navigation Metaphor in Comparative Education|航海隐喻]]提供方案预测而非操纵决策。[[Argument_Mitter_2009_Europe|(Mitter, 2009, pp. 95–96)]]
@@ -414,7 +416,7 @@ updated: 2026-11-19
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|Kaloyannaki and Kazamias (2009)]] — 考证教育改良主义在 19 世纪大西洋两岸比较教育发端期的统领地位，系统揭示其实定法直接转置与本土政治合法化论证的双重演进机制，批判战[[Postpositivism|后实证主义]]对早期改良探究的贬抑神话。
-> - [[Argument_Kazamias_2009_ForgottenThemes|Kazamias (2009b)]] — 梳理[[Michael Sadler|萨德勒]]、[[Isaac Kandel|坎德尔]]、汉斯与[[Robert Ulich|乌利希]]等历史学派学者的历史改良主义进路，探讨外国探究涵养本土哲学态度与民主自省的机制，同时反思改良诉求与历史客观性之间的张力及[[Whiggism|辉格史观]]风险。
+> - [[Argument_Kazamias_2009_ForgottenThemes|Kazamias (2009b)]] — 梳理[[Michael Sadler|萨德勒]]、[[Isaac Kandel|坎德尔]]、[[Nicholas Hans|汉斯]]与[[Robert Ulich|乌利希]]等历史学派学者的历史改良主义进路，探讨外国探究涵养本土哲学[[Student Attitude|态度]]与民主自省的机制，同时反思改良诉求与历史客观性之间的张力及[[Whiggism|辉格史观]]风险。
 > - [[Argument_Mattheou_2009_ScientificParadigm|Mattheou (2009)]] — 揭示古典历史比较学派将改良主义与唯心主义、[[Intangible Spiritual Forces|无形精神力量]]相绑定的思想前提，剖析战后实证[[Scientific Paradigm|科学范式]]对历史道德说教的清算，以及自身向服务国家五年计划与技术官僚效能控制的技术改良主义（Technocratic Meliorism）的深层转变。
 > - [[Argument_Mitter_2009_Europe|Mitter (2009)]] — 欧洲两百年比较教育学科史考察，系统厘清了比较教育政策咨询立场光谱中坚守“适度改良功能”（melioristic function）的[[Navigation Metaphor in Comparative Education|航海隐喻]]定位，并剖析了世纪之交[[Intercultural Education|跨文化教育]]兴起所带来的一线教学与多元文化整合改良进路。
 > - [[Argument_Rust_2009_Reflections|Rust et al. (2009)]] — 梳理比较教育学科方法论争鸣，将卡扎米亚斯（Kazamias, 1961）提出的“改良主义、意识形态抑或严格[[Value Neutrality|价值中立]]”界定为贯穿学科发展的三大核心取向之一。

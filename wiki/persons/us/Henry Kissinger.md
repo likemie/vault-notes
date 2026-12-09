@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 16
+person_related_count: 17
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -42,6 +42,7 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[Lee Kuan Yew]]"
+  - "[[Nicholas Hans]]"
   - "[[Noam Chomsky]]"
 related_facts:
   - "[[Department of Defense]]"
@@ -52,7 +53,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-09
-updated: 2026-11-15
+updated: 2026-12-09
 ---
 
 ---
@@ -106,7 +107,7 @@ updated: 2026-11-15
 ---
 
 > [!influence-path] 影响路径
-> - **理论路径** 极大地巩固与丰富了国际关系现实主义学派，深刻影响了汉斯·摩根索、肯尼思·沃尔兹等学者的均势与权力结构研究。
+> - **理论路径** 极大地巩固与丰富了国际关系现实主义学派，深刻影响了[[Nicholas Hans|汉斯]]·摩根索、肯尼思·沃尔兹等学者的均势与权力结构研究。
 > - **方法路径** 确立了将长时段外交档案考证与决策心理、领袖战略决断相结合的历史比较分析传统。
 > - **政策路径** 直接塑造了 20 世纪下半叶美国的全球地缘战略布局，其主张的均势与威慑原则至今仍是[[Department of Defense|五角大楼]]与国家安全委员会的核心战略资产。
 > - **跨国／跨领域传播** 思想广泛跨越外交学界延伸至商业战略、企业管理与防务科技产业，成为卡普等现代科技领袖重构[[Technological Republic|技术共和国]]的重要思想源泉。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch17|(Karp & Zamiska, 2025, p. 197)]]

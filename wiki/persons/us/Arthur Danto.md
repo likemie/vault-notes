@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 10
+person_related_count: 16
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -25,8 +25,13 @@ tags:
 related_concepts:
   - "[[Philosophical Aesthetics]]"
   - "[[End of Art]]"
+  - "[[Grand Theory]]"
+  - "[[Paradigm]]"
   - "[[Post-histoire]]"
+  - "[[Innocent Eye]]"
+  - "[[Aesthetic Intuition]]"
 related_theories:
+  - "[[Pluralism]]"
   - "[[Hegel's Aesthetics]]"
 related_methods: []
 related_instruments: []
@@ -35,14 +40,15 @@ related_persons:
   - "[[Immanuel Kant]]"
   - "[[Hans-Georg Gadamer]]"
   - "[[Arnold Gehlen]]"
-related_facts: []
+related_facts:
+  - "[[Philosophy of Art]]"
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch05]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch02]]"
 confidence: high
 status: active
 created: "2026-11-15"
-updated: 2026-11-24
+updated: 2026-12-09
 ---
 
 ---
@@ -63,15 +69,15 @@ updated: 2026-11-24
 > 丹托顺着黑格尔在《美学讲演录》中的判断，提出对“艺术终结”的解放性解读：历史意义上“艺术承担最高真理载体”的使命虽然结束了，但这恰恰标志着真正艺术主权的开始。当代艺术家不再受限于单一内容和对应形式，艺术摆脱了宏大历史叙事的羁绊，成为凭主观技艺自由运用的独立领域。然而，哈默迈斯特指出，这一解放解释虽能说明现代多种风格并存的多元现象，仍需补充规范性评判标准与艺术真理理论，否则容易滑向虚无主义并模糊艺术与庸俗作品的界限。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, pp. 102–103)]]
 >
 > > [!thesis-quote] 《艺术的终结之后》（1997；引自 Hammermeister, 2002）
-> > 艺术史的终结宣告了一种宏大叙事范式的退场，开启了风格多元主义与艺术主权的全面释放。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, pp. 102–103)]]
+> > 艺术史的终结宣告了一种[[Grand Theory|宏大叙事]][[Paradigm|范式]]的退场，开启了风格[[Pluralism|多元主义]]与艺术主权的全面释放。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, pp. 102–103)]]
 > >
 > > *The end of art history does not mean the end of art-making, but the liberation of art into radical pluralism.*
 
 ---
 
 > [!influence-path] 影响路径
-> - **分析美学与艺术哲学** 提出“艺术界”与后历史艺术叙事，深刻重构了当代英语世界的分析美学框架与艺术定义论争。
-> - **康德审美心理批判** 丹托系统评述并批判了部分艺术家关于“摆脱概念、如动物般感知”的“天真之眼”幻设，指出在康德第三批判视域下，审美直观始终深嵌着知性与想象力的能动交织，纯粹无概念的视觉既不可能亦非审美所求。[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, p. 221 n.14)]]
+> - **分析美学与[[Philosophy of Art|艺术哲学]]** 提出“艺术界”与[[Post-histoire|后历史]]艺术叙事，深刻重构了当代英语世界的分析美学框架与艺术定义论争。
+> - **[[Immanuel Kant|康德]]审美心理批判** 丹托系统评述并批判了部分艺术家关于“摆脱概念、如动物般感知”的“[[Innocent Eye|天真之眼]]”幻设，指出在康德第三批判视域下，[[Aesthetic Intuition|审美直观]]始终深嵌着知性与想象力的能动交织，纯粹无概念的视觉既不可能亦非审美所求。[[Argument_Hammermeister_2002_Cambridge_Ch02|(Hammermeister, 2002, p. 221 n.14)]]
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Hammermeister_2002_Cambridge_Ch05|Hammermeister (2002)]] — [[Argument_Hammermeister_2002_Cambridge_Ch02|第 2 章]]评述其对“天真之眼”动物式感知的批判；[[Argument_Hammermeister_2002_Cambridge_Ch05|第 5 章]]将丹托定位为现代黑格尔派，析其艺术主权论与标准缺失（pp. 102–103, 221 n.14）。

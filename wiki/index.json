@@ -38448,10 +38448,9 @@
     "path": "wiki/persons/uk/Nicholas Hans.md",
     "aliases": [
       "Hans, N.",
-      "Nicholas A. Hans",
       "尼古拉斯·汉斯",
-      "N. A. Hans",
-      "N. Hans"
+      "汉斯",
+      "Nicholas A. Hans"
     ]
   },
   {
@@ -40481,8 +40480,9 @@
     "type": "person",
     "path": "wiki/persons/us/Horace Mann.md",
     "aliases": [
-      "Mann, H.",
-      "霍勒斯·曼"
+      "霍勒斯·曼",
+      "贺拉斯·曼",
+      "Mann, H."
     ]
   },
   {
@@ -40522,10 +40522,10 @@
     "type": "person",
     "path": "wiki/persons/us/Isaac Kandel.md",
     "aliases": [
-      "Kandel, I. L.",
-      "Isaac Leon Kandel",
+      "Kandel, I.",
       "艾萨克·坎德尔",
-      "坎德尔"
+      "坎德尔",
+      "Isaac Leon Kandel"
     ]
   },
   {

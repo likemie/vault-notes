@@ -10,10 +10,10 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 13
-person_related_level: 1
-person_related_stars: "⭐"
-person_related_color: "#dbeafe"
+person_related_count: 30
+person_related_level: 3
+person_related_stars: "💎"
+person_related_color: "#ede9fe"
 born: "1818"
 died: "1883"
 lifespan: "1818–1883"
@@ -23,20 +23,37 @@ tags:
   - theme/aesthetics
   - theme/political-economy
 related_concepts:
-  - "[[Absolute Spirit]]"
+  - "[[Philosophical Aesthetics]]"
+  - "[[Document]]"
+  - "[[Paradigm]]"
   - "[[Alienation]]"
+  - "[[The Sublime]]"
+  - "[[Normative Paradigm]]"
+  - "[[Critical Pedagogy]]"
+  - "[[Philosophical Hermeneutics]]"
+  - "[[Culture Industry]]"
+  - "[[Kunstformen]]"
+  - "[[Sensual Cognition]]"
+  - "[[Ontology]]"
+  - "[[Absolute Spirit]]"
   - "[[Praxis]]"
+  - "[[Instrumental Rationality]]"
+  - "[[Aesthetic Negativity]]"
 related_theories:
-  - "[[Hegel's Aesthetics]]"
   - "[[Critical Theory]]"
-related_methods: []
+  - "[[Hegel's Aesthetics]]"
+related_methods:
+  - "[[Ideology Critique]]"
 related_instruments: []
 related_persons:
   - "[[Georg Wilhelm Friedrich Hegel]]"
-  - "[[Hans-Georg Gadamer]]"
   - "[[Georg Lukács]]"
   - "[[Theodor Adorno]]"
-related_facts: []
+  - "[[Friedrich Schiller]]"
+  - "[[Hans-Georg Gadamer]]"
+  - "[[Max Horkheimer]]"
+related_facts:
+  - "[[Aesthetic Theory]]"
 related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch05]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch01]]"
@@ -45,17 +62,17 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-11-15"
-updated: 2026-12-07
+updated: 2026-12-09
 ---
 
 ---
 
 > [!person-profile] 人物档案
 > - **身份位置** 19 世纪德国思想家、经济学家与哲学家，辩证唯物主义与历史唯物主义创立者。
-> - **核心角色** 确立经济基础对上层建筑的决定性结构；在美学维度提出希腊艺术超越特定社会生产形态的经典反思难题。
-> - **代表文献** 《政治经济学批判大纲》（*Grundrisse*, 1857–1858）；《资本论》（*Das Kapital*, 1867）。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, p. 89)]]
+> - **核心角色** 确立经济基础对上层建筑的决定性结构；在[[Philosophical Aesthetics|美学]]维度提出希腊艺术超越特定社会生产形态的经典反思难题。
+> - **代表[[Document|文献]]** 《政治经济学批判大纲》（*Grundrisse*, 1857–1858）；《资本论》（*Das Kapital*, 1867）。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, p. 89)]]
 
-> [!citation-card] 马克思论希腊艺术的超历史范式地位
+> [!citation-card] 马克思论希腊艺术的超历史[[Paradigm|范式]]地位
 > 困难之处不在于理解希腊艺术和史诗同一定的社会发展形式结合在一起；困难之处在于，它们至今仍能带给我们审美享受，而且在某种意义上依然被奉为规范和无法企及的范式。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, p. 89)]]
 >
 > *The difficulty is not to understand that Greek art and epos are tied to certain social forms of development. The difficulty is that they still grant aesthetic pleasure and figure as norm and inimitable paradigms. (Marx, 1857–1858, p. 31)*
@@ -64,9 +81,9 @@ updated: 2026-12-07
 
 > [!timeline] 生平与职涯
 > - **1818** 出生于普鲁士莱茵省特里尔城。
-> - **1835–1841** 先后在波恩大学与柏林大学研读法律与哲学，加入青年黑格尔派。
+> - **1835–1841** 先后在波恩大学与柏林大学研读法律与哲学，加入青年[[Georg Wilhelm Friedrich Hegel|黑格尔]]派。
 > - **1841** 获耶拿大学哲学博士学位，次年出任《莱茵报》主编，开启政治经济学批判。
-> - **1843–1845** 流亡巴黎，发表《1844 年经济学哲学手稿》，提出异化劳动理论。
+> - **1843–1845** 流亡巴黎，发表《1844 年经济学哲学手稿》，提出[[Alienation|异化]]劳动理论。
 > - **1848** 与恩格斯发表《共产党宣言》，投身欧洲 1848 年革命风暴。
 > - **1849–1883** 长期定居英国伦敦，潜心研究政治经济学，完成《政治经济学批判大纲》（1857–1858）与《资本论》第一卷（1867）。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, p. 89)]]
 > - **1883** 逝世于英国伦敦。
@@ -81,7 +98,7 @@ updated: 2026-12-07
 ---
 
 > [!person-thesis] 主张一｜物质生产与艺术发展存在不平衡关系，伟大艺术具有跨越历史阶段的审美规范力量
-> 虽然历史唯物主义总体确立了经济基础对上层建筑的决定性结构，但马克思明确指出艺术生产与物质发展不存在机械的直接对应关系；古希腊神话与史诗虽然深植于早已消逝的古代社会土壤，却依然在现代社会持续提供崇高审美享受，并被奉为难以企及的规范范式，构成了对机械反映论的有力校正。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, p. 89)]]
+> 虽然历史唯物主义总体确立了经济基础对上层建筑的决定性结构，但马克思明确指出艺术生产与物质发展不存在机械的直接对应关系；古希腊神话与史诗虽然深植于早已消逝的古代社会土壤，却依然在现代社会持续提供[[The Sublime|崇高]]审美享受，并被奉为难以企及的[[Normative Paradigm|规范范式]]，构成了对机械反映论的有力校正。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, p. 89)]]
 >
 > > [!thesis-quote] 《政治经济学批判大纲》（1857–1858）
 > > 希腊艺术和史诗同特定的社会发展形式紧密相连，但它们至今依然能够激发强烈的审美享受，并在特定意义上保留着规范性的范式力量。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, p. 89)]]
@@ -91,32 +108,32 @@ updated: 2026-12-07
 ---
 
 > [!influence-path] 影响路径
-> - **理论路径** 开创历史唯物主义传统，深刻重塑了20世纪西方马克思主义（卢卡奇、布洛赫、本雅明、阿多诺等）对物化、异化与审美解放的探索。
+> - **理论路径** 开创历史唯物主义传统，深刻重塑了20世纪西方马克思主义（[[Georg Lukács|卢卡奇]]、布洛赫、本雅明、[[Theodor Adorno|阿多诺]]等）对物化、异化与审美解放的探索。
 > - **美学与文艺学路径** 其关于艺术与物质生产不平衡关系的论断，成为马克思主义文艺理论、艺术社会学与文化唯物主义的核心源流。
-> - **社会哲学与批判教育学路径** 异化劳动批判与意识形态批判构成法兰克福学派批判理论、批判教育学与现代课程批判的基石。
+> - **社会哲学与[[Critical Pedagogy|批判教育学]]路径** 异化劳动批判与[[Ideology Critique|意识形态批判]]构成法兰克福学派[[Critical Theory|批判理论]]、批判教育学与现代课程批判的基石。
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Hammermeister_2002_Cambridge_Ch01|Hammermeister (2002)]] — 梳理马克思与德国美学传统的关系：[[Argument_Hammermeister_2002_Cambridge_Ch01|前言与第 1 章]]阐明美学通史的入选边界与唯物主义转向（第 xiii–xiv 页）；[[Argument_Hammermeister_2002_Cambridge_Ch05|第 5 章]]辨析希腊艺术超历史范式难题（第 89 页）；[[Argument_Hammermeister_2002_Cambridge_Ch08|第 8 章]]论新马克思主义对席勒与黑格尔美学遗产的批判性重构（第 158–160 页）。
+> - [[Argument_Hammermeister_2002_Cambridge_Ch01|Hammermeister (2002)]] — 梳理马克思与德国美学传统的关系：[[Argument_Hammermeister_2002_Cambridge_Ch01|前言与第 1 章]]阐明美学通史的入选边界与唯物主义转向（第 xiii–xiv 页）；[[Argument_Hammermeister_2002_Cambridge_Ch05|第 5 章]]辨析希腊艺术超历史范式难题（第 89 页）；[[Argument_Hammermeister_2002_Cambridge_Ch08|第 8 章]]论新马克思主义对[[Friedrich Schiller|席勒]]与[[Hegel's Aesthetics|黑格尔美学]]遗产的批判性重构（第 158–160 页）。
 
 ---
 
 > [!person-network] 关系网络
 > - **哲学师承与对质** [[Georg Wilhelm Friedrich Hegel|黑格尔]] — 颠倒黑格尔唯心主义辩证法，将辩证运动确立在物质生产与社会阶级关系的坚实基础上。
-> - **理论呼应** [[Hans-Georg Gadamer|伽达默尔]] — 马克思关于希腊艺术持久魅力的观察，与伽达默尔哲学解释学关于“艺术本质的同时性”形成深刻共鸣。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, p. 89)]]
-> - **学派发展与后继** [[Georg Lukács|格奥尔格·卢卡奇]]、[[Theodor Adorno|西奥多·阿多诺]] — 卢卡奇在《历史与阶级意识》中重振马克思物化理论，阿多诺与霍克海默则将其转化为商品拜物教与文化工业批判。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 158–160)]]; [[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, p. 196)]]
+> - **理论呼应** [[Hans-Georg Gadamer|伽达默尔]] — 马克思关于希腊艺术持久魅力的观察，与伽达默尔[[Philosophical Hermeneutics|哲学解释学]]关于“艺术本质的同时性”形成深刻共鸣。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, p. 89)]]
+> - **学派发展与后继** [[Georg Lukács|格奥尔格·卢卡奇]]、[[Theodor Adorno|西奥多·阿多诺]] — 卢卡奇在《历史与阶级意识》中重振马克思物化理论，阿多诺与[[Max Horkheimer|霍克海默]]则将其转化为商品拜物教与[[Culture Industry|文化工业]]批判。[[Argument_Hammermeister_2002_Cambridge_Ch08|(Hammermeister, 2002, pp. 158–160)]]; [[Argument_Hammermeister_2002_Cambridge_Ch10|(Hammermeister, 2002, p. 196)]]
 
 ---
 
 > [!debates] 学术争议
 >
-> > [!axis] 经济基础的决定作用 vs 艺术形式的相对自律性
+> > [!axis] 经济基础的决定作用 vs [[Kunstformen|艺术形式]]的相对自律性
 > > 争论艺术究竟是经济利益关系的被动反映，还是具备超越历史条件的自律审美救赎潜能。
 > >
 > > - **机械反映论立场** 主张艺术内容必须直接归结为艺术家的阶级利益与特定生产力发展水平。
 > > - **马克思唯物史观辩护者** 指出马克思本人已明确强调不平衡关系，为艺术保留了超越经验历史现实的批判与乌托邦空间。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, p. 89)]]
 
 > [!warning] 未解问题与体系边界
-> 在德国哲学美学史的编纂学视角下，哈默迈斯特明确指出，马克思（以及恩格斯与弗洛伊德）的美学思考虽具有深远的社会批判效力，但主要依附于其政治经济学与历史唯物主义总体学说，并未建构起以感性认知本体论、先验判断力或艺术形而上学为轴心的独立哲学美学体系；因此其学说被定位为美学理论的外围社会学延伸，而非德国哲学美学主干传统的直接承续者（[[Argument_Hammermeister_2002_Cambridge_Ch01|Hammermeister, 2002, pp. xiii–xiv]]）。
+> 在德国哲学美学史的编纂学视角下，哈默迈斯特明确指出，马克思（以及恩格斯与弗洛伊德）的美学思考虽具有深远的社会批判效力，但主要依附于其政治经济学与历史唯物主义总体学说，并未建构起以[[Sensual Cognition|感性认知]][[Ontology|本体论]]、先验判断力或艺术形而上学为轴心的独立哲学美学体系；因此其学说被定位为[[Aesthetic Theory|美学理论]]的外围社会学延伸，而非德国哲学美学主干传统的直接承续者（[[Argument_Hammermeister_2002_Cambridge_Ch01|Hammermeister, 2002, pp. xiii–xiv]]）。
 
 ---
 
@@ -124,11 +141,11 @@ updated: 2026-12-07
 >
 > | 条目 | 类型 | 贡献 |
 > |:-----|:-----|:-----|
-> | [[Absolute Spirit|绝对精神]] | 概念 | 将黑格尔绝对精神诸形式重构为由物质经济基础所决定的上层建筑意识形态。 |
-> | [[Alienation|异化]] | 概念 | 在《1844年经济学哲学手稿》中系统阐发异化劳动，构筑人本主义批判哲学基石。 |
-> | [[Praxis|实践]] | 概念 | 确立能动改变世界的感性对象性活动作为人类认识与历史变革的最高原则。 |
-> | [[Hegel's Aesthetics|黑格尔美学]] | 理论 | 吸收其艺术历史性维度，同时以古希腊艺术的超历史规范魅力对质机械反映论。 |
-> | [[Critical Theory|批判理论]] | 理论 | 其政治经济学与商品拜物教批判构成法兰克福学派社会批判的核心理论源流。 |
-> | [[Georg Wilhelm Friedrich Hegel|黑格尔]] | 人物 | 哲学师承与批判扬弃对象，其唯心辩证法被马克思置于唯物主义地基之上。 |
-> | [[Hans-Georg Gadamer|汉斯-格奥尔格·伽达默尔]] | 人物 | 其关于艺术本质同时性的阐释学命题与马克思关于希腊艺术持久魅力的观察形成互证。 |
-> | [[Theodor Adorno|西奥多·阿多诺]] | 人物 | 承继其拜物教批判，将其拓展为对文化工业商品拜物教与工具理性的否定美学批判。 |
+> | [[Absolute Spirit\|绝对精神]] | 概念 | 将黑格尔绝对精神诸形式重构为由物质经济基础所决定的上层建筑意识形态。 |
+> | [[Alienation\|异化]] | 概念 | 在《1844年经济学哲学手稿》中系统阐发异化劳动，构筑人本主义批判哲学基石。 |
+> | [[Praxis\|实践]] | 概念 | 确立能动改变世界的感性对象性活动作为人类认识与历史变革的最高原则。 |
+> | [[Hegel's Aesthetics\|黑格尔美学]] | 理论 | 吸收其艺术历史性维度，同时以古希腊艺术的超历史规范魅力对质机械反映论。 |
+> | [[Critical Theory\|批判理论]] | 理论 | 其政治经济学与商品拜物教批判构成法兰克福学派社会批判的核心理论源流。 |
+> | [[Georg Wilhelm Friedrich Hegel\|黑格尔]] | 人物 | 哲学师承与批判扬弃对象，其唯心辩证法被马克思置于唯物主义地基之上。 |
+> | [[Hans-Georg Gadamer\|汉斯-格奥尔格·伽达默尔]] | 人物 | 其关于艺术本质同时性的阐释学命题与马克思关于希腊艺术持久魅力的观察形成互证。 |
+> | [[Theodor Adorno\|西奥多·阿多诺]] | 人物 | 承继其拜物教批判，将其拓展为对文化工业商品拜物教与[[Instrumental Rationality\|工具理性]]的[[Aesthetic Negativity\|否定美学]]批判。 |

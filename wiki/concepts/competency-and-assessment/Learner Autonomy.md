@@ -8,10 +8,10 @@ aliases:
 summary: "学习者在明确目标与支架支持下对自身学习过程主动承担责任、进行批判性反思与元认知调节的能力与意愿。在现代因果试验中，技术辅助的自主学习需与教师主导教学脱钩并析因测量，缺乏支架的放任个别化易诱发认知负荷失控与弱势学童掉队。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 59
-related_level: 5
-related_stars: "💎⭐⭐"
-related_color: "#fecdd3"
+related_count: 64
+related_level: 6
+related_stars: "💎💎"
+related_color: "#ddd6fe"
 tags:
   - theme/autonomy
   - theme/critical-thinking
@@ -33,15 +33,18 @@ related_concepts:
   - "[[Man-Computer Symbiosis]]"
   - "[[Epistemology]]"
   - "[[Self-Efficacy]]"
+  - "[[Learning Strategies]]"
   - "[[Critical Thinking]]"
   - "[[International Baccalaureate]]"
   - "[[Theory of Knowledge]]"
   - "[[IB Diploma Programme]]"
   - "[[Heterogeneity]]"
   - "[[Creativity]]"
+  - "[[Task Structure]]"
   - "[[Document]]"
   - "[[Knowledge-Based Economy]]"
   - "[[21st Century Skills and Competencies Discourse]]"
+  - "[[Opportunity Structure]]"
   - "[[Technology Infusion]]"
   - "[[Epistemological Vigilance]]"
   - "[[Working Memory]]"
@@ -83,10 +86,13 @@ related_arguments:
   - "[[Argument_Rømer_2018_EPT]]"
 related_instruments:
   - "[[Watson-Glaser Critical Thinking Appraisal]]"
+related_persons:
+  - "[[Nicholas Hans]]"
+  - "[[John Hattie]]"
 confidence: high
 status: active
 created: 2026-07-02
-updated: 2026-12-07
+updated: 2026-12-09
 ---
 
 ---
@@ -137,7 +143,7 @@ updated: 2026-12-07
 > - **好奇探究心（Inquisitive）** 习惯追问底层机理，不满足于死记教科书标准答案。
 > - **自律组织力（Well-organized）** 能够科学规划任务时间表、拆解长效里程碑与管理学习资源。
 > - **主动发起者（Active Initiators）** 善于主动设定探究议题与发起同伴研讨，拒绝被动等待指令。
-> - **策略灵活性（Flexible）** 当既定方案受阻时，能够敏捷调整认知策略与技术工具。
+> - **策略灵活性（Flexible）** 当既定方案受阻时，能够敏捷调整[[Learning Strategies|认知策略]]与技术工具。
 > - **泛在学习迁移（Opportunistic Learners）** 将日常社会经验、数字环境与课堂争议均转化为深层反思素材。
 
 ---
@@ -171,7 +177,7 @@ updated: 2026-12-07
 > **算法交互中的认知卸载陷阱** 在缺乏反思提示与批判性量规的非结构化技术环境中，所谓自主探索往往迅速退化为投机取巧的[[Cognitive Offloading|认知卸载]]：学生全盘依赖生成式 AI 产生终稿，表面上维持了高效独立交差的伪自主，实质上导致深层批判性思维与[[Creativity|创造性]]心智的严重侵蚀。（pp. 9–11）
 
 > [!claim] Brügelmann, H.
-> **方法标签化遮蔽与开放自主情境的实质对话** 汉斯·布吕格尔曼指出，对自主学习低效的批评多源于对教学方法的表面标签化，将自主性窄化为缺乏教师交互的放任自习，从而掩盖了具体任务结构与师生对话质量。哈蒂的研究数据表明，在人本优秀教师的课堂中广泛存在由学生发起和调节的开放学习情境；自主学习的实质成效取决于教师能否在开放任务中提供高质量的对话反馈与思维点拨，形式上的学生独坐无法替代深层师生教学互动。[[Argument_Brugelmann_2014_LocalPractice|(Brügelmann, 2014, pp. 44–45)]]
+> **方法标签化遮蔽与开放自主情境的实质对话** [[Nicholas Hans|汉斯]]·布吕格尔曼指出，对自主学习低效的批评多源于对教学方法的表面标签化，将自主性窄化为缺乏教师交互的放任自习，从而掩盖了具体[[Task Structure|任务结构]]与师生对话质量。[[John Hattie|哈蒂]]的研究数据表明，在人本优秀教师的课堂中广泛存在由学生发起和调节的开放学习情境；自主学习的实质成效取决于教师能否在开放任务中提供高质量的对话反馈与思维点拨，形式上的学生独坐无法替代深层师生教学互动。[[Argument_Brugelmann_2014_LocalPractice|(Brügelmann, 2014, pp. 44–45)]]
 
 ---
 
@@ -191,7 +197,7 @@ updated: 2026-12-07
 > - **2010s — 国际文凭跨学科素养与认识论深化** [[Argument_Lakhani_2012_AKUIED|Lakhani (2012)]] 与 [[Argument_Cole_2015_AJE|Cole et al. (2015)]] 将自主性拓展为现代教育的[[21st Century Skills and Competencies Discourse|核心素养]]，依托 IB 知识论课程揭示认识论严谨性与元认知自信对培养自主思考者的决定性价值。
 > - **2015 — 激进自主学习转型的宏观滑坡审查** 萨尔格伦（[[Argument_Sahlgren_2015_CPS|Sahlgren, 2015, p. 47]]）结合瑞典教育统计局微观调查，揭示 1990 年代瑞典自主学习课时比例激增（26% 增至 41%）直接伴随其国际测验成绩的断崖式暴跌，从经验时序上反驳了激进自主化自发促成卓越的假设。
 > - **2018 — 大规模现场因果试验对自主学习的实证解构** [[Education Endowment Foundation|EEF]] 在全英小学开展 ABRA 在线阅读多臂集群 RCT（McNally et al., 2018; [[Argument_Edovald_Nevill_2021_ECNUROE|Edovald & Nevill, 2021]]），运用析因设计将技术软件支持的自主学习与教师课堂辅导进行实验性剥离。
-> - **2018 — 供给-使用模型中的自主学习与教师机会结构责任** [[Argument_Terhart_2018_AllgemeineDidaktik|Terhart (2018)]] 从德语区[[Offer-Use Model|供给-使用模型]]出发，指出将学习视为学习者必须独立完成的主体行动，并不免除教师精心设计激励性学习环境（机会结构）的专业责任，自主学习与教化及沟通理论主导的教学观高度兼容（pp. 93–94）。
+> - **2018 — [[Offer-Use Model|供给-使用模型]]中的自主学习与教师[[Opportunity Structure|机会结构]]责任** [[Argument_Terhart_2018_AllgemeineDidaktik|Terhart (2018)]] 从德语区[[Offer-Use Model|供给-使用模型]]出发，指出将学习视为学习者必须独立完成的主体行动，并不免除教师精心设计激励性学习环境（机会结构）的专业责任，自主学习与教化及沟通理论主导的教学观高度兼容（pp. 93–94）。
 > - **2020s — 智能[[Technology Infusion|技术整合]]与认识论自主** 伴随生成式 AI 普及，自主性研究转向探讨如何在算法便利诱惑下维持[[Epistemological Vigilance|认识论警觉]]，防范认知卸载，构建自适应专业特长（[[Argument_Li_2026_CEAI|Li et al., 2026]]）。
 
 ---

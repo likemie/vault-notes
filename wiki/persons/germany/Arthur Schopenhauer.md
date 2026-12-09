@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 35
+person_related_count: 38
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -35,14 +35,15 @@ related_concepts:
   - "[[Veil of Maya]]"
   - "[[Epoché]]"
   - "[[Asceticism]]"
-  - "[[Aesthetic Genius]]"
   - "[[Ersatz Religion]]"
   - "[[Praxis]]"
+  - "[[Mimesis]]"
   - "[[Epistemology]]"
   - "[[Intellectual Intuition]]"
   - "[[The Sublime]]"
   - "[[Aesthetic Autonomy]]"
   - "[[Methexis]]"
+  - "[[Aesthetic Genius]]"
 related_theories:
   - "[[Schopenhauer's Aesthetics]]"
 related_methods:
@@ -55,6 +56,7 @@ related_persons:
   - "[[Friedrich Nietzsche]]"
   - "[[Friedrich Wilhelm Joseph Schelling]]"
   - "[[Johann Gottlieb Fichte]]"
+  - "[[Nicholas Hans]]"
   - "[[Georg Lukács]]"
   - "[[Aristotle]]"
 related_arguments:
@@ -63,10 +65,11 @@ related_arguments:
   - "[[Argument_Hammermeister_2002_Cambridge_Ch02]]"
 related_facts:
   - "[[Philosophy of Art]]"
+  - "[[AIMS Programme]]"
 confidence: high
 status: active
 created: "2026-11-15"
-updated: 2026-11-24
+updated: 2026-12-09
 ---
 
 ---
@@ -108,12 +111,12 @@ updated: 2026-11-24
 > > *All willing is founded in need [Bedürfniss], hence in lack [Mangel], hence in suffering.*
 
 > [!person-thesis] 主张二｜审美静观与音乐能够暂时[[Epoché|悬置]]意志奴役，但艺术只能提供个人避世的短暂安慰
-> 唯有在审美静观、同情伦理与[[Asceticism|禁欲否定]]三条道路中，主体才能暂时或彻底摆脱[[Principium Individuationis|个体化原理]]的幻象。在审美经验中，[[Aesthetic Genius|天才]]与静观主体脱离充足理由律的因果关联，直接直观意志客体化的[[Plato|柏拉图]]理念，而音乐更跳过理念直接客体化意志本身；然而，主体终究必须重返受欲望支配的日常世界，艺术因此从道德与共同体教化抽离，转化为孤立个体逃离现实的短暂慰藉。[[Argument_Hammermeister_2002_Cambridge_Ch06|(Hammermeister, 2002, pp. 116–127)]]
+> 唯有在审美静观、同情伦理与[[Asceticism|禁欲否定]]三条道路中，主体才能暂时或彻底摆脱[[Principium Individuationis|个体化原理]]的幻象。在审美经验中，天才与静观主体脱离充足理由律的因果关联，直接直观意志客体化的[[Plato|柏拉图]]理念，而音乐更跳过理念直接客体化意志本身；然而，主体终究必须重返受欲望支配的日常世界，艺术因此从道德与共同体教化抽离，转化为孤立个体逃离现实的短暂慰藉。[[Argument_Hammermeister_2002_Cambridge_Ch06|(Hammermeister, 2002, pp. 116–127)]]
 >
 > > [!thesis-quote] 凯·哈默迈斯特论叔本华美学的历史转向
 > > 在叔本华那里，美学发生了个人主义转向，艺术脱离共同体与实践参与，沦为孤立个体逃离不可忍受之现实的解脱技术，开启了[[Aestheticism|唯美主义]]与艺术[[Ersatz Religion|替代性宗教]]化的现代路径。[[Argument_Hammermeister_2002_Cambridge_Ch06|(Hammermeister, 2002, pp. 112–113, 126–127)]]
 > >
-> > *The practical moment of aesthetics in Schopenhauer no longer leads to an engagement with the world but to a withdrawal from it. Thus, aesthetic experience is putatively a technique of liberation from the world in which the only practical element left is the one that aims to end all [[Praxis|praxis]] – if not for good, then at least temporarily.*
+> > *The practical moment of aesthetics in Schopenhauer no longer leads to an engagement with the world but to a withdrawal from it. Thus, aesthetic experience is putatively a technique of liberation from the world in which the only practical element left is the one that [[AIMS Programme|aims]] to end all [[Praxis|praxis]] – if not for good, then at least temporarily.*
 
 ---
 
@@ -122,7 +125,7 @@ updated: 2026-11-24
 > - **哲学美学传统** 在学术哲学界影响相对孤立，主要通过[[Friedrich Nietzsche|弗里德里希·尼采]]（Friedrich Nietzsche）的批判性改写延续生命力：尼采在《悲剧的诞生》中借用叔本华的本体不可知论限制科学乐观主义，晚期则表面抨击康德无利害、实则瞄准叔本华将艺术视为逃离意志之避世万灵药的立场；同时其重主观体验轻作品客体的倾向提前预示了 19 世纪下半叶印象派绘画的主观化浪潮。[[Argument_Hammermeister_2002_Cambridge_Ch06|(Hammermeister, 2002, pp. 111, 126)]]; [[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, pp. 138, 141–142, 146)]]
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Hammermeister_2002_Cambridge_Ch06|Hammermeister (2002)]] — [[Argument_Hammermeister_2002_Cambridge_Ch02|第 2 章]]考订柏拉图秘传摹仿与康德无利害快感对其先声启迪；[[Argument_Hammermeister_2002_Cambridge_Ch06|第 6 章]]定位其怀疑论终结者角色；[[Argument_Hammermeister_2002_Cambridge_Ch07|第 7 章]]析尼采借用与反击。
+> - [[Argument_Hammermeister_2002_Cambridge_Ch06|Hammermeister (2002)]] — [[Argument_Hammermeister_2002_Cambridge_Ch02|第 2 章]]考订柏拉图秘传[[Mimesis|摹仿]]与康德无利害快感对其先声启迪；[[Argument_Hammermeister_2002_Cambridge_Ch06|第 6 章]]定位其怀疑论终结者角色；[[Argument_Hammermeister_2002_Cambridge_Ch07|第 7 章]]析尼采借用与反击。
 
 ---
 
@@ -136,7 +139,7 @@ updated: 2026-11-24
 > [!debates] 学术争议
 >
 > > [!axis] 审美静观的被动性要求 vs 意志主动参与
-> > 叔本华宣称审美静观必须彻底摆脱意志，却在静观启动、[[Aesthetic Genius|天才]]制作与[[The Sublime|崇高]]体验中重新引入意志力量的主动介入。
+> > 叔本华宣称审美静观必须彻底摆脱意志，却在静观启动、天才制作与[[The Sublime|崇高]]体验中重新引入意志力量的主动介入。
 > >
 > > - **保罗·盖耶（Paul Guyer, 1996）** 批评“脱离意志的静观必须以主动投入的意志为开端”，暴露出无意志体验与创作动能之间的张力。[[Argument_Hammermeister_2002_Cambridge_Ch06|(Hammermeister, 2002, pp. 118–121, 231)]]
 > > - **凯·哈默迈斯特（Kai Hammermeister）** 指出叔本华在界定[[The Interesting|趣味性]]与崇高主体抗争恐惧时，实质承认了意志的主动参与。[[Argument_Hammermeister_2002_Cambridge_Ch06|(Hammermeister, 2002, pp. 118–123)]]
@@ -144,7 +147,7 @@ updated: 2026-11-24
 > > [!axis] 审美解脱的慰藉价值 vs 避世主义意识形态
 > > 学界对叔本华将艺术界定为逃离苦难的避难所存在截然不同的历史与政治评价。
 > >
-> > - **汉斯-迪特·巴尔（Hans-Dieter Bahr, 1970）与[[Georg Lukács|格奥尔格·卢卡奇]]（Georg Lukács）** 从[[Ideology Critique|意识形态批判]]与理性主义立场出发，批评静观美学掩盖社会实践、开启非理性主义毁灭路径。[[Argument_Hammermeister_2002_Cambridge_Ch06|(Hammermeister, 2002, pp. 127, 232)]]
+> > - **[[Nicholas Hans|汉斯]]-迪特·巴尔（Hans-Dieter Bahr, 1970）与[[Georg Lukács|格奥尔格·卢卡奇]]（Georg Lukács）** 从[[Ideology Critique|意识形态批判]]与理性主义立场出发，批评静观美学掩盖社会实践、开启非理性主义毁灭路径。[[Argument_Hammermeister_2002_Cambridge_Ch06|(Hammermeister, 2002, pp. 127, 232)]]
 > > - **哈默迈斯特** 认为叔本华虽然在哲学论证上充满裂隙，却使艺术摆脱功利附庸，深刻启发了现代主义艺术创作与[[Aesthetic Autonomy|艺术自主性]]意识。[[Argument_Hammermeister_2002_Cambridge_Ch06|(Hammermeister, 2002, pp. 111–113, 126–127)]]
 
 > [!warning] 未解问题与边界

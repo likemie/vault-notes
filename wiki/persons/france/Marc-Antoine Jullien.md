@@ -11,10 +11,10 @@ cssclasses:
   - person-page
 nationality: france
 person_region: "france"
-person_related_count: 58
-person_related_level: 5
-person_related_stars: "💎⭐⭐"
-person_related_color: "#ffedd5"
+person_related_count: 67
+person_related_level: 6
+person_related_stars: "💎💎"
+person_related_color: "#fef3c7"
 born: "1775"
 died: "1848"
 lifespan: "1775–1848"
@@ -36,6 +36,7 @@ related_concepts:
   - "[[Epistemology]]"
   - "[[Policy Borrowing]]"
   - "[[Cosmopolitanism]]"
+  - "[[Social Economy]]"
   - "[[Nationalism]]"
   - "[[Normal School]]"
   - "[[Influences Across Cultures]]"
@@ -49,23 +50,29 @@ related_concepts:
   - "[[Scientism]]"
   - "[[Performance Indicators]]"
   - "[[Proto-Scientific Motif]]"
+  - "[[Unit of Analysis]]"
+  - "[[Curriculum Ideologies]]"
   - "[[Faculty Psychology]]"
   - "[[Scientific Method]]"
   - "[[Discourse]]"
   - "[[Knowledge Bank]]"
   - "[[Value Neutrality]]"
+  - "[[Reliability]]"
   - "[[Enlightenment]]"
+  - "[[The Sublime]]"
   - "[[Comparative History of Comparative Education]]"
 related_theories:
   - "[[Network Society]]"
 related_methods:
   - "[[Questionnaire]]"
+  - "[[Inference to the Best Explanation]]"
 related_instruments: []
 related_persons:
   - "[[Johann Heinrich Pestalozzi]]"
   - "[[Thomas Jefferson]]"
   - "[[Francis Bacon]]"
   - "[[Franz Hilker]]"
+  - "[[Immanuel Kant]]"
   - "[[Isaac Kandel]]"
   - "[[Nicholas Hans]]"
   - "[[Michael Sadler]]"
@@ -81,8 +88,10 @@ related_facts:
   - "[[UNESCO]]"
   - "[[National Education]]"
   - "[[Revue encyclopédique]]"
+  - "[[European Education]]"
   - "[[PISA]]"
   - "[[Learning Metrics Task Force]]"
+  - "[[UNESCO Institute for Statistics]]"
 related_arguments:
   - "[[Argument_Mitter_2009_Europe]]"
   - "[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings]]"
@@ -93,7 +102,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-06
-updated: 2026-12-05
+updated: 2026-12-09
 ---
 
 ---
@@ -101,7 +110,7 @@ updated: 2026-12-05
 > [!person-profile] 人物档案
 > - **身份位置** 法国启蒙自由主义教育理论家、外交官、国民公会战地记者、百科全书编纂者与跨国社会活动家，跨越法国大革命恐怖统治至 1848 年二月革命的重要自由派知识分子。
 > - **核心角色** 现代比较教育学的学科创始人与公认先驱，[[Transnational Education|跨国教育]]与[[Perpetual Peace|世界和平治理]]运动的早期开拓者；确立了以跨国经验观察、实证事实分类诊断社会病理，并服务于全人道德教化、消除战争野蛮与维系世界和平的学术[[Paradigm|范式]]。
-> - **代表贡献** 1817 年出版《[[Esquisse d'un ouvrage sur l'éducation comparée|关于比较教育的一项著作的计划与初步观点]]》（*Esquisse*），首次界定贯穿学科两百年历史的“科学/理论与实践/借用双重目的”；首创比较教育准实证科学（*science positive*）构想与标准化[[Questionnaire|问卷调查]]法；编制覆盖六大领域的比较观察表（Comparative Observation Tables）；系统构想包含常设特别教育委员会、示范师训学院与多语种通报网络的跨国教育共同体与世界和平治理蓝图，为 20 世纪[[International Education|国际教育]]局（IBE）与[[UNESCO|联合国教科文组织]]（UNESCO）提供了早期组织原型。[[Argument_Mitter_2009_Europe|(Mitter, 2009, p. 88)]]
+> - **代表贡献** 1817 年出版《[[Esquisse d'un ouvrage sur l'éducation comparée|关于比较教育的一项著作的计划与初步观点]]》（*Esquisse*），首次界定贯穿学科两百年历史的“科学/理论与实践/借用双重目的”；首创比较教育准实证科学（*science positive*）构想与标准化[[Questionnaire|问卷调查]]法；编制覆盖六大领域的比较观察表（Comparative Observation Tables）；系统构想包含常设特别教育委员会、示范师训学院与多语种通报网络的跨国教育共同体与世界和平治理蓝图，为 20 世纪[[International Education|国际教育]]局（[[Inference to the Best Explanation|IBE]]）与[[UNESCO|联合国教科文组织]]（UNESCO）提供了早期组织原型。[[Argument_Mitter_2009_Europe|(Mitter, 2009, p. 88)]]
 
 > [!citation-card] 人物定位的关键来源
 > 自 1940 年代朱利安的《计划》被重新发掘至今，比较教育学者普遍认定他是比较教育学发展的先驱，甚至尊称他为这门现代科学之父。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|(Kaloyannaki & Kazamias, 2009, p. 20)]]
@@ -139,7 +148,7 @@ updated: 2026-12-05
 ---
 
 > [!person-thesis] 主张一｜比较教育应效仿比较解剖学建立分析图表与跨国观察表，以客观事实替代行政专断并服务全人宽泛课程
-> 朱利安主张将教育学与比较教育学构建为类似于比较解剖学的准实证科学，通过统一题项在同一时间、按相同顺序搜集各国经验事实并编入分析图表，客观诊断各国教育机体的健康与患病断层，为因地制宜的审慎借用提供理性依据（[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|Kaloyannaki & Kazamias, 2009, pp. 12, 21]]）。在课程观上，朱利安在《计划》中拒绝仅授读写算或古典科目的狭隘课程，构想了覆盖语法、歌唱、几何制图与测绘、应用力学、本国史地、人体解剖、实用卫生、博物学、体育体操、非教条道德宗教引导以及宪法与经济学的宽泛发展性课程，体现出广义社会经济效率与整全情境探究取向，不将学校教育窄化为少数易测学科或金融竞争指标（[[Argument_Forestier_2017_Compare|Forestier & Adamson, 2017, pp. 367–369]]）。
+> 朱利安主张将教育学与比较教育学构建为类似于比较解剖学的准实证科学，通过统一题项在同一时间、按相同顺序搜集各国经验事实并编入分析图表，客观诊断各国教育机体的健康与患病断层，为因地制宜的审慎借用提供理性依据（[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|Kaloyannaki & Kazamias, 2009, pp. 12, 21]]）。在课程观上，朱利安在《计划》中拒绝仅授读写算或古典科目的狭隘课程，构想了覆盖语法、歌唱、几何制图与测绘、应用力学、本国史地、人体解剖、实用卫生、博物学、体育体操、非教条道德宗教引导以及宪法与经济学的宽泛发展性课程，体现出广义[[Social Economy|社会经济]]效率与整全情境探究取向，不将学校教育窄化为少数易测学科或金融竞争指标（[[Argument_Forestier_2017_Compare|Forestier & Adamson, 2017, pp. 367–369]]）。
 >
 > > [!thesis-quote] 《关于比较教育的一项著作的计划与初步观点》（1817）
 > > 正如所有其他科学与艺术一样，教育由事实与观察构成。因此，为这门科学编制排列在分析图表中的事实与观察汇编显得尤为必要，以便对它们进行关联与比较，从中推导出确定原则与规程，从而使教育几乎成为一门实证科学……对比较解剖学的研究推进了人体解剖学；同样，对比较教育的研究必将为完善教育科学提供新的手段。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|(Kaloyannaki & Kazamias, 2009, p. 12)]]
@@ -155,7 +164,7 @@ updated: 2026-12-05
 > > *In education, as in other respects, he (Jullien) turned from the Jacobin into the liberal. Where he had once seen education as part of the revolutionary process, he came to see it as a substitute for revolution, or as a means by which revolution could be prevented.*
 
 > [!person-thesis] 主张三｜以常设国际特别教育委员会、示范师范与多语种通报网络构建跨国教育共同体与世界和平治理
-> 超越 19 世纪狭隘[[Nationalism|民族主义]]与国家利己主义，朱利安在 1817 年《计划》中构想了由四大支柱组成的超国家教育治理蓝图：独立于政党与宗派的常设国际特别教育委员会统筹全欧原始材料核实；标准化跨国问卷与比较观察表在三年内绘制欧洲教育现状总图；区域示范性[[Normal School|师范学院]]以全人道德与人道教学法培养良师并充当革新辐射枢纽；多语种教育通报网络定期公开发布各国教育改良实绩，打破民族国家知识壁垒。晚年他进一步在《致英格兰民族书》（1833）中将比较方法升华为比较文明学，力图以跨国教育协作荡涤旧时代野蛮战争残余，推进全人类持久和平共处。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|(Kaloyannaki & Kazamias, 2009, pp. 21–24)]]
+> 超越 19 世纪狭隘[[Nationalism|民族主义]]与国家利己主义，朱利安在 1817 年《计划》中构想了由四大支柱组成的超国家教育治理蓝图：独立于政党与宗派的常设国际特别教育委员会统筹全欧原始材料核实；标准化跨国问卷与比较观察表在三年内绘制[[European Education|欧洲教育]]现状总图；区域示范性[[Normal School|师范学院]]以全人道德与人道教学法培养良师并充当革新辐射枢纽；多语种教育通报网络定期公开发布各国教育改良实绩，打破民族国家知识壁垒。晚年他进一步在《致英格兰民族书》（1833）中将比较方法升华为比较文明学，力图以跨国教育协作荡涤旧时代野蛮战争残余，推进全人类持久和平共处。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|(Kaloyannaki & Kazamias, 2009, pp. 21–24)]]
 >
 > > [!thesis-quote] 《百科评论》（1819）与《致英格兰民族书》（1833）
 > > 仅做百科全书编纂者对我们而言是不够的；我们尤其渴望成为世界公民。除非每一期都能以最完整、准确的方式，呈现整个地球表面上的科学、文学、艺术、智力劳动与道德改良状况，否则我们的任务便不算完成。同样，只有比较文明才能迅速推进我们当前的文明，荡涤其尽管拥有辉煌奇迹却依然保留的深重野蛮残余。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|(Kaloyannaki & Kazamias, 2009, pp. 22–23; Palmer, 1993, pp. 180–181, 205)]]
@@ -183,7 +192,7 @@ updated: 2026-12-05
 > *While Jullien may not necessarily qualify as the principal instigator or exponent of [[Comparative Pedagogy]] in the nineteenth century his Plan remains one of the most important [[Artefact|artifacts]] in the science. Technically, and in fact, Jullien never developed a thoroughgoing comparative methodology in education, nor did he live to see his ideas for institutes of international education become established, but he has been widely identified as one of the first to consolidate these useful ideas into a preliminary draft of such potential magnitude that he cannot be ignored today.*
 
 > [!citation-card] 卡洛扬纳基与卡扎米亚斯论朱利安生前效力局限与学科追认
-> 尚无证据表明朱利安在《计划》中提出的比较方法或国际教育设想在生前被采纳或对学科后续发展产生实质影响。卡洛扬纳基与卡扎米亚斯赞同[[Franz Hilker|希尔克]]（Franz Hilker）、康德尔（[[Isaac Kandel]]）与汉斯（[[Nicholas Hans]]）等 20 世纪先驱的史学判断，指出朱利安生前未能实质性影响比较教育的发展，其始祖地位是 20 世纪手稿被重构后的追认。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|(Kaloyannaki & Kazamias, 2009, p. 24)]]
+> 尚无证据表明朱利安在《计划》中提出的比较方法或国际教育设想在生前被采纳或对学科后续发展产生实质影响。卡洛扬纳基与卡扎米亚斯赞同[[Franz Hilker|希尔克]]（Franz Hilker）、[[Immanuel Kant|康德]]尔（[[Isaac Kandel]]）与[[Nicholas Hans|汉斯]]（[[Nicholas Hans]]）等 20 世纪先驱的史学判断，指出朱利安生前未能实质性影响比较教育的发展，其始祖地位是 20 世纪手稿被重构后的追认。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|(Kaloyannaki & Kazamias, 2009, p. 24)]]
 >
 > *We have no evidence that Jullien’s comparative methodology or his ideas and proposals about comparative and international education as presented in his Plan and preliminary views for a work in comparative education were adopted or had any significant influence in the subsequent development of the two related epistemic domains. As historians of comparative education, we concur with what Stewart Fraser in his authoritative edition and evaluation of Jullien’s Plan wrote back in 1964. Agreeing with the historical judgement of Franz Hilker, Isaac Kandel and Nicholas Hans... that Jullien 'was unable to influence the development of comparative education to any great extent'...*
 
@@ -201,7 +210,7 @@ updated: 2026-12-05
 
 > [!influence-path] 影响路径
 > - **理论路径** 开启了比较教育学[[Positivism|实证主义]]与[[Scientism|科学主义]]传统先河；同时确立了经验事实研究与全人伦理规范、国际和平关怀深度交织的欧陆人文科学传统。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|(Kaloyannaki & Kazamias, 2009, pp. 17–18)]]
-> - **方法路径** 首创了涵盖初等大众至中等古典等六大领域的结构化多题项[[Questionnaire|问卷]]与横向比较观察表，为跨国[[Performance Indicators|教育指标]]体系与大规模统计调查提供了方法原型；其宽泛课程视野与情境化质性并置取向在当代也成为反思 [[PISA]] 经济主义窄化的参照坐标，并与 2015 年后[[Learning Metrics Task Force|学习指标工作组]]（LMTF）七领域学习框架、全球学习监测联盟（GAML）及联合国教科文组织统计研究所学习评估目录形成跨时空呼应。[[Argument_Forestier_2017_Compare|(Forestier & Adamson, 2017, pp. 367–371)]]
+> - **方法路径** 首创了涵盖初等大众至中等古典等六大领域的结构化多题项[[Questionnaire|问卷]]与横向比较观察表，为跨国[[Performance Indicators|教育指标]]体系与大规模统计调查提供了方法原型；其宽泛课程视野与情境化质性并置取向在当代也成为反思 [[PISA]] 经济主义窄化的参照坐标，并与 2015 年后[[Learning Metrics Task Force|学习指标工作组]]（LMTF）七领域学习框架、全球学习监测联盟（GAML）及[[UNESCO Institute for Statistics|联合国教科文组织统计研究所]]学习评估目录形成跨时空呼应。[[Argument_Forestier_2017_Compare|(Forestier & Adamson, 2017, pp. 367–371)]]
 > - **政策与超国家制度原型** 提议设立由国际学者组成的常设特别教育委员会、培育良师的示范[[Normal School|师范学院]]以及多语种[[International Education|国际教育]]公报，这些构想在 20 世纪国际教育局（IBE）和[[UNESCO|联合国教科文组织]]（UNESCO）的组织架构与职能运作中得到了制度兑现。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|(Kaloyannaki & Kazamias, 2009, pp. 21–22)]]
 > - **世界和平与跨国治理** 突破 19 世纪民族国家的孤立竞争思维，开创了通过跨国教育经验互鉴消弭沙文主义偏见、以比较文明抗衡野蛮战争残余的国际和平教育与全球教育治理先驱传统。（pp. 22–24）
 > - **跨国改良与国家建制** 构想了以瑞士 22 个州为试点的教育经验互鉴机制，主张借用外部优良制度以培育国家意识与政治整合，开启了[[Empiricism|经验主义]][[Policy Borrowing|教育借用]]传统。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|(Kaloyannaki & Kazamias, 2009, p. 14)]]
@@ -212,7 +221,7 @@ updated: 2026-12-05
 > - [[Argument_Kazamias_2009_HistoricalReflections|Kazamias (2009a)]] — 反思比较教育学的现代主义与启蒙源流，系统阐述朱利安通过比较解剖学类比与分析事实图表消除统治者主观专断、开创准实证科学与道德改良双重使命的历史坐标。
 > - [[Argument_Beech_2009_GlobalGarden|Beech (2009b)]] — 将朱利安等先驱的危机借用考察界定为主权国家专员垄断教育转移的古典基准，以此对照当代多元跨国网络行动者的兴起（pp. 341–344）。
 > - [[Argument_Mitter_2009_Europe|Mitter (2009)]] — 考证朱利安作为欧洲比较教育学科起点的定位、双重任务界定及其与 19 世纪行政借用时期的历史断裂。
-> - [[Argument_Forestier_2017_Compare|Forestier and Adamson (2017)]] — 以课程为分析单位，从课程意识形态、探究工具涵盖范围与质量评价指标三轴对照 [[PISA]] 与朱利安 1817 年《计划》，论证其宽泛课程视野与情境化质性并置取向对后 2015 年全球学习监测的启发与时代局限（pp. 367–371）。
+> - [[Argument_Forestier_2017_Compare|Forestier and Adamson (2017)]] — 以课程为[[Unit of Analysis|分析单位]]，从[[Curriculum Ideologies|课程意识形态]]、探究工具涵盖范围与质量评价指标三轴对照 [[PISA]] 与朱利安 1817 年《计划》，论证其宽泛课程视野与情境化质性并置取向对后 2015 年全球学习监测的启发与时代局限（pp. 367–371）。
 
 ---
 
@@ -246,7 +255,7 @@ updated: 2026-12-05
 
 > [!warning] 未解问题与边界
 > - **语境特异性与有机整体局限** 朱利安关于通过问卷收集各民族教育事实以推导出普遍法则的构想，在一定程度上忽视了教育制度深嵌于特定民族国家历史文化传统之中的情境复杂性；裴斯泰洛齐亦批评其构造抽象特征框架，未能将教育过程视作有机整体（Gautherin, 1993；[[Argument_Forestier_2017_Compare|Forestier & Adamson, 2017, p. 367]]）。
-> - **缺乏现代测量与信效度规范** 《计划》在进入实施阶段前即停留在草稿状态，属于 19 世纪初特定历史情境的产物，缺乏统计分析基础，亦未建立在现代社会科学后来确立的信度与效度规范之上，当代借鉴须审慎改造，避免无批判复古。[[Argument_Forestier_2017_Compare|(Forestier & Adamson, 2017, pp. 368–371)]]
+> - **缺乏现代测量与信效度规范** 《计划》在进入实施阶段前即停留在草稿状态，属于 19 世纪初特定历史情境的产物，缺乏统计分析基础，亦未建立在现代社会科学后来确立的[[Reliability|信度]]与效度规范之上，当代借鉴须审慎改造，避免无批判复古。[[Argument_Forestier_2017_Compare|(Forestier & Adamson, 2017, pp. 368–371)]]
 > - **生前实际影响局限** 尽管其文本在 20 世纪被奉为经典，但在 19 世纪当时并未形成制度化采纳，在生前长期处于边缘遗忘状态，直至一个多世纪后才被重新发掘。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|(Kaloyannaki & Kazamias, 2009, p. 24)]]
 
 ---
@@ -259,7 +268,7 @@ updated: 2026-12-05
 > | [[Revue encyclopédique\|百科评论]] | 事实 | 朱利安创办并主编的百科期刊，践行科学统一与世界公民理念的[[International Education\|国际教育]]重要载体。 |
 > | 伦敦和平之友协会（Association of Friends for Peace） | 事实 | 朱利安作为成员投身跨国反战和平运动，为其 1833 年《致英格兰民族书》的发表提供组织依托。（Palmer, 1993, p. 205） |
 > | [[Enlightenment\|启蒙运动]] | 概念 | 启蒙自由主义学者，将启蒙理性转化为比较教育准科学事实图表与世界和平蓝图。 |
-> | [[Proto-Scientific Motif\|准科学母题]] | 概念 | 朱利安开创的母题，将经验图表归纳与崇高人道主义关怀熔铸一体。 |
+> | [[Proto-Scientific Motif\|准科学母题]] | 概念 | 朱利安开创的母题，将经验图表归纳与[[The Sublime\|崇高]]人道主义关怀熔铸一体。 |
 > | [[Educational Meliorism\|教育改良主义]] | 概念 | 赋予比较教育以改善人类社会秩序与个体道德的整全改良主义旨趣。 |
 > | [[Faculty Psychology\|官能心理学]] | 概念 | 在 1817 年《计划》[[Questionnaire\|问卷]]中以拉罗米吉埃官能学说为准绳设计跨国智育调查题项。 |
 > | [[Policy Borrowing\|政策借用]] | 概念 | 开启基于跨国经验事实比较进行选择性制度借用与改良的现代[[Discourse\|话语]]传统。 |
