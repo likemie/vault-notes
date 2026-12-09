@@ -146,7 +146,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-01
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 ---
@@ -280,3 +280,4 @@ updated: 2026-12-08
 > - [[Argument_Chua_2011_CILP|Chua (2011)]] — 运用卡普兰与鲍尔道夫（Kaplan & Baldauf, 1997）的八维语言教育规划分析框架，系统解构新加坡从非英语社会转型为懂英语国家的政策协同机制与非预期语言接触后果（pp. 127–130）。
 > - [[Argument_Munch_2014_TCR|Münch (2014)]] — 整合新制度主义制度同构、布迪厄符号权力与制度混杂体分析框架，系统解构经合组织 PISA 测评对教育合法性定义的垄断及其在德国中等教育体制中催生的功能失调病理。
 > - [[Argument_Vavrus_2006_CICE|Vavrus and Bartlett (2006)]] — 阐明比较教育学者如何依托[[Discipline-Based Theory|学科基础理论]]确立概念分析框架，并结合跨学科方法以把握微观、国家与国际多尺度[[Variable|变量]]的复杂互动机制（p. 100）。
+> - [[Argument_Seddon_2023_CE|Seddon (2023)]] — 将[[European Education Space|欧洲教育空间]]扩展为整合[[Societalisation|社会化建构]]、叙事性与三重[[Spatial-Temporalities|时空]]的[[Educational Space|教育空间]]分析框架，用于剖解跨国教育治理与人类世危机下的学习边界（pp. 440–443）。

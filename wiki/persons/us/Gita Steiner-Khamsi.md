@@ -78,7 +78,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-05-06
-updated: 2026-11-15
+updated: 2026-12-09
 ---
 
 ---
@@ -97,8 +97,8 @@ updated: 2026-11-15
 
 > [!timeline] 生平与职涯
 > - **1990年代–2000年代初** 长期任教于哥伦比亚大学教师学院，并在日内瓦高等国际关系与发展研究院担任双聘教授，致力于后社会主义转型国家与全球南方国家的教育改革与国际援助政策研究。
-> - **2000** 在尤尔根·施里弗（[[Jurgen Schriewer|Jürgen Schriewer]]）主编的[[Discourse|话语]]形成专著中发表奠基篇章，系统阐明教育转移的政治维度与冲突移位机制。[[Argument_Rappleye_2006_RCIE\|(Rappleye, 2006, p. 224)]]
-> - **2004** 出版纲领性论著《[[Policy Borrowing\|教育借用]]与借出的全球政治》（*The Global Politics of Educational Borrowing and Lending*），奠定当代跨国政策借用分析的基准[[Paradigm\|范式]]。
+> - **2000** 在尤尔根·施里弗（[[Jurgen Schriewer|Jürgen Schriewer]]）主编的[[Discourse|话语]]形成专著中发表重要篇章，系统阐明教育转移的政治维度与冲突移位机制。[[Argument_Rappleye_2006_RCIE\|(Rappleye, 2006, p. 224)]]
+> - **2004** 出版纲领性论著《[[Policy Borrowing\|教育借用]]与借出的全球政治》（*The Global Politics of Educational Borrowing and Lending*），确立当代跨国政策借用分析的基准[[Paradigm\|范式]]。
 > - **2004** 在德国教育研究协会苏黎世会议上报告重要研究，创新性结合社会[[Network Analysis\|网络分析]]与创新扩散理论，提出[[Transnational Education|跨国教育]]政策中的马里斯·[[Maris O'Rourke|奥罗克]]效应（Maris O'Rourke Effect）。
 > - **2009** 在 Cowen 与 Kazamias 主编的《比较教育学国际手册》中，不仅系统概念化了比较教育的历史演进，还率先推动运用口述史方法抢救被遮蔽的学科个人与学会记忆。[[Argument_Cowen_2009_HistoryCreation\|(Cowen, 2009a, pp. 7–8)]]
 > - **2012** 与弗洛里安·瓦尔多（Florian Waldow）共同主编《世界教育年鉴 2012：教育中的政策借用》（*World Yearbook of Education 2012*），进一步将政策借用理论扩展至实证比较。
@@ -116,28 +116,21 @@ updated: 2026-11-15
 
 ---
 
-> [!claim] 核心思想
-> 施泰纳-卡姆西的核心洞见是：跨国教育[[Policy Borrowing|政策借用]]在本质上是高度政治化的本土合法化过程，而非中立的最佳实践技术传递。学者必须将注意力从被借用的政策内容转向借用行动者、制度利益与流通机制，探究谁在借用、为何借用以及借用服务于何种国内政治冲突；在研究方法上，她倡导结合社会[[Network Analysis|网络分析]]与口述史，不仅捕捉跨国行动者的流动轨迹，更抢救被官方档案遗忘的活态学科历史。面对数字化时代的信息过载，她进一步提出[[Governing by Numbers|数字治理]] 2.0，揭示国际组织如何将[[Policy Brokerage|政策中介]]作为全球治理工具，[[Soft Power by Hard Facts|以硬事实施展软权力]]。
-
-> [!citation-card] 本土情境焦点与能动者转向
-> 如果研究者仅仅聚焦于转移的内容，毫无疑问他们会找到一个最大公约数；然而，如果我们选择将本土情境推向前台，将注意力引向借出与借用的能动者，并追问某种观念或[[Discourse|话语]]为何被转移，我们就会对教育转移获得一种截然不同的理解。[[Argument_Rappleye_2006_RCIE|(Rappleye, 2006, p. 224)]]
+> [!person-thesis] 主张一｜跨国[[Policy Borrowing|政策借用]]是本土行动者应对国内政治冲突的合法化置换过程
+> 施泰纳-卡姆西主张，跨国教育政策借用在实质上是高度政治化的本土合法化过程，有别于中立的技术传递。研究者需要将注意力从被借用的政策内容转向借用行动者、制度利益与流通机制，探究谁在借用、为何借用以及借用服务于何种国内政治僵局；其中，在传统民族国家主导的借用模式中，外来政策常被用作置换国内意识形态阻力的改革工具。[[Argument_Rappleye_2006_RCIE|(Rappleye, 2006, pp. 224, 227)]]; [[Argument_Beech_2009_GlobalGarden|(Beech, 2009b, p. 344)]]
 >
-> *If researchers focus on the content of transfer, there is no doubt that they will find a common denominator ... however, if we choose to bring the local context to the fore, direct our attention to agencies of lending and borrowing, and ask why some idea or discourse has been transferred, we gain a completely different understanding of transfer (Steiner-Khamsi, 2000, p. 158).*
+> > [!thesis-quote] *Transferring education, displacing reforms*（2000；转引自 Rappleye, 2006, p. 224）
+> > 如果研究者仅仅聚焦于转移的内容，毫无疑问他们会找到一个最大公约数；然而，如果我们选择将本土情境推向前台，将注意力引向借出与借用的能动者，并追问某种观念或[[Discourse|话语]]为何被转移，我们就会对教育转移获得一种截然不同的理解。[[Argument_Rappleye_2006_RCIE|(Rappleye, 2006, p. 224)]]
+> >
+> > *If researchers focus on the content of transfer, there is no doubt that they will find a common denominator ... however, if we choose to bring the local context to the fore, direct our attention to agencies of lending and borrowing, and ask why some idea or discourse has been transferred, we gain a completely different understanding of transfer (Steiner-Khamsi, 2000, p. 158).*
 
-> [!citation-card] 改革置换机制与主权国家主导的历史借用
-> 在传统由民族国家主导的双边教育转移模式中（如中国大学对美国学分制的引入），外来制度的借用往往被国内政策制定者用作克服国内意识形态阻力与结构僵局的“置换工具（Reform [[Institutional Displacement|displacement]]）”，通过引入外来话语的客观权威来规避本土冲突。这种国家主导模式与当代跨国企业集团驱动的离岸扩张形成了鲜明对照。[[Argument_Beech_2009_GlobalGarden|(Steiner-Khamsi, 2000, cited in Beech, 2009b, p. 344)]]
+> [!person-thesis] 主张二｜跨国教育转移常表现为话语流动，在信息过载时代则催生[[Policy Brokerage|政策中介]]与[[Governing by Numbers|数字治理]] 2.0
+> 教育转移可以仅在话语层面发生，这要求研究者通过话语与社会网络方法追踪跨国行动者的流动轨迹。面对当代[[Surplus of Evidence|证据过剩]]与信息过载，更多知识并未自动减少歧义，反而为能够选择性吸纳、转译研究成果并打包成政策证据的[[Policy Brokerage|政策中介]]提供了生长土壤，使国际组织得以[[Soft Power by Hard Facts|以硬事实施展软权力]]。[[Argument_Rappleye_2006_RCIE|(Rappleye, 2006, p. 227)]]; [[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, p. 540)]]
 >
-> *[[Argument_Beech_2009_GlobalGarden|Beech (2009b, p. 344)]] highlights Steiner-Khamsi's (2000) analysis of the transfer of the American credit-hour system to Chinese universities as an exemplar of state-controlled, bilateral historical borrowing where external models are borrowed to displace domestic deadlocks.*
-
-> [!citation-card] 话语转移的先见洞察
-> 除非我们认识到教育转移可以涉及话语而非仅仅是实践，否则我们不太可能察觉到这些跨国流动。[[Argument_Rappleye_2006_RCIE|(Rappleye, 2006, p. 227)]]
->
-> *Unless we recognize that educational transfer can involve discourses rather than practices, we are unlikely to detect these international movements (Steiner-Khamsi, 2000, p. 181).*
-
-> [!citation-card] [[Surplus of Evidence|证据过剩]]与政策中介兴起
-> 更多知识并未减少歧义性并促进[[Evidence-Based Policy-Making|循证政策制定]]，反之亦然。当今的信息过载为那些能够选择性吸纳研究、将研究发现转化为证据并为政策所用的机构与个人提供了繁茂生长的土壤。[[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, p. 540)]]
->
-> *It would be wrong to assume that more knowledge reduces ambiguity and facilitates evidence-informed policymaking. The opposite applies. Today's information overload constitutes fertile ground for the flourishing of individuals and institutions that selectively draw on research, transform research findings into evidence, and then translate that evidence for policy use.*
+> > [!thesis-quote] *Governance by numbers 2.0*（2024, p. 540）
+> > 更多知识并未减少歧义性并促进[[Evidence-Based Policy-Making|循证政策制定]]。当今的信息过载为那些能够选择性吸纳研究、将研究发现转化为证据并为政策所用的机构与个人提供了繁茂生长的土壤。[[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, p. 540)]]
+> >
+> > *It would be wrong to assume that more knowledge reduces ambiguity and facilitates evidence-informed policymaking. The opposite applies. Today's information overload constitutes fertile ground for the flourishing of individuals and institutions that selectively draw on research, transform research findings into evidence, and then translate that evidence for policy use.*
 
 ---
 
@@ -159,7 +152,7 @@ updated: 2026-11-15
 
 ---
 
-> [!debates] 学术争议与反思
+> [!debates] 学术争议
 >
 > > [!axis] 本土政治能动性与全球同质化力量的张力
 > > 施泰纳-卡姆西强调本土行动者对外部政策的策略性利用、本土化颠倒与杂糅，而世界文化学派（[[World Society Theory|World Culture Theory]]）学者则主张跨国组织和全球模型具有不可抗拒的制度同质化力量。两派围绕全球化究竟强化了多元[[Heterogeneity|异质性]]还是促成了制度趋同展开了长期论战。
@@ -172,14 +165,12 @@ updated: 2026-11-15
 
 ---
 
-> [!evidence-grid-a] 相关研究
->
-> | 研究 | 视角 / 核心发现 |
-> |:---|:---|
-> | [[Argument_Rappleye_2006_RCIE\|Rappleye (2006)]] | 在比较教育[[Concept Mapping\|概念地图]]中将其本土情境焦点与能动者转向作为[[Pre-Transfer Agency\|前转移能动性]]的核心基石，强调关注借用发生前国内政治行动者的冲突移位动机。 |
-> | [[Argument_Cowen_2009_HistoryCreation\|Cowen (2009a)]] | 在学科史演进中高度赞誉其在口述史方法上的先锋探索，主张将口述史与概念化研究相结合以抢救学会和学者的隐性历史记忆。 |
-| [[Argument_Steiner-Khamsi_2024_UNESCO\|Steiner-Khamsi, Faul, et al. (2024)]] | 主持[[UNESCO\|教科文组织]]战略审查，提出超越线性证据汇总的三维变革路径（产品、关系与系统）以及连通全球与本土的区域知识枢纽路线图。 |
-| [[Argument_Volmari_2025_CE\|Volmari et al. (2025)]] | 运用施泰纳-哈姆西（Steiner-Khamsi, 2022）关于政策[[Document\|文献]]引用作为“证据有效性背书”（validation of evidence）的理论，通过 [[POLNET]] 项目测定北欧三国 16 份核心政策文本引证网络，揭示学术期刊引文的边际化特征（pp. 535–536）。 |
+> [!evidence-grid-a] 相关研究索引
+> - [[Argument_Rappleye_2006_RCIE|Rappleye (2006)]] — 在比较教育[[Concept Mapping|概念地图]]中将其本土情境焦点与能动者转向作为[[Pre-Transfer Agency|前转移能动性]]的核心依据，强调关注借用发生前国内政治行动者的冲突移位动机。
+> - [[Argument_Cowen_2009_HistoryCreation|Cowen (2009a)]] — 在学科史演进中高度评价其在口述史方法上的探索，主张将口述史与概念化研究相结合以保存学会和学者的隐性历史记忆。
+> - [[Argument_Beech_2009_GlobalGarden|Beech (2009b)]] — 借用其对中国大学引入美国学分制“改革置换”的分析（Steiner-Khamsi, 2000），对照当代跨国公司网络驱动的离岸教育扩张（p. 344）。
+> - [[Argument_Steiner-Khamsi_2024_UNESCO|Steiner-Khamsi, Faul, et al. (2024)]] — 主持[[UNESCO|教科文组织]]战略审查，提出超越线性证据汇总的三维变革路径（产品、关系与系统）以及连通全球与本土的区域知识枢纽路线图。
+> - [[Argument_Volmari_2025_CE|Volmari et al. (2025)]] — 运用其“证据有效性背书”理论（Steiner-Khamsi, 2022），通过 [[POLNET]] 测定北欧三国 16 份政策文本引证网络，揭示学术期刊引文的边际化特征（pp. 535–536）。
 
 ---
 

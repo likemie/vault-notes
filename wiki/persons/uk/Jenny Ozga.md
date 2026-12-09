@@ -85,6 +85,7 @@ updated: 2026-12-09
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Segerholm_Lindgren_Novak_2022_SJER|Segerholm et al. (2022)]] — 以奥兹加的知识告知与知识构成两分法为理论框架，解析瑞典学校督察局督导与质量审计实践（pp. 644, 652）。
+> - [[Argument_Seddon_2023_CE|Seddon (2023)]] — 以奥兹加等主编的 2006 年《世界教育年鉴》（Ozga et al., 2006）为经验起点，追踪流动欧洲政策与本土叙事的冲突并扩展[[European Education Space|欧洲教育空间]]分析（pp. 444–445）。
 
 ---
 

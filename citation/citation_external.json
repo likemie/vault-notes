@@ -26872,8 +26872,6 @@
     "Steiner-Khamsi et al., 2020": "Steiner-Khamsi et al., 2020",
     "Steiner-Khamsi et al., 2022": "Steiner-Khamsi et al., 2022",
     "Steiner-Khamsi et al., 2024": "Steiner-Khamsi et al., 2024",
-    "Steiner-Khamsi's (2000)": "Steiner-Khamsi's, 2000",
-    "Steiner-Khamsi's, 2000": "Steiner-Khamsi's, 2000",
     "Steiner-Khamsi, 2000": "Steiner-Khamsi, 2000",
     "Steiner-Khamsi, 2003": "Steiner-Khamsi, 2003",
     "Steiner-Khamsi, 2004": "Steiner-Khamsi, 2004",
@@ -147520,7 +147518,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md",
+        "wiki/persons/germany/Reinhart Koselleck.md"
       ],
       "title": "Futures Past: On the Semantics of Historical Time"
     },
@@ -189689,7 +189688,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md",
+        "wiki/persons/uk/Jenny Ozga.md"
       ],
       "title": "Education Research and Policy: Steering the Knowledge-Based Economy, World Yearbook of Education 2006"
     },
@@ -230035,21 +230035,6 @@
       "seen_in": [
         "wiki/facts/global/INEE.md",
         "wiki/facts/global/NORRAG.md"
-      ],
-      "title": ""
-    },
-    "Steiner-Khamsi's, 2000": {
-      "aliases": [
-        "Steiner-Khamsi's, 2000",
-        "Steiner-Khamsi's (2000)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Steiner-Khamsi's, 2000"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/persons/us/Gita Steiner-Khamsi.md"
       ],
       "title": ""
     },
