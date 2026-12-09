@@ -2759,6 +2759,14 @@
     {
       "sentence": "**科学概念混乱** 将科学当成不言自明的前提，实则混杂了四种互不相容的含义：(1) 拥抱计量经济学模型与概念（Noah, 1973）；(2) 如物理学般精准预测（Holmes, 1984）；(3) 如 Francis Bacon 式的知其所以然；(4) 当下流行的掌握海量硬数据。",
       "target": "wiki/concepts/sociology-of-education/Doxa.md"
+    },
+    {
+      "sentence": "同构（isomorphisms）、涌现、发生、成形等温和且主体模糊的动词。",
+      "target": "wiki/concepts/educational-philosophy/Emergence.md"
+    },
+    {
+      "sentence": "**结论的开放性** 对特刊与学科现状的总结无法得出我们可以自信下定论式的封闭结论，这一结尾同时是一个有待继续反思与争辩的起点。",
+      "target": "wiki/concepts/educational-psychology/Open-Mindedness.md"
     }
   ]
 }

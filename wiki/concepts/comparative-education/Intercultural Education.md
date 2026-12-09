@@ -60,7 +60,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-29
-updated: 2026-11-11
+updated: 2026-12-09
 ---
 
 ---
@@ -99,8 +99,6 @@ updated: 2026-11-11
 > - **制度可达性决定文化接触能否发生** 若东道国学生因资格不被承认而无法进入[[International Schools|国际学校]]，文化交往会在招生阶段就被隔断。[[Argument_Peterson_1987_OpenCourt_Ch07|Peterson (1987, Ch. 7, pp. 190–191)]]
 
 ---
-
-## 围绕跨文化教育形成的命题
 
 > [!concept-proposition] 命题一｜文化差异只有进入双向交往和自我反思，才会成为教育资源
 > **从文化并置到文化互构** 学校同时容纳多个族群或国籍，只是交往的人口条件。课程、共同任务和反思机制还要使各方能够表达、倾听、检视自己的偏见并调整共同规则。
@@ -146,7 +144,7 @@ updated: 2026-11-11
 
 > [!empirical-divider]
 
-> [!ref-table] 实证考证与[[Student Mobility|学生流动]]数据
+> [!ref-table]- 实证考证与[[Student Mobility|学生流动]]数据
 > <span class="concept-other-empirical-table-marker" aria-hidden="true"></span>
 >
 > | 数据与统计指标 | 情境与调查对象 | 可支持的判断 | 解释边界 |
@@ -203,7 +201,7 @@ updated: 2026-11-11
 
 ---
 
-> [!evidence-grid] 相关研究索引
+> [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Mitter_2009_Europe|Mitter (2009)]] — 追踪比较教育与跨文化教育从建制分离到重新合流的过程，并将文化配置视为比较研究的重要分析对象。
 > - [[Argument_Peterson_1987_OpenCourt_Ch07|Peterson (1987, Ch. 7, pp. 188–191)]] — 通过法国双文化资格、德国承认争议和跨五国学习的学生案例，显示文化交往受招生、资格与国内公平制度制约。
 > - [[Argument_Sobe_Fischer_2009_MobilityMigration|Sobe and Fischer (2009)]] — 考察西班牙面对移民结构剧变推行的跨文化取向（intercultural approach），揭示学校空间容纳与多元文化教育的治理张力。

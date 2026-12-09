@@ -1,6 +1,10 @@
 {
   "recentFiles": [
     {
+      "basename": "Argument_Beech_2025_CE",
+      "path": "wiki/arguments/journal-articles/Comparative Education/Argument_Beech_2025_CE.md"
+    },
+    {
       "basename": "2026年文献逐篇核查报告",
       "path": "output/2026年文献逐篇核查报告.md"
     },
@@ -195,10 +199,6 @@
     {
       "basename": "Argument_Wrigley_2018_BERJ",
       "path": "wiki/arguments/journal-articles/British Educational Research Journal/Argument_Wrigley_2018_BERJ.md"
-    },
-    {
-      "basename": "Argument_Gorur_2014_Discourse",
-      "path": "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_Gorur_2014_Discourse.md"
     }
   ],
   "omittedPaths": [],
