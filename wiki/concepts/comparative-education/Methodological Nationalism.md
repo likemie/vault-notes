@@ -77,7 +77,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-05-12
-updated: 2026-11-11
+updated: 2026-12-09
 ---
 
 ---
@@ -96,7 +96,7 @@ updated: 2026-11-11
 > *“the belief that the nation/state/society is the natural social and political form of the modern world”*
 
 > [!boundary]- 概念边界
-> - 不等于 [[Classical Geopolitics\|古典地缘政治]] — 古典[[Geopolitics|地缘政治]]是方法论民族主义在地缘政治分析中的具体体现：以民族国家为唯一行动者，以领土边界划定“内部/外部”。但二者不完全等同——方法论民族主义是更一般的认识框架，古典地缘政治是其在国际关系领域的特定应用。
+> - **不等于 [[Classical Geopolitics\|古典地缘政治]]** 古典[[Geopolitics|地缘政治]]是方法论民族主义在地缘政治分析中的具体体现：以民族国家为唯一行动者，以领土边界划定“内部/外部”。两者存在层级区分：方法论民族主义是更一般的认识框架，古典地缘政治是其在国际关系领域的特定应用。
 > - 不等于 规范性民族主义（Normative Nationalism） — 方法论民族主义是一种关于“如何看待世界”的认识框架与分析预设，而规范性民族主义是关于“偏好某一国家”的价值立场与意识形态。二者不等同，但倾向于相互强化（Beck, 2007），被合称为“方法论与规范性民族主义的共谋”。[[Argument_Marginson_2025_ECNUROE\|Marginson, 2025, p. 8]]
 
 ---
@@ -203,6 +203,8 @@ updated: 2026-11-11
 >   [[Argument_Klerides_2023_CE|Klerides (2023)]] 整合 Dale & Robertson 框架探讨三主义叠加效应；[[Argument_Marginson_2025_ECNUROE|Marginson (2025)]] 将 [[Doreen Massey]] 的“[[Relational Space|关系性空间]]”与“[[Multiplicity|多重性]]”理论作为超越方法论民族主义的深层本体论基础，论证高等教育多重尺度的共存。[[Argument_Klerides_2023_CE|Klerides, 2023, p. 423]]; [[Argument_Marginson_2025_ECNUROE|Marginson, 2025, pp. 8–9]]
 > - **2024 — [[Methodological Transnationalism|方法论跨国主义]]的系统应对**
 >   [[Argument_Steiner-Khamsi_2024_CE|Steiner-Khamsi, Martens, et al. (2024)]] 提出不仅要警惕方法论民族主义，亦需防范将全球/国家关系扁平化为线性霸权统治的误区，倡导基于[[Methodological Transnationalism|方法论跨国主义]]解构国家政府尺度与职能。
+> - **2025 — 积累地带—剥夺空间与后殖民跨国剥夺分析**
+>   [[Argument_Beech_2025_CE|Beech et al. (2025, p. 196)]] 结合 Trauger and Fluri (2021) 提出的“积累地带”（zones of accumulation）与“剥夺空间”（spaces of dispossession）概念突破方法论民族主义，剖析营利企业、慈善组织与国际机构向全球最贫困人群推广低收费私立学校链条（Srivastava, 2016）如何跨越国界对接贫困需求与资本逐利逻辑，延续后殖民不平等与认识不公。
 
 ---
 
@@ -222,7 +224,7 @@ updated: 2026-11-11
 > - **全球尺度的不可化约性** 在高等教育中，仅引入“国家+全球”双层分析仍不足以捕捉空间的多重性。全球科学（没有规范中心，由期刊、计量网络构成）与国家教育（规范中心为国家）等不同尺度是共存且无法相互化约的。[[Argument_Marginson_2025_ECNUROE|Marginson, 2025, pp. 8–9]]
 
 > [!warning] 适用局限
-> - **避开彻底去国家化的乌托邦** 对于如高等教育、大众基础教育等强国家属性的研究，完全放弃国家视角可能导致对[[Geopolitics|地缘政治]]权力、国家预算投入等关键现实制约的忽视。研究者需根据研究对象的空间属性，客观组合[[Relational Space|关系空间]]与领土空间框架，而非一味排斥国家层级。[[Argument_Marginson_2025_ECNUROE|Marginson, 2025, p. 8]]
+> - **避开彻底去国家化的乌托邦** 对于如高等教育、大众基础教育等强国家属性的研究，完全放弃国家视角可能导致对[[Geopolitics|地缘政治]]权力、国家预算投入等关键现实制约的忽视。研究者需根据研究对象的空间属性，客观组合[[Relational Space|关系空间]]与领土空间框架，避免一味排斥国家层级。[[Argument_Marginson_2025_ECNUROE|Marginson, 2025, p. 8]]
 
 ---
 
@@ -238,7 +240,26 @@ updated: 2026-11-11
 
 ---
 
-> [!evidence-grid-a] 相关研究索引
+> [!entry-map] 条目关联
+>
+> | 条目 | 类型 | 关系 |
+> |:-----|:-----|:-----|
+> | [[Methodological Transnationalism]] | 概念 | 作为突破方法论民族主义的替代性研究路径，将全球与国家视作相互依存的关系性空间（[[Argument_Steiner-Khamsi_2024_CE\|Steiner-Khamsi, Martens, et al., 2024]]） |
+> | [[Relational Space]] | 概念 | 为超越静态国家领土容器预设提供关系性空间本体论基础（[[Argument_Marginson_2025_ECNUROE\|Marginson, 2025]]） |
+> | [[Space of Flows]] | 概念 | 卡斯特空间概念，用以刻画跨越国家边界流通的全球教育话语与知识网络（[[Argument_Beech_2009_CE\|Beech, 2009a]]） |
+> | [[Space of Places]] | 概念 | 与流动空间相对照的地方空间范畴，揭示全球流动与本土制度场所之间的转译张力 |
+> | [[Policy Brokerage]] | 概念 | 揭示国家决策如何依托跨国国际组织中介重构内部合法性，证伪封闭国家容器预设（[[Argument_Steiner-Khamsi_2024_CE\|Steiner-Khamsi, Martens, et al., 2024]]） |
+> | [[Transfer Space]] | 概念 | 国家政策制定与跨国知识中介交汇过滤的关系场域 |
+> | [[Social Topology]] | 理论 | 通过流形形变与跨尺度拓扑连通进一步消解“地方—国家—全球”固定嵌套层级（[[Argument_Beech_2025_CE\|Beech et al., 2025]]） |
+> | [[Epistemic Injustice]] | 理论 | 与积累地带—剥夺空间概念共同揭示跨国知识与资本单向剥夺的后殖民机制（[[Argument_Beech_2025_CE\|Beech et al., 2025]]） |
+> | [[OECD]] | 事实 | 深度介入主权国家教育标准制定与国内改革合法化的跨国经济组织（[[Argument_Steiner-Khamsi_2024_CE\|Steiner-Khamsi, Martens, et al., 2024]]） |
+> | [[PISA]] | 事实 | 推动全球比较教育研究反思国家容器预设的关键跨国评估项目（[[Argument_Xie_Li_Huang_2021_GEO\|谢爱磊等, 2021]]） |
+> | [[Jason Beech]] | 人物 | 批评比较教育术语中的国家中心偏见并推进关系性与拓扑空间替代框架的代表学者（[[Argument_Beech_2009_CE\|Beech, 2009a]]; [[Argument_Beech_2025_CE\|Beech et al., 2025]]） |
+> | [[Doreen Massey]] | 人物 | 提出关系性空间与多重性理论，为批判领土本质化提供哲学依据（[[Argument_Marginson_2025_ECNUROE\|Marginson, 2025]]） |
+
+---
+
+> [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Steiner-Khamsi_2024_CE|Steiner-Khamsi, Martens, et al. (2024)]] — 提出[[Methodological Transnationalism|方法论跨国主义]]路径，超越将国家视为孤立容器或被动霸权受体的研究取向。
 > - [[Argument_Marginson_2025_ECNUROE|Marginson (2025)]] — 论证 Massey 的[[Relational Space|关系空间]]理论如何为超越高等教育研究中的方法论民族主义提供[[Ontology|本体论]]支撑。
 > - [[Argument_Beech_2009_CE|Beech (2009a)]] — 从术语层面剖析比较教育的国家偏见，并运用[[Space of Flows|流动空间]]与[[Space of Places|地方空间]]重构教育政策[[Discourse|话语]]的三级转译。
@@ -246,4 +267,5 @@ updated: 2026-11-11
 > - [[Argument_Beech_2015_GSE|Beech and Artopoulos (2015)]] — 揭示传统比较教育中静态教育转移的国家领土假设，提出关系性流通的阐释。
 > - [[Argument_Klerides_2023_CE|Klerides (2023)]] — 运用该概念批判历史和比较教育研究中的“方法论民族主义、国家主义、[[Methodological Educationism|教育主义]]叠加”现象，阐释其对跨国教育网络研究的遮蔽。
 > - [[Argument_Xie_Li_Huang_2021_GEO|谢爱磊等 (2021)]] — 批判 [[PISA]] 研究中将民族国家预设为唯一容器的方法论民族主义，系统解构戴尔与罗伯逊的四大假设，论证向多标度空间治理[[Paradigm|范式]]转型的必要性。
+> - [[Argument_Beech_2025_CE|Beech et al. (2025)]] — 结合 Trauger and Fluri (2021) 的“积累地带—剥夺空间”概念突破方法论民族主义，剖析跨国低收费私立学校链条中的资本积累与后殖民认识不公（p. 196）。
 

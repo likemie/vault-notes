@@ -87,7 +87,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-07
-updated: 2026-12-07
+updated: 2026-12-09
 ---
 
 ---
@@ -117,6 +117,7 @@ updated: 2026-12-07
 > - **2018 — 拓扑学空间化与国家[[Center of Calculation\|计算中心]]** [[Sigrid Hartong\|西格丽德·哈通]]（Sigrid Hartong）将 ANT 的[[Center of Calculation\|计算中心]]（Centers of Calculation）与[[Topological Spatialisation\|拓扑空间]]理论结合，考察德国绩效[[Data Infrastructure\|数据基础设施]]（[[Institute for Educational Quality Improvement\|IQB]]、[[Vergleichsarbeiten\|VERA]]）如何在维持地方文化主权的同时，通过不变移动物（统一题库、数字练习平台）实现跨尺度的远处治理与拓扑政策重组。（[[Argument_Hartong_2018_GSE\|Hartong, 2018, pp. 134–146]]）
 > - **2022 — 无生命客体装配与国家科研中介批判** 埃玛·罗威（Emma Rowe）结合[[Network Ethnography\|网络民族志]]，提出“无生命客体的装配”，揭示《公司法》注册架构、董事交叉兼职与标准化量规如何将跨国[[Venture Philanthropy\|风险慈善]]网络装配为看似客观中立的国家中介实体。（[[Argument_Rowe_2022_IJER\|Rowe, 2022, pp. 1–5]]）
 > - **2024 — 高校内部多岗位项目转译追踪议程** [[Argument_DeJong_2024_SHE|de Jong and del Junco (2024)]] 将 ANT 引入研究型大学内部知识治理分析，提出结合[[Cycle of Credit|信用循环]]，按田野追踪方式考察同一科研项目在穿过学者与多类专业支持人员网络时如何发生利益转译并改变研究走向（p. 1058）。
+> - **2025 — 超越人类空间转向与人造物偏倚反思** [[Argument_Beech_2025_CE|Beech et al. (2025, pp. 188–189)]] 肯定了 [[Radhika Gorur|Gorur (2011)]]、Piattoeva (2018) 等沿袭 ANT 将评估工具与[[Data Infrastructure|数据基础设施]]纳入跨国政策网络分析的贡献，同时推动比较教育从人造技术中继器进一步迈向自然物质与[[Beyond-Human Spatialities|超越人类的空间性]]。
 
 ---
 
@@ -231,6 +232,7 @@ updated: 2026-12-07
 
 > [!critique] 批评索引
 > - [[Argument_Beech_2015_GSE\|Beech and Artopoulos (2015)]] — 指出 ANT 在经验研究中存在方法论实施成本极高与浅层使用（Superficial usage）倾向，易退化为替代静态空间概念的词汇修饰游戏。
+> - [[Argument_Beech_2025_CE|Beech et al. (2025)]] — 指出比较教育中沿袭 ANT 的政策装配与基础设施研究虽承认物质能动性，但考察的非人类实体总体仍局限于人造技术物，多将客体当作人类权力的传导节点，对自然界的独立能动性关注不足（pp. 188–189）。
 
 ---
 
@@ -241,4 +243,5 @@ updated: 2026-12-07
 > - [[Argument_Li_2025_HSSC\|Li et al. (2025)]] — 借助 ANT 的多行动者转译模型，剖析国家内部[[Policy Network\|政策网络]]如何在多方博弈中折射并本土化转译 [[OECD]] [[PISA]] 评估信息。
 > - [[Argument_Klerides_2023_CE\|Klerides (2023)]] — 追溯理性主义比较教育传统中引入 ANT，以分析全球教育治理中流动[[Discourse|话语]]、政策图景与数据[[Governing at a Distance\|远处治理]]的隐秘运作。
 > - [[Argument_DeJong_2024_SHE\|de Jong & del Junco (2024)]] — 提出结合行动者网络理论与[[Cycle of Credit|信用循环]]，田野追踪具体研究项目穿过[[Professional Support Staff|高校专业支持人员]]与学者网络时的多义转译与修改机制（p. 1058）。
+> - [[Argument_Beech_2025_CE|Beech et al. (2025)]] — 梳理比较教育中 ANT 与政策装配研究（Gorur, 2011; Piattoeva, 2018）的进展，并指出其向新物质主义与[[Beyond-Human Spatialities|超越人类的空间性]]拓展的必要性（pp. 188–189）。
 

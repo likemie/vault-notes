@@ -75,14 +75,10 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-21
-updated: 2026-11-15
+updated: 2026-12-09
 ---
 
 ---
-
-## 定义
-
-[[Epistemology|认识论]]实践（Epistemic Practices），又称认知实践，是指一个群体的成员在具体情境中提出、沟通、评估与合法化知识主张时，所展现出的具有社会组织性与互动实现性的行动方式。
 
 > [!def] Epistemic Practices
 > 认识论实践是社会群体成员在协同活动中提出（propose）、沟通（communicate）、评估（evaluate）与合法化（legitimize）知识主张的组织化行动方式。在科学与[[Engineering Education|工程教育]]视阈下，认识论实践将知者（epistemic subject）从传统[[René Descartes\|笛卡尔]]式的孤立个体转变为微观社会共同体，强调意义协商是通过情境化的[[Discourse|话语]]互动与符号中介逐步确立的，具有交互生成性、多尺度情境性、历史互文性与制度后果性四大本体特征。[[Argument_Kelly_Licona_2018_EpistemicPractices\|(Kelly & Licona, 2018, pp. 140, 144)]]
@@ -104,10 +100,6 @@ updated: 2026-11-15
 
 ---
 
-## 概念辨析
-
-[[Epistemology|认识论]]实践的引入推动了科学教育研究认识论基础的根本转向：
-
 > [!contrast-table] 认识论[[Paradigm\|范式]]与相近[[Construct\|构念]]辨析
 > | 比较维度 | 传统[[René Descartes\|笛卡尔]]式认识论 | 个人认识论（Personal Epistemology） | 认识论实践（Epistemic Practices） | 科学过程技能（Science Process Skills） |
 > |---|---|---|---|---|
@@ -118,33 +110,17 @@ updated: 2026-11-15
 
 ---
 
-## 核心要素
-
-[[Epistemology|认识论]]实践由行动维度、本体特征与学科形态共同建构而成。
-
-### 四维行动框架
-
-群体的认识论实践主要体现在对知识主张（knowledge claims）的四类核心操作：
-
 > [!taxonomy] 认识论实践的四维行动维度（[[Argument_Kelly_Licona_2018_EpistemicPractices\|Kelly & Licona, 2018, pp. 140]], 144–147）
 > - **提出主张（Propose）** 针对自然现象提出尝试性构想与解释假设。包括提出科学探究问题、设计调查方案、进行具身观察与仪器测量、设想相关证据基础，以及构建和修正初始理论模型。
 > - **沟通主张（Communicate）** 运用专业学科语言与符号系统呈现推理链条。包括撰写实验报告、开展口头[[Scientific Explanation\|科学解释]]、基于证据与推理展开阐述、向特定受众（同伴、教师、委托方）进行说服性表达。
 > - **评估主张（Evaluate）** 对知识主张及其[[Chain of Evidence\|证据链]]条的严密性进行公共审查。包括评判主张与证据的契合度、检验推理逻辑的内在连贯性、权衡相互竞争的备择解释（alternatives）、审查模型解释力的边界与局限。
 > - **合法化主张（Legitimize）** 确立知识主张在特定共同体中的公共效力。包括达成群体共识、将新解释纳入既有被科学界认可的理论谱系、接受学科共同体的标准规范检验，以及赋予学生平等的科学身份。
 
-### 四大本体特征
-
-认识论实践具有深刻的社会文化属性：
-
 > [!feature] 认识论实践的四大本体特征（[[Argument_Kelly_Licona_2018_EpistemicPractices\|Kelly & Licona, 2018, pp. 156–159]]）
 > - **交互生成性（Interactional）** 认识论实践是在人与人、文本与工具的协同互动与即时交锋中当场实现的，有别于存在于个体大脑内部。
 > - **多尺度情境性（Contextual）** [[Knowledge Building Theory|知识建构]]深嵌于微观时空情境之中；同时，瞬间的课堂互动又受到宏观历史尺度所积淀的学科[[Paradigm\|范式]]与文化规范的制约。
 > - **历史互文性（Intertextual）** [[Discourse|话语]]过程持续指涉并重组先前的口头谈话、正式书面[[Document|文献]]、实验记录及图表符号，形成跨越时间的连续意义脉络。
 > - **制度后果性（Consequential）** 知识主张被接纳或拒绝直接关涉群体内部的权力分配、[[Academic Achievement\|学业成就]]认定以及学生的科学身份（science identity）认同。
-
-### 学科与教学形态异质性
-
-认识论实践是随具体教学路径而呈现出分化：，有别于抽象单一的
 
 > [!row-contrast] 三类科学与[[Engineering Education|工程教育]]取向中的认识论实践矩阵（[[Argument_Kelly_Licona_2018_EpistemicPractices\|Kelly & Licona, 2018, pp. 142–143]], 156–157）
 > | 维度 | 探究式科学（Inquiry Science） | 工程教育（Engineering Education） | [[Socioscientific Issues\|社会科学议题]]（Socioscientific Issues） |
@@ -205,7 +181,7 @@ updated: 2026-11-15
 > **实践转化与素养生成机制** 探讨课堂动手操作如何升华为面向公共生活的审议理性，确立教师显性指导的关键价值。
 
 > [!claim] [[Argument_Kelly_Licona_2018_EpistemicPractices\|Kelly and Licona (2018)]]
-> **元[[Discourse|话语]]引导与公民审议能力** 单纯让学生动手操作无法自发形成深层的[[Nature of Science\|科学本质]]理解与[[Scientific Literacy\|科学素养]]。教师必须运用显性元话语（meta-discourse），引导学生反思为何接受该项证据、如何排查竞争性解释，从而将微观操作提炼为对公共审查、理性说服与[[Open-Mindedness|思想开放]]等[[The Sublime|崇高]]价值的认同，培育现代公民参与民主决策的认识论能动性。[[Argument_Kelly_Licona_2018_EpistemicPractices\|(Kelly & Licona, 2018, pp. 146–148, 161)]]
+> **元[[Discourse|话语]]引导与公民审议能力** 单纯让学生动手操作无法自发形成深层的[[Nature of Science\|科学本质]]理解与[[Scientific Literacy\|科学素养]]。教师必须运用显性元话语（meta-discourse），引导学生反思为何接受该项证据、如何排查竞争性解释，从而将微观操作提炼为对公共审查、理性说服与[[Open-Mindedness|思想开放]]等崇高价值的认同，培育现代公民参与民主决策的认识论能动性。[[Argument_Kelly_Licona_2018_EpistemicPractices\|(Kelly & Licona, 2018, pp. 146–148, 161)]]
 
 ---
 
@@ -269,7 +245,25 @@ updated: 2026-11-15
 
 ---
 
-> [!evidence-grid-a] 相关研究索引
+> [!entry-map] 条目关联
+>
+> | 条目 | 类型 | 关系 |
+> |:-----|:-----|:-----|
+> | [[Epistemology]] | 概念 | 认识论实践所属的哲学上位概念，将探究主体由个体心智转向微观协商共同体 |
+> | [[Practical Epistemology]] | 概念 | 聚焦学生隐性持有的知识信念倾向，与公开互动执行的认识论实践构成对照 |
+> | [[Discourse]] | 概念 | 认识论实践得以在课堂中沟通、评估与历史互文传递的核心媒介 |
+> | [[Scientific Literacy]] | 概念 | 显性元话语引导下的认识论实践所指向的公共公民审议素养目标 |
+> | [[Generative Artificial Intelligence]] | 概念 | 介入科学课堂后重构四维行动回路并促成多模态协商的新型技术环境（[[Argument_Han_Gutierez_2026_IJSE\|Han & Gutierez, 2026]]） |
+> | [[Man-Computer Symbiosis]] | 概念 | 人机协同科学解释共建中发挥认识论支架功能的交互模式（[[Argument_Han_Gutierez_2026_IJSE\|Han & Gutierez, 2026]]） |
+> | [[Knowledge Building Theory]] | 理论 | 与认识论实践在“交流作为知识建构核心中介”上高度呼应的社会文化理论 |
+> | [[Discourse Analysis]] | 方法 | 考察群体在互动中如何提出、评估与合法化知识主张的微观分析方法 |
+> | [[Multimodal Discourse Analysis]] | 方法 | 剖析人机协同课堂中文本、图像与口头对话协同展开认识论实践的分析方法（[[Argument_Han_Gutierez_2026_IJSE\|Han & Gutierez, 2026]]） |
+> | [[Ethnography]] | 方法 | 依托微观交互人种志记录课堂具身动作与仪器的认识论实践序列 |
+> | [[René Descartes]] | 人物 | 传统孤立个体知者预设的代表哲学家，构成共同体认识论转向的对照起点 |
+
+---
+
+> [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Han_Gutierez_2026_IJSE\|Han and Gutierez (2026)]] — 结合四层[[Multimodal Discourse Analysis|多模态话语分析]]，实证揭示生成式 AI 环境下中学生四维[[Epistemology|认识论]]实践的微观展开过程与双轨[[Epistemic Scaffolding|认识论支架]]的促学机制。
 > - [[Argument_Kelly_Licona_2018_EpistemicPractices\|Kelly and Licona (2018)]] — 系统阐述[[Epistemology\|认识论]]实践的理论基础，提炼提出、沟通、评估与合法化四维行动模型及四大本体特征，构建探究科学、工程与[[Socioscientific Issues\|社会科学议题]]的跨领域实践矩阵。
 > - [[Argument_Sandoval_2005_SE\|Sandoval (2005)]] — 考察学生在探究实践中运用的[[Practical Epistemology\|实践认识论]]，揭示学生在具体探究行动中的认识论决策具有高度的情境依赖性与隐性特征。

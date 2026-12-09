@@ -48,7 +48,7 @@ related_arguments:
 confidence: high
 status: stable
 created: 2026-09-18
-updated: 2026-11-19
+updated: 2026-12-09
 ---
 
 ---
@@ -121,14 +121,14 @@ updated: 2026-11-19
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
 > | **技术中介与物质载体命题** | 绩效数据基础设施与计算中心构成了跨尺度穿透与重组的物质基础 | 国家教育监测体系、数字化治理平台与中央数据库 | [[Argument_Hartong_2018_GSE\|Hartong (2018)]]; Lawn (2013) |
-> | **双向张力与领土博弈命题** | 尺度重组伴随着去领土化扩散与次国家再领土化防御的动态张力 | 联邦制国家教育改革、跨国标准[[Going Native\|本土化]][[Recontextualization\|再脉络化]] | Brenner (2004); Robertson and Dale (2015); [[Argument_Hartong_2018_GSE\|Hartong (2018)]] |
+> | **双向张力与领土博弈命题** | 尺度重组伴随着去领土化扩散与次国家再领土化防御的动态张力 | 联邦制国家教育改革、跨国标准本土化[[Recontextualization\|再脉络化]] | Brenner (2004); Robertson and Dale (2015); [[Argument_Hartong_2018_GSE\|Hartong (2018)]] |
 
 ---
 
 > [!dev-timeline] 尺度重组概念的理论演进
-> - **1990 年代末–2004 年 — 批判性城市与国家空间地理学奠基** 尼尔·布伦纳（Neil Brenner）在《新国家空间》（*New State Spaces*, 2004）中系统提出国家尺度重组理论，批判全球化导致国家终结的肤浅论断，提出国家空间性的多标量重构。
+> - **1990 年代末–2004 年 — 批判性城市与国家空间地理学提出** 尼尔·布伦纳（Neil Brenner）在《新国家空间》（*New State Spaces*, 2004）中系统提出国家尺度重组理论，批判全球化导致国家终结的肤浅论断，提出国家空间性的多标量重构。
 > - **2000 年代中后期 — 引入批判性比较教育学** [[Susan L. Robertson|苏珊·罗伯逊]]（Susan Robertson）与[[Roger Dale|罗杰·戴尔]]（Roger Dale）将尺度重组框架引入全球教育政策研究，提出“教育集合体”（Education Ensembles）与跨国空间治理。
-> - **2010 年代至今 — 数字化与拓扑学转向的融合** [[Sigrid Hartong\|西格丽德·哈通]]（[[Argument_Hartong_2018_GSE\|Hartong, 2018]]）等学者将尺度重组与[[John Allen\|约翰·艾伦]]（John Allen）的[[Topological Spatialisation\|拓扑空间化]]理论有机融合，开创了通过[[Data Infrastructure\|数据基础设施]]分析政策尺度重构的微观技术视角。
+> - **2010 年代至今 — 数字化与拓扑学转向的融合** [[Sigrid Hartong\|西格丽德·哈通]]（[[Argument_Hartong_2018_GSE\|Hartong, 2018]]）等学者将尺度重组与[[John Allen\|约翰·艾伦]]（John Allen）的[[Topological Spatialisation\|拓扑空间化]]理论有机融合，开创了通过[[Data Infrastructure\|数据基础设施]]分析政策尺度重构的微观技术视角；[[Argument_Beech_2025_CE|Beech et al. (2025, pp. 186, 192)]] 进一步结合[[Social Topology|社会拓扑学]]指出，[[PISA for Schools]] 等项目构建了超越文化与国界的测量比较拓扑空间，使学校能够直接绕过民族国家政府接入全球参照系并重组治理尺度边界。
 
 ---
 
@@ -145,7 +145,25 @@ updated: 2026-11-19
 
 ---
 
-> [!evidence-grid-a] 相关研究索引
+> [!entry-map] 条目关联
+>
+> | 条目 | 类型 | 关系 |
+> |:-----|:-----|:-----|
+> | [[Topological Spatialisation]] | 概念 | 与尺度重组协同揭示数据基础设施如何折叠距离并穿透联邦或国家层级边界（[[Argument_Hartong_2018_GSE\|Hartong, 2018]]） |
+> | [[Data Infrastructure]] | 概念 | 驱动教育政策跨尺度重组与无缝流通的核心社会-物质中介载体（[[Argument_Hartong_2018_GSE\|Hartong, 2018]]） |
+> | [[Center of Calculation]] | 概念 | 在尺度重组中承担跨州或跨国数据汇聚与远程治理职能的计算中枢 |
+> | [[Methodological Nationalism]] | 概念 | 尺度重组框架着力突破的“民族国家容器论”分析预设 |
+> | [[Social Topology]] | 理论 | 阐明尺度边界如何在持续弯曲与跨场地流变中沿拓扑连续体重新界定（[[Argument_Beech_2025_CE\|Beech et al., 2025]]） |
+> | [[PISA for Schools]] | 事实 | 学校借此绕过中央政府直接进入全球参照序列的跨尺度治理典型项目（[[Argument_Beech_2025_CE\|Beech et al., 2025]]） |
+> | [[OECD]] | 事实 | 在向上跨越与横向基准比较中重塑成员国教育尺度配置的核心国际组织 |
+> | [[Sigrid Hartong]] | 人物 | 将尺度重组与拓扑空间化结合剖析德国联邦教育数据治理的代表学者（[[Argument_Hartong_2018_GSE\|Hartong, 2018]]） |
+> | [[Susan L. Robertson]] | 人物 | 将国家尺度重组理论引入批判性全球教育政策研究的学者 |
+> | [[Roger Dale]] | 人物 | 与罗伯逊合作提出教育集合体与多尺度跨国空间治理分析框架的学者 |
+
+---
+
+> [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Hartong_2018_GSE\|Hartong (2018)]] — 结合[[Topological Spatialisation\|拓扑空间化]]与[[Assemblage\|装配理论]]，系统考察德国教育监测中[[Data Infrastructure\|数据基础设施]]驱动的跨尺度政策重组。
+> - [[Argument_Beech_2025_CE|Beech et al. (2025)]] — 从[[Social Topology|社会拓扑学]]视角阐明 [[PISA for Schools]]、平台化与数据基础设施如何重塑尺度边界并催生绕过民族国家的跨尺度治理（pp. 186, 192）。
 > - Brenner (2004) — 开创国家空间尺度重组理论，系统论证资本主义全球化下的国家空间再造。
 > - Robertson and Dale (2015) — 运用尺度重组视角分析全球教育政策空间的层级结构与生成机制。

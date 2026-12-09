@@ -51,7 +51,7 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-09-12'
-updated: 2026-11-11
+updated: 2026-12-09
 ---
 
 ---
@@ -65,7 +65,7 @@ updated: 2026-11-11
 > - **边界** 不适合解释基于历史刚性法律授权（如宪法管辖权）或立竿见影的短期技术干预；容易与基于实际经济产出的“绩效合法性”（Performance Legitimacy）混淆。
 
 > [!citation-card] 国际组织面对技术赤字与未来不确定性的期许合法性构建
-> 教育领域极易产生不确定性，因为它声称要让受教育者为未来做好准备。如果我们把技术理解为将投入转化为期望产出的装置，那么[[Technology Deficit of Education\|教育的技术赤字]]便显露无遗。所假定的因果链条——接受教育能提高应对未来的能力——只能在未来得到评估，因此无法在当下进行实证调查。这给政策中介带来了深远影响：未来必须被描绘为脆弱当下的逻辑延伸，以便在当下采取行动来规避预计发生的负面未来。长串“可操作的研究证据”清单正是在这一背景下被理解的：相信当下切实的政策行动有助于减少或至少管理由不可预测的未来所产生的不确定感。[[Argument_Steiner-Khamsi_2024_CE\|(Steiner-Khamsi, Martens, et al., 2024, p. 539)]]
+> 教育领域极易产生不确定性，因为它声称要让受教育者为未来做好准备。如果我们把技术理解为将投入转化为期望产出的装置，那么[[Technology Deficit of Education\|教育的技术赤字]]便显露无遗。所假定的因果链条（接受教育能提高应对未来的能力）只能在未来得到评估，因此无法在当下进行实证调查。这给政策中介带来了深远影响：未来必须被描绘为脆弱当下的逻辑延伸，以便在当下采取行动来规避预计发生的负面未来。长串“可操作的研究证据”清单正是在这一背景下被理解的：相信当下切实的政策行动有助于减少或至少管理由不可预测的未来所产生的不确定感。[[Argument_Steiner-Khamsi_2024_CE\|(Steiner-Khamsi, Martens, et al., 2024, p. 539)]]
 >
 > *Lastly, the education sector is prone to uncertainty because it claims to prepare its objects – the ones being educated – for the future. If we conceive of technology as the device that turns inputs into desired outcomes, the 'technology deficit of education' becomes glaring. The assumed causal link – being educated increases the ability to cope in the future – may only be assessed in the future and thus eludes an empirical investigation in the present. This third feature also has vast repercussions for policy brokerage: the future must be presented as a logical extension of the precarious present so that actions can be taken in the present to avert the projected negative future (Robertson and Beech 2023). The long list of 'actionable research evidence' may be understood against the backdrop that the belief in practical actions in the present helps to reduce, or at least manage, the sense of uncertainty produced by an unpredictable future.*
 
@@ -136,10 +136,11 @@ updated: 2026-11-11
 ---
 
 > [!dev-timeline] 概念演变
-> - **1979 — 系统论中的技术赤字假说** 鲁曼与肖尔（Luhmann & Schorr, 1979）提出教育缺乏因果技术的论断，指明教育无法保证投入与产出的必然联结，奠定了不确[[Qualitative Research\|定性研究]]的[[Epistemology\|认识论]]基础。
+> - **1979 — 系统论中的技术赤字假说** 鲁曼与肖尔（Luhmann & Schorr, 1979）提出教育缺乏因果技术的论断，指明教育无法保证投入与产出的必然联结，确立了不确定性研究的[[Epistemology\|认识论]]基础。
 > - **2000–2010s — 预期社会学与虚构期望** 贝克特（Jens Beckert）等经济社会学家提出资本主义依赖“虚构期望”（Fictional Expectations）的理论，论证经济行动的实质是基于对未来的前瞻性想象而非历史计算。
 > - **2023 — 允诺合法性概念正式提出** 罗伯逊与比奇（Robertson & Beech, 2023）在《Comparative Education》发表里程碑文章，系统将期许性合法性引入[[Transnational Education|跨国教育]]治理分析，揭示国际组织如何凭借未来允诺重塑合法性空间。
-> - **2024 — 整合进[[Governing by Numbers\|数字治理]] 2.0 [[Policy Brokerage\|政策中介]]框架** 施泰纳-哈姆西等学者（[[Argument_Steiner-Khamsi_2024_CE\|Steiner-Khamsi, Martens, et al., 2024]]）将期许性合法性与[[Policy Ambiguity\|决策歧义性]]、公共争议性并列，提炼为解释国际组织政策中介机制的三大生态基石之一。
+> - **2024 — 整合进[[Governing by Numbers\|数字治理]] 2.0 [[Policy Brokerage\|政策中介]]框架** 施泰纳-哈姆西等学者（[[Argument_Steiner-Khamsi_2024_CE\|Steiner-Khamsi, Martens, et al., 2024]]）将期许性合法性与[[Policy Ambiguity\|决策歧义性]]、公共争议性并列，提炼为解释国际组织政策中介机制的三大生态支柱之一。
+> - **2025 — 空间-时间性与[[Anticipatory Governance|预期治理]]视阈下的虚构预期分析** [[Argument_Beech_2025_CE|Beech et al. (2025, p. 193)]] 将 Robertson and Beech (2023) 的研究纳入[[Spatial-Temporalities|空间-时间性]]分析框架，指出 [[OECD]] 运用情景推演、预测与概率建模在当下建构虚构预期（fictional expectations，Beckert, 2013），呼吁各国适应单一未来挑战叙事，以此获取全球期许性合法性并巩固全球教育政策空间。
 
 ---
 
@@ -151,7 +152,7 @@ updated: 2026-11-11
 > > - **[[OECD]] 与多边倡导者** 坚持认为前瞻性的期许合法性至关重要，它帮助主权国家跳出短期选举周期的掣肘，提前布局未来技能与绿色数字化转型。(Schleicher et al., 2021, p. 1; [[Argument_Steiner-Khamsi_2024_CE\|Steiner-Khamsi, Martens, et al., 2024, p. 547]])
 > > - **批判社会学者** 指出期许合法性构成了新型的去政治化陷阱：只要承诺在 2030 年实现[[UN Sustainable Development Goals\|可持续发展目标]]，当下的资源匮乏、阶层不平等与财政削减便可被合理化为“转型期的必要阵痛”。(Robertson & Beech, 2023; [[Argument_Steiner-Khamsi_2024_CE\|Steiner-Khamsi, Martens, et al., 2024, p. 539]])
 >
-> > [!axis] 知识生态争鸣：循证行动清单赋能 vs 扼杀本土政策想象力
+> > [!axis] 知识生态争鸣：循证行动清单支持决策 vs 扼杀本土政策想象力
 > > 关注国际组织提供的即可行动循证方案是否在客观上压缩了地方多元教育实践的可能性。
 > >
 > > - **[[Policy Brokerage\|政策中介]]机构** 主张模块化循证工具降低了发展中国家的决策试错成本，使科学证据得以迅速跨越官僚壁垒。
@@ -176,5 +177,25 @@ updated: 2026-11-11
 
 ---
 
-> [!evidence-grid-a] 相关研究索引
+> [!entry-map] 条目关联
+>
+> | 条目 | 类型 | 关系 |
+> |:-----|:-----|:-----|
+> | [[Policy Brokerage]] | 概念 | 政策中介机构通过推介可操作证据清单为决策者化解未来不确定性，维系期许性合法性（[[Argument_Steiner-Khamsi_2024_CE\|Steiner-Khamsi, Martens, et al., 2024]]） |
+> | [[Technology Deficit of Education]] | 概念 | 教育系统在当下无法验证未来因果产出的结构性技术赤字，构成期许性合法性产生的制度前提（[[Argument_Steiner-Khamsi_2024_CE\|Steiner-Khamsi, Martens, et al., 2024]]） |
+> | [[Anticipatory Governance]] | 概念 | 国际组织通过情景推演与概率建模在当下建构虚构预期，将未来转化为治理工具（[[Argument_Beech_2025_CE\|Beech et al., 2025]]） |
+> | [[Façade of Rationality]] | 概念 | 量化指标为政策中介提供的客观科学外观，需依托期许性合法性的未来叙事获取政治效力 |
+> | [[Governing by Numbers]] | 概念 | 跨国量化比较与未来预测协同重塑全球教育治理议程 |
+> | [[Spatial-Temporalities]] | 理论 | 阐明未来预期如何被压缩并引入当下教育政策空间，支撑期许性合法性的时间机制（[[Argument_Beech_2025_CE\|Beech et al., 2025]]） |
+> | [[Human Capital Theory]] | 理论 | 国际组织未来技能与经济增长危机叙事所依循的核心经济预设 |
+> | [[OECD]] | 事实 | 广泛运用情景建模与未来技能报告建构全球期许性合法性的代表性国际组织（[[Argument_Beech_2025_CE\|Beech et al., 2025]]） |
+> | [[World Bank]] | 事实 | 在全球教育发展议程中借助未来风险叙事推广循证政策清单的多边机构 |
+> | [[Gita Steiner-Khamsi]] | 人物 | 将期许性合法性纳入数字治理 2.0 政策中介生态框架的比较教育学者（[[Argument_Steiner-Khamsi_2024_CE\|Steiner-Khamsi, Martens, et al., 2024]]） |
+> | [[Susan L. Robertson]] | 人物 | 提出国际组织“允诺语法”与情景建模建构全球教育政策空间的学者（[[Argument_Beech_2025_CE\|Beech et al., 2025]]） |
+> | [[Jason Beech]] | 人物 | 剖析虚构预期如何将未来危机投射为当下治理权威的代表学者（[[Argument_Beech_2025_CE\|Beech et al., 2025]]） |
+
+---
+
+> [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Steiner-Khamsi_2024_CE\|Steiner-Khamsi, Martens, et al. (2024)]] — 在全球教育[[Policy Brokerage\|政策中介]]分析中系统运用期许性合法性概念，解释国际组织如何以未来行动清单代偿[[Technology Deficit of Education\|教育技术赤字]]与决策不确定性。
+> - [[Argument_Beech_2025_CE|Beech et al. (2025)]] — 结合 Robertson and Beech (2023) 与 Beckert (2013) 阐明 OECD 如何通过情景推演与虚构预期建构单一未来叙事，借此获取全球期许性合法性并巩固全球教育政策空间（p. 193）。

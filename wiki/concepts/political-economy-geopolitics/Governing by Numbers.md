@@ -13,7 +13,7 @@ aliases:
   - Governance by Numbers 2.0
   - 数字治理 2.0
   - 数目化治理 2.0
-summary: "指通过量化指标、跨国测评与数据比较实现全球教育治理的软性机制，又译数目化治理或以数字治理。Grek (2009) 奠基该概念，Rizvi 与 Lingard (2009) 揭示经合组织依托 PISA 自建跨国等价空间并推行“数字即政策”，以技术排位压制价值判断并维系知识经济社会想象；Steiner-Khamsi et al.（2024）进一步拓展为数目化治理 2.0，聚焦信息过载下政策中介的证据包装与组织利基争夺。"
+summary: "指通过量化指标、跨国测评与数据比较实现全球教育治理的软性机制，又译数目化治理或以数字治理。Grek (2009) 确立该概念，Rizvi 与 Lingard (2009) 揭示经合组织依托 PISA 自建跨国等价空间并推行“数字即政策”，以技术排位压制价值判断并维系知识经济社会想象；Steiner-Khamsi et al.（2024）进一步拓展为数目化治理 2.0，聚焦信息过载下政策中介的证据包装与组织利基争夺。"
 type: concept
 domain: "political-economy-geopolitics"
 related_count: 61
@@ -98,18 +98,18 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-07-05
-updated: 2026-11-19
+updated: 2026-12-09
 ---
 
 ---
 
 > [!def] Governing by Numbers
-> 数目化治理（Governing by Numbers，亦称数字治理、以数字治理或 Governance by Numbers）指通过量化指标、国际排名和数据比较来实现[[Transnational Education|跨国教育]]治理的软性机制。该概念由 [[Nikolas Rose|尼古拉斯·罗斯]]（Rose, 1991）与 [[Alain Desrosières|阿兰·德罗西埃]]（Desrosières, 1998）奠基统计政治学与计算理性传统，经 [[Argument_Grek_2009_JEdPolicy|Grek (2009, pp. 23–24, 34–35)]] 等学者引入比较教育与政策社会学，最初指大型国际评估（如 [[PISA]]）提供的跨国可比数据使政策制定者能够在全球尺度上比较教育系统，用指标制定政策并形成远距离指导；[[Argument_Steiner-Khamsi_2024_CE|Steiner-Khamsi, Martens, et al. (2024)]] 进一步提出“数目化治理 2.0”（Governance by numbers 2.0），指出在数字经济与信息过载时代，治理重点已从单纯发布测验排名深化为通过[[Policy Brokerage|政策中介]]筛选、包装与转译海量证据，以此在多重不确定性下维系软治理。
+> 数目化治理（Governing by Numbers，亦称数字治理、以数字治理或 Governance by Numbers）指通过量化指标、国际排名和数据比较来实现[[Transnational Education|跨国教育]]治理的软性机制。该概念由 [[Nikolas Rose|尼古拉斯·罗斯]]（Rose, 1991）与 [[Alain Desrosières|阿兰·德罗西埃]]（Desrosières, 1998）确立统计政治学与计算理性传统，经 [[Argument_Grek_2009_JEdPolicy|Grek (2009, pp. 23–24, 34–35)]] 等学者引入比较教育与政策社会学，最初指大型国际评估（如 [[PISA]]）提供的跨国可比数据使政策制定者能够在全球尺度上比较教育系统，用指标制定政策并形成远距离指导；[[Argument_Steiner-Khamsi_2024_CE|Steiner-Khamsi, Martens, et al. (2024)]] 进一步提出“数目化治理 2.0”（Governance by numbers 2.0），指出在数字经济与信息过载时代，治理重点已从单纯发布测验排名深化为通过[[Policy Brokerage|政策中介]]筛选、包装与转译海量证据，以此在多重不确定性下维系软治理。
 
 > [!concept-lens] 概念透镜
 > - **含义** 教育治理依托数据生产、排名比较、指标标准化以及政策中介的证据包装，以软治理方式引导各国教育政策向特定方向协调推进。
 > - **用途** 用于分析国际组织（尤其是 [[OECD]] 与[[World Bank|世界银行]]）如何通过评估工具以“软治理”方式重塑各国教育政策议程，以及量化数据如何在政治决策中获得合法性。
-> - **边界** 不等于传统自上而下的科层治理或法律强制——数字治理依赖的是信息的权威性和比较压力，而非直接命令；亦非中立的科学传播，数据生产与中介转译本身包含政治性的分类、标准化与排他性网络逻辑。
+> - **边界** 不等于传统自上而下的科层治理或法律强制：数字治理依赖信息权威与比较压力而非直接命令，亦非中立的科学传播，数据生产与中介转译本身包含政治性的分类、标准化与排他性网络逻辑。
 > - **译名与消歧** 英文标题兼具 *Governing by Numbers*（动名词形态，强调治理实践）与 *Governance by Numbers*（名词形态，如 Steiner-Khamsi et al., 2024；Supiot, 2017）；中文[[Document|文献]]并存“数目化治理”（承接统计政治学与计算理性传统，如谢爱磊等 2021）与“数字治理 / 以数字治理”（如 Grek 2009 与 Steiner-Khamsi 2024 译介）。需严格区别于电子政务与信息通信技术层面的“数字化治理 / 数字治理”（Digital Governance）。
 
 > [!citation-card] 数字治理 2.0 的研究议程
@@ -209,10 +209,11 @@ updated: 2026-11-19
 ---
 
 > [!dev-timeline] 概念演变
-> - **1999 — “数字即政策”（Policy as Numbers）政治社会学奠基** [[Nikolas Rose|尼古拉斯·罗斯]]（Nikolas Rose, 1999）阐明数字在现代治理中使复杂判断隐形化与不可置疑化的权力机制。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, p. 447)]]
+> - **1999 — “数字即政策”（Policy as Numbers）政治社会学提出** [[Nikolas Rose|尼古拉斯·罗斯]]（Nikolas Rose, 1999）阐明数字在现代治理中使复杂判断隐形化与不可置疑化的权力机制。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, p. 447)]]
 > - **2009 — 数字治理 1.0 与全球[[Space of Equivalence|等值空间]]确立** [[Argument_Grek_2009_JEdPolicy|Grek (2009)]] 提出以数字治理概念；[[Fazal Rizvi|法扎尔·里兹维]]与[[Bob Lingard|鲍勃·林加德]]结合[[Alain Desrosières|阿兰·德罗西埃]]（Desrosières, 1998）的“等值空间”理论，系统剖析[[OECD|经合组织]]如何依托 [[PISA]] 产生的数据流将全球教育空间纳入去政治化的软治理网络。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, pp. 446–448)]]
 > - **2018 — [[Soft Power by Hard Facts|硬事实软权力]]与[[Cognitive Authority|认知权威]]机制提炼** [[Argument_Niemann_Martens_2018_GSP|Niemann and Martens (2018)]] 提出“硬事实软治理”（Soft governance by hard facts）命题，揭示经合组织如何通过生产无可争议的可比量化事实确立认知权威，发挥非强制软治理效能。
 > - **2024 — 数字治理 2.0 理论演进** [[Argument_Steiner-Khamsi_2024_CE|Steiner-Khamsi, Martens, et al. (2024)]] 提出数字治理 2.0 议程，将研究视域拓展至多学科、跨国[[Relational Space|关系性空间]]，聚焦[[Policy Brokerage|政策中介]]在信息过载时代的多阶段证据包装与组织竞合。
+> - **2025 — 平台化、[[Synthetic Governance|合成治理]]与[[Anticipatory Governance|预期治理]]的空间转向** [[Argument_Beech_2025_CE|Beech et al. (2025, pp. 191–194)]] 结合社会拓扑学与空间-时间性指出，平台化、数字化与数据化借助全量数据流推动教育治理走向绕过民族国家的跨尺度比较、认知基础设施驱动的合成治理以及压缩过去、现在与未来的实时预期治理，同时延续产出绩效与人力资本核心取向。
 
 ---
 
@@ -254,10 +255,27 @@ updated: 2026-11-19
 
 ---
 
-> [!evidence-grid-a] 相关研究索引
-> - [[Argument_Grek_2009_JEdPolicy|Grek (2009)]] — 奠基数字治理概念，通过对比[[Helmut Fend|芬德]]英三国对 PISA 的反响及欧盟官员访谈，揭示经合组织如何以数字技术协调[[European Education Space|欧洲教育空间]]。
+> [!entry-map] 条目关联
+>
+> | 条目 | 类型 | 关系 |
+> |:-----|:-----|:-----|
+> | [[Policy Brokerage]] | 概念 | 在数字治理 2.0 中承担筛选、包装与转译海量量化证据以影响国家决策的核心中介机制（[[Argument_Steiner-Khamsi_2024_CE\|Steiner-Khamsi, Martens, et al., 2024]]） |
+> | [[International Large-Scale Assessments]] | 概念 | 以 PISA 为代表构筑跨国可比数据与等价空间的核心测评基础设施 |
+> | [[Commensuration]] | 概念 | 将异质教育情境与制度经验折算为统一分值与排名的量化操作前提 |
+> | [[Synthetic Governance]] | 概念 | 平台化与人工智能认知基础设施推动数字治理演化为人机混合决策的新形态（[[Argument_Beech_2025_CE\|Beech et al., 2025]]） |
+> | [[Anticipatory Governance]] | 概念 | 依托学习分析编年计算与虚构预期压缩过去、现在与未来以规制当下的时间治理机制（[[Argument_Beech_2025_CE\|Beech et al., 2025]]） |
+> | [[Governing at a Distance]] | 理论 | 解释国际组织与计算中心如何依托可比数字在无直接立法权下实现远程软治理 |
+> | [[PISA]] | 事实 | 确立经合组织数字治理全球权威并触发多国政策动员的核心测评项目 |
+> | [[Gita Steiner-Khamsi]] | 人物 | 提出数字治理 2.0 框架并揭示多阶段行政过滤与政策中介竞合的学者（[[Argument_Steiner-Khamsi_2024_CE\|Steiner-Khamsi, Martens, et al., 2024]]） |
+> | [[Sotiria Grek]] | 人物 | 将数目化治理概念引入欧洲教育空间与比较教育政策分析的代表学者（[[Argument_Grek_2009_JEdPolicy\|Grek, 2009]]） |
+
+---
+
+> [!evidence-grid-a|notitle] 相关研究索引
+> - [[Argument_Grek_2009_JEdPolicy|Grek (2009)]] — 提出并系统运用数字治理概念，通过对比[[Helmut Fend|芬德]]英三国对 PISA 的反响及欧盟官员访谈，揭示经合组织如何以数字技术协调[[European Education Space|欧洲教育空间]]。
 > - [[Argument_Steiner-Khamsi_2024_CE|Steiner-Khamsi, Martens, et al. (2024)]] — 提出数字治理 2.0 框架，探讨经合组织与世界银行的政策中介机制及其在国家政策周期的多阶段效应。
 > - [[Argument_Li_2025_HSSC|Li et al. (2025)]] — [[Systematic Review|系统综述]] PISA 如何通过数字治理机制影响全球基础教育改革，提出三层机制模型。
 > - [[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|Rizvi and Lingard (2009)]] — 结合罗斯“数字即政策”与等价空间理论，揭示经合组织如何自产跨国数据以技术排位压制教育目的辩论。
 > - [[Argument_Niemann_Martens_2018_GSP|Niemann and Martens (2018)]] — 系统解析经合组织如何依托跨国量化统测将测验分数塑造成硬事实，确立认知权威并实施远程软治理。
 > - [[Argument_Xie_Li_Huang_2021_GEO|谢爱磊等 (2021)]] — 将数目化治理（Bauman, 1992; Nóvoa & Yariv-Mashal, 2003）列为 PISA 强化经合组织政策权威的三大合法性支柱之首，揭示跨国数据指标如何在[[Evidence-Based Policy-Making|循证决策]]与[[Comparative Turn in Education Policy|比较转向]]的协同下将新自由主义[[Human Capital Theory|人力资本]]逻辑包装为技术中立事实。
+> - [[Argument_Beech_2025_CE|Beech et al. (2025)]] — 从社会拓扑学与空间-时间性出发，阐明平台化、数字化与数据化如何推动数字治理走向绕过国家、人机合成与实时预期三重转型（pp. 191–194）。
