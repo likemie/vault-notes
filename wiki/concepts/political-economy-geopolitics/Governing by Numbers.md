@@ -212,6 +212,7 @@ updated: 2026-12-09
 > - **1999 — “数字即政策”（Policy as Numbers）政治社会学提出** [[Nikolas Rose|尼古拉斯·罗斯]]（Nikolas Rose, 1999）阐明数字在现代治理中使复杂判断隐形化与不可置疑化的权力机制。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, p. 447)]]
 > - **2009 — 数字治理 1.0 与全球[[Space of Equivalence|等值空间]]确立** [[Argument_Grek_2009_JEdPolicy|Grek (2009)]] 提出以数字治理概念；[[Fazal Rizvi|法扎尔·里兹维]]与[[Bob Lingard|鲍勃·林加德]]结合[[Alain Desrosières|阿兰·德罗西埃]]（Desrosières, 1998）的“等值空间”理论，系统剖析[[OECD|经合组织]]如何依托 [[PISA]] 产生的数据流将全球教育空间纳入去政治化的软治理网络。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, pp. 446–448)]]
 > - **2018 — [[Soft Power by Hard Facts|硬事实软权力]]与[[Cognitive Authority|认知权威]]机制提炼** [[Argument_Niemann_Martens_2018_GSP|Niemann and Martens (2018)]] 提出“硬事实软治理”（Soft governance by hard facts）命题，揭示经合组织如何通过生产无可争议的可比量化事实确立认知权威，发挥非强制软治理效能。
+> - **2023 — 教育空间中的[[Societalisation|社会化建构]]与危机盲视** [[Argument_Seddon_2023_CE|Seddon (2023)]] 重读《[[World Yearbook of Education|世界教育年鉴]]》指出，数字治理通过文化性社会化建构在各地引发双向博弈（如 2002 年哈萨克斯坦语言断裂），并使沉溺于国际排名的政府在疫情与气候危机中丧失现实感知（pp. 444–446, 450–452）。
 > - **2024 — 数字治理 2.0 理论演进** [[Argument_Steiner-Khamsi_2024_CE|Steiner-Khamsi, Martens, et al. (2024)]] 提出数字治理 2.0 议程，将研究视域拓展至多学科、跨国[[Relational Space|关系性空间]]，聚焦[[Policy Brokerage|政策中介]]在信息过载时代的多阶段证据包装与组织竞合。
 > - **2025 — 平台化、[[Synthetic Governance|合成治理]]与[[Anticipatory Governance|预期治理]]的空间转向** [[Argument_Beech_2025_CE|Beech et al. (2025, pp. 191–194)]] 结合社会拓扑学与空间-时间性指出，平台化、数字化与数据化借助全量数据流推动教育治理走向绕过民族国家的跨尺度比较、认知基础设施驱动的合成治理以及压缩过去、现在与未来的实时预期治理，同时延续产出绩效与人力资本核心取向。
 
@@ -279,3 +280,4 @@ updated: 2026-12-09
 > - [[Argument_Niemann_Martens_2018_GSP|Niemann and Martens (2018)]] — 系统解析经合组织如何依托跨国量化统测将测验分数塑造成硬事实，确立认知权威并实施远程软治理。
 > - [[Argument_Xie_Li_Huang_2021_GEO|谢爱磊等 (2021)]] — 将数目化治理（Bauman, 1992; Nóvoa & Yariv-Mashal, 2003）列为 PISA 强化经合组织政策权威的三大合法性支柱之首，揭示跨国数据指标如何在[[Evidence-Based Policy-Making|循证决策]]与[[Comparative Turn in Education Policy|比较转向]]的协同下将新自由主义[[Human Capital Theory|人力资本]]逻辑包装为技术中立事实。
 > - [[Argument_Beech_2025_CE|Beech et al. (2025)]] — 从社会拓扑学与空间-时间性出发，阐明平台化、数字化与数据化如何推动数字治理走向绕过国家、人机合成与实时预期三重转型（pp. 191–194）。
+> - [[Argument_Seddon_2023_CE|Seddon (2023)]] — 通过三卷《世界教育年鉴》与三则记忆现场，揭示数字治理如何依托社会化建构运作并在危机中遮蔽教育代际使命（pp. 444–452）。

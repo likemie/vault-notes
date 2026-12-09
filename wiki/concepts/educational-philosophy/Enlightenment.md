@@ -7,7 +7,7 @@ aliases:
   - 启蒙哲学
   - Aufklärung
   - Age of Enlightenment
-summary: "18世纪欧洲以理性批判、经验科学、世俗化与普遍人权为核心的现代性奠基运动，主张摆脱未成熟状态，将公共教育确立为培育自主公民、重构公共领域与推进立宪法权的本体机制；同时通过消解神权王权合法性催生世俗主权想象，当代延伸至科学实践的理性证据协商与实质伦理重构。"
+summary: "18世纪欧洲以理性批判、经验科学、世俗化与普遍人权为核心的现代性开创运动，主张摆脱未成熟状态，将公共教育确立为培育自主公民、重构公共领域与推进立宪法权的本体机制；同时通过消解神权王权合法性催生世俗主权想象，当代延伸至科学实践的理性证据协商与实质伦理重构。"
 type: concept
 domain: "educational-philosophy"
 related_count: 74
@@ -104,13 +104,13 @@ related_facts:
 confidence: high
 status: completed
 created: 2026-09-06
-updated: 2026-11-15
+updated: 2026-12-09
 ---
 
 ---
 
 > [!def] Enlightenment
-> 启蒙运动（Enlightenment，德语：*Aufklärung*），又称启蒙现代性[[Paradigm|范式]]，是指18世纪发端于西欧并扩展至全大西洋世界的理性批判、制度重构与现代性奠基思想文化运动。在教育哲学与政治现代性视阈下，启蒙运动将人确立为拥有先验理性与自我完善潜能的自主行动者，主张启蒙即人类脱离自己所加之于自己的不成熟状态（*Unmündigkeit*）；它颠覆了传统原罪救赎与等级特权的人性假设，在法权上将普及公共教育确立为世俗现代国家培育独立公民、重构公共领域、保障立宪民主与走向世界[[Perpetual Peace|永久和平]]的本体性制度载体（[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|Kaloyannaki & Kazamias, 2009, pp. 18–20, 25]]；[[Argument_Kelly_Licona_2018_EpistemicPractices|Kelly & Licona, 2018, pp. 147–148, 161]]）。在政治共同体与[[Nationalism|民族主义]]起源视阈下，启蒙运动瓦解了神权天命与世袭王权的形而上学合法性，促使现代人以享有主权且有限的想象政治共同体确认自身自由与政治自决（[[Argument_Anderson_2016_Verso_Ch01|Anderson, 2016, p. 7]]）。
+> 启蒙运动（Enlightenment，德语：*Aufklärung*），又称启蒙现代性[[Paradigm|范式]]，是指18世纪发端于西欧并扩展至全大西洋世界的理性批判、制度重构与现代性核心思想文化运动。在教育哲学与政治现代性视阈下，启蒙运动将人确立为拥有先验理性与自我完善潜能的自主行动者，主张启蒙即人类脱离自己所加之于自己的不成熟状态（*Unmündigkeit*）；它颠覆了传统原罪救赎与等级特权的人性假设，在法权上将普及公共教育确立为世俗现代国家培育独立公民、重构公共领域、保障立宪民主与走向世界[[Perpetual Peace|永久和平]]的本体性制度载体（[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|Kaloyannaki & Kazamias, 2009, pp. 18–20, 25]]；[[Argument_Kelly_Licona_2018_EpistemicPractices|Kelly & Licona, 2018, pp. 147–148, 161]]）。在政治共同体与[[Nationalism|民族主义]]起源视阈下，启蒙运动瓦解了神权天命与世袭王权的形而上学合法性，促使现代人以享有主权且有限的想象政治共同体确认自身自由与政治自决（[[Argument_Anderson_2016_Verso_Ch01|Anderson, 2016, p. 7]]）。
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 指西方现代文明以理性、自由、进步与科学为轴心的世界观重构，及其将公共教育系统与主权国家制度化为现代社会大厦基础的文明进程。
@@ -135,7 +135,7 @@ updated: 2026-11-15
 ---
 
 > [!contrast-table|notitle] 概念辨析
-> | 维度 | 启蒙现代性范式（Enlightenment Paradigm of Modernity） | 旧制度神权传统（Old Regime & Scholasticism） | 后现代反奠基主义（[[Postmodernism]]） |
+> | 维度 | 启蒙现代性范式（Enlightenment Paradigm of Modernity） | 旧制度神权传统（Old Regime & Scholasticism） | 后现代反基础主义（[[Postmodernism]]） |
 > |---|---|---|---|
 > | **[[Epistemology\|认识论]]基石** | 理性批判、经验观察与[[Scientific Method\|实证科学统一]] | 启示真理、经院哲学与教会教条权威 | 话语建构、解构主义与拒绝[[Grand Theory\|宏大叙事]] |
 > | **人性假设** | 人拥有自我启蒙与理性自主潜能，生而平等 | 人性本恶（原罪论），需神恩驯化救赎 | 主体是由权力网络历史性建构的虚构产物 |
@@ -208,7 +208,7 @@ updated: 2026-11-15
 > **比较探究是实现启蒙世界主义与[[Perpetual Peace|永久和平]]的基础设施** 朱利安将培根科学统一构想、居维叶比较解剖学与启蒙世界公民理念系统融通，断言唯有通过跨国标准化教育事实调查、常设特别教育委员会与百科通报，才能将教育提升为准实证科学，使[[Transnational Education|跨国教育]]互鉴直接服务于全人类文明进步与欧洲永久和平。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|Kaloyannaki and Kazamias (2009, pp. 11–14, 20–24)]]；引自 Palmer (1993:205)
 
 > [!claim] Kaloyannaki, P. and [[Andreas Kazamias|Kazamias, A.]] M.
-> **现代主义发端由启蒙后现代性催生的两大母题共同奠基** 卡洛扬纳基与卡扎米亚斯阐明，比较教育学的发端扎根于启蒙运动催生的现代性范式：朱利安开创的[[Proto-Scientific Motif|准科学人道改良母题]]与欧美改革者推进的政策导向行政[[Educational Meliorism|改良主义]]母题，二者在认识论上同源共生，合力构成了学科兼具经验求真与规范价值关怀的核心比较认识论问题域。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|Kaloyannaki and Kazamias (2009, pp. 11–13, 33–34)]]
+> **现代主义发端由启蒙现代性催生的两大母题共同塑造** 卡洛扬纳基与卡扎米亚斯阐明，比较教育学的发端扎根于启蒙运动催生的现代性范式：朱利安开创的[[Proto-Scientific Motif|准科学人道改良母题]]与欧美改革者推进的政策导向行政[[Educational Meliorism|改良主义]]母题，二者在认识论上同源共生，合力构成了学科兼具经验求真与规范价值关怀的核心比较认识论问题域。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|Kaloyannaki and Kazamias (2009, pp. 11–13, 33–34)]]
 
 > [!claim] [[Andreas Kazamias|Kazamias, A.]] M.
 > **第一代比较教育学深植于启蒙理性主义与进步崇拜** 卡扎米亚斯系统考察学科史学史指出，比较教育学第一代（准科学与行政改良代际）由 18 世纪欧洲启蒙理性主义、培根[[Empiricism|经验主义]]、进步崇拜与道德教育改良主义共同铸造。它确立了比较探究作为启蒙工具的合法性定位，旨在通过理性审视学校教育战胜无知偏见与社会蒙昧；后世[[Positivism|实证主义]]将其简化为方法论欠缺的技术改良，构成了对启蒙双重母题的[[Historical Amnesia|历史失忆症]]。[[Argument_Kazamias_2009_HistoricalReflections|Kazamias (2009a, pp. 139–141, 151)]]
@@ -236,14 +236,14 @@ updated: 2026-11-15
 > |---|---|---|---|
 > | **公共领域与公民培育机制命题** | 启蒙理性将公共教育确立为重构公共领域、普及理性知识与培育自主公民的本体机制 | 政治现代性起源、公民教育哲学与现代公共教育行政体制合法化 | Kant (1784); Habermas (2007); Butts (1973); Mann (1844) |
 > | **神权瓦解与世俗主权命题** | 启蒙运动摧毁神圣王朝合法性，促使政治共同体转变为享有主权且有限的想象形态 | 现代民族国家起源、主权哲学、世俗化政治转型 | [[Benedict Anderson\|Anderson (2016)]] |
-> | **学科双重母题奠基命题** | 启蒙现代性范式为比较教育学奠定了经验实证归纳与超国家和平治理的双重母题 | 比较教育学史学史、准科学范式溯源与跨国[[Policy Borrowing\|政策借用]]认识论问题域 | Jullien (Palmer, 1993); [[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings\|Kaloyannaki and Kazamias (2009)]]; [[Argument_Kazamias_2009_HistoricalReflections\|Kazamias (2009a)]] |
+> | **学科双重母题确立命题** | 启蒙现代性范式为比较教育学确立了经验实证归纳与超国家和平治理的双重母题 | 比较教育学史学史、准科学范式溯源与跨国[[Policy Borrowing\|政策借用]]认识论问题域 | Jullien (Palmer, 1993); [[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings\|Kaloyannaki and Kazamias (2009)]]; [[Argument_Kazamias_2009_HistoricalReflections\|Kazamias (2009a)]] |
 > | **科学实践与民主审议命题** | 依靠公开证据与理性说服的科学认识论实践是培育现代民主审议公民的微观基石 | [[Scientific Literacy\|科学素养]]培育、公共科学教育、民主公民教育与认识论实践 | [[Argument_Kelly_Licona_2018_EpistemicPractices\|Kelly and Licona (2018)]]; Rorty (1991); Longino (1990) |
 > | **科学道德迟钝与虚无主义批判命题** | 科学事实与价值二分孕育虚无主义，维系启蒙现代性需以实质美德与公民仪式重铸价值锚桩 | 科技伦理、政治哲学、[[General Education\|通识教育]]危机与现代国家建构 | [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch18\|Karp & Zamiska (2025, pp. 214–218)]]; Strauss (1959); [[Lee Kuan Yew\|Lee (2000)]] |
 
 ---
 
 > [!dev-timeline] 概念演变
-> - **18世纪中后期 — 启蒙哲学奠基与理性觉醒** [[Jean-Jacques Rousseau|卢梭]]发表《爱弥儿》（1762）、[[Immanuel Kant|康德]]发表《回答这个问题：什么是启蒙？》（1784），确立自然自由与公开运用理性的哲学纲领。
+> - **18世纪中后期 — 启蒙哲学确立与理性觉醒** [[Jean-Jacques Rousseau|卢梭]]发表《爱弥儿》（1762）、[[Immanuel Kant|康德]]发表《回答这个问题：什么是启蒙？》（1784），确立自然自由与公开运用理性的哲学纲领。
 > - **18世纪末 — 神权王朝解体与世俗连续性追寻** 启蒙运动消解了神圣王朝统治的形而上学合法性与宗教救赎，促使政治合法性向世俗主权转移，并催生将必死宿命转化为国家政治命运的民族想象。[[Argument_Anderson_2016_Verso_Ch01|(Anderson, 2016, p. 7)]][[Argument_Anderson_2016_Verso_Ch02|(Anderson, 2016, pp. 10–12)]] 与此同时，18世纪末欧陆启蒙自然哲学催生了人种与气候退化偏见，而美洲土生白人统治精英则高度工具化地筛选吸收启蒙自由主权[[Discourse|话语]]，借法理平权消除黑奴与从属阶级暴动威胁。[[Argument_Anderson_2016_Verso_Ch04|(Anderson, 2016, pp. 47–49, 58–60)]]
 > - **1790s–1830s — 大革命法制试验与比较教育现代主义发端** 孔多塞与塔列朗起草国民公学法案；朱利安发表《比较教育工作计划》（1817），将启蒙理性转化为准[[Observation Method|科学观察]]表与[[Perpetual Peace|永久和平]]蓝图；普鲁士聚芬草案（1819）与法国基佐法案（1833）将启蒙教育权法典化；奠定比较教育第一代的启蒙哲学地基。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|Kaloyannaki and Kazamias (2009, pp. 11–14, 26–29)]]；[[Argument_Kazamias_2009_HistoricalReflections|Kazamias (2009a, pp. 139–141)]]
 > - **1830s–1860s — 北美[[Common School Movement|公学运动]]与世俗公民体制确立** [[Horace Mann|霍勒斯·曼]]领导马萨诸塞州公学运动，将启蒙理性落地为公共税收维持、面向全体平民的非宗派世俗公立学校。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings|Kaloyannaki and Kazamias (2009, pp. 31–34)]]
@@ -252,6 +252,7 @@ updated: 2026-11-15
 > - **20世纪末 — [[Jürgen Habermas|哈贝马斯]]坚守交往理性与未完成的现代性工程** 哈贝马斯提出交往行动理论与宪政爱国主义，主张通过主体间无强迫的理性商谈守护启蒙的批判解放潜能，坚守现代性是一项未完成的崇高工程。
 > - **21世纪初 — 科学[[Practical Epistemology|实践认识论]]与公共民主审议素养** [[Argument_Kelly_Licona_2018_EpistemicPractices|Kelly and Licona (2018)]] 结合当代科学实践研究，将启蒙理性的公共运用落实到科学教育视阈中以证据评估与理性说服为核心的微观[[Epistemic Practices|认识论实践]]，服务于现代民主公共生活。
 > - **2020年代 — 科技共和国视阈下的启蒙反思与实质美德重铸** [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch18|Karp & Zamiska (2025)]] 结合列奥·施特劳斯政治哲学，批判启蒙科学中立在当代异化为[[Technological Agnosticism|技术不可知论]]与文化虚无主义，倡导以儒家[[Junzi|君子]]美德与国民[[Civic Rituals|公民仪式]]重铸现代技术文明的价值锚桩（pp. 214–218）。
+> - **2023 年 — 人类世对启蒙人类例外论的反思** [[Argument_Seddon_2023_CE|Seddon (2023)]] 批判启蒙现代性中关于最佳路径与追求最优的例外论假设将人类置于其他有情生命之上并分裂集体行动主体，主张在人类世转向融合科学、人文与传播的行星认识论与支持他者（pp. 437, 439, 452–453）。
 
 ---
 
@@ -273,7 +274,7 @@ updated: 2026-11-15
 > > - **Anderson（1983/2016）** 指出18世纪欧陆启蒙自然哲学催生了关于新大陆气候导致物种与人类退化的拟科学偏见，为宗主国半岛政权排斥美洲土生官僚提供了借口；同时美洲土生精英出于对奴隶暴动的恐惧，对启蒙思想采取工具性阶级筛选，将平等国民身份确立为消解底层抵抗与维护庄园财产的法律屏障。[[Argument_Anderson_2016_Verso_Ch04|(Anderson, 2016, pp. 48–50, 58–60)]]
 >
 > > [!axis] 形式程序中立与科学道德迟钝 vs 实质文化特质与[[Civic Rituals|公民仪式]]重铸
-> > 围绕启蒙现代性应当坚持[[John Rawls|罗尔斯]]式的普遍程序[[Value Neutrality|价值中立]]，还是必须以具体的文化传统与实质伦理美德为共同体奠基展开论辩。
+> > 围绕启蒙现代性应当坚持[[John Rawls|罗尔斯]]式的普遍程序[[Value Neutrality|价值中立]]，还是必须以具体的文化传统与实质伦理美德为共同体立基展开论辩。
 > >
 > > - **形式自由主义（Rawls, 2005）** 坚持公共理性应在各种善观念之间保持程序中立，将公民美德限定在公平合作等消极规则之内以维护多元包容。
 > > - **技术共和主义（[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch18|Karp & Zamiska, 2025, pp. 214–218]]）** 警示空洞的程序中立与科学道德迟钝使社会丧失审美与道德辨别力并滋生虚无主义；主张借鉴[[Lee Kuan Yew|李光耀]]倡导的儒家[[Junzi|君子]]德性，在公共教育与国家防卫中恢复具体的公民仪式与文化锚桩。
@@ -322,3 +323,4 @@ updated: 2026-11-15
 > - [[Argument_Arnove_2009_WorldSystems|Arnove (2009)]] — 追溯启蒙理性主义对新制度主义[[World Society Theory|世界文化理论]]的深刻塑形，并结合世界体系政治经济学批判启蒙趋同神话背后的中心-边缘剥削与依附固化。
 > - [[Argument_Kelly_Licona_2018_EpistemicPractices|Kelly and Licona (2018)]] — 阐释科学教育中以证据与理性说服为核心的[[Epistemic Practices|认识论实践]]，作为启蒙民主理性在课堂中的微观实现（pp. 147–148）。
 > - [[Argument_Karp_Zamiska_2025_Technological_Republic|Karp and Zamiska (2025)]] — 结合列奥·施特劳斯哲学警示，反思启蒙科学中立导致的现代虚无主义，倡导以实质伦理重铸[[Technological Republic|技术共和国]]。
+> - [[Argument_Seddon_2023_CE|Seddon (2023)]] — 批判比较教育延续启蒙人类例外论与追求最优假设，主张在人类世转向支持他者与三重行星认识论（pp. 437, 439, 452–453）。

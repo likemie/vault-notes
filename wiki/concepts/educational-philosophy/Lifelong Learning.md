@@ -128,7 +128,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-07
-updated: 2026-11-26
+updated: 2026-12-09
 ---
 
 > [!def] Lifelong Learning
@@ -266,6 +266,7 @@ updated: 2026-11-26
 > - **2017 年 — 瑞士《联邦继续教育法》（WeBiG）确立用人单位与国家终身培训协同责任** 瑞士全面实施《联邦继续教育法》（WeBiG），法定界定国家创设终身学习前提之义务与用人单位促进员工再培训之责任，并通过数字公约工程（digitalinform.swiss）实现继续培训创新成果跨行业迁移。[[Argument_Hippach-Schneider_Rieder_2022_RCIE|(Hippach-Schneider & Rieder, 2022)]]
 > - **2020 年代中 数字化、绿色化转型与社会文化基础设施演进** 面对[[Generative Artificial Intelligence|生成式人工智能]]（Artificial Intelligence, AI）颠覆与气候变化危机，[[The Royal Society|英国皇家学会]]（Royal Society, 2026）重塑终身学习[[Construct|构念]]，提出涵盖[[Data Literacy|数据素养]]、批判性 AI 素养与可持续发展素养的交叉素养框架，并将科技馆、探索中心及[[Citizen Science|公民科学]]确立为保障全民终身学习的社会与文化基础设施。[[Argument_RoyalSociety_2026_ScienceForSociety_Ch01|(The Royal Society, 2026, pp. 31–32)]]; [[Argument_RoyalSociety_2026_ScienceForSociety_Ch02|(The Royal Society, 2026, p. 48)]]
 > - **2021–2023 年 — 波尔图非正式峰会与欧洲教育区终身学习核心地位捍卫** [[Argument_Alexiadou_Rambla_2023_EERJ|Alexiadou and Rambla (2023)]] 揭示欧盟委员会起草精英试图在《欧洲教育区 2030 通讯》中以“包容”置换终身学习并将其降格，但遭遇欧盟理事会与成员国抵制；波尔图社会峰会与理事会决议强力捍卫了终身学习连通教育与就业的制度基石地位。[[Argument_Alexiadou_Rambla_2023_EERJ|(Alexiadou & Rambla, 2023, pp. 853–854, 866–867)]]
+> - **2023 年 — 欧洲化终身学习政策对职场尊严与性别秩序的冲击** [[Argument_Seddon_2023_CE|Seddon (2023)]] 结合 2009 年丹麦罗斯基勒研讨会记忆工作与《世界教育年鉴》2013 年卷，揭示终身学习与[[Bologna Process|博洛尼亚进程]]在实践中引发专业教育中断、人类服务工作尊严受损以及合同制学术劳动中的性别双重标准（pp. 446–448）。
 
 ---
 
@@ -346,3 +347,4 @@ updated: 2026-11-26
 > - [[Argument_Larsen_2019_EducSci|Larsen (2019)]] — 批判终身学习在“[[Learnification|学习化]]”（[[Learnification|learnification]]）[[Paradigm|范式]]下的异化，揭示新自由主义与可见学习如何将教育窄化为[[Cognitive Capitalism|认知资本主义]]下的无休止自我优化与[[Panopticism|全景敞视]]监控，消解了作为全人教化与精神自由的启蒙价值（pp. 7–10）。
 > - [[Argument_Grek_2009_JEdPolicy|Grek (2009)]] — 阐明经合组织（OECD）如何通过 PISA 测评将终身学习机制前置至 15 岁基础教育阶段，将学习动机与自我效能感等非认知自主规制倾向转化为跨国可比的政策指标，推动欧洲教育空间治理（pp. 26–27, 35）。
 > - [[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|Pasias and Roussakis (2009)]] — 结合福柯权力-规训理论揭示欧盟如何通过“知识欧洲”与开放协调法将终身学习重塑为全景敞视式软法监控建筑（pp. 483, 492–493）。
+> - [[Argument_Seddon_2023_CE|Seddon (2023)]] — 通过 2009 年北欧研讨会记忆工作与 WYB 2013 重读，揭示欧洲化终身学习政策对专业教育、职场尊严与女性学术劳动者的挤压（pp. 446–448）。

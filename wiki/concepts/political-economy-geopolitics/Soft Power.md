@@ -110,7 +110,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-29
-updated: 2026-12-07
+updated: 2026-12-09
 ---
 
 ---
@@ -257,6 +257,7 @@ updated: 2026-12-07
 > - **2022 — 高等教育作为对外影响工具的体系化投射** [[Argument_Velasco_2022_CSJ|Velasco (2022)]] 考察中国对东南亚的[[Educational Diplomacy|高等教育外交]]，确立了留学生扩招（[[Alumnus Effect|校友效应]]与准外交中介）、[[International Branch Campus|境外办学]]分校与[[Confucius Institute|孔子学院]]三大支柱，揭示软实力投射与南海领土争端等地缘政治张力的共存困境。
 > - **2023 — [[South-South Cooperation|南南合作]]与[[Education Going Global|高教出海]]的经济依附解构** [[Argument_Woo_2023_HEP|Woo (2023)]] 将[[Critical Discourse Analysis|批判性话语分析]]引入[[Belt and Road Education Action Plan|“一带一路”教育行动]]，揭示非西方新兴大国在高等教育软实力投射中对经济[[Hard Power|硬实力]]诱因的深度寄生，拓展了软实力在外围国家落地面临的脆弱性与民意反弹机制。[[Argument_Woo_2023_HEP|(Woo, 2023, pp. 692–694)]]
 > - **2023 — [[Educational Soft Power Framework|教育软实力分析框架]]与新兴软实力资源** [[Argument_Zhu_Yang_2023_HEP|Zhu and Yang (2023)]] 整合教育软实力运作机制与五维软实力模型，基于中柬高教项目 40 位关键受访者的[[Case Study|案例研究]]，识别出当代生活吸引力、科技能力跃进、理工科教育声誉与经济发展模式四项新兴软实力资源。[[Argument_Zhu_Yang_2023_HEP|(Zhu & Yang, 2023, pp. 638–640, 651–653)]]
+> - **2023 — 教育空间中的[[Societalisation|社会化建构]]与软治理双向博弈** [[Argument_Seddon_2023_CE|Seddon (2023)]] 结合 2002 年哈萨克斯坦 [[PISA]] 推介工作坊与三卷《[[World Yearbook of Education|世界教育年鉴]]》，揭示超国家软治理通过文化性吸引与指标约束塑造心智，但在遭遇本土语言与民族认同抵制时会中断，证明软治理是双向博弈（pp. 444–446）。
 > - **2025 — 战略现实主义与算法时代的反思** 科技[[Geopolitics|地缘政治]]研究（[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch03|Karp & Zamiska, 2025]]）重新审视软[[Hard Power|硬实力]]的辩证关系，指出在 21 世纪大国博弈中，仅靠道义吸引力的软实力无法自发维持自由民主秩序，软实力必须与以代码和算法为核心的[[Hard Power|硬实力]]深度嵌套，重构[[Technological Republic|技术共和国]]的战略威慑。
 > - **2025 — 软硬实力混合架构与[[Cultural Recognition|文化认同探索]]** [[Argument_Zhu_Yang_2025_HE|Zhu and Yang (2025)]] 结合中柬跨境高等教育实证，批判将对外拓展割裂为软实力与硬实力二元对立的传统视角，指出大学在[[Pragmatic Paradigm|实用主义]][[Chinese Exceptionalism|中国例外论]]中兼具展示科技卓越与提供礼遇关照的双重职能，跨国高教交流的实质在于探索当代国家治理经验的文化认同，而非传统软实力理论所预设的单向文化同化。[[Argument_Zhu_Yang_2025_HE|(Zhu & Yang, 2025, pp. 1043–1044, 1050–1051)]]
 
@@ -314,6 +315,7 @@ updated: 2026-12-07
 > | [[Educational Soft Power Framework]] | 理论 | 教育软实力框架系统界定国家通过学术交流与智力资源投射文化影响力的机制。 |
 > | [[Cultural Political Economy]] | 理论 | 文化政治经济学用于解构软实力话语背后的地缘利益与物质依附关系。 |
 > | [[Soft Power by Hard Facts]] | 概念 | 以硬事实施展软权力揭示国际组织通过量化指标与跨国测评行使隐蔽规制。 |
+> | [[Societalisation]] | 概念 | 从文化与日常叙事维度解释软权力如何先吸引、再规训受众心智的治理机制（[[Argument_Seddon_2023_CE\|Seddon, 2023]]）。 |
 > | [[Hard Power]] | 概念 | 硬实力构成软实力投射与谈判威慑的底层物质筹码与对比参照。 |
 > | [[Educational Diplomacy]] | 概念 | 教育外交是主权国家在跨国高等教育中施展与经营软实力的具体政策载体。 |
 > | [[Critical Discourse Analysis]] | 方法 | 批判话语分析用于解构公共外交修辞与国家软实力战略的深层意识形态。 |
@@ -334,3 +336,4 @@ updated: 2026-12-07
 > - [[Argument_Zhu_Yang_2025_HE|Zhu and Yang (2025)]] — 实证检验东南亚跨境高教输出，指出传统软实力透镜难以解释经贸外交、科技展演与治理经验认同交织的微观机制，倡导将[[Neo-Tributary Perspective|新朝贡视角]]与[[Tianxia Heuristic|天下启发式]]及知识外交范式深度整合。
 > - [[Argument_Custer_2021_AidData|Custer et al. (2021)]] — 系统测度南亚与中亚多维公共外交，阐明软实力在次国家层面的空间聚焦与权力转化困境，揭示民众好感与精英认同的分流特征。
 > - [[Argument_Velasco_2022_CSJ|Velasco (2022, pp. 76–86)]] — 系统梳理中国高等教育软实力战略，阐释“软实力”（防御性/文化主权）与“软权力”（进取性对外塑造）的概念分野，结合留学生规模、海外分校与孔子学院剖析教育外交在东南亚的推进路径与地缘安全转化阻滞。
+> - [[Argument_Seddon_2023_CE|Seddon (2023)]] — 以 2002 年哈萨克斯坦 PISA 推介与《世界教育年鉴》重读为例，揭示软治理通过社会化建构运作并在本土语言抵抗下受阻（pp. 444–446）。

@@ -52,7 +52,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-07-11
-updated: 2026-11-19
+updated: 2026-12-09
 ---
 
 ---
@@ -110,6 +110,7 @@ updated: 2026-11-19
 > - **2009 — [[Policy Network\|政策网络]]与空间流变整合** Beech 指出大国和多边组织通过跨国流转构筑“全球花园”，比较教育必须用新词汇突破“输入-输出”二元论；Cowen 提出 [[Transfer Translation Transformation\|3T 框架]]将“变形”引入政策旅行流。([[Argument_Beech_2009_CE\|Beech, 2009a]])
 > - **2012 — 协调与对齐实证** Steiner-Khamsi and Waldow 编著《教育[[Policy Borrowing\|政策借用]]与出借世界年鉴》，聚焦协调（harmonisation）和标准化（standardisation）作为旅途政策的主要制度化对齐方式。
 > - **2023 — [[Actor-Network Theory\|行动者网络理论]]（ANT）的全面连结** Klerides 阐述在理性主义传统下，政策作为“非人类行动者”在异质网格（Actor-Network）中的流动，完成了从传统的静态对比到网络化动态分析的学科演变。([[Argument_Klerides_2023_CE\|Klerides, 2023, pp. 424–425]])
+> - **2023 — 欧洲化年鉴重读与[[Educational Space|教育空间]]中的经验排斥** [[Argument_Seddon_2023_CE|Seddon (2023)]] 重读 2006–2018 年三卷《[[World Yearbook of Education|世界教育年鉴]]》，揭示流动政策通过界定“有价值的知识”将一线教育从业者的职场尊严推入沉默，并在落地时与本土[[Societalisation|社会化建构]]发生双向博弈（pp. 444–449）。
 
 ---
 
@@ -117,3 +118,4 @@ updated: 2026-11-19
 > - [[Argument_Klerides_2023_CE\|Klerides, 2023]] — 将旅途政策和流动[[Discourse|话语]]定位为理性主义传统下，治理网络超越国家边界、进行远处协调的重要表征。
 > - [[Argument_Beech_2009_CE\|Beech, 2009a]] — 详细探讨了跨国机构作为“园丁”，使政策在[[Global Policy Space\|全球政策空间]]中旅行、 decontextualize 与 recontextualize 的机制。
 > - [[Transfer Translation Transformation]] (转译与 3T 框架) — 研究政策在其旅途终点，如何在本土社会空间受权力挤压而变形的微观机制。
+> - [[Argument_Seddon_2023_CE|Seddon (2023)]] — 通过《世界教育年鉴》与哈萨克斯坦、罗斯基勒及墨尔本案例，剖析流动政策如何与本土社会化建构碰撞并挤压职场经验（pp. 444–449）。
