@@ -108,9 +108,9 @@ part_of: ""
 related_instruments: []
 status: draft
 created: 2026-06-06
-updated: 2026-11-25
+updated: 2026-12-09
 year: 2023
-doi: ""
+doi: "https://doi.org/10.1080/03050068.2023.2240207"
 citation_aliases:
   - "Cowen, 2023"
   - "Cowen (2023)"
@@ -121,7 +121,7 @@ citation_aliases:
 > 比较教育（Comparative Education）作为一门大学学科已陷入制度性繁荣但理论性空洞的危机。学科中积累了大量用于自我合法化（self-legitimation）的陈词滥调（Banalities），而学者们习惯于待在这些舒适区中，未能意识到未来在隐喻层面上已然临近且极具紧迫性。如何将未来即现在这一直觉性隐喻，转化为审视比较教育学科未来的连贯[[Theoretical Perspective\|理论视角]]，是学科面临的核心问题。
 
 > [!claim] 核心主张
-> 比较教育必须摆脱塞浦路斯会议透露的历史主义倒退、[[Michael Sadler\|迈克尔·萨德勒]]（Michael Sadler, 1900）的[[Pragmatic Paradigm\|实用主义]][[Policy Instrumentation Theory|政策工具论]]（practical VALUE）、[[Marc-Antoine Jullien\|马克-安托万·朱利安]]（Marc-Antoine Jullien, 1817）的唯[[Scientism\|科学主义]]（scientism）预测幻觉以及约翰·斯图亚特·密尔（John Stuart Mill, 1843）的机械对比法等历史陈词滥调。学科应直面其学术与政治共谋的本质，并战略性地回归转移（Transfer，即移动即变形的形态变化）与[[Educated Identity\|受教育身份]]（Educated Identity，即伦理与道德拷问）这两个核心基础问题，以此应对监控资本主义（surveillance capitalism）与人工智能（[[Generative Artificial Intelligence\|Artificial Intelligence]]，AI）教学（AI pedagogy）时代[[Totally Pedagogised Society\|全盘教育化社会]]（Totally Pedagogised Society）的未来挑战。
+> 比较教育必须摆脱塞浦路斯会议透露的历史主义倒退、[[Michael Sadler\|迈克尔·萨德勒]]（Michael Sadler, 1900）的[[Pragmatic Paradigm\|实用主义]][[Policy Instrumentation Theory|政策工具论]]（practical VALUE）、[[Marc-Antoine Jullien\|马克-安托万·朱利安]]（Marc-Antoine Jullien, 1817）的唯[[Scientism\|科学主义]]（scientism）预测幻觉以及约翰·斯图亚特·密尔（John Stuart Mill, 1843）的机械对比法等历史陈词滥调。学科应直面其学术与政治共谋的本质，并战略性地回归[[Transfer Translation Transformation|转移]]（Transfer，即移动即变形的形态变化）与[[Educated Identity\|受教育身份]]（Educated Identity，即伦理与道德拷问）这两个核心基础问题，以此应对监控资本主义（surveillance capitalism）与人工智能（[[Generative Artificial Intelligence\|Artificial Intelligence]]，AI）教学（AI pedagogy）时代[[Totally Pedagogised Society\|全盘教育化社会]]（Totally Pedagogised Society）的未来挑战。
 
 > [!concept-lens] 阅读透镜
 > - **对象** 比较教育学科（包括学术研究与咨询应用两个维度）的合法化惯例、[[Epistemology\|认识论]]边界与政治预设。
@@ -134,9 +134,9 @@ citation_aliases:
 > | 理论工具 | 解释功能 |
 > |----------|----------|
 > | **[[Educated Identity\|受教育身份]]** | 核心概念。Lauwerys (1965) 最早将其作为学术理解的文化理想模型（如分析英、美、法、苏等国理想的培养目标）。Cowen 将其提炼为一个兼具伦理、政治和学术维度的核心拷问。它之所以是学科重建的道德与智识支点，是因为它直白地要求我们去见证、拷问并记录：我们在这个世界上以教育和改革之名对孩子们实施了怎样的系统行为，将冷冰冰的效率指标与国家机器测试拉回到对生命伦理的关切底线，作为见证教育实际人道后果的学术手段。 |
-> | **[[Readings of the Global\|全球解读]] (Readings of the Global)** | 分析维度。指比较教育在特定历史分期中所选择阅读的全球政治与经济大叙事体系。它定性了学科理解世界的风格，不仅直接框定了考察的议程，也是分析的时间轴。它展示了比较教育从来不是真空中发展的中立学科，而是地缘政治秩序的晴雨表。例如在 19 世纪借用普鲁士模式以发明国民小学，在冷战时期通过[[International Education\|国际教育]]成就评价协会（International Association for the Evaluation of Educational Achievement，IEA）的国际测试为自由民主阵营展开教育效能的“军备竞赛”，以及当代全球化大叙事对学科议程与学界研究的限制，用以解构其表面中立但随地缘政治起舞的共谋本质。 |
+> | **[[Readings of the Global\|全球解读]] (Readings of the Global)** | 分析维度。指比较教育在特定历史分期中所选择阅读的全球政治与经济大叙事体系。它定性了学科理解世界的风格，不仅直接框定了考察的议程，也是分析的时间轴。它展示了比较教育始终是地缘政治秩序的晴雨表，嵌入特定历史时期的国际政治与经济格局之中。例如在 19 世纪借用普鲁士模式以发明国民小学，在冷战时期通过[[International Education\|国际教育]]成就评价协会（International Association for the Evaluation of Educational Achievement，IEA）的国际测试为自由民主阵营展开教育效能的“军备竞赛”，以及当代全球化大叙事对学科议程与学界研究的限制，用以解构其表面中立但随地缘政治起舞的共谋本质。 |
 > | **[[Deductive Rationality\|演绎理性]] (Deductive Rationality)** | 批判工具。指当代大学管理主义中自上而下的行政命令与绩效话语体系。Cowen 提出这一批判工具，用以横向解构当代大学管理主义的行政绩效枷锁（如强行要求博士论文附带影响声明、或盲目追求世界一流大学指标），揭示并批判大学系统如何用一套指令式理性垄断合法知识的定义，把学术性思考异化成功绩机器上的螺丝钉，进而无情摧毁了学术的原创性与[[Critical Theory\|批判理论]]空间。 |
-> | **[[Totally Pedagogised Society\|全盘教育化社会]]** | 前瞻框架。基于 Bernstein (2001) 的社会学思想，指教育关系弥散至传统学校围墙之外、嵌入社会每个角落的趋势。在本文中它作为前瞻框架，用以引导学者超越 19 世纪遗传至今的学校系统边界，去预见和洞察未来由 AI 教学与监控资本主义主导的、无处不在的社会控制网络，为 21 世纪后期的教育变迁提供前瞻性的解释力。 |
+> | **[[Totally Pedagogised Society\|全盘教育化社会]]** | 前瞻框架。基于 Bernstein (2001) 的社会学思想，指教育关系弥散至传统学校围墙之外、嵌入社会每个角落的趋势。这一概念作为前瞻框架，引导学者超越 19 世纪遗传至今的学校系统边界，去预见和洞察未来由 AI 教学与监控资本主义主导的、无处不在的社会控制网络，为 21 世纪后期的教育变迁提供前瞻性的解释力。 |
 > | **[[Heroic, Strange, and Barbaric\|英雄、陌生与野蛮]] (Heroic, Strange, and Barbaric)** | 震荡工具。包含三个极具情感和道德张力的批判形容词。Cowen 提出要直接将“英雄的”、“陌生的”与“野蛮的”这类带有强烈道德和审美色彩的形容词，直接运用于学校系统和教育政策的分析。这种词汇的使用能够产生情感与智识上的震荡（shock），强力撕开学科日常的精致伪装，逼迫学者直面教育背后的国家暴力、极端政治或伦理悲剧。例如，直接指明某些压制儿童天性的教育模式是“野蛮的”，或者在战争与动荡中坚持教学的[[Conatus\|努力]]是“英雄的”，以此打破学术界精致中立的专业相对主义滤镜。 |
 
 > [!warrant]- 理论如何支撑论证
@@ -154,9 +154,9 @@ citation_aliases:
 > [!sample-panel]- 样本与材料快照
 > | 样本层面 | 构成 |
 > |----------|------|
-> | **[[Document\|文献]]样本** | 1817年的朱利安文献至2023年的比较教育经典理论文本、专刊文章（包括 Will Brehm、Terri Seddon、[[Daniel Tröhler]] 等的论文）、以及[[Comparative Education Society in Europe\|欧洲比较教育学会]]（Comparative Education Society in Europe，CESE）2018 塞浦路斯会议的主题演讲。 |
+> | **[[Document\|文献]]样本** | 1817年的朱利安文献至2023年的比较教育经典理论著作、专刊文章（包括 Will Brehm、Terri Seddon、[[Daniel Tröhler]] 等学者的研究）、以及[[Comparative Education Society in Europe\|欧洲比较教育学会]]（Comparative Education Society in Europe，CESE）2018 塞浦路斯会议的主题演讲。 |
 > | **经验情境** | 英国、美国、日本、中国等国的比较教育学科地缘政治定位；大学效率管理政治（如丹麦、法国、海湾国家等）；非西方殖民与极端政治情境（如[[National Security Law\|香港国安法]]、阿富汗、伊朗与乌克兰战争）。 |
-> | **材料限制** | 本文为学科诊断与方向性纲领，不涉及大规模量化实证样本，重在理论建构的广度与启发性。 |
+> | **材料限制** | 属学科诊断与方向性纲领，不涉及大规模量化实证样本，重在理论建构的广度与启发性。 |
 
 ---
 
@@ -194,7 +194,7 @@ citation_aliases:
 > - **科学混乱 (Scientific confusion)** 科学一词定义极其不稳定，混淆了计量经济学模型（Harold Noah, 1973）、物理学式精确预测（Brian Holmes, 1984）、探寻事物原因与拥有海量硬数据四种含义。
 
 > [!warrant]- 推理桥梁
-> 作者通过揭示学科表面的繁荣与深层的概念停滞之间的不协调，推论出比较教育的知识结构是由未丢弃的历史行李组成的。如果一个学科只能靠两百年前的弱合法性生存，且在面对重大[[Geopolitics|地缘政治]]危机（全球疫情、乌克兰战争、太平洋竞争）时依然抱着旧假设，那么它必须进行彻底的重新思考。
+> 比较教育表面的制度繁荣与深层的概念停滞之间存在明显张力，其知识结构正是由未丢弃的历史包袱所构成。如果一个学科只能靠两百年前的弱合法性生存，且在面对重大[[Geopolitics|地缘政治]]危机（全球疫情、乌克兰战争、太平洋竞争）时依然抱着旧假设，那么它必须进行彻底的重新思考。
 
 ---
 
@@ -238,7 +238,7 @@ citation_aliases:
 > - **冷战后至今：全球化大叙事与绩效主义治理** 全球解读转向了全球化大叙事（Grand narrative of globalisation）及其粗糙的派生词汇，最终演变为[[Neoliberalism|新自由主义]]效率测量与 PISA 霸权。
 
 > [!warrant]- 推理桥梁
-> 作者通过梳理全球解读的发展史，指出比较教育从来都不是在真空中发展的中立学科。如果我们将后新冠（Post-Coronavirus Disease，Post-COVID）等词汇作为预测未来的魔术钥匙，就是低估了历史演进的深层地缘政治动力，比较教育必须在一个更开阔的历史和政治视野中寻找其未来的定位。
+> 全球解读的发展史表明，比较教育始终与特定地缘政治与经济格局相互交织。若将后新冠（Post-Coronavirus Disease，Post-COVID）等词汇当作预测未来的魔术钥匙，便会低估历史演进的深层地缘政治动力，学科必须在更开阔的历史和政治视野中确立未来定位。
 
 ---
 
@@ -251,7 +251,7 @@ citation_aliases:
 > - **[[Convergence Theory in Comparative Education\|趋同理论]]与同构（Convergence Theory）**
 >   认为教育系统正走向相似。经历了五个核心节点：Lauwerys (1957) 宣扬科学的民主可以克服政治偏见；国际教育局（International Bureau of Education，IBE）的 Pedro Rosselló 提出在全球范围内识别教育趋势（延续至 1980 年代）；1960 年代的技术趋同论（A. H. Halsey et al., 1965）认为工业生产系统相似决定了教育相似；Alex Inkeles 的现代性模式变量说；以及当前新制度主义同构说（isomorphisms）。其政治预设看似中性，将各种新同构的出现和成长视为“自然、正常和良性”的过程。然而，其语义策略依赖于“出现”（emerge）、“发生”（happen）、“成形”（take shape）等温和的动词，且行动主体模糊不清，从而掩盖了背后的权力关系、霸权强推与利益博弈。
 > - **作为实用工具的[[Policy Science in Comparative Education\|政策科学]]（Policy Science）**
->   主张比较教育的核心形式是作为政策科学，为决策提供建议。代表人物包括 Holmes (1984)、King (1979)，也见于 2010 年后的世界教育年鉴。其政治预设并非中性，而是公开寻求与自由民主国家中所谓的“民主权力”结盟。它假定决策者是理性的，且应当在“关键决策时刻”（critical points of decision）寻求比较教育学者的建议。这种结盟使学科极易丧失批判性反思的学术距离，降格为服务国家机器治理目标的行政管理工具。
+>   主张比较教育的核心形式是作为政策科学，为决策提供建议。代表人物包括 Holmes (1984)、King (1979)，也见于 2010 年后的世界教育年鉴。在政治立场上，该范式公开寻求与自由民主国家中所谓的“民主权力”结盟，带有鲜明的政治结盟特征。它假定决策者是理性的，且应当在“关键决策时刻”（critical points of decision）寻求比较教育学者的建议。这种结盟使学科极易丧失批判性反思的学术距离，降格为服务国家机器治理目标的行政管理工具。
 > - **结果导向与测量技术（Outcomes）**
 >   关注可测量的教育产出。经历了从 Lauwerys（1965）最初以理解（Verstehen）不同国家“[[Educated Identity\|受教育身份]]”理想模型的学术尝试，向通过 IEA and PISA 进行效率测量的转变。其政治预设已从[[Academicity|学术性]]的文化理解，彻底转向配合在世界范围内确立新自由主义经济定义的政治斗争。国际测试沦为追求“解决方案”的比较工具，将复杂的教育和文化语境抽空，仅剩下测量技术细节，作为效率运动的附属品与社会温度计，在实践中极大地强化并维护了单一、特定世界秩序的政治合理性。
 
@@ -271,7 +271,7 @@ citation_aliases:
 > 2. **世界一流大学命令 (World-Class University Injunction)** 狂热追求世界排名。这套量化管理系统重新定义了大学的本真目标，将教授变成功绩制机器上的螺丝钉，将大学降格为顺从经济的纯粹企业。
 
 > [!warrant]- 推理桥梁
-> 作者通过对比将当前的绩效管理主义比作毛泽东式的演绎理性（号召向工农兵学习），指出这种通过压制性语言直接判定什么是好的知识的行政强权，与极端政治一样，具有对学术思考和新理论萌芽的致命摧毁力。
+> 当前的绩效管理主义与毛泽东式的演绎理性（号召向工农兵学习）具有相似的结构：这种通过压制性语言直接判定合法知识的行政强权，与极端政治一样，对学术思考和新理论萌芽具有摧毁力。
 
 ---
 
@@ -324,7 +324,7 @@ citation_aliases:
 > [!citation-card] 学术[[Legitimation Crisis|合法化危机]]
 > 我们积累了过多惯例化的自我合法化方式；是时候摆脱关于我们过去的舒适陈词滥调，注意到未来至少在隐喻意义上已经是现在，而且是紧迫的。
 >
-> *We have accumulated too many routinised ways to legitimate our academic identity; it is time to [[Skills Toward Employment and Productivity|step]] away from comfortable clichés about our past; and to notice that the future is, at least metaphorically, now and urgent.*
+> *We have accumulated too many routinised ways to legitimate our academic identity; it is time to step away from comfortable clichés about our past; and to notice that the future is, at least metaphorically, now and urgent.*
 
 > [!citation-card] 并存冲突的理解形式
 > 在“学术界”中，我们在相当长的时间里，同时保留了比较教育中相互并存但深刻矛盾的理解形式。
