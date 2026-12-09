@@ -102,7 +102,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-16
-updated: 2026-12-07
+updated: 2026-12-09
 ---
 
 ---
@@ -264,3 +264,4 @@ updated: 2026-12-07
 > - [[Argument_Nielsen_2021_NordPsych|Nielsen and Klitmøller (2021a)]] — 结合[[Axel Honneth|霍耐特]][[Recognition Theory|主体间承认理论]]与舍恩技术理性说，微观解构[[John Hattie|哈蒂]]反馈[[Meta-analysis|元分析]]数据链，揭示[[Neo-Taylorism|新泰勒主义]]规训对[[Pedagogical Subject|教育主体]]性的消解（pp. 14–15）。
 > - [[Argument_Larsen_2019_EducSci|Larsen (2019)]] — 结合马克思拜物教批判与[[Sheila Slaughter|斯劳特]]戴克视差理论，解构可见学习[[Paradigm|范式]]中的[[Panopticism|全景敞视]]规训与商品化逻辑。
 > - [[Argument_Hammermeister_2002_Cambridge_Ch03|Hammermeister (2002)]] — 评述美学向度：[[Argument_Hammermeister_2002_Cambridge_Ch03|第 3 章]]析[[Friedrich Schiller|席勒]][[Aesthetic Semblance|审美外观]]的批判潜能；[[Argument_Hammermeister_2002_Cambridge_Ch10|第 10 章]]系统剖析阿多诺文化工业批判与否定美学。
+> - [[Argument_Seddon_2023_CE|Seddon (2023)]] — 借用德国批判理论（Sünker, 2007）界定[[Societalisation|社会化建构]]，分析超越正式政府机构的日常文化[[Soft Power|软权力]]治理（pp. 440, 444）。

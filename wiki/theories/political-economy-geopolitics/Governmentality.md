@@ -121,13 +121,13 @@ updated: 2026-11-19
 
 ---
 
-> [!theory-origin] 福柯对现代治理理性的谱系学考察
+> [!theory-origin] 提出者如何形成理论
 > - **提出者与原始文本** 米歇尔·福柯（Michel Foucault）于 1978–1979 年在法兰西学院的两次关键课程《安全、领土与人口》（*Security, Territory, Population*）与《生命政治的诞生》（*The Birth of Biopolitics*）中系统提出。
 > - **原初问题** 18 世纪以来，现代欧洲国家的统治重心如何从“保卫君主领土”向“优化人口生命质量、繁荣国民财富”转变；自由主义政治经济学如何将自身确立为限制国家直接干预但同时最大化治理效能的统治艺术。
 > - **理论资源与材料** 基督教牧领权力（Pastoral Power）的照料与引导传统、重农学派政治经济学理论、德意志国家警政学（Polizeiwissenschaft）历史[[Document|文献]]，以及现代人口统计学与公共卫生制度的形成史。
 > - **形成路径** 福柯通过解构主权、规训与安全配置的历史演进，创造出“治理术”（Gouvernementalité = Gouverner + Mentalité，即“治理之心理/理性”）一词，指出现代国家的力量深植于社会整体被“治理化”（Governmentalized）的广度与深度，超出统治机构自身的物理膨胀。
 
-> [!dev-timeline] 治理术理论的拓展与分支演变
+> [!dev-timeline] 理论版本与贡献
 > - **1978–1979 年 — 经典政治谱系学确立** 福柯系统阐明了规训身体、调节人口与自由主义治理理性的三重维度。
 > - **1990 年代 — 政治社会学与自由的力量** [[Nikolas Rose|尼古拉斯·罗斯]]（Nikolas Rose, 1999）与科林·戈登（Colin Gordon）等推进英美治理术研究，提出“通过社区治理”与[[Spatial Governmentality|空间化治理]]（领地化、空间凝视、空间质地建模），指出治理依赖[[Lefebvre's Spatial Triad|空间的生产]]与划分。[[Argument_Sobe_Fischer_2009_MobilityMigration|(Sobe & Fischer, 2009, p. 360)]]
 > - **2008 年 — 教育社会学史的治理化重读** [[Stephen Ball|斯蒂芬·鲍尔]]（Stephen J. Ball, 2008）论证教育社会学三大传统（[[Political Arithmetic|政治算术]]、[[New Sociology of Education|新教育社会学]]、[[School Effectiveness|学校效能]]）本身即是把家庭、知识与学校转化为可干预治理对象的权力技术。[[Argument_Ball_2008_SR|(Ball, 2008, pp. 651, 654–665)]]
@@ -135,37 +135,37 @@ updated: 2026-11-19
 > - **2009 年 — [[OECD|经合组织]]跨国测评与[[Governing by Numbers|数字治理]]（Governing by Numbers）转向** 索蒂里亚·格雷克（[[Argument_Grek_2009_JEdPolicy|Grek, 2009, pp. 26–27, 32–35]]）基于 [[PISA]] 与[[European Education Space|欧洲教育空间]]实证推进治理术研究：一方面揭示大规模测评跳过具体课程大纲，将[[Lifelong Learning|终身学习]]前置为基础教育评估指标，通过数据反馈将应对经济不确定性的责任下沉为受[[Pedagogical Subject|教育主体]]的自我调节（[[Self-control|self-regulation]]）；另一方面论证经合组织与[[EU|欧盟]]在缺乏法定立法强制权下，依托跨国指标与排名比拼建立跨机构共生的软法数据治理机制，拓展了超国家尺度上的远距治理理论。
 > - **2009 年 — 欧盟[[Open Method of Coordination|开放协调法]]与跨国新自由主义治理术** 乔治·帕西亚斯与乔治·鲁萨基斯（[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|Pasias & Roussakis, 2009, pp. 480–481, 485, 493]]）运用福柯治理术理论分析欧洲教育空间，揭示[[European Commission|欧盟委员会]]如何在缺乏法定立法强制权的宪制约束下，依托“质量”、“[[Competitiveness|竞争力]]”、“[[Employability|就业能力]]”与“终身学习”等[[Regimes of Truth|真理政制]]（Regimes of Truth），结合开放协调法（OMC）的软法监测、基准比较与[[Peer Pressure|同行压力]]，实现对成员国教育政策与主体行动的远距引导（Conduct of Conduct）。
 > - **2022 年 — 算法时代与全球知识地缘治理** 汤普森等（[[Argument_Thompson_2022_Promising_Student|Thompson et al., 2022]]）将治理术延伸至大学在线自测系统（[[Online Self-Assessment|OSA]]）与[[Digital Self|数字自我]]塑造；泽林卡（[[Argument_Zelinka_2022_SCD_subjectivity|Zelinka, 2022]]）将其扩展为全球尺度的“[[21st Century Skills and Competencies Discourse|21世纪技能]]”[[Governing at a Distance|远距治理]]。[[Argument_Thompson_2022_Promising_Student|(Thompson et al., 2022, pp. 220–226)]]; [[Argument_Zelinka_2022_SCD_subjectivity|(Zelinka, 2022, pp. 251–265)]]
+> - **2023 年 — 人类世教育空间中的文化治理术与[[Societalisation|社会化建构]]** 塞登（[[Argument_Seddon_2023_CE|Seddon, 2023]]）将[[Societalisation|社会化建构]]界定为“拥抱式治理：先诱惑、再束缚”的文化治理术，揭示跨国比较教育叙事如何塑造人心并决定治理术的展开方式与受益者（p. 444）。
 
 ---
 
-## 关键概念与理论构件
-
-```mermaid
-graph TD
-    GOV["治理术 (Governmentality)<br>上位理论：以人口为对象、安全配置为技术、引导行为为理性"]
-    
-    GOV --> M1["微观运作：自我技术<br>(Technologies of the Self)"]
-    GOV --> M2["制度中介：主体化与分类图式<br>(Subjectivation & Rationality)"]
-    GOV --> M3["宏观延伸：远距治理与空间实践<br>(Governing at a Distance & Spatiality)"]
-
-    M1 --> O1["反思性自我评估<br>个体自愿内化体制指标，成为自我企业家"]
-    M2 --> O2["正常/偏常、卓越/匮乏分类<br>赋予或剥夺主体社会参与资格"]
-    M3 --> O3["空间化治理术 (Spatial Governmentality)<br>领地化划界、统计凝视、学校封闭容器与筛选关卡"]
-
-    O3 -.->|下位特化理论| SG["Spatial Governmentality<br>(Rose, 1999; Sobe & Fischer, 2009)"]
-```
-
-> [!entry-map] 条目关联
+> [!theory-constructs] 关键概念与理论构件
 >
 > | 构件 | 类型 | 在理论中的功能 |
 > |:-----|:-----|:--------------|
-> | 行为的引导（Conduct of Conduct） | 核心定义 | 权力的核心机制：非强制性干预，通过塑造主体的理解与期望，促使其“自由”做出符合政策目标的选择。 |
-> | 自由作为治理机制（Freedom as Technique） | 运作条件 | 颠覆自由与支配的对立：自由作为治理理性得以贯彻和转嫁风险的高效技术工具，构成了权力的运作机制本身。 |
-> | 自我技术（Technologies of the Self） | 行动载体 | 个体对自己施加的操作（如日记、自评、生涯规划），主动将自身改造为符合特定德性与效能标准的主体。 |
-> | 主体化（Subjectivation） | 治理效果 | 权力通过制度分类（如“[[Promising Student\|有前景的学生]]”、“后进生”、“流动漂泊者”），呼唤并定型个体的身份认同。 |
-> | [[Governing at a Distance\|远距治理]]（Governing at a Distance） | 空间技术 | 权力无需亲临现场，通过标准化指标、绩效排行、专项资助机制与网络规范，跨越地理界限协调分散行动。 |
-> | 空间化治理术（[[Spatial Governmentality]]） | 下位分支 | **空间治理术**是治理术理论在空间维度上的专属特化：聚焦领地化划界、空间凝视、平滑/纵深质地与学校容器职能。 |
-> | [[Governing by Numbers\|数字治理]]（Governing by Numbers） | 衍生形态 | 依托量化数据、排名对比与指标体系构建等价空间，以看似客观中立的统计[[Discourse\|话语]]驱动跨国与跨层级政策协同。 |
+> | 行为的引导（Conduct of Conduct） | 概念 | 权力的核心机制：非强制性干预，通过塑造主体的理解与期望，促使其“自由”做出符合政策目标的选择。 |
+> | 自由作为治理机制（Freedom as Technique） | 机制 | 颠覆自由与支配的对立：自由作为治理理性得以贯彻和转嫁风险的高效技术工具，构成了权力的运作机制本身。 |
+> | 自我技术（Technologies of the Self） | 机制 | 个体对自己施加的操作（如日记、自评、生涯规划），主动将自身改造为符合特定德性与效能标准的主体。 |
+> | 主体化（Subjectivation） | 机制 | 权力通过制度分类（如“[[Promising Student\|有前景的学生]]”、“后进生”、“流动漂泊者”），呼唤并定型个体的身份认同。 |
+> | [[Governing at a Distance\|远距治理]]（Governing at a Distance） | 机制 | 权力无需亲临现场，通过标准化指标、绩效排行、专项资助机制与网络规范，跨越地理界限协调分散行动。 |
+> | 空间化治理术（[[Spatial Governmentality]]） | 分类 / 框架 | 治理术理论在空间维度上的专属特化，聚焦领地化划界、空间凝视、平滑/纵深质地与学校容器职能。 |
+> | [[Governing by Numbers\|数字治理]]（Governing by Numbers） | 机制 | 依托量化数据、排名对比与指标体系构建等价空间，以看似客观中立的统计[[Discourse\|话语]]驱动跨国与跨层级政策协同。 |
+
+> [!mechanism-map]- 机制图：治理术的微观、制度与宏观作用链条
+> ```mermaid
+> graph TD
+>     GOV["治理术 (Governmentality)<br>上位理论：以人口为对象、安全配置为技术、引导行为为理性"]
+>     
+>     GOV --> M1["微观运作：自我技术<br>(Technologies of the Self)"]
+>     GOV --> M2["制度中介：主体化与分类图式<br>(Subjectivation & Rationality)"]
+>     GOV --> M3["宏观延伸：远距治理与空间实践<br>(Governing at a Distance & Spatiality)"]
+> 
+>     M1 --> O1["反思性自我评估<br>个体自愿内化体制指标，成为自我企业家"]
+>     M2 --> O2["正常/偏常、卓越/匮乏分类<br>赋予或剥夺主体社会参与资格"]
+>     M3 --> O3["空间化治理术 (Spatial Governmentality)<br>领地化划界、统计凝视、学校封闭容器与筛选关卡"]
+> 
+>     O3 -.->|下位特化理论| SG["Spatial Governmentality<br>(Rose, 1999; Sobe & Fischer, 2009)"]
+> ```
 
 ---
 
@@ -250,4 +250,5 @@ graph TD
 > - [[Argument_Sobe_Fischer_2009_MobilityMigration|Sobe and Fischer (2009)]] — 运用[[Spatial Governmentality|空间治理术]]考察[[Student Mobility|学生流动]]政策中的两极道德话语及全球[[Migrant Education|流动儿童教育]]的空间排斥机制。
 > - [[Argument_Grek_2009_JEdPolicy|Grek (2009)]] — 结合治理术与政策社会学视角，实证剖析经合组织与欧盟如何通过“数字治理”（governing by numbers）构建[[European Education Space|欧洲教育空间]]，并揭示大规模测评将终身学习前置为受教育者自我规制技术的微观机制。
 > - [[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|Pasias and Roussakis (2009)]] — 结合福柯治理术与真理政制理论，解剖[[European Commission|欧盟委员会]]如何依托[[Open Method of Coordination|开放协调法]]、基准比对与软法协调，在缺乏法定强制权下构建跨国新自由主义教育治理术。（pp. 480–481, 485, 493）
+> - [[Argument_Seddon_2023_CE|Seddon (2023)]] — 将[[Societalisation|社会化建构]]界定为先诱惑、再束缚的文化治理术，剖析跨国政策与数据叙事如何塑造人心并重塑教育空间秩序（p. 444）。
 

@@ -91,7 +91,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-06-14
-updated: 2026-11-20
+updated: 2026-12-09
 ---
 
 ---
@@ -221,6 +221,7 @@ updated: 2026-11-20
 > - **2000s — 实证单一垄断瓦解与[[Pluralism|健康多元主义]]的确立** 拉斯特等学者（[[Argument_Rust_2009_Reflections|Rust et al., 2009]]）依托[[Document|文献]]计量实证揭示战后单一[[Positivism|实证主义]]垄断解体，学科演化出涵盖 26 种理论传统的健康多元主义格局。
 > - **2007 — 课程评估层面的隐性规训揭示** 赞普伦（[[Argument_Zemplen_2007_SciEduc|Zemplén, 2007]]）揭示科学主义已从粗放的量化指标下沉至[[Critical Thinking|批判性思维]]与认识论课程的细部评估规程中。
 > - **2023 — 企业研发模式与草包族循证清算** 约翰逊与詹岑（[[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023]]）追溯二战后企业 R&D 管理主义对教育的侵蚀，结合费曼草包族科学与菲利普斯物理实验局限，对《[[Visible Learning|可见的学习]]》等循证商业产品的科学主义伪装展开全面批判。
+> - **2023 — 人类世危机与科学独占地位的松动** 塞登（[[Argument_Seddon_2023_CE|Seddon, 2023]]）在人类世教育空间讨论中指出，自然气候紧急状况正打破科学在“我们如何认识”上的独占地位，促使[[Epistemology|认识论]]向气候学、地球物理科学与文化知识协同演进（p. 452）。
 
 ---
 
@@ -279,6 +280,7 @@ updated: 2026-11-20
 > - [[Argument_Rust_2009_Reflections|Rust et al. (2009)]] — 梳理比较教育学自 1960 年代追求科学化的历程，分析自然情境与[[Dissimilar Units|非同质单位]]带来的[[Epistemology|认识论]]约束，实证展示单一科学主义向[[Pluralism|健康多元主义]]转型的知识轨迹。
 > - [[Argument_Schulte_2009_EncuentrosEducacion|Schulte (2009)]] — 阐明科学主义批判的高度情境依赖性，揭示科学在不同地缘文明与历史时期的权力[[Heterogeneity|异质性]]。
 > - [[Argument_Hammermeister_2002_Cambridge_Ch08|Hammermeister (2002, Ch. 8)]] — 析[[Ernst Cassirer|卡西尔]]以艺术集中强化制衡科学主义穷尽、支配实在的僭妄（pp. 154–155）。
+> - [[Argument_Seddon_2023_CE|Seddon (2023)]] — 论证人类世气候紧急状况削弱了科学对知识生产的独占地位，并推动跨学科认知协同（pp. 437–438, 452）。
 
 ---
 
