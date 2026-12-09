@@ -10,7 +10,7 @@ subtype: program
 region: "global"
 fact_region: "global"
 fact_kind: "program"
-fact_related_count: 14
+fact_related_count: 15
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -23,6 +23,7 @@ tags:
   - source/yearbook
 related_concepts:
   - "[[Educational Space]]"
+  - "[[International Education]]"
   - "[[Knowledge-Based Economy]]"
   - "[[Policy Borrowing]]"
   - "[[Travelling Policy]]"
@@ -64,7 +65,7 @@ updated: 2026-12-09
 > [!dev-timeline] 出版演进历程
 > - **1947 年 — 伦敦创刊与帝国遗产语境** 伴随伦敦教育学院（1927 年设殖民地部）成为英国比较教育中心，Lauwerys 与 Hans 联合主编《教育年鉴》，聚焦国家、非国家行动者与政治文化接口。[[Argument_Seddon_2023_CE|(Seddon, 2023, p. 446)]]
 > - **1965–1974 年 — 更名“世界”与美英合作** 1965 年在标题中加入“World”形成 WYB，并与美国比较教育学界合作，回应冷战与 1957 年苏联卫星发射后的安全与教育竞争，直至 1974 年暂时停刊。[[Argument_Seddon_2023_CE|(Seddon, 2023, p. 446)]]
-> - **1979 年 — 复刊与国际研究网络扩张** 在英国主编主持下复刊（Megarry, 1979），与[[Comparative Education Society in Europe|欧洲比较教育学会]]（CESE）、[[Comparative and International Education Society|CIES]] 及[[World Council of Comparative Education Societies|世界比较教育学会联合会]]（WCCES）的国际化进程并行。[[Argument_Seddon_2023_CE|(Seddon, 2023, p. 446)]]
+> - **1979 年 — 复刊与国际研究网络扩张** 在英国主编主持下复刊（Megarry, 1979），与[[Comparative Education Society in Europe|欧洲比较教育学会]]（[[Comparative and International Education Society|Comparative Education Society]] in Europe, CESE）、[[Comparative and International Education Society|比较与国际教育学会]]（Comparative and [[International Education]] Society, CIES）及[[World Council of Comparative Education Societies|世界比较教育学会联合会]]（World Council of Comparative Education Societies, WCCES）的国际化进程并行。[[Argument_Seddon_2023_CE|(Seddon, 2023, p. 446)]]
 > - **2006–2018 年 — 欧洲化与全球化政策追踪系列** Ozga 与 Seddon 等将年鉴聚焦于“欧洲化对全球化教育政策的影响”，先后出版《引导[[Knowledge-Based Economy|知识经济]]》（2006）、《[[Policy Borrowing|政策借用]]与借鉴》（2012）、《教育者、专业主义与政治》（2013）与《教育的不均衡时空》（2018），并持续延伸至大数据时代方法论（2019）与民族主义（2022）等卷次。[[Argument_Seddon_2023_CE|(Seddon, 2023, pp. 437–438, 441, 444, 447, 449)]]
 
 ---
