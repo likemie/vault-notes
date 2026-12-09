@@ -1,6 +1,10 @@
 {
   "recentFiles": [
     {
+      "basename": "04 谢林",
+      "path": "output/美学翻译/Hammermeister_2002_Cambridge_英汉对照/04 谢林.md"
+    },
+    {
       "basename": "Confirmatory Factor Analysis",
       "path": "wiki/methods/quantitative/Confirmatory Factor Analysis.md"
     },
@@ -195,10 +199,6 @@
     {
       "basename": "Argument_Cowen_2019_ERE",
       "path": "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md"
-    },
-    {
-      "basename": "Argument_Wiliam_2019_ERE",
-      "path": "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md"
     }
   ],
   "omittedPaths": [],

@@ -181,6 +181,28 @@ updated: 2026-12-09
 
 ---
 
+> [!entry-map] 条目关联
+>
+> | 条目 | 类型 | 关系 |
+> |:-----|:-----|:-----|
+> | [[Data Infrastructure]] | 概念 | 充当拓扑空间化运作的社会-技术媒介，折叠并连接分散课堂与中央计算中心（[[Argument_Hartong_2018_GSE\|Hartong, 2018]]） |
+> | [[Center of Calculation]] | 概念 | 通过聚合标准化的可移动数据表征实现跨尺度远距离治理的核心计算枢纽（[[Argument_Hartong_2018_GSE\|Hartong, 2018]]） |
+> | [[Commensuration]] | 概念 | 将异质教学实践编码为可比较、可组合的数学分值与素养层级，支撑拓扑折叠（[[Argument_Hartong_2018_GSE\|Hartong, 2018]]） |
+> | [[Rescaling]] | 概念 | 拓扑连通穿透既定联邦或国家层级边界后引发的治理尺度重构效应（[[Argument_Hartong_2018_GSE\|Hartong, 2018]]） |
+> | [[Policy Mobility]] | 概念 | 依托拓扑关系网络而非地理邻近追踪教育政策跨界流变与空间再造（[[Argument_Beech_2025_CE\|Beech et al., 2025]]） |
+> | [[Relational Space]] | 概念 | 确立空间由社会与技术网络动态生成的关系性本体前提，构成拓扑空间化的理论起点 |
+> | [[European Education Space]] | 概念 | 借助跨国数据与指标网络建构的超国家拓扑教育治理空间实例 |
+> | [[Social Topology]] | 理论 | 拓扑空间化所属的宏观理论进路，兼顾数学流形形变与关系性远近分析（[[Argument_Beech_2025_CE\|Beech et al., 2025]]） |
+> | [[Actor-Network Theory]] | 理论 | 为拓扑空间化提供“可移动、稳定且可组合的铭写”与异质网络维系逻辑（[[Argument_Hartong_2018_GSE\|Hartong, 2018]]） |
+> | [[Governing at a Distance]] | 理论 | 解释计算中心如何依托拓扑数据管道在无直接科层命令权下规训基层学校 |
+> | [[PISA]] | 事实 | 触发德国教育标准改革与跨州拓扑数据基础设施建构的关键跨国测评项目（[[Argument_Hartong_2018_GSE\|Hartong, 2018]]） |
+> | [[PISA for Schools]] | 事实 | 允许学校绕过中央政府直接进入全球参照序列的拓扑治理典型项目（[[Argument_Beech_2025_CE\|Beech et al., 2025]]） |
+> | [[Sigrid Hartong]] | 人物 | 将拓扑空间化与装配理论结合剖析德国联邦教育数据基础设施的代表学者（[[Argument_Hartong_2018_GSE\|Hartong, 2018]]） |
+> | [[Bruno Latour]] | 人物 | 提出计算中心与铭写概念，为拓扑远距离控制提供理论基础 |
+> | [[John Allen]] | 人物 | 提出以密集度、触达与折叠界定拓扑权力的人文地理学家 |
+
+---
+
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Hartong_2018_GSE\|Hartong (2018)]] — 结合拓扑空间化与[[Assemblage\|政策装配]]理论，深入考察德国 [[PISA]] 震荡后[[Institute for Educational Quality Improvement\|IQB]] 作为[[Center of Calculation\|计算中心]]与跨州[[Data Infrastructure\|数据基础设施]]如何重塑联邦教育治理格局。
 > - [[Argument_Beech_2025_CE|Beech et al. (2025)]] — 以[[Social Topology|社会拓扑学]]整合分析教育平台化、[[PISA for Schools|学校版 PISA]]、美国 EDFacts 数据基础设施及疫情期间不平等结构的形变与存续。

@@ -83,7 +83,7 @@ related_arguments:
 confidence: high
 status: stable
 created: 2026-06-07
-updated: 2026-11-19
+updated: 2026-12-09
 ---
 
 ---
@@ -217,6 +217,7 @@ updated: 2026-11-19
 
 > [!critique] 外部批评
 > - **经验[[Rich and Thick Description\|深描]]成本高昂而理论结论易趋同** 追踪复杂的异质行动者网络需要调取海量商业注册档案、政策修改案和深入田野，而在耗费巨大精力之后，往往仅得出“一切都是社会-物质拼装建构”的泛化常识，存在分析性价比不足的风险（[[Argument_Beech_2015_GSE\|Beech & Artopoulos, 2015]]）。
+> - **人造技术物偏倚与自然世界缺席** [[Argument_Beech_2025_CE|Beech et al. (2025, pp. 188–189)]] 指出，比较教育中借助“政策即装配”（Gorur, 2011; Lewis et al., 2020）分析政策生产与流动的研究虽承认物质能动性，但考察的非人类实体总体仍局限于人造技术物，多将客体视作人类权力的传导管道与社会互动中继器，对自然世界与多物种生态的独立能动性关注薄弱。
 
 > [!warning] 适用局限
 > 装配概念适用于解析具有高度物质技术介入、跨越公私边界与包含多元文本法规的复杂治理生态；当研究对象属于纯粹心理认知加工或高度集权的高压行政单向命令时，该概念的解释优势将显著下降。
@@ -232,7 +233,7 @@ updated: 2026-11-19
 > |---|---|---|---|---|---|
 > | [[Argument_Hartong_2018_GSE\|Hartong (2018)]] | [[Standing Conference of the Ministers of Education and Cultural Affairs\|KMK]] 监测战略、[[Institute for Educational Quality Improvement\|IQB]] 与 [[Vergleichsarbeiten\|VERA]], 德国 | 联邦与州教育部官员、心理测量学者、16 州公立学校、在线试题平台、FDZ 数据库 | KMK 总体战略决议、[[Item Response Theory\|IRT]] 标定题库、去排名保密法条、数字任务平台 | 尊重各州文化主权与坚持去排名的中立质量诊断与科学服务 | 通过标准试卷与题库平台在各州之间搭建拓扑数据管道，实现[[Governing at a Distance\|远处治理]]与跨尺度政策重组（pp. 140–145） |
 > | [[Argument_Rowe_2022_IJER\|Rowe (2022)]] | [[Australian Education Research Organisation\|AERO]], 澳大利亚 | 联邦与州教育部、[[Social Ventures Australia\|SVA]]、麦肯锡前顾问、ASIC 监管档案、PGPA 规程修改案 | 依据《公司法》注册的担保有限公司章程、标准化因果量规、5000 万澳元预算法案条款 | 超党派中立的“国家[[Educational Brokerage Agency\|证据经纪人]]”；声称以严谨科学将政治移出课堂 | 掩蔽[[Venture Philanthropy\|风险慈善]]十年游说，前 18 个月免于公开审计报表，立法特许向私营咨询机构分包（pp. 3, 5, 11） |
-> | [[Argument_Rowe_2023_ECNUROE\|Rowe (2023)]] | [[Social Ventures Australia\|SVA]] 中介网络与国家装配, 澳大利亚 | SVA、[[Australian Schools Plus\|Schools Plus]]、[[Evidence for Learning\|E4L]]、联邦国库部、财政部闭门竞标专家 | 《税法修正案（2013年第2号措施）》、[[Deductible Gift Recipient\|DGR1]] 税务特许代码、1500 万澳元限制性采购合同、两套独立申报表 | 促进教育公平、赋能弱势学校与动员社会捐赠的“公益孵化”与“伙伴关系” | 权力作为隐蔽的装配效应：国家通过立法破例与闭门采购向特定慈善机构定向输送资本与特许权，构建政商兼任的排他性利益联盟（pp. 162–165） |
+> | [[Argument_Rowe_2023_ECNUROE\|Rowe (2023)]] | [[Social Ventures Australia\|SVA]] 中介网络与国家装配, 澳大利亚 | SVA、[[Australian Schools Plus\|Schools Plus]]、[[Evidence for Learning\|E4L]]、联邦国库部、财政部闭门竞标专家 | 《税法修正案（2013年第2号措施）》、[[Deductible Gift Recipient\|DGR1]] 税务特许代码、1500 万澳元限制性采购合同、两套独立申报表 | 促进教育公平、支持弱势学校与动员社会捐赠的“公益孵化”与“伙伴关系” | 权力作为隐蔽的装配效应：国家通过立法破例与闭门采购向特定慈善机构定向输送资本与特许权，构建政商兼任的排他性利益联盟（pp. 162–165） |
 > | [[Argument_Segerholm_Lindgren_Novak_2022_SJER\|Segerholm et al. (2022)]] | [[Swedish Schools Inspectorate\|瑞典学校督察局]]常规督导与质量审计, 瑞典 | 督导官员、学术科研人员、传播秘书处审查员、成功学校研究综述、法律条文、十项督导常模、审计报告草案 | 编码入规的十项督导标准、专家咨询委员会花名册、公开审计报告、行政质询笔录 | 宣称决策严格立足科学依据、客观研究成果与当前知识状态 | 权力通过文本规程的选择与清洗生成：常规督导借成功学校研究固化行政常模，质量审计通过定稿删改剔除国家课程缺陷并将责任归咎教师，使研究证据服从于国家行政简化与问责合法化（pp. 644, 648–654） |
 > | [[Argument_Beech_2015_GSE\|Beech and Artopoulos (2015)]] | [[Conectar Igualdad\|PCI]] 数字化项目, 阿根廷 | 公立学校教师、学生、教育部官员、Netbook 电脑、操作系统、教室电源布线 | 预装 Windows 与 Linux 双系统、中国定制[[Classroom Management\|课堂管理]]软件、英特尔芯片架构 | 消除数字鸿沟与保障教育公平的免费国家公益福利项目 | 绕过《国家教育法》反商业化规定，将跨国技术资本的标准协议直接植入课堂日常行为（pp. 8–11） |
 > | Fenwick and Edwards (2010) | 基础教育课堂传统教学, 英国/北美 | 执教学科教师、学生、教科书、课程标准大纲、考核试卷、课桌布局 | 印刷纸质教科书、出版商分销合同、官方审定版权批号 | 传授客观中立学科知识与培养核心学业素养的自然教学活动 | 出版商商业资本、学科专家意识形态与行政问责指标对一线教师专业裁量权的隐形剥离（引自 Beech, 2015） |
@@ -244,6 +245,7 @@ updated: 2026-11-19
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
 > | [[Actor-Network Theory]] | 理论 | 方法论哲学母体，提供对称性与异质行动者网络基础。 |
+> | [[Beyond-Human Spatialities]] | 理论 | 批判性拓展政策装配视角，将非人类考量由人造技术物推进至自然界与生态共生成（[[Argument_Beech_2025_CE\|Beech et al., 2025]]）。 |
 > | [[Ontology]] | 概念 | 关系性本体论构型，解构静态实体与封闭系统假设。 |
 > | [[Relational Space]] | 概念 | 空间理论基础，阐述拓扑关系网络对欧几里得地理空间的超越。 |
 > | [[Policy Network]] | 概念 | 政策研究延伸，分析公私资本与专家网络在制度中的隐蔽装配。 |
@@ -258,3 +260,4 @@ updated: 2026-11-19
 > - [[Argument_Segerholm_Lindgren_Novak_2022_SJER\|Segerholm et al. (2022)]] — 将教育治理视作空间、行动者、政策与权力的异质组装，以瑞典学校督察局为工具性个案，阐明文本化规程、具身经验与践行斡旋如何共同支撑起证据本位治理大厦。
 > - [[Argument_Beech_2015_GSE\|Beech and Artopoulos (2015)]] — 运用装配与 [[Actor-Network Theory\|ANT]] 分析阿根廷 [[Conectar Igualdad\|PCI]] 数字教育项目，证明跨国技术资本权力如何绕过国家宏观法律直接部署在课堂微观装配中。
 > - [[Argument_Volmari_2025_CE|Volmari et al. (2025)]] — 比较北欧三国基础教育改革，将比较教育中的大写背景（Context）理论化为政策行动者、知识证据网络与跨国流动话语相互装配与纠缠生成的动态构型（pp. 531, 542–544）。
+> - [[Argument_Beech_2025_CE|Beech et al. (2025)]] — 肯定政策即装配视角在追踪社会-技术政策生产与流动中的贡献，同时批评其过度偏重人造技术中继器而忽视自然物质界独立能动性的局限（pp. 188–189）。

@@ -255,6 +255,30 @@ updated: 2026-12-09
 
 ---
 
+> [!entry-map] 条目关联
+>
+> | 条目 | 类型 | 关系 |
+> |:-----|:-----|:-----|
+> | [[Assemblage]] | 概念 | 批判性数据研究将数据基础设施界定为技术、政治与经济动态结网的数据汇聚体（[[Argument_Hartong_Forschler_2019_BDS\|Hartong & Förschler, 2019]]） |
+> | [[Topological Spatialisation]] | 概念 | 数据基础设施通过标准化表征折叠时空距离，穿透联邦与地方行政边界（[[Argument_Hartong_2018_GSE\|Hartong, 2018]]） |
+> | [[Center of Calculation]] | 概念 | 汇总、清洗与交叉建模教育数据以实施跨尺度治理的中枢机构节点（[[Argument_Hartong_2018_GSE\|Hartong, 2018]]） |
+> | [[Commensuration]] | 概念 | 将异质教学实践折算为可比较、可加权统计指标的底层算法机制（[[Argument_Hartong_Forschler_2019_BDS\|Hartong & Förschler, 2019]]） |
+> | [[Governing by Numbers]] | 概念 | 依托数据基础设施所生产的绩效指标与比较表象实施现代教育治理 |
+> | [[Synthetic Governance]] | 概念 | 结合数据与认知基础设施及人工智能共同形塑人机混合自动化决策（[[Argument_Beech_2025_CE\|Beech et al., 2025]]） |
+> | [[Publication Bias]] | 概念 | 商业期刊版面与显著性筛选引发的知识失真，可通过中央开放证据数据基础设施予以阻断（[[Argument_Wecker_2016_ZfE\|Wecker et al., 2016]]） |
+> | [[Social Topology]] | 理论 | 阐释数据基础设施如何以拓扑关系重塑教育主体与跨国治理尺度（[[Argument_Beech_2025_CE\|Beech et al., 2025]]） |
+> | [[Beyond-Human Spatialities]] | 理论 | 将数据基础设施视作参与空间关系与权力效应生产的非人类社会-技术装配（[[Argument_Beech_2025_CE\|Beech et al., 2025]]） |
+> | [[Governing at a Distance]] | 理论 | 解释数据基础设施如何使行政或科学中枢在缺乏直接人事权下远程规训学校（[[Argument_Hartong_2018_GSE\|Hartong, 2018]]） |
+> | [[Meta-analysis]] | 方法 | 依赖中央标准化证据数据基础设施全量归档原始参数以实现动态一级证据合成（[[Argument_Wecker_2016_ZfE\|Wecker et al., 2016]]） |
+> | [[OECD]] | 事实 | 与欧盟委员会形成数据基础设施共生关系，提供跨国教育比较核心指标（[[Argument_Grek_2009_JEdPolicy\|Grek, 2009]]） |
+> | [[EU]] | 事实 | 通过资助调查与建设高校微观注册库在缺乏硬法下协调欧洲教育空间（[[Argument_Grek_2024_EERJ\|Grek & Russell, 2024]]） |
+> | [[SciSciNet]] | 事实 | 覆盖 1.34 亿篇文献的开放科学数据基础设施，打通资助、发表与转化全链条（[[Argument_Lin_2023_SciData\|Lin et al., 2023]]） |
+> | [[Rob Kitchin]] | 人物 | 提出数据汇聚体分析框架，阐明数据基础设施的知识-权力本质 |
+> | [[Sotiria Grek]] | 人物 | 揭示欧盟与经合组织数据共生及欧洲高校微观注册库互联的治理学者 |
+> | [[Christof Wecker]] | 人物 | 倡议建设独立于商业出版的循证教育中央标准化证据数据基础设施（[[Argument_Wecker_2016_ZfE\|Wecker et al., 2016]]） |
+
+---
+
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Beech_2025_CE|Beech et al. (2025)]] — 从[[Social Topology|社会拓扑学]]与[[Beyond-Human Spatialities|超越人类的空间性]]出发，剖析数据基础设施、认知基础设施与[[Synthetic Governance|合成治理]]如何联结科技企业并主动建构教育主体。
 > - [[Argument_Lin_2023_SciData|Lin et al. (2023)]] — 开源构建覆盖 1.34 亿篇文献的 [[SciSciNet]] 数据基础设施，打通联邦资助、学术发表与专利/[[Clinical Trial|临床试验]]全链条链接并预计算颠覆性等核心指标，为科学学提供兼具高复现性与低准入门槛的公共实证基石。

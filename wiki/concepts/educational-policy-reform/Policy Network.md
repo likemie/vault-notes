@@ -128,7 +128,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-06-17
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 ---
@@ -311,7 +311,7 @@ updated: 2026-12-08
 ---
 
 > [!dev-timeline] 概念演变
-> - **1960s–1970s [[Pluralism|多元主义]]与执行网络奠基** 罗伯特·达尔（Robert Dahl, 1961）从多元主义视角将政府视作多元冲突利益行动者的谈判网络；普雷斯曼与瓦尔达夫斯基（Pressman & Wildavsky, 1975）及汉夫与夏普夫（Hanf & Scharpf, 1979）开创政策执行中的组织间[[Network Analysis|网络分析]]。
+> - **1960s–1970s [[Pluralism|多元主义]]与执行网络形成** 罗伯特·达尔（Robert Dahl, 1961）从多元主义视角将政府视作多元冲突利益行动者的谈判网络；普雷斯曼与瓦尔达夫斯基（Pressman & Wildavsky, 1975）及汉夫与夏普夫（Hanf & Scharpf, 1979）开创政策执行中的组织间[[Network Analysis|网络分析]]。
 > - **1980s–1990s 欧陆公共行政与[[Network Governance|网络治理]]理论成型** 莱姆布鲁赫与施密特（Lehmbruch & Schmitter, 1982）奠定[[Neocorporatism|新法团主义]]网络协调；[[Walter J. M. Kickert|瓦尔特·基克特]]（Kickert, 1991, 1995）与罗兹（Rhodes, 1996）系统论证政策网络的去中心化、多理性与相互依赖特征，确立“网络中无绝对顶层”与[[Steering at a Distance|间接调控]]治理[[Paradigm|范式]]。
 > - **2012 跨国政策网络转向** [[Stephen Ball\|斯蒂芬·鲍尔]]（[[Stephen Ball]]）提出全球政策网络与异质治理概念，指涉跨国中介公司、[[Venture Philanthropy\|风险慈善]]基金会以及[[Neoliberalism|新自由主义]]智库对主权国家公共政策的网状操纵。
 > - **2018 证据生态网络的合流** 以英国[[Education Endowment Foundation\|教育捐赠基金会]]（Education Endowment Foundation, EEF）实施全球[[Evidence Ecosystem\|证据生态系统]]计划为代表，政策网络披上“中立科学”外衣，在多国平移复制镜像证据组织（如[[Australian Education Research Organisation\|澳大利亚教育研究组织]]，Australian Education Research Organisation, AERO）。
@@ -322,6 +322,7 @@ updated: 2026-12-08
 > - **2023 异层治理实践与国家再分配重构** 埃玛·罗威（[[Argument_Rowe_2023_ECNUROE\|Rowe, 2023]]）进一步聚焦异层治理实践（heterarchical state in practice），阐明政策网络不仅重塑治理网络，更通过法定避税特许与财政补贴（如 SVA、[[Australian Schools Plus\|澳大利亚学校加计划]]）重构国家再分配职能，造成公共资源向免税中介逆流。
 > - **2024 批判[[Network Analysis\|网络分析]]实证落地** [[Argument_Skourdoumbis_2024_AER\|Skourdoumbis and Rowe (2024)]] 运用政策网络分析方法解构澳大利亚[[Initial Teacher Training\|初始教师教育]]改革中的理念编排与公私利益合流。
 > - **2025 北欧[[Education Export|教育出口]]政策网络与公私中介协同** [[Argument_Kuortti_2025_JEdPolicy|Kuortti (2025)]] 揭示芬兰教育出口政策网络如何由教育部、国家教育局中介项目（[[Education Finland]]）、市政离岸企业与私营中介协同构成，同时面临教师工会（[[Trade Union of Education in Finland|OAJ]]）对公法边界的质疑与反抗。
+> - **2025 超越人类要素维系跨国政策网络** [[Argument_Beech_2025_CE|Beech et al. (2025, p. 188)]] 援引 Piattoeva (2018, p. 114) 将政策网络分析拓展至[[Beyond-Human Spatialities|超越人类的空间性]]，指出[[International Large-Scale Assessments|国际大规模评估]]与全球指标等非人类要素同样联结并共同生产跨越广阔空间、距离与时间的跨国政策网络。
 
 ---
 
@@ -390,7 +391,7 @@ updated: 2026-12-08
 > >
 > > - **国家空心化立场** 认为全球政策网络与管理咨询采购实质掏空了中央政府的垂直统治权威，形成了无政府的网状治理（Rhodes, 1996）。
 > > - **恒定科层国家立场** 强调国家科层行政体系始终处于绝对中心支配地位，网络仅为国家政策推行的工具（Han & Ye, 2017; Shiroma, 2014）。
-> > - **异层国家实践立场** 埃玛·罗威（Emma Rowe）论证国家作为资助者、经纪人与市场缔造者积极介入网络，通过立法特许与定向配资赋权私营中介，实现向异层治理的能动转型。[[Argument_Rowe_2023_ECNUROE\|(Rowe, 2023, pp. 522–523)]]
+> > - **异层国家实践立场** 埃玛·罗威（Emma Rowe）论证国家作为资助者、经纪人与市场缔造者积极介入网络，通过立法特许与定向配资授权私营中介，实现向异层治理的能动转型。[[Argument_Rowe_2023_ECNUROE\|(Rowe, 2023, pp. 522–523)]]
 >
 > > [!axis] 民主合法性危机与暗箱操作
 > > 争议政策网络究竟是提高治理效能的灵巧机制，还是架空公众民主审议的隐蔽通道。
@@ -423,6 +424,26 @@ updated: 2026-12-08
 
 ---
 
+> [!entry-map] 条目关联
+>
+> | 条目 | 类型 | 关系 |
+> |:-----|:-----|:-----|
+> | [[Policy Mobility]] | 概念 | 追踪政策观念与工具在跨国公私网络中穿梭、变异与再装配的动态过程 |
+> | [[Assemblage]] | 概念 | 揭示政策网络如何依托法律条文、公司注册与因果量规等耐用客体固化运行（[[Argument_Rowe_2022_IJER\|Rowe, 2022]]） |
+> | [[Venture Philanthropy]] | 概念 | 跨国商业资本与慈善基金会深度嵌入并主导政策网络议程的关键行动机制（[[Argument_Rowe_2023_ECNUROE\|Rowe, 2023]]） |
+> | [[International Large-Scale Assessments]] | 概念 | 作为超越人类行动要素联结并维系跨国政策网络的技术与指标工具（[[Argument_Beech_2025_CE\|Beech et al., 2025]]） |
+> | [[Governing by Numbers]] | 概念 | 政策网络依托量化绩效指标替代科层指令实施远距离规训的核心方式 |
+> | [[Network Governance]] | 概念 | 强调去中心化多理性主体的协商、激励与间接调控而非单边垂直命令 |
+> | [[Beyond-Human Spatialities]] | 理论 | 将政策网络的维系主体从人类行动者拓展至测评工具与指标等超越人类要素（[[Argument_Beech_2025_CE\|Beech et al., 2025]]） |
+> | [[Actor-Network Theory]] | 理论 | 为理解人机及物质载体在跨国政策网络中的对称性作用提供理论基础 |
+> | [[Network Ethnography]] | 方法 | 结合民族志追踪与社交网络测绘揭示政策网络隐蔽关联的核心研究方法 |
+> | [[Network Analysis]] | 方法 | 量化测度部委征询规模、互动强度与组织间共同从属度的结构分析方法（[[Argument_Hill_2022_FacilitatingActors\|Hill, 2022]]） |
+> | [[Social Ventures Australia]] | 事实 | 澳大利亚风险慈善政策网络枢纽，串联多个国家级证据中介与政府项目（[[Argument_Rowe_2023_ECNUROE\|Rowe, 2023]]） |
+> | [[Education Endowment Foundation]] | 事实 | 作为全球证据生态母版向多国输出循证网络结构的英国核心中介（[[Argument_Rowe_2022_IJER\|Rowe, 2022]]） |
+> | [[Stephen Ball]] | 人物 | 将全球政策网络与异质治理分析引入批判教育政策研究的代表学者 |
+
+---
+
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Rowe_2022_IJER\|Rowe (2022)]] — 结合[[Network Ethnography\|网络民族志]]与耐用客体装配视角，解构澳大利亚政策网络如何以麦肯锡系[[Venture Philanthropy\|风险慈善]]为枢纽创设国家[[Educational Brokerage Agency\|证据中介机构]]。
 > - [[Argument_Rowe_2023_ECNUROE\|Rowe (2023)]] — 运用网络[[Ethnography\|民族志]]绘制 [[Social Ventures Australia\|SVA]] 辐射网络（[[Australian Schools Plus\|Schools Plus]]、[[Evidence for Learning\|E4L]]、[[Australian Education Research Organisation\|AERO]]），揭示异层治理实践与避税特许如何将公共税收逆向导流至私营中介。
@@ -434,3 +455,4 @@ updated: 2026-12-08
 > - [[Argument_ONeill_2016_Report\|O'Neill et al. (2016)]] — 解构新西兰替代性教师培训（[[Teach First New Zealand|TFNZ]]）跨界董事会网络及 [[Visible Learning]] 跨国特许代理网络，揭示政策网络如何绕过代议制科层实现政策突破与隐性商业化。
 > - [[Argument_Stone_2020_PolSoc\|Stone et al. (2020)]] — 结合拉美城市与减贫治理经验，揭示去中心化跨国市政网络与[[South-South Cooperation|南南合作]]平台如何依托政策大使重构传统中心-边缘知识依附（pp. 2–6）。
 > - [[Argument_Kuortti_2025_JEdPolicy|Kuortti (2025)]] — 追踪推动芬兰高中教育出口的政策网络（涵盖政府部委、Education Finland 推广项目与私营教育科技中介），剖析公私混合网络如何重构公共教育边界。
+> - [[Argument_Beech_2025_CE|Beech et al. (2025)]] — 援引 Piattoeva (2018) 将超越人类能动性引入跨国政策网络分析，阐明国际大规模评估与全球指标如何联结并共同生产跨越时空与距离的政策网络（p. 188）。
