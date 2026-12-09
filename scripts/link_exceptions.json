@@ -2767,6 +2767,10 @@
     {
       "sentence": "**结论的开放性** 对特刊与学科现状的总结无法得出我们可以自信下定论式的封闭结论，这一结尾同时是一个有待继续反思与争辩的起点。",
       "target": "wiki/concepts/educational-psychology/Open-Mindedness.md"
+    },
+    {
+      "sentence": "*We have accumulated too many routinised ways to legitimate our academic identity; it is time to step away from comfortable clichés about our past; and to notice that the future is, at least metaphorically, now and urgent.*",
+      "target": "wiki/facts/global/Skills Toward Employment and Productivity.md"
     }
   ],
   "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md": [
@@ -2801,6 +2805,10 @@
     {
       "sentence": "warrant]- 抽象情境观如何限制比较教育对人类世的回应",
       "target": "wiki/theories/educational-psychology/Situative Perspective.md"
+    },
+    {
+      "sentence": "借助对 WYB 2006 的重读与 2002 年哈萨克斯坦记忆文本，比较研究中的数字指标已演变为超国家软治理工具，试图通过文化性拥抱重塑国民教育体系，却在实际落地时遭遇深厚的本土社会叙事抵抗。",
+      "target": "wiki/facts/hong-kong/National Education.md"
     }
   ]
 }

@@ -146,7 +146,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-12
-updated: 2026-12-05
+updated: 2026-12-10
 ---
 
 > [!claim] 核心定位
@@ -398,3 +398,4 @@ updated: 2026-12-05
 > - [[Argument_King_2007_CE|King (2007)]] — 考证教科文组织达喀尔六大目标在千年峰会遭遇二次窄化以及设立全球监测报告抗衡世行的历程。
 > - [[Argument_Vavrus_2006_CICE|Vavrus and Bartlett (2006)]] — 结合联合国教科文组织《全民教育全球监测报告》（UNESCO, 2006）与统计研究所（UIS）官员反思，揭示宏观扫盲指标的跨国不可比性及国际机构还原主义统计偏好对地方情境的遮蔽。
 > - [[Argument_Santos_Silova_2026_Discourse|Santos and Silova (2026)]] — 访谈在教科文组织等任职的 23 位芬兰教育专家并分析政策文本，解构全球学习危机话语的技术官僚倾向与[[White Saviour Mentality|白人救世主心态]]。
+> - [[Argument_Cowen_2023_CE|Cowen (2023)]] — 将教科文组织早期科学理念（Lauwerys, 1957）归入趋同理论谱系，并评述 Elfert (2023) 对 UNESCO 与 OECD 背离人文主义与民主承诺的警示（pp. 332, 334）。

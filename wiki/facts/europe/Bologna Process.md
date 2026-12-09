@@ -105,7 +105,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-29
-updated: 2026-12-05
+updated: 2026-12-10
 ---
 
 ---
@@ -277,3 +277,4 @@ updated: 2026-12-05
 > - [[Argument_Beech_2009_GlobalGarden|Beech (2009b)]] — 从跨国空间与[[Policy Borrowing|政策借用]]视角，剖析欧盟借助博洛尼亚进程等三重机制绕开辅助性原则推行趋同的逻辑。
 > - [[Argument_Grek_2024_EERJ|Grek and Russell (2024)]] — 论述欧洲高等教育质保如何超越政府间博洛尼亚进程并演进为复合认识论基础设施。
 > - [[Argument_Demantowsky_Waldis_2014_HistoryEducation|Demantowsky and Waldis (2014)]] — 以德国高校历史师资培养为例，说明博洛尼亚随堂考核接口虽具差异化评价潜力，却被“良好”等级均质化倾向所架空（p. 113）。
+> - [[Argument_Seddon_2023_CE|Seddon (2023)]] — 借 2009 年北欧罗斯基勒研讨会记忆文本，揭示博洛尼亚进程在地方学术日常中被情感化、反讽化地再协商（pp. 447–448）。

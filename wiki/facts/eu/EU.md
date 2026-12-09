@@ -83,7 +83,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-16
-updated: 2026-12-07
+updated: 2026-12-10
 ---
 
 ---
@@ -213,3 +213,4 @@ updated: 2026-12-07
 > - [[Argument_Alexiadou_Rambla_2023_EERJ|Alexiadou and Rambla (2023)]] — 剖析欧洲教育区（EEA 2030）战略中欧盟辅助性原则硬约束、理事会与欧委会博弈及开放协调法指标锁定的文献。
 > - [[Argument_Dang_2017_ORE|Dang (2017)]] — 考察欧盟与东盟在亚欧会议及 SHARE 项目中的跨区域高等教育互动，揭示外部模式单向移植如何转向双向互学互鉴（pp. 11–13）。
 > - [[Argument_Silova_2009_EE|Silova (2009)]] — 阐释柏林墙倒塌与欧盟东扩地缘变局如何推动《欧洲教育》重构学术边界，将中东欧与后社会主义转型国家纳入跨国研究前沿视野（p. 28）。
+> - [[Argument_Seddon_2023_CE|Seddon (2023)]] — 以[[Societalisation|社会化建构]]与[[Memory Work|记忆工作法]]重读欧洲化政策史，揭示欧盟软治理如何先以现代性愿景吸引地方、再以指标束缚自主空间（pp. 444–448）。
