@@ -102,14 +102,14 @@ updated: 2026-12-09
 > [!person-profile] 人物档案
 > - **身份位置** 阿根廷与澳大利亚批判比较教育与教育政策社会学者，现任墨尔本大学（University of Melbourne）教育学院全球教育政策副教授、阿根廷圣安德烈斯大学（Universidad de San Andrés）客座教授暨联合国教科文组织可持续性与全球公民教育教席（UNESCO Chair in Education for Sustainability and Global Citizenship），曾任蒙纳士大学教育学院副教授及圣安德烈斯大学比较教育研究中心主任；师从[[Robert Cowen|罗伯特·考恩]]，获伦敦大学教育学院（UCL [[National Institute of Education|Institute of Education]]）博士学位。[[Argument_Beech_2025_CE|(Beech et al., 2025, p. 199)]]
 > - **核心角色** 比较教育学空间转向与批判政策社会学的代表性理论家。他在教育转移研究中引入[[Relational Space|关系性空间]]、[[Network Society|网络社会]]与[[Recontextualization|再情境化]]理论，打破传统[[Methodological Nationalism|方法论民族主义]]将民族国家视为封闭容器的静态预设，进而将空间视角拓展至[[Topological Spatialisation|拓扑空间化]]、[[Spatial-Temporalities|时空性]]与[[Beyond-Human Spatialities|超越人类空间性]]，以分析[[Transnational Education|跨国教育]]治理中的结构性不平等、[[Promissory Legitimacy|承诺合法性]]与[[Discourse|话语]]权力运作。
-> - **代表贡献** 提出全球教育[[Champ|场域]]五位置话语流通模型（[[Beech's Model of Discourse Circulation]]）；构建超越领土容器的[[Relational Space|关系性空间]][[Analytic Framework|分析框架]]并将其拓展为当代三重空间理论路径；揭示跨国机构对[[Global Educational Discourse|全球教育话语]]与改革方案的双重垄断，以及外围国家[[Gatekeepers|守门人]]群体对替代性政策探索空间的闭合效应。
+> - **代表贡献** 提出全球教育[[Champ|场域]]五位置话语流通模型（[[Beech's Model of Discourse Circulation]]）；构建超越领土容器的[[Relational Space|关系性空间]][[Analytic Framework|分析框架]]并将其拓展为当代三重空间理论路径；揭示跨国机构对[[Global Educational Discourse|全球教育话语]]与改革方案的双重垄断，以及外围国家[[Gatekeepers|守门人]]群体对替代性政策探索空间的封闭效应。
 
 ---
 
 > [!timeline] 生平与职涯
 > - **1990 年代末–2000 年代初** 赴伦敦大学教育学院攻读博士学位，师从[[Robert Cowen|罗伯特·考恩]]，博士研究聚焦拉美国家教育政策转移与阿根廷、巴西课程改革。
-> - **2005** 完成[[Doctoral Dissertation|博士学位论文]] *The Meaning of Educational Transfer: The Transfer of Ideas in Argentina and Brazil*，提出教育转移是多层级[[Recontextualization|再情境化]][[Shape-Shifting|形变]]过程；同年 11 月在布宜诺斯艾利斯主持[[Stephen Ball|斯蒂芬·鲍尔]]学术研讨会，受其关于私营部门介入与政策简约性反思的启发。[[Argument_Beech_2009_GlobalGarden|(Beech, 2009b, p. 356)]]
-> - **2006–2010** 执教于阿根廷圣安德烈斯大学，担任阿根廷比较教育学会（SAECE）理事；2009 年先后在 *Comparative Education* 与考恩主编的《比较教育学国际手册》发表论文，构建[[Global Policy Space|全球政策空间]]概念与五位置[[Discourse|话语]]流通模型。
+> - **2005** 完成[[Doctoral Dissertation|博士学位研究]] *The Meaning of Educational Transfer: The Transfer of Ideas in Argentina and Brazil*，提出教育转移是多层级[[Recontextualization|再情境化]][[Shape-Shifting|形变]]过程；同年 11 月在布宜诺斯艾利斯主持[[Stephen Ball|斯蒂芬·鲍尔]]学术研讨会，受其关于私营部门介入与政策简约性反思的启发。[[Argument_Beech_2009_GlobalGarden|(Beech, 2009b, p. 356)]]
+> - **2006–2010** 执教于阿根廷圣安德烈斯大学，担任阿根廷比较教育学会（SAECE）理事；2009 年先后在 *Comparative Education* 与考恩主编的《比较教育学国际手册》发表研究，构建[[Global Policy Space|全球政策空间]]概念与五位置[[Discourse|话语]]流通模型。
 > - **2011–2015** 出版专著 *Global Panaceas, Local Realities: International Agencies and the Future of Education*（2011）；2014 年与[[Marianne Larsen|玛丽安娜·拉森]]连续发表两篇倡导比较教育新空间思维的研究；2015 年与[[Alejandro Artopoulos|亚历杭德罗·阿托波洛斯]]合作，推进基于[[Actor-Network Theory|行动者网络理论]]（ANT）的[[Discursive Field|话语空间]]流通研究。[[Argument_Beech_2015_GSE|(Beech & Artopoulos, 2015, pp. 1–18)]][[Argument_Beech_2025_CE|(Beech et al., 2025, p. 185)]]
 > - **2016–至今** 先后任教于澳大利亚蒙纳士大学与墨尔本大学教育学院，并兼任圣安德烈斯大学客座教授暨联合国教科文组织可持续性与全球公民教育教席；近年联合[[Susan L. Robertson|苏珊·罗伯逊]]分析国际组织的预期治理与[[Promissory Legitimacy|承诺合法性]]，并与拉森及魏薇（Wei Wei）合作推动比较教育空间理论向拓扑、时空交织与超越人类维度的延伸。[[Argument_Beech_2025_CE|(Beech et al., 2025, pp. 183–201)]]
 
@@ -120,7 +120,7 @@ updated: 2026-12-09
 > |------|------|----------|----------|
 > | 2006 | *The theme of educational transfer in comparative education: A view over time* | 梳理比较教育中教育转移主题自朱利安以来的思想史演进，区分早期实践主义借鉴与当代解释性学术分析。 | [[Transnational Education]] |
 > | 2009 | *Policy spaces, mobile discourses, and the definition of educated identities* | 引入[[Space of Flows\|流动空间]]与[[Space of Places\|地方空间]][[Paradigm\|范式]]，追踪[[Global Educational Discourse\|全球教育话语]]在“全球政策空间—民族国家—学校机构”三层级的变形，提出话语抽象为[[Floating Signifier\|漂浮能指]]的转化规律。[[Argument_Beech_2009_CE\|(Beech, 2009a, pp. 347–364)]] | [[Educated Identity]] |
-> | 2009 | *Who is Strolling Through The Global Garden? International Agencies and Educational Transfer* | 结合[[Basil Bernstein\|伯恩斯坦]]语篇控制权与[[Manuel Castells\|卡斯特]]流动空间理论，提出全球教育场域五位置模型，重写[[Michael Sadler\|萨德勒]]花园隐喻并揭示国际组织双重垄断与拉美守门人闭合机制。[[Argument_Beech_2009_GlobalGarden\|(Beech, 2009b, pp. 341–357)]] | [[Sadler's Garden Metaphor]] |
+> | 2009 | *Who is Strolling Through The Global Garden? International Agencies and Educational Transfer* | 结合[[Basil Bernstein\|伯恩斯坦]]语篇控制权与[[Manuel Castells\|卡斯特]]流动空间理论，提出全球教育场域五位置模型，重写[[Michael Sadler\|萨德勒]]花园隐喻并揭示国际组织双重垄断与拉美守门人封闭机制。[[Argument_Beech_2009_GlobalGarden\|(Beech, 2009b, pp. 341–357)]] | [[Sadler's Garden Metaphor]] |
 > | 2011 | *Global Panaceas, Local Realities: International Agencies and the Future of Education* | 剖析国际组织推行的全球通用改革方案在各民族国家落地时遭遇的本土现实碰撞与实践撕裂。 | [[Global Educational Discourse]] |
 > | 2011 | *Pro-market Educational Governance: Is Argentina a black swan?* | （与 Inés Barrenechea 合著）揭示阿根廷官方反市场话语与通过数字化采购（[[Conectar Igualdad\|PCI]]）引入跨国科技资本之间的结构性张力。 | [[Educational Governance Framework]] |
 > | 2015 | *Interpreting the circulation of educational discourse across space: Searching for new vocabularies* | （与[[Alejandro Artopoulos]]合著）批判将国家视为物理容器的“借用/借贷”隐喻，提倡运用[[Relational Space\|关系性空间]]与[[Actor-Network Theory\|行动者网络理论]]解构多中心网络化流通。[[Argument_Beech_2015_GSE\|(Beech & Artopoulos, 2015, pp. 1–18)]] | [[Relational Space]] |
@@ -129,7 +129,7 @@ updated: 2026-12-09
 
 ---
 
-> [!person-thesis] 主张一｜国际机构通过垄断“问题界定”与“唯一解方”，借助五位置话语流通机制闭合受援国的替代性政策空间
+> [!person-thesis] 主张一｜国际机构通过垄断“问题界定”与“唯一解方”，借助五位置话语流通机制封闭受援国的替代性政策空间
 > 比奇改造[[Basil Bernstein|伯恩斯坦]]的语篇控制权理论与[[Manuel Castells|卡斯特]]的[[Space of Flows|流动空间]]概念，将全球教育[[Champ|场域]]划分为全球学术空间、国际组织、国家、本土学术空间与教育机构五个结构位置。在[[Educational Meliorism|改良主义]]与紧迫[[Pragmatic Paradigm|实用主义]]驱动下，[[World Bank|世界银行]]、[[OECD|经合组织]]与[[UNESCO|教科文组织]]在信息时代预设下共享了一套以分权化、[[School Autonomy|学校自主权]]、教师专业化、能力本位与中央质检为核心的“五大支柱模型”。这些机构一方面通过界定危机垄断政策议程中的“问题”，另一方面唯独提供该模型作为正当“解方”，从而窄化借款国探索本土替代性改革道路的[[Discursive Field|话语空间]]。[[Argument_Beech_2009_GlobalGarden|(Beech, 2009b, pp. 346–351)]]
 >
 > > [!thesis-quote] *Who is Strolling Through The Global Garden?* (2009)
@@ -164,11 +164,11 @@ updated: 2026-12-09
 
 > [!person-network] 关系网络
 > - **师承渊源** [[Robert Cowen]] — 博士导师；比奇继承并深化了其关于教育转移中“空间、时间与形变”（[[Shape-Shifting]]）的核心命题。
-> - **长期合作者** [[Marianne Larsen]] — 2014 年共同发起比较教育空间转向倡议，2025 年合作提出比较教育空间理论的三重延伸路径。
-> - **长期合作者** [[Alejandro Artopoulos]] — 共同发表多篇探索教育[[Discourse|话语]]跨空间流通、[[Actor-Network Theory|行动者网络理论]]与[[Relational Space|关系性空间]]新词汇的论文。
+> - **长期合作学者** [[Marianne Larsen]] — 2014 年共同发起比较教育空间转向倡议，2025 年合作提出比较教育空间理论的三重延伸路径。
+> - **长期合作学者** [[Alejandro Artopoulos]] — 共同发表多篇探索教育[[Discourse|话语]]跨空间流通、[[Actor-Network Theory|行动者网络理论]]与[[Relational Space|关系性空间]]新词汇的研究。
 > - **合作学者** [[Susan L. Robertson]] — 2023 年合作分析 [[OECD]] 如何利用预期治理与虚构预期获取[[Promissory Legitimacy|承诺合法性]]。
-> - **理论奠基者** [[Basil Bernstein]] — 五位置流通模型在[[Epistemology|认识论]]上直接继承了其话语生产、[[Recontextualization|再情境化]]与再生产三层级控制权理论。
-> - **理论奠基者** [[Manuel Castells]] — 比奇引入其[[Network Society|网络社会]][[Space of Flows|流动空间]]与[[Space of Places|地方空间]]概念构筑[[Global Policy Space|全球政策空间]]工具。
+> - **理论先驱** [[Basil Bernstein]] — 五位置流通模型在[[Epistemology|认识论]]上直接继承了其话语生产、[[Recontextualization|再情境化]]与再生产三层级控制权理论。
+> - **理论先驱** [[Manuel Castells]] — 比奇引入其[[Network Society|网络社会]][[Space of Flows|流动空间]]与[[Space of Places|地方空间]]概念构筑[[Global Policy Space|全球政策空间]]工具。
 > - **理论对话者** [[Stephen Ball]] — 2005 年在阿根廷研讨会深入交流，鲍尔关于大政策简约性、文本与实践张力及委托科研侵蚀学术自主的论断直接启发了比奇。
 > - **典范重访对象** [[Michael Sadler]] — 1900 年花园漫步隐喻提出者；比奇在手册篇章中对其进行生态学重释。
 > - **编著者／学界同仁** [[Andreas Kazamias]] — 与罗伯特·考恩联合主编《比较教育学国际手册》，收录比奇的话语流通模型篇章。
@@ -176,7 +176,7 @@ updated: 2026-12-09
 ---
 
 > [!tension] 结构话语规训 vs. 地方基层抗争能动性
-> - **结构主义话语批判视角** 比奇的五位置流通模型着重剖析国际机构与[[Gatekeepers|守门人]]网络自上而下的闭合效力，揭示发展中国家政策空间如何被成套通用模型锁死。
+> - **结构主义话语批判视角** 比奇的五位置流通模型着重剖析国际机构与[[Gatekeepers|守门人]]网络自上而下的封闭效力，揭示发展中国家政策空间如何被成套通用模型锁死。
 > - **微观能动性与文化研究反思** 部分批评者指出，过分强调结构性话语封闭与守门人垄断，容易低估地方学校一线教师、校长与草根行动者在微观教学中展开的抵制、变通与批判性反思能动性。
 
 > [!debates] 学术争议
@@ -185,7 +185,7 @@ updated: 2026-12-09
 > > 争论基于阿根廷与巴西经验提炼的“学者—官员—顾问”三重身份重叠的守门人机制，是否能推广至政治体制与智力生态截然不同的其他发展中区域。
 > >
 > > - **比奇与拉美批判学者** 强调在外围受援国普遍匮乏独立科研基金的结构下，国际机构资金诱导与精英多重身份重合具有广泛解释力。
-> > - **比较政治经济学者** 指出在东亚强国家体制或撒哈拉以南非洲部分高度破碎的国家中，政官学互动关系呈现不同形态，外来话语的中介机制并非单一守门人所能涵盖。
+> > - **比较政治经济学者** 指出在东亚强国家体制或撒哈拉以南非洲部分高度破碎的国家中，政官学互动关系呈现不同形态，单一守门人机制难以涵盖所有外来话语的中介过程。
 
 ---
 
@@ -196,7 +196,7 @@ updated: 2026-12-09
 > | [[Relational Space\|关系性空间]] | 概念 | 长期倡导将空间理解为社会实践生产的动态关系装配，以取代静态领土容器观。 |
 > | [[Methodological Nationalism\|方法论民族主义]] | 概念 | 批判传统比较教育将民族国家视为封闭容器单位的认识论预设。 |
 > | [[Global Policy Space\|全球政策空间]] | 概念 | 引入卡斯特流动空间概念界定脱离地理毗连性的跨国教育政策场域。 |
-> | [[Gatekeepers\|守门人]] | 概念 | 揭示拉美兼任官员与顾问的学术精英如何垄断跨国对接通道并闭合本土话语空间。 |
+> | [[Gatekeepers\|守门人]] | 概念 | 揭示拉美兼任官员与顾问的学术精英如何垄断跨国对接通道并封闭本土话语空间。 |
 > | [[Recontextualization\|再情境化]] | 概念 | 将伯恩斯坦再情境化机制运用于跨层级教育转移与学校微观异化分析。 |
 > | [[Sadler's Garden Metaphor\|萨德勒花园隐喻]] | 概念 | 重写 1900 年花园隐喻，指出即便枯死的外来政策植物也会通过微生物改变本土生态。 |
 > | [[Topological Spatialisation\|拓扑空间化]] | 概念 | 2025 年参与提出以拓扑连通性、扭曲与流形思维分析数字平台与全球测评治理。 |
@@ -206,6 +206,6 @@ updated: 2026-12-09
 > | [[Beyond-Human Spatialities\|超越人类空间性]] | 理论 | 2025 年参与提出打破人类中心主义、将非人类行动者纳入比较教育空间分析。 |
 > | [[Discourse Analysis\|话语分析]] | 方法 | 运用于剖析国际机构战略白皮书与国家政策文本的批判性话语分析进路。 |
 > | [[Robert Cowen\|罗伯特·考恩]] | 人物 | 博士导师，继承并拓展其 3T 框架、形变命题与学术重商主义批判。 |
-> | [[Marianne Larsen\|玛丽安·拉森]] | 人物 | 长期合作者，共同发起比较教育空间转向倡议并提出 2025 年三条延伸路径。 |
+> | [[Marianne Larsen\|玛丽安·拉森]] | 人物 | 长期合作学者，共同发起比较教育空间转向倡议并提出 2025 年三条延伸路径。 |
 > | [[OECD]] | 事实 | 系统剖析其在全球教育话语五大支柱输出与预期治理中的核心角色。 |
-> | [[World Bank\|世界银行]] | 事实 | 批判其通过分类委托资助与问题/解方双重垄断闭合发展中国家政策空间。 |
+> | [[World Bank\|世界银行]] | 事实 | 批判其通过分类委托资助与问题/解方双重垄断封闭发展中国家政策空间。 |

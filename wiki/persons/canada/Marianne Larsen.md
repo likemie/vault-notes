@@ -69,15 +69,15 @@ updated: 2026-12-09
 
 > [!person-profile] 人物档案
 > - **身份位置** 加拿大比较教育学家与教育史学家，西安大略大学（Western University）教育学院荣休教授，现任加拿大安大略省民选公立学区理事（public school board trustee），曾任[[Comparative and International Education Society|比较与国际教育学会]]（CIES）会长（2016–2017）；获伦敦大学教育学院（IOE）哲学博士学位。[[Argument_Beech_2025_CE|(Beech et al., 2025, p. 199)]]
-> - **核心角色** 比较教育学史学反思、批判性[[Discourse Analysis|话语分析]]与空间理论转向的代表学者。她通过对三大国际旗舰期刊 40 年论文的[[Content Analysis|内容分析]]，实证揭示了二战后比较教育边缘化历史维度的趋势并提出“[[Historical Amnesia|历史健忘症]]”（Historical Amnesia）[[Construct|构念]]；同时长期与[[Jason Beech|杰森·比奇]]合作推动比较教育空间思维革新，研究涵盖高等教育国际化、教师教育、国际研究合作与学术流动的方法论及伦理重构。
-> - **代表贡献** 1. 统计 1955–1994 年三大国际期刊近两千篇论文的研究策略，以历史研究占比跌破 5% 的数据确立“历史健忘症”诊断；2. 推进福柯历史谱系学与[[Post-structuralism|后结构主义]]在比较教育史学中的应用[[Paradigm|范式]]；3. 与比奇共同倡导超越全球/地方与空间/场所二元对立的[[Relational Space|关系性空间]]框架，并将其延伸至[[Topological Spatialisation|拓扑空间化]]、[[Spatial-Temporalities|时空性]]与[[Beyond-Human Spatialities|超越人类空间性]]。
+> - **核心角色** 比较教育学史学反思、批判性[[Discourse Analysis|话语分析]]与空间理论转向的代表学者。她通过对三大国际旗舰期刊 40 年文章的[[Content Analysis|内容分析]]，实证揭示了二战后比较教育边缘化历史维度的趋势并提出“[[Historical Amnesia|历史健忘症]]”（Historical Amnesia）[[Construct|构念]]；同时长期与[[Jason Beech|杰森·比奇]]合作推动比较教育空间思维革新，研究涵盖高等教育国际化、教师教育、国际研究合作与学术流动的方法论及伦理重构。
+> - **代表贡献** 1. 统计 1955–1994 年三大国际期刊近两千篇文章的研究策略，以历史研究占比跌破 5% 的数据确立“历史健忘症”诊断；2. 推进福柯历史谱系学与[[Post-structuralism|后结构主义]]在比较教育史学中的应用[[Paradigm|范式]]；3. 与比奇共同倡导超越全球/地方与空间/场所二元对立的[[Relational Space|关系性空间]]框架，并将其延伸至[[Topological Spatialisation|拓扑空间化]]、[[Spatial-Temporalities|时空性]]与[[Beyond-Human Spatialities|超越人类空间性]]。
 
 ---
 
 > [!timeline] 生平与职涯
 > - **1963** 出生于加拿大。
 > - **2000** 在伦敦大学教育学院完成比较教育史学方向哲学博士学位，受欧洲史学传统与[[Critical Theory|批判理论]]熏陶。
-> - **2001** 在圣安东尼奥举行的 [[Comparative and International Education Society|CIES]] 年会上发表《通过福柯弥合鸿沟：在比较教育中重塑历史》（*Reinventing the historical in comparative education: Bridging the gap through Foucault*），公布三大期刊近两千篇论文的计量结果，正式提出“[[Historical Amnesia|历史健忘症]]”论断。[[Argument_Kazamias_2009_HistoricalReflections|(Kazamias, 2009a, p. 156)]]
+> - **2001** 在圣安东尼奥举行的 [[Comparative and International Education Society|CIES]] 年会上发表《通过福柯弥合鸿沟：在比较教育中重塑历史》（*Reinventing the historical in comparative education: Bridging the gap through Foucault*），公布三大期刊近两千篇文章的计量结果，正式提出“[[Historical Amnesia|历史健忘症]]”论断。[[Argument_Kazamias_2009_HistoricalReflections|(Kazamias, 2009a, p. 156)]]
 > - **2000s–2010s** 任教于西安大略大学教育学院，出版维多利亚时代教师比较史与教育空间化专著；2014 年与[[Jason Beech|比奇]]连续发表两篇倡导比较教育新空间理论的研究，推动学科“空间转向”。[[Argument_Beech_2025_CE|(Beech et al., 2025, p. 185)]]
 > - **2016–2017** 当选 [[Comparative and International Education Society|CIES]] 会长，推动学科反思全球不平等、历史记忆与学术伦理。
 > - **2020s–至今** 从西安大略大学荣休并担任安大略省民选公立学区理事，继续与比奇及魏薇合作推进比较教育空间理论在拓扑、时空交织与超越人类维度的拓展。[[Argument_Beech_2025_CE|(Beech et al., 2025, pp. 183–201)]]
@@ -86,7 +86,7 @@ updated: 2026-12-09
 
 > [!thought-timeline] 思想发展
 > - **2000s — 学科史实证计量与福柯谱系学重构**
->   运用[[Content Analysis|内容分析]]普查国际期刊论文，揭示实证量化[[Paradigm|范式]]对历史维度的边缘化，主张借助福柯谱系学激活比较教育的历史思维。
+>   运用[[Content Analysis|内容分析]]普查国际期刊文章，揭示实证量化[[Paradigm|范式]]对历史维度的边缘化，主张借助福柯谱系学激活比较教育的历史思维。
 >   - **代表著作** *Reinventing the historical in comparative education: Bridging the gap through Foucault* (2001)。[[Argument_Kazamias_2009_HistoricalReflections|(Kazamias, 2009a, p. 156)]]
 >   - **关键概念／方法** [[Historical Amnesia\|历史健忘症]]、福柯谱系学、[[Content Analysis\|内容分析]]。
 >   - **阶段转向** 奠定在比较教育方法论反思与史学编纂学领域的学术声誉。
@@ -107,7 +107,7 @@ updated: 2026-12-09
 > 拉森指出，历史是每时每刻塑造当下政策可能性与[[Discourse|话语]]边界的权力/知识[[Champ|场域]]。当比较教育学过度依赖现时性量化指标与去历史化的[[Policy Borrowing|政策借用]]时，便会在实质上患上“[[Historical Amnesia|历史健忘症]]”，沦为服务[[Neoliberalism|新自由主义]]通用模型的工具性附庸。唯有借助历史批判谱系学与多元方法论，比较教育才能保持对霸权话语的解构力与社会公正关切。[[Argument_Kazamias_2009_HistoricalReflections|(Kazamias, 2009a, pp. 155–156)]]
 >
 > > [!thesis-quote] 卡扎米亚斯转述《通过福柯弥合鸿沟》（2001）
-> > 根据一项最新研究，对 1955 至 1994 年间比较教育研究策略的调查表明，在《[[International Education|国际教育]]发展杂志》、《比较教育》和《比较教育评论》三大国际旗舰期刊近 2000 篇论文中，仅有 10.5% 的文章依赖史学编纂与历史研究；更为令人失望的是，从 1985 到 1995 年，发表的历史性研究论文占比已不足 5%（Larsen, 2001）。这种严峻现状促使一位评论者指出，我们的领域正严重患上“历史健忘症”。[[Argument_Kazamias_2009_HistoricalReflections|(Kazamias, 2009a, p. 156)]]
+> > 根据一项最新研究，对 1955 至 1994 年间比较教育研究策略的调查表明，在《[[International Education|国际教育]]发展杂志》、《比较教育》和《比较教育评论》三大国际旗舰期刊近 2000 篇文章中，仅有 10.5% 的文章依赖史学编纂与历史研究；更为令人失望的是，从 1985 到 1995 年，发表的历史性研究文章占比已不足 5%（Larsen, 2001）。这种严峻现状促使一位评论者指出，我们的领域正严重患上“历史健忘症”。[[Argument_Kazamias_2009_HistoricalReflections|(Kazamias, 2009a, p. 156)]]
 > >
 > > *According to a recent study, '[[Research Strategies in Comparative Education]] from 1955 to 1994 revealed that only 10.5 per cent of almost 2000 articles in the International Journal of Educational Development, Comparative Education and Comparative Education Review relied on historiography and historical research'. And, even more disappointing: 'From 1985–1995, less than 5 per cent of all articles published were characterized as historical studies'. This state of affairs has prompted one commentator to observe that our [[Champ|field]] suffers from 'historical amnesia' (Larsen, 2001).*
 
@@ -117,7 +117,7 @@ updated: 2026-12-09
 ---
 
 > [!person-network] 关系网络
-> - **长期合作者** [[Jason Beech]] — 2014 年共同发表倡导比较教育空间转向的奠基研究，2025 年合作提出拓扑、时空与超越人类空间性三条理论延伸路径。[[Argument_Beech_2025_CE|(Beech et al., 2025, p. 185)]]
+> - **长期合作学者** [[Jason Beech]] — 2014 年共同发表倡导比较教育空间转向的先行研究，2025 年合作提出拓扑、时空与超越人类空间性三条理论延伸路径。[[Argument_Beech_2025_CE|(Beech et al., 2025, p. 185)]]
 > - **学术前辈与对话者** [[Andreas Kazamias]] — 高度推崇拉森关于“历史健忘症”的实证诊断，并将其确立为反思比较教育[[Protean Episteme|普罗透斯式认识体系]][[Alienation|异化]]的重要支撑。[[Argument_Kazamias_2009_HistoricalReflections|(Kazamias, 2009a, p. 156)]]
 
 ---
@@ -135,6 +135,6 @@ updated: 2026-12-09
 > | [[Historical-Comparative Method\|历史比较法]] | 方法 | 致力于通过[[Post-structuralism\|后结构主义]][[Discourse Analysis\|话语分析]]与谱系学重新激活该方法。 |
 > | [[Content Analysis\|内容分析]] | 方法 | 运用于国际期刊方法论分布与史学研究份额量化识别的核心技术。 |
 > | [[Andreas Kazamias\|安德烈亚斯·卡扎米亚斯]] | 人物 | 学术知音与引介者，高度推崇拉森对比较教育史学危机的实证诊断。 |
-> | [[Jason Beech\|杰森·比奇]] | 人物 | 长期合作者，共同推动比较教育空间转向及其 2025 年三重理论拓展。 |
-> | [[Research Strategies in Comparative Education\|比较教育研究策略]] | 事实 | 其主持的 1955–1994 年英美三大国际期刊近两千篇论文的计量调查。 |
+> | [[Jason Beech\|杰森·比奇]] | 人物 | 长期合作学者，共同推动比较教育空间转向及其 2025 年三重理论拓展。 |
+> | [[Research Strategies in Comparative Education\|比较教育研究策略]] | 事实 | 其主持的 1955–1994 年英美三大国际期刊近两千篇文章的计量调查。 |
 > | [[Comparative and International Education Society\|比较与国际教育学会]] | 事实 | 曾任会长（2016–2017），长期推动学会正视历史研究与全球批判议程。 |
