@@ -246,7 +246,7 @@ related_theories:
 confidence: high
 status: active
 created: 2026-05-17
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
 ---
@@ -494,3 +494,4 @@ updated: 2026-12-09
 > - [[Argument_Sjøberg_2015_EJMSTE|Sjøberg (2015)]] — 结合挪威与德国政策档案、北欧三国试题译本逐词比对及雇主能力调查，系统批判 PISA 作为经济治理工程的去情境化矛盾、经济预测脱节、科学教育四重负相关悖论及与培生集团的商业绑定（pp. 111–127）。
 > - [[Argument_Zhang_2022_EPR|L. Zhang et al. (2022)]] — 综合基于 PISA 2015（含 54 国与多国样本）及 TIMSS 的多[[Variable|变量]]相关研究，指出学生主导探究活动频次与科学成绩呈一致负相关，并质疑以“支持不足”为由继续强化探究教学的推论（pp. 1161–1163）。
 > - [[Argument_Beech_2025_CE|Beech et al. (2025)]] — 综合 PISA 的同步比较时空（timespace）、学校版 PISA 绕过国家的[[Topological Spatialisation|拓扑治理]]与增长思维扩散（pp. 189, 194, 196）。
+> - [[Argument_Seddon_2023_CE|Seddon (2023)]] — 通过 2002 年哈萨克斯坦推介工作坊与 2021 年墨尔本疫情封控期澳洲教育部长对 2030 年排名的执念，剖析 PISA 作为[[Soft Power|软治理]]工程如何通过预期叙事制造等级秩序（pp. 446–449）。
