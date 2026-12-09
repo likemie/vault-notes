@@ -211,7 +211,7 @@ issuing_organization: ""
 > [!sub-claim] 2. 社会文化正变得拓扑化，国家尺度也在跨界关系中被重组
 
 > [!feature] 社会拓扑学的双重属性与分析焦点
-> - **[[Ontology|本体论]]存在状态** 西莉亚·卢里（Celia Lury）、露西娅娜·[[Giorgio Parisi|帕里西]]（Luciana Parisi）与蒂齐亚娜·泰拉诺瓦（Tiziana Terranova）指出，当代社会文化日趋拓扑化，拓扑构成了现代社会生活本身的运行方式（Lury et al., 2012）。
+> - **[[Ontology|本体论]]存在状态** [[Celia Lury|西莉亚·卢里]]（Celia Lury）、露西娅娜·[[Giorgio Parisi|帕里西]]（Luciana Parisi）与蒂齐亚娜·泰拉诺瓦（Tiziana Terranova）指出，当代社会文化日趋拓扑化，拓扑构成了现代社会生活本身的运行方式（Lury et al., 2012）。
 > - **认识论分析方法** 社会拓扑学聚焦空间与时间的互构以及行动者如何生成并转化社会空间关系（Decuypere & Simons, 2016; Kallio, 2021）。
 > - **连续性与变化追踪** 拓扑视角追踪连续性与变化、重复与差异如何共同发生，追问关系如何在持续变动中得以形成并维系（Decuypere & Lewis, 2023）。
 
@@ -268,7 +268,7 @@ issuing_organization: ""
 > 社会科学在社会与自然之间划定的人为边界，既构成阻碍理解权力流动的认识论障碍，也在行星生态危机时代造成严重的伦理失调；[[Beyond-Human Spatialities|超越人类的空间性]]经历从技术装配到新物质主义与共生生成的两级推进，把自然界与多物种关系置于比较教育空间范畴的核心。
 
 > [!voice] 查克拉巴蒂的行星政治追问
-> 迪佩什·查克拉巴蒂（Dipesh Chakrabarty）追问：既有的政治概念深陷人类中心主义，把人类与万物之间的联结排除在外，学界能否拓宽这些概念，以容纳人类与其他生命形式乃至与可能受损的无生命物（如河流与冰川）的关系（Chakrabarty, 2021, p. 126）？这一追问构成了超越人类空间性的伦理与理论起点。
+> [[Dipesh Chakrabarty|迪佩什·查克拉巴蒂]]（Dipesh Chakrabarty）追问：既有的政治概念深陷人类中心主义，把人类与万物之间的联结排除在外，学界能否拓宽这些概念，以容纳人类与其他生命形式乃至与可能受损的无生命物（如河流与冰川）的关系（Chakrabarty, 2021, p. 126）？这一追问构成了超越人类空间性的伦理与理论起点。
 
 > [!sub-claim] 1. 行动者网络与基础设施看见了技术物，却仍忽略自然世界
 
@@ -297,7 +297,7 @@ issuing_organization: ""
 ---
 
 > [!claim|step] 论证步骤四　平台化与数据化重塑课堂时空，把教育治理推向跨界、人机合成与实时预测
-> 运用上述三种空间进路剖析当代技术与治理变革，可见[[Platformisation of Education|教育平台化]]、数字化与数据化（PDD）不仅以拓扑文化形式彻底改写课堂在场与公私时间边界，更借由[[Learning Analytics|学习分析]]、跨国测评与[[Epistemic Infrastructure|认知基础设施]]催生绕过民族国家、人机混合[[Synthetic Governance|合成治理]]以及实时压缩过去、现在与未来的[[Anticipatory Governance|预期治理]]。
+> 运用上述三种空间进路剖析当代技术与治理变革，可见[[Platformisation of Education|教育平台化]]、数字化与[[Datafication of Education|数据化]]（PDD）不仅以拓扑文化形式彻底改写课堂在场与公私时间边界，更借由[[Learning Analytics|学习分析]]、跨国测评与[[Cognitive Infrastructures|认知基础设施]]催生绕过民族国家、人机混合[[Synthetic Governance|合成治理]]以及实时压缩过去、现在与未来的[[Anticipatory Governance|预期治理]]。
 
 > [!sub-claim] 1. 在线平台和屏幕打破了教室围墙、上下课界限与公私边界
 
@@ -320,16 +320,16 @@ issuing_organization: ""
 > - **中间机制：学习分析平台推动实时分析与跨空间流通**
 >   依托 LMSs 数据发展起来的学习分析平台（Learning Analytic Platforms，LAPs）收集、分析并报告学习者及其学习情境数据，使数据几乎即时地在空间中生成与流转（Siemens & Gašević, 2012）。
 > - **中间推论：人员、机构与教学过程全量数据化**
->   平台化与数据化由此把空前规模的师生、学校、教育系统以及学习与教学改进过程全部转化为数字数据，进而为教育决策提供直接依据（Lewis et al., 2022, p. 71）。
+>   平台化与[[Datafication of Education|教育数据化]]由此把空前规模的师生、学校、教育系统以及学习与教学改进过程全部转化为数字数据，进而为教育决策提供直接依据（Lewis et al., 2022, p. 71）。
 > - **结论：从认知主体转化为拓扑治理对象**
 >   一旦更多教育实践被编码为可组织、排序、分类与比较的数据，外部行动者既获得认知学生等主体的途径，也获得直接治理该主体及教育实践的权力通道，以拓扑方式建构起新型教育治理空间。
 
 > [!sub-claim] 3. 跨国测评、算法平台与联邦数据库正绕过或改写传统国家边界
 
 > [!case] 空间透镜下的三大教育治理转型案例
-> - **案例一：学校版 PISA 的跨尺度拓扑治理与绕过国家** 史蒂文·刘易斯（Steven Lewis）、山姆·塞拉（[[Sam Sellar]]）与 Lingard 的研究表明，[[OECD|经济合作与发展组织]]（Organisation for Economic Co-operation and Development，OECD）的学校版 PISA构筑了新型再空间化的测量与比较拓扑空间，吸纳学校、学区委员会、教育部、营利性教育科技公司以及非营利和慈善组织共同参与全球教育[[Champ|场域]]（Lewis et al., 2016; Lewis, 2020）。[[Cumulative Innovation|后续研究]]更发现，基层学校借此能够直接绕过本国政府参与全球参照的学校版 PISA，在拓扑意义上与本国及州级学校系统绩效机制区隔开来（Lewis & Lingard, 2023）。
-> - **案例二：认知基础设施、[[Synthetic Governance|合成治理]]与可视化界面建构效应** Sellar and Gulson (2021) 剖析认知基础设施（cognitive infrastructures）指出，数字平台与人工智能（[[Generative Artificial Intelligence|Artificial Intelligence]]，AI）催生的新型自动化思维改变了人类制定教育政策的方式，进而促成将人类价值、语言与实践同数据基础设施和算法决策结合起来的合成治理（Gulson et al., 2022）。数字数据基础设施将原本分散的教育空间与营利性科技公司及其他治理行动者相连；把庞大数据集整理为用户友好的可视化图表虽能投射出客观中立光环，却实际推行特定版本的优质教育、有价值的知识以及好教师和好学生的行为规范，积极建构教育行动者与实践（Lewis et al., 2022）。
-> - **案例三：美国联邦学校监测基础设施 EDFacts 的关系维系机制** 社会拓扑学引导研究者追问治理空间如何在持续变动中保持稳固。Lewis and Hartong (2022) 对美国学校监测数据基础设施 EDFacts 的研究剖析了维系拓扑关系的日常机制：EDFacts 通过激励教师上报数据、促使工作人员维持高质量数据流并确保符合 EDFacts 技术规程，推动基层顺从联邦标准，从而经由不同模式的数据流重构联邦与地方尺度及其边界。
+> - **案例一：学校版 PISA 的跨尺度拓扑治理与绕过国家** [[Steven Lewis|史蒂文·刘易斯]]（Steven Lewis）、山姆·塞拉（[[Sam Sellar]]）与 Lingard 的研究表明，[[OECD|经济合作与发展组织]]（Organisation for Economic Co-operation and Development，OECD）的学校版 PISA构筑了新型再空间化的测量与比较拓扑空间，吸纳学校、学区委员会、教育部、营利性教育科技公司以及非营利和慈善组织共同参与全球教育[[Champ|场域]]（Lewis et al., 2016; Lewis, 2020）。[[Cumulative Innovation|后续研究]]更发现，基层学校借此能够直接绕过本国政府参与全球参照的学校版 PISA，在拓扑意义上与本国及州级学校系统绩效机制区隔开来（Lewis & Lingard, 2023）。
+> - **案例二：认知基础设施、[[Synthetic Governance|合成治理]]与可视化界面建构效应** [[Sam Sellar|Sellar]] and [[Kalervo N. Gulson|Gulson]] (2021) 剖析[[Cognitive Infrastructures|认知基础设施]]（cognitive infrastructures）指出，数字平台与人工智能（[[Generative Artificial Intelligence|Artificial Intelligence]]，AI）催生的新型自动化思维改变了人类制定教育政策的方式，进而促成将人类价值、语言与实践同数据基础设施和算法决策结合起来的合成治理（Gulson et al., 2022）。数字数据基础设施将原本分散的教育空间与营利性科技公司及其他治理行动者相连；把庞大数据集整理为用户友好的可视化图表虽能投射出客观中立光环，却实际推行特定版本的优质教育、有价值的知识以及好教师和好学生的行为规范，积极建构教育行动者与实践（Lewis et al., 2022）。
+> - **案例三：美国联邦学校监测基础设施 [[EDFacts]] 的关系维系机制** 社会拓扑学引导研究者追问治理空间如何在持续变动中保持稳固。Lewis and Hartong (2022) 对美国学校监测数据基础设施 EDFacts 的研究剖析了维系拓扑关系的日常机制：EDFacts 通过激励教师上报数据、促使工作人员维持高质量数据流并确保符合 EDFacts 技术规程，推动基层顺从联邦标准，从而经由不同模式的数据流重构联邦与地方尺度及其边界。
 
 > [!sub-claim] 4. 算法预测与国际组织未来情景把教育治理变成用未来管现在
 

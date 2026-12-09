@@ -666,6 +666,15 @@
     ]
   },
   {
+    "title": "Cognitive Infrastructures",
+    "type": "concept",
+    "path": "wiki/concepts/comparative-education/Cognitive Infrastructures.md",
+    "aliases": [
+      "认知性基础设施",
+      "Cognitive Infrastructure"
+    ]
+  },
+  {
     "title": "Comparative Education as a Cross-Sectional Area",
     "type": "concept",
     "path": "wiki/concepts/comparative-education/Comparative Education as a Cross-Sectional Area.md",
@@ -10735,6 +10744,16 @@
     "aliases": [
       "数据行为主义",
       "data-behaviourism"
+    ]
+  },
+  {
+    "title": "Datafication of Education",
+    "type": "concept",
+    "path": "wiki/concepts/educational-technology/Datafication of Education.md",
+    "aliases": [
+      "教育数据化",
+      "Datafication in Education",
+      "datafication"
     ]
   },
   {
@@ -33991,6 +34010,16 @@
     ]
   },
   {
+    "title": "Kalervo N. Gulson",
+    "type": "person",
+    "path": "wiki/persons/australia/Kalervo N. Gulson.md",
+    "aliases": [
+      "卡勒沃·古尔森",
+      "卡勒布·古尔森",
+      "Gulson, K. N."
+    ]
+  },
+  {
     "title": "Mark Rickinson",
     "type": "person",
     "path": "wiki/persons/australia/Mark Rickinson.md",
@@ -34063,6 +34092,15 @@
       "斯蒂芬·凯米斯",
       "凯米斯",
       "Kemmis, S."
+    ]
+  },
+  {
+    "title": "Steven Lewis",
+    "type": "person",
+    "path": "wiki/persons/australia/Steven Lewis.md",
+    "aliases": [
+      "史蒂文·刘易斯",
+      "Lewis, S."
     ]
   },
   {
@@ -36483,6 +36521,15 @@
     ]
   },
   {
+    "title": "Dipesh Chakrabarty",
+    "type": "person",
+    "path": "wiki/persons/india/Dipesh Chakrabarty.md",
+    "aliases": [
+      "迪佩什·查克拉巴蒂",
+      "Chakrabarty, D."
+    ]
+  },
+  {
     "title": "Mas Marco Kartodikromo",
     "type": "person",
     "path": "wiki/persons/indonesia/Mas Marco Kartodikromo.md",
@@ -37594,6 +37641,15 @@
       "Frenk, C.",
       "卡洛斯·弗伦克",
       "Carlos S. Frenk"
+    ]
+  },
+  {
+    "title": "Celia Lury",
+    "type": "person",
+    "path": "wiki/persons/uk/Celia Lury.md",
+    "aliases": [
+      "西莉亚·卢里",
+      "Lury, C."
     ]
   },
   {
@@ -56574,6 +56630,16 @@
       "早期预警指标系统",
       "EWIS",
       "Early Warning Indicator System (EWIS)"
+    ],
+    "subtype": "program"
+  },
+  {
+    "title": "EDFacts",
+    "type": "fact",
+    "path": "wiki/facts/us/EDFacts.md",
+    "aliases": [
+      "美国联邦学校监测数据基础设施",
+      "ED Facts"
     ],
     "subtype": "program"
   },

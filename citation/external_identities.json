@@ -22075,6 +22075,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Beech_2025_CE.md",
+        "wiki/persons/india/Dipesh Chakrabarty.md",
         "wiki/theories/comparative-education/Beyond-Human Spatialities.md"
       ],
       "title": "The Climate of History in a Planetary Age"
@@ -30556,7 +30557,8 @@
       "doi": "10.1080/02680939.2021.1995629",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Beech_2025_CE.md"
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Beech_2025_CE.md",
+        "wiki/persons/australia/Steven Lewis.md"
       ],
       "title": "Topological Genealogy: A Methodology to Research Transnational Digital Governance in/Through/as Change"
     },
@@ -49537,6 +49539,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Beech_2025_CE.md",
+        "wiki/persons/australia/Kalervo N. Gulson.md",
         "wiki/theories/comparative-education/Beyond-Human Spatialities.md"
       ],
       "title": "Emerging Data Infrastructures and the New Topologies of Education Policy"
@@ -49554,8 +49557,10 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Beech_2025_CE.md",
+        "wiki/concepts/comparative-education/Cognitive Infrastructures.md",
         "wiki/concepts/comparative-education/Synthetic Governance.md",
-        "wiki/concepts/sociology-of-education/Epistemic Infrastructure.md"
+        "wiki/concepts/sociology-of-education/Epistemic Infrastructure.md",
+        "wiki/persons/australia/Kalervo N. Gulson.md"
       ],
       "title": "Spatial Theories, Methods and Education Policy"
     },
@@ -73994,7 +73999,10 @@
       "doi": "10.1177/14749041211007496",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Beech_2025_CE.md"
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Beech_2025_CE.md",
+        "wiki/concepts/educational-technology/Datafication of Education.md",
+        "wiki/facts/us/EDFacts.md",
+        "wiki/persons/australia/Steven Lewis.md"
       ],
       "title": "New Shadow Professionals and Infrastructures Around the Datafied School: Topological Thinking as An Analytical Device"
     },
@@ -74021,7 +74029,8 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Beech_2025_CE.md",
         "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
-        "wiki/concepts/comparative-education/International Large-Scale Assessments.md"
+        "wiki/concepts/comparative-education/International Large-Scale Assessments.md",
+        "wiki/persons/australia/Steven Lewis.md"
       ],
       "title": "Platforms, Profits and PISA for Schools: New Actors, By-passes, and Topological Spaces in Global Educational Governance"
     },
@@ -74083,7 +74092,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Beech_2025_CE.md",
-        "wiki/concepts/comparative-education/International Large-Scale Assessments.md"
+        "wiki/concepts/comparative-education/International Large-Scale Assessments.md",
+        "wiki/persons/australia/Steven Lewis.md"
       ],
       "title": "PISA for Schools: Topological Rationality and New Spaces of the OECD’s Global Educational Governance"
     },
@@ -74174,7 +74184,8 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Beech_2025_CE.md",
         "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
-        "wiki/concepts/comparative-education/International Large-Scale Assessments.md"
+        "wiki/concepts/comparative-education/International Large-Scale Assessments.md",
+        "wiki/persons/australia/Steven Lewis.md"
       ],
       "title": "New Topological Spaces and Relations of the OECD’s Global Educational Governance"
     },
@@ -75286,6 +75297,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Beech_2025_CE.md",
+        "wiki/concepts/educational-technology/Datafication of Education.md",
         "wiki/theories/comparative-education/Spatial-Temporalities.md"
       ],
       "title": "Relations and Locations: New Topological Spatio-Temporalities in Education"
@@ -77478,6 +77490,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Beech_2025_CE.md",
+        "wiki/persons/uk/Celia Lury.md",
         "wiki/theories/comparative-education/Social Topology.md"
       ],
       "title": "Introduction: The Becoming Topological of Culture"
@@ -111186,7 +111199,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Beech_2025_CE.md"
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Beech_2025_CE.md",
+        "wiki/persons/australia/Kalervo N. Gulson.md"
       ],
       "title": "Dispositions and Situations of Governance: The Example of Data Infrastructure in Australian Schooling"
     },
@@ -111194,9 +111208,10 @@
       "doi": "10.1080/02680939.2019.1678766",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Beech_2025_CE.md",
+        "wiki/concepts/comparative-education/Cognitive Infrastructures.md",
         "wiki/concepts/comparative-education/Synthetic Governance.md",
-        "wiki/concepts/sociology-of-education/Epistemic Infrastructure.md"
+        "wiki/concepts/sociology-of-education/Epistemic Infrastructure.md",
+        "wiki/persons/australia/Kalervo N. Gulson.md"
       ],
       "title": "Becoming Information Centric: The Emergence of new Cognitive Infrastructures in Education Policy"
     },
@@ -121793,6 +121808,14 @@
       ],
       "title": ""
     },
+    "Terranova, 2012": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/persons/uk/Celia Lury.md"
+      ],
+      "title": ""
+    },
     "Terri Seddon, 2023": {
       "doi": "https://doi.org/10.1080/03050068.2023.2215643",
       "isbn": "",
@@ -129998,7 +130021,9 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Beech_2025_CE.md",
         "wiki/concepts/comparative-education/Anticipatory Governance.md",
+        "wiki/concepts/educational-technology/Datafication of Education.md",
         "wiki/concepts/educational-technology/Learning Analytics.md",
+        "wiki/persons/australia/Kalervo N. Gulson.md",
         "wiki/theories/comparative-education/Spatial-Temporalities.md"
       ],
       "title": "Anticipating Education: Governing Habits, Memories and Policy-Futures"
