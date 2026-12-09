@@ -78,7 +78,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-12
-updated: 2026-12-05
+updated: 2026-12-09
 ---
 
 ---
@@ -97,8 +97,8 @@ updated: 2026-12-05
 > *The shift toward governance by numbers in the education sector accompanied a shift from input regulation to performance measurement, as epitomised in International Large-Scale Student Assessments (e.g. OECD’s PISA or IEA’s TIMSS) designed and delivered by IOs. Numbers became the primary language code between state and non-state entities and between IOs and governments.*
 
 > [!boundary]- 概念边界
-> - 不等于 国家教育质量监测 — 国家监测仅在主权疆域内部行使督导职能，而 ILSAs 依赖跨国排名、同行外部羞辱与横向政策借鉴。
-> - 不适用于 — 诊断个别学生课堂微观学习障碍或进行日常[[Homework\|作业]]评分的[[Formative Assessment\|形成性评价]]情境。
+> - **不等于 国家教育质量监测** 国家监测仅在主权疆域内部行使督导职能，而 ILSAs 依赖跨国排名、同行外部羞辱与横向政策借鉴。
+> - **不适用于 微观形成性评价情境** ILSAs 无法用于诊断个别学生课堂微观学习障碍或进行日常[[Homework\|作业]]评分等[[Formative Assessment\|形成性评价]]情境。
 
 ---
 
@@ -147,11 +147,20 @@ updated: 2026-12-05
 
 ---
 
+> [!concept-proposition] 命题三｜国际大规模评估以社会拓扑、同步时空与超越人类基础设施重塑教育治理空间
+> **跨尺度空间生产与时空压缩效应** 围绕 ILSAs 如何绕过传统民族国家疆界、同步全球比较节律并作为非人类行动要素维系跨国网络展开。
+>
+> > [!claim] [[Argument_Beech_2025_CE|Beech et al. (2025)]]
+> > **拓扑治理空间、同步比较时空与基础设施联结** 从空间理论三重视角剖析可见：第一，在[[Social Topology|社会拓扑学]]维度，[[PISA for Schools]] 等项目构建了超越文化与国界的测量比较拓扑空间，使学校和地方机构能够直接绕过民族国家政府接入全球参照序列，在绩效机制上与国家体系实现拓扑区分（Lewis, 2020; Lewis & Lingard, 2023; Lewis et al., 2016）；第二，在[[Spatial-Temporalities|空间-时间性]]维度，世界不同地区学生在相同日期参加测验、分数同步发布且分析逐步趋近实时运作，压缩出高度同步的跨国比较“时空”（timespace）（Lingard & Thompson, 2017, p. 10）；第三，在[[Beyond-Human Spatialities|超越人类的空间性]]维度，国际大规模评估与全球指标充当联结人类行动者与宽广时空的非人类要素，并与[[Data Infrastructure|数据基础设施]]及[[Epistemic Infrastructure|认知基础设施]]共同维系跨国[[Policy Network|政策网络]]（Piattoeva, 2018, p. 114）。[[Argument_Beech_2025_CE|(Beech et al., 2025, pp. 187–188, 192)]]
+
+---
+
 > [!contrast-table] 所有命题归纳
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
 > | **制度繁衍命题** | 指标测评从工具[[Alienation\|异化]]为自给自足的全球数字规制帝国 | 经合组织评价工具矩阵的跨学段扩张 | [[Christian Ydesen\|Ydesen]]; [[Gita Steiner-Khamsi\|Steiner-Khamsi]] |
 > | **政治借力命题** | 跨国分数危机被国家行政当局策略性挪用为改革合法化盾牌 | 经历 PISA 冲击或面临国内改革阻力的主权国家 | [[Kerstin Martens\|Martens]]; [[Gita Steiner-Khamsi\|Steiner-Khamsi]] |
+> | **空间治理重构命题** | 测评构建绕过国家的拓扑比较空间、同步全球时空与跨国基础设施网络 | 校级国际测评参与、实时数据监测与跨国治理研究 | [[Argument_Beech_2025_CE\|Beech et al. (2025)]] |
 
 ---
 
@@ -159,6 +168,7 @@ updated: 2026-12-05
 > - **1960 年代 — 学术先驱探索期（[[IEA]] 成立）** 托尔斯滕·胡森等人在德国汉堡创立国际教育成就评价协会，启动首批跨国数学与科学探索性测验（[[First International Mathematics Study|FIMS]]）。
 > - **1990 年代 — 政治化与问责制转型** [[OECD\|经合组织]]介入指标研制（[[International Indicators of Education Systems\|INES]]），标志着大规模测验从纯学者好奇心转向服务于国家经济[[Competitiveness|竞争力]]和政府绩效问责。
 > - **2000 年至今 — 规制帝国与全生命周期扩张** 经合组织 [[PISA]] 确立全球统治地位，并向教师（[[Teaching and Learning International Survey\|TALIS]]）、成人（[[Programme for the International Assessment of Adult Competencies\|PIAAC]]）、高等教育（[[OECD AHELO Project\|AHELO]]）及全球南方（[[PISA for Development\|PISA-D]]）全面蔓延，构建了无孔不入的全球测评复合体。[[Argument_Steiner-Khamsi_2024_CE\|(Steiner-Khamsi, Martens, et al., 2024, pp. 541–543)]]
+> - **2020 年代 — 空间理论视角下的拓扑、时空与基础设施重释** [[Argument_Beech_2025_CE|Beech et al. (2025, pp. 187–188, 192)]] 综合 [[Social Topology|社会拓扑学]]、[[Spatial-Temporalities|空间-时间性]]与[[Beyond-Human Spatialities|超越人类的空间性]]，揭示 [[PISA for Schools]] 等项目如何创造绕过国家政府的拓扑治理空间、压缩同步全球比较时空并依托基础设施联结跨国[[Policy Network|政策网络]]。
 
 ---
 
@@ -195,7 +205,34 @@ updated: 2026-12-05
 
 ---
 
-> [!evidence-grid-a] 相关研究索引
+> [!entry-map] 条目关联
+>
+> | 条目 | 类型 | 关系 |
+> |:-----|:-----|:-----|
+> | [[Governing by Numbers]] | 概念 | 国际大规模评估充当按数字治理的核心技术基础设施，推动从投入规制转向产出测量（[[Argument_Steiner-Khamsi_2024_CE\|Steiner-Khamsi, Martens, et al., 2024]]） |
+> | [[Policy Brokerage]] | 概念 | 测评结果借助跨国政策中介打包并传导至国家改革议程（[[Argument_Steiner-Khamsi_2024_CE\|Steiner-Khamsi, Martens, et al., 2024]]） |
+> | [[Commensuration]] | 概念 | 通过标准化跨文化分值将异质教育实践通约化为单一可比排名（[[Argument_Steiner-Khamsi_2024_CE\|Steiner-Khamsi, Martens, et al., 2024]]） |
+> | [[Consequential Validity]] | 概念 | 关注跨国测评排名在政策误用、应试窄化与课程简化中引发的结果效度风险（[[Argument_Forestier_2017_Compare\|Forestier & Adamson, 2017]]） |
+> | [[Data Infrastructure]] | 概念 | 支撑大规模测评数据采集、跨空间流通与治理计算的社会-技术支撑体系（[[Argument_Beech_2025_CE\|Beech et al., 2025]]） |
+> | [[Epistemic Infrastructure]] | 概念 | 国际大规模评估参与构成的知识基础设施，塑造政策认知边界与自动化决策逻辑（[[Argument_Beech_2025_CE\|Beech et al., 2025]]） |
+> | [[Social Topology]] | 理论 | 阐释 [[PISA for Schools]] 如何构造绕过民族国家的拓扑比较空间与新尺度关系（[[Argument_Beech_2025_CE\|Beech et al., 2025]]） |
+> | [[Spatial-Temporalities]] | 理论 | 揭示全球同步施测、同步放榜与实时分析所压缩的跨国“时空”（[[Argument_Beech_2025_CE\|Beech et al., 2025]]） |
+> | [[Beyond-Human Spatialities]] | 理论 | 将国际测评与指标视作维系跨国政策网络的超越人类行动要素（[[Argument_Beech_2025_CE\|Beech et al., 2025]]） |
+> | [[Item Response Theory]] | 方法 | 保障跨国测验项目在不同语言文化样本间具备等值性的核心心理测量模型 |
+> | [[Matrix Sampling]] | 方法 | 通过旋转分发子测验模块在可控时间内推断总体素养表现的抽样技术 |
+> | [[Hierarchical Linear Model]] | 方法 | 联合学生背景问卷估计家庭、学校与国家多层级解释变量的计量模型 |
+> | [[PISA]] | 事实 | 经合组织主持的代表性国际大规模评估项目，推动全球比较时空同步化与“PISA 冲击” |
+> | [[PISA for Schools]] | 事实 | 面向校级的国际参照测评工具，构成绕过中央政府的拓扑治理案例（[[Argument_Beech_2025_CE\|Beech et al., 2025]]） |
+> | [[TIMSS]] | 事实 | 国际教育成就评价协会（[[IEA]]）主持的跨国数学与科学趋势评估项目 |
+> | [[OECD]] | 事实 | 主导 INES、PISA 与 TALIS 等测评矩阵的核心政府间国际组织 |
+> | [[IEA]] | 事实 | 自 1960 年代启动跨国学业评价研究的先驱国际学术评价组织 |
+> | [[Gita Steiner-Khamsi]] | 人物 | 揭示国际大规模评估作为数字治理中介与危机外部化工具的比较教育学者 |
+> | [[Andreas Schleicher]] | 人物 | 长期主导经合组织 PISA 与全球教育评价拓展的核心政策官员 |
+
+---
+
+> [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Steiner-Khamsi_2024_CE\|Steiner-Khamsi, Martens, et al. (2024)]] — 系统重构国际大规模学生评估从战后冷战时期向当代[[Governing by Numbers\|数字治理]] 2.0 跨国中介演进的制度史，揭示其作为硬事实施展[[Soft Power\|软权力]]的物质基石。
 > - [[Argument_Barrenechea_2023_JEC|Barrenechea et al. (2023)]] — 阐述国际大规模学生评估如何充当全球教育定位系统，借助跨时空度量标尺使识别并比较提质增量系统成为可能。
 > - [[Argument_Forestier_2017_Compare|Forestier and Adamson (2017)]] — 对照 PISA 与朱利安 1817 年比较教育计划，揭示大规模量化评估的技术、情境与结果效度局限，并以[[Learning Metrics Task Force|学习指标工作组]]框架呼应整全视野。
+> - [[Argument_Beech_2025_CE|Beech et al. (2025)]] — 综合[[Social Topology|社会拓扑学]]、[[Spatial-Temporalities|空间-时间性]]与[[Beyond-Human Spatialities|超越人类的空间性]]，阐明国际大规模评估如何重构绕过国家的拓扑比较空间、同步全球时空及跨国基础设施网络。

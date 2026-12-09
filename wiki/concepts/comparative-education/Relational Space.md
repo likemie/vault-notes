@@ -221,6 +221,25 @@ updated: 2026-12-09
 
 ---
 
+> [!entry-map] 条目关联
+>
+> | 条目 | 类型 | 关系 |
+> |:-----|:-----|:-----|
+> | [[Social Topology]] | 理论 | 将关系性空间延伸至拓扑流形、边界重组与跨空间属性存续分析（[[Argument_Beech_2025_CE\|Beech et al., 2025]]） |
+> | [[Spatial-Temporalities]] | 理论 | 补充时间维度，共同揭示全球化与治理中的时空互构与实时预期机制（[[Argument_Beech_2025_CE\|Beech et al., 2025]]） |
+> | [[Beyond-Human Spatialities]] | 理论 | 将关系性空间主体由人类与社会网络拓展至人造技术基础设施与自然生态存在（[[Argument_Beech_2025_CE\|Beech et al., 2025]]） |
+> | [[Transfer Space]] | 概念 | 关系性空间在跨国政策分析中的中层操作化载体，指涉中介打包与行政过滤发生的关系场域（[[Argument_Steiner-Khamsi_2024_CE\|Steiner-Khamsi, Martens, et al., 2024]]） |
+> | [[Policy Mobility]] | 概念 | 以关系性空间替代固定领土容器来追踪政策跨界移动、转译与地方重构过程 |
+> | [[Policy Network]] | 概念 | 刻画跨国政策行动者、机构与资本之间超越行政边界的联结拓扑（[[Argument_Rowe_2023_ECNUROE\|Rowe, 2023]]） |
+> | [[Assemblage]] | 概念 | 与关系性空间协同解析人类行动者、法律条文、法人实体与技术物件构成的异质支配装配（[[Argument_Rowe_2022_IJER\|Rowe, 2022]]） |
+> | [[Methodological Nationalism]] | 概念 | 关系性空间范式着力突破的传统分析预设，批判以民族国家为天然封闭容器的比较视角 |
+> | [[Methodological Transnationalism]] | 概念 | 与关系性空间在方法论上呼应，主张跨越多重尺度追踪行动者与治理网络 |
+> | [[Governing by Numbers]] | 概念 | 数字治理依托全球/国家关系性空间与国际指标中介重塑国家政策议程（[[Argument_Steiner-Khamsi_2024_CE\|Steiner-Khamsi, Martens, et al., 2024]]） |
+> | [[Jason Beech]] | 人物 | 将关系性空间系统引入比较教育学并推动其向拓扑、时间与超越人类维度拓展的核心学者（[[Argument_Beech_2015_GSE\|Beech & Artopoulos, 2015]]; [[Argument_Beech_2025_CE\|Beech et al., 2025]]） |
+> | [[Gita Steiner-Khamsi]] | 人物 | 推进国家与全球相互依存关系空间理论及转移空间过滤分析的代表学者（[[Argument_Steiner-Khamsi_2024_CE\|Steiner-Khamsi, Martens, et al., 2024]]） |
+
+---
+
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Beech_2015_GSE\|Beech and Artopoulos (2015)]] — 比较教育学中系统运用关系性空间[[Paradigm\|范式]]的早期代表作，论述空间如何由社会行动者网络[[Assemblage\|组装]]和沟通过程所构建。
 > - [[Argument_Steiner-Khamsi_2024_CE\|Steiner-Khamsi, Martens, et al. (2024)]] — 提出[[Governing by Numbers\|数字治理]] 2.0 框架，将国家与全球置于相互依存的关系性空间中，实证解构[[Transfer Space\|转移空间]]中的[[Policy Brokerage\|政策中介]]与行政两阶段过滤。

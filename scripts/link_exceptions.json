@@ -2698,5 +2698,25 @@
       "sentence": "教育研究规模庞大且高度多样，综合方法涵盖叙述综述、系统综述、最佳证据综合与实在论路径。",
       "target": "wiki/facts/new-zealand/Best Evidence Synthesis.md"
     }
+  ],
+  "wiki/concepts/comparative-education/Shape-Shifting.md": [
+    {
+      "sentence": "The core intellectual problem is to identify the shape-shifting of the educational phenomenon as it travels across space, and to construct an explanation of the metamorphoses.*",
+      "target": "wiki/concepts/research-methodology/Construct.md"
+    },
+    {
+      "sentence": "**专业支持断裂下的反向资本俘获** 比奇通过拉美实证经验判定，去情境化的外来政策处方在微观学校遭遇教师职业惯性与现实物质约束时，必然激发出始料未及的实践异化；阿根廷教师在面对赋予高度“专业自主权”却缺乏配套课程构建能力的新大纲时，因失控恐慌而集体翻抄商业教辅图书目录备课，使崇高的专业自主异化为国家课程主权向私人出版资本的逆向让渡。",
+      "target": "wiki/concepts/educational-philosophy/The Sublime.md"
+    }
+  ],
+  "wiki/arguments/journal-articles/Comparative Education/Argument_Beech_2025_CE.md": [
+    {
+      "sentence": "三者协同介入 PDD、治理转型与全球危机三组当代现象，使分析得以从认识论层面逐层推进至政治开放性与多物种伦理层面。",
+      "target": "wiki/concepts/educational-psychology/Open-Mindedness.md"
+    },
+    {
+      "sentence": "梳理过去十年比较教育与社会科学中社会拓扑学、空间-时间性与超越人类空间性的代表文献，逐项拆解其本体预设、核心构件与方法论要求。",
+      "target": "wiki/concepts/research-methodology/Document.md"
+    }
   ]
 }
