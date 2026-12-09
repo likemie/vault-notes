@@ -3,10 +3,14 @@ title: Historical Sociology of Concept Formation
 aliases:
   - 概念形成的历史社会学
   - 概念形成历史社会学
-  - historical sociology of concept formation
 summary: "由玛格丽特·萨默斯提出的历史社会学研究进路，主张将概念视为嵌入特定时空现场的词语，通过追踪其公共史、意义流变与制度共鸣，解释特定思维方式如何被常态化。"
 type: method
 method_type: qualitative
+method_family: "qualitative"
+method_related_count: 0
+method_related_level: 0
+method_related_stars: "☆"
+method_related_color: "#dbeafe"
 cssclasses:
   - method-manual
 tags:

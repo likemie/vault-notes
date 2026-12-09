@@ -3,9 +3,13 @@ title: Educational Space
 aliases:
   - 教育空间
   - 教育空间概念
-  - educational space
 summary: "比较教育与教育社会学分析概念，将教育过程从静态民族国家情境容器重塑为由宏观治理实践与个体日常经验交织而成的关系性时空场域，涵盖社会化、学校教育与教育三重时空。"
 type: concept
+domain: "comparative-education"
+related_count: 0
+related_level: 0
+related_stars: "☆"
+related_color: "#e5e7eb"
 tags:
   - theme/comparative-education
   - theme/educational-space
@@ -55,7 +59,7 @@ updated: 2026-12-09
 ---
 
 > [!feature] 核心要素
-> - **三重学习时空** 学习在三种不同的时空（space-times）中展开：家庭、社区与职场中基于文化沉浸的**社会化**（socialisation）；由教会或国家聘用专职教师主导的**学校教育**（schooling）；以及个体在治理与经验张力间自我导航的**教育**（education）（McLeod et al., 2018；转引自 [[Argument_Seddon_2023_CE|Seddon, 2023, pp. 441–442]]）。
+> - **三重学习时空** 学习在三种不同的时空（space-times）中展开：家庭、社区与职场中基于文化沉浸的**社会化（socialisation）**；由教会或国家聘用专职教师主导的**学校教育（schooling）**；以及个体在治理与经验张力间自我导航的**教育（education）（McLeod et al., 2018；转引自 [[Argument_Seddon_2023_CE|Seddon, 2023, pp. 441–442]]）**。
 > - **边界地带与时空地** 遵循多琳·马西（Doreen Massey, 2005）与萨斯基亚·萨森（Saskia Sassen, 2003）的空间理论，教育空间是在特定“时空地”汇聚迄今为止全部故事的场所，在其中政策规范与日常经验发生摩擦。[[Argument_Seddon_2023_CE|(Seddon, 2023, pp. 441–442)]]
 > - **观看者与叙事能动性** 受约翰·伯格（John Berger, 1972）与玛格丽特·萨默斯（Margaret Somers, 1994）启发，行动者作为关系性的“观看者”在“微小当下”（little now）中选择、忽略或调动各种“教导”（teachings），并在较少受仪式化规制的空间中主张“观看的权利”。[[Argument_Seddon_2023_CE|(Seddon, 2023, p. 442)]]
 

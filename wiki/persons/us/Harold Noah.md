@@ -88,7 +88,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-05
-updated: 2026-11-20
+updated: 2026-12-09
 ---
 
 ---
@@ -219,6 +219,7 @@ updated: 2026-11-20
 > [!critique] 批评索引
 > - [[Argument_Kazamias_2009_HistoricalReflections|Kazamias (2009a)]] — 批评哥大学派“以变量替代系统”的教条抹杀了国家具体的历史土壤，揭露战后量化实证范式充当国家计划与技术援助合法化借口的政治功能。
 > - [[Argument_Cowen_2009_HistoryCreation|Cowen (2009a)]] — 肯定其起源史提供的学科合法性，但指出这套单线进化谱系在客观上遮蔽了非西方经验与未归档的历史复杂性。
+> - [[Argument_Cowen_2023_CE|Cowen (2023)]] — 批评诺亚（Noah, 1973, p. 114）提出尽量以概念（[[Variable|变量]]）名称取代系统（国家）名称虽打破传统却易将学科引向思想僵化，并将其目的论学科史（Noah & Eckstein, 1969）列为“进步假设”的典型例证。
 
 > [!warning] 未解问题与边界
 > 诺亚倡导的假说检验与统计控制模型高度依赖跨国数据的质量与测量口径的一致性；在制度差异悬殊的社会情境中，量化变量容易掩盖教育实践的本土文化脉络与主观意义。

@@ -545,6 +545,14 @@
     ]
   },
   {
+    "title": "Anthropocene Educational Space",
+    "type": "concept",
+    "path": "wiki/concepts/comparative-education/Anthropocene Educational Space.md",
+    "aliases": [
+      "人类世教育空间"
+    ]
+  },
+  {
     "title": "Anticipatory Governance",
     "type": "concept",
     "path": "wiki/concepts/comparative-education/Anticipatory Governance.md",
@@ -1065,6 +1073,15 @@
       "Bildungsdurchlässigkeit",
       "system permeability",
       "track permeability"
+    ]
+  },
+  {
+    "title": "Educational Space",
+    "type": "concept",
+    "path": "wiki/concepts/comparative-education/Educational Space.md",
+    "aliases": [
+      "教育空间",
+      "教育空间概念"
     ]
   },
   {
@@ -2277,6 +2294,16 @@
     "aliases": [
       "社会克隆",
       "制度克隆"
+    ]
+  },
+  {
+    "title": "Societalisation",
+    "type": "concept",
+    "path": "wiki/concepts/comparative-education/Societalisation.md",
+    "aliases": [
+      "社会化建构",
+      "社会同化治理",
+      "Vergesellschaftung"
     ]
   },
   {
@@ -29477,6 +29504,15 @@
     ]
   },
   {
+    "title": "Historical Sociology of Concept Formation",
+    "type": "method",
+    "path": "wiki/methods/qualitative/Historical Sociology of Concept Formation.md",
+    "aliases": [
+      "概念形成的历史社会学",
+      "概念形成历史社会学"
+    ]
+  },
+  {
     "title": "Historical-Comparative Method",
     "type": "method",
     "path": "wiki/methods/qualitative/Historical-Comparative Method.md",
@@ -29623,6 +29659,15 @@
     "path": "wiki/methods/qualitative/Member Tests.md",
     "aliases": [
       "成员核验"
+    ]
+  },
+  {
+    "title": "Memory Work",
+    "type": "method",
+    "path": "wiki/methods/qualitative/Memory Work.md",
+    "aliases": [
+      "记忆工作法",
+      "记忆工作"
     ]
   },
   {
@@ -49035,6 +49080,17 @@
       "世界教育改革数据库",
       "WERD",
       "World Education Reform Database (WERD)"
+    ],
+    "subtype": "program"
+  },
+  {
+    "title": "World Yearbook of Education",
+    "type": "fact",
+    "path": "wiki/facts/global/World Yearbook of Education.md",
+    "aliases": [
+      "世界教育年鉴",
+      "WYB",
+      "Yearbook of Education"
     ],
     "subtype": "program"
   },

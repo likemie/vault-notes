@@ -3,10 +3,14 @@ title: Memory Work
 aliases:
   - 记忆工作法
   - 记忆工作
-  - memory work
 summary: "由弗里嘉·豪格发展的质性社会研究方法，通过以第三人称视角撰写的短篇非虚构记忆文本，将特定时空场所中的冲突、沉默与盲区还原为经验场域，用于问题化社会概念的嵌入性。"
 type: method
 method_type: qualitative
+method_family: "qualitative"
+method_related_count: 0
+method_related_level: 0
+method_related_stars: "☆"
+method_related_color: "#dbeafe"
 cssclasses:
   - method-manual
 tags:

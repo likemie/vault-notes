@@ -2,9 +2,13 @@
 title: Anthropocene Educational Space
 aliases:
   - 人类世教育空间
-  - anthropocene educational space
 summary: "比较教育前沿概念，刻画地球系统进入不稳定人类世后正在涌现的行星尺度教育场域，主张比较教育从服务人类例外论的“测量他者”转向基于三重行星认识论的“支持他者”。"
 type: concept
+domain: "comparative-education"
+related_count: 0
+related_level: 0
+related_stars: "☆"
+related_color: "#e5e7eb"
 tags:
   - theme/comparative-education
   - theme/anthropocene
@@ -45,7 +49,7 @@ updated: 2026-12-09
 ---
 
 > [!feature] 核心要素
-> - **气候危机作为“困境”而非“问题”** 借鉴道格拉斯·海因（Dougald Hine, 2018, 2023）的区分，认为气候变化无法靠技术修复（techno fixes）彻底解决并维持原有生活方式，而是需要通过多元故事化劳作与学习共同度过的历史性“困境”。[[Argument_Seddon_2023_CE|(Seddon, 2023, p. 440)]]
+> - **气候危机作为“困境”而非“问题”** 借鉴道格拉斯·海因（Dougald Hine, 2018, 2023）的区分，认为气候变化无法靠技术修复（techno fixes）彻底解决并维持原有生活方式，它构成了需要通过多元故事化劳作与学习共同度过的历史性“困境”。[[Argument_Seddon_2023_CE|(Seddon, 2023, p. 440)]]
 > - **三重行星认识论** 人类在人类世的存续必须整合科学（science）、人文（humanities）与传播（communication）三种认识论，消除科学史与人类深时物种史的隔阂（Chakrabarty, 2009），使教育重心从领土空间配置转向维系代际生命的时间性。[[Argument_Seddon_2023_CE|(Seddon, 2023, pp. 439, 452)]]
 > - **多物种共生的“我们”** 挑战启蒙现代性中将人类置于其他有情生命之上、将部分群体置于另一些群体之上的例外论，通过叙事想象（Haraway, 2016）和阿米塔夫·高希（Amitav Ghosh, 2016）所说的“辨识”（recognition），理解人类动物与其他生命如何共同支撑宜居星球。[[Argument_Seddon_2023_CE|(Seddon, 2023, pp. 437, 440, 452–453)]]
 
