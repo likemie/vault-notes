@@ -108,7 +108,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-26
-updated: 2026-11-21
+updated: 2026-12-09
 ---
 
 ---
@@ -253,6 +253,7 @@ updated: 2026-11-21
 > - **2018 — Hartong 的社会-技术转译与政策[[Topological Spatialisation\|拓扑学重组]] (Topological Re-[[Assemblage]] & Sociotechnical Translation)** [[Sigrid Hartong\|西格丽德·哈通]]（Sigrid Hartong）将 [[Actor-Network Theory\|ANT]] 转译社会学与[[Topological Spatialisation\|拓扑空间]]理论融入跨尺度政策研究，揭示德国教育监测战略如何通过柏林 [[Institute for Educational Quality Improvement\|IQB]][[Center of Calculation\|计算中心]]与 [[Vergleichsarbeiten\|VERA]] 题库平台将国家标准转译并拓扑折叠进各州学校与班级微观实践。（[[Argument_Hartong_2018_GSE\|Hartong, 2018]]）
 > - **2018 — Grey & Morris 的[[Mediatised Governance\|媒介化治理]]与逆向转译拓展 (Mediatised Borrowing & [[Shape-Shifting]])** [[Paul Morris\|保罗·莫里斯]]（Paul Morris）与休·格雷（Sue Grey）将 3T 视角延伸至现代跨国评估（[[PISA]]）时代的[[Policy Borrowing\|政策借用]]，揭示了全球测评样板如何作为外部参考资源被国内政客通过“遗漏[[Discourse|话语]]”与媒介公关实施高度策略性的转译，并在媒体“[[Policy Avoidance\|政策规避]]”下最终转化为强化本土私有化与行政集权的异化形态。（[[Argument_Grey_2018_CE\|Grey & Morris, 2018]]）
 > - **2023 — Klerides 的国际关系[[Paradigm\|范式]]引入 (Theoretical Expansion)** [[Eleftherios Klerides\|埃莱夫塞里奥斯·克莱里德斯]]（Eleftherios Klerides）从[[Wight's Three Traditions of International Theory\|国际关系理论]]视角拓展 3T 分析范式，划分为现实主义、理性主义与[[Revolutionism\|革命主义]]三大路径。（[[Argument_Klerides_2023_CE\|Klerides, 2023, pp.422–427]]）
+> - **2023 — 回归转移与[[Educated Identity|受教育身份]]二元支点** [[Argument_Cowen_2023_CE|Cowen (2023)]] 重申“一移动就变形”的国际转移形态学谜题与受教育身份并列为比较教育重建的两大核心议程，用以抵御效率测量对文化与权力分析的抽空。（[[Argument_Cowen_2023_CE|Cowen, 2023, pp. 334–335]]）
 > - **2024 — Zhou & Westberg 的中国民国实证深化 (Historical Application)** [[Argument_Zhou_2024_CE\|Zhou and Westberg (2024)]] 运用 3T 框架精准拆解民国时期（1919–1928）[[John Dewey\|杜威]][[Pragmatic Paradigm\|实用主义]]在华转移、去政治化转译与转化为[[Scientific Attitude\|科学态度]]的历史过程。
 > - **2024 — Steiner-Khamsi et al. 的自指性转译与程序性过滤深化 (Autopoietic Translation & Procedural Funneling)** 吉塔·施泰纳-哈姆西（[[Gita Steiner-Khamsi]]）、Martens 与 Ydesen 将[[Niklas Luhmann\|卢曼]]系统论与政策全流程视角融入 3T 框架，指出转移发生在国际组织与本土行动者互动的多维“[[Transfer Space\|转移空间]]（Transfer Space）”；转译是教育系统内部将外部治理逻辑转化为“以学习为中心”的自指性重构，以建构准外部参照点；并在实证层面揭示了跨国借词在政策周期从咨询到颁布阶段所经历的由宽到窄的程序性政治漏斗。（[[Argument_Steiner-Khamsi_2024_CE\|Steiner-Khamsi, Martens, et al., 2024]]）
 
@@ -282,9 +283,10 @@ updated: 2026-11-21
 
 ---
 
-> [!evidence-grid] 相关研究索引
+> [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Hartong_2018_GSE\|Hartong (2018)]] — 结合 [[Actor-Network Theory\|ANT]] 转译理论与[[Topological Spatialisation\|拓扑空间]]学，揭示绩效[[Data Infrastructure\|数据基础设施]]与 [[Institute for Educational Quality Improvement\|IQB]] [[Center of Calculation\|计算中心]]如何将国家监测标准转译为微观诊断实践并实现跨尺度的[[Governing at a Distance\|远处治理]]重组。
 > - [[Argument_Cowen_2009_CE\|Cowen (2009b)]] — 提出 3T 核心[[Analytic Framework\|分析框架]]，并使用战后德日改革与后殖民教育重组阐释。
+> - [[Argument_Cowen_2023_CE\|Cowen (2023)]] — 将“一移动就变形”的国际转移问题确立为比较教育重建的二元核心支点之一，批判结果导向测量对转移研究的替代（pp. 334–335）。
 > - [[Argument_Beech_2009_CE\|Beech (2009a)]] — 应用 3T 框架分析拉美课程改革，引入[[Space of Flows|流动空间]]与[[Space of Places|地方空间]]二分法，追踪能力[[Discourse|话语]]在微观实践中的[[Recontextualization|再情境化]][[Shape-Shifting|形变]]（pp. 348–361）。
 > - [[Argument_Beech_2009_GlobalGarden\|Beech (2009b)]] — 结合全球教育[[Champ|场域]]五位置模型深化 3T 框架，揭示转移在国际组织[[Pragmatic Paradigm|实用主义]]过度简化、转译在本土[[Gatekeepers|守门人]]跨界垄断、转化在阿根廷学校实践脱节中的形变机制（pp. 348–355）。
 > - [[Argument_Klerides_2023_CE\|Klerides (2023)]] — 从[[Wight's Three Traditions of International Theory\|国际关系理论]]视角拓展 3T 分析[[Paradigm\|范式]]。
