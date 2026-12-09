@@ -9,7 +9,7 @@ title: "Argument_Cowen_2023_CE"
 argument_key: "Argument_Cowen_2023_CE"
 argument_display_title: "Comparative education: and now? Comparative Education, 59(3), 326–340"
 argument_kind: "journal-article"
-argument_related_count: 71
+argument_related_count: 75
 argument_related_level: 7
 argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -63,16 +63,17 @@ related_theories:
 related_methods:
   - "[[Documentary Analysis]]"
   - "[[Ideology Critique]]"
-  - "[[Inference to the Best Explanation]]"
 related_persons:
   - "[[Michael Sadler]]"
   - "[[Marc-Antoine Jullien]]"
   - "[[Andreas Kazamias]]"
   - "[[Eleftherios Klerides]]"
   - "[[Daniel Tröhler]]"
+  - "[[António Nóvoa]]"
   - "[[Pierre Bourdieu]]"
   - "[[Jürgen Habermas]]"
   - "[[Niklas Luhmann]]"
+  - "[[Harold Noah]]"
   - "[[Francis Bacon]]"
   - "[[Edmund King]]"
   - "[[Stephen Ball]]"
@@ -83,9 +84,12 @@ related_persons:
   - "[[Isaac Kandel]]"
   - "[[Nicholas Hans]]"
   - "[[Brian Holmes]]"
+  - "[[Robert Cowen]]"
   - "[[Michael Barber]]"
+  - "[[Basil Bernstein]]"
 related_facts:
   - "[[Comparative Education Society in Europe]]"
+  - "[[Comparative and International Education Society]]"
   - "[[European Education]]"
   - "[[World Council of Comparative Education Societies]]"
   - "[[PISA]]"
@@ -173,14 +177,16 @@ sources:
 > [!sub-claim] 1. 塞浦路斯会议吹捧先知，暴露了学科定位焦虑
 
 > [!warrant] 制度繁荣与历史倒退冲动之间的悖论
-> 面对比较教育的未来，常见两种失效姿态：一是如黑夜浓雾中驾车般紧张祈祷平安，二是如劣质政客般高声重复明日必将富裕自由；第三种则是安静却令人[[Aesthetic Shock|震颤]]的顿悟，即未来就是现在且已迫在眉睫。2018 年[[Comparative Education Society in Europe|欧洲比较教育学会]]（Comparative Education Society in Europe，CESE）塞浦路斯会议以教育中的身份认同（Klerides & Carney, 2021）为主题，由安东尼奥·诺沃亚（António Nóvoa, 2021）发表开幕主旨演讲并照常举办为期一周的工作坊，但在《[[European Education]]》(2018) 纪念 CESE 荣誉会员安德烈亚斯·卡扎米亚斯（[[Andreas Kazamias]]）的特刊讲座中，发言者却即兴将这位习惯自称倡导渐进、现代主义、[[Educational Meliorism|改良主义]]、普罗米修斯式比较教育（[[Argument_Kazamias_2009_HistoricalReflections|Kazamias, 2009a]], 2009b）的学者追捧为预见当代危机的哲学先知，呼吁以希腊人文主义与灵魂教育（[[Paideia]]）重新平衡学科。比较教育在过去五十年已从少数机构的小众专攻扩展至各大洲大学教育系，拥有从文凭、博士到博士后的完整梯队、隶属[[World Council of Comparative Education Societies|世界比较教育学会联合会]]（World Council of Comparative Education Societies，WCCES）的学会网络、严肃的期刊对话以及可观的资助与咨询[[Competitiveness|竞争力]]；若在如此建制基础之上仍急于把半个世纪前的历史人文主义奉为先知神谕，便意味着将过去五十年的发展视为一场战略失误，反衬出学科内部的身份焦虑。
+> - **三种未来姿态** 面对比较教育的未来，常见两种失效姿态：一是如黑夜浓雾中驾车般紧张祈祷平安，二是如劣质政客般高声重复明日必将富裕自由；第三种则是安静却令人[[Aesthetic Shock|震颤]]的顿悟，即未来就是现在且已迫在眉睫。
+> - **塞浦路斯会议的先知化插曲** 2018 年[[Comparative Education Society in Europe|欧洲比较教育学会]]（[[Comparative and International Education Society|Comparative Education Society]] in Europe，CESE）塞浦路斯会议以教育中的身份认同（Klerides & Carney, 2021）为主题，由[[António Nóvoa|安东尼奥·诺沃亚]]（António Nóvoa, 2021）发表开幕主旨演讲并照常举办为期一周的工作坊，但在《[[European Education]]》(2018) 纪念 CESE 荣誉会员安德烈亚斯·卡扎米亚斯（[[Andreas Kazamias]]）的特刊讲座中，发言者却即兴将这位习惯自称倡导渐进、现代主义、[[Educational Meliorism|改良主义]]、普罗米修斯式比较教育（[[Argument_Kazamias_2009_HistoricalReflections|Kazamias, 2009a]], 2009b）的学者追捧为预见当代危机的哲学先知，呼吁以希腊人文主义与灵魂教育（[[Paideia]]）重新平衡学科。
+> - **繁荣背后的定位焦虑** 比较教育在过去五十年已从少数机构的小众专攻扩展至各大洲大学教育系，拥有从文凭、博士到博士后的完整梯队、隶属[[World Council of Comparative Education Societies|世界比较教育学会联合会]]（World Council of Comparative Education Societies，WCCES）的学会网络、严肃的期刊对话以及可观的资助与咨询[[Competitiveness|竞争力]]；若在如此建制基础之上仍急于把半个世纪前的历史人文主义奉为先知神谕，便意味着将过去五十年的发展视为一场战略失误，反衬出学科内部的身份焦虑。
 
 > [!sub-claim] 2. 学科长期靠三大套话维系身份，并在盲目套用理论中碎裂
 
 > [!feature] 学科[[Legitimation Crisis|合法化危机]]与理论碎片化的三重病灶
 > - **三大历史陈词滥调** 学科极少清理旧信条：援引萨德勒（Sadler, 1900 [1964]）从外国政策中汲取实用价值，把比较教育矮化为应付政策危机的应急修补匠（犹如四处救急的社会管道工，emergency social plumbing）；援引朱利安（Fraser, 1964）1817 年倡导成为科学的口号，却两百年未明科学究竟指因果解释还是精准预测；沿用密尔（J. S. Mill）的求同存异法，将复杂比较简化为精妙地对比苹果与橘子。
 > - **盲目套用理论的俄式轮盘赌** 学界跳过对学科的狭隘争论与对跨学科的空洞标榜，转而直接搬出一位时尚理论家（如 [[Pierre Bourdieu]]、Michel Foucault、[[Jürgen Habermas]]、[[Niklas Luhmann]]、Jacques Derrida 或 Gilles Deleuze 与 Félix Guattari）来生硬推演比较教育；另一极端则将其拆散为若干社会科学概念再各自推演（Jules et al., 2021），导致理论工作像退潮后沙滩上的水痕一样零散，难以累积成连贯体系。
-> - **学科命名摇摆与概念替换傲慢** 自我称谓在比较教育（comparative education）、比较与[[International Education|国际教育]]（comparative and international education）、国际比较教育（international comparative education）与超越比较教育（beyond comparative education）之间不断变形；而哈罗德·诺亚（Harold Noah）提出尽可能以概念（[[Variable|变量]]）名称取代系统（国家）名称（Noah, 1973, p. 114），虽是打破传统的突破，却也是一次充满自负的邀请，极易把学科引向思想僵化。
+> - **学科命名摇摆与概念替换傲慢** 自我称谓在比较教育（comparative education）、比较与[[International Education|国际教育]]（comparative and international education）、国际比较教育（international comparative education）与超越比较教育（beyond comparative education）之间不断变形；而[[Harold Noah|哈罗德·诺亚]]（Harold Noah）提出尽可能以概念（[[Variable|变量]]）名称取代系统（国家）名称（Noah, 1973, p. 114），虽是打破传统的突破，却也是一次充满自负的邀请，极易把学科引向思想僵化。
 
 > [!sub-claim] 3. 每代学者常把学术失误当成突破，犯下四种老毛病
 
@@ -199,7 +205,7 @@ sources:
 
 > [!tension] 学术边界规训 vs. 跨[[Discipline-Based Theory|学科理论]]拓展
 > - **1970 年代的分裂与惩罚** 1970 年代初的方法论大论战演变为学科分裂（the fracturing），背离正统者被贴上偏差者标签。[[Edmund King]] 对 Margaret Scotford Archer 居高临下的公开训诫（King, 1979; King & Archer, 1980），暴露出当时英格兰比较教育界对历史社会学与宏观社会学完全缺乏共情与包容。
-> - **当代批判社会学的建设性对话** 当代英国学者（[[Stephen Ball]]、[[Roger Dale]]、Martin Lawn、Gemma Moss、[[Jenny Ozga]]、[[Susan L. Robertson|Susan Robertson]]）与国际批判研究（Ninnes & Burnett, 2003; Larsen & Mehta, 2008; Carney et al., 2012; Seddon & Levin, 2013）引入社会学、历史社会学、多重流动与教师专业主义等视角，使修正主义探讨得以成为理论经典。
+> - **当代批判社会学的建设性对话** 当代英国学者（[[Stephen Ball]]、[[Roger Dale]]、Martin Lawn、Gemma Moss、[[Jenny Ozga]]、Susan Robertson）与国际批判研究（Ninnes & Burnett, 2003; Larsen & Mehta, 2008; Carney et al., 2012; Seddon & Levin, 2013）引入社会学、历史社会学、多重流动与教师专业主义等视角，使修正主义探讨得以成为理论经典。
 
 > [!sub-claim] 2. 判断学科未来，要区分五类议题并看清全球解读的历史演变
 
@@ -214,12 +220,13 @@ sources:
 > - **18 世纪末至 19 世纪末** 世俗化阅读与革命政治、民族国家建构相连。[[William T. Harris|William Torrey Harris]]、James Kay-Shuttleworth、[[Horace Mann]] 与 Egerton Ryerson 等教育行政官员通过海外考察，创设传播初等教育与培训师资的制度。
 > - **19 世纪末至一战前** 关注工业革命长远后果与国际经济竞争，重塑教育体系以支撑帝国主义；一战前对外国体系的兴趣紧密绑定于如何走向现代（或保持本真的斯拉夫/日本身份）。
 > - **两次世界大战之间** 对法西斯主义与共产主义政治的专业比较研究极其匮乏，构成显著的学科沉默期。
-> - **1945 年后至冷战时期** 依次经历战后重建与教育机会均等诉求（欧洲）、1950 年代自由民主与国家社会主义阵营以国际教育成就评价协会（International Association for the Evaluation of Educational Achievement，IEA）国际测试为工具的教育竞赛，以及将竞争延伸至第三世界（le tiers monde）的发展议题。
+> - **1945 年后至冷战时期** 依次经历战后重建与教育机会均等诉求（欧洲）、1950 年代自由民主与国家社会主义阵营以[[IEA|国际教育成就评价协会]]（International Association for the Evaluation of Educational Achievement，IEA）国际测试为工具的教育竞赛，以及将竞争延伸至第三世界（le tiers monde）的发展议题。
 > - **冷战后至今** 转向具有[[Grand Theory|宏大叙事]]与粗糙派生词汇的全球化阅读。在此脉络下，单靠后新冠（Post-Coronavirus Disease，Post-COVID）一类的流行词汇，或最相似系统设计（Most Similar Systems Design，MSSD）与最不同系统设计（Most Different Systems Design，MDSD）等魔术方法，无法推演出学科的未来。
 
 > [!sub-claim] 3. 讨论去殖民化不能只盯西方，必须纳入非西方殖民案例
 
-当前关于殖民主义与去殖民化的讨论（Takayama et al., 2017; Vickers, 2020）虽迟来却必要，但若缺乏精确限定，极易沦为偏差者与门徒之间的标签战。这一讨论必须纳入对非西方殖民的明确警示，包括印度尼西亚与西巴布亚、印度与克什米尔、伊拉克与库尔德人、日本与韩国、缅甸与罗兴亚人，以及中国与西藏、新疆等复杂经验，方能提升学界对这一热点议题的理论复杂度。
+> [!warning] 非西方殖民的经验警示
+> 当前关于殖民主义与去殖民化的讨论（Takayama et al., 2017; Vickers, 2020）虽迟来却必要，但若缺乏精确限定，极易沦为偏差者与门徒之间的标签战。这一讨论必须纳入对非西方殖民的明确警示，包括印度尼西亚与西巴布亚、印度与克什米尔、伊拉克与库尔德人、日本与韩国、缅甸与罗兴亚人，以及中国与西藏、新疆等复杂经验，方能提升学界对这一热点议题的理论复杂度。
 
 ---
 
@@ -239,7 +246,9 @@ sources:
 > [!sub-claim] 2. 大学靠应用项目养活纯学术，却把学者锁进绩效指标的牢笼
 
 > [!warrant] 从学术农耕到管理主义演绎理性的腐蚀链条
-> 比较教育既面临被简化为学术农耕（academic agriculture，即只在休耕的外国田野里挖点实证结果就拿来投稿）的庸俗化风险，也隐藏着一个制度讽刺：通过咨询、资助研究项目、畅销教材与招收大量国际学生展开的介入现实行动（action-on-the-world），在经济上供养了自由且具批判性的分析性比较教育，却同时将学科全面拖入大学微观政治的效率与管理枷锁之中。从丹麦、法国、爱尔兰到海湾国家与巴西，大学管理话语已演变为浓缩的控制性政策词汇，即演绎理性（Cowen, 2005）：诸如英格兰部分大学强制要求博士生在摘要前撰写影响声明，以及成为世界一流大学的指令，均依托精密的指标导向绩效测量体系，重新定义合法知识、规训教授与教师角色、并将大学嵌入经济改造成企业（Ball, 2016; Cowen, 2012a, 2012b, 2013）。这种指令式话语表面虽比政治口号更为隐蔽，长远来看却与向工农兵学习一类的政治演绎理性同样危险，均会系统性地摧毁学术原创性与新理论思想。
+> - **学术农耕与制度讽刺** 比较教育既面临被简化为学术农耕（academic agriculture，即只在休耕的外国田野里挖点实证结果就拿来投稿）的庸俗化风险，也隐藏着一个制度讽刺：通过咨询、资助研究项目、畅销教材与招收大量国际学生展开的介入现实行动（action-on-the-world），在经济上供养了自由且具批判性的分析性比较教育，却同时将学科全面拖入大学微观政治的效率与管理枷锁之中。
+> - **大学管理主义的演绎理性** 从丹麦、法国、爱尔兰到海湾国家与巴西，大学管理话语已演变为浓缩的控制性政策词汇，即演绎理性（Cowen, 2005）：诸如英格兰部分大学强制要求博士生在摘要前撰写影响声明，以及成为世界一流大学的指令，均依托精密的指标导向绩效测量体系，重新定义合法知识、规训教授与教师角色、并将大学嵌入经济改造成企业（Ball, 2016; Cowen, 2012a, 2012b, 2013）。
+> - **对理论原创性的侵蚀** 这种指令式话语表面虽比政治口号更为隐蔽，长远来看却与向工农兵学习一类的政治演绎理性同样危险，均会系统性地摧毁学术原创性与新理论思想。
 
 ---
 
@@ -249,54 +258,56 @@ sources:
 > [!sub-claim] 1. 读懂特刊文章要看三件事：故事、知识遇上政治的冲突、未来警告
 
 > [!feature] 解读特刊文章的三重分析透镜
-> - **叙事层（Narrative）** 将每篇文章视为一个关于特定地区、国际组织或学术人物的完整历史或现实故事。
-> - **知识—政治矛盾层（When episteme meets politics）** 剖析学术认识论选择与地缘政治、组织政治或意识形态交锋时产生的内在张力。
+> - **叙事层** 将每篇文章视为一个关于特定地区、国际组织或学术人物的完整历史或现实故事。
+> - **知识与政治矛盾层** 剖析学术认识论选择与地缘政治、组织政治或意识形态交锋时产生的内在张力。
 > - **未来警讯（Cassandra statement）** 借自 Cowen (2010) 的概念，识别文章在全篇结语或末句中发出的逆耳警告（即提醒未来可能出事且极可能言中的警讯）。
 
 > [!sub-claim] 2. 八篇文章在不同国家与机构案例中，都指出了令人担忧的未来
 
 > [!case] 特刊八篇文章的逐篇拆解
-> - **Will Brehm (2023)｜美国芝加哥模式与地缘政治预警** 讲述美国比较教育（特别是芝加哥大学模式在特定历史时期）的故事；在理论上精确剖析“当认识论遭遇政治”的机制，其未来警讯暗示世界政治格局的变动将如何直接重塑比较教育本身。
-> - **Maren Elfert (2023)｜UNESCO 与 [[OECD]] 的[[Politics of Knowledge|知识政治]]转向** 表面上追踪 [[UNESCO]] 与 [[OECD]] 历史承诺的演变故事，实则尖锐切入知识政治（politics of knowledge）：追问这两大国际机构如今在多大程度上已背离学术比较教育传统上对人文主义与民主的承诺；其未来警讯冷静而清晰，指出两家机构本身都将亟需学术比较教育学者的批判性分析与评估。
-> - **[[Eleftherios Klerides]] (2023)｜借[[Wight's Three Traditions of International Theory|国际关系理论]]重塑学科焦点** 以“失而复得的珍宝”开篇，讲述 Martin Wight 的突破性文本如何使国际政治关系整个研究领域瞬间凝聚成型，进而运用 Wight 为比较教育理论工作提出新诠释，并在完整结语中给出未来警讯。
-> - **罗伯特·考恩与特丽·金（Robert Cowen & Terri Kim, 2023）｜比较教育与[[Intercultural Education|跨文化教育]]的未来交锋** 考察比较教育与跨文化教育（intercultural education）之间的剥离、重叠与未来潜在动力，并在结论中发出未来警讯：两者关系几乎肯定将成为激烈争辩的热点议题。
-> - **Terri Seddon (2023)｜行星关切与去殖民化故事** 讲述包括哈萨克斯坦一项微妙而有力的去殖民化行动在内的数则生动故事；核心分析直指比较教育对行星关切（planetary concerns）缺乏警觉、视野变得过于僵硬“科学化”、未能看见并倾听完整而复杂的人类个体；其未来警讯呼吁重新思考并重新看见“我们的”世界。
-> - **[[Daniel Tröhler]] (2023b)｜中日比较教育与认识论权力游戏** 以历史学家笔法讲述看似围绕日本与中国比较教育的“故事”，随后将三层叙事陡然聚焦到标题所凝练的判断（《比较教育（与）争夺世界统治权的认识论权力游戏》），并将核心警告压缩在极具警示意味的结语末句之中。
-> - **Euan Auld and Paul Morris (2023)｜交付学与“政治神学家”** 运用神学与哲学透镜剖析“交付学”（[[Deliverology]]）创始人 [[Michael Barber]] 及其依托比较指标在全球推动的变革性教育改革，将他刻画为一位自诩能把教育从末日危机中拯救出来的“政治神学家”（political theologian）。
+> - **Will Brehm (2023)｜美国芝加哥模式与地缘政治预警** 讲述美国比较教育（特别是芝加哥大学模式在特定历史时期）的故事；在理论上精确剖析认识论遭遇政治时的冲突机制，其未来警讯暗示世界政治格局的变动将如何直接重塑比较教育本身。
+> - **Maren Elfert (2023)｜UNESCO 与[[OECD|经济合作与发展组织]]的[[Politics of Knowledge|知识政治]]转向** 表面上追踪 UNESCO 与经济合作与发展组织（[[OECD|Organisation for Economic Co-operation and Development]]，OECD）历史承诺的演变故事，实则尖锐切入知识政治：追问这两大国际机构如今在多大程度上已背离学术比较教育传统上对人文主义与民主的承诺；其未来警讯冷静而清晰，指出两家机构本身都将亟需学术比较教育学者的批判性分析与评估。
+> - **[[Eleftherios Klerides]] (2023)｜借[[Wight's Three Traditions of International Theory|国际关系理论]]重塑学科焦点** 以失而复得的珍宝开篇，讲述 Martin Wight 的突破性文本如何使国际政治关系整个研究领域瞬间凝聚成型，进而运用 Wight 为比较教育理论工作提出新诠释，并在完整结语中给出未来警讯。
+> - **[[Robert Cowen|罗伯特·考恩]]与特丽·金（Robert Cowen & Terri Kim, 2023）｜比较教育与[[Intercultural Education|跨文化教育]]的未来交锋** 考察比较教育与跨文化教育之间的剥离、重叠与未来潜在动力，并在结论中发出未来警讯：两者关系几乎肯定将成为激烈争辩的热点议题。
+> - **Terri Seddon (2023)｜行星关切与去殖民化故事** 讲述包括哈萨克斯坦一项微妙而有力的去殖民化行动在内的数则生动故事；核心分析直指比较教育对行星关切（planetary concerns）缺乏警觉、视野变得过于僵硬科学化、未能看见并倾听完整而复杂的人类个体；其未来警讯呼吁重新思考并重新看见我们的世界。
+> - **[[Daniel Tröhler]] (2023b)｜中日比较教育与认识论权力游戏** 以历史学家笔法讲述看似围绕日本与中国比较教育的故事，随后将三层叙事陡然聚焦到标题所凝练的判断（《比较教育（与）争夺世界统治权的认识论权力游戏》），并将核心警告压缩在极具警示意味的结语末句之中。
+> - **Euan Auld and Paul Morris (2023)｜交付学与政治神学家** 运用神学与哲学透镜剖析交付学（[[Deliverology]]）创始人 [[Michael Barber]] 及其依托比较指标在全球推动的变革性教育改革，将他刻画为一位自诩能把教育从末日危机中拯救出来的政治神学家（political theologian）。
 > - **Min Ji Kim (2023)｜新生代学者的对位反思与开放邀请** 作为有望共同塑造比较教育未来的年轻学者，受邀以特刊各篇文章为对位，提出自身审视学科未来的路径，并在实践中向学界所有人发出继续反思并检验共识与分歧的邀请。
 
 ---
 
-> [!claim|step] 论证步骤五　比较教育要回到“转移”与“受教育身份”，应对学校瓦解后的未来
-> 面对极端政治压迫与 19 世纪学校制度的当代解体，比较教育需要在“转移”与“受教育身份”上重新锚定智识与道德根基，创造新概念并重拾独立的批判声音。
+> [!claim|step] 论证步骤五　比较教育要回到转移与受教育身份，应对学校瓦解后的未来
+> 面对极端政治压迫与 19 世纪学校制度的当代解体，比较教育需要在转移与受教育身份上重新锚定智识与道德根基，创造新概念并重拾独立的批判声音。
 
-> [!sub-claim] 1. 研究制度“一移动就变形”与追问“受教育身份”，才是学科立身之本
+> [!sub-claim] 1. 研究制度一移动就变形与追问受教育身份，才是学科立身之本
 
 > [!warrant] 智识严肃性与道德见证力的重建路径
-> 历经五十年，比较教育的专业伦理难题仍未消失（Cowen, 1973）。作为回应，学科在智识与道德上可牢牢扎根于两大基础理念：其一是国际“转移”（transfer）及其“一移动就变形”（as it moves, it morphs）的核心谜题，无论是教师教育模式、教学风格、女孩教育愿景还是大学理念，在国际权力与国内政治、经济、文化的交汇处都会发生复杂的形态学变化，这为学者提供了足够严肃的智识议程；其二是将“什么是受教育身份”作为伦理、政治与学术三重问题来追问，它赋予学者足够的道德清晰度与确定性，去见证人类以“教育”之名对世界儿童所做的一切。
+> 历经五十年，比较教育的专业伦理难题仍未消失（Cowen, 1973）。作为回应，学科在智识与道德上可牢牢扎根于两大基础理念：
+> - **国际转移与形态学变化** 聚焦转移及其一移动就变形（as it moves, it morphs）的核心谜题，追踪教师教育模式、教学风格、女孩教育愿景或大学理念在国际权力与国内政治、经济、文化交汇处发生的复杂形态学变化，为学者提供足够严肃的智识议程。
+> - **受教育身份的道德见证** 将什么是受教育身份作为伦理、政治与学术三重问题来追问，赋予学者足够的道德清晰度与确定性，去见证人类以教育之名对世界儿童所做的一切。
 
 > [!sub-claim] 2. 面对极端政治与 AI 监控时代，学界需要新概念并重拾自己的声音
 
 > [!feature] 21 世纪比较教育面临的四大现实冲击与概念突围
-> - **极端政治何时阻断比较教育** 极端政治情境下的教育问题绝不仅是历史学家的课题（如 19 世纪末美国南部各州、纳粹德国学校、南非种族隔离教育），更是当代阿富汗、2020 年《[[National Security Law|香港国安法]]》颁布后的香港（Vickers & Morris, 2022）、当代伊朗以及被占领的乌克兰及其儿童的现实处境。这迫使学界直面两个尖锐问题：极端主义政治与国家镇压何时使从事“比较教育”成为不可能；而日常化的教育效率政治又何时会令研究过度局限于实用改革。
-> - **19 世纪学校模式解体与监控资本主义** 当下所研究的学校与大学系统基本按 19 世纪模式组织，如今已开始在 21 世纪瓦解。营利性教育服务国际市场已清晰成型，但在 Shoshana Zuboff 所称的“监控资本主义时代”以及更强大的 AI 教学法时代，教育与学校形态将如何演变，学界尚未形成成熟的概念词汇。
-> - **全面教育化社会与“社会基础”** 至今最具启发性的线索来自巴兹尔·伯恩斯坦（Basil Bernstein）：他以涂尔干式思维考察在 19 和 20 世纪学校制度之外系统性生成教育关系模式的“社会基础”（the social base），将看似危言耸听的新闻热词转化为严谨的社会学理论概念（Bernstein, 2001）。
-> - **震荡词汇与重夺“我们的声音”** 除持续关注全球南方、去殖民化、大规模离散群体（diasporas）、“种族化”（racialisation）以及战争、革命与宗教外，学界尚需将“英雄的、陌生的与野蛮的”（Cowen, 2011）这组富有道德张力的形容词应用于学校系统与全面教育化社会，以惊醒麻木的专业相对主义，并按照 António Nóvoa (2021) 精微而原初的含义，重新夺回或定义“我们的声音”。
+> - **极端政治何时阻断比较教育** 极端政治情境下的教育问题绝不仅是历史学家的课题（如 19 世纪末美国南部各州、纳粹德国学校、南非种族隔离教育），更是当代阿富汗、2020 年《[[National Security Law|香港国安法]]》颁布后的香港（Vickers & Morris, 2022）、当代伊朗以及被占领的乌克兰及其儿童的现实处境。这迫使学界直面两个尖锐问题：极端主义政治与国家镇压何时使从事比较教育成为不可能；而日常化的教育效率政治又何时会令研究过度局限于实用改革。
+> - **19 世纪学校模式解体与监控资本主义** 当下所研究的学校与大学系统基本按 19 世纪模式组织，如今已开始在 21 世纪瓦解。营利性教育服务国际市场已清晰成型，但在 Shoshana Zuboff 所称的监控资本主义时代以及更强大的 AI 教学法时代，教育与学校形态将如何演变，学界尚未形成成熟的概念词汇。
+> - **全面教育化社会与社会基础** 至今最具启发性的线索来自[[Basil Bernstein|巴兹尔·伯恩斯坦]]（Basil Bernstein）：他以涂尔干式思维考察在 19 和 20 世纪学校制度之外系统性生成教育关系模式的社会基础（the social base），将看似危言耸听的新闻热词转化为严谨的社会学理论概念（Bernstein, 2001）。
+> - **震荡词汇与重夺我们的声音** 除持续关注全球南方、去殖民化、大规模离散群体、种族化以及战争、革命与宗教外，学界尚需将英雄的、陌生的与野蛮的（Cowen, 2011）这组富有道德张力的形容词应用于学校系统与全面教育化社会，以惊醒麻木的专业相对主义，并按照 António Nóvoa (2021) 精微而原初的含义，重新夺回或定义我们的声音。
 
 ---
 
 > [!finding-cards] 核心发现
 > 1. **制度繁荣与理论贫血的悖论** 比较教育在学会、学位与咨询市场上高度建制化，但合法化话语仍滞留于 Sadler、Jullien 与 Mill 的历史陈词滥调，并在无节制的理论演绎中碎裂。
 > 2. **四种理解形式的政治与认识论冲突** 历史情境比较、趋同理论、政策科学与结果导向四种[[Paradigm|范式]]并存且彼此矛盾，分别隐含回避国家概念、掩盖权力施动者、依附民主决策权力以及服务新自由主义效率秩序的政治预设。
-> 3. **大学管理主义演绎理性的侵蚀** 依靠应用咨询反哺纯学术的策略带来了高昂代价，“即时影响”与“世界一流大学”等绩效指令正系统性压缩理论原创空间。
-> 4. **以转移、受教育身份与新概念重建议程** 回归“移动即变形”的转移研究与受教育身份的道德见证，并结合全面教育化社会与“英雄、陌生、野蛮”等批判词汇，是应对极端政治、监控资本主义与 AI 教学未来的关键路径。
+> 3. **大学管理主义演绎理性的侵蚀** 依靠应用咨询反哺纯学术的策略带来了高昂代价，即时影响与世界一流大学等绩效指令正系统性压缩理论原创空间。
+> 4. **以转移、受教育身份与新概念重建议程** 回归一移动就变形的转移研究与受教育身份的道德见证，并结合全面教育化社会与英雄、陌生、野蛮等批判词汇，是应对极端政治、监控资本主义与 AI 教学未来的关键路径。
 
 ---
 
 > [!citation-card] 合法化陈词滥调与未来紧迫性
 > 我们积累了过多惯例化的方式来合法化自身的学术身份；是时候摆脱关于过往的舒适陈词滥调，并注意到未来至少在隐喻意义上已经是现在，而且十分紧迫。
 >
-> *We have accumulated too many routinised ways to legitimate our academic identity; it is time to step away from comfortable clichés about our past; and to notice that the future is, at least metaphorically, now and urgent.*
+> *We have accumulated too many routinised ways to legitimate our academic identity; it is time to [[Skills Toward Employment and Productivity|step]] away from comfortable clichés about our past; and to notice that the future is, at least metaphorically, now and urgent.*
 
 > [!citation-card] 学院内并存的矛盾理解形式
 > 在学院之中，我们在相当长的一段时间里，同时保留了比较教育中并存却深刻矛盾的理解形式。
