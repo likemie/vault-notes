@@ -4922,7 +4922,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
       ],
-      "title": ""
+      "title": "The Return of the Comparativist: Estrangement, Intercession and Profanation"
     },
     "Antúnez, 2020": {
       "datasets": [
@@ -6453,6 +6453,22 @@
         "wiki/persons/uk/Michael Barber.md"
       ],
       "title": ""
+    },
+    "Auld et al., 2019": {
+      "doi": "https://doi.org/10.1080/03050068.2018.1538635",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "PISA for Development: How the OECD and World Bank Shaped Education Governance Post-2015"
+    },
+    "Auld et al., 2022": {
+      "doi": "https://doi.org/10.1080/03057925.2020.1852914",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "Piloting PISA for Development to Success: An Analysis of its Findings, Framework and Recommendations"
     },
     "Aulls, 2013": {
       "doi": "",
@@ -8265,15 +8281,16 @@
       "title": "Politics and Policy Making in Education: Explorations in Sociology"
     },
     "Ball, 2016": {
-      "doi": "",
+      "doi": "https://doi.org/10.1177/1478210316664259",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/arguments/journal-articles/Globalisation, Societies and Education/Argument_Hartong_2018_GSE.md",
         "wiki/concepts/educational-policy-reform/Co-affiliation.md",
         "wiki/concepts/educational-policy-reform/Policy Mobility.md",
         "wiki/methods/qualitative/Network Ethnography.md"
       ],
-      "title": ""
+      "title": "Neoliberal Education? Confronting the Slouching Beast"
     },
     "Ball, 2017": {
       "doi": "",
@@ -9627,7 +9644,7 @@
         "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/concepts/sociology-of-education/Totally Pedagogised Society.md"
       ],
-      "title": ""
+      "title": "From Pedagogies to Knowledges"
     },
     "Baskett & Marsick, 1992": {
       "doi": "",
@@ -12214,7 +12231,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
       ],
-      "title": ""
+      "title": "From Pedagogies to Knowledges"
     },
     "Bernstein, 2009": {
       "datasets": [
@@ -16418,7 +16435,6 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/concepts/comparative-education/Development Turn in Comparative Education.md",
         "wiki/facts/us/Comparative Education Center at Chicago 1958.md",
         "wiki/facts/us/Economics of Education Movement.md"
@@ -16617,7 +16633,6 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/concepts/comparative-education/Policy Science in Comparative Education.md"
       ],
       "title": ""
@@ -20778,12 +20793,13 @@
       "title": ""
     },
     "Carney et al., 2012": {
-      "doi": "",
+      "doi": "https://doi.org/10.1086/665708",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/arguments/journal-articles/Comparative Education/Argument_Klerides_2023_CE.md"
       ],
-      "title": ""
+      "title": "Between Faith and Science: World Culture Theory and Comparative Education"
     },
     "Carney, 2008": {
       "doi": "",
@@ -27208,6 +27224,22 @@
       ],
       "title": "Randomized controlled trials: How can we know \"what works\"?"
     },
+    "Cowen, 1973": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "A Query Concerning Developments Within and the Responsibilities of Comparative Education"
+    },
+    "Cowen, 1981": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "International Yearbook of Education 1981, Vol. XXXIII: Educational Trends"
+    },
     "Cowen, 1994": {
       "doi": "",
       "isbn": "",
@@ -27229,14 +27261,23 @@
       "title": ""
     },
     "Cowen, 2000": {
-      "doi": "",
+      "doi": "https://doi.org/10.1080/713656619",
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cowen(Ed.)_2009_Springer/Argument_Mattheou_2009_ScientificParadigm.md",
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/concepts/comparative-education/Comparative Educations.md",
         "wiki/theories/political-economy-geopolitics/Transitology.md"
       ],
-      "title": ""
+      "title": "Comparing Futures or Comparing Pasts?"
+    },
+    "Cowen, 2005": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "Extreme Political Systems, Deductive Rationalities, and Comparative Education: Education as Politics"
     },
     "Cowen, 2006": {
       "doi": "",
@@ -27255,6 +27296,22 @@
       ],
       "title": ""
     },
+    "Cowen, 2010": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "Ancestral Voices, Policy Superglue, and Cassandra: An Optimistic Note About Comparative Education"
+    },
+    "Cowen, 2011": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "Edging Closer to the Hero, the Barbarian, and the Stranger"
+    },
     "Cowen, 2012": {
       "doi": "",
       "isbn": "",
@@ -27264,6 +27321,30 @@
       ],
       "title": "Rehabilitating Drug Policy"
     },
+    "Cowen, 2012a": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "Robustly Researching the Relevant: A Note on Creation Myths in Comparative Education"
+    },
+    "Cowen, 2014a": {
+      "doi": "https://doi.org/10.1080/03050068.2013.871834",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "Comparative education: Stones, Silences, and Siren Songs"
+    },
+    "Cowen, 2014b": {
+      "doi": "https://doi.org/10.1080/03050068.2014.921370",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "Ways of Knowing, Outcomes and 'Comparative Education': Be Careful What you Pray for"
+    },
     "Cowen, 2018": {
       "doi": "",
       "isbn": "",
@@ -27271,6 +27352,14 @@
         "wiki/concepts/political-economy-geopolitics/Re-Westernisation.md"
       ],
       "title": ""
+    },
+    "Cowen, 2022": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "Nations in the World: Interpreting the World Yearbooks"
     },
     "Cox & Verbaan, 2016": {
       "doi": "10.1016/j.lisr.2016.11.004",
@@ -35123,7 +35212,6 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/facts/uk/1970s Methodology Debates in Comparative Education.md"
       ],
       "title": ""
@@ -35142,7 +35230,6 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/concepts/comparative-education/Policy Science in Comparative Education.md",
         "wiki/facts/uk/1970s Methodology Debates in Comparative Education.md"
       ],
@@ -35261,14 +35348,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/theories/sociology-of-education/Lefebvre's Spatial Triad.md"
-      ],
-      "title": ""
-    },
-    "Edward Vickers, 2020": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
       ],
       "title": ""
     },
@@ -35916,14 +35995,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/facts/us/Economics of Education Movement.md"
-      ],
-      "title": ""
-    },
-    "Elfert, 2023": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
       ],
       "title": ""
     },
@@ -36713,6 +36784,22 @@
       ],
       "title": ""
     },
+    "Epstein, 2019": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "Affect Theory and Comparative Education Discourse: Essays on Fear and Loathing in Response to Global Educational Policy and Practice"
+    },
+    "Epstein, 2020": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "North American Scholars of Comparative Education: Examining the Work and Influence of Notable 20th Century Comparativists"
+    },
     "Epting et al., 1971": {
       "doi": "",
       "isbn": "",
@@ -37482,12 +37569,12 @@
       "title": "Innovation Lodestar: The entrepreneurial university in a stellar knowledge firmament"
     },
     "Euan Auld & Paul Morris, 2023": {
-      "doi": "",
+      "doi": "https://doi.org/10.1080/03050068.2023.2241006",
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
       ],
-      "title": ""
+      "title": "Global Salvation Inc: Science, Deliverance & Sir Michael Barber’s Education for the Apocalypse"
     },
     "Eugene Bardach & Robert Kagan, 1982": {
       "doi": "",
@@ -41498,9 +41585,10 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cowen(Ed.)_2009_Springer/Argument_Rust_2009_Reflections.md",
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/persons/us/Horace Mann.md"
       ],
-      "title": ""
+      "title": "A History of International and Comparative Education: Nineteenth-Century Documents"
     },
     "Fraser & Honneth, 2003": {
       "doi": "",
@@ -41526,6 +41614,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cowen(Ed.)_2009_Springer/Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings.md",
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md",
         "wiki/concepts/comparative-education/Proto-Scientific Motif.md",
         "wiki/concepts/educational-psychology/Faculty Psychology.md",
@@ -47370,6 +47459,14 @@
       ],
       "title": "Leaning Too Far? PISA, Policy and Australia's 'Top Five' Ambitions"
     },
+    "Gorur et al., 2019": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "Comparative Methodology in the Era of Big Data and Global Networks, World Yearbook of Education 2019"
+    },
     "Gorur, 2011": {
       "doi": "10.2304/eerj.2011.10.4.611",
       "isbn": "",
@@ -48571,6 +48668,14 @@
       ],
       "title": "Die dimension politischer blockierung: hindernisse wirksamer reformpolitik"
     },
+    "Grek & Lawn, 2009": {
+      "doi": "https://doi.org/10.2753/EUE1056-4934410102",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "A Short History of Europeanizing Education"
+    },
     "Grek & Lindgren, 2015": {
       "doi": "",
       "isbn": "",
@@ -48583,6 +48688,7 @@
       "doi": "10.1080/02680939.2012.758825",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/arguments/journal-articles/Comparative Education/Argument_Volmari_2025_CE.md"
       ],
       "title": "Expert Moves: International Comparative Testing and the Rise of Expectocracy"
@@ -50031,14 +50137,6 @@
       ],
       "title": ""
     },
-    "H. Halsey et al., 1965": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
-      ],
-      "title": ""
-    },
     "H. M., 1969": {
       "doi": "",
       "isbn": "",
@@ -50938,9 +51036,10 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/theories/comparative-education/Convergence Theory in Comparative Education.md"
       ],
-      "title": ""
+      "title": "Education, Economy and Society: A Reader in the Sociology of Education"
     },
     "Halsey, 1972": {
       "doi": "",
@@ -52031,7 +52130,6 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/concepts/comparative-education/Academic Iconography.md",
         "wiki/concepts/comparative-education/Auslandspadagogik.md",
         "wiki/concepts/comparative-education/Comparative History of Comparative Education.md",
@@ -52053,8 +52151,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Cowen(Ed.)_2009_Springer/Argument_Kazamias_2009_HistoricalReflections.md",
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+        "wiki/arguments/books/Cowen(Ed.)_2009_Springer/Argument_Kazamias_2009_HistoricalReflections.md"
       ],
       "title": ""
     },
@@ -53123,6 +53220,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "Retesting in selection: a meta-analysis of coaching and practice effects for tests of cognitive ability"
+    },
+    "Hausmann & Brewer, 1967": {
+      "doi": "https://doi.org/10.1086/445271",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "A Century of Comparative Education, 1785–1885"
     },
     "Hausner, 2000": {
       "datasets": [
@@ -56298,13 +56403,13 @@
       "title": "The Fourth R: Retention."
     },
     "Holmes, 1984": {
-      "doi": "",
+      "doi": "https://doi.org/10.1086/446469",
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/concepts/comparative-education/Policy Science in Comparative Education.md"
       ],
-      "title": ""
+      "title": "Paradigm Shifts in Comparative Education"
     },
     "Holmes, 1986": {
       "datasets": [
@@ -62402,6 +62507,14 @@
       ],
       "title": ""
     },
+    "Joseph Lauwerys, 1965": {
+      "doi": "https://doi.org/10.1007/BF01416768",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "General Education in a Changing World"
+    },
     "Joseph, 1999": {
       "datasets": [
         "eef:phonics"
@@ -62562,6 +62675,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "What Makes Literacy Tutoring Effective?"
+    },
+    "Jules et al., 2021": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "The Bloomsbury handbook of theory in comparative and international education"
     },
     "Julia Kwong, 2004": {
       "doi": "",
@@ -66400,12 +66521,13 @@
       "title": "Teachers as Researchers: Qualitative Inquiry as a Path to Empowerment"
     },
     "King & Archer, 1980": {
-      "doi": "",
+      "doi": "https://doi.org/10.1080/0305006800160209",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/persons/uk/Edmund King.md"
       ],
-      "title": ""
+      "title": "Macro-Sociology and Comparative Education: Two Points of View"
     },
     "King & Horrocks, 2010": {
       "doi": "",
@@ -66497,7 +66619,7 @@
       "title": ""
     },
     "King, 1979": {
-      "doi": "",
+      "doi": "https://doi.org/10.1080/0305006790150312",
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch14.md",
@@ -66507,7 +66629,7 @@
         "wiki/methods/qualitative/Non-participant Observation.md",
         "wiki/persons/uk/Edmund King.md"
       ],
-      "title": ""
+      "title": "Review of Social Origins of Educational Systems by Margaret S. Archer"
     },
     "King, 1995": {
       "doi": "",
@@ -67246,6 +67368,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "Establishing and sustaining an effective pre-kindergarten math intervention at scale"
+    },
+    "Klerides & Carney, 2021": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "Identities and Education: Comparative Perspectives in Times of Crisis"
     },
     "Klerides et al., 2014": {
       "doi": "",
@@ -71255,6 +71385,14 @@
       ],
       "title": "Spatial Theorizing in Comparative and International Education Research"
     },
+    "Larsen & Mehta, 2008": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "Insecurity, Desire and Comparative Education: North American Perspectives"
+    },
     "Larsen, 1989": {
       "datasets": [
         "eef-ey:earlier-starting-age"
@@ -71736,7 +71874,7 @@
         "wiki/concepts/comparative-education/Four Forms of Understanding of Comparative Education.md",
         "wiki/theories/comparative-education/Convergence Theory in Comparative Education.md"
       ],
-      "title": ""
+      "title": "Scientific Humanism"
     },
     "Lauwerys, 1959": {
       "doi": "",
@@ -71748,13 +71886,13 @@
       "title": ""
     },
     "Lauwerys, 1965": {
-      "doi": "",
+      "doi": "https://doi.org/10.1007/BF01416768",
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/concepts/comparative-education/Educated Identity.md"
       ],
-      "title": ""
+      "title": "General Education in a Changing World"
     },
     "Lave & Kvale, 1995": {
       "doi": "",
@@ -71907,6 +72045,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
       ],
       "title": "Europeanizing education: Governing a new policy space"
@@ -71923,6 +72062,7 @@
       "doi": "https://doi.org/10.2304/eerj.2013.12.2.231",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md",
         "wiki/arguments/journal-articles/Globalisation, Societies and Education/Argument_Hartong_2018_GSE.md",
         "wiki/concepts/comparative-education/Topological Spatialisation.md",
@@ -73875,6 +74015,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Beech_2025_CE.md",
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/concepts/comparative-education/International Large-Scale Assessments.md"
       ],
       "title": "Platforms, Profits and PISA for Schools: New Actors, By-passes, and Topological Spaces in Global Educational Governance"
@@ -74027,6 +74168,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Beech_2025_CE.md",
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/concepts/comparative-education/International Large-Scale Assessments.md"
       ],
       "title": "New Topological Spaces and Relations of the OECD’s Global Educational Governance"
@@ -79227,9 +79369,10 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/concepts/comparative-education/The Nation-State as the Unit of Comparison.md"
       ],
-      "title": ""
+      "title": "Comparative Education: The Construction of a Field"
     },
     "Mao et al., 2021": {
       "datasets": [
@@ -79365,12 +79508,12 @@
       "title": ""
     },
     "Maren Elfert, 2023": {
-      "doi": "",
+      "doi": "https://doi.org/10.1080/03050068.2023.2185432",
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
       ],
-      "title": ""
+      "title": "Humanism and Democracy in Comparative Education"
     },
     "Marengo et al., 2025": {
       "doi": "",
@@ -79515,14 +79658,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/higher-education/Privileging of Carelessness.md"
-      ],
-      "title": ""
-    },
-    "Marianne Larsen & Sandip Mehta, 2008": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
       ],
       "title": ""
     },
@@ -83747,6 +83882,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md",
         "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md",
         "wiki/arguments/journal-articles/Global Social Policy/Argument_Niemann_Martens_2018_GSP.md"
@@ -84139,7 +84275,6 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/concepts/research-methodology/Unit of Analysis.md",
         "wiki/persons/france/Victor Cousin.md",
         "wiki/persons/us/Henry Barnard.md",
@@ -84851,6 +84986,14 @@
         "wiki/arguments/journal-articles/Chinese Education & Society/Argument_Wang_Liang_Chen_2025_CES.md"
       ],
       "title": ""
+    },
+    "Min Ji Kim, 2023": {
+      "doi": "https://doi.org/10.1080/03050068.2023.2240208",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "Time-worn Pebbles or Unpolished Gemstones? (Un)Usable Pasts and Possible Futures of Comparative Education"
     },
     "Mincer, 1974": {
       "doi": "",
@@ -90088,12 +90231,21 @@
       "title": ""
     },
     "Ninnes & Burnett, 2003": {
+      "doi": "https://doi.org/10.1080/0305006032000134355",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
+        "wiki/methods/qualitative/Social Cartography.md"
+      ],
+      "title": "Comparative Education Research: Poststructuralist Possibilities"
+    },
+    "Ninnes & Mehta, 2004": {
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/methods/qualitative/Social Cartography.md"
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
       ],
-      "title": ""
+      "title": "Re-imagining Comparative Education: Postfoundational Ideas and Applications for Critical Times"
     },
     "Ninomiya, 2019": {
       "doi": "",
@@ -90248,6 +90400,7 @@
         "wiki/arguments/books/Cowen(Ed.)_2009_Springer/Argument_Kazamias_2009_HistoricalReflections.md",
         "wiki/arguments/books/Cowen(Ed.)_2009_Springer/Argument_Mattheou_2009_ScientificParadigm.md",
         "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2009_CE.md",
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/arguments/journal-articles/European Education/Argument_Silova_2009_EE.md",
         "wiki/arguments/journal-articles/Journal of Educational Change/Argument_Barrenechea_2023_JEC.md",
         "wiki/concepts/comparative-education/Academic Iconography.md",
@@ -90279,8 +90432,7 @@
         "wiki/facts/us/National Education in Europe.md",
         "wiki/facts/us/Toward a Science of Comparative Education 1969.md",
         "wiki/methods/qualitative/Historical-Comparative Method.md",
-        "wiki/persons/switzerland/Johann Heinrich Pestalozzi.md",
-        "wiki/persons/uk/Nicholas Hans.md"
+        "wiki/persons/switzerland/Johann Heinrich Pestalozzi.md"
       ],
       "title": "Toward a science of comparative education"
     },
@@ -90299,9 +90451,10 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/concepts/research-methodology/Variable.md"
       ],
-      "title": ""
+      "title": "Defining Comparative Education: Some Conceptions"
     },
     "Noah, 1984": {
       "doi": "",
@@ -91100,18 +91253,20 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cowen(Ed.)_2009_Springer/Argument_Sobe_Fischer_2009_MobilityMigration.md",
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/arguments/journal-articles/Journal of Education Policy/Argument_Grek_2009_JEdPolicy.md",
         "wiki/concepts/comparative-education/European Education Space.md",
         "wiki/concepts/sociology-of-education/Champ.md",
         "wiki/methods/qualitative/Social Cartography.md",
         "wiki/theories/sociology-of-education/Lefebvre's Spatial Triad.md"
       ],
-      "title": ""
+      "title": "Fabricating Europe: The Formation of an Education Space"
     },
     "Nóvoa & Yariv-Mashal, 2003": {
       "doi": "10.1080/0305006032000162020",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/arguments/journal-articles/Global Education Outlook/Argument_Xie_Li_Huang_2021_GEO.md",
         "wiki/concepts/comparative-education/Technologies of Surveillance.md",
         "wiki/concepts/political-economy-geopolitics/Governing by Numbers.md",
@@ -93449,6 +93604,14 @@
       ],
       "title": ""
     },
+    "Ozga et al., 2006": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "Education Research and Policy: Steering the Knowledge-Based Economy, World Yearbook of Education 2006"
+    },
     "Ozga, 2009": {
       "doi": "",
       "isbn": "",
@@ -93953,6 +94116,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "The impact of the elementary school year-round education (YRE) pilot program on student achievement and behavior in the Harlandale Independent School District"
+    },
+    "Palomba & Cappa, 2018": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "Comparative Studies in Education in Southern Europe"
     },
     "Palys, 1978": {
       "doi": "",
@@ -95962,6 +96133,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
       ],
       "title": "PISA under examination: Changing knowledge, changing tests, and changing schools"
@@ -96297,14 +96469,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/political-economy-geopolitics/Epistemic Community.md"
-      ],
-      "title": ""
-    },
-    "Peter Ninnes & Greg Burnett, 2003": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
       ],
       "title": ""
     },
@@ -97045,6 +97209,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "Effect of vigorous physical activity on executive control in middle-school students"
+    },
+    "Phillips, 2020": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "British Scholars of Comparative Education: Examining the Work and Influence of Notable 19th and 20th Century Comparativists"
     },
     "Phillips, 2021": {
       "datasets": [
@@ -103087,6 +103259,14 @@
       ],
       "title": ""
     },
+    "Robert Cowen & Terri Kim, 2023": {
+      "doi": "https://doi.org/10.1080/03050068.2023.2234690",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "Comparative Education and Intercultural Education: Relations and Revisions"
+    },
     "Robert Cowen, 1994": {
       "doi": "",
       "isbn": "",
@@ -107123,7 +107303,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Beech_2025_CE.md"
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Beech_2025_CE.md",
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
       ],
       "title": "Comparative and International Education (re) Assembled: Examining a Scholarly Field Through an Assemblage Theory Lens"
     },
@@ -110726,6 +110907,14 @@
       ],
       "title": ""
     },
+    "Seddon & Levin, 2013": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "Educators, Professionalism and Politics, World Yearbook of Education 2013"
+    },
     "Seddon et al., 2018": {
       "doi": "",
       "isbn": "",
@@ -110738,8 +110927,7 @@
       "doi": "10.1080/03050068.2023.2215643",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Beech_2025_CE.md",
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Beech_2025_CE.md"
       ],
       "title": "Comparative Education Concepts, Methods and Practices in the Emerging Anthropocene Educational Space: From ‘Measuring the Other’ to ‘Supporting the Other’?"
     },
@@ -113821,6 +114009,14 @@
       "seen_in": [],
       "title": "A meta-analytic examination of the instructional effectiveness of computer-based simulation games."
     },
+    "Sivasubramaniam & Hayhoe, 2018": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "Religion and Education from a Comparative and International Perspective: Issues, Tensions and Possibilities"
+    },
     "Sjoo & Hellstrom, 2019": {
       "doi": "",
       "isbn": "",
@@ -115203,6 +115399,14 @@
         "wiki/concepts/comparative-education/Context in Comparative Education.md"
       ],
       "title": ""
+    },
+    "Sobe & Kowalczyk, 2018": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "Context, Entanglement and Assemblage As Matters Of Concern in Comparative Education Research"
     },
     "Sobe, 2009": {
       "doi": "10.2753/EUE1056-4934410102",
@@ -117590,14 +117794,6 @@
       "seen_in": [
         "wiki/arguments/books/Cowen(Ed.)_2009_Springer/Argument_Olmos_Torres_2009_StateTheories.md",
         "wiki/concepts/comparative-education/Structural Adjustment Programs.md"
-      ],
-      "title": ""
-    },
-    "Stephen Carney et al., 2012": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
       ],
       "title": ""
     },
@@ -120412,12 +120608,13 @@
       "title": "The Relationships between the Types of Learning Approaches Used by Undergraduate Nursing Students and their Academic Achievement: A Systematic Review and Meta-Analysis."
     },
     "Takayama et al., 2017": {
-      "doi": "",
+      "doi": "https://doi.org/10.1086/690455",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/facts/global/PISA for Development.md"
       ],
-      "title": ""
+      "title": "Toward a Postcolonial Comparative and International Education"
     },
     "Takayama, 2007": {
       "doi": "10.1086/520903",
@@ -120446,13 +120643,14 @@
       "title": "Other Japanese Educations and Japanese Education Otherwise"
     },
     "Takayama, 2018": {
-      "doi": "",
+      "doi": "https://doi.org/10.1086/699924",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/concepts/political-economy-geopolitics/Banal Imperialism.md",
         "wiki/concepts/political-economy-geopolitics/Re-Westernisation.md"
       ],
-      "title": ""
+      "title": "Beyond Comforting Histories: The Colonial/Imperial Entanglements of the International Institute, Paul Monroe, and Isaac L. Kandel at Teachers College, Columbia University"
     },
     "Takehara, 2021": {
       "datasets": [
@@ -120973,14 +121171,6 @@
       "isbn": "",
       "seen_in": [],
       "title": "The Impact Of Technology-Mediated Applications on Mathematics Achievement: A Meta-Analytical Review,"
-    },
-    "Tavis Jules & Matthew Thomas, 2021": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
-      ],
-      "title": ""
     },
     "Tavory, 2020": {
       "doi": "10.1007/s11133-020-09464-x",
@@ -121597,21 +121787,13 @@
       ],
       "title": ""
     },
-    "Terri Seddon & Sandford Levin, 2013": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
-      ],
-      "title": ""
-    },
     "Terri Seddon, 2023": {
-      "doi": "",
+      "doi": "https://doi.org/10.1080/03050068.2023.2215643",
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
       ],
-      "title": ""
+      "title": "Comparative Education Concepts, Methods and Practices in the Emerging Anthropocene Educational Space: From 'Measuring the Other' to 'Supporting the Other'?"
     },
     "Terrin & Triventi, 2023": {
       "datasets": [
@@ -124447,13 +124629,22 @@
       "seen_in": [],
       "title": "The effects of half-day kindergarten versus full-day kindergarten on third grade TAAS scores"
     },
+    "Tröhler et al., 2022": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "World Yearbook of Education 2022: Education, Schooling and the Global Universalization of Nationalism"
+    },
     "Tröhler, 2013": {
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/facts/us/Economics of Education Movement.md"
       ],
-      "title": ""
+      "title": "The OECD and Cold War Culture: Thinking Historically about PISA"
     },
     "Tröhler, 2023": {
       "doi": "",
@@ -124463,6 +124654,14 @@
         "wiki/concepts/comparative-education/Cross-National Attraction.md"
       ],
       "title": ""
+    },
+    "Tröhler, 2023a": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "Education, Curriculum and Nation-Building: Contributions of Comparative Education to the Understanding of Nations and Nationalism"
     },
     "Tsai & Liu, 2005": {
       "doi": "",
@@ -125900,6 +126099,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "The Effects of Explicit Instruction on Critical Reading and Argumentative Writing: The TASK of Reading and Writing"
+    },
+    "Unterhalter, 2009": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "Postcolonialism"
     },
     "Unwin, 2000": {
       "doi": "",
@@ -127420,14 +127627,15 @@
       "title": ""
     },
     "Vickers & Morris, 2022": {
-      "doi": "",
+      "doi": "https://doi.org/10.1080/03050068.2022.2046878",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Yan_2025_JCS.md",
         "wiki/persons/uk/Paul Morris.md",
         "wiki/theories/comparative-education/Nation Building through Education.md"
       ],
-      "title": ""
+      "title": "Accelerating Hong Kong’s Reeducation: 'Mainlandisation', Securitisation and the 2020 National Security Law"
     },
     "Vickers et al., 1998": {
       "doi": "",
@@ -127436,6 +127644,14 @@
         "wiki/arguments/journal-articles/Studies in Higher Education/Argument_Erdem_2026_SHE.md"
       ],
       "title": ""
+    },
+    "Vickers, 2020": {
+      "doi": "https://doi.org/10.1080/03050068.2019.1665268",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "Critiquing Coloniality, 'Epistemic Violence' and Western Hegemony in Comparative Education – The Dangers of Ahistoricism and Positionality"
     },
     "Victor Nee, 1989": {
       "doi": "",
@@ -131707,12 +131923,12 @@
       "title": ""
     },
     "Will Brehm, 2023": {
-      "doi": "",
+      "doi": "https://doi.org/10.1080/03050068.2023.2193807",
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
       ],
-      "title": ""
+      "title": "Comparative Education as a Political Project"
     },
     "Willett et al., 1983": {
       "datasets": [
@@ -132807,6 +133023,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "Comparing longitudinal academic achievement of full-day and half-day kindergarten students"
+    },
+    "Wolhuter et al., 2022": {
+      "doi": "https://doi.org/10.1080/03057925.2022.2093160",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "Narratives as a Way of Conceptualising the Field of Comparative Education"
     },
     "Wolraich et al., 1995": {
       "datasets": [

@@ -1490,6 +1490,10 @@
     "Auld & Morris, 2016": "Auld & Morris, 2016",
     "Auld & Morris, 2019": "Auld & Morris, 2019",
     "Auld & Morris, 2023": "Auld & Morris, 2023",
+    "Auld et al. (2019)": "Auld et al., 2019",
+    "Auld et al. (2022)": "Auld et al., 2022",
+    "Auld et al., 2019": "Auld et al., 2019",
+    "Auld et al., 2022": "Auld et al., 2022",
     "Aulls (2013)": "Aulls, 2013",
     "Aulls, 2013": "Aulls, 2013",
     "Ault (1998)": "Ault, 1998",
@@ -6190,24 +6194,43 @@
     "Cowen & Figueiredo, 1992": "Cowen & Figueiredo, 1992",
     "Cowen & Kazamias (2009)": "Cowen & Kazamias, 2009",
     "Cowen & Kazamias, 2009": "Cowen & Kazamias, 2009",
+    "Cowen (1973)": "Cowen, 1973",
+    "Cowen (1981)": "Cowen, 1981",
     "Cowen (1994)": "Cowen, 1994",
     "Cowen (1996)": "Cowen, 1996",
     "Cowen (2000)": "Cowen, 2000",
+    "Cowen (2005)": "Cowen, 2005",
     "Cowen (2006)": "Cowen, 2006",
     "Cowen (2009)": "Cowen, 2009",
-    "Cowen (2012)": "Cowen, 2012",
+    "Cowen (2010)": "Cowen, 2010",
+    "Cowen (2011)": "Cowen, 2011",
+    "Cowen (2012a)": "Cowen, 2012a",
+    "Cowen (2012b)": "Cowen, 2012b",
+    "Cowen (2014a)": "Cowen, 2014a",
+    "Cowen (2014b)": "Cowen, 2014b",
     "Cowen (2018)": "Cowen, 2018",
+    "Cowen (2022)": "Cowen, 2022",
     "Cowen 1996 (2000)": "Cowen 1996, 2000",
     "Cowen 1996, 2000": "Cowen 1996, 2000",
     "Cowen et al. (2017)": "Cowen et al., 2017",
     "Cowen et al., 2017": "Cowen et al., 2017",
+    "Cowen, 1973": "Cowen, 1973",
+    "Cowen, 1981": "Cowen, 1981",
     "Cowen, 1994": "Cowen, 1994",
     "Cowen, 1996": "Cowen, 1996",
     "Cowen, 2000": "Cowen, 2000",
+    "Cowen, 2005": "Cowen, 2005",
     "Cowen, 2006": "Cowen, 2006",
     "Cowen, 2009": "Cowen, 2009",
-    "Cowen, 2012": "Cowen, 2012",
+    "Cowen, 2010": "Cowen, 2010",
+    "Cowen, 2011": "Cowen, 2011",
+    "Cowen, 2012": "Cowen, 2012a",
+    "Cowen, 2012a": "Cowen, 2012b",
+    "Cowen, 2012b": "Cowen, 2012b",
+    "Cowen, 2014a": "Cowen, 2014a",
+    "Cowen, 2014b": "Cowen, 2014b",
     "Cowen, 2018": "Cowen, 2018",
+    "Cowen, 2022": "Cowen, 2022",
     "Cox & Verbaan (2016)": "Cox & Verbaan, 2016",
     "Cox & Verbaan, 2016": "Cox & Verbaan, 2016",
     "Cox (2004)": "Cox, 2004",
@@ -8042,8 +8065,6 @@
     "Edward Leamer, 1983": "Edward Leamer, 1983",
     "Edward Soja (1996)": "Edward Soja, 1996",
     "Edward Soja, 1996": "Edward Soja, 1996",
-    "Edward Vickers (2020)": "Edward Vickers, 2020",
-    "Edward Vickers, 2020": "Edward Vickers, 2020",
     "Edward W. Said (1978)": "Edward W. Said, 1978",
     "Edward W. Said, 1978": "Edward W. Said, 1978",
     "Edward de Bono (1967)": "Edward de Bono, 1967",
@@ -8191,11 +8212,9 @@
     "Elfert (2015)": "Elfert, 2015",
     "Elfert (2017)": "Elfert, 2017",
     "Elfert (2019)": "Elfert, 2019",
-    "Elfert (2023)": "Elfert, 2023",
     "Elfert, 2015": "Elfert, 2015",
     "Elfert, 2017": "Elfert, 2017",
     "Elfert, 2019": "Elfert, 2019",
-    "Elfert, 2023": "Elfert, 2023",
     "Elhusseini et al. (2022)": "Elhusseini et al., 2022",
     "Elhusseini et al., 2022": "Elhusseini et al., 2022",
     "Elicker (1997)": "Elicker, 1997",
@@ -8368,11 +8387,15 @@
     "Epstein (1994)": "Epstein, 1994",
     "Epstein (1996)": "Epstein, 1996",
     "Epstein (2006)": "Epstein, 2006",
+    "Epstein (2019)": "Epstein, 2019",
+    "Epstein (2020)": "Epstein, 2020",
     "Epstein, 1970": "Epstein, 1970",
     "Epstein, 1981": "Epstein, 1981",
     "Epstein, 1994": "Epstein, 1994",
     "Epstein, 1996": "Epstein, 1996",
     "Epstein, 2006": "Epstein, 2006",
+    "Epstein, 2019": "Epstein, 2019",
+    "Epstein, 2020": "Epstein, 2020",
     "Epting et al. (1971)": "Epting et al., 1971",
     "Epting et al., 1971": "Epting et al., 1971",
     "Er-Türküresin (2020)": "Er-Türküresin, 2020",
@@ -10801,6 +10824,8 @@
     "Gorur & Wu, 2015": "Gorur & Wu, 2015",
     "Gorur (2011)": "Gorur, 2011",
     "Gorur (2015)": "Gorur, 2015",
+    "Gorur et al. (2019)": "Gorur et al., 2019",
+    "Gorur et al., 2019": "Gorur et al., 2019",
     "Gorur, 2011": "Gorur, 2011",
     "Gorur, 2015": "Gorur, 2015",
     "Gosden (1981)": "Gosden, 1981",
@@ -11068,6 +11093,8 @@
     "Greinert (2015)": "Greinert, 2015",
     "Greinert, 2010": "Greinert, 2010",
     "Greinert, 2015": "Greinert, 2015",
+    "Grek & Lawn (2009)": "Grek & Lawn, 2009",
+    "Grek & Lawn, 2009": "Grek & Lawn, 2009",
     "Grek & Lindgren (2015)": "Grek & Lindgren, 2015",
     "Grek & Lindgren, 2015": "Grek & Lindgren, 2015",
     "Grek (2013)": "Grek, 2013",
@@ -11399,8 +11426,6 @@
     "H. A. (2014)": "H. A., 2014",
     "H. A., 1983": "H. A., 1983",
     "H. A., 2014": "H. A., 2014",
-    "H. Halsey et al. (1965)": "H. Halsey et al., 1965",
-    "H. Halsey et al., 1965": "H. Halsey et al., 1965",
     "H. M. (1969)": "H. M., 1969",
     "H. M. (1985)": "H. M., 1985",
     "H. M. (1991)": "H. M., 1991",
@@ -12066,6 +12091,8 @@
     "Hauptman, 2011": "Hauptman, 2011",
     "Hausknecht et al. (2007)": "Hausknecht et al., 2007",
     "Hausknecht et al., 2007": "Hausknecht et al., 2007",
+    "Hausmann & Brewer (1967)": "Hausmann & Brewer, 1967",
+    "Hausmann & Brewer, 1967": "Hausmann & Brewer, 1967",
     "Hausner (2000)": "Hausner, 2000",
     "Hausner, 2000": "Hausner, 2000",
     "Hautamäki (2014)": "Hautamäki, 2014",
@@ -14220,7 +14247,9 @@
     "Jose et al., 2025": "Jose et al., 2025",
     "Joseph (1999)": "Joseph, 1999",
     "Joseph Lauwerys (1957)": "Joseph Lauwerys, 1957",
+    "Joseph Lauwerys (1965)": "Joseph Lauwerys, 1965",
     "Joseph Lauwerys, 1957": "Joseph Lauwerys, 1957",
+    "Joseph Lauwerys, 1965": "Joseph Lauwerys, 1965",
     "Joseph, 1999": "Joseph, 1999",
     "Josephson (1991)": "Josephson, 1991",
     "Josephson (1998)": "Josephson, 1998",
@@ -14258,6 +14287,8 @@
     "Judt, 2007": "Judt, 2007",
     "Juel (1996)": "Juel, 1996",
     "Juel, 1996": "Juel, 1996",
+    "Jules et al. (2021)": "Jules et al., 2021",
+    "Jules et al., 2021": "Jules et al., 2021",
     "Julia Kwong (2004)": "Julia Kwong, 2004",
     "Julia Kwong, 2004": "Julia Kwong, 2004",
     "Julian Higgins & Simon Thompson (2002)": "Julian Higgins & Simon Thompson, 2002",
@@ -15321,6 +15352,8 @@
     "Klein, 2005b": "Klein, 2005a",
     "Klein, 2008": "Klein, 2008",
     "Klein, 2012": "Klein, 2012",
+    "Klerides & Carney (2021)": "Klerides & Carney, 2021",
+    "Klerides & Carney, 2021": "Klerides & Carney, 2021",
     "Klerides et al. (2014)": "Klerides et al., 2014",
     "Klerides et al., 2014": "Klerides et al., 2014",
     "Klesius & Searls (1990)": "Klesius & Searls, 1990",
@@ -16236,6 +16269,8 @@
     "Larrán & Andrades Peña, 2017": "Larrán & Andrades Peña, 2017",
     "Larsen & Beech (2014)": "Larsen & Beech, 2014",
     "Larsen & Beech, 2014": "Larsen & Beech, 2014",
+    "Larsen & Mehta (2008)": "Larsen & Mehta, 2008",
+    "Larsen & Mehta, 2008": "Larsen & Mehta, 2008",
     "Larsen (1989)": "Larsen, 1989",
     "Larsen (2001)": "Larsen, 2001",
     "Larsen (2004)": "Larsen, 2004",
@@ -18125,8 +18160,6 @@
     "Margolin et al., 2019": "Margolin et al., 2019",
     "Maria Ivancheva et al. (2019)": "Maria Ivancheva et al., 2019",
     "Maria Ivancheva et al., 2019": "Maria Ivancheva et al., 2019",
-    "Marianne Larsen & Sandip Mehta (2008)": "Marianne Larsen & Sandip Mehta, 2008",
-    "Marianne Larsen & Sandip Mehta, 2008": "Marianne Larsen & Sandip Mehta, 2008",
     "Marianne Larsen (2001)": "Marianne Larsen, 2001",
     "Marianne Larsen, 2001": "Marianne Larsen, 2001",
     "Mariano (2013)": "Mariano, 2013",
@@ -19336,6 +19369,8 @@
     "Milward, 2000": "Milward, 2000",
     "Min & Zaoming (2023)": "Min & Zaoming, 2023",
     "Min & Zaoming, 2023": "Min & Zaoming, 2023",
+    "Min Ji Kim (2023)": "Min Ji Kim, 2023",
+    "Min Ji Kim, 2023": "Min Ji Kim, 2023",
     "Mincer (1974)": "Mincer, 1974",
     "Mincer, 1974": "Mincer, 1974",
     "Mincu (2014)": "Mincu, 2014",
@@ -20533,6 +20568,8 @@
     "Nilsson, 2003": "Nilsson, 2003",
     "Ninnes & Burnett (2003)": "Ninnes & Burnett, 2003",
     "Ninnes & Burnett, 2003": "Ninnes & Burnett, 2003",
+    "Ninnes & Mehta (2004)": "Ninnes & Mehta, 2004",
+    "Ninnes & Mehta, 2004": "Ninnes & Mehta, 2004",
     "Ninomiya (2019)": "Ninomiya, 2019",
     "Ninomiya, 2019": "Ninomiya, 2019",
     "Nisbet & Watt (1984)": "Nisbet & Watt, 1984",
@@ -21288,6 +21325,8 @@
     "Ozga (2009)": "Ozga, 2009",
     "Ozga (2011)": "Ozga, 2011",
     "Ozga (2021)": "Ozga, 2021",
+    "Ozga et al. (2006)": "Ozga et al., 2006",
+    "Ozga et al., 2006": "Ozga et al., 2006",
     "Ozga, 2009": "Ozga, 2009",
     "Ozga, 2011": "Ozga, 2011",
     "Ozga, 2021": "Ozga, 2021",
@@ -21403,6 +21442,8 @@
     "Palmira, 2020": "Palmira, 2020",
     "Paloczy (1997)": "Paloczy, 1997",
     "Paloczy, 1997": "Paloczy, 1997",
+    "Palomba & Cappa (2018)": "Palomba & Cappa, 2018",
+    "Palomba & Cappa, 2018": "Palomba & Cappa, 2018",
     "Palys (1978)": "Palys, 1978",
     "Palys, 1978": "Palys, 1978",
     "Pampaka et al. (2013)": "Pampaka et al., 2013",
@@ -21937,8 +21978,6 @@
     "Peter Lang, 2011": "Peter Lang, 2011",
     "Peter M. Haas (1992)": "Peter M. Haas, 1992",
     "Peter M. Haas, 1992": "Peter M. Haas, 1992",
-    "Peter Ninnes & Greg Burnett (2003)": "Peter Ninnes & Greg Burnett, 2003",
-    "Peter Ninnes & Greg Burnett, 2003": "Peter Ninnes & Greg Burnett, 2003",
     "Peter Perdue (2015)": "Peter Perdue, 2015",
     "Peter Perdue, 2015": "Peter Perdue, 2015",
     "Peter Posch (2011)": "Peter Posch, 2011",
@@ -22091,6 +22130,7 @@
     "Phillips (2014)": "Phillips, 2014",
     "Phillips (2016)": "Phillips, 2016",
     "Phillips (2019)": "Phillips, 2019",
+    "Phillips (2020)": "Phillips, 2020",
     "Phillips (2021)": "Phillips, 2021",
     "Phillips et al. (1991)": "Phillips et al., 1991",
     "Phillips et al. (2001)": "Phillips et al., 2001",
@@ -22112,6 +22152,7 @@
     "Phillips, 2014": "Phillips, 2014",
     "Phillips, 2016": "Phillips, 2016",
     "Phillips, 2019": "Phillips, 2019",
+    "Phillips, 2020": "Phillips, 2020",
     "Phillips, 2021": "Phillips, 2021",
     "Phillipson (2008)": "Phillipson, 2008",
     "Phillipson (2012)": "Phillipson, 2012",
@@ -23489,6 +23530,8 @@
     "Robert Bogdan & Sari Biklen, 1992": "Robert Bogdan & Sari Biklen, 1992",
     "Robert Cowen & Andreas Kazamias (2009)": "Robert Cowen & Andreas Kazamias, 2009",
     "Robert Cowen & Andreas Kazamias, 2009": "Robert Cowen & Andreas Kazamias, 2009",
+    "Robert Cowen & Terri Kim (2023)": "Robert Cowen & Terri Kim, 2023",
+    "Robert Cowen & Terri Kim, 2023": "Robert Cowen & Terri Kim, 2023",
     "Robert Cowen (1994)": "Robert Cowen, 1994",
     "Robert Cowen (1996)": "Robert Cowen, 1996",
     "Robert Cowen (2000)": "Robert Cowen, 2000",
@@ -25225,6 +25268,8 @@
     "Sebba, 1999": "Sebba, 1999",
     "Secord (2000)": "Secord, 2000",
     "Secord, 2000": "Secord, 2000",
+    "Seddon & Levin (2013)": "Seddon & Levin, 2013",
+    "Seddon & Levin, 2013": "Seddon & Levin, 2013",
     "Seddon (2023)": "Seddon, 2023",
     "Seddon et al. (2018)": "Seddon et al., 2018",
     "Seddon et al., 2018": "Seddon et al., 2018",
@@ -25925,6 +25970,8 @@
     "Sitzmann et al., 2006a": "Sitzmann et al., 2006b",
     "Sitzmann et al., 2006b": "Sitzmann et al., 2006b",
     "Sitzmann, 2011": "Sitzmann, 2011",
+    "Sivasubramaniam & Hayhoe (2018)": "Sivasubramaniam & Hayhoe, 2018",
+    "Sivasubramaniam & Hayhoe, 2018": "Sivasubramaniam & Hayhoe, 2018",
     "Sjoo & Hellstrom (2019)": "Sjoo & Hellstrom, 2019",
     "Sjoo & Hellstrom, 2019": "Sjoo & Hellstrom, 2019",
     "Sjöo & Hellström (2019)": "Sjöo & Hellström, 2019",
@@ -26243,7 +26290,9 @@
     "So (2013)": "So, 2013",
     "So, 2013": "So, 2013",
     "Sobe & Kowalczyk (2012)": "Sobe & Kowalczyk, 2012",
+    "Sobe & Kowalczyk (2018)": "Sobe & Kowalczyk, 2018",
     "Sobe & Kowalczyk, 2012": "Sobe & Kowalczyk, 2012",
+    "Sobe & Kowalczyk, 2018": "Sobe & Kowalczyk, 2018",
     "Sobe (2009)": "Sobe, 2009",
     "Sobe (2017)": "Sobe, 2017",
     "Sobe, 2009": "Sobe, 2009",
@@ -26789,8 +26838,6 @@
     "Stephen (2019)": "Stephen, 2019",
     "Stephen Ball (1993)": "Stephen Ball, 1993",
     "Stephen Ball, 1993": "Stephen Ball, 1993",
-    "Stephen Carney et al. (2012)": "Stephen Carney et al., 2012",
-    "Stephen Carney et al., 2012": "Stephen Carney et al., 2012",
     "Stephen Heyneman (2003)": "Stephen Heyneman, 2003",
     "Stephen Heyneman, 2003": "Stephen Heyneman, 2003",
     "Stephen J. Ball (2001)": "Stephen J. Ball, 2001",
@@ -27562,8 +27609,6 @@
     "Tashakkori & Teddlie, 2010": "Tashakkori & Teddlie, 2010",
     "Taspinar-Sener (2023)": "Taspinar-Sener, 2023",
     "Taspinar-Sener, 2023": "Taspinar-Sener, 2023",
-    "Tavis Jules & Matthew Thomas (2021)": "Tavis Jules & Matthew Thomas, 2021",
-    "Tavis Jules & Matthew Thomas, 2021": "Tavis Jules & Matthew Thomas, 2021",
     "Tavory (2020)": "Tavory, 2020",
     "Tavory, 2020": "Tavory, 2020",
     "Tawaldi et al. (2023)": "Tawaldi et al., 2023",
@@ -27706,8 +27751,6 @@
     "Termeer & Dewulf, 2018": "Termeer & Dewulf, 2018",
     "Termes & Mentini (2018)": "Termes & Mentini, 2018",
     "Termes & Mentini, 2018": "Termes & Mentini, 2018",
-    "Terri Seddon & Sandford Levin (2013)": "Terri Seddon & Sandford Levin, 2013",
-    "Terri Seddon & Sandford Levin, 2013": "Terri Seddon & Sandford Levin, 2013",
     "Terri Seddon (2023)": "Terri Seddon, 2023",
     "Terri Seddon, 2023": "Terri Seddon, 2023",
     "Terrin & Triventi (2023)": "Terrin & Triventi, 2023",
@@ -28359,9 +28402,14 @@
     "Truss (2001)": "Truss, 2001",
     "Truss, 2001": "Truss, 2001",
     "Tröhler (2013)": "Tröhler, 2013",
-    "Tröhler (2023)": "Tröhler, 2023",
+    "Tröhler (2023a)": "Tröhler, 2023a",
+    "Tröhler (2023b)": "Tröhler, 2023b",
+    "Tröhler et al. (2022)": "Tröhler et al., 2022",
+    "Tröhler et al., 2022": "Tröhler et al., 2022",
     "Tröhler, 2013": "Tröhler, 2013",
-    "Tröhler, 2023": "Tröhler, 2023",
+    "Tröhler, 2023": "Tröhler, 2023a",
+    "Tröhler, 2023a": "Tröhler, 2023b",
+    "Tröhler, 2023b": "Tröhler, 2023b",
     "Tsai & Liu (2005)": "Tsai & Liu, 2005",
     "Tsai & Liu, 2005": "Tsai & Liu, 2005",
     "Tsai & Tsai (2020)": "Tsai & Tsai, 2020",
@@ -28695,6 +28743,8 @@
     "Unrau et al. (2018)": "Unrau et al., 2018",
     "Unrau et al., 2018": "Unrau et al., 2018",
     "Unrau, 1991": "Unrau, 1991",
+    "Unterhalter (2009)": "Unterhalter, 2009",
+    "Unterhalter, 2009": "Unterhalter, 2009",
     "Unwin (2000)": "Unwin, 2000",
     "Unwin, 2000": "Unwin, 2000",
     "Upshur (2017)": "Upshur, 2017",
@@ -29043,8 +29093,10 @@
     "Vickers & Morris (2022)": "Vickers & Morris, 2022",
     "Vickers & Morris, 2007": "Vickers & Morris, 2007",
     "Vickers & Morris, 2022": "Vickers & Morris, 2022",
+    "Vickers (2020)": "Vickers, 2020",
     "Vickers et al. (1998)": "Vickers et al., 1998",
     "Vickers et al., 1998": "Vickers et al., 1998",
+    "Vickers, 2020": "Vickers, 2020",
     "Victor Nee (1989)": "Victor Nee, 1989",
     "Victor Nee, 1989": "Victor Nee, 1989",
     "Viechtbauer (2005)": "Viechtbauer, 2005",
@@ -30269,6 +30321,8 @@
     "Wolfgang Stroebe, 1987": "Wolfgang Stroebe, 1987",
     "Wolgemuth (2006)": "Wolgemuth, 2006",
     "Wolgemuth, 2006": "Wolgemuth, 2006",
+    "Wolhuter et al. (2022)": "Wolhuter et al., 2022",
+    "Wolhuter et al., 2022": "Wolhuter et al., 2022",
     "Wolraich et al. (1995)": "Wolraich et al., 1995",
     "Wolraich et al., 1995": "Wolraich et al., 1995",
     "Womack (2012)": "Womack, 2012",
@@ -40522,7 +40576,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
       ],
-      "title": ""
+      "title": "The Return of the Comparativist: Estrangement, Intercession and Profanation"
     },
     "Antúnez, 2020": {
       "aliases": [
@@ -43057,6 +43111,36 @@
         "wiki/persons/uk/Michael Barber.md"
       ],
       "title": ""
+    },
+    "Auld et al., 2019": {
+      "aliases": [
+        "Auld et al., 2019",
+        "Auld et al. (2019)"
+      ],
+      "doi": "https://doi.org/10.1080/03050068.2018.1538635",
+      "identity_keys": [
+        "Auld et al., 2019"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "PISA for Development: How the OECD and World Bank Shaped Education Governance Post-2015"
+    },
+    "Auld et al., 2022": {
+      "aliases": [
+        "Auld et al., 2022",
+        "Auld et al. (2022)"
+      ],
+      "doi": "https://doi.org/10.1080/03057925.2020.1852914",
+      "identity_keys": [
+        "Auld et al., 2022"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "Piloting PISA for Development to Success: An Analysis of its Findings, Framework and Recommendations"
     },
     "Aulls, 2013": {
       "aliases": [
@@ -46117,18 +46201,19 @@
         "Ball, 2016",
         "Ball (2016)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1177/1478210316664259",
       "identity_keys": [
         "Ball, 2016"
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/arguments/journal-articles/Globalisation, Societies and Education/Argument_Hartong_2018_GSE.md",
         "wiki/concepts/educational-policy-reform/Co-affiliation.md",
         "wiki/concepts/educational-policy-reform/Policy Mobility.md",
         "wiki/methods/qualitative/Network Ethnography.md"
       ],
-      "title": ""
+      "title": "Neoliberal Education? Confronting the Slouching Beast"
     },
     "Ball, 2017": {
       "aliases": [
@@ -48443,7 +48528,7 @@
         "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/concepts/sociology-of-education/Totally Pedagogised Society.md"
       ],
-      "title": ""
+      "title": "From Pedagogies to Knowledges"
     },
     "Baskett & Marsick, 1992": {
       "aliases": [
@@ -52785,7 +52870,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
       ],
-      "title": ""
+      "title": "From Pedagogies to Knowledges"
     },
     "Bernstein, 2009": {
       "aliases": [
@@ -59826,7 +59911,6 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/concepts/comparative-education/Development Turn in Comparative Education.md",
         "wiki/facts/us/Comparative Education Center at Chicago 1958.md",
         "wiki/facts/us/Economics of Education Movement.md"
@@ -60150,7 +60234,6 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/concepts/comparative-education/Policy Science in Comparative Education.md"
       ],
       "title": ""
@@ -67184,15 +67267,16 @@
         "Carney et al., 2012",
         "Carney et al. (2012)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1086/665708",
       "identity_keys": [
         "Carney et al., 2012"
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/arguments/journal-articles/Comparative Education/Argument_Klerides_2023_CE.md"
       ],
-      "title": ""
+      "title": "Between Faith and Science: World Culture Theory and Comparative Education"
     },
     "Carney, 2008": {
       "aliases": [
@@ -77863,6 +77947,36 @@
       ],
       "title": "Randomized controlled trials: How can we know \"what works\"?"
     },
+    "Cowen, 1973": {
+      "aliases": [
+        "Cowen, 1973",
+        "Cowen (1973)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Cowen, 1973"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "A Query Concerning Developments Within and the Responsibilities of Comparative Education"
+    },
+    "Cowen, 1981": {
+      "aliases": [
+        "Cowen, 1981",
+        "Cowen (1981)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Cowen, 1981"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "International Yearbook of Education 1981, Vol. XXXIII: Educational Trends"
+    },
     "Cowen, 1994": {
       "aliases": [
         "Cowen, 1994",
@@ -77902,17 +78016,33 @@
         "Cowen, 2000",
         "Cowen (2000)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1080/713656619",
       "identity_keys": [
         "Cowen, 2000"
       ],
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cowen(Ed.)_2009_Springer/Argument_Mattheou_2009_ScientificParadigm.md",
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/concepts/comparative-education/Comparative Educations.md",
         "wiki/theories/political-economy-geopolitics/Transitology.md"
       ],
-      "title": ""
+      "title": "Comparing Futures or Comparing Pasts?"
+    },
+    "Cowen, 2005": {
+      "aliases": [
+        "Cowen, 2005",
+        "Cowen (2005)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Cowen, 2005"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "Extreme Political Systems, Deductive Rationalities, and Comparative Education: Education as Politics"
     },
     "Cowen, 2006": {
       "aliases": [
@@ -77945,10 +78075,40 @@
       ],
       "title": ""
     },
-    "Cowen, 2012": {
+    "Cowen, 2010": {
       "aliases": [
-        "Cowen, 2012",
-        "Cowen (2012)"
+        "Cowen, 2010",
+        "Cowen (2010)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Cowen, 2010"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "Ancestral Voices, Policy Superglue, and Cassandra: An Optimistic Note About Comparative Education"
+    },
+    "Cowen, 2011": {
+      "aliases": [
+        "Cowen, 2011",
+        "Cowen (2011)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Cowen, 2011"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "Edging Closer to the Hero, the Barbarian, and the Stranger"
+    },
+    "Cowen, 2012a": {
+      "aliases": [
+        "Cowen, 2012a",
+        "Cowen (2012a)"
       ],
       "doi": "",
       "identity_keys": [
@@ -77960,6 +78120,51 @@
         "wiki/concepts/educational-policy-reform/Evidence-Based Medicine.md"
       ],
       "title": "Rehabilitating Drug Policy"
+    },
+    "Cowen, 2012b": {
+      "aliases": [
+        "Cowen, 2012b",
+        "Cowen (2012b)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Cowen, 2012a"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "Robustly Researching the Relevant: A Note on Creation Myths in Comparative Education"
+    },
+    "Cowen, 2014a": {
+      "aliases": [
+        "Cowen, 2014a",
+        "Cowen (2014a)"
+      ],
+      "doi": "https://doi.org/10.1080/03050068.2013.871834",
+      "identity_keys": [
+        "Cowen, 2014a"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "Comparative education: Stones, Silences, and Siren Songs"
+    },
+    "Cowen, 2014b": {
+      "aliases": [
+        "Cowen, 2014b",
+        "Cowen (2014b)"
+      ],
+      "doi": "https://doi.org/10.1080/03050068.2014.921370",
+      "identity_keys": [
+        "Cowen, 2014b"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "Ways of Knowing, Outcomes and 'Comparative Education': Be Careful What you Pray for"
     },
     "Cowen, 2018": {
       "aliases": [
@@ -77975,6 +78180,21 @@
         "wiki/concepts/political-economy-geopolitics/Re-Westernisation.md"
       ],
       "title": ""
+    },
+    "Cowen, 2022": {
+      "aliases": [
+        "Cowen, 2022",
+        "Cowen (2022)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Cowen, 2022"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "Nations in the World: Interpreting the World Yearbooks"
     },
     "Cox & Verbaan, 2016": {
       "aliases": [
@@ -91247,7 +91467,6 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/facts/uk/1970s Methodology Debates in Comparative Education.md"
       ],
       "title": ""
@@ -91280,7 +91499,6 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/concepts/comparative-education/Policy Science in Comparative Education.md",
         "wiki/facts/uk/1970s Methodology Debates in Comparative Education.md"
       ],
@@ -91497,21 +91715,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/theories/sociology-of-education/Lefebvre's Spatial Triad.md"
-      ],
-      "title": ""
-    },
-    "Edward Vickers, 2020": {
-      "aliases": [
-        "Edward Vickers, 2020",
-        "Edward Vickers (2020)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Edward Vickers, 2020"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
       ],
       "title": ""
     },
@@ -92614,21 +92817,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/facts/us/Economics of Education Movement.md"
-      ],
-      "title": ""
-    },
-    "Elfert, 2023": {
-      "aliases": [
-        "Elfert, 2023",
-        "Elfert (2023)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Elfert, 2023"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
       ],
       "title": ""
     },
@@ -93946,6 +94134,36 @@
       ],
       "title": ""
     },
+    "Epstein, 2019": {
+      "aliases": [
+        "Epstein, 2019",
+        "Epstein (2019)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Epstein, 2019"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "Affect Theory and Comparative Education Discourse: Essays on Fear and Loathing in Response to Global Educational Policy and Practice"
+    },
+    "Epstein, 2020": {
+      "aliases": [
+        "Epstein, 2020",
+        "Epstein (2020)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Epstein, 2020"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "North American Scholars of Comparative Education: Examining the Work and Influence of Notable 20th Century Comparativists"
+    },
     "Epting et al., 1971": {
       "aliases": [
         "Epting et al., 1971",
@@ -95246,7 +95464,7 @@
         "Euan Auld & Paul Morris, 2023",
         "Euan Auld & Paul Morris (2023)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1080/03050068.2023.2241006",
       "identity_keys": [
         "Euan Auld & Paul Morris, 2023"
       ],
@@ -95254,7 +95472,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
       ],
-      "title": ""
+      "title": "Global Salvation Inc: Science, Deliverance & Sir Michael Barber’s Education for the Apocalypse"
     },
     "Eugene Bardach & Robert Kagan, 1982": {
       "aliases": [
@@ -101992,9 +102210,10 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cowen(Ed.)_2009_Springer/Argument_Rust_2009_Reflections.md",
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/persons/us/Horace Mann.md"
       ],
-      "title": ""
+      "title": "A History of International and Comparative Education: Nineteenth-Century Documents"
     },
     "Fraser & Honneth, 2003": {
       "aliases": [
@@ -102041,6 +102260,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cowen(Ed.)_2009_Springer/Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings.md",
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md",
         "wiki/concepts/comparative-education/Proto-Scientific Motif.md",
         "wiki/concepts/educational-psychology/Faculty Psychology.md",
@@ -111819,6 +112039,21 @@
       ],
       "title": "Leaning Too Far? PISA, Policy and Australia's 'Top Five' Ambitions"
     },
+    "Gorur et al., 2019": {
+      "aliases": [
+        "Gorur et al., 2019",
+        "Gorur et al. (2019)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Gorur et al., 2019"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "Comparative Methodology in the Era of Big Data and Global Networks, World Yearbook of Education 2019"
+    },
     "Gorur, 2011": {
       "aliases": [
         "Gorur, 2011",
@@ -113804,6 +114039,21 @@
       ],
       "title": "Die dimension politischer blockierung: hindernisse wirksamer reformpolitik"
     },
+    "Grek & Lawn, 2009": {
+      "aliases": [
+        "Grek & Lawn, 2009",
+        "Grek & Lawn (2009)"
+      ],
+      "doi": "https://doi.org/10.2753/EUE1056-4934410102",
+      "identity_keys": [
+        "Grek & Lawn, 2009"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "A Short History of Europeanizing Education"
+    },
     "Grek & Lindgren, 2015": {
       "aliases": [
         "Grek & Lindgren, 2015",
@@ -113830,6 +114080,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/arguments/journal-articles/Comparative Education/Argument_Volmari_2025_CE.md"
       ],
       "title": "Expert Moves: International Comparative Testing and the Rise of Expectocracy"
@@ -116220,21 +116471,6 @@
       ],
       "title": ""
     },
-    "H. Halsey et al., 1965": {
-      "aliases": [
-        "H. Halsey et al., 1965",
-        "H. Halsey et al. (1965)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "H. Halsey et al., 1965"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
-      ],
-      "title": ""
-    },
     "H. M., 1969": {
       "aliases": [
         "H. M., 1969",
@@ -117751,9 +117987,10 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/theories/comparative-education/Convergence Theory in Comparative Education.md"
       ],
-      "title": ""
+      "title": "Education, Economy and Society: A Reader in the Sociology of Education"
     },
     "Halsey, 1972": {
       "aliases": [
@@ -119614,7 +119851,6 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/concepts/comparative-education/Academic Iconography.md",
         "wiki/concepts/comparative-education/Auslandspadagogik.md",
         "wiki/concepts/comparative-education/Comparative History of Comparative Education.md",
@@ -119643,8 +119879,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Cowen(Ed.)_2009_Springer/Argument_Kazamias_2009_HistoricalReflections.md",
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+        "wiki/arguments/books/Cowen(Ed.)_2009_Springer/Argument_Kazamias_2009_HistoricalReflections.md"
       ],
       "title": ""
     },
@@ -121359,6 +121594,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Retesting in selection: a meta-analysis of coaching and practice effects for tests of cognitive ability"
+    },
+    "Hausmann & Brewer, 1967": {
+      "aliases": [
+        "Hausmann & Brewer, 1967",
+        "Hausmann & Brewer (1967)"
+      ],
+      "doi": "https://doi.org/10.1086/445271",
+      "identity_keys": [
+        "Hausmann & Brewer, 1967"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "A Century of Comparative Education, 1785–1885"
     },
     "Hausner, 2000": {
       "aliases": [
@@ -126760,7 +127010,7 @@
         "Holmes, 1984",
         "Holmes (1984)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1086/446469",
       "identity_keys": [
         "Holmes, 1984"
       ],
@@ -126769,7 +127019,7 @@
         "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/concepts/comparative-education/Policy Science in Comparative Education.md"
       ],
-      "title": ""
+      "title": "Paradigm Shifts in Comparative Education"
     },
     "Holmes, 1986": {
       "aliases": [
@@ -137036,6 +137286,21 @@
       ],
       "title": ""
     },
+    "Joseph Lauwerys, 1965": {
+      "aliases": [
+        "Joseph Lauwerys, 1965",
+        "Joseph Lauwerys (1965)"
+      ],
+      "doi": "https://doi.org/10.1007/BF01416768",
+      "identity_keys": [
+        "Joseph Lauwerys, 1965"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "General Education in a Changing World"
+    },
     "Joseph, 1999": {
       "aliases": [
         "Joseph, 1999",
@@ -137317,6 +137582,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "What Makes Literacy Tutoring Effective?"
+    },
+    "Jules et al., 2021": {
+      "aliases": [
+        "Jules et al., 2021",
+        "Jules et al. (2021)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Jules et al., 2021"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "The Bloomsbury handbook of theory in comparative and international education"
     },
     "Julia Kwong, 2004": {
       "aliases": [
@@ -143678,15 +143958,16 @@
         "King & Archer, 1980",
         "King & Archer (1980)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1080/0305006800160209",
       "identity_keys": [
         "King & Archer, 1980"
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/persons/uk/Edmund King.md"
       ],
-      "title": ""
+      "title": "Macro-Sociology and Comparative Education: Two Points of View"
     },
     "King & Horrocks, 2010": {
       "aliases": [
@@ -143845,7 +144126,7 @@
         "King, 1979",
         "King (1979)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1080/0305006790150312",
       "identity_keys": [
         "King, 1979"
       ],
@@ -143858,7 +144139,7 @@
         "wiki/methods/qualitative/Non-participant Observation.md",
         "wiki/persons/uk/Edmund King.md"
       ],
-      "title": ""
+      "title": "Review of Social Origins of Educational Systems by Margaret S. Archer"
     },
     "King, 1995": {
       "aliases": [
@@ -145092,6 +145373,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Establishing and sustaining an effective pre-kindergarten math intervention at scale"
+    },
+    "Klerides & Carney, 2021": {
+      "aliases": [
+        "Klerides & Carney, 2021",
+        "Klerides & Carney (2021)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Klerides & Carney, 2021"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "Identities and Education: Comparative Perspectives in Times of Crisis"
     },
     "Klerides et al., 2014": {
       "aliases": [
@@ -151715,6 +152011,21 @@
       ],
       "title": "Spatial Theorizing in Comparative and International Education Research"
     },
+    "Larsen & Mehta, 2008": {
+      "aliases": [
+        "Larsen & Mehta, 2008",
+        "Larsen & Mehta (2008)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Larsen & Mehta, 2008"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "Insecurity, Desire and Comparative Education: North American Perspectives"
+    },
     "Larsen, 1989": {
       "aliases": [
         "Larsen, 1989",
@@ -152525,7 +152836,7 @@
         "wiki/concepts/comparative-education/Four Forms of Understanding of Comparative Education.md",
         "wiki/theories/comparative-education/Convergence Theory in Comparative Education.md"
       ],
-      "title": ""
+      "title": "Scientific Humanism"
     },
     "Lauwerys, 1959": {
       "aliases": [
@@ -152548,7 +152859,7 @@
         "Lauwerys, 1965",
         "Lauwerys (1965)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1007/BF01416768",
       "identity_keys": [
         "Lauwerys, 1965"
       ],
@@ -152557,7 +152868,7 @@
         "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/concepts/comparative-education/Educated Identity.md"
       ],
-      "title": ""
+      "title": "General Education in a Changing World"
     },
     "Lave & Kvale, 1995": {
       "aliases": [
@@ -152811,6 +153122,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
       ],
       "title": "Europeanizing education: Governing a new policy space"
@@ -152841,6 +153153,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md",
         "wiki/arguments/journal-articles/Globalisation, Societies and Education/Argument_Hartong_2018_GSE.md",
         "wiki/concepts/comparative-education/Topological Spatialisation.md",
@@ -156052,6 +156365,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Beech_2025_CE.md",
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/concepts/comparative-education/International Large-Scale Assessments.md"
       ],
       "title": "Platforms, Profits and PISA for Schools: New Actors, By-passes, and Topological Spaces in Global Educational Governance"
@@ -156311,6 +156625,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Beech_2025_CE.md",
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/concepts/comparative-education/International Large-Scale Assessments.md"
       ],
       "title": "New Topological Spaces and Relations of the OECD’s Global Educational Governance"
@@ -164947,9 +165262,10 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/concepts/comparative-education/The Nation-State as the Unit of Comparison.md"
       ],
-      "title": ""
+      "title": "Comparative Education: The Construction of a Field"
     },
     "Mao et al., 2021a": {
       "aliases": [
@@ -165182,7 +165498,7 @@
         "Maren Elfert, 2023",
         "Maren Elfert (2023)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1080/03050068.2023.2185432",
       "identity_keys": [
         "Maren Elfert, 2023"
       ],
@@ -165190,7 +165506,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
       ],
-      "title": ""
+      "title": "Humanism and Democracy in Comparative Education"
     },
     "Marengo et al., 2025": {
       "aliases": [
@@ -165451,21 +165767,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/higher-education/Privileging of Carelessness.md"
-      ],
-      "title": ""
-    },
-    "Marianne Larsen & Sandip Mehta, 2008": {
-      "aliases": [
-        "Marianne Larsen & Sandip Mehta, 2008",
-        "Marianne Larsen & Sandip Mehta (2008)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Marianne Larsen & Sandip Mehta, 2008"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
       ],
       "title": ""
     },
@@ -172458,6 +172759,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/arguments/journal-articles/Compare A Journal of Comparative and International Education/Argument_Forestier_2017_Compare.md",
         "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md",
         "wiki/arguments/journal-articles/Global Social Policy/Argument_Niemann_Martens_2018_GSP.md"
@@ -173130,7 +173432,6 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/concepts/research-methodology/Unit of Analysis.md",
         "wiki/persons/france/Victor Cousin.md",
         "wiki/persons/us/Henry Barnard.md",
@@ -174312,6 +174613,21 @@
         "wiki/arguments/journal-articles/Chinese Education & Society/Argument_Wang_Liang_Chen_2025_CES.md"
       ],
       "title": ""
+    },
+    "Min Ji Kim, 2023": {
+      "aliases": [
+        "Min Ji Kim, 2023",
+        "Min Ji Kim (2023)"
+      ],
+      "doi": "https://doi.org/10.1080/03050068.2023.2240208",
+      "identity_keys": [
+        "Min Ji Kim, 2023"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "Time-worn Pebbles or Unpolished Gemstones? (Un)Usable Pasts and Possible Futures of Comparative Education"
     },
     "Mincer, 1974": {
       "aliases": [
@@ -183123,15 +183439,31 @@
         "Ninnes & Burnett, 2003",
         "Ninnes & Burnett (2003)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1080/0305006032000134355",
       "identity_keys": [
         "Ninnes & Burnett, 2003"
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/methods/qualitative/Social Cartography.md"
       ],
-      "title": ""
+      "title": "Comparative Education Research: Poststructuralist Possibilities"
+    },
+    "Ninnes & Mehta, 2004": {
+      "aliases": [
+        "Ninnes & Mehta, 2004",
+        "Ninnes & Mehta (2004)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Ninnes & Mehta, 2004"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "Re-imagining Comparative Education: Postfoundational Ideas and Applications for Critical Times"
     },
     "Ninomiya, 2019": {
       "aliases": [
@@ -183396,6 +183728,7 @@
         "wiki/arguments/books/Cowen(Ed.)_2009_Springer/Argument_Kazamias_2009_HistoricalReflections.md",
         "wiki/arguments/books/Cowen(Ed.)_2009_Springer/Argument_Mattheou_2009_ScientificParadigm.md",
         "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2009_CE.md",
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/arguments/journal-articles/European Education/Argument_Silova_2009_EE.md",
         "wiki/arguments/journal-articles/Journal of Educational Change/Argument_Barrenechea_2023_JEC.md",
         "wiki/concepts/comparative-education/Academic Iconography.md",
@@ -183427,8 +183760,7 @@
         "wiki/facts/us/National Education in Europe.md",
         "wiki/facts/us/Toward a Science of Comparative Education 1969.md",
         "wiki/methods/qualitative/Historical-Comparative Method.md",
-        "wiki/persons/switzerland/Johann Heinrich Pestalozzi.md",
-        "wiki/persons/uk/Nicholas Hans.md"
+        "wiki/persons/switzerland/Johann Heinrich Pestalozzi.md"
       ],
       "title": "Toward a science of comparative education"
     },
@@ -183461,9 +183793,10 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/concepts/research-methodology/Variable.md"
       ],
-      "title": ""
+      "title": "Defining Comparative Education: Some Conceptions"
     },
     "Noah, 1984": {
       "aliases": [
@@ -184783,13 +185116,14 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cowen(Ed.)_2009_Springer/Argument_Sobe_Fischer_2009_MobilityMigration.md",
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/arguments/journal-articles/Journal of Education Policy/Argument_Grek_2009_JEdPolicy.md",
         "wiki/concepts/comparative-education/European Education Space.md",
         "wiki/concepts/sociology-of-education/Champ.md",
         "wiki/methods/qualitative/Social Cartography.md",
         "wiki/theories/sociology-of-education/Lefebvre's Spatial Triad.md"
       ],
-      "title": ""
+      "title": "Fabricating Europe: The Formation of an Education Space"
     },
     "Nóvoa & Yariv-Mashal, 2003": {
       "aliases": [
@@ -184802,6 +185136,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/arguments/journal-articles/Global Education Outlook/Argument_Xie_Li_Huang_2021_GEO.md",
         "wiki/concepts/comparative-education/Technologies of Surveillance.md",
         "wiki/concepts/political-economy-geopolitics/Governing by Numbers.md",
@@ -188721,6 +189056,21 @@
       ],
       "title": ""
     },
+    "Ozga et al., 2006": {
+      "aliases": [
+        "Ozga et al., 2006",
+        "Ozga et al. (2006)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Ozga et al., 2006"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "Education Research and Policy: Steering the Knowledge-Based Economy, World Yearbook of Education 2006"
+    },
     "Ozga, 2009": {
       "aliases": [
         "Ozga, 2009",
@@ -189590,6 +189940,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "The impact of the elementary school year-round education (YRE) pilot program on student achievement and behavior in the Harlandale Independent School District"
+    },
+    "Palomba & Cappa, 2018": {
+      "aliases": [
+        "Palomba & Cappa, 2018",
+        "Palomba & Cappa (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Palomba & Cappa, 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "Comparative Studies in Education in Southern Europe"
     },
     "Palys, 1978": {
       "aliases": [
@@ -192986,6 +193351,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/arguments/journal-articles/Eurasia Journal of Mathematics, Science & Technology Education/Argument_Sjøberg_2015_EJMSTE.md"
       ],
       "title": "PISA under examination: Changing knowledge, changing tests, and changing schools"
@@ -193571,21 +193937,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/political-economy-geopolitics/Epistemic Community.md"
-      ],
-      "title": ""
-    },
-    "Peter Ninnes & Greg Burnett, 2003": {
-      "aliases": [
-        "Peter Ninnes & Greg Burnett, 2003",
-        "Peter Ninnes & Greg Burnett (2003)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Peter Ninnes & Greg Burnett, 2003"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
       ],
       "title": ""
     },
@@ -194830,6 +195181,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Effect of vigorous physical activity on executive control in middle-school students"
+    },
+    "Phillips, 2020": {
+      "aliases": [
+        "Phillips, 2020",
+        "Phillips (2020)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Phillips, 2020"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "British Scholars of Comparative Education: Examining the Work and Influence of Notable 19th and 20th Century Comparativists"
     },
     "Phillips, 2021": {
       "aliases": [
@@ -205016,6 +205382,21 @@
       ],
       "title": ""
     },
+    "Robert Cowen & Terri Kim, 2023": {
+      "aliases": [
+        "Robert Cowen & Terri Kim, 2023",
+        "Robert Cowen & Terri Kim (2023)"
+      ],
+      "doi": "https://doi.org/10.1080/03050068.2023.2234690",
+      "identity_keys": [
+        "Robert Cowen & Terri Kim, 2023"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "Comparative Education and Intercultural Education: Relations and Revisions"
+    },
     "Robert Cowen, 1994": {
       "aliases": [
         "Robert Cowen, 1994",
@@ -211893,7 +212274,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Beech_2025_CE.md"
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Beech_2025_CE.md",
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
       ],
       "title": "Comparative and International Education (re) Assembled: Examining a Scholarly Field Through an Assemblage Theory Lens"
     },
@@ -217909,6 +218291,21 @@
       ],
       "title": ""
     },
+    "Seddon & Levin, 2013": {
+      "aliases": [
+        "Seddon & Levin, 2013",
+        "Seddon & Levin (2013)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Seddon & Levin, 2013"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "Educators, Professionalism and Politics, World Yearbook of Education 2013"
+    },
     "Seddon et al., 2018": {
       "aliases": [
         "Seddon et al., 2018",
@@ -217935,8 +218332,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Beech_2025_CE.md",
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Beech_2025_CE.md"
       ],
       "title": "Comparative Education Concepts, Methods and Practices in the Emerging Anthropocene Educational Space: From ‘Measuring the Other’ to ‘Supporting the Other’?"
     },
@@ -223041,6 +223437,21 @@
       "seen_in": [],
       "title": "A meta-analytic examination of the instructional effectiveness of computer-based simulation games."
     },
+    "Sivasubramaniam & Hayhoe, 2018": {
+      "aliases": [
+        "Sivasubramaniam & Hayhoe, 2018",
+        "Sivasubramaniam & Hayhoe (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Sivasubramaniam & Hayhoe, 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "Religion and Education from a Comparative and International Perspective: Issues, Tensions and Possibilities"
+    },
     "Sjoo & Hellstrom, 2019": {
       "aliases": [
         "Sjoo & Hellstrom, 2019",
@@ -225303,6 +225714,21 @@
         "wiki/concepts/comparative-education/Context in Comparative Education.md"
       ],
       "title": ""
+    },
+    "Sobe & Kowalczyk, 2018": {
+      "aliases": [
+        "Sobe & Kowalczyk, 2018",
+        "Sobe & Kowalczyk (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Sobe & Kowalczyk, 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "Context, Entanglement and Assemblage As Matters Of Concern in Comparative Education Research"
     },
     "Sobe, 2009": {
       "aliases": [
@@ -229319,21 +229745,6 @@
       "seen_in": [
         "wiki/arguments/books/Cowen(Ed.)_2009_Springer/Argument_Olmos_Torres_2009_StateTheories.md",
         "wiki/concepts/comparative-education/Structural Adjustment Programs.md"
-      ],
-      "title": ""
-    },
-    "Stephen Carney et al., 2012": {
-      "aliases": [
-        "Stephen Carney et al., 2012",
-        "Stephen Carney et al. (2012)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Stephen Carney et al., 2012"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
       ],
       "title": ""
     },
@@ -233986,15 +234397,16 @@
         "Takayama et al., 2017",
         "Takayama et al. (2017)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1086/690455",
       "identity_keys": [
         "Takayama et al., 2017"
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/facts/global/PISA for Development.md"
       ],
-      "title": ""
+      "title": "Toward a Postcolonial Comparative and International Education"
     },
     "Takayama, 2007": {
       "aliases": [
@@ -234048,16 +234460,17 @@
         "Takayama, 2018",
         "Takayama (2018)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1086/699924",
       "identity_keys": [
         "Takayama, 2018"
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/concepts/political-economy-geopolitics/Banal Imperialism.md",
         "wiki/concepts/political-economy-geopolitics/Re-Westernisation.md"
       ],
-      "title": ""
+      "title": "Beyond Comforting Histories: The Colonial/Imperial Entanglements of the International Institute, Paul Monroe, and Isaac L. Kandel at Teachers College, Columbia University"
     },
     "Takehara, 2021": {
       "aliases": [
@@ -234904,21 +235317,6 @@
       "isbn": "",
       "seen_in": [],
       "title": "The Impact Of Technology-Mediated Applications on Mathematics Achievement: A Meta-Analytical Review,"
-    },
-    "Tavis Jules & Matthew Thomas, 2021": {
-      "aliases": [
-        "Tavis Jules & Matthew Thomas, 2021",
-        "Tavis Jules & Matthew Thomas (2021)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Tavis Jules & Matthew Thomas, 2021"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
-      ],
-      "title": ""
     },
     "Tavory, 2020": {
       "aliases": [
@@ -235955,27 +236353,12 @@
       ],
       "title": ""
     },
-    "Terri Seddon & Sandford Levin, 2013": {
-      "aliases": [
-        "Terri Seddon & Sandford Levin, 2013",
-        "Terri Seddon & Sandford Levin (2013)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Terri Seddon & Sandford Levin, 2013"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
-      ],
-      "title": ""
-    },
     "Terri Seddon, 2023": {
       "aliases": [
         "Terri Seddon, 2023",
         "Terri Seddon (2023)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1080/03050068.2023.2215643",
       "identity_keys": [
         "Terri Seddon, 2023"
       ],
@@ -235983,7 +236366,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
       ],
-      "title": ""
+      "title": "Comparative Education Concepts, Methods and Practices in the Emerging Anthropocene Educational Space: From 'Measuring the Other' to 'Supporting the Other'?"
     },
     "Terrin & Triventi, 2023": {
       "aliases": [
@@ -240711,6 +241094,21 @@
       "seen_in": [],
       "title": "The effects of half-day kindergarten versus full-day kindergarten on third grade TAAS scores"
     },
+    "Tröhler et al., 2022": {
+      "aliases": [
+        "Tröhler et al., 2022",
+        "Tröhler et al. (2022)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Tröhler et al., 2022"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "World Yearbook of Education 2022: Education, Schooling and the Global Universalization of Nationalism"
+    },
     "Tröhler, 2013": {
       "aliases": [
         "Tröhler, 2013",
@@ -240722,14 +241120,15 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/facts/us/Economics of Education Movement.md"
       ],
-      "title": ""
+      "title": "The OECD and Cold War Culture: Thinking Historically about PISA"
     },
-    "Tröhler, 2023": {
+    "Tröhler, 2023a": {
       "aliases": [
-        "Tröhler, 2023",
-        "Tröhler (2023)"
+        "Tröhler, 2023a",
+        "Tröhler (2023a)"
       ],
       "doi": "",
       "identity_keys": [
@@ -240741,6 +241140,21 @@
         "wiki/concepts/comparative-education/Cross-National Attraction.md"
       ],
       "title": ""
+    },
+    "Tröhler, 2023b": {
+      "aliases": [
+        "Tröhler, 2023b",
+        "Tröhler (2023b)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Tröhler, 2023a"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "Education, Curriculum and Nation-Building: Contributions of Comparative Education to the Understanding of Nations and Nationalism"
     },
     "Tsai & Liu, 2005": {
       "aliases": [
@@ -243205,6 +243619,21 @@
       "seen_in": [],
       "title": "The Effects of Explicit Instruction on Critical Reading and Argumentative Writing: The TASK of Reading and Writing"
     },
+    "Unterhalter, 2009": {
+      "aliases": [
+        "Unterhalter, 2009",
+        "Unterhalter (2009)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Unterhalter, 2009"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "Postcolonialism"
+    },
     "Unwin, 2000": {
       "aliases": [
         "Unwin, 2000",
@@ -245653,17 +246082,18 @@
         "Vickers & Morris, 2022",
         "Vickers & Morris (2022)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1080/03050068.2022.2046878",
       "identity_keys": [
         "Vickers & Morris, 2022"
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Yan_2025_JCS.md",
         "wiki/persons/uk/Paul Morris.md",
         "wiki/theories/comparative-education/Nation Building through Education.md"
       ],
-      "title": ""
+      "title": "Accelerating Hong Kong’s Reeducation: 'Mainlandisation', Securitisation and the 2020 National Security Law"
     },
     "Vickers et al., 1998": {
       "aliases": [
@@ -245679,6 +246109,21 @@
         "wiki/arguments/journal-articles/Studies in Higher Education/Argument_Erdem_2026_SHE.md"
       ],
       "title": ""
+    },
+    "Vickers, 2020": {
+      "aliases": [
+        "Vickers, 2020",
+        "Vickers (2020)"
+      ],
+      "doi": "https://doi.org/10.1080/03050068.2019.1665268",
+      "identity_keys": [
+        "Vickers, 2020"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "Critiquing Coloniality, 'Epistemic Violence' and Western Hegemony in Comparative Education – The Dangers of Ahistoricism and Positionality"
     },
     "Victor Nee, 1989": {
       "aliases": [
@@ -252776,7 +253221,7 @@
         "Will Brehm, 2023",
         "Will Brehm (2023)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1080/03050068.2023.2193807",
       "identity_keys": [
         "Will Brehm, 2023"
       ],
@@ -252784,7 +253229,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
       ],
-      "title": ""
+      "title": "Comparative Education as a Political Project"
     },
     "Willett et al., 1983": {
       "aliases": [
@@ -254617,6 +255062,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Comparing longitudinal academic achievement of full-day and half-day kindergarten students"
+    },
+    "Wolhuter et al., 2022": {
+      "aliases": [
+        "Wolhuter et al., 2022",
+        "Wolhuter et al. (2022)"
+      ],
+      "doi": "https://doi.org/10.1080/03057925.2022.2093160",
+      "identity_keys": [
+        "Wolhuter et al., 2022"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+      ],
+      "title": "Narratives as a Way of Conceptualising the Field of Comparative Education"
     },
     "Wolraich et al., 1995": {
       "aliases": [
