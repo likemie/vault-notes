@@ -10,7 +10,7 @@ subtype: program
 region: global
 fact_region: "global"
 fact_kind: "program"
-fact_related_count: 212
+fact_related_count: 213
 fact_related_level: 21
 fact_related_stars: "💎💎💎💎💎💎💎"
 fact_related_color: "#fecdd3"
@@ -124,6 +124,7 @@ related_concepts:
   - "[[Unit of Analysis]]"
   - "[[Curriculum Ideologies]]"
   - "[[Variable]]"
+  - "[[Topological Spatialisation]]"
 related_methods:
   - "[[Questionnaire]]"
   - "[[Random Sampling]]"
@@ -492,4 +493,4 @@ updated: 2026-12-09
 > - [[Argument_Forestier_2017_Compare|Forestier and Adamson (2017)]] — 以课程为[[Unit of Analysis|分析单位]]，从[[Curriculum Ideologies|课程意识形态]]、探究工具涵盖范围与质量指标三轴对照 PISA 与 1817 年朱利安计划，揭示 PISA 在抽样、翻译、经济效率窄化与校外情境上的局限（pp. 359–371）。
 > - [[Argument_Sjøberg_2015_EJMSTE|Sjøberg (2015)]] — 结合挪威与德国政策档案、北欧三国试题译本逐词比对及雇主能力调查，系统批判 PISA 作为经济治理工程的去情境化矛盾、经济预测脱节、科学教育四重负相关悖论及与培生集团的商业绑定（pp. 111–127）。
 > - [[Argument_Zhang_2022_EPR|L. Zhang et al. (2022)]] — 综合基于 PISA 2015（含 54 国与多国样本）及 TIMSS 的多[[Variable|变量]]相关研究，指出学生主导探究活动频次与科学成绩呈一致负相关，并质疑以“支持不足”为由继续强化探究教学的推论（pp. 1161–1163）。
-> - [[Argument_Beech_2025_CE|Beech et al. (2025)]] — 综合 PISA 的同步比较时空（timespace）、学校版 PISA 绕过国家的拓扑治理与增长思维扩散（pp. 189, 194, 196）。
+> - [[Argument_Beech_2025_CE|Beech et al. (2025)]] — 综合 PISA 的同步比较时空（timespace）、学校版 PISA 绕过国家的[[Topological Spatialisation|拓扑治理]]与增长思维扩散（pp. 189, 194, 196）。

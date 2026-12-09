@@ -10,9 +10,9 @@ subtype: organization
 region: global
 fact_region: "global"
 fact_kind: "organization"
-fact_related_count: 209
-fact_related_level: 20
-fact_related_stars: "💎💎💎💎💎💎⭐⭐"
+fact_related_count: 210
+fact_related_level: 21
+fact_related_stars: "💎💎💎💎💎💎💎"
 fact_related_color: "#fecdd3"
 org_type: intergovernmental
 headquarters: 巴黎（法国）
@@ -125,6 +125,7 @@ related_concepts:
   - "[[Social Economy]]"
   - "[[Output-Oriented Governance]]"
   - "[[Promissory Legitimacy]]"
+  - "[[Topological Spatialisation]]"
 related_theories:
   - "[[Governing at a Distance]]"
   - "[[Human Capital Theory]]"
@@ -555,4 +556,4 @@ updated: 2026-12-09
 > - [[Argument_Deng_2016_CE|Deng and Gopinathan (2016)]] — 解构 OECD 高绩效系统叙事对官方探究修辞的轻信，阐明混合教学法与高利害分流制度对学业表现的实质支撑及教育政治使命遮蔽。
 > - [[Argument_Munch_2014_TCR|Münch (2014)]] — 结合新制度主义社会学制度同构与布迪厄符号权力视角，系统解构经合组织跨国认知精英如何依托 PISA 测评垄断教育合法性定义，并揭示其标准化测试与德国本土深度分科及人文教养传统的认识论冲突与制度混杂病理。
 > - [[Argument_Sjøberg_2015_EJMSTE|Sjøberg (2015)]] — 从新公共管理视角剖析经合组织借 PISA 与《教育概览》输出削减投入、扩班并校与绩效工资处方的政治经济逻辑，并警示其携手培生集团向单校、发展中国家与成人领域扩张的“全球教育部”化风险（pp. 114–115, 122–125）。
-> - [[Argument_Beech_2025_CE|Beech et al. (2025)]] — 援引 Robertson and Beech (2023) 揭示 OECD 借情景建模构造虚构预期以获取[[Promissory Legitimacy|承诺合法性]]，并梳理学校版 PISA 绕过国家的拓扑治理（pp. 194–195）。
+> - [[Argument_Beech_2025_CE|Beech et al. (2025)]] — 援引 Robertson and Beech (2023) 揭示 OECD 借情景建模构造虚构预期以获取[[Promissory Legitimacy|承诺合法性]]，并梳理学校版 PISA 绕过国家的[[Topological Spatialisation|拓扑治理]]（pp. 194–195）。

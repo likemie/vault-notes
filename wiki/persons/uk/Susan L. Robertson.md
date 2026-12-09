@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 26
+person_related_count: 28
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -24,37 +24,39 @@ tags:
   - region/uk
 related_concepts:
   - "[[Educational Privatisation]]"
+  - "[[Anticipatory Governance]]"
+  - "[[Promissory Legitimacy]]"
   - "[[Neoliberalism]]"
   - "[[New Public Management]]"
   - "[[Transnational Education]]"
   - "[[European Education Space]]"
-  - "[[Global Education Industry]]"
   - "[[State Educational Sovereignty]]"
+  - "[[Global Education Industry]]"
+  - "[[Platformisation of Education]]"
   - "[[Rescaling]]"
   - "[[Deprofessionalisation]]"
   - "[[Knowledge-Based Economy]]"
+  - "[[Global Policy Space]]"
   - "[[Discipline-Based Theory]]"
-  - "[[Promissory Legitimacy]]"
-  - "[[Anticipatory Governance]]"
 related_theories:
   - "[[Pluri-Scalar Governance]]"
-  - "[[Globally Structured Agenda for Education]]"
   - "[[Spatial-Temporalities]]"
+  - "[[Globally Structured Agenda for Education]]"
 related_methods:
   - "[[Analytic Framework]]"
 related_instruments: []
 related_persons:
+  - "[[Jason Beech]]"
   - "[[Roger Dale]]"
   - "[[Robert Arnove]]"
-  - "[[Jason Beech]]"
 related_facts:
   - "[[World Trade Organization]]"
   - "[[GATS and Trade in Education Services]]"
-  - "[[CORE Education]]"
   - "[[OECD]]"
+  - "[[CORE Education]]"
 related_arguments:
-  - "[[Argument_Arnove_2009_WorldSystems]]"
   - "[[Argument_Beech_2025_CE]]"
+  - "[[Argument_Arnove_2009_WorldSystems]]"
 confidence: high
 status: draft
 created: 2026-09-29
@@ -79,7 +81,7 @@ updated: 2026-12-09
 > - **1980s–1990s** 早年在澳大利亚与新西兰任教，考察澳新两国推进的[[New Public Management|新公共管理]]与教育市场化试验，确立批判教育政治经济学关怀。
 > - **2000s** 任职于英国布里斯托尔大学教育研究生院，创立全球化与教育治理研究中心，2003 年创办期刊 GSE 并担任主编。
 > - **2002** 联合发表关于 [[GATS and Trade in Education Services|GATS]] 与教育[[Pluri-Scalar Governance|多标度治理]]的系列研究，引发国际比较教育学界对[[World Trade Organization|世贸组织]]与[[Transnational Education|跨境教育]]投资的讨论。
-> - **2016–至今** 调任剑桥大学教育系讲席教授，历任系主任，推进[[European Education Space|欧洲教育空间]]、[[Global Education Industry|全球教育工业]]以及国际组织[[Anticipatory Governance|预期治理]]与[[Promissory Legitimacy|承诺合法性]]研究。[[Argument_Beech_2025_CE|(Beech et al., 2025, p. 195)]]
+> - **2016–至今** 调任剑桥大学教育系讲席教授，历任系主任，推进[[European Education Space|欧洲教育空间]]、全球教育工业以及国际组织[[Anticipatory Governance|预期治理]]与[[Promissory Legitimacy|承诺合法性]]研究。[[Argument_Beech_2025_CE|(Beech et al., 2025, p. 195)]]
 
 ---
 
@@ -91,8 +93,8 @@ updated: 2026-12-09
 >   - **阶段转向** 突破传统教育政策以民族国家为封闭容器的局限，揭示全球贸易机制如何重塑公共教育防线。
 > - **2010s–至今 — 全球教育工业、平台帝国与未来预期政治**
 >   深入数字时代跨国科技巨头、私立财团与咨询机构对公共教育的商业渗透，并进而考察[[OECD]]如何通过构造未来预期实现[[Anticipatory Governance|预期治理]]。
->   - **代表著作** *Privatisation and Marketisation in Education* (2012); *The Global Education Industry* (2016); *‘Promises Promises’: International Organisations, Anticipatory Governance and the Politics of the Future* (with [[Jason Beech]], 2023)。[[Argument_Beech_2025_CE|(Beech et al., 2025, p. 195)]]
->   - **关键概念／理论** [[Global Education Industry|全球教育工业]]、教育平台化、[[Anticipatory Governance|预期治理]]、[[Promissory Legitimacy|承诺合法性]]、[[Spatial-Temporalities|时空性]]。
+>   - **代表著作** *Privatisation and Marketisation in Education* (2012); *The [[Global Education Industry]]* (2016); *‘Promises Promises’: International Organisations, Anticipatory Governance and the Politics of the Future* (with [[Jason Beech]], 2023)。[[Argument_Beech_2025_CE|(Beech et al., 2025, p. 195)]]
+>   - **关键概念／理论** 全球教育工业、[[Platformisation of Education|教育平台化]]、[[Anticipatory Governance|预期治理]]、[[Promissory Legitimacy|承诺合法性]]、[[Spatial-Temporalities|时空性]]。
 >   - **阶段转向** 从多边贸易条约分析延伸至跨国资本、数字平台以及通过控制未来想象来维系全球治理权威的时空政治批判。
 
 ---
@@ -106,7 +108,7 @@ updated: 2026-12-09
 > > *For many countries the WTO is not simply "an instrument of global capital," but something that a number of nation-states are eager to join "as they seek to advance their own national interests in the global knowledge economy"... To what extent is state control over the nationally important and culturally sensitive domain of education compromised by joining the organization?*
 
 > [!person-thesis] 主张二｜国际组织通过情景推演与概率建模构造“虚构预期”，以此获取全球承诺合法性
-> 罗伯逊与[[Jason Beech|比奇]]揭示，当代国际组织的治理权力不仅依靠现实统计排名，还借助时间维度的未来想象来塑造全球政策空间。[[OECD]]运用情景推演、预测与概率建模等想象工具在当下构造特定未来图景，借由“虚构预期”（fictional expectations，Beckert, 2013）将自身定位为能够预见并解决未来教育挑战的权威，呼吁各国适应单一未来挑战叙事，以此获取全球[[Promissory Legitimacy|承诺合法性]]并巩固全球教育政策空间。[[Argument_Beech_2025_CE|(Beech et al., 2025, p. 195)]]
+> 罗伯逊与比奇揭示，当代国际组织的治理权力不仅依靠现实统计排名，还借助时间维度的未来想象来塑造[[Global Policy Space|全球政策空间]]。[[OECD]]运用情景推演、预测与概率建模等想象工具在当下构造特定未来图景，借由“虚构预期”（fictional expectations，Beckert, 2013）将自身定位为能够预见并解决未来教育挑战的权威，呼吁各国适应单一未来挑战叙事，以此获取全球[[Promissory Legitimacy|承诺合法性]]并巩固全球教育政策空间。[[Argument_Beech_2025_CE|(Beech et al., 2025, p. 195)]]
 
 ---
 
