@@ -10951,6 +10951,17 @@
     ]
   },
   {
+    "title": "Learning Management Systems",
+    "type": "concept",
+    "path": "wiki/concepts/educational-technology/Learning Management Systems.md",
+    "aliases": [
+      "学习管理系统",
+      "LMS",
+      "LMSs",
+      "Learning Management System"
+    ]
+  },
+  {
     "title": "Man-Computer Symbiosis",
     "type": "concept",
     "path": "wiki/concepts/educational-technology/Man-Computer Symbiosis.md",
@@ -34202,6 +34213,24 @@
       "里奥·艾格",
       "L. Egghe",
       "Egghe, L."
+    ]
+  },
+  {
+    "title": "Maarten Simons",
+    "type": "person",
+    "path": "wiki/persons/belgium/Maarten Simons.md",
+    "aliases": [
+      "马尔滕·西蒙斯",
+      "Simons, M."
+    ]
+  },
+  {
+    "title": "Mathias Decuypere",
+    "type": "person",
+    "path": "wiki/persons/belgium/Mathias Decuypere.md",
+    "aliases": [
+      "马蒂亚斯·德库佩尔",
+      "Decuypere, M."
     ]
   },
   {
@@ -58784,6 +58813,11 @@
     "title": "Argument_Morgan_Shahjahan_2014_CE",
     "type": "argument",
     "path": "wiki/arguments/journal-articles/Comparative Education/Argument_Morgan_Shahjahan_2014_CE.md"
+  },
+  {
+    "title": "Argument_Seddon_2023_CE",
+    "type": "argument",
+    "path": "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
   },
   {
     "title": "Argument_Steiner-Khamsi_2024_CE",

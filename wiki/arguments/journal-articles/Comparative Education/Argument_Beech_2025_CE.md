@@ -253,7 +253,7 @@ issuing_organization: ""
 
 > [!case] [[Transnational Education|跨国教育]]时空生成的两类实证案例
 > - **案例一：[[PISA]] 的跨国同步时空（Timespace）** Lingard and Thompson (2017, p. 10) 提出时空概念剖析国际学生评估项目（Programme for International Student Assessment，PISA）等国际大规模评估：世界各地学生在相同日期参加测验，测试结果同步发布，数据分析更趋向在不久的将来实时展开，从而在空间分散的教育系统间压缩出高度同步的全球比较时空。
-> - **案例二：[[European Education|欧洲教育]]数字化战略的前瞻时间与无边界学习空间** 马蒂亚斯·德库佩尔（Mathias Decuypere）与马尔滕·西蒙斯（Maarten Simons）对欧洲《开放教育》（*Opening Up Education*）与《数字教育行动计划》（*Digital Education Action Plan*）的研究表明，政策[[Discourse|话语]]不再把时间看作学生学习累积增长的单一进步线，转而将充满风险与不确定性的未来纳入当下，依靠前瞻研判立足当下可能主动设计未来（Decuypere & Simons, 2016, p. 7）。与此呼应，数字平台汇聚各学段师生与数字内容，推动学者、学习者与知识跨区域流动，建构出不同于传统封闭物理教室的[[European Education Space|欧洲教育空间]]。
+> - **案例二：[[European Education|欧洲教育]]数字化战略的前瞻时间与无边界学习空间** [[Mathias Decuypere|马蒂亚斯·德库佩尔]]（Mathias Decuypere）与[[Maarten Simons|马尔滕·西蒙斯]]（Maarten Simons）对欧洲《开放教育》（*Opening Up Education*）与《数字教育行动计划》（*Digital Education Action Plan*）的研究表明，政策[[Discourse|话语]]不再把时间看作学生学习累积增长的单一进步线，转而将充满风险与不确定性的未来纳入当下，依靠前瞻研判立足当下可能主动设计未来（Decuypere & Simons, 2016, p. 7）。与此呼应，数字平台汇聚各学段师生与数字内容，推动学者、学习者与知识跨区域流动，建构出不同于传统封闭物理教室的[[European Education Space|欧洲教育空间]]。
 
 > [!sub-claim] 3. 时间在日常记忆与习惯中被切身感知，远超钟表刻度
 
@@ -316,7 +316,7 @@ issuing_organization: ""
 
 > [!chain-link] PDD 从日常数据采集通向新型教育治理空间的四重传导链
 > - **前提：学习管理系统汇总微观行为数据**
->   学习管理系统（Learning Management Systems，LMSs）大规模收集、计算并比较学生的人口统计信息、成绩与行为记录，使教师与学生在地方、国家与全球层面持续接受测量。
+>   [[Learning Management Systems|学习管理系统]]（Learning Management Systems，LMSs）大规模收集、计算并比较学生的人口统计信息、成绩与行为记录，使教师与学生在地方、国家与全球层面持续接受测量。
 > - **中间机制：学习分析平台推动实时分析与跨空间流通**
 >   依托 LMSs 数据发展起来的学习分析平台（Learning Analytic Platforms，LAPs）收集、分析并报告学习者及其学习情境数据，使数据几乎即时地在空间中生成与流转（Siemens & Gašević, 2012）。
 > - **中间推论：人员、机构与教学过程全量数据化**

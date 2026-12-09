@@ -30568,6 +30568,8 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Beech_2025_CE.md",
         "wiki/concepts/comparative-education/European Education Space.md",
+        "wiki/persons/belgium/Maarten Simons.md",
+        "wiki/persons/belgium/Mathias Decuypere.md",
         "wiki/theories/comparative-education/Spatial-Temporalities.md"
       ],
       "title": "Relational Thinking in Education: Topology, Sociomaterial Studies, and Figures"
@@ -30578,7 +30580,8 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Beech_2025_CE.md",
         "wiki/concepts/educational-technology/Massive Open Online Courses.md",
-        "wiki/concepts/educational-technology/Platformisation of Education.md"
+        "wiki/concepts/educational-technology/Platformisation of Education.md",
+        "wiki/persons/belgium/Mathias Decuypere.md"
       ],
       "title": "Introduction: Space- and Time-Making in Education: Towards a Topological Lens"
     },
@@ -64628,14 +64631,6 @@
       ],
       "title": ""
     },
-    "Kazamias & Schwartz, 1970": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/persons/us/Andreas Kazamias.md"
-      ],
-      "title": ""
-    },
     "Kazamias & Schwartz, 1977": {
       "doi": "10.1086/445946",
       "isbn": "",
@@ -64644,7 +64639,6 @@
         "wiki/arguments/books/Cowen(Ed.)_2009_Springer/Argument_Mattheou_2009_ScientificParadigm.md",
         "wiki/arguments/journal-articles/European Education/Argument_Silova_2009_EE.md",
         "wiki/concepts/educational-philosophy/Empiricism.md",
-        "wiki/persons/us/Andreas Kazamias.md",
         "wiki/persons/us/Isaac Kandel.md"
       ],
       "title": "Intellectual and ideological perspectives in comparative education: An interpretation"
@@ -64673,7 +64667,6 @@
         "wiki/arguments/books/Cowen(Ed.)_2009_Springer/Argument_Kazamias_2009_ForgottenThemes.md",
         "wiki/arguments/books/Cowen(Ed.)_2009_Springer/Argument_Kazamias_2009_HistoricalReflections.md",
         "wiki/concepts/research-methodology/Working Hypothesis.md",
-        "wiki/persons/us/Andreas Kazamias.md",
         "wiki/persons/us/Crane Brinton.md"
       ],
       "title": ""
@@ -75298,6 +75291,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Beech_2025_CE.md",
         "wiki/concepts/educational-technology/Datafication of Education.md",
+        "wiki/concepts/educational-technology/Learning Management Systems.md",
         "wiki/theories/comparative-education/Spatial-Temporalities.md"
       ],
       "title": "Relations and Locations: New Topological Spatio-Temporalities in Education"

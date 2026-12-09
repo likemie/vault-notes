@@ -66,6 +66,7 @@ updated: 2026-12-09
 > - **2016–2017 — 教育数字化前瞻时间与时空概念** 马蒂亚斯·德库佩尔（Mathias Decuypere）与马尔滕·西蒙斯（Maarten Simons）剖析欧洲数字化战略如何将充满风险的未来纳入当下设计（Decuypere & Simons, 2016）；Lingard and Thompson (2017) 提出时空概念刻画跨国评估的同步测试与实时分析（转引自 [[Argument_Beech_2025_CE|Beech et al., 2025, p. 187]]）。
 > - **2019–2020 — 非线性循环时间与预期治理扩展** Silova (2019)、[[Jeremy Rappleye|杰里米·拉普利（Jeremy Rappleye）]]与小松光（Hikaru Komatsu）（Rappleye & Komatsu, 2020）以及 Wright et al. (2020) 将循环与螺旋时间观引入比较教育与气候讨论；P. Taylor Webb、[[Sam Sellar|山姆·塞拉（Sam Sellar）]]与卡勒沃·古尔森（Kalervo N. Gulson）揭示 LAPs 如何借由编年计算建构[[Anticipatory Governance|预期治理]]（Webb et al., 2020；转引自 [[Argument_Beech_2025_CE|Beech et al., 2025, pp. 187, 193]]）。
 > - **2022–2025 — 比较教育空间-时间性系统整合** Lingard (2022) 阐明时空互构的多尺度效应；苏珊·罗伯逊（Susan L. Robertson）与[[Jason Beech|杰森·比奇（Jason Beech）]]分析国际组织以虚构预期获取[[Promissory Legitimacy|承诺合法性]]（Robertson & Beech, 2023）；[[Argument_Beech_2025_CE|Beech et al. (2025)]] 将空间-时间性确立为扩展比较教育空间理论的三大支柱之一。[[Argument_Beech_2025_CE|(Beech et al., 2025, pp. 186–188, 193–194)]]
+> - **2023 年 — 教育空间的三重时空与人类世时间性** [[Argument_Seddon_2023_CE|Seddon (2023)]] 整合社会化、学校教育与教育三重时空以及[[Memory Work|记忆工作法]]中的“微小当下”，将地球深时（deep-time）与代际生命延续确立为应对人类世危机的核心时间维度（pp. 441–443, 452）。
 
 ---
 
@@ -128,3 +129,4 @@ updated: 2026-12-09
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Beech_2025_CE|Beech et al. (2025)]] — 系统综述循环时间、原住民螺旋时间、跨国测评时空与实时预期治理，将空间-时间性确立为比较教育空间理论核心进路。
+> - [[Argument_Seddon_2023_CE|Seddon (2023)]] — 运用三重学习时空、预期视野与“微小当下”重读欧洲化政策史，论证人类世教育应从空间配置转向维系代际生命的时间性（pp. 441–443, 452）。
