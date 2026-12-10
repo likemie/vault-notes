@@ -1,5 +1,5 @@
 ---
-citation: ""
+citation: "Hardy, I., Phillips, L., Reyes, V., & Hamid, M. O. (2023). Reimagining and demystifying data: A storytelling approach. Comparative Education. https://doi.org/10.1080/03050068.2023.2189677"
 extracted_to: []
 processed_date: 2026-12-10
 ---

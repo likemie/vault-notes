@@ -883,6 +883,17 @@
     ]
   },
   {
+    "title": "Datascape",
+    "type": "concept",
+    "path": "wiki/concepts/comparative-education/Datascape.md",
+    "aliases": [
+      "数据景观",
+      "教育数据景观",
+      "datascapes",
+      "Global Datascape"
+    ]
+  },
+  {
     "title": "Decentering the Nation-State",
     "type": "concept",
     "path": "wiki/concepts/comparative-education/Decentering the Nation-State.md",
@@ -24845,6 +24856,18 @@
     ]
   },
   {
+    "title": "Appadurai's Global Cultural Flows",
+    "type": "theory",
+    "path": "wiki/theories/comparative-education/Appadurai's Global Cultural Flows.md",
+    "aliases": [
+      "阿帕杜莱全球文化流动理论",
+      "全球文化流动",
+      "全球文化景观",
+      "五大景观",
+      "Global Cultural Economy"
+    ]
+  },
+  {
     "title": "Beech's Model of Discourse Circulation",
     "type": "theory",
     "path": "wiki/theories/comparative-education/Beech's Model of Discourse Circulation.md",
@@ -29006,6 +29029,7 @@
     "path": "wiki/methods/qualitative/Autoethnography.md",
     "aliases": [
       "自我民族志",
+      "自传式民族志",
       "auto-ethnography"
     ]
   },
@@ -58903,6 +58927,11 @@
     "title": "Argument_Grey_2018_CE",
     "type": "argument",
     "path": "wiki/arguments/journal-articles/Comparative Education/Argument_Grey_2018_CE.md"
+  },
+  {
+    "title": "Argument_Hardy_2023_CE",
+    "type": "argument",
+    "path": "wiki/arguments/journal-articles/Comparative Education/Argument_Hardy_2023_CE.md"
   },
   {
     "title": "Argument_King_2007_CE",
