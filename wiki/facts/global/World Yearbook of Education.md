@@ -10,7 +10,7 @@ subtype: program
 region: "global"
 fact_region: "global"
 fact_kind: "program"
-fact_related_count: 15
+fact_related_count: 16
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -37,6 +37,7 @@ related_persons:
   - "[[Joseph Lauwerys]]"
   - "[[Nicholas Hans]]"
   - "[[Jenny Ozga]]"
+  - "[[Terri Seddon]]"
 related_facts:
   - "[[Comparative Education Society in Europe]]"
   - "[[Comparative and International Education Society]]"
@@ -46,7 +47,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-12-09
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
 ---
@@ -56,7 +57,7 @@ updated: 2026-12-09
 
 > [!program-context] 项目背景
 > - **立项时间 / 周期** 1947 年起以《教育年鉴》（Yearbook of Education）名义出版，1965 年更名为《世界教育年鉴》（WYB）；1974 年曾一度停刊，1979 年在伦敦复刊并持续至今。[[Argument_Seddon_2023_CE|(Seddon, 2023, p. 446)]]
-> - **发起方与主编机制** 创刊由伦敦教育学院首任比较教育讲座教授约瑟夫·劳威斯（[[Joseph Lauwerys]]）与[[Nicholas Hans|尼古拉斯·汉斯]]（Nicholas Hans）共同主编；1965–1974 年间曾与美国学界合作；2004 年起由[[Jenny Ozga|珍妮·奥兹加]]（Jenny Ozga）出任丛书主编并邀请特丽·塞登（Terri Seddon）加入（塞登担任丛书主编至 2021 年）。[[Argument_Seddon_2023_CE|(Seddon, 2023, pp. 441, 446, 453)]]
+> - **发起方与主编机制** 创刊由伦敦教育学院首任比较教育讲座教授约瑟夫·劳威斯（[[Joseph Lauwerys]]）与[[Nicholas Hans|尼古拉斯·汉斯]]（Nicholas Hans）共同主编；1965–1974 年间曾与美国学界合作；2004 年起由[[Jenny Ozga|珍妮·奥兹加]]（Jenny Ozga）出任丛书主编并邀请特丽·[[Terri Seddon|塞登]]（Terri Seddon）加入（塞登担任丛书主编至 2021 年）。[[Argument_Seddon_2023_CE|(Seddon, 2023, pp. 441, 446, 453)]]
 > - **覆盖范围与对象** 立足欧洲与英联邦学术网络，面向全球邀请教育社会学与比较教育学者围绕年度主题撰写实证与理论专章。[[Argument_Seddon_2023_CE|(Seddon, 2023, pp. 441, 443, 446)]]
 > - **核心问题导向** 长期关注国家与非国家行动者在教育中的角色、教育与政治文化的接口，以及 21 世纪以来欧洲化与全球化流动政策对地方[[Educational Space|教育空间]]的塑造。[[Argument_Seddon_2023_CE|(Seddon, 2023, pp. 441, 446)]]
 

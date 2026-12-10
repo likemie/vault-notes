@@ -7,7 +7,7 @@ aliases:
 summary: "源自德国批判理论的教育治理分析概念，指超越正式政府机构的文化性软权力过程，通过嵌入的知识实践与社会叙事实施“先诱惑、后束缚”的拥抱式治理。"
 type: concept
 domain: "comparative-education"
-related_count: 12
+related_count: 13
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -29,6 +29,7 @@ related_theories:
 related_methods: []
 related_instruments: []
 related_persons:
+  - "[[Terri Seddon]]"
   - "[[Karl Marx]]"
 related_facts:
   - "[[PISA]]"
@@ -38,13 +39,13 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-12-09
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
 ---
 
 > [!def] Societalisation
-> 社会化建构（Societalisation，对应德语[[Critical Theory|批判理论]]中的 *Vergesellschaftung*）在比较教育研究中指一种超越正式政府行政命令的文化性治理过程（Sünker, 2007），特丽·塞登（Terri Seddon）在与弗里嘉·豪格（Frigga Haug）共事期间引入该概念，用以剖析流动政策的深层权力效应。该概念刻画了社会如何通过嵌入的日常知识实践与各类宏大故事（fabula）实现“拥抱式治理”（governing by embrace），即先以现代化愿景诱惑受众，再以绩效规范将其束缚，从而将特定期待视野常态化并塑造社会成员的心智。[[Argument_Seddon_2023_CE|(Seddon, 2023, p. 445)]]
+> 社会化建构（Societalisation，对应德语[[Critical Theory|批判理论]]中的 *Vergesellschaftung*）在比较教育研究中指一种超越正式政府行政命令的文化性治理过程（Sünker, 2007），特丽·[[Terri Seddon|塞登]]（Terri Seddon）在与弗里嘉·豪格（Frigga Haug）共事期间引入该概念，用以剖析流动政策的深层权力效应。该概念刻画了社会如何通过嵌入的日常知识实践与各类宏大故事（fabula）实现“拥抱式治理”（governing by embrace），即先以现代化愿景诱惑受众，再以绩效规范将其束缚，从而将特定期待视野常态化并塑造社会成员的心智。[[Argument_Seddon_2023_CE|(Seddon, 2023, p. 445)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 指向非强制性的、渗透进文化与日常叙事的[[Governmentality|治理性]]机制，使社会主体在自愿认同中接受特定评价标准与秩序。

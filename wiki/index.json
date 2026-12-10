@@ -1573,6 +1573,16 @@
     ]
   },
   {
+    "title": "Liquid Learning",
+    "type": "concept",
+    "path": "wiki/concepts/comparative-education/Liquid Learning.md",
+    "aliases": [
+      "液态学习",
+      "液态知识建构",
+      "liquid knowledge-building"
+    ]
+  },
+  {
     "title": "Macaulayism",
     "type": "concept",
     "path": "wiki/concepts/comparative-education/Macaulayism.md",
@@ -34188,6 +34198,16 @@
     "aliases": [
       "史蒂文·刘易斯",
       "Lewis, S."
+    ]
+  },
+  {
+    "title": "Terri Seddon",
+    "type": "person",
+    "path": "wiki/persons/australia/Terri Seddon.md",
+    "aliases": [
+      "特里·塞登",
+      "塞登",
+      "Seddon, T."
     ]
   },
   {

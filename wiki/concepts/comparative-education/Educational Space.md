@@ -6,7 +6,7 @@ aliases:
 summary: "比较教育与教育社会学核心分析概念，将教育场域从静态民族国家情境容器重构为治理实践与日常经验交锋的关系性时空地，涵盖社会化、学校教育与教育三重时空及观看者能动性。"
 type: concept
 domain: "comparative-education"
-related_count: 25
+related_count: 26
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -36,6 +36,7 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[António Nóvoa]]"
+  - "[[Terri Seddon]]"
   - "[[Doreen Massey]]"
   - "[[Jenny Ozga]]"
 related_facts:
@@ -50,13 +51,13 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-12-09
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
 ---
 
 > [!def] Educational Space
-> 教育空间（Educational Space）是用于考察教育[[Knowledge Building Theory|知识建构]]之空间与时间维度的关系性概念，最早由[[António Nóvoa|安东尼奥·诺沃亚]]（António Nóvoa）与马丁·劳恩（Martin Lawn）及塔莉·亚里夫-马沙尔（Tali Yariv-Marshal）在研究欧洲化治理效应时提出（Nóvoa & Lawn, 2002; Nóvoa & Yariv-Marshal, 2003），并由特丽·塞登（Terri Seddon）进一步扩展为跨越历史与地理边界的通用[[Analytic Framework|分析框架]]。该概念将教育理解为嵌入特定“时空地”（timeplace）中的文化政治现场，认为知识总是来自特定位置并在“治理实践”与“经验实践”的边界地带中生成，从而超越了将民族国家视为静止外部容器的传统“情境”（context）观。[[Argument_Seddon_2023_CE|(Seddon, 2023, pp. 437, 440–442)]]
+> 教育空间（Educational Space）是用于考察教育[[Knowledge Building Theory|知识建构]]之空间与时间维度的关系性概念，最早由[[António Nóvoa|安东尼奥·诺沃亚]]（António Nóvoa）与马丁·劳恩（Martin Lawn）及塔莉·亚里夫-马沙尔（Tali Yariv-Marshal）在研究欧洲化治理效应时提出（Nóvoa & Lawn, 2002; Nóvoa & Yariv-Marshal, 2003），并由特丽·[[Terri Seddon|塞登]]（Terri Seddon）进一步扩展为跨越历史与地理边界的通用[[Analytic Framework|分析框架]]。该概念将教育理解为嵌入特定“时空地”（timeplace）中的文化政治现场，认为知识总是来自特定位置并在“治理实践”与“经验实践”的边界地带中生成，从而超越了将民族国家视为静止外部容器的传统“情境”（context）观。[[Argument_Seddon_2023_CE|(Seddon, 2023, pp. 437, 440–442)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 指向治理逻辑、社会叙事与学习者切身经验相互纠缠的关系性时空场所，揭示观看、认知与行动选择如何受到社会嵌入性的形塑。

@@ -5,7 +5,7 @@ aliases:
 summary: "比较教育前沿概念，刻画地球系统进入不稳定人类世后正在涌现的行星尺度教育场域，主张比较教育从服务人类例外论的“测量他者”转向基于三重行星认识论的“支持他者”。"
 type: concept
 domain: "comparative-education"
-related_count: 18
+related_count: 19
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -34,7 +34,8 @@ related_theories:
   - "[[Spatial-Temporalities]]"
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Terri Seddon]]"
 related_facts:
   - "[[PISA]]"
 related_arguments:
@@ -42,13 +43,13 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-12-09
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
 ---
 
 > [!def] Anthropocene Educational Space
-> 人类世[[Educational Space|教育空间]]（Anthropocene Educational Space）是特丽·塞登（Terri Seddon）提出的比较教育概念，指地球走出地质稳定的全新世（Holocene）、进入人类活动在行星尺度上引发系统性气候动荡的人类世（Anthropocene）后，正在[[Emergence|涌现]]的跨边界教育[[Knowledge Building Theory|知识建构]]空间。这一空间打破了以民族国家疆界、经济竞争与人类例外论为基石的传统比较视野，要求将气候危机视为无法单纯靠技术修复的“生存困境”（predicament），并通过融合科学、人文与传播的三重行星[[Epistemology|认识论]]，将比较教育计划从“测量他者”（measuring the other）重构为“支持他者”（supporting the other）。[[Argument_Seddon_2023_CE|(Seddon, 2023, pp. 436–437, 440, 451–453)]]
+> 人类世[[Educational Space|教育空间]]（Anthropocene Educational Space）是特丽·[[Terri Seddon|塞登]]（Terri Seddon）提出的比较教育概念，指地球走出地质稳定的全新世（Holocene）、进入人类活动在行星尺度上引发系统性气候动荡的人类世（Anthropocene）后，正在[[Emergence|涌现]]的跨边界教育[[Knowledge Building Theory|知识建构]]空间。这一空间打破了以民族国家疆界、经济竞争与人类例外论为基石的传统比较视野，要求将气候危机视为无法单纯靠技术修复的“生存困境”（predicament），并通过融合科学、人文与传播的三重行星[[Epistemology|认识论]]，将比较教育计划从“测量他者”（measuring the other）重构为“支持他者”（supporting the other）。[[Argument_Seddon_2023_CE|(Seddon, 2023, pp. 436–437, 440, 451–453)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 指向全球气候危机、大流行病与多物种生态危机交织下形成的新型行星教育[[Champ|场域]]，在此场域中线性进步与国家排名逻辑面临失灵。

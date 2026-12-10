@@ -15,24 +15,26 @@ aliases:
 summary: "比较教育学核心认识论概念，批判将背景视为静态地理疆域或既定制度容器的传统小写背景观，主张将背景理解为由跨国话语、知识证据、专家网络与本土合法化需求相互装配而动态生成的大写背景；同时在学科史脉络中确立深厚历史与制度文脉对抵御去情境化实证量化简化的核心解释功能。"
 type: concept
 domain: "comparative-education"
-related_count: 40
-related_level: 4
-related_stars: "💎⭐"
-related_color: "#fdba74"
+related_count: 59
+related_level: 5
+related_stars: "💎⭐⭐"
+related_color: "#fecdd3"
 related_concepts:
   - "[[Ontology]]"
   - "[[Epistemology]]"
   - "[[Emergence]]"
   - "[[Discourse]]"
   - "[[Assemblage]]"
-  - "[[Recontextualization]]"
   - "[[Variable]]"
+  - "[[Scale in Higher Education]]"
+  - "[[Recontextualization]]"
   - "[[Knowledge Production]]"
   - "[[Champ]]"
   - "[[Independent Variable]]"
   - "[[Unit of Analysis]]"
   - "[[Methodological Nationalism]]"
   - "[[Policy Borrowing]]"
+  - "[[Academisation]]"
   - "[[Alienation]]"
   - "[[Document]]"
   - "[[21st Century Skills and Competencies Discourse]]"
@@ -40,9 +42,13 @@ related_concepts:
   - "[[Determinism]]"
   - "[[Politics of Knowledge]]"
   - "[[Transnational Education]]"
+  - "[[Development Education]]"
   - "[[Paradigm]]"
   - "[[Nationalism]]"
+  - "[[Educational Space]]"
   - "[[Operationalization]]"
+  - "[[Epistemic Stances]]"
+  - "[[Ecological Validity]]"
   - "[[Scientization of Politics]]"
   - "[[Policy-Based Evidence-Making]]"
   - "[[Nordic Model of Education]]"
@@ -50,21 +56,34 @@ related_concepts:
 related_theories:
   - "[[Knowledge Building Theory]]"
   - "[[Path Dependence]]"
+  - "[[Situative Perspective]]"
 related_methods:
-  - "[[Systematic Review]]"
   - "[[Vertical Case Study]]"
+  - "[[Case Study]]"
+  - "[[Systematic Review]]"
+  - "[[Thematic Multiple Case-Study Comparison]]"
+  - "[[Ethnography]]"
   - "[[Process Tracing]]"
+  - "[[Quantitative Research]]"
   - "[[Criss-Crossing Comparison]]"
 related_persons:
   - "[[Noah Sobe]]"
   - "[[Patricia Broadfoot]]"
+  - "[[Frances Vavrus]]"
+  - "[[Lesley Bartlett]]"
+  - "[[Ursula Springer]]"
   - "[[George Bereday]]"
+  - "[[Terri Seddon]]"
 related_facts:
   - "[[OECD]]"
+  - "[[European Education]]"
+  - "[[UNESCO]]"
+  - "[[Global Education Monitoring Report]]"
 related_arguments:
   - "[[Argument_Vavrus_2006_CICE]]"
   - "[[Argument_Volmari_2025_CE]]"
   - "[[Argument_Silova_2009_EE]]"
+  - "[[Argument_Seddon_2023_CE]]"
 confidence: high
 status: active
 tags:
@@ -73,17 +92,17 @@ tags:
   - theme/assemblage
   - method/comparative-policy-analysis
 created: 2026-11-09
-updated: 2026-12-07
+updated: 2026-12-10
 ---
 
 ---
 
 > [!def] Context in Comparative Education
-> 比较教育背景观（Context in Comparative Education）指比较教育学界对背景（Context）概念在[[Ontology|本体论]]与[[Epistemology|认识论]]层面的批判性重构。[[Noah Sobe|诺亚·索比]]（[[Noah Sobe|Noah W. Sobe]]）与杰米·科瓦尔奇克（Jamie A. Kowalczyk; Sobe & Kowalczyk, 2012, 2014, 2018）提出区分静态容器式的小写背景（small-c context）与关系[[Emergence|涌现性]]的大写背景（Big-C Context / c/Context）。传统比较研究倾向于将背景假定为预先存在的外部容器，即由民族国家疆界、宪制传统与行政体制构成的固定背景板；关系性背景观则认为，背景是由政策行动者、知识证据类型、跨国流动[[Discourse|话语]]（如[[OECD|经合组织]]的 21 世纪技能框架）以及本土权力网络的动态相互纠缠与装配（[[Assemblage|assemblage]]）持续建构而成的社会现实。在学科演进脉络中，[[Patricia Broadfoot|帕特里夏·布罗德富特]]（Broadfoot, 1999）与弗朗西丝·瓦夫鲁斯和莱斯利·巴特利特（[[Argument_Vavrus_2006_CICE|Vavrus & Bartlett, 2006]]）进一步确立了微观情境对于理解宏观教育过程的认识论强制性，强调微观地方理解是更宏大结构、力量与政策的内在组成部分，有别于外生固定的静态容器或纯粹统计变量。同时，历史学派学者将深厚历史、文化与制度文脉视作不可简化的解释根基，构成了抵御去情境化实证量化简化的核心认识论屏障。[[Argument_Volmari_2025_CE|(Volmari et al., 2025, pp. 531, 541–543)]]; [[Argument_Silova_2009_EE|(Silova, 2009, pp. 22–25)]]; [[Argument_Vavrus_2006_CICE|(Vavrus & Bartlett, 2006, pp. 95–97)]]
+> 比较教育背景观（Context in Comparative Education）指比较教育学界对背景（Context）概念在[[Ontology|本体论]]与[[Epistemology|认识论]]层面的批判性重构。[[Noah Sobe|诺亚·索比]]（[[Noah Sobe|Noah W. Sobe]]）与杰米·科瓦尔奇克（Jamie A. Kowalczyk; Sobe & Kowalczyk, 2012, 2014, 2018）提出区分静态容器式的小写背景（small-c context）与关系[[Emergence|涌现性]]的大写背景（Big-C Context / c/Context）。传统比较研究倾向于将背景假定为预先存在的外部容器，即由民族国家疆界、宪制传统与行政体制构成的固定背景板；关系性背景观则认为，背景是由政策行动者、知识证据类型、跨国流动[[Discourse|话语]]（如[[OECD|经合组织]]的 21 世纪技能框架）以及本土权力网络的动态相互纠缠与装配（[[Assemblage|assemblage]]）持续建构而成的社会现实。在学科演进脉络中，[[Patricia Broadfoot|帕特里夏·布罗德富特]]（Broadfoot, 1999）与[[Frances Vavrus|弗朗西丝·瓦夫鲁斯]]和[[Lesley Bartlett|莱斯利·巴特利特]]（[[Argument_Vavrus_2006_CICE|Vavrus & Bartlett, 2006]]）进一步确立了微观情境对于理解宏观教育过程的认识论强制性，强调微观地方理解是更宏大结构、力量与政策的内在组成部分，有别于外生固定的静态容器或纯粹统计[[Variable|变量]]。同时，历史学派学者将深厚历史、文化与制度文脉视作不可简化的解释根基，构成了抵御去情境化实证量化简化的核心认识论屏障。[[Argument_Volmari_2025_CE|(Volmari et al., 2025, pp. 531, 541–543)]]; [[Argument_Silova_2009_EE|(Silova, 2009, pp. 22–25)]]; [[Argument_Vavrus_2006_CICE|(Vavrus & Bartlett, 2006, pp. 95–97)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 揭示教育政策中的背景由行动者在政策话语和证据博弈中动态编织而成，属于关系性网络，超越客观静止的物理容器设定；微观情境理解是宏观制度与政策结构的内在组成部分，同时强调历史文化文脉是理解制度演进不可替代的质性根基。
-> - **用途** 帮助比较教育研究者透视国家改革如何在声称立足本土国情的同时吸纳全球趋同理念，为抵御去情境化的量化实证指标主义提供认识论辩护，并指导垂直案例研究贯通微观行动与宏观权力。
+> - **用途** 帮助比较教育研究者透视国家改革如何在声称立足本土国情的同时吸纳全球趋同理念，为抵御去情境化的量化实证指标主义提供认识论辩护，并指导[[Vertical Case Study|垂直案例研究]]贯通微观行动与宏观权力。
 > - **边界** 该概念重在解构知识与权力的关系性生成并维系历史深度，在承认物理地理与正式法律制度客观存在的同时，警惕将制度等同于静止孤立的解释终点。
 
 > [!citation-card|notitle] 索比论大写背景的装配生成
@@ -92,7 +111,7 @@ updated: 2026-12-07
 > *Revisioning 'context' in comparative education requires moving beyond static, container-like views of the nation-state. Context is not a fixed backdrop, but an ongoing assemblage and relational entanglement of actors, discourses, and practices.*
 
 > [!citation-card|notitle] 瓦夫鲁斯与巴特利特论微观情境作为宏观结构的内在组成
-> 瓦夫鲁斯与巴特利特指出，单一尺度分析之所以显得残缺与失衡，往往在于缺乏情境化知识；在垂直案例研究中，对微观层面的理解被视为更宏大结构、力量与政策的内在组成部分，研究者同样必须对后者建立全面而彻底的认识。[[Argument_Vavrus_2006_CICE|(Vavrus & Bartlett, 2006, p. 96)]]
+> 瓦夫鲁斯与巴特利特指出，单一[[Scale in Higher Education|尺度分析]]之所以显得残缺与失衡，往往在于缺乏情境化知识；在垂直[[Case Study|案例研究]]中，对微观层面的理解被视为更宏大结构、力量与政策的内在组成部分，研究者同样必须对后者建立全面而彻底的认识。[[Argument_Vavrus_2006_CICE|(Vavrus & Bartlett, 2006, p. 96)]]
 >
 > *In a vertical case study, understanding of the micro-level is viewed as part and parcel of larger structures, forces, and policies about which the researcher must also develop a full and thorough knowledge.*
 
@@ -135,7 +154,7 @@ updated: 2026-12-07
 > **知识对背景的能动建构** 阐明政策证据主动建构出决策者所能感知与接受的制度现实，超越了单纯适应外部背景的被动工具角色。
 
 > [!claim] [[Argument_Volmari_2025_CE|Volmari et al. (2025)]]
-> **[[Knowledge Building Theory|知识建构]]社会现实** 政策制定者将特定类型的实证知识引入改革文本，在应对具体治理议题的同时，共同构建了特定改革的大写背景。在丹麦，依据政治议程筛选可行方案的做法建构了一个紧迫问责的改革现实；在挪威，重用大学学者与[[Systematic Review|系统综述]]则构建了一个学术化的审议现实；在芬兰，依赖长期评估数据与行政默会经验则塑造了高度信赖文官传统的政策现实。证据的类型反向限定了何为合理改革的想象边界。[[Argument_Volmari_2025_CE|(Volmari et al., 2025, pp. 539–542)]]
+> **[[Knowledge Building Theory|知识建构]]社会现实** 政策制定者将特定类型的实证知识引入改革文本，在应对具体治理议题的同时，共同构建了特定改革的大写背景。在丹麦，依据政治议程筛选可行方案的做法建构了一个紧迫问责的改革现实；在挪威，重用大学学者与[[Systematic Review|系统综述]]则构建了一个[[Academisation|学术化]]的审议现实；在芬兰，依赖长期评估数据与行政默会经验则塑造了高度信赖文官传统的政策现实。证据的类型反向限定了何为合理改革的想象边界。[[Argument_Volmari_2025_CE|(Volmari et al., 2025, pp. 539–542)]]
 
 ---
 
@@ -151,15 +170,15 @@ updated: 2026-12-07
 > **历史文脉对去情境化[[Positivism|实证主义]]的批判与调和** 战后比较教育学科争论表明，将教育现象从具体民族国家的历史、哲学与制度文脉中剥离并还原为纯粹量化指标，将抽空教育实践的深层意义；学者主张在维系深厚历史制度文脉的前提下开展多案例跨国比较。
 
 > [!claim] [[Argument_Silova_2009_EE|Silova (2009)]]
-> **历史文脉抵御去情境化实证主义与方法论折衷** 施洛娃在梳理《欧洲教育》出版史时指出，20 世纪 60 年代比较教育学界陷入两极对立：一方是固守单一国家历史个案的研究传统，另一方是抽离具体国家历史文脉、追求普适因果定律的量化实证主义。施普林格与贝雷迪坚持将深厚历史、文化与制度文脉（Context）作为不可削减的解释根基，反对将学校制度简化为脱离现实背景的孤立数据变量；其开创的主题化多案例比较展示了文脉敏感性与跨国比较分析的调和可能。[[Argument_Silova_2009_EE|(Silova, 2009, pp. 22–25)]]
+> **历史文脉抵御去情境化实证主义与方法论折衷** 施洛娃在梳理《[[European Education|欧洲教育]]》出版史时指出，20 世纪 60 年代比较教育学界陷入两极对立：一方是固守单一国家历史个案的研究传统，另一方是抽离具体国家历史文脉、追求普适因果定律的量化实证主义。[[Ursula Springer|施普林格]]与贝雷迪坚持将深厚历史、文化与制度文脉（Context）作为不可削减的解释根基，反对将学校制度简化为脱离现实背景的孤立数据变量；其开创的[[Thematic Multiple Case-Study Comparison|主题化多案例比较]]展示了文脉敏感性与跨国比较分析的调和可能。[[Argument_Silova_2009_EE|(Silova, 2009, pp. 22–25)]]
 
 ---
 
 > [!concept-proposition] 命题四｜微观地方情境是理解宏观教育结构的认识论内在组成部分
 > **多尺度贯通与微观情境的内在性** 阐明微观地方情境不仅是检验宏观政策落地的实地检验场，更是宏观结构、跨国网络与政策力量的内在构成要素，有别于孤立外生变量。
 >
-> [!claim] [[Argument_Vavrus_2006_CICE|Vavrus and Bartlett (2006)]]; [[Patricia Broadfoot|Broadfoot (1999)]]
-> **情境认识论与垂直尺度贯通** [[Patricia Broadfoot|帕特里夏·布罗德富特]]（Broadfoot, 1999）指出，对教育过程的微观情境理解在认识论上具有不可替代的强制性。瓦夫鲁斯与巴特利特（[[Argument_Vavrus_2006_CICE|Vavrus & Bartlett, 2006]]）进一步批判了国际组织还原主义统计文化对情境的剥离以及传统民族志将情境固化为封闭孤岛的局限，论证单一尺度分析之所以陷入[[Determinism|决定论]]偏误与数据不可比，根源在于抽离了情境知识。在[[Vertical Case Study|垂直案例研究]]中，微观行动者的意义阐释与日常互动被确立为宏观结构、历史与政策的内在组成部分；研究必须在首要场域扎根微观情境，并纵向贯通国家政策与全球治理网络，从而在多尺度互动中把握教育现象的完整现实。[[Argument_Vavrus_2006_CICE|(Vavrus & Bartlett, 2006, pp. 95–97)]]
+> [!claim] [[Argument_Vavrus_2006_CICE|Vavrus and Bartlett (2006)]]; Broadfoot (1999)
+> **情境认识论与垂直尺度贯通** [[Patricia Broadfoot|帕特里夏·布罗德富特]]（Broadfoot, 1999）指出，对教育过程的微观情境理解在认识论上具有不可替代的强制性。瓦夫鲁斯与巴特利特（[[Argument_Vavrus_2006_CICE|Vavrus & Bartlett, 2006]]）进一步批判了国际组织还原主义统计文化对情境的剥离以及传统[[Ethnography|民族志]]将情境固化为封闭孤岛的局限，论证单一尺度分析之所以陷入[[Determinism|决定论]]偏误与数据不可比，根源在于抽离了情境知识。在[[Vertical Case Study|垂直案例研究]]中，微观行动者的意义阐释与日常互动被确立为宏观结构、历史与政策的内在组成部分；研究必须在首要场域扎根微观情境，并纵向贯通国家政策与全球治理网络，从而在多尺度互动中把握教育现象的完整现实。[[Argument_Vavrus_2006_CICE|(Vavrus & Bartlett, 2006, pp. 95–97)]]
 
 ---
 
@@ -169,7 +188,7 @@ updated: 2026-12-07
 > | **现实能动建构** | 证据类型与专家挑选反向界定改革的可想象空间与社会现实 | 政策[[Process Tracing\|过程追踪]]与[[Politics of Knowledge\|知识政治]]学分析 | [[Argument_Volmari_2025_CE\|Volmari et al. (2025)]]; Sobe and Kowalczyk (2012) |
 > | **跨国关系纠缠** | 全球流动话语与本土政治合法化网络交织，导致表面异质与实质趋同 | 比较教育政策借用与[[Transnational Education\|跨国教育]]治理研究 | [[Argument_Volmari_2025_CE\|Volmari et al. (2025)]]; Carney (2008) |
 > | **文脉屏障与方法折衷** | 深厚历史制度文脉抵御去情境化量化指标抽空，支撑主题化多案例比较 | 比较教育学科方法论争鸣与区域比较研究 | [[Argument_Silova_2009_EE\|Silova (2009)]]; Springer (1969); [[George Bereday\|Bereday]] (1964) |
-> | **多尺度贯通与情境内在性** | 微观情境理解是宏观结构的内在组成部分，垂直案例贯通多尺度以克服决定论与数据不可比 | 垂直案例研究、多尺度比较、国际发展教育政策评估 | [[Argument_Vavrus_2006_CICE\|Vavrus and Bartlett (2006)]]; [[Patricia Broadfoot\|Broadfoot (1999)]] |
+> | **多尺度贯通与情境内在性** | 微观情境理解是宏观结构的内在组成部分，垂直案例贯通多尺度以克服决定论与数据不可比 | 垂直案例研究、多尺度比较、[[Development Education\|国际发展教育]]政策评估 | [[Argument_Vavrus_2006_CICE\|Vavrus and Bartlett (2006)]]; [[Patricia Broadfoot\|Broadfoot (1999)]] |
 
 ---
 
@@ -179,7 +198,7 @@ updated: 2026-12-07
 > - **1999 年 — 比较教育情境认识论确立** [[Patricia Broadfoot|帕特里夏·布罗德富特]]（Broadfoot, 1999）确立微观具体情境对理解教育过程的认识论强制性，打破将背景视作封闭物理容器的传统假定。
 > - **2006 年 — 垂直案例研究与多尺度情境贯通** [[Argument_Vavrus_2006_CICE|Vavrus and Bartlett (2006)]] 批判国际机构统计文化对情境的剥离以及传统个案将情境孤立化的局限，论证微观情境理解是宏观结构的内在组成部分，提出立足首要场域、纵向贯通微观与宏观权力的比较范式。
 > - **2012–2018 — 关系性背景转向** 索比与科瓦尔奇克 (Sobe & Kowalczyk, 2012, 2014, 2018) 开展系列开拓性研究，批判方法论[[Nationalism|民族主义]]与容器式思维，系统提出结合装配理论的大写背景观。
-> - **2023 年 — 人类世转向与教育空间替代框架** 特丽·塞登（Terri Seddon）批判传统将民族国家作为静态容器的“情境”观无法捕捉人类世与全球化引发的时空重塑，主张转向关注社会嵌入性与三重学习时空的[[Educational Space|教育空间]]。[[Argument_Seddon_2023_CE|(Seddon, 2023, pp. 436–437, 441–442)]]
+> - **2023 年 — 人类世转向与[[Educational Space|教育空间]]替代框架** 特丽·[[Terri Seddon|塞登]]（Terri Seddon）批判传统将民族国家作为静态容器的“情境”观无法捕捉人类世与全球化引发的时空重塑，主张转向关注社会嵌入性与三重学习时空的[[Educational Space|教育空间]]。[[Argument_Seddon_2023_CE|(Seddon, 2023, pp. 436–437, 441–442)]]
 > - **2024–2025 — 经验化循证政策追踪** [[Argument_Volmari_2025_CE|Volmari et al. (2025)]] 将大写背景观运用于北欧三国学校改革实证检验，揭示了知识、专家与政策议程如何在微观博弈中共同编织政策背景。
 
 ---
@@ -202,7 +221,7 @@ updated: 2026-12-07
 > > 争论跨国比较是否应当通过消除情境变量以追求普遍统计规律。
 > >
 > > - **还原主义统计立场（Motivans, 2006; King, 2006）** 国际组织统计界倾向于将客观事实置于主观观点之上，崇尚还原主义解释而压制复杂情境，或将情境仅降格为经济决策的外部背景变量。
-> > - **垂直情境认识论立场（[[Patricia Broadfoot|Broadfoot, 1999]]; [[Argument_Vavrus_2006_CICE|Vavrus & Bartlett, 2006]]）** 强调微观情境是宏观政策与权力的内在组成部分；脱离情境的跨国指标导致严重的生态效度塌陷与虚假因果推论，主张通过垂直案例贯通微观经验与宏观结构。[[Argument_Vavrus_2006_CICE|(Vavrus & Bartlett, 2006, pp. 95–97)]]
+> > - **垂直情境[[Epistemic Stances|认识论立场]]（Broadfoot, 1999; [[Argument_Vavrus_2006_CICE|Vavrus & Bartlett, 2006]]）** 强调微观情境是宏观政策与权力的内在组成部分；脱离情境的跨国指标导致严重的[[Ecological Validity|生态效度]]塌陷与虚假因果推论，主张通过垂直案例贯通微观经验与宏观结构。[[Argument_Vavrus_2006_CICE|(Vavrus & Bartlett, 2006, pp. 95–97)]]
 
 > [!critique|notitle] 外部批评
 > - **相对主义与边界模糊风险** 过度强调背景的动态关系性生成容易导致比较基准缺失，使跨国制度对照失去稳定的参照锚点。
@@ -214,7 +233,7 @@ updated: 2026-12-07
 ---
 
 > [!case] 跨国成人扫盲的去情境化指标 vs 地方情境知识的丰富实践
-> 联合国教科文组织《全民教育全球监测报告》等跨国量化研究假定识字率具有降低婴儿死亡率和促进经济增长的普适因果效应，但各国对“识字”的统计口径差异巨大，去情境化的跨国数据充斥不可比性。相反，微观人类学研究展示了识字深嵌于具体情境：尼泊尔妇女通过识字写情书重塑恋爱能动性，巴布亚新几内亚村民将识字用于宗教忏悔，印度游牧民将识字视作防范商人欺诈的工具，巴西边缘群体通过识字建立有尊严的社会连结。垂直案例研究表明，若脱离微观具体情境，宏观指标将沦为掩盖现实复杂性的统计虚构。[[Argument_Vavrus_2006_CICE|(Vavrus & Bartlett, 2006, pp. 98–101)]]
+> [[UNESCO|联合国教科文组织]]《[[Global Education Monitoring Report|全民教育全球监测报告]]》等跨国[[Quantitative Research|量化研究]]假定识字率具有降低婴儿死亡率和促进经济增长的普适因果效应，但各国对“识字”的统计口径差异巨大，去情境化的跨国数据充斥不可比性。相反，微观人类学研究展示了识字深嵌于具体情境：尼泊尔妇女通过识字写情书重塑恋爱能动性，巴布亚新几内亚村民将识字用于宗教忏悔，印度游牧民将识字视作防范商人欺诈的工具，巴西边缘群体通过识字建立有尊严的社会连结。垂直案例研究表明，若脱离微观具体情境，宏观指标将沦为掩盖现实复杂性的统计虚构。[[Argument_Vavrus_2006_CICE|(Vavrus & Bartlett, 2006, pp. 98–101)]]
 
 ---
 
@@ -235,7 +254,7 @@ updated: 2026-12-07
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Vavrus_2006_CICE|Vavrus and Bartlett (2006)]] — 汲取 Broadfoot (1999) 的情境观，批判脱离情境的跨国统计指标与宏观决定论偏误，论证微观情境理解是宏观结构的内在组成部分，提出立足首要场域、纵向贯通微观与宏观权力的[[Vertical Case Study|垂直案例研究]]范式。
+> - [[Argument_Vavrus_2006_CICE|Vavrus and Bartlett (2006)]] — 汲取 Broadfoot (1999) 的[[Situative Perspective|情境观]]，批判脱离情境的跨国统计指标与宏观决定论偏误，论证微观情境理解是宏观结构的内在组成部分，提出立足首要场域、纵向贯通微观与宏观权力的[[Vertical Case Study|垂直案例研究]]范式。
 > - [[Argument_Volmari_2025_CE|Volmari et al. (2025)]] — 追踪丹麦、芬兰与挪威学校改革中的[[Research Utilization|证据使用]]，实证论证了背景属于决策者在挑选证据与吸纳全球素养话语中共同建构出的大写背景（Big-C Context），超越了静态国家容器假定。
 > - [[Argument_Silova_2009_EE|Silova (2009)]] — 梳理战后比较教育在单一国家历史个案与跨国量化实证主义之间的两极对立，揭示施普林格与贝雷迪如何坚守深厚历史文化背景观并开创主题化多案例比较路径（pp. 22–25）。
 > - [[Argument_Seddon_2023_CE|Seddon (2023)]] — 批判传统民族国家“情境”抽象掩盖了人类世危机与观看者位置，提出以[[Educational Space|教育空间]]和三重时空替代静态情境比较。

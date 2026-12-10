@@ -9,9 +9,9 @@ aliases:
 summary: "米歇尔·福柯提出的权力分析核心理论，指一种以人口为对象、以安全配置为技术、通过塑造主体的自我理解来引导个体行为的治理理性；该理论指出自由与主体化是现代治理的运作条件而非对立面，并通过远距治理与空间化规训将学校和制度环境建构为可计算、可干预的治理单元。"
 type: theory
 theory_field: "political-economy-geopolitics"
-theory_related_count: 69
-theory_related_level: 6
-theory_related_stars: "💎💎"
+theory_related_count: 74
+theory_related_level: 7
+theory_related_stars: "💎💎⭐"
 theory_related_color: "#fef3c7"
 tags:
   - foucault
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Lifelong Learning]]"
   - "[[Pedagogical Subject]]"
   - "[[Open Method of Coordination]]"
+  - "[[Educational Space]]"
   - "[[Competitiveness]]"
   - "[[Employability]]"
   - "[[Regimes of Truth]]"
@@ -40,6 +41,8 @@ related_concepts:
   - "[[Online Self-Assessment]]"
   - "[[Digital Self]]"
   - "[[21st Century Skills and Competencies Discourse]]"
+  - "[[Anthropocene Educational Space]]"
+  - "[[Societalisation]]"
   - "[[Promising Student]]"
   - "[[Discourse]]"
   - "[[School Choice]]"
@@ -78,6 +81,7 @@ related_persons:
   - "[[Nikolas Rose]]"
   - "[[Stephen Ball]]"
   - "[[Noah Sobe]]"
+  - "[[Terri Seddon]]"
 related_facts:
   - "[[OECD]]"
   - "[[PISA]]"
@@ -95,11 +99,12 @@ related_arguments:
   - "[[Argument_Grek_2009_JEdPolicy]]"
   - "[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon]]"
   - "[[Argument_Zelinka_2022_SCD_subjectivity]]"
+  - "[[Argument_Seddon_2023_CE]]"
   - "[[Argument_Kuortti_2025_JEdPolicy]]"
 confidence: high
 status: completed
 created: 2026-05-20
-updated: 2026-11-19
+updated: 2026-12-10
 ---
 
 > [!theory-position] 理论定位
@@ -133,9 +138,9 @@ updated: 2026-11-19
 > - **2008 年 — 教育社会学史的治理化重读** [[Stephen Ball|斯蒂芬·鲍尔]]（Stephen J. Ball, 2008）论证教育社会学三大传统（[[Political Arithmetic|政治算术]]、[[New Sociology of Education|新教育社会学]]、[[School Effectiveness|学校效能]]）本身即是把家庭、知识与学校转化为可干预治理对象的权力技术。[[Argument_Ball_2008_SR|(Ball, 2008, pp. 651, 654–665)]]
 > - **2009 年 — 比较教育学空间转向与[[Two Problematics of Educational Inclusion and Exclusion|双重问题式]]** [[Noah Sobe|诺亚·索比]]与梅丽莎·菲舍尔（[[Argument_Sobe_Fischer_2009_MobilityMigration|Sobe & Fischer, 2009]]）将治理术深化为“空间实践”与双重问题式的综合[[Analytic Framework|分析框架]]，揭示学校作为封闭容器与流动资格筛选关卡的职能。[[Argument_Sobe_Fischer_2009_MobilityMigration|(Sobe & Fischer, 2009, pp. 360–361, 367–368)]]
 > - **2009 年 — [[OECD|经合组织]]跨国测评与[[Governing by Numbers|数字治理]]（Governing by Numbers）转向** 索蒂里亚·格雷克（[[Argument_Grek_2009_JEdPolicy|Grek, 2009, pp. 26–27, 32–35]]）基于 [[PISA]] 与[[European Education Space|欧洲教育空间]]实证推进治理术研究：一方面揭示大规模测评跳过具体课程大纲，将[[Lifelong Learning|终身学习]]前置为基础教育评估指标，通过数据反馈将应对经济不确定性的责任下沉为受[[Pedagogical Subject|教育主体]]的自我调节（[[Self-control|self-regulation]]）；另一方面论证经合组织与[[EU|欧盟]]在缺乏法定立法强制权下，依托跨国指标与排名比拼建立跨机构共生的软法数据治理机制，拓展了超国家尺度上的远距治理理论。
-> - **2009 年 — 欧盟[[Open Method of Coordination|开放协调法]]与跨国新自由主义治理术** 乔治·帕西亚斯与乔治·鲁萨基斯（[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|Pasias & Roussakis, 2009, pp. 480–481, 485, 493]]）运用福柯治理术理论分析欧洲教育空间，揭示[[European Commission|欧盟委员会]]如何在缺乏法定立法强制权的宪制约束下，依托“质量”、“[[Competitiveness|竞争力]]”、“[[Employability|就业能力]]”与“终身学习”等[[Regimes of Truth|真理政制]]（Regimes of Truth），结合开放协调法（OMC）的软法监测、基准比较与[[Peer Pressure|同行压力]]，实现对成员国教育政策与主体行动的远距引导（Conduct of Conduct）。
+> - **2009 年 — 欧盟[[Open Method of Coordination|开放协调法]]与跨国新自由主义治理术** 乔治·帕西亚斯与乔治·鲁萨基斯（[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|Pasias & Roussakis, 2009, pp. 480–481, 485, 493]]）运用福柯治理术理论分析欧洲[[Educational Space|教育空间]]，揭示[[European Commission|欧盟委员会]]如何在缺乏法定立法强制权的宪制约束下，依托“质量”、“[[Competitiveness|竞争力]]”、“[[Employability|就业能力]]”与“终身学习”等[[Regimes of Truth|真理政制]]（Regimes of Truth），结合开放协调法（OMC）的软法监测、基准比较与[[Peer Pressure|同行压力]]，实现对成员国教育政策与主体行动的远距引导（Conduct of Conduct）。
 > - **2022 年 — 算法时代与全球知识地缘治理** 汤普森等（[[Argument_Thompson_2022_Promising_Student|Thompson et al., 2022]]）将治理术延伸至大学在线自测系统（[[Online Self-Assessment|OSA]]）与[[Digital Self|数字自我]]塑造；泽林卡（[[Argument_Zelinka_2022_SCD_subjectivity|Zelinka, 2022]]）将其扩展为全球尺度的“[[21st Century Skills and Competencies Discourse|21世纪技能]]”[[Governing at a Distance|远距治理]]。[[Argument_Thompson_2022_Promising_Student|(Thompson et al., 2022, pp. 220–226)]]; [[Argument_Zelinka_2022_SCD_subjectivity|(Zelinka, 2022, pp. 251–265)]]
-> - **2023 年 — 人类世教育空间中的文化治理术与[[Societalisation|社会化建构]]** 塞登（[[Argument_Seddon_2023_CE|Seddon, 2023]]）将[[Societalisation|社会化建构]]界定为“拥抱式治理：先诱惑、再束缚”的文化治理术，揭示跨国比较教育叙事如何塑造人心并决定治理术的展开方式与受益者（p. 444）。
+> - **2023 年 — [[Anthropocene Educational Space|人类世教育空间]]中的文化治理术与[[Societalisation|社会化建构]]** [[Terri Seddon|塞登]]（[[Argument_Seddon_2023_CE|Seddon, 2023]]）将[[Societalisation|社会化建构]]界定为“拥抱式治理：先诱惑、再束缚”的文化治理术，揭示跨国比较教育叙事如何塑造人心并决定治理术的展开方式与受益者（p. 444）。
 
 ---
 

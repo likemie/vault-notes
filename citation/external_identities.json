@@ -38475,7 +38475,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md",
+        "wiki/concepts/comparative-education/Liquid Learning.md"
       ],
       "title": "Knowledge Beyond the Knowledge Economy"
     },
@@ -89845,7 +89846,8 @@
       "doi": "10.1080/14767724.2014.916609",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md",
+        "wiki/concepts/comparative-education/Liquid Learning.md"
       ],
       "title": "Understanding Educational Work"
     },
@@ -90417,7 +90419,8 @@
       "doi": "10.1177/1474904118807547",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md",
+        "wiki/concepts/comparative-education/Liquid Learning.md"
       ],
       "title": "Experiencing Europe After the Brexit Shock"
     },
@@ -93927,6 +93930,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md",
+        "wiki/persons/australia/Terri Seddon.md",
         "wiki/persons/uk/Jenny Ozga.md"
       ],
       "title": "Education Research and Policy: Steering the Knowledge-Based Economy, World Yearbook of Education 2006"
@@ -111288,7 +111292,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md",
+        "wiki/persons/australia/Terri Seddon.md"
       ],
       "title": "Educators, Professionalism and Politics, World Yearbook of Education 2013"
     },
@@ -111320,9 +111325,19 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md",
+        "wiki/persons/australia/Terri Seddon.md"
       ],
       "title": "Reading and Writing 2020 Historically: Reflections on Temporalities of Crisis"
+    },
+    "Seddon, 2022": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/comparative-education/Liquid Learning.md",
+        "wiki/persons/australia/Terri Seddon.md"
+      ],
+      "title": ""
     },
     "Sedgwick, 1990": {
       "doi": "",

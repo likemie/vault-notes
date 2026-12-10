@@ -5,9 +5,9 @@ aliases:
 summary: "对科学方法和科学权威的过度美化与神化，将其排他性外推至原本不适用的人类精神与社会探究领域的认识论倾向。科学主义将实证科学视为唯一合法的求真法则，以工具理性和概念数学化扼杀价值伦理辩论，在当代教育治理中表现为量化霸权与对多元认知方式的系统规训。"
 type: concept
 domain: "educational-philosophy"
-related_count: 67
-related_level: 6
-related_stars: "💎💎"
+related_count: 75
+related_level: 7
+related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
 tags:
   - scientism
@@ -36,6 +36,7 @@ related_concepts:
   - "[[Commensuration]]"
   - "[[Epistemic Inequality]]"
   - "[[Visible Learning]]"
+  - "[[Scientific Reasoning]]"
   - "[[Paradigm]]"
   - "[[Critical Thinking]]"
   - "[[Theory of Knowledge]]"
@@ -50,10 +51,12 @@ related_concepts:
   - "[[Disciplinary Institutionalization]]"
   - "[[Critique of Evidence-Based Education]]"
   - "[[Document]]"
+  - "[[Anthropocene Educational Space]]"
   - "[[Scientific Explanation]]"
   - "[[Cognitive Authority]]"
   - "[[Empiricism]]"
   - "[[Philosophical Aesthetics]]"
+  - "[[Knowledge Production]]"
   - "[[Discourse]]"
 related_theories:
   - "[[Behaviorism]]"
@@ -65,6 +68,7 @@ related_methods:
   - "[[Randomised Controlled Trials]]"
   - "[[Meta-analysis]]"
   - "[[Meta-meta-analysis]]"
+  - "[[Thematic Multiple Case-Study Comparison]]"
 related_persons:
   - "[[Max Horkheimer]]"
   - "[[Jürgen Habermas]]"
@@ -73,11 +77,14 @@ related_persons:
   - "[[Harold Noah]]"
   - "[[Max Eckstein]]"
   - "[[George Bereday]]"
+  - "[[Ursula Springer]]"
+  - "[[Terri Seddon]]"
   - "[[Hu Shi]]"
   - "[[John Dewey]]"
   - "[[Ernst Cassirer]]"
   - "[[Karl Popper]]"
 related_facts:
+  - "[[European Education]]"
   - "[[New Culture Movement]]"
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge]]"
@@ -86,12 +93,13 @@ related_arguments:
   - "[[Argument_Zemplen_2007_SciEduc]]"
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01]]"
   - "[[Argument_Silova_2009_EE]]"
+  - "[[Argument_Seddon_2023_CE]]"
   - "[[Argument_Schulte_2009_EncuentrosEducacion]]"
   - "[[Argument_Hammermeister_2002_Cambridge_Ch08]]"
 confidence: high
 status: completed
 created: 2026-06-14
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
 ---
@@ -162,7 +170,7 @@ updated: 2026-12-09
 
 ---
 
-> [!concept-proposition] 命题二｜科学主义通过课程与评估框架将科学思维隐性规训为唯一权威的探究[[Paradigm|范式]]
+> [!concept-proposition] 命题二｜科学主义通过课程与评估框架将[[Scientific Reasoning|科学思维]]隐性规训为唯一权威的探究[[Paradigm|范式]]
 > **课程框架与[[Ways of Knowing|认知方式]]的隐性规训** 科学主义不仅在政策测量与学术评估中显性运作，更深层地潜伏在[[Critical Thinking|批判性思维]]等课程体系的顶层框架设计之中。
 
 > [!claim] [[Argument_Zemplen_2007_SciEduc|Zemplén (2007)]]
@@ -191,7 +199,7 @@ updated: 2026-12-09
 > **迈向科学化的实证独尊与[[Pluralism|多元主义]]反拨** 20 世纪 60 年代末，[[Harold Noah|哈罗德·诺亚]]与[[Max Eckstein|马克斯·埃克斯坦]]（Noah & Eckstein, 1969）出版《迈向比较教育科学》，将十九世纪跨文化考察与制度借用贬为业余的史前时期，主张唯有依托量化指标与跨国假设检验，学科方能确立科学合法性。然而，尼尔·斯梅尔瑟（Smelser, 1976）指出，社会比较研究面对的是深嵌于不同历史脉络的[[Dissimilar Units|非同质单位]]（dissimilar units），且无法像自然科学那样脱离真实情境在受控实验室中操作变量。拉斯特等人证实，冷战时期单一实证主义的一统天下在 1970 年代后迅速瓦解，最终让位于涵盖实证主义、[[Postpositivism|后实证主义]]与非实证主义共 26 种理论传统的健康多元主义（healthy pluralism）。[[Argument_Rust_2009_Reflections|(Rust et al., 2009, pp. 122–129, 131–135)]]
 
 > [!claim] [[Argument_Silova_2009_EE|Silova (2009)]] & Bereday (1964)
-> **超越历史主义与量化科学主义的两极割裂** [[George Bereday|乔治·贝雷迪]]（George Bereday, 1964）指出，战后比较教育学科面临两极分化的认识论危机：一方是固守描述性考证的传统历史主义，另一方则是盲目仿效实证量化的科学主义狂热。贝雷迪主张比较教育学必须超越这两极割裂，将社会科学假设检验的分析严谨性与人文历史学的深厚语境阐释有机融合，形成兼顾微观情境与跨国视野的综合认识论范式。施洛娃考证指出，战后《西欧教育》等学术建制正是依托这一超越科学主义两极的跨学科视野展开主题化多案例比较。[[Argument_Silova_2009_EE|(Silova, 2009, pp. 22–25)]]
+> **超越历史主义与量化科学主义的两极割裂** [[George Bereday|乔治·贝雷迪]]（George Bereday, 1964）指出，战后比较教育学科面临两极分化的认识论危机：一方是固守描述性考证的传统历史主义，另一方则是盲目仿效实证量化的科学主义狂热。贝雷迪主张比较教育学必须超越这两极割裂，将社会科学假设检验的分析严谨性与人文历史学的深厚语境阐释有机融合，形成兼顾微观情境与跨国视野的综合认识论范式。施洛娃考证指出，战后《[[European Education|西欧教育]]》等学术建制正是依托这一超越科学主义两极的跨学科视野展开[[Thematic Multiple Case-Study Comparison|主题化多案例比较]]。[[Argument_Silova_2009_EE|(Silova, 2009, pp. 22–25)]]
 
 ---
 
@@ -216,12 +224,12 @@ updated: 2026-12-09
 
 > [!dev-timeline] 概念演变
 > - **1940s — 自由主义早期系统清算** 弗里德里希·哈耶克（Hayek, 1942–1944）系统反思科学主义倾向，论证人类行动的自由意志无法被机械还原为自然物理铁律。
-> - **1960s — 比较学科实证科学化狂热与跨学科反思** 诺亚与埃克斯坦（Noah & Eckstein, 1969）出版《迈向比较教育科学》，试图通过跨国假设检验建立实证科学主义垄断；贝雷迪（Bereday, 1964）与施普林格则倡导综合人文与社会科学视角，抵制量化科学主义对历史制度文脉的抽离与降维。[[Argument_Silova_2009_EE|(Silova, 2009, pp. 22–25)]]
+> - **1960s — 比较学科实证科学化狂热与跨学科反思** 诺亚与埃克斯坦（Noah & Eckstein, 1969）出版《迈向比较教育科学》，试图通过跨国假设检验建立实证科学主义垄断；贝雷迪（Bereday, 1964）与[[Ursula Springer|施普林格]]则倡导综合人文与社会科学视角，抵制量化科学主义对历史制度文脉的抽离与降维。[[Argument_Silova_2009_EE|(Silova, 2009, pp. 22–25)]]
 > - **1970s — 法兰克福学派与人本主义批判** [[Jürgen Habermas|哈贝马斯]]（Habermas, 1972）与霍克海默（Horkheimer, 1972）确立社会[[Critical Theory|批判理论]]框架，揭示科学主义作为西方新宗教的技术极权危险；费曼（Feynman, 1974）提出[[Cargo Cult Science|草包族科学]]以警示缺乏[[Epistemology|认识论]]诚实性的伪科学。
 > - **2000s — 实证单一垄断瓦解与[[Pluralism|健康多元主义]]的确立** 拉斯特等学者（[[Argument_Rust_2009_Reflections|Rust et al., 2009]]）依托[[Document|文献]]计量实证揭示战后单一[[Positivism|实证主义]]垄断解体，学科演化出涵盖 26 种理论传统的健康多元主义格局。
 > - **2007 — 课程评估层面的隐性规训揭示** 赞普伦（[[Argument_Zemplen_2007_SciEduc|Zemplén, 2007]]）揭示科学主义已从粗放的量化指标下沉至[[Critical Thinking|批判性思维]]与认识论课程的细部评估规程中。
 > - **2023 — 企业研发模式与草包族循证清算** 约翰逊与詹岑（[[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023]]）追溯二战后企业 R&D 管理主义对教育的侵蚀，结合费曼草包族科学与菲利普斯物理实验局限，对《[[Visible Learning|可见的学习]]》等循证商业产品的科学主义伪装展开全面批判。
-> - **2023 — 人类世危机与科学独占地位的松动** 塞登（[[Argument_Seddon_2023_CE|Seddon, 2023]]）在人类世教育空间讨论中指出，自然气候紧急状况正打破科学在“我们如何认识”上的独占地位，促使[[Epistemology|认识论]]向气候学、地球物理科学与文化知识协同演进（p. 452）。
+> - **2023 — 人类世危机与科学独占地位的松动** [[Terri Seddon|塞登]]（[[Argument_Seddon_2023_CE|Seddon, 2023]]）在[[Anthropocene Educational Space|人类世教育空间]]讨论中指出，自然气候紧急状况正打破科学在“我们如何认识”上的独占地位，促使[[Epistemology|认识论]]向气候学、地球物理科学与文化知识协同演进（p. 452）。
 
 ---
 
@@ -280,7 +288,7 @@ updated: 2026-12-09
 > - [[Argument_Rust_2009_Reflections|Rust et al. (2009)]] — 梳理比较教育学自 1960 年代追求科学化的历程，分析自然情境与[[Dissimilar Units|非同质单位]]带来的[[Epistemology|认识论]]约束，实证展示单一科学主义向[[Pluralism|健康多元主义]]转型的知识轨迹。
 > - [[Argument_Schulte_2009_EncuentrosEducacion|Schulte (2009)]] — 阐明科学主义批判的高度情境依赖性，揭示科学在不同地缘文明与历史时期的权力[[Heterogeneity|异质性]]。
 > - [[Argument_Hammermeister_2002_Cambridge_Ch08|Hammermeister (2002, Ch. 8)]] — 析[[Ernst Cassirer|卡西尔]]以艺术集中强化制衡科学主义穷尽、支配实在的僭妄（pp. 154–155）。
-> - [[Argument_Seddon_2023_CE|Seddon (2023)]] — 论证人类世气候紧急状况削弱了科学对知识生产的独占地位，并推动跨学科认知协同（pp. 437–438, 452）。
+> - [[Argument_Seddon_2023_CE|Seddon (2023)]] — 论证人类世气候紧急状况削弱了科学对[[Knowledge Production|知识生产]]的独占地位，并推动跨学科认知协同（pp. 437–438, 452）。
 
 ---
 

@@ -25353,12 +25353,14 @@
     "Seddon & Levin, 2013": "Seddon & Levin, 2013",
     "Seddon (2014)": "Seddon, 2014",
     "Seddon (2021)": "Seddon, 2021",
+    "Seddon (2022)": "Seddon, 2022",
     "Seddon et al. (2010)": "Seddon et al., 2010",
     "Seddon et al. (2018)": "Seddon et al., 2018",
     "Seddon et al., 2010": "Seddon et al., 2010",
     "Seddon et al., 2018": "Seddon et al., 2018",
     "Seddon, 2014": "Seddon, 2014",
     "Seddon, 2021": "Seddon, 2021",
+    "Seddon, 2022": "Seddon, 2022",
     "Sedgwick (1990)": "Sedgwick, 1990",
     "Sedgwick, 1990": "Sedgwick, 1990",
     "Sedlmeier et al. (2012)": "Sedlmeier et al., 2012",
@@ -97146,7 +97148,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md",
+        "wiki/concepts/comparative-education/Liquid Learning.md"
       ],
       "title": "Knowledge Beyond the Knowledge Economy"
     },
@@ -182914,7 +182917,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md",
+        "wiki/concepts/comparative-education/Liquid Learning.md"
       ],
       "title": "Understanding Educational Work"
     },
@@ -183880,7 +183884,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md",
+        "wiki/concepts/comparative-education/Liquid Learning.md"
       ],
       "title": "Experiencing Europe After the Brexit Shock"
     },
@@ -189724,6 +189729,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md",
+        "wiki/persons/australia/Terri Seddon.md",
         "wiki/persons/uk/Jenny Ozga.md"
       ],
       "title": "Education Research and Policy: Steering the Knowledge-Based Economy, World Yearbook of Education 2006"
@@ -219066,7 +219072,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md",
+        "wiki/persons/australia/Terri Seddon.md"
       ],
       "title": "Educators, Professionalism and Politics, World Yearbook of Education 2013"
     },
@@ -219126,9 +219133,26 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md",
+        "wiki/persons/australia/Terri Seddon.md"
       ],
       "title": "Reading and Writing 2020 Historically: Reflections on Temporalities of Crisis"
+    },
+    "Seddon, 2022": {
+      "aliases": [
+        "Seddon, 2022",
+        "Seddon (2022)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Seddon, 2022"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/comparative-education/Liquid Learning.md",
+        "wiki/persons/australia/Terri Seddon.md"
+      ],
+      "title": ""
     },
     "Sedgwick, 1990": {
       "aliases": [

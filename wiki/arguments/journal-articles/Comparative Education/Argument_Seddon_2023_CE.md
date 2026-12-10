@@ -2,7 +2,7 @@
 summary: "针对人类世气候危机下比较教育抽象情境观的失灵，以教育空间、概念形成的历史社会学与第三人称记忆工作法重读三卷《世界教育年鉴》，揭示比较如何通过数字治理、排斥经验与测量化学习服务于人类例外论，并论证比较教育须转向融合科学、人文与传播的三重行星认识论及支持他者议程。"
 type: argument
 authors:
-  - "Seddon, T."
+  - "[[Terri Seddon|Seddon, T.]]"
 source_language: en
 citation: "Seddon, T. (2023). Comparative education concepts, methods and practices in the emerging anthropocene educational space: From ‘measuring the other’ to ‘supporting the other’? Comparative Education, 59(3), 436–457. https://doi.org/10.1080/03050068.2023.2215643"
 year: 2023
@@ -19,23 +19,20 @@ tags:
   - method/memory-work
   - method/historical-sociology
 related_concepts:
-  - "[[Emergence]]"
   - "[[Anthropocene Educational Space]]"
   - "[[Epistemology]]"
   - "[[European Education Space]]"
   - "[[Educational Space]]"
   - "[[Societalisation]]"
+  - "[[Liquid Learning]]"
   - "[[Soft Power]]"
   - "[[Travelling Policy]]"
   - "[[Knowledge Production]]"
   - "[[Paradigm]]"
-  - "[[Creativity]]"
   - "[[Lifelong Learning]]"
-  - "[[Document]]"
   - "[[Enlightenment]]"
   - "[[STEM Education]]"
   - "[[Nationalism]]"
-  - "[[Problem Solving]]"
   - "[[Governing by Numbers]]"
   - "[[Geopolitics]]"
   - "[[Outcomes-based Education]]"
@@ -47,13 +44,10 @@ related_concepts:
   - "[[Unit of Analysis]]"
   - "[[Positivism]]"
   - "[[Scientism]]"
-  - "[[Construct]]"
 related_theories:
   - "[[Knowledge Building Theory]]"
   - "[[Critical Theory]]"
   - "[[Spatial-Temporalities]]"
-  - "[[Situative Perspective]]"
-  - "[[Theory of Mind]]"
   - "[[Governmentality]]"
 related_methods:
   - "[[Analytic Framework]]"
@@ -61,6 +55,7 @@ related_methods:
   - "[[Memory Work]]"
 related_instruments: []
 related_persons:
+  - "[[Terri Seddon]]"
   - "[[Reinhart Koselleck]]"
   - "[[Dipesh Chakrabarty]]"
   - "[[Donna Haraway]]"
@@ -74,7 +69,6 @@ related_facts:
   - "[[World Yearbook of Education]]"
   - "[[PISA]]"
   - "[[Bologna Process]]"
-  - "[[National Education]]"
   - "[[Comparative Education Society in Europe]]"
   - "[[Comparative and International Education Society]]"
   - "[[World Council of Comparative Education Societies]]"
@@ -90,16 +84,16 @@ sources:
 part_of:
 status: active
 created: 2026-12-09
-updated: 2026-12-09
+updated: 2026-12-10
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Seddon_2023_CE"
 argument_key: "Argument_Seddon_2023_CE"
 argument_display_title: "Comparative education concepts, methods and practices in the emerging anthropocene educational space: From ‘measuring the other’ to ‘supporting the other’? Comparative Education, 59(3), 436–457"
 argument_kind: "journal-article"
-argument_related_count: 60
-argument_related_level: 6
-argument_related_stars: "💎💎"
+argument_related_count: 54
+argument_related_level: 5
+argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
 journal: "Comparative Education"
 book_title: ""
@@ -111,22 +105,22 @@ issuing_organization: ""
 ---
 
 > [!question]
-> 当地球系统告别地质稳定的全新世、进入人类活动引发不可预测行星剧变的人类世（Anthropocene）时，长期以民族国家情境为抽象背景、并通过跨国比较向政府提供学校改革建议的比较教育研究，应当如何重构自身的概念、方法与实践，以回应正在[[Emergence|涌现]]的[[Anthropocene Educational Space|人类世教育空间]]？
+> 当地球系统告别地质稳定的全新世、进入人类活动引发不可预测行星剧变的人类世（Anthropocene）时，长期以民族国家情境为抽象背景、并通过跨国比较向政府提供学校改革建议的比较教育研究，应当如何重构自身的概念、方法与实践，以回应正在涌现的[[Anthropocene Educational Space|人类世教育空间]]？
 
 > [!claim] 核心主张
 > 科学化的比较教育研究在 2000 年代确立了测量他者的治理计划，依托知识与数字技术服务于人类例外论和追求最优的竞争逻辑，导致当前教育削弱了人类应对气候未来的能力；面对人类世，比较教育研究应当转向融合科学、人文与传播的三重行星[[Epistemology|认识论]]，将核心研究计划重构为面向物种存续共同体的支持他者。
 
 > [!concept-lens] 阅读透镜
-> - **对象** 19 世纪末以来比较教育[[Knowledge Building Theory|知识建构]]的公共史，重点通过 2006、2013 与 2018 年三卷[[World Yearbook of Education|世界教育年鉴]]（World Yearbook of Education, WYB）追踪欧洲化与全球化教育政策的地方效应。
+> - **对象** 19 世纪末以来比较教育知识建构的公共史，重点通过 2006、2013 与 2018 年三卷[[World Yearbook of Education|世界教育年鉴]]（World Yearbook of Education, WYB）追踪欧洲化与全球化教育政策的地方效应。
 > - **张力** 以民族国家为容器的情境科学比较与历史社会学嵌入性（embeddedness）视角之间的张力；测量他者的治理凝视与教育从业者在具体时空地（timeplace）中经历的无力感与学习能动性之间的张力。
-> - **贡献** 将[[European Education Space|欧洲教育空间]]扩展为一般性的[[Educational Space|教育空间]][[Analytic Framework|分析框架]]，结合[[Societalisation|社会化建构]]、叙事性（narrativity）与液态学习（liquid learning）剖析比较治理的文化政治代价，并提出从测量他者迈向支持他者的行星比较教育议程。
+> - **贡献** [[Terri Seddon|特里·塞登]]（Terri Seddon）将[[European Education Space|欧洲教育空间]]扩展为一般性的[[Educational Space|教育空间]][[Analytic Framework|分析框架]]，结合[[Societalisation|社会化建构]]、叙事性（narrativity）与[[Liquid Learning|液态学习]]剖析比较治理的文化政治代价，并提出从测量他者迈向支持他者的行星比较教育议程。
 
 ---
 
 > [!framework-table] 理论工具箱
 > | 理论工具 | 解释功能 |
 > |----------|----------|
-> | **[[Educational Space\|教育空间]]** | 考察知识建构的空间与时间维度，揭示观看、认知与行动选择如何嵌入社会化、学校教育与教育三重时空之中。 |
+> | **[[Educational Space\|教育空间]]** | 考察[[Knowledge Building Theory\|知识建构]]的空间与时间维度，揭示观看、认知与行动选择如何嵌入社会化、学校教育与教育三重时空之中。 |
 > | **[[Societalisation\|社会化建构]]** | 源自德国[[Critical Theory\|批判理论]]（Sünker, 2007），刻画超越正式政府机构的文化性[[Soft Power\|软权力]]治理，即通过嵌入日常的知识实践与社会叙事先吸引、再规训受众的心智。 |
 > | **叙事性与时间地** | 借助玛格丽特·萨默斯（Margaret Somers）与多琳·马西（Doreen Massey）的视角（Somers, 1994; Massey, 2005），解释个体如何在具体时空场所中通过因果情节化（causal emplotment）建构身份并回应[[Travelling Policy\|流动政策]]。 |
 > | **三重[[Spatial-Temporalities\|时空]]与期待视野** | 结合莱因哈特·科塞雷克（[[Reinhart Koselleck]]）的经验空间与期待视野（Koselleck, 2004）以及朱莉·麦克劳德（Julie McLeod）的多重时间性（McLeod, 2017），说明危机如何扰动日常学习的边界。 |
@@ -140,7 +134,7 @@ issuing_organization: ""
 > | 模块 | 材料与处理方式 |
 > |------|----------------|
 > | **[[Historical Sociology of Concept Formation\|概念形成的历史社会学]]**<br>Historical Sociology of Concept Formation | 依据萨默斯（Somers, 1995, 2008）处于现场的词语（words in their sites）进路，追踪治理、经验与学习等核心词汇在三卷年鉴中的公共史、语义流变与制度嵌入性。 |
-> | **[[Memory Work\|记忆工作法]]**<br>Memory Work | 依据弗里嘉·豪格（Frigga Haug）的方法（Haug, 1987, 2008, 2020），采用第三人称视角与[[Creativity\|创造性]]非虚构文学惯例（Gutkind, 2012）撰写三则短篇回忆文本，展现政策现场的冲突、切身感受、沉默与盲区。 |
+> | **[[Memory Work\|记忆工作法]]**<br>Memory Work | 依据弗里嘉·豪格（Frigga Haug）的方法（Haug, 1987, 2008, 2020），采用第三人称视角与创造性非虚构文学惯例（Gutkind, 2012）撰写三则短篇回忆文本，展现政策现场的冲突、切身感受、沉默与盲区。 |
 > | **自反性文本重读** | 立足 2023 年的微小当下（little now），以卷主编与丛书主编（2006–2021）的双重身份回顾 2006、2013、2018 年三卷年鉴的主题设定、章节实证案例与九十年学科史脉络。 |
 
 > [!sample-panel]- 样本与材料快照
@@ -148,7 +142,7 @@ issuing_organization: ""
 > |----------|------|
 > | **文本样本** | 三卷《世界教育年鉴》（WYB 2006《引导知识经济》、WYB 2013《教育者、专业主义与政治》、WYB 2018《教育的不均衡时空》），并对照 WYB 2012、2019、2022 及 1947 年以来年鉴史料。 |
 > | **记忆文本样本** | 三段个人专业经历的第三人称记忆文本：2002 年哈萨克斯坦（[[PISA\|国际学生评估项目]]，Programme for International Student Assessment，PISA 推介）、2009 年北欧罗斯基勒研讨会（[[Bologna Process\|博洛尼亚进程]]与[[Lifelong Learning\|终身学习]]）、2021 年 3 月墨尔本新冠封控（澳大利亚教育部长演讲）。 |
-> | **气候与时代[[Document\|文献]]** | 政府间气候变化专门委员会（Intergovernmental Panel on Climate Change, IPCC, 2023）第六次评估综合报告、[[Dipesh Chakrabarty\|迪佩什·查克拉巴蒂]]（Dipesh Chakrabarty）的历史气候四论题（Chakrabarty, 2009）、阿米塔夫·高希（Amitav Ghosh; Ghosh, 2016）、[[Donna Haraway\|唐娜·哈拉维]]（Donna Haraway; Haraway, 2016）与[[Hannah Arendt\|汉娜·阿伦特]]（Hannah Arendt; Arendt, 1973）等著作。 |
+> | **气候与时代文献** | 政府间气候变化专门委员会（Intergovernmental Panel on Climate Change, IPCC, 2023）第六次评估综合报告、[[Dipesh Chakrabarty\|迪佩什·查克拉巴蒂]]（Dipesh Chakrabarty）的历史气候四论题（Chakrabarty, 2009）、阿米塔夫·高希（Amitav Ghosh; Ghosh, 2016）、[[Donna Haraway\|唐娜·哈拉维]]（Donna Haraway; Haraway, 2016）与[[Hannah Arendt\|汉娜·阿伦特]]（Hannah Arendt; Arendt, 1973）等著作。 |
 
 ---
 
@@ -175,7 +169,7 @@ issuing_organization: ""
 > 比较教育长期将民族国家视作静止的情境背景与线性舞台，这一预设难以回应全球化与人类世引发的剧变，研究视角必须转向关注行动者位置与多重时空的[[Educational Space|教育空间]]。
 
 > [!sub-claim] 1. 传统比较研究把国家当成静止背景，服务于人类最优的竞争逻辑
-> [!warrant]- 抽象[[Situative Perspective|情境观]]如何限制比较教育对人类世的回应
+> [!warrant]- 抽象情境观如何限制比较教育对人类世的回应
 > - **科学比较的简化机制** 自 19 世纪末以来，比较教育学者充当观看者（see'rs），在跨国考察中对照所见与所知，将异域经验转译为服务本国学校改革的政策建议，把构成教育的关系、事件与系统简化为抽象情境（Cowen, 2018a）。
 > - **数字抽离的早期历史警示** 1830 年代曼彻斯特统计学会的历史比较研究已经表明，追求数字客观性的抽离立场往往“蒙蔽社会科学家使其看不清自身工作的危险主观性”，将研究者锁定在“自身尚未察觉的保守政治立场之中”（Selleck, 1989, p. 12）。
 > - **人类例外论与民族国家牢笼** 尽管拉普利与小松（Rappleye & Komatsu, 2020）以及西洛娃（Silova, 2021）已开启气候变化的比较教育研究，但相较于应用型科学比较，这类研究仍属涓滴。主流传统继续肯定[[Enlightenment|启蒙运动]]关于最佳路径与追求最优的假设，将人类置于其他有情生命之上、将一部分人置于另一部分人之上，并在民族国家领土叙事（Ghosh, 2016; Seddon, 2014）中将学校窄化为成本效益、科学、技术、工程与数学（Science, Technology, Engineering, and Mathematics, [[STEM Education|STEM]]）注册率与国际竞争优势。
@@ -198,7 +192,7 @@ issuing_organization: ""
 ---
 
 > [!claim|step] 论证步骤二　国际比较已变成排名治校的工具，但全球标准落地时会遭本土经验抵制
-> 借助对 WYB 2006 的重读与 2002 年哈萨克斯坦记忆文本，比较研究中的数字指标已演变为超国家软治理工具，试图通过文化性拥抱重塑[[National Education|国民教育]]体系，却在实际落地时遭遇深厚的本土社会叙事抵抗。
+> 借助对 WYB 2006 的重读与 2002 年哈萨克斯坦记忆文本，比较研究中的数字指标已演变为超国家软治理工具，试图通过文化性拥抱重塑国民教育体系，却在实际落地时遭遇深厚的本土社会叙事抵抗。
 
 > [!sub-claim] 1. 比较教育用一百年时间从“理解他国”滑向了用分数“测量他国”
 > [!phase] 比较教育知识建构计划的历史演进（Nóvoa & Yariv-Marshal, 2003）
@@ -217,12 +211,12 @@ issuing_organization: ""
 >
 > - **2000 年代：测量他者**
 >
->   伴随《[[A Nation at Risk 1983|国家在危机中]]》（*A Nation at Risk*）以来对教育效率与质量的追逐以及欧洲化进程，审计与奇观化统计指标催生了永恒比较逻辑。以 PISA 为代表的知识规制技术，将绩效基准包装为“显而易见且自然”的[[Problem Solving|问题解决]]方案（Nóvoa & Yariv-Marshal, 2003, pp. 423–428），无需硬法即可使[[EU|欧盟]]等超国家政治干预获得合法性，并将变化中的情境降格为等待技术解决的问题（Cowen, 2018b），却忽略了由[[Governing by Numbers|数字治理]]反过来激化的[[Geopolitics|地缘政治]]冲突（Tröhler, 2022）。
+>   伴随《[[A Nation at Risk 1983|国家在危机中]]》（*A Nation at Risk*）以来对教育效率与质量的追逐以及欧洲化进程，审计与奇观化统计指标催生了永恒比较逻辑。以 PISA 为代表的知识规制技术，将绩效基准包装为“显而易见且自然”的问题解决方案（Nóvoa & Yariv-Marshal, 2003, pp. 423–428），无需硬法即可使[[EU|欧盟]]等超国家政治干预获得合法性，并将变化中的情境降格为等待技术解决的问题（Cowen, 2018b），却忽略了由[[Governing by Numbers|数字治理]]反过来激化的[[Geopolitics|地缘政治]]冲突（Tröhler, 2022）。
 
 > [!sub-claim] 2. 哈萨克斯坦校长拒绝用俄语开会，打断了单向的国际测评推广
 > [!case] 2002 年哈萨克斯坦阿拉木图 PISA 推介工作坊
 > - **现场情境** 二月的繁星闪耀在积雪覆盖的外伊犁阿拉套山（Zailiysky Alatau）上空，[[Open Society Institute|开放社会研究所]]（Open Society Institute）的司机将外方顾问送抵昔日苏联共产党中央执委会开会的宏伟宾馆，大理石厅堂冷清而空旷，热水管道发出撞击声。
-> - **软治理的诱惑现场** 次日清晨，前[[OECD|经济合作与发展组织]]（Organisation for Economic Co-operation and Development, OECD）官员汤姆·亚历山大（[[Theory of Mind|Tom]] Alexander）坐在长桌主位向哈萨克斯坦推介 PISA；随后澳洲学者介绍了本国[[Outcomes-based Education|结果导向课程]]与评估改革，当即辨识出这种面向新独立国家的软治理逻辑。面对连篇累牍的信息图表，在场的 80 名中小学校长、大学学者与官僚流露出兴奋与期待，相信 PISA 将向世界展示哈萨克斯坦与苏联时期学校教育的优异水准。随后汤姆飞回欧洲。
+> - **软治理的诱惑现场** 次日清晨，前[[OECD|经济合作与发展组织]]（Organisation for Economic Co-operation and Development, OECD）官员汤姆·亚历山大（Tom Alexander）坐在长桌主位向哈萨克斯坦推介 PISA；随后澳洲学者介绍了本国[[Outcomes-based Education|结果导向课程]]与评估改革，当即辨识出这种面向新独立国家的软治理逻辑。面对连篇累牍的信息图表，在场的 80 名中小学校长、大学学者与官僚流露出兴奋与期待，相信 PISA 将向世界展示哈萨克斯坦与苏联时期学校教育的优异水准。随后汤姆飞回欧洲。
 > - **语言政治触发的断裂** 同年 9 月的第四次工作坊在市区举行，秋色宜人，地毯、圆桌、大白纸与投影幕营造出携手合作的融洽氛围，直到哈萨克族校长们拒绝使用俄语发言，而现场又完全没有哈萨克语翻译，合作瞬间停滞。软治理从来都是一场双向博弈。
 
 > [!warrant]- WYB 2006《引导[[Knowledge-Based Economy|知识经济]]》与社会化建构的约束机制
@@ -303,7 +297,7 @@ issuing_organization: ""
 > [!citation-card] 比较教育百年计划的断裂与人类世转向
 > 过去，比较教育曾试图通过学校教育来理解、认识并塑造“他国”，借此缓和国内外动荡的“敌我”关系。但到了 2000 年代，“测量他国”把比较变成了国际治理的工具，反而削弱了教育化解冲突的能力。面对人类世的生存危机，比较教育的核心任务应当转向“支持他者”，把所有人与万物都看作休戚与共的“我们”。
 >
-> *Historically, comparative education projects attempted to understand, know and [[Construct|construct]] the other, using schooling to mitigate fickle us-them relations in and between countries. But the 2000s project, ‘measuring the other’ offered comparison as a mode of governing internationally and reduced the capacity of education to mediate belligerent relations. Facing Anthropocene, the critical knowledge-building project becomes ‘supporting the other’ as the ‘we’ of species-being.*
+> *Historically, comparative education projects attempted to understand, know and construct the other, using schooling to mitigate fickle us-them relations in and between countries. But the 2000s project, ‘measuring the other’ offered comparison as a mode of governing internationally and reduced the capacity of education to mediate belligerent relations. Facing Anthropocene, the critical knowledge-building project becomes ‘supporting the other’ as the ‘we’ of species-being.*
 
 > [!citation-card] “社会化建构”作为文化性拥抱治理
 > 社会化建构是一种“拥抱式治理”：先用愿景去吸引，再用规矩把人套牢。这种治理靠文化起作用，它按叙事主导者想要的方式塑造人心，从而决定这套治理体制如何运转、谁能从中得利。
