@@ -6459,6 +6459,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/concepts/comparative-education/Cassandra Statement.md",
         "wiki/persons/uk/Michael Barber.md"
       ],
       "title": ""
@@ -16437,6 +16438,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/concepts/comparative-education/Cassandra Statement.md",
         "wiki/concepts/comparative-education/Development Turn in Comparative Education.md",
         "wiki/facts/us/Comparative Education Center at Chicago 1958.md",
         "wiki/facts/us/Economics of Education Movement.md"
@@ -27227,6 +27229,14 @@
       ],
       "title": ""
     },
+    "Cowen & Kim, 2023": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/comparative-education/Cassandra Statement.md"
+      ],
+      "title": ""
+    },
     "Cowen 1996, 2000": {
       "doi": "",
       "isbn": "",
@@ -27320,7 +27330,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
+        "wiki/concepts/comparative-education/Cassandra Statement.md"
       ],
       "title": "Ancestral Voices, Policy Superglue, and Cassandra: An Optimistic Note About Comparative Education"
     },
@@ -27330,6 +27341,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/concepts/comparative-education/Educated Identity.md",
+        "wiki/concepts/comparative-education/Major Silences.md",
         "wiki/concepts/sociology-of-education/Totally Pedagogised Society.md"
       ],
       "title": "Edging Closer to the Hero, the Barbarian, and the Stranger"
@@ -27355,7 +27367,8 @@
       "doi": "https://doi.org/10.1080/03050068.2013.871834",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
+        "wiki/concepts/comparative-education/Major Silences.md"
       ],
       "title": "Comparative education: Stones, Silences, and Siren Songs"
     },
@@ -36077,6 +36090,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md",
+        "wiki/concepts/comparative-education/Cassandra Statement.md",
         "wiki/facts/global/UNESCO.md"
       ],
       "title": "Humanism and Democracy in Comparative Education"
@@ -62709,7 +62723,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
-        "wiki/concepts/comparative-education/Educated Identity.md"
+        "wiki/concepts/comparative-education/Educated Identity.md",
+        "wiki/concepts/comparative-education/Solutions-Comparative-Education.md"
       ],
       "title": "General Education in a Changing World"
     },
@@ -72091,6 +72106,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/concepts/comparative-education/Educated Identity.md",
+        "wiki/concepts/comparative-education/Solutions-Comparative-Education.md",
         "wiki/concepts/curriculum/Outcomes-based Education.md"
       ],
       "title": "General Education in a Changing World"
@@ -103611,6 +103627,30 @@
       ],
       "title": ""
     },
+    "Robert Cowen, 2010": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/comparative-education/Cassandra Statement.md"
+      ],
+      "title": ""
+    },
+    "Robert Cowen, 2014a": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/comparative-education/Major Silences.md"
+      ],
+      "title": ""
+    },
+    "Robert Cowen, 2014b": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/comparative-education/Solutions-Comparative-Education.md"
+      ],
+      "title": ""
+    },
     "Robert Cowen, 2023": {
       "doi": "",
       "isbn": "",
@@ -114377,7 +114417,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
+        "wiki/concepts/comparative-education/Major Silences.md"
       ],
       "title": "Religion and Education from a Comparative and International Perspective: Issues, Tensions and Possibilities"
     },
@@ -122196,14 +122237,6 @@
       ],
       "title": ""
     },
-    "Terri Seddon, 2023": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
-      ],
-      "title": ""
-    },
     "Terrin & Triventi, 2023": {
       "datasets": [
         "metax:S0673"
@@ -125079,6 +125112,14 @@
         "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md"
       ],
       "title": "Education, Curriculum and Nation-Building: Contributions of Comparative Education to the Understanding of Nations and Nationalism"
+    },
+    "Tröhler, 2023b": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/comparative-education/Cassandra Statement.md"
+      ],
+      "title": ""
     },
     "Tsai & Liu, 2005": {
       "doi": "",
@@ -128058,6 +128099,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Cowen_2023_CE.md",
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Yan_2025_JCS.md",
+        "wiki/concepts/comparative-education/Major Silences.md",
         "wiki/facts/hong-kong/National Security Law.md",
         "wiki/persons/uk/Paul Morris.md",
         "wiki/theories/comparative-education/Nation Building through Education.md"

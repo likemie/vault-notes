@@ -6,6 +6,10 @@ aliases:
 summary: "罗伯特·考恩用来批判当代结果导向比较教育的概念，指以国际大规模测试和效率测量为核心、旨在提供直接政策解决方案而抽空文化与转移复杂性理解的研究取向。"
 type: concept
 domain: "comparative-education"
+related_count: 1
+related_level: 0
+related_stars: "☆"
+related_color: "#e5e7eb"
 tags:
   - subject/comparative-education
   - theme/educational-governance
@@ -15,7 +19,7 @@ related_arguments:
 confidence: high
 status: draft
 created: '2026-12-10'
-updated: '2026-12-10'
+updated: 2026-12-10
 ---
 
 > [!def] Solutions-Comparative-Education

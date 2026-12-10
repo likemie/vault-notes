@@ -497,6 +497,8 @@
     "path": "wiki/concepts/comparative-education/Agendas of Attention.md",
     "aliases": [
       "注意力议程",
+      "行动议程",
+      "Agendas of Action",
       "在场与缺席",
       "在场与缺席的政治"
     ]
@@ -653,6 +655,16 @@
       "品牌识别蜂窝模型",
       "Dentsu Honeycomb Model",
       "Honeycomb Model of Brand Identity"
+    ]
+  },
+  {
+    "title": "Cassandra Statement",
+    "type": "concept",
+    "path": "wiki/concepts/comparative-education/Cassandra Statement.md",
+    "aliases": [
+      "卡珊德拉式警告",
+      "卡珊德拉陈述",
+      "未来警讯"
     ]
   },
   {
@@ -1572,6 +1584,16 @@
     ]
   },
   {
+    "title": "Major Silences",
+    "type": "concept",
+    "path": "wiki/concepts/comparative-education/Major Silences.md",
+    "aliases": [
+      "重大沉默",
+      "学科重大沉默",
+      "冷议题"
+    ]
+  },
+  {
     "title": "Meditative Mode of Governance",
     "type": "concept",
     "path": "wiki/concepts/comparative-education/Meditative Mode of Governance.md",
@@ -2327,6 +2349,15 @@
       "硬事实软权力",
       "事实软实力",
       "Soft Governance by Hard Facts"
+    ]
+  },
+  {
+    "title": "Solutions-Comparative-Education",
+    "type": "concept",
+    "path": "wiki/concepts/comparative-education/Solutions-Comparative-Education.md",
+    "aliases": [
+      "解决方案比较教育",
+      "方案导向比较教育"
     ]
   },
   {

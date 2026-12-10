@@ -51,6 +51,7 @@ related_concepts:
   - "[[Public-Private Partnership]]"
   - "[[Evidence-Based Policy-Making]]"
   - "[[Comparative Turn in Education Policy]]"
+  - "[[Student Attitude]]"
   - "[[21st Century Skills and Competencies Discourse]]"
   - "[[New Public Management]]"
   - "[[Evaluation Research]]"
@@ -68,6 +69,7 @@ related_concepts:
   - "[[Geopolitics]]"
   - "[[Knowledge Production]]"
   - "[[Transnational Education]]"
+  - "[[Agendas of Attention]]"
   - "[[Discourse]]"
   - "[[Learning Knowledge and Policy Knowledge]]"
   - "[[Habitus]]"
@@ -147,14 +149,14 @@ sources:
 part_of:
 status: draft
 created: 2026-10-26
-updated: 2026-11-21
+updated: 2026-12-10
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Xie_Li_Huang_2021_GEO"
 argument_key: "Argument_Xie_Li_Huang_2021_GEO"
 argument_display_title: "全球药方还是特洛伊木马? PISA的教育政策效应批判——一份基于教育政策社会学视角的文献报告"
 argument_kind: "journal-article"
-argument_related_count: 114
+argument_related_count: 116
 argument_related_level: 11
 argument_related_stars: "💎💎💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -283,7 +285,7 @@ issuing_organization: ""
 > [!taxonomy] 国际比较测评的三类感知反应（Steiner-Khamsi, 2003）
 > - **丑闻化（Scandalization）** 传统教育强国遭遇意外挫败，大众媒介与政界将低迷排名渲染为国家危机。
 > - **荣誉化（Glorification）** 优异表现国家将高排位树立为国家自豪感来源，证明既有路线的正确性。
-> - **无动于衷（Indifference）** 部分主权国家因国内政治生态、文化自足或教育共识，对跨国排名采取冷处理或脱敏态度。
+> - **无动于衷（Indifference）** 部分主权国家因国内政治生态、文化自足或教育共识，对跨国排名采取冷处理或脱敏[[Student Attitude|态度]]。
 
 > [!sub-claim] 1. 成绩落差国家将 PISA 指标直接作为国内体制改革的蓝图
 
@@ -395,7 +397,7 @@ issuing_organization: ""
 > - **规范与原则性信念** 成员共享一套价值追求，为跨国政策干预的合理性提供社会价值基础。
 > - **因果信念** 成员共享一套因果判断框架，分析政策措施与学业产出之间的实质关联。
 > - **有效性检验标准** 成员共享基于统计量化与实证测量的跨国知识判定准则。
-> - **政策企业规划** 共同致力于将专业数据转化为具体政策处方的跨国行动议程。
+> - **政策企业规划** 共同致力于将专业数据转化为具体政策处方的跨国[[Agendas of Attention|行动议程]]。
 
 > [!mechanism-map] 超国家规范趋同压力的生成机制
 > 经合组织依托 PISA 将国际测量专家、技术官僚与各国决策精英吸纳进统一的认知共同体，构建跨越国界的全球认知空间（Haas, 1992）。该共同体将核心素养、绩效监测与标准化问责确立为主流正统[[Discourse|话语]]，并通过量化推导将 PISA 得分与 GDP 增长率紧密绑定。国际排名落后的国家承受巨大的规范趋同压力，不得不接纳经合组织推荐的最佳实践处方，在超国家维度驱动了全球教育政策的表层同质化。

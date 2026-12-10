@@ -47,6 +47,7 @@ related_concepts:
   - "[[Research Literacy]]"
   - "[[Research Scope]]"
   - "[[Fitness for Purpose]]"
+  - "[[Implementation Science]]"
   - "[[Knowledge Transfer]]"
   - "[[Discourse]]"
   - "[[Theoretical Standpoint]]"
@@ -60,6 +61,7 @@ related_concepts:
   - "[[Ontology]]"
   - "[[Reflexivity]]"
   - "[[Boundary Spanner]]"
+  - "[[Student Attitude]]"
   - "[[Performance Indicators]]"
   - "[[Research Problem]]"
   - "[[Conceptual, Instrumental, and Symbolic Use of Research]]"
@@ -96,16 +98,16 @@ part_of:
 status: stable
 confidence: high
 created: 2026-09-17
-updated: 2026-11-11
+updated: 2026-12-10
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Rickinson_2022_EducRes"
 argument_key: "Argument_Rickinson_2022_EducRes"
 argument_display_title: "A framework for understanding the quality of evidence use in education"
 argument_kind: "journal-article"
-argument_related_count: 59
-argument_related_level: 5
-argument_related_stars: "💎⭐⭐"
+argument_related_count: 61
+argument_related_level: 6
+argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
 journal: "Educational Research"
 book_title: ""
@@ -211,7 +213,7 @@ issuing_organization: ""
 ---
 
 > [!claim|step] 论证步骤一　跨领域循证实践普遍缺失使用质量界定，专业判断与系统动态性构成跨界共识基石
-> 卫生保健、社会关照、教育与公共政策四大实践领域的文献普遍聚焦于证据生产与采纳合规，极少显性界定[[Research Utilization\|证据使用]]质量；然而，四大领域的深层实践与实施科学探索一致证实，高质量证据使用绝非[[Technical Rationality\|技术理性]]的机械套用，而是根本依赖一线[[Professional Judgment\|专业判断]]对复杂情境的审慎调适，并深嵌于多层动态系统之中。
+> 卫生保健、社会关照、教育与公共政策四大实践领域的文献普遍聚焦于证据生产与采纳合规，极少显性界定[[Research Utilization\|证据使用]]质量；然而，四大领域的深层实践与[[Implementation Science|实施科学]]探索一致证实，高质量证据使用绝非[[Technical Rationality\|技术理性]]的机械套用，而是根本依赖一线[[Professional Judgment\|专业判断]]对复杂情境的审慎调适，并深嵌于多层动态系统之中。
 
 为了突破教育界长期的技术主义局限，研究团队首先将视线投向卫生保健、社会关照与公共政策等循证实践起步更早的领域，通过跨领域的[[Systematic Review|系统综述]]寻找理论共识。
 
@@ -372,7 +374,7 @@ issuing_organization: ""
 
 > [!quad-grid] 组织使能三大支柱与协同支撑机制
 > - **榜样型领导力**<br>校级领导明确规划愿景并亲身垂范研究在教学中的应用，赋权教研骨干推行分布式领导架构，扮演连接学术界与学校的[[Boundary Spanner\|知识中介者]]角色。（Coldwell et al., 2017; [[Argument_Brown_Greany_2018_LPS\|Brown & Greany, 2018]]; Godfrey, 2019; Cain, 2019）
-> - **[[Reflexivity\|反思性]]组织文化**<br>将证据使用上升为全校制度规范与发展规划，营造鼓励教师批判反思、宽容试验风险并倡导协同探究的心理安全氛围，展现审慎推进循证的战略态度。（Hanscomb & MacBeath, 2003; Stoll et al., 2018; [[Argument_Brown_2017_EducRes\|Brown et al., 2017]]）
+> - **[[Reflexivity\|反思性]]组织文化**<br>将证据使用上升为全校制度规范与发展规划，营造鼓励教师批判反思、宽容试验风险并倡导协同探究的心理安全氛围，展现审慎推进循证的战略[[Student Attitude|态度]]。（Hanscomb & MacBeath, 2003; Stoll et al., 2018; [[Argument_Brown_2017_EducRes\|Brown et al., 2017]]）
 > - **制度化基础架构**<br>在日常排程中刚性保障研讨时间与空间，配置专项预算与校内研究协调员，建立顺畅的外部学术支持渠道与正式/非正式研习规程。（Cain, 2019; BERA, 2014; Tripney et al., 2018）
 > - **多维协同支撑机制**<br>领导示范赋予实践正当性，文化包容激发内在动机，基础架构消除资源与排程瓶颈，三者互构支撑循证实践在学校组织内深层扎根。
 

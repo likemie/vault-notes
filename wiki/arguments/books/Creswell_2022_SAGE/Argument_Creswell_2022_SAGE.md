@@ -7,9 +7,9 @@ title: "Argument_Creswell_2022_SAGE"
 argument_key: "Argument_Creswell_2022_SAGE"
 argument_display_title: "Research Design: Qualitative, Quantitative, and Mixed Methods Approaches"
 argument_kind: "book"
-argument_related_count: 199
-argument_related_level: 19
-argument_related_stars: "💎💎💎💎💎💎⭐"
+argument_related_count: 205
+argument_related_level: 20
+argument_related_stars: "💎💎💎💎💎💎⭐⭐"
 argument_related_color: "#fecdd3"
 book_title: "Research Design: Qualitative, Quantitative, and Mixed Methods Approaches"
 authors:
@@ -74,7 +74,9 @@ related_concepts:
   - "[[Determinism]]"
   - "[[Positivism]]"
   - "[[Problem Solving]]"
+  - "[[Methexis]]"
   - "[[Fitness for Purpose]]"
+  - "[[Student Attitude]]"
   - "[[Independent Variable]]"
   - "[[Epistemology]]"
   - "[[Dependent Variable]]"
@@ -108,9 +110,11 @@ related_concepts:
   - "[[Preregistration]]"
   - "[[Reliability]]"
   - "[[Experimenter Bias]]"
+  - "[[Selection Bias]]"
   - "[[Threats to Internal Validity]]"
   - "[[Threats to External Validity]]"
   - "[[Interaction Effect]]"
+  - "[[Agendas of Attention]]"
   - "[[Researcher as Key Instrument]]"
   - "[[Emergent Design]]"
   - "[[Backyard Research]]"
@@ -122,6 +126,7 @@ related_concepts:
   - "[[Rich and Thick Description]]"
   - "[[Qualitative Generalization]]"
   - "[[Outcomes-based Education]]"
+  - "[[Typicality]]"
 related_theories:
   - "[[Social Justice Theory]]"
   - "[[Phenomenology]]"
@@ -194,6 +199,7 @@ related_methods:
   - "[[Multivariate Analysis of Variance]]"
   - "[[Audiovisual, Social Media, and Digital Materials]]"
   - "[[Memos]]"
+  - "[[Thematic Analysis]]"
   - "[[Qualitative Observation]]"
   - "[[Focus Group]]"
   - "[[Transcription in Qualitative Research]]"
@@ -229,7 +235,7 @@ sources:
 part_of: ""
 status: draft
 created: 2026-05-30
-updated: 2026-11-11
+updated: 2026-12-10
 year: 2022
 doi: ""
 citation_aliases:
@@ -380,7 +386,7 @@ citation_aliases:
 > |---|---|---|---|---|
 > | **核心信念** | 决定论：原因可能决定结果；还原论：将观念缩约为小的离散集进行检验 | 理解：个体寻求对生活世界的理解；主观意义通过社会和历史互动形成 | 政治性：研究必须与政治议程交织以对抗社会压迫 | 关注行动后果：以"什么有效"和[[Problem Solving\|问题解决]]为核心 |
 > | **知识观** | 知识是推测性的，绝对真理无法被找到；证据总是不完美的 | 意义是多样的、多元的；研究者寻找复杂性而非窄化范畴 | 研究应为边缘群体发声，提升意识，推进变革 | 真理是当下有效的；不基于心灵独立与心灵内部的双重性 |
-> | **方法论倾向** | 量化为主：从理论出发→收集数据→支持或反驳→修正再检验 | 质性为主：归纳式，从数据中生成意义模式，不预设理论 | 质性或混合：研究者与参与者协作，参与者可参与问题设计、数据收集和分析 | 混合方法：以研究问题为中心，自由选择最[[Fitness for Purpose\|适合目的]]的方法 |
+> | **方法论倾向** | 量化为主：从理论出发→收集数据→支持或反驳→修正再检验 | 质性为主：归纳式，从数据中生成意义模式，不预设理论 | 质性或混合：研究者与参与者协作，参与者可[[Methexis\|参与问题]]设计、数据收集和分析 | 混合方法：以研究问题为中心，自由选择最[[Fitness for Purpose\|适合目的]]的方法 |
 > | **思想来源** | 19 世纪 Comte, Mill, Durkheim, Newton, Locke；Phillips and Burbules (2000) | Berger and Luckmann (1967)；Lincoln and Guba (1985)；Crotty (1998) | Marx, Adorno, Marcuse, Habermas, [[Paulo Freire\|Freire]]；Fay (1987)；Mertens (2009, 2010) | Peirce, James, Mead, Dewey；Cherryholmes (1992)；Morgan (2007) |
 > | **研究者姿态** | 客观性：必须审查方法和结论中的偏差；信效度标准重要 | 自我定位：承认自身背景塑造解释；在研究中定位自身 | 合作性：不进一步边缘化参与者；提供发声和变革议程 | 自由选择：不受制于任一哲学体系；多元方法收集数据 |
 > | **典型应用** | [[Experimental Research\|实验研究]]、[[Survey Research\|调查研究]] | 民族志、现象学、扎根理论、叙事研究 | 参与式行动研究、批判民族志、[[Feminist Research\|女性主义研究]] | 混合方法研究 |
@@ -419,7 +425,7 @@ citation_aliases:
 > |---|---|---|---|
 > | **问题类型** | 预设的（Predetermined） | 预设与涌现兼有 | 涌现的（Emerging） |
 > | **提问方式** | 基于工具的封闭式问题 | 开放与封闭兼有 | 开放式问题 |
-> | **数据形式** | 表现数据、态度数据、观察数据、人口统计数据 | 利用所有可能性的多种数据形式 | 访谈数据、观察数据、[[Qualitative Documents\|文件数据]]、视听数据 |
+> | **数据形式** | 表现数据、[[Student Attitude\|态度]]数据、观察数据、人口统计数据 | 利用所有可能性的多种数据形式 | 访谈数据、观察数据、[[Qualitative Documents\|文件数据]]、视听数据 |
 > | **分析方式** | 统计分析 | 统计分析与文本分析 | 文本与图像分析 |
 > | **解释方式** | 统计解释 | 跨数据库解释 | 主题、模式与解释 |
 
@@ -1322,7 +1328,7 @@ Creswell & Creswell 建议，理想格式是将三类问题分别写入不同章
 > | 对照组 | 无或非等价 | 有但非等价 | 有且等价（随机分配保证） | 自身为对照（A-B-A） |
 > | [[Internal Validity\|内部效度]] | 最低 | 中等 | 最高 | 中等（依赖视觉分析） |
 > | 典型设计 | 一次性个案、单组前[[Pre-test and Post-test\|后测]]、静态组比较 | 非等价对照组前后测、中断时间序列 | 前后测对照组、仅后测对照组、[[Solomon Four-Group Design\|Solomon 四组]] | A-B-A、多基线 |
-> | 核心局限 | 无法排除历史/成熟等替代解释 | 选择偏差无法完全排除 | 生态效度可能受限 | 外部效度有限（N 小） |
+> | 核心局限 | 无法排除历史/成熟等替代解释 | [[Selection Bias\|选择偏差]]无法完全排除 | 生态效度可能受限 | 外部效度有限（N 小） |
 > | 适用情境 | 初步探索、教学演示 | 无法随机化的实地研究（学校、医院） | 实验室研究、可随机分配的干预 | 特殊教育、行为干预、临床个案 |
 >
 > Source: Creswell & Creswell, 2022, Ch8, Examples 8.1–8.4
@@ -1420,7 +1426,7 @@ Creswell 在此做了一个关键的层次区分：内部效度与外部效度�
 > | 11 | 是否提及了数据的呈现方式——如表格、图形和图示？ |
 > | 12 | 是否对数据进行了编码？ |
 > | 13 | 是否识别了主题？ |
-> | 14 | 是否指定了解释分析的基础（个人经验、文献、问题、行动议程）？ |
+> | 14 | 是否指定了解释分析的基础（个人经验、文献、问题、[[Agendas of Attention\|行动议程]]）？ |
 > | 15 | 是否引用了多种策略来验证研究发现？ |
 > | 16 | 是否提及了研究的成果（发展理论、提供主题的复杂图景）？ |
 
@@ -1451,7 +1457,7 @@ Creswell 在此做了一个关键的层次区分：内部效度与外部效度�
 
 **第二步：选择研究设计——[[Descriptive Methods|描述性方法]]还是[[Analytic Framework|分析框架]]。** 这一区分是全书质性方法部分最核心的方法论贡献。
 
-[[Descriptive Methods|描述性方法]]是基础性分析路径：贴近数据语言、使用有限框架解释、将信息归类为主题。它被 APA 认定为独立的质性方法类型(Levitt et al., 2018)，也称”主题分析”（thematic analysis）或”描述性分析”(Braun & Clark, 2006; Sandelowski, 2000, 2010)。其三大维度是：基于参与者日常语言、较少理论解释、最大变异度抽样(p.196)。
+[[Descriptive Methods|描述性方法]]是基础性分析路径：贴近数据语言、使用有限框架解释、将信息归类为主题。它被 APA 认定为独立的质性方法类型(Levitt et al., 2018)，也称”[[Thematic Analysis|主题分析]]”（thematic analysis）或”描述性分析”(Braun & Clark, 2006; Sandelowski, 2000, 2010)。其三大维度是：基于参与者日常语言、较少理论解释、最大变异度抽样(p.196)。
 
 > [!quote|notitle]
 > “一种质性设计的[[Descriptive Methods\|描述性方法]]是研究者贴近数据、使用有限框架和解释来解释数据、并将信息归类为主题的分析方式。”
@@ -1751,7 +1757,7 @@ Creswell & Creswell 提出混合方法研究的六个定义性特征，从核心
 > | **团队特征** | 双重专长团队 | 跨学科+[[National Institutes of Health\|NIH]]资助 | 跨国跨机构大型团队 | 单一研究者 |
 > | **复杂度** | ★★☆ | ★★★ | ★★★★★ | ★★★☆ |
 >
-> 规律：研究复杂度与研究问题的广度和情境特殊性成正比。聚敛式适合已有明确变量和构念域的领域；序列设计适合探索机制或开发工具；复杂设计适合大规模跨文化项目；理论框架嵌入适合有明确社会变革导向的研究。
+> 规律：研究复杂度与研究问题的广度和情境[[Typicality|特殊性]]成正比。聚敛式适合已有明确变量和构念域的领域；序列设计适合探索机制或开发工具；复杂设计适合大规模跨文化项目；理论框架嵌入适合有明确社会变革导向的研究。
 
 ## 来源
 

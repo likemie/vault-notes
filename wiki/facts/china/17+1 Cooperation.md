@@ -12,7 +12,7 @@ subtype: program
 region: china
 fact_region: "china"
 fact_kind: "program"
-fact_related_count: 10
+fact_related_count: 11
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -29,6 +29,7 @@ tags:
 related_concepts:
   - "[[Scientific Mobility]]"
   - "[[Classical Geopolitics]]"
+  - "[[Agendas of Attention]]"
   - "[[Geopolitics]]"
   - "[[Study Abroad]]"
   - "[[Discourse]]"
@@ -46,7 +47,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-19
-updated: 2026-11-11
+updated: 2026-12-10
 ---
 
 ---
@@ -83,7 +84,7 @@ updated: 2026-11-11
 >
 >   年度首脑峰会制度化运行，布加勒斯特纲要与里加倡议先后落地，双边经贸额显著攀升。
 >   - **2012年** 首届华沙峰会宣布建立16+1合作平台，设立中东欧专项合作基金。
->   - **2014年** “中国—中东欧国家高校联合会”正式挂牌，教育科研交流纳入多边行动议程。
+>   - **2014年** “中国—中东欧国家高校联合会”正式挂牌，教育科研交流纳入多边[[Agendas of Attention|行动议程]]。
 >
 > - **2019–2020年 — 扩员升格与地缘阻力显现期（17+1格局）**
 >

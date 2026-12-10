@@ -12,7 +12,7 @@ subtype: organization
 region: global
 fact_region: "global"
 fact_kind: "organization"
-fact_related_count: 20
+fact_related_count: 25
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dcfce7"
@@ -32,10 +32,13 @@ related_concepts:
   - "[[Peer Pressure]]"
   - "[[Transnational Education]]"
   - "[[Paradigm]]"
+  - "[[Agendas of Attention]]"
   - "[[Performance Indicators]]"
   - "[[Discourse]]"
   - "[[South-South Cooperation]]"
-related_theories: []
+  - "[[Lifelong Learning]]"
+related_theories:
+  - "[[Human Capital Theory]]"
 related_methods:
   - "[[Peer Debriefing]]"
 related_instruments: []
@@ -43,6 +46,7 @@ related_persons:
   - "[[Kenneth King]]"
 related_facts:
   - "[[OECD]]"
+  - "[[Organisations of the World of Work]]"
   - "[[Organisation for European Economic Co-operation]]"
   - "[[International Development Targets]]"
   - "[[Millennium Development Goals]]"
@@ -50,19 +54,20 @@ related_facts:
   - "[[World Bank]]"
   - "[[International Monetary Fund]]"
   - "[[UNESCO]]"
+  - "[[Education for All]]"
 related_arguments:
   - "[[Argument_King_2007_CE]]"
   - "[[Argument_Nordtveit_2011_IJED]]"
 confidence: high
 status: active
 created: 2026-11-06
-updated: 2026-11-19
+updated: 2026-12-10
 ---
 
 ---
 
 > [!claim] 核心定位
-> [[OECD|经合组织]]发展援助委员会（Development Assistance Committee, DAC）是[[OECD|经济合作与发展组织]]旗下专责官方发展援助政策协调、质量审查与数据统计的核心常设论坛，汇聚全球主要西方主权捐助国（被称作“捐助国俱乐部”）。该机构通过制定官方发展援助（Official Development Assistance, ODA）核算规则与跨国[[Peer Debriefing|同行审议]]，在重构全球发展议程与教育量化治理标准中发挥了决定性的制度枢纽功能。[[Argument_King_2007_CE|(King, 2007, pp. 378, 381–383)]]
+> [[OECD|经合组织]]发展援助委员会（Development Assistance Committee, DAC）是[[OECD|经济合作与发展组织]]旗下专责官方发展援助政策协调、质量审查与数据统计的核心常设论坛，汇聚全球主要西方主权捐助国（被称作“捐助国俱乐部”）。该机构通过制定官方发展援助（Official Development Assistance, [[Organisations of the World of Work|ODA]]）核算规则与跨国[[Peer Debriefing|同行审议]]，在重构全球发展议程与教育量化治理标准中发挥了决定性的制度枢纽功能。[[Argument_King_2007_CE|(King, 2007, pp. 378, 381–383)]]
 
 > [!org-context] 机构背景
 > - **成立时间 / 创设背景** 1960 年初设为[[Organisation for European Economic Co-operation|欧洲经济合作组织]]（OEEC）的发展援助组（DAG），1961 年随着 OECD 正式成立改组为发展援助委员会。创设契机在于协调西方阵营在冷战时期的对外资本与技术援助，优化国际收支并确立统一的援助统计标准。
@@ -113,7 +118,7 @@ updated: 2026-11-19
 > - **官方发展援助（ODA）统计报告** 每年发布全球官方发展援助流向公报与《发展合作报告》（*Development Co-operation Report*）。
 > - **债权人报告系统（CRS）数据库** 收录成员国具体到项目级别的援助支出明细，支持[[Transnational Education|跨国教育]]与社会领域投资测算。
 > - **《塑造21世纪》政策纲领** 1996 年提出的国际开发目标开创了全球发展量化指标管制的现代[[Paradigm|范式]]。[[Argument_King_2007_CE|(King, 2007, pp. 381–382)]]
-> - **援助有效性系列宣言** 研制《巴黎宣言》（2005）与《阿克拉行动议程》（2008）等跨国援助协调行为准则。
+> - **援助有效性系列宣言** 研制《巴黎宣言》（2005）与《阿克拉[[Agendas of Attention|行动议程]]》（2008）等跨国援助协调行为准则。
 
 > [!citation-card] 捐助国俱乐部对全球发展议程的重组
 > 经合组织发展援助委员会在 1996 年发布的《塑造21世纪》报告，构成了国际发展治理史上的转折点。这个由西方主权捐助国组成的技术官僚机构，通过高度选择性的减法，将教育领域原本由[[UNESCO|联合国教科文组织]]界定的包含技能、成人扫盲与教育质量在内的多元愿景，压缩为易于统计的两项初等[[Performance Indicators|教育指标]]。DAC 成功地将富国俱乐部的内部援助考核偏好，转变为支配整个受援世界的跨国制度框架。[[Argument_King_2007_CE|(King, 2007, pp. 381–383)]]
@@ -151,13 +156,13 @@ updated: 2026-11-19
 > > [!axis] 全球教育议程的极简化窄化争议
 > > DAC 1996 年《塑造21世纪》报告将教育目标单向压缩为普及初等教育与初中等性别均等两项指标，引发严重挤出效应。
 > >
-> > - **批判观点（[[Argument_King_2007_CE|King, 2007]]）** 批评 DAC 的技术官僚剪裁边缘化了职业技术培训、高等教育与终身学习，迫使受援国财政单一扎堆于小学阶段，扭曲了国家长远的人力资本结构。[[Argument_King_2007_CE|(King, 2007, pp. 381–383, 387–389)]]
+> > - **批判观点（[[Argument_King_2007_CE|King, 2007]]）** 批评 DAC 的技术官僚剪裁边缘化了职业技术培训、高等教育与[[Lifelong Learning|终身学习]]，迫使受援国财政单一扎堆于小学阶段，扭曲了国家长远的[[Human Capital Theory|人力资本]]结构。[[Argument_King_2007_CE|(King, 2007, pp. 381–383, 387–389)]]
 > > - **DAC 政策逻辑** 辩称在资源有限情境下，基础教育具有最高的社会回报率与减贫拉动效应，明确量化指标有利于集中全球政治意愿与衡量履约进展。
 
-> [!citation-card] 金（Kenneth King）论捐助国俱乐部对全球教育目标的二次窄化
+> [!citation-card] 金（[[Kenneth King]]）论捐助国俱乐部对全球教育目标的二次窄化
 > 经合组织发展援助委员会的官僚选择过程，不仅将宗迪恩大会所包含的丰富成人扫盲与生活技能目标删减殆尽，更排除了对中等与高等教育的任何资金支持。这种极简主义的指标规训，使受援国在整个千年发展目标周期内陷入了只见初等教育而忽视全面发展的制度性困局。肯尼斯·金（[[Argument_King_2007_CE|King, 2007, pp. 387–389]]）
 >
-> *The DAC's minimalist selection of two primary-level targets effectively dismantled the broader vision of education for all. By systematically excluding secondary, vocational and higher education, the donors' committee imposed a severely constrained policy agenda on developing countries.*
+> *The DAC's minimalist selection of two primary-level targets effectively dismantled the broader vision of [[Education for All|education for all]]. By systematically excluding secondary, vocational and higher education, the donors' committee imposed a severely constrained policy agenda on developing countries.*
 
 ---
 

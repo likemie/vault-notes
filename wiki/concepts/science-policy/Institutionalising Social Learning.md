@@ -9,7 +9,7 @@ aliases:
 summary: "在复杂公共治理与转型政策中，通过多方参与、共同愿景塑造与反思性试验实现集体认知汇合的制度化过程"
 type: concept
 domain: "science-policy"
-related_count: 11
+related_count: 16
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -22,10 +22,13 @@ tags:
 related_concepts:
   - "[[Wicked Problem]]"
   - "[[Scientific Uncertainty]]"
+  - "[[Mimesis]]"
   - "[[Unit of Analysis]]"
   - "[[Self-Efficacy]]"
   - "[[Document]]"
   - "[[Discourse]]"
+  - "[[Agendas of Attention]]"
+  - "[[Learning Strategies]]"
   - "[[Mission-Oriented Innovation Policy]]"
 related_theories:
   - "[[Social Learning Theory]]"
@@ -34,22 +37,24 @@ related_arguments:
 related_methods:
   - "[[Participatory Research]]"
 related_persons:
+  - "[[Randall Collins]]"
+  - "[[Edmund Burke]]"
   - "[[Albert Bandura]]"
 confidence: medium
 status: draft
 created: 2026-10-03
-updated: 2026-11-03
+updated: 2026-12-10
 ---
 
 ---
 
 > [!def] Institutionalising Social Learning
-> **制度化社会学习（Institutionalising Social Learning）** 是由 R. L. 伊森（R. L. Ison）、K. B. 柯林斯（K. B. Collins）与 P. J. 沃利斯（P. J. Wallis）于 2015 年系统提出的治理理论与学习科学概念，并在伊里斯·万岑伯克（Iris Wanzenböck）等人的研究中被确立为破解[[Wicked Problem|棘手问题]]并推动使命导向政策走向汇合的核心机制。它指面对高度复杂、充斥价值争议与[[Scientific Uncertainty|认知不确定性]]的社会转型挑战时，治理体系超越单向的技术知识传递与专家封闭决策，通过在制度层面搭建包容政策制定者、科研人员、企业与公众的协作平台，借助共同愿景塑造（Collective Visioning）、[[Participatory Research|参与式研究]]与认知框架重构（Framing/Reframing），促使异质行动者在持续互动与试错中达成理解互信与行动汇合的集体学习过程。[[Argument_Wanzenbock_2020_SPP|(Wanzenböck et al., 2020, pp. 477, 481, 487)]]
+> **制度化社会学习（Institutionalising Social Learning）** 是由 R. L. 伊森（R. L. Ison）、K. B. [[Randall Collins|柯林斯]]（K. B. Collins）与 P. J. 沃利斯（P. J. Wallis）于 2015 年系统提出的治理理论与学习科学概念，并在伊里斯·万岑[[Edmund Burke|伯克]]（Iris Wanzenböck）等人的研究中被确立为破解[[Wicked Problem|棘手问题]]并推动使命导向政策走向汇合的核心机制。它指面对高度复杂、充斥价值争议与[[Scientific Uncertainty|认知不确定性]]的社会转型挑战时，治理体系超越单向的技术知识传递与专家封闭决策，通过在制度层面搭建包容政策制定者、科研人员、企业与公众的协作平台，借助共同愿景塑造（Collective Visioning）、[[Participatory Research|参与式研究]]与认知框架重构（Framing/Reframing），促使异质行动者在持续互动与试错中达成理解互信与行动汇合的集体学习过程。[[Argument_Wanzenbock_2020_SPP|(Wanzenböck et al., 2020, pp. 477, 481, 487)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 标识出一种将多元主体的认知交互、反思与协商制度化嵌入公共决策和科技研发全周期的集体学习模式。
 > - **用途** 帮助研究者透视国家重大科技专项与跨部门战略在面临深层价值分歧时，如何通过社会学习机制实现公共问题与技术方案的合法化对齐。
-> - **边界** 严格区别于心理学中[[Albert Bandura|阿尔伯特·班杜拉]]（Albert Bandura）基于个体模仿的[[Social Learning Theory|社会学习理论]]（Social Learning Theory），也不同于单纯的单向科普教育或公关宣传。
+> - **边界** 严格区别于心理学中[[Albert Bandura|阿尔伯特·班杜拉]]（Albert Bandura）基于个体[[Mimesis|模仿]]的[[Social Learning Theory|社会学习理论]]（Social Learning Theory），也不同于单纯的单向科普教育或公关宣传。
 
 > [!citation-card] 通过社会学习驯服棘手挑战
 > 传统观点认为棘手问题具有不可改变的固有性质。而社会学习理论表明，棘手问题能够通过认知框架重构（Framing）被有效驯服。虽然问题本质上依然复杂，但通过针对不同解决方案、社会预期与问题感知的技术与社会学习，各方能够逐步迈向汇合且稳定的治理格局。[[Argument_Wanzenbock_2020_SPP|(Wanzenböck et al., 2020, p. 487)]]
@@ -75,7 +80,7 @@ updated: 2026-11-03
 > [!feature] 制度化社会学习的核心支柱
 > - **包容性多方参与平台（Inclusive Stakeholder Engagement）** 将高校科研人员、政策制定者、企业、社区公众及非政府组织纳入平等的对话协商平台，建立跨界合作信任。[[Argument_Wanzenbock_2020_SPP|(Wanzenböck et al., 2020, p. 477)]]
 > - **共同愿景塑造（Collective Visioning）** 促使不同主体跳出短期利益纷争，围绕长期社会转型的根本价值与前瞻图景开展协作共创。[[Argument_Wanzenbock_2020_SPP|(Wanzenböck et al., 2020, p. 477)]]
-> - **认知框架重构（Framing & Reframing）** 通过科学证据整合与伦理[[Discourse|话语]]更新，将高度争议的公共议题转化为全社会能够达成共识的行动议程（如二手烟危害研究将吸烟由个人自由重构为公共健康保护）。[[Argument_Wanzenbock_2020_SPP|(Wanzenböck et al., 2020, pp. 481–483, 487)]]
+> - **认知框架重构（Framing & Reframing）** 通过科学证据整合与伦理[[Discourse|话语]]更新，将高度争议的公共议题转化为全社会能够达成共识的[[Agendas of Attention|行动议程]]（如二手烟危害研究将吸烟由个人自由重构为公共健康保护）。[[Argument_Wanzenbock_2020_SPP|(Wanzenböck et al., 2020, pp. 481–483, 487)]]
 > - **早期探索性学习路径（Early Learning Approach）** 在研发实施早期资助大量多样化的小型探索性项目，通过广泛的社会与技术试错反馈识别可行方案，及时淘汰失效路径。[[Argument_Wanzenbock_2020_SPP|(Wanzenböck et al., 2020, p. 486)]]
 
 > [!logic-map]- 制度化社会学习的运作与汇合机制
@@ -121,7 +126,7 @@ updated: 2026-11-03
 > **政策自适应学习机制** 探讨重大攻关专项在推进中如何通过分布式探索实现高效的技术与制度筛选。
 
 > [!claim] Wanzenböck, I. et al.
-> **早期学习方法防范资源沉没与技术盲动** 过程导向的使命政策应当在方案探索早期保持宽口径资助，鼓励大量不同学科背景与技术路线的团队开展探索性试验。通过制度化的社会与技术反馈机制持续汲取经验，能够及早看清候选方案的真实社会效益与次生风险，为后续集中资源推进重大工程奠定坚实认知基础。[[Argument_Wanzenbock_2020_SPP|(Wanzenböck et al., 2020, p. 486)]]
+> **早期[[Learning Strategies|学习方法]]防范资源沉没与技术盲动** 过程导向的使命政策应当在方案探索早期保持宽口径资助，鼓励大量不同学科背景与技术路线的团队开展探索性试验。通过制度化的社会与技术反馈机制持续汲取经验，能够及早看清候选方案的真实社会效益与次生风险，为后续集中资源推进重大工程奠定坚实认知基础。[[Argument_Wanzenbock_2020_SPP|(Wanzenböck et al., 2020, p. 486)]]
 
 ---
 

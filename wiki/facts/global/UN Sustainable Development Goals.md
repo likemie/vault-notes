@@ -14,7 +14,7 @@ subtype: policy
 region: global
 fact_region: "global"
 fact_kind: "policy"
-fact_related_count: 70
+fact_related_count: 72
 fact_related_level: 7
 fact_related_stars: "💎💎⭐"
 fact_related_color: "#fecdd3"
@@ -41,6 +41,7 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Grand Challenges]]"
   - "[[Complexity Paradox]]"
+  - "[[Horizontal Coordination]]"
   - "[[Network Governance]]"
   - "[[Policy Mobility]]"
   - "[[Mutual Learning]]"
@@ -94,6 +95,7 @@ related_facts:
   - "[[Participatory Budgeting]]"
   - "[[PISA]]"
   - "[[Bill & Melinda Gates Foundation]]"
+  - "[[Organisations of the World of Work]]"
   - "[[THE Impact Ranking]]"
   - "[[SDG 4 High-Level Steering Committee]]"
 related_arguments:
@@ -106,7 +108,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-05-11
-updated: 2026-11-11
+updated: 2026-12-10
 ---
 
 ---
@@ -154,7 +156,7 @@ updated: 2026-11-11
 > [!actor-grid] 实施角色分工
 > - **发布与统筹主体** 联合国大会、经济及社会理事会、联合国教育、科学及文化组织（[[UNESCO|联合国教科文组织]]，负责 SDG 4 官方统筹协调）。
 > - **硬性规制与放贷主体** [[World Bank|世界银行]]及各区域开发银行，通过发展政策贷款附带条件将 SDG 指标转化为受援国刚性执行标准。
-> - **科技创新与产业塑造主体** 各国科技与产业创新署（如[[EU|欧盟]]委员会、[[KfW|德国复兴信贷银行]] KfW、英国科研与创新署 [[UK Research and Innovation|UKRI]]），将 SDGs 解构为绿色脱碳与公共健康战略使命组合，依托遴选意愿者机制拉动跨部门协同投资。[[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, pp. 798–800)]]
+> - **科技创新与产业塑造主体** 各国科技与产业创新署（如[[EU|欧盟]]委员会、[[KfW|德国复兴信贷银行]] KfW、英国科研与创新署 [[UK Research and Innovation|UKRI]]），将 SDGs 解构为绿色脱碳与公共健康战略使命组合，依托遴选意愿者机制拉动[[Horizontal Coordination|跨部门协同]]投资。[[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, pp. 798–800)]]
 > - **知识与人才载体** 全球[[Research Universities|研究型大学]]与科研机构，负责生产前沿科技与政策知识、培养全球治理专业人才。
 > - **基层执行与南方政策实践主体** 主权国家教育部、地方学区、基础学校、环保组织、社会企业以及民间非政府组织；广大全球南方政策实践团队在微观治理中输出本土方案。
 
@@ -180,7 +182,7 @@ updated: 2026-11-11
 ---
 
 > [!indicators] 评价指标体系
-> - **投入指标** 官方发展援助（Official Development Assistance, ODA）教育与可持续发展专项拨款总额、[[Multilateral Development Bank|多边发展银行]]优惠贷款分配规模、各国公共财政中教育与绿色研发支出占 GDP 的比重。[[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, p. 541)]]
+> - **投入指标** 官方发展援助（Official Development Assistance, [[Organisations of the World of Work|ODA]]）教育与可持续发展专项拨款总额、[[Multilateral Development Bank|多边发展银行]]优惠贷款分配规模、各国公共财政中教育与绿色研发支出占 GDP 的比重。[[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, p. 541)]]
 > - **过程指标** 自愿国别评估（VNR）年度提交率、各级教育学龄儿童净入学率与留存率、跨部门战略创新使命立项数与公私协同参与度。[[Argument_Zapp_2022_Springer|(Zapp, 2022, pp. 150–154)]]; [[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, pp. 799–801)]]
 > - **结果指标** SDG 4.1 [[Foundational Literacy and Numeracy|基础读写算]]最低能力标准达成率、气候减排与绿色能源转型达标率、全球南方微观治理方案向跨国公共产品转化数量。[[Argument_Steiner-Khamsi_2024_UNESCO|(Steiner-Khamsi, Faul, et al., 2024, pp. 22–25)]]; [[Argument_Stone_2020_PolSoc|(Stone et al., 2020, p. 187)]]
 

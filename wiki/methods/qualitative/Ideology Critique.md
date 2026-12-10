@@ -6,7 +6,7 @@ summary: "批判理论的核心质性方法论，通过反思实践揭示社会�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 47
+method_related_count: 49
 method_related_level: 4
 method_related_stars: "💎⭐"
 method_related_color: "#dbeafe"
@@ -23,6 +23,7 @@ related_concepts:
   - "[[Unit of Analysis]]"
   - "[[Discourse]]"
   - "[[Decodification]]"
+  - "[[Agendas of Attention]]"
   - "[[Epistemology]]"
   - "[[Positivism]]"
   - "[[Knowledge Production]]"
@@ -38,6 +39,7 @@ related_concepts:
   - "[[Philosophical Aesthetics]]"
   - "[[Aestheticism]]"
   - "[[Reliability]]"
+  - "[[Instrumental Rationality]]"
   - "[[Problem-Posing Education]]"
   - "[[Culture of Silence]]"
   - "[[Postpositivism]]"
@@ -73,7 +75,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-06-16
-updated: 2026-11-19
+updated: 2026-12-10
 ---
 
 ---
@@ -85,7 +87,7 @@ updated: 2026-11-19
 > - **研究对象** 教育制度、国家课程政策、学校科层组织、教材文本、知识选择机制中隐蔽的权力支配与阶级/性别/种族利益运作。
 > - **问题类型** 回答“谁的知识被合法化”、“谁的利益被服务”、“权力如何通过教育制度再生产”以及“如何打破虚假意识并实现解放”等规范批判与机制解释问题。
 > - **[[Unit of Analysis|分析单位]]** 制度规程、政策文本、国家课程大纲、微观课堂[[Discourse|话语]]实践、跨国援助协定与组织运行过程。
-> - **输出形式** 权力关系拓扑图谱、支配利益分析报告、意识形态[[Decodification|解码]]框架与赋权行动议程。
+> - **输出形式** 权力关系拓扑图谱、支配利益分析报告、意识形态[[Decodification|解码]]框架与赋权[[Agendas of Attention|行动议程]]。
 
 > [!citation-card] 支配利益在普遍利益外衣下的运作
 > 意识形态是来自特定支配群体的价值观和实践，权力群体通过它们推进和合法化其部门利益，牺牲被剥夺权力群体的利益。意识形态批判暴露意识形态在教育各领域中的运作——即在“普遍利益”的外衣下运作的既得利益。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch02|(Cohen et al., 2011, p. 63)]]
@@ -166,7 +168,7 @@ updated: 2026-11-19
 >
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
-> | [[Critical Theory]] | 理论 | 为意识形态批判提供否定辩证法、工具理性批判与解放性认识旨趣的哲学基石。 |
+> | [[Critical Theory]] | 理论 | 为意识形态批判提供否定辩证法、[[Instrumental Rationality\|工具理性]]批判与解放性认识旨趣的哲学基石。 |
 > | [[Value Neutrality]] | 概念 | 意识形态批判的核心解构靶标，揭示所谓“中立客观”在实效上往往是对既得利益与现状的背书。 |
 > | [[Educational Meliorism]] | 概念 | 与意识形态批判共同构成比较教育学非中立价值取向的两大传统：改良主义侧重制度诊断与建设性修复，意识形态批判侧重结构解构与反压迫解放。 |
 > | [[Action Research]] | 补充方法 | 与意识形态批判相结合，将理性批判反思落地为一线教育者改善自身生存境况的具体行动实践。 |

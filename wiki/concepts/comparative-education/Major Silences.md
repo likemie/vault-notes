@@ -7,6 +7,10 @@ aliases:
 summary: "罗伯特·考恩用来指称比较教育长期回避或失语的核心议题群（如战争、革命、帝国与宗教）的概念，强调这些议题需要在脱离政策咨询取向的学术比较教育中获得充分阐明。"
 type: concept
 domain: "comparative-education"
+related_count: 1
+related_level: 0
+related_stars: "☆"
+related_color: "#e5e7eb"
 tags:
   - subject/comparative-education
   - theme/epistemology
@@ -16,11 +20,11 @@ related_arguments:
 confidence: high
 status: draft
 created: '2026-12-10'
-updated: '2026-12-10'
+updated: 2026-12-10
 ---
 
 > [!def] Major Silences
-> **重大沉默（Major Silences）** 是[[Robert Cowen|罗伯特·考恩]]（Robert Cowen, 2014a, 2023）用来指称比较教育长期以来极少触及甚至系统性回避的“冷议题”群的概念，集中体现为战争、革命、帝国（Cowen, 2014a）与宗教（Cowen, 2019; Sivasubramaniam & Hayhoe, 2018），并与极端政治下比较教育研究何时被阻断的问题直接相连（[[Argument_Cowen_2023_CE|Cowen, 2023, pp. 330, 335–336]]）。
+> **重大沉默（Major Silences）** 是[[Robert Cowen|罗伯特·考恩]]（Robert Cowen, 2014a, 2023）用来指称比较教育长期以来极少触及甚至系统性回避的“冷议题”群的概念，集中体现为战争、革命、帝国（Cowen, 2014a）与宗教（[[Argument_Cowen_2019_ERE|Cowen, 2019]]; Sivasubramaniam & Hayhoe, 2018），并与极端政治下比较教育研究何时被阻断的问题直接相连（[[Argument_Cowen_2023_CE|Cowen, 2023, pp. 330, 335–336]]）。
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 指向既未充分进入比较教育学科过去、也尚未进入其常规未来议程的宏观政治、历史与文明主题。
@@ -28,7 +32,7 @@ updated: '2026-12-10'
 > - **边界** 针对学科在长期历史与建制选择中形成的主题失语，区别于某一时期因数据暂缺而未开展的普通实证空白。
 
 > [!citation-card|notitle] 关键表述
-> 与此相对，还有第四类长期以来我们谈论极少的“冷”议题，包括战争、革命、帝国（Cowen, 2014a）以及宗教（Cowen, 2019; Sivasubramaniam & Hayhoe, 2018）。它们属于重大沉默，既未充分进入我们的过去，也谈不上进入我们的未来，需要在不以政策建议为目标的比较教育中得到充分阐明（[[Argument_Cowen_2023_CE|Cowen, 2023, p. 330]]）。
+> 与此相对，还有第四类长期以来我们谈论极少的“冷”议题，包括战争、革命、帝国（Cowen, 2014a）以及宗教（[[Argument_Cowen_2019_ERE|Cowen, 2019]]; Sivasubramaniam & Hayhoe, 2018）。它们属于重大沉默，既未充分进入我们的过去，也谈不上进入我们的未来，需要在不以政策建议为目标的比较教育中得到充分阐明（[[Argument_Cowen_2023_CE|Cowen, 2023, p. 330]]）。
 >
 > *In contrast, there are, fourthly, certain 'cold' topics about which for so long we have said so very little. They include war, revolution, Empires (Cowen 2014a) and, these days, religion (Cowen 2019; Sivasubramaniam and Hayhoe 2018)... They are major silences... They now need very full statements of why and how they are important, within a comparative education that is not aimed at policy advice.*
 

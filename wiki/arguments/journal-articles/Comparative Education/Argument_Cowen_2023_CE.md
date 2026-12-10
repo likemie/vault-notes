@@ -36,26 +36,25 @@ related_concepts:
   - "[[Champ]]"
   - "[[Document]]"
   - "[[Neoliberalism]]"
-  - "[[Aesthetic Shock]]"
+  - "[[Cassandra Statement]]"
   - "[[Educational Meliorism]]"
   - "[[Paideia]]"
   - "[[Competitiveness]]"
   - "[[International Education]]"
   - "[[Variable]]"
   - "[[Four Sins of Comparative Education]]"
-  - "[[Big Ideas]]"
-  - "[[Doxa]]"
   - "[[Discipline-Based Theory]]"
   - "[[Posthumanism]]"
   - "[[Nationalism]]"
+  - "[[Major Silences]]"
   - "[[Grand Theory]]"
-  - "[[Emergence]]"
   - "[[Policy Science in Comparative Education]]"
+  - "[[Solutions-Comparative-Education]]"
+  - "[[Agendas of Attention]]"
   - "[[Politics of Knowledge]]"
   - "[[Intercultural Education]]"
   - "[[Deliverology]]"
   - "[[Paradigm]]"
-  - "[[Open-Mindedness]]"
 related_theories:
   - "[[Legitimation Crisis]]"
   - "[[Convergence Theory in Comparative Education]]"
@@ -93,17 +92,18 @@ related_facts:
   - "[[European Education]]"
   - "[[World Council of Comparative Education Societies]]"
   - "[[PISA]]"
+  - "[[World Yearbook of Education]]"
   - "[[IEA]]"
   - "[[UNESCO]]"
   - "[[OECD]]"
   - "[[National Security Law]]"
-  - "[[Skills Toward Employment and Productivity]]"
 related_arguments:
+  - "[[Argument_Seddon_2023_CE]]"
   - "[[Argument_Kazamias_2009_HistoricalReflections]]"
   - "[[Argument_Cowen_2019_ERE]]"
 status: draft
 created: 2026-06-06
-updated: 2026-12-09
+updated: 2026-12-10
 year: 2023
 doi: "https://doi.org/10.1080/03050068.2023.2240207"
 citation_aliases:
@@ -148,13 +148,13 @@ sources:
 > |---|---|
 > | **思想史与[[Documentary Analysis\|文献分析]]**<br>Documentary Analysis | 梳理自 1817 年朱利安计划以来的比较教育经典文本、政策史料及 1970 年代方法论论战[[Document\|文献]]，追踪学科合法化修辞与理解形式的演变脉络。 |
 > | **[[Ideology Critique\|意识形态批判]]**<br>Ideology Critique | 解构比较教育四大理解形式的隐含政治预设、大学微观管理话语的行政控制逻辑，以及国际大规模测试与[[Neoliberalism\|新自由主义]]秩序的共谋。 |
-> | **专刊文本三重对位解读**<br>Counterpoint Reading | 以“叙事故事—认识论遭遇政治—卡珊德拉警告（Cassandra statement）”三重透镜，对《Comparative Education》2023 年第 59 卷第 3 期八篇特刊文章进行逐篇拆解与对位综合。 |
+> | **专刊文本三重对位解读**<br>Counterpoint Reading | 以“叙事故事—认识论遭遇政治—[[Cassandra Statement\|卡珊德拉式警告]]（Cassandra statement）”三重透镜，对《Comparative Education》2023 年第 59 卷第 3 期八篇特刊文章进行逐篇拆解与对位综合。 |
 
 > [!sample-panel]- 样本与材料快照
 > | 样本层面 | 构成 |
 > |---|---|
 > | **学科史料范围** | 涵盖 18 世纪末至 2023 年的比较教育理论著作与会议事件，重点包括 2018 年[[Comparative Education Society in Europe\|欧洲比较教育学会]]（Comparative Education Society in Europe，CESE）塞浦路斯会议及《European Education》(2018, 50(2)) 纪念 [[Andreas Kazamias]] 特刊讲座。 |
-> | **特刊对位文章** | 收录 Will Brehm (2023)、Maren Elfert (2023)、[[Eleftherios Klerides]] (2023)、Robert Cowen and Terri Kim (2023)、Terri Seddon (2023)、[[Daniel Tröhler]] (2023b)、Euan Auld and Paul Morris (2023) 与 Min Ji Kim (2023) 八篇研究。 |
+> | **特刊对位文章** | 收录 Will Brehm (2023)、Maren Elfert (2023)、[[Eleftherios Klerides]] (2023)、Robert Cowen and Terri Kim (2023)、Terri [[Argument_Seddon_2023_CE\|Seddon (2023)]]、[[Daniel Tröhler]] (2023b)、Euan Auld and Paul Morris (2023) 与 Min Ji Kim (2023) 八篇研究。 |
 > | **跨国政治参照** | 涉及美国、英国、日本、中国、哈萨克斯坦等国的比较教育定位，丹麦、法国、爱尔兰、海湾国家与巴西的大学管理政治，以及非西方殖民与当代极端政治情境。 |
 
 ---
@@ -177,7 +177,7 @@ sources:
 > [!sub-claim] 1. 塞浦路斯会议吹捧先知，暴露了学科定位焦虑
 
 > [!warrant] 制度繁荣与历史倒退冲动之间的悖论
-> - **三种未来姿态** 面对比较教育的未来，常见两种失效姿态：一是如黑夜浓雾中驾车般紧张祈祷平安，二是如劣质政客般高声重复明日必将富裕自由；第三种则是安静却令人[[Aesthetic Shock|震颤]]的顿悟，即未来就是现在且已迫在眉睫。
+> - **三种未来姿态** 面对比较教育的未来，常见两种失效姿态：一是如黑夜浓雾中驾车般紧张祈祷平安，二是如劣质政客般高声重复明日必将富裕自由；第三种则是安静却令人震颤的顿悟，即未来就是现在且已迫在眉睫。
 > - **塞浦路斯会议的先知化插曲** 2018 年[[Comparative Education Society in Europe|欧洲比较教育学会]]（[[Comparative and International Education Society|Comparative Education Society]] in Europe，CESE）塞浦路斯会议以教育中的身份认同（Klerides & Carney, 2021）为主题，由[[António Nóvoa|安东尼奥·诺沃亚]]（António Nóvoa, 2021）发表开幕主旨演讲并照常举办为期一周的工作坊，但在《[[European Education]]》(2018) 纪念 CESE 荣誉会员安德烈亚斯·卡扎米亚斯（[[Andreas Kazamias]]）的特刊讲座中，发言者却即兴将这位习惯自称倡导渐进、现代主义、[[Educational Meliorism|改良主义]]、普罗米修斯式比较教育（[[Argument_Kazamias_2009_HistoricalReflections|Kazamias, 2009a]], 2009b）的学者追捧为预见当代危机的哲学先知，呼吁以希腊人文主义与灵魂教育（[[Paideia]]）重新平衡学科。
 > - **繁荣背后的定位焦虑** 比较教育在过去五十年已从少数机构的小众专攻扩展至各大洲大学教育系，拥有从文凭、博士到博士后的完整梯队、隶属[[World Council of Comparative Education Societies|世界比较教育学会联合会]]（World Council of Comparative Education Societies，WCCES）的学会网络、严肃的期刊对话以及可观的资助与咨询[[Competitiveness|竞争力]]；若在如此建制基础之上仍急于把半个世纪前的历史人文主义奉为先知神谕，便意味着将过去五十年的发展视为一场战略失误，反衬出学科内部的身份焦虑。
 
@@ -193,8 +193,8 @@ sources:
 > [!feature] [[Four Sins of Comparative Education|比较教育的四种罪过]]
 > - **进步假设** 以 Noah and Eckstein (1969) 的目的论学科史为代表，认定比较教育经历早期失误后必然成熟并皈依比较社会科学。
 > - **地方主义** 默认大西洋中部（Mid-Atlantic）轴心天然定义着全球比较教育的政治议题、学术视角与研究方向。
-> - **借用[[Big Ideas|大概念]]成瘾** 不加审视地移植全球化（甚至省去经济、政治或文化限定词）、模式[[Variable|变量]]、第三世界、多元文化社会或儒家学说等宏大词汇，借快速引用来逃避真实情境的复杂性。
-> - **科学概念混乱** 将科学当成[[Doxa|不言自明]]的前提，实则混杂了四种互不相容的含义：(1) 拥抱计量经济学模型与概念（Noah, 1973）；(2) 如物理学般精准预测（Holmes, 1984）；(3) 如 [[Francis Bacon]] 式的知其所以然；(4) 当下流行的掌握海量硬数据。
+> - **借用大概念成瘾** 不加审视地移植全球化（甚至省去经济、政治或文化限定词）、模式[[Variable|变量]]、第三世界、多元文化社会或儒家学说等宏大词汇，借快速引用来逃避真实情境的复杂性。
+> - **科学概念混乱** 将科学当成不言自明的前提，实则混杂了四种互不相容的含义：(1) 拥抱计量经济学模型与概念（Noah, 1973）；(2) 如物理学般精准预测（Holmes, 1984）；(3) 如 [[Francis Bacon]] 式的知其所以然；(4) 当下流行的掌握海量硬数据。
 
 ---
 
@@ -213,8 +213,8 @@ sources:
 > - **常规谜题** 延续至今且继续流入未来的日常业务，涵盖学前、初等、中等教育、考试、课程、教师教育、职业技术教育、学校与大学质量评估以及新教学技术，核心在于分析教育系统运转与改革。
 > - **热门主题** 文献丰沛且关注度高涨的议题，包括种族与性别（如 Unterhalter, 2023 的女孩教育专刊），以及后社会主义、后现代、[[Posthumanism|后人类主义]]和系统装配（assemblages）等理论工作（Ninnes & Mehta, 2004; Epstein, 2019; Sobe & Kowalczyk, 2018; Salajan & Jules, 2022）。
 > - **突破性主题** 近年突然显性化并直通未来的新前沿，涵盖治理与控制模式（Grek, 2013; Grek & Lawn, 2009; Lawn & Grek, 2012; Lewis, 2020; Lewis & Lingard, 2023; Nóvoa & Lawn, 2002; Nóvoa & Yariv-Mashal, 2003; Ozga et al., 2006）、数据化（Gorur et al., 2019; Lawn, 2013）、后殖民主义与全球南方（Takayama, 2018; Takayama et al., 2017; Unterhalter, 2009; Vickers, 2020）、[[PISA|国际学生评估项目]]（Programme for International Student Assessment，PISA）批判（Auld et al., 2022; Auld et al., 2019; Meyer & Benavot, 2013; Pereyra et al., 2011）、从全球化吞噬中挽救[[Nationalism|民族主义]]（Tröhler, 2023a; Tröhler et al., 2022），以及围绕 ChatGPT 等人工智能爆发的警觉性研究。
-> - **冷门主题与重大沉默** 长期遭忽视的战争、革命、帝国（Cowen, 2014a）与宗教（[[Argument_Cowen_2019_ERE|Cowen, 2019]]; Sivasubramaniam & Hayhoe, 2018）。它们无法靠短篇文章草率挽救，必须在脱离政策咨询目的的纯粹学术比较教育中得到充分阐明。
-> - **全球解读** 超越单一进步叙事、学者传记、分期梳理（Fraser & Brickman, 1968; Hausmann & Brewer, 1967）、《世界教育年鉴》热点追踪（Cowen, 2022）或叙事框架（Wolhuter et al., 2022），直接审视比较教育在过去、现在与未来究竟在阅读哪一个世界（Cowen, 2000; Palomba & Cappa, 2018; Tröhler, 2013）。
+> - **冷门主题与[[Major Silences|重大沉默]]** 长期遭忽视的战争、革命、帝国（Cowen, 2014a）与宗教（[[Argument_Cowen_2019_ERE|Cowen, 2019]]; Sivasubramaniam & Hayhoe, 2018）。它们无法靠短篇文章草率挽救，必须在脱离政策咨询目的的纯粹学术比较教育中得到充分阐明。
+> - **全球解读** 超越单一进步叙事、学者传记、分期梳理（Fraser & Brickman, 1968; Hausmann & Brewer, 1967）、《[[World Yearbook of Education|世界教育年鉴]]》热点追踪（Cowen, 2022）或叙事框架（Wolhuter et al., 2022），直接审视比较教育在过去、现在与未来究竟在阅读哪一个世界（Cowen, 2000; Palomba & Cappa, 2018; Tröhler, 2013）。
 
 > [!dev-timeline] 全球解读的五个历史分期演变
 > - **18 世纪末至 19 世纪末** 世俗化阅读与革命政治、民族国家建构相连。[[William T. Harris|William Torrey Harris]]、James Kay-Shuttleworth、[[Horace Mann]] 与 Egerton Ryerson 等教育行政官员通过海外考察，创设传播初等教育与培训师资的制度。
@@ -239,14 +239,14 @@ sources:
 > | 理解形式 | 核心取向与代表人物 | 关键词与修辞策略 | 政治预设与权力结盟 | 认识论代价与盲区 |
 > |---|---|---|---|---|
 > | **历史与情境比较**<br>（求同存异） | 以历史和情境解释社会与教育异同；源起 Sadler，经 [[Isaac Kandel]] 延续至 [[Andreas Kazamias]] 与 [[Nicholas Hans]]。 | 历史（文化入口）、情境（差异原因之所在）。 | 表面保持政治中立，拒绝从理想或现实的国家概念出发。 | 倾向忽视法西斯主义、弥赛亚国家与国家社会主义等极端政治。 |
-> | **[[Convergence Theory in Comparative Education\|趋同理论]]**<br>（Convergence Theory） | 假定各国教育随科学理性、全球趋势或工业化走向趋同；涵盖联合国教科文组织（[[UNESCO\|United Nations Educational, Scientific and Cultural Organization]]，UNESCO）科学理念（Lauwerys, 1957）、国际教育局（International Bureau of Education，IBE）国际教育趋势（Pedro Rosselló；见 Cowen, 1981, 1983）、技术趋同论（Halsey et al., 1965）、现代性理论（Alex Inkeles）及当代新制度主义。 | 同构（isomorphisms）、[[Emergence\|涌现]]、发生、成形等温和且主体模糊的动词。 | 表面中性，将新同构描绘为自然、正常且良性的过程。 | 掩盖促成同构背后的具体权力施动者与政治强加机制。 |
+> | **[[Convergence Theory in Comparative Education\|趋同理论]]**<br>（Convergence Theory） | 假定各国教育随科学理性、全球趋势或工业化走向趋同；涵盖联合国教科文组织（[[UNESCO\|United Nations Educational, Scientific and Cultural Organization]]，UNESCO）科学理念（Lauwerys, 1957）、国际教育局（International Bureau of Education，IBE）国际教育趋势（Pedro Rosselló；见 Cowen, 1981, 1983）、技术趋同论（Halsey et al., 1965）、现代性理论（Alex Inkeles）及当代新制度主义。 | 同构（isomorphisms）、涌现、发生、成形等温和且主体模糊的动词。 | 表面中性，将新同构描绘为自然、正常且良性的过程。 | 掩盖促成同构背后的具体权力施动者与政治强加机制。 |
 > | **[[Policy Science in Comparative Education\|政策科学]]**<br>（Policy Science） | 认定比较教育的本质属性与正当功能就是成为政策科学；代表学者有布莱恩·霍姆斯（[[Brian Holmes]]；见 Holmes, 1984）与 [[Edmund King]]，以及 2010 年代后部分世界教育年鉴。 | 决策关键节点（critical points of decision）、政策建议。 | 毫不中立，主动与自由民主国家中的民主权力结盟。 | 假定决策者理性求教，将学科限定为权力建制的政策顾问。 |
-> | **结果导向**<br>（Outcomes） | 早期为 Lauwerys (1965) 对英、美、法、苏受教育身份理想模型的文化理解（Verstehen）；后期转为 IEA 与 PISA 国际测试驱动的教育效率测量。 | 教育产出、测量技术细节、解决方案比较教育（Cowen, 2014b）。 | 彻底融入在全球确立新自由主义经济定义与特定世界秩序的政治斗争。 | 抽空文化理解与学术复杂性，沦为服务效率运动的社会温度计。 |
+> | **结果导向**<br>（Outcomes） | 早期为 Lauwerys (1965) 对英、美、法、苏受教育身份理想模型的文化理解（Verstehen）；后期转为 IEA 与 PISA 国际测试驱动的教育效率测量。 | 教育产出、测量技术细节、[[Solutions-Comparative-Education\|解决方案比较教育]]（Cowen, 2014b）。 | 彻底融入在全球确立新自由主义经济定义与特定世界秩序的政治斗争。 | 抽空文化理解与学术复杂性，沦为服务效率运动的社会温度计。 |
 
 > [!sub-claim] 2. 大学靠应用项目养活纯学术，却把学者锁进绩效指标的牢笼
 
 > [!warrant] 从学术农耕到管理主义演绎理性的腐蚀链条
-> - **学术农耕与制度讽刺** 比较教育既面临被简化为学术农耕（academic agriculture，即只在休耕的外国田野里挖点实证结果就拿来投稿）的庸俗化风险，也隐藏着一个制度讽刺：通过咨询、资助研究项目、畅销教材与招收大量国际学生展开的介入现实行动（action-on-the-world），在经济上供养了自由且具批判性的分析性比较教育，却同时将学科全面拖入大学微观政治的效率与管理枷锁之中。
+> - **学术农耕与制度讽刺** 比较教育既面临被简化为学术农耕（academic agriculture，即只在休耕的外国田野里挖点实证结果就拿来投稿）的庸俗化风险，也隐藏着一个制度讽刺：通过咨询、资助研究项目、畅销教材与招收大量国际学生展开的[[Agendas of Attention|行动议程]]（agendas of action，即 action-on-the-world），在经济上供养了自由且具批判性的分析性比较教育，却同时将学科全面拖入大学微观政治的效率与管理枷锁之中。
 > - **大学管理主义的演绎理性** 从丹麦、法国、爱尔兰到海湾国家与巴西，大学管理话语已演变为浓缩的控制性政策词汇，即演绎理性（Cowen, 2005）：诸如英格兰部分大学强制要求博士生在摘要前撰写影响声明，以及成为世界一流大学的指令，均依托精密的指标导向绩效测量体系，重新定义合法知识、规训教授与教师角色、并将大学嵌入经济改造成企业（Ball, 2016; Cowen, 2012a, 2012b, 2013）。
 > - **对理论原创性的侵蚀** 这种指令式话语表面虽比政治口号更为隐蔽，长远来看却与向工农兵学习一类的政治演绎理性同样危险，均会系统性地摧毁学术原创性与新理论思想。
 
@@ -260,7 +260,7 @@ sources:
 > [!feature] 解读特刊文章的三重分析透镜
 > - **叙事层** 将每篇文章视为一个关于特定地区、国际组织或学术人物的完整历史或现实故事。
 > - **知识与政治矛盾层** 剖析学术认识论选择与地缘政治、组织政治或意识形态交锋时产生的内在张力。
-> - **未来警讯（Cassandra statement）** 借自 Cowen (2010) 的概念，识别文章在全篇结语或末句中发出的逆耳警告（即提醒未来可能出事且极可能言中的警讯）。
+> - **未来警讯（[[Cassandra Statement|Cassandra statement]]）** 借自 Cowen (2010) 的概念，识别文章在全篇结语或末句中发出的逆耳警告（即提醒未来可能出事且极可能言中的警讯）。
 
 > [!sub-claim] 2. 八篇文章在不同国家与机构案例中，都指出了令人担忧的未来
 
@@ -269,7 +269,7 @@ sources:
 > - **Maren Elfert (2023)｜UNESCO 与[[OECD|经济合作与发展组织]]的[[Politics of Knowledge|知识政治]]转向** 表面上追踪 UNESCO 与经济合作与发展组织（[[OECD|Organisation for Economic Co-operation and Development]]，OECD）历史承诺的演变故事，实则尖锐切入知识政治：追问这两大国际机构如今在多大程度上已背离学术比较教育传统上对人文主义与民主的承诺；其未来警讯冷静而清晰，指出两家机构本身都将亟需学术比较教育学者的批判性分析与评估。
 > - **[[Eleftherios Klerides]] (2023)｜借[[Wight's Three Traditions of International Theory|国际关系理论]]重塑学科焦点** 以失而复得的珍宝开篇，讲述 Martin Wight 的突破性文本如何使国际政治关系整个研究领域瞬间凝聚成型，进而运用 Wight 为比较教育理论工作提出新诠释，并在完整结语中给出未来警讯。
 > - **[[Robert Cowen|罗伯特·考恩]]与特丽·金（Robert Cowen & Terri Kim, 2023）｜比较教育与[[Intercultural Education|跨文化教育]]的未来交锋** 考察比较教育与跨文化教育之间的剥离、重叠与未来潜在动力，并在结论中发出未来警讯：两者关系几乎肯定将成为激烈争辩的热点议题。
-> - **Terri Seddon (2023)｜行星关切与去殖民化故事** 讲述包括哈萨克斯坦一项微妙而有力的去殖民化行动在内的数则生动故事；核心分析直指比较教育对行星关切（planetary concerns）缺乏警觉、视野变得过于僵硬科学化、未能看见并倾听完整而复杂的人类个体；其未来警讯呼吁重新思考并重新看见我们的世界。
+> - **Terri [[Argument_Seddon_2023_CE|Seddon (2023)]]｜行星关切与去殖民化故事** 讲述包括哈萨克斯坦一项微妙而有力的去殖民化行动在内的数则生动故事；核心分析直指比较教育对行星关切（planetary concerns）缺乏警觉、视野变得过于僵硬科学化、未能看见并倾听完整而复杂的人类个体；其未来警讯呼吁重新思考并重新看见我们的世界。
 > - **[[Daniel Tröhler]] (2023b)｜中日比较教育与认识论权力游戏** 以历史学家笔法讲述看似围绕日本与中国比较教育的故事，随后将三层叙事陡然聚焦到标题所凝练的判断（《比较教育（与）争夺世界统治权的认识论权力游戏》），并将核心警告压缩在极具警示意味的结语末句之中。
 > - **Euan Auld and Paul Morris (2023)｜交付学与政治神学家** 运用神学与哲学透镜剖析交付学（[[Deliverology]]）创始人 [[Michael Barber]] 及其依托比较指标在全球推动的变革性教育改革，将他刻画为一位自诩能把教育从末日危机中拯救出来的政治神学家（political theologian）。
 > - **Min Ji Kim (2023)｜新生代学者的对位反思与开放邀请** 作为有望共同塑造比较教育未来的年轻学者，受邀以特刊各篇文章为对位，提出自身审视学科未来的路径，并在实践中向学界所有人发出继续反思并检验共识与分歧的邀请。
@@ -307,7 +307,7 @@ sources:
 > [!citation-card] 合法化陈词滥调与未来紧迫性
 > 我们积累了过多惯例化的方式来合法化自身的学术身份；是时候摆脱关于过往的舒适陈词滥调，并注意到未来至少在隐喻意义上已经是现在，而且十分紧迫。
 >
-> *We have accumulated too many routinised ways to legitimate our academic identity; it is time to [[Skills Toward Employment and Productivity|step]] away from comfortable clichés about our past; and to notice that the future is, at least metaphorically, now and urgent.*
+> *We have accumulated too many routinised ways to legitimate our academic identity; it is time to step away from comfortable clichés about our past; and to notice that the future is, at least metaphorically, now and urgent.*
 
 > [!citation-card] 学院内并存的矛盾理解形式
 > 在学院之中，我们在相当长的一段时间里，同时保留了比较教育中并存却深刻矛盾的理解形式。
@@ -324,7 +324,7 @@ sources:
 > [!warning] 自述局限
 > - **隐喻转化难度** 将未来就是现在的直觉性隐喻转化为稳定、可操作且避免宏大空洞愿景的未来分析视角，在智识上具有相当难度。
 > - **非唯一未来处方** 本组特刊文章不构成对比较教育唯一未来的定义，也不旨在把创造学科未来的复杂工作简化为类似如何煮出完美溏心蛋的操作手册、教条或单一魔法方法（如 MSSD 与 MDSD）。
-> - **结论的[[Open-Mindedness|开放性]]** 对特刊与学科现状的总结无法得出我们可以自信下定论式的封闭结论，这一结尾同时是一个有待继续反思与争辩的起点。
+> - **结论的开放性** 对特刊与学科现状的总结无法得出我们可以自信下定论式的封闭结论，这一结尾同时是一个有待继续反思与争辩的起点。
 
 ---
 
