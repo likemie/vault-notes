@@ -141,6 +141,7 @@ updated: 2026-11-19
 > - **1989 年 — 理论奠基** 大卫·哈维在《后现代的状况》（*The Condition of Postmodernity*）中系统阐释时空压缩概念，将其定位为晚期资本主义弹性积累的核心地理特征。[[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, p. 106)]]
 > - **1990 年代 — 全球化理论核心支柱** [[Anthony Giddens|安东尼·吉登斯]]（Anthony Giddens）与[[David Held|戴维·赫尔德]]（David Held）等社会学家将时空压缩与时空延伸（time-space distanciation）确立为全球化宏观理论的核心支柱。[[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, p. 107)]]
 > - **2000 年代 — 引入比较教育政治经济学** [[Robert Arnove|阿诺夫]]等人将时空压缩概念引入比较教育学，用以界定全球化相较于传统[[World-Systems Theory|世界体系理论]]的质性转变，并解释[[Virtual University|虚拟大学]]、跨国劳动力重组与[[Globalization from Below|自下而上的全球化]]抗争。[[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, pp. 106–107, 112–114)]]
+> - **2020 年代 — 延伸至教育数据景观与算法加速** 哈迪（Ian Hardy）等结合加速主义与拓扑文化视角指出，数字技术基础设施与新冠疫情下的应急算法决策催生了质性升级的时空压缩，使时间加速与空间压缩交织于实时教育数据监视之中。[[Argument_Hardy_2023_CE|(Hardy et al., 2023)]]
 
 ---
 
@@ -155,3 +156,4 @@ updated: 2026-11-19
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Arnove_2009_WorldSystems|Arnove (2009)]] — 运用时空压缩概念辨析全球化与[[World-Systems Theory|世界体系分析]]的理论边界，阐释跨国教育网络化与自下而上全球化抗争的生成机制。
+> - [[Argument_Hardy_2023_CE|Hardy et al. (2023)]] — 将哈维的时空压缩与加速主义、拓扑关系结合，剖析标准化测验与疫情期间算法决策如何加速压缩学校与大学的教育时空。

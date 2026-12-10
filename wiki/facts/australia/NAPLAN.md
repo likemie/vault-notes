@@ -109,6 +109,7 @@ updated: 2026-12-07
 > - **课程窄化与[[Performativity|表演性]]应试** 统考的常态化导致学校普遍削减艺术、科学和体育课时，大量开展模拟考题操练，诱发了广泛的教育表演主义与师生心理压力。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, pp. 256, 259)]]
 > - **次国家级问责的非对称加码** 地方各州在运用数据时展现出差[[Alienation|异化]]的规制强度，部分州采取温和支持，而另一些州则引入刚性校长合同考核，展现出分权政体下的治理[[Heterogeneity|异质性]]。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 259)]]
 > - **一线教师的专业失调与道德疏离** 昆士兰州的实证研究记录显示，在狭隘聚焦 NAPLAN 分数的高压问责下，部分教师感到士气低落且专业价值被贬损，陷入心存抵触却被迫照做（doing without believing）的道德疏离与专业失调状态（Daliri-Ngametua & Hardy, 2022；引自 [[Argument_Lilley_2022_TeacherExpertise|Lilley, 2022, p. 49]]）。
+> - **层级化行政问责、商业渗透与学生情动伤害** 昆士兰州的区域副主管（Assistant Regional Directors, ARDs）作为校长的直接行政上级，甚至会就仅有两名五年级学生的乡村学校分数波动向校长追责，凸显系统效度压倒现场效度的张力；与此同时，报刊亭与超市广泛售卖商业备考练习册将测评渗透至家庭，而标准化分数标签亦引发学生自我价值感下降、自伤乃至长期学业受阻。[[Argument_Hardy_2023_CE|(Hardy et al., 2023)]]
 
 ---
 

@@ -2,6 +2,7 @@
 title: Autoethnography
 aliases:
   - 自我民族志
+  - 自传式民族志
   - auto-ethnography
 summary: "研究者编撰关于自己生活或情境的个人化、主观性叙事，融入感受、反应、能动和受约束的行为，兼具自传与民族志的反思性转向。"
 type: method
@@ -76,3 +77,4 @@ updated: 2026-10-29
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch11\|Cohen et al. (2011)]] — 在章末简要介绍自我[[Ethnography\|民族志]]为[[Qualitative Research\|质性研究]]的新兴领域，引用 Reed-Denahay (1997)、Ellis (2004) 和 Chang (2008) 为代表作品（p. 453）。
+> - [[Argument_Hardy_2023_CE|Hardy et al. (2023)]] — 四位教育学者采用自传式民族志叙事方法，结合各自在英格兰、孟加拉国、澳大利亚与新加坡的工作与研究经历，反思教育数据景观对学校与大学实践的重构。
