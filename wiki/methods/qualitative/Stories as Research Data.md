@@ -5,7 +5,7 @@ summary: "将故事和叙事作为教育研究证据来源的方法，故事是�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 12
+method_related_count: 13
 method_related_level: 1
 method_related_stars: "⭐"
 method_related_color: "#dbeafe"
@@ -27,10 +27,11 @@ related_methods:
   - "[[Accounts]]"
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch22]]"
+  - "[[Argument_Hardy_2023_CE]]"
 confidence: medium
 status: draft
 created: 2026-07-23
-updated: 2026-10-29
+updated: 2026-12-10
 ---
 
 ---
@@ -106,4 +107,4 @@ updated: 2026-10-29
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch22]] — 本章将故事与访谈并列为研究证据来源，介绍 Bauman（1986）的定义、Bruner（1986）的理论基础、Thody（1997）的方法论定位，以及分类编码、主题化和概念建构三种分析方法。
-> - [[Argument_Hardy_2023_CE|Hardy et al. (2023)]] — 将教育工作者在四国学校与大学中的自传式故事作为替代性研究资料，剖析标准化绩效数据的情动后果并挑战主导性数据神话。
+> - [[Argument_Hardy_2023_CE|Hardy et al. (2023)]] — 将教育从业者在四国学校与大学中的自传式故事作为替代性研究资料，剖析标准化绩效数据的情感后果并挑战主导性数据神话。
