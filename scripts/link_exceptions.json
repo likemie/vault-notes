@@ -2813,10 +2813,6 @@
   ],
   "wiki/theories/comparative-education/Appadurai's Global Cultural Flows.md": [
     {
-      "sentence": "**提出者与原始文本** 人类学家阿尔君·阿帕杜莱（Arjun Appadurai）于 1990 年发表《全球文化经济中的断裂与差异》（*Disjuncture and Difference in the Global Cultural Economy*），并于 1996 年在《消失的现代性》（*Modernity at Large: Cultural Dimensions of Globalization*）中系统阐发（本条目基于二手转引整理，原典待核）。",
-      "target": "wiki/facts/global/Dimensions.md"
-    },
-    {
       "sentence": "**不能直接推出** 识别出某种全球景观的存在，不能直接推出各国地方教育实践必然走向同质化，仍需检视不同国家与次国家情境中的差异化回应。",
       "target": "wiki/concepts/educational-philosophy/Alienation.md"
     }
@@ -2831,10 +2827,6 @@
     {
       "sentence": "孟加拉国把统考放榜当作社会仪式的传统、2009 年后政治操控下 SSC 及格率从不足 50% 暴涨到近 93% 的数据通胀，以及 2020–2021 年疫情停课期间 130 万高中生全员“自动通过”的困境。",
       "target": "wiki/concepts/comparative-education/South-South Cooperation.md"
-    },
-    {
-      "sentence": "**和被沉默的人一起反复核对写故事** 研究者不该只是单方面去“采集”故事，而要通过持续来往和反复核对，用当事人自己的话和长期被忽略的学生、家长、教师共同写就（co-construct）故事；这些叙事不求实证主义式的普遍推广，只求对得起当事人的真实人生，从而启发更多人换一种方式对待数据与教育。",
-      "target": "wiki/concepts/research-methodology/Construct.md"
     }
   ]
 }
