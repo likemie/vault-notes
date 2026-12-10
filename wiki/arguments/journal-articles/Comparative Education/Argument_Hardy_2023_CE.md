@@ -41,12 +41,10 @@ related_concepts:
   - "[[Education Export]]"
   - "[[Academic Achievement]]"
   - "[[Class Size]]"
-  - "[[Alienation]]"
   - "[[Side Effects]]"
   - "[[Rote Learning]]"
   - "[[Singlish]]"
   - "[[Professional Judgment]]"
-  - "[[Construct]]"
 related_theories:
   - "[[Appadurai's Global Cultural Flows]]"
   - "[[Human Capital Theory]]"
@@ -70,7 +68,6 @@ related_facts:
   - "[[PISA for Development]]"
   - "[[UN Sustainable Development Goals]]"
   - "[[Singapore Ministry of Education]]"
-  - "[[ASEAN Credit Transfer System]]"
 related_arguments:
   - "[[Argument_Anderson_2016_Verso]]"
 sources:
@@ -142,7 +139,7 @@ issuing_organization: ""
 > | **路易丝·菲利普斯（Louise Phillips）**<br>第五代澳大利亚白人，在布里斯班读天主教学校、悉尼接受幼师培训，在悉尼与布里斯班托儿所、学前班和小学从教 8 年，受瑞吉欧记录法启发；2019 年 7 月赴新加坡负责本科师资培养项目。 | 昆士兰八岁男童因病假午休补考致写作未达标而长期自我否定、最终中断中学与大学学业；新加坡职前教师在大学课堂里不敢说话的习惯、PSLE 分流压力、“怕输主义”（kiasuism）与两岁起无资质监管的低龄补习潮。 |
 
 > [!note]- 术语区分：Examination 与 Test
-> 在英语日常用法中，“examination”与“test”常作为名词互换使用，但二者存在语义分工：“examination”多指考核特定修习课程的正式测评工具（如英国 GCE/A-level、孟加拉国 SSC/HSC 毕业考试），而“test”则常与考查特定技能或知识的测验相关联（如澳大利亚 NAPLAN 与州级读写算测验）（Collins Dictionary）。
+> 在英语日常用法中，“examination”与“test”常作为名词互换使用，但二者存在语义分工：“examination”多指考核特定修习课程的正式测评工具（如英国 GCE/A-level、孟加拉国 [[South-South Cooperation|SSC]]/HSC 毕业考试），而“test”则常与考查特定技能或知识的测验相关联（如澳大利亚 NAPLAN 与州级读写算测验）（Collins Dictionary）。
 
 ---
 
@@ -244,7 +241,7 @@ issuing_organization: ""
 
 > [!feature] 支撑教育数据景观的三股跨界推力
 > - **让人喘不过气的情动观念** 澳洲男童的自卑与新加坡大学生的失语表明，“指标社会”（Beer, 2016）里的分数自带刺痛人的羞耻、恐惧和焦虑；这种个体能力被系统性边缘化的机制，在澳大利亚即便已有大量研究记录其局限（Howell, 2016; Rice et al., 2016），依然难以扭转。学生与家长因学业压力承受的焦虑甚至青少年自杀风险，远不止发生在单一国家（OECD, 2017; Kosidou et al., 2014; Min, 2019）；功绩制信念甚至让焦虑的新加坡家长自己出面反对淡化 PSLE 筛选的改革（Ng, 2020），堵死了其他评价办法的空间。
-> - **媒体放大与教学顺从** 无论是孟加拉国将放榜变成社会奇观，还是新加坡 PSLE、澳大利亚 NAPLAN 与英国统考成绩在媒体上的轰动报道（mediascapes），媒体渲染把冷硬的数字炒热成全社会围观的监视工具，使“受控的”数据直接催生出同样“控制型的”教学方式（Ng, 2016）和步步退让的“数据屈从”（[[ASEAN Credit Transfer System|acts]] of data submission）（Lewis & Hartong, 2021）。
+> - **媒体放大与教学顺从** 无论是孟加拉国将放榜变成社会奇观，还是新加坡 PSLE、澳大利亚 NAPLAN 与英国统考成绩在媒体上的轰动报道（mediascapes），媒体渲染把冷硬的数字炒热成全社会围观的监视工具，使“受控的”数据直接催生出同样“控制型的”教学方式（Ng, 2016）和步步退让的“数据屈从”（acts of data submission）（Lewis & Hartong, 2021）。
 > - **无孔不入的商业算盘** 英国高校招生排名背后的 QS 与日本、台湾数据服务公司，新加坡和孟加拉国遍布商场的私人补习产业，以及澳大利亚超市和报刊亭架上的 NAPLAN 模拟题册，组成了一条把分数变现的金融景观（Appadurai, 1996）。公私合作与商业利益把公立学校和家庭客厅紧紧绑在同一台问责机器上（Hogan & Thompson, 2021）。
 
 > [!sub-claim] 2. 疫情应急算法用历史数字替代真实学习，把教育权威交给了不懂教学的“影子专业人员”
@@ -302,7 +299,7 @@ issuing_organization: ""
 > [!citation-card] 破除大数据迷思，做批判性数据实践者
 > 借此，我们既要破除“脱离数据便无法生存”的迷思（Couldry, 2017, p. 238），也要在日常工作里把自己变为“批判性数据实践者”（Van Dijck, 2017, p. 12），反过来重塑人们理解和使用数据的方式。也就是说，我们要为数据祛魅，同时重新想象它的可能。
 >
-> *By doing so, we seek to 'refuse the myth' (Couldry 2017, 238) of how data [[Construct|construct]] us, but also how we, in turn, can reconstitute how data are construed in our everyday practices as 'critical data practitioners' (van Dijck 2017, 12). That is, we seek to demystify data, at the same time we wish to reimagine it.*
+> *By doing so, we seek to 'refuse the myth' (Couldry 2017, 238) of how data construct us, but also how we, in turn, can reconstitute how data are construed in our everyday practices as 'critical data practitioners' (van Dijck 2017, 12). That is, we seek to demystify data, at the same time we wish to reimagine it.*
 
 > [!citation-card] 本雅明笔下被“进步”风暴推着走的“历史天使”
 > 他的脸朝向过去。在我们眼中一连串的事件，在他看来只是一场接连不断的灾难——残骸不断堆叠在残骸之上，呼啸着砸向他的脚前。天使本想留下来，唤醒逝者，把破碎的一切拼合复原。可一股风暴正从天堂吹来，猛烈地缠住他的双翼，让他再也合不拢翅膀。风暴裹挟着他身不由己地倒退着冲向未来，而他眼前的废墟却越堆越高、直抵天际。这股风暴，就是我们所谓的“进步”。（Benjamin, 1992, p. 249）
