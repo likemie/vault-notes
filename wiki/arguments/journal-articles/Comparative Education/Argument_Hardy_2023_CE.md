@@ -39,7 +39,6 @@ related_concepts:
   - "[[Education Export]]"
   - "[[Academic Achievement]]"
   - "[[Class Size]]"
-  - "[[South-South Cooperation]]"
   - "[[Side Effects]]"
   - "[[Rote Learning]]"
   - "[[Singlish]]"
@@ -83,7 +82,7 @@ title: "Argument_Hardy_2023_CE"
 argument_key: "Argument_Hardy_2023_CE"
 argument_display_title: "Reimagining and demystifying data: A storytelling approach"
 argument_kind: "journal-article"
-argument_related_count: 43
+argument_related_count: 42
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -203,7 +202,7 @@ issuing_organization: ""
 > [!case] 案例二｜奥拜德亲历的孟加拉国数据注水与 130 万考生全员自动通过困境
 > - **信奉考分改变命运的社会氛围** 在经济尚不富裕却致力于迈向中等收入行列的孟加拉国，教育被赋予极高的社会价值，人们普遍相信[[Academic Achievement|学业成就]]能打破贫困循环、实现个人与社会的阶层流动。尽管社会并不否认全面发展的重要性，全国统考分数依然是衡量教、学与学校质量的唯一核心尺度，纸媒和电子媒体每年公布榜单犹如全民参与的社会仪式（Ali et al., 2020）。为了冲刺十年级结业统考，许多学校专门开办考前特训班，承诺提分的[[Cram Schools|影子教育]]（校外补习）亦十分普遍。
 > - **2009 年后为了政绩的数据工程** 2009 年现政府在争议局势中上台后，为转移公众对民主议题的注意力，政府许诺在教育等各个领域实现更大规模的发展目标，并随之推出一套粉饰政绩的宣传话语。落在教育上，提高统考及格率最省事的途径便是数据工程（data engineering）。对比本世纪头五年不足 50% 的及格率，2010 年以来十年级中学毕业证书考试（Secondary School Certificate，SSC）通过率几乎翻倍，达到每年近 80%，2014 年更飙升至近 93%，数据通胀成了过去十年的显著特征。
-> - **2020–2021 年 130 万高中生全员自动通过** 2020 年 3 月起孟加拉国学校停课长达一年半（直至 2021 年 9 月才重开），各地考委无法为普通、宗教和职业三大教育轨道的 130 万名十二年级生举办高中毕业证书考试（Higher Secondary Certificate，HSC）。和英国教育部的应急思路如出一辙，当局在未办考试的情况下套用公式——**十年级 [[South-South Cooperation|SSC]] 成绩占 75% 加上八年级初中毕业证书考试（Junior Secondary Certificate，JSC）成绩占 25%**——直接公布了 **100% 及格率**。结果高等教育部门在分配本科入学名额时陷入极大困境；更苦涩的是，不少学生虽幸运跨过了毕业门槛，却生怕在看重靠真才实学挣来分数的社会里，背负因技术权宜与政治操作而贴上的自动过关社会污名。
+> - **2020–2021 年 130 万高中生全员自动通过** 2020 年 3 月起孟加拉国学校停课长达一年半（直至 2021 年 9 月才重开），各地考委无法为普通、宗教和职业三大教育轨道的 130 万名十二年级生举办高中毕业证书考试（Higher Secondary Certificate，HSC）。和英国教育部的应急思路如出一辙，当局在未办考试的情况下套用公式——**十年级 SSC 成绩占 75% 加上八年级初中毕业证书考试（Junior Secondary Certificate，JSC）成绩占 25%**——直接公布了 **100% 及格率**。结果高等教育部门在分配本科入学名额时陷入极大困境；更苦涩的是，不少学生虽幸运跨过了毕业门槛，却生怕在看重靠真才实学挣来分数的社会里，背负因技术权宜与政治操作而贴上的自动过关社会污名。
 
 > [!sub-claim] 3. 澳大利亚全国测评沦为只盯着分数下滑的层层施压竞赛
 
