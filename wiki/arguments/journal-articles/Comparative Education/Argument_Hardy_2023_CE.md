@@ -45,7 +45,6 @@ related_concepts:
   - "[[Singlish]]"
   - "[[Sense of Shame]]"
   - "[[Professional Judgment]]"
-  - "[[South-South Cooperation]]"
 related_theories:
   - "[[Appadurai's Global Cultural Flows]]"
   - "[[Human Capital Theory]]"
@@ -83,7 +82,7 @@ title: "Argument_Hardy_2023_CE"
 argument_key: "Argument_Hardy_2023_CE"
 argument_display_title: "Reimagining and demystifying data: A storytelling approach"
 argument_kind: "journal-article"
-argument_related_count: 43
+argument_related_count: 42
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -292,7 +291,7 @@ issuing_organization: ""
 > [!stat-cards]- 核心数据
 > - **4.89M** 2020 年英国资格与考试监管办公室（Ofqual）理事会及咨询委员会所监管的全球学历证书颁发总量（份）（Barcham, 2021）。
 > - **< 50% → ≈ 93%** 孟加拉国中学毕业证书考试（SSC）通过率从 21 世纪初前五年的不足 50% 攀升至 2010 年后的近 80% 与 2014 年的近 93%，反映政治性“数据工程”造成的长期数据通胀。
-> - **1.3M / 100%** 2020 年疫情停课期间孟加拉国普通、宗教与职业三大教育轨道的高中毕业生规模（人）及当局按 [[South-South Cooperation|SSC]]（75%）与 JSC（25%）公式生成的自动通过率。
+> - **1.3M / 100%** 2020 年疫情停课期间孟加拉国普通、宗教与职业三大教育轨道的高中毕业生规模（人）及当局按 SSC（75%）与 JSC（25%）公式生成的自动通过率。
 > - **2** 澳大利亚昆士兰州一所乡村小学五年级参加全国读写与计算能力测评计划（[[NAPLAN]]）的学生人数（名），区域副主管（ARD）仍据此追问校长年度分数为何下滑（Hardy, 2021）。
 
 ---
