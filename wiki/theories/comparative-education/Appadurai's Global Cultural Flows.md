@@ -66,7 +66,7 @@ updated: 2026-12-10
 ---
 
 > [!theory-origin] 提出者如何形成理论
-> - **提出者与原始文本** 人类学家阿尔君·阿帕杜莱（Arjun Appadurai）于 1990 年发表《全球文化经济中的断裂与差异》（*Disjuncture and Difference in the Global Cultural Economy*），并于 1996 年在《消失的现代性》（*Modernity at Large: Cultural Dimensions of Globalization*）中系统阐发（本条目基于二手转引整理，原典待核）。[[Argument_Hardy_2023_CE|(Hardy et al., 2023)]]
+> - **提出者与原始文本** 人类学家阿尔君·阿帕杜莱（Arjun Appadurai）于 1990 年发表《全球文化经济中的断裂与差异》（*Disjuncture and Difference in the Global Cultural Economy*），并于 1996 年在《消失的现代性》（*Modernity at Large: Cultural Dimensions of Globalization*）中系统阐发（基于二手文献转引整理，原著待核）。[[Argument_Hardy_2023_CE|(Hardy et al., 2023)]]
 > - **原初问题** 随着跨国互联互通日益加深，全球范围内的文化与经济流动呈现高度流动与不规则形态，亟需一种能够呈现这种多维断裂与流动特征的启发式概念工具。
 > - **理论资源与材料** 立足全球化进程中的文化流动现象，并对话[[Benedict Anderson|本尼迪克特·安德森]]（Benedict Anderson）关于想象共同体的讨论，将想象界定为具有社会实践力量的集体想象（imaginaire）。[[Argument_Hardy_2023_CE|(Hardy et al., 2023)]]
 > - **形成路径** 通过借用地理“景观”（-scape）后缀，将全球文化流动拆解为五个既相互关联又呈现不规则流动形态的维度，用以分析不同行动者在特定位置所感知的全球格局。[[Argument_Hardy_2023_CE|(Hardy et al., 2023)]]

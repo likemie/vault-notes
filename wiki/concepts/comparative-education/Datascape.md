@@ -107,7 +107,7 @@ updated: 2026-12-10
 > **虚幻权威与切身情动** 尽管主导性教育数据常因政治操纵或[[Algorithmic Bias|算法偏差]]而短暂失真，其塑造的情动性意识形态景观仍对学生与教师产生持久的心理与行为束缚。
 
 > [!claim] Hardy, I., Phillips, L., Reyes, V., & Hamid, M. O.
-> **数据神话与主体边缘化** 无论是英国 2020 年基于学校历史成绩与[[Class Size|班级规模]]推算的普通教育高级程度证书（General Certificate of Education Advanced Level，A-level）算法风波、孟加拉国的高中毕业考试百分百自动通过机制，还是[[NAPLAN|澳大利亚全国读写与计算能力测评计划]]（[[NAPLAN]]）与新加坡[[Primary School Leaving Examination|小六离校考试]]（PSLE）引发的学生自我否定与课堂沉默，都显示主导性数据常脱离真实学习情境并固化既有不平等；个体叙事与故事讲述可以作为替代性数据，打破数据全知全能的神话并重新想象更具教育意义的评价方式。[[Argument_Hardy_2023_CE|(Hardy et al., 2023)]]
+> **数据神话与主体边缘化** 无论是英国 2020 年基于学校历史成绩与[[Class Size|班级规模]]推算的普通教育高级程度证书（General Certificate of Education Advanced Level，A-level）算法风波、孟加拉国的高中毕业考试百分百自动通过机制，还是[[NAPLAN|澳大利亚全国读写与计算能力测评计划]]（[[NAPLAN]]）与新加坡[[Primary School Leaving Examination|小六离校考试]]（PSLE）引发的学生自我否定与课堂沉默，都显示主导性数据常脱离真实学习情境并固化既有不平等；教育从业者的亲历叙事可以作为另类证据，打破数据全知全能的神话并重塑教育评价。[[Argument_Hardy_2023_CE|(Hardy et al., 2023)]]
 
 ---
 
@@ -140,4 +140,4 @@ updated: 2026-12-10
 ---
 
 > [!evidence-grid-a|notitle] 相关研究索引
-> - [[Argument_Hardy_2023_CE|Hardy et al. (2023)]] — 通过英格兰、孟加拉国、澳大利亚与新加坡四位学者的自传式故事，剖析教育数据景观的时空压缩、情动效应与商业化网络，并以叙事作为替代性数据挑战数据神话。
+> - [[Argument_Hardy_2023_CE|Hardy et al. (2023)]] — 通过英格兰、孟加拉国、澳大利亚与新加坡四位学者的自传式故事，剖析教育数据景观的时空压缩、情动效应与商业化网络，并以亲历叙事作为另类证据挑战数据神话。
