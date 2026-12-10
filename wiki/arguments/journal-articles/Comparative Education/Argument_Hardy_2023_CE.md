@@ -69,7 +69,6 @@ related_facts:
   - "[[PISA for Development]]"
   - "[[UN Sustainable Development Goals]]"
   - "[[Singapore Ministry of Education]]"
-  - "[[American Spaces]]"
 related_arguments:
   - "[[Argument_Anderson_2016_Verso]]"
 sources:
@@ -84,7 +83,7 @@ title: "Argument_Hardy_2023_CE"
 argument_key: "Argument_Hardy_2023_CE"
 argument_display_title: "Reimagining and demystifying data: A storytelling approach"
 argument_kind: "journal-article"
-argument_related_count: 44
+argument_related_count: 43
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -104,7 +103,7 @@ issuing_organization: ""
 > 尽管主流观念总把教育数据包装成普遍有益、客观精准且基于证据的必备工具，但英格兰、孟加拉国、澳大利亚与新加坡四地校园的亲身经历表明，这些数据不仅频频失真，还常被商业利益与政治算计左右，给学生和教师带来深重的情感伤害；把亲身经历写成故事当作另一种重要证据，能拆穿跨界数据网络如何施压，进而打破数据迷信并改写教育评价。
 
 > [!concept-lens] 阅读透镜
-> - **对象** 英格兰高校国际招生网络与 2020 年普通教育高级程度证书（General Certificate of Education Advanced Level，GCE/A-level）预测算法、孟加拉国中学与高中统考的分数膨胀和疫情自动通过机制、澳大利亚昆士兰州[[NAPLAN|全国读写与计算能力测评计划]]（National Assessment Program – Literacy and Numeracy，[[NAPLAN]]）行政问责与州级统考创伤、新加坡[[Primary School Leaving Examination|小六离校考试]]（Primary School Leaving Examination，PSLE）与两岁起步的校外补习风潮。
+> - **对象** 英格兰高校国际招生网络与 2020 年普通教育高级程度证书（General Certificate of Education Advanced Level，GCE/A-level）预测算法、孟加拉国中学与高中统考的分数膨胀和疫情自动通过机制、澳大利亚昆士兰州[[NAPLAN|全国读写与计算能力测评计划]]（National Assessment Program – Literacy and Numeracy，NAPLAN）行政问责与州级统考创伤、新加坡[[Primary School Leaving Examination|小六离校考试]]（Primary School Leaving Examination，PSLE）与两岁起步的校外补习风潮。
 > - **张力** 主流[[Discourse|话语]]渲染的无处不在、无所不能且人人受惠的数据光环，与数据在现实教育场景中暴露出的误差频出、阶层偏袒、商业逐利和身心伤害之间的巨大落差。
 > - **贡献** 跳出英美中心和单纯技术标准的分析视角，把[[Appadurai's Global Cultural Flows|全球文化流动]]、[[Time-Space Compression|时空压缩]]、[[Topological Spatialisation|拓扑空间化]]和情感体验融入[[Datascape|数据景观]]，示范如何用个人叙事和图像创作挑战简化型量化指标。
 
@@ -165,7 +164,7 @@ issuing_organization: ""
 > - **数据带有多种社会属性** 数据既可以被当作修辞手段来理解（Rosenberg, 2013），也具有社会建构性、物质载体、意识形态倾向、商品属性与公共利益属性（Kitchin, 2014, p. 4）；如今无论是中小学（Hardy, 2021）还是大学（Williamson et al., 2020），都陷入了繁琐的量化考核与标准化采集工程。
 > - **超越英美视野与公私合谋** 西方之外的学校数据化与英美并不相同，亟需跳出英美中心视角来理解各地实态（Takayama & Lingard, 2018）；同时，学校[[Data Infrastructure|数据基础设施]]（Sellar, 2019）正与私营企业及外部机构捆绑成庞大的公私合作网络，把商业算计直接嵌进公立教育日常（Hogan & Thompson, 2021）。
 > - **大学指标竞赛与日常监视** 在[[Neoliberalism|新自由主义]]驱使下，高校日益被缺乏反思的保守管理实践主导，陷入僵尸领导、学术明星与新自由主义意识形态的泥淖（Smyth, 2017），一味竞逐发表数量和排名指标；人工智能、[[Learning Analytics|学习分析]]和大数据正同步进入大学教学与中小学日常，催生新型监视与强化绩效管理（Williamson et al., 2020; Castaneda & Selwyn, 2018）。
-> - **国际测评的去情境化与研究盲区** [[OECD|经济合作与发展组织]]（Organisation for Economic Co-operation and Development，[[OECD]]）借[[PISA|国际学生评估项目]]（Programme for International Student Assessment，[[PISA]]）分数打造强化学校管理与问责的治理工具（Münch & Wieczorek, 2023），借[[PISA for Development|发展中国家国际学生评估项目]]（[[PISA for Development]]）与 2030 学习框架配合[[UN Sustainable Development Goals|可持续发展目标]]扩张版图（Xiaomin & Auld, 2020），学校版 PISA 更用扁平[[Ontology|本体论]]绕过国家与地方脉络，将学校从本土情境中剥离出来进行国际排位比拼（Lewis & Lingard, 2022）。但现有研究依然很少追问：这些数据在跨国流动与时间加速中究竟如何运作，又给一线师生带来了怎样的切身感受？
+> - **国际测评的去情境化与研究盲区** [[OECD|经济合作与发展组织]]（Organisation for Economic Co-operation and Development，OECD）借[[PISA|国际学生评估项目]]（Programme for International Student Assessment，PISA）分数打造强化学校管理与问责的治理工具（Münch & Wieczorek, 2023），借[[PISA for Development|发展中国家国际学生评估项目]]与 2030 学习框架配合[[UN Sustainable Development Goals|可持续发展目标]]扩张版图（Xiaomin & Auld, 2020），学校版 PISA 更用扁平[[Ontology|本体论]]绕过国家与地方脉络，将学校从本土情境中剥离出来进行国际排位比拼（Lewis & Lingard, 2022）。但现有研究依然很少追问：这些数据在跨国流动与时间加速中究竟如何运作，又给一线师生带来了怎样的切身感受？
 
 > [!sub-claim] 2. 跨国流动与节奏加速让虚幻的数据标准压得人喘不过气
 
@@ -203,8 +202,8 @@ issuing_organization: ""
 
 > [!case] 案例二｜奥拜德亲历的孟加拉国数据注水与 130 万考生全员自动通过困境
 > - **信奉考分改变命运的社会氛围** 在经济尚不富裕却致力于迈向中等收入行列的孟加拉国，教育被赋予极高的社会价值，人们普遍相信[[Academic Achievement|学业成就]]能打破贫困循环、实现个人与社会的阶层流动。尽管社会并不否认全面发展的重要性，全国统考分数依然是衡量教、学与学校质量的唯一核心尺度，纸媒和电子媒体每年公布榜单犹如全民参与的社会仪式（Ali et al., 2020）。为了冲刺十年级结业统考，许多学校专门开办考前特训班，承诺提分的[[Cram Schools|影子教育]]（校外补习）亦十分普遍。
-> - **2009 年后为了政绩的数据工程** 2009 年现政府在争议局势中上台后，为转移公众对民主议题的注意力，政府许诺在教育等各个领域实现更大规模的发展目标，并随之推出一套粉饰政绩的宣传话语。落在教育上，提高统考及格率最省事的途径便是数据工程（data engineering）。对比本世纪头五年不足 50% 的及格率，2010 年以来十年级中学毕业证书考试（Secondary School Certificate，[[South-South Cooperation|SSC]]）通过率几乎翻倍，达到每年近 80%，2014 年更飙升至近 93%，数据通胀成了过去十年的显著特征。
-> - **2020–2021 年 130 万高中生全员自动通过** 2020 年 3 月起孟加拉国学校停课长达一年半（直至 2021 年 9 月才重开），各地考委无法为普通、宗教和职业三大教育轨道的 130 万名十二年级生举办高中毕业证书考试（Higher Secondary Certificate，HSC）。和英国教育部的应急思路如出一辙，当局在未办考试的情况下套用公式——**十年级 SSC 成绩占 75% 加上八年级初中毕业证书考试（Junior Secondary Certificate，JSC）成绩占 25%**——直接公布了 **100% 及格率**。结果高等教育部门在分配本科入学名额时陷入极大困境；更苦涩的是，不少学生虽幸运跨过了毕业门槛，却生怕在看重靠真才实学挣来分数的社会里，背负因技术权宜与政治操作而贴上的自动过关社会污名。
+> - **2009 年后为了政绩的数据工程** 2009 年现政府在争议局势中上台后，为转移公众对民主议题的注意力，政府许诺在教育等各个领域实现更大规模的发展目标，并随之推出一套粉饰政绩的宣传话语。落在教育上，提高统考及格率最省事的途径便是数据工程（data engineering）。对比本世纪头五年不足 50% 的及格率，2010 年以来十年级中学毕业证书考试（Secondary School Certificate，SSC）通过率几乎翻倍，达到每年近 80%，2014 年更飙升至近 93%，数据通胀成了过去十年的显著特征。
+> - **2020–2021 年 130 万高中生全员自动通过** 2020 年 3 月起孟加拉国学校停课长达一年半（直至 2021 年 9 月才重开），各地考委无法为普通、宗教和职业三大教育轨道的 130 万名十二年级生举办高中毕业证书考试（Higher Secondary Certificate，HSC）。和英国教育部的应急思路如出一辙，当局在未办考试的情况下套用公式——**十年级 [[South-South Cooperation|SSC]] 成绩占 75% 加上八年级初中毕业证书考试（Junior Secondary Certificate，JSC）成绩占 25%**——直接公布了 **100% 及格率**。结果高等教育部门在分配本科入学名额时陷入极大困境；更苦涩的是，不少学生虽幸运跨过了毕业门槛，却生怕在看重靠真才实学挣来分数的社会里，背负因技术权宜与政治操作而贴上的自动过关社会污名。
 
 > [!sub-claim] 3. 澳大利亚全国测评沦为只盯着分数下滑的层层施压竞赛
 
@@ -280,7 +279,7 @@ issuing_organization: ""
 
 > [!pathways] 改写教育评价方式的三个着力点
 > 1. **接纳不能被技术清洗的生活细节** 真实故事天生毛糙、零碎、无法像统计报表那样被随意清洗；正是这种删不掉的复杂性，揭穿了标准化数据号称放之四海而皆准且短暂易误的幻觉（Schäfer & van Es, 2017）。
-> 2. **打开全球南方与多元本地视野** 就像比较教育学者欧文·爱泼斯坦在编纂二十世纪名家文集时特意不写结语那样，考温（Cowen, 2020）指出这是因为全球南方、亚洲作为方法以及对[[American Spaces|美国中心]]主义殖民倾向的反思仍在持续推动学科生长；把这些来自不同角落尤其是全球南方的故事聚在一起，才能长出更接地气也更有回应力的数据观念。
+> 2. **打开全球南方与多元本地视野** 就像比较教育学者欧文·爱泼斯坦在编纂二十世纪名家文集时特意不写结语那样，考温（Cowen, 2020）指出这是因为全球南方、亚洲作为方法以及对美国中心主义殖民倾向的反思仍在持续推动学科生长；把这些来自不同角落尤其是全球南方的故事聚在一起，才能长出更接地气也更有回应力的数据观念。
 > 3. **和被沉默的人一起反复核对写故事** 研究者不能只满足于单方面采集故事，更要通过持续往来和反复核对，用当事人自己的话和长期被忽略的学生、家长、教师共同写就故事；这些叙事不追求像统计定律那样放之四海而皆准，只求对得起当事人的真实处境，从而带动更多人换一种眼光看待数据与教育。
 
 ---
