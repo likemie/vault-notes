@@ -257,6 +257,8 @@
     "Adams & Engelmann, 1996": "Adams & Engelmann, 1996",
     "Adams & Farrell (1967)": "Adams & Farrell, 1967",
     "Adams & Farrell, 1967": "Adams & Farrell, 1967",
+    "Adams & Holman Jones (2008)": "Adams & Holman Jones, 2008",
+    "Adams & Holman Jones, 2008": "Adams & Holman Jones, 2008",
     "Adams & Titler (2013)": "Adams & Titler, 2013",
     "Adams & Titler, 2013": "Adams & Titler, 2013",
     "Adams (1983)": "Adams, 1983",
@@ -796,6 +798,8 @@
     "Alsuwat & Young, 2016": "Alsuwat & Young, 2016",
     "Altamura et al. (2023)": "Altamura et al., 2023",
     "Altamura et al., 2023": "Altamura et al., 2023",
+    "Altay (2013)": "Altay, 2013",
+    "Altay, 2013": "Altay, 2013",
     "Altbach & Hazelkorn (2017)": "Altbach & Hazelkorn, 2017",
     "Altbach & Hazelkorn, 2017": "Altbach & Hazelkorn, 2017",
     "Altbach & Knight (2007)": "Altbach & Knight, 2007",
@@ -3236,6 +3240,8 @@
     "Boccia et al., 2015": "Boccia et al., 2015",
     "Bochna (2006)": "Bochna, 2006",
     "Bochna, 2006": "Bochna, 2006",
+    "Bochner (1994)": "Bochner, 1994",
+    "Bochner, 1994": "Bochner, 1994",
     "Boden (1998)": "Boden, 1998",
     "Boden et al. (2000)": "Boden et al., 2000",
     "Boden et al., 2000": "Boden et al., 2000",
@@ -4078,6 +4084,8 @@
     "Bryman, 1988": "Bryman, 1988",
     "Bryman, 2007a": "Bryman, 2007a",
     "Bryman, 2007b": "Bryman, 2007b",
+    "Brynjolfsson & McAfee (2014)": "Brynjolfsson & McAfee, 2014",
+    "Brynjolfsson & McAfee, 2014": "Brynjolfsson & McAfee, 2014",
     "Bräu & Schlickum (2015)": "Bräu & Schlickum, 2015",
     "Bräu & Schlickum, 2015": "Bräu & Schlickum, 2015",
     "Bråten et al. (2011)": "Bråten et al., 2011",
@@ -7038,7 +7046,9 @@
     "Delen & Sen (2021)": "Delen & Sen, 2021",
     "Delen & Sen, 2021": "Delen & Sen, 2021",
     "Deleuze & Guattari (1987)": "Deleuze & Guattari, 1987",
+    "Deleuze & Guattari (1988)": "Deleuze & Guattari, 1988",
     "Deleuze & Guattari, 1987": "Deleuze & Guattari, 1987",
+    "Deleuze & Guattari, 1988": "Deleuze & Guattari, 1988",
     "Deleuze (1992)": "Deleuze, 1992",
     "Deleuze (1994)": "Deleuze, 1994",
     "Deleuze, 1992": "Deleuze, 1992",
@@ -8298,6 +8308,8 @@
     "Ellis (1996)": "Ellis, 1996",
     "Ellis (2004)": "Ellis, 2004",
     "Ellis (2007)": "Ellis, 2007",
+    "Ellis et al. (2011)": "Ellis et al., 2011",
+    "Ellis et al., 2011": "Ellis et al., 2011",
     "Ellis, 1996": "Ellis, 1996",
     "Ellis, 2004": "Ellis, 2004",
     "Ellis, 2007": "Ellis, 2007",
@@ -24042,8 +24054,10 @@
     "Rosenbaum, 2010": "Rosenbaum, 2010",
     "Rosenberg (1963)": "Rosenberg, 1963",
     "Rosenberg (2005)": "Rosenberg, 2005",
+    "Rosenberg (2013)": "Rosenberg, 2013",
     "Rosenberg, 1963": "Rosenberg, 1963",
     "Rosenberg, 2005": "Rosenberg, 2005",
+    "Rosenberg, 2013": "Rosenberg, 2013",
     "Rosenblat et al. (2014)": "Rosenblat et al., 2014",
     "Rosenblat et al., 2014": "Rosenblat et al., 2014",
     "Rosenbloom & Way (2004)": "Rosenbloom & Way, 2004",
@@ -26731,6 +26745,8 @@
     "Springer, 2023": "Springer, 2023",
     "Spronken-Smith (2018)": "Spronken-Smith, 2018",
     "Spronken-Smith, 2018": "Spronken-Smith, 2018",
+    "Spry (2001)": "Spry, 2001",
+    "Spry, 2001": "Spry, 2001",
     "Spuler (1993)": "Spuler, 1993",
     "Spuler, 1993": "Spuler, 1993",
     "Spybrook & Maynard (2019)": "Spybrook & Maynard, 2019",
@@ -27634,6 +27650,8 @@
     "Takao & Kelly, 2003": "Takao & Kelly, 2003",
     "Takase & Yoshida (2021)": "Takase & Yoshida, 2021",
     "Takase & Yoshida, 2021": "Takase & Yoshida, 2021",
+    "Takayama & Lingard (2018)": "Takayama & Lingard, 2018",
+    "Takayama & Lingard, 2018": "Takayama & Lingard, 2018",
     "Takayama (2007)": "Takayama, 2007",
     "Takayama (2008)": "Takayama, 2008",
     "Takayama (2011)": "Takayama, 2011",
@@ -34268,6 +34286,21 @@
       ],
       "title": ""
     },
+    "Adams & Holman Jones, 2008": {
+      "aliases": [
+        "Adams & Holman Jones, 2008",
+        "Adams & Holman Jones (2008)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Adams & Holman Jones, 2008"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Hardy_2023_CE.md"
+      ],
+      "title": ""
+    },
     "Adams & Titler, 2013": {
       "aliases": [
         "Adams & Titler, 2013",
@@ -38144,6 +38177,21 @@
       "seen_in": [],
       "title": "Do new forms of reading pay off? A meta-analysis on the relationship between Leisure Digital Reading Habits and text comprehension."
     },
+    "Altay, 2013": {
+      "aliases": [
+        "Altay, 2013",
+        "Altay (2013)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Altay, 2013"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Hardy_2023_CE.md"
+      ],
+      "title": ""
+    },
     "Altbach & Hazelkorn, 2017": {
       "aliases": [
         "Altbach & Hazelkorn, 2017",
@@ -40909,6 +40957,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cowen(Ed.)_2009_Springer/Argument_Rizvi_Lingard_2009_OECDEducationPolicy.md",
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Hardy_2023_CE.md",
         "wiki/concepts/political-economy-geopolitics/Social Imaginary.md"
       ],
       "title": ""
@@ -56297,6 +56346,21 @@
       "seen_in": [],
       "title": "The Impact of Instruction in Text Structure on Listening Comprehension in Preschool Age Students"
     },
+    "Bochner, 1994": {
+      "aliases": [
+        "Bochner, 1994",
+        "Bochner (1994)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Bochner, 1994"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Hardy_2023_CE.md"
+      ],
+      "title": ""
+    },
     "Boden et al., 2000": {
       "aliases": [
         "Boden et al., 2000",
@@ -62613,6 +62677,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch06.md"
+      ],
+      "title": ""
+    },
+    "Brynjolfsson & McAfee, 2014": {
+      "aliases": [
+        "Brynjolfsson & McAfee, 2014",
+        "Brynjolfsson & McAfee (2014)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Brynjolfsson & McAfee, 2014"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Hardy_2023_CE.md"
       ],
       "title": ""
     },
@@ -84391,6 +84470,21 @@
       ],
       "title": ""
     },
+    "Deleuze & Guattari, 1988": {
+      "aliases": [
+        "Deleuze & Guattari, 1988",
+        "Deleuze & Guattari (1988)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Deleuze & Guattari, 1988"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Hardy_2023_CE.md"
+      ],
+      "title": ""
+    },
     "Deleuze, 1992": {
       "aliases": [
         "Deleuze, 1992",
@@ -93583,6 +93677,21 @@
         "wiki/arguments/reports-policy-documents/Argument_Cowen_2015_CHESS.md"
       ],
       "title": "Ethics, Education Policy and Research: The Phonics Question Reconsidered"
+    },
+    "Ellis et al., 2011": {
+      "aliases": [
+        "Ellis et al., 2011",
+        "Ellis et al. (2011)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Ellis et al., 2011"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Hardy_2023_CE.md"
+      ],
+      "title": ""
     },
     "Ellis, 1996": {
       "aliases": [
@@ -145438,6 +145547,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Parreira do Amaral(Ed.)_2022_Springer/Argument_Thompson_2022_Promising_Student.md",
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Hardy_2023_CE.md",
         "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_McKnight_2020_Discourse.md",
         "wiki/concepts/educational-technology/Digital Self.md",
         "wiki/concepts/sociology-of-education/Data Infrastructure.md"
@@ -209448,6 +209558,21 @@
       ],
       "title": "The file-drawer problem revisited"
     },
+    "Rosenberg, 2013": {
+      "aliases": [
+        "Rosenberg, 2013",
+        "Rosenberg (2013)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Rosenberg, 2013"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Hardy_2023_CE.md"
+      ],
+      "title": ""
+    },
     "Rosenblat et al., 2014": {
       "aliases": [
         "Rosenblat et al., 2014",
@@ -229206,6 +229331,21 @@
       ],
       "title": ""
     },
+    "Spry, 2001": {
+      "aliases": [
+        "Spry, 2001",
+        "Spry (2001)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Spry, 2001"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Hardy_2023_CE.md"
+      ],
+      "title": ""
+    },
     "Spuler, 1993": {
       "aliases": [
         "Spuler, 1993",
@@ -235804,6 +235944,21 @@
       "seen_in": [],
       "title": "The Relationships between the Types of Learning Approaches Used by Undergraduate Nursing Students and their Academic Achievement: A Systematic Review and Meta-Analysis."
     },
+    "Takayama & Lingard, 2018": {
+      "aliases": [
+        "Takayama & Lingard, 2018",
+        "Takayama & Lingard (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Takayama & Lingard, 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Hardy_2023_CE.md"
+      ],
+      "title": ""
+    },
     "Takayama et al., 2017": {
       "aliases": [
         "Takayama et al., 2017",
@@ -236269,6 +236424,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Hardy_2023_CE.md",
         "wiki/arguments/journal-articles/Curriculum Inquiry/Argument_Lim_2015_CurricInq.md"
       ],
       "title": "Meritocracy and Elitism in a Global City: Ideological Shifts in Singapore"

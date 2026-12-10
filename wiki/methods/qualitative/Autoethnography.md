@@ -8,7 +8,7 @@ summary: "研究者编撰关于自己生活或情境的个人化、主观性叙�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 14
+method_related_count: 17
 method_related_level: 1
 method_related_stars: "⭐"
 method_related_color: "#dbeafe"
@@ -23,11 +23,13 @@ related_concepts:
   - "[[Epistemology]]"
   - "[[Source of Knowledge]]"
   - "[[Research Question]]"
+  - "[[Datascape]]"
 related_theories: []
 related_methods:
   - "[[Ethnography]]"
   - "[[Narrative Research]]"
   - "[[Narrative Analysis]]"
+  - "[[Thematic Analysis]]"
   - "[[Participant Observation]]"
   - "[[Fieldwork]]"
   - "[[Qualitative Interview]]"
@@ -37,10 +39,11 @@ related_persons: []
 related_facts: []
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch11]]"
+  - "[[Argument_Hardy_2023_CE]]"
 confidence: medium
 status: draft
 created: 2026-06-24
-updated: 2026-10-29
+updated: 2026-12-10
 ---
 
 > [!def] Autoethnography
@@ -61,7 +64,7 @@ updated: 2026-10-29
 > [!method-stack] 方法层级
 > - **研究设计** [[Narrative Research\|叙事探究]]、反思性案例分析、自我民族志。
 > - **数据收集** 个人记忆、自传式写作、日记、信件、照片、对话记录、自我观察笔记。
-> - **分析方法** [[Narrative Analysis\|叙事分析]]、主题分析、反思性写作、文化批判分析。
+> - **分析方法** [[Narrative Analysis\|叙事分析]]、[[Thematic Analysis|主题分析]]、反思性写作、文化批判分析。
 > - **辅助技术** 情感和身体意识的记录、反思性日志、同伴对话验证。
 
 > [!method-fit] 适用判断
@@ -77,4 +80,4 @@ updated: 2026-10-29
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch11\|Cohen et al. (2011)]] — 在章末简要介绍自我[[Ethnography\|民族志]]为[[Qualitative Research\|质性研究]]的新兴领域，引用 Reed-Denahay (1997)、Ellis (2004) 和 Chang (2008) 为代表作品（p. 453）。
-> - [[Argument_Hardy_2023_CE|Hardy et al. (2023)]] — 四位教育学者采用自传式民族志叙事方法，结合各自在英格兰、孟加拉国、澳大利亚与新加坡的工作与研究经历，反思教育数据景观对学校与大学实践的重构。
+> - [[Argument_Hardy_2023_CE|Hardy et al. (2023)]] — 四位教育学者采用自传式民族志叙事方法，结合各自在英格兰、孟加拉国、澳大利亚与新加坡的工作与研究经历，反思[[Datascape|教育数据景观]]对学校与大学实践的重构。

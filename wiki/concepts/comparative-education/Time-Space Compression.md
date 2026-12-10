@@ -8,10 +8,10 @@ aliases:
 summary: "指由信息通信技术和交通革命驱动的物理距离与沟通时滞的急剧缩减，它深刻改变了资本、劳动力与知识的流动方式，成为界定全球化时代教育变革与传统世界体系历史阶段质性差异的关键本体论基础。"
 type: concept
 domain: "comparative-education"
-related_count: 27
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 30
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - subject/comparative-education
   - theory/globalization
@@ -28,11 +28,13 @@ related_concepts:
   - "[[Neoliberalism]]"
   - "[[Flow]]"
   - "[[Heterogeneity]]"
+  - "[[Scale in Higher Education]]"
   - "[[Lifelong Learning]]"
   - "[[Post-Fordism]]"
   - "[[Knowledge-Based Economy]]"
   - "[[Educational Privatisation]]"
   - "[[Distance Education]]"
+  - "[[Datascape]]"
   - "[[Space of Places]]"
 related_theories:
   - "[[Critical Theory]]"
@@ -52,10 +54,11 @@ related_facts:
   - "[[Dimensions]]"
 related_arguments:
   - "[[Argument_Arnove_2009_WorldSystems]]"
+  - "[[Argument_Hardy_2023_CE]]"
 confidence: medium
 status: draft
 created: 2026-09-29
-updated: 2026-11-19
+updated: 2026-12-10
 ---
 
 ---
@@ -82,7 +85,7 @@ updated: 2026-11-19
 > [!contrast-table] 概念辨析
 > | 维度 | 时空压缩（Time-Space Compression） | 传统世界体系分析（[[World-Systems Theory]]） | 多标度治理（[[Pluri-Scalar Governance]]） |
 > |---|---|---|---|
-> | **[[Ontology\|本体论]]基底** | 技术加速与资本周转的时间物理学重构 | 500 年资本主义世界经济的长时段与等级地理 | 空间尺度（超国家/国家/次国家）与治理维度的矩阵 |
+> | **[[Ontology\|本体论]]基底** | 技术加速与资本周转的时间物理学重构 | 500 年资本主义世界经济的长时段与等级地理 | [[Scale in Higher Education\|空间尺度]]（超国家/国家/次国家）与治理维度的矩阵 |
 > | **核心解释力** | 远距即时互动、[[Virtual University\|虚拟大学]]与跨国抗争的物理可能性 | 中心-半边缘-边缘的不平等劳动分工与霸权转移 | 全球化冲击下主权国家教育职能的多尺度重新安置 |
 > | **对国家的看法** | 国家边界在即时资本与信息冲击下被高度穿透 | 国家是世界体系中保护资本积累的核心政治容器 | 国家主权并未消亡，是在不同标度间经历重组与重构 |
 
@@ -108,7 +111,7 @@ updated: 2026-11-19
 ---
 
 > [!concept-proposition] 命题一｜时空压缩推动了全球资本积累方式与教育劳动的弹性化重构
-> **[[Varieties of Capitalism|生产体制]]转型与教育功能的重塑** 聚焦时空压缩如何改变现代资本主义的积累机制，以及这种改变如何倒逼教育系统从标准化培养转向弹性适应。
+> **[[Varieties of Capitalism|生产体制]]转型与教育功能的重塑** 聚焦时空压缩如何改变现代资本主义的积累机制，以及这种改变如何迫使教育系统从标准化培养转向弹性适应。
 
 > [!claim] Harvey, D.
 > **[[Post-Fordism|后福特制]]积累与弹性专精** 资本主义为克服利润率下降与过度积累危机，必须加速资本循环周期；时空压缩瓦解了刚性的福特制国家生产框架，催生了以即时响应、灵活雇佣和跨国供应链为特征的弹性积累体制，对劳动力提出了多技能与快速重构的要求。[[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, pp. 106–107)]]
@@ -132,16 +135,16 @@ updated: 2026-11-19
 > [!contrast-table] 所有命题归纳
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
-> | **生产体制与教育弹性化** | 阐明时空压缩如何驱使资本主义生产从福特制转向丰田制，并倒逼教育系统转向[[Lifelong Learning\|终身学习]]与弹性技能培养 | 全球知识经济、新资本主义劳动过程、跨国[[Distance Education\|远程教育]]研究 | Harvey, D.; Arnove, R. F. |
+> | **生产体制与教育弹性化** | 阐明时空压缩如何驱使资本主义生产从福特制转向丰田制，并迫使教育系统转向[[Lifelong Learning\|终身学习]]与弹性技能培养 | 全球知识经济、新资本主义劳动过程、跨国[[Distance Education\|远程教育]]研究 | Harvey, D.; Arnove, R. F. |
 > | **网络赋能与跨国草根反抗** | 揭示通信技术跨越空间阻隔的特性如何为被边缘化群体提供全球协同抗争与身份重构的平台 | 国际教师工会运动、反新自由主义教育私有化抗争、原住民教育权运动 | Castells, M.; Arnove, R. F. |
 
 ---
 
 > [!dev-timeline] 概念演变
-> - **1989 年 — 理论奠基** 大卫·哈维在《后现代的状况》（*The Condition of Postmodernity*）中系统阐释时空压缩概念，将其定位为晚期资本主义弹性积累的核心地理特征。[[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, p. 106)]]
+> - **1989 年 — 理论提出** 大卫·哈维在《后现代的状况》（*The Condition of Postmodernity*）中系统阐释时空压缩概念，将其定位为晚期资本主义弹性积累的核心地理特征。[[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, p. 106)]]
 > - **1990 年代 — 全球化理论核心支柱** [[Anthony Giddens|安东尼·吉登斯]]（Anthony Giddens）与[[David Held|戴维·赫尔德]]（David Held）等社会学家将时空压缩与时空延伸（time-space distanciation）确立为全球化宏观理论的核心支柱。[[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, p. 107)]]
 > - **2000 年代 — 引入比较教育政治经济学** [[Robert Arnove|阿诺夫]]等人将时空压缩概念引入比较教育学，用以界定全球化相较于传统[[World-Systems Theory|世界体系理论]]的质性转变，并解释[[Virtual University|虚拟大学]]、跨国劳动力重组与[[Globalization from Below|自下而上的全球化]]抗争。[[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, pp. 106–107, 112–114)]]
-> - **2020 年代 — 延伸至教育数据景观与算法加速** 哈迪（Ian Hardy）等结合加速主义与拓扑文化视角指出，数字技术基础设施与新冠疫情下的应急算法决策催生了质性升级的时空压缩，使时间加速与空间压缩交织于实时教育数据监视之中。[[Argument_Hardy_2023_CE|(Hardy et al., 2023)]]
+> - **2020 年代 — 延伸至[[Datascape|教育数据景观]]与算法加速** 哈迪（Ian Hardy）等结合加速主义与拓扑文化视角指出，数字技术基础设施与新冠疫情下的应急算法决策催生了质性升级的时空压缩，使时间加速与空间压缩交织于实时教育数据监视之中。[[Argument_Hardy_2023_CE|(Hardy et al., 2023)]]
 
 ---
 

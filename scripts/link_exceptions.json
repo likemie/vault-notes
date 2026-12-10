@@ -2810,5 +2810,43 @@
       "sentence": "借助对 WYB 2006 的重读与 2002 年哈萨克斯坦记忆文本，比较研究中的数字指标已演变为超国家软治理工具，试图通过文化性拥抱重塑国民教育体系，却在实际落地时遭遇深厚的本土社会叙事抵抗。",
       "target": "wiki/facts/hong-kong/National Education.md"
     }
+  ],
+  "wiki/theories/comparative-education/Appadurai's Global Cultural Flows.md": [
+    {
+      "sentence": "**提出者与原始文本** 人类学家阿尔君·阿帕杜莱（Arjun Appadurai）于 1990 年发表《全球文化经济中的断裂与差异》（*Disjuncture and Difference in the Global Cultural Economy*），并于 1996 年在《消失的现代性》（*Modernity at Large: Cultural Dimensions of Globalization*）中系统阐发（本条目基于二手转引整理，原典待核）。",
+      "target": "wiki/facts/global/Dimensions.md"
+    },
+    {
+      "sentence": "**不能直接推出** 识别出某种全球景观的存在，不能直接推出各国地方教育实践必然走向同质化，仍需检视不同国家与次国家情境中的差异化回应。",
+      "target": "wiki/concepts/educational-philosophy/Alienation.md"
+    }
+  ],
+  "wiki/concepts/educational-technology/Datafication of Education.md": [
+    {
+      "sentence": "**以自传式叙事解构数据神话** 跨越英格兰、孟加拉国、澳大利亚与新加坡四国的教育经历显示，无论是新冠疫情期间英国普通教育高级程度证书（A-level）算法固化私立学校优势、孟加拉国高中考试数据通胀与百分百自动通过，还是澳大利亚NAPLAN与新加坡小六离校考试催生的商业备考市场、课堂沉默与学生自我否定，均揭示标准化数据既多变易错又带来沉重情动代价；将教育从业者的亲历故事作为替代性数据，有助于打破数据神话并重新想象教育评价。",
+      "target": "wiki/facts/china/Zhongkao.md"
+    }
+  ],
+  "wiki/arguments/journal-articles/Comparative Education/Argument_Hardy_2023_CE.md": [
+    {
+      "sentence": "将阿帕杜莱全球文化流动理论与时空压缩、拓扑空间化整合进数据景观，能够把招生商业机构、政府预测算法、媒体放榜仪式与商场补习产业纳入同一跨尺度分析图谱；再结合情动理论与自传式民族志叙事，把教育从业者切身感受到的羞耻、恐惧、失语与污名转化为与主导性数字正面交锋的替代性证据。",
+      "target": "wiki/concepts/higher-education/Scale in Higher Education.md"
+    },
+    {
+      "sentence": "先逐一呈现涵盖大学与中小学场域的四段国别及跨国叙事，随后在空间、时间、公私利益、算法操作与情动后果维度上展开跨故事横向综合，提炼跨越北方、东方与南方情境的共性机制与差异化张力。",
+      "target": "wiki/concepts/educational-philosophy/Alienation.md"
+    },
+    {
+      "sentence": "孟加拉国长期以放榜为“社会仪式”的国家统考文化、2009 年后政治性“数据工程”导致的 SSC 通过率飙升（<50% 至 ≈93%），以及 2020–2021 年疫情停课期间对 130 万名十二年级生套用 SSC（75%）+ JSC（25%）公式生成的 100% HSC 自动通过机制。",
+      "target": "wiki/concepts/comparative-education/South-South Cooperation.md"
+    },
+    {
+      "sentence": "**媒体景观与社会奇观化** 在孟加拉国、澳大利亚与英格兰，大众媒体与电子媒介对考试结果的轰动式报道及社会仪式化渲染（mediascapes），将受控的标准化数据转化为要求师生顺从的控制性教学（controlling approach to teaching）与“数据屈从”（acts of data submission）（Lewis & Hartong, 2021）。",
+      "target": "wiki/facts/multi/ASEAN Credit Transfer System.md"
+    },
+    {
+      "sentence": "**与边缘群体持续核对并共构叙事** 未来的研究须将目光投向长期在主导性数据话语中被沉默、忽视或压制的学生、家长与教师；这类故事绝不能单向“收集”，而必须通过持续互动与反复核对，以当事人自己的话语加以共同建构（co-construct），在不追求实证主义“可推广性”的前提下忠实呈现真实体验，以此激励他者以更具教育意义的方式生产并回应数据。",
+      "target": "wiki/concepts/research-methodology/Construct.md"
+    }
   ]
 }
