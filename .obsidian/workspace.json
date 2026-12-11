@@ -4,22 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "3258997f402924cc",
+        "id": "6de6661898059141",
         "type": "tabs",
         "children": [
           {
-            "id": "ebd67f19fb555ef2",
+            "id": "0cf23312e18122ed",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "wiki/arguments/journal-articles/Comparative Education/Argument_Hardy_2023_CE.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Argument_Hardy_2023_CE"
+              "title": "新标签页"
             }
           }
         ]
@@ -239,8 +234,11 @@
       "ai-usage-float:显示或隐藏额度浮窗": false
     }
   },
-  "active": "ebd67f19fb555ef2",
+  "active": "0cf23312e18122ed",
   "lastOpenFiles": [
+    "output/一体推进教育科技人才发展/深化科教融汇创新实践__推进教育科技人才一体发展_吴衍涛.md",
+    "wiki/arguments/journal-articles/Comparative Education/Argument_Hardy_2023_CE.md",
+    "output/related-updates/Argument_Hardy_2023_CE-ac3bed5f/batch-005/result.json",
     "output/related-updates/Argument_Hardy_2023_CE-ac3bed5f/batch-004/result.json",
     "output/related-updates/Argument_Hardy_2023_CE-ac3bed5f/batch-003/result.json",
     "output/related-updates/Argument_Hardy_2023_CE-ac3bed5f/batch-002/result.json",
@@ -256,9 +254,7 @@
     "output/related-updates/Argument_Hardy_2023_CE-ac3bed5f/batch-008/prompt.md",
     "output/related-updates/Argument_Hardy_2023_CE-ac3bed5f/batch-008/batch-result.schema.json",
     "output/related-updates/Argument_Hardy_2023_CE-ac3bed5f/batch-007/prompt.md",
-    "output/related-updates/Argument_Hardy_2023_CE-ac3bed5f/batch-007/batch-result.schema.json",
     "output/related-updates/Argument_Hardy_2023_CE-ac3bed5f/batch-006/prompt.md",
-    "output/related-updates/Argument_Hardy_2023_CE-ac3bed5f/batch-006/batch-result.schema.json",
     "output/related-updates/Argument_Hardy_2023_CE-ac3bed5f/batch-004/prompt.md",
     "output/related-updates/Argument_Hardy_2023_CE-ac3bed5f/batch-005/prompt.md",
     "output/related-updates/Argument_Hardy_2023_CE-ac3bed5f/batch-003/prompt.md",
@@ -276,7 +272,6 @@
     "output/两报/让拔尖创新人才尽早“冒尖”_本报记者__丁雅诵.md",
     "output/两报/给青年学子种下敢闯敢为的种子_本报记者__吴月.md",
     "output/两报/激活创新“一池春水”_光明日报联合调研组__调研..._本报记者__赵婧__詹媛.md",
-    "output/两报/数字工厂里演练__真实产业中攻坚_本报记者__王轩尧__陆健.md",
     "sources/Hardy_2023_CE/figures/Hardy_2023_CE_Fig1_Datascape_of_Our_Stories.jpg",
     "sources/Beech_2025_CE/figures/Beech_2025_CE_Fig1_Spatial_Theory_Publications_Growth.jpg",
     "sources/Beech_2025_CE/figures/raw_p3_0_I6.jpg",

@@ -150,7 +150,7 @@ related_instruments:
 confidence: high
 status: completed
 created: 2026-05-03
-updated: 2026-12-09
+updated: 2026-12-11
 ---
 
 ---
@@ -284,6 +284,9 @@ updated: 2026-12-09
 >
 > [!claim] [[Argument_McKnight_2020_Discourse|McKnight and Whitburn (2020)]]
 > **脚本化培训与多平台资本主义对民主专业判断的剥夺** 麦克奈特（Lucinda McKnight）与惠特伯恩（Ben Whitburn）指出，[[Visible Learning|可见的学习]]通过元分析提取教师实践智慧并商标化回售，将教师定位为知识匮乏、自主权受限于数据的顺从消费者。其培训体系严格按脚本逐字执行，仅五分之一受训者可通过考核，且明确禁止教师分享个人课堂“战争故事”，由此以外部指令取代了建立在专业专长、自主判断与利他关怀之上的民主专业主义。[[Argument_McKnight_2020_Discourse|(McKnight & Whitburn, 2020, pp. 37–39)]]
+>
+> [!claim] [[Argument_Hardy_2023_CE|Hardy et al. (2023)]]; Lewis and Hartong (2021)
+> **复合[[Datascape|数据景观]]与“影子专业人员”对教育评价裁量权的掏空** [[Argument_Hardy_2023_CE|Hardy et al. (2023)]] 结合英格兰、孟加拉国、澳大利亚与新加坡四地的自传式民族志分析指出，在预测性算法、校外补习资本与媒体报道交织的复合数据景观中，学校逐渐沦为向外部机构持续输送成绩单的工厂，一线教育者识别与确认学生真实学习的专业能力遭到掏空（evisceration）；评价裁量权随之转移至依托新[[Data Infrastructure|数据基础设施]]运作的“影子专业人员”（shadow professionals）（Lewis & Hartong, 2021）手中，其基于残缺信息与预测技术生成的代理分数往往严重脱离学生的真实学习能力。[[Argument_Hardy_2023_CE|(Hardy et al., 2023, pp. 7, 13–14)]]
 
 ---
 
@@ -346,6 +349,7 @@ updated: 2026-12-09
 > - **2022 — 循证[[Governing by Inspection|督导治理]]中践行智慧与专业判断的微观缝合机制** [[Argument_Segerholm_Lindgren_Novak_2022_SJER|Segerholm et al. (2022)]] 揭示，在国家学校督察局的常规督导与质量审计中，面对技术官僚将标准静态化的企图，一线督导员与研究者依靠微观情境中的具身与践行判断来缝合规程裂隙，确立了专业判断在官僚循证体制运转中的隐性支柱地位（pp. 648–655）。
 > - **2023 — [[Venture Philanthropy|风险慈善]]商业量规对专业判断的异层规训** [[Argument_Rowe_2023_ECNUROE|Rowe (2023)]] 基于对澳大利亚公共教育中风险慈善网络（[[Social Ventures Australia|SVA]]）的实证研究，指出弱势公立学校在竞逐企业项目赠款时，一线教师与校长的办学自主权与教育专业判断深度受制于外部商业问责与因果量规规训。
 > - **2023 — 新泰勒制监控软件与工业清单拜物教批判** [[Argument_Johnson_2023_CritEduc|Johnson and Janzen (2023)]] 揭露《[[Visible Learning|可见的学习]]》借用行政监控软件（[[Assessment Tools for Teaching and Learning|asTTle]]）管理界面气压计推行新泰勒制规训，贬抑教师专业判断为轶事传闻，以医学手术清单比附教学，导致澳大利亚维多利亚州推行 [[Victorian HITS and Literacy Toolkit|HITS]] 时一线教师日常专业直觉被形式主义板书打卡彻底取代（pp. 28–30）。
+> - **2023 — 复合[[Datascape|数据景观]]与影子专业人员对评价裁量权的掏空** [[Argument_Hardy_2023_CE|Hardy et al. (2023)]] 通过四国教育亲历的民族志反思指出，预测评分算法与商业化数据流在将学校转化为数据生产工厂的同时，掏空了一线教育者识别和验证学生真实学习的专业判断力，使裁量权向仅依据残缺指标生成代理分数的“影子专业人员”（Lewis & Hartong, 2021）转移，并倡导通过共写基层故事抗衡简化数据想象（pp. 13–14）。
 > - **2024 — 跨部门借镜：因果证据阶梯对一线专业判断的边缘化与复杂系统转向** 施泰纳-哈姆西等学者（[[Argument_Steiner-Khamsi_2024_UNESCO|Steiner-Khamsi, Faul, et al., 2024, pp. 28–29, 32–33]]）基于公共卫生与教育的政策证据计量与制度对比，揭示了机械套用因果证据阶梯对一线临床医师与教师专业判断的系统性边缘化，指出教育与公共卫生决策同属复杂系统，必须破除单一变量因果迷信，确立实践者专业判断在证据整合中的合法性地位。
 > - **2026 — 专业能动性与多维整合范式** [[Argument_Hagevold_Forsstrom_Keles_2026_ERR|Hagevold et al. (2026)]] [[Systematic Review|系统综述]]指出，学校[[Research Utilization|研究使用]]正由被动的线性实施转向以[[Teacher Professional Agency|教师专业能动性]]为核心的整合。
 
@@ -459,3 +463,4 @@ updated: 2026-12-09
 > - [[Argument_Cowen_2015_CHESS|Cowen et al. (2015)]] — 基于英格兰 12 校 22 位教师访谈，论证循证政策无法化约为标准操作指令，依赖教师结合本地校情与因果机制行使专业判断（pp. 10, 18–25, 35–36）。
 > - [[Argument_McKnight_2020_Discourse|McKnight and Whitburn (2020)]] — 揭示 VL 以逐字脚本化培训（禁止分享课堂故事）与多平台资本主义抽离教师智慧，以外部顺从取代民主专业判断（pp. 37–39）。
 > - [[Argument_Higgins_2016_IJRME|Higgins and Katsipataki (2016)]] — 论证工具包比较性元分析仅提供过去有效的概率指南，须依托教师专业判断与校本主动探究检验落地成效，回应民主参与质疑。
+> - [[Argument_Hardy_2023_CE|Hardy et al. (2023)]] — 基于英格兰、孟加拉国、澳大利亚与新加坡的自传式民族志，揭示复合[[Datascape|数据景观]]与“影子专业人员”（Lewis & Hartong, 2021）如何掏空教育者评价学生学习的专业能力，并提出以故事化叙事抗衡简化分数裁量（pp. 13–14）。
