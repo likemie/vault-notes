@@ -11,10 +11,15 @@
             "id": "0cf23312e18122ed",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "output/2026年文献逐篇核查报告.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
               "icon": "lucide-file",
-              "title": "新标签页"
+              "title": "2026年文献逐篇核查报告"
             }
           }
         ]
