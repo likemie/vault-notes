@@ -2817,12 +2817,6 @@
       "target": "wiki/concepts/educational-philosophy/Alienation.md"
     }
   ],
-  "wiki/concepts/educational-technology/Datafication of Education.md": [
-    {
-      "sentence": "**以自传式叙事解构数据神话** 跨越英格兰、孟加拉国、澳大利亚与新加坡四国的教育经历显示，无论是新冠疫情期间英国普通教育高级程度证书（A-level）算法固化私立学校优势、孟加拉国高中考试数据通胀与百分百自动通过，还是澳大利亚NAPLAN与新加坡小六离校考试催生的商业备考市场、课堂沉默与学生自我否定，均揭示标准化数据既多变易错又带来沉重情动代价；将教育从业者的亲历故事作为替代性数据，有助于打破数据神话并重新想象教育评价。",
-      "target": "wiki/facts/china/Zhongkao.md"
-    }
-  ],
   "wiki/arguments/journal-articles/Comparative Education/Argument_Hardy_2023_CE.md": [
     {
       "sentence": "*By doing so, we seek to 'refuse the myth' (Couldry 2017, 238) of how data construct us, but also how we, in turn, can reconstitute how data are construed in our everyday practices as 'critical data practitioners' (van Dijck 2017, 12).",
@@ -2851,6 +2845,14 @@
     {
       "sentence": "和英国教育部的应急思路如出一辙，当局在未办考试的情况下套用公式——**十年级 SSC 成绩占 75% 加上八年级初中毕业证书考试（Junior Secondary Certificate，JSC）成绩占 25%**——直接公布了 **100% 及格率**。",
       "target": "wiki/concepts/comparative-education/South-South Cooperation.md"
+    },
+    {
+      "sentence": "观察场域与核心材料",
+      "target": "wiki/concepts/sociology-of-education/Champ.md"
+    },
+    {
+      "sentence": "英国大学招收国际学生的数据合作网（涉及英国国际学生事务委员会、英国教育部签证规定、年度国际学生调查与跨国教育咨询代理），以及 2020 年疫情取消 GCE/A-level 统考后英国资格监管办公室用算法打分引发的政策反转（全球同年颁发 489 万份学历证书，Barcham, 2021）。",
+      "target": "wiki/concepts/comparative-education/Transnational Education.md"
     }
   ]
 }

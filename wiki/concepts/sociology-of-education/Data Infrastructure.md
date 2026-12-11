@@ -94,7 +94,7 @@ related_theories:
 confidence: high
 status: stable
 created: 2026-09-18
-updated: 2026-12-09
+updated: 2026-12-11
 ---
 
 ---
@@ -211,6 +211,7 @@ updated: 2026-12-09
 > - **2017 — 数字教育治理与平台基础设施化** 本·威廉姆森（Ben Williamson, 2017）系统将批判性数据基础设施理论引入教育学，揭示商业科技公司与全球政策智库如何通过算法管道重构教育决策。
 > - **2018 — 联邦多级教育政策的[[Topological Spatialisation|拓扑重组]]** [[Argument_Hartong_2018_GSE|Hartong (2018)]] 结合装配理论与[[Topological Spatialisation|拓扑空间化]]，揭示德国在 [[PISA]] 震荡后如何通过国家标准题库、[[Vergleichsarbeiten|VERA]] 统一测试与 [[Institute for Educational Quality Improvement|IQB]] 建设跨尺度绩效数据基础设施，在分权体制中实现[[Governing at a Distance|远处治理]]。
 > - **2019 — 州级教育行政机构数据黑箱的经验拆解** [[Argument_Hartong_Forschler_2019_BDS|Hartong and Förschler (2019)]] 开展美德跨国[[Comparative Case Study|比较案例研究]]，系统勾勒出四级技术架构与做数据五维治理张力，并倡导培育数据基础设施素养。
+> - **2023 — 商业市场互嵌与拓扑监视的家庭延伸** [[Argument_Hardy_2023_CE|Hardy et al. (2023)]] 结合公私合作研究（Sellar, 2019; Hogan & Thompson, 2021）与影子专业人员视角（Lewis & Hartong, 2021），剖析商业招生代理、备考出版与校外补习产业如何与学校问责基础设施联结，将收集与监视网络延伸至私人家庭并在危机应急算法中削弱教师专业判断。
 > - **2024 — 微观数据基础设施互联与跨国资质自动化核验** [[Argument_Grek_2024_EERJ|Grek and Russell (2024)]] 揭示欧洲高等教育数据基础设施从宏观指标向微观数据库互联（ETER 与 DEQAR）的演化，证实标准化识别编码与接口集成如何在宪制辅助性限制下实现文凭与学分的自动化跨境互认。
 
 ---
@@ -266,6 +267,7 @@ updated: 2026-12-09
 > | [[Governing by Numbers]] | 概念 | 依托数据基础设施所生产的绩效指标与比较表象实施现代教育治理 |
 > | [[Synthetic Governance]] | 概念 | 结合数据与认知基础设施及人工智能共同形塑人机混合自动化决策（[[Argument_Beech_2025_CE\|Beech et al., 2025]]） |
 > | [[Publication Bias]] | 概念 | 商业期刊版面与显著性筛选引发的知识失真，可通过中央开放证据数据基础设施予以阻断（[[Argument_Wecker_2016_ZfE\|Wecker et al., 2016]]） |
+> | [[Datascape]] | 概念 | 问责基础设施与商业补习、媒体及算法技术交织而成的跨国教育数据流动空间（[[Argument_Hardy_2023_CE\|Hardy et al., 2023]]） |
 > | [[Social Topology]] | 理论 | 阐释数据基础设施如何以拓扑关系重塑教育主体与跨国治理尺度（[[Argument_Beech_2025_CE\|Beech et al., 2025]]） |
 > | [[Beyond-Human Spatialities]] | 理论 | 将数据基础设施视作参与空间关系与权力效应生产的非人类社会-技术装配（[[Argument_Beech_2025_CE\|Beech et al., 2025]]） |
 > | [[Governing at a Distance]] | 理论 | 解释数据基础设施如何使行政或科学中枢在缺乏直接人事权下远程规训学校（[[Argument_Hartong_2018_GSE\|Hartong, 2018]]） |
@@ -281,6 +283,7 @@ updated: 2026-12-09
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Beech_2025_CE|Beech et al. (2025)]] — 从[[Social Topology|社会拓扑学]]与[[Beyond-Human Spatialities|超越人类的空间性]]出发，剖析数据基础设施、认知基础设施与[[Synthetic Governance|合成治理]]如何联结科技企业并主动建构教育主体。
+> - [[Argument_Hardy_2023_CE|Hardy et al. (2023)]] — 剖析英、孟、澳、新四地教育问责基础设施与商业补习、招生中介的合谋，揭示跨界数据网渗透家庭及代理算法带来的情感负担。
 > - [[Argument_Lin_2023_SciData|Lin et al. (2023)]] — 开源构建覆盖 1.34 亿篇文献的 [[SciSciNet]] 数据基础设施，打通联邦资助、学术发表与专利/[[Clinical Trial|临床试验]]全链条链接并预计算颠覆性等核心指标，为科学学提供兼具高复现性与低准入门槛的公共实证基石。
 > - [[Argument_Grek_2024_EERJ|Grek and Russell (2024)]] — 考察欧洲高等教育机构注册库（ETER）与质保结果数据库（DEQAR）的系统互联，阐明跨国数据基础设施如何从底层打通机构识别与质保认证，支撑[[European Education Area|欧洲教育区]]一体化治理。
 > - [[Argument_Grek_2009_JEdPolicy|Grek (2009)]] — 揭示欧盟如何通过资助 80% 成本、采购 50%–60% 统计数据并嵌入 INES 委员会，依托经合组织数据基础设施在缺乏立法权下协调欧洲教育空间。
