@@ -45,7 +45,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-11
 ---
 
 ---
@@ -55,11 +55,11 @@ updated: 2026-12-10
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 指向全球化与数字化条件下，由多尺度教育数据流动、算法技术、商业利益与情感体验交织而成的[[Space of Flows|流动空间]]格局。
-> - **用途** 帮助研究者跨越单一民族国家边界，追踪标准化测验、排名与预测算法如何在不同国家和次国家情境中重塑教育实践与主体感受。
+> - **用途** 帮助研究者跨越单一民族国家边界，追踪标准化测验、排名与预测算法如何在不同国家和次国家情境中改变教育实践与主体感受。
 > - **边界** 侧重数据流动与多种文化景观交织产生的空间与情动体验，区别于仅关注技术载体的[[Data Infrastructure|数据基础设施]]或仅关注编码过程的[[Datafication of Education|教育数据化]]。
 
 > [!citation-card|notitle] 关键表述
-> 在二十一世纪前二十五年及全球大流行期间，技术的广泛使用导致了数据流动的普遍存在，并催生了受阿帕杜莱启发而被称为“数据景观”的日益显著的全球现象，在教育领域尤为如此。这类数据景观体现了随着技术基础设施日益先进而愈发流动和动态的[[Time-Space Compression|时空压缩]]，既可以是真实的、有形的、想象的，也可以是虚拟的、被感知的或情动性的空间。[[Argument_Hardy_2023_CE|(Hardy et al., 2023)]]
+> 在二十一世纪前二十五年及全球大流行期间，技术的广泛使用导致了数据流动的普遍存在，并催生了受阿帕杜莱启发而被称为数据景观的日益显著的全球现象，在教育领域尤为如此。这类数据景观体现了随着技术基础设施日益先进而愈发流动和动态的[[Time-Space Compression|时空压缩]]，既可以是真实的、有形的、想象的，也可以是虚拟的、被感知的或情动性的空间。[[Argument_Hardy_2023_CE|(Hardy et al., 2023)]]
 >
 > *In the first quarter of the twenty-first Century and in the midst of a global pandemic, the widespread use of technology has also led to the ubiquity of data flows and an increasing global phenomenon of what has been described, inspired by Appadurai, as 'datascapes' (Lingard 2021a), particularly in education. Such datascapes reflect a time and space compression that has become increasingly more fluid and dynamic as technological infrastructures have become more advanced. We would also argue such datascapes could be 'real', tangible, imagined (cf. Anderson 1983/2016), virtual, felt or 'affective' spaces (Beer 2016).*
 
@@ -107,7 +107,7 @@ updated: 2026-12-10
 > **虚幻权威与切身情动** 尽管主导性教育数据常因政治操纵或[[Algorithmic Bias|算法偏差]]而短暂失真，其塑造的情动性意识形态景观仍对学生与教师产生持久的心理与行为束缚。
 
 > [!claim] Hardy, I., Phillips, L., Reyes, V., & Hamid, M. O.
-> **数据神话与主体边缘化** 无论是英国 2020 年基于学校历史成绩与[[Class Size|班级规模]]推算的普通教育高级程度证书（General Certificate of Education Advanced Level，A-level）算法风波、孟加拉国的高中毕业考试百分百自动通过机制，还是[[NAPLAN|澳大利亚全国读写与计算能力测评计划]]（[[NAPLAN]]）与新加坡[[Primary School Leaving Examination|小六离校考试]]（PSLE）引发的学生自我否定与课堂沉默，都显示主导性数据常脱离真实学习情境并固化既有不平等；教育从业者的亲历叙事可以作为另类证据，打破数据全知全能的神话并重塑教育评价。[[Argument_Hardy_2023_CE|(Hardy et al., 2023)]]
+> **数据神话与主体边缘化** 无论是英国 2020 年基于学校历史成绩与[[Class Size|班级规模]]推算的普通教育高级程度证书（General Certificate of Education Advanced Level，A-level）算法风波、孟加拉国的高中毕业考试百分百自动通过机制，还是[[NAPLAN|澳大利亚全国读写与计算能力测评计划]]（National Assessment Program – Literacy and Numeracy，NAPLAN）与新加坡[[Primary School Leaving Examination|小六离校考试]]（Primary School Leaving Examination，PSLE）引发的学生自我否定与课堂沉默，都显示主导性数据常脱离真实学习情境并固化既有不平等；教育从业者的亲历叙事可以作为替代性证据，打破数据全知全能的神话并改写教育评价。[[Argument_Hardy_2023_CE|(Hardy et al., 2023)]]
 
 ---
 
@@ -121,7 +121,7 @@ updated: 2026-12-10
 
 > [!dev-timeline] 概念演变
 > - **1990–1996 — 全球文化景观理论来源** 阿帕杜莱提出意识形态、媒体、技术、人群与金融五大全球文化流动景观，以捕捉全球化中流动而不规则的文化格局（转引自 [[Argument_Hardy_2023_CE|Hardy et al., 2023]]）。
-> - **2021 — 引入教育政策研究** 林加德受阿帕杜莱启发，在教育全球化研究中提出“数据景观”（datascapes）概念，用于概括数字技术驱动下的全球教育数据流动（Lingard, 2021a，转引自 [[Argument_Hardy_2023_CE|Hardy et al., 2023]]）。
+> - **2021 — 引入教育政策研究** 林加德受阿帕杜莱启发，在教育全球化研究中提出数据景观（datascapes）概念，用于概括数字技术驱动下的全球教育数据流动（Lingard, 2021a，转引自 [[Argument_Hardy_2023_CE|Hardy et al., 2023]]）。
 > - **2023 — 情动维度与跨国叙事拓展** 哈迪（Ian Hardy）等结合时空压缩、拓扑文化与情动理论，通过四国教育从业者的自传式叙事与可视化图景，将数据景观界定为兼具真实、想象、虚拟与情动属性的复合空间。[[Argument_Hardy_2023_CE|(Hardy et al., 2023)]]
 
 ---

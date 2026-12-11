@@ -51,7 +51,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-11
 ---
 
 ---
@@ -63,7 +63,7 @@ updated: 2026-12-10
 > - **知识位置** 植根于全球化研究与文化人类学传统，在比较教育领域与[[Time-Space Compression|时空压缩]]、[[Topological Spatialisation|拓扑空间化]]及情动理论结合，衍生出教育政策景观与[[Datascape|数据景观]]等延伸概念。
 
 > [!claim] 核心判断
-> 新型全球文化经济由人群、媒体、技术、金融与意识形态五类流动而不规则的“景观”（scapes）共同构成，这些景观在特定情境中交织叠加并塑造具有现实约束力的集体想象（imaginaire）；原初版本侧重文化全球化维度，后续比较教育研究则将其拓展至教育数据与[[Policy Mobility|政策流动]]分析。[[Argument_Hardy_2023_CE|(Hardy et al., 2023)]]
+> 新型全球文化经济由人群、媒体、技术、金融与意识形态五类流动而不规则的景观（scapes）共同构成，这些景观在特定情境中交织叠加并塑造具有现实约束力的集体想象；原初版本侧重文化全球化维度，后续比较教育研究则将其拓展至教育数据与[[Policy Mobility|政策流动]]分析。[[Argument_Hardy_2023_CE|(Hardy et al., 2023)]]
 
 ---
 
@@ -75,7 +75,7 @@ updated: 2026-12-10
 
 > [!dev-timeline] 理论版本与贡献
 > - **1990–1996 — 原初版本提出** 阿帕杜莱提出全球文化经济的五大景观（ideoscapes、mediascapes、technoscapes、ethnoscapes、financescapes）与集体想象（imaginaire）概念（转引自 [[Argument_Hardy_2023_CE|Hardy et al., 2023]]）。
-> - **2021 — 教育领域扩展** [[Bob Lingard|鲍勃·林加德]]（Bob Lingard）受五大景观启发，针对数字技术与大流行背景下的教育数据泛化现象提出“数据景观”（[[Datascape|datascapes]]）；斯蒂芬·卡尼（Stephen Carney）与乌拉·马德森（Ulla Madsen）则发展出“政策景观”（policyscapes）视角并强调情感与福祉维度（转引自 [[Argument_Hardy_2023_CE|Hardy et al., 2023]]）。
+> - **2021 — 教育领域扩展** [[Bob Lingard|鲍勃·林加德]]（Bob Lingard）受五大景观启发，针对数字技术与大流行背景下的教育数据泛化现象提出数据景观（[[Datascape|datascapes]]）；斯蒂芬·卡尼（Stephen Carney）与乌拉·马德森（Ulla Madsen）则发展出政策景观（policyscapes）视角并强调情感与福祉维度（转引自 [[Argument_Hardy_2023_CE|Hardy et al., 2023]]）。
 > - **2023 — [[Transnational Education|跨国教育]]数据化应用** 伊恩·哈迪（Ian Hardy）等将五大景观与数据景观结合，用于分析英格兰、孟加拉国、澳大利亚与新加坡四国的教育绩效数据实践，揭示意识形态、媒体、技术与金融景观如何共同维系标准化考试与算法治理。[[Argument_Hardy_2023_CE|(Hardy et al., 2023)]]
 
 ---
@@ -98,7 +98,7 @@ updated: 2026-12-10
 > 全球化背景下的观念、媒介、技术、资本与人员沿着各自不同的轨道流动，在特定国家与次国家[[Champ|场域]]中以不规则的方式交汇。在教育领域，标准化测验之所以产生强大约束力，往往源于意识形态景观（如精英选拔与绩优信念）、媒体景观（如排行榜与放榜报道）、技术景观（如预测算法与数据库）和金融景观（如校外补习与商业测评产业）的同时作用，形成相互强化的复合空间。[[Argument_Hardy_2023_CE|(Hardy et al., 2023)]]
 
 > [!example|notitle]
-> 在新加坡与澳大利亚的基础教育场域中，[[Primary School Leaving Examination|小六离校考试]]（PSLE）与[[NAPLAN]]不仅依托官方测验制度运行，更在“怕输主义”（kiasuism）等意识形态景观、媒体渲染以及覆盖商场与社区的校外补习和备考资料金融景观的共同推动下，将标准化成绩竞争延伸至幼儿阶段与家庭私人空间。[[Argument_Hardy_2023_CE|(Hardy et al., 2023)]]
+> 在新加坡与澳大利亚的基础教育场域中，[[Primary School Leaving Examination|小六离校考试]]（Primary School Leaving Examination，PSLE）与[[NAPLAN]]不仅依托官方测验制度运行，更在怕输主义（kiasuism）等意识形态景观、媒体渲染以及覆盖商场与社区的校外补习和备考资料金融景观的共同推动下，将标准化成绩竞争延伸至幼儿阶段与家庭私人空间。[[Argument_Hardy_2023_CE|(Hardy et al., 2023)]]
 
 > [!theory-proposition] 命题二｜由多重景观构成的集体想象虽具建构性与虚幻成分，却对行动者产生真实而切身的情动与制度效应
 > 集体想象（imaginaire）使特定[[Discourse|话语]]或数据体制呈现为不可或缺的普遍真理，即便其所依托的量化指标短暂、片面甚至充满误差，行动者仍会在日常实践与情感体验中深受其制。当数据景观将分数转化为衡量个体价值的唯一符号时，学生、家长与教师会在[[Self-Efficacy|自我效能]]、焦虑情绪与服从行为上切身承受其后果。[[Argument_Hardy_2023_CE|(Hardy et al., 2023)]]
