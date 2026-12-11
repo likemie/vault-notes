@@ -11,10 +11,15 @@
             "id": "84530f8744b308a7",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "wiki/concepts/educational-policy-reform/21st Century Skills and Competencies Discourse.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
               "icon": "lucide-file",
-              "title": "新标签页"
+              "title": "21st Century Skills and Competencies Discourse"
             }
           }
         ]
@@ -236,6 +241,9 @@
   },
   "active": "84530f8744b308a7",
   "lastOpenFiles": [
+    "output/related-updates/Argument_Hardy_2023_CE-ac3bed5f/batch-008/result.json",
+    "output/related-updates/Argument_Hardy_2023_CE-ac3bed5f/batch-007/result.json",
+    "output/related-updates/Argument_Hardy_2023_CE-ac3bed5f/batch-006/result.json",
     "output/高水平教育对外开放/跨境高等教育国际规则框架的三维制度建构_马佳妮.md",
     "output/2026年文献逐篇核查报告.md",
     "output/重要教育中心建设/走向跨主体性：教育中心说的重构_张祥云.md",
@@ -262,7 +270,6 @@
     "output/高水平教育对外开放/学习党的二十届四中全会精神_贺祖斌.md",
     "output/高水平教育对外开放/基础教育国际交流合作的战略定位、理念重构与关键抓手_何文萱.md",
     "output/高水平教育对外开放/在地国际化驱动高等教育综合改革的作用机制研究_罗青.md",
-    "output/高水平教育对外开放/国际理解教育课程发展历程、价值寻绎与路径建构_王定华.md",
     "output/高水平教育对外开放",
     "output/高水平对外开放 重要教育中心",
     "raw/文献下载/高水平对外开放 重要教育中心/建设世界重要教育中心的战略意义与推进方略_朱永新.pdf",
@@ -270,8 +277,6 @@
     "raw/文献下载/一体推进教育科技人才发展/高校新型研发机构支持全面创新：逻辑生成与改革策略——教育、科技、人才一体化发展的视角_阙明坤.pdf",
     "raw/文献下载/一体推进教育科技人才发展/高校党建联建推进教育科技人才一体化发展的逻辑理路_高辉庆.pdf",
     "raw/文献下载/一体推进教育科技人才发展/高校“银龄教师行动”赋能西部教育科技人才一体化_功能识别、发展堵点及优化路径_李家成.pdf",
-    "raw/文献下载/一体推进教育科技人才发展/面向教育科技人才一体化的“大思政课”建设_鲁君.pdf",
-    "raw/文献下载/一体推进教育科技人才发展/锚定“十五五”发展蓝图__一体推进教育科技人才发展_姜澜.pdf",
     "sources/Hardy_2023_CE/figures/Hardy_2023_CE_Fig1_Datascape_of_Our_Stories.jpg",
     "sources/Beech_2025_CE/figures/Beech_2025_CE_Fig1_Spatial_Theory_Publications_Growth.jpg",
     "sources/Beech_2025_CE/figures/raw_p3_0_I6.jpg",

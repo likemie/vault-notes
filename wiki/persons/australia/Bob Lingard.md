@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: australia
 person_region: "australia"
-person_related_count: 54
+person_related_count: 56
 person_related_level: 5
 person_related_stars: "💎⭐⭐"
 person_related_color: "#ffedd5"
@@ -56,6 +56,7 @@ related_concepts:
   - "[[Data Infrastructure]]"
   - "[[Doxa]]"
   - "[[Topological Spatialisation]]"
+  - "[[Datascape]]"
 related_theories:
   - "[[New Growth Theory]]"
   - "[[Governing at a Distance]]"
@@ -82,18 +83,19 @@ related_arguments:
   - "[[Argument_Xie_Li_Huang_2021_GEO]]"
   - "[[Argument_Steiner-Khamsi_2024_CE]]"
   - "[[Argument_Beech_2025_CE]]"
+  - "[[Argument_Hardy_2023_CE]]"
 confidence: high
 status: completed
 created: 2026-06-07
-updated: 2026-12-09
+updated: 2026-12-12
 ---
 
 ---
 
 > [!person-profile] 人物档案
 > - **身份位置** 澳大利亚与英国教育政策社会学家，澳大利亚社会科学院院士（Fellow of the Academy of the Social Sciences in Australia, FASSA）。曾任英国爱丁堡大学教育政策讲席教授（Chair of Education）、澳大利亚昆士兰大学教育学院教授，现为昆士兰大学荣誉教授。
-> - **核心角色** 批判性全球教育政策社会学（Critical Sociology of Global Education Policy）的代表性开拓者。与[[Fazal Rizvi|法扎尔·里兹维]]长期合作，在[[International Education|国际教育]]治理、政策[[Discourse Analysis|话语分析]]与量化治理研究中承担枢纽功能，剖析跨国组织如何借助软法、统计指标与[[Social Imaginary|社会想象]]重塑民族[[State Educational Sovereignty|国家教育主权]]，并进一步结合[[Spatial-Temporalities|时空性]]与[[Topological Spatialisation|拓扑空间化]]追踪学校版 [[PISA]] 等跨尺度治理机制。
-> - **代表贡献** 与里兹维等人合著《[[OECD|经合组织]]、全球化与教育政策》（Henry et al., 2001）与《全球化教育政策》（Rizvi & Lingard, 2010）；阐释[[Knowledge-Based Economy|知识经济]]社会想象在教育治理中的运作机制（[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009)]]）；合作提出[[Global Educational Policy Field|全球教育政策场域]]模型（Lingard & Rawolle, 2011）；解构以[[PISA]]为核心的跨国[[Space of Equivalence|等值空间]]、同步比较时空（timespace）与学校版 PISA 绕过国家政府的拓扑治理（[[Argument_Beech_2025_CE|(Beech et al., 2025, pp. 189, 194)]]）；提出[[Policy Learning|政策学习]]框架批判机械的[[Policy Borrowing|政策借用]]（Lingard, 2010）。
+> - **核心角色** 批判性全球教育政策社会学（Critical Sociology of Global Education Policy）的代表性开拓者。与[[Fazal Rizvi|法扎尔·里兹维]]长期合作，在[[International Education|国际教育]]治理、政策[[Discourse Analysis|话语分析]]与量化治理研究中承担枢纽功能，剖析跨国组织如何借助软法、统计指标与[[Social Imaginary|社会想象]]改变民族[[State Educational Sovereignty|国家教育主权]]，并进一步结合[[Spatial-Temporalities|时空性]]、[[Datascape|数据景观]]与[[Topological Spatialisation|拓扑空间化]]追踪学校版 [[PISA]] 等跨尺度治理机制。
+> - **代表贡献** 与里兹维等人合著《[[OECD|经合组织]]、全球化与教育政策》（Henry et al., 2001）与《全球化教育政策》（Rizvi & Lingard, 2010）；阐释[[Knowledge-Based Economy|知识经济]]社会想象在教育治理中的运作机制（[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009)]]）；合作提出[[Global Educational Policy Field|全球教育政策场域]]模型（Lingard & Rawolle, 2011）；解构以[[PISA]]为核心的跨国[[Space of Equivalence|等值空间]]、同步比较时空（timespace）与学校版 PISA 绕过国家政府的拓扑治理（[[Argument_Beech_2025_CE|(Beech et al., 2025, pp. 189, 194)]]）；借鉴阿帕杜莱流动景观提出教育[[Datascape|数据景观]]（datascapes）与多元政策时间性框架（Lingard, 2021a, 2021b；转引自 [[Argument_Hardy_2023_CE|Hardy et al., 2023, pp. 3–4]]）；提出[[Policy Learning|政策学习]]框架批判机械的[[Policy Borrowing|政策借用]]（Lingard, 2010）。
 
 > [!citation-card] 林加德论全球教育政策[[Champ|场域]]的自主性建构
 > 全球教育政策场域是由超国家组织、国际指标体系与国家官僚机构在多层网络中共同织就的治理空间，超越了主权国家的孤立封闭边界。在这一场域中，数字与比较被赋予了显著权威，使得远离具体课堂的技术官僚能够以客观科学之名，对各国的课程标准、教学形态与教育价值实施远处调控。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, pp. 443–447)]]
@@ -119,11 +121,12 @@ updated: 2026-12-09
 > - **2011 — "Bourdieu and Educational Research: Thinking with and Beyond Bourdieu"（与 Shaun Rawolle 合著）** [[Creativity|创造性]]运用[[Pierre Bourdieu|布迪厄]]场域理论，提炼出相对自主的[[Global Educational Policy Field|全球教育政策场域]]分析模型。[[Argument_Xie_Li_Huang_2021_GEO|(Lingard & Rawolle, 2011; Xie et al., 2021, p. 421)]]
 > - **2013 — *Globalizing Educational Accountabilities*（与 [[Sam Sellar]] 等合著）** 剖析全球问责体制如何依托标准化测试数据向地方学区与一线教师施加高利害规训，解构绩效问责对教师专业自主性的侵蚀。
 > - **2017–2023 — 时空治理与学校版 PISA 拓扑研究系列（与 Thompson, Lewis, [[Sam Sellar]] 等合著）** 提出全球同步比较“时空（timespace）”概念剖析 PISA，并揭示学校版 PISA 如何使基层学校直接绕过本国政府参与全球参照，在拓扑意义上与本国及州级绩效机制区隔开来。[[Argument_Beech_2025_CE|(Beech et al., 2025, pp. 189, 194)]]
+> - **2021 — 教育[[Datascape|数据景观]]（datascapes）与批判政策社会学多元时间性转向（Lingard, 2021a, 2021b）** 受阿帕杜莱文化流动理论启发提出教育数据景观概念，主张在批判政策社会学中追踪超越民族国家界限的政策时间性与多尺度时空（timespaces）交织（转引自 [[Argument_Hardy_2023_CE|Hardy et al., 2023, pp. 3–4]]）。
 
 ---
 
 > [!person-thesis] 主张一｜以经合组织为代表的跨国机构通过[[Governing by Numbers|数字治理]]、等值空间与同步比较时空实施拓扑远处掌舵
-> 当代教育政策转型是由超国家组织驱动的全球治理[[Paradigm|范式]]与认知图式重组。以[[OECD|经合组织]]为代表的国际机构将新自由主义全球化本体化为外生规律，依托[[New Growth Theory|内生新增长理论]]确立“[[Knowledge-Based Economy|知识经济]][[Social Imaginary|社会想象]]”，并通过 [[PISA]] 创造跨国[[Commensuration|通约]]的[[Space of Equivalence|等值空间]]与高度同步的全球比较时空（timespace）——世界各地学生在相同日期应试、结果同步发布且分析日趋实时。近年来，学校版 PISA 进一步吸纳学校、学区、科技公司与非营利组织进入[[Global Educational Policy Field|全球教育场域]]，使基层学校得以绕过本国政府直接参与全球参照，在拓扑意义上与国家绩效机制区隔开来，实现无须行政命令的[[Governing at a Distance|远处掌舵]]。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, pp. 440–448)]][[Argument_Beech_2025_CE|(Beech et al., 2025, pp. 189, 194)]]
+> 当代教育政策转型是由超国家组织驱动的全球治理[[Paradigm|范式]]与认知图式重组。以[[OECD|经合组织]]为代表的国际机构将新自由主义全球化本体化为外生规律，依托[[New Growth Theory|内生新增长理论]]确立“[[Knowledge-Based Economy|知识经济]][[Social Imaginary|社会想象]]”，并通过 [[PISA]] 创造跨国[[Commensuration|通约]]的[[Space of Equivalence|等值空间]]与高度同步的全球比较时空（timespace）——世界各地学生在相同日期应试、结果同步发布且分析日趋实时。随着技术基础设施演进，跨国数据流进一步织就兼具实体、虚拟与情动维度的[[Datascape|数据景观]]，重新校准教育政策的多重时间性与空间尺度（Lingard, 2021a, 2021b；转引自 [[Argument_Hardy_2023_CE|Hardy et al., 2023, pp. 3–4]]）；学校版 PISA 更吸纳学校、学区、科技公司与非营利组织进入[[Global Educational Policy Field|全球教育场域]]，使基层学校绕过本国政府直接参与全球参照，在拓扑意义上与国家绩效机制区隔开来，实现无须行政命令的[[Governing at a Distance|远处掌舵]]。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, pp. 440–448)]]; [[Argument_Beech_2025_CE|(Beech et al., 2025, pp. 189, 194)]]
 >
 > > [!thesis-quote] 《经合组织与全球教育政策转向》（2009）
 > > 国际学生评估项目（PISA）直接研发脱离特定文化脉络的测试情境，生产跨国通约数据以构建跨国“等值空间”，超越了单纯反映各国既有课程大纲的测量模式。在统计技术的运作中，跨国比较的[[Reliability|信度]]被赋予了优先于测量对象[[Construct Validity|构念效度]]的地位。数字的威力在于将指标背后的大量主观政治判断与价值选择隐形化，使其免受质疑，并通过排行榜引发的国内政策恐慌实现了无须行政命令的“远处掌舵”。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, pp. 446–448)]]
@@ -140,8 +143,15 @@ updated: 2026-12-09
 
 ---
 
+> [!citation-card] 比较教育学界论林加德对[[Policy Network|全球政策网络]]的[[Research Contribution|研究贡献]]
+> 林加德与里兹维的研究揭示出全球治理网络如何通过数字、[[Discourse|话语]]和软法，在民族国家内部改写了教育的政治合法性与治理机制，展现了辩证把握全球化进程的理论力量。他们的工作构成了当代理解超国家教育治理的重要路标。
+>
+> *Lingard and Rizvi's profound contribution lies in their dialectical capture of global governance: not as the erasure of the state, but as the reconstitution of national educational sovereignty through the technocratic seduction of numbers, comparative leagues, and neoliberal Social Imaginaries.*
+
+---
+
 > [!influence-path] 影响路径
-> - **理论路径** 与里兹维共同确立教育政策社会学中的“[[Social Imaginary|社会想象]]”进路与“[[Governing by Numbers|数字治理]]”批判[[Paradigm|范式]]；与 Rawolle（2011）提炼[[Global Educational Policy Field|全球教育政策场域]]理论，揭示超国家组织如何凭借统计测量资本与象征资本确立跨国仲裁权威（[[Argument_Xie_Li_Huang_2021_GEO|谢爱磊等, 2021, p. 421]]）；并与 Thompson、Lewis 及塞拉将时空压缩与拓扑空间引入教育治理研究（[[Argument_Beech_2025_CE|Beech et al., 2025, pp. 189, 194]]）。
+> - **理论路径** 与里兹维共同确立教育政策社会学中的“[[Social Imaginary|社会想象]]”进路与“[[Governing by Numbers|数字治理]]”批判[[Paradigm|范式]]；与 Rawolle（2011）提炼[[Global Educational Policy Field|全球教育政策场域]]理论，揭示超国家组织如何凭借统计测量资本与象征资本确立跨国仲裁权威（[[Argument_Xie_Li_Huang_2021_GEO|谢爱磊等, 2021, p. 421]]）；与 Thompson、Lewis 及塞拉将时空压缩与拓扑空间引入教育治理研究（[[Argument_Beech_2025_CE|Beech et al., 2025, pp. 189, 194]]）；进一步受阿帕杜莱启发提出教育[[Datascape|数据景观]]与政策时间性研究纲领（Lingard, 2021a, 2021b）。
 > - **方法路径** 将批判政策[[Discourse Analysis|话语分析]]（[[Critical Discourse Analysis|CDA]]）与统计社会学（Desrosières, Rose）相结合，开创了解构跨国量化测评背后“[[Space of Equivalence|等值空间]]构建”与“[[Reliability|信度]]优先于效度”的方法论批判路径。
 > - **政策路径** 对 [[PISA]]、澳大利亚全国统考（[[NAPLAN]]）及绩效问责体制的批判，启发了一线教师工会、政策智库与[[Critical Pedagogy|批判教育学]]者抵制过度标准化应试的行动，倡导以扎根情境的“政策学习”抵御去语境化的技术主义方案。
 > - **跨国／跨领域传播** 著述被译为多国语言，成为全球高校教育政策、国际发展与比较教育研究生的必读文献。
@@ -151,13 +161,7 @@ updated: 2026-12-09
 > - [[Argument_Steiner-Khamsi_2024_CE|Steiner-Khamsi, Martens, et al. (2024)]] — 结合林加德关于[[Governing at a Distance|远处治理]]与数字政策的洞见，探讨经合组织如何通过[[Policy Brokerage|政策中介]]工具打包影响国家行政立法过程。
 > - [[Argument_Xie_Li_Huang_2021_GEO|谢爱磊等 (2021)]] — 借鉴林加德与罗沃尔的全球教育政策场域模型，剖析经合组织如何凭借统计测量与象征资本确立跨国教育仲裁权威（p. 421）。
 > - [[Argument_Beech_2025_CE|Beech et al. (2025)]] — 综合林加德关于时空交织、PISA 同步比较时空（timespace）与学校版 PISA 跨尺度拓扑治理的研究，支撑比较教育空间理论的时空性与拓扑转向（pp. 189, 194）。
-
----
-
-> [!citation-card] 比较教育学界论林加德对[[Policy Network|全球政策网络]]的[[Research Contribution|研究贡献]]
-> 林加德与里兹维的研究揭示出全球治理网络如何通过数字、[[Discourse|话语]]和软法，在民族国家内部重塑了教育的政治合法性与治理机制，展现了辩证把握全球化进程的理论力量。他们的工作构成了当代理解超国家教育治理的重要路标。
->
-> *Lingard and Rizvi's profound contribution lies in their dialectical capture of global governance: not as the erasure of the state, but as the reconstitution of national educational sovereignty through the technocratic seduction of numbers, comparative leagues, and neoliberal Social Imaginaries.*
+> - [[Argument_Hardy_2023_CE|Hardy et al. (2023)]] — 直接以林加德提出的教育[[Datascape|数据景观]]（Lingard, 2021a）与多元政策[[Spatial-Temporalities|时间性]]（Lingard, 2021b）为核心分析概念，剖析英格兰、孟加拉国、澳大利亚与新加坡四地数据实践（pp. 3–4, 11–13）。
 
 ---
 
@@ -178,7 +182,7 @@ updated: 2026-12-09
 
 > [!critique] 批评索引
 > - [[Positivism|实证主义]]测评学者批评全球治理话语批判过度聚焦意识形态解构，未能对大规模量化指标在识别学业差距与资源配置不均方面的经验功能给予充分肯定。
-> - 比较民族志学者指出宏观文本分析容易高估国际组织话语对地方教学实践的实际塑造力，忽视了基层学校微观文化对跨国政策的过滤与重塑。
+> - 比较民族志学者指出宏观文本分析容易高估国际组织话语对地方教学实践的实际塑造力，忽视了基层学校微观文化对跨国政策的过滤与转译。
 
 > [!warning] 未解问题与边界
 > 在[[Generative Artificial Intelligence|生成式人工智能]]与自适应学习平台进入课堂的当下，[[Data Infrastructure|数据基础设施]]的算法黑箱化进一步加剧；宏观政策社会学如何穿透算法技术底层并建立针对教育平台资本主义的微观经验分析工具，依然是后继研究亟需突破的边界。
@@ -190,10 +194,11 @@ updated: 2026-12-09
 > | 条目 | 类型 | 贡献 |
 > |:-----|:-----|:-----|
 > | [[Policy Borrowing]] | 概念 | 倡导从去情境化的机械借用转向扎根本土制度脉络的“政策学习”。 |
-> | [[Social Imaginary\|社会想象]] | 概念 | 揭示知识经济社会想象如何将新自由主义政策重塑为[[Doxa\|不言自明]]的常识。 |
+> | [[Social Imaginary\|社会想象]] | 概念 | 揭示知识经济社会想象如何将新自由主义政策建构为[[Doxa\|不言自明]]的常识。 |
 > | [[Governing by Numbers\|数目化治理]] | 概念 | 揭示以数字为政策与跨国等值空间对教育民主审议的遮蔽。 |
 > | [[Space of Equivalence\|等值空间]] | 概念 | 阐述标准化测评如何抽离本土文化情境以制造跨国通约的统计空间。 |
 > | [[Global Educational Policy Field\|全球教育政策场域]] | 概念 | 运用布迪厄理论阐释跨国测量资本与象征资本积聚的博弈场域。 |
+> | [[Datascape\|数据景观]] | 概念 | 借鉴阿帕杜莱流动景观，界定跨国数据流织就的实时、多维与情动治理空间（Lingard, 2021a）。 |
 > | [[Topological Spatialisation\|拓扑空间化]] | 概念 | 与刘易斯、塞拉共同揭示学校版 PISA 如何使基层学校绕过国家政府实现跨尺度连接。[[Argument_Beech_2025_CE\|(Beech et al., 2025, p. 194)]] |
 > | [[Governing at a Distance\|远处治理]] | 理论 | 论证国际组织如何通过比较数据与指标排名对主权国家实施远处掌舵。 |
 > | [[Spatial-Temporalities\|时空性]] | 理论 | 阐明时间与空间共同构成各级秩序，并以“时空”概念剖析 PISA 的同步比较机制。[[Argument_Beech_2025_CE\|(Beech et al., 2025, p. 189)]] |

@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 6
+person_related_count: 7
 person_related_level: 0
 person_related_stars: "☆"
 person_related_color: "#e5e7eb"
@@ -34,10 +34,11 @@ related_persons: []
 related_facts: []
 related_arguments:
   - "[[Argument_Beech_2025_CE]]"
+  - "[[Argument_Hardy_2023_CE]]"
 confidence: medium
 status: draft
 created: 2026-12-09
-updated: 2026-12-09
+updated: 2026-12-12
 ---
 
 ---
@@ -55,7 +56,7 @@ updated: 2026-12-09
 ---
 
 > [!person-thesis] 主张一｜拓扑构成了当代社会文化的本体论运行方式，在持续变化中维系关系的形成与持久
-> Lury, Parisi, and Terranova (2012) 指出，拓扑对社会科学的意义远远超出“文化变得更拓扑，而拓扑恰巧提供了研究文化的新方法”这一对应关系；相反，拓扑已经内生于当代组织、排序和理解文化、技术与科学的实践之中，成为现代社会生活本身的[[Ontology|本体论]]存在与运行方式，决定着在持续变化的条件下关系如何形成并保持持久。[[Argument_Beech_2025_CE|(Beech et al., 2025, pp. 186, 192)]]
+> Lury, Parisi, and Terranova (2012) 指出，拓扑对社会科学的意义远远超出“文化变得更拓扑，而拓扑恰巧提供了研究文化的新方法”这一对应关系；相反，拓扑已经内生于当代组织、排序和理解文化、技术与科学的实践之中，成为现代社会生活本身的[[Ontology|本体论]]存在与运行方式，“运动——作为连续性的排序——构成了社会与文化生活本身的形式”（p. 6），由此决定在持续变化的条件下关系如何形成并保持持久。伴随这一转向，各类指数与算法依托实时、持续的数据监测与采集不断重新校准工作和生活的运作方式，并始终指向某个被预先设定的未来。[[Argument_Beech_2025_CE|(Beech et al., 2025, pp. 186, 192)]]; [[Argument_Hardy_2023_CE|(Hardy et al., 2023, p. 3)]]
 
 > [!person-thesis] 主张二｜随着文化理性扩展至全球，拓扑文化形式借由建立等价性与跨时对比使全球作为拓扑空间生成
 > Lury et al. (2012) 揭示，当文化理性扩展至与全球同延，全球本身也同步作为拓扑空间被生产出来。依托列表、模型、网络与流动等拓扑文化形式（在教育领域通过平台化、数字化与数据化扩散），人们得以对人、物与活动进行列举、排序、编号、追踪、计算、比较和连接：这些实践一方面通过建立等价性在断裂的世界中引入连续性，另一方面通过跨时间对比制造并标记断裂，从而直接塑造并创造了当代社会与教育生活。[[Argument_Beech_2025_CE|(Beech et al., 2025, pp. 191–192)]]
@@ -68,10 +69,11 @@ updated: 2026-12-09
 ---
 
 > [!influence-path] 影响路径
-> - **理论路径** 其 2012 年“文化拓扑化”框架成为比较教育引入[[Social Topology|社会拓扑]]与[[Topological Spatialisation|拓扑空间化]]的核心理论源头，直接支撑学界分析[[Platformisation of Education|教育平台化]]与[[Datafication of Education|教育数据化]]如何重构全球教育治理空间。[[Argument_Beech_2025_CE|(Beech et al., 2025, pp. 186, 191–192)]]
+> - **理论路径** 其 2012 年“文化拓扑化”框架成为比较教育引入[[Social Topology|社会拓扑]]与[[Topological Spatialisation|拓扑空间化]]的核心理论源头，直接支撑学界分析[[Platformisation of Education|教育平台化]]与[[Datafication of Education|教育数据化]]如何重构全球教育治理空间，并解释实时数据监测与算法排序所营造的“新型时空关系”。[[Argument_Beech_2025_CE|(Beech et al., 2025, pp. 186, 191–192)]]; [[Argument_Hardy_2023_CE|(Hardy et al., 2023, pp. 3, 14)]]
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Beech_2025_CE|Beech et al. (2025)]] — 援引 Lury, Parisi, and Terranova (2012) 关于社会文化拓扑化、关系持久性及全球拓扑空间生成的论断，作为社会拓扑进路与 PDD 空间效应分析的理论基础（pp. 186, 191–192）。
+> - [[Argument_Hardy_2023_CE|Hardy et al. (2023)]] — 援引 Lury, Parisi, and Terranova (2012) 关于拓扑运动秩序（p. 6）、指数与算法持续监测校准及“新型时空关系”的论断，结合时空压缩剖析教育数据景观中的虚拟拓扑空间运作（pp. 3, 14）。
 
 ---
 

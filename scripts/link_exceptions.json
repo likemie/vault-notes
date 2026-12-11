@@ -2811,12 +2811,6 @@
       "target": "wiki/facts/hong-kong/National Education.md"
     }
   ],
-  "wiki/theories/comparative-education/Appadurai's Global Cultural Flows.md": [
-    {
-      "sentence": "**不能直接推出** 识别出某种全球景观的存在，不能直接推出各国地方教育实践必然走向同质化，仍需检视不同国家与次国家情境中的差异化回应。",
-      "target": "wiki/concepts/educational-philosophy/Alienation.md"
-    }
-  ],
   "wiki/arguments/journal-articles/Comparative Education/Argument_Hardy_2023_CE.md": [
     {
       "sentence": "*By doing so, we seek to 'refuse the myth' (Couldry 2017, 238) of how data construct us, but also how we, in turn, can reconstitute how data are construed in our everyday practices as 'critical data practitioners' (van Dijck 2017, 12).",
@@ -2863,6 +2857,12 @@
     {
       "sentence": "**新加坡式英语（Singlish）**，语言学上亦称**新加坡口语英语（Colloquial Singapore English, CSE）**，是指在新加坡特定多语生态下由英语与本土多种汉语方言（闽南语、粤语、潮州话）、马来语及泰米尔语高强度长期接触而自发演化出的一种本土接触变体（contact variety）。",
       "target": "wiki/concepts/competency-and-assessment/Creative Self-Efficacy.md"
+    }
+  ],
+  "wiki/theories/comparative-education/Appadurai's Global Cultural Flows.md": [
+    {
+      "sentence": "**提出者与原始文本** 人类学家阿尔君·阿帕杜莱（Arjun Appadurai）于 1990 年发表《全球文化经济中的断裂与差异》（*Disjuncture and Difference in the Global Cultural Economy*），并于 1996 年在《消失的现代性》（*Modernity at Large: Cultural Dimensions of Globalization*）中系统阐发（基于二手文献转引整理，原著待核，转引自 Hardy et al., 2023, pp.",
+      "target": "wiki/facts/global/Dimensions.md"
     }
   ]
 }
