@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "f7796f4e905fc54e",
+        "id": "3258997f402924cc",
         "type": "tabs",
         "children": [
           {
-            "id": "deebf3b7bde52fe5",
+            "id": "ebd67f19fb555ef2",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -234,7 +234,7 @@
       "ai-usage-float:显示或隐藏额度浮窗": false
     }
   },
-  "active": "deebf3b7bde52fe5",
+  "active": "ebd67f19fb555ef2",
   "lastOpenFiles": [
     "output/2026年文献逐篇核查报告.md",
     "output/美学翻译/Hammermeister_2002_Cambridge_英汉对照/04 谢林.md",
