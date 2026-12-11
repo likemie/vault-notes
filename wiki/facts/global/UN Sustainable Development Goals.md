@@ -14,7 +14,7 @@ subtype: policy
 region: global
 fact_region: "global"
 fact_kind: "policy"
-fact_related_count: 72
+fact_related_count: 71
 fact_related_level: 7
 fact_related_stars: "💎💎⭐"
 fact_related_color: "#fecdd3"
@@ -95,7 +95,6 @@ related_facts:
   - "[[Participatory Budgeting]]"
   - "[[PISA]]"
   - "[[Bill & Melinda Gates Foundation]]"
-  - "[[Organisations of the World of Work]]"
   - "[[THE Impact Ranking]]"
   - "[[SDG 4 High-Level Steering Committee]]"
 related_arguments:
@@ -108,7 +107,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-05-11
-updated: 2026-12-10
+updated: 2026-12-12
 ---
 
 ---
@@ -149,7 +148,7 @@ updated: 2026-12-10
 > - **2018 — 三代使命演进与[[Public Dynamic Capabilities|公共动态能力]]治理构建** 雷纳·卡特尔与[[Mariana Mazzucato|玛丽安娜·马祖卡托]]系统提出三代[[Mission-Oriented Innovation Policy|使命导向创新政策]]演进框架，将联合国 SDGs 界定为典型的第三代使命，指出应对 SDGs 必须突破[[Complexity Paradox|复杂性悖论]]与传统[[New Public Management|新公共管理]]（NPM）束缚，培育公共部门动态能力以践行[[Lead-and-Learn Paradigm|引领与学习范式]]。[[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, pp. 789–791)]]
 > - **2018 — SDGs 使命化转化与[[EU|欧盟]]地平线计划吸纳** 马祖卡托向[[European Commission|欧盟委员会]]提交报告，正式将联合国 SDGs 确立为“[[Horizon Europe|地平线欧洲]]”（Horizon Europe, 1000 亿欧元）五大核心使命的顶层锚点。[[Argument_Mazzucato_2018_ICC|(Mazzucato, 2018, pp. 803–805)]]
 > - **2018–2020 — 指标垄断深化与多边数据联盟分化** 伴随 SDG 4 监测需求激增，五大多边组织（[[Global Partnership for Education|GPE]], [[OECD]], UNESCO, UNICEF, World Bank）展开激烈的数据主导权博弈；世界银行联合英美援助机构组建打造教育成效证据联盟（[[Building Evidence in Education|BE2]]），联合国教科文组织、儿童基金会与世行则另立“[[Learning Data Compact|学习数据协定]]”（LDC）。[[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, p. 545)]]
-> - **2020 至今 — 危机叠加、南方治理经验制度化与多维转型重塑** 全球公共卫生与气候危机暴露出单一量化指标与僵化行政规制的局限；与此同时，SDGs 与二十国集团（G20）、金砖国家合作机制等新兴多边平台互嵌，为全球南方的微观政策实验与南南技术协作提供了制度化的合法性展示窗口。[[Argument_Zapp_2022_Springer|(Zapp, 2022, pp. 155–157)]]; [[Argument_Stone_2020_PolSoc|(Stone et al., 2020, p. 187)]]
+> - **2020 至今 — 危机叠加、南方治理经验制度化与多维转型调整** 全球公共卫生与气候危机暴露出单一量化指标与僵化行政规制的局限；与此同时，SDGs 与二十国集团（G20）、金砖国家合作机制等新兴多边平台互嵌，为全球南方的微观政策实验与南南技术协作提供了制度化的合法性展示窗口。[[Argument_Zapp_2022_Springer|(Zapp, 2022, pp. 155–157)]]; [[Argument_Stone_2020_PolSoc|(Stone et al., 2020, p. 187)]]
 
 ---
 
@@ -182,7 +181,7 @@ updated: 2026-12-10
 ---
 
 > [!indicators] 评价指标体系
-> - **投入指标** 官方发展援助（Official Development Assistance, [[Organisations of the World of Work|ODA]]）教育与可持续发展专项拨款总额、[[Multilateral Development Bank|多边发展银行]]优惠贷款分配规模、各国公共财政中教育与绿色研发支出占 GDP 的比重。[[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, p. 541)]]
+> - **投入指标** 官方发展援助（Official Development Assistance, ODA）教育与可持续发展专项拨款总额、[[Multilateral Development Bank|多边发展银行]]优惠贷款分配规模、各国公共财政中教育与绿色研发支出占 GDP 的比重。[[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, p. 541)]]
 > - **过程指标** 自愿国别评估（VNR）年度提交率、各级教育学龄儿童净入学率与留存率、跨部门战略创新使命立项数与公私协同参与度。[[Argument_Zapp_2022_Springer|(Zapp, 2022, pp. 150–154)]]; [[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, pp. 799–801)]]
 > - **结果指标** SDG 4.1 [[Foundational Literacy and Numeracy|基础读写算]]最低能力标准达成率、气候减排与绿色能源转型达标率、全球南方微观治理方案向跨国公共产品转化数量。[[Argument_Steiner-Khamsi_2024_UNESCO|(Steiner-Khamsi, Faul, et al., 2024, pp. 22–25)]]; [[Argument_Stone_2020_PolSoc|(Stone et al., 2020, p. 187)]]
 
@@ -191,7 +190,7 @@ updated: 2026-12-10
 > - **驱动科技与产业政策向第三代社会技术转型演进** 彻底改变了传统科技政策仅关注研发投入规模或单一狭隘[[Technological Catch-up|技术追赶]]的局限，为绿色脱碳与应对老龄化等[[Wicked Problem|复杂社会难题]]树立了跨部门协同创新的全球导向。[[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, pp. 789–792)]]
 > - **催化[[Third Mission|大学第三使命]]从经济化向世界社会价值转向** 促使高等教育机构摆脱单纯服务于商业技术专利转移的狭隘视野，将解决人类共同面临的宏大挑战确立为合法性基石。[[Argument_Zapp_2022_Springer|(Zapp, 2022, pp. 150–154)]]
 > - **为全球南方政策创新提供制度化合法性窗口** SDGs 框架与 G20、金砖机制互嵌，打破了传统单向附带条件的援助模式，为拉美、亚洲与非洲发展中国家输出[[Conditional Cash Transfers|有条件现金转移支付]]与基层民主预算等本土创新方案提供了多边对接渠道。[[Argument_Stone_2020_PolSoc|(Stone et al., 2020, p. 187)]]
-> - **加剧跨国[[Policy Brokerage|政策中介]]的多边竞争与数据圈地** 刺激了多大多边国际组织在慈善基金资助与排他性数据协定上的领地争夺。[[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, p. 545)]]
+> - **加剧跨国[[Policy Brokerage|政策中介]]的多边竞争与数据圈地** 刺激了多个多边国际组织在慈善基金资助与排他性数据协定上的领地争夺。[[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, p. 545)]]
 > - **SDG 4 目标实证支撑呈现极化失衡** 联合国教科文组织全球战略审查显示，SDG 4 各子目标所获得的政策研究支撑极不均衡：学前与初等教育（4.1、4.2）获得压倒性密集实证，而职业技术教育、高等教育（4.3、4.4）与奖学金（4.b）等关键领域面临深层实证赤字。[[Argument_Steiner-Khamsi_2024_UNESCO|(Steiner-Khamsi, Faul, et al., 2024, pp. 22–25)]]
 
 > [!stat-cards]- 核心数据
@@ -240,23 +239,23 @@ updated: 2026-12-10
 >
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
-> | [[Mission-Oriented Innovation Policy]] | Concept | 将联合国 SDGs 拆解为跨部门国家战略工程的核心政策模式。 |
-> | [[Three Generations of Mission-Oriented Policy]] | Theory | 将 SDGs 定位为以[[Wicked Problem\|复杂社会难题]]为核心特征的第三代使命导向政策理论框架。 |
-> | [[Public Dynamic Capabilities]] | Concept | 支撑公共部门有效应对 SDGs 复杂挑战所必须具备的感知、遴选与敏捷共创能力。 |
-> | [[Lead-and-Learn Paradigm]] | Concept | 克服针对 SDGs 的僵化指标合规、推进适应性试验与反思治理的核心管理[[Paradigm\|范式]]。 |
-> | [[Complexity Paradox]] | Concept | 揭示公共部门面对 SDGs 复杂挑战时退缩为僵化规则与指标核查的治理失灵陷阱。 |
-> | [[Picking the Willing]] | Concept | 落实 SDGs 跨部门协同创新时激励具备变革意愿与转型能力行动者的遴选机制。 |
-> | [[Market Shaping and Creating]] | Concept | 依托 SDGs [[Grand Challenges\|重大挑战]]拉动全产业链投资与绿色转型的新型市场观。 |
-> | [[Wicked Problem]] | Concept | SDGs 所针对的具有高度复杂性、争议性与不确定性的核心问题属性。 |
-> | [[ROAR Framework]] | Theory | 指导公共部门以 SDGs 为战略方向开展组织、评估与利益分配的治理理论。 |
-> | [[Global Education Governing Complex]] | Concept | 深度卷入并塑造 SDGs 监测与资金流向的跨国治理网络。 |
-> | [[Governing by Numbers]] | Concept | 支撑 SDGs 依托海量国际基准对主权国家实施[[Governing at a Distance\|远处治理]]的[[Epistemology\|认识论]]技术。 |
-> | [[Third Mission]] | Concept | SDGs 在高等教育领域被广泛定位为大学超越教学与科研的新型核心使命。 |
-> | [[World Society Theory]] | Theory | 解释主权国家与大学普遍采纳并宣誓效忠 SDGs 全球共同规范的核心宏观社会学理论。 |
-> | [[THE Impact Ranking]] | Instrument | 专门依据联合国 17 项 SDGs 对全球大学社会与生态影响力进行测度的量化工具。 |
-> | [[SDG 4 High-Level Steering Committee]] | Fact | 统筹全球 SDG 4 政策[[Output-Oriented Governance\|循证治理]]与区域支持枢纽建设的最高跨国协调机构。 |
+> | [[Mission-Oriented Innovation Policy]] | 概念 | 将联合国 SDGs 拆解为跨部门国家战略工程的核心政策模式。 |
+> | [[Public Dynamic Capabilities]] | 概念 | 支撑公共部门有效应对 SDGs 复杂挑战所必须具备的感知、遴选与敏捷共创能力。 |
+> | [[Lead-and-Learn Paradigm]] | 概念 | 克服针对 SDGs 的僵化指标合规、推进适应性试验与反思治理的核心管理[[Paradigm\|范式]]。 |
+> | [[Complexity Paradox]] | 概念 | 揭示公共部门面对 SDGs 复杂挑战时退缩为僵化规则与指标核查的治理失灵陷阱。 |
+> | [[Picking the Willing]] | 概念 | 落实 SDGs 跨部门协同创新时激励具备变革意愿与转型能力行动者的遴选机制。 |
+> | [[Market Shaping and Creating]] | 概念 | 依托 SDGs [[Grand Challenges\|重大挑战]]拉动全产业链投资与绿色转型的新型市场观。 |
+> | [[Wicked Problem]] | 概念 | SDGs 所针对的具有高度复杂性、争议性与不确定性的核心问题属性。 |
+> | [[Global Education Governing Complex]] | 概念 | 深度卷入并塑造 SDGs 监测与资金流向的跨国治理网络。 |
+> | [[Governing by Numbers]] | 概念 | 支撑 SDGs 依托海量国际基准对主权国家实施[[Governing at a Distance\|远处治理]]的[[Epistemology\|认识论]]技术。 |
+> | [[Third Mission]] | 概念 | SDGs 在高等教育领域被广泛定位为大学超越教学与科研的新型核心使命。 |
 > | [[South-South Cooperation]] | 概念 | SDGs 框架下获得国际合法性、推动对等互学与技术协作的新型发展合作形态。 |
 > | [[Policy Ambassador]] | 概念 | 穿梭于 SDGs 等多边平台、推动南方治理经验上升为全球旗舰方案的政策专家。 |
+> | [[Three Generations of Mission-Oriented Policy]] | 理论 | 将 SDGs 定位为以[[Wicked Problem\|复杂社会难题]]为核心特征的第三代使命导向政策理论框架。 |
+> | [[ROAR Framework]] | 理论 | 指导公共部门以 SDGs 为战略方向开展组织、评估与利益分配的治理理论。 |
+> | [[World Society Theory]] | 理论 | 解释主权国家与大学普遍采纳并宣誓效忠 SDGs 全球共同规范的核心宏观社会学理论。 |
+> | [[THE Impact Ranking]] | 测量工具 | 专门依据联合国 17 项 SDGs 对全球大学社会与生态影响力进行测度的量化工具。 |
+> | [[SDG 4 High-Level Steering Committee]] | 事实 | 统筹全球 SDG 4 政策[[Output-Oriented Governance\|循证治理]]与区域支持枢纽建设的最高跨国协调机构。 |
 
 ---
 

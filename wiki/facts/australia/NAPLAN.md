@@ -28,7 +28,6 @@ related_concepts:
   - "[[School Inspection]]"
   - "[[Assemblage]]"
   - "[[Performativity]]"
-  - "[[Alienation]]"
   - "[[Heterogeneity]]"
   - "[[School Choice]]"
   - "[[Neoliberalism]]"
@@ -47,10 +46,11 @@ related_facts:
 related_arguments:
   - "[[Argument_Verger_2019_Discourse]]"
   - "[[Argument_Lilley_2022_TeacherExpertise]]"
+  - "[[Argument_Hardy_2023_CE]]"
 confidence: high
 status: draft
 created: 2026-10-22
-updated: 2026-12-07
+updated: 2026-12-12
 ---
 
 > [!claim] 项目定位
@@ -105,11 +105,11 @@ updated: 2026-12-07
 > - **原住民与弱势生学业差距** 社会教育优势指数处于底部群体的学业追踪表现。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 259)]]
 
 > [!finding-cards] 核心实证结论
-> - **[[Assemblage|政策装配]]与治理模式重构** 经验研究表明，NAPLAN 数据构成了一种新型“政策装配”（policy assemblage），促成了联邦政府、州官僚机构、媒体与资本市场的联动运作。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 259)]]
+> - **[[Assemblage|政策装配]]与治理模式调整** 经验研究表明，NAPLAN 数据构成了一种新型“政策装配”（policy assemblage），促成了联邦政府、州官僚机构、媒体与资本市场的联动运作。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 259)]]
 > - **课程窄化与[[Performativity|表演性]]应试** 统考的常态化导致学校普遍削减艺术、科学和体育课时，大量开展模拟考题操练，诱发了广泛的教育表演主义与师生心理压力。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, pp. 256, 259)]]
-> - **次国家级问责的非对称加码** 地方各州在运用数据时展现出差[[Alienation|异化]]的规制强度，部分州采取温和支持，而另一些州则引入刚性校长合同考核，展现出分权政体下的治理[[Heterogeneity|异质性]]。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 259)]]
+> - **次国家级问责的非对称加码** 地方各州在运用数据时展现出差异化的规制强度，部分州采取温和支持，而另一些州则引入刚性校长合同考核，展现出分权政体下的治理[[Heterogeneity|异质性]]。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 259)]]
 > - **一线教师的专业失调与道德疏离** 昆士兰州的实证研究记录显示，在狭隘聚焦 NAPLAN 分数的高压问责下，部分教师感到士气低落且专业价值被贬损，陷入心存抵触却被迫照做（doing without believing）的道德疏离与专业失调状态（Daliri-Ngametua & Hardy, 2022；引自 [[Argument_Lilley_2022_TeacherExpertise|Lilley, 2022, p. 49]]）。
-> - **层级化行政问责、商业渗透与学生情动伤害** 昆士兰州的区域副主管（Assistant Regional Directors, ARDs）作为校长的直接行政上级，甚至会就仅有两名五年级学生的乡村学校分数波动向校长追责，凸显系统效度压倒现场效度的张力；与此同时，报刊亭与超市广泛售卖商业备考练习册将测评渗透至家庭，而标准化分数标签亦引发学生自我价值感下降、自伤乃至长期学业受阻。[[Argument_Hardy_2023_CE|(Hardy et al., 2023)]]
+> - **层级化行政问责、商业渗透与学生情动伤害** 昆士兰州的实证观察揭示，系统效度压倒了教师关切的现场效度（Freebody & Wyatt-Smith, 2004, p. 43）；分管 20–30 余所学校的区域副主管（Assistant Regional Directors, ARDs）作为校长的直接上级，甚至会就仅有两名五年级学生的乡村学校年度分数波动向校长追责（Hardy, 2021, p. 163）。与此同时，教育企业依托报刊亭与超市售卖商业备考练习册将测评渗透进家庭日常，许多教师虽口头否认受其左右却在日常持续追踪读写算分数，学界与工会亦不断指出测验引发学生自我价值感丧失乃至自伤风险（Howell, 2016; Rice et al., 2016）。[[Argument_Hardy_2023_CE|(Hardy et al., 2023, pp. 8–9, 12)]]
 
 ---
 
@@ -132,3 +132,10 @@ updated: 2026-12-07
 > | [[National Large-Scale Assessments]] | Concept | NAPLAN 作为国家级大规模全员标准化测评工具所属的核心分析范畴。 |
 > | [[Test-Based Accountability]] | Concept | NAPLAN 数据被地方州政府与社会媒体逐步武器化的高利害问责模式。 |
 > | [[School Choice]] | Concept | NAPLAN 成绩经媒体排行后在家长择校与学校声誉竞争中所扮演的关键角色。 |
+
+---
+
+> [!evidence-grid-a] 相关研究索引
+> - [[Argument_Verger_2019_Discourse|Verger et al. (2019)]] — 将 NAPLAN 剖析为澳大利亚联邦分权体制下次国家级问责逐步加码与数据“政策装配”的典型案例（pp. 253, 256, 259–260）。
+> - [[Argument_Lilley_2022_TeacherExpertise|Lilley (2022)]] — 转引昆士兰实证研究，指出 NAPLAN 狭隘分数问责引发教师道德疏离与专业失调，并引发对效度与新自由主义控管的学界批判（p. 49）。
+> - [[Argument_Hardy_2023_CE|Hardy et al. (2023)]] — 通过昆士兰州教育亲历剖析 NAPLAN 中系统效度压倒现场效度、区域副主管行政追责与商业教辅进入家庭的复合数据景观效应（pp. 8–9, 12）。
