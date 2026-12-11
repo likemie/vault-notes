@@ -58,7 +58,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-09-29
-updated: 2026-12-10
+updated: 2026-12-11
 ---
 
 ---
@@ -111,13 +111,13 @@ updated: 2026-12-10
 ---
 
 > [!concept-proposition] 命题一｜时空压缩推动了全球资本积累方式与教育劳动的弹性化重构
-> **[[Varieties of Capitalism|生产体制]]转型与教育功能的重塑** 聚焦时空压缩如何改变现代资本主义的积累机制，以及这种改变如何迫使教育系统从标准化培养转向弹性适应。
+> **[[Varieties of Capitalism|生产体制]]转型与教育功能转变** 聚焦时空压缩如何改变现代资本主义的积累机制，以及这种改变如何迫使教育系统从标准化培养转向弹性适应。
 
 > [!claim] Harvey, D.
 > **[[Post-Fordism|后福特制]]积累与弹性专精** 资本主义为克服利润率下降与过度积累危机，必须加速资本循环周期；时空压缩瓦解了刚性的福特制国家生产框架，催生了以即时响应、灵活雇佣和跨国供应链为特征的弹性积累体制，对劳动力提出了多技能与快速重构的要求。[[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, pp. 106–107)]]
 
 > [!claim] [[Robert Arnove|Arnove, R.]] F.
-> **教育供给模式与劳动力的即时匹配** 在时空压缩催生的高速[[Knowledge-Based Economy|知识经济]]中，生产组织从福特制彻底转向全球分布式的丰田制即时生产；这一转变重塑了学校的职能定位，催生了[[Virtual University|跨国虚拟大学]]与教育特许经营协议，促使教育体系全面服从于跨国资本对廉价而熟练劳动力的即时配置需求。[[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, pp. 106, 112–113)]]
+> **教育供给模式与劳动力的即时匹配** 在时空压缩催生的高速[[Knowledge-Based Economy|知识经济]]中，生产组织从福特制彻底转向全球分布式的丰田制即时生产；这一转变改变了学校的职能定位，催生了[[Virtual University|跨国虚拟大学]]与教育特许经营协议，促使教育体系全面服从于跨国资本对廉价而熟练劳动力的即时配置需求。[[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, pp. 106, 112–113)]]
 
 ---
 
@@ -132,11 +132,20 @@ updated: 2026-12-10
 
 ---
 
+> [!concept-proposition] 命题三｜数字算力与危机应急机制使时空压缩升级为算法加速与紧绷的热年表
+> **拓扑加速与信息中心决策机制** 探讨二十一世纪计算机算力大幅提高与危机治理如何通过拓扑关系和算法拼接改变教育时间体验。
+
+> [!claim] Hardy, I., Phillips, L., Reyes, V., & Hamid, M. O.
+> **教育加速主义与疫情应急算法压缩学习过程** 在计算机算力快速扩张的第二机器时代，围绕读写、数学与科学分数开展学校管理与生源竞争，使时空压缩在当代呈现出质性升级（Brynjolfsson & McAfee, 2014; Buddeberg & Hornberg, 2017; Sellar & Cole, 2017）。这一过程同[[Topological Spatialisation|拓扑空间化]]及信息中心决策（Sellar & Gulson, 2019）交织，将传统教学节奏拧成令人焦躁的热年表（Leaton Gray, 2017）。新冠疫情停课期间，英国考试监管机构依据学校往年成绩与[[Class Size|班级规模]]推算普通教育高级程度证书（General Certificate of Education Advanced Level，GCE/A-level）分数、孟加拉国政府以 75% 十年级统考与 25% 八年级统考公式批出高中毕业证书全员自动通过，均绕开真实学习过程将过往数据压缩并直接投射为当下毕业结果，并在加速监视文化中削弱教师的专业判断权。[[Argument_Hardy_2023_CE|(Hardy et al., 2023)]]
+
+---
+
 > [!contrast-table] 所有命题归纳
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
 > | **生产体制与教育弹性化** | 阐明时空压缩如何驱使资本主义生产从福特制转向丰田制，并迫使教育系统转向[[Lifelong Learning\|终身学习]]与弹性技能培养 | 全球知识经济、新资本主义劳动过程、跨国[[Distance Education\|远程教育]]研究 | Harvey, D.; Arnove, R. F. |
 > | **网络赋能与跨国草根反抗** | 揭示通信技术跨越空间阻隔的特性如何为被边缘化群体提供全球协同抗争与身份重构的平台 | 国际教师工会运动、反新自由主义教育私有化抗争、原住民教育权运动 | Castells, M.; Arnove, R. F. |
+> | **拓扑加速与热年表** | 揭示数字算力、信息中心决策与疫情应急算法如何压缩教学过程、催生紧绷时间节奏并削弱教师判断权 | 数字教育治理、危机应急评价、[[Datascape\|教育数据景观]]研究 | [[Argument_Hardy_2023_CE\|Hardy et al. (2023)]]; Sellar and Cole (2017) |
 
 ---
 
@@ -154,6 +163,22 @@ updated: 2026-12-10
 
 > [!warning] 适用局限
 > 在分析具体教育现象时，研究者不可将时空压缩的技术机制（信息流通的加速）与流通内容（新自由主义意识形态）相混淆；技术本身并不自动决定政策后果，地方行动者对外部冲击的过滤与转化仍具有关键的中介作用。[[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, pp. 107, 109–110)]]
+
+---
+
+> [!entry-map] 条目关联
+>
+> | 条目 | 类型 | 关系 |
+> |:-----|:-----|:-----|
+> | [[Datascape]] | 概念 | 教育数据景观体现技术加速下流体化、动态化的当代时空压缩与情感效应（[[Argument_Hardy_2023_CE\|Hardy et al., 2023]]） |
+> | [[Topological Spatialisation]] | 概念 | 与时空压缩相互嵌入，通过关系性连接与信息中心算法取代物理距离（[[Argument_Hardy_2023_CE\|Hardy et al., 2023]]） |
+> | [[Datafication of Education]] | 概念 | 通过高频绩效监测、学校营销与窄化课程指标具体落实教育加速主义（[[Argument_Hardy_2023_CE\|Hardy et al., 2023]]） |
+> | [[Globalization from Below]] | 概念 | 依托时空压缩开辟的即时通信网络实现草根跨国联合抗争（[[Argument_Arnove_2009_WorldSystems\|Arnove, 2009]]） |
+> | [[Virtual University]] | 概念 | 跨国教育服务借助即时技术突破物理校园边界的典型产物（[[Argument_Arnove_2009_WorldSystems\|Arnove, 2009]]） |
+> | [[World-Systems Theory]] | 理论 | 与时空压缩相对照的长时段资本主义历史视野，以时空压缩区分两者的[[Ontology\|本体论]]差异（[[Argument_Arnove_2009_WorldSystems\|Arnove, 2009]]） |
+> | [[Pluri-Scalar Governance]] | 理论 | 解释主权国家在时空压缩冲击下如何经历跨尺度治理重组（[[Argument_Arnove_2009_WorldSystems\|Arnove, 2009]]） |
+> | [[Robert Arnove]] | 人物 | 将时空压缩引入比较教育政治经济学以区分当代全球化与世界体系分析（[[Argument_Arnove_2009_WorldSystems\|Arnove, 2009]]） |
+> | [[Manuel Castells]] | 人物 | 阐述瞬时通信网络塑造去中心化抗争空间的社会学家（[[Argument_Arnove_2009_WorldSystems\|Arnove, 2009]]） |
 
 ---
 

@@ -70,7 +70,7 @@ related_arguments:
 confidence: high
 status: stable
 created: 2026-09-18
-updated: 2026-12-09
+updated: 2026-12-11
 ---
 
 ---
@@ -152,6 +152,7 @@ updated: 2026-12-09
 > - **2010 年代初 — 数字社会学与数据库拓扑学** 伊芙琳·鲁珀特（Evelyn Ruppert, 2012）提出数据库的治理拓扑学（Governmental Topologies of Database Devices），论证人口普查与社会数据库如何重组现代国家的治理空间。
 > - **2013–2015 年 — 欧洲教育治理的拓扑学引入** 马丁·朗（Martin Lawn, 2013）与[[Bob Lingard\|鲍勃·林加德]]（Bob Lingard）等将拓扑学引入全球教育政策研究，分析[[European Education Space\|欧洲教育空间]]（EES）与 [[PISA]] 测评如何构造超越[[EU|欧盟]]成员国边界的拓扑治理网络。
 > - **2018 年 — 联邦制国家内部[[Data Infrastructure\|数据基础设施]]的拓扑重组** [[Sigrid Hartong\|西格丽德·哈通]]（[[Argument_Hartong_2018_GSE\|Hartong, 2018]]）将拓扑空间与[[Assemblage|装配理论]]结合，深入剖析德国在 PISA 震荡（[[PISA Shock]]）后建立 [[Institute for Educational Quality Improvement\|IQB]] 与跨州数据基础设施的过程，揭示去排名共识下潜藏的拓扑计算权力。
+> - **2023 年 — 文化拓扑化、时间加速与危机应急算法治理** [[Argument_Hardy_2023_CE|Hardy et al. (2023)]] 结合文化拓扑化（Lury et al., 2012）、[[Time-Space Compression|时空压缩]]与信息中心决策（Sellar & Gulson, 2019; Lewis & Hartong, 2021），剖析英国疫情期间普通教育高级程度证书（General Certificate of Education Advanced Level，GCE/A-level）算法与孟加拉国高中全员自动通过公式如何将学校历史表现直接拓扑拼接为当期成绩，在[[Datascape|教育数据景观]]中催生拓扑监视文化并削弱一线教师评价权。
 > - **2025 年 — 比较教育拓扑空间理论的系统整合** [[Argument_Beech_2025_CE|Beech et al. (2025)]] 梳理[[Social Topology|社会拓扑学]]在比较教育政策流动、[[PISA for Schools|学校版 PISA]]、美国 EDFacts 监测基础设施与疫情不平等分析中的进展，强调连续性与形变并存的拓扑机制。
 
 ---
@@ -192,6 +193,8 @@ updated: 2026-12-09
 > | [[Policy Mobility]] | 概念 | 依托拓扑关系网络而非地理邻近追踪教育政策跨界流变与空间再造（[[Argument_Beech_2025_CE\|Beech et al., 2025]]） |
 > | [[Relational Space]] | 概念 | 确立空间由社会与技术网络动态生成的关系性本体前提，构成拓扑空间化的理论起点 |
 > | [[European Education Space]] | 概念 | 借助跨国数据与指标网络建构的超国家拓扑教育治理空间实例 |
+> | [[Datascape]] | 概念 | 融合阿帕杜莱五大景观与拓扑空间化的复合教育数据流动场域（[[Argument_Hardy_2023_CE\|Hardy et al., 2023]]） |
+> | [[Time-Space Compression]] | 概念 | 与拓扑关系彼此嵌入，解释信息加速与算法决策如何压缩教育时空（[[Argument_Hardy_2023_CE\|Hardy et al., 2023]]） |
 > | [[Social Topology]] | 理论 | 拓扑空间化所属的宏观理论进路，兼顾数学流形形变与关系性远近分析（[[Argument_Beech_2025_CE\|Beech et al., 2025]]） |
 > | [[Actor-Network Theory]] | 理论 | 为拓扑空间化提供“可移动、稳定且可组合的铭写”与异质网络维系逻辑（[[Argument_Hartong_2018_GSE\|Hartong, 2018]]） |
 > | [[Governing at a Distance]] | 理论 | 解释计算中心如何依托拓扑数据管道在无直接科层命令权下规训基层学校 |
@@ -206,6 +209,7 @@ updated: 2026-12-09
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Hartong_2018_GSE\|Hartong (2018)]] — 结合拓扑空间化与[[Assemblage\|政策装配]]理论，深入考察德国 [[PISA]] 震荡后[[Institute for Educational Quality Improvement\|IQB]] 作为[[Center of Calculation\|计算中心]]与跨州[[Data Infrastructure\|数据基础设施]]如何重塑联邦教育治理格局。
 > - [[Argument_Beech_2025_CE|Beech et al. (2025)]] — 以[[Social Topology|社会拓扑学]]整合分析教育平台化、[[PISA for Schools|学校版 PISA]]、美国 EDFacts 数据基础设施及疫情期间不平等结构的形变与存续。
+> - [[Argument_Hardy_2023_CE|Hardy et al. (2023)]] — 结合文化拓扑化（Lury et al., 2012）与信息中心治理，剖析英国 GCE/A-level 与孟加拉国 HSC 疫情算法拼接及拓扑监视文化。
 > - Allen (2011) — 奠定拓扑权力与空间性理论基石，系统阐释基于连接、触达与折叠的新型空间权力形式。
 > - Ruppert (2012) — 考察国家数据库设备的治理拓扑学，阐释数字数据如何重新划定治理客体与主体边界。
 > - Lawn (2013) — 剖析[[European Education Space\|欧洲教育空间]]（European Education Space）中基于数据与指标的新型拓扑治理形态。

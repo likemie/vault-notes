@@ -119,7 +119,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-07
-updated: 2026-12-07
+updated: 2026-12-11
 ---
 
 ---
@@ -312,3 +312,4 @@ updated: 2026-12-07
 > - [[Argument_Kuortti_2025_JEdPolicy|Kuortti (2025)]] — 运用巴奇（[[Carol Bacchi|Bacchi]]）“问题被表征为何”（[[Bacchi's WPR Approach|WPR]]）后结构主义分析框架，解构芬兰高中[[Education Export|教育出口]]政策话语，揭示危机叙事如何将公立教育赤字建构为本体性问题并合法化商业外包。
 > - [[Argument_Gopinathan_2007_GSE|Gopinathan (2007)]] — 剖析新加坡执政精英如何策略性动用全球化与知识经济生存话语，制造关于教育市场化改革的政治共识并合法化强[[Developmental State|发展型国家]]的持续主导权。
 > - [[Argument_Munch_2014_TCR|Münch (2014)]] — 揭示经合组织专家网络与跨国经济界如何依托“国家区位竞争”话语与心理测量科学证据神话垄断教育合法性，剖析其对主权国家本土人文传统的符号权力剥夺（pp. 2–4）。
+> - [[Argument_Hardy_2023_CE|Hardy et al. (2023)]] — 剖析将标准化教育数据视为普遍有益且客观中立的主导话语如何在英、孟、澳、新四地伤害师生并固化不平等，论证以自传式故事打破数据神话、夺回日常教育解释权的路径。
