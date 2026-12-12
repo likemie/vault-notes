@@ -10,10 +10,10 @@ aliases:
 summary: "外部科研资助中用于补偿大学整体科研基础设施折旧、公用事业开销、合规审查及行政支撑等无法直接计入具体项目之费用的补偿机制，战后演化为大学维持物理扩张、偿还基建债务及商业化运作的核心生命线。"
 type: concept
 domain: "higher-education"
-related_count: 20
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 19
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - higher-education
   - science-policy
@@ -26,8 +26,8 @@ related_concepts:
   - "[[Disciplinary Institutionalization]]"
   - "[[Grandes Ecoles]]"
   - "[[Professional Support Staff]]"
-  - "[[Variable]]"
   - "[[Research Universities]]"
+  - "[[Variable]]"
 related_theories:
   - "[[Cycle of Credit]]"
 related_methods:
@@ -35,7 +35,6 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[Paula Stephan]]"
-  - "[[Stefan P. L. de Jong]]"
 related_facts:
   - "[[Office of Naval Research]]"
   - "[[National Science Foundation]]"
@@ -50,7 +49,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-02
-updated: 2026-11-27
+updated: 2026-12-12
 ---
 
 ---
@@ -147,7 +146,7 @@ updated: 2026-11-27
 > > 财政紧缩时期是否应优先通过削减归入科研间接成本（overhead）的[[Professional Support Staff|专业支持人员]]开支来压缩大学预算。
 > >
 > > - **管理费优先削减取向** 政府与大学董事会在实施财政紧缩时，往往把削减管理费开支视为见效直接的成本控制手段（de Jong, 2024, 见 [[Argument_DeJong_2026_SHE|de Jong, 2026, p. 1251, Note 3]]）。
-> > - **资源管理赋能评估视角** [[Stefan P. L. de Jong|德容]]基于美国研究型大学 22 位专业支持人员的实证访谈指出，计入管理费的支持人员通过合规防线、预算前瞻测算与产学媒介对接支撑学术[[Cycle of Credit|信用循环]]，在紧缩条件下有助于以更少投入维持知识产出；决策者在决定裁撤岗位前应先排查关键任务与胜任力在学术人员与专业支持人员中的分布。[[Argument_DeJong_2026_SHE|(de Jong, 2026, p. 1251)]]
+> > - **资源管理赋能评估视角** 德容基于美国[[Research Universities|研究型大学]] 22 位专业支持人员的实证访谈指出，计入管理费的支持人员通过合规防线、预算前瞻测算与产学媒介对接支撑学术[[Cycle of Credit|信用循环]]，在紧缩条件下有助于以更少投入维持知识产出；决策者在决定裁撤岗位前应先排查关键任务与胜任力在学术人员与专业支持人员中的分布。[[Argument_DeJong_2026_SHE|(de Jong, 2026, p. 1251)]]
 
 ---
 

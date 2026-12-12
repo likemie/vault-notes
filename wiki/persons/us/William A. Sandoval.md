@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 24
+person_related_count: 25
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -50,21 +50,22 @@ related_methods:
   - "[[Discourse Analysis]]"
 related_instruments: []
 related_persons: []
-related_facts: []
+related_facts:
+  - "[[International Society of the Learning Sciences]]"
 related_arguments:
   - "[[Argument_Sandoval_2005_SE]]"
   - "[[Argument_Han_Gutierez_2026_IJSE]]"
 confidence: high
 status: active
 created: 2026-09-22
-updated: 2026-11-15
+updated: 2026-12-12
 ---
 
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 美国当代知名科学教育与学习科学学者，加州大学洛杉矶分校（UCLA）教育与信息研究院教授，国际学习科学学会（ISLS）重要成员。
-> - **核心角色** 科学教育中[[Practical Epistemology|实践认识论]]与解释驱动探究（Explanation-Driven Inquiry）的核心奠基人；确立了[[Scientific Explanation|科学解释]]作为“因果叙事”的评价标准体系，架起了学习科学[[Design-Based Research|设计研究]]与课堂[[Epistemic Practices|认识论实践]]之间的桥梁。
+> - **身份位置** 美国当代知名科学教育与学习科学学者，加州大学洛杉矶分校（UCLA）教育与信息研究院教授，[[International Society of the Learning Sciences|国际学习科学学会]]（ISLS）重要成员。
+> - **核心角色** 科学教育中[[Practical Epistemology|实践认识论]]与解释驱动探究（Explanation-Driven Inquiry）的核心开创者；确立了[[Scientific Explanation|科学解释]]作为“因果叙事”的评价标准体系，架起了学习科学[[Design-Based Research|设计研究]]与课堂[[Epistemic Practices|认识论实践]]之间的桥梁。
 > - **代表贡献** 提出并实证检验了[[Scientific Explanation|科学解释]]的四项核心评价标准（相关性、因果叙事、概念框架与适切表征）；系统区分了[[Formal Epistemology|形式认识论]]信念与探究行动中的[[Practical Epistemology|实践认识论]]；开创性提出基于设计研究的“猜想映射”（Conjecture Mapping）方法论。
 
 > [!citation-card] 科学解释作为因果机制叙事的[[Epistemology|认识论]]本质
@@ -76,7 +77,7 @@ updated: 2026-11-15
 
 > [!timeline] 生平与学术节点
 > - **1990s** 在西北大学学习科学专业获得博士学位，受 Brian J. Reiser 等学者影响，深入探索基于软件支架支持中学生开展复杂[[Scientific Explanation|科学解释建构]]的研究（如 ExplanationConstructor 工具）。
-> - **2000s** 任职于加州大学洛杉矶分校（UCLA）教育与信息研究院，历任助理教授、副教授、正教授。在 *Science Education*、*Cognition and Instruction* 等顶刊发表系列奠基性成果。
+> - **2000s** 任职于加州大学洛杉矶分校（UCLA）教育与信息研究院，历任助理教授、副教授、正教授。在 *Science Education*、*Cognition and Instruction* 等顶刊发表系列开创性成果。
 > - **2003–2005** 发表重要文章 *Formal explanations as causal narratives* (2003) 与 *Understanding students' practical epistemologies and their influence on learning science* (2005)，系统确立解释驱动探究框架与[[Practical Epistemology|实践认识论]]理论。
 > - **2014** 在 *Journal of the Learning Sciences* 发表方法论名篇 *Conjecture Mapping: An Approach to Systematic Educational Design Research*，规范了学习科学中设计假设与干预中介的操作映射流程。
 > - **2016** 在 *Review of Research in Education* 发表综述 *Science education, epistemological commitments, and educational research*，全面梳理科学教育从心理信念向社会[[Epistemic Practices|认识论实践]]的历史转向。
@@ -132,7 +133,7 @@ updated: 2026-11-15
 > [!entry-map] 相关概念与理论关系
 > | 关联条目 | 关系类型 | 关联说明 |
 > |---|---|---|
-> | [[Scientific Explanation\|科学解释]] | 理论奠基 | 桑多瓦尔是科学解释因果叙事定义与四项评价标准的核心开创者。 |
+> | [[Scientific Explanation\|科学解释]] | 理论开创 | 桑多瓦尔是科学解释因果叙事定义与四项评价标准的核心开创者。 |
 > | [[Practical Epistemology\|实践认识论]] | 理论建构 | 系统阐明实践[[Epistemology\|认识论]]与[[Formal Epistemology\|形式认识论]]的区别，确立探究行动中的认识论[[Paradigm\|研究范式]]。 |
 > | [[Epistemic Practices\|认识论实践]] | 实践扩展 | 桑多瓦尔的研究为课堂[[Discourse\|话语]]中认识论实践的观察与编码提供了核心分析工具。 |
 > | [[Epistemic Scaffolding\|认识论支架]] | 教学干预 | 开创了基于软件与评价标准的认识论[[Scaffolding\|脚手架]]设计。 |

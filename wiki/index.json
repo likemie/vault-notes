@@ -37125,7 +37125,6 @@
     "path": "wiki/persons/netherlands/Ton de Jong.md",
     "aliases": [
       "唐·德容",
-      "德容",
       "De Jong, T."
     ]
   },
@@ -47947,6 +47946,16 @@
     "aliases": [
       "国际学校协会",
       "ISA"
+    ],
+    "subtype": "organization"
+  },
+  {
+    "title": "International Society of the Learning Sciences",
+    "type": "fact",
+    "path": "wiki/facts/global/International Society of the Learning Sciences.md",
+    "aliases": [
+      "国际学习科学学会",
+      "ISLS"
     ],
     "subtype": "organization"
   },

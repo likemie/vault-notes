@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: "us"
 person_region: "us"
-person_related_count: 23
+person_related_count: 27
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Scaffolding]]"
   - "[[International Education]]"
   - "[[Constructivist Paradigm]]"
+  - "[[Evidence-Based Teaching]]"
   - "[[Paradigm]]"
   - "[[Productive Failure]]"
   - "[[Problem Solving]]"
@@ -40,14 +41,17 @@ related_concepts:
   - "[[Metacognition]]"
   - "[[Concept Mapping]]"
   - "[[Wicked Problem]]"
+  - "[[Engineering Education]]"
   - "[[Disciplinary Institutionalization]]"
   - "[[Dialogue in Education]]"
 related_theories:
   - "[[Situative Perspective]]"
   - "[[Knowledge Building Theory]]"
+  - "[[Cognitive Load Theory]]"
 related_arguments:
   - "[[Argument_DeJong_2023_ERR]]"
 related_facts:
+  - "[[International Society of the Learning Sciences]]"
   - "[[National Science Foundation]]"
 related_methods: []
 related_persons:
@@ -56,14 +60,14 @@ related_persons:
 confidence: high
 status: active
 created: 2026-09-21
-updated: 2026-11-28
+updated: 2026-12-12
 ---
 
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 美国印第安纳大学布鲁明顿分校（Indiana University Bloomington）教育与认知科学杰出讲席教授（Distinguished Professor），学习科学研究中心主任，国际学习科学学会（ISLS）前主席与终身会士（ISLS Inaugural Fellow）。
-> - **核心角色** 当代问题导向学习（[[Problem-Based Learning]], PBL）、计算机支持[[Collaborative Learning|协作学习]]（Computer-Supported Collaborative Learning, CSCL）与[[Scaffolding\|认知支架]]时序理论的国际领袖。她长期致力于解构复杂系统中的深层因果认知建构；在[[International Education\|国际教育]]界关于探究教学有效性的历史论辩中，她与[[Clark A. Chinn\|克拉克·钦]]（[[Clark A. Chinn]]）两度扮演关键领导角色，反驳认知负荷派将探究简化为“无指导放任”的预设，系统捍卫[[Constructivist Paradigm\|建构主义]]循证教学[[Paradigm\|范式]]。
+> - **身份位置** 美国印第安纳大学布鲁明顿分校（Indiana University Bloomington）教育与认知科学杰出讲席教授（Distinguished Professor），学习科学研究中心主任，[[International Society of the Learning Sciences|国际学习科学学会]]（ISLS）前主席与终身会士（ISLS Inaugural Fellow）。
+> - **核心角色** 当代问题导向学习（[[Problem-Based Learning]], PBL）、计算机支持[[Collaborative Learning|协作学习]]（Computer-Supported Collaborative Learning, CSCL）与[[Scaffolding\|认知支架]]时序理论的国际领袖。她长期致力于解构复杂系统中的深层因果认知建构；在[[International Education\|国际教育]]界关于探究教学有效性的历史论辩中，她与[[Clark A. Chinn\|克拉克·钦]]（[[Clark A. Chinn]]）两度扮演关键领导角色，反驳认知负荷派将探究简化为“无指导放任”的预设，系统捍卫[[Constructivist Paradigm\|建构主义]][[Evidence-Based Teaching|循证教学]][[Paradigm\|范式]]。
 > - **代表贡献** 发表 PBL 领域的综述（Hmelo-Silver, 2004）；与 Duncan 和 Chinn 联合发表 2007 年对认知负荷学派的纲领性反驳文章；提出理解生物与生态复杂系统的“结构-行为-功能”（SBF）理论框架；构建[[Productive Failure\|生产性失败]]与[[Problem Solving\|问题解决]]的教学时序协同模型（Hmelo-Silver, Kapur, & Hamstra, 2018）。
 
 > [!citation-card] 人物定位的关键来源
@@ -87,12 +91,12 @@ updated: 2026-11-28
 > [!thought-timeline] 思想发展
 > - **2000 年代初 — 问题导向学习（PBL）机理与综述** 系统解构 PBL 在激发内在动机、培养临床推理、[[Metacognition\|元认知监控]]与灵活[[Knowledge Building Theory|知识建构]]四个维度的运作机理。
 >   - **代表著作** *[[Problem-Based Learning]]: What and how do students learn?* (2004).
->   - **关键概念／方法** [[Problem-Based Learning|问题导向学习]]、[[Metacognition|元认知]]、[[Knowledge Building Theory|知识建构]]。
+>   - **关键概念／方法** 问题导向学习、[[Metacognition|元认知]]、[[Knowledge Building Theory|知识建构]]。
 >   - **阶段转向** 从单一临床教学实验转向跨学科 PBL 认知机制的系统整合。
 > - **2007 年 — 支架理论与抗击认知负荷学派论辩** 严格区分“无指导放任”与“具备[[Scaffolding\|脚手架]]支持的[[Inquiry-Based Learning\|指导式探究]]”，证明 PBL 与探究学习始终配备高密度的认知支架，指出认知负荷派将探究等同于纯发现属于概念混淆。
 >   - **代表著作** *Scaffolding and achievement in problem-based and inquiry learning: A response to Kirschner, Sweller, and Clark (2006)* (2007, 与 R. G. Duncan & C. A. Chinn 合著).
 >   - **关键概念／方法** [[Scaffolding|脚手架]]、[[Inquiry-Based Learning|指导式探究]]、[[Constructivist Paradigm|建构主义]]。
->   - **阶段转向** 将课堂教学工具设计上升为回应认知负荷理论批评的理论防线。
+>   - **阶段转向** 将课堂教学工具设计上升为回应[[Cognitive Load Theory|认知负荷理论]]批评的理论防线。
 > - **2010 年代 — 复杂系统表征与 CSCL 协同认知** 提出“结构-行为-功能”（Structure-Behavior-Function, SBF）思维框架，利用计算机支持协作学习环境帮助学生克服对复杂非线性因果机制的“中心化感知盲区”。
 >   - **代表著作** *Focusing on function: Thinking about systems in biology* (2007); *The International Handbook of Collaborative Learning* (2013, 编著).
 >   - **关键概念／方法** [[Collaborative Learning|协作学习]]、复杂系统表征、SBF 框架。
@@ -116,7 +120,7 @@ updated: 2026-11-28
 
 > [!influence-path] 影响路径
 > - **理论与学术共同体贡献** 2007 年与 Chinn、Duncan 联名发表的反驳文献，系统界定了脚手架在探究与 PBL 中的认知负荷调控功能，成为学习科学学者常引的经典。
-> - **医学与工程教育改革** 其关于 PBL 认知机制的综述被全球医学、工程与高等教育界奉为设计临床实践与讨论式教学的标准参考。
+> - **医学与[[Engineering Education|工程教育]]改革** 其关于 PBL 认知机制的综述被全球医学、工程与高等教育界奉为设计临床实践与讨论式教学的标准参考。
 > - **国际学术领导与[[Disciplinary Institutionalization|学科制度化]]** 作为 ISLS 主席，推动了国际学习科学学术共同体的制度化发展与跨学科交流。
 
 ---

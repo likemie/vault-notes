@@ -9,10 +9,10 @@ aliases:
 summary: "对真实世界复杂系统的计算机建模与交互式表征，既作为教育与科学学研究中基于复杂性理论检验假设与探索涌现规律的建模方法，又作为科学教育中为学习者提供可操纵变量与实时反馈的数字化探究微世界"
 type: concept
 domain: "educational-technology"
-related_count: 48
-related_level: 4
-related_stars: "💎⭐"
-related_color: "#fdba74"
+related_count: 52
+related_level: 5
+related_stars: "💎⭐⭐"
+related_color: "#fecdd3"
 tags:
   - educational-technology
   - research-methodology
@@ -30,7 +30,10 @@ related_concepts:
   - "[[Causality]]"
   - "[[Emergence]]"
   - "[[Scaffolding]]"
+  - "[[Scientific Reasoning]]"
   - "[[Virtual World]]"
+  - "[[Teacher Subject Matter Knowledge]]"
+  - "[[Student Attitude]]"
   - "[[Assemblage]]"
   - "[[Giant Component]]"
   - "[[Intelligent Tutoring Systems]]"
@@ -63,11 +66,12 @@ related_methods:
   - "[[Agent-based Modelling]]"
   - "[[Systematic Review]]"
   - "[[Effect Size]]"
+  - "[[Vote Counting]]"
 related_instruments: []
 related_persons:
-  - "[[Ton de Jong]]"
   - "[[Dashun Wang]]"
   - "[[Albert-László Barabási]]"
+  - "[[Edmund Burke]]"
 related_facts:
   - "[[PhET Interactive Simulations]]"
   - "[[Web-based Inquiry Science Environment]]"
@@ -79,13 +83,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-07-19
-updated: 2026-12-01
+updated: 2026-12-12
 ---
 
 ---
 
 > [!def] Computer Simulation
-> **计算机模拟（Computer Simulation）**，亦称计算机仿真或虚拟仿真，在现代教育科学与网络科学中具有双重[[Epistemology|认识论]]定位：既是研究者用来对复杂动态社会系统与[[Coauthorship Network|合著网络]]进行建模、推理与假设检验的研究方法，又是科学与 [[STEM Education|STEM]] 教育中为学习者提供直观可操纵[[Variable|变量]]、动态交互可视化与反思支架的数字化探究微世界。作为[[Research Tool|研究工具]]，计算机模拟是对真实世界系统的计算表征，通过数学模型与算法规则使理论显性化，支持在受控条件下进行“what-if”[[Causality|因果推断]]与多主体[[Emergence|涌现]]分析（Gilbert & Troitzsch, 2005；[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch19|Cohen et al., 2011, Ch. 19]]；[[Argument_Wang_Barabasi_2021_Cambridge_Unit05|Wang & Barabási, 2021, pp. 254–256]]）。作为教学技术，计算机模拟通过将微观分子运动、电磁场分布、天体轨道或生态平衡等隐性机制显性化，为学习者创设安全、可重复、即时反馈的实验探究环境；实证研究确证，配备[[Scaffolding|认知支架]]的计算机模拟探究在促进概念理解、科学推理与学习兴趣上显著优于传统讲授与常规纸笔实验（Smetana & Bell, 2012; d'Angelo et al., 2014；[[Argument_DeJong_2023_ERR|De Jong et al., 2023, p. 5]]）。
+> **计算机模拟（Computer Simulation）**，亦称计算机仿真或虚拟仿真，在现代教育科学与网络科学中具有双重[[Epistemology|认识论]]定位：既是研究者用来对复杂动态社会系统与[[Coauthorship Network|合著网络]]进行建模、推理与假设检验的研究方法，又是科学与 [[STEM Education|STEM]] 教育中为学习者提供直观可操纵[[Variable|变量]]、动态交互可视化与反思支架的数字化探究微世界。作为[[Research Tool|研究工具]]，计算机模拟是对真实世界系统的计算表征，通过数学模型与算法规则使理论显性化，支持在受控条件下进行“what-if”[[Causality|因果推断]]与多主体[[Emergence|涌现]]分析（Gilbert & Troitzsch, 2005；[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch19|Cohen et al., 2011, Ch. 19]]；[[Argument_Wang_Barabasi_2021_Cambridge_Unit05|Wang & Barabási, 2021, pp. 254–256]]）。作为教学技术，计算机模拟通过将微观分子运动、电磁场分布、天体轨道或生态平衡等隐性机制显性化，为学习者创设安全、可重复、即时反馈的实验探究环境；实证研究确证，配备[[Scaffolding|认知支架]]的计算机模拟探究在促进概念理解、[[Scientific Reasoning|科学推理]]与学习兴趣上显著优于传统讲授与常规纸笔实验（Smetana & Bell, 2012; d'Angelo et al., 2014；[[Argument_DeJong_2023_ERR|De Jong et al., 2023, p. 5]]）。
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 指向一种通过数学建模与动态图形渲染来表征系统行为的数字介质，兼具“研究建模工具”与“探究教学微世界”双重属性。
@@ -97,8 +101,8 @@ updated: 2026-12-01
 >
 > *Simulations enable researchers not only to predict futures but to understand and explore phenomena... The standard by which a theory should be tested is its explanatory power and comprehensiveness, rather than purely its predictive capacity.*
 
-> [!citation-card] [[Ton de Jong|德容]]等论数字化模拟探究对概念理解的实证优势
-> 现代科学教育的实证全景表明，数字化模拟实验极大地赋能了探究教学。在配备了有效指导结构的虚拟仿真环境中，超过 80% 的实证研究证实计算机模拟探究优于传统讲授；大规模[[Meta-analysis|元分析]]进一步确证，仿真探究在学科内容知识、科学推理技能以及情意态度上全面显著超越非仿真传统教学。[[Argument_DeJong_2023_ERR|(De Jong et al., 2023, p. 5)]]
+> [!citation-card] 德容等论数字化模拟探究对概念理解的实证优势
+> 现代科学教育的实证全景表明，数字化模拟实验极大地赋能了探究教学。在配备了有效指导结构的虚拟仿真环境中，超过 80% 的实证研究证实计算机模拟探究优于传统讲授；大规模[[Meta-analysis|元分析]]进一步确证，仿真探究在[[Teacher Subject Matter Knowledge|学科内容知识]]、科学推理技能以及情意[[Student Attitude|态度]]上全面显著超越非仿真传统教学。[[Argument_DeJong_2023_ERR|(De Jong et al., 2023, p. 5)]]
 >
 > *Smetana and Bell (2012) reviewed 61 studies... 80% of the studies showed that computer simulations, when accompanied by support structures, were more effective than traditional instruction... d'Angelo et al. (2014) performed a meta-analysis on 59 studies and found that simulation-based inquiry was significantly more effective than non-simulation instruction for content knowledge, reasoning skills, and attitudes.*
 
@@ -191,7 +195,7 @@ updated: 2026-12-01
 > [!dev-timeline] 概念演变
 > - **1970–1980 年代 — 确定性模拟与行为模拟起步** 基于牛顿-拉普拉斯[[Determinism|因果决定论]]，主要通过封闭数学方程组在受控情境下运行物理轨迹计算与职业技能行为模拟（如飞行模拟器）。（Palys, 1978）
 > - **1990 年代 — 复杂性理论与基于主体建模（[[Agent-based Modelling|ABM]]）兴起** 突破纯确定性框架，引入随机过程与复杂自适应系统理论；[[Agent-based Modelling|基于主体的建模]]（ABM）成为教育社会学探索种族隔离、同伴效应[[Emergence|涌现]]的重要定量工具。[[Argument_Cohen_Manion_Morrison_2011_Routledge|(Cohen et al., 2011)]]
-> - **2000–2010 年代 — 科学探究数字化微世界全盛期** 随着互联网普及，以 [[PhET Interactive Simulations|PhET]]（科罗拉多大学）、WISE（伯克利）与 Molecular Workbench 为代表的交互式物理、化学仿真微世界全面进入课堂，成为转变前概念迷思的主流技术。（Moore & Perkins, 2018; Slotta & Linn, 2009）
+> - **2000–2010 年代 — 科学探究数字化微世界全盛期** 随着互联网普及，以 [[PhET Interactive Simulations|PhET]]（科罗拉多大学）、WISE（[[Edmund Burke|伯克]]利）与 Molecular Workbench 为代表的交互式物理、化学仿真微世界全面进入课堂，成为转变前概念迷思的主流技术。（Moore & Perkins, 2018; Slotta & Linn, 2009）
 > - **2005–2021 年代 — 复杂网络与科学学团队微观组装计算仿真** 吉梅拉等（Guimerà et al., 2005）与王大顺等（[[Argument_Wang_Barabasi_2021_Cambridge_Unit05|Wang & Barabási, 2021]]）将计算机数值模拟引入科学学，通过算法动态迭代微观组装参数，成功推导并复现全学科合著网络宏观结构相变与巨组件涌现。[[Argument_Wang_Barabasi_2021_Cambridge_Unit05|(Wang & Barabási, 2021, pp. 254–256)]]
 > - **2014–2018 年代 — 权威元分析确立模拟探究循证优势** Smetana and Bell (2012) 与 d'Angelo et al. (2014) 元分析全面确立了模拟探究在内容知识与科学推理上的显著优势，学界焦点从“模拟是否有效”转向“如何为模拟提供最优支架”。
 > - **2020–至今 — 眼动追踪、即时介入与 AI 自适应智能仿真** 深度融合眼动仪（van der Graaf et al., 2020）、教育数据挖掘与智能代理，实现对学生探究路径的秒级自动诊断、即时[[Direct Instruction|直接讲授]]（Just-in-Time DI）与教师看板联动。[[Argument_DeJong_2023_ERR|(De Jong et al., 2023, pp. 8–10)]]
@@ -259,7 +263,7 @@ updated: 2026-12-01
 > | --- | --- | --- | --- | --- | --- | --- |
 > | Rieber et al. (2004)（引自 [[Argument_DeJong_2023_ERR\|De Jong et al., 2023, p. 8]]） | 大学物理探究实验 | 物理力学模拟中提供即时按需直接解释 vs 仅操作模拟 | 物理原理理解与迁移测试表现 | 即时解释组显著超越无解释模拟组 | $p < .05$ | 证实在模拟交互产生认知困惑时适时插入直接原理解释具备极高促学价值 |
 > | d'Angelo et al. (2014)（引自 [[Argument_DeJong_2023_ERR\|De Jong et al., 2023, p. 5]]） | $k = 59$ / 128 个效应量 | 元分析：标准化平均差（SMD） | 干预因素：基于计算机模拟的探究教学对比非模拟传统教学 | 模拟探究组显著优于非模拟组（$p < .05$） | 涵盖内容知识、推理技能与态度 | 证实模拟探究在科学知识习得与探究技能发展上具有全面跨领域的显著优势 |
-> | Smetana and Bell (2012)（引自 [[Argument_DeJong_2023_ERR\|De Jong et al., 2023, pp. 4–5]]） | $k = 61$ 篇实证研究 | 元分析：优势率统计（Vote-counting） | 干预因素：配备支持结构的计算机模拟探究教学有效性系统综述 | 80% 研究证实模拟探究显著优于传统讲授 | 涵盖物理、化学、生物与地球科学 | 强调模拟必须配备引导问题或认知支架，缺乏支架的开放模拟成效大幅下滑 |
+> | Smetana and Bell (2012)（引自 [[Argument_DeJong_2023_ERR\|De Jong et al., 2023, pp. 4–5]]） | $k = 61$ 篇实证研究 | 元分析：优势率统计（[[Vote Counting\|Vote-counting]]） | 干预因素：配备支持结构的计算机模拟探究教学有效性系统综述 | 80% 研究证实模拟探究显著优于传统讲授 | 涵盖物理、化学、生物与地球科学 | 强调模拟必须配备引导问题或认知支架，缺乏支架的开放模拟成效大幅下滑 |
 > | [[Argument_Wang_Barabasi_2021_Cambridge_Unit05\|Wang & Barabási (2021, pp. 254–256)]] | 天文学、生态学、高能物理与经济学四个领域的历时性合著网络 | 基于主体建模（ABM）团队组装微观计算机模拟 | 团队规模 $m$、老手概率 $p$、既往科研伙伴概率 $q$ 与巨连通分支相对规模 $S$ | 计算机数值模拟精准复现了 $S$ 在临界阈值 $p_c$ 处的相变飞跃（从 0 突增至 80%–90%）；同时揭示高 $q$ 导致网络聚类系数 $C$ 异常偏高并诱发小圈子割裂 | 数值仿真与实证全网拓扑严格吻合 | 证明团队组配微观动力学是驱动宏观科研网络发生相变的直接机制，在非学术型松散团队中需重新标定参数 |
 
 ---

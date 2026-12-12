@@ -56,8 +56,8 @@ related_methods:
   - "[[Random Assignment]]"
 related_instruments: []
 related_persons:
-  - "[[Ton de Jong]]"
   - "[[Adrian Simpson]]"
+  - "[[Ton de Jong]]"
 related_facts:
   - "[[New Zealand Quality Teaching Strategy]]"
   - "[[No Child Left Behind Act 2001]]"
@@ -73,7 +73,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-14
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 ---
@@ -91,7 +91,7 @@ updated: 2026-11-11
 >
 > *In addition, it is essential that the [[What Works Movement]] is not only able to say what does work but also what does not, as resources spent on ineffective practices could be better used elsewhere. The message that few popular programs available to schools are better than what schools are already doing (business as usual) is useful. What is even more valuable is to reflect on why only a few programs generate positive effects... as the lack of intervention impacts may reflect high-[[New Zealand Quality Teaching Strategy|quality teaching]] practice.*
 
-> [!citation-card|notitle] [[Ton de Jong|德容]]等论真实学校常态直接讲授的深厚熟练基线
+> [!citation-card|notitle] 德容等论真实学校常态直接讲授的深厚熟练基线
 > 直接教学倡导者批评宏观课程实验缺乏干净的实验室对照组且存在教师培训等额外混杂[[Variable\|变量]]。然而，在真实学校常态教学（Business as Usual）中，对照组教师实施传统直接讲授多年、经验丰富，学生对传统讲授规程亦已高度适应；因此，在真实学校环境中探究课程若能打平或击败这一深厚熟练的常态对照基线，其循证效力与[[Ecological Validity\|生态效度]]更为坚实。（[[Argument_DeJong_2023_ERR\|De Jong et al., 2023, p. 6]]）
 >
 > *Critics argued that curriculum projects lacked clean laboratory control groups... However, in business as usual conditions, control teachers have practiced traditional direct instruction for years and are highly experienced, and students are thoroughly adapted to it. Demonstrating advantages over this entrenched baseline provides a rigorous test of efficacy.*

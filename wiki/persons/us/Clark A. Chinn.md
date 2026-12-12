@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: "us"
 person_region: "us"
-person_related_count: 41
+person_related_count: 46
 person_related_level: 4
 person_related_stars: "💎⭐"
 person_related_color: "#fce7f3"
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Reliable Epistemic Processes]]"
   - "[[Inquiry-Based Learning]]"
   - "[[Epistemic Agency]]"
+  - "[[Scientific Reasoning]]"
   - "[[Direct Instruction]]"
   - "[[Reflexivity]]"
   - "[[Authentic Science Practices]]"
@@ -39,6 +40,7 @@ related_concepts:
   - "[[Theory of Knowledge]]"
   - "[[Metacognition]]"
   - "[[Epistemological Beliefs]]"
+  - "[[Evidence-Based Teaching]]"
   - "[[Co-Teaching]]"
   - "[[Epistemic Aims]]"
   - "[[Reliability]]"
@@ -58,6 +60,8 @@ related_arguments:
   - "[[Argument_Chinn_2011_EducPsychol]]"
   - "[[Argument_Lazonder_2016_RER]]"
 related_facts:
+  - "[[International Society of the Learning Sciences]]"
+  - "[[AIMS Programme]]"
   - "[[PRACCIS]]"
   - "[[National Science Foundation]]"
   - "[[Dimensions]]"
@@ -70,18 +74,19 @@ related_persons:
   - "[[Cindy E. Hmelo-Silver]]"
   - "[[Ton de Jong]]"
   - "[[John Sweller]]"
+  - "[[Paul A. Kirschner]]"
 confidence: high
 status: active
 created: 2026-09-10
-updated: 2026-12-07
+updated: 2026-12-12
 ---
 
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 美国教育心理学家与学习科学家，罗格斯大学（Rutgers University）教育研究生院教授，国际学习科学学会（International Society of the Learning Sciences, ISLS）重要学者，《教育心理学家》（*Educational Psychologist*）前主编。
-> - **核心角色** 当代[[Epistemic Cognition\|认识论认知]]理论重构与科学论证实质[[Paradigm\|范式]]的领航者。他打破了将个人[[Epistemology\|认识论]]局限于个体内在抽象信念阶段论的传统框架，引入当代哲学自然主义、[[Reliabilism\|可靠主义]]与[[Virtue Epistemology\|美德认识论]]，开创了目标、理想与[[Reliable Epistemic Processes\|可靠过程]]模型（Aims, Ideals, and Reliable Processes Model, [[AIR Model of Epistemic Cognition\|AIR]]）；在国际教学论战中，他是[[Inquiry-Based Learning\|指导式探究]]的坚定捍卫者，系统提出了探究学习六要素框架，推动科学教育从表面程序套用走向深层[[Epistemic Agency\|认识能动性]]培育。
-> - **代表贡献** 创立 AIR 模型；提出科学探究学习六要素框架；主导研发促进科学推理与概念转变的 [[PRACCIS]] 探究课程；开创新一代基于认识论实质与元认识论审议的科学论证评价体系。
+> - **身份位置** 美国教育心理学家与学习科学家，罗格斯大学（Rutgers University）教育研究生院教授，[[International Society of the Learning Sciences|国际学习科学学会]]（International Society of the Learning Sciences, ISLS）重要学者，《教育心理学家》（*Educational Psychologist*）前主编。
+> - **核心角色** 当代[[Epistemic Cognition\|认识论认知]]理论重构与科学论证实质[[Paradigm\|范式]]的领航者。他打破了将个人[[Epistemology\|认识论]]局限于个体内在抽象信念阶段论的传统框架，引入当代哲学自然主义、[[Reliabilism\|可靠主义]]与[[Virtue Epistemology\|美德认识论]]，开创了目标、理想与[[Reliable Epistemic Processes\|可靠过程]]模型（[[AIMS Programme|Aims]], Ideals, and Reliable Processes Model, [[AIR Model of Epistemic Cognition\|AIR]]）；在国际教学论战中，他是[[Inquiry-Based Learning\|指导式探究]]的坚定捍卫者，系统提出了探究学习六要素框架，推动科学教育从表面程序套用走向深层[[Epistemic Agency\|认识能动性]]培育。
+> - **代表贡献** 创立 AIR 模型；提出科学探究学习六要素框架；主导研发促进[[Scientific Reasoning|科学推理]]与概念转变的 [[PRACCIS]] 探究课程；开创新一代基于认识论实质与元认识论审议的科学论证评价体系。
 
 > [!citation-card] 人物定位的关键来源
 > Chinn 将哲学认识论的前沿洞见系统注入学习科学与科学教育，论证了探究学习是以认识能动性与证据协调为核心的深度[[Knowledge Building Theory|知识建构]]实践。放任式发现与此不同。[[Argument_Duncan_2025_CI\|(Duncan & Chinn, 2025, pp. 222–224)]]; [[Argument_DeJong_2023_ERR\|(De Jong et al., 2023, pp. 2–3)]]
@@ -110,7 +115,7 @@ updated: 2026-12-07
 >   - **代表著作** *Expanding the [[Dimensions|dimensions]] of epistemic cognition: Arguments from philosophy and psychology* (2011); *Epistemic cognition and evaluating information: Applying the AIR model* (2014); *[[PRACCIS]]: Promoting reasoning and conceptual change in science* (2018).
 >   - **关键概念／方法** AIR 模型、[[Epistemic Ideals\|认识论理想]]、可靠过程、探究六要素。
 >   - **阶段转向** 从描述学生有什么[[Epistemological Beliefs\|认识论信念]]，转向指导学生在[[Authentic Science Practices|真实科学实践]]中如何运用与反思认识准则。
-> - **2020 年代至今 — [[Epistemic Agency\|认识能动性]]、论证实质与循证教学辩护阶段** 聚焦论证质量的认识论实质评价，倡导赋予边缘群体学生认识能动权；联合全球学者对抗[[Direct Instruction\|直接教学]]绝对化思潮，确立[[Inquiry-Based Learning\|指导式探究]]与直接教学时序整合的新框架。
+> - **2020 年代至今 — [[Epistemic Agency\|认识能动性]]、论证实质与[[Evidence-Based Teaching|循证教学]]辩护阶段** 聚焦论证质量的认识论实质评价，倡导赋予边缘群体学生认识能动权；联合全球学者对抗[[Direct Instruction\|直接教学]]绝对化思潮，确立[[Inquiry-Based Learning\|指导式探究]]与直接教学时序整合的新框架。
 >   - **代表著作** *Evaluating the quality of argumentation: The role of epistemic ideals and reliable processes* (2025); *Let’s talk evidence – The case for combining inquiry-based and direct instruction* (2023, 合撰者).
 >   - **关键概念／方法** [[Epistemic Agency\|认识能动性]]、认识正义、论证质量认识论评价、时序[[Co-Teaching|协同教学]]。
 >   - **阶段转向** 将认识论认知模型与科学教育政策、社会公平及循证教学大辩论紧密绑定。
@@ -125,7 +130,7 @@ updated: 2026-12-07
 > >
 > > *[[Inquiry-Based Learning\|inquiry-based instruction]] is defined by six essential elements: generating knowledge, active intellectual work, using evidence, exercising epistemic agency, complex reasoning, and engaging in collaborative communities.*
 
-> [!person-thesis] 主张二｜认识论认知由认识目标、认识论理想与可靠认识过程三元协同构成
+> [!person-thesis] 主张二｜认识论认知由[[Epistemic Aims|认识目标]]、认识论理想与可靠认识过程三元协同构成
 > 认识论认知是在具体情境中围绕[[Epistemic Aims\|认识目标]]、[[Epistemic Ideals\|认识论理想]]与[[Reliable Epistemic Processes\|可靠过程]]展开的动态实践与元认识论协调，从而超越了将认识论视为孤立、静态心理信念的传统测量观。[[Argument_Duncan_2025_CI\|(Duncan & Chinn, 2025, pp. 222–223)]]; [[Argument_Chinn_2011_EducPsychol\|(Chinn et al., 2011, pp. 142–144)]]
 >
 > > [!thesis-quote] [[Argument_Duncan_2025_CI|Duncan and Chinn (2025)]] 与 [[Argument_Chinn_2011_EducPsychol|Chinn et al. (2011)]]
@@ -152,7 +157,7 @@ updated: 2026-12-07
 
 > [!person-network] 关系网络
 > - **核心学术合作伙伴** Ravit Golan Duncan — 长期最核心学术合作伙伴，共同开发 [[AIR Model of Epistemic Cognition\|AIR]] 模型、[[PRACCIS]] 课程与论证评价新[[Paradigm\|范式]]；[[Cindy E. Hmelo-Silver]] — 长期盟友，共同发起 2007 年对最小指导批判的标志性回击；[[Ton de Jong]] — 合作学者，共同撰写 2023 年《教育研究评论》反驳文章；Richard C. Anderson — 博士导师，合作开展协作推理经典研究。
-> - **理论批评者与论辩对手** [[John Sweller]]、Paul A. Kirschner、Richard E. Clark — 认知负荷派代表学者，Chinn 及其学术同盟两度（2007, 2023）就[[Inquiry-Based Learning\|探究式学习]]的有效性与指导必要性同 Sweller 阵营展开针锋相对的学术交锋。
+> - **理论批评者与论辩对手** [[John Sweller]]、[[Paul A. Kirschner]]、Richard E. Clark — 认知负荷派代表学者，Chinn 及其学术同盟两度（2007, 2023）就[[Inquiry-Based Learning\|探究式学习]]的有效性与指导必要性同 Sweller 阵营展开针锋相对的学术交锋。
 
 ---
 

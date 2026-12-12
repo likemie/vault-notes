@@ -369,6 +369,31 @@ body:is(.theme-light, .theme-dark)
   border-color: rgba(var(--callout-color), 0.18);
 }
 
+/* Fix 8-column ma-table widths (legacy 7-col sum=100% crushed col 8 to 0px) */
+body:is(.theme-light, .theme-dark) .callout[data-callout="ma-table"] table:has(thead th:nth-child(8):last-child) {
+  width: max(100%, 1520px) !important;
+  min-width: 0 !important;
+  table-layout: fixed !important;
+}
+
+body:is(.theme-light, .theme-dark) .callout[data-callout="ma-table"] table:has(thead th:nth-child(8):last-child) :is(th, td):nth-child(1) { width: 12% !important; text-align: left !important; }
+body:is(.theme-light, .theme-dark) .callout[data-callout="ma-table"] table:has(thead th:nth-child(8):last-child) :is(th, td):nth-child(2) { width: 8% !important; }
+body:is(.theme-light, .theme-dark) .callout[data-callout="ma-table"] table:has(thead th:nth-child(8):last-child) :is(th, td):nth-child(3) { width: 10% !important; }
+body:is(.theme-light, .theme-dark) .callout[data-callout="ma-table"] table:has(thead th:nth-child(8):last-child) :is(th, td):nth-child(4) { width: 12% !important; }
+body:is(.theme-light, .theme-dark) .callout[data-callout="ma-table"] table:has(thead th:nth-child(8):last-child) :is(th, td):nth-child(5) { width: 11% !important; }
+body:is(.theme-light, .theme-dark) .callout[data-callout="ma-table"] table:has(thead th:nth-child(8):last-child) :is(th, td):nth-child(6) { width: 16% !important; text-align: left !important; }
+body:is(.theme-light, .theme-dark) .callout[data-callout="ma-table"] table:has(thead th:nth-child(8):last-child) :is(th, td):nth-child(7) { width: 14% !important; text-align: left !important; }
+body:is(.theme-light, .theme-dark) .callout[data-callout="ma-table"] table:has(thead th:nth-child(8):last-child) :is(th, td):nth-child(8) { width: 17% !important; text-align: left !important; }
+
+body:is(.theme-light, .theme-dark) .callout[data-callout="ma-table"]:has(.concept-subgroup-table-marker) table:has(thead th:nth-child(8):last-child) :is(th, td):nth-child(1) { width: 13% !important; text-align: left !important; }
+body:is(.theme-light, .theme-dark) .callout[data-callout="ma-table"]:has(.concept-subgroup-table-marker) table:has(thead th:nth-child(8):last-child) :is(th, td):nth-child(2) { width: 11% !important; text-align: left !important; }
+body:is(.theme-light, .theme-dark) .callout[data-callout="ma-table"]:has(.concept-subgroup-table-marker) table:has(thead th:nth-child(8):last-child) :is(th, td):nth-child(3) { width: 17% !important; text-align: left !important; }
+body:is(.theme-light, .theme-dark) .callout[data-callout="ma-table"]:has(.concept-subgroup-table-marker) table:has(thead th:nth-child(8):last-child) :is(th, td):nth-child(4) { width: 9% !important; }
+body:is(.theme-light, .theme-dark) .callout[data-callout="ma-table"]:has(.concept-subgroup-table-marker) table:has(thead th:nth-child(8):last-child) :is(th, td):nth-child(5) { width: 7% !important; }
+body:is(.theme-light, .theme-dark) .callout[data-callout="ma-table"]:has(.concept-subgroup-table-marker) table:has(thead th:nth-child(8):last-child) :is(th, td):nth-child(6) { width: 10% !important; }
+body:is(.theme-light, .theme-dark) .callout[data-callout="ma-table"]:has(.concept-subgroup-table-marker) table:has(thead th:nth-child(8):last-child) :is(th, td):nth-child(7) { width: 12% !important; }
+body:is(.theme-light, .theme-dark) .callout[data-callout="ma-table"]:has(.concept-subgroup-table-marker) table:has(thead th:nth-child(8):last-child) :is(th, td):nth-child(8) { width: 21% !important; text-align: left !important; }
+
 /* Warm parchment surfaces for citation/case/warrant in light mode */
 .theme-light .callout:is([data-callout="citation-card"], [data-callout="case"], [data-callout="warrant"]) {
   --ac-paper: #faf4ea;

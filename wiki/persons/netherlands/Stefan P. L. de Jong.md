@@ -11,10 +11,10 @@ cssclasses:
   - person-page
 nationality: netherlands
 person_region: "netherlands"
-person_related_count: 21
-person_related_level: 2
-person_related_stars: "⭐⭐"
-person_related_color: "#e0e7ff"
+person_related_count: 30
+person_related_level: 3
+person_related_stars: "💎"
+person_related_color: "#ede9fe"
 born: "1983"
 died: ""
 lifespan: "1983–至今"
@@ -31,9 +31,13 @@ related_concepts:
   - "[[Knowledge Production]]"
   - "[[Knowledge Exchange]]"
   - "[[Enabling Bureaucracy]]"
-  - "[[Third Space Discourse]]"
-  - "[[De-coupled Bureaucracy]]"
+  - "[[Literature Review]]"
   - "[[Indirect Costs of Research]]"
+  - "[[Research Contribution]]"
+  - "[[Research Universities]]"
+  - "[[Third Space Discourse]]"
+  - "[[Technology Transfer]]"
+  - "[[De-coupled Bureaucracy]]"
   - "[[Neoliberalism]]"
   - "[[Research Administrator]]"
 related_theories:
@@ -45,11 +49,16 @@ related_theories:
   - "[[Loosely Coupled Systems]]"
 related_methods:
   - "[[Systematic Review]]"
+  - "[[Qualitative Interview]]"
+  - "[[Accounts]]"
+  - "[[Ethnography]]"
 related_instruments: []
 related_persons:
   - "[[Celia Whitchurch]]"
   - "[[Bruno Latour]]"
 related_facts:
+  - "[[Erasmus Programme]]"
+  - "[[CREST Awards]]"
   - "[[Marie Skłodowska-Curie Actions]]"
 related_arguments:
   - "[[Argument_DeJong_2026_SHE]]"
@@ -57,13 +66,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-27
-updated: 2026-11-29
+updated: 2026-12-12
 ---
 
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 荷兰伊拉斯姆斯大学鹿特丹分校（Erasmus University Rotterdam）社会与行为科学学院公共行政与社会学系学者，同时任职于南非斯泰伦博斯大学评估、科学与技术研究中心（CREST）与科技政策卓越中心（SciSTIP）；此前亦曾任大学科研影响与资助顾问兼政策专员（[[Argument_DeJong_2026_SHE|de Jong, 2026, p. 1240]]；[[Argument_DeJong_2024_SHE|de Jong & del Junco, 2024]]）。
+> - **身份位置** 荷兰伊拉斯姆斯大学鹿特丹分校（[[Erasmus Programme|Erasmus]] University Rotterdam）社会与行为科学学院公共行政与社会学系学者，同时任职于南非斯泰伦博斯大学评估、科学与技术研究中心（[[CREST Awards|CREST]]）与科技政策卓越中心（SciSTIP）；此前亦曾任大学科研影响与资助顾问兼政策专员（[[Argument_DeJong_2026_SHE|de Jong, 2026, p. 1240]]；[[Argument_DeJong_2024_SHE|de Jong & del Junco, 2024]]）。
 > - **核心角色** 高等教育[[Professional Support Staff|专业支持人员]]与大学[[Knowledge Production|知识生产]]研究代表学者，推动该领域从雇员身份与满意度描写转向机制与系统层面分析。
 > - **代表贡献** 提出以教育、研究和[[Knowledge Exchange|知识交流]]基础设施界定[[Professional Support Staff|专业支持人员]]；整合制度理论与科学技术学提出多层级研究议程；拓展[[Cycle of Credit|信用循环]]至大学组织层级并确立[[Enabling Bureaucracy|赋能型官僚制]]实证视角（[[Argument_DeJong_2026_SHE|de Jong, 2026]]）。
 
@@ -75,9 +84,9 @@ updated: 2026-11-29
 ---
 
 > [!work-line] 主要著作
-> - **2024 — *How do professional staff influence academic knowledge development? A literature review and research agenda*（与 Cay del Junco 合著）** [[Systematic Review|系统综述]]高校专业支持人员的英语一手实证研究，梳理专业支持人员的能力转向与四重关系网络，打通[[Institutional Logics|制度逻辑]]、[[Institutional Work|制度工作]]、[[Actor-Network Theory|行动者网络理论]]与[[Cycle of Credit|信用循环]]，提出科研趋同与大学合法性假说。[[Argument_DeJong_2024_SHE|(de Jong & del Junco, 2024)]]
-> - **2024 — 荷兰《忠信报》（*Trouw*）9 月 26 日公共政策专栏评论（op-ed）** 基于大学支持工作对知识生产的实际贡献，在紧缩政策背景下论证审慎对待科研管理费削减（[[Argument_DeJong_2026_SHE|de Jong, 2026, p. 1251, Note 3]]）。
-> - **2026 — *Invisible forces: the management of resources by professional staff as a contribution to knowledge development in universities*** 基于美国一所精英研究型大学 22 位专业支持人员的质性访谈，确立支持人员作为[[Enabling Bureaucracy|赋能型官僚]]通过四类资源转化与跨层调解参与大学知识发展的机制。[[Argument_DeJong_2026_SHE|(de Jong, 2026)]]
+> - **2024 — *How do professional staff influence academic knowledge development? A [[Literature Review|literature review]] and research agenda*（与 Cay del Junco 合著）** [[Systematic Review|系统综述]]高校专业支持人员的英语一手实证研究，梳理专业支持人员的能力转向与四重关系网络，打通[[Institutional Logics|制度逻辑]]、[[Institutional Work|制度工作]]、[[Actor-Network Theory|行动者网络理论]]与[[Cycle of Credit|信用循环]]，提出科研趋同与大学合法性假说。[[Argument_DeJong_2024_SHE|(de Jong & del Junco, 2024)]]
+> - **2024 — 荷兰《忠信报》（*Trouw*）9 月 26 日公共政策专栏评论（op-ed）** 基于大学支持工作对知识生产的实际贡献，在紧缩政策背景下论证审慎对待[[Indirect Costs of Research|科研管理费]]削减（[[Argument_DeJong_2026_SHE|de Jong, 2026, p. 1251, Note 3]]）。
+> - **2026 — *Invisible forces: the management of resources by professional staff as a [[Research Contribution|contribution to knowledge]] development in universities*** 基于美国一所精英[[Research Universities|研究型大学]] 22 位专业支持人员的[[Qualitative Interview|质性访谈]]，确立支持人员作为赋能型官僚通过四类资源转化与跨层调解参与大学知识发展的机制。[[Argument_DeJong_2026_SHE|(de Jong, 2026)]]
 
 ---
 
@@ -85,7 +94,7 @@ updated: 2026-11-29
 > 德容指出，既有高教研究长期将非学术专业群体视为行政膨胀的象征，或局限于考察其雇员满意度、职业认同与[[Third Space Discourse|第三空间]]身份张力。他以开发和维护社会、物理及数字基础设施来界定这一群体，将研究重心转向他们如何实际改变知识生产；借助[[Institutional Logics|制度逻辑]]、[[Institutional Work|制度工作]]、行动者网络理论与[[Cycle of Credit|信用循环]]的组合框架，这一进路既可检验支持人员跨校共识引发[[Institutional Isomorphism|制度同构]]并维系高校合法性的假说，也能精准定位其在资源转化速率提升与跳过环节上的介入点。[[Argument_DeJong_2024_SHE|(de Jong & del Junco, 2024, pp. 1054–1059)]]
 >
 > > [!thesis-quote] *How do professional staff influence academic knowledge development?*（2024）
-> > 专业支持人员通过定量改变资源转化率或定性开辟捷径来影响信用循环，从而参与学术知识发展；例如资助顾问协助把声誉更高效地转化为经费、技术转移官暂缓发表以保护专利，或协助向企业出售数据以跳过论据构建、公开发表与声誉环节。[[Argument_DeJong_2024_SHE|(de Jong & del Junco, 2024, p. 1058)]]
+> > 专业支持人员通过定量改变资源转化率或定性开辟捷径来影响信用循环，从而参与学术知识发展；例如资助顾问协助把声誉更高效地转化为经费、[[Technology Transfer|技术转移]]官暂缓发表以保护专利，或协助向企业出售数据以跳过论据构建、公开发表与声誉环节。[[Argument_DeJong_2024_SHE|(de Jong & del Junco, 2024, p. 1058)]]
 > >
 > > *We anticipate that PS contribute to academic knowledge development by affecting cycles of credit quantitatively, for instance by changing conversion rates (e.g. grant advisers who help to more effectively convert reputation into money or technology transfer officers who temporarily stall publications to secure intellectual property rights) or qualitatively, for instance by creating short cuts (e.g. technology transfer officers who assist in selling data to companies, skipping arguments, publications and reputation in the cycle).*
 
@@ -95,7 +104,7 @@ updated: 2026-11-29
 > > [!thesis-quote] *Invisible forces*（2026）
 > > 这项研究无意贬低此前将专业支持人员视作接管大学的强制型官僚的论述，同时通过引入赋能型官僚视角为既有讨论增添细微层次；研究也表明专业支持人员的工作实际上与学术工作紧密关联，这反驳了大学内部行政领域与学术领域之间交互有限的判断。[[Argument_DeJong_2026_SHE|(de Jong, 2026, p. 1249)]]
 > >
-> > *Not aiming to downplay earlier accounts of PS as coercive bureaucrats that have taken over universities (e.g. Ginsberg 2011; Halffman and Radder 2015), the first main contribution is adding nuance to the discussion by introducing the perspective of PS as enabling bureaucrats. It also shows that the work of PS is linked to academic work, which speaks against the idea of limited exchange between administrative and academic spheres within universities (Hüther and Krücken 2018; Maassen and Stensaker 2019).*
+> > *Not aiming to downplay earlier [[Accounts|accounts]] of PS as coercive bureaucrats that have taken over universities (e.g. Ginsberg 2011; Halffman and Radder 2015), the first main contribution is adding nuance to the discussion by introducing the perspective of PS as enabling bureaucrats. It also shows that the work of PS is linked to academic work, which speaks against the idea of limited exchange between administrative and academic spheres within universities (Hüther and Krücken 2018; Maassen and Stensaker 2019).*
 
 > [!person-thesis] 主张三｜支持人员调解个体与大学组织双层循环风险，财政紧缩下不应简单削减管理费
 > 德容将原本着眼于个体科学家的[[Cycle of Credit|信用循环]]拓展至大学组织与科学系统层面，揭示微观研究行为中的隐私或安全失误会沿着声誉链条导致校级科研资助冻结、实验室关停与师资招募受损。由于纳入[[Indirect Costs of Research|科研间接成本]]（overhead）的专业支持人员在防止此类系统危机与提升资金、人员转化效率方面发挥关键缓冲作用，他在公共政策与高校治理建议中反对在紧缩期盲目削减管理费，主张先梳理关键任务与胜任力归属再作人员调整。[[Argument_DeJong_2026_SHE|(de Jong, 2026, pp. 1245–1247, 1251)]]
@@ -120,7 +129,7 @@ updated: 2026-11-29
 ---
 
 > [!warning] 未解问题与边界
-> 德容自述其既有研究仍面临四项边界：第一，实证访谈集中于美国单所精英研究型大学，跨国家治理体制及普通教学型院校、医院或科研资助机构中的系统功能差异尚待验证；第二，质性访谈受限于受访者的正面自我呈现及对科学的认同热忱，可能掩盖日常规训张力，今后需依靠参与式民族志加以补充；第三，在协助把声誉转化为经费等积极作为之外，支持人员仍可能在不自觉中向学者引入充满争议的[[Neoliberalism|新自由主义]]竞争规范（Beime et al., 2021）；第四，关于支持人员跨校网络是否削弱方法多样性并加剧科研趋同的假说仍待实证检验。[[Argument_DeJong_2026_SHE|(de Jong, 2026, p. 1250)]]; [[Argument_DeJong_2024_SHE|(de Jong & del Junco, 2024, pp. 1054–1059)]]
+> 德容自述其既有研究仍面临四项边界：第一，实证访谈集中于美国单所精英研究型大学，跨国家治理体制及普通教学型院校、医院或科研资助机构中的系统功能差异尚待验证；第二，质性访谈受限于受访者的正面自我呈现及对科学的认同热忱，可能掩盖日常规训张力，今后需依靠参与式[[Ethnography|民族志]]加以补充；第三，在协助把声誉转化为经费等积极作为之外，支持人员仍可能在不自觉中向学者引入充满争议的[[Neoliberalism|新自由主义]]竞争规范（Beime et al., 2021）；第四，关于支持人员跨校网络是否削弱方法多样性并加剧科研趋同的假说仍待实证检验。[[Argument_DeJong_2026_SHE|(de Jong, 2026, p. 1250)]]; [[Argument_DeJong_2024_SHE|(de Jong & del Junco, 2024, pp. 1054–1059)]]
 
 ---
 

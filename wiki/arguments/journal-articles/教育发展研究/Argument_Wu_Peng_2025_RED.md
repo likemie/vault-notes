@@ -7,7 +7,7 @@ title: "Argument_Wu_Peng_2025_RED"
 argument_key: "Argument_Wu_Peng_2025_RED"
 argument_display_title: "学习科学证明了什么：哈蒂“可见的学习”的视角"
 argument_kind: "journal-article"
-argument_related_count: 98
+argument_related_count: 99
 argument_related_level: 9
 argument_related_stars: "💎💎💎"
 argument_related_color: "#fecdd3"
@@ -129,6 +129,7 @@ related_persons:
 related_facts:
   - "[[Science of Learning Research Centre]]"
   - "[[UNESCO]]"
+  - "[[International Society of the Learning Sciences]]"
   - "[[OECD]]"
   - "[[PISA]]"
 related_arguments:
@@ -203,13 +204,13 @@ updated: 2026-12-12
 
 > [!sub-claim] 1. 两条路线分别从批判实验室研究和脑成像技术突破中独立成型
 
-> [!line-a] 脉络 A｜LS/CSCL 话语：从认知革命反思到情境建构社群
+> [!timeline] 脉络 A｜LS/CSCL 话语：从认知革命反思到情境建构社群
 > - **20 世纪 80 年代** 认知科学与计算机科学合作建模人类心智，早期人工智能社群侧重知识表征；卡内基梅隆大学与匹兹堡大学率先将认知理解应用于学习与训练，重点研究专家与新手的认知差异、[[Self Explanation|自我解释]]、示范案例与人工辅导（Lee, 2017）。
 > - **20 世纪 90 年代初** 计算机支持的[[Collaborative Learning|协作学习]]（Computer-supported collaborative learning，CSCL）社群提出[[Knowledge Building Theory|知识建构]]社群与知识建构对话理念（Scardamalia & Bereiter, 1994）；分布式认知、问题导向学习、群体认知、[[Cognitive Apprenticeship|认知学徒制]]与情境学习等理论兴起，强调[[Legitimate Peripheral Participation|合法的边缘性参与]]和[[Communities of Practice|实践共同体]]（Hmelo-Silver et al., 2006）。
 > - **1991 年** 罗杰·尚克（Roger Schank）在美国西北大学（首个学习科学学位项目所在地）将人工智能教育（[[Artificial Intelligence in Education]]，AIED）会议更名为第一届学习科学国际会议（International Conference of the Learning Sciences，ICLS），同年珍妮特·科洛德纳（Janet Kolodner）创办《学习科学杂志》，标志着学习科学（Learning Sciences，LS）作为独立领域正式形成（Hoadley, 2018）。
-> - **1996–2002 年** 1996 年第二届 ICLS 以真实情境中的学习为主题确立领域核心取向；1999 年报告《人是如何学习的：大脑、心理、经验及学校》推动教师培训变革；2002 年国际学习科学学会（International Society of the Learning Sciences，ISLS）成立，为 LS 与 CSCL 提供共同组织平台（Sawyer, 2006）。
+> - **1996–2002 年** 1996 年第二届 ICLS 以真实情境中的学习为主题确立领域核心取向；1999 年报告《人是如何学习的：大脑、心理、经验及学校》推动教师培训变革；2002 年[[International Society of the Learning Sciences|国际学习科学学会]]（International Society of the Learning Sciences，ISLS）成立，为 LS 与 CSCL 提供共同组织平台（Sawyer, 2006）。
 
-> [!line-b] 脉络 B｜MBE/SoL 话语：从脑成像技术突破到科学学习复兴
+> [!timeline] 脉络 B｜MBE/SoL 话语：从脑成像技术突破到科学学习复兴
 > - **20 世纪 90 年代** 计算机轴向断层扫描（Computed Axial Tomography，CAT）、磁共振成像（Magnetic Resonance Imaging，MRI）、正电子发射断层扫描（Positron Emission Tomography，PET）和经颅磁刺激（Transcranial Magnetic Stimulation，TMS）等技术使研究者得以实时观测大脑活动，推动心理学转向认知神经研究；达特茅斯大学率先开设教育神经科学专业，形成心智、脑与教育（Mind Brain Education，MBE）取向。
 > - **2007 年** [[OECD|经济合作与发展组织]]（Organisation for Economic Co-operation and Development，OECD）出版《理解脑：新的学习科学的诞生》宣告教育神经科学确立（OECD, 2007），同年《心智、脑与教育》期刊创刊。
 > - **2009 年** 安德鲁·梅尔佐夫（Andrew N. Meltzoff）等人在《科学》发文呼吁建立科学学习（Science of Learning，SoL），强调汇聚心理学、神经科学与教育学以循证和系统方式探索大脑与学习（Meltzoff et al., 2009）；哈蒂将其视为学习科学的诞生或复兴（Hattie & Nugent, 2020）。

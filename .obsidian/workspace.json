@@ -13,13 +13,13 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md",
+                "file": "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Wang_2026_EPR.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "Argument_Wu_Peng_2025_RED"
+              "title": "Argument_Wang_2026_EPR"
             }
           }
         ]
@@ -241,6 +241,8 @@
   },
   "active": "84530f8744b308a7",
   "lastOpenFiles": [
+    "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md",
+    "wiki/facts/global/International Society of the Learning Sciences.md",
     "wiki/facts/australia/Science of Learning Research Centre.md",
     "wiki/concepts/learning-science-cognitive-science/Automaticity.md",
     "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Wang_2026_EPR.md",
@@ -275,8 +277,6 @@
     "output/related-updates/Argument_Wu_Peng_2025_RED-v2/batch-017/prompt.md",
     "output/related-updates/Argument_Wu_Peng_2025_RED-v2/batch-016/prompt.md",
     "output/related-updates/Argument_Wu_Peng_2025_RED-v2/batch-015/prompt.md",
-    "output/related-updates/Argument_Wu_Peng_2025_RED-v2/batch-014/prompt.md",
-    "output/related-updates/Argument_Wu_Peng_2025_RED-v2/batch-013/prompt.md",
     "sources/Wang_2026_EPR/figures/Wang_2026_EPR_Fig3_Mechanistic_Evaluation_Pipeline.jpg",
     "sources/Wang_2026_EPR/figures/Wang_2026_EPR_Fig2_Design_Space_AI_Cognitive_Models.jpg",
     "sources/Wang_2026_EPR/figures/Wang_2026_EPR_Fig1_Verbal_Theory_to_AI_Cognitive_Models.jpg",

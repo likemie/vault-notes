@@ -10,7 +10,7 @@ aliases:
 summary: "高等教育机构中负责开发、维护与变革教育、科研及知识交流基础设施的高学历专业雇员群体；其能力高学历化与私营履历转向、四重网络中介定位，以及通过战略管理、资源转化与合规风控影响知识生产与学术趋同的机制，是当代大学治理研究的核心议题"
 type: concept
 domain: "higher-education"
-related_count: 34
+related_count: 33
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -49,7 +49,6 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[Stefan P. L. de Jong]]"
-  - "[[Ton de Jong]]"
   - "[[Herbert A. Simon]]"
 related_facts:
   - "[[Web of Science]]"
@@ -62,7 +61,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-11-25
-updated: 2026-11-29
+updated: 2026-12-12
 ---
 
 ---
@@ -135,7 +134,7 @@ updated: 2026-11-29
 > **资源管理赋能机制** 揭示专业支持人员作为赋能型官僚在资源流转链条中的实质作用，修正行政支撑仅处于学术外围或与教学科研相互脱节的判断。
 
 > [!claim] [[Argument_DeJong_2026_SHE|de Jong (2026)]]
-> **四维资源转化介入与跨层调解** 斯特凡·[[Ton de Jong|德容]]（Stefan P. L. de Jong）将[[Cycle of Credit|信用循环]]扩展至大学组织层级与广义公共传播渠道后论证指出，专业支持人员通过四条路径深度嵌入学术[[Knowledge Production|知识生产]]：借助校企撮合、伦理审查翻译与数据隐私合规使资源转化得以发生；通过安全培训、多元化博士生源培育与办公空间选址重塑转化内容；依托历史财务测算与专利价值甄别提高单位资源的转化率；以及利用媒介网络与跨校信息加速成果传播及大型设备立项。与此同时，支持人员在个体研究者循环与大学整体循环之间承担风险缓冲与声誉保护职能，证实行政工作与学术核心活动紧密相连。[[Argument_DeJong_2026_SHE|(de Jong, 2026, pp. 1245–1250)]]
+> **四维资源转化介入与跨层调解** 斯特凡·德容（Stefan P. L. de Jong）将[[Cycle of Credit|信用循环]]扩展至大学组织层级与广义公共传播渠道后论证指出，专业支持人员通过四条路径深度嵌入学术[[Knowledge Production|知识生产]]：借助校企撮合、伦理审查翻译与数据隐私合规使资源转化得以发生；通过安全培训、多元化博士生源培育与办公空间选址重塑转化内容；依托历史财务测算与专利价值甄别提高单位资源的转化率；以及利用媒介网络与跨校信息加速成果传播及大型设备立项。与此同时，支持人员在个体研究者循环与大学整体循环之间承担风险缓冲与声誉保护职能，证实行政工作与学术核心活动紧密相连。[[Argument_DeJong_2026_SHE|(de Jong, 2026, pp. 1245–1250)]]
 
 ---
 
@@ -204,5 +203,5 @@ updated: 2026-11-29
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Ryttberg_Geschwind_2021_TEM|Ryttberg and Geschwind (2021)]] — 通过对荷兰和挪威两所大学 18 名专业支持人员的访谈，揭示支持服务的组织是在集权标准化、分权贴近学术与持续对话之间的多维平衡。
-> - [[Argument_DeJong_2024_SHE|de Jong and del Junco (2024)]] — 系统综述高校专业支持人员实证研究，梳理能力、四类关系与直接和间接影响，并结合制度理论与信用循环提出研究议程。
+> - [[Argument_DeJong_2024_SHE|de Jong & del Junco (2024)]] — 系统综述高校专业支持人员实证研究，梳理能力、四类关系与直接和间接影响，并结合制度理论与信用循环提出研究议程。
 > - [[Argument_DeJong_2026_SHE|de Jong (2026)]] — 访谈美国精英研究型大学 22 位专业支持人员，基于信用循环揭示其通过资源管理与跨层调解参与知识生产。

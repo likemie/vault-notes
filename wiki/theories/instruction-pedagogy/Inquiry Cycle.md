@@ -9,7 +9,7 @@ aliases:
 summary: "科学教育与探究式学习的阶段元理论模型，由 Margus Pedaste et al. 通过系统综述整合 32 项探究框架确立，涵盖定向、概念化、调查、结论与贯穿全程的反思讨论五大核心阶段"
 type: theory
 theory_field: "instruction-pedagogy"
-theory_related_count: 41
+theory_related_count: 40
 theory_related_level: 4
 theory_related_stars: "💎⭐"
 theory_related_color: "#fce7f3"
@@ -64,7 +64,6 @@ related_methods:
 related_instruments:
   - "[[Framework for Teaching]]"
 related_persons:
-  - "[[Ton de Jong]]"
   - "[[John Dewey]]"
   - "[[Socrates]]"
 related_facts:
@@ -76,7 +75,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-21
-updated: 2026-11-28
+updated: 2026-12-12
 ---
 
 ---
@@ -90,7 +89,7 @@ updated: 2026-11-28
 > [!claim] 核心判断
 > 课堂科学探究遵循由定向、概念化、调查、结论与贯穿全程的反思讨论五大阶段构成的结构化循环；在每个阶段节点上，核心认知活动既可由学生自主发起，也可由教师提供显性指导或支架，从而在开放探究与指导式探究之间形成连续谱，有效训练[[Higher-Order Thinking Skills|高阶思维]]与[[Problem Solving|问题解决]]能力。[[Argument_DeJong_2023_ERR|(De Jong et al., 2023, p. 3)]]
 
-> [!citation-card] [[Ton de Jong|德容]]等论探究循环的结构化属性与主导权连续谱
+> [!citation-card] 德容等论探究循环的结构化属性与主导权连续谱
 > 课堂探究教学通常遵循一个具有明确阶段划分的探究循环。在这些阶段的每一个节点上，核心认知活动既可以由教师发起，也可以由学生主动发起，从而在完全开放与高度指导之间形成连续谱。正是这种阶段性的脚手架设计，确保了探究式学习能够有效落实高阶思维训练。[[Argument_DeJong_2023_ERR|(De Jong et al., 2023, p. 3)]]
 >
 > *Inquiry learning often follows an inquiry cycle with a distinct number of phases (Pedaste et al., 2015). In each of these phases, the central activity can be initiated by the teacher or by the student, thus creating a continuum ranging from open inquiry to guided inquiry.*

@@ -204,7 +204,7 @@ updated: 2026-12-12
 > > 围绕如何基于工作记忆限制制定教学政策产生严重对立。
 > >
 > > - **[[Direct Instruction\|直接教学]]派（[[John Sweller\|约翰·斯威勒]]（John Sweller）与保罗·基什内尔（Paul Kirschner））** 主张工作记忆极其脆弱，必须通过全显性直接讲授与样例操练将外在负荷压制到最低，排除自主探究。
-> > - **协同指导探究派（汤姆·[[Ton de Jong\|德容]]（Ton de Jong）与玛西娅·林恩（[[Marcia C. Linn\|Marcia Linn]]））** 主张工作记忆需要被适度激活；只要配备[[Scaffolding\|认知支架]]与即时介入，学生有能力且必须在自主探究中加工新知以形成深层图式。[[Argument_DeJong_2023_ERR\|(De Jong et al., 2023, pp. 3–5)]]
+> > - **协同指导探究派（汤姆·德容（[[Ton de Jong]]）与玛西娅·林恩（[[Marcia C. Linn\|Marcia Linn]]））** 主张工作记忆需要被适度激活；只要配备[[Scaffolding\|认知支架]]与即时介入，学生有能力且必须在自主探究中加工新知以形成深层图式。[[Argument_DeJong_2023_ERR\|(De Jong et al., 2023, pp. 3–5)]]
 >
 > > [!warning] 适用局限
 > > 工作记忆模型主要解释有意识的逻辑推理与外显符号操作；对于通过大量内隐感知运动练习获得的非外显动作技能，工作记忆模型的预测力相对有限。此外，大脑注意力衰退有别于纯粹的认知失败，适度放空并切换至默认网络有助于跨领域灵感生成与记忆巩固。[[Argument_Fredens_2015_Paideia\|(Fredens, 2015, pp. 71–72)]]

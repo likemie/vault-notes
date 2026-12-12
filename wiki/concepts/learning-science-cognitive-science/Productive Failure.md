@@ -50,6 +50,7 @@ related_concepts:
   - "[[Dependent Variable]]"
   - "[[Control of Variables Strategy]]"
   - "[[Learner Autonomy]]"
+  - "[[Task Complexity]]"
 related_theories:
   - "[[Cognitive Load Theory]]"
 related_methods:
@@ -59,7 +60,6 @@ related_methods:
   - "[[Meta-analysis]]"
 related_instruments: []
 related_persons:
-  - "[[Ton de Jong]]"
   - "[[Marcia C. Linn]]"
   - "[[Cindy E. Hmelo-Silver]]"
 related_facts: []
@@ -70,7 +70,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-21
-updated: 2026-12-07
+updated: 2026-12-12
 ---
 
 ## 定义
@@ -85,7 +85,7 @@ updated: 2026-12-07
 > - **用途** 破解科学教育中长达数十年关于“[[Inquiry-Based Learning\|探究式学习]] vs [[Direct Instruction\|直接教学]]”的非此即彼二元对立，通过微观时序协同实现概念知识的牢固内化与远迁移。
 > - **边界** 生产性失败严格依赖探索之后的显性直接讲授；若缺乏教师的高质量解释与模型整合，试错将退化为毫无成效的挫败（Unproductive Failure）。
 
-> [!citation-card] [[Ton de Jong\|德容]]等论生产性失败对未来学习准备的诱发机制
+> [!citation-card] 德容等论生产性失败对未来学习准备的诱发机制
 > 探究性学习能够促进学生从后续的直接教学中受益的准备状态。关于生产性失败、必要难度以及未来学习准备的研究表明，面对问题展开艰难探索——哪怕探索并未成功——也能帮助学习者在随后的教学材料或直接讲授中实现更深层次的学习，因为这种经验激活了先验知识，并揭示了为何特定的学习内容是必不可少的。（[[Argument_DeJong_2023_ERR\|De Jong et al., 2023, p. 8]]）
 >
 > *Thus, inquiry learning can promote a readiness to learn from direct instruction... Research on productive failure, desirable difficulties, and preparation for future learning suggests that grappling with a problem, even unsuccessfully, can help prepare learners to learn more deeply from other instructional materials or direct instruction, because such an experience activates prior knowledge and shows why the learning content is relevant.*
@@ -301,4 +301,4 @@ updated: 2026-12-07
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_DeJong_2023_ERR\|De Jong et al. (2023)]] — 援引 Kapur（2016）、Schwartz and Bransford（1998）等研究，将生产性失败与未来学习准备视为探究与[[Direct Instruction\|直接教学]]的时序协同，并以延迟测试说明其长效优势。
 > - [[Argument_Lazonder_2016_RER\|Lazonder and Harmsen (2016)]] — 援引 Kapur and Rummel (2012) 的表现与学习不对等机制，解释高具体性探究指导仅提升任务期即时产出而在事后[[Learning Outcomes|学习成果]]上与其他指导等效的[[Meta-analysis|元分析]]结果。
-> - [[Argument_Zhang_2022_EPR|L. Zhang et al. (2022)]] — 综述 Kapur (2008, 2010) 等“先探索后直接教学”研究并引述 Loibl et al. (2017) 元分析与 Ashman et al. (2020) 任务复杂度视角，指出前置探索仅在后续直接且明确解释解决方案、且任务复杂度较低时才有效，确认显性直接教学不可或缺（p. 1167）。
+> - [[Argument_Zhang_2022_EPR|L. Zhang et al. (2022)]] — 综述 Kapur (2008, 2010) 等“先探索后直接教学”研究并引述 Loibl et al. (2017) 元分析与 Ashman et al. (2020) [[Task Complexity|任务复杂度]]视角，指出前置探索仅在后续直接且明确解释解决方案、且任务复杂度较低时才有效，确认显性直接教学不可或缺（p. 1167）。

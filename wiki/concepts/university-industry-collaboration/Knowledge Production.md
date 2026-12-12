@@ -7,7 +7,7 @@ aliases:
 summary: "知识的创造、建构与合法化过程。在宏观治理与地缘场域揭示资本偏向、跨国指标自指性、国家教育督导对单一范式知识的行政建构与清洗，以及大国脱钩对知识策源地地位的冲击；在微观教学场域指向学习者在协商共同体中依托证据协调自主生成新知并内化审议价值。"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 181
+related_count: 180
 related_level: 18
 related_stars: "💎💎💎💎💎💎"
 related_color: "#ddd6fe"
@@ -145,7 +145,6 @@ related_persons:
   - "[[Dashun Wang]]"
   - "[[Albert-László Barabási]]"
   - "[[Edmund Burke]]"
-  - "[[Ton de Jong]]"
   - "[[Jianwei Zhang]]"
   - "[[Frantz Fanon]]"
   - "[[Wolfgang Mitter]]"
@@ -376,7 +375,7 @@ updated: 2026-12-12
 > **认知建构与自主生成** 探讨学生直接被动接收结论与亲身参与证据协商在促发概念深层重构上的机制差异。
 
 > [!claim] [[Argument_DeJong_2023_ERR|De Jong et al. (2023)]]; [[Argument_Kelly_Licona_2018_EpistemicPractices|Kelly and Licona (2018)]]
-> **自主生成与[[Epistemic Agency|认识能动性]]确立假说** [[Ton de Jong|德容]]等学者指出，将现成科学定律直接灌输给学生只能产生浅层记忆复述；唯有当学生作为探究主体，亲历反常现象并自主协调证据、生成解释时，才能冲破已有直觉前概念的束缚，实现深层概念模型的重塑。更重要的是，在共同体中经历论辩磨砺，使学生内化了理性说服、批判存疑与向他人证据开放的科学精神，确立起面向复杂现实的[[Epistemic Agency|认识能动性]]。[[Argument_DeJong_2023_ERR|(De Jong et al., 2023, p. 2)]]; [[Argument_Kelly_Licona_2018_EpistemicPractices|(Kelly & Licona, 2018, pp. 140, 161)]]
+> **自主生成与[[Epistemic Agency|认识能动性]]确立假说** 德容等学者指出，将现成科学定律直接灌输给学生只能产生浅层记忆复述；唯有当学生作为探究主体，亲历反常现象并自主协调证据、生成解释时，才能冲破已有直觉前概念的束缚，实现深层概念模型的重塑。更重要的是，在共同体中经历论辩磨砺，使学生内化了理性说服、批判存疑与向他人证据开放的科学精神，确立起面向复杂现实的[[Epistemic Agency|认识能动性]]。[[Argument_DeJong_2023_ERR|(De Jong et al., 2023, p. 2)]]; [[Argument_Kelly_Licona_2018_EpistemicPractices|(Kelly & Licona, 2018, pp. 140, 161)]]
 
 ---
 

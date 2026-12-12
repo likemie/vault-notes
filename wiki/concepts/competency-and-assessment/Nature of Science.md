@@ -8,7 +8,7 @@ aliases:
 summary: "对科学作为独特知识生产体系的认识论属性、社会文化嵌入性及其生成机理的元认知理解，区别于陈述性事实记忆与孤立操作技能，构成公民科学素养的重要基石。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 46
+related_count: 47
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -42,6 +42,7 @@ related_concepts:
   - "[[Scientific Attitude]]"
   - "[[Inquiry-Based Learning]]"
   - "[[Direct Instruction]]"
+  - "[[Scientific Reasoning]]"
   - "[[Scientism]]"
   - "[[Scaffolding]]"
   - "[[Positivism]]"
@@ -74,7 +75,7 @@ related_facts:
 confidence: high
 status: active
 created: 2026-09-21
-updated: 2026-11-28
+updated: 2026-12-12
 ---
 
 ---
@@ -151,7 +152,7 @@ updated: 2026-11-28
 > **探究实践与[[Epistemology\|认识论]]素养培育机制** 探讨[[Direct Instruction\|直接讲授]]与探究教学在高级认识论素养培育上的成效分化，关注学习者如何在探究实践中内化科学本质。
 
 > [!claim] [[Ton de Jong\|De Jong, T.]]
-> **[[Epistemic Practices\|认识论实践]]的具身卷入** 汤姆·德容（Ton de Jong）等学者指出，科学教育的目标不仅是记忆静态的学科知识点，更在于掌握科学思维方式与认识论素养。单纯依赖直接讲授将科学知识呈现为现成无争议的定论，极易导致学习者产生盲从权威的[[Scientism\|科学主义]]迷思；唯有在真实的[[Inquiry Cycle\|探究循环]]中直面反常数据、权衡矛盾证据并经历解释模型的构建与同行辩护，学生才能真切内化科学知识的实证性、推论性与暂时性特征。[[Argument_DeJong_2023_ERR\|(De Jong et al., 2023, p. 10)]]
+> **[[Epistemic Practices\|认识论实践]]的具身卷入** 汤姆·德容（Ton de Jong）等学者指出，科学教育的目标不仅是记忆静态的学科知识点，更在于掌握[[Scientific Reasoning|科学思维]]方式与认识论素养。单纯依赖直接讲授将科学知识呈现为现成无争议的定论，极易导致学习者产生盲从权威的[[Scientism\|科学主义]]迷思；唯有在真实的[[Inquiry Cycle\|探究循环]]中直面反常数据、权衡矛盾证据并经历解释模型的构建与同行辩护，学生才能真切内化科学知识的实证性、推论性与暂时性特征。[[Argument_DeJong_2023_ERR\|(De Jong et al., 2023, p. 10)]]
 
 ---
 
