@@ -12,9 +12,9 @@ subtype: program
 region: global
 fact_region: "global"
 fact_kind: "program"
-fact_related_count: 36
-fact_related_level: 3
-fact_related_stars: "💎"
+fact_related_count: 40
+fact_related_level: 4
+fact_related_stars: "💎⭐"
 fact_related_color: "#ede9fe"
 initiator_organization: "[[OECD]]"
 tags:
@@ -39,9 +39,11 @@ related_concepts:
   - "[[Reliability]]"
   - "[[Transnational Education]]"
   - "[[Teacher Support for Students]]"
+  - "[[Ontology]]"
   - "[[Positional Good]]"
   - "[[Epistemic Governance]]"
   - "[[Cognitive Authority]]"
+  - "[[Verschulung]]"
   - "[[Topological Spatialisation]]"
   - "[[Exogenous Privatisation]]"
   - "[[School Autonomy]]"
@@ -57,6 +59,7 @@ related_facts:
   - "[[OECD]]"
   - "[[Baby PISA]]"
   - "[[Programme for the International Assessment of Adult Competencies]]"
+  - "[[Pearson Inc]]"
   - "[[Educational Testing Service]]"
   - "[[Australian Council for Educational Research]]"
 related_persons:
@@ -65,11 +68,12 @@ related_arguments:
   - "[[Argument_Huang_2020_APJE]]"
   - "[[Argument_Grey_2018_CE]]"
   - "[[Argument_Niemann_Martens_2018_GSP]]"
+  - "[[Argument_Hardy_2023_CE]]"
   - "[[Argument_Zhao_2020_JEC]]"
 confidence: high
 status: draft
 created: 2026-10-21
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 ---
@@ -107,7 +111,7 @@ updated: 2026-11-11
 >   - 在美国 100 多所学区试点学校、英国与西班牙部分自主公立学校开展试测，验证跨卷本参数与校级抽样[[Reliability|信度]]。[[Argument_Huang_2020_APJE|(Huang & Kan, 2020, p. 423)]]
 > - **2014–2019 — 商业化运作与跨国产品线成型**
 >   - 经合组织正式将项目确定为可购买的衍生测试服务，与[[Baby PISA]]、[[Programme for the International Assessment of Adult Competencies|PIAAC]] 等共同构成全生命周期测量矩阵。[[Argument_Grey_2018_CE|(Grey & Morris, 2018, p. 126)]]
->   - 引入[[Transnational Education|跨国教育]]巨头（如培生集团、[[Educational Testing Service|ETS]]、澳大利亚 [[Australian Council for Educational Research|ACER]]）分别承担不同国家和语种的施测交付与平台运营。
+>   - 引入[[Transnational Education|跨国教育]]巨头（如[[Pearson Inc|培生集团]]、[[Educational Testing Service|ETS]]、澳大利亚 [[Australian Council for Educational Research|ACER]]）分别承担不同国家和语种的施测交付与平台运营。
 > - **2019–至今 — 数字化平台化扩张与网络拓扑重构**
 >   - 全面推行数字化在线测试与自适应评估，构建全球参测学校网络与校长研讨沙龙。
 >   - 积极向拉美、亚太及中东地区的新兴私立教育集团与[[International Schools|国际学校]]系统渗透，形成脱离主权行政边界的全球新型教育治理网络。[[Argument_Huang_2020_APJE|(Huang & Kan, 2020, p. 424)]]
@@ -133,7 +137,7 @@ updated: 2026-11-11
 > - **学校学习环境指数** 纪律氛围指数、[[Teacher Support for Students|教师支持]]指数、学生学业归属感与社会情绪福祉指标。
 
 > [!finding-cards] 学界实证批评与治理审视
-> - **去脉络化与[[Epistemology|认识论]]规训** 实证表明，学校版 [[PISA]] 将生动的育人空间抽空为冰冷的数据孤岛；量化报告看似客观科学，实则掩盖了学校深处的社区阶级矛盾与文化特异性，对微观实践构成了深度认识论规训。[[Argument_Huang_2020_APJE|(Huang & Kan, 2020, p. 423)]]
+> - **去脉络化与[[Epistemology|认识论]]规训** 实证表明，学校版 [[PISA]] 将生动的育人空间抽空为冰冷的数据孤岛；量化报告看似客观科学，实则掩盖了学校深处的社区阶级矛盾与文化特异性，对微观实践构成了深度认识论规训。[[Argument_Huang_2020_APJE|(Huang & Kan, 2020, p. 423)]]此外，刘易斯与林加德（Lewis & Lingard, 2022）进一步指出，学校版 PISA 依托扁平[[Ontology|本体论]]（flat ontology）直接绕开学校嵌入的特定地方脉络，并将其从国家及次国家行政语境中剥离出来，转而凸显跨国学校绩效的横向比拼。[[Argument_Hardy_2023_CE|(转引自 Hardy et al., 2023, p. 3)]]
 > - **公共职能外包与商业利润驱动** 批评者指出，经合组织放任甚至鼓励学校版 PISA 的市场化扩张，展现出国际组织将教育治理转化为商业创收产品的逻辑；教育公共利益被跨国商业服务机构的营利动机所侵蚀。[[Argument_Grey_2018_CE|(Grey & Morris, 2018, pp. 125–126)]]
 > - **强化微观竞争焦虑** 将全球排名战火引向单个学校，加剧了校际之间争夺优质生源的[[Positional Good|位置性商品]]竞争，迫使校长过度关注短期可测量的数理指标，边缘化了非测验学科的综合育人价值。[[Argument_Zhao_2020_JEC|(Zhao, 2020)]]
 
@@ -148,7 +152,7 @@ updated: 2026-11-11
 > | [[Baby PISA]] | 事实 | 与学校版 PISA 同属经合组织全景产品线扩张的幼儿阶段测评项目。 |
 > | [[Programme for the International Assessment of Adult Competencies]] | 事实 | 经合组织针对成人群体的衍生能力评估项目。 |
 > | [[Epistemic Governance]] | 概念 | 揭示学校版 PISA 绕过国家行政、以度量标准重构基层[[Cognitive Authority\|认知权威]]的理论透镜。 |
-> | [[Commensuration]] | 概念 | 将微观异质学校化约为全球同一量表排位的通约技术本质。 |
+> | [[Commensuration]] | 概念 | 将微观异质[[Verschulung\|学校化]]约为全球同一量表排位的通约技术本质。 |
 > | [[Topological Spatialisation]] | 概念 | 刻画学校版 PISA 打破领土边界、在微观学校与全球组织间建立拓扑连通性的空间化理论。 |
 > | [[School Leadership]] | 概念 | 学校版 PISA 重点渗透、动员并实施自我规训的关键微观行动群体。 |
 > | [[Exogenous Privatisation]] | 概念 | 批判学校版 PISA 依托特许经营将跨国评估服务外包给营利性机构的外生私有化概念工具。 |
@@ -159,3 +163,4 @@ updated: 2026-11-11
 > - [[Argument_Huang_2020_APJE|Huang and Kan (2020)]] — 深度解构[[OECD|经合组织]]如何通过学校版 [[PISA]] 穿透主权国家层级，将微观学校纳入去情境化的全球[[Commensuration|通约]][[Champ|场域]]，对基层管理与课程实施造成[[Epistemology|认识论]]规训。
 > - [[Argument_Grey_2018_CE|Grey and Morris (2018)]] — 揭示经合组织如何借助 PISA 品牌威权拓展包括学校版 PISA 在内的衍生测评产品，实现跨国教育治理的商品化扩张。
 > - [[Argument_Niemann_Martens_2018_GSP|Niemann and Martens (2018)]] — 剖析[[School Autonomy|学校自主]]直连国际数据库、推动微观基层自主对标的[[Document|文献]]。
+> - [[Argument_Hardy_2023_CE|Hardy et al. (2023)]] — 援引 Lewis and Lingard（2022）批评学校版 PISA 以扁平本体论绕开学校本土脉络、使其与国家及次国家语境脱钩并服从跨国绩效比拼（p. 3）。

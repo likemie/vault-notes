@@ -10,10 +10,10 @@ aliases:
 summary: "算法系统基于历史数据进行训练与参数拟合时，系统性学习、放大并在制度层面固化人类社会既有偏倚、歧视与结构不平等的现象；在人员招聘、司法量刑、信贷审批及同行评审与科研资助分配中展现出显著的放大效应与黑箱治理风险。"
 type: concept
 domain: "ethics-of-technology"
-related_count: 8
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 10
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - concept/ethics-of-technology
   - theme/artificial-intelligence
@@ -25,6 +25,7 @@ related_concepts:
   - "[[Automation Bias]]"
   - "[[Status Bias in Peer Review]]"
   - "[[Epistemic Friction]]"
+  - "[[Class Size]]"
 related_theories: []
 related_methods:
   - "[[Supervised Learning]]"
@@ -35,10 +36,11 @@ related_persons:
 related_facts: []
 related_arguments:
   - "[[Argument_Wang_Barabasi_2021_Cambridge_Unit10]]"
+  - "[[Argument_Hardy_2023_CE]]"
 confidence: high
 status: draft
 created: 2026-11-02
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 ---
@@ -75,7 +77,7 @@ updated: 2026-11-11
 
 > [!feature] 核心要素
 > - **历史数据内嵌性** 训练数据忠实反映既有社会格局，过往的歧视模式与资源垄断通过标签分布注入模型底层。[[Argument_Wang_Barabasi_2021_Cambridge_Unit10|(Wang & Barabási, 2021, pp. 239–240)]]
-> - **统计放大效应** [[Supervised Learning|监督学习]]以最小化总体经验损失为导向，促使算法强化主导类别的特征权重并压低非主流群体特征得分。[[Argument_Wang_Barabasi_2021_Cambridge_Unit10|(Wang & Barabási, 2021, p. 240)]]
+> - **统计放大效应** [[Supervised Learning|监督学习]]以最小化总体经验损失为导向，促使算法强化主导类别的特征权重并压低非主流群体特征得分。
 > - **黑箱隐蔽性** 深层非线性表征切断了特征输入与决策输出之间的可解释因果关联，使得系统性歧视隐藏于高维参数权重之中。[[Argument_Wang_Barabasi_2021_Cambridge_Unit10|(Wang & Barabási, 2021, p. 239)]]
 > - **制度反馈循环** 算法决策反向塑造现实资源分配，受到算法排斥群体的现实境遇进一步受限并持续污染未来的训练样本。[[Argument_Wang_Barabasi_2021_Cambridge_Unit10|(Wang & Barabási, 2021, p. 240)]]
 
@@ -95,6 +97,9 @@ updated: 2026-11-11
 
 > [!claim] [[Dashun Wang|Wang, D.]] & [[Albert-László Barabási|Barabási, A.-L.]]
 > **历史数据拟合诱发系统性歧视放大** 汪大胜（Dashun Wang）与阿尔伯特-拉斯洛·巴拉巴西（Albert-László Barabási）通过剖析亚马逊实验性人工智能招聘系统指出，算法工具的精密度提升并未消除偏见，反而成为放大既有社会不平等的加速器。该系统以科技行业过去十年间男性占据压倒性多数的履历库为训练源，系统自主提炼出了男性候选人更符合技术岗位的隐性规律，导致模型自动惩罚包含特定女性词汇的简历并降级女子学院毕业生。算法完全忠实地执行了人类历史数据暗含的优化目标，将统计关联误用为甄选规则，证明了缺乏因果约束的数据驱动模型必然在制度层面复制并固化历史偏见。[[Argument_Wang_Barabasi_2021_Cambridge_Unit10|(Wang & Barabási, 2021, pp. 239–240)]]
+
+> [!claim] Hardy, I., Phillips, L., Reyes, V., & Hamid, M. O.
+> **教育统考预测算法将学校历史特权延续至未来** 在教育治理领域，哈迪等学者结合2020 年英国资格监管办公室评分算法争议（Wakefield, 2020）指出，该应急模型以学校历史考绩与[[Class Size|班级规模]]而非学生个体实际表现为依据，系统性偏袒小班教学且过往分数突出的选拔性私立学校，导致公立学校考生受损并激起强烈抗议。借助信息中心技术操纵（Sellar & Gulson, 2019），算法在学校过往成绩与未来成绩之间建立拓扑连续性，使结构性教育不平等在表面客观的计算中得以延续。[[Argument_Hardy_2023_CE|(Hardy et al., 2023, pp. 7, 13)]]
 
 ---
 
@@ -117,6 +122,7 @@ updated: 2026-11-11
 > [!dev-timeline] 概念演变
 > - **2016 — 算法正义问题凸显** 调查报告揭露司法风险评估算法对特定族裔被告的系统性偏见，引发全社会对算法公平性的广泛关注。
 > - **2018 — 工业界黑箱招聘折戟** 亚马逊废止基于十年历史数据训练的人工智能招聘系统，确证深度学习算法自动惩罚女性履历，使算法偏倚成为人工智能伦理审查的核心议题。[[Argument_Wang_Barabasi_2021_Cambridge_Unit10|(Wang & Barabási, 2021, pp. 239–240)]]
+> - **2020 — 英国全国统考应急评分算法争议** 新冠疫情取消英格兰普通教育高级程度证书统考后，英国资格监管办公室采用的预测算法因纳入学校历史成绩与班级规模参数而偏袒选拔性私立学校（Wakefield, 2020），将既有社会特权延续至未来成绩并迫使政府公开撤回原案。[[Argument_Hardy_2023_CE|(Hardy et al., 2023, pp. 7, 13)]]
 > - **2021 — 科学学评价因果转向** 汪大胜与巴拉巴西在科学学体系中系统阐明算法偏倚机制，警告同行评审与科研资助自动化必须警惕指标黑箱化，确立了科学治理工具因果检验与伦理校准的研究方向。[[Argument_Wang_Barabasi_2021_Cambridge_Unit10|(Wang & Barabási, 2021, p. 240)]]
 
 ---
@@ -133,3 +139,4 @@ updated: 2026-11-11
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Wang_Barabasi_2021_Cambridge_Unit10|Wang & Barabási (2021)]] — 结合亚马逊人工智能招聘案例，阐明算法对人类历史偏见的级联放大机制，并系统论述科学学评价工具必须坚持因果分析与伦理校准。
+> - [[Argument_Hardy_2023_CE|Hardy et al. (2023)]] — 以 2020 年英格兰疫情统考评分算法争议为例，剖析以学校历史成绩和小班规模为参数的应急模型如何偏袒私立学校并延续既有教育不平等（pp. 7, 13）。

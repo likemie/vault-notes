@@ -12,7 +12,7 @@ aliases:
 summary: "公共部门（政府机构）与私营部门（营利性企业、非营利组织或高校）之间建立的长期、制度化协作与契约化治理机制。在公共教育治理中，表现为政府将校舍基建（PFI）、地方教育局运营、学校督导、师资培训与教学服务向私营部门与跨国教育集团外包，引发教育外生私有化与商业顾问对公共政策主权的渗透；在战略科技创新中，表现为政府、产业界与研究型大学联合资助前竞争共性技术与战略攻关的多边研发联合体。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 55
+related_count: 57
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -46,6 +46,7 @@ related_concepts:
   - "[[Document]]"
   - "[[New Public Management]]"
   - "[[Charter Schools]]"
+  - "[[Data Infrastructure]]"
   - "[[Quasi-market]]"
   - "[[Education Export]]"
   - "[[Market Failure]]"
@@ -85,12 +86,13 @@ related_arguments:
   - "[[Argument_NIST_2023_NSTC]]"
   - "[[Argument_ONeill_2016_Report]]"
   - "[[Argument_Grindley_1994_JPAM]]"
+  - "[[Argument_Hardy_2023_CE]]"
   - "[[Argument_Kuortti_2025_JEdPolicy]]"
   - "[[Argument_Logar_2014_Minerva]]"
 confidence: high
 status: active
 created: 2026-06-04
-updated: 2026-11-15
+updated: 2026-12-12
 ---
 
 ---
@@ -187,6 +189,7 @@ updated: 2026-11-15
 > - **2000s — 公立教育核心业务外包与跨国集团扩张** 英国及多国将学区管理、督导与教师进修全面向私营公司开放；[[Nord Anglia Education|诺德安达]]与 [[GEMS Education|GEMS]] 等集团依托 PPP 崛起并在海外拓展，比奇（[[Argument_Beech_2009_GlobalGarden|Beech, 2009b]]）批判其作为新型行动者深刻改写了全球教育转移生态。
 > - **2010s — 新西兰公立校舍长周期 PFI 与[[Charter Schools|特许学校]] PPP 落地** 新西兰教育部与商业财团签订长达 25 年的校舍设计-建造-融资-运维合同（LIP 财团与 Hobsonville Point 学校），并通过《2013年教育修正法案》设立特许学校（[[Partnership Schools Kura Hourua|PSKH]]），将公立办学权向商业公司与慈善信托全面转包（[[Argument_ONeill_2016_Report|O'Neill et al., 2016]]）。
 > - **2020s — 国家法定[[Innovation Hub|创新中心]]与战略供应链重构** 美国颁布《[[CHIPS and Science Act|芯片与科学法案]]》，设立[[National Semiconductor Technology Center|国家半导体技术中心]]（[[National Science and Technology Council|NSTC]]），确立第三代法定 PPP 模式。
+> - **2023 — [[Data Infrastructure|教育数据基础设施]]与跨国考评商业网络** [[Argument_Hardy_2023_CE|Hardy et al. (2023)]] 结合霍根与汤普森（Hogan & Thompson, 2021）及塞勒（Sellar, 2019）的分析指出，英、孟、澳、新等地的跨国大学招生中介、大学排名数据分析商、商场补习产业链与零售教辅市场已依托[[Data Infrastructure|数据基础设施]]嵌入公立学校与家庭日常，形成将考试分数与评价指标直接变现的公私合作网络（pp. 2, 6, 12）。
 > - **2025 — 公私混合法人与国内[[Quasi-market|准市场]]培育** [[Argument_Kuortti_2025_JEdPolicy|Kuortti (2025)]] 揭示北欧福利国家以[[Education Export|教育出口]]为名推行 PPP 生态，通过设立公私合营混合法人绕过公立法制监管，依托公立经费为私营教育科技培育测试温床。[[Argument_Kuortti_2025_JEdPolicy|(Kuortti, 2025, p. 8)]]
 
 ---
@@ -227,12 +230,13 @@ updated: 2026-11-15
 > |:---|:---|:---|
 > | [[Exogenous Privatisation]] | 概念 | PPP 是推动公立教育系统实施外生私有化（服务购买与职能转包）的最主要制度载体。 |
 > | [[Policy Network]] | 概念 | PPP 打破传统自上而下的官僚层级，构建起连接政府、跨国公司与智库的多中心政策网络。 |
+> | [[Precompetitive Research]] | 概念 | 研发型 PPP 为避免同业竞争者商业泄密与垄断合规风险而严格遵循的研发边界。 |
+> | [[Data Infrastructure\|数据基础设施]] | 概念 | 当代教育商业网络与公私合作关系渗透进日常学校治理的技术接口与平台基底。 |
+> | [[Triple Helix]] | 理论 | 阐释政府、产业界与大学三方在研发型 PPP 机制中相互赋能与协同演化的理论基础。 |
 > | [[Stephen Ball]] | 人物 | 批判政策社会学家，系统剖析[[Educational Privatisation\|教育私有化]]、政策网络与公私伙伴关系背后的阶级策略与商业利益。 |
 > | [[Jason Beech]] | 人物 | 揭示[[Nord Anglia Education\|诺德安达]]与 [[GEMS Education\|GEMS]] 等跨国教育集团如何借助 PPP 演变为全球教育花园漫步者与政策顾问。 |
 > | [[Partnership Schools Kura Hourua]] | 事实 | 新西兰依据商业合同由营利与非营利机构运营公费私立学校的 PPP 制度实践。 |
 > | [[Teach First New Zealand]] | 事实 | 教育部、奥克兰大学与跨国慈善基金会联合运营的就业嵌入型初级师训 PPP 项目。 |
-> | [[Precompetitive Research]] | 概念 | 研发型 PPP 为避免同业竞争者商业泄密与垄断合规风险而严格遵循的研发边界。 |
-> | [[Triple Helix]] | 理论 | 阐释政府、产业界与大学三方在研发型 PPP 机制中相互赋能与协同演化的理论基础。 |
 > | [[National Semiconductor Technology Center]] | 事实 | 《[[CHIPS and Science Act\|芯片法案]]》授权设立的第三代法定国家级半导体研究公私合作伙伴关系核心载体。 |
 
 ---
@@ -245,6 +249,7 @@ updated: 2026-11-15
 > - [[Argument_Grindley_1994_JPAM|Grindley et al., 1994]] — 结合 [[Sematech]] 与 [[DARPA]] 对等注资案例，阐述研发型公私合作如何通过纵向用户—供应商协同克服企业利益冲突。
 > - [[Argument_ONeill_2016_Report|O'Neill et al., 2016]] — 实证分析新西兰公立教育如何通过[[Policy Network|政策网络]]与公私合作伙伴关系引入外部私营资本，重塑学校治理生态。
 > - [[Argument_Kuortti_2025_JEdPolicy|Kuortti, 2025]] — 结合芬兰教育出口政策剖析公私伙伴关系话语，揭示政策如何将公立生态表征为封闭垄断，借助公私混合法人构建国内准市场并侵蚀公立教育根基。
+> - [[Argument_Hardy_2023_CE|Hardy et al., 2023]] — 援引 Hogan and Thompson（2021）与 Sellar（2019），剖析大学国际招生代理、商业排名分析机构、校外补习业与零售教辅体系如何在公立教育日常中结成公私合作问责网络（pp. 2, 6, 12）。
 
 ---
 

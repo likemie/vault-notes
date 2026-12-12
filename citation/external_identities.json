@@ -2937,7 +2937,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md"
       ],
-      "title": ""
+      "title": "A consensus on the brain training industry from the scientific community"
     },
     "Allan Best & Bob J. Holmes, 2010": {
       "doi": "",
@@ -10060,6 +10060,14 @@
         "wiki/concepts/learning-science-cognitive-science/Self-control.md"
       ],
       "title": ""
+    },
+    "Baumeister, 2014": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md"
+      ],
+      "title": "Self-regulation, ego depletion, and inhibition"
     },
     "Baumer, 2005": {
       "datasets": [
@@ -17612,6 +17620,14 @@
       ],
       "title": ""
     },
+    "Bruer, 1997": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md"
+      ],
+      "title": "Education and the brain: A bridge too far"
+    },
     "Bruer, 2000": {
       "doi": "",
       "isbn": "",
@@ -18939,6 +18955,14 @@
         "wiki/concepts/instruction-pedagogy/Synectics.md"
       ],
       "title": ""
+    },
+    "Busso & Pollack, 2015": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md"
+      ],
+      "title": "No brain left behind: Consequences of neuroscience discourse for education"
     },
     "Butcher, 1981": {
       "datasets": [
@@ -27537,7 +27561,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Hardy_2023_CE.md",
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md",
+        "wiki/persons/uk/Robert Cowen.md"
       ],
       "title": "Joseph Lauwerys (1902–1981) British Scholars of Comparative Education"
     },
@@ -30853,6 +30878,14 @@
       "seen_in": [],
       "title": "The effect of a music program on phonological awareness in preschoolers"
     },
+    "Dehaene, 2023": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md"
+      ],
+      "title": "精准学习"
+    },
     "Dehn, 1997": {
       "datasets": [
         "eef:reading-comprehension-strategies"
@@ -33320,6 +33353,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "The effects of the all-day everyday kindergarten program versus the halfday everyday kindergarten on student developmental gains in language, auditory, and visual skills"
+    },
+    "Donoghue, 2020": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md"
+      ],
+      "title": "Translating neuroscience and psychology into education: Towards a conceptual model for the science of learning"
     },
     "Donovan & Radosevich, 1998": {
       "datasets": [
@@ -39840,6 +39881,14 @@
       "seen_in": [],
       "title": "The effects of full-day everyday kindergarten on academic achievement and self-esteem."
     },
+    "Fields, 2005": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md"
+      ],
+      "title": "Myelination: an overlooked mechanism of synaptic plasticity?"
+    },
     "Fien et al., 2021": {
       "doi": "",
       "isbn": "",
@@ -40944,6 +40993,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "Instructing struggling older readers: a selective meta-analysis of intervention research."
+    },
+    "Flynn, 2009": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md"
+      ],
+      "title": "Beyond the flynn effect"
     },
     "Flyvbjerg, 2001": {
       "doi": "",
@@ -46776,6 +46833,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "Effectiveness of interventions adopting a whole school approach to enhancing social and emotional development: A meta-analysis."
+    },
+    "Goldberg, 2018": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md"
+      ],
+      "title": "Creativity: The human brain in the age of innovation"
     },
     "Golden, 1990": {
       "datasets": [
@@ -53190,6 +53255,14 @@
       "seen_in": [],
       "title": "Reading performance and self-assessment: What is the relationship?"
     },
+    "Hattie & Nugent, 2020": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md"
+      ],
+      "title": "Prologue: The Science of Learning: birth or renaissance"
+    },
     "Hattie & Peddie, 2003": {
       "doi": "",
       "isbn": "",
@@ -53517,6 +53590,14 @@
       ],
       "title": ""
     },
+    "Hattie, 2018": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md"
+      ],
+      "title": "可见的学习与学习科学"
+    },
     "Hattie, 2020": {
       "doi": "",
       "isbn": "",
@@ -53531,10 +53612,11 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md",
         "wiki/concepts/educational-technology/Study Abroad.md",
         "wiki/persons/new-zealand/John Hattie.md"
       ],
-      "title": ""
+      "title": "Visible learning: The sequel: A synthesis of over 2,100 meta-analyses relating to achievement"
     },
     "Hattie’s, 2009": {
       "doi": "",
@@ -55928,6 +56010,14 @@
       "seen_in": [],
       "title": "Preschool predictors of later reading comprehension ability: a systematic review."
     },
+    "Hmelo-Silver et al., 2006": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md"
+      ],
+      "title": "Analyzing collaborative learning: Multiple approaches to understanding processes and outcomes"
+    },
     "Hmelo-Silver et al., 2007": {
       "doi": "10.1080/00461520701263368",
       "isbn": "",
@@ -56008,9 +56098,10 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md"
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md",
+        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md"
       ],
-      "title": ""
+      "title": "A short history of the learning sciences"
     },
     "Hobbs, 2012": {
       "datasets": [
@@ -56387,6 +56478,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Hardy_2023_CE.md",
+        "wiki/concepts/educational-policy-reform/Educational Privatisation.md",
+        "wiki/concepts/educational-policy-reform/Public-Private Partnership.md",
         "wiki/concepts/sociology-of-education/Data Infrastructure.md"
       ],
       "title": "Conclusion - Beyond Publicness"
@@ -58546,6 +58639,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "Reviewing Integrated Science and Mathematics: The Search for Evidence and Definitions from New Perspectives"
+    },
+    "Hurley, 2012": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md"
+      ],
+      "title": "A New Kind of Tutoring Aims to Make Students Smarter"
     },
     "Hurn, 1978": {
       "doi": "",
@@ -63971,6 +64072,14 @@
         "wiki/arguments/journal-articles/Frontiers in Psychology/Argument_Song_Choi_2026_FPSYG.md"
       ],
       "title": ""
+    },
+    "Kang et al., 2017": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md"
+      ],
+      "title": "From the laboratory to the classroom: Translating science of learning for teachers"
     },
     "Kang et al., 2021": {
       "datasets": [
@@ -72958,7 +73067,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Hardy_2023_CE.md",
-        "wiki/concepts/comparative-education/Time-Space Compression.md"
+        "wiki/concepts/comparative-education/Time-Space Compression.md",
+        "wiki/theories/comparative-education/Spatial-Temporalities.md"
       ],
       "title": "The Social Construction of Time in Contemporary Education: Implications for Technology, Equality and Bernstein's 'Conditions for Democracy'"
     },
@@ -73450,6 +73560,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "Supporting language in schools  Evaluating an intervention for children with delayed language in the early school years"
+    },
+    "Lee, 2017": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md"
+      ],
+      "title": "A short history of the learning sciences"
     },
     "Lee, 2018": {
       "datasets": [
@@ -74462,7 +74580,8 @@
       "doi": "https://doi.org/10.1080/03050068.2022.2145006",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Hardy_2023_CE.md"
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Hardy_2023_CE.md",
+        "wiki/facts/global/PISA for Schools.md"
       ],
       "title": "Platforms, Profits and PISA for Schools: New Actors, by-Passes and Topological Spaces in Global Educational Governance"
     },
@@ -75155,6 +75274,14 @@
       ],
       "title": ""
     },
+    "Lieberman, 2013": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md"
+      ],
+      "title": "Social: Why our brains are wired to connect"
+    },
     "Lieblich et al., 1998": {
       "doi": "",
       "isbn": "",
@@ -75758,7 +75885,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Hardy_2023_CE.md",
-        "wiki/persons/australia/Bob Lingard.md"
+        "wiki/persons/australia/Bob Lingard.md",
+        "wiki/theories/comparative-education/Spatial-Temporalities.md"
       ],
       "title": "Multiple Temporalities in Critical Policy Sociology in Education"
     },
@@ -77965,7 +78093,8 @@
         "wiki/arguments/journal-articles/Comparative Education/Argument_Hardy_2023_CE.md",
         "wiki/concepts/comparative-education/Topological Spatialisation.md",
         "wiki/persons/uk/Celia Lury.md",
-        "wiki/theories/comparative-education/Social Topology.md"
+        "wiki/theories/comparative-education/Social Topology.md",
+        "wiki/theories/comparative-education/Spatial-Temporalities.md"
       ],
       "title": "Introduction: The Becoming Topological of Culture"
     },
@@ -78756,7 +78885,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md"
       ],
-      "title": ""
+      "title": "Partnering to learn: A collaborative approach to research translation for educators and researchers"
     },
     "MacRae, 1990": {
       "datasets": [
@@ -82373,6 +82502,14 @@
       "seen_in": [],
       "title": "Enhanced academic performance using a novel classroom physical activity intervention to increase awareness, attention and self-control  Putting embodied cognition into practice"
     },
+    "McClure et al., 2004": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md"
+      ],
+      "title": "Separate neural systems value immediate and delayed monetary rewards"
+    },
     "McComas, 1998": {
       "doi": "",
       "isbn": "",
@@ -83793,6 +83930,14 @@
         "wiki/theories/educational-philosophy/Critical Theory.md"
       ],
       "title": "Got a philosophical match? Does it matter?"
+    },
+    "Meltzoff et al., 2009": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md"
+      ],
+      "title": "Foundations for a new science of learning"
     },
     "Menashy, 2018": {
       "doi": "",
@@ -90327,6 +90472,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Hardy_2023_CE.md",
+        "wiki/concepts/sociology-of-education/Educational Meritocracy.md",
         "wiki/concepts/sociology-of-education/Kiasuism.md",
         "wiki/facts/singapore/Primary School Leaving Examination.md"
       ],
@@ -92407,6 +92553,7 @@
         "wiki/arguments/journal-articles/Australian Educational Researcher/Argument_Skourdoumbis_2024_AER.md",
         "wiki/arguments/journal-articles/Global Social Policy/Argument_Niemann_Martens_2018_GSP.md",
         "wiki/arguments/journal-articles/Teachers College Record/Argument_Munch_2014_TCR.md",
+        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md",
         "wiki/concepts/educational-policy-reform/Educational Brokerage Agency.md",
         "wiki/concepts/educational-policy-reform/Research-Practice Partnership.md",
         "wiki/concepts/learning-science-cognitive-science/Educational Neuroscience.md"
@@ -107705,6 +107852,14 @@
       ],
       "title": "Like Father, like Son? Parental Input, Access to Higher Education, and Social Mobility in China"
     },
+    "Sah et al., 2016": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md"
+      ],
+      "title": "Integrating neuroscience and learning: now’s the time"
+    },
     "Saha et al., 2023": {
       "doi": "",
       "isbn": "",
@@ -109116,6 +109271,14 @@
       "seen_in": [],
       "title": "Fighting Against Learning Crisis in Developing Countries  A Randomized Experiment of Self-Learning at the Right Level"
     },
+    "Sawyer, 2006": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md"
+      ],
+      "title": "The new science of learning"
+    },
     "Sawyer, 2007": {
       "doi": "",
       "isbn": "",
@@ -109302,6 +109465,14 @@
         "wiki/concepts/science-policy/Eroom's Law.md"
       ],
       "title": ""
+    },
+    "Scardamalia & Bereiter, 1994": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md"
+      ],
+      "title": "Computer support for knowledge-building communities"
     },
     "Scardamalia & Bereiter, 2014": {
       "doi": "",
@@ -111922,7 +112093,9 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Hardy_2023_CE.md",
-        "wiki/concepts/comparative-education/Time-Space Compression.md"
+        "wiki/concepts/comparative-education/Time-Space Compression.md",
+        "wiki/persons/australia/Sam Sellar.md",
+        "wiki/theories/comparative-education/Spatial-Temporalities.md"
       ],
       "title": "Accelerationism: A Timely Provocation for the Critical Sociology of Education"
     },
@@ -111942,7 +112115,9 @@
         "wiki/arguments/journal-articles/Comparative Education/Argument_Hardy_2023_CE.md",
         "wiki/concepts/comparative-education/Time-Space Compression.md",
         "wiki/concepts/comparative-education/Topological Spatialisation.md",
-        "wiki/facts/uk/2020 Ofqual GCE A-level Grading Algorithm Controversy.md"
+        "wiki/concepts/ethics-of-technology/Algorithmic Bias.md",
+        "wiki/facts/uk/2020 Ofqual GCE A-level Grading Algorithm Controversy.md",
+        "wiki/persons/australia/Sam Sellar.md"
       ],
       "title": "Becoming Information Centric: The Emergence of New Cognitive Infrastructures in Education Policy"
     },
@@ -112016,8 +112191,10 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Hardy_2023_CE.md",
-        "wiki/concepts/sociology-of-education/Data Infrastructure.md"
+        "wiki/concepts/educational-policy-reform/Educational Privatisation.md",
+        "wiki/concepts/educational-policy-reform/Public-Private Partnership.md",
+        "wiki/concepts/sociology-of-education/Data Infrastructure.md",
+        "wiki/persons/australia/Sam Sellar.md"
       ],
       "title": "Making Network Markets in Education: The Development of Data Infrastructure in Australian Schooling"
     },
@@ -121737,6 +121914,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Hardy_2023_CE.md",
         "wiki/arguments/journal-articles/Curriculum Inquiry/Argument_Lim_2015_CurricInq.md",
+        "wiki/concepts/sociology-of-education/Educational Meritocracy.md",
         "wiki/concepts/sociology-of-education/Kiasuism.md"
       ],
       "title": "Meritocracy and Elitism in a Global City: Ideological Shifts in Singapore"
@@ -122278,6 +122456,14 @@
         "wiki/facts/global/World Bank.md"
       ],
       "title": ""
+    },
+    "Teacher Education Expert Panel, 2023": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md"
+      ],
+      "title": "Strong Beginnings"
     },
     "Teaching Children to Read, 2000": {
       "doi": "",
@@ -123905,6 +124091,14 @@
         "wiki/methods/qualitative/Documentary Analysis.md"
       ],
       "title": ""
+    },
+    "Tindall-Ford et al., 2020": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md"
+      ],
+      "title": "Advances in cognitive load theory"
     },
     "Tine S. Prøitz, 2022": {
       "doi": "",
@@ -126567,6 +126761,14 @@
         "wiki/arguments/journal-articles/Comparative Education/Argument_Beech_2025_CE.md"
       ],
       "title": "Dashboards on the Global Monitoring of School Closures Caused by the COVID-19 Pandemic"
+    },
+    "UNESCO, 2024": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md"
+      ],
+      "title": "Insights from the science of learning for education: leveraging scientific knowledge for innovations in teaching and learning"
     },
     "UPCRC, 2008": {
       "doi": "",
@@ -129398,6 +129600,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Hardy_2023_CE.md",
         "wiki/concepts/educational-policy-reform/Class Size.md",
+        "wiki/concepts/ethics-of-technology/Algorithmic Bias.md",
         "wiki/facts/uk/2020 Ofqual GCE A-level Grading Algorithm Controversy.md"
       ],
       "title": "A-levels: Ofqual's 'Cheating' Algorithm Under Review"
@@ -132585,6 +132788,14 @@
       "seen_in": [],
       "title": "Supplementing teacher knowledge using web‐based Intelligent Tutoring System for the Text Structure Strategy to improve content area reading comprehension with fourth‐ and fifth‐grade struggling readers"
     },
+    "Wikforss, 2020": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md"
+      ],
+      "title": "另类事实:知识及其敌人"
+    },
     "Wilber, 2002": {
       "doi": "",
       "isbn": "",
@@ -133142,6 +133353,14 @@
       ],
       "title": ""
     },
+    "Willingham, 2009": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md"
+      ],
+      "title": "Three problems in the marriage of neuroscience and education"
+    },
     "Willingham, 2012": {
       "doi": "",
       "isbn": "",
@@ -133158,6 +133377,14 @@
         "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md"
       ],
       "title": "When can we trust the experts"
+    },
+    "Willingham, 2023": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md"
+      ],
+      "title": "为什么学生不喜欢上学?"
     },
     "Willis, 1977": {
       "doi": "",
@@ -137836,6 +138063,14 @@
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch26.md"
       ],
       "title": ""
+    },
+    "Zimbardo, 2016": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md"
+      ],
+      "title": "雄性衰落"
     },
     "Zimmer, 2010": {
       "datasets": [

@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 63
+person_related_count: 67
 person_related_level: 6
 person_related_stars: "💎💎"
 person_related_color: "#fef3c7"
@@ -26,6 +26,7 @@ related_concepts:
   - "[[Transfer Translation Transformation]]"
   - "[[Four Sins of Comparative Education]]"
   - "[[Heroic, Strange, and Barbaric]]"
+  - "[[Major Silences]]"
   - "[[Comparative History of Comparative Education]]"
   - "[[Shape-Shifting]]"
   - "[[Educated Identity]]"
@@ -52,6 +53,7 @@ related_concepts:
   - "[[Policy Borrowing]]"
   - "[[Policy Science in Comparative Education]]"
   - "[[Assemblage]]"
+  - "[[Open-Mindedness]]"
   - "[[Neoliberalism]]"
   - "[[Champ]]"
   - "[[Educational Space]]"
@@ -81,6 +83,7 @@ related_facts:
   - "[[Skills Toward Employment and Productivity]]"
   - "[[CREATES Project]]"
   - "[[PISA]]"
+  - "[[American Spaces]]"
   - "[[Regional University Alliances]]"
 related_arguments:
   - "[[Argument_Mitter_2009_Europe]]"
@@ -91,10 +94,11 @@ related_arguments:
   - "[[Argument_Beech_2009_GlobalGarden]]"
   - "[[Argument_Amos_2022_Springer]]"
   - "[[Argument_Zhou_2024_CE]]"
+  - "[[Argument_Hardy_2023_CE]]"
 confidence: high
 status: draft
 created: 2026-05-08
-updated: 2026-12-09
+updated: 2026-12-12
 ---
 
 ---
@@ -102,7 +106,7 @@ updated: 2026-12-09
 > [!person-profile] 人物档案
 > - **身份位置** 英国比较教育学者，伦敦大学学院教育与社会学院（UCL [[National Institute of Education|Institute of Education]]，UCL IOE）荣休教授，曾任[[Comparative Education Society in Europe|欧洲比较教育学会]]（CESE）会长，《比较教育学国际手册》（*International Handbook of Comparative Education*, 2009）联合主编。
 > - **核心角色** 比较教育理论化与批判研究的代表人物。米特（[[Wolfgang Mitter]]）指出，考恩全面继承了[[Michael Sadler|萨德勒]]在伦敦大学教育研究院开创的学术遗产，并与卡扎米亚斯（[[Andreas Kazamias]]）、诺瓦（[[António Nóvoa]]）及施里维尔（[[Jurgen Schriewer|Jürgen Schriewer]]）共同构成了 20 世纪末抵御北美量化[[Behaviorism|行为主义]]侵蚀、坚守欧洲历史与文化主义研究主干的领袖学者。[[Argument_Mitter_2009_Europe|(Mitter, 2009, pp. 89–90, 94)]]
-> - **代表贡献** 创立[[Transitology|转型学]]（Transitology）与“转移—转译—转化”（[[Transfer Translation Transformation]]，3T）跨国转移[[Analytic Framework|分析框架]]；提出[[Four Sins of Comparative Education|比较教育的四种罪过]]与[[Heroic, Strange, and Barbaric|英雄、陌生与野蛮]]的批判词汇，并在 2023 年呼吁直面生态与冲突等比较教育“重大沉默”。[[Argument_Beech_2025_CE|(Beech et al., 2025, p. 196)]]
+> - **代表贡献** 创立[[Transitology|转型学]]（Transitology）与“转移—转译—转化”（[[Transfer Translation Transformation]]，3T）跨国转移[[Analytic Framework|分析框架]]；提出[[Four Sins of Comparative Education|比较教育的四种罪过]]与[[Heroic, Strange, and Barbaric|英雄、陌生与野蛮]]的批判词汇，并在 2023 年呼吁直面生态与冲突等比较教育“[[Major Silences|重大沉默]]”。[[Argument_Beech_2025_CE|(Beech et al., 2025, p. 196)]]
 
 ---
 
@@ -185,6 +189,7 @@ updated: 2026-12-09
 > - **理论路径** [[Transitology|转型学]]与[[Transfer Translation Transformation|3T 框架]]已经成为比较教育学和全球教育[[Policy Mobility|政策流动]]的经典理论基础，将学界关注点从政策的行政成败拉回对本土意义[[Shape-Shifting|形变]]与权力解构的批判审视，并为当代[[Topological Spatialisation|拓扑空间化]]和超越人类空间性转向提供直接的问题意识。[[Argument_Beech_2025_CE|(Beech et al., 2025, pp. 187, 196)]]
 > - **政策与咨询批判** 极力抵制将比较教育简化为服务[[Policy Borrowing|政策借用]]和[[PISA|国际学生评估项目]]（PISA）等国际评测的技术官僚“[[Policy Science in Comparative Education|政策科学]]”；揭示高校由公共财政紧缩诱发的“学术重商主义”海外咨询输出倾向。
 > - **跨国传播与应用** 3T 框架被广泛应用于分析包括[[John Dewey|杜威]]思想在民国中国的本土转译与碎片化[[Assemblage|组装]]等教育史与[[Comparative Policy Analysis|比较政策分析]]中。[[Argument_Zhou_2024_CE|(Zhou & Westberg, 2024, p. 611)]]
+> - **全球南方视野与教育数据观反思** 哈迪等学者援引考温（Cowen, 2020）关于全球南方、“亚洲作为方法”以及反思[[American Spaces|美国中心]]主义殖民取向持续推动比较教育[[Open-Mindedness|开放性]]的论证，指出汇集来自全球南方及多元本地情境的教育实践者叙事，有助打破单一标准化数据垄断并生成更具回应力的评价观。[[Argument_Hardy_2023_CE|(Hardy et al., 2023, p. 15)]]
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Zhou_2024_CE|Zhou and Westberg (2024)]] — 以 3T 框架分析杜威思想在中国的历史旅程，证明转译与转化受限于本土分裂的权力结构。
@@ -192,6 +197,7 @@ updated: 2026-12-09
 > - [[Argument_Mitter_2009_Europe|Mitter (2009)]] — 将考恩列为伦敦大学教育研究院[[Michael Sadler|萨德勒]]遗产的代表性继承者，评析其与卡扎米亚斯、施里维尔共同构筑的欧洲历史文化主义学术主干。
 > - [[Argument_Beech_2009_GlobalGarden|Beech (2009b)]] — 承继并拓展考恩关于应用比较教育、学术重商主义咨询输出与战后方法论崇拜的批判洞见（pp. 341–345）。
 > - [[Argument_Beech_2025_CE|Beech et al. (2025)]] — 承接其“移动即变形”命题解释政策拓扑流形弯曲，并以其 2023 年“重大沉默”之问驱动比较教育向超越人类空间性延伸（pp. 187, 196）。
+> - [[Argument_Hardy_2023_CE|Hardy et al. (2023)]] — 援引 Cowen（2020）关于全球南方、亚洲作为方法及去殖民批判视野的观点，论证跨国教育叙事如何冲破单一西方标准化数据想象（p. 15）。
 
 ---
 

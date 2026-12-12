@@ -7,7 +7,7 @@ aliases:
 summary: "在政治发展叙事、社会流动压力或危机应急管理驱动下，教育系统通过技术核算调整或政策性自动通过机制人为推高公开考试及格率与成绩指标，从而导致分数丧失真实学业表征力与后续循证决策失真的教育数据化异化现象。"
 type: concept
 domain: "comparative-education"
-related_count: 29
+related_count: 28
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Side Effects]]"
   - "[[Discourse]]"
   - "[[Evidence-Based Education]]"
+  - "[[South-South Cooperation]]"
   - "[[Reliability]]"
   - "[[Epistemology]]"
   - "[[Evidence-Informed Decision-Making]]"
@@ -43,7 +44,9 @@ related_concepts:
   - "[[Educational Meritocracy]]"
 related_theories:
   - "[[Appadurai's Global Cultural Flows]]"
-related_methods: []
+related_methods:
+  - "[[Accounts]]"
+  - "[[Effect Size]]"
 related_instruments: []
 related_persons: []
 related_facts: []
@@ -70,7 +73,7 @@ updated: 2026-12-12
 > [!citation-card|notitle] 关键表述
 > 过去十年间，数据通胀已成为孟加拉国教育及教育数据化进程中的核心特征；而此类基于误导性数字建构起来的所谓数据与证据本位决策方案，往往难以反映真实学习状况。[[Argument_Hardy_2023_CE|(Hardy et al., 2023, pp. 8, 14)]]
 >
-> *Data inflation has become a key feature of education and datafication in Bangladesh in the past decade... such data are problematic and fail to account adequately for actual learning, thereby derogating any subsequent 'data- and evidence-informed' approaches built upon these misleading figures.*
+> *Data inflation has become a key feature of education and datafication in Bangladesh in the past decade... such data are problematic and fail to [[Accounts|account]] adequately for actual learning, thereby derogating any subsequent 'data- and evidence-informed' approaches built upon these misleading figures.*
 
 > [!boundary]- 概念边界
 > - **不等于 [[Credential Inflation|文凭通胀]]** 文凭通胀源于高等教育规模扩张致使文凭供给过剩及就业市场筛选门槛上移；数据通胀则指在同一教育层级或考试制度内部，及格率与成绩数值因人为操作或折算公式而脱离真实学习水平持续虚高。
@@ -110,7 +113,7 @@ updated: 2026-12-12
 > **政治话语转向催生人为推高的及格率** 当执政势力试图转移公众对民主程序问题的关注并高调承诺经济社会发展时，标准化统考成绩由于具备高度社会可见性，极易被征用为发展绩效的核心展示窗口。
 
 > [!claim] Hardy, I., Phillips, L., Reyes, V., & Hamid, M. O.
-> **发展政绩诉求推动考试数据工程** 在孟加拉国的国家发展话语中，政府因争议性执政背景急于凸显发展成果，通过政策引导要求全国性中学考试呈现更高的通过比例；借助系统性数据工程，十年级中学毕业证书考试（Secondary School Certificate，SSC）通过率在过去十余年间出现翻倍增长，使数字通胀固化为教育数据化的常态景观（[[Argument_Hardy_2023_CE|Hardy et al., 2023, p. 8]]）。
+> **发展政绩诉求推动考试数据工程** 在孟加拉国的国家发展话语中，政府因争议性执政背景急于凸显发展成果，通过政策引导要求全国性中学考试呈现更高的通过比例；借助系统性数据工程，十年级中学毕业证书考试（Secondary School Certificate，[[South-South Cooperation|SSC]]）通过率在过去十余年间出现翻倍增长，使数字通胀固化为教育数据化的常态景观（[[Argument_Hardy_2023_CE|Hardy et al., 2023, p. 8]]）。
 
 > [!concept-proposition] 命题二｜危机停考下的自动通过公式引发制度混乱与受益者污名困境
 > **全员自动通过削弱升学选拔区分度并伤害个体声誉** 在无法组织大规模现场统考的公共卫生危机中，简单以低年级过往成绩加权生成百分百通过率，虽避免了学业延误，却打破了高校筛选平衡并催生新型社会污名。
@@ -155,7 +158,7 @@ updated: 2026-12-12
 
 > [!empirical-divider] 实证研究与发现
 
-> [!ref-table]- 其他实证结果（无效应量）
+> [!ref-table]- 其他实证结果（无[[Effect Size|效应量]]）
 > | 研究来源 | 研究对象与情境 | 关键量化指标与数值结果 | 揭示机制 |
 > |---|---|---|---|
 > | [[Argument_Hardy_2023_CE\|Hardy et al. (2023, p. 8)]] | 孟加拉国十年级中学毕业证书考试（SSC）长期通过率变化 | 21 世纪头五年不足 50%；2010 年以来每年接近 80%；2014 年几乎达到 93% | 发展政绩话语与数据工程推动十年间考试通过率实现成倍走高，使数据通胀成为教育数据化典型特征 |

@@ -10,10 +10,10 @@ cssclasses:
   - person-page
 nationality: "us"
 person_region: "us"
-person_related_count: 54
-person_related_level: 5
-person_related_stars: "💎⭐⭐"
-person_related_color: "#ffedd5"
+person_related_count: 60
+person_related_level: 6
+person_related_stars: "💎💎"
+person_related_color: "#fef3c7"
 person_kind: "scholar"
 born: 1936
 died: 2015
@@ -47,6 +47,10 @@ related_concepts:
   - "[[Geopolitics]]"
   - "[[Positive Piracy]]"
   - "[[Philosophical Aesthetics]]"
+  - "[[Datascape]]"
+  - "[[Datafication of Education]]"
+  - "[[Transnational Education]]"
+  - "[[Space of Flows]]"
   - "[[Generative Artificial Intelligence]]"
   - "[[Homogeneous, Empty Time]]"
   - "[[Messianic Time]]"
@@ -66,6 +70,7 @@ related_persons:
   - "[[Thongchai Winichakul]]"
   - "[[Ernest Gellner]]"
   - "[[Ernest Renan]]"
+  - "[[Karl Marx]]"
   - "[[Eric Hobsbawm]]"
   - "[[Walter Benjamin]]"
   - "[[Erich Auerbach]]"
@@ -83,12 +88,13 @@ related_arguments:
   - "[[Argument_Anderson_2016_Verso_Ch01]]"
   - "[[Argument_Anderson_2016_Verso_Ch07]]"
   - "[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon]]"
+  - "[[Argument_Hardy_2023_CE]]"
   - "[[Argument_Xu_2024_CE]]"
   - "[[Argument_Anderson_2016_Verso_Ch02]]"
 confidence: high
 status: active
 created: 2026-10-09
-updated: 2026-11-15
+updated: 2026-12-12
 ---
 
 ---
@@ -139,11 +145,13 @@ updated: 2026-11-15
 > - **认知人类学与宏观组织路径** 为解释人类如何跨越[[Dunbar's Number|邓巴数]]认知上限（约 150 人）开展超大规模跨地域协作提供了核心文化分析工具。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch17|(Karp & Zamiska, 2025, pp. 190–191)]]
 > - **[[Technological Republic|技术共和国]][[Geopolitics|地缘政治]]路径** 卡普与扎米斯卡借用安德森的洞见论证，现代高科技社会与国家防卫不仅需要代码与算法，更需要依赖语言与共享历史叙事所维系的共同体想象；批评后现代去国家化思潮放弃巡守“[[Imagined Community|情感民族]]”边界的战略错误。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch17|(Karp & Zamiska, 2025, pp. 191–198)]]
 > - **历史记忆哲学与去欧洲中心化传播** 在第11章提出[[National Biography|民族传记]]与[[Reassurance of Fratricide|兄弟残杀的抚慰]]范畴，解构国家公立教育如何收编内战创伤；并在后记中以全球翻译与[[Positive Piracy|正向盗版]]机制，批判英[[Philosophical Aesthetics|美学]]术界的欧洲中心主义偏见。[[Argument_Anderson_2016_Verso_Ch11|(Anderson, 2016, pp. 199–228)]]
+> - **教育[[Datascape|数据景观]]想象维度拓展** 哈迪等学者将安德森关于集体想象共同体的洞见引申入跨国[[Datafication of Education|教育数据化]]批判研究，指出数据景观虽拥有实体设施支撑，同样高度依赖想象建构，其全面客观幻象虽属虚构，却对师生日常施加实实在在的压力。[[Argument_Hardy_2023_CE|(Hardy et al., 2023, pp. 3–4)]]
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Xu_2024_CE|Xu (2024)]] — 运用安德森想象共同体框架，实证解构中国大陆与香港初中历史教材中的领土与族群叙事。
 > - [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch17|Karp & Zamiska (2025, Ch. 17)]] — 将安德森想象共同体与邓巴数结合，论述现代高科技攻坚的大规模协同基础及情感民族边界防卫。
 > - [[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|Pasias and Roussakis (2009)]] — 借用安德森想象共同体理论，剖析[[European Commission|欧盟委员会]]在马斯特里赫特条约危机下如何将教育作为建构“欧洲认同”的象征动员工具。（p. 482）
+> - [[Argument_Hardy_2023_CE|Hardy et al. (2023)]] — 援引《想象的共同体》（Anderson, 1983/2016），阐述[[Transnational Education|跨国教育]]数据景观何以成为兼具实体基础设施与集体想象特征并产生切身情感冲击的[[Space of Flows|流动空间]]（pp. 3–4）。
 
 ---
 
@@ -159,7 +167,7 @@ updated: 2026-11-15
 > - **学术对话与引介** [[Thongchai Winichakul|通猜·威尼差恭]] — 东南亚史学者，其关于暹罗测绘与地理身体的研究被安德森在第十章重点推介并引为核心理论支撑。
 > - **理论对话与论辩** [[Ernest Gellner|欧内斯特·格尔纳]] — 对话格尔纳“民族主义发明民族”命题，批评其将发明混同于伪造，强调共同体的根本分野在于被想象的具体风格。[[Argument_Anderson_2016_Verso_Ch01|(Anderson, 2016, p. 6)]]
 > - **思想溯源对话** [[Ernest Renan|欧内斯特·勒南]] — 引述勒南关于民族本质在于共享记忆与共同遗忘的双重命题，阐释集体自传叙事缝合历史断裂的机制。[[Argument_Anderson_2016_Verso_Ch01|(Anderson, 2016, p. xiv)]]
-> - **理论盟友与对话对象** 汤姆·奈恩 — 在《想象的共同体》后记中坦陈写作该书旨在支援奈恩《不列颠的解体》，批判传统马克思主义在民族主义理论上的回避与浅薄。[[Argument_Anderson_2016_Verso_Ch11|(Anderson, 2016, pp. 208–209)]]
+> - **理论盟友与对话对象** 汤姆·奈恩 — 在《想象的共同体》后记中坦陈写作该书旨在支援奈恩《不列颠的解体》，批判传统[[Karl Marx|马克思]]主义在民族主义理论上的回避与浅薄。[[Argument_Anderson_2016_Verso_Ch11|(Anderson, 2016, pp. 208–209)]]
 > - **欧洲中心主义批判对象** 埃里克·[[Eric Hobsbawm|霍布斯鲍姆]] — 批评霍布斯鲍姆等欧洲史家将民族起源局限于西欧双元革命的欧洲中心主义，以美洲独立经验打破欧洲中心神话。[[Argument_Anderson_2016_Verso_Ch11|(Anderson, 2016, p. 209)]]
 > - **时间哲学渊源** [[Walter Benjamin|瓦尔特·本雅明]] — 借用其[[Homogeneous, Empty Time|齐一而空洞的时间]]与[[Messianic Time|弥赛亚时间]][[Construct|构念]]，奠定现代民族共时性想象的哲学基础。[[Argument_Anderson_2016_Verso_Ch02|(Anderson, 2016, pp. 24–25)]]
 > - **文学表象分析对话** [[Erich Auerbach|埃里希·奥尔巴赫]] — 依据其图型解释学，剖析中世纪预表与神圣同时性。[[Argument_Anderson_2016_Verso_Ch02|(Anderson, 2016, p. 24)]]
@@ -196,7 +204,7 @@ updated: 2026-11-15
 > | [[Modular Nationalism]] | 概念 | 提出民族属性是可跨历史情境移植与[[Assemblage\|组装]]的模块化文化人造物。 |
 > | [[Dunbar's Number]] | 概念 | 与安德森想象链接理论形成跨学科对话，提供大规模协作的神经人类学依据。 |
 > | [[Technological Republic]] | 概念 | 被卡普与扎米斯卡作为超大规模科技攻坚与公民认同维系的核心理论构件。 |
-> | [[Official Knowledge]] | 概念 | 为批判性教育学解构国家教科书与历史叙事提供了奠基性[[Analytic Framework\|分析框架]]。 |
+> | [[Official Knowledge]] | 概念 | 为批判性教育学解构国家教科书与历史叙事提供了基础性[[Analytic Framework\|分析框架]]。 |
 > | [[Reassurance of Fratricide]] | 概念 | 阐释国家公立教育如何借由悖论语法将残酷异质屠杀收编为家庭同胞悲剧。 |
 > | [[National Biography]] | 概念 | 揭示现代民族在经历大革命时间断裂后如何溯流而上构建古老谱系自传。 |
 > | [[Reversed Ventriloquism]] | 概念 | 剖析历史学家与第二代民族主义精英代拟沉默古代死者深层意图的代言修辞。 |

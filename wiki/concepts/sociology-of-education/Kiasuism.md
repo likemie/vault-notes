@@ -45,6 +45,7 @@ related_persons: []
 related_facts:
   - "[[Primary School Leaving Examination]]"
   - "[[Singapore Ministry of Education]]"
+  - "[[Ministry of Education of the People's Republic of China]]"
   - "[[Cram Schools]]"
 related_arguments:
   - "[[Argument_Hardy_2023_CE]]"
@@ -89,7 +90,7 @@ updated: 2026-12-12
 > [!feature] 核心要素
 > - **岛国危机与顺从恐惧治理** 面对有限物理空间（新加坡国土面积约 709 平方公里）与高度依赖人力资本的国家生存处境，社会政治生态通过惩罚恐惧与怕落后恐惧塑造高度守规且顺从的公民文化。
 > - **文化流动中的意识景观嵌入** 依托阿帕杜莱（Appadurai, 1996）的意识景观框架，怕输文化作为与国家发展蓝图共生的核心观念流动于学校内部与校外商业市场，使个人前途担忧直接转化为标准化指标追逐（[[Argument_Hardy_2023_CE|Hardy et al., 2023, pp. 10–11]]）。
-> - **幼儿起点前移与监管缺口** 家长出于生怕落后起跑线的焦虑，从孩子两岁起便安排密集校外辅导；尽管[[Singapore Ministry of Education|新加坡教育部]]（Ministry of Education，MOE）对补习机构及增益中心设有一定管理要求，但对独立私人补习教师并无监管（Teng, 2014），补习从业者资质亦缺乏严格审查（Cheng, 2019；[[Argument_Hardy_2023_CE|转引自 Hardy et al., 2023, p. 11]]）。
+> - **幼儿起点前移与监管缺口** 家长出于生怕落后起跑线的焦虑，从孩子两岁起便安排密集校外辅导；尽管[[Singapore Ministry of Education|新加坡教育部]]（Ministry of Education，[[Ministry of Education of the People's Republic of China|MOE]]）对补习机构及增益中心设有一定管理要求，但对独立私人补习教师并无监管（Teng, 2014），补习从业者资质亦缺乏严格审查（Cheng, 2019；[[Argument_Hardy_2023_CE|转引自 Hardy et al., 2023, p. 11]]）。
 > - **课堂沉默与保守性改革阻力** 多年应试规训使大学生与职前教师仍习惯紧跟教师标准套路并害怕公开表达出错（[[Argument_Hardy_2023_CE|Hardy et al., 2023, p. 10]]）；同时，焦虑家长甚至会在公共政策讨论中反对弱化小六离校考试（Primary School Leaving Examination，PSLE）分流功能的改革举措（Ng, 2020；[[Argument_Hardy_2023_CE|转引自 Hardy et al., 2023, p. 12]]）。
 
 > [!logic-map]- 要素关系

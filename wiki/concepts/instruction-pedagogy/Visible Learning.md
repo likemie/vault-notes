@@ -471,7 +471,7 @@ updated: 2026-12-09
 > - **2021 — 思想史考证与理论根基的批判解构** 丹麦学者尼尔森与克利特默勒（[[Argument_Nielsen_2021_NordPsych|Nielsen & Klitmøller, 2021a]]）发表批判专文，打破哈蒂自诩的客观统计学家形象与[[Radical Constructivism|激进建构主义]]标签，思想史溯源证实其本质承袭自[[B. F. Skinner|斯金纳]]与[[Robert Glaser|格拉泽]]的[[Behaviorism|行为主义]]教学工程论；从舍恩[[Technical Rationality|技术理性]]视角揭示其剔除 [[Socioeconomic Status|SES]] [[Interaction Effect|调节效应]]制造阶级盲假象、自认 $0.40$ 为修辞性“故事”却一刀切抹平学段差异，并对覆盖 92% [[Sample Size Determination|样本量]]的核心反馈一阶元分析进行逐篇文献学细读，确证其底层数据存在严重的[[Construct|构念]]错位与异质拼贴。
 > - **2023 — 政治经济学与[[Cargo Cult Science|货物崇拜科学]]深度解构** 约翰逊与詹森（[[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023]]）从科学哲学与批判政策分析视角，系统揭露 VL 隐藏计算公式的简单算术平均、对 Glass and Smith (1979) [[Class Size|班级规模]]结论的失真提取、新泰勒制全景监控以及兼任商业咨询机构董事的高额版税链条，将其定性为服务于新自由主义财政紧缩的货物崇拜科学。
 > - **2024–至今 — 二阶元分析基础设施化与大模型准确性评测** 底层数据库拓展为收录 2,100 余项一阶元分析的 [[Visible Learning Meta-X]] 平台。该数据库被实证研究（[[Argument_Jansen_2026_EPR|Jansen et al., 2026]]）作为评估大语言模型[[Automated Data Extraction|自动化数据提取]]的基准库；该评测同时揭示了早期单人人工录入的历史局限与 57 处单方偏离（[[Intraclass Correlation Coefficient|ICC]] = 0.81），确立了人机混合验证的质控新标准。
-> - **2025–至今 — 全量[[Metascience|元科学]]审计与[[Chain of Evidence|证据链]]可[[Reliability|信度]]崩溃** 瑞典卡尔门达尔（Kalmendal）等学者开展首个[[Preregistration|预注册]]全库元科学质量评估（[[Argument_Kalmendal_2025_PsyArXiv|Kalmendal et al., 2025]]），对 322 个影响因素（1,369 篇一阶元分析）进行审查。结果揭示仅 19% 满足[[Research Question|研究问题]]纳入基准，27% 混杂了不可[[Commensuration|通约]]的组间、组内及[[Correlational Research|相关设计]]，全库数据提取复现率仅 0.66%（301 项中仅 2 项完全复现），44% 报告的效应量在所读文本中完全不存在，实证宣告了 VL 通用连续体与排行榜证据基础的崩溃。
+> - **2025–至今 — 全量[[Metascience|元科学]]审计与[[Chain of Evidence|证据链]]可[[Reliability|信度]]崩溃** 瑞典卡尔门达尔（Kalmendal）等学者开展首个[[Preregistration|预注册]]全库元科学质量评估（[[Argument_Kalmendal_2025_PsyArXiv|Kalmendal et al., 2025]]），对 322 个影响因素（1,369 篇一阶元分析）进行审查。结果揭示仅 19% 满足[[Research Question|研究问题]]纳入基准，27% 混杂了不可[[Commensuration|通约]]的组间、组内及[[Correlational Research|相关设计]]，全库数据提取复现率仅 0.66%（301 项中仅 2 项完全复现），44% 报告的效应量在所读文本中完全不存在，实证宣告了 VL 通用连续体与排行榜证据基础的崩溃。同期，[[Argument_Wu_Peng_2025_RED|伍绍杨和彭正梅 (2025)]] 运用[[Layered Abstraction Framework|分层抽象框架]]将可见的学习 2,100 余项元分析与心理学、神经科学机制互证，提炼六大跨层次学习主题以补全因果解释链条。
 
 ---
 
@@ -623,4 +623,5 @@ updated: 2026-12-09
 > - [[Argument_Sarbiewska_2019_KiW|Sarbiewska (2019)]] — 考察澳大利亚与新西兰证据本位政策采纳史，提出可见学习通过教与学双向显性化机制，在英美经验实证与欧陆教学论（[[Didaktik]]）之间构筑沟通桥梁，重塑课堂师生互动微观过程。
 > - [[Argument_Handley_2021_JFDL|Handley and Hastings (2021)]] — 反思将哈蒂四项学校可控领域作为形成性观察透镜开展特许中学质性单[[Case Study|案例研究]]（Hasting & Handley, 2019）的设计迭代与角色调适。
 > - [[Argument_McKnight_2020_Discourse|McKnight and Whitburn (2020)]] — 从文化政治、视觉文化与包容性教育视角提出七项批判，揭示 VL 如何借全景监控、品牌垄断与能力主义规范去专业化教师并排斥多元学习者（pp. 32–42）。
+> - [[Argument_Wu_Peng_2025_RED|伍绍杨和彭正梅 (2025)]] — 运用分层抽象框架整合可见的学习元分析与神经科学机制，提炼六大共通性主题并推进教师循证专业发展。
 

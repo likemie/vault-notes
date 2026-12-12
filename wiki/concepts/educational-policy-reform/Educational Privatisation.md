@@ -10,7 +10,7 @@ aliases:
 summary: "指将公共教育的供给、资金、管理及政策制定权向私营部门、市场机制或商业逻辑转移的结构性变革过程。在新自由主义全球化下，斯蒂芬·鲍尔与托雷斯等学者将其界定为国家重塑教育权力的阶级策略，通常分化为公立系统内部企业化改组的内生私有化与外部服务及立法议程承包的外生私有化。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 57
+related_count: 59
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -45,6 +45,7 @@ related_concepts:
   - "[[Internationalization of Higher Education]]"
   - "[[Washington Consensus]]"
   - "[[International Education]]"
+  - "[[Data Infrastructure]]"
   - "[[Education Export]]"
   - "[[Alienation]]"
   - "[[Policy Entrepreneur]]"
@@ -82,12 +83,13 @@ related_arguments:
   - "[[Argument_ONeill_2016_Report]]"
   - "[[Argument_Rizvi_2022_Springer]]"
   - "[[Argument_Arnove_2009_WorldSystems]]"
+  - "[[Argument_Hardy_2023_CE]]"
   - "[[Argument_Kuortti_2025_JEdPolicy]]"
   - "[[Argument_Snook_2009_NZJES]]"
 confidence: high
 status: active
 created: 2026-10-17
-updated: 2026-12-08
+updated: 2026-12-12
 ---
 
 ---
@@ -171,7 +173,7 @@ updated: 2026-12-08
 > **[[Internationalization of Higher Education|高等教育国际化]]与财政依赖维度** 探讨全球学生跨国流动如何成为独立于国内政策的外部推力，迫使公立高等教育永久性依附于商业企业逻辑。
 
 > [!claim] [[Fazal Rizvi|Rizvi, F.]]
-> **留学生市场与大学永久企业化** 法扎尔·里兹维（Fazal Rizvi）论证指出，西方公立大学对亚洲全额自费国际留学生学费的成功吸纳，反向促使本国政府大幅缩减公共经常性拨款。公共资金的撤退倒逼大学全面采用新公共管理技术、全球排名竞争与商业品牌营销；而这种企业化运作又反过来强化了对国际学生市场收入的深度依赖，使内生私有化转变为公立高等教育不可逆转的永久性特征。[[Argument_Rizvi_2022_Springer|(Rizvi, 2022, pp. 97–98)]]
+> **留学生市场与大学永久企业化** 法扎尔·里兹维（Fazal Rizvi）论证指出，西方公立大学对亚洲全额自费国际留学生学费的成功吸纳，反向促使本国政府大幅缩减公共经常性拨款。公共资金的撤退促使大学全面采用新公共管理技术、全球排名竞争与商业品牌营销；而这种企业化运作又反过来强化了对国际学生市场收入的深度依赖，使内生私有化转变为公立高等教育不可逆转的永久性特征。[[Argument_Rizvi_2022_Springer|(Rizvi, 2022, pp. 97–98)]]
 
 ---
 
@@ -194,6 +196,7 @@ updated: 2026-12-08
 > - **2007–2008 年 — 内生与[[Exogenous Privatisation|外生私有化]]双维框架提出** 鲍尔与尤德尔在为[[International Education|国际教育]]组织（[[Education International]]）撰写的报告中，正式界定“在公立体系内部（in）”与“针对公立体系（of）”的私有化形态分类。
 > - **2016 年 — 政策制定权私有化与双层法人实证深化** [[John O'Neill|约翰·奥尼尔]]等（[[Argument_ONeill_2016_Report|O'Neill et al., 2016]]）以新西兰为个案，揭示[[Charter Schools|特许学校]]推行过程中跨界非正式精英网络如何实现国家教育立法议程的隐性私有化与双层企业避税。
 > - **2022 年 — 高等教育跨国市场永久企业化理论整合** [[Fazal Rizvi|法扎尔·里兹维]]（[[Argument_Rizvi_2022_Springer|Rizvi, 2022]]）系统阐述留学生学费吸纳与公立大学永久企业化的双向依赖机制。
+> - **2023 年 — 教育[[Data Infrastructure|数据基础设施]]与跨国商业问责嵌合** [[Argument_Hardy_2023_CE|Hardy et al. (2023)]] 结合塞勒（Sellar, 2019）与霍根、汤普森（Hogan & Thompson, 2021）指出，公立学校数据基础设施正与跨国高教招生代理机构、高校排名商业分析公司、商超应试练习册以及低龄私人补习业深度绑定，使商业营利逻辑经由公私合作机制制度化嵌入公立学校与家庭日常（pp. 2, 6, 12）。
 > - **2025 年 — 北欧高中[[Education Export|教育出口]]与离岸混合私有化** [[Argument_Kuortti_2025_JEdPolicy|Kuortti (2025)]] 揭示芬兰普通高中教育出口如何打破北欧福利国家去商品化传统，通过市政离岸有限责任公司与私营中介推行内生与外生私有化。
 
 ---
@@ -220,7 +223,7 @@ updated: 2026-12-08
 > |---|---|---|---|---|
 > | **拉丁美洲（智利等）** | 1980–2000s 新自由主义[[Structural Adjustment Programs\|结构调整]]期 | 全境推行教育券制度、大幅削减经常性公共拨款、推行使用者自费 | 公立学校生源份额急剧萎缩至不足 40%，形成阶层高度隔离的公私双轨格局（[[Argument_Olmos_Torres_2009_StateTheories\|Olmos & Torres, 2009, pp. 83–84]]） | 证实新自由主义私有化是转嫁主权债务与国家合法性危机的核心手段 |
 > | **新西兰基础教育** | 2008–2016 政策演化期 | [[Public-Private Partnership\|PPP]] 学校基建、特许学校（[[Partnership Schools Kura Hourua\|PSKH]]）、[[Assessment Tools for Teaching and Learning\|asTTle]] 测验软件商业化转包 | 记录 9 项重大私有化工程，揭示免税信托控股营利实体的双层法人架构，所得税抵扣归零且免受 OIA 审查（[[Argument_ONeill_2016_Report\|O'Neill et al., 2016, pp. 8, 70–75]]） | 揭示[[Exogenous Privatisation\|外生私有化]]从外围辅助服务迅速演进为国家政策制定权本身的私有化 |
-> | **澳大利亚高等教育** | 1990–2020s 国际化扩张期 | 缩减高校国内经常性拨款，放开全额付费国际留学生市场 | 留学生学费提升为主要公立大学最大单项收入源（占比达 30%–40%），替代公共拨款（[[Argument_Rizvi_2022_Springer\|Rizvi, 2022, p. 97]]） | 证实外部市场生源依赖反向倒逼公立大学形成不可逆的永久性[[Endogenous Privatisation\|内生私有化]]运作 |
+> | **澳大利亚高等教育** | 1990–2020s 国际化扩张期 | 缩减高校国内经常性拨款，放开全额付费国际留学生市场 | 留学生学费提升为主要公立大学最大单项收入源（占比达 30%–40%），替代公共拨款（[[Argument_Rizvi_2022_Springer\|Rizvi, 2022, p. 97]]） | 证实外部市场生源依赖反向促使公立大学形成不可逆的永久性[[Endogenous Privatisation\|内生私有化]]运作 |
 
 ---
 
@@ -234,7 +237,7 @@ updated: 2026-12-08
 > | [[Public-Private Partnership]] | 概念 | 外生私有化的主要制度载体，通过商业特许与公私共建转移公共职能。 |
 > | [[Policy Entrepreneur]] | 概念 | 在跨国[[Policy Network\|政策网络]]中积极游说并推销教育私有化方案的商业与慈善代理人。 |
 > | [[Conditioned State Theory]] | 理论 | 阐释发展中国家在外债制约与国际金融机构压迫下推行教育私有化的宏观理论框架。 |
-> | [[Stephen Ball]] | 人物 | 确立教育市场化为阶级策略的批判社会学家，内生与外生私有化框架奠基者。 |
+> | [[Stephen Ball]] | 人物 | 确立教育市场化为阶级策略的批判社会学家，内生与外生私有化框架开创者。 |
 > | [[Carlos Alberto Torres]] | 人物 | [[Critical Pedagogy\|批判教育学]]者，系统论述受限国家教育私有化与阶级再生产。 |
 > | [[Liliana Esther Olmos]] | 人物 | 深入剖析[[Latin American Debt Crisis of 1982\|拉美债务危机]]与[[Structural Adjustment Programs\|结构调整方案]]下使用者自费及私有化机制。 |
 > | [[John O'Neill]] | 人物 | 详尽审计新西兰公立教育私有化演化、[[Dual-Entity Legal Structure\|双层法人架构]]与政策制定权私有化。 |
@@ -249,3 +252,4 @@ updated: 2026-12-08
 > - [[Argument_Rizvi_2022_Springer|Rizvi (2022)]] — 阐释全球留学生跨国流动如何成为财政脱节的代偿工具，驱动公立高等教育走向不可逆的永久性内生企业化。
 > - [[Argument_Snook_2009_NZJES|Snook et al. (2009)]] — 考证新西兰教育私有化与教育券倡导的历史线索（如《[[The Scott Report|斯科特报告]]》），辨析公立教育公共性在政治博弈中的守成。
 > - [[Argument_Kuortti_2025_JEdPolicy|Kuortti (2025)]] — 揭示北欧福利国家公立高中教育出口中的内生与外生私有化机制，实证剖析市镇离岸公司与私营教育科技中介如何将公立教育资产转化为商业创收工具。
+> - [[Argument_Hardy_2023_CE|Hardy et al. (2023)]] — 援引 Sellar（2019）与 Hogan and Thompson（2021），剖析商业排名机构、国际招生中介、商超应试练习册与校外补习产业如何嵌入公立教育数据基础设施与日常问责（pp. 2, 6, 12）。
