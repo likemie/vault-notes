@@ -39,7 +39,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-13
 ---
 
 ---
@@ -95,3 +95,4 @@ updated: 2026-12-07
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Zierer_2015_KAS|Zierer (2015)]] — 界定快餐式哈蒂解读的内涵与德国舆论背景，剖析缩短暑假与融合教育误读案例并提出三步核查规程（pp. 5, 9–10, 15–16）。
+> - [[Argument_Wu_2026_ICECN|伍绍杨和彭正梅 (2026)]] — 将德国“快餐式哈蒂”现象置于时间逻辑框架中，剖析外部政策与行政节奏如何压缩教师专业判断并反推哈蒂本人转向。

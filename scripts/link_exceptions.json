@@ -2918,5 +2918,43 @@
       "sentence": "任务难度与成功概率的成本收益分析受自我认知过滤。",
       "target": "wiki/methods/quantitative/Cost-Benefit Analysis.md"
     }
+  ],
+  "wiki/arguments/journal-articles/比较教育研究/Argument_Wu_2026_ICECN.md": [
+    {
+      "sentence": "基于八个国家及地区的经验材料，可见的学习在全球学术与实践场域中形成三种传播路径，分别体现强连接网络的直接政策转化、地方学术空间的批判性中介转译以及跨国教育企业的商品化扩散。",
+      "target": "wiki/concepts/comparative-education/Transnational Education.md"
+    },
+    {
+      "sentence": "**贡献** 将比奇话语流通模型、社会拓扑学与空间-时间性整合为比较案例分析框架，识别跨国教育公司作为第五种关系空间之外的关键行动者，并概括出全球循证教育治理的新兴治理形态。",
+      "target": "wiki/concepts/comparative-education/Transnational Education.md"
+    },
+    {
+      "sentence": "**三种全球迁移模式分化** 可见的学习在英语国家形成政策嵌入型接纳，在德日及北欧经历学术对话型批判转译，在北美则演化为由跨国教育公司主导的商业驱动型扩散。",
+      "target": "wiki/concepts/comparative-education/Transnational Education.md"
+    },
+    {
+      "sentence": "citation-card] 跨国教育公司在商业驱动网络中的交换逻辑",
+      "target": "wiki/concepts/comparative-education/Transnational Education.md"
+    },
+    {
+      "sentence": "新西兰教育审查办公室将探究模式纳入教师发展体系（Education Review Office, 2018），教育部报告引述哈蒂排名强调“校内教师有效性差异是影响学生学习的最大单一因素”（Education Review Office, 2015），2022 年转向知识导向的课程改革反对过度建构主义、转向平衡教学观，同样被认为与这一理念有关。",
+      "target": "wiki/concepts/comparative-education/Inquisitive Mode of Governance.md"
+    },
+    {
+      "sentence": "跨国出版企业绕开国家权力中心，把理论打包成北美学区采购商品",
+      "target": "wiki/concepts/educational-philosophy/Philosophical Aesthetics.md"
+    },
+    {
+      "sentence": "**品牌矩阵与市场扩张** 世哲出版公司（SAGE Publications, SAGE）子公司科温出版社于 2013 年获“可见的学习+”北美独家合作权、2018 年完成全面收购；组织道格拉斯·费舍（Douglas Fisher）与南希·弗雷（Nancy Frey）将其拓展至读写、数学、科学、社会科等学科，莉亚·沃特斯（Lea Waters）开拓学生身心健康领域，形成系列丛书、年度国际会议与在线订阅资源库矩阵，将复杂理论标准化、模块化与可复制化。",
+      "target": "wiki/concepts/chinese-philosophy/Sage.md"
+    },
+    {
+      "sentence": "该类企业绕过民族国家这一传统权力中心，直接连接全球学术空间、地方学者与教育机构，使行动者之间的联结建立在功能交换逻辑之上：地方学术空间生产可售知识、企业提供循证专业发展服务获取市场份额、学校购买服务满足联邦资金合规要求，联邦政府则通过资金导向间接实现教育标准化目标。",
+      "target": "wiki/concepts/political-economy-geopolitics/Space Production.md"
+    },
+    {
+      "sentence": "商业驱动模式出现了比奇五种关系性空间模型中未充分考虑的关键行动者，即跨国教育公司；行动者之间的连接主要基于功能需求而非价值认同，地方学术空间生产知识以供兜售，企业提供循证服务获取市场份额，学校借采购满足联邦资金合规要求，联邦政府则通过资金导向实现标准化政策目标。",
+      "target": "wiki/concepts/political-economy-geopolitics/Space Production.md"
+    }
   ]
 }

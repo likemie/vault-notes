@@ -51,7 +51,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-19
-updated: 2026-12-07
+updated: 2026-12-13
 ---
 
 ---
@@ -194,3 +194,4 @@ updated: 2026-12-07
 > - [[Argument_Munch_2014_TCR|Münch (2014)]] — 从新制度主义与符号权力视角，揭示新自由主义区位竞争与通用素养规制如何冲击德国传统人文教养体制，论证强行嫁接催生功能失调的制度混杂体（pp. 1–16）。
 > - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 揭示循证教学的数值效应量与排名机制如何服务于全球新自由主义竞争治理，并将学校教育目的窄化为市场竞争力训练（p. 124）。
 > - [[Argument_McKnight_2020_Discourse|McKnight and Whitburn (2020)]] — 揭示 VL 如何以多平台资本主义提取教师实践智慧并商标化回售，借多层全景监控使教师处于本体论不安全并压制异议（pp. 34–39）。
+> - [[Argument_Wu_2026_ICECN|伍绍杨和彭正梅 (2026)]] — 对比新西兰、澳大利亚与英国对可见的学习的政策嵌入，说明个体教师效能与数据问责逻辑如何推动其快速制度化，并引发新泰勒主义与商业化批评。

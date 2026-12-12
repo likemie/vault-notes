@@ -2467,6 +2467,8 @@
     "Bediou et al., 2018": "Bediou et al., 2018",
     "Beebe-Frankenberger (2004)": "Beebe-Frankenberger, 2004",
     "Beebe-Frankenberger, 2004": "Beebe-Frankenberger, 2004",
+    "Beech & Artopoulos (2018)": "Beech & Artopoulos, 2018",
+    "Beech & Artopoulos, 2018": "Beech & Artopoulos, 2018",
     "Beech & Barrenechea (2011)": "Beech & Barrenechea, 2011",
     "Beech & Barrenechea, 2011": "Beech & Barrenechea, 2011",
     "Beech & Larsen (2014)": "Beech & Larsen, 2014",
@@ -6290,9 +6292,9 @@
     "Cowen, 2012b": "Cowen, 2012b",
     "Cowen, 2014a": "Cowen, 2014a",
     "Cowen, 2014b": "Cowen, 2014b",
-    "Cowen, 2018": "Cowen, 2018a",
-    "Cowen, 2018a": "Cowen, 2018b",
-    "Cowen, 2018b": "Cowen, 2018c",
+    "Cowen, 2018": "Cowen, 2018c",
+    "Cowen, 2018a": "Cowen, 2018a",
+    "Cowen, 2018b": "Cowen, 2018b",
     "Cowen, 2018c": "Cowen, 2018c",
     "Cowen, 2020": "Cowen, 2020",
     "Cowen, 2022": "Cowen, 2022",
@@ -31862,6 +31864,8 @@
     "以默里和斯特恩, 2007": "以默里和斯特恩, 2007",
     "伍兹 (1979)": "伍兹, 1979",
     "伍兹, 1979": "伍兹, 1979",
+    "伍绍杨等 (2023)": "伍绍杨等, 2023",
+    "伍绍杨等, 2023": "伍绍杨等, 2023",
     "会长 (1997)": "会长, 1997",
     "会长, 1997": "会长, 1997",
     "伦德瓦尔 (1992)": "伦德瓦尔, 1992",
@@ -32104,6 +32108,8 @@
     "张玉婷, 2016": "张玉婷, 2016",
     "强世功 (2010)": "强世功, 2010",
     "强世功, 2010": "强世功, 2010",
+    "彭正梅 (2015)": "彭正梅, 2015",
+    "彭正梅, 2015": "彭正梅, 2015",
     "彭正梅等 (2024)": "彭正梅等, 2024",
     "彭正梅等, 2024": "彭正梅等, 2024",
     "彻底关停 (2012)": "彻底关停, 2012",
@@ -50723,6 +50729,21 @@
       "seen_in": [],
       "title": "Sorting second-grade students  Differentiating those retained from those promoted"
     },
+    "Beech & Artopoulos, 2018": {
+      "aliases": [
+        "Beech & Artopoulos, 2018",
+        "Beech & Artopoulos (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Beech & Artopoulos, 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/比较教育研究/Argument_Wu_2026_ICECN.md"
+      ],
+      "title": "Interpreting the circulation of educational discourse across space: Searching for new vocabularies"
+    },
     "Beech & Barrenechea, 2011": {
       "aliases": [
         "Beech & Barrenechea, 2011",
@@ -50875,7 +50896,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/比较教育研究/Argument_Wu_2026_ICECN.md"
       ],
-      "title": ""
+      "title": "Global panaceas, local realities: International agencies and the future of education"
     },
     "Beech, 2015": {
       "aliases": [
@@ -78994,22 +79015,6 @@
         "Cowen, 2018a",
         "Cowen (2018a)"
       ],
-      "doi": "",
-      "identity_keys": [
-        "Cowen, 2018"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/比较教育研究/Argument_Wu_2026_ICECN.md",
-        "wiki/concepts/political-economy-geopolitics/Re-Westernisation.md"
-      ],
-      "title": ""
-    },
-    "Cowen, 2018b": {
-      "aliases": [
-        "Cowen, 2018b",
-        "Cowen (2018b)"
-      ],
       "doi": "10.1080/03050068.2017.1409554",
       "identity_keys": [
         "Cowen, 2018a"
@@ -79020,10 +79025,10 @@
       ],
       "title": "Embodied Comparative Education"
     },
-    "Cowen, 2018c": {
+    "Cowen, 2018b": {
       "aliases": [
-        "Cowen, 2018c",
-        "Cowen (2018c)"
+        "Cowen, 2018b",
+        "Cowen (2018b)"
       ],
       "doi": "10.1080/10564934.2018.1455057",
       "identity_keys": [
@@ -79034,6 +79039,22 @@
         "wiki/arguments/journal-articles/Comparative Education/Argument_Seddon_2023_CE.md"
       ],
       "title": "Reflections on Comparative Education: Telling Tales in Honor of Andreas Kazamias"
+    },
+    "Cowen, 2018c": {
+      "aliases": [
+        "Cowen, 2018c",
+        "Cowen (2018c)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Cowen, 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/比较教育研究/Argument_Wu_2026_ICECN.md",
+        "wiki/concepts/political-economy-geopolitics/Re-Westernisation.md"
+      ],
+      "title": "The warp and weft of comparative education: Time and space"
     },
     "Cowen, 2020": {
       "aliases": [
@@ -92666,7 +92687,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/比较教育研究/Argument_Wu_2026_ICECN.md"
       ],
-      "title": ""
+      "title": "Effective teaching: What's happening in my child's classroom?"
     },
     "Education Review Office, 2018": {
       "aliases": [
@@ -92681,7 +92702,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/比较教育研究/Argument_Wu_2026_ICECN.md"
       ],
-      "title": ""
+      "title": "Leading innovative learning in New Zealand schools"
     },
     "Education Scotland & The Wood Foundation, 2022": {
       "aliases": [
@@ -122962,6 +122983,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md",
+        "wiki/arguments/journal-articles/比较教育研究/Argument_Wu_2026_ICECN.md",
         "wiki/concepts/educational-technology/Study Abroad.md",
         "wiki/persons/new-zealand/John Hattie.md"
       ],
@@ -149798,7 +149820,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/比较教育研究/Argument_Wu_2026_ICECN.md"
       ],
-      "title": ""
+      "title": "What works in Nordic school policies?"
     },
     "Kremer, 2000": {
       "aliases": [
@@ -172474,7 +172496,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/比较教育研究/Argument_Wu_2026_ICECN.md"
       ],
-      "title": ""
+      "title": "Reclaiming comparative historical sociologies of education"
     },
     "McLeod et al., 2018": {
       "aliases": [
@@ -196683,7 +196705,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/比较教育研究/Argument_Wu_2026_ICECN.md"
       ],
-      "title": ""
+      "title": "A comparativist narrative of expertise: International large-scale assessments as the encyclopaedia of educational knowledge"
     },
     "Petticrew & Roberts, 2003": {
       "aliases": [
@@ -245465,7 +245487,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/比较教育研究/Argument_Wu_2026_ICECN.md"
       ],
-      "title": ""
+      "title": "Educational excellence everywhere"
     },
     "UK Parliament, 2021": {
       "aliases": [
@@ -253265,7 +253287,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/比较教育研究/Argument_Wu_2026_ICECN.md"
       ],
-      "title": ""
+      "title": "Visionär und imposant – aber auch belastbar? Eine Kritik der Methodik von Hatties „Visible Learning“"
     },
     "Wecker, 2013": {
       "aliases": [
@@ -263929,7 +263951,7 @@
         "wiki/arguments/journal-articles/比较教育研究/Argument_Wu_2026_ICECN.md",
         "wiki/concepts/political-economy-geopolitics/Community of Shared Future for Mankind.md"
       ],
-      "title": ""
+      "title": "What works may hurt: Side effects in education"
     },
     "Zheng & Tok, 2007": {
       "aliases": [
@@ -264460,7 +264482,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/比较教育研究/Argument_Wu_2026_ICECN.md"
       ],
-      "title": ""
+      "title": "Teacher mindframes from an educational science perspective"
     },
     "Zierer, 2013a": {
       "aliases": [
@@ -266348,7 +266370,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/比较教育研究/Argument_Wu_2026_ICECN.md"
       ],
-      "title": ""
+      "title": "循证教育决策如何有效？——基于对日本经验与教训的分析"
     },
     "世界银行, 1964": {
       "aliases": [
@@ -266590,6 +266612,21 @@
         "wiki/theories/sociology-of-education/Symbolic Interactionism.md"
       ],
       "title": ""
+    },
+    "伍绍杨等, 2023": {
+      "aliases": [
+        "伍绍杨等, 2023",
+        "伍绍杨等 (2023)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "伍绍杨等, 2023"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/比较教育研究/Argument_Wu_2026_ICECN.md"
+      ],
+      "title": "哪些因素对学业成就的影响最大——基于对“哈蒂排名”和PISA-TALIS的分析"
     },
     "会长, 1997": {
       "aliases": [
@@ -268437,6 +268474,21 @@
       ],
       "title": ""
     },
+    "彭正梅, 2015": {
+      "aliases": [
+        "彭正梅, 2015",
+        "彭正梅 (2015)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "彭正梅, 2015"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/比较教育研究/Argument_Wu_2026_ICECN.md"
+      ],
+      "title": "寻求教学的“圣杯”——论哈蒂《可见的学习》及教育学的实证倾向"
+    },
     "彭正梅等, 2024": {
       "aliases": [
         "彭正梅等, 2024",
@@ -268450,7 +268502,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/比较教育研究/Argument_Wu_2026_ICECN.md"
       ],
-      "title": ""
+      "title": "迈向共同的“世界文学”：论启蒙与文化辩证中的中国比较教育新使命"
     },
     "彻底关停, 2012": {
       "aliases": [

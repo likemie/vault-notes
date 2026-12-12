@@ -69,7 +69,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-06-06
-updated: 2026-12-09
+updated: 2026-12-13
 ---
 
 ---
@@ -262,3 +262,4 @@ updated: 2026-12-09
 > - [[Argument_Beech_2009_GlobalGarden|Beech (2009b)]] — 构建五位置[[Champ|场域]]流通模型，深入剖析国际组织紧迫[[Pragmatic Paradigm|实用主义]]驱动的话语截断、拉美[[Gatekeepers|守门人]]垄断机制，以及阿根廷教师翻抄商业教辅图书目录与巴阿两国实训改革瘫痪等微观实践反常形变，提出外来残枝枯萎亦改变本土生态的微生物隐喻。
 > - [[Argument_Zhou_2024_CE|Zhou and Westberg (2024)]] — 运用形变理论分析民国时期[[John Dewey|杜威]]教育思想在中国的引介，展示了实用主义哲学在近代政治激进化与战时动员下的三阶段形态转变。
 > - [[Argument_Beech_2025_CE|Beech et al. (2025)]] — 将考恩“移动即变形”接入[[Social Topology|社会拓扑学]]流形理论，阐明政策在变形与维持核心属性间的张力，并提出界定教育形式属性及其存续机制的研究议程。
+> - [[Argument_Wu_2026_ICECN|伍绍杨和彭正梅 (2026)]] — 追踪可见的学习在政策工具、学术议题与商业产品三种形态间的跨界形变，论证科学合法性底层逻辑在变形中的拓扑存续。

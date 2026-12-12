@@ -156,7 +156,7 @@ related_instruments:
 confidence: high
 status: completed
 created: 2026-05-03
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 
 ---
@@ -470,3 +470,4 @@ updated: 2026-12-12
 > - [[Argument_McKnight_2020_Discourse|McKnight and Whitburn (2020)]] — 揭示 VL 以逐字脚本化培训（禁止分享课堂故事）与多平台资本主义抽离教师智慧，以外部顺从取代民主专业判断（pp. 37–39）。
 > - [[Argument_Higgins_2016_IJRME|Higgins and Katsipataki (2016)]] — 论证工具包比较性元分析仅提供过去有效的概率指南，须依托教师专业判断与校本主动探究检验落地成效，回应民主参与质疑。
 > - [[Argument_Hardy_2023_CE|Hardy et al. (2023)]] — 基于英格兰、孟加拉国、澳大利亚与新加坡的自传式民族志，揭示复合[[Datascape|数据景观]]与“影子专业人员”（Lewis & Hartong, 2021）如何掏空教育者评价学生学习的专业能力，并提出以故事化叙事抗衡简化分数裁量（pp. 13–14）。
+> - [[Argument_Wu_2026_ICECN|伍绍杨和彭正梅 (2026)]] — 比较德、丹、北欧在引入可见的学习时关于标准化指令与教师专业判断的争论，梳理证据与专业判断结合的综合调适路径。

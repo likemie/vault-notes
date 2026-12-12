@@ -216,7 +216,7 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-05-01'
-updated: 2026-12-09
+updated: 2026-12-13
 ---
 
 ---
@@ -566,3 +566,4 @@ updated: 2026-12-09
 > - [[Argument_Brugelmann_2014_LocalPractice|Brügelmann (2014)]] — 批判循证教育对循证医学萨克特三维模型的窄化，论证大样本统计均值的极高离散度制约行政干预，确立一线教师在本土课堂的个案探究与反思性实验主体地位。
 > - [[Argument_Pant_2014_VisibleEvidence|Pant (2014)]] — 结合[[David Berliner|伯林纳]]三重复杂性界定教育元分析的描述与探索定位，通过[[Homework|家庭作业]]与[[Direct Instruction|直接教学]]案例揭示统计简化及二阶无加权敏感性，倡导打破元分析的证据垄断（pp. 134–145）。
 > - [[Argument_Ross_Morrison_2021_ECNUROE|Ross and Morrison (2021)]] — 剖析美国 ESSA 循证审查在[[Counterfactual|反事实]]强度、[[Implementation Fidelity|实施保真度]]与决策实用信息上的缺口，结合 STAT 案例论证价值排序如何改写复杂改革证据的解读。
+> - [[Argument_Wu_2026_ICECN|伍绍杨和彭正梅 (2026)]] — 比较可见的学习在八国的三种全球迁移模式与多重时间逻辑冲突，概括全球循证教育治理对教育成功标准与话语权的垄断。
