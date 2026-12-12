@@ -1,0 +1,309 @@
+/* ═══════════════════════════════════════════════════════════════
+   Flour & Terracotta Warm Editorial Palette (Obsidian Snippet)
+   Harmonizes Obsidian canvas, text, links, and all vault callouts
+   with the Quartz web redesign in both light and dark modes.
+   ═══════════════════════════════════════════════════════════════ */
+
+.theme-light {
+  --background-primary: #fffdf8;
+  --background-primary-alt: #f6efe4;
+  --background-secondary: #f3eadc;
+  --background-secondary-alt: #ebe1d2;
+  --background-modifier-border: #e5d9c8;
+  --background-modifier-border-hover: #d2c3ae;
+  --background-modifier-border-focus: #a3472b;
+
+  --text-normal: #3a322b;
+  --text-muted: #6a5f54;
+  --text-faint: #8a7d70;
+  --text-accent: #a3472b;
+  --text-accent-hover: #84361f;
+  --link-color: #a3472b;
+  --link-color-hover: #84361f;
+  --link-external-color: #4a6680;
+  --link-external-color-hover: #a3472b;
+  --interactive-accent: #a3472b;
+  --interactive-accent-hover: #84361f;
+  --h1-color: #2b241e;
+  --h2-color: #2b241e;
+  --h3-color: #2b241e;
+
+  --warm-terracotta: 163, 71, 43;
+  --warm-ochre: 175, 117, 27;
+  --warm-rust: 158, 62, 54;
+  --warm-sage: 78, 122, 86;
+  --warm-verdigris: 56, 116, 112;
+  --warm-slate: 74, 102, 128;
+  --warm-plum: 118, 76, 114;
+  --warm-umber: 116, 98, 82;
+}
+
+.theme-dark {
+  --background-primary: #241f1b;
+  --background-primary-alt: #2c2621;
+  --background-secondary: #1c1815;
+  --background-secondary-alt: #342d27;
+  --background-modifier-border: #362f29;
+  --background-modifier-border-hover: #4a4038;
+  --background-modifier-border-focus: #d97b5d;
+
+  --text-normal: #e3d9cc;
+  --text-muted: #b0a394;
+  --text-faint: #8e8173;
+  --text-accent: #d97b5d;
+  --text-accent-hover: #e69277;
+  --link-color: #d97b5d;
+  --link-color-hover: #e69277;
+  --link-external-color: #8aa8c2;
+  --link-external-color-hover: #e69277;
+  --interactive-accent: #d97b5d;
+  --interactive-accent-hover: #e69277;
+  --h1-color: #f6f1e7;
+  --h2-color: #f6f1e7;
+  --h3-color: #f6f1e7;
+
+  --warm-terracotta: 217, 123, 93;
+  --warm-ochre: 212, 160, 74;
+  --warm-rust: 214, 114, 106;
+  --warm-sage: 134, 178, 138;
+  --warm-verdigris: 116, 176, 170;
+  --warm-slate: 138, 168, 194;
+  --warm-plum: 178, 136, 174;
+  --warm-umber: 172, 152, 134;
+}
+
+/* ── 1. Terracotta: Core claims, lenses, theses, key findings ── */
+body .callout:is(
+  [data-callout="concept-lens"],
+  [data-callout="claim"],
+  [data-callout="conclusion"],
+  [data-callout="monograph-thesis"],
+  [data-callout="volume-argument"],
+  [data-callout="proposition-chain"],
+  [data-callout="argument-steps"],
+  [data-callout="finding-cards"]
+) {
+  --callout-color: var(--warm-terracotta);
+}
+
+/* ── 2. Ochre / Amber: Warrants, cautions, questions, tools, exegesis ── */
+body .callout:is(
+  [data-callout="warrant"],
+  [data-callout="warning"],
+  [data-callout="caution"],
+  [data-callout="attention"],
+  [data-callout="question"],
+  [data-callout="threat"],
+  [data-callout="factors"],
+  [data-callout="chain-link"],
+  [data-callout="exegesis"],
+  [data-callout="tension-table"],
+  [data-callout="work-line"],
+  [data-callout="volume-tools"],
+  [data-callout="monograph-tools"],
+  [data-callout="method-fit"]
+) {
+  --callout-color: var(--warm-ochre);
+}
+
+/* ── 3. Muted Rust / Crimson: Critiques, limits, failures, audits ── */
+body .callout:is(
+  [data-callout="danger"],
+  [data-callout="error"],
+  [data-callout="failure"],
+  [data-callout="fail"],
+  [data-callout="missing"],
+  [data-callout="bug"],
+  [data-callout="weakness"],
+  [data-callout="challenges"],
+  [data-callout="critique"],
+  [data-callout="critique-fatal"],
+  [data-callout="critique-data"],
+  [data-callout="critique-logic"],
+  [data-callout="critique-method"],
+  [data-callout="method-limits"],
+  [data-callout="theory-boundary"],
+  [data-callout="volume-limits"],
+  [data-callout="book-limits"],
+  [data-callout="bias-audit"],
+  [data-callout="overlap-audit"]
+) {
+  --callout-color: var(--warm-rust);
+}
+
+/* ── 4. Warm Sage / Olive: Features, boundaries, logic maps, strengths, paths ── */
+body .callout:is(
+  [data-callout="feature"],
+  [data-callout="features"],
+  [data-callout="boundary"],
+  [data-callout="logic-map"],
+  [data-callout="tip"],
+  [data-callout="hint"],
+  [data-callout="important"],
+  [data-callout="success"],
+  [data-callout="check"],
+  [data-callout="done"],
+  [data-callout="strength"],
+  [data-callout="implication"],
+  [data-callout="effect-summary"],
+  [data-callout="observation-focus"],
+  [data-callout="chapter-arc"],
+  [data-callout="chapter-roadmap"],
+  [data-callout="volume-map"],
+  [data-callout="volume-contribution"],
+  [data-callout="person-network"],
+  [data-callout="sample-panel"],
+  [data-callout="pathways"],
+  [data-callout="software-impl"],
+  [data-callout="theory-stance"],
+  [data-callout="goal"]
+) {
+  --callout-color: var(--warm-sage);
+}
+
+/* ── 5. Warm Verdigris / Pine Teal: Abstracts, methods, instruments, data ── */
+body .callout:is(
+  [data-callout="abstract"],
+  [data-callout="summary"],
+  [data-callout="tldr"],
+  [data-callout="index-list"],
+  [data-callout="index-table"],
+  [data-callout="method-panel"],
+  [data-callout="method-scope"],
+  [data-callout="method-stack"],
+  [data-callout="monograph-method"],
+  [data-callout="design-notation"],
+  [data-callout="synthesis-model"],
+  [data-callout="effect-table"],
+  [data-callout="result-reading"],
+  [data-callout="instrument-profile"],
+  [data-callout="event-context"],
+  [data-callout="actor-grid"],
+  [data-callout="assumptions"],
+  [data-callout="proc"],
+  [data-callout="stat-cards"],
+  [data-callout="quad-grid"],
+  [data-callout="taxonomy"],
+  [data-callout="volume-structure"],
+  [data-callout="mechanism-map"],
+  [data-callout="influence-path"],
+  [data-callout="term"]
+) {
+  --callout-color: var(--warm-verdigris);
+}
+
+/* ── 6. Warm Slate Ink: Info, policy, profiles, maps, structured tables ── */
+body .callout:is(
+  [data-callout="info"],
+  [data-callout="todo"],
+  [data-callout="note"],
+  [data-callout="opportunity"],
+  [data-callout="ref-table"],
+  [data-callout="meta-table"],
+  [data-callout="framework-table"],
+  [data-callout="matrix-table"],
+  [data-callout="row-contrast"],
+  [data-callout="compare-table"],
+  [data-callout="prop-table"],
+  [data-callout="construct-table"],
+  [data-callout="seq-table"],
+  [data-callout="policy-context"],
+  [data-callout="policy-design"],
+  [data-callout="ethical-code"],
+  [data-callout="ethical-pyramid"],
+  [data-callout="interview-guide"],
+  [data-callout="instrument-items"],
+  [data-callout="search-protocol"],
+  [data-callout="coding-protocol"],
+  [data-callout="coding-frame"],
+  [data-callout="evidence-grid"],
+  [data-callout="evidence-grid-a"],
+  [data-callout="evidence-grid-b"],
+  [data-callout="evidence-scope"],
+  [data-callout="book-argument-map"],
+  [data-callout="book-synthesis"],
+  [data-callout="textbook-overview"],
+  [data-callout="knowledge-map"],
+  [data-callout="cross-chapter"],
+  [data-callout="monograph-profile"],
+  [data-callout="volume-profile"],
+  [data-callout="person-profile"],
+  [data-callout="method-position"],
+  [data-callout="theory-position"],
+  [data-callout="theory-use"],
+  [data-callout="frames-ref"],
+  [data-callout="indicators"],
+  [data-callout="timeline"],
+  [data-callout="timeline-compact"],
+  [data-callout="dev-timeline"],
+  [data-callout="entry-map"],
+  [data-callout="axis"],
+  [data-callout="col-l"],
+  [data-callout="col-r"]
+) {
+  --callout-color: var(--warm-slate);
+  --timeline-rgb: var(--warm-slate);
+}
+
+/* ── 7. Warm Plum / Aubergine: Definitions, examples, formulas, debates ── */
+body .callout:is(
+  [data-callout="def"],
+  [data-callout="example"],
+  [data-callout="faq"],
+  [data-callout="help"],
+  [data-callout="formula"],
+  [data-callout="formula-set"],
+  [data-callout="formula-step"],
+  [data-callout="math-principle"],
+  [data-callout="ma-table"],
+  [data-callout="theory-components"],
+  [data-callout="debates"],
+  [data-callout="tension"],
+  [data-callout="dimension"],
+  [data-callout="dual-header"],
+  [data-callout="moderator-summary"],
+  [data-callout="thought-timeline"],
+  [data-callout="contribution-map"],
+  [data-callout="chapter-index"],
+  [data-callout="line-a"],
+  [data-callout="line-b"],
+  [data-callout="line-c"],
+  [data-callout="line-d"],
+  [data-callout="line-e"]
+) {
+  --callout-color: var(--warm-plum);
+}
+
+/* ── 8. Warm Umber / Parchment Taupe: Citations, quotes, cases, contrast ── */
+body .callout:is(
+  [data-callout="quote"],
+  [data-callout="cite"],
+  [data-callout="citation-card"],
+  [data-callout="case"],
+  [data-callout="contrast-table"],
+  [data-callout="fit-grid"],
+  [data-callout="voice"],
+  [data-callout="lessons"],
+  [data-callout="decisions"],
+  [data-callout="designs"],
+  [data-callout="phase"],
+  [data-callout="step"],
+  [data-callout="layer"],
+  [data-callout="spectrum"],
+  [data-callout="continuum"],
+  [data-callout="interdependence"],
+  [data-callout="chapter-question"]
+) {
+  --callout-color: var(--warm-umber);
+}
+
+/* Warm parchment surfaces for citation/case/warrant in light mode */
+.theme-light .callout:is([data-callout="citation-card"], [data-callout="case"], [data-callout="warrant"]) {
+  --ac-paper: #faf4ea;
+  --ac-hair: #dfd3c0;
+  --ac-edge: #9c8873;
+  --fdc-accent: #746252;
+  --ccl-accent: #746252;
+  --wr-accent: #af751b;
+  --wr-steel: #8f6b3e;
+}
