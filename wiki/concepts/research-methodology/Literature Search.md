@@ -135,7 +135,7 @@ related_theories:
 confidence: high
 status: active
 created: 2026-06-21
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 
 ---
@@ -404,7 +404,7 @@ updated: 2026-12-12
 
 > [!claim] [[Argument_Verger_2019_Discourse|Verger et al. (2019)]]
 > **商业索引库与英语发表偏向限制证据代表性** 在针对测试问责（[[Test-Based Accountability|TBA]]）全球扩散的[[Systematic Review|系统综述]]中，文献检索主要依托 Scopus 等商业数据库并局限于英语同行评审文献。这种检索边界虽然保障了纳入文献的方法学基准，但也使得广大非英语国家（如拉美、南欧）的本土经验以及未被国际引文数据库收录的发展中国家实证证据处于边缘地位，对综述结论的全球适用性与普适推广构成了结构性制约。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 252)]]
->
+
 > [!claim] [[Argument_DeJong_2024_SHE|de Jong & del Junco (2024)]]
 > **跨国职称[[Heterogeneity|异质性]]下的宽口径检索与引文滚雪球补检** 针对[[Professional Support Staff|专业支持人员]]称谓分散且跨国职称差异显著的高教研究领域，直接穷举具体岗位名称往往难以保证查全率。[[Argument_DeJong_2024_SHE|de Jong & del Junco (2024)]] 以宽口径布尔检索式覆盖科学引文核心数据库（Web of Science, WoS）与 Scopus；在标题摘要初筛仅保留少量核心文献后，转而依托多轮前后向引文滚雪球追踪直至饱和，补回大量未命中初始检索词的关键研究，并进一步测试替代词条与细分岗位职称以核验盲区；同时明确仅检索英语索引学术出版物、排除灰色文献与实务报告的边界（pp. 1045–1046, 1060）。
 

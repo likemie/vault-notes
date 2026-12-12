@@ -53,7 +53,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-08-24
-updated: 2026-10-29
+updated: 2026-12-13
 ---
 
 ---
@@ -110,6 +110,7 @@ updated: 2026-10-29
 > - **剪补检验结果** 剪补算法估计缺失研究数为 **$k_{\text{miss}} = 0$**（未识别到任何需剪除或填补的不对称研究）；
 > - **校正效应量对比** 填补前后二阶效应量点估计值与 95% [[Confidence Interval\|置信区间]]完全一致（$ES = 0.71, 95\%\text{ CI} = [0.55, 0.87]$）；
 > - **结论推导** 与经典[[Fail-Safe N\|失安全系数]]（$N_{\text{fs}} = 4954$）及 Egger 线性回归（$t = 2.08, p = .05$）相互印证，确凿证实合作学习对学生学习产出的中等促进效应具有高度稳健性，不存在[[Publication Bias\|发表偏倚]]威胁。[[Argument_Gungor_2026_CP\|(Güngör et al., 2026, pp. 6–8)]]
+
 > [!example] [[Argument_Erdem_2026_SHE\|Erdem et al. (2026)]] 高等教育[[Problem-Based Learning\|问题本位学习]]二阶元分析偏倚检验
 > 在问题本位学习高等教育二阶[[Meta-analysis\|元分析]]中，作者综合运用剪补法对 47 个[[Effect Size\|效应量]]进行偏倚检验：
 > - **剪补检验结果** 剪补算法估计需在均值左侧补入 **$k_{\text{miss}} = 6$** 个负或小效应研究；

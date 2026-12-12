@@ -238,11 +238,11 @@ updated: 2026-12-13
 > [!tension|notitle] 核心张力一：[[Scaffolding|认知脚手架]]信息 vs [[Behaviorism|行为主义]]刺激—反应纠错回路
 > - **形成性认知对话立场（蓝方）** 强调反馈是围绕目标、当前水平与未来行动展开的双向信息流，服务于深层概念理解与自我调节能力建构（Hattie & Timperley, 2007; [[Argument_Fredens_2015_Paideia|Fredens, 2015]]）。
 > - **行为主义技术[[Analytical Stance|批判立场]]（红方）** 批评者指出[[Technical Rationality|技术理性]]将反馈降格为消除偏差的操作性强化工具，忽视了复杂文化背景与学习者寻求生存意义的[[Intentionality|意向性]]诉求（[[Argument_Nielsen_2021_NordPsych|Nielsen & Klitmøller, 2021a, pp. 13–15]]）。
->
+
 > [!tension|notitle] 核心张力二：宏观普适高效宣称 vs 异质分布与负效应现实
 > - **普适强效证据立场（蓝方）** 《[[Visible Learning|可见的学习]]》综合赋予反馈 $d = 0.73$（早期 $0.79$）的高[[Effect Size|效应量]]，列为所有教学干预中最强有力的关键要素之一（Hattie, 2009）。
 > - **文献细读与[[Heterogeneity|异质性]]批判（红方）** 细读核查揭示支撑样本的 92% 存在严重[[Construct|构念]]错位，唯一契合的研究效应仅为 $0.38$ 且存在 38% 负效应，单一均值抹平了关键情境与实施质量差异（[[Argument_Nielsen_2021_NordPsych|Nielsen & Klitmøller, 2021a]]; [[Argument_Wiliam_2019_ERE|Wiliam, 2019]]）。
->
+
 > [!tension|notitle] 核心张力三：双向教学对话 vs 逆向数据捕获与集权监控
 > - **师生教学相遇立场** 传统教学论与对话教育学主张反馈发生在师生与客观文化相遇的公共[[Champ|场域]]中，教师作为文化中介引导学生反思与成长（Biesta, 2013; [[Argument_Rømer_2018_EPT|Rømer, 2018]]）。
 > - **控制论逆向数据捕获批判（[[Argument_Rømer_2018_EPT|Rømer, 2018, pp. 9–10]]）** 罗默指出，[[John Hattie|哈蒂]]将反馈定义为“由学生流向教师”实质构建了逆向数据捕获机制：演绎维度依循[[Operationalization|操作化]]指标规范学生行为，归纳维度提取学生内部认知参数以调整干预技术；逐级数据上收最终构筑起贯穿课堂、学校至跨国组织的集权化[[Panopticism|全景敞视]]治理架构。

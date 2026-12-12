@@ -484,29 +484,29 @@ updated: 2026-12-13
 > [!tension] 核心张力一：评价性[[Professional Judgment|专业判断]] vs 机械教学法清单（[[Neo-Taylorism|新泰勒主义]]）
 > - **评价性专业判断立场（蓝方）** Hattie 与支持者强调 VL 倡导教师在具体课堂情境中扮演证据解释者，依据学生即时反馈动态调整教学（DIE 循环），防止将证据异化为静态操作指南。[[Argument_Hattie_2015_SOTLP|(Hattie, 2015a, p. 81)]]
 > - **新泰勒主义[[Analytical Stance|批判立场]]（红方）** 批评者指出行政部门与商业机构常将 VL 异化为可量化考核的操作清单，以[[Effect Size|效应量]]排名规训教师日常教学，剥夺专业自主权。[[Argument_Eacott_2019_IJLE|(Eacott, 2019, pp. 777–778)]]
-> 
+
 > [!tension] 核心张力二：通用效应量跨情境概括 vs 学科与知识层次[[Heterogeneity|异质性]]
 > - **通用效应量汇总立场（蓝方）** 主张通过大样本[[Meta-analysis|元分析]]提炼跨学科、跨学段的通用[[Effective Teaching|有效教学]]规律，为资源配置与教研重点提供概率性指引。[[Argument_Hattie_2005_ACER|(Hattie, 2005, p. 16)]]
 > - **知识形态异质性批判立场（红方）** 批评者指出元分析混淆了表层事实记忆与深层概念建构，掩盖了不同学科独特的认知规律与情境异质性。[[Argument_Qvortrup_2015_Paideia|(Qvortrup, 2015, pp. 29–33)]]
->
+
 > [!tension] 核心张力三：宏观合成证据权威 vs [[Metascience|元科学]]审计下的[[Reproducibility Crisis|可复现性危机]]
 > - **合成证据权威立场（蓝方）** 主张即使底层元分析存在个别瑕疵或历史人工录入偏差，数亿样本与上千项元分析的整体模式仍能稳定揭示“教师激活优于被动促进”等[[CORE Education|核心教育]]规律。[[Argument_Hattie_2010_NZJES|(Hattie, 2010, pp. 88–92)]]
 > - **元科学与计量统计解构立场（红方）** [[Christof Wecker|韦克尔]]（[[Argument_Wecker_2016_ZfE|Wecker et al., 2016]]）、伯杰龙与里瓦尔（[[Argument_Bergeron_2017_MJE|Bergeron & Rivard, 2017]]）以及卡尔门达尔（[[Argument_Kalmendal_2025_PsyArXiv|Kalmendal et al., 2025]]）等团队实证指出，VL 面临系统性的底层数理与方法学崩溃：两级[[Fixed-Effect Model|固定效应]]代数等价性被 93% 的文献重叠摧毁，存在[[Standard Error|标准误]]混淆导致 10 倍虚增的低级计算错误；[[Common Language Effect Size|普通语言效应量]]汇报负概率，受控模拟证实三类有效公式对同一数据得出完全相反排名，相关换算在解释仅 3.85% 方差下即可虚构出达到 0.40 关节点的假象；全库仅 19% 满足 [[PICO Framework|PICO]] 标准，27% 混杂不可[[Commensuration|通约]]设计，44% 效应量无引证支持且复现率低于 1%，在科学上完全不可行。[[Argument_Wecker_2016_ZfE|(Wecker et al., 2016, pp. 24–34)]]; [[Argument_Bergeron_2017_MJE|(Bergeron & Rivard, 2017, pp. 237–246)]]; [[Argument_Kalmendal_2025_PsyArXiv|(Kalmendal et al., 2025, pp. 1, 14–19)]]
->
+
 > [!tension] 核心张力四：客观中立的实证科学 vs 政商利益结盟与财政紧缩修辞
 > - **中立[[Research Synthesis|证据综合]]立场（蓝方）** 倡导者坚称 VL 是超越意识形态的纯学术研究，旨在为政策制定者提供关于“什么有效”的客观概率指引，帮助学校将有限资源集中投入到高效应量领域。[[Argument_Hattie_2010_NZJES|(Hattie, 2010, pp. 86–88)]]
 > - **政治经济学批判立场（红方）** 批判学者指出 VL 与商业出版资本（世哲/[[Corwin Press|考文出版社]]）及咨询公司深度绑定，学者通过专营品牌抽取高额劳务报酬；全书异乎寻常地高频提及[[Class Size|班级规模]]（95 次 vs. [[Self-reported Grades|自我报告成绩]] 6 次），对经典研究实施断章取义的失真提取，精准迎合了新自由主义政府削减公立教育生均预算、推卸财政责任的治理诉求。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, pp. 30–33)]]
->
+
 > [!tension] 核心张力五：微观[[School Effectiveness|学校效能]]（校内教师改进）vs 宏观社会不平等（70%–80% 生源方差）
 > - **微观可控效能立场（蓝方）** [[John Hattie|哈蒂]]坚持将[[Research Scope|研究范围]]界定在教育者可控的校内因素，主张教师教学效能占 30% 系统方差，是政策能够直接干预的最大枢纽，不应因校外社会因素巨大而陷入无所作为的虚无主义。[[Argument_Hattie_2010_NZJES|(Hattie, 2010, pp. 88–90)]]
 > - **结构不平等批判立场（红方）** [[Ivan Snook|斯努克]]等人指出实证显示 70%–80% 校际方差取决于生源构成与阶层背景，混淆校内相对变异与校际绝对差异犯下了严重的[[Category Mistake|范畴谬误]]，选择性屏蔽校外现实极易沦为政府削减教育经费、将社会不平等转嫁给一线教师的技术官僚武器。[[Argument_Snook_2009_NZJES|(Snook et al., 2009, pp. 97–99)]] 格雷斯亦指出排除非学校因素制造了单靠教学即可消解不平等的还原主义幻想，成为政策制定者推卸治理贫困责任的便利挡箭牌。[[Argument_Grace_2010_NZJES|(Grace, 2010, pp. 90–91)]]
->
+
 > [!tension] 核心张力六：形式化思维技能训练 vs 教学论教化实质内容（[[Didaktik]] / [[Bildung]]）
 > - **形式化技能综合立场（蓝方）** 哈蒂将学习形式化区分为表层知识、深层思维与理论建构三层级，聚焦跨学科通用思维技能与[[Learning Strategies|学习策略]]的效应量提炼，认为教学内容主要充当策略训练的载体。[[Argument_Hattie_2005_ACER|(Hattie, 2005)]]
 > - **欧陆教学论与教化批判立场（红方）** [[Ewald Terhart|特哈特]]指出哈蒂完全抽空了德国教学论传统的教化（[[Bildung]]）实质，全书课程章节完全缺失对学科教育学意义与教学内容选择正当性的反思（“实质内容何在”），沦为形式化分科教学法的效应量罗列。[[Argument_Terhart_2011_JCS|(Terhart, 2011, pp. 430–431)]]
 >
 > **英美与欧陆教学论对话（中介视角）** 萨尔比耶夫斯卡指出，可见学习的理论价值在于将长期受激进建构主义主导的英语世界教育政策，重新拉回学生、教师与教学内容三位一体的[[Didactic Triangle|经典教学三角]]（Didactic Triangle），为英美经验实证与欧陆教学论（Didaktik）架设了沟通桥梁。[[Argument_Sarbiewska_2019_KiW|(Sarbiewska, 2019, pp. 119–120)]]
->
+
 > [!critique] 外部学术批评导览
 > - **批评系统入口** 完整的方法论、教学论、教育哲学与政策商业化批评详见专用条目 [[Critiques of Visible Learning]]。
 > - **方法学与社会结构首发批判** 斯努克等人指出[[Meta-meta-analysis|二阶元分析]]缺乏底层质控、阿司匹林反例[[Falsification|证伪]] 0.40 截断值、排除 70%–80% 生源方差，以及政策制定者对班级规模与[[Performance Pay|绩效工资]]的误用。[[Argument_Snook_2009_NZJES|(Snook et al., 2009)]]

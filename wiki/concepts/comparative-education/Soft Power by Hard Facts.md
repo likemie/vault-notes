@@ -66,7 +66,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-12
-updated: 2026-11-19
+updated: 2026-12-13
 ---
 
 ---
@@ -176,10 +176,10 @@ updated: 2026-11-19
 > >
 > > - **新制度主义（[[World Society Theory\|World Culture Theory]]）** 强调全球硬事实促成跨国政策脚本的同构与趋同。
 > > - **比较政策学者（[[Argument_Steiner-Khamsi_2024_CE\|Steiner-Khamsi, Martens, et al., 2024]]）** 实证指出主权国家在议程设置阶段借用硬事实化解国内政治冲突（[[Externalization\|外化]]机制），但在法定行政法令出台阶段实施高达 95% 的引文清洗，展现出主权过滤自决。
->
+
 > [!critique] 外部批评
 > - **全球南方知识自主性受挫** 批判发展学者指出，硬事实高度由华盛顿与巴黎总部精英垄断，全球南方借款国被迫接受统一的量化指标，本土智库与学者的自主政策[[Knowledge Production\|知识生产]]遭到严重边缘化。
->
+
 > [!warning] 适用局限
 > 该概念专用于解释缺乏硬性法律强制管辖权的跨国或多边治理场景；在主权国家内部具有直接命令与财政支配权的一体化行政体系中，权力运作主要依托硬法规制与官僚指令，无需借道硬事实迂回施展[[Soft Power\|软权力]]。
 

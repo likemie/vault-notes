@@ -49,7 +49,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-08
-updated: 2026-11-19
+updated: 2026-12-13
 ---
 
 ---
@@ -110,7 +110,7 @@ updated: 2026-11-19
 
 > [!claim] [[Argument_Zheng_2023_ShanghaiSanlian_Ch01|郑雅君 (2023)]]
 > **重点大学场域中课余实践的战略化筹码竞逐** 中国顶尖高校学生在面临就业市场化竞争时，普遍将寒暑假实习、跨学科项目与高端社团活动视作决定出路的关键筹码。学生对日常生活的组织呈现出高度的规划理性，课余时间被精细分割并投入于能够为简历直接加分的活动之中。[[Argument_Zheng_2023_ShanghaiSanlian_Ch01|(郑雅君, 2023, pp. 76–78)]]
->
+
 > [!claim] [[Argument_Zheng_2023_ShanghaiSanlian_Ch04|Zheng, Y.]]
 > **双轨精力预算与课外履历资本的高强度配置** [[Yajun Zheng|郑雅君]]（[[Argument_Zheng_2023_ShanghaiSanlian_Ch04|2023, 第四章]]）实证剖析了[[Goal-Controlled Mode|目标掌控]]者在微观生活组织中践行履历经济学的策略机制：学生将精力清晰区隔为学业门槛与课外履历双轨，在确保绩点越过初赛安全线的前提下，实行严格的边际精力控制，主动将高达 80% 的生理与心理能量向课外名企实习、社团核心岗位与跨界行业交往倾斜，借由多段高含金量履历丰满抽象的学生形象，以此锻造相对就业力与[[Performance Capital|表现性资本]]。
 

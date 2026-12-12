@@ -95,7 +95,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-29
-updated: 2026-12-09
+updated: 2026-12-13
 ---
 
 ---
@@ -262,3 +262,4 @@ updated: 2026-12-09
 > - [[Argument_Mitter_2009_Europe|Mitter (2009)]] — 米特深入梳理欧洲比较教育学跨越两个世纪的学统演进，揭示[[Wilhelm Dilthey|狄尔泰]]精神科学传统如何深刻塑造德语[[Allgemeine Pädagogik|普通教育学]]母体，并构成了欧洲文化主义学统抵抗纯量化[[Positivism|实证主义]]的理论源泉（pp. 88–89, 93–94）。
 > - [[Argument_Larsen_2019_EducSci|Larsen (2019)]] — 承继德意志精神科学与教化传统，批判可见学习将教育降解为透明绩效测度的技术主义偏向，确立教育作为自足自主的人文反思根基（pp. 8–10）。
 > - [[Argument_Ertl_2006_ORE|Ertl (2006)]] — 对比精神科学教育学（*Geisteswissenschaftliche Pädagogik*）与经验教育研究的范式分歧，揭示德国应对 PISA 冲击过程中精神科学传统被实证[[Output-Oriented Governance|产出导向治理]]制度性替代的历程。
+> - [[Argument_Peng_2015_RED|彭正梅 (2015)]] — 借特奥多尔·利特的精神科学教育学实践观与布雷钦卡实证纲领对照，揭示技术性目的—手段图示对儿童自主性与人际教育互动的破坏风险。

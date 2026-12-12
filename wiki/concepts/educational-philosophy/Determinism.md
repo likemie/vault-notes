@@ -69,7 +69,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-09
-updated: 2026-12-07
+updated: 2026-12-13
 ---
 
 ---
@@ -150,7 +150,7 @@ updated: 2026-12-07
 
 > [!claim] [[Keith Morrison|Morrison, K.]]
 > **非线性混沌与超越简单决定论判定** [[Complexity Theory|复杂性理论]]彻底打破了经典[[Positivism|实证主义]]小因小果、大因大果的线性决定论假定；教育系统作为复杂适应系统，虽然其底层互动仍遵循反馈回路等确定性机制，但由于对初始条件的极度敏感与自组织涌现，导致系统在整体层面表现出长程不可预测性，宣告了机械线性因果决定的终结。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01|(Morrison, 2002 via Cohen et al., 2011, Ch. 1, pp. 29–31)]]
->
+
 > [!claim] [[Argument_Biesta_2010_SPE|Biesta (2010)]]
 > **封闭决定论系统与教育开放符号系统的鸿沟** 循证教育围绕“什么有效”展开的多数讨论预设了封闭决定论系统的机械因果观，然而人类互动领域恰恰属于例外。教育系统在结构上属于开放、非决定论的递归符号系统：师生依托意义与诠释互动，干预与效果之间至多存在非线性、概率性的联系（效力缺陷），学校中显现的可预测秩序源于缩减行动选项的[[Complexity Reduction|复杂性化简]]。[[Argument_Biesta_2010_SPE|(Biesta, 2010, pp. 496–498)]]
 

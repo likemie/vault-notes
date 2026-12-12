@@ -116,7 +116,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-26
-updated: 2026-12-07
+updated: 2026-12-13
 ---
 
 ---
@@ -278,7 +278,7 @@ updated: 2026-12-07
 >
 > > [!axis] [[Evidence-Based Education|循证教育]]的技术主义挪用与杜威探究假设论的抵抗
 > > 21 世纪初循证教育兴起后，[[John Hattie|哈蒂]]在《[[Visible Learning|可见的学习]]》中引用杜威名言，承认实证研究只为明智解决问题提供假设（Hattie, 2008, p. 147）；但[[Ivan Snook|斯努克]]等学者指出，官僚将宏观[[Effect Size|效应量]]直接转化为指导一线教学的强制性操作指令与考核工具（如强推[[Performance Pay|绩效工资]]与否定小班价值），在实践中彻底违背了杜威反教条的探究哲学，把情境化假设[[Alienation|异化]]为了规训教师的技术主义专制（[[Argument_Snook_2009_NZJES|Snook et al., 2009, pp. 93, 104]]；[[Argument_Hattie_2010_NZJES|Hattie, 2010, pp. 88–91]]）。[[Thomas Aastrup Rømer|托马斯·罗默]]进一步从杜威经验与判断力哲学出发指出，哈蒂对被动性（passivity）的排斥背离了杜威关于经验由主动行动与被动承受（undergoing）辩证构成的论断，斩断了想象力向外部环境开放的通道，实质上将杜威强调的批判性判断矮化为缺乏想象力的机械评价（[[Argument_Rømer_2018_EPT|Rømer, 2018, p. 8]]）。
->
+
 > [!critique] 批评索引
 > - [[Argument_Darwish_2009_Queens|Darwish (2009)]] — 指出纯粹的杜威[[Pragmatic Paradigm|实用主义]]若缺乏对社会政治结构不公的批判与解决压迫的实践（[[Praxis]]）承诺，仍可能被去政治化为形式上的课程活动。
 > - [[Argument_Schulte_2009_EncuentrosEducacion|Schulte (2009)]] — 记录1950年代中国教育界对杜威自然主义、[[Pragmatic Paradigm|实用主义]]及所谓“反科学”立场的批判。

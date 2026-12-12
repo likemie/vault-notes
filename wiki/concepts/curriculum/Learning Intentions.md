@@ -176,7 +176,7 @@ updated: 2026-12-13
 
 > [!claim] [[Argument_Knudsen_2017_NordSTEP|Knudsen (2017)]]
 > **目标原子化割裂与长周期评价转向** [[John Hattie|哈蒂]]反思承认一线教学对学习意图存在严重的程序化误用，常被切碎为孤立、机械的单堂课低阶技术任务清单，极易压抑学生的求知好奇心并引发过度频繁测验；为此主张将评价重心转向以 10 至 12 周为周期、展现整体卓越范例的[[Success Criteria|成功标准]]。[[Argument_Knudsen_2017_NordSTEP|(Knudsen, 2017, pp. 256–257)]]
->
+
 > [!claim] [[Argument_McKnight_2020_Discourse|McKnight and Whitburn (2020)]]
 > **职前教师的身体规训与白板模板固化** 麦克奈特（Lucinda McKnight）与惠特伯恩（Ben Whitburn）基于数百名澳大利亚职前教师在数百所实习学校的反馈指出，部分学校将学习结果模板永久雕刻或印刷在教室白板上，管理层严禁职前教师以其他方式开课，要求其一踏入教室便必须立即走向黑板写下学习意图。这一规训不仅控制了教师的课堂身体动作，更殖民了教师的表演性教学想象，使其与学生一并成为被凝视的对象。[[Argument_McKnight_2020_Discourse|(McKnight & Whitburn, 2020, pp. 35, 39–40)]]
 

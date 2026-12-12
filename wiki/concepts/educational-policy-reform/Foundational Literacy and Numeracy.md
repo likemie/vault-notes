@@ -60,7 +60,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-10
-updated: 2026-12-07
+updated: 2026-12-13
 ---
 
 ---
@@ -114,7 +114,7 @@ updated: 2026-12-07
 
 > [!concept-proposition] 命题一｜基础读写算指标的普世化排斥了本土文化与多元学习传统
 > **普世基准与认知殖民** 该命题揭示了国际组织如何通过将基础学习极简窄化为可计量的读写算指标，在推广西方中心主义教育模型的同时，系统性削弱受援国多[[Metacognition|元认知]]传统的合法性。
->
+
 > [!claim] [[Argument_Santos_Silova_2026_Discourse|Santos and Silova (2026)]]
 > **极简测量对本土认识论的排斥机制** 桑托斯与西洛娃（[[Argument_Santos_Silova_2026_Discourse|Santos & Silova, 2026]]）结合学者施魏斯弗思（[[Michele Schweisfurth]]）的批判指出，国际组织在应对学习危机时，习惯性将干预重点锁定于基础学习（读写与算术）以及教学监控数据，使读写算成为凌驾于艺术素养、社会情感技能与本土文化需求之上的绝对标准。这种建立在普世通约假设上的量化操作，实际上将西方特定的现代性认知模式奉为唯一准绳，抹杀了全球南方社区深厚的口述文化、地方性生产智慧与独特的认识论形态；受援国教师被迫在课堂上机械遵从外部输入的读写算考评程序，导致教育系统在追逐单维指标达标的过程中，丧失了培养健全人格与维系本土文化根脉的深层功能。[[Argument_Santos_Silova_2026_Discourse|(Santos & Silova, 2026, pp. 670–671)]]
 

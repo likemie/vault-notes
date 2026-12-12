@@ -1585,6 +1585,36 @@ def check_quartz_safety(path: Path, text: str, issues: List[Issue]) -> None:
         # Allow explicit schema note for script path; still warn, not error.
         issues.append(Issue("WARN", rel(path), f"absolute local path found: {val}", line=line_of_pos(text, m.start()), code="LOCAL_PATH"))
 
+    # Unseparated consecutive callouts at the same (or shallower) quote depth
+    # get swallowed as plain text inside the preceding blockquote in both Obsidian and Quartz.
+    in_fence = False
+    in_quote_depth = 0
+    for i, line in enumerate(text.splitlines(), 1):
+        stripped = line.strip()
+        if stripped.startswith("```"):
+            in_fence = not in_fence
+            in_quote_depth = 0
+            continue
+        if in_fence:
+            continue
+        m_q = re.match(r"^(\s*(?:>\s*)+)", line)
+        if not m_q:
+            in_quote_depth = 0
+            continue
+        depth = m_q.group(1).count(">")
+        m_co = re.match(r"^\s*(?:>\s*)+\[!([A-Za-z0-9_-]+)", line)
+        if m_co and in_quote_depth >= depth:
+            issues.append(
+                Issue(
+                    "ERROR",
+                    rel(path),
+                    f"连续 callout [!{m_co.group(1)}] 与上一引用块之间缺少空行，会被解析为普通文本；请在其前插入真正空行（或嵌套时增加一层 >）",
+                    line=i,
+                    code="UNSEPARATED_CALLOUT",
+                )
+            )
+        in_quote_depth = depth
+
 
 _ALIAS_TITLE_MAPS_CACHE: Dict[int, Tuple[Dict[str, str], Dict[str, Set[str]]]] = {}
 

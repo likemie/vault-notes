@@ -95,7 +95,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-13
-updated: 2026-12-07
+updated: 2026-12-13
 ---
 
 ---
@@ -201,7 +201,7 @@ updated: 2026-12-07
 
 > [!claim] Morrison (2011) & Kuhn (2002)
 > **控制变量恒常在涌现世界中属于逻辑悖论** 受控实验假定可以隔离单一[[Independent Variable|自变量]]而保持环境条件恒常不变。然而在持续涌现的开放生态中，“保持变量恒定”在本体论上不仅无法达成，更极具误导性，孤立识别因果效应的努力背离了实在的复杂性本质。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01|(Cohen et al., 2011, pp. 28, 30)]]
->
+
 > [!claim] [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]]
 > **社会结构涌现与封闭实验的失效** 人类作为具有语义、反思与社会重构能力的行动者，衍生出超越生物层级的涌现性质；社会结构拥有无法还原为个体行动总和的因果力量（“军队不只是士兵的复数”），且总是预先存在，加上人的意志、习惯与意义互动，使人工稳定变量以制造封闭系统的教育随机对照试验难以成立。[[Argument_Wrigley_2019_ERE|(Wrigley & McCusker, 2019, p. 113)]]
 

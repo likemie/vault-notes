@@ -65,7 +65,7 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-09-12'
-updated: 2026-11-03
+updated: 2026-12-13
 ---
 
 ---
@@ -157,7 +157,7 @@ updated: 2026-11-03
 
 > [!claim] Langer, Tripney, & Gough (2016) / [[Argument_Torres_2022_KMModels\|Torres (2022b)]]
 > **六大因果机制的非充分性与协同整合** 仅靠“沟通可及”（如将报告改写为政策摘要）无法确保证据知情决策的发生。如果决策者缺乏解读实证研究的方法素养（缺乏能力 Skills），或者面临紧迫的政治问责压力而排斥反直觉的学术结论（缺乏认同 Agreement 与动机 Motivation），抑或行政体制内并未规定重大决策必须附带证据综述报告（缺乏结构规程 Structure），证据依然会被边缘化。唯有将意识、认同、技能、沟通、互动与结构六大机制立体嵌套，才能为决策者营造实质性的循证[[Deliberative Space|审议空间]]。[[Argument_Torres_2022_KMModels\|(Torres, 2022b, pp. 46–47)]]
->
+
 > [!claim] [[Argument_Steiner-Khamsi_2024_UNESCO|Steiner-Khamsi, Faul, et al. (2024)]]
 > **常设转化网络对证据知情决策的制度化支撑** [[UNESCO|联合国教科文组织]]全球教育研究利用战略审查通过跨部门治理对比指出，证据知情决策的持续发生高度依赖常设性转化基础设施。世界卫生组织于 2005 年发起的[[EVIPNet|证据知情政策网络]]（EVIPNet）确立了全球与本土垂直贯通的双层架构：在总部制定高质量[[Research Synthesis|证据综合]]准则，而在各成员国内部设立由本土专业团队运营的国家知识转化平台（[[Research Translation|Knowledge Translation]] Platforms, KTPs），通过将实证审查制度化嵌入法规流程与长效监测机制，有效化解了单向知识推送导致的政策采纳障碍，为全球公共治理推进证据知情决策提供了成熟的组织架构样板。[[Argument_Steiner-Khamsi_2024_UNESCO|(Steiner-Khamsi, Faul, et al., 2024, pp. 36–37, 48–49)]]
 

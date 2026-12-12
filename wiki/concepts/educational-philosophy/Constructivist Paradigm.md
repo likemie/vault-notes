@@ -122,7 +122,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-30
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 
 ---
@@ -338,4 +338,5 @@ updated: 2026-12-12
 > - [[Argument_VonOlberg_2014_GeneralDidactics|von Olberg (2014)]] — 指出哈蒂在表层、深层与概念三层认知模型中吸纳建构主义，将其确立为教学的最高目标而非唯一学习路径（pp. 57–58）。
 > - [[Argument_Demantowsky_Waldis_2014_HistoryEducation|Demantowsky and Waldis (2014)]] — 剖析历史课堂中历史建构主义（*historia rerum gestarum*）与历史客观主义的无意识碰撞，主张通过叙事表达公开协商历史前设（p. 110）。
 > - [[Argument_Wu_Peng_2025_RED|伍绍杨和彭正梅 (2025)]] — 运用[[Layered Abstraction Framework|分层抽象框架]]整合学习科学两种话语，指出建构主义协作探究须以基础技能自动化为前提，方能在深度学习阶段发挥作用。
+> - [[Argument_Peng_2015_RED|彭正梅 (2015)]] — 阐释哈蒂将建构主义定性为学习论而非教学论的批评，以及结合波普尔三个世界提出的“教学主义的建构主义”整合路径。
 

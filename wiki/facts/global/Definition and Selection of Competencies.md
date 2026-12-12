@@ -63,7 +63,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-12
-updated: 2026-11-19
+updated: 2026-12-13
 ---
 
 ---
@@ -145,7 +145,7 @@ updated: 2026-11-19
 > > DeSeCo 所建构的能力包含丰富的态度、动机与伦理维度，但在转译为 [[PISA]] 等跨国纸笔测验时，往往被大幅还原为狭隘的认知技巧与分数排名。
 > >
 > > - **教育哲学家** 批评测验实践[[Alienation|异化]]了 DeSeCo 的初衷，丢弃了[[Reflective Thinking\|反思性思维]]的批判灵魂，沦为技术官僚的管治工具。
->
+
 > [!lessons] 经验教训与启示
 > - **理论建构的政治生命力** DeSeCo 的成功表明，国际组织必须依托长周期的跨[[Discipline-Based Theory|学科基础理论]]沉淀，才能为后续的大规模指标规制赢得长达数十年的学理合法性。
 > - **主权[[Policy Translation|政策转译]]的异化风险** 顶层概念极易被主权国家作为推卸本土改革争议的“外部合法化盾牌”，引发名义采纳与实践脱嵌（decoupling）。

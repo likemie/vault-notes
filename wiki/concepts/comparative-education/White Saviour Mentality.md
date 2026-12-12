@@ -50,7 +50,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-10
-updated: 2026-11-14
+updated: 2026-12-13
 ---
 
 ---
@@ -104,7 +104,7 @@ updated: 2026-11-14
 
 > [!concept-proposition] 命题一｜白人救世主心态通过客体化受援国能动性再生产新殖民依附关系
 > **家长制援助与主权侵蚀** 该命题揭示了国际组织如何依托心理优势与议程主导权，将受援国主权政府降格为施教客体，使发展援助演变为削弱本土造血功能的依附循环。
->
+
 > [!claim] [[Argument_Santos_Silova_2026_Discourse|Santos and Silova (2026)]]
 > **受援客体化与教育主权[[Epoché|悬置]]** 桑托斯与西洛娃（[[Argument_Santos_Silova_2026_Discourse|Santos & Silova, 2026]]）基于对 23 位在多边机构任职的芬兰教育专家的[[In-depth Interview|深度访谈]]指出，国际援助文化深嵌着根深蒂固的家长制与白人救世主心态。外部专家在指导亚洲与非洲受援国教育部时，习惯性预设本土官员手足无措且不知如何改进系统，从而采取强求部委改变流程并遵从外部指导的监护姿态。这种代包办的飞地运作不仅未能建立可持续的本土能力，反而剥夺了受援国在试错中积累国家治理经验的主权权利；更严重的矛盾在于，外部专家即使在口头上批判救世主心态并倡导国家拥有（country-led），其自身的特权存在与自上而下的机构指标仍无可避免地维系着殖民性的权力格局。[[Argument_Santos_Silova_2026_Discourse|(Santos & Silova, 2026, pp. 676–677)]]
 

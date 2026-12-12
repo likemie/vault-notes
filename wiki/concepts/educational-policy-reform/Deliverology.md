@@ -47,7 +47,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-10
-updated: 2026-12-08
+updated: 2026-12-13
 ---
 
 ---
@@ -95,7 +95,7 @@ updated: 2026-12-08
 
 > [!claim] Barber et al.; Barrenechea et al.
 > **交付单元对行政推诿与目标稀释的克服** 传统教育官僚系统面临目标泛化与执行耗散难题；巴伯等学者指出，通过设立直通最高领导层的独立交付单元，锁定少数不可妥协的核心优先事项，并以高频例会持续审议量化进展，能够有效压实各级责任链条，驱动全系统行政资源向首要学业目标倾斜。[[Argument_Barrenechea_2023_JEC|(Barrenechea et al., 2023, p. 484)]]
->
+
 > [!claim] [[Argument_Hattie_Hamilton_2020_Corwin|Hattie and Hamilton (2020b)]]
 > **循证筛选与[[Implementation Science|实施科学]]循环的结合** 针对[[Meta-analysis|元分析]]只回答做什么而缺少课堂落地配方的问题，交付学与六步迭代实施循环提供了怎么做的方法论桥梁：先通过研究证据筛选高概率有效的[[Theory of Change|变革理论]]，再在本土情境中实施、复盘与微调，并在澳大利亚北领地与斯堪的纳维亚的系统级改进项目中得到应用。[[Argument_Hattie_Hamilton_2020_Corwin|(Hattie & Hamilton, 2020b, p. 12)]]
 

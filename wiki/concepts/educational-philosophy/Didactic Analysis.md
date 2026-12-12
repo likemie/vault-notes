@@ -48,7 +48,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-12-04
-updated: 2026-12-04
+updated: 2026-12-13
 ---
 
 > [!def] Didactic Analysis
@@ -89,10 +89,10 @@ updated: 2026-12-04
 
 > [!concept-proposition] 命题一｜课程与教学的合法性依赖于对学科内容教化意义的规范审问
 > **实质内容正当性命题** 这类命题聚焦“教什么以及为何教”，论证备课与课程论证必须超越纯形式策略与效果测算，回答具体内容何以具备教化价值。
->
+
 > [!claim] [[Ewald Terhart|Terhart, E.]]
 > **实质内容空洞化与合法化辩护缺失** 德语教学论与教化传统包含发展思维能力的“形式教化”与传承文化精粹的“实质教化”两重维度。英美实证综合（如[[Visible Learning|可见的学习]]）将学习简化为跨学科通用认知策略并只按效应量罗列分科教法，滑向了单边形式主义；因全程回避各学科的教育学意义及内容增删的价值论证，这种框架难以回应“为何选取此项内容而不选取彼项内容”的课程合法性追问。[[Argument_Terhart_2011_JCS|(Terhart, 2011, pp. 430–431)]]
->
+
 > [!claim] [[Hilbert Meyer|Meyer, H.]]
 > **以教学分析补齐实证教学体系的内容盲区** 哈蒂汇总的实证研究虽然呼吁强化教与学的[[Reflexivity|反思性]]，但其教师手册中的备课与评课问题清单单向度固着于学习目标分析，严重忽视了教学内容的结构安排（亦见 [[Argument_VonOlberg_2014_GeneralDidactics|von Olberg, 2014]]）。将[[Wolfgang Klafki|克拉夫基]] 1959 年教学分析的三道追问纳入备课框架，能有效补全实证研究向一般教学论与[[Subject Didactics|学科教学论]]转化的内容根基。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, p. 128)]]
 
@@ -100,10 +100,10 @@ updated: 2026-12-04
 
 > [!concept-proposition] 命题二｜教学分析构成克制型教学与德国教学大纲制度分工的规范基石
 > **教学法自由与备课制度保障** 这类命题探讨教学分析如何在国家课程规制与课堂自主之间维持边界，以及脱离内容指引的产出改革何以造成一线失序。
->
+
 > [!claim] Hopmann, S.
 > **内容选材节制促成世界与学生的双向敞开** 在欧陆教学论的[[Restrained Teaching|克制型教学]]共同核心下，教学无法通过技术干预直接因果制造教化结果。教师实施教学分析的根本用意，在于通过审慎甄别材料客观内容（Inhalt）背后的教育性内涵（Gehalt），在备课中控制介入边界，从而促成克拉夫基所言“教学为学生敞开世界，同时为世界敞开学生”的范畴教化相遇。[[Argument_Hopmann_2007_EERJ|(Hopmann, 2007, pp. 115–117)]]
->
+
 > [!claim] Ertl, H.
 > **大纲缺位与能力指标挤压引发的备课反噬** 1960 至 1970 年代西德各州教学大纲受韦尼格、克拉夫基和布兰肯茨等教育理论教学论（bildungstheoretische Didaktik）学者影响（Jank & Meyer, 1994），将内容选择与教学分析置于核心并坚守评价不进课程的分工原则。在国际学生评估项目（Programme for International Student Assessment, [[PISA]]）冲击后，联邦各州推行[[Behaviorism|行为主义]]产出导向的能力标准，不仅因过度聚焦可测结果把课堂交互推入黑箱而挤压了教学分析空间（Sloane & Dilger, 2005），当部分州（如 2003 年莱茵兰-普法尔茨州）直接废除具体教学大纲后，未经宏观课程开发训练的一线教师陷入指导真空，反而被迫全盘退守并依附商业教科书展开教学。[[Argument_Ertl_2006_ORE|(Ertl, 2006, pp. 624–629)]]
 

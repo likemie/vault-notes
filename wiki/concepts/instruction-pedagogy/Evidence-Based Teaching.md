@@ -65,7 +65,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-11-25
-updated: 2026-12-09
+updated: 2026-12-13
 ---
 
 ---
@@ -108,7 +108,7 @@ updated: 2026-12-09
 
 > [!concept-proposition] 命题一｜循证教学在跨大西洋传统中构成了“循证教学论”的特定形态，但仍局限于方面教学论层级
 > **跨传统定性与范围边界** 从教与学的跨大西洋对话史观之，不宜简单因英语世界惯用[[Instructional Design|教学设计]]（Instructional Design）而否定其教学论属性，但其在理论覆盖面上属于范围较窄的方面教学论（Aspekt-Didaktik）。
->
+
 > [!claim] von Olberg, H.-J.
 > **循证教学论的界定与范围限缩** 汉斯-约阿希姆·冯·奥尔贝格（Hans-Joachim von Olberg）援引奥地利教育学者赫伯特·施韦茨（Herbert Schwetz）2013 年的提法，指出若“循证”指涉经验验证，“教学论”指向教师的实践行动指导，则哈蒂、马扎诺与佩蒂的体系可被称为“循证教学论”（evidenzbasierte Didaktik）。然而对照克朗（2008）按涵盖范围排列的五级教学论谱系，该构想仅能归入第四级“学习过程调控理论”与第五级“心理教学理论的应用”，在五十余种流派并存的格局中仅构成一种单向度的方面教学论，无助于澄清一般教学论的核心知识边界。[[Argument_VonOlberg_2014_GeneralDidactics|(von Olberg, 2014, pp. 58, 61–62, 64)]]
 
@@ -116,7 +116,7 @@ updated: 2026-12-09
 
 > [!concept-proposition] 命题二｜循证教学的社会技术主义知识观忽视了教学专业知识的多层级传记式整合
 > **[[Epistemology|认识论]]批判与专业化机制** 将实验效应量研究置于压倒性地位并要求据此改造教师前科学经验，是一种社会技术主义（sozialtechnologisch）的科学观，脱离了课堂情境的复杂性与教学知识的真实生成路径。
->
+
 > [!claim] von Olberg, H.-J.
 > **四类教学知识的辩证联结** 冯·奥尔贝格指出，哈蒂视教师既有经验知识为有待实证发现修正的起点，体现了将科学结论工具化应用的倾向。对此，健全的教学认识论批判必须肯定生活世界日常知识（Alltagswissen，如学习者自身经验）、教师群体历史积淀的职业规则知识（Berufswissen）以及教育学、心理学与神经科学系统研究知识（Wissenschaftliches Wissen）各自的独立价值，并通过[[Reflexivity|反思性]]实践者的职业成长传记，将三者持续整合为专业知识（Professionswissen）。实证基础因此必须超越实验效应量统计，纳入定性[[Lesson Study|课堂研究]]以及对各类教学知识如何在日常教学中实际运用的考察。[[Argument_VonOlberg_2014_GeneralDidactics|(von Olberg, 2014, pp. 63–64)]]
 

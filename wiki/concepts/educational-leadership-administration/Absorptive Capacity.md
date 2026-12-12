@@ -87,7 +87,7 @@ related_facts:
 confidence: high
 status: draft
 created: 2026-05-23
-updated: 2026-12-08
+updated: 2026-12-13
 ---
 
 ---
@@ -162,7 +162,7 @@ updated: 2026-12-08
 
 > [!claim] Rickinson et al.; Torres
 > **组织使能与需求端吸收** 在基础教育循证改革中，单向学术成果推送（Push）假定教师能自动将学术研究发现转化为教学实践，这种线性假设遭遇了大面积失败。[[Mark Rickinson\|马克·里金森]]（Mark Rickinson）与米格尔·托雷斯（Miguel Torres）等学者证实，中小学一线实践者普遍面临质量判断信心匮乏与检索困难等吸收短板，更遭遇压倒性的时间赤字挤压；唯有通过[[School Leadership\|学校领导]]者的躬身示范、制度化[[Professional Learning Community\|专业学习共同体]]（PLCs）以及刚性排程工时保障，才能实质提升学校的组织吸收能力，完成从被动接收到主动需求牵引（Pull）的实践模式转变。[[Argument_Rickinson_2022_UsingResearchWell\|(Rickinson, Walsh, et al., 2022, pp. 183–187, 191–195)]]；[[Argument_Torres_2022_KMModels\|(Torres, 2022b, pp. 43–45)]]
->
+
 > [!claim] Steiner-Khamsi et al.; McLean & Gargani
 > **系统财政与规划吸收能力制约微观实验[[Scaling Up|规模化]]** 在公共教育政策全生命周期中，微观实验干预（如小型[[Randomised Controlled Trials|随机对照试验]]）即便证明了受控状态下的局部有效性，向庞大国家公立教育系统推广时仍普遍面临落地断裂。吉塔·施泰纳-哈姆西（[[Gita Steiner-Khamsi]]）等学者指出，由于缺乏针对中观政策规划、国家公立教育系统财政吸收能力（Fiscal Absorptive Capacity）、教师工作负荷以及基层行政协调的研究支持，实验干预在规模化（向上拓展与向外拓展）过程中往往因系统吸收能力不足而失效，凸显了系统级与组织级吸收能力在政策落地全周期中的结构制约。[[Argument_Steiner-Khamsi_2024_UNESCO\|(Steiner-Khamsi, Faul, et al., 2024, pp. 17–18)]]
 

@@ -78,7 +78,7 @@ related_facts:
 confidence: medium
 status: draft
 created: '2026-05-03'
-updated: 2026-11-15
+updated: 2026-12-13
 ---
 
 ---
@@ -167,7 +167,7 @@ updated: 2026-11-15
 > >
 > > - **罗默（2018, 2019）** 判定哈蒂底层奉行[[Radical Constructivism|激进建构主义]]，将学习视为个体自足调节，引发文化与教师权威瓦解后强行复辟教师控制的“双重瓦解”。[[Argument_Rømer_2018_EPT|(Rømer, 2018, pp. 6–8)]]
 > > - **尼尔森与克利特默勒（2021a）** 提出商榷，认为哈蒂仅借用[[Constructivist Paradigm|建构主义]]修辞，其实质底层为[[B. F. Skinner|斯金纳]]—[[Robert Glaser|格拉泽]]式[[Technical Rationality|技术理性]]与[[Behaviorism|行为主义]]输入—输出控制回路。[[Argument_Nielsen_2021_NordPsych|(Nielsen & Klitmøller, 2021a, pp. 13–15)]]
->
+
 > [!critique] 批评索引
 > - [[Argument_Qvortrup_2019_NordSTEP|Qvortrup (2019)]] — 运用斯坦利·菲什（Stanley Fish）的“解释社群”理论，将罗默等丹麦批评者整体定性为短期内形成先入为主误解的封闭解释社群。
 

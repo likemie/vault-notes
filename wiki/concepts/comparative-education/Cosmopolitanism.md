@@ -59,7 +59,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-09
-updated: 2026-11-19
+updated: 2026-12-13
 ---
 
 ---
@@ -112,13 +112,13 @@ updated: 2026-11-19
 
 > [!concept-proposition] 命题一｜过早废除民族国家认同将导致公共意义真空并被消费主义与部落对抗占领
 > **批判性政治哲学透镜** 探讨将忠诚从具体民族国家抽离至抽象全人类共同体后，公共领域面临的精神解构与商业资本[[Alienation|异化]]风险。
->
+
 > [!claim] [[Alexander Karp|Karp, A. C.]] & [[Nicholas Zamiska|Zamiska, N. W.]]
 > **后国家世界主义的战略失误** 指出当代西方知识精英与左翼在包容名义下将爱国自豪斥为道德危险，试图建立后国家的世界主义秩序；这种抽空国家叙事的做法并未带来理性博爱，反而制造了巨大的公共意义真空，导致民众退回体育对抗等微观部落狂热，或被以财富和消费水平界定身份的资本主义市场彻底分层与固化。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch17|(Karp & Zamiska, 2025, pp. 192–194, 198)]]
->
+
 > [!claim] [[Richard Sennett|Sennett, R.]]
 > **共享民族认同之恶的消解构想** 主张探索无需依托共享民族认同之恶即可实现人类协同行动的制度形式，试图构建超越民族国家边界的后国家公民交往网络。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch17|(Sennett, 1994; quoted in Karp & Zamiska, 2025, p. 198)]]
->
+
 > [!claim] Anderson, B.
 > **世界主义对民族情感动力的病理化误判** 安德森批评欧洲进步世界主义知识分子将民族主义简化为源于对异者恐惧与仇恨的病理现象、并将其同种族主义等同视之的偏颇；指出世界主义诊断忽视了民族所激发的深沉舍生之爱（amor patriae），未能理解爱国情感依托亲属家园隐喻与母语历史渊源所获得的无私崇高感。[[Argument_Anderson_2016_Verso_Ch08|(Anderson, 2016, pp. 145–146)]]
 
@@ -126,10 +126,10 @@ updated: 2026-11-19
 
 > [!concept-proposition] 命题二｜健康的世界公民教育必须以深厚本土[[Civic Religion|公民宗教]]与实质美德为制度根基
 > **教育与公民哲学透镜** 探讨普世博爱与本土政治认同之间的辩证关系，主张世界主义不能以牺牲国家制度凝聚力为代价。
->
+
 > [!claim] Nussbaum, M.
 > **世界主义公民教育的道德正当性** 论证基于斯多葛学派的世界公民理想能够打破狭隘沙文主义，教育的根本目标应当是培养能够与全人类产生共情、具备普世批判理性的自由公民。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch17|(Nussbaum, 1994; Karp & Zamiska, 2025, p. 198)]]
->
+
 > [!claim] [[Alasdair MacIntyre|MacIntyre, A.]]
 > **泛滥[[Pluriverse|多元世界]]主义对道德共同体的侵蚀** 警示脱离具体历史传统与实质美德实践的泛滥[[Pluralism|多元主义]]威胁着要将所有人淹没，强调必须在具体社群中重建维系崇高道德生活的新型共同体。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch17|(MacIntyre, 2007; quoted in Karp & Zamiska, 2025, p. 201)]]
 

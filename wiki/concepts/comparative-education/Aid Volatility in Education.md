@@ -41,7 +41,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-10
-updated: 2026-11-15
+updated: 2026-12-13
 ---
 
 ---
@@ -96,7 +96,7 @@ updated: 2026-11-15
 
 > [!concept-proposition] 命题一｜外援现金流的潮涌与骤退会替代并瓦解受援国常规财政责任
 > **财政挤出与断崖真空** 该命题揭示了缺乏长期承诺的外部项目制资助如何通过扭曲受援国各级政府的财政激励，造成公立教育系统的长期脆弱性。
->
+
 > [!claim] [[Argument_Santos_Silova_2026_Discourse|Santos and Silova (2026)]]
 > **突发外援现金流的替代性崩溃机制** 桑托斯与西洛娃（[[Argument_Santos_Silova_2026_Discourse|Santos & Silova, 2026]]）基于国际教育专家的实地执业经历指出，国际组织资助具有高度的易变性与不可预测性。当外来现金流突发性注入特定学区资助学校建设与运营时，受援国本级政府往往顺势中止其法定的财政投入，将公共资金转投修路等其他硬件工程；然而，当国际资助项目届满并突然终止时，原先被外部热钱遮蔽的公共责任断裂暴露无遗，受援社区不仅未建立起内生财政循环，反而因本国拨款中断而陷入比外部援助进入前更为脆弱严峻的制度困境。[[Argument_Santos_Silova_2026_Discourse|(Santos & Silova, 2026, p. 675)]]
 

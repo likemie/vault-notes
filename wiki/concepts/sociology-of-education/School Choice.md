@@ -86,7 +86,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-26
-updated: 2026-12-07
+updated: 2026-12-13
 ---
 
 ---
@@ -186,7 +186,7 @@ updated: 2026-12-07
 
 > [!claim] [[Robert Arnove|Arnove, R.]]
 > **国家审计化转型与教育商品化剥离** 阿诺夫指出，择校计划、教育券、私有化与权力下放构成了国际金融机构（如[[World Bank|世界银行]]与 [[International Monetary Fund|IMF]]）向全球推行的新自由主义教育改革核心政策组合。这一改革由超国家机构和国家官僚自上而下发起，核心导向纯粹服务于经济增长与资本积累。在此机制下，民族国家的角色发生根本性异化：国家从普遍公共教育的直接承担者与社会公正捍卫者，退缩为仅仅制定考核指标、分配教育券和评估结果的审计者（auditor）；择校机制剥夺了教育作为公民集体权利的公共性，将其降格为由家庭消费能力决定的私人物品，进一步固化了欧美核心国家内部以及发展中国家不同阶层之间的空间隔离与不平等依附。[[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, pp. 107, 113)]]
->
+
 > [!claim] [[Fazal Rizvi|Rizvi, F.]] & [[Bob Lingard|Lingard, B.]]
 > **[[OECD|经合组织]]技术官僚监测下的择校工具化** 里兹维与林加德指出，在经合组织的经济主义政策[[Discourse|话语]]中，择校与成本分担、私有化相互捆绑，被构造成以量化[[Performance Indicators|绩效指标]]为导向的技术官僚治理工具。家长被塑造成在教育准市场中追求个人效用最大化的理性消费者；国家的职责从直接提供普遍均等的公共教育，转化为设定绩效标准、审计产出并监测择校市场运行，将教育公共善置换为公私混合的效率机制。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, p. 442)]]
 

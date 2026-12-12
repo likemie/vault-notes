@@ -61,7 +61,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-08-26
-updated: 2026-12-08
+updated: 2026-12-13
 ---
 
 ---
@@ -120,7 +120,7 @@ updated: 2026-12-08
 
 > [!claim] Hagevold, C. G., et al.
 > **互惠伙伴与开放对话** 依靠科研成果出版后的单向扩散无法消除深层鸿沟；通过正式课程、[[Continuing Professional Development|持续专业发展]]以及[[Research-Practice Partnership\|研究-实践伙伴关系]]（RPP）等互惠制度安排，在尊重彼此专业管辖权、基于信任与好奇的开放对话中共同界定问题，是缩小或弥合鸿沟的核心关系性前提。[[Argument_Hagevold_Forsstrom_Keles_2026_ERR\|(Hagevold et al., 2026, p. 17)]]
->
+
 > [!claim] Green, C., et al.
 > **将鸿沟重构为辩证张力与持续知识交流** 传统循证实践把研究与实践预设为同质的技术理性活动，由此引发证据生产者与使用者之间的六类相互指责（使用者批评研究脱离日常问题、结论矛盾且晦涩难及；生产者批评实践保守抗拒、缺乏学术能力且规避风险）。依据 Bartunek and Rynes (2014) 将这一分歧重构为辩证张力，有助于借助 Grimshaw et al. (2012) 的持续“交流”路径与[[Engaged Scholarship|参与式学术]]（van de Ven, 2007），在[[Beyond Synthesis Impact Chain|超越综合影响链]]的协同实践中激发拓展性学习（Engeström & Sannino, 2010）。[[Argument_Green_2016_IJRME|(Green et al., 2016)]]
 

@@ -58,7 +58,7 @@ sources:
   - "[[sources/VonDerHeyden_Heinze_2025_PLOSONE/VonDerHeyden_Heinze_2025_PLOSONE|VonDerHeyden_Heinze_2025_PLOSONE]]"
 status: draft
 created: 2026-11-20
-updated: 2026-11-21
+updated: 2026-12-13
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_VonDerHeyden_Heinze_2025_PLOSONE"
@@ -98,7 +98,7 @@ journal: "PLOS ONE"
 > [!tension] 国际顶尖学术承认机制的理论张力：功绩制普遍主义 vs 民族主义权力运作
 > > [!col-l] 功绩制与普遍主义假说（默顿与朱克曼）
 > > 科学界高阶承认本质上遵循功绩制规范，学术声望由实质性科学成就决定，能有效抵御地缘游说与群体偏误 (Merton, 1968; Zuckerman, 1977)。
-> >
+
 > > [!col-r] 民族主义与权力干预假说（克劳福德与弗里德曼）
 > > 诺贝尔奖提名生态深受本国同行沙文主义、[[Geopolitics|地缘政治]]偏好以及评委会内部非正式人际网络与权力运作的深刻渗透 ([[Elisabeth Crawford|Crawford, 1992]]; Friedman, 1989)。
 

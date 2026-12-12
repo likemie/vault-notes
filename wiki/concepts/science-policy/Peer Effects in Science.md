@@ -53,7 +53,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-30
-updated: 2026-11-11
+updated: 2026-12-13
 ---
 
 ---
@@ -126,6 +126,7 @@ updated: 2026-11-11
 
 > [!concept-proposition] 命题三｜热心学者的概念性反馈构成了维系同行成果质量的深层隐性生产要素
 > **隐性互助与学术成果质量维护** 剖析非署名同行在概念审阅与思路把关中的实质性智识贡献。
+
 > [!claim] [[Alexander Oettl|Oettl, A.]]
 > **概念反馈与质量维持** 学术成果产出质量极度依赖日常非正式的思想检验。通过大数据解析医学论著致谢语料并运用猝逝[[Natural Experiment|准自然实验]]，证明频繁提供概念实质反馈（如批评思路与纠正假设）的热心科学家离世后，其学术伙伴的成果平均质量急剧下滑；相比之下，仅提供物理材料或[[Research Tool|实验工具]]借用的同行离世并未引发同等波动，确立了概念反馈是驱动科学质量的根本无形资产。[[Argument_Wang_Barabasi_2021_Cambridge_Unit04|(Wang & Barabási, 2021, p. 100)]]
 

@@ -66,7 +66,7 @@ sources:
 part_of:
 status: active
 created: 2026-10-02
-updated: 2026-11-15
+updated: 2026-12-13
 subtype: report
 publication_type: report
 title: "Argument_Stephan_2013_NBER"
@@ -146,6 +146,7 @@ issuing_organization: "[[National Bureau of Economic Research]]"
 
 > [!claim|step] 论证步骤一　战后初期联邦政府主导建立大学科研能力且资助高度集中于顶尖名校
 > 二战结束时全美仅有少数大学具备基础研究能力；在 1940 与 1950 年代，联邦政府主动设立机构、招募课题并提供独立奖学金来扶持大学，早期研发资金呈现出高度集中于顶尖名校的特征。（pp.4–11）
+
 > [!sub-claim] 1. 战后严峻的科研人才短缺与联邦机构的主动动员
 
 二战结束之际，美国面临极度匮乏的基础科学研究能力。全国仅有 10 到 15 所大学能够稳定开展高水平科学研究，战前联邦政府几乎不对大学科研提供直接常规资助（pp.4–5）。

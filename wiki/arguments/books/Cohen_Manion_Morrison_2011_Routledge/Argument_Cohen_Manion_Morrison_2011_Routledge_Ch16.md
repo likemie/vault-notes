@@ -138,7 +138,7 @@ sources:
 part_of: "[[Argument_Cohen_Manion_Morrison_2011_Routledge]]"
 status: draft
 created: 2026-07-12
-updated: 2026-11-21
+updated: 2026-12-13
 ---
 > [!knowledge-map] 第16章 [[Concept Mapping\|概念地图]]
 > ![](https://img.mylikemie.icu/books/Cohen_Manion_Morrison_2011_Routledge/figures/Chapter_16_Concept_Map.jpg)
@@ -713,7 +713,7 @@ Dietz (1977) 在特殊教育班级中使用 ABAB 设计，研究教师对一名*
 > - 为**个体受试者**提供评估干预的实验技术
 > - 干预可针对特定受试者或群体，随时间或跨行为、情境或受试者复制
 > - 为传统的组间设计提供了替代策略
->
+
 > [!warning] 单一案设计的局限
 > - 基线和趋势数据的模糊性，如基线阶段行为本身有上升或下降趋势时，难以判断干预效应
 > - 单一案结果的**推广性**受限

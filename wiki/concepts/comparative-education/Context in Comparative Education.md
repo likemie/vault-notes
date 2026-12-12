@@ -92,7 +92,7 @@ tags:
   - theme/assemblage
   - method/comparative-policy-analysis
 created: 2026-11-09
-updated: 2026-12-10
+updated: 2026-12-13
 ---
 
 ---
@@ -176,7 +176,7 @@ updated: 2026-12-10
 
 > [!concept-proposition] 命题四｜微观地方情境是理解宏观教育结构的认识论内在组成部分
 > **多尺度贯通与微观情境的内在性** 阐明微观地方情境不仅是检验宏观政策落地的实地检验场，更是宏观结构、跨国网络与政策力量的内在构成要素，有别于孤立外生变量。
->
+
 > [!claim] [[Argument_Vavrus_2006_CICE|Vavrus and Bartlett (2006)]]; Broadfoot (1999)
 > **情境认识论与垂直尺度贯通** [[Patricia Broadfoot|帕特里夏·布罗德富特]]（Broadfoot, 1999）指出，对教育过程的微观情境理解在认识论上具有不可替代的强制性。瓦夫鲁斯与巴特利特（[[Argument_Vavrus_2006_CICE|Vavrus & Bartlett, 2006]]）进一步批判了国际组织还原主义统计文化对情境的剥离以及传统[[Ethnography|民族志]]将情境固化为封闭孤岛的局限，论证单一尺度分析之所以陷入[[Determinism|决定论]]偏误与数据不可比，根源在于抽离了情境知识。在[[Vertical Case Study|垂直案例研究]]中，微观行动者的意义阐释与日常互动被确立为宏观结构、历史与政策的内在组成部分；研究必须在首要场域扎根微观情境，并纵向贯通国家政策与全球治理网络，从而在多尺度互动中把握教育现象的完整现实。[[Argument_Vavrus_2006_CICE|(Vavrus & Bartlett, 2006, pp. 95–97)]]
 

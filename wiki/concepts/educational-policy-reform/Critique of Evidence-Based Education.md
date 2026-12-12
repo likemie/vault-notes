@@ -130,7 +130,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-07-14
-updated: 2026-12-08
+updated: 2026-12-13
 ---
 
 ---
@@ -396,3 +396,4 @@ updated: 2026-12-08
 > - [[Argument_Zapp_2022_Springer|Zapp (2022)]] — 将 EBE 置于全球知识治理兴起与[[Policy Science in Comparative Education|政策科学]]化的宏观脉络中进行定位。
 > - [[Argument_Qvortrup_2019_NordSTEP|Qvortrup (2019)]] — 提出元分析作为观察透镜的认识论反思。
 > - [[Argument_Kalmendal_2025_PsyArXiv|Kalmendal et al. (2025)]] — 开展教育学史上首个对《可见的学习》全库元科学审计，揭示宏观循证知识库底层仅 0.66% 数据可复现、44% 查无实据，为解构 EBE 的经验基础提供了实证定性。
+> - [[Argument_Peng_2015_RED|彭正梅 (2015)]] — 综合三层抽象距离批判、伯林纳“最难做的科学”论证与利特实践哲学警示，论证教育实证研究必须与人文批判保持辩证平衡。

@@ -40,7 +40,7 @@ related_arguments:
 confidence: high
 status: draft
 created: "2026-11-15"
-updated: 2026-12-07
+updated: 2026-12-13
 ---
 
 ---
@@ -73,13 +73,13 @@ updated: 2026-12-07
 
 > [!concept-proposition] 命题一｜时间性艺术与和谐总体可以接纳丑作为过渡环节，但不能赋予丑以独立权利
 > **丑在黑格尔体系内的受限合法性** [[Georg Wilhelm Friedrich Hegel|黑格尔]]及其早期追随者在原则上排斥丑，却在特定媒介与辩证转化中为丑留出有限空间。
->
+
 > [!claim] Hegel, G. W. F.
 > **诗歌的暂时越界与造型艺术的禁区** 由于美学被界定为“美的艺术的哲学”，丑作为违反实在客观规律的匮乏现象原则上被排除在外，基督教受难图像更成为艺术衰落的标志。然而黑格尔仍赋予诗歌“在内部推进至绝望之极痛、在外部推进至丑本身”的权利，因为诗歌作为时间艺术最终能够重返美并将丑克服为环节；相比之下，绘画与雕塑因无法在时间进程中重新整合丑而必须将其完全排除（此论点与[[Gotthold Ephraim Lessing|莱辛]]《拉奥孔》相近）。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, pp. 92–93)]]
 
 > [!concept-proposition] 命题二｜丑具有自我否定而转向滑稽的潜能，并在无意中成为理念总体性的[[Necessary and Sufficient Conditions|必要条件]]
 > **罗森克兰茨对黑格尔框架的突破** [[Karl Rosenkranz|罗森克兰茨]]在继承“丑是派生的否定性存在”的同时，通过论证总体性对丑的依赖而悄然迈出了黑格尔正统体系的边界。
->
+
 > [!claim] Rosenkranz, K.
 > **丑的理想化、喜剧转化与总体性必需** 一方面，艺术必须依照美的一般法则去“理想化”地描绘丑，排斥纯粹偶然性，并且丑能够自我否定而转化为滑稽（comical，解释了一切喜剧中残留的丑的成分）；另一方面，理念的总体性不能仅仅容忍丑，为了成为真正的总体性，理念实际上依赖丑的介入方能实现自身，从而使丑从单纯的派生附庸转变为整体不可或缺的环节。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, pp. 107–108)]]
 

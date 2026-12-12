@@ -47,7 +47,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-13
 ---
 
 ---
@@ -77,13 +77,13 @@ updated: 2026-12-08
 
 > [!concept-proposition] 命题一｜认知偏误系统性地阻碍教育资源投向高影响干预
 > **心理过滤与[[Market Failure|市场失灵]]** 行为经济学研究表明人类日常极少通过精密计算正负结果来做决定，通常依赖有限信息即时判断并在事后借助认知失调机制为错误选择辩护。
->
+
 > [!claim] Hattie & Hamilton
 > **四重失灵路径** 面对庞大的教育产品与师资培训市场，时间紧迫的教育从业者与政策制定者受确认偏误、权威偏误、轶事谬误与沉没成本谬误支配，倾向于重复选购外观精致或同侪普遍使用的常规项目，从而将全球教育预算中约 4%（约 1,400 亿美元）的可自由支配采购与培训资金消耗在缺乏实证影响力的“愚人金”上，并产生高昂的机会成本。[[Argument_Hattie_Hamilton_2020_AsGoodAsGold|(Hattie & Hamilton, 2020a, pp. 3–6, 20–21)]]
 
 > [!concept-proposition] 命题二｜主观教学评价工具极易受认知偏误侵蚀
 > **观察评分的心理污染** 即使使用[[Structured Observation|结构化观察]]量表，观察者在判断教学质量时仍会像解读罗夏墨迹图一样投射自身先见。
->
+
 > [!claim] Hattie & Hamilton
 > **课堂观察中的四类偏误机制** 结合比尔及梅琳达·[[Bill & Melinda Gates Foundation|盖茨基金会]]（Bill & Melinda Gates Foundation, 2013）[[Measures of Effective Teaching Project|有效教学测量项目]]（MET）的发现，课堂观察普遍受到礼貌偏误（回避极端低分与高分）、宜家效应（校长对自建或主导体系内的教师评分离散度比同行高 50%）、本地发明偏见（校长对本校教师评分高于外校领导）以及光环效应（早期正面印象在教师表现下滑后仍持续存在）的系统性干扰。[[Argument_Hattie_Hamilton_2020_AsGoodAsGold|(Hattie & Hamilton, 2020a, p. 13)]]
 

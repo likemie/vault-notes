@@ -87,7 +87,7 @@ related_arguments:
 confidence: medium
 status: active
 created: '2026-05-06'
-updated: 2026-12-09
+updated: 2026-12-13
 ---
 
 ---
@@ -260,4 +260,5 @@ updated: 2026-12-09
 > - [[Argument_Rømer_2018_EPT|Rømer (2018)]] — 从教学论与教化传统批判可见学习放逐教学论[[Central Phenomenon|核心范畴]]、以简陋评价图式瓦解三元教学三角形的理论危机。
 > - [[Argument_Hopmann_2007_EERJ|Hopmann (2007)]] — 考掘教学论历史演进，确立克制型教学为教学论诸学派共同基础，并反思标准化能力测评对教学法自由的挤压。
 > - [[Argument_Terhart_2018_AllgemeineDidaktik|Terhart (2018)]] — 划分德语一般教学论三大范式，剖析其四重结构性困境与课堂实态数据缺口，并论证供给-使用模型的跨范式对话潜力（pp. 83–97）。
+> - [[Argument_Peng_2015_RED|彭正梅 (2015)]] — 结合齐雷尔对《可见的学习》的普通教学论解读，阐述哈蒂六项教学原则嵌入教学论三要素三角模型及原则—实践间教育机智的必要空间。
 

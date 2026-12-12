@@ -41,7 +41,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-13
 ---
 
 ---
@@ -72,13 +72,13 @@ updated: 2026-12-08
 
 > [!concept-proposition] 命题一｜任何单一代理指标均不足以独立确认“教育真金”
 > **分辨率与盲区限制** 课堂的隐蔽生态与单次测验的粗粒度特性决定了单一代理工具在识别干预成效时必然存在结构性失真。
->
+
 > [!claim] Hattie & Hamilton
 > **课堂三域与推断跳跃** 借用格雷厄姆·努索尔（[[Graham Nuthall]]，2007）的课堂三文化域理论，教师与外部观察者至多接触课堂的“公共领域”，而难以触及学生的“社会领域”与“私密心理世界”，加之感官有意识加工的狭窄性，使观察者容易在表面秩序中错判学习发生；同样，高利害总结性测评若不分解到题目层面并追踪前中后期增值，便无法将总分反推至具体的教学技艺或技术产品。[[Argument_Hattie_Hamilton_2020_AsGoodAsGold|(Hattie & Hamilton, 2020a, pp. 13, 15–16)]]
 
 > [!concept-proposition] 命题二｜高质量评价取决于工具的使用方式与[[Triangulation|三角互证]]
 > **从“评估”转向“形成性与总结性评价”** 同一测评工具既可用于过程诊断，也可用于结果验收，关键在于其是否嵌入持续追踪学生成长轨迹与检验教学假设的循环中。
->
+
 > [!claim] Hattie & Hamilton
 > **GPS 导航隐喻与三元反馈循环** 区别于仅凭终结性分数“借星光航海”，有效利用学业数据需要如同 GPS 导航般在学习起点、过程与终点持续收集数据，通过对比窄化教学变量实验前后的增长斜率，并将[[Formative Assessment|形成性评价]]（Formative Evaluation）嵌入“向上反馈（Feed-up，我去向何处）—即时反馈（Feed-back，我做得如何）—前瞻反馈（Feed-forward，下一步是什么）”循环（Hattie & Timperley, 2007），再结合元分析提供的宏观边界条件完成跨工具三角互证。[[Argument_Hattie_Hamilton_2020_AsGoodAsGold|(Hattie & Hamilton, 2020a, pp. 16–19)]]
 

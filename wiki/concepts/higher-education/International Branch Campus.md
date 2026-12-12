@@ -54,7 +54,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-19
-updated: 2026-12-07
+updated: 2026-12-13
 ---
 
 ---
@@ -113,7 +113,7 @@ updated: 2026-12-07
 
 > [!claim] Woo, E.
 > **大国[[Soft Power|软实力]]与战略落地的实体支点** Woo 指出，[[Xiamen University Malaysia|厦门大学马来西亚分校]]等代表性案例表明，中国高水平大学设立海外分校不仅是为了拓展学术影响力，更是国家将教育作为软实力工具与外交互信纽带的制度化部署；海外分校承担着服务中资企业出海、培养知华友华当地技术精英以及提升国家国际声誉的战略功能。[[Argument_Woo_2023_HEP|(Woo, 2023, pp. 680, 686–687)]]
->
+
 > [!claim] Velasco, J. C.
 > **[[Educational Diplomacy|教育外交]]战略实体延伸** 中国高校在东南亚建立境外分校与合作办学项目（如厦门大学马来西亚分校、老挝苏州大学及泰国曼谷商学院），构成了中国面向[[ASEAN|东盟]]投射[[Educational Soft Power|教育软实力]]、缓解地缘邻国不满以及重塑区域影响力的重要制度支柱。[[Argument_Velasco_2022_CSJ|(Velasco, 2022, pp. 84–85)]]
 

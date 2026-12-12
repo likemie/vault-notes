@@ -284,13 +284,13 @@ updated: 2026-12-13
 
 > [!claim] [[Argument_Verger_2019_Discourse|Verger et al. (2019)]]
 > **测验问责工具对教师专业裁量权的侵蚀与跨国抵制分化** 基于全球 158 篇实证[[Document|文献]]的[[Systematic Review|系统综述]]表明，[[National Large-Scale Assessments|国家大规模评估]]与测验问责工具的推行打破了既有治理平衡，赋权掌握测评技术的官僚与商业专家，边缘化了一线教师的专业判断。在北欧等重视教师自主的体制下，教师对问责政策的抵制深受专业规范驱动：挪威教师因感知到专业自主与判断力受到侵蚀而对低质量统考展开批判；南欧拿破仑传统下的教师工会则因强问责冲击教学裁量权而发起激烈的常任文官式抵制。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, pp. 251, 262)]]
->
+
 > [!claim] [[Argument_Steiner-Khamsi_2024_UNESCO|Steiner-Khamsi, Faul, et al. (2024)]]
 > **循证医学阶梯迷信对专业判断的侵蚀与复杂系统反思** [[UNESCO|联合国教科文组织]]全球教育[[Research Utilization|研究利用]]报告跨领域梳理公共卫生循证演进指出，早期循证医学过度尊崇以[[Randomised Controlled Trials|随机对照试验]]（RCT）与定量元分析为顶端的因果证据金字塔，直接造成了一线临床医师的专业判断与伦理关怀遭到系统性边缘化，并加剧了对深层健康社会决定因素的漠视。当公共卫生学界在危机应对中反思生物医学局限、转向包容多元经验与一线洞察的复杂系统模型时，教育政策界的部分评级机构与智库近年来却在机械套用已被医学界反思的严苛因果阶梯，将学校制度与课堂生态简化为单一[[Variable|变量]]干预，粗暴排斥教师的专业判断与[[Phronesis|实践智慧]]，加剧了政策规划与教学实际的脱节。[[Argument_Steiner-Khamsi_2024_UNESCO|(Steiner-Khamsi, Faul, et al., 2024, pp. 28–29, 32–33, 38)]]
->
+
 > [!claim] [[Argument_McKnight_2020_Discourse|McKnight and Whitburn (2020)]]
 > **脚本化培训与多平台资本主义对民主专业判断的剥夺** 麦克奈特（Lucinda McKnight）与惠特伯恩（Ben Whitburn）指出，[[Visible Learning|可见的学习]]通过元分析提取教师实践智慧并商标化回售，将教师定位为知识匮乏、自主权受限于数据的顺从消费者。其培训体系严格按脚本逐字执行，仅五分之一受训者可通过考核，且明确禁止教师分享个人课堂“战争故事”，由此以外部指令取代了建立在专业专长、自主判断与利他关怀之上的民主专业主义。[[Argument_McKnight_2020_Discourse|(McKnight & Whitburn, 2020, pp. 37–39)]]
->
+
 > [!claim] [[Argument_Hardy_2023_CE|Hardy et al. (2023)]]; Lewis and Hartong (2021)
 > **复合[[Datascape|数据景观]]与“影子专业人员”对教育评价裁量权的掏空** [[Argument_Hardy_2023_CE|Hardy et al. (2023)]] 结合英格兰、孟加拉国、澳大利亚与新加坡四地的[[Autoethnography|自传式民族志]]分析指出，在预测性算法、校外补习资本与媒体报道交织的复合数据景观中，学校逐渐沦为向外部机构持续输送成绩单的工厂，一线教育者识别与确认学生真实学习的专业能力遭到掏空（evisceration）；评价裁量权随之转移至依托新[[Data Infrastructure|数据基础设施]]运作的“影子专业人员”（shadow professionals）（Lewis & Hartong, 2021）手中，其基于残缺信息与预测技术生成的代理分数往往严重脱离学生的真实学习能力。[[Argument_Hardy_2023_CE|(Hardy et al., 2023, pp. 7, 13–14)]]
 
