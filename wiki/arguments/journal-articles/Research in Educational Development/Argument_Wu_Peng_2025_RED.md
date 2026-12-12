@@ -7,9 +7,9 @@ title: "Argument_Wu_Peng_2025_RED"
 argument_key: "Argument_Wu_Peng_2025_RED"
 argument_display_title: "学习科学证明了什么：哈蒂“可见的学习”的视角"
 argument_kind: "journal-article"
-argument_related_count: 99
-argument_related_level: 9
-argument_related_stars: "💎💎💎"
+argument_related_count: 104
+argument_related_level: 10
+argument_related_stars: "💎💎💎⭐"
 argument_related_color: "#fecdd3"
 authors:
   - "伍绍杨（Wu, S.）"
@@ -22,7 +22,7 @@ citation_aliases:
   - "伍绍杨和彭正梅, 2025"
   - "伍绍杨和彭正梅 (2025)"
 isbn: ""
-journal: "教育发展研究"
+journal: "Research in Educational Development"
 tags:
   - theme/learning-science
   - theme/evidence-based-education
@@ -53,6 +53,7 @@ related_concepts:
   - "[[Cognitive Apprenticeship]]"
   - "[[Communities of Practice]]"
   - "[[Artificial Intelligence in Education]]"
+  - "[[Student Attitude]]"
   - "[[Variable]]"
   - "[[Emergence]]"
   - "[[Incommensurability]]"
@@ -72,6 +73,7 @@ related_concepts:
   - "[[Procedural Knowledge]]"
   - "[[Problem-Solving Teaching]]"
   - "[[Metacognition]]"
+  - "[[Mimesis]]"
   - "[[Effective Teaching]]"
   - "[[Discovery Learning]]"
   - "[[Higher-Order Thinking Skills]]"
@@ -79,6 +81,7 @@ related_concepts:
   - "[[Think-Aloud]]"
   - "[[Student-Teacher Relationship]]"
   - "[[Home Environment]]"
+  - "[[Alienation]]"
   - "[[Self-Efficacy]]"
   - "[[Academic Self-Concept]]"
   - "[[Learned Helplessness]]"
@@ -94,7 +97,6 @@ related_concepts:
   - "[[Inquiry-Based Learning]]"
   - "[[Problem-Based Learning]]"
   - "[[Dunbar's Number]]"
-  - "[[Mimesis]]"
   - "[[Teacher Credibility]]"
   - "[[Jigsaw]]"
   - "[[Cooperative Learning]]"
@@ -103,12 +105,14 @@ related_concepts:
   - "[[Interaction Effect]]"
   - "[[Individualised Instruction]]"
   - "[[Teacher Collaboration]]"
+  - "[[Scientific Literacy]]"
   - "[[Teacher Qualifications]]"
 related_theories:
   - "[[Layered Abstraction Framework]]"
   - "[[Cognitive Load Theory]]"
   - "[[Knowledge Building Theory]]"
   - "[[Legitimate Peripheral Participation]]"
+  - "[[Punctuated Equilibrium Theory]]"
   - "[[Social Learning Theory]]"
   - "[[Creative Problem Solving]]"
   - "[[Growth Mindset]]"
@@ -122,6 +126,7 @@ related_methods:
   - "[[Systematic Review]]"
   - "[[Effect Size]]"
   - "[[Cognitive Task Analysis]]"
+  - "[[Cost-Benefit Analysis]]"
 related_instruments: []
 related_persons:
   - "[[John Hattie]]"
@@ -211,12 +216,12 @@ updated: 2026-12-12
 > - **1996–2002 年** 1996 年第二届 ICLS 以真实情境中的学习为主题确立领域核心取向；1999 年报告《人是如何学习的：大脑、心理、经验及学校》推动教师培训变革；2002 年[[International Society of the Learning Sciences|国际学习科学学会]]（International Society of the Learning Sciences，ISLS）成立，为 LS 与 CSCL 提供共同组织平台（Sawyer, 2006）。
 
 > [!timeline] 脉络 B｜MBE/SoL 话语：从脑成像技术突破到科学学习复兴
-> - **20 世纪 90 年代** 计算机轴向断层扫描（Computed Axial Tomography，CAT）、磁共振成像（Magnetic Resonance Imaging，MRI）、正电子发射断层扫描（Positron Emission Tomography，PET）和经颅磁刺激（Transcranial Magnetic Stimulation，TMS）等技术使研究者得以实时观测大脑活动，推动心理学转向认知神经研究；达特茅斯大学率先开设教育神经科学专业，形成心智、脑与教育（Mind Brain Education，MBE）取向。
+> - **20 世纪 90 年代** 计算机轴向断层扫描（Computed Axial Tomography，CAT）、磁共振成像（Magnetic Resonance Imaging，MRI）、正电子发射断层扫描（Positron Emission Tomography，[[Punctuated Equilibrium Theory|PET]]）和经颅磁刺激（Transcranial Magnetic Stimulation，TMS）等技术使研究者得以实时观测大脑活动，推动心理学转向认知神经研究；达特茅斯大学率先开设教育神经科学专业，形成心智、脑与教育（Mind Brain Education，MBE）取向。
 > - **2007 年** [[OECD|经济合作与发展组织]]（Organisation for Economic Co-operation and Development，OECD）出版《理解脑：新的学习科学的诞生》宣告教育神经科学确立（OECD, 2007），同年《心智、脑与教育》期刊创刊。
 > - **2009 年** 安德鲁·梅尔佐夫（Andrew N. Meltzoff）等人在《科学》发文呼吁建立科学学习（Science of Learning，SoL），强调汇聚心理学、神经科学与教育学以循证和系统方式探索大脑与学习（Meltzoff et al., 2009）；哈蒂将其视为学习科学的诞生或复兴（Hattie & Nugent, 2020）。
 > - **2016–2024 年** 2016 年自然出版集团设立《自然合作期刊—学习科学》（*npj Science of Learning*），潘卡吉·萨（Pankaj Sah）、迈克尔·范斯洛（Michael Fanselow）与哈蒂等人在创刊社论呼吁克服学科语言障碍（Sah et al., 2016）；2023 年 10 月 UNESCO 召开专家会议并于 2024 年成立教育学习科学全球联盟。
 
-> [!sub-claim] 2. 工程思维重情境设计，科学思维重普遍脑机制，两者对直接教学态度相反
+> [!sub-claim] 2. 工程思维重情境设计，科学思维重普遍脑机制，两者对直接教学[[Student Attitude|态度]]相反
 
 > [!tension] 两种学习科学话语的范式张力
 > - **LS/CSCL 话语（工程思维）** 强调[[Design-Based Research|基于设计的研究]]（Design-Based Research，DBR），通过循环迭代适应不同情境需求，将学习视为情境化的社会建构过程，突出学习者主动建构、协作学习与真实情境，并批判传统直接教学。
@@ -299,7 +304,7 @@ updated: 2026-12-12
 > | 深度学习（进阶） | 图式（将概念按比较、相关或因果联结成高阶网络，如探讨三权分立与民主的联系） | 注意到概念之间的深层联系；记忆负荷降低，但仍需较高注意力 | 提问、精细化、绘制[[Concept Mapping\|概念图]] | 关联结构 |
 > | 迁移学习（专家） | 心智模型（假设性思维，模拟预测如极地冰川融化后果）；[[Procedural Knowledge\|程序性知识]]与条件性知识（依情境目标选策略） | 关注事物规律与问题情境深层特征；通过组块扩大记忆容量；基本技能自动化，几乎无需有意注意 | [[Problem-Solving Teaching\|问题解决教学]]、[[Metacognition\|元认知]] | 抽象拓展结构 |
 
-> [!sub-claim] 2. 老师直接讲解示范比学生盲目探究更省脑力，也更符合人类的模仿本能
+> [!sub-claim] 2. 老师直接讲解示范比学生盲目探究更省脑力，也更符合人类的[[Mimesis|模仿]]本能
 
 > [!warrant] [[Effective Teaching|有效教学]]的三项基础原则（Hattie, 2018）
 > 人类能从社会示范、直接教学与纠正性反馈中大量获益，从他人信息中学习是人类适应与进化的基本方面；人类拥有非凡的社会脑，其参与使教学更有效；诸多缺乏证据支持的教学谬误（如[[Discovery Learning|发现学习]]更有效）仍在扩散并削弱教学效能。
@@ -309,7 +314,7 @@ updated: 2026-12-12
 > - **[[Higher-Order Thinking Skills|高阶思维]]的结构化传授** 直接教学可用于传授复杂思维工具与策略性思维；认知任务分析、搭建[[Scaffolding|脚手架]]与示范[[Think-Aloud|出声思考]]往往使善于观察和模仿的学生表现优于单纯做中学。
 > - **自由探究的认知代价与马太效应** 个人探究向心智施加额外负荷，新手依靠自主探索同化的信息往往肤浅且不完整（Hattie, 2018）；期待初学者独自重新发现牛顿定律或民主制度是反进化的策略，且会加剧分化：高能力者可依赖既有图式缓冲过载，低能力者在迷途中消耗认知资源，拉大学业差距。
 > - **社会榜样与轨迹调节** 每个儿童都需要一个重要的成人来表达对他或她的积极关系；积极[[Student-Teacher Relationship|师生关系]]能重塑学生自我认知图式、抵消原生[[Home Environment|家庭环境]]劣势，成为改变发展轨迹的调节器（Hattie, 2018）。
-> - **独白、对话与社会性元认知** 课堂需平衡独白式讲授（保障结构化输入）与策略性对话（开放式提问、出声思考引导、差异化反馈以触发深度加工）；同伴合作则通过观察、比较与辩论创造社会性元认知。
+> - **独白、对话与社会性元认知** 课堂需平衡独白式讲授（保障结构化输入）与策略性对话（开放式提问、出声思考引导、差[[Alienation|异化]]反馈以触发深度加工）；同伴合作则通过观察、比较与辩论创造社会性元认知。
 
 > [!sub-claim] 3. [[Self-Efficacy|自我效能感]]、自制力和作品认可决定学生能否坚持投入努力
 
@@ -318,7 +323,7 @@ updated: 2026-12-12
 
 > [!dimension] 非认知调节系统的四重作用机制
 > - **双路径动机评估与自信三层次**
->   任务难度与成功概率的成本收益分析受自我认知过滤。哈蒂区分了自信的三个层次：自尊是成功适应生活学习的整体结果而非驱动因素；[[Academic Self-Concept|学术自我概念]]决定特定领域的价值判断与能力预期；针对具体任务的[[Self-Efficacy|自我效能感]]直接调控即时努力强度，通过预期—行为—结果反馈循环产生倍增效应，而低效能感则诱发认知冻结与[[Learned Helplessness|习得性无助]]。
+>   任务难度与成功概率的[[Cost-Benefit Analysis|成本收益分析]]受自我认知过滤。哈蒂区分了自信的三个层次：自尊是成功适应生活学习的整体结果而非驱动因素；[[Academic Self-Concept|学术自我概念]]决定特定领域的价值判断与能力预期；针对具体任务的[[Self-Efficacy|自我效能感]]直接调控即时努力强度，通过预期—行为—结果反馈循环产生倍增效应，而低效能感则诱发认知冻结与[[Learned Helplessness|习得性无助]]。
 > - **自制力的两条培养路径**
 >   自制力（延迟满足与自我调节）虽具一定稳定性，仍可通过两条后天途径增强：其一是社会学习（观察效仿榜样并内化自我调控策略）；其二是认知策略工具包（运用注意力转移、心理冷却策略或假设性思维控制即时冲动）。
 > - **[[IKEA Effect\|宜家效应]]与社会奖赏激活**
@@ -345,7 +350,7 @@ updated: 2026-12-12
 > 尽管对大脑的认识有助于补全教育超级理论的拼图（[[Argument_Hattie_Hamilton_2018_Corwin|Hattie & Hamilton, 2018]]），但不可通约性决定了教师无需通晓神经学细节仍能有效教学；神经科学的核心功能在于提供约束性框架，规避违背认知规律的方案。瑞典、芬兰等国在[[PISA|国际学生评估项目]]（Programme for International Student Assessment，[[PISA|PISA]]）中表现下滑，部分正源于在学生尚未建立基础自动化前过度推广建构主义探究教学（Wikforss, 2020）。由此，哈蒂团队将学习科学转化落地为教师专业发展与政策认证机制。
 
 > [!case] 案例四｜澳大利亚 SLRC 教师专业发展共同体与《强劲开端》认证改革
-> - **五步研究者—[[Teacher Collaboration|教师协作]]转化模式（MacMahon et al., 2022）** SLRC 团队开发的教师发展项目打破从研究到实践的单向知识流动，通过五个环节实现证据与经验双向校准：①建立研究者与教师的认知共识；②锚定真实教育情境中的关键问题；③通过工作坊培育教师的学习科学素养与集体效能；④持续迭代优化教学策略；⑤推动教师成为校本知识转化枢纽，使教师从被动执行者升级为具备科学素养的决策者。
+> - **五步研究者—[[Teacher Collaboration|教师协作]]转化模式（MacMahon et al., 2022）** SLRC 团队开发的教师发展项目打破从研究到实践的单向知识流动，通过五个环节实现证据与经验双向校准：①建立研究者与教师的认知共识；②锚定真实教育情境中的关键问题；③通过工作坊培育教师的学习[[Scientific Literacy|科学素养]]与集体效能；④持续迭代优化教学策略；⑤推动教师成为校本知识转化枢纽，使教师从被动执行者升级为具备科学素养的决策者。
 > - **政策制度化（2023 年《强劲开端》改革）** 在澳大利亚，联邦政府 2023 年《强劲开端》教师教育改革报告明确将学习科学核心知识（包括工作记忆机制、新手—专家差异及神经迷思辨识等）列为所有职前[[Teacher Qualifications|教师资格]]认证的必修内容（Teacher Education Expert Panel, 2023），标志着学习科学正式进入国家教师素养标准。
 
 ---

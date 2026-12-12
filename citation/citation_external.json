@@ -4741,8 +4741,6 @@
     "Cardini, 2006": "Cardini, 2006",
     "Carey & Smith (1993)": "Carey & Smith, 1993",
     "Carey & Smith, 1993": "Carey & Smith, 1993",
-    "Carl E. Wieman (2014)": "Carl E. Wieman, 2014",
-    "Carl E. Wieman, 2014": "Carl E. Wieman, 2014",
     "Carla Meister (1994)": "Carla Meister, 1994",
     "Carla Meister, 1994": "Carla Meister, 1994",
     "Carless & Boud (2018)": "Carless & Boud, 2018",
@@ -30365,8 +30363,10 @@
     "Wideman, 1993": "Wideman, 1993",
     "Wieland (2015)": "Wieland, 2015",
     "Wieland, 2015": "Wieland, 2015",
+    "Wieman (2014)": "Wieman, 2014",
     "Wieman et al. (2008)": "Wieman et al., 2008",
     "Wieman et al., 2008": "Wieman et al., 2008",
+    "Wieman, 2014": "Wieman, 2014",
     "Wiener (1972)": "Wiener, 1972",
     "Wiener (2019)": "Wiener, 2019",
     "Wiener, 1972": "Wiener, 1972",
@@ -32160,6 +32160,8 @@
     "库恩, 1962": "库恩, 1962",
     "库珀与施里弗 (1957)": "库珀与施里弗, 1957",
     "库珀与施里弗, 1957": "库珀与施里弗, 1957",
+    "康德 (2005)": "康德, 2005",
+    "康德, 2005": "康德, 2005",
     "廖青 (2019)": "廖青, 2019",
     "廖青, 2019": "廖青, 2019",
     "建制与亲北京媒体 (2019)": "建制与亲北京媒体, 2019",
@@ -32184,6 +32186,8 @@
     "张玉婷, 2016": "张玉婷, 2016",
     "强世功 (2010)": "强世功, 2010",
     "强世功, 2010": "强世功, 2010",
+    "彭正梅 (2011)": "彭正梅, 2011",
+    "彭正梅, 2011": "彭正梅, 2011",
     "彭正梅等 (2019)": "彭正梅等, 2019",
     "彭正梅等 (2024)": "彭正梅等, 2024",
     "彭正梅等, 2019": "彭正梅等, 2019",
@@ -32314,6 +32318,8 @@
     "朗西埃, 1983": "朗西埃, 1983",
     "本文 (2025)": "本文, 2025",
     "本文, 2025": "本文, 2025",
+    "本纳 (2006)": "本纳, 2006",
+    "本纳, 2006": "本纳, 2006",
     "本赛德 (1999)": "本赛德, 1999",
     "本赛德, 1999": "本赛德, 1999",
     "本雅明 (1936)": "本雅明, 1936",
@@ -32346,6 +32352,8 @@
     "杨小微等, 2019": "杨小微等, 2019",
     "杨振东等 (2019)": "杨振东等, 2019",
     "杨振东等, 2019": "杨振东等, 2019",
+    "柳学智 (1991)": "柳学智, 1991",
+    "柳学智, 1991": "柳学智, 1991",
     "核心主张 (2015)": "核心主张, 2015",
     "核心主张, 2015": "核心主张, 2015",
     "核心命题 (1992)": "核心命题, 1992",
@@ -32563,8 +32571,6 @@
     "袁振国, 2017": "袁振国, 2017",
     "被马奥尼与希伦 (2009)": "被马奥尼与希伦, 2009",
     "被马奥尼与希伦, 2009": "被马奥尼与希伦, 2009",
-    "解析哈蒂 (2009)": "解析哈蒂, 2009",
-    "解析哈蒂, 2009": "解析哈蒂, 2009",
     "詹姆逊 (1991)": "詹姆逊, 1991",
     "詹姆逊, 1991": "詹姆逊, 1991",
     "译注本 (1968)": "译注本, 1968",
@@ -37701,7 +37707,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md"
+        "wiki/arguments/journal-articles/Research in Educational Development/Argument_Wu_Peng_2025_RED.md"
       ],
       "title": "A consensus on the brain training industry from the scientific community"
     },
@@ -38614,7 +38620,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research/Argument_Zhang_Zhao_2026_EDR.md",
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Zhao_2026_EDR.md",
         "wiki/theories/comparative-education/Center and Periphery in Higher Education.md"
       ],
       "title": ""
@@ -47212,7 +47218,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Education Policy/Argument_Simpson_2017_JEdPolicy.md",
-        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
+        "wiki/arguments/journal-articles/Open Education Research/Argument_Wu_2021_OER.md",
         "wiki/concepts/research-methodology/Critique of Meta-analysis.md",
         "wiki/theories/learning-science-cognitive-science/Behaviorism.md"
       ],
@@ -49776,7 +49782,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md"
+        "wiki/arguments/journal-articles/Research in Educational Development/Argument_Wu_Peng_2025_RED.md"
       ],
       "title": "Self-regulation, ego depletion, and inhibition"
     },
@@ -60900,9 +60906,10 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/教育发展研究/Argument_Peng_2015_RED.md"
+        "wiki/arguments/journal-articles/Research in Educational Development/Argument_Peng_2015_RED.md",
+        "wiki/concepts/educational-philosophy/Positivism.md"
       ],
-      "title": ""
+      "title": "Von der Pädagogik zur Erziehungswissenschaft: eine Einführung in die Metatheorie der Erziehung"
     },
     "Brezinka, 1990": {
       "aliases": [
@@ -62525,7 +62532,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md",
+        "wiki/arguments/journal-articles/Research in Educational Development/Argument_Wu_Peng_2025_RED.md",
         "wiki/concepts/learning-science-cognitive-science/Educational Neuroscience.md"
       ],
       "title": "Education and the brain: A bridge too far"
@@ -63488,7 +63495,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+        "wiki/arguments/journal-articles/Open Education Research/Argument_Wu_2021_OER.md"
       ],
       "title": "The feedback fallacy"
     },
@@ -64775,7 +64782,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md"
+        "wiki/arguments/journal-articles/Research in Educational Development/Argument_Wu_Peng_2025_RED.md"
       ],
       "title": "No brain left behind: Consequences of neuroscience discourse for education"
     },
@@ -67864,21 +67871,6 @@
       ],
       "title": ""
     },
-    "Carl E. Wieman, 2014": {
-      "aliases": [
-        "Carl E. Wieman, 2014",
-        "Carl E. Wieman (2014)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Carl E. Wieman, 2014"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/教育发展研究/Argument_Peng_2015_RED.md"
-      ],
-      "title": ""
-    },
     "Carla Meister, 1994": {
       "aliases": [
         "Carla Meister, 1994",
@@ -67905,7 +67897,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
+        "wiki/arguments/journal-articles/Open Education Research/Argument_Wu_2021_OER.md",
         "wiki/concepts/competency-and-assessment/Feedback Literacy.md",
         "wiki/concepts/instruction-pedagogy/Student Self-Assessment.md",
         "wiki/theories/learning-science-cognitive-science/3P Feedback Model.md"
@@ -67923,7 +67915,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
+        "wiki/arguments/journal-articles/Open Education Research/Argument_Wu_2021_OER.md",
         "wiki/persons/uk/David Carless.md",
         "wiki/theories/learning-science-cognitive-science/3P Feedback Model.md"
       ],
@@ -78534,7 +78526,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+        "wiki/arguments/journal-articles/Open Education Research/Argument_Wu_2021_OER.md"
       ],
       "title": "A feedback perspective"
     },
@@ -84933,7 +84925,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md"
+        "wiki/arguments/journal-articles/Research in Educational Development/Argument_Wu_Peng_2025_RED.md"
       ],
       "title": "精准学习"
     },
@@ -89129,7 +89121,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md"
+        "wiki/arguments/journal-articles/Research in Educational Development/Argument_Wu_Peng_2025_RED.md"
       ],
       "title": "Translating neuroscience and psychology into education: Towards a conceptual model for the science of learning"
     },
@@ -100212,7 +100204,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md"
+        "wiki/arguments/journal-articles/Research in Educational Development/Argument_Wu_Peng_2025_RED.md"
       ],
       "title": "Myelination: an overlooked mechanism of synaptic plasticity?"
     },
@@ -101072,7 +101064,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
+        "wiki/arguments/journal-articles/Open Education Research/Argument_Wu_2021_OER.md",
         "wiki/concepts/educational-technology/Intelligent Tutoring Systems.md",
         "wiki/concepts/educational-technology/Interactive Video and Multimedia.md"
       ],
@@ -102071,7 +102063,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md"
+        "wiki/arguments/journal-articles/Research in Educational Development/Argument_Wu_Peng_2025_RED.md"
       ],
       "title": "Beyond the flynn effect"
     },
@@ -111911,7 +111903,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md"
+        "wiki/arguments/journal-articles/Research in Educational Development/Argument_Wu_Peng_2025_RED.md"
       ],
       "title": "Creativity: The human brain in the age of innovation"
     },
@@ -122548,7 +122540,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+        "wiki/arguments/journal-articles/Open Education Research/Argument_Wu_2021_OER.md"
       ],
       "title": "Visible learning: feedback"
     },
@@ -122593,7 +122585,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Education & Social Policy/Argument_Blass_2020_JESP.md",
-        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md",
+        "wiki/arguments/journal-articles/Research in Educational Development/Argument_Wu_Peng_2025_RED.md",
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md",
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md",
         "wiki/concepts/instruction-pedagogy/Teacher as Activator.md",
@@ -122662,7 +122654,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md"
+        "wiki/arguments/journal-articles/Research in Educational Development/Argument_Wu_Peng_2025_RED.md"
       ],
       "title": "Prologue: The Science of Learning: birth or renaissance"
     },
@@ -122694,8 +122686,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Nordic Psychology/Argument_Nielsen_2021_NordPsych.md",
+        "wiki/arguments/journal-articles/Open Education Research/Argument_Wu_2021_OER.md",
         "wiki/arguments/journal-articles/Review of Education/Argument_Hogan_2013_ROE.md",
-        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md",
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_AsGoodAsGold.md",
         "wiki/concepts/competency-and-assessment/Proxies for Learning.md",
@@ -122749,7 +122741,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
+        "wiki/arguments/journal-articles/Open Education Research/Argument_Wu_2021_OER.md",
         "wiki/concepts/instruction-pedagogy/Critiques of Visible Learning.md"
       ],
       "title": "10 Mindframes for visible learning: Teaching for success"
@@ -122780,7 +122772,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+        "wiki/arguments/journal-articles/Open Education Research/Argument_Wu_2021_OER.md"
       ],
       "title": "Visible learning insights"
     },
@@ -123032,12 +123024,12 @@
         "wiki/arguments/journal-articles/New Zealand Journal of Educational Studies/Argument_Snook_2010_NZJES.md",
         "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md",
         "wiki/arguments/journal-articles/Nordic Psychology/Argument_Nielsen_2021_NordPsych.md",
+        "wiki/arguments/journal-articles/Open Education Research/Argument_Wu_2021_OER.md",
         "wiki/arguments/journal-articles/Paideia/Argument_Allerup_2015_Paideia.md",
         "wiki/arguments/journal-articles/Paideia/Argument_Qvortrup_2015_Paideia.md",
+        "wiki/arguments/journal-articles/Research in Educational Development/Argument_Peng_2015_RED.md",
         "wiki/arguments/journal-articles/Review of Education/Argument_Hogan_2013_ROE.md",
         "wiki/arguments/journal-articles/Zeitschrift für Erziehungswissenschaft/Argument_Wecker_2016_ZfE.md",
-        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
-        "wiki/arguments/journal-articles/教育发展研究/Argument_Peng_2015_RED.md",
         "wiki/arguments/reports-policy-documents/Argument_Bouckaert_2023_OECD.md",
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md",
         "wiki/concepts/competency-and-assessment/Academic Achievement.md",
@@ -123083,7 +123075,7 @@
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Pant_2014_VisibleEvidence.md",
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_VonOlberg_2014_GeneralDidactics.md",
         "wiki/arguments/journal-articles/Nordic Psychology/Argument_Nielsen_2021_NordPsych.md",
-        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
+        "wiki/arguments/journal-articles/Open Education Research/Argument_Wu_2021_OER.md",
         "wiki/concepts/competency-and-assessment/Success Criteria.md",
         "wiki/concepts/curriculum/Learning Intentions.md",
         "wiki/concepts/instruction-pedagogy/Multi-Grade Classes.md",
@@ -123110,6 +123102,7 @@
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Reiss_Bernhard_2014_MathematicsEducation.md",
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Terhart_2014_HolyGrail.md",
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_VonOlberg_2014_GeneralDidactics.md",
+        "wiki/arguments/journal-articles/Research in Educational Development/Argument_Peng_2015_RED.md",
         "wiki/arguments/reports-policy-documents/Argument_Zierer_2015_KAS.md",
         "wiki/concepts/competency-and-assessment/Academic Achievement.md",
         "wiki/concepts/competency-and-assessment/Problem Solving.md",
@@ -123195,7 +123188,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md",
+        "wiki/arguments/journal-articles/Research in Educational Development/Argument_Wu_Peng_2025_RED.md",
         "wiki/concepts/educational-psychology/IKEA Effect.md",
         "wiki/concepts/learning-science-cognitive-science/Automaticity.md"
       ],
@@ -123230,7 +123223,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/International and Comparative Education/Argument_Wu_2026_ICE.md",
-        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md",
+        "wiki/arguments/journal-articles/Research in Educational Development/Argument_Wu_Peng_2025_RED.md",
         "wiki/concepts/educational-technology/Study Abroad.md",
         "wiki/persons/new-zealand/John Hattie.md"
       ],
@@ -127337,7 +127330,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md",
+        "wiki/arguments/journal-articles/Research in Educational Development/Argument_Wu_Peng_2025_RED.md",
         "wiki/facts/global/International Society of the Learning Sciences.md"
       ],
       "title": "Analyzing collaborative learning: Multiple approaches to understanding processes and outcomes"
@@ -127490,7 +127483,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_McPhail_2023_JCS.md",
-        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md",
+        "wiki/arguments/journal-articles/Research in Educational Development/Argument_Wu_Peng_2025_RED.md",
         "wiki/facts/global/International Society of the Learning Sciences.md"
       ],
       "title": "A short history of the learning sciences"
@@ -131739,7 +131732,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md"
+        "wiki/arguments/journal-articles/Research in Educational Development/Argument_Wu_Peng_2025_RED.md"
       ],
       "title": "A New Kind of Tutoring Aims to Make Students Smarter"
     },
@@ -132886,7 +132879,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
+        "wiki/arguments/journal-articles/Open Education Research/Argument_Wu_2021_OER.md",
         "wiki/concepts/teacher-education/Teacher Credibility.md"
       ],
       "title": "Bearing bad news: Reactions to negative performance feedback"
@@ -141036,7 +141029,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md",
+        "wiki/arguments/journal-articles/Research in Educational Development/Argument_Wu_Peng_2025_RED.md",
         "wiki/facts/australia/Science of Learning Research Centre.md"
       ],
       "title": "From the laboratory to the classroom: Translating science of learning for teachers"
@@ -144597,7 +144590,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
+        "wiki/arguments/journal-articles/Open Education Research/Argument_Wu_2021_OER.md",
         "wiki/concepts/educational-technology/Programmed Instruction.md"
       ],
       "title": "Threat to identity through positive feedback about academic performance"
@@ -144626,7 +144619,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
+        "wiki/arguments/journal-articles/Open Education Research/Argument_Wu_2021_OER.md",
         "wiki/concepts/educational-technology/Intelligent Tutoring Systems.md"
       ],
       "title": "A systematic literature review of automated feedback generation for programming exercises"
@@ -147736,7 +147729,7 @@
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md",
         "wiki/arguments/journal-articles/Journal of Education Policy/Argument_Simpson_2017_JEdPolicy.md",
         "wiki/arguments/journal-articles/Nordic Psychology/Argument_Nielsen_2021_NordPsych.md",
-        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
+        "wiki/arguments/journal-articles/Open Education Research/Argument_Wu_2021_OER.md",
         "wiki/concepts/educational-leadership-administration/Neo-Taylorism.md",
         "wiki/concepts/instruction-pedagogy/Critiques of Visible Learning.md",
         "wiki/concepts/instruction-pedagogy/Feedback.md",
@@ -151005,7 +150998,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research/Argument_Zhang_Zhao_2026_EDR.md",
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Zhao_2026_EDR.md",
         "wiki/arguments/journal-articles/Intersect/Argument_Chan_2015_Intersect.md",
         "wiki/persons/uk/Karl Popper.md"
       ],
@@ -151065,7 +151058,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
+        "wiki/arguments/journal-articles/Open Education Research/Argument_Wu_2021_OER.md",
         "wiki/theories/learning-science-cognitive-science/Response Certitude Model.md"
       ],
       "title": "Feedback in written instruction: The place of response certitude"
@@ -151081,7 +151074,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
+        "wiki/arguments/journal-articles/Open Education Research/Argument_Wu_2021_OER.md",
         "wiki/concepts/educational-technology/Programmed Instruction.md",
         "wiki/theories/learning-science-cognitive-science/Behaviorism.md"
       ],
@@ -153001,7 +152994,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+        "wiki/arguments/journal-articles/Open Education Research/Argument_Wu_2021_OER.md"
       ],
       "title": "The manager as coach as a driver of organizational development"
     },
@@ -156864,7 +156857,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md",
+        "wiki/arguments/journal-articles/Research in Educational Development/Argument_Wu_Peng_2025_RED.md",
         "wiki/facts/global/International Society of the Learning Sciences.md"
       ],
       "title": "A short history of the learning sciences"
@@ -159702,7 +159695,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md"
+        "wiki/arguments/journal-articles/Research in Educational Development/Argument_Wu_Peng_2025_RED.md"
       ],
       "title": "Social: Why our brains are wired to connect"
     },
@@ -165728,7 +165721,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md",
+        "wiki/arguments/journal-articles/Research in Educational Development/Argument_Wu_Peng_2025_RED.md",
         "wiki/facts/australia/Science of Learning Research Centre.md"
       ],
       "title": "Partnering to learn: A collaborative approach to research translation for educators and researchers"
@@ -171807,7 +171800,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md"
+        "wiki/arguments/journal-articles/Research in Educational Development/Argument_Wu_Peng_2025_RED.md"
       ],
       "title": "Separate neural systems value immediate and delayed monetary rewards"
     },
@@ -174196,7 +174189,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md"
+        "wiki/arguments/journal-articles/Research in Educational Development/Argument_Wu_Peng_2025_RED.md"
       ],
       "title": "Foundations for a new science of learning"
     },
@@ -174794,7 +174787,7 @@
         "wiki/arguments/books/Wang_Barabasi_2021_Cambridge/Argument_Wang_Barabasi_2021_Cambridge_Unit01.md",
         "wiki/arguments/books/Wang_Barabasi_2021_Cambridge/Argument_Wang_Barabasi_2021_Cambridge_Unit04.md",
         "wiki/arguments/books/Wang_Barabasi_2021_Cambridge/Argument_Wang_Barabasi_2021_Cambridge_Unit06.md",
-        "wiki/arguments/journal-articles/Educational Research/Argument_Zhang_Zhao_2026_EDR.md",
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Zhao_2026_EDR.md",
         "wiki/arguments/journal-articles/Humanities and Social Sciences Communications/Argument_Chen_2025_HSSC.md",
         "wiki/arguments/journal-articles/PLOS ONE/Argument_VonDerHeyden_Heinze_2025_PLOSONE.md",
         "wiki/arguments/journal-articles/Science/Argument_Fortunato_2018_Science.md",
@@ -178428,7 +178421,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+        "wiki/arguments/journal-articles/Open Education Research/Argument_Wu_2021_OER.md"
       ],
       "title": "Time to pause: Giving and receiving feedback in clinical education"
     },
@@ -180230,7 +180223,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
+        "wiki/arguments/journal-articles/Open Education Research/Argument_Wu_2021_OER.md",
         "wiki/theories/learning-science-cognitive-science/Growth Mindset.md"
       ],
       "title": "Mind your errors: Evidence for a neural mechanism linking growth mind-set to adaptive posterror adjustments"
@@ -183188,7 +183181,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
+        "wiki/arguments/journal-articles/Open Education Research/Argument_Wu_2021_OER.md",
         "wiki/theories/learning-science-cognitive-science/Response Certitude Model.md"
       ],
       "title": "Feedback strategies for interactive learning tasks"
@@ -185549,7 +185542,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
+        "wiki/arguments/journal-articles/Open Education Research/Argument_Wu_2021_OER.md",
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md",
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_AsGoodAsGold.md"
       ],
@@ -185622,7 +185615,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
+        "wiki/arguments/journal-articles/Open Education Research/Argument_Wu_2021_OER.md",
         "wiki/arguments/reports-policy-documents/Argument_Bouckaert_2023_OECD.md"
       ],
       "title": "From monologue to dialogue: improving written feedback processes in mass higher education"
@@ -186234,7 +186227,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+        "wiki/arguments/journal-articles/Open Education Research/Argument_Wu_2021_OER.md"
       ],
       "title": "Objectives and key results: Driving focus, alignment, and engagement with OKRs"
     },
@@ -187447,7 +187440,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
+        "wiki/arguments/journal-articles/Open Education Research/Argument_Wu_2021_OER.md",
         "wiki/persons/new-zealand/Graham Nuthall.md"
       ],
       "title": "Understanding learning in the classroom. Report to the Ministry of Education. Understanding Learning and Teaching Project 3"
@@ -187464,7 +187457,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/New Zealand Journal of Educational Studies/Argument_Snook_2010_NZJES.md",
-        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
+        "wiki/arguments/journal-articles/Open Education Research/Argument_Wu_2021_OER.md",
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md",
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_AsGoodAsGold.md",
         "wiki/concepts/research-methodology/Critique of Meta-analysis.md",
@@ -188724,8 +188717,8 @@
         "wiki/arguments/books/Cowen(Ed.)_2009_Springer/Argument_Rizvi_Lingard_2009_OECDEducationPolicy.md",
         "wiki/arguments/journal-articles/Australian Educational Researcher/Argument_Skourdoumbis_2024_AER.md",
         "wiki/arguments/journal-articles/Global Social Policy/Argument_Niemann_Martens_2018_GSP.md",
+        "wiki/arguments/journal-articles/Research in Educational Development/Argument_Wu_Peng_2025_RED.md",
         "wiki/arguments/journal-articles/Teachers College Record/Argument_Munch_2014_TCR.md",
-        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md",
         "wiki/concepts/educational-policy-reform/Educational Brokerage Agency.md",
         "wiki/concepts/educational-policy-reform/Research-Practice Partnership.md",
         "wiki/concepts/learning-science-cognitive-science/Educational Neuroscience.md"
@@ -192501,7 +192494,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+        "wiki/arguments/journal-articles/Open Education Research/Argument_Wu_2021_OER.md"
       ],
       "title": "Building online learning communities: Effective strategies for the virtual classroom"
     },
@@ -193179,7 +193172,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+        "wiki/arguments/journal-articles/Open Education Research/Argument_Wu_2021_OER.md"
       ],
       "title": "Using learning analytics to scale the provision of personalised feedback"
     },
@@ -197277,7 +197270,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+        "wiki/arguments/journal-articles/Open Education Research/Argument_Wu_2021_OER.md"
       ],
       "title": "PISA 2015 results (Volume II), Policies and practices for successful schools"
     },
@@ -201303,7 +201296,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+        "wiki/arguments/journal-articles/Open Education Research/Argument_Wu_2021_OER.md"
       ],
       "title": "Feedback: All that effort, but what is the effect"
     },
@@ -203905,7 +203898,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
+        "wiki/arguments/journal-articles/Open Education Research/Argument_Wu_2021_OER.md",
         "wiki/persons/australia/D. Royce Sadler.md"
       ],
       "title": "On the definition of feedback"
@@ -214657,7 +214650,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
+        "wiki/arguments/journal-articles/Open Education Research/Argument_Wu_2021_OER.md",
         "wiki/arguments/reports-policy-documents/Argument_Bouckaert_2023_OECD.md",
         "wiki/concepts/competency-and-assessment/Formative Assessment.md",
         "wiki/concepts/competency-and-assessment/Success Criteria.md",
@@ -214784,7 +214777,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md"
+        "wiki/arguments/journal-articles/Research in Educational Development/Argument_Wu_Peng_2025_RED.md"
       ],
       "title": "Integrating neuroscience and learning: now’s the time"
     },
@@ -217149,7 +217142,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md",
+        "wiki/arguments/journal-articles/Research in Educational Development/Argument_Wu_Peng_2025_RED.md",
         "wiki/facts/global/International Society of the Learning Sciences.md"
       ],
       "title": "The new science of learning"
@@ -217483,7 +217476,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md",
+        "wiki/arguments/journal-articles/Research in Educational Development/Argument_Wu_Peng_2025_RED.md",
         "wiki/facts/global/International Society of the Learning Sciences.md"
       ],
       "title": "Computer support for knowledge-building communities"
@@ -220155,7 +220148,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+        "wiki/arguments/journal-articles/Open Education Research/Argument_Wu_2021_OER.md"
       ],
       "title": "Self-regulatory processes during computer skill acquisition: Goal and self-evaluative influences"
     },
@@ -221597,7 +221590,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
+        "wiki/arguments/journal-articles/Open Education Research/Argument_Wu_2021_OER.md",
         "wiki/concepts/instruction-pedagogy/Student Self-Assessment.md"
       ],
       "title": "Encyclopedia of the sciences of learning"
@@ -227230,7 +227223,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+        "wiki/arguments/journal-articles/Open Education Research/Argument_Wu_2021_OER.md"
       ],
       "title": "Cooperative learning and achievement: Theory and research"
     },
@@ -239153,7 +239146,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md",
+        "wiki/arguments/journal-articles/Research in Educational Development/Argument_Wu_Peng_2025_RED.md",
         "wiki/facts/australia/Science of Learning Research Centre.md"
       ],
       "title": "Strong Beginnings"
@@ -241029,7 +241022,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+        "wiki/arguments/journal-articles/Open Education Research/Argument_Wu_2021_OER.md"
       ],
       "title": "Metamemory accuracy: Effects of feedback and the stability of individual differences"
     },
@@ -241959,7 +241952,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md"
+        "wiki/arguments/journal-articles/Research in Educational Development/Argument_Wu_Peng_2025_RED.md"
       ],
       "title": "Advances in cognitive load theory"
     },
@@ -246428,7 +246421,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md"
+        "wiki/arguments/journal-articles/Research in Educational Development/Argument_Wu_Peng_2025_RED.md"
       ],
       "title": "Insights from the science of learning for education: leveraging scientific knowledge for innovations in teaching and learning"
     },
@@ -248547,7 +248540,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
+        "wiki/arguments/journal-articles/Open Education Research/Argument_Wu_2021_OER.md",
         "wiki/theories/learning-science-cognitive-science/Growth Mindset.md"
       ],
       "title": "Goal orientation versus self-regulation: Different labels or different constructs"
@@ -250114,7 +250107,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+        "wiki/arguments/journal-articles/Open Education Research/Argument_Wu_2021_OER.md"
       ],
       "title": "Types and frequencies of feedback interventions in classroom interaction in secondary education"
     },
@@ -250531,7 +250524,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+        "wiki/arguments/journal-articles/Open Education Research/Argument_Wu_2021_OER.md"
       ],
       "title": "Thought and language"
     },
@@ -256100,6 +256093,21 @@
       ],
       "title": ""
     },
+    "Wieman, 2014": {
+      "aliases": [
+        "Wieman, 2014",
+        "Wieman (2014)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Wieman, 2014"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Research in Educational Development/Argument_Peng_2015_RED.md"
+      ],
+      "title": "The Similarities between Research in Education and Research in the Hard Sciences"
+    },
     "Wiener, 1972": {
       "aliases": [
         "Wiener, 1972",
@@ -256126,7 +256134,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+        "wiki/arguments/journal-articles/Open Education Research/Argument_Wu_2021_OER.md"
       ],
       "title": "Cybernetics or Control and Communication in the Animal and the Machine"
     },
@@ -256498,7 +256506,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md",
+        "wiki/arguments/journal-articles/Research in Educational Development/Argument_Wu_Peng_2025_RED.md",
         "wiki/concepts/learning-science-cognitive-science/Automaticity.md"
       ],
       "title": "另类事实:知识及其敌人"
@@ -257483,7 +257491,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md"
+        "wiki/arguments/journal-articles/Research in Educational Development/Argument_Wu_Peng_2025_RED.md"
       ],
       "title": "Three problems in the marriage of neuroscience and education"
     },
@@ -257529,7 +257537,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md"
+        "wiki/arguments/journal-articles/Research in Educational Development/Argument_Wu_Peng_2025_RED.md"
       ],
       "title": "为什么学生不喜欢上学?"
     },
@@ -258324,7 +258332,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+        "wiki/arguments/journal-articles/Open Education Research/Argument_Wu_2021_OER.md"
       ],
       "title": "The power of feedback revisited: A meta-analysis of educational feedback research"
     },
@@ -265304,7 +265312,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md"
+        "wiki/arguments/journal-articles/Research in Educational Development/Argument_Wu_Peng_2025_RED.md"
       ],
       "title": "雄性衰落"
     },
@@ -265786,7 +265794,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Research/Argument_Zhang_Zhao_2026_EDR.md"
+        "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Zhao_2026_EDR.md"
       ],
       "title": ""
     },
@@ -265818,7 +265826,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+        "wiki/arguments/journal-articles/Open Education Research/Argument_Wu_2021_OER.md"
       ],
       "title": "Toward a better understanding of student perceptions of writing feedback: A mixed methods study"
     },
@@ -268215,7 +268223,6 @@
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Terhart_2011_JCS.md",
         "wiki/arguments/journal-articles/Nordic Psychology/Argument_Nielsen_2021_NordPsych.md",
         "wiki/arguments/journal-articles/Zeitschrift für Erziehungswissenschaft/Argument_Wecker_2016_ZfE.md",
-        "wiki/arguments/journal-articles/教育发展研究/Argument_Peng_2015_RED.md",
         "wiki/concepts/instruction-pedagogy/Constructivist Instruction.md"
       ],
       "title": ""
@@ -268980,6 +268987,21 @@
       ],
       "title": ""
     },
+    "康德, 2005": {
+      "aliases": [
+        "康德, 2005",
+        "康德 (2005)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "康德, 2005"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Research in Educational Development/Argument_Peng_2015_RED.md"
+      ],
+      "title": "论教育学"
+    },
     "廖青, 2019": {
       "aliases": [
         "廖青, 2019",
@@ -269162,6 +269184,21 @@
       ],
       "title": ""
     },
+    "彭正梅, 2011": {
+      "aliases": [
+        "彭正梅, 2011",
+        "彭正梅 (2011)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "彭正梅, 2011"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Research in Educational Development/Argument_Peng_2015_RED.md"
+      ],
+      "title": "生命、实践和教育学学科身份的寻求：“教化”的历史考察"
+    },
     "彭正梅等, 2019": {
       "aliases": [
         "彭正梅等, 2019",
@@ -269173,7 +269210,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+        "wiki/arguments/journal-articles/Open Education Research/Argument_Wu_2021_OER.md"
       ],
       "title": "如何培养高阶能力——哈蒂“可见的学习”的视角"
     },
@@ -270127,6 +270164,21 @@
       ],
       "title": ""
     },
+    "本纳, 2006": {
+      "aliases": [
+        "本纳, 2006",
+        "本纳 (2006)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "本纳, 2006"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Research in Educational Development/Argument_Peng_2015_RED.md"
+      ],
+      "title": "普通教育学"
+    },
     "本赛德, 1999": {
       "aliases": [
         "本赛德, 1999",
@@ -270367,6 +270419,21 @@
         "wiki/facts/china/ECNU Declaration on Evidence-Based Research.md"
       ],
       "title": ""
+    },
+    "柳学智, 1991": {
+      "aliases": [
+        "柳学智, 1991",
+        "柳学智 (1991)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "柳学智, 1991"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Research in Educational Development/Argument_Peng_2015_RED.md"
+      ],
+      "title": "元分析技术"
     },
     "核心主张, 2015": {
       "aliases": [
@@ -271852,7 +271919,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+        "wiki/arguments/journal-articles/Open Education Research/Argument_Wu_2021_OER.md"
       ],
       "title": "学生反馈素养论纲: 内涵、模型与发展"
     },
@@ -271991,21 +272058,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/persons/us/Jacob S. Hacker.md"
-      ],
-      "title": ""
-    },
-    "解析哈蒂, 2009": {
-      "aliases": [
-        "解析哈蒂, 2009",
-        "解析哈蒂 (2009)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "解析哈蒂, 2009"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/教育发展研究/Argument_Peng_2015_RED.md"
       ],
       "title": ""
     },
@@ -272386,7 +272438,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+        "wiki/arguments/journal-articles/Open Education Research/Argument_Wu_2021_OER.md"
       ],
       "title": "通向21世纪技能的学习环境设计———美国《21世纪学习环境路线图》述评"
     },

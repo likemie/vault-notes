@@ -115,7 +115,7 @@ sources:
 part_of:
 status: draft
 created: 2026-06-26
-updated: 2026-12-12
+updated: 2026-12-13
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Yu_Xie_2025_JHE"
@@ -126,7 +126,7 @@ argument_related_count: 88
 argument_related_level: 8
 argument_related_stars: "💎💎⭐⭐"
 argument_related_color: "#fecdd3"
-journal: "高等教育研究"
+journal: "Journal of Higher Education"
 ---
 > [!question]
 > 全球[[Geopolitics|地缘政治]]竞争加剧正在深刻重塑高等教育的合作发展格局，而中文[[Document|文献]]中对[[Geopolitics of Higher Education\|高等教育地缘政治]]意义的研究缺乏系统梳理。地缘政治视角在高等教育研究中经历了怎样的发展脉络，围绕哪些关键议题展开，其理论[[Paradigm\|范式]]如何演化？
@@ -588,7 +588,7 @@ journal: "高等教育研究"
 ---
 
 > [!warning] 自述局限
-> 该文是一篇[[Literature Review\|文献综述]]，主要基于国际英文文献展开梳理和讨论，中文文献中的相关研究涉及较少。文中对各理论流派的概念和命题进行了系统介绍，但对具体经验研究案例的深入分析有限。论文提出的[[Space Production\|空间生产]]三元维度[[Analytic Framework\|分析框架]]尚属初步整合，其经验适用性和[[Operationalization\|操作化]]路径有待[[Cumulative Innovation|后续研究]]进一步检验和完善。
+> 该文是一篇[[Literature Review\|文献综述]]，主要基于国际英文文献展开梳理和讨论，中文文献中的相关研究涉及较少。文中对各理论流派的概念和命题进行了系统介绍，但对具体经验研究案例的深入分析有限。该文提出的[[Space Production\|空间生产]]三元维度[[Analytic Framework\|分析框架]]尚属初步整合，其经验适用性和[[Operationalization\|操作化]]路径有待[[Cumulative Innovation|后续研究]]进一步检验和完善。
 
 ---
 

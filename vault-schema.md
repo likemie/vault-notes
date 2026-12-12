@@ -204,14 +204,14 @@ wiki/
 期刊论文 Argument 的二级归档规则：
 
 - 目标路径为 `wiki/arguments/journal-articles/<journal-name>/Argument_<Author>_<Year>_<JournalAbbrev>.md`。
-- `<journal-name>` 使用条目 frontmatter 的 `journal` 全称；若期刊名称含 `/` 或 `:` 等不适合作为路径的字符，用空格替换并压缩连续空格。
+- `<journal-name>` 使用条目 frontmatter 的 `journal` **英文全称**（即使中文期刊亦须使用其官方或通用英文刊名，不得使用中文）；若期刊名称含 `/` 或 `:` 等不适合作为路径的字符，用空格替换并压缩连续空格。
 - 对应 source record 的最终文件名为 `<Author>_<Year>_<JournalAbbrev>.md`，即去掉 Argument 文件名前缀 `Argument_`。
 
 `<JournalAbbrev>` 以 `citation/journals.json` 为唯一命名依据。该文件只存 `{期刊全名: 库内唯一代码}`，无期刊介绍、数量、条目路径、历史缩写或人类可读页面；代码按不区分大小写全库唯一，可使用较长代码消歧。AI 先查表，未登记时用 `.venv/bin/python3 scripts/citation_index.py --register-journal "<期刊全名>" <代码>` 显式登记，脚本不根据新论文文件名自动生成代码，也不覆盖已登记代码。
 
 旧文件名默认保留，不因新增注册表自动批量改名；用户要求统一旧名称时，按注册表迁移 Argument、source record、本地 PDF 和配套目录，更新正文引用，再由脚本重建索引与关系。新建或改名的期刊 Argument 必须使用登记代码；已有文件只在 `journal` 全名保持原值时兼容旧名称，修改期刊归属后重新校验。日常以 HEAD 判断旧文件，CI 以 PR 基线或推送前提交判断，防止错误名称随提交后被当作旧名放行。
 
-基础索引先运行 `citation_index.py --journals-check`；lint 报告 `JOURNAL_NAMING` / `JOURNAL_REGISTRY_INVALID`，同一规则已接入 CI。`source_record.py article` 新建期刊来源时传入 `--journal "<期刊全名>"`，在移动 PDF 前校验最终 `--record-name`；`finalize` 也校验对应 Argument。书籍与报告不受期刊代码表约束。
+基础索引先运行 `citation_index.py --journals-check`；lint 报告 `JOURNAL_NAMING` / `JOURNAL_NON_ENGLISH` / `JOURNAL_REGISTRY_INVALID` / `JOURNAL_REGISTRY_NON_ENGLISH`，同一规则已接入 CI。`source_record.py article` 新建期刊来源时传入 `--journal "<期刊英文全称>"`，在移动 PDF 前校验最终 `--record-name`；`finalize` 也校验对应 Argument。书籍与报告不受期刊代码表约束。
 
 ---
 

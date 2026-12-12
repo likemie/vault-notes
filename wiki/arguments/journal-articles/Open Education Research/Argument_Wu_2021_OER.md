@@ -7,7 +7,7 @@ title: "Argument_Wu_2021_OER"
 argument_key: "Argument_Wu_2021_OER"
 argument_display_title: "迈向更有效的反馈: 哈蒂“可见的学习”的模式"
 argument_kind: "journal-article"
-argument_related_count: 60
+argument_related_count: 68
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -22,7 +22,7 @@ citation_aliases:
   - "伍绍杨和彭正梅, 2021"
   - "伍绍杨和彭正梅 (2021)"
 isbn: ""
-journal: "开放教育研究"
+journal: "Open Education Research"
 tags:
   - theme/feedback
   - theme/formative-assessment
@@ -39,9 +39,8 @@ related_concepts:
   - "[[Blended Learning]]"
   - "[[Learning Analytics]]"
   - "[[Constructivist Paradigm]]"
+  - "[[Student Self-Assessment]]"
   - "[[Paradigm]]"
-  - "[[Reliability]]"
-  - "[[Feedback Literacy]]"
   - "[[Feedback]]"
   - "[[Self-Efficacy]]"
   - "[[Locus of Control]]"
@@ -49,6 +48,7 @@ related_concepts:
   - "[[Document]]"
   - "[[Source Evaluation]]"
   - "[[Programmed Instruction]]"
+  - "[[Reliability]]"
   - "[[Formative Assessment]]"
   - "[[Variable]]"
   - "[[Alienation]]"
@@ -56,6 +56,7 @@ related_concepts:
   - "[[Procedural Knowledge]]"
   - "[[Metacognition]]"
   - "[[Learning Strategies]]"
+  - "[[Feedback Literacy]]"
   - "[[Learning Intentions]]"
   - "[[Success Criteria]]"
   - "[[Student Motivation]]"
@@ -70,6 +71,7 @@ related_concepts:
   - "[[Peer Assessment]]"
   - "[[Think-Aloud]]"
   - "[[Community of Inquiry]]"
+  - "[[Interactive Video and Multimedia]]"
   - "[[Flow]]"
   - "[[Intelligent Tutoring Systems]]"
   - "[[Heterogeneity]]"
@@ -78,8 +80,11 @@ related_concepts:
   - "[[Self-Regulated Learning]]"
   - "[[Creativity]]"
 related_theories:
+  - "[[Feedback Intervention Theory]]"
   - "[[Behaviorism]]"
   - "[[Growth Mindset]]"
+  - "[[Response Certitude Model]]"
+  - "[[3P Feedback Model]]"
   - "[[Cognitive Constructivism]]"
 related_methods:
   - "[[Meta-analysis]]"
@@ -89,8 +94,11 @@ related_methods:
 related_persons:
   - "[[John Hattie]]"
   - "[[B. F. Skinner]]"
-  - "[[Michael Sadler]]"
+  - "[[D. Royce Sadler]]"
   - "[[Lev Vygotsky]]"
+  - "[[David Carless]]"
+  - "[[Carol Dweck]]"
+  - "[[Graham Nuthall]]"
 related_facts:
   - "[[PISA]]"
   - "[[Open Knowledge Repository]]"
@@ -106,7 +114,7 @@ updated: 2026-12-13
 > 在[[Visible Learning|可见的学习]]（[[Visible Learning]]）对 252 个[[Academic Achievement|学业成就]]影响因素的[[Meta-analysis|元分析]]综合中，反馈平均[[Effect Size|效应量]]达 $d = 0.70\text{–}0.79$，远超 0.40 基准（Hattie & Zierer, 2019）。然而在教学实践中，约三分之一的反馈因方式不当而带来负面影响，[[Feedback Intervention Theory|反馈干预理论]]对此作出了系统解释（Kluger & DeNisi, 1996），教师普遍倾向给出缺乏实质内容的宽泛表扬（Voerman et al., 2012），[[PISA|国际学生评估项目]]（Programme for International Student Assessment, PISA）2015 数据亦显示学生感知的反馈与科学成绩呈显著负相关（Peña-López, 2016）。在中国[[21st Century Skills and Competencies Discourse|核心素养]]改革转向[[Critical Thinking|批判性思维]]与合作沟通等不确定性较高阶能力（邓莉等，2016），且后疫情时代[[Blended Learning|混合学习]]与[[Learning Analytics|学习分析学]]兴起的背景下（董艳，2020），如何构建兼顾认知规律、个体素养与社会情境的反馈模式，并使其在课堂时机、互动结构与数字媒介中有效落地？
 
 > [!claim] 核心主张
-> 有效反馈需综合[[Behaviorism|行为主义]]的目标强化、认知主义的差距缩减与[[Constructivist Paradigm|建构主义]]的对话建构，依托[[John Hattie|约翰·哈蒂]]（John Hattie）的三视角（正馈、后馈、前馈）与四层面（个人、任务、过程、自我调节）矩阵动态匹配学习阶段，同时纳入学习者自我评价能力、[[Growth Mindset|成长型思维]]以及信任且欢迎错误的课堂文化，最终通过课前、课中与课后的时机设计、双向师生对话及兼顾高阶提示的数字媒介使学习对师生双方可见。
+> 有效反馈需综合[[Behaviorism|行为主义]]的目标强化、认知主义的差距缩减与[[Constructivist Paradigm|建构主义]]的对话建构，依托[[John Hattie|约翰·哈蒂]]（John Hattie）的三视角（正馈、后馈、前馈）与四层面（个人、任务、过程、自我调节）矩阵动态匹配学习阶段，同时纳入学习者[[Student Self-Assessment|自我评价]]能力、[[Growth Mindset|成长型思维]]以及信任且欢迎错误的课堂文化，最终通过课前、课中与课后的时机设计、双向师生对话及兼顾高阶提示的数字媒介使学习对师生双方可见。
 
 > [!concept-lens] 阅读透镜
 > - **对象** 教育心理学三大反馈[[Paradigm|范式]]、哈蒂的反馈分类矩阵、学习者与社会情境调节机制，以及课堂实践的时机、互动与媒介维度。
@@ -169,12 +177,12 @@ updated: 2026-12-13
 > - **操作机制** 西德尼·普莱西（Sidney Pressey）设计的教学机器要求学生重复回答同一道题直至答对，才能进入下一题；伯尔赫斯·弗雷德里克·斯金纳（B. F. Skinner）在此基础上发展[[Programmed Instruction|程序教学]]，按固定顺序编排教学内容，让学生自定步调学习并依靠即时反馈压低错误率。
 > - **适用与局限** 这类机制利于新手建立基础反应，但因将人的认知加工视为黑箱，学生容易机械记住答案而缺乏真正理解；实证亦发现基于外部奖励或惩罚的反馈有时会产生反向抑制作用（Kessels et al., 2008），超出趋利避害联结的解释范围。
 
-> [!sub-claim] 2. 认知主义要求根据差距和自信度提供纠错线索
+> [!sub-claim] 2. 认知主义要求根据差距和自[[Reliability|信度]]提供纠错线索
 
 > [!def] 认知主义的反馈界定与[[Formative Assessment|形成性评价]]三阶段
-> 20 世纪 70 年代起，认知主义把学习视为信息加工，当刺激与学习者认知结构不一致时个体会陷入失衡状态，反馈提供同化或顺应所需的信息。拉马普拉萨德（Arkalgud Ramaprasad）界定，唯有缩小实际水平与目标水平之间差距的信息才构成真正的反馈（Ramaprasad, 1983）。罗伊斯·[[D. Royce Sadler|萨德勒]]（D. Royce Sadler）据此提出[[Formative Assessment|形成性评价]]的三个阶段：明确目标或标准、将现有水平与目标比较，以及采取恰当行动缩小差距（Sadler, 1989）。
+> 20 世纪 70 年代起，认知主义把学习视为信息加工，当刺激与学习者认知结构不一致时个体会陷入失衡状态，反馈提供同化或顺应所需的信息。拉马普拉萨德（Arkalgud Ramaprasad）界定，唯有缩小实际水平与目标水平之间差距的信息才构成真正的反馈（Ramaprasad, 1983）。[[D. Royce Sadler|罗伊斯·萨德勒]]（D. Royce Sadler）据此提出[[Formative Assessment|形成性评价]]的三个阶段：明确目标或标准、将现有水平与目标比较，以及采取恰当行动缩小差距（Sadler, 1989）。
 
-> [!proc] 反应确信度模型的三周期加工与决策分支（Kulhavy & Stock, 1989）
+> [!proc] [[Response Certitude Model|反应确信度模型]]的三周期加工与决策分支（Kulhavy & Stock, 1989）
 > 1. **三周期循环结构** [[Response Certitude Model|反应确信度模型]]（Response Certitude Model）包含三个周期，每个周期均由外部输入、学习者将输入与基准比较以及输出或作出反应三个环节构成。
 > 2. **周期Ⅱ的双[[Variable|变量]]评估** 学习者对反馈的认知加工取决于两个关键变量：感知到的输入与参考基准之间的差距，以及学生对自身回答正确性的确信度。
 > 3. **差[[Alienation|异化]]反馈匹配** 差距较大时，重新教授比单纯反馈更有效；差距较小且确信度高时，仅判断正误的验证性反馈即可满足需求；差距较小但确信度低时，则需要提供精加工（Elaboration）反馈以辅助纠错。
@@ -198,7 +206,7 @@ updated: 2026-12-13
 > [!figure]- 图2：学习者接收反馈的五阶段模型（Bangert-Drowns et al., 1991）
 > ![](https://img.mylikemie.icu/sources/Wu_2021_OER/figures/Wu_2021_OER_Fig2_Five_Stage_Feedback_Model.jpg)
 
-> [!theory-components] 3P 反馈模型与[[Feedback Literacy|学生反馈素养]]的核心构成（Carless & Boud, 2018; Carless, 2019）
+> [!theory-components] [[3P Feedback Model|3P 反馈模型]]与[[Feedback Literacy|学生反馈素养]]的核心构成（Carless & Boud, 2018; Carless, 2019）
 > - **预知因素（Presage）**
 >   涵盖学习者个体特征与教学情境，决定相同反馈在不同学习者身上产生差异化的起点。
 > - **过程（Process）**
@@ -365,7 +373,7 @@ updated: 2026-12-13
 > - **3–5** Nuthall and Alton-Lee (1997) 指出所有学生掌握新学习内容所需的最少反复接触次数（次）
 > - **1/5** Zumbrunn et al. (2016) 指出因缺乏良好师生关系而直接拒绝教师反馈的学生比例
 > - **80%** Nuthall (2007) 发现未受系统训练的同伴反馈中不准确或流于肤浅的比例
-> - **0.54** [[Visible Learning|可见的学习]]研究中互动性视频的效应量
+> - **0.54** [[Visible Learning|可见的学习]]研究中[[Interactive Video and Multimedia|互动性视频]]的效应量
 > - **0.51** 可见的学习研究中[[Intelligent Tutoring Systems|智能辅导系统]]的效应量
 > - **0.48** Wisniewski et al. (2020) 针对 435 项反馈研究元分析的合并效应量
 
@@ -374,13 +382,13 @@ updated: 2026-12-13
 ## 关键引用
 
 > [!citation-card] [[John Hattie|哈蒂]]关于表扬干扰任务信息的论断
-> 表扬的最大问题是会干扰和稀释任务信息。像大多数人一样，学生容易想起表扬，而减少对有用信息的关注。如果表扬是言不由衷的，那么它可能会削弱教师的可信度，或者导致学习者错误地自我感觉良好。
+> 表扬的最大问题是会干扰和稀释任务信息。像大多数人一样，学生容易想起表扬，而减少对有用信息的关注。如果表扬是言不由衷的，那么它可能会削弱教师的可[[Reliability|信度]]，或者导致学习者错误地自我感觉良好。
 
 > [!citation-card] 哈蒂关于反馈三文治与内在动机的批判
 > 无论是表扬还是批评，本质上都是[[Behaviorism|行为主义]]的反馈方式，即利用学习者趋利避害的行为倾向产生作用，而这会导致一种不可取的状态，即降低内在动机和提升外在动机——这意味着学习者必须依赖外在的奖励、监督或惩罚才能学习，因而不利于培养自主的、有内驱力的学习者。
 
 > [!citation-card] 哈蒂反馈模型的双向可见核心
-> “[[Visible Learning|可见的学习]]”的核心信息是“教师要以学生的眼睛去看学习，而学生要将自己看作教师”（Hattie, 2009），依靠师生之间的对话与反馈完成学习。一方面，教师要向学生寻求关于自身影响力的反馈，教师的专业性体现在运用学生反馈改进自己的教学上；另一方面，学生要利用教师的反馈促进自己的学习，要将其作为参考点校准自我评价，不断提高自我监控和自我调整能力，最终成为自我导向的学习者。
+> “[[Visible Learning|可见的学习]]”的核心信息是“教师要以学生的眼睛去看学习，而学生要将自己看作教师”（Hattie, 2009），依靠师生之间的对话与反馈完成学习。一方面，教师要向学生寻求关于自身影响力的反馈，教师的专业性体现在运用学生反馈改进自己的教学上；另一方面，学生要利用教师的反馈促进自己的学习，要将其作为参考点校准[[Student Self-Assessment|自我评价]]，不断提高自我监控和自我调整能力，最终成为自我导向的学习者。
 
 ---
 

@@ -21,11 +21,11 @@ related_concepts:
   - "[[Hopelessness in Schooling]]"
   - "[[Habitus]]"
   - "[[Academic Achievement]]"
+  - "[[Phronesis]]"
   - "[[Counter-School Culture]]"
   - "[[Stereotype Threat]]"
   - "[[Blaming the Victim]]"
   - "[[Discourse]]"
-  - "[[Phronesis]]"
   - "[[Opportunity Structure]]"
   - "[[Educational Expectations]]"
   - "[[Paradigm]]"
@@ -65,7 +65,7 @@ sources:
 part_of:
 status: draft
 created: 2026-11-19
-updated: 2026-11-25
+updated: 2026-12-13
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Xie_2017_PKUER"
@@ -76,7 +76,7 @@ argument_related_count: 37
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#dbeafe"
-journal: "北京大学教育评论"
+journal: "Peking University Education Review"
 ---
 
 ---
@@ -85,7 +85,7 @@ journal: "北京大学教育评论"
 > 21 世纪以来中国农村社会广泛传播的新“读书无用论”思潮，究竟反映了底层群体盲目的反智主义情绪与对学校知识的非理性排斥，还是植根于行动者对宏观社会结构变迁与微观生活机遇的现实反思？如何摆脱外部观察者的病理化审视视角，从农村底层居民自身的生活史情境与[[Emic and Etic|主位逻辑]]出发，重新理解转型期农村居民的教育观念与行动选择？
 
 > [!claim] 核心主张
-> “读书无用论”属于外部研究者与公共舆论建构的污名化标签，遮蔽了底层行动者的主位逻辑。农村底层居民始终深谙学校教育与社会流动之间的工具联系，其展现的冷漠与退却实质为“[[Hopelessness in Schooling|读书无望]]”：宏观社会结构的阶层固化与差异化的教育机会分配格局，经由日常生活实践内化为底层家长的[[Habitus|生存心态]]，促使其对子女实际[[Academic Achievement|学业成就]]与流动终点形成克制的主观期望。在普通高校文凭贬值、昂贵就学成本以及关系资本门槛的多重挤压下，调低期望并缩减教育投入体现了弱势群体规避家庭经济破产风险的防御性实践理性，区别于西方工人阶层的[[Counter-School Culture|反学校亚文化]]抵制。
+> “读书无用论”属于外部研究者与公共舆论建构的污名化标签，遮蔽了底层行动者的主位逻辑。农村底层居民始终深谙学校教育与社会流动之间的工具联系，其展现的冷漠与退却实质为“[[Hopelessness in Schooling|读书无望]]”：宏观社会结构的阶层固化与差异化的教育机会分配格局，经由日常生活实践内化为底层家长的[[Habitus|生存心态]]，促使其对子女实际[[Academic Achievement|学业成就]]与流动终点形成克制的主观期望。在普通高校文凭贬值、昂贵就学成本以及关系资本门槛的多重挤压下，调低期望并缩减教育投入体现了弱势群体规避家庭经济破产风险的防御性[[Phronesis|实践理性]]，区别于西方工人阶层的[[Counter-School Culture|反学校亚文化]]抵制。
 
 > [!concept-lens] 阅读透镜
 > - **对象** 中部地区中县农村居民在基础教育布局调整、高等教育大众化扩张与城乡劳动力市场转型时期的学业投资决策、教育观念及代际流动策略。

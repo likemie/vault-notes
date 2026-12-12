@@ -3592,8 +3592,31 @@ def check_journal_self_pages(path: Path, text: str, data: Optional[Dict[str, Any
         ))
 
 
+def _legacy_registry_keys() -> set[str]:
+    """Return journal keys already present at git HEAD (or VAULT_LINT_BASE)."""
+    base = os.environ.get("VAULT_LINT_BASE") or "HEAD"
+    try:
+        proc = subprocess.run(
+            ["git", "show", f"{base}:citation/journals.json"],
+            cwd=find_vault_root(),
+            capture_output=True,
+            text=True,
+            timeout=5,
+        )
+        if proc.returncode == 0 and proc.stdout.strip():
+            data = json.loads(proc.stdout)
+            if isinstance(data, dict):
+                return set(data.keys())
+    except (OSError, subprocess.SubprocessError, ValueError):
+        pass
+    return set()
+
+
 def check_journal_naming(path: Path, data: Dict[str, Any], issues: List[Issue]) -> None:
     from citation_index import article_problem, is_legacy, load_registry
+    journal = data.get("journal")
+    if isinstance(journal, str) and re.search(r"[\u4e00-\u9fff]", journal) and not is_legacy(path, data):
+        issues.append(Issue("ERROR", rel(path), f"journal 字段必须使用英文全称，不得包含中文：{journal}", code="JOURNAL_NON_ENGLISH"))
     try:
         registry = load_registry()
     except (OSError, ValueError):
@@ -4558,9 +4581,29 @@ def lint_vault(paths: List[Path], strict: bool = False, full: bool = False, fix:
     check_link_exceptions(issues)
     from citation_index import load_registry
     try:
-        load_registry()
+        registry = load_registry()
     except (OSError, ValueError) as exc:
         issues.append(Issue("ERROR", "citation/journals.json", str(exc), code="JOURNAL_REGISTRY_INVALID"))
+    else:
+        non_en = [k for k in registry if re.search(r"[\u4e00-\u9fff]", k)]
+        if non_en:
+            legacy_keys = _legacy_registry_keys()
+            new_non_en = [k for k in non_en if k not in legacy_keys]
+            old_non_en = [k for k in non_en if k in legacy_keys]
+            if new_non_en:
+                issues.append(Issue(
+                    "ERROR",
+                    "citation/journals.json",
+                    f"journals.json 新增期刊名必须使用英文全称，不得包含中文：{', '.join(new_non_en)}",
+                    code="JOURNAL_REGISTRY_NON_ENGLISH",
+                ))
+            if old_non_en:
+                issues.append(Issue(
+                    "INFO",
+                    "citation/journals.json",
+                    f"journals.json 尚存历史非英文期刊名（新登记期刊须用英文）：{', '.join(old_non_en)}",
+                    code="JOURNAL_REGISTRY_NON_ENGLISH",
+                ))
     by_title, path_to_title = load_index(issues)
     argument_citations, citation_stems = build_argument_citation_maps([], issues)
 

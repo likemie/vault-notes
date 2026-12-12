@@ -84,7 +84,7 @@ argument_related_count: 43
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
-journal: "现代大学教育"
+journal: "Modern University Education"
 book_title: ""
 publication_place: ""
 publisher: ""

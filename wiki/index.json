@@ -59224,6 +59224,16 @@
     "path": "wiki/arguments/journal-articles/British Educational Research Journal/Argument_Wrigley_2018_BERJ.md"
   },
   {
+    "title": "Argument_Fan_2026_BCAS",
+    "type": "argument",
+    "path": "wiki/arguments/journal-articles/Bulletin of Chinese Academy of Sciences/Argument_Fan_2026_BCAS.md"
+  },
+  {
+    "title": "Argument_Mo_2026_BNSFC",
+    "type": "argument",
+    "path": "wiki/arguments/journal-articles/Bulletin of National Natural Science Foundation of China/Argument_Mo_2026_BNSFC.md"
+  },
+  {
     "title": "Argument_Macher_1998_CMR",
     "type": "argument",
     "path": "wiki/arguments/journal-articles/California Management Review/Argument_Macher_1998_CMR.md"
@@ -59572,6 +59582,11 @@
     "title": "Argument_Rickinson_2022_EducRes",
     "type": "argument",
     "path": "wiki/arguments/journal-articles/Educational Research/Argument_Rickinson_2022_EducRes.md"
+  },
+  {
+    "title": "Argument_Zhang_Zhao_2026_EDR",
+    "type": "argument",
+    "path": "wiki/arguments/journal-articles/Educational Research (China)/Argument_Zhang_Zhao_2026_EDR.md"
   },
   {
     "title": "Argument_Cowen_2019_ERE",
@@ -60024,6 +60039,11 @@
     "path": "wiki/arguments/journal-articles/Journal of Formative Design in Learning/Argument_Handley_2021_JFDL.md"
   },
   {
+    "title": "Argument_Yu_Xie_2025_JHE",
+    "type": "argument",
+    "path": "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Yu_Xie_2025_JHE.md"
+  },
+  {
     "title": "Argument_VanderKloet_Campisi_2023_JHEPM",
     "type": "argument",
     "path": "wiki/arguments/journal-articles/Journal of Higher Education Policy and Management/Argument_VanderKloet_Campisi_2023_JHEPM.md"
@@ -60114,6 +60134,11 @@
     "path": "wiki/arguments/journal-articles/Minerva/Argument_Logar_2014_Minerva.md"
   },
   {
+    "title": "Argument_Yang_2017_MUE",
+    "type": "argument",
+    "path": "wiki/arguments/journal-articles/Modern University Education/Argument_Yang_2017_MUE.md"
+  },
+  {
     "title": "Argument_Hao_2026_Nature",
     "type": "argument",
     "path": "wiki/arguments/journal-articles/Nature/Argument_Hao_2026_Nature.md"
@@ -60179,6 +60204,11 @@
     "path": "wiki/arguments/journal-articles/Nordic Psychology/Argument_Nielsen_2021_NordPsych.md"
   },
   {
+    "title": "Argument_Wu_2021_OER",
+    "type": "argument",
+    "path": "wiki/arguments/journal-articles/Open Education Research/Argument_Wu_2021_OER.md"
+  },
+  {
     "title": "Argument_Dang_2017_ORE",
     "type": "argument",
     "path": "wiki/arguments/journal-articles/Oxford Review of Education/Argument_Dang_2017_ORE.md"
@@ -60232,6 +60262,11 @@
     "title": "Argument_Qvortrup_2015_Paideia",
     "type": "argument",
     "path": "wiki/arguments/journal-articles/Paideia/Argument_Qvortrup_2015_Paideia.md"
+  },
+  {
+    "title": "Argument_Xie_2017_PKUER",
+    "type": "argument",
+    "path": "wiki/arguments/journal-articles/Peking University Education Review/Argument_Xie_2017_PKUER.md"
   },
   {
     "title": "Argument_Jovchevski_2026_PT",
@@ -60297,6 +60332,16 @@
     "title": "Argument_Rappleye_2006_RCIE",
     "type": "argument",
     "path": "wiki/arguments/journal-articles/Research in Comparative and International Education/Argument_Rappleye_2006_RCIE.md"
+  },
+  {
+    "title": "Argument_Peng_2015_RED",
+    "type": "argument",
+    "path": "wiki/arguments/journal-articles/Research in Educational Development/Argument_Peng_2015_RED.md"
+  },
+  {
+    "title": "Argument_Wu_Peng_2025_RED",
+    "type": "argument",
+    "path": "wiki/arguments/journal-articles/Research in Educational Development/Argument_Wu_Peng_2025_RED.md"
   },
   {
     "title": "Argument_Fuchs_2010_RP",
@@ -60547,51 +60592,6 @@
     "title": "Argument_Wecker_2016_ZfE",
     "type": "argument",
     "path": "wiki/arguments/journal-articles/Zeitschrift für Erziehungswissenschaft/Argument_Wecker_2016_ZfE.md"
-  },
-  {
-    "title": "Argument_Mo_2026_BNSFC",
-    "type": "argument",
-    "path": "wiki/arguments/journal-articles/Bulletin of National Natural Science Foundation of China/Argument_Mo_2026_BNSFC.md"
-  },
-  {
-    "title": "Argument_Fan_2026_BCAS",
-    "type": "argument",
-    "path": "wiki/arguments/journal-articles/Bulletin of Chinese Academy of Sciences/Argument_Fan_2026_BCAS.md"
-  },
-  {
-    "title": "Argument_Xie_2017_PKUER",
-    "type": "argument",
-    "path": "wiki/arguments/journal-articles/Peking University Education Review/Argument_Xie_2017_PKUER.md"
-  },
-  {
-    "title": "Argument_Wu_2021_OER",
-    "type": "argument",
-    "path": "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
-  },
-  {
-    "title": "Argument_Peng_2015_RED",
-    "type": "argument",
-    "path": "wiki/arguments/journal-articles/教育发展研究/Argument_Peng_2015_RED.md"
-  },
-  {
-    "title": "Argument_Wu_Peng_2025_RED",
-    "type": "argument",
-    "path": "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md"
-  },
-  {
-    "title": "Argument_Zhang_Zhao_2026_EDR",
-    "type": "argument",
-    "path": "wiki/arguments/journal-articles/Educational Research/Argument_Zhang_Zhao_2026_EDR.md"
-  },
-  {
-    "title": "Argument_Yang_2017_MUE",
-    "type": "argument",
-    "path": "wiki/arguments/journal-articles/Modern University Education/Argument_Yang_2017_MUE.md"
-  },
-  {
-    "title": "Argument_Yu_Xie_2025_JHE",
-    "type": "argument",
-    "path": "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Yu_Xie_2025_JHE.md"
   },
   {
     "title": "Argument_Lakhani_2012_AKUIED",
