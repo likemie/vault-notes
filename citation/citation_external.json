@@ -3804,7 +3804,9 @@
     "Brewer, 1971": "Brewer, 1971",
     "Brewis (2019)": "Brewis, 2019",
     "Brewis, 2019": "Brewis, 2019",
+    "Brezinka (1971)": "Brezinka, 1971",
     "Brezinka (1990)": "Brezinka, 1990",
+    "Brezinka, 1971": "Brezinka, 1971",
     "Brezinka, 1990": "Brezinka, 1990",
     "Brian Holmes (1965)": "Brian Holmes, 1965",
     "Brian Holmes (1981)": "Brian Holmes, 1981",
@@ -4739,6 +4741,8 @@
     "Cardini, 2006": "Cardini, 2006",
     "Carey & Smith (1993)": "Carey & Smith, 1993",
     "Carey & Smith, 1993": "Carey & Smith, 1993",
+    "Carl E. Wieman (2014)": "Carl E. Wieman, 2014",
+    "Carl E. Wieman, 2014": "Carl E. Wieman, 2014",
     "Carla Meister (1994)": "Carla Meister, 1994",
     "Carla Meister, 1994": "Carla Meister, 1994",
     "Carless & Boud (2018)": "Carless & Boud, 2018",
@@ -7467,6 +7471,8 @@
     "Dinsmore et al., 2018": "Dinsmore et al., 2018",
     "Dion (2011)": "Dion, 2011",
     "Dion, 2011": "Dion, 2011",
+    "DipEd (1964)": "DipEd, 1964",
+    "DipEd, 1964": "DipEd, 1964",
     "Diperna (2015)": "Diperna, 2015",
     "Diperna, 2015": "Diperna, 2015",
     "Dishion et al. (1999)": "Dishion et al., 1999",
@@ -32006,6 +32012,8 @@
     "卓泽林和王芮, 2025": "卓泽林和王芮, 2025",
     "博纳尔与戴尔 (2002)": "博纳尔与戴尔, 2002",
     "博纳尔与戴尔, 2002": "博纳尔与戴尔, 2002",
+    "卡勒斯 (2019)": "卡勒斯, 2019",
+    "卡勒斯, 2019": "卡勒斯, 2019",
     "卡斯滕森与施密特 (2016)": "卡斯滕森与施密特, 2016",
     "卡斯滕森与施密特, 2016": "卡斯滕森与施密特, 2016",
     "卡斯特罗 (2009)": "卡斯特罗, 2009",
@@ -32176,8 +32184,6 @@
     "张玉婷, 2016": "张玉婷, 2016",
     "强世功 (2010)": "强世功, 2010",
     "强世功, 2010": "强世功, 2010",
-    "彭正梅 (2015)": "彭正梅, 2015",
-    "彭正梅, 2015": "彭正梅, 2015",
     "彭正梅等 (2019)": "彭正梅等, 2019",
     "彭正梅等 (2024)": "彭正梅等, 2024",
     "彭正梅等, 2019": "彭正梅等, 2019",
@@ -32531,7 +32537,9 @@
     "范达默 (2022)": "范达默, 2022",
     "范达默, 2022": "范达默, 2022",
     "萨德勒 (1964)": "萨德勒, 1964",
+    "萨德勒 (1989)": "萨德勒, 1989",
     "萨德勒, 1964": "萨德勒, 1964",
+    "萨德勒, 1989": "萨德勒, 1989",
     "葛拉德等 (2016)": "葛拉德等, 2016",
     "葛拉德等, 2016": "葛拉德等, 2016",
     "董艳 (2020)": "董艳, 2020",
@@ -32555,6 +32563,8 @@
     "袁振国, 2017": "袁振国, 2017",
     "被马奥尼与希伦 (2009)": "被马奥尼与希伦, 2009",
     "被马奥尼与希伦, 2009": "被马奥尼与希伦, 2009",
+    "解析哈蒂 (2009)": "解析哈蒂, 2009",
+    "解析哈蒂, 2009": "解析哈蒂, 2009",
     "詹姆逊 (1991)": "詹姆逊, 1991",
     "詹姆逊, 1991": "詹姆逊, 1991",
     "译注本 (1968)": "译注本, 1968",
@@ -60879,6 +60889,21 @@
       ],
       "title": "Fair Access to Higher Education and Discourses of Development: A Policy Analysis from Indonesia"
     },
+    "Brezinka, 1971": {
+      "aliases": [
+        "Brezinka, 1971",
+        "Brezinka (1971)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Brezinka, 1971"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/教育发展研究/Argument_Peng_2015_RED.md"
+      ],
+      "title": ""
+    },
     "Brezinka, 1990": {
       "aliases": [
         "Brezinka, 1990",
@@ -67839,6 +67864,21 @@
       ],
       "title": ""
     },
+    "Carl E. Wieman, 2014": {
+      "aliases": [
+        "Carl E. Wieman, 2014",
+        "Carl E. Wieman (2014)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Carl E. Wieman, 2014"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/教育发展研究/Argument_Peng_2015_RED.md"
+      ],
+      "title": ""
+    },
     "Carla Meister, 1994": {
       "aliases": [
         "Carla Meister, 1994",
@@ -67867,6 +67907,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
         "wiki/concepts/competency-and-assessment/Feedback Literacy.md",
+        "wiki/concepts/instruction-pedagogy/Student Self-Assessment.md",
         "wiki/theories/learning-science-cognitive-science/3P Feedback Model.md"
       ],
       "title": "The development of student feedback literacy: Enabling uptake of feedback"
@@ -67883,6 +67924,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
+        "wiki/persons/uk/David Carless.md",
         "wiki/theories/learning-science-cognitive-science/3P Feedback Model.md"
       ],
       "title": "Learners' feedback literacy and the longer term: Developing capacity for impact"
@@ -87833,6 +87875,21 @@
       "seen_in": [],
       "title": "Improving attention and preventing reading difficulties among low-income first-graders  A randomized study"
     },
+    "DipEd, 1964": {
+      "aliases": [
+        "DipEd, 1964",
+        "DipEd (1964)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "DipEd, 1964"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/persons/australia/D. Royce Sadler.md"
+      ],
+      "title": ""
+    },
     "Diperna, 2015": {
       "aliases": [
         "Diperna, 2015",
@@ -101016,7 +101073,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
-        "wiki/concepts/educational-technology/Intelligent Tutoring Systems.md"
+        "wiki/concepts/educational-technology/Intelligent Tutoring Systems.md",
+        "wiki/concepts/educational-technology/Interactive Video and Multimedia.md"
       ],
       "title": "The distance learning playbook, grades K-12: Teaching for engagement and impact in any setting"
     },
@@ -122979,6 +123037,7 @@
         "wiki/arguments/journal-articles/Review of Education/Argument_Hogan_2013_ROE.md",
         "wiki/arguments/journal-articles/Zeitschrift für Erziehungswissenschaft/Argument_Wecker_2016_ZfE.md",
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
+        "wiki/arguments/journal-articles/教育发展研究/Argument_Peng_2015_RED.md",
         "wiki/arguments/reports-policy-documents/Argument_Bouckaert_2023_OECD.md",
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md",
         "wiki/concepts/competency-and-assessment/Academic Achievement.md",
@@ -122988,8 +123047,7 @@
         "wiki/concepts/educational-leadership-administration/Neo-Taylorism.md",
         "wiki/concepts/educational-philosophy/Blind Spot in Observation.md",
         "wiki/concepts/educational-philosophy/Constructivist Paradigm.md",
-        "wiki/concepts/educational-philosophy/Disciplina and Doctrina.md",
-        "wiki/concepts/educational-philosophy/Learnification.md"
+        "wiki/concepts/educational-philosophy/Disciplina and Doctrina.md"
       ],
       "title": "Visible Learning: A Synthesis of Over 800 Meta-Analyses Relating to Achievement"
     },
@@ -187389,7 +187447,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
+        "wiki/persons/new-zealand/Graham Nuthall.md"
       ],
       "title": "Understanding learning in the classroom. Report to the Ministry of Education. Understanding Learning and Teaching Project 3"
     },
@@ -203846,7 +203905,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
+        "wiki/persons/australia/D. Royce Sadler.md"
       ],
       "title": "On the definition of feedback"
     },
@@ -214600,7 +214660,8 @@
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
         "wiki/arguments/reports-policy-documents/Argument_Bouckaert_2023_OECD.md",
         "wiki/concepts/competency-and-assessment/Formative Assessment.md",
-        "wiki/concepts/competency-and-assessment/Success Criteria.md"
+        "wiki/concepts/competency-and-assessment/Success Criteria.md",
+        "wiki/persons/australia/D. Royce Sadler.md"
       ],
       "title": "Formative assessment and the design of instructional systems"
     },
@@ -221536,7 +221597,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
+        "wiki/concepts/instruction-pedagogy/Student Self-Assessment.md"
       ],
       "title": "Encyclopedia of the sciences of learning"
     },
@@ -267782,6 +267844,21 @@
       ],
       "title": ""
     },
+    "卡勒斯, 2019": {
+      "aliases": [
+        "卡勒斯, 2019",
+        "卡勒斯 (2019)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "卡勒斯, 2019"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/persons/uk/David Carless.md"
+      ],
+      "title": ""
+    },
     "卡斯滕森与施密特, 2016": {
       "aliases": [
         "卡斯滕森与施密特, 2016",
@@ -268138,6 +268215,7 @@
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Terhart_2011_JCS.md",
         "wiki/arguments/journal-articles/Nordic Psychology/Argument_Nielsen_2021_NordPsych.md",
         "wiki/arguments/journal-articles/Zeitschrift für Erziehungswissenschaft/Argument_Wecker_2016_ZfE.md",
+        "wiki/arguments/journal-articles/教育发展研究/Argument_Peng_2015_RED.md",
         "wiki/concepts/instruction-pedagogy/Constructivist Instruction.md"
       ],
       "title": ""
@@ -269083,21 +269161,6 @@
         "wiki/persons/china/Jiang Shigong.md"
       ],
       "title": ""
-    },
-    "彭正梅, 2015": {
-      "aliases": [
-        "彭正梅, 2015",
-        "彭正梅 (2015)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "彭正梅, 2015"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/International and Comparative Education/Argument_Wu_2026_ICE.md"
-      ],
-      "title": "寻求教学的“圣杯”——论哈蒂《可见的学习》及教育学的实证倾向"
     },
     "彭正梅等, 2019": {
       "aliases": [
@@ -271748,6 +271811,21 @@
       ],
       "title": ""
     },
+    "萨德勒, 1989": {
+      "aliases": [
+        "萨德勒, 1989",
+        "萨德勒 (1989)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "萨德勒, 1989"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/persons/australia/D. Royce Sadler.md"
+      ],
+      "title": ""
+    },
     "葛拉德等, 2016": {
       "aliases": [
         "葛拉德等, 2016",
@@ -271913,6 +271991,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/persons/us/Jacob S. Hacker.md"
+      ],
+      "title": ""
+    },
+    "解析哈蒂, 2009": {
+      "aliases": [
+        "解析哈蒂, 2009",
+        "解析哈蒂 (2009)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "解析哈蒂, 2009"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/教育发展研究/Argument_Peng_2015_RED.md"
       ],
       "title": ""
     },

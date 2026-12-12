@@ -48,7 +48,7 @@ related_arguments:
 confidence: medium
 status: stable
 created: 2026-10-19
-updated: 2026-12-08
+updated: 2026-12-13
 ---
 
 （格雷厄姆·纳撒尔）
@@ -83,6 +83,9 @@ updated: 2026-12-08
 > >
 > > *It did take me 6 or 7 years to come up with the idea of the visible. A researcher that for many years did lots of classroom observations, Graham Nuthall, showed that the teacher doesn't see or hear 80% of what happens in the classroom, and that's why I am not a big fan of the idea of teachers' reflections on what they think happened as opposed to reflecting on their impact.*
 
+> [!person-thesis] 主张二｜新概念掌握需经 3–5 次反复接触，未受训练的同伴反馈约 80% 失真
+> 无论学生先前学业成就高低，其在开启新学习时均需至少反复接触核心内容三到五次，才有较高几率真正掌握（Nuthall & Alton-Lee, 1997）；与此同时，真实课堂中的同伴互动高度隐蔽且质量参差不齐，约 80% 的同伴反馈并不准确或流于肤浅，必须经由结构化训练与[[Feedback|反馈]]语言脚手架方可转化为有效学习资源（Nuthall, 2007；均引自 [[Argument_Wu_2021_OER|伍绍杨和彭正梅, 2021]]）。
+
 ---
 
 > [!influence-path] 影响路径
@@ -93,6 +96,7 @@ updated: 2026-12-08
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Knudsen_2017_NordSTEP|Knudsen (2017)]] — 记录哈蒂自述纳撒尔关于教师遗漏 80% 课堂事件的实证发现如何直接启发其确立可见性概念。
 > - [[Argument_Hattie_Hamilton_2018_Corwin|Hattie and Hamilton (2018)]] — 运用纳撒尔（Nuthall, 2007）的公共域、社交域与私人心理世界三分法作为[[Analytic Framework|分析框架]]，论证课堂观察无法直接触及学习者隐秘认知加工的局限（pp. 30–31）。
+> - [[Argument_Wu_2021_OER|伍绍杨和彭正梅 (2021)]] — 援引纳撒尔关于“学生掌握新学习需反复接触 3–5 次”（Nuthall & Alton-Lee, 1997）与“约 80% 同伴反馈不准确或流于肤浅”（Nuthall, 2007）的两项实证发现，论证课堂反馈时机设计与同伴反馈支架的必要性。
 
 ---
 

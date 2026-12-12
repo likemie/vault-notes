@@ -11037,7 +11037,8 @@
     "type": "concept",
     "path": "wiki/concepts/educational-technology/Interactive Video and Multimedia.md",
     "aliases": [
-      "交互视频与多媒体"
+      "交互视频与多媒体",
+      "互动性视频"
     ]
   },
   {
@@ -14092,7 +14093,8 @@
     "type": "concept",
     "path": "wiki/concepts/instruction-pedagogy/Student Self-Assessment.md",
     "aliases": [
-      "学生自我评价"
+      "学生自我评价",
+      "自我评价"
     ]
   },
   {
@@ -26866,6 +26868,16 @@
     ]
   },
   {
+    "title": "3P Feedback Model",
+    "type": "theory",
+    "path": "wiki/theories/learning-science-cognitive-science/3P Feedback Model.md",
+    "aliases": [
+      "3P 反馈模型",
+      "预知—过程—结果反馈模型",
+      "Carless's 3P Feedback Model"
+    ]
+  },
+  {
     "title": "ACT-R",
     "type": "theory",
     "path": "wiki/theories/learning-science-cognitive-science/ACT-R.md",
@@ -27051,6 +27063,15 @@
       "皮亚杰发生认识论",
       "Piaget's Cognitive Developmental Theory",
       "Genetic Epistemology"
+    ]
+  },
+  {
+    "title": "Response Certitude Model",
+    "type": "theory",
+    "path": "wiki/theories/learning-science-cognitive-science/Response Certitude Model.md",
+    "aliases": [
+      "反应确信度模型",
+      "Kulhavy and Stock's Response Certitude Model"
     ]
   },
   {
@@ -34196,6 +34217,17 @@
     ]
   },
   {
+    "title": "D. Royce Sadler",
+    "type": "person",
+    "path": "wiki/persons/australia/D. Royce Sadler.md",
+    "aliases": [
+      "罗伊斯·萨德勒",
+      "D. R. Sadler",
+      "Royce Sadler",
+      "David Royce Sadler"
+    ]
+  },
+  {
     "title": "David Gonski",
     "type": "person",
     "path": "wiki/persons/australia/David Gonski.md",
@@ -36570,6 +36602,16 @@
     ]
   },
   {
+    "title": "Wolfgang Brezinka",
+    "type": "person",
+    "path": "wiki/persons/germany/Wolfgang Brezinka.md",
+    "aliases": [
+      "Brezinka, W.",
+      "沃尔夫冈·布雷钦卡",
+      "布雷钦卡"
+    ]
+  },
+  {
     "title": "Wolfgang Klafki",
     "type": "person",
     "path": "wiki/persons/germany/Wolfgang Klafki.md",
@@ -38032,6 +38074,16 @@
     "aliases": [
       "Christodoulou, D.",
       "黛西·克里斯托杜卢"
+    ]
+  },
+  {
+    "title": "David Carless",
+    "type": "person",
+    "path": "wiki/persons/uk/David Carless.md",
+    "aliases": [
+      "大卫·卡勒斯",
+      "卡勒斯",
+      "David R. Carless"
     ]
   },
   {
@@ -39736,6 +39788,16 @@
     "aliases": [
       "卡洛斯·阿尔贝托·托雷斯",
       "Torres, C. A."
+    ]
+  },
+  {
+    "title": "Carol Dweck",
+    "type": "person",
+    "path": "wiki/persons/us/Carol Dweck.md",
+    "aliases": [
+      "卡罗尔·德韦克",
+      "Carol S. Dweck",
+      "Carol Susan Dweck"
     ]
   },
   {
@@ -60505,6 +60567,11 @@
     "title": "Argument_Wu_2021_OER",
     "type": "argument",
     "path": "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+  },
+  {
+    "title": "Argument_Peng_2015_RED",
+    "type": "argument",
+    "path": "wiki/arguments/journal-articles/教育发展研究/Argument_Peng_2015_RED.md"
   },
   {
     "title": "Argument_Wu_Peng_2025_RED",

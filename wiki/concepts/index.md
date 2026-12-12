@@ -1075,7 +1075,7 @@ Total entries: **2323**
 > - [[Information and Computer Technology]] — Visible Learning MetaX 因素信息与计算机技术的条目，归属技术、学校与校外策略 › 信息通信技术；目前只收录 MetaX 元分析汇总数据，概念界定待补充。
 > - [[Intelligent Tutoring Systems]] — 利用人工智能算法对学习者认知状态、知识掌握与解题步骤（以及科学探究过程）进行细致建模并提供自适应个性化教学指导的计算机系统，涵盖良构问题解题分步支架与探究式智能导师系统（Inq-ITS），由领域模型、学生模型、教学模型与交互界面四大经典构件组成。
 > - [[Interactive Story Books]] — Visible Learning MetaX 因素互动故事书的条目，归属技术、学校与校外策略 › 学科信息技术；目前只收录 MetaX 元分析汇总数据，概念界定待补充。
-> - [[Interactive Video and Multimedia]] — Visible Learning MetaX 因素交互视频／多媒体的条目，归属技术、学校与校外策略 › 辅导／多媒体；目前只收录 MetaX 元分析汇总数据，概念界定待补充。
+> - [[Interactive Video and Multimedia]] — 交互视频与多媒体（Interactive Video and Multimedia）指在知识讲解视频或多媒体环境中嵌入交互式提问与分支反馈的教学媒介，Visible Learning MetaX 综合 9 项元分析显示其对学业成就的效应量为 d = 0.54。
 > - [[Interactive Whiteboards]] — 集成了计算机处理、数字显示与触控交互功能的电子教学界面，在课堂教学中通过多媒体展示、即时书写标注与交互反馈重构师生互动；其实际促学效能高度依赖教师的教学法设计整合与工作量制度支持，而非单纯的硬件技术替代。
 > - [[Learning Analytics]] — 通过收集、测量、分析和报告学习者及其环境的数字痕迹以理解和优化学习的技术与治理实践；既支持个性化自适应与纵向学习增益测查，也在预期治理、先发制人治理、算法主体性规训与构念简化上面临深刻伦理挑战。
 > - [[Learning Management Systems]] — 集中存储学生数字信息并支持在线课程分发、作业提交、行为追踪与学业评估的数字平台系统（如 Moodle 与 Google Classrooms）；既为学习分析平台与教育数据化提供微观数据原料，也在整合生成式人工智能辅助工具时引发规范同质化与认识不正义风险。
@@ -1371,7 +1371,7 @@ Total entries: **2323**
 > - [[Strong Classroom Cohesion]] — 班级内部同伴间与师生间所形成的团结归属感及支持性工作氛围，是维持积极课堂气候的关键因素。它在合作学习与同伴互助中得到促进，但其学习效能的实现以先期建立良好的师生关系为前提条件。
 > - [[Structured Teaching]] — 在教学组织与认知支架中强调清晰目标、系统规划、过程监控与师生/人机动态互动平衡的教学范式。既包含基础教育中教师领导与自主学习的有机协调，亦指智能技术整合中防范认知卸载并激活高阶心智的递归探究支架体系。
 > - [[Student Mentoring Programs]] — Visible Learning MetaX 因素导师指导的条目，归属教学策略 › 教学方法；目前只收录 MetaX 元分析汇总数据，概念界定待补充。
-> - [[Student Self-Assessment]] — Visible Learning MetaX 因素自我评价的条目，归属教学策略 › 反馈；目前只收录 MetaX 元分析汇总数据，概念界定待补充。
+> - [[Student Self-Assessment]] — 学生自我评价（Student Self-Assessment）指学习者对照学习目标与评价标准，就自身任务表现、理解水平与策略有效性形成内部反馈并据此调整学习行动的元认知过程；Visible Learning MetaX 汇总 6 项元分析显示其效应量为 d = 0.54。
 > - [[Student Suspension and Expulsion]] — Visible Learning MetaX 因素停学／开除的条目，归属课堂 › 课堂管理；目前只收录 MetaX 元分析汇总数据，概念界定待补充。
 > - [[Student-Teacher Relationship]] — 学生与教师在教育实践与微观课堂互动中建构的情感支持、道德信任与指导性交往联结。它既是学习参与、心理安全感与学业投入的关键生态条件，也是承载不同文化学习信念与社会资本转化的核心关系中介。
 > - [[Students Feeling Disliked]] — Visible Learning MetaX 因素学生感到被排斥的条目，归属课堂 › 课堂氛围；目前只收录 MetaX 元分析汇总数据，概念界定待补充。

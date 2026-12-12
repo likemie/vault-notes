@@ -5,6 +5,11 @@ aliases:
   - Kulhavy and Stock's Response Certitude Model
 summary: "库尔哈维与斯托克（Kulhavy & Stock, 1989）提出的认知主义反馈模型，将反馈区分为验证与精加工两要素，并依据学习者对答案的差距大小与确信度高低决定三类差异化反馈策略。"
 type: theory
+theory_field: "learning-science-cognitive-science"
+theory_related_count: 0
+theory_related_level: 0
+theory_related_stars: "☆"
+theory_related_color: "#e5e7eb"
 tags:
   - theory/cognitivism
   - theme/feedback

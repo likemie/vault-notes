@@ -61,7 +61,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-17
-updated: 2026-11-15
+updated: 2026-12-13
 ---
 
 （反馈干预理论）
@@ -80,7 +80,7 @@ updated: 2026-11-15
 ---
 
 > [!theory-origin] 提出者如何形成理论
-> - **提出者与原始文本** 阿夫拉罕·克鲁格与安杰洛·德尼西（Avraham N. Kluger & Angelo DeNisi, 1996）在《心理学通报》（*Psychological Bulletin*）发表里程碑论文《反馈干预对绩效的影响：对一个世纪实证研究的历史考察、[[Meta-analysis|元分析]]与反馈干预理论初步建立》（*The Effects of [[Feedback]] Interventions on Performance: A Historical Review, a Meta-Analysis, and a Preliminary Feedback Intervention Theory*）。
+> - **提出者与原始文本** 阿夫拉罕·克鲁格与安杰洛·德尼西（Avraham N. Kluger & Angelo DeNisi, 1996）在《心理学通报》（*Psychological Bulletin*）发表研究《反馈干预对绩效的影响：对一个世纪实证研究的历史考察、[[Meta-analysis|元分析]]与反馈干预理论初步建立》（*The Effects of [[Feedback]] Interventions on Performance: A Historical Review, a Meta-Analysis, and a Preliminary Feedback Intervention Theory*）。
 > - **原初问题** 自桑代克（Thorndike）与[[B. F. Skinner|斯金纳]]（[[B. F. Skinner]]）以来，心理学与教育学普遍默认“反馈必然提升绩效”，但近百年积累的大量实证研究却充满相互矛盾的结论，学界缺乏能统一解释正效应、零效应与负效应的整合框架。
 > - **理论资源与材料** 综合了卡弗与谢尔（Carver & Scheier）的控制理论（Control Theory）、洛克与莱瑟姆（Locke & Latham）的目标设定理论，并基于对 131 项严格对照研究、覆盖 12,652 名受试者的 607 个独立[[Effect Size|效应量]]的大规模元分析数据库。
 > - **形成路径** 从控制系统中的“标准—现状偏差比较”机制出发，建立注意力层级控制模型，将反馈情境分解为任务学习、任务动机与元任务三个动态互动层级，推导出反馈在不同注意重定向条件下的绩效变动法则。
@@ -151,7 +151,7 @@ updated: 2026-11-15
 > | 元任务/自我层级（Kluger & DeNisi, 1996） | **自我威胁与人格评价** 反馈是否涉及对学生智力、性格或道德的全局性评价？是否包含人际对比？ | “你很有天赋”、“全班倒数第 3”、“太粗心了”等评语；排名通报。 | 出现针对学生个体的泛化表扬、贬损或公开位次，支持诱发自我防御与负效应风险判断。 |
 > | 任务动机层级（Kluger & DeNisi, 1996） | **目标标准与努力导向** 反馈是否清晰界定标准与现状差距？是否鼓励时间与精力的追加投入？ | 达标百分比、目标分数值差、重做与补卡建议。 | 明确指出差距并给予再次尝试机会，支持激发任务动机层级投入的判断。 |
 > | 任务学习层级（Kluger & DeNisi, 1996） | **策略线索与认知指导** 反馈是否提供关于如何修正错误、优化算法或深化概念理解的具体线索？ | 针对特定解题步骤的批注、变式例题提示、概念纠错原理说明。 | 聚焦于指出具体错误位置与提供替代性探究线索，支持达成稳健学业正效应判断。 |
-> | 任务复杂性调节（Kluger & DeNisi, 1998） | **任务类型与认知负荷** 反馈所作用的任务属于常规机械任务还是开放复杂探究任务？ | 任务性质（封闭选择 vs 开放论文撰写）、[[Item Analysis\|题目难度]]系数。 | 在复杂探究任务中若给予高频指令性反馈，极易造成认知干扰，支持负效应风险判断。 |
+> | 任务复杂性调节（Kluger & DeNisi, 1998） | **任务类型与认知负荷** 反馈所作用的任务属于常规机械任务还是开放复杂探究任务？ | 任务性质（封闭选择 vs 开放学术写作）、[[Item Analysis\|题目难度]]系数。 | 在复杂探究任务中若给予高频指令性反馈，极易造成认知干扰，支持负效应风险判断。 |
 
 ---
 
@@ -162,7 +162,7 @@ updated: 2026-11-15
 >
 > | 一阶元分析 | 理论检验角色与总体结果 | $k$ / $N$ | 效应指标与模型 | 汇总效应与 95% CI | [[Heterogeneity\|异质性]]与[[Prediction Interval\|预测区间]] | 关键解释边界 |
 > |---|---|---|---|---|---|---|
-> | Kluger and DeNisi (1996) | 奠基检验：评估反馈干预对工作与[[Academic Achievement\|学业表现]]的整体效应 | $k = 131$ / $N = 12,652$（607 个效应量） | Cohen's $d$，加权随机效应模型 | $d = 0.38$ $[0.33, 0.43]$ | 高度异质；**38.4% 的[[Effect Size\|效应量]]为负值** | 严格限制为外部主体提供的任务表现信息；证实反馈具有明显条件性与绩效衰退风险 |
+> | Kluger and DeNisi (1996) | 总体检验：评估反馈干预对工作与[[Academic Achievement\|学业表现]]的整体效应 | $k = 131$ / $N = 12,652$（607 个效应量） | Cohen's $d$，加权随机效应模型 | $d = 0.38$ $[0.33, 0.43]$ | 高度异质；**38.4% 的[[Effect Size\|效应量]]为负值** | 严格限制为外部主体提供的任务表现信息；证实反馈具有明显条件性与绩效衰退风险 |
 
 > [!ma-table]- 一阶元分析互补维度亚组
 > <span class="theory-meta-moderator-table-marker" aria-hidden="true"></span>
@@ -177,7 +177,7 @@ updated: 2026-11-15
 >
 > | 研究 | 样本与情境 | 研究设计 | [[Variable\|变量]]或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
 > |---|---|---|---|---|---|---|
-> | [[Argument_Nielsen_2021_NordPsych\|Nielsen and Klitmøller (2021a)]] | [[John Hattie\|哈蒂]]《[[Visible Learning\|可见的学习]]》反馈类目一级元分析 | 文献学对比与概念效度审查 | 效应量提取一致性与负效应披露 | 哈蒂仅提取平均值，隐匿了 38% 负效应与 0.38 真实均值 | 质性文献学考证确凿 | 证实可见学习体系对 FIT 进行了剪裁与过度乐观化包装，违背了原作者的严谨警示 |
+> | [[Argument_Nielsen_2021_NordPsych\|Nielsen and Klitmøller (2021a)]] | [[John Hattie\|哈蒂]]《[[Visible Learning\|可见的学习]]》反馈类目一级元分析 | 文献学对比与概念效度审查 | 效应量提取一致性与负效应披露 | 哈蒂仅提取平均值，隐匿了 38% 负效应与 0.38 真实均值 | 质性文献学考证确凿 | 证实可见学习体系对 FIT 进行了剪裁与过度乐观化包装，偏离了克鲁格与德尼西（1996）的原始界定 |
 
 ---
 
@@ -208,4 +208,5 @@ updated: 2026-11-15
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Nielsen_2021_NordPsych|Nielsen and Klitmøller (2021a)]] — 深度审查哈蒂对克鲁格与德尼西（1996）[[Meta-analysis|元分析]]的剪裁与遮蔽，以 FIT [[Falsification|证伪]]反馈普适强效神话（pp. 10–12）。
+> - [[Argument_Wu_2021_OER|伍绍杨和彭正梅 (2021)]] — 引述克鲁格与德尼西（Kluger & DeNisi, 1996）关于约三分之一反馈因方式不当产生负面影响的实证结论，用以论证单向宽泛表扬的局限及构建多维反馈模式的必要性。
 > - [[Feedback]] — 将 FIT 的三层级注意力控制模型作为界定教学反馈边界与防范负效应的核心理论支柱。

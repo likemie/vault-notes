@@ -6,6 +6,11 @@ aliases:
   - Carless's 3P Feedback Model
 summary: "大卫·卡勒斯（David Carless, 2019）基于社会文化主义建构的反馈过程模型，从预知因素、过程与产品结果三个维度解释个体特征与教学情境如何共同调节学生对反馈的回应及最终学习影响。"
 type: theory
+theory_field: "learning-science-cognitive-science"
+theory_related_count: 0
+theory_related_level: 0
+theory_related_stars: "☆"
+theory_related_color: "#e5e7eb"
 tags:
   - theory/sociocultural
   - theme/feedback
@@ -59,7 +64,7 @@ updated: 2026-12-13
 > 教师提供的反馈信息本身无法直接确保学习改进；由于学习者个体因素（如先前经验、能力信念）与教学情境因素存在差异，学生在反馈过程中的参与度、意义建构深度、对话质量与情绪控制水平各不相同，进而导致同一反馈产生分化甚至相反的最终结果（Carless, 2019；引自 [[Argument_Wu_2021_OER|伍绍杨和彭正梅, 2021]]）。
 
 > [!example|notitle]
-> 示例：在大学论文写作课程中，面对教师指出的同一处论证漏洞，具备较高情绪控制与对话意愿的学生会在师生答疑中追问修改标准并重构论点，而产生防御情绪或缺乏情境支持的学生则可能回避修改甚至直接忽略批注。
+> 示例：在大学学术写作课程中，面对教师指出的同一处论证漏洞，具备较高情绪控制与对话意愿的学生会在师生答疑中追问修改标准并重构论点，而产生防御情绪或缺乏情境支持的学生则可能回避修改甚至直接忽略批注。
 
 > [!theory-proposition] 命题二｜持续的师生对话是培育反馈素养与校准自我评价的核心机制
 > 有效反馈既要求教师或同伴提供促进学习的高质量信息，也要求学生具备管理与运用反馈的反馈素养；在持续展开的师生对话中，学生能够将[[Student Self-Assessment|自我评价]]结果与教师或同伴提供的外部反馈相互比较和修正，从而不断优化评价性判断与自主改进行动（Carless & Boud, 2018；引自 [[Argument_Wu_2021_OER|伍绍杨和彭正梅, 2021]]）。

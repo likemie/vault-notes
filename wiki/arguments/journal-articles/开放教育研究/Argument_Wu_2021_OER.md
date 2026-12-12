@@ -103,7 +103,7 @@ updated: 2026-12-13
 ---
 
 > [!question]
-> 在[[Visible Learning|可见的学习]]（[[Visible Learning]]）对 252 个[[Academic Achievement|学业成就]]影响因素的[[Meta-analysis|元分析]]综合中，反馈平均[[Effect Size|效应量]]达 $d = 0.70\text{–}0.79$，远超 0.40 基准（Hattie & Zierer, 2019）。然而在教学实践中，约三分之一的反馈因方式不当而带来负面影响（Kluger & DeNisi, 1996），教师普遍倾向给出缺乏实质内容的宽泛表扬（Voerman et al., 2012），[[PISA|国际学生评估项目]]（Programme for International Student Assessment, PISA）2015 数据亦显示学生感知的反馈与科学成绩呈显著负相关（Peña-López, 2016）。在中国[[21st Century Skills and Competencies Discourse|核心素养]]改革转向[[Critical Thinking|批判性思维]]与合作沟通等不确定性较高阶能力（邓莉等，2016），且后疫情时代[[Blended Learning|混合学习]]与[[Learning Analytics|学习分析学]]兴起的背景下（董艳，2020），如何构建兼顾认知规律、个体素养与社会情境的反馈模式，并使其在课堂时机、互动结构与数字媒介中有效落地？
+> 在[[Visible Learning|可见的学习]]（[[Visible Learning]]）对 252 个[[Academic Achievement|学业成就]]影响因素的[[Meta-analysis|元分析]]综合中，反馈平均[[Effect Size|效应量]]达 $d = 0.70\text{–}0.79$，远超 0.40 基准（Hattie & Zierer, 2019）。然而在教学实践中，约三分之一的反馈因方式不当而带来负面影响，[[Feedback Intervention Theory|反馈干预理论]]对此作出了系统解释（Kluger & DeNisi, 1996），教师普遍倾向给出缺乏实质内容的宽泛表扬（Voerman et al., 2012），[[PISA|国际学生评估项目]]（Programme for International Student Assessment, PISA）2015 数据亦显示学生感知的反馈与科学成绩呈显著负相关（Peña-López, 2016）。在中国[[21st Century Skills and Competencies Discourse|核心素养]]改革转向[[Critical Thinking|批判性思维]]与合作沟通等不确定性较高阶能力（邓莉等，2016），且后疫情时代[[Blended Learning|混合学习]]与[[Learning Analytics|学习分析学]]兴起的背景下（董艳，2020），如何构建兼顾认知规律、个体素养与社会情境的反馈模式，并使其在课堂时机、互动结构与数字媒介中有效落地？
 
 > [!claim] 核心主张
 > 有效反馈需综合[[Behaviorism|行为主义]]的目标强化、认知主义的差距缩减与[[Constructivist Paradigm|建构主义]]的对话建构，依托[[John Hattie|约翰·哈蒂]]（John Hattie）的三视角（正馈、后馈、前馈）与四层面（个人、任务、过程、自我调节）矩阵动态匹配学习阶段，同时纳入学习者自我评价能力、[[Growth Mindset|成长型思维]]以及信任且欢迎错误的课堂文化，最终通过课前、课中与课后的时机设计、双向师生对话及兼顾高阶提示的数字媒介使学习对师生双方可见。
@@ -172,7 +172,7 @@ updated: 2026-12-13
 > [!sub-claim] 2. 认知主义要求根据差距和自信度提供纠错线索
 
 > [!def] 认知主义的反馈界定与[[Formative Assessment|形成性评价]]三阶段
-> 20 世纪 70 年代起，认知主义把学习视为信息加工，当刺激与学习者认知结构不一致时个体会陷入失衡状态，反馈提供同化或顺应所需的信息。拉马普拉萨德（Arkalgud Ramaprasad）界定，唯有缩小实际水平与目标水平之间差距的信息才构成真正的反馈（Ramaprasad, 1983）。罗伊斯·[[Michael Sadler|萨德勒]]（D. Royce Sadler）据此提出[[Formative Assessment|形成性评价]]的三个阶段：明确目标或标准、将现有水平与目标比较，以及采取恰当行动缩小差距（Sadler, 1989）。
+> 20 世纪 70 年代起，认知主义把学习视为信息加工，当刺激与学习者认知结构不一致时个体会陷入失衡状态，反馈提供同化或顺应所需的信息。拉马普拉萨德（Arkalgud Ramaprasad）界定，唯有缩小实际水平与目标水平之间差距的信息才构成真正的反馈（Ramaprasad, 1983）。罗伊斯·[[D. Royce Sadler|萨德勒]]（D. Royce Sadler）据此提出[[Formative Assessment|形成性评价]]的三个阶段：明确目标或标准、将现有水平与目标比较，以及采取恰当行动缩小差距（Sadler, 1989）。
 
 > [!proc] 反应确信度模型的三周期加工与决策分支（Kulhavy & Stock, 1989）
 > 1. **三周期循环结构** [[Response Certitude Model|反应确信度模型]]（Response Certitude Model）包含三个周期，每个周期均由外部输入、学习者将输入与基准比较以及输出或作出反应三个环节构成。
@@ -206,7 +206,7 @@ updated: 2026-12-13
 > - **产品或结果（Product）**
 >   衡量反馈最终带来的实质改变，取决于学习者能否将外部信息转化为改进行动（[[3P Feedback Model]]）。
 > - **学生[[Feedback Literacy|反馈素养]]**
->   卡勒斯（David Carless）与大卫·鲍德（David Boud）将其界定为理解反馈及其管理方式、有效运用反馈的能力品质，以及对师生各自角色的认知，强调持续师生对话是校准自我评价能力的核心途径。
+>   [[David Carless|卡勒斯]]（David Carless）与大卫·鲍德（David Boud）将其界定为理解反馈及其管理方式、有效运用反馈的能力品质，以及对师生各自角色的认知，强调持续师生对话是校准[[Student Self-Assessment|自我评价]]能力的核心途径。
 
 > [!figure]- 图3：3P 反馈模型（Carless, 2019）
 > ![](https://img.mylikemie.icu/sources/Wu_2021_OER/figures/Wu_2021_OER_Fig3_3P_Feedback_Model.jpg)
@@ -265,7 +265,7 @@ updated: 2026-12-13
 > [!chain-link] 学习者个体因素影响反馈转化的推理链
 > - **内部反馈的生成与冲突** 学习者会对目标、任务、能力与策略形成内部反馈；当外部反馈与内部反馈差距过大时，学生可能调整自我评估，也可能直接拒绝外部反馈（Seel, 2011）。
 > - **有评价能力的学习者** 弥合内外落差需要培养有评价能力的学习者（Assessment-capable Learner），使学生学会以教师视角观察、规划和监控自己的学习（Hattie, 2009）。
-> - **思维模式与目标投入的调节** 卡罗尔·德韦克（Carol Dweck）提出的[[Growth Mindset|成长型思维]]综合了自我归因、自我效能感与[[Locus of Control|内外控]]倾向：相信能力可经由努力与策略提升的学生更愿寻求并回应反馈，反之固定型思维者与被迫完成任务者则易将反馈视作人格威胁或吹毛求疵（Van-Dijk & Kluger, 2001）。
+> - **思维模式与目标投入的调节** [[Carol Dweck|卡罗尔·德韦克]]（Carol Dweck）提出的[[Growth Mindset|成长型思维]]综合了自我归因、自我效能感与[[Locus of Control|内外控]]倾向：相信能力可经由努力与策略提升的学生更愿寻求并回应反馈，反之固定型思维者与被迫完成任务者则易将反馈视作人格威胁或吹毛求疵（Van-Dijk & Kluger, 2001）。
 
 > [!sub-claim] 2. 信任的[[Student-Teacher Relationship|师生关系]]和容错课堂氛围让反馈真正落地
 
@@ -276,7 +276,7 @@ updated: 2026-12-13
 ---
 
 > [!claim|step] 论证步骤四　课堂反馈要在任务中即时对话，并用技术补齐高阶指导
-> 无论学业成就高低，学生在开启新学习时至少需反复接触三到五次才有较高几率掌握（Nuthall & Alton-Lee, 1997）。在此学习旅程中，教师须围绕时机、互动结构与媒介[[Co-Design|协同设计]]反馈。
+> 无论学业成就高低，学生在开启新学习时至少需反复接触三到五次才有较高几率掌握（[[Graham Nuthall|格雷厄姆·纳撒尔]]等，即 Nuthall & Alton-Lee, 1997）。在此学习旅程中，教师须围绕时机、互动结构与媒介[[Co-Design|协同设计]]反馈。
 
 > [!figure]- 图6：不同时机可以采取的反馈形式、结构和策略
 > ![](https://img.mylikemie.icu/sources/Wu_2021_OER/figures/Wu_2021_OER_Fig6_Timing_Structure_Strategies.jpg)
@@ -327,7 +327,7 @@ updated: 2026-12-13
 
 > [!evidence-grid] 提升反馈效果的数字技术媒介与设计要求
 > - **音视频录播维持社交存在** 在远程与[[Blended Learning|混合学习]]环境中，教师通过录制视频或语音模拟面对面口头反馈，能有效维持虚拟[[Community of Inquiry|探究共同体]]的社交存在感与情感支持（Palloff & Pratt, 2007; Fisher et al., 2020）。
-> - **互动性视频（$d = 0.54$）** 在知识讲解视频中穿插问题并依作答触发分支反馈，模拟课堂即时互动；未来结合虚拟现实技术可提供更高自由度的[[Flow|沉浸体验]]（Fisher et al., 2020）。
+> - **[[Interactive Video and Multimedia|互动性视频]]（$d = 0.54$）** 在知识讲解视频中穿插问题并依作答触发分支反馈，模拟课堂即时互动；未来结合虚拟现实技术可提供更高自由度的[[Flow|沉浸体验]]（Fisher et al., 2020）。
 > - **[[Intelligent Tutoring Systems|智能辅导系统]]（$d = 0.51$）** 依托[[Learning Analytics|学习分析学]]的预测、聚类、关系挖掘、建模与[[Network Analysis|网络分析]]方法实现学习路径规划与即时诊断（Pardo et al., 2019; Fisher et al., 2020）。
 > - **自动化反馈的现有局限与突破方向** 多数自动化反馈系统（如编程练习系统）仍停留于识别错误的任务层面，缺乏过程与自我调节提示（Keuning et al., 2018）；未来程序设计须将学习结果拆解为量规小步子，适时推送过程与自我调节反馈，关注学习者情感状态并保留教师的必要介入。
 
