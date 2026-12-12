@@ -12,7 +12,7 @@ title: "Argument_Schulze-Cleven_2017_HE"
 argument_key: "Argument_Schulze-Cleven_2017_HE"
 argument_display_title: "The new political economy of higher education: between distributional conflicts and discursive stratification"
 argument_kind: "journal-article"
-argument_related_count: 46
+argument_related_count: 49
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -58,6 +58,7 @@ related_concepts:
   - "[[Field Images]]"
   - "[[Positioning Practice]]"
   - "[[Lecturing]]"
+  - "[[Mimesis]]"
   - "[[Quasi-market]]"
   - "[[Sociology of Valuation and Evaluation]]"
 related_theories:
@@ -71,8 +72,10 @@ related_methods:
   - "[[Qualitative Interview]]"
   - "[[Comparative Policy Analysis]]"
   - "[[Analytic Framework]]"
-related_persons: []
+related_persons:
+  - "[[Karl Marx]]"
 related_facts:
+  - "[[Quacquarelli Symonds]]"
   - "[[Bayh-Dole Act of 1980]]"
   - "[[Academic Ranking of World Universities]]"
   - "[[Research Excellence Framework]]"
@@ -86,7 +89,7 @@ sources:
 part_of: ""
 status: draft
 created: 2026-06-01
-updated: 2026-11-11
+updated: 2026-12-12
 year: 2017
 doi: ""
 citation_aliases:
@@ -130,7 +133,7 @@ Slaughter and Leslie(1997)和 Slaughter and Rhoades(2004)的 [[Academic Capitali
 
 > [!abstract] 三种路径
 > - **制度分析** 解释为什么学术资本主义在美国、德国和挪威呈现出不同面貌，不同政治经济体中的市场化路径受制度安排和福利国家传统的深刻约束，展现出强[[Path Dependence|路径依赖]]
-> - **阶级导向理论（马克思主义与 Bourdieu 式分析）** 揭示这些制度安排背后谁受益、谁受损，精英机构如何通过评估和排名机制将文化优势转化为学术功绩，从而实现阶级再生产的合法化
+> - **阶级导向理论（[[Karl Marx|马克思]]主义与 Bourdieu 式分析）** 揭示这些制度安排背后谁受益、谁受损，精英机构如何通过评估和排名机制将文化优势转化为学术功绩，从而实现阶级再生产的合法化
 > - **[[Discourse Analysis\|话语分析]]方法论** 阐明上述"合法化"是如何在语言和符号层面具体操作的，排名不只是数字，更是一套教人们"看见"谁在上、谁在下的话语技术
 
 > 三种路径不是三选一的对立选项，而是照亮同一复杂对象的不同光源。制度分析告诉你"规则是什么"，阶级分析告诉你"规则对谁有利"，话语分析告诉你"为什么人们接受这些规则"。
@@ -158,7 +161,7 @@ Slaughter and Leslie(1997)和 Slaughter and Rhoades(2004)的 [[Academic Capitali
 > [!example] 一架市场化机器是如何运转的
 > 以美国营利性高校为例。一所典型的营利性大学 80% 以上的收入来自联邦学生贷款和 Pell 助学金，也就是说，几乎完全依靠公共资金。但它被归类为"私营企业"，可以向股东分红。学生贷款由政府担保，违约风险由纳税人承担，但学费利润归企业所有。2014 年 Corinthian Colleges 倒闭时，留下 35 亿美元联邦学生贷款和 35 万名学生。这台市场化机器的运作逻辑是：公共资金承担风险，私人资本获取利润。这显然不是一个教科书式的自由市场(Douglass, 2012; Mettler, 2014; Eaton et al., 2016)。
 
-**盲区三：忽略了竞争的符号和话语维度。** 大学之间的竞争不只是争夺资金，更是争夺"谁的知识算数"的定义权。当 QS 或 THE 发布[[Global Universities Rankings|全球大学排名]]时，它们不只是在报告客观数据，它们在定义什么算作"好的大学"，而这一套定义标准本身就带有特定的文化偏见和权力预设。排名偏爱英语国家的大学、偏爱自然科学的发表模式（高引用、高产出）、偏爱历史悠久的老牌院校的声誉积累。一个在本地社区从事重要但难以量化的工作的教学型大学，在这种排名体系中被系统地看不见。
+**盲区三：忽略了竞争的符号和话语维度。** 大学之间的竞争不只是争夺资金，更是争夺"谁的知识算数"的定义权。当 [[Quacquarelli Symonds|QS]] 或 THE 发布[[Global Universities Rankings|全球大学排名]]时，它们不只是在报告客观数据，它们在定义什么算作"好的大学"，而这一套定义标准本身就带有特定的文化偏见和权力预设。排名偏爱英语国家的大学、偏爱自然科学的发表模式（高引用、高产出）、偏爱历史悠久的老牌院校的声誉积累。一个在本地社区从事重要但难以量化的工作的教学型大学，在这种排名体系中被系统地看不见。
 
 > 这三个盲区指向同一个结论：仅仅说"高等教育在市场化"是不够的。真正需要回答的问题是：是什么样的"市场"？其规则由谁制定、对谁有利？为什么人们，包括在这个体系中受损的人，接受这些规则？
 
@@ -321,7 +324,7 @@ Slaughter and Leslie(1997)和 Slaughter and Rhoades(2004)的 [[Academic Capitali
 > [!example] 多价性的一个具体场景
 > REF 2021 的结果发布后，一所 Russell Group 大学庆祝其 85% 的研究被评为"世界领先或国际优秀"（符号分配），同一套评分却导致一所 1992 年后升格的大学面临预算削减 12% 和三个研究方向关闭（物质分配）。这套标准同时为两种后果提供了看似公正的解释：这是独立专家评审的结果（合法性制造）。详见 [[Research Excellence Framework]]。
 
-如果卓越标准被全球统一化，例如，所有人都使用同一套排名体系、同样的影响因子计算方式，一个以美国为领导中心、其他国家逐步模仿的统一分层系统将可能形成。但只要不同国家政府使用不同的标准和机制来决定资源分配，德国的 Excellence Initiative 和英国的 REF 使用不同的评价维度，法国的 [[CNRS]] 和美国的 [[National Science Foundation|NSF]] 采用不同的拨款逻辑，符号等级与财政手段分配就不会被系统地协调。这种不协调既是挑战（跨国比较更加困难），也是机遇（存在替代路径和制度实验的空间）。
+如果卓越标准被全球统一化，例如，所有人都使用同一套排名体系、同样的影响因子计算方式，一个以美国为领导中心、其他国家逐步[[Mimesis|模仿]]的统一分层系统将可能形成。但只要不同国家政府使用不同的标准和机制来决定资源分配，德国的 Excellence Initiative 和英国的 REF 使用不同的评价维度，法国的 [[CNRS]] 和美国的 [[National Science Foundation|NSF]] 采用不同的拨款逻辑，符号等级与财政手段分配就不会被系统地协调。这种不协调既是挑战（跨国比较更加困难），也是机遇（存在替代路径和制度实验的空间）。
 
 > 两个问题，谁买单谁获利、分配如何被合法化，构成了比较分析的基本框架。任何声称在研究"高等教育变革"的人，都可以用这两个问题来检验自己的分析是否触及了变革的政治经济核心。
 

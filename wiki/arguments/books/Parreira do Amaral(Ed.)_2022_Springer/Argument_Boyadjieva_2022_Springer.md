@@ -9,9 +9,9 @@ title: "Argument_Boyadjieva_2022_Springer"
 argument_key: "Argument_Boyadjieva_2022_Springer"
 argument_display_title: "(Un)avoidable clash: Higher education at the altar of its missions and rankings"
 argument_kind: "book"
-argument_related_count: 29
-argument_related_level: 2
-argument_related_stars: "⭐⭐"
+argument_related_count: 31
+argument_related_level: 3
+argument_related_stars: "💎"
 argument_related_color: "#ede9fe"
 book_title: "Geopolitical transformations in higher education: Imagining, fabricating and contesting innovation"
 citation: "Boyadjieva, P. (2022). (Un)avoidable clash: Higher education at the altar of its missions and rankings. In M. Parreira do Amaral & C. Thompson (Eds.), Geopolitical transformations in higher education: Imagining, fabricating and contesting innovation (pp. 125–142). Springer."
@@ -42,6 +42,7 @@ related_concepts:
   - "[[Halo Effect]]"
   - "[[Reliability]]"
   - "[[Performance Indicators]]"
+  - "[[Social Economy]]"
   - "[[Language-of-State]]"
   - "[[Value Neutrality]]"
   - "[[Literature Review]]"
@@ -56,6 +57,7 @@ related_persons:
   - "[[Ellen Hazelkorn]]"
 related_facts:
   - "[[Academic Ranking of World Universities]]"
+  - "[[Quacquarelli Symonds]]"
   - "[[UN Sustainable Development Goals]]"
   - "[[Web of Science]]"
   - "[[Scopus]]"
@@ -65,7 +67,7 @@ sources:
 part_of: "[[Argument_Parreira do Amaral_2022_Springer]]"
 status: draft
 created: 2026-05-11
-updated: 2026-11-17
+updated: 2026-12-12
 year: 2022
 doi: ""
 citation_aliases:
@@ -86,7 +88,7 @@ citation_aliases:
 
 > [!info] 研究方法
 > - **方法类型** 规范性概念分析 + 批判性政策评论。研究先构建一个理论模型（多维使命模型），再以该模型为"检验标准"去审查 全球排名系统，识别后者在哪些维度上系统地偏离了高等教育的完整使命。
-> - **资料来源** 排名系统文件（[[Academic Ranking of World Universities\|ARWU]]、THE、QS 等的指标和方法说明）、排名实证研究[[Document|文献]]（Hazelkorn 2015/2018 的国际调查数据；Marginson 2009/2014 的排名批判分析；Altbach 2011 的评论等）、制度理论和新制度主义文献（Meyer 1970/1977、Scott & Davis 2016、Ramirez 2013）、美国肯塔基大学排名驱动转型的案例分析(DeYoung & Baas, 2012)。
+> - **资料来源** 排名系统文件（[[Academic Ranking of World Universities\|ARWU]]、THE、[[Quacquarelli Symonds|QS]] 等的指标和方法说明）、排名实证研究[[Document|文献]]（Hazelkorn 2015/2018 的国际调查数据；Marginson 2009/2014 的排名批判分析；Altbach 2011 的评论等）、制度理论和新制度主义文献（Meyer 1970/1977、Scott & Davis 2016、Ramirez 2013）、美国肯塔基大学排名驱动转型的案例分析(DeYoung & Baas, 2012)。
 
 
 > [!example] 论证结构
@@ -328,7 +330,7 @@ Boyadjieva 公平地承认，一些排名系统已经意识到了上述问题并
 > [!success] 主要发现
 > - 2014 年 Hazelkorn 国际调查：**84%** 的受调查高校已建立审视排名的内部机制，"绝大多数"用排名指导战略决策(p.125)
 > - 全球排名系统性偏爱：研究密集型、自然科学强势、英文发表、历史悠久国家的等级森严院校(pp.131–132)
-> - 大学排名的跨国差异中，"很大一部分可以由仅四个社会经济因素解释：收入、人口规模、研发支出和[[Language-of-State|国家语言]]"(Li et al., 2011, p.923, p.132)
+> - 大学排名的跨国差异中，"很大一部分可以由仅四个[[Social Economy|社会经济]]因素解释：收入、人口规模、研发支出和[[Language-of-State|国家语言]]"(Li et al., 2011, p.923, p.132)
 > - 排名指标之间的差异大至"没有任何两个系统是相似的，在系统之间甚至找不到一个重合的指标"(Usher & Savino, 2007, p.28, p.135)
 > - 所有排名都声称按"质量"排序，但没有一个给出质量定义——"没有国际公认的定义或方法论，没有客观或[[Value Neutrality\|价值中立]]的指标组合，没有共同的国际数据集"(Hazelkorn, 2015, p.xvi, pp.135–136)
 > - 全球排名没有一个使用直接反映教育结果质量的指标——不测试学生知识技能、不评估毕业生专业能力(p.136)

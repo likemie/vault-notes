@@ -10,7 +10,7 @@ subtype: program
 region: "global"
 fact_region: "global"
 fact_kind: "program"
-fact_related_count: 26
+fact_related_count: 27
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
@@ -52,6 +52,7 @@ related_facts:
   - "[[Google Scholar]]"
   - "[[Microsoft Academic Graph]]"
   - "[[Times Higher Education World University Rankings]]"
+  - "[[Quacquarelli Symonds]]"
   - "[[OpenAlex]]"
   - "[[Crossref]]"
   - "[[MEDLINE]]"
@@ -60,7 +61,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-11-03"
-updated: 2026-11-19
+updated: 2026-12-12
 ---
 
 > [!claim] 项目定位
@@ -92,7 +93,7 @@ updated: 2026-11-19
 
 > [!dev-timeline] 项目推进历程
 > - **2004 — 平台设立与市场发布** 爱思唯尔正式推出 Scopus 平台，以更广泛的期刊收录面和前沿的数字检索界面直接参与全球学术引文数据库竞争。
-> - **2009–2014 — 权威国际大学排名采纳与引文回溯** [[Times Higher Education World University Rankings|泰晤士高等教育世界大学排名]]（THE）与 QS 世界大学排名先后选定 Scopus 作为其科研产出与引文影响力评价的数据源；完成 1970 年代前数千万条历史引文的深度数字化回溯。
+> - **2009–2014 — 权威国际大学排名采纳与引文回溯** [[Times Higher Education World University Rankings|泰晤士高等教育世界大学排名]]（THE）与 [[Quacquarelli Symonds|QS]] 世界大学排名先后选定 Scopus 作为其科研产出与引文影响力评价的数据源；完成 1970 年代前数千万条历史引文的深度数字化回溯。
 > - **2016 — 推出 CiteScore 评价体系** 正式发布 CiteScore 系列期刊指标，基于三年发表窗口期内所有同行评议文献的真实引文表现，为学术界提供开放、免费查验的期刊引证评价新标准。
 > - **2018–至今 — 成为科学学生态核心研究数据平台** 为全球大规模科研人员生涯追踪、学术合作拓扑演化、全球学术流动以及性别均等化评估提供系统的数据调用与算法实验支撑。[[Argument_Fortunato_2018_Science|(Fortunato et al., 2018, p. 1)]]
 

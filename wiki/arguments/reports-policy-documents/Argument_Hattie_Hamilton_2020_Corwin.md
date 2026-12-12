@@ -7,7 +7,7 @@ title: "Argument_Hattie_Hamilton_2020_Corwin"
 argument_key: "Argument_Hattie_Hamilton_2020_Corwin"
 argument_display_title: "Real gold versus fool's gold: The Visible Learning methodology for finding what works best in education"
 argument_kind: "report"
-argument_related_count: 82
+argument_related_count: 83
 argument_related_level: 8
 argument_related_stars: "💎💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -113,6 +113,7 @@ related_facts:
   - "[[Visible Learning Meta-X]]"
   - "[[American Educational Research Association]]"
   - "[[PISA]]"
+  - "[[Quacquarelli Symonds]]"
   - "[[What Works Clearinghouse]]"
 related_arguments:
   - "[[Argument_Terhart_2011_JCS]]"
@@ -124,7 +125,7 @@ issuing_organization: "[[Corwin Press]]"
 publisher: "Corwin"
 status: active
 created: "2026-12-07"
-updated: "2026-12-08"
+updated: 2026-12-12
 ---
 
 > [!question]
@@ -266,7 +267,7 @@ updated: "2026-12-08"
 > [!sub-claim] 1. 取消榜单排名，只把 $d = 0.40$ 当作比零强的参考线，不再按排名机械选策略
 >
 > [!boundary]- 取消排名并界定 $d = 0.40$ [[Zone of Desired Effects|铰接点]]的适用边界（pp. 13–14）
-> - **取消效应量排名** [[PISA|国际学生评估项目]]（Programme for International Student Assessment, PISA）排名学校、夸夸雷利·西蒙兹大学排名（Quacquarelli Symonds, QS）排名大学、英超排名球队、道琼斯排名企业，2009 年初版附录的排名清单（[[Argument_Terhart_2011_JCS|Terhart, 2011]]）同样诱导了多做榜首、停做榜尾的一维化误读，忽视了教育生态系统的相互关联以及小效应高性价比干预（如阿司匹林案例）。最新数据库彻底取消排名，将 273 项影响因素划归七大领域与三十二个子领域并在各子领域内按字母顺序排列（p. 13）。
+> - **取消效应量排名** [[PISA|国际学生评估项目]]（Programme for International Student Assessment, PISA）排名学校、[[Quacquarelli Symonds|夸夸雷利·西蒙兹]]大学排名（Quacquarelli Symonds, QS）排名大学、英超排名球队、道琼斯排名企业，2009 年初版附录的排名清单（[[Argument_Terhart_2011_JCS|Terhart, 2011]]）同样诱导了多做榜首、停做榜尾的一维化误读，忽视了教育生态系统的相互关联以及小效应高性价比干预（如阿司匹林案例）。最新数据库彻底取消排名，将 273 项影响因素划归七大领域与三十二个子领域并在各子领域内按字母顺序排列（p. 13）。
 > - **校准 $d = 0.40$ 铰接点** 尽管数据库从 800 项扩充至逾 1,600 项元分析后全域均值仍稳定在 $d = 0.40$，这一如同门窗合页般起转折作用的[[Zone of Desired Effects|期望效应区]]（Zone of Desired Effects）基准线仅作为优于[[Null Hypothesis|零假设]]（$d > 0$）的参考起点，解读时必须结合结果指标窄度（如词汇 vs. 阅读理解）、干预成本（[[Argument_Simpson_2017_JEdPolicy|Simpson, 2017]]）与实施学习难度发展本土知识，不能过度依赖 0.40。
 
 > [!figure]- 图1：[[Barometer of Achievement|效应量气压计]]图（Effect Size Barometer）

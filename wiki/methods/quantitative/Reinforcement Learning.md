@@ -8,9 +8,9 @@ summary: "智能体通过与动态环境交互试错、以最大化长期累积�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 9
-method_related_level: 0
-method_related_stars: "☆"
+method_related_count: 10
+method_related_level: 1
+method_related_stars: "⭐"
 method_related_color: "#dcfce7"
 cssclasses:
   - method-manual
@@ -23,9 +23,9 @@ tags:
 related_concepts:
   - "[[AI Agent in Education]]"
   - "[[Unit of Analysis]]"
-  - "[[Refined Mastery]]"
   - "[[Construct Validity]]"
   - "[[Paradigm]]"
+  - "[[Metacognition]]"
 related_theories: []
 related_methods:
   - "[[Supervised Learning]]"
@@ -36,10 +36,11 @@ related_facts:
   - "[[AlphaZero]]"
 related_arguments:
   - "[[Argument_Wang_Barabasi_2021_Cambridge_Unit10]]"
+  - "[[Argument_Wang_2026_EPR]]"
 confidence: high
 status: draft
 created: 2026-11-02
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 ---
@@ -55,7 +56,7 @@ updated: 2026-11-11
 > - **输出形式** 最优动作概率分布向量 $\pi(a|s)$ 或针对当前环境局面的期望胜率估值。
 
 > [!citation-card] 汪大胜与[[Albert-László Barabási|巴拉巴西]]论纯自我博弈强化学习的认知超越
-> 与高度依赖数十万盘人类棋谱进行监督训练的传统系统不同，基于纯强化学习的 [[AlphaZero]] 系统从零外部数据起步，仅供给棋盘网格与基础走子规则。系统从随机探索起步，完全通过自我反复对弈演化最优表征，在极短时间内[[Refined Mastery|精通]]顶级棋类博弈；这种完全脱离人类先验输入的机制，展现了机器智能摆脱人类历史偏好与认知定势的探索潜能。[[Argument_Wang_Barabasi_2021_Cambridge_Unit10|(Wang & Barabási, 2021, pp. 234–235)]]
+> 与高度依赖数十万盘人类棋谱进行监督训练的传统系统不同，基于纯强化学习的 [[AlphaZero]] 系统从零外部数据起步，仅供给棋盘网格与基础走子规则。系统从随机探索起步，完全通过自我反复对弈演化最优表征，在极短时间内精通顶级棋类博弈；这种完全脱离人类先验输入的机制，展现了机器智能摆脱人类历史偏好与认知定势的探索潜能。[[Argument_Wang_Barabasi_2021_Cambridge_Unit10|(Wang & Barabási, 2021, pp. 234–235)]]
 >
 > *AlphaZero starts with no domain knowledge beyond basic rules... Starting from random play, and with only the board and rules, AlphaZero was trained solely by self-play reinforcement learning, completely unburdened by human biases or traditions.*
 
@@ -120,3 +121,4 @@ updated: 2026-11-11
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Wang_Barabasi_2021_Cambridge_Unit10|Wang & Barabási (2021)]] — 详述纯强化学习驱动 AlphaZero 在数小时内攻克多种复杂棋类的计算机制，并深入探讨该范式在开放科学探索中的能力边界。
+> - [[Argument_Wang_2026_EPR|Wang et al. (2026)]] — 综述强化学习在教育心理学中模拟策略选择、求助行为与动机奖励函数的应用，并指出其马尔可夫假设对情景记忆及[[Metacognition|元认知]]表征的限制。

@@ -12,7 +12,7 @@ subtype: event
 region: uk
 fact_region: "uk"
 fact_kind: "event"
-fact_related_count: 40
+fact_related_count: 41
 fact_related_level: 4
 fact_related_stars: "💎⭐"
 fact_related_color: "#fef3c7"
@@ -56,6 +56,7 @@ related_persons:
   - "[[Pepka Boyadjieva]]"
 related_facts:
   - "[[Academic Ranking of World Universities]]"
+  - "[[Quacquarelli Symonds]]"
   - "[[Scopus]]"
   - "[[UN Sustainable Development Goals]]"
   - "[[THE Impact Ranking]]"
@@ -72,13 +73,13 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-19
-updated: 2026-12-05
+updated: 2026-12-12
 ---
 
 ---
 
 > [!claim] 核心定性
-> 泰晤士高等教育世界大学排名（Times Higher Education World [[Global Universities Rankings|University Rankings]], THE）是英国《泰晤士高等教育》杂志创制的多维度全球综合性大学评估与位次排序体系，与中国[[Academic Ranking of World Universities|世界大学学术排名]]（ARWU）及英国 QS 世界大学排名共同奠定了全球高等教育竞争格局与跨国量化排位的基准。[[Argument_Boyadjieva_2022_Springer|(Boyadjieva, 2022, p. 131)]]
+> 泰晤士高等教育世界大学排名（Times Higher Education World [[Global Universities Rankings|University Rankings]], THE）是英国《泰晤士高等教育》杂志创制的多维度全球综合性大学评估与位次排序体系，与中国[[Academic Ranking of World Universities|世界大学学术排名]]（ARWU）及英国 [[Quacquarelli Symonds|QS]] 世界大学排名共同奠定了全球高等教育竞争格局与跨国量化排位的基准。[[Argument_Boyadjieva_2022_Springer|(Boyadjieva, 2022, p. 131)]]
 
 > [!event-context] 事件背景
 > - **时间跨度 / 空间地理** 2004 年 11 月在英国伦敦首次公开发布，随后以年度为周期向全球高等教育界持续扩散。[[Argument_Boyadjieva_2022_Springer|(Boyadjieva, 2022, p. 131)]]

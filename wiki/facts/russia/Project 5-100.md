@@ -12,9 +12,9 @@ subtype: program
 region: russia
 fact_region: "russia"
 fact_kind: "program"
-fact_related_count: 9
-fact_related_level: 0
-fact_related_stars: "☆"
+fact_related_count: 10
+fact_related_level: 1
+fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
 issuing_organization: "Ministry of Education and Science of the Russian Federation"
 tags:
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Alienation]]"
   - "[[Scientific Autarky]]"
 related_facts:
+  - "[[Quacquarelli Symonds]]"
   - "[[Academic Ranking of World Universities]]"
 related_arguments:
   - "[[Argument_Dezhina_2022_ECO]]"
@@ -37,7 +38,7 @@ related_persons: []
 confidence: medium
 status: draft
 created: '2026-06-26'
-updated: 2026-11-15
+updated: 2026-12-12
 ---
 
 ---
@@ -83,7 +84,7 @@ updated: 2026-11-15
 > [!indicators] 评价指标
 > - **投入指标** 联邦政府拨付的数十亿卢布专项发展经费。
 > - **过程指标** 外籍教师占学术人员比例、国际合著论文发表率 [[Argument_Dezhina_2022_ECO\|(Dezhina & Egerev, 2022, p. 41)]]。
-> - **结果指标** 大学在QS、THE、[[Academic Ranking of World Universities\|ARWU]]三大全球排名的名次变化。
+> - **结果指标** 大学在[[Quacquarelli Symonds|QS]]、THE、[[Academic Ranking of World Universities\|ARWU]]三大全球排名的名次变化。
 
 > [!finding-cards] 效果与评价
 > - **国际人才吸引成效有限且极不均衡** 在参与的21所高校中，最终仅有5所大学的外籍专家（含海外获得PhD的俄罗斯公民）比例超过10%，且人才吸引力仍处于较低层级 [[Argument_Dezhina_2022_ECO\|(Dezhina & Egerev, 2022, p. 41)]]。

@@ -10,7 +10,7 @@ subtype: event
 region: uk
 fact_region: "uk"
 fact_kind: "event"
-fact_related_count: 18
+fact_related_count: 19
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#fef3c7"
@@ -43,6 +43,7 @@ related_persons:
   - "[[Kalervo N. Gulson]]"
 related_facts:
   - "[[Department for Education]]"
+  - "[[Ofqual]]"
 related_arguments:
   - "[[Argument_Hardy_2023_CE]]"
 confidence: high
@@ -54,7 +55,7 @@ updated: 2026-12-12
 ---
 
 > [!claim] 核心定性
-> 2020 年，因新冠疫情大流行，英格兰取消了当年的全国性普通教育高级程度证书（General Certificate of Education Advanced Level，GCE A-level）统考。此后，[[Department for Education|英国教育部]]（Department for Education，DfE）决定启用标准化预测评分体制，并由英国资格监管办公室（Office of Qualifications，Ofqual）开发出一套备受争议的评分算法。该算法以学校历史考试成绩与[[Class Size|班级规模]]为核心输入，致使历史成绩更优且班级规模较小的选拔性私立学校获得明显优势，而公立学校学生则遭到系统性剥夺；事件被媒体批评为作弊算法后，迫使政府做出极为尴尬的公开政策逆转。[[Argument_Hardy_2023_CE|(Hardy et al., 2023, pp. 7, 13)]]
+> 2020 年，因新冠疫情大流行，英格兰取消了当年的全国性普通教育高级程度证书（General Certificate of Education Advanced Level，GCE A-level）统考。此后，[[Department for Education|英国教育部]]（Department for Education，DfE）决定启用标准化预测评分体制，并由[[Ofqual|英国资格监管办公室]]（Office of Qualifications，Ofqual）开发出一套备受争议的评分算法。该算法以学校历史考试成绩与[[Class Size|班级规模]]为核心输入，致使历史成绩更优且班级规模较小的选拔性私立学校获得明显优势，而公立学校学生则遭到系统性剥夺；事件被媒体批评为作弊算法后，迫使政府做出极为尴尬的公开政策逆转。[[Argument_Hardy_2023_CE|(Hardy et al., 2023, pp. 7, 13)]]
 
 ---
 

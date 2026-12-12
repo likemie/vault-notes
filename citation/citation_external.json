@@ -581,7 +581,11 @@
     "Alemdag, 2025": "Alemdag, 2025",
     "Alessi (1995)": "Alessi, 1995",
     "Alessi, 1995": "Alessi, 1995",
+    "Aleven & Koedinger (2002)": "Aleven & Koedinger, 2002",
+    "Aleven & Koedinger, 2002": "Aleven & Koedinger, 2002",
     "Aleven (2002)": "Aleven, 2002",
+    "Aleven et al. (2006)": "Aleven et al., 2006",
+    "Aleven et al., 2006": "Aleven et al., 2006",
     "Aleven, 2002": "Aleven, 2002",
     "Alex Barrett & Austin Pack (2023)": "Alex Barrett & Austin Pack, 2023",
     "Alex Barrett & Austin Pack, 2023": "Alex Barrett & Austin Pack, 2023",
@@ -1829,11 +1833,13 @@
     "Baker (2022)": "Baker, 2022",
     "Baker et al. (1994)": "Baker et al., 1994",
     "Baker et al. (2002)": "Baker et al., 2002",
+    "Baker et al. (2008)": "Baker et al., 2008",
     "Baker et al. (2013)": "Baker et al., 2013",
     "Baker et al. (2015)": "Baker et al., 2015",
     "Baker et al. (2020)": "Baker et al., 2020",
     "Baker et al., 1994": "Baker et al., 1994",
     "Baker et al., 2002": "Baker et al., 2002",
+    "Baker et al., 2008": "Baker et al., 2008",
     "Baker et al., 2013": "Baker et al., 2013",
     "Baker et al., 2015": "Baker et al., 2015",
     "Baker et al., 2020": "Baker et al., 2020",
@@ -5362,6 +5368,8 @@
     "Chew, 2007": "Chew, 2007",
     "Chi Hou et al. (2017)": "Chi Hou et al., 2017",
     "Chi Hou et al., 2017": "Chi Hou et al., 2017",
+    "Chi et al. (1994)": "Chi et al., 1994",
+    "Chi et al., 1994": "Chi et al., 1994",
     "Chiang (2017)": "Chiang, 2017",
     "Chiang, 2017": "Chiang, 2017",
     "Chiappetta (1980)": "Chiappetta, 1980",
@@ -6757,6 +6765,8 @@
     "Dasen & Heron, 1981": "Dasen & Heron, 1981",
     "Dasen (1975)": "Dasen, 1975",
     "Dasen, 1975": "Dasen, 1975",
+    "Dasgupta et al. (2024)": "Dasgupta et al., 2024",
+    "Dasgupta et al., 2024": "Dasgupta et al., 2024",
     "Dashun Wang & Albert-László Barabási (2021)": "Dashun Wang & Albert-László Barabási, 2021",
     "Dashun Wang & Albert-László Barabási, 2021": "Dashun Wang & Albert-László Barabási, 2021",
     "Data Protection Act (1998)": "Data Protection Act, 1998",
@@ -7239,6 +7249,8 @@
     "Deville et al., 2014": "Deville et al., 2014",
     "Devos (2004)": "Devos, 2004",
     "Devos, 2004": "Devos, 2004",
+    "Dewaele et al. (2023)": "Dewaele et al., 2023",
+    "Dewaele et al., 2023": "Dewaele et al., 2023",
     "Dewald et al. (2010)": "Dewald et al., 2010",
     "Dewald et al., 2010": "Dewald et al., 2010",
     "Dewey (1902)": "Dewey, 1902",
@@ -7343,6 +7355,8 @@
     "Dickson-Swift et al., 2006": "Dickson-Swift et al., 2006",
     "Didau (2014)": "Didau, 2014",
     "Didau, 2014": "Didau, 2014",
+    "Diedrichsen & Kriegeskorte (2017)": "Diedrichsen & Kriegeskorte, 2017",
+    "Diedrichsen & Kriegeskorte, 2017": "Diedrichsen & Kriegeskorte, 2017",
     "Diehl & Stroebe (1987)": "Diehl & Stroebe, 1987",
     "Diehl & Stroebe, 1987": "Diehl & Stroebe, 1987",
     "Diem et al. (2014)": "Diem et al., 2014",
@@ -7927,6 +7941,8 @@
     "Dyson, 2013": "Dyson, 2013",
     "Dyson, 2015": "Dyson, 2015",
     "Dyson, 2018": "Dyson, 2018",
+    "Dziri et al. (2023)": "Dziri et al., 2023",
+    "Dziri et al., 2023": "Dziri et al., 2023",
     "Déchène et al. (2024)": "Déchène et al., 2024",
     "Déchène et al., 2024": "Déchène et al., 2024",
     "Dýnçer (2015)": "Dýnçer, 2015",
@@ -9519,6 +9535,7 @@
     "Frank (1985)": "Frank, 1985",
     "Frank (1989)": "Frank, 1989",
     "Frank (2020)": "Frank, 2020",
+    "Frank (2023)": "Frank, 2023",
     "Frank Levy (1996)": "Frank Levy, 1996",
     "Frank Levy, 1996": "Frank Levy, 1996",
     "Frank Lyman (1981)": "Frank Lyman, 1981",
@@ -9527,6 +9544,7 @@
     "Frank, 1985": "Frank, 1985",
     "Frank, 1989": "Frank, 1989",
     "Frank, 2020": "Frank, 2020",
+    "Frank, 2023": "Frank, 2023",
     "Frankfort-Nachmias & Nachmias (1992)": "Frankfort-Nachmias & Nachmias, 1992",
     "Frankfort-Nachmias & Nachmias, 1992": "Frankfort-Nachmias & Nachmias, 1992",
     "Franklin (1986)": "Franklin, 1986",
@@ -10225,6 +10243,8 @@
     "Geier et al., 2008": "Geier et al., 2008",
     "Geiger (2004)": "Geiger, 2004",
     "Geiger, 2004": "Geiger, 2004",
+    "Geirhos et al. (2020)": "Geirhos et al., 2020",
+    "Geirhos et al., 2020": "Geirhos et al., 2020",
     "Geiss et al. (2016)": "Geiss et al., 2016",
     "Geiss et al., 2016": "Geiss et al., 2016",
     "Geißler (2004)": "Geißler, 2004",
@@ -10412,6 +10432,8 @@
     "Giedd et al., 1999": "Giedd et al., 1999",
     "Giere (1999)": "Giere, 1999",
     "Giere, 1999": "Giere, 1999",
+    "Gigerenzer (1998)": "Gigerenzer, 1998",
+    "Gigerenzer, 1998": "Gigerenzer, 1998",
     "Gijbels et al. (2005)": "Gijbels et al., 2005",
     "Gijbels et al., 2005": "Gijbels et al., 2005",
     "Gijbels et al., 2005a": "Gijbels et al., 2005",
@@ -10971,6 +10993,8 @@
     "Governo de Portugal (2023)": "Governo de Portugal, 2023",
     "Governo de Portugal, 2021": "Governo de Portugal, 2021",
     "Governo de Portugal, 2023": "Governo de Portugal, 2023",
+    "Goyal & Bengio (2020)": "Goyal & Bengio, 2020",
+    "Goyal & Bengio, 2020": "Goyal & Bengio, 2020",
     "Goyen (1994)": "Goyen, 1994",
     "Goyen, 1994": "Goyen, 1994",
     "Gozuyesil & Tanriseven (2017)": "Gozuyesil & Tanriseven, 2017",
@@ -12547,6 +12571,8 @@
     "Hessels et al., 2009": "Hessels et al., 2009",
     "Hessen & Kuncel (2022)": "Hessen & Kuncel, 2022",
     "Hessen & Kuncel, 2022": "Hessen & Kuncel, 2022",
+    "Hestenes et al. (1992)": "Hestenes et al., 1992",
+    "Hestenes et al., 1992": "Hestenes et al., 1992",
     "Hetland (2000a)": "Hetland, 2000a",
     "Hetland (2000b)": "Hetland, 2000b",
     "Hetland, 2000": "Hetland, 2000b",
@@ -14035,6 +14061,10 @@
     "Jeynes, 2016": "Jeynes, 2016",
     "Jeynes, 2017": "Jeynes, 2017",
     "Jeynes, 2022": "Jeynes, 2022",
+    "Ji et al. (2023)": "Ji et al., 2023",
+    "Ji et al., 2023": "Ji et al., 2023",
+    "Ji-An et al. (2025)": "Ji-An et al., 2025",
+    "Ji-An et al., 2025": "Ji-An et al., 2025",
     "Jia (2018)": "Jia, 2018",
     "Jia (2021)": "Jia, 2021",
     "Jia, 2018": "Jia, 2018",
@@ -14045,9 +14075,11 @@
     "Jiang et al. (2013)": "Jiang et al., 2013",
     "Jiang et al. (2020)": "Jiang et al., 2020",
     "Jiang et al. (2023)": "Jiang et al., 2023",
+    "Jiang et al. (2026)": "Jiang et al., 2026",
     "Jiang et al., 2013": "Jiang et al., 2013",
     "Jiang et al., 2020": "Jiang et al., 2020",
     "Jiang et al., 2023": "Jiang et al., 2023",
+    "Jiang et al., 2026": "Jiang et al., 2026",
     "Jianhua (2006)": "Jianhua, 2006",
     "Jianhua, 2006": "Jianhua, 2006",
     "Jick (1979)": "Jick, 1979",
@@ -16262,6 +16294,8 @@
     "Laidlaw, 2000": "Laidlaw, 2000",
     "Laing (1967)": "Laing, 1967",
     "Laing, 1967": "Laing, 1967",
+    "Laird et al. (2017)": "Laird et al., 2017",
+    "Laird et al., 2017": "Laird et al., 2017",
     "Lakatos (1970)": "Lakatos, 1970",
     "Lakatos, 1970": "Lakatos, 1970",
     "Lakoff & Johnson (1980)": "Lakoff & Johnson, 1980",
@@ -17261,7 +17295,9 @@
     "Lindo (2016)": "Lindo, 2016",
     "Lindo, 2016": "Lindo, 2016",
     "Lindsay (2010)": "Lindsay, 2010",
+    "Lindsay (2020)": "Lindsay, 2020",
     "Lindsay, 2010": "Lindsay, 2010",
+    "Lindsay, 2020": "Lindsay, 2020",
     "Lindstrom et al. (2021)": "Lindstrom et al., 2021",
     "Lindstrom et al., 2021": "Lindstrom et al., 2021",
     "Lindström‐Sandahl (2023)": "Lindström‐Sandahl, 2023",
@@ -17638,6 +17674,8 @@
     "Low & Brown, 2003": "Low & Brown, 2003",
     "Low (2019)": "Low, 2019",
     "Low, 2019": "Low, 2019",
+    "Lowie & Verspoor (2022)": "Lowie & Verspoor, 2022",
+    "Lowie & Verspoor, 2022": "Lowie & Verspoor, 2022",
     "Lown et al. (2009)": "Lown et al., 2009",
     "Lown et al., 2009": "Lown et al., 2009",
     "Lowther et al. (2003)": "Lowther et al., 2003",
@@ -22363,6 +22401,8 @@
     "Picot Report, 1988": "Picot Report, 1988",
     "Pidgeon et al. (2016)": "Pidgeon et al., 2016",
     "Pidgeon et al., 2016": "Pidgeon et al., 2016",
+    "Piech et al. (2015)": "Piech et al., 2015",
+    "Piech et al., 2015": "Piech et al., 2015",
     "Piekny & Maehler (2013)": "Piekny & Maehler, 2013",
     "Piekny & Maehler, 2013": "Piekny & Maehler, 2013",
     "Piekny et al. (2014)": "Piekny et al., 2014",
@@ -23654,7 +23694,9 @@
     "Ritter (1992)": "Ritter, 1992",
     "Ritter (2000)": "Ritter, 2000",
     "Ritter (2007)": "Ritter, 2007",
+    "Ritter et al. (2007)": "Ritter et al., 2007",
     "Ritter et al. (2009)": "Ritter et al., 2009",
+    "Ritter et al., 2007": "Ritter et al., 2007",
     "Ritter et al., 2009": "Ritter et al., 2009",
     "Ritter, 1992": "Ritter, 1992",
     "Ritter, 2000": "Ritter, 2000",
@@ -23978,6 +24020,8 @@
     "Rolfhus, 2012": "Rolfhus, 2012",
     "Rolhelser-Bennett (1987)": "Rolhelser-Bennett, 1987",
     "Rolhelser-Bennett, 1987": "Rolhelser-Bennett, 1987",
+    "Roll et al. (2011)": "Roll et al., 2011",
+    "Roll et al., 2011": "Roll et al., 2011",
     "Rolla (2006)": "Rolla, 2006",
     "Rolla, 2006": "Rolla, 2006",
     "Rolland (2012a)": "Rolland, 2012a",
@@ -24060,6 +24104,7 @@
     "Rose (2006)": "Rose, 2006",
     "Rose (2007)": "Rose, 2007",
     "Rose (2012)": "Rose, 2012",
+    "Rose (2016)": "Rose, 2016",
     "Rose Report (2006)": "Rose Report, 2006",
     "Rose Report, 2006": "Rose Report, 2006",
     "Rose et al. (2017)": "Rose et al., 2017",
@@ -24074,6 +24119,7 @@
     "Rose, 2006": "Rose, 2006",
     "Rose, 2007": "Rose, 2007",
     "Rose, 2012": "Rose, 2012",
+    "Rose, 2016": "Rose, 2016",
     "Rosemberg (2011)": "Rosemberg, 2011",
     "Rosemberg, 2011": "Rosemberg, 2011",
     "Rosemont (2012)": "Rosemont, 2012",
@@ -24305,6 +24351,8 @@
     "Ruiz-Primo et al., 2002": "Ruiz-Primo et al., 2002",
     "Rumberger (2003)": "Rumberger, 2003",
     "Rumberger, 2003": "Rumberger, 2003",
+    "Rumelhart & McClelland (1985)": "Rumelhart & McClelland, 1985",
+    "Rumelhart & McClelland, 1985": "Rumelhart & McClelland, 1985",
     "Rummel (1983)": "Rummel, 1983",
     "Rummel, 1983": "Rummel, 1983",
     "Rumpf (1969)": "Rumpf, 1969",
@@ -27290,6 +27338,8 @@
     "Strobel & Van Barneveld, 2009": "Strobel & Van Barneveld, 2009",
     "Strobl et al. (2024)": "Strobl et al., 2024",
     "Strobl et al., 2024": "Strobl et al., 2024",
+    "Strock et al. (2025)": "Strock et al., 2025",
+    "Strock et al., 2025": "Strock et al., 2025",
     "Strom & Boster (2007)": "Strom & Boster, 2007",
     "Strom & Boster, 2007": "Strom & Boster, 2007",
     "Stronach & MacLure (1997)": "Stronach & MacLure, 1997",
@@ -29144,6 +29194,8 @@
     "Van Noorden et al., 2014": "Van Noorden et al., 2014",
     "Van Raan (2004)": "Van Raan, 2004",
     "Van Raan, 2004": "Van Raan, 2004",
+    "Van Rooij & Blokpoel (2020)": "Van Rooij & Blokpoel, 2020",
+    "Van Rooij & Blokpoel, 2020": "Van Rooij & Blokpoel, 2020",
     "Van Steensel et al. (2011)": "Van Steensel et al., 2011",
     "Van Steensel et al., 2011": "Van Steensel et al., 2011",
     "Van Tiem et al. (2012)": "Van Tiem et al., 2012",
@@ -29656,6 +29708,8 @@
     "Wandersman et al., 2008": "Wandersman et al., 2008",
     "Wang & Baker (1985)": "Wang & Baker, 1985",
     "Wang & Baker, 1985": "Wang & Baker, 1985",
+    "Wang & Cheng (2024)": "Wang & Cheng, 2024",
+    "Wang & Cheng, 2024": "Wang & Cheng, 2024",
     "Wang & Cheung (2024)": "Wang & Cheung, 2024",
     "Wang & Cheung, 2024": "Wang & Cheung, 2024",
     "Wang & Dong (2017)": "Wang & Dong, 2017",
@@ -29913,7 +29967,9 @@
     "Wedeen et al., 2002": "Wedeen et al., 2002",
     "Weems et al. (2003)": "Weems et al., 2003",
     "Weems et al., 2003": "Weems et al., 2003",
+    "Wei et al. (2022)": "Wei et al., 2022",
     "Wei et al. (2023)": "Wei et al., 2023",
+    "Wei et al., 2022": "Wei et al., 2022",
     "Wei et al., 2023": "Wei et al., 2023",
     "Weick (1976)": "Weick, 1976",
     "Weick, 1976": "Weick, 1976",
@@ -30260,6 +30316,8 @@
     "Wilber (2002)": "Wilber, 2002",
     "Wilber, 2002": "Wilber, 2002",
     "Wilcox (1997)": "Wilcox, 1997",
+    "Wilcox et al. (2020)": "Wilcox et al., 2020",
+    "Wilcox et al., 2020": "Wilcox et al., 2020",
     "Wilcox, 1997": "Wilcox, 1997",
     "Wild (2009)": "Wild, 2009",
     "Wild, 2009": "Wild, 2009",
@@ -36673,6 +36731,36 @@
         "wiki/arguments/journal-articles/Review of Educational Research/Argument_Lazonder_2016_RER.md"
       ],
       "title": "Dynamic versus static fidelity in a procedural simulation"
+    },
+    "Aleven & Koedinger, 2002": {
+      "aliases": [
+        "Aleven & Koedinger, 2002",
+        "Aleven & Koedinger (2002)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Aleven & Koedinger, 2002"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Wang_2026_EPR.md"
+      ],
+      "title": ""
+    },
+    "Aleven et al., 2006": {
+      "aliases": [
+        "Aleven et al., 2006",
+        "Aleven et al. (2006)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Aleven et al., 2006"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Wang_2026_EPR.md"
+      ],
+      "title": ""
     },
     "Aleven, 2002": {
       "aliases": [
@@ -45843,6 +45931,21 @@
       "seen_in": [],
       "title": "A synthesis of empirical research on teaching mathematics to low-achieving students."
     },
+    "Baker et al., 2008": {
+      "aliases": [
+        "Baker et al., 2008",
+        "Baker et al. (2008)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Baker et al., 2008"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Wang_2026_EPR.md"
+      ],
+      "title": ""
+    },
     "Baker et al., 2013": {
       "aliases": [
         "Baker et al., 2013",
@@ -47614,7 +47717,8 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Hardy_2023_CE.md",
         "wiki/concepts/comparative-education/Education Export.md",
-        "wiki/facts/uk/2020 Ofqual GCE A-level Grading Algorithm Controversy.md"
+        "wiki/facts/uk/2020 Ofqual GCE A-level Grading Algorithm Controversy.md",
+        "wiki/facts/uk/Ofqual.md"
       ],
       "title": "Qualifications Exports: A Significant Market"
     },
@@ -72145,6 +72249,21 @@
       ],
       "title": "A comparative study of student mobility programs in SEAMEO-RIHED, UMAP, and Campus Asia: Regulation, challenges, and impacts on higher education regionalization"
     },
+    "Chi et al., 1994": {
+      "aliases": [
+        "Chi et al., 1994",
+        "Chi et al. (1994)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Chi et al., 1994"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Wang_2026_EPR.md"
+      ],
+      "title": ""
+    },
     "Chiang, 2017": {
       "aliases": [
         "Chiang, 2017",
@@ -82373,6 +82492,21 @@
       ],
       "title": ""
     },
+    "Dasgupta et al., 2024": {
+      "aliases": [
+        "Dasgupta et al., 2024",
+        "Dasgupta et al. (2024)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Dasgupta et al., 2024"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Wang_2026_EPR.md"
+      ],
+      "title": ""
+    },
     "Dashun Wang & Albert-László Barabási, 2021": {
       "aliases": [
         "Dashun Wang & Albert-László Barabási, 2021",
@@ -85962,6 +86096,21 @@
       ],
       "title": "Women, research and the politics of professional development"
     },
+    "Dewaele et al., 2023": {
+      "aliases": [
+        "Dewaele et al., 2023",
+        "Dewaele et al. (2023)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Dewaele et al., 2023"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Wang_2026_EPR.md"
+      ],
+      "title": ""
+    },
     "Dewald et al., 2010": {
       "aliases": [
         "Dewald et al., 2010",
@@ -86749,6 +86898,21 @@
       "seen_in": [
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md",
         "wiki/concepts/competency-and-assessment/Instructional Sensitivity.md"
+      ],
+      "title": ""
+    },
+    "Diedrichsen & Kriegeskorte, 2017": {
+      "aliases": [
+        "Diedrichsen & Kriegeskorte, 2017",
+        "Diedrichsen & Kriegeskorte (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Diedrichsen & Kriegeskorte, 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Wang_2026_EPR.md"
       ],
       "title": ""
     },
@@ -90956,6 +91120,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Effectiveness of a Small-Group Vocabulary Intervention Programme  Evidence from a Regression Discontinuity Design."
+    },
+    "Dziri et al., 2023": {
+      "aliases": [
+        "Dziri et al., 2023",
+        "Dziri et al. (2023)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Dziri et al., 2023"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Wang_2026_EPR.md"
+      ],
+      "title": ""
     },
     "Déchène et al., 2024": {
       "aliases": [
@@ -102828,6 +103007,21 @@
       ],
       "title": ""
     },
+    "Frank, 2023": {
+      "aliases": [
+        "Frank, 2023",
+        "Frank (2023)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Frank, 2023"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Wang_2026_EPR.md"
+      ],
+      "title": ""
+    },
     "Frankfort-Nachmias & Nachmias, 1992": {
       "aliases": [
         "Frankfort-Nachmias & Nachmias, 1992",
@@ -107887,6 +108081,21 @@
       ],
       "title": ""
     },
+    "Geirhos et al., 2020": {
+      "aliases": [
+        "Geirhos et al., 2020",
+        "Geirhos et al. (2020)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Geirhos et al., 2020"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Wang_2026_EPR.md"
+      ],
+      "title": ""
+    },
     "Geiss et al., 2016": {
       "aliases": [
         "Geiss et al., 2016",
@@ -109297,6 +109506,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Matthews(Ed.)_2018_Springer/Argument_Kelly_Licona_2018_EpistemicPractices.md"
+      ],
+      "title": ""
+    },
+    "Gigerenzer, 1998": {
+      "aliases": [
+        "Gigerenzer, 1998",
+        "Gigerenzer (1998)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Gigerenzer, 1998"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Wang_2026_EPR.md"
       ],
       "title": ""
     },
@@ -113472,6 +113696,21 @@
         "wiki/arguments/journal-articles/Industry and Higher Education/Argument_Natario_2025_IndHE.md"
       ],
       "title": "Portugal vai ter centro de formação específico para a Economia Social"
+    },
+    "Goyal & Bengio, 2020": {
+      "aliases": [
+        "Goyal & Bengio, 2020",
+        "Goyal & Bengio (2020)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Goyal & Bengio, 2020"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Wang_2026_EPR.md"
+      ],
+      "title": ""
     },
     "Goyen, 1994": {
       "aliases": [
@@ -120504,6 +120743,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Hardy_2023_CE.md",
+        "wiki/facts/australia/Department of Education Queensland.md",
         "wiki/facts/australia/NAPLAN.md"
       ],
       "title": "School Reform in an Era of Standardization: Authentic Accountabilities"
@@ -125285,6 +125525,21 @@
       "seen_in": [],
       "title": "Beyond grades: A meta-analysis of personality predictors of academic behavior in middle school and high school."
     },
+    "Hestenes et al., 1992": {
+      "aliases": [
+        "Hestenes et al., 1992",
+        "Hestenes et al. (1992)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Hestenes et al., 1992"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Wang_2026_EPR.md"
+      ],
+      "title": ""
+    },
     "Hetland, 2000a": {
       "aliases": [
         "Hetland, 2000a",
@@ -127457,7 +127712,8 @@
         "wiki/arguments/journal-articles/Comparative Education/Argument_Hardy_2023_CE.md",
         "wiki/concepts/educational-policy-reform/Educational Privatisation.md",
         "wiki/concepts/educational-policy-reform/Public-Private Partnership.md",
-        "wiki/concepts/sociology-of-education/Data Infrastructure.md"
+        "wiki/concepts/sociology-of-education/Data Infrastructure.md",
+        "wiki/facts/uk/Quacquarelli Symonds.md"
       ],
       "title": "Conclusion - Beyond Publicness"
     },
@@ -136129,6 +136385,36 @@
       "seen_in": [],
       "title": "A Meta-Analysis: The Relationship Between the Parental Expectations Component of Parental Involvement with Students' Academic Achievement."
     },
+    "Ji et al., 2023": {
+      "aliases": [
+        "Ji et al., 2023",
+        "Ji et al. (2023)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Ji et al., 2023"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Wang_2026_EPR.md"
+      ],
+      "title": ""
+    },
+    "Ji-An et al., 2025": {
+      "aliases": [
+        "Ji-An et al., 2025",
+        "Ji-An et al. (2025)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Ji-An et al., 2025"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Wang_2026_EPR.md"
+      ],
+      "title": ""
+    },
     "Jia, 2018": {
       "aliases": [
         "Jia, 2018",
@@ -136210,6 +136496,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Parental homework involvement and students' mathematics achievement: A meta-analysis."
+    },
+    "Jiang et al., 2026": {
+      "aliases": [
+        "Jiang et al., 2026",
+        "Jiang et al. (2026)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Jiang et al., 2026"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Wang_2026_EPR.md"
+      ],
+      "title": ""
     },
     "Jianhua, 2006": {
       "aliases": [
@@ -152277,6 +152578,21 @@
       ],
       "title": ""
     },
+    "Laird et al., 2017": {
+      "aliases": [
+        "Laird et al., 2017",
+        "Laird et al. (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Laird et al., 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Wang_2026_EPR.md"
+      ],
+      "title": ""
+    },
     "Lakatos, 1970": {
       "aliases": [
         "Lakatos, 1970",
@@ -159581,6 +159897,21 @@
       "seen_in": [],
       "title": "Children's access to print material and education-related outcomes: Findings from a meta-analytic review"
     },
+    "Lindsay, 2020": {
+      "aliases": [
+        "Lindsay, 2020",
+        "Lindsay (2020)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Lindsay, 2020"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Wang_2026_EPR.md"
+      ],
+      "title": ""
+    },
     "Lindstrom et al., 2021": {
       "aliases": [
         "Lindstrom et al., 2021",
@@ -162338,6 +162669,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Two-year impact of a universal social-emotional learning curriculum  Group differences from developmentally sensitive trends over time."
+    },
+    "Lowie & Verspoor, 2022": {
+      "aliases": [
+        "Lowie & Verspoor, 2022",
+        "Lowie & Verspoor (2022)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Lowie & Verspoor, 2022"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Wang_2026_EPR.md"
+      ],
+      "title": ""
     },
     "Lown et al., 2009": {
       "aliases": [
@@ -197142,6 +197488,21 @@
       ],
       "title": ""
     },
+    "Piech et al., 2015": {
+      "aliases": [
+        "Piech et al., 2015",
+        "Piech et al. (2015)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Piech et al., 2015"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Wang_2026_EPR.md"
+      ],
+      "title": ""
+    },
     "Piekny & Maehler, 2013": {
       "aliases": [
         "Piekny & Maehler, 2013",
@@ -206670,6 +207031,21 @@
       ],
       "title": ""
     },
+    "Ritter et al., 2007": {
+      "aliases": [
+        "Ritter et al., 2007",
+        "Ritter et al. (2007)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Ritter et al., 2007"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Wang_2026_EPR.md"
+      ],
+      "title": ""
+    },
     "Ritter et al., 2009": {
       "aliases": [
         "Ritter et al., 2009",
@@ -209084,6 +209460,21 @@
       "seen_in": [],
       "title": "Four models of teaching: a meta-analysis of student outcomes"
     },
+    "Roll et al., 2011": {
+      "aliases": [
+        "Roll et al., 2011",
+        "Roll et al. (2011)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Roll et al., 2011"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Wang_2026_EPR.md"
+      ],
+      "title": ""
+    },
     "Rolla, 2006": {
       "aliases": [
         "Rolla, 2006",
@@ -209804,6 +210195,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Succeeding with high-risk k–3 populations using arts-based reading instruction  A longitudinal study"
+    },
+    "Rose, 2016": {
+      "aliases": [
+        "Rose, 2016",
+        "Rose (2016)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Rose, 2016"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Wang_2026_EPR.md"
+      ],
+      "title": ""
     },
     "Rosemberg, 2011": {
       "aliases": [
@@ -211500,6 +211906,21 @@
         "wiki/concepts/sociology-of-education/Transiency.md",
         "wiki/facts/us/Adequate Yearly Progress.md",
         "wiki/facts/us/No Child Left Behind Act 2001.md"
+      ],
+      "title": ""
+    },
+    "Rumelhart & McClelland, 1985": {
+      "aliases": [
+        "Rumelhart & McClelland, 1985",
+        "Rumelhart & McClelland (1985)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Rumelhart & McClelland, 1985"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Wang_2026_EPR.md"
       ],
       "title": ""
     },
@@ -220663,6 +221084,7 @@
         "wiki/concepts/comparative-education/Topological Spatialisation.md",
         "wiki/concepts/ethics-of-technology/Algorithmic Bias.md",
         "wiki/facts/uk/2020 Ofqual GCE A-level Grading Algorithm Controversy.md",
+        "wiki/facts/uk/Ofqual.md",
         "wiki/persons/australia/Sam Sellar.md"
       ],
       "title": "Becoming Information Centric: The Emergence of New Cognitive Infrastructures in Education Policy"
@@ -221918,7 +222340,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Parreira do Amaral(Ed.)_2022_Springer/Argument_Boyadjieva_2022_Springer.md"
+        "wiki/arguments/books/Parreira do Amaral(Ed.)_2022_Springer/Argument_Boyadjieva_2022_Springer.md",
+        "wiki/facts/uk/Quacquarelli Symonds.md"
       ],
       "title": ""
     },
@@ -233514,6 +233937,21 @@
       ],
       "title": ""
     },
+    "Strock et al., 2025": {
+      "aliases": [
+        "Strock et al., 2025",
+        "Strock et al. (2025)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Strock et al., 2025"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Wang_2026_EPR.md"
+      ],
+      "title": ""
+    },
     "Strom & Boster, 2007": {
       "aliases": [
         "Strom & Boster, 2007",
@@ -234487,6 +234925,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch19.md",
+        "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Wang_2026_EPR.md",
         "wiki/methods/mixed/Agent-based Modelling.md"
       ],
       "title": ""
@@ -246973,6 +247412,21 @@
       ],
       "title": ""
     },
+    "Van Rooij & Blokpoel, 2020": {
+      "aliases": [
+        "Van Rooij & Blokpoel, 2020",
+        "Van Rooij & Blokpoel (2020)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Van Rooij & Blokpoel, 2020"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Wang_2026_EPR.md"
+      ],
+      "title": ""
+    },
     "Van Steensel et al., 2011": {
       "aliases": [
         "Van Steensel et al., 2011",
@@ -249746,7 +250200,8 @@
         "wiki/arguments/journal-articles/Comparative Education/Argument_Hardy_2023_CE.md",
         "wiki/concepts/educational-policy-reform/Class Size.md",
         "wiki/concepts/ethics-of-technology/Algorithmic Bias.md",
-        "wiki/facts/uk/2020 Ofqual GCE A-level Grading Algorithm Controversy.md"
+        "wiki/facts/uk/2020 Ofqual GCE A-level Grading Algorithm Controversy.md",
+        "wiki/facts/uk/Ofqual.md"
       ],
       "title": "A-levels: Ofqual's 'Cheating' Algorithm Under Review"
     },
@@ -250680,6 +251135,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Mainstreaming programs: design features and effects"
+    },
+    "Wang & Cheng, 2024": {
+      "aliases": [
+        "Wang & Cheng, 2024",
+        "Wang & Cheng (2024)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Wang & Cheng, 2024"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Wang_2026_EPR.md"
+      ],
+      "title": ""
     },
     "Wang & Cheung, 2024": {
       "aliases": [
@@ -252499,6 +252969,21 @@
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch20.md",
         "wiki/concepts/research-methodology/Order Effects.md",
         "wiki/methods/quantitative/Rating Scale.md"
+      ],
+      "title": ""
+    },
+    "Wei et al., 2022": {
+      "aliases": [
+        "Wei et al., 2022",
+        "Wei et al. (2022)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Wei et al., 2022"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Wang_2026_EPR.md"
       ],
       "title": ""
     },
@@ -255026,6 +255511,21 @@
         "wiki/arguments/reports-policy-documents/Argument_Zierer_2015_KAS.md"
       ],
       "title": "Eros, Kosmos, Logos – Eine Jahrtausend-Vision"
+    },
+    "Wilcox et al., 2020": {
+      "aliases": [
+        "Wilcox et al., 2020",
+        "Wilcox et al. (2020)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Wilcox et al., 2020"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Wang_2026_EPR.md"
+      ],
+      "title": ""
     },
     "Wilcox, 1997": {
       "aliases": [

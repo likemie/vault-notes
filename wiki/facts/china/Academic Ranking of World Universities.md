@@ -11,7 +11,7 @@ subtype: event
 region: china
 fact_region: "china"
 fact_kind: "event"
-fact_related_count: 46
+fact_related_count: 47
 fact_related_level: 4
 fact_related_stars: "💎⭐"
 fact_related_color: "#fef3c7"
@@ -56,6 +56,7 @@ related_persons:
   - "[[Pierre Bourdieu]]"
 related_facts:
   - "[[Project 985]]"
+  - "[[Quacquarelli Symonds]]"
   - "[[Times Higher Education World University Rankings]]"
   - "[[National Research Council]]"
   - "[[Web of Science]]"
@@ -77,7 +78,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-11
-updated: 2026-12-05
+updated: 2026-12-12
 ---
 
 ---
@@ -97,7 +98,7 @@ updated: 2026-12-05
 > - **2003 年 — 创制与首次发布**
 >   - 2003 年上海交通大学高等教育研究所首次发布全球 500 强大学学术排名，旨在摸清中国高水平大学与世界一流大学的客观差距；其完全舍弃主观同行评议声誉打分，全部采用公开第三方硬指标，引发国际高等教育界强烈震动。
 > - **2004–2009 年 — 全球排名军备竞赛的形成**
->   - 英国《泰晤士高等教育》（Times Higher Education）于 2004 年联合 QS 公司迅速推出[[Times Higher Education World University Rankings|THE世界大学排名]]以资抗衡；随后莱顿大学[[Science and Technology Studies|科学技术研究]]中心（CWTS Leiden Ranking）、西班牙[[National Research Council|国家研究委员会]] SCImago 机构排名等系统相继[[Emergence|涌现]]，开启全球排名竞赛（Rankings Race）。[[Argument_Boyadjieva_2022_Springer|(Boyadjieva, 2022, p. 131)]]
+>   - 英国《泰晤士高等教育》（Times Higher Education）于 2004 年联合 [[Quacquarelli Symonds|QS]] 公司迅速推出[[Times Higher Education World University Rankings|THE世界大学排名]]以资抗衡；随后莱顿大学[[Science and Technology Studies|科学技术研究]]中心（CWTS Leiden Ranking）、西班牙[[National Research Council|国家研究委员会]] SCImago 机构排名等系统相继[[Emergence|涌现]]，开启全球排名竞赛（Rankings Race）。[[Argument_Boyadjieva_2022_Springer|(Boyadjieva, 2022, p. 131)]]
 > - **2005 年 — 细分校区实证分析与美国顶尖高校垄断地位的确立**
 >   - 2005 年版 ARWU 进一步区分美国多校区公立大学系统，对全球前 500 所大学按学术卓越度进行严谨排位；该版数据显示美国[[Research Universities|研究型大学]]在前 20 强中占据 17 席，成为表征美国二战后科研竞争体制优越性的关键实证依据。[[Argument_Atkinson_2008_TIS|(Atkinson & Blanpied, 2008, pp. 41–42)]]
 > - **2009 年至今 — 商业机构化运作与学科细分评价**

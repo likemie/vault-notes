@@ -9,7 +9,7 @@ aliases:
 summary: "对高等教育机构进行比较性评估和排序的量化工具系统，已成为驱动大学竞争、政策调整和全球高教分层的重要基础设施。"
 type: concept
 domain: "higher-education"
-related_count: 64
+related_count: 66
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -39,6 +39,7 @@ related_concepts:
   - "[[Quasi-market]]"
   - "[[Competitiveness]]"
   - "[[New Public Management]]"
+  - "[[Social Economy]]"
   - "[[Variable]]"
   - "[[Geopolitics of Higher Education]]"
   - "[[Online Self-Assessment]]"
@@ -70,6 +71,7 @@ related_persons:
   - "[[Bob Lingard]]"
 related_facts:
   - "[[Academic Ranking of World Universities]]"
+  - "[[Quacquarelli Symonds]]"
   - "[[National Research Council]]"
   - "[[Bologna Process]]"
   - "[[EU]]"
@@ -92,7 +94,7 @@ related_arguments:
 confidence: medium
 status: stable
 created: '2026-05-11'
-updated: 2026-11-19
+updated: 2026-12-12
 ---
 
 ---
@@ -130,7 +132,7 @@ updated: 2026-11-19
 > - **1983 年 — 国家排名的兴起**
 >   - 1983 年《美国新闻与世界报道》（*U.S. News & World Report*）发布首个美国大学排名；随后加拿大《麦克林》（*Maclean's*）杂志与英国媒体相继推出本国高校排行榜，反映出国家内部公众求学选择与问责需求的上升（[[Argument_Slethaug_2010_InternationalEducation|Slethaug, 2010, pp. 5–6]]）。
 > - **2003–2004 年 — 全球排名时代的开启与双雄并立**
->   - 上海交通大学高等教育研究所于 2003 年发布首个多国综合性的[[Academic Ranking of World Universities|世界大学学术排名]]（ARWU）；英国《泰晤士高等教育》（Times Higher Education）于 2004 年联合 QS 公司推出世界大学排名（THE），将跨国竞争机制正式推向全球舞台（[[Argument_Boyadjieva_2022_Springer|Boyadjieva, 2022, p. 131]]）。
+>   - 上海交通大学高等教育研究所于 2003 年发布首个多国综合性的[[Academic Ranking of World Universities|世界大学学术排名]]（ARWU）；英国《泰晤士高等教育》（Times Higher Education）于 2004 年联合 [[Quacquarelli Symonds|QS]] 公司推出世界大学排名（THE），将跨国竞争机制正式推向全球舞台（[[Argument_Boyadjieva_2022_Springer|Boyadjieva, 2022, p. 131]]）。
 > - **2005–2010 年 — 排名体系的多元扩散与指标离散**
 >   - 荷兰莱顿大学[[Science and Technology Studies|科学技术研究]]中心（CWTS Leiden Ranking）、西班牙[[National Research Council|国家研究委员会]] SCImago 机构排名与独立后的 QS 世界大学排名相继[[Emergence|涌现]]。不同体系的指标分歧导致同一高校排位剧烈震荡（例如香港大学在 2007 年不同榜单中排位从第 8 名到 300 名开外），印证了排名作为价值建构而非客观镜子的社会学属性（[[Argument_Slethaug_2010_InternationalEducation|Slethaug, 2010, pp. 10–11]]）。
 > - **2000 年代 — 跨国排行榜治理与排名焦虑的政治学批判**
@@ -177,7 +179,7 @@ updated: 2026-11-19
 >   将综合性自然科学研究大学确立为唯一正统模型，忽视专业学院与应用技术大学的独特价值。
 
 > [!exegesis]- 跨国差异的计量解释
-> 跨国计量经济学实证检验进一步证实了这种结构性倾斜。李等人（Li et al., 2011, p. 923）指出，大学排名跨国差异中的绝大部分比例，仅由四个基础社会经济[[Variable|变量]]即可解释：一国的人均收入水平、人口规模、研发支出总额以及国家通用语言（[[Argument_Boyadjieva_2022_Springer|Boyadjieva, 2022, p. 132]]）。这表明全球排名在很大程度上反映的是既有地缘经济资源存量，而非单纯的机构办学效能。
+> 跨国计量经济学实证检验进一步证实了这种结构性倾斜。李等人（Li et al., 2011, p. 923）指出，大学排名跨国差异中的绝大部分比例，仅由四个基础[[Social Economy|社会经济]][[Variable|变量]]即可解释：一国的人均收入水平、人口规模、研发支出总额以及国家通用语言（[[Argument_Boyadjieva_2022_Springer|Boyadjieva, 2022, p. 132]]）。这表明全球排名在很大程度上反映的是既有地缘经济资源存量，而非单纯的机构办学效能。
 
 ---
 

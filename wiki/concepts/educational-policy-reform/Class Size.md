@@ -6,7 +6,7 @@ aliases:
 summary: "班级学生人数这一关键教育组织变量，其对教学互动与学业成果的影响取决于人数变化、教师质量、物质资源、教学方式调整以及跨情境测量精度的系统协同。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 96
+related_count: 99
 related_level: 9
 related_stars: "💎💎💎"
 related_color: "#ddd6fe"
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Business as Usual]]"
   - "[[Classroom Management]]"
   - "[[Programme Fidelity vs Adaptation]]"
+  - "[[Phronesis]]"
   - "[[Academic Achievement]]"
   - "[[Cognitive Activation]]"
   - "[[Feedback]]"
@@ -92,6 +93,7 @@ related_facts:
   - "[[EU]]"
   - "[[Picking Up the Pace]]"
   - "[[World Bank]]"
+  - "[[Ofqual]]"
   - "[[Treasury Briefing on Student-Teacher Ratios]]"
   - "[[OECD]]"
   - "[[PISA]]"
@@ -115,6 +117,7 @@ related_arguments:
   - "[[Argument_Johnson_2023_CritEduc]]"
   - "[[Argument_Bergeron_2017_MJE]]"
   - "[[Argument_Golovchin_2019_ESC]]"
+  - "[[Argument_Hardy_2023_CE]]"
   - "[[Argument_Sjøberg_2015_EJMSTE]]"
   - "[[Argument_Cowen_2015_CHESS]]"
   - "[[Argument_Gopinathan_2007_GSE]]"
@@ -124,7 +127,7 @@ related_arguments:
 confidence: high
 status: completed
 created: '2026-05-03'
-updated: 2026-12-11
+updated: 2026-12-12
 ---
 
 > [!def] Class Size
@@ -191,7 +194,7 @@ updated: 2026-12-11
 
 > [!exegesis]- 教学方式调适与物质约束基础设施
 > 班级规模属于嵌入微观生态的系统变量，其最终教育效果取决于教师是否因班额变化而调适教学策略。
-> - **发达国家的情境调适** 缩减班额的效果与课程保真度（[[Programme Fidelity vs Adaptation]]）及教师在地实践智慧紧密相关。
+> - **发达国家的情境调适** 缩减班额的效果与课程保真度（[[Programme Fidelity vs Adaptation]]）及教师在地[[Phronesis|实践智慧]]紧密相关。
 > - **全球南方国家的物质约束** 在外围国家与资源匮乏地区，班级规模直接构成刚性的物质约束基础设施：面对 60–100 人的极端大班额与教材严重短缺，外部倡导的探究式或儿童中心教学法无从落地，迫使教师退守全班齐读与高密度纪律规训（Anderson-Levitt, 2003, 2004; [[Argument_Arnove_2009_WorldSystems|Arnove, 2009, pp. 108–109]]）。
 
 ---
@@ -288,7 +291,7 @@ updated: 2026-12-11
 > - **2013–2014 年 — 奥尔登堡演讲机制澄清与“实然—潜能”辨析** [[John Hattie|哈蒂]]在 2013 年奥尔登堡演讲中以“大班惯性教师在小班反而讲得更多”解释缩班低效应表象；[[Hilbert Meyer|希尔伯特·迈耶]]（[[Argument_Meyer_2014_InterpretingData|Meyer, 2014, p. 123]]）据此强调现有数据只记录教学现状（Ist-Stand），不能据此否定小班潜在效能。
 > - **2018–2019 年 — 教师效能函数中的班额控制与微观测量突破** [[World Bank|世界银行]]发布 Teach 工具（[[Argument_WorldBank_2019_Teach|World Bank Group, 2019]]；Molina et al., 2018），在跨国大样本计量模型中将班级规模作为关键控制协[[Variable|变量]]，证实即便在控制班级规模后，微观教学实践仍显著贡献 0.08–0.12 SD 的学业增益；同时揭示 60–100 人超大班额对低推论快照测量的代表性挑战。
 > - **2021 年 — 阶级盲思维与孤立因果归因的系统解构** 尼尔森与克利特默勒（[[Argument_Nielsen_2021_NordPsych|Nielsen & Klitmøller, 2021a]]）重访可见学习数据，重申伯格多变量交互原则，批判哈蒂将班级规模孤立为单一线性变量、主观清洗社会阶层[[Interaction Effect|调节效应]]并建立[[Socioeconomic Status|阶级盲教学思维]]的[[Positivism|实证主义]]局限。
-> - **2020 / 2023 年 — 预测评分算法中的班额参数与不平等延续** 疫情停考期间，英国资格监管办公室（Office of Qualifications, Ofqual）将学校历史考绩与班级规模编入普通教育证书与高级程度考试（GCE/A-level）标准化预测算法替代学生个体成绩，客观上优待班额较小、往年成绩较高的选拔性私立学校并压低公立校学生分数，迫使政府撤回政策并引发关于数据应当服务技术省事还是公共利益的反思（Wakefield, 2020; [[Argument_Hardy_2023_CE|Hardy et al., 2023, pp. 7, 13]]）。
+> - **2020 / 2023 年 — 预测评分算法中的班额参数与不平等延续** 疫情停考期间，[[Ofqual|英国资格监管办公室]]（Office of Qualifications, Ofqual）将学校历史考绩与班级规模编入普通教育证书与高级程度考试（GCE/A-level）标准化预测算法替代学生个体成绩，客观上优待班额较小、往年成绩较高的选拔性私立学校并压低公立校学生分数，迫使政府撤回政策并引发关于数据应当服务技术省事还是公共利益的反思（Wakefield, 2020; [[Argument_Hardy_2023_CE|Hardy et al., 2023, pp. 7, 13]]）。
 
 ---
 

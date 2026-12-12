@@ -2889,6 +2889,18 @@
     {
       "sentence": "工程思维重情境设计，科学思维重普遍脑机制，两者对直接教学态度相反",
       "target": "wiki/concepts/educational-psychology/Student Attitude.md"
+    },
+    {
+      "sentence": "提高个体素养与就业能力、促进身心健康与社会经济繁荣",
+      "target": "wiki/concepts/economics/Social Economy.md"
+    },
+    {
+      "sentence": "老师直接讲解示范比学生盲目探究更省脑力，也更符合人类的模仿本能",
+      "target": "wiki/concepts/educational-philosophy/Mimesis.md"
+    },
+    {
+      "sentence": "**高阶思维的结构化传授** 直接教学可用于传授复杂思维工具与策略性思维；认知任务分析、搭建脚手架与示范出声思考往往使善于观察和模仿的学生表现优于单纯做中学。",
+      "target": "wiki/concepts/educational-philosophy/Mimesis.md"
     }
   ]
 }

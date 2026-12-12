@@ -44,6 +44,7 @@ related_concepts:
   - "[[Champ]]"
   - "[[Scale in Higher Education]]"
   - "[[Geopolitical Subject]]"
+  - "[[Educational Space]]"
   - "[[International Education]]"
   - "[[Cultural Capital]]"
   - "[[Assemblage]]"
@@ -62,6 +63,7 @@ related_concepts:
   - "[[Academic Freedom]]"
   - "[[Knowledge Diplomacy]]"
   - "[[Hard Power]]"
+  - "[[Instructional Design]]"
   - "[[Knowledge Power]]"
   - "[[Transnational Education]]"
   - "[[Policy Network]]"
@@ -69,6 +71,7 @@ related_concepts:
   - "[[Relational Space]]"
   - "[[Confucian Heritage Cultures]]"
   - "[[Zero-Sum Competition]]"
+  - "[[Regionness]]"
   - "[[Theoretical Standpoint]]"
   - "[[Realism in International Relations]]"
   - "[[Problem Finding]]"
@@ -98,6 +101,7 @@ related_facts:
   - "[[Fulbright Program]]"
   - "[[EU]]"
   - "[[Xiamen University Malaysia]]"
+  - "[[Quacquarelli Symonds]]"
   - "[[Academic Ranking of World Universities]]"
   - "[[Web of Science]]"
   - "[[Belt and Road Initiative]]"
@@ -111,14 +115,14 @@ sources:
 part_of:
 status: draft
 created: 2026-06-26
-updated: 2026-11-15
+updated: 2026-12-12
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Yu_Xie_2025_JHE"
 argument_key: "Argument_Yu_Xie_2025_JHE"
 argument_display_title: "空间、权力与高等教育：地缘政治视角下的高等教育研究"
 argument_kind: "journal-article"
-argument_related_count: 84
+argument_related_count: 88
 argument_related_level: 8
 argument_related_stars: "💎💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -273,7 +277,7 @@ journal: "高等教育研究"
 > > |------|-------------------|---------------------|---------------------|-------------|
 > > | 核心问题 | 为谁培养人、培养什么人 | 人才培养如何与劳动力市场适配 | 个体的高等教育机会与社会化 | 人被培养为哪一层级的[[Geopolitical Subject\|地缘政治主体]] |
 > > | 人的概念化 | 文化与道德属性的承载者 | 人力资源或[[Human Capital Theory\|人力资本]] | 社会结构与个体能动性的交汇点 | 地缘政治秩序的承载者与再生产节点 |
-> > | 分析路径 | 课程体系设计、教学法革新 | 人力资本投资与回报 | 机会获得、社会化过程及影响因素 | 教育空间如何将外在秩序内化为认知与认同 |
+> > | 分析路径 | 课程体系设计、教学法革新 | 人力资本投资与回报 | 机会获得、社会化过程及影响因素 | [[Educational Space\|教育空间]]如何将外在秩序内化为认知与认同 |
 > > | 成效标准 | 可量化的测评[[Paradigm\|范式]] | 劳动市场薪资与职业匹配 | 社会流动与文化再生产 | 地缘政治秩序是否被持久、日常地内化 |
 > > | 空间意识 | 无 | 无 | 无 | 空间既是物质存在也以叙事和想象形式运作 |
 > >
@@ -346,7 +350,7 @@ journal: "高等教育研究"
 ---
 
 > [!chain-link] 认识论治理（[[Epistemic Governance]]）的三层制度机制
-> - **大学排名体系** 全球性大学排名（QS、THE、[[Academic Ranking of World Universities\|ARWU]]等）大多依赖英文出版物数量、引用频次、国际合著比率等核心指标。这些技术性标准植根于欧美[[Research Universities|研究型大学]]的知识范式，默认以英语为权威媒介、以量化为绩效逻辑，系统地忽视全球南方国家的语言和本土议题。排名被称为高等教育地缘政治不可避免的结果和隐喻（Marginson, 2022）。排名从三个层面运作：
+> - **大学排名体系** 全球性大学排名（[[Quacquarelli Symonds|QS]]、THE、[[Academic Ranking of World Universities\|ARWU]]等）大多依赖英文出版物数量、引用频次、国际合著比率等核心指标。这些技术性标准植根于欧美[[Research Universities|研究型大学]]的知识范式，默认以英语为权威媒介、以量化为绩效逻辑，系统地忽视全球南方国家的语言和本土议题。排名被称为高等教育地缘政治不可避免的结果和隐喻（Marginson, 2022）。排名从三个层面运作：
 >     - 促进一种关于竞争的地缘政治想象，将国家、地区、城市、[[Innovation Hub\|创新中心]]和学术机构置于全球尺度上进行比较（Robertson & Olds, 2023）
 >     - 将大学置入一个可比的全球象征结构中，以可视形式显示国家的[[Soft Power\|软实力]]及其排序，使大学之间、国家之间由此认识自身的相对位置（Shahjahan & Morgan, 2016）
 >     - 通过等级划分确立知识的相对价值排序，将大学转化为国家争夺象征资本的竞技场（Cantwell, 2016）
@@ -418,7 +422,7 @@ journal: "高等教育研究"
 > 传统地缘政治研究将跨境合作视为国家软实力的重要载体。软实力（soft power）概念由奈（J. Nye）在冷战结束前后围绕美国是否走向相对衰落的政策与学术争论中提出（Nye, 2005），其核心是以吸引而非强制来塑造他者偏好的能力，即在[[Hard Power|硬实力]]之外，可以通过文化、政治价值与被视作合法的外交政策维持与放大影响力（Nye, 2004, 2005）。奈认为在传媒革命与全球化条件下，议程设置与使自身规范被视为正当对国家的影响力尤为关键。
 >
 > 国家通过跨境合作实现软实力的具体路径包括：
-> - 课程与教学设计，塑造他国对本国发展道路的好感（Wojciuk et al., 2015）
+> - 课程与[[Instructional Design|教学设计]]，塑造他国对本国发展道路的好感（Wojciuk et al., 2015）
 > - 项目叙事与文化呈现，建立对本国价值取向的信任
 > - 据此设定外交议程。
 
@@ -473,7 +477,7 @@ journal: "高等教育研究"
 > - **中国** 更常诉诸关系性的秩序叙事
 > - **马来西亚** 通过在不同领域（发展援助、宗教文化、区域竞争）中扮演不同角色来编织多重空间政治目标
 >
-> 由此出发，跨境高等教育合作不仅可以被视为国家影响力外溢的工具，也可被理解为一种维系区域格局的关系性实践。它通过人才培养、制度对接与知识互动不断生产和修复区域性的联结，从而服务一种以关系稳定为目标的秩序建构。
+> 由此出发，跨境高等教育合作不仅可以被视为国家影响力外溢的工具，也可被理解为一种维系区域格局的关系性实践。它通过人才培养、制度对接与知识互动不断生产和修复[[Regionness|区域性]]的联结，从而服务一种以关系稳定为目标的秩序建构。
 
 ---
 

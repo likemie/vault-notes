@@ -1027,6 +1027,16 @@
         "五角大楼"
       ]
     },
+    "Department of Education Queensland": {
+      "path": "wiki/facts/australia/Department of Education Queensland.md",
+      "names": [
+        "Department of Education Queensland",
+        "Education Queensland",
+        "Department of Education, Queensland",
+        "昆士兰州教育部",
+        "昆士兰教育部"
+      ]
+    },
     "Department of Energy": {
       "path": "wiki/facts/us/Department of Energy.md",
       "names": [
@@ -2738,6 +2748,16 @@
         "特别查询与报告办公室"
       ]
     },
+    "Ofqual": {
+      "path": "wiki/facts/uk/Ofqual.md",
+      "names": [
+        "Ofqual",
+        "英国资格监管办公室",
+        "Office of Qualifications and Examinations Regulation",
+        "Office of Qualifications",
+        "英国资格与考试监管办公室"
+      ]
+    },
     "Ofsted": {
       "path": "wiki/facts/uk/Ofsted.md",
       "names": [
@@ -2850,6 +2870,15 @@
         "Promise Neighborhoods Research Consortium",
         "承诺社区研究联盟",
         "PNRC"
+      ]
+    },
+    "Quacquarelli Symonds": {
+      "path": "wiki/facts/uk/Quacquarelli Symonds.md",
+      "names": [
+        "Quacquarelli Symonds",
+        "QS",
+        "夸夸雷利·西蒙兹",
+        "QS Quacquarelli Symonds"
       ]
     },
     "Research Schools Network": {
@@ -3263,6 +3292,25 @@
       "names": [
         "UK Centre for Evidence-based Policy",
         "英国循证政策中心"
+      ]
+    },
+    "UK Council for International Student Affairs": {
+      "path": "wiki/facts/uk/UK Council for International Student Affairs.md",
+      "names": [
+        "UK Council for International Student Affairs",
+        "UKCISA",
+        "英国国际学生事务委员会",
+        "UK Council of International Student Affairs",
+        "UKCOSA"
+      ]
+    },
+    "UK Education Advisory Services": {
+      "path": "wiki/facts/global/UK Education Advisory Services.md",
+      "names": [
+        "UK Education Advisory Services",
+        "UKEAS",
+        "英国教育咨询服务公司",
+        "Intake Education"
       ]
     },
     "UK Research and Innovation": {

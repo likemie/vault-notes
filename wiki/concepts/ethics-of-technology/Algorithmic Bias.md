@@ -10,7 +10,7 @@ aliases:
 summary: "算法系统基于历史数据进行训练与参数拟合时，系统性学习、放大并在制度层面固化人类社会既有偏倚、歧视与结构不平等的现象；在人员招聘、司法量刑、信贷审批及同行评审与科研资助分配中展现出显著的放大效应与黑箱治理风险。"
 type: concept
 domain: "ethics-of-technology"
-related_count: 10
+related_count: 11
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -33,7 +33,8 @@ related_instruments: []
 related_persons:
   - "[[Dashun Wang]]"
   - "[[Albert-László Barabási]]"
-related_facts: []
+related_facts:
+  - "[[Ofqual]]"
 related_arguments:
   - "[[Argument_Wang_Barabasi_2021_Cambridge_Unit10]]"
   - "[[Argument_Hardy_2023_CE]]"
@@ -99,7 +100,7 @@ updated: 2026-12-12
 > **历史数据拟合诱发系统性歧视放大** 汪大胜（Dashun Wang）与阿尔伯特-拉斯洛·巴拉巴西（Albert-László Barabási）通过剖析亚马逊实验性人工智能招聘系统指出，算法工具的精密度提升并未消除偏见，反而成为放大既有社会不平等的加速器。该系统以科技行业过去十年间男性占据压倒性多数的履历库为训练源，系统自主提炼出了男性候选人更符合技术岗位的隐性规律，导致模型自动惩罚包含特定女性词汇的简历并降级女子学院毕业生。算法完全忠实地执行了人类历史数据暗含的优化目标，将统计关联误用为甄选规则，证明了缺乏因果约束的数据驱动模型必然在制度层面复制并固化历史偏见。[[Argument_Wang_Barabasi_2021_Cambridge_Unit10|(Wang & Barabási, 2021, pp. 239–240)]]
 
 > [!claim] Hardy, I., Phillips, L., Reyes, V., & Hamid, M. O.
-> **教育统考预测算法将学校历史特权延续至未来** 在教育治理领域，哈迪等学者结合2020 年英国资格监管办公室评分算法争议（Wakefield, 2020）指出，该应急模型以学校历史考绩与[[Class Size|班级规模]]而非学生个体实际表现为依据，系统性偏袒小班教学且过往分数突出的选拔性私立学校，导致公立学校考生受损并激起强烈抗议。借助信息中心技术操纵（Sellar & Gulson, 2019），算法在学校过往成绩与未来成绩之间建立拓扑连续性，使结构性教育不平等在表面客观的计算中得以延续。[[Argument_Hardy_2023_CE|(Hardy et al., 2023, pp. 7, 13)]]
+> **教育统考预测算法将学校历史特权延续至未来** 在教育治理领域，哈迪等学者结合2020 年[[Ofqual|英国资格监管办公室]]评分算法争议（Wakefield, 2020）指出，该应急模型以学校历史考绩与[[Class Size|班级规模]]而非学生个体实际表现为依据，系统性偏袒小班教学且过往分数突出的选拔性私立学校，导致公立学校考生受损并激起强烈抗议。借助信息中心技术操纵（Sellar & Gulson, 2019），算法在学校过往成绩与未来成绩之间建立拓扑连续性，使结构性教育不平等在表面客观的计算中得以延续。[[Argument_Hardy_2023_CE|(Hardy et al., 2023, pp. 7, 13)]]
 
 ---
 

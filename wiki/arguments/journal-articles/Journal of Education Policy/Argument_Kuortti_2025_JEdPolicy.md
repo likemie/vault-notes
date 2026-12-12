@@ -54,6 +54,7 @@ related_theories:
   - "[[Bacchi's WPR Approach]]"
   - "[[Governmentality]]"
 related_methods:
+  - "[[Representation Analysis]]"
   - "[[Analytic Framework]]"
   - "[[Post-structural Policy Analysis]]"
   - "[[Documentary Analysis]]"
@@ -84,14 +85,14 @@ sources:
 part_of: ""
 status: completed
 created: 2026-11-08
-updated: 2026-12-08
+updated: 2026-12-12
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Kuortti_2025_JEdPolicy"
 argument_key: "Argument_Kuortti_2025_JEdPolicy"
 argument_display_title: "Repurposing public education: Governmental rationality of education export in Finland through public education problematisations"
 argument_kind: "journal-article"
-argument_related_count: 53
+argument_related_count: 54
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -113,7 +114,7 @@ issuing_organization: ""
 > [!concept-lens] 阅读透镜
 > - **对象** 2010 至 2020 年间芬兰教育文化部（Ministry of Education and Culture, MINEDU）、经济事务与就业部（Ministry of Economic Affairs and Employment, TEM）、外交部（Ministry for Foreign Affairs, FORMIN）、总理府（Prime Minister's Office, VNK）及芬兰国家教育局（[[Finnish National Board of Education|Finnish National Agency for Education]], FNAE）发布的 16 份核心政策文本、战略路线图与官方评估档案。
 > - **张力** 北欧福利国家长期坚持的教育去商品化、普惠均等与公法保障传统，与全球[[Competition State|竞争国家]][[Paradigm|范式]]下将教育打包为可交易商品、追求商业创收之间的深层价值冲突。
-> - **贡献** 金莫·库尔蒂（Kimmo Kuortti）运用福柯治理理性理论与巴奇（[[Carol Bacchi]]）提出的问题表征分析法（[[Bacchi's WPR Approach|What's the Problem Represented to be]]?, WPR）框架，突破了以往仅聚焦单一教育学段学费争端或宏观[[Nation Branding|国家品牌]]营销的经验局限，揭示出次要政策议题如何充当治理实验室，将各级异质教育学段串联为服务于出口竞争的知识社会基础生产系统。
+> - **贡献** 金莫·库尔蒂（Kimmo Kuortti）运用福柯治理理性理论与巴奇（[[Carol Bacchi]]）提出的问题[[Representation Analysis|表征分析]]法（[[Bacchi's WPR Approach|What's the Problem Represented to be]]?, WPR）框架，突破了以往仅聚焦单一教育学段学费争端或宏观[[Nation Branding|国家品牌]]营销的经验局限，揭示出次要政策议题如何充当治理实验室，将各级异质教育学段串联为服务于出口竞争的知识社会基础生产系统。
 
 ---
 

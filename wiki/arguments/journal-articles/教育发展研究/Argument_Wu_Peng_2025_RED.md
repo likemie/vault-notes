@@ -7,7 +7,7 @@ title: "Argument_Wu_Peng_2025_RED"
 argument_key: "Argument_Wu_Peng_2025_RED"
 argument_display_title: "学习科学证明了什么：哈蒂“可见的学习”的视角"
 argument_kind: "journal-article"
-argument_related_count: 102
+argument_related_count: 100
 argument_related_level: 10
 argument_related_stars: "💎💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -52,14 +52,12 @@ related_concepts:
   - "[[Cognitive Apprenticeship]]"
   - "[[Communities of Practice]]"
   - "[[Artificial Intelligence in Education]]"
-  - "[[Student Attitude]]"
   - "[[Variable]]"
   - "[[Emergence]]"
   - "[[Incommensurability]]"
   - "[[Research Question]]"
   - "[[Commensuration]]"
   - "[[Employability]]"
-  - "[[Social Economy]]"
   - "[[Theoretical Perspective]]"
   - "[[Document]]"
   - "[[Chain of Evidence]]"
@@ -73,12 +71,12 @@ related_concepts:
   - "[[Procedural Knowledge]]"
   - "[[Problem-Solving Teaching]]"
   - "[[Metacognition]]"
-  - "[[Mimesis]]"
   - "[[Effective Teaching]]"
   - "[[Discovery Learning]]"
   - "[[Higher-Order Thinking Skills]]"
   - "[[Scaffolding]]"
   - "[[Think-Aloud]]"
+  - "[[Mimesis]]"
   - "[[Student-Teacher Relationship]]"
   - "[[Home Environment]]"
   - "[[Alienation]]"
@@ -219,7 +217,7 @@ updated: 2026-12-12
 > - **2009 年** 安德鲁·梅尔佐夫（Andrew N. Meltzoff）等人在《科学》发文呼吁建立科学学习（Science of Learning，SoL），强调汇聚心理学、神经科学与教育学以循证和系统方式探索大脑与学习（Meltzoff et al., 2009）；哈蒂将其视为学习科学的诞生或复兴（Hattie & Nugent, 2020）。
 > - **2016–2024 年** 2016 年自然出版集团设立《自然合作期刊—学习科学》（*npj Science of Learning*），潘卡吉·萨（Pankaj Sah）、迈克尔·范斯洛（Michael Fanselow）与哈蒂等人在创刊社论呼吁克服学科语言障碍（Sah et al., 2016）；2023 年 10 月 UNESCO 召开专家会议并于 2024 年成立教育学习科学全球联盟。
 
-> [!sub-claim] 2. 工程思维重情境设计，科学思维重普遍脑机制，两者对直接教学[[Student Attitude|态度]]相反
+> [!sub-claim] 2. 工程思维重情境设计，科学思维重普遍脑机制，两者对直接教学态度相反
 
 > [!tension] 两种学习科学话语的范式张力
 > - **LS/CSCL 话语（工程思维）** 强调[[Design-Based Research|基于设计的研究]]（Design-Based Research，DBR），通过循环迭代适应不同情境需求，将学习视为情境化的社会建构过程，突出学习者主动建构、协作学习与真实情境，并批判传统直接教学。
@@ -238,7 +236,7 @@ updated: 2026-12-12
 > [!row-contrast] 分层抽象框架的五个生物学复杂性层次
 > | 水平 | 研究问题 | 主要工具 | 数据与对象 | 可能的应用举例 |
 > |---|---|---|---|---|
-> | 教育学 | 什么样的条件、干预与环境组合能够产生有效的学习结果（如记忆、理解或技能发展） | 课程、教育学理论、评价工具 | 群体层面的、与教育相关的数据 | 提高个体素养与[[Employability\|就业能力]]、促进身心健康与[[Social Economy\|社会经济]]繁荣 |
+> | 教育学 | 什么样的条件、干预与环境组合能够产生有效的学习结果（如记忆、理解或技能发展） | 课程、教育学理论、评价工具 | 群体层面的、与教育相关的数据 | 提高个体素养与[[Employability\|就业能力]]、促进身心健康与社会经济繁荣 |
 > | 心理学 | 哪些单一条件或行为共同构成集合概念（如数学能力），以及这些集合概念如何在个体身上显现和发展 | 心理测量、[[Questionnaire\|问卷]]、认知功能测量 | 个体层面的认知/行为数据 | 阐明个体在特定情境中如何实现预先设定的目标 |
 > | 认知/行为神经科学 | 单一条件或行为（如识别数字）如何反映在大脑活动中 | 功能磁共振成像（functional Magnetic Resonance Imaging，[[Functional Magnetic Resonance Imaging\|fMRI]]）、头皮[[Electroencephalography\|脑电图]]（Electroencephalography，EEG）、经颅磁刺激（TMS） | 单一认知/行为的功能性神经网络 | 定位某一功能主要发生在哪个脑区 |
 > | 系统神经科学 | 神经元如何聚集形成神经核，以及不同类型的神经核是如何组织的 | 植入式多电极阵列（implantable Multi-Electrode Array，iMEA）、动物实验、细胞培养技术 | 神经核 | 揭示特定神经核如何处理外界刺激并作出反应 |
@@ -302,7 +300,7 @@ updated: 2026-12-12
 > | 深度学习（进阶） | 图式（将概念按比较、相关或因果联结成高阶网络，如探讨三权分立与民主的联系） | 注意到概念之间的深层联系；记忆负荷降低，但仍需较高注意力 | 提问、精细化、绘制[[Concept Mapping\|概念图]] | 关联结构 |
 > | 迁移学习（专家） | 心智模型（假设性思维，模拟预测如极地冰川融化后果）；[[Procedural Knowledge\|程序性知识]]与条件性知识（依情境目标选策略） | 关注事物规律与问题情境深层特征；通过组块扩大记忆容量；基本技能自动化，几乎无需有意注意 | [[Problem-Solving Teaching\|问题解决教学]]、[[Metacognition\|元认知]] | 抽象拓展结构 |
 
-> [!sub-claim] 2. 老师直接讲解示范比学生盲目探究更省脑力，也更符合人类的[[Mimesis|模仿]]本能
+> [!sub-claim] 2. 老师直接讲解示范比学生盲目探究更省脑力，也更符合人类的模仿本能
 
 > [!warrant] [[Effective Teaching|有效教学]]的三项基础原则（Hattie, 2018）
 > 人类能从社会示范、直接教学与纠正性反馈中大量获益，从他人信息中学习是人类适应与进化的基本方面；人类拥有非凡的社会脑，其参与使教学更有效；诸多缺乏证据支持的教学谬误（如[[Discovery Learning|发现学习]]更有效）仍在扩散并削弱教学效能。

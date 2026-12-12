@@ -9,7 +9,7 @@ summary: "基于福柯权力/知识与治理术视角及后结构主义认识论
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 33
+method_related_count: 35
 method_related_level: 3
 method_related_stars: "💎"
 method_related_color: "#dbeafe"
@@ -41,6 +41,7 @@ related_concepts:
   - "[[Neoliberalism]]"
   - "[[Competitiveness]]"
   - "[[Bureaucracy]]"
+  - "[[Social Economy]]"
 related_theories:
   - "[[Post-structuralism]]"
   - "[[Bacchi's WPR Approach]]"
@@ -53,6 +54,7 @@ related_methods:
   - "[[Qualitative Observation]]"
   - "[[Critical Policy Analysis]]"
   - "[[Documentary Analysis]]"
+  - "[[Representation Analysis]]"
 related_instruments: []
 related_persons:
   - "[[Carol Bacchi]]"
@@ -64,7 +66,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-08
-updated: 2026-11-19
+updated: 2026-12-12
 ---
 
 ---
@@ -129,7 +131,7 @@ updated: 2026-11-19
 > [!method-limits] 方法局限
 > - **偏误来源** 政策文本的解读深度高度依赖研究者的[[Critical Theory|批判理论]]素养与反思意识，存在将研究者自身预设投射到文本解读中的风险。
 > - **适用边界** 主要关注文本表征与制度话语生产，无法单纯依靠文本解读完全替代对政策在基层微观落实（policy enactment）中的复杂[[Qualitative Observation|田野观察]]。
-> - **误用风险** 容易陷入纯粹的语义解构与相对主义怀疑，若脱离物质制度环境，易将实质性社会经济矛盾窄化为修辞游戏。
+> - **误用风险** 容易陷入纯粹的语义解构与相对主义怀疑，若脱离物质制度环境，易将实质性[[Social Economy|社会经济]]矛盾窄化为修辞游戏。
 > - **补救方式** 结合详细的历史制度分析、质性分析软件严密编码记录以及同行审查，确保对文本语句的指引有据可查。
 
 ---
@@ -146,4 +148,4 @@ updated: 2026-11-19
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Kuortti_2025_JEdPolicy|Kuortti (2025)]] — 结合福柯治理理性与巴奇问题表征分析法（WPR），通过对[[Finnish Government Education Export Programme|芬兰政府教育出口计划]] 16 份核心文献的逆向解构，展示了后结构主义政策分析如何揭示福利教育被重新定义为经济资产的过程。
+> - [[Argument_Kuortti_2025_JEdPolicy|Kuortti (2025)]] — 结合福柯治理理性与巴奇问题[[Representation Analysis|表征分析]]法（WPR），通过对[[Finnish Government Education Export Programme|芬兰政府教育出口计划]] 16 份核心文献的逆向解构，展示了后结构主义政策分析如何揭示福利教育被重新定义为经济资产的过程。

@@ -6,7 +6,7 @@ aliases:
 summary: "全球知识体系以欧洲中心主义认识论为基础的隐性权力结构，通过学术语言垄断、量化评估标准及学者自我规训固化全球知识等级秩序；在比较教育与去殖民研究中，构成批判大学排名霸权、欧美东亚双重新殖民吸附以及倡导南方本土知识自立的核心分析框架"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 33
+related_count: 34
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -53,6 +53,7 @@ related_theories:
 related_methods: []
 related_persons: []
 related_facts:
+  - "[[Quacquarelli Symonds]]"
   - "[[ASEAN]]"
 related_arguments:
   - "[[Argument_Yu_Xie_2025_JHE]]"
@@ -60,7 +61,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-29
-updated: 2026-11-19
+updated: 2026-12-12
 ---
 
 ---
@@ -128,7 +129,7 @@ updated: 2026-11-19
 > **全球知识等级的制度再生产** 这类命题剖析全球知识等级秩序如何通过可量化、技术化的制度工具渗透进微观学术生活，使不平等权力关系常态化。
 
 > [!claim] 余婧然和谢爱磊
-> **三重机制固化知识象征空间等级** 全球知识生产的等级结构通过大学排名体系、科研出版垄断与学者职业自我规训三层机制紧密嵌套。QS、THE 等全球性商业排名将欧美研究密集型大学的办学标准确立为通用标尺；国际核心期刊与主流学术出版集团掌握着知识筛选的守门权；在职业考核与职称晋升驱动下，全球南方学者主动或被动调整选题，迎合英文主流话语而忽视在地社区的迫切现实需求，导致学术依附在微观行动层面持续固化。[[Argument_Yu_Xie_2025_JHE|(余婧然和谢爱磊, 2025, pp. 7–9)]]
+> **三重机制固化知识象征空间等级** 全球知识生产的等级结构通过大学排名体系、科研出版垄断与学者职业自我规训三层机制紧密嵌套。[[Quacquarelli Symonds|QS]]、THE 等全球性商业排名将欧美研究密集型大学的办学标准确立为通用标尺；国际核心期刊与主流学术出版集团掌握着知识筛选的守门权；在职业考核与职称晋升驱动下，全球南方学者主动或被动调整选题，迎合英文主流话语而忽视在地社区的迫切现实需求，导致学术依附在微观行动层面持续固化。[[Argument_Yu_Xie_2025_JHE|(余婧然和谢爱磊, 2025, pp. 7–9)]]
 
 ---
 

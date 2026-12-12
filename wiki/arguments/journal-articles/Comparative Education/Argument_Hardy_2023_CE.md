@@ -72,6 +72,11 @@ related_facts:
   - "[[PISA]]"
   - "[[PISA for Development]]"
   - "[[UN Sustainable Development Goals]]"
+  - "[[UK Council for International Student Affairs]]"
+  - "[[Quacquarelli Symonds]]"
+  - "[[UK Education Advisory Services]]"
+  - "[[Ofqual]]"
+  - "[[Department of Education Queensland]]"
   - "[[Singapore Ministry of Education]]"
 related_arguments:
   - "[[Argument_Anderson_2016_Verso]]"
@@ -87,10 +92,10 @@ title: "Argument_Hardy_2023_CE"
 argument_key: "Argument_Hardy_2023_CE"
 argument_display_title: "Reimagining and demystifying data: A storytelling approach"
 argument_kind: "journal-article"
-argument_related_count: 47
-argument_related_level: 4
-argument_related_stars: "💎⭐"
-argument_related_color: "#dbeafe"
+argument_related_count: 52
+argument_related_level: 5
+argument_related_stars: "💎⭐⭐"
+argument_related_color: "#fecdd3"
 journal: "Comparative Education"
 book_title: ""
 publication_place: ""
@@ -199,8 +204,8 @@ issuing_organization: ""
 
 > [!case] 案例一｜维森特在英国见证的招生数据链与 2020 年 GCE/A-level 算法风波
 > - **跨国经历与伦理追问** 生在菲律宾、求学于新加坡，又先后在新加坡、西班牙、澳大利亚和英国高校工作的维森特·雷耶斯，把学校与大学里的数据流看作德勒兹与瓜塔里（Deleuze & Guattari, 1988）笔下没有中心、盘根错节的根茎。面对英国高校与中小学关键学段的数据实践，他始终追踪同一个伦理问题：数据被这样建构、呈现和理解，到底让谁占了便宜，又让谁吃了亏？
-> - **大学招生的商业数据后台** 英国高校在招收国际学生时，既要咨询面向国际生与大学提供就学信息的全国机构英国国际学生事务委员会（UK Council of International Student Affairs，UKCISA），也要遵循[[Department for Education|英国教育部]]（Department for Education，DfE）关于签证指南等重要招生政策；而教育部自己推行数据驱动决策模型时，直接采纳英国私营企业夸夸雷利·西蒙兹（Quacquarelli Symonds，QS）的年度国际学生调查（该项目最早由日本私营教育集团三井物产创立）。与此同时，英国大学还与 1990 年代起家于台湾、如今业务遍及全球 30 个国家的私营公司英国教育咨询服务（UK Education Advisory Services，UKEAS）保持密切联系——后者频繁开展数据挖掘为学生匹配潜在英国大学，并提供入学申请的数据处理服务。这迫使学者不断追问：在大数据时代，看重经济利益与政治[[Soft Power|软实力]]的私营机构和政府部门，究竟在怎样左右并改写高等教育的面貌？
-> - **2020 年 GCE/A-level 算法风波与[[Education Export|教育出口]]生意** 新冠疫情导致 2020 年英国 GCE/A-level 全国统考取消后，DfE 委托英国资格监管办公室（Office of Qualifications，Ofqual）牵头开发标准化预测考试系统。主导 Ofqual 理事会和顾问团的资深大学学者平时还肩负着监管英国庞大全球学历出口市场的重任——单是 2020 年英国就在全球颁发了 489 万份学历证书（Barcham, 2021）。结果这套争议算法不看学生个体[[Academic Achievement|学业表现]]，偏偏把**学校往年考试成绩**和[[Class Size|班级规模]]算进公式，直接让历来成绩较好、班级规模较小的选拔性私立学校占了便宜，却压低了公立学校学生的分数（Wakefield, 2020），最终迫使政府难堪地公开撤回政策。这场风波让维森特在与英国中小学一线教师对话时不得不追问：依靠数据作决策究竟只图省事地给出技术答案，还是应该顾及社会后果、服务于大家的公共利益？
+> - **大学招生的商业数据后台** 英国高校在招收国际学生时，既要咨询面向国际生与大学提供就学信息的全国机构[[UK Council for International Student Affairs|英国国际学生事务委员会]]（UK Council of International Student Affairs，UKCISA），也要遵循[[Department for Education|英国教育部]]（Department for Education，DfE）关于签证指南等重要招生政策；而教育部自己推行数据驱动决策模型时，直接采纳英国私营企业[[Quacquarelli Symonds|夸夸雷利·西蒙兹]]（Quacquarelli Symonds，QS）的年度国际学生调查（该项目最早由日本私营教育集团三井物产创立）。与此同时，英国大学还与 1990 年代起家于台湾、如今业务遍及全球 30 个国家的私营公司英国教育咨询服务（[[UK Education Advisory Services]]，UKEAS）保持密切联系——后者频繁开展数据挖掘为学生匹配潜在英国大学，并提供入学申请的数据处理服务。这迫使学者不断追问：在大数据时代，看重经济利益与政治[[Soft Power|软实力]]的私营机构和政府部门，究竟在怎样左右并改写高等教育的面貌？
+> - **2020 年 GCE/A-level 算法风波与[[Education Export|教育出口]]生意** 新冠疫情导致 2020 年英国 GCE/A-level 全国统考取消后，DfE 委托[[Ofqual|英国资格监管办公室]]（Office of Qualifications，Ofqual）牵头开发标准化预测考试系统。主导 Ofqual 理事会和顾问团的资深大学学者平时还肩负着监管英国庞大全球学历出口市场的重任——单是 2020 年英国就在全球颁发了 489 万份学历证书（Barcham, 2021）。结果这套争议算法不看学生个体[[Academic Achievement|学业表现]]，偏偏把**学校往年考试成绩**和[[Class Size|班级规模]]算进公式，直接让历来成绩较好、班级规模较小的选拔性私立学校占了便宜，却压低了公立学校学生的分数（Wakefield, 2020），最终迫使政府难堪地公开撤回政策。这场风波让维森特在与英国中小学一线教师对话时不得不追问：依靠数据作决策究竟只图省事地给出技术答案，还是应该顾及社会后果、服务于大家的公共利益？
 
 > [!sub-claim] 2. 孟加拉国人为推高统考及格率反让自动过关的学生背负污名
 
@@ -214,7 +219,7 @@ issuing_organization: ""
 > [!case] 案例三｜伊恩在昆士兰目睹的 NAPLAN 数字问责、商业渗入与校园压力
 > - **从系统体检变成锦标赛** 具有英裔爱尔兰与意大利血统的前中学教师伊恩·哈迪，在新南威尔士州区域城市沃加沃加的查尔斯·斯特特大学开启学术生涯并任教六年半后，于 2010 年回到昆士兰州，对当地学校倾注在 [[NAPLAN]] 上的巨量时间深感震惊。他走访学校时发现，尽管 NAPLAN 宣称只是一次提供全国系统产出快照和全国审计的工具、意在帮助政府识别需扶持的学校，落地后却迅速演变成学校和各州互相攀比、以高分和持续提分为硬通货的竞争体制（Lingard & Sellar, 2013）。学校与师生动辄被年度成绩贴上表现欠佳、亟需补救的标签；服务于行政系统的系统效度（system-validity）压倒了教师关切的现场效度（site-validity），暴露出当局只顾着全盘通用的单一效度观（Freebody & Wyatt-Smith, 2004, p. 43），却无视宏观系统与学校本地需求之间的冲突。
 > - **口头否认影响、行动却全围着考试转** 许多教师受访时常口头否认自身受 NAPLAN 左右，紧接着便如数家珍地列举校内如何围绕 NAPLAN 担忧而持续追踪、记录学生的读写算成绩。这未必是因为教师看不清标准化测评的[[Side Effects|副作用]]——哪怕教师、学者与工会不断质疑 NAPLAN 引发学生丧失自我价值感甚至出现自伤行为（Howell, 2016; Rice et al., 2016），各类教育企业却趁机推出大量教辅牟利，家长甚至在澳大利亚各地的报刊亭和超市都能买到 NAPLAN 备考练习册与模拟试卷，铺天盖地的数据环境使教师很难在日常教学里跳出测验框架另寻出路。
-> - **直线经理式的官僚追责** 在昆士兰教育部的治理结构下，区域主管统筹全区中小学与职业教育，并将学校监督权下放给每人分管 20 至 30 余所学校的区域副主管（Assistant Regional Directors，ARD）。校长们在访谈中习惯以企业管理术语称呼这些 ARD 为自己的直线经理，频繁被要求对照校内课程数据与 NAPLAN 汇报提分举措。一位乡村小学校长谈到五年级统考一共只有 2 名学生参加，依然遭到 ARD 拿着去年与今年的分数对比反复施压：
+> - **直线经理式的官僚追责** 在[[Department of Education Queensland|昆士兰教育部]]的治理结构下，区域主管统筹全区中小学与职业教育，并将学校监督权下放给每人分管 20 至 30 余所学校的区域副主管（Assistant Regional Directors，ARD）。校长们在访谈中习惯以企业管理术语称呼这些 ARD 为自己的直线经理，频繁被要求对照校内课程数据与 NAPLAN 汇报提分举措。一位乡村小学校长谈到五年级统考一共只有 2 名学生参加，依然遭到 ARD 拿着去年与今年的分数对比反复施压：
 
 > [!voice] 昆士兰乡村小学校长讲述区域副主管（ARD）如何紧盯数字
 > “是的，我们知道你只有 2 个孩子。”可他们还是会问、还是会施压：“嘿，你们今年的 NAPLAN 数据比去年降了！怎么回事？”嘴上把好听的话全说完了，最后照样会问那个问题！这时候你就会觉得，在他们眼里一切都只是数据，一切都只剩数字。（Hardy, 2021, p. 163）

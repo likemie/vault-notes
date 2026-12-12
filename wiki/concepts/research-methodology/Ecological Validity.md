@@ -6,10 +6,10 @@ aliases:
 summary: "要求将研究场所的具体特征纳入研究考量而非假设政策以预定意图的方式被实施的效度类型，更亲近质性研究的厚描述，与外部效度交叉，在实验控制与真实世界适用性之间构成核心张力。"
 type: concept
 domain: "research-methodology"
-related_count: 43
-related_level: 4
-related_stars: "💎⭐"
-related_color: "#fdba74"
+related_count: 50
+related_level: 5
+related_stars: "💎⭐⭐"
+related_color: "#fecdd3"
 tags:
   - research-methods
   - validity
@@ -26,21 +26,26 @@ related_concepts:
   - "[[Typicality]]"
   - "[[Paradigm]]"
   - "[[Positivism]]"
+  - "[[International Education]]"
+  - "[[Heterogeneity]]"
+  - "[[Policy Network]]"
   - "[[Effective Teaching]]"
   - "[[Cargo Cult Science]]"
-  - "[[Heterogeneity]]"
   - "[[Document]]"
   - "[[Academic Achievement]]"
   - "[[Critique of Meta-meta-analysis]]"
   - "[[Neo-Taylorism]]"
+  - "[[AI as Cognitive Models]]"
   - "[[Research Ethics]]"
   - "[[Class Climate Effects]]"
   - "[[Visible Learning]]"
   - "[[Epistemology]]"
+  - "[[Spaced Practice]]"
 related_theories: []
 related_methods:
   - "[[Questionnaire]]"
   - "[[Accounts]]"
+  - "[[Case Study]]"
   - "[[Random Sampling]]"
   - "[[Randomised Controlled Trials]]"
   - "[[Meta-meta-analysis]]"
@@ -49,9 +54,10 @@ related_methods:
   - "[[Experimental Research]]"
   - "[[Vertical Case Study]]"
   - "[[Effect Size]]"
-  - "[[Case Study]]"
+  - "[[Qualitative Research]]"
 related_instruments: []
 related_persons:
+  - "[[Michael Crossley]]"
   - "[[Elliott Eisner]]"
   - "[[Ivan Snook]]"
   - "[[John Hattie]]"
@@ -64,12 +70,13 @@ related_arguments:
   - "[[Argument_Johnson_2023_CritEduc]]"
   - "[[Argument_Snook_2009_NZJES]]"
   - "[[Argument_Hattie_2010_NZJES]]"
+  - "[[Argument_Wang_2026_EPR]]"
   - "[[Argument_Golovchin_2019_ESC]]"
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge]]"
 confidence: high
 status: active
 created: 2026-06-23
-updated: 2026-11-20
+updated: 2026-12-12
 ---
 
 ---
@@ -88,7 +95,7 @@ updated: 2026-11-20
 > *Ecological validity demands that the specific characteristics of the research setting be taken into [[Accounts|account]] rather than merely replicating the rhetoric of policies.*
 
 > [!citation-card] 生态效度揭示政策修辞与基层实践断层
-> 迈克尔·克罗斯利与格雷厄姆·武利亚米指出，定性个案研究在发展中国家提供具备生态效度的实地证据，能够直接穿透官方政策宣传的“应然”修辞，揭示教育改革在基层落地时的真实断层与复杂转化。[[Argument_Vavrus_2006_CICE|(Vavrus & Bartlett, 2006, p. 97, citing Crossley & Vulliamy, 1984, p. 198)]]
+> [[Michael Crossley|迈克尔·克罗斯利]]与格雷厄姆·武利亚米指出，定性[[Case Study|个案研究]]在发展中国家提供具备生态效度的实地证据，能够直接穿透官方政策宣传的“应然”修辞，揭示教育改革在基层落地时的真实断层与复杂转化。[[Argument_Vavrus_2006_CICE|(Vavrus & Bartlett, 2006, p. 97, citing Crossley & Vulliamy, 1984, p. 198)]]
 >
 > *Qualitative case-study research can provide ecologically valid evidence that bridges the gap between policy rhetoric and practice in developing countries.*
 
@@ -131,7 +138,7 @@ updated: 2026-11-20
 > **去情境化普遍法则与真实人类行为的断裂** 探讨[[Positivism|实证主义]]通过消除背景[[Variable|变量]]提炼普遍规律的做法，是否反噬了研究结果在自然环境中的解释力。
 
 > [!claim] Schofield; Brock-Utne; Vavrus & Bartlett
-> **剥离情境导致实践解释力虚脱** 对于实证主义研究而言，[[External Validity|可推广性]]往往依赖于剥离情境变量（context-stripping）来实现；然而控制变量在操作上往往等同于消除变量。Schofield (1990) 尖锐指出，学界存在根本分裂：一派认为去情境化的普遍规律是科学最高追求，另一派则认为对具体情境毫无所言的普适规律几乎丧失了实践指导价值。Brock-Utne (1996) 进一步论证，只有将研究场所的具体特征置于核心位置，才能穿透自上而下的政策修辞，看清政策在教育前线真实生发的面貌。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch10|(Cohen et al., 2011, Ch. 10, pp. 187–188)]] 在比较与国际教育领域，Crossley and Vulliamy (1984) 与 [[Argument_Vavrus_2006_CICE|Vavrus and Bartlett (2006)]] 深入指出，跨国统计调查与发展机构咨询同样存在严重的去情境化倾向，抹杀了地方异质性；定性个案研究必须牢固立足第一现场的生态效度，并将其向上贯通至国家与全球政策网络，以此穿透官方政策宣示的应然修辞，揭示教育改革落地的实然断层。[[Argument_Vavrus_2006_CICE|(Vavrus & Bartlett, 2006, pp. 96–97)]]
+> **剥离情境导致实践解释力虚脱** 对于实证主义研究而言，[[External Validity|可推广性]]往往依赖于剥离情境变量（context-stripping）来实现；然而控制变量在操作上往往等同于消除变量。Schofield (1990) 尖锐指出，学界存在根本分裂：一派认为去情境化的普遍规律是科学最高追求，另一派则认为对具体情境毫无所言的普适规律几乎丧失了实践指导价值。Brock-Utne (1996) 进一步论证，只有将研究场所的具体特征置于核心位置，才能穿透自上而下的政策修辞，看清政策在教育前线真实生发的面貌。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch10|(Cohen et al., 2011, Ch. 10, pp. 187–188)]] 在比较与[[International Education|国际教育]]领域，Crossley and Vulliamy (1984) 与 [[Argument_Vavrus_2006_CICE|Vavrus and Bartlett (2006)]] 深入指出，跨国统计调查与发展机构咨询同样存在严重的去情境化倾向，抹杀了地方[[Heterogeneity|异质性]]；定性个案研究必须牢固立足第一现场的生态效度，并将其向上贯通至国家与[[Policy Network|全球政策网络]]，以此穿透官方政策宣示的应然修辞，揭示教育改革落地的实然断层。[[Argument_Vavrus_2006_CICE|(Vavrus & Bartlett, 2006, pp. 96–97)]]
 
 ---
 
@@ -177,6 +184,7 @@ updated: 2026-11-20
 > - **2008 年 — 教室世界非实验室定性** Hammersley (2008) 论证控制[[Variable|变量]]的实验室试验在原则上歪曲了教室真实生态，在高度控制下发现的效应难以适用于现实情境。
 > - **2009–2010 年 — 跨国政策生态与[[Meta-meta-analysis|二阶元分析]]的生态效度论战** [[Argument_Snook_2009_NZJES|Snook et al. (2009)]] 结合新西兰统一国家课程与学校董事会自治传统，深刻剖析了《可见学习》基于美英文献的二阶统计均值在跨国政策外推时的生态效度壁垒，指出其强行合并不同学段、学科和生源背景的研究抹杀了课堂微观生态与调节机制；[[Argument_Hattie_2010_NZJES|Hattie (2010)]] 则以本土研究供给不足为由，提出证据批判性转译优于凭空决策的方法论辩护。
 > - **2014–2023 年 — 科学哲学深化与[[Critique of Meta-meta-analysis|二阶元分析批判]]** 科学哲学家 Phillips (2014) 系统阐述硬科学实验室控制在教育中移除生态效度的机制；[[Argument_Johnson_2023_CritEduc|Johnson and Janzen (2023)]] 结合 Eisner 理论，将生态效度作为核心支架，系统解构了《可见学习》抹杀学校生态情境的[[Neo-Taylorism|新泰勒主义]]技术主义弊端。
+> - **2026 年 — 人工智能认知建模的生态效度转向** [[Argument_Wang_2026_EPR|Wang et al. (2026)]] 将生态效度纳入[[AI as Cognitive Models|人工智能认知模型]]的效度标准，要求模型在有限暴露、含噪反馈与多样化题型中学习，防止依赖海量无噪训练习得脱离人类学习实际的策略。
 
 ---
 
@@ -217,7 +225,7 @@ updated: 2026-11-20
 > | [[External Validity]] | 概念 | 统计可推广性，与生态效度在情境真实性维度上构成交叉互补。 |
 > | [[Rich and Thick Description]] | 概念 | 质性自然主义研究记录文化脉络并维持生态效度的方法支撑。 |
 > | [[Vertical Case Study]] | 方法 | 贯通微观田野生态效度与宏观权力结构的多尺度比较研究设计。 |
-> | [[Case Study]] | 方法 | 扎根自然发生情境提供深描以维系高生态效度的质性研究传统。 |
+> | [[Case Study]] | 方法 | 扎根自然发生情境提供深描以维系高生态效度的[[Qualitative Research\|质性研究]]传统。 |
 > | [[Randomised Controlled Trials]] | 方法 | 追求高内部效度的实验设计，通常以牺牲自然情境的生态效度为代价。 |
 > | [[Elliott Eisner]] | 人物 | 课程学者，批判硬科学控制范式并捍卫课堂教学的人文艺术性与生态效度。 |
 
@@ -230,3 +238,4 @@ updated: 2026-11-20
 > - [[Argument_Golovchin_2019_ESC|Golovchin (2019)]] — 梳理国外学者针对《可见学习》的六大方法论通病，剖析其强行汇总[[Heterogeneity|异质性]]研究、排除社会环境变量导致生态效度严重剥落的[[Epistemology|认识论]]局限。
 > - [[Argument_Snook_2009_NZJES|Snook et al. (2009)]] — 针对《可见学习》提出方法学与政策批判，系统论证海外二阶[[Meta-analysis|元分析]]统计均值在跨国政策推广中面临的生态效度壁垒，揭示其粗暴合并不同学段、学科与生源背景所造成的微观课堂生态扭曲。
 > - [[Argument_Hattie_2010_NZJES|Hattie (2010)]] — 回应 Snook et al. 的生态效度与可推广性质疑，提出在本土研究供给不足时批判性转译国际现有证据的合理性辩护。
+> - [[Argument_Wang_2026_EPR|Wang et al. (2026)]] — 论证人工智能认知模型须在贴近真实教学情境的有限暴露与含噪反馈中训练，并以[[Spaced Practice|间隔效应]]、干扰效应与迷思概念分布检验生态效度。

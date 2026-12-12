@@ -8,7 +8,7 @@ aliases:
 summary: "主权国家或教育机构将课程、学位、师资培训与教育科技等要素打包为商业产品面向国际市场有偿输出的跨国实践。在竞争国家与整合营销语境下，政策制定者借助 PISA 等测评声誉构建国家品牌与商业需求赤字，推动公立教育从福利公物向市场化出口资产重组，但伴生着优劣他者建构与不可证伪话术神话等伦理张力。"
 type: concept
 domain: "comparative-education"
-related_count: 43
+related_count: 48
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -42,6 +42,7 @@ related_concepts:
   - "[[Competitiveness]]"
   - "[[Critical Pedagogy]]"
   - "[[Alienation]]"
+  - "[[Variable]]"
   - "[[Problematisation]]"
   - "[[Operationalization]]"
   - "[[Innovation Hub]]"
@@ -50,6 +51,7 @@ related_theories:
   - "[[Governmentality]]"
   - "[[Bacchi's WPR Approach]]"
 related_methods:
+  - "[[Effect Size]]"
   - "[[Analytic Framework]]"
   - "[[Post-structural Policy Analysis]]"
 related_instruments: []
@@ -62,16 +64,19 @@ related_facts:
   - "[[Education Finland]]"
   - "[[GATS and Trade in Education Services]]"
   - "[[Action Plan for Global Education Brand Finland]]"
+  - "[[Ofqual]]"
+  - "[[Quacquarelli Symonds]]"
   - "[[Finnish PISA Miracle]]"
 related_arguments:
   - "[[Argument_Kuortti_2025_JEdPolicy]]"
   - "[[Argument_Yang_2023_ICE]]"
   - "[[Argument_Qu_2024_IJED]]"
   - "[[Argument_He_2018_HEP]]"
+  - "[[Argument_Hardy_2023_CE]]"
 confidence: high
 status: active
 created: 2026-11-08
-updated: 2026-12-11
+updated: 2026-12-12
 ---
 
 ---
@@ -164,7 +169,7 @@ updated: 2026-12-11
 > - **2010 — 国家战略确立与立法破冰** 芬兰教育与文化部正式颁布《芬兰教育出口战略：战略方针与举措概要》，确立教育是可向国际市场输出的高附加值服务产品，规划六大产品序列，开启公立大学收取学费的试点与立法松绑。[[Argument_Kuortti_2025_JEdPolicy|(Kuortti, 2025, p. 382)]]; [[Argument_Yang_2023_ICE|(杨明全和邓丽, 2023, p. 7)]]
 > - **2017 至今 — 品牌集群构建与全渠道输出深化** 芬兰出台《[[Action Plan for Global Education Brand Finland|全球教育品牌芬兰行动计划]]》，组建官方出口集群 [[Education Finland]]，联动新媒体门户与多边国际组织，将教育出口深度融入[[Nation Branding|国家品牌]]战略与全球教育治理。[[Argument_Yang_2023_ICE|(杨明全和邓丽, 2023, pp. 7–8)]]
 > - **2018 — 新兴经济体境外分校教育出口与硬实力依附** [[Argument_He_2018_HEP|He and Wilkins (2018)]] 结合老挝、马来西亚与泰国的实体分校实证，指出新兴国家开展跨境高等教育出口直接依托东道国既有文化软实力存量，生源吸附以母国经贸硬实力和投资创造的高薪就业为根本支撑。[[Argument_He_2018_HEP|(He & Wilkins, 2018, pp. 326, 333–335)]]
-> - **2023 — 英国学历证书出口规模与疫情算法治理冲突** [[Argument_Hardy_2023_CE|Hardy et al. (2023)]] 援引 Barcham (2021) 指出英国资格监管办公室（Office of Qualifications，Ofqual）常年监管全球庞大的学历证书出口市场（2020 年颁发 489 万份），揭示高校招生商业中介（如夸夸雷利·西蒙兹、英国教育咨询服务）与疫情预测算法在经济收益、软实力与公共利益之间的伦理冲突。
+> - **2023 — 英国学历证书出口规模与疫情算法治理冲突** [[Argument_Hardy_2023_CE|Hardy et al. (2023)]] 援引 Barcham (2021) 指出[[Ofqual|英国资格监管办公室]]（Office of Qualifications，Ofqual）常年监管全球庞大的学历证书出口市场（2020 年颁发 489 万份），揭示高校招生商业中介（如[[Quacquarelli Symonds|夸夸雷利·西蒙兹]]、英国教育咨询服务）与疫情预测算法在经济收益、软实力与公共利益之间的伦理冲突。
 > - **2024 — 跨境教育枢纽中的教育服务出口定位** 屈丽娟与代玉文（[[Argument_Qu_2024_IJED|Qu & Dai, 2024, p. 2]]）梳理跨境高等教育演进，阐明教育服务出口构成了第一类学生枢纽（Student Hub）的核心导向，并随着枢纽演进而向技能人才储备与知识创新研发深化。
 
 ---
@@ -190,7 +195,7 @@ updated: 2026-12-11
 > > [!ref-table]- 其他实证结果（无[[Effect Size|效应量]]）
 > > <span class="concept-other-empirical-table-marker" aria-hidden="true"></span>
 > >
-> > | 研究 | 样本与情境 | 研究设计 | 变量或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
+> > | 研究 | 样本与情境 | 研究设计 | [[Variable\|变量]]或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
 > > |---|---|---|---|---|---|---|
 > > | [[Argument_Hardy_2023_CE\|Hardy et al. (2023)]] | 英国资格监管办公室（Ofqual）监管的全球学历证书出口市场（2020 年） | 跨国自传式案例分析与官方数据引述（Barcham, 2021） | 英国全球学历证书颁发规模 | 2020 年英国在全球共颁发 489 万份（4.89M）学历证书 | 官方统计规模数据 | 反映英国学历出口市场的庞大规模及监管机构在疫情应急算法中的双重治理困境 |
 >

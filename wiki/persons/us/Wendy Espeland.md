@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: "us"
 person_region: "us"
-person_related_count: 26
+person_related_count: 27
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -53,6 +53,7 @@ related_persons:
   - "[[Gita Steiner-Khamsi]]"
 related_facts:
   - "[[PISA]]"
+  - "[[Quacquarelli Symonds]]"
 related_arguments:
   - "[[Argument_Steiner-Khamsi_2024_CE]]"
   - "[[Argument_Thompson_2022_Promising_Student]]"
@@ -60,7 +61,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-12
-updated: 2026-11-17
+updated: 2026-12-12
 ---
 
 ---
@@ -120,7 +121,7 @@ updated: 2026-11-17
 > [!influence-path] 影响路径
 > - **理论路径** 极大地拓展了评价与[[Sociology of Valuation and Evaluation\|评估社会学]]（Sociology of Valuation and Evaluation）和科学知识社会学（SSK），与西奥多·波特（Theodore M. Porter）并列为当代量化社会学（Sociology of Quantification）的奠基学派。
 > - **方法路径** 倡导将定量度量指标本身作为质性社会学与制度[[Ethnography\|民族志]]的研究对象，开创了剖析排名算法、指标编制逻辑与行政填表行为的[[Reflexivity\|反身性]]研究方法。
-> - **政策路径** 深刻影响全球教育政策学、比较教育学与公共管理学界；其理论被广泛运用于解构 [[PISA]] 跨国排名、大学世界排名（THE, QS）以及国际组织[[Evidence-Based Policy-Making|循证决策]]中的数字修辞。
+> - **政策路径** 深刻影响全球教育政策学、比较教育学与公共管理学界；其理论被广泛运用于解构 [[PISA]] 跨国排名、大学世界排名（THE, [[Quacquarelli Symonds|QS]]）以及国际组织[[Evidence-Based Policy-Making|循证决策]]中的数字修辞。
 > - **跨国／跨领域传播** 思想跨越高等教育、医疗政策、环境治理与法律经济学，成为全球批判数据主义（Critical Data Studies）与算法问责研究的核心理论资源。
 
 > [!evidence-grid-a] 相关研究索引

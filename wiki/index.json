@@ -9814,6 +9814,18 @@
     ]
   },
   {
+    "title": "AI as Cognitive Models",
+    "type": "concept",
+    "path": "wiki/concepts/educational-psychology/AI as Cognitive Models.md",
+    "aliases": [
+      "作为认知模型的人工智能",
+      "人工智能认知模型",
+      "虚拟学习者",
+      "Virtual Learner",
+      "Computational Cognitive Modeling"
+    ]
+  },
+  {
     "title": "Aspiration Interventions",
     "type": "concept",
     "path": "wiki/concepts/educational-psychology/Aspiration Interventions.md",
@@ -19736,6 +19748,16 @@
     "aliases": [
       "变量",
       "variables"
+    ]
+  },
+  {
+    "title": "Verbal Theory",
+    "type": "concept",
+    "path": "wiki/concepts/research-methodology/Verbal Theory.md",
+    "aliases": [
+      "言语理论",
+      "自然语言理论",
+      "Prose-Based Theory"
     ]
   },
   {
@@ -30522,6 +30544,17 @@
     ]
   },
   {
+    "title": "Ablation Study",
+    "type": "method",
+    "path": "wiki/methods/quantitative/Ablation Study.md",
+    "aliases": [
+      "消融实验",
+      "消融研究",
+      "损伤测试",
+      "Lesioning"
+    ]
+  },
+  {
     "title": "Analysis of Covariance",
     "type": "method",
     "path": "wiki/methods/quantitative/Analysis of Covariance.md",
@@ -32615,6 +32648,16 @@
       "within-subjects design",
       "受试者内设计",
       "crossover design"
+    ]
+  },
+  {
+    "title": "Representation Analysis",
+    "type": "method",
+    "path": "wiki/methods/quantitative/Representation Analysis.md",
+    "aliases": [
+      "表征分析",
+      "内部表征分析",
+      "隐层表征探测"
     ]
   },
   {
@@ -42892,6 +42935,18 @@
     "subtype": "organization"
   },
   {
+    "title": "Department of Education Queensland",
+    "type": "fact",
+    "path": "wiki/facts/australia/Department of Education Queensland.md",
+    "aliases": [
+      "Education Queensland",
+      "Department of Education, Queensland",
+      "昆士兰州教育部",
+      "昆士兰教育部"
+    ],
+    "subtype": "organization"
+  },
+  {
     "title": "Educational Services Australia",
     "type": "fact",
     "path": "wiki/facts/australia/Educational Services Australia.md",
@@ -47986,6 +48041,17 @@
     "subtype": "organization"
   },
   {
+    "title": "UK Education Advisory Services",
+    "type": "fact",
+    "path": "wiki/facts/global/UK Education Advisory Services.md",
+    "aliases": [
+      "UKEAS",
+      "英国教育咨询服务公司",
+      "Intake Education"
+    ],
+    "subtype": "organization"
+  },
+  {
     "title": "UNESCO",
     "type": "fact",
     "path": "wiki/facts/global/UNESCO.md",
@@ -52501,12 +52567,35 @@
     "subtype": "organization"
   },
   {
+    "title": "Ofqual",
+    "type": "fact",
+    "path": "wiki/facts/uk/Ofqual.md",
+    "aliases": [
+      "英国资格监管办公室",
+      "Office of Qualifications and Examinations Regulation",
+      "Office of Qualifications",
+      "英国资格与考试监管办公室"
+    ],
+    "subtype": "organization"
+  },
+  {
     "title": "Ofsted",
     "type": "fact",
     "path": "wiki/facts/uk/Ofsted.md",
     "aliases": [
       "英国教育标准办公室",
       "Office for Standards in Education, Children's Services and Skills"
+    ],
+    "subtype": "organization"
+  },
+  {
+    "title": "Quacquarelli Symonds",
+    "type": "fact",
+    "path": "wiki/facts/uk/Quacquarelli Symonds.md",
+    "aliases": [
+      "QS",
+      "夸夸雷利·西蒙兹",
+      "QS Quacquarelli Symonds"
     ],
     "subtype": "organization"
   },
@@ -52598,6 +52687,18 @@
     "path": "wiki/facts/uk/UK Centre for Evidence-based Policy.md",
     "aliases": [
       "英国循证政策中心"
+    ],
+    "subtype": "organization"
+  },
+  {
+    "title": "UK Council for International Student Affairs",
+    "type": "fact",
+    "path": "wiki/facts/uk/UK Council for International Student Affairs.md",
+    "aliases": [
+      "UKCISA",
+      "英国国际学生事务委员会",
+      "UK Council of International Student Affairs",
+      "UKCOSA"
     ],
     "subtype": "organization"
   },
@@ -59249,6 +59350,11 @@
     "title": "Argument_Jansen_2026_EPR",
     "type": "argument",
     "path": "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Jansen_2026_EPR.md"
+  },
+  {
+    "title": "Argument_Wang_2026_EPR",
+    "type": "argument",
+    "path": "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Wang_2026_EPR.md"
   },
   {
     "title": "Argument_Zhang_2022_EPR",

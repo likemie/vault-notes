@@ -9,7 +9,7 @@ title: "Argument_Slethaug_2010_InternationalEducation"
 argument_key: "Argument_Slethaug_2010_InternationalEducation"
 argument_display_title: "Something happened while nobody was looking: The growth of international education and the Chinese learner"
 argument_kind: "book"
-argument_related_count: 17
+argument_related_count: 18
 argument_related_level: 1
 argument_related_stars: "⭐"
 argument_related_color: "#ede9fe"
@@ -43,6 +43,7 @@ related_facts:
   - "[[UNESCO]]"
   - "[[PISA]]"
   - "[[Academic Ranking of World Universities]]"
+  - "[[Quacquarelli Symonds]]"
   - "[[English Schools Foundation Hong Kong]]"
 related_arguments: []
 sources:
@@ -50,7 +51,7 @@ sources:
 part_of: '[[Argument_Ryan_2010_HKUP]]'
 status: draft
 created: '2026-05-17'
-updated: 2026-10-30
+updated: 2026-12-12
 year: 2010
 doi: ""
 citation_aliases:
@@ -110,7 +111,7 @@ Slethaug 接着论证：如果说 PISA 是比较中小学生，那么[[Global Un
 > 例（Slethaug 自己举的最精彩的例子）：香港大学（HKU）在 2007 年同一年内的排名——
 > - ARWU（偏研究产出、诺贝尔奖）：**未进入前 300 名**
 > - Webometrics（偏网络可见度）：**第 156 名**
-> - THES-QS（偏同行声誉调查）：**第 24 名**
+> - THES-[[Quacquarelli Symonds|QS]]（偏同行声誉调查）：**第 24 名**
 > - "网络流行度"排名（只算网站点击量）：**第 8 名**
 >
 > 同一所大学，在四个排名体系中从"榜上无名"到"世界前十"。Slethaug 用这个例子说明：排名不是科学，是指标选择的艺术——而指标选择本身就是价值判断。(pp.10–11)

@@ -10,9 +10,9 @@ aliases:
 summary: "评价抽象构念的界定、操作化与所得证据是否共同支持预期解释；涵盖测量工具、实验操纵、质性范畴、课程评估以及宏观政策认证体系（MTMM聚合与判别效度），防范构念不足呈现与无关方差污染。"
 type: concept
 domain: "research-methodology"
-related_count: 76
-related_level: 7
-related_stars: "💎💎⭐"
+related_count: 85
+related_level: 8
+related_stars: "💎💎⭐⭐"
 related_color: "#ddd6fe"
 tags:
   - construct-validity
@@ -63,6 +63,10 @@ related_concepts:
   - "[[Floor and Ceiling Effects]]"
   - "[[Homophily]]"
   - "[[21st Century Skills and Competencies Discourse]]"
+  - "[[Academic Achievement]]"
+  - "[[AI as Cognitive Models]]"
+  - "[[Working Memory]]"
+  - "[[Metacognition]]"
   - "[[Praxis]]"
   - "[[Problem Solving]]"
   - "[[Research Impact]]"
@@ -83,7 +87,9 @@ related_methods:
   - "[[Causal Modeling]]"
   - "[[Internal Consistency]]"
   - "[[Cronbach's Alpha]]"
+  - "[[Effect Size]]"
   - "[[Content Analysis]]"
+  - "[[Experimental Research]]"
 related_instruments: []
 related_persons:
   - "[[Louis Cohen]]"
@@ -98,6 +104,7 @@ related_facts:
   - "[[OECD]]"
   - "[[What Works Clearinghouse]]"
   - "[[Blueprints for Healthy Youth Development]]"
+  - "[[Education Endowment Foundation]]"
 related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch10]]"
   - "[[Argument_Wadhwa_2024_RER]]"
@@ -105,10 +112,12 @@ related_arguments:
   - "[[Argument_Hughes_2014_JRIE]]"
   - "[[Argument_Liu_2023_NHB]]"
   - "[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy]]"
+  - "[[Argument_Wrigley_2019_ERE]]"
+  - "[[Argument_Wang_2026_EPR]]"
 confidence: high
 status: active
 created: 2026-06-01
-updated: 2026-12-07
+updated: 2026-12-12
 ---
 
 ---
@@ -280,7 +289,8 @@ updated: 2026-12-07
 > - **把效度视为工具固有的“永久标签”** 误以为量表曾获验证便可在任何文化、语言及新群体中永久有效。
 > - **以[[Internal Consistency|内部一致性]]（[[Cronbach's Alpha|Cronbach's α]]）代替构念效度** α 仅反映题目[[Homophily|同质性]]，高 α 完全可能伴随严重的构念不足呈现或无关方差。
 > - **用内部自洽掩盖共同遗漏** 课程目标与测试题高度吻合，但两者共同遗漏了学科[[21st Century Skills and Competencies Discourse|核心素养]]的大半内涵([[Argument_Hughes_2014_JRIE|Hughes, 2014, pp. 40–43]])。
-> - **教育代理指标与综合标签混杂** 学业成就与进步无法像物理体积或加速度那样直接测量，只能依赖代理指标进入计算，易引发构念效度缺陷；此外，二阶综合常将性质迥异的干预（如高配足球场学习中心与按摩瑜伽、啦啦队）并入同一构念标签。[[Argument_Wrigley_2019_ERE|(Wrigley & McCusker, 2019, pp. 114, 120–122)]]
+> - **教育代理指标与综合标签混杂** [[Academic Achievement|学业成就]]与进步无法像物理体积或加速度那样直接测量，只能依赖代理指标进入计算，易引发构念效度缺陷；此外，二阶综合常将性质迥异的干预（如高配足球场学习中心与按摩瑜伽、啦啦队）并入同一构念标签。[[Argument_Wrigley_2019_ERE|(Wrigley & McCusker, 2019, pp. 114, 120–122)]]
+> - **[[AI as Cognitive Models|人工智能认知模型]]中的“空标签”与构念漂移** 将神经网络隐层或注意力机制直接贴上“[[Working Memory|工作记忆]]”“[[Metacognition|元认知]]”等心理学标签，却未检验该组件是否表现出容量限制、衰减、干扰或负荷敏感性等典型功能特征，导致内部状态与理论构念脱节。[[Argument_Wang_2026_EPR|(Wang et al., 2026)]]
 
 > [!warning|limits] 适用局限
 > - 构念效度是针对特定解释目的的“渐进累积程度”，不存在“非黑即白”的绝对有效，研究者必须结合具体决策场景权衡证据充分性。
@@ -289,7 +299,7 @@ updated: 2026-12-07
 
 > [!empirical-divider]
 
-> [!ref-table]- 其他实证结果（无效应量）
+> [!ref-table]- 其他实证结果（无[[Effect Size|效应量]]）
 > <span class="concept-other-empirical-table-marker" aria-hidden="true"></span>
 >
 > | 研究 | 样本与情境 | 研究设计 | [[Variable\|变量]]或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
@@ -312,7 +322,7 @@ updated: 2026-12-07
 > | [[Internal Validity]] | 概念 | 内部效度确认因果推断无偏，构念效度确认因果关系中的变量标签准确无误。 |
 > | [[Multitrait-Multimethod Matrix]] | 方法 | 多质多法矩阵通过跨特质与跨方法交叉检验同时验证聚合与判别效度。 |
 > | [[Confirmatory Factor Analysis]] | 方法 | 验证性因子分析用于检验多维量表的内部结构是否契合理论预设。 |
-> | [[Manipulation Check]] | 方法 | 操纵检查在实验研究中验证实验刺激是否纯净表征了目标自变量构念。 |
+> | [[Manipulation Check]] | 方法 | 操纵检查在[[Experimental Research\|实验研究]]中验证实验刺激是否纯净表征了目标自变量构念。 |
 > | [[What Works Clearinghouse]] | 事实 | 典型教育清算中心案例，其跨平台评级分歧实证暴露了宏观“循证”标签的构念效度局限。 |
 > | [[PISA]] | 事实 | 跨国大规模测评案例，因优先追求跨国统计信度与等值通约而被批评牺牲了本土情境构念效度。 |
 
@@ -325,4 +335,5 @@ updated: 2026-12-07
 > - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch10|Cohen, Manion, & Morrison (2011)]] — 系统阐释构念效度的理论表述、MTMM 验证矩阵、反驳性检查以及构念不足呈现与无关方差威胁。
 > - [[Argument_Creswell_2022_SAGE|Creswell and Creswell (2022)]] — 详述调查工具与[[Scale Development|量表开发]]中构念效度的检验程序及情境依赖特征。
 > - [[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|Rizvi and Lingard (2009, p. 448)]] — 揭示国际大规模测评为建构跨国等值[[Commensuration|通约]]空间而追求统计[[Reliability|信度]]，系统性牺牲了构念效度并[[Epoché|悬置]]教育[[Ontology|本体论]]。
-> - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 指出教育成就代理指标的构念效度局限，并揭示 EEF 工具包将异质干预混入同一构念标签的偏差（pp. 114, 120–122）。
+> - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 指出教育成就代理指标的构念效度局限，并揭示 [[Education Endowment Foundation|EEF]] 工具包将异质干预混入同一构念标签的偏差（pp. 114, 120–122）。
+> - [[Argument_Wang_2026_EPR|Wang et al. (2026)]] — 将构念效度确立为人工智能认知模型的核心判准，提出以典型功能签名与机制检验防范“空标签”和构念漂移。

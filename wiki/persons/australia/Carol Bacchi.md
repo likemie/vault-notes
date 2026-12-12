@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: australia
 person_region: "australia"
-person_related_count: 25
+person_related_count: 26
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -46,6 +46,7 @@ related_theories:
   - "[[Creative Problem Solving]]"
 related_methods:
   - "[[Post-structural Policy Analysis]]"
+  - "[[Representation Analysis]]"
   - "[[Analytic Framework]]"
   - "[[Critical Discourse Analysis]]"
   - "[[Content Analysis]]"
@@ -57,7 +58,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-10
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 ---
@@ -65,7 +66,7 @@ updated: 2026-11-11
 > [!person-profile] 人物档案
 > - **身份位置** 澳大利亚政治学家、女性主义学者，阿德莱德大学（University of Adelaide）历史与政治学院荣休教授；[[Post-structural Policy Analysis|后结构主义政策分析]]学派代表人物。
 > - **核心角色** 批判政策分析与[[Governmentality|治理术]]研究的枢纽学者，开创性构建了以六大核心提问为支柱的“[[Problematisation|问题表征]]分析法”（[[Bacchi's WPR Approach|WPR]] 框架），彻底颠覆了传统[[Positivism|实证主义]]将政策视作客观技术解决工具的静态前设。
-> - **代表贡献** 创立 问题表征分析法（WPR 框架），深化 问题化（Problematisation） 与 [[Post-structural Policy Analysis|后结构主义政策分析]] 的本土化操作[[Paradigm|范式]]。
+> - **代表贡献** 创立 问题[[Representation Analysis|表征分析]]法（WPR 框架），深化 问题化（Problematisation） 与 [[Post-structural Policy Analysis|后结构主义政策分析]] 的本土化操作[[Paradigm|范式]]。
 
 > [!citation-card] 人物定位的关键来源
 > 巴奇的后结构主义政策分析假定政策并不单纯解决预先存在的问题；相反，政策通过提出和实施具体举措，主动生产和建构了这些问题本身。正是这些问题的表征方式，构成了政策分析的核心对象。[[Argument_Kuortti_2025_JEdPolicy|(Kuortti, 2025, p. 380)]]

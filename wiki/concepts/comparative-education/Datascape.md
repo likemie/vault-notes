@@ -8,10 +8,10 @@ aliases:
 summary: "受阿帕杜莱全球文化流动理论启发形成的比较教育空间概念，指由跨界流动的教育数据与多重文化景观交织构成的兼具实体、想象、虚拟与情动维度的治理场域，用以剖析标准化测评、算法决策及主体的切身情感经验。"
 type: concept
 domain: "comparative-education"
-related_count: 19
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 21
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - subject/comparative-education
   - theme/datafication
@@ -39,6 +39,8 @@ related_instruments: []
 related_persons:
   - "[[Bob Lingard]]"
 related_facts:
+  - "[[Quacquarelli Symonds]]"
+  - "[[UK Education Advisory Services]]"
   - "[[NAPLAN]]"
   - "[[Primary School Leaving Examination]]"
 related_arguments:
@@ -100,7 +102,7 @@ updated: 2026-12-12
 > **跨界流动与全景监视** 数据景观借助媒体渲染、公私合作与校外商业市场，使标准化绩效数据超越学校边界并渗透至家庭生活与高等教育招生决策。
 
 > [!claim] Hardy, I., Phillips, L., Reyes, V., & Hamid, M. O.
-> **公私资本与媒体共同放大数据景观** 在英国、孟加拉国、澳大利亚与新加坡等差异显著的国家与地区情境中，政府教育部门、商业排名与数据挖掘企业（如 Quacquarelli Symonds 与 UK Education Advisory Services）、主流媒体以及庞大的课外补习与备考出版市场相互联动，使标准化测验与预测算法成为看似普遍必要且无所不在的治理工具；与此同时，此类数据景观不仅规制学校与大学，还通过商超备考练习册与低龄补习延伸至私人家庭空间。[[Argument_Hardy_2023_CE|(Hardy et al., 2023)]]
+> **公私资本与媒体共同放大数据景观** 在英国、孟加拉国、澳大利亚与新加坡等差异显著的国家与地区情境中，政府教育部门、商业排名与数据挖掘企业（如 [[Quacquarelli Symonds]] 与 [[UK Education Advisory Services]]）、主流媒体以及庞大的课外补习与备考出版市场相互联动，使标准化测验与预测算法成为看似普遍必要且无所不在的治理工具；与此同时，此类数据景观不仅规制学校与大学，还通过商超备考练习册与低龄补习延伸至私人家庭空间。[[Argument_Hardy_2023_CE|(Hardy et al., 2023)]]
 
 ---
 

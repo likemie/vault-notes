@@ -9,7 +9,7 @@ title: "Argument_Eacott_2017_SLM"
 argument_key: "Argument_Eacott_2017_SLM"
 argument_display_title: "School leadership and the cult of the guru: The neo-Taylorism of Hattie"
 argument_kind: "journal-article"
-argument_related_count: 47
+argument_related_count: 48
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -46,6 +46,7 @@ related_concepts:
   - "[[Evidence-Based Policy-Making]]"
   - "[[Return on Investment]]"
   - "[[Variable]]"
+  - "[[Implementation Science]]"
   - "[[Reflexivity]]"
   - "[[Positivism]]"
   - "[[Initial Teacher Training]]"
@@ -86,7 +87,7 @@ sources:
 part_of: ""
 status: draft
 created: 2026-05-03
-updated: 2026-12-07
+updated: 2026-12-12
 ---
 ---
 
@@ -171,7 +172,7 @@ updated: 2026-12-07
 
 哈蒂将效应量 d = 0.40 设定为“铰链点”（[[Zone of Desired Effects|Hinge Point]]），并宣称其等同于学生在一个学年内的正常成长。这个等式将极度依赖特定情境的教学体验降维为单一的数值：
 - **[[Evidence-Based Policy-Making|循证决策]]的表格化** 校长可以像挑选股票一样进行“[[Return on Investment|投资回报]]”（[[Return on Investment|ROI]]）审计，支持效应量高于 0.40 的干预措施，砍掉低于 0.40 的措施。
-- **科学管理的中介化** 这复刻了泰勒在工厂车间通过秒表和动作分解去除经验法则的做法。哈蒂将教学还原为孤立的、按效应量排序的干预[[Variable|变量]]，为管理者提供了实施科学管理的精密中介。
+- **科学管理的中介化** 这复刻了泰勒在工厂车间通过秒表和动作分解去除经验法则的做法。哈蒂将教学还原为孤立的、按效应量排序的干预[[Variable|变量]]，为管理者提供了[[Implementation Science|实施科学]]管理的精密中介。
 - **商业网络的推波助澜** 在商业利益的驱使下，哈蒂与 ACEL and [[Corwin Press|Corwin]] 出版公司结成商业推广联盟，兜售VL培训产品，使大量学校主动剪裁特色，将自己标识为“哈蒂学校”，展示了学术权威与组织利益之间前[[Reflexivity|反思性]]的[[Ontological Complicity|本体论共谋]]。
 
 > [!boundary]- 数据中介与科层审计

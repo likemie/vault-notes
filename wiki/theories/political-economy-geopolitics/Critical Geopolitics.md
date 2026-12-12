@@ -6,10 +6,10 @@ aliases:
 summary: "把地缘政治理解为由政治想象、话语和空间表述持续建构出来的批判理论，反对把领土秩序视为自然和既定事实"
 type: theory
 theory_field: "political-economy-geopolitics"
-theory_related_count: 48
-theory_related_level: 4
-theory_related_stars: "💎⭐"
-theory_related_color: "#fce7f3"
+theory_related_count: 50
+theory_related_level: 5
+theory_related_stars: "💎⭐⭐"
+theory_related_color: "#ffedd5"
 tags:
   - critical-geopolitics
   - geopolitics-of-knowledge
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Hub and Flow Imaginaries]]"
   - "[[Intellectual Capital]]"
   - "[[Geopolitical Subject]]"
+  - "[[Educational Space]]"
   - "[[Spatial Sortings]]"
   - "[[Knowledge-Based Economization]]"
   - "[[Praxis]]"
@@ -63,6 +64,7 @@ related_methods:
   - "[[Discourse Analysis]]"
 related_persons: []
 related_facts:
+  - "[[Quacquarelli Symonds]]"
   - "[[CHIPS and Science Act]]"
 related_arguments:
   - "[[Argument_Yu_Xie_2025_JHE]]"
@@ -74,7 +76,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: '2026-05-07'
-updated: 2026-11-19
+updated: 2026-12-12
 ---
 
 > [!theory-position] 理论定位
@@ -98,7 +100,7 @@ updated: 2026-11-19
 > |:-----|:-----|:--------------|
 > | [[Relational Space\|关系性空间]] | 概念 | 替代[[Classical Geopolitics\|古典地缘政治]]的领土空间观——空间是多重社会关系的动态配置而非固定容器 |
 > | [[Hub and Flow Imaginaries\|枢纽与流动想象]] | 概念 | 政治想象的履行性力量的当代表现：将全球空间划分为[[Intellectual Capital\|知识资本]]流动的枢纽中心与被动接受流动的边缘区域 |
-> | [[Geopolitical Subject\|地缘政治主体]] | 概念 | 高等教育空间被用于塑造知识密集型资本主义所需的主体性——创新性、创业性、连接性 |
+> | [[Geopolitical Subject\|地缘政治主体]] | 概念 | 高等[[Educational Space\|教育空间]]被用于塑造知识密集型资本主义所需的主体性——创新性、创业性、连接性 |
 > | [[Spatial Sortings\|空间分选]] | 机制 | [[Knowledge-Based Economization\|知识经济化]]将某些地点和人群置于发展中心，同时边缘化其他，国家通过空间选择性政策中介 |
 > | [[Fixity-Motion Tension\|固着-流动张力]] | 机制 | 资本需要地方锚定来促进流动，但流动又不断破坏既有空间配置——Harvey 揭示的核心[[Geopolitics\|地缘政治]]悖论 |
 > | [[Hegemony\|霸权理论]]（Gramsci, 1971） | 理论资源 | 分析文化领导权和意识形态如何通过日常制度和话语[[Praxis\|实践]]获得同意 |
@@ -122,13 +124,13 @@ updated: 2026-11-19
 > - **前提一** 古典地缘政治理论（Mackinder, Mahan, Spykman）本身就是典型分析对象：这些理论声称是对地理与权力关系的"科学分析"，但实质上是将英帝国和大国竞争的地缘利益包装为自然地理法则。Ó Tuathail (1996) 和 Dalby (2013) 分析了冷战时期美国外交政策中的"地缘政治推理"——将苏联建构为"东方威胁"、将中东建构为"战略要地"——这些表征框架定义了什么是需要应对的"问题"并系统性地排除替代性解读。
 > - **前提二** [[Argument_Yu_Xie_2025_JHE\|余婧然和谢爱磊 (2025)]]将批判地缘政治的分析操作概括为：解构显性权力强制与对抗背后隐藏的合法性生产、[[Problem Finding\|问题界定]]与常识化过程。它将知识明确置于地缘政治分析的中心——知识不再被视为[[Value Neutrality\|价值中立]]的认知成果，而被理解为嵌入特定历史—地理位置的权力表达形式；谁有资格生产知识和何种知识被视为普遍有效成为地缘政治问题本身（pp. 11–12）。该理论提供的关键分析工具包括多[[Scale in Higher Education\|尺度分析]]视角和[[Space Production\|空间生产]]、想象地理等建构论工具（pp. 5–6）。
 >   > [!evidence-grid]- 证据：大学排名作为常识化操作
->   > - 当 QS and THE 排名将"英文出版物数量"和"国际合著比率"设为默认指标时，这不只是一个技术选择——它是将特定[[Epistemology\|认识论]]标准（英语为权威媒介、量化为绩效逻辑）自然化为"普遍质量标准"的常识化操作，系统性地将非英语知识传统排除在"可见的卓越"之外。
+>   > - 当 [[Quacquarelli Symonds|QS]] and THE 排名将"英文出版物数量"和"国际合著比率"设为默认指标时，这不只是一个技术选择——它是将特定[[Epistemology\|认识论]]标准（英语为权威媒介、量化为绩效逻辑）自然化为"普遍质量标准"的常识化操作，系统性地将非英语知识传统排除在"可见的卓越"之外。
 > - **推导** 地缘政治知识从特定制度位置被生产（前提一） → 通过命名、分类和常识化操作，这些知识获得"客观分析"的地位并服务于特定利益（前提二） → 因此，地缘政治知识的权威来自于制度位置和话语权力，而非对客观世界更准确的把握——对任何自称客观的地缘政治知识，分析任务都是追问它从哪里被生产、服务于谁的利益、排除了谁的视角。[[Argument_Yu_Xie_2025_JHE\|(余婧然和谢爱磊, 2025, pp. 11–12)]]
 
 > [!proposition-chain] 延伸命题
 > - **推论一（源自命题一，应用于高等教育）** 如果地缘政治秩序是话语建构的，那么参与建构的行动者就不限于民族国家。Dodds (2019, p. 36) 呼吁关注"人们的日常经验以及他们为应对地缘政治和地缘经济过程而采取的策略"；[[Argument_Rizvi_2022_Springer\|Rizvi (2022)]] 在高等教育领域验证了这一扩展：亚洲中产家庭的[[Study Abroad|留学]]决策在大规模上重塑了全球教育流动格局，个体的流动选择持续再生产着"全球北方 = 教育中心"的空间等级秩序。[[Argument_Rizvi_2022_Springer\|(Rizvi, 2022, pp. 90–91, 95–97)]]
 > - **推论二（源自命题二，应用于高等教育）** 高等教育从国家竞争的附属工具被重新纳入地缘政治分析的核心视野。大学通过人的培养（塑造何种[[Geopolitical Subject\|地缘政治主体]]）、[[Knowledge Production\|知识生产]]（界定何种知识被看见）、[[Scientific Mobility|学术流动]]（筛选谁能流向何处）和跨境合作（编织何种空间关系网络），在日常层面持续参与空间意义的建构。[[Argument_Yu_Xie_2025_JHE\|(余婧然和谢爱磊, 2025, pp. 12–13)]]
-> - **推论三（源自命题二，Moisio 的[[Knowledge-Based Economization\|知识经济化]]分析）** [[Argument_Moisio_2022_Springer\|Moisio (2022)]] 将命题二的分析逻辑整合进对[[Knowledge-Based Economization\|知识经济化]]的考察。核心发现：[[Fixity-Motion Tension\|固着-流动张力]]（Harvey 的核心悖论——资本需要地方锚定来促进流动，但流动又不断破坏既有空间配置）；[[Spatial Sortings\|空间分选]]（知识经济化将某些地点和人群置于发展中心，同时边缘化其他）；[[Geopolitical Subject\|地缘政治主体]]的生产（高等教育空间被用于塑造创新性、创业性、连接性的主体性）；以及 Porter 悖论——"竞争全球化看似使国家变得不那么重要，但实际上使其更加重要"。[[Argument_Moisio_2022_Springer\|(Moisio, 2022, pp. 26–31)]]
+> - **推论三（源自命题二，Moisio 的[[Knowledge-Based Economization\|知识经济化]]分析）** [[Argument_Moisio_2022_Springer\|Moisio (2022)]] 将命题二的分析逻辑整合进对[[Knowledge-Based Economization\|知识经济化]]的考察。核心发现：[[Fixity-Motion Tension\|固着-流动张力]]（Harvey 的核心悖论——资本需要地方锚定来促进流动，但流动又不断破坏既有空间配置）；[[Spatial Sortings\|空间分选]]（知识经济化将某些地点和人群置于发展中心，同时边缘化其他）；[[Geopolitical Subject\|地缘政治主体]]的生产（高等[[Educational Space|教育空间]]被用于塑造创新性、创业性、连接性的主体性）；以及 Porter 悖论——"竞争全球化看似使国家变得不那么重要，但实际上使其更加重要"。[[Argument_Moisio_2022_Springer\|(Moisio, 2022, pp. 26–31)]]
 
 > [!exegesis]- 教育研究例子：上海家庭的留学决策
 > 一个上海中产家庭决定送孩子去澳洲读大学。在古典地缘政治视角下，这只是一个经济行为。但从批判地缘政治视角，这一日常决策展演了两条核心命题：
@@ -191,7 +193,7 @@ updated: 2026-11-19
 > - [[Argument_Brint_2023_IHE|Brint (2023)]] — 将科技产业政策视作对抗[[Geopolitics|地缘政治]]对手的核心杠杆，分析《[[CHIPS and Science Act|芯片与科学法案]]》如何打破[[Neoliberalism|新自由主义]]共识并重塑中美科技与高等教育博弈格局
 
 > [!exegesis]- [[Argument_Moisio_2022_Springer\|Moisio (2022)]]：[[Knowledge-Based Economization\|知识经济化]]的地缘政治机制
-> [[Fixity-Motion Tension\|固着-流动张力]]（Harvey 的核心悖论——资本需要地方锚定来促进流动，但流动又不断破坏既有空间配置）；[[Spatial Sortings\|空间分选]]（知识经济化将某些地点和人群置于发展中心，同时边缘化其他，国家通过空间选择性[[Policy Brokerage\|政策中介]]）；[[Geopolitical Subject\|地缘政治主体]]的生产（高等教育空间被用于塑造创新性、创业性、连接性的主体性）；以及 Porter 悖论——"竞争全球化看似使国家变得不那么重要，但实际上使其更加重要"。[[Argument_Moisio_2022_Springer\|(Moisio, 2022, pp. 26–31)]]
+> [[Fixity-Motion Tension\|固着-流动张力]]（Harvey 的核心悖论——资本需要地方锚定来促进流动，但流动又不断破坏既有空间配置）；[[Spatial Sortings\|空间分选]]（知识经济化将某些地点和人群置于发展中心，同时边缘化其他，国家通过空间选择性[[Policy Brokerage\|政策中介]]）；[[Geopolitical Subject\|地缘政治主体]]的生产（高等[[Educational Space|教育空间]]被用于塑造创新性、创业性、连接性的主体性）；以及 Porter 悖论——"竞争全球化看似使国家变得不那么重要，但实际上使其更加重要"。[[Argument_Moisio_2022_Springer\|(Moisio, 2022, pp. 26–31)]]
 
 > [!exegesis]- [[Argument_Hartmann_2022_CorporateEducation\|Hartmann (2022)]]：地缘政治与地缘经济边界的模糊
 > Luttwak (1990) 提出"地缘经济"概念——国家通过经济竞争而非军事征服争夺市场份额；Moisio (2018) 论证两者边界正在模糊。多数[[Corporate Education\|企业教育]]提供商总部位于美国（全球前十高科技上市公司中八家位于美国），美国 LME 制度环境赋予美国公司先发优势。Hartmann 坦承无法确定[[Causality\|因果关系]]——是美国政府利用跨国公司强化地缘政治地位，还是美国公司利用美国政府扩大市场份额？这种"谁在利用谁"的模糊性本身即是批判地缘政治核心主张的经验印证（pp. 193–196）。
