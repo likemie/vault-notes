@@ -12,7 +12,7 @@ subtype: program
 region: europe
 fact_region: "europe"
 fact_kind: "program"
-fact_related_count: 12
+fact_related_count: 14
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -28,7 +28,9 @@ tags:
 related_concepts:
   - "[[Precompetitive Research]]"
   - "[[Competitiveness]]"
+  - "[[Automaticity]]"
   - "[[Return on Investment]]"
+  - "[[Student Attitude]]"
   - "[[Nationalism]]"
   - "[[Pilot Scale Platform]]"
 related_theories: []
@@ -47,7 +49,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-04
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 ---
@@ -67,7 +69,7 @@ updated: 2026-11-11
 > 采用去中心化的伞状联盟（Umbrella Consortium）组织形态与跨国联合投标机制，强制要求每个研发项目必须包含至少两家来自不同欧共体成员国的企业，以此打破国家壁垒并促进跨国技术要素流动与网络编织。[[Argument_Grindley_1994_JPAM|(Grindley et al., 1994, pp. 726–728, 752)]]
 
 > [!policy-design] 方案设计
-> - **项目目标** 聚焦微电子学、先进信息处理、软件技术、办公自动化与计算机集成制造等共性前沿领域。
+> - **项目目标** 聚焦微电子学、先进信息处理、软件技术、办公[[Automaticity|自动化]]与计算机集成制造等共性前沿领域。
 > - **覆盖对象** 跨国工业龙头、中小科技企业以及大学研究所组成的联合投标体。
 > - **干预措施** 设立竞争性专项课题指南，由欧共体行政管理部门负责项目评审、立项与经费分发；项目产出知识产权由联合体各方协商共享。
 > - **实施控制** 实行全流程行政化管理与阶段性同行评议，但由于项目数量多达数百项，缺乏集中统一的工程技术实体或共性物理测试平台。[[Argument_Grindley_1994_JPAM|(Grindley et al., 1994, p. 727)]]
@@ -91,7 +93,7 @@ updated: 2026-11-11
 
 > [!actor-grid] 实施协同矩阵
 > - **欧共体行政管理司局（Directorates）** 承担宏观指标分配、政治平衡与行政审批职能，而非产业工程技术调度。[[Argument_Grindley_1994_JPAM|(Grindley et al., 1994, pp. 727, 752)]]
-> - **跨国工业领军企业** 牵头组建项目联合体，争取欧共体资金补贴，但在核心专有技术上往往保持保留态度。
+> - **跨国工业领军企业** 牵头组建项目联合体，争取欧共体资金补贴，但在核心专有技术上往往保持保留[[Student Attitude|态度]]。
 > - **大学与科研院所** 承担基础算法与前沿理论探索，但与产业终端产品量产链条脱节明显。
 > - **中小科技企业** 借助欧共体配额参与多国联合网络，但难以将研发片段转化为独立市场份额。
 

@@ -8,7 +8,7 @@ aliases:
 summary: "欧盟与现代联邦制治理中的核心宪制原则。规定公共决策应在最低有效层级做出，超国家或中央机构仅在成员国与地方无法有效达成目标时方可进行从属性干预；在欧洲教育治理中，其保障了成员国对教学内容与学制组织的核心主权，但批判学者揭示欧盟如何依托数据基础设施外包与软法规训绕开该原则以深度重塑成员国政策空间。"
 type: concept
 domain: "comparative-education"
-related_count: 50
+related_count: 53
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -24,6 +24,7 @@ related_concepts:
   - "[[Peer Pressure]]"
   - "[[Open Method of Coordination]]"
   - "[[Knowledge Co-production]]"
+  - "[[Educational Space]]"
   - "[[Discourse]]"
   - "[[Space of Flows]]"
   - "[[Gatekeepers]]"
@@ -32,6 +33,7 @@ related_concepts:
   - "[[Scientific Credit]]"
   - "[[European Education Space]]"
   - "[[Epistemic Infrastructure]]"
+  - "[[Automaticity]]"
   - "[[Policy Mobility]]"
   - "[[Champ]]"
   - "[[Performance Indicators]]"
@@ -54,6 +56,7 @@ related_persons:
   - "[[Jason Beech]]"
   - "[[Sotiria Grek]]"
 related_facts:
+  - "[[European Education]]"
   - "[[EU]]"
   - "[[Bologna Process]]"
   - "[[OECD]]"
@@ -78,13 +81,13 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-16
-updated: 2026-12-07
+updated: 2026-12-12
 ---
 
 ---
 
 > [!def] Subsidiarity Principle
-> **辅助性原则（Subsidiarity Principle / 辅助原则）** 是现代宪政分权与多层次治理体系中的基石性原则。该原则规定：一切公共事务的决策与执行应当优先保留在最低、最贴近公民且行之有效的治理层级；较高层级的政治实体（如中央政府或超国家联盟）仅在地方或成员国行动无法充分实现特定政策目标时，方具备合法性介入并提供从属性、补充性的协调与支持。在欧洲教育治理中，《马斯特里赫特条约》明确将辅助性原则确立为处理超国家机构与成员国关系的法律准绳，严格限定[[EU|欧洲共同体]]不得制定统一强制性教育法令，必须充分尊重各成员国在教学内容与学制组织方面的排他性主权。[[Argument_Beech_2009_GlobalGarden|(Beech, 2009b, p. 343)]]; [[Argument_Grek_2009_JEdPolicy|(Grek, 2009, pp. 24–25)]]
+> **辅助性原则（Subsidiarity Principle / 辅助原则）** 是现代宪政分权与多层次治理体系中的基石性原则。该原则规定：一切公共事务的决策与执行应当优先保留在最低、最贴近公民且行之有效的治理层级；较高层级的政治实体（如中央政府或超国家联盟）仅在地方或成员国行动无法充分实现特定政策目标时，方具备合法性介入并提供从属性、补充性的协调与支持。在[[European Education|欧洲教育]]治理中，《马斯特里赫特条约》明确将辅助性原则确立为处理超国家机构与成员国关系的法律准绳，严格限定[[EU|欧洲共同体]]不得制定统一强制性教育法令，必须充分尊重各成员国在教学内容与学制组织方面的排他性主权。[[Argument_Beech_2009_GlobalGarden|(Beech, 2009b, p. 343)]]; [[Argument_Grek_2009_JEdPolicy|(Grek, 2009, pp. 24–25)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **指向** 规范中央/超国家权威与地方/成员国自主权之间权力边界的宪制权力分配机制。
@@ -134,7 +137,7 @@ updated: 2026-12-07
 
 ---
 
-> [!concept-proposition] 命题一｜宪制层面的辅助性原则未能阻断超国家治理向主权教育空间的深度渗透
+> [!concept-proposition] 命题一｜宪制层面的辅助性原则未能阻断超国家治理向主权[[Educational Space|教育空间]]的深度渗透
 > **超国家渗透与主权防线张力** 探讨法律条约对硬法的严格约束如何反向催化了超国家软法规训技术的进化，使得民族国家的主权防线在隐蔽的技术治理中被层层重塑。
 
 > [!claim] [[António Nóvoa|Nóvoa, A.]]
@@ -155,7 +158,7 @@ updated: 2026-12-07
 > **[[OECD|经合组织]]数据基础设施对欧盟辅助性立法短板的实质性补位** 索蒂里亚·格雷克（[[Sotiria Grek]]）剖析了欧盟如何通过跨机构资源互补绕过辅助性原则的硬性限制。《欧洲联盟条约》关于辅助性原则的规定严格维护成员国在教育领域的主权独立，布鲁塞尔机构既无法推行欧洲统一大纲，亦无力独立研发庞大的测评体系。面对这一宪制短板，[[European Commission|欧盟委员会]]通过资助成员国 80% 的 [[PISA]] 调查国家参与成本，并采购经合组织 50%–60% 的基础数据（依托 [[UOE Data Collection|UOE]] 联合数据集）以支持[[Lisbon Strategy|里斯本战略]]指标体系。通过将数据生产外包给具备客观[[Scientific Credit|科学声誉]]的第三方国际组织，欧盟借助跨国排名与同行比较压力，在恪守辅助性原则法律形式的前提下，有效推进了[[European Education Space|欧洲教育空间]]的深度整合。[[Argument_Grek_2009_JEdPolicy|(Grek, 2009, pp. 24–25, 32–35)]]
 
 > [!claim] Grek, S. & Russell, I. (2024)
-> **[[Epistemic Infrastructure|认识论基础设施]]与微观自动化核验对辅助性原则的实质架空** [[Argument_Grek_2024_EERJ|Grek and Russell (2024)]] 进一步论证指出，在《欧洲联盟运行条约》第 165 条严格坚持辅助性原则并排除任何形式法令协调的宪制约束下，欧盟无法依靠自上而下的硬法指令强制推行跨境文凭与学分互认。然而，超国家治理技术已从单纯采购经合组织宏观数据，演进为由欧洲质保标准（[[European Standards and Guidelines|ESG]]）、注册局（[[European Quality Assurance Register for Higher Education|EQAR]]）以及高校与评估数据库（[[European Tertiary Education Register|ETER]] 与 [[Database of External Quality Assurance Results|DEQAR]]）构成的复合[[Epistemic Infrastructure|认识论基础设施]]。通过将微观高校档案与质保决议编码标准化，并直接嵌合各国文凭互认中心（ENIC-NARIC）的工作流，该基础设施以去政治化的技术可信性替代了逐案行政互审，在形式上完全恪守辅助性原则的前提下，达成了文凭免检流转与欧洲高等教育一体化事实管辖。[[Argument_Grek_2024_EERJ|(Grek & Russell, 2024)]]
+> **[[Epistemic Infrastructure|认识论基础设施]]与微观[[Automaticity|自动化]]核验对辅助性原则的实质架空** [[Argument_Grek_2024_EERJ|Grek and Russell (2024)]] 进一步论证指出，在《欧洲联盟运行条约》第 165 条严格坚持辅助性原则并排除任何形式法令协调的宪制约束下，欧盟无法依靠自上而下的硬法指令强制推行跨境文凭与学分互认。然而，超国家治理技术已从单纯采购经合组织宏观数据，演进为由欧洲质保标准（[[European Standards and Guidelines|ESG]]）、注册局（[[European Quality Assurance Register for Higher Education|EQAR]]）以及高校与评估数据库（[[European Tertiary Education Register|ETER]] 与 [[Database of External Quality Assurance Results|DEQAR]]）构成的复合[[Epistemic Infrastructure|认识论基础设施]]。通过将微观高校档案与质保决议编码标准化，并直接嵌合各国文凭互认中心（ENIC-NARIC）的工作流，该基础设施以去政治化的技术可信性替代了逐案行政互审，在形式上完全恪守辅助性原则的前提下，达成了文凭免检流转与欧洲高等教育一体化事实管辖。[[Argument_Grek_2024_EERJ|(Grek & Russell, 2024)]]
 
 ---
 

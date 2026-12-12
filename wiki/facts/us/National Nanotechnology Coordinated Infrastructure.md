@@ -10,7 +10,7 @@ subtype: program
 region: us
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 17
+fact_related_count: 18
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -28,6 +28,7 @@ related_concepts:
   - "[[Philosophical Aesthetics]]"
   - "[[Early-Career Researchers]]"
   - "[[Research Translation]]"
+  - "[[Automaticity]]"
   - "[[Heterogeneous Integration]]"
   - "[[Pilot Scale Platform]]"
 related_theories: []
@@ -49,7 +50,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-10
-updated: 2026-11-14
+updated: 2026-12-12
 ---
 
 ---
@@ -126,7 +127,7 @@ updated: 2026-11-14
 > > [!axis] 大学实验室小尺寸晶圆 vs 产业界 300 毫米基线兼容性脱节
 > > 争论大学微纳洁净室采用的小尺寸晶圆（如 100mm/150mm 或碎片样品）是否能有效向工业级 300 毫米代工产线导入。
 > >
-> > - **工业代工视角** 批评学术洁净室加工标准与工业级 300 毫米自动化产线脱节严重，导致大学产出的器件物理突破难以直接在量产 Fab 中复现。
+> > - **工业代工视角** 批评学术洁净室加工标准与工业级 300 毫米[[Automaticity|自动化]]产线脱节严重，导致大学产出的器件物理突破难以直接在量产 Fab 中复现。
 > > - **基础科研普惠辩护** 强调 NNCI 核心定位在于低成本探索新型材料与颠覆性物理机制，强制全盘推行 300 毫米高成本设备会极大削弱学术探索的自由度与普惠性。[[Argument_NSTC_2024_MicroelectronicsResearch|(NSTC, 2024, pp. 21–23, 38)]]
 >
 > > [!axis] 开放公共品定位 vs 尖端仪器高昂维护折旧成本矛盾

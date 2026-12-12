@@ -10,9 +10,9 @@ summary: "一种借鉴种群生态学调查原理测算互联网与数据库不�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 19
-method_related_level: 1
-method_related_stars: "⭐"
+method_related_count: 20
+method_related_level: 2
+method_related_stars: "⭐⭐"
 method_related_color: "#dcfce7"
 cssclasses:
   - method-manual
@@ -26,6 +26,7 @@ related_concepts:
   - "[[Literature Search]]"
   - "[[Unit of Analysis]]"
   - "[[Construct Validity]]"
+  - "[[Automaticity]]"
   - "[[Sampling Error]]"
   - "[[Heterogeneity]]"
   - "[[Big Science]]"
@@ -50,7 +51,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-31
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 ---
@@ -80,7 +81,7 @@ updated: 2026-11-11
 
 > [!method-stack] 方法层级
 > - **上位方法** [[Bibliometric Analysis|文献计量分析]]、非参数统计抽样理论。
-> - **前置步骤** 随机检索词字典库构建、搜索 API 自动化采集、元数据清洗与重复条目消歧匹配。
+> - **前置步骤** 随机检索词字典库构建、搜索 API [[Automaticity|自动化]]采集、元数据清洗与重复条目消歧匹配。
 > - **变体与扩展** 查普曼（Chapman）小样本偏误修正模型、贝叶斯多样本重捕模型（Schnabel Estimator）。
 
 > [!dev-timeline] 方法演变

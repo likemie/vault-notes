@@ -7,7 +7,7 @@ aliases:
 summary: "个体在执行复杂认知任务时，用于短暂保持、动态操纵与更新信息的容量有限的认知加工系统，构成人类新异信息加工的瓶颈与高级思维的核心基石。"
 type: concept
 domain: "learning-science-cognitive-science"
-related_count: 44
+related_count: 45
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Independent Knowing]]"
   - "[[Prefrontal Cortex]]"
   - "[[Instructional Design]]"
+  - "[[Automaticity]]"
   - "[[Inhibitory Control]]"
   - "[[Paradigm]]"
   - "[[Areas of Knowledge]]"
@@ -71,7 +72,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-04
-updated: 2026-12-07
+updated: 2026-12-12
 ---
 
 > [!def] Working Memory
@@ -105,7 +106,7 @@ updated: 2026-12-07
 > | **容量限制** | 极其狭窄（约 3–4 个[[Independent Knowing\|独立认知]]组块） | 有限（约 5–7 个离散感觉项目） | 理论上容量无限、网络化延展 | 资源有限，高强度聚焦约持续 10 分钟 |
 > | **保持时间** | 极短（数秒至约 20 秒，需持续注意维持） | 短暂（数秒至十余秒） | 终身或多年长效保持 | 随任务刺激与生理代谢动态波动 |
 > | **神经生理基础** | [[Prefrontal Cortex\|背外侧前额叶皮层]]（dlPFC）与顶叶协同 | 初级感觉皮层与颞叶局部回路 | 海马体巩固至全大脑皮层突触连接 | 前额叶网状激活系统与扣带回网络 |
-> | **[[Instructional Design\|教学设计]]意义** | 必须通过[[Scaffolding\|教学支架]]防止外部超载 | 提示重要术语的基本语音与表象 | 构建自动化图式以突破加工瓶颈 | 设计阶段性节点避免注意疲劳 |
+> | **[[Instructional Design\|教学设计]]意义** | 必须通过[[Scaffolding\|教学支架]]防止外部超载 | 提示重要术语的基本语音与表象 | 构建[[Automaticity\|自动化]]图式以突破加工瓶颈 | 设计阶段性节点避免注意疲劳 |
 
 ---
 

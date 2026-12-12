@@ -9,9 +9,9 @@ aliases:
 summary: "由简·斯托林斯研发、后经世界银行在拉美和非洲广泛标准化推广的低推论课堂观察系统，通过在一堂课中均匀抽取十次瞬时定格快照，精确记录教师与学生的教学互动类型、材料使用以及任务在轨时间百分比，主要用于评估发展中国家课堂时间利用效率、师生缺勤离轨损耗及基础教学常规落实情况。"
 type: instrument
 instrument_type: observation-tool
-instrument_related_count: 9
-instrument_related_level: 0
-instrument_related_stars: "☆"
+instrument_related_count: 10
+instrument_related_level: 1
+instrument_related_stars: "⭐"
 instrument_related_color: "#cffafe"
 part_of: ""
 developers:
@@ -32,6 +32,7 @@ related_concepts:
   - "[[International Education]]"
   - "[[Classroom Management]]"
   - "[[Effective Teaching]]"
+  - "[[Automaticity]]"
   - "[[Time on Task]]"
 related_theories: []
 related_methods:
@@ -47,7 +48,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-15
-updated: 2026-10-22
+updated: 2026-12-12
 ---
 
 ---
@@ -113,7 +114,7 @@ updated: 2026-10-22
 > | 版本 | 语言与地区 | 目标人群 | 题项数 | 主要变化 | 来源 |
 > |---|---|---|---|---|---|
 > | 斯坦福原始版 | 英语（美国早期教育） | 幼儿与小学低段 | 矩阵多格网 | 奠定瞬时时间快照与行为编码矩阵基础 | Stallings (1977) |
-> | [[World Bank\|世行]]全球南方版 | 英语、西班牙语、葡萄牙语 | 发展中国家小学全科教师 | 10 次快照矩阵 | 简化操作流程，配套统一的平板数据输入与自动化生成报告算法 | Bruns and Luque (2014) |
+> | [[World Bank\|世行]]全球南方版 | 英语、西班牙语、葡萄牙语 | 发展中国家小学全科教师 | 10 次快照矩阵 | 简化操作流程，配套统一的平板数据输入与[[Automaticity\|自动化]]生成报告算法 | Bruns and Luque (2014) |
 
 ---
 

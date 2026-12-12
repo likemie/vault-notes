@@ -9,7 +9,7 @@ aliases:
 summary: "由 Marcia C. Linn 领衔创立的科学教育建构主义教学设计与认知评估理论，主张学习者通过引出前概念、引入新想法、发展证据判别标准与反思整合四个协同机制，将离散经验演进为连贯的科学因果网络"
 type: theory
 theory_field: "instruction-pedagogy"
-theory_related_count: 36
+theory_related_count: 37
 theory_related_level: 3
 theory_related_stars: "💎"
 theory_related_color: "#ede9fe"
@@ -36,6 +36,7 @@ related_concepts:
   - "[[Scientific Explanation]]"
   - "[[Scoring Rubrics]]"
   - "[[Learning Gain]]"
+  - "[[Automaticity]]"
   - "[[Computer Simulation]]"
   - "[[Variable]]"
   - "[[Epistemic Ideals]]"
@@ -67,7 +68,7 @@ related_instruments: []
 confidence: high
 status: active
 created: 2026-09-21
-updated: 2026-12-08
+updated: 2026-12-12
 ---
 
 ---
@@ -91,7 +92,7 @@ updated: 2026-12-08
 
 > [!dev-timeline] 理论版本与贡献
 > - **2006 — 框架凝练与跨学区大规模课程验证（Linn et al.）** 明确提出“引出—增添—判别—整合”四步教学机制与 WISE 课程单元设计规范，并在跨学区逾 8,000 名初中生科学课程中对照传统教材讲授检验其[[Learning Gain|学习增益]]与弱势学业补偿效应（经 [[Argument_DeJong_2023_ERR|De Jong et al., 2023, p. 6]] 转引）。
-> - **2016 — 必要难度延迟保持检验与自动化评价扩展（Vitale et al.; Gerard et al.）** Vitale et al. (2016) 在初中物理概念实验中对比规则直接讲授与引导式知识整合，揭示知识整合组在延迟测验中具备长效保持优势，印证“必要难度（Desirable Difficulties）”效应（经 [[Argument_DeJong_2023_ERR|De Jong et al., 2023, p. 9]] 转引）；Gerard et al. (2016) 则将 5 级知识整合量规与自然语言处理（NLP）自动评分引擎结合，实现课堂解释诊断与自适应反馈扩展。
+> - **2016 — 必要难度延迟保持检验与[[Automaticity|自动化]]评价扩展（Vitale et al.; Gerard et al.）** Vitale et al. (2016) 在初中物理概念实验中对比规则直接讲授与引导式知识整合，揭示知识整合组在延迟测验中具备长效保持优势，印证“必要难度（Desirable Difficulties）”效应（经 [[Argument_DeJong_2023_ERR|De Jong et al., 2023, p. 9]] 转引）；Gerard et al. (2016) 则将 5 级知识整合量规与自然语言处理（NLP）自动评分引擎结合，实现课堂解释诊断与自适应反馈扩展。
 
 ---
 

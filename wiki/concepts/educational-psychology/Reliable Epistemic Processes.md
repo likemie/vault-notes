@@ -8,7 +8,7 @@ aliases:
 summary: "在认识论认知AIR模型中，用于生成可信、有效认识产出的因果性认识过程及其适用与保障条件。"
 type: concept
 domain: "educational-psychology"
-related_count: 41
+related_count: 44
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -27,8 +27,10 @@ related_concepts:
   - "[[Epistemic Ideals]]"
   - "[[Clinical Trial]]"
   - "[[Habitus]]"
+  - "[[Automaticity]]"
   - "[[Research Integration]]"
   - "[[Document]]"
+  - "[[Scientific Reasoning]]"
   - "[[Epistemological Understanding]]"
   - "[[Metacognition]]"
   - "[[Inquiry-Based Learning]]"
@@ -37,6 +39,7 @@ related_concepts:
   - "[[Determinism]]"
   - "[[Alternative Hypothesis]]"
   - "[[Discourse]]"
+  - "[[Instructional Design]]"
   - "[[Epistemic Cognition]]"
   - "[[Causal Processes]]"
   - "[[Academic Achievement]]"
@@ -66,7 +69,7 @@ related_instruments:
 confidence: high
 status: active
 created: 2026-09-10
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 ---
@@ -91,7 +94,7 @@ updated: 2026-11-11
 ---
 
 > [!feature] 科学实践中两类典型可靠过程及其条件
-> - **观察实践的可靠过程与条件（Observation Processes）** 包括在无遮挡和适宜距离下进行观察、将观察方案与研究对象的生物学生活史及[[Habitus|习性]]严格对齐、观察者具备专业鉴别资质、在空间与时间跨度上保持系统记录、使用自动化或增强仪器拓展人类感官、采用防范偏差的[[Blinding\|盲法]]或评分员一致性检验。[[Argument_Duncan_2025_CI\|(Duncan & Chinn, 2025, p. 219)]]
+> - **观察实践的可靠过程与条件（Observation Processes）** 包括在无遮挡和适宜距离下进行观察、将观察方案与研究对象的生物学生活史及[[Habitus|习性]]严格对齐、观察者具备专业鉴别资质、在空间与时间跨度上保持系统记录、使用[[Automaticity|自动化]]或增强仪器拓展人类感官、采用防范偏差的[[Blinding\|盲法]]或评分员一致性检验。[[Argument_Duncan_2025_CI\|(Duncan & Chinn, 2025, p. 219)]]
 > - **证据整合的可靠过程与条件（[[Research Integration|Evidence Integration]] Processes）** 包括基于大体量证据合成（[[Systematic Review\|系统综述]]、[[Meta-analysis\|元分析]]与共识报告）而非单一孤立研究作出判断、采用全面检索方案定位全部相关[[Document|文献]]杜绝选择性报告（cherry-picking）、依靠熟稔全域证据的领域同行综合评估、使用不带偏见的客观程序按证据质量赋予权重。[[Argument_Duncan_2025_CI\|(Duncan & Chinn, 2025, p. 220)]]
 > - **同行评议与批判反思的社会过程（Social Vetting Processes）** 包括科学共同体内部公开接受同行评议、开放辩驳、多元视角检验以及长期共识凝聚机制，防范商业利益或媒体追求耸动收视率导致的虚假平衡报道。[[Argument_Duncan_2025_CI\|(Duncan & Chinn, 2025, pp. 209–211)]]
 
@@ -123,7 +126,7 @@ updated: 2026-11-11
 
 ---
 
-> [!concept-proposition] 命题二｜对可靠过程约束条件的元认识论审视构成科学推理素养的高阶质性标尺
+> [!concept-proposition] 命题二｜对可靠过程约束条件的元认识论审视构成[[Scientific Reasoning|科学推理]]素养的高阶质性标尺
 > **过程可靠性条件的元[[Epistemological Understanding\|认识论理解]]维度** 探讨科学推理素养评价应关注形式修辞还是对研究设计约束条件的质性洞察。
 
 > [!claim] Duncan, R. G. & Chinn, C. A.
@@ -153,7 +156,7 @@ updated: 2026-11-11
 > | **[[Determinism\|因果决定论]]** | 证据可信度取决于生成过程的因果可靠性 | 证据源头信度评估、[[Alternative Hypothesis\|替代假设]]排除 | Duncan & Chinn |
 > | **条件洞察论** | 审视方法约束条件构成高阶科学推理的质性标尺 | 科学论证与课堂[[Discourse\|话语]]质性评价 | Duncan & Chinn |
 > | **社会机理论** | 可靠过程基于共同体社会协商并依赖因果机制理解 | 科学实践教学、元认识论审议与主体性建构 | Duncan & Chinn |
-> | **显性规程论** | 可靠认识过程必须依托显性支架与规程示范方能有效习得 | 探究教学设计、多文本信源评估训练与程序支架开发 | Cartiff et al. |
+> | **显性规程论** | 可靠认识过程必须依托显性支架与规程示范方能有效习得 | 探究[[Instructional Design\|教学设计]]、多文本信源评估训练与程序支架开发 | Cartiff et al. |
 
 ---
 

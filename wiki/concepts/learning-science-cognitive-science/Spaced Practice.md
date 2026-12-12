@@ -10,7 +10,7 @@ aliases:
 summary: "将学习与练习任务在时间维度上划分为多轮次、有时间间隔的小剂量复习活动，依托编码变异性与提取努力抵抗遗忘并巩固长时记忆，实证证实其相比集中突击练习具有显著加速的学业增益。"
 type: concept
 domain: "learning-science-cognitive-science"
-related_count: 32
+related_count: 33
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Rereading]]"
   - "[[Empirische Unterrichtsforschung]]"
   - "[[Academic Achievement]]"
+  - "[[Automaticity]]"
   - "[[Metacognition]]"
   - "[[Self-Regulated Learning]]"
   - "[[Document]]"
@@ -62,7 +63,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-22
-updated: 2026-12-08
+updated: 2026-12-12
 ---
 
 ---
@@ -111,7 +112,7 @@ updated: 2026-12-08
 > **认知负荷调控与课堂实践转化** 探讨如何将分散练习原则转化为一线教师可操作的教学单元结构。
 
 > [!claim] [[Argument_Koller_2014_WhatWorks|Köller (2014)]]
-> **3 至 4 次多轮次小剂量复习是达成高效促学的关键操作形态** 柯勒（[[Argument_Koller_2014_WhatWorks|Köller, 2014]]）结合德国[[Empirische Unterrichtsforschung|实证教学研究]]与元分析数据指出，分散练习对[[Academic Achievement|学业成就]]的增益高达 $d = 0.71$。高效课堂的组织特征是在授课后经过数日或数周的时间间隔，在多样化的具体情境中安排 3 至 4 次针对性、小剂量的复习巩固。这种节奏设计高度吻合前额叶注意力代谢规律，有效规避了长时间单一练习诱发的心智疲劳，使知识应用实现渐进式图式自动化。[[Argument_Koller_2014_WhatWorks|(Köller, 2014, p. 34)]]
+> **3 至 4 次多轮次小剂量复习是达成高效促学的关键操作形态** 柯勒（[[Argument_Koller_2014_WhatWorks|Köller, 2014]]）结合德国[[Empirische Unterrichtsforschung|实证教学研究]]与元分析数据指出，分散练习对[[Academic Achievement|学业成就]]的增益高达 $d = 0.71$。高效课堂的组织特征是在授课后经过数日或数周的时间间隔，在多样化的具体情境中安排 3 至 4 次针对性、小剂量的复习巩固。这种节奏设计高度吻合前额叶注意力代谢规律，有效规避了长时间单一练习诱发的心智疲劳，使知识应用实现渐进式图式[[Automaticity|自动化]]。[[Argument_Koller_2014_WhatWorks|(Köller, 2014, p. 34)]]
 
 ---
 

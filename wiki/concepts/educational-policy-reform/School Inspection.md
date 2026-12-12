@@ -9,9 +9,9 @@ aliases:
 summary: "由国家或地方政府授权的外部独立机构对学校教育教学质量、管理运行与合规状态开展现场审查、评级发布与行政问责的制度化规制机制"
 type: concept
 domain: "educational-policy-reform"
-related_count: 68
-related_level: 6
-related_stars: "💎💎"
+related_count: 71
+related_level: 7
+related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
 tags:
   - theme/educational-governance
@@ -26,6 +26,7 @@ related_concepts:
   - "[[Discourse]]"
   - "[[Test-Based Accountability]]"
   - "[[Self-control]]"
+  - "[[Automaticity]]"
   - "[[School Leadership]]"
   - "[[Dialogue in Education]]"
   - "[[Quasi-market]]"
@@ -34,6 +35,8 @@ related_concepts:
   - "[[Alienation]]"
   - "[[Teacher Professional Agency]]"
   - "[[Evidence-Based Policy-Making]]"
+  - "[[Evidence-Based Teaching]]"
+  - "[[Student Attitude]]"
   - "[[Evidence-Based Education]]"
   - "[[International Large-Scale Assessments]]"
   - "[[Praxis]]"
@@ -97,7 +100,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-11
-updated: 2026-12-07
+updated: 2026-12-12
 ---
 
 ---
@@ -111,14 +114,14 @@ updated: 2026-12-07
 > - **边界** 学校督导是“自上而下、由外而内”的法定行政监控，不同于学校以内部自我诊断为目的的“校本自我评估（School Self-Evaluation, SSE）”，亦不同于完全依赖纯量化测验分数的“基于测试的问责（[[Test-Based Accountability]]）”。
 
 > [!citation-card|notitle] 关键表述
-> 迈克尔·戈夫（Michael Gove）等执政精英宣称没有问责的系统往往表现不佳，并以此解释为何官方磨利了教育标准办公室（[[Ofsted]]）的督导之剑；然而经合组织（[[OECD]]）报告倾向于教师群体间的自我规制，将基于当局的问责定性为旧官僚系统。[[Argument_Grey_2018_CE|(Grey & Morris, 2018, p. 119)]]
+> [[Michael Gove|迈克尔·戈夫]]（Michael Gove）等执政精英宣称没有问责的系统往往表现不佳，并以此解释为何官方磨利了教育标准办公室（[[Ofsted]]）的督导之剑；然而[[OECD|经合组织]]（[[OECD]]）报告倾向于教师群体间的自我规制，将基于当局的问责定性为旧官僚系统。[[Argument_Grey_2018_CE|(Grey & Morris, 2018, p. 119)]]
 > 
 > *Michael Gove reported that systems without accountability ‘often underperform’, and then went on to explain that this: ‘… is why we have sharpened OFSTED inspections, recruited more outstanding serving teachers to inspect schools and demanded that underperforming schools improve far faster.’ There was no mention of school inspection in the OECD report, which favours [[Self-control\|self-regulation]] among groups of teachers rather than punitive accountability from external bodies. Words like ‘demanded’, ‘sharpened’ and ‘underperforming’ do not align with Schleicher’s priorities... which associated accountability by ‘authorities’ with the ‘old bureaucratic system’.*
 
 > [!boundary]- 概念边界
 > - 不等于 **基于测试的问责（[[Test-Based Accountability]]）** — 后者纯粹依赖统一标准化测验分数实施算法化远程监控；前者则依托专业督学开展质性实地走访、[[Classroom Observation|课堂观察]]与质询，给出定性等级报告。
 > - 不等于 **校本自我评估（School Self-Evaluation, SSE）** — 外部督导由政府外部机构实施，注重公信力、横向可比性与合规问责；校本自评由一线教职员工内部主导，侧重形成性反思与内生改进。
-> - 不适用于 **微观课堂教学行为的自动纠偏** — 外部督导虽能发现办学短板，但诊断结果向单校教学行动的转化呈非线性特征，无法直接作为微观教学改进的自动化保障。[[Argument_Manitius_vanHolt_2019_BzS|(Manitius & van Holt, 2019, pp. 9, 11–12)]]
+> - 不适用于 **微观课堂教学行为的自动纠偏** — 外部督导虽能发现办学短板，但诊断结果向单校教学行动的转化呈非线性特征，无法直接作为微观教学改进的[[Automaticity|自动化]]保障。[[Argument_Manitius_vanHolt_2019_BzS|(Manitius & van Holt, 2019, pp. 9, 11–12)]]
 
 ---
 
@@ -160,10 +163,10 @@ updated: 2026-12-07
 ---
 
 > [!concept-proposition] 命题三｜高利害督导体制诱发学校防御性投机并阻碍教育工作者审慎使用科学证据
-> **高压生存危机对循证教学实践的挤出效应** 探讨督导问责的高风险惩戒机制如何迫使学校追求短期立竿见影的表面合规，阻碍深入长期的真实教学创新。
+> **高压生存危机对[[Evidence-Based Teaching|循证教学]]实践的挤出效应** 探讨督导问责的高风险惩戒机制如何迫使学校追求短期立竿见影的表面合规，阻碍深入长期的真实教学创新。
 
 > [!claim] Cowen et al.
-> **督导高压对循证转化的阻挠效应** 在高利害的学校督导制度规训下，校长与教师面临着失去职位和学校被兼并的生存危机；这种高压环境驱使教育者采纳高度防御性的应对策略，片面追逐符合督学偏好的形式主义教案与短期提分技巧，极度恐惧改革试错；其结果是，督导体制构成了严峻的制度壁垒，严重阻碍了一线教师以审慎、自主的态度探索和应用复杂的循证教学证据（[[Evidence-Based Education]]）。[[Argument_Cowen_2015_CHESS\|(Cowen et al., 2015, pp. 37–38, 42–43)]]
+> **督导高压对循证转化的阻挠效应** 在高利害的学校督导制度规训下，校长与教师面临着失去职位和学校被兼并的生存危机；这种高压环境驱使教育者采纳高度防御性的应对策略，片面追逐符合督学偏好的形式主义教案与短期提分技巧，极度恐惧改革试错；其结果是，督导体制构成了严峻的制度壁垒，严重阻碍了一线教师以审慎、自主的[[Student Attitude|态度]]探索和应用复杂的循证教学证据（[[Evidence-Based Education]]）。[[Argument_Cowen_2015_CHESS\|(Cowen et al., 2015, pp. 37–38, 42–43)]]
 
 ---
 

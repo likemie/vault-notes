@@ -9,7 +9,7 @@ aliases:
 summary: "对高等教育机构进行比较性评估和排序的量化工具系统，已成为驱动大学竞争、政策调整和全球高教分层的重要基础设施。"
 type: concept
 domain: "higher-education"
-related_count: 66
+related_count: 67
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -60,6 +60,7 @@ related_concepts:
   - "[[Neoliberalism]]"
   - "[[Professional Judgment]]"
   - "[[Knowledge Production]]"
+  - "[[Automaticity]]"
 related_theories:
   - "[[Academic Capitalism]]"
   - "[[Path Dependence]]"
@@ -260,7 +261,7 @@ updated: 2026-12-12
 > - **内部微观治理的货币化嵌入**
 >   引文计量指标、高被引科学家与顶级课题资助等排名要素已全面深度内嵌于高校内部的职称晋升、绩效考核与学院资源再分配中，重构了微观[[Knowledge Production|知识生产]]逻辑。
 > - **对第三方硬数据的绝对依赖**
->   排名机构采用全球商用引文索引数据库与自动化爬虫技术，使大学丧失了通过退出榜单抵制排名的技术可能性。
+>   排名机构采用全球商用引文索引数据库与[[Automaticity|自动化]]爬虫技术，使大学丧失了通过退出榜单抵制排名的技术可能性。
 
 ---
 

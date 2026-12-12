@@ -10,7 +10,7 @@ aliases:
 summary: "起源于日本丰田汽车公司、由沃马克（Womack）等人在《改变世界的机器》中系统总结的现代化制造与管理组织范式；核心主张通过准时制库存控制（Just-in-Time, JIT）、看板管理、全面质量管理（TQM）、全员参与持续改进（Kaizen）与多技能轮岗，彻底消除生产流程中的一切过量库存与资源浪费；克里斯·弗里曼（Chris Freeman）将其列为微电子时代技术-经济范式转型中最重要的组织管理创新，论证后发国家吸收现代通用技术必须伴随精益生产等车间微观组织重组。"
 type: concept
 domain: "educational-leadership-administration"
-related_count: 16
+related_count: 17
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -23,6 +23,7 @@ related_concepts:
   - "[[Totally Pedagogised Society]]"
   - "[[Total Quality Management]]"
   - "[[Paradigm]]"
+  - "[[Automaticity]]"
   - "[[Homework]]"
   - "[[General Purpose Technology]]"
   - "[[Alienation]]"
@@ -43,7 +44,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-05
-updated: 2026-11-15
+updated: 2026-12-12
 ---
 
 ---
@@ -54,7 +55,7 @@ updated: 2026-11-15
 > [!concept-lens] 概念透镜
 > - **含义** 生产效率的根本提升不仅源于车间硬装备（如工业机器人或数控机床）的硬件投入，更源于生产组织流程、工装换模时间与工人知识参与等软性制度的重塑。
 > - **用途** 用于解释 20 世纪 70 至 80 年代日本制造业在汽车与微电子领域迅速超越美欧的微观组织优势，揭示新技术[[Paradigm|范式]]必须与管理组织创新高度协同。
-> - **边界** 区别于片面追求设备自动化而忽视一线人员主观能动性的纯机械化模式，亦区别于以高在制品库存为缓冲的福特大批量传统制造体系。
+> - **边界** 区别于片面追求设备[[Automaticity|自动化]]而忽视一线人员主观能动性的纯机械化模式，亦区别于以高在制品库存为缓冲的福特大批量传统制造体系。
 
 > [!citation-card] 技术革命伴随精益生产与组织管理变革
 > 伴随着计算机革命的广泛深度扩散，人们日益深刻地认识到组织与管理变革的核心意义（包括‘多技能多工种轮岗’、‘精益生产体系’、‘组织精简’、‘准时制’库存控制、工人对技术变迁的广泛参与、质量小组以及持续学习等）。全新技术-经济范式的扩散是一个伴随巨大制度多样性的试错过程。[[Argument_Freeman_1995_CJE|(Freeman, 1995, p. 18)]]

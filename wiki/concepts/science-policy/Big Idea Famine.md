@@ -7,10 +7,10 @@ aliases:
 summary: "由尼古拉斯·尼葛洛庞帝（2018）等提出的科技创新批判构念，指当代科技界在风投避险、反文化思潮与精英生产过剩规训下放弃重大物理工程与硬核科学，将顶尖智力锁定于外卖打车等浅层消费软件；卡普与扎米斯卡（2025）整合戈登的生产率停滞、格雷伯的技术拼贴与图尔钦的精英过剩论，论证其本质是科技精英放弃国家战略使命后的文明雄心萎缩，唯有重构技术共和国的实战工程思维方能突破。"
 type: concept
 domain: "science-policy"
-related_count: 39
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 40
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 tags:
   - concept/science-policy
   - theme/innovation-policy
@@ -34,6 +34,7 @@ related_concepts:
   - "[[Consumer Internet]]"
   - "[[Technological Republic]]"
   - "[[Nature of Innovation]]"
+  - "[[Automaticity]]"
   - "[[Hacker Ethic]]"
   - "[[Big Science]]"
   - "[[National Innovation System]]"
@@ -70,7 +71,7 @@ related_theories:
 confidence: high
 status: active
 created: 2026-10-08
-updated: 2026-11-15
+updated: 2026-12-12
 ---
 
 ---
@@ -138,7 +139,7 @@ updated: 2026-11-15
 >
 > - **物理科学与国家战略工程** 曼哈顿工程、阿波罗计划、[[ARPANET]]、受控核聚变，拓展人类物理生存与算力控制边界
 > - **底层协议与核心计算平台** 万维网、操作系统、去中心化网络架构、底层编译器与大型基础模型
-> - **实质生产率与工业协同系统** 工业自动化流水线、科学计算软件、大型企业级复杂协同系统与全要素生产率提升
+> - **实质生产率与工业协同系统** 工业[[Automaticity|自动化]]流水线、科学计算软件、大型企业级复杂协同系统与全要素生产率提升
 > - **微观生活消费便利优化** 即时网约叫车、餐饮外卖、日用品快速分销与度假民宿预订
 > - **无生命商业拼贴与注意力套利** 换皮手游抽卡、塑料玩具线上炒作、滤镜社交与算法信息流广告
 

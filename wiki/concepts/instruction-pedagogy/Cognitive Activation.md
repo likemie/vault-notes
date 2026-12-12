@@ -8,10 +8,10 @@ aliases:
 summary: "课堂教学中通过具有挑战性的任务设计、认知冲突激发与深层反思引导，促使学生主动建构知识并深化概念理解的教学互动过程。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 39
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 40
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 tags:
   - instruction-pedagogy
   - cognitive-science
@@ -26,6 +26,7 @@ related_concepts:
   - "[[Learning Outcomes]]"
   - "[[Rote Learning]]"
   - "[[Classroom Management]]"
+  - "[[Automaticity]]"
   - "[[Problem Solving]]"
   - "[[Concept Mapping]]"
   - "[[Peer-Supported Learning]]"
@@ -66,7 +67,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-11-24
-updated: 2026-12-05
+updated: 2026-12-12
 ---
 
 ---
@@ -94,7 +95,7 @@ updated: 2026-12-05
 > [!contrast-table|notitle] 概念辨析
 > | 维度 | 认知激活（Cognitive Activation） | [[Classroom Management\|课堂管理]]（Classroom Management） | 机械操练（Rote Practice） |
 > |------|----------------------------------|----------------------------------|---------------------------|
-> | 分析对象 | 学生的认知加工深度与概念重构过程 | 课堂教学的时空秩序与在任务时间 | 程式化解题技能的自动化重复 |
+> | 分析对象 | 学生的认知加工深度与概念重构过程 | 课堂教学的时空秩序与在任务时间 | 程式化解题技能的[[Automaticity\|自动化]]重复 |
 > | 核心机制 | 引发认知冲突、激发多元解法与反思 | 明确规则预期、顺畅过渡与减少干扰 | 刺激-反应连接与程序记忆固化 |
 > | 适用范围 | 高阶概念理解与[[Problem Solving\|复杂问题解决]] | 整体教学活动的组织保障 | 基础事实积累与运算速度训练 |
 

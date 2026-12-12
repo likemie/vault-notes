@@ -9,7 +9,7 @@ aliases:
 summary: "研究者与实践者审视自身角色、背景、偏见与隐性假设如何塑造研究与行动全过程的认识论机制，从现象学哲学根基延伸至行动研究、教育探究反思性（防范活动陷阱）及人机协同分析中的人在回路主体责任。"
 type: concept
 domain: "research-methodology"
-related_count: 106
+related_count: 109
 related_level: 10
 related_stars: "💎💎💎⭐"
 related_color: "#ddd6fe"
@@ -48,6 +48,7 @@ related_concepts:
   - "[[Counseling Effects]]"
   - "[[Scaffolding]]"
   - "[[Didaktik]]"
+  - "[[Automaticity]]"
   - "[[Generative Artificial Intelligence]]"
   - "[[Literature Review]]"
   - "[[Epistemic Agency]]"
@@ -98,6 +99,7 @@ related_methods:
   - "[[Questionnaire]]"
   - "[[Comparative Case Study]]"
   - "[[Case Study]]"
+  - "[[Systematic Review]]"
 related_persons:
   - "[[Alfred Schutz]]"
   - "[[Harold Garfinkel]]"
@@ -129,10 +131,11 @@ related_arguments:
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch31]]"
   - "[[Argument_Larsen_2019_EducSci]]"
   - "[[Argument_Handley_2021_JFDL]]"
+  - "[[Argument_Green_2016_IJRME]]"
 confidence: high
 status: stable
 created: 2026-06-14
-updated: 2026-12-08
+updated: 2026-12-12
 ---
 
 ---
@@ -259,7 +262,7 @@ updated: 2026-12-08
 
 ---
 
-> [!concept-proposition] 命题四｜计算分析与[[Man-Computer Symbiosis|人机协同]]重构了反身性责任，技术自动化凸显了人类研究者与学习者在意义赋予与偏误防范中的[[Meaningful Human Control|人在回路]]主体地位
+> [!concept-proposition] 命题四｜计算分析与[[Man-Computer Symbiosis|人机协同]]重构了反身性责任，技术[[Automaticity|自动化]]凸显了人类研究者与学习者在意义赋予与偏误防范中的[[Meaningful Human Control|人在回路]]主体地位
 > **智能算法时代的[[Meaningful Human Control|人在回路]]方法论审慎** 本命题探讨计算机辅助软件与大语言模型普及背景下，反身性如何演进为防范算法黑箱、保留意义解释权以及在学习中维持认知监控的核心防线。
 
 > [!claim] Cohen et al.
@@ -390,4 +393,4 @@ updated: 2026-12-08
 > - [[Argument_Smith_2026_SPE|Smith (2026)]] — 结合 Downs (2016)、Taczak (2016)、Sommers (2011) 与 Nielsen (2021)，揭示修改与反思在个体认知成长中的阈限地位，确立依托反思性提问支架与[[Alien Intelligence|异己智能]]定位抵御生成式 AI 全流程代劳的防御规程。
 > - [[Argument_Larsen_2019_EducSci|Larsen (2019)]] — 在跨国[[Policy Borrowing|政策借用]]与“[[Learnification|学习化]]”分析中，指出实践者与研究者需保持对国际大坝式测量[[Discourse|话语]]与规训技术的反身性警惕。
 > - [[Argument_Handley_2021_JFDL|Handley and Hastings (2021)]] — 反思质性单[[Case Study|案例研究]]中兼具前任教师、顾问与行政身份的研究者如何抑制实践者介入习惯，并在资料收集与编码中保持研究视角客观性。
-> - [[Argument_Green_2016_IJRME|Green et al. (2016)]] — 提出系统综述的反思性透明原则，要求团队公开信念、背景与方法偏好对选题及综合方法抉择的影响。
+> - [[Argument_Green_2016_IJRME|Green et al. (2016)]] — 提出[[Systematic Review|系统综述]]的反思性透明原则，要求团队公开信念、背景与方法偏好对选题及综合方法抉择的影响。

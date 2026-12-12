@@ -7,7 +7,7 @@ aliases:
 summary: "顺应新质生产力与产业技术革命需求，兼具深厚现场工艺积淀、数字化与智能化工具驾驭能力及跨文化敏捷协作素养的创新型复合工程技术技能人才。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 14
+related_count: 16
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -23,6 +23,7 @@ related_concepts:
   - "[[21st Century Skills and Competencies Discourse]]"
   - "[[General Education]]"
   - "[[Critical Thinking]]"
+  - "[[Automaticity]]"
   - "[[Problem Solving]]"
   - "[[Computer Simulation]]"
   - "[[Industry-Education Integration Community]]"
@@ -35,13 +36,14 @@ related_instruments: []
 related_persons:
   - "[[Wang Yangming]]"
 related_facts:
+  - "[[Gaokao Repetition]]"
   - "[[ASEAN]]"
 related_arguments:
   - "[[Argument_Wang_Liang_Chen_2025_CES]]"
 confidence: medium
 status: draft
 created: 2026-10-22
-updated: 2026-11-03
+updated: 2026-12-12
 ---
 
 ---
@@ -50,7 +52,7 @@ updated: 2026-11-03
 > 新质人才（Emergent Talents）是指契合[[New Quality Productive Forces|新质生产力]]发展需要、兼备专精技术工艺与跨界创新能力的复合型技能人才。在职业技术教育与国际工程协作情境中，其内部特征表现为熟练运用人工智能、数字化工具和前沿装备解决现场工程难题并持续迭代自身技术知识图式；外部特征表现为敏锐洞察产业链重组趋势、自如融入跨文化工作场景并具备工艺流程自主革新能力。[[Argument_Wang_Liang_Chen_2025_CES|(Wang et al., 2025, pp. 299–300)]]
 
 > [!concept-lens] 概念透镜
-> - **含义** 指向在智能制造与全球化产业链中能够完成高复杂度现场决策与技术落地的顶尖现场工程师与数字技术人才。
+> - **含义** 指向在智能制造与全球化产业链中能够完成[[Gaokao Repetition|高复]]杂度现场决策与技术落地的顶尖现场工程师与数字技术人才。
 > - **用途** 克服传统将技术工人窄化为单一重复流水线操作工的局限，为现代职业教育与[[Engineering Education|工程教育]]课程重构提供能力标准。
 > - **边界** 区别于纯基础理论科研学者；新质人才强调技术方案在工程一线的应用转化、现场工艺改进与数字化运维。
 
@@ -75,7 +77,7 @@ updated: 2026-11-03
 ---
 
 > [!feature] 核心要素
-> - **专精工艺与现场决策能力（Specialized Technological Acumen）** 具备现代制造系统、自动化产线或复杂工程装备的现场操作、[[Problem Solving|故障排查]]与参数优化能力。[[Argument_Wang_Liang_Chen_2025_CES|(Wang et al., 2025, p. 300)]]
+> - **专精工艺与现场决策能力（Specialized Technological Acumen）** 具备现代制造系统、[[Automaticity|自动化]]产线或复杂工程装备的现场操作、[[Problem Solving|故障排查]]与参数优化能力。[[Argument_Wang_Liang_Chen_2025_CES|(Wang et al., 2025, p. 300)]]
 > - **数字智能工具集成运用（Digital-Intelligent Tool Integration）** 能够熟练驾驭工业软件、[[Computer Simulation|虚拟仿真]]系统与数据智能辅助工具，实现工程数据的实时分析与反馈。[[Argument_Wang_Liang_Chen_2025_CES|(Wang et al., 2025, p. 300)]]
 > - **跨文化协同与敏捷适应（Cross-Cultural & Agile Adaptability）** 能够适应跨国产能转移多语言、多文化工作情境，参与国际通用技能标准的现场转化。[[Argument_Wang_Liang_Chen_2025_CES|(Wang et al., 2025, pp. 291, 300)]]
 

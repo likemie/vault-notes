@@ -22,6 +22,7 @@ tags:
   - theme/human-agency
 related_concepts:
   - "[[Man-Computer Symbiosis]]"
+  - "[[Automaticity]]"
   - "[[Generative Artificial Intelligence]]"
   - "[[Automation Bias]]"
   - "[[Epistemology]]"
@@ -53,14 +54,14 @@ sources:
 part_of:
 status: active
 created: 2026-09-22
-updated: 2026-10-29
+updated: 2026-12-12
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Jovchevski_2026_PT"
 argument_key: "Argument_Jovchevski_2026_PT"
 argument_display_title: "What is wrong with automation bias?"
 argument_kind: "journal-article"
-argument_related_count: 21
+argument_related_count: 22
 argument_related_level: 2
 argument_related_stars: "⭐⭐"
 argument_related_color: "#dbeafe"
@@ -73,7 +74,7 @@ issuing_organization: ""
 ---
 
 > [!question]
-> 在医疗诊断、军事指挥、航空航天及公共行政等高风险[[Man-Computer Symbiosis|人机协同]]决策情境中，操作者过度依赖自动化或人工智能（[[Generative Artificial Intelligence|Artificial Intelligence]], AI）决策系统的提示，甚至在面对相左证据时仍放弃自主判断，这种[[Automation Bias|自动化偏差]]究竟造成了何种实质性的[[Epistemology|认识论]]、伦理学与道德规范危害？工效学若将其单纯视为认知吝啬或注意力懈怠，是否忽略了更深层的[[Trust Calibration|信任失调]]与权威让渡？如何通过人机交互界面的机制重塑，恢复人类在关键决策中的自主性与道德裁决权？
+> 在医疗诊断、军事指挥、航空航天及公共行政等高风险[[Man-Computer Symbiosis|人机协同]]决策情境中，操作者过度依赖[[Automaticity|自动化]]或人工智能（[[Generative Artificial Intelligence|Artificial Intelligence]], AI）决策系统的提示，甚至在面对相左证据时仍放弃自主判断，这种[[Automation Bias|自动化偏差]]究竟造成了何种实质性的[[Epistemology|认识论]]、伦理学与道德规范危害？工效学若将其单纯视为认知吝啬或注意力懈怠，是否忽略了更深层的[[Trust Calibration|信任失调]]与权威让渡？如何通过人机交互界面的机制重塑，恢复人类在关键决策中的自主性与道德裁决权？
 
 > [!claim] 核心主张
 > 自动化偏差必须根据操作者对矛盾证据的认知卷入状态，严格区分为基于认知吝啬与过失疏忽的弱自动化偏差，以及基于过度信任与[[Epistemic Deference|认识论顺从]]的强自动化偏差。强自动化偏差不仅从程序性信念修正与实质性关系权威两个维度削弱人类操作者的自主能动性，更在高风险情境中将[[Meaningful Human Control|人在回路]]退化为形式化橡皮图章、架空[[Meaningful Human Control|有意义的人类控制]]（Meaningful Human Control, MHC）并背离了不可让渡的道德审思义务。唯有通过反思机器（Reflection Machines, RMs）与反驳型[[Defeater|击败者]]向交互系统注入[[Epistemic Friction|认识论摩擦]]，才能有效实现批判性信任校准并恢复操作者的实质抗辩权。
@@ -157,7 +158,7 @@ issuing_organization: ""
 
 > [!feature] 认知启发式视角的四大核心假定
 > - **警觉性替代（Replacement of Vigilance）** 操作者将系统的提示或沉默作为替代自主多源信息搜集与交叉核验的启发式捷径。
-> - **认知吝啬倾向（Cognitive Miser [[Hypothesis]]）** 人类决策倾向于节省心智努力，在自动化系统协助下自发减少深层信息加工。
+> - **认知吝啬倾向（Cognitive Miser [[Hypothesis]]）** 人类决策倾向于节省心智努力，在[[Automaticity|自动化]]系统协助下自发减少深层信息加工。
 > - **非认识权威驱动** 偏差被解释为有限注意力的分配策略，而非操作者主观认定机器具备超越人类的权威。
 > - **过失疏忽定性（Culpable Negligence）** 在弱自动化偏差中，操作者本可轻易获取反常证据却未去查阅，构成未尽谨慎注意义务的过失。
 

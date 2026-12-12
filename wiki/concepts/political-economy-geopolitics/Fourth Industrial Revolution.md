@@ -7,7 +7,7 @@ aliases:
 summary: "围绕人工智能、区块链和自动化等技术集群构成新一轮社会经济变革的概念，常用于组织技术未来叙事和政策动员。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 14
+related_count: 15
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -25,6 +25,7 @@ related_concepts:
   - "[[Commensuration]]"
   - "[[Epistemology]]"
   - "[[Theory of Knowledge]]"
+  - "[[Automaticity]]"
   - "[[VUCA]]"
   - "[[Causality]]"
 related_theories: []
@@ -39,7 +40,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: '2026-05-10'
-updated: 2026-10-22
+updated: 2026-12-12
 ---
 
 > [!info] 定义
@@ -67,7 +68,7 @@ updated: 2026-10-22
 > - **Schwab 的三维度论证** 速度（velocity）——技术发展以指数级加速；范围（scope）——变革覆盖几乎所有行业；系统影响（systems impact）——涉及企业、产业和社会的全面转型
 > - **Kuhn [[Incommensurability\|不可通约性]]的缺失** 4IR 所描述的技术变革不存在与第三次工业革命的不可[[Commensuration\|通约]]性——算法、数据、连接性都仍在既有数字[[Paradigm\|范式]]内部
 > - **[[Discourse|话语]]包装功能** 以"革命"为名的叙事服务于 WEF 和既有技术-经济权力结构的合法性再生产——Partaken 的批评是：谁说这是革命、为什么说是革命，本身就是 [[Geopolitics of Knowledge\|GPK]] 问题
-> - **4IR 与 [[Single-Case Design\|SCD]] 的耦合** 4IR 话语直接推动了 SCD 的兴起。正是"过去二十年的技术发展和自动化与数据交换的上升趋势——即工业 4.0"促使各国政府和教育机构寻求适应，以保障社会稳定和经济增长([[Argument_Zelinka_2022_SCD_subjectivity\|Zelinka, 2022, p.254]])。SCD 的核心理性——应对未来劳动市场的不确定性和不稳定性——直接源于 4IR 的技术变革叙事。这一耦合被表述为 **[[VUCA]]**（波动性、不确定性、复杂性、模糊性, Hughes, 2018, p.xiv）：4IR 将 VUCA 框定为教育面临的客观环境，SCD 则以"让个体装备必要技能"作为唯一的回应([[Argument_Zelinka_2022_SCD_subjectivity\|Zelinka, 2022, p.264]])
+> - **4IR 与 [[Single-Case Design\|SCD]] 的耦合** 4IR 话语直接推动了 SCD 的兴起。正是"过去二十年的技术发展和[[Automaticity|自动化]]与数据交换的上升趋势——即工业 4.0"促使各国政府和教育机构寻求适应，以保障社会稳定和经济增长([[Argument_Zelinka_2022_SCD_subjectivity\|Zelinka, 2022, p.254]])。SCD 的核心理性——应对未来劳动市场的不确定性和不稳定性——直接源于 4IR 的技术变革叙事。这一耦合被表述为 **[[VUCA]]**（波动性、不确定性、复杂性、模糊性, Hughes, 2018, p.xiv）：4IR 将 VUCA 框定为教育面临的客观环境，SCD 则以"让个体装备必要技能"作为唯一的回应([[Argument_Zelinka_2022_SCD_subjectivity\|Zelinka, 2022, p.264]])
 
 ---
 

@@ -10,10 +10,10 @@ cssclasses:
   - person-page
 nationality: "germany"
 person_region: "germany"
-person_related_count: 29
-person_related_level: 2
-person_related_stars: "⭐⭐"
-person_related_color: "#e0e7ff"
+person_related_count: 36
+person_related_level: 3
+person_related_stars: "💎"
+person_related_color: "#ede9fe"
 born: 1985
 died: ""
 lifespan: "1985–至今"
@@ -28,27 +28,34 @@ related_concepts:
   - "[[Topological Spatialisation]]"
   - "[[Assemblage]]"
   - "[[Data Infrastructure]]"
+  - "[[Datafication of Education]]"
   - "[[Global Education Reform Movement]]"
   - "[[International Education]]"
   - "[[Test-Based Accountability]]"
   - "[[Center of Calculation]]"
+  - "[[Data Literacy]]"
   - "[[Technical Rationality]]"
   - "[[Commensuration]]"
-  - "[[Data Literacy]]"
+  - "[[Automaticity]]"
   - "[[Science and Technology Studies]]"
   - "[[Bureaucracy]]"
+  - "[[Rescaling]]"
   - "[[Governing by Numbers]]"
+  - "[[Alienation]]"
 related_theories: []
 related_methods:
   - "[[Analytic Framework]]"
   - "[[Comparative Case Study]]"
+  - "[[Accounts]]"
   - "[[Expert Interview]]"
   - "[[Case Study]]"
 related_instruments: []
 related_persons:
+  - "[[Steven Lewis]]"
   - "[[Rob Kitchin]]"
-  - "[[Wendy Espeland]]"
 related_facts:
+  - "[[European Education]]"
+  - "[[EDFacts]]"
   - "[[PISA]]"
   - "[[Institute for Educational Quality Improvement]]"
   - "[[Early Warning Indicator System]]"
@@ -56,23 +63,23 @@ related_facts:
   - "[[Institute for Educational Monitoring and Quality Improvement]]"
   - "[[Standing Conference of the Ministers of Education and Cultural Affairs]]"
 related_arguments:
+  - "[[Argument_Beech_2025_CE]]"
   - "[[Argument_Hartong_Forschler_2019_BDS]]"
   - "[[Argument_Hartong_2018_GSE]]"
-  - "[[Argument_Beech_2025_CE]]"
 confidence: high
 status: stable
 created: 2026-09-18
-updated: 2026-12-09
+updated: 2026-12-12
 ---
 
 ---
 
 > [!person-profile] 人物档案
 > - **身份位置** 德国教育社会学与教育治理学者，汉堡联邦国防军大学／赫尔穆特·施密特大学（Helmut Schmidt University Hamburg）人文与社会科学学院教育科学与治理教授。
-> - **核心角色** 欧洲教育数据化与批判性数据研究（Critical Data Studies）领域的代表学者，德国科学基金会（DFG）资助课题“数字化时代治理与教育数据管理”主持人；在教育政策研究中引入拓扑学空间分析与社会-技术网络视角，打破了将数据监测视作客观中立工具的[[Positivism|实证主义]]传统。
-> - **代表贡献** 揭示教育治理中的隐秘数据中介（Hidden Data Mediators）与政策[[Topological Spatialisation|拓扑学重组]]（Topological Re-[[Assemblage]]）；构建州级教育行政机关做数据张力（Doing Data Discrepancies）[[Analytic Framework|分析框架]]；解析美国联邦学校监测基础设施 EDFacts 的日常数据流维系机制，并倡导超越孤立数据集识读的[[Data Infrastructure|数据基础设施]]素养（Data Infrastructure Literacy）。[[Argument_Beech_2025_CE|(Beech et al., 2025, p. 194)]]
+> - **核心角色** [[European Education|欧洲教育]]数据化与批判性数据研究（Critical Data Studies）领域的代表学者，德国科学基金会（DFG）资助课题“数字化时代治理与教育数据管理”主持人；在教育政策研究中引入拓扑学空间分析与社会-技术网络视角，打破了将数据监测视作客观中立工具的[[Positivism|实证主义]]传统。
+> - **代表贡献** 揭示教育治理中的隐秘数据中介（Hidden Data Mediators）与政策[[Topological Spatialisation|拓扑学重组]]（Topological Re-[[Assemblage]]）；构建州级教育行政机关做数据张力（Doing Data Discrepancies）[[Analytic Framework|分析框架]]；解析美国联邦学校监测基础设施 [[EDFacts]] 的日常数据流维系机制，并倡导超越孤立数据集识读的[[Data Infrastructure|数据基础设施]]素养（Data Infrastructure Literacy）。[[Argument_Beech_2025_CE|(Beech et al., 2025, p. 194)]]
 
-> [!citation-card] 哈通论教育数据化监测的社会-技术本质
+> [!citation-card] 哈通论[[Datafication of Education|教育数据化]]监测的社会-技术本质
 > 基于数据的学校监测是一个高度纠缠着政治价值、行政博弈与即兴试错的社会-技术装配，具有多维逻辑、实践与张力；在行政机关做数据的微观实践中，始终贯穿着五维结构性治理张力。[[Argument_Hartong_Forschler_2019_BDS|(Hartong & Förschler, 2019, pp. 1–3)]]
 >
 > *The implementation of data-based school monitoring and leadership in state education agencies appears as a complex entanglement of very different logics, practices and problems, producing both new capabilities and powers.*
@@ -82,7 +89,7 @@ updated: 2026-12-09
 > [!timeline] 生平与职涯
 > - **2000–2010 — 学术训练与实证主义政策审视** 于德国哥廷根大学与汉诺威大学接受社会学、政治学与教育学训练并获博士学位，前期研究聚焦[[Global Education Reform Movement|全球教育改革运动]]（GERM）、标准化教育改革及比较教育治理。
 > - **2011–2016 — 历时追踪与数据中介批判发轫** 在汉诺威大学与科隆大学从事博士后研究，历时考察德国各州在[[PISA|国际学生评估项目]]（PISA）震荡后推进国家教育标准与实证监测的制度演化；2016 年发表专论，剖析教育大数据中隐秘数据中介的技术规制权力。
-> - **2017–至今 — 领衔跨国课题与教育数据基础设施研究拓展** 受聘为汉堡赫尔穆特·施密特大学教授；主持德国科学基金会课题“数字化时代的治理与教育数据管理（HA 7367/2-1）”，深入美德两地州级教育行政中枢开展田野访谈与数字基础设施解剖，并与史蒂文·刘易斯（Steven Lewis）等人合作考察美国联邦学校数据平台 EDFacts 的拓扑治理机制。[[Argument_Beech_2025_CE|(Beech et al., 2025, p. 194)]]
+> - **2017–至今 — 领衔跨国课题与教育数据基础设施研究拓展** 受聘为汉堡赫尔穆特·施密特大学教授；主持德国科学基金会课题“数字化时代的治理与教育数据管理（HA 7367/2-1）”，深入美德两地州级教育行政中枢开展田野访谈与数字基础设施解剖，并与[[Steven Lewis|史蒂文·刘易斯]]（Steven Lewis）等人合作考察美国联邦学校数据平台 EDFacts 的拓扑治理机制。[[Argument_Beech_2025_CE|(Beech et al., 2025, p. 194)]]
 
 ---
 
@@ -94,7 +101,7 @@ updated: 2026-12-09
 >   - **阶段转向** 从传统教育政策分析转向关注数据化背后的制度摩擦与行政组织调适。
 > - **2016–2018 — 隐秘数据中介与教育政策的[[Topological Spatialisation|拓扑学重组]]**
 >   关注商业软件供应商、算法平台与第三方测评机构作为隐秘中介如何跨越地理边界重组教育政策空间；同时指出民族国家等传统尺度依然发挥作用，融入多重尺度与去领土化重组之中，治理权力在变动关系里持续生成或失稳。[[Argument_Beech_2025_CE|(Beech et al., 2025, p. 187)]]
->   - **代表著作** *Between Assessments, Digital Technologies, and Big Data: The Growing Influence of 'Hidden' Data Mediators in Education* (2016); *Towards a topological re-assemblage of education policy? Observing the implementation of performance data infrastructures and ‘Centers of Calculation’ in Germany* (2018)。[[Argument_Hartong_2018_GSE|(Hartong, 2018)]]
+>   - **代表著作** *Between Assessments, Digital Technologies, and Big Data: The Growing Influence of 'Hidden' Data Mediators in Education* (2016); *Towards a topological re-assemblage of education policy? Observing the implementation of performance data infrastructures and ‘[[Center of Calculation|Centers of Calculation]]’ in Germany* (2018)。[[Argument_Hartong_2018_GSE|(Hartong, 2018)]]
 >   - **关键概念／方法** [[Topological Spatialisation]]、[[Center of Calculation]]、[[Data Infrastructure]]、[[Assemblage]]。
 >   - **阶段转向** 引入空间社会学与拓扑学理论，阐释数字网络与计算中心如何使远距离控制与跨尺度政策重组成为可能。
 > - **2019–至今 — 打开监测技术黑箱、联邦数据基础设施与做数据张力批判**
@@ -114,12 +121,12 @@ updated: 2026-12-09
 > > *Data infrastructures enable a [[Topological Spatialisation|Topological Re-Assemblage]] of policy spaces, wherein relation-making, commensuration and calculated proximity replace classical territorial demarcations.*
 
 > [!person-thesis] 主张二｜数字教育治理在行政现实中表现为充满妥协的即兴试凑，治理干预亟需从数据集素养转向数据基础设施素养
-> 哈通将数字教育治理界定为持续变动的社会-技术装配（Socio-Technical [[Assemblage]]），强调算法指标、软件架构与数据库业务规则深嵌政治裁决与规范价值。[[Technical Rationality|技术理性]]承诺的自动化中立在行政现实中常坍缩为充满妥协与修补的即兴试凑过程，行动者必须在五维做数据张力中权衡。因此，公共讨论不能停留在呼吁识读图表和数据集的传统[[Data Literacy|数据素养]]，而应转向能够解释、介入并参与数据生产、存储与分析全链条基础设施的数据基础设施素养。[[Argument_Hartong_Forschler_2019_BDS|(Hartong & Förschler, 2019, pp. 1–3, 10)]]
+> 哈通将数字教育治理界定为持续变动的社会-技术装配（Socio-Technical [[Assemblage]]），强调算法指标、软件架构与数据库业务规则深嵌政治裁决与规范价值。[[Technical Rationality|技术理性]]承诺的[[Automaticity|自动化]]中立在行政现实中常坍缩为充满妥协与修补的即兴试凑过程，行动者必须在五维做数据张力中权衡。因此，公共讨论不能停留在呼吁识读图表和数据集的传统[[Data Literacy|数据素养]]，而应转向能够解释、介入并参与数据生产、存储与分析全链条基础设施的数据基础设施素养。[[Argument_Hartong_Forschler_2019_BDS|(Hartong & Förschler, 2019, pp. 1–3, 10)]]
 >
 > > [!thesis-quote] *Opening the black box of data-based school monitoring* (2019)
 > > 我们完全赞同格雷等学者的主张，公共讨论需要超越传统意义上识读与操作数据集技能的[[Data Literacy|数据素养]]，转向发展所谓的数据基础设施素养，即解释、介入并参与创造、存储和分析数据的更广泛社会-技术基础设施的能力。[[Argument_Hartong_Forschler_2019_BDS|(Hartong & Förschler, 2019, p. 10)]]
 > >
-> > *There is a pressing need for so-called data infrastructure literacy, which is the ability to account for, intervene around and participate in the wider socio-technical infrastructures through which data is created, stored and analysed.*
+> > *There is a pressing need for so-called data infrastructure literacy, which is the ability to [[Accounts|account]] for, intervene around and participate in the wider socio-technical infrastructures through which data is created, stored and analysed.*
 
 ---
 
@@ -132,8 +139,8 @@ updated: 2026-12-09
 
 > [!person-network] 关系网络
 > - **学术研究伙伴** 安妮娜·弗施勒（Annina Förschler） — 赫尔穆特·施密特大学长期研究伙伴与合撰人。
-> - **合作学者** 史蒂文·刘易斯（Steven Lewis） — 合作研究美国联邦学校监测基础设施 EDFacts 的日常数据流与拓扑尺度重构。[[Argument_Beech_2025_CE|(Beech et al., 2025, p. 194)]]
-> - **理论思想渊源** [[Rob Kitchin|罗伯·基钦]]、[[Wendy Espeland|温迪·埃斯佩兰]]、本·威廉姆森（Ben Williamson）、尼尔·塞尔温（Neil Selwyn） — 为其提供数据汇聚体、[[Commensuration|数量通约化]]与批判性数字社会学的理论滋养。
+> - **合作学者** 史蒂文·刘易斯（Steven Lewis） — 合作研究美国联邦学校监测基础设施 EDFacts 的日常数据流与拓扑[[Rescaling|尺度重构]]。[[Argument_Beech_2025_CE|(Beech et al., 2025, p. 194)]]
+> - **理论思想渊源** [[Rob Kitchin|罗伯·基钦]]、温迪·埃斯佩兰、本·威廉姆森（Ben Williamson）、尼尔·塞尔温（Neil Selwyn） — 为其提供数据汇聚体、[[Commensuration|数量通约化]]与批判性数字社会学的理论滋养。
 
 ---
 
@@ -162,7 +169,7 @@ updated: 2026-12-09
 > | [[Commensuration\|通约化]] | 概念 | 揭示去地域化统计同类校对标对地方生活脉络的割裂及引发的文化抵制。 |
 > | [[Test-Based Accountability\|测试问责制]] | 概念 | 阐明高利害接管问责如何诱发数据操控并促成行政科层内部的隔离。 |
 > | [[Institute for Educational Quality Improvement\|教育质量发展研究所]] | 事实 | 剖析 IQB 作为国家计算中心在联邦教育监测中的元治理职能与题库统筹。 |
-> | [[Early Warning Indicator System\|早期预警指标系统]] | 事实 | 解剖早期预警算法工具在基层异化为劝退弱势学生的标签化风险。 |
+> | [[Early Warning Indicator System\|早期预警指标系统]] | 事实 | 解剖早期预警算法工具在基层[[Alienation\|异化]]为劝退弱势学生的标签化风险。 |
 > | [[Massachusetts Department of Elementary and Secondary Education\|马萨诸塞州中小学教育部]]（DESE） | 事实 | 构成其揭开州级教育数据治理黑箱的核心经验考察对象。 |
 > | [[Institute for Educational Monitoring and Quality Improvement\|汉堡教育监测与质量发展研究所]]（IfBQ） | 事实 | 构成其揭开州级教育数据治理黑箱的核心经验考察对象。 |
 > | [[Standing Conference of the Ministers of Education and Cultural Affairs\|常设各州教育与文化部长会议]]（KMK） | 事实 | 构成其考察联邦多级教育监测协调机制的核心制度对象。 |

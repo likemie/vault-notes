@@ -13,7 +13,7 @@ aliases:
 summary: "人机交互、认知心理学与人工智能伦理核心构念，指人类操作人员过度依赖自动化或人工智能决策支持系统的提示（或沉默），甚至在面对相左证据时仍放弃自主判断或忽视矛盾线索的系统性决策偏差。"
 type: concept
 domain: "educational-technology"
-related_count: 30
+related_count: 31
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -24,6 +24,7 @@ tags:
   - theme/human-ai-interaction
   - theme/cognitive-bias
 related_concepts:
+  - "[[Automaticity]]"
   - "[[Man-Computer Symbiosis]]"
   - "[[Generative Artificial Intelligence]]"
   - "[[Trust Calibration]]"
@@ -63,10 +64,10 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-22
-updated: 2026-12-08
+updated: 2026-12-12
 ---
 
-（自动化偏差 / 弱自动化偏差与强自动化偏差）
+（[[Automaticity|自动化]]偏差 / 弱自动化偏差与强自动化偏差）
 
 ---
 

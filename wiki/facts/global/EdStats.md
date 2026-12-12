@@ -12,7 +12,7 @@ subtype: program
 region: global
 fact_region: "global"
 fact_kind: "program"
-fact_related_count: 30
+fact_related_count: 31
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#ede9fe"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Regionness]]"
   - "[[Educational Level]]"
   - "[[Learning Outcomes]]"
+  - "[[Automaticity]]"
   - "[[Performance Indicators]]"
   - "[[Discourse]]"
   - "[[Heterogeneity]]"
@@ -65,7 +66,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-23
-updated: 2026-12-05
+updated: 2026-12-12
 ---
 
 # EdStats
@@ -95,7 +96,7 @@ updated: 2026-12-05
 > - **多源测验深度整合** 将高收入国家主导的国际大型测评（如[[PISA]]、[[TIMSS]]）与全球南方的[[Regionness|区域性]]监测项目（如 [[SACMEQ]]、[[PASEC]]、[[LLECE]]/SERCE）进行指标编码与跨量表嫁接，打破传统区域评估的数据孤岛。[[Argument_Zapp_2017_IJED|(Zapp, 2017, p. 8)]]
 > - **五大维度指标图谱** 涵盖入学机会（Access）、教育完成（Completion）、[[Educational Level|受教育年限]]（Attainment）、[[Learning Outcomes|学习成果]]（Learning）与教育公平（Equity）五大核心支柱，下辖 3,261 项具体测量参数。[[Argument_Zapp_2017_IJED|(Zapp, 2017, p. 7)]]
 > - **交互式数据建模与查询** 开发在线可视化仪表盘、学业预测模拟工具与政策雷达图，支持借款国官员自主开展跨期与跨国横向对标分析。
-> - **开放数据应用程序接口** 依循开放发展战略，提供通用 API 接口，实现与全球学术机构及各级政府管理信息系统的自动化数据交换。
+> - **开放数据应用程序接口** 依循开放发展战略，提供通用 API 接口，实现与全球学术机构及各级政府管理信息系统的[[Automaticity|自动化]]数据交换。
 
 > [!citation-card] 跨国[[Performance Indicators|教育指标]]与多源测验汇聚中枢
 > [[World Bank|世界银行]]的教育统计查询系统（EdStats）整合了来自 242 个国家和经济体的 3,261 项教育指标，全面涵盖入学机会、完成率、受教育年限、学业成果及教育公平等维度。该平台不仅汇集传统的行政统计数据，更将国际学生评估项目（PISA）、国际数学与科学[[Trend Study|趋势研究]]（TIMSS）等国际学业测验，以及南部和东部非洲教育质量监测联合会（SACMEQ）、法语国家教育系统分析项目（PASEC）、拉丁美洲教育质量评估实验室（LLECE/SERCE）等区域测验整合至统一中枢，构建起全球教育成就的统一度量衡。[[Argument_Zapp_2017_IJED|(Zapp, 2017, pp. 7–8)]]

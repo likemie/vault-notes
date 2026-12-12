@@ -9,10 +9,10 @@ aliases:
 summary: "源自亚里士多德实践哲学的核心认识论概念；指在特定道德、教育与工程情境中，个体超越机械规则与算法推演，权衡复杂变量并做出适切行动决断的实践智慧，涵盖课程审议、教师临床判断与产线实验排障手感。"
 type: concept
 domain: "educational-philosophy"
-related_count: 37
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 43
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 tags:
   - theme/educational-philosophy
   - theme/curriculum-instruction
@@ -25,11 +25,13 @@ related_concepts:
   - "[[Curriculum as Process]]"
   - "[[Professional Judgment]]"
   - "[[Epistemology]]"
+  - "[[Automaticity]]"
   - "[[Metacognition]]"
   - "[[Praxis]]"
   - "[[Champ]]"
   - "[[Homework]]"
   - "[[Value Neutrality]]"
+  - "[[Instrumental Rationality]]"
   - "[[Theory of Knowledge]]"
   - "[[Positivism]]"
   - "[[Epistemic Resources]]"
@@ -39,17 +41,20 @@ related_concepts:
   - "[[Tyler Rationale]]"
   - "[[Output-Oriented Governance]]"
   - "[[Creativity]]"
+  - "[[Reflexivity]]"
   - "[[Paradigm]]"
   - "[[Curriculum as Product]]"
   - "[[Tacit Knowledge]]"
   - "[[Problem Solving]]"
 related_theories:
   - "[[Critical Theory]]"
+  - "[[Beyond Synthesis Impact Chain]]"
 related_methods:
   - "[[Experimental Research]]"
   - "[[Meta-analysis]]"
   - "[[Effect Size]]"
   - "[[Practitioner Enquiry]]"
+  - "[[Systematic Review]]"
 related_instruments: []
 related_persons:
   - "[[Aristotle]]"
@@ -63,10 +68,11 @@ related_arguments:
   - "[[Argument_Darwish_2009_Queens]]"
   - "[[Argument_Kratsios_2026_OSTP]]"
   - "[[Argument_Campbell_2026_JPCC]]"
+  - "[[Argument_Green_2016_IJRME]]"
 confidence: high
 status: active
 created: 2026-08-03
-updated: 2026-12-08
+updated: 2026-12-12
 ---
 
 ---
@@ -76,7 +82,7 @@ updated: 2026-12-08
 
 > [!concept-lens] 概念透镜
 > - **含义** 指向在特定情境中洞察核心矛盾、非机械依循规则并做出适切决断的情境化实践理性。
-> - **用途** 帮助教育哲学、课程教学与科技政策研究者理解为何高水平教育探究、名师教学机智与前沿工程排障无法被自动化算法与标准化脚本完全替代。
+> - **用途** 帮助教育哲学、课程教学与科技政策研究者理解为何高水平教育探究、名师教学机智与前沿工程排障无法被[[Automaticity|自动化]]算法与标准化脚本完全替代。
 > - **边界** 不等于抽象永恒的命题科学（Episteme），亦不等于照本宣科的常规工匠操作（Techne）或单纯的认知监控策略（[[Metacognition|元认知]]）。
 
 > [!citation-card] 亚里士多德论实践明智的本质
@@ -109,7 +115,7 @@ updated: 2026-12-08
 
 > [!feature] 核心要素
 > - **高度情境适切性（Situational Attunement）** 实践智慧无法脱离微观现场而独立存在，解题者必须对具体教学课堂、临床诊室或制造车间的细微征兆与多约束边界保持敏锐感知。
-> - **价值导向与责任担当（Value Orientation / Telos）** 审议过程受长远道德善、人类繁荣或系统总体效能的目标牵引，具有明确的规范性伦理立场，区别于[[Value Neutrality|价值中立]]的工具理性算计。[[Argument_Darwish_2009_Queens|(Darwish, 2009, p. 67)]]
+> - **价值导向与责任担当（Value Orientation / Telos）** 审议过程受长远道德善、人类繁荣或系统总体效能的目标牵引，具有明确的规范性伦理立场，区别于[[Value Neutrality|价值中立]]的[[Instrumental Rationality|工具理性]]算计。[[Argument_Darwish_2009_Queens|(Darwish, 2009, p. 67)]]
 > - **非算法即兴审议（Non-algorithmic Deliberation）** 无法通过机械套用现成操作手册或线性公式来替代决策，强调面对异常扰动时的临场调优与权衡取舍。[[Argument_Darwish_2009_Queens|(Darwish, 2009, p. 68)]]
 > - **深层默会经验内化（Tacit Know-how Integration）** 深植于长期具身实践中积累的“手感”、“眼力”与模式识别直觉，难以完全用文字或代码进行形式化编码。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 47, 56)]]
 
@@ -184,7 +190,7 @@ updated: 2026-12-08
 > - [[Argument_Campbell_2026_JPCC\|Campbell et al. (2026)]] — 批判超国家循证体系以量化因果标准边缘化教师实践智慧的认识等级制，提出确立实践智慧合法性与认识论正义的包容性生态主张（pp. 347–350）。
 > - [[Argument_Darwish_2009_Queens|Darwish (2009)]] — 系统考证了[[Aristotle|亚里士多德]]实践明智（Phronesis）在斯滕豪斯过程模式与 [[Theory of Knowledge|TOK]] 课程对话审议中的[[Epistemology|认识论]]功能。
 > - [[Argument_Kratsios_2026_OSTP|Kratsios (2026)]] — 白宫科技政策办公室战略报告，将熟练技师与工程师在现场排障与实验装置建造中的实践智慧，确立为国家创新公地与[[Engineering Education|工程教育]]不可分割的基石。
-> - [[Argument_Green_2016_IJRME|Green et al. (2016)]] — 主张将系统综述的严谨程序与实践智慧的灵活性和反思性相结合，提出超越综合影响链以弥合研究与实践落差。
+> - [[Argument_Green_2016_IJRME|Green et al. (2016)]] — 主张将[[Systematic Review|系统综述]]的严谨程序与实践智慧的灵活性和[[Reflexivity|反思性]]相结合，提出[[Beyond Synthesis Impact Chain|超越综合影响链]]以弥合研究与实践落差。
 
 ---
 

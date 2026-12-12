@@ -14192,6 +14192,7 @@
     "John Hattie (2009)": "John Hattie, 2009",
     "John Hattie (2010)": "John Hattie, 2010",
     "John Hattie (2011)": "John Hattie, 2011",
+    "John Hattie (2018)": "John Hattie, 2018",
     "John Hattie, 1992": "John Hattie, 1992",
     "John Hattie, 2003": "John Hattie, 2003",
     "John Hattie, 2005": "John Hattie, 2005",
@@ -14199,6 +14200,7 @@
     "John Hattie, 2009": "John Hattie, 2009",
     "John Hattie, 2010": "John Hattie, 2010",
     "John Hattie, 2011": "John Hattie, 2011",
+    "John Hattie, 2018": "John Hattie, 2018",
     "John Hatties Meta-Metaanalyse Visible Learning (2009)": "John Hatties Meta-Metaanalyse Visible Learning, 2009",
     "John Hatties Meta-Metaanalyse Visible Learning, 2009": "John Hatties Meta-Metaanalyse Visible Learning, 2009",
     "John Hobson (2007)": "John Hobson, 2007",
@@ -39617,7 +39619,7 @@
       "seen_in": [
         "wiki/theories/learning-science-cognitive-science/ACT-R.md"
       ],
-      "title": ""
+      "title": "Implications of the ACT-R learning theory: No magic bullets"
     },
     "Anderson & Shannon, 1988": {
       "aliases": [
@@ -39809,7 +39811,7 @@
       "seen_in": [
         "wiki/theories/learning-science-cognitive-science/ACT-R.md"
       ],
-      "title": ""
+      "title": "ACT: A Simple Theory of Complex Cognition"
     },
     "Anderson, 2001": {
       "aliases": [
@@ -77894,7 +77896,7 @@
       "seen_in": [
         "wiki/methods/quantitative/Knowledge Tracing.md"
       ],
-      "title": ""
+      "title": "Knowledge tracing: Modeling the acquisition of procedural knowledge"
     },
     "Corbett & Drewett, 2004": {
       "aliases": [
@@ -122279,6 +122281,7 @@
         "wiki/concepts/learning-science-cognitive-science/Educational Neuroscience.md",
         "wiki/concepts/learning-science-cognitive-science/Spaced Practice.md",
         "wiki/concepts/learning-science-cognitive-science/Study Skills Programs.md",
+        "wiki/facts/australia/Science of Learning Research Centre.md",
         "wiki/facts/new-zealand/Visible Learning Meta-X.md",
         "wiki/persons/new-zealand/John Hattie.md"
       ],
@@ -122855,7 +122858,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md",
-        "wiki/concepts/educational-psychology/IKEA Effect.md"
+        "wiki/concepts/educational-psychology/IKEA Effect.md",
+        "wiki/concepts/learning-science-cognitive-science/Automaticity.md"
       ],
       "title": "可见的学习与学习科学"
     },
@@ -137380,6 +137384,21 @@
       ],
       "title": ""
     },
+    "John Hattie, 2018": {
+      "aliases": [
+        "John Hattie, 2018",
+        "John Hattie (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "John Hattie, 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/learning-science-cognitive-science/Automaticity.md"
+      ],
+      "title": ""
+    },
     "John Hatties Meta-Metaanalyse Visible Learning, 2009": {
       "aliases": [
         "John Hatties Meta-Metaanalyse Visible Learning, 2009",
@@ -140659,7 +140678,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md"
+        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md",
+        "wiki/facts/australia/Science of Learning Research Centre.md"
       ],
       "title": "From the laboratory to the classroom: Translating science of learning for teachers"
     },
@@ -165237,7 +165257,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md"
+        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md",
+        "wiki/facts/australia/Science of Learning Research Centre.md"
       ],
       "title": "Partnering to learn: A collaborative approach to research translation for educators and researchers"
     },
@@ -194312,7 +194333,7 @@
       "seen_in": [
         "wiki/theories/learning-science-cognitive-science/ACT-R.md"
       ],
-      "title": ""
+      "title": "Practice and forgetting effects on vocabulary memory: An activation-based model of the spacing effect"
     },
     "Pawk, 2003": {
       "aliases": [
@@ -221267,6 +221288,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Beech_2025_CE.md",
         "wiki/concepts/comparative-education/Cognitive Infrastructures.md",
         "wiki/concepts/comparative-education/Synthetic Governance.md",
         "wiki/concepts/sociology-of-education/Epistemic Infrastructure.md",
@@ -238422,7 +238444,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md"
+        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md",
+        "wiki/facts/australia/Science of Learning Research Centre.md"
       ],
       "title": "Strong Beginnings"
     },
@@ -255659,7 +255682,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md"
+        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md",
+        "wiki/concepts/learning-science-cognitive-science/Automaticity.md"
       ],
       "title": "另类事实:知识及其敌人"
     },

@@ -5,7 +5,7 @@ aliases:
 summary: "教师系统组织课堂学习环境的综合机制，涵盖时间在任务利用、积极行为预期、规则常规、非惩罚性重定向与支持性学习文化。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 54
+related_count: 58
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -17,11 +17,13 @@ tags:
   - metax
 related_concepts:
   - "[[Student-Teacher Relationship]]"
+  - "[[Study Abroad]]"
   - "[[Feedback]]"
   - "[[Operationalization]]"
   - "[[Structured Teaching]]"
   - "[[Cognitive Shifting]]"
   - "[[Direct Instruction]]"
+  - "[[Automaticity]]"
   - "[[Learning Progression]]"
   - "[[Construct]]"
   - "[[Paradigm]]"
@@ -58,6 +60,7 @@ related_methods:
   - "[[Meta-meta-analysis]]"
   - "[[Inter-Rater Reliability]]"
   - "[[Comparative Meta-synthesis]]"
+  - "[[Effect Size]]"
 related_instruments:
   - "[[Teach Classroom Observation Tool]]"
 related_persons:
@@ -67,6 +70,7 @@ related_persons:
   - "[[John Hattie]]"
 related_facts:
   - "[[World Bank]]"
+  - "[[Science Foundation Ireland]]"
 related_arguments:
   - "[[Argument_Håkansson_2015_TT]]"
   - "[[Argument_WorldBank_2019_Teach]]"
@@ -79,7 +83,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-22
-updated: 2026-12-08
+updated: 2026-12-12
 ---
 
 > [!def] Classroom Management
@@ -93,7 +97,7 @@ updated: 2026-12-08
 > - **边界** 区别于以惩戒和威慑为核心的消极纪律管束；同时不局限于特定教学法序列，渗透于全班讲授、小组协作与个别学习等多元组织形式中。
 
 > [!citation-card] Håkansson 对宽课堂管理机制的界定
-> 课堂管理涵盖维持秩序之外的一组更宽的课堂学习组织机制，包括时间使用、目标说明、活动组织、理解检查、反馈、学习气氛与支持性关系，目的是让教学过程更有结构并服务学生学习。研究支持的是教师以清晰、可见、支持性的方式组织学习，同时保留学生参与、动机和逐步发展的自我调节空间。[[Argument_Håkansson_2015_TT\|(Håkansson, 2015a, pp. 591–595)]]
+> 课堂管理涵盖维持秩序之外的一组更宽的课堂学习组织机制，包括时间使用、目标说明、活动组织、理解检查、反馈、学习气氛与支持性关系，目的是让教学过程更有结构并服务学生学习。研究支持的是教师以清晰、可见、支持性的方式组织学习，同时保[[Study Abroad|留学]]生参与、动机和逐步发展的自我调节空间。[[Argument_Håkansson_2015_TT\|(Håkansson, 2015a, pp. 591–595)]]
 >
 > *Classroom management is not mere disciplinary control or silencing students, but a wider set of mechanisms for organizing learning: time use, goal clarity, activity organization, [[Feedback]], and supportive teacher-student relationships.*
 
@@ -115,7 +119,7 @@ updated: 2026-12-08
 > | **核心取向** | 组织时空、明确常规、正向引导与支持学习 | 教师主导下有组织的宏观教学方针 | 按照标准序列分步示范与操练的教学模式 | 维持表面安静、制止违规与防范混乱 |
 > | **教师角色** | 环境组织者、常规示范者与积极引导者 | 讲台上的核心组织者与知识传授者 | 教学流程主导者与行为示范建模者 | 规则监督者、违纪纠错者与惩处执行者 |
 > | **主要机制** | 在任务时间最大化、平稳过渡与温和重定向 | 明确大纲目标、统一节奏与课堂秩序控制 | 高频快速提问、小步子操练与即时反馈 | 规章警戒、点名批评、扣分惩戒与体罚威慑 |
-> | **学生状态** | 明晰预期、获得安全感并发展自律意识 | 步调一致听讲、按部就班完成指定任务 | 按照指令高频响应与熟练度自动化操练 | 处于被动受控状态，容易滋生焦虑与隐性抵抗 |
+> | **学生状态** | 明晰预期、获得安全感并发展自律意识 | 步调一致听讲、按部就班完成指定任务 | 按照指令高频响应与熟练度[[Automaticity\|自动化]]操练 | 处于被动受控状态，容易滋生焦虑与隐性抵抗 |
 
 ---
 
@@ -149,8 +153,8 @@ updated: 2026-12-08
 > [!claim] [[Argument_Koller_2014_WhatWorks|Köller (2014)]]
 > **最小化干扰与保障在任务时间确立教学基准维度** 柯勒（[[Argument_Koller_2014_WhatWorks|Köller, 2014]]）指出，有效班级管理是[[Surface and Deep Learning|深层学习]]发生的基础保障，与[[Cognitive Activation|认知激活]]、[[Constructive Support|建设性支持]]共同构成课堂[[Three Basic Dimensions of Teaching Quality|教学质量三大基准维度]]（[[Three Basic Dimensions of Teaching Quality]]）。其实质在于系统统筹预防性规则、过程监控与平稳环节过渡，最大限度减少秩序干扰，将名义教学时间高效转化为学生实质性的在任务学习时间（[[Time on Task]]）。[[Meta-analysis|元分析]]证据确立班级管理具备稳健促学效应，证明秩序井然的教学节奏是学科教学达成高成效的必要支撑。[[Argument_Koller_2014_WhatWorks\|(Köller, 2014, pp. 34–35)]]
 
-> [!claim] Kremers, T.; [[Robert Marzano|Marzano, R. J.]]
-> **高主导性与高合作性统一并保障合作学习三步结构** 克雷默斯指出，良好的课堂管理表现为学习小组组织有序，教师能够及早识别潜在行为问题并妥善应对，从而明显减少课堂干扰。结合[[Robert Marzano|马扎诺（Robert J. Marzano）]]的研究框架，优良课堂管理除依托良好的[[Student-Teacher Relationship|师生关系]]外，还取决于两项关键要素的协同：一是**高主导性（hohe Dominanz）**，即学习目的清晰明确且教师提供有力引领；二是**高合作性（hohe Kooperation）**，即关切他人需求与意见并愿作为团队一员协同合作。缺少这些要素，[[Cooperative Learning|合作学习]]中“个体—同伴—小组”三步学习便难以有效开展。[[Argument_Kremers_2014_CooperativeLearning|(Kremers, 2014, pp. 86–87)]]
+> [!claim] Kremers, T.; [[Robert Marzano|Marzano, R.]] J.
+> **高主导性与高合作性统一并保障[[Cooperative Learning|合作学习]]三步结构** 克雷默斯指出，良好的课堂管理表现为学习小组组织有序，教师能够及早识别潜在行为问题并妥善应对，从而明显减少课堂干扰。结合马扎诺（Robert J. Marzano）的研究框架，优良课堂管理除依托良好的[[Student-Teacher Relationship|师生关系]]外，还取决于两项关键要素的协同：一是**高主导性（hohe Dominanz）**，即学习目的清晰明确且教师提供有力引领；二是**高合作性（hohe Kooperation）**，即关切他人需求与意见并愿作为团队一员协同合作。缺少这些要素，[[Cooperative Learning|合作学习]]中“个体—同伴—小组”三步学习便难以有效开展。[[Argument_Kremers_2014_CooperativeLearning|(Kremers, 2014, pp. 86–87)]]
 
 ---
 
@@ -277,10 +281,10 @@ updated: 2026-12-08
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Håkansson_2015_TT|Håkansson (2015a)]] — 基于[[Comparative Meta-synthesis|比较性元综合]]系统阐释宽课堂管理内涵，揭示其对弱势群体的补偿性功能及防范消极纪律惩戒[[Discourse|话语]]。
 > - [[Argument_WorldBank_2019_Teach|World Bank Group (2019)]] — 确立大规模[[Classroom Observation|课堂观察]]中在任务时间快照与积极行为预期的行为锚定评定规程，严禁体罚与语言羞辱。
-> - [[Argument_Laursen_2015_Paideia|Laursen (2015)]] — 结合丹麦国家社会科学研究所（SFI）大规模实证调查，证实清晰一致的课堂管理是提升[[Academic Achievement|学业成绩]]的关键支撑。
+> - [[Argument_Laursen_2015_Paideia|Laursen (2015)]] — 结合丹麦国家社会科学研究所（[[Science Foundation Ireland|SFI]]）大规模实证调查，证实清晰一致的课堂管理是提升[[Academic Achievement|学业成绩]]的关键支撑。
 > - [[Argument_Kalmendal_2025_PsyArXiv|Kalmendal et al. (2025)]] — 专家德尔菲评审确立课堂管理为现实相关度最高的前 3 项核心教学实践之一（$M=4.75$），为破除超级证据库外围不可控因素干扰、聚焦微观课堂干预提供实证判据。
 > - [[Argument_Koller_2014_WhatWorks|Köller (2014)]] — 结合德语区实证教育研究与[[John Hattie|哈蒂]]数据，阐明有效班级管理是教学三大基准维度之一，能显著提升在任务时间并减少干扰（$d=0.52$）。
 > - [[Argument_Kremers_2014_CooperativeLearning|Kremers (2014)]] — 以高主导性与高合作性及早期行为干预剖析课堂管理，阐明其对[[Cooperative Learning|合作学习]]“个体—同伴—小组”运作的前置保障（pp. 85–87）。
 > - [[Argument_Meyer_2014_InterpretingData|Meyer (2014, pp. 124–125)]] — 重审《可见的学习》表层与深层变量分类，将贯通一致的班级管理归为高效应表层特征并讨论分类边界。
-> - [[Argument_Hattie_Hamilton_2020_Corwin|Hattie and Hamilton (2020b)]] — 追踪四版数据库效应量回落（$0.52 \to 0.35$，纳入 Korpershoek et al., 2016 的 $d = 0.17$），提示需拆解具体有效成分（p. 18）。
+> - [[Argument_Hattie_Hamilton_2020_Corwin|Hattie and Hamilton (2020b)]] — 追踪四版数据库[[Effect Size|效应量]]回落（$0.52 \to 0.35$，纳入 Korpershoek et al., 2016 的 $d = 0.17$），提示需拆解具体有效成分（p. 18）。
 

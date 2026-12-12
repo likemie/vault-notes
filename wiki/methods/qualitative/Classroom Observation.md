@@ -10,9 +10,9 @@ summary: "研究者或评价者深入真实或录制的课堂教学现场，依�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 58
-method_related_level: 5
-method_related_stars: "💎⭐⭐"
+method_related_count: 60
+method_related_level: 6
+method_related_stars: "💎💎"
 method_related_color: "#dbeafe"
 cssclasses:
   - method-manual
@@ -53,6 +53,7 @@ related_concepts:
   - "[[Construct]]"
   - "[[Learning Crisis]]"
   - "[[Pedagogical Hybridity]]"
+  - "[[Automaticity]]"
   - "[[Reliability]]"
   - "[[Proxies for Learning]]"
 related_theories: []
@@ -87,10 +88,11 @@ related_arguments:
   - "[[Argument_WorldBank_2019_Teach]]"
   - "[[Argument_Hattie_Hamilton_2020_AsGoodAsGold]]"
   - "[[Argument_Hogan_2013_ROE]]"
+  - "[[Argument_Hattie_Hamilton_2018_Corwin]]"
 confidence: high
 status: active
 created: 2026-10-15
-updated: 2026-12-08
+updated: 2026-12-12
 ---
 
 ---
@@ -196,5 +198,5 @@ updated: 2026-12-08
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_WorldBank_2019_Teach|World Bank Group (2019)]] — 研制并验证开源标准化教学观察工具 Teach，确立双段独立观察与低推论时间快照加高推论行为评定的双轨技术架构。
 > - [[Argument_Hogan_2013_ROE|Hogan et al. (2013)]] — 结合课堂观察规程对新加坡 31 所中学 105 节中三数学与英语课堂进行高精度全覆盖观察与微观话语编码，实证检验[[Pedagogical Hybridity|教学杂糅]]、任务复杂性与师生对话结构（pp. 88–90）。
-> - [[Argument_Hattie_Hamilton_2018_Corwin|Hattie and Hamilton (2018)]] — 剖析高推论课堂观察面临的代理困境、可见域局限与四类认知偏误，援引 MET 项目分歧率数据并主张转向自动化频次编码与同伴发展性观察（pp. 27–36）。
+> - [[Argument_Hattie_Hamilton_2018_Corwin|Hattie and Hamilton (2018)]] — 剖析高推论课堂观察面临的代理困境、可见域局限与四类认知偏误，援引 MET 项目分歧率数据并主张转向[[Automaticity|自动化]]频次编码与同伴发展性观察（pp. 27–36）。
 > - [[Argument_Hattie_Hamilton_2020_AsGoodAsGold|Hattie and Hamilton (2020a)]] — 区分二元/频次观察与整体质量评定的[[Reliability|信度]]边界，援引 MET 项目揭示四类认知偏误及课堂观察作为[[Proxies for Learning|学习代理指标]]的局限（pp. 12–15）。

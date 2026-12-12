@@ -11,7 +11,7 @@ subtype: policy
 region: us
 fact_region: "us"
 fact_kind: "policy"
-fact_related_count: 40
+fact_related_count: 41
 fact_related_level: 4
 fact_related_stars: "💎⭐"
 fact_related_color: "#dbeafe"
@@ -39,6 +39,7 @@ related_concepts:
   - "[[Apprenticeship]]"
   - "[[Community College Strategic Anchoring]]"
   - "[[Big Science]]"
+  - "[[Automaticity]]"
   - "[[Megascience Installations]]"
   - "[[Innovation Hub]]"
   - "[[Focused Research Organization]]"
@@ -73,7 +74,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-07
-updated: 2026-11-15
+updated: 2026-12-12
 ---
 
 ---
@@ -128,7 +129,7 @@ updated: 2026-11-15
 > [!policy-design] 2028 财年联邦研发九大优先序矩阵（[[Argument_Kratsios_2026_OSTP|Kratsios, 2026, p. 86]]）
 > 1. **重新平衡研发组合** 重点向基础科学、物理学、材料科学与重工程倾斜；
 > 2. **推进国家重[[Big Science|大科学]]技术使命** 聚焦清洁基荷能源、微电子制造与关键生物医药；
-> 3. **依托 AI 与新兴技术加速科研** 推进科学基础模型与自动化实验室落地；
+> 3. **依托 AI 与新兴技术加速科研** 推进科学基础模型与[[Automaticity|自动化]]实验室落地；
 > 4. **全面开放研发基础设施** 降低初创企业与高校使用国家[[Megascience Installations|大科学装置]]的门槛；
 > 5. **将技术突破转化为区域生态** 建设与地方制造业紧密锚定的区域[[Innovation Hub|创新中心]]；
 > 6. **试验新型资助机制与机构模型** 广泛资助[[Focused Research Organization|聚焦研究组织]]（FRO）与 X 实验室；

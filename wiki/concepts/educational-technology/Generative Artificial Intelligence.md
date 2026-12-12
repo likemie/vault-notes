@@ -9,7 +9,7 @@ aliases:
 summary: "基于大语言模型与多模态生成架构的认知中介与通用目的技术；在教育中重构人机知识确证分工，其促学成效取决于教学脚手架、评价性判断的自主维系与生产性认识论摩擦；在国家战略与地缘竞争中涌现出通用人工智能火花并引发软硬件层级逆转，成为决定21世纪大国均势与算法威慑的核心软件中枢。"
 type: concept
 domain: "educational-technology"
-related_count: 155
+related_count: 158
 related_level: 15
 related_stars: "💎💎💎💎💎"
 related_color: "#ddd6fe"
@@ -24,6 +24,7 @@ tags:
   - theme/geopolitics
   - metax
 related_concepts:
+  - "[[Automaticity]]"
   - "[[Boundary Object]]"
   - "[[Artificial General Intelligence]]"
   - "[[AI Deterrence]]"
@@ -52,6 +53,7 @@ related_concepts:
   - "[[Dialogue in Education]]"
   - "[[Working Memory]]"
   - "[[Zone of Proximal Development]]"
+  - "[[Student Attitude]]"
   - "[[Primary and Secondary Documents]]"
   - "[[Epistemic Deference]]"
   - "[[Discourse]]"
@@ -147,6 +149,7 @@ related_instruments:
 related_persons:
   - "[[Socrates]]"
   - "[[Sébastien Bubeck]]"
+  - "[[Edmund Burke]]"
   - "[[Alan C. K. Cheung]]"
   - "[[Chin-Chung Tsai]]"
   - "[[Alexander Karp]]"
@@ -188,13 +191,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-01
-updated: 2026-11-15
+updated: 2026-12-12
 ---
 
 > [!def] Generative Artificial Intelligence
 > 生成式人工智能（Generative Artificial Intelligence, GenAI）指以 Transformer、自回归大语言模型（Large Language Model, LLM）及多模态扩散模型（Diffusion Models）为基础架构，能够依据自然语言提示（Prompts）动态生成连贯文本、程序代码、多维图像、音视频及复杂合成制品的计算技术系统。
 > 
-> 在学习科学视角下，生成式 AI 不仅是一项自动化内容生产工具，更是嵌入在分布式认知网络中的**交互式认知中介、对话伙伴与[[Boundary Object\|边界对象]]**；在国家战略与地缘竞争视角下，前沿生成式模型展现出逼近人类复杂推理的[[Artificial General Intelligence|通用人工智能]]（AGI）火花，推动战争中枢从传统物理动能装备向以敏捷软件与算法为核心的[[AI Deterrence|人工智能威慑]]发生历史性转移。[[Argument_Li_2026_CEAI\|(Li et al., 2026, pp. 1–3)]]; [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch02|(Karp & Zamiska, 2025, pp. 18–21, 27–28)]]; [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch04|(Karp & Zamiska, 2025, pp. 44–46)]]
+> 在学习科学视角下，生成式 AI 不仅是一项[[Automaticity|自动化]]内容生产工具，更是嵌入在分布式认知网络中的**交互式认知中介、对话伙伴与[[Boundary Object\|边界对象]]**；在国家战略与地缘竞争视角下，前沿生成式模型展现出逼近人类复杂推理的[[Artificial General Intelligence|通用人工智能]]（AGI）火花，推动战争中枢从传统物理动能装备向以敏捷软件与算法为核心的[[AI Deterrence|人工智能威慑]]发生历史性转移。[[Argument_Li_2026_CEAI\|(Li et al., 2026, pp. 1–3)]]; [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch02|(Karp & Zamiska, 2025, pp. 18–21, 27–28)]]; [[Argument_Karp_Zamiska_2025_Technological_Republic_Ch04|(Karp & Zamiska, 2025, pp. 44–46)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 指具有开放上下文理解与概率性合成表征能力的智能中介技术，重塑了知识检索、表征[[Externalization|外化]]、人机认知劳动力分工以及国家战略防务的指挥中枢。
@@ -262,7 +265,7 @@ updated: 2026-11-15
 > - **共生学习伙伴关系与共享[[Epistemic Agency\|认识主体性]]（Symbiotic Learning Partnership & Shared Epistemic Agency）** 将生成式 AI 确立为与学习者协同构建知识的共生伙伴；认识主体性在人机协作网络中动态分布，由人类把控探究目标、设计引导提示并实施证据裁决。[[Argument_Wu_2025_ER\|(Wu et al., 2025, pp. 358–360)]]
 > - **提示词工程与对话式[[Scaffolding\|认知脚手架]]（Prompt Scaffolding）** 将自然语言提示作为人机交互与思维[[Externalization\|外化]]的界面，通过[[Role-playing\|角色扮演]]（Role-playing）与[[Chain-of-Thought Prompting\|思维链]]（Chain of Thought, CoT）提示指令，动态调整技术对[[Zone of Proximal Development\|最近发展区]]的支持力度。[[Argument_Liu_2026_CHBR\|(Liu et al., 2026, pp. 2, 10)]]; [[Argument_Wu_2025_ER\|(Wu et al., 2025, pp. 362–365)]]
 > - **认知放大与[[Cognitive Offloading\|认知卸载]]的动态张力（Amplification vs. Offloading）** 既能剥离机械性外在负荷以释放[[Working Memory\|工作记忆]]投入高阶推理（认知放大），又极易因表面语义流畅性诱发心智怠惰与深度思考外包（有害卸载）。[[Argument_Li_2026_CEAI\|(Li et al., 2026, pp. 10–11)]]
-> - **[[Epistemological Vigilance\|认识论警觉]]与多源[[Triangulation\|三角互证]]（Epistemic Vigilance）** 学习者必须建立对抗模型幻觉与偏见的批判性怀疑态度，将 AI 生成内容与[[Primary and Secondary Documents\|一手文献]]、教师点拨及同伴评议进行多源三角核验。[[Argument_Li_2026_CEAI\|(Li et al., 2026, p. 11)]]; [[Argument_RoyalSociety_2026_ScienceForSociety_Ch01\|(The Royal Society, 2026, pp. 34–36)]]; [[Argument_Wu_2025_ER\|(Wu et al., 2025, p. 361)]]
+> - **[[Epistemological Vigilance\|认识论警觉]]与多源[[Triangulation\|三角互证]]（Epistemic Vigilance）** 学习者必须建立对抗模型幻觉与偏见的批判性怀疑[[Student Attitude|态度]]，将 AI 生成内容与[[Primary and Secondary Documents\|一手文献]]、教师点拨及同伴评议进行多源三角核验。[[Argument_Li_2026_CEAI\|(Li et al., 2026, p. 11)]]; [[Argument_RoyalSociety_2026_ScienceForSociety_Ch01\|(The Royal Society, 2026, pp. 34–36)]]; [[Argument_Wu_2025_ER\|(Wu et al., 2025, p. 361)]]
 > - **协助形态分层与[[Evaluative Judgement\|评价性判断]]边界（Assistance Stratification & Evaluative Judgement）** 将人机交互划分为工具型协助（低风险机械执行）、承载型协助（中等风险结构初稿）与承载判断型协助（高风险评价委托），明确指出认知风险在于承载判断型协助对评价性判断（Evaluative Judgement）的算法置换，有别于使用频次。[[Argument_Du_Yuan_2026_AIS\|(Du & Yuan, 2026, pp. 3–5)]]
 > - **四重社会技术中介路径（Sociotechnical Mediation Pathways）** 通过流畅权威性、无摩擦委托、不透明综合与制度化依赖四条交织路径塑造学习者的认识习惯，将界面便利性转化为隐蔽的[[Epistemic Deference|认知顺从]]。[[Argument_Du_Yuan_2026_AIS\|(Du & Yuan, 2026, pp. 4–7)]]
 > - **多模态人机共建与学科评价标准支架（Multimodal Co-construction & Disciplinary Criteria Scaffolding）** 在 K-12 科学探究与课程实践中，学习者结合大语言模型与图像生成工具共建图文结合的多模态制品。学科领域的显性评价标准（如相关性、因果叙事、概念框架、适切表征水平）充当了关键的认知支架，引导学生穿透 AI 生成的流畅童话叙事与静态图像表象，实施微观[[Discourse|话语]]审问与提示词迭代重构。[[Argument_Han_Gutierez_2026_IJSE\|(Han & Gutierez, 2026, pp. 11–18)]]
@@ -275,7 +278,7 @@ updated: 2026-11-15
 > - **[[Alien Intelligence|异己智能]]定位与思维步骤全外显教学防御（Alien Intelligence & Showing Steps Protocol）** 确立防范[[Formative Epistemic Injustice|成长性认识不正义]]的双重教学防御战线：其一是在认知表征上打破拟人化共情幻想，将大语言模型严格定位于欠缺具身生活经验与伦理关怀的异己智能（Alien Intelligence），引导学生开展反向修辞审问与批判性纠偏；其二是在评价机制上推行思维步骤全透明外显（Showing Steps），强制要求提交构思笔记、草稿演变轨迹与查错日志，将评价重心彻底从终稿语言表象转向真实的认知论证过程。[[Argument_Smith_2026_SPE\|(Smith, 2026, pp. 9–14)]]
 > - **[[Artificial General Intelligence|通用人工智能]]火花与多模态空间常识（Sparks of AGI & Multimodal Commonsense Reasoning）** 万亿参数大模型展现出跨模态模式识别与物理常识隐空间表征（如[[Sébastien Bubeck|塞巴斯蒂安·布贝克]]等人开展的 3D 空间立体堆叠与 TikZ 独角兽代码绘制），打破了人类在心智、[[Creativity|创造力]]与复杂推理领域的历史垄断。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch02|(Karp & Zamiska, 2025, pp. 18–21)]]
 > - **软件世纪与软硬件支配关系的根本颠覆（Software-Hardware Hierarchy Inversion）** 在国家防务与高维博弈中，生成式大模型与算法提升为全域感知、多模态情报解算与杀伤链分派的指挥中枢，动能物理硬件（战机、坦克、舰艇）降维成为执行软件决策的消耗性载体。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch04|(Karp & Zamiska, 2025, pp. 44–46)]]
-> - **分布式计算基础与大学前竞争开源基础设施（Distributed Computing & Open-source AI Infrastructure）** 生成式 AI 模型（如 ChatGPT 等基础大模型）的百亿/千亿级参数训练与高并发推理，不仅依赖深度学习算法，更深植于大学前竞争[[University-Industry Collaboration|产学合作]]孕育的分布式系统。加州大学伯克利分校（UC Berkeley）联合实验室（从 [[Universal Parallel Computing Research Centers|UPCRC]] 到 AMPLab、RISELab）研发的 Apache Spark 与 Ray（高性能分布式 AI 调度执行框架），直接演进为支撑 OpenAI 训练与调度超大规模生成式模型的关键工业算力基础，证明了大学长期基础探索对现代生成式人工智能产业的底层支撑功能。[[Argument_Ramming_2025_CorporateSupport|(Ramming, 2025, p. 232)]]
+> - **分布式计算基础与大学前竞争开源基础设施（Distributed Computing & Open-source AI Infrastructure）** 生成式 AI 模型（如 ChatGPT 等基础大模型）的百亿/千亿级参数训练与高并发推理，不仅依赖深度学习算法，更深植于大学前竞争[[University-Industry Collaboration|产学合作]]孕育的分布式系统。加州大学[[Edmund Burke|伯克]]利分校（UC Berkeley）联合实验室（从 [[Universal Parallel Computing Research Centers|UPCRC]] 到 AMPLab、RISELab）研发的 Apache Spark 与 Ray（高性能分布式 AI 调度执行框架），直接演进为支撑 OpenAI 训练与调度超大规模生成式模型的关键工业算力基础，证明了大学长期基础探索对现代生成式人工智能产业的底层支撑功能。[[Argument_Ramming_2025_CorporateSupport|(Ramming, 2025, p. 232)]]
 > - **反文化个人计算基因与战略软件威慑重塑（Countercultural Genesis to Strategic Software Deterrence）** 早期数字革命、个人计算与人工智能算法在 1970 年代硅谷发轫时深植于[[Counterculture Computing|反文化计算]]运动，其初衷是作为抵御国家机器与大公司集权的个体赋权工具；然而随着地缘科技博弈白热化，生成式 AI 打破了后继[[Consumer Internet|消费互联网]]的浅层娱乐与广告推荐自满，被重新确立为决定大国力量均势、统领动能装备与构筑[[AI Deterrence|人工智能威慑]]的核心战略软件中枢。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch08|(Karp & Zamiska, 2025, pp. 98–102)]]
 
 > [!quad-grid] 四重社会技术中介路径
@@ -377,7 +380,7 @@ updated: 2026-11-15
 > **认识立场自适应转变与[[Man-Computer Symbiosis|人机共生]]认识主体性维度** 该命题从认识发生学与人机协同学习视角，阐明学习者面对生成式 AI 输出时，其认识信念如何从被动盲从向批判性审视与多源证据整合跃进，确立教学支架与提示工程对培育[[Evaluativist\|评价主义认识立场]]的决定性支持作用。
 
 > [!claim] Wu, J.-Y., Lee, Y.-H., Chai, C. S., & [[Chin-Chung Tsai\|Tsai, C.-C.]]
-> **共生学习伙伴关系中认识立场的演进与双轨支架矩阵** 学习者与生成式人工智能的协作构成了动态共生学习伙伴关系，认识主体性在人机网络中动态流动。学习者在交互中表现出三种分层的认识立场（Epistemic Stances）：① **[[Absolutist\|绝对主义立场]]（[[Absolutist]]）** 将生成式 AI 视为全知权威，被动全盘接受输出，极易诱发严重的算法幻觉盲从与有害的认知卸载；② **[[Multiplist\|相对主义立场]]（[[Multiplist]]）** 将 AI 输出与个人直觉等同为互不相干的主观意见，随意拼贴且缺乏证据[[Justificatory Standards\|辩护标准]]；③ **评价主义立场（[[Evaluativist]]）** 将 AI 视为批判性思维辩友，主动设置探究目标、设计高阶提示、实施多源证据核验并评估观点权衡。为促成认识立场向评价主义演进，教学系统必须构建“技术提示支架（[[Role-playing\|角色扮演]]、[[Chain-of-Thought Prompting\|思维链]]分解、检索增强）+ 教学法支架（交叉核验、同行互评、反思日志）”的双轨干预矩阵，确保学习者在享受技术认知支持的同时牢固捍卫人类认识主体性。[[Argument_Wu_2025_ER\|(Wu et al., 2025, pp. 358–366)]]
+> **共生学习伙伴关系中认识立场的演进与双轨支架矩阵** 学习者与生成式人工智能的协作构成了动态共生学习伙伴关系，认识主体性在人机网络中动态流动。学习者在交互中表现出三种分层的认识立场（Epistemic Stances）：① **[[Absolutist\|绝对主义立场]]（[[Absolutist]]）** 将生成式 AI 视为全知权威，被动全盘接受输出，极易诱发严重的算法幻觉盲从与有害的认知卸载；② **相对主义立场（[[Multiplist]]）** 将 AI 输出与个人直觉等同为互不相干的主观意见，随意拼贴且缺乏证据[[Justificatory Standards\|辩护标准]]；③ **评价主义立场（[[Evaluativist]]）** 将 AI 视为批判性思维辩友，主动设置探究目标、设计高阶提示、实施多源证据核验并评估观点权衡。为促成认识立场向评价主义演进，教学系统必须构建“技术提示支架（[[Role-playing\|角色扮演]]、[[Chain-of-Thought Prompting\|思维链]]分解、检索增强）+ 教学法支架（交叉核验、同行互评、反思日志）”的双轨干预矩阵，确保学习者在享受技术认知支持的同时牢固捍卫人类认识主体性。[[Argument_Wu_2025_ER\|(Wu et al., 2025, pp. 358–366)]]
 
 > [!claim] Han, J., & Gutierez, S. B.
 > **学科评价标准驱动中学生在多模态人机共建中展现认识论警觉与主体性** 针对初中科学课堂中生成式 AI（ChatGPT 与 Canva）的应用，生成式工具在生成解释与图解时极易产出表面语言流畅但省略核心机制（如水分运送途径断裂）或图表缺乏动态因果方向的制品。在显性[[Scientific Explanation|科学解释]]标准支架支持下，中学生展现出高度的[[Epistemological Vigilance\|认识论警觉]]：主动识别 AI 解释中的事实遗漏、上位分类缺失与多模态表征不足，通过多轮重构提示词与手写补充，成功捍卫了在人机知识共建中的[[Epistemic Agency\|认识主体性]]。[[Argument_Han_Gutierez_2026_IJSE\|(Han & Gutierez, 2026, pp. 11–18)]]

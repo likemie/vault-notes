@@ -40,6 +40,7 @@ related_concepts:
   - "[[Document]]"
   - "[[Heterogeneity]]"
   - "[[Reliability]]"
+  - "[[Instructional Design]]"
   - "[[Externalization]]"
   - "[[Working Memory]]"
   - "[[Scaffolding]]"
@@ -49,8 +50,10 @@ related_concepts:
   - "[[Mind Mapping]]"
   - "[[Concept Mapping]]"
   - "[[Metacognition]]"
+  - "[[Automaticity]]"
   - "[[Executive Function]]"
   - "[[Critical Thinking]]"
+  - "[[Learning Strategies]]"
   - "[[Generative Artificial Intelligence]]"
 related_theories:
   - "[[TRIZ]]"
@@ -92,14 +95,14 @@ sources:
 part_of: ""
 status: draft
 created: 2026-09-02
-updated: 2026-10-29
+updated: 2026-12-12
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Guo_2025_TSC"
 argument_key: "Argument_Guo_2025_TSC"
 argument_display_title: "Effect of training programs on the creativity of university students: A multi-level meta-analysis"
 argument_kind: "journal-article"
-argument_related_count: 61
+argument_related_count: 64
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -241,7 +244,7 @@ issuing_organization: ""
 > ![](https://img.mylikemie.icu/sources/Guo_2025_TSC/figures/Guo_2025_TSC_Fig2_Funnel_Plot.jpg)
 
 > [!warrant]- 推理桥梁
-> 全域中等效应量的确立构成了论证的经验基石；然而高达 84.3% 的异质性揭示了干预成效的内部结构分化，必须进一步将总效应分解为多维[[Construct\|构念]]响应（论证步骤二）与教学设计调节机制（论证步骤三），才能形成对高等教育实践具有指导价值的因果解释。
+> 全域中等效应量的确立构成了论证的经验基石；然而高达 84.3% 的异质性揭示了干预成效的内部结构分化，必须进一步将总效应分解为多维[[Construct\|构念]]响应（论证步骤二）与[[Instructional Design|教学设计]]调节机制（论证步骤三），才能形成对高等教育实践具有指导价值的因果解释。
 
 ---
 
@@ -339,7 +342,7 @@ issuing_organization: ""
 > 2. **[[Lateral Thinking\|侧向思维]]难题与逆向推理演练** 引入经典侧向思维难题（Lateral Thinking Puzzles），强迫学生跳出常规因果定势，从非常规视角切入问题。
 >
 > **深层认知机制拆解**
-> - **[[Metacognition\|元认知监控]]与固着解除** 通过[[Metacognition\|元认知监控]]，学生能够实时觉察并抑制大脑自动化的陈规偏见，有效克服功能固着（Functional Fixedness）。
+> - **[[Metacognition\|元认知监控]]与固着解除** 通过[[Metacognition\|元认知监控]]，学生能够实时觉察并抑制大脑[[Automaticity|自动化]]的陈规偏见，有效克服功能固着（Functional Fixedness）。
 > - **注意力广度与远距离概念联结** 系统拓展认知搜索广度，增强对微弱、边缘语义线索的敏锐度，从而持续激发高质量的发散思维产出。
 
 > [!case] 案例三　任务型与技术型训练（Task-based $g = 0.685$ & Technique-based $g = 0.552$）
@@ -387,7 +390,7 @@ issuing_organization: ""
 ---
 
 > [!claim|step] 论证步骤四：高等教育实践转化路径——高校创新课程与教学改革框架
-> 基于[[Three-Level Meta-Analysis\|多层元分析]]实证证据，高等教育机构应系统重构创新创业与创造力课程生态，从课程周期配置、核心认知策略嵌入、组织模式平衡及师资专业发展四个维度推进教学改革。
+> 基于[[Three-Level Meta-Analysis\|多层元分析]]实证证据，高等教育机构应系统重构创新创业与创造力课程生态，从课程周期配置、核心[[Learning Strategies|认知策略]]嵌入、组织模式平衡及师资专业发展四个维度推进教学改革。
 
 > [!pathways] 高校创造力教学改革四大实施路径
 > 1. **优化干预周期与课时架构** 摒弃长而无序的泛化灌输，重点打造 4–8 周（$< 2$ 个月）的高强度、模块化创造力思维工作坊或微专业课程，在学生认知动机峰值期实现启发式策略的快速精熟。

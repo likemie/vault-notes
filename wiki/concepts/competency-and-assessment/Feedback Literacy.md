@@ -9,7 +9,7 @@ aliases:
 summary: "学习者在多源反馈生态中理解反馈价值、调控情绪抗拒、协同做出评价性判断并将其转化为后续实质性改进决策的核心胜任力与行动倾向。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 20
+related_count: 22
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -22,6 +22,8 @@ tags:
 related_concepts:
   - "[[Feedback]]"
   - "[[Evaluative Judgement]]"
+  - "[[Automaticity]]"
+  - "[[Instructional Design]]"
   - "[[Strategic Compliance]]"
   - "[[Construct]]"
   - "[[AI Literacy]]"
@@ -49,7 +51,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-21
-updated: 2026-11-03
+updated: 2026-12-12
 ---
 
 （反馈素养）
@@ -64,13 +66,13 @@ updated: 2026-11-03
 > - **用途** 帮助教育研究者与教师破除“反馈仅为评阅者向被评者单向传递信息包”的机械传输假定，看见学习者在面对评语时的主动阐释、批判审思与策略行动。
 > - **边界** 不等同于机械执行修改意见的合规率（Feedback Uptake），也不等同于单纯衡量成果好坏的内部标尺感（[[Evaluative Judgement]]），是连结外部评价信息与内部认知重构的能动中介。
 
-> [!citation-card] 自动化反馈作为判断素材而非判断替代
+> [!citation-card] [[Automaticity|自动化]]反馈作为判断素材而非判断替代
 > 教育研究将评价性判断视为对自身及他人工作质量做出明智决策的能力，而反馈素养则包含理解信息并据此采取行动，并不单纯被动接收修正；当自动化反馈成为人类判断的推敲素材时方能促进学习，一旦其终局裁决替代了人类判断，学习过程便被实质架空。[[Argument_Du_Yuan_2026_AIS\|(Du & Yuan, 2026, p. 5)]]
 >
 > *Educational research treats evaluative judgement as a capability to make decisions about the quality of one's own and others' work, while feedback literacy includes making sense of information and acting on it rather than merely receiving corrections. Automated feedback supports learning when it becomes material for judgement; it displaces learning when its verdict replaces that judgement.*
 
 > [!citation-card] 基于多源反馈对照的修订辩护机制
-> 教学设计应当要求学生在人工智能生成反馈、同伴评议、教师指导以及典范样例之间展开横向对比，并据此作出经过严密论证的修改决策；这使得技术使用与反馈素养和评价性判断深度契合，学习者不应仅仅机械执行修改，而必须清晰解释哪些建议具备学理正当性、哪些建议未被采纳及其与学科标准的内在关联。[[Argument_Du_Yuan_2026_AIS\|(Du & Yuan, 2026, p. 9)]]
+> [[Instructional Design|教学设计]]应当要求学生在人工智能生成反馈、同伴评议、教师指导以及典范样例之间展开横向对比，并据此作出经过严密论证的修改决策；这使得技术使用与反馈素养和评价性判断深度契合，学习者不应仅仅机械执行修改，而必须清晰解释哪些建议具备学理正当性、哪些建议未被采纳及其与学科标准的内在关联。[[Argument_Du_Yuan_2026_AIS\|(Du & Yuan, 2026, p. 9)]]
 >
 > *Assessment should require comparison between AI, peer, teacher and exemplar-based feedback, followed by a justified revision decision. This aligns AI use with feedback literacy and evaluative judgement. The learner should not merely implement corrections but explain which advice was warranted, which was not and how the decision relates to disciplinary criteria.*
 

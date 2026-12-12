@@ -11,7 +11,7 @@ title: "Argument_Wang_Barabasi_2021_Cambridge_Unit07"
 argument_key: "Argument_Wang_Barabasi_2021_Cambridge_Unit07"
 argument_display_title: "The Science of Science"
 argument_kind: "book-chapter"
-argument_related_count: 52
+argument_related_count: 56
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -42,6 +42,7 @@ related_concepts:
   - "[[Postdoctoral Pileup]]"
   - "[[My-Baby Bias]]"
   - "[[Research Universities]]"
+  - "[[Selection Bias]]"
   - "[[Mountain of Science]]"
   - "[[Falsification]]"
   - "[[Research Scope]]"
@@ -50,9 +51,11 @@ related_concepts:
   - "[[Emergence]]"
   - "[[Letters Format]]"
   - "[[Literature Review]]"
+  - "[[Social Economy]]"
   - "[[Eroom's Law]]"
   - "[[Areas of Knowledge]]"
   - "[[Variable]]"
+  - "[[Automaticity]]"
   - "[[Research Translation]]"
   - "[[Original Innovation Capability]]"
   - "[[Patent Citation]]"
@@ -72,6 +75,7 @@ related_instruments: []
 related_persons:
   - "[[Derek de Solla Price]]"
   - "[[Eugene Garfield]]"
+  - "[[Thomas Stamford Raffles]]"
   - "[[Francis Bacon]]"
   - "[[Ernest Rutherford]]"
   - "[[Vilfredo Pareto]]"
@@ -93,7 +97,7 @@ sources:
 part_of: "[[Argument_Wang_Barabasi_2021_Cambridge]]"
 status: active
 created: "2026-10-30"
-updated: 2026-12-01
+updated: 2026-12-12
 ---
 
 ---
@@ -131,7 +135,7 @@ updated: 2026-12-01
 > | **长跨度出版物时间序列分析**<br>`Historical Time-Series Bibliometrics` | 基于 Web of Science 与《物理评论》百年全量文献数据库，拟合年度发文指数增长曲线，追踪顶尖 1% 论著次年引文份额的历史演变 ([[Argument_Sinatra_2016_Science\|Sinatra et al., 2016]]; Barabási et al., 2012)。 |
 > | **学术劳动力市场大数据追踪**<br>`Academic Labor Pipeline Tracking` | 整合 1982–2011 年全美博士授予与大学新增教职序列，并将八所[[Research Universities\|研究型大学]]博士毕业生档案与美国人口普查局匿名微观薪酬数据实施交叉匹配 (Schillebeeckx et al., 2013; Zolas et al., 2015)。 |
 > | **跨学科相对引文标准化算法**<br>`Relative Citation Normalization` | 提取 14 个一级学科及数百个二级领域的全量原始引文矩阵，通过除以同领域同年度篇均引文（$c_f = c / \langle c \rangle$）实施无量纲尺度变换，验证对数正态主曲线坍缩 (Radicchi et al., 2008)。 |
-> | **学者成果价值判定双盲对照实验**<br>`Double-Blind Evaluation Experiment` | 面向两所顶尖大学近 2,000 位科研人员并列呈现待评成果，对照学者在自身成果间抉择与在自身成果对比外部高被引名作间的选择偏差，测定自子情结效应 (Radicchi et al., 2017)。 |
+> | **学者成果价值判定双盲对照实验**<br>`Double-Blind Evaluation Experiment` | 面向两所顶尖大学近 2,000 位科研人员并列呈现待评成果，对照学者在自身成果间抉择与在自身成果对比外部高被引名作间的[[Selection Bias\|选择偏差]]，测定自子情结效应 (Radicchi et al., 2017)。 |
 > | **[[Mark and Recapture Method in Scientometrics\|网络文献标记重捕测算]]**<br>`Mark and Recapture Scientometrics` | 跨界借鉴种群生态学标记重捕抽样原理，比对 [[Google Scholar]] 与微软学术搜索等独立引擎的文献重叠率，在无法逐篇清点的条件下无偏估计全网学术文献总量 (Khabsa & Giles, 2014, p. 163)。 |
 
 > [!sample-panel]- 样本与材料快照
@@ -187,7 +191,7 @@ updated: 2026-12-01
 > - **世纪全量大数据检验推翻预言** 针对科学引文数据库（WoS）过去一百多年收录文献的大数据检验表明，普赖斯的增长饱和预言并未成真 ([[Argument_Sinatra_2016_Science|Sinatra et al., 2016, pp. 162–163]])；全球学术文献总量始终稳定保持着约每 12 年翻一番的指数增长速率，这一连续膨胀进程仅在两次世界大战期间发生过短暂扰动；物理学等具体学科分支内部亦呈现出近乎重合的翻倍轨迹，表明文献的爆炸式增长属于科学系统的全域内生特征。
 
 > [!case] 普赖斯的新加坡书单与 28 摞《哲学汇刊》过刊堆叠
-> - **床头伴读的历史偶遇** 1949 年，新加坡莱佛士学院图书馆接收了自 1662 年创刊的完整《英国皇家学会哲学汇刊》。由于新馆舍仍在施工，普赖斯将这批珍贵期刊暂存于个人卧室床头，耗时整整一年按年代逐篇通读 (pp. 161–162)。
+> - **床头伴读的历史偶遇** 1949 年，新加坡[[Thomas Stamford Raffles|莱佛士]]学院图书馆接收了自 1662 年创刊的完整《英国皇家学会哲学汇刊》。由于新馆舍仍在施工，普赖斯将这批珍贵期刊暂存于个人卧室床头，耗时整整一年按年代逐篇通读 (pp. 161–162)。
 > - **实体卷册的几何级数堆叠** 普赖斯将每十年的合订卷册堆成独立一摞，整整 28 摞期刊的物理高度展现出从微小轻薄到陡峭拔高的视觉奇观，促使他意识到科学知识的增长具有天然的指数特征 (Price, 1961)。
 > - **1961 年《巴比伦以来的科学》的定量确认** 普赖斯随后将[[Research Scope|研究范围]]扩展至多学科期刊总数、署名学者总数与摘要文摘数据库，证明科学文献指数膨胀具有普遍性与惊人的长期稳定性 (Price, 1961)。
 
@@ -276,7 +280,7 @@ updated: 2026-12-01
 
 > [!pathways] 博士后蓄水池堆积与高层次人才向实体产业的制度分流
 > - **博士后队伍急剧膨胀与低薪代价** 博士供需鸿沟的直接后果是博士后科研岗位的急剧膨胀；自 1979 年以来，美国博士后队伍规模增长了三倍以上，其中高达 65% 积聚在生命科学领域；博士后往往承担繁重的实验室一线研发任务，但在取得学位五年后，其实际中位薪资（约 43,000 美元）远低于转入企业界（约 76,000 美元）或取得教职的同辈 (Powell, 2015, p. 171)。
-> - **工业部门的高薪吸纳与跨界溢出** 严峻的就业形势促使大批理工博士分流至产业界；人口普查追踪显示，转入工业界的博士群体主要集中在高科技、医药研发与工程咨询领军企业，中位薪资超过 90,000 美元，整体失业率仅为 2.1%（远低于同期美国总体失业率 6.3%）；这表明[[Academic Pipeline|学术管道]]无法消化的知识人才在更广泛的社会经济创新体系中实现了转化 (Powell, 2015, p. 171; Zolas et al., 2015, pp. 171–172)。
+> - **工业部门的高薪吸纳与跨界溢出** 严峻的就业形势促使大批理工博士分流至产业界；人口普查追踪显示，转入工业界的博士群体主要集中在高科技、医药研发与工程咨询领军企业，中位薪资超过 90,000 美元，整体失业率仅为 2.1%（远低于同期美国总体失业率 6.3%）；这表明[[Academic Pipeline|学术管道]]无法消化的知识人才在更广泛的[[Social Economy|社会经济]]创新体系中实现了转化 (Powell, 2015, p. 171; Zolas et al., 2015, pp. 171–172)。
 
 > [!figure]- 图15-5：全美博士后队伍堆积与各学科薪资落差
 > ![](https://img.mylikemie.icu/books/Wang_Barabasi_2021_Cambridge/figures/Figure_15-5_Postdoc_Pileup.jpg)
@@ -398,7 +402,7 @@ updated: 2026-12-01
 > | **天文学与天体物理** | 13,392 篇 | 21.41 次 | 大科学工程协同，篇均参考文献基数大 (p. 180) |
 > | **生物学：生化研究方法** | 9,674 篇 | 20.54 次 | 方法工具类成果，享有极高的广泛跨界引用溢价 (p. 180) |
 > | **医学：变态反应学（Allergy）** | 1,617 篇 | 18.97 次 | 临床医学标准分值，病理机制研究引用活跃 (p. 180) |
-> | **工程：自动化与控制系统** | 3,449 篇 | 12.91 次 | 工程应用主流基线，[[Research Translation\|技术转化]]周期适中 (p. 180) |
+> | **工程：[[Automaticity\|自动化]]与控制系统** | 3,449 篇 | 12.91 次 | 工程应用主流基线，[[Research Translation\|技术转化]]周期适中 (p. 180) |
 > | **农业：农艺学** | 4,767 篇 | 10.00 次 | 应用农学基线，文献半衰期相对较长 (p. 180) |
 > | **物理：声学** | 3,361 篇 | 8.78 次 | 经典物理工程分支，年发文与引用相对平缓 (p. 180) |
 > | **农业：农业经济学与政策** | 592 篇 | 7.87 次 | 社科应用门类，领域体量小导致总引用池受限 (p. 180) |

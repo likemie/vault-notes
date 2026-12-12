@@ -8,7 +8,7 @@ aliases:
 summary: "个体将外部教学支架内化为自主表征系统，能够自发在头脑中构建空间隐喻与逻辑结构以指导高级问题解决的发展认知机制"
 type: concept
 domain: "learning-science-cognitive-science"
-related_count: 11
+related_count: 12
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -24,6 +24,7 @@ related_concepts:
   - "[[Metacognition]]"
   - "[[Graphic Organizer]]"
   - "[[Blind Spot in Observation]]"
+  - "[[Automaticity]]"
   - "[[Higher-Order Thinking Skills]]"
   - "[[Variable]]"
 related_theories: []
@@ -38,7 +39,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-08-25
-updated: 2026-11-03
+updated: 2026-12-12
 ---
 
 ---
@@ -61,7 +62,7 @@ updated: 2026-11-03
 > [!contrast-table] 自我[[Scaffolding\|脚手架]] vs 外部教学脚手架 vs 专家盲点
 > | 比较维度 | 自我脚手架（Self-Scaffolding） | 外部教学脚手架（External Scaffolding） | 专家盲点（Expert [[Blind Spot in Observation\|Blind Spot]]） |
 > |---|---|---|---|
-> | **支架主体** | 学习者自身内在激活的[[Metacognition\|元认知]]与空间表征系统 | 教师、同伴或外显物理/数字工具（如[[Graphic Organizer\|图形组织器]]） | 专家因知识高度自动化而忽视初学者的认知困难 |
+> | **支架主体** | 学习者自身内在激活的[[Metacognition\|元认知]]与空间表征系统 | 教师、同伴或外显物理/数字工具（如[[Graphic Organizer\|图形组织器]]） | 专家因知识高度[[Automaticity\|自动化]]而忽视初学者的认知困难 |
 > | **依赖程度** | 完全内化，即时按需调配，不依赖实体图示 | 依赖外在物理呈现与显式指令指引 | 无法感知外在支架的必要性 |
 > | **干预增益特征** | 外部工具干预的边际效应递减（如大学生 $g = 0.659$） | 初学者从外部工具中获益极高（如中学生 $g = 1.113$） | 容易给初学者提供过度简略或缺失的支架 |
 

@@ -9,7 +9,7 @@ aliases:
 summary: "组织围绕战略目标系统识别、获取、开发、共享、应用与保存显性及默会知识的社会技术能力，以及个体支撑此类过程的专业胜任力；在高等教育中作为理解科研管理跨界知识协调与防范项目化组织失忆的核心透镜。"
 type: concept
 domain: "educational-leadership-administration"
-related_count: 33
+related_count: 36
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -25,9 +25,12 @@ related_concepts:
   - "[[Procedural Knowledge]]"
   - "[[Professional Support Staff]]"
   - "[[VUCA]]"
+  - "[[Automaticity]]"
+  - "[[Externalization]]"
   - "[[Intellectual Capital]]"
   - "[[Boundary Spanner]]"
   - "[[Communities of Practice]]"
+  - "[[Learning Organization]]"
   - "[[New Public Management]]"
   - "[[Entrepreneurial University]]"
   - "[[Knowledge Mediation]]"
@@ -61,7 +64,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-12-02
-updated: 2026-12-03
+updated: 2026-12-12
 ---
 
 ---
@@ -90,18 +93,18 @@ updated: 2026-12-03
 > |---|---|---|---|
 > | **分析层次** | 组织制度、惯例、流程与战略架构层 | 从业者个体的知识认知、关系技能与协同行为倾向 | 软件平台、数据库、数字仓储与技术接口层 |
 > | **知识形态** | 兼顾显性制度资产与嵌入实践中的[[Tacit Knowledge\|默会知识]] | 侧重流程理解、情境判断、人际促进与知识转化行动 | 主要存储与检索结构化、可编码的显性信息与数据 |
-> | **核心目标** | 维系长期组织记忆、建设学习型组织与应对[[VUCA\|易变、不确定、复杂且模糊（Volatile, Uncertain, Complex, and Ambiguous, VUCA）]]环境 | 在具体岗位（如[[Research Administrator\|科研管理]]）中疏通跨边界知识流动 | 提升文档归档、检索响应与行政合规自动化效率 |
+> | **核心目标** | 维系长期组织记忆、建设学习型组织与应对[[VUCA\|易变、不确定、复杂且模糊（Volatile, Uncertain, Complex, and Ambiguous, VUCA）]]环境 | 在具体岗位（如[[Research Administrator\|科研管理]]）中疏通跨边界知识流动 | 提升文档归档、检索响应与行政合规[[Automaticity\|自动化]]效率 |
 > | **主要限制** | 易受高校学科孤岛、时间激励匮乏与顶层战略缺位阻滞 | 若缺乏胜任力框架与绩效认可，易沦为增加倦怠的无形劳动 | 缺乏信任文化与人际促进机制时难以触发实质性经验共享 |
 
 ---
 
 > [!feature] 核心要素
 > - **六大核心知识过程** 涵盖知识识别、获取、开发、共享、应用与保存（Probst et al., 2012），在高校场景下同时支撑校级战略规划、资助决策、课程研制与科研全周期管理（Kidwell et al., 2000; Gourova et al., 2013）。
-> - **显隐性知识转化与超文本连接** 依野中郁次郎（Nonaka, 1994, p. 20）提出的社会化、外显化、组合化与内隐化知识转化模型（Socialization, Externalization, Combination, and Internalization, SECI）及 Nonaka and Takeuchi (1995, p. 170) 的超文本组织理论，知识在循环转化中生成，并经由双层结构将临时项目团队生成的经验反馈嵌入持久机构知识库。
+> - **显隐性知识转化与超文本连接** 依野中郁次郎（Nonaka, 1994, p. 20）提出的社会化、外显化、组合化与内隐化知识转化模型（Socialization, [[Externalization]], Combination, and Internalization, SECI）及 Nonaka and Takeuchi (1995, p. 170) 的超文本组织理论，知识在循环转化中生成，并经由双层结构将临时项目团队生成的经验反馈嵌入持久机构知识库。
 > - **战略与管理胜任力簇（Strategic & Managerial, S&M）** 包括研判外部环境以预判未来知识需求、识别组织单元能力缺口、分析改进跨部门工作流程、平衡多方机构利益、评估[[Intellectual Capital|智力资本]]以及制定知识管理战略。
 > - **技术与内容胜任力簇（Technical & Content-related, T&C）** 包括理解机构知识与信息流转过程、运用基础知识管理方法、应对伦理法律合规、编排机构政策指南、捕捉保存专长，以及运维数字系统、仓储与人工智能应用。
 > - **学习与文化促进胜任力簇（Learning & Cultural Facilitation, L&C）** 包括提供培训教练与学习机会、担任[[Boundary Spanner|知识经纪人]]连接人员与利益相关者、培育开放共享文化、尊重知识产权与学术诚信、建设跨职能团队与[[Communities of Practice|实践共同体]]及组织项目经验复盘（[[Argument_Hofinghoff_Oliveira_2026_JRMA|Höfinghoff & Oliveira, 2026]]）。
-> - **社会文化赋能条件与学习型组织基准** 国际标准化组织（International Organization for Standardization, ISO）颁布的 ISO 30401:2018 知识管理标准（International Organization for Standardization, 2018, pp. 6–7）与彼得·圣吉（Senge, 1990, p. 1）学习型组织理论一致强调，系统思维、共同反思、信任氛围与领导支持决定知识内化与跨边界共享的实际成效（Lee & Choi, 2003, pp. 188ff; Tian et al., 2009, pp. 86–90; Rego et al., 2009, pp. 39–43）。
+> - **社会文化赋能条件与[[Learning Organization|学习型组织]]基准** 国际标准化组织（International Organization for Standardization, ISO）颁布的 ISO 30401:2018 知识管理标准（International Organization for Standardization, 2018, pp. 6–7）与彼得·圣吉（Senge, 1990, p. 1）学习型组织理论一致强调，系统思维、共同反思、信任氛围与领导支持决定知识内化与跨边界共享的实际成效（Lee & Choi, 2003, pp. 188ff; Tian et al., 2009, pp. 86–90; Rego et al., 2009, pp. 39–43）。
 
 > [!logic-map]- 要素关系
 > ```mermaid

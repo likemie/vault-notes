@@ -8,10 +8,10 @@ aliases:
 summary: "英国法学家威廉·布莱克斯通在《英国法释义》中确立的刑事司法经典认识论原则（宁可放过十个罪犯，不可冤枉一个无辜）；体现了刑法对误判无辜的极端零容忍态度，并构成当代在执法中应用人工智能与监控技术时权衡误伤风险与公共安全效能的基准伦理框架。"
 type: concept
 domain: "ethics-of-technology"
-related_count: 9
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 11
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - concept/jurisprudence
   - theme/criminal-justice
@@ -21,8 +21,10 @@ related_concepts:
   - "[[Type I and Type II Errors]]"
   - "[[Evidence Standards]]"
   - "[[Predictive Policing]]"
+  - "[[Automaticity]]"
   - "[[Pragmatic Paradigm]]"
   - "[[Epistemology]]"
+  - "[[Student Attitude]]"
 related_theories: []
 related_methods: []
 related_instruments: []
@@ -36,7 +38,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-08
-updated: 2026-11-03
+updated: 2026-12-12
 ---
 
 ---
@@ -60,7 +62,7 @@ updated: 2026-11-03
 > - **1749 — 伏尔泰（Voltaire）** 在哲学小说《查第格》（*Zadig*）中提出：放走两个有罪之人，远好过惩罚一个清白无辜之人（比例 2:1）。
 > - **1760年代 — [[William Blackstone|威廉·布莱克斯通]]（[[William Blackstone]]）** 在《英国法释义》中正式确立 10:1 的经典比率，成为普通法宪政传统的基石。
 > - **1826 — 托马斯·斯塔基（Thomas Starkie）** 在证据法专著中将比率极端推高至 99:1，主张宁纵九十九罪犯，不枉一无辜。
-> - **当代 — 科技警务与算法治理时代** 成为评估[[Predictive Policing|预测性警务]]、自动化监控与面部识别系统错误容忍度的法理标尺。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch15|(Karp & Zamiska, 2025, p. 174)]]
+> - **当代 — 科技警务与算法治理时代** 成为评估[[Predictive Policing|预测性警务]]、[[Automaticity|自动化]]监控与面部识别系统错误容忍度的法理标尺。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch15|(Karp & Zamiska, 2025, p. 174)]]
 
 ---
 
@@ -83,7 +85,7 @@ updated: 2026-11-03
 > **公共治理与风险决策** 阐明在恪守布莱克斯通原则与积极运用技术拯救生命之间的动态平衡。
 
 > [!claim] [[Alexander Karp|Karp, A. C.]], & [[Nicholas Zamiska|Zamiska, N. W.]]
-> **克服未知恐惧与承担治理复杂性** 亚历山大·卡普与尼古拉斯·扎米斯卡指出，布莱克斯通比率强调的是司法语境下的道德审慎，而非推卸公共治理责任的借口。当前部分机构因害怕面对新技术的潜在不确定性与复杂性，索性对严重暴力犯罪采取彻底不作为的冷漠态度；真正的法治与工程精神要求在严格贯彻防范误判机制的同时，积极运用先进软件化解城市枪患与暴力威胁。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch15|(Karp & Zamiska, 2025, p. 174)]]
+> **克服未知恐惧与承担治理复杂性** 亚历山大·卡普与尼古拉斯·扎米斯卡指出，布莱克斯通比率强调的是司法语境下的道德审慎，而非推卸公共治理责任的借口。当前部分机构因害怕面对新技术的潜在不确定性与复杂性，索性对严重暴力犯罪采取彻底不作为的冷漠[[Student Attitude|态度]]；真正的法治与工程精神要求在严格贯彻防范误判机制的同时，积极运用先进软件化解城市枪患与暴力威胁。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch15|(Karp & Zamiska, 2025, p. 174)]]
 
 ---
 

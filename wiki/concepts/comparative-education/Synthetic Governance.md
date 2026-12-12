@@ -5,7 +5,7 @@ aliases:
 summary: "人类价值、语言与实践同数据基础设施及算法决策相结合的新型教育治理形态，依托认知基础设施中的自动化思维重塑教育政策制定并主动建构教育主体。"
 type: concept
 domain: "comparative-education"
-related_count: 13
+related_count: 18
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -17,7 +17,10 @@ tags:
 related_concepts:
   - "[[Data Infrastructure]]"
   - "[[Epistemic Infrastructure]]"
+  - "[[Cognitive Infrastructures]]"
   - "[[Generative Artificial Intelligence]]"
+  - "[[Automaticity]]"
+  - "[[Educational Space]]"
   - "[[Pedagogical Subject]]"
   - "[[Determinism]]"
   - "[[Anticipatory Governance]]"
@@ -29,6 +32,8 @@ related_theories:
 related_methods: []
 related_instruments: []
 related_persons:
+  - "[[Kalervo N. Gulson]]"
+  - "[[Steven Lewis]]"
   - "[[Bob Lingard]]"
   - "[[Sam Sellar]]"
 related_facts: []
@@ -37,7 +42,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-12-09
-updated: 2026-12-09
+updated: 2026-12-12
 ---
 
 ---
@@ -45,7 +50,7 @@ updated: 2026-12-09
 > [!def] Synthetic Governance
 > 合成治理（Synthetic Governance）是指人类价值、语言和实践与[[Data Infrastructure|数据基础设施]]及算法决策深度结合而形成的新型教育治理形态（Gulson et al., 2022，转引自 [[Argument_Beech_2025_CE|Beech et al., 2025, p. 193]]）。
 >
-> 该概念与[[Epistemic Infrastructure|认知基础设施]]（cognitive infrastructures）密切相连：数字平台与人工智能（[[Generative Artificial Intelligence|Artificial Intelligence]]，AI）生成的新型自动化思维改变了人类制定教育政策的方式，使原本彼此分离的教育空间与营利性科技企业及其他治理行动者连通起来，其产出的数据集与可视化界面主动建构[[Pedagogical Subject|教育主体]]、优质教育愿景与师生行为规范。[[Argument_Beech_2025_CE|(Beech et al., 2025, pp. 192–193)]]
+> 该概念与[[Epistemic Infrastructure|认知基础设施]]（[[Cognitive Infrastructures|cognitive infrastructures]]）密切相连：数字平台与人工智能（[[Generative Artificial Intelligence|Artificial Intelligence]]，AI）生成的新型[[Automaticity|自动化]]思维改变了人类制定教育政策的方式，使原本彼此分离的[[Educational Space|教育空间]]与营利性科技企业及其他治理行动者连通起来，其产出的数据集与可视化界面主动建构[[Pedagogical Subject|教育主体]]、优质教育愿景与师生行为规范。[[Argument_Beech_2025_CE|(Beech et al., 2025, pp. 192–193)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 刻画人类判断与非人类算法计算相互交织、共同生产教育政策决策的混合治理机制。
@@ -78,7 +83,7 @@ updated: 2026-12-09
 > [!concept-proposition] 命题一｜认知基础设施驱动的合成治理通过人机混合决策主动建构教育主体与价值规范
 > **技术中介与规范建构** 探讨人工智能与数据基础设施如何在貌似中立的可视化表象下介入教育政策制定并重塑教育实践。
 
-> [!claim] Sellar, S.; Gulson, K. N.; Lewis, S.; Holloway, J.; [[Bob Lingard|Lingard, B.]]
+> [!claim] Sellar, S.; [[Kalervo N. Gulson|Gulson, K. N.]]; [[Steven Lewis|Lewis, S.]]; Holloway, J.; [[Bob Lingard|Lingard, B.]]
 > **从数据表征到主体建构** 山姆·塞拉（[[Sam Sellar]]）与卡勒沃·古尔森（Kalervo N. Gulson）指出，数字平台和人工智能构成的认知基础设施产生了改变人类教育政策决策方式的自动化思维（Sellar & Gulson, 2021），进而推动结合人类价值语言与算法决策的合成治理（Gulson et al., 2022）。史蒂文·刘易斯（Steven Lewis）、杰西卡·霍洛韦（Jessica Holloway）与鲍勃·林加德（Bob Lingard）进一步表明，这些基础设施生产的数据集与可视化治理装置在投影客观中立光环的同时，积极建构教育行动者与教学实践（Lewis et al., 2022；转引自 [[Argument_Beech_2025_CE|Beech et al., 2025, pp. 192–193]]）。
 
 ---

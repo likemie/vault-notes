@@ -7,7 +7,7 @@ title: "Argument_Castro_2009_MultilateralBanks"
 argument_key: "Argument_Castro_2009_MultilateralBanks"
 argument_display_title: "Can multilateral banks educate the world?"
 argument_kind: "book-chapter"
-argument_related_count: 46
+argument_related_count: 48
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#fef3c7"
@@ -56,6 +56,8 @@ related_concepts:
   - "[[Student Attitude]]"
   - "[[Transnational Education]]"
   - "[[Teacher Qualifications]]"
+  - "[[Automaticity]]"
+  - "[[Learning Organization]]"
   - "[[Knowledge Bank]]"
   - "[[Knowledge-Based Economy]]"
   - "[[Paradigm]]"
@@ -91,7 +93,7 @@ sources:
   - "[[books/Cowen(Ed.)_2009_Springer/Ch29_Castro_2009|Ch29_Castro_2009]]"
 status: active
 created: 2026-10-14
-updated: 2026-12-05
+updated: 2026-12-12
 ---
 ---
 
@@ -270,7 +272,7 @@ updated: 2026-12-05
 
 > [!factors] 导致贷款资金拨付严重延误与 15 年周期膨胀的四大官僚梗阻（pp. 468–470）
 > - **借款国立法机关批准程序的漫长滞后** 贷款文本签署后需经借款国议会层层审议辩论，在政治僵局中国会审批往往搁浅数年之久。
-> - **[[Counterpart Funds|对等配套资金]]（Counterpart Funds）的反复断供** 借款国一旦面临财政紧缩，本国配套资金往往最先被财政部削减或挪用，进而触发多边银行的自动化冻结条款。
+> - **[[Counterpart Funds|对等配套资金]]（Counterpart Funds）的反复断供** 借款国一旦面临财政紧缩，本国配套资金往往最先被财政部削减或挪用，进而触发多边银行的[[Automaticity|自动化]]冻结条款。
 > - **基层执行人员的反腐避险心理** 银行极其严苛的凭证审计在受援国基层公务员中造成了深重的避险恐惧；为了避免微小账目疏漏带来的贪腐指控，经办人员宁可让项目停摆，也不愿承担任何程序风险。
 > - **执行队伍频繁震荡与生命周期非正常膨胀** 地方政局震荡引发项目管理团队走马灯式撤换；极少有项目能在原定工期内结项，耗时翻倍乃至长达 15 年的执行周期在拉美屡见不鲜（例如巴西东北部某教育贷款耗时整整 10 年方才勉强步入正轨）。
 
@@ -286,7 +288,7 @@ updated: 2026-12-05
 
 > [!sub-claim] 2. 多边银行在项目设计上善于总结吸纳新经验，但在执行管理中反复重犯老问题，且考核机制普遍以统计硬件投入代替衡量教学成效
 
-针对多边银行是否属于学习型组织这一根本追问，全量借贷组合分析揭示了触目惊心的组织分裂。
+针对多边银行是否属于[[Learning Organization|学习型组织]]这一根本追问，全量借贷组合分析揭示了触目惊心的组织分裂。
 
 > [!contrast-table] 多边开发银行组织学习能力的二元割裂（Castro & Verdisco, 2000 系统发生学组合监测）
 > | 评估观察向度 | 组织运行机制与行为特征 | 实证定性判断 |

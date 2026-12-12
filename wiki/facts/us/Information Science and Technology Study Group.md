@@ -11,7 +11,7 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 10
+fact_related_count: 11
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
@@ -27,6 +27,7 @@ tags:
   - darpa
 related_concepts:
   - "[[Research Universities]]"
+  - "[[Automaticity]]"
   - "[[Broad Agency Announcement]]"
   - "[[DARPA Model]]"
   - "[[Document]]"
@@ -45,7 +46,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-04
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 ---
@@ -64,7 +65,7 @@ updated: 2026-11-11
 > [!dev-timeline] 组织发展历程
 > - **1987年 — 创立与计算战略重塑** 在冷战后期作为支持战略计算倡议（Strategic Computing Initiative）的核心智力网络建立。
 > - **1990年代 — 互联网架构、网格计算与普适计算** 研讨并直接推动了包括全球分布式计算、普适计算（Ubiquitous Computing）与高可信网络安全等一系列国家级前沿资助计划。
-> - **2000年代至今 — 认知系统、人工智能与网络空间安全** 研讨孕育了敏捷感知认知系统（CALO 项目，后衍生为苹果 Siri）、可解释人工智能（XAI）以及网络自动化攻防对抗等里程碑项目。[[Argument_Fuchs_2010_RP|(Fuchs, 2010, pp. 1137, 1139)]]
+> - **2000年代至今 — 认知系统、人工智能与网络空间安全** 研讨孕育了敏捷感知认知系统（CALO 项目，后衍生为苹果 Siri）、可解释人工智能（XAI）以及网络[[Automaticity|自动化]]攻防对抗等里程碑项目。[[Argument_Fuchs_2010_RP|(Fuchs, 2010, pp. 1137, 1139)]]
 
 ---
 

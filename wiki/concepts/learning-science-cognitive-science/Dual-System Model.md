@@ -7,7 +7,7 @@ aliases:
 summary: "描述人类大脑依靠自动化加工的系统1与前额叶执行控制的系统2协同运作的认知架构，用于解释常规技能自动化与高阶审慎推理的分工与教学调控"
 type: concept
 domain: "learning-science-cognitive-science"
-related_count: 16
+related_count: 17
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -15,6 +15,7 @@ tags:
   - theme/learning-science
   - theme/cognitive-architecture
 related_concepts:
+  - "[[Automaticity]]"
   - "[[Executive Function]]"
   - "[[Self-control]]"
   - "[[Problem Solving]]"
@@ -46,7 +47,7 @@ updated: 2026-12-12
 ---
 
 > [!def] Dual-System Model
-> 双系统模型（dual-system model）指人类大脑在信息加工与决策中遵循的协同运作机制，包含依赖自动化加工的系统 1（如直觉、习惯与常规响应）和依托前额叶皮质[[Executive Function|执行功能]]的系统 2（如审慎推理、决策与[[Self-control|自我控制]]）。两系统以互补方式分工，系统 1 以低能耗维持常规认知经济性，系统 2 则在面对非常规挑战时抑制默认反应并重构[[Problem Solving|问题解决]]路径。[[Argument_Wu_Peng_2025_RED|(伍绍杨和彭正梅, 2025)]]
+> 双系统模型（dual-system model）指人类大脑在信息加工与决策中遵循的协同运作机制，包含依赖[[Automaticity|自动化]]加工的系统 1（如直觉、习惯与常规响应）和依托前额叶皮质[[Executive Function|执行功能]]的系统 2（如审慎推理、决策与[[Self-control|自我控制]]）。两系统以互补方式分工，系统 1 以低能耗维持常规认知经济性，系统 2 则在面对非常规挑战时抑制默认反应并重构[[Problem Solving|问题解决]]路径。[[Argument_Wu_Peng_2025_RED|(伍绍杨和彭正梅, 2025)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 区分低能耗自动化反应与高耗能意识控制两套神经认知加工通道及其脑区激活差异。

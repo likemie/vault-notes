@@ -14439,6 +14439,17 @@
     ]
   },
   {
+    "title": "Automaticity",
+    "type": "concept",
+    "path": "wiki/concepts/learning-science-cognitive-science/Automaticity.md",
+    "aliases": [
+      "自动化",
+      "认知自动化",
+      "自动加工",
+      "技能自动化"
+    ]
+  },
+  {
     "title": "Co-regulated Learning",
     "type": "concept",
     "path": "wiki/concepts/learning-science-cognitive-science/Co-regulated Learning.md",
@@ -42984,6 +42995,17 @@
       "E4L",
       "证据学习中心",
       "澳大利亚证据学习中心"
+    ],
+    "subtype": "organization"
+  },
+  {
+    "title": "Science of Learning Research Centre",
+    "type": "fact",
+    "path": "wiki/facts/australia/Science of Learning Research Centre.md",
+    "aliases": [
+      "澳大利亚学习科学研究中心",
+      "澳大利亚科学学习研究中心",
+      "SLRC"
     ],
     "subtype": "organization"
   },

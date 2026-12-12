@@ -12,7 +12,7 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 56
+fact_related_count: 58
 fact_related_level: 5
 fact_related_stars: "💎⭐⭐"
 fact_related_color: "#fecdd3"
@@ -47,6 +47,7 @@ related_concepts:
   - "[[AI Deterrence]]"
   - "[[Swarm Intelligence]]"
   - "[[Innovation Desert]]"
+  - "[[Automaticity]]"
   - "[[Moral Dualism]]"
   - "[[Grand Theory]]"
   - "[[Discourse]]"
@@ -75,6 +76,7 @@ related_facts:
   - "[[Project Maven]]"
   - "[[Department of Defense]]"
   - "[[Autonomous Drone Swarms]]"
+  - "[[AIMS Programme]]"
 related_arguments:
   - "[[Argument_Karp_Zamiska_2025_Technological_Republic]]"
   - "[[Argument_Cheng_2026_KeJiChuangXin]]"
@@ -91,7 +93,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-08
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 ---
@@ -166,7 +168,7 @@ updated: 2026-11-11
 > > [!axis] 防务算法伦理 vs 技术[[Hard Power|硬实力]]威慑
 > > 围绕科技企业是否应当为军方开发致命性自主武器与战场目标识别算法展开全球性伦理辩论。
 > >
-> > - **批评视角** 部分科技界同行与人权倡导者指责算法接入致命武器系统加剧战争自动化风险，呼吁签订限制公约或组织员工抗议（如谷歌员工抗议[[Project Maven|梅文项目]]）。
+> > - **批评视角** 部分科技界同行与人权倡导者指责算法接入致命武器系统加剧战争[[Automaticity|自动化]]风险，呼吁签订限制公约或组织员工抗议（如谷歌员工抗议[[Project Maven|梅文项目]]）。
 > > - **机构立场** 帕兰提尔领导层坚信无实力的和平是危险的幻想，西方若因[[Moral Dualism|道德二元论]]放弃防务算法研发，将导致极权主义对手在地缘博弈中占据支配地位，从而使全球民主政体遭受灭顶之灾。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch03|(Karp & Zamiska, 2025, pp. 41–55)]]
 >
 > > [!axis] [[Predictive Policing|预测性警务]]民权争议 vs 城市公共安全救济
@@ -184,7 +186,7 @@ updated: 2026-11-11
 > [!citation-card] 卡普论企业神话学与共享文明叙事
 > 帕兰提尔的名字取自托尔金的《指环王》，有人甚至声称对托尔金的引用是‘极右翼’的最爱。这种指责代表了左翼无论在实质上还是在战略上的更大错误。将一家企业的目标植根于更广阔的语境和神话中，应该受到赞许，而不是被斥责。我们应当拥有更多共同的典籍、更多共享的故事，而不是越来越少——即便这些故事随着时间推移必须接受批判性的阅读。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch17|(Karp & Zamiska, 2025, pp. 199–200)]]
 >
-> *Palantir takes its name from The Lord of the Rings, by J. R. R. Tolkien, and some have suggested that Tolkien references are favorites of the “far right.” The critique is representative of the left’s broader error, both substantive and strategic. An interest in rooting the aims of a corporate enterprise in a broader context and mythology should be celebrated, not dismissed. We need more common tomes, more shared stories, not fewer, even if they must be read critically over time.*
+> *Palantir takes its name from The Lord of the Rings, by J. R. R. Tolkien, and some have suggested that Tolkien references are favorites of the “far right.” The critique is representative of the left’s broader error, both substantive and strategic. An interest in rooting the [[AIMS Programme|aims]] of a corporate enterprise in a broader context and mythology should be celebrated, not dismissed. We need more common tomes, more shared stories, not fewer, even if they must be read critically over time.*
 
 ---
 

@@ -5,9 +5,9 @@ aliases:
 summary: "John Hattie 发起的教育证据综合与学校改进框架，主张通过汇总海量元分析建立 d=0.40 关节点相对有效性判准，将教师确立为成就变异的核心因果枢纽（30%），依托学业进阶、显性成功标准与形成性反馈重塑教学评价性判断。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 258
-related_level: 25
-related_stars: "💎💎💎💎💎💎💎💎⭐"
+related_count: 261
+related_level: 26
+related_stars: "💎💎💎💎💎💎💎💎⭐⭐"
 related_color: "#ddd6fe"
 tags:
   - visible-learning
@@ -128,6 +128,7 @@ related_concepts:
   - "[[Publication Bias]]"
   - "[[Teacher Immediacy]]"
   - "[[Data Infrastructure]]"
+  - "[[Automaticity]]"
   - "[[Problematisation]]"
   - "[[Surface and Deep Structures of Instruction]]"
   - "[[Teacher Subject Matter Knowledge]]"
@@ -149,6 +150,7 @@ related_theories:
   - "[[Process-Product Paradigm]]"
   - "[[Wilber's Four-Quadrant Epistemological Model]]"
   - "[[Radical Constructivism]]"
+  - "[[Layered Abstraction Framework]]"
   - "[[Didactic Triangle]]"
   - "[[Legitimation Crisis]]"
 related_methods:
@@ -255,6 +257,7 @@ related_arguments:
   - "[[Argument_Blass_2020_JESP]]"
   - "[[Argument_Hattie_Hamilton_2020_Corwin]]"
   - "[[Argument_Jansen_2026_EPR]]"
+  - "[[Argument_Wu_Peng_2025_RED]]"
   - "[[Argument_Qvortrup_2015_Paideia]]"
   - "[[Argument_Sarbiewska_2019_KiW]]"
   - "[[Argument_Simpson_2017_JEdPolicy]]"
@@ -282,7 +285,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-02
-updated: 2026-12-09
+updated: 2026-12-12
 ---
 
 > [!tip] 知识网络与子条目维护分流指引
@@ -566,7 +569,7 @@ updated: 2026-12-09
 > | **效应量视觉修辞** | [[Barometer of Achievement]] | 概念 | 效应量气压计视觉修辞；维护半圆形仪表盘、四象限区间划分、[[Assessment Tools for Teaching and Learning\|asTTle]] 图示渊源与视觉修辞批判。 |
 > | **外部学理批判总揽** | [[Critiques of Visible Learning]] | 概念 | 外部学理批评全景枢纽；承接二阶元分析算法、欧陆及德语一般教学论（如 `Terhart (2014)` 编著）、新泰勒制与[[Ideology Critique\|意识形态批判]]，下辖细分批评子矩阵。 |
 > | **形成性测评原型** | [[Assessment Tools for Teaching and Learning]] | 测量工具 | 新西兰中小学读写与数学形成性测评与报告系统（asTTle）；承接诊断学情进阶原型、行政监控争议及与 VL 图示、测评逻辑的直接技术渊源。 |
-> | **实证[[Data Infrastructure\|数据基础设施]]** | [[Visible Learning Meta-X]] | 事实 / 项目 | 底层数据库；承接 2,100+ 项一阶元分析收录、因素层加权计算口径及自动化提取质控。 |
+> | **实证[[Data Infrastructure\|数据基础设施]]** | [[Visible Learning Meta-X]] | 事实 / 项目 | 底层数据库；承接 2,100+ 项一阶元分析收录、因素层加权计算口径及[[Automaticity\|自动化]]提取质控。 |
 > | **商业化与全球政策扩散** | [[Visible Learning Branding and Global Influences]] | 事实 / 事件 | 全球商业化与跨国政策总枢纽；收口 VLplus 专营培训、考文收购、高额版税追踪与德国、北欧及俄语区跨国采纳（下辖 [[German Translation of Visible Learning]]、[[Hattie på dansk]]、[[Visible Learning in Sweden]] 与 [[Russian Translation of Visible Learning]]，以及商业化观察工具 [[Visible Classroom]]）。 |
 > | **核心人物** | [[John Hattie]] | 人物 | 理论开创者与首席研究员；承接学者生平、学术转向、机构任职及学术声誉变迁。 |
 

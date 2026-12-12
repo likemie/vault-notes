@@ -10,10 +10,10 @@ aliases:
 summary: "利用人工智能算法对学习者认知状态、知识掌握与解题步骤（以及科学探究过程）进行细致建模并提供自适应个性化教学指导的计算机系统，涵盖良构问题解题分步支架与探究式智能导师系统（Inq-ITS），由领域模型、学生模型、教学模型与交互界面四大经典构件组成。"
 type: concept
 domain: "educational-technology"
-related_count: 59
-related_level: 5
-related_stars: "💎⭐⭐"
-related_color: "#fecdd3"
+related_count: 62
+related_level: 6
+related_stars: "💎💎"
+related_color: "#ddd6fe"
 tags:
   - educational-technology
   - ai-in-education
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Zone of Proximal Development]]"
   - "[[Academic Achievement]]"
   - "[[STEM Education]]"
+  - "[[Automaticity]]"
   - "[[Evaluative Judgement]]"
   - "[[Generative AI Agent in Education]]"
   - "[[Dialogue in Education]]"
@@ -63,9 +64,11 @@ related_concepts:
   - "[[Computer Simulation]]"
 related_theories:
   - "[[Cognitive Load Theory]]"
+  - "[[ACT-R]]"
   - "[[Virtue Epistemology]]"
   - "[[Pluralism]]"
 related_methods:
+  - "[[Knowledge Tracing]]"
   - "[[Meta-analysis]]"
   - "[[Experimental Research]]"
   - "[[Chain-of-Thought Prompting]]"
@@ -88,7 +91,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-08-25
-updated: 2026-12-08
+updated: 2026-12-12
 ---
 
 > [!def] Intelligent Tutoring Systems
@@ -112,7 +115,7 @@ updated: 2026-12-08
 
 > [!boundary]- 概念边界
 > - **不等于 计算机辅助教学（Computer-Assisted Instruction, CAI）** 传统 CAI 采用预设的分支跳转逻辑，无法根据学习者解题过程中的认知概率模型进行动态推断与分步干预。
-> - **不等于 操练与练习程序（Drill-and-Practice Programs）** 操练程序侧重于对既有记忆与自动化反应的机械强化，仅提供正误判定与答案反馈，无法自主引导全新概念与高级程序性技能的系统建构。
+> - **不等于 操练与练习程序（Drill-and-Practice Programs）** 操练程序侧重于对既有记忆与[[Automaticity|自动化]]反应的机械强化，仅提供正误判定与答案反馈，无法自主引导全新概念与高级程序性技能的系统建构。
 > - **不等于 通用大语言模型（LLM）与开放式生成系统** 传统 ITS 拥有确定性、预设且透明的学科领域规则模型与教学策略模型，提供的是具有可追溯性与因果可恢复性的过程性步骤脚手架（Procedural Scaffolding with Predetermined Standards）；而生成式大模型在劣构领域提供概率性综合，极易跨越边界直接输出承载判断型协助，置换学习者的[[Evaluative Judgement\|评价性判断]]。[[Argument_Du_Yuan_2026_AIS\|(Du & Yuan, 2026, pp. 3–5)]]
 
 ---
@@ -131,7 +134,7 @@ updated: 2026-12-08
 
 > [!feature] 智能导师系统四大经典构件与前沿架构
 > - **领域模型（Domain / Expert Model）** 储存学科的事实、概念、定理推导规则与多路径解题逻辑，代表领域专家的知识结构体系与正确解题空间。[[Argument_Liu_2026_CHBR\|(Liu et al., 2026, pp. 2–3)]]
-> - **学生模型（Student / Learner Model）** 动态表征与追踪学习者当前的知识掌握概率、技能熟练度与常见错误[[Cognitive Bias|认知偏差]]，经典方法包括贝叶斯知识追踪（Bayesian Knowledge Tracing, BKT）与深度知识追踪（Deep Knowledge Tracing, DKT）。
+> - **学生模型（Student / Learner Model）** 动态表征与追踪学习者当前的知识掌握概率、技能熟练度与常见错误[[Cognitive Bias|认知偏差]]，经典方法包括贝叶斯[[Knowledge Tracing|知识追踪]]（Bayesian Knowledge Tracing, BKT）与深度知识追踪（Deep Knowledge Tracing, DKT）。
 > - **教学模型（Pedagogical / Tutor Model）** 依据学生模型与领域模型的差异，动态决定教学干预的时机、反馈类型以及提示层级（从微线索、定向提示到概念解释与答案呈现），并实施[[Scaffolding\|脚手架]]的渐进撤除。[[Argument_Liu_2026_CHBR\|(Liu et al., 2026, p. 7)]]
 > - **用户界面（User Interface）** 提供学生输入推导步骤、书写代码或进行多模态交互的操作空间，并即时呈现图式表征与自适应[[Feedback\|教学反馈]]。
 > - **探究式智能导师架构（Inquiry ITS & Teacher Dashboard）** 将传统步骤诊断拓展至开放科学探究，利用教育数据挖掘解析实验操作日志，内置虚拟智能代理（如 Rex）提供实时微观支架，并借助教师实时看板（如 [[Inq-Blotter]]）将学生探究卡点转化为教师现场介入建议，实现[[Man-Computer Symbiosis|人机协同]]双轨支架协同联动（Gobert et al., 2013, 2023; Dickler et al., 2021; [[Argument_DeJong_2023_ERR\|De Jong et al., 2023, pp. 9–10]]）。
@@ -225,7 +228,7 @@ updated: 2026-12-08
 
 > [!dev-timeline] 智能导师系统的演进历程
 > - **1970年代 规则推理系统发轫** SCHOLAR 与 WHY 等早期系统探索利用语义网络进行[[Socrates\|苏格拉底]]式人机问答辅导，奠定计算机自适应问答雏形。
-> - **1980年代至1990年代 认知导师成型** 约翰·安德森（John R. Anderson）基于 ACT-R 认知架构开发代数与几何认知导师（Cognitive Tutors），确立基于产生式规则（Production Rules）的精细步骤诊断模型。
+> - **1980年代至1990年代 认知导师成型** 约翰·安德森（John R. Anderson）基于 [[ACT-R]] 认知架构开发代数与几何认知导师（Cognitive Tutors），确立基于产生式规则（Production Rules）的精细步骤诊断模型。
 > - **2000年代 概率推断与数据驱动转型** Corbett 与 Anderson 提出的贝叶斯知识追踪（BKT）模型广泛应用于 Carnegie Learning 与 Khan Academy 等平台，实现对知识掌握状态的连续概率拟合。
 > - **2010年代 约束基辅导与对话系统拓展** 引入约束满足理论（Constraint-Based Tutors）与自然语言多轮交互（如 AutoTutor），探索结合眼动追踪等生理数据辅助[[Metacognition\|元认知]]监控。
 > - **2020年 中学理科因果证据整合** Hillmayr et al. (2020) 基于全球 92 项[[Experimental Research\|实验研究]]进行系统[[Meta-analysis\|元分析]]，确立了智能辅导系统在理科领域显著优于操练与超媒体软件的实证地位，并揭示了教师专业培训的关键调节机制。[[Argument_Knogler_2025_BB\|(Knogler et al., 2025)]]

@@ -6,7 +6,7 @@ aliases:
 summary: "以生物学复杂性为尺度划分学习研究的五个层次，界定跨层次转化的三种类型与逐层转译约束，用于弥合神经科学与教育实践之间的鸿沟"
 type: theory
 theory_field: "learning-science-cognitive-science"
-theory_related_count: 23
+theory_related_count: 24
 theory_related_level: 2
 theory_related_stars: "⭐⭐"
 theory_related_color: "#e0e7ff"
@@ -41,7 +41,8 @@ related_instruments: []
 related_persons:
   - "[[John Hattie]]"
   - "[[Thomas Kuhn]]"
-related_facts: []
+related_facts:
+  - "[[Science of Learning Research Centre]]"
 related_arguments:
   - "[[Argument_Wu_Peng_2025_RED]]"
 confidence: medium
@@ -64,7 +65,7 @@ updated: 2026-12-12
 ---
 
 > [!theory-origin] 提出者如何形成理论
-> - **提出者与原始文本** 格雷戈里·多诺霍（Gregory Donoghue）、贾里德·霍瓦斯（Jared Horvath）与[[John Hattie|约翰·哈蒂]]（John Hattie）等澳大利亚学习科学研究中心（Science of Learning Research Centre，SLRC）团队成员于 2017 年前后提出该框架，并在后续[[Systematic Review|系统综述]]中加以深化。[[Argument_Wu_Peng_2025_RED|(伍绍杨和彭正梅, 2025)]]
+> - **提出者与原始文本** 格雷戈里·多诺霍（Gregory Donoghue）、贾里德·霍瓦斯（Jared Horvath）与[[John Hattie|约翰·哈蒂]]（John Hattie）等[[Science of Learning Research Centre|澳大利亚学习科学研究中心]]（Science of Learning Research Centre，SLRC）团队成员于 2017 年前后提出该框架，并在后续[[Systematic Review|系统综述]]中加以深化。[[Argument_Wu_Peng_2025_RED|(伍绍杨和彭正梅, 2025)]]
 > - **原初问题** 教育领域对神经科学成果的过度简化与商业包装催生了[[Learning Styles|学习风格]]测试、左右脑学习等神经迷思，亟需一套机制解释为何实验室脑成像结果无法直接等价于课堂教学法。[[Argument_Wu_Peng_2025_RED|(伍绍杨和彭正梅, 2025)]]
 > - **理论资源与材料** 框架吸收了[[Thomas Kuhn|托马斯·库恩]]（Thomas Kuhn）的“不可[[Commensuration|通约]]性”（incommensurability）概念以及复杂系统中的涌现（emergent properties）思想，并结合语言学习实验与“大脑训练项目”争议等经验案例加以构建。[[Argument_Wu_Peng_2025_RED|(伍绍杨和彭正梅, 2025)]]
 

@@ -10,7 +10,7 @@ aliases:
 summary: "英国控制论学者罗斯·阿什比提出的控制论奠基性法则，指出控制系统的内部多样性必须至少等于或大于被控制系统的扰动多样性方能维持有效调控；在公共治理与教育组织中，该法则揭示了单一中心自上而下的科层规制因无法穷举专业网络的内在复杂性而陷入多样性赤字与必然失灵，为远距离操纵与去中心化自组织调节提供了控制论认识论基础。"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 24
+theory_related_count: 25
 theory_related_level: 2
 theory_related_stars: "⭐⭐"
 theory_related_color: "#e0e7ff"
@@ -24,6 +24,7 @@ related_concepts:
   - "[[Epistemology]]"
   - "[[Steering at a Distance]]"
   - "[[Heterogeneity]]"
+  - "[[Automaticity]]"
   - "[[Variable]]"
   - "[[Complexity Reduction]]"
   - "[[Paradigm]]"
@@ -54,7 +55,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-12
-updated: 2026-11-19
+updated: 2026-12-12
 ---
 
 ---
@@ -72,7 +73,7 @@ updated: 2026-11-19
 
 > [!theory-origin] 提出者如何形成理论
 > - **提出者与原始文本** 英国控制论先驱罗斯·阿什比（W. Ross Ashby, 1956）在《控制论导论》（*An Introduction to Cybernetics*）第 11 章正式提出并数学证明了必要多样性定律（Law of Requisite Variety）。
-> - **原初问题** 在通信与自动化控制中，面对复杂未知的环境干扰（Disturbance, $D$），调节器（Regulator, $R$）需要具备多大的动作容量，才能将受控系统关键[[Variable|变量]]（Essential Variables, $E$）维持在生存容许区间之内。
+> - **原初问题** 在通信与[[Automaticity|自动化]]控制中，面对复杂未知的环境干扰（Disturbance, $D$），调节器（Regulator, $R$）需要具备多大的动作容量，才能将受控系统关键[[Variable|变量]]（Essential Variables, $E$）维持在生存容许区间之内。
 > - **理论资源与材料** 香农（Claude Shannon）信息论中的熵概念、控制工程中的负反馈回路模型、神经生理学中的自稳态（Homeostasis）机制。
 > - **形成路径** 阿什比通过严格的组合集论证明：目标变量的可能状态数（熵）之下限，等于环境扰动的多样性减去调节器自身的多样性（$V_E \ge V_D - V_R$）。若调节器的可能反应数少于外部干扰数，差额部分的多样性必然无情地穿透至结果中，破坏系统稳定性。
 

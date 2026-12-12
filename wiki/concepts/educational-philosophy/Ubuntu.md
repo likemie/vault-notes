@@ -5,7 +5,7 @@ aliases:
 summary: "强调个体在关系中成其为人的非洲关系性伦理哲学，并在现代技术哲学与教育学中用于重构算法治理、促进共情与化解认识不正义。"
 type: concept
 domain: "educational-philosophy"
-related_count: 27
+related_count: 29
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -19,6 +19,7 @@ tags:
 - region/global
 related_concepts:
   - "[[Ontology]]"
+  - "[[Instrumental Rationality]]"
   - "[[Epistemic Scaffolding]]"
   - "[[Generative Artificial Intelligence]]"
   - "[[Posthumanism]]"
@@ -29,6 +30,7 @@ related_concepts:
   - "[[Knowledge Production]]"
   - "[[Theory of Knowledge]]"
   - "[[Pedagogical Subject]]"
+  - "[[Automaticity]]"
   - "[[Creativity]]"
   - "[[Critical Pedagogy]]"
   - "[[Epistemic Agency]]"
@@ -54,7 +56,7 @@ related_arguments:
 confidence: medium
 status: active
 created: '2026-05-08'
-updated: 2026-11-19
+updated: 2026-12-12
 ---
 
 ## 定义
@@ -62,7 +64,7 @@ updated: 2026-11-19
 乌班图（Ubuntu）起源于南部非洲班图语系传统，是非洲传统哲学的核心伦理与[[Ontology|本体论]]基石。
 
 > [!def] Ubuntu
-> 乌班图的核心格言是“一个人之所以为人，是因为他人”（班图语：*Umuntu ngumuntu ngabantu*；英语：*I am because we are*）。该哲学将人的存在确立为彻底的关系性存在：个体是在与共同体他者、先祖及生态自然构成的活态互动网络中，通过相互承认与伦理责任才逐步成其为人，有别于孤立自足、先验存在的理性原子。在当代教育哲学与技术伦理中，该概念被进一步阐发为批判工具理性、化解算法[[Epistemic Injustice|认识不正义]]与重构人机教育关系的规范性伦理资源。[[Argument_Amos_2022_Springer|(Amos, 2022, p. 64)]]; [[Argument_Smith_2026_SPE|(Smith, 2026, pp. 9–10)]]
+> 乌班图的核心格言是“一个人之所以为人，是因为他人”（班图语：*Umuntu ngumuntu ngabantu*；英语：*I am because we are*）。该哲学将人的存在确立为彻底的关系性存在：个体是在与共同体他者、先祖及生态自然构成的活态互动网络中，通过相互承认与伦理责任才逐步成其为人，有别于孤立自足、先验存在的理性原子。在当代教育哲学与技术伦理中，该概念被进一步阐发为批判[[Instrumental Rationality|工具理性]]、化解算法[[Epistemic Injustice|认识不正义]]与重构人机教育关系的规范性伦理资源。[[Argument_Amos_2022_Springer|(Amos, 2022, p. 64)]]; [[Argument_Smith_2026_SPE|(Smith, 2026, pp. 9–10)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 确立关系先于实体的关系本体论（Relational Ontology），将主体性界定为在互依互惠关系中动态生成的品质。
@@ -135,7 +137,7 @@ updated: 2026-11-19
 本命题将乌班图外推至当代智能技术治理领域，为打破算法垄断与保护求知者主体性提供规范依据。
 
 > [!concept-lens] 算法伦理与[[Pedagogical Subject|教育主体]]性防御
-> 聚焦自动化预测与生成式模型在专业实践中引发的信任危机与主体剥夺，构建对抗技术霸权的伦理防线。
+> 聚焦[[Automaticity|自动化]]预测与生成式模型在专业实践中引发的信任危机与主体剥夺，构建对抗技术霸权的伦理防线。
 
 > [!claim] Ferlito, B., & De Proost, M.
 > **乌班图三大原则对医疗算法不正义的防御** 针对焦尔贾·波齐（Giorgia Pozzi, 2023）揭示的处方药监测程序（Prescription Drug Monitoring Programmes, PDMP）中机器学习算法侵害患者信任的证词不正义，费利托与德普罗斯特论证指出，乌班图的伦理进路能够有效弥补传统生物医学伦理中个体主义原则的不足。通过承认患者多元的生活情境与经验视角、促进专业医生与普通患者在不同认知层级之间的情感共鸣与理解，以及坚决拆解算法评分所强化的专家专断与权力不平等，乌班图成功修复了人机决策中的认识正义。[[Argument_Smith_2026_SPE|(Smith, 2026, pp. 9–10)]]
@@ -165,7 +167,7 @@ updated: 2026-11-19
 > - **传统原初形态 — 南部非洲本土生活世界** 作为班图语系民族世代相传的伦理准则与谚语智慧，强调部落社群内部的守望互助、调解协商与对先祖神灵的敬畏连带。
 > - **1990s — 后种族隔离时期的国家与宪政建构** 伴随南非民主转型与真相与和解委员会（TRC）的运作，德斯蒙德·图图（Desmond Tutu）等学者与领袖将乌班图提升为国家和解与宪政人道主义的核心哲学基础，确立修复性正义（Restorative Justice）原则。
 > - **2020s 初 — 全球[[Posthumanism|后人类主义]]教育哲学对话** [[Argument_Amos_2022_Springer|Amos (2022)]] 等学者挖掘乌班图的关系[[Ontology|本体论]]资源，与西方后人类主义理论形成跨文化共振，用于反思[[Neoliberalism|新自由主义]]教育改革对竞争个体的[[Alienation|异化]]塑造。（p. 64）
-> - **2023 至今 — 算法伦理与教育认识正义跨界应用** 面对医疗大数据与大语言模型的认知冲击，Pozzi (2023)、Ferlito and De Proost (2023) 与 [[Argument_Smith_2026_SPE|Smith (2026)]] 将乌班图转化为抵御自动化认知压迫的实践原则，在[[Man-Computer Symbiosis|人机协同]]中捍卫人类主体的求知发展权。（pp. 9–10）
+> - **2023 至今 — 算法伦理与教育认识正义跨界应用** 面对医疗大数据与大语言模型的认知冲击，Pozzi (2023)、Ferlito and De Proost (2023) 与 [[Argument_Smith_2026_SPE|Smith (2026)]] 将乌班图转化为抵御[[Automaticity|自动化]]认知压迫的实践原则，在[[Man-Computer Symbiosis|人机协同]]中捍卫人类主体的求知发展权。（pp. 9–10）
 
 ---
 

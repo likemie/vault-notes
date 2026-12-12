@@ -7,7 +7,7 @@ title: "Argument_Hattie_Hamilton_2018_Corwin"
 argument_key: "Argument_Hattie_Hamilton_2018_Corwin"
 argument_display_title: "Education cargo cults must die"
 argument_kind: "report"
-argument_related_count: 61
+argument_related_count: 62
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -46,6 +46,7 @@ related_concepts:
   - "[[School Effectiveness]]"
   - "[[IKEA Effect]]"
   - "[[Halo Effect]]"
+  - "[[Automaticity]]"
   - "[[Microteaching]]"
   - "[[International Baccalaureate]]"
   - "[[Adjustment to College]]"
@@ -103,7 +104,7 @@ sources:
 part_of:
 status: active
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-12
 ---
 
 ---
@@ -269,7 +270,7 @@ updated: 2026-12-08
 
 > [!tension] 教师专业成长曲线与卡尼曼双系统思维转换（Henry et al., 2011; Kahneman, 2011, p. 35）
 > - **慢思考阶段** 入职前两年教师学习曲线极陡（第一年习得全部教学知识的半数，第二年再增一半，职前培训贡献甚微），此阶段依赖刻意、反思、费力且疲惫的慢思考，对有效与无效证据保持高度开放。
-> - **快思考高原期** 入职约三年后，教学行为趋于自动化、反射化且不再耗神，教师进入快思考高原期，容易停止学习、反思与自我评估，当新学生不适应既有套路时倾向归咎于学生缺陷；这亦解释了为何单纯教龄增长并不必然提升教学质量。
+> - **快思考高原期** 入职约三年后，教学行为趋于[[Automaticity|自动化]]、反射化且不再耗神，教师进入快思考高原期，容易停止学习、反思与自我评估，当新学生不适应既有套路时倾向归咎于学生缺陷；这亦解释了为何单纯教龄增长并不必然提升教学质量。
 >
 > **课堂观察的正确定位** 观察应从高推论评价转向自动化高频行为编码与学生学习反馈[[Questionnaire|问卷]]（如教师是否把难点讲清楚、课堂是否学会纠正错误），并将录像[[Microteaching|微格教学]]与同伴观课严格限定在发展性研讨而非人事考评，聚焦教师对学生的影响而非表层表演，同时清醒认识不存在完美无瑕的感知（Nietzsche, 1891, pp. 33–34, 36）。
 

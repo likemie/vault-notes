@@ -9,7 +9,7 @@ aliases:
 summary: "指教师在教学互动中通过眼神接触、微笑、开放姿态、幽默与直呼姓名等言语与非言语行为，缩短师生间物理与心理距离并增进人际亲和感、情感认同与感知学习效果的教学沟通构念"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 30
+related_count: 31
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Learning Strategies]]"
   - "[[Student Attitude]]"
   - "[[Problem Solving]]"
+  - "[[Automaticity]]"
   - "[[Placement, Formative, Diagnostic, and Summative Testing]]"
   - "[[Affective Outcomes]]"
   - "[[Instructional Design]]"
@@ -61,7 +62,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-17
-updated: 2026-12-05
+updated: 2026-12-12
 ---
 
 （教师即时性 / 教师亲和力）
@@ -92,7 +93,7 @@ updated: 2026-12-05
 > |---|---|---|---|
 > | **核心机制** | 缩短人际心理距离，激发情感连接与安全感 | 揭示目标标准差距，引导[[Learning Strategies\|认知策略]]修正 | 呈现后置刺激物，提高特定行为发射概率 |
 > | **信息承载** | 微笑、目光接触、幽默、包容性称谓 | 具体错误定位、算法指导、概念澄清 | 代币、分数、泛化表扬、特权奖励 |
-> | **主要影响领域** | 情感学习、课程[[Student Attitude\|态度]]、对教师的喜爱度 | 概念理解深化、[[Problem Solving\|问题解决]]技能达标 | 任务持续在轨率、自动化动作熟练度 |
+> | **主要影响领域** | 情感学习、课程[[Student Attitude\|态度]]、对教师的喜爱度 | 概念理解深化、[[Problem Solving\|问题解决]]技能达标 | 任务持续在轨率、[[Automaticity\|自动化]]动作熟练度 |
 > | **典型测量工具** | 教师即时性自陈量表（VBI / NVBI） | [[Placement, Formative, Diagnostic, and Summative Testing\|形成性测验]]增值、错题修正率 | 压杆/按键频数记录、课堂在轨观察规程 |
 
 ---

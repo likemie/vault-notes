@@ -10,7 +10,7 @@ aliases:
 summary: "人工智能与教育技术学概念，指大语言模型等生成式系统输出看似连贯权威、语法高度流畅但实际上偏离客观事实、缺乏真实依据、虚构引用或逻辑自相矛盾的内容现象。"
 type: concept
 domain: "educational-technology"
-related_count: 55
+related_count: 57
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -23,6 +23,7 @@ tags:
 related_concepts:
   - "[[Generative Artificial Intelligence]]"
   - "[[Document]]"
+  - "[[Instructional Design]]"
   - "[[Epistemological Vigilance]]"
   - "[[Critical Thinking]]"
   - "[[Scaffolding]]"
@@ -68,7 +69,8 @@ related_methods:
   - "[[Randomised Controlled Trials]]"
   - "[[Multimodal Discourse Analysis]]"
   - "[[Random Sampling]]"
-related_persons: []
+related_persons:
+  - "[[Giambattista Vico]]"
 related_arguments:
   - "[[Argument_Li_2026_CEAI]]"
   - "[[Argument_Zhao_2025_JIntell]]"
@@ -85,7 +87,7 @@ related_facts:
 confidence: high
 status: active
 created: 2026-09-02
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 （AI 幻觉 / 大模型幻觉）
@@ -97,7 +99,7 @@ updated: 2026-11-11
 
 > [!concept-lens] 概念透镜
 > - **含义** 区别于软件运行时的程序崩溃或逻辑报错，AI 幻觉是一种“静默且自信的错误生成”——系统以完美的自然语言包装虚假命题。
-> - **用途** 在教育技术中具有“双刃剑”属性：既是诱发学生误解与学术失范的首要风险源，也是教学设计中通过“红队查错任务”激发[[Epistemological Vigilance\|认识论警觉]]与[[Critical Thinking\|批判性思维]]的核心[[Scaffolding\|认知脚手架]]。
+> - **用途** 在教育技术中具有“双刃剑”属性：既是诱发学生误解与学术失范的首要风险源，也是[[Instructional Design|教学设计]]中通过“红队查错任务”激发[[Epistemological Vigilance\|认识论警觉]]与[[Critical Thinking\|批判性思维]]的核心[[Scaffolding\|认知脚手架]]。
 > - **边界** 不等同于故意欺诈（AI 缺乏欺骗意图），亦不等同于单纯的训练数据偏见（幻觉常在无偏见情境下纯因概率拟合与联想泛化而凭空生成）。
 
 > [!citation-card] 关键表述：事实核查与去幻觉查错的教学转化（[[Argument_Li_2026_CEAI\|Li et al., 2026]]）
@@ -251,7 +253,7 @@ updated: 2026-11-11
 > - **“提示词去幻觉迭代与辩护答辩”考核规程（[[Argument_Wu_2025_ER\|Wu et al., 2025]]）**
 >   在统计决策与研究设计课中，要求学生利用提示词迫使模型暴露其潜在的逻辑幻觉与适用边界，并将去幻觉的多源核验记录与同行评议辩护作为核心考核依据。
 > - **中学生多模态[[Scientific Explanation|科学解释]]“去伪存真与机制补全”探究（[[Argument_Han_Gutierez_2026_IJSE\|Han & Gutierez, 2026]]）**
->   初中科学课上引导学生运用四维科学解释标准审查 AI 生成的四季豆生长童话与植物根部插图，自主发现机制断裂与图解表征失真，并重构提示词以补全因果微观机制。
+>   初中科学课上引导学生运用四[[Giambattista Vico|维科]]学解释标准审查 AI 生成的四季豆生长童话与植物根部插图，自主发现机制断裂与图解表征失真，并重构提示词以补全因果微观机制。
 > - **随堂低利害对比与事实核查微实验（[[Argument_Smith_2026_SPE\|Smith, 2026]]）**
 >   教师在课堂上设计低利害任务（如撰写感谢信），引导学生将自主完成的初稿与大模型版本并置对比，逐句排查 AI 生成的事实细节并反向审问修辞理由，使学生在无高压考核的情境下固化对 AI 自信幻觉的事实核查习惯。
 

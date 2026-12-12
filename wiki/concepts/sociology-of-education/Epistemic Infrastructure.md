@@ -9,10 +9,10 @@ aliases:
 summary: "由测量物质载体、跨国行动者网络互联与治理技术三层互动构成的政策知识生产与验证架构，指涉通过数据指标、标准规程与分类注册系统将地方性异质实践编码为可比等价信息，驱动超国家政策空间在缺乏法定立法规制下实现自愿协调与持续扩张的社会-技术网络。"
 type: concept
 domain: "sociology-of-education"
-related_count: 27
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 34
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - concept/sociology-of-education
   - theme/infrastructure
@@ -23,19 +23,24 @@ related_concepts:
   - "[[Science and Technology Studies]]"
   - "[[Knowledge Production]]"
   - "[[Commensuration]]"
+  - "[[Epistemology]]"
   - "[[Emergence]]"
   - "[[Data Infrastructure]]"
   - "[[Policy Network]]"
   - "[[Cognitive Authority]]"
   - "[[Epistemic Community]]"
   - "[[Transnational Education]]"
-  - "[[Epistemology]]"
   - "[[Hard Power]]"
   - "[[Scientific Mobility]]"
+  - "[[Automaticity]]"
+  - "[[Synthetic Governance]]"
+  - "[[Cognitive Infrastructures]]"
+  - "[[Pedagogical Subject]]"
   - "[[State Educational Sovereignty]]"
   - "[[Student Mobility]]"
   - "[[Champ]]"
-related_theories: []
+related_theories:
+  - "[[Beyond-Human Spatialities]]"
 related_methods:
   - "[[Analytic Framework]]"
   - "[[Questionnaire]]"
@@ -51,12 +56,14 @@ related_facts:
   - "[[European Tertiary Education Register]]"
   - "[[Database of External Quality Assurance Results]]"
   - "[[UN Sustainable Development Goals]]"
+  - "[[Council of Europe]]"
 related_arguments:
   - "[[Argument_Grek_2024_EERJ]]"
+  - "[[Argument_Beech_2025_CE]]"
 confidence: high
 status: active
 created: 2026-10-28
-updated: 2026-12-09
+updated: 2026-12-12
 ---
 
 ---
@@ -69,7 +76,7 @@ updated: 2026-12-09
 > - **用途** 帮助研究者透视超国家组织如何在缺乏直接立法管辖权的前提下，依托技术性测量与注册网络实现深层政策渗透与一体化塑造。
 > - **边界** 该概念侧重于知识生产、验证标准与跨国治理技术的结构性交织，不同于纯粹物理层面的计算硬件网络，亦不局限于无制度物化载体的纯粹学术观念流派。
 
-> [!citation-card|notitle] 认识论基础设施的三层分析框架
+> [!citation-card|notitle] [[Epistemology|认识论]]基础设施的三层分析框架
 > 认识论基础设施通过测量物质载体、行动者与测量的互联以及治理机制三个层面的互动展开分析：第一层关注数据、指标与报告等物质载体；第二层考察行动者网络、专家社群与协调实践构成的互联系统；第三层审视这一知识架构对更广泛政策空间与超国家治理秩序的重构机制。[[Argument_Grek_2024_EERJ|(Grek & Russell, 2024, pp. 219–220)]]
 >
 > *Building on our use of the term elsewhere (Bandola-Gill et al., 2022), this article conceptualises the [[Emergence|emergence]] and consolidation of an epistemic infrastructure of measurement relating to quality assurance and measurement within European higher education as an interplay of three levels: the materialities of measurement; interlinkages between actors and between actors and measures and finally, the use of QA as the means to govern not only higher education but the [[European Education Area]] as a whole.*
@@ -114,7 +121,7 @@ updated: 2026-12-09
 ---
 
 > [!concept-proposition] 命题二｜认识论基础设施通过微观数据互联替代法定[[Hard Power|硬权力]]以实现深层政策一体化
-> **技术替代与深层一体化** 探究认识论基础设施如何在缺乏超国家硬性立法权的宪制约束下，依托高校微观注册库与质保结果数据库的互联互通，将文凭自动互认与[[Scientific Mobility|学术流动]]转化为日常行政的自动化核验。
+> **技术替代与深层一体化** 探究认识论基础设施如何在缺乏超国家硬性立法权的宪制约束下，依托高校微观注册库与质保结果数据库的互联互通，将文凭自动互认与[[Scientific Mobility|学术流动]]转化为日常行政的[[Automaticity|自动化]]核验。
 
 > [!claim] Grek, S. & Russell, I.
 > **技术[[Commensuration|通约]]性替代行政互审与一体化物化** 在《[[EU|欧洲联盟]]运作条约》第 165 条严格限制超国家立法的背景下，[[European Education Area|欧洲教育区]]建设无法依赖强制性指令。欧洲高等教育治理转向认识论基础设施，通过将 [[European Standards and Guidelines|ESG]] 准则通约化、[[European Quality Assurance Register for Higher Education|EQAR]] 准入名录化，以及 [[European Tertiary Education Register|ETER]] 高校底账与 [[Database of External Quality Assurance Results|DEQAR]] 认证结果数据库的底层代码级打通，将政治互信转化为技术系统的自动化核验工作流；这一机制规避了主权让渡争议，赋予大学服务于全球欧洲地缘战略的核心载体功能。[[Argument_Grek_2024_EERJ|(Grek & Russell, 2024, pp. 216, 228–232)]]
@@ -132,7 +139,7 @@ updated: 2026-12-09
 > [!dev-timeline] 概念演变
 > - **2022 — 全球治理分析提出** [[Sotiria Grek|索蒂丽亚·格雷克]]（Sotiria Grek）等学者在研究[[UN Sustainable Development Goals|联合国可持续发展目标]]（SDGs）量化指标体系时提出认识论基础设施概念，用于解析全球公共政策中的度量政治与[[Knowledge Production|知识生产]]。
 > - **2024 — 高等教育跨国治理深化** Grek 与 Ian Russell 将该分析视角引入欧洲高等教育质量保障研究，系统拆解物质载体、行动者互联与政策空间演进的三层动态机制。[[Argument_Grek_2024_EERJ|(Grek & Russell, 2024, pp. 216, 219–220)]]
-> - **2025 — 人工智能认知基础设施与[[Synthetic Governance|合成治理]]转向** [[Argument_Beech_2025_CE|Beech et al. (2025, pp. 192–193)]] 结合 Sellar and Gulson (2021) 与 Gulson et al. (2022) 指出，数字平台和人工智能构成的认知基础设施（cognitive infrastructures）催生了改变教育决策方式的自动化思维，促成人机混合的合成治理，并依托可视化界面主动建构教育主体与规范（Lewis et al., 2022）。
+> - **2025 — 人工智能认知基础设施与[[Synthetic Governance|合成治理]]转向** [[Argument_Beech_2025_CE|Beech et al. (2025, pp. 192–193)]] 结合 Sellar and Gulson (2021) 与 Gulson et al. (2022) 指出，数字平台和人工智能构成的认知基础设施（[[Cognitive Infrastructures|cognitive infrastructures]]）催生了改变教育决策方式的自动化思维，促成人机混合的合成治理，并依托可视化界面主动建构[[Pedagogical Subject|教育主体]]与规范（Lewis et al., 2022）。
 
 ---
 
@@ -161,7 +168,7 @@ updated: 2026-12-09
 > | [[Transnational Education]] | 概念 | 关键应用场域，在缺乏超国家法定管辖权时依托基础设施实现柔性协调。 |
 > | [[Synthetic Governance]] | 概念 | 认知基础设施与自动化思维同人类价值语言结合形成的新型治理模式（[[Argument_Beech_2025_CE\|Beech et al., 2025]]）。 |
 > | [[Beyond-Human Spatialities]] | 理论 | 将人工智能与认知基础设施视作参与政策制定与主体建构的超越人类行动要素（[[Argument_Beech_2025_CE\|Beech et al., 2025]]）。 |
-> | [[European Education Area]] | 事实 | 治理政策空间，欧洲委员会依托质保基础设施推进高等教育深层一体化。 |
+> | [[European Education Area]] | 事实 | 治理政策空间，[[Council of Europe\|欧洲委员会]]依托质保基础设施推进高等教育深层一体化。 |
 > | [[Bologna Process]] | 事实 | 历史制度发端，促成欧洲学分转换系统与质量保障准则的建立与扩散。 |
 > | [[Sotiria Grek]] | 人物 | 政策社会学者，系统提出并阐述认识论基础设施的三层分析框架。 |
 

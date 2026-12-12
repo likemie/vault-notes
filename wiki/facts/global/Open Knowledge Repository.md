@@ -11,7 +11,7 @@ subtype: program
 region: global
 fact_region: "global"
 fact_kind: "program"
-fact_related_count: 22
+fact_related_count: 23
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
@@ -27,6 +27,7 @@ tags:
 related_concepts:
   - "[[Document]]"
   - "[[Knowledge Management]]"
+  - "[[Automaticity]]"
   - "[[Paradigm]]"
   - "[[Epistemology]]"
   - "[[Cognitive Authority]]"
@@ -54,7 +55,7 @@ related_methods:
 confidence: high
 status: active
 created: 2026-10-22
-updated: 2026-12-03
+updated: 2026-12-12
 ---
 
 # Open Knowledge Repository
@@ -111,7 +112,7 @@ updated: 2026-12-03
 > - **全球学术与政策受众** 发展中国家各级政府官员、大学图书馆、独立智库研究人员与基层教育工作队伍。
 
 > [!pathways] 实施路径与管理
-> - **全流程电子化入库流程** 研究成果在完成内部同行评议与最终签署交付时，自动化触发元数据标定并推送至公开仓储。
+> - **全流程电子化入库流程** 研究成果在完成内部同行评议与最终签署交付时，[[Automaticity|自动化]]触发元数据标定并推送至公开仓储。
 > - **多渠道免阻断访问优化** 针对发展中国家网络带宽受限实际，设计高度轻量化的纯文本浏览与低带宽自适应下载模式。
 
 ---

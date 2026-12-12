@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: france
 person_region: "france"
-person_related_count: 35
+person_related_count: 36
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Lifelong Learning]]"
   - "[[Tacit Knowledge]]"
   - "[[Smart Specialisation]]"
+  - "[[Automaticity]]"
   - "[[Discourse]]"
   - "[[Knowledge Management]]"
   - "[[Paradigm]]"
@@ -70,7 +71,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-14
-updated: 2026-12-03
+updated: 2026-12-12
 ---
 
 ---
@@ -88,7 +89,7 @@ updated: 2026-12-03
 ---
 
 > [!timeline] 生平与职涯
-> - **1955 年** 出生于法国，早年在里昂第二大学攻读经济学，获经济学博士学位，早期聚焦于技术变革、产业经济学与自动化扩散机制研究。
+> - **1955 年** 出生于法国，早年在里昂第二大学攻读经济学，获经济学博士学位，早期聚焦于技术变革、产业经济学与[[Automaticity|自动化]]扩散机制研究。
 > - **1985–1993 年** 担任[[CNRS|法国国家科学研究中心]]（[[CNRS]]）研究员及里昂第二大学技术经济与生产组织研究所（LEST）研究主任，深入考察专利制度、知识产权与企业技术溢出。
 > - **1993–2000 年** 担任巴黎第九大学经济学教授并兼任 [[OECD]] 科学、技术与产业司资深顾问；1996 年与[[Bengt-Åke Lundvall|本格特-奥克·伦德瓦尔]]（[[Bengt-Åke Lundvall]]）深度合作，主编 OECD 里程碑报告《[[Knowledge-Based Economy|知识经济]]中的就业与增长》，系统奠定“学习型经济”政策[[Discourse|话语]]。
 > - **2000–2004 年** 出任[[Centre for Educational Research and Innovation|经合组织教育研究与创新中心]]（[[Centre for Educational Research and Innovation|CERI]]）高级顾问，推动发布《学习型社会的[[Knowledge Management|知识管理]]》（*Knowledge Management in the Learning Society*, 2000）；2004 年出版经典理论著作《知识经济学》（*The Economics of Knowledge*）。

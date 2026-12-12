@@ -9,7 +9,7 @@ aliases:
 summary: "适应智能与数据密集型科学范式的新型学术交流与成果发布基础设施；批判并替代源自17世纪印刷时代的静态PDF期刊文章，以集成实时数据流、可执行代码容器（Docker/Conda）、环境依赖与自动化测试管道的动态交互式笔记本为知识发布基准，支持自动化AI复现代理进行秒级验证与跨平台审计。"
 type: concept
 domain: "science-policy"
-related_count: 20
+related_count: 22
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -26,6 +26,7 @@ related_concepts:
   - "[[Man-Computer Symbiosis]]"
   - "[[Paradigm]]"
   - "[[Process Knowledge]]"
+  - "[[Automaticity]]"
   - "[[Alienation]]"
   - "[[Knowledge Production]]"
   - "[[Goodhart's Law]]"
@@ -40,6 +41,7 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[Michael Kratsios]]"
+  - "[[Ursula Springer]]"
 related_facts:
   - "[[Protein Data Bank]]"
   - "[[The Royal Society]]"
@@ -49,7 +51,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-07
-updated: 2026-11-15
+updated: 2026-12-12
 ---
 
 ---
@@ -74,7 +76,7 @@ updated: 2026-11-15
 ---
 
 > [!feature] 动态研究笔记本的四大核心构件
-> - **实时数据流与接口互联（Live Data Binding）** 笔记本直接绑定云端开放数据库或实验室自动化仪器 API，支持原始观测数据的即时抓取与自动化更新。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, p. 67)]]
+> - **实时数据流与接口互联（Live Data Binding）** 笔记本直接绑定云端开放数据库或实验室[[Automaticity|自动化]]仪器 API，支持原始观测数据的即时抓取与自动化更新。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, p. 67)]]
 > - **容器化全环境封包（Containerized Reproducibility）** 包含操作系统依赖、编译器版本及特定依赖库哈希值，从根本上消灭“在我电脑上能跑”的环境差异。
 > - **细粒度贡献追踪（Fine-Grained Contribution Ledger）** 运用分布式标识技术精准计量每位共事者在数据清洗、代码构建、算法调优与实验操作中的实质贡献，打破单一文章署名次序的粗放垄断。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 68–69)]]
 > - **专职复现审计代理接口（Automated Agent Audit Hook）** 内置标准化机器测试协议，允许云端自动化复现代理无缝接入并执行压力测试与鲁棒性验证。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 69–70)]]
@@ -137,7 +139,7 @@ updated: 2026-11-15
 > [!debates] 学术出版转型争鸣
 >
 > > [!axis] 商业学术出版商既得利益 vs 开放可计算知识公地
-> > 争论商业学术期刊（如爱思唯尔、施普林格等）的付费墙与版权垄断是否会阻碍动态笔记本的普及。
+> > 争论商业学术期刊（如爱思唯尔、[[Ursula Springer|施普林格]]等）的付费墙与版权垄断是否会阻碍动态笔记本的普及。
 > >
 > > - **商业版权维护派** 认为期刊出版商提供了同行评议组织与品牌背书，动态笔记本若全量开源将摧毁传统学术出版经济模型。
 > > - **开放科学重构派（[[Argument_Kratsios_2026_OSTP|Kratsios, 2026]]）** 指出纳税人资助的研究成果不应被商业出版商垄断，动态笔记本建立的去中心化机器核验网络将直接取代传统期刊的中介垄断地位。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 67–68)]]

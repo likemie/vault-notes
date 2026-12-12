@@ -12,7 +12,7 @@ aliases:
 summary: "由全球教育治理中的多边组织、国家政府和跨国智库共同推动的政策修辞与规范框架，旨在界定未来劳动力市场所需关键能力并塑造教育政策与自我企业家主体性；实证研究揭示其存在技能空心化、实践转译断裂以及高教宏观倡导与微观评价滞后的制度脱节，二阶元分析证实合作学习对21世纪综合高阶技能具有显著促进效应（ES = 0.76/0.84）。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 81
+related_count: 83
 related_level: 8
 related_stars: "💎💎⭐⭐"
 related_color: "#ddd6fe"
@@ -58,6 +58,7 @@ related_concepts:
   - "[[Surface and Deep Learning]]"
   - "[[Authentic Assessment]]"
   - "[[Reliability]]"
+  - "[[Automaticity]]"
   - "[[Text Generation]]"
   - "[[Man-Computer Symbiosis]]"
   - "[[Problem Solving]]"
@@ -96,6 +97,7 @@ related_facts:
   - "[[Achieve]]"
   - "[[European Qualifications Framework]]"
   - "[[The Royal Society]]"
+  - "[[Council of Europe]]"
   - "[[Lisbon Strategy]]"
   - "[[Melbourne Declaration]]"
   - "[[European Commission]]"
@@ -116,7 +118,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-20
-updated: 2026-11-19
+updated: 2026-12-12
 ---
 
 ---
@@ -195,7 +197,7 @@ updated: 2026-11-19
 > **愿意主体生产与[[Self-Entrepreneur|自我企业家]]规训** [[Single-Case Design|SCD]] 确立了不断学习新技能的“愿意主体”（自我企业家）为规范标准，并将未能适应市场变迁的群体标记为“不愿主体”或“可弃置个体”，使国家免于承担解决劳动力市场结构性不平等的根本责任。[[Argument_Zelinka_2022_SCD_subjectivity|(Zelinka, 2022, pp. 260–261)]]
 
 > [!claim] [[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|Pasias and Roussakis (2009)]]
-> **企业家精神与灵活素养的规训内化** 帕西亚斯与鲁萨基斯解构[[EU|欧盟]]政策话语指出，欧洲委员会在[[Lisbon Strategy|里斯本战略]]中将“灵活技能与素养”（flexible skills and competences）推向核心，并把商业精神、冒险意识与自我雇佣倾向纳入各级教育课程规范；这种素养话语将个体重新编码为直面市场波动的自我负责主体，消解了公共福利托底责任。[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|(Pasias & Roussakis, 2009, pp. 484, 487)]]
+> **企业家精神与灵活素养的规训内化** 帕西亚斯与鲁萨基斯解构[[EU|欧盟]]政策话语指出，[[Council of Europe|欧洲委员会]]在[[Lisbon Strategy|里斯本战略]]中将“灵活技能与素养”（flexible skills and competences）推向核心，并把商业精神、冒险意识与自我雇佣倾向纳入各级教育课程规范；这种素养话语将个体重新编码为直面市场波动的自我负责主体，消解了公共福利托底责任。[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|(Pasias & Roussakis, 2009, pp. 484, 487)]]
 
 ---
 
@@ -218,7 +220,7 @@ updated: 2026-11-19
 
 ---
 
-> [!concept-proposition] 命题六｜智能充沛时代促发技能话语的二元重组：从抽象认知技巧转向实体排障手艺与自动化机器核验
+> [!concept-proposition] 命题六｜智能充沛时代促发技能话语的二元重组：从抽象认知技巧转向实体排障手艺与[[Automaticity|自动化]]机器核验
 > **智能时代的技能重构与制造公地** 探讨人工智能普及使代码编写与文本推演边际成本急剧下降后，21 世纪核心素养为何必须向“实体排障手艺”与“人机自动化核验”深度转向。
 
 > [!claim] Kratsios, M.

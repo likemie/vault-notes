@@ -7,7 +7,7 @@ aliases:
 summary: "1960年代中期由仙童半导体从系统装配与印刷电路板布线视角研发的标准集成电路封装架构，通过双列平行引脚与100密耳间距设计，极大降低布线难度并适配自动插件机，成为商用集成电路大规模扩散的关键物理接口。"
 type: concept
 domain: "economics"
-related_count: 6
+related_count: 7
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -17,6 +17,7 @@ tags:
   - theme/modular-design
   - theme/electronics-industry
 related_concepts:
+  - "[[Automaticity]]"
   - "[[Assemblage]]"
   - "[[Variable]]"
 related_theories: []
@@ -32,13 +33,13 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-03
-updated: 2026-11-03
+updated: 2026-12-12
 ---
 
 ---
 
 > [!def] Dual In-Line Package
-> 双列直插封装（Dual In-Line Package, DIP）是一种具有长方形外壳以及两排平行垂直向下金属引脚的集成电路芯片封装标准架构。该封装于1964至1965年间由[[Fairchild Semiconductor|仙童半导体]]的力克斯·赖斯（Rex Rice）及研发团队针对商用计算机和工业用户的系统级装配瓶颈研发而成。其核心设计特征在于采用100密耳（mil，即0.1英寸）的标准引脚间距与双列直插布局，既简化了印刷电路板（Printed Circuit Board, PCB）的双层布线拓扑，又能无缝兼容下游计算机制造商广泛采用的自动化插件机，从而彻底打破了军用封装对商业化扩散的成本与工艺制约。[[Argument_Lecuyer_1999_HT|(Lécuyer, 1999, pp. 204–207)]]
+> 双列直插封装（Dual In-Line Package, DIP）是一种具有长方形外壳以及两排平行垂直向下金属引脚的集成电路芯片封装标准架构。该封装于1964至1965年间由[[Fairchild Semiconductor|仙童半导体]]的力克斯·赖斯（Rex Rice）及研发团队针对商用计算机和工业用户的系统级装配瓶颈研发而成。其核心设计特征在于采用100密耳（mil，即0.1英寸）的标准引脚间距与双列直插布局，既简化了印刷电路板（Printed Circuit Board, PCB）的双层布线拓扑，又能无缝兼容下游计算机制造商广泛采用的[[Automaticity|自动化]]插件机，从而彻底打破了军用封装对商业化扩散的成本与工艺制约。[[Argument_Lecuyer_1999_HT|(Lécuyer, 1999, pp. 204–207)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 指向连接微观半导体芯片与宏观系统印刷电路板的标准化物理机械与电气互联界面。

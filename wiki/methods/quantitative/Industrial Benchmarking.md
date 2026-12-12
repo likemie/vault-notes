@@ -11,9 +11,9 @@ summary: "通过系统测量与标准化跨企业或跨国生产制造绩效指�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 18
-method_related_level: 1
-method_related_stars: "⭐"
+method_related_count: 20
+method_related_level: 2
+method_related_stars: "⭐⭐"
 method_related_color: "#dcfce7"
 cssclasses:
   - method-manual
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Independent Variable]]"
   - "[[Dependent Variable]]"
   - "[[Document]]"
+  - "[[Automaticity]]"
 related_theories: []
 related_methods:
   - "[[Quantitative Research]]"
@@ -42,7 +43,8 @@ related_methods:
   - "[[Triangulation]]"
   - "[[Comparative Case Study]]"
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Edmund Burke]]"
 related_facts:
   - "[[Competitive Semiconductor Manufacturing Program]]"
 related_arguments:
@@ -50,7 +52,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-10-04
-updated: 2026-10-30
+updated: 2026-12-12
 ---
 
 ---
@@ -112,13 +114,13 @@ updated: 2026-10-30
 
 ---
 
-> [!ref-table]- 跨国半导体制造标杆实证数据（加州大学伯克利分校 [[Competitive Semiconductor Manufacturing Program|CSM]] 项目）
+> [!ref-table]- 跨国半导体制造标杆实证数据（加州大学[[Edmund Burke|伯克]]利分校 [[Competitive Semiconductor Manufacturing Program|CSM]] 项目）
 >
 > | 技术制程 / 制造指标 | 美国厂商（US） | 日本厂商（Japan） | 欧洲厂商（Europe） | 亚太厂商（Korea/Taiwan） | 差距与收敛特征 | 来源[[Document\|文献]] |
 > |:---|:---|:---|:---|:---|:---|:---|
 > | 0.7–0.9 微米 CMOS 逻辑缺陷密度（个/$\text{cm}^2$） | 0.40–0.60 | 0.30–0.45 | 0.60–0.90 | 0.50–0.70 | 美日差距在 1990 年代中叶显著收敛 | Macher et al. (1998, Figure 2) |
 > | 0.7–0.9 微米 CMOS 探针良率（%） | 85%–92% | 88%–94% | 75%–85% | 80%–88% | 美国领先厂良率追平日本顶级产线 | Macher et al. (1998, Figure 3) |
-> | 直接劳动生产率（晶圆通量/工时） | 相对基准 1.00 | 1.05–1.15 | 0.70–0.85 | 0.80–0.95 | 美国依靠自动化与敏捷运营收敛效率差距 | Macher et al. (1998, Figure 4) |
+> | 直接劳动生产率（晶圆通量/工时） | 相对基准 1.00 | 1.05–1.15 | 0.70–0.85 | 0.80–0.95 | 美国依靠[[Automaticity\|自动化]]与敏捷运营收敛效率差距 | Macher et al. (1998, Figure 4) |
 
 ---
 

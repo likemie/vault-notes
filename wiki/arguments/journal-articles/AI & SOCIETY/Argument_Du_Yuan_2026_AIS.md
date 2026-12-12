@@ -23,10 +23,12 @@ related_concepts:
   - "[[Generative Artificial Intelligence]]"
   - "[[Epistemic Dependence]]"
   - "[[Epistemic Ideals]]"
+  - "[[Instructional Design]]"
   - "[[Evaluative Judgement]]"
   - "[[Epistemic Agency]]"
   - "[[Homework]]"
   - "[[Intelligent Tutoring Systems]]"
+  - "[[Automaticity]]"
   - "[[Document]]"
   - "[[Epistemology]]"
   - "[[Educational Affordances]]"
@@ -52,14 +54,15 @@ related_concepts:
   - "[[Working Memory]]"
   - "[[Metacognition]]"
   - "[[Concept Mapping]]"
+  - "[[Learning Management Systems]]"
   - "[[Philosophical Aesthetics]]"
   - "[[Man-Computer Symbiosis]]"
   - "[[Evidence Standards]]"
   - "[[Value Neutrality]]"
   - "[[Scientific Uncertainty]]"
   - "[[Feedback Literacy]]"
-  - "[[Blended Learning]]"
   - "[[Peer Assessment]]"
+  - "[[Blended Learning]]"
   - "[[Research Question]]"
   - "[[AI Literacy]]"
   - "[[Student Engagement]]"
@@ -92,6 +95,7 @@ related_persons:
   - "[[John Hardwig]]"
   - "[[Alvin Goldman]]"
   - "[[Clark A. Chinn]]"
+  - "[[Karl Marx]]"
   - "[[Immanuel Kant]]"
 related_facts:
   - "[[Education Resources Information Center]]"
@@ -103,14 +107,14 @@ sources:
 part_of:
 status: draft
 created: 2026-09-21
-updated: 2026-11-15
+updated: 2026-12-12
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Du_Yuan_2026_AIS"
 argument_key: "Argument_Du_Yuan_2026_AIS"
 argument_display_title: "Epistemic dependence in AI-mediated learning"
 argument_kind: "journal-article"
-argument_related_count: 73
+argument_related_count: 77
 argument_related_level: 7
 argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -128,13 +132,13 @@ issuing_organization: ""
 > 围绕这一核心关切，研究具体展开为三个相互衔接的子问题：
 > 1. **边界与诊断** 人类学习向来离不开外部协作，在技术依赖不可避免的现实下，如何划定“生产性技术借助”与“有害[[Epistemic Dependence\|认识依赖]]”的理论边界与可操作诊断标准？
 > 2. **机制与路径** 生成式人工智能究竟通过哪些具体的界面交互形态、表层流畅回答以及外部考核导向，逐步切除学生推导、试错与深层加工的“中间认识动作”？
-> 3. **规范与治理** 教育应当确立怎样的规范性[[Epistemic Ideals\|认识理想]]，才能超越孤立自足神话，在教学设计、考核评价与制度治理中重塑学生的自主判断权并落实人机分布式责任？
+> 3. **规范与治理** 教育应当确立怎样的规范性[[Epistemic Ideals\|认识理想]]，才能超越孤立自足神话，在[[Instructional Design|教学设计]]、考核评价与制度治理中重塑学生的自主判断权并落实人机分布式责任？
 
 > [!claim] 核心主张
 > 外部技术依赖本身并非教育的失败，人类求知历来扎根于人际与工具的相互协作。教育的真正危机不在于学生使用了多少次技术，而在于使用过程中[[Evaluative Judgement\|评价性判断]]的最终裁决权是否被算法接管。应对技术依赖不能仅停留在事后防作弊与抓违规，而必须确立“关系性[[Epistemic Agency\|认识主体性]]”的新型规范认识理想，通过在人机交互中保留必要的思维摩擦、在[[Homework\|作业]]考核中前移至全流程思维追踪、在制度层面明确人机分工，切实守护学生独立负责的求知能力。
 
 > [!concept-lens] 阅读透镜
-> - **对象** 大语言模型（Large Language Model, LLM）、[[Intelligent Tutoring Systems\|智能导师系统]]与自动化评价工具全面介入的高等教育与日常学习场景，重点考察学生获取解释、综合多源[[Document|文献]]、获取反馈与评估学业品质的求知过程。
+> - **对象** 大语言模型（Large Language Model, LLM）、[[Intelligent Tutoring Systems\|智能导师系统]]与[[Automaticity|自动化]]评价工具全面介入的高等教育与日常学习场景，重点考察学生获取解释、综合多源[[Document|文献]]、获取反馈与评估学业品质的求知过程。
 > - **核心张力**
 >   - *工具论偏向与认识中介现实的张力* 传统教育讨论常把人工智能单纯当成提高效率的帮手或防范作弊的合规难题，忽视了智能系统正在实质性重构知识确证中分工关系的[[Epistemology\|认识论]]现实；
 >   - *合法认知减负与心智机能萎缩的张力* 外部技术中介确实能帮助人类卸载繁重的表层信息搜集负担，但如果算法的即时回答将原本具有探究价值的“思维摩擦”彻底抹去，学生反思监控与面对不确定性时的深入加工机能就会逐步退化。
@@ -241,7 +245,7 @@ issuing_organization: ""
 
 > [!example] 本科社会科学论文撰写中的评价权转移与可恢复性断裂
 > - **情境描述** 一名大三社会学学生在撰写关于数字劳工权益的期末学年论文。起初，该生仅使用 ChatGPT 检索相关学界术语并调整参考文献格式（工具性协助，认识主体性未受损）。
-> - **[[Alienation|异化]]转折点** 随着截止日期临近，学生将自己撰写的两段核心论证输入模型，并提问该论证是否有力、引用的马克思异化理论是否切题，以及是否符合学术期刊发表标准。随后，模型给出了极度肯定且语法优良的修改版本，并建议直接使用修正稿。
+> - **[[Alienation|异化]]转折点** 随着截止日期临近，学生将自己撰写的两段核心论证输入模型，并提问该论证是否有力、引用的[[Karl Marx|马克思]]异化理论是否切题，以及是否符合学术期刊发表标准。随后，模型给出了极度肯定且语法优良的修改版本，并建议直接使用修正稿。
 > - **认识后果诊断** 学生未经任何核实便全盘采纳了修正稿。此举标志着学生不仅外包了语言表达，更将判定何为严密论证与理论是否切题的 **[[Evaluative Judgement\|评价性判断]]（Evaluative Judgement, Tai et al., 2018）** 完全委托给模型。在随后的课堂口试中，导师要求其解释为何模型删去了一篇关键反对文献的理由，该生瞠目结舌，完全无法复述推导骨架（可恢复性断裂）；当换用另一道相似的阶级理论分析题进行当堂闭卷测试时，其论证能力发生断崖式下跌（可迁移性崩溃），完整印证了有害认识依赖的形成机理。
 
 ---
@@ -295,7 +299,7 @@ issuing_organization: ""
 机构层面的制度安排往往让认识依赖披上正当合法的制度外衣，产生深层的伦理压制。
 
 > [!example] 高校统一部署平台引发认识规范同质化与个体免责落空
-> - **制度背景** 某大型公立大学为了提升毕业率与科研产出，统一向全校采购了商业化 AI 辅助套件，并将其内嵌在学生提交毕业设计和日常课程作业的学习管理系统（Learning Management System, LMS）中。系统设置了 AI 润色通过率，学生提交前的润色达标指标成为能否获得导师审阅的前提。
+> - **制度背景** 某大型公立大学为了提升毕业率与科研产出，统一向全校采购了商业化 AI 辅助套件，并将其内嵌在学生提交毕业设计和日常课程作业的[[Learning Management Systems|学习管理系统]]（Learning Management System, LMS）中。系统设置了 AI 润色通过率，学生提交前的润色达标指标成为能否获得导师审阅的前提。
 > - **认识不正义的发生机制** 该商业模型的训练语料库主要由西方主导学术期刊和主流标准英语构成。几位来自原住民社区与少数族裔背景的研究生，在提交涉及本土传统生态知识、具有口头叙事传统修辞的论文时，系统反复判定其逻辑不合学术规范或句法冗余，并强制改写为标准英[[Philosophical Aesthetics|美学]]术套话，彻底抹杀了其独有的知识范式与文化认同（[[Argument_Smith_2026_SPE|Smith, 2026]]; Kay et al., 2024）。
 > - **责任倒错与学术脆弱性** 更为致命的是，当某篇改写后的作业被查出包含虚构的历史引文时，校方学术道德委员会援引学生签署的使用自负其责承诺书，给予该生留校察看处分；而对于该算法系统在采购时未经偏倚审查、系统运行日志不公开且不可审计等机构失职，校方与供应商均未承担任何连带责任。这不仅压制了认识多样性，更摧毁了学生作为独立求知者的主体尊严。
 
@@ -352,7 +356,7 @@ issuing_organization: ""
 > 1. **界面层级提供断言级证据溯源（Claim-level Provenance）** 强制系统区分已检索到的外部实证文献与模型自发推演的综合内容，主动以概率区间、备选观点或显性警示呈现[[Scientific Uncertainty\|认知不确定性]]。
 > 2. **教学法引入[[Lateral Reading\|横向阅读]]与多源三角互证** 借鉴网络公民推理教学法（Wineburg & McGrew, 2019; McGrew, 2020），训练学生在遭遇 AI 生成结论时迅速跳出当前窗口，查阅原始文献并对比多方立场。
 > 3. **课堂实施对抗性反思质询（Adversarial Inquiry）** 要求学生对 AI 输出执行红队查错任务，专门追问该回答遗漏了哪些证据、忽视了谁的声音、采用了哪种学科标准，以及在何种边界条件下该结论会瓦解。
-> 4. **[[Feedback Literacy\|反馈素养]]导向的多源评语权衡** 改变直接套用 AI 修改建议的习惯，强制学生将 AI 评语与同伴评价、教师批注展开对照，并撰写修改辩护词阐明采纳或拒绝的理由。
+> 4. **[[Feedback Literacy\|反馈素养]]导向的多源评语权衡** 改变直接套用 AI 修改建议的习惯，强制学生将 AI 评语与[[Peer Assessment|同伴评价]]、教师批注展开对照，并撰写修改辩护词阐明采纳或拒绝的理由。
 
 > [!sub-claim] 2. 案例剖析：通过对抗性质询与多源对比迫使学生为每次修改决策独立辩护
 

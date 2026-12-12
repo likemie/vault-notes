@@ -8,7 +8,7 @@ aliases:
 summary: "学习者理解何为良好工作质量，并能够对自己及他人的工作质量做出审慎、明智评价决策的核心能力。在高等教育与智能化求知情境中，评价性判断被确立为不可向算法外包的核心认识能力与终身学习基石。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 25
+related_count: 26
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -25,6 +25,7 @@ related_concepts:
   - "[[Homework]]"
   - "[[Critical Thinking]]"
   - "[[Strategic Compliance]]"
+  - "[[Automaticity]]"
   - "[[Theoretical Perspective]]"
   - "[[Lifelong Learning]]"
   - "[[Peer Assessment]]"
@@ -50,7 +51,7 @@ related_persons:
 confidence: high
 status: active
 created: 2026-09-21
-updated: 2026-11-03
+updated: 2026-12-12
 ---
 
 （评价性判断 / 评估判断力）
@@ -79,7 +80,7 @@ updated: 2026-11-03
 ---
 
 > [!contrast-table] 评价性判断与相关[[Construct\|构念]]对比
-> | 比较维度 | **评价性判断（Evaluative Judgement）** | **自我评估（Self-assessment）** | **量规对照（Rubric [[Strategic Compliance\|compliance]]）** | **算法自动化评级（Automated Scoring）** |
+> | 比较维度 | **评价性判断（Evaluative Judgement）** | **自我评估（Self-assessment）** | **量规对照（Rubric [[Strategic Compliance\|compliance]]）** | **算法[[Automaticity\|自动化]]评级（Automated Scoring）** |
 > |---|---|---|---|---|
 > | **认知层级** | 高阶元能力，融合学科标准与反思决策 | 中阶认知行为，指向具体任务的自查 | 低阶依从行为，对照既定指标逐条核对 | 外部机器计算，基于统计或模式匹配输出 |
 > | **标准来源** | 内部内化并动态校准的质量表征 | 外部给定的量规或教师提供的范例 | 显性化的文字评分规则细则 | 深度学习算法的隐性权重与概率分布 |

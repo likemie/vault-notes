@@ -11,7 +11,7 @@ aliases:
 summary: "将教育目标与学习产出按认知、情感与动作技能三领域分层解构的经典课程与评价理论框架，认知领域以六级思维阶梯（识记、理解、应用、分析、评价、创造）与二维知识-认知过程矩阵为核心，支撑教学设计、目标对齐与实证测量。"
 type: theory
 theory_field: "curriculum"
-theory_related_count: 48
+theory_related_count: 49
 theory_related_level: 4
 theory_related_stars: "💎⭐"
 theory_related_color: "#fce7f3"
@@ -25,6 +25,7 @@ related_concepts:
   - "[[Instructional Design]]"
   - "[[Learning Outcomes]]"
   - "[[Metacognition]]"
+  - "[[Heterogeneity]]"
   - "[[Construct]]"
   - "[[Higher-Order Thinking Skills]]"
   - "[[Constructive Alignment]]"
@@ -33,13 +34,13 @@ related_concepts:
   - "[[Alienation]]"
   - "[[Task Structure]]"
   - "[[Procedural Skill]]"
+  - "[[Automaticity]]"
   - "[[Reflective Thinking]]"
   - "[[Externalization]]"
   - "[[AI Agent in Education]]"
   - "[[Problem Solving]]"
   - "[[Critical Thinking]]"
   - "[[Creativity]]"
-  - "[[Heterogeneity]]"
   - "[[Scaffolding]]"
   - "[[Epistemic Stances]]"
   - "[[Ontology]]"
@@ -78,7 +79,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-08-25
-updated: 2026-12-07
+updated: 2026-12-12
 ---
 
 ---
@@ -90,7 +91,7 @@ updated: 2026-12-07
 > - **知识位置** 始于 1950 年代芝加哥大学教育心理学传统（Benjamin Bloom et al.），后经 Anderson 与 Krathwohl 等人于 2001 年系统修订为二维认知过程框架。
 
 > [!claim] 核心主张
-> 认知[[Learning Outcomes|学习成果]]是由不同层级的知识类型（事实、概念、程序、[[Metacognition\|元认知]]）与认知加工过程（记忆、理解、应用、分析、评价、创造）交叉建构的异质性二维层级网络；高阶认知能力的形成依托于低阶知识的有效掌握，而教学效能的最大化取决于课程目标、教学规程与评估手段在二维认知矩阵上的精确对齐。[[Argument_Hughes_2014_JRIE\|(Hughes, 2014, pp. 33–35)]]; [[Argument_Liu_2026_CHBR\|(Liu et al., 2026, pp. 2, 5)]]
+> 认知[[Learning Outcomes|学习成果]]是由不同层级的知识类型（事实、概念、程序、[[Metacognition\|元认知]]）与认知加工过程（记忆、理解、应用、分析、评价、创造）交叉建构的[[Heterogeneity|异质性]]二维层级网络；高阶认知能力的形成依托于低阶知识的有效掌握，而教学效能的最大化取决于课程目标、教学规程与评估手段在二维认知矩阵上的精确对齐。[[Argument_Hughes_2014_JRIE\|(Hughes, 2014, pp. 33–35)]]; [[Argument_Liu_2026_CHBR\|(Liu et al., 2026, pp. 2, 5)]]
 
 > [!citation-card] 关键表述
 > 修订版布鲁姆分类法将知识维度（事实、概念、程序与元认知知识）与认知过程维度（记忆、理解、应用、分析、评价与创造）交叉组合为二维分类矩阵，为审视课程指令词是否从被动接收推进到主动批判与创新提供了规范标准。[[Argument_Hughes_2014_JRIE\|(Hughes, 2014, pp. 33–35)]]
@@ -117,7 +118,7 @@ updated: 2026-12-07
 > - **推导** ① 认知加工复杂度逐级攀升，后一阶段通常需要前一阶段的心智资源支持；② 教学评价能够根据目标动词的层级清晰判定学生的思维深度；③ 使得教育研究者与评估设计者能够超越粗糙的[[Academic Achievement\|学业成绩]]概念，细致评估教学干预在不同认知层级上的差[[Alienation|异化]]效能。[[Argument_Liu_2026_CHBR\|(Liu et al., 2026, pp. 5–7)]]
 
 > [!proposition-chain] 核心命题二｜教学干预与技术中介的促学效能受目标认知层级与[[Task Structure\|任务结构]]的强劲调节
-> - **前提一** 处于不同认知层级的学习任务其内在认知负荷机制各异：低阶事实与[[Procedural Skill\|程序技能]]依赖自动化演练与即时纠错，而高阶思维依赖[[Reflective Thinking\|反思性探究]]与认知[[Externalization\|外化]]。[[Argument_Liu_2026_CHBR\|(Liu et al., 2026, pp. 10–11)]]
+> - **前提一** 处于不同认知层级的学习任务其内在认知负荷机制各异：低阶事实与[[Procedural Skill\|程序技能]]依赖[[Automaticity|自动化]]演练与即时纠错，而高阶思维依赖[[Reflective Thinking\|反思性探究]]与认知[[Externalization\|外化]]。[[Argument_Liu_2026_CHBR\|(Liu et al., 2026, pp. 10–11)]]
 >   > [!evidence-grid]- 证据
 >   > - **[[Meta-analysis\|元分析]]实证证据（[[Argument_Liu_2026_CHBR\|Liu et al., 2026]]）** AI [[AI Agent in Education\|智能体]]干预在技能类结果（$g = 0.391, p < .001$）和知识类结果（$g = 0.344, p = .026$）上获得稳定显著增益，而在高阶思维（$g = 0.540, p = .066$）上表现出极高异质性（$I^2 = 95.4\%$）。[[Argument_Liu_2026_CHBR\|(Liu et al., 2026, p. 7)]]
 >   > - **[[Meta-analysis\|元分析]]实证证据（[[Argument_Zhao_2025_JIntell\|Zhao et al., 2025]]）** 依据修订版布鲁姆高阶认知层级细化检验生成式 AI 促学成效，证实技术对程序排错与方案推演为主的[[Problem Solving\|问题解决能力]]（$g = 0.745$）和证据审视为主的[[Critical Thinking\|批判性思维]]（$g = 0.691$）赋能显著，而对顶层综合与独创为核心的[[Creativity\|创造力]]（$g = 0.444$）提升相对有限（组间[[Heterogeneity\|异质性]] $Q_b = 4.961, df = 2, p = 0.084$），实证检验了智能技术在高阶思维不同层级上的赋能级差。[[Argument_Zhao_2025_JIntell\|(Zhao et al., 2025, pp. 10–11)]]

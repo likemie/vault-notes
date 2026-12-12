@@ -11,7 +11,7 @@ subtype: program
 region: "us"
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 24
+fact_related_count: 26
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
@@ -29,10 +29,12 @@ tags:
 related_concepts:
   - "[[Metascience]]"
   - "[[Data Infrastructure]]"
+  - "[[Automaticity]]"
   - "[[Document]]"
   - "[[Tracking]]"
   - "[[Creativity]]"
   - "[[Citation Distribution]]"
+  - "[[Horizontal Coordination]]"
   - "[[Team Science]]"
   - "[[Paradigm]]"
   - "[[Scientific Productivity]]"
@@ -60,7 +62,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-10-30"
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 ---
@@ -77,7 +79,7 @@ updated: 2026-11-11
 ---
 
 > [!claim] 核心干预／机制假说
-> 通过构建包含出版物、学者、机构、期刊与学科概念的异构图谱，并结合工业级图嵌入与自然语言处理算法实现大规模自动化[[Author Name Disambiguation|姓名消歧]]与开放许可转储，能够打破专有封闭数据库壁垒，激发宏观大规模量化科学学研究。[[Argument_Wang_Barabasi_2021_Cambridge_Unit01|(Wang & Barabási, 2021, pp. 8–9, 169)]]
+> 通过构建包含出版物、学者、机构、期刊与学科概念的异构图谱，并结合工业级图嵌入与自然语言处理算法实现大规模[[Automaticity|自动化]][[Author Name Disambiguation|姓名消歧]]与开放许可转储，能够打破专有封闭数据库壁垒，激发宏观大规模量化科学学研究。[[Argument_Wang_Barabasi_2021_Cambridge_Unit01|(Wang & Barabási, 2021, pp. 8–9, 169)]]
 
 > [!policy-design] 方案设计
 > - **项目目标** 建立覆盖全球科研产出的超大规模机器可读异构知识图谱，支撑前沿科学学实证推演与学术语义挖掘。[[Argument_Wang_Barabasi_2021_Cambridge_Unit01|(Wang & Barabási, 2021, pp. 8–9)]]
@@ -109,7 +111,7 @@ updated: 2026-11-11
 
 > [!pathways] 实施路径与管理
 > - **纵向传导与支持** 依托必应海量网页抓取学术预印本、期刊官网、学术简历与机构主页，提取结构化元数据。
-> - **横向跨部门协同** 借助 Azure 云平台提供统一数据下载，科研团队可利用分布式计算集群直接挂载分析，免除单机算力瓶颈。
+> - **横向[[Horizontal Coordination|跨部门协同]]** 借助 Azure 云平台提供统一数据下载，科研团队可利用分布式计算集群直接挂载分析，免除单机算力瓶颈。
 > - **动态反馈与调整** 采用宽松的 ODC-BY 协议，允许研究人员在署名来源前提下任意分发、再加工或商业化衍生，为科学计量学研究建立了公开共享的数据公地。
 
 ---

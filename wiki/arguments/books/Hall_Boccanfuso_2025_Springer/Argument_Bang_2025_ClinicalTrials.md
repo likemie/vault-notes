@@ -26,6 +26,7 @@ related_concepts:
   - "[[Return on Investment]]"
   - "[[Preregistration]]"
   - "[[Public-Private Partnership]]"
+  - "[[Automaticity]]"
   - "[[Informed Consent]]"
   - "[[Advance Market Commitments]]"
   - "[[Paradigm]]"
@@ -52,14 +53,14 @@ part_of: "[[Hall_Boccanfuso_2025_Springer]]"
 related_instruments: []
 status: draft
 created: 2026-06-03
-updated: 2026-12-08
+updated: 2026-12-12
 subtype: book-chapter
 publication_type: book
 title: "Argument_Bang_2025_ClinicalTrials"
 argument_key: "Argument_Bang_2025_ClinicalTrials"
 argument_display_title: "University–industry relations in clinical trials"
 argument_kind: "book"
-argument_related_count: 30
+argument_related_count: 31
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#ede9fe"
@@ -252,7 +253,7 @@ citation_aliases:
 高绩效机构的关键做法：
 - 专门的监管团队、预算和合同专家以及合规人员并行工作，促进同时审查和批准(p.210)
 - 使用中心或单一 IRB 依赖协议（central or single IRB reliance agreements），在收到监管文件后高效实施机构修改(pp.210–211)
-- 部署先进的监管管理工具——如 Florence™ eBinders——将研究者基地文件、参与者活页夹和日志数字化、自动化并整合，同时为申办方和 CRO 提供远程监控能力(p.211)
+- 部署先进的监管管理工具——如 Florence™ eBinders——将研究者基地文件、参与者活页夹和日志数字化、[[Automaticity|自动化]]并整合，同时为申办方和 CRO 提供远程监控能力(p.211)
 
 ---
 

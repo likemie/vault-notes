@@ -10,7 +10,7 @@ subtype: program
 region: "china"
 fact_region: "china"
 fact_kind: "program"
-fact_related_count: 7
+fact_related_count: 8
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#ede9fe"
@@ -24,6 +24,7 @@ tags:
   - theme/educational-diplomacy
 related_concepts:
   - "[[Study Abroad]]"
+  - "[[Automaticity]]"
   - "[[Public-Private Partnership]]"
 related_facts:
   - "[[Ministry of Education of the People's Republic of China]]"
@@ -35,7 +36,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-22
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 ---
@@ -57,7 +58,7 @@ updated: 2026-11-11
 > [!policy-design] 方案设计
 > - **总体指标配额** 教育部设立了每年向沿线国家资助 10,000 名留学生的法定配额指标，构建跨国人才双向流动网络。[[Argument_Custer_2021_AidData|(Custer et al., 2021, p. 26)]]
 > - **双轨资助架构** 设立专业学位学历生项目与专项语言培训项目，每年额外支持 2,000 人次开展强化汉语预科学习与多语种涉外人才互派。[[Argument_Custer_2021_AidData|(Custer et al., 2021, p. 26)]]
-> - **精准专业对接** 资助专业重点向中国优势工科（土木工程、高铁运输、自动化）与全英文临床医学（MBBS）倾斜，紧密契合海外重大基础设施运维的技术资质需求。[[Argument_Custer_2021_AidData|(Custer et al., 2021, pp. 21–24, 28)]]
+> - **精准专业对接** 资助专业重点向中国优势工科（土木工程、高铁运输、[[Automaticity|自动化]]）与全英文临床医学（MBBS）倾斜，紧密契合海外重大基础设施运维的技术资质需求。[[Argument_Custer_2021_AidData|(Custer et al., 2021, pp. 21–24, 28)]]
 > - **跨部门评审程序** 实行中国驻外使馆初审推荐、国内承接高水平大学学术预录与国家留学基金委终审核批的三级遴选机制。
 
 > [!citation-card] 政策纲要与立项目标

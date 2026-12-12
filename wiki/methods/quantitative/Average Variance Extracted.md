@@ -9,7 +9,7 @@ summary: "在结构方程模型与验证性因子分析中评估潜变量对观�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 15
+method_related_count: 16
 method_related_level: 1
 method_related_stars: "⭐"
 method_related_color: "#dcfce7"
@@ -27,6 +27,7 @@ related_concepts:
   - "[[Construct]]"
   - "[[Unit of Analysis]]"
   - "[[Epistemology]]"
+  - "[[Automaticity]]"
   - "[[Reliability]]"
   - "[[Construct Validity]]"
 related_theories: []
@@ -43,7 +44,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-08-28
-updated: 2026-11-14
+updated: 2026-12-12
 ---
 
 ---
@@ -76,7 +77,7 @@ updated: 2026-11-14
 > - **研究设计** [[Scale Development\|量表编制]]与结构确证设计。
 > - **数据收集** 大规模标准化[[Questionnaire\|问卷调查]]。
 > - **分析方法** 验证性因子分析（CFA）、协方差结构分析。
-> - **辅助技术** 极大似然估计（ML）、稳健极大似然估计（MLR）、`semTools` 自动化[[Reliability\|可靠性]]矩阵提取。
+> - **辅助技术** 极大似然估计（ML）、稳健极大似然估计（MLR）、`semTools` [[Automaticity|自动化]][[Reliability\|可靠性]]矩阵提取。
 
 ---
 
@@ -107,7 +108,7 @@ updated: 2026-11-14
 > > - **橙色区域 $\theta_i$** 测量误差方差（$\theta_i = 1 - \lambda_i^2$）。
 > > - **滑块 $\lambda_1$ 至 $\lambda_5$** 位于顶部面板，调整各题项的标准化因子载荷（0 至 1）。
 > > - **红色虚线** $\text{AVE} = .50$ 收敛效度门槛。
-> > - **绿色实线与读数** 当前 AVE 与组合信度 CR；读数按 AVE ≥ .50、.40–.50、< .40 分别显示绿色、琥珀色与红色判定。
+> > - **绿色实线与读数** 当前 AVE 与[[Composite Reliability|组合信度]] CR；读数按 AVE ≥ .50、.40–.50、< .40 分别显示绿色、琥珀色与红色判定。
 > >
 > > 将某一载荷拉低到 .50 以下，观察该题项蓝色区域缩小、绿色 AVE 线下移；再把多个载荷降到 .60 左右，观察 AVE 落入 .40–.50 区间时，判定文字如何依据 CR 是否达到 .70 给出不同结论。此演示对应完全标准化简化公式 $\text{AVE} = \frac{1}{k}\sum \lambda_i^2$。
 > >

@@ -11,26 +11,32 @@ aliases:
 summary: "由弗里德里希·李斯特肇始、后经摩西·阿布拉莫维茨（Moses Abramovitz）与克里斯·弗里曼（Chris Freeman）等演化经济学家系统构建的核心概念；指在国际技术前沿与经济发展水平上处于落后地位的经济体，通过制度创新、国家协调技术教育、引进装备逆向工程以及企业内部专业研发积累，打破先发国家的技术垄断、缩短技术差距并最终实现生产率领先的历史演进过程；强调赶超的关键在于构建以工程技术人才为基石的内生国家创新系统，而非被动等待市场自发汇合。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 16
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 22
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - theme/political-economy
   - theme/innovation-economics
   - theme/economic-development
 related_concepts:
   - "[[Competitiveness]]"
+  - "[[Turnkey Project]]"
   - "[[Intellectual Capital]]"
   - "[[Paradigm]]"
   - "[[Tacit Knowledge]]"
+  - "[[Automaticity]]"
   - "[[National Innovation System]]"
   - "[[Determinism]]"
   - "[[Variable]]"
+  - "[[Regional Innovation System]]"
+  - "[[Knowledge-Based Economy]]"
 related_theories:
   - "[[Convergence Theory in Comparative Education]]"
   - "[[Dependency Theory]]"
+  - "[[Developmental State]]"
   - "[[Systems of Innovation]]"
+  - "[[Evolutionary Economics]]"
 related_methods:
   - "[[Effect Size]]"
 related_persons:
@@ -44,7 +50,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-05
-updated: 2026-11-18
+updated: 2026-12-12
 ---
 
 ---
@@ -55,7 +61,7 @@ updated: 2026-11-18
 > [!concept-lens] 概念透镜
 > - **含义** 聚焦落后经济体如何打破“中心—外围”锁定与技术垄断壁垒，实现内生能力跨越。
 > - **用途** 帮助研究者解释为什么相同处于发展中阶段的国家（如 1980 年代的韩国与巴西），在面对相同的外部债务与全球化冲击时，会分化出成功跨越与深度停滞的悬殊命运。
-> - **边界** 不等于被动的技术引进（纯交钥匙工程买入）或单纯低端代工；必须伴随本土消化吸收、二次工程创新与企业内部自主研发能力的实质形成。
+> - **边界** 不等于被动的技术引进（纯[[Turnkey Project|交钥匙工程]]买入）或单纯低端代工；必须伴随本土消化吸收、二次工程创新与企业内部自主研发能力的实质形成。
 
 > [!citation-card] 兰德斯论德国技术赶超中的国家激情与理性标准
 > 在德国，这种推动努力充分体现了一种组织并加快‘赶超’（catching up）进程的狂热激情。只要这种国家推动努力强调确立理性的科研与工业表现标准，它就对未来具有最重大的深远意义。[[Argument_Freeman_1995_CJE|(Freeman, 1995, p. 7)]]
@@ -81,7 +87,7 @@ updated: 2026-11-18
 > [!feature] 技术赶超成功的三大制度支柱
 > - **普及且高密度的工科高等教育体系** 充沛的高素质工程师与现场技术工人是吸收、操作与改进先进工业母机的决定性前提。[[Argument_Freeman_1995_CJE|(Freeman, 1995, pp. 13–14)]]
 > - **以工业企业为主体的自主研发投资** 摆脱脱离生产的纯政府院所模式，促使生产一线企业承担 50% 以上的自筹研发投入。[[Argument_Freeman_1995_CJE|(Freeman, 1995, pp. 12, 14)]]
-> - **超前铺设的高标准技术基础设施** 包括国家级精密机床体系、自动化装备（CAD/NCMT/机器人）及现代数字通信网络。[[Argument_Freeman_1995_CJE|(Freeman, 1995, pp. 13–15)]]
+> - **超前铺设的高标准技术基础设施** 包括国家级精密机床体系、[[Automaticity|自动化]]装备（CAD/NCMT/机器人）及现代数字通信网络。[[Argument_Freeman_1995_CJE|(Freeman, 1995, pp. 13–15)]]
 
 > [!logic-map]- 技术赶超的良性反馈飞轮
 > ```mermaid
@@ -110,7 +116,7 @@ updated: 2026-11-18
 > [!contrast-table] 技术赶超核心命题归纳
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
-> | **组织整合决定论** | 赶超依赖教育、研发、基础设施与产业网络的协同演进 | 后发国家工业化战略、东亚发展型国家研究 | [[Chris Freeman\|Freeman, C.]]; [[Friedrich List\|List, F.]] |
+> | **组织整合决定论** | 赶超依赖教育、研发、基础设施与产业网络的协同演进 | 后发国家工业化战略、东亚[[Developmental State\|发展型国家]]研究 | [[Chris Freeman\|Freeman, C.]]; [[Friedrich List\|List, F.]] |
 > | **社会能力门槛论** | 缺乏预置教育水平与制度韧性的落后国必然陷入持续掉队 | 跨国经济增长差异、落后陷阱分析 | Abramovitz, M.; Dosi, G. |
 
 ---
@@ -141,13 +147,13 @@ updated: 2026-11-18
 > | [[Competitiveness]] | 概念 | 后发国家通过技术赶超谋求提升的国际产业与贸易竞争优势。 |
 > | [[Tacit Knowledge]] | 概念 | 先进技术装备背后需要本土消化吸收与二次创新的隐性经验基础。 |
 > | [[Intellectual Capital]] | 概念 | 技术赶超过程中由高素质工科人才与企业自主研发积累的无形资本。 |
-> | [[Systems of Innovation]] | 理论 | 解释技术赶超中多元主体非线性互动的国家与区域创新系统理论。 |
+> | [[Systems of Innovation]] | 理论 | 解释技术赶超中多元主体非线性互动的国家与[[Regional Innovation System\|区域创新系统]]理论。 |
 > | [[Dependency Theory]] | 理论 | 强调外围国家受制于依附结构的理论，与技术赶超的主动跨越形成对比。 |
-> | [[Chris Freeman]] | 人物 | 系统构建基于国家创新系统与演化经济学的技术赶超理论架构。 |
+> | [[Chris Freeman]] | 人物 | 系统构建基于国家创新系统与[[Evolutionary Economics\|演化经济学]]的技术赶超理论架构。 |
 > | [[Friedrich List]] | 人物 | 早期提出后发工业追赶原理与国家保护性技术教育战略的政治经济学家。 |
 
 ---
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Freeman_1995_CJE|Freeman (1995)]] — 结合德、日、苏、韩、拉美等长周期历史案例，系统构建了以[[National Innovation System|国家创新系统]]为核心的技术赶超解释体系。
-> - [[Argument_Gopinathan_2007_GSE|Gopinathan (2007)]] — 考察新加坡强发展型国家如何通过紧密的人力规划与职业技术教育实现工业技术赶超，并揭示其后赶超阶段向知识经济创新转型的制度阵痛。
+> - [[Argument_Gopinathan_2007_GSE|Gopinathan (2007)]] — 考察新加坡强发展型国家如何通过紧密的人力规划与职业技术教育实现工业技术赶超，并揭示其后赶超阶段向[[Knowledge-Based Economy|知识经济]]创新转型的制度阵痛。

@@ -10,7 +10,7 @@ summary: "将口头访谈、焦点小组或人机交互有声思维等口语遭�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 46
+method_related_count: 47
 method_related_level: 4
 method_related_stars: "💎⭐"
 method_related_color: "#dbeafe"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Epistemology]]"
   - "[[Constructivist Paradigm]]"
   - "[[Research Question]]"
+  - "[[Automaticity]]"
   - "[[Epistemic Responsibility]]"
   - "[[Reliability]]"
   - "[[Interpretive Validity]]"
@@ -77,7 +78,7 @@ related_theories:
 confidence: high
 status: active
 created: 2026-07-22
-updated: 2026-11-28
+updated: 2026-12-12
 ---
 
 ---
@@ -100,7 +101,7 @@ updated: 2026-11-28
 
 > [!method-position] [[Epistemology|认识论]]与方法定位
 > - **知识观** 采取解释学与[[Constructivist Paradigm|建构主义]]立场，认识到转录涉及语境抽离、非言语信息过滤与复杂性精简的理论化过程。语言与意义的关系依附于具体语境，转录本始终是研究者基于特定[[Research Question|研究问题]]进行意义建构的中介产物。
-> - **研究者角色** 研究者是转录文本的阐释者与认识论守护人；自动化工具的普及虽能降低手工输入负荷，但无法免除研究者对转录文本的语义失真、口音识别偏误与算法平滑承担最终的[[Epistemic Responsibility|认识论责任]]。
+> - **研究者角色** 研究者是转录文本的阐释者与认识论守护人；[[Automaticity|自动化]]工具的普及虽能降低手工输入负荷，但无法免除研究者对转录文本的语义失真、口音识别偏误与算法平滑承担最终的[[Epistemic Responsibility|认识论责任]]。
 > - **有效性标准** 遵循质性研究的可[[Reliability|信度]]与保真度标准；通过多模态视听回溯、人工逐行校对、双人独立复核与规则一致性审计，保障转录文本的真实性与[[Interpretive Validity|解释效度]]。
 > - **不声称回答的问题** 转录本身是数据准备技术，不直接产出终极因果结论或理论模型；不能将静态的书面转录本简单等同于原始生动的现场社会遭遇全貌。
 

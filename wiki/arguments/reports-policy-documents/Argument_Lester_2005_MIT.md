@@ -7,7 +7,7 @@ title: "Argument_Lester_2005_MIT"
 argument_key: "Argument_Lester_2005_MIT"
 argument_display_title: "Universities, innovation, and the competitiveness of local economies: A summary report from the Local Innovation Systems Project – Phase I (MIT Industrial Performance Center Working Paper 05–010)"
 argument_kind: "report"
-argument_related_count: 13
+argument_related_count: 14
 argument_related_level: 1
 argument_related_stars: "⭐"
 argument_related_color: "#dcfce7"
@@ -29,6 +29,7 @@ tags:
 related_concepts:
   - "[[Absorptive Capacity]]"
   - "[[Causality]]"
+  - "[[Automaticity]]"
   - "[[Technology Transfer]]"
   - "[[Competitiveness]]"
   - "[[Structural Holes]]"
@@ -50,7 +51,7 @@ sources:
 part_of:
 status: draft
 created: 2026-06-10
-updated: 2026-11-15
+updated: 2026-12-12
 ---
 ---
 > [!question]
@@ -84,7 +85,7 @@ updated: 2026-11-15
 > | 国家 | 访谈 | 案例地区与产业 |
 > |------|------|---------------|
 > | **美国** | 258 | 罗切斯特（光电子）、阿克伦（先进聚合物）、阿伦敦（光电子/钢铁）、波士顿（生物信息学）、纽黑文（生物技术）、夏洛特（NASCAR）、格林维尔-斯帕坦堡（汽车）、阿尔弗雷德-康宁（陶瓷）、扬斯敦（钢铁/汽车） |
-> | **芬兰** | 238 | 坦佩雷（工业机械）、图尔库（生物技术）、塞纳约基（工业自动化）、波里（工业自动化）、赫尔辛基（无线通信）、奥卢（医疗器械） |
+> | **芬兰** | 238 | 坦佩雷（工业机械）、图尔库（生物技术）、塞纳约基（工业[[Automaticity\|自动化]]）、波里（工业自动化）、赫尔辛基（无线通信）、奥卢（医疗器械） |
 > | **英国** | 103 | 中苏格兰（光电子）、阿伯丁（油气）、剑桥（生物信息学） |
 > | **日本** | 84 | 滨松（光电子）、京都（电子） |
 > | **挪威** | 31 | 斯塔万格（油气） |

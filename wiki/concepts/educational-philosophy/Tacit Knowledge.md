@@ -9,10 +9,10 @@ aliases:
 summary: "由迈克尔·波兰尼（Michael Polanyi）提出、福雷与伦德瓦尔（Foray & Lundvall）引入知识经济学的认识论概念。指植根于个体实践行动、经验感知与身体机能之中，难以用形式化语言、符号或数字完全编码和传授的个人知识；在数字时代与编码知识形成互补，成为决定持续学习力与创新能力的核心资本。"
 type: concept
 domain: "educational-philosophy"
-related_count: 56
-related_level: 5
-related_stars: "💎⭐⭐"
-related_color: "#fecdd3"
+related_count: 62
+related_level: 6
+related_stars: "💎💎"
+related_color: "#ddd6fe"
 tags:
   - concept
   - epistemology
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Learning Economy]]"
   - "[[Mimesis]]"
   - "[[Apprenticeship]]"
+  - "[[Automaticity]]"
   - "[[Reflexivity]]"
   - "[[Epistemic Governance]]"
   - "[[Geopolitics]]"
@@ -54,10 +55,15 @@ related_concepts:
   - "[[Determinism]]"
   - "[[Epistemic Stances]]"
   - "[[Powerful Knowledge]]"
+  - "[[Instructional Design]]"
+  - "[[Paradigm]]"
+  - "[[Champ]]"
+  - "[[Theoretical Standpoint]]"
 related_theories:
   - "[[Epistemic Injustice]]"
   - "[[Phenomenology]]"
   - "[[Social Realism]]"
+  - "[[Critical Theory]]"
 related_methods:
   - "[[Experimental Research]]"
   - "[[Meta-analysis]]"
@@ -86,7 +92,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-14
-updated: 2026-12-07
+updated: 2026-12-12
 ---
 
 ---
@@ -107,7 +113,7 @@ updated: 2026-12-07
 > [!boundary]- 概念边界
 > - 不等于编码知识（Codified Knowledge） — 编码知识是以文字、数字、图表或代码形式客观记录的公共信息，能够以极低边际成本进行远程复制和传输；默会知识则依附于活生生的实践主体。
 > - 不等于纯粹神秘直觉 — 默会知识具备严密的实践逻辑与神经认知基础，能够通过长期试错、观察[[Mimesis|模仿]]以及[[Apprenticeship|师徒制]]度在特定情境中被有效习得，具有现实可认识性。
-> - 不等于程序性知识的机械执行 — 自动化条件反射不具备[[Reflexivity|反思性]]，而高阶默会知识包含根据不确定情境灵活调动策略的“反思性实践”。
+> - 不等于程序性知识的机械执行 — [[Automaticity|自动化]]条件反射不具备[[Reflexivity|反思性]]，而高阶默会知识包含根据不确定情境灵活调动策略的“反思性实践”。
 
 ---
 
@@ -199,7 +205,7 @@ updated: 2026-12-07
 > > - **[[Pragmatic Paradigm|实用主义]]技能学派立场** 经合组织等政策机构坚称，知识半衰期的急剧缩短使得[[Rote Learning|死记硬背]]的学科内容迅速过时，唯有掌握可迁移的默会反思与终身探究能力，学生才能在未来高度不确定的经济环境中生存。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, pp. 445–446)]]
 
 > [!warning|limits] 适用局限
-> 默会知识概念强调不可言说性，但若将其推向极端，容易滑向相对主义或不可知论，成为拒绝科学论证与教学规范化的借口；在教学设计中，必须把握默会领悟与显性系统传授之间的辩证平衡。
+> 默会知识概念强调不可言说性，但若将其推向极端，容易滑向相对主义或不可知论，成为拒绝科学论证与教学规范化的借口；在[[Instructional Design|教学设计]]中，必须把握默会领悟与显性系统传授之间的辩证平衡。
 
 ---
 
@@ -212,12 +218,12 @@ updated: 2026-12-07
 > | [[Procedural Knowledge]] | 概念 | 与默会知识相近但可部分规则化与算法复制的操作步骤知识形态。 |
 > | [[Apprenticeship]] | 概念 | 承担默会知识跨代际具身模仿与情境习得的核心传统组织制度。 |
 > | [[Phronesis]] | 概念 | 与实践默会经验高度契合、难以被量化证据等级制替代的一线情境判断智慧。 |
-> | [[Technical Rationality]] | 概念 | 在循证治理中依托量化实验等级排斥实践默会知识的对照认识论范式。 |
-> | [[Evidence-Based Policy-Making]] | 概念 | 考察行政默会知识隐性转译与基层实践经验反向塑形的主要政策制定场域。 |
+> | [[Technical Rationality]] | 概念 | 在循证治理中依托量化实验等级排斥实践默会知识的对照认识论[[Paradigm\|范式]]。 |
+> | [[Evidence-Based Policy-Making]] | 概念 | 考察行政默会知识隐性转译与基层实践经验反向塑形的主要政策制定[[Champ\|场域]]。 |
 > | [[Policy Translation]] | 概念 | 揭示官员与一线实践者在政策转化中调动内在默会认知框架的核心过程。 |
 > | [[Epistemic Injustice]] | 理论 | 批判循证证据等级制系统贬低教师与基层社区实践默会知识合法性的规范理论框架。 |
-> | [[Phenomenology]] | 理论 | 为默会知识的具身感知与不可彻底符号化提供哲学辩护的理论立场。 |
-> | [[Social Realism]] | 理论 | 警示过度强调通用默会技能可能空心化系统学科与有力知识的批判理论视角。 |
+> | [[Phenomenology]] | 理论 | 为默会知识的具身感知与不可彻底符号化提供哲学辩护的[[Theoretical Standpoint\|理论立场]]。 |
+> | [[Social Realism]] | 理论 | 警示过度强调通用默会技能可能空心化系统学科与有力知识的[[Critical Theory\|批判理论]]视角。 |
 
 ---
 

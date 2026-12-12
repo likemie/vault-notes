@@ -10,7 +10,7 @@ subtype: program
 region: "global"
 fact_region: "global"
 fact_kind: "program"
-fact_related_count: 27
+fact_related_count: 28
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Scientific Productivity]]"
   - "[[Scientific Mobility]]"
   - "[[Data Infrastructure]]"
+  - "[[Automaticity]]"
   - "[[Emergence]]"
   - "[[Research Universities]]"
   - "[[Citation Distribution]]"
@@ -71,7 +72,7 @@ updated: 2026-12-12
 > - **立项时间 / 周期** 2004 年 11 月正式向全球市场发布；2014 年实施大规模引文数据回溯工程，将引文记录追溯至 1970 年以前；持续常态化扩充收录并每日更新。
 > - **发起方与资助机制** 由荷兰爱思唯尔集团自主研发并持有运营，采用面向全球高等院校、研究机构、政府科技部门和企业的机构商业订阅与数据授权模式。
 > - **覆盖范围与对象** 收录来自全球 7,000 余家出版商的 27,000 多种同行评议学术期刊、29 万余部学术专著以及逾 1,100 万篇会议文献，收录总文献量突破 9,000 万篇，覆盖全球主要科技强国与新兴经济体。
-> - **核心问题导向** 针对 20 世纪末传统引文索引主要覆盖欧美主流核心刊物、对非英语圈与发展中国家研究覆盖不足的局限，提供覆盖面更广、学科分布更均衡且兼具自动化[[Author Name Disambiguation|学者身份消歧]]功能的现代化引文索引平台。[[Argument_Fortunato_2018_Science|(Fortunato et al., 2018, p. 1)]]
+> - **核心问题导向** 针对 20 世纪末传统引文索引主要覆盖欧美主流核心刊物、对非英语圈与发展中国家研究覆盖不足的局限，提供覆盖面更广、学科分布更均衡且兼具[[Automaticity|自动化]][[Author Name Disambiguation|学者身份消歧]]功能的现代化引文索引平台。[[Argument_Fortunato_2018_Science|(Fortunato et al., 2018, p. 1)]]
 
 ---
 

@@ -7,7 +7,7 @@ title: "Argument_DeJong_2023_ERR"
 argument_key: "Argument_DeJong_2023_ERR"
 argument_display_title: "Let’s talk evidence – The case for combining inquiry-based and direct instruction"
 argument_kind: "journal-article"
-argument_related_count: 84
+argument_related_count: 85
 argument_related_level: 8
 argument_related_stars: "💎💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -84,6 +84,7 @@ related_concepts:
   - "[[Avatar]]"
   - "[[Intelligent Tutoring Systems]]"
   - "[[Scientific Explanation]]"
+  - "[[Automaticity]]"
   - "[[Inquisitive Mode of Governance]]"
   - "[[Interaction Effect]]"
   - "[[Learning Outcomes]]"
@@ -137,7 +138,7 @@ related_arguments:
   - "[[Argument_Lazonder_2016_RER]]"
 status: active
 created: 2026-09-20
-updated: 2026-12-08
+updated: 2026-12-12
 ---
 ---
 
@@ -345,7 +346,7 @@ Pedaste et al. (2015) 总结的[[Inquiry Cycle|探究循环]]涵盖定向、概�
 > - **[[Inq-Blotter]] 教师实时决策警报看板（Gobert et al., 2023; Dickler et al., 2021）**
 >   针对课堂教师巡回指导精力有限的问题，Inq-Blotter 将算法分析出的学生困难转化为直观的教师仪表盘。看板实时提示哪些学生遇到困难、处于哪个具体探究环节（如未能控制无关变量），并向任课教师提供针对性的现场指导建议。实证表明，获得教师精准提示介入的学生在后续探究任务中的技能显著提高。
 > - **自然语言处理（Natural Language Processing, NLP）对科学论证的自动批改与支架生成（Gerard & Linn, 2022）**
->   在 WISE 平台中，NLP 算法自动审阅学生撰写的开放式[[Scientific Explanation\|科学解释]]文本，诊断其论据是否充分、因果链条是否完整，并自动提供迭代修改提示。Gerard et al. (2015) 针对 41 项研究的元分析证实，此类自动化自适应指导对比常规课堂指导展现出显著的附加增益（$g = 0.34$）。
+>   在 WISE 平台中，NLP 算法自动审阅学生撰写的开放式[[Scientific Explanation\|科学解释]]文本，诊断其论据是否充分、因果链条是否完整，并自动提供迭代修改提示。Gerard et al. (2015) 针对 41 项研究的元分析证实，此类[[Automaticity|自动化]]自适应指导对比常规课堂指导展现出显著的附加增益（$g = 0.34$）。
 
 ---
 

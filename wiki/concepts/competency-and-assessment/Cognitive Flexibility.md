@@ -9,10 +9,10 @@ aliases:
 summary: "个体根据不断变化的环境情境、目标约束与反馈信息，在不同心智图式、思维范畴或解题策略之间灵活转换与重组的高阶执行功能与创造性思维底层机制。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 39
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 40
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 tags:
   - theme/cognitive-science
   - theme/learning-science
@@ -20,6 +20,7 @@ tags:
   - theme/creativity
   - theme/higher-order-thinking
 related_concepts:
+  - "[[Automaticity]]"
   - "[[Problem Solving]]"
   - "[[Executive Function]]"
   - "[[Working Memory]]"
@@ -66,13 +67,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-03
-updated: 2026-11-03
+updated: 2026-12-12
 ---
 
 ---
 
 > [!def] Cognitive Flexibility
-> 认知灵活性（Cognitive Flexibility）是指个体根据变化的环境条件、任务约束与目标需求，在不同心智表征、概念范畴、注意规则或行动策略之间自适应切换，并抑制自动化思维定势以实现多路径[[Problem Solving\|问题解决]]的高阶认知与[[Executive Function\|执行功能]]。在认知神经科学与学习科学中，它与[[Working Memory\|工作记忆]]（[[Working Memory]]）和[[Inhibitory Control\|抑制控制]]（抑制控制）共同构成核心[[Executive Function\|执行功能]]的三大支柱；在[[Creativity\|创造力]]研究中，它被视为[[Divergent Thinking\|发散思维]]、远距离概念重组与突破功能固着的最核心底层心智能力。[[Argument_Guo_2025_TSC\|(Guo et al., 2025, pp. 2, 10)]]; [[Argument_Park_2026_TSC\|(Park et al., 2026, pp. 2–3)]]; Diamond (2013); Spiro et al. (1988)
+> 认知灵活性（Cognitive Flexibility）是指个体根据变化的环境条件、任务约束与目标需求，在不同心智表征、概念范畴、注意规则或行动策略之间自适应切换，并抑制[[Automaticity|自动化]]思维定势以实现多路径[[Problem Solving\|问题解决]]的高阶认知与[[Executive Function\|执行功能]]。在认知神经科学与学习科学中，它与[[Working Memory\|工作记忆]]（[[Working Memory]]）和[[Inhibitory Control\|抑制控制]]（抑制控制）共同构成核心[[Executive Function\|执行功能]]的三大支柱；在[[Creativity\|创造力]]研究中，它被视为[[Divergent Thinking\|发散思维]]、远距离概念重组与突破功能固着的最核心底层心智能力。[[Argument_Guo_2025_TSC\|(Guo et al., 2025, pp. 2, 10)]]; [[Argument_Park_2026_TSC\|(Park et al., 2026, pp. 2–3)]]; Diamond (2013); Spiro et al. (1988)
 
 > [!concept-lens] 概念透镜
 > - **核心本质** 从习惯性单向思维通道中抽离，根据多维反馈在不同认知图式与评价标准间敏捷调配注意力的高阶心智掌控力。

@@ -4167,7 +4167,7 @@
       "seen_in": [
         "wiki/theories/learning-science-cognitive-science/ACT-R.md"
       ],
-      "title": ""
+      "title": "Implications of the ACT-R learning theory: No magic bullets"
     },
     "Anderson & Shannon, 1988": {
       "doi": "",
@@ -4278,7 +4278,7 @@
       "seen_in": [
         "wiki/theories/learning-science-cognitive-science/ACT-R.md"
       ],
-      "title": ""
+      "title": "ACT: A Simple Theory of Complex Cognition"
     },
     "Anderson, 2001": {
       "datasets": [
@@ -26986,7 +26986,7 @@
       "seen_in": [
         "wiki/methods/quantitative/Knowledge Tracing.md"
       ],
-      "title": ""
+      "title": "Knowledge tracing: Modeling the acquisition of procedural knowledge"
     },
     "Corbett & Drewett, 2004": {
       "datasets": [
@@ -53351,6 +53351,7 @@
         "wiki/concepts/learning-science-cognitive-science/Educational Neuroscience.md",
         "wiki/concepts/learning-science-cognitive-science/Spaced Practice.md",
         "wiki/concepts/learning-science-cognitive-science/Study Skills Programs.md",
+        "wiki/facts/australia/Science of Learning Research Centre.md",
         "wiki/facts/new-zealand/Visible Learning Meta-X.md",
         "wiki/persons/new-zealand/John Hattie.md"
       ],
@@ -53734,7 +53735,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md",
-        "wiki/concepts/educational-psychology/IKEA Effect.md"
+        "wiki/concepts/educational-psychology/IKEA Effect.md",
+        "wiki/concepts/learning-science-cognitive-science/Automaticity.md"
       ],
       "title": "可见的学习与学习科学"
     },
@@ -62311,6 +62313,14 @@
       ],
       "title": ""
     },
+    "John Hattie, 2018": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/learning-science-cognitive-science/Automaticity.md"
+      ],
+      "title": ""
+    },
     "John Hatties Meta-Metaanalyse Visible Learning, 2009": {
       "doi": "",
       "isbn": "",
@@ -64258,7 +64268,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md"
+        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md",
+        "wiki/facts/australia/Science of Learning Research Centre.md"
       ],
       "title": "From the laboratory to the classroom: Translating science of learning for teachers"
     },
@@ -79104,7 +79115,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md"
+        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md",
+        "wiki/facts/australia/Science of Learning Research Centre.md"
       ],
       "title": "Partnering to learn: A collaborative approach to research translation for educators and researchers"
     },
@@ -96443,7 +96455,7 @@
       "seen_in": [
         "wiki/theories/learning-science-cognitive-science/ACT-R.md"
       ],
-      "title": ""
+      "title": "Practice and forgetting effects on vocabulary memory: An activation-based model of the spacing effect"
     },
     "Pawk, 2003": {
       "datasets": [
@@ -112400,6 +112412,7 @@
       "doi": "10.1080/02680939.2019.1678766",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Beech_2025_CE.md",
         "wiki/concepts/comparative-education/Cognitive Infrastructures.md",
         "wiki/concepts/comparative-education/Synthetic Governance.md",
         "wiki/concepts/sociology-of-education/Epistemic Infrastructure.md",
@@ -122745,7 +122758,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md"
+        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md",
+        "wiki/facts/australia/Science of Learning Research Centre.md"
       ],
       "title": "Strong Beginnings"
     },
@@ -133101,7 +133115,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md"
+        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md",
+        "wiki/concepts/learning-science-cognitive-science/Automaticity.md"
       ],
       "title": "另类事实:知识及其敌人"
     },

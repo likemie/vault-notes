@@ -10,7 +10,7 @@ subtype: organization
 region: australia
 fact_region: "australia"
 fact_kind: "organization"
-fact_related_count: 32
+fact_related_count: 33
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#dcfce7"
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Test Production]]"
   - "[[Gatekeepers]]"
   - "[[Competitiveness]]"
+  - "[[Automaticity]]"
   - "[[Commensuration]]"
   - "[[Achievement and Aptitude Tests]]"
   - "[[Paradigm]]"
@@ -64,7 +65,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-06-06
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 ---
@@ -94,7 +95,7 @@ updated: 2026-11-11
 > - **委托方与外部合作网络** 与澳大利亚联邦教育部门、各州教师监管机构、OECD 及[[World Bank|世界银行]]等国际组织建立稳定的委托代理与科研合作网络。
 
 > [!pathways] 业务运行机制
-> - **测评研发与试题生产** 运用项目反应理论、题库标定与自动化命题规程，设计高标准化与可[[Commensuration|通约]]的大规模教育测验。
+> - **测评研发与试题生产** 运用项目反应理论、题库标定与[[Automaticity|自动化]]命题规程，设计高标准化与可[[Commensuration|通约]]的大规模教育测验。
 > - **全流程考务与数据处理** 依托在线施测系统管理跨国与国家级测评实施，完成严格的数据清洗、等值化标定与指标模型分析。
 > - **商业化外包与收益循环** 承接政府高利害统考与学校自选诊断测试的外包服务，通过测验收费维持机构运营并反哺测量技术创新。
 

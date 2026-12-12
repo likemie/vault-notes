@@ -7,7 +7,7 @@ aliases:
 summary: "生物医药与科学研发经济学中的核心经验规律（摩尔定律 Moore Law 的反向拼写）：指尽管计算机算力、高通量筛选与基因测序技术呈指数级进步，通胀调整后每十亿美元研发投入所产生的新药获批数量却呈现每九年减半的长期指数级下降趋势；在更广阔的科学政策视阈下，该定律用于表征当代科研边际生产率普遍放缓、行政合规成本膨胀与既有研发组织范式陷入瓶颈的系统性困境。"
 type: concept
 domain: "science-policy"
-related_count: 27
+related_count: 28
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -28,6 +28,7 @@ related_concepts:
   - "[[Early-Career Researchers]]"
   - "[[Creativity]]"
   - "[[Red Tape]]"
+  - "[[Automaticity]]"
   - "[[Gold Standard Science]]"
   - "[[Document]]"
   - "[[Epistemic Friction]]"
@@ -54,7 +55,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-07
-updated: 2026-11-15
+updated: 2026-12-12
 ---
 
 ---
@@ -105,7 +106,7 @@ updated: 2026-11-15
 ---
 
 > [!concept-proposition] 命题三｜生成式 AI 与黄金标准机器核验构成了逆转厄鲁姆定律曲线的核心技术与基础设施支撑
-> **智能时代研发[[Paradigm|范式]]演进** 探讨人工智能如何与自动化实验基础设施协同大幅压低发现与试错边际成本。
+> **智能时代研发[[Paradigm|范式]]演进** 探讨人工智能如何与[[Automaticity|自动化]]实验基础设施协同大幅压低发现与试错边际成本。
 
 > [!claim] [[Argument_Kratsios_2026_OSTP|Kratsios (2026)]]
 > **智能生成与机器核验协同假说** 逆转厄鲁姆定律必须重构科学工具箱：一方面，依托[[Genesis Mission|创世纪计划]]训练行业基础大模型，将蛋白质结构预测与分子逆向从头设计的时间由数年压缩至数天；另一方面，必须同步建立机器可读的自动化形式化验证与云端实验室核验沙盒，以[[Gold Standard Science|黄金标准科学]]打破不可重复[[Document|文献]]对公共预算长达十余年的误导，从根本上重塑国家生物医药与硬科学的研发生产率曲线。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 57–67)]]

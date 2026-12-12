@@ -9,9 +9,9 @@ aliases:
 summary: "围绕教育数据的去情境化抽取、算法通约折算与选择性再呈现而动态装配的社会-技术网络；是充斥算法选择性与即兴调配的实验性系统，深陷简化、通约、时效、公开与博弈五维张力，通过次级代表表象生产分布式治理权力。"
 type: concept
 domain: "sociology-of-education"
-related_count: 66
-related_level: 6
-related_stars: "💎💎"
+related_count: 75
+related_level: 7
+related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
 tags:
   - concept/sociology-of-education
@@ -36,6 +36,7 @@ related_arguments:
   - "[[Argument_Wecker_2016_ZfE]]"
   - "[[Argument_Grek_2024_EERJ]]"
   - "[[Argument_Hartong_2018_GSE]]"
+  - "[[Argument_Hardy_2023_CE]]"
   - "[[Argument_Lin_2023_SciData]]"
   - "[[Argument_Beech_2025_CE]]"
 related_concepts:
@@ -46,6 +47,7 @@ related_concepts:
   - "[[Ontology]]"
   - "[[Commensuration]]"
   - "[[Knowledge Production]]"
+  - "[[Automaticity]]"
   - "[[Bureaucracy]]"
   - "[[Socioeconomic Status]]"
   - "[[Alienation]]"
@@ -53,16 +55,22 @@ related_concepts:
   - "[[Data Literacy]]"
   - "[[Evidence-Based Education]]"
   - "[[Document]]"
+  - "[[Educational Space]]"
   - "[[Subsidiarity Principle]]"
   - "[[European Education Space]]"
+  - "[[Social Economy]]"
   - "[[Performance Indicators]]"
   - "[[Governing by Numbers]]"
   - "[[Topological Spatialisation]]"
+  - "[[Professional Judgment]]"
   - "[[Heterogeneity]]"
   - "[[Variable]]"
-  - "[[Synthetic Governance]]"
-  - "[[Clinical Trial]]"
   - "[[Center of Calculation]]"
+  - "[[Synthetic Governance]]"
+  - "[[Datascape]]"
+  - "[[Epistemic Infrastructure]]"
+  - "[[Pedagogical Subject]]"
+  - "[[Clinical Trial]]"
 related_persons:
   - "[[Rob Kitchin]]"
   - "[[Christof Wecker]]"
@@ -86,6 +94,7 @@ related_facts:
   - "[[Web of Science]]"
   - "[[Microsoft Academic Graph]]"
   - "[[SciSciNet]]"
+  - "[[Gaokao Repetition]]"
   - "[[European Education Area]]"
 related_theories:
   - "[[Governing at a Distance]]"
@@ -94,7 +103,7 @@ related_theories:
 confidence: high
 status: stable
 created: 2026-09-18
-updated: 2026-12-11
+updated: 2026-12-12
 ---
 
 ---
@@ -124,7 +133,7 @@ updated: 2026-12-11
 > |---|---|---|---|
 > | **[[Ontology\|本体论]]定位** | 开放、演化且高度纠缠价值立场的社会-技术装配网络 | 封闭、静态、预设为客观中立的行政事务管理工具 | 以资本盈利与用户粘性为导向的商业化数字中介 |
 > | **核心机制** | 数据的去情境化抽取、算法[[Commensuration\|通约]]折算与分层再呈现 | 事实信息的层级流转、格式化归档与事务性统计输出 | 用户行为追踪、算法推荐、私有化协议与数据资产变现 |
-> | **[[Knowledge Production\|知识生产]]方式** | 充满妥协的试错调配（cooking）与多方利益拉锯 | 严格遵循预设业务逻辑与法条规章的标准录入与查询 | 基于黑箱算法与私有代码的自动化数据挖掘与预测 |
+> | **[[Knowledge Production\|知识生产]]方式** | 充满妥协的试错调配（cooking）与多方利益拉锯 | 严格遵循预设业务逻辑与法条规章的标准录入与查询 | 基于黑箱算法与私有代码的[[Automaticity\|自动化]]数据挖掘与预测 |
 > | **权力效应** | 制造次级代表表象，通过算法指标弥散性重塑治理能见度 | 维持[[Bureaucracy\|科层制]]组织内部既有的行政汇报层级与监督权威 | 培育对商业平台的生态依赖，蚕食公共教育主权 |
 
 ---
@@ -181,7 +190,7 @@ updated: 2026-12-11
 
 ---
 
-> [!concept-proposition] 命题五｜超国家数据基础设施共生使缺乏直接立法权的治理中枢得以协调区域教育空间
+> [!concept-proposition] 命题五｜超国家数据基础设施共生使缺乏直接立法权的治理中枢得以协调区域[[Educational Space|教育空间]]
 > **超国家共生与软治理基础设施化** 探讨超国家实体在宪制主权受限的情境下，如何通过财政资助与机构嵌合借用外部数据基础设施，实现区域教育政策的一体化协调。
 
 > [!claim] Grek, S.
@@ -196,7 +205,7 @@ updated: 2026-12-11
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
 > | **装配实践命题** | 基础设施是由算法代码、检索程序与即兴试错调配持续维系的动态网络 | 州级教育监测系统建构、数据库底层清洗核验与日常运维 | [[Argument_Hartong_Forschler_2019_BDS\|Hartong and Förschler (2019)]]; Williamson (2017) |
-> | **治理张力命题** | 数据系统必然在简化、[[Commensuration\|通约]]、时效、公开与博弈五维两难中求取妥协 | 绩效仪表盘设计、社会经济指数编制、资源分配与高利害问责 | Hartong & Förschler; Ozga (2009) |
+> | **治理张力命题** | 数据系统必然在简化、[[Commensuration\|通约]]、时效、公开与博弈五维两难中求取妥协 | 绩效仪表盘设计、[[Social Economy\|社会经济]]指数编制、资源分配与高利害问责 | Hartong & Förschler; Ozga (2009) |
 > | **权力重构命题** | 基础设施通过次级表象行使分布式权力，呼唤培育数据基础设施素养 | 批判性教育治理研究、教育算法审计、公民与师生民主参与 | Kitchin (2014); Gray et al. (2018) |
 > | **证据合成命题** | 独立于商业出版的中央证据数据基础设施与全量归档制度可阻断发表偏倚，支撑动态一级元分析 | 循证证据库治理、元分析基础设施规范与学术成果评价改革 | [[Argument_Wecker_2016_ZfE\|Wecker et al. (2016)]] |
 > | **超国家共生命题** | 缺乏直接立法管辖权的超国家中枢通过资金分担与指标采购嵌入外部数据基础设施，实现区域教育空间协调 | 跨国[[Performance Indicators\|教育指标]]体系建设、欧盟软法协调与全球[[Governing by Numbers\|数字治理]] | [[Argument_Grek_2009_JEdPolicy\|Grek (2009)]]; [[Argument_Grek_2024_EERJ\|Grek and Russell (2024)]] |
@@ -211,7 +220,7 @@ updated: 2026-12-11
 > - **2017 — 数字教育治理与平台基础设施化** 本·威廉姆森（Ben Williamson, 2017）系统将批判性数据基础设施理论引入教育学，揭示商业科技公司与全球政策智库如何通过算法管道重构教育决策。
 > - **2018 — 联邦多级教育政策的[[Topological Spatialisation|拓扑重组]]** [[Argument_Hartong_2018_GSE|Hartong (2018)]] 结合装配理论与[[Topological Spatialisation|拓扑空间化]]，揭示德国在 [[PISA]] 震荡后如何通过国家标准题库、[[Vergleichsarbeiten|VERA]] 统一测试与 [[Institute for Educational Quality Improvement|IQB]] 建设跨尺度绩效数据基础设施，在分权体制中实现[[Governing at a Distance|远处治理]]。
 > - **2019 — 州级教育行政机构数据黑箱的经验拆解** [[Argument_Hartong_Forschler_2019_BDS|Hartong and Förschler (2019)]] 开展美德跨国[[Comparative Case Study|比较案例研究]]，系统勾勒出四级技术架构与做数据五维治理张力，并倡导培育数据基础设施素养。
-> - **2023 — 商业市场互嵌与拓扑监视的家庭延伸** [[Argument_Hardy_2023_CE|Hardy et al. (2023)]] 结合公私合作研究（Sellar, 2019; Hogan & Thompson, 2021）与影子专业人员视角（Lewis & Hartong, 2021），剖析商业招生代理、备考出版与校外补习产业如何与学校问责基础设施联结，将收集与监视网络延伸至私人家庭并在危机应急算法中削弱教师专业判断。
+> - **2023 — 商业市场互嵌与拓扑监视的家庭延伸** [[Argument_Hardy_2023_CE|Hardy et al. (2023)]] 结合公私合作研究（Sellar, 2019; Hogan & Thompson, 2021）与影子专业人员视角（Lewis & Hartong, 2021），剖析商业招生代理、备考出版与校外补习产业如何与学校问责基础设施联结，将收集与监视网络延伸至私人家庭并在危机应急算法中削弱教师[[Professional Judgment|专业判断]]。
 > - **2024 — 微观数据基础设施互联与跨国资质自动化核验** [[Argument_Grek_2024_EERJ|Grek and Russell (2024)]] 揭示欧洲高等教育数据基础设施从宏观指标向微观数据库互联（ETER 与 DEQAR）的演化，证实标准化识别编码与接口集成如何在宪制辅助性限制下实现文凭与学分的自动化跨境互认。
 
 ---
@@ -275,16 +284,16 @@ updated: 2026-12-11
 > | [[OECD]] | 事实 | 与欧盟委员会形成数据基础设施共生关系，提供跨国教育比较核心指标（[[Argument_Grek_2009_JEdPolicy\|Grek, 2009]]） |
 > | [[EU]] | 事实 | 通过资助调查与建设高校微观注册库在缺乏硬法下协调欧洲教育空间（[[Argument_Grek_2024_EERJ\|Grek & Russell, 2024]]） |
 > | [[SciSciNet]] | 事实 | 覆盖 1.34 亿篇文献的开放科学数据基础设施，打通资助、发表与转化全链条（[[Argument_Lin_2023_SciData\|Lin et al., 2023]]） |
-> | [[Rob Kitchin]] | 人物 | 提出数据汇聚体分析框架，阐明数据基础设施的知识-权力本质 |
+> | [[Rob Kitchin]] | 人物 | 提出数据汇聚体[[Analytic Framework\|分析框架]]，阐明数据基础设施的知识-权力本质 |
 > | [[Sotiria Grek]] | 人物 | 揭示欧盟与经合组织数据共生及欧洲高校微观注册库互联的治理学者 |
 > | [[Christof Wecker]] | 人物 | 倡议建设独立于商业出版的循证教育中央标准化证据数据基础设施（[[Argument_Wecker_2016_ZfE\|Wecker et al., 2016]]） |
 
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Beech_2025_CE|Beech et al. (2025)]] — 从[[Social Topology|社会拓扑学]]与[[Beyond-Human Spatialities|超越人类的空间性]]出发，剖析数据基础设施、认知基础设施与[[Synthetic Governance|合成治理]]如何联结科技企业并主动建构教育主体。
+> - [[Argument_Beech_2025_CE|Beech et al. (2025)]] — 从[[Social Topology|社会拓扑学]]与[[Beyond-Human Spatialities|超越人类的空间性]]出发，剖析数据基础设施、[[Epistemic Infrastructure|认知基础设施]]与[[Synthetic Governance|合成治理]]如何联结科技企业并主动建构[[Pedagogical Subject|教育主体]]。
 > - [[Argument_Hardy_2023_CE|Hardy et al. (2023)]] — 剖析英、孟、澳、新四地教育问责基础设施与商业补习、招生中介的合谋，揭示跨界数据网渗透家庭及代理算法带来的情感负担。
-> - [[Argument_Lin_2023_SciData|Lin et al. (2023)]] — 开源构建覆盖 1.34 亿篇文献的 [[SciSciNet]] 数据基础设施，打通联邦资助、学术发表与专利/[[Clinical Trial|临床试验]]全链条链接并预计算颠覆性等核心指标，为科学学提供兼具高复现性与低准入门槛的公共实证基石。
+> - [[Argument_Lin_2023_SciData|Lin et al. (2023)]] — 开源构建覆盖 1.34 亿篇文献的 [[SciSciNet]] 数据基础设施，打通联邦资助、学术发表与专利/[[Clinical Trial|临床试验]]全链条链接并预计算颠覆性等核心指标，为科学学提供兼具[[Gaokao Repetition|高复]]现性与低准入门槛的公共实证基石。
 > - [[Argument_Grek_2024_EERJ|Grek and Russell (2024)]] — 考察欧洲高等教育机构注册库（ETER）与质保结果数据库（DEQAR）的系统互联，阐明跨国数据基础设施如何从底层打通机构识别与质保认证，支撑[[European Education Area|欧洲教育区]]一体化治理。
 > - [[Argument_Grek_2009_JEdPolicy|Grek (2009)]] — 揭示欧盟如何通过资助 80% 成本、采购 50%–60% 统计数据并嵌入 INES 委员会，依托经合组织数据基础设施在缺乏立法权下协调欧洲教育空间。
 > - [[Argument_Hartong_2018_GSE|Hartong (2018)]] — 系统解剖德国建立跨尺度绩效数据基础设施与国家[[Center of Calculation|计算中心]]的演化过程，论证数据流动如何促成教育政策的[[Topological Spatialisation|拓扑学重组]]。

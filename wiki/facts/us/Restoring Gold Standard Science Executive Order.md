@@ -11,7 +11,7 @@ subtype: policy
 region: us
 fact_region: "us"
 fact_kind: "policy"
-fact_related_count: 23
+fact_related_count: 25
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dbeafe"
@@ -28,6 +28,7 @@ related_concepts:
   - "[[Epistemology]]"
   - "[[Reproducibility Crisis]]"
   - "[[Diversity, Equity, and Inclusion]]"
+  - "[[Inclusive Education]]"
   - "[[Cognitive Authority]]"
   - "[[Gold Standard Science]]"
   - "[[Alienation]]"
@@ -36,6 +37,7 @@ related_concepts:
   - "[[Academic Freedom]]"
   - "[[Paradigm]]"
   - "[[Disciplina and Doctrina]]"
+  - "[[Horizontal Coordination]]"
   - "[[Research Security]]"
   - "[[Big Science]]"
 related_theories:
@@ -56,7 +58,7 @@ related_methods: []
 confidence: high
 status: active
 created: 2026-10-05
-updated: 2026-11-15
+updated: 2026-12-12
 ---
 
 ---
@@ -65,7 +67,7 @@ updated: 2026-11-15
 > - **发布主体与时间** 2025 年 5 月 23 日由美国总统签署发布。[[Argument_Fan_2026_BCAS|(樊春良, 2026, p. 1062)]]
 > - **[[Epistemology|认识论]]争论的政治借用** 2010 年代以来学术界关于“[[Reproducibility Crisis|可重复性危机]]”（Reproducibility Crisis）与科研诚信的内部方法论争论，被行政当局借用为推行外部行政干预与合规审计的正当化依据。
 > - **适用对象与管辖范围** 全美接受联邦研发资助的大学、独立科研机构、国家实验室，以及[[National Science Foundation|美国国家科学基金会]]（National Science Foundation, NSF）、[[National Institutes of Health|美国国家卫生研究院]]（National Institutes of Health, NIH）等联邦科学基金与卫生资助机构。
-> - **争议议题与政治极化** 行政令重点针对气候变化、环境毒理、公共卫生（公共防疫、疫苗与流行病学评估）以及[[Diversity, Equity, and Inclusion|多样性、平等与包容]]（Diversity, Equity, and Inclusion, DEI）相关社科研究，质疑其学术结论存在“党派偏见与方法缺陷”。
+> - **争议议题与政治极化** 行政令重点针对气候变化、环境毒理、公共卫生（公共防疫、疫苗与流行病学评估）以及[[Diversity, Equity, and Inclusion|多样性、平等与包容]]（Diversity, Equity, and [[Inclusive Education|Inclusion]], DEI）相关社科研究，质疑其学术结论存在“党派偏见与方法缺陷”。
 > - **制度生态联动** 属于特朗普第二任期科技治理再集中与再动员的核心支柱，与[[Office of Science and Technology Policy|白宫科学技术政策办公室]]（Office of Science and Technology Policy, OSTP）发布的战略指南及削减非优先领域科研预算（Impoundment，扣留拨款）形成行政合力。[[Argument_Fan_2026_BCAS|(樊春良, 2026, pp. 1060, 1062)]]
 
 ---
@@ -116,7 +118,7 @@ updated: 2026-11-15
 > |:-----|:-----|:-----|
 > | [[Technology-Oriented Social Contract]] | Concept | 2025 年起美国科技政策新[[Paradigm\|范式]]，该行政令构成其重塑科学合法性与[[Disciplina and Doctrina\|规训]]学术共同体的关键契约工具。 |
 > | [[Social Contract of Science]] | Theory | 传统战后契约被该行政令打破，科学的合法性依据从科学家共同体的内在认知权威转向外部行政可控性。 |
-> | [[Office of Science and Technology Policy]] | Fact (Government-Body) | 白宫科技决策与跨部门协调枢纽，将该行政令列为 2025–2026 年度重构科学治理与问责的制度重点。 |
+> | [[Office of Science and Technology Policy]] | Fact (Government-Body) | 白宫科技决策与[[Horizontal Coordination\|跨部门协调]]枢纽，将该行政令列为 2025–2026 年度重构科学治理与问责的制度重点。 |
 > | [[Genesis Mission]] | Fact (Program) | 与该行政令配对的生成侧计划，共同构成 AI 时代生成与核验协同演进的科学闭环。 |
 > | [[Research Security]] | Concept | 与该行政令形成内外夹击之势，外部防范技术外流与外国干预，内部强化政治与方法合规审查。 |
 > | [[Big Science]] | Concept | 大科学时代昂贵的研发成本与外部问责要求，为行政当局推行硬性复核与审计提供了现实合法性切入点。 |

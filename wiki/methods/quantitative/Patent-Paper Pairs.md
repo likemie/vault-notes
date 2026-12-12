@@ -10,7 +10,7 @@ summary: "科学计量学与创新经济学中用于因果识别正式知识产�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 35
+method_related_count: 36
 method_related_level: 3
 method_related_stars: "💎"
 method_related_color: "#dcfce7"
@@ -28,6 +28,7 @@ related_concepts:
   - "[[Construct Validity]]"
   - "[[Internal Validity]]"
   - "[[Document]]"
+  - "[[Automaticity]]"
   - "[[Paradigm]]"
   - "[[Research Tool]]"
   - "[[Heterogeneity]]"
@@ -65,7 +66,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-04
-updated: 2026-11-26
+updated: 2026-12-12
 ---
 
 ---
@@ -96,7 +97,7 @@ updated: 2026-11-26
 > [!method-stack] 方法层级
 > - **上位方法** [[Quasi-Experimental Designs|准实验设计]]（[[Quasi-Experimental Designs\|准实验设计]]）、微观计量经济学与[[Bibliometric Analysis|文献计量学]]。
 > - **前置步骤** [[Record Linkage|记录链接]]（Record Linkage）、发明人名称消歧、期刊引文时间窗匹配。
-> - **变体与扩展** 人工专家配对法（Murray & Stern, 2007）、专利非专利引文链接法（Azoulay et al., 2012）、基于发明人的自动化最大似然配对法（[[Argument_Thompson_et_al_2018_RP|Thompson et al., 2018]]）。
+> - **变体与扩展** 人工专家配对法（Murray & Stern, 2007）、专利非专利引文链接法（Azoulay et al., 2012）、基于发明人的[[Automaticity|自动化]]最大似然配对法（[[Argument_Thompson_et_al_2018_RP|Thompson et al., 2018]]）。
 
 > [!dev-timeline] 方法演变
 > - **2002 — 概念创立** [[Fiona Murray|菲奥娜·默里]]（Fiona Murray）在研究组织工程技术演化时首次提出科学网络与技术网络的“共演”，确立专利与学术成果配对的分析视角。

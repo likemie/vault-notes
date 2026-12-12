@@ -11,7 +11,7 @@ subtype: program
 region: global
 fact_region: "global"
 fact_kind: "program"
-fact_related_count: 27
+fact_related_count: 28
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Triangular Cooperation]]"
   - "[[Performance Indicators]]"
   - "[[International Education]]"
+  - "[[Automaticity]]"
   - "[[Alienation]]"
   - "[[Neoliberalism]]"
   - "[[Policy Translation]]"
@@ -61,7 +62,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-21
-updated: 2026-12-05
+updated: 2026-12-12
 ---
 
 ---
@@ -97,7 +98,7 @@ updated: 2026-12-05
 >   - 1993 年正式合并原本分散的跨国教育问卷，推出首版三方共享的 UOE 数据收集体系。
 > - **2000 年代 — 嵌入欧盟[[Lisbon Strategy|里斯本战略]]与治理扩张**
 >   - 伴随[[Lisbon Strategy|里斯本战略]]启动，UOE 数据集成为[[European Commission|欧盟委员会]]向欧洲理事会呈报年度教育指标报告的支柱（支撑 50%–60% 基础数据），确立跨机构治理共生同盟。[[Argument_Grek_2009_JEdPolicy|(Grek, 2009, p. 32)]]
-> - **2010 年代至今 — 对接 ISCED 2011 与自动化审计升级**
+> - **2010 年代至今 — 对接 ISCED 2011 与[[Automaticity|自动化]]审计升级**
 >   - 适配全新的 ISCED 2011 分类法，引入在线数据校验平台（EDAMIS），数据向联合国 2030 [[UN Sustainable Development Goals|可持续发展目标]]（SDG 4）监测深度对接。
 
 ---

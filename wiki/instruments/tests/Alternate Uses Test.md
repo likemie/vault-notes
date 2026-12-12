@@ -11,7 +11,7 @@ aliases:
 summary: "由 J. P. Guilford 于 1967 年开发的经典发散思维与创造力认知测评工具，要求被试在限定时间内为日常物品提出非常规、新颖且实用的用途，从流畅性、灵活性、原创性与精致性四个维度量化发散认知潜能。"
 type: instrument
 instrument_type: test
-instrument_related_count: 14
+instrument_related_count: 15
 instrument_related_level: 1
 instrument_related_stars: "⭐"
 instrument_related_color: "#dbeafe"
@@ -36,6 +36,7 @@ related_concepts:
   - "[[Externalization]]"
   - "[[Problem Solving]]"
   - "[[Generative Artificial Intelligence]]"
+  - "[[Automaticity]]"
   - "[[Going Native]]"
   - "[[Cultural Validity]]"
 related_theories: []
@@ -51,7 +52,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-02
-updated: 2026-10-16
+updated: 2026-12-12
 ---
 
 （另类用途测验 / 非常规用途测验）
@@ -117,5 +118,5 @@ updated: 2026-10-16
 > | 版本 | 语言与地区 | 目标人群 | 题项数 | 主要变化 | 来源 |
 > |---|---|---|---|---|---|
 > | 原始版（Guilford AUT） | 英语（美国） | 中小学生、大学生及成年人 | 6 项常用物品 | 确立流畅性、灵活性、原创性与精致性四维经典手工计分规程 | Guilford (1967, 1978) |
-> | 语义距离自动化计分版（SemDis AUT） | 英语/多语言 | 全球科研被试 | 3–10 项物品 | 基于大语言模型与语义向量空间（GloVe / Word2Vec / BERT）自动计算答案与物品的余弦距离，实现原创性客观量化 | Beaty and Johnson (2021) |
+> | 语义距离[[Automaticity\|自动化]]计分版（SemDis AUT） | 英语/多语言 | 全球科研被试 | 3–10 项物品 | 基于大语言模型与语义向量空间（GloVe / Word2Vec / BERT）自动计算答案与物品的余弦距离，实现原创性客观量化 | Beaty and Johnson (2021) |
 > | 中文修订版与计算机自适应版 | 中文（中国大陆/港台） | K-12 与高等教育学生 | 4–6 项[[Going Native\|本土化]]物品 | 替换[[Cultural Validity\|文化适切性]]物品，开发自动化中文词向量评分算法 | 本土心理学研究修订 |

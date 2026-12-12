@@ -5,7 +5,7 @@ aliases:
 summary: "跨越单一国家教育边界组织人员、共同生活、课程、评价与资格承认的教育实践和制度。既包含以跨文化理解为目的的教育计划，也包含全球化推动的流动市场扩张，以及当代发展型国家依托地缘战略资助推进南南合作的新型治理形态。"
 type: concept
 domain: "higher-education"
-related_count: 65
+related_count: 69
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -25,11 +25,13 @@ related_concepts:
   - "[[Internationalization of Higher Education]]"
   - "[[Global Universities Rankings]]"
   - "[[Praxis]]"
+  - "[[Student Attitude]]"
   - "[[Knowledge-Based Economy]]"
   - "[[South-South Cooperation]]"
   - "[[Student Mobility]]"
   - "[[Technology Transfer]]"
   - "[[People-to-People Connectivity]]"
+  - "[[Automaticity]]"
   - "[[General Education]]"
   - "[[Theory of Knowledge]]"
   - "[[Reliability]]"
@@ -43,6 +45,7 @@ related_concepts:
   - "[[Boarding Schools]]"
   - "[[Internationalization at Home]]"
   - "[[Education Export]]"
+  - "[[Quick and Dirty Evaluation]]"
   - "[[Quasi-market]]"
   - "[[Philosophical Aesthetics]]"
   - "[[Alienation]]"
@@ -70,6 +73,7 @@ related_facts:
   - "[[Education International]]"
   - "[[United World Colleges]]"
   - "[[English Schools Foundation Hong Kong]]"
+  - "[[Comparatively Speaking]]"
 related_arguments:
   - "[[Argument_Peterson_1987_OpenCourt_Ch01]]"
   - "[[Argument_Peterson_1987_OpenCourt_Ch02]]"
@@ -89,7 +93,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-16
-updated: 2026-11-20
+updated: 2026-12-12
 ---
 
 ---
@@ -126,7 +130,7 @@ updated: 2026-11-20
 
 > [!feature] 核心要素
 > - **跨国流动与多重归属** 学生、教师和家庭跨越国界，教育经历不再由单一居住国或国籍决定；短期交流、海外实习和教师交换也扩展了这种流动。[[Argument_Slethaug_2010_InternationalEducation|(Slethaug, 2010, pp. 1–2, 17–18)]]
-> - **共同生活与跨文化行动** 多国人员同时在场不会自动产生理解；寄宿共同体、共同服务、真实任务和冲突协商把文化差异转化为关系经验，并使国际理解从态度声明进入行动。[[Argument_Peterson_1987_OpenCourt_Ch01|(Peterson, 1987, pp. 1–9)]]
+> - **共同生活与跨文化行动** 多国人员同时在场不会自动产生理解；寄宿共同体、共同服务、真实任务和冲突协商把文化差异转化为关系经验，并使国际理解从[[Student Attitude|态度]]声明进入行动。[[Argument_Peterson_1987_OpenCourt_Ch01|(Peterson, 1987, pp. 1–9)]]
 > - **课程、评价与资格的跨国制度化** 国际学校需要不被单一国家课程完全支配、又能进入多国大学的课程和考试；组织、资金、试验学校、评价规则和大学承认共同决定国际资格能否运行。[[Argument_Peterson_1987_OpenCourt_Ch02|(Peterson, 1987, pp. 15–31)]]; [[Argument_Peterson_1987_OpenCourt_Ch03|(Peterson, 1987, pp. 33–57)]]
 > - **全球比较、市场与[[Knowledge-Based Economy|知识经济]]** [[PISA|国际学生评估项目]]（PISA）、全球大学排名、国际学校学费和海外分校把教育纳入跨国测量、声誉竞争和服务市场；教育因而也被视为[[Knowledge-Based Economy|知识经济]]中的生产与竞争要素。[[Argument_Slethaug_2010_InternationalEducation|(Slethaug, 2010, pp. 1, 6–16, 22–26)]]
 > - **发展型国家地缘战略资助与[[South-South Cooperation|南南教育合作]]** 发展型国家突破了西方将国际教育作为出口创汇产业的商业模式，将跨国留[[Student Mobility|学生流动]]、联合办学与[[Technology Transfer|技术转移]]深度绑定于国家重大地缘走廊规划；依托政府全额奖学金与基础设施建设，将国际教育转化为培养知华友华技术管理精英、促进[[People-to-People Connectivity|民心相通]]与产能配套的公法推进工具。[[Argument_Woo_2023_HEP|(Woo, 2023, pp. 688–692)]]
@@ -149,7 +153,7 @@ updated: 2026-11-20
 > **从人口构成到教育经验维度** 区分学校里不同国籍的简单共处与不同身份者形成跨文化理解两个层次，关注共同生活如何产生真实的教育作用。
 
 > [!claim] [[Argument_Peterson_1987_OpenCourt|Peterson (1987)]]
-> **多样性本身缺乏自动化机制** 马来亚三语标语表明，不同语言可以表达共同规范，但共同价值仍需在行为中接受检验。大西洋学院超越了国籍统计的表面形式，以适龄选择、寄宿、男女同校、共同服务、露营和救援任务，让学生在真实依赖和冲突中表达边界、修正期待并承担后果。国际理解立足于跨文化关系中的实际行动能力，超越了单纯关于他国的静态信息积累。[[Argument_Peterson_1987_OpenCourt_Ch01|(Peterson, 1987, pp. 1–9)]]
+> **多样性本身缺乏[[Automaticity|自动化]]机制** 马来亚三语标语表明，不同语言可以表达共同规范，但共同价值仍需在行为中接受检验。大西洋学院超越了国籍统计的表面形式，以适龄选择、寄宿、男女同校、共同服务、露营和救援任务，让学生在真实依赖和冲突中表达边界、修正期待并承担后果。国际理解立足于跨文化关系中的实际行动能力，超越了单纯关于他国的静态信息积累。[[Argument_Peterson_1987_OpenCourt_Ch01|(Peterson, 1987, pp. 1–9)]]
 
 > [!claim] [[Argument_Peterson_1987_OpenCourt|Peterson (1987)]]
 > **信息用途不能独自规定国际教育的价值** 他国语言、社会与市场知识可以服务商业竞争，敌情课程也显示信息能够服务对抗和操纵。以完整人格发展为目的的[[General Education|通识教育]]，要求信息进入理解，理解其他文化又涉及一定程度的同情。积极的国际教育因而同时进入认知和情感领域，形成理解与合作态度。[[Argument_Peterson_1987_OpenCourt_Ch08|(Peterson, 1987, pp. 193–199)]]
@@ -226,7 +230,7 @@ updated: 2026-11-20
 >
 > > [!axis] 跨国发展援助推进现代化 vs 中心-边缘依附与强制再生产
 > > - **现代化与[[Human Capital Theory|人力资本]]视角** 认为国际教育技术援助和资本输入能够帮助发展中国家克服教育资源不足，推动经济与制度发展。
-> > - **[[Dependency Theory|依附论]]与外部咨询收编批判视角** 揭示国际教育援助往往附带新自由主义结构调整方案与意识形态前置条件，弱化受援国教育主权；[[Argument_Rust_2009_Reflections|Rust et al. (2009)]] 指出古巴依靠独立主权动员推进[[Education for All|全民教育]]（EFA），重申主权自决的重要性；[[Argument_Vavrus_2006_CICE|Vavrus and Bartlett (2006)]] 进一步警示，国际援助机构的短期资助往往诱使学者以专家自居从事缺乏实地深度的快餐式评估，强加虚假全球共识并再生产不平等的权力与知识格局，指出唯有使基层行动者成为改革承载者方能破除早夭困境（pp. 100–101）。
+> > - **[[Dependency Theory|依附论]]与外部咨询收编批判视角** 揭示国际教育援助往往附带新自由主义结构调整方案与意识形态前置条件，弱化受援国教育主权；[[Argument_Rust_2009_Reflections|Rust et al. (2009)]] 指出古巴依靠独立主权动员推进[[Education for All|全民教育]]（EFA），重申主权自决的重要性；[[Argument_Vavrus_2006_CICE|Vavrus and Bartlett (2006)]] 进一步警示，国际援助机构的短期资助往往诱使学者以专家自居从事缺乏实地深度的[[Quick and Dirty Evaluation|快餐式评估]]，强加虚假全球共识并再生产不平等的权力与知识格局，指出唯有使基层行动者成为改革承载者方能破除早夭困境（pp. 100–101）。
 >
 > > [!axis] 新自由主义出口创汇[[Quasi-market|准市场]] vs 发展型国家地缘战略公法推进
 > > - **新自由主义教育出口市场论** 将高等教育界定为高收益服务贸易门类，通过招收国际自费留学生弥补高校公共预算缺口并获取外汇收益。
@@ -295,4 +299,4 @@ updated: 2026-11-20
 > - [[Argument_Liu_2025_IndHE|Liu et al. (2025)]] — 实证检验中国高校参与一带一路的产学研合作项目，揭示政府、企业、高校与学生四方协同如何实现长期经济理性与技术自主能力共生（pp. 190–195）。
 > - [[Argument_Kuortti_2025_JEdPolicy|Kuortti (2025)]] — 考证芬兰促进教育出口工作组报告与高中教育出口政策，揭示国际教育市场拓展如何驱动福利国家公立学校推行内外生混合私有化。
 > - [[Argument_Qu_2024_IJED|Qu and Dai (2024)]] — 梳理中国跨境教育从第一代单向流动、第二代中外合作办学到第三代教育枢纽的演进历程，分析国际教育在地化与区域创新发展的协同机制（pp. 1–11）。
-> - [[Argument_Vavrus_2006_CICE|Vavrus and Bartlett (2006)]] — 结合 CIES 建制口述史《相对而言》，揭示比较教育与国际教育在理论研究与发展援助咨询实务间的建制分裂，警示短期咨询中快餐式评估再生产不平等权力格局的风险（pp. 95–97, 100–101）。
+> - [[Argument_Vavrus_2006_CICE|Vavrus and Bartlett (2006)]] — 结合 CIES 建制口述史《[[Comparatively Speaking|相对而言]]》，揭示比较教育与国际教育在理论研究与发展援助咨询实务间的建制分裂，警示短期咨询中快餐式评估再生产不平等权力格局的风险（pp. 95–97, 100–101）。

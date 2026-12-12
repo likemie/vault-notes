@@ -9,11 +9,12 @@ aliases:
 summary: "利用计算机辅助软件算法与多层次抽象工具集，自动化实现超大规模集成电路及微系统的逻辑综合、物理版图、多物理场仿真与可制造性验证的核心技术生态。"
 type: concept
 domain: "science-policy"
-related_count: 23
+related_count: 25
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
 related_concepts:
+  - "[[Automaticity]]"
   - "[[Computer Simulation]]"
   - "[[Process Design Kit]]"
   - "[[Co-Design]]"
@@ -30,6 +31,7 @@ related_methods:
 related_persons:
   - "[[Alexander Karp]]"
   - "[[Nicholas Zamiska]]"
+  - "[[Edmund Burke]]"
 related_facts:
   - "[[VLSI Project]]"
   - "[[Council for Aid to Education]]"
@@ -44,13 +46,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-10
-updated: 2026-11-03
+updated: 2026-12-12
 ---
 
 ---
 
 > [!def] Electronic Design Automation
-> 电子设计自动化（Electronic Design Automation, EDA）是指利用计算机软件算法、硬件描述语言（HDL）与多层次抽象模型，自动化完成超大规模集成电路（[[VLSI Project|VLSI]]）、印刷电路板及微系统的功能规范制定、逻辑综合、物理版图生成、时序汇合、多物理场仿真以及可制造性验证的全套工具链与方法体系。在现代半导体产业链中，EDA 是连接上游芯片架构设想与下游晶圆代工物理制造的核心数字桥梁，直接决定了集成电路的设计效率、芯片性能、功耗与量产良率。[[Argument_NSTC_2024_MicroelectronicsResearch|(NSTC, 2024, pp. 15–16, 23–24)]]
+> 电子设计[[Automaticity|自动化]]（Electronic Design Automation, EDA）是指利用计算机软件算法、硬件描述语言（HDL）与多层次抽象模型，自动化完成超大规模集成电路（[[VLSI Project|VLSI]]）、印刷电路板及微系统的功能规范制定、逻辑综合、物理版图生成、时序汇合、多物理场仿真以及可制造性验证的全套工具链与方法体系。在现代半导体产业链中，EDA 是连接上游芯片架构设想与下游晶圆代工物理制造的核心数字桥梁，直接决定了集成电路的设计效率、芯片性能、功耗与量产良率。[[Argument_NSTC_2024_MicroelectronicsResearch|(NSTC, 2024, pp. 15–16, 23–24)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 指向支撑复杂微电子系统在数字逻辑、电路拓扑与物理几何尺度间进行无缝自动转换与仿真验证的专业化基础软件工具集。
@@ -126,7 +128,7 @@ updated: 2026-11-03
 ---
 
 > [!dev-timeline] 概念演变
-> - **1970s — 计算机辅助制图与仿真起源** 集成电路设计主要依赖手绘多边形光罩图纸，加州大学伯克利分校开发出 SPICE 电路仿真程序，首次实现非线性模拟电路计算机时序仿真。
+> - **1970s — 计算机辅助制图与仿真起源** 集成电路设计主要依赖手绘多边形光罩图纸，加州大学[[Edmund Burke|伯克]]利分校开发出 SPICE 电路仿真程序，首次实现非线性模拟电路计算机时序仿真。
 > - **1979–1980 — Mead-Conway 超大规模集成电路结构革命** 卡弗·米德（Carver Mead）与林恩·康威（Lynn Conway）提出基于通用几何规则与硬件描述语言的 [[VLSI Project|VLSI]] 设计脱钩思想，为现代自动化逻辑综合奠定了理论[[Paradigm|范式]]。
 > - **1980s–1990s — 商业化综合工具与无晶圆厂生态形成** 新思科技（Synopsys）推出首款商业化静态逻辑综合器，Cadence 完善自动布局布线系统；EDA 工具的成熟推动芯片设计与制造彻底脱钩，催生了纯设计（Fabless）与纯代工（Foundry）商业模式的繁荣。
 > - **2000s–2010s — 纳米级物理验证与制造端紧密绑定** 随着制程微缩至 90nm 以下，光学临近效应、漏电功耗与信号完整性加剧，EDA 深度绑定晶圆代工厂[[Process Design Kit|工艺设计套件]]（PDK），成为良率工程（Yield Engineering）的核心组成部分。

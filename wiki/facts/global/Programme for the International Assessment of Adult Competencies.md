@@ -11,7 +11,7 @@ subtype: program
 region: global
 fact_region: "global"
 fact_kind: "program"
-fact_related_count: 26
+fact_related_count: 28
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
@@ -29,7 +29,9 @@ related_concepts:
   - "[[Lifelong Learning]]"
   - "[[Governing by Numbers]]"
   - "[[21st Century Skills and Competencies Discourse]]"
+  - "[[Automaticity]]"
   - "[[Construct]]"
+  - "[[Horizontal Coordination]]"
   - "[[Further Education]]"
   - "[[Educational Level]]"
   - "[[Neoliberalism]]"
@@ -59,7 +61,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-12
-updated: 2026-11-19
+updated: 2026-12-12
 ---
 
 > [!claim] 项目定位
@@ -92,7 +94,7 @@ updated: 2026-11-19
 > [!dev-timeline] 项目推进历程
 > - **2011–2018 年 — 第一轮全球多批次基准测评** 2011–2012 年完成第一批 24 国实测（2013 年发布首份全球报告《技能展望》），2014–2015 年推进第二批 9 国测评，2017–2018 年推进第三批 5 国实测，建立首个全球成人[[21st Century Skills and Competencies Discourse\|核心素养]]微观数据库。
 > - **2018–2022 年 — 理论迭代与自适应能力重构** 总结第一轮经验，修订技能理论构架，将“技术丰富环境中的[[Problem Solving\|问题解决]]”拓展升级为面向数字化绿色转型的“自适应问题解决（Adaptive Problem Solving）”，并全面采用触屏平板数字化采集。
-> - **2022 年至今 — 第二轮跨国实施与技能折旧监测** 启动涵盖逾 30 个国家的第二轮评估，重点监测新冠公共卫生危机后成年人的数字化鸿沟、居家远程办公技能转型以及自动化人工智能冲击下的劳动力技能折旧态势。
+> - **2022 年至今 — 第二轮跨国实施与技能折旧监测** 启动涵盖逾 30 个国家的第二轮评估，重点监测新冠公共卫生危机后成年人的数字化鸿沟、居家远程办公技能转型以及[[Automaticity|自动化]]人工智能冲击下的劳动力技能折旧态势。
 
 ---
 
@@ -104,7 +106,7 @@ updated: 2026-11-19
 
 > [!pathways] 实施路径与管理
 > - **纵向传导与支持** 国际财团编制标准化的统一访调员软件与操作规程，实施双盲入户抽样质检。
-> - **横向跨部门协同** 强制要求借测国打破教育部门与劳工社会保障部门的分割壁垒，建立跨部委国家技能理事会。
+> - **横向[[Horizontal Coordination|跨部门协同]]** 强制要求借测国打破教育部门与劳工社会保障部门的分割壁垒，建立跨部委国家技能理事会。
 > - **动态反馈与调整** 针对计算机熟练度极低的成年受试者，智能切换至纸质基础模块测验，防止数字界面操作障碍污染基础识字能力的测度。
 
 ---

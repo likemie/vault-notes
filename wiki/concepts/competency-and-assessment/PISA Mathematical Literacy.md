@@ -7,7 +7,7 @@ aliases:
 summary: "OECD 国际学生评估项目（PISA）确立的面向现实生活问题的数学胜任力评价框架，强调学生在复杂多样情境中将现实问题数学化、运用概念规律进行数理推理与计算，以及解释并评估数学结果在现实情境中合理性的完整建构过程。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 23
+related_count: 24
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Use of Calculators]]"
   - "[[Variable]]"
   - "[[Governing by Numbers]]"
+  - "[[Automaticity]]"
   - "[[Construct Validity]]"
   - "[[Critique of PISA]]"
 related_theories:
@@ -50,7 +51,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-21
-updated: 2026-12-06
+updated: 2026-12-12
 ---
 
 ---
@@ -116,7 +117,7 @@ updated: 2026-12-06
 > **劳动力市场需求与数学教育[[Paradigm|范式]]翻转** 该命题探讨 [[PISA]] 数学框架如何打破传统以符号[[Rote Learning|死记硬背]]为主的应试教学，确立与现代高新技术产业和[[Governing by Numbers|数字治理]]高度吻合的应用型人才培养标准。
 
 > [!claim] [[Argument_Slethaug_2010_InternationalEducation|Slethaug (2010)]] & [[Argument_Li_2025_HSSC|Li et al. (2025)]]
-> **应用情境抽象与批判性推理的价值确立** 在现代劳动力市场中，几乎所有的纯数值计算与标准化方程求解已被计算机算法和专业软件自动化替代。个人最稀缺的胜任力在于从非结构化的现实业务中提炼关键[[Variable|变量]]、建立数学模型，并对机器输出的量化结果进行常识性检验与批判性审视。PISA 数学素养测评通过三年一轮的全球对标，有力推动了德国、日本、爱沙尼亚等参测国修订国家中小学数学课程标准，普遍压缩死记硬背算法的课时，大幅增加数据分析、概率论与现实项目建模内容。[[Argument_Slethaug_2010_InternationalEducation|(Slethaug, 2010, pp. 7–8)]]; [[Argument_Li_2025_HSSC|(Li et al., 2025)]]
+> **应用情境抽象与批判性推理的价值确立** 在现代劳动力市场中，几乎所有的纯数值计算与标准化方程求解已被计算机算法和专业软件[[Automaticity|自动化]]替代。个人最稀缺的胜任力在于从非结构化的现实业务中提炼关键[[Variable|变量]]、建立数学模型，并对机器输出的量化结果进行常识性检验与批判性审视。PISA 数学素养测评通过三年一轮的全球对标，有力推动了德国、日本、爱沙尼亚等参测国修订国家中小学数学课程标准，普遍压缩死记硬背算法的课时，大幅增加数据分析、概率论与现实项目建模内容。[[Argument_Slethaug_2010_InternationalEducation|(Slethaug, 2010, pp. 7–8)]]; [[Argument_Li_2025_HSSC|(Li et al., 2025)]]
 
 ---
 

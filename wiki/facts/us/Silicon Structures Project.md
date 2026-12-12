@@ -11,7 +11,7 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 14
+fact_related_count: 15
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
@@ -25,6 +25,7 @@ tags:
   - theme/university-industry-collaboration
   - theme/semiconductor
 related_concepts:
+  - "[[Automaticity]]"
   - "[[University-Industry Collaboration]]"
   - "[[Alienation]]"
   - "[[Tacit Knowledge]]"
@@ -48,13 +49,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-06
-updated: 2026-11-15
+updated: 2026-12-12
 ---
 
 ---
 
 > [!claim] 核心定位
-> **硅结构计划（Silicon Structures Project, SSP）** 是加州理工学院（California Institute of Technology, Caltech）教授卡弗·米德（Carver Mead）于 1977 年发起设立的先驱性产学微电子研究中心。中心汇聚 IBM、施乐（Xerox）、宝来（Burroughs）、惠普（HP）、数字设备公司（DEC）、英特尔（Intel）与霍尼韦尔（Honeywell）等多家行业巨头共同资助，专注于攻关超大规模集成电路（[[VLSI Project|VLSI]]）自动化设计方法学与工具套件，开创了由企业缴纳年费并派遣全职科学家进驻大学参与长周期前瞻性研发的联合体微缩运作模式。[[Argument_Mody_2017_MOH|(Mody, 2017, pp. 289–291)]]
+> **硅结构计划（Silicon Structures Project, SSP）** 是加州理工学院（California Institute of Technology, Caltech）教授卡弗·米德（Carver Mead）于 1977 年发起设立的先驱性产学微电子研究中心。中心汇聚 IBM、施乐（Xerox）、宝来（Burroughs）、惠普（HP）、数字设备公司（DEC）、英特尔（Intel）与霍尼韦尔（Honeywell）等多家行业巨头共同资助，专注于攻关超大规模集成电路（[[VLSI Project|VLSI]]）[[Automaticity|自动化]]设计方法学与工具套件，开创了由企业缴纳年费并派遣全职科学家进驻大学参与长周期前瞻性研发的联合体微缩运作模式。[[Argument_Mody_2017_MOH|(Mody, 2017, pp. 289–291)]]
 
 > [!org-context] 机构背景
 > - **成立时间 / 创设背景** 1977 年发起成立。1970 年代初米德预见到集成电路微缩将导致芯片复杂度呈指数级上升，设计工作量面临爆发危机，但当时美国半导体企业普遍沉迷于短期工艺改良并轻视大学研究；面对日本半导体研究的快速跟进，米德通过组织创新建立该中心，向企业证明大学能够承担工业界无法承担的长远前瞻性探索。[[Argument_Mody_2017_MOH|(Mody, 2017, pp. 290–291)]]

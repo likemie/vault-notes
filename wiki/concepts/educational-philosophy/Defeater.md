@@ -14,7 +14,7 @@ aliases:
 summary: "在认识论中指能够削弱或推翻某一信念、主张或推理确证效力的反向证据或反驳理由；在智能决策与人机协同中被转化为主动呈现冲突证据的认知支架，为人类行使独立审议提供可抗辩性支持。"
 type: concept
 domain: "educational-philosophy"
-related_count: 14
+related_count: 15
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Man-Computer Symbiosis]]"
   - "[[Automation Bias]]"
   - "[[Scaffolding]]"
+  - "[[Automaticity]]"
   - "[[Epistemic Friction]]"
   - "[[Meaningful Human Control]]"
   - "[[Trust Calibration]]"
@@ -48,7 +49,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-22
-updated: 2026-11-03
+updated: 2026-12-12
 ---
 
 ---
@@ -62,7 +63,7 @@ updated: 2026-11-03
 > - **边界** 击败者不等于虚无主义的全面怀疑；击败者自身必须具备可验证的证据性与实质理由，且击败者本身也可能被更高阶的“击败者的击败者（Defeater-Defeaters）”所中和。
 
 > [!citation-card] 反驳型击败者在医疗人机决策中的抗辩机制（[[Argument_Jovchevski_2026_PT|Jovchevski et al., 2026]]）
-> 与挑战输入数据可靠性的削弱型击败者不同，反驳型击败者引入了支持不相容诊断的实质证据。当系统推荐病症 A 时，反驳型击败者可能会自动显示患者病历中在统计上与病症 B 强相关联的临床指标，或者呈现同行评议的鉴别诊断标准。在每种情况下，击败者都通过提供反向证据直接质疑系统的建议，促使临床医生行使自主判断来决定接受、保留还是拒绝自动化提示。[[Argument_Jovchevski_2026_PT|(Jovchevski et al., 2026, p. 23)]]
+> 与挑战输入数据可靠性的削弱型击败者不同，反驳型击败者引入了支持不相容诊断的实质证据。当系统推荐病症 A 时，反驳型击败者可能会自动显示患者病历中在统计上与病症 B 强相关联的临床指标，或者呈现同行评议的鉴别诊断标准。在每种情况下，击败者都通过提供反向证据直接质疑系统的建议，促使临床医生行使自主判断来决定接受、保留还是拒绝[[Automaticity|自动化]]提示。[[Argument_Jovchevski_2026_PT|(Jovchevski et al., 2026, p. 23)]]
 >
 > *Unlike an undercutting defeater, which would challenge the reliability of the input data or the system's processing pipeline, a rebutting defeater introduces evidence that supports an incompatible diagnosis... directly contests the system's recommendation by supplying counterevidence.*
 

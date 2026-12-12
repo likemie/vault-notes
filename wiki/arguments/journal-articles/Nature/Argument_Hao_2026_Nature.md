@@ -34,6 +34,7 @@ related_concepts:
   - "[[Knowledge Production]]"
   - "[[Citation Distribution]]"
   - "[[Reliability]]"
+  - "[[Automaticity]]"
   - "[[Research Problem]]"
   - "[[Causality]]"
 related_methods:
@@ -59,7 +60,7 @@ title: "Argument_Hao_2026_Nature"
 argument_key: "Argument_Hao_2026_Nature"
 argument_display_title: "Artificial intelligence tools expand scientists’ impact but contract science’s focus"
 argument_kind: "journal-article"
-argument_related_count: 28
+argument_related_count: 29
 argument_related_level: 2
 argument_related_stars: "⭐⭐"
 argument_related_color: "#dbeafe"
@@ -67,7 +68,7 @@ journal: "Nature"
 sources:
   - "[[sources/Hao_2026_Nature/Hao_2026_Nature|Hao_2026_Nature]]"
 created: 2026-11-08
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 ---
@@ -191,7 +192,7 @@ updated: 2026-11-11
 > - **临床医学与影像学** AI 成果占比激增 7.00 倍（$Z = 277.60, p < .001$），病理组织切片图像分割、黑色素瘤皮肤癌病灶识别以及基于电子病历的心力衰竭风险多指标预警全面进入临床实践。
 > - **分子生物学与蛋白质工程** AI 成果占比增长 4.70 倍（$Z = 196.20, p < .001$），以 [[AlphaFold]] 预测已知氨基酸序列的三维空间折叠为代表，绕过了耗时漫长且成本高昂的 X 射线晶体学与冷冻电镜实验，促成计算生物学的工程化范式重构。
 > - **天体物理与流体力学** 物理学 AI 占比增长 5.60 倍，从小行星轨道摄动预测、木星卫星动力学模拟到基于物理信息神经网络的复杂多相流体数值仿真全面推广。
-> - **化学与材料工程** 化学与材料领域占比分别增长 5.10 倍与 4.90 倍，依托大型语言模型驱动的高通量自动化实验平台，材料微观晶体结构反向设计与药物分子逆合成路线筛选实现数量级提速。
+> - **化学与材料工程** 化学与材料领域占比分别增长 5.10 倍与 4.90 倍，依托大型语言模型驱动的高通量[[Automaticity|自动化]]实验平台，材料微观晶体结构反向设计与药物分子逆合成路线筛选实现数量级提速。
 
 > [!figure]- 图1：人工智能在科学研究中的加速采用与技术普及趋势
 > ![](https://img.mylikemie.icu/sources/Hao_2026_Nature/figures/Hao_2026_Nature_Fig1_AI_Adoption_Prevalence.jpg)

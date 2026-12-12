@@ -9,7 +9,7 @@ title: "Argument_Delambre_2022_Springer"
 argument_key: "Argument_Delambre_2022_Springer"
 argument_display_title: "Creative tension of sense and the whole approach to knowledge and practice"
 argument_kind: "book"
-argument_related_count: 26
+argument_related_count: 27
 argument_related_level: 2
 argument_related_stars: "⭐⭐"
 argument_related_color: "#ede9fe"
@@ -41,6 +41,7 @@ related_concepts:
   - "[[Life Power]]"
   - "[[Local Knowledge in Evidence-Based Policy]]"
   - "[[Social Museology]]"
+  - "[[Automaticity]]"
 related_theories:
   - "[[Creative Tension of Sense]]"
   - "[[Transition Design]]"
@@ -58,7 +59,7 @@ sources:
 part_of: '[[Argument_Parreira do Amaral_2022_Springer]]'
 status: draft
 created: '2026-05-11'
-updated: 2026-10-30
+updated: 2026-12-12
 year: 2022
 doi: ""
 citation_aliases:
@@ -138,7 +139,7 @@ Delambre 首先建立问题的紧迫性：西方现代性的知识模式——�
 
 Delambre 强调，Ganz-Methode 不是只在孤立的局部情境中运作——**所有张力都是互联的**。局部决策影响全球，全球力量冲击局部(p.117)。
 
-> 例：一个社区的能源选择（化石燃料 vs 可再生能源）看似是地方决策，但它同时与以下全球张力互相牵连：（1）全球变暖的科学共识 vs 化石燃料产业的经济利益；（2）原材料产地社区的权益 vs 全球资本的需求；（3）有工人的公司 vs 自动化无工人的公司（AI 和数字技术正在消除传统就业机会，参见 张力社会的经济张力）。Ganz-Methode 要求决策者在做出每一项局部选择时，都将这些更大范围的张力纳入考量——"整体"（Ganz）意味着同时看见所有这些连线(p.115–117)。
+> 例：一个社区的能源选择（化石燃料 vs 可再生能源）看似是地方决策，但它同时与以下全球张力互相牵连：（1）全球变暖的科学共识 vs 化石燃料产业的经济利益；（2）原材料产地社区的权益 vs 全球资本的需求；（3）有工人的公司 vs [[Automaticity|自动化]]无工人的公司（AI 和数字技术正在消除传统就业机会，参见 张力社会的经济张力）。Ganz-Methode 要求决策者在做出每一项局部选择时，都将这些更大范围的张力纳入考量——"整体"（Ganz）意味着同时看见所有这些连线(p.115–117)。
 
 ### 步骤 7：WTS Coaching — 从理论到可操作项目
 

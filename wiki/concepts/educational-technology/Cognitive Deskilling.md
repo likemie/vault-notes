@@ -9,10 +9,10 @@ aliases:
 summary: "指认识主体因过度依赖外部自动化认知工具或生成式人工智能系统，导致自身内生认知能力与程序性智力技能发生退化、萎缩或无法正常形成的现象。"
 type: concept
 domain: "educational-technology"
-related_count: 38
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 41
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 tags:
   - educational-technology
   - learning-science
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Generic Skills]]"
   - "[[Creativity]]"
   - "[[Dialogue in Education]]"
+  - "[[Instructional Design]]"
   - "[[Higher-Order Thinking Skills]]"
   - "[[Reliability]]"
   - "[[Learned Helplessness]]"
@@ -44,6 +45,7 @@ related_concepts:
   - "[[Study Abroad]]"
   - "[[Homework]]"
   - "[[Intelligent Tutoring Systems]]"
+  - "[[Automaticity]]"
   - "[[New Public Management]]"
   - "[[Externalization]]"
   - "[[Critical Thinking]]"
@@ -59,7 +61,8 @@ related_instruments: []
 related_persons:
   - "[[Rainer Kattel]]"
   - "[[Mariana Mazzucato]]"
-related_facts: []
+related_facts:
+  - "[[AIMS Programme]]"
 related_arguments:
   - "[[Argument_Naeem_2026_Episteme]]"
   - "[[Argument_Smith_2026_SPE]]"
@@ -67,7 +70,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-22
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 ---
@@ -83,7 +86,7 @@ updated: 2026-11-11
 > [!citation-card] 人工智能依赖与教育目标的结构性冲突
 > 当教育旨在提升学生的内在认知能力、传授智力技能并培育理智品格时，对生成式人工智能的盲目依赖正在使学生去技能化。技能如同肌肉，不加练习就会退化；如同演奏家数年不弹钢琴便会丧失精湛技巧，学生将写作与思考外包给 AI，将彻底失去发展内生认知机能的机会。[[Argument_Naeem_2026_Episteme|Naeem (2026, pp. 270–271)]]
 >
-> *While education aims to Teach students intellectual skills, relying on generative AI is deskilling them. Skills require practice, and if we don’t practise them, we lose them. Like muscles, if we do not keep manifesting our skills, we will lose them.*
+> *While education [[AIMS Programme|aims]] to Teach students intellectual skills, relying on generative AI is deskilling them. Skills require practice, and if we don’t practise them, we lose them. Like muscles, if we do not keep manifesting our skills, we will lose them.*
 
 > [!citation-card] 读写教育中的私厨代劳与技能萎缩
 > 将生成式人工智能在人文学科中比作计算器是根本错误的。计算器仅卸载机械性算术，数学推理的核心理解仍由学生掌握；而 AI 在构思、提纲与修改全流程代笔，更契合替雇主做饭的私厨。雇主哪怕天天享用盛宴，十年过去依然不会做饭；学生若长期依赖 AI 代笔，将彻底丧失面对空白构思、将思想线性化以及基于自我评估修正观点的[[Epistemic Practices|认知实践]]机会，陷入严重的内生机能去技能化。[[Argument_Smith_2026_SPE\|(Smith, 2026, pp. 1–3)]]
@@ -102,7 +105,7 @@ updated: 2026-11-11
 > | **表现特征** | 脱离技术后无法独立执行原本应掌握的智力任务 | 卸载维持性记忆负荷，高阶推理与判断控制权完整保留 | 认知负荷超出[[Working Memory\|工作记忆]]容量导致加工中断 |
 > | **技术中介角色** | 替代中枢决策与推理过程（黑箱输出） | 辅助性外在媒介与符号存储器（透明协同） | 呈现信息过于繁杂或无序 |
 > | **对教育目标影响** | 瓦解内生认知技能与理智品格的养成 | 释放认知带宽以支持更深层的探究与反思 | 阻碍新信息的加工与长期记忆图式编码 |
-> | **应对机制** | 逆向[[Dialogue in Education\|对话]]启发、限制直接给答案与提问[[Scaffolding\|脚手架]] | 设定人机交互评价性控制权标准 | 优化教学设计与减少外在负荷 |
+> | **应对机制** | 逆向[[Dialogue in Education\|对话]]启发、限制直接给答案与提问[[Scaffolding\|脚手架]] | 设定人机交互评价性控制权标准 | 优化[[Instructional Design\|教学设计]]与减少外在负荷 |
 
 ---
 
@@ -161,7 +164,7 @@ updated: 2026-11-11
 ---
 
 > [!dev-timeline] 认知去技能化的演进脉络
-> - **工业时代 — 劳动过程去技能化** 劳工社会学（如 Braverman）提出机器自动化将工匠的手工技能拆解剥离。
+> - **工业时代 — 劳动过程去技能化** 劳工社会学（如 Braverman）提出机器[[Automaticity|自动化]]将工匠的手工技能拆解剥离。
 > - **信息时代初 — 计算与记忆去技能化** 计算器与搜索引擎普及引发对学生心算能力与记忆力衰退的争论。
 > - **公共管理与创新政策维度 — 国家行政去技能化** [[Rainer Kattel|莱纳·卡特尔]]（Rainer Kattel）与[[Mariana Mazzucato|玛丽安娜·马祖卡托]]（Mariana Mazzucato）指出，[[New Public Management|新公共管理]]（NPM）数十年来对战略规划、前沿技术评估与软件开发的过度[[Externalization|外部化]]外包，导致公共部门公务员丧失了核心探索与系统协调能力，造成严重的组织认知去技能化，直接削弱了现代国家的动态能力。[[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, pp. 790–791, 795–796)]]
 > - **[[Generative Artificial Intelligence|生成式人工智能]]时代 — 高阶认知去技能化与[[Epistemic Injustice|认识不正义]]转向** 随着大语言模型具备写作、编程与推理生成能力，学术界聚焦其对人类[[Critical Thinking|批判性思维]]与智力机能的去技能化风险（[[Argument_Naeem_2026_Episteme|Naeem, 2026]]）；进一步研究揭示，将提纲拟定与反思修改等[[Higher-Order Thinking Skills|高阶思维]]工序外包给 AI，在剥夺认知机能的同时构成了针对学习者的[[Formative Epistemic Injustice|成长性认识不正义]]（[[Argument_Smith_2026_SPE|Smith, 2026]]）。

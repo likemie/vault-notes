@@ -29,6 +29,7 @@ related_concepts:
   - "[[Document]]"
   - "[[Heterogeneity]]"
   - "[[Pilot Scale Platform]]"
+  - "[[Automaticity]]"
   - "[[Evidence-Informed Practice]]"
   - "[[Reliability]]"
   - "[[Competitiveness]]"
@@ -49,7 +50,8 @@ related_methods:
   - "[[Statistical Process Control]]"
   - "[[Experimental Research]]"
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Edmund Burke]]"
 related_facts:
   - "[[Sematech]]"
   - "[[VLSI Project]]"
@@ -70,16 +72,16 @@ sources:
 part_of: ""
 status: active
 created: 2026-10-04
-updated: 2026-11-20
+updated: 2026-12-12
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Grindley_1994_JPAM"
 argument_key: "Argument_Grindley_1994_JPAM"
 argument_display_title: "SEMATECH and collaborative research: Lessons in the design of high-technology consortia"
 argument_kind: "journal-article"
-argument_related_count: 38
-argument_related_level: 3
-argument_related_stars: "💎"
+argument_related_count: 40
+argument_related_level: 4
+argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
 journal: "Journal of Policy Analysis and Management"
 book_title: ""
@@ -164,7 +166,7 @@ issuing_organization: ""
 > | 创始成员企业（中英文） | 1987 年入会出资与主营地位 | 在联盟中的核心诉求与演变 | 当前经营状态（截至目前） |
 > |---|---|---|---|
 > | **国际商业机器公司**<br>IBM (International Business Machines) | 计算机与芯片制造龙头，最大出资方之一，出资 1,500 万美元+ | 推动 0.5/0.35μm 先进制程与设备测试验证 | 2014 年将其半导体芯片制造产线出售给格芯（GlobalFoundries），转型为混合云、企业 AI 软件及量子计算巨头 |
-> | **美国电话电报公司**<br>AT&T (American Telephone & Telegraph) | [[Bell Labs\|贝尔实验室]]与通信微电子巨头，技术实力雄厚 | 推动芯片制造自动化与工艺标准制定 | 1996 年分拆微电子部门为朗讯科技（Lucent），后重组为杰尔系统（Agere Systems），最终并入博通（Broadcom） |
+> | **美国电话电报公司**<br>AT&T (American Telephone & Telegraph) | [[Bell Labs\|贝尔实验室]]与通信微电子巨头，技术实力雄厚 | 推动芯片制造[[Automaticity\|自动化]]与工艺标准制定 | 1996 年分拆微电子部门为朗讯科技（Lucent），后重组为杰尔系统（Agere Systems），最终并入博通（Broadcom） |
 > | **英特尔**<br>Intel Corporation | 微处理器龙头（x86 架构）与存储先驱 | CEO 罗伯特·诺伊斯出任联盟首任 CEO，主导向设备协同转型 | 全球领先的半导体 IDM 巨头，聚焦 PC/服务器处理器研发，推进 Intel 18A 等先进制程代工业务 |
 > | **摩托罗拉**<br>Motorola, Inc. | 移动通信、汽车电子与微处理器（68000 系列）龙头 | 积极参与设备改进计划（[[Evidence-Informed Practice\|EIP]]）与洁净室测试 | 2004 年半导体部门分拆为飞思卡尔（Freescale），2015 年飞思卡尔与恩智浦半导体（NXP）合并，现为全球汽车芯片领军企业 |
 > | **德州仪器**<br>Texas Instruments (TI) | 集成电路发明者，DRAM 与数字信号处理器（DSP）巨头 | 派驻资深工程师团队，深度参与技术路线图编制 | 1998 年剥离 DRAM 业务，成功转型为全球模拟芯片与嵌入式处理器龙头企业，持续独立运营 |
@@ -205,7 +207,7 @@ issuing_organization: ""
 
 > [!pathways] SEMATECH 三位一体的教育培训与人才扩散机制
 > - **骨干工程师借调轮换制（Assignees Program）** 联盟要求 14 家出资芯片制造厂商选派 200 至 300 名资深工程技术人员全职借调进驻奥斯汀中试基地，借调期通常为 1 至 2 年。工程师在真实中试线上直接参与下一代 0.35 微米关键设备联调与先进制程攻关；借调期满返回母公司后，他们将最新的工艺诀窍、COO/SPC 标准和协作文化带回各企业商业产线，成为企业内部的“技术播种者”与转化桥梁，彻底解决了以往研发成果“停留在纸面报告、难以在车间落地”的困境。
-> - **[[Sematech Centers of Excellence|大学卓越技术中心网络]]（[[Sematech Centers of Excellence|SCOE]]）与前沿基础人才培养** 联盟每年安排 1000 万至 1500 万美元，通过[[Semiconductor Research Corporation|半导体研究公司]]（Semiconductor Research Corporation, SRC）资助加州大学伯克利分校、斯坦福大学、麻省理工学院、得克萨斯大学等顶尖高校建立大学卓越技术中心（Semiconductor Centers of Excellence, SCOE），专注于光刻物理、等离子体反应动力学与新型材料等底层科学探索，直接资助并培养了数百名兼具前沿学术视野与产业应用技能的微电子工程硕士与博士研究生。
+> - **[[Sematech Centers of Excellence|大学卓越技术中心网络]]（[[Sematech Centers of Excellence|SCOE]]）与前沿基础人才培养** 联盟每年安排 1000 万至 1500 万美元，通过[[Semiconductor Research Corporation|半导体研究公司]]（Semiconductor Research Corporation, SRC）资助加州大学[[Edmund Burke|伯克]]利分校、斯坦福大学、麻省理工学院、得克萨斯大学等顶尖高校建立大学卓越技术中心（Semiconductor Centers of Excellence, SCOE），专注于光刻物理、等离子体反应动力学与新型材料等底层科学探索，直接资助并培养了数百名兼具前沿学术视野与产业应用技能的微电子工程硕士与博士研究生。
 > - **供应商全员质量教育项目（PFTQ）与工程技能再造** 联盟设立“全面质量伙伴关系”（Partnering for Total Quality, PFTQ）专项，每年投入 500 万至 1000 万美元，对 130 余家上游中小设备与材料供应商开展全员[[Total Quality Management|TQM]]、[[Statistical Process Control|SPC]]、[[Cost of Ownership|COO]] 及[[Experimental Research|实验设计]]（Design of Experiments, [[Department of Energy|DOE]]）[[Further Education|继续教育]]培训，促使 90% 以上供应商完成认证，从根本上弥补了中小企业缺乏现代工程管理规范与统计素养的短板。
 
 ---

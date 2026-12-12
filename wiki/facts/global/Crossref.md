@@ -11,7 +11,7 @@ subtype: program
 region: global
 fact_region: "global"
 fact_kind: "program"
-fact_related_count: 13
+fact_related_count: 15
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -32,6 +32,8 @@ related_concepts:
   - "[[Data Infrastructure]]"
   - "[[Literature Search]]"
   - "[[Altmetrics]]"
+  - "[[Automaticity]]"
+  - "[[Horizontal Coordination]]"
   - "[[Open-Mindedness]]"
 related_theories: []
 related_methods:
@@ -50,7 +52,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-02
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 ---
@@ -101,8 +103,8 @@ updated: 2026-11-11
 > - **受益群体与终端应用** 全球图书情报机构、数据聚合平台（[[OpenAlex]]、[[Dimensions]]、SciSciNet）、科学学研究团队及社会公众。
 
 > [!pathways] 实施路径与管理
-> - **纵向传导与支持** 制定强制性元数据存缴规范（强制要求篇名、出版时间、参考文献列表及 DOI 绑定），通过开发者文档与自动化校验接口辅导中小型出版机构合规接入。
-> - **横向跨部门协同** 与国际 DOI 基金会（IDF）、数据引用联盟（DataCite）及研究机构识别符（Research Organization Registry, ROR）保持互操作性协议协同，实现成果、学者、机构与资助多维实体的交叉映射。
+> - **纵向传导与支持** 制定强制性元数据存缴规范（强制要求篇名、出版时间、参考文献列表及 DOI 绑定），通过开发者文档与[[Automaticity|自动化]]校验接口辅导中小型出版机构合规接入。
+> - **横向[[Horizontal Coordination|跨部门协同]]** 与国际 DOI 基金会（IDF）、数据引用联盟（DataCite）及研究机构识别符（Research Organization Registry, ROR）保持互操作性协议协同，实现成果、学者、机构与资助多维实体的交叉映射。
 > - **动态反馈与调整** 针对部分出版商仅存缴基础引证而扣留完整参考文献的壁垒现象，联合开放引文倡议（Initiative for Open Citations, I4OC）推动参考文献元数据 100% 免许可无偿开放。
 
 ---

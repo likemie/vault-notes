@@ -10,9 +10,9 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 26
-fact_related_level: 2
-fact_related_stars: "⭐⭐"
+fact_related_count: 30
+fact_related_level: 3
+fact_related_stars: "💎"
 fact_related_color: "#dcfce7"
 org_type: "大学研究实验室 / 智库"
 headquarters: "Williamsburg, Virginia, United States"
@@ -24,13 +24,16 @@ tags:
   - theme/geopolitics
   - theme/public-diplomacy
 related_concepts:
+  - "[[Student Attitude]]"
   - "[[Public Diplomacy]]"
   - "[[Evidence-Based Policy-Making]]"
   - "[[Financial Diplomacy]]"
   - "[[Corridors of Power]]"
   - "[[Document]]"
+  - "[[Automaticity]]"
   - "[[Cultural Diplomacy]]"
   - "[[Study Abroad]]"
+  - "[[Social Economy]]"
   - "[[Variable]]"
   - "[[Power Conversion Dilemma]]"
   - "[[Intentionality]]"
@@ -50,6 +53,7 @@ related_facts:
   - "[[Development Gateway]]"
   - "[[World Bank]]"
   - "[[Belt and Road Initiative]]"
+  - "[[Organisations of the World of Work]]"
   - "[[Confucius Institute]]"
   - "[[Luban Workshop]]"
   - "[[International Monetary Fund]]"
@@ -59,13 +63,13 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-22
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 ---
 
 > [!claim] 核心定位
-> AidData 是设立于美国威廉与玛丽学院（William & Mary）全球研究所（Global Research Institute, GRI）的专业性跨国研究实验室与独立智库，首创“基于媒体与开源追踪的援助信息采集方法”（[[Tracking Underreported Financial Flows]], [[TUFF]]），专注于填补非 [[OECD]] 债权国海外融资数据空白，通过地理空间次国家级制图与精英态度测度为全球发展有效性与大国[[Public Diplomacy|公共外交]]评估提供实证依据。[[Argument_Custer_2021_AidData|(Custer et al., 2021, pp. 2, 77)]]
+> AidData 是设立于美国威廉与玛丽学院（William & Mary）全球研究所（Global Research Institute, GRI）的专业性跨国研究实验室与独立智库，首创“基于媒体与开源追踪的援助信息采集方法”（[[Tracking Underreported Financial Flows]], [[TUFF]]），专注于填补非 [[OECD]] 债权国海外融资数据空白，通过地理空间次国家级制图与精英[[Student Attitude|态度]]测度为全球发展有效性与大国[[Public Diplomacy|公共外交]]评估提供实证依据。[[Argument_Custer_2021_AidData|(Custer et al., 2021, pp. 2, 77)]]
 
 > [!org-context] 机构背景
 > - **成立时间 / 创设背景** 创设于 2009 年，由威廉与玛丽学院、杨百翰大学（Brigham Young University）以及“[[Development Gateway|发展门户]]网”（Development Gateway）三方联合发起，旨在突破官方发展援助统计的传统黑箱，提升全球外援信息的透明度与可获得性。[[Argument_Custer_2021_AidData|(Custer et al., 2021, pp. 2, 77)]]
@@ -107,15 +111,15 @@ updated: 2026-11-11
 > [!pathways] 业务运行机制
 > - **多语种开源数据采集** 检索目标国官方公报、议会记录、大使馆新闻、学术[[Document|文献]]与主流外媒报道，抓取非申报性跨境资金与项目信息。[[Argument_Custer_2021_AidData|(Custer et al., 2021, pp. 77–78)]]
 > - **严格三角交叉验证规程** 要求每个项目必须经过至少两个独立信息源的相互佐证，并根据证据完备度对项目状态进行分类分级。[[Argument_Custer_2021_AidData|(Custer et al., 2021, p. 77)]]
-> - **地理空间与卫星遥感匹配** 运用 GeoQuery 自动化工具将资金流精确匹配至次国家级第一级与第二级行政区划，并叠加夜间灯光与环境遥感数据评估因果效应。[[Argument_Custer_2021_AidData|(Custer et al., 2021, pp. 8–9, 78)]]
+> - **地理空间与卫星遥感匹配** 运用 GeoQuery [[Automaticity|自动化]]工具将资金流精确匹配至次国家级第一级与第二级行政区划，并叠加夜间灯光与环境遥感数据评估因果效应。[[Argument_Custer_2021_AidData|(Custer et al., 2021, pp. 8–9, 78)]]
 
 ---
 
 > [!finding-cards] 核心产品与业务矩阵
-> - **全球中国发展金融数据库（GCDF）** 采用 TUFF 规程追踪官方发展援助（ODA）与其他官方资金（OOF），覆盖交通、能源、电信与主权紧急纾困贷款等全口径资金流。[[Argument_Custer_2021_AidData|(Custer et al., 2021, pp. 8–10, 77)]]
+> - **全球中国发展金融数据库（GCDF）** 采用 TUFF 规程追踪官方发展援助（[[Organisations of the World of Work|ODA]]）与其他官方资金（OOF），覆盖交通、能源、电信与主权紧急纾困贷款等全口径资金流。[[Argument_Custer_2021_AidData|(Custer et al., 2021, pp. 8–10, 77)]]
 > - **全要素公共外交指标体系** 整合金融外交（信贷援助）、社会[[Cultural Diplomacy|文化外交]]（[[Study Abroad|留学]]生奖学金、[[Confucius Institute|孔子学院]]、[[Luban Workshop|鲁班工坊]]、友城网络）与网络信息外交（社交媒体账号与官媒传播），系统测度国家在受援国的影响力足迹。[[Argument_Custer_2021_AidData|(Custer et al., 2021, pp. 1–4, 13–35)]]
 > - **“倾听领导人”精英感知民调（Listening to Leaders）** 定期对全球发展中国家政商学界领袖开展大规模定向[[Questionnaire|问卷调查]]，直接测度决策精英对外部大国外交形象与政策效能的评价偏好。[[Argument_Custer_2021_AidData|(Custer et al., 2021, pp. 65–68)]]
-> - **次国家级空间制图工具（GeoQuery）** 为全球研究者提供便捷提取项目微观地理位置与社会经济协[[Variable|变量]]的空间数据整合平台。[[Argument_Custer_2021_AidData|(Custer et al., 2021, p. 78)]]
+> - **次国家级空间制图工具（GeoQuery）** 为全球研究者提供便捷提取项目微观地理位置与[[Social Economy|社会经济]]协[[Variable|变量]]的空间数据整合平台。[[Argument_Custer_2021_AidData|(Custer et al., 2021, p. 78)]]
 
 > [!citation-card] AidData 的研究宗旨与实证使命
 > AidData 致力于通过生成前沿、高精度的微观地理数据与独立量化分析，揭示全球发展金融与大国影响力的实际分布，支持更具证据支撑与政策问责的国际发展决策。[[Argument_Custer_2021_AidData|(Custer et al., 2021, p. 2)]]

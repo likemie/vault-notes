@@ -38,6 +38,7 @@ related_concepts:
   - "[[Technology Driver Hypothesis]]"
   - "[[University-Industry Collaboration]]"
   - "[[Lean Production]]"
+  - "[[Automaticity]]"
   - "[[Falsification]]"
   - "[[Electronic Design Automation]]"
   - "[[Emergence]]"
@@ -54,6 +55,7 @@ related_methods:
   - "[[Matching]]"
 related_instruments: []
 related_persons:
+  - "[[Edmund Burke]]"
   - "[[David C. Mowery]]"
 related_facts:
   - "[[Competitive Semiconductor Manufacturing Program]]"
@@ -73,14 +75,14 @@ sources:
 part_of:
 status: draft
 created: 2026-10-04
-updated: 2026-11-19
+updated: 2026-12-12
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Macher_1998_CMR"
 argument_key: "Argument_Macher_1998_CMR"
 argument_display_title: "Reversal of Fortune? The Recovery of the U.S. Semiconductor Industry"
 argument_kind: "journal-article"
-argument_related_count: 36
+argument_related_count: 38
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#dbeafe"
@@ -102,7 +104,7 @@ issuing_organization: ""
 > - **对象** 1980 至 1997 年间全球半导体产业竞争格局演进，涵盖美、日、韩及中国台湾地区芯片制造商、晶圆代工厂、专用设备供应商与[[Research Universities|研究型大学]]科研网络。
 > - **张力** 80 年代学界倡导学习日本大财团纵向一体化与集中资本模式，而 90 年代现实却证明美国分散化、模块化的纵向专业化分工（[[Vertical Disintegration]] / Vertical Specialization）在应对快速技术创新时展现出远超传统巨头的战略适应性。
 > - **教育与人才透镜** 将考察视野从单纯的市场交易扩展至微观产线工人的技能形成（Skill Formation）、大学跨学科[[Engineering Education|工程教育]]（[[Competitive Semiconductor Manufacturing Program|CSM]] 项目）、芯片设计课程对初创工程师的供给，以及国家通过研发联盟（[[Semiconductor Research Corporation|SRC]]、[[Focus Center Research Program|FCRP]]、[[Sematech Centers of Excellence|SCOE]]、MICRO）维护研究型大学前沿基础科研与博士培养管道的制度机制。
-> - **贡献** 结合加州大学伯克利分校竞争性半导体制造（Competitive Semiconductor Manufacturing, [[Competitive Semiconductor Manufacturing Program|CSM]]）项目的微观产线标杆数据与宏观产业演进，打破了将半导体[[Competitiveness|竞争力]]片面等同于单一 DRAM 制造良率的狭隘视角，构建了整合微观制造工程、产业组织网络、下游互补资产、大学科研基础设施与宏观制度环境的综合[[Analytic Framework|分析框架]]。
+> - **贡献** 结合加州大学[[Edmund Burke|伯克]]利分校竞争性半导体制造（Competitive Semiconductor Manufacturing, [[Competitive Semiconductor Manufacturing Program|CSM]]）项目的微观产线标杆数据与宏观产业演进，打破了将半导体[[Competitiveness|竞争力]]片面等同于单一 DRAM 制造良率的狭隘视角，构建了整合微观制造工程、产业组织网络、下游互补资产、大学科研基础设施与宏观制度环境的综合[[Analytic Framework|分析框架]]。
 
 ---
 
@@ -233,7 +235,7 @@ issuing_organization: ""
 > [!figure]- 图5：CMOS 逻辑晶圆厂直接劳动生产率对比（晶圆通量/操作工）
 > ![](https://img.mylikemie.icu/sources/Macher_1998_CMR/figures/Macher_1998_CMR_Fig5_Direct_Labor_Productivity_at_CMOS_Logic_Fabs.jpg)
 
-> [!warrant]- 硬件自动化 vs. 软件数据分析与微观工程排障效率
+> [!warrant]- 硬件[[Automaticity|自动化]] vs. 软件数据分析与微观工程排障效率
 > CSM 产线实测揭示了一个耐人寻味的现象：日本晶圆厂在洁净室全自动化物料搬运系统（Automated Material Handling Systems, AMHS）等重资产硬件上投入巨大，但美国领先晶圆厂凭借工程师与操作人员高水平的软件数据分析能力、快速工程排障及工艺自适应调整，在逻辑芯片的人均直接劳动生产率（Weekly Wafer Moves per Direct Operator）上反而超越了日本同行。这些微观实证不仅彻底[[Falsification|证伪]]了[[Technology Driver Hypothesis|技术驱动产品假设]]，更证明了**以人为本的产线技能形成与组织数据学习**能够创造出匹敌甚至超越纯机械自动化的微观工程[[Competitiveness|竞争力]]。
 
 ---

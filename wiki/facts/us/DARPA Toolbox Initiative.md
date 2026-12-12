@@ -11,7 +11,7 @@ subtype: program
 region: "us"
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 14
+fact_related_count: 16
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -19,7 +19,9 @@ period: "2020–至今"
 initiator_organization: "DARPA"
 related_concepts:
   - "[[Electronic Design Automation]]"
+  - "[[Automaticity]]"
   - "[[Innovation Ecosystem]]"
+  - "[[Horizontal Coordination]]"
   - "[[Heterogeneous Integration]]"
   - "[[Paradigm]]"
   - "[[Scientific Mobility]]"
@@ -38,7 +40,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-10
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 ---
@@ -61,7 +63,7 @@ updated: 2026-11-11
 > - **项目目标** 打破先进设计工具与经过验证的物理 IP 核准入壁垒，建立贯通全美微电子研究人员的即插即用型敏捷设计环境。[[Argument_NSTC_2024_MicroelectronicsResearch|(NSTC, 2024, pp. 23–24)]]
 > - **覆盖对象** 参与 DARPA 各类芯片与微系统研发计划的高校教授、博士研究生及早期硬件初创企业技术骨干。
 > - **干预措施** 签约纳入全套先进 EDA 设计与仿真工具链（涵盖逻辑综合、时钟树、自动布局布线、物理验证与多物理场仿真），以及经商业晶圆厂硅验证的基础 IP（处理器核心、内存控制器、SerDes 高速接口与加密引擎）。
-> - **实施控制** 实行基于科研项目的自动化授权审批流程，设立统一的软件下载、云端部署与合规防扩散监管接口。
+> - **实施控制** 实行基于科研项目的[[Automaticity|自动化]]授权审批流程，设立统一的软件下载、云端部署与合规防扩散监管接口。
 
 > [!citation-card] 借助 DARPA 工具箱模式打破设计工具准入瓶颈
 > 扩大大学与小微企业获取设计工具与知识产权核的途径至关重要。DARPA 工具箱计划与国防部快速可靠微电子原型（RAMP）工作是促进研发界获取设计工具与成熟知识产权的典范案例。
@@ -85,7 +87,7 @@ updated: 2026-11-11
 
 > [!pathways] 实施路径与管理
 > - **纵向传导与支持** 课题组中标后自动获得“工具箱通行证”，无需再与软件巨头逐一经历长达半年的法务与商务拉锯谈判。
-> - **横向跨部门协同** 与国防部快速可靠微电子原型（RAMP）项目协同，确保工具箱内的设计输出能够无缝对接可信代工流片。[[Argument_NSTC_2024_MicroelectronicsResearch|(NSTC, 2024, p. 24)]]
+> - **横向[[Horizontal Coordination|跨部门协同]]** 与国防部快速可靠微电子原型（RAMP）项目协同，确保工具箱内的设计输出能够无缝对接可信代工流片。[[Argument_NSTC_2024_MicroelectronicsResearch|(NSTC, 2024, p. 24)]]
 > - **动态反馈与调整** 针对先进制程与[[Heterogeneous Integration|异构集成]]新兴需求，定期组织供需座谈会，敦促供应商将最新多物理场仿真模块追加纳入工具箱清单。[[Argument_NSTC_2024_MicroelectronicsResearch|(NSTC, 2024, pp. 15, 24)]]
 
 ---

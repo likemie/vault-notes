@@ -7,7 +7,7 @@ aliases:
 summary: "以国家战略意志为导向、依赖巨额公共财政与集中式国家实验室攻关突破性物理与工程极限的科研组织范式；在冷战技术使命中奠定强大物理突破力，现代演进为兼具超级算力、聚焦研究组织（FRO）与前竞争联合体的创新基础设施，其实证规律展现出推进渐进发展与精细攻关的显著优势，但颠覆性创新主要由敏捷小团队引领。"
 type: concept
 domain: "science-policy"
-related_count: 75
+related_count: 77
 related_level: 7
 related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
@@ -27,9 +27,11 @@ related_concepts:
   - "[[Academic Pipeline]]"
   - "[[Grand Challenges]]"
   - "[[Scientific Paradigm]]"
+  - "[[Automaticity]]"
   - "[[Precompetitive Research]]"
   - "[[Wicked Problem]]"
   - "[[Incommensurability]]"
+  - "[[Social Economy]]"
   - "[[Science Programs]]"
   - "[[National Innovation System]]"
   - "[[Learning by Doing]]"
@@ -100,7 +102,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-03
-updated: 2026-11-25
+updated: 2026-12-12
 ---
 
 ---
@@ -154,7 +156,7 @@ updated: 2026-11-25
 > - **超大规模公共财政与基础设施（Macro-Financial Mobilisation & Physical Infrastructure）** 集中配置数十亿美元财政资金，建设单体大学或企业无力承担的巨型实验装置（如同步辐射光源、散裂中子源、百亿亿次超算）。[[Argument_Kattel_Mazzucato_2018_ICC|(Kattel & Mazzucato, 2018, pp. 789–790)]]
 > - **垂直协同的指挥链与敏捷团队（Hierarchical Command & Agile Program Managers）** 既保留大工程集约调度的统筹优势，又引入项目经理制，赋予一线攻关团队高度的执行自主权。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 21, 24)]]
 > - **清晰界定的工程技术里程碑（Well-Defined Engineering Milestones）** 设定具有严格客观真值与时间节点的指标（如完成人类基因碱基对测序或合成新型高温超导材料）。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 26, 43–44)]]
-> - **全流程自动化与前竞争共享生态（Closed-Loop Automation & [[Precompetitive Research|Precompetitive]] Sharing）** 深度集成 AI 预测、机器人高通量原位实验与全行业数据共享协议，打破传统实验室的手工作坊瓶颈。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 44, 62–64)]]
+> - **全流程[[Automaticity|自动化]]与前竞争共享生态（Closed-Loop Automation & [[Precompetitive Research|Precompetitive]] Sharing）** 深度集成 AI 预测、机器人高通量原位实验与全行业数据共享协议，打破传统实验室的手工作坊瓶颈。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 44, 62–64)]]
 > - **渐进发展型攻关定位与规模马太效应（Developmental Problem-Solving）** 大科学擅长依托海量人力与设备解决近期公认技术难题，产出高被引发展型成果；但其过度扩张容易挤压探索颠覆性假说的小团队资源。[[Argument_Wang_Barabasi_2021_Cambridge_Unit05|(Wang & Barabási, 2021, pp. 128–133)]]
 
 > [!logic-map]- 要素关系
@@ -178,7 +180,7 @@ updated: 2026-11-25
 
 ---
 
-> [!concept-proposition] 命题二｜大科学的长期社会经济价值依赖战略性公共采购与供应链技术学习
+> [!concept-proposition] 命题二｜大科学的长期[[Social Economy|社会经济]]价值依赖战略性公共采购与供应链技术学习
 > **需求侧拉动与技术外溢维度** 审视大[[Science Programs|科学项目]]如何转化为民用产业转型动力。
 >
 > > [!claim] [[Argument_Kattel_Mazzucato_2018_ICC|Kattel and Mazzucato (2018)]]

@@ -10,9 +10,9 @@ aliases:
 summary: "指个体在面对阻碍且无直接算法可用时，通过表征初始状态、搜索算子空间、在多重约束下权衡取舍、应用启发式策略与现场排障调试，以克服障碍并达成目标状态的高级认知与实践过程。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 63
-related_level: 6
-related_stars: "💎💎"
+related_count: 70
+related_level: 7
+related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
 tags:
   - theme/higher-order-thinking
@@ -21,11 +21,13 @@ tags:
   - theme/engineering-education
   - level/micro
 related_concepts:
+  - "[[Automaticity]]"
   - "[[Engineering Education]]"
   - "[[Epistemology]]"
   - "[[Problematisation]]"
   - "[[Higher-Order Thinking Skills]]"
   - "[[Dependent Variable]]"
+  - "[[Instructional Design]]"
   - "[[Problem Finding]]"
   - "[[Reflexivity]]"
   - "[[Critical Thinking]]"
@@ -45,6 +47,7 @@ related_concepts:
   - "[[Peer-Supported Learning]]"
   - "[[Reciprocal Teaching]]"
   - "[[Cooperative Learning]]"
+  - "[[Academic Achievement]]"
   - "[[Cognitive Offloading]]"
   - "[[Generative Artificial Intelligence]]"
   - "[[Educational Affordances]]"
@@ -60,6 +63,7 @@ related_concepts:
   - "[[Computer Simulation]]"
   - "[[Heterogeneity]]"
   - "[[Process Knowledge]]"
+  - "[[Subject Didactics]]"
   - "[[Learning Gain]]"
   - "[[Direct Instruction]]"
   - "[[Hybrid Pedagogy]]"
@@ -70,11 +74,14 @@ related_theories:
 related_methods:
   - "[[Meta-analysis]]"
   - "[[Prediction Interval]]"
+  - "[[Meta-meta-analysis]]"
 related_instruments:
   - "[[Collegiate Learning Assessment]]"
   - "[[ETS HEIghten Critical Thinking Assessment]]"
 related_persons:
   - "[[Vilfredo Pareto]]"
+  - "[[Olaf Köller]]"
+  - "[[John Hattie]]"
   - "[[Herbert A. Simon]]"
   - "[[Michael Kratsios]]"
 related_facts:
@@ -93,15 +100,15 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-05
-updated: 2026-12-07
+updated: 2026-12-12
 ---
 
 > [!def] Problem Solving
-> **问题解决（Problem Solving）** 是指个体在面对情境阻碍且没有现成、自动化算法或直接反应程序可用时，运用一系列有目的的高级认知与实践规程，将“初始状态（Initial State）”逐步转化为“目标状态（Goal State）”的复杂心智与操作过程。在认知心理学经典传统中，该过程被形式化为“问题空间（Problem Space）”内的状态搜索与算子（Operators）应用；在当代学习科学、[[OECD|经合组织]]（OECD）素养框架以及[[Engineering Education|工程教育]][[Epistemology|认识论]]中，它进一步拓展为**复杂问题解决（Complex Problem Solving, [[Creative Problem Solving|CPS]]）** 与**现场故障排查（Troubleshooting）**，强调在高度动态、信息不完备、多重物理/成本约束且具劣构特征的真实情境中进行系统表征、多路径探索、算法调试、权衡折中（Trade-offs）与物理干预。[[Argument_Zhao_2025_JIntell|(Zhao et al., 2025, pp. 10–11, 14)]]; [[Argument_Bouckaert_2023_OECD|(Bouckaert, 2023, pp. 4–5, 24–25)]]; [[Argument_Kelly_Licona_2018_EpistemicPractices|(Kelly & Licona, 2018, pp. 154–157)]]; [[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 52, 56)]]
+> **问题解决（Problem Solving）** 是指个体在面对情境阻碍且没有现成、[[Automaticity|自动化]]算法或直接反应程序可用时，运用一系列有目的的高级认知与实践规程，将“初始状态（Initial State）”逐步转化为“目标状态（Goal State）”的复杂心智与操作过程。在认知心理学经典传统中，该过程被形式化为“问题空间（Problem Space）”内的状态搜索与算子（Operators）应用；在当代学习科学、[[OECD|经合组织]]（OECD）素养框架以及[[Engineering Education|工程教育]][[Epistemology|认识论]]中，它进一步拓展为**复杂问题解决（Complex Problem Solving, [[Creative Problem Solving|CPS]]）** 与**现场故障排查（Troubleshooting）**，强调在高度动态、信息不完备、多重物理/成本约束且具劣构特征的真实情境中进行系统表征、多路径探索、算法调试、权衡折中（Trade-offs）与物理干预。[[Argument_Zhao_2025_JIntell|(Zhao et al., 2025, pp. 10–11, 14)]]; [[Argument_Bouckaert_2023_OECD|(Bouckaert, 2023, pp. 4–5, 24–25)]]; [[Argument_Kelly_Licona_2018_EpistemicPractices|(Kelly & Licona, 2018, pp. 154–157)]]; [[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 52, 56)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 指向个体克服心智与物理阻碍、弥合“现状与目标之间差距”的非算法性高阶行动体系，涵盖[[Problematisation|问题表征]]、多约束权衡、策略搜索、现场排障与结果反思。
-> - **用途** 既作为衡量[[Higher-Order Thinking Skills|高阶思维]]能力的核心[[Dependent Variable|因变量]]（用于检验教学设计与生成式 AI 的增值效能），也是评价拔尖工程科技人才与现场技术专家核心实践能力的关键指标。
+> - **用途** 既作为衡量[[Higher-Order Thinking Skills|高阶思维]]能力的核心[[Dependent Variable|因变量]]（用于检验[[Instructional Design|教学设计]]与生成式 AI 的增值效能），也是评价拔尖工程科技人才与现场技术专家核心实践能力的关键指标。
 > - **边界** 区别于已有现成套路的机械常规练习（Exercise）；亦区别于前期的敏锐察觉（[[Problem Finding|问题发现]]）与纯[[Reflexivity|反思性]]证据挑错（[[Critical Thinking|批判性思维]]）。
 
 > [!citation-card] 问题解决的核心界定与认知特征
@@ -159,11 +166,11 @@ updated: 2026-12-07
 > [!claim] Zhao, L. et al.
 > **深层问题表征与逻辑推演机制** 复杂情境中的问题解决是学习者主动进行问题空间表征、边界约束分析与多路径方案构建的高阶认知探索，超越被动的步骤[[Mimesis|模仿]]。优质的问题解决表现依赖于个体在头脑中构建清晰的[[Concept Mapping|概念图]]式，进而有效分配[[Working Memory|工作记忆]]资源以推演多种可行性解法。在此过程中，元认知监控发挥着核心导航作用，使解题者能够敏锐识别推理死胡同并及时调整搜索算子。[[Argument_Zhao_2025_JIntell|(Zhao et al., 2025, pp. 7–8, 14)]]
 
-> [!claim] Köller, O.
+> [!claim] [[Olaf Köller|Köller, O.]]
 > **认知激活驱动深层问题解决** 依据课堂[[Three Basic Dimensions of Teaching Quality|教学质量三大基准维度]]理论，问题解决作为高阶思维表现，依赖课堂教学内部的[[Cognitive Activation|认知激活]]（Kognitive Aktivierung），超出学校外部组织结构调整所能单独引发的范围。教师通过概念图绘制、[[Peer-Supported Learning|同伴互助]]与[[Reciprocal Teaching|互惠教学]]等策略，引导学生进行概念网络重构与逻辑推演，构成激发深层问题解决能力的核心教学机制。[[Argument_Koller_2014_WhatWorks|(Köller, 2014, p. 35)]]
 
 > [!claim] Kremers, T.
-> **高同伴卷入的合作学习对问题解决与兴趣的优先促进** 托马斯·克雷默斯（Thomas Kremers）梳理哈蒂关于[[Cooperative Learning|合作学习]]的元分析综合（Hattie, 2013, pp. 251–252）指出，合作学习相比个体独立学习或竞争学习更能促进学业表现；当课堂实施伴随高度的同伴卷入（hohe Peer-Beteiligung）时，合作安排优先激发学生的学习兴趣并增强其问题解决能力。高校小组研究亦表明，此类增益以小组合作事前引导、专门合作策略应用及精干的小组规模为前提（Hattie, 2013, p. 113）。[[Argument_Kremers_2014_CooperativeLearning|(Kremers, 2014, pp. 82–83)]]
+> **高同伴卷入的[[Cooperative Learning|合作学习]]对问题解决与兴趣的优先促进** 托马斯·克雷默斯（Thomas Kremers）梳理[[John Hattie|哈蒂]]关于[[Cooperative Learning|合作学习]]的[[Meta-analysis|元分析]]综合（Hattie, 2013, pp. 251–252）指出，合作学习相比个体独立学习或竞争学习更能促进[[Academic Achievement|学业表现]]；当课堂实施伴随高度的同伴卷入（hohe Peer-Beteiligung）时，合作安排优先激发学生的学习兴趣并增强其问题解决能力。高校小组研究亦表明，此类增益以小组合作事前引导、专门合作策略应用及精干的小组规模为前提（Hattie, 2013, p. 113）。[[Argument_Kremers_2014_CooperativeLearning|(Kremers, 2014, pp. 82–83)]]
 
 > [!claim] Reiss, K. & Bernhard, M.
 > **数学问题解决的深层理解门槛与能力表征** 克里斯蒂娜·赖斯（Kristina Reiss）与马蒂亚斯·伯恩哈德（Matthias Bernhard）依据舍恩菲尔德（Alan H. Schoenfeld, 1985）与波利亚（George Pólya, 1949）的四阶段框架，指出德语区数学教学论仅将必须通过深入钻研内容方能求解的任务界定为问题，将其与常规练习区隔；实证数据中，[[PISA]] 2003 一般问题解决能力与数学素养的潜相关高达 $r = 0.89$（高于阅读 $r = 0.82$ 与科学 $r = 0.80$），德国小学数学能力阶梯模型亦将问题解决归入最高两级能力层级。[[Argument_Reiss_Bernhard_2014_MathematicsEducation|(Reiss & Bernhard, 2014, pp. 92–93, 96)]]
@@ -255,7 +262,7 @@ updated: 2026-12-07
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Zhao_2025_JIntell|Zhao et al. (2025)]] — 在关于[[Generative Artificial Intelligence|生成式人工智能]]促进[[Higher-Order Thinking Skills|高阶思维]]的一阶[[Meta-analysis|元分析]]中，将问题解决能力作为首要[[Dependent Variable|因变量]]维度展开综合检验，发现其获得的促学增益最大（$g = 0.745$），并深入阐释了技术算法与程序性心智的高适配机制。
 > - [[Argument_Koller_2014_WhatWorks|Köller (2014)]] — 基于教学质量三大基准维度理论，阐释认知激活策略（如概念图、互惠教学）对学生高阶问题解决能力的驱动机制，确立深层互动相较表层结构的决定性地位（p. 35）。
-> - [[Argument_Reiss_Bernhard_2014_MathematicsEducation|Reiss and Bernhard (2014)]] — 以数学问题解决为例剖析哈蒂二阶元分析在概念聚合与跨国迁移上的边界，结合 PISA 与德国能力阶梯模型论证深层理解与学科教学论的必要性（pp. 92–98）。
+> - [[Argument_Reiss_Bernhard_2014_MathematicsEducation|Reiss and Bernhard (2014)]] — 以数学问题解决为例剖析哈蒂[[Meta-meta-analysis|二阶元分析]]在概念聚合与跨国迁移上的边界，结合 PISA 与德国能力阶梯模型论证深层理解与[[Subject Didactics|学科教学论]]的必要性（pp. 92–98）。
 > - [[Argument_Kremers_2014_CooperativeLearning|Kremers (2014)]] — 援引哈蒂合作学习与高校小组元分析证实，在高同伴卷入与专门合作策略引导下，合作学习优先提升学生的学习兴趣与问题解决能力（pp. 82–83）。
 > - [[Argument_Bouckaert_2023_OECD|Bouckaert (2023)]] — 在 [[OECD]] 高等教育[[Learning Gain|增值评价]]研究中，将复杂问题解决界定为大学生跨学科通用[[21st Century Skills and Competencies Discourse|核心素养]]，系统评述了 [[Collegiate Learning Assessment|CLA+]]、[[ETS HEIghten Critical Thinking Assessment|HEIghten]] 及真实表现性任务对复杂问题解决能力的测量有效性与实施边界。
 > - [[Argument_Kelly_Licona_2018_EpistemicPractices|Kelly and Licona (2018)]] — 从[[Epistemic Practices|认识论实践]]视角界定工程问题解决在多重约束权衡、原型设计迭代与数据决策中的独特规程。

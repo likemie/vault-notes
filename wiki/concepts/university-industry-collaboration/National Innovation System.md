@@ -10,7 +10,7 @@ aliases:
 summary: "指由国家公共教育与培训体系、企业专职研发实验室、产业网络、前竞争技术联合体、实体制造公地、政府协调规制以及承接战略使命并贯通中试研发的研究型大学所构成的制度网络，是解释跨国技术赶超、无形知识积累与经济长期分化的核心分析单位。"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 94
+related_count: 98
 related_level: 9
 related_stars: "💎💎💎"
 related_color: "#ddd6fe"
@@ -26,6 +26,7 @@ related_concepts:
   - "[[Regional Innovation System]]"
   - "[[Process Knowledge]]"
   - "[[Problem Solving]]"
+  - "[[Deglobalization]]"
   - "[[Tacit Knowledge]]"
   - "[[Linear Model of Innovation]]"
   - "[[Industrial District]]"
@@ -40,10 +41,12 @@ related_concepts:
   - "[[Intellectual Capital]]"
   - "[[Determinism]]"
   - "[[Study Abroad]]"
+  - "[[Horizontal Coordination]]"
   - "[[Total Quality Management]]"
   - "[[Climatic Determinism]]"
   - "[[Market Failure]]"
   - "[[Measurement Alignment]]"
+  - "[[Automaticity]]"
   - "[[Securitization of Technology]]"
   - "[[Neoliberalism]]"
   - "[[Technology Readiness Level]]"
@@ -58,6 +61,7 @@ related_concepts:
   - "[[Nature of Innovation]]"
   - "[[Academic Freedom]]"
   - "[[Discourse]]"
+  - "[[Social Economy]]"
   - "[[Total Factor Productivity]]"
   - "[[Variable]]"
   - "[[Geopolitics]]"
@@ -122,7 +126,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-05
-updated: 2026-11-19
+updated: 2026-12-12
 ---
 
 ---
@@ -146,7 +150,7 @@ updated: 2026-11-19
 > *The deeply rooted culture of making, dense manufacturing clusters, and on-site tacit [[Problem Solving|Troubleshooting]] experience form the indispensable bedrock of the national innovation system; scientific research severed from physical manufacturing inevitably leads to an irreversible decay of design capability and process knowledge.*
 
 > [!citation-card] 卓泽林论研究型大学在国家创新体系中的枢纽节点演进
-> 在大国科技博弈与逆全球化冲击下，研究型大学已从传统上游中立的知识供给者，全面演进为连接教育、科技、人才与产业体系的核心制度节点，通过技术策源、制造支撑、生态整合与制度赋能深度嵌入国家战略创新系统。[[Argument_Zhuo_2026_ICE|(卓泽林, 2026, pp. 19–20)]]
+> 在大国科技博弈与[[Deglobalization|逆全球化]]冲击下，研究型大学已从传统上游中立的知识供给者，全面演进为连接教育、科技、人才与产业体系的核心制度节点，通过技术策源、制造支撑、生态整合与制度赋能深度嵌入国家战略创新系统。[[Argument_Zhuo_2026_ICE|(卓泽林, 2026, pp. 19–20)]]
 
 > [!boundary]- 概念边界
 > - 不等于 [[Regional Innovation System]] — 后者聚焦于次国家级的地理邻近性、产业集群内部面对面交流与地方[[Tacit Knowledge|隐性知识]]外溢；国家创新系统则提供宏观制度环境、主权法律规范、国家教育制度、国家级战略联合体与通用基础设施支撑。
@@ -198,7 +202,7 @@ updated: 2026-11-19
 
 ---
 
-> [!concept-proposition] 命题二｜企业专业化研发建制与研产销横向整合决定国家[[Systems of Innovation|创新系统]]的实际转化效能
+> [!concept-proposition] 命题二｜企业专业化研发建制与研产销[[Horizontal Coordination|横向整合]]决定国家[[Systems of Innovation|创新系统]]的实际转化效能
 > **研发组织化与供需网络协同** 探讨国家研发投入如何转化为现实经济生产力，打破单一科技经费指标与自上而下单向线性推动的技术官僚迷思。
 
 > [!claim] Freeman, C.
@@ -218,7 +222,7 @@ updated: 2026-11-19
 > **战略共性攻关、[[Industrial Commons|产业公地]]与分布式试错** 探讨当代国家创新系统如何超越传统单向资助或单纯修补[[Market Failure|市场失灵]]，通过前竞争联合体与制造公地维系技术主权。
 
 > [!claim] Kratsios, M.
-> **创新公地与前竞争协同论** 白宫科技政策办公室（[[Office of Science and Technology Policy|OSTP]]）2026 年战略报告指出，现代国家创新系统的[[Competitiveness|竞争力]]不仅取决于大学基础文章的发表，更取决于“实体制造公地”的完整性与前竞争共性技术攻关的组织效能。历史经验表明，研发脱离实体制造会导致底层工艺设计能力的不可逆退化；国家必须依托前竞争技术联合体（如 [[EUV LLC]]、[[Transformational AI Models Consortium|TAMC]]）在科学机理清晰但工程集成风险巨大的战略[[Measurement Alignment|领域对齐]]国家实验室与产业界；同时，充分发挥联邦体制下各州的分布式制度试验（如[[Regulatory Sandbox|监管沙盒]]与许可创新），并依托国家算力设施与自动化核验网络构建新时代的国家发现引擎。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 43–46, 54–56, 62–66)]]
+> **创新公地与前竞争协同论** 白宫科技政策办公室（[[Office of Science and Technology Policy|OSTP]]）2026 年战略报告指出，现代国家创新系统的[[Competitiveness|竞争力]]不仅取决于大学基础文章的发表，更取决于“实体制造公地”的完整性与前竞争共性技术攻关的组织效能。历史经验表明，研发脱离实体制造会导致底层工艺设计能力的不可逆退化；国家必须依托前竞争技术联合体（如 [[EUV LLC]]、[[Transformational AI Models Consortium|TAMC]]）在科学机理清晰但工程集成风险巨大的战略[[Measurement Alignment|领域对齐]]国家实验室与产业界；同时，充分发挥联邦体制下各州的分布式制度试验（如[[Regulatory Sandbox|监管沙盒]]与许可创新），并依托国家算力设施与[[Automaticity|自动化]]核验网络构建新时代的国家发现引擎。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 43–46, 54–56, 62–66)]]
 
 ---
 
@@ -291,7 +295,7 @@ updated: 2026-11-19
 > > - **[[Developmental Network State|发展型网络国家]]分析（[[Argument_Block_2008_PS|Block, 2008]]）** 实证表明隐形运作无法阻挡国家深度介入的事实，反而造成研发与制造割裂、工薪阶层技能忽视与民主问责赤字；必须打破市场原教旨主义教条，将国家创新网络置于公开透明的民主监督与显性战略协调之下。[[Argument_Block_2008_PS|(Block, 2008, pp. 194–202)]]
 
 > [!critique] 外部批评
-> - **系统边界模糊性** 批评者指出随着数字通信技术发展与全球学术人员高频流动，界定纯粹国家边界的知识网络难度加大，存在将复杂社会经济现象泛化为系统的一揽子解释风险。
+> - **系统边界模糊性** 批评者指出随着数字通信技术发展与全球学术人员高频流动，界定纯粹国家边界的知识网络难度加大，存在将复杂[[Social Economy|社会经济]]现象泛化为系统的一揽子解释风险。
 > - **方向性盲区** 传统国家创新系统理论主要致力于优化创新要素流动和提升[[Total Factor Productivity|全要素生产率]]，对技术发展究竟应服务于何种社会目标（如应对气候变化或解决贫困不平等）缺乏内生判准。[[Argument_Ulrichsen_2025_UIR_Evolution|(Ulrichsen, 2025, pp. 32–34)]]
 
 > [!warning] 适用局限

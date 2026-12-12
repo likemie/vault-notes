@@ -9,9 +9,9 @@ summary: "扎根理论质性数据分析的基础切片与概念化阶段，通�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 35
-method_related_level: 3
-method_related_stars: "💎"
+method_related_count: 41
+method_related_level: 4
+method_related_stars: "💎⭐"
 method_related_color: "#dbeafe"
 cssclasses:
   - method-manual
@@ -27,14 +27,18 @@ related_concepts:
   - "[[Emergence]]"
   - "[[Document]]"
   - "[[Meaningful Human Control]]"
+  - "[[Working Memory]]"
+  - "[[Epoché]]"
   - "[[Construct]]"
   - "[[Variable]]"
   - "[[Scaffolding]]"
   - "[[Champ]]"
   - "[[School Choice]]"
-  - "[[Working Memory]]"
   - "[[Problem Solving]]"
+  - "[[Automaticity]]"
+  - "[[Central Phenomenon]]"
   - "[[Operationalization]]"
+  - "[[Professional Support Staff]]"
 related_theories: []
 related_methods:
   - "[[Grounded Theory]]"
@@ -54,8 +58,10 @@ related_methods:
   - "[[Qualitative Research]]"
   - "[[Content Analysis]]"
   - "[[Audiovisual, Social Media, and Digital Materials]]"
+  - "[[Story Line]]"
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Georg Friedrich Meier]]"
 related_facts:
   - "[[Dimensions]]"
 related_arguments:
@@ -65,7 +71,7 @@ related_arguments:
 confidence: high
 status: stable
 created: 2026-09-08
-updated: 2026-12-07
+updated: 2026-12-12
 ---
 
 ---
@@ -106,14 +112,14 @@ updated: 2026-12-07
 > 1. **切分文本分析单位** 确定按逐行、短语、句子或语义段落对[[Transcription in Qualitative Research|转录]]稿与[[Field Notes|田野笔记]]进行切片，保持对上下文语境的敏感。
 > 2. **逐段检视与初始命名** 依托设问矩阵与本土视角对原始片段贴上描述性或本土编码标签，形成离散概念清单。
 > 3. **范畴聚类与属性维度展开** 运用[[Constant Comparison|持续比较法]]将相似标签聚拢为上位范畴，并沿属性及连续统维度刻画其变化范围。
-> 4. **控制认知负荷并多轮重编码** 限制活跃编码数量处于工作记忆可控区间，结合后续材料持续合并冗余编码并修正初始标签，最终衔接[[Axial Coding|主轴编码]]。
+> 4. **控制认知负荷并多轮重编码** 限制活跃编码数量处于[[Working Memory|工作记忆]]可控区间，结合后续材料持续合并冗余编码并修正初始标签，最终衔接[[Axial Coding|主轴编码]]。
 
 > [!sample-panel]- 材料与进入现场
 > | 维度 | 信息 |
 > |---|---|
 > | 材料来源 | 访谈逐字转录稿、[[Field Notes\|田野笔记]]、开放式[[Questionnaire\|问卷]]回答与政策档案等原始质性文本。 |
 > | 抽样或选案 | 随资料收集同步展开初始切片，常与[[Theoretical Sampling\|理论抽样]]交替推进以指引后续受访者与材料补充。 |
-> | 研究者位置 | 作为语义倾听者与命名者悬置既定理论成见，以反身性备忘录记录概念命名时的主观判断。 |
+> | 研究者位置 | 作为语义倾听者与命名者[[Epoché\|悬置]]既定理论成见，以反身性备忘录记录概念命名时的主观判断。 |
 > | 资料边界 | 聚焦文本内部呈现的本土词汇与微观行动逻辑，避免脱离原始语段过度推演宏观因果。 |
 
 > [!proc] 质性分析程序
@@ -214,7 +220,7 @@ updated: 2026-12-07
 
 ## 认知负荷控制与迭代准则
 
-开放编码是一项反复推敲的迭代过程，而非一次性任务。马修·迈尔斯（Matthew Miles）与迈克尔·休伯曼（A. Michael Huberman, 1994）对编码者的认知负荷控制提出了关键操作指引（[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch30|Cohen et al., 2011, p. 560]]）：
+开放编码是一项反复推敲的迭代过程，而非一次性任务。马修·[[Georg Friedrich Meier|迈尔]]斯（Matthew Miles）与迈克尔·休伯曼（A. Michael Huberman, 1994）对编码者的认知负荷控制提出了关键操作指引（[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch30|Cohen et al., 2011, p. 560]]）：
 
 > [!factors] 开放编码认知负荷控制与操作要则
 > - **[[Working Memory\|工作记忆]]容量上限与离散控制** 人类短期工作记忆在处理连续文本时通常仅能同时保持约 90 个编码处于激活状态；代码设置必须尽可能离散独立，避免过度细碎导致认知超载与分类漂移。
@@ -224,7 +230,7 @@ updated: 2026-12-07
 ---
 
 > [!pathways] 现代技术辅助开放编码的路径与[[Epistemology\|认识论]]准则
-> - **[[Qualitative Computer Software\|CAQDAS]] 自动化词频与节点标注** 计算机软件（如 NVivo、MAXQDA、ATLAS.ti）支持快速全文关键词检索、自动文本分段与树状节点初步归档，显著提升了大规模文本微观切片的管理效率。
+> - **[[Qualitative Computer Software\|CAQDAS]] [[Automaticity|自动化]]词频与节点标注** 计算机软件（如 NVivo、MAXQDA、ATLAS.ti）支持快速全文关键词检索、自动文本分段与树状节点初步归档，显著提升了大规模文本微观切片的管理效率。
 > - **大语言模型[[Meaningful Human Control|人在回路]]（HITL）协同初筛** 大语言模型具备强大的无偏语义扫描与候选概念归纳能力，能够辅助人类研究者识别高频共现主题并拟定备选属性维度。但大模型输出仅能作为启发性线索，所有概念的最终确立必须严格由人类研究者根据生活语境进行回溯核验。
 
 ---
@@ -245,16 +251,16 @@ updated: 2026-12-07
 >
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
-> | [[Grounded Theory]] | 方法设计 | 开放编码所在的核心方法论传统，为后续理论抽样与范畴饱和提供初始概念。 |
+> | [[Grounded Theory]] | 方法设计 | 开放编码所在的核心方法论传统，为后续[[Theoretical Sampling\|理论抽样]]与范畴饱和提供初始概念。 |
 > | [[Constant Comparison]] | 辅助方法 | 在开放编码中反复比对文本片段异同以提炼范畴属性与维度的核心操作逻辑。 |
-> | [[Field Notes]] | 资料来源 | 承载田野观察与访谈记录、供开放编码逐行切片的原始质性文本。 |
+> | [[Field Notes]] | 资料来源 | 承载[[Qualitative Observation\|田野观察]]与访谈记录、供开放编码逐行切片的原始质性文本。 |
 > | [[Qualitative Computer Software]] | 辅助技术 | 用于高效标注文本节点、检索共现词频与维护编码树的技术工具。 |
 > | [[Axial Coding]] | 后续方法 | 紧接开放编码之后，沿条件—行动—后果逻辑重联已拆解概念范畴的编码阶段。 |
-> | [[Selective Coding]] | 后续方法 | 在开放与主轴编码基础上确立核心范畴并构建整合理论故事线的最终阶段。 |
+> | [[Selective Coding]] | 后续方法 | 在开放与主轴编码基础上确立[[Central Phenomenon\|核心范畴]]并构建整合理论[[Story Line\|故事线]]的最终阶段。 |
 
 ---
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch30\|Cohen et al. (2011, Ch. 30)]] — 系统阐述开放编码的微观切片程序、范畴属性与维度连续统解构，并梳理 Flick 11 设问矩阵与认知负荷控制原则（pp. 560–561）。
 > - [[Argument_Creswell_2022_SAGE\|Creswell & Creswell (2022, Ch. 9)]] — 阐释质性数据初筛与编码归并流程，提出精简编码至 5–7 个核心主题的[[Operationalization\|操作化]]指引（pp. 207–209）。
-> - [[Argument_DeJong_2026_SHE\|de Jong (2026)]] — 依据 Strauss and Corbin (1998) 在 NVivo 12 中对 22 份专业支持人员访谈转录文本开展开放编码，提炼资源管理及转化发生、内容、转化率与速度四个子主题（pp. 1244–1245）。
+> - [[Argument_DeJong_2026_SHE\|de Jong (2026)]] — 依据 Strauss and Corbin (1998) 在 NVivo 12 中对 22 份[[Professional Support Staff|专业支持人员]]访谈[[Transcription in Qualitative Research|转录]]文本开展开放编码，提炼资源管理及转化发生、内容、转化率与速度四个子主题（pp. 1244–1245）。

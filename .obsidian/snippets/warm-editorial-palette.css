@@ -67,7 +67,7 @@
   --warm-rust: 214, 114, 106;
   --warm-sage: 134, 178, 138;
   --warm-verdigris: 116, 176, 170;
-  --warm-slate: 138, 168, 194;
+  --warm-slate: 148, 166, 182;
   --warm-plum: 178, 136, 174;
   --warm-umber: 172, 152, 134;
 }
@@ -331,6 +331,42 @@ body:is(.theme-light, .theme-dark)
   background: rgba(var(--callout-color), 0.14);
   border-color: rgba(var(--callout-color), 0.28);
   color: rgb(var(--callout-color));
+}
+
+/* Override hardcoded cool slate-blue on [!contrast-table] */
+body:is(.theme-light, .theme-dark) .callout[data-callout="contrast-table"] {
+  --argument-color: var(--warm-umber);
+  background:
+    linear-gradient(var(--background-primary-alt), var(--background-primary-alt)) padding-box,
+    linear-gradient(
+      90deg,
+      rgba(var(--callout-color), 0.72),
+      rgba(var(--warm-ochre), 0.55) 50%,
+      rgba(var(--warm-terracotta), 0.65)
+    )
+    border-box;
+  border-color: transparent;
+}
+
+body:is(.theme-light, .theme-dark)
+  .callout[data-callout="contrast-table"]
+  > .callout-title
+  .callout-title-inner::before {
+  background: rgba(var(--callout-color), 0.16);
+  border-color: rgba(var(--callout-color), 0.3);
+  color: rgb(var(--callout-color));
+}
+
+body:is(.theme-light, .theme-dark)
+  .callout[data-callout="contrast-table"]
+  :is(th, td):first-child {
+  color: color-mix(in srgb, rgb(var(--callout-color)) 72%, var(--text-normal));
+}
+
+body:is(.theme-light, .theme-dark)
+  .callout[data-callout="contrast-table"]
+  :is(th, td) {
+  border-color: rgba(var(--callout-color), 0.18);
 }
 
 /* Warm parchment surfaces for citation/case/warrant in light mode */

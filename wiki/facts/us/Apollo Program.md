@@ -11,7 +11,7 @@ subtype: program
 region: us
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 23
+fact_related_count: 25
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
@@ -28,9 +28,11 @@ tags:
 related_concepts:
   - "[[Research Universities]]"
   - "[[Reliability]]"
+  - "[[Automaticity]]"
   - "[[Learning Economy]]"
   - "[[Demonstration Effect]]"
   - "[[Center of Calculation]]"
+  - "[[Horizontal Coordination]]"
   - "[[Heterogeneity]]"
   - "[[Big Science]]"
   - "[[Geopolitics]]"
@@ -58,7 +60,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-03
-updated: 2026-11-15
+updated: 2026-12-12
 ---
 
 ---
@@ -78,7 +80,7 @@ updated: 2026-11-15
 > 阿波罗计划通过设定将宇航员安全送上月球并返回的刚性工程使命，对星载制导计算机施加了极端的体积、功耗与百万小时无故障高[[Reliability|可靠性]]指标，以国家采购托底早熟集成电路技术路线，打通了微电子技术走向工业化量产的通道；在地缘竞争推动下，大规模资金注入促成科研管理向大学自由探索延伸，加速了基础科研黄金期的形成。[[Argument_Schnee_1978_RP|(Schnee, 1978, pp. 7–9, 14–17)]]; [[Argument_Yang_2017_MUE|(杨九斌, 2017, p. 37)]]
 
 > [!policy-design] 方案设计
-> - **项目目标** 实现地月转移轨道精确控制、登月舱自主降落与月表上升对接等全流程复杂自动化飞控与实时计算，赢得美苏冷战太空声望优势。
+> - **项目目标** 实现地月转移轨道精确控制、登月舱自主降落与月表上升对接等全流程复杂[[Automaticity|自动化]]飞控与实时计算，赢得美苏冷战太空声望优势。
 > - **覆盖对象** 麻省理工学院仪器实验室（制导系统设计）、[[Fairchild Semiconductor|仙童半导体]]与德州仪器（集成电路制造与供货）、IBM 与柯蒂斯-雷神（星载与地面数据中心集成）、全美顶尖研究型大学物理与天文院系。[[Argument_Schnee_1978_RP|(Schnee, 1978, pp. 10, 16, 23)]]; [[Argument_Yang_2017_MUE|(杨九斌, 2017, p. 37)]]
 > - **干预措施** 在集成电路单价高达数十美元且商用市场尚未形成的1962至1965年间，通过国家合同大量采购微逻辑芯片，承担早期试错成本；以专项科研基金支持大学空间物理实验室与博士生奖学金。[[Argument_Schnee_1978_RP|(Schnee, 1978, pp. 7–8, 14–17)]]; [[Argument_Yang_2017_MUE|(杨九斌, 2017, p. 37)]]
 > - **实施控制** 实行全流程故障追踪、零缺陷质量管理体系、硬件备份冗余设计以及多源供应商竞争比选。[[Argument_Schnee_1978_RP|(Schnee, 1978, pp. 14–16)]]
@@ -110,7 +112,7 @@ updated: 2026-11-15
 
 > [!pathways] 实施路径与管理
 > - **纵向传导与支持** 设立跨学科矩阵式项目办公室，将数万个工程子系统的设计、试验与制造责任严格分解至责任人，通过实时关键路径分析（[[Clique Percolation Method|CPM]]）实施全流程节点把控与质量监督。[[Argument_Schnee_1978_RP|(Schnee, 1978, pp. 14–16)]]
-> - **横向跨部门协同** 建立 NASA、国防部、高校研发中心与私营工业界的联合攻关机制，采取成本加成奖励费用合同（CPIF）由国家承担早期工艺试错成本，并协同 NSF 引导空间物理基础研究融入大学学科建设。[[Argument_Schnee_1978_RP|(Schnee, 1978, pp. 7–9)]]; [[Argument_Yang_2017_MUE|(杨九斌, 2017, p. 37)]]
+> - **横向[[Horizontal Coordination|跨部门协同]]** 建立 NASA、国防部、高校研发中心与私营工业界的联合攻关机制，采取成本加成奖励费用合同（CPIF）由国家承担早期工艺试错成本，并协同 NSF 引导空间物理基础研究融入大学学科建设。[[Argument_Schnee_1978_RP|(Schnee, 1978, pp. 7–9)]]; [[Argument_Yang_2017_MUE|(杨九斌, 2017, p. 37)]]
 > - **动态反馈与调整** 针对极端恶劣环境下集成电路失效率和算法容错要求，实行全流程故障归零管理、硬件备份冗余设计与多源供应商竞争比选，及时淘汰不合规工艺路线。[[Argument_Schnee_1978_RP|(Schnee, 1978, pp. 14–17)]]
 
 ---

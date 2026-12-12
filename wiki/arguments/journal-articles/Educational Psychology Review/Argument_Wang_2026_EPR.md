@@ -24,7 +24,6 @@ tags:
 related_concepts:
   - "[[Verbal Theory]]"
   - "[[Falsification]]"
-  - "[[Generative Artificial Intelligence]]"
   - "[[Construct Validity]]"
   - "[[Ecological Validity]]"
   - "[[AI as Cognitive Models]]"
@@ -58,10 +57,12 @@ related_concepts:
   - "[[Paradigm]]"
 related_theories:
   - "[[Cognitive Load Theory]]"
+  - "[[ACT-R]]"
 related_methods:
   - "[[Reinforcement Learning]]"
   - "[[Representation Analysis]]"
   - "[[Ablation Study]]"
+  - "[[Knowledge Tracing]]"
   - "[[Experimental Research]]"
   - "[[Chain-of-Thought Prompting]]"
 related_instruments: []
@@ -80,7 +81,7 @@ title: "Argument_Wang_2026_EPR"
 argument_key: "Argument_Wang_2026_EPR"
 argument_display_title: "When can AI models explain learning? Validity criteria for AI as cognitive models in education"
 argument_kind: "journal-article"
-argument_related_count: 40
+argument_related_count: 41
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -94,7 +95,7 @@ issuing_organization: ""
 ---
 
 > [!question]
-> 教育心理学中的传统[[Verbal Theory|自然语言理论]]往往缺乏分步因果与动态机制细节，难以导出可[[Falsification|证伪]]的过程预测并指导精准教学干预；人工智能（[[Generative Artificial Intelligence|Artificial Intelligence]], AI）系统究竟满足什么条件，才能被看作解释人类学习机制的认知模型，从而与单纯的预测工具或教学软件区分开来？
+> 教育心理学中的传统[[Verbal Theory|自然语言理论]]往往缺乏分步因果与动态机制细节，难以导出可[[Falsification|证伪]]的过程预测并指导精准教学干预；人工智能（Artificial Intelligence, AI）系统究竟满足什么条件，才能被看作解释人类学习机制的认知模型，从而与单纯的预测工具或教学软件区分开来？
 
 > [!claim] 核心主张
 > 评价 AI 系统是否构成教育心理学中的认知模型，核心问题在于确立其获得认知模型地位的效度门槛：唯有当模型满足理论基础、[[Construct Validity|构念效度]]、机制透明度、人类学习轨迹对齐、错误特征匹配、因果干预检验、[[Ecological Validity|生态效度]]与教学有用性这八项标准，并通过内部表征、消融干预与人类过程数据的多方印证证据加以验证时，AI 才能从预测工具转化为精确、可检验且具备教学行动力的解释性理论工具。
@@ -149,10 +150,10 @@ issuing_organization: ""
 
 ---
 
-> [!claim|step] 论证步骤一　AI 只有跨过八道效度门槛，才能用来解释人类学习
-> 传统教育心理学理论多靠文字描述，说不清学习在心智中如何一步步发生；把 AI 当作“[[AI as Cognitive Models|虚拟学习者]]”可以补足机制细节，但必须用八项效度标准把它和单纯的预测工具区分开。
+> [!claim|step] 论证步骤一　人工智能须通过八项效度检验，方能确立认知模型地位
+> 传统教育心理学理论多以自然语言陈述[[Construct|构念]]关系，难以刻画心智加工的时序机制；将人工智能系统转化为受理论约束的“[[AI as Cognitive Models|虚拟学习者]]”可补足过程细节，但必须依据八项效度标准将其与工程预测工具相区分。
 
-> [!sub-claim] 1. 文字理论说不清学习如何一步步发生
+> [!sub-claim] 1. [[Verbal Theory|自然语言理论]]难以明晰逐刻认知机制与动态累积过程
 
 > [!chain-link] 为什么传统[[Verbal Theory|言语理论]]难以直接导出可[[Falsification|证伪]]过程预测与精准干预
 > - **前提：言语理论停留在定性[[Construct|构念]]与[[Concept Mapping|概念图]]描述**
@@ -167,7 +168,7 @@ issuing_organization: ""
 > [!case] 情绪与学习轨迹：言语框架的机制留白
 > 常见学习情绪理论指出焦虑、厌倦与愉悦会影响课堂投入度与[[Academic Achievement|学业成就]]（Dewaele et al., 2023），但传统文字表述往往未明示评价、情绪调节、注意转移与策略选择在解题过程中逐刻展开的精确序列，也难以解释单次情绪波动如何累积为跨周或跨学期的学习轨迹分化（Lowie & Verspoor, 2022）。
 
-> [!sub-claim] 2. 做教学工具和做认知模型，评判标准完全不同
+> [!sub-claim] 2. 教学应用导向与认知解释导向遵循截然不同的评判标准
 
 > [!tension] 两种 AI 教育研究取向的分化
 > - **教育中的人工智能（AI in Education, AIED）** 侧重开发[[Intelligent Tutoring Systems|智能辅导系统]]与预测分析工具以优化教学支持，评判标准在于预测准确率与教学应用成效；例如[[Knowledge Tracing|知识追踪]]模型仅用于预测下一题作答或安排练习。
@@ -178,7 +179,7 @@ issuing_organization: ""
 >
 > *From static verbal theory to AI as cognitive models in education: verbal cognitive theories are compiled into runnable "virtual learners", evaluated on human-comparable tasks, and subjected to mechanistic tests.*
 
-> [!sub-claim] 3. AI 必须同时满足八项效度标准，不能只看预测准不准
+> [!sub-claim] 3. 认知模型地位的确立须同时满足八项效度判准
 
 > [!feature] 认知模型准入的八项效度标准
 > - **理论基础** 模型架构、容量限制与学习规则须源于明确的心理学或学习科学理论，而非纯粹的数据拟合。
@@ -195,17 +196,17 @@ issuing_organization: ""
 
 ---
 
-> [!claim|step] 论证步骤二　四类 AI 模型各有盲区，解释力取决于理论约束而非模型类别
-> 神经网络、[[Reinforcement Learning|强化学习]]、认知架构和大语言模型各有擅长解释的现象，真正决定模型能否说明学习机制的，是研究者为它施加了哪些理论约束与检验标准。
+> [!claim|step] 论证步骤二　四类模型家族各有设计权衡，解释力取决于理论约束
+> 神经网络、[[Reinforcement Learning|强化学习]]、认知架构与大语言模型各自擅长表征不同的学习现象；决定模型解释价值的根本因素在于所施加的理论约束与检验严格度，与所属算法类别无必然关联。
 
-> [!sub-claim] 1. 越灵活的大模型，内部往往越难看清
+> [!sub-claim] 1. 任务灵活性与机制透明度构成模型设计的核心张力
 
 > [!figure]- 图2：教育心理学中 AI 认知模型的设计空间
 > ![](https://img.mylikemie.icu/sources/Wang_2026_EPR/figures/Wang_2026_EPR_Fig2_Design_Space_AI_Cognitive_Models.jpg)
 >
 > *Design space of AI as cognitive models along learning flexibility/scale (vertical axis) and mechanistic transparency/construct alignment (horizontal axis).*
 
-> [!sub-claim] 2. 四类模型分别适合解释不同学习现象，也各有失效风险
+> [!sub-claim] 2. 四类模型家族在适用现象与失效风险上形成系统分化
 
 > [!row-contrast] 四大 AI 模型家族作为认知模型的比较
 > | 模型家族 | 最佳适用现象 | 内部变量 | 解释优势 | 关键局限与风险 | 优先效度检验（对应标准） |
@@ -215,7 +216,7 @@ issuing_organization: ""
 > | **认知架构（符号／混合）** | [[Cognitive Load Theory\|认知负荷]]与工作记忆限制；注意约束；程序性策略；系统性错误规则；反应时特征 | 显式缓冲／模块；产生式规则；激活与衰减参数 | 高透明度；内置容量限制；可追踪的分步机制与策略切换 | 难以[[Scaling Up\|规模化]]；知识工程负担重；领域特定且泛化有限 | 构念效度（参数对比容量／衰减／干扰特征）；轨迹对齐（反应时与学习曲线）；错误匹配（错误规则）；因果检验（消融缓冲／规则） |
 > | **大语言模型（Large Language Models, LLMs）／基础模型** | 语言介导的学习；解释；对话；反馈；阅读与推理 | 高维激活；注意力模式；[[Emergence\|涌现]]特征；事后可解释挂钩 | 广泛的[[Language Skills\|语言能力]]；适合对行为对齐主张进行压力测试 | 机制不透明；行为匹配不等同于过程匹配；非人失败模式；若不经微调，较少随学习过程持续演化 | 构念效度（可解释性挂钩）；轨迹对齐（受限，须测在线／持续学习变体）；错误匹配（定性模式）；因果检验（干预内部状态与反事实输入） |
 
-> [!sub-claim] 3. 单个模型很难兼顾广度与透明度，混用和加限制才是出路
+> [!sub-claim] 3. 理论约束与混合架构能够兼顾任务广度与机制可读性
 
 > [!case] 神经网络：U 形习得曲线、个性化数学困难与注意瓶颈模拟
 > - **U 形学习轨迹与表征检查** Rumelhart and McClelland (1985) 的过去时态习得模型不仅复现了儿童初始成功、过度泛化再到恢复的 U 形曲线，还允许研究者直接检视规则与例外在权重中的编码方式。
@@ -224,17 +225,17 @@ issuing_organization: ""
 
 > [!case] 强化学习与认知架构：动机形式化、策略成本与充分性检验
 > - **复合奖赏与“刷系统（Gaming the System）”** 教育强化学习将奖赏函数设为正确率与情感／社会成本（愉悦、挫败、自信或求助[[Sense of Shame|羞耻感]]）的复合体。学生利用提示迅速过关的“刷系统”行为可解释为智能体优化了错误设定的短期奖赏（获得提示或即时成功）而偏离长期掌握目标（Baker et al., 2008）；智能体在反复失败后才求助的策略则对应于对认知成本与收益的理性适应（Aleven et al., 2006; Roll et al., 2011）。
-> - **自适应控制思维-理性架构（Adaptive Control of Thought—Rational, [[ACT-R]]）代数解题与理论充分性检验** ACT-R 求解代数题时从陈述性记忆提取公式并执行产生式规则，提取成功率受随时间衰减的激活值控制（Ritter et al., 2007）。若模型只有在显式加入自我监控规则、提取核查或组块化策略后才能复现学生数据，这一结果便构成对原理论缺口的严格充分性证明（Laird et al., 2017）。
+> - **[[ACT-R|自适应控制思维-理性架构]]（Adaptive Control of Thought—Rational, [[ACT-R]]）代数解题与理论充分性检验** ACT-R 求解代数题时从陈述性记忆提取公式并执行产生式规则，提取成功率受随时间衰减的激活值控制（Ritter et al., 2007）。若模型只有在显式加入自我监控规则、提取核查或组块化策略后才能复现学生数据，这一结果便构成对原理论缺口的严格充分性证明（Laird et al., 2017）。
 
 > [!case] 大语言模型：作为行为基准试金石与非人失败对照
 > LLMs 在阅读时间预测（Wilcox et al., 2020）、推理启发式与分步[[Chain-of-Thought Prompting|思维链提示]]（Wei et al., 2022）上展现出与人类分析性推理局部对齐的特征，并因暴露于人类文化语料而出现类似偏差（Dasgupta et al., 2024）。与此同时，LLMs 亦暴露出流利编造（Ji et al., 2023）、长链推理不一致（Dziri et al., 2023）、依赖统计关联缺乏真实理解以及缺乏内在动机与情感等非人失败模式，因此最适合作为双重参照：一方面充当模拟复杂语言教学任务的工具，另一方面充当检验基准，迫使研究者界定真正的机制解释，避免把表面相似误认作心理机制（Frank, 2023）。
 
 ---
 
-> [!claim|step] 论证步骤三　光看内部参数不够，必须靠表征、消融和人类数据三方互证
-> 能看到模型内部参数只是第一步，研究者必须先后检查它内部编码了什么、删掉对应组件后行为是否改变，以及变化轨迹是否贴合真实学生。
+> [!claim|step] 论证步骤三　内部表征、因果消融与人类数据互证构成机制检验管线
+> 内部参数的可观测性仅提供必要条件；确认模型机制的科学有效性，必须依次核查构念编码、验证组件因果作用并对照人类学习轨迹与错误特征。
 
-> [!sub-claim] 1. 先查内部有没有编码，再删掉组件看因果，最后对照人类学习曲线
+> [!sub-claim] 1. 机制评估须贯通表征探测、因果消融与人类过程对齐三项检验
 
 > [!figure]- 图3：使用人类可比任务与学习者数据对 AI 认知模型进行机制评估
 > ![](https://img.mylikemie.icu/sources/Wang_2026_EPR/figures/Wang_2026_EPR_Fig3_Mechanistic_Evaluation_Pipeline.jpg)
@@ -254,10 +255,10 @@ issuing_organization: ""
 
 ---
 
-> [!claim|step] 论证步骤四　进校园前必须防住五类研究陷阱，并守住五条伦理底线
-> 就算模型跑通了验证流程，研究者仍要防住多解性、空标签和数据作弊等陷阱；一旦模型涉及学生情绪与动机，在学校落地时必须为师生保留知情、退出和否决权。
+> [!claim|step] 论证步骤四　认知建模须防范五类方法学陷阱并落实学校伦理护栏
+> 即使模型通过机制验证，仍面临欠识别、空标签与生态失真等方法学风险；当模型涉及学生情绪与动机推断时，校园部署必须确立严格的制度与伦理边界。
 
-> [!sub-claim] 1. 只拟合平均水平或依赖数据捷径，会让模型得出假结论
+> [!sub-claim] 1. 平均化拟合与数据捷径会诱发五类认知建模失效
 
 > [!challenges] 认知模型面临的五类典型失效条件
 > 1. **欠识别（Underidentification）** 多种内部结构截然不同的模型均可同等地拟合同一外显行为数据，单一行为拟合无法锁定真实机制。
@@ -269,7 +270,7 @@ issuing_organization: ""
 > [!warrant] 个人化建模与遗漏变量偏误的纠偏要求
 > 单一平均学习者模型会掩盖群体[[Heterogeneity|异质性]]并放大教育不公（Rose, 2016; Wang & Cheng, 2024）。若模型未纳入语言门槛或文化熟悉度等参数，就可能把外在情境限制误判为学生能力不足（即遗漏变量偏误）。因此，模型应引入容量、先验知识、焦虑敏感度与语言限制等可解释个体差异参数，并与独立外部测评对照验证。
 
-> [!sub-claim] 2. 涉及情绪和动机的模型进校园，必须给教师和学生留出否决权
+> [!sub-claim] 2. 涉敏情感与动机模型入校须保障师生知情、退出与覆核权
 
 > [!feature] 未成年人与学校情境的五项伦理防护要求
 > - **数据最小化** 仅收集特定建模问题所必需的学习者数据，避免默认全量留存敏感个人记录。
@@ -278,7 +279,7 @@ issuing_organization: ""
 > - **人类监督与覆核** 凡是影响学生学习安排的模型判断（如诊断迷思概念或分配练习），都必须向教师说明依据（例如指出具体的典型错误模式），并允许教师随时推翻。
 > - **跨群体公平性验证** 在部署前检验模型在不同背景学生群体中的误差分布，防止平均表现掩盖针对特定人群的系统性失灵。
 
-> [!sub-claim] 3. 未来要补齐元认知、多模态和共同评测基准这六块短板
+> [!sub-claim] 3. 领域成熟亟待推进元认知、多模态与共享现象基准六项议程
 
 > [!pathways] 教育 AI 认知建模的六大前沿方向
 > - **强化 AI 学习者的元认知监控** 构建显式不确定性估计与自我监控模块（如神经网络信心评估输出头或 RL 元级策略），以检验何时求助、切换策略与分配复习时间的理论预测。

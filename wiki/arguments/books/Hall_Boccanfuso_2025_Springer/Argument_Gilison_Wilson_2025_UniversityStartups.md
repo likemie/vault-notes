@@ -31,9 +31,11 @@ related_concepts:
   - "[[Mentorship]]"
   - "[[Professional Judgment]]"
   - "[[Entrepreneur in Residence]]"
+  - "[[Automaticity]]"
   - "[[Online Education]]"
   - "[[Innovation Hub]]"
   - "[[Personalized Learning]]"
+  - "[[Learning Management Systems]]"
   - "[[Data Infrastructure]]"
   - "[[Inquiry-Based Learning]]"
   - "[[Problem Solving]]"
@@ -44,6 +46,7 @@ related_theories:
   - "[[Human Capital Theory]]"
 related_methods:
   - "[[Randomised Controlled Trials]]"
+  - "[[Knowledge Tracing]]"
   - "[[Classroom Observation]]"
   - "[[Discourse Analysis]]"
   - "[[Transcription in Qualitative Research]]"
@@ -68,14 +71,14 @@ sources:
 part_of: "[[Argument_Hall(Ed.)_2025_Springer]]"
 status: draft
 created: 2026-05-29
-updated: 2026-12-08
+updated: 2026-12-12
 subtype: book-chapter
 publication_type: book
 title: "Argument_Gilison_Wilson_2025_UniversityStartups"
 argument_key: "Argument_Gilison_Wilson_2025_UniversityStartups"
 argument_display_title: "University-based startups and entrepreneurship: A practical guide for industry collaboration"
 argument_kind: "book"
-argument_related_count: 45
+argument_related_count: 48
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#ede9fe"
@@ -145,7 +148,7 @@ citation_aliases:
    - **洞察可能颠覆自己产品的技术** 提前了解前沿进展，避免被新技术打个措手不及。
 
 > [!example|notitle]
-> 一家教育科技公司提供面向中小学的数学自适应学习平台。它赞助某大学教育学院的研究，目的是让研究团队验证一种新的知识追踪（Knowledge Tracing）算法是否能更准确地预测学生会在哪些知识点上出错。公司的算盘是：如果算法有效，就把它整合进自己的平台；如果效果一般，至少通过这次合作了解了最前沿的知识追踪技术方向，避免竞争对手抢先。从头到尾，公司的目标都是"为我所用"，而不是"让它独立发展"。
+> 一家教育科技公司提供面向中小学的数学自适应学习平台。它赞助某大学教育学院的研究，目的是让研究团队验证一种新的[[Knowledge Tracing|知识追踪]]（Knowledge Tracing）算法是否能更准确地预测学生会在哪些知识点上出错。公司的算盘是：如果算法有效，就把它整合进自己的平台；如果效果一般，至少通过这次合作了解了最前沿的知识追踪技术方向，避免竞争对手抢先。从头到尾，公司的目标都是"为我所用"，而不是"让它独立发展"。
 
 ---
 
@@ -285,7 +288,7 @@ citation_aliases:
 23. 产业发起的挑战竞赛（challenge competitions）和黑客马拉松（hackathons）有其价值，但不在催生衍生企业方面(p.148)。这类活动（企业发布一个真实问题，学生和教师组队在限定时间内提出解决方案）对参与者的学习和职业发展很有帮助。学生获得了"用所学解决真实问题"的体验，企业可以借此发现潜在招聘对象。但它们不是催生初创企业的有效方式，因为：48 小时的黑客马拉松产出的只是一个演示原型（demo），距离一个可作为公司基础的、经过验证的产品有数年之遥；获胜团队通常没有意愿、资源和商业知识去把原型变成生意。
 
 > [!example|notitle]
-> 一家教育科技公司举办了一场"AI + 教育公平"黑客马拉松，60 支队伍在周末开发了各种原型，从 AI 手语翻译器到自动化的大学申请助学金匹配系统。其中一支获胜队伍由三位计算机科学研究生组成，他们的项目是"用自然语言处理（Natural Language Processing, NLP）分析教科书中的性别偏见"。展示很精彩，但周一下午三人各自回到实验室写论文，这只是一个课程外的有趣活动，不是他们人生计划的转折点。而真正有可能围绕这个方向创业的，是那个已经在这个领域做了四年研究、积累了语料库和算法的语言学博士生，但她没有参加黑客马拉松，因为她在赶论文截稿日期。黑客马拉松的参与者画像与潜在创业者画像之间存在错位。
+> 一家教育科技公司举办了一场"AI + 教育公平"黑客马拉松，60 支队伍在周末开发了各种原型，从 AI 手语翻译器到[[Automaticity|自动化]]的大学申请助学金匹配系统。其中一支获胜队伍由三位计算机科学研究生组成，他们的项目是"用自然语言处理（Natural Language Processing, NLP）分析教科书中的性别偏见"。展示很精彩，但周一下午三人各自回到实验室写论文，这只是一个课程外的有趣活动，不是他们人生计划的转折点。而真正有可能围绕这个方向创业的，是那个已经在这个领域做了四年研究、积累了语料库和算法的语言学博士生，但她没有参加黑客马拉松，因为她在赶论文截稿日期。黑客马拉松的参与者画像与潜在创业者画像之间存在错位。
 
 ---
 
@@ -337,7 +340,7 @@ citation_aliases:
 32. SSLEEC 最成功的衍生企业案例是 Soraa Laser Diode（SLD Inc.），这家公司后来于 2020 年被日本京瓷公司（Kyocera）收购(p.150)。虽然原文没有详细描述 SLD 的发展历程，但案例的关键意义在于：它证明了在"IP 归大学、企业有优先许可权"的制度安排下，衍生企业能够成功地独立发展、获得外部融资、并最终通过收购实现退出，整个过程不受任何一家会员企业的约束。
 
 > [!example|notitle]
-> 将这个模式迁移到教育领域。一所师范大学的教育学院设立了"学习科学与技术[[Innovation Hub\|创新中心]]"，聚焦"AI 驱动的[[Personalized Learning|个性化学习]]"这一垂直领域。六家企业成为创始会员：一家大型 K-12 教育出版集团、一家教育科技公司、一家学习管理系统（Learning Management System, LMS）提供商、一家为学校提供[[Data Infrastructure\|数据基础设施]]的科技公司、一家专注教育领域的 VC 基金，以及一家非营利教育研究机构。每家每年缴纳 15 万美元会费，共同资助中心内五个研究方向的早期探索性研究。
+> 将这个模式迁移到教育领域。一所师范大学的教育学院设立了"学习科学与技术[[Innovation Hub\|创新中心]]"，聚焦"AI 驱动的[[Personalized Learning|个性化学习]]"这一垂直领域。六家企业成为创始会员：一家大型 K-12 教育出版集团、一家教育科技公司、一家[[Learning Management Systems|学习管理系统]]（Learning Management System, LMS）提供商、一家为学校提供[[Data Infrastructure\|数据基础设施]]的科技公司、一家专注教育领域的 VC 基金，以及一家非营利教育研究机构。每家每年缴纳 15 万美元会费，共同资助中心内五个研究方向的早期探索性研究。
 >
 > 第二年会费缴纳时，有两家企业表示犹豫，第一年没看到什么"能用的东西"。这时，LMS 提供商的代表——三个月前因项目需要被派驻中心工作了四周——站了出来："我跟那个做'AI [[Inquiry-Based Learning\|探究式学习]]支架'的项目组一起待了一个月。他们现在的原型在实验室环境下可以让中学生在科学探究任务中的提问质量提高 40%。当然这离产品还很远，但我现在非常清楚地知道三年后我们的 LMS 需要什么样的 AI 探究支架，因为我们现有的产品在这个维度上基本是零。15 万会员费换一个未来产品的清晰路线图，我觉得值。"犹豫的企业最终续了费。当一个产业伙伴深度参与研究过程以至于变成了"内部代言人"时，联盟获得了可持续发展的动力（参见 pp.150-151）。
 

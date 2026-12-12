@@ -8,7 +8,7 @@ aliases:
 summary: "个体关于‘如何执行任务、运用技能与操作算法’的行动化知识表征；在认知架构中通过产生式规则实现自动化编译以释放工作记忆；元分析因果证据证实，认识论认知干预能大幅促进论证与概念理解，但对程序性知识操作（d = 0.140，不显著）不产生直接促进，确立了认识论认知的任务效能边界。"
 type: concept
 domain: "educational-psychology"
-related_count: 24
+related_count: 29
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -17,9 +17,11 @@ tags:
   - cognitive-psychology
   - epistemic-cognition
 related_concepts:
+  - "[[Automaticity]]"
   - "[[Epistemology]]"
   - "[[Metacognition]]"
   - "[[Epistemological Beliefs]]"
+  - "[[Theoretical Knowledge]]"
   - "[[Procedural Skill]]"
   - "[[Concept Mapping]]"
   - "[[Working Memory]]"
@@ -28,13 +30,16 @@ related_concepts:
   - "[[Epistemic Cognition]]"
   - "[[Heterogeneity]]"
   - "[[Academic Achievement]]"
+  - "[[Subject Didactics]]"
   - "[[Higher-Order Thinking Skills]]"
   - "[[Wicked Problem]]"
   - "[[Rote Learning]]"
   - "[[Scaffolding]]"
+  - "[[Emergence]]"
   - "[[Variable]]"
   - "[[Dependent Variable]]"
   - "[[Construct]]"
+  - "[[Direct Instruction]]"
 related_theories:
   - "[[Women's Ways of Knowing]]"
 related_methods:
@@ -48,13 +53,13 @@ related_persons:
   - "[[Gilbert Ryle]]"
 confidence: high
 created: 2026-08-15
-updated: 2026-12-07
+updated: 2026-12-12
 ---
 
 ---
 
 > [!def] Procedural Knowledge
-> 程序性知识（Procedural Knowledge，通常对应“知道如何做”或“knowing how”）是指个体在心智中表征的关于执行特定动作序列、运用技能、遵循操作规程及运算算法的知识体系。在认知心理学与学习科学架构中，程序性知识以“条件-行动”的产生式规则（production rules）形式储存，经由反复练习从陈述性表征编译为自动化操作；而在[[Women's Ways of Knowing\|女性认知方式]]等[[Epistemology\|认识论]]发展模型中，程序性认知特指个体超越主观直觉、系统借助客观方法或共情规程进行证据确证与知识评估的高阶阶段。[[Argument_Hofer_1997_RER\|(Hofer & Pintrich, 1997, p. 95)]]; [[Argument_Cartiff_2021_JEP\|(Cartiff et al., 2021, pp. 488, 492)]]
+> 程序性知识（Procedural Knowledge，通常对应“知道如何做”或“knowing how”）是指个体在心智中表征的关于执行特定动作序列、运用技能、遵循操作规程及运算算法的知识体系。在认知心理学与学习科学架构中，程序性知识以“条件-行动”的产生式规则（production rules）形式储存，经由反复练习从陈述性表征编译为[[Automaticity|自动化]]操作；而在[[Women's Ways of Knowing\|女性认知方式]]等[[Epistemology\|认识论]]发展模型中，程序性认知特指个体超越主观直觉、系统借助客观方法或共情规程进行证据确证与知识评估的高阶阶段。[[Argument_Hofer_1997_RER\|(Hofer & Pintrich, 1997, p. 95)]]; [[Argument_Cartiff_2021_JEP\|(Cartiff et al., 2021, pp. 488, 492)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 表征从目标意图到具体动作执行的操作规程与规则系统，体现知识在任务情境中的动态执行性。
@@ -63,7 +68,7 @@ updated: 2026-12-07
 
 > [!boundary]- 概念边界
 > - 不等于 **陈述性知识（Declarative Knowledge）** — 陈述性知识是关于事实、定义和命题的“知道是什么（knowing that）”，具有静态、可语言明确表述的特征；程序性知识则是关于规则执行与技能运用的“知道怎么做（knowing how）”，高度情境化且常伴随自动化。
-> - 不等于 **概念性知识（Conceptual Knowledge）** — 概念性知识关注概念之间的系统关系、分类框架与底层原理（“知道为什么”）；个体可以熟练运用某种数学计算规程（程序性知识），却完全不理解该算法背后的数学原理（概念性知识匮乏）。
+> - 不等于 **[[Theoretical Knowledge|概念性知识]]（Conceptual Knowledge）** — 概念性知识关注概念之间的系统关系、分类框架与底层原理（“知道为什么”）；个体可以熟练运用某种数学计算规程（程序性知识），却完全不理解该算法背后的数学原理（概念性知识匮乏）。
 > - 与 **[[Procedural Skill\|程序性技能]]（Procedural Skill）** 的关系 — 程序性知识是心智层面的规则表征与操作方案，而程序性技能是该知识在物理动作或思维任务中外显化、自动化操作的表现形态。
 
 ---
@@ -114,7 +119,7 @@ updated: 2026-12-07
 > |---|---|---|---|
 > | **程序编译自动化** | 陈述性知识经由练习编译为产生式规则，实现工作记忆资源的经济化释放 | 认知技能形成、动作与计算熟练度训练 | Anderson, J. R. |
 > | **认识论效能边界** | 认识论干预显著促进高阶论证与概念转变，但对纯粹程序操作与常规计算无效 | 教育干预设计、多层次考试评价解析 | Cartiff et al. |
-> | **双向迭代互构** | 程序性知识与概念性知识在发展过程中呈现双向促进与螺旋上升的动态互动 | 数理学科教学论、概念转变与解题实践 | Rittle-Johnson et al. |
+> | **双向迭代互构** | 程序性知识与概念性知识在发展过程中呈现双向促进与螺旋上升的动态互动 | 数理[[Subject Didactics\|学科教学论]]、概念转变与解题实践 | Rittle-Johnson et al. |
 
 ---
 
@@ -139,7 +144,7 @@ updated: 2026-12-07
 > > 在数学与科学教学中，究竟应先教算理（概念优先）还是先练算法（程序优先）存在长期的教育学争议。
 > >
 > > - **概念优先倡导者** 认为缺乏概念理解的程序练习沦为[[Rote Learning\|死记硬背]]，无法形成长久知识留存。
-> > - **程序优先倡导者** 认为低龄学生抽象思维尚未发育成熟，先掌握固定程序能为后续概念领悟提供不可或缺的直觉[[Scaffolding\|脚手架]]；在科学教育领域，[[Argument_Zhang_2022_EPR\|L. Zhang et al. (2022)]] 亦主张科学调查技能与程序不会在探究活动中自动涌现，必须先经显性直接教授再在指导或开放情境中充分练习。
+> > - **程序优先倡导者** 认为低龄学生抽象思维尚未发育成熟，先掌握固定程序能为后续概念领悟提供不可或缺的直觉[[Scaffolding\|脚手架]]；在科学教育领域，[[Argument_Zhang_2022_EPR\|L. Zhang et al. (2022)]] 亦主张科学调查技能与程序不会在探究活动中自动[[Emergence|涌现]]，必须先经显性直接教授再在指导或开放情境中充分练习。
 
 ---
 
@@ -166,4 +171,4 @@ updated: 2026-12-07
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Hofer_1997_RER\|Hofer and Pintrich (1997)]] — 梳理 Belenky et al.（1986）的[[Women's Ways of Knowing\|女性认知方式]]模型，解析程序性[[Epistemology\|认识论]]阶段中分离型与连结型认知在证据评估中的机制。
 > - [[Argument_Cartiff_2021_JEP\|Cartiff et al. (2021)]] — [[Epistemic Cognition\|认识论认知]]因果干预[[Meta-analysis\|元分析]]，在[[Academic Achievement\|学业成就]]类型调节分析中实证揭示认识论干预对高阶论证和概念知识的显著促进，以及对程序性知识任务的效能脱节，确立了[[Construct\|构念]]的作用边界。
-> - [[Argument_Zhang_2022_EPR|L. Zhang et al. (2022)]] — 批评科学教育标准假设程序技能会在探究中自动涌现，论证特定领域的调查程序必须先经显性直接讲授并结合概念知识进行练习。
+> - [[Argument_Zhang_2022_EPR|L. Zhang et al. (2022)]] — 批评科学教育标准假设程序技能会在探究中自动涌现，论证特定领域的调查程序必须先经显性[[Direct Instruction|直接讲授]]并结合概念知识进行练习。

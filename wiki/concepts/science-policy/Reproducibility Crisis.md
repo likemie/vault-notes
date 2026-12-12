@@ -8,10 +8,10 @@ aliases:
 summary: "2010年代以来在心理学、生物医学、实验经济学及社会科学中集中爆发的已发表经典研究无法被独立复现的方法论危机；在科学学与国家科技政策视阈下，危机根源于学术出版激励偏倚、统计自由度滥用与生成-核验成本脱节，不仅动摇了科学的内在认知权威，更推动了开放科学与‘金标准科学’评价制度的重塑。"
 type: concept
 domain: "science-policy"
-related_count: 39
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 40
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 tags:
   - concept/science-policy
   - theme/research-integrity
@@ -25,6 +25,7 @@ related_concepts:
   - "[[Chain of Evidence]]"
   - "[[Document]]"
   - "[[Cognitive Authority]]"
+  - "[[Automaticity]]"
   - "[[Generative Artificial Intelligence]]"
   - "[[Falsification]]"
   - "[[Paradigm]]"
@@ -66,7 +67,7 @@ related_persons:
 confidence: high
 status: active
 created: 2026-10-05
-updated: 2026-12-08
+updated: 2026-12-12
 ---
 
 ---
@@ -85,7 +86,7 @@ updated: 2026-12-08
 > *The "reproducibility crisis" widely debated within academia weakened the cognitive authority of certain fields... The Executive Order "Restoring Gold Standard Science" essentially serves as a "contractual tool." Under the rubric of reproducibility, transparency, and procedural objectivity, it strengthens administrative verifiability and reshapes the legitimacy foundation of science.*
 
 > [!citation-card] 生成与核验不对称：人工智能时代的文献污染风险
-> 科学界长期重发现轻核验，确认他人工作的研究几乎无法获得经费和学术声望，导致手工核验能力严重落后于每年数百万篇的科研成果产出。生成式 AI 的爆发进一步降低了提出假说和成果产出的边际成本；若底层科研文献本身充满未被复现的假阳性与错误结论，AI 模型将系统性放大并向下游传递虚假结论。解决可重复性危机必须将数据共享、完整方法学记录与自动化验证平台作为联邦科研资助的前置条件。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 64–65)]]
+> 科学界长期重发现轻核验，确认他人工作的研究几乎无法获得经费和学术声望，导致手工核验能力严重落后于每年数百万篇的科研成果产出。生成式 AI 的爆发进一步降低了提出假说和成果产出的边际成本；若底层科研文献本身充满未被复现的假阳性与错误结论，AI 模型将系统性放大并向下游传递虚假结论。解决可重复性危机必须将数据共享、完整方法学记录与[[Automaticity|自动化]]验证平台作为联邦科研资助的前置条件。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 64–65)]]
 >
 > *Today, verifying others' work carries little funding or glory. [[Generative Artificial Intelligence|Generative AI]] makes plausible-sounding findings vastly cheaper to produce. If trained on a literature riddled with non-reproducible claims, AI will propagate and magnify errors at scale. Reproducibility, open data, and machine-readable protocols must become foundational infrastructure.*
 

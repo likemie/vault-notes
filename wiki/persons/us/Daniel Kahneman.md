@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 15
+person_related_count: 17
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -25,11 +25,13 @@ tags:
   - dual-process
 related_concepts:
   - "[[Cognitive Bias]]"
+  - "[[Automaticity]]"
   - "[[Business as Usual]]"
   - "[[Professional Judgment]]"
   - "[[Evidence-Based Education]]"
   - "[[Formative Assessment]]"
   - "[[Teacher Expertise]]"
+  - "[[Dual-System Model]]"
 related_theories:
   - "[[Bounded Rationality]]"
   - "[[Hot Hand Fallacy]]"
@@ -48,7 +50,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-12
 ---
 
 ---
@@ -65,7 +67,7 @@ updated: 2026-12-08
 > - **1970s–1980s** 与阿莫斯·特沃斯基、保罗·斯洛维奇（Paul Slovic）等人开展实验室判断与决策研究，提出代表性启发式、保守主义等认知偏误与前景理论。[[Argument_Hattie_Hamilton_2020_AsGoodAsGold|(Hattie & Hamilton, 2020a, pp. 6, 9)]]
 > - **1993** 加入普林斯顿大学，任心理学与公共事务教授直至荣休。
 > - **2002** 因将心理学洞见引入经济学不确定性决策研究而获颁诺贝尔经济学奖。
-> - **2011** 出版面向公众与跨学科读者的代表作 *Thinking, Fast and Slow*，系统阐述自动化快思考（系统一）与刻意反思慢思考（系统二）的区分；2013 年获颁美国总统自由勋章。[[Argument_Hattie_Hamilton_2020_AsGoodAsGold|(Hattie & Hamilton, 2020a, p. 14)]]
+> - **2011** 出版面向公众与跨学科读者的代表作 *Thinking, Fast and Slow*，系统阐述[[Automaticity|自动化]]快思考（系统一）与刻意反思慢思考（系统二）的区分；2013 年获颁美国总统自由勋章。[[Argument_Hattie_Hamilton_2020_AsGoodAsGold|(Hattie & Hamilton, 2020a, p. 14)]]
 > - **2024** 逝世，享年 90 岁。
 
 ---
@@ -108,5 +110,5 @@ updated: 2026-12-08
 > |:-----|:-----|:-----|
 > | [[Cognitive Bias]] | 概念 | 共同创立启发式与认知偏误实证研究传统，揭示保守主义、聚类错觉等心理机制。 |
 > | [[Formative Assessment]] | 概念 | 其在教育研究中与形成性评价、学习分类法一同被纳入[[Teacher Expertise\|教师专业素养]]理论清单。 |
-> | [[Bounded Rationality]] | 理论 | 通过实验室决策实验与双系统模型为有限理性理论提供微观心理机制支撑。 |
+> | [[Bounded Rationality]] | 理论 | 通过实验室决策实验与[[Dual-System Model\|双系统模型]]为有限理性理论提供微观心理机制支撑。 |
 > | [[Hot Hand Fallacy]] | 理论 | 其小数定律与代表性启发式研究构成热手谬误争议的核心理论基础。 |

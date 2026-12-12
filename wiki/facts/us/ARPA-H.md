@@ -10,7 +10,7 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 20
+fact_related_count: 22
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dcfce7"
@@ -37,6 +37,7 @@ related_concepts:
   - "[[Contract Research Organization]]"
   - "[[Research Impact]]"
   - "[[Other Transaction Authority]]"
+  - "[[Automaticity]]"
   - "[[DARPA Model]]"
   - "[[Focused Research Organization]]"
 related_theories: []
@@ -50,12 +51,13 @@ related_facts:
   - "[[National Institutes of Health]]"
   - "[[ARPANET]]"
   - "[[ARPA-E]]"
+  - "[[Recommendation-Based Graduate Admission System]]"
 related_arguments:
   - "[[Argument_Kratsios_2026_OSTP]]"
 confidence: high
 status: active
 created: 2026-10-07
-updated: 2026-11-14
+updated: 2026-12-12
 ---
 
 ---
@@ -82,7 +84,7 @@ updated: 2026-11-14
 > [!actor-grid] 组织治理与执行架构
 > - **领导与决策层（Directorate）** 局长直接向美国卫生与公众服务部部长汇报，在人事聘任、项目立项与合同签署上享有独立于常规公务员体制的法定特别权力。
 > - **全权项目经理（Program Managers, PMs）** 实行 3–5 年轮换聘期，直接遴选具备深厚工业工程与前沿学术背景的领军人才，赋予其设定项目里程碑、动态调配资金及随时终止不达标团队的绝对自主权。
-> - **三大分布式[[Innovation Hub|创新枢纽]]（[[ARPANET]]-H）** 设立“客户体验枢纽”（达拉斯）、“投资者催化枢纽”（剑桥）与“利益相关者运营枢纽”（华盛顿特区），确保研究成果直接对接患者真实需求与风险投资。
+> - **三大分布式[[Innovation Hub|创新枢纽]]（[[ARPANET]]-H）** 设立“客户体验枢纽”（达拉斯）、“投资者催化枢纽”（剑桥）与“利益相关者运营枢纽”（华盛顿特区），确[[Recommendation-Based Graduate Admission System|保研]]究成果直接对接患者真实需求与风险投资。
 > - **外部攻坚联合体（Performers）** 打破单一高校界限，跨界吸纳大学单 PI 实验室、医疗器械初创企业、[[Contract Research Organization|合同研究组织]]（CRO）与国家实验室组成任务攻关团队。
 
 > [!pathways] 敏捷业务运行机制
@@ -96,7 +98,7 @@ updated: 2026-11-14
 > - **健康转化（Health Science Futures）** 聚焦从根本上重塑疾病机理的前沿平台工具，攻关合成生物学生物反应器、全组织空间多组学图谱与基因编辑体内递送载体。
 > - **可扩展解决方案（Scalable Solutions）** 攻坚极端低成本的普惠医疗制造工艺，如便携式即时分子诊断仪与模块化快速疫苗灌装线。
 > - **主动健康（Proactive Health）** 开发预测性健康监测与自体免疫保护技术，在疾病临床表征出现前构建预防性生物屏障。
-> - **坚韧系统（Resilient Systems）** 针对重大突发公共卫生危机与供应链中断，研发抗毁性医疗物联网、自动化手术机器人与泛耐药菌噬菌体库。
+> - **坚韧系统（Resilient Systems）** 针对重大突发公共卫生危机与供应链中断，研发抗毁性医疗物联网、[[Automaticity|自动化]]手术机器人与泛耐药菌噬菌体库。
 
 > [!citation-card] 核心法定使命宣言
 > [[DARPA|ARPA]]-H 致力于通过加速革命性医学与健康突破，为全美乃至全人类攻克最棘手、最具破坏性的重大疾病，将看似不可思议的科幻构想转化为不可或缺的普惠临床现实。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, p. 21)]]

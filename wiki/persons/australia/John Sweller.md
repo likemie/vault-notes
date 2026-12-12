@@ -8,10 +8,10 @@ cssclasses:
   - person-page
 nationality: australia
 person_region: "australia"
-person_related_count: 38
-person_related_level: 3
-person_related_stars: "💎"
-person_related_color: "#ede9fe"
+person_related_count: 41
+person_related_level: 4
+person_related_stars: "💎⭐"
+person_related_color: "#fce7f3"
 born: "1946"
 died: ""
 lifespan: "1946–至今"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Problem Solving]]"
   - "[[Initial Teacher Training]]"
   - "[[Document]]"
+  - "[[Automaticity]]"
   - "[[Expertise Reversal Effect]]"
   - "[[Evidence Standards]]"
   - "[[Policy Network]]"
@@ -40,6 +41,7 @@ related_concepts:
   - "[[Worked Examples]]"
   - "[[Evidence-Based Education]]"
   - "[[Progressive Education]]"
+  - "[[Instructional Psychology]]"
   - "[[Control of Variables Strategy]]"
   - "[[Scientific Reasoning]]"
   - "[[Teacher Qualifications]]"
@@ -52,6 +54,7 @@ related_methods:
   - "[[Meta-analysis]]"
   - "[[Design-Based Research]]"
 related_persons:
+  - "[[Paul A. Kirschner]]"
   - "[[Richard E. Mayer]]"
   - "[[Ton de Jong]]"
   - "[[Cindy E. Hmelo-Silver]]"
@@ -67,7 +70,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-16
-updated: 2026-12-07
+updated: 2026-12-12
 ---
 
 ---
@@ -88,7 +91,7 @@ updated: 2026-12-07
 > - **1972** 于阿德莱德大学（University of Adelaide）获得心理学博士学位，随后进入新南威尔士大学任教，长期从事人类[[Problem Solving\|问题解决]]与认知加工机制研究。
 > - **1988** 在《认知科学》（*Cognitive Science*）发表奠基性论文《问题解决中的认知负荷：对教学设计的影响》，正式提出[[Cognitive Load Theory\|认知负荷理论]]，开启教学设计从[[Behaviorism|行为主义]]向认知心理学的大转向。
 > - **1998** 与 Jeroen van Merriënboer 及 Fred Paas 合作发表《认知架构与教学设计》，系统确立内在认知负荷、外在认知负荷与关联认知负荷的三维分类模型。
-> - **2006** 与 Paul A. Kirschner 及 Richard E. Clark 联合发表重磅争议性论文《为什么教学中极简指导行不通》，系统批驳[[Constructivist Paradigm\|建构主义]]、[[Discovery Learning\|发现学习]]、问题导向学习与[[Inquiry-Based Learning\|探究式教学]]，引爆学习科学界长达数十年的国际大论战。
+> - **2006** 与 [[Paul A. Kirschner]] 及 Richard E. Clark 联合发表重磅争议性论文《为什么教学中极简指导行不通》，系统批驳[[Constructivist Paradigm\|建构主义]]、[[Discovery Learning\|发现学习]]、问题导向学习与[[Inquiry-Based Learning\|探究式教学]]，引爆学习科学界长达数十年的国际大论战。
 > - **2011** 结合 David C. Geary 的进化心理学观点，出版专著《认知负荷理论》，系统提出生物初级与生物次级知识区分，为其支持[[Direct Instruction\|直接教学]]、反对自然主义自主探究奠定进化理论基础。
 > - **2021** 受澳大利亚保守派智库独立研究中心（[[Centre for Independent Studies]], CIS）资助发表政策分析报告《为什么探究式学习有害学生学习》（*Why inquiry-based approaches harm students' learning*），为主张回归显性直接教学提供政策弹药。
 > - **2022** 与张莉（Li Zhang）、Paul A. Kirschner 及 William W. Cobern 联合发表论文《科学教育政策中的实证危机》（*There is an Evidence Crisis in Science Educational Policy*），公开斥责各国课程标准倡导科学探究是无视关键实证事实，直接引发由 [[Argument_DeJong_2023_ERR\|De Jong et al. (2023)]] 牵头的全球学习科学学者集体反驳。
@@ -99,7 +102,7 @@ updated: 2026-12-07
 > [!thought-timeline] 思想发展
 > - **1980–1990 年代 — 认知架构与样例效应奠基阶段** 聚焦人类解题过程中的认知资源配置，发现传统的手段—目的分析（Means-Ends Analysis）会耗尽[[Working Memory\|工作记忆]]并妨碍图式形成，进而确立以无目标效应（Goal-Free Effect）和工作样例效应（Worked Example Effect）为核心的早期认知负荷框架。
 >   - **代表著作** *Cognitive load during [[Problem Solving]]: Effects on learning* (1988); *Cognitive architecture and instructional design* (1998).
->   - **关键概念／方法** [[Cognitive Load Theory\|认知负荷理论]]、[[Working Memory\|工作记忆]]受限、图式建构与自动化、样例效应。
+>   - **关键概念／方法** [[Cognitive Load Theory\|认知负荷理论]]、[[Working Memory\|工作记忆]]受限、图式建构与[[Automaticity|自动化]]、样例效应。
 >   - **阶段转向** 从纯粹实验认知心理学的问题解决转向系统指导微观教学设计。
 > - **2000–2010 年代 — 进化认知整合与最小指导批判阶段** 引入进化心理学视角，将知识区分为无需正规教学的生物初级知识（如母语口语与面孔识别）与必须依赖显性教学的生物次级知识（如科学、数学与读写）。发起针对极简指导教学的全面批判。
 >   - **代表著作** *Why minimal guidance during instruction does not work: An analysis of the failure of constructivist, discovery, problem-based, experiential, and inquiry-based teaching* (2006); *Cognitive Load Theory* (2011, 与 P. Ayres & S. Kalyuga 合著).
@@ -140,7 +143,7 @@ updated: 2026-12-07
 ---
 
 > [!citation-card] 学习科学与教学设计界对 Sweller 理论贡献的历史定性
-> Sweller 提出的[[Cognitive Load Theory\|认知负荷理论]]被公认为 20 世纪下半叶最具实证影响力的教学心理学理论之一，它首次将严密的认知架构参数系统引入微观教学程序的设计之中。[[Argument_DeJong_2023_ERR\|(De Jong et al., 2023, p. 1)]]
+> Sweller 提出的[[Cognitive Load Theory\|认知负荷理论]]被公认为 20 世纪下半叶最具实证影响力的[[Instructional Psychology|教学心理学]]理论之一，它首次将严密的认知架构参数系统引入微观教学程序的设计之中。[[Argument_DeJong_2023_ERR\|(De Jong et al., 2023, p. 1)]]
 >
 > *Cognitive Load Theory, originated by John Sweller, has exerted a profound influence on instructional design research by grounding pedagogy in the structural limitations of [[Working Memory]].*
 

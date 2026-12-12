@@ -11,7 +11,7 @@ title: "Argument_Wang_Barabasi_2021_Cambridge_Unit09"
 argument_key: "Argument_Wang_Barabasi_2021_Cambridge_Unit09"
 argument_display_title: "The Science of Science"
 argument_kind: "book-chapter"
-argument_related_count: 44
+argument_related_count: 45
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#fef3c7"
@@ -47,6 +47,7 @@ related_concepts:
   - "[[Null Hypothesis]]"
   - "[[Ultimate Impact]]"
   - "[[Generative Artificial Intelligence]]"
+  - "[[Automaticity]]"
   - "[[Citation Prediction Envelope]]"
   - "[[Initial Attractiveness]]"
   - "[[Champ]]"
@@ -84,7 +85,7 @@ sources:
 part_of: "[[Argument_Wang_Barabasi_2021_Cambridge]]"
 status: active
 created: "2026-10-31"
-updated: 2026-11-15
+updated: 2026-12-12
 ---
 
 ---
@@ -380,7 +381,7 @@ updated: 2026-11-15
 > | **人工智能（Computer Science, [[Generative Artificial Intelligence\|Artificial Intelligence]]）** | 16.77 | 4,690 |
 > | **行为科学（Behavioral Sciences）** | 16.95 | 3,426 |
 > | **分析化学（Chemistry, Analytical）** | 15.04 | 14,446 |
-> | **自动化与控制系统（Engineering, Automation & Control Systems）** | 12.91 | 3,449 |
+> | **[[Automaticity\|自动化]]与控制系统（Engineering, Automation & Control Systems）** | 12.91 | 3,449 |
 > | **综合农业科学（Agriculture, Multidisciplinary）** | 12.07 | 2,803 |
 > | **信息系统（Computer Science, Information Systems）** | 11.58 | 4,633 |
 > | **统计学与概率论（Mathematics, Statistics & Probability）** | 9.04 | 4,922 |

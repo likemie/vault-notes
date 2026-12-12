@@ -8,7 +8,7 @@ aliases:
 summary: "用于伞状综述与二阶元分析中量化、探索与可视化初级研究重叠的图形表征工具，基于校正覆盖面积（CCA）矩阵生成结构化热力图与成对重叠诊断"
 type: instrument
 instrument_type: rubric
-instrument_related_count: 12
+instrument_related_count: 13
 instrument_related_level: 1
 instrument_related_stars: "⭐"
 instrument_related_color: "#ffedd5"
@@ -36,6 +36,7 @@ tags:
 related_concepts:
   - "[[Primary and Secondary Documents]]"
   - "[[Document]]"
+  - "[[Automaticity]]"
   - "[[Chain of Evidence]]"
   - "[[Internal Validity]]"
 related_theories: []
@@ -55,7 +56,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-08-25
-updated: 2026-12-06
+updated: 2026-12-12
 ---
 
 ---
@@ -83,7 +84,7 @@ updated: 2026-12-06
 > [!proc] GROOVE 工具四步操作规程
 > 1. **提取与清洗[[Primary and Secondary Documents\|初级文献]]清单** 逐篇提取所有初筛纳入的一阶[[Meta-analysis\|元分析]]所引用的全部初级研究参考文献，标准化著者姓名与发表年份，消除格式异构。
 > 2. **构建二元交叉引用矩阵（Citation Matrix）** 建立 $r$ 行（不重复初级研究）$\times$ $c$ 列（一阶元分析）的电子表格，填入 0 与 1（或打勾标记），统计总勾选数 $N$。
-> 3. **运行 GROOVE 自动化宏程序** 启动 GROOVE 工具，自动计算整体 $CCA$ 与所有成对组合的 $CCA_{ij}$ 指数，并生成四色重叠热力图。
+> 3. **运行 GROOVE [[Automaticity|自动化]]宏程序** 启动 GROOVE 工具，自动计算整体 $CCA$ 与所有成对组合的 $CCA_{ij}$ 指数，并生成四色重叠热力图。
 > 4. **执行重叠剔除与[[Chain of Evidence\|证据链]]合规化** 对成对或总体 $CCA > 10\%$ 的高重叠元分析实施逐一剔除，直至剩余数据集满足抽样独立性标准（[[Argument_Unal_2026_JECR\|Ünal et al., 2026]]）。
 
 ---

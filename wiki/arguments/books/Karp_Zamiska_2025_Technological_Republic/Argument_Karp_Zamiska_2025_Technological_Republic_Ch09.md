@@ -11,7 +11,7 @@ title: "Argument_Karp_Zamiska_2025_Technological_Republic_Ch09"
 argument_key: "Argument_Karp_Zamiska_2025_Technological_Republic_Ch09"
 argument_display_title: "“Lost in Toyland”"
 argument_kind: "book-chapter"
-argument_related_count: 27
+argument_related_count: 29
 argument_related_level: 2
 argument_related_stars: "⭐⭐"
 argument_related_color: "#fef3c7"
@@ -47,8 +47,10 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Emergence]]"
   - "[[Buen Vivir]]"
+  - "[[Automaticity]]"
   - "[[Total Factor Productivity]]"
   - "[[Cultural Capital]]"
+  - "[[Student Attitude]]"
   - "[[Problem Solving]]"
   - "[[Technological Agnosticism]]"
 related_persons:
@@ -67,7 +69,7 @@ related_theories:
 confidence: high
 status: draft
 created: 2026-10-08
-updated: 2026-11-15
+updated: 2026-12-12
 ---
 ---
 
@@ -152,7 +154,7 @@ updated: 2026-11-15
 >
 > - **物理科学与国家战略工程** [[Manhattan Project|曼哈顿工程]]、阿波罗登月计划、[[ARPANET]]，拓展人类物理与算力生存边界
 > - **底层协议与计算平台** 万维网、个人操作系统、去中心化网络架构与核心编译器
-> - **实质生产率与工业系统** 工业自动化、科学计算、企业级复杂系统协同与[[Total Factor Productivity|全要素生产率]]提升
+> - **实质生产率与工业系统** 工业[[Automaticity|自动化]]、科学计算、企业级复杂系统协同与[[Total Factor Productivity|全要素生产率]]提升
 > - **微观生活便利优化** 一键叫车、餐饮外卖、日用品即时配送与短租预订
 > - **无生命商业拼贴与派生** 换皮游戏、塑料玩具线上分销、滤镜社交与屏幕注意力套利
 
@@ -212,7 +214,7 @@ updated: 2026-11-15
 > | **特权合法性来源** | 家族出身、世代继承的社会财富与固定阶层地位 | 名校文凭、标准化考试成绩与代码编程智力天赋 |
 > | **经济与[[Cultural Capital\|文化资本]]** | 拥有与之匹配的巨额银行账户与实体资产 | 拥有顶尖文化与审美资质，但仅有相对微薄的薪资收入（p. 107） |
 > | **技术研发导向** | 投身国家治理、[[Manhattan Project\|曼哈顿工程]]与冷战大战略公共工程 | 沉溺于开发[[Lifestyle Technology\|生活方式科技]]以消除生活微观摩擦（pp. 107–108） |
-> | **对国家责任态度** | 视维护国家体制与文明领导权为天职 | 借口体制不公而陷入政治冷漠，退避至微观消费代码构建 |
+> | **对国家责任[[Student Attitude\|态度]]** | 视维护国家体制与文明领导权为天职 | 借口体制不公而陷入政治冷漠，退避至微观消费代码构建 |
 
 工程师通过滑动屏幕召唤廉价劳动力的便捷体验，掩盖了自身在社会结构中沦为普通雇员的焦虑与挫败。
 

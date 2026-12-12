@@ -9,7 +9,7 @@ aliases:
 summary: "历史制度主义与政治社会学核心概念，指行动者在具体情境中解释、运用、回避或遵从制度规则的实践过程；与形式规则设计形成结构性张力，源于规则不完备性、认知局限、策略性漏洞试探及反常现象的弹性容忍，是渐进制度变迁的微观动力源泉。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 14
+related_count: 15
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -18,6 +18,7 @@ tags:
   - concept/institutionalism
   - theory/historical-institutionalism
 related_concepts:
+  - "[[Automaticity]]"
   - "[[Enforcement Discretion]]"
   - "[[Champ]]"
   - "[[Creativity]]"
@@ -41,7 +42,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-11
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 ---
@@ -52,7 +53,7 @@ updated: 2026-11-11
 > [!concept-lens] 概念透镜
 > - **含义** 聚焦制度生命周期中从“立法成文”走向“社会落实”的微观实践维度，破除将制度机械等同于静态法典文本的文本主义偏误。
 > - **用途** 解释为何在缺乏法律修改或重大宪制危机的常态历史时期，微观行动者通过漏洞试探、规避变通与重新解释，完全能够在维持制度外壳连续性的表象下累积实现体制的颠覆性重构。
-> - **边界** 不等于基层执法者的任意腐败违纪或盲目犯罪（Lawbreaking）；不适用于规则极其严密且由自动化技术硬性锁定的物理防线。
+> - **边界** 不等于基层执法者的任意腐败违纪或盲目犯罪（Lawbreaking）；不适用于规则极其严密且由[[Automaticity|自动化]]技术硬性锁定的物理防线。
 
 > [!citation-card] 规则设计与践行脱节作为变迁源泉
 > 现实中的制度规则永远不可能将未来的所有情境规定无遗。正因为设计与践行之间必然存在缺口，行动者对规则的遵循才是一场永不停歇的解释与博弈过程，有别于机械的执行。行动者在规则边界处所做的微小调整、变通与回避，正是驱使制度在看似连续的外壳下发生渐进质变的内生引擎。[[Argument_Streeck_Thelen_2005_OUP|(Streeck & Thelen, 2005, pp. 14–16)]]

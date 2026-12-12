@@ -12,7 +12,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 52
+person_related_count: 56
 person_related_level: 5
 person_related_stars: "💎⭐⭐"
 person_related_color: "#ffedd5"
@@ -29,10 +29,13 @@ related_concepts:
   - "[[Competitiveness]]"
   - "[[Technology Transfer]]"
   - "[[Disciplinary Institutionalization]]"
+  - "[[Material Transfer Agreement]]"
+  - "[[Research Tool]]"
   - "[[General Purpose Technology]]"
   - "[[Learning by Doing]]"
   - "[[Sage]]"
   - "[[Commercial Off-The-Shelf]]"
+  - "[[Open Innovation]]"
   - "[[Reliability]]"
   - "[[Paradigm]]"
   - "[[Dual-Use Technology]]"
@@ -45,11 +48,11 @@ related_concepts:
   - "[[Cold War University]]"
   - "[[Second-Sourcing]]"
   - "[[Demand-side Innovation Policy]]"
+  - "[[Entrepreneurial Ecosystem]]"
   - "[[Industry Affiliate Program]]"
   - "[[Rationalized Myth]]"
-  - "[[Research Tool]]"
-  - "[[Material Transfer Agreement]]"
   - "[[Operationalization]]"
+  - "[[Automaticity]]"
 related_theories:
   - "[[Evolutionary Economics]]"
   - "[[Technological Trajectories]]"
@@ -61,6 +64,7 @@ related_methods:
   - "[[Patent-Paper Pairs]]"
 related_instruments: []
 related_persons:
+  - "[[Edmund Burke]]"
   - "[[Richard Nelson]]"
 related_facts:
   - "[[National Bureau of Economic Research]]"
@@ -86,13 +90,13 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-03
-updated: 2026-11-15
+updated: 2026-12-12
 ---
 
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 美国著名创新经济学家与科技政策学者，加州大学伯克利分校（University of California, Berkeley）哈斯商学院威廉·哈斯勒新企业发展讲席教授（William A. and Betty H. Hasler Chair in New Enterprise Development），[[National Bureau of Economic Research|美国国家经济研究局]]（National Bureau of Economic Research, NBER）研究员。
+> - **身份位置** 美国著名创新经济学家与科技政策学者，加州大学[[Edmund Burke|伯克]]利分校（University of California, Berkeley）哈斯商学院威廉·哈斯勒新企业发展讲席教授（William A. and Betty H. Hasler Chair in New Enterprise Development），[[National Bureau of Economic Research|美国国家经济研究局]]（National Bureau of Economic Research, NBER）研究员。
 > - **核心角色** [[Evolutionary Economics|演化经济学]]与技术变迁制度史学派核心代表人物，长期与内森·罗森伯格（Nathan Rosenberg）、[[Richard Nelson|理查德·纳尔逊]]（Richard Nelson）紧密合作；从国家科研投入、需求侧政府采购、反垄断诉讼、知识产权制度及产业组织协同等微观制度层面，系统解构了战后美国半导体、计算机、软件及生物医药等高科技产业[[Innovation Ecosystem|创新生态]]演进机制。
 > - **代表贡献** 阐明战后美国信息技术产业非中心化竞争生态的制度根基（军品采购驱动效应、1956 年 AT&T 与 IBM 反垄断同意令）；系统提出高技术研发联盟治理框架与纵向供应链协同机制（[[Sematech]] 案例评估）；实证解构大学专利化繁荣神话与《[[Bayh-Dole Act of 1980|拜杜法案]]》制度边界；提炼出国防研发与采购支持前沿技术的生命周期演变模型（早期催化—中期外溢—晚期逆向溢出与收益递减）。
 
@@ -120,7 +124,7 @@ updated: 2026-11-15
 > - **2004 — *Ivory Tower and Industrial Innovation: University-Industry [[Technology Transfer]] Before and After the [[Bayh-Dole Act of 1980|Bayh-Dole Act]]*** 与[[Richard Nelson|理查德·纳尔逊]]、巴瓦尼·桑帕特（Bhaven Sampat）、阿维德·扎多尼斯（Arvids Ziedonis）合著，全面解构《拜杜法案》神话，实证指出大学技术转移繁荣源自战后长周期基础研究积累与生物医药学科突破，而非单纯依靠专利垄断激励。
 > - **2005 — *Defense-Related R&D and the Growth of the Postwar Information Technology Industrial Complex in the United States*** 与基拉·R·法布里齐奥（Kira R. Fabrizio）合著发表于 *Revue d'économie industrielle*，系统梳理战后五十年国防部通过科研资助、先导采购与第二货源规制培育微电子、计算机硬件、软件及互联网四大支柱产业的制度演进，提出国防支持效能随产业成熟与商业市场扩张而递减的生命周期规律，并前瞻分析 9/11 后反恐与国土安全研发预算重组的深远影响。[[Argument_Fabrizio_Mowery_2005_REI|(Fabrizio & Mowery, 2005, pp. 27–44)]]
 > - **2011 — *Federal Policy and the Development of Semiconductors, Computer Hardware, and Computer Software*** 收录于《加速能源创新》（*Accelerating Energy Innovation*），深入总结国防采购、反垄断同意令与[[Disciplinary Institutionalization|学科建制化]]对信息技术（IT）产业的塑造机制，并审慎评估其作为气候能源创新政策模板的移植边界。[[Argument_Mowery_2011_NBER|(Mowery, 2011, pp. 159–188)]]
-> - **2018 — [[Argument_Thompson_et_al_2018_RP|Thompson et al. (2018)]]** 分析加利福尼亚大学专利许可数据，证实涉及材料转移协议的科研工具在许可后学术引用下降超过 50%。
+> - **2018 — [[Argument_Thompson_et_al_2018_RP|Thompson et al. (2018)]]** 分析加利福尼亚大学专利许可数据，证实涉及[[Material Transfer Agreement|材料转移协议]]的[[Research Tool|科研工具]]在许可后学术引用下降超过 50%。
 
 ---
 
@@ -131,7 +135,7 @@ updated: 2026-11-15
 > - **阶段一：萌芽期首发采购与规模学习孵化** 在新兴[[General Purpose Technology|通用技术]]（如集成电路、计算机架构、分组通信）初期，民用市场需求微弱且无法承受极高制造成本与低良率；军方通过提供 100% 采购兜底垫付研发沉没成本，并通过第二供应商强制跨企工艺转让，驱动企业在[[Learning by Doing|干中学]]中快速下滑学习曲线。
 > - **阶段二：成长期军民技术共存与军用向民用顺流外溢** 随着民用计算机与消费电子市场兴起，军用技术成果（如 [[Sage]] 软件工程、操作系统与网络协议）顺流向民用市场广泛溢出，催生出独立软件公司与民航在线订票等商业巨头。
 > - **阶段三：成熟期商用市场主导与逆向技术溢出** 商业市场规模呈几何级数超越军用采购，军工专用研发的社会回报率与溢出效能出现不可逆的结构性递减；国防部门反而逐步转变为民用前沿商业现成货（[[Commercial Off-The-Shelf|COTS]]）的净采购方，呈现“商业向军用”的逆向技术溢出。
-> - **衍生推论：安全管控收紧对开放创新的侵蚀** 9/11 后联邦研发向短周期战术反恐倾斜、加强学术交流保密审查，极易阻断大学长期基础研究的知识溢出回路，削弱国家[[Innovation Ecosystem|创新生态]]的底层韧性。[[Argument_Fabrizio_Mowery_2005_REI|(Fabrizio & Mowery, 2005, pp. 29–33, 40–42)]]
+> - **衍生推论：安全管控收紧对[[Open Innovation|开放创新]]的侵蚀** 9/11 后联邦研发向短周期战术反恐倾斜、加强学术交流保密审查，极易阻断大学长期基础研究的知识溢出回路，削弱国家[[Innovation Ecosystem|创新生态]]的底层韧性。[[Argument_Fabrizio_Mowery_2005_REI|(Fabrizio & Mowery, 2005, pp. 29–33, 40–42)]]
 
 > [!citation-card] 高技术研发联盟成功的关键在纵向供应链协同
 > 研发联合体的经验表明，在竞争激烈的行业中，横向联合研发面临极高的利益冲突与搭便车风险。联盟最持久的价值在于通过纵向用户—供应商合作提升上游设备供应商的技术能力与质量标准，从而使整个产业生态受益。联合开发通用的前沿制造工艺与此不同。
@@ -198,14 +202,14 @@ updated: 2026-11-15
 > | [[Technological Trajectories]] | 理论 | 深入实证微电子、计算机与化工产业长期技术轨迹的[[Path Dependence\|路径依赖]]特征。 |
 > | [[Sematech]] | 事实 | 完成对该联盟从横向工艺开发向纵向用户—供应商设备开发战略转型的权威评估。 |
 > | [[Semi-Automatic Ground Environment]] | 事实 | 剖析 [[Sage]] 超级工程如何为 IBM 注入软件工程与实时系统架构能力并催生 SABRE 订票系统。 |
-> | [[Bell Labs]] | 事实 | 揭示军工资助与反垄断规制对贝尔实验室技术外溢和全美半导体创业生态的双重塑造。 |
+> | [[Bell Labs]] | 事实 | 揭示军工资助与反垄断规制对贝尔实验室技术外溢和全美半导体[[Entrepreneurial Ecosystem\|创业生态]]的双重塑造。 |
 > | [[VLSI Project]] | 事实 | 作为比较基准，系统考察日本超大规模集成电路联合体与美国联盟在组织结构与技术目标上的差异。 |
 > | [[ESPRIT]] | 事实 | 比较欧洲跨国合作计划与美国本土[[Industry Affiliate Program\|产业联盟]]在技术溢出与行政交易成本上的制度分化。 |
 > | [[DARPA]] | 事实 | 剖析军民两用研发资助、早期国防采购拉动与联盟配套补贴的协同机制。 |
 > | [[Bayh-Dole Act of 1980]] | 事实 | 展开长期历史计量评估，破除单一法案创造大学专利繁荣的[[Rationalized Myth\|制度神话]]。 |
 > | [[Research Tool]] | 概念 | 实证考察科研工具专利排他许可对后续科学知识流动与学术引用的负向抑制效应。 |
 > | [[Material Transfer Agreement]] | 概念 | 早期研究学术专利与材料转移协议的互补替代关系，并作为识别科研工具的核心[[Operationalization\|操作化]]指标。 |
-> | [[Patent-Paper Pairs]] | 方法 | 推动基于发明人的自动化最大似然配对算法，因果评估大学专利许可对科学知识流动的影响。 |
+> | [[Patent-Paper Pairs]] | 方法 | 推动基于发明人的[[Automaticity\|自动化]]最大似然配对算法，因果评估大学专利许可对科学知识流动的影响。 |
 > | [[National Academy of Sciences]] | 组织 | 长期承担国家科技政策咨询与评估工作。 |
 > | [[National Research Council]] | 组织 | 长期承担国家科技政策咨询与评估工作。 |
 > | [[OECD]] | 组织 | 长期承担国家科技政策咨询与评估工作。 |

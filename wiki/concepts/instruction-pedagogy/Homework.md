@@ -8,9 +8,9 @@ aliases:
 summary: "教师布置并在校外非教学时段由学生独立或在支持下完成的学习任务，其学业效果受学段认知发展高度调节，并在元分析构念聚合与比较基线不对等上面临方法学争议"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 79
-related_level: 7
-related_stars: "💎💎⭐"
+related_count: 80
+related_level: 8
+related_stars: "💎💎⭐⭐"
 related_color: "#ddd6fe"
 tags:
   - theme/instructional-design
@@ -45,6 +45,7 @@ related_concepts:
   - "[[Visible Learning]]"
   - "[[Zone of Desired Effects]]"
   - "[[Rote Learning]]"
+  - "[[Automaticity]]"
   - "[[Reflexivity]]"
   - "[[Causality]]"
   - "[[Homophily]]"
@@ -107,7 +108,7 @@ related_instruments:
 confidence: high
 status: active
 created: 2026-06-08
-updated: 2026-12-09
+updated: 2026-12-12
 ---
 
 > [!def] Homework
@@ -201,7 +202,7 @@ updated: 2026-12-09
 > 1. **隐匿公式与无加权简单算术平均** 哈蒂正文未披露元-元分析合成公式；核查附录总表可知其将研究数量和被试规模极其悬殊的多项一级作业元分析赋予完全相同的权重直接取算术平均，违背了方差反比加权的基本统计学规范（[[Argument_Johnson_2023_CritEduc|Johnson & Janzen, 2023, pp. 25–27]]）。
 > 2. **单一均值抹杀学段与基准断层** 粗放均值抹杀了小学阶段微弱收益与高中阶段高效益之间的显著鸿沟（若将高中作业单列可跃居高效前列），且所谓“[[Zone of Desired Effects|期望效应区分水岭]]”纯粹源于全书影响因素的算术均值，缺乏独立测量学基准。
 > 3. **实质影响的微弱性与构念拼盘** [[Ewald Terhart|埃瓦尔德·特哈特]]（Ewald Terhart）将总体均值换算为日常班级增效概率后指出，大量原始研究呈中性或负向效应，引入作业仅在少数常态班级带来实质提升（[[Argument_Terhart_2011_JCS|Terhart, 2011, p. 427]]）；[[Steve Higgins|史蒂夫·希金斯]]（Steve Higgins）进一步批判将幼童亲子共读、备考刷题、机械[[Rote Learning|死记硬背]]与校内作业俱乐部混作一谈制造了无实践指导意义的“苹果与橙子”均值（[[Argument_Higgins_2016_ROE|Higgins, 2016, pp. 37–38]]）。
-> 4. **去情境治理的政策误杀** [[Argument_Nielsen_2021_NordPsych|Nielsen and Klitmøller (2021a, pp. 8–9)]] 记录丹麦多家教育机构直接采信“传统家庭作业效果微弱”论断并在全境学校废除作业（Carboni, 2013），揭示了抹杀学段、学业基础与学科属性（如数学自动化练习与人文[[Reflexivity|反思性]]写作）调节[[Variable|变量]]的决策盲动风险。
+> 4. **去情境治理的政策误杀** [[Argument_Nielsen_2021_NordPsych|Nielsen and Klitmøller (2021a, pp. 8–9)]] 记录丹麦多家教育机构直接采信“传统家庭作业效果微弱”论断并在全境学校废除作业（Carboni, 2013），揭示了抹杀学段、学业基础与学科属性（如数学[[Automaticity|自动化]]练习与人文[[Reflexivity|反思性]]写作）调节[[Variable|变量]]的决策盲动风险。
 
 > [!citation-card] 作业元分析中的无加权简单平均与样本量抹杀
 > [[John Hattie|哈蒂]]在附录中列出的 5 项作业元分析各自包含 15 到 77 项研究，但他在计算时却将包含 15 项研究的文献与包含 77 项研究的文献赋予了完全相同的权重。这种直接相加求平均（$d=0.29$）的算法不仅完全隐匿在正文之外，更彻底抹杀了小学生的低效应（$d=0.15$）与高中生的高效应（$d=0.64$）之间的真实分水岭。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, pp. 25–26)]]

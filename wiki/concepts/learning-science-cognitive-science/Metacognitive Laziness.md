@@ -8,10 +8,10 @@ aliases:
 summary: "指学习者在生成式人工智能支持环境中，因过度依赖算法的即时答案生成与认知外包，自发削减内部认知加工与反思监控努力，导致元认知觉知与自我调节能力停滞或钝化的现象"
 type: concept
 domain: "learning-science-cognitive-science"
-related_count: 27
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 30
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - concept/learning-science
   - educational-psychology
@@ -30,11 +30,14 @@ related_concepts:
   - "[[Learned Helplessness]]"
   - "[[Reflexivity]]"
   - "[[Learner Autonomy]]"
+  - "[[Automaticity]]"
   - "[[Illusion of Competence]]"
   - "[[Homework]]"
   - "[[Higher-Order Thinking Skills]]"
   - "[[Self-Regulated Learning]]"
+  - "[[Instructional Design]]"
   - "[[Cognitive Flexibility]]"
+  - "[[Learning Strategies]]"
   - "[[Critical Thinking]]"
   - "[[Heterogeneity]]"
   - "[[Dependent Variable]]"
@@ -56,7 +59,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: '2026-09-05'
-updated: 2026-11-03
+updated: 2026-12-12
 ---
 
 （[[Metacognition|元认知]]惰性）
@@ -95,7 +98,7 @@ updated: 2026-11-03
 
 > [!feature] 核心要素
 > - **即时满足与认知捷径依赖** [[Generative Artificial Intelligence\|GenAI]] 能够以极快速度输出结构完整、语言流畅的解答，消除认知冲突与求知阻力，诱使学生形成依赖算法输出的习惯心理。[[Argument_Chen_Cheung_2025_ERR\|(Chen & Cheung, 2025, pp. 4, 16)]]
-> - **监控回路旁路（Bypassing Monitoring Loop）** 传统[[Learner Autonomy\|自主学习]]中“计划—监控—评估—调节”的反馈回路，在自动化答案呈现时被短路，[[Reflexivity\|反思性]]提问退化为单向指令索取。[[Argument_Chen_Cheung_2025_ERR\|(Chen & Cheung, 2025, pp. 16, 18)]]
+> - **监控回路旁路（Bypassing Monitoring Loop）** 传统[[Learner Autonomy\|自主学习]]中“计划—监控—评估—调节”的反馈回路，在[[Automaticity|自动化]]答案呈现时被短路，[[Reflexivity\|反思性]]提问退化为单向指令索取。[[Argument_Chen_Cheung_2025_ERR\|(Chen & Cheung, 2025, pp. 16, 18)]]
 > - **能力幻觉与表面绩效繁荣（[[Illusion of Competence]]）** 学生将 AI 辅助下生成的优质文本或代码误认为是自身心智能力的体现，掩盖了真实概念理解与反思能力的停滞。[[Argument_Chen_Cheung_2025_ERR\|(Chen & Cheung, 2025, pp. 4, 18)]]
 > - **外在反思[[Scaffolding\|脚手架]]缺位** 大多数现有 AI 工具仅聚焦于“内容生成”与“单向解答”，缺乏促使学习者审视思维缺陷、权衡不同方案的交互引导机制。[[Argument_Chen_Cheung_2025_ERR\|(Chen & Cheung, 2025, p. 16)]]
 
@@ -126,7 +129,7 @@ updated: 2026-11-03
 > **外部反思干预与元认知重塑** 探讨如何通过活动系统的规则重塑与工具再设计，将技术从信息供给型转向为思维激发型。
 
 > [!claim] Karaoglan Yilmaz & Yilmaz
-> **元[[Scaffolding\|认知脚手架]]的不可或缺性** 学习者在使用 AI 工具时需要更强大的[[Self-Regulated Learning\|自我调节学习]]能力以主动设定目标和评估进度；未来技术与教学设计必须强制嵌入元认知脚手架，推动 AI 从单纯的信息传输转向促进[[Cognitive Flexibility\|认知灵活性]]与自省意识。[[Argument_Chen_Cheung_2025_ERR\|(Karaoglan Yilmaz & Yilmaz, 2025; 引自 Chen & Cheung, 2025, p. 16)]]
+> **元[[Scaffolding\|认知脚手架]]的不可或缺性** 学习者在使用 AI 工具时需要更强大的[[Self-Regulated Learning\|自我调节学习]]能力以主动设定目标和评估进度；未来技术与[[Instructional Design|教学设计]]必须强制嵌入元认知脚手架，推动 AI 从单纯的信息传输转向促进[[Cognitive Flexibility\|认知灵活性]]与自省意识。[[Argument_Chen_Cheung_2025_ERR\|(Karaoglan Yilmaz & Yilmaz, 2025; 引自 Chen & Cheung, 2025, p. 16)]]
 
 > [!claim] Chen & Cheung
 > **结构化反思培训与制度性规范** 要化解生成式 AI 带来的元认知钝化风险，教育机构和教师不能仅关注工具操作层面的培训，而必须向学生系统提供结构化自我评估、策略批判与人机提示词反思训练，通过显性规则将反思环节重新植入学习活动反馈回路。[[Argument_Chen_Cheung_2025_ERR\|(Chen & Cheung, 2025, pp. 18–19)]]
@@ -142,7 +145,7 @@ updated: 2026-11-03
 ---
 
 > [!dev-timeline] 概念演变
-> - **2016–2022 — [[Cognitive Offloading\|认知卸载]]阶段** 学习科学主要关注计算器、搜索引擎或外部便签对[[Working Memory\|工作记忆]]的物理卸载，将其视为适应性认知策略。
+> - **2016–2022 — [[Cognitive Offloading\|认知卸载]]阶段** 学习科学主要关注计算器、搜索引擎或外部便签对[[Working Memory\|工作记忆]]的物理卸载，将其视为适应性[[Learning Strategies|认知策略]]。
 > - **2023–2024 — 生成式 AI 冲击与认知依赖警示** 随着 ChatGPT 席卷高校，学者们开始觉察到算法替代深层论证的危险，提出“思维外包”与“认知依赖”隐患（Yilmaz & Yilmaz, 2023a; Stadler et al., 2024）。
 > - **2025 — [[Metacognition\|元认知]]惰性概念的明确与实证确立** Fan et al. (2025) 正式提出“元认知惰性”（Metacognitive Laziness）假说；[[Argument_Chen_Cheung_2025_ERR\|Chen and Cheung (2025)]] 在 *Educational Research Review* 通过 57 项[[Experimental Research\|实验研究]][[Meta-analysis\|元分析]]严格证实 [[Generative Artificial Intelligence\|GenAI]] 对元认知无显著促进（$g^+ = 0.078$），实证奠定了元认知惰性在 AI 教育研究中的理论合法性。
 

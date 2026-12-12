@@ -6,7 +6,7 @@ aliases:
 summary: "由墨尔本大学与 Ai-Media 联合研发的课堂移动端语音即时转录与自动编码系统，3 秒内生成言语记录并反馈师生互动指标，用于诊断教师课堂知觉盲区"
 type: instrument
 instrument_type: observation-tool
-instrument_related_count: 15
+instrument_related_count: 19
 instrument_related_level: 1
 instrument_related_stars: "⭐"
 instrument_related_color: "#cffafe"
@@ -28,11 +28,15 @@ tags:
   - classroom-talk
   - visible-learning
 related_concepts:
+  - "[[Automaticity]]"
   - "[[Learning Intentions]]"
   - "[[Success Criteria]]"
   - "[[Captions and Subtitles]]"
   - "[[Teacher Clarity]]"
+  - "[[Academic Achievement]]"
   - "[[Visible Learning]]"
+  - "[[Discourse]]"
+  - "[[Construct]]"
 related_theories: []
 related_methods:
   - "[[Transcription in Qualitative Research]]"
@@ -52,14 +56,14 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-19
-updated: 2026-12-01
+updated: 2026-12-12
 ---
 
 > [!instrument-profile] Visible Classroom
 > - **工具类型** 课堂客观音频实时采集、即时[[Transcription in Qualitative Research|转录]]与算法分类编码观察工具。
 > - **开发者与年份** University of Melbourne and Ai-Media (2013)。
 > - **测量目的** 用于诊断教师课堂言语知觉偏差、监测师生言语时间分配并为教学反思提供量化镜像。
-> - **实施方式** 教师佩戴智能手机或随身音频采集设备，通过移动网络传输音频并借助实时语音转录技术与算法仪表盘生成自动化反馈。
+> - **实施方式** 教师佩戴智能手机或随身音频采集设备，通过移动网络传输音频并借助实时语音转录技术与算法仪表盘生成[[Automaticity|自动化]]反馈。
 
 ---
 
@@ -160,7 +164,7 @@ updated: 2026-12-01
 ---
 
 > [!warning] 工具商业化运作与制度边界
-> 政策与财务档案追踪显示，Visible Classroom 于 2013–2015 年间由墨尔本大学研究团队与商业转录机构 Ai-Media 合作推出，面向学校与教师以收费服务形式提供课堂录音反馈，构成了[[John Hattie|哈蒂]]学术出版、咨询培训与教育软件产品商业整合的关键一环（[[Argument_ONeill_2016_Report|O'Neill et al., 2016, pp. 67–69]]）。此外，英国发展性试点期间主要采用人工转写编码且学生原声未进入文本，尚未检验对学生学业成绩的直接因果效应（[[Argument_Skipp_Tanner_2015_EEF|Skipp & Tanner, 2015, pp. 6, 35]]）。
+> 政策与财务档案追踪显示，Visible Classroom 于 2013–2015 年间由墨尔本大学研究团队与商业转录机构 Ai-Media 合作推出，面向学校与教师以收费服务形式提供课堂录音反馈，构成了[[John Hattie|哈蒂]]学术出版、咨询培训与教育软件产品商业整合的关键一环（[[Argument_ONeill_2016_Report|O'Neill et al., 2016, pp. 67–69]]）。此外，英国发展性试点期间主要采用人工转写编码且学生原声未进入文本，尚未检验对学生[[Academic Achievement|学业成绩]]的直接因果效应（[[Argument_Skipp_Tanner_2015_EEF|Skipp & Tanner, 2015, pp. 6, 35]]）。
 
 ---
 
@@ -168,11 +172,11 @@ updated: 2026-12-01
 >
 > | 条目 | 类型 | 关系 |
 > |---|---|---|
-> | [[Visible Learning]] | 概念 | 课堂话语转录与实时反馈系统所服务的母理论框架。 |
+> | [[Visible Learning]] | 概念 | 课堂[[Discourse\|话语]]转录与实时反馈系统所服务的母理论框架。 |
 > | [[Learning Intentions]] | 概念 | 观察编码表 A1 第 16 项聚焦测量的课堂教学目标公开表述维。 |
 > | [[Success Criteria]] | 概念 | 观察编码表 A1 第 16 项配套监测的预期学习结果标准。 |
 > | [[Teacher Clarity]] | 概念 | 课后学生问卷与编码工具直接追踪的核心教学清晰度指标。 |
-> | [[Captions and Subtitles]] | 概念 | 系统实时生成课堂言语字幕并对质量作五星评价的技术构念。 |
+> | [[Captions and Subtitles]] | 概念 | 系统实时生成课堂言语字幕并对质量作五星评价的技术[[Construct\|构念]]。 |
 > | [[Transcription in Qualitative Research]] | 方法 | 支撑人工转写编码与 3 秒极速语音转文字的核心记录方法。 |
 > | [[Implementation and Process Evaluation]] | 方法 | [[Education Endowment Foundation\|EEF]] 英国试点采用的独立过程评估框架。 |
 > | [[Randomised Controlled Trials]] | 方法 | 英国评估阶段拟采用的结果验证试验设计路径。 |

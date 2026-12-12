@@ -8,7 +8,7 @@ aliases:
 summary: "通过整体进路承载而非消解意义张力的实践方法论，适合在复杂社会情境中识别行动可能性和生命力重组过程"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 18
+related_count: 19
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Epistemology of Resistance]]"
   - "[[Social Museology]]"
   - "[[Knowledge Production]]"
+  - "[[Automaticity]]"
   - "[[Reliability]]"
 related_theories:
   - "[[Creative Tension of Sense]]"
@@ -43,7 +44,7 @@ related_arguments:
 confidence: low
 status: draft
 created: '2026-05-11'
-updated: 2026-10-22
+updated: 2026-12-12
 ---
 
 > [!info] 定义
@@ -86,7 +87,7 @@ updated: 2026-10-22
 > [!info] 方法所回应的张力域
 > Ganz-Methode 的设计回应了论文识别的多领域具体张力（详见 [[Tense Society#核心要素]]），主要包括：
 >
-> - **经济张力** 有工人的公司 vs AI 自动化后无工人的公司；增长 vs 去增长（degrowth）([[Argument_Delambre_2022_Springer\|Delambre, 2022, p.115–117]])
+> - **经济张力** 有工人的公司 vs AI [[Automaticity|自动化]]后无工人的公司；增长 vs 去增长（degrowth）([[Argument_Delambre_2022_Springer\|Delambre, 2022, p.115–117]])
 > - **能源与发展张力** 化石燃料发展模式 vs 可再生能源模式，两种社会项目之间的选择([[Argument_Delambre_2022_Springer\|Delambre, 2022, p.115–116]])
 > - **信息权威张力** 传统[[Knowledge Production\|知识生产]]权威（大学、研究机构）vs 社交媒体影响者（influencers）——没有正式可[[Reliability\|信度]]的人通过粉丝数量成为各领域权威([[Argument_Delambre_2022_Springer\|Delambre, 2022, p.116]])
 > - **人际关系张力** 面对面交往 vs 虚拟社交网络——重新定义在场、缺席、距离、孤独、真实、谎言等基本概念

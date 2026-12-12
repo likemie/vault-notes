@@ -48,6 +48,7 @@ related_concepts:
   - "[[Computational Thinking]]"
   - "[[AI Agent in Education]]"
   - "[[Champ]]"
+  - "[[Automaticity]]"
   - "[[Primary and Secondary Documents]]"
   - "[[Inclusive Education]]"
   - "[[Student Attitude]]"
@@ -108,14 +109,14 @@ sources:
   - "[[sources/Unal_2026_JECR/Unal_2026_JECR|Unal_2026_JECR]]"
 status: draft
 created: 2026-08-25
-updated: 2026-12-05
+updated: 2026-12-12
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Unal_2026_JECR"
 argument_key: "Argument_Unal_2026_JECR"
 argument_display_title: "A second-order meta-analysis on the effects of artificial intelligence applications on student outcomes"
 argument_kind: "journal-article"
-argument_related_count: 77
+argument_related_count: 78
 argument_related_level: 7
 argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -172,7 +173,7 @@ issuing_organization: ""
 > | **发表偏倚状态（Publication Bias Status）** | 一阶元分析自身经统计检验（[[Funnel Plot\|漏斗图]]、Begg 秩相关、Egger 回归、[[Trim and Fill Method\|剪补法]]）判定的偏倚程度：无偏倚（No）、低偏倚（Low）、中等偏倚（Medium）、高偏倚（Large）。 | 无偏倚（12 项 FOM，加权平均 $ES = .58$）；低偏倚（3 项 FOM，加权平均 $ES = .86$）；中等偏倚（1 项 FOM，加权平均 $ES = 1.10$）；高偏倚（3 项 FOM，加权平均 $ES = .63$）；组间差异显著（$Q_{bg}(3) = 8.90, p = .03$）。 |
 > | **方法学质量等级（Quality Level）** | 基于 R-AMSTAR 12 项评分量表（排除临床项后总分 44 分）的分级标准：不充分（0–11 分）、低质量（12–22 分）、中等质量（23–33 分）、高质量（34–44 分）。 | 高质量（13 项 FOM，得分 34–36 分，加权平均 $ES = .70$）；中等质量（6 项 FOM，得分 29–33 分，加权平均 $ES = .60$）；全样本平均得分 33.84（标准差（Standard Deviation, SD）为 2.97）；组间差异不显著（$Q_{bg}(1) = .62, p = .43$）。 |
 >
-> **图表解读** 本编码规程将认知结果划分为基础成就与高阶思维，将干预变量细化为对话代理、自适应导学、自动化评估、编程助手与综合平台五大具体技术形态与教学规程，并在学段、学科、偏倚与质量四大维度建立了严格的操作化边界，为后续亚组差异检验（$Q_{bg}$）与多变量[[Meta-regression\|元回归]]奠定了标准化数据结构。
+> **图表解读** 本编码规程将认知结果划分为基础成就与高阶思维，将干预变量细化为对话代理、自适应导学、[[Automaticity|自动化]]评估、编程助手与综合平台五大具体技术形态与教学规程，并在学段、学科、偏倚与质量四大维度建立了严格的操作化边界，为后续亚组差异检验（$Q_{bg}$）与多变量[[Meta-regression\|元回归]]奠定了标准化数据结构。
 
 > [!contrast-table] Zawacki-Richter (2019) 理论四维与 SOMA 实证调节分类的映射与收敛关系
 > | 理论四维架构 | 本研究实证调节编码 | 纳入 FOM 数量与占比 | 统计结果（$ES$ 与 95% CI） | 编码收敛原因与方法论反思 |

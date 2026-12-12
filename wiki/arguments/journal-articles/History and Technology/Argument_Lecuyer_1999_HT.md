@@ -23,6 +23,7 @@ tags:
 related_concepts:
   - "[[Document]]"
   - "[[Learning Economy]]"
+  - "[[Social Economy]]"
   - "[[San Francisco Bay Area]]"
   - "[[General Purpose Technology]]"
   - "[[Application Engineering]]"
@@ -30,9 +31,11 @@ related_concepts:
   - "[[Determinism]]"
   - "[[Paradigm]]"
   - "[[Technological Convergence]]"
+  - "[[Horizontal Coordination]]"
   - "[[Institutional Complementarity]]"
   - "[[Reliability]]"
   - "[[Assemblage]]"
+  - "[[Automaticity]]"
 related_theories: []
 related_methods:
   - "[[Statistical Process Control]]"
@@ -52,14 +55,14 @@ sources:
 part_of:
 status: draft
 created: 2026-10-03
-updated: 2026-10-29
+updated: 2026-12-12
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Lecuyer_1999_HT"
 argument_key: "Argument_Lecuyer_1999_HT"
 argument_display_title: "Silicon for industry: Component design, mass production, and the move to commercial markets at Fairchild Semiconductor, 1960–1967"
 argument_kind: "journal-article"
-argument_related_count: 20
+argument_related_count: 23
 argument_related_level: 2
 argument_related_stars: "⭐⭐"
 argument_related_color: "#dbeafe"
@@ -72,7 +75,7 @@ issuing_organization: ""
 ---
 
 > [!question]
-> 既有微电子革命史与产业经济学[[Document|文献]]（Golding, 1971; Levin, 1982; Steinmueller, 1987）多将硅技术的成型与扩散归因于美国军方的赞助采购、[[Learning Economy|学习经济]]以及良率提升带来的被动降价，忽视了企业制造专门知识的获取机制、进军商业市场的社会经济动因以及元器件厂商与下游用户共同构建新产品与应用方案的微观过程。本文旨在探讨：处于[[San Francisco Bay Area|旧金山湾区]]的[[Fairchild Semiconductor|仙童半导体]]（Fairchild Semiconductor）究竟通过怎样的制造革新、组织重组、用户-供应商互动以及系统级封装设计，推动硅微电子技术在1960至1967年间跨越军民市场鸿沟，最终演变为辐射全美计算机、消费电子与汽车等多元工业部门的[[General Purpose Technology|通用目的技术]]（General Purpose Technology, GPT）？
+> 既有微电子革命史与产业经济学[[Document|文献]]（Golding, 1971; Levin, 1982; Steinmueller, 1987）多将硅技术的成型与扩散归因于美国军方的赞助采购、[[Learning Economy|学习经济]]以及良率提升带来的被动降价，忽视了企业制造专门知识的获取机制、进军商业市场的[[Social Economy|社会经济]]动因以及元器件厂商与下游用户共同构建新产品与应用方案的微观过程。本文旨在探讨：处于[[San Francisco Bay Area|旧金山湾区]]的[[Fairchild Semiconductor|仙童半导体]]（Fairchild Semiconductor）究竟通过怎样的制造革新、组织重组、用户-供应商互动以及系统级封装设计，推动硅微电子技术在1960至1967年间跨越军民市场鸿沟，最终演变为辐射全美计算机、消费电子与汽车等多元工业部门的[[General Purpose Technology|通用目的技术]]（General Purpose Technology, GPT）？
 
 > [!claim] 核心主张
 > 硅微电子技术向非军用商业市场的全面扩张，并非价格下降与学习效应诱发的自发扩散过程，而是企业在国防采购体制紧缩与军用竞争加剧背景下，深度协同推进大规模制造组织变革（混合批处理-流水装配、[[Statistical Process Control|统计过程控制]]与离岸制造）、[[Application Engineering|应用工程]]支持（招聘整机工程师、协同定制元器件、免费分发应用说明书与原型）以及系统级物理封装革命（发明兼容自动插件机的[[Dual In-Line Package|双列直插封装]]）的共演结果。
@@ -91,7 +94,7 @@ issuing_organization: ""
 > | **用户-供应商协同演进与技术收敛<br>User-Supplier Relations & [[Technological Convergence]]** | 继承 Rosenberg (1963) 关于机床工业[[Technological Convergence\|技术收敛]]的思想，强调上游元器件供给商与下游整机使用部门之间的知识双向流动、工程协同设计及系统接口匹配，是打破技术扩散阻力的核心机制。 |
 
 > [!warrant]- 理论如何支撑论证
-> 通用目的技术理论揭示了基础技术扩散所面临的跨部门协调壁垒与互补性创新时滞，而用户-供应商关系理论为解释[[Fairchild Semiconductor|仙童半导体]]的主动干预行为提供了[[Analytic Framework|分析框架]]。通过将两者结合，本文阐明了仙童半导体如何不仅生产物理芯片，更通过[[Application Engineering|应用工程]]部输出系统级知识、通过[[Dual In-Line Package|双列直插封装]]（DIP）消除下游印刷电路板（PCB）装配瓶颈，从而在微观层面完成了通用目的技术扩散所需的全部[[Institutional Complementarity|互补性制度]]与技术重组。
+> 通用目的技术理论揭示了基础技术扩散所面临的[[Horizontal Coordination|跨部门协调]]壁垒与互补性创新时滞，而用户-供应商关系理论为解释[[Fairchild Semiconductor|仙童半导体]]的主动干预行为提供了[[Analytic Framework|分析框架]]。通过将两者结合，本文阐明了仙童半导体如何不仅生产物理芯片，更通过[[Application Engineering|应用工程]]部输出系统级知识、通过[[Dual In-Line Package|双列直插封装]]（DIP）消除下游印刷电路板（PCB）装配瓶颈，从而在微观层面完成了通用目的技术扩散所需的全部[[Institutional Complementarity|互补性制度]]与技术重组。
 
 ---
 
@@ -212,7 +215,7 @@ issuing_organization: ""
 > - **国内工厂推行二极管机械化封接** 圣拉斐尔工厂借鉴电子管行业旋转机械，实现二极管自动进料与封接，工效从 1959 年的 240 只/小时暴增至 1964 年的 2000 只/小时。
 > - **开创香港海外离岸组装模式** 1963 年斯波克与比亚莱克在香港设立组装厂，利用当地小时工资仅 25 美分（加州湾区为 2.80 美元）且具备丰富留美工程技术人员的优势，将组装与测试成本降至极低水平。
 
-> [!figure]- 图2　1959年手工与1964年自动化二极管封接工位对比
+> [!figure]- 图2　1959年手工与1964年[[Automaticity|自动化]]二极管封接工位对比
 > ![](https://img.mylikemie.icu/sources/Lecuyer_1999_HT/figures/Lecuyer_1999_HT_Fig2_Diode_Sealing_Stations.jpg)
 > *1959 年采用单人手工封接二极管（工效 240 只/小时），1964 年引入自旋转机械封接站（工效达 2000 只/小时），产能提升逾 8 倍。*
 

@@ -10,7 +10,7 @@ aliases:
 summary: "晶圆代工厂向芯片设计团队与电子设计自动化（EDA）工具提供的底层模型、物理规则与标准单元库集合，构成了电路设计转化为物理硅片的法定工程界面；随着先进封装发展进一步演进出装配设计套件（ADK）。在创新生态中，专有套件的高昂授权与保密协议构成了硬件创新的关键壁垒；依托国家设计网关集中托管并推动开源 PDK 与标准化接口，是打通从实验室到代工厂中试断层的核心举措。"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 23
+related_count: 24
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -34,6 +34,7 @@ related_concepts:
   - "[[Master Agreement]]"
   - "[[Co-Design]]"
   - "[[Market Failure]]"
+  - "[[Automaticity]]"
 related_theories: []
 related_methods: []
 related_instruments: []
@@ -54,7 +55,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-10
-updated: 2026-11-02
+updated: 2026-12-12
 ---
 
 ---
@@ -133,7 +134,7 @@ updated: 2026-11-02
 > | [[MOSIS]] | Fact (Organization) | 历史开创多项目晶圆拼版流片与大学 PDK 共享模式的先驱机构。 |
 > | [[Natcast]] | Fact (Organization) | 运营国家设计网关并维护通用 PDK/ADK 访问协议的受托非营利实体。 |
 > | [[Taiwan Semiconductor Manufacturing Corporation]] | Fact (Organization) | 全球先进制程 PDK 的主要制定者与工艺标准引领者。 |
-> | [[DARPA]] | Fact (Organization) | 资助 POSH、IDEA 与 Toolbox 计划，推动开源 PDK 与自动化电路生成。 |
+> | [[DARPA]] | Fact (Organization) | 资助 POSH、IDEA 与 Toolbox 计划，推动开源 PDK 与[[Automaticity\|自动化]]电路生成。 |
 
 ---
 

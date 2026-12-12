@@ -10,7 +10,7 @@ aliases:
 summary: "认知主体在面临知识状态、信息缺口、认知冲突及探究活动时所体验到的特定情感反应（如好奇、惊异、着迷、认识论困惑与敬畏），是连接智力技能与理智美德动机成分的心理纽带与动力引擎。"
 type: concept
 domain: "educational-psychology"
-related_count: 26
+related_count: 29
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -27,7 +27,9 @@ related_concepts:
   - "[[Open-Mindedness]]"
   - "[[Creativity]]"
   - "[[Epistemic Aims]]"
+  - "[[Kunstformen]]"
   - "[[Academic Emotions]]"
+  - "[[Academic Anxiety]]"
   - "[[Construct]]"
   - "[[Pride in Learning]]"
   - "[[The Sublime]]"
@@ -37,6 +39,7 @@ related_concepts:
   - "[[Flow]]"
   - "[[Epistemic Responsibility]]"
   - "[[Cognitive Deskilling]]"
+  - "[[Automaticity]]"
   - "[[Higher-Order Thinking Skills]]"
   - "[[Counterfactual]]"
   - "[[Inquiry-Based Learning]]"
@@ -56,7 +59,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-22
-updated: 2026-11-14
+updated: 2026-12-12
 ---
 
 ---
@@ -76,8 +79,8 @@ updated: 2026-11-14
 
 > [!boundary]- 概念边界
 > - 不等于 道德情感（Moral Emotions） — 道德情感（如共情、内疚、正义感）评价人际交往与行为的正当性；理智情感评价信息状态、[[Epistemic Aims|认识论目标]]达成与认知信念的真理性。
-> - 不等于 审美情感（Aesthetic Emotions） — 审美情感侧重艺术形式之美与感官愉悦；理智情感侧重逻辑结构融贯、理论解释力与自然规律奥秘所引发的心智共鸣。
-> - 不等于 功利化[[Academic Emotions|学业情绪]]（Achievement Emotions） — 考试焦虑、分数喜悦属于由外在评价与学业成败驱动的结果性情绪；理智情感由探究过程与知识本身直接触发。
+> - 不等于 审美情感（Aesthetic Emotions） — 审美情感侧重[[Kunstformen|艺术形式]]之美与感官愉悦；理智情感侧重逻辑结构融贯、理论解释力与自然规律奥秘所引发的心智共鸣。
+> - 不等于 功利化[[Academic Emotions|学业情绪]]（Achievement Emotions） — [[Academic Anxiety|考试焦虑]]、分数喜悦属于由外在评价与学业成败驱动的结果性情绪；理智情感由探究过程与知识本身直接触发。
 
 ---
 
@@ -120,7 +123,7 @@ updated: 2026-11-14
 > **情感对理智品格的动机奠基** 德性[[Epistemic Responsibility|认识论责任]]论（Virtue Responsibilism）强调，理智美德不仅包含产生正确信念的技能，更包含对真理与深层理解等认知善品的内在动机。这种内在热爱无法仅通过纯粹逻辑规则的演练获得，是由长期的好奇、惊异等理智情感体验所孕育。理智情感为探究活动赋予内在价值，使认知主体在缺乏外部奖励时仍能保持持久求知动力。[[Argument_Naeem_2026_Episteme\|(Naeem, 2026, pp. 273–274, 280)]]
 
 > [!claim] Naeem, H.
-> **理智情感是规避[[Cognitive Deskilling|去技能化]]与实现美德转向的关键中介** 在智能技术高度发达的时代，单纯训练提问与推理技能极易被算法的自动化输出所消解，引发认知去技能化。唯有将理智情感（如对奥秘的惊异与对探索的着迷）置于教学中心，才能激发学生主动运用认知技能去探索未知，使技能内化为个体不可剥夺的理智品格。[[Argument_Naeem_2026_Episteme\|(Naeem, 2026, pp. 270, 279–282)]]
+> **理智情感是规避[[Cognitive Deskilling|去技能化]]与实现美德转向的关键中介** 在智能技术高度发达的时代，单纯训练提问与推理技能极易被算法的[[Automaticity|自动化]]输出所消解，引发认知去技能化。唯有将理智情感（如对奥秘的惊异与对探索的着迷）置于教学中心，才能激发学生主动运用认知技能去探索未知，使技能内化为个体不可剥夺的理智品格。[[Argument_Naeem_2026_Episteme\|(Naeem, 2026, pp. 270, 279–282)]]
 
 ---
 

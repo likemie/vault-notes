@@ -8,7 +8,7 @@ aliases:
 summary: "由杰罗姆·布鲁纳（Jerome Bruner）与戴维·科恩（David K. Cohen）等学者阐发的教育学概念，指深植于特定社会文化传统与常识经验中、关于儿童心智运作机制及知识习得过程的直觉性共享假设。民俗教学法通常假定知识为客观外在的事实体系、教学为由师至生的单向清晰传授、学习为理解基础上的复现与熟练操练，构成了深层支配微观课堂教学惯习的日常认知图式，对自上而下的建构主义教学改革形成持久的文化韧性。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 24
+related_count: 25
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -34,6 +34,7 @@ related_concepts:
   - "[[Professional Learning Community]]"
   - "[[Discourse]]"
   - "[[Rote Learning]]"
+  - "[[Automaticity]]"
   - "[[Teaching for Understanding]]"
 related_theories:
   - "[[Institutional Isomorphism]]"
@@ -50,7 +51,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-12
 ---
 
 ---
@@ -138,7 +139,7 @@ updated: 2026-11-19
 > | [[Teacher Beliefs]] | 概念 | 民俗教学法是教师个体信念系统赖以生长的深层社会文化背景与认知温床。 |
 > | [[Direct Instruction]] | 概念 | 民俗教学法在日常教学中最为青睐、认为最为务实有效的显性教学模式。 |
 > | [[Pedagogical Hybridity]] | 概念 | 教师将传统民俗教学法中的讲授操练与现代理解教学策略相互结合的实践形态。 |
-> | [[Rote Learning]] | 概念 | 民俗教学法中常被用作技能自动化与熟能生巧基础阶段的巩固手段。 |
+> | [[Rote Learning]] | 概念 | 民俗教学法中常被用作[[Automaticity\|技能自动化]]与熟能生巧基础阶段的巩固手段。 |
 > | [[Inquiry-Based Learning]] | 概念 | 外部建构主义课改倡导的教学形态，常遭受传统民俗教学法的惯性过滤。 |
 > | [[Teaching for Understanding]] | 概念 | 现代认知科学倡导的高阶教学范式，在民俗教学图式中常被降维为工具性补充。 |
 

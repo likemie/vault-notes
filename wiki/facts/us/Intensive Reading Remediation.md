@@ -10,7 +10,7 @@ subtype: program
 region: us
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 15
+fact_related_count: 16
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Phonemic Awareness]]"
   - "[[Evidence Standards]]"
   - "[[Implementation Fidelity]]"
+  - "[[Automaticity]]"
   - "[[Response to Proven Instruction]]"
   - "[[Cumulative Dosage Principle]]"
 related_theories: []
@@ -51,7 +52,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-17
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 ---
@@ -103,7 +104,7 @@ updated: 2026-11-11
 
 > [!finding-cards] 核心实证结论
 > - **高达 +0.85 的超大因果[[Effect Size\|效应量]]** 在大规模[[Randomised Controlled Trials\|随机对照试验]]中，接受密集干预的学生在 Woodcock 测验、单词识别测验（TOWRE）上取得了平均 $+0.85$ 的显著因果效应量，达 [[Every Student Succeeds Act\|ESSA]] 强证据最高等级。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, p. 28)]]
-> - **卓越的长期维持效能（Long-Term Retention）** 一年后的无干预追踪显示，干预组学生的阅读优势并未出现大幅衰减，充分证明了高剂量干预所建立的自动化[[Decodification\|解码]]技能具备不可逆的稳固性。
+> - **卓越的长期维持效能（Long-Term Retention）** 一年后的无干预追踪显示，干预组学生的阅读优势并未出现大幅衰减，充分证明了高剂量干预所建立的[[Automaticity|自动化]][[Decodification\|解码]]技能具备不可逆的稳固性。
 > - **终极防线的政策价值** 实证表明，哪怕是在小学二至三年级已经表现出极度顽固障碍的儿童，在充分的专业时间和科学规程保障下，依然完全能够被“救回”正常阅读轨道。
 
 > [!stat-cards]- 关键实证数据

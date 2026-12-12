@@ -11,10 +11,10 @@ aliases:
 summary: "指人们想象自身社会存在、与他人关系及规范性期待的共享话语与实践图景。在教育治理中，跨国组织通过融合内生增长理论与经验现实建构知识经济社会想象，依托统计指标与等值空间制造政策常识，并将实质社会正义工具化为经济效率的附属品。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 59
-related_level: 5
-related_stars: "💎⭐⭐"
-related_color: "#fecdd3"
+related_count: 61
+related_level: 6
+related_stars: "💎💎"
+related_color: "#ddd6fe"
 tags:
   - political-economy-geopolitics
   - sociology-of-education
@@ -48,6 +48,7 @@ related_concepts:
   - "[[Reliability]]"
   - "[[Construct Validity]]"
   - "[[21st Century Skills and Competencies Discourse]]"
+  - "[[Social Economy]]"
   - "[[Paradigm]]"
   - "[[Geopolitics of Higher Education]]"
   - "[[Developmentalism]]"
@@ -60,6 +61,7 @@ related_concepts:
 related_theories:
   - "[[New Growth Theory]]"
   - "[[Human Capital Theory]]"
+  - "[[Appadurai's Global Cultural Flows]]"
   - "[[Cultural Political Economy]]"
   - "[[Critical Geopolitics]]"
   - "[[Social Capital Theory]]"
@@ -89,7 +91,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-04-13
-updated: 2026-11-19
+updated: 2026-12-12
 ---
 
 ---
@@ -189,8 +191,8 @@ updated: 2026-11-19
 ---
 
 > [!dev-timeline] 社会想象概念在政治经济学与教育治理中的演进脉络
-> - **第一阶段（1996–2004）：哲学与人类学奠基** 阿尔君·阿帕杜莱（Appadurai, 1996, 2000）提出全球文化流动中的“想象作为日常社会实践”，打破民族国家对集体认同的垄断；查尔斯·泰勒（Taylor, 2004）在《现代社会想象》中系统阐发社会想象如何作为深层共享背景赋予现代市场、公共领域与公民社会以正当性。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, pp. 438, 444–445)]]
-> - **第二阶段（2003–2006）：[[Cultural Political Economy|文化政治经济学]]与[[Knowledge-Based Economy|知识经济]]批判** [[Pierre Bourdieu|布迪厄]]（Bourdieu, 2003）揭示新自由主义[[Discourse|话语]]的展演性滑动；简·肯韦等学者（Kenway et al., 2006）在《困扰知识经济》中将社会想象引入全球知识经济批判，剖析主流知识经济叙事对替代性社会经济形态的遮蔽。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, p. 445)]]
+> - **第一阶段（1996–2004）：哲学与人类学奠基** 阿尔君·阿帕杜莱（Appadurai, 1996, 2000）提出[[Appadurai's Global Cultural Flows|全球文化流动]]中的“想象作为日常社会实践”，打破民族国家对集体认同的垄断；查尔斯·泰勒（Taylor, 2004）在《现代社会想象》中系统阐发社会想象如何作为深层共享背景赋予现代市场、公共领域与公民社会以正当性。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, pp. 438, 444–445)]]
+> - **第二阶段（2003–2006）：[[Cultural Political Economy|文化政治经济学]]与[[Knowledge-Based Economy|知识经济]]批判** [[Pierre Bourdieu|布迪厄]]（Bourdieu, 2003）揭示新自由主义[[Discourse|话语]]的展演性滑动；简·肯韦等学者（Kenway et al., 2006）在《困扰知识经济》中将社会想象引入全球知识经济批判，剖析主流知识经济叙事对替代性[[Social Economy|社会经济]]形态的遮蔽。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, p. 445)]]
 > - **第三阶段（2009–2010）：全球教育政策社会学的经典定型** [[Fazal Rizvi|法扎尔·里兹维]]与[[Bob Lingard|鲍勃·林加德]]（2009, 2010）系统将社会想象建构为批判性全球教育政策研究的核心分析[[Paradigm|范式]]，全面拆解[[OECD|经合组织]]如何从社会民主协商论坛演化为独立政策行动者，并揭示知识经济社会想象与 [[PISA]] [[Governing by Numbers|数字治理]]合谋的技术机制。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, pp. 438, 444–452)]]
 > - **第四阶段（2010s–2020s）：[[Critical Geopolitics|批判地缘政治学]]与多标度网络扩展** 里兹维（[[Argument_Rizvi_2022_Springer|Rizvi, 2022]]）等学者进一步将社会想象理论拓展至亚洲崛起与全球[[Geopolitics of Higher Education|高等教育地缘政治]]位移分析，揭示[[Developmentalism|发展主义]]理性向市场理性的位移，以及跨国科研合作中多重诉求的话语缝合。[[Argument_Rizvi_2022_Springer|(Rizvi, 2022, pp. 89–92)]]
 > - **第五阶段（2023）：地缘政策话语想象** 吴（[[Argument_Woo_2023_HEP|Woo, 2023]]）借鉴费尔克拉夫（Fairclough, 2003）的投射性想象概念，揭示宏大国家政策文本如何通过建构关于未来的“可能世界”，塑造连接[[National Rejuvenation Narrative|民族复兴]]与全球治理替代方案的跨国高教地缘政策想象。[[Argument_Woo_2023_HEP|(Woo, 2023, pp. 691–692)]]

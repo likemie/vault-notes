@@ -12,7 +12,7 @@ summary: "由 Gergely Palla et al. (2005) 提出的复杂网络重叠社区发�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 10
+method_related_count: 11
 method_related_level: 1
 method_related_stars: "⭐"
 method_related_color: "#dcfce7"
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Co-affiliation]]"
   - "[[Interpretive Validity]]"
   - "[[Paradigm]]"
+  - "[[Automaticity]]"
 related_theories: []
 related_methods:
   - "[[Network Analysis]]"
@@ -44,7 +45,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-10-30"
-updated: 2026-11-19
+updated: 2026-12-12
 ---
 
 ---
@@ -221,7 +222,7 @@ updated: 2026-11-19
 > [!method-limits] 方法局限
 > - **计算复杂度瓶颈** 全图枚举所有 $k$-团受制于团搜索算法的高阶计算开销，面对数百万节点的极稠密大图需依赖近似剪枝策略。[[Argument_Wang_Barabasi_2021_Cambridge_Unit04|(Wang & Barabási, 2021, p. 104)]]
 > - **低度边缘节点的过度排斥** 该方法要求至少形成三节点完全互联结构（$k \ge 3$），仅有单线合作的年轻学者或边缘研究者会被直接标记为无派系的孤立黑点，难以刻画其微观外围演进。[[Argument_Wang_Barabasi_2021_Cambridge_Unit04|(Wang & Barabási, 2021, p. 104)]]
-> - **参数选择的主观依赖** 最优 $k$ 缺乏统一的自动化统计判据，研究者往往依赖试错法比对渗流集团规模分布，给跨学科比较引入了参数敏感性。
+> - **参数选择的主观依赖** 最优 $k$ 缺乏统一的[[Automaticity|自动化]]统计判据，研究者往往依赖试错法比对渗流集团规模分布，给跨学科比较引入了参数敏感性。
 
 ---
 

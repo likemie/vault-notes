@@ -7,7 +7,7 @@ title: "Argument_Burns_Schuller_2022_BrokerageAgencies"
 argument_key: "Argument_Burns_Schuller_2022_BrokerageAgencies"
 argument_display_title: "History and evolution of brokerage agencies in education"
 argument_kind: "book-chapter"
-argument_related_count: 103
+argument_related_count: 104
 argument_related_level: 10
 argument_related_stars: "💎💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -44,6 +44,7 @@ related_concepts:
   - "[[Research Utilization]]"
   - "[[Evidence-Informed Practice]]"
   - "[[Phronesis]]"
+  - "[[Automaticity]]"
   - "[[Epistemic Governance]]"
   - "[[Deprofessionalisation]]"
   - "[[Alienation]]"
@@ -148,7 +149,7 @@ sources:
   - "[[books/Revai(Ed.)_2022_OECD/Ch03_Burns_Schuller_2022|Ch03_Burns_Schuller_2022]]"
 status: draft
 created: 2026-09-12
-updated: 2026-12-08
+updated: 2026-12-12
 ---
 ---
 
@@ -172,7 +173,7 @@ updated: 2026-12-08
 > | **[[Complexity Theory\|教育知识治理复杂系统论]]（Burns, Köster & Fuster, 2016）** | 揭示教育分权化进程中行动者网络的高度[[Heterogeneity\|异质性]]与自适应特征，阐明多方利益相关者（研究者、决策者、教师、家长、教育科技企业、媒体）重叠交织的网状互动如何彻底瓦解传统的单向流水线模型。（pp. 58–59） |
 > | **[[Knowledge Mediation\|支持研究使用的三维支柱框架]]（Langer, Tripney & Gough, 2016）** | 明确促成[[Research Utilization\|研究利用]]的三个不可分割的社会心理与制度支柱——获取渠道（Access）、专业技能（Skills）与社会互动（Interactions），确立关系性互动在维系行为改变中的核心动力地位。（p. 59） |
 > | **[[Evidence-Informed Practice\|循证医学危机批判理论]]（Greenhalgh, Howick & Maskrey, 2014）** | 借由成熟临床领域的实践反思，透视技术化决策指南与自动化算法提示如何反向侵蚀专业从业者的临床判断力，为教育领域抵御刚性工具包对教师[[Phronesis\|实践智慧]]的挤压提供反思标尺。（pp. 65–66） |
-> | **[[Professional Judgment\|教学作为知识型专业与去技能化批判]]（Facer & Selwyn, 2021; Guerriero & Révai, 2017; Ulferts, 2021）** | 批判将教师工作拆解为自动化离散任务的技术官僚倾向，强调教学建立在复杂情境反思、扎根实践经验与伦理审议的基础之上，确立教师在知识生态中的专业主体地位。（p. 66） |
+> | **[[Professional Judgment\|教学作为知识型专业与去技能化批判]]（Facer & Selwyn, 2021; Guerriero & Révai, 2017; Ulferts, 2021）** | 批判将教师工作拆解为[[Automaticity\|自动化]]离散任务的技术官僚倾向，强调教学建立在复杂情境反思、扎根实践经验与伦理审议的基础之上，确立教师在知识生态中的专业主体地位。（p. 66） |
 
 > [!warrant]- 理论如何支撑论证
 > 借助教育[[Epistemic Governance\|知识治理]]的复杂系统理论，表明将研究成果视作标准化现成商品的古典单向供给假设已不合时宜；引入 Langer 等人的三维支柱模型，阐明仅有获取通道与解读技能不足以促成知识转化，唯有深植于社群信任的社会关系互动才能激活实践行为转变。进而，通过中介机构的三维治理谱系透视不同组织在应对复杂性时的体制约束，并借助循证医学的五重反思逻辑，有力论证在缺乏跨机构元协调机制（Brokering the Brokers）的情况下，孤立机构不仅极易沦为短期政治预算更迭的牺牲品，更可能将循证运动推向[[Deprofessionalisation|去专业化]]与商业[[Alienation|异化]]的深渊，从而为构建跨国[[Cumulative Knowledge Base\|累积性知识库]]奠定严密的学理正当性。（pp. 58–60, 64–68）

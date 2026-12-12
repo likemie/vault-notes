@@ -10,7 +10,7 @@ summary: "多位独立评判者使用同一工具对相同对象评分时彼此�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 65
+method_related_count: 66
 method_related_level: 6
 method_related_stars: "💎💎"
 method_related_color: "#dcfce7"
@@ -40,6 +40,7 @@ related_concepts:
   - "[[Operationalization]]"
   - "[[Scale of Measurement]]"
   - "[[Paradigm]]"
+  - "[[Automaticity]]"
   - "[[Ecological Validity]]"
   - "[[Cognitive Bias]]"
   - "[[Time on Task]]"
@@ -93,7 +94,7 @@ related_theories:
   - "[[Classical Test Theory]]"
 status: active
 created: 2026-06-01
-updated: 2026-12-08
+updated: 2026-12-12
 ---
 
 > [!def] Inter-Rater Reliability
@@ -184,7 +185,7 @@ updated: 2026-12-08
 >
 > **注意事项** 仅适用于名义类别（Nominal）无序数据；若分类具有顺序强度，应改用加权卡帕（Weighted Kappa）；若连续评分，则应使用组内相关系数（ICC）。
 
-在计算上述信度统计量时，研究者可通过主流统计计算环境实现自动化矩阵估计与置信区间检验。
+在计算上述信度统计量时，研究者可通过主流统计计算环境实现[[Automaticity|自动化]]矩阵估计与置信区间检验。
 
 > [!software-impl] 统计软件实现与计算命令
 > - **数据处理** 将不同评分者的赋分作为列变量或交叉记录，保持受评案例 ID 完全对齐；缺失值不建议随意插补，通常成对剔除。

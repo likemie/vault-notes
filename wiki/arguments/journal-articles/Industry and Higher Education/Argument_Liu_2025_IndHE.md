@@ -35,8 +35,11 @@ related_concepts:
   - "[[Internationalization of Higher Education]]"
   - "[[Neoliberalism]]"
   - "[[Knowledge-Based Economy]]"
+  - "[[Horizontal Coordination]]"
   - "[[South-South Cooperation]]"
+  - "[[Automaticity]]"
   - "[[Academic Achievement]]"
+  - "[[Principle of Non-Interference]]"
   - "[[Geopolitics]]"
   - "[[Engineering Education]]"
   - "[[Knowledge Production]]"
@@ -66,14 +69,14 @@ sources:
 part_of:
 status: draft
 created: 2026-10-20
-updated: 2026-11-19
+updated: 2026-12-12
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Liu_2025_IndHE"
 argument_key: "Argument_Liu_2025_IndHE"
 argument_display_title: "International higher education as knowledge diplomacy: The role of Chinese universities in China’s belt and road initiative"
 argument_kind: "journal-article"
-argument_related_count: 32
+argument_related_count: 35
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#dbeafe"
@@ -174,7 +177,7 @@ issuing_organization: ""
 > |---|---|
 > | **意图** | 建立并强化国家间关系；协助应对全球挑战，促进和平与繁荣等 |
 > | **行动者** | 政府、政府间机构、非政府组织、高等教育机构、私营部门等 |
-> | **原则** | 互惠、合作、寻求共同点、伙伴关系、共同利益、跨部门协同、透明度等 |
+> | **原则** | 互惠、合作、寻求共同点、伙伴关系、共同利益、[[Horizontal Coordination\|跨部门协同]]、透明度等 |
 > | **运作模式** | 协商、沟通、妥协、调解、建立互信、平等对话等 |
 > | **活动形态** | 国际合作办学机构、师生流动交换、研究网络、教育与知识枢纽、奖学金项目、联合学位项目等 |
 
@@ -239,7 +242,7 @@ issuing_organization: ""
 > 
 > > [!proc] HH 大学 1+3+1 电网专业定向学制
 > > 1. **一年汉语强化预科** 开展专业工程汉语与基础通识教学，奠定坚实语言基础。
-> > 2. **三年电气工程核心学科修读** 系统修读电力系统及其自动化、水利水电工程专业核心课程。
+> > 2. **三年电气工程核心学科修读** 系统修读电力系统及其[[Automaticity|自动化]]、水利水电工程专业核心课程。
 > > 3. **第五年实战化电网变电站轮岗实训** 安排学生进入中国及老挝本土变电站与水电站一线实地实习，将课本理论转化为运行维护技能。
 > 
 > > [!feature] HH 大学面向老挝水利电力的多层次培养矩阵
@@ -312,7 +315,7 @@ issuing_organization: ""
 >   - 寒门优秀学子：获得全额资助免除经济负担，掌握尖端工程技能
 >   - 跨国文化使者：熟练掌握汉语与工程标准，成为母国工业化骨干
 
-合作恪守不干涉内政原则，不附加意识形态或政治制度层面的先决条件，把主要精力放在切实改善当地民生与发展基础设施上，体现出[[South-South Cooperation|南南合作]]鲜明的包容特质。
+合作恪守[[Principle of Non-Interference|不干涉内政原则]]，不附加意识形态或政治制度层面的先决条件，把主要精力放在切实改善当地民生与发展基础设施上，体现出[[South-South Cooperation|南南合作]]鲜明的包容特质。
 
 > [!sub-claim] 3. 为海外产业运营培养骨干兼顾了国家长远经济利益与公共产品供给
 

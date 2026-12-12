@@ -10,7 +10,7 @@ aliases:
 summary: "由 Martin (2018) 初创、Nikolaidis (2021) 扩展并由 Smith (2026) 操作化推进的教育哲学与社会认识论理论，揭示教育制度安排或技术代劳对未成年人在求知者形成期的认知发展权造成的根本侵害，核心涵盖知识传递阻断、技能实践剥夺与信度认知失真三重检验维度。"
 type: theory
 theory_field: "educational-philosophy"
-theory_related_count: 36
+theory_related_count: 38
 theory_related_level: 3
 theory_related_stars: "💎"
 theory_related_color: "#ede9fe"
@@ -35,6 +35,7 @@ related_concepts:
   - "[[Learned Helplessness]]"
   - "[[Generative Artificial Intelligence]]"
   - "[[Homework]]"
+  - "[[Instructional Design]]"
   - "[[Metacognition]]"
   - "[[Scaffolding]]"
   - "[[Research Question]]"
@@ -45,6 +46,7 @@ related_concepts:
   - "[[Higher-Order Thinking Skills]]"
   - "[[Algorithmic Bias]]"
   - "[[Humility]]"
+  - "[[Automaticity]]"
   - "[[Document]]"
   - "[[Epistemic Practices]]"
   - "[[Central Phenomenon]]"
@@ -68,7 +70,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-23
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 ---
@@ -128,7 +130,7 @@ updated: 2026-11-11
 > 示例：在学术论文研讨课中，学生将提纲整理与润色外包给 AI。部分基础薄弱学生认为自己天生无法理清复杂论证（自加信度赤字）；而部分高分学生误以为 AI 润色后的华丽辞藻代表自身学术造诣，在闭卷答辩中面对评委对论证逻辑的追问时语塞（虚假信度通胀）。
 
 > [!theory-proposition] 命题三｜确立[[Alien Intelligence|异己智能]]视角与推行思维步骤外显是防御成长性认识不正义的核心教学支柱
-> 防范成长性认识不正义不能因噎废食走向全面封禁技术的卢德主义，而必须在教学设计层面构筑伦理防火墙。核心规程包括：其一，打破拟人化与算法权威神话，将 AI 界定为缺乏人类具身生活与伦理关怀的“异己智能”（Alien Intelligence），引导学生以审视陌生生物的批判距离反向追问词汇理由并核查算法幻觉（Braun & Meacham, 2024）；其二，推行思维步骤全外显（Showing Steps）规约，强制要求学生保留从构思到论证的完整推导证据与草稿迭代记录；其三，提供基于[[Metacognition|元认知]]的自我评估[[Scaffolding|脚手架]]，确保认知控制权与成长权始终保留在求知者手中。[[Argument_Smith_2026_SPE|Smith (2026, pp. 9–11)]]
+> 防范成长性认识不正义不能因噎废食走向全面封禁技术的卢德主义，而必须在[[Instructional Design|教学设计]]层面构筑伦理防火墙。核心规程包括：其一，打破拟人化与算法权威神话，将 AI 界定为缺乏人类具身生活与伦理关怀的“异己智能”（Alien Intelligence），引导学生以审视陌生生物的批判距离反向追问词汇理由并核查算法幻觉（Braun & Meacham, 2024）；其二，推行思维步骤全外显（Showing Steps）规约，强制要求学生保留从构思到论证的完整推导证据与草稿迭代记录；其三，提供基于[[Metacognition|元认知]]的自我评估[[Scaffolding|脚手架]]，确保认知控制权与成长权始终保留在求知者手中。[[Argument_Smith_2026_SPE|Smith (2026, pp. 9–11)]]
 
 > [!example|notitle]
 > 示例：教师在布置议论文任务时，明确界定 AI 仅为非人类的异己智能，要求学生提交包含三代草稿演变、针对 AI 建议的采纳或拒绝理由清单（Showing Steps），将评分重点从最终文本质量转移到学生的批判性反思痕迹。
@@ -191,7 +193,7 @@ updated: 2026-11-11
 > [!theory-boundary] 局限性与适用边界
 > - **适合分析** 处于心智与学科素养奠基期的未成年学习者；强调探究、论证与概念反思的高阶认知课程（如文科读写、哲学辩论、科学探究、批判性阅读）。
 > - **成立条件** 必须明确区分“学习者的技能形成期（Formation）”与“成熟专家的工具协同期（Matured Agency）”；需要穿透最终[[Homework|作业]]成果，深入到真实的认知过程与人机交互日志中取证。
-> - **解释不足** 理论主要定位于规范批判与教学伦理诊断，尚未提供细粒度的量化心理测量工具；对不需要深层内化的纯机械重复性劳动的技术替代（如自动化[[Document|文献]]排版或数据格式清洗），其批判效力有限；对标准化应试评价体制造成的宏观结构性压迫，未能提供政治经济学层面的彻底解决方案。
+> - **解释不足** 理论主要定位于规范批判与教学伦理诊断，尚未提供细粒度的量化心理测量工具；对不需要深层内化的纯机械重复性劳动的技术替代（如[[Automaticity|自动化]][[Document|文献]]排版或数据格式清洗），其批判效力有限；对标准化应试评价体制造成的宏观结构性压迫，未能提供政治经济学层面的彻底解决方案。
 > - **转化困难** 学生的内部思维挣扎、真实反思深度及自我[[Reliability|信度]]的细微波动难以通过外部标准化测试捕捉，高度依赖教师的时间投入与形成性质性档案支持。
 > - **不能直接推出** 理论不能直接推导出全面排斥 AI 的技术禁令；它反对的是“全流程私厨代劳”，提倡的是在安全边界内将 AI 作为“[[Alien Intelligence|异己智能]]”开展反向审问的人机审慎共生。
 

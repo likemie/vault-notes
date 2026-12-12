@@ -62,6 +62,7 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Homework]]"
   - "[[Literature Review]]"
+  - "[[Automaticity]]"
   - "[[Argument Mapping]]"
   - "[[Epistemology]]"
   - "[[Epistemological Vigilance]]"
@@ -121,16 +122,16 @@ sources:
 part_of: ""
 status: draft
 created: 2026-08-31
-updated: 2026-12-05
+updated: 2026-12-12
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Li_2026_CEAI"
 argument_key: "Argument_Li_2026_CEAI"
 argument_display_title: "The cognitive impact of ChatGPT in higher education: A systematic review of critical and creative thinking outcomes"
 argument_kind: "journal-article"
-argument_related_count: 89
-argument_related_level: 8
-argument_related_stars: "💎💎⭐⭐"
+argument_related_count: 90
+argument_related_level: 9
+argument_related_stars: "💎💎💎"
 argument_related_color: "#fecdd3"
 journal: "Computers and Education: Artificial Intelligence"
 book_title: ""
@@ -285,7 +286,7 @@ issuing_organization: ""
 > | **风险限制** | **过度依赖与认知惰性（n = 21）** | 期末论文写作、常规[[Homework\|作业]]应付、事实性问答 | 缺乏使用培训、初学者新手用户、无反思要求 | Sarwanti et al. (2024); Villarino (2025); Azmi et al. (2024) |
 > | **风险限制** | **表层参与与反思缺位（n = 18）** | 文本快速摘要、考试复习提纲、浅层内容生成 | 缺乏教学支架、最低限度反思、时间紧迫压力 | Dilekli and Boyraz (2024); Monib et al. (2025); Al-Alami (2024) |
 > | **风险限制** | **论证逻辑碎片化与退化（n = 14）** | 议论文写作、课堂异步讨论、论点推导 | 任务过度简化、认知挑战度不足、论证外包 | Ravšelj et al. (2025); Esmaeil et al. (2023) |
-> | **风险限制** | **元认知卸载与心智外包（n = 12）** | 多阶段长文写作、综合[[Literature Review\|文献综述]]、反思作业 | 缺乏自我调节提示、全盘自动化采纳倾向 | Fan et al. (2025); Wang et al. (2024) |
+> | **风险限制** | **元认知卸载与心智外包（n = 12）** | 多阶段长文写作、综合[[Literature Review\|文献综述]]、反思作业 | 缺乏自我调节提示、全盘[[Automaticity\|自动化]]采纳倾向 | Fan et al. (2025); Wang et al. (2024) |
 > | **风险限制** | **高阶[[Socrates\|苏格拉底]]推理局限（n = 10）** | 复杂概念辨析、高等数学证明、哲学深度辩难 | 算法知识黑箱、任务要求超越模型真实推理能力 | Urhan et al. (2024); Fakour and Imani (2025) |
 
 > [!evidence-grid-a] 批判性思维赋能维度与实证案例细析（[[Educational Affordances\|affordances]], 5 大核心主题）

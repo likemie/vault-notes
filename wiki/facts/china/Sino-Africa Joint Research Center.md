@@ -9,7 +9,7 @@ subtype: organization
 region: china
 fact_region: "china"
 fact_kind: "organization"
-fact_related_count: 13
+fact_related_count: 15
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
@@ -25,9 +25,11 @@ tags:
   - theme/higher-education
   - theme/ecological-conservation
 related_concepts:
+  - "[[Automaticity]]"
   - "[[Mentorship]]"
   - "[[Early-Career Researchers]]"
   - "[[Paradigm]]"
+  - "[[Social Economy]]"
   - "[[People-to-People Connectivity]]"
   - "[[Soft Power]]"
   - "[[South-South Cooperation]]"
@@ -47,7 +49,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-20
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 ---
@@ -67,7 +69,7 @@ updated: 2026-11-11
 > - **1999–2012 — 学者自发考察与学术互信积淀期**
 >   [[Chinese Academy of Sciences|中国科学院]]植物分类学家与肯尼亚学者在东非大裂谷展开长期野外联合植物考察，积累了丰富的标本积累与学术协作默契。
 > - **2013–2016 — 基地规划建设与硬件设施交付期**
->   2013年5月正式立项；中方出资援建的主体科研建筑、先进分子生物学实验室、温室大棚及自动化植物标本馆于2016年全面竣工并正式移交肯方投入使用。
+>   2013年5月正式立项；中方出资援建的主体科研建筑、先进分子生物学实验室、温室大棚及[[Automaticity|自动化]]植物标本馆于2016年全面竣工并正式移交肯方投入使用。
 > - **2017至今 — 规模型学术产出与联合培养成熟期**
 >   中心被连续纳入[[Forum on China-Africa Cooperation|中非合作论坛]]高层行动承诺，为非洲定向培养百余名硕博研究生，并联合出版多卷本国家级学术巨著《肯尼亚植物志》（*Flora of Kenya*）。[[Argument_King_2020_ECNUROE|(King, 2020, pp. 224, 226–227)]]
 
@@ -101,7 +103,7 @@ updated: 2026-11-11
 > [!indicators] 影响力维度与指标
 > - **高层次本土科研人才培养规模** 非洲籍硕士与博士毕业人数、在读研究生规模以及参与科研攻关的青年学者人次。
 > - **高水平科学专著与联合研究发表** 在国际权威期刊联合发表的代表性学术成果数量及专著出版册数。
-> - **农技推广与社会经济效益** 耐旱高产作物品种在东非试验田与示范户中的推广公顷数及粮食增产幅度。
+> - **农技推广与[[Social Economy|社会经济]]效益** 耐旱高产作物品种在东非试验田与示范户中的推广公顷数及粮食增产幅度。
 
 > [!finding-cards] 关键成效与辐射影响
 > - **改变传统外部援助的数据采集偏向** 传统西方科研合作常把非洲高校视作单纯提供原始生物样本的初级田野，该中心则帮助非洲大学建立起完整的现代分子生物学实验室，使非洲学者在本土即可开展复杂实验分析。

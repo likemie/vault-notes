@@ -11,10 +11,10 @@ aliases:
 summary: "德国双元制职业教育中中小微企业克服单独施训技术设备与成本瓶颈的协作机制；多个企业通过分工互补、设立联合实训工坊或向龙头企业购买特定专业模块，共同覆盖国家职业培训条例的全套法定要求。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 7
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 11
+related_level: 1
+related_stars: "⭐"
+related_color: "#bfdbfe"
 tags:
   - concept/political-economy
   - theme/vocational-education
@@ -22,9 +22,13 @@ tags:
   - theme/collective-skill-formation
   - theme/sme
 related_concepts:
+  - "[[Apprenticeship]]"
+  - "[[Horizontal Coordination]]"
+  - "[[Automaticity]]"
   - "[[Portable Occupational Skills]]"
   - "[[Work-Based Learning]]"
 related_theories:
+  - "[[Varieties of Capitalism]]"
   - "[[Collective Skill Formation]]"
 related_methods: []
 related_instruments: []
@@ -38,13 +42,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-23
-updated: 2026-12-07
+updated: 2026-12-12
 ---
 
 ---
 
 > [!def] Verbundausbildung
-> **跨企业联合培训（Verbundausbildung / Collaborative Apprenticeship Training）** 是德国双元制职业培训体系中广泛采用的横向协同组织模式。当生产技术的快速迭代与技能大纲的理论化导致单一企业（特别是中小微企业与专门化服务企业）因业务范围有限或技术设备不足而无法独立满足国家职业培训条例（Ausbildungsordnung）的全部法定教学模块时，若干企业结成联合体，或中小企业与具备先进实训中心的大型工业骨干企业、跨企业培训中心（ÜBS）签署合作协议，通过分工施训、模块外包与资源共享共同完成整个学徒培养周期。西伦（Kathleen Thelen）指出，联合培训模式与 2005 年职教法推行的模块化改革相契合，展现了德国体系在面对技能现代化时依托横向网络协同消化培训成本的自适应机制。[[Argument_Thelen_2007_RegGov|(Thelen, 2007, pp. 253, 255)]]
+> **跨企业联合培训（Verbundausbildung / Collaborative [[Apprenticeship]] Training）** 是[[German Dual Education System|德国双元制]]职业培训体系中广泛采用的[[Horizontal Coordination|横向协同]]组织模式。当生产技术的快速迭代与技能大纲的理论化导致单一企业（特别是中小微企业与专门化服务企业）因业务范围有限或技术设备不足而无法独立满足国家职业培训条例（Ausbildungsordnung）的全部法定教学模块时，若干企业结成联合体，或中小企业与具备先进实训中心的大型工业骨干企业、跨企业培训中心（ÜBS）签署合作协议，通过分工施训、模块外包与资源共享共同完成整个学徒培养周期。西伦（[[Kathleen Thelen]]）指出，联合培训模式与 2005 年职教法推行的模块化改革相契合，展现了德国体系在面对技能现代化时依托横向网络协同消化培训成本的自适应机制。[[Argument_Thelen_2007_RegGov|(Thelen, 2007, pp. 253, 255)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 指多个不同规模或业务领域的企业通过合同与网络协同，分工承担同一学徒国家大纲规定技能模块的联合培养模式。
@@ -98,7 +102,7 @@ updated: 2026-12-07
 ---
 
 > [!dev-timeline] 概念演变
-> - **1980 年代–1990 年代 — 地方探索** 面对微电子与自动化改造，德国地方工商业界自发萌生企业联合培训实验（Ausbildungsverbund）。
+> - **1980 年代–1990 年代 — 地方探索** 面对微电子与[[Automaticity|自动化]]改造，德国地方工商业界自发萌生企业联合培训实验（Ausbildungsverbund）。
 > - **2005 — 联邦法律确立与推广** 2005 年德国《联邦职业教育法》全面修订，在法律条文中正式鼓励并确认跨企业联合培训的法定地位与模块化运作模式。[[Argument_Thelen_2007_RegGov|(Thelen, 2007, p. 255)]]
 > - **当代深化** 成为德国工业 4.0 转型与中小企业数字化素养赋能的核心协作网络模式。
 
@@ -109,7 +113,7 @@ updated: 2026-12-07
 > > [!axis] 联合培训的企业自主性 vs 协调交易成本分歧
 > > 争论企业结盟施训是提高了生产效率，还是带来了复杂的管理与协调摩擦。
 > >
-> > - **网络协作倡导立场** 认为联合培训实现了社会资本与技术设备的高效复用，是维系协调型资本主义多样性的生动体现。[[Argument_Thelen_2007_RegGov|(Thelen, 2007, p. 255)]]
+> > - **网络协作倡导立场** 认为联合培训实现了社会资本与技术设备的高效复用，是维系协调型[[Varieties of Capitalism|资本主义多样性]]的生动体现。[[Argument_Thelen_2007_RegGov|(Thelen, 2007, p. 255)]]
 > > - **企业实务顾虑立场** 批评跨厂区协调轮岗增加了人事考勤管理成本，且中小企业存在因学徒接触其他企业而发生中途流失的顾虑。
 
 > [!warning|limits] 适用局限

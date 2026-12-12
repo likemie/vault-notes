@@ -9,9 +9,9 @@ subtype: program
 region: us
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 18
-fact_related_level: 1
-fact_related_stars: "⭐"
+fact_related_count: 21
+fact_related_level: 2
+fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
 period: "1990–2003年（最初预算酝酿于1988年）"
 initiator_organization: "美国国立卫生研究院（NIH）与美国能源部（DOE）"
@@ -23,7 +23,9 @@ tags:
   - theme/open-science
 related_concepts:
   - "[[Big Science]]"
+  - "[[Automaticity]]"
   - "[[Paradigm]]"
+  - "[[Horizontal Coordination]]"
   - "[[Research Tool]]"
   - "[[Precompetitive Research]]"
   - "[[Grand Challenges]]"
@@ -33,6 +35,7 @@ related_theories:
 related_methods: []
 related_instruments: []
 related_persons:
+  - "[[Randall Collins]]"
   - "[[Michael Kratsios]]"
 related_facts:
   - "[[National Institutes of Health]]"
@@ -49,17 +52,17 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-07
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 ---
 
 > [!claim] 核心定位
-> 人类基因组计划（Human Genome Project, HGP）是 20 世纪末由美国联邦政府牵头、多国科学家协同推进的标志性[[Big Science|大科学工程]]。在科学政策与创新治理视阈下，该计划是[[Pasteur's Quadrant|巴斯德象限]]（Pasteur's Quadrant）中兼具极高基础生物学机理探索与明确疾病诊疗应用导向的代表性攻坚，通过将完整的人类基因组序列及其自动化测序技术构筑为向全人类免费开放的公共基础设施，彻底重塑了现代生命科学与生物医药产业的底层[[Paradigm|范式]]。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 26, 43–45)]]
+> 人类基因组计划（Human Genome Project, HGP）是 20 世纪末由美国联邦政府牵头、多国科学家协同推进的标志性[[Big Science|大科学工程]]。在科学政策与创新治理视阈下，该计划是[[Pasteur's Quadrant|巴斯德象限]]（Pasteur's Quadrant）中兼具极高基础生物学机理探索与明确疾病诊疗应用导向的代表性攻坚，通过将完整的人类基因组序列及其[[Automaticity|自动化]]测序技术构筑为向全人类免费开放的公共基础设施，彻底重塑了现代生命科学与生物医药产业的底层[[Paradigm|范式]]。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 26, 43–45)]]
 
 > [!program-context] 机构背景
 > - **立项时间 / 实施周期** 最初经费于 1988 年列入罗纳德·里根（Ronald Reagan）总统预算案，1990 年正式由[[National Institutes of Health|美国国立卫生研究院]]（National Institutes of Health, NIH）与[[Department of Energy|美国能源部]]（Department of Energy, DOE）建立部际伙伴关系启动，历经 13 年攻坚，于 2003 年宣布提前完成全部测序任务。
-> - **发起方与跨部门协同** 联邦层级由 NIH 与 DOE 共同主导。DOE 的早期参与源于其在二战后利用核物理手段监测辐射对人类基因突变影响的技术积累；NIH 则统筹全美顶级大学与独立研究所的生物学前沿力量。
+> - **发起方与[[Horizontal Coordination|跨部门协同]]** 联邦层级由 NIH 与 DOE 共同主导。DOE 的早期参与源于其在二战后利用核物理手段监测辐射对人类基因突变影响的技术积累；NIH 则统筹全美顶级大学与独立研究所的生物学前沿力量。
 > - **国际合作网络** 形成由美国、英国（威康信托桑格研究所 [[[Wellcome Trust]] Sanger Institute]）、法国、德国、日本与中国科学家共同组成的国际人类基因组测序联合体（International Human Genome Sequencing Consortium）。
 > - **立项争议与认知突破** 在 1980 年代末立项初期，传统学术界曾引发激烈争论：许多资深生物学家批评该计划耗资巨大、具有单调重复的工程属性，主张应将经费分散给大学单个课题组（Single-PI）开展好奇心驱动的自由探索；支持者则坚信建立统一标准的人类基因组参考图谱将释放巨大的平台红利，成为赋能未来数十年全人类生物医学研究的公共基石。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, p. 43)]]
 
@@ -76,7 +79,7 @@ updated: 2026-11-11
 > [!timeline] 发展历程与里程碑节点
 > - **1988 年 — 预算酝酿与部际共识** 联邦预算正式列入人类基因组测序论证经费，[[National Institutes of Health|NIH]] 与 [[Department of Energy|DOE]] 签署合作谅解备忘录，詹姆斯·沃森（James Watson）出任首任项目负责人。
 > - **1990 年 — 正式启动与[[Big Science|大科学]]建制建立** 国会正式批准 15 年攻坚规划，设定 2005 年完成人类 30 亿碱基对全测序的目标。
-> - **1993 年 — 弗朗西斯·柯林斯（Francis Collins）接任主管** 完善分级测序里程碑，设立道德、法律与社会影响研究（ELSI）专属预算（占总预算 5%），开创了新兴前沿科技伦理前置治理的先河。
+> - **1993 年 — 弗朗西斯·[[Randall Collins|柯林斯]]（Francis Collins）接任主管** 完善分级测序里程碑，设立道德、法律与社会影响研究（ELSI）专属预算（占总预算 5%），开创了新兴前沿科技伦理前置治理的先河。
 > - **1996 年 — 确立《百慕大原则》** 国际联盟一致通过数据 24 小时公开上传规范，确立全球开放科学典范。
 > - **1998 年 — 赛莱拉公司入局与公私竞赛** 商业力量的挑战倒逼公共联盟提升测序效率并升级自动化装备。
 > - **2000 年 — 工作草图联合发布** 比尔·克林顿（Bill Clinton）总统与托尼·布莱尔（Tony Blair）首相联合宣布人类基因组工作草图完成（覆盖率达 90%）。

@@ -8,10 +8,10 @@ aliases:
 summary: "通过收集、测量、分析和报告学习者及其环境的数字痕迹以理解和优化学习的技术与治理实践；既支持个性化自适应与纵向学习增益测查，也在预期治理、先发制人治理、算法主体性规训与构念简化上面临深刻伦理挑战。"
 type: concept
 domain: "educational-technology"
-related_count: 45
-related_level: 4
-related_stars: "💎⭐"
-related_color: "#fdba74"
+related_count: 51
+related_level: 5
+related_stars: "💎⭐⭐"
+related_color: "#fecdd3"
 tags:
   - theme/learning-analytics
   - theme/educational-data-mining
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Epistemology]]"
   - "[[Data Behaviorism]]"
   - "[[Construct]]"
+  - "[[Automaticity]]"
   - "[[Paradigm]]"
   - "[[Formative Assessment]]"
   - "[[Reliability]]"
@@ -48,15 +49,19 @@ related_concepts:
   - "[[Bildung]]"
   - "[[Document]]"
   - "[[Alienation]]"
+  - "[[Learning Management Systems]]"
   - "[[Comparative Education as a Cross-Sectional Area]]"
+  - "[[Anticipatory Governance]]"
   - "[[Variable]]"
   - "[[Open-Mindedness]]"
   - "[[Determinism]]"
   - "[[Disciplina and Doctrina]]"
+  - "[[Synthetic Governance]]"
   - "[[Educational Technology Industry]]"
   - "[[Transhumanism]]"
 related_theories:
   - "[[Behaviorism]]"
+  - "[[Human Capital Theory]]"
 related_methods:
   - "[[Item Response Theory]]"
   - "[[Multiple-Choice Questions]]"
@@ -73,10 +78,11 @@ related_arguments:
   - "[[Argument_Bouckaert_2023_OECD]]"
   - "[[Argument_Amos_2022_Springer]]"
   - "[[Argument_Jornitz_2022_Bildung_algorithmic]]"
+  - "[[Argument_Beech_2025_CE]]"
 confidence: high
 status: completed
 created: 2026-05-08
-updated: 2026-12-09
+updated: 2026-12-12
 ---
 
 ---
@@ -91,7 +97,7 @@ updated: 2026-12-09
 > - **边界** 区别于纯粹的后台数据统计，学习分析的核心在于服务教学干预与意义理解；若脱离教育学[[Epistemology\|认识论]]指导，单纯的算法关联极易退化为[[Data Behaviorism\|数据行为主义]]与[[Construct\|构念]]代表性不足。
 
 > [!boundary]- 概念边界
-> - 不等于 **教育数据挖掘（Educational Data Mining, EDM）** EDM 更偏向计算机科学与统计学导向，侧重于算法自动化发现新模式；学习分析更偏向教育学与人类中心导向，侧重于辅助教师与学生解释数据、开展形成性干预。[[Argument_Thompson_2022_Promising_Student\|(Thompson et al., 2022, p. 224)]]
+> - 不等于 **教育数据挖掘（Educational Data Mining, EDM）** EDM 更偏向计算机科学与统计学导向，侧重于算法[[Automaticity|自动化]]发现新模式；学习分析更偏向教育学与人类中心导向，侧重于辅助教师与学生解释数据、开展形成性干预。[[Argument_Thompson_2022_Promising_Student\|(Thompson et al., 2022, p. 224)]]
 > - 不等于 **学术分析（Academic Analytics）** 学术分析聚焦高校机构层面的运营效率、招生配额、财务与科研产出指标；学习分析严格聚焦教学法、学习过程与学生认知发展本身。
 
 ---
@@ -157,11 +163,11 @@ updated: 2026-12-09
 ---
 
 > [!dev-timeline] 学习分析发展演进历程
-> - **2000 年代中 — 教育数据挖掘（EDM）萌芽** 随着学习管理系统（LMS, 如 Moodle/Blackboard）普及，研究者开始运用关联规则、分类与聚类算法挖掘学生日志数据。
+> - **2000 年代中 — 教育数据挖掘（EDM）萌芽** 随着[[Learning Management Systems|学习管理系统]]（LMS, 如 Moodle/Blackboard）普及，研究者开始运用关联规则、分类与聚类算法挖掘学生日志数据。
 > - **2011 年 — 学习分析（LA）概念正式确立** 首届国际学习分析与知识大会（LAK 2011）召开，正式将 LA 定义为聚焦人类学习理解与优化的[[Comparative Education as a Cross-Sectional Area|交叉学科]]，与偏重算法的 EDM 形成互补。
 > - **2010 年代中 — [[Preemptive Governance\|先发制人治理]]与在线自测（[[Online Self-Assessment\|OSA]]）应用** 欧美高校将 LA 技术前移至招生与衔接阶段，通过在线自测构建[[Digital Self\|数字自我]]并开展先发制人式生源管理。[[Argument_Thompson_2022_Promising_Student\|(Thompson et al., 2022, p. 224)]]
 > - **2010 年代末 — 国家级[[Learning Gain\|学习增益]]（Learning Gain）大规模试验** 英国 [[Higher Education Funding Council for England\|HEFCE]]（2014–2018）、德国 [[KoKoHs Program\|KoKoHs]] 与意大利 [[TECO Project\|TECO]] 运用机考分析与 [[Collegiate Learning Assessment\|CLA+]] 等工具开展院校增值测查。HEFCE 计划覆盖英国 70 余所高校的 13 项试验。这些试验表明跨年级学习增益可以测查，同时促使高校反思内部教学考核，分析重点从点击流转向高阶认知增益。[[Argument_Bouckaert_2023_OECD\|(Bouckaert, 2023, pp. 17–19)]]
-> - **2020 年代至今 — 生成式 AI 时代的多模态分析与编年[[Anticipatory Governance|预期治理]]转向** 面对大语言模型冲击，学习分析转向多模态过程性证据整合，探索克服选择题分析[[Construct|构念]]代表性不足；同时 [[Argument_Beech_2025_CE|Beech et al. (2025, p. 193)]] 结合 Webb et al. (2020, pp. 287–289) 指出，学习分析平台（LAPs）在审计既往表现时预测未来学习结果，借由串接过去、现在与未来的编年计算实施[[Anticipatory Governance|预期治理]]，并借人工智能加速自 1950 年代以来的编年认识论与[[Human Capital Theory|人力资本]]绩效取向。
+> - **2020 年代至今 — 生成式 AI 时代的多模态分析与编年[[Anticipatory Governance|预期治理]]转向** 面对大语言模型冲击，学习分析转向多模态过程性证据整合，探索克服[[Multiple-Choice Questions|选择题]]分析[[Construct|构念]]代表性不足；同时 [[Argument_Beech_2025_CE|Beech et al. (2025, p. 193)]] 结合 Webb et al. (2020, pp. 287–289) 指出，学习分析平台（LAPs）在审计既往表现时预测未来学习结果，借由串接过去、现在与未来的编年计算实施[[Anticipatory Governance|预期治理]]，并借人工智能加速自 1950 年代以来的编年认识论与[[Human Capital Theory|人力资本]]绩效取向。
 
 ---
 

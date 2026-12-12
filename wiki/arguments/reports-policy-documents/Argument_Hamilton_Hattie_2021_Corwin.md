@@ -7,7 +7,7 @@ title: "Argument_Hamilton_Hattie_2021_Corwin"
 argument_key: "Argument_Hamilton_Hattie_2021_Corwin"
 argument_display_title: "Getting to G.O.L.D.: The Visible Learning approach to unleashing education improvement"
 argument_kind: "report"
-argument_related_count: 65
+argument_related_count: 66
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -41,6 +41,7 @@ related_concepts:
   - "[[Spirals of Inquiry]]"
   - "[[Socioeconomic Status]]"
   - "[[Creativity]]"
+  - "[[Automaticity]]"
   - "[[Global Education Reform Movement]]"
   - "[[School Inspection]]"
   - "[[Performance Pay]]"
@@ -104,7 +105,7 @@ related_arguments:
   - "[[Argument_Slavin_2002_ER]]"
 status: active
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-12
 ---
 
 ---
@@ -178,7 +179,7 @@ updated: 2026-12-08
 > > [!feature] 当代教育系统面临的三大挑战（pp. 3–4）
 > > - **就学机会挑战** 全球仍有 2.63 亿儿童和青少年失学，占青少年总数的五分之一且女生偏多，人数超过美国、加拿大、英国、荷兰、北欧、澳大利亚与新西兰儿童人口的总和（UIS, 2019）。
 > > - **教育公平挑战** 在普及就学的发达国家，学业结果仍缺乏保障；[[OECD|经济合作与发展组织]]（Organisation for Economic Co-operation and Development，OECD）国家平均有 14% 的学生未能高中毕业，英国男生高达 21%，美国为 18%，澳大利亚为 17%（OECD, 2019）。
-> > - **未来技能挑战** 现行学校体系沿袭工业时代模式；随着算法接管选股、病理诊断与法律审查等常规工作（Ford, 2017），缺乏好奇心、[[Creativity|创造力]]、协作、批判反思与沟通五项能力的群体将面临被自动化替代的风险（Harari, 2019; Fullan & Scott, 2014; Jefferson & Anderson, 2017）。
+> > - **未来技能挑战** 现行学校体系沿袭工业时代模式；随着算法接管选股、病理诊断与法律审查等常规工作（Ford, 2017），缺乏好奇心、[[Creativity|创造力]]、协作、批判反思与沟通五项能力的群体将面临被[[Automaticity|自动化]]替代的风险（Harari, 2019; Fullan & Scott, 2014; Jefferson & Anderson, 2017）。
 
 > [!sub-claim] 2. 制度改革停在表层，教师课堂信念才是成败关键
 > 许多国家的教育改革日益趋同于[[Global Education Reform Movement|全球教育改革运动]]（Global Education Reform Movement，GERM）的标准化政策组合（Sahlberg, 2015; p. 4）。

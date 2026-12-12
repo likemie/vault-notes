@@ -9,7 +9,7 @@ aliases:
 summary: "将人工智能系统视为受认知理论约束的可运行计算代理（虚拟学习者或受限数字孪生），通过八项效度标准与三层机制评估检验人类学习过程，实现从工程预测工具向可证伪理论载体的转化。"
 type: concept
 domain: "educational-psychology"
-related_count: 22
+related_count: 25
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -35,11 +35,14 @@ related_concepts:
   - "[[Operationalization]]"
   - "[[Falsification]]"
   - "[[AI Agent in Education]]"
+  - "[[Automaticity]]"
   - "[[Human Cognitive Architecture]]"
   - "[[Metacognition]]"
-related_theories: []
+related_theories:
+  - "[[ACT-R]]"
 related_methods:
   - "[[Pilot Testing]]"
+  - "[[Knowledge Tracing]]"
   - "[[Ablation Study]]"
   - "[[Reinforcement Learning]]"
   - "[[Representation Analysis]]"
@@ -83,7 +86,7 @@ updated: 2026-12-12
 > | 核心定位 | 作为心理学与学习科学理论的可运行检验工具 | 作为支持教学实践与[[Learning Analytics\|学习分析]]的工程应用系统 |
 > | 评价标准 | 机制透明度、[[Construct Validity\|构念效度]]、学习轨迹与错误特征契合度 | 预测准确率、教学成效或系统交互效率 |
 > | 内部状态要求 | 内部[[Variable\|变量]]须映射至技能、迷思概念或记忆动态并具因果作用 | 允许黑箱优化，只要外部输出或推荐准确即可 |
-> | 典型角色示例 | 受限知识追踪模型用于检验[[Working Memory\|工作记忆]]与焦虑机制 | 知识追踪模型仅用于预测下一题正误或排程练习 |
+> | 典型角色示例 | 受限知识追踪模型用于检验[[Working Memory\|工作记忆]]与焦虑机制 | [[Knowledge Tracing\|知识追踪]]模型仅用于预测下一题正误或排程练习 |
 
 ---
 
@@ -120,14 +123,14 @@ updated: 2026-12-12
 ---
 
 > [!dev-timeline] 概念演变
-> - **1950s–1990s — 早期可执行理论与符号架构** 通用问题求解器（General Problem Solver, GPS）、认知架构如自适应控制思维-理性架构（Adaptive Control of Thought—Rational, ACT-R）与 Soar，以及 Rumelhart and McClelland (1985) 的早期联结主义过去时态习得网络，确立了通过可运行程序检验认知假设的传统。
+> - **1950s–1990s — 早期可执行理论与符号架构** 通用问题求解器（General Problem Solver, GPS）、认知架构如[[ACT-R|自适应控制思维-理性架构]]（Adaptive Control of Thought—Rational, ACT-R）与 Soar，以及 Rumelhart and McClelland (1985) 的早期联结主义过去时态习得网络，确立了通过可运行程序检验认知假设的传统。
 > - **2010s–2020s — 现代学习型 AI 的规模扩展** 深度神经网络、[[Reinforcement Learning|强化学习]][[AI Agent in Education|智能体]]与大语言模型（Large Language Models, LLMs）使模型能够从自然语言与多模态交互中学习并实现跨任务迁移，同时加剧了黑箱不透明性与捷径学习风险。
 > - **2026 — 教育心理学八项效度标准整合** [[Argument_Wang_2026_EPR|Wang et al. (2026)]] 系统提出将 AI 认知模型从单纯的工程预测工具界定为受八项效度标准约束的理论工具，并构建跨模型家族的机制评估管线。
 
 ---
 
 > [!warning|limits] 适用局限与伦理边界
-> - 当认知模型纳入动机、情感与投入度等敏感构念时，若直接将探索性研究模型部署为学校决策系统，可能引发隐私泄露、自动化标签化与赤字叙事风险。在基础教育场景中，须坚持数据最小化、有意义的选择退出机制、研究模型与教学部署系统的严格隔离、人类教师的最终覆核权以及跨群体公平性验证。[[Argument_Wang_2026_EPR|(Wang et al., 2026)]]
+> - 当认知模型纳入动机、情感与投入度等敏感构念时，若直接将探索性研究模型部署为学校决策系统，可能引发隐私泄露、[[Automaticity|自动化]]标签化与赤字叙事风险。在基础教育场景中，须坚持数据最小化、有意义的选择退出机制、研究模型与教学部署系统的严格隔离、人类教师的最终覆核权以及跨群体公平性验证。[[Argument_Wang_2026_EPR|(Wang et al., 2026)]]
 
 ---
 

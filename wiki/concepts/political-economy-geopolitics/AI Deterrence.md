@@ -7,7 +7,7 @@ aliases:
 summary: "指在21世纪软件世纪中，大国战略安全与地缘均势不再主要取决于传统动能硬件与核武器物理存量，而转由人工智能算法、自主无人系统、边缘算力与敏捷软件开发能力所决定的新型战略威慑形态。强调软件跃居指挥调度中枢、硬件降维为执行载体，以低成本分布式算法蜂群重构非对称攻防成本，为伦理约束下的民主政体提供常规威慑支柱。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 27
+related_count: 28
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -22,6 +22,7 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Other Transaction Authority]]"
   - "[[Man-Computer Symbiosis]]"
+  - "[[Automaticity]]"
   - "[[Emergence]]"
   - "[[Swarm Intelligence]]"
   - "[[Technological Republic]]"
@@ -54,7 +55,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-07
-updated: 2026-11-26
+updated: 2026-12-12
 ---
 
 ---
@@ -90,7 +91,7 @@ updated: 2026-11-26
 
 > [!boundary]- 概念边界
 > - 不等于传统核威慑（Nuclear Deterrence / MAD） — 核威慑依托相互保证毁灭的极端物理摧毁与放射性灾难维系恐怖平衡；AI 威慑依托实时情境感知、精准瘫痪对手指挥通信与快速消除威胁的非核常规高维控制。
-> - 不等于机械化武器的简单自动化（Simple Automation） — 简单自动化仅在预设规则下执行单一机械操作；AI 威慑要求多模态大模型在不确定、强对抗战场环境下实现自适应推理、动态目标重构与跨域蜂群协同。
+> - 不等于机械化武器的简单[[Automaticity|自动化]]（Simple Automation） — 简单自动化仅在预设规则下执行单一机械操作；AI 威慑要求多模态大模型在不确定、强对抗战场环境下实现自适应推理、动态目标重构与跨域蜂群协同。
 > - 不等于完全失控的算法暴走（Runaway Lethal Autonomy） — AI 威慑强调在民主法律与伦理框架下构建严格的人机协同机制，通过透明的战略意图展示形成可信威慑，而非放任算法做出无约束决策。
 
 ---

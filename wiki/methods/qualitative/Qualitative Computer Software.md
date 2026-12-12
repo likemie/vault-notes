@@ -10,7 +10,7 @@ summary: "用于辅助质性研究中文本、音频与图像数据组织、编�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 53
+method_related_count: 57
 method_related_level: 5
 method_related_stars: "💎⭐⭐"
 method_related_color: "#dbeafe"
@@ -21,6 +21,7 @@ tags:
   - research-methodology
   - software
 related_concepts:
+  - "[[Automaticity]]"
   - "[[Generative Artificial Intelligence]]"
   - "[[Document]]"
   - "[[Unit of Analysis]]"
@@ -39,9 +40,11 @@ related_concepts:
   - "[[Operationalization]]"
   - "[[Discourse]]"
   - "[[Epistemic Friction]]"
+  - "[[Alienation]]"
   - "[[Rich and Thick Description]]"
   - "[[AI Hallucination]]"
   - "[[Reliability]]"
+  - "[[Professional Support Staff]]"
 related_theories:
   - "[[Phenomenology]]"
   - "[[Third Generation Activity Theory]]"
@@ -70,7 +73,8 @@ related_methods:
   - "[[Data Display]]"
   - "[[Semi-structured Interview]]"
 related_persons: []
-related_facts: []
+related_facts:
+  - "[[Recommendation-Based Graduate Admission System]]"
 related_arguments:
   - "[[Argument_Creswell_2022_SAGE]]"
   - "[[Argument_Cohen_Manion_Morrison_2011_Routledge]]"
@@ -82,13 +86,13 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-06-01
-updated: 2026-12-07
+updated: 2026-12-12
 ---
 
 ---
 
 > [!def] Qualitative Computer Software
-> 质性计算机软件（Qualitative Computer Software），通常称为计算机辅助质性数据分析软件（Computer Assisted Qualitative Data Analysis Software，CAQDAS），是指用于辅助[[Qualitative Research\|质性研究]]中组织、排序、存储、检索和分析文本、音频与图像数据库的专用程序与智能分析系统（Guest et al., 2012; 引自 [[Argument_Creswell_2022_SAGE\|Creswell & Creswell, 2022, Ch9, p. 206]]）。传统 CAQDAS（如 NVivo、MAXQDA、ATLAS.ti、Dedoose 等）的核心逻辑是“标记与检索”（code-and-retrieve），主要承担机械性管理与关系数据库支持，本身并不进行自动化的理论诠释；随着[[Generative Artificial Intelligence\|生成式人工智能]]与大语言模型（LLM）的发展，计算工具进一步演进为具备语义理解、概念初筛与交互式探索能力的认知协同系统，但质性研究中对经验脉络的主观赋意与效度核验责任始终由人类研究者承担。[[Argument_Cohen_Manion_Morrison_2011_Routledge\|(Cohen et al., 2011, pp. 537, 576)]]
+> 质性计算机软件（Qualitative Computer Software），通常称为计算机辅助质性数据分析软件（Computer Assisted Qualitative Data Analysis Software，CAQDAS），是指用于辅助[[Qualitative Research\|质性研究]]中组织、排序、存储、检索和分析文本、音频与图像数据库的专用程序与智能分析系统（Guest et al., 2012; 引自 [[Argument_Creswell_2022_SAGE\|Creswell & Creswell, 2022, Ch9, p. 206]]）。传统 CAQDAS（如 NVivo、MAXQDA、ATLAS.ti、Dedoose 等）的核心逻辑是“标记与检索”（code-and-retrieve），主要承担机械性管理与关系数据库支持，本身并不进行[[Automaticity|自动化]]的理论诠释；随着[[Generative Artificial Intelligence\|生成式人工智能]]与大语言模型（LLM）的发展，计算工具进一步演进为具备语义理解、概念初筛与交互式探索能力的认知协同系统，但质性研究中对经验脉络的主观赋意与效度核验责任始终由人类研究者承担。[[Argument_Cohen_Manion_Morrison_2011_Routledge\|(Cohen et al., 2011, pp. 537, 576)]]
 
 > [!method-scope] 方法范围
 > - **研究对象** 访谈[[Transcription in Qualitative Research\|转录]]稿、[[Field Notes\|田野笔记]]、政策与历史[[Document|文献]]、[[Questionnaire\|问卷]]开放式回答、音视频记录及多模态图像资料。
@@ -179,7 +183,7 @@ updated: 2026-12-07
 >   - 涉及地方高度口语化方言、深层双关隐喻或特定亚文化禁忌的文本：传统检索与大语言模型极易误判，必须依赖研究者密集的本土化语境核验。
 > - **不适合使用**
 >   - 将软件作为“自动化结论生成机”，研究者放弃对经验材料的直接阅读与[[Reflexivity\|反身性]]诠释。
->   - 数据量极小（如 1–3 个个案）且研究聚焦于整体生命史体验的研究，过度复杂的软件节点建模反而会增加不必要的[[Epistemic Friction\|认知摩擦]]与疏离感。
+>   - 数据量极小（如 1–3 个个案）且研究聚焦于整体生命史体验的研究，过度复杂的软件节点建模反而会增加不必要的[[Epistemic Friction\|认知摩擦]]与[[Alienation|疏离]]感。
 
 ---
 
@@ -203,7 +207,7 @@ updated: 2026-12-07
 > | | [[Data Display\|数据展示]] | 协同呈现 | 借助软件输出的树状图、共现矩阵与网络拓扑图空间化呈现分析发现。 |
 > | **质量控制与[[Epistemology\|认识论]]准则** | [[Audit Trail\|审计追踪]] | [[Reliability\|信度]]保障 | 记录编码演变、版本迭代、备忘录链条与人机交互日志以确保分析透明可审。 |
 > | | [[Qualitative Codebook\|质性编码手册]] | 质量工具 | 为软件内多编码者协同或大模型提示词提供统一的[[Operationalization\|操作化]]定义与样例约束。 |
-> | | [[Reflexivity\|反身性]] | 认识论准则 | 确保研究者对软件自动检索与模型生成建议保持警惕，捍卫人类最终诠释权。 |
+> | | [[Reflexivity\|反身性]] | 认识论准则 | 确[[Recommendation-Based Graduate Admission System\|保研]]究者对软件自动检索与模型生成建议保持警惕，捍卫人类最终诠释权。 |
 
 ---
 
@@ -211,5 +215,5 @@ updated: 2026-12-07
 > - [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch28\|Cohen et al. (2011)]]（亦见 [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch30\|Ch. 30]]） — 系统总结 CAQDAS 的功能类型、Kelle 六步规程与[[Reliability\|信度]]效度机制，并深入探讨大语言模型智能辅助编码的三大进路、[[Paradigm\|范式]]对比与[[Meaningful Human Control|人在回路]]准则。
 > - [[Argument_Creswell_2022_SAGE\|Creswell & Creswell (2022, Ch. 9)]] — 阐明计算机软件辅助[[Winnowing\|数据筛选]]与 5–7 个主题聚合的实操流程，强调软件不替代研究者分析责任，并梳理现代主流软件包。
 > - [[Argument_Wang_2025_CE\|Wang and McLaughlin (2025)]] — 在 NVivo 11 中结合[[Open Coding\|开放编码]]与基于[[Third Generation Activity Theory\|第三代活动理论]]（3GAT）六构件的[[Template Analysis\|模板分析]]，对 25 份[[Semi-structured Interview\|半结构化访谈]]展开扎根编码与矛盾解析。
-> - [[Argument_DeJong_2024_SHE\|de Jong and del Junco (2024)]] — 依托 NVivo 12.6.1 软件参照 Gioia 归纳方法对 54 篇高校专业支持人员实证文献进行三层数据结构编码。
+> - [[Argument_DeJong_2024_SHE\|de Jong & del Junco (2024)]] — 依托 NVivo 12.6.1 软件参照 Gioia 归纳方法对 54 篇[[Professional Support Staff|高校专业支持人员]]实证文献进行三层数据结构编码。
 > - [[Argument_DeJong_2026_SHE\|de Jong (2026)]] — 将 22 份专业支持人员访谈逐字转录稿导入 NVivo 12 软件开展开放编码与主题归类，归纳出 164 段资源管理相关引文（pp. 1244–1245）。

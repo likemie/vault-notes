@@ -8,7 +8,7 @@ summary: "质性数据分析中将文本、图像及多模态数据拆解分段�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 81
+method_related_count: 82
 method_related_level: 8
 method_related_stars: "💎💎⭐⭐"
 method_related_color: "#dbeafe"
@@ -49,6 +49,7 @@ related_concepts:
   - "[[Operationalization]]"
   - "[[Cognitive Bias]]"
   - "[[Positivism]]"
+  - "[[Automaticity]]"
 related_theories:
   - "[[Phenomenology]]"
 related_methods:
@@ -109,7 +110,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-01
-updated: 2026-12-08
+updated: 2026-12-12
 ---
 
 ---
@@ -322,7 +323,7 @@ updated: 2026-12-08
 > | | [[Intercoder Agreement\|编码者间一致性]] | [[Reliability\|信度]]指标 | 评估不同研究者独立赋码的一致程度（信度通常要求 ≥80%）。 |
 > | | [[Inter-Rater Reliability\|评分者间信度]] | 信度保障 | 多位观察员或编码员独立赋码时的等值性与容差认证体系。 |
 > | | [[Teach Classroom Observation Tool]] | 实证工具 | 课堂连续质性实录与行为锚定高推论赋码的典型工具。 |
-> | | [[Qualitative Computer Software\|质性计算机软件]] | 辅助工具 | 提供编码节点管理、层级构建、反身备忘录与自动化布尔检索。 |
+> | | [[Qualitative Computer Software\|质性计算机软件]] | 辅助工具 | 提供编码节点管理、层级构建、反身备忘录与[[Automaticity\|自动化]]布尔检索。 |
 
 ---
 

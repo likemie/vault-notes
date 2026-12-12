@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: "uk"
 person_region: "uk"
-person_related_count: 15
+person_related_count: 17
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -39,11 +39,13 @@ related_concepts:
   - "[[Creativity Training]]"
   - "[[Divergent Thinking]]"
   - "[[Positivism]]"
+  - "[[Automaticity]]"
 related_theories: []
 related_methods:
   - "[[Meta-analysis]]"
 related_instruments: []
 related_persons:
+  - "[[Alexandre de Rhodes]]"
   - "[[Alex Osborn]]"
 related_facts:
   - "[[Skills Toward Employment and Productivity]]"
@@ -53,7 +55,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-03
-updated: 2026-11-02
+updated: 2026-12-12
 ---
 
 ---
@@ -72,7 +74,7 @@ updated: 2026-11-02
 
 > [!timeline] 生平与职涯
 > - **1933 年** 出生于马耳他，早年就读于马耳他圣爱德华学院，后获得马耳他大学医学学士学位。
-> - **1950 年代** 作为罗德学者前往牛津大学基督教会学院攻读心理学与生理学，获得荣誉硕士学位，随后获得剑桥大学医学博士学位（Ph.D.）。
+> - **1950 年代** 作为[[Alexandre de Rhodes|罗德]]学者前往牛津大学基督教会学院攻读心理学与生理学，获得荣誉硕士学位，随后获得剑桥大学医学博士学位（Ph.D.）。
 > - **1967 年** 出版《The Use of [[Lateral Thinking]]》，正式提出“侧向思维”[[Construct\|构念]]，掀起全球关于打破逻辑线性思考的思维革命。
 > - **1969 年** 出版重磅学术代表作《The Mechanism of Mind》，先驱性地提出大脑作为自组织非对称模式形成系统的脑神经动力学理论。
 > - **1970 年** 出版《Lateral Thinking: [[Creativity]] [[Skills Toward Employment and Productivity|Step]] by Step》，正式确立 PO 激发、随机词输入与侧向谜题等结构化心智工具。
@@ -137,4 +139,4 @@ updated: 2026-11-02
 > |:-----|:-----|:-----|
 > | [[Lateral Thinking]] | 概念 | 理论创立人，提出自组织心智模型与四大操作工具体系。 |
 > | [[Creativity Training]] | 概念 | 实践领军者，创立 CoRT 全球思维课程与高阶侧向谜题演练。 |
-> | [[Cognitive Flexibility]] | 概念 | 机制先驱，阐明打破自动化思维定势、实现范畴转换的认知哲学。 |
+> | [[Cognitive Flexibility]] | 概念 | 机制先驱，阐明打破[[Automaticity\|自动化]]思维定势、实现范畴转换的认知哲学。 |

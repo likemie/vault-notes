@@ -27,6 +27,7 @@ related_concepts:
   - "[[Variable]]"
   - "[[Technology Transfer]]"
   - "[[Economic and Industrial Espionage]]"
+  - "[[Automaticity]]"
   - "[[Return on Investment]]"
   - "[[Educational Level]]"
   - "[[Heterogeneity]]"
@@ -44,7 +45,6 @@ related_methods:
   - "[[Perpetual Inventory Method]]"
   - "[[Analytic Framework]]"
 related_persons:
-  - "[[Jack Douglas]]"
   - "[[Robert J. Gordon]]"
 related_facts:
   - "[[International Reading Association]]"
@@ -58,13 +58,13 @@ related_instruments: []
 confidence: high
 status: active
 created: 2026-06-26
-updated: 2026-11-03
+updated: 2026-12-12
 ---
 
 ---
 
 > [!def] Total Factor Productivity
-> **全要素生产率（Total Factor Productivity, TFP / 索洛残差）** 是宏观与产业经济学中衡量生产效率的核心指标，指在总产出增长中扣除资本存量与劳动投入等有形要素增长贡献后的剩余部分（Residual）。在柯布-[[Jack Douglas|道格拉斯]]（Cobb-Douglas）生产函数框架下，全要素生产率通常表述为索洛残差（Solow residual）：$\ln A_{jt} = \ln y_{jt} - \alpha_j \ln k_{jt}$（其中 $y_{jt}$ 为人均产出，$k_{jt}$ 为资本劳动比，$\alpha_j$ 为资本产出弹性）。它综合反映了前沿技术进步、工艺改进、组织管理创新、资源重置效率及[[Learning by Doing|干中学]]经验积累对经济增长的总体贡献。在跨国经济竞争与现代产业战略中，先进制造业由于其极高的研发密集度与跨行业外溢性，被公认为驱动全社会全要素生产率持续增长的战略引擎。[[Argument_Glitz_2020_AmEconRev|(Glitz & Meyersson, 2020, pp. 1075–1078)]]; [[Argument_Reynolds_2024_JICT|(Reynolds, 2024, pp. 1–3, 14–15)]]
+> **全要素生产率（Total Factor Productivity, TFP / 索洛残差）** 是宏观与产业经济学中衡量生产效率的核心指标，指在总产出增长中扣除资本存量与劳动投入等有形要素增长贡献后的剩余部分（Residual）。在柯布-道格拉斯（Cobb-Douglas）生产函数框架下，全要素生产率通常表述为索洛残差（Solow residual）：$\ln A_{jt} = \ln y_{jt} - \alpha_j \ln k_{jt}$（其中 $y_{jt}$ 为人均产出，$k_{jt}$ 为资本劳动比，$\alpha_j$ 为资本产出弹性）。它综合反映了前沿技术进步、工艺改进、组织管理创新、资源重置效率及[[Learning by Doing|干中学]]经验积累对经济增长的总体贡献。在跨国经济竞争与现代产业战略中，先进制造业由于其极高的研发密集度与跨行业外溢性，被公认为驱动全社会全要素生产率持续增长的战略引擎。[[Argument_Glitz_2020_AmEconRev|(Glitz & Meyersson, 2020, pp. 1075–1078)]]; [[Argument_Reynolds_2024_JICT|(Reynolds, 2024, pp. 1–3, 14–15)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** TFP 刻画了生产函数中无法由可观测有形要素投入直接解释的部分——经济学史中常被称为“对无知程度的度量”（Abramovitz, 1956），囊括了技术发明、组织效率、[[Human Capital Theory|人力资本]]质量提升与网络外溢红利。
@@ -93,7 +93,7 @@ updated: 2026-11-03
 > |:---|:---|:---|:---|:---|
 > | **核算公式** | $Y / (K^\alpha L^{1-\alpha})$ 或索洛残差 | $Y / L$（总产出 / 劳动用工量） | $Y / K$（总产出 / 资本存量） | 纳入环境负外部性后的方向性距离函数 |
 > | **涵盖要素** | 综合涵盖资本、劳动、技术与组织协同。 | 仅直接对应劳动投入。 | 仅直接对应物质资本存量。 | 资本、劳动、能源消耗及环境污染物排放。 |
-> | **核心驱动力** | 原始前沿创新、工艺改良、[[Learning by Doing\|干中学]]与资源重置。 | 自动化装备升级（资本深化）、劳动力熟练度。 | 产能利用率、设备运转周期与资本周转。 | 清洁能源替代、绿色工艺改造与节能减排。 |
+> | **核心驱动力** | 原始前沿创新、工艺改良、[[Learning by Doing\|干中学]]与资源重置。 | [[Automaticity\|自动化]]装备升级（资本深化）、劳动力熟练度。 | 产能利用率、设备运转周期与资本周转。 | 清洁能源替代、绿色工艺改造与节能减排。 |
 > | **政策应用重点** | 国家长期技术创新战略与产业升级评估。 | 工资协商、岗位技能培训与人均薪酬挂钩。 | 固定资产[[Return on Investment\|投资回报率]]与产能过剩预警。 | 双碳目标考核、环境规制与可持续转型评价。 |
 
 ---

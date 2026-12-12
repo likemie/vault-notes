@@ -10,7 +10,7 @@ aliases:
 summary: "包含显式概念节点、指示连线、命题连接词与跨分支横向交叉连接，用于结构化表征复杂领域知识与语义命题关系的高阶认知建模与评价工具。在有意义学习与科学教育中，它为深层知识整合提供严密语法，既是促学支架亦是诊断认知结构的评价工具。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 40
+related_count: 41
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -27,6 +27,7 @@ related_concepts:
   - "[[Creativity]]"
   - "[[Argument Mapping]]"
   - "[[Ontology]]"
+  - "[[Automaticity]]"
   - "[[Divergent Thinking]]"
   - "[[Critical Thinking]]"
   - "[[Higher-Order Thinking Skills]]"
@@ -69,7 +70,7 @@ related_persons:
 confidence: high
 status: active
 created: 2026-08-25
-updated: 2026-12-03
+updated: 2026-12-12
 ---
 
 > [!def] Concept Mapping
@@ -90,7 +91,7 @@ updated: 2026-12-03
 > [!boundary]- 概念边界辨析
 > - **不等于 [[Mind Mapping\|思维导图]]（Mind Mapping）** 思维导图围绕单一中心呈树状辐射，分支上仅标注极简关键词，不强制要求连线关系词；概念图采用多中心网络拓扑，必须具备明确的命题连接词（如“导致”、“包含”、“转化为”）并强调跨分支交叉连线。
 > - **不等于 [[Argument Mapping\|论证图]]（Argument Mapping）** 论证图依循非形式逻辑的论辩语法（主张、理由、保证、证据、反驳），强调推论链条的逻辑严密性与说服力；概念图关注概念之间的语义与[[Ontology\|本体论]]关系，而非辩护与反驳。
-> - **不等于 计算机知识图谱（Knowledge Graph）** 知识图谱面向机器自动化处理与海量实体三元组索引；概念图面向人类学习者的认知同化、概念建构与心理模型显性化。
+> - **不等于 计算机知识图谱（Knowledge Graph）** 知识图谱面向机器[[Automaticity|自动化]]处理与海量实体三元组索引；概念图面向人类学习者的认知同化、概念建构与心理模型显性化。
 
 ---
 

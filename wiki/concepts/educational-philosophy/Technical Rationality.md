@@ -10,7 +10,7 @@ aliases:
 summary: "将专业实践与教育治理窄化为手段-目的因果计算与去情境化技术控制的实证主义模型；在微观教学中剥夺教师专业判断，在宏观政策与比较教育中将教育退化为劳动力技能规训并侵蚀全人教化"
 type: concept
 domain: "educational-philosophy"
-related_count: 155
+related_count: 159
 related_level: 15
 related_stars: "💎💎💎💎💎"
 related_color: "#ddd6fe"
@@ -47,6 +47,7 @@ related_concepts:
   - "[[Geisteswissenschaften]]"
   - "[[Disciplina and Doctrina]]"
   - "[[Doxa]]"
+  - "[[Automaticity]]"
   - "[[Governing by Numbers]]"
   - "[[Space of Equivalence]]"
   - "[[Scientifically Based Research]]"
@@ -59,6 +60,7 @@ related_concepts:
   - "[[Dynamic Assessment]]"
   - "[[Neo-Taylorism]]"
   - "[[Self-Efficacy]]"
+  - "[[Instrumental Rationality]]"
   - "[[Visible Learning]]"
   - "[[Problem Finding]]"
   - "[[New Public Management]]"
@@ -124,6 +126,7 @@ related_methods:
   - "[[Documentary Analysis]]"
   - "[[In-depth Interview]]"
   - "[[Qualitative Interview]]"
+  - "[[External Auditor]]"
 related_instruments: []
 related_persons:
   - "[[Donald A. Schön]]"
@@ -182,10 +185,11 @@ related_arguments:
   - "[[Argument_Hill_2022_FacilitatingActors]]"
   - "[[Argument_Barrenechea_2023_JEC]]"
   - "[[Argument_Ertl_2006_ORE]]"
+  - "[[Argument_Green_2016_IJRME]]"
 confidence: high
 status: active
 created: 2026-05-03
-updated: 2026-12-08
+updated: 2026-12-12
 ---
 
 ---
@@ -241,7 +245,7 @@ updated: 2026-12-08
 > - **[[Value Neutrality\|价值中立]]与目标[[Epoché\|悬置]]（VALUE Neutrality & Objective Fixation）** 预设教育目标是[[Doxa\|不言自明]]的既定前提，拒绝在技术层面反思“为何要教”与“何为良好的教育”，仅追逐效率最大化。
 > - **专家特权与线性单向传输（Expert Privilege & Linear Transmission）** 确立学术研究者对因果真理的垄断地位，把知识传播构想为从大学向学校自上而下的单向输送。[[Argument_Nelson_2017_EducRes\|(Nelson & Campbell, 2017, p. 127)]]
 > - **去情境化可量化迷执（Decontextualised Quantificationalism）** 倾向于将所有教育现象转化为可测量的[[Variable\|变量]]与标准量化指标，排斥质性、情境性与主观意义维度的证据。
-> - **自动化回路修辞与算法中立迷思（Automated Loop Rhetoric & Neutrality Fallacy）** 预设学校监测系统能够实现从数据抽取、模型拟合到即时反馈的自动化回路，以技术中立修辞掩盖代码脚本的选择性、指标加权的政治裁决与做数据微观调配中的即兴妥协。[[Argument_Hartong_Forschler_2019_BDS\|(Hartong & Förschler, 2019, pp. 4–5)]]
+> - **[[Automaticity|自动化]]回路修辞与算法中立迷思（Automated Loop Rhetoric & Neutrality Fallacy）** 预设学校监测系统能够实现从数据抽取、模型拟合到即时反馈的自动化回路，以技术中立修辞掩盖代码脚本的选择性、指标加权的政治裁决与做数据微观调配中的即兴妥协。[[Argument_Hartong_Forschler_2019_BDS\|(Hartong & Förschler, 2019, pp. 4–5)]]
 > - **去政治化技术官僚规训（Technocratic Schooling De-politicisation）** 将教育矮化为去情境化、可测量的工具性“学校教育”（Schooling），用量化生产力与[[Human Capital Theory\|人力资本]]测算取代对社会正义与人类文明危机的哲学追问。[[Argument_Kazamias_2009_ForgottenThemes\|(Kazamias, 2009b, pp. 56–57)]]
 > - **跨国[[Governing by Numbers|数字治理]]的去政治化霸权（Transnational Technocratic Depoliticisation & Policy-as-Numbers）** 借助跨国指标与标准化统考（如 [[PISA]]）建立[[Space of Equivalence|等值空间]]，将深层的政治决断与教育目的哲学争论降维为投入产出效率模型；正如 Lascoumes & Le Galès (2007) 与 Grek (2009, pp. 25–26, 34) 所揭示的，公共政策工具兼具技术与社会属性，技术理性通过将政治价值权衡置换为量化排位，达成“技术压倒政治”的远处掌舵（[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|Rizvi & Lingard, 2009, pp. 447–448]]）。
 > - **规制型法定指标与高利害问责（Regulatory Statutory Metrics & High-Stakes Accountability）** 将技术理性以联邦立法形式刚性固化，如《不让一个孩子掉队法》（[[No Child Left Behind Act 2001\|NCLB]]）将“[[Scientifically Based Research\|基于科学的研究]]”与学生统考成绩强行绑定在人事惩戒上，误以为通过手段-目的工具控制即可直线提高学业产出，实质上诱发教学窄化与集体舞弊等系统性异化。[[Argument_Serpell_2020_EducPsychol\|(Serpell, 2020, p. 41)]]
@@ -269,7 +273,7 @@ updated: 2026-12-08
 ---
 
 > [!concept-proposition] 命题一｜技术理性将专业实践简化为线性手段-目的计算并在复杂情境中面临根本性[[Epistemology|认识论]]危机
-> **沼泽地情境与工具理性的[[Epistemology\|认识论]]错配** 真实教育情境充满不确定性、不稳定性和价值冲突，技术理性基于封闭系统假定的因果控制在实践中必然遭遇认识论破产。
+> **沼泽地情境与[[Instrumental Rationality|工具理性]]的[[Epistemology\|认识论]]错配** 真实教育情境充满不确定性、不稳定性和价值冲突，技术理性基于封闭系统假定的因果控制在实践中必然遭遇认识论破产。
 
 > [!claim] Schön (1983) / [[Argument_Nielsen_2021_NordPsych|Nielsen and Klitmøller (2021a)]] / [[Argument_Nielsen_2021_IRTP|Nielsen and Klitmøller (2021b)]]
 > **技术理性的沼泽地困境与[[Reflexivity\|反思性]]转向** [[Positivism\|实证主义]]技术理性铺平了专业实践中的手段-目的思维，将工程材料分析与医学病理诊断树立为专业实践的唯一标杆（Schön, 1983, p. 31），将实践问题设想为独立于情境的良构实体，认为只要查阅和应用基础科学规律就能解决实际困难。然而，真实的专业实践深陷于由混乱、不确定与价值冲突构成的“沼泽地”（Swampy Lowland），突破了坚固高地的假设。在教育中，如 Nielsen & Klitmøller（2021a, 2021b）批判[[John Hattie\|约翰·哈蒂]]《[[Visible Learning\|可见的学习]]》所示，将教学解构为孤立的[[Behaviorism|行为主义]]因果干预并压缩为[[Effect Size\|效应量]]排行榜，完全抹杀了具体课堂的生发性。技术理性无法处理[[Problem Finding\|问题界定]]本身，迫使专业人员必须转向“行动中反思”（Reflection-in-Action）以重构问题情境。
@@ -420,7 +424,7 @@ updated: 2026-12-08
 > | [[Professional Judgment]] | 概念 | 教师基于情境与育人价值的专业判断，受技术理性指标控制挤压。 |
 > | [[Bildung]] | 概念 | 全人教化传统，技术理性工具化规训与人力资本计算的根本对立面。 |
 > | [[Governing by Numbers]] | 概念 | 技术理性在宏观政策与超国家治理中的数字测量与监控操作形态。 |
-> | [[New Public Management]] | 概念 | 以量化绩效、产出控制与外部审计为核心的管理主义治理范式。 |
+> | [[New Public Management]] | 概念 | 以量化绩效、产出控制与[[External Auditor\|外部审计]]为核心的管理主义治理范式。 |
 > | [[Tacit Knowledge]] | 概念 | 教师与决策者在复杂情境中的默会知识，突破线性技术理性模型。 |
 > | [[Legitimation Crisis]] | 理论 | 技术理性指标合成在遭遇政策失败与社会阻抗时充当合法化防御掩体。 |
 > | [[Human Capital Theory]] | 理论 | 将教育降格为经济技能要素的理论范式，为技术理性提供合法性支持。 |

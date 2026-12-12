@@ -7,7 +7,7 @@ aliases:
 summary: "Miyake (2000) 的 EF 统一性与多样性框架：抑制、转换、更新与监控三成分既相关又各具独特功能和发展轨迹"
 type: theory
 theory_field: "learning-science-cognitive-science"
-theory_related_count: 7
+theory_related_count: 8
 theory_related_level: 0
 theory_related_stars: "☆"
 theory_related_color: "#e5e7eb"
@@ -19,6 +19,7 @@ tags:
 related_concepts:
   - "[[Executive Function]]"
   - "[[Cognitive Inhibition]]"
+  - "[[Automaticity]]"
   - "[[Updating and Monitoring]]"
   - "[[Working Memory]]"
   - "[[Paradigm]]"
@@ -32,7 +33,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-05-18
-updated: 2026-10-22
+updated: 2026-12-12
 ---
 
 > [!info] 核心主张
@@ -46,7 +47,7 @@ updated: 2026-10-22
 > [!abstract] 理论内部结构
 > 三个基本成分为([[Argument_Bolton_2017_ArchPsych\|Bolton & Hattie, 2017, p.4]])：
 >
-> - **抑制（[[Cognitive Inhibition\|inhibition]]）** — 抑制主导性或优势反应。在必要时故意抑制自动化或常见反应的能力
+> - **抑制（[[Cognitive Inhibition\|inhibition]]）** — 抑制主导性或优势反应。在必要时故意抑制[[Automaticity|自动化]]或常见反应的能力
 > - **[[Updating and Monitoring\|更新与监控]]（Updating and Monitoring）** — [[Working Memory\|工作记忆]]表征的更新与监控。动态操纵工作记忆所保持内容的能力
 > - **转换（Shifting）** — 任务或心理集之间的切换。在多个不同任务、操作或心理集之间来回切换的能力
 

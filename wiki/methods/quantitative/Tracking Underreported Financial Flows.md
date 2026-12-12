@@ -9,7 +9,7 @@ summary: "由 AidData 开发的系统化非官方披露跨境资金流追踪方�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 17
+method_related_count: 19
 method_related_level: 1
 method_related_stars: "⭐"
 method_related_color: "#dcfce7"
@@ -27,9 +27,11 @@ related_concepts:
   - "[[Epistemology]]"
   - "[[Falsification]]"
   - "[[Reliability]]"
+  - "[[Automaticity]]"
   - "[[Causality]]"
   - "[[Grandes Ecoles]]"
   - "[[Study Abroad]]"
+  - "[[Student Attitude]]"
   - "[[Geopolitics]]"
 related_facts:
   - "[[TUFF]]"
@@ -44,7 +46,7 @@ related_methods:
 confidence: high
 status: active
 created: 2026-10-22
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 ---
@@ -73,7 +75,7 @@ updated: 2026-11-11
 
 > [!method-stack] 方法层级
 > - **研究设计** 观察性多源数据整合与地理空间横截面/面板数据构建。
-> - **数据收集** 自动化网络抓取、多语种关键词检索、政府档案审阅与实地使领馆公告核实。
+> - **数据收集** [[Automaticity|自动化]]网络抓取、多语种关键词检索、政府档案审阅与实地使领馆公告核实。
 > - **分析方法** 项目生命周期四阶段分类、部门功能归类、WGS84 坐标匹配与次国家空间集聚测度。
 > - **辅助技术** 货币现值折算、重合项目消歧算法以及基于 GIS 的空间权重矩阵构建。
 
@@ -105,7 +107,7 @@ updated: 2026-11-11
 > [!method-fit] 适用判断
 > - **适合使用** 评估非 OECD-DAC 国家（如中国、俄罗斯、沙特阿拉伯等）在全球南方实施的教育基础设施援建、[[Study Abroad|留学]]生奖学金配额、职业实训中心及医疗援助。[[Argument_Custer_2021_AidData|(Custer et al., 2021, pp. 14–16, 77)]]
 > - **谨慎使用** 涉及军事防务秘密合作、短期秘密现金转移或非公开物资援助的项目，公开信源可能存在系统性截断风险。
-> - **不适合使用** 试图单凭资金流规模直接推论公众态度或政策偏好的研究，必须与受援地微观民调相结合。
+> - **不适合使用** 试图单凭资金流规模直接推论公众[[Student Attitude|态度]]或政策偏好的研究，必须与受援地微观民调相结合。
 
 ---
 

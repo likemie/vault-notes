@@ -8,7 +8,7 @@ aliases:
 summary: "运用系统策略与数据库工具从多元渠道定位、筛选和获取相关研究文献的操作性环节（Creswell & Creswell, 2022; Cohen et al., 2011）；服务于理论框架构建与信效度支撑，数字化搜索与平衡前沿经典的知识热点架构显著拓宽了学术共同体记忆并促进重大突破（Wang & Barabási, 2021）。"
 type: concept
 domain: "research-methodology"
-related_count: 106
+related_count: 109
 related_level: 10
 related_stars: "💎💎💎⭐"
 related_color: "#ddd6fe"
@@ -48,16 +48,18 @@ related_concepts:
   - "[[Variable]]"
   - "[[Cumulative Innovation]]"
   - "[[Test-Based Accountability]]"
+  - "[[Heterogeneity]]"
+  - "[[Professional Support Staff]]"
   - "[[Man-Computer Symbiosis]]"
   - "[[Big Science]]"
   - "[[Research Impact]]"
   - "[[Clinical Trial]]"
   - "[[Paradigm]]"
+  - "[[Automaticity]]"
   - "[[Knowledge Production]]"
   - "[[Critical Pedagogy]]"
   - "[[Publication Bias]]"
   - "[[Technical Rationality]]"
-  - "[[Professional Support Staff]]"
   - "[[Central Question]]"
   - "[[Data Infrastructure]]"
 related_methods:
@@ -93,6 +95,7 @@ related_facts:
   - "[[British Educational Research Association]]"
   - "[[European Education]]"
   - "[[PISA]]"
+  - "[[National Foundation for Educational Research]]"
   - "[[Economic and Social Research Council]]"
   - "[[UNESCO Institute for Statistics]]"
   - "[[UN Sustainable Development Goals]]"
@@ -132,7 +135,7 @@ related_theories:
 confidence: high
 status: active
 created: 2026-06-21
-updated: 2026-12-07
+updated: 2026-12-12
 ---
 
 ---
@@ -224,7 +227,7 @@ updated: 2026-12-07
 > | [EERA](https://www.eera.ac.uk) | [[European Education\|欧洲教育]]研究协会，欧洲教育研究年会（ECER） |
 > | [ACER](https://www.acer.edu.au) | 澳大利亚教育研究理事会，[[PISA]] 澳洲实施方、[[Evaluation Research\|评估研究]] |
 > | [SERA](https://www.sera.ac.uk) | 苏格兰教育研究协会，年会、网络 |
-> | [NFER](https://www.nfer.ac.uk) | 英国国家教育研究基金会，大规模教育评估与政策研究 |
+> | [NFER](https://www.nfer.ac.uk) | [[National Foundation for Educational Research\|英国国家教育研究基金会]]，大规模教育评估与政策研究 |
 > | [CEM](https://www.cem.org) | 课程评估与监测中心，全球最大的教育监测机构之一 |
 > | [HKERA](https://www.hkera.org) | 香港教育研究协会 |
 > | [WERA](https://www.weraonline.org) | 世界教育研究协会，[[International Education\|国际教育]]研究网络 |
@@ -403,7 +406,7 @@ updated: 2026-12-07
 > **商业索引库与英语发表偏向限制证据代表性** 在针对测试问责（[[Test-Based Accountability|TBA]]）全球扩散的[[Systematic Review|系统综述]]中，文献检索主要依托 Scopus 等商业数据库并局限于英语同行评审文献。这种检索边界虽然保障了纳入文献的方法学基准，但也使得广大非英语国家（如拉美、南欧）的本土经验以及未被国际引文数据库收录的发展中国家实证证据处于边缘地位，对综述结论的全球适用性与普适推广构成了结构性制约。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 252)]]
 >
 > [!claim] [[Argument_DeJong_2024_SHE|de Jong & del Junco (2024)]]
-> **跨国职称异质性下的宽口径检索与引文滚雪球补检** 针对专业支持人员称谓分散且跨国职称差异显著的高教研究领域，直接穷举具体岗位名称往往难以保证查全率。[[Argument_DeJong_2024_SHE|de Jong and del Junco (2024)]] 以宽口径布尔检索式覆盖[[Web of Science|科学引文核心数据库]]（Web of Science, WoS）与 Scopus；在标题摘要初筛仅保留少量核心文献后，转而依托多轮前后向引文滚雪球追踪直至饱和，补回大量未命中初始检索词的关键研究，并进一步测试替代词条与细分岗位职称以核验盲区；同时明确仅检索英语索引学术出版物、排除灰色文献与实务报告的边界（pp. 1045–1046, 1060）。
+> **跨国职称[[Heterogeneity|异质性]]下的宽口径检索与引文滚雪球补检** 针对[[Professional Support Staff|专业支持人员]]称谓分散且跨国职称差异显著的高教研究领域，直接穷举具体岗位名称往往难以保证查全率。[[Argument_DeJong_2024_SHE|de Jong & del Junco (2024)]] 以宽口径布尔检索式覆盖科学引文核心数据库（Web of Science, WoS）与 Scopus；在标题摘要初筛仅保留少量核心文献后，转而依托多轮前后向引文滚雪球追踪直至饱和，补回大量未命中初始检索词的关键研究，并进一步测试替代词条与细分岗位职称以核验盲区；同时明确仅检索英语索引学术出版物、排除灰色文献与实务报告的边界（pp. 1045–1046, 1060）。
 
 ---
 
@@ -443,8 +446,8 @@ updated: 2026-12-07
 > - **2019 — 大规模系统综述检索覆盖边界反思** 贝尔赫等（[[Argument_Verger_2019_Discourse|Verger et al., 2019]]）在对测试问责的大规模系统文献综述中，实证指明主流商业引文库检索对非英语本土经验的覆盖盲区。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 252)]]
 > - **2021 — 知识热点搜索架构确立** [[Dashun Wang|王大顺]]与[[Albert-László Barabási|巴拉巴西]]基于 2,800 万篇文献实证，证明兼顾最新前沿与历史经典的平衡型文献搜索使成果跻身前 5% 爆款高引的几率提升 2.2 倍。[[Argument_Wang_Barabasi_2021_Cambridge_Unit09|(Wang & Barabási, 2021, pp. 200–204)]]
 > - **2023 — 开放[[SciSciNet|科学学数据湖]]支撑大规模全景文献检索与回溯** [[Argument_Lin_2023_SciData|Lin et al. (2023)]] 开源发布 [[SciSciNet]] 数据湖，整合 1.34 亿篇核心出版物、15.89 亿条引文网络与 2200 万篇专利及[[Clinical Trial|临床试验]]跨界关联，提供免费预计算测度指标，打破了传统商业引文数据库检索孤岛，为科研人员全景式检索和回溯跨学科知识网络提供了开放公共数据基石。
-> - **2024 — 跨国异质职称领域的宽口径检索与滚雪球补检验证** [[Argument_DeJong_2024_SHE|de Jong and del Junco (2024)]] 在高校专业支持人员综述中，针对 18 种跨国称谓差异，联合采用宽口径布尔检索（WoS 与 Scopus）、多轮前后向引文滚雪球追踪直至饱和与替代词补检测试，以制度化补漏机制防范术语分散带来的系统漏检（pp. 1045–1046, 1060）。
-> - **2026 — 生成式 AI 代理与可执行代码沙盒检索** [[Michael Kratsios|迈克尔·克拉齐奥斯]]（[[Argument_Kratsios_2026_OSTP|Kratsios, 2026]]）报告确立智能时代科研新[[Paradigm|范式]]，智能代理承担自动化文献挖掘与代码/数据沙盒溯源，驱动人类学术分工向宏观战略综合转型。
+> - **2024 — 跨国异质职称领域的宽口径检索与滚雪球补检验证** [[Argument_DeJong_2024_SHE|de Jong & del Junco (2024)]] 在高校专业支持人员综述中，针对 18 种跨国称谓差异，联合采用宽口径布尔检索（WoS 与 Scopus）、多轮前后向引文滚雪球追踪直至饱和与替代词补检测试，以制度化补漏机制防范术语分散带来的系统漏检（pp. 1045–1046, 1060）。
+> - **2026 — 生成式 AI 代理与可执行代码沙盒检索** [[Michael Kratsios|迈克尔·克拉齐奥斯]]（[[Argument_Kratsios_2026_OSTP|Kratsios, 2026]]）报告确立智能时代科研新[[Paradigm|范式]]，智能代理承担[[Automaticity|自动化]]文献挖掘与代码/数据沙盒溯源，驱动人类学术分工向宏观战略综合转型。
 
 ---
 
@@ -512,4 +515,4 @@ updated: 2026-12-07
 > - [[Argument_Volmari_2025_CE|Volmari et al. (2025)]] — 比较北欧三国改革起草专家的文献搜寻实践，实证揭示紧迫周期与海量成果下客观文献检索的失效，以及人际关系网络和[[Convenience Sampling|便利抽样]]的主导地位。
 > - [[Argument_Barrenechea_2023_JEC|Barrenechea et al. (2023)]] — 结合数据库布尔检索、知名学者追踪、高引文献溯源与 PISA 增值前十国国别定向检索，展示多渠道互补的系统综述文献检索策略。
 > - [[Argument_Hippach-Schneider_Rieder_2022_RCIE|Hippach-Schneider and Rieder (2022)]] — 结合 Google Scholar、[[Federal Institute for Vocational Education and Training|BIBB]]、ERIC 与 VOCED 等数据库检索 2016–2019 年政策文本与学术文献，建立主题群组与相关度分级。
-> - [[Argument_DeJong_2024_SHE|de Jong and del Junco (2024)]] — 面向跨国职称高度分散的高教专业支持研究，结合宽口径布尔检索、多轮引文滚雪球追踪（+103 篇）与替代词补检测试防范漏检（pp. 1045–1046, 1060）。
+> - [[Argument_DeJong_2024_SHE|de Jong & del Junco (2024)]] — 面向跨国职称高度分散的高教专业支持研究，结合宽口径布尔检索、多轮引文滚雪球追踪（+103 篇）与替代词补检测试防范漏检（pp. 1045–1046, 1060）。

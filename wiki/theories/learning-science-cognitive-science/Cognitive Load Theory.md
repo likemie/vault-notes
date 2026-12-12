@@ -7,7 +7,7 @@ aliases:
 summary: "由 John Sweller 于 1988 年创立的经典学习与教学设计理论，以人类工作记忆容量有限与长时记忆图式无限为核心架构，解构内在负荷、外在负荷与关联负荷，主张通过减少外在负荷、优化内在负荷以促进图式建构和自动化。"
 type: theory
 theory_field: "learning-science-cognitive-science"
-theory_related_count: 58
+theory_related_count: 59
 theory_related_level: 5
 theory_related_stars: "💎⭐⭐"
 theory_related_color: "#ffedd5"
@@ -23,6 +23,7 @@ related_concepts:
   - "[[Instructional Design]]"
   - "[[Generative Artificial Intelligence]]"
   - "[[Man-Computer Symbiosis]]"
+  - "[[Automaticity]]"
   - "[[Scaffolding]]"
   - "[[Epistemic Friction]]"
   - "[[Construct]]"
@@ -83,7 +84,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-06
-updated: 2026-12-07
+updated: 2026-12-12
 ---
 
 ---
@@ -95,7 +96,7 @@ updated: 2026-12-07
 > - **知识位置** 由澳大利亚认知心理学家 [[John Sweller]] 于 1988 年创立，后与 Fred Paas、Jeroen van Merriënboer 及 [[Richard E. Mayer]] 的多媒体学习理论深度融合，并在当代[[Generative Artificial Intelligence\|生成式人工智能]]（Artificial Intelligence, AI）[[Man-Computer Symbiosis|人机协同]]（[[Argument_Li_2026_CEAI\|Li et al., 2026]]）与科学探究教学论辩（[[Argument_DeJong_2023_ERR\|De Jong et al., 2023]]）中获得持续检验与理论拓展。
 
 > [!claim] 核心判断
-> 人类认知架构的核心特征是狭窄有限的工作记忆（Working Memory, WM）与容量庞大持久的长时记忆（Long-Term Memory, LTM）之间的结构性不对称；教学设计的最优目标在于通过精细解构教学任务，消除不必要的外在认知负荷（Extraneous Load），优化由元素交互性决定的内在认知负荷（Intrinsic Load），并释放有限的心智资源转化为关联认知负荷（Germane Load），以促进长时记忆中知识图式（Schemas）的建构与自动化提取。在复杂教学与数字化环境中，[[Scaffolding\|教学支架]]必须精准平衡认知负荷，防止将关键的[[Epistemic Friction\|认识论摩擦]]（Epistemic Friction）有害外包，或因缺乏支架导致盲目试错超载。[[Argument_Lei_Ding_Chiu_2026_ERR\|(Lei et al., 2026, pp. 1–3)]]; [[Argument_Li_2026_CEAI\|(Li et al., 2026, pp. 2–3, 10–11)]]; [[Argument_DeJong_2023_ERR\|(De Jong et al., 2023, pp. 1–3)]]
+> 人类认知架构的核心特征是狭窄有限的工作记忆（Working Memory, WM）与容量庞大持久的长时记忆（Long-Term Memory, LTM）之间的结构性不对称；教学设计的最优目标在于通过精细解构教学任务，消除不必要的外在认知负荷（Extraneous Load），优化由元素交互性决定的内在认知负荷（Intrinsic Load），并释放有限的心智资源转化为关联认知负荷（Germane Load），以促进长时记忆中知识图式（Schemas）的建构与[[Automaticity|自动化]]提取。在复杂教学与数字化环境中，[[Scaffolding\|教学支架]]必须精准平衡认知负荷，防止将关键的[[Epistemic Friction\|认识论摩擦]]（Epistemic Friction）有害外包，或因缺乏支架导致盲目试错超载。[[Argument_Lei_Ding_Chiu_2026_ERR\|(Lei et al., 2026, pp. 1–3)]]; [[Argument_Li_2026_CEAI\|(Li et al., 2026, pp. 2–3, 10–11)]]; [[Argument_DeJong_2023_ERR\|(De Jong et al., 2023, pp. 1–3)]]
 
 > [!citation-card] 关键表述：工作记忆限制与图式建构
 > 认知负荷理论将人类认知架构作为教学设计的出发点。其基本前提是：在处理新信息时，工作记忆在广度和持续时间上均受到严格限制；而长时记忆则储存着大量在复杂度与数量上均无上限的图式单元。学习的实质就是将多个离散信息元素组织为单一高级图式，并在反复演练中达到自动化运作。（Sweller, 1988, 1998, 2021）
@@ -141,7 +142,7 @@ updated: 2026-12-07
 
 ---
 
-> [!theory-proposition] 命题一｜[[Human Cognitive Architecture|人类认知架构]]的狭窄[[Working Memory\|工作记忆]]容量直接决定了新知识习得必须依赖图式建构与自动化
+> [!theory-proposition] 命题一｜[[Human Cognitive Architecture|人类认知架构]]的狭窄[[Working Memory\|工作记忆]]容量直接决定了新知识习得必须依赖图式建构与[[Automaticity|自动化]]
 > 新信息的意识加工必须经过工作记忆通道，而工作记忆的瞬时注意力资源极其受限，在无先验图式支持时只能处理极少离散元素；长时记忆则通过构建图式将多重复杂信息压缩打包为一个心理单元，一旦达到自动化提取，在执行时几乎不占用工作记忆资源。因此，[[Instructional Design|教学设计]]的首要使命是防范初学者在图式建构前遭遇工作记忆超载。（Sweller, 1988, 1998）
 
 > [!example|notitle]

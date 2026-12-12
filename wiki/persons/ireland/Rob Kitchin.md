@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: ireland
 person_region: "ireland"
-person_related_count: 22
+person_related_count: 23
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Discourse]]"
   - "[[Technical Rationality]]"
+  - "[[Automaticity]]"
   - "[[Data Literacy]]"
   - "[[Positivism]]"
   - "[[Epistemology]]"
@@ -55,7 +56,7 @@ related_arguments:
 confidence: high
 status: stable
 created: 2026-09-18
-updated: 2026-11-26
+updated: 2026-12-12
 ---
 
 ---
@@ -89,7 +90,7 @@ updated: 2026-11-26
 >   - **代表著作** *The Data Revolution: Big Data, Open Data, Data Infrastructures and Their Consequences* (2014); *Towards Critical Data Studies* (2014, 与 Tracey Lauriault 合著)。
 >   - **关键概念／方法** [[Data Infrastructure]]、[[Technical Rationality]]。
 >   - **阶段转向** 正式确立批判性数据[[Paradigm\|研究范式]]，将数据系统剖析拓展至社会全领域。
-> - **2019–至今 — 数字断连、算法城市主义与公共中介批判** 探讨数据自动化治理的失效边界、平台资本主义以及国家行政机器对数据系统的策略性采纳与抵制。
+> - **2019–至今 — 数字断连、算法城市主义与公共中介批判** 探讨数据[[Automaticity|自动化]]治理的失效边界、平台资本主义以及国家行政机器对数据系统的策略性采纳与抵制。
 >   - **代表著作** *The Right to the [[Start Making a Reader Today]] City* (2019); *Data Lives: How Data Are Made and Shape Our World* (2021)。
 >   - **关键概念／方法** [[Data Literacy]]、数据正义。
 >   - **阶段转向** 从宏观体系解剖深入微观实践维度的伦理、规训与普通人数据经验。

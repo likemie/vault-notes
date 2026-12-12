@@ -9,7 +9,7 @@ aliases:
 summary: "技术经济学与工程教育的核心理论命题，由内森·罗森伯格提出，指在通用目的技术扩散过程中，原本相互割裂的工业部门与学科领域逐渐汇聚于共同的底层科学原理、制造工艺、工程技能体系与标准物理界面上，为高等工程教育课程标准化与跨行业工程人才流动奠定基础。"
 type: concept
 domain: "economics"
-related_count: 22
+related_count: 23
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -22,6 +22,7 @@ related_concepts:
   - "[[General Purpose Technology]]"
   - "[[Engineering Education]]"
   - "[[Dual In-Line Package]]"
+  - "[[Automaticity]]"
   - "[[Comparative Education as a Cross-Sectional Area]]"
   - "[[Document]]"
   - "[[Paradigm]]"
@@ -50,7 +51,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-03
-updated: 2026-12-08
+updated: 2026-12-12
 ---
 
 ---
@@ -64,7 +65,7 @@ updated: 2026-12-08
 > - **边界** 聚焦于底层生产技术、工艺方法与工程知识体系的趋同，不同于终端消费产品功能合一意义上的“消费产品融合”（Product Convergence / 媒介融合）。
 
 > [!citation-card] 技术趋同与硅微电子的跨行业整合
-> 硅微电子革命不仅是价格下降与学习效应的结果，更促成了深刻的技术趋同。[[Fairchild Semiconductor|仙童半导体]]通过平面工艺、成套数字逻辑电路与标准化的[[Dual In-Line Package|双列直插封装]]（DIP），使计算机、无线电通信、电视制造和汽车工业等多元产业在底层共享相同的电路设计逻辑与自动化装配工艺，重塑了全美工业体系的共同技术基础。[[Argument_Lecuyer_1999_HT|(Lécuyer, 1999, pp. 180–181, 207–209)]]
+> 硅微电子革命不仅是价格下降与学习效应的结果，更促成了深刻的技术趋同。[[Fairchild Semiconductor|仙童半导体]]通过平面工艺、成套数字逻辑电路与标准化的[[Dual In-Line Package|双列直插封装]]（DIP），使计算机、无线电通信、电视制造和汽车工业等多元产业在底层共享相同的电路设计逻辑与[[Automaticity|自动化]]装配工艺，重塑了全美工业体系的共同技术基础。[[Argument_Lecuyer_1999_HT|(Lécuyer, 1999, pp. 180–181, 207–209)]]
 >
 > *Technological convergence occurs when diverse sectors come to rely upon a common pool of components, manufacturing processes, and design skills... Silicon microelectronics emerged as a general purpose technology by fostering technical convergence across computer, consumer, and automotive industries.*
 

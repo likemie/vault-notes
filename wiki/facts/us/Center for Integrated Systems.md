@@ -11,7 +11,7 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 20
+fact_related_count: 22
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dcfce7"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Evaluation Research]]"
   - "[[Mentorship]]"
   - "[[Academic Freedom]]"
+  - "[[Automaticity]]"
   - "[[Research Question]]"
   - "[[Alienation]]"
   - "[[Industry Affiliate Program]]"
@@ -40,7 +41,8 @@ related_theories: []
 related_methods:
   - "[[Archival Research]]"
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Edmund Burke]]"
 related_facts:
   - "[[DARPA]]"
   - "[[Fairchild Semiconductor]]"
@@ -54,7 +56,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-06
-updated: 2026-11-15
+updated: 2026-12-12
 ---
 
 ---
@@ -94,7 +96,7 @@ updated: 2026-11-15
 > [!finding-cards] 核心成果与辐射影响
 > - **跨学科微细加工与系统试验平台** 建成涵盖材料合成、光刻刻蚀、封装测试与计算机架构设计的完整研发链条。[[Argument_Mody_2017_MOH|(Mody, 2017, pp. 294–295)]]
 > - **BiCMOS 芯片流片项目** 在大学超净间成功实现包含 15 万晶体管的复杂芯片自主制造试验，为学术界探索芯片工艺物理极限提供了实证载体。[[Argument_Mody_2017_MOH|(Mody, 2017, p. 296)]]
-> - **生物芯片微阵列技术（DNA Microarray）扩散基石** 1990 年代为斯坦福生化系学者（Patrick Brown et al.）研制基因芯片提供了不可或缺的微细加工与自动化点样硬件制造支持，孵化了现代生物信息学硬件革命。[[Argument_Mody_2017_MOH|(Mody, 2017, p. 298)]]
+> - **生物芯片微阵列技术（DNA Microarray）扩散基石** 1990 年代为斯坦福生化系学者（Patrick Brown et al.）研制基因芯片提供了不可或缺的微细加工与[[Automaticity|自动化]]点样硬件制造支持，孵化了现代生物信息学硬件革命。[[Argument_Mody_2017_MOH|(Mody, 2017, p. 298)]]
 
 > [!citation-card] 莱斯·霍根论大学中心对抗外国产业竞争
 > 霍根博士指出，日本作为美国在高技术领域的主要竞争对手，在对日本经济未来至关重要的基础[[Research Question|研究问题]]上采取了类似的组织进路……为了战胜外国竞争，我们需要在另外半打顶尖大学建立类似 CIS 这样由产业界资助的项目，同时产业界自身也必须重振基础研究活力。[[Argument_Mody_2017_MOH|(Mody, 2017, p. 296)]]
@@ -106,7 +108,7 @@ updated: 2026-11-15
 > [!indicators] 影响力维度与指标
 > - **资金与赞助规模** 吸引 **20 家** 全球半导体与计算机巨头各出资 75 万美元（累计 1500 万美元企业基建基金），带动上千万美元联邦科研匹配。[[Argument_Mody_2017_MOH|(Mody, 2017, p. 294)]]
 > - **研究项目集聚度** 截至 1985 年，中心关联教授在 CIS 设施内同时推进 **173 项** 差[[Alienation|异化]]微电子与系统研发课题。[[Argument_Mody_2017_MOH|(Mody, 2017, p. 296)]]
-> - **模式复制与示范** 其模式被加州大学伯克利分校、伊利诺伊大学、明尼苏达大学、德克萨斯大学等全美多所高校微电子中心广泛参考借鉴。[[Argument_Mody_2017_MOH|(Mody, 2017, pp. 294–295)]]
+> - **模式复制与示范** 其模式被加州大学[[Edmund Burke|伯克]]利分校、伊利诺伊大学、明尼苏达大学、德克萨斯大学等全美多所高校微电子中心广泛参考借鉴。[[Argument_Mody_2017_MOH|(Mody, 2017, pp. 294–295)]]
 
 ---
 

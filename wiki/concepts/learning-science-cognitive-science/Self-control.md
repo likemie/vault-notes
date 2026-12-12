@@ -8,7 +8,7 @@ aliases:
 summary: "个体在目标导向活动中主动调节注意、情绪与冲动反应以实现长远目标的非认知心理能力。在学习科学中，它构成了元认知调节与社会情感能力的底层基础，表现为反应抑制、情绪稳定与任务切换，对学业持久性与课堂适应具有关键支撑作用。"
 type: concept
 domain: "learning-science-cognitive-science"
-related_count: 52
+related_count: 53
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -36,6 +36,7 @@ related_concepts:
   - "[[Working Memory]]"
   - "[[Cognitive Flexibility]]"
   - "[[Lifelong Learning]]"
+  - "[[Automaticity]]"
   - "[[Learning Outcomes]]"
   - "[[Higher-Order Thinking Skills]]"
   - "[[Predictive Validity]]"
@@ -82,7 +83,7 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-05-06'
-updated: 2026-12-05
+updated: 2026-12-12
 ---
 
 （自我控制）
@@ -120,7 +121,7 @@ updated: 2026-12-05
 ---
 
 > [!feature] 核心要素与表现结构
-> - **[[Inhibitory Control\|反应抑制]]（Inhibitory Control）** 在干扰刺激或即时诱惑下主动压制自动化优势冲动，维持既定学习任务的专注度与执行连续性。
+> - **[[Inhibitory Control\|反应抑制]]（Inhibitory Control）** 在干扰刺激或即时诱惑下主动压制[[Automaticity|自动化]]优势冲动，维持既定学习任务的专注度与执行连续性。
 > - **情绪调节（Emotional Regulation）** 在面对负面评价、同伴摩擦或解题挫败时，平抑消极情绪唤醒并维持认知资源的理性分配。
 > - **行为切换（Cognitive/Behavioral Shifting）** 在多样化课堂活动与学科任务情境转换中灵活调整心智定势，保持任务推进的敏捷性与适切性。[[Argument_Creswell_2022_SAGE\|(Lekhal, 2015; Creswell & Creswell, 2022)]]
 > - **习得性资源感（Learned Resourcefulness）** 个体在长期应对压力情境中习得的一套内部调控技能与应对信念（如自言自语、自我奖赏、分步规划），是自我控制可训练性与可迁移性的理论核心。[[Argument_Creswell_2022_SAGE\|(Rosenbaum, 1990; Kennett et al., 2008; Creswell & Creswell, 2022, pp. 69–70)]]

@@ -10,7 +10,7 @@ subtype: program
 region: new-zealand
 fact_region: "new-zealand"
 fact_kind: "program"
-fact_related_count: 52
+fact_related_count: 53
 fact_related_level: 5
 fact_related_stars: "💎⭐⭐"
 fact_related_color: "#fecdd3"
@@ -35,6 +35,7 @@ related_concepts:
   - "[[Heterogeneity]]"
   - "[[Reliability]]"
   - "[[Automated Data Extraction]]"
+  - "[[Automaticity]]"
   - "[[Paradigm]]"
   - "[[Metascience]]"
   - "[[PICO Framework]]"
@@ -86,7 +87,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-09-18
-updated: 2026-12-08
+updated: 2026-12-12
 ---
 
 > [!claim] 数据库定位
@@ -878,7 +879,7 @@ updated: 2026-12-08
 
 > [!actor-grid] 主要使用群体与应用取向
 > - **教育政策与实务决策者** 利用数据库快速检索并定位特定教育干预的综合[[Effect Size|效应量]]证据，支持学校改进决策、资源分配与政策优先级排序。
-> - **[[Research Synthesis|证据综合]]与方法学研究者** 将数据库作为[[Meta-meta-analysis|二阶元分析]]的数据来源与测试基准，用于检验[[Meta-analysis|元分析]]方法稳健性、评估自动化与 AI 辅助数据提取工具，或开展跨国实证证据比较。
+> - **[[Research Synthesis|证据综合]]与方法学研究者** 将数据库作为[[Meta-meta-analysis|二阶元分析]]的数据来源与测试基准，用于检验[[Meta-analysis|元分析]]方法稳健性、评估[[Automaticity|自动化]]与 AI 辅助数据提取工具，或开展跨国实证证据比较。
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Jansen_2026_EPR|Jansen et al. (2026)]] — 从数据库随机抽取 156 项[[Academic Achievement|学业成就]]相关元分析，评测三大前沿大语言模型在[[Automated Data Extraction|自动化数据提取]]中的准确性并建立人机混合验证[[Paradigm|范式]]。

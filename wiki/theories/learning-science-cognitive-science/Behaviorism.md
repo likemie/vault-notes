@@ -9,7 +9,7 @@ aliases:
 summary: "主张心理学与学习科学应聚焦于可观察、可测量的外显行为及其与环境刺激的函数关系，通过强化排程、程序化教学与矫正性反馈控制行为习得，构成了当代实证主义技术理性教学工程与输入—输出评价体系的深层心理学源流"
 type: theory
 theory_field: "learning-science-cognitive-science"
-theory_related_count: 70
+theory_related_count: 71
 theory_related_level: 7
 theory_related_stars: "💎💎⭐"
 theory_related_color: "#fef3c7"
@@ -42,6 +42,7 @@ related_concepts:
   - "[[Gamification]]"
   - "[[Problem Solving]]"
   - "[[Variable]]"
+  - "[[Automaticity]]"
   - "[[Homework]]"
   - "[[Research Question]]"
   - "[[Placement, Formative, Diagnostic, and Summative Testing]]"
@@ -100,7 +101,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-17
-updated: 2026-12-08
+updated: 2026-12-12
 ---
 
 ---
@@ -183,7 +184,7 @@ updated: 2026-12-08
 > 在行为主义框架内，反馈被严格界定为提供给学习者的“关于其反应是否符合预设标准的纠错信号”，排除了师生间关于生存境遇或价值取向的协商维度。延迟反馈会使错误反应得到偶发强化，因此反馈必须具有即时性（immediacy）与矫正性（correctiveness）。[[John Hattie|哈蒂]]（[[John Hattie]]）在其早期教学模型与《[[Visible Learning|可见的学习]]》中全盘承袭了这一假定，将反馈提升为影响[[Academic Achievement|学业成就]]的最强单一变量（$d = 0.73$），把师生交流简化为消除目标与现状偏差的控制回路。[[Argument_Nielsen_2021_NordPsych|(Nielsen & Klitmøller, 2021a, pp. 4–5, 10–13)]]
 
 > [!example|notitle]
-> 自动化在线[[Homework|作业]]系统在学生提交几何证明题后，秒级标示出第四步逻辑推导错误并弹出标准化正确公理，促使学生迅速修正参数重新提交，体现了纯粹的行为主义纠错回路。
+> [[Automaticity|自动化]]在线[[Homework|作业]]系统在学生提交几何证明题后，秒级标示出第四步逻辑推导错误并弹出标准化正确公理，促使学生迅速修正参数重新提交，体现了纯粹的行为主义纠错回路。
 
 ---
 

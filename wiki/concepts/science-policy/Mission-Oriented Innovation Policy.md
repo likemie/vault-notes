@@ -10,7 +10,7 @@ aliases:
 summary: "以应对重大社会挑战和变革性系统转型为核心导向，通过主动塑造与共创市场、战略方向引导、挑选意愿者、三层公共动态能力构建与引领和学习范式推动创新的公共政策体系"
 type: concept
 domain: "science-policy"
-related_count: 63
+related_count: 65
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -43,6 +43,7 @@ related_concepts:
   - "[[Wicked Problem]]"
   - "[[Disciplina and Doctrina]]"
   - "[[Patient Capital]]"
+  - "[[Social Economy]]"
   - "[[Research Translation]]"
   - "[[Public Value]]"
   - "[[Dynamic Assessment]]"
@@ -53,6 +54,7 @@ related_concepts:
   - "[[Problem Finding]]"
   - "[[Alienation]]"
   - "[[Regulatory Sandbox]]"
+  - "[[Horizontal Coordination]]"
   - "[[Research Universities]]"
   - "[[Electronic Design Automation]]"
   - "[[Determinism]]"
@@ -93,7 +95,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-03
-updated: 2026-11-19
+updated: 2026-12-12
 ---
 
 ---
@@ -149,7 +151,7 @@ updated: 2026-11-19
 
 > [!feature] 使命导向政策的两大核心支柱（[[Argument_Kattel_Mazzucato_2018_ICC|Kattel & Mazzucato, 2018, pp. 789–790]]）
 > - **确立公共投资的战略目的（Purpose-Setting for Public Investments）** 将[[Big Science|大科学]]（Big Science）研究能力与重大社会难题应对深度结合，打破新古典[[Market Failure|市场失灵]]框架，通过长期[[Patient Capital|耐性资本]]为国家发展锚定前沿方向。
-> - **开辟与塑造新市场条件（[[Market Shaping and Creating|market shaping]] & Creating Conditions）** 借助战略性公共采购、规制重塑与需求侧牵引，促进大科学成果在供给端与需求端产生广泛外溢，引导与撬动私营企业与第三部门开展自发探索与协同创新。
+> - **开辟与塑造新市场条件（[[Market Shaping and Creating|market shaping]] & Creating Conditions）** 借助战略性公共采购、规制重塑与需求侧牵引，促进大科学成果在供给端与需求端产生广泛外溢，引导与撬动私营企业与[[Social Economy|第三部门]]开展自发探索与协同创新。
 
 > [!feature] 现代使命导向政策的五大遴选与推进标准（[[Argument_Mazzucato_2018_ICC|Mazzucato, 2018, pp. 811–812]]）
 > - **宏大愿景与广泛社会相关性** 使命必须能激发广泛社会共鸣，将重大社会挑战（如气候适应、无塑海洋、癌症攻坚）转化为触及民众切身利益的战略行动。
@@ -208,7 +210,7 @@ updated: 2026-11-19
 > **垂直政策重构与跨部门共创** 传统产业政策因针对特定行业或特定企业直接补贴，极易被利益集团游说俘获并造成公共资源浪费；使命政策通过重构垂直干预针对消除这一结构性缺陷。
 
 > [!claim] [[Argument_Mazzucato_2018_ICC|Mazzucato (2018)]]
-> **[[Picking the Willing|挑选意愿者]]机制与战略方向塑造** 使命导向政策确立了一种新型的垂直干预逻辑，政策不选定特定企业或单一产业（“挑选赢家”），是选定必须实现的社会转型方向，并“挑选意愿者”（Picking the willing）——即在全经济范围内激励所有愿意致力于解决该挑战的跨行业公私组织。通过以问题为核心拉动跨部门协同和自下而上的多元探索，既避免了特定行业的寻租俘获，又带动了传统低技术产业的系统革新。[[Argument_Mazzucato_2018_ICC|(Mazzucato, 2018, pp. 805–806)]]
+> **[[Picking the Willing|挑选意愿者]]机制与战略方向塑造** 使命导向政策确立了一种新型的垂直干预逻辑，政策不选定特定企业或单一产业（“挑选赢家”），是选定必须实现的社会转型方向，并“挑选意愿者”（Picking the willing）——即在全经济范围内激励所有愿意致力于解决该挑战的跨行业公私组织。通过以问题为核心拉动[[Horizontal Coordination|跨部门协同]]和自下而上的多元探索，既避免了特定行业的寻租俘获，又带动了传统低技术产业的系统革新。[[Argument_Mazzucato_2018_ICC|(Mazzucato, 2018, pp. 805–806)]]
 >
 > **应用实例：半导体战略攻坚中的使命导向有组织科研** 在《[[CHIPS and Science Act|芯片与科学法案]]》战略部署下，联邦政府以半导体供应链安全与关键技术自主为战略使命，通过 [[National Science Foundation|NSF]] 工程学学部（ENG）[[Engineering Research Centers|工程研究中心]]（[[Engineering Research Centers|ERC]]）与技术创新伙伴署（[[Directorate for Technology, Innovation and Partnerships|TIP]]）定向资助跨界联盟；[[Research Universities|研究型大学]]打破单一学科自由探索壁垒，围绕[[Electronic Design Automation|电子设计自动化]]（EDA）软件、宽禁带半导体与异构封装等国家急需领域组建跨校跨企攻关中心，驱动高等教育从市场中立适配转向国家战略使命导向的有组织科研。[[Argument_Zhuo_2026_ICE|(卓泽林, 2026, pp. 20–21)]]
 

@@ -12,7 +12,7 @@ subtype: program
 region: germany
 fact_region: "germany"
 fact_kind: "program"
-fact_related_count: 30
+fact_related_count: 32
 fact_related_level: 3
 fact_related_stars: "💎"
 fact_related_color: "#ede9fe"
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Criterion-Referenced Test]]"
   - "[[School Inspection]]"
   - "[[Evaluation Research]]"
+  - "[[Total War]]"
   - "[[Test Production]]"
   - "[[Data Infrastructure]]"
   - "[[Scoring Rubrics]]"
@@ -44,6 +45,7 @@ related_concepts:
   - "[[Feedback]]"
   - "[[Scaffolding]]"
   - "[[School Autonomy]]"
+  - "[[Automaticity]]"
   - "[[Working Knowledge]]"
   - "[[Topological Spatialisation]]"
 related_theories:
@@ -67,7 +69,7 @@ related_arguments:
 confidence: high
 status: stable
 created: 2026-09-18
-updated: 2026-12-07
+updated: 2026-12-12
 ---
 
 ---
@@ -102,7 +104,7 @@ updated: 2026-12-07
 
 > [!dev-timeline] 项目推进历程
 > - **2000 年代初 — 地方先导试验与题库初探** [[PISA]] 2000 震荡后，莱茵兰-普法尔茨、勃兰登堡等州在州级层面研发跨校比较试题，探索依托客观测试实施学校质量诊断的技术路径。
-> - **2004–2006 — [[Institute for Educational Quality Improvement|IQB]] 创立与 [[Standing Conference of the Ministers of Education and Cultural Affairs|KMK]] 总体战略法定确立** KMK 正式将 VERA 纳为《[[Gesamtstrategie zum Bildungsmonitoring|国家教育监测总体战略]]》第三支柱，确立小学 3 年级与初中 8 年级为全国统一施测节点，并将题库研制权统一上收至新设立的 IQB。（[[Argument_Dedering_2009_EERJ|Dedering, 2009, p. 484]]；[[Argument_Hartong_2018_GSE|Hartong, 2018, p. 140]]）
+> - **2004–2006 — [[Institute for Educational Quality Improvement|IQB]] 创立与 [[Standing Conference of the Ministers of Education and Cultural Affairs|KMK]] [[Total War|总体战]]略法定确立** KMK 正式将 VERA 纳为《[[Gesamtstrategie zum Bildungsmonitoring|国家教育监测总体战略]]》第三支柱，确立小学 3 年级与初中 8 年级为全国统一施测节点，并将题库研制权统一上收至新设立的 IQB。（[[Argument_Dedering_2009_EERJ|Dedering, 2009, p. 484]]；[[Argument_Hartong_2018_GSE|Hartong, 2018, p. 140]]）
 > - **2008–2012 — 全国 16 州全面并轨与纸笔测试常规化** IQB 正式承接全国统一[[Test Production|试题研发]]与 [[Item Response Theory|IRT]] 参数标定，VERA-3 与 VERA-8 在全德 16 个联邦州实现常规化施测，全面进入各州教育部的日常行政运行体系。[[Argument_Dedering_2009_EERJ|(Dedering, 2009, pp. 492, 495)]]
 > - **2012–至今 — 题库在线化、数字化平台转型与拓扑装配** VERA 逐步脱离单一纸笔统考形态，拓展为由国家题库支撑的数字化诊断平台（如教师自适应组卷与即时自动评分分析），实现跨尺度[[Data Infrastructure|数据基础设施]]向基层学校的常态化渗透。[[Argument_Hartong_2018_GSE|(Hartong, 2018, pp. 144–146)]]
 
@@ -156,7 +158,7 @@ updated: 2026-12-07
 > > - **技术标准张力** IQB 追求全国统一的 [[Item Response Theory|IRT]] 标定数据格式，而各联邦州（如莱茵兰-普法尔茨使用自主研发的学校管理系统 SVP）拥有异质的数字化基础设施，导致数据对接中出现频繁的格式转换损耗与技术排异。[[Argument_Hartong_2018_GSE|(Hartong, 2018, p. 143)]]
 
 > [!lessons] 经验教训与启示
-> - **防止行政事务吞噬分析效能** 大规模普查测试必须配套自动化数据清洗与智能化报告生成工具，避免各级行政官员沦为机械的数据搬运工。
+> - **防止行政事务吞噬分析效能** 大规模普查测试必须配套[[Automaticity|自动化]]数据清洗与智能化报告生成工具，避免各级行政官员沦为机械的数据搬运工。
 > - **将诊断测评与专业发展深度捆绑** 单纯呈现诊断数据不足以自发产生教学改进，必须将 VERA 结果直接接入教师在职进修（Fortbildung）与教研员入校指导网络中。
 
 ---

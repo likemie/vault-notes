@@ -12,7 +12,7 @@ aliases:
 summary: "托马斯·谢林奠基的战略博弈与强制议价理论，主张伤害能力即为谈判筹码、战争本质是流动的讨价还价过程，并在大国竞争中延伸为由算法与软件硬实力决定的新型威慑；经帕特南与卡斯特罗扩展至国际政治经济学与超国家治理领域，揭示跨国制度谈判是一场国际技术理性与国内政治可行性之间的双层博弈，主权借款国常将外部苛刻条件策略性转化为化解本土政治阻力的博弈筹码。"
 type: theory
 theory_field: "political-economy-geopolitics"
-theory_related_count: 30
+theory_related_count: 31
 theory_related_level: 3
 theory_related_stars: "💎"
 theory_related_color: "#ede9fe"
@@ -35,6 +35,7 @@ related_concepts:
   - "[[Technological Republic]]"
   - "[[Variable]]"
   - "[[Scapegoat Mechanism]]"
+  - "[[Automaticity]]"
   - "[[Multilateral Development Bank]]"
   - "[[Policy Conditionalities]]"
   - "[[Research Question]]"
@@ -69,7 +70,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-07
-updated: 2026-11-25
+updated: 2026-12-12
 ---
 
 ---
@@ -124,7 +125,7 @@ updated: 2026-11-25
 > 暴力若要产生威慑或强迫效能，就不能作为毫无预兆的非理性宣泄，而必须让对手清晰知道：若采取某种特定敌对行为，必将触发确定性且不可承受的反击；若停止敌对行为，则可免受打击。
 
 > [!example|notitle]
-> 冷战时期美苏确立的预警雷达与自动化报复发射机制，正是通过使对手对报复后果产生 100% 的不可逆预期，从而维系了长达半个世纪的核大国和平。
+> 冷战时期美苏确立的预警雷达与[[Automaticity|自动化]]报复发射机制，正是通过使对手对报复后果产生 100% 的不可逆预期，从而维系了长达半个世纪的核大国和平。
 
 > [!theory-proposition] 命题三｜21世纪的战略议价筹码全面建立在软件代码之上
 > 依据《[[Technological Republic|技术共和国]]》的现实主义推演，随着传统重工业火炮与动能装甲在算法战争面前退化为脆弱靶标，现代国家施加实质伤害与有效威慑的能力已完全由代码、大模型算力与自主协同软件决定。

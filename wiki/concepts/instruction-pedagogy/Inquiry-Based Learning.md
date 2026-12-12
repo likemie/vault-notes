@@ -10,7 +10,7 @@ aliases:
 summary: "以学习者自主生成新知、依托经验证据推论、行使认识能动性并参与共同体批判协商为核心的教学取向，在适切支架与指导协同下对促进概念理解与远迁移显著优于单一直接讲授"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 90
+related_count: 92
 related_level: 9
 related_stars: "💎💎💎"
 related_color: "#ddd6fe"
@@ -38,6 +38,7 @@ related_concepts:
   - "[[Self Explanation]]"
   - "[[Metacognition]]"
   - "[[Computer Simulation]]"
+  - "[[Societalisation]]"
   - "[[Learning Outcomes]]"
   - "[[Epistemic Cognition]]"
   - "[[Problem Solving]]"
@@ -59,6 +60,7 @@ related_concepts:
   - "[[Technology Infusion]]"
   - "[[Project-Based Learning]]"
   - "[[Heterogeneity]]"
+  - "[[Automaticity]]"
   - "[[Dependent Variable]]"
   - "[[Literature Review]]"
   - "[[Scaling Up]]"
@@ -121,7 +123,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-20
-updated: 2026-12-08
+updated: 2026-12-12
 ---
 
 > [!def] Inquiry-Based Learning
@@ -159,7 +161,7 @@ updated: 2026-12-08
 > - **依托经验证据（Using Evidence）** 结论的推导必须严格扎根于物理实验、[[Computer Simulation\|虚拟仿真]]数据或信息文本等实证线索。
 > - **行使[[Epistemic Agency\|认识能动性]]（Epistemic Agency）** 学习者对学习过程拥有自主裁决权，能够提出自己的探究问题并对模型合理性负责。
 > - **复杂推理协调（Complex Reasoning）** 协调多源证据，评估替代性解释，妥善处理实验数据中的反常与异常值。
-> - **共同体批判协商（Collaborative Community）** 将探究方法与结论向学习共同体公开，直面同伴质疑并在协商中开展社会化建构。[[Argument_DeJong_2023_ERR\|(De Jong et al., 2023, p. 2)]]
+> - **共同体批判协商（Collaborative Community）** 将探究方法与结论向学习共同体公开，直面同伴质疑并在协商中开展[[Societalisation|社会化建构]]。[[Argument_DeJong_2023_ERR\|(De Jong et al., 2023, p. 2)]]
 
 > [!logic-map]- [[Inquiry Cycle\|探究循环]]与指导维度
 > ```mermaid
@@ -291,7 +293,7 @@ updated: 2026-12-08
 > | [[Argument_Lazonder_2016_RER\|Lazonder and Harmsen (2016)]] | <span class="mx-bar ef-bar" title="SMD 0.50"><span class="b10"></span></span>0.50 | [0.37, 0.62] | 无偏标准化均数差 $d$（Hedges 校正），[[Random-Effects Model\|随机效应模型]] | $k = 60$ / $N = 5{,}629$ | 干预因素：探究学习中的教学指导对比无指导对事后学习成果的促进效应 | 指导类型 $Q_b(5) = 4.05, p = .542, I^2 = 0.00\%$；组内 $Q_w(54) = 62.73, p = .194$ | 涵盖 5–22 岁理科与数学实验及准实验；六类指导形式在学习成果上效能无显著差异，且跨年龄段一致 |
 > | [[Argument_Lazonder_2016_RER\|Lazonder and Harmsen (2016)]] | <span class="mx-bar ef-bar" title="SMD 0.71"><span class="b14"></span></span>0.71 | [0.52, 0.90] | 无偏标准化均数差 $d$（Hedges 校正），随机效应模型 | $k = 17$ / $N = 1{,}019$ | 干预因素：探究学习中的教学指导对比无指导对探究期间任务产品表现成功度的促进效应 | 指导类型 $Q_b(5) = 14.34, p = .014, I^2 = 65.13\%$；研究设计 $Q_b(1) = 5.91, p = .015, I^2 = 83.08\%$ | 更具体的指导关联更大效应（$r = .53, p = .030$）；随机实验效应（$d = 0.94$）显著高于准实验（$d = 0.54$） |
 > | [[Argument_Lazonder_2016_RER\|Lazonder and Harmsen (2016)]] | <span class="mx-bar ef-bar" title="SMD 0.66"><span class="b13"></span></span>0.66 | [0.44, 0.88] | 无偏标准化均数差 $d$（Hedges 校正），随机效应模型 | $k = 20$ / $N = 2{,}374$ | 干预因素：探究学习中的教学指导对比无指导对探究过程中学习活动表现的促进效应 | 指导类型 $Q_b(5) = 4.01, p = .547, I^2 = 0.00\%$；组内 $Q_w(14) = 24.50, p = .040$ | 组内存在显著变异，但受限于研究数较少，年龄相关亚组差异未达统计显著 |
-> | [[Argument_DeJong_2023_ERR\|De Jong et al. (2023, p. 9)]]<br>（引述 Gerard et al., 2015） | <span class="mx-bar ef-bar" title="Hedges' g 0.34"><span class="b7"></span></span>0.34 | — | Hedges' $g$，随机效应模型 | $k = 41$（57 个效应量） / — | 干预措施：基础教育学段（K-12）科学探究环境中自动化自适应指导对比常规课堂指导 | — | 证实基于算法与自然语言处理的动态个性化支架能有效化解探究认知过载 |
+> | [[Argument_DeJong_2023_ERR\|De Jong et al. (2023, p. 9)]]<br>（引述 Gerard et al., 2015） | <span class="mx-bar ef-bar" title="Hedges' g 0.34"><span class="b7"></span></span>0.34 | — | Hedges' $g$，随机效应模型 | $k = 41$（57 个效应量） / — | 干预措施：基础教育学段（K-12）科学探究环境中[[Automaticity\|自动化]]自适应指导对比常规课堂指导 | — | 证实基于算法与自然语言处理的动态个性化支架能有效化解探究认知过载 |
 > | [[Argument_DeJong_2023_ERR\|De Jong et al. (2023, p. 3)]]<br>（引述 Schwichow et al., 2016） | <span class="mx-bar ef-bar" title="Cohen's d 0.61"><span class="b12"></span></span>0.61 | — | Cohen's $d$，随机效应模型 | $k = 72$ / — | 干预措施：变量控制策略（CVS）教学中包含探究与指导的干预有效性 | — | 证实单纯提供动手操作不足以掌握科研逻辑，结合支架的探究才能确保技能内化 |
 > | [[Argument_Cartiff_2021_JEP\|Cartiff et al. (2021)]] | <span class="mx-bar ef-bar" title="Cohen's d 0.808"><span class="b16"></span></span>0.808 | [0.313, 1.302] | Cohen's $d$，[[Random-Effects Model\|随机效应模型]] | $k = 7$ / $N = 893$ | 干预措施：[[Epistemic Cognition\|认识论认知]]干预中指导式探究（Guided Inquiry）对学业成就的促进效应 | $Q(6) = 101.035, p < .001$；组间 $Q_b(5) = 17.491, p < .01$ | 元分析亚组检验；指导式探究效应显著高于无结构支架的问题导向学习（PBL, $d = 0.340$）与开放论证教学（$d = 0.134$） |
 

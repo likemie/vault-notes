@@ -8,7 +8,7 @@ cssclasses:
   - person-page
 nationality: australia
 person_region: "australia"
-person_related_count: 33
+person_related_count: 34
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -34,6 +34,7 @@ related_concepts:
   - "[[Topological Spatialisation]]"
   - "[[Time-Space Compression]]"
   - "[[Cognitive Infrastructures]]"
+  - "[[Automaticity]]"
   - "[[Policy Borrowing]]"
   - "[[Competitiveness]]"
   - "[[Variable]]"
@@ -81,7 +82,7 @@ updated: 2026-12-12
 > - **2014 — *The OECD and the Expansion of PISA: New Global Modes of Governance in Education*（与 [[Bob Lingard]] 合著）** 论证 OECD 依托 PISA 在覆盖范围（scope）、规模（scale）与解释力（explanatory power）三个维度上的持续扩张，建构起新型全球教育治理模式。[[Argument_Forestier_2017_Compare|(Forestier & Adamson, 2017, p. 362)]]
 > - **2016–2018 — 学校版 PISA 与数字[[Data Infrastructure|数据基础设施]][[Topological Spatialisation|拓扑治理]]研究（与 Lewis, Lingard, Gulson 等合著）** 揭示学校版 PISA如何吸纳学校、学区、营利性教育科技公司与非营利组织进入全球教育场域，并利用数据基础设施重塑跨尺度治理边界。[[Argument_Beech_2025_CE|(Beech et al., 2025, pp. 187, 190, 194)]]
 > - **2017–2019 — 教育加速主义与信息中心拓扑连接研究（与 David R. Cole, Kalervo N. Gulson 合著）** 剖析[[Time-Space Compression|时空压缩]]与算力增速下的教育加速主义（Sellar & Cole, 2017），并指出数据基础设施正通过信息中心算法操纵把过往学校表现与未来结果进行拓扑绑定（Sellar, 2019; Sellar & Gulson, 2019；[[Argument_Hardy_2023_CE|转引自 Hardy et al., 2023, pp. 2–4, 12–13]]）。
-> - **2021–2022 — 认知基础设施与[[Synthetic Governance|合成治理]]研究（与 Kalervo N. Gulson, P. Taylor Webb 等合著）** 提出“认知基础设施”（[[Cognitive Infrastructures|cognitive infrastructures]]）概念，剖析数字平台与人工智能驱动的自动化思维如何与人类价值、数据基础设施和算法决策结合，形成合成治理新形态。[[Argument_Beech_2025_CE|(Beech et al., 2025, p. 194)]]
+> - **2021–2022 — 认知基础设施与[[Synthetic Governance|合成治理]]研究（与 Kalervo N. Gulson, P. Taylor Webb 等合著）** 提出“认知基础设施”（[[Cognitive Infrastructures|cognitive infrastructures]]）概念，剖析数字平台与人工智能驱动的[[Automaticity|自动化]]思维如何与人类价值、数据基础设施和算法决策结合，形成合成治理新形态。[[Argument_Beech_2025_CE|(Beech et al., 2025, p. 194)]]
 
 ---
 

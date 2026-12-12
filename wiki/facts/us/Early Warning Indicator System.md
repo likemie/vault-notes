@@ -10,7 +10,7 @@ subtype: program
 region: "us"
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 15
+fact_related_count: 17
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -25,8 +25,10 @@ tags:
 related_concepts:
   - "[[Data Infrastructure]]"
   - "[[Positivism]]"
+  - "[[Regression to the Mean]]"
   - "[[Variable]]"
   - "[[Philosophical Aesthetics]]"
+  - "[[Automaticity]]"
   - "[[Heterogeneity]]"
   - "[[Data Literacy]]"
   - "[[Alienation]]"
@@ -47,7 +49,7 @@ related_arguments:
 confidence: high
 status: stable
 created: 2026-09-18
-updated: 2026-11-15
+updated: 2026-12-12
 ---
 
 ---
@@ -64,7 +66,7 @@ updated: 2026-11-15
 ---
 
 > [!claim] 核心干预／机制假说
-> EWIS 建立在[[Positivism\|实证主义]]的预防性干预假说之上：假定通过整合历史多维行为数据（出勤、违纪、考试成绩、挂科数），能够建立高精度的纵向统计回归模型，先验地测算出个体学生偏离正常升学轨道的概率并赋予红黄绿风险标签，从而促使学校教辅人员在危机显现前精准投放补救资源。[[Argument_Hartong_Forschler_2019_BDS\|(Hartong & Förschler, 2019, p. 6)]]
+> EWIS 建立在[[Positivism\|实证主义]]的预防性干预假说之上：假定通过整合历史多维行为数据（出勤、违纪、考试成绩、挂科数），能够建立高精度的纵向[[Regression to the Mean|统计回归]]模型，先验地测算出个体学生偏离正常升学轨道的概率并赋予红黄绿风险标签，从而促使学校教辅人员在危机显现前精准投放补救资源。[[Argument_Hartong_Forschler_2019_BDS\|(Hartong & Förschler, 2019, p. 6)]]
 
 > [!policy-design] 方案设计
 > - **项目目标** 识别学生在关键学业过渡节点（如初升高、高中毕业、大学入学及持续就读）的脱轨风险，实现教育资源的预防性精准滴灌。
@@ -88,7 +90,7 @@ updated: 2026-11-15
 
 > [!actor-grid] 实施协同矩阵
 > - **发起与监管方** 马萨诸塞州初等与中等教育厅（[[Massachusetts Department of Elementary and Secondary Education\|DESE]]）：负责全州模型开发、数据库集成、算法参数校准及全州访问权限管控。
-> - **技术与平台支持** 州数据管理办公室与第三方软件供应商（如 Edwin Analytics 承建商），负责数据清洗、自动化批处理计算与交互界面交付。
+> - **技术与平台支持** 州数据管理办公室与第三方软件供应商（如 Edwin Analytics 承建商），负责数据清洗、[[Automaticity|自动化]]批处理计算与交互界面交付。
 > - **一线执行机构** 各学区督学办公室、公立高中行政团队、指导顾问（School Counselors）以及班主任教师：负责查阅预警清单、解释指标并落实微观学生干预。
 > - **目标受试对象** 州内普通中小学学生及其家庭，处于被数据流追踪、标色与分类的接收终端。
 

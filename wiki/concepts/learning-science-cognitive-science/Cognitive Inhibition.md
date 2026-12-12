@@ -6,7 +6,7 @@ aliases:
 summary: "执行功能的核心成分，指在必要时故意抑制主导性或自动化反应的能力，用于支持自我控制、选择性注意和目标导向行为。"
 type: concept
 domain: "learning-science-cognitive-science"
-related_count: 4
+related_count: 5
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
@@ -17,6 +17,7 @@ tags:
 - cognitive-science
 related_concepts:
   - "[[Executive Function]]"
+  - "[[Automaticity]]"
   - "[[Zone of Desired Effects]]"
   - "[[Prefrontal Cortex]]"
 related_theories: []
@@ -28,11 +29,11 @@ related_arguments:
 confidence: medium
 status: draft
 created: '2026-05-04'
-updated: 2026-10-22
+updated: 2026-12-12
 ---
 
 > [!info] 定义
-> 认知抑制（Cognitive Inhibition）是[[Executive Function\|执行功能]]（executive-function）的核心成分之一，指在必要时故意抑制主导性、自动化或常见反应的能力([[Argument_Bolton_2017_ArchPsych\|Bolton & Hattie, 2017, p.4]])。
+> 认知抑制（Cognitive Inhibition）是[[Executive Function\|执行功能]]（executive-function）的核心成分之一，指在必要时故意抑制主导性、[[Automaticity|自动化]]或常见反应的能力([[Argument_Bolton_2017_ArchPsych\|Bolton & Hattie, 2017, p.4]])。
 >
 > 在 Miyake 的EF 统一性与多样性框架中，抑制主导性或优势反应（inhibition of dominant or proponent responses）被列为 EF 的三个基本成分之一。
 

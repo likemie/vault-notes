@@ -8,7 +8,7 @@ summary: "基于演化遗传算法的多元非参数匹配方法，通过启发�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 16
+method_related_count: 18
 method_related_level: 1
 method_related_stars: "⭐"
 method_related_color: "#dcfce7"
@@ -24,6 +24,8 @@ related_concepts:
   - "[[Unit of Analysis]]"
   - "[[Construct Validity]]"
   - "[[Counterfactual]]"
+  - "[[Automaticity]]"
+  - "[[Selection Bias]]"
   - "[[Technology Transfer]]"
 related_theories:
   - "[[Potential Outcomes Framework]]"
@@ -44,7 +46,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-04
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 ---
@@ -101,7 +103,7 @@ updated: 2026-11-11
 >
 > **符号说明** $p_{t, k}$ 为第 $k$ 个协变量的均值差异 $t$ 检验 $p$ 值；$p_{\text{KS}, k}$ 为分布拟合检验 $p$ 值。
 >
-> **数学直觉** 避免了研究者凭主观经验反复调试倾向得分模型的繁琐试错，将样本平衡直接转变为算法自动化求解的最优化问题。
+> **数学直觉** 避免了研究者凭主观经验反复调试倾向得分模型的繁琐试错，将样本平衡直接转变为算法[[Automaticity|自动化]]求解的最优化问题。
 
 ---
 
@@ -130,7 +132,7 @@ updated: 2026-11-11
 
 > [!method-limits] 方法局限
 > - **计算资源开销** 遗传算法依赖大规模种群迭代模拟，搜索时间显著长于一步式倾向得分回归。
-> - **未观测混杂风险** 与所有基于可观测变量的匹配方法一致，遗传匹配仅能平衡已纳入模型的特征，无法防御未观测到的选择偏差。
+> - **未观测混杂风险** 与所有基于可观测变量的匹配方法一致，遗传匹配仅能平衡已纳入模型的特征，无法防御未观测到的[[Selection Bias|选择偏差]]。
 > - **局部解局限** 启发式随机搜索存在陷入局部极值点的概率，建议采用多种随机数种子重复验证结果稳定性。
 
 ---

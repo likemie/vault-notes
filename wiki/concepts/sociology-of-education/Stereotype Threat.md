@@ -5,31 +5,41 @@ aliases:
 summary: "社会心理学概念，指个体意识到针对自身群体的负面刻板印象时产生的额外情感与认知负担，进而影响表现、参与和认同。"
 type: concept
 domain: "sociology-of-education"
-related_count: 10
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 20
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - metax
   - theme/cross-cultural
   - level/k12
   - level/higher-ed
 related_concepts:
-  - "[[Deficiencies Model for an Introduction]]"
-  - "[[Deficit Model of Science Communication]]"
   - "[[Intercultural Education]]"
-  - "[[Chinese Learner]]"
-  - "[[Document]]"
+  - "[[Student Motivation]]"
   - "[[Discourse]]"
   - "[[Meta-Cultural Sensitivity]]"
+  - "[[Deficiencies Model for an Introduction]]"
+  - "[[Student Attitude]]"
+  - "[[Deficit Model of Science Communication]]"
+  - "[[Document]]"
+  - "[[Chinese Learner]]"
+  - "[[Student-Teacher Relationship]]"
+  - "[[Educational Expectations]]"
+  - "[[Opportunity Structure]]"
+  - "[[Champ]]"
+  - "[[Academic Engagement]]"
 related_theories:
   - "[[Orientalism]]"
-related_methods: []
-related_persons: []
+related_methods:
+  - "[[Meta-analysis]]"
+related_persons:
+  - "[[John Hattie]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Ryan_2010_ChineseLearner]]"
   - "[[Argument_Xie_2017_PKUER]]"
+  - "[[Argument_Wu_Peng_2025_RED]]"
 confidence: medium
 status: draft
 created: '2026-05-17'
@@ -44,16 +54,16 @@ updated: 2026-12-12
 > > 社会心理学（Aronson, 2002），后引入[[Intercultural Education|跨文化教育]]与教育社会学研究。
 >
 > > [!concept-lens-item] 教育机制
-> > 负面标签激活额外心理负担，抑制学习动机与奖赏回路，诱发学业退缩或厌学回避。
+> > 负面标签激活额外心理负担，抑制[[Student Motivation|学习动机]]与奖赏回路，诱发学业退缩或厌学回避。
 >
 > > [!concept-lens-item] 理论关联
-> > 在跨文化语境中衔接[[Orientalism|东方主义]]话语，并与[[Meta-Cultural Sensitivity|元文化敏感度]]形成问题与应对的互补。
+> > 在跨文化语境中衔接[[Orientalism|东方主义]][[Discourse|话语]]，并与[[Meta-Cultural Sensitivity|元文化敏感度]]形成问题与应对的互补。
 
 > [!citation-card|notitle]
 > 当刻板印象被激活时，"an extra emotional or cognitive burden and 'disidentification' — a lack of interest, motivation, and engagement"随之产生，"the stereotype then becomes a 'self-fulfilling prophesy'"（Aronson, 2002, 转引自 [[Argument_Ryan_2010_ChineseLearner|Ryan, 2010, p.44]]）。
 
-> [!boundary]- 概念辨析：偏见、自我实现预言与文化缺陷模型
-> - **偏见（prejudice）** 偏见指持有者对某一群体的负面态度；刻板印象威胁则是被标签者在意识到刻板印象存在时产生的心理反应，不要求被标签者自身持有偏见。
+> [!boundary]- 概念辨析：偏见、自我实现预言与文化[[Deficiencies Model for an Introduction|缺陷模型]]
+> - **偏见（prejudice）** 偏见指持有者对某一群体的负面[[Student Attitude|态度]]；刻板印象威胁则是被标签者在意识到刻板印象存在时产生的心理反应，不要求被标签者自身持有偏见。
 > - **自我实现的预言（self-fulfilling prophecy）** 刻板印象威胁属于自我实现预言的触发机制之一（刻板印象 → 威胁感 → 行为改变 → 刻板印象被证实），前者侧重原因端，后者侧重结果端。
 > - **文化[[Deficiencies Model for an Introduction|缺陷模型]]（cultural [[Deficit Model of Science Communication|deficit model]]）** 文化缺陷模型直接声称某群体缺乏某种能力；刻板印象威胁则解释了在群体本身未必存在能力缺乏的情况下，刻板标签本身如何制造出类似缺乏的表现结果。
 
@@ -67,17 +77,17 @@ updated: 2026-12-12
 
 > [!concept-proposition] 核心理论命题
 > > [!claim] 权力不对等与话语建构放大了刻板印象威胁的支配效应
-> > 在跨文化教育中，西方学术界将[[Chinese Learner|中国学习者]]定义为对西方规范的偏离（Watkins & Biggs, 2001, p.4），提供了[[Discourse|话语]]激活条件（[[Orientalism|东方主义]]，Said, 1978）。同时，师生关系中的权力不对等使教师携带的文化预设具有更强支配效应（Louie, 2005, p.23, 转引自 [[Argument_Ryan_2010_ChineseLearner|Ryan, 2010, p.49]]）。相对地，[[Meta-Cultural Sensitivity|元文化敏感度]]提供了超越刻板印象的教师应对路径。
+> > 在跨文化教育中，西方学术界将[[Chinese Learner|中国学习者]]定义为对西方规范的偏离（Watkins & Biggs, 2001, p.4），提供了[[Discourse|话语]]激活条件（[[Orientalism|东方主义]]，Said, 1978）。同时，[[Student-Teacher Relationship|师生关系]]中的权力不对等使教师携带的文化预设具有更强支配效应（Louie, 2005, p.23, 转引自 [[Argument_Ryan_2010_ChineseLearner|Ryan, 2010, p.49]]）。相对地，[[Meta-Cultural Sensitivity|元文化敏感度]]提供了超越刻板印象的教师应对路径。
 
 > [!dev-timeline] 概念演进
 > - **2002 年** Aronson 在社会心理学领域提出 stereotype threat 概念，最初用于解释标准化测试中的种族与性别成绩差距。
 > - **2007 年** Ryan 与 Louie 将该概念引入[[Intercultural Education|跨文化教育]]研究，发现[[Chinese Learner|中国学习者]]在西方课堂中内化了“被动”刻板描述，甚至主动为此道歉（[[Argument_Ryan_2010_ChineseLearner|Ryan, 2010, p.44]]）。
 > - **2010 年** [[Argument_Ryan_2010_ChineseLearner|Ryan (2010)]] 在 [[Chinese Learner]] 批判分析中展示其在跨文化教育中的运作链条，并与 [[Orientalism]] 理论框架对接。
-> - **2017 年** 谢爱磊在农村弱势群体教育观念研究中评析该假说，指出底层低教育期望不能仅归因于心理图式内化，还须结合宏观机会结构固化与求学成本收益的现实算计（[[Argument_Xie_2017_PKUER|谢爱磊, 2017, p. 94]]）。
+> - **2017 年** 谢爱磊在农村弱势群体教育观念研究中评析该假说，指出底层低[[Educational Expectations|教育期望]]不能仅归因于心理图式内化，还须结合宏观[[Opportunity Structure|机会结构]]固化与求学成本收益的现实算计（[[Argument_Xie_2017_PKUER|谢爱磊, 2017, p. 94]]）。
 
 > [!debates|notitle]
 > > [!warning|limits] 理论适用边界与批评
-> > - **实证检验缺口** 该概念源自社会心理学实验室环境，其在[[Intercultural Education|跨文化教育]]场域中的适用性在 Ryan 的论述中主要为理论应用，尚缺独立实验验证。
+> > - **实证检验缺口** 该概念源自社会心理学实验室环境，其在[[Intercultural Education|跨文化教育]][[Champ|场域]]中的适用性在 Ryan 的论述中主要为理论应用，尚缺独立实验验证。
 > > - **机制归因重叠** 在内化与去认同化链条中，刻板印象威胁特有效应与语言障碍、社会孤立等混杂因素尚待清晰区分。
 > > - **结构性视角批评** 社会学进路指出，心理学模型将成就差距局限于个体心理防御与认知负担，忽视了宏观机会结构、高校直接就学成本及劳动力市场变现壁垒对学业退却的根本规制（[[Argument_Xie_2017_PKUER|谢爱磊, 2017, p. 94]]）。
 
@@ -102,9 +112,9 @@ updated: 2026-12-12
 > > | ref | var | k | n | m | d | e |
 > > | --- | --- | --- | --- | --- | --- | --- |
 > > | Mitchell (2014) | Stereotype threat on girl's math | 9 | 2,251 | 29 | -0.64 |  |
-> > | Doyle and Voyer (2016) | Threat and lift for males and females | 86 | NA | 224 | 0.14 |  |
-> > | Nguyen and Ryan (2008) | Stereotype threat | 116 | 7,964 | 116 | -0.26 |  |
-> > | Flore and Wicherts (2015) | Stereotype threat on girl's performance | 26 | 3,760 | 47 | -0.22 |  |
+> > | Doyle & Voyer (2016) | Threat and lift for males and females | 86 | NA | 224 | 0.14 |  |
+> > | Nguyen & Ryan (2008) | Stereotype threat | 116 | 7,964 | 116 | -0.26 |  |
+> > | Flore & Wicherts (2015) | Stereotype threat on girl's performance | 26 | 3,760 | 47 | -0.22 |  |
 > > | Magoutier et al. (2023) | Stereotype threat vs. no threat | 17 | NA | 25 | -0.17 |  |
 > > | Picho et al. (2013) | Stereotype threat on girl's math | 44 | 5,588 | 44 | -0.24 |  |
 
@@ -117,6 +127,6 @@ updated: 2026-12-12
 > | 社会学评析 | [[Argument_Xie_2017_PKUER\|谢爱磊 (2017)]] | 从宏观机会结构与成本收益核算角度评析该心理假说的边界 |
 
 > [!evidence-grid-a|notitle]
-> > [!evidence-card] 哈蒂综合元分析与神经心理机制（[[Argument_Wu_Peng_2025_RED|伍绍杨和彭正梅, 2025]]）
-> > 在学习科学的奖赏与反馈视角下，刻板印象威胁（$d=-0.29$）与低期待会抑制学习者的奖赏回路并诱发厌学回避，削弱学业投入。
+> > [!evidence-card] [[John Hattie|哈蒂]]综合[[Meta-analysis|元分析]]与神经心理机制（[[Argument_Wu_Peng_2025_RED|伍绍杨和彭正梅, 2025]]）
+> > 在学习科学的奖赏与反馈视角下，刻板印象威胁（$d=-0.29$）与低期待会抑制学习者的奖赏回路并诱发厌学回避，削弱[[Academic Engagement|学业投入]]。
 

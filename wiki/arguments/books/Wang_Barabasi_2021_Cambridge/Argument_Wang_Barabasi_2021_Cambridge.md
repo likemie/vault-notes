@@ -7,9 +7,9 @@ title: "Argument_Wang_Barabasi_2021_Cambridge"
 argument_key: "Argument_Wang_Barabasi_2021_Cambridge"
 argument_display_title: "The Science of Science"
 argument_kind: "book"
-argument_related_count: 109
-argument_related_level: 10
-argument_related_stars: "💎💎💎⭐"
+argument_related_count: 110
+argument_related_level: 11
+argument_related_stars: "💎💎💎⭐⭐"
 argument_related_color: "#fecdd3"
 authors:
   - "[[Dashun Wang|Wang, D.]]"
@@ -44,6 +44,7 @@ related_concepts:
   - "[[Matthew Effect in Academia]]"
   - "[[Citation Distribution]]"
   - "[[Combinatorial Novelty]]"
+  - "[[Automaticity]]"
   - "[[Metascience]]"
   - "[[Counterfactual]]"
   - "[[Tacit Knowledge]]"
@@ -151,7 +152,7 @@ related_arguments:
   - "[[Argument_Wang_Barabasi_2021_Cambridge_Unit11]]"
 status: "draft"
 created: "2026-10-27"
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 > [!monograph-profile] 专著档案
@@ -169,7 +170,7 @@ updated: 2026-11-11
 > - **个体动力学** 个体科研产出服从[[Shockley's Multiplicative Hurdle Model|肖克利跨栏模型]]的多重门槛概率连乘，重大突破时序服从[[Random Impact Rule|随机影响规律]]，成果影响力是个体恒定能力（[[Q-Factor|Q 因子]]）与选题随机潜在价值的乘积；顶尖突破在时序上显著成簇形成平均持续约 4 年的“爆发期”，先探索后利用是触发爆发期的关键机制（pp. 7–80）。
 > - **团队组织分工** 团队生产模式已在全学科确立主导地位并享有持续的引文溢价；团队规模决定认知功能分工：小团队开辟颠覆性前沿，大团队推进精细化深化；[[Collective Credit Allocation Algorithm|集体贡献分配算法]]通过共引网络拓扑反向溯源，形式化消解了署名排序模糊与[[Matthew Effect in Academia|学术马太效应]]造成的认可分配悖论（pp. 85–158）。
 > - **宏观演化与引文普适律** 科学文献呈指数扩张态势，跨学科[[Citation Distribution|引文分布]]普适坍缩于对数正态主曲线；WSB 模型证实长期学术影响取决于成果内生适应度与时间老化函数，与初始发表期刊声望脱钩；植根于常规基底之上的[[Combinatorial Novelty|非典型组合]]能够倍增重大突破几率（pp. 161–219）。
-> - **前沿重塑与因果政策** 自动化与人工智能正在重塑假设生成与实验验证；克服仅依赖发表成果的幸存者偏差、引入准自然实验（[[Regression Discontinuity Design|断点回归]]与[[Difference-in-Differences|双重差分]]）及[[Randomised Controlled Trials|随机对照试验]]，推动科学学确立因果推断范式，为科研资助、人才评价与前沿探索提供可信证据（pp. 223–253）。
+> - **前沿重塑与因果政策** [[Automaticity|自动化]]与人工智能正在重塑假设生成与实验验证；克服仅依赖发表成果的幸存者偏差、引入准自然实验（[[Regression Discontinuity Design|断点回归]]与[[Difference-in-Differences|双重差分]]）及[[Randomised Controlled Trials|随机对照试验]]，推动科学学确立因果推断范式，为科研资助、人才评价与前沿探索提供可信证据（pp. 223–253）。
 
 ---
 
@@ -233,7 +234,7 @@ updated: 2026-11-11
 > | **宏观分布**<br>[[Universality of Citation Distributions\|引文普适坍缩]] | 原始引文频次受学科与年份基数干扰呈现虚假异质性，除以所属学科当年篇均被引数 $c_0$ 后，全学科统一收拢至单一曲线。 | 相对引文指标 $c_f = c / c_0$；标准化后各学科方差与偏度完全一致；近半数成果终身零被引。 | WoS 全学科 1900–2010 年文献全样本；微观独立引述行为的宏观统计物理自组织[[Emergence\|涌现]]。 | [[Universality of Citation Distributions]]<br>[[Argument_Wang_Barabasi_2021_Cambridge_Unit07\|Unit 07]] |
 > | **成果构架**<br>[[Combinatorial Novelty\|组合新颖性]] | 重大突破植根于成熟领域的常规基底之上，引入极少数跨学科非常规期刊组合对，呈现[[Novelty Paradox\|新颖性悖论]]。 | 顶层 5% 组合新颖性搭配高常规基底，使入选高引前 1% 几率倍增 **2.2 倍**。 | 1,790 万篇跨领域文献共引网络与引文时序演化追踪；打破同行评审的保守偏见。 | [[Combinatorial Novelty]]<br>[[Argument_Wang_Barabasi_2021_Cambridge_Unit08\|Unit 08]] |
 > | **动力学解**<br>[[WSB Model\|WSB 引用动力学]] | 整合文献指数增长、优先连接、内生适应度 $\eta_i$ 与对数正态衰减，推导出单篇累积引文的封闭解析解。 | 微观轨迹普适坍缩于标准正态累积分布；**7 次被引**为启动富者愈富门槛；终身总被引完全由适应度决定。 | 物理学与生命科学数十年时序引文封闭拟合；终身影响力与初始发表期刊声望脱钩。 | [[WSB Model]]<br>[[Argument_Wang_Barabasi_2021_Cambridge_Unit09\|Unit 09]] |
-> | **逆境淬炼**<br>[[Survivorship Bias\|断点因果推断]] | 早期资助遭遇近门槛淘汰（惜败者）激发更坚韧的探索适应与自我筛选，长期学术成果质量反超近门槛险胜者。 | 险胜者短期资金多出 2.5 倍，但惜败者后续发表高引顶尖成果比例高出 **21%**（[[National Institutes of Health\|NIH]] 样本）。 | 荷兰 NWO 与美国 NIH 青年学者基金评审断点回归追踪（Bol et al., 2018; Wang et al., 2019）。 | [[Survivorship Bias]]<br>[[Argument_Wang_Barabasi_2021_Cambridge_Unit11\|Unit 11]] |
+> | **逆境淬炼**<br>[[Survivorship Bias\|断点因果推断]] | 早期资助遭遇近门槛淘汰（惜败者）激发更坚韧的探索适应与自我筛选，长期学术成果质量反超近门槛险胜者。 | 险胜者短期资金多出 2.5 倍，但惜败者后续发表高引顶尖成果比例高出 **21%**（[[National Institutes of Health\|NIH]] 样本）。 | 荷兰 NWO 与美国 NIH [[Early-Career Researchers\|青年学者]]基金评审[[Regression Discontinuity Design\|断点回归]]追踪（Bol et al., 2018; Wang et al., 2019）。 | [[Survivorship Bias]]<br>[[Argument_Wang_Barabasi_2021_Cambridge_Unit11\|Unit 11]] |
 
 ### 科学评价与资助治理的制度悖论与政策干预对照表
 

@@ -34,6 +34,7 @@ related_concepts:
   - "[[Reliability]]"
   - "[[Applied Medical Innovation]]"
   - "[[Paradigm]]"
+  - "[[Automaticity]]"
   - "[[Alienation]]"
   - "[[Evaluation Research]]"
   - "[[Big Science]]"
@@ -57,6 +58,7 @@ related_facts:
   - "[[National Institute of Standards and Technology]]"
   - "[[System Development Corporation]]"
   - "[[Bell Labs]]"
+  - "[[Gaokao Repetition]]"
   - "[[American Spaces]]"
 related_persons:
   - "[[John E. Tilton]]"
@@ -66,14 +68,14 @@ sources:
   - "[[sources/Schnee_1978_RP/Schnee_1978_RP|Schnee_1978_RP]]"
 status: active
 created: 2026-10-03
-updated: 2026-11-15
+updated: 2026-12-12
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Schnee_1978_RP"
 argument_key: "Argument_Schnee_1978_RP"
 argument_display_title: "Government programs and the growth of high-technology industries"
 argument_kind: "journal-article"
-argument_related_count: 37
+argument_related_count: 39
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#dbeafe"
@@ -291,7 +293,7 @@ journal: "Research Policy"
 
 > [!evidence-grid] 示范效应与前沿指引的扩散机制
 > - **空军 SAGE 系统奠定实时计算[[Paradigm|范式]]** 美国空军 SAGE 系统（由兰德公司衍生出的[[System Development Corporation|系统开发公司]]（System Development Corporation, SDC）等机构负责全周期软件系统工程开发与人员培训）率先攻克了雷达数据实时采集、跨地域通信网络与集中式分时数据处理技术，直接催生了民航订票系统（IBM SABRE）与商用实时数据中心。
-> - **阿波罗计划注入全行业自动化控制信心** NASA [[Apollo Program|阿波罗计划]]登月计算系统的公开成功运行消除了企业高管对计算机介入核心业务的怀疑，直接推动石油炼化等连续流程工业引入计算机过程控制。
+> - **阿波罗计划注入全行业[[Automaticity|自动化]]控制信心** NASA [[Apollo Program|阿波罗计划]]登月计算系统的公开成功运行消除了企业高管对计算机介入核心业务的怀疑，直接推动石油炼化等连续流程工业引入计算机过程控制。
 > - **超前两至三年的前沿预示功能** 军工航电系统的先导探索成为民用工业应用的预测先导，提前展示了未来商业数据处理的技术演进方向。
 
 ---
@@ -316,7 +318,7 @@ journal: "Research Policy"
 在计算机工业中，大型航天与国防项目充当了高级工程技术与项目管理人才的重要培养基地。
 
 > [!chain-link] 空间国防大项目人才溢出与商业转化链条
-> - **前置条件：高复杂度公共项目实战历练** 系统开发公司（SDC）与 Univac、IBM 在承接 SAGE 防空网络和 NASA 航天计算工程中培育了数以千计的专业系统程序员与项目管理骨干；Univac 每年保持约 200 人全职从事 NASA 航天计算系统开发，累计数千名员工经历过空间计算系统洗礼；IBM 在休斯敦约翰逊航天中心设立庞大的实时计算机综合体。
+> - **前置条件：[[Gaokao Repetition|高复]]杂度公共项目实战历练** 系统开发公司（SDC）与 Univac、IBM 在承接 SAGE 防空网络和 NASA 航天计算工程中培育了数以千计的专业系统程序员与项目管理骨干；Univac 每年保持约 200 人全职从事 NASA 航天计算系统开发，累计数千名员工经历过空间计算系统洗礼；IBM 在休斯敦约翰逊航天中心设立庞大的实时计算机综合体。
 > - **中介机制：企业内部跨部门向民用业务平移** 掌握大型实时网络架构经验的项目经理与系统工程师成批调往公司商业产品线。
 > - **最终成效：民用复杂系统与国民经济基础设施升级** IBM 原 NASA 项目主管调任主持美国联邦航空局（Federal Aviation Administration, FAA）全国航路空管系统、英格兰银行实时清算系统及纽约市市政计算网络开发；CDC 与 Univac 工程师将 NASA 兰利研究中心实时仿真经验平移至大众汽车与格鲁曼民用飞机设计。
 

@@ -9,7 +9,7 @@ aliases:
 summary: "由维果茨基提出的心智发展与教学核心构念，指个体独立解决问题的实际水平与在他人指导或协作下的潜在水平之间的动态差距。现代教育理论已将其从儿童认知与自适应智能体脚手架，进一步拓展至基于课堂观察诊断的教师专业发展与循证辅导。"
 type: concept
 domain: "learning-science-cognitive-science"
-related_count: 54
+related_count: 57
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -35,6 +35,7 @@ related_concepts:
   - "[[Constructivist Paradigm]]"
   - "[[Working Memory]]"
   - "[[Computer Simulation]]"
+  - "[[Automaticity]]"
   - "[[Metacognition]]"
   - "[[Critical Thinking]]"
   - "[[Operationalization]]"
@@ -62,6 +63,7 @@ related_methods:
   - "[[Classroom Observation]]"
   - "[[Meta-analysis]]"
   - "[[Observation Protocol]]"
+  - "[[Knowledge Tracing]]"
   - "[[Pre-test and Post-test]]"
   - "[[Cohort Study]]"
   - "[[Prediction Interval]]"
@@ -72,6 +74,7 @@ related_persons:
   - "[[Jean Piaget]]"
 related_facts:
   - "[[World Bank]]"
+  - "[[AIMS Programme]]"
   - "[[Reach]]"
 related_arguments:
   - "[[Argument_Liu_2026_CHBR]]"
@@ -83,7 +86,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-08-25
-updated: 2026-11-15
+updated: 2026-12-12
 ---
 
 ## 定义
@@ -112,7 +115,7 @@ updated: 2026-11-15
 > [!citation-card] 世界银行论基于最近发展区的教师精准循证辅导
 > 传统教师在职培训大多停留在脱离课堂的宽泛理论讲授，无法实质改变教学实践。有效的专业发展必须依托精准的课堂观察工具，为教师绘制涵盖文化、教学与社会情感维度的微观实践诊断画像。以此为基础，辅导员（Coaches）与校长能够准确定位每位教师的具体最近发展区，提供量身定制的一对一形成性支架与实战演练，彻底打通从观察诊断到实践提升的反馈回路链条。[[Argument_WorldBank_2019_Teach|(World Bank Group, 2019, pp. 3, 6–7)]]
 >
-> *"Coach aims to reduce the gap between practice and evidence... A study of over 60 coaching programs found those designed to advance teaching practices also resulted in increased student learning. Professional development must monitor and provide actionable guidance for teachers to improve their practice within their specific zone of proximal development."*
+> *"Coach [[AIMS Programme|aims]] to reduce the gap between practice and evidence... A study of over 60 coaching programs found those designed to advance teaching practices also resulted in increased student learning. Professional development must monitor and provide actionable guidance for teachers to improve their practice within their specific zone of proximal development."*
 
 在概念辨析层面，区分动态潜在能力与静态现有成果是理解 ZPD 的关键。
 
@@ -143,7 +146,7 @@ updated: 2026-11-15
 最近发展区在学习空间中处于舒适区与挫败区之间的关键提升通道。
 
 > [!feature] 三层发展空间模型
-> 1. **舒适区（Comfort Zone / Independent Level）** 学习者或受训教师无需任何外部协助即可独立、熟练完成的任务区间，主要巩固已自动化技能，缺乏认知促进张力。
+> 1. **舒适区（Comfort Zone / Independent Level）** 学习者或受训教师无需任何外部协助即可独立、熟练完成的任务区间，主要巩固已[[Automaticity|自动化]]技能，缺乏认知促进张力。
 > 2. **最近发展区（Zone of Proximal Development, ZPD）** 独立操作尚感吃力，但在有经验者点拨、同伴协作、自适应 AI [[AI Agent in Education|智能体]]微提示或专业辅导员示范下能够成功跨越的区间。这是**学习与专业转变发生的最有效区域**。
 > 3. **挫败区 / 超载区（Frustration Zone / Out of [[Reach]]）** 任务难度严重脱离学习者现有经验基底，即便提供支架也无法理解，极易诱发认知超载、心理抗拒与[[Learned Helplessness|习得性无助]]。
 
@@ -227,7 +230,7 @@ ZPD [[Construct|构念]]不仅支配儿童认知成长，同样统治着成年�
 > - **1980 年代 — [[Dynamic Assessment|动态评估]]（Dynamic Assessment）体系成型** Feuerstein 及 Brown & Ferrara 开发“测试—干预—再测试”[[Paradigm|范式]]，直接以儿童在接受标准化提示后的学习敏锐度（Learning Potential）来度量 ZPD。
 > - **1990 年代 — [[Cognitive Apprenticeship|认知学徒制]]与真实情境融合** Collins、Brown 等提出认知[[Apprenticeship|学徒制]]（Cognitive Apprenticeship），强调在真实问题情境中由师傅示范专家思维，在学徒的 ZPD 内提供反思反馈。[[Argument_Abrami_2015_RER|(Abrami et al., 2015, pp. 287–288)]]
 > - **2018–2019 年 — 教师专业发展与循证辅导中的 ZPD 拓展** Kraft et al. (2018) 对 60 余项教师辅导项目的元分析与 Popova et al. (2018) 的实证研究，推动了将 ZPD 从“儿童认知”拓展至“教师微观实践进阶”；[[World Bank|世界银行]]研发配套的 Coach 规程（[[Argument_WorldBank_2019_Teach|World Bank Group, 2019]]），依托 Teach [[Observation Protocol|观察记录表]]精准锚定教师在各微观教学要素上的 ZPD，提供一对一针对性脚手架辅导，突破传统重理论讲授而轻实践改进的在职培训沉疴。
-> - **2020 年代 — 智能时代自适应[[AI Agent in Education|教育智能体]]的算法实现** 随着[[Generative Artificial Intelligence|生成式人工智能]]（GenAI）与[[Intelligent Tutoring Systems|智能导师系统]]（ITS）的发展，AI 智能体基于贝叶斯知识追踪与大模型交互，实时动态推送刚好匹配学习者 ZPD 的自适应微提示。[[Argument_Liu_2026_CHBR|(Liu et al., 2026)]]
+> - **2020 年代 — 智能时代自适应[[AI Agent in Education|教育智能体]]的算法实现** 随着[[Generative Artificial Intelligence|生成式人工智能]]（GenAI）与[[Intelligent Tutoring Systems|智能导师系统]]（ITS）的发展，AI 智能体基于贝叶斯[[Knowledge Tracing|知识追踪]]与大模型交互，实时动态推送刚好匹配学习者 ZPD 的自适应微提示。[[Argument_Liu_2026_CHBR|(Liu et al., 2026)]]
 
 ---
 

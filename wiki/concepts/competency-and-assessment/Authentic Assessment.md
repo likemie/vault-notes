@@ -8,7 +8,7 @@ aliases:
 summary: "将学生置于模拟现实专业或社会生活的劣构情境中，要求其主动建构、综合应用知识并生成复杂实质作品的教学评价取向"
 type: concept
 domain: "competency-and-assessment"
-related_count: 24
+related_count: 29
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -30,15 +30,20 @@ related_concepts:
   - "[[Reliability]]"
   - "[[Ecological Validity]]"
   - "[[Formative Assessment]]"
+  - "[[Automaticity]]"
   - "[[Surface and Deep Learning]]"
   - "[[Self-Regulated Learning]]"
   - "[[Feedback]]"
   - "[[Assessment Backwash]]"
   - "[[Open-Mindedness]]"
+  - "[[Construct Validity]]"
   - "[[Philosophy in Schools]]"
+  - "[[Learning Portfolio]]"
+  - "[[Constructive Alignment]]"
 related_theories: []
 related_methods:
   - "[[Multiple-Choice Questions]]"
+  - "[[Systematic Review]]"
 related_instruments:
   - "[[VALUE Rubrics]]"
   - "[[Collegiate Learning Assessment]]"
@@ -51,7 +56,7 @@ related_arguments:
   - "[[Argument_Lim_2015_CurricInq]]"
   - "[[Argument_Biggs_1999_HERD]]"
 created: 2026-08-26
-updated: 2026-12-07
+updated: 2026-12-12
 ---
 
 ---
@@ -83,7 +88,7 @@ updated: 2026-12-07
 > | **作答机制** | **生成性反应（Constructed Response）** 撰写报告、设计方案、公开答辩 | **选答性反应（Selected Response）** 单选、多选、匹配、判断对错 |
 > | **主要评估目标** | [[Critical Thinking\|批判性思维]]、[[Creativity\|创造力]]、综合推理与元认知调节 | 事实记忆、基础算法熟练度、孤立概念再认 |
 > | **评价功能** | 兼顾[[Formative Assessment\|形成性反馈]]与总结性认证，支持学习过程 | 侧重终结性排名、常模参照甄选与行政问责 |
-> | **评价工具** | 表现任务、学习档案袋、[[VALUE Rubrics\|质性评分量规]] | 标准化试卷、自动化光标卡读卡计分 |
+> | **评价工具** | 表现任务、学习档案袋、[[VALUE Rubrics\|质性评分量规]] | 标准化试卷、[[Automaticity\|自动化]]光标卡读卡计分 |
 > | **主要挑战** | 评分耗时较长、成本高昂、跨评分员一致性需校准 | [[Construct\|构念]]代表性不足、诱发机械应试与[[Surface and Deep Learning\|表层学习]] |
 
 ---
@@ -118,7 +123,7 @@ updated: 2026-12-07
 > [!contrast-table] 所有命题归纳
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
-> | **构念效度超越** | 开放生成任务克服选择题再认局限，直接测度复杂高阶思维 | 高阶思维测评、劣构问题解决 | Bouckaert, M.; Wiggins, G. |
+> | **[[Construct Validity\|构念效度]]超越** | 开放生成任务克服选择题再认局限，直接测度复杂高阶思维 | 高阶思维测评、劣构问题解决 | Bouckaert, M.; Wiggins, G. |
 > | **量规实施与内化** | 评分量规保障信度，且通过同行互评促成反思标准向心智习惯内化 | 课程嵌入式评价、同行互评研讨课 | Bouckaert, M.; [[Argument_Lim_2015_CurricInq\|Lim and Apple (2015)]] |
 
 ---
@@ -137,5 +142,5 @@ updated: 2026-12-07
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Lim_2015_CurricInq|Lim and Apple (2015)]] — 揭示新加坡顶尖精英高中如何运用覆盖 9 项认知标准的表现性评价量规开展高频同行互评，使反思评价准则深度内化为学生的自主心智习惯。
-> - [[Argument_Bouckaert_2023_OECD|Bouckaert (2023)]] — 系统综述 OECD 国家高等教育中创造力与批判性思维的评价政策与实践，论证从标准化闭卷测试走向校本真实性评价（评分量规、表现任务与学习档案袋）的必要性与制度支持策略。
-> - [[Argument_Biggs_1999_HERD|Biggs (1999)]] — 在阐释建构性对齐理论时指出，表现性评估（实习、项目、反思日志与档案袋）是检验学生达到高阶关联结构与拓展抽象理解的关键工具。
+> - [[Argument_Bouckaert_2023_OECD|Bouckaert (2023)]] — [[Systematic Review|系统综述]] OECD 国家高等教育中创造力与批判性思维的评价政策与实践，论证从标准化闭卷测试走向校本真实性评价（评分量规、表现任务与[[Learning Portfolio|学习档案袋]]）的必要性与制度支持策略。
+> - [[Argument_Biggs_1999_HERD|Biggs (1999)]] — 在阐释[[Constructive Alignment|建构性对齐]]理论时指出，表现性评估（实习、项目、反思日志与档案袋）是检验学生达到高阶关联结构与拓展抽象理解的关键工具。

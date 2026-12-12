@@ -12,7 +12,7 @@ subtype: program
 region: "us"
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 17
+fact_related_count: 18
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -21,6 +21,7 @@ initiator_organization: "DARPA"
 related_concepts:
   - "[[Heterogeneous Integration]]"
   - "[[Process Design Kit]]"
+  - "[[Automaticity]]"
   - "[[Hardware Security]]"
   - "[[Research Universities]]"
   - "[[Open-Mindedness]]"
@@ -42,7 +43,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-10
-updated: 2026-12-08
+updated: 2026-12-12
 ---
 
 ---
@@ -59,7 +60,7 @@ updated: 2026-12-08
 ---
 
 > [!claim] 核心干预／机制假说
-> 下一代微系统制造计划的核心干预假说在于：通过政府高额资本开支建立一个具备工业级精度的本土开放式 [[Heterogeneous Integration|3DHI]] 中试制造中心，并配套开发标准化的[[Process Design Kit|装配设计套件]]（ADK）与自动化[[Hardware Security|硬件安全]]协议，能够将不同工艺节点制造的硅基数字逻辑、氮化镓射频芯片、磷化铟光子器件与高密度存储器在垂直空间实现微米级紧密堆叠，从而在摆脱二维单片物理微缩瓶颈的同时实现系统效能的数量级跃升。[[Argument_NSTC_2024_MicroelectronicsResearch|(NSTC, 2024, pp. 17–18, 27–28)]]
+> 下一代微系统制造计划的核心干预假说在于：通过政府高额资本开支建立一个具备工业级精度的本土开放式 [[Heterogeneous Integration|3DHI]] 中试制造中心，并配套开发标准化的[[Process Design Kit|装配设计套件]]（ADK）与[[Automaticity|自动化]][[Hardware Security|硬件安全]]协议，能够将不同工艺节点制造的硅基数字逻辑、氮化镓射频芯片、磷化铟光子器件与高密度存储器在垂直空间实现微米级紧密堆叠，从而在摆脱二维单片物理微缩瓶颈的同时实现系统效能的数量级跃升。[[Argument_NSTC_2024_MicroelectronicsResearch|(NSTC, 2024, pp. 17–18, 27–28)]]
 
 > [!policy-design] 方案设计
 > - **项目目标** 建立全美自主可控的本土三维异构集成开放中试中心，确立下一代微系统直接键合微互连技术标准，加速高密度异构芯片从概念样片向量产转化的速度。[[Argument_NSTC_2024_MicroelectronicsResearch|(NSTC, 2024, p. 28)]]

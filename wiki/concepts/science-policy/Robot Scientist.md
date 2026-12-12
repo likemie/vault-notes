@@ -8,7 +8,7 @@ aliases:
 summary: "整合人工智能形式化推理、自动化生化仪器与机器人执行机构的端到端自主科研系统；通过先验逻辑模型与物理流水线自主演绎假说、规划执行生化实验并根据数据迭代模型；以亚当（Adam）在酿酒酵母中独立发现孤儿酶新基因为标志，确立了机器自主生成科学新知识的技术可行性。"
 type: concept
 domain: "science-policy"
-related_count: 17
+related_count: 18
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -19,6 +19,7 @@ tags:
   - theme/laboratory-automation
   - theme/science-of-science
 related_concepts:
+  - "[[Automaticity]]"
   - "[[Logic Model]]"
   - "[[Document]]"
   - "[[Knowledge Production]]"
@@ -43,13 +44,13 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-10-31"
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 ---
 
 > [!def] Robot Scientist
-> 机器人科学家（Robot Scientist）指整合人工智能逻辑推理、自动化实验仪器与机器人执行机构的自主科学研究系统。该系统能够自主发现既有知识体系的形式逻辑缺口，形式化提出待检验的科学假说，自主规划并执行实体生物化学或物理实验，采集分析实验数据，根据检验结果自动更新假说并启动下一轮实验，实现科研探索全流程的自动化自主循环。[[Argument_Wang_Barabasi_2021_Cambridge_Unit10|(Wang & Barabási, 2021, pp. 224–226)]]
+> 机器人科学家（Robot Scientist）指整合人工智能逻辑推理、[[Automaticity|自动化]]实验仪器与机器人执行机构的自主科学研究系统。该系统能够自主发现既有知识体系的形式逻辑缺口，形式化提出待检验的科学假说，自主规划并执行实体生物化学或物理实验，采集分析实验数据，根据检验结果自动更新假说并启动下一轮实验，实现科研探索全流程的自动化自主循环。[[Argument_Wang_Barabasi_2021_Cambridge_Unit10|(Wang & Barabási, 2021, pp. 224–226)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 指向具备完全端到端科研能力的软硬件一体化计算物理实体，涵盖假说生成逻辑推理机与高通量物理操作流水线。

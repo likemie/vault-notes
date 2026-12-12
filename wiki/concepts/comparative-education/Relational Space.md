@@ -7,7 +7,7 @@ aliases:
 summary: "将空间理解为社会网络、制度安排与耐用材料构成的动态拓扑构型而非静态领土容器；在教育政策研究中用于解构全球与国家二元对立，透视政策网络中的策略性外在化以及耐用客体构建的异层支配秩序。"
 type: concept
 domain: "comparative-education"
-related_count: 54
+related_count: 56
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -31,10 +31,12 @@ related_concepts:
   - "[[Space of Flows]]"
   - "[[Discourse]]"
   - "[[Transfer Space]]"
+  - "[[Automaticity]]"
   - "[[Shape-Shifting]]"
   - "[[Externalization]]"
   - "[[Recontextualization]]"
   - "[[Policy Mobility]]"
+  - "[[Educational Space]]"
   - "[[Research Translation]]"
   - "[[Champ]]"
   - "[[Policy Borrowing]]"
@@ -80,7 +82,7 @@ related_arguments:
 confidence: high
 status: stable
 created: 2026-06-07
-updated: 2026-12-09
+updated: 2026-12-12
 ---
 
 ---
@@ -113,7 +115,7 @@ updated: 2026-12-09
 > | **空间本质** | 社会关系、制度网络与[[Discourse\|话语]]实践生成的动态拓扑 | 边界固定的地理领土与行政管辖物理容器 | 电子脉冲、全球资本与信息技术构建的技术拓扑 |
 > | **全球/国家关系** | 相互依存、多维渗透与共生的重叠空间 | 外部环境与内部主权的二元对立与排他割裂 | 超越并架空民族国家的无缝技术网络与速度支配 |
 > | **知识流动假设** | 知识在[[Transfer Space\|转移空间]]（Transfer Space）中被转译重构 | 知识从发源国到输入国的线性空间平移 | 去语境化信息在全球信息通道中的瞬时全域覆盖 |
-> | **治理分析焦点** | 行动者网络[[Assemblage\|组装]]、策略性外在化与两阶段过滤 | 主权国家的国家利益、科层规制与边境管控 | 跨国精英网络、自动化算法协议与全球流动控制 |
+> | **治理分析焦点** | 行动者网络[[Assemblage\|组装]]、策略性外在化与两阶段过滤 | 主权国家的国家利益、科层规制与边境管控 | 跨国精英网络、[[Automaticity\|自动化]]算法协议与全球流动控制 |
 
 ---
 
@@ -142,7 +144,7 @@ updated: 2026-12-09
 > **网络生产空间** 探讨社会学空间转向如何打破地理容器假设，确立以网络拓扑为基准的空间本体。
 
 > [!claim] [[Argument_Beech_2015_GSE\|Beech and Artopoulos (2015)]]
-> **网络配置对实践空间的动态生成** 空间是由行动者网络持续交织生成的社会效果，有别于等待事物填入的被动空盒。在教育知识传播中，不存在脱离沟通网络的绝对空间；知识也是在跨越不同节点的沟通交互网络中被共同建构，有别于在固定地点生产后再向外扩散。教育空间分析的核心任务从测绘领土地图转向解析行动者网络的配置与[[Assemblage\|组装]]过程。[[Argument_Beech_2015_GSE\|(Beech & Artopoulos, 2015, pp. 182–184)]]
+> **网络配置对实践空间的动态生成** 空间是由行动者网络持续交织生成的社会效果，有别于等待事物填入的被动空盒。在教育知识传播中，不存在脱离沟通网络的绝对空间；知识也是在跨越不同节点的沟通交互网络中被共同建构，有别于在固定地点生产后再向外扩散。[[Educational Space|教育空间]]分析的核心任务从测绘领土地图转向解析行动者网络的配置与[[Assemblage\|组装]]过程。[[Argument_Beech_2015_GSE\|(Beech & Artopoulos, 2015, pp. 182–184)]]
 
 ---
 

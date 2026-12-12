@@ -7,7 +7,7 @@ aliases:
 summary: "由 AidData 提出的空间地缘公共外交概念，指大国外交、教育援助与文化交流高度依附于关键实体基础设施、战略能源通道及经济特区，在次国家特定枢纽城市与省份形成高密度网络集聚。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 17
+related_count: 18
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -27,6 +27,7 @@ related_concepts:
   - "[[Unit of Analysis]]"
   - "[[Paradigm]]"
   - "[[Soft Power]]"
+  - "[[Automaticity]]"
 related_arguments:
   - "[[Argument_Custer_2021_AidData]]"
 related_theories:
@@ -41,7 +42,7 @@ related_facts:
 confidence: high
 status: active
 created: 2026-10-22
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 ---
@@ -120,7 +121,7 @@ updated: 2026-11-11
 
 > [!evidence-grid] 实证研究证据
 > - **次国家 16 城市集聚** AidData 统计显示，南亚与中亚 13 国共 174 个城市中，累计触点排名前 16 位的核心大都市集中了全区 52% 的实体交往纽带；乌鲁木齐与霍尔果斯作为中国通向中亚的桥头堡，承担了集中的高校预科培训与口岸实训功能。[[Argument_Custer_2021_AidData|(Custer et al., 2021, pp. 34–36)]]
-> - **[[Luban Workshop|鲁班工坊]]的走廊配套性** 天津职业院校联合工业企业在巴基斯坦拉合尔与瓜达尔港设立鲁班工坊，针对中巴经济走廊紧缺的机电一体化与自动化运维技术定向招募生源，确立了校企联合伴随走廊出海的职业教育新路径。[[Argument_Custer_2021_AidData|(Custer et al., 2021, pp. 22–24)]]
+> - **[[Luban Workshop|鲁班工坊]]的走廊配套性** 天津职业院校联合工业企业在巴基斯坦拉合尔与瓜达尔港设立鲁班工坊，针对中巴经济走廊紧缺的机电一体化与[[Automaticity|自动化]]运维技术定向招募生源，确立了校企联合伴随走廊出海的职业教育新路径。[[Argument_Custer_2021_AidData|(Custer et al., 2021, pp. 22–24)]]
 
 ---
 

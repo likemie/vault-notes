@@ -8,7 +8,7 @@ aliases:
 summary: "由约瑟夫·利克莱德于1960年提出的计算交互范式，主张计算机与人类心智形成紧密协作的协同体，由机器承担常规计算与数据存取，人类负责形成假设与战略决策，开创了交互式计算、网络通信与以人为中心的智能技术发展方向。"
 type: concept
 domain: "educational-technology"
-related_count: 33
+related_count: 34
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -21,6 +21,7 @@ tags:
 related_concepts:
   - "[[Paradigm]]"
   - "[[Problem Solving]]"
+  - "[[Automaticity]]"
   - "[[Generative Artificial Intelligence]]"
   - "[[Meaningful Human Control]]"
   - "[[Homework]]"
@@ -61,7 +62,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-07
-updated: 2026-12-08
+updated: 2026-12-12
 ---
 
 ---
@@ -70,7 +71,7 @@ updated: 2026-12-08
 > 人机共生（Man-Computer Symbiosis）指由美国实验心理学家与计算机先驱[[J. C. R. Licklider|约瑟夫·利克莱德]]（J. C. R. Licklider）于 1960 年系统奠定的计算[[Paradigm|范式]]。该理念主张人类大脑与电子计算机器应结成实时交互、紧密协作的共生协同体：计算机负责执行繁重的数据存储、高速检索与精密数值算法，人类则专注于提出假设、模式识别、价值判断与战略性决策，从而在双向对话中成倍放大人类思维的洞察力与[[Problem Solving|问题解决能力]]。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch01|(Karp & Zamiska, 2025, p. 7)]]
 
 > [!concept-lens|notitle] 概念透镜
-> - **含义** 强调计算机是人类认知的延伸与实时智能增强伙伴，而非单向执行指令的批处理工具或完全脱离人类干预的孤立自动化实体。
+> - **含义** 强调计算机是人类认知的延伸与实时智能增强伙伴，而非单向执行指令的批处理工具或完全脱离人类干预的孤立[[Automaticity|自动化]]实体。
 > - **用途** 奠定了时间共享系统、图形用户界面、鼠标与交互式显示屏、[[ARPANET|高级研究计划局网络]]（ARPANET）以及现代防务决策支持系统与[[Generative Artificial Intelligence|生成式人工智能]]协同系统的核心哲学。
 > - **边界** 区别于早期工业时代的纯批处理计算模式，亦区别于试图在全维度彻底取代人类判断的强人工智能或完全自主替代路径。
 

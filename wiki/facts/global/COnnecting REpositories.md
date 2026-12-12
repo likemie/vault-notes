@@ -14,7 +14,7 @@ subtype: program
 region: global
 fact_region: "global"
 fact_kind: "program"
-fact_related_count: 10
+fact_related_count: 11
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -33,6 +33,7 @@ tags:
 related_concepts:
   - "[[Data Infrastructure]]"
   - "[[Document]]"
+  - "[[Automaticity]]"
   - "[[Combinatorial Novelty]]"
   - "[[Reliability]]"
 related_theories: []
@@ -50,7 +51,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-02
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 ---
@@ -67,7 +68,7 @@ updated: 2026-11-11
 ---
 
 > [!claim] 核心干预／机制假说
-> 通过建立自动化跨源协议收割、光学字符识别（[[Open Court Reading|OCR]]）文本抽取与正文语义解析流水线，将分散孤立的 PDF 学术成果转化为标准化、机器可读的结构化纯文本知识库，能够突破传统单纯依赖参考文献引证关系的局限，赋能科学学与计量学直接测度科研成果的真实语义内容、[[Combinatorial Novelty|组合新颖性]]与跨学科[[Cognitive Extent|认知广度]]。[[Argument_Liu_2023_NHB|(Liu et al., 2023)]]
+> 通过建立[[Automaticity|自动化]]跨源协议收割、光学字符识别（[[Open Court Reading|OCR]]）文本抽取与正文语义解析流水线，将分散孤立的 PDF 学术成果转化为标准化、机器可读的结构化纯文本知识库，能够突破传统单纯依赖参考文献引证关系的局限，赋能科学学与计量学直接测度科研成果的真实语义内容、[[Combinatorial Novelty|组合新颖性]]与跨学科[[Cognitive Extent|认知广度]]。[[Argument_Liu_2023_NHB|(Liu et al., 2023)]]
 
 > [!policy-design] 方案设计
 > - **项目目标** 汇聚全球所有开放获取科研成果并提供可计算的全文访问，促进学术成果的高效发现、文本挖掘与科学学知识动力学建模。

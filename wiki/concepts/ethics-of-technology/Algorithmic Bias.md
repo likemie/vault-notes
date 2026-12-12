@@ -10,7 +10,7 @@ aliases:
 summary: "算法系统基于历史数据进行训练与参数拟合时，系统性学习、放大并在制度层面固化人类社会既有偏倚、歧视与结构不平等的现象；在人员招聘、司法量刑、信贷审批及同行评审与科研资助分配中展现出显著的放大效应与黑箱治理风险。"
 type: concept
 domain: "ethics-of-technology"
-related_count: 11
+related_count: 12
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -21,6 +21,7 @@ tags:
   - theme/algorithmic-governance
   - theme/metascience
 related_concepts:
+  - "[[Automaticity]]"
   - "[[Metascience]]"
   - "[[Automation Bias]]"
   - "[[Status Bias in Peer Review]]"
@@ -47,7 +48,7 @@ updated: 2026-12-12
 ---
 
 > [!def] Algorithmic Bias
-> 算法偏倚（Algorithmic Bias）指计算算法系统基于历史经验数据展开训练与参数拟合时，系统性学习、提炼并级联放大人类既有的社会偏见、认知偏离与结构性不平等的现象。这一机制将数据源中潜藏的统计偏斜固化为制度化的自动化歧视性决策规则。[[Argument_Wang_Barabasi_2021_Cambridge_Unit10|(Wang & Barabási, 2021, pp. 239–240)]]
+> 算法偏倚（Algorithmic Bias）指计算算法系统基于历史经验数据展开训练与参数拟合时，系统性学习、提炼并级联放大人类既有的社会偏见、认知偏离与结构性不平等的现象。这一机制将数据源中潜藏的统计偏斜固化为制度化的[[Automaticity|自动化]]歧视性决策规则。[[Argument_Wang_Barabasi_2021_Cambridge_Unit10|(Wang & Barabási, 2021, pp. 239–240)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 数据驱动算法对历史社会偏见的高维拟合与自激放大，导致自动化决策系统重现或加剧既有不平等。

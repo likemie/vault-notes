@@ -8,7 +8,7 @@ aliases:
 summary: "指公共部门或先导机构通过在前沿重大任务中公开部署、测试与运行新型复杂技术，或主权国家通过标杆性政策试验展示治理实效，向潜在商业用户、产业界及跨国决策者证实可行性与可靠性，从而消除信息不对称、化解认知疑虑并驱动采纳与政策借用的机制。"
 type: concept
 domain: "science-policy"
-related_count: 33
+related_count: 35
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -22,7 +22,9 @@ tags:
 related_concepts:
   - "[[Reliability]]"
   - "[[Policy Borrowing]]"
+  - "[[Student Attitude]]"
   - "[[Innovation Desert]]"
+  - "[[Automaticity]]"
   - "[[Performance Indicators]]"
   - "[[Technological Republic]]"
   - "[[Luxury Belief]]"
@@ -61,7 +63,7 @@ related_theories:
 confidence: high
 status: active
 created: 2026-10-03
-updated: 2026-11-18
+updated: 2026-12-12
 ---
 
 ---
@@ -71,11 +73,11 @@ updated: 2026-11-18
 
 > [!concept-lens] 概念透镜
 > - **含义** 指向重大先导工程或标志性政策试验对方案有效性与可靠性的公信力背书与操作范例展示。
-> - **用途** 解释为什么在缺乏先验商业案例、深陷体制僵化或面临紧迫治理危机的领域，先导示范能够克服管理层的怀疑态度、官僚避险与决策惰性，跨越[[Innovation Desert|创新荒漠]]并重构政策搜寻路径。
+> - **用途** 解释为什么在缺乏先验商业案例、深陷体制僵化或面临紧迫治理危机的领域，先导示范能够克服管理层的怀疑[[Student Attitude|态度]]、官僚避险与决策惰性，跨越[[Innovation Desert|创新荒漠]]并重构政策搜寻路径。
 > - **边界** 示范效应侧重于信息传递、认知转变与制度信任建立，区别于单纯的研发资金资助、长期价格补贴或强制性行政命令。
 
 > [!citation-card] 施奈论空间国防项目对计算机产业的示范效应
-> 商业计算机市场的销售取决于企业高管对复杂系统的接受程度，许多管理层缺乏充分理解计算机潜能所需的技术知识。若没有空间与国防计算机系统的示范效应，企业高管的不熟悉与怀疑态度将成为商业销售的重大障碍。1950年代军方对计算机能力的公开演示加速了商界对计算机的接纳；而在1960年代，[[National Aeronautics and Space Administration|NASA]][[Apollo Program|阿波罗计划]]等太空任务中对计算机的广泛公开应用产生了无与伦比的示范效应，极大地增强了工业界对自动化控制系统的信任度。[[Argument_Schnee_1978_RP|(Schnee, 1978, pp. 10–11)]]
+> 商业计算机市场的销售取决于企业高管对复杂系统的接受程度，许多管理层缺乏充分理解计算机潜能所需的技术知识。若没有空间与国防计算机系统的示范效应，企业高管的不熟悉与怀疑态度将成为商业销售的重大障碍。1950年代军方对计算机能力的公开演示加速了商界对计算机的接纳；而在1960年代，[[National Aeronautics and Space Administration|NASA]][[Apollo Program|阿波罗计划]]等太空任务中对计算机的广泛公开应用产生了无与伦比的示范效应，极大地增强了工业界对[[Automaticity|自动化]]控制系统的信任度。[[Argument_Schnee_1978_RP|(Schnee, 1978, pp. 10–11)]]
 >
 > *Sales in the commercial computer market depended on the acceptance of complex systems by business executives. Many of these executives lacked the technical knowledge needed to fully appreciate the potential of computers. The combination of unfamiliarity and skepticism among business executives would have been a significant barrier to commercial sales were it not for the "demonstration effect" of space-defense computer systems... NASA's successful use of computers, particularly on Apollo, greatly increased industry's receptivity to computers. Managers became more willing to let computers control things, such as in process control of oil refineries.*
 

@@ -11,10 +11,10 @@ aliases:
 summary: "学习者在经历挑战、挫折或过度依赖技术代劳时，因将困难归因于不可改变的天生能力匮乏而产生的消极行为与认知模式；在生成式人工智能时代延伸为将高阶思考推给算法引发的自加信度赤字与认识畸变。"
 type: concept
 domain: "educational-psychology"
-related_count: 39
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 40
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 tags:
   - theme/motivation
   - theme/affect
@@ -39,6 +39,7 @@ related_concepts:
   - "[[Academic Achievement]]"
   - "[[Reflexivity]]"
   - "[[Achievement Goal Orientations]]"
+  - "[[Instructional Design]]"
   - "[[Self-Regulated Learning]]"
   - "[[Task Structure]]"
   - "[[Ecological Validity]]"
@@ -70,7 +71,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-23
-updated: 2026-11-03
+updated: 2026-12-12
 ---
 
 （习得性无助）
@@ -160,7 +161,7 @@ updated: 2026-11-03
 > |---|---|---|---|
 > | **实体智力致病根源** | 实体智力观将失败归结为天生不可变缺陷，是诱发传统习得性无助的核心病因。 | 学业归因干预、[[Achievement Goal Orientations\|成就目标定向]]分析 | Dweck and Leggett (1988); [[Argument_Li_2012_Cambridge\|Li (2012)]] |
 > | **快速学习效能催化** | 快速学习期望促使学生将正常的认知挣扎误判为无能，加速效能崩塌与即时放弃。 | 数理问题解决、认知耐挫力培养 | Schoenfeld (1985); Bandura (1993); [[Argument_Lodewyk_2007_EducPsych\|Lodewyk (2007)]] |
-> | **学业阶梯信念断层** | 固定能力信念是区分长期优等生与学困生的最强指标，学困生呈现深度认识论无助。 | 基础教育学困生转化、分层教学设计 | Qian and Alvermann (1995); [[Argument_Lodewyk_2007_EducPsych\|Lodewyk (2007)]] |
+> | **学业阶梯信念断层** | 固定能力信念是区分长期优等生与学困生的最强指标，学困生呈现深度认识论无助。 | 基础教育学困生转化、分层[[Instructional Design\|教学设计]] | Qian and Alvermann (1995); [[Argument_Lodewyk_2007_EducPsych\|Lodewyk (2007)]] |
 > | **性别抗无助优势** | 女生持有显著更成熟的能力增长观与更低的无助倾向，支撑其在复杂任务中的高表现。 | 科学教育性别差异、[[Self-Regulated Learning\|自我调节学习]]辅导 | Enman and Lupart (2000); [[Argument_Lodewyk_2007_EducPsych\|Lodewyk (2007)]] |
 > | **技术代劳与自加赤字** | 全流程 AI 代写剥夺核心心智探究实践，诱发自加信度赤字与技术性习得性无助。 | 生成式 AI 采纳、读写教育反思性防御规程 | Nikolaidis (2021); [[Argument_Smith_2026_SPE\|Smith (2026)]] |
 

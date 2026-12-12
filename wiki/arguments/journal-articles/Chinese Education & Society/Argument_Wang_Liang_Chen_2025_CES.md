@@ -7,7 +7,7 @@ title: "Argument_Wang_Liang_Chen_2025_CES"
 argument_key: "Argument_Wang_Liang_Chen_2025_CES"
 argument_display_title: "High-level open cooperation in vocational education: Purpose, criteria and pathways—Observations on Chinese-ASEAN cooperation in vocational education"
 argument_kind: "journal-article"
-argument_related_count: 33
+argument_related_count: 36
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#dbeafe"
@@ -39,12 +39,15 @@ related_concepts:
   - "[[Internationalization of Vocational Education]]"
   - "[[Educational Diplomacy]]"
   - "[[People-to-People Connectivity]]"
+  - "[[Horizontal Coordination]]"
   - "[[Regulatory Impact Analysis]]"
   - "[[Transnational Education]]"
   - "[[Document]]"
   - "[[Community of Shared Future for Mankind]]"
   - "[[Alienation]]"
+  - "[[Automaticity]]"
   - "[[Empiricism]]"
+  - "[[Regionness]]"
   - "[[Education Going Global]]"
   - "[[Computer Simulation]]"
   - "[[Massive Open Online Courses]]"
@@ -77,7 +80,7 @@ sources:
 status: draft
 confidence: medium
 created: 2026-10-22
-updated: 2026-11-15
+updated: 2026-12-12
 ---
 ---
 
@@ -99,7 +102,7 @@ updated: 2026-11-15
 > |---|---|
 > | **职业教育国际化**<br>[[Internationalization of Vocational Education]] | 指职业教育系统在办学理念、专业标准、人才培养与产教协同中整合国际维度的制度化进程，用以剖析从单向要素输出向双向协同生态演进的逻辑转换。 |
 > | **教育外交**<br>[[Educational Diplomacy]] | 指国家运用教育资源与交流合作服务总体外交战略、促进[[People-to-People Connectivity\|民心相通]]的机制，用以阐明职业教育开放合作如何支撑双边全面战略伙伴关系。 |
-> | **系统思维与生态圈演化理论** | 强调组织要素的纵向贯通、横向协同以及跨区域多元主体的利益互惠与动态共生，用以指导化解政策执行断裂并构建跨国跨区域产教协同网络的韧性机制。 |
+> | **系统思维与生态圈演化理论** | 强调组织要素的纵向贯通、[[Horizontal Coordination\|横向协同]]以及跨区域多元主体的利益互惠与动态共生，用以指导化解政策执行断裂并构建跨国跨区域产教协同网络的韧性机制。 |
 > | **规制影响分析**<br>[[Regulatory Impact Analysis]] | 强调在政策制定前后系统权衡社会、经济与制度成本效益（Haibo, 2004），用以评估[[Transnational Education\|跨国教育]]规制的前瞻性、适应性与效能稳定性。 |
 
 > [!warrant]- 理论如何支撑论证
@@ -210,7 +213,7 @@ updated: 2026-11-15
 > > [!program-context] 泰国大城鲁班工坊运作概况
 > > - **立项时间与主体** 2016 年天津渤海职业技术学院与泰国大城技术学院联合设立，系中国职业教育首个海外设立的标志性实训基地（Zhidong & Peng, 2016; p. 294）。
 > > - **合作组织形态** 采取以中方单所高职院校为主导、基于点状校际协议展开的对口合作模式。
-> > - **运行实效与贡献** 为泰国轨道交通、自动化与工程机电领域培训了首批熟练掌握中国装备标准的现场技术人员。
+> > - **运行实效与贡献** 为泰国轨道交通、[[Automaticity|自动化]]与工程机电领域培训了首批熟练掌握中国装备标准的现场技术人员。
 > > - **面临瓶颈挑战** 合作高度受制于单一学校内部资金与师资供给，缺乏多边产业链与制度化联合体支撑，在多边学分与资历互认上面临难以跨越的壁垒。
 
 单纯依靠单所院校自有资源开展的点状合作，在长期经费保障、师资派驻与系统辐射力上面临难以克服的瓶颈，促使双边院校逐步展开联盟化与集群化的平台探索。
@@ -274,7 +277,7 @@ updated: 2026-11-15
 
 > [!proc] 纵横贯通的系统化政策治理实施规程
 > 1. **中央层面宏观统领** 围绕中国—东盟命运共同体建设战略，研制跨国职业教育办学标准、认证规范与中长期发展规划。
-> 2. **省市层面产业对接** 依据属地产业基础与外经贸区位优势，出台指导性实施意见，建设区域性[[Education Going Global|职教出海]]集聚区。
+> 2. **省市层面产业对接** 依据属地产业基础与外经贸区位优势，出台指导性实施意见，建设[[Regionness|区域性]][[Education Going Global|职教出海]]集聚区。
 > 3. **院校层面操作落实** 结合学校骨干专业优势与出海企业特定需求，制定详尽的涉外办学规程、学分互认指南与双边合作协议。
 > 4. **跨部门横向整合** 破除单一教育部门壁垒，推动教育与外事、商务、发展改革部门的政策协同，将教育开放纳入双边经贸合作框架。
 > 5. **全流程[[Regulatory Impact Analysis|规制影响评估]]** 引入事前需求评估、事中运行监测与事后成效考核机制，动态调适政策供给。

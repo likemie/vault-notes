@@ -7,7 +7,7 @@ title: "Argument_Hartong_2018_GSE"
 argument_key: "Argument_Hartong_2018_GSE"
 argument_display_title: "Towards a topological re-assemblage of education policy? Observing the implementation of performance data infrastructures and ‘centers of calculation’ in Germany"
 argument_kind: "journal-article"
-argument_related_count: 45
+argument_related_count: 47
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -45,6 +45,7 @@ related_concepts:
   - "[[Total War]]"
   - "[[Public-Private Partnership]]"
   - "[[Test Production]]"
+  - "[[Automaticity]]"
   - "[[Cognitive Authority]]"
   - "[[Champ]]"
 related_theories:
@@ -80,12 +81,13 @@ related_facts:
   - "[[PIRLS]]"
   - "[[IEA]]"
   - "[[Lernen vor Ort]]"
+  - "[[AIMS Programme]]"
 sources:
   - "[[sources/Hartong_2018_GSE/Hartong_2018_GSE|Hartong_2018_GSE]]"
 confidence: high
 status: stable
 created: 2026-09-18
-updated: 2026-10-29
+updated: 2026-12-12
 ---
 ---
 
@@ -246,7 +248,7 @@ IQB 不仅生产宏观报告，更通过数字化平台向微观教学现场延�
 > - **研发与计算中枢（IQB）** 统筹国家标准命题、VERA [[Test Production|试题研发]]、FDZ 数据集成及教师在线练习任务平台运营。
 > - **国际评估接口（[[Zentrum für internationale Bildungsvergleichsstudien\|ZIB]]）** 设于慕尼黑工业大学，负责对接 OECD 统筹德国 PISA 施测，将国际数据导入国家数据库。
 > - **宏观报告智库（[[Leibniz Institute for Educational Research and Educational Information\|DIPF]]）** 编撰国家与州级教育报告，维护全国教育监测信息门户（DIPF-Kompass）。
-> - **地方与州立服务商（State IT Providers）** 研发与运维各州学籍与学校管理软件（如莱法州的 SVP 系统），实现微观数据的自动化抽取与向上汇聚。
+> - **地方与州立服务商（State IT Providers）** 研发与运维各州学籍与学校管理软件（如莱法州的 SVP 系统），实现微观数据的[[Automaticity|自动化]]抽取与向上汇聚。
 
 > [!tension-table] 德国教育治理中领土分权与拓扑集权的多维结构张力
 > | 治理维度 | 传统领土科层体制（Territorial Scale） | 拓扑数据基础设施（Topological Infrastructure） | 制度妥协与共生形态 |
@@ -299,7 +301,7 @@ IQB 不仅生产宏观报告，更通过数字化平台向微观教学现场延�
 >
 > FDZ 还提供广泛的培训研讨会，例如针对特定数据集及其适当分析方法的研讨会。此外，FDZ 还组织有关教育研究前沿方法学议题的学术讲习班，旨在促进教育领域研究数据的总体基础设施建设。（IQB, 2016；p. 144）
 >
-> *The FDZ also offers a broad variety of training seminars, such as workshops on specific data sets and their appropriate analysis. Moreover, the FDZ organizes academies on advanced methodological issues in educational research and aims to promote the general infrastructure of research data in the [[Champ\|field]] of education.*
+> *The FDZ also offers a broad variety of training seminars, such as workshops on specific data sets and their appropriate analysis. Moreover, the FDZ organizes academies on advanced methodological issues in educational research and [[AIMS Programme|aims]] to promote the general infrastructure of research data in the [[Champ\|field]] of education.*
 
 > [!citation-card] 隐秘数据中介的政策权力
 > 数字化平台与中介机构在政策制定中发挥着不可忽视的后台规约作用：

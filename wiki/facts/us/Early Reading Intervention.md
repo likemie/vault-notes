@@ -11,7 +11,7 @@ subtype: program
 region: us
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 20
+fact_related_count: 24
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
@@ -29,6 +29,7 @@ tags:
 related_concepts:
   - "[[Multi-tiered Systems of Support]]"
   - "[[Phonemic Awareness]]"
+  - "[[Automaticity]]"
   - "[[Decodification]]"
   - "[[Corporate Venture Capital]]"
   - "[[Small Group Tuition]]"
@@ -36,6 +37,7 @@ related_concepts:
   - "[[Teaching Assistant]]"
   - "[[Paradigm]]"
   - "[[Response to Proven Instruction]]"
+  - "[[Instructional Design]]"
 related_theories: []
 related_methods:
   - "[[Randomised Controlled Trials]]"
@@ -46,8 +48,10 @@ related_instruments: []
 related_persons:
   - "[[Ben Levin]]"
 related_facts:
+  - "[[Reading First]]"
   - "[[United States Department of Education]]"
   - "[[Institute of Education Sciences]]"
+  - "[[Pearson Inc]]"
   - "[[Every Student Succeeds Act]]"
   - "[[Sound Partners]]"
   - "[[Enhanced Core Reading Instruction]]"
@@ -56,7 +60,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-17
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 ---
@@ -65,8 +69,8 @@ updated: 2026-11-11
 > **Early Reading Intervention（早期阅读干预，简称 ERI）** 是由俄勒冈大学教学与学习中心（University of Oregon Center on Teaching and Learning）迈克尔·科因（Michael D. Coyne）、爱德华·卡梅埃努伊（Edward J. Kame'enui）与戴维·查德（David J. Chard）等学者联合研发、由培生斯考特·福斯曼（Scott Foresman）出版发行的幼儿园早期阅读小组干预方案；其核心目标是在学前与幼儿园阶段精准识别早期拼音意识与字母知识滞后的高危儿童，通过受训教学助教开展结构化显性教学，在儿童进入小学一年级前筑牢基础阅读防线。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, p. 28)]]
 
 > [!program-context] 项目背景
-> - **立项时间与周期** 研发始于 2000 年代初全美阅读卓越计划（Reading First）背景，经多中心田野[[Randomised Controlled Trials\|随机对照试验]]验证，作为全美各州幼儿园[[Multi-tiered Systems of Support|多层支持系统]]（MTSS）的标准干预材料常态化运行至今。
-> - **发起方与资助机制** 俄勒冈大学研发团队主持，[[United States Department of Education|美国联邦教育部]]特教项目办公室（OSEP）与[[Institute of Education Sciences\|教育科学研究院]]（IES）提供研发与对照试验资助，由培生教育出版集团协同转化发行。
+> - **立项时间与周期** 研发始于 2000 年代初全美阅读卓越计划（[[Reading First]]）背景，经多中心田野[[Randomised Controlled Trials\|随机对照试验]]验证，作为全美各州幼儿园[[Multi-tiered Systems of Support|多层支持系统]]（MTSS）的标准干预材料常态化运行至今。
+> - **发起方与资助机制** 俄勒冈大学研发团队主持，[[United States Department of Education|美国联邦教育部]]特教项目办公室（OSEP）与[[Institute of Education Sciences\|教育科学研究院]]（IES）提供研发与对照试验资助，由[[Pearson Inc|培生教育]]出版集团协同转化发行。
 > - **覆盖范围与对象** 全美公立学校幼儿园（Kindergarten）经秋季通用筛查在音素分割与字母发音对应上处于全校后 20% 的高危弱势儿童。
 > - **核心问题导向** 攻克传统教学中将阅读干预推迟至二、三年级造成的“等待失败（Wait-to-Fail）”弊端，探索在幼儿园阶段由低成本非专业师资阻断阅读障碍的早筛早治路径。
 
@@ -78,7 +82,7 @@ updated: 2026-11-11
 > [!policy-design] 方案设计与教学规程
 > - **四大核心教学构件螺旋递进**
 >   - **[[Phonemic Awareness|音素意识]]训练（Phonemic Awareness）** 口头开展音素分离、混合与替换活动。
->   - **字母与发音对应（Letter-Sound Recognition）** 建立字母形状与发音的自动化联结。
+>   - **字母与发音对应（Letter-Sound Recognition）** 建立字母形状与发音的[[Automaticity|自动化]]联结。
 >   - **拼写与初等[[Decodification\|解码]]（Spelling and Decoding）** 借助磁性字母板进行简单 [[Corporate Venture Capital\|CVC]]（辅音-元音-辅音）单词的拼接。
 >   - **可解码连贯文本朗读（Decodable Book Reading）** 每日在助教点拨下朗读与当日拼读规则完全一致的分级小册子。
 > - **助教 1:3–5 微组授课** 助教手持高度脚本化的教学操作卡，遵循“示范（My Turn）—带领（Our Turn）—独立（Your Turn）”的标准步调，确保每名组员获得充分的口头应答机会。
@@ -121,4 +125,4 @@ updated: 2026-11-11
 > - [[Argument_Slavin_2019_EducPsychol\|Slavin (2019)]] — 桑代克终身成就奖演说论著，将 ERI 列为初等阅读 Tier 2 助教小组辅导代表性强证据方案。
 > - [[Response to Proven Instruction]] — 循证干预反应主条目，展示如何依托 ERI 在幼儿园阶段筑牢早期预防的第一道防线。
 > - [[Sound Partners]] — 同属早期读写助教干预方案，ERI 聚焦幼儿园小组预防，Sound Partners 侧重 K–1 一对一强化，二者构成完整的阶梯式防御。
-> - [[Enhanced Core Reading Instruction]] — 俄勒冈大学同源显性教学设计理念在全校多层阅读改革中的延伸应用。
+> - [[Enhanced Core Reading Instruction]] — 俄勒冈大学同源显性[[Instructional Design|教学设计]]理念在全校多层阅读改革中的延伸应用。

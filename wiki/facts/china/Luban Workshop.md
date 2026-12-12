@@ -9,7 +9,7 @@ subtype: program
 region: china
 fact_region: "china"
 fact_kind: "program"
-fact_related_count: 21
+fact_related_count: 23
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
@@ -28,6 +28,7 @@ related_concepts:
   - "[[Engineering Education]]"
   - "[[People-to-People Connectivity]]"
   - "[[Industry Affiliate Program]]"
+  - "[[Automaticity]]"
   - "[[Technology Transfer]]"
   - "[[Beijing Consensus]]"
   - "[[South-South Cooperation]]"
@@ -37,6 +38,7 @@ related_concepts:
 related_theories:
   - "[[Cumulative Inequality Theory]]"
   - "[[Dependency Theory]]"
+  - "[[Institutional Logics]]"
 related_methods:
   - "[[Matching]]"
 related_persons: []
@@ -53,7 +55,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-10-19
-updated: 2026-11-19
+updated: 2026-12-12
 ---
 
 > [!claim] 项目定位
@@ -110,7 +112,7 @@ updated: 2026-11-19
 
 > [!finding-cards] 核心实证结论
 > - **有效降低重大基建属地用工成本** 通过就地培养具备专业技能的本土工程师，大幅降低中资跨国基建项目依赖国内高成本派员的压力。[[Argument_Woo_2023_HEP|(Woo, 2023, p. 685)]]
-> - **缓解东道国用工本土化抵触情绪** 工坊通过定向培训数控机床、自动化与工程机电技术工人，直接增加本地青年就业岗位，有效缓解了沿线国家公众对中资特大型基建项目“排斥本地用工、全套依赖中方外派劳工”的社会不满。[[Argument_Custer_2021_AidData|(Custer et al., 2021, p. 27)]]
+> - **缓解东道国用工本土化抵触情绪** 工坊通过定向培训数控机床、[[Automaticity|自动化]]与工程机电技术工人，直接增加本地青年就业岗位，有效缓解了沿线国家公众对中资特大型基建项目“排斥本地用工、全套依赖中方外派劳工”的社会不满。[[Argument_Custer_2021_AidData|(Custer et al., 2021, p. 27)]]
 > - **中国职教标准跨国辐射突破** 推动中国高铁、机械、新能源等行业标准进入发展中国家国家资格框架。[[Argument_Woo_2023_HEP|(Woo, 2023, pp. 680, 685)]]
 > - **边界条件** 工坊的可持续运行高度依赖国内财政补贴与中资企业持续订单需求。[[Argument_Woo_2023_HEP|(Woo, 2023, pp. 692–693)]]
 
@@ -147,4 +149,4 @@ updated: 2026-11-19
 > - [[Argument_Woo_2023_HEP|Woo (2023)]] — 剖析高职院校出海与鲁班工坊配套国家地缘战略的核心实证[[Document|文献]]。
 > - [[Argument_King_2020_ECNUROE|King (2020)]] — 梳理中非合作论坛第七届峰会鲁班工坊承诺及吉布提首站落地实证案例的文献。
 > - [[Argument_Custer_2021_AidData|Custer et al. (2021)]] — 实证审视鲁班工坊在南亚与中亚的布局规模、跨国校企技术联盟网络及缓解基建用工争议功能。
-> - [[Argument_Wang_Liang_Chen_2025_CES|Wang et al. (2025)]] — 结合泰国大城技术学院鲁班工坊等办学实践，分析海外职教工坊从单校点状合作向产业链线面平台及产教生态圈深化的制度逻辑与实践进路（pp. 288, 294–295）。
+> - [[Argument_Wang_Liang_Chen_2025_CES|Wang et al. (2025)]] — 结合泰国大城技术学院鲁班工坊等办学实践，分析海外职教工坊从单校点状合作向产业链线面平台及产教生态圈深化的[[Institutional Logics|制度逻辑]]与实践进路（pp. 288, 294–295）。

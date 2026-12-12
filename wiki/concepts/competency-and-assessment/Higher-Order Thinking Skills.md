@@ -10,9 +10,9 @@ aliases:
 summary: "超越基础事实再认与机械程序算法的复杂心智加工能力，植根于布鲁姆认知目标分类学高阶层级并涵盖批判性思维、问题解决、元认知、协作与创造力"
 type: concept
 domain: "competency-and-assessment"
-related_count: 99
-related_level: 9
-related_stars: "💎💎💎"
+related_count: 100
+related_level: 10
+related_stars: "💎💎💎⭐"
 related_color: "#ddd6fe"
 confidence: high
 tags:
@@ -40,6 +40,7 @@ related_concepts:
   - "[[Evaluativist]]"
   - "[[Scaffolding]]"
   - "[[Working Memory]]"
+  - "[[Automaticity]]"
   - "[[Strategy Monitoring]]"
   - "[[Reliability]]"
   - "[[Cognitive Bias]]"
@@ -128,7 +129,7 @@ related_arguments:
   - "[[Argument_Bouckaert_2023_OECD]]"
 status: active
 created: 2026-08-24
-updated: 2026-12-08
+updated: 2026-12-12
 ---
 
 ---
@@ -164,7 +165,7 @@ updated: 2026-12-08
 > | **认知过程** | 分析、评价、创造、批判质疑、多源综合 | 识别、回忆、机械复述、直接套用套路 | 反应时、矩阵推理、[[Working Memory\|工作记忆]]容量测试 |
 > | **算法特征** | **非算法性** 无预设标准程序，路径多元 | **算法性** 遵循明确步骤与既定规则 | **封闭算法性** 寻求唯一标准答案 |
 > | **情境要求** | 劣构（Ill-structured）情境、不确定性任务 | 良构（Well-structured）情境、封闭式习题 | 去情境化抽象符号题目 |
-> | **心智负荷与调节** | 高心智投入，高度依赖[[Metacognition\|元认知]]自我调节与反思 | 低至中心智投入，依赖自动化记忆提取 | 瞬时处理速度与工作记忆负荷 |
+> | **心智负荷与调节** | 高心智投入，高度依赖[[Metacognition\|元认知]]自我调节与反思 | 低至中心智投入，依赖[[Automaticity\|自动化]]记忆提取 | 瞬时处理速度与工作记忆负荷 |
 > | **教学与评价载体** | 开放探究、辩论协商、真实项目与文章设计 | 单项选择、填空默写与常规标准化闭卷测验 | 标准化智力量表（如韦氏量表） |
 
 ---

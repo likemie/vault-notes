@@ -8,7 +8,7 @@ summary: "统计过程控制（Statistical Process Control, SPC）是由休哈�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 25
+method_related_count: 27
 method_related_level: 2
 method_related_stars: "⭐⭐"
 method_related_color: "#dcfce7"
@@ -25,6 +25,7 @@ related_concepts:
   - "[[Cost of Ownership]]"
   - "[[Reliability]]"
   - "[[Epistemology]]"
+  - "[[Automaticity]]"
   - "[[Center of Calculation]]"
   - "[[Variable]]"
   - "[[Academic Achievement]]"
@@ -44,7 +45,8 @@ related_methods:
   - "[[Analytic Framework]]"
   - "[[Longitudinal Study]]"
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Edmund Burke]]"
 related_facts:
   - "[[Department of Energy]]"
   - "[[Competitive Semiconductor Manufacturing Program]]"
@@ -55,7 +57,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-04
-updated: 2026-10-30
+updated: 2026-12-12
 ---
 
 ---
@@ -84,7 +86,7 @@ updated: 2026-10-30
 
 > [!method-stack] 方法层级
 > - **研究设计** 纵向时间序列监测设计、准实验[[Process Tracing|过程追踪]]设计、全面质量改进干预评估。
-> - **数据收集** 自动化传感器在线量测、高频标准化抽样测验、定期行政考勤与业务记录汇总。
+> - **数据收集** [[Automaticity|自动化]]传感器在线量测、高频标准化抽样测验、定期行政考勤与业务记录汇总。
 > - **分析方法** 休哈特控制图构建、八大判异准则检验（Western Electric Rules）、工序能力比率估计。
 > - **辅助技术** 有理[[Stratified Sampling|分层抽样]]、Box-Cox 偏态数据变换、指数加权移动平均（EWMA）、累积和控制图（CUSUM）。
 
@@ -194,4 +196,4 @@ updated: 2026-10-30
 
 > [!evidence-grid] 相关研究索引
 > - [[Argument_Grindley_1994_JPAM|Grindley et al. (1994)]] — 详述 [[Sematech]] 推动半导体制造全产业链采用 SPC 工具进行设备中试验证与[[Reliability|可靠性]]（MTBF）提升。
-> - [[Argument_Macher_1998_CMR|Macher et al. (1998)]] — 借助加州大学伯克利分校 [[Competitive Semiconductor Manufacturing Program|CSM]] 项目微观标杆数据，实证论证美企通过 SPC 与 [[Total Quality Management|TQM]] 将缺陷率压降至 100 PPM 以下并在先进逻辑制程中实现良率追赶。
+> - [[Argument_Macher_1998_CMR|Macher et al. (1998)]] — 借助加州大学[[Edmund Burke|伯克]]利分校 [[Competitive Semiconductor Manufacturing Program|CSM]] 项目微观标杆数据，实证论证美企通过 SPC 与 [[Total Quality Management|TQM]] 将缺陷率压降至 100 PPM 以下并在先进逻辑制程中实现良率追赶。

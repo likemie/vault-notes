@@ -10,7 +10,7 @@ subtype: program
 region: global
 fact_region: "global"
 fact_kind: "program"
-fact_related_count: 213
+fact_related_count: 216
 fact_related_level: 21
 fact_related_stars: "💎💎💎💎💎💎💎"
 fact_related_color: "#fecdd3"
@@ -92,6 +92,7 @@ related_concepts:
   - "[[Higher-Order Thinking Skills]]"
   - "[[Technical Rationality]]"
   - "[[Knowledge Mediation]]"
+  - "[[Automaticity]]"
   - "[[Academic Achievement]]"
   - "[[Competitiveness]]"
   - "[[Positional Good]]"
@@ -236,6 +237,8 @@ related_arguments:
   - "[[Argument_Forestier_2017_Compare]]"
   - "[[Argument_Zhang_2022_EPR]]"
   - "[[Argument_Beech_2025_CE]]"
+  - "[[Argument_Seddon_2023_CE]]"
+  - "[[Argument_Cowen_2023_CE]]"
 related_theories:
   - "[[Human Capital Theory]]"
   - "[[Governing at a Distance]]"
@@ -246,7 +249,7 @@ related_theories:
 confidence: high
 status: active
 created: 2026-05-17
-updated: 2026-12-10
+updated: 2026-12-12
 ---
 
 ---
@@ -396,7 +399,7 @@ updated: 2026-12-10
 > > [!axis] 新自由主义治理蓝图与特洛伊木马规训
 > > 批判教育政策社会学指出，经合组织通过 PISA 将建立在市场逻辑、绩效问责与[[Technical Rationality|技术理性]]之上的新自由主义教育治理蓝图包装输出，实质上充当了潜入各国公共教育体系的“特洛伊木马”，诱使主权国家按照经合组织的测量资本与[[Knowledge Mediation|知识经纪]]秩序重组国内教育权力格局，促成全球教育政策的隐性规制与去民主化。[[Argument_Xie_Li_Huang_2021_GEO|(谢爱磊等, 2021, pp. 55, 60–62, 72–74)]]
 >
-> > [!axis] 全视凝视与自动化测量体制的生存性剥夺
+> > [!axis] 全视凝视与[[Automaticity|自动化]]测量体制的生存性剥夺
 > > 斯廷·内珀·拉森（[[Steen Nepper Larsen]]）批判指出，PISA 与 [[OECD]] 倡导的全面胜任力测评体系，实质上构成了神学式“全视凝视”（omnes videns）在世俗化治理与技术时代的变体；自动化、泛在化的大规模测试如同[[Panopticism|全景敞视]]机制，将学生的内在思维、认知倾向与[[Academic Achievement|学业表现]]置于无所遁形的量化透视之下。这种测量体制消解了教育过程中的生存性开放度与偶然性空间，将复杂的精神生长降解为服务于经济[[Competitiveness|竞争力]]的可计算[[Human Capital Theory|人力资本]]。[[Argument_Larsen_2019_EducSci|(Larsen, 2019, p. 7)]]
 >
 > > [!axis] [[Positional Good|位置性商品]][[Alienation|异化]]与跨国排位军备竞赛
@@ -494,5 +497,5 @@ updated: 2026-12-10
 > - [[Argument_Sjøberg_2015_EJMSTE|Sjøberg (2015)]] — 结合挪威与德国政策档案、北欧三国试题译本逐词比对及雇主能力调查，系统批判 PISA 作为经济治理工程的去情境化矛盾、经济预测脱节、科学教育四重负相关悖论及与培生集团的商业绑定（pp. 111–127）。
 > - [[Argument_Zhang_2022_EPR|L. Zhang et al. (2022)]] — 综合基于 PISA 2015（含 54 国与多国样本）及 TIMSS 的多[[Variable|变量]]相关研究，指出学生主导探究活动频次与科学成绩呈一致负相关，并质疑以“支持不足”为由继续强化探究教学的推论（pp. 1161–1163）。
 > - [[Argument_Beech_2025_CE|Beech et al. (2025)]] — 综合 PISA 的同步比较时空（timespace）、学校版 PISA 绕过国家的[[Topological Spatialisation|拓扑治理]]与增长思维扩散（pp. 189, 194, 196）。
-> - [[Argument_Seddon_2023_CE|Seddon (2023)]] — 通过 2002 年哈萨克斯坦推介工作坊与 2021 年墨尔本疫情封控期澳洲教育部长对 2030 年排名的执念，剖析 PISA 作为[[Soft Power|软治理]]工程如何通过预期叙事制造等级秩序（pp. 446–449）。
+> - [[Argument_Seddon_2023_CE|Seddon (2023)]] — 通过 2002 年哈萨克斯坦推介工作坊与 2021 年墨尔本疫情封控期澳洲教育部长对 2030 年排名的执念，剖析 PISA 作为软治理工程如何通过预期叙事制造等级秩序（pp. 446–449）。
 > - [[Argument_Cowen_2023_CE|Cowen (2023)]] — 将 PISA 归入以教育效率测量为核心的“结果导向”比较教育理解形式，指出其抽空文化理解与学术复杂性，服务于新自由主义经济定义与特定世界秩序（pp. 332–333）。

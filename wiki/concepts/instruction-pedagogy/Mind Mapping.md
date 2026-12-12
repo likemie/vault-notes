@@ -10,10 +10,10 @@ aliases:
 summary: "围绕单一中心概念向外辐射多级分支，借助色彩、关键词与自由联想规则外显化非线性思维过程的低认知开销空间视觉组织工具。在创造力干预与高阶思维培养中，它以极简拓扑结构最大化降低认知负荷，是激发发散思维与概念远距组合的核心教学支架。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 37
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 40
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 tags:
   - theme/instruction
   - construct/cognitive-process
@@ -35,8 +35,10 @@ related_concepts:
   - "[[Higher-Order Thinking Skills]]"
   - "[[Working Memory]]"
   - "[[Convergent Thinking]]"
+  - "[[Automaticity]]"
   - "[[Creativity]]"
   - "[[Metacognition]]"
+  - "[[Peer Assessment]]"
   - "[[Cooperative Learning]]"
   - "[[Surface and Deep Learning]]"
   - "[[Variable]]"
@@ -47,6 +49,7 @@ related_concepts:
   - "[[Cognitive Shifting]]"
   - "[[Meta-Representational Competence]]"
   - "[[Dependent Variable]]"
+  - "[[Informal Reasoning]]"
 related_theories:
   - "[[Dual Coding Theory]]"
 related_methods:
@@ -65,7 +68,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-08-25
-updated: 2026-12-07
+updated: 2026-12-12
 ---
 
 > [!def] Mind Mapping
@@ -150,7 +153,7 @@ updated: 2026-12-07
 > **概念组合与打破思维定势** 传统导图容易受习惯性语义网络限制；嵌入随机刺激的复合导图能够强行激活非典型概念联结。
 
 > [!claim] Malycha & Maier; Guo et al.
-> **随机图技术（Random-Map）增益命题** [[Experimental Research\|实验研究]]表明，传统思维导图虽能大幅提高观念流畅性，但在独创性（Originality）维度常陷入语义邻近词的自动化联想。通过将思维导图与概念组合技术相结合构建“随机图”（Random-Map Technique）——在导图绘制中注入不相关的随机刺激词汇并要求建立意义连接，受试者在[[Torrance Tests of Creative Thinking\|托兰斯创造性思维测验]]（[[Torrance Tests of Creative Thinking\|TTCT]]）中的独创性表现显著超越传统导图组与对照组。这证明思维导图与启发式发散技术的结合能够有效瓦解心理固着。[[Argument_Guo_2025_TSC\|(Guo et al., 2025, p. 10)]]; Malycha and Maier (2017)
+> **随机图技术（Random-Map）增益命题** [[Experimental Research\|实验研究]]表明，传统思维导图虽能大幅提高观念流畅性，但在独创性（Originality）维度常陷入语义邻近词的[[Automaticity|自动化]]联想。通过将思维导图与概念组合技术相结合构建“随机图”（Random-Map Technique）——在导图绘制中注入不相关的随机刺激词汇并要求建立意义连接，受试者在[[Torrance Tests of Creative Thinking\|托兰斯创造性思维测验]]（[[Torrance Tests of Creative Thinking\|TTCT]]）中的独创性表现显著超越传统导图组与对照组。这证明思维导图与启发式发散技术的结合能够有效瓦解心理固着。[[Argument_Guo_2025_TSC\|(Guo et al., 2025, p. 10)]]; Malycha and Maier (2017)
 
 ---
 
@@ -158,7 +161,7 @@ updated: 2026-12-07
 > **导图绘制的认知参与深度与社会惰化防范** 探讨个人沉浸式梳理与团队合作讨论在思维导图应用中的认知生态差异。
 
 > [!claim] Guo et al.; Lei, Ding, & Chiu
-> **个体独立构图的认知内化优势** [[Three-Level Meta-Analysis\|多层元分析]]表明，[[Creativity\|创造力]]与高阶思维训练中独立练习的增益显著优于小组协作。在思维导图的具体应用中，独立绘制要求个体独自经历面对空白、调动语义检索、形成分支归类并进行[[Metacognition\|元认知]]自评的全过程，有效避免了小组协作中常见的“主绘者包办、其余成员搭便车”现象与同伴评价顾虑，从而保障了思维策略的高质量内化。[[Argument_Guo_2025_TSC\|(Guo et al., 2025, pp. 6–7, 10)]]
+> **个体独立构图的认知内化优势** [[Three-Level Meta-Analysis\|多层元分析]]表明，[[Creativity\|创造力]]与高阶思维训练中独立练习的增益显著优于小组协作。在思维导图的具体应用中，独立绘制要求个体独自经历面对空白、调动语义检索、形成分支归类并进行[[Metacognition\|元认知]]自评的全过程，有效避免了小组协作中常见的“主绘者包办、其余成员搭便车”现象与[[Peer Assessment|同伴评价]]顾虑，从而保障了思维策略的高质量内化。[[Argument_Guo_2025_TSC\|(Guo et al., 2025, pp. 6–7, 10)]]
 
 ---
 
@@ -259,7 +262,7 @@ updated: 2026-12-07
 > |---|---|---|
 > | [[Graphic Organizer]] | 概念 | 上位范畴，思维导图与概念图、论证图同属空间视觉认知支架。 |
 > | [[Concept Mapping]] | 概念 | 邻近工具对照，概念图采用多中心命题网状拓扑，结构复杂度高于单中心思维导图。 |
-> | [[Argument Mapping]] | 概念 | 邻近工具对照，论证图以非形式逻辑推理链为核心，侧重批判性论证检验。 |
+> | [[Argument Mapping]] | 概念 | 邻近工具对照，论证图以[[Informal Reasoning\|非形式逻辑推理]]链为核心，侧重批判性论证检验。 |
 > | [[Divergent Thinking]] | 概念 | 核心促进维度，单中心辐射分支与关键词编码最显著服务于观念流畅性与灵活性拓展。 |
 > | [[Convergent Thinking]] | 概念 | 对照思维维度，受形式逻辑约束的聚合推导从自由导图中获益相对有限。 |
 > | [[Cognitive Flexibility]] | 概念 | 能力产出，思维导图与随机刺激组合训练能有效促进跨范畴视角切换。 |

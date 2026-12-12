@@ -11,7 +11,7 @@ subtype: program
 region: us
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 20
+fact_related_count: 22
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
@@ -28,6 +28,7 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Big Science]]"
   - "[[Research Universities]]"
+  - "[[Automaticity]]"
   - "[[Document]]"
   - "[[Process Knowledge]]"
   - "[[Data Infrastructure]]"
@@ -36,6 +37,7 @@ related_theories: []
 related_methods: []
 related_instruments: []
 related_persons:
+  - "[[Edmund Burke]]"
   - "[[Michael Kratsios]]"
 related_facts:
   - "[[Department of Energy]]"
@@ -53,7 +55,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-07
-updated: 2026-10-30
+updated: 2026-12-12
 ---
 
 ---
@@ -71,7 +73,7 @@ updated: 2026-10-30
 > [!policy-design] 方案设计与战略目标
 > - **总体目标** 在十年内将美国全社会科学发现与工程转化的速度与效率提升一倍，让国家实验室数十年来积累的专有数据、尖端仪器与物理机理深度融入科学基础模型。
 > - **覆盖主体** 能源部国家实验室、顶尖人工智能初创巨头、半导体制造与设计厂商、云算力基础设施服务商以及全美[[Research Universities|研究型大学]]。
-> - **核心治理杠杆** 组建[[Transformational AI Models Consortium|转型人工智能模型联合体]]（Transformational AI Models Consortium），建立美国科学云（American Science Cloud），投资闭环自动化实验机器人，并与核验侧行政令形成闭环。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 62–64)]]
+> - **核心治理杠杆** 组建[[Transformational AI Models Consortium|转型人工智能模型联合体]]（Transformational AI Models Consortium），建立美国科学云（American Science Cloud），投资闭环[[Automaticity|自动化]]实验机器人，并与核验侧行政令形成闭环。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 62–64)]]
 
 > [!proc] 决定计划成败的四大关键维度（[[Argument_Kratsios_2026_OSTP|Kratsios, 2026, pp. 63–64]]）
 > 1. **战略问题甄选（Problem Selection）** 遴选至少 20 项兼具巨大国家战略价值与 AI 适用性的攻关挑战（覆盖先进制造、生物技术、关键材料、核裂变与聚变、量子信息科学及先进制程半导体）。入选挑战必须满足三大条件：超大组合搜索空间（Combinatorial Search Space）、丰富的高质量结构化数据底座，以及类似[[Critical Assessment of Structure Prediction|蛋白质结构预测关键评估]]（CASP）的客观衡量基准。
@@ -85,7 +87,7 @@ updated: 2026-10-30
 > - **2025 年 11 月** 总统正式签署行政令启动创世纪计划，指示能源部构建美国科学与安全平台（ASSP）。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, p. 62)]]
 > - **2025 年 12 月** 能源部与全美 24 家科技领军企业、芯片制造商与云服务商签署联合体框架协议，启动科学基础模型联合研发。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, p. 63)]]
 > - **2026 年初** 能源部首批投资 14 个聚焦机器人技术、自动化实验室和大型实验装置自主控制的攻坚项目：
->   - 劳伦斯伯克利国家实验室（LBNL）推进 **A-Lab** 无机材料自主固相合成平台；
+>   - 劳伦斯[[Edmund Burke|伯克]]利国家实验室（LBNL）推进 **A-Lab** 无机材料自主固相合成平台；
 >   - 阿贡国家实验室（ANL）部署 **Polybot** 模块化材料表征机器人。
 > - **平行生态联动** 国家科学基金会（[[National Science Foundation|NSF]]）以初始 **3.8 亿美元** 预算启动可编程云实验室（Programmable Cloud Labs），与创世纪计划形成平行支持，类比 1980 年代 NSFNET 对早期互联网骨干的筑基作用。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, p. 64)]]
 

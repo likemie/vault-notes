@@ -10,7 +10,7 @@ aliases:
 summary: "跨越研究哲学、学习理论与社会理论的概念家族，强调意义、知识和规范在主体活动及社会历史互动中形成，并用于质性研究、课程设计与观念权力分析"
 type: concept
 domain: "educational-philosophy"
-related_count: 90
+related_count: 93
 related_level: 9
 related_stars: "💎💎💎"
 related_color: "#ddd6fe"
@@ -60,6 +60,7 @@ related_concepts:
   - "[[History Didactics]]"
   - "[[Objectivism]]"
   - "[[Brainstorming]]"
+  - "[[Automaticity]]"
   - "[[Powerful Knowledge]]"
   - "[[Analytical Stance]]"
   - "[[Outcomes-based Education]]"
@@ -79,6 +80,7 @@ related_theories:
   - "[[Knowledge Building Theory]]"
   - "[[Didactic Triangle]]"
   - "[[Critical Theory]]"
+  - "[[Layered Abstraction Framework]]"
 related_methods:
   - "[[Qualitative Research]]"
   - "[[Ethnography]]"
@@ -113,13 +115,14 @@ related_arguments:
   - "[[Argument_Demantowsky_Waldis_2014_HistoryEducation]]"
   - "[[Argument_McPhail_2023_JCS]]"
   - "[[Argument_Murphy_2026_JTS]]"
+  - "[[Argument_Wu_Peng_2025_RED]]"
   - "[[Argument_Rømer_2018_EPT]]"
   - "[[Argument_OConnor_2020_AJLL]]"
   - "[[Argument_VonOlberg_2014_GeneralDidactics]]"
 confidence: high
 status: active
 created: 2026-05-30
-updated: 2026-12-08
+updated: 2026-12-12
 ---
 
 ---
@@ -252,7 +255,7 @@ updated: 2026-12-08
 > - **2014 年：建构主义作为认知理论与显性教学干预辩护** [[Ewald Terhart|特哈特]]（[[Argument_Terhart_2014_HolyGrail|Terhart, 2014, pp. 16–17, 20]]）进一步论述，建构主义属于认知理论范畴；学习者的主动建构以教师构建对学生认知的心智表征并施以积极直接的显性干预为支撑条件。
 > - **2014 年（[[History Didactics|历史教学论]]延伸）：历史建构主义的课堂隐含冲突与公开协商** 德曼托夫斯基与瓦尔迪斯（[[Argument_Demantowsky_Waldis_2014_HistoryEducation|Demantowsky & Waldis, 2014]]）指出，历史课堂常发生历史[[Objectivism|客观主义]]（*res gestae*）与历史建构主义（*historia rerum gestarum*）之间的无意识碰撞；可见学习原则要求将师生各自的历史前设纳入叙事表达与公开协商之中（p. 110）。
 > - **2017 年：社会建构主义拓展至高等教育区域主义** [[Argument_Dang_2017_ORE|Dang (2017)]] 运用社会建构主义因果机制解构东南亚高等教育合作，阐明文化规范、弱连接网络与认同塑造如何推动地理邻近的自在区域演化为具备战略自觉的自为共同体。
-> - **2020 年代：[[Recontextualization|再脉络化]]、知识批评与专业发展拓展** 跨文化研究考察[[Constructivist Instruction|建构主义教学]]如何与本土传统形成[[Selective Affinity|选择性亲和]]（[[Argument_Wang_2025_CE|Wang & McLaughlin, 2025]]）；[[Social Realism|社会实在论]]反思自主建构对系统学科知识的边缘化（[[Argument_McPhail_2023_JCS|McPhail et al., 2023]]）；同时在高等教育与科研管理领域，社会建构主义（Social Constructivism）被拓展至大学科研人员与教师专业发展，指导以结构化提示、[[Brainstorming|头脑风暴]]与跨学科研讨为核心的学者工作坊设计，推动不同院系学者在集体社会协商中实现协同[[Knowledge Building Theory|知识建构]]与国家重大战略承接。[[Argument_Murphy_2026_JTS|(Murphy Jr. et al., 2026, pp. 3, 6)]]；在学习科学双话语整合讨论中，研究亦指出过度推广建构主义探究会导致缺乏基础自动化的新手陷入认知过载，主张将协作探究置于表层自动化之后的深度学习阶段（[[Argument_Wu_Peng_2025_RED|伍绍杨和彭正梅, 2025]]）。
+> - **2020 年代：[[Recontextualization|再脉络化]]、知识批评与专业发展拓展** 跨文化研究考察[[Constructivist Instruction|建构主义教学]]如何与本土传统形成[[Selective Affinity|选择性亲和]]（[[Argument_Wang_2025_CE|Wang & McLaughlin, 2025]]）；[[Social Realism|社会实在论]]反思自主建构对系统学科知识的边缘化（[[Argument_McPhail_2023_JCS|McPhail et al., 2023]]）；同时在高等教育与科研管理领域，社会建构主义（Social Constructivism）被拓展至大学科研人员与教师专业发展，指导以结构化提示、[[Brainstorming|头脑风暴]]与跨学科研讨为核心的学者工作坊设计，推动不同院系学者在集体社会协商中实现协同[[Knowledge Building Theory|知识建构]]与国家重大战略承接。[[Argument_Murphy_2026_JTS|(Murphy Jr. et al., 2026, pp. 3, 6)]]；在学习科学双话语整合讨论中，研究亦指出过度推广建构主义探究会导致缺乏基础[[Automaticity|自动化]]的新手陷入认知过载，主张将协作探究置于表层自动化之后的深度学习阶段（[[Argument_Wu_Peng_2025_RED|伍绍杨和彭正梅, 2025]]）。
 
 ---
 
@@ -334,5 +337,5 @@ updated: 2026-12-08
 > - [[Argument_Terhart_2014_HolyGrail|Terhart (2014)]] — 阐明建构主义属于认知理论而非教学操作法，批判将建构主义误解为教师退隐的放任教学流弊（pp. 16–17, 20）。
 > - [[Argument_VonOlberg_2014_GeneralDidactics|von Olberg (2014)]] — 指出哈蒂在表层、深层与概念三层认知模型中吸纳建构主义，将其确立为教学的最高目标而非唯一学习路径（pp. 57–58）。
 > - [[Argument_Demantowsky_Waldis_2014_HistoryEducation|Demantowsky and Waldis (2014)]] — 剖析历史课堂中历史建构主义（*historia rerum gestarum*）与历史客观主义的无意识碰撞，主张通过叙事表达公开协商历史前设（p. 110）。
-> - [[Argument_Wu_Peng_2025_RED|伍绍杨和彭正梅 (2025)]] — 运用分层抽象框架整合学习科学两种话语，指出建构主义协作探究须以基础技能自动化为前提，方能在深度学习阶段发挥作用。
+> - [[Argument_Wu_Peng_2025_RED|伍绍杨和彭正梅 (2025)]] — 运用[[Layered Abstraction Framework|分层抽象框架]]整合学习科学两种话语，指出建构主义协作探究须以基础技能自动化为前提，方能在深度学习阶段发挥作用。
 

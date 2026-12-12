@@ -11,7 +11,7 @@ summary: "文献计量学、科学学与计算社会科学领域的基础计算�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 21
+method_related_count: 22
 method_related_level: 2
 method_related_stars: "⭐⭐"
 method_related_color: "#dcfce7"
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Research Topic]]"
   - "[[Variable]]"
   - "[[Comparative Education as a Cross-Sectional Area]]"
+  - "[[Automaticity]]"
   - "[[Early-Career Researchers]]"
   - "[[Counterfactual]]"
 related_theories:
@@ -53,7 +54,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-29
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 ---
@@ -113,7 +114,7 @@ updated: 2026-11-11
 > [!method-fit] 适用判断
 > - **适合使用** 构建国家级科研管理数据库、全球大学科研产出全量引文网络清洗、诺贝尔奖与战略科学家完整学术履历复原、全样本普通学者长周期职业轨迹挖掘。[[Argument_Wang_Barabasi_2021_Cambridge_Unit01|(Wang & Barabási, 2021, p. 16)]]; [[Argument_Wang_Barabasi_2021_Cambridge_Unit02|(Wang & Barabási, 2021, pp. 51–53)]]
 > - **谨慎使用** 新兴[[Comparative Education as a Cross-Sectional Area|交叉学科]]或跨国流动极度频繁的学者群体，因机构频繁变更且合作网络动态重构，需配合人工校验；青年起步阶段发文极少的样本需谨慎推断完整轨迹。
-> - **不适合使用** 仅包含极短时期或极小样本（如单次研讨会十余篇收稿）的场景，此时人工核对效率与准确率远超自动化流水线。
+> - **不适合使用** 仅包含极短时期或极小样本（如单次研讨会十余篇收稿）的场景，此时人工核对效率与准确率远超[[Automaticity|自动化]]流水线。
 
 ---
 

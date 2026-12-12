@@ -9,7 +9,7 @@ subtype: program
 region: eu
 fact_region: "eu"
 fact_kind: "program"
-fact_related_count: 15
+fact_related_count: 16
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -23,6 +23,7 @@ tags:
   - theme/higher-education
 related_concepts:
   - "[[Data Infrastructure]]"
+  - "[[Automaticity]]"
   - "[[Transnational Education]]"
   - "[[Epistemology]]"
   - "[[Epistemic Infrastructure]]"
@@ -46,13 +47,13 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-28
-updated: 2026-11-19
+updated: 2026-12-12
 ---
 
 ---
 
 > [!claim] 项目定位
-> 由[[European Quality Assurance Register for Higher Education|欧洲高等教育质量保障注册局]]（EQAR）主导开发、[[European Commission|欧盟委员会]]资助的大型跨国质保[[Data Infrastructure|数据基础设施]]项目；通过集中收录并公开全欧合规质保机构作出的高校与专业评估结论，打通机构评估数据与国家学历认证流程，实现跨国文凭互认的自动化与透明化。[[Argument_Grek_2024_EERJ|(Grek & Russell, 2024, pp. 223–225)]]
+> 由[[European Quality Assurance Register for Higher Education|欧洲高等教育质量保障注册局]]（EQAR）主导开发、[[European Commission|欧盟委员会]]资助的大型跨国质保[[Data Infrastructure|数据基础设施]]项目；通过集中收录并公开全欧合规质保机构作出的高校与专业评估结论，打通机构评估数据与国家学历认证流程，实现跨国文凭互认的[[Automaticity|自动化]]与透明化。[[Argument_Grek_2024_EERJ|(Grek & Russell, 2024, pp. 223–225)]]
 
 > [!program-context] 项目背景
 > - **立项时间 / 周期** 2018 年正式上线运行，随后依托欧盟委员会资助的 DEQAR Connect 项目（2020–2022）实现系统升级与深度互联。[[Argument_Grek_2024_EERJ|(Grek & Russell, 2024, pp. 223–224)]]

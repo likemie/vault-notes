@@ -6,7 +6,7 @@ aliases:
 summary: "通过建构并管理对未来的预期来预先规制当下政策与实践的教育治理模式，借助学习分析平台的实时算法预测及国际组织的情景推演压缩过去、现在与未来。"
 type: concept
 domain: "comparative-education"
-related_count: 20
+related_count: 21
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -36,6 +36,7 @@ related_theories:
 related_methods: []
 related_instruments: []
 related_persons:
+  - "[[Kalervo N. Gulson]]"
   - "[[Susan L. Robertson]]"
   - "[[Jason Beech]]"
 related_facts:
@@ -45,7 +46,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-12-09
-updated: 2026-12-09
+updated: 2026-12-12
 ---
 
 ---
@@ -86,7 +87,7 @@ updated: 2026-12-09
 > [!concept-proposition] 命题一｜学习分析平台通过微观数据的实时编年计算将过去铭写为未来预测，加速了既有绩效治理逻辑
 > **算法预期与时间压缩** 探讨数字平台如何改变教育治理的时间结构，以及技术加速与既有教育价值观之间的关系。
 
-> [!claim] Webb, P. T.; Sellar, S.; Gulson, K. N.
+> [!claim] Webb, P. T.; Sellar, S.; [[Kalervo N. Gulson|Gulson, K. N.]]
 > **编年[[Epistemology|认识论]]的算法加速** 学习分析平台在审计学生既往[[Academic Achievement|学业表现]]的同时，利用海量微观数据预测未来学习结果，通过对过去、现在与未来的[[Serialization|序列化]]编年计算实施预期治理。人工智能力量加速了自 1950 年代以来用于治理教育的编年认识论，并在商业原则融入教育治理网络的过程中强化了人、网络、算法与算力的互动，而结果导向绩效与人力资本开发依然稳居核心地位（Webb et al., 2020，转引自 [[Argument_Beech_2025_CE|Beech et al., 2025, p. 193]]）。
 
 ---

@@ -6,7 +6,7 @@ aliases:
 summary: "一种将认知科学发现与算法技术设计深度整合的跨学科治理范式，由Lewandowsky等学者提出并在Burns & Schuller（2022）教育中介研究中被倡导，旨在超越单纯提供更多科学事实的传统理性假设，通过算法事实核查、自动化虚假信息预警以及扩大推荐内容多样性来主动阻断后真相时代的网络回音室与反科学偏见。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 13
+related_count: 14
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -19,6 +19,7 @@ related_concepts:
   - "[[Educational Brokerage Agency]]"
   - "[[Deficit Model of Science Communication]]"
   - "[[Value Neutrality]]"
+  - "[[Automaticity]]"
   - "[[Falsification]]"
   - "[[Epistemic Governance]]"
   - "[[Scientific Literacy]]"
@@ -38,7 +39,7 @@ related_arguments:
 confidence: high
 status: draft
 created: '2026-09-13'
-updated: 2026-11-02
+updated: 2026-12-12
 ---
 
 ---
@@ -70,7 +71,7 @@ updated: 2026-11-02
 
 > [!feature] 技术认知法的核心操作支柱（Lewandowsky et al., 2017; [[Argument_Burns_Schuller_2022_BrokerageAgencies\|Burns & Schuller, 2022, p. 69]]）
 > - **算法事实核查（Algorithmic Fact Checkers）** 在社交网络与知识分发平台部署高响应事实核查机制，当涉及公共教育争议议题（如特定教学法成效、学力退化虚假归因）时，即时匹配权威实证综述并展示中立对比。
-> - **自动化预警提示（Disinformation Automatic Alerts）** 当用户接触被实证研究反复[[Falsification\|证伪]]的伪科学主张或夸大营销内容时，系统主动提供温和的认知提示，阻断错误信息在社交网络中的病毒式扩散。
+> - **[[Automaticity|自动化]]预警提示（Disinformation Automatic Alerts）** 当用户接触被实证研究反复[[Falsification\|证伪]]的伪科学主张或夸大营销内容时，系统主动提供温和的认知提示，阻断错误信息在社交网络中的病毒式扩散。
 > - **推荐多样性扩充（Filter Bubble Extension）** 打破同质化推荐算法驱动的“信息茧房”，在“你可能也喜欢”等推荐板块中，主动注入不同立场但符合科学规范的高质量实证研究，扩大学习者的认知边界。
 > - **心理接种（Psychological Inoculation）** 依据认知心理学原理，在受众接触误导性陈述之前预先揭示其常见的操纵手法（如“挑樱桃式”指标拼凑、虚假因果归因），增强公众对虚假信息的免疫力。
 

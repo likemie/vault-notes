@@ -14,7 +14,7 @@ aliases:
 summary: "教师、同伴或技术工具在学习者最近发展区内提供的临时性认知与教学支持结构，通过任务拆解、启发提示与系统性渐隐，协助学习者跨越能力边界并将外部支持内化为自主心智能力。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 77
+related_count: 78
 related_level: 7
 related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
@@ -76,6 +76,7 @@ related_concepts:
   - "[[Scientific Reasoning]]"
   - "[[Open-Mindedness]]"
   - "[[Heterogeneity]]"
+  - "[[Automaticity]]"
   - "[[Fade-out Effect]]"
   - "[[Skill of Questioning]]"
   - "[[Study Abroad]]"
@@ -110,7 +111,7 @@ related_persons:
 confidence: high
 status: active
 created: 2026-09-05
-updated: 2026-12-05
+updated: 2026-12-12
 ---
 
 > [!def] Scaffolding
@@ -301,7 +302,7 @@ updated: 2026-12-05
 > | 一阶元分析 | 效应值 | 95% CI | 效应指标与模型 | $k$ / $N$ | 当前概念角色与总体结果 | [[Heterogeneity\|异质性]]与[[Prediction Interval\|预测区间]] | 关键解释边界 |
 > | --- | --- | --- | --- | --- | --- | --- | --- |
 > | [[Argument_Lazonder_2016_RER\|Lazonder and Harmsen (2016)]] | <span class="mx-bar ef-bar" title="SMD 0.50"><span class="b10"></span></span>0.50 | [0.37, 0.62] | 无偏标准化均数差 $d$（Hedges 校正），随机效应模型 | $k = 60$ / $N = 5{,}629$ | 干预因素：探究学习中的教学指导对比无指导对学习成果的总体效应（其中脚手架亚组 $k = 19, d = 0.34$） | 指导类型调节不显著（$Q_b(5) = 4.05, p = .542, I^2 = 0.00\%$） | 涵盖六类指导形式；在任务表现维度上指导具体性调节显著（$Q_b(5) = 14.34, p = .014$，脚手架 $k = 6, d = 0.80$），但在学习成果与学习活动上各类型效能无显著差异 |
-> | Gerard et al. (2015) (引自 [[Argument_DeJong_2023_ERR\|De Jong et al., 2023, p. 9]]) | <span class="mx-bar ef-bar" title="SMD 0.34"><span class="b7"></span></span>0.34 | — | 标准化均值差 $ES$ | $k = 41$ ($E = 57$) / $N = —$ | 干预因素：技术增强科学探究中的自动化自适应脚手架 | — | 针对动态虚拟实验室与可视化探究环境，确证自适应智能脚手架相比静态指导的额外增益 |
+> | Gerard et al. (2015) (引自 [[Argument_DeJong_2023_ERR\|De Jong et al., 2023, p. 9]]) | <span class="mx-bar ef-bar" title="SMD 0.34"><span class="b7"></span></span>0.34 | — | 标准化均值差 $ES$ | $k = 41$ ($E = 57$) / $N = —$ | 干预因素：技术增强科学探究中的[[Automaticity\|自动化]]自适应脚手架 | — | 针对动态虚拟实验室与可视化探究环境，确证自适应智能脚手架相比静态指导的额外增益 |
 
 > [!ma-table]- 亚组与调节分析
 > <span class="concept-subgroup-table-marker" aria-hidden="true"></span>

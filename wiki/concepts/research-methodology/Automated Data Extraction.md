@@ -9,7 +9,7 @@ aliases:
 summary: "系统评价与元分析方法学概念，指运用自然语言处理与大语言模型等人工智能技术从学术文献全文中自动识别、抽取并结构化效应量、样本量等统计量与研究特征的自动化规程。"
 type: concept
 domain: "research-methodology"
-related_count: 26
+related_count: 28
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -20,12 +20,14 @@ tags:
   - theme/artificial-intelligence
   - method/systematic-review
 related_concepts:
+  - "[[Automaticity]]"
   - "[[Document]]"
   - "[[Variable]]"
   - "[[Meaningful Human Control]]"
   - "[[Paradigm]]"
   - "[[Generative Artificial Intelligence]]"
   - "[[Literature Review]]"
+  - "[[Selection Bias]]"
   - "[[Flow]]"
   - "[[General Purpose Technology]]"
   - "[[Operationalization]]"
@@ -55,10 +57,10 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-18
-updated: 2026-11-03
+updated: 2026-12-12
 ---
 
-（自动化数据提取 / 自动化数据抽取）
+（[[Automaticity|自动化]]数据提取 / 自动化数据抽取）
 
 ---
 
@@ -87,7 +89,7 @@ updated: 2026-11-03
 > | **技术门槛** | 无需算法背景，依赖领域专家经验 | 极高（需针对特定数据格式训练规则与模型） | 低（通过专家校准的提示词直接调用基座模型） |
 > | **时间成本** | 单篇 125–172 分钟（中等综述需 300+ 小时） | 开发耗时数周至数月，推断耗时较短 | 单篇数秒，提示词构建与少样本调试仅需数小时 |
 > | **泛化能力** | 强（专家具备语境理解与计算推理能力） | 极弱（无法直接迁移至新[[Variable\|变量]]或新排版） | 极强（支持跨领域、复杂长文本与多模态表格） |
-> | **主要误差来源** | 计算疏漏、注意力疲劳、标准理解漂移 | 规则覆盖不足、正则匹配失效、表头解析错误 | 亚组与总效应混淆、报告不一致时选择偏差、偶发遗漏 |
+> | **主要误差来源** | 计算疏漏、注意力疲劳、标准理解漂移 | 规则覆盖不足、正则匹配失效、表头解析错误 | 亚组与总效应混淆、报告不一致时[[Selection Bias\|选择偏差]]、偶发遗漏 |
 
 ---
 

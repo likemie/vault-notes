@@ -9,7 +9,7 @@ aliases:
 summary: "指由研究生产者、政策制定者、教育实践者、中介机构与资助方等多方行动者共同构成，通过评价、综合、翻译、中介动员与实践应用等多向交互与动态反馈回路，驱动研究证据协同演化的复杂自适应系统。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 103
+related_count: 104
 related_level: 10
 related_stars: "💎💎💎⭐"
 related_color: "#ddd6fe"
@@ -66,6 +66,7 @@ related_concepts:
   - "[[Habitus]]"
   - "[[School Inspection]]"
   - "[[Falsification]]"
+  - "[[Automaticity]]"
   - "[[Evidence-Informed Decision-Making]]"
   - "[[Research-Practice Partnership]]"
   - "[[Knowledge Management]]"
@@ -133,7 +134,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-12
-updated: 2026-12-08
+updated: 2026-12-12
 ---
 
 ---
@@ -364,7 +365,7 @@ updated: 2026-12-08
 > |---|---|---|---|
 > | **系统激活** | 证据生态系统运转取决于全系统使能机制与战略协调，非单体孤立能力 | 宏观[[Epistemic Governance\|知识治理]]规划、国家教育研发政策 | [[Argument_Revai_2022_ChangingLandscape\|Révai (2022)]]; Best and Holmes (2010) |
 > | **激励错位** | 传统学术期刊评价体制与耗时的跨界共创存在深层结构冲突 | 大学科研管理改革、学术成果考评机制 | Cherney et al. (2012); Burkhardt and Schoenfeld (2021) |
-> | **专业启发** | 研究证据旨在启发与丰富专业判断，而非提供自动化处方或替代价值裁决 | 课堂教学改进、[[Evidence-Informed Decision-Making\|证据知情决策]]审议 | Nutley et al. (2013); Sharples (2013) |
+> | **专业启发** | 研究证据旨在启发与丰富专业判断，而非提供[[Automaticity\|自动化]]处方或替代价值裁决 | 课堂教学改进、[[Evidence-Informed Decision-Making\|证据知情决策]]审议 | Nutley et al. (2013); Sharples (2013) |
 > | **共创张力** | 知识共创能保障现实关涉度，但在方法严谨度与跨情境可迁移性上面临治理挑战 | [[Research-Practice Partnership\|研究-实践伙伴关系]]建设、协同创新项目评估 | Cooper et al. (2017); Enthoven & de Bruijn (2010) |
 > | **生产依附** | 部委咨询依附学术生产规模而非促成应用活性，纯转化中介遭体制性排斥 | 政府决策咨询网络重构、官方中介制度设计 | [[Argument_Hill_2022_FacilitatingActors\|(Hill, 2022, pp. 81, 86–87)]] |
 > | **交易型异化** | 决策互动退化为技术修补的信息原料采买，民主审议与长效信任缺失 | 公职人员循证素养建设、[[Evidence-Based Policy-Making\|循证决策]]民主审议机制 | [[Argument_Hill_2022_FacilitatingActors\|(Hill, 2022, pp. 91–92)]] |

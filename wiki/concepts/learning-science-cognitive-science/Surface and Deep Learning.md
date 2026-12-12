@@ -7,7 +7,7 @@ aliases:
 summary: "区分学生在具体任务中采用的表层与深层学习方式，强调学习取向由学习意图、知识基础、任务活动、课程结构与评估情境共同塑造"
 type: concept
 domain: "learning-science-cognitive-science"
-related_count: 57
+related_count: 58
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -42,6 +42,7 @@ related_concepts:
   - "[[Student Learning Research]]"
   - "[[Learning Progression]]"
   - "[[Working Memory]]"
+  - "[[Automaticity]]"
   - "[[Heterogeneity]]"
   - "[[Dependent Variable]]"
   - "[[Chinese Learner]]"
@@ -216,7 +217,7 @@ updated: 2026-12-12
 > - **2009–2015 — [[Research Synthesis|证据综合]]与结果层次** Hattie 把表层知识、深层理解和迁移纳入教学影响的讨论，同时承认大量研究与课堂测量偏向表层结果。教学研究因而要追问不同层次之间何时转换，单纯比较方法名称无法回答这个问题。[[Argument_Hattie_2015_Paideia\|Hattie (2015b, pp. 18–19)]]；[[Argument_Hattie_2015_SOTLP\|Hattie (2015a, pp. 80, 84–85)]]
 > - **2015 — 动态知识模型的修正** Qvortrup 指出，单一的学习结果会掩盖表层、深层和概念理解之间的差异。[[Dynamic Knowledge and Learning Model\|动态知识与学习模型]]把知道什么、知道如何使用、知道为何如此及知识边界理解为相互作用的层次。[[Argument_Qvortrup_2015_Paideia\|Qvortrup (2015, pp. 27–32)]]
 > - **2023 — 课程连贯性的扩展** McPhail et al. 将深层学习落实为概念知识与应用知识之间可说明的连接，进一步把学习取向问题转化为课程知识选择与组织问题。[[Argument_McPhail_2023_JCS\|McPhail et al. (2023, pp. 4–16)]]
-> - **2025 — [[Learning Progression|学习进阶]]三阶段与[[Working Memory|工作记忆]]自动化的整合** [[Argument_Wu_Peng_2025_RED|伍绍杨和彭正梅 (2025)]] 结合哈蒂学习科学视角与 [[SOLO Taxonomy|SOLO]] 分类法，将表层学习（单点/多点结构）、深度学习（关联结构）与迁移学习（抽象拓展结构）整合为从工作记忆组块化到[[Creative Problem Solving|创造性问题解决]]的连续进阶路径，强调表层技能自动化是深度学习的前提条件。
+> - **2025 — [[Learning Progression|学习进阶]]三阶段与[[Working Memory|工作记忆]][[Automaticity|自动化]]的整合** [[Argument_Wu_Peng_2025_RED|伍绍杨和彭正梅 (2025)]] 结合哈蒂学习科学视角与 [[SOLO Taxonomy|SOLO]] 分类法，将表层学习（单点/多点结构）、深度学习（关联结构）与迁移学习（抽象拓展结构）整合为从工作记忆组块化到[[Creative Problem Solving|创造性问题解决]]的连续进阶路径，强调表层技能自动化是深度学习的前提条件。
 
 ---
 

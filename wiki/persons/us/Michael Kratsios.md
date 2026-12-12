@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: "us"
 person_region: "us"
-person_related_count: 40
+person_related_count: 41
 person_related_level: 4
 person_related_stars: "💎⭐"
 person_related_color: "#fce7f3"
@@ -35,6 +35,7 @@ related_concepts:
   - "[[Pilot Scale Platform]]"
   - "[[Regulatory Sandbox]]"
   - "[[Apprenticeship]]"
+  - "[[Automaticity]]"
   - "[[Gold Standard Science]]"
   - "[[Focused Research Organization]]"
   - "[[Permissionless Innovation]]"
@@ -70,7 +71,7 @@ related_persons:
 confidence: high
 status: active
 created: 2026-10-05
-updated: 2026-11-15
+updated: 2026-12-12
 ---
 
 ---
@@ -110,7 +111,7 @@ updated: 2026-11-15
 > 1. **坚守公共基础研究资助，但破除单向管道迷思** 坚守联邦资助私人市场不愿充分承担之基础研究的公共职能，但彻底否定从基础到应用单向线性的流水线预设，确立以[[Pasteur's Quadrant|巴斯德象限]]为核心的二维探索逻辑。
 > 2. **资助重心由机构项目转向科学家个人** 破除行政文书与低资助率造成的风险厌恶，扩大可随人迁移的早期奖学金（如 GRFP）与长周期对人资助（如先锋奖模式），引入金券、快速资助与[[Pull Mechanisms for Innovation|拉动机制]]。
 > 3. **科学发现必须锚定本土制造与[[Process Knowledge|过程知识]]** 强调技术不仅由图纸专利构成，更深植于熟练工人的排障手感与[[Tacit Knowledge|默会知识]]；必须通过开放[[Pilot Scale Platform|中试平台]]、[[Regulatory Sandbox|监管沙盒]]与在岗[[Apprenticeship|学徒制]]，防止公共科研收益被海外竞争对手单向吸附。
-> 4. **在人工智能时代平衡扩大生成与核验能力** 既利用[[Genesis Mission|创世纪计划]]释放 AI 生成假设的强大能力，又同步建设机器可读、自动化实验的[[Gold Standard Science|黄金标准科学]]核验基础设施。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 5–7, 20–72)]]
+> 4. **在人工智能时代平衡扩大生成与核验能力** 既利用[[Genesis Mission|创世纪计划]]释放 AI 生成假设的强大能力，又同步建设机器可读、[[Automaticity|自动化]]实验的[[Gold Standard Science|黄金标准科学]]核验基础设施。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 5–7, 20–72)]]
 
 > [!policy-design] 克拉齐奥斯治理工具箱
 > - **组合式资助（Portfolio Funding）** 在联邦资助中统筹配置高风险探索、中等规模工程与拉动奖金，设立法定[[Metascience|元科学]]单元以[[Randomised Controlled Trials|随机对照实验]]评估资助有效性。

@@ -9,7 +9,7 @@ subtype: program
 region: us
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 22
+fact_related_count: 23
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
@@ -23,6 +23,7 @@ tags:
   - region/us
 related_concepts:
   - "[[Sage]]"
+  - "[[Automaticity]]"
   - "[[Scaling Up]]"
   - "[[Cold War University]]"
   - "[[Co-invention]]"
@@ -53,13 +54,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-03
-updated: 2026-12-08
+updated: 2026-12-12
 ---
 
 ---
 
 > [!claim] 项目定位
-> 半自动地面防空系统（Semi-Automatic Ground Environment，简称 [[Sage]]）是冷战初期美国空军发起、麻省理工学院（MIT）林肯实验室与国际商业机器公司（IBM）等机构联合研发的巨型自动化防空早期预警与指挥控制网络。作为计算机史上首个大规模实时分布式在线计算系统，SAGE 标志着国防需求侧战略采购直接塑造通用计算软硬件产业生态与软件工程起源的划时代里程碑。[[Argument_Mowery_2011_NBER|(Mowery, 2011, pp. 174–176)]]; [[Argument_Fabrizio_Mowery_2005_REI|(Fabrizio & Mowery, 2005, p. 29)]]
+> 半自动地面防空系统（Semi-Automatic Ground Environment，简称 [[Sage]]）是冷战初期美国空军发起、麻省理工学院（MIT）林肯实验室与国际商业机器公司（IBM）等机构联合研发的巨型[[Automaticity|自动化]]防空早期预警与指挥控制网络。作为计算机史上首个大规模实时分布式在线计算系统，SAGE 标志着国防需求侧战略采购直接塑造通用计算软硬件产业生态与软件工程起源的划时代里程碑。[[Argument_Mowery_2011_NBER|(Mowery, 2011, pp. 174–176)]]; [[Argument_Fabrizio_Mowery_2005_REI|(Fabrizio & Mowery, 2005, p. 29)]]
 
 > [!program-context] 机构与任务背景
 > - **立项时间 / 周期** 1952 年正式立项，1958 年首个扇区投入作战部署，持续运行至 1983 年退役，总研制与部署周期跨越 30 余年。

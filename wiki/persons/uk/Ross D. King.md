@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 11
+person_related_count: 12
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -28,6 +28,7 @@ tags:
 related_concepts:
   - "[[Robot Scientist]]"
   - "[[Paradigm]]"
+  - "[[Automaticity]]"
   - "[[Hypothesis]]"
   - "[[Active Learning]]"
   - "[[Big Science]]"
@@ -46,7 +47,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-02
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 ---
@@ -54,7 +55,7 @@ updated: 2026-11-11
 > [!person-profile] 人物档案
 > - **身份位置** 英国计算生物学家与机器智能学者，剑桥大学生物技术研究所研究员、瑞典查尔姆斯理工大学人工智能讲席教授，欧洲人工智能学会（EurAI）会士。
 > - **核心角色** [[Robot Scientist|机器人科学家]]（Robot Scientist）[[Paradigm|范式]]的开创者，实验室全自动实验与假设生成系统的先驱架构师。
-> - **代表贡献** 研制出世界首个完全自动化的机器人科学家“亚当”（Adam），在无人类科学家实时介入的条件下自主发现酿酒酵母中 12 个孤儿基因的功能；后续研制“夏娃”（Eve）加速热带传染病候选药物筛选。
+> - **代表贡献** 研制出世界首个完全[[Automaticity|自动化]]的机器人科学家“亚当”（Adam），在无人类科学家实时介入的条件下自主发现酿酒酵母中 12 个孤儿基因的功能；后续研制“夏娃”（Eve）加速热带传染病候选药物筛选。
 
 > [!citation-card] 罗斯·金研制出首个自动化科学发现机器
 > 2009 年，由罗斯·金领衔的机器人与生物学家团队制造了一台名为“亚当”的机器。亚当是一台能够自主提出假说、设计并执行物理实验，进而解释实验结果的机器人科学家。亚当成功发现了酿酒酵母中 12 个孤儿基因的功能，其取得的成功标志着整个科学发现循环首次实现了全面自动化。[[Argument_Wang_Barabasi_2021_Cambridge_Unit10|(Wang & Barabási, 2021, pp. 224–226)]]

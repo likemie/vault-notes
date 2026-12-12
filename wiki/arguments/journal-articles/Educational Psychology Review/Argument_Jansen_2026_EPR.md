@@ -32,6 +32,7 @@ related_concepts:
   - "[[Reliability]]"
   - "[[General Purpose Technology]]"
   - "[[Tracking]]"
+  - "[[Automaticity]]"
   - "[[AI Hallucination]]"
   - "[[Man-Computer Symbiosis]]"
   - "[[Variable]]"
@@ -59,6 +60,7 @@ related_persons:
   - "[[Vilfredo Pareto]]"
 related_facts:
   - "[[Visible Learning Meta-X]]"
+  - "[[Gaokao Repetition]]"
   - "[[Achieve]]"
 related_arguments: []
 sources:
@@ -66,14 +68,14 @@ sources:
 part_of:
 status: draft
 created: 2026-09-18
-updated: 2026-11-11
+updated: 2026-12-12
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Jansen_2026_EPR"
 argument_key: "Argument_Jansen_2026_EPR"
 argument_display_title: "Automated data extraction by large language models: Assessing accuracy in comparison to human experts using the example of Visible Learning"
 argument_kind: "journal-article"
-argument_related_count: 34
+argument_related_count: 36
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#dbeafe"
@@ -102,7 +104,7 @@ issuing_organization: ""
 > | 理论工具 | 解释功能 |
 > |----------|----------|
 > | **[[Meaningful Human Control\|有意义的人类控制]]**<br>[[Meaningful Human Control]] | 源自人工智能伦理学（Santoni de Sio & van den Hoven, 2018）与负责任证据综合指南，确立人类在自动化决策全流程中的追踪条件（[[Tracking]] Condition）与响应条件（Responsiveness Condition），防止人类退化为被动盖章者。 |
-> | **[[Automated Data Extraction\|自动化数据提取]]**<br>[[Automated Data Extraction]] | 解构大模型在长文本中识别、抽取并结构化呈现统计量与研究特征的自动化规程，突破传统任务专用算法需要定制编程与泛化脆弱的局限。 |
+> | **[[Automated Data Extraction\|自动化数据提取]]**<br>[[Automated Data Extraction]] | 解构大模型在长文本中识别、抽取并结构化呈现统计量与研究特征的[[Automaticity\|自动化]]规程，突破传统任务专用算法需要定制编程与泛化脆弱的局限。 |
 > | **[[AI Hallucination\|AI 幻觉]]与误差分类学**<br>[[AI Hallucination]] | 建立涵盖事实虚构、信息遗漏、跨表计算偏差与报告模糊性选择偏误的四维诊断体系。 |
 
 > [!warrant]- 理论如何支撑论证
@@ -250,7 +252,7 @@ issuing_organization: ""
 > 1. **提示词开发与预试校准** 编制涵盖变量代码簿、提取优先级与少样本示例的标准化提示词，在独立先导文献集上完成参数调优。
 > 2. **异构双模型背对背独立推断** 部署两个不同技术路线的前沿模型（如 Gemini 2.5 Pro 与 GPT-4.1）分别独立提取全文数据。
 > 3. **自动化交集比对与分流** 脚本自动比对双模型输出：完全一致的数据点（约占 80%–84%）直接归入高置[[Reliability\|信度]]数据库，无需人工逐字审验。
-> 4. **专家介入分歧争议仲裁** 针对双模型输出不一致或标记为高复杂度跨表加总的数据点（约占 16%–20%），触发领域专家深度查阅原文并作出最终裁决。
+> 4. **专家介入分歧争议仲裁** 针对双模型输出不一致或标记为[[Gaokao Repetition|高复]]杂度跨表加总的数据点（约占 16%–20%），触发领域专家深度查阅原文并作出最终裁决。
 
 > [!warrant]- 混合工作流如何实现帕累托最优
 > 单一人类提取不仅耗时高昂（156 篇需约 390 小时），且存在约 14%–20% 的认知疲劳与单方失误。双模型初筛结合专家异常仲裁，将专家精力高度聚焦于 20% 的争议盲区（人工耗时缩减至约 60–80 小时），同时通过人机交叉互证彻底排除了单一人工失误，使最终证据库质量无限逼近 100% 金标准真值，实现了科研效率与严谨性的双重突破。

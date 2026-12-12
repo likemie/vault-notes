@@ -8,10 +8,10 @@ aliases:
 summary: "一种将学习和认知视为特定社会、文化与物理环境中持续进行的参与实践（participation in social practices），而非个体头脑内部脱域知识存储的理论范式；在比较教育与评价中确立了微观地方情境知识对保障生态效度的不可替代性。"
 type: theory
 theory_field: "educational-psychology"
-theory_related_count: 29
-theory_related_level: 2
-theory_related_stars: "⭐⭐"
-theory_related_color: "#e0e7ff"
+theory_related_count: 37
+theory_related_level: 3
+theory_related_stars: "💎"
+theory_related_color: "#ede9fe"
 domain: "educational-psychology"
 related_count: 0
 related_level: 0
@@ -22,19 +22,24 @@ related_concepts:
   - "[[Ontology]]"
   - "[[Paradigm]]"
   - "[[Communities of Practice]]"
+  - "[[Ecological Validity]]"
   - "[[Apprenticeship]]"
   - "[[Cognitive Apprenticeship]]"
   - "[[Anchored Instruction]]"
+  - "[[Epistemology]]"
   - "[[Epistemic Cognition]]"
   - "[[Discourse]]"
   - "[[Research Universities]]"
   - "[[Epistemic Climate]]"
   - "[[Evidence Standards]]"
+  - "[[Presence]]"
   - "[[Scientific Productivity]]"
+  - "[[Research Question]]"
+  - "[[Constructed Knowledge]]"
   - "[[Research Proposal]]"
+  - "[[Automaticity]]"
   - "[[Constructivist Paradigm]]"
   - "[[Commensuration]]"
-  - "[[Presence]]"
 related_theories:
   - "[[Cognitive Constructivism]]"
   - "[[Third Generation Activity Theory]]"
@@ -42,11 +47,14 @@ related_theories:
   - "[[Integrative Pluralism]]"
 related_methods:
   - "[[Fieldwork]]"
+  - "[[Qualitative Observation]]"
+  - "[[Ethnography]]"
   - "[[Analytic Framework]]"
   - "[[Mixed Methods Research]]"
 related_instruments: []
 related_persons:
   - "[[Lev Vygotsky]]"
+  - "[[Alexandre de Rhodes]]"
   - "[[Patricia Broadfoot]]"
 related_facts:
   - "[[CHIPS and Science Act]]"
@@ -57,7 +65,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-08-19
-updated: 2026-11-20
+updated: 2026-12-12
 ---
 
 ---
@@ -66,10 +74,10 @@ updated: 2026-11-20
 > - **解释对象** 学习与认知在特定社会、文化、人际网络与物理情境中的具身参与实践（Participation in Social Practices）。
 > - **理论问题** 克服传统认知心理学（如信息加工理论）与狭隘[[Cognitive Constructivism|个体建构主义]]将“人与环境分离”的脱域（decontextualized）缺陷，纠正将知识视为大脑孤立记忆存储的机械还原论。
 > - **理论类型** 关系[[Ontology|本体论]][[Paradigm|范式]]与社会文化学习科学理论。
-> - **知识位置** 植根于[[Lev Vygotsky|维果茨基]]社会文化历史学派，与情境学习（Situated Learning）、[[Communities of Practice|实践共同体]]（Communities of Practice）、分布式认知（Distributed Cognition）及[[Third Generation Activity Theory|活动理论]]（Activity Theory）同属一个理论家族。代表人物包括 James Greeno, Jean Lave, Etienne Wenger 等。在比较教育领域，[[Patricia Broadfoot|布罗德富特]]（Patricia Broadfoot）将其拓展为审视跨国测评与地方文化生态适应性的批判透镜。
+> - **知识位置** 植根于[[Lev Vygotsky|维果茨基]]社会文化历史学派，与情境学习（Situated Learning）、[[Communities of Practice|实践共同体]]（Communities of Practice）、分布式认知（Distributed Cognition）及[[Third Generation Activity Theory|活动理论]]（Activity Theory）同属一个理论家族。代表人物包括 James Greeno, Jean Lave, Etienne Wenger 等。在比较教育领域，布[[Alexandre de Rhodes|罗德]]富特（[[Patricia Broadfoot]]）将其拓展为审视跨国测评与地方文化生态适应性的批判透镜。
 
 > [!claim] 核心判断
-> 情境主义（Situative Perspective / Situativity Theory）主张知识植根于具体社会文化与物理情境，认知超越了个体头脑内部孤立的信息加工过程；认知是一种分布式、具身化的社会文化实践，学习的本质是个体作为合法[[Legitimate Peripheral Participation|边缘参与]]者（Legitimate Peripheral Participation）逐步融入实践共同体文化规范、言语工具与核心攻关网络的社会化进程。在面向国家重大科技任务的跨学科组织中，情境学习解释了不同背景学者如何通过小群研讨打破学术孤岛并向核心攻关网络过渡；在比较教育中，情境观确立了地方情境知识对检验宏观政策推论生态效度的不可替代性。[[Argument_Sandoval_2016_RRE|(Sandoval et al., 2016)]]; [[Argument_Murphy_2026_JTS|(Murphy Jr. et al., 2026, pp. 2–3, 6)]]; [[Argument_Vavrus_2006_CICE|(Vavrus & Bartlett, 2006, p. 96)]]
+> 情境主义（Situative Perspective / Situativity Theory）主张知识植根于具体社会文化与物理情境，认知超越了个体头脑内部孤立的信息加工过程；认知是一种分布式、具身化的社会文化实践，学习的本质是个体作为合法[[Legitimate Peripheral Participation|边缘参与]]者（Legitimate Peripheral Participation）逐步融入实践共同体文化规范、言语工具与核心攻关网络的社会化进程。在面向国家重大科技任务的跨学科组织中，情境学习解释了不同背景学者如何通过小群研讨打破学术孤岛并向核心攻关网络过渡；在比较教育中，情境观确立了地方情境知识对检验宏观政策推论[[Ecological Validity|生态效度]]的不可替代性。[[Argument_Sandoval_2016_RRE|(Sandoval et al., 2016)]]; [[Argument_Murphy_2026_JTS|(Murphy Jr. et al., 2026, pp. 2–3, 6)]]; [[Argument_Vavrus_2006_CICE|(Vavrus & Bartlett, 2006, p. 96)]]
 
 ---
 
@@ -81,7 +89,7 @@ updated: 2026-11-20
 
 > [!dev-timeline] 理论版本与贡献
 > - **1990s — 情境认知革命与分布式认知交融** Greeno、Collins 等学习科学家将情境观引入教育设计，推动[[Cognitive Apprenticeship|认知学徒制]]（Cognitive Apprenticeship）与[[Anchored Instruction|锚定教学]]（Anchored Instruction）兴起。
-> - **1999年 — 比较教育与评价的情境观转向** 布罗德富特（[[Patricia Broadfoot|Broadfoot, 1999]]）将情境观引入比较教育与教育评价领域，指出学习与评价不仅是技术性测量，更是深植于地方文化生态与社会关系的具身实践，确立了微观地方情境知识对评估真实教育效能的认识论地位。[[Argument_Vavrus_2006_CICE|(Broadfoot, 1999; Vavrus & Bartlett, 2006, p. 96)]]
+> - **1999年 — 比较教育与评价的情境观转向** 布罗德富特（Broadfoot, 1999）将情境观引入比较教育与教育评价领域，指出学习与评价不仅是技术性测量，更是深植于地方文化生态与社会关系的具身实践，确立了微观地方情境知识对评估真实教育效能的[[Epistemology|认识论]]地位。[[Argument_Vavrus_2006_CICE|(Broadfoot, 1999; Vavrus & Bartlett, 2006, p. 96)]]
 > - **2010s — [[Epistemic Cognition|认识论认知]]的情境转向** Sandoval 等学者指出，认识论认知（Epistemic Cognition）植根于特定共同体在[[Discourse|话语]]互动中动态协商“什么样的证据才算数”的社会实践，超越静态抽象信念。[[Argument_Sandoval_2016_RRE|(Sandoval et al., 2016)]]
 > - **2020s — 高等教育国家战略科研团队孵化** [[Argument_Murphy_2026_JTS|Murphy Jr. et al. (2026)]] 将情境主义理论引入高水平[[Research Universities|研究型大学]]应对《[[CHIPS and Science Act|芯片与科学法案]]》的学者专业发展中，解释传统工程教师如何通过结构化小组研讨以合法边缘性参与形式进入半导体前沿网络，在面对面交互中建立学术互信并形成持久的跨学科实践共同体。[[Argument_Murphy_2026_JTS|(Murphy Jr. et al., 2026, pp. 2–3, 6)]]
 
@@ -95,7 +103,7 @@ updated: 2026-11-20
 > | 合法边缘性参与（Legitimate Peripheral Participation, LPP） | 机制 | 新手或跨领域探索者从外围观察、倾听与初级任务切入，逐步向共同体核心攻关层级过渡的参与机制。 |
 > | 分布式认知（Distributed Cognition） | 机制 | 智慧分布在行动者、物理工具、文化符号与人际协作结构之中，超越个人大脑内部的单一驻留。 |
 > | [[Epistemic Climate\|认识论氛围]]（Epistemic Climate） | 环境构件 | 共同体内部共享的关于知识正当性、论证严谨性与[[Evidence Standards\|证据标准]]的社会文化氛围。 |
-> | 面对面深度交往（Face-to-Face Engagement） | 交互构件 | 建立学术互信、沉浸感与非正式社会连接的核心物理纽带。 |
+> | 面对面深度交往（Face-to-Face Engagement） | 交互构件 | 建立学术互信、[[Presence\|沉浸感]]与非正式社会连接的核心物理纽带。 |
 > | 情境生态效度（Ecological Validity in Context） | 认识论构件 | 强调教育解释与评价指标必须植根于微观地方情境与行动者主观诠释，防范去情境化技术指标制造虚假推论。 |
 
 ---
@@ -115,9 +123,9 @@ updated: 2026-11-20
 ---
 
 > [!theory-use] 框架入口
-> - **研究问题** 该理论适合回答：学习者如何在具体物理、社会与文化脉络中通过参与实践建构知识；不同背景行动者如何在实践共同体中实现从边缘参与向核心协作的过渡；微观情境脉络如何制约宏观评价与教学干预的生态效度。
+> - **[[Research Question|研究问题]]** 该理论适合回答：学习者如何在具体物理、社会与文化脉络中通过参与实践[[Constructed Knowledge|建构知识]]；不同背景行动者如何在实践共同体中实现从边缘参与向核心协作的过渡；微观情境脉络如何制约宏观评价与教学干预的生态效度。
 > - **分析对象与单位** 处于社会实践中的个体（参与轨迹与角色演化）、面对面或中介互动网络（师生互动、跨学科工作坊、研讨共同体）、具有文化中介特征的活动系统与物理情境。
-> - **需要的材料** 现场田野观察与民族志记录、多模态互动话语与谈话实录、共同体活动参与痕迹与项目产出档案、反映地方文化生态与物理中介的情境性材料。
+> - **需要的材料** 现场[[Qualitative Observation|田野观察]]与[[Ethnography|民族志]]记录、多模态互动话语与谈话实录、共同体活动参与痕迹与项目产出档案、反映地方文化生态与物理中介的情境性材料。
 > - **解释目标** 揭示认知与实践的具身性与情境嵌入性，评估干预措施在真实生态中的情境适应性，避免脱域纸笔测试或外生政策处方引发的生态效度缺失。
 
 > [!theory-framework] 情境主义[[Analytic Framework|分析框架]]
@@ -134,7 +142,7 @@ updated: 2026-11-20
 > [!theory-boundary] 局限性与适用边界
 > - **适合分析** 真实工作场所学习、跨学科团队协作、学术共同体演进、课堂小组[[Discourse|话语]]互动及[[Apprenticeship|学徒制]]培养。
 > - **成立条件** 必须具备真实的[[Communities of Practice|实践共同体]]土壤、充裕的面对面深度交互时间，以及容纳边缘参与者的包容性组织制度。
-> - **解释不足** 对个体大脑内部短时间内高度自动化的符号逻辑推导、孤立记忆提取等纯认知加工过程解释力较弱。
+> - **解释不足** 对个体大脑内部短时间内高度[[Automaticity|自动化]]的符号逻辑推导、孤立记忆提取等纯认知加工过程解释力较弱。
 > - **不能直接推出** 不能单纯依赖外部言语互动直接推断个体内心真实的认知信念；学生或学者有时可能为了顺应现场社交规则而产生合规言论（推论危机）。
 
 ---

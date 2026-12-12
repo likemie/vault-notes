@@ -8,7 +8,7 @@ aliases:
 summary: "在高度仿真的物理、虚拟或社会环境中进行动态操作、决策试错与即时复盘的高阶教学模式，广泛用于医学、工程与复杂问题解决"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 14
+related_count: 16
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -25,6 +25,8 @@ related_concepts:
   - "[[Phronesis]]"
   - "[[Critical Thinking]]"
   - "[[Feedback]]"
+  - "[[Automaticity]]"
+  - "[[Mimesis]]"
   - "[[Externalization]]"
   - "[[Metacognition]]"
   - "[[Heterogeneity]]"
@@ -41,7 +43,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-08-25
-updated: 2026-11-03
+updated: 2026-12-12
 ---
 
 ---
@@ -65,8 +67,8 @@ updated: 2026-11-03
 > |---|---|---|---|
 > | **安全与容错** | 极高（零真实风险，允许极限试错） | 低（直接面对真实患者/生产系统安全风险） | 高（按照既定步骤操作预设仪器） |
 > | **情境保真度** | 高度仿真真实系统的动态不确定性 | 绝对真实（但接触罕见病例具有随机性） | 理想化抽象模型（缺乏真实复杂干扰） |
-> | **[[Feedback\|教学反馈]]** | 自动化即时反馈 + 专家录像复盘 | 依赖带教教师的偶发性指导 | 依据固定实验报告标准打分 |
-> | **认知过程** | 假设检验、动态监控与系统性纠偏 | 观察模仿与程序性执行 | 验证既有理论公式 |
+> | **[[Feedback\|教学反馈]]** | [[Automaticity\|自动化]]即时反馈 + 专家录像复盘 | 依赖带教教师的偶发性指导 | 依据固定实验报告标准打分 |
+> | **认知过程** | 假设检验、动态监控与系统性纠偏 | 观察[[Mimesis\|模仿]]与程序性执行 | 验证既有理论公式 |
 
 ---
 

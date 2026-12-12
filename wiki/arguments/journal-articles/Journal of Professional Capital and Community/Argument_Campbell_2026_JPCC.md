@@ -49,6 +49,7 @@ related_concepts:
   - "[[Knowledge Mobilisation]]"
   - "[[Document]]"
   - "[[Paradigm]]"
+  - "[[Automaticity]]"
   - "[[Evidence Standards]]"
   - "[[Educational Brokerage Agency]]"
   - "[[Separate Orbits Metaphor]]"
@@ -97,14 +98,14 @@ sources:
 part_of:
 status: completed
 created: 2026-10-23
-updated: 2026-12-08
+updated: 2026-12-12
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Campbell_2026_JPCC"
 argument_key: "Argument_Campbell_2026_JPCC"
 argument_display_title: "Research and evidence use in education policy: supranational discourses, systemic conditions and implications for decision-making communities"
 argument_kind: "journal-article"
-argument_related_count: 60
+argument_related_count: 61
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -220,7 +221,7 @@ issuing_organization: ""
 > - 将证据视作深嵌于制度网络中的动态关系资产
 > - 预设科研成果可直接打包输入政策管道
 > - 强调多方主体的持续性协商与意义共同建构
-> - 假定技术性转译即可自动化解决策隔阂
+> - 假定技术性转译即可[[Automaticity|自动化]]解决策隔阂
 > - 依赖跨越政治周期的常设组织架构与文化支撑
 
 > [!actor-grid] 超国家证据治理网络中的四类关键行动者

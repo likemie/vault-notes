@@ -7,9 +7,9 @@ aliases:
 summary: "以知识、创新、高等教育、研发与高阶思维技能作为价值创造与全球竞争核心要素的经济形态；在技术自动化与AI浪潮下，其战略重心从静态专业知识转向高阶认知能力，但面临宏观政策宣示与微观学业评价滞后的深层制度悖论。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 119
-related_level: 11
-related_stars: "💎💎💎⭐⭐"
+related_count: 123
+related_level: 12
+related_stars: "💎💎💎💎"
 related_color: "#ddd6fe"
 tags:
   - theme/knowledge-based-economy
@@ -26,9 +26,11 @@ related_concepts:
   - "[[Reflexivity]]"
   - "[[Lifelong Learning]]"
   - "[[Discourse]]"
+  - "[[Social Economy]]"
   - "[[Knowledge-Based Economization]]"
   - "[[Theoretical Knowledge]]"
   - "[[Knowledge Production]]"
+  - "[[Automaticity]]"
   - "[[Hub and Flow Imaginaries]]"
   - "[[Spatial Sortings]]"
   - "[[Competitiveness]]"
@@ -68,12 +70,14 @@ related_concepts:
   - "[[Technology Infusion]]"
   - "[[Ability-Driven Education]]"
   - "[[European Education Space]]"
+  - "[[Institutional Hybridity]]"
   - "[[International Education Hubs]]"
   - "[[Technology Transfer]]"
   - "[[National Competitive Advantage]]"
   - "[[Public Value]]"
   - "[[Progressive Neoliberalism]]"
   - "[[Innovation Hub]]"
+  - "[[Brain Drain]]"
   - "[[Variable]]"
   - "[[Academic Achievement]]"
   - "[[Domain Specificity]]"
@@ -147,7 +151,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-05-07
-updated: 2026-11-21
+updated: 2026-12-12
 ---
 
 ---
@@ -158,7 +162,7 @@ updated: 2026-11-21
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 经济财富的创造重心从自然资源与有形物质资产，系统性转移至无形知识资产、前沿研发与非程序化高阶认知能力的生产、管理、分配与[[Reflexivity|反身性]]应用。
 > - **用途** 揭示国家与超国家组织（如 [[OECD]]、[[World Bank|世界银行]]、[[EU|欧盟]]）为何将高等教育重塑为核心经济基础设施，解释[[Lifelong Learning|终身学习]]扩张与 21 世纪技能[[Discourse|话语]]的宏观政治经济学根源，并诊断高教宏观政策与微观考核实践之间的制度断裂。
-> - **边界** 区别于单纯的“高科技产业部门”，KBE 是一种跨越私营、公共与第三部门的全社会经济形态；若脱离额外经济系统（法律、教育、科研质保）的制度支撑，单纯的资本投入无法自发形成良性知识生态。
+> - **边界** 区别于单纯的“高科技产业部门”，KBE 是一种跨越私营、公共与[[Social Economy|第三部门]]的全社会经济形态；若脱离额外经济系统（法律、教育、科研质保）的制度支撑，单纯的资本投入无法自发形成良性知识生态。
 
 > [!citation-card] 经典界定
 > 一种实际存在的经济，资本的首要方面是“一般智识”（General Intellect）在知识和设计密集型商品形式中的价值化。这涉及知识作为经济增长、财富创造和就业创造关键驱动力的生产、管理、分配和使用。在一个真正的 KBE 中，知识被[[Reflexivity|反身性]]地应用于知识的生产，大多数部门趋向于变得更加知识密集化。（Sum & Jessop, 2013, p. 284, cited in [[Argument_Moisio_2022_Springer|Moisio, 2022, pp. 23–24]]）
@@ -183,7 +187,7 @@ updated: 2026-11-21
 
 > [!feature|notitle] 核心要素
 > - **无形资产与一般智识的价值化** 财富创造的主要来源从自然资源与有形物质资本，系统性转变为无形专利、数据算法、知识网络与[[Human Capital Theory|人力资本]]。[[Argument_Moisio_2022_Springer|(Moisio, 2022, p. 23)]]
-> - **非程序化[[Higher-Order Thinking Skills|高阶思维]]的决定性地位** 随着人工智能、大数据与技术自动化加速替代常规程序化劳动，分析推理、证据辨析、批判审视与突破性创造等[[Higher-Order Thinking Skills|高阶思维技能]]成为不可替代的核心劳动力生产力。[[Argument_Bouckaert_2023_OECD|(Bouckaert, 2023, pp. 4–5)]]
+> - **非程序化[[Higher-Order Thinking Skills|高阶思维]]的决定性地位** 随着人工智能、大数据与技术[[Automaticity|自动化]]加速替代常规程序化劳动，分析推理、证据辨析、批判审视与突破性创造等[[Higher-Order Thinking Skills|高阶思维技能]]成为不可替代的核心劳动力生产力。[[Argument_Bouckaert_2023_OECD|(Bouckaert, 2023, pp. 4–5)]]
 > - **知识的[[Reflexivity|反身性]]生产与永久创新** 知识被反身性地应用于知识自身的再生产；产品与技术生命周期急剧缩短，迫使全社会处于“永久创新（Perpetual Innovation）”与持续再技能化的结构性压力中。[[Argument_Hartmann_2022_CorporateEducation|(Hartmann, 2022, p. 179)]]
 > - **额外经济系统（Extra-Economic）的深度嵌入** KBE 高度依赖科研体制、教育质量保障、知识产权法治及社会文化规范等非经济制度的持续滋养与协同。[[Argument_Moisio_2022_Springer|(Jessop, 2005; Moisio, 2022, p. 23)]]
 > - **空间极化与跨国枢纽竞争** 创新资本与高端认知人才向特定全球超级城市枢纽聚集，呈现深刻的枢纽-[[Hub and Flow Imaginaries|流动想象]]与[[Spatial Sortings|空间分化]]。[[Argument_Moisio_2022_Springer|(Moisio, 2022, pp. 30–31)]]
@@ -292,7 +296,7 @@ updated: 2026-11-21
 > - **发展型[[Network Governance|网络治理]]与虚构商品批判（2000s–2008） — 跨组织协同与产权反思** [[Fred Block|弗雷德·布洛克]]基于美国《R&D 100》大奖纵向追踪证实，后工业知识经济的突破性创新已从单一企业封闭研发转向由大学、联邦实验室与企业构成的跨组织网络，确立了去中心化[[Developmental Network State|发展型网络国家]]在[[Pasteur's Quadrant|巴斯德象限]]中的中介功能；同时从卡尔·波兰尼（Karl Polanyi）虚构商品视角批判了激进知识产权占有对开放科学与跨界研发协作的制度性反噬。[[Argument_Block_2008_PS|(Block, 2008, pp. 171–176, 195–198)]]
 > - **2009 — 超国家软法数据治理与成人生活技能转向** 索蒂里亚·格雷克（[[Argument_Grek_2009_JEdPolicy|Grek, 2009, pp. 26–27, 32–35]]）基于[[European Education Space|欧洲教育空间]]经验揭示知识经济下的两重治理机制：欧盟在[[Lisbon Strategy|里斯本战略]]下通过开放协调法与采购经合组织数据实施软法治理，突破辅助性原则限制；同时大规模跨国测评跳过具体课程大纲，直接考核面向成人市场的生活技能与终身学习自我调节，推动个体在知识经济中承担自我优化的终身责任。
 > - **2009 — 超国家全景敞视式知识经济规训批判** 帕西亚斯与鲁萨基斯解构里斯本战略，揭示知识被定义为易耗商品后，超国家实体如何依托开放协调法构筑全景敞视式软法监视体系，将成员国教育体系规训为知识经济竞争工具。[[Argument_Pasias_Roussakis_2009_EuropeanPanopticon|(Pasias & Roussakis, 2009, pp. 480–482, 486–487)]]
-> - **2014 — 德国区位竞争与知识经济话语对本土教育生态的规制与制度混杂危机** [[Argument_Munch_2014_TCR|Münch (2014)]] 揭示跨国认知精英与经济精英如何借由达沃斯 WEF 与经合组织，将国家区位竞争与知识经济话语转化为 PISA 测评规制，在与德国深度分科教化传统和三轨分流体制的碰撞中催生出功能失调的制度混杂体。
+> - **2014 — 德国区位竞争与知识经济话语对本土教育生态的规制与[[Institutional Hybridity|制度混杂]]危机** [[Argument_Munch_2014_TCR|Münch (2014)]] 揭示跨国认知精英与经济精英如何借由达沃斯 WEF 与经合组织，将国家区位竞争与知识经济话语转化为 PISA 测评规制，在与德国深度分科教化传统和三轨分流体制的碰撞中催生出功能失调的制度混杂体。
 > - **全球扩散与空间运作（2000s–2010s） — 教育出口与枢纽建设** 亚洲国家与澳大利亚将 KBE 转化为教育出口战略；新加坡与迪拜通过“教育枢纽”政策将大学完全产业化为经济增长极。[[Argument_Rizvi_2022_Springer|(Rizvi, 2022)]]; [[Argument_Erfurth_2022_education-hubs|(Erfurth, 2022)]]
 > - **2017 — 跨区域比较中的知识话语本土化赋权** 周孟萱与波琳·拉维内（[[Argument_Chou_2017_PolSoc|Chou & Ravinet, 2017, pp. 147–149, 153–155]]）揭示全球知识经济话语在区域一体化中的双重赋权机制：在欧洲被用作将高等教育吸纳进统一大市场战略的深层协调支点，在东南亚则充当在不触碰国家主权红线的前提下推进跨国高教务实合作的合法化锚点。
 > - **智能时代评价重构（2020s至今） — 聚焦高阶认知素养与评价治理** 面对生成式 AI 与劳动力深度重组，OECD 等国际组织反思“教育扩张”数量指标，转向推动以[[Critical Thinking|批判性思维]]、[[Creativity|创造力]]与真实表现任务为核心的高教评价与治理变革。[[Argument_Bouckaert_2023_OECD|(Bouckaert, 2023)]]
@@ -316,7 +320,7 @@ updated: 2026-11-21
 > > - **区位竞争与制度混杂批判（[[Argument_Munch_2014_TCR|Münch, 2014]]）** 指出将教育全面收拢为国家区位竞争与知识经济人力资本工具，瓦解了战后达伦多夫“教育即公民权”的民主基石与学科教化传统，迫使学校陷入浅层通用技能的流水线规训。
 
 > [!critique] 外部学术批判
-> - **[[Spatial Sortings|空间分化]]与不平等极化** [[Progressive Neoliberalism|进步新自由主义]]的知识经济极度偏向少数跨国大都市[[Innovation Hub|创新枢纽]]，导致非枢纽中小城镇与农村地区经历不可逆的经济衰退与人才流失。[[Argument_Moisio_2022_Springer|(Moisio, 2022, pp. 30–32)]]
+> - **[[Spatial Sortings|空间分化]]与不平等极化** [[Progressive Neoliberalism|进步新自由主义]]的知识经济极度偏向少数跨国大都市[[Innovation Hub|创新枢纽]]，导致非枢纽中小城镇与农村地区经历不可逆的经济衰退与[[Brain Drain|人才流失]]。[[Argument_Moisio_2022_Springer|(Moisio, 2022, pp. 30–32)]]
 > - **以市场扩张替代民主制度建设** 教育枢纽研究揭示，威权政权常将“投资知识经济基础设施与分校园区”作为合法性修辞，以此规避实质性的政治民主与公民社会制度建设。[[Argument_Erfurth_2022_education-hubs|(Erfurth, 2022, pp. 200, 211)]]
 > - **教育[[Public Value|公共价值]]与人文关怀的工具化矮化** 将高等教育窄化为单纯的[[Human Capital Theory|人力资本]]投资与劳动力再生产机器，剥离了教育在社会公平、审美情趣与民主公民素养培育上的根本价值。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, pp. 448–452)]]
 

@@ -13,7 +13,7 @@ subtype: program
 region: "us"
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 18
+fact_related_count: 19
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -27,6 +27,7 @@ related_concepts:
   - "[[Computer Simulation]]"
   - "[[Total War]]"
   - "[[Horizontal Coordination]]"
+  - "[[Automaticity]]"
   - "[[Inclusive Education]]"
   - "[[Scientific Literacy]]"
   - "[[Engineering Education]]"
@@ -45,7 +46,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-10
-updated: 2026-12-08
+updated: 2026-12-12
 ---
 
 ---
@@ -93,7 +94,7 @@ updated: 2026-12-08
 > [!pathways] 实施路径与管理
 > - **纵向传导与支持** 建立从国家级资源中心（National Centers）向区域中心（Regional Centers）再到地方教学项目的金字塔式教学资源扩散流水线。
 > - **横向[[Horizontal Coordination|跨部门协同]]** 与美国劳工部（DOL）[[Apprenticeship|注册学徒制]]体系无缝对接，使学生获得的微证书能够直接折算为行业认可的职业等级资质。
-> - **动态反馈与调整** 针对先进制程晶圆厂对极端洁净度与自动化派工软件的高阶要求，动态引入“无晶圆”数字化仿真与虚拟现实（VR）机台运维课程。[[Argument_NSTC_2024_MicroelectronicsResearch|(NSTC, 2024, p. 32)]]
+> - **动态反馈与调整** 针对先进制程晶圆厂对极端洁净度与[[Automaticity|自动化]]派工软件的高阶要求，动态引入“无晶圆”数字化仿真与虚拟现实（VR）机台运维课程。[[Argument_NSTC_2024_MicroelectronicsResearch|(NSTC, 2024, p. 32)]]
 
 ---
 

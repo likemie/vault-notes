@@ -11,7 +11,7 @@ subtype: event
 region: global
 fact_region: "global"
 fact_kind: "event"
-fact_related_count: 15
+fact_related_count: 16
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#fef3c7"
@@ -24,6 +24,7 @@ related_concepts:
   - "[[Artificial General Intelligence]]"
   - "[[General Purpose Technology]]"
   - "[[Competitiveness]]"
+  - "[[Automaticity]]"
   - "[[AI Deterrence]]"
   - "[[Geopolitics]]"
   - "[[Generative Artificial Intelligence]]"
@@ -45,7 +46,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-07
-updated: 2026-10-22
+updated: 2026-12-12
 ---
 
 ---
@@ -69,7 +70,7 @@ updated: 2026-10-22
 ---
 
 > [!citation-card] 暂停巨型人工智能实验公开信核心宣言
-> 当代人工智能系统在一般任务上正在变得具有人类[[Competitiveness|竞争力]]，我们必须问自己：我们是否应该让机器用宣传和虚假信息充斥我们的信息渠道？我们是否应该将所有工作（包括令人满意的工作）自动化？我们是否应该开发非人类的心智，这些心智最终可能超越、胜过并取代我们？我们是否应该冒险失去对我们文明的控制？……因此，我们呼吁所有人工智能实验室立即暂停训练比 [[General Purpose Technology|GPT]]-4 更强大的人工智能系统至少 6 个月。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch02|(Future of Life Institute, 2023 via Karp & Zamiska, 2025, p. 25)]]
+> 当代人工智能系统在一般任务上正在变得具有人类[[Competitiveness|竞争力]]，我们必须问自己：我们是否应该让机器用宣传和虚假信息充斥我们的信息渠道？我们是否应该将所有工作（包括令人满意的工作）[[Automaticity|自动化]]？我们是否应该开发非人类的心智，这些心智最终可能超越、胜过并取代我们？我们是否应该冒险失去对我们文明的控制？……因此，我们呼吁所有人工智能实验室立即暂停训练比 [[General Purpose Technology|GPT]]-4 更强大的人工智能系统至少 6 个月。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch02|(Future of Life Institute, 2023 via Karp & Zamiska, 2025, p. 25)]]
 >
 > *Contemporary AI systems are now becoming human-competitive at general tasks, and we must ask ourselves: Should we let machines flood our information channels with propaganda and untruth? Should we automate away all the jobs, including the fulfilling ones? Should we develop nonhuman minds that might eventually outnumber, outsmart, obsolete and replace us? Should we risk loss of control of our civilization?... Therefore, we call on all AI labs to immediately pause for at least 6 months the training of AI systems more powerful than GPT-4.*
 

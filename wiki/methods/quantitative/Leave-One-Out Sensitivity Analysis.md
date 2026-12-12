@@ -11,7 +11,7 @@ summary: "元分析与统计建模中基于刀切法（Jackknife）原理的稳�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 22
+method_related_count: 23
 method_related_level: 2
 method_related_stars: "⭐⭐"
 method_related_color: "#dcfce7"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Primary and Secondary Documents]]"
   - "[[Variable]]"
   - "[[Publication Bias]]"
+  - "[[Automaticity]]"
   - "[[Document]]"
   - "[[Internal Validity]]"
   - "[[AI Agent in Education]]"
@@ -54,7 +55,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-08-25
-updated: 2026-10-30
+updated: 2026-12-12
 ---
 
 ---
@@ -161,7 +162,7 @@ updated: 2026-10-30
 > | **分析颗粒度** | 单项初级研究（微观逐个扫描） | 研究特征类别（宏观学段/学科/设计） | [[Funnel Plot\|漏斗图]]对称性（总体虚拟填补） |
 > | **核心诊断目标** | 识别单一极端异常值与过度影响力样本 | 检验特定调节[[Variable\|变量]]情境下的效应稳健性 | 评估未发表文献造成的[[Publication Bias\|发表偏倚]]程度 |
 > | **[[Heterogeneity\|异质性]]敏感度** | 能精确定位引起 $\tau^2$ 剧增的单项异源文献 | 仅能按类别对比组间异质性 $Q_B$ | 不以降低真实异质性为主要目标 |
-> | **自动化程度** | 完全自动化迭代，无需人工预设分组 | 依赖研究者预先设定的分组标签 | 依赖非参数迭代算法 |
+> | **[[Automaticity\|自动化]]程度** | 完全自动化迭代，无需人工预设分组 | 依赖研究者预先设定的分组标签 | 依赖非参数迭代算法 |
 
 > [!warning] 适用边界与警示
 > 1. **无法识别多研究集群偏倚** 若数据集中存在来自同一实验团队或同一地区的 3 至 5 篇相似高偏倚[[Document|文献]]，逐一剔除单篇文献无法打破集群效应，需配合留多法（Leave-Group-Out）或三水平多层建模。

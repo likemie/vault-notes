@@ -8,7 +8,7 @@ aliases:
 summary: "采用生成式开放情境题与客观选择题双重作答格式的批判性思维测评工具，测量言语推理、论证分析、假设检验、概率不确定性分析以及问题解决与决策制定五大认知领域。"
 type: instrument
 instrument_type: test
-instrument_related_count: 14
+instrument_related_count: 15
 instrument_related_level: 1
 instrument_related_stars: "⭐"
 instrument_related_color: "#dbeafe"
@@ -37,6 +37,7 @@ related_concepts:
   - "[[Variable]]"
   - "[[Causality]]"
   - "[[Problem Solving]]"
+  - "[[Automaticity]]"
   - "[[Ecological Validity]]"
   - "[[Reliability]]"
   - "[[Higher-Order Thinking Skills]]"
@@ -53,7 +54,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-08-27
-updated: 2026-10-16
+updated: 2026-12-12
 ---
 
 ---
@@ -81,7 +82,7 @@ updated: 2026-10-16
 
 > [!instrument-items] 作答规则
 > - **双阶段作答机制（Dual-Response Format）** 包含 25 个日常真实情境。每个情境首先要求受测者进行**开放式主动生成（Constructed-Response）**（如提出可能原因或批评漏洞）；作答提交后系统显示第 2 问，要求受测者在预设选项中进行**选择再认与排序（Forced-Choice Recognition）**。
-> - **计分体系** 开放生成题依据精细化量规打分（可使用自动化自然语言处理评分或人工评分），[[Multiple-Choice Questions\|选择题]]自动判分；输出生成分、再认分与总[[Critical Thinking\|批判性思维]]分数。
+> - **计分体系** 开放生成题依据精细化量规打分（可使用[[Automaticity|自动化]]自然语言处理评分或人工评分），[[Multiple-Choice Questions\|选择题]]自动判分；输出生成分、再认分与总[[Critical Thinking\|批判性思维]]分数。
 
 ---
 

@@ -8,7 +8,7 @@ aliases:
 summary: "在生成式人工智能大幅降低假说提出与文章撰写成本背景下提出的科研认识论与治理标准；主张从过度奖励首发与篇数的旧范式，转向生成与核验等规模协同扩建，通过原始数据全量开源、计算算法机器沙盒隔离复现、形式化数学定理证明及设立专职证伪复现奖金，筑牢真实可复现的科学基底。"
 type: concept
 domain: "science-policy"
-related_count: 21
+related_count: 23
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -24,7 +24,9 @@ related_concepts:
   - "[[Reproducibility Crisis]]"
   - "[[Falsification]]"
   - "[[Paradigm]]"
+  - "[[Automaticity]]"
   - "[[Dynamic Research Notebook]]"
+  - "[[Student Attitude]]"
   - "[[Publication Bias]]"
   - "[[Scientific Paradigm]]"
   - "[[Alienation]]"
@@ -49,7 +51,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-07
-updated: 2026-11-15
+updated: 2026-12-12
 ---
 
 ---
@@ -58,7 +60,7 @@ updated: 2026-11-15
 > **黄金标准科学（Gold Standard Science / Machine-Verifiable Gold Standard Research）** 是现代[[Metascience|元科学]]、人工智能哲学与科技治理体系中的核心[[Epistemology|认识论]]与质量规制标准。该标准针对既有学术出版中普遍存在的[[Reproducibility Crisis|可重复性危机]]，以及生成式 AI 时代低成这一研究章与算法模型指数级爆发所引发的虚假知识泛滥而提出。黄金标准科学确立了四大不可妥协的硬性准则：**原始数据全量机器可读开源**、**分析代码在隔离沙盒中全自动一键复现**、**数学理论的形式化机器定理证明（Formal Verification）**，以及**强制性阴性/[[Falsification|证伪]]结果公开**。其核心主张在于：在算力大幅压低假说生成成本的同时，国家科研体系必须同步等规模扩建机器核验基础设施，确立“未经机器独立复现者不构成科学事实”的新[[Paradigm|范式]]。[[Argument_Kratsios_2026_OSTP|(Kratsios, 2026, pp. 62–67)]]
 
 > [!concept-lens] 概念透镜
-> - **含义** 将传统依赖同行主观审阅与印刷品信用的科学评价，重构为基于机器自动化沙盒审计与形式化证明的硬核工程标准。
+> - **含义** 将传统依赖同行主观审阅与印刷品信用的科学评价，重构为基于机器[[Automaticity|自动化]]沙盒审计与形式化证明的硬核工程标准。
 > - **用途** 诊断生成式 AI 泛滥背景下学术界低质灌水、伪造数据与[[Journal Impact Factor|期刊影响因子]]博弈导致的“认知污染”，防止存在缺陷的伪知识毒化下游科学大模型训练。
 > - **边界** 是作为一种分级分类的规制导向，优先在计算生物学、高能物理、先进材料与应用数学等结构化领域落地，有别于要求所有学科立刻实现全机器自动化证明。
 
@@ -67,7 +69,7 @@ updated: 2026-11-15
 > |:---|:---|:---|
 > | **知识发布载体** | 静态 PDF 文章，仅包含高度修饰后的图表与文字结论 | [[Dynamic Research Notebook\|动态研究笔记本]]，内嵌原始数据流与容器化执行环境 |
 > | **复现检验机制** | 依赖同行在私有环境下的高成本手动复现，复现率极低 | 自动化 AI 审计代理在云端沙盒中进行毫秒级一键端到端机器复现 |
-> | **对阴性/失败结果态度** | 存在严重的[[Publication Bias\|发表偏倚]]，阴性结果与失败排障被制度性隐瞒 | 强制全量交存失败实验与反例数据，作为 AI 模型不可或缺的边界训练集 |
+> | **对阴性/失败结果[[Student Attitude\|态度]]** | 存在严重的[[Publication Bias\|发表偏倚]]，阴性结果与失败排障被制度性隐瞒 | 强制全量交存失败实验与反例数据，作为 AI 模型不可或缺的边界训练集 |
 > | **激励分配导向** | 只奖励首次发现者（First Discovery），不资助复核审计 | 设立专职复现与[[Falsification\|证伪]]激励基金，将独立复核者置于同等崇高地位 |
 
 ---

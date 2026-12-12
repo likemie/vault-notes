@@ -8,10 +8,10 @@ aliases:
 summary: "由 A. C. Nikolaidis (2021) 提出的教育哲学核心概念，指教育教学安排、评价偏见或技术代劳对个体作为求知者的认知机能、探究习惯与理智美德所造成的系统性扭曲与发育阻滞，构成了成长性认识不正义的微观病理学机制。"
 type: concept
 domain: "educational-philosophy"
-related_count: 19
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 20
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - concept/educational-philosophy
   - concept/social-epistemology
@@ -26,6 +26,7 @@ related_concepts:
   - "[[Academic Achievement]]"
   - "[[Homework]]"
   - "[[Cognitive Deskilling]]"
+  - "[[Automaticity]]"
   - "[[Ontology]]"
   - "[[Humility]]"
   - "[[Learned Helplessness]]"
@@ -47,7 +48,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-24
-updated: 2026-11-15
+updated: 2026-12-12
 ---
 
 ---
@@ -66,7 +67,7 @@ updated: 2026-11-15
 > *Nikolaidis (2021) defines formative [[Epistemic Injustice]] as a wrong against someone in their capacity as a knower which occurs as a result of or results in malformation... A student privileged in this way may become discouraged from engaging in the formative and educative processes; they believe they're already correct... formative epistemic injustice happens when a student's perception of their epistemic ability doesn't match reality.*
 
 > [!boundary]- 概念边界
-> - 不等于 [[Cognitive Deskilling|认知去技能化]]（Cognitive Deskilling） — 认知去技能化强调由于自动化工具接管导致个体既有操作熟练度的主动丧失与机能退化；认知畸变发生于能力形成的前置期，侧重认知结构的不良发育与自我认知图式的深层扭曲。
+> - 不等于 [[Cognitive Deskilling|认知去技能化]]（Cognitive Deskilling） — 认知去技能化强调由于[[Automaticity|自动化]]工具接管导致个体既有操作熟练度的主动丧失与机能退化；认知畸变发生于能力形成的前置期，侧重认知结构的不良发育与自我认知图式的深层扭曲。
 > - 不等于 证词信度赤字（Testimonial Credibility Deficit） — 证词信度赤字源于他人（听者）对言说者的身份偏见打压；认知畸变不仅包含外在评价扭曲，更包含主体内化生成的“自我强加信度赤字”与“虚假信度通胀”。
 > - 不等于 认识论脆弱性（Epistemic Vulnerability） — 脆弱性是未成年求知者普遍具备的[[Ontology|本体论]]初始特征；认知畸变是由外在制度安排或技术干预造成的病理化结果。
 

@@ -8,7 +8,7 @@ aliases:
 summary: "经合组织（OECD）在 PISA 2022 测评周期中正式引入的创新前沿构念与测试模块，评估 15 岁学生在真实或模拟情境中产生多样化构想、产生原创性构想以及评估与改进构想的高阶认知能力；测评涵盖书面表达、视觉表达、社会问题解决和科学问题解决四大表达与问题情境，标志着国际大规模评估从传统再现性认知技能向探索性与适应性高阶素养维度的延伸。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 25
+related_count: 26
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -34,6 +34,7 @@ related_concepts:
   - "[[Variable]]"
   - "[[Internal Validity]]"
   - "[[Man-Computer Symbiosis]]"
+  - "[[Automaticity]]"
   - "[[Commensuration]]"
   - "[[Rote Learning]]"
   - "[[Inquiry-Based Learning]]"
@@ -57,7 +58,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-21
-updated: 2026-12-05
+updated: 2026-12-12
 ---
 
 ---
@@ -87,7 +88,7 @@ updated: 2026-12-05
 > [!proc] 计算机化人机交互实施模式
 > 1. **情境化引导界面** 学生在计算机屏幕上进入模拟真实生活的数字化操作平台（如交互式画板、科学实验模拟器或社区论坛）。
 > 2. **约束条件下的开放探索** 系统设定具体的任务目标与边界约束（如预算限制、物理规则或特定受众特征），要求学生在限定条件内展开构想发散。
-> 3. **[[Man-Computer Symbiosis|人机协同]]与自动化文本挖掘评分** 二级评分采取两级质控：客观题与发散语义多样性由自然语言处理（NLP）算法结合语料库词向量距离自动标定，复杂主观表达则由经过严格一致性培训的人工阅卷员对照细化评分规程打分。
+> 3. **[[Man-Computer Symbiosis|人机协同]]与[[Automaticity|自动化]]文本挖掘评分** 二级评分采取两级质控：客观题与发散语义多样性由自然语言处理（NLP）算法结合语料库词向量距离自动标定，复杂主观表达则由经过严格一致性培训的人工阅卷员对照细化评分规程打分。
 
 ---
 

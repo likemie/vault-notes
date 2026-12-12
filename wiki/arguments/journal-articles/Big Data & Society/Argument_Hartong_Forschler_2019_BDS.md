@@ -26,7 +26,7 @@ title: "Argument_Hartong_Forschler_2019_BDS"
 argument_key: "Argument_Hartong_Forschler_2019_BDS"
 argument_display_title: "Opening the black box of data-based school monitoring: Data infrastructures, flows and practices in state education agencies"
 argument_kind: "journal-article"
-argument_related_count: 44
+argument_related_count: 47
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -39,6 +39,7 @@ related_concepts:
   - "[[Data Infrastructure]]"
   - "[[Discourse]]"
   - "[[Technical Rationality]]"
+  - "[[Automaticity]]"
   - "[[Commensuration]]"
   - "[[Paradigm]]"
   - "[[Positivism]]"
@@ -46,7 +47,9 @@ related_concepts:
   - "[[Heterogeneity]]"
   - "[[Test-Based Accountability]]"
   - "[[Document]]"
+  - "[[Social Economy]]"
   - "[[School Inspection]]"
+  - "[[Datafication of Education]]"
   - "[[Variable]]"
   - "[[Socioeconomic Status]]"
   - "[[Alienation]]"
@@ -84,7 +87,7 @@ related_facts:
   - "[[EU]]"
 status: stable
 created: 2026-09-18
-updated: 2026-11-25
+updated: 2026-12-12
 ---
 ---
 
@@ -96,7 +99,7 @@ updated: 2026-11-25
 
 > [!concept-lens] 阅读透镜
 > - **对象** 美国[[Massachusetts Department of Elementary and Secondary Education\|马萨诸塞州中小学教育部]]（Massachusetts Department of Elementary and Secondary Education, DESE）与德国汉堡学校与职业教育局（Behörde für Schule und Berufsbildung, BSB）直属的[[Institute for Educational Monitoring and Quality Improvement\|汉堡教育监测与质量发展研究所]]（Institute for Educational Monitoring and Quality Improvement, IfBQ）内部的数据基础设施、算法流转与专家行政实践。
-> - **张力** 官方[[Discourse|话语]]中[[Technical Rationality\|技术理性]]、自动化中立与即时循环的理想化模型，同实践现场中充斥着编码修补、算法妥协、指标滞后与学校防御性造假的混乱现实之间的深刻断裂。
+> - **张力** 官方[[Discourse|话语]]中[[Technical Rationality\|技术理性]]、[[Automaticity|自动化]]中立与即时循环的理想化模型，同实践现场中充斥着编码修补、算法妥协、指标滞后与学校防御性造假的混乱现实之间的深刻断裂。
 > - **贡献** 打破将宏观教育治理与微观量化技术割裂的传统视角，首次以经验扎实的跨国实证材料剖开州级数据治理黑箱，系统建构出做数据张力（doing data discrepancies）的批判性[[Analytic Framework\|分析框架]]。
 
 ---
@@ -186,7 +189,7 @@ updated: 2026-11-25
 > 2. **数据清洗、校验与集中仓储层（Validation & Warehousing）**
 >    在州级层面实施人机结合的多重质检，利用自动化数据业务规则过滤逻辑矛盾值，清洗后的合规数据注入中央数据仓库（Data Warehouse）或甲骨文后台数据库予以规范化固锁。
 > 3. **算法分析、模型拟合与深度挖掘层（Analysis & Modelling）**
->    行政各业务处室协同内外部科研专家，调取特定数据集运行统计分析、构建早警预测模型、计算社会经济指数并进行标准化数据建模与可视化图表渲染。
+>    行政各业务处室协同内外部科研专家，调取特定数据集运行统计分析、构建早警预测模型、计算[[Social Economy|社会经济]]指数并进行标准化数据建模与可视化图表渲染。
 > 4. **分层分权定向呈报与交互应用层（Reporting & Interface）**
 >    形成多渠道知识输出格局：向上呈报至跨州或联邦治理中枢（如全德[[Standing Conference of the Ministers of Education and Cultural Affairs\|常设各州教育与文化部长会议]] [[Standing Conference of the Ministers of Education and Cultural Affairs\|KMK]] 或[[United States Department of Education|美国联邦教育部]]）；向社会公众在线公开综合报表；向校长、督学与教师定向推送各类型数据仪表盘。
 
@@ -218,7 +221,7 @@ updated: 2026-11-25
 ---
 
 > [!claim|step] 论证步骤二　监测数据嵌入多方行政实践必然激化制度冲突，深陷五维不可调和的结构性治理张力
-> 当技术性的代码编写、数据关联与算法计算嵌入更广泛的[[School Inspection\|学校督导]]、资源分配与行政问责实践时，行动者必须在五组具有深刻政治意涵的做数据张力（doing data discrepancies）中求取妥协，这些结构性张力划定了教育数据化治理的现实边界。
+> 当技术性的代码编写、数据关联与算法计算嵌入更广泛的[[School Inspection\|学校督导]]、资源分配与行政问责实践时，行动者必须在五组具有深刻政治意涵的做数据张力（doing data discrepancies）中求取妥协，这些结构性张力划定了[[Datafication of Education|教育数据化]]治理的现实边界。
 
 > [!figure]- 图2：州教育行政机构中开展数据监测的实践与张力结构
 > ![](https://img.mylikemie.icu/sources/Hartong_Forschler_2019_BDS/figures/Hartong_Forschler_2019_BDS_Fig2_Doing_Monitoring_State_Education_Agencies.jpg)

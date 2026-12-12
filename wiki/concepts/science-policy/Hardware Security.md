@@ -9,7 +9,7 @@ aliases:
 summary: "贯穿微电子系统从底层材料、电路设计、晶圆制造、异构封装到现场部署全生命周期的安全防护学科与工程实践，旨在防范硬件木马、物理侧信道攻击、逆向工程、供应链伪造与篡改，并在架构根基处建立可度量验证的零信任硬件信任根。"
 type: concept
 domain: "science-policy"
-related_count: 13
+related_count: 14
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -20,6 +20,7 @@ tags:
   - theme/cybersecurity
 related_concepts:
   - "[[Trustworthiness]]"
+  - "[[Automaticity]]"
   - "[[Co-Design]]"
   - "[[Reliability]]"
   - "[[Paradigm]]"
@@ -41,7 +42,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-10
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 ---
@@ -51,7 +52,7 @@ updated: 2026-11-11
 
 > [!concept-lens] 概念透镜
 > - **含义** 硬件安全将计算信任锚点确立在最底层的物理微电子结构中，认定软件安全防御的有效性最终取决于底层承载硬件的物理完整性与不可篡改性。
-> - **用途** 为防范全球化代工供应链中的技术截获、非授权后门植入以及关键基础设施芯片失效提供制度规范、自动化检测工具与物理防御架构。
+> - **用途** 为防范全球化代工供应链中的技术截获、非授权后门植入以及关键基础设施芯片失效提供制度规范、[[Automaticity|自动化]]检测工具与物理防御架构。
 > - **边界** 硬件安全不等于单纯的密码学软件算法实现，它重点解决物理层面的微观电磁泄漏、热辐射、探针物理接触、掺杂层篡改与异构芯粒互连认证等实体物理威胁。
 
 > [!citation-card] 全生命周期硬件安全与可信验证

@@ -2,7 +2,7 @@
 summary: "非形式推理（Informal Reasoning）是指在面对开放、复杂、结构不良（ill-structured）且缺乏唯一标准算法的现实争议性问题时，个体基于不完全信息综合调动经验证据、逻辑论证、伦理关怀与价值权衡进行因果推论、多角度权衡与反驳辩护的认知过程。作为社会科学议题（SSI）与公民科学素养的核心支撑，非形式推理揭示了日常与科学决策中证据评估与价值审议的动态交互机制。"
 type: concept
 domain: "learning-science-cognitive-science"
-related_count: 15
+related_count: 16
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Practical Epistemology]]"
   - "[[Discourse]]"
+  - "[[Automaticity]]"
 related_theories: []
 related_methods:
   - "[[Transcription in Qualitative Research]]"
@@ -42,7 +43,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-09-22
-updated: 2026-11-03
+updated: 2026-12-12
 ---
 
 ---
@@ -123,7 +124,7 @@ updated: 2026-11-03
 
 > [!warning] 适用局限
 > - **确认偏误与认知捷径的干扰** 在高度情绪化的议题中，非形式推理容易受个体既有意识形态或偏见影响，滑向选择性采纳证据的动机性推理（Motivated Reasoning）。
-> - **测量与评价工具的质性依赖** 由于非形式推理涉及论据质量、多视角权衡与反驳深度等多维指标，难以通过标准化客观题进行快速自动化测量，[[Transcription in Qualitative Research\|转录]]与编码成本高昂。
+> - **测量与评价工具的质性依赖** 由于非形式推理涉及论据质量、多视角权衡与反驳深度等多维指标，难以通过标准化客观题进行快速[[Automaticity|自动化]]测量，[[Transcription in Qualitative Research\|转录]]与编码成本高昂。
 > - **对学科基础事实知识的依存度** 缺乏必要物理、生物或化学机理认知时，非形式推理容易退化为无事实根基的空洞言语修辞或立场互搏。
 
 ---

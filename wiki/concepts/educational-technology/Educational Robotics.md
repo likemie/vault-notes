@@ -9,7 +9,7 @@ aliases:
 summary: "具备物理具身或外显虚拟实体的人工智能交互系统，通过语音、表情、手势与多模态感知，在语言伴读、程序演练与跨学科探究中提供示范、协作与情感激励。"
 type: concept
 domain: "educational-technology"
-related_count: 21
+related_count: 24
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -26,8 +26,10 @@ related_concepts:
   - "[[Champ]]"
   - "[[Computational Thinking]]"
   - "[[Gamification]]"
+  - "[[Automaticity]]"
   - "[[Intelligent Tutoring Systems]]"
   - "[[Conversational AI in Education]]"
+  - "[[Learning Management Systems]]"
   - "[[Dialogue in Education]]"
   - "[[Tracking]]"
   - "[[Scaffolding]]"
@@ -41,6 +43,7 @@ related_concepts:
 related_theories: []
 related_methods:
   - "[[Time Series Design]]"
+  - "[[Knowledge Tracing]]"
   - "[[Meta-analysis]]"
 related_persons: []
 related_facts: []
@@ -49,7 +52,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-08-25
-updated: 2026-10-30
+updated: 2026-12-12
 ---
 
 > [!def] Educational Robotics
@@ -66,7 +69,7 @@ updated: 2026-10-30
 > *AI Educational Robotics leverage embodied physical gestures, multimodal speech interaction, and gamified companionship to enhance engagement, emotional rapport, and cognitive skill acquisition in early childhood and primary education.*
 
 > [!boundary]- 概念边界
-> - 不等于**工业与自动化教学教具** 纯机械结构拼装教具缺乏感知环境与自适应评估学生认知状态的人工智能算法内核。
+> - 不等于**工业与[[Automaticity|自动化]]教学教具** 纯机械结构拼装教具缺乏感知环境与自适应评估学生认知状态的人工智能算法内核。
 > - 不等于**纯屏幕端聊天机器人** 教育机器人依赖空间物理移动、拟人化外壳与多模态身体语言等具身中介特征。
 
 ---
@@ -74,9 +77,9 @@ updated: 2026-10-30
 > [!contrast-table] 概念辨析
 > | 维度 | 教育机器人（Educational Robotics） | [[Intelligent Tutoring Systems\|智能导师系统]]（[[Time Series Design\|ITS]]） | [[Conversational AI in Education\|对话式智能体]]（Conversational AI） |
 > |---|---|---|---|
-> | **物理形态** | 具有物理实体（如仿人机器人、伴读机）或拟人化 3D 具身实体 | 纯软件界面，通常嵌入学习管理系统或题库 | 文本输入框或语音交互界面 |
+> | **物理形态** | 具有物理实体（如仿人机器人、伴读机）或拟人化 3D 具身实体 | 纯软件界面，通常嵌入[[Learning Management Systems\|学习管理系统]]或题库 | 文本输入框或语音交互界面 |
 > | **角色定位** | 伴读同伴、游戏玩伴、实体助教 | 严谨权威的个性化导师、知识诊断者 | 实时[[Dialogue in Education\|对话]]搭子、语法润色助手 |
-> | **核心优势** | 极强的社会情感存在感与动作示范力 | 极高的步骤级推理精度与知识追踪深度 | 极低的使用门槛与灵活的多轮语言交互 |
+> | **核心优势** | 极强的社会情感存在感与动作示范力 | 极高的步骤级推理精度与[[Knowledge Tracing\|知识追踪]]深度 | 极低的使用门槛与灵活的多轮语言交互 |
 > | **[[Meta-analysis\|元分析]]促学效应** | $g = 0.474$（$p < .001$） | $g = 0.540$（$p < .001$） | $g = 0.468$（$p < .001$） |
 
 ---

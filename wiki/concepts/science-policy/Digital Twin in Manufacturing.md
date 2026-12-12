@@ -10,12 +10,13 @@ aliases:
 summary: "通过融合多物理场第一性原理机理模型与高通量实时原位计量数据，构建半导体制造全流程与实体晶圆厂高保真虚拟镜像以实现工艺预测与良率优化的先进技术范式。"
 type: concept
 domain: "science-policy"
-related_count: 14
+related_count: 15
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
 related_concepts:
   - "[[Paradigm]]"
+  - "[[Horizontal Coordination]]"
   - "[[Pilot Scale Platform]]"
   - "[[Variable]]"
   - "[[Process Design Kit]]"
@@ -35,7 +36,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-10
-updated: 2026-11-03
+updated: 2026-12-12
 ---
 
 ---
@@ -98,7 +99,7 @@ updated: 2026-11-03
 ---
 
 > [!concept-proposition] 命题二｜制造数字孪生构筑了连接上游材料探索、中游装备研制与下游工艺验证的跨层级数字基础
-> **跨部门协同与虚拟研发网络** 探讨数字孪生如何超越单一工厂内部的降本增效，演变为国家先导[[Pilot Scale Platform|中试平台]]与产学研协同研发的通用数字基础设施。
+> **[[Horizontal Coordination|跨部门协同]]与虚拟研发网络** 探讨数字孪生如何超越单一工厂内部的降本增效，演变为国家先导[[Pilot Scale Platform|中试平台]]与产学研协同研发的通用数字基础设施。
 
 > [!claim] [[Argument_NSTC_2024_MicroelectronicsResearch|NSTC (2024)]]
 > **数字孪生作为国家中试平台的虚拟试验基座** NSTC 强调，推动前沿实验室新材料与器件突破走向产业化，最大的瓶颈在于缺乏能够安全验证颠覆性配方的工业环境。依托联邦先进网络计算基础设施（Cyberinfrastructure）与第一性原理材料数据库，建立国家级数字孪生验证平台，能够使分散在大学与国家实验室的材料科研人员直接在虚拟晶圆厂中测试新材料与极端加工参数，与装备制造企业及商业代工厂建立无缝的数字孪生验证反馈回路，极大地缓解了国家先导中试平台的实体机台排期压力与资产折旧风险。[[Argument_NSTC_2024_MicroelectronicsResearch|(NSTC, 2024, pp. 20, 26)]]

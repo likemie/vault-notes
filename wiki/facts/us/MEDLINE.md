@@ -10,7 +10,7 @@ subtype: program
 region: "us"
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 11
+fact_related_count: 12
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Literature Search]]"
   - "[[Metascience]]"
   - "[[Reliability]]"
+  - "[[Automaticity]]"
   - "[[Emergence]]"
   - "[[Causality]]"
   - "[[Philosophical Aesthetics]]"
@@ -45,7 +46,7 @@ related_arguments:
 confidence: high
 status: active
 created: "2026-11-03"
-updated: 2026-11-19
+updated: 2026-12-12
 ---
 
 > [!claim] 项目定位
@@ -86,7 +87,7 @@ updated: 2026-11-19
 > [!actor-grid] 实施协同矩阵
 > - **发起与资助方** 美国国家卫生研究院（NIH）与国家医学图书馆（NLM），负责政策规划、财政预算支持与全球公共数据资源供给。
 > - **学术质控委员会** 文献遴选技术审查委员会（LSTRC），由资深生物医学科学家与信息专家组成，负责制定准入标准与期刊严格遴选审查。
-> - **技术与标引团队** NLM 内部索引专家与自然语言处理工程团队，负责 MeSH 词表年度修订、实体词条标注以及自动化标引算法优化。
+> - **技术与标引团队** NLM 内部索引专家与自然语言处理工程团队，负责 MeSH 词表年度修订、实体词条标注以及[[Automaticity|自动化]]标引算法优化。
 > - **全球科研受众** 全球生物医学学者、临床医生、政策决策者及科学学实证研究人员，既是数据库的终端使用者，也是文献实证证据的生产者。
 
 > [!pathways] 实施路径与管理

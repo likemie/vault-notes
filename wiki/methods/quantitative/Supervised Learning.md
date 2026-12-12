@@ -9,7 +9,7 @@ summary: "依据包含已知输入特征向量与对应目标标签的训练数�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 15
+method_related_count: 16
 method_related_level: 1
 method_related_stars: "⭐"
 method_related_color: "#dcfce7"
@@ -27,6 +27,7 @@ related_concepts:
   - "[[Construct Validity]]"
   - "[[Algorithmic Bias]]"
   - "[[Variable]]"
+  - "[[Automaticity]]"
   - "[[Causality]]"
   - "[[Paradigm]]"
   - "[[Document]]"
@@ -46,7 +47,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-02
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 ---
@@ -77,7 +78,7 @@ updated: 2026-11-11
 > [!method-stack] 方法层级
 > - **上位方法** 机器学习（Machine Learning）、经验风险最小化（Empirical Risk Minimization）。
 > - **前置步骤** 特征工程、数据清洗、缺失值填补、标签平衡化采样。
-> - **下游应用** 蛋白质折叠预测（[[AlphaFold]]）、论著叙述复现性预测、自动化医学病理筛查。
+> - **下游应用** 蛋白质折叠预测（[[AlphaFold]]）、论著叙述复现性预测、[[Automaticity|自动化]]医学病理筛查。
 
 > [!dev-timeline] 方法演变
 > - **1950s–1980s — 线性判别与反向传播奠基** 感知机模型提出，随后反向传播算法（Backpropagation）解决多层网络梯度求解问题。

@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: "us"
 person_region: "us"
-person_related_count: 27
+person_related_count: 28
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Control of Variables Strategy]]"
   - "[[Inquiry-Based Learning]]"
   - "[[Scaffolding]]"
+  - "[[Automaticity]]"
   - "[[Direct Instruction]]"
   - "[[Scientific Literacy]]"
   - "[[Business as Usual]]"
@@ -60,7 +61,7 @@ related_persons:
 confidence: high
 status: active
 created: 2026-09-21
-updated: 2026-12-08
+updated: 2026-12-12
 ---
 
 ---
@@ -93,7 +94,7 @@ updated: 2026-12-08
 >   - **代表著作** *Computers, Teachers, Peers: Science Learning in the City of the Future* (2000, 与 P. Hsi 合著).
 > - **2000 年代 — [[Knowledge Integration\|知识整合框架]]与 WISE 课程实验全盛期** 提出学习者拥有庞大的直觉观念库，科学教学的核心在于引导观点引出、增加科学规范概念、建立标准以辨析矛盾，最终达成知识整合。
 >   - **代表著作** *Science inquiry in the technology-enhanced learning classroom* (2006, Linn et al., 涵盖 8,000+ 人实证); *Scaffolded Inquiry in Science: Supporting Knowledge Integration* (2009, 与 J. D. Slotta 合著).
-> - **2010 年代至今 — 自动化自适应评价与促进 [[STEM Education\|STEM]] 教育公平** 深度整合 NLP 技术与教师实时看板，研发秒级诊断支架，专注于帮助学业落后群体与英语学习者（ELL）攻关高阶科学概念。
+> - **2010 年代至今 — [[Automaticity|自动化]]自适应评价与促进 [[STEM Education\|STEM]] 教育公平** 深度整合 NLP 技术与教师实时看板，研发秒级诊断支架，专注于帮助学业落后群体与英语学习者（ELL）攻关高阶科学概念。
 >   - **代表著作** *Automated guidance helps students improve their science inquiry* (2015, 元分析, 与 L. F. Gerard 等合著); *Computer-based scaffolding in [[STEM Education]]* (2022).
 
 ---

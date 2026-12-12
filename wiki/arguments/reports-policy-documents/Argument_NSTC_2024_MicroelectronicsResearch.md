@@ -41,6 +41,7 @@ related_concepts:
   - "[[STEM Education]]"
   - "[[Electronic Design Automation]]"
   - "[[Von Neumann Architecture]]"
+  - "[[Automaticity]]"
   - "[[Digital Twin in Manufacturing]]"
   - "[[Megascience Installations]]"
   - "[[Multi-Project Wafer]]"
@@ -96,14 +97,14 @@ sources:
 part_of:
 status: active
 created: 2026-10-10
-updated: 2026-12-08
+updated: 2026-12-12
 subtype: report
 publication_type: report
 title: "Argument_NSTC_2024_MicroelectronicsResearch"
 argument_key: "Argument_NSTC_2024_MicroelectronicsResearch"
 argument_display_title: "National strategy on microelectronics research (as amended April 2025)"
 argument_kind: "report"
-argument_related_count: 65
+argument_related_count: 66
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -232,7 +233,7 @@ publisher: "Executive Office of the President of the United States"
 
 > [!feature] 异构集成与硬件安全重点举措
 > - **[[Heterogeneous Integration|三维异构集成]]与先进封装（Heterogeneous Integration, 1.4）** 推进模块化芯粒（Chiplets）标准、微凸点与混合键合工艺、多物理场散热技术及无损检测计量方法，把不同工艺节点制造的数字逻辑、射频和存储芯片高效堆叠集成。（pp. 17–18）
-> - **全栈内生[[Hardware Security|硬件安全]]（Hardware Security, 1.5）** 将防篡改与完整性作为[[Co-Design|协同设计]]的核心要求，在芯片前端设计中嵌入硬件信任根（RoT）、物理不可克隆函数（PUF）与自动化安全扫描算法，确保在复杂的供应链环境下芯片依然可信。（pp. 18–19）
+> - **全栈内生[[Hardware Security|硬件安全]]（Hardware Security, 1.5）** 将防篡改与完整性作为[[Co-Design|协同设计]]的核心要求，在芯片前端设计中嵌入硬件信任根（RoT）、物理不可克隆函数（PUF）与[[Automaticity|自动化]]安全扫描算法，确保在复杂的供应链环境下芯片依然可信。（pp. 18–19）
 > - **绿色制造与工艺数字孪生（Sustainable Manufacturing & Metrology, 1.6）** 研发替代全氟/多氟烷基物质（PFAS）的环保化学试剂，推进[[Digital Twin in Manufacturing|半导体制造数字孪生]]（Digital Twin in Manufacturing）与全厂虚拟化建模，结合原位计量加速工艺流收敛并降低制造环境足迹。（pp. 19–20）
 
 > [!frames-ref] 目标一前沿技术突破六大任务

@@ -10,7 +10,7 @@ aliases:
 summary: "行动者网络理论与后结构主义哲学的核心概念，指异质性的人类与非人类行动者（符号、文本、技术、法律与耐用客体）在动态关联中临时聚合形成的社会-物质网络。它打破结构先验论与本质主义，强调关系物质性、耐用材料的秩序化策略、转译过程与黑箱化，并在断裂与重构中展现权力的生成性。"
 type: concept
 domain: "comparative-education"
-related_count: 55
+related_count: 59
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -35,6 +35,7 @@ related_concepts:
   - "[[Venture Philanthropy]]"
   - "[[Knowledge Production]]"
   - "[[Interactive Whiteboards]]"
+  - "[[Automaticity]]"
   - "[[Data Infrastructure]]"
   - "[[Topological Spatialisation]]"
   - "[[Rescaling]]"
@@ -53,6 +54,7 @@ related_theories:
   - "[[Actor-Network Theory]]"
   - "[[Path Dependence]]"
   - "[[Governing at a Distance]]"
+  - "[[Beyond-Human Spatialities]]"
 related_methods:
   - "[[Randomised Controlled Trials]]"
   - "[[Item Response Theory]]"
@@ -64,6 +66,7 @@ related_persons:
 related_facts:
   - "[[Australian Education Research Organisation]]"
   - "[[Social Ventures Australia]]"
+  - "[[McKinsey & Company]]"
   - "[[Institute for Educational Quality Improvement]]"
   - "[[Vergleichsarbeiten]]"
   - "[[Australian Schools Plus]]"
@@ -80,10 +83,11 @@ related_arguments:
   - "[[Argument_Hartong_2018_GSE]]"
   - "[[Argument_Rowe_2023_ECNUROE]]"
   - "[[Argument_Volmari_2025_CE]]"
+  - "[[Argument_Beech_2025_CE]]"
 confidence: high
 status: stable
 created: 2026-06-07
-updated: 2026-12-09
+updated: 2026-12-12
 ---
 
 ---
@@ -154,7 +158,7 @@ updated: 2026-12-09
 > **技术中立性假象与隐形权力部署** 剖析微观课堂技术或宏观中介机构如何借助装配的“互客体性”与客观科学表象，规避公共民主审议与监管。
 
 > [!claim] [[Bruno Latour\|Latour, B.]]; [[Jason Beech\|Beech, J.]]; Rowe, E.
-> **互客体性遮蔽与非公立权力跨界穿透** 布鲁诺·拉图尔（Bruno Latour）强调，社会的生产离不开客体构成的编译网络，即互客体性（interobjectivity）。在微观教育层面，阿根廷国家数字教育项目虽然在法律上明文禁止教育商品化，但通过免费电脑的物理配送，英特尔芯片、微软操作系统及海外软件协议构成的微观装配直接嵌入课堂，在日常教学中实现了跨国资本的技术规制（[[Argument_Beech_2015_GSE\|Beech & Artopoulos, 2015]]）。在宏观政策层面，AERO 对外通过[[Randomised Controlled Trials\|随机对照试验]]（Randomised Controlled Trial, RCT）与证据量规等技术仪器标榜科学与去政治化，然而其底层装配深嵌于[[Social Ventures Australia\|澳大利亚社会创投]]（SVA）与麦肯锡系[[Venture Philanthropy\|风险慈善]]网络之中；装配通过《公司法》赋予的 18 个月财务保密豁免及立法特许商业分包，使非公立金融资本跨界渗透国家[[Knowledge Production\|知识生产]]标准，彻底架空了民主问责机制。[[Argument_Beech_2015_GSE\|(Beech & Artopoulos, 2015, p. 11)]]; [[Argument_Rowe_2022_IJER\|(Rowe, 2022, pp. 5, 10–11)]]; Latour (2002, p. 240)
+> **互客体性遮蔽与非公立权力跨界穿透** 布鲁诺·拉图尔（Bruno Latour）强调，社会的生产离不开客体构成的编译网络，即互客体性（interobjectivity）。在微观教育层面，阿根廷国家数字教育项目虽然在法律上明文禁止教育商品化，但通过免费电脑的物理配送，英特尔芯片、微软操作系统及海外软件协议构成的微观装配直接嵌入课堂，在日常教学中实现了跨国资本的技术规制（[[Argument_Beech_2015_GSE\|Beech & Artopoulos, 2015]]）。在宏观政策层面，AERO 对外通过[[Randomised Controlled Trials\|随机对照试验]]（Randomised Controlled Trial, RCT）与证据量规等技术仪器标榜科学与去政治化，然而其底层装配深嵌于[[Social Ventures Australia\|澳大利亚社会创投]]（SVA）与[[McKinsey & Company|麦肯锡]]系[[Venture Philanthropy\|风险慈善]]网络之中；装配通过《公司法》赋予的 18 个月财务保密豁免及立法特许商业分包，使非公立金融资本跨界渗透国家[[Knowledge Production\|知识生产]]标准，彻底架空了民主问责机制。[[Argument_Beech_2015_GSE\|(Beech & Artopoulos, 2015, p. 11)]]; [[Argument_Rowe_2022_IJER\|(Rowe, 2022, pp. 5, 10–11)]]; Latour (2002, p. 240)
 
 ---
 
@@ -162,7 +166,7 @@ updated: 2026-12-09
 > **异质连接的脆弱性与偶发性断裂** 探讨维系社会-物质装配的脆弱平衡，以及非人类构件受损时对整体权力和知识网络的反噬。
 
 > [!claim] Callon, M.; Fenwick, T.
-> **非人类节点失灵与装配解组** 组装的稳固性完全依赖于转译链条中各异质节点持续不断的作用力平衡。在课堂情境中，一本教科书或一块[[Interactive Whiteboards|交互式白板]]连接着出版商、课程专家、采购部门、电源与软件开发商；当白板断电、网络崩溃或教科书被替换时，原本高度自动化的教学秩序瞬间崩溃，迫使行动者正视非人类客体的存在（Fenwick & Edwards, 2010）。在政策生态中，当新成立实体的企业法律资质、董事交叉任职或免税避税数据被调查性研究与信息公开申请所穿透时，由中立修辞构筑的“客观证据中介”黑箱随即被打破，重新转化为各方政治与学术博弈的争议前沿。[[Argument_Beech_2015_GSE\|(Beech & Artopoulos, 2015, p. 8)]]; [[Argument_Rowe_2022_IJER\|(Rowe, 2022, pp. 4, 11)]]
+> **非人类节点失灵与装配解组** 组装的稳固性完全依赖于转译链条中各异质节点持续不断的作用力平衡。在课堂情境中，一本教科书或一块[[Interactive Whiteboards|交互式白板]]连接着出版商、课程专家、采购部门、电源与软件开发商；当白板断电、网络崩溃或教科书被替换时，原本高度[[Automaticity|自动化]]的教学秩序瞬间崩溃，迫使行动者正视非人类客体的存在（Fenwick & Edwards, 2010）。在政策生态中，当新成立实体的企业法律资质、董事交叉任职或免税避税数据被调查性研究与信息公开申请所穿透时，由中立修辞构筑的“客观证据中介”黑箱随即被打破，重新转化为各方政治与学术博弈的争议前沿。[[Argument_Beech_2015_GSE\|(Beech & Artopoulos, 2015, p. 8)]]; [[Argument_Rowe_2022_IJER\|(Rowe, 2022, pp. 4, 11)]]
 
 ---
 

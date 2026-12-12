@@ -6,7 +6,7 @@ aliases:
 summary: "数字平台与人工智能驱动的新型自动化思维基础设施，通过将人类价值、语言与实践同数据基础设施及算法决策相结合，改变教育政策的制定方式并促成合成治理。"
 type: concept
 domain: "comparative-education"
-related_count: 10
+related_count: 16
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -16,39 +16,45 @@ tags:
   - theme/artificial-intelligence
   - theme/infrastructure
 related_concepts:
-  - "[[Synthetic Governance]]"
-  - "[[Data Infrastructure]]"
   - "[[Epistemic Infrastructure]]"
   - "[[Generative Artificial Intelligence]]"
-  - "[[Datafication of Education]]"
+  - "[[Automaticity]]"
+  - "[[Educational Space]]"
+  - "[[Data Infrastructure]]"
+  - "[[Synthetic Governance]]"
+  - "[[Bureaucracy]]"
+  - "[[Man-Computer Symbiosis]]"
   - "[[Topological Spatialisation]]"
+  - "[[Governing by Numbers]]"
+  - "[[Datafication of Education]]"
 related_theories:
-  - "[[Social Topology]]"
   - "[[Beyond-Human Spatialities]]"
+  - "[[Social Topology]]"
 related_methods: []
 related_instruments: []
 related_persons:
   - "[[Sam Sellar]]"
+  - "[[Kalervo N. Gulson]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Beech_2025_CE]]"
 confidence: medium
 status: draft
 created: 2026-12-09
-updated: 2026-12-09
+updated: 2026-12-12
 ---
 
 ---
 
 > [!def] Cognitive Infrastructures
-> 认知基础设施（Cognitive Infrastructures）由[[Sam Sellar|萨姆·塞拉]]（Sam Sellar）与卡勒布·古尔森（Kalervo N. Gulson）提出（Sellar & Gulson, 2021），指涉数字平台与人工智能（[[Generative Artificial Intelligence|Artificial Intelligence]]，AI）共同构成的新型社会-技术架构；该架构通过催生自动化思维（automated thinking），改变人类制定教育政策与开展治理决策的方式（转引自 [[Argument_Beech_2025_CE|Beech et al., 2025, p. 192]]）。
+> [[Epistemic Infrastructure|认知基础设施]]（Cognitive Infrastructures）由萨姆·塞拉（[[Sam Sellar]]）与[[Kalervo N. Gulson|卡勒布·古尔森]]（Kalervo N. Gulson）提出（Sellar & Gulson, 2021），指涉数字平台与人工智能（[[Generative Artificial Intelligence|Artificial Intelligence]]，AI）共同构成的新型社会-技术架构；该架构通过催生[[Automaticity|自动化]]思维（automated thinking），改变人类制定教育政策与开展治理决策的方式（转引自 [[Argument_Beech_2025_CE|Beech et al., 2025, p. 192]]）。
 >
-> 这一概念在教育治理的[[Beyond-Human Spatialities|超越人类空间性]]与[[Social Topology|社会拓扑]]分析中尤为关键：它连接了原本彼此分离的教育空间与营利性科技公司及其他治理行动者，并直接促成将人类价值、语言和实践同[[Data Infrastructure|数据基础设施]]及算法决策结合起来的[[Synthetic Governance|合成治理]]（Gulson et al., 2022，转引自 [[Argument_Beech_2025_CE|Beech et al., 2025, pp. 192–193]]）。
+> 这一概念在教育治理的超越人类空间性与社会拓扑分析中尤为关键：它连接了原本彼此分离的[[Educational Space|教育空间]]与营利性科技公司及其他治理行动者，并直接促成将人类价值、语言和实践同[[Data Infrastructure|数据基础设施]]及算法决策结合起来的[[Synthetic Governance|合成治理]]（Gulson et al., 2022，转引自 [[Argument_Beech_2025_CE|Beech et al., 2025, pp. 192–193]]）。
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 指向嵌入数字平台与人工智能算力之中、能够自动加工信息并参与政策判断的社会-技术思维架构。
-> - **用途** 帮助研究者识别商业科技公司与自动化算法如何作为非人类能动者介入教育决策，从而超越纯人类科层制视角。
-> - **边界** 区别于偏重指标标准与跨国验证网络的[[Epistemic Infrastructure|认识论基础设施]]，认知基础设施强调人工智能驱动的自动化计算与人机协同决策机制。
+> - **用途** 帮助研究者识别商业科技公司与自动化算法如何作为非人类能动者介入教育决策，从而超越纯人类[[Bureaucracy|科层制]]视角。
+> - **边界** 区别于偏重指标标准与跨国验证网络的[[Epistemic Infrastructure|认识论基础设施]]，认知基础设施强调人工智能驱动的自动化计算与[[Man-Computer Symbiosis|人机协同]]决策机制。
 
 > [!boundary]- 概念边界
 > - 不等于 [[Epistemic Infrastructure|认识论基础设施]] — 认识论基础设施侧重标准规程、指标体系与分类注册系统如何生产并验证跨国可比政策知识；认知基础设施聚焦数字平台与 AI 产生的自动化思维如何改写人类决策过程。
@@ -67,7 +73,7 @@ updated: 2026-12-09
 
 > [!feature] 核心要素
 > - **自动化思维生成** 数字平台与人工智能系统不仅存储或展示数据，更直接生成辅助乃至引导人类决策的自动化认知输出。[[Argument_Beech_2025_CE|(Beech et al., 2025, p. 192)]]
-> - **跨界行动者连接** 将分散的学校与教育行政空间同营利性教育科技公司及外部治理行动者连通，形成新型拓扑治理关系。
+> - **跨界行动者连接** 将分散的学校与教育行政空间同营利性教育科技公司及外部治理行动者连通，形成新型[[Topological Spatialisation|拓扑治理]]关系。
 > - **与合成治理衔接** 推动人类价值、语言及实践与数据基础设施和算法决策相互结合，共同构成[[Synthetic Governance|合成治理]]。[[Argument_Beech_2025_CE|(Beech et al., 2025, p. 193)]]
 
 ---
@@ -83,7 +89,7 @@ updated: 2026-12-09
 > [!dev-timeline] 概念演变
 > - **2021 — 概念提出** 塞拉与古尔森（Sellar & Gulson, 2021）明确提出“认知基础设施”概念，剖析数字平台与 AI 自动化思维对教育政策制定方式的改变。[[Argument_Beech_2025_CE|(Beech et al., 2025, p. 192)]]
 > - **2022 — 向合成治理延伸** 古尔森、塞拉与韦布（Gulson et al., 2022）进一步将其发展为“合成治理”框架，阐明人类价值、语言实践与算法基础设施的结合。[[Argument_Beech_2025_CE|(Beech et al., 2025, p. 193)]]
-> - **2025 — 纳入比较教育空间理论** 比奇等人将认知基础设施作为核心案例，论证基础设施视角对解释超越人类空间关系与数字治理权力的生产力。[[Argument_Beech_2025_CE|(Beech et al., 2025, pp. 192–193)]]
+> - **2025 — 纳入比较教育空间理论** 比奇等人将认知基础设施作为核心案例，论证基础设施视角对解释超越人类空间关系与[[Governing by Numbers|数字治理]]权力的生产力。[[Argument_Beech_2025_CE|(Beech et al., 2025, pp. 192–193)]]
 
 ---
 

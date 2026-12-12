@@ -10,9 +10,9 @@ aliases:
 summary: "近代世俗民族国家在打破宗教神权与宗族私权中确立的最高教育管辖权与视察责任，主张教育属神圣国家公共资源。20世纪末以来，国家教育主权面临超国家测评治理、WTO/GATS经贸协定、影子国家外包与认识论基础设施微观数据互操作性的多重重塑，并在多层网络治理中转型为跨国软法测评、元标准互联与国内改革合法化共同维系的权力共享行使机制。"
 type: concept
 domain: "comparative-education"
-related_count: 74
-related_level: 7
-related_stars: "💎💎⭐"
+related_count: 81
+related_level: 8
+related_stars: "💎💎⭐⭐"
 related_color: "#ddd6fe"
 tags:
   - theme/comparative-education
@@ -39,8 +39,11 @@ related_concepts:
   - "[[Competitiveness]]"
   - "[[Alienation]]"
   - "[[Nationalism]]"
+  - "[[Educational Space]]"
   - "[[New Public Management]]"
+  - "[[ASEAN Way]]"
   - "[[Epistemic Infrastructure]]"
+  - "[[Automaticity]]"
   - "[[Policy Borrowing]]"
   - "[[Enlightenment]]"
   - "[[Aggressive Intergovernmentalism]]"
@@ -50,6 +53,7 @@ related_concepts:
   - "[[Developmentalism]]"
   - "[[White Saviour Mentality]]"
   - "[[Dual School System]]"
+  - "[[Social Economy]]"
   - "[[Data Infrastructure]]"
   - "[[Academic Freedom]]"
   - "[[Technologies of Surveillance]]"
@@ -57,6 +61,7 @@ related_concepts:
 related_theories:
   - "[[Pluri-Scalar Governance]]"
   - "[[Human Capital Theory]]"
+  - "[[Multi-Level Governance]]"
   - "[[Panopticism]]"
   - "[[Developmental State]]"
 related_methods:
@@ -86,6 +91,8 @@ related_facts:
   - "[[OECD]]"
   - "[[EU]]"
   - "[[PISA]]"
+  - "[[Bologna Process]]"
+  - "[[ASEAN]]"
   - "[[European Commission]]"
   - "[[European Standards and Guidelines]]"
   - "[[European Quality Assurance Register for Higher Education]]"
@@ -105,7 +112,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-06
-updated: 2026-12-07
+updated: 2026-12-12
 ---
 
 ---
@@ -223,7 +230,7 @@ updated: 2026-12-07
 > **多层级主权张力与教育国家化分裂** 探讨欧洲联盟多层级治理架构中，国家教育主权如何在超国家层面受到成员国宪制壁垒的顽固防守，同时在次国家层面遭遇区域民族主义谋求独立国家体系的撕裂性争夺。
 
 > [!claim] [[José Luis García Garrido|García Garrido]], J. L.
-> **超国家防守与次国家割据的双重主权挤压** García Garrido 论证指出，在欧洲联盟多层级治理现实中，超国家联盟在教育事务上本质上不过是成员国教育体系的总和（none other than the sum of all its parts）。各成员国通过条约机制严密固守着对各自国民教育体系的排他性控制权，布鲁塞尔仅被允许开展弱化的软性协调。然而，在国家内部推行急剧分权的后发国家中，传统国家教育主权却面临来自次国家层面的实质性解体风险：地方激进民族主义政党谋求将自治领土同时升级为主权国家与独立民族（States and Nations at the same time），将拥有完全独立的区域教育体系（在最古老意义上的国家教育系统）视作确立完全国家主权的关键跳板。其结果使得国家教育主权陷入双重挤压：对外将欧洲标准异化为掩饰改革停滞的修辞盾牌，对内则在缺乏中央统筹的激进分权中，使得国家教育空间面临撕裂为 17 个平行独立系统的瓦解危机。[[Argument_Garcia_Garrido_2009_SpainEU|(García Garrido, 2009, pp. 321–322, 325–329)]]
+> **超国家防守与次国家割据的双重主权挤压** García Garrido 论证指出，在欧洲联盟多层级治理现实中，超国家联盟在教育事务上本质上不过是成员国教育体系的总和（none other than the sum of all its parts）。各成员国通过条约机制严密固守着对各自国民教育体系的排他性控制权，布鲁塞尔仅被允许开展弱化的软性协调。然而，在国家内部推行急剧分权的后发国家中，传统国家教育主权却面临来自次国家层面的实质性解体风险：地方激进民族主义政党谋求将自治领土同时升级为主权国家与独立民族（States and Nations at the same time），将拥有完全独立的区域教育体系（在最古老意义上的国家教育系统）视作确立完全国家主权的关键跳板。其结果使得国家教育主权陷入双重挤压：对外将欧洲标准异化为掩饰改革停滞的修辞盾牌，对内则在缺乏中央统筹的激进分权中，使得国家[[Educational Space|教育空间]]面临撕裂为 17 个平行独立系统的瓦解危机。[[Argument_Garcia_Garrido_2009_SpainEU|(García Garrido, 2009, pp. 321–322, 325–329)]]
 
 ---
 
@@ -231,13 +238,13 @@ updated: 2026-12-07
 > **多层[[Network Governance|网络治理]]、主权权力共享与国内政策合法化** 阐明全球化如何改变主权权力的运作条件，揭示国家如何通过参与跨国多边治理将外部量化测评转用为推动国内改革的合法化工具。
 
 > [!claim] [[David Held|Held, D.]] and McGrew, A. (2005)
-> **多层治理中主权向权力共享行使模式的转型** 戴维·赫尔德（David Held）与安东尼·麦克格鲁（Anthony McGrew）在主权理论中论证指出，全球化并不必然意味着主权民族国家的终结或消亡；相反，全球化深刻重塑了主权权力得以行使的制度条件。在日益密集的跨国[[Policy Network|政策网络]]中，传统排他性的国家主权正在转型为一种跨越超国家、国家与次国家层面的“权力共享行使”（a shared exercise of power）。国家教育部门通过制度化参与跨国多边组织，共同商定教育政策框架与绩效评估基准，从而在多层级治理体系中维系其权威与施政有效性。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, pp. 443–444)]]；引自 Held & McGrew (2005:11)
+> **[[Multi-Level Governance|多层治理]]中主权向权力共享行使模式的转型** 戴维·赫尔德（David Held）与安东尼·麦克格鲁（Anthony McGrew）在主权理论中论证指出，全球化并不必然意味着主权民族国家的终结或消亡；相反，全球化深刻重塑了主权权力得以行使的制度条件。在日益密集的跨国[[Policy Network|政策网络]]中，传统排他性的国家主权正在转型为一种跨越超国家、国家与次国家层面的“权力共享行使”（a shared exercise of power）。国家教育部门通过制度化参与跨国多边组织，共同商定教育政策框架与绩效评估基准，从而在多层级治理体系中维系其权威与施政有效性。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, pp. 443–444)]]；引自 Held & McGrew (2005:11)
 
 > [!claim] [[Fazal Rizvi|Rizvi, F.]] and [[Bob Lingard|Lingard, B.]]
 > **外部软法测评作为推进国内教育改革的战略性合法化工具** 法扎尔·里兹维（Fazal Rizvi）与鲍勃·灵格德（Bob Lingard）深入剖析经合组织（OECD）的多边治理机制指出，OECD 既无条约制定权亦无法律制裁手段，完全依靠无约束力的“软法”（soft law）、[[Peer Debriefing|同行审议]]与跨国数据比较施展权威；主权国家之所以高度重视并主动对接这些国际测评，是因为国内政策精英往往将 OECD 指标与 PISA 国际排位作为战略性合法化工具（legitimation tool）。当政府试图推行削减公共开支、重塑课程标准或推行[[New Public Management|新公共管理]]问责等具有政治争议的改革时，通过援引外部“权威客观”的国际排位与落后危机，能够有效绕过或压制国内工会与利益团体的阻力；然而，这种对跨国工具的主动借助，在实质上将本国教育主权决策深度锚定于全球经济竞争与人力资本逻辑之中，构成了国家教育主权内涵与行使方式的根本转型。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, pp. 443–444, 447)]]
 
 > [!claim] [[Argument_Dang_2017_ORE|Dang (2017)]]
-> **东盟方式对国家教育主权的自愿协商保护** 邓氏清（Thi Thanh Dang）考察东南亚高等教育区域治理指出，与欧洲博洛尼亚进程中担忧“协调”削弱国家自主权、导致超国家集权统编不同，东盟各国在推进区域高等教育趋同（Harmonisation）中严格坚持“东盟方式”（ASEAN Way）。通过不具法律拘束力的自愿参与、协商一致与非正式多边网络，东盟在推进区域质保与学分互认的同时，坚决维护各成员国的国家教育主权，承认各国办学体制与发展起点的多样性，形成了一种以主权完整为前提的多边网络化协调模式。[[Argument_Dang_2017_ORE|(Dang, 2017, pp. 6–9)]]
+> **[[ASEAN Way|东盟方式]]对国家教育主权的自愿协商保护** 邓氏清（Thi Thanh Dang）考察东南亚高等教育区域治理指出，与欧洲[[Bologna Process|博洛尼亚进程]]中担忧“协调”削弱国家自主权、导致超国家集权统编不同，[[ASEAN|东盟]]各国在推进区域高等教育趋同（Harmonisation）中严格坚持“东盟方式”（ASEAN Way）。通过不具法律拘束力的自愿参与、协商一致与非正式多边网络，东盟在推进区域质保与学分互认的同时，坚决维护各成员国的国家教育主权，承认各国办学体制与发展起点的多样性，形成了一种以主权完整为前提的多边网络化协调模式。[[Argument_Dang_2017_ORE|(Dang, 2017, pp. 6–9)]]
 
 ---
 
@@ -245,7 +252,7 @@ updated: 2026-12-07
 > **认识论基础设施对主权边界的技术重塑** 阐明超国家机构如何在面临严格宪制限制（如欧盟条约第 165 条禁止法规协调）的情境下，依托元标准、第三方独立注册与微观数据互操作性，绕过正面主权碰撞，重构高等教育跨国流动与资质认定的实质管辖权。
 
 > [!claim] Grek, S. & Russell, I. (2024)
-> **认识论基础设施绕开条约限制并重构国家教育主权实质** 索蒂里亚·格雷克与伊恩·拉塞尔论证指出，在欧洲高等教育区治理中，面对《欧洲联盟运作条约》第 165 条禁止法规协调以及成员国对教育主权的严格防守，[[European Commission|欧盟委员会]]绕开正面修约以谋求硬法管辖权的路径，转向通过系统资助与技术建构“[[Epistemic Infrastructure|认识论基础设施]]”推进深层治理渗透。通过推动制定《[[European Standards and Guidelines|欧洲高等教育区质量保障标准与准则]]》（ESG）、建立独立法定实体[[European Quality Assurance Register for Higher Education|欧洲高等教育质量保障注册局]]（EQAR），并开发外部质保结果数据库（[[Database of External Quality Assurance Results|DEQAR]]）与[[European Tertiary Education Register|欧洲高等教育机构注册库]]（ETER），超国家治理将原本依赖双边外交或国家法定互认的文凭审查，下沉转化为由微观数据库直连驱动的自动化免检互认。这种技术化规避了高层政治关于国家教育主权的敏感争议，使传统排他性的领土主权壁垒在底层数据互联与通用元规范面前被实质性重塑与穿透。[[Argument_Grek_2024_EERJ|(Grek & Russell, 2024)]]
+> **认识论基础设施绕开条约限制并重构国家教育主权实质** 索蒂里亚·格雷克与伊恩·拉塞尔论证指出，在欧洲高等教育区治理中，面对《欧洲联盟运作条约》第 165 条禁止法规协调以及成员国对教育主权的严格防守，[[European Commission|欧盟委员会]]绕开正面修约以谋求硬法管辖权的路径，转向通过系统资助与技术建构“[[Epistemic Infrastructure|认识论基础设施]]”推进深层治理渗透。通过推动制定《[[European Standards and Guidelines|欧洲高等教育区质量保障标准与准则]]》（ESG）、建立独立法定实体[[European Quality Assurance Register for Higher Education|欧洲高等教育质量保障注册局]]（EQAR），并开发外部质保结果数据库（[[Database of External Quality Assurance Results|DEQAR]]）与[[European Tertiary Education Register|欧洲高等教育机构注册库]]（ETER），超国家治理将原本依赖双边外交或国家法定互认的文凭审查，下沉转化为由微观数据库直连驱动的[[Automaticity|自动化]]免检互认。这种技术化规避了高层政治关于国家教育主权的敏感争议，使传统排他性的领土主权壁垒在底层数据互联与通用元规范面前被实质性重塑与穿透。[[Argument_Grek_2024_EERJ|(Grek & Russell, 2024)]]
 
 ---
 
@@ -289,7 +296,7 @@ updated: 2026-12-07
 >
 > > [!axis] 绝对主权独占 vs 跨国经贸穿透与[[Shadow State|影子国家]]外包
 > > - **新自由主义外包与自由贸易倡导方** 认为由市场竞争（[[World Trade Organization|WTO]]）和非政府组织（NGO）提供公共教育能克服国家官僚的腐败低效，提高资源配置灵活性。
-> > - **批判政治经济学与主权公共性维护视角（[[Argument_Arnove_2009_WorldSystems|Arnove, 2009]]; Kamat, 2004）** 警告去政治化的外包与经贸穿透直接摧毁了国家履行国民公民权与社会正义兜底的宪法责任，使第三部门退化为影子国家，导致公共教育主权名存实亡。[[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, pp. 111–112)]]
+> > - **批判政治经济学与主权公共性维护视角（[[Argument_Arnove_2009_WorldSystems|Arnove, 2009]]; Kamat, 2004）** 警告去政治化的外包与经贸穿透直接摧毁了国家履行国民公民权与社会正义兜底的宪法责任，使[[Social Economy|第三部门]]退化为影子国家，导致公共教育主权名存实亡。[[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, pp. 111–112)]]
 >
 > > [!axis] 白人救世主式干预 vs 受援国教育主权主体性
 > > - **发展主义干预立场（跨国机构主流）** 将受援国教育系统定性为深陷危机的无能客体，以全知施教者自居推行自上而下的技术方案与外部顾问建言后离去的代办模式。

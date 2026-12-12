@@ -9,10 +9,10 @@ aliases:
 summary: "经合组织在缺乏法定强制力与财政制裁的情形下，依托跨国大规模量化测评、人力资本话语与软法规制，将原本属于民族国家主权专属管辖的公共教育转变为服务于知识经济与经济竞争力的国际基准议程，驱动全球教育政策向其评价标尺与治理范式实质趋同的宏观历史演进过程"
 type: concept
 domain: "comparative-education"
-related_count: 57
-related_level: 5
-related_stars: "💎⭐⭐"
-related_color: "#fecdd3"
+related_count: 60
+related_level: 6
+related_stars: "💎💎"
+related_color: "#ddd6fe"
 tags:
   - concept/comparative-education
   - theme/global-governance
@@ -53,8 +53,10 @@ related_concepts:
   - "[[Reliability]]"
   - "[[Construct Validity]]"
   - "[[Positional Good]]"
+  - "[[Automaticity]]"
   - "[[Document]]"
   - "[[Causality]]"
+  - "[[Educational Space]]"
 related_theories:
   - "[[Human Capital Theory]]"
   - "[[Institutional Isomorphism]]"
@@ -74,6 +76,7 @@ related_facts:
   - "[[World Bank]]"
   - "[[National Education]]"
   - "[[International Indicators of Education Systems]]"
+  - "[[European Education]]"
   - "[[European Commission]]"
   - "[[Education at a Glance]]"
 related_arguments:
@@ -86,7 +89,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-22
-updated: 2026-11-19
+updated: 2026-12-12
 ---
 
 ---
@@ -156,7 +159,7 @@ updated: 2026-11-19
 > **不对称赋权与反对力量瓦解** 经合组织数据硬事实对国内体制产生影响，取决于其对国内政治力量对比的隐蔽重组。诉求与经合组织[[Human Capital Theory|人力资本]]与绩效问责导向一致的群体（如雇主联合会、财政与经济规划部门）获得了权威的客观实证支持；而传统抵制标准化测验与市场化改革的群体（如教师工会）由于缺乏对等量化数据而在公共辩论中丧失筹码，使政策制定者得以绕过议会审议僵局并强推结构重组。[[Argument_Niemann_Martens_2018_GSP|(Niemann & Martens, 2018, pp. 277–278)]]
 
 > [!claim] Grek
-> **数据治理驱动[[European Education Space|欧洲教育空间]]同构** 经合组织生产的比较数据成为欧洲教育网络日常运转的基础语言，[[European Commission|欧盟委员会]]与成员国政府借由 PISA 等工具推行软性[[Multilateral Surveillance|多边监督]]，促使欧洲各[[Heterogeneity|异质性]]教育传统在产出控制与问责治理上趋于一致。[[Argument_Grek_2009_JEdPolicy|(Grek, 2009, pp. 25–28)]]
+> **数据治理驱动[[European Education Space|欧洲教育空间]]同构** 经合组织生产的比较数据成为[[European Education|欧洲教育]]网络日常运转的基础语言，[[European Commission|欧盟委员会]]与成员国政府借由 PISA 等工具推行软性[[Multilateral Surveillance|多边监督]]，促使欧洲各[[Heterogeneity|异质性]]教育传统在产出控制与问责治理上趋于一致。[[Argument_Grek_2009_JEdPolicy|(Grek, 2009, pp. 25–28)]]
 
 ---
 
@@ -186,7 +189,7 @@ updated: 2026-11-19
 > > [!axis] [[Panopticism|全景敞视]]式数字监控与生存偶然性消解
 > > 哲学家与批判学者审视大规模量化测试对教育人文意蕴的侵蚀。
 > >
-> > - **拉森（[[Argument_Larsen_2019_EducSci|Larsen, 2019]]）** 批判经合组织倡导的测评构成了世俗化全景敞视机制，自动化度量消解了教育中的生存性开放度与偶然性空间。[[Argument_Larsen_2019_EducSci|(Larsen, 2019, p. 7)]]
+> > - **拉森（[[Argument_Larsen_2019_EducSci|Larsen, 2019]]）** 批判经合组织倡导的测评构成了世俗化全景敞视机制，[[Automaticity|自动化]]度量消解了教育中的生存性开放度与偶然性空间。[[Argument_Larsen_2019_EducSci|(Larsen, 2019, p. 7)]]
 
 > [!warning] 适用局限
 > 经合组织化概念主要适用于分析深度融入全球经济竞争与采纳西方绩效问责框架的体系；对于相对封闭、自给自足或坚持传统宗教教化导向的特殊教育系统，其解释力受到结构性限制。此外，经合组织化不等于各国内部政策实践的绝对同质化，各国的本土转译机制与政治过滤仍会催生多样化的制度变体。[[Argument_Niemann_Martens_2018_GSP|(Niemann & Martens, 2018, pp. 274–276)]]
@@ -209,4 +212,4 @@ updated: 2026-11-19
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Niemann_Martens_2018_GSP|Niemann and Martens (2018)]] — 提出并论证经合组织化概念，系统解析以硬事实施展软治理的运作机制与国内权力配置重构。
 > - [[Argument_Steiner-Khamsi_2024_CE|Steiner-Khamsi, Martens, et al. (2024)]] — 运用比较教育[[Epistemology|认识论]]剖析指标帝国运作，揭示经合组织如何将教育研究简化为量化[[Causality|因果推断]]并垄断全球议程。
-> - [[Argument_Grek_2009_JEdPolicy|Grek (2009)]] — 追踪 PISA 在欧洲的[[Governing by Numbers|数字治理]]效应，展现经合组织指标如何塑造欧洲教育空间与成员国政策。
+> - [[Argument_Grek_2009_JEdPolicy|Grek (2009)]] — 追踪 PISA 在欧洲的[[Governing by Numbers|数字治理]]效应，展现经合组织指标如何塑造欧洲[[Educational Space|教育空间]]与成员国政策。

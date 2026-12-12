@@ -9,7 +9,7 @@ subtype: program
 region: us
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 20
+fact_related_count: 21
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Self-Efficacy]]"
   - "[[Small Group Tuition]]"
   - "[[Evidence Standards]]"
+  - "[[Automaticity]]"
   - "[[Working Memory]]"
   - "[[Response to Proven Instruction]]"
 related_theories: []
@@ -54,7 +55,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-17
-updated: 2026-11-14
+updated: 2026-12-12
 ---
 
 ---
@@ -107,7 +108,7 @@ updated: 2026-11-14
 > [!finding-cards] 核心实证结论
 > - **显著的标准化因果学业[[Effect Size\|效应量]]** 在大规模[[Randomised Controlled Trials\|随机对照试验]]中，接受 Number Rockets 辅导的学生在 Woodcock-Johnson 测验与标准化数学运算测试上取得了平均 $+0.34$ 的因果效应量，达 [[Every Student Succeeds Act\|ESSA]] 强[[Evidence Standards\|证据标准]]。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, p. 28)]]
 > - **有效阻断后续数学失能标签** 追踪评估证实，干预组学生在升入二、三年级后被诊断为学习障碍（LD）并转介特教的比例比对照组下降了 60% 以上。
-> - **数学事实提取自动化的突破** 方案显著改善了学生的[[Working Memory\|工作记忆]]负荷分配，使儿童摆脱低效的逐个点数，实现基础加减法事实的自动直觉提取。
+> - **数学事实提取[[Automaticity|自动化]]的突破** 方案显著改善了学生的[[Working Memory\|工作记忆]]负荷分配，使儿童摆脱低效的逐个点数，实现基础加减法事实的自动直觉提取。
 
 > [!stat-cards]- 关键实证数据
 > - **+0.34** 随机对照试验测得的一年级数学综合标准化平均效应量（$ES$），获 ESSA Strong 强证据等级。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, p. 28)]]

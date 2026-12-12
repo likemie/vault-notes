@@ -9,7 +9,7 @@ aliases:
 summary: "在规模精简（5-10名学生、5-20分钟）的受控模拟情境中，依托单一技能分解、视听录像客观回放与‘备课-授课-评议-重教’迭代循环，支持教师开展高密度刻意练习与反思性诊断的临床师资培养模式。"
 type: concept
 domain: "teacher-education"
-related_count: 24
+related_count: 27
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -36,6 +36,7 @@ related_concepts:
   - "[[Reflexivity]]"
   - "[[Phronesis]]"
   - "[[Visible Learning]]"
+  - "[[Automaticity]]"
 related_theories:
   - "[[Behaviorism]]"
 related_methods:
@@ -51,10 +52,12 @@ related_facts: []
 related_arguments:
   - "[[Argument_Terhart_2011_JCS]]"
   - "[[Argument_Terhart_2014_HolyGrail]]"
+  - "[[Argument_Hattie_Hamilton_2018_Corwin]]"
+  - "[[Argument_Hattie_Hamilton_2020_AsGoodAsGold]]"
 confidence: high
 status: completed
 created: 2026-10-17
-updated: 2026-12-08
+updated: 2026-12-12
 ---
 
 ---
@@ -145,7 +148,7 @@ updated: 2026-12-08
 > > [!axis] [[Behaviorism|行为主义]]技能还原 vs 整体情境教学机智
 > > 争论焦点在于教学实践能否被原子化分解为单项技术动作并机械相加。
 > >
-> > - **技能训练学派（Allen & Ryan, 1969）** 认为复杂能力由基础技能组成，通过逐一精准[[Deliberate Practice|刻意练习]]才能实现自动化与专业化。
+> > - **技能训练学派（Allen & Ryan, 1969）** 认为复杂能力由基础技能组成，通过逐一精准[[Deliberate Practice|刻意练习]]才能实现[[Automaticity|自动化]]与专业化。
 > > - **情境教学论批判视角（[[Argument_Terhart_2011_JCS|Terhart, 2011]]; 德国教学论传统）** 批评过度模块化容易将教学矮化为僵硬的技术清单操作，忽视了真实课堂充满偶然性与复杂人际互动的德育陶冶本质。
 
 ---
@@ -153,7 +156,7 @@ updated: 2026-12-08
 > [!ma-table]- [[Meta-meta-analysis|二阶元分析]]结果
 > <span class="concept-meta-table-marker" aria-hidden="true"></span>
 >
-> | 综合来源 | 初级[[Meta-analysis|元分析]]数 | 初级研究数 | 样本规模 | 合并效应量 $d$ | 显著性 / [[Confidence Interval|置信区间]] | 结论定位 |
+> | 综合来源 | 初级[[Meta-analysis\|元分析]]数 | 初级研究数 | 样本规模 | 合并效应量 $d$ | 显著性 / [[Confidence Interval\|置信区间]] | 结论定位 |
 > |---|---|---|---|---|---|---|
 > | [[Argument_Terhart_2011_JCS\|Terhart (2011, p. 432, Table 2)]]; [[Argument_Terhart_2014_HolyGrail\|Terhart (2014, p. 19)]]; Hattie (2009) | 4 项元分析 | 65 项研究 | 4,213 名教师与学生 | 0.88 | 极高显著促进效应 | 教师所有实践影响因素排位第一名，远超 $d \ge 0.40$ 期望分水岭 |
 

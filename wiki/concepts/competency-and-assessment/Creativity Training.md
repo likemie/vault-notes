@@ -11,10 +11,10 @@ aliases:
 summary: "通过显性认知策略、启发式重构工具、建构主义探究环境与情境指导语，系统识别、激发与提升个体与群体创造潜能的教育教学干预方案。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 58
-related_level: 5
-related_stars: "💎⭐⭐"
-related_color: "#fecdd3"
+related_count: 62
+related_level: 6
+related_stars: "💎💎"
+related_color: "#ddd6fe"
 tags:
   - field/educational-psychology
   - theme/creativity
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Reflexivity]]"
   - "[[Open-Mindedness]]"
   - "[[Evidence Standards]]"
+  - "[[Learning Strategies]]"
   - "[[SCAMPER]]"
   - "[[Constructivist Paradigm]]"
   - "[[Inquiry-Based Learning]]"
@@ -45,10 +46,13 @@ related_concepts:
   - "[[Problem Finding]]"
   - "[[Lateral Thinking]]"
   - "[[Metacognition]]"
+  - "[[Cognitive Activation]]"
   - "[[Brainstorming]]"
   - "[[Structured Teaching]]"
+  - "[[Automaticity]]"
   - "[[Incubation]]"
   - "[[Scaffolding]]"
+  - "[[Instructional Design]]"
   - "[[Variable]]"
   - "[[Habituation]]"
   - "[[Task Structure]]"
@@ -88,11 +92,11 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-08-24
-updated: 2026-12-07
+updated: 2026-12-12
 ---
 
 > [!def] Creativity Training
-> [[Creativity\|创造力]]训练（Creativity Training）指通过显性讲授认知启发式策略、提供结构化[[Problem Solving\|问题解决]]模型、创设探究性教学情境及运用即时任务指导语，系统识别、激发并提升学习者[[Creativity\|创造潜能]]（Creative Potential）与显性创造表现的教育教学干预方案（Scott et al., 2004; [[Argument_Runco_2026_CRJ\|Runco et al., 2026, pp. 6–8]]）。在教育心理学与教学论中，创造力训练确立了创造潜能的教育可塑性（Educational Malleability），打破了将创造力视为少数[[Genius|天才]]专属特权或神秘不可测灵感的宿命论偏见。[[Argument_Guo_2025_TSC\|(Guo et al., 2025, pp. 1–3)]]
+> [[Creativity\|创造力]]训练（Creativity Training）指通过显性讲授认知启发式策略、提供结构化[[Problem Solving\|问题解决]]模型、创设探究性教学情境及运用即时任务指导语，系统识别、激发并提升学习者[[Creativity\|创造潜能]]（Creative Potential）与显性创造表现的教育教学干预方案（Scott et al., 2004; [[Argument_Runco_2026_CRJ\|Runco et al., 2026, pp. 6–8]]）。在教育心理学与教学论中，创造力训练确立了创造潜能的教育可塑性（Educational Malleability），打破了将创造力视为少数天才专属特权或神秘不可测灵感的宿命论偏见。[[Argument_Guo_2025_TSC\|(Guo et al., 2025, pp. 1–3)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 指向可教学、可干预的创造性认知加工技能、问题重构策略与外认知支持环境。
@@ -125,7 +129,7 @@ updated: 2026-12-07
 ---
 
 > [!taxonomy] [[Creativity\|创造力]]干预与教育教学的五大核心[[Paradigm\|范式]]
-> - **结构化认知训练课程** 显性讲授系统化认知策略与思维工具（如[[Creative Problem Solving\|创造性问题解决模型]] CPS $d = 0.74$、普渡创造性思维计划 PCTP $d = 0.63$、[[SCAMPER]] 创新思维技法）。
+> - **结构化认知训练课程** 显性讲授系统化[[Learning Strategies|认知策略]]与思维工具（如[[Creative Problem Solving\|创造性问题解决模型]] CPS $d = 0.74$、普渡创造性思维计划 PCTP $d = 0.63$、[[SCAMPER]] 创新思维技法）。
 > - **[[Constructivist Paradigm\|建构主义]]探究教学模式** 深度整合于学科与跨学科真实问题中的[[Inquiry-Based Learning\|探究式学习]]（如问题驱动教学法 PBL $g = 0.87$、跨学科 STEAM 整合教学 $g = 0.76$、协作探究 $g = 0.72$）。
 > - **任务框架与认知指导语操纵** 在任务施测时通过显性目标定向即时激活高水平构想生成（如显式独创性指导语 $g = 0.53$、多维量规预告）。
 > - **言语符号[[Externalization\|外化]]与思维可视化** 依托口头叙述、戏剧即兴与言语概念重组（言语训练 $g = 0.998$），以及[[Concept Mapping\|概念图]]和[[Mind Mapping\|思维导图]]（$g = 0.65$）激活远距离语义联想。
@@ -202,7 +206,7 @@ updated: 2026-12-07
 >
 > 1. **言语训练与即时口头外化（Verbal Training & Oral Ideation）**
 >    - **认知机制** 依托另类用途测验（AUT）与口头叙事演练，要求学生在短时间内将发散意象快速编码为语言符号，通过即时言语反馈打破评价顾虑并激活远距离语义网络；
->    - **实证效应** [[Argument_Guo_2025_TSC\|Guo et al. (2025)]] [[Three-Level Meta-Analysis\|多层元分析]]显示言语训练在所有干预方式中效应量居首（**$g = 0.998$**，95% CI $[0.437, 1.560]$），展现出极强的认知激活优势。
+>    - **实证效应** [[Argument_Guo_2025_TSC\|Guo et al. (2025)]] [[Three-Level Meta-Analysis\|多层元分析]]显示言语训练在所有干预方式中效应量居首（**$g = 0.998$**，95% CI $[0.437, 1.560]$），展现出极强的[[Cognitive Activation|认知激活]]优势。
 > 2. **电子[[Brainstorming\|头脑风暴]]系统（Electronic Brainstorming, EBS）**
 >    - **解决痛点** 消除传统头脑风暴中的“评价顾虑（Evaluation Apprehension）”与“生产力阻塞（Production Blocking，即他人发言时自己无法记录思考）”；
 >    - **实证效应** DeRosa et al. (2007) 元分析（$k = 39$）表明，在 8 人以上的大群体中，电子头脑风暴在观念产出数量上优于面对面头脑风暴（**$d = 0.44$**），在观念质量上达到 **$d = 0.38$**。
@@ -218,7 +222,7 @@ updated: 2026-12-07
 > 此类干预关注非认知心理状态对创造性加工的深层调制，通过拓展注意广度、降低情绪焦虑与安排潜意识酝酿，为顿悟创造提供生理与心理温床（Lebuda, Zabelina & Karwowski, 2016; Sio & Ormerod, 2009; [[Argument_Guo_2025_TSC\|Guo et al., 2025]]）。
 >
 > 1. **正念冥想与开放监控训练（Mindfulness & Open Monitoring Meditation）**
->    - **认知机制** 训练非评判性的当下觉察，降低自动化习惯反应与心理僵化，扩大对边缘感知线索的接收广度；
+>    - **认知机制** 训练非评判性的当下觉察，降低[[Automaticity|自动化]]习惯反应与心理僵化，扩大对边缘感知线索的接收广度；
 >    - **实证效应** Lebuda et al. (2016) 元分析（$k = 20$）报告正念与创造力的相关效应量为 **$r = 0.22$**（95% 置信区间 $[0.16, 0.28]$），其中开放监控冥想的关联效应高达 **$r = 0.28$**。
 > 2. **教育戏剧与角色扮演（Educational Drama & Role-Playing）**
 >    - **具身机制** 通过身心具身模拟与戏剧冲突体验，强化共情与复杂社会情境下的视角转换能力；
@@ -253,7 +257,7 @@ updated: 2026-12-07
 ---
 
 > [!concept-proposition] 命题一｜[[Creativity|创造潜能]]具有高度的教育可塑性且专门教学干预在各类影响因素中效应最强
-> **[[Creativity\|创造力]]的教育可塑性与干预效能** 探讨创造力究竟是不可改变的天赋特质，还是能够通过系统教学设计与认知训练获得显著提升的心理潜能。
+> **[[Creativity\|创造力]]的教育可塑性与干预效能** 探讨创造力究竟是不可改变的天赋特质，还是能够通过系统[[Instructional Design|教学设计]]与认知训练获得显著提升的心理潜能。
 
 > [!claim] Runco et al.
 > **教育干预在各类相关因素中效应最大** [[Meta-meta-analysis\|二阶元分析]]表明，在各类与创造力相关的因素中，专门的教育教学干预与创造力呈现出最大的关联[[Effect Size\|效应量]]（$r = 0.20$, 95% [[Confidence Interval\|置信区间]] $[0.10, 0.29]$），显著超越认知相关因素（$r = 0.12$）、外认知人格动机因素（$r = 0.14$）以及人口学背景[[Variable\|变量]]（$r = 0.07$），有力证实了人类创造潜能对教育干预的高度响应性。[[Argument_Runco_2026_CRJ\|(Runco et al., 2026, pp. 6–8)]]

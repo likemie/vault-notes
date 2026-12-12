@@ -8,7 +8,7 @@ aliases:
 summary: "系统整合高等教育全生命周期人工智能应用的四维分类理论框架，将 AI 划分为画像与预测、评估与评定、自适应系统与个性化、智能导学系统四大核心教学与管理领域"
 type: theory
 theory_field: "higher-education"
-theory_related_count: 10
+theory_related_count: 12
 theory_related_level: 1
 theory_related_stars: "⭐"
 theory_related_color: "#dbeafe"
@@ -17,6 +17,7 @@ tags:
   - theme/ai-in-education
   - level/higher-education
 related_concepts:
+  - "[[Automaticity]]"
   - "[[Learning Analytics]]"
   - "[[IB Learner Profile]]"
   - "[[Dialogue in Education]]"
@@ -26,6 +27,7 @@ related_theories: []
 related_methods:
   - "[[Analytic Framework]]"
   - "[[Time Series Design]]"
+  - "[[Knowledge Tracing]]"
   - "[[Meta-analysis]]"
 related_instruments: []
 related_persons:
@@ -36,7 +38,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-08-25
-updated: 2026-10-22
+updated: 2026-12-12
 ---
 
 ---
@@ -57,7 +59,7 @@ updated: 2026-10-22
 > | 构件 | 类型 | 在理论中的功能 |
 > |:-----|:-----|:--------------|
 > | **学习者画像与学业预测** | 机制 | 汇聚多源学习行为数据，建立早期预警、选拔录取与学业辍学风险预测模型。 |
-> | **智能评估与自动化评定** | 机制 | 运用自然语言处理与机器学习算法实现自动作文评分（AES）、程序代码测试与形成性即时反馈。 |
+> | **智能评估与[[Automaticity\|自动化]]评定** | 机制 | 运用自然语言处理与机器学习算法实现自动作文评分（AES）、程序代码测试与形成性即时反馈。 |
 > | **自适应系统与个性化** | 机制 | 动态追踪学习者知识状态，规划自适应学习路径并个性化推送适切难度的学习材料。 |
 > | **智能导学系统（[[Time Series Design\|ITS]]）** | 机制 | 依托领域专家模型、学生认知模型与教学策略模型，模拟人类导师提供细粒度分步支架与认知干预。 |
 
@@ -76,7 +78,7 @@ updated: 2026-10-22
 > > |---|---|---|---|
 > > | **画像与预测（Profiling & Prediction）** | [[Learning Analytics\|学习分析]]、监督分类算法、深度神经网络 | 预测学生期末成绩、识别学业困难学生、动态生成[[IB Learner Profile\|学习者特征]]雷达图 | 早期预警仪表板、辍学预测系统 |
 > > | **评估与评定（Assessment & Evaluation）** | 自然语言处理（NLP）、自动文本分析、机器学习评分 | 主观题自动批改、写作语法与篇章逻辑诊断、口语发音评测与即时反馈 | AES 写作评估系统、智能口语测验系统 |
-> > | **自适应系统与个性化（Adaptive Systems）** | 知识空间理论、协同过滤、贝叶斯知识追踪 | 练习难度自适应递进、知识盲点精准推荐、定制化复习时间表 | ALEKS, Knewton, 自适应电子教材 |
+> > | **自适应系统与个性化（Adaptive Systems）** | 知识空间理论、协同过滤、贝叶斯[[Knowledge Tracing\|知识追踪]] | 练习难度自适应递进、知识盲点精准推荐、定制化复习时间表 | ALEKS, Knewton, 自适应电子教材 |
 > > | **智能导学系统（[[Time Series Design\|ITS]]）** | 产生式规则系统、认知架构、[[Dialogue in Education\|对话]]大语言模型 | 步骤级即时纠错、[[Socrates\|苏格拉底]]式启发提问、拟真对话辅导 | Cognitive Tutor, ASSISTments, ChatGPT 教学助手 |
 
 ---

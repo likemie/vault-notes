@@ -9,7 +9,7 @@ title: "Argument_Larsen_2019_EducSci"
 argument_key: "Argument_Larsen_2019_EducSci"
 argument_display_title: "Blindness in seeing: A philosophical critique of the Visible Learning paradigm in education"
 argument_kind: "journal-article"
-argument_related_count: 62
+argument_related_count: 63
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -63,6 +63,7 @@ related_concepts:
   - "[[Participatory Sense-Making]]"
   - "[[Incarnation-Extension Dialectics]]"
   - "[[Reflexivity]]"
+  - "[[Automaticity]]"
   - "[[Academic Achievement]]"
   - "[[Blind Spot in Observation]]"
   - "[[Cumulative Innovation]]"
@@ -101,7 +102,7 @@ sources:
 part_of: ''
 status: stable
 created: '2026-05-04'
-updated: 2026-12-05
+updated: 2026-12-12
 ---
 ---
 
@@ -385,7 +386,7 @@ updated: 2026-12-05
 > *What goes on in the brain can never be directly depicted in the visible learning paradigm. Thinking is more than learning and learning is more than visible learning. (...) I, therefore, find it legitimate to assert that any attempt to locate and identify learning in the brain produces a myth of the existence of a common denominator for learning. (...) We also have to remember that brains do not go to school—whole, incarnated, situated, and thinking individual human beings go to school.*
 
 > [!citation-card] 奥古斯丁神圣全视凝视向世俗测度体制的演变
-> 在思想史的演进中，上帝全知全视的能力遗产被启蒙思想家、务实规划师和政治家逐步世俗化，并在当代被无孔不入的自动化决策算法所接管。在教育领域，近年来层出不穷的举措试图对学生的[[Academic Achievement|学业表现]]、[[PISA]] 成绩、幸福感指数以及个人生活叙事展开全方位透视。人们比以往任何时候都更难逃脱无处不在的学习测度体制的严密掌控。
+> 在思想史的演进中，上帝全知全视的能力遗产被启蒙思想家、务实规划师和政治家逐步世俗化，并在当代被无孔不入的[[Automaticity|自动化]]决策算法所接管。在教育领域，近年来层出不穷的举措试图对学生的[[Academic Achievement|学业表现]]、[[PISA]] 成绩、幸福感指数以及个人生活叙事展开全方位透视。人们比以往任何时候都更难逃脱无处不在的学习测度体制的严密掌控。
 >
 > *Throughout the history of ideas, the heritage of God’s capacity to be all-seeing (omnes videndes) has been profanized by luminous scientists, practical planners and politicians, and, more recently, by automated and decisive algorithms. In education, many initiatives in recent years have sought to ‘x-ray’ pupils’ and students’ achievements, PISA-scores, well-being indexes, personal life narratives, etc. More than ever, it is difficult to hide from the ever-present learning-measurement regime.*
 

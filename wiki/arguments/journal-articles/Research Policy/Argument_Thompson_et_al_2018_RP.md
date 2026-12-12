@@ -24,6 +24,7 @@ related_concepts:
   - "[[Research Tool]]"
   - "[[Material Transfer Agreement]]"
   - "[[Technology Transfer]]"
+  - "[[Automaticity]]"
   - "[[Data Withholding]]"
   - "[[Cumulative Innovation]]"
   - "[[Variable]]"
@@ -61,16 +62,16 @@ sources:
 part_of: ""
 status: completed
 created: 2026-11-04
-updated: 2026-12-08
+updated: 2026-12-12
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Thompson_et_al_2018_RP"
 argument_key: "Argument_Thompson_et_al_2018_RP"
 argument_display_title: "University licensing and the flow of scientific knowledge"
 argument_kind: "journal-article"
-argument_related_count: 29
-argument_related_level: 2
-argument_related_stars: "⭐⭐"
+argument_related_count: 30
+argument_related_level: 3
+argument_related_stars: "💎"
 argument_related_color: "#dbeafe"
 journal: "Research Policy"
 book_title: ""
@@ -90,7 +91,7 @@ issuing_organization: ""
 > [!concept-lens]
 > - **对象** 加利福尼亚大学（University of California, UC）总校长办公室（University of California Office of the President, UCOP）知识产权与[[Technology Transfer|技术转移]]机构在 1997 至 2007 年间管理的 11,341 件教研人员发明披露、2,035 项授权美国专利、1,890 项专利许可协议以及 3,853 份 MTA，结合 [[Web of Science]] 对应的期刊发表成果与前向引文追踪记录。
 > - **张力** 知识产权与商业许可的市场催化论（通过排他权利保护激励产业开发并释放成果质量信号）与[[Tragedy of the Anticommons|反公地悲剧]]论（碎片化权利堆叠与实体材料拒绝交付阻碍后续基础科学探索）。
-> - **贡献** 开发基于发明人的最大似然匹配算法以自动化拓展[[Fiona Murray|菲奥娜·默里]]（Fiona Murray）首创的专利与科学出版物配对（[[Patent-Paper Pairs]]）方法；运用[[Genetic Matching|遗传匹配]]（Genetic [[Matching]]）算法构建高均衡对照组；依托 MTA 行政记录在微观层面精确分离出科研工具属性，因果测度了专利排他许可对后续学术引用的负向冲击。
+> - **贡献** 开发基于发明人的最大似然匹配算法以[[Automaticity|自动化]]拓展[[Fiona Murray|菲奥娜·默里]]（Fiona Murray）首创的专利与科学出版物配对（[[Patent-Paper Pairs]]）方法；运用[[Genetic Matching|遗传匹配]]（Genetic [[Matching]]）算法构建高均衡对照组；依托 MTA 行政记录在微观层面精确分离出科研工具属性，因果测度了专利排他许可对后续学术引用的负向冲击。
 
 ---
 

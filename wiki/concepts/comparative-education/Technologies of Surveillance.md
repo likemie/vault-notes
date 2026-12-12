@@ -9,7 +9,7 @@ aliases:
 summary: "在跨国教育软法治理与比较教育研究中，指依托数据化表征、跨国排位与同行评审促成政策合规的整套操作化技术工具，主要由凝视技术（Theasis）、绩效技术（Performance）与治理技术（Governance）三重维度构成，促使被监视国家在无行政强制的情境下实现政策自我审查与看齐。"
 type: concept
 domain: "comparative-education"
-related_count: 20
+related_count: 21
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -28,6 +28,7 @@ related_concepts:
   - "[[Corporate Education]]"
   - "[[Mutual Learning]]"
   - "[[Multilateral Surveillance]]"
+  - "[[Automaticity]]"
   - "[[Champ]]"
   - "[[Performance Indicators]]"
   - "[[Peer Pressure]]"
@@ -50,7 +51,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-28
-updated: 2026-11-15
+updated: 2026-12-12
 ---
 
 ---
@@ -78,7 +79,7 @@ updated: 2026-11-15
 > | 维度 | 监视技术（Technologies of Surveillance） | 多边监控（[[Multilateral Surveillance]]） | 数字全景监狱（Digital Panopticon） |
 > |---|---|---|---|
 > | **分析焦点** | 凝视、绩效与治理等微观操作规程与表征工具 | 主权国家间依据软法协议建立的互审治理框架 | 算法与全量数据留痕对社会个体的全面监视 |
-> | **核心机制** | 将复杂教育生态转译为可视指标，制造曝光感 | 建立解释义务与信息披露预期，防范违规外溢 | 自动化数据追踪、预测性干预与全时段画像 |
+> | **核心机制** | 将复杂教育生态转译为可视指标，制造曝光感 | 建立解释义务与信息披露预期，防范违规外溢 | [[Automaticity\|自动化]]数据追踪、预测性干预与全时段画像 |
 > | **适用[[Champ\|场域]]** | 跨国[[Performance Indicators\|教育指标]]评估、同侪审查与基准化对标 | [[International Monetary Fund\|国际货币基金组织]]、[[OECD\|经合组织]]多边经济监管 | 智慧校园、人脸识别监控与数字学习行为分析 |
 
 ---

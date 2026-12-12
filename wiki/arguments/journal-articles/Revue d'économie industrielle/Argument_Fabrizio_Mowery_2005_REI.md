@@ -42,6 +42,7 @@ related_concepts:
   - "[[Sage]]"
   - "[[Von Neumann Architecture]]"
   - "[[Variable]]"
+  - "[[Automaticity]]"
   - "[[Reliability]]"
 related_theories:
   - "[[Systems of Innovation]]"
@@ -73,14 +74,14 @@ sources:
 part_of:
 status: draft
 created: 2026-10-05
-updated: 2026-12-08
+updated: 2026-12-12
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Fabrizio_Mowery_2005_REI"
 argument_key: "Argument_Fabrizio_Mowery_2005_REI"
 argument_display_title: "Defense-related R&D and the growth of the postwar information technology industrial complex in the United States"
 argument_kind: "journal-article"
-argument_related_count: 38
+argument_related_count: 39
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#dbeafe"
@@ -247,7 +248,7 @@ issuing_organization: ""
 > | **ORDVAC** | $600 | 陆军（Army） | 1952 | 军械离散变量自动计算机（Ordnance Discrete Variable Automatic Computer, ORDVAC），阿伯丁试验场第二代弹道计算机 |
 > | **NBS/UCLA Zephyr (SWAC)** | $400 | 海军 / 空军 | 1952 | 标准西部自动计算机（Standards Western Automatic Computer, SWAC），服务于数值分析与工程建模 |
 > | **ERA Logistics Computer** | $350–$650 | 海军（Navy） | 1953 | 专门用于海军后勤调配与补给链管理 |
-> | **ERA 1102**（建造3台） | $1,400（3台总计） | 空军（Air Force） | 1953 | 阿诺德工程开发中心风洞测试自动化数据采集 |
+> | **ERA 1102**（建造3台） | $1,400（3台总计） | 空军（Air Force） | 1953 | 阿诺德工程开发中心风洞测试[[Automaticity\|自动化]]数据采集 |
 > | **ERA 1103 (Atlas II)** | $895（共建20台） | 海军 / 国家安全局（Navy / NSA） | 1953 | 大规模商用与绝密情报计算，雷明顿兰德前身成果 |
 > | **IBM NORC** | $2,500 | 海军（Navy） | 1955 | 海军军械研究计算机（Naval Ordnance Research Calculator, NORC），当时全球算力最强计算平台 |
 

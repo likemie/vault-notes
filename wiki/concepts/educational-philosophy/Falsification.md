@@ -10,7 +10,7 @@ aliases:
 summary: "波普尔提出的科学划界与检验标准，主张科学理论的标志在于其承担被经验反驳的风险；在比较教育学中驱动了从古典历史向假说检验与问题解决法的转型，在科学学中通过跨世纪全量文献大数据成功检验并证伪了科学增长饱和假说。"
 type: concept
 domain: "educational-philosophy"
-related_count: 80
+related_count: 81
 related_level: 8
 related_stars: "💎💎⭐⭐"
 related_color: "#ddd6fe"
@@ -41,6 +41,7 @@ related_concepts:
   - "[[Critical Thinking]]"
   - "[[International Baccalaureate]]"
   - "[[Theory of Knowledge]]"
+  - "[[Automaticity]]"
   - "[[Empiricism]]"
   - "[[Preregistration]]"
   - "[[Primary and Secondary Documents]]"
@@ -109,7 +110,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-06-13
-updated: 2026-12-09
+updated: 2026-12-12
 ---
 
 ---
@@ -208,7 +209,7 @@ updated: 2026-12-09
 
 ---
 
-> [!concept-proposition] 命题四｜[[Metascience|元科学]]时代必须通过制度化强制证伪与自动化机器核验克服[[Reproducibility Crisis|可重复性危机]]
+> [!concept-proposition] 命题四｜[[Metascience|元科学]]时代必须通过制度化强制证伪与[[Automaticity|自动化]]机器核验克服[[Reproducibility Crisis|可重复性危机]]
 > **[[Metascience|元科学]]治理、强制证伪与自动化验证** 探讨当代科学界如何超越个体学术道德自律，依托政策立法与 AI 形式化验证沙盒将证伪建制化为国家科研基础设施。
 
 > [!claim] Kratsios, M.

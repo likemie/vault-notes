@@ -9,7 +9,7 @@ aliases:
 summary: "由美国援助教育理事会开发的标准化表现性评价工具，采用真实情境表现任务与选答题评估大学生的批判性思维、分析推理、问题解决与书面沟通能力"
 type: instrument
 instrument_type: test
-instrument_related_count: 21
+instrument_related_count: 22
 instrument_related_level: 2
 instrument_related_stars: "⭐⭐"
 instrument_related_color: "#dbeafe"
@@ -41,6 +41,7 @@ related_concepts:
   - "[[Reliability]]"
   - "[[Scoring Rubrics]]"
   - "[[Document]]"
+  - "[[Automaticity]]"
   - "[[Going Native]]"
   - "[[Construct]]"
   - "[[Generic Skills]]"
@@ -64,7 +65,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-08-26
-updated: 2026-10-30
+updated: 2026-12-12
 ---
 
 ---
@@ -100,7 +101,7 @@ updated: 2026-10-30
 > [!instrument-items] 作答规则
 > - **题项形式** 包括一个 60 分钟的表现任务（Performance Task, PT）和一组 30 分钟的选答题（Selected-Response Questions, SRQ）。表现任务提供一个包含 4–8 份材料的“文档库”（[[Document]] Library，如备忘录、财务报表、研究报告摘要、新闻剪报、专家邮件等），要求学生扮演特定专业角色（如政策顾问、项目经理）撰写决策分析报告。
 > - **作答格式** 表现任务为计算机键盘输入的开放式论述文；选答题为基于简短情境材料的单选题。
-> - **计分与报告** 结合自动化文本评分引擎与人工专家评分校准，输出总分（CLA+ Score）、各子维度得分、以及基于入学学业基础（如 SAT/ACT）推算的院校预期增值与实际表现对比。
+> - **计分与报告** 结合[[Automaticity|自动化]]文本评分引擎与人工专家评分校准，输出总分（CLA+ Score）、各子维度得分、以及基于入学学业基础（如 SAT/ACT）推算的院校预期增值与实际表现对比。
 
 ---
 

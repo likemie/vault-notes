@@ -41,6 +41,7 @@ related_concepts:
   - "[[Community College Strategic Anchoring]]"
   - "[[Innovation Hub]]"
   - "[[Gold Standard Science]]"
+  - "[[Automaticity]]"
   - "[[Big Science]]"
   - "[[Red Tape]]"
   - "[[Brain Drain]]"
@@ -157,14 +158,14 @@ sources:
 part_of:
 status: active
 created: 2026-10-07
-updated: 2026-12-08
+updated: 2026-12-12
 subtype: report
 publication_type: report
 title: "Argument_Kratsios_2026_OSTP"
 argument_key: "Argument_Kratsios_2026_OSTP"
 argument_display_title: "Science: A new golden age (Report to the President)"
 argument_kind: "report"
-argument_related_count: 127
+argument_related_count: 128
 argument_related_level: 12
 argument_related_stars: "💎💎💎💎"
 argument_related_color: "#fecdd3"
@@ -260,7 +261,7 @@ issuing_organization: "[[Office of Science and Technology Policy]]"
 > - **第二章　重塑以研究者个人为核心的科研资助体制** 破除行政文书羁绊，扩大可随人迁移的早期奖学金与长周期对人资助；引入金券、快速资助、[[Pull Mechanisms for Innovation|拉动机制]]等多元选拔渠道；在联邦机构内设立具有对照实验权限的[[Metascience|元科学]]单元。
 > - **第三章　确保科学发现高效转化为本土产业能力** 恢复[[Permissionless Innovation|无许可创新]]并推行[[Regulatory Sandbox|监管沙盒]]；向产业界全面开放能源部（[[Department of Energy]], DOE）国家实验室与国防部测试试验场；依托前竞争联合体与[[Grand Challenges|重大挑战]]计划攻克行业共性工程瓶颈。
 > - **第四章　推动科技红利回归本土制造、手艺技能与区域生态** 拆除高等教育与职业培训的壁垒，将[[Apprenticeship|学徒制]]与动手实践计入培养体系；设立驻校实践者与[[Practitioner-in-Residence|国家工匠学者计划]]；建设基于地方制造集群与[[Community College Strategic Anchoring|社区学院战略产业锚定]]的区域[[Innovation Hub|创新中心]]。
-> - **第五章　在智能时代同步扩大假设生成与实验核验规模** 全面推进[[Genesis Mission|创世纪计划]]，整合国家超级算力与仪器网络；践行[[Gold Standard Science|黄金标准科学]]，建立机器可读的自动化复现基础设施；发展适应人工智能科研[[Paradigm|范式]]的新型学术交流机制。
+> - **第五章　在智能时代同步扩大假设生成与实验核验规模** 全面推进[[Genesis Mission|创世纪计划]]，整合国家超级算力与仪器网络；践行[[Gold Standard Science|黄金标准科学]]，建立机器可读的[[Automaticity|自动化]]复现基础设施；发展适应人工智能科研[[Paradigm|范式]]的新型学术交流机制。
 
 ---
 

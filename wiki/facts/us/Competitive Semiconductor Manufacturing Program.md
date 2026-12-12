@@ -11,9 +11,9 @@ subtype: program
 region: us
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 19
-fact_related_level: 1
-fact_related_stars: "⭐"
+fact_related_count: 22
+fact_related_level: 2
+fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
 period: "1991–2000s"
 initiator_organization: "加州大学伯克利分校（University of California, Berkeley）、阿尔弗雷德·P·斯隆基金会（Alfred P. Sloan Foundation）"
@@ -28,11 +28,13 @@ tags:
 related_concepts:
   - "[[Engineering Education]]"
   - "[[Competitiveness]]"
+  - "[[Automaticity]]"
   - "[[Feedback]]"
   - "[[Paradigm]]"
   - "[[Early-Career Researchers]]"
   - "[[Falsification]]"
   - "[[Technology Driver Hypothesis]]"
+  - "[[Selection Bias]]"
   - "[[Causality]]"
   - "[[Total Quality Management]]"
   - "[[Cost of Ownership]]"
@@ -46,6 +48,7 @@ related_methods:
   - "[[Matching]]"
 related_instruments: []
 related_persons:
+  - "[[Edmund Burke]]"
   - "[[David C. Mowery]]"
 related_facts:
   - "[[Sematech]]"
@@ -54,19 +57,19 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-04
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 ---
 
 > [!claim] 项目定位
-> **竞争性半导体制造项目（Competitive Semiconductor Manufacturing Program, CSM）** 是 1991 年由阿尔弗雷德·P·斯隆基金会（Alfred P. Sloan Foundation）资助、加州大学伯克利分校（University of California, Berkeley）工程学院、哈斯商学院（Haas School of Business）及伯克利国际经济圆桌会议（BRIE）联合发起建立的跨学科[[Industrial Benchmarking|产业标杆分析]]与[[Engineering Education|工程教育]]科研项目。项目旨在深入微观晶圆制造一线，通过跨国工厂实地调研与统一工程量化测算，厘清半导体制造生产率与良率差距的微观因果机制。[[Argument_Macher_1998_CMR|(Macher et al., 1998, pp. 115–118)]]
+> **竞争性半导体制造项目（Competitive Semiconductor Manufacturing Program, CSM）** 是 1991 年由阿尔弗雷德·P·斯隆基金会（Alfred P. Sloan Foundation）资助、加州大学[[Edmund Burke|伯克]]利分校（University of California, Berkeley）工程学院、哈斯商学院（Haas School of Business）及伯克利国际经济圆桌会议（BRIE）联合发起建立的跨学科[[Industrial Benchmarking|产业标杆分析]]与[[Engineering Education|工程教育]]科研项目。项目旨在深入微观晶圆制造一线，通过跨国工厂实地调研与统一工程量化测算，厘清半导体制造生产率与良率差距的微观因果机制。[[Argument_Macher_1998_CMR|(Macher et al., 1998, pp. 115–118)]]
 
 > [!program-context] 项目背景
 > - **立项时间 / 周期** 1991 年正式启动，历经一期（1991–1993）、二期（1994–1996）及后续追踪拓展，持续运行至 2000 年代初。[[Argument_Macher_1998_CMR|(Macher et al., 1998, p. 115)]]
 > - **发起方与资助机制** 由戴维·霍奇斯（David A. Hodges，加州大学伯克利分校工程学院院长）与罗伯特·利奇曼（Robert C. Leachman，工业工程与运筹学教授）共同主持，[[David C. Mowery|大卫·莫厄里]]（[[David C. Mowery]]）等学者深度参与；由斯隆基金会产业[[Competitiveness|竞争力]]计划提供核心资助，并获得美、日、欧及亚太半导体企业的实地开放支持。
 > - **覆盖范围与对象** 全球 30 余座先进晶圆制造厂（涵盖美国、日本、韩国、中国台湾地区及欧洲的商用与内部制造厂），覆盖 1.2 微米至亚 0.5 微米互补金属氧化物半导体（Complementary Metal-Oxide-Semiconductor, CMOS）逻辑与存储产线。
-> - **核心问题导向** 回应 20 世纪 80 年代美国半导体产业在动态随机存取内存（DRAM）制造上遭受重挫的竞争力危机，打破仅停留在宏观资本成本与产业政策层面的抽象争论，探究制造工艺良率、产线自动化与组织管理实践对实际制造效率的微观影响。[[Argument_Macher_1998_CMR|(Macher et al., 1998, pp. 108, 115–116)]]
+> - **核心问题导向** 回应 20 世纪 80 年代美国半导体产业在动态随机存取内存（DRAM）制造上遭受重挫的竞争力危机，打破仅停留在宏观资本成本与产业政策层面的抽象争论，探究制造工艺良率、产线[[Automaticity|自动化]]与组织管理实践对实际制造效率的微观影响。[[Argument_Macher_1998_CMR|(Macher et al., 1998, pp. 108, 115–116)]]
 
 ---
 
@@ -126,7 +129,7 @@ updated: 2026-11-11
 > [!debates] 核心争议
 >
 > > [!axis] 自愿披露样本选择性偏差争议
-> > 外部学者质疑参与 CSM 深度调研的晶圆厂多为各企业内部最先进的示范线，可能存在样本自选择性偏差（Self-selection Bias）。
+> > 外部学者质疑参与 CSM 深度调研的晶圆厂多为各企业内部最先进的示范线，可能存在样本自选择性偏差（Self-[[Selection Bias|selection Bias]]）。
 > >
 > > - **批评观点** 认为调研样本可能高估了全美半导体制造的平均良率水平，掩盖了落后产线的真实差距。
 > > - **研究团队回应** CSM 严格按领先厂（Leading-edge Fabs）对领先厂的标准进行横向匹配（[[Matching]]），并结合宏观全行业出厂缺陷率（PPM）从 780 降至 100 以下的统计数据进行互证，[[Causality|因果推断]]稳健可信。[[Argument_Macher_1998_CMR|(Macher et al., 1998, pp. 113–117)]]

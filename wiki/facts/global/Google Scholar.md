@@ -10,7 +10,7 @@ subtype: program
 region: "global"
 fact_region: "global"
 fact_kind: "program"
-fact_related_count: 20
+fact_related_count: 21
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
@@ -25,6 +25,7 @@ tags:
   - theme/database
 related_concepts:
   - "[[Literature Search]]"
+  - "[[Automaticity]]"
   - "[[Document]]"
   - "[[Career Collective Impact]]"
   - "[[Paradigm]]"
@@ -53,11 +54,11 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-03
-updated: 2026-11-19
+updated: 2026-12-12
 ---
 
 > [!claim] 项目定位
-> 谷歌学术（Google Scholar，GS）是由谷歌工程师阿努拉格·阿查里亚（Anurag Acharya）与亚历克斯·维尔斯塔克（Alex Verstak）于 2004 年创立并由谷歌公司持续运营的全球跨学科免费[[Literature Search|文献搜索]]引擎与学术计量基础设施。通过自动化爬取商业出版商、学术预印本仓储、高校博硕学位[[Document|文献]]库及学术团体网站，构建了涵盖数亿篇论著的全景引文拓扑网络。2011 年推出学者个人引文档案（Google Scholar Profiles），使得实时追踪个体生涯累积引文轨迹（[[Career Collective Impact]]）走向普及，成为科学学微观实证与全球学术人才评价的基础平台。[[Argument_Liu_2018_Nature|(Liu et al., 2018, p. 398)]]; [[Argument_Liu_2023_NHB|(Liu et al., 2023, p. 4)]]
+> 谷歌学术（Google Scholar，GS）是由谷歌工程师阿努拉格·阿查里亚（Anurag Acharya）与亚历克斯·维尔斯塔克（Alex Verstak）于 2004 年创立并由谷歌公司持续运营的全球跨学科免费[[Literature Search|文献搜索]]引擎与学术计量基础设施。通过[[Automaticity|自动化]]爬取商业出版商、学术预印本仓储、高校博硕学位[[Document|文献]]库及学术团体网站，构建了涵盖数亿篇论著的全景引文拓扑网络。2011 年推出学者个人引文档案（Google Scholar Profiles），使得实时追踪个体生涯累积引文轨迹（[[Career Collective Impact]]）走向普及，成为科学学微观实证与全球学术人才评价的基础平台。[[Argument_Liu_2018_Nature|(Liu et al., 2018, p. 398)]]; [[Argument_Liu_2023_NHB|(Liu et al., 2023, p. 4)]]
 
 > [!program-context] 项目背景
 > - **立项时间 / 周期** 2004 年 11 月正式上线测试版；2011 年推出 Google Scholar Citations 个人主页与指标体系；2012 年发布《谷歌学术指标》（Google Scholar Metrics），长周期常态化免费运行至今。

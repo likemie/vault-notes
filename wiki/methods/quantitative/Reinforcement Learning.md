@@ -8,7 +8,7 @@ summary: "智能体通过与动态环境交互试错、以最大化长期累积�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 10
+method_related_count: 11
 method_related_level: 1
 method_related_stars: "⭐"
 method_related_color: "#dcfce7"
@@ -24,6 +24,7 @@ related_concepts:
   - "[[AI Agent in Education]]"
   - "[[Unit of Analysis]]"
   - "[[Construct Validity]]"
+  - "[[Automaticity]]"
   - "[[Paradigm]]"
   - "[[Metacognition]]"
 related_theories: []
@@ -71,7 +72,7 @@ updated: 2026-12-12
 > [!method-stack] 方法层级
 > - **上位方法** 动态规划（Dynamic Programming）、马尔可夫决策过程（Markov Decision Process, MDP）。
 > - **核心构件** 深度残差策略网络、价值评估网络、蒙特卡洛树搜索（MCTS）、经验回放池。
-> - **下游应用** 通用博弈计算（[[AlphaZero]]）、自驱动机器人实验室实验路径规划、自动化分子逆合成分析。
+> - **下游应用** 通用博弈计算（[[AlphaZero]]）、自驱动机器人实验室实验路径规划、[[Automaticity|自动化]]分子逆合成分析。
 
 > [!dev-timeline] 方法演变
 > - **1980s–1990s — 时序差分与 Q 学习奠基** 萨顿（Richard Sutton）等学者确立马尔可夫决策框架与 Q-Learning 理论基础。

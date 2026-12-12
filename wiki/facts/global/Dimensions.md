@@ -13,9 +13,9 @@ subtype: program
 region: global
 fact_region: "global"
 fact_kind: "program"
-fact_related_count: 29
-fact_related_level: 2
-fact_related_stars: "⭐⭐"
+fact_related_count: 32
+fact_related_level: 3
+fact_related_stars: "💎"
 fact_related_color: "#ede9fe"
 period: "2018–至今"
 initiator_organization: "Digital Science / Holtzbrinck Publishing Group"
@@ -33,15 +33,18 @@ related_concepts:
   - "[[Clinical Trial]]"
   - "[[Co-Design]]"
   - "[[Document]]"
+  - "[[Social Economy]]"
   - "[[Research Translation]]"
   - "[[Topological Spatialisation]]"
   - "[[Patent Citation]]"
   - "[[Champ]]"
   - "[[Research Impact]]"
   - "[[Scientific Mobility]]"
+  - "[[Horizontal Coordination]]"
   - "[[Reliability]]"
   - "[[Altmetrics]]"
   - "[[Early-Career Researchers]]"
+  - "[[Automaticity]]"
   - "[[Metascience]]"
   - "[[Competitiveness]]"
   - "[[Paradigm]]"
@@ -67,7 +70,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-02
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 ---
@@ -79,7 +82,7 @@ updated: 2026-11-11
 > - **立项时间 / 周期** 2014 年起由数智科学联合全球百余所高校与科研资助机构[[Co-Design|协同设计]]，2018 年 1 月正式面向全球发布平台，常态化增量运营至今。
 > - **发起方与资助机制** 由英国数智科学（Digital Science）主导研发，依托商业数据库机构订阅、高级分析模块授权与面向非营利性学术科研人员的免费检索接口维持可持续运营。
 > - **覆盖范围与对象** 收录全球超过 1.4 亿篇学术成果、600 万项科研资助项目（资助总额逾数万亿美元）、1.5 亿件专利说明书、80 余万项临床试验与逾千万份政策文件，连接起横跨全球的研发创新链条。
-> - **核心问题导向** 克服传统[[Document|文献]]引文数据库（如 [[Web of Science]]、[[Scopus]]）仅聚焦学术系统内部自我循环引证的局限，提供直接测度科学研究对公共政策、产业技术与临床健康社会经济效益的全景实证工具。[[Argument_Liu_2023_NHB|(Liu et al., 2023)]]
+> - **核心问题导向** 克服传统[[Document|文献]]引文数据库（如 [[Web of Science]]、[[Scopus]]）仅聚焦学术系统内部自我循环引证的局限，提供直接测度科学研究对公共政策、产业技术与临床健康[[Social Economy|社会经济]]效益的全景实证工具。[[Argument_Liu_2023_NHB|(Liu et al., 2023)]]
 
 ---
 
@@ -118,7 +121,7 @@ updated: 2026-11-11
 
 > [!pathways] 实施路径与管理
 > - **纵向传导与支持** 通过云端数据服务（BigQuery）与开放 API 管道，为高校与科技部委提供一站式指标仪表盘与定制化宏观分析报表。
-> - **横向跨部门协同** 与 ORCID、ROR 机构登记库建立无缝接口同步，打通学者个体档案与机构声望网络的跨库互操作性。
+> - **横向[[Horizontal Coordination|跨部门协同]]** 与 ORCID、ROR 机构登记库建立无缝接口同步，打通学者个体档案与机构声望网络的跨库互操作性。
 > - **动态反馈与调整** 针对不同国家资助信息披露格式不一与非英语文本实体抽取遗漏，引入多语言大型自然语言处理模型提升非英语文献与专利的匹配查全率。
 
 ---
@@ -150,7 +153,7 @@ updated: 2026-11-11
 > > - **回应辩护** 数智科学通过设立科研资助支持项目，定期向符合条件的纯学术项目免费提供数据访问凭据，并主张商业化运营才能维系全生命周期高精度持续维护的工程开销。
 >
 > > [!axis] 算法黑箱与跨源对齐误报
-> > 针对机器学习自动化实体链接与文本抽取准确性的审视。
+> > 针对机器学习[[Automaticity|自动化]]实体链接与文本抽取准确性的审视。
 > >
 > > - **批评观点** 部分科学计量学者指出，基于深度学习与自然语言处理的专利与政策引文链接包含无法完全核验的算法推断成分，偶有出现误配与假阳性关联。
 > > - **回应辩护** 平台持续公开算法白皮书与置信度评估基准，并与 SciSciNet 等第三方独立数据湖开展多维度公开验证，证实其主要指标具有超 90% 的极高统计可靠性。[[Argument_Lin_2023_SciData|(Lin et al., 2023)]]

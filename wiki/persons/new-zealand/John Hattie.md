@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: new-zealand
 person_region: "new-zealand"
-person_related_count: 234
+person_related_count: 235
 person_related_level: 23
 person_related_stars: "💎💎💎💎💎💎💎⭐⭐"
 person_related_color: "#fef3c7"
@@ -248,6 +248,7 @@ related_facts:
   - "[[Australian Council for Educational Research]]"
   - "[[Cognition Education]]"
   - "[[New Zealand National Standards]]"
+  - "[[Science of Learning Research Centre]]"
   - "[[German Translation of Visible Learning]]"
   - "[[Education Endowment Foundation]]"
   - "[[Pearson Inc]]"
@@ -267,7 +268,7 @@ related_instruments:
 confidence: high
 status: active
 created: '2026-05-02'
-updated: 2026-12-08
+updated: 2026-12-12
 ---
 
 ---
@@ -305,7 +306,7 @@ updated: 2026-12-08
 >
 > - **2011** 转任澳大利亚墨尔本大学教育研究生院教授兼研究所主任。
 >
-> - **2013–2014** 出任 1600 万澳元澳大利亚科学学习研究中心副主任；获任命为澳大利亚教学与[[School Leadership|学校领导力]]研究院（[[Australian Institute for Teaching and School Leadership|AITSL]]）董事会主席，其工作全面嵌入国家教师与校长专业标准。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, p. 50)]] 2013 年 3 月与 4 月 17 日赴德国奥尔登堡大学作专题演讲并出席德文版《[[German Translation of Visible Learning|让学习可见]]》发布会，引发德、奥、瑞三国主流媒体广泛报道，该译本短暂跻身德国非虚构畅销榜前 20 名并迅速录得五位数销量；译校期间哈蒂与译者协作重新校正全书全部[[Common Language Effect Size|通用语言效应量]]（CLE）数值，并在 2013 年 7 月布里斯班首届国际可见学习大会上预告 2015 年将数据库扩充至逾 1,000 项元分析，同时回应德国学界关于男女学业差异、[[Class Size|班级规模]]减至 15 人未见显著增效及学校结构效应区域修正的质询。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, pp. 122–123, fn. 5)]]; [[Argument_Beywl_Zierer_2014_TranslationAndRevision|(Beywl & Zierer, 2014, pp. 147–148, 156–157)]]
+> - **2013–2014** 出任 1600 万澳元[[Science of Learning Research Centre|澳大利亚科学学习研究中心]]副主任；获任命为澳大利亚教学与[[School Leadership|学校领导力]]研究院（[[Australian Institute for Teaching and School Leadership|AITSL]]）董事会主席，其工作全面嵌入国家教师与校长专业标准。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, p. 50)]] 2013 年 3 月与 4 月 17 日赴德国奥尔登堡大学作专题演讲并出席德文版《[[German Translation of Visible Learning|让学习可见]]》发布会，引发德、奥、瑞三国主流媒体广泛报道，该译本短暂跻身德国非虚构畅销榜前 20 名并迅速录得五位数销量；译校期间哈蒂与译者协作重新校正全书全部[[Common Language Effect Size|通用语言效应量]]（CLE）数值，并在 2013 年 7 月布里斯班首届国际可见学习大会上预告 2015 年将数据库扩充至逾 1,000 项元分析，同时回应德国学界关于男女学业差异、[[Class Size|班级规模]]减至 15 人未见显著增效及学校结构效应区域修正的质询。[[Argument_Meyer_2014_InterpretingData|(Meyer, 2014, pp. 122–123, fn. 5)]]; [[Argument_Beywl_Zierer_2014_TranslationAndRevision|(Beywl & Zierer, 2014, pp. 147–148, 156–157)]]
 >
 > - **2015** 推出 [[Visible Classroom]] 应用，由英国[[Education Endowment Foundation|教育捐赠基金会]]（Education Endowment Foundation，EEF）资助 36 万英镑试点；[[Pearson Inc|培生集团]]发布其思想领导力文章，连接学术与商业跨国网络；[[Danish Public School Reform|丹麦公立学校改革]]引发《可见的学习》本土化激烈争辩。[[Argument_Fredens_2015_Paideia|(Fredens, 2015)]]
 >

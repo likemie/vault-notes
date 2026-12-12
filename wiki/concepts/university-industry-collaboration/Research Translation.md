@@ -12,7 +12,7 @@ aliases:
 summary: "连接科学研究发现与实际应用的跨界转化过程。在产学合作中体现为成果商业化漏斗，在学校教育中体现为基于行动理论的再脉络化课例探究，在行政督导中体现为将成功学校研究编码为法定评估常模并服务于国家简化，在宏观立法中体现为依托政策简报的法条采纳，在前沿科技中体现为公共代理人依托嵌入型网络治理引导颠覆性轨道，在硬科技与安全治理中体现为依托共享试验场与首要买家拉动将前沿突破转化为本土实体制造与战略交付能力。"
 type: concept
 domain: "university-industry-collaboration"
-related_count: 140
+related_count: 144
 related_level: 14
 related_stars: "💎💎💎💎⭐⭐"
 related_color: "#ddd6fe"
@@ -95,12 +95,14 @@ related_concepts:
   - "[[Literature Review]]"
   - "[[Translational Research]]"
   - "[[Public-Private Partnership]]"
+  - "[[Automaticity]]"
   - "[[Patent Citation]]"
   - "[[Forensic Style of Inspection]]"
   - "[[Technical Rationality]]"
   - "[[Implementation Fidelity]]"
   - "[[Evidence Ecosystem]]"
   - "[[Epistemic Friction]]"
+  - "[[Knowledge Exchange]]"
 related_theories:
   - "[[Technological Trajectories]]"
   - "[[Situative Perspective]]"
@@ -108,6 +110,7 @@ related_methods:
   - "[[Selective Coding]]"
   - "[[Classroom Observation]]"
   - "[[Randomised Controlled Trials]]"
+  - "[[Systematic Review]]"
 related_instruments: []
 related_persons:
   - "[[Alexander Karp]]"
@@ -174,10 +177,11 @@ related_arguments:
   - "[[Argument_Wang_Barabasi_2021_Cambridge_Unit11]]"
   - "[[Argument_Lin_2023_SciData]]"
   - "[[Argument_Torres_2022_KMModels]]"
+  - "[[Argument_Green_2016_IJRME]]"
 confidence: high
 status: completed
 created: 2026-06-03
-updated: 2026-12-08
+updated: 2026-12-12
 ---
 
 ---
@@ -500,7 +504,7 @@ updated: 2026-12-08
 > | **中小学微观教学转化** | 5–10 年 | 经 [[Randomised Controlled Trials\|RCT]] 验证至进入国家课程与常态教学规范 | 形式化模仿导致[[Activity Traps\|活动陷阱]]、缺乏行动理论审思 | [[Argument_Brown_Greany_2018_LPS\|Brown and Greany (2018)]]; [[Argument_Hill_2022_FacilitatingActors\|Hill (2022)]] |
 > | **教育行政规程与审计转译** | 4 个月（指标起草）至 1–2 年（专题审计） | 从“成功学校”文献萃取编码为十项法定督导常模，或印发质量审计终审报告 | 法规缺乏教学指引致起草僵局、学术争鸣与单一范式冲突、传播秘书处定稿清洗制度归因 | [[Argument_Segerholm_Lindgren_Novak_2022_SJER\|Segerholm et al. (2022)]] |
 > | **宏观国家立法转化** | 2–7 年 | 从象征性法案起草至法典重新授权条文采纳 | 政治意识形态相悖、缺乏示范法条、错过[[Policy Window\|政策窗口]] | [[Argument_Serpell_2020_EducPsychol\|Serpell (2020)]]; Weiss (1989) |
-> | **工程控制与自动化技术转化** | 3–6 年 | 篇均被引 12.91 次，完成从控制理论算法至工业自动化软硬件系统转化 | 基础理论重组繁衍 vs 工业工程落地摩擦 | [[Argument_Wang_Barabasi_2021_Cambridge_Unit07\|Wang & Barabási (2021, pp. 166–169, 180)]] |
+> | **工程控制与[[Automaticity\|自动化]]技术转化** | 3–6 年 | 篇均被引 12.91 次，完成从控制理论算法至工业自动化软硬件系统转化 | 基础理论重组繁衍 vs 工业工程落地摩擦 | [[Argument_Wang_Barabasi_2021_Cambridge_Unit07\|Wang & Barabási (2021, pp. 166–169, 180)]] |
 > | **基础科学跨界专利级联转化** | 2–5 年（直接）至 10–20 年（级联） | 10% 成果获专利直接引用，80% 成果在 2–3 跳级联网络中连接下游商业专利；31% [[National Institutes of Health\|NIH]] 资助项目成果获专利直接引用，84% 生物医药[[Patent Citation\|专利引用]] NIH 资助成果 | 基础科学概念抽象性、学科跨界认知鸿沟与商业化时滞 | [[Argument_Wang_Barabasi_2021_Cambridge_Unit11\|Wang & Barabási (2021, pp. 247–248)]]; Li et al. (2017) |
 > | **多源科学数据湖全链条转化** | 即时/动态计算 | 建立 2223 万条专利引用与 33.8 万条临床试验引用，打通 18.4% 临床试验对基础成果的直接转化关联 | 长尾文献元数据缺失与非英语专利覆盖局限 | [[Argument_Lin_2023_SciData\|Lin et al. (2023)]] |
 

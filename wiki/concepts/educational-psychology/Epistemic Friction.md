@@ -8,10 +8,10 @@ aliases:
 summary: "源自社会认识论、学习科学与人机交互核心构念，指个体在遭遇相左证据、异质观点或复杂决策任务时所经历的生产性阻力与反思张力，是激活元认知监控、深度推理与校准批判性信任的必要机制。"
 type: concept
 domain: "educational-psychology"
-related_count: 48
-related_level: 4
-related_stars: "💎⭐"
-related_color: "#fdba74"
+related_count: 50
+related_level: 5
+related_stars: "💎⭐⭐"
+related_color: "#fecdd3"
 tags:
   - field/learning-sciences
   - theme/cognitive-science
@@ -42,8 +42,10 @@ related_concepts:
   - "[[Illusion of Competence]]"
   - "[[Classroom Debate]]"
   - "[[Heterogeneity]]"
+  - "[[Automaticity]]"
   - "[[Epistemic Value]]"
   - "[[Cognitive Offloading]]"
+  - "[[Instructional Design]]"
   - "[[Structured Teaching]]"
   - "[[Scaffolding]]"
   - "[[Educational Affordances]]"
@@ -77,7 +79,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-02
-updated: 2026-11-15
+updated: 2026-12-12
 ---
 
 （[[Epistemology|认识论]]摩擦 / 生产性认知摩擦）
@@ -150,7 +152,7 @@ updated: 2026-11-15
 ---
 
 > [!concept-proposition] 命题一｜[[Higher-Order Thinking Skills|高阶思维]]的发展以生产性[[Epistemology|认识论]]摩擦为必要认知前提
-> **认知建构与心智发展规律** 阐明人类高阶心智能力并不在自动化与顺滑接受中习得，而必须在克服认知阻力的挣扎过程中得以塑形。
+> **认知建构与心智发展规律** 阐明人类高阶心智能力并不在[[Automaticity|自动化]]与顺滑接受中习得，而必须在克服认知阻力的挣扎过程中得以塑形。
 
 > [!claim] Medina (2013); [[Argument_Li_2026_CEAI|Li et al. (2026)]]
 > **生产性摩擦的[[Epistemic Value|认识论价值]]** 无论是社会批判意识还是高阶[[Critical Thinking|批判性思维]]，都高度依赖于认知主体在面对异质观念、复杂反例时所经历的[[Epistemology|认识论]]摩擦。这种摩擦是打断直觉式思维（System 1）、迫使长时记忆图式进行适应性重组与深度加工的必要心理动力学条件。[[Argument_Li_2026_CEAI|(Medina, 2013; Li et al., 2026, p. 10)]]
@@ -172,7 +174,7 @@ updated: 2026-11-15
 > **认知劳动分工与生产性阻力保护** 论证技术应用是消除工具性浪费、保留探究性摩擦，有别于消灭一切心智阻力。
 
 > [!claim] [[Argument_Du_Yuan_2026_AIS|Du and Yuan (2026)]]
-> **浪费性摩擦与生产性认识摩擦的实质分野** 在人机交互与教学设计中，必须严格区分两类摩擦：其一是繁琐格式排错、机械文件[[Transcription in Qualitative Research|转录]]与低效界面翻找所引发的“浪费性摩擦”，这类负担过度消耗[[Working Memory|工作记忆]]，应当利用工具予以消除以增进可及性；其二是直面反常证据时的困惑、权衡对立解释时的挣扎以及对论证前提的批判审视，这属于维系[[Metacognition|元认知监控]]与深层图式建构的“生产性认识摩擦”。若系统以全流程代劳连根抹平生产性摩擦，将导致学习者与专业决策者核心评价能力的退化。[[Argument_Du_Yuan_2026_AIS|(Du & Yuan, 2026, pp. 5–6)]]
+> **浪费性摩擦与生产性认识摩擦的实质分野** 在人机交互与[[Instructional Design|教学设计]]中，必须严格区分两类摩擦：其一是繁琐格式排错、机械文件[[Transcription in Qualitative Research|转录]]与低效界面翻找所引发的“浪费性摩擦”，这类负担过度消耗[[Working Memory|工作记忆]]，应当利用工具予以消除以增进可及性；其二是直面反常证据时的困惑、权衡对立解释时的挣扎以及对论证前提的批判审视，这属于维系[[Metacognition|元认知监控]]与深层图式建构的“生产性认识摩擦”。若系统以全流程代劳连根抹平生产性摩擦，将导致学习者与专业决策者核心评价能力的退化。[[Argument_Du_Yuan_2026_AIS|(Du & Yuan, 2026, pp. 5–6)]]
 
 ---
 

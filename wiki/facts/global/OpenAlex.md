@@ -12,7 +12,7 @@ subtype: program
 region: global
 fact_region: "global"
 fact_kind: "program"
-fact_related_count: 20
+fact_related_count: 21
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
@@ -37,6 +37,7 @@ related_concepts:
   - "[[Scientific Productivity]]"
   - "[[Reliability]]"
   - "[[Causality]]"
+  - "[[Automaticity]]"
   - "[[Citation Distribution]]"
 related_theories: []
 related_methods:
@@ -57,7 +58,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-02
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 ---
@@ -127,7 +128,7 @@ updated: 2026-11-11
 > [!debates] 核心争议
 >
 > > [!axis] 数据消歧精度与商业清洗质量的取舍
-> > 部分文献计量学者对开放众包与自动化算法清洗的数据纯净度提出顾虑。
+> > 部分文献计量学者对开放众包与[[Automaticity|自动化]]算法清洗的数据纯净度提出顾虑。
 > >
 > > - **批评观点** 批评者指出，传统商业数据库（如 Web of Science）依靠长期人工编辑团队进行文献标引与分类，在特定细分专业领域的学者消歧与文献类型判定上具有更高的规范性；OpenAlex 高度依赖算法推理，偶有将同名学者或跨学科机构误合并的情况。
 > > - **回应辩护** OpenAlex 团队与开放科学学者指出，封闭商业数据库的人工清洗规则同样存在不透明与更新滞后问题；OpenAlex 提供完全公开的源数据与消歧代码，允许全球学者自主检验、改进算法并提交修正，这种透明纠错机制在长期演进中具备更强大的自我净化能力。

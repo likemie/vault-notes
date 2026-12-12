@@ -11,7 +11,7 @@ subtype: program
 region: "us"
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 22
+fact_related_count: 23
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
@@ -21,6 +21,7 @@ related_concepts:
   - "[[Scaling Up]]"
   - "[[Megascience Installations]]"
   - "[[Research Universities]]"
+  - "[[Automaticity]]"
   - "[[Research Tool]]"
   - "[[Generative Artificial Intelligence]]"
   - "[[Ontology]]"
@@ -46,7 +47,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-10
-updated: 2026-12-08
+updated: 2026-12-12
 ---
 
 ---
@@ -63,7 +64,7 @@ updated: 2026-12-08
 ---
 
 > [!claim] 核心干预／机制假说
-> 材料基因组计划的核心假说在于：通过深度融合第一性原理量子计算、高通量自动化合成与表征、以及开源材料数据库与机器学习算法，能够打破材料科学与系统工程之间的信息孤岛，实现前沿材料性能的精准计算预测与逆向按需设计。[[Argument_NSTC_2024_MicroelectronicsResearch|(NSTC, 2024, pp. 14, 21)]]
+> 材料基因组计划的核心假说在于：通过深度融合第一性原理量子计算、高通量[[Automaticity|自动化]]合成与表征、以及开源材料数据库与机器学习算法，能够打破材料科学与系统工程之间的信息孤岛，实现前沿材料性能的精准计算预测与逆向按需设计。[[Argument_NSTC_2024_MicroelectronicsResearch|(NSTC, 2024, pp. 14, 21)]]
 
 > [!policy-design] 方案设计
 > - **项目目标** 建设由高性能计算工具、自动化高通量合成与开放协同数据平台构成的材料创新基础设施，为微电子、储能与国防系统提供定制化材料解决方案。[[Argument_NSTC_2024_MicroelectronicsResearch|(NSTC, 2024, p. 14)]]

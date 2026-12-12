@@ -22,19 +22,19 @@ tags:
   - source/journal-article
 related_concepts:
   - "[[Relational Space]]"
+  - "[[Educational Space]]"
   - "[[Platformisation of Education]]"
+  - "[[Datafication of Education]]"
   - "[[Anticipatory Governance]]"
   - "[[Shape-Shifting]]"
   - "[[Posthumanism]]"
   - "[[Sympoiesis]]"
   - "[[Epistemology]]"
-  - "[[Open-Mindedness]]"
-  - "[[Document]]"
   - "[[International Large-Scale Assessments]]"
+  - "[[Document]]"
   - "[[Topological Spatialisation]]"
   - "[[Ontology]]"
   - "[[Policy Mobility]]"
-  - "[[Transnational Education]]"
   - "[[Discourse]]"
   - "[[European Education Space]]"
   - "[[Assemblage]]"
@@ -47,12 +47,14 @@ related_concepts:
   - "[[Synthetic Governance]]"
   - "[[Massive Open Online Courses]]"
   - "[[Screen Time]]"
+  - "[[Learning Management Systems]]"
   - "[[Champ]]"
-  - "[[Cumulative Innovation]]"
+  - "[[Cognitive Infrastructures]]"
   - "[[Generative Artificial Intelligence]]"
+  - "[[Automaticity]]"
   - "[[Promissory Legitimacy]]"
-  - "[[Emergence]]"
-  - "[[Social Economy]]"
+  - "[[Major Silences]]"
+  - "[[Transnational Education]]"
   - "[[Brain Drain]]"
   - "[[Methodological Nationalism]]"
   - "[[Geopolitics]]"
@@ -68,47 +70,51 @@ related_theories:
   - "[[Post-structuralism]]"
   - "[[Human Capital Theory]]"
   - "[[Epistemic Injustice]]"
-related_methods:
-  - "[[Accounts]]"
+related_methods: []
 related_instruments: []
 related_persons:
   - "[[Jason Beech]]"
   - "[[Marianne Larsen]]"
-  - "[[Giorgio Parisi]]"
+  - "[[Celia Lury]]"
   - "[[Sigrid Hartong]]"
   - "[[Robert Cowen]]"
   - "[[Bob Lingard]]"
+  - "[[Mathias Decuypere]]"
+  - "[[Maarten Simons]]"
+  - "[[Dipesh Chakrabarty]]"
   - "[[Bruno Latour]]"
   - "[[Radhika Gorur]]"
   - "[[Iveta Silova]]"
   - "[[Donna Haraway]]"
+  - "[[Steven Lewis]]"
   - "[[Sam Sellar]]"
   - "[[Susan L. Robertson]]"
   - "[[Doreen Massey]]"
 related_facts:
   - "[[Web of Science]]"
   - "[[PISA]]"
-  - "[[European Education]]"
   - "[[UNESCO]]"
   - "[[OECD]]"
+  - "[[EDFacts]]"
 related_arguments:
   - "[[Argument_Hartong_2018_GSE]]"
   - "[[Argument_Cowen_2009_CE]]"
+  - "[[Argument_Seddon_2023_CE]]"
   - "[[Argument_Cowen_2023_CE]]"
 sources:
   - "[[sources/Beech_2025_CE/Beech_2025_CE|Beech_2025_CE]]"
 status: draft
 created: 2026-12-09
-updated: 2026-12-09
+updated: 2026-12-12
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Beech_2025_CE"
 argument_key: "Argument_Beech_2025_CE"
 argument_display_title: "Stretching spatial theories in comparative education: New approaches for challenging times"
 argument_kind: "journal-article"
-argument_related_count: 68
-argument_related_level: 6
-argument_related_stars: "💎💎"
+argument_related_count: 74
+argument_related_level: 7
+argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
 journal: "Comparative Education"
 book_title: ""
@@ -123,10 +129,10 @@ issuing_organization: ""
 > 在数字技术重塑社会时空、跨国治理网络绕过传统领土尺度、新冠疫情与气候生态危机交织的当下，比较教育（Comparative Education，CE）应当如何将既有[[Relational Space|关系性空间]]转向进一步延伸至时间、物质性与非人类领域，以更敏锐地解析当代教育权力关系，并回应教育与人类生存危机之间的伦理联结？
 
 > [!claim] 核心主张
-> 比较教育空间研究须在关系性空间转向的基础上继续向外拓展，将[[Social Topology|社会拓扑学]]、[[Spatial-Temporalities|空间-时间性]]与[[Beyond-Human Spatialities|超越人类的空间性]]整合为分析工具，把空间置于与多元时间、物质基础设施及地球生态系统的共生关系之中，从而揭示平台化治理与全球危机中的结构不平等，并推动面向所有生命的教育伦理转向。
+> 比较[[Educational Space|教育空间]]研究须在关系性空间转向的基础上继续向外拓展，将[[Social Topology|社会拓扑学]]、[[Spatial-Temporalities|空间-时间性]]与[[Beyond-Human Spatialities|超越人类的空间性]]整合为分析工具，把空间置于与多元时间、物质基础设施及地球生态系统的共生关系之中，从而揭示平台化治理与全球危机中的结构不平等，并推动面向所有生命的教育伦理转向。
 
 > [!concept-lens] 阅读透镜
-> - **对象** 2014 年以来比较教育与教育社会学中的空间理论进展，以及平台化、数字化与数据化（[[Platformisation of Education|Platformisation]], Digitisation, and Datafication，PDD）、教育治理转型和全球危机三大当代议题。
+> - **对象** 2014 年以来比较教育与教育社会学中的空间理论进展，以及平台化、数字化与数据化（[[Platformisation of Education|Platformisation]], Digitisation, and [[Datafication of Education|Datafication]]，PDD）、教育治理转型和全球危机三大当代议题。
 > - **张力** 过去十年教育研究虽广泛引入空间视角，但对空间概念的理论界定仍不够显明，且常将空间与时间割裂、把非人类局限于人造技术工具而忽略自然生态能动性。
 > - **贡献** 系统拆解三种前沿空间理论进路，并借由丰富跨国政策、数字平台与生态危机案例示范它们如何协同揭示新型权力拓扑、实时[[Anticipatory Governance|预期治理]]与行星生态正义代价。
 
@@ -141,16 +147,16 @@ issuing_organization: ""
 > | **超越人类的空间性**<br>[[Beyond-Human Spatialities]] | 从[[Actor-Network Theory\|行动者网络理论]]（Actor-Network Theory，ANT）与基础设施研究推进至新物质主义、[[Posthumanism\|后人类主义]]与[[Sympoiesis\|共生成]]，揭示教育实践与人造技术及自然生态世界的物质纠缠与伦理责任。 |
 
 > [!warrant]- 理论如何支撑论证
-> 三种空间理论进路共同把空间从静态领土容器与纯粹人际网络中解放出来：社会拓扑学追踪跨边界流动中的变形与结构存续，空间-时间性捕捉多元时间观与未来预期对当下治理的压缩，超越人类的空间性补足了技术基础设施与地球自然系统的独立能动性。三者协同介入 PDD、治理转型与全球危机三组当代现象，使分析得以从[[Epistemology|认识论]]层面逐层推进至政治[[Open-Mindedness|开放性]]与多物种伦理层面。
+> 三种空间理论进路共同把空间从静态领土容器与纯粹人际网络中解放出来：社会拓扑学追踪跨边界流动中的变形与结构存续，空间-时间性捕捉多元时间观与未来预期对当下治理的压缩，超越人类的空间性补足了技术基础设施与地球自然系统的独立能动性。三者协同介入 PDD、治理转型与全球危机三组当代现象，使分析得以从[[Epistemology|认识论]]层面逐层推进至政治开放性与多物种伦理层面。
 
 ---
 
 > [!method-panel] 研究设计
 > | 模块 | 材料与处理方式 |
 > |------|----------------|
-> | **理论综述与概念拓展** | 梳理过去十年比较教育与社会科学中社会拓扑学、空间-时间性与超越人类空间性的代表[[Document\|文献]]，逐项拆解其本体预设、核心构件与方法论要求。 |
+> | **理论综述与概念拓展** | 梳理过去十年比较教育与社会科学中社会拓扑学、空间-时间性与超越人类空间性的代表文献，逐项拆解其本体预设、核心构件与方法论要求。 |
 > | **议题案例示范** | 将三种空间理论应用于 PDD、教育治理转型与全球危机三类当代趋势，结合[[International Large-Scale Assessments\|国际大规模评估]]、欧洲与美国数字基础设施、疫情停课及生态开采等跨国案例示范其解释力。 |
-> | **文献增长检索背景** | 在 Web of Science（涵盖科学引文索引扩展版（Science Citation Index Expanded，SCIE）、社会科学引文索引（Social Sciences Citation Index，SSCI）、艺术与人文引文索引（Arts and Humanities Citation Index，A&HCI）与科学会议录引文索引（Conference Proceedings Citation Index-Science，CPCI-S））以“spatial theory”与“education”组合检索 2014 年至 2024 年 5 月发表量，以柱状图呈现逾 770 篇相关研究的快速增长趋势（Web of Science, 2024）。 |
+> | **[[Document\|文献]]增长检索背景** | 在 [[Web of Science]]（涵盖科学引文索引扩展版（Science Citation Index Expanded，SCIE）、社会科学引文索引（Social Sciences Citation Index，SSCI）、艺术与人文引文索引（Arts and Humanities Citation Index，A&HCI）与科学会议录引文索引（Conference Proceedings Citation Index-Science，CPCI-S））以“spatial theory”与“education”组合检索 2014 年至 2024 年 5 月发表量，以柱状图呈现逾 770 篇相关研究的快速增长趋势（Web of Science, 2024）。 |
 
 ---
 
@@ -211,7 +217,7 @@ issuing_organization: ""
 > [!sub-claim] 2. 社会文化正变得拓扑化，国家尺度也在跨界关系中被重组
 
 > [!feature] 社会拓扑学的双重属性与分析焦点
-> - **[[Ontology|本体论]]存在状态** [[Celia Lury|西莉亚·卢里]]（Celia Lury）、露西娅娜·[[Giorgio Parisi|帕里西]]（Luciana Parisi）与蒂齐亚娜·泰拉诺瓦（Tiziana Terranova）指出，当代社会文化日趋拓扑化，拓扑构成了现代社会生活本身的运行方式（Lury et al., 2012）。
+> - **[[Ontology|本体论]]存在状态** [[Celia Lury|西莉亚·卢里]]（Celia Lury）、露西娅娜·帕里西（Luciana Parisi）与蒂齐亚娜·泰拉诺瓦（Tiziana Terranova）指出，当代社会文化日趋拓扑化，拓扑构成了现代社会生活本身的运行方式（Lury et al., 2012）。
 > - **认识论分析方法** 社会拓扑学聚焦空间与时间的互构以及行动者如何生成并转化社会空间关系（Decuypere & Simons, 2016; Kallio, 2021）。
 > - **连续性与变化追踪** 拓扑视角追踪连续性与变化、重复与差异如何共同发生，追问关系如何在持续变动中得以形成并维系（Decuypere & Lewis, 2023）。
 
@@ -239,7 +245,7 @@ issuing_organization: ""
 > |---|---|---|
 > | **时间形态** | 线性、进化论、普世且向未来无限延伸 | 循环往复、季节周期、多重螺旋与复归模式 |
 > | **教育制度表征** | 依托大规模标准化定量数据衡量学生成功，把教育等同于对无限经济增长的贡献，忽略自然资源有限性 | 将教育与人、地方、气候及代际关系相连，打破单一进步标尺 |
-> | **代表文化与理论案例** | 启蒙运动以来以单一路径通往真理与进步的现代学校体系与实证研究范式（Seddon, 2023） | 日本学者真木悠介（Maki Yusuke）以日出日落复归模式提出的循环时间（Rappleye & Komatsu, 2020）；拉脱维亚文化紧扣季节循环与时空联结的时间观（Silova, 2019）；澳大利亚巴瓦卡地区（Bawaka Country）原住民歌谣螺旋（songspirals）中具能动性、情感性与地方嵌入性的螺旋时间（Wright et al., 2020） |
+> | **代表文化与理论案例** | 启蒙运动以来以单一路径通往真理与进步的现代学校体系与实证研究范式（[[Argument_Seddon_2023_CE\|Seddon, 2023]]） | 日本学者真木悠介（Maki Yusuke）以日出日落复归模式提出的循环时间（Rappleye & Komatsu, 2020）；拉脱维亚文化紧扣季节循环与时空联结的时间观（Silova, 2019）；澳大利亚巴瓦卡地区（Bawaka Country）原住民歌谣螺旋（songspirals）中具能动性、情感性与地方嵌入性的螺旋时间（Wright et al., 2020） |
 
 > [!sub-claim] 2. 跨国测评与数字战略正同步压缩时间并造出新的教育空间
 
@@ -251,9 +257,9 @@ issuing_organization: ""
 > > [!col-r] 时间纳入提升空间解释力
 > > 威尔·阿特金森（Will Atkinson）强调，应当把时间从社会生活的附属要素地位中解放出来；将时间编织进教育空间关系的说明中，能为解释教育转型带来显著的认识增益（Atkinson, 2019, p. 951）。
 
-> [!case] [[Transnational Education|跨国教育]]时空生成的两类实证案例
+> [!case] 跨国教育时空生成的两类实证案例
 > - **案例一：[[PISA]] 的跨国同步时空（Timespace）** Lingard and Thompson (2017, p. 10) 提出时空概念剖析国际学生评估项目（Programme for International Student Assessment，PISA）等国际大规模评估：世界各地学生在相同日期参加测验，测试结果同步发布，数据分析更趋向在不久的将来实时展开，从而在空间分散的教育系统间压缩出高度同步的全球比较时空。
-> - **案例二：[[European Education|欧洲教育]]数字化战略的前瞻时间与无边界学习空间** [[Mathias Decuypere|马蒂亚斯·德库佩尔]]（Mathias Decuypere）与[[Maarten Simons|马尔滕·西蒙斯]]（Maarten Simons）对欧洲《开放教育》（*Opening Up Education*）与《数字教育行动计划》（*Digital Education Action Plan*）的研究表明，政策[[Discourse|话语]]不再把时间看作学生学习累积增长的单一进步线，转而将充满风险与不确定性的未来纳入当下，依靠前瞻研判立足当下可能主动设计未来（Decuypere & Simons, 2016, p. 7）。与此呼应，数字平台汇聚各学段师生与数字内容，推动学者、学习者与知识跨区域流动，建构出不同于传统封闭物理教室的[[European Education Space|欧洲教育空间]]。
+> - **案例二：欧洲教育数字化战略的前瞻时间与无边界学习空间** [[Mathias Decuypere|马蒂亚斯·德库佩尔]]（Mathias Decuypere）与[[Maarten Simons|马尔滕·西蒙斯]]（Maarten Simons）对欧洲《开放教育》（*Opening Up Education*）与《数字教育行动计划》（*Digital Education Action Plan*）的研究表明，政策[[Discourse|话语]]不再把时间看作学生学习累积增长的单一进步线，转而将充满风险与不确定性的未来纳入当下，依靠前瞻研判立足当下可能主动设计未来（Decuypere & Simons, 2016, p. 7）。与此呼应，数字平台汇聚各学段师生与数字内容，推动学者、学习者与知识跨区域流动，建构出不同于传统封闭物理教室的[[European Education Space|欧洲教育空间]]。
 
 > [!sub-claim] 3. 时间在日常记忆与习惯中被切身感知，远超钟表刻度
 
@@ -297,7 +303,7 @@ issuing_organization: ""
 ---
 
 > [!claim|step] 论证步骤四　平台化与数据化重塑课堂时空，把教育治理推向跨界、人机合成与实时预测
-> 运用上述三种空间进路剖析当代技术与治理变革，可见[[Platformisation of Education|教育平台化]]、数字化与[[Datafication of Education|数据化]]（PDD）不仅以拓扑文化形式彻底改写课堂在场与公私时间边界，更借由[[Learning Analytics|学习分析]]、跨国测评与[[Cognitive Infrastructures|认知基础设施]]催生绕过民族国家、人机混合[[Synthetic Governance|合成治理]]以及实时压缩过去、现在与未来的[[Anticipatory Governance|预期治理]]。
+> 运用上述三种空间进路剖析当代技术与治理变革，可见[[Platformisation of Education|教育平台化]]、数字化与数据化（PDD）不仅以拓扑文化形式彻底改写课堂在场与公私时间边界，更借由[[Learning Analytics|学习分析]]、跨国测评与[[Epistemic Infrastructure|认知基础设施]]催生绕过民族国家、人机混合[[Synthetic Governance|合成治理]]以及实时压缩过去、现在与未来的[[Anticipatory Governance|预期治理]]。
 
 > [!sub-claim] 1. 在线平台和屏幕打破了教室围墙、上下课界限与公私边界
 
@@ -315,7 +321,7 @@ issuing_organization: ""
 > [!sub-claim] 2. 学习数据被全面采集并实时流转，让了解学生直接变成治理学生
 
 > [!chain-link] PDD 从日常数据采集通向新型教育治理空间的四重传导链
-> - **前提：学习管理系统汇总微观行为数据**
+> - **前提：[[Learning Management Systems|学习管理系统]]汇总微观行为数据**
 >   [[Learning Management Systems|学习管理系统]]（Learning Management Systems，LMSs）大规模收集、计算并比较学生的人口统计信息、成绩与行为记录，使教师与学生在地方、国家与全球层面持续接受测量。
 > - **中间机制：学习分析平台推动实时分析与跨空间流通**
 >   依托 LMSs 数据发展起来的学习分析平台（Learning Analytic Platforms，LAPs）收集、分析并报告学习者及其学习情境数据，使数据几乎即时地在空间中生成与流转（Siemens & Gašević, 2012）。
@@ -327,8 +333,8 @@ issuing_organization: ""
 > [!sub-claim] 3. 跨国测评、算法平台与联邦数据库正绕过或改写传统国家边界
 
 > [!case] 空间透镜下的三大教育治理转型案例
-> - **案例一：学校版 PISA 的跨尺度拓扑治理与绕过国家** [[Steven Lewis|史蒂文·刘易斯]]（Steven Lewis）、山姆·塞拉（[[Sam Sellar]]）与 Lingard 的研究表明，[[OECD|经济合作与发展组织]]（Organisation for Economic Co-operation and Development，OECD）的学校版 PISA构筑了新型再空间化的测量与比较拓扑空间，吸纳学校、学区委员会、教育部、营利性教育科技公司以及非营利和慈善组织共同参与全球教育[[Champ|场域]]（Lewis et al., 2016; Lewis, 2020）。[[Cumulative Innovation|后续研究]]更发现，基层学校借此能够直接绕过本国政府参与全球参照的学校版 PISA，在拓扑意义上与本国及州级学校系统绩效机制区隔开来（Lewis & Lingard, 2023）。
-> - **案例二：认知基础设施、[[Synthetic Governance|合成治理]]与可视化界面建构效应** [[Sam Sellar|Sellar]] and [[Kalervo N. Gulson|Gulson]] (2021) 剖析[[Cognitive Infrastructures|认知基础设施]]（cognitive infrastructures）指出，数字平台与人工智能（[[Generative Artificial Intelligence|Artificial Intelligence]]，AI）催生的新型自动化思维改变了人类制定教育政策的方式，进而促成将人类价值、语言与实践同数据基础设施和算法决策结合起来的合成治理（Gulson et al., 2022）。数字数据基础设施将原本分散的教育空间与营利性科技公司及其他治理行动者相连；把庞大数据集整理为用户友好的可视化图表虽能投射出客观中立光环，却实际推行特定版本的优质教育、有价值的知识以及好教师和好学生的行为规范，积极建构教育行动者与实践（Lewis et al., 2022）。
+> - **案例一：学校版 PISA 的跨尺度拓扑治理与绕过国家** [[Steven Lewis|史蒂文·刘易斯]]（Steven Lewis）、山姆·塞拉（[[Sam Sellar]]）与 Lingard 的研究表明，[[OECD|经济合作与发展组织]]（Organisation for Economic Co-operation and Development，OECD）的学校版 PISA构筑了新型再空间化的测量与比较拓扑空间，吸纳学校、学区委员会、教育部、营利性教育科技公司以及非营利和慈善组织共同参与全球教育[[Champ|场域]]（Lewis et al., 2016; Lewis, 2020）。后续研究更发现，基层学校借此能够直接绕过本国政府参与全球参照的学校版 PISA，在拓扑意义上与本国及州级学校系统绩效机制区隔开来（Lewis & Lingard, 2023）。
+> - **案例二：认知基础设施、[[Synthetic Governance|合成治理]]与可视化界面建构效应** Sellar and Gulson (2021) 剖析认知基础设施（[[Cognitive Infrastructures|cognitive infrastructures]]）指出，数字平台与人工智能（[[Generative Artificial Intelligence|Artificial Intelligence]]，AI）催生的新型[[Automaticity|自动化]]思维改变了人类制定教育政策的方式，进而促成将人类价值、语言与实践同数据基础设施和算法决策结合起来的合成治理（Gulson et al., 2022）。数字数据基础设施将原本分散的教育空间与营利性科技公司及其他治理行动者相连；把庞大数据集整理为用户友好的可视化图表虽能投射出客观中立光环，却实际推行特定版本的优质教育、有价值的知识以及好教师和好学生的行为规范，积极建构教育行动者与实践（Lewis et al., 2022）。
 > - **案例三：美国联邦学校监测基础设施 [[EDFacts]] 的关系维系机制** 社会拓扑学引导研究者追问治理空间如何在持续变动中保持稳固。Lewis and Hartong (2022) 对美国学校监测数据基础设施 EDFacts 的研究剖析了维系拓扑关系的日常机制：EDFacts 通过激励教师上报数据、促使工作人员维持高质量数据流并确保符合 EDFacts 技术规程，推动基层顺从联邦标准，从而经由不同模式的数据流重构联邦与地方尺度及其边界。
 
 > [!sub-claim] 4. 算法预测与国际组织未来情景把教育治理变成用未来管现在
@@ -344,7 +350,7 @@ issuing_organization: ""
 ---
 
 > [!claim|step] 论证步骤五　面对全球危机与生态不公，比较教育须用开放空间想象承担生命伦理
-> 武装冲突、物种加速灭绝、地下水枯竭、山地冰川融化、极端高温、风险高到无法投保的未来，以及经济增长下仍在扩大的不平等（Piketty, 2022），长期构成考恩所言比较教育中的“重大沉默”（[[Argument_Cowen_2023_CE|Cowen, 2023, p. 330]]）；空间理论既揭露教育实践与这些危机的深层共谋，也开启重构教育伦理的希望空间。
+> 武装冲突、物种加速灭绝、地下水枯竭、山地冰川融化、极端高温、风险高到无法投保的未来，以及经济增长下仍在扩大的不平等（Piketty, 2022），长期构成考恩所言比较教育中的“[[Major Silences|重大沉默]]”（[[Argument_Cowen_2023_CE|Cowen, 2023, p. 330]]）；空间理论既揭露教育实践与这些危机的深层共谋，也开启重构教育伦理的希望空间。
 
 > [!evidence-grid] 武装冲突与新冠疫情对全球教育的冲击
 > - **武装冲突与学童失学** 在武装冲突前线，人口流离失所，交战方甚至将学校与学童视为合法目标，导致受危机影响国家数千万儿童与青少年失学（UNESCO, 2023a）。
@@ -353,8 +359,8 @@ issuing_organization: ""
 > [!sub-claim] 1. 疫情停课和在线平台换了学习形式，却固化了阶级、性别与西方知识霸权
 
 > [!case] 危机与平台化中不平等结构保持拓扑稳态的三重案例
-> - **案例一：跨国基础设施传播增长思维与技术万能论** 社会拓扑与时空透镜揭示，以无限增长为基础的经济思维以及把技术视作解决一切问题灵丹妙药的信念，正借由 [[PISA]] 等跨国教育基础设施以拓扑方式在全球扩散，助推生态与社会危机蔓延（Komatsu et al., 2020）。
-> - **案例二：疫情停课与封控政策中的阶级与性别不平等固化** 世界各地虽实施了表层形式各异的严厉防疫政策，却共同强化了特权群体与边缘群体的差距：贫困人群受创最深，无法居家办公的劳动者失去收入，缺乏互联网接入的学生被排斥在网课之外，女性在协助子女居家在线学习方面较男性同行承担了沉重的职业代价。由此，尽管远程学习与居家办公等新形态[[Emergence|涌现]]，[[Social Economy|社会经济]]与性别不平等的拓扑形态本质上保持不变甚至进一步加剧。
+> - **案例一：跨国基础设施传播增长思维与技术万能论** 社会拓扑与时空透镜揭示，以无限增长为基础的经济思维以及把技术视作解决一切问题灵丹妙药的信念，正借由 [[PISA]] 等[[Transnational Education|跨国教育]]基础设施以拓扑方式在全球扩散，助推生态与社会危机蔓延（Komatsu et al., 2020）。
+> - **案例二：疫情停课与封控政策中的阶级与性别不平等固化** 世界各地虽实施了表层形式各异的严厉防疫政策，却共同强化了特权群体与边缘群体的差距：贫困人群受创最深，无法居家办公的劳动者失去收入，缺乏互联网接入的学生被排斥在网课之外，女性在协助子女居家在线学习方面较男性同行承担了沉重的职业代价。由此，尽管远程学习与居家办公等新形态涌现，社会经济与性别不平等的拓扑形态本质上保持不变甚至进一步加剧。
 > - **案例三：在线平台在形式转换中延续现代学校结构与西方知识霸权** 伊内斯·杜塞尔（Inés Dussel）与帕特里夏·费兰特（Patricia Ferrante）指出，学习平台虽在进入地方文化时发生改造，仍保留其既定的知识打包核心属性（Dussel & Ferrante, 2023）；社会拓扑视角进一步表明，平台化以全新的在线格式延续了现代学校的核心特征（规定课程、班级学生与教师讲授），并在民族国家内部与国家之间继续再生产英语与西方知识作为优越知识的不平等秩序。
 
 > [!sub-claim] 2. 教育数字化背后藏着矿产童工、生态污染与全球性的财富剥夺
@@ -392,7 +398,7 @@ issuing_organization: ""
 > [!citation-card] 查克拉巴蒂论拓宽政治范畴以容纳非人类世界
 > 我们怎样才能重新把人类看作与万物彼此相连的生命之一，并在此基础上重建政治？长久以来，我们的政治概念深陷人类中心主义，将人与万物的联系割裂在外。我们能否拓宽这些概念，把人类与非人类生命乃至河流、冰川等可能遭我们损毁的自然界也纳入其中？（Chakrabarty, 2021, p. 126）
 >
-> *How do we (re)imagine the human as a form of life connected to other forms of life, and how do we then base our politics on that knowledge? Our political categories are usually imagined not only in profoundly anthropocentric terms but in separation from all these connections. But can we extend them to [[Accounts|account]] for our relationship to nonhuman forms of life or even to the non-living that we can damage (such as rivers and glaciers)?*
+> *How do we (re)imagine the human as a form of life connected to other forms of life, and how do we then base our politics on that knowledge? Our political categories are usually imagined not only in profoundly anthropocentric terms but in separation from all these connections. But can we extend them to account for our relationship to nonhuman forms of life or even to the non-living that we can damage (such as rivers and glaciers)?*
 
 > [!citation-card] 教育治理从线性规划转向实时算法预测
 > 在笃信进步与线性时间的传统治理模式下，人们依靠宏观统计回顾过去，再通过当下政策去影响未来（例如教育规划）。而在平台化、数字化与数据化时代，海量师生日常行为与表现数据得以实时生成和分析，教育未来也随之被直接塑造出来。过去不再停留在现在之前，高速运转的微观数据与算法把过去转化为统计图景，不断推演出趋势与未来情景，几乎实时地建立并治理着教育空间。

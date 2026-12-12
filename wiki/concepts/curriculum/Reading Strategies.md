@@ -7,10 +7,10 @@ aliases:
 summary: "读者在阅读过程中为促进文本理解、监控加工进程及克服理解障碍而自主调用的认知与元认知操作总和。以显性建模、元认知监控与真实语境应用为核心支架。"
 type: concept
 domain: "curriculum"
-related_count: 29
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 31
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - metax
   - eef
@@ -22,10 +22,12 @@ related_concepts:
   - "[[Metacognition]]"
   - "[[Learning Strategies]]"
   - "[[Concept Mapping]]"
+  - "[[Think-Aloud]]"
   - "[[Decodification]]"
   - "[[Scaffolding]]"
   - "[[Visible Learning]]"
   - "[[Whole Language]]"
+  - "[[Automaticity]]"
   - "[[Working Memory]]"
   - "[[Executive Function]]"
   - "[[Reciprocal Teaching]]"
@@ -56,7 +58,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-22
-updated: 2026-11-19
+updated: 2026-12-12
 ---
 
 ---
@@ -66,7 +68,7 @@ updated: 2026-11-19
 
 > [!concept-lens] 概念透镜
 > - **含义** 阅读策略兼具认知加工与元认知调节双重属性。[[Learning Strategies|认知策略]]直接操作文本信息以提取和重构[[Concept Mapping|命题网络]]；元认知策略则负责评估理解状态、侦测理解断裂并动态调用补偿手段。
-> - **用途** 指导教师通过显性建模（explicit modeling）、出声思维（think-aloud）与渐退支架（gradual release of responsibility），帮助学童克服表层[[Decodification|解码]]瓶颈，迈向深度文本推论与批判性阅读。
+> - **用途** 指导教师通过显性建模（explicit modeling）、出声思维（[[Think-Aloud|think-aloud]]）与渐退支架（gradual release of responsibility），帮助学童克服表层[[Decodification|解码]]瓶颈，迈向深度文本推论与批判性阅读。
 > - **边界** 阅读策略是达成文本深度理解的[[Scaffolding|认知脚手架]]，本身非阅读目的；它依赖于基础字词解码与领域背景知识，不能脱离真实文本孤立演练为抽象套路。
 
 > [!citation-card] 显性阅读策略教学的循证效应
@@ -76,7 +78,7 @@ updated: 2026-11-19
 
 > [!boundary]- 概念边界
 > - 不等于 **机械拼读技能（Phonics Decoding）** — 拼读关注字母与语音的低阶对应转换，解决“认读”障碍；阅读策略聚焦高阶语义整合与推论建构，解决“理解”障碍。
-> - 不等于 **无意识的自动化阅读反应（Automatic Processing）** — 自动化熟练阅读依赖内化图式；阅读策略本质上属于在遭遇理解困难或面对复杂结构文本时有意识激活的审慎监控机制。
+> - 不等于 **无意识的[[Automaticity|自动化]]阅读反应（Automatic Processing）** — 自动化熟练阅读依赖内化图式；阅读策略本质上属于在遭遇理解困难或面对复杂结构文本时有意识激活的审慎监控机制。
 > - 不等于 **脱离文本的应试答题套路（Formulaic Test Drill）** — 策略教学以意义建构为导向，通过元认知监控赋能学习者自主阅读；应试套路则局限于特定题型的机械套用，无法迁移至开放真实阅读任务。
 
 ---

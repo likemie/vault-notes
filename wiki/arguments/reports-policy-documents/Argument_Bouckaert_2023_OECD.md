@@ -7,7 +7,7 @@ title: "Argument_Bouckaert_2023_OECD"
 argument_key: "Argument_Bouckaert_2023_OECD"
 argument_display_title: "The assessment of students' creative and critical thinking skills in higher education across OECD countries: A review of policies and related practices (OECD Education Working Papers No"
 argument_kind: "report"
-argument_related_count: 123
+argument_related_count: 124
 argument_related_level: 12
 argument_related_stars: "💎💎💎💎"
 argument_related_color: "#fecdd3"
@@ -31,6 +31,7 @@ tags:
   - source/report
 related_concepts:
   - "[[Knowledge-Based Economy]]"
+  - "[[Automaticity]]"
   - "[[Higher-Order Thinking Skills]]"
   - "[[Creativity]]"
   - "[[Critical Thinking]]"
@@ -164,12 +165,12 @@ sources:
 issuing_organization: "[[OECD]]"
 status: draft
 created: 2026-08-26
-updated: 2026-12-08
+updated: 2026-12-12
 ---
 ---
 
 > [!question]
-> 在全球[[Knowledge-Based Economy\|知识经济]]、技术自动化与复杂社会挑战背景下，[[Higher-Order Thinking Skills\|高阶思维技能]]（Higher-Order Thinking Skills, HOTS，特别是[[Creativity\|创造力]]与[[Critical Thinking\|批判性思维]]）已被广泛确立为高等教育的核心培养目标；然而，政策层面的高度重视是否真正转化为系统化、有效度且广泛落地的学生学业评价实践？[[OECD\|经济合作与发展组织]]（Organisation for Economic Co-operation and Development, OECD）成员国在宏观国家政策、中观大规模标准化考试与微观高校校本考核中分别采取了哪些政策工具与评价载体？其间存在何种制度断裂与方法学挑战？如何构建支持高阶思维评价的系统性政策与实践生态？（pp. 4–5）
+> 在全球[[Knowledge-Based Economy\|知识经济]]、技术[[Automaticity|自动化]]与复杂社会挑战背景下，[[Higher-Order Thinking Skills\|高阶思维技能]]（Higher-Order Thinking Skills, HOTS，特别是[[Creativity\|创造力]]与[[Critical Thinking\|批判性思维]]）已被广泛确立为高等教育的核心培养目标；然而，政策层面的高度重视是否真正转化为系统化、有效度且广泛落地的学生学业评价实践？[[OECD\|经济合作与发展组织]]（Organisation for Economic Co-operation and Development, OECD）成员国在宏观国家政策、中观大规模标准化考试与微观高校校本考核中分别采取了哪些政策工具与评价载体？其间存在何种制度断裂与方法学挑战？如何构建支持高阶思维评价的系统性政策与实践生态？（pp. 4–5）
 
 > [!claim] 核心主张
 > 尽管 OECD 成员国的宏观政策议程与国家资格框架普遍将创造力与批判性思维列为毕业生的[[21st Century Skills and Competencies Discourse\|核心素养]]，但这些高阶能力在系统级标准化统考中极少得到实质测度；在微观高校层面，由于高度的院校自治与[[Academic Freedom\|学术自由]]，宏观政策未能自动穿透为微观课堂考核的深层变革，传统的闭卷笔试与事实记忆考核仍牢固主导着大学评价。推进高阶思维评价必须依托[[Constructive Alignment\|建构性对齐]]，实现从宏观资格框架、学科标准到微观课堂任务的多层级贯通，并将政策重心转向资助创新[[Authentic Assessment\|表现性评价]]研发、推广课程嵌入式本科生教育[[Learning Outcomes|学习成果]]有效评估（[[VALUE Rubrics\|Valid Assessment of Learning in Undergraduate Education]], VALUE）量规与构建全方位的教师教学能力支持体系。（pp. 3–5, 18–20, 30–34）

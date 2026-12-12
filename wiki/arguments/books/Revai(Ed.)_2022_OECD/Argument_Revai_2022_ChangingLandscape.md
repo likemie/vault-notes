@@ -7,7 +7,7 @@ title: "Argument_Revai_2022_ChangingLandscape"
 argument_key: "Argument_Revai_2022_ChangingLandscape"
 argument_display_title: "The changing landscape of research use in education"
 argument_kind: "book-chapter"
-argument_related_count: 75
+argument_related_count: 76
 argument_related_level: 7
 argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -58,6 +58,7 @@ related_concepts:
   - "[[Operationalization]]"
   - "[[Epistemic Stances]]"
   - "[[Research Question]]"
+  - "[[Automaticity]]"
   - "[[Evidence-Informed Practice]]"
   - "[[Evidence-Informed Decision-Making]]"
   - "[[Abstract]]"
@@ -117,7 +118,7 @@ sources:
   - "[[books/Revai(Ed.)_2022_OECD/Ch01_Revai_2022|Ch01_Revai_2022]]"
 status: draft
 created: 2026-09-12
-updated: 2026-12-08
+updated: 2026-12-12
 ---
 ---
 
@@ -209,7 +210,7 @@ updated: 2026-12-08
 > - **问题导向的证据适切观** 桑德拉·纳特利（Sandra Nutley）、马丁·鲍威尔（Martin Powell）与休·[[Bronwyn Davies|戴维斯]]（Hugh Davies）（Nutley et al., 2013）深刻批判了不顾[[Research Question\|研究问题]]而空谈证据等级的教条主义。决策者与一线教师不仅关心某项干预“是否起作用”，更需要理解“在何种情境下、对谁有效、为何起作用、实施成本与伴生风险是什么”。
 > - **质性研究的不可替代性** 探究机制运转过程（How it works）以及教育意义感知（Does it matter）的核心问题，是随机对照试验（RCT）无法回答、而必须依赖质性研究深入挖掘的知识领地（Petticrew & Roberts, 2003）。（p.17）
 
-> [!sub-claim] 2. 研究证据与实践知识具有根本异质性，研究的功能在于启发专业判断而非提供自动化处方
+> [!sub-claim] 2. 研究证据与实践知识具有根本异质性，研究的功能在于启发专业判断而非提供[[Automaticity|自动化]]处方
 
 实践表明，研究极少直接转化为决策处方，主要通过概念性启发重塑专业人员的思维框架：（pp.17–18）
 

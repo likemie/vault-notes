@@ -6,7 +6,7 @@ aliases:
 summary: "将积分、徽章、排行榜与即时反馈等游戏机制应用于非游戏情境以激发参与和行为塑造的设计策略；在教育与治理中，一方面作为行为主义调节与商业黏性技术被广泛嵌入数字平台，另一方面在批判教育学视域下面临解构知识逻辑、异化师生评价与压缩深层教化反思空间的结构性危机。"
 type: concept
 domain: "educational-technology"
-related_count: 32
+related_count: 33
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -27,6 +27,7 @@ related_concepts:
   - "[[Further Education]]"
   - "[[Alienation]]"
   - "[[Epistemology]]"
+  - "[[Automaticity]]"
   - "[[Epoché]]"
   - "[[Game-Based Learning]]"
   - "[[Epistemic Governance]]"
@@ -59,7 +60,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-05-20
-updated: 2026-11-15
+updated: 2026-12-12
 ---
 
 ---
@@ -141,7 +142,7 @@ updated: 2026-11-15
 > **[[Behaviorism|行为主义]]心理学与学习本质的窄化** 探讨游戏化如何将数字界面的行为捕获技术理论化为条件反射过程，改变了学习本身的[[Epistemology|认识论]]定位。
 
 > [!claim] [[Argument_Jornitz_2022_Bildung_algorithmic|Jornitz and Klinge (2022)]]
-> **操作条件反射与行为捕获** 约尔尼茨与克林格指出，教育游戏化作为一种行为技术，其底层设计规范直接沿袭了行为主义心理学的操作条件反射原理。正如舒尔（Schüll, 2014）在赌博机成瘾机制分析中所揭示的，数字产品开发者系统借用[[B. F. Skinner|斯金纳]]的正向强化理论设计即时反馈与奖励程序。在这一架构下，学习被窄化为通过积分、星星与徽章等连续刺激来诱发并维持特定外显动作的过程，学习者被建构为依赖刺激做出既定反应的自动化装置。施拉佩（Schrape, 2014）进一步警示，当系统只关注追踪与调节外显行为时，内在的主观洞察与反思能力便被[[Epoché|悬置]]，理性时代的理解诉求面临被纯粹行为调控取代的风险。[[Argument_Jornitz_2022_Bildung_algorithmic|(Jornitz & Klinge, 2022, pp. 236–237, 243)]]
+> **操作条件反射与行为捕获** 约尔尼茨与克林格指出，教育游戏化作为一种行为技术，其底层设计规范直接沿袭了行为主义心理学的操作条件反射原理。正如舒尔（Schüll, 2014）在赌博机成瘾机制分析中所揭示的，数字产品开发者系统借用[[B. F. Skinner|斯金纳]]的正向强化理论设计即时反馈与奖励程序。在这一架构下，学习被窄化为通过积分、星星与徽章等连续刺激来诱发并维持特定外显动作的过程，学习者被建构为依赖刺激做出既定反应的[[Automaticity|自动化]]装置。施拉佩（Schrape, 2014）进一步警示，当系统只关注追踪与调节外显行为时，内在的主观洞察与反思能力便被[[Epoché|悬置]]，理性时代的理解诉求面临被纯粹行为调控取代的风险。[[Argument_Jornitz_2022_Bildung_algorithmic|(Jornitz & Klinge, 2022, pp. 236–237, 243)]]
 
 ---
 

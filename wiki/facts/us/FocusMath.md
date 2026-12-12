@@ -11,7 +11,7 @@ subtype: program
 region: us
 fact_region: "us"
 fact_kind: "program"
-fact_related_count: 14
+fact_related_count: 16
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -29,6 +29,7 @@ tags:
 related_concepts:
   - "[[Business as Usual]]"
   - "[[Response to Intervention]]"
+  - "[[Automaticity]]"
   - "[[Small Group Tuition]]"
   - "[[Evidence Standards]]"
   - "[[Teaching Assistant]]"
@@ -40,6 +41,7 @@ related_instruments: []
 related_persons:
   - "[[Ben Levin]]"
 related_facts:
+  - "[[Pearson Inc]]"
   - "[[Title I of the Elementary and Secondary Education Act]]"
   - "[[Every Student Succeeds Act]]"
   - "[[Evidence for ESSA]]"
@@ -50,13 +52,13 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-17
-updated: 2026-11-11
+updated: 2026-12-12
 ---
 
 ---
 
 > [!claim] 项目定位
-> **FocusMath（聚焦数学）** 是由培生教育出版集团（Pearson Education）基于全美数学教师理事会（NCTM）课程焦点研发的小学数学 Tier 2 小组干预方案；其核心目标是针对公立小学三至五年级在核心数学概念与运算流利度上落后的高危儿童，通过受训教学助教实施 1:6 至 1:8 的结构化微班辅导，帮助其补足运算弱项并重返年级[[Business as Usual\|常态教学]]。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, p. 28)]]
+> **FocusMath（聚焦数学）** 是由[[Pearson Inc|培生教育]]出版集团（Pearson Education）基于全美数学教师理事会（NCTM）课程焦点研发的小学数学 Tier 2 小组干预方案；其核心目标是针对公立小学三至五年级在核心数学概念与运算流利度上落后的高危儿童，通过受训教学助教实施 1:6 至 1:8 的结构化微班辅导，帮助其补足运算弱项并重返年级[[Business as Usual\|常态教学]]。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, p. 28)]]
 
 > [!program-context] 项目背景
 > - **立项时间与周期** 研发始于 2000 年代后期全美强化数学补救教学与响应干预（[[Response to Intervention\|RTI]]）机制推广期，经过独立试验评估后，作为主流商业数学强化干预课程常态化运行至今。
@@ -67,7 +69,7 @@ updated: 2026-11-11
 ---
 
 > [!claim] 核心干预假说
-> 由经过标准化培训的教学助教依托高度结构化的教学卡与多重表征学具，对 6 至 8 名学困儿童开展每日 30 至 45 分钟的微班强化辅导，聚焦数学核心概念显性教学与自动化训练，能够以显著低于一对一辅导的师资成本产生稳健的学业净增益。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, p. 28)]]
+> 由经过标准化培训的教学助教依托高度结构化的教学卡与多重表征学具，对 6 至 8 名学困儿童开展每日 30 至 45 分钟的微班强化辅导，聚焦数学核心概念显性教学与[[Automaticity|自动化]]训练，能够以显著低于一对一辅导的师资成本产生稳健的学业净增益。[[Argument_Slavin_2019_EducPsychol\|(Slavin, 2019, p. 28)]]
 
 > [!policy-design] 方案设计与教学规程
 > - **三步阶梯式显性教学流程**
