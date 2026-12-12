@@ -2955,6 +2955,10 @@
     {
       "sentence": "商业驱动模式出现了比奇五种关系性空间模型中未充分考虑的关键行动者，即跨国教育公司；行动者之间的连接主要基于功能需求而非价值认同，地方学术空间生产知识以供兜售，企业提供循证服务获取市场份额，学校借采购满足联邦资金合规要求，联邦政府则通过资金导向实现标准化政策目标。",
       "target": "wiki/concepts/political-economy-geopolitics/Space Production.md"
+    },
+    {
+      "sentence": "同一套循证知识框架在不同社会空间产生迥异后果，取决于不同场域中主导的时间逻辑如何竞争并干预教师与学生自身的发展节奏。",
+      "target": "wiki/concepts/curriculum/Knowledge Framework.md"
     }
   ]
 }

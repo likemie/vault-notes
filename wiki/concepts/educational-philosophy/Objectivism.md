@@ -72,7 +72,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-06-14
-updated: 2026-12-07
+updated: 2026-12-13
 ---
 
 ---
@@ -232,3 +232,4 @@ updated: 2026-12-07
 > - [[Argument_Grek_2009_JEdPolicy|Grek (2009)]] — 结合 Martens (2007)，剖析经合组织如何运用客观主义品牌将教育决策包装为中立科学规律，推进跨国数字治理。
 > - [[Argument_Vavrus_2006_CICE|Vavrus and Bartlett (2006)]] — 揭示国际组织统计界“客观主义统计文化”的还原主义偏好及其对微观复杂情境的系统性排斥（p. 97）。
 > - [[Argument_Demantowsky_Waldis_2014_HistoryEducation|Demantowsky and Waldis (2014)]] — 诊断历史课堂中隐含历史客观主义（*res gestae*）与历史建构主义（*historia rerum gestarum*）的无意识冲突，阐明公开协商历史前设的必要性（p. 110）。
+> - [[Argument_Wu_2026_ICECN|伍绍杨和彭正梅 (2026)]] — 揭示可见的学习与 PISA 共享客观主义认识论预设，通过统计量化构建跨国共同认知空间并维持治理逻辑的不变性。

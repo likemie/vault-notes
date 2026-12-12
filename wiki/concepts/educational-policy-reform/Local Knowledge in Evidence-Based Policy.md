@@ -75,7 +75,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: '2026-05-01'
-updated: 2026-12-07
+updated: 2026-12-13
 ---
 
 ---
@@ -202,3 +202,4 @@ updated: 2026-12-07
 > - [[Argument_Ross_Morrison_2021_ECNUROE|Ross and Morrison (2021)]] — 以学区数字化转型改革为案例，展现不同利益主体如何依托本地关切对形成性评价证据展开差[[Alienation|异化]]解读（pp. 120–123）。
 > - [[Argument_Vavrus_2006_CICE|Vavrus and Bartlett (2006)]] — 将基层本地知识置于与官方政策平等的认识论地位，揭示坦桑尼亚中等教育成本分担政策中修辞与实践的断层（pp. 96–97）。
 > - [[Argument_Berliner_2002_ER|Berliner (2002)]] — 以[[Follow-Through Study|跟进研究]]与校园日常互动网络说明庞大情境效应，论证教育科学高度依赖地方知识与质性探究，难以照搬物理科学的普适外推模式。
+> - [[Argument_Wu_2026_ICECN|伍绍杨和彭正梅 (2026)]] — 揭示全球循证教育治理中技术化科学证据生产对地方知识与经验智慧的边缘化风险。
