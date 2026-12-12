@@ -82,7 +82,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-05-08
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 
 ---
@@ -216,3 +216,4 @@ updated: 2026-12-12
 > - [[Argument_Amos_2022_Springer\|Amos (2022)]] — 剖析[[Educational Technology Industry\|教育技术产业]]如何将学习分析包装为教师专业发展工具，指出其实证效益不足与[[Transhumanism\|超人类主义]]效率导向。
 > - [[Argument_Jornitz_2022_Bildung_algorithmic\|Jornitz and Klinge (2022)]] — 探讨算法时代的教化（[[Bildung]]）危机，分析仪表盘色彩象征与[[Gamification\|游戏化]]代币对学生认知的[[Data Behaviorism\|数据行为主义]]驯化。
 > - [[Argument_Beech_2025_CE|Beech et al. (2025)]] — 结合 Webb et al. (2020) 剖析学习分析平台如何通过串接过去、现在与未来的编年计算实施[[Anticipatory Governance|预期治理]]，并借助人工智能加速绩效与人力资本取向的治理逻辑（p. 193）。
+> - [[Argument_Wu_2021_OER|伍绍杨和彭正梅 (2021)]] — 述评基于学习分析学的自动化个性化反馈，指出当前多数系统仍停留于识别错误的任务层面而缺乏过程与自我调节提示。

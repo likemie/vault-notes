@@ -5,7 +5,7 @@ aliases:
 summary: "围绕学习表现、理解状态与改进行动的信息交互机制，包含目标、当前表现与未来路径三维度；在宏观循证综合中常被泛化并混杂行为强化、教师亲和力与测验提示，其实践效能深度依赖情境、元认知引导与主体间承认。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 101
+related_count: 104
 related_level: 10
 related_stars: "💎💎💎⭐"
 related_color: "#ddd6fe"
@@ -64,6 +64,7 @@ related_concepts:
   - "[[Working Memory]]"
   - "[[History Didactics]]"
   - "[[Technology Deficit of Education]]"
+  - "[[Constructivist Paradigm]]"
 related_theories:
   - "[[Behaviorism]]"
   - "[[Three Basic Dimensions of Teaching Quality]]"
@@ -86,6 +87,7 @@ related_persons:
   - "[[Dylan Wiliam]]"
   - "[[Olaf Köller]]"
   - "[[John Hattie]]"
+  - "[[Per Fibæk Laursen]]"
   - "[[Hilbert Meyer]]"
   - "[[Klaus Nielsen]]"
   - "[[B. F. Skinner]]"
@@ -122,6 +124,7 @@ related_arguments:
   - "[[Argument_Barrenechea_2023_JEC]]"
   - "[[Argument_Demantowsky_Waldis_2014_HistoryEducation]]"
   - "[[Argument_Qvortrup_2019_NordSTEP]]"
+  - "[[Argument_Wu_2021_OER]]"
 related_instruments:
   - "[[Visible Classroom]]"
 confidence: high
@@ -196,7 +199,7 @@ updated: 2026-12-13
 > [!claim] Kremers, T.
 > **[[Cooperative Learning|合作学习]]过程反思中的常设校准工具** 托马斯·克雷默斯（Thomas Kremers）指出，高质量教学反馈在[[Cooperative Learning|合作学习]]的“过程反思（Reflexion）”基石中发挥决定性支架作用：通过把日常小组自我反思与教师及同伴的具体反馈相结合，能够引导学生形成对自身学习水平的现实自我评估（[[Self-reported Grades]]），并以此持续优化后续小组探究。[[Argument_Kremers_2014_CooperativeLearning|(Kremers, 2014, pp. 84–85)]]
 
-> [!claim] [[John Hattie|Hattie, J.]]; Laursen, P. F.
+> [!claim] [[John Hattie|Hattie, J.]]; [[Per Fibæk Laursen|Laursen, P. F.]]
 > **均值掩盖下的测试—反馈交互与测量口径敏感性** 哈蒂本人亦在后续方法论回应中承认，不能用“反馈有效”的笼统均值替代对反馈方向、接受方式与任务阶段的细粒度分析；以 [[Argument_Hattie_2015_Paideia|Hattie (2015b)]] 引述的 Rowland 测试效应 61 项[[Research Synthesis|研究综合]]为例，重复测试整体效应量为 $d = 0.50$，无反馈条件下仅为 $d = 0.03$，高反馈条件下则升至 $d = 0.73$。劳尔森（[[Argument_Laursen_2015_Paideia|Laursen, 2015]]）进一步指出，丹麦全国研究中反馈呈零效应，主要源于调查问项仅询问教师是否经常告知学生发展或表现如何，未能捕捉“帮助学生明确下一步怎样改进”这一形成性机制。
 
 > [!claim] [[Hilbert Meyer|Meyer, H.]]
@@ -605,5 +608,5 @@ updated: 2026-12-13
 > - [[Argument_Demantowsky_Waldis_2014_HistoryEducation|Demantowsky and Waldis (2014)]] — 从[[History Didactics|历史教学论]]指出信息性双向反馈与纠错文化无法脱离学科内容运转，须在不同学科文化中差异化操作，并批评高校历史师范评价清一色评定良好的失真反馈文化（pp. 105, 108, 113）。
 > - [[Argument_Meyer_2014_InterpretingData|Meyer (2014, pp. 117, 120, 126–129, 131)]] — 将学生反馈与过程性反馈同列教学深层结构，主张定期征集学生反馈并在教学中即时回馈。
 > - [[Argument_Qvortrup_2019_NordSTEP|Qvortrup (2019)]] — 将反馈定位为应对教师[[Bounded Rationality|有限理性]]与[[Technology Deficit of Education|教育技术赤字]]的持续修正机制，并反驳罗默将其视作集权化监控机器的指控（pp. 4, 6–7）。
-- [[Argument_Wu_2021_OER|伍绍杨和彭正梅 (2021)]] — 梳理行为主义、认知主义与建构主义三种反馈范式，述评[[John Hattie|哈蒂]]三视角四层面反馈矩阵与学习者/社会调节框架，并系统构建时机、互动与技术媒介实践策略。
+- [[Argument_Wu_2021_OER|伍绍杨和彭正梅 (2021)]] — 梳理行为主义、认知主义与[[Constructivist Paradigm|建构主义]]三种反馈范式，述评[[John Hattie|哈蒂]]三视角四层面反馈矩阵与学习者/社会调节框架，并系统构建时机、互动与技术媒介实践策略。
 

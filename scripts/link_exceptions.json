@@ -2964,5 +2964,15 @@
       "sentence": "经历调适后，2019 年“可见的学习+”伙伴学校中丹麦占比最大。",
       "target": "wiki/facts/new-zealand/Partnership Schools Kura Hourua.md"
     }
+  ],
+  "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md": [
+    {
+      "sentence": "如果表扬是言不由衷的，那么它可能会削弱教师的可信度，或者导致学习者错误地自我感觉良好。",
+      "target": "wiki/concepts/research-methodology/Reliability.md"
+    },
+    {
+      "sentence": "以信息加工与认知失衡为基础，借助反应确信度模型区分验证与精加工，解释缩小认知差距的加工机制。",
+      "target": "wiki/concepts/research-methodology/Reliability.md"
+    }
   ]
 }

@@ -8589,7 +8589,7 @@
         "wiki/concepts/research-methodology/Critique of Meta-analysis.md",
         "wiki/theories/learning-science-cognitive-science/Behaviorism.md"
       ],
-      "title": ""
+      "title": "The instructional effect of feedback in test-like events"
     },
     "Bangert-Drowns et al., 1991a": {
       "datasets": [
@@ -8626,14 +8626,6 @@
       "isbn": "",
       "seen_in": [],
       "title": "Meta-Analysis of Findings on Computer-Based Education with Precollege Students"
-    },
-    "Bangert-Drowns, 1991": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
-      ],
-      "title": ""
     },
     "Bangert-Drowns, 1992": {
       "doi": "",
@@ -18263,7 +18255,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
       ],
-      "title": ""
+      "title": "The feedback fallacy"
     },
     "Buckland, 1991": {
       "doi": "",
@@ -20885,7 +20877,7 @@
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
         "wiki/concepts/competency-and-assessment/Feedback Literacy.md"
       ],
-      "title": ""
+      "title": "The development of student feedback literacy: Enabling uptake of feedback"
     },
     "Carless, 2019": {
       "doi": "",
@@ -20893,7 +20885,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
       ],
-      "title": ""
+      "title": "Learners' feedback literacy and the longer term: Developing capacity for impact"
     },
     "Carlos Alberto Torres, 1999": {
       "doi": "",
@@ -27282,7 +27274,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
       ],
-      "title": ""
+      "title": "A feedback perspective"
     },
     "Costa et al., 2022": {
       "datasets": [
@@ -40568,7 +40560,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
       ],
-      "title": ""
+      "title": "The distance learning playbook, grades K-12: Teaching for engagement and impact in any setting"
     },
     "Fisher, 1932": {
       "doi": "",
@@ -53403,7 +53395,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
       ],
-      "title": ""
+      "title": "Visible learning: feedback"
     },
     "Hattie & Clarke, 2019": {
       "doi": "",
@@ -53538,7 +53530,7 @@
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
         "wiki/concepts/instruction-pedagogy/Critiques of Visible Learning.md"
       ],
-      "title": ""
+      "title": "10 Mindframes for visible learning: Teaching for success"
     },
     "Hattie & Zierer, 2018": {
       "doi": "",
@@ -53547,6 +53539,14 @@
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md"
       ],
       "title": "10 mindframes for visible learning: Teaching for success"
+    },
+    "Hattie & Zierer, 2019": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+      ],
+      "title": "Visible learning insights"
     },
     "Hattie et al., 1996": {
       "doi": "",
@@ -53744,6 +53744,7 @@
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Pant_2014_VisibleEvidence.md",
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_VonOlberg_2014_GeneralDidactics.md",
         "wiki/arguments/journal-articles/Nordic Psychology/Argument_Nielsen_2021_NordPsych.md",
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
         "wiki/concepts/competency-and-assessment/Success Criteria.md",
         "wiki/concepts/curriculum/Learning Intentions.md",
         "wiki/concepts/instruction-pedagogy/Multi-Grade Classes.md",
@@ -59551,7 +59552,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
       ],
-      "title": ""
+      "title": "Bearing bad news: Reactions to negative performance feedback"
     },
     "Ilgun Dibek et al., 2024": {
       "doi": "",
@@ -66510,7 +66511,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
       ],
-      "title": ""
+      "title": "Threat to identity through positive feedback about academic performance"
     },
     "Kester, 1998": {
       "datasets": [
@@ -66527,7 +66528,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
       ],
-      "title": ""
+      "title": "A systematic literature review of automated feedback generation for programming exercises"
     },
     "Kevin Anthony Hoff & Masooda Bashir, 2015": {
       "doi": "",
@@ -70416,7 +70417,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
       ],
-      "title": ""
+      "title": "Feedback in written instruction: The place of response certitude"
     },
     "Kulhavy & Wager, 1993": {
       "doi": "",
@@ -70424,7 +70425,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
       ],
-      "title": ""
+      "title": "Feedback in programmed instruction: Historical context and implications for practice"
     },
     "Kulhavy, 1990": {
       "datasets": [
@@ -71609,7 +71610,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
       ],
-      "title": ""
+      "title": "The manager as coach as a driver of organizational development"
     },
     "Lag & Saele, 2019": {
       "datasets": [
@@ -86859,7 +86860,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
       ],
-      "title": ""
+      "title": "Time to pause: Giving and receiving feedback in clinical education"
     },
     "Molnar et al., 1999": {
       "doi": "https://doi.org/10.3102/01623737021002165",
@@ -87971,7 +87972,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
       ],
-      "title": ""
+      "title": "Mind your errors: Evidence for a neural mechanism linking growth mind-set to adaptive posterror adjustments"
     },
     "Moser et al., 2014": {
       "doi": "https://doi.org/10.1257/aer.104.10.3222",
@@ -89706,7 +89707,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
       ],
-      "title": ""
+      "title": "Feedback strategies for interactive learning tasks"
     },
     "Narine, 2008": {
       "doi": "",
@@ -91135,7 +91136,7 @@
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
         "wiki/arguments/reports-policy-documents/Argument_Bouckaert_2023_OECD.md"
       ],
-      "title": ""
+      "title": "From monologue to dialogue: improving written feedback processes in mass higher education"
     },
     "Nicolson, 1999": {
       "datasets": [
@@ -91492,6 +91493,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "Do instructional interventions influence college students' critical thinking skills? A meta-analysis"
+    },
+    "Niven & Lamorte, 2016": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+      ],
+      "title": "Objectives and key results: Driving focus, alignment, and engagement with OKRs"
     },
     "Nixon, 1981": {
       "doi": "",
@@ -92221,6 +92230,14 @@
         "wiki/instruments/rubrics/Model-Evidence-Link Matrix.md"
       ],
       "title": ""
+    },
+    "Nuthall & Alton-Lee, 1997": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+      ],
+      "title": "Understanding learning in the classroom. Report to the Ministry of Education. Understanding Learning and Teaching Project 3"
     },
     "Nuthall, 2007": {
       "doi": "",
@@ -95232,7 +95249,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
       ],
-      "title": ""
+      "title": "Building online learning communities: Effective strategies for the virtual classroom"
     },
     "Pallonen, 1998": {
       "doi": "",
@@ -95637,7 +95654,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
       ],
-      "title": ""
+      "title": "Using learning analytics to scale the provision of personalised feedback"
     },
     "Pareto et al., 2022": {
       "doi": "",
@@ -98044,7 +98061,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
       ],
-      "title": ""
+      "title": "PISA 2015 results (Volume II), Policies and practices for successful schools"
     },
     "Pečjak, 2018": {
       "datasets": [
@@ -100418,7 +100435,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
       ],
-      "title": ""
+      "title": "Feedback: All that effort, but what is the effect"
     },
     "Price, 1961": {
       "doi": "",
@@ -101947,7 +101964,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
       ],
-      "title": ""
+      "title": "On the definition of feedback"
     },
     "Ramaswami, 1994": {
       "datasets": [
@@ -108300,7 +108317,7 @@
         "wiki/arguments/reports-policy-documents/Argument_Bouckaert_2023_OECD.md",
         "wiki/concepts/competency-and-assessment/Success Criteria.md"
       ],
-      "title": ""
+      "title": "Formative assessment and the design of instructional systems"
     },
     "Sadler, 2004": {
       "doi": "",
@@ -111577,7 +111594,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
       ],
-      "title": ""
+      "title": "Self-regulatory processes during computer skill acquisition: Goal and self-evaluative influences"
     },
     "Schunk, 1993": {
       "datasets": [
@@ -112437,7 +112454,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
       ],
-      "title": ""
+      "title": "Encyclopedia of the sciences of learning"
     },
     "Seeman & Restrepo, 2023a": {
       "doi": "https://doi.org/10.1002/chem.202203985",
@@ -115826,7 +115843,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
       ],
-      "title": ""
+      "title": "Cooperative learning and achievement: Theory and research"
     },
     "Slavin et al., 2007": {
       "datasets": [
@@ -124113,7 +124130,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
       ],
-      "title": ""
+      "title": "Metamemory accuracy: Effects of feedback and the stability of individual differences"
     },
     "Thompson, 2007": {
       "datasets": [
@@ -128613,7 +128630,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
       ],
-      "title": ""
+      "title": "Goal orientation versus self-regulation: Different labels or different constructs"
     },
     "VanBoden, 2011": {
       "datasets": [
@@ -129577,6 +129594,14 @@
       "seen_in": [],
       "title": "Wer überspringt eine Schulklasse? Befunde zum Klassenüberspringen in Deutschland"
     },
+    "Voerman et al., 2012": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+      ],
+      "title": "Types and frequencies of feedback interventions in classroom interaction in secondary education"
+    },
     "Vogel & Hetmanek, 2016": {
       "doi": "",
       "isbn": "",
@@ -129834,7 +129859,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
       ],
-      "title": ""
+      "title": "Thought and language"
     },
     "Välijärvi et al., 2002": {
       "doi": "",
@@ -133187,6 +133212,14 @@
       ],
       "title": ""
     },
+    "Wiener, 2019": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+      ],
+      "title": "Cybernetics or Control and Communication in the Animal and the Machine"
+    },
     "Wiersema, 1992": {
       "datasets": [
         "eef:peer-tutoring"
@@ -134496,7 +134529,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
       ],
-      "title": ""
+      "title": "The power of feedback revisited: A meta-analysis of educational feedback research"
     },
     "Wissenschaftsrat, 2004": {
       "doi": "",
@@ -139021,7 +139054,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
       ],
-      "title": ""
+      "title": "Toward a better understanding of student perceptions of writing feedback: A mixed methods study"
     },
     "Zumeta, 2009": {
       "datasets": [
@@ -140972,6 +141005,14 @@
       ],
       "title": "寻求教学的“圣杯”——论哈蒂《可见的学习》及教育学的实证倾向"
     },
+    "彭正梅等, 2019": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+      ],
+      "title": "如何培养高阶能力——哈蒂“可见的学习”的视角"
+    },
     "彭正梅等, 2024": {
       "doi": "",
       "isbn": "",
@@ -142396,6 +142437,14 @@
       ],
       "title": ""
     },
+    "董艳, 2020": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+      ],
+      "title": "学生反馈素养论纲: 内涵、模型与发展"
+    },
     "蒋梦麟, 1919e": {
       "doi": "",
       "isbn": "",
@@ -142668,6 +142717,14 @@
         "wiki/concepts/political-economy-geopolitics/Regionness.md"
       ],
       "title": ""
+    },
+    "邓莉等, 2016": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+      ],
+      "title": "通向21世纪技能的学习环境设计———美国《21世纪学习环境路线图》述评"
     },
     "郑辉与李路路, 2009": {
       "doi": "",

@@ -9,7 +9,7 @@ aliases:
 summary: "学习者在多源反馈生态中理解反馈价值、调控情绪抗拒、协同做出评价性判断并将其转化为后续实质性改进决策的核心胜任力与行动倾向。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 22
+related_count: 25
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -41,13 +41,16 @@ related_concepts:
   - "[[Working Memory]]"
   - "[[Cognitive Offloading]]"
   - "[[Epistemic Friction]]"
-related_theories: []
+related_theories:
+  - "[[Growth Mindset]]"
 related_methods: []
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[John Hattie]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Du_Yuan_2026_AIS]]"
+  - "[[Argument_Wu_2021_OER]]"
 confidence: high
 status: active
 created: 2026-09-21
@@ -164,7 +167,7 @@ updated: 2026-12-13
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Du_Yuan_2026_AIS\|Du and Yuan (2026)]] — 系统阐明如何将反馈素养与[[Evaluative Judgement\|评价性判断]]相融合，通过高年级科研方法课中的对抗性质询与多源对比矩阵规程，迫使学生为每次修改独立辩护，成功防御自动化反馈导致的[[Cognitive Offloading\|认知外包]]与能力退化。
-> - [[Argument_Wu_2021_OER|伍绍杨和彭正梅 (2021)]] — 结合社会文化主义 3P 反馈模型与[[John Hattie|哈蒂]]“有评价能力的学习者”构念，阐明[[Student Self-Assessment|自我评价]]能力、[[Growth Mindset|成长型思维]]及师生对话在培育反馈素养中的核心中介作用。
+> - [[Argument_Wu_2021_OER|伍绍杨和彭正梅 (2021)]] — 结合社会文化主义 3P 反馈模型与[[John Hattie|哈蒂]]“有评价能力的学习者”构念，阐明自我评价能力、[[Growth Mindset|成长型思维]]及师生对话在培育反馈素养中的核心中介作用。
 
 ---
 

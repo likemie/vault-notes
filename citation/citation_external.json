@@ -1966,7 +1966,6 @@
     "Bangert-Drowns & Bankert (1990)": "Bangert-Drowns & Bankert, 1990",
     "Bangert-Drowns & Bankert, 1990": "Bangert-Drowns & Bankert, 1990",
     "Bangert-Drowns (1985)": "Bangert-Drowns, 1985",
-    "Bangert-Drowns (1991)": "Bangert-Drowns, 1991",
     "Bangert-Drowns (1992a)": "Bangert-Drowns, 1992a",
     "Bangert-Drowns (1992b)": "Bangert-Drowns, 1992b",
     "Bangert-Drowns (1993)": "Bangert-Drowns, 1993",
@@ -1974,17 +1973,14 @@
     "Bangert-Drowns et al. (1985)": "Bangert-Drowns et al., 1985",
     "Bangert-Drowns et al. (1991a)": "Bangert-Drowns et al., 1991a",
     "Bangert-Drowns et al. (1991b)": "Bangert-Drowns et al., 1991b",
-    "Bangert-Drowns et al. (1991c)": "Bangert-Drowns et al., 1991c",
     "Bangert-Drowns et al. (2004)": "Bangert-Drowns et al., 2004",
     "Bangert-Drowns et al., 1983": "Bangert-Drowns et al., 1983",
     "Bangert-Drowns et al., 1985": "Bangert-Drowns et al., 1985",
-    "Bangert-Drowns et al., 1991": "Bangert-Drowns et al., 1991a",
-    "Bangert-Drowns et al., 1991a": "Bangert-Drowns et al., 1991c",
-    "Bangert-Drowns et al., 1991b": "Bangert-Drowns et al., 1991b",
-    "Bangert-Drowns et al., 1991c": "Bangert-Drowns et al., 1991c",
+    "Bangert-Drowns et al., 1991": "Bangert-Drowns et al., 1991b",
+    "Bangert-Drowns et al., 1991a": "Bangert-Drowns et al., 1991b",
+    "Bangert-Drowns et al., 1991b": "Bangert-Drowns et al., 1991a",
     "Bangert-Drowns et al., 2004": "Bangert-Drowns et al., 2004",
     "Bangert-Drowns, 1985": "Bangert-Drowns, 1985",
-    "Bangert-Drowns, 1991": "Bangert-Drowns, 1991",
     "Bangert-Drowns, 1992": "Bangert-Drowns, 1992a",
     "Bangert-Drowns, 1992a": "Bangert-Drowns, 1992b",
     "Bangert-Drowns, 1992b": "Bangert-Drowns, 1992b",
@@ -12182,8 +12178,10 @@
     "Hattie & Yates, 2014": "Hattie & Yates, 2014",
     "Hattie & Zierer (2017)": "Hattie & Zierer, 2017",
     "Hattie & Zierer (2018)": "Hattie & Zierer, 2018",
+    "Hattie & Zierer (2019)": "Hattie & Zierer, 2019",
     "Hattie & Zierer, 2017": "Hattie & Zierer, 2017",
     "Hattie & Zierer, 2018": "Hattie & Zierer, 2018",
+    "Hattie & Zierer, 2019": "Hattie & Zierer, 2019",
     "Hattie (1987)": "Hattie, 1987",
     "Hattie (1992)": "Hattie, 1992",
     "Hattie (1999)": "Hattie, 1999",
@@ -20849,6 +20847,8 @@
     "Nissen et al., 2016": "Nissen et al., 2016",
     "Niu et al. (2013)": "Niu et al., 2013",
     "Niu et al., 2013": "Niu et al., 2013",
+    "Niven & Lamorte (2016)": "Niven & Lamorte, 2016",
+    "Niven & Lamorte, 2016": "Niven & Lamorte, 2016",
     "Nixon (1981)": "Nixon, 1981",
     "Nixon, 1981": "Nixon, 1981",
     "Niza & Suyanto (2023)": "Niza & Suyanto, 2023",
@@ -21010,6 +21010,8 @@
     "Nussbaum, 1998": "Nussbaum, 1998",
     "Nussbaum, 2000": "Nussbaum, 2000",
     "Nussbaum, 2013": "Nussbaum, 2013",
+    "Nuthall & Alton-Lee (1997)": "Nuthall & Alton-Lee, 1997",
+    "Nuthall & Alton-Lee, 1997": "Nuthall & Alton-Lee, 1997",
     "Nuthall (2007)": "Nuthall, 2007",
     "Nuthall, 2007": "Nuthall, 2007",
     "Nutley (2003)": "Nutley, 2003",
@@ -29531,6 +29533,8 @@
     "Vo et al., 2017": "Vo et al., 2017",
     "Vock et al. (2013)": "Vock et al., 2013",
     "Vock et al., 2013": "Vock et al., 2013",
+    "Voerman et al. (2012)": "Voerman et al., 2012",
+    "Voerman et al., 2012": "Voerman et al., 2012",
     "Vogel & Hetmanek (2016)": "Vogel & Hetmanek, 2016",
     "Vogel & Hetmanek, 2016": "Vogel & Hetmanek, 2016",
     "Vogel (1975)": "Vogel, 1975",
@@ -30352,7 +30356,9 @@
     "Wieman et al. (2008)": "Wieman et al., 2008",
     "Wieman et al., 2008": "Wieman et al., 2008",
     "Wiener (1972)": "Wiener, 1972",
+    "Wiener (2019)": "Wiener, 2019",
     "Wiener, 1972": "Wiener, 1972",
+    "Wiener, 2019": "Wiener, 2019",
     "Wiersema (1992)": "Wiersema, 1992",
     "Wiersema, 1992": "Wiersema, 1992",
     "Wierzbicki (1993)": "Wierzbicki, 1993",
@@ -32166,7 +32172,9 @@
     "强世功, 2010": "强世功, 2010",
     "彭正梅 (2015)": "彭正梅, 2015",
     "彭正梅, 2015": "彭正梅, 2015",
+    "彭正梅等 (2019)": "彭正梅等, 2019",
     "彭正梅等 (2024)": "彭正梅等, 2024",
+    "彭正梅等, 2019": "彭正梅等, 2019",
     "彭正梅等, 2024": "彭正梅等, 2024",
     "彻底关停 (2012)": "彻底关停, 2012",
     "彻底关停 (2017)": "彻底关停, 2017",
@@ -32520,6 +32528,8 @@
     "萨德勒, 1964": "萨德勒, 1964",
     "葛拉德等 (2016)": "葛拉德等, 2016",
     "葛拉德等, 2016": "葛拉德等, 2016",
+    "董艳 (2020)": "董艳, 2020",
+    "董艳, 2020": "董艳, 2020",
     "蒋梦麟 (1919)": "蒋梦麟, 1919",
     "蒋梦麟, 1919": "蒋梦麟, 1919",
     "蒋梦麟, 1919e": "蒋梦麟, 1919",
@@ -32587,6 +32597,8 @@
     "迪克勒等, 2021": "迪克勒等, 2021",
     "邓桂英 (2017)": "邓桂英, 2017",
     "邓桂英, 2017": "邓桂英, 2017",
+    "邓莉等 (2016)": "邓莉等, 2016",
+    "邓莉等, 2016": "邓莉等, 2016",
     "郑辉与李路路 (2009)": "郑辉与李路路, 2009",
     "郑辉与李路路, 2009": "郑辉与李路路, 2009",
     "里兹维与林加德 (2009)": "里兹维与林加德, 2009",
@@ -47150,16 +47162,11 @@
       ],
       "doi": "",
       "identity_keys": [
-        "Bangert-Drowns et al., 1991"
+        "Bangert-Drowns et al., 1991b"
       ],
       "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Education Policy/Argument_Simpson_2017_JEdPolicy.md",
-        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
-        "wiki/concepts/research-methodology/Critique of Meta-analysis.md",
-        "wiki/theories/learning-science-cognitive-science/Behaviorism.md"
-      ],
-      "title": ""
+      "seen_in": [],
+      "title": "Effects of Frequent Classroom Testing"
     },
     "Bangert-Drowns et al., 1991b": {
       "aliases": [
@@ -47168,24 +47175,17 @@
       ],
       "doi": "",
       "identity_keys": [
-        "Bangert-Drowns et al., 1991b"
-      ],
-      "isbn": "",
-      "seen_in": [],
-      "title": "Effects of Frequent Classroom Testing"
-    },
-    "Bangert-Drowns et al., 1991c": {
-      "aliases": [
-        "Bangert-Drowns et al., 1991c",
-        "Bangert-Drowns et al. (1991c)"
-      ],
-      "doi": "",
-      "identity_keys": [
+        "Bangert-Drowns et al., 1991",
         "Bangert-Drowns et al., 1991a"
       ],
       "isbn": "",
-      "seen_in": [],
-      "title": "The Instructional Effect of Feedback in Test-Like Events"
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Education Policy/Argument_Simpson_2017_JEdPolicy.md",
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
+        "wiki/concepts/research-methodology/Critique of Meta-analysis.md",
+        "wiki/theories/learning-science-cognitive-science/Behaviorism.md"
+      ],
+      "title": "The instructional effect of feedback in test-like events"
     },
     "Bangert-Drowns et al., 2004": {
       "aliases": [
@@ -47212,21 +47212,6 @@
       "isbn": "",
       "seen_in": [],
       "title": "Meta-Analysis of Findings on Computer-Based Education with Precollege Students"
-    },
-    "Bangert-Drowns, 1991": {
-      "aliases": [
-        "Bangert-Drowns, 1991",
-        "Bangert-Drowns (1991)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Bangert-Drowns, 1991"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
-      ],
-      "title": ""
     },
     "Bangert-Drowns, 1992a": {
       "aliases": [
@@ -63459,7 +63444,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
       ],
-      "title": ""
+      "title": "The feedback fallacy"
     },
     "Buckland, 1991": {
       "aliases": [
@@ -67862,7 +67847,7 @@
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
         "wiki/concepts/competency-and-assessment/Feedback Literacy.md"
       ],
-      "title": ""
+      "title": "The development of student feedback literacy: Enabling uptake of feedback"
     },
     "Carless, 2019": {
       "aliases": [
@@ -67877,7 +67862,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
       ],
-      "title": ""
+      "title": "Learners' feedback literacy and the longer term: Developing capacity for impact"
     },
     "Carlos Alberto Torres, 1999": {
       "aliases": [
@@ -78486,7 +78471,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
       ],
-      "title": ""
+      "title": "A feedback perspective"
     },
     "Costa et al., 2022": {
       "aliases": [
@@ -100994,7 +100979,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
       ],
-      "title": ""
+      "title": "The distance learning playbook, grades K-12: Teaching for engagement and impact in any setting"
     },
     "Fisher, 1932": {
       "aliases": [
@@ -122468,7 +122453,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
       ],
-      "title": ""
+      "title": "Visible learning: feedback"
     },
     "Hattie & Clarke, 2019": {
       "aliases": [
@@ -122670,7 +122655,7 @@
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
         "wiki/concepts/instruction-pedagogy/Critiques of Visible Learning.md"
       ],
-      "title": ""
+      "title": "10 Mindframes for visible learning: Teaching for success"
     },
     "Hattie & Zierer, 2018": {
       "aliases": [
@@ -122686,6 +122671,21 @@
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md"
       ],
       "title": "10 mindframes for visible learning: Teaching for success"
+    },
+    "Hattie & Zierer, 2019": {
+      "aliases": [
+        "Hattie & Zierer, 2019",
+        "Hattie & Zierer (2019)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Hattie & Zierer, 2019"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+      ],
+      "title": "Visible learning insights"
     },
     "Hattie et al., 1996a": {
       "aliases": [
@@ -122986,6 +122986,7 @@
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Pant_2014_VisibleEvidence.md",
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_VonOlberg_2014_GeneralDidactics.md",
         "wiki/arguments/journal-articles/Nordic Psychology/Argument_Nielsen_2021_NordPsych.md",
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
         "wiki/concepts/competency-and-assessment/Success Criteria.md",
         "wiki/concepts/curriculum/Learning Intentions.md",
         "wiki/concepts/instruction-pedagogy/Multi-Grade Classes.md",
@@ -132790,7 +132791,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
       ],
-      "title": ""
+      "title": "Bearing bad news: Reactions to negative performance feedback"
     },
     "Ilgun Dibek et al., 2024": {
       "aliases": [
@@ -144500,7 +144501,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
       ],
-      "title": ""
+      "title": "Threat to identity through positive feedback about academic performance"
     },
     "Kester, 1998": {
       "aliases": [
@@ -144528,7 +144529,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
       ],
-      "title": ""
+      "title": "A systematic literature review of automated feedback generation for programming exercises"
     },
     "Kevin Anthony Hoff & Masooda Bashir, 2015": {
       "aliases": [
@@ -150966,7 +150967,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
       ],
-      "title": ""
+      "title": "Feedback in written instruction: The place of response certitude"
     },
     "Kulhavy & Wager, 1993": {
       "aliases": [
@@ -150981,7 +150982,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
       ],
-      "title": ""
+      "title": "Feedback in programmed instruction: Historical context and implications for practice"
     },
     "Kulhavy, 1990": {
       "aliases": [
@@ -152899,7 +152900,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
       ],
-      "title": ""
+      "title": "The manager as coach as a driver of organizational development"
     },
     "Lag & Saele, 2019": {
       "aliases": [
@@ -178311,7 +178312,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
       ],
-      "title": ""
+      "title": "Time to pause: Giving and receiving feedback in clinical education"
     },
     "Molnar et al., 1999": {
       "aliases": [
@@ -180113,7 +180114,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
       ],
-      "title": ""
+      "title": "Mind your errors: Evidence for a neural mechanism linking growth mind-set to adaptive posterror adjustments"
     },
     "Moser et al., 2014": {
       "aliases": [
@@ -183070,7 +183071,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
       ],
-      "title": ""
+      "title": "Feedback strategies for interactive learning tasks"
     },
     "Narine, 2008": {
       "aliases": [
@@ -185504,7 +185505,7 @@
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
         "wiki/arguments/reports-policy-documents/Argument_Bouckaert_2023_OECD.md"
       ],
-      "title": ""
+      "title": "From monologue to dialogue: improving written feedback processes in mass higher education"
     },
     "Nicolson, 1999": {
       "aliases": [
@@ -186101,6 +186102,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Do instructional interventions influence college students' critical thinking skills? A meta-analysis"
+    },
+    "Niven & Lamorte, 2016": {
+      "aliases": [
+        "Niven & Lamorte, 2016",
+        "Niven & Lamorte (2016)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Niven & Lamorte, 2016"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+      ],
+      "title": "Objectives and key results: Driving focus, alignment, and engagement with OKRs"
     },
     "Nixon, 1981": {
       "aliases": [
@@ -187299,6 +187315,21 @@
         "wiki/instruments/rubrics/Model-Evidence-Link Matrix.md"
       ],
       "title": ""
+    },
+    "Nuthall & Alton-Lee, 1997": {
+      "aliases": [
+        "Nuthall & Alton-Lee, 1997",
+        "Nuthall & Alton-Lee (1997)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Nuthall & Alton-Lee, 1997"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+      ],
+      "title": "Understanding learning in the classroom. Report to the Ministry of Education. Understanding Learning and Teaching Project 3"
     },
     "Nuthall, 2007": {
       "aliases": [
@@ -192351,7 +192382,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
       ],
-      "title": ""
+      "title": "Building online learning communities: Effective strategies for the virtual classroom"
     },
     "Pallonen, 1998": {
       "aliases": [
@@ -193029,7 +193060,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
       ],
-      "title": ""
+      "title": "Using learning analytics to scale the provision of personalised feedback"
     },
     "Pareto et al., 2022": {
       "aliases": [
@@ -197127,7 +197158,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
       ],
-      "title": ""
+      "title": "PISA 2015 results (Volume II), Policies and practices for successful schools"
     },
     "Pečjak, 2018": {
       "aliases": [
@@ -201153,7 +201184,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
       ],
-      "title": ""
+      "title": "Feedback: All that effort, but what is the effect"
     },
     "Price, 1961": {
       "aliases": [
@@ -203755,7 +203786,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
       ],
-      "title": ""
+      "title": "On the definition of feedback"
     },
     "Ramaswami, 1994": {
       "aliases": [
@@ -214508,7 +214539,7 @@
         "wiki/arguments/reports-policy-documents/Argument_Bouckaert_2023_OECD.md",
         "wiki/concepts/competency-and-assessment/Success Criteria.md"
       ],
-      "title": ""
+      "title": "Formative assessment and the design of instructional systems"
     },
     "Sadler, 2004": {
       "aliases": [
@@ -220002,7 +220033,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
       ],
-      "title": ""
+      "title": "Self-regulatory processes during computer skill acquisition: Goal and self-evaluative influences"
     },
     "Schunk, 1993": {
       "aliases": [
@@ -221444,7 +221475,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
       ],
-      "title": ""
+      "title": "Encyclopedia of the sciences of learning"
     },
     "Seeman & Restrepo, 2023a": {
       "aliases": [
@@ -227076,7 +227107,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
       ],
-      "title": ""
+      "title": "Cooperative learning and achievement: Theory and research"
     },
     "Slavin et al., 2007": {
       "aliases": [
@@ -240875,7 +240906,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
       ],
-      "title": ""
+      "title": "Metamemory accuracy: Effects of feedback and the stability of individual differences"
     },
     "Thompson, 2007": {
       "aliases": [
@@ -248393,7 +248424,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
       ],
-      "title": ""
+      "title": "Goal orientation versus self-regulation: Different labels or different constructs"
     },
     "VanBoden, 2011": {
       "aliases": [
@@ -249946,6 +249977,21 @@
       "seen_in": [],
       "title": "Wer überspringt eine Schulklasse? Befunde zum Klassenüberspringen in Deutschland"
     },
+    "Voerman et al., 2012": {
+      "aliases": [
+        "Voerman et al., 2012",
+        "Voerman et al. (2012)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Voerman et al., 2012"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+      ],
+      "title": "Types and frequencies of feedback interventions in classroom interaction in secondary education"
+    },
     "Vogel & Hetmanek, 2016": {
       "aliases": [
         "Vogel & Hetmanek, 2016",
@@ -250361,7 +250407,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
       ],
-      "title": ""
+      "title": "Thought and language"
     },
     "Välijärvi et al., 2002": {
       "aliases": [
@@ -255943,6 +255989,21 @@
       ],
       "title": ""
     },
+    "Wiener, 2019": {
+      "aliases": [
+        "Wiener, 2019",
+        "Wiener (2019)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Wiener, 2019"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+      ],
+      "title": "Cybernetics or Control and Communication in the Animal and the Machine"
+    },
     "Wiersema, 1992": {
       "aliases": [
         "Wiersema, 1992",
@@ -258139,7 +258200,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
       ],
-      "title": ""
+      "title": "The power of feedback revisited: A meta-analysis of educational feedback research"
     },
     "Wissenschaftsrat, 2004": {
       "aliases": [
@@ -265633,7 +265694,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
       ],
-      "title": ""
+      "title": "Toward a better understanding of student perceptions of writing feedback: A mixed methods study"
     },
     "Zumeta, 2009": {
       "aliases": [
@@ -268974,6 +269035,21 @@
       ],
       "title": "寻求教学的“圣杯”——论哈蒂《可见的学习》及教育学的实证倾向"
     },
+    "彭正梅等, 2019": {
+      "aliases": [
+        "彭正梅等, 2019",
+        "彭正梅等 (2019)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "彭正梅等, 2019"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+      ],
+      "title": "如何培养高阶能力——哈蒂“可见的学习”的视角"
+    },
     "彭正梅等, 2024": {
       "aliases": [
         "彭正梅等, 2024",
@@ -271623,6 +271699,21 @@
       ],
       "title": ""
     },
+    "董艳, 2020": {
+      "aliases": [
+        "董艳, 2020",
+        "董艳 (2020)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "董艳, 2020"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+      ],
+      "title": "学生反馈素养论纲: 内涵、模型与发展"
+    },
     "蒋梦麟, 1919": {
       "aliases": [
         "蒋梦麟, 1919",
@@ -272126,6 +272217,21 @@
         "wiki/concepts/political-economy-geopolitics/Regionness.md"
       ],
       "title": ""
+    },
+    "邓莉等, 2016": {
+      "aliases": [
+        "邓莉等, 2016",
+        "邓莉等 (2016)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "邓莉等, 2016"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+      ],
+      "title": "通向21世纪技能的学习环境设计———美国《21世纪学习环境路线图》述评"
     },
     "郑辉与李路路, 2009": {
       "aliases": [
