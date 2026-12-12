@@ -127,7 +127,7 @@ related_instruments:
 confidence: high
 status: active
 created: 2026-05-04
-updated: 2026-12-08
+updated: 2026-12-13
 ---
 
 > [!def] Feedback
@@ -605,4 +605,5 @@ updated: 2026-12-08
 > - [[Argument_Demantowsky_Waldis_2014_HistoryEducation|Demantowsky and Waldis (2014)]] — 从[[History Didactics|历史教学论]]指出信息性双向反馈与纠错文化无法脱离学科内容运转，须在不同学科文化中差异化操作，并批评高校历史师范评价清一色评定良好的失真反馈文化（pp. 105, 108, 113）。
 > - [[Argument_Meyer_2014_InterpretingData|Meyer (2014, pp. 117, 120, 126–129, 131)]] — 将学生反馈与过程性反馈同列教学深层结构，主张定期征集学生反馈并在教学中即时回馈。
 > - [[Argument_Qvortrup_2019_NordSTEP|Qvortrup (2019)]] — 将反馈定位为应对教师[[Bounded Rationality|有限理性]]与[[Technology Deficit of Education|教育技术赤字]]的持续修正机制，并反驳罗默将其视作集权化监控机器的指控（pp. 4, 6–7）。
+- [[Argument_Wu_2021_OER|伍绍杨和彭正梅 (2021)]] — 梳理行为主义、认知主义与建构主义三种反馈范式，述评[[John Hattie|哈蒂]]三视角四层面反馈矩阵与学习者/社会调节框架，并系统构建时机、互动与技术媒介实践策略。
 

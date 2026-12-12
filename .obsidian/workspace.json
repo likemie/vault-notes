@@ -37,8 +37,7 @@
               "title": "Argument_Wu_2026_ICE"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -255,11 +254,19 @@
       "ai-usage-float:显示或隐藏额度浮窗": false
     }
   },
-  "active": "eb6a64c4fbed8324",
+  "active": "84530f8744b308a7",
   "lastOpenFiles": [
+    "sources/Wu_2021_OER/Wu_2021_OER.pdf",
+    "sources/Wu_2021_OER/figures",
+    "sources/Wu_2021_OER/Wu_2021_OER.md",
+    "sources/Wu_2021_OER",
+    "sources/Wu_2021_OER.md",
+    "sources/Wu_2021_OER.pdf",
+    "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
+    "wiki/arguments/journal-articles/开放教育研究",
+    "wiki/arguments/journal-articles/International and Comparative Education/Argument_Wu_2026_ICE.md",
     "wiki/persons/japan/Nobuyuki Harada.md",
     "wiki/persons/japan/Koyo Yamamori.md",
-    "wiki/arguments/journal-articles/International and Comparative Education/Argument_Wu_2026_ICE.md",
     "sources/Wu_2026_ICE.md",
     "sources/Wu_2026_ICE.pdf",
     "wiki/arguments/journal-articles/比较教育研究/Argument_Wu_2026_ICECN.md",
@@ -276,10 +283,6 @@
     "output/related-updates/Argument_Wu_2026_ICECN-314b2956/batch-016/result.json",
     "output/related-updates/Argument_Wu_2026_ICECN-314b2956/batch-015/result.json",
     "output/related-updates/Argument_Wu_2026_ICECN-314b2956/batch-014/result.json",
-    "output/related-updates/Argument_Wu_2026_ICECN-314b2956/batch-013/result.json",
-    "output/related-updates/Argument_Wu_2026_ICECN-314b2956/batch-012/result.json",
-    "output/related-updates/Argument_Wu_2026_ICECN-314b2956/batch-011/result.json",
-    "output/related-updates/Argument_Wu_2026_ICECN-314b2956/batch-010/result.json",
     "output/related-updates/Argument_Wu_2026_ICECN-314b2956/batch-018/prompt.md",
     "output/related-updates/Argument_Wu_2026_ICECN-314b2956/batch-017/prompt.md",
     "output/related-updates/Argument_Wu_2026_ICECN-314b2956/batch-015/prompt.md",
@@ -289,10 +292,6 @@
     "output/related-updates/Argument_Wu_2026_ICECN-314b2956/batch-012/prompt.md",
     "output/related-updates/Argument_Wu_2026_ICECN-314b2956/batch-011/prompt.md",
     "output/related-updates/Argument_Wu_2026_ICECN-314b2956/batch-009/prompt.md",
-    "output/related-updates/Argument_Wu_2026_ICECN-314b2956/batch-010/prompt.md",
-    "output/related-updates/Argument_Wu_2026_ICECN-314b2956/batch-008/prompt.md",
-    "output/related-updates/Argument_Wu_2026_ICECN-314b2956/batch-006/prompt.md",
-    "output/related-updates/Argument_Wu_2026_ICECN-314b2956/batch-007/prompt.md",
     "sources/Wang_2026_EPR/figures/Wang_2026_EPR_Fig3_Mechanistic_Evaluation_Pipeline.jpg",
     "sources/Wang_2026_EPR/figures/Wang_2026_EPR_Fig2_Design_Space_AI_Cognitive_Models.jpg",
     "sources/Wang_2026_EPR/figures/Wang_2026_EPR_Fig1_Verbal_Theory_to_AI_Cognitive_Models.jpg",

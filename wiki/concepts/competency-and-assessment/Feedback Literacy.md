@@ -51,7 +51,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-21
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 
 （反馈素养）
@@ -164,6 +164,7 @@ updated: 2026-12-12
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Du_Yuan_2026_AIS\|Du and Yuan (2026)]] — 系统阐明如何将反馈素养与[[Evaluative Judgement\|评价性判断]]相融合，通过高年级科研方法课中的对抗性质询与多源对比矩阵规程，迫使学生为每次修改独立辩护，成功防御自动化反馈导致的[[Cognitive Offloading\|认知外包]]与能力退化。
+> - [[Argument_Wu_2021_OER|伍绍杨和彭正梅 (2021)]] — 结合社会文化主义 3P 反馈模型与[[John Hattie|哈蒂]]“有评价能力的学习者”构念，阐明[[Student Self-Assessment|自我评价]]能力、[[Growth Mindset|成长型思维]]及师生对话在培育反馈素养中的核心中介作用。
 
 ---
 

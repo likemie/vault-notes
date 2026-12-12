@@ -8585,6 +8585,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Education Policy/Argument_Simpson_2017_JEdPolicy.md",
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
         "wiki/concepts/research-methodology/Critique of Meta-analysis.md",
         "wiki/theories/learning-science-cognitive-science/Behaviorism.md"
       ],
@@ -8625,6 +8626,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "Meta-Analysis of Findings on Computer-Based Education with Precollege Students"
+    },
+    "Bangert-Drowns, 1991": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+      ],
+      "title": ""
     },
     "Bangert-Drowns, 1992": {
       "doi": "",
@@ -18248,6 +18257,14 @@
       "seen_in": [],
       "title": "A field experimental study of analytical problem solving competence—Investigating effects of training and transfer"
     },
+    "Buckingham & Goodall, 2019": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+      ],
+      "title": ""
+    },
     "Buckland, 1991": {
       "doi": "",
       "isbn": "",
@@ -20865,7 +20882,16 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
         "wiki/concepts/competency-and-assessment/Feedback Literacy.md"
+      ],
+      "title": ""
+    },
+    "Carless, 2019": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
       ],
       "title": ""
     },
@@ -27249,6 +27275,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "Implicit theories of intelligence and academic achievement: A meta-analysis"
+    },
+    "Costa & Garmston, 2017": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+      ],
+      "title": ""
     },
     "Costa et al., 2022": {
       "datasets": [
@@ -40528,6 +40562,14 @@
       ],
       "title": ""
     },
+    "Fisher et al., 2020": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+      ],
+      "title": ""
+    },
     "Fisher, 1932": {
       "doi": "",
       "isbn": "",
@@ -53355,6 +53397,14 @@
       ],
       "title": ""
     },
+    "Hattie & Clarke, 2018": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+      ],
+      "title": ""
+    },
     "Hattie & Clarke, 2019": {
       "doi": "",
       "isbn": "",
@@ -53452,6 +53502,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Nordic Psychology/Argument_Nielsen_2021_NordPsych.md",
         "wiki/arguments/journal-articles/Review of Education/Argument_Hogan_2013_ROE.md",
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md",
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_AsGoodAsGold.md",
         "wiki/concepts/competency-and-assessment/Proxies for Learning.md",
@@ -53484,6 +53535,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
         "wiki/concepts/instruction-pedagogy/Critiques of Visible Learning.md"
       ],
       "title": ""
@@ -53650,6 +53702,7 @@
         "wiki/arguments/journal-articles/Paideia/Argument_Qvortrup_2015_Paideia.md",
         "wiki/arguments/journal-articles/Review of Education/Argument_Hogan_2013_ROE.md",
         "wiki/arguments/journal-articles/Zeitschrift für Erziehungswissenschaft/Argument_Wecker_2016_ZfE.md",
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
         "wiki/arguments/reports-policy-documents/Argument_Bouckaert_2023_OECD.md",
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md",
         "wiki/concepts/competency-and-assessment/Academic Achievement.md",
@@ -53660,8 +53713,7 @@
         "wiki/concepts/educational-philosophy/Blind Spot in Observation.md",
         "wiki/concepts/educational-philosophy/Constructivist Paradigm.md",
         "wiki/concepts/educational-philosophy/Disciplina and Doctrina.md",
-        "wiki/concepts/educational-philosophy/Learnification.md",
-        "wiki/concepts/educational-philosophy/Scientism.md"
+        "wiki/concepts/educational-philosophy/Learnification.md"
       ],
       "title": "Visible Learning: A Synthesis of Over 800 Meta-Analyses Relating to Achievement"
     },
@@ -59490,6 +59542,14 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/science-policy/Author Contribution Disclosures.md"
+      ],
+      "title": ""
+    },
+    "Ilgen & Davis, 2000": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
       ],
       "title": ""
     },
@@ -66444,6 +66504,14 @@
       ],
       "title": ""
     },
+    "Kessels et al., 2008": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+      ],
+      "title": ""
+    },
     "Kester, 1998": {
       "datasets": [
         "eef:mentoring"
@@ -66452,6 +66520,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "Year two program evaluation report  Academic volunteer and mentor program. Giano Intermediate School."
+    },
+    "Keuning et al., 2018": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+      ],
+      "title": ""
     },
     "Kevin Anthony Hoff & Masooda Bashir, 2015": {
       "doi": "",
@@ -68337,6 +68413,7 @@
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Wiliam_2019_ERE.md",
         "wiki/arguments/journal-articles/Journal of Education Policy/Argument_Simpson_2017_JEdPolicy.md",
         "wiki/arguments/journal-articles/Nordic Psychology/Argument_Nielsen_2021_NordPsych.md",
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
         "wiki/concepts/educational-leadership-administration/Neo-Taylorism.md",
         "wiki/concepts/instruction-pedagogy/Critiques of Visible Learning.md",
         "wiki/concepts/instruction-pedagogy/Feedback.md",
@@ -70333,6 +70410,22 @@
       ],
       "title": ""
     },
+    "Kulhavy & Stock, 1989": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+      ],
+      "title": ""
+    },
+    "Kulhavy & Wager, 1993": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+      ],
+      "title": ""
+    },
     "Kulhavy, 1990": {
       "datasets": [
         "eef:feedback"
@@ -71509,6 +71602,14 @@
         "wiki/facts/australia/NAPLAN.md"
       ],
       "title": "Put professional judgement of teachers first or we’ll never get the systemic education improvements we all want"
+    },
+    "Ladyshewsky, 2010": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+      ],
+      "title": ""
     },
     "Lag & Saele, 2019": {
       "datasets": [
@@ -86752,6 +86853,14 @@
       ],
       "title": ""
     },
+    "Molloy, 2009": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+      ],
+      "title": ""
+    },
     "Molnar et al., 1999": {
       "doi": "https://doi.org/10.3102/01623737021002165",
       "isbn": "",
@@ -87853,6 +87962,14 @@
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch20.md",
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch21.md"
+      ],
+      "title": ""
+    },
+    "Moser et al., 2011": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
       ],
       "title": ""
     },
@@ -89583,6 +89700,14 @@
       "seen_in": [],
       "title": "Mindfulness training for elementary school students"
     },
+    "Narciss, 2008": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+      ],
+      "title": ""
+    },
     "Narine, 2008": {
       "doi": "",
       "isbn": "",
@@ -90963,6 +91088,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md",
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_AsGoodAsGold.md"
       ],
@@ -91006,6 +91132,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
         "wiki/arguments/reports-policy-documents/Argument_Bouckaert_2023_OECD.md"
       ],
       "title": ""
@@ -92100,6 +92227,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/New Zealand Journal of Educational Studies/Argument_Snook_2010_NZJES.md",
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md",
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_AsGoodAsGold.md",
         "wiki/concepts/research-methodology/Critique of Meta-analysis.md",
@@ -95098,6 +95226,14 @@
       ],
       "title": ""
     },
+    "Palloff & Pratt, 2007": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+      ],
+      "title": ""
+    },
     "Pallonen, 1998": {
       "doi": "",
       "isbn": "",
@@ -95492,6 +95628,14 @@
       "isbn": "",
       "seen_in": [
         "wiki/facts/chile/Ley SEP.md"
+      ],
+      "title": ""
+    },
+    "Pardo et al., 2019": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
       ],
       "title": ""
     },
@@ -97894,6 +98038,14 @@
       "seen_in": [],
       "title": "The effects of adjunct questions and feedback on improving the reading comprehension skills of learning-disabled adolescents"
     },
+    "Peña-López, 2016": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+      ],
+      "title": ""
+    },
     "Pečjak, 2018": {
       "datasets": [
         "eef:reading-comprehension-strategies"
@@ -100260,6 +100412,14 @@
       ],
       "title": ""
     },
+    "Price et al., 2010": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+      ],
+      "title": ""
+    },
     "Price, 1961": {
       "doi": "",
       "isbn": "",
@@ -101780,6 +101940,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "Promoting broad and stable improvements in low-income children's numerical knowledge through playing number board games"
+    },
+    "Ramaprasad, 1983": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+      ],
+      "title": ""
     },
     "Ramaswami, 1994": {
       "datasets": [
@@ -108128,6 +108296,7 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
         "wiki/arguments/reports-policy-documents/Argument_Bouckaert_2023_OECD.md",
         "wiki/concepts/competency-and-assessment/Success Criteria.md"
       ],
@@ -111402,6 +111571,14 @@
       "seen_in": [],
       "title": "Integrating self-regulation in whole-class reciprocal teaching  A moderator-mediator analysis of incremental effects on fifth graders' reading comprehension"
     },
+    "Schunk & Ertmer, 1999": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+      ],
+      "title": ""
+    },
     "Schunk, 1993": {
       "datasets": [
         "eef:feedback"
@@ -112253,6 +112430,14 @@
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_VonOlberg_2014_GeneralDidactics.md"
       ],
       "title": "General didactics and instructional design. Living in parallel worlds"
+    },
+    "Seel, 2011": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+      ],
+      "title": ""
     },
     "Seeman & Restrepo, 2023a": {
       "doi": "https://doi.org/10.1002/chem.202203985",
@@ -115634,6 +115819,14 @@
         "wiki/persons/us/Robert Slavin.md"
       ],
       "title": "The Relationship Between Sample Sizes and Effect Sizes in Systematic Reviews in Education"
+    },
+    "Slavin et al., 2003": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+      ],
+      "title": ""
     },
     "Slavin et al., 2007": {
       "datasets": [
@@ -123914,6 +124107,14 @@
       ],
       "title": ""
     },
+    "Thompson, 1998": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+      ],
+      "title": ""
+    },
     "Thompson, 2007": {
       "datasets": [
         "eef:feedback"
@@ -128406,6 +128607,14 @@
       ],
       "title": ""
     },
+    "Van-Dijk & Kluger, 2001": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+      ],
+      "title": ""
+    },
     "VanBoden, 2011": {
       "datasets": [
         "eef:small-group-tuition"
@@ -129618,6 +129827,14 @@
         "wiki/theories/educational-philosophy/Third Generation Activity Theory.md"
       ],
       "title": "Mind in society: The development of higher psychological processes"
+    },
+    "Vygotsky, 1986": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+      ],
+      "title": ""
     },
     "Välijärvi et al., 2002": {
       "doi": "",
@@ -134273,6 +134490,14 @@
       ],
       "title": ""
     },
+    "Wisniewski et al., 2020": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+      ],
+      "title": ""
+    },
     "Wissenschaftsrat, 2004": {
       "doi": "",
       "isbn": "",
@@ -138787,6 +139012,14 @@
         "wiki/arguments/books/Parreira do Amaral(Ed.)_2022_Springer/Argument_Moisio_2022_Springer.md",
         "wiki/concepts/political-economy-geopolitics/Knowledge-Based Economization.md",
         "wiki/concepts/political-economy-geopolitics/Spatial Sortings.md"
+      ],
+      "title": ""
+    },
+    "Zumbrunn et al., 2016": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
       ],
       "title": ""
     },
