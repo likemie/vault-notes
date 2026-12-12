@@ -5,7 +5,7 @@ aliases:
 summary: "John Hattie 发起的教育证据综合与学校改进框架，主张通过汇总海量元分析建立 d=0.40 关节点相对有效性判准，将教师确立为成就变异的核心因果枢纽（30%），依托学业进阶、显性成功标准与形成性反馈重塑教学评价性判断。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 261
+related_count: 264
 related_level: 26
 related_stars: "💎💎💎💎💎💎💎💎⭐⭐"
 related_color: "#ddd6fe"
@@ -153,6 +153,8 @@ related_theories:
   - "[[Layered Abstraction Framework]]"
   - "[[Didactic Triangle]]"
   - "[[Legitimation Crisis]]"
+  - "[[Social Topology]]"
+  - "[[Spatial-Temporalities]]"
 related_methods:
   - "[[Meta-analysis]]"
   - "[[Research Synthesis]]"
@@ -282,10 +284,11 @@ related_arguments:
   - "[[Argument_Eacott_2017_SLM]]"
   - "[[Argument_Nielsen_2021_IRTP]]"
   - "[[Argument_Handley_2021_JFDL]]"
+  - "[[Argument_Wu_2026_ICECN]]"
 confidence: high
 status: active
 created: 2026-05-02
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 
 > [!tip] 知识网络与子条目维护分流指引
@@ -627,4 +630,5 @@ updated: 2026-12-12
 > - [[Argument_Handley_2021_JFDL|Handley and Hastings (2021)]] — 反思将哈蒂四项学校可控领域作为形成性观察透镜开展特许中学质性单[[Case Study|案例研究]]（Hasting & Handley, 2019）的设计迭代与角色调适。
 > - [[Argument_McKnight_2020_Discourse|McKnight and Whitburn (2020)]] — 从文化政治、视觉文化与包容性教育视角提出七项批判，揭示 VL 如何借全景监控、品牌垄断与能力主义规范去专业化教师并排斥多元学习者（pp. 32–42）。
 > - [[Argument_Wu_Peng_2025_RED|伍绍杨和彭正梅 (2025)]] — 运用分层抽象框架整合可见的学习元分析与神经科学机制，提炼六大共通性主题并推进教师循证专业发展。
+> - [[Argument_Wu_2026_ICECN|伍绍杨和彭正梅 (2026)]] — 从空间理论、[[Social Topology|社会拓扑学]]与[[Spatial-Temporalities|空间-时间性]]视角比较可见的学习的全球迁移，概括政策嵌入型、学术对话型与商业驱动型三种模式。
 

@@ -8,7 +8,7 @@ summary: "Bartlett 与 Vavrus 提出的突破传统封闭单元的比较研究�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 71
+method_related_count: 78
 method_related_level: 7
 method_related_stars: "💎💎⭐"
 method_related_color: "#dbeafe"
@@ -21,6 +21,7 @@ tags:
   - policy-analysis
   - method/qualitative
 related_concepts:
+  - "[[Scale in Higher Education]]"
   - "[[State Educational Sovereignty]]"
   - "[[Unit of Analysis]]"
   - "[[Policy Mobility]]"
@@ -38,16 +39,19 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Evidence-Based Policy-Making]]"
   - "[[Geopolitics]]"
+  - "[[Visible Learning]]"
   - "[[Graduate Attributes]]"
+  - "[[Datafication of Education]]"
   - "[[Data Infrastructure]]"
   - "[[Policy Conditionalities]]"
   - "[[Multilateral Development Bank]]"
   - "[[Test Production]]"
-  - "[[Scale in Higher Education]]"
   - "[[Areas of Knowledge]]"
   - "[[Knowledge Diplomacy]]"
   - "[[Knowledge Power]]"
   - "[[Externalization]]"
+  - "[[Research Universities]]"
+  - "[[New Public Management]]"
 related_theories:
   - "[[Cultural Political Economy]]"
   - "[[World-Systems Theory]]"
@@ -66,6 +70,8 @@ related_methods:
   - "[[Vertical Case Study]]"
   - "[[Mixed Methods Research]]"
 related_persons:
+  - "[[Lesley Bartlett]]"
+  - "[[Frances Vavrus]]"
   - "[[Robert Arnove]]"
 related_facts:
   - "[[GATS and Trade in Education Services]]"
@@ -89,6 +95,7 @@ related_arguments:
   - "[[Argument_Qu_2024_IJED]]"
   - "[[Argument_Vavrus_2006_CICE]]"
   - "[[Argument_Steiner-Khamsi_2024_UNESCO]]"
+  - "[[Argument_Wu_2026_ICECN]]"
   - "[[Argument_SpronkenSmith_2024_AEHE]]"
   - "[[Argument_Hartong_Forschler_2019_BDS]]"
   - "[[Argument_Grindley_1994_JPAM]]"
@@ -100,16 +107,16 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-19
-updated: 2026-11-26
+updated: 2026-12-13
 ---
 
 ---
 
 > [!def] Comparative Case Study
-> 比较[[Case Study|案例研究]]（Comparative Case Study, CCS）是由巴特利特与瓦夫鲁斯（Bartlett & Vavrus, 2017）提出的一种突破传统封闭单元假设的质性比较研究方法。CCS 确立了**过程性的“建构案例”（casing）** 取向，强调案例是在研究过程中被理论与实证选择持续生产出来的。通过**水平轴**（跨地点比较复杂连接的政策展开）、**垂直轴**（跨越微观、国家与超国家多重尺度）与**横贯轴**（历时性追溯历史沿革）的三维协同运作，实现对复杂社会与教育治理现象的立体剖析。[[Argument_Erfurth_2022_education-hubs|(Erfurth, 2022, p. 202)]]; [[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, pp. 108–110)]]
+> 比较[[Case Study|案例研究]]（Comparative Case Study, CCS）是由[[Lesley Bartlett|巴特利特]]与[[Frances Vavrus|瓦夫鲁斯]]（Bartlett & Vavrus, 2017）提出的一种突破传统封闭单元假设的质性比较研究方法。CCS 确立了**过程性的“建构案例”（casing）** 取向，强调案例是在研究过程中被理论与实证选择持续生产出来的。通过**水平轴**（跨地点比较复杂连接的政策展开）、**垂直轴**（跨越微观、国家与超国家多重尺度）与**横贯轴**（历时性追溯历史沿革）的三维协同运作，实现对复杂社会与教育治理现象的立体剖析。[[Argument_Erfurth_2022_education-hubs|(Erfurth, 2022, p. 202)]]; [[Argument_Arnove_2009_WorldSystems|(Arnove, 2009, pp. 108–110)]]
 
 > [!method-scope] 方法范围
-> - **研究对象** 深度嵌入全球与区域网络、跨越多重空间尺度且随历史演进的教育政策、制度革新、多边治理项目及微观课堂实践。
+> - **研究对象** 深度嵌入全球与区域网络、跨越多重[[Scale in Higher Education|空间尺度]]且随历史演进的教育政策、制度革新、多边治理项目及微观课堂实践。
 > - **问题类型** 全球化模式在地方的转化、协商与抵制机制；超国家规制与民族[[State Educational Sovereignty|国家教育主权]]的再谈判；跨越不同地缘环境的政策混合体（policy-mix）比较。
 > - **[[Unit of Analysis|分析单位]]** 跨尺度的网络节点，涵盖微观教室与社区行动者、中观地方与国家行政机构，以及宏观超国家经贸与金融组织。
 > - **输出形式** 三维比较案例矩阵、多标度[[Policy Mobility|政策流动]]图景、历时生成性制度叙事与[[Rich and Thick Description|深描]]案例集。
@@ -198,8 +205,9 @@ updated: 2026-11-26
 > - [[Argument_Steiner-Khamsi_2024_UNESCO|Steiner-Khamsi, Faul, et al. (2024)]] — 采用部门间对照比较案例研究设计，对比全球教育治理与全球公共卫生部门在证据层级、知识转化平台与多边治理机制上的异同，提炼教育[[Evidence-Based Policy-Making|循证决策]]改革的借鉴路径（pp. 28–29）。
 > - [[Argument_Arnove_2009_WorldSystems|Arnove (2009, pp. 108–110, 112)]] — 评析比较教育学者如何通过精细的多地点多标度比较[[Case Study|案例研究]]（CCS），结合几内亚与美法阅读教学、以色列分权改革、印度女教师培训、巴布亚新几内亚乡村反抗及巴勒斯坦幼教机构，示范贯通跨国标准、国家中介与微观课堂的跨尺度“双重视野”分析策略。
 > - [[Argument_Erfurth_2022_education-hubs|Erfurth (2022)]] — 运用 CCS 框架比较新加坡与阿联酋的[[International Education Hubs|国际教育枢纽]]建设，重点利用横贯维度追溯 1990–2018 年间全球金融危机与[[Geopolitics|地缘政治]]对多领域政策混合体的历史重塑。
+> - [[Argument_Wu_2026_ICECN|伍绍杨和彭正梅 (2026)]] — 结合空间理论比较[[Visible Learning|可见的学习]]在八国的全球迁移，划分政策嵌入型、学术对话型与商业驱动型三种模式。
 > - [[Argument_SpronkenSmith_2024_AEHE|Spronken-Smith et al. (2024)]] — 采用比较案例研究设计结合[[Mixed Methods Research|混合方法]]，对比两所美国大学和一所新西兰大学的博士[[Graduate Attributes|毕业生特质]]发展与职场迁移，以制度差异下的模式一致性推断博士培养的结构性特征。
-> - [[Argument_Hartong_Forschler_2019_BDS|Hartong and Förschler (2019)]] — 采用比较案例研究设计，对比美德两国联邦体制下的教育数据化先锋州（马萨诸塞州与汉堡），系统考察州级教育行政机构中[[Data Infrastructure|数据基础设施]]的社会-技术实践与治理张力。
+> - [[Argument_Hartong_Forschler_2019_BDS|Hartong and Förschler (2019)]] — 采用比较案例研究设计，对比美德两国联邦体制下的[[Datafication of Education|教育数据化]]先锋州（马萨诸塞州与汉堡），系统考察州级教育行政机构中[[Data Infrastructure|数据基础设施]]的社会-技术实践与治理张力。
 > - [[Argument_Grindley_1994_JPAM|Grindley et al. (1994)]] — 采用国际比较案例研究设计，深度对比美国 [[Sematech]]、日本 [[VLSI Project|VLSI]] 项目 及欧洲 [[ESPRIT]]、[[JESSI]] 等跨国高技术研发联盟的治理结构与演进轨迹，提炼高技术公私协同联盟的制度设计准则。
 > - [[Argument_Castro_2009_MultilateralBanks|Castro (2009, pp. 466–467)]] — 运用比较案例研究设计，深度对比玻利维亚、巴拉圭、摩洛哥与巴西等国的教育[[Policy Conditionalities|贷款附加条件]]谈判与执行轨迹，归纳[[Multilateral Development Bank|多边开发银行]]强推体制改革失败与借贷国渐进协商成功的制度边界条件。
 > - [[Argument_Morgan_Shahjahan_2014_CE|Morgan and Shahjahan (2014)]] — 采用比较案例研究设计，横向对比 [[PISA]] 与 [[OECD AHELO Project|AHELO]] [[Test Production|测验生产]]早期阶段，通过档案挖掘与多[[Scale in Higher Education|尺度分析]]揭示跨国组织如何调动经验声誉、知识网络与官僚资源确立全球教育治理的合法权力。
@@ -207,5 +215,5 @@ updated: 2026-11-26
 > - [[Argument_Grek_2009_JEdPolicy|Grek (2009)]] — 采用跨国比较案例研究设计，横向对比德国、英格兰、苏格兰与芬兰对 PISA 测评的政策反响，并在垂直尺度上追踪[[OECD|经合组织]]与[[European Commission|欧盟委员会]]的数据动员，实证揭示全球指标与国内政治议程的[[Externalization|策略性外在化]]机制（pp. 28–35）。
 > - [[Argument_Chou_2017_PolSoc|Chou and Ravinet (2017)]] — 采用基于政策部门的跨区域比较案例研究设计，深度对比欧洲与东南亚高等教育区域治理的制度建构路径，揭示两地在政策理念、组织分工与知识话语吸纳机制上的类型差异（pp. 146–148）。
 > - [[Argument_Qu_2024_IJED|Qu and Dai (2024)]] — 采用比较案例研究设计，系统对比中国长三角、[[Guangdong-Hong Kong-Macau Greater Bay Area|粤港澳大湾区]]与海南自贸港三个国际教育枢纽的办学形态、产学政合作机制与区域经济转型路径。
-> - [[Argument_Maassen_Stensaker_2019_HEQ|Maassen and Stensaker (2019)]] — 采用国际比较案例研究设计，深度对比 5 国领先研究型大学中 4 个学科院系的内部治理与管理实践，实证揭示科层强化下行政专门化与学术活动之间的脱钩机制（pp. 459–460）。
-> - [[Argument_Ryttberg_Geschwind_2021_TEM|Ryttberg and Geschwind (2021)]] — 基于相似性原则选取荷兰与挪威各一所研究型大学开展比较案例研究，在稳定财政与 NPM 契约治理背景下对比两校专业支持服务的集权重组路径（pp. 50–51）。
+> - [[Argument_Maassen_Stensaker_2019_HEQ|Maassen and Stensaker (2019)]] — 采用国际比较案例研究设计，深度对比 5 国领先[[Research Universities|研究型大学]]中 4 个学科院系的内部治理与管理实践，实证揭示科层强化下行政专门化与学术活动之间的脱钩机制（pp. 459–460）。
+> - [[Argument_Ryttberg_Geschwind_2021_TEM|Ryttberg and Geschwind (2021)]] — 基于相似性原则选取荷兰与挪威各一所研究型大学开展比较案例研究，在稳定财政与 [[New Public Management|NPM]] 契约治理背景下对比两校专业支持服务的集权重组路径（pp. 50–51）。

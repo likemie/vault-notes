@@ -2480,6 +2480,7 @@
     "Beech (2005)": "Beech, 2005",
     "Beech (2006a)": "Beech, 2006a",
     "Beech (2006b)": "Beech, 2006b",
+    "Beech (2011)": "Beech, 2011",
     "Beech (2015)": "Beech, 2015",
     "Beech (2023)": "Beech, 2023",
     "Beech, 1994": "Beech, 1994",
@@ -2488,6 +2489,7 @@
     "Beech, 2006": "Beech, 2006a",
     "Beech, 2006a": "Beech, 2006a",
     "Beech, 2006b": "Beech, 2006b",
+    "Beech, 2011": "Beech, 2011",
     "Beech, 2015": "Beech, 2015",
     "Beech, 2023": "Beech, 2023",
     "Beelen & Jones (2015)": "Beelen & Jones, 2015",
@@ -8136,6 +8138,10 @@
     "Education Datalab, 2019": "Education Datalab, 2019",
     "Education Media Centre (2013)": "Education Media Centre, 2013",
     "Education Media Centre, 2013": "Education Media Centre, 2013",
+    "Education Review Office (2015)": "Education Review Office, 2015",
+    "Education Review Office (2018)": "Education Review Office, 2018",
+    "Education Review Office, 2015": "Education Review Office, 2015",
+    "Education Review Office, 2018": "Education Review Office, 2018",
     "Education Scotland & The Wood Foundation (2022)": "Education Scotland & The Wood Foundation, 2022",
     "Education Scotland & The Wood Foundation, 2022": "Education Scotland & The Wood Foundation, 2022",
     "Education Scotland (2022)": "Education Scotland, 2022",
@@ -15890,6 +15896,8 @@
     "Kreiner & Christensen, 2014": "Kreiner & Christensen, 2014",
     "Krejcie & Morgan (1970)": "Krejcie & Morgan, 1970",
     "Krejcie & Morgan, 1970": "Krejcie & Morgan, 1970",
+    "Krejsler & Moos (2021)": "Krejsler & Moos, 2021",
+    "Krejsler & Moos, 2021": "Krejsler & Moos, 2021",
     "Kremer (2000)": "Kremer, 2000",
     "Kremer, 2000": "Kremer, 2000",
     "Kreps (1966)": "Kreps, 1966",
@@ -19003,7 +19011,9 @@
     "McLean, 1995": "McLean, 1995",
     "McLeod (2012)": "McLeod, 2012",
     "McLeod (2017)": "McLeod, 2017",
+    "McLeod et al. (2017)": "McLeod et al., 2017",
     "McLeod et al. (2018)": "McLeod et al., 2018",
+    "McLeod et al., 2017": "McLeod et al., 2017",
     "McLeod et al., 2018": "McLeod et al., 2018",
     "McLeod, 2012": "McLeod, 2012",
     "McLeod, 2017": "McLeod, 2017",
@@ -22272,6 +22282,8 @@
     "Petrosino et al., 2013": "Petrosino et al., 2013",
     "Petscher (2010)": "Petscher, 2010",
     "Petscher, 2010": "Petscher, 2010",
+    "Pettersson (2020)": "Pettersson, 2020",
+    "Pettersson, 2020": "Pettersson, 2020",
     "Petticrew & Roberts (2003)": "Petticrew & Roberts, 2003",
     "Petticrew & Roberts (2006)": "Petticrew & Roberts, 2006",
     "Petticrew & Roberts, 2003": "Petticrew & Roberts, 2003",
@@ -28906,6 +28918,8 @@
     "UIDP, 2024": "UIDP, 2024",
     "UIS (2019)": "UIS, 2019",
     "UIS, 2019": "UIS, 2019",
+    "UK Department for Education (2016)": "UK Department for Education, 2016",
+    "UK Department for Education, 2016": "UK Department for Education, 2016",
     "UK Parliament (2021)": "UK Parliament, 2021",
     "UK Parliament, 2021": "UK Parliament, 2021",
     "UNCTAD (2016)": "UNCTAD, 2016",
@@ -29983,7 +29997,9 @@
     "Wecker & Fischer, 2014": "Wecker & Fischer, 2014",
     "Wecker (2013)": "Wecker, 2013",
     "Wecker et al. (2013)": "Wecker et al., 2013",
+    "Wecker et al. (2017)": "Wecker et al., 2017",
     "Wecker et al., 2013": "Wecker et al., 2013",
+    "Wecker et al., 2017": "Wecker et al., 2017",
     "Wecker, 2013": "Wecker, 2013",
     "Wedeen et al. (2002)": "Wedeen et al., 2002",
     "Wedeen et al., 2002": "Wedeen et al., 2002",
@@ -31539,7 +31555,9 @@
     "Zierer (2013b)": "Zierer, 2013b",
     "Zierer (2021)": "Zierer, 2021",
     "Zierer et al. (2013)": "Zierer et al., 2013",
+    "Zierer et al. (2018)": "Zierer et al., 2018",
     "Zierer et al., 2013": "Zierer et al., 2013",
+    "Zierer et al., 2018": "Zierer et al., 2018",
     "Zierer, 2013": "Zierer, 2013b",
     "Zierer, 2013a": "Zierer, 2013b",
     "Zierer, 2013b": "Zierer, 2013a",
@@ -31810,6 +31828,8 @@
     "Şimşek, 2021": "Şimşek, 2021",
     "万闻华和方长春 (2008)": "万闻华和方长春, 2008",
     "万闻华和方长春, 2008": "万闻华和方长春, 2008",
+    "三好大树和高益民 (2025)": "三好大树和高益民, 2025",
+    "三好大树和高益民, 2025": "三好大树和高益民, 2025",
     "世界银行 (1964)": "世界银行, 1964",
     "世界银行 (1991)": "世界银行, 1991",
     "世界银行, 1964": "世界银行, 1964",
@@ -32084,6 +32104,8 @@
     "张玉婷, 2016": "张玉婷, 2016",
     "强世功 (2010)": "强世功, 2010",
     "强世功, 2010": "强世功, 2010",
+    "彭正梅等 (2024)": "彭正梅等, 2024",
+    "彭正梅等, 2024": "彭正梅等, 2024",
     "彻底关停 (2012)": "彻底关停, 2012",
     "彻底关停 (2017)": "彻底关停, 2017",
     "彻底关停, 2012": "彻底关停, 2012",
@@ -50727,7 +50749,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Beech_2025_CE.md"
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Beech_2025_CE.md",
+        "wiki/arguments/journal-articles/比较教育研究/Argument_Wu_2026_ICECN.md"
       ],
       "title": "Replacing Old Spatial Empires of the Mind: Rethinking Space and Place Through Network Spatiality"
     },
@@ -50836,6 +50859,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/facts/global/Organisation for European Economic Co-operation.md"
+      ],
+      "title": ""
+    },
+    "Beech, 2011": {
+      "aliases": [
+        "Beech, 2011",
+        "Beech (2011)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Beech, 2011"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/比较教育研究/Argument_Wu_2026_ICECN.md"
       ],
       "title": ""
     },
@@ -78850,6 +78888,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/比较教育研究/Argument_Wu_2026_ICECN.md",
         "wiki/concepts/educational-philosophy/Postpositivism.md"
       ],
       "title": ""
@@ -78961,6 +79000,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/比较教育研究/Argument_Wu_2026_ICECN.md",
         "wiki/concepts/political-economy-geopolitics/Re-Westernisation.md"
       ],
       "title": ""
@@ -92610,6 +92650,36 @@
       "isbn": "",
       "seen_in": [
         "wiki/facts/uk/Education Media Centre.md"
+      ],
+      "title": ""
+    },
+    "Education Review Office, 2015": {
+      "aliases": [
+        "Education Review Office, 2015",
+        "Education Review Office (2015)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Education Review Office, 2015"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/比较教育研究/Argument_Wu_2026_ICECN.md"
+      ],
+      "title": ""
+    },
+    "Education Review Office, 2018": {
+      "aliases": [
+        "Education Review Office, 2018",
+        "Education Review Office (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Education Review Office, 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/比较教育研究/Argument_Wu_2026_ICECN.md"
       ],
       "title": ""
     },
@@ -131816,6 +131886,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/比较教育研究/Argument_Wu_2026_ICECN.md",
         "wiki/concepts/instruction-pedagogy/Individualised Instruction.md",
         "wiki/concepts/instruction-pedagogy/Student-Teacher Relationship.md",
         "wiki/facts/global/PISA.md"
@@ -149714,6 +149785,21 @@
       ],
       "title": ""
     },
+    "Krejsler & Moos, 2021": {
+      "aliases": [
+        "Krejsler & Moos, 2021",
+        "Krejsler & Moos (2021)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Krejsler & Moos, 2021"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/比较教育研究/Argument_Wu_2026_ICECN.md"
+      ],
+      "title": ""
+    },
     "Kremer, 2000": {
       "aliases": [
         "Kremer, 2000",
@@ -153664,7 +153750,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Beech_2025_CE.md"
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Beech_2025_CE.md",
+        "wiki/arguments/journal-articles/比较教育研究/Argument_Wu_2026_ICECN.md"
       ],
       "title": "Spatial Theorizing in Comparative and International Education Research"
     },
@@ -172371,6 +172458,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cowen(Ed.)_2009_Springer/Argument_Mattheou_2009_ScientificParadigm.md"
+      ],
+      "title": ""
+    },
+    "McLeod et al., 2017": {
+      "aliases": [
+        "McLeod et al., 2017",
+        "McLeod et al. (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "McLeod et al., 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/比较教育研究/Argument_Wu_2026_ICECN.md"
       ],
       "title": ""
     },
@@ -196567,6 +196669,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "A meta-analysis of the relationship between student attitudes towards reading and achievement in reading"
+    },
+    "Pettersson, 2020": {
+      "aliases": [
+        "Pettersson, 2020",
+        "Pettersson (2020)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Pettersson, 2020"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/比较教育研究/Argument_Wu_2026_ICECN.md"
+      ],
+      "title": ""
     },
     "Petticrew & Roberts, 2003": {
       "aliases": [
@@ -242084,6 +242201,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/McGill Journal of Education/Argument_Bergeron_2017_MJE.md",
+        "wiki/arguments/journal-articles/比较教育研究/Argument_Wu_2026_ICECN.md",
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md",
         "wiki/concepts/instruction-pedagogy/Critiques of Visible Learning.md",
         "wiki/methods/quantitative/Common Language Effect Size.md"
@@ -245331,6 +245449,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/reports-policy-documents/Argument_Hamilton_Hattie_2021_Corwin.md"
+      ],
+      "title": ""
+    },
+    "UK Department for Education, 2016": {
+      "aliases": [
+        "UK Department for Education, 2016",
+        "UK Department for Education (2016)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "UK Department for Education, 2016"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/比较教育研究/Argument_Wu_2026_ICECN.md"
       ],
       "title": ""
     },
@@ -253116,6 +253249,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Educational Research Review/Argument_DeJong_2023_ERR.md"
+      ],
+      "title": ""
+    },
+    "Wecker et al., 2017": {
+      "aliases": [
+        "Wecker et al., 2017",
+        "Wecker et al. (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Wecker et al., 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/比较教育研究/Argument_Wu_2026_ICECN.md"
       ],
       "title": ""
     },
@@ -263778,6 +263926,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/比较教育研究/Argument_Wu_2026_ICECN.md",
         "wiki/concepts/political-economy-geopolitics/Community of Shared Future for Mankind.md"
       ],
       "title": ""
@@ -264295,6 +264444,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Terhart_2014_Kallmeyer/Argument_Beywl_Zierer_2014_TranslationAndRevision.md"
+      ],
+      "title": ""
+    },
+    "Zierer et al., 2018": {
+      "aliases": [
+        "Zierer et al., 2018",
+        "Zierer et al. (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Zierer et al., 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/比较教育研究/Argument_Wu_2026_ICECN.md"
       ],
       "title": ""
     },
@@ -266170,6 +266334,21 @@
         "wiki/arguments/books/Zheng_2023_ShanghaiSanlian/Argument_Zheng_2023_ShanghaiSanlian_Ch05.md"
       ],
       "title": "论市场转型与中国社会精英的生成机制"
+    },
+    "三好大树和高益民, 2025": {
+      "aliases": [
+        "三好大树和高益民, 2025",
+        "三好大树和高益民 (2025)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "三好大树和高益民, 2025"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/比较教育研究/Argument_Wu_2026_ICECN.md"
+      ],
+      "title": ""
     },
     "世界银行, 1964": {
       "aliases": [
@@ -268255,6 +268434,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/persons/china/Jiang Shigong.md"
+      ],
+      "title": ""
+    },
+    "彭正梅等, 2024": {
+      "aliases": [
+        "彭正梅等, 2024",
+        "彭正梅等 (2024)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "彭正梅等, 2024"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/比较教育研究/Argument_Wu_2026_ICECN.md"
       ],
       "title": ""
     },
