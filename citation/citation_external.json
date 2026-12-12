@@ -9169,6 +9169,8 @@
     "Fink et al. (2015)": "Fink et al., 2015",
     "Fink et al., 2015": "Fink et al., 2015",
     "Fink, 2003": "Fink, 2003",
+    "Finlay & Slattery (1983)": "Finlay & Slattery, 1983",
+    "Finlay & Slattery, 1983": "Finlay & Slattery, 1983",
     "Finley (2019)": "Finley, 2019",
     "Finley, 2019": "Finley, 2019",
     "Finn & Achilles (1990)": "Finn & Achilles, 1990",
@@ -13374,6 +13376,8 @@
     "Husén, 1982": "Husén, 1982",
     "Hutchinson & Whitehouse (1986)": "Hutchinson & Whitehouse, 1986",
     "Hutchinson & Whitehouse, 1986": "Hutchinson & Whitehouse, 1986",
+    "Huttenlocher (1990)": "Huttenlocher, 1990",
+    "Huttenlocher, 1990": "Huttenlocher, 1990",
     "Huxley (1957)": "Huxley, 1957",
     "Huxley, 1957": "Huxley, 1957",
     "Hvidt (2011)": "Hvidt, 2011",
@@ -15660,6 +15664,8 @@
     "Kolakowski (1978)": "Kolakowski, 1978",
     "Kolakowski, 1978": "Kolakowski, 1978",
     "Kolb (1984)": "Kolb, 1984",
+    "Kolb et al. (2013)": "Kolb et al., 2013",
+    "Kolb et al., 2013": "Kolb et al., 2013",
     "Kolb, 1984": "Kolb, 1984",
     "Kolić-Vehovec (2002)": "Kolić-Vehovec, 2002",
     "Kolić-Vehovec, 2002": "Kolić-Vehovec, 2002",
@@ -16242,6 +16248,8 @@
     "LaFave, 1995": "LaFave, 1995",
     "LaFrance & Crazy Bull (2009)": "LaFrance & Crazy Bull, 2009",
     "LaFrance & Crazy Bull, 2009": "LaFrance & Crazy Bull, 2009",
+    "LaMantia & Rakic (1984)": "LaMantia & Rakic, 1984",
+    "LaMantia & Rakic, 1984": "LaMantia & Rakic, 1984",
     "LaPointe-McEwan et al. (2017)": "LaPointe-McEwan et al., 2017",
     "LaPointe-McEwan et al., 2017": "LaPointe-McEwan et al., 2017",
     "LaVenia (2019)": "LaVenia, 2019",
@@ -25577,6 +25585,8 @@
     "Sekhon, 2011": "Sekhon, 2011",
     "Selem et al. (2025)": "Selem et al., 2025",
     "Selem et al., 2025": "Selem et al., 2025",
+    "Selemon (2013)": "Selemon, 2013",
+    "Selemon, 2013": "Selemon, 2013",
     "Sellar & Cole (2017)": "Sellar & Cole, 2017",
     "Sellar & Cole, 2017": "Sellar & Cole, 2017",
     "Sellar & Gulson (2018)": "Sellar & Gulson, 2018",
@@ -100249,6 +100259,21 @@
       ],
       "title": ""
     },
+    "Finlay & Slattery, 1983": {
+      "aliases": [
+        "Finlay & Slattery, 1983",
+        "Finlay & Slattery (1983)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Finlay & Slattery, 1983"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/learning-science-cognitive-science/Synaptic Pruning.md"
+      ],
+      "title": ""
+    },
     "Finley, 2019": {
       "aliases": [
         "Finley, 2019",
@@ -122760,7 +122785,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md"
+        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md",
+        "wiki/concepts/educational-psychology/IKEA Effect.md"
       ],
       "title": "可见的学习与学习科学"
     },
@@ -131421,6 +131447,21 @@
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18.md"
       ],
       "title": "Action research, professional competence and school organization"
+    },
+    "Huttenlocher, 1990": {
+      "aliases": [
+        "Huttenlocher, 1990",
+        "Huttenlocher (1990)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Huttenlocher, 1990"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/learning-science-cognitive-science/Synaptic Pruning.md"
+      ],
+      "title": ""
     },
     "Huxley, 1957": {
       "aliases": [
@@ -148066,6 +148107,21 @@
       ],
       "title": ""
     },
+    "Kolb et al., 2013": {
+      "aliases": [
+        "Kolb et al., 2013",
+        "Kolb et al. (2013)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Kolb et al., 2013"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/learning-science-cognitive-science/Synaptic Pruning.md"
+      ],
+      "title": ""
+    },
     "Kolb, 1984": {
       "aliases": [
         "Kolb, 1984",
@@ -152191,6 +152247,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/research-methodology/Research Ethics.md"
+      ],
+      "title": ""
+    },
+    "LaMantia & Rakic, 1984": {
+      "aliases": [
+        "LaMantia & Rakic, 1984",
+        "LaMantia & Rakic (1984)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "LaMantia & Rakic, 1984"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/learning-science-cognitive-science/Synaptic Pruning.md"
       ],
       "title": ""
     },
@@ -221031,6 +221102,21 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Computers and Education Artificial Intelligence/Argument_Li_2026_CEAI.md",
         "wiki/concepts/educational-technology/Generative Artificial Intelligence.md"
+      ],
+      "title": ""
+    },
+    "Selemon, 2013": {
+      "aliases": [
+        "Selemon, 2013",
+        "Selemon (2013)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Selemon, 2013"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/learning-science-cognitive-science/Synaptic Pruning.md"
       ],
       "title": ""
     },

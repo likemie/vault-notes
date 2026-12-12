@@ -35,7 +35,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-12
 ---
 
 ---
@@ -70,6 +70,7 @@ updated: 2026-12-08
 > [!feature] 教育实施中策略性利用宜家效应的关键条件
 > - **保留核心机制的同时开放本地微调** 在G.O.L.D. 模型中，方案设计者须识别哪些实施特征可以在不损害核心成效的前提下交由本地学校通过[[Wiggle Tool|微调工具]]自主调整，既尊重各校独特生态，又激发实践者所有权。[[Argument_Hamilton_Hattie_2021_Corwin|(Hamilton & Hattie, 2021, pp. 28, 40)]]
 > - **前端多方共创机制** 在“目标搜寻”阶段邀请教师、学生、家长与社区代表共同投票筛选问题并建构因果路径，提前培育对后续干预方案的心理归属。[[Argument_Hamilton_Hattie_2021_Corwin|(Hamilton & Hattie, 2021, pp. 14, 27)]]
+> - **课堂创作与多巴胺奖赏激活** 在学生学习层面，当课程允许学生自主创作个人作品且教师从学生视角认可其努力时，宜家效应可激活多巴胺奖赏回路，赋予努力过程以意义感，进而同步提升学习积极性与[[Student-Teacher Relationship|师生关系]]质量（Hattie, 2018, as cited in [[Argument_Wu_Peng_2025_RED|伍绍杨和彭正梅, 2025]]）。
 
 > [!warning] 实施风险与防范
 > 策略性利用宜家效应并不意味着放任无边界的自由改编；若本地教师对干预方案的改写破坏了其核心因果机制或“活性成分”，虽能获得高度认同，却会丧失预期学生学习收益。因此，本土化改造须与[[Clear Box Evaluation|清晰箱评估]]实时监测配合，以兼顾心理认同与成效保真度。[[Argument_Hamilton_Hattie_2021_Corwin|(Hamilton & Hattie, 2021, pp. 36–40)]]
@@ -90,3 +91,4 @@ updated: 2026-12-08
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Hattie_Hamilton_2020_AsGoodAsGold|Hattie and Hamilton (2020a)]] — 将宜家效应纳入教育决策 15 类认知偏误清单，并援引 MET 项目数据揭示其对校长课堂观察评分离散度的放大效应（pp. 8–9, 13）。
 > - [[Argument_Hamilton_Hattie_2021_Corwin|Hamilton and Hattie (2021)]] — 将宜家效应转化为 G.O.L.D. 人为因素风险缓解策略，论证通过本地术语改写与微调工具可显著提升外部项目的规模化认同（pp. 28, 40）。
+> - [[Argument_Wu_Peng_2025_RED|伍绍杨和彭正梅 (2025)]]：转引 Hattie (2018) 说明学生创作个人作品并获教师认可时，宜家效应通过激活多巴胺奖赏回路增强学习积极性与师生关系质量。
