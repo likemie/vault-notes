@@ -26847,6 +26847,15 @@
     ]
   },
   {
+    "title": "ACT-R",
+    "type": "theory",
+    "path": "wiki/theories/learning-science-cognitive-science/ACT-R.md",
+    "aliases": [
+      "Adaptive Control of Thought—Rational",
+      "自适应控制思维-理性架构"
+    ]
+  },
+  {
     "title": "Appraisal Theory",
     "type": "theory",
     "path": "wiki/theories/learning-science-cognitive-science/Appraisal Theory.md",
@@ -31809,6 +31818,17 @@
       "知识跨度",
       "知识范围",
       "知识向量空间跨度"
+    ]
+  },
+  {
+    "title": "Knowledge Tracing",
+    "type": "method",
+    "path": "wiki/methods/quantitative/Knowledge Tracing.md",
+    "aliases": [
+      "知识追踪",
+      "深度知识追踪",
+      "Deep Knowledge Tracing",
+      "DKT"
     ]
   },
   {

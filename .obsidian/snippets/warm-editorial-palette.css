@@ -73,7 +73,7 @@
 }
 
 /* ── 1. Terracotta: Core claims, lenses, theses, key findings ── */
-body .callout:is(
+body:is(.theme-light, .theme-dark) .callout[data-callout]:is(
   [data-callout="concept-lens"],
   [data-callout="claim"],
   [data-callout="conclusion"],
@@ -87,7 +87,7 @@ body .callout:is(
 }
 
 /* ── 2. Ochre / Amber: Warrants, cautions, questions, tools, exegesis ── */
-body .callout:is(
+body:is(.theme-light, .theme-dark) .callout[data-callout]:is(
   [data-callout="warrant"],
   [data-callout="warning"],
   [data-callout="caution"],
@@ -107,7 +107,7 @@ body .callout:is(
 }
 
 /* ── 3. Muted Rust / Crimson: Critiques, limits, failures, audits ── */
-body .callout:is(
+body:is(.theme-light, .theme-dark) .callout[data-callout]:is(
   [data-callout="danger"],
   [data-callout="error"],
   [data-callout="failure"],
@@ -132,7 +132,7 @@ body .callout:is(
 }
 
 /* ── 4. Warm Sage / Olive: Features, boundaries, logic maps, strengths, paths ── */
-body .callout:is(
+body:is(.theme-light, .theme-dark) .callout[data-callout]:is(
   [data-callout="feature"],
   [data-callout="features"],
   [data-callout="boundary"],
@@ -162,7 +162,7 @@ body .callout:is(
 }
 
 /* ── 5. Warm Verdigris / Pine Teal: Abstracts, methods, instruments, data ── */
-body .callout:is(
+body:is(.theme-light, .theme-dark) .callout[data-callout]:is(
   [data-callout="abstract"],
   [data-callout="summary"],
   [data-callout="tldr"],
@@ -193,7 +193,7 @@ body .callout:is(
 }
 
 /* ── 6. Warm Slate Ink: Info, policy, profiles, maps, structured tables ── */
-body .callout:is(
+body:is(.theme-light, .theme-dark) .callout[data-callout]:is(
   [data-callout="info"],
   [data-callout="todo"],
   [data-callout="note"],
@@ -246,7 +246,7 @@ body .callout:is(
 }
 
 /* ── 7. Warm Plum / Aubergine: Definitions, examples, formulas, debates ── */
-body .callout:is(
+body:is(.theme-light, .theme-dark) .callout[data-callout]:is(
   [data-callout="def"],
   [data-callout="example"],
   [data-callout="faq"],
@@ -275,7 +275,7 @@ body .callout:is(
 }
 
 /* ── 8. Warm Umber / Parchment Taupe: Citations, quotes, cases, contrast ── */
-body .callout:is(
+body:is(.theme-light, .theme-dark) .callout[data-callout]:is(
   [data-callout="quote"],
   [data-callout="cite"],
   [data-callout="citation-card"],
@@ -295,6 +295,42 @@ body .callout:is(
   [data-callout="chapter-question"]
 ) {
   --callout-color: var(--warm-umber);
+}
+
+/* Override hardcoded indigo RGB on [!def] callout */
+body:is(.theme-light, .theme-dark) .callout[data-callout="def"] {
+  background:
+    linear-gradient(135deg, rgba(var(--callout-color), 0.08), rgba(var(--callout-color), 0.02) 55%),
+    var(--background-primary);
+  border-color: rgba(var(--callout-color), 0.28);
+  border-left-color: rgb(var(--callout-color));
+  box-shadow: 0 4px 16px rgba(var(--callout-color), 0.08);
+}
+
+body:is(.theme-light, .theme-dark) .callout[data-callout="def"]::before {
+  background: linear-gradient(
+    180deg,
+    rgba(var(--callout-color), 0.55) 0%,
+    rgba(var(--callout-color), 0.25) 40%,
+    rgba(var(--callout-color), 0.1) 100%
+  );
+}
+
+body:is(.theme-light, .theme-dark) .callout[data-callout="def"]::after {
+  color: rgba(var(--callout-color), 0.07);
+}
+
+body:is(.theme-light, .theme-dark) .callout[data-callout="def"] > .callout-title {
+  color: rgb(var(--callout-color));
+}
+
+body:is(.theme-light, .theme-dark)
+  .callout[data-callout="def"]
+  > .callout-title
+  .callout-title-inner::before {
+  background: rgba(var(--callout-color), 0.14);
+  border-color: rgba(var(--callout-color), 0.28);
+  color: rgb(var(--callout-color));
 }
 
 /* Warm parchment surfaces for citation/case/warrant in light mode */

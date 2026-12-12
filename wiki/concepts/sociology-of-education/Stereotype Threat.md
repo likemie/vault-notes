@@ -33,57 +33,61 @@ related_arguments:
 confidence: medium
 status: draft
 created: '2026-05-17'
-updated: 2026-12-07
+updated: 2026-12-12
 ---
 
-> [!info] 定义
-> Aronson (2002) 提出的社会心理学概念：当个体意识到关于自身群体的负面刻板印象存在时，会产生额外的情感与认知负担（extra emotional or cognitive burden），进而导致"去认同化"（disidentification）——即对该领域失去兴趣、动机和投入——最终刻板印象成为"自我实现的预言"（self-fulfilling prophesy），证实了原本错误的预期([[Argument_Ryan_2010_ChineseLearner\|Ryan, 2010, p.44]])。
+> [!def] Stereotype Threat
+> 阿伦森（Aronson, 2002）提出的社会心理学概念：当个体意识到针对自身群体的负面刻板印象存在时，会产生额外的情感与认知负担，进而导致去认同化（disidentification），即对该领域失去兴趣、动机与投入，最终使刻板印象变成自我实现的预言（[[Argument_Ryan_2010_ChineseLearner|Ryan, 2010, p.44]]）。
 
-> [!quote|notitle]
-> 当刻板印象被激活时，"an extra emotional or cognitive burden and 'disidentification' — a lack of interest, motivation, and engagement"随之产生，"the stereotype then becomes a 'self-fulfilling prophesy'"（Aronson, 2002, 转引自 [[Argument_Ryan_2010_ChineseLearner\|Ryan, 2010, p.44]]）
+> [!concept-lens|notitle]
+> > [!concept-lens-item] 学科来源
+> > 社会心理学（Aronson, 2002），后引入[[Intercultural Education|跨文化教育]]与教育社会学研究。
+>
+> > [!concept-lens-item] 教育机制
+> > 负面标签激活额外心理负担，抑制学习动机与奖赏回路，诱发学业退缩或厌学回避。
+>
+> > [!concept-lens-item] 理论关联
+> > 在跨文化语境中衔接[[Orientalism|东方主义]]话语，并与[[Meta-Cultural Sensitivity|元文化敏感度]]形成问题与应对的互补。
 
-> [!example] 概念辨析
-> - vs 偏见（prejudice）— 偏见是持有者对某一群体的负面态度；刻板印象威胁是**被标签者**在意识到刻板印象存在时产生的心理反应，不要求被标签者自身持有偏见
-> - vs 自我实现的预言（self-fulfilling prophecy）— 刻板印象威胁是自我实现预言的**触发机制**之一：刻板印象 → 威胁感 → 行为改变 → 刻板印象被"证实"。前者是原因端，后者是结果端
-> - vs 文化[[Deficiencies Model for an Introduction\|缺陷模型]]（cultural [[Deficit Model of Science Communication\|deficit model]]）— 文化缺陷模型直接声称某群体"缺乏"某种能力；刻板印象威胁不判断群体是否真的"缺乏"；这一概念解释**为什么即使没有缺乏，刻板标签本身也会制造出缺乏的效果**
+> [!citation-card|notitle]
+> 当刻板印象被激活时，"an extra emotional or cognitive burden and 'disidentification' — a lack of interest, motivation, and engagement"随之产生，"the stereotype then becomes a 'self-fulfilling prophesy'"（Aronson, 2002, 转引自 [[Argument_Ryan_2010_ChineseLearner|Ryan, 2010, p.44]]）。
 
-> [!note] 概念演变
-> - **2002 年** — Aronson 在 social psychology 领域正式提出 stereotype threat 概念，最初用于解释标准化测试中的种族和性别成绩差距
-> - **2007 年** — Ryan & Louie 将这一概念引入[[Intercultural Education|跨文化教育]]研究，观察到[[Chinese Learner\|中国学习者]]在西方课堂中**内化**了关于自己"被动"的刻板描述，甚至为不够主动而主动道歉([[Argument_Ryan_2010_ChineseLearner\|Ryan, 2010, p.44]])
-> - **2010 年** — [[Argument_Ryan_2010_ChineseLearner\|Ryan (2010)]]在 [[Chinese Learner]] 的批判分析中，系统展示了刻板印象威胁在跨文化教育中的完整运作链条，并将其与 [[Orientalism]] 的理论框架对接
-> - **2017 年** — 谢爱磊在农村弱势群体教育观念研究中评析刻板印象威胁假说，指出单纯将底层低教育期望归因于心理层面的负面图式内化是不充分的，必须结合宏观机会结构固化与求学成本收益的现实算计。([[Argument_Xie_2017_PKUER|谢爱磊, 2017, p. 94]])
+> [!boundary]- 概念辨析：偏见、自我实现预言与文化缺陷模型
+> - **偏见（prejudice）** 偏见指持有者对某一群体的负面态度；刻板印象威胁则是被标签者在意识到刻板印象存在时产生的心理反应，不要求被标签者自身持有偏见。
+> - **自我实现的预言（self-fulfilling prophecy）** 刻板印象威胁属于自我实现预言的触发机制之一（刻板印象 → 威胁感 → 行为改变 → 刻板印象被证实），前者侧重原因端，后者侧重结果端。
+> - **文化[[Deficiencies Model for an Introduction|缺陷模型]]（cultural [[Deficit Model of Science Communication|deficit model]]）** 文化缺陷模型直接声称某群体缺乏某种能力；刻板印象威胁则解释了在群体本身未必存在能力缺乏的情况下，刻板标签本身如何制造出类似缺乏的表现结果。
 
-> [!abstract] 核心要素
-> 刻板印象威胁在教育跨文化语境中的因果链([[Argument_Ryan_2010_ChineseLearner\|Ryan, 2010, pp.44, 49–50]])：
-> - **前提条件：刻板印象的存在与流通** — 西方学术[[Document|文献]]中广泛流通着"[[Chinese Learner\|中国学习者]]被动、缺乏批判思维"等描述，构成刻板印象威胁的激活源
-> - **威胁感知** — 当中国学习者进入以这些描述为"常识"的西方课堂，他们意识到自己被以某种简化标签看待
-> - **情感与认知负担** — 这种意识产生额外的心理负担——不仅要完成学业任务，还要应对"我是否证实了刻板印象"的隐形压力（Aronson, 2002）
-> - **去认同化（disidentification）** — 学生逐渐对该领域（如课堂讨论、批判性写作）失去兴趣和投入，因为"无论我怎么做，都会被看作那个刻板印象中的人"
-> - **内化与自我实现** — 最严重的一步：学生开始**相信**刻板印象——"也许我就是被动的"——并据此调整自己的行为，刻板印象由此从外部标签变成自我认知，从错误的预期变成"正确"的观察
+> [!feature] 跨文化教育中的因果链条
+> 在教育跨文化语境中，刻板印象威胁通过五个连续环节形成自我强化循环（[[Argument_Ryan_2010_ChineseLearner|Ryan, 2010, pp.44, 49–50]]）：
+> 1. **刻板印象流通** 西方学术[[Document|文献]]中广泛流通着“[[Chinese Learner|中国学习者]]被动、缺乏批判思维”等描述，构成威胁激活源。
+> 2. **威胁感知** 当中国学习者进入以这些描述为常识的西方课堂时，意识到自己正被简化标签审视。
+> 3. **情感与认知负担** 个体除完成学业任务外，还需应对“自己是否正在证实刻板印象”的隐形压力（Aronson, 2002）。
+> 4. **去认同化（disidentification）** 学生逐渐对课堂讨论、批判性写作等领域失去兴趣与投入。
+> 5. **内化与自我实现** 学生开始认同外部标签（例如认为自己确实被动）并据此调整行为，使外部标签转化为自我认知并加强下一轮循环。
 
-> 这五个步骤构成一个循环：**刻板印象 → 威胁感知 → 心理负担 → 行为退缩 → 刻板印象被"证实" → 刻板印象被加强**。每一个循环都让下一轮更难打破。
+> [!concept-proposition] 核心理论命题
+> > [!claim] 权力不对等与话语建构放大了刻板印象威胁的支配效应
+> > 在跨文化教育中，西方学术界将[[Chinese Learner|中国学习者]]定义为对西方规范的偏离（Watkins & Biggs, 2001, p.4），提供了[[Discourse|话语]]激活条件（[[Orientalism|东方主义]]，Said, 1978）。同时，师生关系中的权力不对等使教师携带的文化预设具有更强支配效应（Louie, 2005, p.23, 转引自 [[Argument_Ryan_2010_ChineseLearner|Ryan, 2010, p.49]]）。相对地，[[Meta-Cultural Sensitivity|元文化敏感度]]提供了超越刻板印象的教师应对路径。
 
-> [!tip] 理论基础
-> - 植根于社会心理学的刻板印象研究传统（Aronson, 2002）
-> - 在[[Intercultural Education|跨文化教育]]语境中与 [[Orientalism]]（Said, 1978）形成理论衔接：正是西方学术界将[[Chinese Learner\|中国学习者]]定义为"以偏离西方规范来定义"（Watkins & Biggs, 2001, p.4），才为刻板印象威胁提供了[[Discourse|话语]]激活条件。详见 [[Chinese Learner#定义]]
-> - 与 [[Meta-Cultural Sensitivity]] 形成理论互补：刻板印象威胁描述了**问题机制**（刻板印象如何伤害学生），元文化敏感度提供了**解决方案**（教师如何超越刻板印象）
+> [!dev-timeline] 概念演进
+> - **2002 年** Aronson 在社会心理学领域提出 stereotype threat 概念，最初用于解释标准化测试中的种族与性别成绩差距。
+> - **2007 年** Ryan 与 Louie 将该概念引入[[Intercultural Education|跨文化教育]]研究，发现[[Chinese Learner|中国学习者]]在西方课堂中内化了“被动”刻板描述，甚至主动为此道歉（[[Argument_Ryan_2010_ChineseLearner|Ryan, 2010, p.44]]）。
+> - **2010 年** [[Argument_Ryan_2010_ChineseLearner|Ryan (2010)]] 在 [[Chinese Learner]] 批判分析中展示其在跨文化教育中的运作链条，并与 [[Orientalism]] 理论框架对接。
+> - **2017 年** 谢爱磊在农村弱势群体教育观念研究中评析该假说，指出底层低教育期望不能仅归因于心理图式内化，还须结合宏观机会结构固化与求学成本收益的现实算计（[[Argument_Xie_2017_PKUER|谢爱磊, 2017, p. 94]]）。
 
-> [!success] 实证发现
-> - Ryan and Louie（2007）发现，[[Chinese Learner\|中国学习者]]在西方课堂中经常**内化**了关于自己"被动"的刻板描述，甚至在没有实际问题的情况下主动道歉说"我太被动了"([[Argument_Ryan_2010_ChineseLearner\|Ryan, 2010, p.44]])。这直接体现了刻板印象威胁的内化阶段
-> - [[Argument_Ryan_2010_ChineseLearner\|Ryan (2010, p.50)]]基于十年间对国际学生的访谈，记录了许多学生在海外学习中经历的"身份丧失和自尊降低"——这是去认同化的具体表现
-> - 权力不平等放大了威胁效应：由于教师-学生关系中教师处于更强势一方，"教师携带的文化包袱比学生携带的具有更强的支配效应"（Louie, 2005, p.23, 转引自 Ryan, 2010, p.49），这意味着教师的刻板化预期比学生的应对能力更有力量
-> - Phan Le Ha（2004）访谈的越南 ESL 教师明确拒绝这些刻板印象为"不准确和冒犯性"，但他们也承认，在英语教学实践中"'我们'和'他们'的二分法如此明显和强大，以至于难以消除"（Phan, 2004, p.56, 转引自 Ryan, 2010, p.50）——这说明即使被刻板化者**意识**到机制，也难以单方面打破
-> - 东道国规范的顺应压力：国际学生常感到必须"顺应东道国的规范和协议"（Li, Baker & Marshall, 2002, p.18, 转引自 Ryan, 2010, p.50），这构成威胁感知的持续外部来源
+> [!debates|notitle]
+> > [!warning|limits] 理论适用边界与批评
+> > - **实证检验缺口** 该概念源自社会心理学实验室环境，其在[[Intercultural Education|跨文化教育]]场域中的适用性在 Ryan 的论述中主要为理论应用，尚缺独立实验验证。
+> > - **机制归因重叠** 在内化与去认同化链条中，刻板印象威胁特有效应与语言障碍、社会孤立等混杂因素尚待清晰区分。
+> > - **结构性视角批评** 社会学进路指出，心理学模型将成就差距局限于个体心理防御与认知负担，忽视了宏观机会结构、高校直接就学成本及劳动力市场变现壁垒对学业退却的根本规制（[[Argument_Xie_2017_PKUER|谢爱磊, 2017, p. 94]]）。
 
-> [!warning] 争议与批评
-> - 该概念最初在社会心理学实验室环境中发展，其在 **[[Intercultural Education|跨文化教育]]** 领域的适用性尚未经过独立的实证检验——Ryan 的论述是理论应用而非实验验证
-> - 在内化/去认同化的链条中，哪些环节是刻板印象威胁特有的、哪些与其他因素（如语言障碍、社会孤立）重叠，尚未被清晰区分
-> - 社会学进路指出，心理学模型的刻板印象威胁将成就差距局限于个体心理防御与认知负担，忽视了宏观机会结构、高校直接就学成本与劳动力市场变现壁垒对行动者学业退却的根本规制。([[Argument_Xie_2017_PKUER|谢爱磊, 2017, p. 94]])
-
-> [!example] 相关案例／政策
-> - [[Chinese Learner]] — 刻板印象威胁在[[Intercultural Education|跨文化教育]]中的主要应用案例：中国学习者如何在西方课堂中经历威胁感知 → 内化 → 自我实现的完整链条
-> - [[Argument_Ryan_2010_ChineseLearner|Ryan (2010)]] — [[Argument_Ryan_2010_ChineseLearner\|Ryan (2010)]] 对刻板印象威胁在中国学习者案例中的系统论证
-> - [[Argument_Xie_2017_PKUER|谢爱磊 (2017)]] — 在农村底层居民教育观念研究中评估刻板印象威胁理论，指出心理学解释必须结合宏观机会结构与家庭成本收益核算。
+> [!ref-table]- 实证发现与跨文化观察
+> | 研究来源 | 研究对象 / 语境 | 核心观察与机制体现 |
+> |---|---|---|
+> | Ryan and Louie (2007)，转引自 [[Argument_Ryan_2010_ChineseLearner\|Ryan (2010, p.44)]] | 西方课堂中的[[Chinese Learner\|中国学习者]] | 内化“被动”刻板描述，在无实际问题时主动道歉称“我太被动了”，体现内化阶段 |
+> | [[Argument_Ryan_2010_ChineseLearner\|Ryan (2010, p.50)]] | 十年间国际学生访谈 | 记录海外学习中的身份丧失与自尊降低，体现去认同化表现 |
+> | Phan Le Ha (2004, p.56)，转引自 [[Argument_Ryan_2010_ChineseLearner\|Ryan (2010, p.50)]] | 越南 ESL 教师访谈 | 教师拒绝刻板印象，但承认“我们”与“他们”的二分法在教学中极难消除 |
+> | Li, Baker and Marshall (2002, p.18)，转引自 [[Argument_Ryan_2010_ChineseLearner\|Ryan (2010, p.50)]] | 国际学生适应研究 | 国际学生普遍感到必须顺应东道国规范与协议，构成持续的外部威胁来源 |
 
 > [!metax-divider]
 
@@ -98,8 +102,21 @@ updated: 2026-12-07
 > > | ref | var | k | n | m | d | e |
 > > | --- | --- | --- | --- | --- | --- | --- |
 > > | Mitchell (2014) | Stereotype threat on girl's math | 9 | 2,251 | 29 | -0.64 |  |
-> > | Doyle & Voyer (2016) | Threat and lift for males and females | 86 | NA | 224 | 0.14 |  |
-> > | Nguyen & Ryan (2008) | Stereotype threat | 116 | 7,964 | 116 | -0.26 |  |
-> > | Flore & Wicherts (2015) | Stereotype threat on girl's performance | 26 | 3,760 | 47 | -0.22 |  |
+> > | Doyle and Voyer (2016) | Threat and lift for males and females | 86 | NA | 224 | 0.14 |  |
+> > | Nguyen and Ryan (2008) | Stereotype threat | 116 | 7,964 | 116 | -0.26 |  |
+> > | Flore and Wicherts (2015) | Stereotype threat on girl's performance | 26 | 3,760 | 47 | -0.22 |  |
 > > | Magoutier et al. (2023) | Stereotype threat vs. no threat | 17 | NA | 25 | -0.17 |  |
 > > | Picho et al. (2013) | Stereotype threat on girl's math | 44 | 5,588 | 44 | -0.24 |  |
+
+> [!entry-map] 关联词条与研究脉络
+> | 维度 | 关联词条 | 关系说明 |
+> |---|---|---|
+> | 案例应用 | [[Chinese Learner]] | 跨文化教育中威胁感知、内化与自我实现的典型案例 |
+> | 理论对接 | [[Orientalism]] / [[Meta-Cultural Sensitivity]] | 前者揭示话语激活根源，后者提供超越刻板印象的实践路径 |
+> | 论证文献 | [[Argument_Ryan_2010_ChineseLearner\|Ryan (2010)]] | 系统论证刻板印象威胁在跨文化课堂中的运作机制 |
+> | 社会学评析 | [[Argument_Xie_2017_PKUER\|谢爱磊 (2017)]] | 从宏观机会结构与成本收益核算角度评析该心理假说的边界 |
+
+> [!evidence-grid-a|notitle]
+> > [!evidence-card] 哈蒂综合元分析与神经心理机制（[[Argument_Wu_Peng_2025_RED|伍绍杨和彭正梅, 2025]]）
+> > 在学习科学的奖赏与反馈视角下，刻板印象威胁（$d=-0.29$）与低期待会抑制学习者的奖赏回路并诱发厌学回避，削弱学业投入。
+

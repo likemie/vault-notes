@@ -971,6 +971,8 @@
     "Anderson & Foster, 1961": "Anderson & Foster, 1961",
     "Anderson & Krathwohl (2001)": "Anderson & Krathwohl, 2001",
     "Anderson & Krathwohl, 2001": "Anderson & Krathwohl, 2001",
+    "Anderson & Schunn (2000)": "Anderson & Schunn, 2000",
+    "Anderson & Schunn, 2000": "Anderson & Schunn, 2000",
     "Anderson & Shannon (1988)": "Anderson & Shannon, 1988",
     "Anderson & Shannon, 1988": "Anderson & Shannon, 1988",
     "Anderson & Spencer (2002)": "Anderson & Spencer, 2002",
@@ -981,6 +983,7 @@
     "Anderson (1983)": "Anderson, 1983",
     "Anderson (1990)": "Anderson, 1990",
     "Anderson (1994)": "Anderson, 1994",
+    "Anderson (1996)": "Anderson, 1996",
     "Anderson (2001)": "Anderson, 2001",
     "Anderson (2006a)": "Anderson, 2006a",
     "Anderson (2006b)": "Anderson, 2006b",
@@ -998,6 +1001,7 @@
     "Anderson, 1983": "Anderson, 1983",
     "Anderson, 1990": "Anderson, 1990",
     "Anderson, 1994": "Anderson, 1994",
+    "Anderson, 1996": "Anderson, 1996",
     "Anderson, 2001": "Anderson, 2001",
     "Anderson, 2006": "Anderson, 2006a",
     "Anderson, 2006a": "Anderson, 2006b",
@@ -1817,6 +1821,8 @@
     "Baker & Dwyer (2005)": "Baker & Dwyer, 2005",
     "Baker & Dwyer, 2000": "Baker & Dwyer, 2000",
     "Baker & Dwyer, 2005": "Baker & Dwyer, 2005",
+    "Baker & Marshall (2002)": "Baker & Marshall, 2002",
+    "Baker & Marshall, 2002": "Baker & Marshall, 2002",
     "Baker & Popowicz (1983)": "Baker & Popowicz, 1983",
     "Baker & Popowicz, 1983": "Baker & Popowicz, 1983",
     "Baker (1994a)": "Baker, 1994a",
@@ -6133,6 +6139,8 @@
     "Cooper, 2020": "Cooper, 2020",
     "Cor (2008)": "Cor, 2008",
     "Cor, 2008": "Cor, 2008",
+    "Corbett & Anderson (1994)": "Corbett & Anderson, 1994",
+    "Corbett & Anderson, 1994": "Corbett & Anderson, 1994",
     "Corbett & Drewett (2004)": "Corbett & Drewett, 2004",
     "Corbett & Drewett, 2004": "Corbett & Drewett, 2004",
     "Corbett (2005)": "Corbett, 2005",
@@ -21959,6 +21967,8 @@
     "Paulus & Yang, 2000": "Paulus & Yang, 2000",
     "Paulus (2000)": "Paulus, 2000",
     "Paulus, 2000": "Paulus, 2000",
+    "Pavlik & Anderson (2005)": "Pavlik & Anderson, 2005",
+    "Pavlik & Anderson, 2005": "Pavlik & Anderson, 2005",
     "Pawk (2003)": "Pawk, 2003",
     "Pawk, 2003": "Pawk, 2003",
     "Pawson & Tilley (1997)": "Pawson & Tilley, 1997",
@@ -39594,6 +39604,21 @@
       ],
       "title": ""
     },
+    "Anderson & Schunn, 2000": {
+      "aliases": [
+        "Anderson & Schunn, 2000",
+        "Anderson & Schunn (2000)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Anderson & Schunn, 2000"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/theories/learning-science-cognitive-science/ACT-R.md"
+      ],
+      "title": ""
+    },
     "Anderson & Shannon, 1988": {
       "aliases": [
         "Anderson & Shannon, 1988",
@@ -39770,6 +39795,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "The effect of preschool education on academic achievement of at risk children"
+    },
+    "Anderson, 1996": {
+      "aliases": [
+        "Anderson, 1996",
+        "Anderson (1996)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Anderson, 1996"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/theories/learning-science-cognitive-science/ACT-R.md"
+      ],
+      "title": ""
     },
     "Anderson, 2001": {
       "aliases": [
@@ -45902,6 +45942,21 @@
       "seen_in": [],
       "title": "Effect of Instructional Strategies and Individual Differences: A Meta-Analytic Assessment"
     },
+    "Baker & Marshall, 2002": {
+      "aliases": [
+        "Baker & Marshall, 2002",
+        "Baker & Marshall (2002)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Baker & Marshall, 2002"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/sociology-of-education/Stereotype Threat.md"
+      ],
+      "title": ""
+    },
     "Baker & Popowicz, 1983": {
       "aliases": [
         "Baker & Popowicz, 1983",
@@ -46816,8 +46871,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/persons/us/Albert Bandura.md",
-        "wiki/theories/educational-psychology/Social Learning Theory.md"
+        "wiki/persons/us/Albert Bandura.md"
       ],
       "title": ""
     },
@@ -59140,8 +59194,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/persons/us/Albert Bandura.md",
-        "wiki/theories/educational-psychology/Social Learning Theory.md"
+        "wiki/persons/us/Albert Bandura.md"
       ],
       "title": ""
     },
@@ -77828,6 +77881,21 @@
       "seen_in": [],
       "title": "Clarifying the relationship between autonomy support, motivation, performance, and educational outcomes"
     },
+    "Corbett & Anderson, 1994": {
+      "aliases": [
+        "Corbett & Anderson, 1994",
+        "Corbett & Anderson (1994)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Corbett & Anderson, 1994"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/methods/quantitative/Knowledge Tracing.md"
+      ],
+      "title": ""
+    },
     "Corbett & Drewett, 2004": {
       "aliases": [
         "Corbett & Drewett, 2004",
@@ -86922,7 +86990,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Wang_2026_EPR.md"
+        "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Wang_2026_EPR.md",
+        "wiki/methods/quantitative/Knowledge Tracing.md"
       ],
       "title": "Representational models: A common framework for understanding encoding, pattern-component, and representational-similarity analysis"
     },
@@ -176883,8 +176952,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/persons/us/Albert Bandura.md",
-        "wiki/theories/educational-psychology/Social Learning Theory.md"
+        "wiki/persons/us/Albert Bandura.md"
       ],
       "title": ""
     },
@@ -194231,6 +194299,21 @@
       ],
       "title": ""
     },
+    "Pavlik & Anderson, 2005": {
+      "aliases": [
+        "Pavlik & Anderson, 2005",
+        "Pavlik & Anderson (2005)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Pavlik & Anderson, 2005"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/theories/learning-science-cognitive-science/ACT-R.md"
+      ],
+      "title": ""
+    },
     "Pawk, 2003": {
       "aliases": [
         "Pawk, 2003",
@@ -196616,8 +196699,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Ryan(Ed.)_2010_HKUP/Argument_Ryan_2010_ChineseLearner.md",
-        "wiki/concepts/sociology-of-education/Stereotype Threat.md"
+        "wiki/arguments/books/Ryan(Ed.)_2010_HKUP/Argument_Ryan_2010_ChineseLearner.md"
       ],
       "title": ""
     },
@@ -197570,7 +197652,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Wang_2026_EPR.md"
+        "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Wang_2026_EPR.md",
+        "wiki/methods/quantitative/Knowledge Tracing.md"
       ],
       "title": "Deep knowledge tracing"
     },
@@ -211227,8 +211310,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/persons/us/Julian B. Rotter.md",
-        "wiki/theories/educational-psychology/Social Learning Theory.md"
+        "wiki/persons/us/Julian B. Rotter.md"
       ],
       "title": ""
     },
@@ -214217,7 +214299,6 @@
         "wiki/concepts/comparative-education/Meta-Cultural Sensitivity.md",
         "wiki/concepts/political-economy-geopolitics/Philological Revolution.md",
         "wiki/concepts/sociology-of-education/Grand Theory.md",
-        "wiki/concepts/sociology-of-education/Stereotype Threat.md",
         "wiki/persons/us/Edward Said.md",
         "wiki/theories/educational-philosophy/Post-colonial Theory.md"
       ],
@@ -230542,8 +230623,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/persons/us/Albert Bandura.md",
-        "wiki/theories/educational-psychology/Social Learning Theory.md"
+        "wiki/persons/us/Albert Bandura.md"
       ],
       "title": ""
     },
