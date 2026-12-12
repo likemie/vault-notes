@@ -35,7 +35,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-10-22
-updated: 2026-12-08
+updated: 2026-12-13
 ---
 
 > [!def] Teacher Credibility
@@ -94,3 +94,4 @@ updated: 2026-12-08
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Hattie_Hamilton_2020_Corwin|Hattie and Hamilton (2020b)]] — 报告教师可信度在 2012–2019 年历次数据库更新中的效应量走势（$0.74 \to 0.90 \to 1.09$），同时以其为例警示单一元分析与小研究池结论的低置信度边界（pp. 15–16, 19）。
+> - [[Argument_Wu_2021_OER|伍绍杨和彭正梅 (2021)]] — 结合反馈实践指出言不由衷的表扬会削弱教师可信度（Ilgen & Davis, 2000），学生唯有信任教师评价的真诚与中立才会认真对待反馈。

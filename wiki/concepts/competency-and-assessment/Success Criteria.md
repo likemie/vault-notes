@@ -72,7 +72,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-16
-updated: 2026-12-09
+updated: 2026-12-13
 ---
 
 > [!def] Success Criteria
@@ -111,6 +111,7 @@ updated: 2026-12-09
 > - **质性证据显性化（Observable Evidence of Understanding）** 清晰列出高水平理解所必须包含的核心[[Chain of Evidence|证据链]]条与因果机制。
 > - **去模糊化共同语言（De-mystified Shared Language）** 摒弃“有深刻见解”、“条理清晰”等主观模糊词汇，采用具体的操作性行为与逻辑描述。
 > - **支架支持自我与同伴调节（[[Self-control|Self-regulation]]）** 使学生在无教师干预时，能够独立比对草稿与标准，自主发现缺漏并实施修订。
+> - **强制性要素与可能性要素** 成功标准既可由具有明确步骤和规则、全体学生均可达到同等水平的强制性要素构成，也可包含提供多元路径与工具的可能性要素，并可通过师生展示样例与同伴讨论共同设定以促进内化（[[Argument_Wu_2021_OER|伍绍杨和彭正梅, 2021]]）。
 
 > [!dimension] 成功标准的阶段分层架构（Clarke et al., 2003；Hattie, 2005）
 > - **初阶过程标准（Process / Mid-point Criteria）** 聚焦基础事实梳理、趋势描述与核心概念准确再现（如正确识别历史人口变迁曲线）。
@@ -246,3 +247,4 @@ updated: 2026-12-09
 > - [[Argument_Knudsen_2017_NordSTEP|Knudsen (2017, pp. 256–257)]] — 记录[[John Hattie|哈蒂]]对原子化[[Learning Intentions|学习意图]]误用的反思，主张以 10 至 12 周大周期成功标准呈现优秀样例，融合表层与深层认知进阶。
 > - [[Argument_Hattie_2017_SLM|Hattie (2017)]] — 将清晰界定成功标准列为可见学习尚未被经验研究[[Falsification|证伪]]的核心猜想之一，强调其与课堂信任及反馈循环的协同定位。
 > - [[Argument_Ross_Morrison_2021_ECNUROE|Ross and Morrison (2021)]] — 指出教育证据解释高度依赖“什么结果最重要”，若各方设定的成功标准不同，即便面对相同实证数据也会得出截然相反的政策结论。
+> - [[Argument_Wu_2021_OER|伍绍杨和彭正梅 (2021)]] — 将成功标准界定为哈蒂正馈（Feed Up）的操作基准，区分强制性要素与可能性要素，并阐明师生共定标准在课堂暂停即时反馈中的锚定作用。

@@ -1,6 +1,10 @@
 {
   "recentFiles": [
     {
+      "basename": "Argument_Wu_2021_OER",
+      "path": "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+    },
+    {
       "basename": "04 谢林",
       "path": "output/美学翻译/Hammermeister_2002_Cambridge_英汉对照/04 谢林.md"
     },
@@ -195,10 +199,6 @@
     {
       "basename": "Argument_Snook_2009_NZJES",
       "path": "wiki/arguments/journal-articles/New Zealand Journal of Educational Studies/Argument_Snook_2009_NZJES.md"
-    },
-    {
-      "basename": "Argument_Qvortrup_2019_NordSTEP",
-      "path": "wiki/arguments/journal-articles/Nordic Journal of Studies in Educational Policy/Argument_Qvortrup_2019_NordSTEP.md"
     }
   ],
   "omittedPaths": [],

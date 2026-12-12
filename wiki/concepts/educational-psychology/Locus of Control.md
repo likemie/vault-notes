@@ -5,7 +5,7 @@ aliases:
   - 控制源
   - 内外控
   - internal vs external control
-summary: "Rotter (1966) 提出的动机概念，指个体将成败原因感知为内部（能力、努力）或外部（运气、任务难度）的倾向，是 Weiner 归因理论的前置基础"
+summary: "Rotter (1966) 提出的动机概念，指个体将成败原因感知为内部（能力、努力）或外部（运气、任务难度）的倾向，是 Weiner 归因理论的前置基础。"
 type: concept
 domain: "educational-psychology"
 related_count: 8
@@ -32,37 +32,67 @@ related_arguments:
   - "[[Argument_Li_2012_Cambridge]]"
   - "[[Argument_Creswell_2022_SAGE]]"
 confidence: medium
-status: draft
+status: active
 created: 2026-05-23
-updated: 2026-11-11
+updated: 2026-12-13
 ---
 
-> [!info] 定义
-> 控制点（locus of control）是 Rotter (1966) 提出的动机概念：个体对成功或失败结果的预期取决于他们是否将原因感知为内部或外部。如果一个人相信能力（内部属性）是成功的原因，则他对成功更有信心；如果相信运气（外部因素）决定结果，则他对成功的确定性较低([[Argument_Li_2012_Cambridge\|Li, 2012, p.60]])。
+> [!def] Locus of Control
+> 控制点（Locus of Control）是朱利安·罗特（Julian B. Rotter）于 1966 年提出的动机概念，指个体对成功或失败结果的预期取决于其是否将原因感知为内部或外部。若个体相信能力等内部属性是成功的原因，则对成功更有信心；若相信运气等外部因素决定结果，则对成功的确定性较低（[[Argument_Li_2012_Cambridge|Li, 2012, p. 60]]）。
 
-> [!quote|notitle]
-> "Rotter proposed a theory on people's locus of control, positing that individuals' expectations of success or failure depend on whether they perceive causes of success or failure to be internally or externally located."([[Argument_Li_2012_Cambridge\|Li, 2012, p.60]])
+> [!concept-lens|notitle] 概念透镜
+> - **含义** 个体对行为结果因果归属的广义预期倾向，沿内部控制与外部控制两极分布。
+> - **用途** 解释学习者面对学业任务或教师职业投入时展现的主动性、信心水平与无力感差异。
+> - **边界** 仅刻画因果的“来源”单一维度，不直接区分原因的稳定性与主观可控性；后者需依托[[Attribution Theory|归因理论]]进一步拆解（[[Argument_Li_2012_Cambridge|Li, 2012, p. 61]]）。
 
----
+> [!citation-card|notitle] 罗特关于控制点与成败预期的界定
+> 罗特提出了控制点理论，主张个体对成功或失败的预期取决于他们是否将成败的原因感知为位于内部或外部。（[[Argument_Li_2012_Cambridge|Li, 2012, p. 60]]）
+>
+> *Rotter proposed a theory on people's locus of control, positing that individuals' expectations of success or failure depend on whether they perceive causes of success or failure to be internally or externally located.*
 
-> [!example] 概念辨析
-> **控制点 vs [[Attribution Theory\|归因理论]]** Rotter 的控制点是 Weiner 归因理论的直接前身。Weiner 将 Rotter 的单一"来源"维度（内部 vs 外部）扩展为三个独立维度：来源（locus）、稳定性（stability）和可控性（control）。在 Weiner 的框架中，Rotter 原初概念中的"控制"含义被分离为独立的可控性维度([[Argument_Li_2012_Cambridge\|Li, 2012, p.61]])。
-
----
-
-> [!abstract] 核心要素
-> 控制点理论的两个核心维度([[Argument_Li_2012_Cambridge\|Li, 2012, p.60]])：
-
-**内部控制点（internal locus of control）**
-个体将成败归因于自身内部因素——如能力、努力。高内部控制点的学习者面对任务时更自信、更主动。
-
-**外部控制点（external locus of control）**
-个体将成败归因于自身以外的因素——如运气、任务难度、他人帮助。高外部控制点的学习者可能产生无力感，因为结果被视为超出了自己的控制范围。
+> [!boundary]- 概念边界
+> - 不等于 [[Attribution Theory|归因理论]] — 罗特的控制点是伯纳德·韦纳（Bernard Weiner）归因理论的直接前身；韦纳将单一的来源维度扩展为来源、稳定性和可控性三个独立维度，把原初概念中的控制含义分离为独立的可控性维度（[[Argument_Li_2012_Cambridge|Li, 2012, p. 61]]）。
 
 ---
 
-> [!example] 相关研究
-> Crutchfield (1986) 在其[[Doctoral Dissertation|博士论文]]中以 [[Social Learning Theory\|社会学习理论]] 为视角研究护理教育者的[[Scientific Productivity|学术生产力]]。她将 Rotter 的四类[[Variable\|变量]]适应为：学术生产力 = 期望行为；控制点 = 广义期望（内部或外部）；强化 = 学术工作的奖励及其价值；教育机构 = 提供学术生产力诸多奖励的心理情境。[[Hypothesis\|研究假设]]如果教师相信自己的学术努力会带来奖励（内部控制点）、他人可靠（人际信任）、学术奖励有价值、奖励可在机构内获得，则他们将取得高水平的学术生产力([[Argument_Creswell_2022_SAGE\|Creswell & Creswell, 2022, pp.60–62]])。
+> [!contrast-table|notitle] 概念辨析
+> | 维度 | 控制点（Locus of Control） | [[Attribution Theory\|归因理论]] |
+> |---|---|---|
+> | **理论提出** | Rotter (1966)，源自社会学习理论 | Weiner，在控制点基础上扩展建构 |
+> | **维度结构** | 单一维度（内部控制 vs 外部控制） | 三维结构（来源、稳定性、可控性） |
+> | **分析焦点** | 个体对成败结果的广义因果预期 | 具体成败事件后的多维因果归因与情绪后果 |
+
+---
+
+> [!feature] 核心要素
+> - **内部控制点（Internal Locus of Control）** 个体将成败归因于能力、努力等自身内部因素；高内部控制点的学习者面对任务时更自信、更主动。
+> - **外部控制点（External Locus of Control）** 个体将成败归因于运气、任务难度或他人帮助等自身以外的因素；高外部控制点的学习者因视结果超出自身控制范围而易产生无力感（[[Argument_Li_2012_Cambridge|Li, 2012, p. 60]]）。
+
+---
+
+> [!concept-proposition] 命题一｜内部控制点与制度奖励预期共同预测个体的学业与学术投入
+> **预期—价值联动机制** 探讨控制点作为广义期望如何在社会学习理论框架下与机构强化物共同调节学术行为表现。
+
+> [!claim] Crutchfield (1986); [[Argument_Creswell_2022_SAGE|Creswell and Creswell (2022)]]
+> **护理教育者学术生产力的控制点预测模型** Crutchfield (1986) 在其[[Doctoral Dissertation|博士学位研究]]中以[[Social Learning Theory|社会学习理论]]研究护理教育者的[[Scientific Productivity|学术生产力]]，将罗特的四类[[Variable|变量]]操作化为：学术生产力即期望行为，控制点即广义期望（内部或外部），强化即学术工作的奖励及其价值，教育机构即提供学术奖励的心理情境。据此提出[[Hypothesis|研究假设]]：当教师相信自身学术努力能够带来奖励（内部控制点）、他人可靠（人际信任）、学术奖励具备价值且可在机构内获得时，其学术生产力将处于较高水平（[[Argument_Creswell_2022_SAGE|Creswell & Creswell, 2022, pp. 60–62]]）。
+
+---
+
+> [!contrast-table] 所有命题归纳
+> | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
+> |---|---|---|---|
+> | **预期—价值联动机制** | 内部控制点与机构奖励价值共同预测学术生产力 | 高等教育教师科研投入与组织动机研究 | Crutchfield (1986); [[Argument_Creswell_2022_SAGE\|Creswell and Creswell (2022)]] |
+
+---
+
+---
+
+> [!entry-map] 条目关联
+> | 条目 | 类型 | 关系 |
+> |---|---|---|
+> | [[Attribution Theory]] | 理论 | 韦纳在控制点单一来源维度基础上扩展出稳定性与可控性维度（[[Argument_Li_2012_Cambridge\|Li, 2012, p. 61]]）。 |
+> | [[Social Learning Theory]] | 理论 | 罗特提出控制点概念的母理论框架，连接广义期望、强化价值与心理情境（[[Argument_Creswell_2022_SAGE\|Creswell & Creswell, 2022, pp. 60–62]]）。 |
+> | [[Scientific Productivity]] | 概念 | Crutchfield (1986) 检验内部控制点与学术奖励预期对护理教育者学术产出的预测作用。 |
 
 > [!metax-divider]
 
@@ -80,3 +110,10 @@ updated: 2026-11-11
 > > | Kalechstein & Nowicki (1997) | Internal locus of control | 78 | 58,142 | 261 | 0.23 |  |
 > > | Çogaltay (2017) | Locus of control | 23 | 18,918 | 23 | 0.04 |  |
 > > | Haidai et al. (2023) | Locus of control | 37 | 16,946 | 40 | 0.45 |  |
+
+---
+
+> [!evidence-grid-a|notitle] 相关研究索引
+> - [[Argument_Li_2012_Cambridge|Li (2012)]] — 界定罗特控制点概念及其在韦纳归因理论三维扩展中的前置地位（pp. 60–61）。
+> - [[Argument_Creswell_2022_SAGE|Creswell and Creswell (2022)]] — 介绍 Crutchfield (1986) 运用社会学习理论与控制点变量检验护理教育者学术生产力的研究设计（pp. 60–62）。
+> - [[Argument_Wu_2021_OER|伍绍杨和彭正梅 (2021)]] — 在哈蒂反馈模型中指出成长型思维综合了自我归因、自我效能感与内外控倾向，调节学习者对外部反馈的接纳或拒斥。

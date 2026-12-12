@@ -81,7 +81,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-16
-updated: 2026-12-09
+updated: 2026-12-13
 ---
 
 > [!def] Learning Intentions
@@ -121,7 +121,8 @@ updated: 2026-12-09
 ---
 
 > [!feature] 核心要素
-> - **去活动化认知聚焦（De-contextualised Cognitive Focus）** 将核心学科概念从特定活动载体中剥离出来，使学生认识到活动只是探究知识的媒介，深层理解才是目的（[[Argument_Hattie_2005_ACER|Hattie, 2005, p. 17]]）。
+> - **去活动化认知聚焦（De-contextualised Cognitive Focus）** 将核心学科概念从特定活动载体中剥离出来，采用真实且去情境化的语言表述学习意图，使学生认识到活动只是探究知识的媒介，深层理解与迁移才是目的（[[Argument_Hattie_2005_ACER|Hattie, 2005, p. 17]]）。
+> - **封闭式与开放式意图分化** 学习意图既可以是封闭式的（如掌握定语从句用法），也可以是开放式的（如论证性写作），并相应匹配由强制性要素或可能性要素构成的成功标准，在需要时由教师即时调整（[[Argument_Wu_2021_OER|伍绍杨和彭正梅, 2021]]）。
 > - **师生显性共享（Explicit Shared Ownership）** 改变教师单向掌控教学意图的黑箱状态，在任务初始阶段即用学生可理解的语言公布并研讨意图，建立透明的师生认知契约。
 > - **进阶锚定性（Progression Anchoring）** 学习意图直接锚定学科的[[Learning Progression|学业进阶]]阶梯，明确指示学生从基础知识再认向关系推理与拓展迁移的进阶发展路径（[[Argument_Hattie_2005_ACER|Hattie, 2005, pp. 14–17]]）。
 > - **[[Metacognition|元认知]]导向（Metacognitive Orientation）** 促使学生在学习过程中持续进行自我提问与监控，培育自主调节能力。
@@ -256,3 +257,4 @@ updated: 2026-12-09
 > - [[Argument_Meyer_2014_InterpretingData|Meyer (2014)]] — 指出《可见的学习：教师版》备课指南单边聚焦目标分析的局限，主张援引克拉夫基（Klafki, 1959）教学分析补足教学内容结构与范例性（p. 128）。
 > - [[Argument_Hattie_2015_SOTLP|Hattie (2015a)]] — 论证明确传达目标意图与成功标准须以教师评估自身影响的思维框架为前提，有别于孤立的方法操作清单。
 > - [[Argument_McKnight_2020_Discourse|McKnight and Whitburn (2020)]] — 基于数百名澳大利亚职前教师的实习反馈，揭示强制板书学习意图对教师课堂身体动作与表演性教学想象的规训（pp. 35, 39–40）。
+> - [[Argument_Wu_2021_OER|伍绍杨和彭正梅 (2021)]] — 将学习意图定位为哈蒂反馈模型正馈（Feed Up）的核心要件，区分封闭式与开放式学习意图及其与成功标准的即时协同。

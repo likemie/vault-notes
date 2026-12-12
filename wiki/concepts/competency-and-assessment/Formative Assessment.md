@@ -82,7 +82,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-25
-updated: 2026-12-08
+updated: 2026-12-13
 ---
 
 > [!def] Formative Assessment
@@ -268,3 +268,4 @@ updated: 2026-12-08
 > - [[Argument_Hattie_Hamilton_2018_Corwin|Hattie and Hamilton (2018)]] — 援引 Scriven（1967）与 Stake 汤品隐喻区分评价时机与用途，主张结合前馈、反馈、后馈三问循环与跨情境追踪实现精准教学导航（pp. 40–41）。
 > - [[Argument_Hattie_Hamilton_2020_AsGoodAsGold|Hattie and Hamilton (2020a)]] — 主张以形成性与总结性评价（Evaluation）取代评估（Assessment）二分，指出同一工具视用途而定且形成性评价同样须具备高测量效度与信度（pp. 16–17）。
 > - [[Argument_Hattie_Hamilton_2020_Corwin|Hattie and Hamilton (2020b)]] — 追踪“提供形成性评价”在 Visible Learning 四版数据库中的效应量回落（$0.90 \to 0.90 \to 0.48 \to 0.34$），说明其效能取决于反馈的具体性与采纳度（p. 17）。
+> - [[Argument_Wu_2021_OER|伍绍杨和彭正梅 (2021)]] — 梳理 Sadler (1989) 形成性评价三阶段模型与哈蒂反馈矩阵的理论衔接，并阐明课堂暂停与 DIE 教学循环的实践路径。

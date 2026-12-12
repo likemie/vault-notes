@@ -59550,7 +59550,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
+        "wiki/concepts/teacher-education/Teacher Credibility.md"
       ],
       "title": "Bearing bad news: Reactions to negative performance feedback"
     },
@@ -66509,7 +66510,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
+        "wiki/concepts/educational-technology/Programmed Instruction.md"
       ],
       "title": "Threat to identity through positive feedback about academic performance"
     },
@@ -70423,7 +70425,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
+        "wiki/concepts/educational-technology/Programmed Instruction.md"
       ],
       "title": "Feedback in programmed instruction: Historical context and implications for practice"
     },
@@ -108315,6 +108318,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
         "wiki/arguments/reports-policy-documents/Argument_Bouckaert_2023_OECD.md",
+        "wiki/concepts/competency-and-assessment/Formative Assessment.md",
         "wiki/concepts/competency-and-assessment/Success Criteria.md"
       ],
       "title": "Formative assessment and the design of instructional systems"
