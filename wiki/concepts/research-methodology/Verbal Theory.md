@@ -56,7 +56,7 @@ updated: 2026-12-12
 > [!citation-card|notitle] 言语理论的技术界定与机制缺口
 > 教育心理学与学习科学中的许多传统理论主要是言语性的，即表现为对构念及其定性关系的自然语言描述，常概括于[[Concept Mapping|概念图]]表中，缺乏具有显式分步机制的形式化过程模型。这类框架能够勾勒出学习行为下看似合理的相互作用网络，却往往未阐明这些因素在学习过程中如何一步步运作，从而难以导出清晰、可证伪的预测。[[Argument_Wang_2026_EPR|(Wang et al., 2026, p. 2)]]
 >
-> *Yet many traditional theories in educational psychology and the learning sciences are primarily verbal in the sense that they are stated as natural-language descriptions of constructs and their qualitative relations... often summarized in conceptual diagrams, rather than as formal process models with explicit [[Skills Toward Employment and Productivity|step]]-by-step mechanisms.*
+> *Yet many traditional theories in educational psychology and the learning sciences are primarily verbal in the sense that they are stated as natural-language descriptions of constructs and their qualitative relations... often summarized in conceptual diagrams, rather than as formal process models with explicit step-by-step mechanisms.*
 
 > [!boundary]- 概念边界
 > - 不等于 **言语学习（Verbal Learning）** — 言语学习关注词汇、语义或口语材料的记忆与习得过程；言语理论指的是理论本身的“自然语言陈述形态”。
@@ -69,7 +69,7 @@ updated: 2026-12-12
 > |---|---|---|
 > | 表达媒介 | 自然语言散文、定性命题与概念关系图 | 可运行程序、产生式规则、数学方程或受限神经网络 |
 > | 机制粒度 | 宏观因素关联，分步运作时序常留白 | 显式规定状态转移、容量限制与信息加工步骤 |
-> | 检验方式 | 思辨论证与相关性／均值比较证据 | 轨迹拟合、错误签名对照、消融干预与充分性检验 |
+> | 检验方式 | 思辨论证与相关性／均值比较证据 | 轨迹拟合、错误特征对照、消融干预与充分性检验 |
 > | 主要局限 | 同一口头陈述常容许多种竞争性内部解释 | 知识工程负担重，若过度拟合易偏离生态实际 |
 
 ---
@@ -84,8 +84,8 @@ updated: 2026-12-12
 
 ---
 
-> [!concept-proposition] 命题一｜将言语理论编译为可执行计算模型有助于暴露理论缺口
-> **可执行理论的澄清功能** 把抽象的言语构念转化为可运行的计算系统（如作为认知模型的 AI），会迫使研究者补全隐藏的前提与时间动态，从而检验现有理论是否足以解释观察到的学习数据。
+> [!concept-proposition] 命题一｜将言语理论转化为可运行计算模型有助于暴露理论缺口
+> **可运行理论的澄清功能** 把抽象的言语构念转化为可运行的计算系统（如作为认知模型的 AI），会迫使研究者补全隐藏的前提与时间动态，从而检验现有理论是否足以解释观察到的学习数据。
 >
 > > [!claim] [[Argument_Wang_2026_EPR|Wang et al. (2026)]]
 > > **从口头模糊到充分性检验** 在认知架构或受限神经网络中构建学习模型时，若模型缺少自我监控规则或组块化策略便无法复现人类学生行为，这一失败便直接揭示了原言语理论中遗漏的必要机制，使模糊的口头表述转化为可检验的充分性论证。
