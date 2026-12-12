@@ -7,10 +7,10 @@ aliases:
 summary: "区分学生在具体任务中采用的表层与深层学习方式，强调学习取向由学习意图、知识基础、任务活动、课程结构与评估情境共同塑造"
 type: concept
 domain: "learning-science-cognitive-science"
-related_count: 49
-related_level: 4
-related_stars: "💎⭐"
-related_color: "#fdba74"
+related_count: 57
+related_level: 5
+related_stars: "💎⭐⭐"
+related_color: "#fecdd3"
 tags:
   - surface-learning
   - deep-learning
@@ -19,6 +19,7 @@ tags:
   - region/china
 related_concepts:
   - "[[Learning Intentions]]"
+  - "[[Instructional Design]]"
   - "[[Rote Learning]]"
   - "[[Note-Taking]]"
   - "[[Knowledge-that and Know-how-to]]"
@@ -33,11 +34,14 @@ related_concepts:
   - "[[Mind Mapping]]"
   - "[[Concept Mapping]]"
   - "[[Metacognition]]"
+  - "[[Necessary and Sufficient Conditions]]"
   - "[[Educative Conceptual Change]]"
   - "[[Constructive Alignment]]"
   - "[[Assessment Backwash]]"
   - "[[Paradox of the Chinese Learner]]"
   - "[[Student Learning Research]]"
+  - "[[Learning Progression]]"
+  - "[[Working Memory]]"
   - "[[Heterogeneity]]"
   - "[[Dependent Variable]]"
   - "[[Chinese Learner]]"
@@ -46,10 +50,13 @@ related_concepts:
   - "[[Epistemology]]"
   - "[[Student Engagement]]"
   - "[[Structured Teaching]]"
+  - "[[Learning Strategies]]"
+  - "[[Higher-Order Thinking Skills]]"
 related_theories:
   - "[[Curriculum Design Coherence Model]]"
   - "[[Phenomenography]]"
   - "[[Dynamic Knowledge and Learning Model]]"
+  - "[[Creative Problem Solving]]"
   - "[[Popper's Three Worlds Theory]]"
 related_methods:
   - "[[Meta-analysis]]"
@@ -70,12 +77,13 @@ related_arguments:
   - "[[Argument_Kremers_2014_CooperativeLearning]]"
   - "[[Argument_Hattie_2015_Paideia]]"
   - "[[Argument_Qvortrup_2015_Paideia]]"
+  - "[[Argument_Wu_Peng_2025_RED]]"
   - "[[Argument_Rømer_2018_EPT]]"
   - "[[Argument_Reiss_Bernhard_2014_MathematicsEducation]]"
 confidence: medium
 status: draft
 created: '2026-05-04'
-updated: 2026-12-07
+updated: 2026-12-12
 ---
 
 ---
@@ -85,7 +93,7 @@ updated: 2026-12-07
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 这组概念关注学生的[[Learning Intentions\|学习意图]]、材料组织方式，以及学习活动能否完成当前任务，不以记忆数量作为唯一标准。
-> - **用途** 它把学习质量与教学设计连接起来。教师可以通过目标、活动、互动和评估，改变学生完成任务时采用的学习方式。
+> - **用途** 它把学习质量与[[Instructional Design|教学设计]]连接起来。教师可以通过目标、活动、互动和评估，改变学生完成任务时采用的学习方式。
 > - **边界** 表层知识具有基础作用，记忆也不必然等于[[Rote Learning\|机械学习]]。需要判断事实性知识是学习终点，还是建立联系、解释和迁移的基础。[[Argument_Hattie_2015_SOTLP\|Hattie (2015a, pp. 80, 84–85)]]
 
 > [!boundary]- 概念边界
@@ -166,7 +174,7 @@ updated: 2026-12-07
 > **认知复杂性进阶与高阶探究前置失效** 依据可观察学习结果结构（[[SOLO Taxonomy|SOLO]]）认知模型，从表层事实掌握到深层整合与跨情境迁移具有不可颠倒的上升阶梯；全球约 90% 宣称推行基于问题的学习（PBL）的学校在学生尚未夯实表层概念基础时即盲目引入自主探究，正是导致高阶探究在[[Meta-analysis|元分析]]中[[Effect Size|效应量]]低下的根源。[[Argument_Knudsen_2017_NordSTEP|(Knudsen, 2017, p. 258)]]
 
 > [!claim] Kremers, T.
-> **合作学习分阶段整合表层识记与深层理解** 托马斯·克雷默斯（Thomas Kremers）援引[[John Hattie|哈蒂]]（Hattie, 2013, p. 34）阐明，高效的[[Cooperative Learning|合作学习]]之所以能够兼顾基础巩固与认知深度，在于其达成了表层学习与深层学习的平衡：学生先在个体独立学习环节以偏记忆复现的方式扎实掌握基础信息，随后借助[[Graphic Organizer|图形组织器]]（如[[Mind Mapping|思维导图]]、[[Concept Mapping|概念图]]）在配对与小组对话中贯通关联并迈向更高理解层次，而适切的[[Metacognition|元认知]]策略正是促成从表层吸纳向深层建构转化的必要条件。[[Argument_Kremers_2014_CooperativeLearning|(Kremers, 2014, p. 86)]]
+> **[[Cooperative Learning|合作学习]]分阶段整合表层识记与深层理解** 托马斯·克雷默斯（Thomas Kremers）援引[[John Hattie|哈蒂]]（Hattie, 2013, p. 34）阐明，高效的[[Cooperative Learning|合作学习]]之所以能够兼顾基础巩固与认知深度，在于其达成了表层学习与深层学习的平衡：学生先在个体独立学习环节以偏记忆复现的方式扎实掌握基础信息，随后借助[[Graphic Organizer|图形组织器]]（如[[Mind Mapping|思维导图]]、[[Concept Mapping|概念图]]）在配对与小组对话中贯通关联并迈向更高理解层次，而适切的[[Metacognition|元认知]]策略正是促成从表层吸纳向深层建构转化的[[Necessary and Sufficient Conditions|必要条件]]。[[Argument_Kremers_2014_CooperativeLearning|(Kremers, 2014, p. 86)]]
 
 ---
 
@@ -208,6 +216,7 @@ updated: 2026-12-07
 > - **2009–2015 — [[Research Synthesis|证据综合]]与结果层次** Hattie 把表层知识、深层理解和迁移纳入教学影响的讨论，同时承认大量研究与课堂测量偏向表层结果。教学研究因而要追问不同层次之间何时转换，单纯比较方法名称无法回答这个问题。[[Argument_Hattie_2015_Paideia\|Hattie (2015b, pp. 18–19)]]；[[Argument_Hattie_2015_SOTLP\|Hattie (2015a, pp. 80, 84–85)]]
 > - **2015 — 动态知识模型的修正** Qvortrup 指出，单一的学习结果会掩盖表层、深层和概念理解之间的差异。[[Dynamic Knowledge and Learning Model\|动态知识与学习模型]]把知道什么、知道如何使用、知道为何如此及知识边界理解为相互作用的层次。[[Argument_Qvortrup_2015_Paideia\|Qvortrup (2015, pp. 27–32)]]
 > - **2023 — 课程连贯性的扩展** McPhail et al. 将深层学习落实为概念知识与应用知识之间可说明的连接，进一步把学习取向问题转化为课程知识选择与组织问题。[[Argument_McPhail_2023_JCS\|McPhail et al. (2023, pp. 4–16)]]
+> - **2025 — [[Learning Progression|学习进阶]]三阶段与[[Working Memory|工作记忆]]自动化的整合** [[Argument_Wu_Peng_2025_RED|伍绍杨和彭正梅 (2025)]] 结合哈蒂学习科学视角与 [[SOLO Taxonomy|SOLO]] 分类法，将表层学习（单点/多点结构）、深度学习（关联结构）与迁移学习（抽象拓展结构）整合为从工作记忆组块化到[[Creative Problem Solving|创造性问题解决]]的连续进阶路径，强调表层技能自动化是深度学习的前提条件。
 
 ---
 
@@ -293,7 +302,8 @@ updated: 2026-12-07
 > - [[Argument_Rømer_2018_EPT\|Rømer (2018)]] — 从教育哲学角度批评 Hattie 对学习层次和波普尔三个世界的映射，揭示概念扩展中的理论风险。
 > - [[Argument_McPhail_2023_JCS\|McPhail et al. (2023)]] — 把深层学习转化为[[Knowledge-that and Know-how-to\|知其然]]与知其所用之间可展示、可阐述的连接，并用于诊断课程知识组织的连贯性。
 > - [[Argument_Knudsen_2017_NordSTEP\|Knudsen (2017)]] — 依据 [[SOLO Taxonomy\|SOLO]] 认知模型阐释表层知识向深层探究的进阶机制，指出全球约 90% 的学校因错位提前应用基于问题的学习导致效能滑坡。
-> - [[Argument_Kremers_2014_CooperativeLearning\|Kremers (2014)]] — 阐明[[Cooperative Learning\|合作学习]]依托独学打底、图形组织与元认知策略实现表层与深层学习的动态平衡（p. 86）。
+> - [[Argument_Kremers_2014_CooperativeLearning\|Kremers (2014)]] — 阐明[[Cooperative Learning\|合作学习]]依托独学打底、图形组织与元[[Learning Strategies|认知策略]]实现表层与深层学习的动态平衡（p. 86）。
 > - [[Argument_Reiss_Bernhard_2014_MathematicsEducation|Reiss and Bernhard (2014)]] — 剖析哈蒂对[[Problem-Based Learning|问题本位学习]]的算术平均如何抹平深层理解大效应与浅层概念记忆小效应的分化（pp. 94–96）。
+> - [[Argument_Wu_Peng_2025_RED|伍绍杨和彭正梅 (2025)]] — 结合工作记忆组块化与 SOLO 分类法构建表层—深度—迁移学习三阶段对照框架，论证表层自动化对[[Higher-Order Thinking Skills|高阶思维]]与协作探究的基础支撑。
 
 ---

@@ -7,7 +7,7 @@ aliases:
 summary: "由教师主动主导、以明确目标说明、分步示范、有指导练习、理解检查与即时反馈为核心的高结构化教学模式，在程序性知识与基础技能教学中成效显著，但在高阶思维培养中需与情境探究结合以避免教育副作用"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 105
+related_count: 107
 related_level: 10
 related_stars: "💎💎💎⭐"
 related_color: "#ddd6fe"
@@ -67,6 +67,7 @@ related_concepts:
   - "[[Effective Teaching]]"
   - "[[Scientific Explanation]]"
   - "[[Constructivist Paradigm]]"
+  - "[[Social Brain]]"
   - "[[Open-Mindedness]]"
   - "[[Heterogeneity]]"
   - "[[Variable]]"
@@ -126,6 +127,7 @@ related_arguments:
   - "[[Argument_Wecker_2016_ZfE]]"
   - "[[Argument_Pant_2014_VisibleEvidence]]"
   - "[[Argument_Gopinathan_2007_GSE]]"
+  - "[[Argument_Wu_Peng_2025_RED]]"
   - "[[Argument_Zhang_2022_EPR]]"
   - "[[Argument_Sahlgren_2015_CPS]]"
   - "[[Argument_Cole_2015_AJE]]"
@@ -133,7 +135,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-04
-updated: 2026-12-08
+updated: 2026-12-12
 ---
 
 ---
@@ -284,6 +286,7 @@ updated: 2026-12-08
 > - **2010 年代至今 — 可见学习综合、副作用反思与时序协同模型** Hattie（$d=0.59$）确立其教师激活地位；[[Argument_Abrami_2015_RER\|Abrami et al. (2015)]] 确立其在高阶[[Critical Thinking\|批判性思维]]中的显性混合模式；[[Hilbert Meyer|希尔伯特·迈耶]]（[[Argument_Meyer_2014_InterpretingData|Meyer, 2014, pp. 117, 120, 124–127]]）肯定直接教学在长期师资训练下潜能开发更充分、“名声高于实际所受指责”，同时批驳费滕（Feiten, 2010）等将哈蒂数据误读为传统讲授教学（Frontalunterricht）优于开放教学的观点，将其纳入[[Three Basic Forms of Instruction|教学三种基本形式]]三分均等格局并配套元教学与形成性评价脚手架；[[Argument_Zhao_2017_JEC\|Zhao (2017)]] 提出教育副作用理论；[[Argument_DeJong_2023_ERR\|De Jong et al. (2023)]] 系统反思直接教学绝对优越论，提出直接教学与[[Inquiry-Based Learning\|探究式学习]]的时序协同模型。
 > - **2016 年 — 宏观[[Research Synthesis|证据综合]]审计与[[Incommensurability|不可通约性]]批判** [[Argument_Wecker_2016_ZfE|Wecker et al. (2016)]] 揭露 Hattie 二级综合中伪造标准误导致 Haas (2005) 直接教学权重被削减 53.5%，并提出“[[Category Mistake|德甲联赛隐喻]]”，指出直接教学作为全学年宏观方案与瞬时微观实验不可[[Commensuration|通约]]，教师决策应聚焦于其与练习策略的最优组合而非机械非此即彼。
 > - **2016 年 — 高绩效系统制度主干与实证有效性确证** [[Argument_Deng_2016_CE|Deng and Gopinathan (2016)]] 结合新加坡大规模课堂编码（CRPP 数据；Hogan et al., 2013; Hogan, 2014），确证直接讲授作为高绩效系统制度主干的稳固地位，实证证实其对标准化测验学术表现具有最强预测效力，破除了西方咨询机构将高分归因于去情境化[[Constructivist Paradigm|建构主义]]改革的假设。
+> - **2025 — 认知负荷与[[Social Brain|社会脑]]双重视角的综合辩护** [[Argument_Wu_Peng_2025_RED|伍绍杨和彭正梅 (2025)]] 结合[[Visible Learning|可见的学习]]元分析与神经科学机制指出，直接教学不仅通过主导流程、预设框架与示范样例系统调控三类认知负荷，其效力亦源于[[Social Brain|社会脑]]的共同注意机制：教师的板书标注、语言强调与手势引导充当了成人版共同注意工具，降低了学生的认知搜寻成本。
 
 ---
 
@@ -400,4 +403,5 @@ updated: 2026-12-08
 > - [[Argument_Terhart_2014_HolyGrail|Terhart (2014)]] — 述评可见学习德译本中直接教学（$d = 0.59$）在激活者阵营中的核心地位，阐述高结构直接讲授对认知激活的经验支撑。
 > - [[Argument_Meyer_2014_InterpretingData|Meyer (2014, pp. 117, 120, 124–127)]] — 反驳将直接教学（$d = 0.59$）解读为复辟传统讲授教学的媒体误读，主张将其纳入三种基本形式三分均等格局并配备清晰结构、学生讨论与元教学脚手架。
 > - [[Argument_Pant_2014_VisibleEvidence|Pant (2014, pp. 143–144)]] — 复核 Hattie (2009) 直接教学 4 项元分析，指出按原始研究数加权后效应量因 Borman et al. (2003)（$k = 232, d = 0.21$）拉低而由 $d = 0.59$ 降至 $d = 0.39$。
+> - [[Argument_Wu_Peng_2025_RED|伍绍杨和彭正梅 (2025)]] — 从认知负荷三维度调控与社会脑共同注意机制出发，论证直接教学对新手建立基础自动化及高阶思维传授的必要性。
 

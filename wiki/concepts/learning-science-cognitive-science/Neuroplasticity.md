@@ -9,7 +9,7 @@ aliases:
 summary: "神经系统在生命全程中受遗传、发育与后天经验塑造而动态重构连接与功能特性的生物学生理机制；也是认知发展与学习的生理物质基础，但其动态生成与具身复杂性构成了反思还原论量化测评的关键本体论依据。"
 type: concept
 domain: "learning-science-cognitive-science"
-related_count: 32
+related_count: 37
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -34,6 +34,8 @@ related_concepts:
   - "[[Inhibitory Control]]"
   - "[[Working Memory]]"
   - "[[Cognitive Shifting]]"
+  - "[[Deliberate Practice]]"
+  - "[[Spaced Practice]]"
   - "[[Transformative Paradigm]]"
   - "[[Variable]]"
   - "[[Literature Review]]"
@@ -41,11 +43,13 @@ related_theories:
   - "[[Hebbian Principles]]"
   - "[[Ecology of the Brain]]"
   - "[[Phenomenology]]"
+  - "[[Growth Mindset]]"
   - "[[Knowledge Building Theory]]"
 related_methods:
   - "[[Effect Size]]"
   - "[[Functional Magnetic Resonance Imaging]]"
   - "[[Electroencephalography]]"
+  - "[[Meta-analysis]]"
 related_instruments: []
 related_persons:
   - "[[Jean Piaget]]"
@@ -58,10 +62,11 @@ related_facts: []
 related_arguments:
   - "[[Argument_Bolton_2017_ArchPsych]]"
   - "[[Argument_Larsen_2019_EducSci]]"
+  - "[[Argument_Wu_Peng_2025_RED]]"
 confidence: high
 status: active
 created: 2026-05-04
-updated: 2026-11-03
+updated: 2026-12-12
 ---
 
 ---
@@ -142,11 +147,12 @@ updated: 2026-11-03
 
 > [!dev-timeline] 神经可塑性的理论演进
 > - **19世纪末至20世纪初 — 经典脑定位论与结构刚性假设** 神经解剖学界长期信奉成熟大脑结构不可更改的定型论，认为成人大脑损伤后神经回路无法再生。
-> - **1949 — 赫布突触假说奠基** 唐纳德·赫布（Donald Hebb）在《行为的组织》中提出突触可塑性假说，断定神经元共激活会增强突触连接强度，奠定现代学习记忆神经机制基础。
+> - **1949 — 赫布突触假说提出** 唐纳德·赫布（Donald Hebb）在《行为的组织》中提出突触可塑性假说，断定神经元共激活会增强突触连接强度，确立现代学习记忆神经机制基础。
 > - **1960s–1970s — 环境丰富性实验与成人可塑性确立** 罗森茨威格（Mark Rosenzweig）通过丰富环境大鼠实验证实经验可改变脑皮层厚度与突触数量；休伯尔与维泽尔（Hubel & Wiesel）确立感觉皮层的发育关键期与经验依赖重组机制。
 > - **1990s–2000s — 无创脑成像技术繁荣与毕生发展观** [[Functional Magnetic Resonance Imaging|功能性磁共振成像]]（fMRI）与[[Electroencephalography|脑电图]]（EEG）揭示人类大脑在整个成年期依然保持显著的功能与结构可塑性，[[Synaptic Pruning|突触修剪]]与[[Myelination|髓鞘化]]成为解释高阶认知成熟的核心支柱。
 > - **2017 — 认知阶段论与前额叶生理发育系统对齐** [[Argument_Bolton_2017_ArchPsych|Bolton and Hattie (2017)]] 系统整合神经发育数据与发展心理学任务，论证前额叶突触修剪与髓鞘化是[[Jean Piaget|皮亚杰]]认知阶段过渡与[[Executive Function|执行功能]]发展的直接生理基础。
 > - **2019 — 具身[[Phenomenology|现象学]]与存在论批判反思** [[Argument_Larsen_2019_EducSci|Larsen (2019)]] 结合[[Thomas Fuchs|托马斯·福克斯]]生态脑理论，以 13 万亿动态突触的极度复杂性，批判将学习过程还原为可见神经技术操控的政策迷思。
+> - **2025 — 跨层次证据互证与实践催化条件** [[Argument_Wu_Peng_2025_RED|伍绍杨和彭正梅 (2025)]] 将髓鞘增厚、树突棘增生与突触修剪的细胞机制同弗林效应（过去半世纪人类平均智商提升 20%）及任务时间（$d=0.42$）、[[Deliberate Practice|刻意练习]]（$d=0.79$）、[[Spaced Practice|分散练习]]（$d=0.65$）等[[Meta-analysis|元分析]]高效应量相互印证，并指出[[Growth Mindset|成长型思维]]与过程性反馈是神经可塑性充分实现的关键催化剂。
 
 ---
 
@@ -177,6 +183,7 @@ updated: 2026-11-03
 
 ---
 
-> [!evidence-grid] 相关研究索引
+> [!evidence-grid-a] 相关研究索引
 > - [[Argument_Bolton_2017_ArchPsych|Bolton and Hattie (2017)]] — 整合神经生物学与认知心理学证据，系统论证前额叶[[Synaptogenesis|突触发生]]、修剪与[[Myelination|髓鞘化]]等突触可塑性进程构成了[[Jean Piaget|皮亚杰]]认知发展阶段过渡与[[Executive Function|执行功能]]发展的生理基础。
 > - [[Argument_Larsen_2019_EducSci|Larsen (2019)]] — 从身体[[Phenomenology|现象学]]与存在论哲学出发，援引人脑 13 万亿动态突触的可塑性复杂性，批判将学习降维简化为可见[[Effect Size|效应量]]与技术操控的还原论[[Paradigm|范式]]。
+> - [[Argument_Wu_Peng_2025_RED|伍绍杨和彭正梅 (2025)]] — 将神经可塑性归纳为学习科学六大共通性主题之一，以弗林效应及练习类高效应量提供跨层次互证，并强调成长型思维的催化作用。
