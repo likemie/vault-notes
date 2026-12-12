@@ -278,7 +278,7 @@ related_instruments:
 confidence: medium
 status: active
 created: 2026-05-21
-updated: 2026-12-09
+updated: 2026-12-12
 ---
 
 > [!tip] 知识网络与批评条目维护分流指引
@@ -496,7 +496,7 @@ updated: 2026-12-09
 
 #### 概念标签异质性、操作化断裂与先验审查偏倚
 
-> [!meta-table]- 标志性高排名反馈效应（d = 0.73）的概念[[Heterogeneity|异质性]]解剖（Nielsen & Klitmøller, 2021, pp. 9–12）
+> [!ref-table]- 标志性高排名反馈效应（d = 0.73）的概念[[Heterogeneity|异质性]]解剖（Nielsen & Klitmøller, 2021, pp. 9–12）
 > | 纳入元分析 | 符合反馈定义 | 样本量 N | 报告效应量 *d* | 真实研究内容与干预类型 |
 > |---|:---:|---:|---:|---|
 > | Lysakowski and Walberg (1980) | ✗ | 4,842 | **1.17** | 涵盖 39 种**强化技术（Reinforcement Techniques）**；哈蒂本人此前曾质疑奖励是否算作反馈。 |

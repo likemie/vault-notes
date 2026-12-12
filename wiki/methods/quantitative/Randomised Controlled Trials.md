@@ -225,7 +225,7 @@ related_instruments:
 confidence: high
 status: active
 created: 2026-06-14
-updated: 2026-12-08
+updated: 2026-12-12
 ---
 
 ---
@@ -401,7 +401,7 @@ updated: 2026-12-08
 > [!tip] 独立深度批判条目
 > 🔗 **关于复杂性理论解构、SUTVA 违背与[[Teacher Quality|教师质量]]混淆、法定单项门槛合规假象及跨国[[Policy Brokerage\|政策中介]]异化的完整多维理论批判体系，参见独立专有概念条目：[[Critique of Randomized Controlled Trials\|随机对照试验批判]]。**
 
-> [!summary] 方法学与[[Epistemology\|认识论]]批判的三大核心维度
+> [!abstract] 方法学与[[Epistemology\|认识论]]批判的三大核心维度
 > 1. **复杂性理论与[[Ontology\|本体论]]解构** 教育系统作为具有非线性、自组织与不可还原动态特征的复杂适应系统，彻底挑战了受控实验将变量原子化隔离的“其他条件不变”（*ceteris paribus*）假定与萨拉·库恩（Sarah Kuhn）五大复杂性公理（[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01\|Cohen et al., 2011]]）。
 > 2. **真实教育情境中的操作与效度困境** 双盲缺失、常态教学对照组“不作为”幻觉、集群随机化对 SUTVA 假设的违背、家长转组与未测量教师质量的颠覆性混淆，以及从效力试验向实效试验的效应量断崖式衰减（[[Argument_Berk_2011_EvalRev\|Berk, 2011]]; [[Argument_Wiliam_2019_ERE\|Wiliam, 2019]]; [[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald & Nevill, 2021]]）。
 > 3. **证据治理与政策应用层面的认识论异化** 法定单项合格研究背书的“合规假象”、12 家清算中心 35.4% 的评级冲突悖论、微观技术隔离对宏观政治经济结构的“屏蔽”效应、十年科学发现周期与政策时间系统的时效脱节、超国家捐助方对大样本 RCT 的偏好对全球南方本土适应性干预的结构性排斥，以及依策造据（[[Policy-Based Evidence-Making\|PBEM]]）等治理失灵（[[Argument_Helgetun_2022_JEdPolicy\|Helgetun & Menter, 2022]]; [[Argument_Steiner-Khamsi_2024_CE\|Steiner-Khamsi, Martens, et al., 2024]]; [[Argument_Wadhwa_2024_RER\|Wadhwa et al., 2024]]; [[Argument_Ginsberg_2024_EducPolicy\|Ginsberg et al., 2024]]; [[Argument_Serpell_2020_EducPsychol\|Serpell, 2020]]; [[Argument_Campbell_2026_JPCC\|Campbell et al., 2026, pp. 344, 347–348]]）；此外，考恩（[[Argument_Cowen_2019_ERE\|Cowen, 2019]]）从[[Gordon Tullock|图洛克]][[Bureaucracy|官僚制]]视角指出，RCT 通过事前锁定方案与简化指标满足高层决策者的委托与问责透明需求，却使研究者仍可通过假设选择（如认知行为疗法）、“等待名单”对照组与多指标筛选施加裁量，同时将研究议程锁定于课堂层面而回避选拔制度与资源投入等结构性问题。

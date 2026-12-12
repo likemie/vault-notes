@@ -74,7 +74,7 @@ sources:
 part_of:
 status: active
 created: 2026-10-04
-updated: 2026-12-08
+updated: 2026-12-12
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Bown_2024_JEconPersp"
@@ -115,7 +115,7 @@ issuing_organization: ""
 > | **[[Learning by Doing\|干中学]]效应（Learning-by-Doing）** | 解释芯片制造良率提升和工艺优化对持续生产规模的依赖，以及政府借此提供先发优势补贴的效率假说。 |
 
 > [!warrant]- 理论如何支撑论证
-> 论文运用产业组织理论中的纵向分工演进解释半导体产业链从企业内部闭环向跨国多阶段网络的分化，进而指出传统基于单一企业或国内市场的产业扶持模式在现代网络中面临协调失效；同时结合集聚经济学与贸易理论，论证了以国家安全为导向的空间分散政策必然对集聚外部性产生稀释效应，构成了评判现代产业政策得失的核心理论桥梁。
+> 该研究运用产业组织理论中的纵向分工演进，解释半导体产业链从企业内部垂直整合向跨国多阶段网络的分化，进而指出传统基于单一企业或国内市场的产业扶持模式在现代网络中面临协调失效；同时结合集聚经济学与贸易理论，论证了以国家安全为导向的空间分散政策必然对集聚外部性产生稀释效应，构成了评判现代产业政策得失的核心理论桥梁。
 
 ---
 
@@ -278,7 +278,7 @@ issuing_organization: ""
 
 2020 至 2022 年的新冠疫情期间，居家办公需求激增导致消费电子芯片需求暴涨，而汽车厂商因前期误判削减订单，随后遭遇全球晶圆代工厂产能挤占，引发了长达两年的全球汽车芯片严重短缺。
 
-> [!danger] 疫情期间汽车芯片断供危机的警示
+> [!warning] 疫情期间汽车芯片断供危机的警示
 > - **微观企业决策与宏观安全错配** 跨国汽车制造企业长期奉行[[Lean Production|精益生产]]与零库存管理，在遭遇全球突发扰动时完全丧失抗风险缓冲能力。
 > - **经济负外部性外溢** 单一环节成熟芯片（如微控制器 MCU）的断供，直接瘫痪了价值数千亿美元的整车装配产线，迫使政策制定者将供应链韧性与去风险确立为国家干预的合法依据。
 
@@ -329,10 +329,10 @@ issuing_organization: ""
 
 > [!sub-claim] 3. 现代政策工具包的复合性与非市场经济体政策的不透明性，为经济学因果识别与福利评估提出了新挑战
 
-论文为产业组织学与国际贸易学界提出了全新的研究课题。
+上述演变为产业组织学与国际贸易学界提出了全新的研究课题。
 
 > [!method-position] 现代产业政策前沿评估方法挑战
-> - **复合政策效应测度** 现代政策不再是单纯的关税或补贴，而是补贴、出口管制、外国投资安全审查（CFIUS）与反垄断规制的同时作用，需要构建新的结构模型分离各项政策的边际效应。
+> - **复合政策效应测度** 现代政策已超出单纯的关税或补贴，转而同时动用补贴、出口管制、外国投资安全审查（CFIUS）与反垄断规制，需要构建新的结构模型分离各项政策的边际效应。
 > - **不透明产业政策的反推估计** 针对中国等非市场经济体复杂、隐蔽的产业扶持体系（如大基金注资、地方隐性补贴），需采用反推（Backing-out）计量方法评估其真实政策规模与扭曲程度。
 > - **安全与效率的福利权衡核算** 实证量化供应链韧性带来的安全溢价与集聚经济损失、纳税人财政负担之间的总福利函数。
 
@@ -355,7 +355,7 @@ issuing_organization: ""
 ---
 
 > [!citation-card] [[Modern Industrial Policy|现代产业政策]]的非效率驱动特征
-> 政府对半导体产业的干预动机变得远比 20 世纪 80 年代复杂。利用产业政策解决[[Agglomeration Externalities|集聚外部性]]、[[Learning by Doing|干中学]]和技术领先等[[Market Failure|市场失灵]]问题的潜在功能依然存在；但当今政策制定者还具备并非由经济效率驱动的其他动机：促进地理多元化、削弱竞争对手的[[Technological Catch-up|技术追赶]]能力，以及限制最尖端芯片（特别是与国家安全相关的芯片）的扩散。
+> 政府对半导体产业的干预动机变得远比 20 世纪 80 年代复杂。利用产业政策解决[[Agglomeration Externalities|集聚外部性]]、[[Learning by Doing|干中学]]和技术领先等[[Market Failure|市场失灵]]问题的潜在功能依然存在；但当今政策制定者还具备经济效率之外的其他动机：促进地理多元化、削弱竞争对手的[[Technological Catch-up|技术追赶]]能力，以及限制最尖端芯片（特别是与国家安全相关的芯片）的扩散。
 >
 > *The potential role for governments to use industrial policy to address market imperfections such as agglomeration externalities, [[Learning by Doing]], and technological leadership remains relevant. But today's officials have other motives that are not driven by economic efficiency: promoting geographic diversification, blunting China's ability to make technological gains, and limiting the spread of the most advanced chips (especially those potentially involved in national security issues).*
 
