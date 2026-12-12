@@ -1289,6 +1289,14 @@
     ]
   },
   {
+    "title": "Global Evidence-Based Educational Governance",
+    "type": "concept",
+    "path": "wiki/concepts/comparative-education/Global Evidence-Based Educational Governance.md",
+    "aliases": [
+      "全球循证教育治理"
+    ]
+  },
+  {
     "title": "Global Eye and Tutorable Body",
     "type": "concept",
     "path": "wiki/concepts/comparative-education/Global Eye and Tutorable Body.md",
@@ -52636,6 +52644,16 @@
     "aliases": [
       "英国教育标准办公室",
       "Office for Standards in Education, Children's Services and Skills"
+    ],
+    "subtype": "organization"
+  },
+  {
+    "title": "Osiris Educational",
+    "type": "fact",
+    "path": "wiki/facts/uk/Osiris Educational.md",
+    "aliases": [
+      "奥西里斯教育",
+      "Osiris"
     ],
     "subtype": "organization"
   },
