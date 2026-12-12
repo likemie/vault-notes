@@ -369,6 +369,74 @@ body:is(.theme-light, .theme-dark)
   border-color: rgba(var(--callout-color), 0.18);
 }
 
+/* Keep horizontal scrolling strictly on the table wrapper so sibling bullet
+   lists stay constrained to the card width in Obsidian as well. */
+body:is(.theme-light, .theme-dark)
+  .callout:is([data-callout="ma-table"], [data-callout="effect-table"], [data-callout="ref-table"]) {
+  padding: 0 !important;
+  overflow: hidden;
+}
+
+body:is(.theme-light, .theme-dark)
+  .callout:is([data-callout="ma-table"], [data-callout="effect-table"], [data-callout="ref-table"])
+  > .callout-title {
+  padding: 0.62rem 1.05rem !important;
+  margin: 0 !important;
+}
+
+body:is(.theme-light, .theme-dark)
+  .callout:is([data-callout="ma-table"], [data-callout="effect-table"], [data-callout="ref-table"])
+  > .callout-content {
+  min-width: 0;
+  max-width: 100%;
+  overflow-x: hidden !important;
+  padding: 0 !important;
+}
+
+body:is(.theme-light, .theme-dark)
+  .callout:is([data-callout="ma-table"], [data-callout="effect-table"], [data-callout="ref-table"])
+  > .callout-content
+  > :is(.table-wrapper, .table-container) {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  overflow-x: auto !important;
+  overflow-y: hidden !important;
+}
+
+body:is(.theme-light, .theme-dark)
+  .callout:is([data-callout="ma-table"], [data-callout="effect-table"], [data-callout="ref-table"])
+  > .callout-content
+  > :is(ul, ol) {
+  box-sizing: border-box;
+  margin: 0;
+  max-width: 100%;
+  padding: 0.75rem 1.2rem 0.95rem 2.15rem;
+  overflow-wrap: break-word;
+}
+
+/* Override hardcoded indigo-purple on [!ma-table] in Obsidian */
+body:is(.theme-light, .theme-dark) .callout[data-callout="ma-table"] {
+  background: rgba(var(--callout-color), 0.035);
+  border-color: rgba(var(--callout-color), 0.24);
+  border-left-color: rgba(var(--callout-color), 0.65);
+}
+
+body:is(.theme-light, .theme-dark) .callout[data-callout="ma-table"] thead th {
+  background: rgba(var(--callout-color), 0.1);
+  border-bottom-color: rgba(var(--callout-color), 0.2);
+  color: color-mix(in srgb, rgb(var(--callout-color)) 76%, var(--text-normal));
+  padding: 0.55rem 0.7rem !important;
+  line-height: 1.4 !important;
+}
+
+body:is(.theme-light, .theme-dark) .callout[data-callout="ma-table"] tbody td {
+  padding: 0.55rem 0.7rem !important;
+  line-height: 1.55 !important;
+  vertical-align: top !important;
+}
+
 /* Fix 8-column ma-table widths (legacy 7-col sum=100% crushed col 8 to 0px) */
 body:is(.theme-light, .theme-dark) .callout[data-callout="ma-table"] table:has(thead th:nth-child(8):last-child) {
   width: max(100%, 1520px) !important;
