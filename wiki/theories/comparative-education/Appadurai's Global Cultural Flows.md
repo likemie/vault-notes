@@ -9,7 +9,7 @@ aliases:
 summary: "阿尔君·阿帕杜莱提出的全球化文化分析框架，通过人群、媒体、技术、金融与意识形态五类流动景观及其集体想象机制，揭示全球文化经济的非规则流动特征，为比较教育剖析跨国数据景观与政策扩散提供分析工具。"
 type: theory
 theory_field: "comparative-education"
-theory_related_count: 22
+theory_related_count: 24
 theory_related_level: 2
 theory_related_stars: "⭐⭐"
 theory_related_color: "#e0e7ff"
@@ -25,6 +25,7 @@ related_concepts:
   - "[[Policy Mobility]]"
   - "[[Primary and Secondary Documents]]"
   - "[[Transnational Education]]"
+  - "[[Kiasuism]]"
   - "[[Datafication of Education]]"
   - "[[Social Imaginary]]"
   - "[[Champ]]"
@@ -35,6 +36,7 @@ related_concepts:
   - "[[Determinism]]"
   - "[[Positivism]]"
   - "[[Student Mobility]]"
+  - "[[Alienation]]"
 related_theories: []
 related_methods:
   - "[[Analytic Framework]]"
@@ -83,7 +85,7 @@ updated: 2026-12-12
 >
 > | 构件 | 类型 | 在理论中的功能 |
 > |:-----|:-----|:--------------|
-> | 意识形态景观（Ideoscapes） | 概念 | 指跨越边界流动的观念、符号与叙事（如绩优主义、怕输主义与数据有益论），塑造人们对教育价值的根本认知。 |
+> | 意识形态景观（Ideoscapes） | 概念 | 指跨越边界流动的观念、符号与叙事（如绩优主义、[[Kiasuism\|怕输主义]]与数据有益论），塑造人们对教育价值的根本认知。 |
 > | 媒体景观（Mediascapes） | 概念 | 指图像与大众媒介的信息流动，放大特定教育事件与考试排名的社会能见度。 |
 > | 技术景观（Technoscapes） | 概念 | 指技术创新、算法系统与数字基础设施的跨界扩散，为实时数据采集与预测提供手段。 |
 > | 金融景观（Financescapes） | 概念 | 指全球与地方资本的流动网络，揭示商业补习、备考出版与数据挖掘企业如何从[[Datafication of Education\|教育数据化]]中获利。 |
@@ -128,7 +130,7 @@ updated: 2026-12-12
 > - **成立条件** 需要结合具体地方历史与制度语境，收集多源资料以辨识不同景观之间的交织方式（本条目推断）。
 > - **解释不足** 五大景观主要作为启发式分类工具，本身较少提供精确的因果计量机制；在分析教育数据化与时空效应时，常需结合[[Time-Space Compression|时空压缩]]、[[Topological Spatialisation|拓扑空间化]]或情动理论补充时间与空间运作机制（后续应用研究体现，[[Argument_Hardy_2023_CE|Hardy et al., 2023, pp. 3–5]]）。
 > - **转化困难** 五大景观属于高阶启发式隐喻，各维度在经验现实中常高度交叠（如商业补习同时跨越金融景观与意识形态景观），难以拆分为彼此正交的独立量化测量指标（本条目推断）。
-> - **不能直接推出** 识别出某种全球景观的存在，不能直接推出各国地方教育实践必然走向同质化，仍需检视不同国家与次国家情境中的差异化回应与抵制（本条目推断）。
+> - **不能直接推出** 识别出某种全球景观的存在，不能直接推出各国地方教育实践必然走向同质化，仍需检视不同国家与次国家情境中的差[[Alienation|异化]]回应与抵制（本条目推断）。
 
 ---
 

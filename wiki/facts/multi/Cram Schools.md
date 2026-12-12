@@ -19,7 +19,7 @@ subtype: event
 region: multi
 fact_region: "multi"
 fact_kind: "event"
-fact_related_count: 24
+fact_related_count: 27
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#fef3c7"
@@ -36,17 +36,20 @@ related_concepts:
   - "[[Examination Hell]]"
   - "[[Homework]]"
   - "[[Progressive Education]]"
+  - "[[Development Expert]]"
   - "[[Discourse]]"
   - "[[Critical Thinking]]"
   - "[[Alienation]]"
   - "[[Peer-Supported Learning]]"
   - "[[Academic Achievement]]"
   - "[[Nerd]]"
+  - "[[Kiasuism]]"
   - "[[High-Performing Education Systems]]"
   - "[[Institutional Complementarity]]"
   - "[[Self-Efficacy]]"
 related_theories: []
-related_methods: []
+related_methods:
+  - "[[Autoethnography]]"
 related_instruments: []
 related_persons:
   - "[[Zongyi Deng]]"
@@ -59,8 +62,8 @@ related_facts:
 related_arguments:
   - "[[Argument_Li_2012_Cambridge]]"
   - "[[Argument_Deng_2016_CE]]"
-  - "[[Argument_Lim_2013_APJE]]"
   - "[[Argument_Hardy_2023_CE]]"
+  - "[[Argument_Lim_2013_APJE]]"
 confidence: high
 status: active
 created: 2026-05-23
@@ -107,7 +110,7 @@ updated: 2026-12-12
 >
 > | 维度 | 官方减负素质培育阵营 | 民间避险应试刚性阵营 |
 > |:---|:---|:---|
-> | 核心行动者 | 国家教育部、课程发展专家 | 学生家庭、商业补习机构 |
+> | 核心行动者 | 国家教育部、课程[[Development Expert\|发展专家]] | 学生家庭、商业补习机构 |
 > | 阶级／社会基础 | 国家技术官僚、学术精英 | 广泛的社会中产与工薪家长群体 |
 > | 核心价值[[Discourse\|话语]] | 全人发展、[[Critical Thinking\|批判性思维]]、减轻学业负担 | 唯才是用、阶层流动、应试胜出、文化勤勉 |
 > | 斗争策略 | 压缩考纲、少教多学、推行学校自评 | 题海战术、课后加码、超前学习、影子辅导 |
@@ -125,7 +128,7 @@ updated: 2026-12-12
 > - **儿童心理与[[Peer-Supported Learning|同伴文化]]的塑造** 在东亚社会中，上补习班与追求学业高成就演变为普遍同伴文化；[[Academic Achievement|学业成绩]]优异者获得同伴欢迎，而非被贴上“[[Nerd|书呆子]]”标签，参加补习成为维持群体接纳的社会化途径。[[Argument_Li_2012_Cambridge|(Li, 2012, pp. 68–69)]]
 > - **影子教育对正规改革的逆向中和** 新加坡等高绩效系统的实证表明，即便官方统筹削减 10%–20% 教学大纲，超 90% 的小学生依然参加补习，影子教育成为阻断课改去中心化转型的结构性力量。[[Argument_Deng_2016_CE|(Deng & Gopinathan, 2016, p. 457)]]
 > - **文化预设下的道德合法化** 东亚父母普遍将补习班视为预防青少年行为偏差、磨炼勤勉意志（如日本 gambaru 精神）的正当道德机制，赋予其超越单纯提分的文化合法性。
-> - **低龄化扩散、金融利益网络与师资监管盲区** 跨国自传式民族志揭示，私人补习产业在孟加拉国与新加坡均构成了依托高分功绩制信念牟利的金融景观（financescape）：在新加坡“怕输主义”（kiasuism）文化驱动下，商场与社区随处可见补习及增益班，甚至两岁幼童便已被送入补习中心，连教育学者与外籍家长也身不由己地卷入；同时当局虽监管部分补习中心，却对独立执业的私人补习教师缺乏资质审核（Teng, 2014; Cheng, 2019）。[[Argument_Hardy_2023_CE|(Hardy et al., 2023, pp. 11–12)]]
+> - **低龄化扩散、金融利益网络与师资监管盲区** 跨国[[Autoethnography|自传式民族志]]揭示，私人补习产业在孟加拉国与新加坡均构成了依托高分功绩制信念牟利的金融景观（financescape）：在新加坡“[[Kiasuism|怕输主义]]”（kiasuism）文化驱动下，商场与社区随处可见补习及增益班，甚至两岁幼童便已被送入补习中心，连教育学者与外籍家长也身不由己地卷入；同时当局虽监管部分补习中心，却对独立执业的私人补习教师缺乏资质审核（Teng, 2014; Cheng, 2019）。[[Argument_Hardy_2023_CE|(Hardy et al., 2023, pp. 11–12)]]
 
 > [!stat-cards]- 核心历史数据
 > - **>90%** 新加坡官方推行减负课改后，在校小学生参加校外补习机构的比例。[[Argument_Deng_2016_CE|(Deng & Gopinathan, 2016, p. 457)]]

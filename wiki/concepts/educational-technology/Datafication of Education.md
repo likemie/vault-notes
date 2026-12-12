@@ -7,7 +7,7 @@ aliases:
 summary: "教育行动者（学生与教师）在地方、国家与全球层面被持续评估和测量，并将人员、机构与教学过程转化为跨空间即时流通的数字数据以服务教育理解、实践与拓扑治理的过程。"
 type: concept
 domain: "educational-technology"
-related_count: 32
+related_count: 36
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -31,6 +31,8 @@ related_concepts:
   - "[[Time-Space Compression]]"
   - "[[Academic Achievement]]"
   - "[[Algorithmic Bias]]"
+  - "[[Data Inflation]]"
+  - "[[Transnational Education]]"
   - "[[Datascape]]"
   - "[[Theoretical Standpoint]]"
   - "[[Epistemic Infrastructure]]"
@@ -38,7 +40,8 @@ related_theories:
   - "[[Human Capital Theory]]"
   - "[[Social Topology]]"
   - "[[Spatial-Temporalities]]"
-related_methods: []
+related_methods:
+  - "[[Narrative Research]]"
 related_instruments: []
 related_persons:
   - "[[Sigrid Hartong]]"
@@ -50,6 +53,7 @@ related_persons:
 related_facts:
   - "[[EDFacts]]"
   - "[[PISA]]"
+  - "[[Zhongkao]]"
   - "[[NAPLAN]]"
   - "[[Primary School Leaving Examination]]"
 related_arguments:
@@ -58,7 +62,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-12-09
-updated: 2026-12-11
+updated: 2026-12-12
 ---
 
 ---
@@ -125,7 +129,7 @@ updated: 2026-12-11
 > **数据神话与主体情动** 主导性量化数据常被呈现为普遍有益且客观中立的证据基础，但在不同国家情境与危机时刻却易受政治操纵、[[Algorithmic Bias|算法偏见]]与商业变现影响，并对师生造成深层情感负担。
 
 > [!claim] Hardy, I., Phillips, L., Reyes, V., & Hamid, M. O.
-> **以自传式叙事解构数据神话** 跨越英格兰、孟加拉国、澳大利亚与新加坡四国的教育经历显示，无论是新冠疫情期间英国普通教育高级程度证书（A-level）算法固化私立学校优势、孟加拉国高中考试数据通胀与百分百自动通过，还是澳大利亚[[NAPLAN]]与新加坡[[Primary School Leaving Examination|小六离校考试]]催生的商业备考市场、课堂沉默与学生自我否定，均揭示标准化数据既多变易错又带来沉重情动代价；将教育从业者的亲历故事作为替代性数据，有助于打破数据神话并改写教育评价方式。[[Argument_Hardy_2023_CE|(Hardy et al., 2023)]]
+> **以自传式叙事解构数据神话** 跨越英格兰、孟加拉国、澳大利亚与新加坡四国的教育经历显示，无论是新冠疫情期间英国普通教育高级程度证书（A-level）算法固化私立学校优势、孟加拉国高[[Zhongkao|中考]]试[[Data Inflation|数据通胀]]与百分百自动通过，还是澳大利亚[[NAPLAN]]与新加坡[[Primary School Leaving Examination|小六离校考试]]催生的商业备考市场、课堂沉默与学生自我否定，均揭示标准化数据既多变易错又带来沉重情动代价；将教育从业者的亲历故事作为替代性数据，有助于打破数据神话并改写教育评价方式。[[Argument_Hardy_2023_CE|(Hardy et al., 2023)]]
 
 ---
 
@@ -134,7 +138,7 @@ updated: 2026-12-11
 > |---|---|---|---|
 > | **拓扑连通与尺度重组** | 揭示日常数据流与技术上报规程如何在互不相连的教育空间之间建立等价连续性并重组联邦与地方尺度 | 多层级教育监测系统（如 EDFacts）与拓扑治理研究 | Lewis, Holloway, & Lingard (2022); Lewis and Hartong (2022); [[Argument_Beech_2025_CE\|Beech et al. (2025)]] |
 > | **时空压缩与未来预测** | 阐明学习分析平台与高频微观采集如何加速历时性计算并推行产出导向的预期治理 | 学习分析平台（LAPs）、算法预测与教育数字化研究 | Webb et al. (2020); [[Argument_Beech_2025_CE\|Beech et al. (2025)]] |
-> | **数据神话与主体情动** | 剖析跨国教育数据化背后的商业、媒体与政治网络及其多变易错与情感伤害，提出以个人故事解构数据神话 | 高利害标准化测评、算法应急评价与批判数据叙事研究 | [[Argument_Hardy_2023_CE\|Hardy et al. (2023)]] |
+> | **数据神话与主体情动** | 剖析[[Transnational Education\|跨国教育]]数据化背后的商业、媒体与政治网络及其多变易错与情感伤害，提出以个人故事解构数据神话 | 高利害标准化测评、算法应急评价与批判数据[[Narrative Research\|叙事研究]] | [[Argument_Hardy_2023_CE\|Hardy et al. (2023)]] |
 
 ---
 

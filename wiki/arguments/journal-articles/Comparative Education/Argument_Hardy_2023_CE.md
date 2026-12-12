@@ -29,8 +29,8 @@ related_concepts:
   - "[[Methodological Nationalism]]"
   - "[[Datafication of Education]]"
   - "[[Positivism]]"
-  - "[[Champ]]"
-  - "[[Transnational Education]]"
+  - "[[Data Inflation]]"
+  - "[[Kiasuism]]"
   - "[[Data Infrastructure]]"
   - "[[Neoliberalism]]"
   - "[[Learning Analytics]]"
@@ -43,7 +43,6 @@ related_concepts:
   - "[[Rote Learning]]"
   - "[[Singlish]]"
   - "[[Teacher Qualifications]]"
-  - "[[Sense of Shame]]"
   - "[[Professional Judgment]]"
 related_theories:
   - "[[Appadurai's Global Cultural Flows]]"
@@ -75,14 +74,14 @@ sources:
 part_of:
 status: draft
 created: 2026-12-10
-updated: 2026-12-11
+updated: 2026-12-12
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Hardy_2023_CE"
 argument_key: "Argument_Hardy_2023_CE"
 argument_display_title: "Reimagining and demystifying data: A storytelling approach"
 argument_kind: "journal-article"
-argument_related_count: 42
+argument_related_count: 41
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -131,12 +130,12 @@ issuing_organization: ""
 > | **复合数据景观图像叙事**<br>Visual Storying | 委托 Seedhead Design Consultancy 设计师 Paula Jayne 将四段经历中的关键意象绘成复合数据景观图，用数据电波、学校数据工厂和数据铅垂线等直观画面揭穿数据神话。 |
 
 > [!sample-panel]- 讲述者背景与四地材料快照
-> | 讲述者与个人位置 | 观察[[Champ\|场域]]与核心材料 |
+> | 讲述者与个人位置 | 观察场域与核心材料 |
 > |---|---|
-> | **维森特·雷耶斯（Vicente Reyes）**<br>生长于菲律宾、求学于新加坡，曾在新加坡、西班牙和澳大利亚任教，现任职于英国大学。 | 英国大学招收国际学生的数据合作网（涉及英国国际学生事务委员会、[[Department for Education\|英国教育部]]签证规定、年度国际学生调查与[[Transnational Education\|跨国教育]]咨询代理），以及 2020 年疫情取消 GCE/A-level 统考后英国资格监管办公室用算法打分引发的政策反转（全球同年颁发 489 万份学历证书，Barcham, 2021）。 |
-> | **M. 奥拜杜尔·哈米德（M. Obaidul Hamid）**<br>生于孟加拉国并曾在当地高校求学任教，近 15 年移居澳大利亚高校工作并持续从外部研究孟加拉国英语教育政策与实践。 | 孟加拉国把统考放榜当作社会仪式的传统、2009 年后政治操控下十年级中学毕业考及格率从不足 50% 暴涨到近 93% 的数据通胀，以及 2020–2021 年疫情停课期间 130 万高中生全员自动通过（十年级成绩占 75%、八年级成绩占 25%）引发的招生混乱与污名担忧。 |
+> | **维森特·雷耶斯（Vicente Reyes）**<br>生长于菲律宾、求学于新加坡，曾在新加坡、西班牙和澳大利亚任教，现任职于英国大学。 | 英国大学招收国际学生的数据合作网（涉及英国国际学生事务委员会、[[Department for Education\|英国教育部]]签证规定、年度国际学生调查与跨国教育咨询代理），以及 2020 年疫情取消 GCE/A-level 统考后英国资格监管办公室用算法打分引发的政策反转（全球同年颁发 489 万份学历证书，Barcham, 2021）。 |
+> | **M. 奥拜杜尔·哈米德（M. Obaidul Hamid）**<br>生于孟加拉国并曾在当地高校求学任教，近 15 年移居澳大利亚高校工作并持续从外部研究孟加拉国英语教育政策与实践。 | 孟加拉国把统考放榜当作社会仪式的传统、2009 年后政治操控下十年级中学毕业考及格率从不足 50% 暴涨到近 93% 的[[Data Inflation\|数据通胀]]，以及 2020–2021 年疫情停课期间 130 万高中生全员自动通过（十年级成绩占 75%、八年级成绩占 25%）引发的招生混乱与污名担忧。 |
 > | **伊恩·哈迪（Ian Hardy）**<br>拥有英裔爱尔兰与意大利血统的前中学教师，长期生活工作于昆士兰城乡；在新南威尔士州沃加沃加查尔斯·斯特特大学任教六年半后，于 2010 年迁回昆士兰。 | 昆士兰州中小学围着 [[NAPLAN]] 运转的日常、系统效度压倒现场效度、教师口头否认受影响却天天追踪分数、超市和报刊亭兜售模拟题，以及区域副主管追问只有 2 名五年级生乡村校长的荒诞场面。 |
-> | **路易丝·菲利普斯（Louise Phillips）**<br>第五代澳大利亚白人，在布里斯班读天主教学校、悉尼接受幼师培训，在悉尼与布里斯班托儿所、学前班和小学从教 8 年，受瑞吉欧记录法启发；2019 年 7 月赴新加坡负责本科师资培养项目。 | 昆士兰八岁男童因病假午休补考致写作未达标而长期自我否定、最终中断中学与大学学业；新加坡职前教师在大学课堂里不敢说话的习惯、PSLE 分流压力、怕输主义（kiasuism）与两岁起无资质监管的低龄补习潮。 |
+> | **路易丝·菲利普斯（Louise Phillips）**<br>第五代澳大利亚白人，在布里斯班读天主教学校、悉尼接受幼师培训，在悉尼与布里斯班托儿所、学前班和小学从教 8 年，受瑞吉欧记录法启发；2019 年 7 月赴新加坡负责本科师资培养项目。 | 昆士兰八岁男童因病假午休补考致写作未达标而长期自我否定、最终中断中学与大学学业；新加坡职前教师在大学课堂里不敢说话的习惯、PSLE 分流压力、[[Kiasuism\|怕输主义]]（kiasuism）与两岁起无资质监管的低龄补习潮。 |
 
 > [!term] 术语区分：Examination 与 Test
 > 在英语日常用法中，*examination* 与 *test* 常作名词互换使用，但二者侧重不同：*examination* 多指考核特定修习课程的正式大考（如英国 GCE/A-level、孟加拉国中学与高中毕业考试），而 *test* 常与考查特定技能或知识点的测验相关联（如澳大利亚 NAPLAN 与州级读写算测验）（Collins Dictionary）。
@@ -241,7 +240,7 @@ issuing_organization: ""
 > [!sub-claim] 1. 焦虑情绪、媒体造势与补习生意合谋迫使师生向分数低头
 
 > [!factors] 支撑教育数据景观的三股跨界推力
-> - **刺痛人心的焦虑与[[Sense of Shame|羞耻感]]** 澳洲男童的自卑与新加坡大学生的失语表明，指标社会（Beer, 2016）里的分数自带刺痛人的羞耻、恐惧和焦虑；这种让人无从招架的焦虑机制，在澳大利亚即便已有大量研究记录其局限（Howell, 2016; Rice et al., 2016），依然难以扭转。学生与家长因学业压力承受的焦虑甚至青少年自杀风险，远不止发生在单一国家（OECD, 2017; Kosidou et al., 2014; Min, 2019）；功绩制信念甚至让焦虑的新加坡家长自己出面反对淡化 PSLE 筛选的改革（Ng, 2020），堵死了其他评价办法的空间。
+> - **刺痛人心的焦虑与羞耻感** 澳洲男童的自卑与新加坡大学生的失语表明，指标社会（Beer, 2016）里的分数自带刺痛人的羞耻、恐惧和焦虑；这种让人无从招架的焦虑机制，在澳大利亚即便已有大量研究记录其局限（Howell, 2016; Rice et al., 2016），依然难以扭转。学生与家长因学业压力承受的焦虑甚至青少年自杀风险，远不止发生在单一国家（OECD, 2017; Kosidou et al., 2014; Min, 2019）；功绩制信念甚至让焦虑的新加坡家长自己出面反对淡化 PSLE 筛选的改革（Ng, 2020），堵死了其他评价办法的空间。
 > - **媒体放大与教学顺从** 无论是孟加拉国将放榜变成社会奇观，还是新加坡 PSLE、澳大利亚 NAPLAN 与英国统考成绩在媒体上的轰动报道，媒体渲染把冷硬的数字炒热成全社会围观的监视工具，使紧抓分数不放的数据指标催生出同样严加管控的教学方式（Ng, 2016），逼着学校在检查面前步步退让、交出数据顺从（Lewis & Hartong, 2021）。
 > - **无孔不入的商业算盘** 英国高校招生排名背后的 QS 与日本、台湾数据服务公司，新加坡和孟加拉国遍布商场的私人补习产业，以及澳大利亚超市和报刊亭架上的 NAPLAN 模拟题册，组成了一条把分数变现的金融景观（Appadurai, 1996）。公私合作与商业利益把公立学校和家庭客厅紧紧绑在同一台问责机器上（Hogan & Thompson, 2021）。
 

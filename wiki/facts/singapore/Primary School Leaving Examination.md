@@ -10,7 +10,7 @@ subtype: policy
 region: singapore
 fact_region: "singapore"
 fact_kind: "policy"
-fact_related_count: 25
+fact_related_count: 28
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dbeafe"
@@ -28,10 +28,13 @@ related_concepts:
   - "[[Direct Instruction]]"
   - "[[Co-regulated Learning]]"
   - "[[Cultural Capital]]"
+  - "[[Kiasuism]]"
+  - "[[Teacher Qualifications]]"
   - "[[Habitus]]"
   - "[[Document]]"
   - "[[Educational Meritocracy]]"
   - "[[Formative Assessment]]"
+  - "[[Alienation]]"
   - "[[Datascape]]"
 related_theories:
   - "[[Developmental State]]"
@@ -110,7 +113,7 @@ updated: 2026-12-12
 > > - **[[Argument_Hogan_2013_ROE|Hogan et al. (2013)]]** 大规模课堂实证论证以 PSLE 和 O 水准为锚点的国家高利害考试制度激励并奖赏了追求考试成绩最大化的直接教学，制度性规锁了向理解与[[Co-regulated Learning|共同调节学习]]的教学法转型（pp. 58–60, 98–101）。
 > > - **[[Argument_Gopinathan_2007_GSE|Gopinathan (2007)]]** 探讨 PSLE 作为精英选拔工具在社会阶层分化加剧背景下遭遇的公平性拷问，以及对学校微观课程创新的刚性制约（pp. 67–68）。
 > > - **[[Argument_Lim_2013_APJE|Lim (2013)]]** 揭示小学一二年级废除终结性考试并未动摇六年级 PSLE 的高利害选拔总闸门；在维持 PSLE 刚性淘汰的前提下，早期评价的隐性化反而在小学全周期强化了家庭[[Cultural Capital|文化资本]]的隐性筛选（pp. 7–9）。
-> > - **[[Argument_Hardy_2023_CE|Hardy et al. (2023)]]** 通过在新加坡任教的自传式叙事指出，PSLE 分流压力与社会根深蒂固的“怕输主义”（kiasuism）共同构成情动性意识形态景观，推动两岁起即开始且缺乏私人教师资质监管的校外补习风潮（Teng, 2014; Cheng, 2019），使职前教师在大学课堂养成只循公式、不敢发问与沉默顺从的[[Habitus|习性]]，甚至促使焦虑的新加坡家长主动反对淡化 PSLE 分流筛选的制度改革（Ng, 2020）（pp. 10–12）。
+> > - **[[Argument_Hardy_2023_CE|Hardy et al. (2023)]]** 通过在新加坡任教的自传式叙事指出，PSLE 分流压力与社会根深蒂固的“[[Kiasuism|怕输主义]]”（kiasuism）共同构成情动性意识形态景观，推动两岁起即开始且缺乏私人[[Teacher Qualifications|教师资质]]监管的校外补习风潮（Teng, 2014; Cheng, 2019），使职前教师在大学课堂养成只循公式、不敢发问与沉默顺从的[[Habitus|习性]]，甚至促使焦虑的新加坡家长主动反对淡化 PSLE 分流筛选的制度改革（Ng, 2020）（pp. 10–12）。
 
 ---
 
@@ -135,5 +138,5 @@ updated: 2026-12-12
 > - [[Argument_Deng_2016_CE|Deng and Gopinathan (2016)]] — 系统考证小六离校考试（PSLE）在新教育体制中的能力分流功能，揭示其高利害问责如何造成压倒性应试反拨，规锁了课堂直接教学与高强度补习。
 > - [[Argument_Gopinathan_2007_GSE|Gopinathan (2007)]] — 探讨 PSLE 作为精英选拔工具在发展型国家转型期面临的社会公平质疑与微观创新阻力。
 > - [[Argument_Hogan_2013_ROE|Hogan et al. (2013)]] — 实证揭示以 PSLE 和 O 水准为锚点的高利害考试体系如何奖赏考试导向教学，结构性抑制教师向理解与共同调节教学法转型。
-> - [[Argument_Lim_2013_APJE|Lim (2013)]] — [[Critical Policy Analysis|批判性政策分析]]揭示小学阶段废除低年级考试并未撼动 PSLE 的高利害选拔机制，[[Formative Assessment|形成性评价]]在 PSLE 终极淘汰预期下反被异化为隐性的阶层资本筛选工具（pp. 7–9）。
+> - [[Argument_Lim_2013_APJE|Lim (2013)]] — [[Critical Policy Analysis|批判性政策分析]]揭示小学阶段废除低年级考试并未撼动 PSLE 的高利害选拔机制，[[Formative Assessment|形成性评价]]在 PSLE 终极淘汰预期下反被[[Alienation|异化]]为隐性的阶层资本筛选工具（pp. 7–9）。
 > - [[Argument_Hardy_2023_CE|Hardy et al. (2023)]] — 以新加坡大学职前教师教学与早期补习观察为案例，揭示 PSLE 与怕输文化共同塑造的情动[[Datascape|数据景观]]如何催生低龄补习、课堂沉默顺从及家长对淡化分流改革的抵制（pp. 10–12）。

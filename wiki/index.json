@@ -883,6 +883,16 @@
     ]
   },
   {
+    "title": "Data Inflation",
+    "type": "concept",
+    "path": "wiki/concepts/comparative-education/Data Inflation.md",
+    "aliases": [
+      "数据通胀",
+      "数据通货膨胀",
+      "考试通过率通胀"
+    ]
+  },
+  {
     "title": "Datascape",
     "type": "concept",
     "path": "wiki/concepts/comparative-education/Datascape.md",
@@ -14546,6 +14556,16 @@
     ]
   },
   {
+    "title": "Dual-System Model",
+    "type": "concept",
+    "path": "wiki/concepts/learning-science-cognitive-science/Dual-System Model.md",
+    "aliases": [
+      "双系统模型",
+      "系统1与系统2",
+      "System 1 and System 2"
+    ]
+  },
+  {
     "title": "Dunbar's Number",
     "type": "concept",
     "path": "wiki/concepts/learning-science-cognitive-science/Dunbar's Number.md",
@@ -14851,6 +14871,14 @@
     ]
   },
   {
+    "title": "Neural Universality",
+    "type": "concept",
+    "path": "wiki/concepts/learning-science-cognitive-science/Neural Universality.md",
+    "aliases": [
+      "神经普适性"
+    ]
+  },
+  {
     "title": "Neuromyth",
     "type": "concept",
     "path": "wiki/concepts/learning-science-cognitive-science/Neuromyth.md",
@@ -15095,6 +15123,15 @@
       "沉睡者效应",
       "延时发酵效应",
       "沉睡效应"
+    ]
+  },
+  {
+    "title": "Social Brain",
+    "type": "concept",
+    "path": "wiki/concepts/learning-science-cognitive-science/Social Brain.md",
+    "aliases": [
+      "社会脑",
+      "社会认知系统"
     ]
   },
   {
@@ -22518,6 +22555,16 @@
     ]
   },
   {
+    "title": "Kiasuism",
+    "type": "concept",
+    "path": "wiki/concepts/sociology-of-education/Kiasuism.md",
+    "aliases": [
+      "怕输文化",
+      "怕输主义",
+      "Kiasu"
+    ]
+  },
+  {
     "title": "Kitwood's Paradox",
     "type": "concept",
     "path": "wiki/concepts/sociology-of-education/Kitwood's Paradox.md",
@@ -26905,6 +26952,15 @@
       "Knowledge Building",
       "Knowledge Building Pedagogy",
       "Collaborative Knowledge Building"
+    ]
+  },
+  {
+    "title": "Layered Abstraction Framework",
+    "type": "theory",
+    "path": "wiki/theories/learning-science-cognitive-science/Layered Abstraction Framework.md",
+    "aliases": [
+      "分层抽象框架",
+      "LAF"
     ]
   },
   {
@@ -51934,6 +51990,17 @@
     "subtype": "event"
   },
   {
+    "title": "2020 Ofqual GCE A-level Grading Algorithm Controversy",
+    "type": "fact",
+    "path": "wiki/facts/uk/2020 Ofqual GCE A-level Grading Algorithm Controversy.md",
+    "aliases": [
+      "2020 年英国 Ofqual A-level 评分算法风波",
+      "2020 Ofqual GCE/A-level Grading Algorithm Controversy",
+      "Ofqual 评分算法争议"
+    ],
+    "subtype": "event"
+  },
+  {
     "title": "Act of Union 1707",
     "type": "fact",
     "path": "wiki/facts/uk/Act of Union 1707.md",
@@ -60187,6 +60254,11 @@
     "title": "Argument_Xie_2017_PKUER",
     "type": "argument",
     "path": "wiki/arguments/journal-articles/Peking University Education Review/Argument_Xie_2017_PKUER.md"
+  },
+  {
+    "title": "Argument_Wu_Peng_2025_RED",
+    "type": "argument",
+    "path": "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md"
   },
   {
     "title": "Argument_Zhang_Zhao_2026_EDR",

@@ -688,6 +688,8 @@
     "All-Party Committee on Chinese Education, 1956": "All-Party Committee on Chinese Education, 1956",
     "Allaf (2009)": "Allaf, 2009",
     "Allaf, 2009": "Allaf, 2009",
+    "Allaire et al. (2014)": "Allaire et al., 2014",
+    "Allaire et al., 2014": "Allaire et al., 2014",
     "Allan Best & Bob J. Holmes (2010)": "Allan Best & Bob J. Holmes, 2010",
     "Allan Best & Bob J. Holmes, 2010": "Allan Best & Bob J. Holmes, 2010",
     "Allan et al. (2014)": "Allan et al., 2014",
@@ -17934,6 +17936,8 @@
     "MacLeod, 2007": "MacLeod, 2007",
     "MacLure (2005)": "MacLure, 2005",
     "MacLure, 2005": "MacLure, 2005",
+    "MacMahon et al. (2022)": "MacMahon et al., 2022",
+    "MacMahon et al., 2022": "MacMahon et al., 2022",
     "MacRae (1990)": "MacRae, 1990",
     "MacRae, 1990": "MacRae, 1990",
     "Macdonald (2017)": "Macdonald, 2017",
@@ -37410,6 +37414,21 @@
       ],
       "title": ""
     },
+    "Allaire et al., 2014": {
+      "aliases": [
+        "Allaire et al., 2014",
+        "Allaire et al. (2014)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Allaire et al., 2014"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md"
+      ],
+      "title": ""
+    },
     "Allan Best & Bob J. Holmes, 2010": {
       "aliases": [
         "Allan Best & Bob J. Holmes, 2010",
@@ -38195,7 +38214,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Comparative Education/Argument_Hardy_2023_CE.md"
+        "wiki/arguments/journal-articles/Comparative Education/Argument_Hardy_2023_CE.md",
+        "wiki/concepts/sociology-of-education/Kiasuism.md"
       ],
       "title": "Made in Singapore: Kiasu"
     },
@@ -40965,7 +40985,8 @@
       "seen_in": [
         "wiki/arguments/books/Cowen(Ed.)_2009_Springer/Argument_Rizvi_Lingard_2009_OECDEducationPolicy.md",
         "wiki/arguments/journal-articles/Comparative Education/Argument_Hardy_2023_CE.md",
-        "wiki/concepts/political-economy-geopolitics/Social Imaginary.md"
+        "wiki/concepts/political-economy-geopolitics/Social Imaginary.md",
+        "wiki/concepts/sociology-of-education/Kiasuism.md"
       ],
       "title": "Modernity at Large: Cultural Dimensions of Globalization"
     },
@@ -47538,7 +47559,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Hardy_2023_CE.md",
-        "wiki/concepts/comparative-education/Education Export.md"
+        "wiki/concepts/comparative-education/Education Export.md",
+        "wiki/facts/uk/2020 Ofqual GCE A-level Grading Algorithm Controversy.md"
       ],
       "title": "Qualifications Exports: A Significant Market"
     },
@@ -71662,6 +71684,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Hardy_2023_CE.md",
+        "wiki/concepts/sociology-of-education/Kiasuism.md",
         "wiki/facts/multi/Cram Schools.md",
         "wiki/facts/singapore/Primary School Leaving Examination.md"
       ],
@@ -121738,6 +121761,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Education & Social Policy/Argument_Blass_2020_JESP.md",
+        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md",
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md",
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_Corwin.md",
         "wiki/concepts/instruction-pedagogy/Teacher as Activator.md",
@@ -164426,6 +164450,21 @@
       ],
       "title": ""
     },
+    "MacMahon et al., 2022": {
+      "aliases": [
+        "MacMahon et al., 2022",
+        "MacMahon et al. (2022)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "MacMahon et al., 2022"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/教育发展研究/Argument_Wu_Peng_2025_RED.md"
+      ],
+      "title": ""
+    },
     "MacRae, 1990": {
       "aliases": [
         "MacRae, 1990",
@@ -183814,6 +183853,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Hardy_2023_CE.md",
+        "wiki/concepts/sociology-of-education/Kiasuism.md",
         "wiki/facts/singapore/Primary School Leaving Examination.md"
       ],
       "title": "The Paradoxes of Student Well-Being in Singapore"
@@ -220251,7 +220291,8 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Hardy_2023_CE.md",
         "wiki/concepts/comparative-education/Time-Space Compression.md",
-        "wiki/concepts/comparative-education/Topological Spatialisation.md"
+        "wiki/concepts/comparative-education/Topological Spatialisation.md",
+        "wiki/facts/uk/2020 Ofqual GCE A-level Grading Algorithm Controversy.md"
       ],
       "title": "Becoming Information Centric: The Emergence of New Cognitive Infrastructures in Education Policy"
     },
@@ -236493,7 +236534,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Hardy_2023_CE.md",
-        "wiki/arguments/journal-articles/Curriculum Inquiry/Argument_Lim_2015_CurricInq.md"
+        "wiki/arguments/journal-articles/Curriculum Inquiry/Argument_Lim_2015_CurricInq.md",
+        "wiki/concepts/sociology-of-education/Kiasuism.md"
       ],
       "title": "Meritocracy and Elitism in a Global City: Ideological Shifts in Singapore"
     },
@@ -237744,6 +237786,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Hardy_2023_CE.md",
+        "wiki/concepts/sociology-of-education/Kiasuism.md",
         "wiki/facts/multi/Cram Schools.md",
         "wiki/facts/singapore/Primary School Leaving Examination.md"
       ],
@@ -249282,7 +249325,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Hardy_2023_CE.md",
-        "wiki/concepts/educational-policy-reform/Class Size.md"
+        "wiki/concepts/educational-policy-reform/Class Size.md",
+        "wiki/facts/uk/2020 Ofqual GCE A-level Grading Algorithm Controversy.md"
       ],
       "title": "A-levels: Ofqual's 'Cheating' Algorithm Under Review"
     },

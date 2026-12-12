@@ -8,7 +8,7 @@ aliases:
 summary: "受阿帕杜莱全球文化流动理论启发形成的比较教育空间概念，指由跨界流动的教育数据与多重文化景观交织构成的兼具实体、想象、虚拟与情动维度的治理场域，用以剖析标准化测评、算法决策及主体的切身情感经验。"
 type: concept
 domain: "comparative-education"
-related_count: 18
+related_count: 19
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -25,6 +25,7 @@ related_concepts:
   - "[[Datafication of Education]]"
   - "[[Time-Space Compression]]"
   - "[[Pedagogical Subject]]"
+  - "[[Kiasuism]]"
   - "[[Sense of Shame]]"
   - "[[Self-Efficacy]]"
   - "[[Algorithmic Bias]]"
@@ -45,7 +46,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-12-10
-updated: 2026-12-11
+updated: 2026-12-12
 ---
 
 ---
@@ -79,7 +80,7 @@ updated: 2026-12-11
 ---
 
 > [!feature] 核心要素
-> - **多重景观交织** 数据景观由意识形态景观（ideoscapes，如绩优主义与怕输文化）、媒体景观（mediascapes，如成绩公布的社会仪式与舆论放大）、技术景观（technoscapes，如预测算法与数据挖掘）、金融景观（financescapes，如校外补习产业与商业测评市场）及人群景观（ethnoscapes）共同编织而成。[[Argument_Hardy_2023_CE|(Hardy et al., 2023)]]
+> - **多重景观交织** 数据景观由意识形态景观（ideoscapes，如绩优主义与[[Kiasuism|怕输文化]]）、媒体景观（mediascapes，如成绩公布的社会仪式与舆论放大）、技术景观（technoscapes，如预测算法与数据挖掘）、金融景观（financescapes，如校外补习产业与商业测评市场）及人群景观（ethnoscapes）共同编织而成。[[Argument_Hardy_2023_CE|(Hardy et al., 2023)]]
 > - **拓扑时空压缩** 在先进技术基础设施推动下，数据景观打破传统欧几里得地理距离，通过拓扑关系与加速机制将过往成绩、当下决策与未来结果直接相连。[[Argument_Hardy_2023_CE|(Hardy et al., 2023)]]
 > - **集体想象与情动效应** 数据景观以看似全知全能的集体想象运作，在日常教育场景中转化为学生、家长与教师切身承受的焦虑、[[Sense of Shame|羞耻感]]、[[Self-Efficacy|自我效能]]下降乃至顺从行为。[[Argument_Hardy_2023_CE|(Hardy et al., 2023)]]
 > - **学校的数据工厂化** 在复合型数据景观中，学校被塑造成不断产出标准化绩效数据的工厂，数据经由家庭、学校流向教育部门、媒体、补习机构与商业数据公司。[[Argument_Hardy_2023_CE|(Hardy et al., 2023)]]
