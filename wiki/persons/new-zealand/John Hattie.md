@@ -268,7 +268,7 @@ related_instruments:
 confidence: high
 status: active
 created: '2026-05-02'
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 
 ---
@@ -420,6 +420,7 @@ updated: 2026-12-12
 > - [[Argument_Steiner-Khamsi_2024_CE|Steiner-Khamsi, Martens, et al. (2024)]] — 揭示北欧五国政策咨询网络在法定规制阶段对哈蒂引文的断崖式过滤（pp. 547–548）。
 > - [[Argument_Kelly_2025_ROE|Kelly et al. (2025)]] — 比较英格兰、苏格兰与德国学校领导者对流行循证标签的调适，记录苏格兰依托[[Practitioner Enquiry|实践者探究]]的校准（pp. 20–21）。
 > - [[Argument_Handley_2021_JFDL|Handley and Hastings (2021)]] — 反思将哈蒂四项学校可控领域转化为形成性观察透镜以开展特许中学质性单[[Case Study|案例研究]]的设计迭代与实践经验。
+> - [[Argument_Wu_2026_ICECN|伍绍杨和彭正梅 (2026)]] — 以可见的学习为案例比较八国政策嵌入、学术对话与商业驱动三种迁移模式，剖析哈蒂兼具地方与全球双重身份的制度转化机制。
 
 ---
 

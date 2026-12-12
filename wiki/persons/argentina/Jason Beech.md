@@ -94,7 +94,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-06-07
-updated: 2026-12-09
+updated: 2026-12-13
 ---
 
 ---
@@ -159,6 +159,9 @@ updated: 2026-12-09
 > - **理论路径** 推动比较教育学的空间转向，融合[[Basil Bernstein|伯恩斯坦]]语篇控制权、[[Manuel Castells|卡斯特]][[Space of Flows|流动空间]]理论与[[Actor-Network Theory|行动者网络理论]]（ANT），并联合拉森等人将空间理论推向[[Topological Spatialisation|拓扑空间化]]、[[Spatial-Temporalities|时空性]]与[[Beyond-Human Spatialities|超越人类空间性]]。[[Argument_Beech_2025_CE|(Beech et al., 2025, pp. 183–201)]]
 > - **方法路径** 发展出跨越“国际机构—国家—基层学校”的多层级[[Discourse|话语]]追踪进路，整合战略白皮书[[Discourse Analysis|话语分析]]、国家法规[[Document|文献分析]]（[[Documentary Analysis]]）与一线学校[[In-depth Interview|深度访谈]]，将宏观政治经济批判与微观[[Recontextualization|再情境化]]实证结合。
 > - **政策批判路径** 解构[[World Bank|世界银行]]与[[OECD|经合组织]]在拉美及全球南方推销的通用改革处方与预期治理修辞，为理解外围国家[[Knowledge Production|知识生产]]依附性与探索内生性教育制度提供分析工具。
+
+> [!evidence-grid-a] 相关研究索引
+> - [[Argument_Wu_2026_ICECN|伍绍杨和彭正梅 (2026)]] — 运用比奇五种关系性空间模型与社会拓扑学框架分析可见的学习的全球迁移，并在北美商业驱动模式中补充跨国教育公司作为绕开民族国家的关键行动者。
 
 ---
 
