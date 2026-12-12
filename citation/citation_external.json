@@ -1295,6 +1295,8 @@
     "Arili et al., 2024": "Arili et al., 2024",
     "Arjun Appadurai (1996)": "Arjun Appadurai, 1996",
     "Arjun Appadurai, 1996": "Arjun Appadurai, 1996",
+    "Arkalgud Ramaprasad (1983)": "Arkalgud Ramaprasad, 1983",
+    "Arkalgud Ramaprasad, 1983": "Arkalgud Ramaprasad, 1983",
     "Arkan & Baloglu (2022)": "Arkan & Baloglu, 2022",
     "Arkan & Baloglu, 2022": "Arkan & Baloglu, 2022",
     "Arkes & Blumer (1985)": "Arkes & Blumer, 1985",
@@ -6852,6 +6854,8 @@
     "David Hull et al., 1978": "David Hull et al., 1978",
     "David Kang (2010)": "David Kang, 2010",
     "David Kang, 2010": "David Kang, 2010",
+    "David Nicol (2010)": "David Nicol, 2010",
+    "David Nicol, 2010": "David Nicol, 2010",
     "David Patterson (2014)": "David Patterson, 2014",
     "David Patterson, 2014": "David Patterson, 2014",
     "David Phillips & Kimberly Ochs (2003)": "David Phillips & Kimberly Ochs, 2003",
@@ -16993,7 +16997,9 @@
     "Leuven & Oosterbeek (2018)": "Leuven & Oosterbeek, 2018",
     "Leuven & Oosterbeek, 2018": "Leuven & Oosterbeek, 2018",
     "Lev Vygotsky (1981)": "Lev Vygotsky, 1981",
+    "Lev Vygotsky (1986)": "Lev Vygotsky, 1986",
     "Lev Vygotsky, 1981": "Lev Vygotsky, 1981",
+    "Lev Vygotsky, 1986": "Lev Vygotsky, 1986",
     "Levecque et al. (2017)": "Levecque et al., 2017",
     "Levecque et al., 2017": "Levecque et al., 2017",
     "Levie & Lentz (1982)": "Levie & Lentz, 1982",
@@ -42087,6 +42093,21 @@
         "wiki/arguments/books/Cowen(Ed.)_2009_Springer/Argument_Rizvi_Lingard_2009_OECDEducationPolicy.md",
         "wiki/concepts/political-economy-geopolitics/Social Imaginary.md",
         "wiki/persons/australia/Fazal Rizvi.md"
+      ],
+      "title": ""
+    },
+    "Arkalgud Ramaprasad, 1983": {
+      "aliases": [
+        "Arkalgud Ramaprasad, 1983",
+        "Arkalgud Ramaprasad (1983)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Arkalgud Ramaprasad, 1983"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/theories/learning-science-cognitive-science/Response Certitude Model.md"
       ],
       "title": ""
     },
@@ -67845,7 +67866,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
-        "wiki/concepts/competency-and-assessment/Feedback Literacy.md"
+        "wiki/concepts/competency-and-assessment/Feedback Literacy.md",
+        "wiki/theories/learning-science-cognitive-science/3P Feedback Model.md"
       ],
       "title": "The development of student feedback literacy: Enabling uptake of feedback"
     },
@@ -67860,7 +67882,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
+        "wiki/theories/learning-science-cognitive-science/3P Feedback Model.md"
       ],
       "title": "Learners' feedback literacy and the longer term: Developing capacity for impact"
     },
@@ -83230,6 +83253,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/theories/political-economy-geopolitics/Tributary System.md"
+      ],
+      "title": ""
+    },
+    "David Nicol, 2010": {
+      "aliases": [
+        "David Nicol, 2010",
+        "David Nicol (2010)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "David Nicol, 2010"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/theories/learning-science-cognitive-science/3P Feedback Model.md"
       ],
       "title": ""
     },
@@ -100977,7 +101015,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
+        "wiki/concepts/educational-technology/Intelligent Tutoring Systems.md"
       ],
       "title": "The distance learning playbook, grades K-12: Teaching for engagement and impact in any setting"
     },
@@ -144529,7 +144568,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
+        "wiki/concepts/educational-technology/Intelligent Tutoring Systems.md"
       ],
       "title": "A systematic literature review of automated feedback generation for programming exercises"
     },
@@ -150967,7 +151007,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
+        "wiki/theories/learning-science-cognitive-science/Response Certitude Model.md"
       ],
       "title": "Feedback in written instruction: The place of response certitude"
     },
@@ -150983,7 +151024,8 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
-        "wiki/concepts/educational-technology/Programmed Instruction.md"
+        "wiki/concepts/educational-technology/Programmed Instruction.md",
+        "wiki/theories/learning-science-cognitive-science/Behaviorism.md"
       ],
       "title": "Feedback in programmed instruction: Historical context and implications for practice"
     },
@@ -157859,6 +157901,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Episteme/Argument_Naeem_2026_Episteme.md"
+      ],
+      "title": ""
+    },
+    "Lev Vygotsky, 1986": {
+      "aliases": [
+        "Lev Vygotsky, 1986",
+        "Lev Vygotsky (1986)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Lev Vygotsky, 1986"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/theories/learning-science-cognitive-science/3P Feedback Model.md"
       ],
       "title": ""
     },
@@ -180115,7 +180172,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
+        "wiki/theories/learning-science-cognitive-science/Growth Mindset.md"
       ],
       "title": "Mind your errors: Evidence for a neural mechanism linking growth mind-set to adaptive posterror adjustments"
     },
@@ -183072,7 +183130,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
+        "wiki/theories/learning-science-cognitive-science/Response Certitude Model.md"
       ],
       "title": "Feedback strategies for interactive learning tasks"
     },
@@ -248426,7 +248485,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md"
+        "wiki/arguments/journal-articles/开放教育研究/Argument_Wu_2021_OER.md",
+        "wiki/theories/learning-science-cognitive-science/Growth Mindset.md"
       ],
       "title": "Goal orientation versus self-regulation: Different labels or different constructs"
     },

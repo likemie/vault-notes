@@ -101,7 +101,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-17
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 
 ---
@@ -312,3 +312,4 @@ updated: 2026-12-12
 > - [[Argument_Ertl_2006_ORE|Ertl (2006)]] — 剖析德国 PISA 冲击后外部引进的能力测试行为主义取向对德意志本土欧陆教学论（Didaktik）和全人教化（Bildung）传统的系统性冲击与范式冲突。
 > - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 指出行为主义以动物条件反射与机械奖惩替代文化符号中介，与[[Charles Taylor|泰勒]]制科学管理共同生产出[[Alienation|异化]]学习（p. 118）。
 > - [[Argument_Qvortrup_2019_NordSTEP|Qvortrup (2019)]] — 区分古典输入—输出行为主义与现代条件化循环行为主义，反驳丹麦学界对 [[Visible Learning]] 机械因果论的指控。
+> - [[Argument_Wu_2021_OER|伍绍杨和彭正梅 (2021)]] — 梳理 Kulhavy and Wager (1993) 行为主义反馈的三重作用与三项前提，剖析普莱西教学机器、程序教学及表扬奖惩降低内在动机的黑箱局限。

@@ -111,7 +111,7 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-05-06'
-updated: 2026-12-08
+updated: 2026-12-13
 ---
 
 > [!def] Student-Teacher Relationship
@@ -297,4 +297,5 @@ updated: 2026-12-08
 > - [[Argument_Kremers_2014_CooperativeLearning|Kremers (2014)]] — 论证互信的师生关系是[[Cooperative Learning|合作学习]]营造安全环境并发挥成效的先决因果前提（pp. 85–86）。
 > - [[Argument_Hattie_Hamilton_2020_Corwin|Hattie and Hamilton (2020b)]] — 阐明师生关系效应量自 $0.72$ 回落至 $0.48$ 源于并入亲密感（$0.20$）与归属感（$0.45$）子[[Construct|构念]]综述，整体正向关系结论不变（p. 17）。
 > - [[Argument_Meyer_2014_InterpretingData|Meyer (2014, pp. 126, 128)]] — 将积极师生关系归入促学深层结构特征，同时揭示效应分析对师生关系理论澄清的欠缺。
+> - [[Argument_Wu_2021_OER|伍绍杨和彭正梅 (2021)]] — 指出积极信任的师生关系是有效反馈的前提（Zumbrunn et al., 2016 报告缺乏良好关系时五分之一学生直接拒绝反馈），并强调一对一面谈对师生关系的增进作用。
 

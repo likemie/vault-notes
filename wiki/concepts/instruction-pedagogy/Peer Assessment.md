@@ -59,7 +59,7 @@ related_facts:
 confidence: high
 status: active
 created: 2026-10-22
-updated: 2026-12-05
+updated: 2026-12-13
 ---
 
 > [!def] Peer Assessment
@@ -227,3 +227,4 @@ updated: 2026-12-05
 > - **[[Argument_Hogan_2013_ROE|Hogan et al. (2013)]]** — 检验共同调节学习策略的三因子测量模型，确立同伴互评在数学与英语学科的高构念信度（.89–.90），并揭示高利害统考下初中课堂实践受抑与学科差异（数学 2.80 vs 英语 3.23）。
 > - **[[Argument_Abrami_2015_RER|Abrami et al. (2015)]]** — [[Meta-analysis|元分析]]考察同伴互动与成果答辩评议对[[Higher-Order Thinking Skills|高阶思维]]的促进效应，确立结构化规则与评价支架对提升论证表现的因果价值。
 > - **[[Argument_Li_2012_Cambridge|Li (2012)]]** — 跨文化考察东亚学生在[[Learning Virtues|学习美德]]与同学伦理驱动下的结对作业互改与兵教兵机制，阐明同伴评价的深层文化认同基础。
+> - [[Argument_Wu_2021_OER|伍绍杨和彭正梅 (2021)]] — 对比同伴反馈的三项优势与约 80% 肤浅不准确的现实困境，提出合作性反馈讨论流程与写作同伴反馈语言框架。

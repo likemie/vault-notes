@@ -51,7 +51,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-08-19
-updated: 2026-11-11
+updated: 2026-12-13
 ---
 
 ---
@@ -63,12 +63,12 @@ updated: 2026-11-11
 > - **知识位置** 源自日内瓦学派[[Piaget's Theory of Cognitive Development|皮亚杰发生认识论]]，长期主导教育心理学、科学教育、概念改变（Conceptual Change）与个人认识论（Personal Epistemology）研究。
 
 > [!claim] 核心判断
-> 认知[[Constructivist Paradigm|建构主义]]（Cognitive Constructivism，或称个体建构主义）源自 [[Jean Piaget]] 的发生[[Epistemology|认识论]]，主张知识并非被动接收的外部信息，而是由学习者在自身已有经验图式（schemas）的基础上，通过“同化（assimilation）”和“顺应（accommodation）”的内部心理平衡化机制主动建构而成的；在专业发展与科学教育中，认知建构主义强调通过反思与任务挑战打破个体固有专业盲区与惯性假设，推动认知图式由狭隘的单科思维向跨学科或重大战略全局图式演化。[[Argument_Sandoval_2016_RRE|(Sandoval et al., 2016)]]; [[Argument_Murphy_2026_JTS|(Murphy Jr. et al., 2026, pp. 2–3, 6)]]
+> 认知[[Constructivist Paradigm|建构主义]]（Cognitive Constructivism，或称个体建构主义）源自 [[Jean Piaget]] 的发生[[Epistemology|认识论]]，主张知识是学习者在自身已有经验图式（schemas）的基础上，通过“同化（assimilation）”和“顺应（accommodation）”的内部心理平衡化机制主动建构而成的；在专业发展与科学教育中，认知建构主义强调通过反思与任务挑战打破个体固有专业盲区与惯性假设，推动认知图式由狭隘的单科思维向跨学科或重大战略全局图式演化。[[Argument_Sandoval_2016_RRE|(Sandoval et al., 2016)]]; [[Argument_Murphy_2026_JTS|(Murphy Jr. et al., 2026, pp. 2–3, 6)]]
 
 ---
 
 > [!theory-origin] 提出者如何形成理论
-> - **提出者与原始文本** [[Jean Piaget]] 在其 20 世纪中叶的系列奠基性著作（如 Piaget, 1952, *The Origins of Intelligence in Children*）中系统阐述发生[[Epistemology|认识论]]。
+> - **提出者与原始文本** [[Jean Piaget]] 在其 20 世纪中叶的系列开创性著作（如 Piaget, 1952, *The Origins of Intelligence in Children*）中系统阐述发生[[Epistemology|认识论]]。
 > - **原初问题** 传统哲学认识论陷入[[Empiricism|经验论]]（知识完全源于外界感官输入）与先验论（知识预先存在于人类心智）的长期对立，无法[[Scientific Explanation|科学解释]]儿童思维如何从初级水平向逻辑理性阶段质跃。
 > - **理论资源与材料** 皮亚杰融合生物学适应思想与长期的儿童临床观察访谈，提出心智结构如同生物机体，通过与环境的相互作用寻求适应与认知平衡。
 > - **形成路径** 提出“图式（Schema）— 同化（Assimilation）— 顺应（Accommodation）— 平衡（Equilibration）”的认知发生机制，确立了知识由个体主动建构的核心教义。
@@ -93,7 +93,7 @@ updated: 2026-11-11
 ---
 
 > [!theory-proposition] 命题一｜知识是个体基于先前经验主动组织的内部心理图式
-> 认知[[Constructivist Paradigm|建构主义]]认为，意义绝非外部现实的原样投射或被动烙印，而是认知主体借由已有的认知框架对感知输入进行选择、过滤、解释和归因的主动产物。学习的本质不是信息储存量的线性递增，而是认知结构的质性演化与重构。这一判断奠定了以学习者为中心的教学设计合法性。[[Argument_Sandoval_2016_RRE|(Sandoval et al., 2016)]]
+> 认知[[Constructivist Paradigm|建构主义]]认为，意义是认知主体借由已有的认知框架对感知输入进行选择、过滤、解释和归因的主动产物，学习的本质表现为认知结构的质性演化与重构，这一判断支撑了以学习者为中心的教学设计合法性。[[Argument_Sandoval_2016_RRE|(Sandoval et al., 2016)]]
 
 > [!example|notitle]
 > 在高等教育半导体跨学科工作坊中，来自不同院系的专任教师带着深植于本学科（如物理、化学、电气工程）的已有认知图式参会；单纯的信息宣讲无法促成跨界合作，唯有通过结构化技术议题研讨促使其主动调动和重新审视自身图式，才能使学者理解自身研究在宏观半导体战略中的全新定位。[[Argument_Murphy_2026_JTS|(Murphy Jr. et al., 2026, pp. 2–3, 6)]]
@@ -140,3 +140,4 @@ updated: 2026-11-11
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Sandoval_2016_RRE|Sandoval et al. (2016)]] — 系统梳理认知[[Constructivist Paradigm|建构主义]]在[[Epistemology|认识论]]研究中面临的[[Ontology|本体论]]与方法论危机，主张将其作为多层级[[Epistemic Practices|认知实践]]模型的底层组件与情境理论相整合。
 > - [[Argument_Murphy_2026_JTS|Murphy Jr. et al. (2026)]] — 将认知建构主义与情境学习、社会建构主义及[[Transformative Learning Theory|转化学习]]并列为四大支柱理论，运用于高校半导体学者发展工作坊，阐明促使学者批判性审视固有专业假设并重构战略图式是培育跨学科科研共同体的核心机制（pp. 2–3, 6）。
+> - [[Argument_Wu_2021_OER|伍绍杨和彭正梅 (2021)]] — 梳理认知建构主义反馈模型（Bangert-Drowns et al., 1991 五阶段接收机制），说明先前经验与心智结构如何中介反馈的理解与调整。

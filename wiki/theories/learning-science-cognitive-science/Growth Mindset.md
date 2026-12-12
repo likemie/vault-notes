@@ -81,7 +81,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-05-23
-updated: 2026-12-08
+updated: 2026-12-13
 ---
 
 ---
@@ -93,7 +93,7 @@ updated: 2026-12-08
 > - **知识位置** 认知心理学、动机心理学与学习科学；代表人物为卡罗尔·德韦克（Carol Dweck），后经文化心理学学者拓展至[[Intercultural Education|跨文化教育]]比较领域，并在当代[[Evidence-Based Education\|循证教育]]试验中成为[[Scaling Up|规模化]]复制与去魅反思的焦点议题。
 
 > [!claim] 核心主张
-> 个体持有的智力内隐信念构成了组织其成就动机与解释学习体验的核心心理架构：持有智力实体观（固定型思维）者将智力视作天赋给予且难以变更的固定实体，倾向于将努力视作能力匮乏的负面表征，面对挑战易诱发防御性放弃与[[Learned Helplessness\|习得性无助]]；持有智力增长观（成长型思维）者视智力为可通过[[Deliberate Practice|刻意练习]]、策略探索与持续投入而不断拓展的发展性属性，视挫折为掌握过程中的信息反馈，表现出更高的韧性与抗逆力。然而，成长型思维在常态教育体系中的规模化落地受制于学校既有教学基线与微观生态，并非能够自动消除处境不利学业鸿沟的独立灵丹妙药。[[Argument_Li_2012_Cambridge\|(Li, 2012, pp. 58–59)]]; [[Argument_Edovald_Nevill_2021_ECNUROE\|(Edovald & Nevill, 2021, pp. 54, 57)]]
+> 个体持有的智力内隐信念构成了组织其成就动机与解释学习体验的核心心理架构：持有智力实体观（固定型思维）者将智力视作天赋给予且难以变更的固定实体，倾向于将努力视作能力匮乏的负面表征，面对挑战易诱发防御性放弃与[[Learned Helplessness\|习得性无助]]；持有智力增长观（成长型思维）者视智力为可通过[[Deliberate Practice|刻意练习]]、策略探索与持续投入而不断拓展的发展性属性，视挫折为掌握过程中的信息反馈，表现出更高的韧性与抗逆力。然而，成长型思维在常态教育体系中的规模化落地受制于学校既有教学基线与微观生态，无法单独消除处境不利学业鸿沟。[[Argument_Li_2012_Cambridge\|(Li, 2012, pp. 58–59)]]; [[Argument_Edovald_Nevill_2021_ECNUROE\|(Edovald & Nevill, 2021, pp. 54, 57)]]
 
 > [!citation-card] 关键表述
 > 实体论与增长论智力观（entity versus incremental intelligence）是关于智力本质的两种基础信念。实体论者视智力为一种非此即彼的固定品质；增长论者视智力为可以通过学习和掌握来持续拓展的潜能。西方文化中的青少年往往认为“努力是低能力的标志——聪明的人不需要努力”；而东亚学习信念则将努力视作能力的直接源泉，赋予持续勤勉以[[The Sublime|崇高]]的道德与学业合法性。[[Argument_Li_2012_Cambridge\|(Li, 2012, pp. 59, 97, 109)]]
@@ -131,8 +131,8 @@ updated: 2026-12-08
 >   > - **认知发展轨迹追踪** 西方幼儿园儿童坚信“聪明的人努力，努力的人聪明”；中童期开始分化；至青少年期则明确形成“努力是低能力的标志——真正聪明者毫不费力”的实体信念。[[Argument_Li_2012_Cambridge\|(Li, 2012, p. 97)]]
 > - **前提二** 东亚[[Confucian Heritage Cultures\|儒家文化圈]]将能力概念深度锚定于持续的刻苦[[Self-Cultivation\|修身]]与意志磨砺，自始至终将勤奋确立为至高道德美德。
 >   > [!evidence-grid]- 证据
->   > - **跨文化认知比较** 东亚学生将[[Academic Achievement\|学业成就]]首要归因于个人勤勉（Effort），高成就者被视作勤奋楷模而非基因幸运儿，使得东亚学校体系在整体上呈现出高度同质的增长论文化生态。[[Argument_Li_2012_Cambridge\|(Li, 2012, pp. 109–110)]]
-> - **推导** 智力观念绝非纯粹的个体生物学认知，而是在特定文化制度环境中被逐步社会化构建的意义系统。
+>   > - **跨文化认知比较** 东亚学生将[[Academic Achievement\|学业成就]]首要归因于个人勤勉（Effort），高成就者被视作勤奋楷模而非基因幸运儿，使得东亚学校体系在整体上呈现出高度同质的增长取向的文化生态。[[Argument_Li_2012_Cambridge\|(Li, 2012, pp. 109–110)]]
+> - **推导** 智力观念是在特定文化制度环境中被逐步社会化构建的意义系统。
 
 > [!proposition-chain] 核心命题三｜实体智力观构成校园反智主义与同伴排挤文化的深层认知土壤
 > - **前提一** 在由[[Talent Assumption\|天赋假设]]与[[Zero-Sum Competition\|零和竞争]]支配的西方校园生态中，公开的学业努力被同伴知觉为对不可变更智力秩序的打破，或者对他人自尊构成立即威胁。[[Argument_Li_2012_Cambridge\|(Li, 2012, pp. 94–96)]]
@@ -148,7 +148,7 @@ updated: 2026-12-08
 > - **前提二** 全系统大规模现场效果试验（[[Effectiveness Trial\|Effectiveness Trials]]）必须在真实的常态化全校运行条件下由普通师资自主实施，极易遭遇多级培训衰减与现场执行走样。
 >   > [!evidence-grid]- 证据
 >   > - **全英大规模现场试验破灭** 在“改变思维（Changing Mindsets）”大规模两级集群 [[Randomised Controlled Trials\|RCT]] 中，全英上百所小学、数万名学生接受全套教师培训。以[[National Pupil Database\|英国国家学生数据库]]（NPD）客观统考成绩（Key Stage 2）为标尺，干预组学生的综合阅读与数学进展净值为零（$ES \approx 0.00$），且对享受[[Pupil Premium\|学生津贴]]（Pupil Premium）的处境不利学生毫无缩减学业差距的迹象。[[Argument_Edovald_Nevill_2021_ECNUROE\|(Edovald & Nevill, 2021, p. 57)]]
-> - **推导** ① 心理学实验室态度改变 $\not\Rightarrow$ ② 复杂课堂微观互动持续转化 $\not\Rightarrow$ ③ 国家级高利害学业统考显著跃升。单纯依靠信念灌输无法取代高质量学科常态教学与实质性教育资源投入。
+> - **推导** ① 心理学实验室态度改变 $\not\Rightarrow$ ② 复杂课堂微观互动持续转化 $\not\Rightarrow$ ③ 国家级高利害学业统考成绩显著提高。单纯依靠信念灌输无法取代高质量学科常态教学与实质性教育资源投入。
 
 > [!mechanism-map]- 成长型思维的作用路径与规模化衰减机制
 > ```mermaid
@@ -205,7 +205,7 @@ updated: 2026-12-08
 ---
 
 > [!dev-timeline] 发展脉络
-> - **1986–1988 — 理论奠基与双模态架构确立** 德韦克等提出内隐智力理论（Dweck, 1986; Dweck & Leggett, 1988），正式区分实体论（Entity Theory）与增长论（Incremental Theory），阐明其通过掌握目标与表现目标主导行为反应的机制。
+> - **1986–1988 — 理论创立与双模态架构确立** 德韦克等提出内隐智力理论（Dweck, 1986; Dweck & Leggett, 1988），正式区分实体论（Entity Theory）与增长论（Incremental Theory），阐明其通过掌握目标与表现目标主导行为反应的机制。
 > - **1990s–2000s — 大众普及与思维[[Paradigm\|范式]]流行** 德韦克出版系列著作，将内隐理论通俗化命名为“固定型思维”与“成长型思维”，在全美乃至全球基础教育与企业管理中引发热潮。
 > - **2012 — 文化人类学拓展与同伴机制深化** [[Jin Li\|李瑾]]（Jin Li）出版专著，系统对比西方天赋取向与东亚美德取向学习模型，揭示实体智力观在西方青少年中催生 [[Nerd]] 贬抑与知性-社交撕裂的文化机制。[[Argument_Li_2012_Cambridge\|(Li, 2012)]]
 > - **2018–2019 — [[Meta-analysis\|元分析]]争议与效果量重估** 独立学者（Sisk et al., 2018; Macnamara & Burgoyne, 2023）对全球数百项干预进行元分析，发现成长型思维对[[Academic Achievement\|学业表现]]的总体效应极其微弱（$d \approx 0.05$–$0.08$），且高度依赖特定前置条件。
@@ -228,6 +228,7 @@ updated: 2026-12-08
 > [!evidence-grid-a] 实证研究索引
 > - [[Argument_Li_2012_Cambridge\|Li (2012)]] — 《文化归属：东西方学习信念比较研究》，系统论证实体智力观与西方[[Talent Assumption\|天赋假设]]、[[Intellectual-Social Divide\|知性-社交二分]]以及针对努力者的 [[Nerd]] 同伴制裁之间的因果关联，确立东亚勤勉信念的保护性文化功能。
 > - [[Argument_Edovald_Nevill_2021_ECNUROE\|Edovald and Nevill (2021)]] — 系统评述英国 [[Education Endowment Foundation\|EEF]] 资助的“改变思维（Changing Mindsets）”大规模全校效果试验（Foliano et al., 2019），以[[National Pupil Database\|国家学生数据库]]（NPD）客观 Key Stage 2 统考成绩为标尺，揭示大规模现场落地中[[Effect Size\|效应量]]归零（$ES \approx 0.00$）与未能弥合弱势差距的方法学教训。
+> - [[Argument_Wu_2021_OER|伍绍杨和彭正梅 (2021)]] — 将成长型思维界定为整合自我归因、自我效能感与内外控的复合构念，说明其如何调节学习者将外部反馈视为支持还是威胁（Moser et al., 2011; Van-Dijk & Kluger, 2001）。
 
 > [!metax-divider]
 

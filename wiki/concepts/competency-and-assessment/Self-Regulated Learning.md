@@ -61,7 +61,7 @@ related_persons:
 confidence: high
 status: active
 created: 2026-08-31
-updated: 2026-11-03
+updated: 2026-12-13
 ---
 
 > [!def] Self-Regulated Learning
@@ -77,7 +77,7 @@ updated: 2026-11-03
 >
 > *Self-Regulated Learning (SRL) refers to learners' capacity to plan, monitor, and regulate their learning through strategic goal-setting, reflection, and adaptation... Both perspectives are crucial for understanding how students interact with ChatGPT as a thinking aid — whether they critically interrogate its outputs or passively adopt them.*
 
-> [!citation-card] 关键表述：自我调节学习对[[Higher-Order Thinking Skills\|高阶思维]]的奠基与风险中和（[[Argument_Zhao_2025_JIntell\|Zhao et al., 2025]]）
+> [!citation-card] 关键表述：自我调节学习对[[Higher-Order Thinking Skills\|高阶思维]]的支撑与风险中和（[[Argument_Zhao_2025_JIntell\|Zhao et al., 2025]]）
 > 自我调节学习（SRL）在促使学生确立学习目标、选择适切策略与监控认知加工方面发挥着决定性作用，从而为高阶思维的发展奠定了基础框架。更重要的是，SRL 构成了关键的调节中枢，能够有效“中和”使用生成式 AI 培养高阶思维时伴随的潜在认知风险。[[Argument_Zhao_2025_JIntell\|(Zhao et al., 2025, p. 16)]]
 >
 > *Self-regulated learning (SRL) plays a critical role in enabling students to establish learning goals, select appropriate strategies, and monitor their cognitive processes, thereby laying a foundational framework for the development of HOT... Specifically, SRL functions as a "key regulatory mechanism" that can effectively "neutralize" the potential cognitive risks associated with the use of Gen-AI in fostering HOT.*
@@ -278,4 +278,5 @@ updated: 2026-11-03
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Zhao_2025_JIntell\|Zhao et al. (2025)]] — [[Meta-analysis\|元分析]]显示自我调节学习能力显著调节生成式 AI 对[[Higher-Order Thinking Skills\|高阶思维]]的效应：高自律学生 g = 0.863，低自律学生仅 g = 0.284。
 > - [[Argument_Li_2026_CEAI\|Li et al. (2026)]] — [[Systematic Review\|系统综述]] 67 项实证研究，将自我调节学习确立为[[Man-Computer Symbiosis|人机协同]]中实现批判性与[[Creativity\|创造性思维]]双向增益的核心认知机制。
+> - [[Argument_Wu_2021_OER|伍绍杨和彭正梅 (2021)]] — 将自我调节层面反馈定位为迁移学习阶段的核心反馈类型，借助探索性提问与书面反思空间培养自我导向的学习者。
 

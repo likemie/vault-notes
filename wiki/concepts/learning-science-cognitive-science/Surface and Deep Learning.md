@@ -84,7 +84,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: '2026-05-04'
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 
 ---
@@ -306,5 +306,6 @@ updated: 2026-12-12
 > - [[Argument_Kremers_2014_CooperativeLearning\|Kremers (2014)]] — 阐明[[Cooperative Learning\|合作学习]]依托独学打底、图形组织与元[[Learning Strategies|认知策略]]实现表层与深层学习的动态平衡（p. 86）。
 > - [[Argument_Reiss_Bernhard_2014_MathematicsEducation|Reiss and Bernhard (2014)]] — 剖析哈蒂对[[Problem-Based Learning|问题本位学习]]的算术平均如何抹平深层理解大效应与浅层概念记忆小效应的分化（pp. 94–96）。
 > - [[Argument_Wu_Peng_2025_RED|伍绍杨和彭正梅 (2025)]] — 结合工作记忆组块化与 SOLO 分类法构建表层—深度—迁移学习三阶段对照框架，论证表层自动化对[[Higher-Order Thinking Skills|高阶思维]]与协作探究的基础支撑。
+> - [[Argument_Wu_2021_OER|伍绍杨和彭正梅 (2021)]] — 将可见的学习三阶段学习周期（表层、深层、迁移学习）分别对应任务、过程与自我调节三层面反馈，阐明反馈层级须随学习阶段动态迁移。
 
 ---

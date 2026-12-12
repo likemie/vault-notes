@@ -91,7 +91,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-08-25
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 
 > [!def] Intelligent Tutoring Systems
@@ -322,6 +322,7 @@ updated: 2026-12-12
 > - [[Argument_Knogler_2025_BB\|Knogler et al. (2025)]] — 评述 Hillmayr et al.（2020）对中学理科数字工具的元分析（k = 92）：智能辅导系统效应最大（g = 0.65），教师教学法培训是关键调节因素。
 > - [[Argument_Du_Yuan_2026_AIS\|Du and Yuan (2026)]] — 在关于[[Epistemic Dependence\|认识依赖]]的[[Critical Review\|批判性综述]]中，将传统智能导师系统的步骤级透明规则协助作为对照基准，深入辨析其与生成式大语言模型在知识确证分工、协助形态分层（过程性协助 vs 承载判断型协助）及认知可恢复性维护上的本质分野。
 > - [[Argument_Naeem_2026_Episteme\|Naeem (2026)]] — 从[[Virtue Epistemology|美德认识论]]出发对传统 ITS 的直接答案导向设计逻辑提出根本性批判，提出提问型导师（Q-Tutor）作为颠覆性替代架构：以直接答案拦截规则与封闭→开放问题递进序列，将智能导师从答案传递者重构为认知挣扎的催化者，从而防范[[Cognitive Deskilling\|认知去技能化]]并培育[[Epistemic Virtues and Vices|理智美德]]。
+> - [[Argument_Wu_2021_OER|伍绍杨和彭正梅 (2021)]] — 援引可见的学习证据指出智能辅导系统效应量达 $d = 0.51$（Fisher et al., 2020），同时揭示多数自动化反馈系统仍停留于任务层纠错而缺乏过程与自我调节提示（Keuning et al., 2018）。
 
 ---
 
