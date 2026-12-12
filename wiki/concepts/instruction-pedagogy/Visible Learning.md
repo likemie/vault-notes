@@ -284,7 +284,7 @@ related_arguments:
   - "[[Argument_Eacott_2017_SLM]]"
   - "[[Argument_Nielsen_2021_IRTP]]"
   - "[[Argument_Handley_2021_JFDL]]"
-  - "[[Argument_Wu_2026_ICECN]]"
+  - "[[Argument_Wu_2026_ICE]]"
 confidence: high
 status: active
 created: 2026-05-02
@@ -573,7 +573,7 @@ updated: 2026-12-13
 > | **外部学理批判总揽** | [[Critiques of Visible Learning]] | 概念 | 外部学理批评全景枢纽；承接二阶元分析算法、欧陆及德语一般教学论（如 `Terhart (2014)` 编著）、新泰勒制与[[Ideology Critique\|意识形态批判]]，下辖细分批评子矩阵。 |
 > | **形成性测评原型** | [[Assessment Tools for Teaching and Learning]] | 测量工具 | 新西兰中小学读写与数学形成性测评与报告系统（asTTle）；承接诊断学情进阶原型、行政监控争议及与 VL 图示、测评逻辑的直接技术渊源。 |
 > | **实证[[Data Infrastructure\|数据基础设施]]** | [[Visible Learning Meta-X]] | 事实 / 项目 | 底层数据库；承接 2,100+ 项一阶元分析收录、因素层加权计算口径及[[Automaticity\|自动化]]提取质控。 |
-> | **商业化与全球政策扩散** | [[Visible Learning Branding and Global Influences]] | 事实 / 事件 | 全球商业化与跨国政策总枢纽；收口 VLplus 专营培训、考文收购、高额版税追踪与德国、北欧及俄语区跨国采纳（下辖 [[German Translation of Visible Learning]]、[[Hattie på dansk]]、[[Visible Learning in Sweden]] 与 [[Russian Translation of Visible Learning]]，以及商业化观察工具 [[Visible Classroom]]）。 |
+> | **商业化与全球政策扩散** | [[Visible Learning Branding and Global Influences]] | 事实 / 事件 | 全球商业化与跨国政策总枢纽；收口 VLplus 专营培训、[[Corwin Press\|考文出版社]]收购、[[Osiris Educational]] 等区域交付伙伴、高额版税追踪与德国、北欧（[[Danish Public School Reform]]、[[Swedish Institute for Educational Research]]）、日本、澳大利亚（[[Science of Learning Research Centre]]）及北美跨国采纳（下辖 [[German Translation of Visible Learning]]、[[Hattie på dansk]]、[[Visible Learning in Sweden]] 与 [[Russian Translation of Visible Learning]]，以及商业化观察工具 [[Visible Classroom]]，并关联 [[Global Evidence-Based Educational Governance]]）。 |
 > | **核心人物** | [[John Hattie]] | 人物 | 理论开创者与首席研究员；承接学者生平、学术转向、机构任职及学术声誉变迁。 |
 
 ---
@@ -630,5 +630,5 @@ updated: 2026-12-13
 > - [[Argument_Handley_2021_JFDL|Handley and Hastings (2021)]] — 反思将哈蒂四项学校可控领域作为形成性观察透镜开展特许中学质性单[[Case Study|案例研究]]（Hasting & Handley, 2019）的设计迭代与角色调适。
 > - [[Argument_McKnight_2020_Discourse|McKnight and Whitburn (2020)]] — 从文化政治、视觉文化与包容性教育视角提出七项批判，揭示 VL 如何借全景监控、品牌垄断与能力主义规范去专业化教师并排斥多元学习者（pp. 32–42）。
 > - [[Argument_Wu_Peng_2025_RED|伍绍杨和彭正梅 (2025)]] — 运用分层抽象框架整合可见的学习元分析与神经科学机制，提炼六大共通性主题并推进教师循证专业发展。
-> - [[Argument_Wu_2026_ICECN|伍绍杨和彭正梅 (2026)]] — 从空间理论、[[Social Topology|社会拓扑学]]与[[Spatial-Temporalities|空间-时间性]]视角比较可见的学习的全球迁移，概括政策嵌入型、学术对话型与商业驱动型三种模式。
+> - [[Argument_Wu_2026_ICE|伍绍杨和彭正梅 (2026)]] — 从空间理论、[[Social Topology|社会拓扑学]]与[[Spatial-Temporalities|空间-时间性]]视角比较可见的学习的全球迁移，概括政策嵌入型、学术对话型与商业驱动型三种模式。
 

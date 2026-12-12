@@ -64,7 +64,7 @@ related_arguments:
   - "[[Argument_Beech_2025_CE]]"
   - "[[Argument_Seddon_2023_CE]]"
   - "[[Argument_Hardy_2023_CE]]"
-  - "[[Argument_Wu_2026_ICECN]]"
+  - "[[Argument_Wu_2026_ICE]]"
 confidence: medium
 status: draft
 created: 2026-12-09
@@ -161,4 +161,4 @@ updated: 2026-12-13
 > - [[Argument_Beech_2025_CE|Beech et al. (2025)]] — [[Systematic Review|系统综述]]循环时间、原住民螺旋时间、跨国测评时空与实时预期治理，将空间-时间性确立为比较教育空间理论核心进路。
 > - [[Argument_Seddon_2023_CE|Seddon (2023)]] — 运用三重学习时空、预期视野与“微小当下”重读欧洲化政策史，论证人类世教育应从空间配置转向维系代际生命的时间性（pp. 441–443, 452）。
 > - [[Argument_Hardy_2023_CE|Hardy et al. (2023)]] — 综合多重时间性、热年表与文化拓扑化视角剖析英格兰与孟加拉国疫情算法加速及澳新日常考评经历，展现宏观时空压缩落到师生个体身上的情动负荷（pp. 3–5, 12–14）。
-> - [[Argument_Wu_2026_ICECN|伍绍杨和彭正梅 (2026)]] — 以政策紧迫性、学术反思与市场效率三种时间逻辑的竞争，解释[[Visible Learning|可见的学习]]在不同地区传播深度与实践效果的分化。
+> - [[Argument_Wu_2026_ICE|伍绍杨和彭正梅 (2026)]] — 以政策紧迫性、学术反思与市场效率三种时间逻辑的竞争，解释[[Visible Learning|可见的学习]]在不同地区传播深度与实践效果的分化。

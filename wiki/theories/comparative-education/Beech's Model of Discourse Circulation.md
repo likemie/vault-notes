@@ -85,7 +85,7 @@ related_arguments:
   - "[[Argument_Beech_2009_CE]]"
   - "[[Argument_Cowen_2009_HistoryCreation]]"
   - "[[Argument_Sobe_Fischer_2009_MobilityMigration]]"
-  - "[[Argument_Wu_2026_ICECN]]"
+  - "[[Argument_Wu_2026_ICE]]"
 confidence: high
 status: draft
 created: 2026-10-15
@@ -210,4 +210,4 @@ updated: 2026-12-13
 > - [[Argument_Beech_2009_CE|Beech (2009a)]] — 将[[Space of Flows|流动空间]]与场所空间二分法运用于教育政策分析，追踪能力[[Discourse|话语]]在拉美国家和学校实践中的[[Floating Signifier|漂浮能指]]化过程。
 > - [[Argument_Cowen_2009_HistoryCreation|Cowen (2009a)]] — 从学科史维度批判比较教育传统中将“借贷”视为中立善举的朴素自信，为话语流通批判提供历史反思参照。
 > - [[Argument_Sobe_Fischer_2009_MobilityMigration|Sobe and Fischer (2009)]] — 运用空间转向与[[Governmentality|治理术]]视角，揭示全球流动性话语如何与学校微观空间规训相互作用。
-> - [[Argument_Wu_2026_ICECN|伍绍杨和彭正梅 (2026)]] — 运用五种[[Relational Space|关系性空间]]分析[[Visible Learning|可见的学习]]的全球迁移，并在北美商业驱动模式中补充跨国教育公司作为关键行动者节点。
+> - [[Argument_Wu_2026_ICE|伍绍杨和彭正梅 (2026)]] — 运用五种[[Relational Space|关系性空间]]分析[[Visible Learning|可见的学习]]的全球迁移，并在北美商业驱动模式中补充跨国教育公司作为关键行动者节点。

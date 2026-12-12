@@ -3,8 +3,8 @@ summary: "以关系性空间、社会拓扑学与空间-时间性为分析框架
 type: argument
 subtype: journal-article
 publication_type: journal-article
-title: "Argument_Wu_2026_ICECN"
-argument_key: "Argument_Wu_2026_ICECN"
+title: "Argument_Wu_2026_ICE"
+argument_key: "Argument_Wu_2026_ICE"
 argument_display_title: "教育知识的全球迁移与重构——以“可见的学习”为例"
 argument_kind: "journal-article"
 argument_related_count: 74
@@ -22,7 +22,7 @@ citation_aliases:
   - "伍绍杨和彭正梅, 2026"
   - "伍绍杨和彭正梅 (2026)"
 isbn: ""
-journal: "比较教育研究"
+journal: "International and Comparative Education"
 tags:
   - theme/policy-transfer
   - theme/evidence-based-education
@@ -111,7 +111,7 @@ related_arguments:
   - "[[Argument_Laursen_2015_Paideia]]"
   - "[[Argument_Nordahl_2015_Paideia]]"
 sources:
-  - "[[sources/Wu_2026_ICECN|Wu_2026_ICECN]]"
+  - "[[sources/Wu_2026_ICE|Wu_2026_ICE]]"
 part_of:
 status: active
 created: 2026-12-13
@@ -195,7 +195,7 @@ issuing_organization: ""
 
 > [!sub-claim] 2. 政策跨界移动必然变形，多重时间节奏同时改写权力分布
 > [!line-a] [[Social Topology|社会拓扑学]]视角
-> 科文（Cowen, 2009）提出教育政策与实践在跨越空间时会像被拉伸扭转的橡胶薄片一样发生形态转换（“as it moves, it morphs”），同时保留本质属性。社会拓扑学据此将全球与本土的关系重新概念化为基于关系连接性的远近距离（[[Argument_Beech_2025_CE|Beech et al., 2025]]），重点识别变形过程中保持不变的特征与行动者网络的重新[[Assemblage|组装]]。
+> 科文（[[Argument_Cowen_2009_CE|Cowen, 2009b]]）提出教育政策与实践在跨越空间时会像被拉伸扭转的橡胶薄片一样发生形态转换（“as it moves, it morphs”），同时保留本质属性。社会拓扑学据此将全球与本土的关系重新概念化为基于关系连接性的远近距离（[[Argument_Beech_2025_CE|Beech et al., 2025]]），重点识别变形过程中保持不变的特征与行动者网络的重新[[Assemblage|组装]]。
 >
 > [!line-b] [[Spatial-Temporalities|空间-时间性]]视角
 > 去中心化治理往往伴随缓慢协商，而紧迫状态的压力则会重构[[Policy Network|政策网络]]并使部分行动者边缘化；追求效率与回报的市场时间、强调紧迫性与评估周期的政策时间以及关注日常习惯的生活时间在同一空间共存竞争，持续重塑权力的空间分布。
@@ -214,13 +214,13 @@ issuing_organization: ""
 > [!sub-claim] 2. 德日及北欧依靠本土学界批判转译，在激烈争论后调适落地
 > [!case] 欧亚非英语国家的学术对话案例
 > - **德国（PISA 震动下的实证转向与方法论反思）** 德国长期以人文导向与规范性精神教育学为主，PISA 震动促使教育界反思传统教学有效性；《可见的学习》德语版罕见跻身畅销书榜，《亮点》杂志誉为“学习领域的《哈利·波特》”，并融入各联邦州师训体系。2014 年德国教育部长向所有教师发放克劳斯·齐雷尔（[[Klaus Zierer]]）编写的《写给忙碌教师的哈蒂研究》，齐雷尔随后与哈蒂合著多部著作并主持实验项目（Zierer et al., 2018）。同时，克里斯托夫·维克（[[Christof Wecker]]）等批评平均效应量计算“便捷、取巧而不精确”（Wecker et al., 2017），学界对[[Fast-Food-Hattie|快餐式哈蒂]]（如议员和教师因暑假或作业效应量较低而提案废除，[[Argument_Beywl_Zierer_2014_TranslationAndRevision|Beywl & Zierer, 2014]]）的批判促使哈蒂本人更加强调[[Professional Judgment|专业判断]]。
-> - **丹麦（从强推 3,000 项学习目标到理性调适）** 丹麦于 2006 年建立欧洲大陆首个[[Evidence-Based Education|循证教育]]研究中心（[[Danish Clearinghouse for Educational Research]]）。面对 PISA 低迷，政府以哈蒂研究为依据推出公立基础学校改革，制定超 3,000 项国家学习目标并要求为每位学生制定年度个性化目标，引发教师工会强烈反对并导致谈判破裂，最终以牺牲教师权益为代价完成政策落地（Krejsler & Moos, 2021）。直至 2017 年在持续反对下才将学习目标从强制性转为指导性。斯蒂恩·内珀·拉森（[[Steen Nepper Larsen]]）批评[[Paradigm|范式]]滥用限制教师专业判断，并与哈蒂对话出版《教育的目的》；佩尔·菲贝克·劳森（Per Fibæk Laursen）分析丹麦最大教育研究项目数据，发现有效要素在丹麦同样呈现积极效果，反驳文化情境制约论（[[Argument_Laursen_2015_Paideia|Laursen, 2015]]）。经历调适后，2019 年“可见的学习+”伙伴学校中丹麦占比最大。
+> - **丹麦（从强推 3,000 项学习目标到理性调适）** 丹麦于 2006 年建立欧洲大陆首个[[Evidence-Based Education|循证教育]]研究中心（[[Danish Clearinghouse for Educational Research]]）。面对 PISA 低迷，政府以哈蒂研究为依据推出公立基础学校改革，制定超 3,000 项国家学习目标并要求为每位学生制定年度个性化目标，引发教师工会强烈反对并导致谈判破裂，最终以牺牲教师权益为代价完成政策落地（Krejsler & Moos, 2021）。直至 2017 年在持续反对下才将学习目标从强制性转为指导性。斯蒂恩·内珀·拉森（[[Steen Nepper Larsen]]）批评[[Paradigm|范式]]滥用限制教师专业判断，并与哈蒂对话出版《教育的目的》；佩尔·菲贝克·劳森（[[Per Fibæk Laursen]]）分析丹麦最大教育研究项目数据，发现有效要素在丹麦同样呈现积极效果，反驳文化情境制约论（[[Argument_Laursen_2015_Paideia|Laursen, 2015]]）。经历调适后，2019 年“可见的学习+”伙伴学校中丹麦占比最大。
 > - **瑞典与挪威（教学复兴与北欧三种立场）** 随着国际测评成绩下滑，瑞典去中心化教师自主模式受到质疑，2010 年学校法明确要求教育建立在科学基础上，2011 年新课程要求教师领导下的[[Structured Teaching|结构化教学]]，教育部长公开表示“长期被憎恨的‘讲台教学’必须重新普及”，2015 年成立教育研究院开展系统评议（Håkansson, 2015）。挪威一群学生最早发现普通语言效应（common language effect）的计算错误（Topphol, 2012）；[[Thomas Nordahl|托马斯·诺达尔]]（Thomas Nordahl）等梳理出北欧三种立场（意识形态批评立场、管理主义立场、结合证据与教师专业判断并通过专业学习共同体实现知识动员的建设性综合立场，[[Argument_Nordahl_2015_Paideia|Nordahl, 2015]]）。
-> - **日本（学会专题论战与行政转化受阻）** 2015 年日本教育学会《教育学研究》出版《教育研究的证据》特刊，原田信之、山森光阳等学者系统译介哈蒂研究。2019 年日本课程学会、教育心理学会与教育方法学会先后展开专题讨论并演变为学术论战，守一熊、石田智敏、森本和寿从方法论科学性、数据处理准确性与资料使用随意性提出质疑，原田信之则辩护其循证研究视角价值。虽然循证教育以温和形式进入[[Ministry of Education, Culture, Sports, Science and Technology|文部科学省]]政策话语，但受制于其他行政部门而未能真正转化为教育实践（三好大树和高益民, 2025）。
+> - **日本（学会专题论战与行政转化受阻）** 2015 年日本教育学会《教育学研究》出版《教育研究的证据》特刊，[[Nobuyuki Harada|原田信之]]、[[Koyo Yamamori|山森光阳]]等学者系统译介哈蒂研究。2019 年日本课程学会、教育心理学会与教育方法学会先后展开专题讨论并演变为学术论战，[[Kazuo Mori|守一熊]]、石田智敏、森本和寿从方法论科学性、数据处理准确性与资料使用随意性提出质疑，原田信之则辩护其循证研究视角价值。虽然循证教育以温和形式进入[[Ministry of Education, Culture, Sports, Science and Technology|文部科学省]]政策话语，但受制于其他行政部门而未能真正转化为教育实践（三好大树和高益民, 2025）。
 
 > [!sub-claim] 3. 跨国出版企业绕开国家权力中心，把理论打包成北美学区采购商品
 > [!case] 北美的商业驱动案例
-> - **品牌矩阵与市场扩张** 世哲出版公司（SAGE Publications, SAGE）子公司科温出版社于 2013 年获“可见的学习+”北美独家合作权、2018 年完成全面收购；组织道格拉斯·费舍（Douglas Fisher）与南希·弗雷（Nancy Frey）将其拓展至读写、数学、科学、社会科等学科，莉亚·沃特斯（Lea Waters）开拓学生身心健康领域，形成系列丛书、年度国际会议与在线订阅资源库矩阵，将复杂理论标准化、模块化与可复制化。
+> - **品牌矩阵与市场扩张** 世哲出版公司（SAGE Publications, SAGE）子公司科温出版社于 2013 年获“可见的学习+”北美独家合作权、2018 年完成全面收购；组织[[Douglas Fisher|道格拉斯·费舍]]（Douglas Fisher）与[[Nancy Frey|南希·弗雷]]（Nancy Frey）将其拓展至读写、数学、科学、社会科等学科，[[Lea Waters|莉亚·沃特斯]]（Lea Waters）开拓学生身心健康领域，形成系列丛书、年度国际会议与在线订阅资源库矩阵，将复杂理论标准化、模块化与可复制化。
 > - **联邦经费合规与美国体系免疫** 美国自 1990 年代起通过《[[No Child Left Behind Act 2001|不让一个孩子掉队法案]]（No Child Left Behind Act, NCLB）》与《[[Every Student Succeeds Act|每个学生成功法]]案（Every Student Succeeds Act, ESSA）》建立将循证研究与问责及经费分配绑定的体系，并设有[[Effective Teaching|有效教学]]策略网（[[What Works Clearinghouse]], WWC）、[[Best Evidence Encyclopedia|最佳证据百科全书]]（Best Evidence Encyclopedia, BEE）与[[Evidence for ESSA]]等评级机构，但机构间评级一致性较低。夏威夷州利华德学区（Leeward District）自 2015 年起将 ESSA 第一类资助（[[Title I of the Elementary and Secondary Education Act|Title I]]）经费及疫情期间中小学紧急救济金用于支持“可见的学习+”，使其成为夏威夷州教育部采购优先选项。因纳入标准比 WWC 严格 RCT 更宽松，堪萨斯州教育部将其列为与 WWC 同等权威的一般性补充资源，但整体对美国学术与政策议程影响有限。
 > - **去政治化策略与教育[[Side Effects|副作用]]警示** 通过将教育改革框定为技术问题与效率提升，“可见的学习+”回避政治争议与价值冲突，使不同政治立场教育者均能接受。堪萨斯大学[[Yong Zhao|赵勇]]（Yong Zhao）教授指出教育干预如同药物，在时间和资源恒定下过度聚焦学业成就可能挤占好奇心与探究精神的培养空间（Zhao, 2018）。
 
@@ -303,10 +303,10 @@ issuing_organization: ""
 
 > [!stat-cards]- 核心规模与资助数据
 > - **138 → 322** 影响[[Academic Achievement|学业成就]]因素数量从 2008 年版（800 余项[[Meta-analysis|元分析]]）扩展至 2023 年更新版（2,100 余项元分析、13,200 项初级研究、逾 3 亿学生数据）。
-> - **50 万+ / 3 万** 专著全球销量超 50 万册，被引用近 3 万次，译介为 24 种语言，“可见的学习+”覆盖全球 1 万余所学校。
-> - **1,600 万澳元** 2011 年后澳大利亚研究协会投入成立学习科学研究中心的资助规模。
-> - **1.25 亿 / 25 亿英镑** [[Department for Education|英国教育部]]对教育赋能基金会（[[Education Endowment Foundation|EEF]]）的初始资助额，以及 EEF 每年协助指导分配的弱势儿童教育经费规模。
-> - **3,000+ 项** 丹麦公立基础学校改革中以[[John Hattie|哈蒂]]研究为依据制定的国家学习目标数量。
+> - **500K+ / 30K** 专著全球销量超 50 万册，被引用近 3 万次，译介为 24 种语言，“可见的学习+”覆盖全球 1 万余所学校。
+> - **A$16M** 2011 年后澳大利亚研究协会投入成立学习科学研究中心的 1,600 万澳元资助规模。
+> - **£125M / £2.5B** [[Department for Education|英国教育部]]对教育赋能基金会（[[Education Endowment Foundation|EEF]]）的 1.25 亿英镑初始资助额，以及 EEF 每年协助指导分配的 25 亿英镑弱势儿童教育经费规模。
+> - **3,000+** 丹麦公立基础学校改革中以[[John Hattie|哈蒂]]研究为依据制定的国家学习目标数量（3,000 余项）。
 
 ---
 
@@ -332,4 +332,4 @@ issuing_organization: ""
 
 ## 来源
 
-- [[sources/Wu_2026_ICECN|Wu_2026_ICECN]]
+- [[sources/Wu_2026_ICE|Wu_2026_ICE]]

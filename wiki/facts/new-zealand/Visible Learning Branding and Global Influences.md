@@ -130,7 +130,7 @@ related_arguments:
   - "[[Argument_Blass_2020_JESP]]"
   - "[[Argument_Jansen_2026_EPR]]"
   - "[[Argument_Hagevold_Forsstrom_Keles_2026_ERR]]"
-  - "[[Argument_Wu_2026_ICECN]]"
+  - "[[Argument_Wu_2026_ICE]]"
 related_instruments:
   - "[[Assessment Tools for Teaching and Learning]]"
   - "[[Visible Classroom]]"
@@ -160,7 +160,7 @@ updated: 2026-12-13
 > - **培训产品与认证矩阵** 形成 Foundation（基础概念）、Inside（深入实践）与 Collaborative Impact（学校整体改进）三大系列共 16 个工作坊；建立“可见学习成效认证学校”（Visible Learning Impact Certified School）评价体系，向学校颁发权威认证。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, p. 67)]]
 > - **商业特许加盟与逐字脚本控制规程** 项目直接借鉴连锁商业加盟经验，构建严苛的解约与质量控制合同体系；培训内容历经 5 轮[[Pilot Testing|实地测试]]精确脚本化到一字一句，讲师认证通过率仅五分之一并严厉禁止分享个人课堂轶事与战斗故事，将[[Implementation Fidelity|实施保真度]]完全建立在流水线规训之上，在新西兰试点前 6 个月引发约 70% 学校退出，在丹麦斯坎讷堡自治市亦遭多校退盟抵制。[[Argument_Knudsen_2017_NordSTEP|(Knudsen, 2017, pp. 254–255)]]
 > - **[[Corwin Press|Corwin]] 跨国收购与全方位变现（2018 年后）** 2018 年 Corwin（Sage 集团旗下，年收入约 5,000 万美元）全资收购 Visible Learningplus。产品线迅速扩展至在线培训、学校奖项评比、年度学院（369 美元/人）、高级认证（2,750 美元/席）以及海量衍生图书。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, pp. 24–25)]]
-> - **轻资产区域授权网络与数据回流** 通过六大区域核心伙伴网络交付：Osiris Educational（英国）、JN Partnership 与 Challenging Learning（斯堪的纳维亚）、Corwin（澳大利亚与北美）、Bazalt（荷兰），以零自建实体成本迅速占领 23 国市场；[[John Hattie|哈蒂]]通过每年向运营商提供 30 天差旅宣讲，换取全球数万名一线师生实践数据的独家学术分析权。[[Argument_Knudsen_2017_NordSTEP|(Knudsen, 2017, pp. 254–255, 260)]]
+> - **轻资产区域授权网络与数据回流** 通过六大区域核心伙伴网络交付：[[Osiris Educational]]（英国）、JN Partnership 与 Challenging Learning（斯堪的纳维亚）、Corwin（澳大利亚与北美）、Bazalt（荷兰），以零自建实体成本迅速占领 23 国市场；[[John Hattie|哈蒂]]通过每年向运营商提供 30 天差旅宣讲，换取全球数万名一线师生实践数据的独家学术分析权。[[Argument_Knudsen_2017_NordSTEP|(Knudsen, 2017, pp. 254–255, 260)]]
 > - **衍生子品牌裂变** 从单本图书演化为庞大的品牌家族，涵盖读写（Visible Learning for Literacy）、数学（Visible Learning for Mathematics）、行动案例（Visible Learning into Action）及学生福祉（Visible Wellbeing）等领域，促使多国学校自我标识为“Hattie 学校”。[[Argument_Eacott_2017_SLM|(Eacott, 2017, p. 419)]]
 > - **Visible Classroom 实时监控 App** Hattie 团队与 Ai-Media 联合研发，获英国 [[Education Endowment Foundation|EEF]] 资助 36 万英镑试点并在 140 所学校开展试验；研发移动应用在 3 秒内完成课堂录音[[Transcription in Qualitative Research|转录]]与编码，以客观文字数据破除教师自估发言仅占 20%–30% 而实占 70%–80% 的知觉盲区，按次收费反馈将[[Technical Rationality|技术理性]]推进至微观课堂劳动的直接监控。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, pp. 49–50)]]; [[Argument_Knudsen_2017_NordSTEP|(Knudsen, 2017, p. 258)]]
 
@@ -270,7 +270,11 @@ updated: 2026-12-13
 > | [[Visible Learning]] | 概念 | 品牌化运营所依托的学术母体与教育[[Research Synthesis\|证据综合]]框架。 |
 > | [[Learning Intentions]] | 概念 | 可见学习商业培训包中被重点标准化的核心教学概念，后在维州沦为白板打卡指标。 |
 > | [[Critiques of Visible Learning]] | 概念 | 汇总学界对 VL 统计方法、[[Neo-Taylorism\|新泰勒主义]]与商业化利益冲突的系统性学术批判入口。 |
+> | [[Global Evidence-Based Educational Governance]] | 概念 | 跨国教育企业、循证评级机构与国家政策网络共同塑造的全球循证治理形态。 |
 > | [[John Hattie]] | 人物 | 《可见的学习》专著著者、商业品牌核心人物与[[Policy Entrepreneur\|政策创业者]]。 |
+> | [[Douglas Fisher]] | 人物 | 与科温出版社协作将可见的学习拓展至 K-12 读写、数学、科学和社会科的核心专家。 |
+> | [[Nancy Frey]] | 人物 | 与 Douglas Fisher 及科温出版社协作开发分学科可见的学习课堂指南的核心专家。 |
+> | [[Lea Waters]] | 人物 | 与科温出版社协作将可见的学习理念开拓至学生身心健康领域的合作学者。 |
 > | [[Assessment Tools for Teaching and Learning]] | 测量工具 | Hattie 主持开发的新西兰国家[[Formative Assessment\|形成性评估]]工具，构成 VL 的技术原型与商业化试验案例。 |
 > | [[Visible Classroom]] | 测量工具 | Hattie 团队与 Ai-Media 联合研发、获 [[Education Endowment Foundation\|EEF]] 资助试点并按次收费的课堂实时转录编码产品线。 |
 > | [[Visible Learning Meta-X]] | 事实 | 支撑整个 Visible Learning 商业与学术体系的底层[[Meta-meta-analysis\|二阶元分析]]数据库（收录 2,100+ 项[[Meta-analysis\|元分析]]）。 |
@@ -283,6 +287,11 @@ updated: 2026-12-13
 > | [[Visible Learning in Sweden]] | 事实 | 记录瑞典学校法“科学基础”要求下 VL 转向课堂改进工作流程的实践历程。 |
 > | [[Russian Translation of Visible Learning]] | 事实 | 记录 VL 俄文版翻译出版及俄罗斯学界关于跨文化适用性与方法论的学术争论。 |
 > | [[German Translation of Visible Learning]] | 事实 | 记录 2013 年德语译本完成翻译与统计修订后在德语区引发的学术讨论与术语辨析。 |
+> | [[Corwin Press]] | 事实 | 2013 年获“可见的学习+”北美独家合作权并于 2018 年完成全资收购的跨国出版机构。 |
+> | [[Osiris Educational]] | 事实 | 承担“可见的学习+”英国区域项目交付的核心商业合作伙伴。 |
+> | [[Danish Public School Reform]] | 事实 | 丹麦以哈蒂研究为依据推出超 3,000 项学习目标并经历冲突调适的政策嵌入案例。 |
+> | [[Swedish Institute for Educational Research]] | 事实 | 瑞典配合结构化教学转向成立的教育研究系统性评议机构。 |
+> | [[Science of Learning Research Centre]] | 事实 | 澳大利亚获 1,600 万澳元资助成立、由哈蒂参与研究工作的跨机构研究中心。 |
 
 ---
 
@@ -313,4 +322,4 @@ updated: 2026-12-13
 > - [[Argument_Kelly_2025_ROE|Kelly et al. (2025)]] — 比较英格兰、苏格兰与德国校长证据使用，记录苏格兰依托实践者探究校准 VL 标签（pp. 20–21）。
 > - [[Argument_Jansen_2026_EPR|Jansen et al. (2026)]] — 评测 Meta-X 数据库历史录入偏离并确立人机协同验证范式（pp. 16–18）。
 > - [[Argument_Hagevold_Forsstrom_Keles_2026_ERR|Hagevold et al. (2026)]] — 综合 109 项研究揭示标准循证问责下的象征性合规风险，呼吁转向信任与协同参与模式。
-> - [[Argument_Wu_2026_ICECN|伍绍杨和彭正梅 (2026)]] — 比较可见的学习在英语国家、德日北欧与北美的全球迁移路径，揭示[[Transnational Education|跨国教育]]公司与科学合法性核心逻辑的拓扑维系机制。
+> - [[Argument_Wu_2026_ICE|伍绍杨和彭正梅 (2026)]] — 比较可见的学习在英语国家、德日北欧与北美的全球迁移路径，揭示[[Transnational Education|跨国教育]]公司与科学合法性核心逻辑的拓扑维系机制。

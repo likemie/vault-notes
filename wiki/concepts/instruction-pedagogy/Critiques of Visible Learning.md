@@ -278,7 +278,7 @@ related_instruments:
 confidence: medium
 status: active
 created: 2026-05-21
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 
 > [!tip] 知识网络与批评条目维护分流指引
@@ -1023,6 +1023,7 @@ updated: 2026-12-12
 > - [[Argument_Kelly_2025_ROE|Kelly et al. (2025)]] — 欧洲多国实证比较：记录苏格兰与德国一线[[School Leadership|学校领导]]者凭借[[Practitioner Enquiry|实践者探究]]与教研协同对 VL 等外部流行标签展开去魅与情境化校准（pp. 13–14, 20–21）。
 > - [[Argument_Kalmendal_2025_PsyArXiv|Kalmendal et al. (2025)]] — [[Preregistration|预注册]]全量[[Metascience|元科学]]系统审计，以 19% [[PICO Framework|PICO]] 合规率与不足 1% 的数据复现率在实证上彻底确立不可作为决策依据的定论。
 > - [[Argument_Hagevold_Forsstrom_Keles_2026_ERR|Hagevold et al. (2026)]] — 基于 109 项研究[[Framework Synthesis|框架综合]]批判个体缺陷归因与工具性问责，论证自上而下循证指令易退化为象征性合规，学校研究使用需转向信任、可持续结构与[[Third Voice|第三声音]]整合。
+> - [[Argument_Wu_2026_ICE|伍绍杨和彭正梅 (2026)]] — 梳理日本 2019 年学会专题论战中[[Kazuo Mori|守一熊]]等学者对方法论科学性、数据处理准确性与资料使用随意性的质疑，以及[[Yong Zhao|赵勇]]（Zhao, 2018）关于教育干预挤占好奇心与探究空间的[[Side Effects|副作用]]批判。
 
 ---
 

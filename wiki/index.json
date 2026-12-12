@@ -34279,6 +34279,15 @@
     ]
   },
   {
+    "title": "Lea Waters",
+    "type": "person",
+    "path": "wiki/persons/australia/Lea Waters.md",
+    "aliases": [
+      "Waters, L.",
+      "莉亚·沃特斯"
+    ]
+  },
+  {
     "title": "Mark Rickinson",
     "type": "person",
     "path": "wiki/persons/australia/Mark Rickinson.md",
@@ -35175,6 +35184,16 @@
     "aliases": [
       "Qvortrup, L.",
       "拉尔斯·克沃特鲁普"
+    ]
+  },
+  {
+    "title": "Per Fibæk Laursen",
+    "type": "person",
+    "path": "wiki/persons/denmark/Per Fibæk Laursen.md",
+    "aliases": [
+      "Laursen, P. F.",
+      "佩尔·菲贝克·劳森",
+      "劳森"
     ]
   },
   {
@@ -36977,6 +36996,16 @@
     ]
   },
   {
+    "title": "Kazuo Mori",
+    "type": "person",
+    "path": "wiki/persons/japan/Kazuo Mori.md",
+    "aliases": [
+      "Mori, K.",
+      "守一熊",
+      "守一雄"
+    ]
+  },
+  {
     "title": "Kenichi Ohmae",
     "type": "person",
     "path": "wiki/persons/japan/Kenichi Ohmae.md",
@@ -36996,6 +37025,16 @@
     ]
   },
   {
+    "title": "Koyo Yamamori",
+    "type": "person",
+    "path": "wiki/persons/japan/Koyo Yamamori.md",
+    "aliases": [
+      "Yamamori, K.",
+      "山森光阳",
+      "山森光陽"
+    ]
+  },
+  {
     "title": "Maruyama Masao",
     "type": "person",
     "path": "wiki/persons/japan/Maruyama Masao.md",
@@ -37003,6 +37042,15 @@
       "丸山真男",
       "丸山眞男",
       "Masao Maruyama"
+    ]
+  },
+  {
+    "title": "Nobuyuki Harada",
+    "type": "person",
+    "path": "wiki/persons/japan/Nobuyuki Harada.md",
+    "aliases": [
+      "Harada, N.",
+      "原田信之"
     ]
   },
   {
@@ -40086,6 +40134,15 @@
     ]
   },
   {
+    "title": "Douglas Fisher",
+    "type": "person",
+    "path": "wiki/persons/us/Douglas Fisher.md",
+    "aliases": [
+      "Fisher, D.",
+      "道格拉斯·费舍"
+    ]
+  },
+  {
     "title": "Douglas Hofstadter",
     "type": "person",
     "path": "wiki/persons/us/Douglas Hofstadter.md",
@@ -41602,6 +41659,15 @@
     "path": "wiki/persons/us/Nam Pyo Suh.md",
     "aliases": [
       "徐南杓"
+    ]
+  },
+  {
+    "title": "Nancy Frey",
+    "type": "person",
+    "path": "wiki/persons/us/Nancy Frey.md",
+    "aliases": [
+      "Frey, N.",
+      "南希·弗雷"
     ]
   },
   {
@@ -59696,6 +59762,11 @@
     "path": "wiki/arguments/journal-articles/Interkulturelles Forum der deutsch-chinesischen Kommunikation/Argument_Luo_2026_IFDCK.md"
   },
   {
+    "title": "Argument_Wu_2026_ICE",
+    "type": "argument",
+    "path": "wiki/arguments/journal-articles/International and Comparative Education/Argument_Wu_2026_ICE.md"
+  },
+  {
     "title": "Argument_Yang_2023_ICE",
     "type": "argument",
     "path": "wiki/arguments/journal-articles/International and Comparative Education/Argument_Yang_2023_ICE.md"
@@ -60439,11 +60510,6 @@
     "title": "Argument_Zhang_Zhao_2026_EDR",
     "type": "argument",
     "path": "wiki/arguments/journal-articles/Educational Research/Argument_Zhang_Zhao_2026_EDR.md"
-  },
-  {
-    "title": "Argument_Wu_2026_ICECN",
-    "type": "argument",
-    "path": "wiki/arguments/journal-articles/比较教育研究/Argument_Wu_2026_ICECN.md"
   },
   {
     "title": "Argument_Yang_2017_MUE",

@@ -60,7 +60,7 @@ related_arguments:
   - "[[Argument_Beech_2025_CE]]"
   - "[[Argument_Cowen_2009_CE]]"
   - "[[Argument_Hartong_2018_GSE]]"
-  - "[[Argument_Wu_2026_ICECN]]"
+  - "[[Argument_Wu_2026_ICE]]"
 confidence: medium
 status: draft
 created: 2026-12-09
@@ -155,4 +155,4 @@ updated: 2026-12-13
 > - [[Argument_Beech_2025_CE|Beech et al. (2025)]] — 系统梳理社会拓扑学的数学起源、本体论与认识论内涵，并用其剖析[[Platformisation of Education|教育平台化]]、数据治理与全球危机中的不平等存续。
 > - [[Argument_Hartong_2018_GSE|Hartong (2018)]] — 将社会拓扑学与装配视角结合，考察德国教育绩效数据基础设施如何跨[[Rescaling|尺度重组]]联邦与州级治理权力。
 > - [[Argument_Cowen_2009_CE|Cowen (2009b)]] — 提出教育理念与政策在转移、转译与转化中不断形变的经典判断，为比较教育拓扑政策流动研究提供先导思路。
-> - [[Argument_Wu_2026_ICECN|伍绍杨和彭正梅 (2026)]] — 将社会拓扑学应用于[[Visible Learning|可见的学习]]的全球迁移分析，论证其外在形态跨模式变形而科学合法性核心逻辑保持不变的机制。
+> - [[Argument_Wu_2026_ICE|伍绍杨和彭正梅 (2026)]] — 将社会拓扑学应用于[[Visible Learning|可见的学习]]的全球迁移分析，论证其外在形态跨模式变形而科学合法性核心逻辑保持不变的机制。
