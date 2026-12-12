@@ -2902,5 +2902,11 @@
       "sentence": "**高阶思维的结构化传授** 直接教学可用于传授复杂思维工具与策略性思维；认知任务分析、搭建脚手架与示范出声思考往往使善于观察和模仿的学生表现优于单纯做中学。",
       "target": "wiki/concepts/educational-philosophy/Mimesis.md"
     }
+  ],
+  "wiki/arguments/journal-articles/Educational Psychology Review/Argument_Wang_2026_EPR.md": [
+    {
+      "sentence": "教育心理学中的传统自然语言理论往往缺乏分步因果与动态机制细节，难以导出可证伪的过程预测并指导精准教学干预；人工智能（Artificial Intelligence, AI）系统究竟满足什么条件，才能被看作解释人类学习机制的认知模型，从而与单纯的预测工具或教学软件区分开来？",
+      "target": "wiki/concepts/educational-technology/Generative Artificial Intelligence.md"
+    }
   ]
 }

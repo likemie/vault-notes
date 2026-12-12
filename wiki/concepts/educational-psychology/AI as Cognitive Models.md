@@ -9,7 +9,7 @@ aliases:
 summary: "将人工智能系统视为受认知理论约束的可运行计算代理（虚拟学习者或受限数字孪生），通过八项效度标准与三层机制评估检验人类学习过程，实现从工程预测工具向可证伪理论载体的转化。"
 type: concept
 domain: "educational-psychology"
-related_count: 23
+related_count: 22
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -40,7 +40,6 @@ related_concepts:
 related_theories: []
 related_methods:
   - "[[Pilot Testing]]"
-  - "[[Matching]]"
   - "[[Ablation Study]]"
   - "[[Reinforcement Learning]]"
   - "[[Representation Analysis]]"
@@ -90,7 +89,7 @@ updated: 2026-12-12
 
 > [!feature] 确立认知模型地位的八项效度标准
 > - **理论基础** 模型架构、容量限制与学习规则须源于明确的心理学或学习科学理论，而非纯粹的数据拟合。
-> - **[[Construct Validity|构念效度]]** 模型内部变量必须表现出目标心理构念的典型功能特征（如工作记忆的容量限制、衰减与干扰），避免贴附空标签。
+> - **[[Construct Validity|构念效度]]** 模型内部变量必须表现出目标心理[[Construct|构念]]的典型功能特征（如工作记忆的容量限制、衰减与干扰），避免贴附空标签。
 > - **机制透明度** 研究者能够检查权重、激活模式、记忆缓冲或产生式规则，并将其翻译为可检验的心理学变量。
 > - **学习轨迹对齐** 模型在练习过程中呈现的阶段性变化（如平台期、策略突变、U 形发展曲线或反应时分布）须与人类学习者相符。
 > - **错误特征匹配** 评估不仅看总体错误率，还须考察模型是否产生与人类相似的系统性错误与迷思概念（如混淆速度与加速度）。

@@ -53,7 +53,6 @@ related_concepts:
   - "[[Learning Gain]]"
   - "[[Spaced Practice]]"
   - "[[Heterogeneity]]"
-  - "[[Reliability]]"
   - "[[Cognitive Offloading]]"
   - "[[Order Effects]]"
   - "[[Paradigm]]"
@@ -63,7 +62,6 @@ related_methods:
   - "[[Reinforcement Learning]]"
   - "[[Representation Analysis]]"
   - "[[Ablation Study]]"
-  - "[[Matching]]"
   - "[[Experimental Research]]"
   - "[[Chain-of-Thought Prompting]]"
 related_instruments: []
@@ -82,7 +80,7 @@ title: "Argument_Wang_2026_EPR"
 argument_key: "Argument_Wang_2026_EPR"
 argument_display_title: "When can AI models explain learning? Validity criteria for AI as cognitive models in education"
 argument_kind: "journal-article"
-argument_related_count: 42
+argument_related_count: 40
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#dbeafe"
@@ -152,11 +150,11 @@ issuing_organization: ""
 ---
 
 > [!claim|step] 论证步骤一　AI 只有跨过八道效度门槛，才能用来解释人类学习
-> 传统教育心理学理论多靠文字描述，说不清学习在心智中如何一步步发生；把 AI 当作“虚拟学习者”可以补足机制细节，但必须用八项效度标准把它和单纯的预测工具区分开。
+> 传统教育心理学理论多靠文字描述，说不清学习在心智中如何一步步发生；把 AI 当作“[[AI as Cognitive Models|虚拟学习者]]”可以补足机制细节，但必须用八项效度标准把它和单纯的预测工具区分开。
 
 > [!sub-claim] 1. 文字理论说不清学习如何一步步发生
 
-> [!chain-link] 为什么传统言语理论难以直接导出可[[Falsification|证伪]]过程预测与精准干预
+> [!chain-link] 为什么传统[[Verbal Theory|言语理论]]难以直接导出可[[Falsification|证伪]]过程预测与精准干预
 > - **前提：言语理论停留在定性[[Construct|构念]]与[[Concept Mapping|概念图]]描述**
 >   传统[[Verbal Theory|言语理论]]主要以自然语言散文陈述[[Working Memory|工作记忆]]、[[Metacognition|元认知]]、[[Self-Regulated Learning|自我调节学习]]与学习情绪之间的定性关联，缺乏显式的分步计算规则（Van Rooij & Blokpoel, 2020; Sun, 2008）。
 > - **中间推论：逐刻运作机制与时间累积过程被隐去**
@@ -221,7 +219,7 @@ issuing_organization: ""
 
 > [!case] 神经网络：U 形习得曲线、个性化数学困难与注意瓶颈模拟
 > - **U 形学习轨迹与表征检查** Rumelhart and McClelland (1985) 的过去时态习得模型不仅复现了儿童初始成功、过度泛化再到恢复的 U 形曲线，还允许研究者直接检视规则与例外在权重中的编码方式。
-> - **小规模循环网络与个性化日志拟合** 极小型循环神经网络可从序列行为中恢复可解释的[[Learning Strategies|认知策略]]（Ji-An et al., 2025）；拟合学生个体练习日志的深度网络则用于揭示持续性结构化数学错误背后的潜在机制（Strock et al., 2025），多智能体网络则可模拟同伴学习与群体规范的形成（Jiang et al., 2026）。
+> - **小规模循环网络与个性化日志拟合** 极小型循环神经网络可从序列行为中恢复可解释的[[Learning Strategies|认知策略]]（Ji-An et al., 2025）；拟合学生个体练习日志的深度网络则用于揭示持续性结构化数学错误背后的潜在机制（Strock et al., 2025），多[[AI Agent in Education|智能体]]网络则可模拟同伴学习与群体规范的形成（Jiang et al., 2026）。
 > - **受限注意力与“走神”动态** 标准 Transformer 的注意力机制默认可全局分散且无稀缺性限制；通过限制层规模、压缩注意力头或在负荷下施加噪声惩罚，网络开始呈现类似人类认知超载与走神（Mind Wandering）的行为签名，包括作答变慢、遗漏爆发与偏离任务转换（Goyal & Bengio, 2020; Lindsay, 2020）。
 
 > [!case] 强化学习与认知架构：动机形式化、策略成本与充分性检验
@@ -233,7 +231,7 @@ issuing_organization: ""
 
 ---
 
-> [!claim|step] 论证步骤三　光看内部参数不够，必须靠[[Representation Analysis|表征]]、消融和人类数据三方互证
+> [!claim|step] 论证步骤三　光看内部参数不够，必须靠表征、消融和人类数据三方互证
 > 能看到模型内部参数只是第一步，研究者必须先后检查它内部编码了什么、删掉对应组件后行为是否改变，以及变化轨迹是否贴合真实学生。
 
 > [!sub-claim] 1. 先查内部有没有编码，再删掉组件看因果，最后对照人类学习曲线
