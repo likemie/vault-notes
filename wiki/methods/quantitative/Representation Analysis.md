@@ -57,7 +57,7 @@ updated: 2026-12-12
 > - **输出形式** 降维聚类图谱、概念探测分类准确率、表征相似性度量或与人类遗忘/学习曲线对齐的参数轨迹。
 
 > [!citation-card] 表征分析在机制解释与错配诊断中的双重作用
-> 在神经网络中，表征分析通常检视隐层激活或嵌入向量，借助降维与聚类判断习得空间的几何结构是否按概念、策略或题型分组；同时，表征分析也能暴露理论错配——例如深度知识追踪模型可能取得高预测准确率，其内部状态却未能区分具体技能，表明它仅捕捉了总体熟练度而非教育理论预设的结构化能力。[[Argument_Wang_2026_EPR|(Wang et al., 2026, p. 19)]]
+> 在神经网络中，表征分析通常检视隐层激活或嵌入向量，借助降维与聚类判断习得空间的几何结构是否按概念、策略或题型分组；同时，表征分析也能暴露理论错配，例如深度知识追踪模型可能取得高预测准确率，其内部状态却未能区分具体技能，表明它仅捕捉了总体熟练度而非教育理论预设的结构化能力。[[Argument_Wang_2026_EPR|(Wang et al., 2026, p. 19)]]
 >
 > *In neural networks, this typically entails examining hidden-layer activations or embedding vectors to determine whether the geometry of the learned space corresponds to cognitively meaningful structure... Representation analysis can also expose theoretical mismatches.*
 
@@ -72,7 +72,7 @@ updated: 2026-12-12
 > [!method-stack] 方法层级
 > - **上位方法** 可解释人工智能（Explainable AI, XAI）与机制可解释性（Mechanistic Interpretability）分析。
 > - **前置步骤** 在人类可比任务上训练或拟合AI 认知模型，并记录模型在关键时间步的中间激活或状态参数。
-> - **分析技术** 降维（Dimensionality Reduction）、[[Cluster Analysis|聚类分析]]（Clustering）、线性探针（Probing）、归因与显著性分析（Attribution/Saliency）及激活轨迹比对。
+> - **分析技术** 降维、[[Cluster Analysis|聚类分析]]、线性探针、归因与显著性分析及激活轨迹比对。
 > - **后置验证** 需配合[[Ablation Study|消融实验]]或[[Counterfactual|反事实]]干预检验表征的因果功能。
 
 ---
@@ -92,9 +92,9 @@ updated: 2026-12-12
 ---
 
 > [!case] 教育认知建模中的三类表征分析应用
-> - **算术概念聚类与迁移解释** 当算术学习模型在隐层空间中形成按“概念事实家族”聚类的几何表征时，这种内部结构能够为“练习部分算术题为何促进相关题项迁移”提供机制解释。
-> - **深度知识追踪（DKT）的技能混同诊断** 深度知识追踪模型虽在作答预测上表现优异，但表征分析揭示其内部状态未能分离不同学科技能，说明其高准确率源于对全局熟练度的拟合，与多技能认知理论存在错配。
-> - **ACT-R 激活轨迹与物理文字题归因** 在符号认知架构中，将记忆组块的激活上升与时间衰减轨迹对照人类经验遗忘曲线，可验证参数是否实现“记忆强度”构念；在物理文字题中，归因分析则用于判别模型究竟依赖力与守恒等物理概念线索还是题目表面统计特征。[[Argument_Wang_2026_EPR|(Wang et al., 2026)]]
+> - **算术概念聚类与迁移解释** 当算术学习模型在隐层空间中形成按概念事实家族聚类的几何表征时，这种内部结构能够为练习部分算术题促进相关题项迁移提供机制解释。
+> - **深度知识追踪（Deep Knowledge Tracing, DKT）的技能混同诊断** DKT 模型虽在作答预测上表现优异，但表征分析揭示其内部状态未能分离不同学科技能，说明其高准确率源于对全局熟练度的拟合，与多技能认知理论存在错配。
+> - **自适应控制思维-理性架构（Adaptive Control of Thought—Rational, ACT-R）激活轨迹与物理文字题归因** 在符号认知架构中，将记忆组块的激活上升与时间衰减轨迹对照人类经验遗忘曲线，可验证参数是否实现记忆强度构念；在物理文字题中，归因分析则用于判别模型究竟依赖力与守恒等物理概念线索还是题目表面统计特征。[[Argument_Wang_2026_EPR|(Wang et al., 2026)]]
 
 ---
 

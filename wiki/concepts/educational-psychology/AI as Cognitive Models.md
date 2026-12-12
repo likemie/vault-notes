@@ -68,7 +68,7 @@ updated: 2026-12-12
 > - **边界** 该[[Paradigm|范式]]旨在抽象并检验理论假设，并不等同于字面意义上复制人类大脑或个体内部意识状态；高预测准确率只是[[Necessary and Sufficient Conditions|必要条件]]，不能单独证明模型具有认知解释力。
 
 > [!citation-card|notitle] 理论工具与受限数字孪生定位
-> 作为认知模型的 AI 将算法确立为可实现、可检查且可进行实验操纵的认知过程显性代理。在受限意义上，“数字孪生”指受理论约束的计算代理，即在特定条件下旨在追踪学习者行为的可运行替代体，而不主张对个体内部认知状态作字面意义上的复刻；任何此类代理的认知地位都必须通过效度标准来赢得，不能仅凭标签加以假定。[[Argument_Wang_2026_EPR|(Wang et al., 2026, p. 3)]]
+> 作为认知模型的 AI 将算法确立为可实现、可检查且可进行实验操纵的认知过程显性代理。在受限意义上，“数字孪生”指受理论约束的计算代理，即在特定条件下旨在追踪学习者行为的可运行替代体，而不主张对个体内部认知状态作字面意义上的复制；任何此类代理的认知地位都必须通过效度标准来赢得，不能仅凭标签加以假定。[[Argument_Wang_2026_EPR|(Wang et al., 2026, p. 3)]]
 >
 > *This paradigm treats AI as a theoretical instrument: algorithms become explicit proxies for cognitive processes that can be implemented, inspected, and experimentally manipulated... We use "digital twin" here in a deliberately restricted sense: a theory-constrained computational proxy, that is, a runnable stand-in whose behaviour is intended to track that of a learner under specified conditions, rather than a literal replica of an individual's internal cognitive states.*
 
@@ -89,14 +89,14 @@ updated: 2026-12-12
 ---
 
 > [!feature] 确立认知模型地位的八项效度标准
-> - **理论基础（Theoretical Grounding）** 模型架构、容量限制与学习规则须源于明确的心理学或学习科学理论，而非纯粹的数据拟合。
-> - **[[Construct Validity|构念效度]]（[[Construct]] Validity）** 模型内部变量必须表现出目标心理构念的典型功能特征（如工作记忆的容量限制、衰减与干扰），避免贴附“空标签（Empty Labels）”。
-> - **机制透明度（Mechanistic Transparency）** 研究者能够检查权重、激活模式、记忆缓冲或产生式规则，并将其翻译为可检验的心理学变量。
-> - **学习轨迹对齐（Alignment with Human Learning Trajectories）** 模型在练习过程中呈现的阶段性变化（如平台期、策略突变、U 形发展曲线或反应时分布）须与人类学习者相符。
-> - **错误特征匹配（Error-Signature [[Matching]]）** 评估不仅看总体错误率，还须考察模型是否产生与人类相似的系统性错误与迷思概念（如混淆速度与加速度）。
-> - **因果干预检验（Causal-Intervention Tests）** 通过[[Ablation Study|消融实验]]或[[Counterfactual|反事实]]输入编辑内部组件，证实特定机制在产生学习行为中的因果必要性。
-> - **[[Ecological Validity|生态效度]]（Ecological Validity）** 模型的训练条件应贴近人类真实学习环境（有限暴露量、含噪反馈、多样化题型），避免依赖海量无噪样本习得人类无法获得的策略。
-> - **教学有用性（Instructional Usefulness）** 模型生成的机制性预测（如特定阶段的认知负荷减负支架）必须在真实学习者身上产生预期教学增益。[[Argument_Wang_2026_EPR|(Wang et al., 2026)]]
+> - **理论基础** 模型架构、容量限制与学习规则须源于明确的心理学或学习科学理论，而非纯粹的数据拟合。
+> - **[[Construct Validity|构念效度]]** 模型内部变量必须表现出目标心理构念的典型功能特征（如工作记忆的容量限制、衰减与干扰），避免贴附空标签。
+> - **机制透明度** 研究者能够检查权重、激活模式、记忆缓冲或产生式规则，并将其翻译为可检验的心理学变量。
+> - **学习轨迹对齐** 模型在练习过程中呈现的阶段性变化（如平台期、策略突变、U 形发展曲线或反应时分布）须与人类学习者相符。
+> - **错误特征匹配** 评估不仅看总体错误率，还须考察模型是否产生与人类相似的系统性错误与迷思概念（如混淆速度与加速度）。
+> - **因果干预检验** 通过[[Ablation Study|消融实验]]或[[Counterfactual|反事实]]输入编辑内部组件，证实特定机制在产生学习行为中的因果必要性。
+> - **[[Ecological Validity|生态效度]]** 模型的训练条件应贴近人类真实学习环境（有限暴露量、含噪反馈、多样化题型），避免依赖海量无噪样本习得人类无法获得的策略。
+> - **教学有用性** 模型生成的机制性预测（如特定阶段的认知负荷减负支架）必须在真实学习者身上产生预期教学增益。[[Argument_Wang_2026_EPR|(Wang et al., 2026)]]
 
 ---
 
@@ -114,14 +114,14 @@ updated: 2026-12-12
 > [!challenges] 认知模型面临的五类典型失效条件
 > 1. **欠识别（Underidentification）** 多种内部机制截然不同的模型均可同等地拟合同一行为数据。
 > 2. **事后解释（Post-hoc Interpretation）** 在模型拟合完成后才从高维状态中强行读入心理学机制。
-> 3. **数据污染（Data Contamination）** 基准测评题目或其答案进入训练语料，造成伪高分。
+> 3. **数据污染** 基准测评题目或其答案进入训练语料，造成伪高分。
 > 4. **构念漂移（Construct Slippage）** 内部变量被贴上与其实际追踪功能（如仅追踪全局难度）不符的心理标签。
-> 5. **生态失真（Ecological Invalidity）** 训练环境严重偏离人类有限暴露与含噪反馈的真实学习条件。[[Argument_Wang_2026_EPR|(Wang et al., 2026)]]
+> 5. **生态失真** 训练环境严重偏离人类有限暴露与含噪反馈的真实学习条件。[[Argument_Wang_2026_EPR|(Wang et al., 2026)]]
 
 ---
 
 > [!dev-timeline] 概念演变
-> - **1950s–1990s — 早期可执行理论与符号架构** 通用问题求解器（General Problem Solver, GPS）、认知架构如 ACT-R 与 Soar，以及 Rumelhart and McClelland (1985) 的早期联结主义过去时态习得网络，确立了通过可运行程序检验认知假设的传统。
+> - **1950s–1990s — 早期可执行理论与符号架构** 通用问题求解器（General Problem Solver, GPS）、认知架构如自适应控制思维-理性架构（Adaptive Control of Thought—Rational, ACT-R）与 Soar，以及 Rumelhart and McClelland (1985) 的早期联结主义过去时态习得网络，确立了通过可运行程序检验认知假设的传统。
 > - **2010s–2020s — 现代学习型 AI 的规模扩展** 深度神经网络、[[Reinforcement Learning|强化学习]][[AI Agent in Education|智能体]]与大语言模型（Large Language Models, LLMs）使模型能够从自然语言与多模态交互中学习并实现跨任务迁移，同时加剧了黑箱不透明性与捷径学习风险。
 > - **2026 — 教育心理学八项效度标准整合** [[Argument_Wang_2026_EPR|Wang et al. (2026)]] 系统提出将 AI 认知模型从单纯的工程预测工具界定为受八项效度标准约束的理论工具，并构建跨模型家族的机制评估管线。
 
