@@ -13030,6 +13030,7 @@
         "wiki/arguments/journal-articles/Discourse Studies in the Cultural Politics of Education/Argument_McKnight_2020_Discourse.md",
         "wiki/arguments/journal-articles/Educational Research/Argument_Brown_2017_EducRes.md",
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Higgins_2016_IJRME.md",
+        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Peng_Wu_2026_JHE.md",
         "wiki/arguments/journal-articles/Leadership and Policy in Schools/Argument_Brown_Greany_2018_LPS.md",
         "wiki/arguments/journal-articles/Review of Education/Argument_Kelly_2025_ROE.md",
         "wiki/arguments/journal-articles/Studies in Philosophy and Education/Argument_Biesta_2010_SPE.md",
@@ -13104,6 +13105,14 @@
         "wiki/concepts/instruction-pedagogy/Reform Pedagogy.md"
       ],
       "title": "The Rediscovery of Teaching"
+    },
+    "Biesta, 2024": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Peng_Wu_2026_JHE.md"
+      ],
+      "title": "Philosophy and the Misunderstanding of Education"
     },
     "Biggart, 2013": {
       "datasets": [
@@ -17316,7 +17325,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Peng_Wu_2026_JHE.md"
       ],
-      "title": ""
+      "title": "Research Linking Teacher Behavior to Student Achievement: Potential Implications for Instruction of Chapter 1 Students"
     },
     "Brosius et al., 2022": {
       "doi": "",
@@ -46613,6 +46622,7 @@
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch17.md",
         "wiki/arguments/journal-articles/International Journal of Research & Method in Education/Argument_Higgins_2016_IJRME.md",
         "wiki/arguments/journal-articles/Journal of Formative Design in Learning/Argument_Handley_2021_JFDL.md",
+        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Peng_Wu_2026_JHE.md",
         "wiki/arguments/journal-articles/Review of Education/Argument_Higgins_2016_ROE.md",
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2018_Corwin.md",
         "wiki/arguments/reports-policy-documents/Argument_Hattie_Hamilton_2020_AsGoodAsGold.md",
@@ -50115,6 +50125,14 @@
       "seen_in": [],
       "title": "An intelligent interface for learning content  Combining an open learner model and social comparison to support self-regulated learning and engagement"
     },
+    "Guerrero-Sosa et al., 2025": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Peng_Wu_2026_JHE.md"
+      ],
+      "title": "A Comprehensive Review of Multimodal Analysis in Education"
+    },
     "Guerriero & Révai, 2017": {
       "doi": "",
       "isbn": "",
@@ -53561,6 +53579,14 @@
       "seen_in": [],
       "title": "Learning strategies: A synthesis and conceptual model"
     },
+    "Hattie & Hamilton, 2019": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Peng_Wu_2026_JHE.md"
+      ],
+      "title": "Education Cargo Cults Must Die"
+    },
     "Hattie & Hamilton, 2020": {
       "doi": "",
       "isbn": "",
@@ -54002,6 +54028,14 @@
       "isbn": "",
       "seen_in": [],
       "title": "The synergetic effect of learning styles on the interaction between virtual environments and the enhancement of spatial thinking"
+    },
+    "Hauser, 2025": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Peng_Wu_2026_JHE.md"
+      ],
+      "title": "Expertisierung von Schulleitenden zur Unterrichtsentwicklung"
     },
     "Hausknecht et al., 2007": {
       "datasets": [
@@ -61705,6 +61739,14 @@
       "isbn": "9780415623254",
       "seen_in": [],
       "title": "Pierre Bourdieu"
+    },
+    "Jenkins, 2016": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Peng_Wu_2026_JHE.md"
+      ],
+      "title": "Optimize Your School: It's All About the Strategy"
     },
     "Jenner, 2022": {
       "datasets": [
@@ -102766,6 +102808,14 @@
       ],
       "title": ""
     },
+    "Rawls, 1993": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Peng_Wu_2026_JHE.md"
+      ],
+      "title": "Political Liberalism"
+    },
     "Rawls, 2005": {
       "doi": "",
       "isbn": "",
@@ -107996,6 +108046,14 @@
         "wiki/arguments/reports-policy-documents/Argument_Steiner-Khamsi_2024_UNESCO.md"
       ],
       "title": ""
+    },
+    "Rutter, 1979": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Peng_Wu_2026_JHE.md"
+      ],
+      "title": "Fifteen Thousand Hours: Secondary Schools and Their Effects on Children"
     },
     "Ryan & Deci, 2000": {
       "doi": "",
@@ -116497,7 +116555,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md"
+        "wiki/arguments/books/Heggart_Kolber_2022_Springer/Argument_Lilley_2022_TeacherExpertise.md",
+        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Peng_Wu_2026_JHE.md"
       ],
       "title": "John Hattie is wrong?"
     },
@@ -120274,6 +120333,14 @@
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
       ],
       "title": "Case Studies of Eight Texas Schools Implementing International Baccalaureate Programs"
+    },
+    "Stipsits, 2025": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Peng_Wu_2026_JHE.md"
+      ],
+      "title": "Datengestützte Unterrichtsentwicklung im Kontext von kollegialen Reflexionsprozessen"
     },
     "Stockard et al., 2018": {
       "doi": "",
@@ -129925,6 +129992,14 @@
       ],
       "title": ""
     },
+    "Viteritti, 2025": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Peng_Wu_2026_JHE.md"
+      ],
+      "title": "Radical Dreamers: Race, Choice, and the Failure of American Education"
+    },
     "Vitta & Al-Hoorie, 2020": {
       "datasets": [
         "metax:S1999"
@@ -139087,6 +139162,14 @@
       ],
       "title": "Auf die Qualität des Unterrichts kommt es an"
     },
+    "Zierer, 2014": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Peng_Wu_2026_JHE.md"
+      ],
+      "title": "Haltung ist wichtiger als Struktur: Über erziehungswissenschaftliche Irrwege und den Menschen als Ausweg"
+    },
     "Zierer, 2021": {
       "datasets": [
         "metax:S0640"
@@ -140252,7 +140335,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/International and Comparative Education/Argument_Wu_2026_ICE.md"
+        "wiki/arguments/journal-articles/International and Comparative Education/Argument_Wu_2026_ICE.md",
+        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Peng_Wu_2026_JHE.md"
       ],
       "title": "循证教育决策如何有效？——基于对日本经验与教训的分析"
     },
@@ -140389,7 +140473,8 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/International and Comparative Education/Argument_Wu_2026_ICE.md"
+        "wiki/arguments/journal-articles/International and Comparative Education/Argument_Wu_2026_ICE.md",
+        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Peng_Wu_2026_JHE.md"
       ],
       "title": "哪些因素对学业成就的影响最大——基于对“哈蒂排名”和PISA-TALIS的分析"
     },
@@ -140416,6 +140501,14 @@
         "wiki/concepts/educational-philosophy/Subjectivism.md"
       ],
       "title": ""
+    },
+    "伯恩斯和盖平运, 2025": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Peng_Wu_2026_JHE.md"
+      ],
+      "title": "教育循证的政策与实践演变:一个国际的视角"
     },
     "伯格, 1982": {
       "doi": "",
@@ -140915,6 +141008,30 @@
       ],
       "title": "Visible Learning for Teachers: Maximizing Impact on Learning"
     },
+    "哈蒂, 2015": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Peng_Wu_2026_JHE.md"
+      ],
+      "title": "可见的学习:对800多项关于学业成就的元分析的综合报告"
+    },
+    "哈蒂, 2023a": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Peng_Wu_2026_JHE.md"
+      ],
+      "title": "教师的专业成长与评价性思考:专业主义如何影响和改变教育"
+    },
+    "哈蒂, 2023b": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Peng_Wu_2026_JHE.md"
+      ],
+      "title": "透视可见的学习"
+    },
     "哈蒂与耶茨, 2013": {
       "doi": "",
       "isbn": "",
@@ -140938,6 +141055,38 @@
         "wiki/arguments/journal-articles/Education Sciences/Argument_Larsen_2019_EducSci.md"
       ],
       "title": ""
+    },
+    "哈蒂和拉森, 2024": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Peng_Wu_2026_JHE.md"
+      ],
+      "title": "教育的目的:“可见的学习”对话录"
+    },
+    "哈蒂和齐雷尔, 2022": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Peng_Wu_2026_JHE.md"
+      ],
+      "title": "可见的学习:十个教师心智框架"
+    },
+    "哈蒂等, 2018": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Peng_Wu_2026_JHE.md"
+      ],
+      "title": "可见的学习在行动"
+    },
+    "哈蒂等, 2023": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Peng_Wu_2026_JHE.md"
+      ],
+      "title": "好的教学是设计出来的:一套详细、先进、实用的卓越课堂设计和实施方案"
     },
     "哈贝马斯, 1972": {
       "doi": "",
@@ -141124,6 +141273,14 @@
       ],
       "title": ""
     },
+    "安桂清, 2025": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Peng_Wu_2026_JHE.md"
+      ],
+      "title": "超越可见的教学:教学的本质与专家型教师的成长———兼评OECD《解锁高质量教学》报告"
+    },
     "官方与改革派, 2016": {
       "doi": "",
       "isbn": "",
@@ -141249,6 +141406,14 @@
         "wiki/theories/comparative-education/Globalization from Below.md"
       ],
       "title": ""
+    },
+    "布雷钦卡, 2008": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Peng_Wu_2026_JHE.md"
+      ],
+      "title": "教育目的、教育手段和教育成功———教育科学体系引论"
     },
     "布鲁姆, 1987": {
       "doi": "",
@@ -141431,13 +141596,38 @@
       ],
       "title": "生命、实践和教育学学科身份的寻求：“教化”的历史考察"
     },
+    "彭正梅, 2023": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Peng_Wu_2026_JHE.md"
+      ],
+      "title": "迈向民主的教化:杜威对德国教化传统的批判及重建"
+    },
     "彭正梅等, 2019": {
       "doi": "",
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Peng_Wu_2026_JHE.md",
         "wiki/arguments/journal-articles/Open Education Research/Argument_Wu_2021_OER.md"
       ],
       "title": "如何培养高阶能力——哈蒂“可见的学习”的视角"
+    },
+    "彭正梅等, 2020": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Peng_Wu_2026_JHE.md"
+      ],
+      "title": "如何提升课堂的思维品质:迈向论证式教学"
+    },
+    "彭正梅等, 2022": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Peng_Wu_2026_JHE.md"
+      ],
+      "title": "卓越教师的10个心智框架:《可见的学习》与《学记》的比较"
     },
     "彭正梅等, 2024": {
       "doi": "",
@@ -141446,6 +141636,14 @@
         "wiki/arguments/journal-articles/International and Comparative Education/Argument_Wu_2026_ICE.md"
       ],
       "title": "迈向共同的“世界文学”：论启蒙与文化辩证中的中国比较教育新使命"
+    },
+    "彭正梅等, 2026": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Peng_Wu_2026_JHE.md"
+      ],
+      "title": "迈向天下教育学:对德国普通教育学现象的共同考察及中国回应"
     },
     "彻底关停, 2012": {
       "doi": "",
@@ -142172,6 +142370,14 @@
       ],
       "title": ""
     },
+    "梁荣华和贾瑞棋, 2025": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Peng_Wu_2026_JHE.md"
+      ],
+      "title": "社会科学、政策与政治:对《科尔曼报告》的批判史研究"
+    },
     "樊小书, 2016": {
       "doi": "",
       "isbn": "",
@@ -142203,6 +142409,14 @@
         "wiki/theories/educational-policy-reform/Policy Instrumentation Theory.md"
       ],
       "title": ""
+    },
+    "比斯塔, 2018": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Peng_Wu_2026_JHE.md"
+      ],
+      "title": "教育的美丽风险"
     },
     "民族主义, 2022": {
       "doi": "",
@@ -142318,6 +142532,14 @@
         "wiki/theories/educational-philosophy/Phenomenology.md"
       ],
       "title": ""
+    },
+    "满莹和柳海民, 2025": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Peng_Wu_2026_JHE.md"
+      ],
+      "title": "回归教育本身:循证教育改革背景、模式与反思"
     },
     "潘昆峰和刘佳辰, 2018": {
       "doi": "",
@@ -142753,6 +142975,14 @@
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Terhart_2011_JCS.md"
       ],
       "title": ""
+    },
+    "胡嘉康等, 2025": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Peng_Wu_2026_JHE.md"
+      ],
+      "title": "项目教学与学科教学何以调和? ———基于德国项目教学的历程梳理、特征提炼与经验审思"
     },
     "胡塞尔, 1913": {
       "doi": "",
@@ -143294,6 +143524,14 @@
         "wiki/persons/china/Tao Xingzhi.md"
       ],
       "title": ""
+    },
+    "雷云和文香兰, 2025": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Peng_Wu_2026_JHE.md"
+      ],
+      "title": "走出教育实证的困境———一种悬置事实、分析本质的教育现象学视角"
     },
     "雷尼, 1959": {
       "doi": "",
