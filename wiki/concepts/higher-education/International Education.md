@@ -5,9 +5,9 @@ aliases:
 summary: "跨越单一国家教育边界组织人员、共同生活、课程、评价与资格承认的教育实践和制度。既包含以跨文化理解为目的的教育计划，也包含全球化推动的流动市场扩张，以及当代发展型国家依托地缘战略资助推进南南合作的新型治理形态。"
 type: concept
 domain: "higher-education"
-related_count: 78
-related_level: 7
-related_stars: "💎💎⭐"
+related_count: 80
+related_level: 8
+related_stars: "💎💎⭐⭐"
 related_color: "#ddd6fe"
 tags:
   - concept/higher-education
@@ -21,9 +21,8 @@ related_concepts:
   - "[[International Branch Campus]]"
   - "[[Transnational Education]]"
   - "[[International Baccalaureate]]"
+  - "[[Internationalism]]"
   - "[[Study Abroad]]"
-  - "[[Education Internationalization]]"
-  - "[[Global Education]]"
   - "[[Internationalization of Higher Education]]"
   - "[[Global Universities Rankings]]"
   - "[[Praxis]]"
@@ -45,8 +44,8 @@ related_concepts:
   - "[[Sino-Foreign Cooperation in Running Schools]]"
   - "[[Geopolitics]]"
   - "[[Innovation Ecosystem]]"
+  - "[[Champ]]"
   - "[[Nationalism]]"
-  - "[[Internationalism]]"
   - "[[Globalism]]"
   - "[[Cosmopolitanism]]"
   - "[[Boarding Schools]]"
@@ -55,6 +54,8 @@ related_concepts:
   - "[[Quick and Dirty Evaluation]]"
   - "[[Quasi-market]]"
   - "[[Philosophical Aesthetics]]"
+  - "[[Education Internationalization]]"
+  - "[[Global Education]]"
   - "[[Alienation]]"
 related_theories:
   - "[[Developmental State]]"
@@ -87,6 +88,7 @@ related_arguments:
   - "[[Argument_Peterson_1987_OpenCourt_Ch02]]"
   - "[[Argument_Slethaug_2010_InternationalEducation]]"
   - "[[Argument_Woo_2023_HEP]]"
+  - "[[Argument_Chiu_2012_JCST]]"
   - "[[Argument_Peterson_1987_OpenCourt_Ch03]]"
   - "[[Argument_Peterson_1987_OpenCourt]]"
   - "[[Argument_Peterson_1987_OpenCourt_Ch08]]"
@@ -116,7 +118,7 @@ updated: 2026-12-14
 > - **边界** 仅有外国学生、英语教学、海外校址或全球排名，不足以自动证明教育具有跨文化理解和制度去国家化；需要继续检验课程来源、互动方式、权力结构与资格承认。
 
 > [!citation-card] [[Founding of the International Baccalaureate|国际文凭创立]]的实践必要性
-> [[International Baccalaureate|国际文凭]]的创立已经不再只是国际主义理念，而成为一种实践必要。[[Argument_Peterson_1987_OpenCourt_Ch02|(Peterson, 1987, p. 17)]]
+> [[International Baccalaureate|国际文凭]]的创立已经不再只是[[Internationalism|国际主义]]理念，而成为一种实践必要。[[Argument_Peterson_1987_OpenCourt_Ch02|(Peterson, 1987, p. 17)]]
 >
 > *The creation of an international baccalaureate had ceased to be solely an internationalist idea and became a practical necessity.*
 
@@ -124,7 +126,7 @@ updated: 2026-12-14
 > - 不等于跨境流动，[[Study Abroad|留学]]和教师交换是国际教育的组成部分，但概念还包括课程、共同生活、评价和资格承认。
 > - 不等于无国家性，国际项目仍依赖政府批准、大学录取和国家课程传统，也可能继续携带特定文化或语言的权力，甚至服务于国家地缘利益。
 > - 不等于国际主义口号，对和平、开放或世界公民的宣言，只有进入学校生活和制度安排后才成为可观察的国际教育实践。
-> - 区别于[[Education Internationalization|教育国际化]]与[[Global Education|全球教育]]：教育国际化指达成国际素养目标的中性过程与活动，国际教育则包含背后的意识形态目的；全球教育以跨国界全球议题为分析中心，传统国际教育以民族国家间交流为重心。[[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]
+> - 区别于教育国际化与全球教育：教育国际化指达成国际素养目标的中性过程与活动，国际教育则包含背后的意识形态目的；全球教育以跨国界全球议题为分析中心，传统国际教育以民族国家间交流为重心。[[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]
 
 ---
 
@@ -209,10 +211,10 @@ updated: 2026-12-14
 ---
 
 > [!concept-proposition] 命题六｜相同的教育国际化过程背后受四大意识形态目的支配与交错调配
-> **批判课程与意识形态分析维度** 剥离作为中性手段的教育国际化活动与背后的深层价值目的，揭示国际教育成为多元权力与意识形态角逐的场域。
+> **批判课程与意识形态分析维度** 剥离作为中性手段的教育国际化活动与背后的深层价值目的，揭示国际教育成为多元权力与意识形态角逐的[[Champ|场域]]。
 
 > [!claim] [[Argument_Chiu_2012_JCST|邱玉蟾 (2012)]]
-> **四大意识形态的坐标分野与调色盘组合** 邱玉蟾综整批判视角的国际教育研究，区分作为中性过程的[[Education Internationalization|教育国际化]]与承载目的的国际教育，提出[[International Education Ideology Framework|国际教育意识形态坐标架构]]。在“国家中心主义—非国家中心主义”与“差异—趋同”双轴下，国际教育同时受[[Nationalism|民族主义]]（强化国家意识与利益）、[[Internationalism|国际主义]]（促进世界秩序与和平福祉，但正由理想转向市场务实）、[[Globalism|全球主义]]（服务经济竞争与市场化趋同）和[[Cosmopolitanism|世界主义]]（尊重文化差异与全球伦理）支配；不同政府、机构与教育者在不同情境下会调配出各异的意识形态组合。[[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]
+> **四大意识形态的坐标分野与调色盘组合** 邱玉蟾综整批判视角的国际教育研究，区分作为中性过程的教育国际化与承载目的的国际教育，提出[[International Education Ideology Framework|国际教育意识形态坐标架构]]。在“国家中心主义—非国家中心主义”与“差异—趋同”双轴下，国际教育同时受[[Nationalism|民族主义]]（强化国家意识与利益）、[[Internationalism|国际主义]]（促进世界秩序与和平福祉，但正由理想转向市场务实）、[[Globalism|全球主义]]（服务经济竞争与市场化趋同）和[[Cosmopolitanism|世界主义]]（尊重文化差异与全球伦理）支配；不同政府、机构与教育者在不同情境下会调配出各异的意识形态组合。[[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]
 
 ---
 

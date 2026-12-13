@@ -241,6 +241,11 @@
   },
   "active": "84530f8744b308a7",
   "lastOpenFiles": [
+    "sources/Chiu_2012_JCST/figures/Chiu_2012_JCST_Fig4_International_Education_Ideology_Framework.jpg",
+    "sources/Chiu_2012_JCST/figures/Chiu_2012_JCST_Fig3_Four_Ideologies_and_International_Education.jpg",
+    "sources/Chiu_2012_JCST/figures/Chiu_2012_JCST_Fig2_Education_Internationalization_Coordinate_Chart.jpg",
+    "sources/Chiu_2012_JCST/figures/Chiu_2012_JCST_Fig1_Internationalization_and_International_Education.jpg",
+    "raw/世界精神的马背：为什么国际文凭课程会在美国引发争议_彭正梅.pdf",
     "sources/Chiu_2012_JCST/figures",
     "sources/Chiu_2012_JCST/Chiu_2012_JCST.pdf",
     "sources/Chiu_2012_JCST/Chiu_2012_JCST.md",
@@ -253,13 +258,11 @@
     "output/related-updates/Argument_Peng_Wu_2026_JHE-eb9234ba/batch-024/result.json",
     "output/related-updates/Argument_Peng_Wu_2026_JHE-eb9234ba/batch-023/result.json",
     "output/论文修改/张玉娴 知识论作为元课程：AI时代课程重构的一种设想（修改稿）.md",
-    "output/related-updates/Argument_Peng_Wu_2026_JHE-eb9234ba/batch-022/result.json",
     "wiki/concepts/comparative-education/Education Internationalization.md",
     "wiki/concepts/comparative-education/Global Education.md",
     "wiki/concepts/comparative-education/Internationalism.md",
     "wiki/concepts/comparative-education/Globalism.md",
     "wiki/theories/comparative-education/International Education Ideology Framework.md",
-    "output/related-updates/Argument_Peng_Wu_2026_JHE-eb9234ba/batch-021/result.json",
     "output/related-updates/Argument_Peng_Wu_2026_JHE-v2/batch-025/prompt.md",
     "output/related-updates/Argument_Peng_Wu_2026_JHE-v2/batch-028/prompt.md",
     "output/related-updates/Argument_Peng_Wu_2026_JHE-v2/batch-027/prompt.md",
@@ -284,9 +287,6 @@
     "sources/Peng_2015_RED/figures/Peng_2015_RED_Fig1_Effect_Sizes_138_Factors.jpg",
     "sources/Wu_2021_OER/figures/Wu_2021_OER_Fig7_Feedback_Program_Design.jpg",
     "sources/Wu_2021_OER/figures/Wu_2021_OER_Fig6_Timing_Structure_Strategies.jpg",
-    "sources/Wu_2021_OER/figures/Wu_2021_OER_Fig5_Comprehensive_Feedback_Framework.jpg",
-    "sources/Wu_2021_OER/figures/Wu_2021_OER_Fig4_Hattie_Feedback_Model.jpg",
-    "sources/Wu_2021_OER/figures/Wu_2021_OER_Fig3_3P_Feedback_Model.jpg",
     "未命名.canvas"
   ]
 }

@@ -1200,14 +1200,12 @@
     "Apple (1990)": "Apple, 1990",
     "Apple (1993)": "Apple, 1993",
     "Apple (1996)": "Apple, 1996",
-    "Apple (2000)": "Apple, 2000",
     "Apple (2006)": "Apple, 2006",
     "Apple, 1982": "Apple, 1982",
     "Apple, 1986": "Apple, 1986",
     "Apple, 1990": "Apple, 1990",
     "Apple, 1993": "Apple, 1993",
     "Apple, 1996": "Apple, 1996",
-    "Apple, 2000": "Apple, 2000",
     "Apple, 2006": "Apple, 2006",
     "Applebaum (2022)": "Applebaum, 2022",
     "Applebaum, 2022": "Applebaum, 2022",
@@ -5835,8 +5833,6 @@
     "Coffey et al., 1996": "Coffey et al., 1996",
     "Coffield & Williamson (2011)": "Coffield & Williamson, 2011",
     "Coffield & Williamson, 2011": "Coffield & Williamson, 2011",
-    "Coffield (2000)": "Coffield, 2000",
-    "Coffield, 2000": "Coffield, 2000",
     "Cogan et al. (2001)": "Cogan et al., 2001",
     "Cogan et al., 2001": "Cogan et al., 2001",
     "Cognition Education (2020)": "Cognition Education, 2020",
@@ -6266,6 +6262,8 @@
     "Coughlan et al., 2009": "Coughlan et al., 2009",
     "Coughlin (2011)": "Coughlin, 2011",
     "Coughlin, 2011": "Coughlin, 2011",
+    "Coulby & Zambeta (2005)": "Coulby & Zambeta, 2005",
+    "Coulby & Zambeta, 2005": "Coulby & Zambeta, 2005",
     "Couldry (2003)": "Couldry, 2003",
     "Couldry (2017)": "Couldry, 2017",
     "Couldry, 2003": "Couldry, 2003",
@@ -9610,6 +9608,8 @@
     "Frank (1989)": "Frank, 1989",
     "Frank (2020)": "Frank, 2020",
     "Frank (2023)": "Frank, 2023",
+    "Frank Coffield (2000)": "Frank Coffield, 2000",
+    "Frank Coffield, 2000": "Frank Coffield, 2000",
     "Frank Levy (1996)": "Frank Levy, 1996",
     "Frank Levy, 1996": "Frank Levy, 1996",
     "Frank Lyman (1981)": "Frank Lyman, 1981",
@@ -11951,8 +11951,6 @@
     "Hans (1958)": "Hans, 1958",
     "Hans (1959)": "Hans, 1959",
     "Hans (1964)": "Hans, 1964",
-    "Hans G. Schuetze (2006)": "Hans G. Schuetze, 2006",
-    "Hans G. Schuetze, 2006": "Hans G. Schuetze, 2006",
     "Hans Reichenbach (1956)": "Hans Reichenbach, 1956",
     "Hans Reichenbach, 1956": "Hans Reichenbach, 1956",
     "Hans, 1949": "Hans, 1949",
@@ -12343,6 +12341,8 @@
     "Hawkins, 1999": "Hawkins, 1999",
     "Hay (2011)": "Hay, 2011",
     "Hay, 2011": "Hay, 2011",
+    "Hayden (2006)": "Hayden, 2006",
+    "Hayden, 2006": "Hayden, 2006",
     "Hayek (1942)": "Hayek, 1942",
     "Hayek (1945)": "Hayek, 1945",
     "Hayek, 1942": "Hayek, 1942",
@@ -14597,6 +14597,8 @@
     "Jules et al., 2021": "Jules et al., 2021",
     "Julia Kwong (2004)": "Julia Kwong, 2004",
     "Julia Kwong, 2004": "Julia Kwong, 2004",
+    "Julia Preece (2006)": "Julia Preece, 2006",
+    "Julia Preece, 2006": "Julia Preece, 2006",
     "Julian Higgins & Simon Thompson (2002)": "Julian Higgins & Simon Thompson, 2002",
     "Julian Higgins & Simon Thompson, 2002": "Julian Higgins & Simon Thompson, 2002",
     "Julian Nida-Rümelin (2011)": "Julian Nida-Rümelin, 2011",
@@ -19354,6 +19356,8 @@
     "Meiran, 1996": "Meiran, 1996",
     "Meisels (2011)": "Meisels, 2011",
     "Meisels, 2011": "Meisels, 2011",
+    "Mejai B. M. Avoseh (2001)": "Mejai B. M. Avoseh, 2001",
+    "Mejai B. M. Avoseh, 2001": "Mejai B. M. Avoseh, 2001",
     "Mejri et al. (2024)": "Mejri et al., 2024",
     "Mejri et al., 2024": "Mejri et al., 2024",
     "Mel Rhodes (1961)": "Mel Rhodes, 1961",
@@ -20030,6 +20034,8 @@
     "Moorhouse, 1964": "Moorhouse, 1964",
     "Moosavi & Alatas (2024)": "Moosavi & Alatas, 2024",
     "Moosavi & Alatas, 2024": "Moosavi & Alatas, 2024",
+    "Moosung Lee & Tom Friedrich (2011)": "Moosung Lee & Tom Friedrich, 2011",
+    "Moosung Lee & Tom Friedrich, 2011": "Moosung Lee & Tom Friedrich, 2011",
     "Morales (2011)": "Morales, 2011",
     "Morales, 2011": "Morales, 2011",
     "Morales-Gómez & Torres (1990)": "Morales-Gómez & Torres, 1990",
@@ -23028,8 +23034,6 @@
     "Prawat, 1991": "Prawat, 1991",
     "Preckel et al. (2011)": "Preckel et al., 2011",
     "Preckel et al., 2011": "Preckel et al., 2011",
-    "Preece (2006)": "Preece, 2006",
-    "Preece, 2006": "Preece, 2006",
     "Prelipcean & Bejinaru (2016)": "Prelipcean & Bejinaru, 2016",
     "Prelipcean & Bejinaru, 2016": "Prelipcean & Bejinaru, 2016",
     "Premack & Woodruff (1978)": "Premack & Woodruff, 1978",
@@ -25272,8 +25276,10 @@
     "Scammacca et al., 2015": "Scammacca et al., 2015",
     "Scandura (2016)": "Scandura, 2016",
     "Scandura, 2016": "Scandura, 2016",
+    "Scanlon (1960)": "Scanlon, 1960",
     "Scanlon (1998)": "Scanlon, 1998",
     "Scanlon (2010)": "Scanlon, 2010",
+    "Scanlon, 1960": "Scanlon, 1960",
     "Scanlon, 1998": "Scanlon, 1998",
     "Scanlon, 2010": "Scanlon, 2010",
     "Scannell (2012)": "Scannell, 2012",
@@ -26967,6 +26973,8 @@
     "Songer et al. (2009)": "Songer et al., 2009",
     "Songer et al., 2002": "Songer et al., 2002",
     "Songer et al., 2009": "Songer et al., 2009",
+    "Sonia Nieto (2000)": "Sonia Nieto, 2000",
+    "Sonia Nieto, 2000": "Sonia Nieto, 2000",
     "Sonmark et al. (2017)": "Sonmark et al., 2017",
     "Sonmark et al., 2017": "Sonmark et al., 2017",
     "Sontag (1969)": "Sontag, 1969",
@@ -30049,7 +30057,9 @@
     "Walter Kickert (2007)": "Walter Kickert, 2007",
     "Walter Kickert, 2007": "Walter Kickert, 2007",
     "Walter Parker (2003)": "Walter Parker, 2003",
+    "Walter Parker (2008)": "Walter Parker, 2008",
     "Walter Parker, 2003": "Walter Parker, 2003",
+    "Walter Parker, 2008": "Walter Parker, 2008",
     "Walter W. Powell (1990)": "Walter W. Powell, 1990",
     "Walter W. Powell, 1990": "Walter W. Powell, 1990",
     "Waltman (2012)": "Waltman, 2012",
@@ -31491,6 +31501,8 @@
     "Yochai Benkler, 2006": "Yochai Benkler, 2006",
     "Yodchai et al. (2022)": "Yodchai et al., 2022",
     "Yodchai et al., 2022": "Yodchai et al., 2022",
+    "Yoko Yamato (2003)": "Yoko Yamato, 2003",
+    "Yoko Yamato, 2003": "Yoko Yamato, 2003",
     "Yokus & Ayçiçek (2019)": "Yokus & Ayçiçek, 2019",
     "Yokus & Ayçiçek, 2019": "Yokus & Ayçiçek, 2019",
     "Yong & Wan (2018)": "Yong & Wan, 2018",
@@ -41556,7 +41568,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/concepts/educational-philosophy/Allgemeine Pädagogik.md"
+        "wiki/concepts/educational-philosophy/Allgemeine Pädagogik.md"
       ],
       "title": ""
     },
@@ -41787,21 +41799,6 @@
       "seen_in": [
         "wiki/concepts/curriculum/Curriculum Alignment.md",
         "wiki/theories/educational-philosophy/Postmodernism.md"
-      ],
-      "title": ""
-    },
-    "Apple, 2000": {
-      "aliases": [
-        "Apple, 2000",
-        "Apple (2000)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Apple, 2000"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
       ],
       "title": ""
     },
@@ -44527,7 +44524,6 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md",
         "wiki/concepts/comparative-education/Cosmopolitanism.md"
       ],
       "title": ""
@@ -76084,21 +76080,6 @@
       ],
       "title": ""
     },
-    "Coffield, 2000": {
-      "aliases": [
-        "Coffield, 2000",
-        "Coffield (2000)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Coffield, 2000"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
-      ],
-      "title": ""
-    },
     "Cogan et al., 2001": {
       "aliases": [
         "Cogan et al., 2001",
@@ -79260,6 +79241,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Research on the Effectiveness of Direct Instruction Programs: an updated metaanalysis."
+    },
+    "Coulby & Zambeta, 2005": {
+      "aliases": [
+        "Coulby & Zambeta, 2005",
+        "Coulby & Zambeta (2005)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Coulby & Zambeta, 2005"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
+      ],
+      "title": ""
     },
     "Couldry, 2003": {
       "aliases": [
@@ -86803,7 +86799,7 @@
         "wiki/arguments/journal-articles/Journal of Education Policy/Argument_Grek_2009_JEdPolicy.md",
         "wiki/concepts/comparative-education/Inquisitive Mode of Governance.md",
         "wiki/concepts/educational-philosophy/Disciplina and Doctrina.md",
-        "wiki/concepts/educational-philosophy/Epoché.md",
+        "wiki/concepts/educational-philosophy/Epoché.md",
         "wiki/concepts/educational-policy-reform/Performance Indicators.md",
         "wiki/concepts/political-economy-geopolitics/Governing by Numbers.md",
         "wiki/concepts/research-methodology/Space of Equivalence.md",
@@ -98901,7 +98897,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education Review/Argument_McCormick_2012_CER.md",
-        "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md",
         "wiki/concepts/political-economy-geopolitics/Social Imaginary.md",
         "wiki/theories/political-economy-geopolitics/Cultural Political Economy.md"
       ],
@@ -103945,6 +103940,21 @@
       ],
       "title": ""
     },
+    "Frank Coffield, 2000": {
+      "aliases": [
+        "Frank Coffield, 2000",
+        "Frank Coffield (2000)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Frank Coffield, 2000"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
+      ],
+      "title": ""
+    },
     "Frank Levy, 1996": {
       "aliases": [
         "Frank Levy, 1996",
@@ -105197,7 +105207,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/concepts/educational-philosophy/Epoché.md"
+        "wiki/concepts/educational-philosophy/Epoché.md"
       ],
       "title": ""
     },
@@ -107247,7 +107257,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/concepts/educational-philosophy/Epoché.md"
+        "wiki/concepts/educational-philosophy/Epoché.md"
       ],
       "title": ""
     },
@@ -118370,6 +118380,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md",
         "wiki/concepts/comparative-education/Globalism.md"
       ],
       "title": ""
@@ -121208,21 +121219,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/facts/finland/Framework Curriculum 1994.md"
-      ],
-      "title": ""
-    },
-    "Hans G. Schuetze, 2006": {
-      "aliases": [
-        "Hans G. Schuetze, 2006",
-        "Hans G. Schuetze (2006)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Hans G. Schuetze, 2006"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
       ],
       "title": ""
     },
@@ -124327,6 +124323,21 @@
       ],
       "title": ""
     },
+    "Hayden, 2006": {
+      "aliases": [
+        "Hayden, 2006",
+        "Hayden (2006)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Hayden, 2006"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
+      ],
+      "title": ""
+    },
     "Hayek, 1942": {
       "aliases": [
         "Hayek, 1942",
@@ -125325,7 +125336,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/concepts/educational-philosophy/Epoché.md"
+        "wiki/concepts/educational-philosophy/Epoché.md"
       ],
       "title": ""
     },
@@ -132705,7 +132716,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/concepts/educational-philosophy/Epoché.md",
+        "wiki/concepts/educational-philosophy/Epoché.md",
         "wiki/theories/educational-philosophy/Phenomenology.md"
       ],
       "title": ""
@@ -132721,7 +132732,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/persons/sweden/Torsten Husén.md"
+        "wiki/persons/sweden/Torsten Husén.md"
       ],
       "title": ""
     },
@@ -132738,7 +132749,7 @@
       "seen_in": [
         "wiki/arguments/books/Cowen(Ed.)_2009_Springer/Argument_Mattheou_2009_ScientificParadigm.md",
         "wiki/concepts/comparative-education/Comparative Educations.md",
-        "wiki/persons/sweden/Torsten Husén.md",
+        "wiki/persons/sweden/Torsten Husén.md",
         "wiki/theories/political-economy-geopolitics/Human Capital Theory.md"
       ],
       "title": ""
@@ -133159,7 +133170,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/persons/sweden/Torsten Husén.md"
+        "wiki/persons/sweden/Torsten Husén.md"
       ],
       "title": ""
     },
@@ -138578,6 +138589,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md",
         "wiki/theories/comparative-education/International Education Ideology Framework.md"
       ],
       "title": ""
@@ -140778,6 +140790,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/facts/china/Schools for Migrant Children.md"
+      ],
+      "title": ""
+    },
+    "Julia Preece, 2006": {
+      "aliases": [
+        "Julia Preece, 2006",
+        "Julia Preece (2006)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Julia Preece, 2006"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
       ],
       "title": ""
     },
@@ -157581,7 +157608,6 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md",
         "wiki/concepts/comparative-education/Cosmopolitanism.md"
       ],
       "title": ""
@@ -168395,6 +168421,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md",
         "wiki/concepts/comparative-education/Globalism.md",
         "wiki/theories/comparative-education/International Education Ideology Framework.md"
       ],
@@ -172003,6 +172030,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md",
         "wiki/concepts/comparative-education/Internationalism.md"
       ],
       "title": ""
@@ -175460,6 +175488,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/curriculum/College and Career Readiness.md"
+      ],
+      "title": ""
+    },
+    "Mejai B. M. Avoseh, 2001": {
+      "aliases": [
+        "Mejai B. M. Avoseh, 2001",
+        "Mejai B. M. Avoseh (2001)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Mejai B. M. Avoseh, 2001"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
       ],
       "title": ""
     },
@@ -180448,6 +180491,21 @@
       ],
       "title": "The intellectual biography of Syed Farid Alatas: Hegemonic orientations, epistemic decolonisation and the School of Autonomous Knowledge"
     },
+    "Moosung Lee & Tom Friedrich, 2011": {
+      "aliases": [
+        "Moosung Lee & Tom Friedrich, 2011",
+        "Moosung Lee & Tom Friedrich (2011)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Moosung Lee & Tom Friedrich, 2011"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
+      ],
+      "title": ""
+    },
     "Morales, 2011": {
       "aliases": [
         "Morales, 2011",
@@ -182122,7 +182180,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Creswell_2022_SAGE/Argument_Creswell_2022_SAGE.md",
-        "wiki/concepts/educational-philosophy/Epoché.md",
+        "wiki/concepts/educational-philosophy/Epoché.md",
         "wiki/concepts/research-methodology/Central Question.md",
         "wiki/methods/qualitative/Analytic Framework.md"
       ],
@@ -199264,7 +199322,6 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md",
         "wiki/theories/comparative-education/International Education Ideology Framework.md"
       ],
       "title": ""
@@ -202710,21 +202767,6 @@
       "isbn": "",
       "seen_in": [],
       "title": "Chronotype, cognitive abilities, and academic achievement: A meta-analytic investigation"
-    },
-    "Preece, 2006": {
-      "aliases": [
-        "Preece, 2006",
-        "Preece (2006)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Preece, 2006"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
-      ],
-      "title": ""
     },
     "Prelipcean & Bejinaru, 2016": {
       "aliases": [
@@ -219315,6 +219357,21 @@
       ],
       "title": ""
     },
+    "Scanlon, 1960": {
+      "aliases": [
+        "Scanlon, 1960",
+        "Scanlon (1960)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Scanlon, 1960"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
+      ],
+      "title": ""
+    },
     "Scanlon, 1998": {
       "aliases": [
         "Scanlon, 1998",
@@ -221770,6 +221827,7 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md",
         "wiki/concepts/comparative-education/Globalism.md"
       ],
       "title": ""
@@ -222147,7 +222205,7 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/concepts/educational-philosophy/Epoché.md",
+        "wiki/concepts/educational-philosophy/Epoché.md",
         "wiki/concepts/research-methodology/Reflexivity.md",
         "wiki/concepts/sociology-of-education/Indexicality.md",
         "wiki/theories/educational-philosophy/Phenomenology.md"
@@ -231759,6 +231817,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/instruction-pedagogy/Inquiry-Based Learning.md"
+      ],
+      "title": ""
+    },
+    "Sonia Nieto, 2000": {
+      "aliases": [
+        "Sonia Nieto, 2000",
+        "Sonia Nieto (2000)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Sonia Nieto, 2000"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
       ],
       "title": ""
     },
@@ -254258,6 +254331,21 @@
       ],
       "title": ""
     },
+    "Walter Parker, 2008": {
+      "aliases": [
+        "Walter Parker, 2008",
+        "Walter Parker (2008)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Walter Parker, 2008"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
+      ],
+      "title": ""
+    },
     "Walter W. Powell, 1990": {
       "aliases": [
         "Walter W. Powell, 1990",
@@ -255190,7 +255278,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01.md",
-        "wiki/concepts/educational-philosophy/Epoché.md",
+        "wiki/concepts/educational-philosophy/Epoché.md",
         "wiki/persons/denmark/Søren Kierkegaard.md",
         "wiki/persons/germany/Edmund Husserl.md"
       ],
@@ -264681,6 +264769,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/competency-and-assessment/Creative Self-Efficacy.md"
+      ],
+      "title": ""
+    },
+    "Yoko Yamato, 2003": {
+      "aliases": [
+        "Yoko Yamato, 2003",
+        "Yoko Yamato (2003)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Yoko Yamato, 2003"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
       ],
       "title": ""
     },

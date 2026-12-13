@@ -7,7 +7,7 @@ aliases:
 summary: "主张政治单位与民族文化单位保持一致、将民族确立为至高政治忠诚与集体认同基石的意识形态与文化人造物。学术史呈现出原初主义、现代主义与族群象征主义的多重论争：欧内斯特·格尔纳视其为工业化对均质文化的功能性需求，本尼迪克特·安德森将其确立为依托印刷资本主义生成的想象政治共同体与模块化文化模型，艾瑞克·霍布斯鲍姆则揭示其作为统治精英发明传统以维系社会整合的制度技术。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 63
+related_count: 68
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -36,6 +36,10 @@ related_concepts:
   - "[[Print-Language]]"
   - "[[Geopolitics]]"
   - "[[International Education]]"
+  - "[[Competitiveness]]"
+  - "[[Soft Power]]"
+  - "[[Discourse]]"
+  - "[[Foreign Languages]]"
   - "[[International Baccalaureate]]"
   - "[[Administrative Pilgrimage]]"
   - "[[Creole Nationalism]]"
@@ -71,19 +75,20 @@ related_instruments: []
 related_persons:
   - "[[Ernest Gellner]]"
   - "[[Eric Hobsbawm]]"
+  - "[[Karl Marx]]"
   - "[[Tom Nairn]]"
   - "[[Benedict Anderson]]"
   - "[[Hugh Seton-Watson]]"
   - "[[Ernest Renan]]"
 related_facts:
   - "[[Fulbright Program]]"
-  - "[[Race to the Top]]"
   - "[[1978-1979 Indochina Armed Conflicts]]"
 related_arguments:
   - "[[Argument_Anderson_2016_Verso_Ch01]]"
   - "[[Argument_Anderson_2016_Verso_Ch02]]"
   - "[[Argument_Anderson_2016_Verso_Ch03]]"
   - "[[Argument_Anderson_2016_Verso_Ch05]]"
+  - "[[Argument_Chiu_2012_JCST]]"
   - "[[Argument_Anderson_2016_Verso_Ch04]]"
   - "[[Argument_Anderson_2016_Verso_Ch06]]"
   - "[[Argument_Anderson_2016_Verso_Ch07]]"
@@ -163,18 +168,18 @@ updated: 2026-12-14
 > **[[Geopolitics|地缘政治]]与本体自主性** 强调民族范畴具备超越具体阶级利益与特定政党纲领的自主情感动力，迫使各类意识形态政权最终退守主权疆域。
 
 > [!claim] [[Eric Hobsbawm|Hobsbawm, E.]]
-> **革命运动的民族化归宿** 第二次世界大战以来的历史表明，任何成功夺取政权的马克思主义运动与革命政权，在形式与实质层面皆呈现出向民族国家形态靠拢的明确趋势，并将其合法性深植于继承自前革命时期的历史疆域之中。[[Argument_Anderson_2016_Verso_Ch01|(Anderson, 2016, p. 3)]]
+> **革命运动的民族化归宿** 第二次世界大战以来的历史表明，任何成功夺取政权的[[Karl Marx|马克思]]主义运动与革命政权，在形式与实质层面皆呈现出向民族国家形态靠拢的明确趋势，并将其合法性深植于继承自前革命时期的历史疆域之中。[[Argument_Anderson_2016_Verso_Ch01|(Anderson, 2016, p. 3)]]
 
 > [!claim] [[Tom Nairn|Nairn, T.]]
 > **资本主义不平衡地理发展的必然产物** 民族主义是全球资本主义不平衡发展带给外围社会的生存防御机制。当核心地带的冲击迫使边缘外围面临依附危机时，边缘精英不得不诉诸古代神话动员本土大众力量抗衡外部压迫，展现出双面神雅努斯般的两重面向。[[Argument_Anderson_2016_Verso_Ch01|(Anderson, 2016, pp. 3–4)]]
 
 ---
 
-> [!concept-proposition] 命题三｜全球化冲击促使民族主义借助国际教育政策与非国家组织获得强化
-> **国际教育与全球化反作用维度** 面对非国家行动体兴起与“有条件忠诚”社会对国家中心认同的挑战，主权国家反而借助国际教育政策与跨国课程机制强化国家安全、经济竞争力与文化影响力。
+> [!concept-proposition] 命题三｜全球化冲击促使民族主义借助[[International Education|国际教育]]政策与非国家组织获得强化
+> **国际教育与全球化反作用维度** 面对非国家行动体兴起与“有条件忠诚”社会对国家中心认同的挑战，主权国家反而借助国际教育政策与跨国课程机制强化国家安全、经济[[Competitiveness|竞争力]]与文化影响力。
 
 > [!claim] [[Argument_Chiu_2012_JCST|邱玉蟾 (2012)]]
-> **国际教育中的民族主义反动与跨国渗透** 综合 Parker (2008)、Trilokekar (2010)、Qi and Zhang (2008)、Spring (2004) 与 Taylor and Porath (2006) 的研究指出，民族主义在[[International Education|国际教育]]中以国家安全、爱国情操、国家利益与外交软实力为典型话语：美国将外语学习、[[Fulbright Program|富布赖特计划]]与[[Race to the Top|迈向巅峰]]方案服务于经济竞争与军事战备；加拿大以高教国际化作为海外发展援助与国际文化关系的外交软实力；日本在 1980—1990 年代课程改革中推行“先日本化再国际化”的新民族主义；新加坡将国家忠诚与多语经济规划整合进教育体制。即便在宣称超国家的非国家机构（如[[International Baccalaureate|国际文凭组织]]）中，亦因课程西方化与单一化而渗入特定国家导向的民族主义影响。[[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]
+> **国际教育中的民族主义反动与跨国渗透** 综合 Parker (2008)、Trilokekar (2010)、Qi and Zhang (2008)、Spring (2004) 与 Taylor and Porath (2006) 的研究指出，民族主义在[[International Education|国际教育]]中以国家安全、爱国情操、国家利益与外交[[Soft Power|软实力]]为典型[[Discourse|话语]]：美国将[[Foreign Languages|外语学习]]、[[Fulbright Program|富布赖特计划]]与迈向巅峰方案服务于经济竞争与军事战备；加拿大以高教国际化作为海外发展援助与国际文化关系的外交软实力；日本在 1980—1990 年代课程改革中推行“先日本化再国际化”的新民族主义；新加坡将国家忠诚与多语经济规划整合进教育体制。即便在宣称超国家的非国家机构（如[[International Baccalaureate|国际文凭组织]]）中，亦因课程西方化与单一化而渗入特定国家导向的民族主义影响。[[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]
 
 ---
 

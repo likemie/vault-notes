@@ -9,7 +9,7 @@ aliases:
 summary: "主张个体首要伦理忠诚应归于全人类共同体而非特定民族国家的规范哲学与教育思潮。在比较教育中主张超越狭隘爱国主义培育世界公民；在政治哲学与战略治理中则引发深层张力——批评者指出抽象世界主义常制造公共道德真空，弱化民主政体的防卫意志与制度凝聚力；安德森在民族主义研究中揭示其对爱国政治之爱的病理化误判，并展示启蒙普遍主义如何使早期美洲独立实践被体验为自明的全人类真理。"
 type: concept
 domain: "comparative-education"
-related_count: 42
+related_count: 46
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -36,8 +36,10 @@ related_concepts:
   - "[[Third Culture Kids]]"
   - "[[Perpetual Peace]]"
   - "[[Technological Republic]]"
-  - "[[Construct]]"
+  - "[[Neoliberalism]]"
   - "[[Globalism]]"
+  - "[[Analytical Stance]]"
+  - "[[Construct]]"
   - "[[Internationalism]]"
   - "[[International Baccalaureate]]"
   - "[[International Understanding]]"
@@ -60,6 +62,7 @@ related_persons:
   - "[[Benedict Anderson]]"
 related_facts:
   - "[[UNESCO]]"
+  - "[[Education for All]]"
   - "[[World Bank]]"
 related_arguments:
   - "[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch17]]"
@@ -67,6 +70,7 @@ related_arguments:
   - "[[Argument_Wu_2022_SFE]]"
   - "[[Argument_Anderson_2016_Verso]]"
   - "[[Argument_Anderson_2016_Verso_Ch11]]"
+  - "[[Argument_Chiu_2012_JCST]]"
   - "[[Argument_Karp_Zamiska_2025_Technological_Republic]]"
 confidence: high
 status: active
@@ -183,10 +187,10 @@ updated: 2026-12-14
 > > - **战略现实主义派（2025）** 指出缺乏可信军事硬实力支撑的普世主义只是一种奢侈信念，面对外部威权扩张时将导致文明秩序彻底崩溃。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch17|(Karp & Zamiska, 2025, p. 204)]]
 >
 > > [!axis] 全球伦理关怀 vs 国际教育援助中的西方霸权与国内民族主义抵制
-> > 围绕世界主义在国际教育中是代表尊重文化差异与生态责任的道德规范，还是在实践中被强国用作输出西方模式与新自由主义秩序的话语工具展开争议。
+> > 围绕世界主义在国际教育中是代表尊重文化差异与生态责任的道德规范，还是在实践中被强国用作输出西方模式与[[Neoliberalism|新自由主义]]秩序的话语工具展开争议。
 > >
-> > - **全球取向公民立场（Matthews & Sidhu, 2005）** 鉴于抽象全球公民缺乏行动与情感动力，改提“全球取向的公民”（globally oriented citizens），主张对地球上其他人承担道德责任，以此制衡市场全球主义的同质化与狭隘国家本位。
-> > - **后殖民与援助批判立场（Avoseh, 2001; Spring, 2004; Lee & Friedrich, 2011）** 批评世界主义常带男性中心、个人主义与精英倾向，诸如 [[UNESCO]] 全民教育（EFA）的西方典范二元设计、[[World Bank|世界银行]]借 EdInvest 等教育贷款推动受援国向新自由主义转型，令发展中国家被迫接受结构调整而强国体系反获巩固；在国内政策中，世界主义的非国家中心全球公民理念也常与民族主义公开对峙（如美国犹他州围绕 IB 公立学校补助的争议，Parker, 2008）。[[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]
+> > - **全球取向公民立场（Matthews & Sidhu, 2005）** 鉴于抽象全球公民缺乏行动与情感动力，改提“全球取向的公民”（globally oriented citizens），主张对地球上其他人承担道德责任，以此制衡[[Globalism|市场全球主义]]的同质化与狭隘国家本位。
+> > - **后殖民与援助[[Analytical Stance|批判立场]]（Avoseh, 2001; Spring, 2004; Lee & Friedrich, 2011）** 批评世界主义常带男性中心、个人主义与精英倾向，诸如 [[UNESCO]] [[Education for All|全民教育]]（EFA）的西方典范二元设计、[[World Bank|世界银行]]借 EdInvest 等教育贷款推动受援国向新自由主义转型，令发展中国家被迫接受结构调整而强国体系反获巩固；在国内政策中，世界主义的非国家中心全球公民理念也常与民族主义公开对峙（如美国犹他州围绕 IB 公立学校补助的争议，Parker, 2008）。[[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]
 
 > [!warning|limits] 适用局限
 > 世界主义[[Construct|构念]]长于规范性伦理思辨与反思狭隘沙文主义，在缺乏可信制度防卫与公共认同支撑的情境下，难以单独解释大规模政治实体的治理维系与主权防卫动员。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch17|(Karp & Zamiska, 2025, pp. 198–204)]]
