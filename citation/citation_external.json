@@ -32170,6 +32170,8 @@
     "哈蒂, 2015": "哈蒂, 2015",
     "哈蒂, 2023a": "哈蒂, 2023a",
     "哈蒂, 2023b": "哈蒂, 2023b",
+    "哈蒂与拉森 (2024)": "哈蒂与拉森, 2024",
+    "哈蒂与拉森, 2024": "哈蒂与拉森, 2024",
     "哈蒂与耶茨 (2013)": "哈蒂与耶茨, 2013",
     "哈蒂与耶茨 (2014)": "哈蒂与耶茨, 2014",
     "哈蒂与耶茨, 2013": "哈蒂与耶茨, 2013",
@@ -269226,6 +269228,21 @@
         "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Peng_Wu_2026_JHE.md"
       ],
       "title": "透视可见的学习"
+    },
+    "哈蒂与拉森, 2024": {
+      "aliases": [
+        "哈蒂与拉森, 2024",
+        "哈蒂与拉森 (2024)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "哈蒂与拉森, 2024"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/theories/educational-philosophy/Popper's Three Worlds Theory.md"
+      ],
+      "title": ""
     },
     "哈蒂与耶茨, 2013": {
       "aliases": [

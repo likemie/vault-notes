@@ -44,7 +44,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-12-13
-updated: 2026-12-13
+updated: 2026-12-14
 ---
 
 > [!person-profile] 人物档案
@@ -56,12 +56,12 @@ updated: 2026-12-13
 
 > [!work-line] 主要著作
 > - **1971 — *Von der Pädagogik zur Erziehungswissenschaft: eine Einführung in die Metatheorie der Erziehung*（Weinheim: Beltz）** 系统论证教育学知识应从规范思辨的传统教育学转向遵循实证科学标准的教育科学。
-> - **1995 — *Erziehungsziele, Erziehungsmittel, Erziehungserfolg: Beiträge zu einem System der Erziehungswissenschaft*（第3版，München/Basel: Ernst Reinhardt Verlag）** 围绕教育目的、教育手段与教育成效建构基于心理学和社会学的教育科学体系。[[Argument_Peng_2015_RED|(彭正梅, 2015)]]
+> - **1995 — *Erziehungsziele, Erziehungsmittel, Erziehungserfolg: Beiträge zu einem System der Erziehungswissenschaft*（第3版，München/Basel: Ernst Reinhardt Verlag；中译本《教育目的、教育手段和教育成功》，2008）** 围绕教育目的、教育手段与教育成效提出实在的教育科学（Realistische Erziehungswissenschaft），将教育科学划分为描述—规则、技术学与批判三项任务。[[Argument_Peng_2015_RED|(彭正梅, 2015)]]; [[Argument_Peng_Wu_2026_JHE|(彭正梅和伍绍杨, 2026, p. 99)]]
 
 ---
 
 > [!person-thesis] 主张一｜教育研究的核心在于获取因果性与技术性知识，推动教育学向教育科学转型
-> 教育学知识应当告别缺乏经验检验的思辨传统，转向符合科学标准的教育科学。教育科学研究者需要同时关注个体生物与心理成熟过程以及影响个体性格的社会因素与[[Variable|变量]]，从而在心理学与社会学的基础上对人的教育作出因果性解释，进而获得可供实践运用的技术性知识。
+> 教育学知识应当告别缺乏经验检验的思辨传统，转向符合科学标准的教育科学。教育科学研究者需要同时关注个体生物与心理成熟过程以及影响个体性格的社会因素与[[Variable|变量]]，从而在心理学与社会学的基础上对人的教育作出因果性解释，进而获得可供实践运用的技术性知识。在实在的教育科学（Realistische Erziehungswissenschaft）框架中，布雷钦卡论证教育行动以目的为前提，而行动系统的核心价值在于作为达到目的之手段的有效性，并将教育科学界定为描述—规则任务（提炼统计规律）、技术学任务（建立基于因果规律的行动规范）与批判任务（持续检验教育学说承诺）。[[Argument_Peng_Wu_2026_JHE|(彭正梅和伍绍杨, 2026, p. 99)]]
 >
 > > [!thesis-quote] [[Argument_Peng_2015_RED|彭正梅 (2015)]]转述[[Mark Bray|布雷]]钦卡教育科学纲领
 > > 波普主义的信奉者德国教育学家布雷钦卡认为，教育研究的核心是获得因果性甚至是技术性的知识，教育学知识应该从教育学转向教育科学。教育科学研究者把一只眼盯在个体的生物性和心理的成熟过程，另一只眼盯在影响个体性格的社会因素和变量之中，试图寻求从心理学和社会学来因果性地理解人的教育。[[Argument_Peng_2015_RED|(彭正梅, 2015)]]
@@ -74,6 +74,7 @@ updated: 2026-12-13
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Peng_2015_RED|彭正梅 (2015)]] — 将布雷钦卡从教育学转向教育科学的实证纲领置于教育学百年科学化脉络中，与[[Theodor Litt|特奥多尔·利特]]（Theodor Litt）的精神科学教育学展开思想史对照。
+> - [[Argument_Peng_Wu_2026_JHE|彭正梅和伍绍杨 (2026)]] — 援引布雷钦卡实在的教育科学及描述—规则、技术学与批判三项任务划分，为建构以有效性为核心的教育知识体系提供学科合法性前提（p. 99）。
 
 ---
 
