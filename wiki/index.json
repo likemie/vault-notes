@@ -5492,6 +5492,17 @@
     ]
   },
   {
+    "title": "Bayesian Epistemology",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Bayesian Epistemology.md",
+    "aliases": [
+      "贝叶斯主义知识论",
+      "贝叶斯知识论",
+      "贝叶斯主义",
+      "概率性因果观"
+    ]
+  },
+  {
     "title": "Bildung",
     "type": "concept",
     "path": "wiki/concepts/educational-philosophy/Bildung.md",
@@ -6858,6 +6869,14 @@
     "aliases": [
       "优化陷阱",
       "Optimierungsfalle"
+    ]
+  },
+  {
+    "title": "Overlapping Consensus",
+    "type": "concept",
+    "path": "wiki/concepts/educational-philosophy/Overlapping Consensus.md",
+    "aliases": [
+      "重叠共识"
     ]
   },
   {
@@ -13530,6 +13549,16 @@
     ]
   },
   {
+    "title": "Intentional Teaching",
+    "type": "concept",
+    "path": "wiki/concepts/instruction-pedagogy/Intentional Teaching.md",
+    "aliases": [
+      "刻意教学",
+      "Intentional Alignment",
+      "有意对齐"
+    ]
+  },
+  {
     "title": "Intervention Programs for ADHD",
     "type": "concept",
     "path": "wiki/concepts/instruction-pedagogy/Intervention Programs for ADHD.md",
@@ -14415,6 +14444,14 @@
     "path": "wiki/concepts/instruction-pedagogy/Visible Learning.md",
     "aliases": [
       "可见的学习"
+    ]
+  },
+  {
+    "title": "Visible Learning Model",
+    "type": "concept",
+    "path": "wiki/concepts/instruction-pedagogy/Visible Learning Model.md",
+    "aliases": [
+      "可见的学习模型"
     ]
   },
   {
@@ -23270,6 +23307,17 @@
     ]
   },
   {
+    "title": "Adaptive Expertise",
+    "type": "concept",
+    "path": "wiki/concepts/teacher-education/Adaptive Expertise.md",
+    "aliases": [
+      "适应性专家",
+      "适应性专长",
+      "Routine Expertise",
+      "常规专家"
+    ]
+  },
+  {
     "title": "Collective Teacher Efficacy",
     "type": "concept",
     "path": "wiki/concepts/teacher-education/Collective Teacher Efficacy.md",
@@ -23400,6 +23448,16 @@
       "Professional Learning Communities",
       "专业学习团队",
       "PLT"
+    ]
+  },
+  {
+    "title": "Pädagogische Haltung",
+    "type": "concept",
+    "path": "wiki/concepts/teacher-education/Pädagogische Haltung.md",
+    "aliases": [
+      "教育态度",
+      "pedagogical attitude",
+      "教育姿态"
     ]
   },
   {
