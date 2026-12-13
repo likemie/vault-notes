@@ -1183,8 +1183,10 @@
     "Appadurai (1996)": "Appadurai, 1996",
     "Appadurai, 1990": "Appadurai, 1990",
     "Appadurai, 1996": "Appadurai, 1996",
+    "Appiah (2006)": "Appiah, 2006",
     "Appiah (2016)": "Appiah, 2016",
     "Appiah (2018)": "Appiah, 2018",
+    "Appiah, 2006": "Appiah, 2006",
     "Appiah, 2016": "Appiah, 2016",
     "Appiah, 2018": "Appiah, 2018",
     "Apple & Christian-Smith (1991)": "Apple & Christian-Smith, 1991",
@@ -21678,6 +21680,8 @@
     "P. Davies, 2007": "P. Davies, 2007",
     "P. Lamb (1972)": "P. Lamb, 1972",
     "P. Lamb, 1972": "P. Lamb, 1972",
+    "P. Mayer (2008)": "P. Mayer, 2008",
+    "P. Mayer, 2008": "P. Mayer, 2008",
     "P. Smith (1996)": "P. Smith, 1996",
     "P. Smith, 1996": "P. Smith, 1996",
     "PACE (2001)": "PACE, 2001",
@@ -41379,6 +41383,21 @@
         "wiki/concepts/sociology-of-education/Kiasuism.md"
       ],
       "title": "Modernity at Large: Cultural Dimensions of Globalization"
+    },
+    "Appiah, 2006": {
+      "aliases": [
+        "Appiah, 2006",
+        "Appiah (2006)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Appiah, 2006"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/comparative-education/Cosmopolitanism.md"
+      ],
+      "title": ""
     },
     "Appiah, 2016": {
       "aliases": [
@@ -192386,6 +192405,21 @@
       ],
       "title": ""
     },
+    "P. Mayer, 2008": {
+      "aliases": [
+        "P. Mayer, 2008",
+        "P. Mayer (2008)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "P. Mayer, 2008"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/concepts/comparative-education/International Schools.md"
+      ],
+      "title": ""
+    },
     "P. Smith, 1996": {
       "aliases": [
         "P. Smith, 1996",
@@ -239020,7 +239054,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md",
+        "wiki/concepts/sociology-of-education/Cultural Hierarchy.md"
       ],
       "title": "Growing Up in Transit: The Politics of Belonging at an International School"
     },
