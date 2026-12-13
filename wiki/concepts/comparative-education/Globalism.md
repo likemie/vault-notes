@@ -62,7 +62,7 @@ updated: 2026-12-14
 ---
 
 > [!def] Globalism
-> **全球主义（Globalism）** 是赋予全球化互动过程以特定价值、方向与意义的意识形态。与作为客观跨国互动与流动过程的全球化不同，全球主义代表行动者对全球化应当如何发展的规范主张。在当代格局中，曼弗雷德·斯蒂格（Manfred B. Steger, 2009）将其划分为以自由市场和[[Neoliberalism|新自由主义]]为核心的**市场全球主义（Market Globalism）**、代表左派平等与团结诉求的**正义全球主义（Justice Globalism）**，以及代表右派宗教护卫诉求的**圣战全球主义（Jihadist Globalism）**。在[[International Education|国际教育]]领域，占主导地位的市场全球主义持有非国家中心主义与趋同取向，常以国家主权式微、教育为经济服务和改革提升[[Competitiveness|竞争力]]为核心[[Discourse|话语]]。[[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]
+> **全球主义（Globalism）** 是赋予全球化互动过程以特定价值、方向与意义的意识形态。与作为客观跨国互动与流动过程的全球化不同，全球主义代表行动者对全球化应当如何发展的规范主张。在当代格局中，曼弗雷德·斯蒂格（Manfred B. Steger）将其划分为以自由市场和[[Neoliberalism|新自由主义]]为核心的**市场全球主义（Market Globalism）**、代表左派平等与团结诉求的**正义全球主义（Justice Globalism）**，以及代表右派宗教护卫诉求的**圣战全球主义（Jihadist Globalism）**（Steger, 2009）。在[[International Education|国际教育]]领域，占主导地位的市场全球主义持有非国家中心主义与趋同取向，常以国家主权式微、教育为经济服务和改革提升[[Competitiveness|竞争力]]为核心[[Discourse|话语]]。[[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 指向将全球化进程意识形态化的价值体系，在教育实践中尤以市场全球主义将教育重塑为私有消费品和国际竞争工具为典型形态。

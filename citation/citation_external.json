@@ -1200,12 +1200,14 @@
     "Apple (1990)": "Apple, 1990",
     "Apple (1993)": "Apple, 1993",
     "Apple (1996)": "Apple, 1996",
+    "Apple (2000)": "Apple, 2000",
     "Apple (2006)": "Apple, 2006",
     "Apple, 1982": "Apple, 1982",
     "Apple, 1986": "Apple, 1986",
     "Apple, 1990": "Apple, 1990",
     "Apple, 1993": "Apple, 1993",
     "Apple, 1996": "Apple, 1996",
+    "Apple, 2000": "Apple, 2000",
     "Apple, 2006": "Apple, 2006",
     "Applebaum (2022)": "Applebaum, 2022",
     "Applebaum, 2022": "Applebaum, 2022",
@@ -5833,6 +5835,8 @@
     "Coffey et al., 1996": "Coffey et al., 1996",
     "Coffield & Williamson (2011)": "Coffield & Williamson, 2011",
     "Coffield & Williamson, 2011": "Coffield & Williamson, 2011",
+    "Coffield (2000)": "Coffield, 2000",
+    "Coffield, 2000": "Coffield, 2000",
     "Cogan et al. (2001)": "Cogan et al., 2001",
     "Cogan et al., 2001": "Cogan et al., 2001",
     "Cognition Education (2020)": "Cognition Education, 2020",
@@ -9608,8 +9612,6 @@
     "Frank (1989)": "Frank, 1989",
     "Frank (2020)": "Frank, 2020",
     "Frank (2023)": "Frank, 2023",
-    "Frank Coffield (2000)": "Frank Coffield, 2000",
-    "Frank Coffield, 2000": "Frank Coffield, 2000",
     "Frank Levy (1996)": "Frank Levy, 1996",
     "Frank Levy, 1996": "Frank Levy, 1996",
     "Frank Lyman (1981)": "Frank Lyman, 1981",
@@ -12092,8 +12094,6 @@
     "Harries, 1968": "Harries, 1968",
     "Harriet Finlay-Johnson (1912)": "Harriet Finlay-Johnson, 1912",
     "Harriet Finlay-Johnson, 1912": "Harriet Finlay-Johnson, 1912",
-    "Harriet Marshall (2006)": "Harriet Marshall, 2006",
-    "Harriet Marshall, 2006": "Harriet Marshall, 2006",
     "Harriet Zuckerman (1977)": "Harriet Zuckerman, 1977",
     "Harriet Zuckerman, 1977": "Harriet Zuckerman, 1977",
     "Harris & Cumming (2003)": "Harris & Cumming, 2003",
@@ -13623,8 +13623,6 @@
     "Ian D. Graham et al., 2006": "Ian D. Graham et al., 2006",
     "Ian Hacking (1999)": "Ian Hacking, 1999",
     "Ian Hacking, 1999": "Ian Hacking, 1999",
-    "Ian Hills (2000)": "Ian Hills, 2000",
-    "Ian Hills, 2000": "Ian Hills, 2000",
     "Ian Manners (2002)": "Ian Manners, 2002",
     "Ian Manners, 2002": "Ian Manners, 2002",
     "Ianni (1996)": "Ianni, 1996",
@@ -13957,8 +13955,6 @@
     "James R. Bartholomew, 1989": "James R. Bartholomew, 1989",
     "James Scott (1998)": "James Scott, 1998",
     "James Scott, 1998": "James Scott, 1998",
-    "James W. Guthrie (2001)": "James W. Guthrie, 2001",
-    "James W. Guthrie, 2001": "James W. Guthrie, 2001",
     "James, 1991": "James, 1991",
     "James, 1993": "James, 1993",
     "James, 2012": "James, 2012",
@@ -14071,8 +14067,6 @@
     "Jecks, 2011": "Jecks, 2011",
     "Jeff Sommers (2011)": "Jeff Sommers, 2011",
     "Jeff Sommers, 2011": "Jeff Sommers, 2011",
-    "Jeff Thompson (2004)": "Jeff Thompson, 2004",
-    "Jeff Thompson, 2004": "Jeff Thompson, 2004",
     "Jeffers (1990)": "Jeffers, 1990",
     "Jeffers, 1990": "Jeffers, 1990",
     "Jefferson & Anderson (2017)": "Jefferson & Anderson, 2017",
@@ -14293,9 +14287,7 @@
     "Joanne Yatvin, 2000": "Joanne Yatvin, 2000",
     "Joel Samoff (1990)": "Joel Samoff, 1990",
     "Joel Samoff, 1990": "Joel Samoff, 1990",
-    "Joel Spring (2004)": "Joel Spring, 2004",
     "Joel Spring (2013)": "Joel Spring, 2013",
-    "Joel Spring, 2004": "Joel Spring, 2004",
     "Joel Spring, 2013": "Joel Spring, 2013",
     "Joffe (2019)": "Joffe, 2019",
     "Joffe, 2019": "Joffe, 2019",
@@ -14358,8 +14350,6 @@
     "John Lavis et al., 2006": "John Lavis et al., 2006",
     "John Law (1992)": "John Law, 1992",
     "John Law, 1992": "John Law, 1992",
-    "John P. Myers (2010)": "John P. Myers, 2010",
-    "John P. Myers, 2010": "John P. Myers, 2010",
     "John Rawls (1988)": "John Rawls, 1988",
     "John Rawls (2005)": "John Rawls, 2005",
     "John Rawls, 1988": "John Rawls, 1988",
@@ -14597,8 +14587,6 @@
     "Jules et al., 2021": "Jules et al., 2021",
     "Julia Kwong (2004)": "Julia Kwong, 2004",
     "Julia Kwong, 2004": "Julia Kwong, 2004",
-    "Julia Preece (2006)": "Julia Preece, 2006",
-    "Julia Preece, 2006": "Julia Preece, 2006",
     "Julian Higgins & Simon Thompson (2002)": "Julian Higgins & Simon Thompson, 2002",
     "Julian Higgins & Simon Thompson, 2002": "Julian Higgins & Simon Thompson, 2002",
     "Julian Nida-Rümelin (2011)": "Julian Nida-Rümelin, 2011",
@@ -14736,6 +14724,8 @@
     "Kaldeway, 2018": "Kaldeway, 2018",
     "Kaldirim & Tavsanli (2018)": "Kaldirim & Tavsanli, 2018",
     "Kaldirim & Tavsanli, 2018": "Kaldirim & Tavsanli, 2018",
+    "Kaldor (2004)": "Kaldor, 2004",
+    "Kaldor, 2004": "Kaldor, 2004",
     "Kalechstein & Nowicki (1997)": "Kalechstein & Nowicki, 1997",
     "Kalechstein & Nowicki, 1997": "Kalechstein & Nowicki, 1997",
     "Kalemkus & Kalemkus (2022)": "Kalemkus & Kalemkus, 2022",
@@ -15026,8 +15016,6 @@
     "Kavanaugh et al., 2006": "Kavanaugh et al., 2006",
     "Kaviani (2014)": "Kaviani, 2014",
     "Kaviani, 2014": "Kaviani, 2014",
-    "Kavita Pandit (2009)": "Kavita Pandit, 2009",
-    "Kavita Pandit, 2009": "Kavita Pandit, 2009",
     "Kawabata (2021)": "Kawabata, 2021",
     "Kawabata, 2021": "Kawabata, 2021",
     "Kawther (2014)": "Kawther, 2014",
@@ -17697,8 +17685,6 @@
     "Lockton et al., 2022": "Lockton et al., 2022",
     "Loderer et al. (2020)": "Loderer et al., 2020",
     "Loderer et al., 2020": "Loderer et al., 2020",
-    "Lodewijk Van Oord (2007)": "Lodewijk Van Oord, 2007",
-    "Lodewijk Van Oord, 2007": "Lodewijk Van Oord, 2007",
     "Lodico et al. (2010)": "Lodico et al., 2010",
     "Lodico et al., 2010": "Lodico et al., 2010",
     "Loeb & Plank (2008)": "Loeb & Plank, 2008",
@@ -18383,8 +18369,6 @@
     "Manathunga, 2007": "Manathunga, 2007",
     "Mandinach & Gummer (2016)": "Mandinach & Gummer, 2016",
     "Mandinach & Gummer, 2016": "Mandinach & Gummer, 2016",
-    "Manfred B. Steger (2009)": "Manfred B. Steger, 2009",
-    "Manfred B. Steger, 2009": "Manfred B. Steger, 2009",
     "Mangan (1986)": "Mangan, 1986",
     "Mangan, 1986": "Mangan, 1986",
     "Mangez & Hilgers (2012)": "Mangez & Hilgers, 2012",
@@ -18738,8 +18722,6 @@
     "Mary Beard, 2016": "Mary Beard, 2016",
     "Mary Deveraux (1991)": "Mary Deveraux, 1991",
     "Mary Deveraux, 1991": "Mary Deveraux, 1991",
-    "Mary Hayden (2006)": "Mary Hayden, 2006",
-    "Mary Hayden, 2006": "Mary Hayden, 2006",
     "Mary M. Kennedy (1982)": "Mary M. Kennedy, 1982",
     "Mary M. Kennedy, 1982": "Mary M. Kennedy, 1982",
     "Mary M. Kennedy, 1982b": "Mary M. Kennedy, 1982",
@@ -19356,8 +19338,6 @@
     "Meiran, 1996": "Meiran, 1996",
     "Meisels (2011)": "Meisels, 2011",
     "Meisels, 2011": "Meisels, 2011",
-    "Mejai B. M. Avoseh (2001)": "Mejai B. M. Avoseh, 2001",
-    "Mejai B. M. Avoseh, 2001": "Mejai B. M. Avoseh, 2001",
     "Mejri et al. (2024)": "Mejri et al., 2024",
     "Mejri et al., 2024": "Mejri et al., 2024",
     "Mel Rhodes (1961)": "Mel Rhodes, 1961",
@@ -19602,8 +19582,6 @@
     "Michael Huberman, 1994": "Michael Huberman, 1994",
     "Michael Lipsky (1980)": "Michael Lipsky, 1980",
     "Michael Lipsky, 1980": "Michael Lipsky, 1980",
-    "Michael Matthews (1989)": "Michael Matthews, 1989",
-    "Michael Matthews, 1989": "Michael Matthews, 1989",
     "Michael Mintrom (2000)": "Michael Mintrom, 2000",
     "Michael Mintrom, 2000": "Michael Mintrom, 2000",
     "Michael Offenberg (2004)": "Michael Offenberg, 2004",
@@ -19619,9 +19597,7 @@
     "Michael Spence (1973)": "Michael Spence, 1973",
     "Michael Spence, 1973": "Michael Spence, 1973",
     "Michael W. Apple (1982)": "Michael W. Apple, 1982",
-    "Michael W. Apple (2000)": "Michael W. Apple, 2000",
     "Michael W. Apple, 1982": "Michael W. Apple, 1982",
-    "Michael W. Apple, 2000": "Michael W. Apple, 2000",
     "Michaels (2001)": "Michaels, 2001",
     "Michaels, 2001": "Michaels, 2001",
     "Michalko (2001)": "Michalko, 2001",
@@ -20034,8 +20010,6 @@
     "Moorhouse, 1964": "Moorhouse, 1964",
     "Moosavi & Alatas (2024)": "Moosavi & Alatas, 2024",
     "Moosavi & Alatas, 2024": "Moosavi & Alatas, 2024",
-    "Moosung Lee & Tom Friedrich (2011)": "Moosung Lee & Tom Friedrich, 2011",
-    "Moosung Lee & Tom Friedrich, 2011": "Moosung Lee & Tom Friedrich, 2011",
     "Morales (2011)": "Morales, 2011",
     "Morales, 2011": "Morales, 2011",
     "Morales-Gómez & Torres (1990)": "Morales-Gómez & Torres, 1990",
@@ -21093,12 +21067,10 @@
     "Norman Davies, 1997": "Norman Davies, 1997",
     "Norman Fairclough (1989)": "Norman Fairclough, 1989",
     "Norman Fairclough (1992)": "Norman Fairclough, 1992",
-    "Norman Fairclough (2003)": "Norman Fairclough, 2003",
     "Norman Fairclough (2013a)": "Norman Fairclough, 2013a",
     "Norman Fairclough (2013b)": "Norman Fairclough, 2013b",
     "Norman Fairclough, 1989": "Norman Fairclough, 1989",
     "Norman Fairclough, 1992": "Norman Fairclough, 1992",
-    "Norman Fairclough, 2003": "Norman Fairclough, 2003",
     "Norman Fairclough, 2013": "Norman Fairclough, 2013a",
     "Norman Fairclough, 2013a": "Norman Fairclough, 2013a",
     "Norman Fairclough, 2013b": "Norman Fairclough, 2013b",
@@ -22571,8 +22543,6 @@
     "Philippe Schmitter, 1979": "Philippe Schmitter, 1979",
     "Phillip Brown (2013)": "Phillip Brown, 2013",
     "Phillip Brown, 2013": "Phillip Brown, 2013",
-    "Phillip W. Jones (1998)": "Phillip W. Jones, 1998",
-    "Phillip W. Jones, 1998": "Phillip W. Jones, 1998",
     "Phillippo (2019)": "Phillippo, 2019",
     "Phillippo, 2019": "Phillippo, 2019",
     "Phillips & Bunda (2018)": "Phillips & Bunda, 2018",
@@ -23034,6 +23004,8 @@
     "Prawat, 1991": "Prawat, 1991",
     "Preckel et al. (2011)": "Preckel et al., 2011",
     "Preckel et al., 2011": "Preckel et al., 2011",
+    "Preece (2006)": "Preece, 2006",
+    "Preece, 2006": "Preece, 2006",
     "Prelipcean & Bejinaru (2016)": "Prelipcean & Bejinaru, 2016",
     "Prelipcean & Bejinaru, 2016": "Prelipcean & Bejinaru, 2016",
     "Premack & Woodruff (1978)": "Premack & Woodruff, 1978",
@@ -23524,8 +23496,6 @@
     "Ravid (1992)": "Ravid, 1992",
     "Ravid, 1992": "Ravid, 1992",
     "Ravinder (2017)": "Ravinder, 2017",
-    "Ravinder Sidhu (2005)": "Ravinder Sidhu, 2005",
-    "Ravinder Sidhu, 2005": "Ravinder Sidhu, 2005",
     "Ravinder, 2017": "Ravinder, 2017",
     "Ravinet (2011)": "Ravinet, 2011",
     "Ravinet, 2011": "Ravinet, 2011",
@@ -24059,8 +24029,6 @@
     "Robert F. Arnove, 2009": "Robert F. Arnove, 2009",
     "Robert F. Eberle (1971)": "Robert F. Eberle, 1971",
     "Robert F. Eberle, 1971": "Robert F. Eberle, 1971",
-    "Robert G. Hanvey (1976)": "Robert G. Hanvey, 1976",
-    "Robert G. Hanvey, 1976": "Robert G. Hanvey, 1976",
     "Robert Glaser (1963)": "Robert Glaser, 1963",
     "Robert Glaser, 1963": "Robert Glaser, 1963",
     "Robert H. Ennis & Eric Weir (1985)": "Robert H. Ennis & Eric Weir, 1985",
@@ -24259,8 +24227,6 @@
     "Rogde et al., 2019": "Rogde et al., 2019",
     "Roger Dale (2005)": "Roger Dale, 2005",
     "Roger Dale, 2005": "Roger Dale, 2005",
-    "Roger Fowler (1991)": "Roger Fowler, 1991",
-    "Roger Fowler, 1991": "Roger Fowler, 1991",
     "Roger Kimball (2004)": "Roger Kimball, 2004",
     "Roger Kimball, 2004": "Roger Kimball, 2004",
     "Roger Penrose (1989)": "Roger Penrose, 1989",
@@ -25149,8 +25115,6 @@
     "Sapsford, 1999": "Sapsford, 1999",
     "Saqr et al. (2022)": "Saqr et al., 2022",
     "Saqr et al., 2022": "Saqr et al., 2022",
-    "Sara Mills (1997)": "Sara Mills, 1997",
-    "Sara Mills, 1997": "Sara Mills, 1997",
     "Sara W. Littell (2000)": "Sara W. Littell, 2000",
     "Sara W. Littell, 2000": "Sara W. Littell, 2000",
     "Sarac (2018)": "Sarac, 2018",
@@ -25276,10 +25240,8 @@
     "Scammacca et al., 2015": "Scammacca et al., 2015",
     "Scandura (2016)": "Scandura, 2016",
     "Scandura, 2016": "Scandura, 2016",
-    "Scanlon (1960)": "Scanlon, 1960",
     "Scanlon (1998)": "Scanlon, 1998",
     "Scanlon (2010)": "Scanlon, 2010",
-    "Scanlon, 1960": "Scanlon, 1960",
     "Scanlon, 1998": "Scanlon, 1998",
     "Scanlon, 2010": "Scanlon, 2010",
     "Scannell (2012)": "Scannell, 2012",
@@ -26973,8 +26935,6 @@
     "Songer et al. (2009)": "Songer et al., 2009",
     "Songer et al., 2002": "Songer et al., 2002",
     "Songer et al., 2009": "Songer et al., 2009",
-    "Sonia Nieto (2000)": "Sonia Nieto, 2000",
-    "Sonia Nieto, 2000": "Sonia Nieto, 2000",
     "Sonmark et al. (2017)": "Sonmark et al., 2017",
     "Sonmark et al., 2017": "Sonmark et al., 2017",
     "Sontag (1969)": "Sontag, 1969",
@@ -28482,8 +28442,6 @@
     "Thomas Kuhn (1970)": "Thomas Kuhn, 1970",
     "Thomas Kuhn, 1962": "Thomas Kuhn, 1962",
     "Thomas Kuhn, 1970": "Thomas Kuhn, 1970",
-    "Thomas L. Friedman (2000)": "Thomas L. Friedman, 2000",
-    "Thomas L. Friedman, 2000": "Thomas L. Friedman, 2000",
     "Thomas S. Kuhn (1970)": "Thomas S. Kuhn, 1970",
     "Thomas S. Kuhn, 1970": "Thomas S. Kuhn, 1970",
     "Thomas et al. (2013)": "Thomas et al., 2013",
@@ -28705,8 +28663,6 @@
     "Toby Lenk, 1999": "Toby Lenk, 1999",
     "Tocanis et al. (2001)": "Tocanis et al., 2001",
     "Tocanis et al., 2001": "Tocanis et al., 2001",
-    "Todd W. Kenreich (2010)": "Todd W. Kenreich, 2010",
-    "Todd W. Kenreich, 2010": "Todd W. Kenreich, 2010",
     "Tofel-Grehl & Feldon (2013)": "Tofel-Grehl & Feldon, 2013",
     "Tofel-Grehl & Feldon, 2013": "Tofel-Grehl & Feldon, 2013",
     "Toh (2008)": "Toh, 2008",
@@ -30057,9 +30013,7 @@
     "Walter Kickert (2007)": "Walter Kickert, 2007",
     "Walter Kickert, 2007": "Walter Kickert, 2007",
     "Walter Parker (2003)": "Walter Parker, 2003",
-    "Walter Parker (2008)": "Walter Parker, 2008",
     "Walter Parker, 2003": "Walter Parker, 2003",
-    "Walter Parker, 2008": "Walter Parker, 2008",
     "Walter W. Powell (1990)": "Walter W. Powell, 1990",
     "Walter W. Powell, 1990": "Walter W. Powell, 1990",
     "Waltman (2012)": "Waltman, 2012",
@@ -31501,8 +31455,6 @@
     "Yochai Benkler, 2006": "Yochai Benkler, 2006",
     "Yodchai et al. (2022)": "Yodchai et al., 2022",
     "Yodchai et al., 2022": "Yodchai et al., 2022",
-    "Yoko Yamato (2003)": "Yoko Yamato, 2003",
-    "Yoko Yamato, 2003": "Yoko Yamato, 2003",
     "Yokus & Ayçiçek (2019)": "Yokus & Ayçiçek, 2019",
     "Yokus & Ayçiçek, 2019": "Yokus & Ayçiçek, 2019",
     "Yong & Wan (2018)": "Yong & Wan, 2018",
@@ -37771,7 +37723,7 @@
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md",
         "wiki/concepts/comparative-education/Global Education.md"
       ],
-      "title": ""
+      "title": "Global education: Why? For whom? About what?"
     },
     "Algozzine, 2009": {
       "aliases": [
@@ -38874,7 +38826,7 @@
         "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Yu_Xie_2025_JHE.md",
         "wiki/concepts/comparative-education/Education Internationalization.md"
       ],
-      "title": ""
+      "title": "The internationalization of higher education: Motivations and realities"
     },
     "Altbach & Salmi, 2011": {
       "aliases": [
@@ -41450,7 +41402,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
       ],
-      "title": ""
+      "title": "Globalised education: The international baccalaureate"
     },
     "Antunes, 2010": {
       "aliases": [
@@ -41801,6 +41753,22 @@
         "wiki/theories/educational-philosophy/Postmodernism.md"
       ],
       "title": ""
+    },
+    "Apple, 2000": {
+      "aliases": [
+        "Apple, 2000",
+        "Apple (2000)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Apple, 2000"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md",
+        "wiki/theories/comparative-education/International Education Ideology Framework.md"
+      ],
+      "title": "意识形态与课程 (Ideology and Curriculum)"
     },
     "Apple, 2006": {
       "aliases": [
@@ -44524,9 +44492,10 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md",
         "wiki/concepts/comparative-education/Cosmopolitanism.md"
       ],
-      "title": ""
+      "title": "Learning to be active citizens: Lessons of traditional Africa for lifelong learning"
     },
     "Avraham N. Kluger & Angelo DeNisi, 1996": {
       "aliases": [
@@ -51116,7 +51085,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
       ],
-      "title": ""
+      "title": "Globalization and global education: Ever the twain shall meet?"
     },
     "Becker, 2006": {
       "aliases": [
@@ -56728,7 +56697,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
       ],
-      "title": ""
+      "title": "Critical discourse analysis"
     },
     "Bloom et al., 2008": {
       "aliases": [
@@ -67163,7 +67132,8 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md",
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md",
-        "wiki/concepts/comparative-education/Internationalism.md"
+        "wiki/concepts/comparative-education/Internationalism.md",
+        "wiki/theories/comparative-education/International Education Ideology Framework.md"
       ],
       "title": "Internationalism and Globalization As Contexts for International Education"
     },
@@ -69413,7 +69383,7 @@
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md",
         "wiki/concepts/comparative-education/Globalism.md"
       ],
-      "title": ""
+      "title": "The political theory of global citizenship"
     },
     "Carter, 2018": {
       "aliases": [
@@ -71762,7 +71732,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
       ],
-      "title": ""
+      "title": "社会学与十个大问题"
     },
     "Charpin et al., 2024": {
       "aliases": [
@@ -76080,6 +76050,21 @@
       ],
       "title": ""
     },
+    "Coffield, 2000": {
+      "aliases": [
+        "Coffield, 2000",
+        "Coffield (2000)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Coffield, 2000"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
+      ],
+      "title": "Differing visions of a learning society: Research findings"
+    },
     "Cogan et al., 2001": {
       "aliases": [
         "Cogan et al., 2001",
@@ -79255,7 +79240,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
       ],
-      "title": ""
+      "title": "Trends in globalization"
     },
     "Couldry, 2003": {
       "aliases": [
@@ -80981,7 +80966,7 @@
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md",
         "wiki/concepts/comparative-education/Internationalism.md"
       ],
-      "title": ""
+      "title": "Comparative and international research in education: Globalization, context and difference"
     },
     "Crossley, 2009": {
       "aliases": [
@@ -87400,9 +87385,10 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md",
         "wiki/concepts/comparative-education/Globalism.md"
       ],
-      "title": ""
+      "title": "Putting the world into world-class education"
     },
     "Dharmadasa, 1995": {
       "aliases": [
@@ -98897,10 +98883,12 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education Review/Argument_McCormick_2012_CER.md",
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md",
         "wiki/concepts/political-economy-geopolitics/Social Imaginary.md",
+        "wiki/theories/comparative-education/International Education Ideology Framework.md",
         "wiki/theories/political-economy-geopolitics/Cultural Political Economy.md"
       ],
-      "title": ""
+      "title": "The discourse of new labour: Critical discourse analysis"
     },
     "Fairlie & Sundstrom, 1999": {
       "aliases": [
@@ -103601,9 +103589,10 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md",
+        "wiki/theories/comparative-education/International Education Ideology Framework.md"
       ],
-      "title": ""
+      "title": "Language in the news: Discourse and ideology in the press"
     },
     "Fowler, 2008": {
       "aliases": [
@@ -103713,7 +103702,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
       ],
-      "title": ""
+      "title": "The emergence of the international baccalaureate as an impetus for curriculum reform"
     },
     "Foyle, 1984": {
       "aliases": [
@@ -103937,21 +103926,6 @@
       "seen_in": [
         "wiki/persons/us/John W. Meyer.md",
         "wiki/theories/comparative-education/World Society Theory.md"
-      ],
-      "title": ""
-    },
-    "Frank Coffield, 2000": {
-      "aliases": [
-        "Frank Coffield, 2000",
-        "Frank Coffield (2000)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Frank Coffield, 2000"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
       ],
       "title": ""
     },
@@ -105484,9 +105458,10 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md",
         "wiki/concepts/comparative-education/Globalism.md"
       ],
-      "title": ""
+      "title": "The lexus and the olive tree"
     },
     "Friedman, 2001": {
       "aliases": [
@@ -109212,7 +109187,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
       ],
-      "title": ""
+      "title": "International education: A commitment to universal values"
     },
     "Gellert & Sertl, 2012": {
       "aliases": [
@@ -117921,7 +117896,7 @@
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md",
         "wiki/concepts/comparative-education/Internationalism.md"
       ],
-      "title": ""
+      "title": "International education's internationalism: Inspirations from cosmopolitanism"
     },
     "Gunhan et al., 2019": {
       "aliases": [
@@ -118383,7 +118358,7 @@
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md",
         "wiki/concepts/comparative-education/Globalism.md"
       ],
-      "title": ""
+      "title": "Globalization of educational policy and reform"
     },
     "Guthrie, 2004": {
       "aliases": [
@@ -121713,9 +121688,10 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md",
         "wiki/concepts/comparative-education/Global Education.md"
       ],
-      "title": ""
+      "title": "An attainable global perspective"
     },
     "Hao et al., 2021": {
       "aliases": [
@@ -122375,21 +122351,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch26.md"
-      ],
-      "title": ""
-    },
-    "Harriet Marshall, 2006": {
-      "aliases": [
-        "Harriet Marshall, 2006",
-        "Harriet Marshall (2006)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Harriet Marshall, 2006"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/comparative-education/Global Education.md"
       ],
       "title": ""
     },
@@ -124336,7 +124297,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
       ],
-      "title": ""
+      "title": "Introduction to international education: International schools and their communities"
     },
     "Hayek, 1942": {
       "aliases": [
@@ -127771,9 +127732,11 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md",
+        "wiki/concepts/comparative-education/International Schools.md",
         "wiki/concepts/comparative-education/Internationalism.md"
       ],
-      "title": ""
+      "title": "Internationally-minded schools"
     },
     "Hilton & Skrutkowski, 2002": {
       "aliases": [
@@ -133433,7 +133396,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
       ],
-      "title": ""
+      "title": "About the international baccalaureate"
     },
     "IBO, 2011": {
       "aliases": [
@@ -133748,23 +133711,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Comparative Education/Argument_Bulag_2024_CE.md"
-      ],
-      "title": ""
-    },
-    "Ian Hills, 2000": {
-      "aliases": [
-        "Ian Hills, 2000",
-        "Ian Hills (2000)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Ian Hills, 2000"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md",
-        "wiki/concepts/comparative-education/International Schools.md",
-        "wiki/concepts/comparative-education/Internationalism.md"
       ],
       "title": ""
     },
@@ -136176,21 +136122,6 @@
       ],
       "title": ""
     },
-    "James W. Guthrie, 2001": {
-      "aliases": [
-        "James W. Guthrie, 2001",
-        "James W. Guthrie (2001)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "James W. Guthrie, 2001"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
-      ],
-      "title": ""
-    },
     "James, 1991": {
       "aliases": [
         "James, 1991",
@@ -137041,21 +136972,6 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Philosophy and Education/Argument_Smith_2026_SPE.md",
         "wiki/concepts/research-methodology/Reflexivity.md"
-      ],
-      "title": ""
-    },
-    "Jeff Thompson, 2004": {
-      "aliases": [
-        "Jeff Thompson, 2004",
-        "Jeff Thompson (2004)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Jeff Thompson, 2004"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/theories/comparative-education/International Education Ideology Framework.md"
       ],
       "title": ""
     },
@@ -138578,22 +138494,6 @@
       ],
       "title": ""
     },
-    "Joel Spring, 2004": {
-      "aliases": [
-        "Joel Spring, 2004",
-        "Joel Spring (2004)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Joel Spring, 2004"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md",
-        "wiki/theories/comparative-education/International Education Ideology Framework.md"
-      ],
-      "title": ""
-    },
     "Joel Spring, 2013": {
       "aliases": [
         "Joel Spring, 2013",
@@ -139057,21 +138957,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/comparative-education/Assemblage.md"
-      ],
-      "title": ""
-    },
-    "John P. Myers, 2010": {
-      "aliases": [
-        "John P. Myers, 2010",
-        "John P. Myers (2010)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "John P. Myers, 2010"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/comparative-education/Global Education.md"
       ],
       "title": ""
     },
@@ -139894,7 +139779,7 @@
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md",
         "wiki/concepts/comparative-education/Education Internationalization.md"
       ],
-      "title": ""
+      "title": "Internationalizing higher education"
     },
     "Jones & Coleman, 2005": {
       "aliases": [
@@ -140053,9 +139938,10 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md",
-        "wiki/concepts/comparative-education/Internationalism.md"
+        "wiki/concepts/comparative-education/Internationalism.md",
+        "wiki/theories/comparative-education/International Education Ideology Framework.md"
       ],
-      "title": ""
+      "title": "Globalisation and internationalism: Democratic prospects for world education"
     },
     "Jones, 1999": {
       "aliases": [
@@ -140292,7 +140178,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
       ],
-      "title": ""
+      "title": "World yearbook of education 1991: International schools and international education"
     },
     "Jonsson et al., 2015": {
       "aliases": [
@@ -140761,7 +140647,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
       ],
-      "title": ""
+      "title": "The new cold war? Religious nationalism confronts the secular state"
     },
     "Jules et al., 2021": {
       "aliases": [
@@ -140790,21 +140676,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/facts/china/Schools for Migrant Children.md"
-      ],
-      "title": ""
-    },
-    "Julia Preece, 2006": {
-      "aliases": [
-        "Julia Preece, 2006",
-        "Julia Preece (2006)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Julia Preece, 2006"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
       ],
       "title": ""
     },
@@ -141804,6 +141675,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "The effect of collaborative learning approach on students' academic achievement in Turkish courses in Turkey: A meta-analysis study."
+    },
+    "Kaldor, 2004": {
+      "aliases": [
+        "Kaldor, 2004",
+        "Kaldor (2004)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Kaldor, 2004"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
+      ],
+      "title": "Nationalism and globalisation"
     },
     "Kalechstein & Nowicki, 1997": {
       "aliases": [
@@ -143892,22 +143778,6 @@
       "seen_in": [],
       "title": "Can music lessons increase the performance of preschool children in IQ tests?"
     },
-    "Kavita Pandit, 2009": {
-      "aliases": [
-        "Kavita Pandit, 2009",
-        "Kavita Pandit (2009)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Kavita Pandit, 2009"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md",
-        "wiki/concepts/comparative-education/Education Internationalization.md"
-      ],
-      "title": ""
-    },
     "Kawabata, 2021": {
       "aliases": [
         "Kawabata, 2021",
@@ -145482,7 +145352,7 @@
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md",
         "wiki/concepts/comparative-education/Global Education.md"
       ],
-      "title": ""
+      "title": "Power, space, and geographies of difference"
     },
     "Kent & Wanzek, 2016": {
       "aliases": [
@@ -155136,7 +155006,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
       ],
-      "title": ""
+      "title": "Global nomads, third culture kids and international schools"
     },
     "Langley et al., 2009": {
       "aliases": [
@@ -157268,7 +157138,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
       ],
-      "title": ""
+      "title": "International schools and their role in the field of international education"
     },
     "Leach, 1990": {
       "aliases": [
@@ -157608,9 +157478,10 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md",
         "wiki/concepts/comparative-education/Cosmopolitanism.md"
       ],
-      "title": ""
+      "title": "Continuously reaffirmed, subtly accommodated, obviously missing and fallaciously critiqued: Ideologies in UNESCO's lifelong learning policy"
     },
     "Lee & Gage, 2020": {
       "aliases": [
@@ -163384,21 +163255,6 @@
       "seen_in": [],
       "title": "Beyond cold technology: A systematic review and meta-analysis on emotions in technology-based learning environments."
     },
-    "Lodewijk Van Oord, 2007": {
-      "aliases": [
-        "Lodewijk Van Oord, 2007",
-        "Lodewijk Van Oord (2007)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Lodewijk Van Oord, 2007"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
-      ],
-      "title": ""
-    },
     "Lodico et al., 2010": {
       "aliases": [
         "Lodico et al., 2010",
@@ -168410,23 +168266,6 @@
       ],
       "title": ""
     },
-    "Manfred B. Steger, 2009": {
-      "aliases": [
-        "Manfred B. Steger, 2009",
-        "Manfred B. Steger (2009)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Manfred B. Steger, 2009"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md",
-        "wiki/concepts/comparative-education/Globalism.md",
-        "wiki/theories/comparative-education/International Education Ideology Framework.md"
-      ],
-      "title": ""
-    },
     "Mangan, 1986": {
       "aliases": [
         "Mangan, 1986",
@@ -170284,7 +170123,7 @@
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md",
         "wiki/concepts/comparative-education/Global Education.md"
       ],
-      "title": ""
+      "title": "The global education terminology debate: Exploring some of the issues"
     },
     "Marsili & Verspagen, 2002": {
       "aliases": [
@@ -171020,21 +170859,6 @@
       ],
       "title": ""
     },
-    "Mary Hayden, 2006": {
-      "aliases": [
-        "Mary Hayden, 2006",
-        "Mary Hayden (2006)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Mary Hayden, 2006"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
-      ],
-      "title": ""
-    },
     "Mary M. Kennedy, 1982": {
       "aliases": [
         "Mary M. Kennedy, 1982",
@@ -171573,7 +171397,7 @@
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md",
         "wiki/concepts/comparative-education/Globalism.md"
       ],
-      "title": ""
+      "title": "Why does immigration occur? A theoretical synthesis"
     },
     "Massey, 2003": {
       "aliases": [
@@ -172015,9 +171839,10 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md",
-        "wiki/concepts/comparative-education/Cosmopolitanism.md"
+        "wiki/concepts/comparative-education/Cosmopolitanism.md",
+        "wiki/theories/comparative-education/International Education Ideology Framework.md"
       ],
-      "title": ""
+      "title": "Desperately seeking the global subject: International education, citizenship and cosmopolitanism"
     },
     "Matthews, 1989": {
       "aliases": [
@@ -172031,9 +171856,10 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md",
+        "wiki/concepts/comparative-education/International Schools.md",
         "wiki/concepts/comparative-education/Internationalism.md"
       ],
-      "title": ""
+      "title": "The scale of international education"
     },
     "Matthews, 2004": {
       "aliases": [
@@ -175491,21 +175317,6 @@
       ],
       "title": ""
     },
-    "Mejai B. M. Avoseh, 2001": {
-      "aliases": [
-        "Mejai B. M. Avoseh, 2001",
-        "Mejai B. M. Avoseh (2001)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Mejai B. M. Avoseh, 2001"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
-      ],
-      "title": ""
-    },
     "Mejri et al., 2024": {
       "aliases": [
         "Mejri et al., 2024",
@@ -177297,23 +177108,6 @@
       ],
       "title": ""
     },
-    "Michael Matthews, 1989": {
-      "aliases": [
-        "Michael Matthews, 1989",
-        "Michael Matthews (1989)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Michael Matthews, 1989"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md",
-        "wiki/concepts/comparative-education/International Schools.md",
-        "wiki/concepts/comparative-education/Internationalism.md"
-      ],
-      "title": ""
-    },
     "Michael Mintrom, 2000": {
       "aliases": [
         "Michael Mintrom, 2000",
@@ -177439,22 +177233,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cowen(Ed.)_2009_Springer/Argument_Olmos_Torres_2009_StateTheories.md"
-      ],
-      "title": ""
-    },
-    "Michael W. Apple, 2000": {
-      "aliases": [
-        "Michael W. Apple, 2000",
-        "Michael W. Apple (2000)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Michael W. Apple, 2000"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md",
-        "wiki/theories/comparative-education/International Education Ideology Framework.md"
       ],
       "title": ""
     },
@@ -178450,7 +178228,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
       ],
-      "title": ""
+      "title": "Discourse"
     },
     "Mills, 2000": {
       "aliases": [
@@ -180490,21 +180268,6 @@
         "wiki/persons/singapore/Syed Farid Alatas.md"
       ],
       "title": "The intellectual biography of Syed Farid Alatas: Hegemonic orientations, epistemic decolonisation and the School of Autonomous Knowledge"
-    },
-    "Moosung Lee & Tom Friedrich, 2011": {
-      "aliases": [
-        "Moosung Lee & Tom Friedrich, 2011",
-        "Moosung Lee & Tom Friedrich (2011)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Moosung Lee & Tom Friedrich, 2011"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
-      ],
-      "title": ""
     },
     "Morales, 2011": {
       "aliases": [
@@ -183566,7 +183329,7 @@
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md",
         "wiki/concepts/comparative-education/Global Education.md"
       ],
-      "title": ""
+      "title": "The curriculum of globalization: Considerations for international and global education in the 21st century"
     },
     "Myszkowski, 2024": {
       "aliases": [
@@ -183966,7 +183729,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
       ],
-      "title": ""
+      "title": "President Clinton issues executive memorandum on international education"
     },
     "NAO, 2015": {
       "aliases": [
@@ -187081,7 +186844,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
       ],
-      "title": ""
+      "title": "How novel is globalization?"
     },
     "Nicholson, 2019": {
       "aliases": [
@@ -187508,7 +187271,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
       ],
-      "title": ""
+      "title": "Affirming diversity: The socio-political context of multicultural education"
     },
     "Nieuwenhuis & Hooimeijer, 2016": {
       "aliases": [
@@ -188383,22 +188146,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/research-methodology/Interdiscursivity.md"
-      ],
-      "title": ""
-    },
-    "Norman Fairclough, 2003": {
-      "aliases": [
-        "Norman Fairclough, 2003",
-        "Norman Fairclough (2003)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Norman Fairclough, 2003"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md",
-        "wiki/theories/comparative-education/International Education Ideology Framework.md"
       ],
       "title": ""
     },
@@ -194443,7 +194190,7 @@
         "wiki/concepts/comparative-education/Education Internationalization.md",
         "wiki/concepts/comparative-education/Globalism.md"
       ],
-      "title": ""
+      "title": "Leading internationalization"
     },
     "Pane, 2010": {
       "aliases": [
@@ -195136,7 +194883,7 @@
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md",
         "wiki/concepts/political-economy-geopolitics/Nationalism.md"
       ],
-      "title": ""
+      "title": "International education: What's in a name?"
     },
     "Parker, 2014": {
       "aliases": [
@@ -199311,21 +199058,6 @@
       ],
       "title": ""
     },
-    "Phillip W. Jones, 1998": {
-      "aliases": [
-        "Phillip W. Jones, 1998",
-        "Phillip W. Jones (1998)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Phillip W. Jones, 1998"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/theories/comparative-education/International Education Ideology Framework.md"
-      ],
-      "title": ""
-    },
     "Phillippo, 2019": {
       "aliases": [
         "Phillippo, 2019",
@@ -202768,6 +202500,21 @@
       "seen_in": [],
       "title": "Chronotype, cognitive abilities, and academic achievement: A meta-analytic investigation"
     },
+    "Preece, 2006": {
+      "aliases": [
+        "Preece, 2006",
+        "Preece (2006)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Preece, 2006"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
+      ],
+      "title": "Beyond the learning society: The learning world?"
+    },
     "Prelipcean & Bejinaru, 2016": {
       "aliases": [
         "Prelipcean & Bejinaru, 2016",
@@ -204371,7 +204118,7 @@
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md",
         "wiki/concepts/political-economy-geopolitics/Nationalism.md"
       ],
-      "title": ""
+      "title": "Globalization and educational reform in contemporary Japan"
     },
     "Qian & Alvermann, 1995": {
       "aliases": [
@@ -206373,22 +206120,6 @@
       "isbn": "",
       "seen_in": [],
       "title": "The use of cooperative learning methods in Jewish schools."
-    },
-    "Ravinder Sidhu, 2005": {
-      "aliases": [
-        "Ravinder Sidhu, 2005",
-        "Ravinder Sidhu (2005)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Ravinder Sidhu, 2005"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md",
-        "wiki/theories/comparative-education/International Education Ideology Framework.md"
-      ],
-      "title": ""
     },
     "Ravinder, 2017": {
       "aliases": [
@@ -210323,21 +210054,6 @@
       ],
       "title": ""
     },
-    "Robert G. Hanvey, 1976": {
-      "aliases": [
-        "Robert G. Hanvey, 1976",
-        "Robert G. Hanvey (1976)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Robert G. Hanvey, 1976"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
-      ],
-      "title": ""
-    },
     "Robert Glaser, 1963": {
       "aliases": [
         "Robert Glaser, 1963",
@@ -210997,7 +210713,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
       ],
-      "title": ""
+      "title": "Globalization: An overview"
     },
     "Robertson et al., 2002": {
       "aliases": [
@@ -211049,7 +210765,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
       ],
-      "title": ""
+      "title": "Globalization: Social theory and global culture"
     },
     "Robertson, 2010": {
       "aliases": [
@@ -211803,22 +211519,6 @@
       "seen_in": [
         "wiki/concepts/comparative-education/Methodological Educationism.md",
         "wiki/concepts/comparative-education/Methodological Statism.md"
-      ],
-      "title": ""
-    },
-    "Roger Fowler, 1991": {
-      "aliases": [
-        "Roger Fowler, 1991",
-        "Roger Fowler (1991)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Roger Fowler, 1991"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md",
-        "wiki/theories/comparative-education/International Education Ideology Framework.md"
       ],
       "title": ""
     },
@@ -215140,7 +214840,7 @@
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md",
         "wiki/concepts/comparative-education/Globalism.md"
       ],
-      "title": ""
+      "title": "Toward a Taiwanese educational policy: Internationalization and indigenization"
     },
     "Rust, 2002": {
       "aliases": [
@@ -218050,7 +217750,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
       ],
-      "title": ""
+      "title": "International schooling: The 'mobile' pupil and his educational needs"
     },
     "Sanderson, 1992": {
       "aliases": [
@@ -218434,21 +218134,6 @@
       "isbn": "",
       "seen_in": [],
       "title": "How well centrality measures capture student achievement in computer-supported collaborative learning?–A systematic review and meta-analysis."
-    },
-    "Sara Mills, 1997": {
-      "aliases": [
-        "Sara Mills, 1997",
-        "Sara Mills (1997)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Sara Mills, 1997"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
-      ],
-      "title": ""
     },
     "Sara W. Littell, 2000": {
       "aliases": [
@@ -219354,21 +219039,6 @@
       "seen_in": [
         "wiki/arguments/journal-articles/The Journal of Technology Transfer/Argument_Cohen_2025_JTT.md",
         "wiki/concepts/university-industry-collaboration/UIC Impact Measurement.md"
-      ],
-      "title": ""
-    },
-    "Scanlon, 1960": {
-      "aliases": [
-        "Scanlon, 1960",
-        "Scanlon (1960)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Scanlon, 1960"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
       ],
       "title": ""
     },
@@ -221272,7 +220942,7 @@
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md",
         "wiki/concepts/political-economy-geopolitics/Economic Fundamentalism.md"
       ],
-      "title": ""
+      "title": "Globalization: A critical introduction"
     },
     "Schommer et al., 1990": {
       "aliases": [
@@ -221830,7 +221500,7 @@
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md",
         "wiki/concepts/comparative-education/Globalism.md"
       ],
-      "title": ""
+      "title": "International concepts and agendas of lifelong learning"
     },
     "Schugurensky, 1994": {
       "aliases": [
@@ -226130,7 +225800,7 @@
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md",
         "wiki/concepts/comparative-education/Shape-Shifting.md"
       ],
-      "title": ""
+      "title": "Education, national identity and religion in Japan in an age of globalization"
     },
     "Shields & Watermeyer, 2020": {
       "aliases": [
@@ -226954,7 +226624,7 @@
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md",
         "wiki/concepts/comparative-education/Globalism.md"
       ],
-      "title": ""
+      "title": "International education for what conditions? The global schoolhouse project"
     },
     "Sidhu et al., 2011": {
       "aliases": [
@@ -231820,21 +231490,6 @@
       ],
       "title": ""
     },
-    "Sonia Nieto, 2000": {
-      "aliases": [
-        "Sonia Nieto, 2000",
-        "Sonia Nieto (2000)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Sonia Nieto, 2000"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
-      ],
-      "title": ""
-    },
     "Sonmark et al., 2017": {
       "aliases": [
         "Sonmark et al., 2017",
@@ -232970,9 +232625,10 @@
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md",
         "wiki/concepts/comparative-education/Cosmopolitanism.md",
         "wiki/concepts/comparative-education/Globalism.md",
-        "wiki/concepts/political-economy-geopolitics/Nationalism.md"
+        "wiki/concepts/political-economy-geopolitics/Nationalism.md",
+        "wiki/theories/comparative-education/International Education Ideology Framework.md"
       ],
-      "title": ""
+      "title": "How educational ideologies are shaping global society"
     },
     "Spring, 2013": {
       "aliases": [
@@ -234468,9 +234124,10 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md",
-        "wiki/concepts/comparative-education/Globalism.md"
+        "wiki/concepts/comparative-education/Globalism.md",
+        "wiki/theories/comparative-education/International Education Ideology Framework.md"
       ],
-      "title": ""
+      "title": "Globalization: A very short introduction"
     },
     "Steglich, 1965": {
       "aliases": [
@@ -237461,7 +237118,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
       ],
-      "title": ""
+      "title": "The possibilities of post-colonial praxis in education"
     },
     "Sucena, 2021": {
       "aliases": [
@@ -239157,7 +238814,7 @@
         "wiki/concepts/comparative-education/International Schools.md",
         "wiki/concepts/comparative-education/Internationalism.md"
       ],
-      "title": ""
+      "title": "The 'first' international school"
     },
     "Syverson, 2011": {
       "aliases": [
@@ -240971,7 +240628,7 @@
         "wiki/concepts/comparative-education/Internationalism.md",
         "wiki/concepts/political-economy-geopolitics/Nationalism.md"
       ],
-      "title": ""
+      "title": "Reflections on the international baccalaureate program: Graduates' perspectives"
     },
     "Taylor & Spence-Thomas, 2015": {
       "aliases": [
@@ -242044,7 +241701,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
       ],
-      "title": ""
+      "title": "International schools-cultural crossroads"
     },
     "Tesch, 1990": {
       "aliases": [
@@ -242782,21 +242439,6 @@
       "seen_in": [
         "wiki/persons/uk/Karl Popper.md",
         "wiki/persons/us/Thomas Kuhn.md"
-      ],
-      "title": ""
-    },
-    "Thomas L. Friedman, 2000": {
-      "aliases": [
-        "Thomas L. Friedman, 2000",
-        "Thomas L. Friedman (2000)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Thomas L. Friedman, 2000"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
       ],
       "title": ""
     },
@@ -244529,21 +244171,6 @@
       "isbn": "",
       "seen_in": [],
       "title": "Teaching science problem solving: An overview of experimental work."
-    },
-    "Todd W. Kenreich, 2010": {
-      "aliases": [
-        "Todd W. Kenreich, 2010",
-        "Todd W. Kenreich (2010)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Todd W. Kenreich, 2010"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/concepts/comparative-education/Global Education.md"
-      ],
-      "title": ""
     },
     "Tofel-Grehl & Feldon, 2013": {
       "aliases": [
@@ -246523,7 +246150,7 @@
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md",
         "wiki/concepts/political-economy-geopolitics/Nationalism.md"
       ],
-      "title": ""
+      "title": "International education as soft power? The contributions and challenges of Canadian foreign policy to the internationalization of higher education"
     },
     "Trimble et al., 2007": {
       "aliases": [
@@ -247688,7 +247315,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
       ],
-      "title": ""
+      "title": "Cosmopolitan virtue, globalization and patriotism"
     },
     "Turnpenny et al., 2009": {
       "aliases": [
@@ -248779,7 +248406,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
       ],
-      "title": ""
+      "title": "President Obama, U.S. Secretary of Education Duncan announce national competition to advance school reform"
     },
     "USD 28M, 2015": {
       "aliases": [
@@ -250641,9 +250268,10 @@
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md",
         "wiki/concepts/comparative-education/Internationalism.md"
       ],
-      "title": ""
+      "title": "To westernize the nations? An analysis of the International Baccalaureate's philosophy of education"
     },
     "Van Raan, 2004": {
       "aliases": [
@@ -254331,21 +253959,6 @@
       ],
       "title": ""
     },
-    "Walter Parker, 2008": {
-      "aliases": [
-        "Walter Parker, 2008",
-        "Walter Parker (2008)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Walter Parker, 2008"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
-      ],
-      "title": ""
-    },
     "Walter W. Powell, 1990": {
       "aliases": [
         "Walter W. Powell, 1990",
@@ -255711,7 +255324,7 @@
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md",
         "wiki/concepts/comparative-education/Globalism.md"
       ],
-      "title": ""
+      "title": "Multiculturalism"
     },
     "Watson, 2008": {
       "aliases": [
@@ -263539,7 +263152,7 @@
         "wiki/concepts/comparative-education/International Schools.md",
         "wiki/concepts/comparative-education/Internationalism.md"
       ],
-      "title": ""
+      "title": "Education in the market place: Hong Kong's international schools and their mode of operation"
     },
     "Yampolskaya, 2006": {
       "aliases": [
@@ -264769,21 +264382,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/competency-and-assessment/Creative Self-Efficacy.md"
-      ],
-      "title": ""
-    },
-    "Yoko Yamato, 2003": {
-      "aliases": [
-        "Yoko Yamato, 2003",
-        "Yoko Yamato (2003)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Yoko Yamato, 2003"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
       ],
       "title": ""
     },
@@ -266038,7 +265636,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
       ],
-      "title": ""
+      "title": "The survival of nationalism in a globalized system"
     },
     "Zambrano, 2015": {
       "aliases": [
@@ -272508,7 +272106,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
       ],
-      "title": ""
+      "title": "中小学国际教育白皮书"
     },
     "教育部与官方政策话语, 2016": {
       "aliases": [
@@ -273052,7 +272650,7 @@
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md",
         "wiki/concepts/comparative-education/Globalism.md"
       ],
-      "title": ""
+      "title": "国际关系理论的启蒙与反思"
     },
     "李路路, 2002": {
       "aliases": [
@@ -273158,7 +272756,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
       ],
-      "title": ""
+      "title": "比较教育的意义、目的、研究类型与方法策略"
     },
     "柳学智, 1991": {
       "aliases": [
@@ -274844,7 +274442,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
       ],
-      "title": ""
+      "title": "高教输出服务业政策依据与背景"
     },
     "袁振国, 2017": {
       "aliases": [

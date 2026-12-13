@@ -81,7 +81,7 @@ updated: 2026-12-14
 > [!theory-origin] 提出者如何形成理论
 > - **提出者与原始文本** 台湾学者邱玉蟾（Julie Chiu）在 2012 年发表于《课程研究》的《全球化时代国际教育中的意识形态》中提出该框架，并绘制了“国际教育意识形态坐标架构”图示。[[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]
 > - **原初问题** 21 世纪初包括台湾地区在内的多国积极将国际教育从高等教育延伸至中小学阶段，但在权责不平等的国际互动格局中，教育者往往只关注操作层面的教学活动，难以辨识他国或跨国机构推行国际教育背后的真实意图与文化权力风险。
-> - **理论资源与材料** 框架整合了曼弗雷德·斯蒂格（Manfred B. Steger, 2009）的意识形态与三类全球主义界定、[[Michael W. Apple|迈克尔·阿普尔]]（Michael W. Apple, 2000）借助安东尼奥·葛兰西（Antonio Gramsci）霸权概念对[[Curriculum Ideologies|课程意识形态]]的剖析、[[Norman Fairclough|诺曼·费尔克拉夫]]（Norman Fairclough, 2003）与罗杰·福勒（Roger Fowler, 1991）的批判[[Discourse Analysis|话语分析]]思路，以及詹姆斯·坎布里奇（James Cambridge）和杰夫·汤普森（Jeff Thompson, 2004）、菲利普·琼斯（Phillip W. Jones, 1998）、乔尔·斯普林（Joel Spring, 2004）与朱莉·马修斯（Julie Matthews）和拉温德·西杜（Ravinder Sidhu, 2005）等学者的批判性国际教育研究。
+> - **理论资源与材料** 框架整合了曼弗雷德·斯蒂格（Manfred B. Steger）对意识形态与三类全球主义的界定（Steger, 2009）、[[Michael W. Apple|迈克尔·阿普尔]]（Michael W. Apple）借助安东尼奥·葛兰西（Antonio Gramsci）霸权概念对[[Curriculum Ideologies|课程意识形态]]的剖析（Apple, 2000）、[[Norman Fairclough|诺曼·费尔克拉夫]]（Norman Fairclough）与罗杰·福勒（Roger Fowler）的批判[[Discourse Analysis|话语分析]]思路（Fairclough, 2003; Fowler, 1991），以及詹姆斯·坎布里奇（James Cambridge）与杰夫·汤普森（Jeff Thompson）、菲利普·琼斯（Phillip W. Jones）、乔尔·斯普林（Joel Spring）和朱莉·马修斯（Julie Matthews）与拉温德·西杜（Ravinder Sidhu）的批判国际教育研究（Cambridge & Thompson, 2004; Jones, 1998; Spring, 2004; Matthews & Sidhu, 2005）。
 > - **形成路径** 邱玉蟾先区分中性的教育国际化过程与承载目的的国际教育，再经由批判[[Document|文献]]综整提炼出四种主导意识形态，随后抽取行动主体取向（国家中心与否）与文化结构取向（差异与趋同）构建正交坐标，并叠加三层同心圆呈现从传统国际关系场域到全球化时代的历史演变。
 
 ---

@@ -59,7 +59,7 @@ updated: 2026-12-14
 
 > [!boundary]- 概念边界
 > - 不等于 **[[International Education|国际教育]]** 教育国际化是达成提升国际素养与发展国际态度目标的中性过程；国际教育则进一步包含由[[Nationalism|民族主义]]、[[Internationalism|国际主义]]、[[Globalism|全球主义]]或[[Cosmopolitanism|世界主义]]赋予的深层目的。
-> - 广于 **[[Internationalization of Higher Education|高等教育国际化]]** 邱玉蟾修正卡维塔·潘迪特（Kavita Pandit, 2009）的高校四象限模型，将教育国际化的适用范围明确扩展至涵盖高等教育与中小学教育。
+> - 广于 **[[Internationalization of Higher Education|高等教育国际化]]** 邱玉蟾修正卡维塔·潘迪特（Kavita Pandit）的高校四象限模型（Pandit, 2009），将教育国际化的适用范围明确扩展至涵盖高等教育与中小学教育。
 > - 不等于 **招收国际学生** 部分国家将招收国际生纳入国际服务贸易并等同于国际教育，属于对教育国际化第三象限的片面化理解与误用。[[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]
 
 ---
