@@ -61,7 +61,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-05-26
-updated: 2026-11-19
+updated: 2026-12-13
 ---
 
 ---
@@ -142,6 +142,7 @@ updated: 2026-11-19
 
 > [!dev-timeline] 概念演变
 > - **2005 — 博士公民意识呼吁** Nerad 率先呼吁博士培养必须超越单纯的学术专精，涵盖公民参与和世界公民身份（world citizenship）的承诺。(Nerad, 2005, 引自 [[Argument_SpronkenSmith_2024_AEHE\|Spronken-Smith et al., 2024, p. 87]])
+> - **2007 — 国际文凭的三阶段全球公民框架** 在后冷战全球化语境下，国际文凭组织前任总干事乔治·沃克（George Walker）将全球公民培育划分为国际意识（食物、节日、服饰、名人和民俗）、全球意识（理解相互依存）与全球公民（基本人权与行动责任）三阶段，使课程重心从历史外语转向科学、技术、工程和数学（STEM）与商科。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022)]]
 > - **2011 — 四维[[Analytic Framework\|分析框架]]建立** O'Brien 提出包含数字、文化与社会沟通的三素养分析框架，后经 Spronken-Smith (2018) 补充“环境素养”演变为经典的四维分析模式。(O'Brien, 2011, 引自 [[Argument_SpronkenSmith_2024_AEHE\|Spronken-Smith et al., 2024, pp. 87–88]])
 > - **2022–2024 — 高教[[Graduate Attributes\|毕业生特质]]检视** Wong et al. 揭示英国本科高教特质的表面化修辞，Spronken-Smith et al. 将全球公民明确列为博士特质七域分类的独立维度，并通过[[Mixed Methods Research\|混合方法]]对 PhD 毕业生的实证数据进行了赤字确诊。([[Argument_Wong_2022_HERD\|Wong et al., 2022, p. 1347]]; [[Argument_SpronkenSmith_2024_AEHE\|Spronken-Smith et al., 2024, pp. 98–99]])
 
@@ -193,3 +194,4 @@ updated: 2026-11-19
 > - [[Argument_Wong_2022_HERD\|Wong et al. (2022)]] — 检视了英国高校本科毕业生特质[[Discourse|话语]]，指出了全球公民话语的极高纸面覆盖度与其极低的环境、外语应用度之间的张力。
 > - [[Argument_Klerides_2023_CE\|Klerides (2023)]] — 从 Wight 的三个传统理论深度剖析了该概念，指出了其在理性主义中的国际社会强化逻辑与在[[Revolutionism\|革命主义]]中的[[Geopolitics|地缘政治]][[Re-Westernisation\|再西方化]]实质。
 > - [[Argument_Beech_2009_CE\|Beech (2009a)]] — 提到了多边组织将跨国非政府组织（NGO）视为新兴“全球公民社会”的代表以谋求合法性的宏观政策逻辑。
+> - [[Argument_Wu_2022_SFE\|伍绍杨等 (2022)]] — 梳理国际文凭从世界公民转向三阶段全球公民框架的演变，揭示其新自由主义技能化与阶层再生产倾向。
