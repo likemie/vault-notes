@@ -2,11 +2,11 @@
 title: Luuise
 aliases:
   - 路易斯程序
-summary: "德语区学校发展的微观行动研究程序，教师以学生可即时反馈的可视化课堂数据为基础，经历诊断、SMART目标设定、策略选择、数据嵌入实施与师生共同评估五个步骤"
+summary: "德语区本土化教师微观行动研究方法，回避行政问责式评估话语，以诊断、SMART目标、效应量检索、嵌入式数据收集与师生共同评估五步循环改良课堂教学困境"
 type: method
 method_type: mixed
 method_family: "mixed"
-method_related_count: 14
+method_related_count: 15
 method_related_level: 1
 method_related_stars: "⭐"
 method_related_color: "#fef3c7"
@@ -26,6 +26,7 @@ related_concepts:
   - "[[Causality]]"
   - "[[Problem Finding]]"
   - "[[Metacognition]]"
+  - "[[Learner Autonomy]]"
   - "[[Classroom Management]]"
 related_methods:
   - "[[Action Research]]"
@@ -84,6 +85,9 @@ updated: 2026-12-13
 > - **先后顺序** 质性问题诊断与 SMART 目标设定先行，随后在教学实施中并行采集量化反馈数据并结合师生协商解读。
 > - **整合点** 在课堂实时数据收集环节，将教师的循证策略设计与学生的即时反馈表征合并为同一教学过程。
 > - **整合逻辑** 通过轻量化的可视化反馈降低数据采集负担，使证据生成直接服务于师生共同调节课堂行为。
+
+> [!case] 典型案例：瑞士图恩[[Gymnasium|文理中学]]（Gymnasium Thun）的课堂噪音调节
+> 一位教师面临小组合作与[[Learner Autonomy|自主学习]]阶段噪音过大、反复训诫无效的困境，通过将问题诊断为学生缺乏对适宜学习环境的自我调节意识，从效应量数据库检索自我调节策略与元认知干预，设定“三周内 70% 以上学生认为噪音可接受”的 SMART 目标，并引入红黄绿交通灯卡片作为课堂实时数据工具，使学生直接看见反馈并共同调整规则，三周后以量化数据评估达成度并固化常规 [[Argument_Peng_Wu_2026_JHE|(彭正梅和伍绍杨, 2026, p. 105)]]。
 
 ---
 

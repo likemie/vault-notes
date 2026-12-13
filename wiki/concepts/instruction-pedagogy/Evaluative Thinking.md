@@ -3,7 +3,7 @@ title: Evaluative Thinking
 aliases:
   - 评估性思维
   - 评价性思考
-summary: "可见的学习模型中的核心实践机制，指教师将每项教学决策视为有待检验的假设，通过诊断性推理、证据意识与偏见觉察持续评估自身教学对学生学习的影响"
+summary: "可见的学习模型中将效应量证据转化为课堂决策的核心机制，指教师以学生学习证据检验教学假设，涵盖诊断性推理、证据意识与偏见觉察并驱动从常规专家向适应性专家转化"
 type: concept
 domain: "instruction-pedagogy"
 related_count: 12
