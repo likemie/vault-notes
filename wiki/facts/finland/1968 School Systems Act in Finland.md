@@ -13,7 +13,7 @@ subtype: policy
 region: finland
 fact_region: "finland"
 fact_kind: "policy"
-fact_related_count: 5
+fact_related_count: 6
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#dbeafe"
@@ -33,10 +33,11 @@ related_arguments:
   - "[[Argument_Sahlgren_2015_CPS]]"
 related_facts:
   - "[[Gesamtschule]]"
+  - "[[Gymnasium]]"
 confidence: medium
 status: active
 created: 2026-11-06
-updated: 2026-11-21
+updated: 2026-12-13
 ---
 
 ---
@@ -54,7 +55,7 @@ updated: 2026-11-21
 
 > [!policy-design] 政策设计
 > - **政策目标** 消除早期学业考试分流引发的阶级固化，保障全体公民享有均等的基础教育机会与直通高中及大学的法权基础。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, pp. 7, 11)]]
-> - **适用对象** 芬兰全国各市镇地方政府、全体公立与私立文法中学、小学以及全体入读学龄儿童。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, pp. 7, 11)]]
+> - **适用对象** 芬兰全国各市镇地方政府、全体公立与私立[[Gymnasium|文法中学]]、小学以及全体入读学龄儿童。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, pp. 7, 11)]]
 > - **政策工具** 设立国家全额财政拨款托底、建立统一中央指令性大纲、推行市级综合学校管理委员会，并大幅扩张随班兼职特殊教育资源以应对[[Heterogeneity|异质性]]班级挑战。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, pp. 7, 11–12)]]
 > - **约束机制** 强制市镇按中央时间表分步接管私立文法中学并实行公立合并，取消一切形式的初中阶段升学选拔淘汰考试。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, pp. 7, 11)]]
 

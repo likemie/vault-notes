@@ -7,7 +7,7 @@ aliases:
 summary: "以异质性小组为基本组织形式，依托积极互赖、面对面互动与个体责任协同促进学生学业成就、高阶思维与社会情感发展的社会建构主义教学范式；二阶元分析证实其对多维产出具有稳健促进效应（ES = 0.71），在高阶思维技能上的提升最为突出（ES = 0.76），并受具体技术与学科情境显著调节。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 70
+related_count: 71
 related_level: 7
 related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
@@ -27,6 +27,7 @@ related_concepts:
   - "[[Task Structure]]"
   - "[[Individualised Instruction]]"
   - "[[Wicked Problem]]"
+  - "[[Student Self-Assessment]]"
   - "[[Jigsaw]]"
   - "[[Group Investigation]]"
   - "[[Cooperative Integrated Reading and Composition]]"
@@ -96,7 +97,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-08-24
-updated: 2026-12-05
+updated: 2026-12-13
 ---
 
 > [!def] Cooperative Learning
@@ -135,7 +136,7 @@ updated: 2026-12-05
 > - **促进性面对面互动（Promotive Face-to-Face Interaction）** 组员通过面对面交流，相互解释概念内涵、分享认知资源、提供建设性反馈并进行深层认知重构。
 > - **个体责任（Individual Accountability）** 每个成员均须对掌握全部学习材料承担独立考核责任，杜绝同伴替代作答与消极搭便车现象。
 > - **人际与小群体技能（Interpersonal and Small Group Skills）** 教师显性指导并系统训练学生的沟通表达、同理倾听、团队领导、人际信任与建设性冲突化解技能。
-> - **小组自我评价（Group Processing）** 小组在活动后定期反思互动过程与协作效能，识别促进或阻碍目标达成的关键行为并协商改进策略。[[Argument_Gungor_2026_CP\|(Güngör et al., 2026, p. 2)]]
+> - **小组[[Student Self-Assessment|自我评价]]（Group Processing）** 小组在活动后定期反思互动过程与协作效能，识别促进或阻碍目标达成的关键行为并协商改进策略。[[Argument_Gungor_2026_CP\|(Güngör et al., 2026, p. 2)]]
 
 > [!frames-ref] 合作学习的十四种经典技术形态（Yang, 2023 梳理）
 > - **[[Jigsaw\|拼图教学法]]（Jigsaw / Aronson）** 将学习材料拆分为若干独立板块，组员先进入专家组共同钻研特定板块，掌握后返回母组轮流向同伴传授，拼合全貌。

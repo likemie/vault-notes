@@ -7,7 +7,7 @@ title: "Argument_Sahlgren_2015_CPS"
 argument_key: "Argument_Sahlgren_2015_CPS"
 argument_display_title: "Real Finnish Lessons: The true story of an education superpower"
 argument_kind: "report"
-argument_related_count: 88
+argument_related_count: 89
 argument_related_level: 8
 argument_related_stars: "💎💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -29,7 +29,7 @@ related_theories:
   - "[[Wealth Effect in Education]]"
 status: active
 created: 2026-11-06
-updated: 2026-11-21
+updated: 2026-12-13
 tags:
   - theme/pisa
   - theme/comparative-education
@@ -74,6 +74,7 @@ related_concepts:
   - "[[Eget Arbete]]"
   - "[[Falsification]]"
   - "[[Immigrant Status]]"
+  - "[[Student Attitude]]"
   - "[[Student-Teacher Relationship]]"
   - "[[Paradigm]]"
   - "[[Flipped Classrooms]]"
@@ -362,7 +363,7 @@ related_methods:
 > [!factors] 富裕社会文化转型对学习动力的消解
 > - **富裕阶段跨越财富拐点** 芬兰人均国内生产总值追平斯堪的纳维亚均值后，后物质主义价值全面抬头，对闲暇、自我表达与生活享受的追求压倒了艰苦求学，财富效应跨越临界拐点进入抑制区间（pp. 36–38, 51–53）。
 > - **课外自主阅读习惯雪崩** 国际评估确证所有科目测试实质上均深度依赖广泛的文本阅读理解能力。而在 2000 至 2009 年间，芬兰 15 岁学生中每日自主阅读超过 30 分钟的比例从 48% 急剧崩塌至 34%，跌幅在北欧各国中最为惨烈（pp. 51–52）。
-> - **传统纪律与努力认同淡化** 纵向社会学调研显示，芬兰 15 岁学生对学校制度的认同度以及支持刻苦学习的积极态度在 2001 至 2012 年间显著退坡，负面厌学态度大幅攀升（Hautamäki et al., 2013；见 pp. 50–51）。
+> - **传统纪律与努力认同淡化** 纵向社会学调研显示，芬兰 15 岁学生对学校制度的认同度以及支持刻苦学习的积极[[Student Attitude|态度]]在 2001 至 2012 年间显著退坡，负面厌学态度大幅攀升（Hautamäki et al., 2013；见 pp. 50–51）。
 > - **[[Student-Teacher Relationship|师生关系]]升温伴随纪律松弛** 欧洲价值观调查与世界卫生组织[[Health Behaviour in School-aged Children|学龄儿童健康行为调查]]（HBSC）数据显示，学生感知到的教师关切度（从 18% 上升至 32%）与课堂发言自由度显著提高，传统严格的权威氛围趋于融化，但伴随而来的是课堂纪律涣散与学习专注度滑落；即便后续官方推行诸如KiVa反欺凌项目等全校性干预方案以期改善同伴关系与校园气候，仍未能阻遏纪律滑坡带来的学术衰退（pp. 53–56, 61）。
 
 > [!sub-claim] 3. 课堂盲目转向以学生为中心的探究学习，直接损害了基础学业表现

@@ -8,9 +8,9 @@ aliases:
 summary: "比较教育与教育政策中指向学生跨校、跨区或跨国空间位移的核心构念；在欧美政策话语中呈现对立的治理逻辑，既被欧洲一体化塑造成培育公民认同与灵活就业能力的制度资产，又在美国绩效问责制下被问题化为表征贫困、学业阻滞与学校失范的流动漂泊；在发展型大国南南合作中则体现为国家奖学金驱动的双向话语与单向供给张力，并推动合作载体由单纯留学生流动迈向产教融合实体共建。"
 type: concept
 domain: "comparative-education"
-related_count: 74
-related_level: 7
-related_stars: "💎💎⭐"
+related_count: 86
+related_level: 8
+related_stars: "💎💎⭐⭐"
 related_color: "#ddd6fe"
 tags:
   - concept/comparative-education
@@ -35,6 +35,7 @@ related_concepts:
   - "[[Disciplina and Doctrina]]"
   - "[[Going Native]]"
   - "[[Policy Borrowing]]"
+  - "[[Scale in Higher Education]]"
   - "[[Cultural Capital]]"
   - "[[Document]]"
   - "[[Lifelong Learning]]"
@@ -44,6 +45,7 @@ related_concepts:
   - "[[Educational Diplomacy]]"
   - "[[Alumnus Effect]]"
   - "[[Para-Diplomatic Roles]]"
+  - "[[Brain Drain]]"
   - "[[Transnational Education]]"
   - "[[Education Export]]"
   - "[[Teacher Mobility]]"
@@ -53,10 +55,13 @@ related_concepts:
   - "[[STEM Education]]"
   - "[[School Choice]]"
   - "[[Public Diplomacy]]"
+  - "[[Regionness]]"
   - "[[English-Medium Instruction in Higher Education]]"
+  - "[[Epistemology]]"
 related_theories:
   - "[[Spatial Governmentality]]"
   - "[[Governmentality]]"
+  - "[[Developmental State]]"
 related_methods:
   - "[[Discourse Analysis]]"
   - "[[Effect Size]]"
@@ -65,6 +70,9 @@ related_methods:
   - "[[Semi-structured Interview]]"
   - "[[Qualitative Interview]]"
   - "[[Mixed Methods Research]]"
+  - "[[Critical Policy Analysis]]"
+  - "[[In-depth Interview]]"
+  - "[[Elite Interview]]"
 related_facts:
   - "[[Belt and Road Initiative]]"
   - "[[EU]]"
@@ -78,11 +86,15 @@ related_facts:
   - "[[Silk Road Scholarship]]"
   - "[[ASEAN]]"
   - "[[Confucius Institute]]"
+  - "[[AIMS Programme]]"
+  - "[[ASEAN Plus Three Working Group on Mobility and Quality Assurance of Higher Education]]"
   - "[[Forum on China-Africa Cooperation]]"
   - "[[Belt and Road Education Action Plan]]"
   - "[[Institute of South-South Cooperation and Development]]"
   - "[[Sino-Africa Joint Research Center]]"
   - "[[Ministry of Education of the People's Republic of China]]"
+  - "[[Asia-Europe Meeting]]"
+  - "[[CAMPUS Asia]]"
 related_arguments:
   - "[[Argument_Sobe_Fischer_2009_MobilityMigration]]"
   - "[[Argument_Woo_2023_HEP]]"
@@ -103,7 +115,7 @@ related_persons:
 confidence: high
 status: active
 created: 2026-10-10
-updated: 2026-12-07
+updated: 2026-12-13
 ---
 
 ---
@@ -137,8 +149,8 @@ updated: 2026-12-07
 ---
 
 > [!feature] 核心要素
-> - **流动的空间尺度与方向（Spatial Scales & Trajectories）** 涵盖学年内社区就近转学、城乡间季节性跨区域流动，以及跨越国界的洲际高等教育学分转移、学位攻读与高端专业人才访学。[[Argument_Sobe_Fischer_2009_MobilityMigration|(Sobe & Fischer, 2009, pp. 362–364)]]; [[Argument_King_2020_ECNUROE|(King, 2020, pp. 224, 226)]]
-> - **政策价值的多重编码（Normative Encoding）** 自主自愿的跨国位移被赋予跨[[Cultural Capital|文化资本]]光环，受制于生计困境的频繁转校被贴上失范标签，而发展型国家的跨国流动则由早期的外事引援升级为服务经贸走廊、兼顾学历教育与职业技术培训的战略纽带。[[Argument_Sobe_Fischer_2009_MobilityMigration|(Sobe & Fischer, 2009, p. 361)]]; [[Argument_King_2020_ECNUROE|(King, 2020, pp. 222–223, 230)]]
+> - **流动的[[Scale in Higher Education|空间尺度]]与方向（Spatial Scales & Trajectories）** 涵盖学年内社区就近转学、城乡间季节性跨区域流动，以及跨越国界的洲际高等教育学分转移、学位攻读与高端专业人才访学。[[Argument_Sobe_Fischer_2009_MobilityMigration|(Sobe & Fischer, 2009, pp. 362–364)]]; [[Argument_King_2020_ECNUROE|(King, 2020, pp. 224, 226)]]
+> - **政策价值的多重编码（Normative Encoding）** 自主自愿的跨国位移被赋予跨[[Cultural Capital|文化资本]]光环，受制于生计困境的频繁转校被贴上失范标签，而[[Developmental State|发展型国家]]的跨国流动则由早期的外事引援升级为服务经贸走廊、兼顾学历教育与职业技术培训的战略纽带。[[Argument_Sobe_Fischer_2009_MobilityMigration|(Sobe & Fischer, 2009, p. 361)]]; [[Argument_King_2020_ECNUROE|(King, 2020, pp. 222–223, 230)]]
 > - **空间规训与准入门槛（Spatial Enclosures & Access Regulation）** 学校通过学籍注册、户籍证明、绩效报告卡以及全额政府奖学金配额，对流动个体实施制度性资格筛选与资源配给。[[Argument_Sobe_Fischer_2009_MobilityMigration|(Sobe & Fischer, 2009, pp. 360–361)]]; [[Argument_Woo_2023_HEP|(Woo, 2023, p. 692)]]
 > - **流动载体的实体化演变（Institutional Embedding）** 在[[South-South Cooperation|南南合作]]与跨国基建产能合作中，学生流动逐步突破纯粹个人跨国流转的传统模式，同在海外共建的实体实训工坊（如[[Luban Workshop|鲁班工坊]]）、常设治理学院与联合研究中心相嵌套。[[Argument_King_2020_ECNUROE|(King, 2020, pp. 224–227)]]
 
@@ -208,7 +220,7 @@ updated: 2026-12-07
 > **生源定向吸纳、双重时间传导机制与地缘安全边界** 考察东南亚在华留学生流动指出，中国依托高水平大学科研平台声誉与国家政府奖学金，推动东盟赴华留学生从 2016 年约 7 万人增至 2018 年约 8 万人。跨国学生流动通过双重时间机制发挥[[Educational Diplomacy|教育外交]]功能：短期微观层面激活[[Alumnus Effect|校友效应]]（Alumnus Effect），借助日常跨文化接触打破刻板印象；长期宏观层面培育[[Para-Diplomatic Roles|准外交角色]]（Para-diplomatic Roles），在回国后进入政商学界充当政策沟通纽带。这一机制受到深层地缘安全焦虑与南海管辖权争议制约，难以自发消除合作国民间的战略防范心理。[[Argument_Velasco_2022_CSJ|(Velasco, 2022, pp. 83–86)]]
 
 > [!claim] [[Argument_Dang_2017_ORE|Dang (2017)]]
-> **东盟自愿学分流动与大国竞争下的生源流失风险** 结合东盟国际学生流动项目（AIMS）与东盟与中日韩高等教育流动与质量保障工作组（APT-WG）实践指出，东南亚通过自愿互惠机制连接 7 国逾 60 所骨干大学，在不强求统一学制的前提下促进了弹性学分互认；但在东盟与中日韩等次区域合作中，外部大国以丰富奖学金主导流动议程，东盟内部流动面临单向流向外部大国的人才流失风险。[[Argument_Dang_2017_ORE|(Dang, 2017, pp. 9–12)]]
+> **东盟自愿学分流动与大国竞争下的生源流失风险** 结合[[AIMS Programme|东盟国际学生流动项目]]（AIMS）与[[ASEAN Plus Three Working Group on Mobility and Quality Assurance of Higher Education|东盟与中日韩高等教育流动与质量保障工作组]]（APT-WG）实践指出，东南亚通过自愿互惠机制连接 7 国逾 60 所骨干大学，在不强求统一学制的前提下促进了弹性学分互认；但在东盟与中日韩等次区域合作中，外部大国以丰富奖学金主导流动议程，东盟内部流动面临单向流向外部大国的[[Brain Drain|人才流失]]风险。[[Argument_Dang_2017_ORE|(Dang, 2017, pp. 9–12)]]
 
 > [!claim] [[Argument_Nordtveit_2011_IJED|Nordtveit (2011)]]
 > **双边奖学金激增、本科技能导向与归国就业脱节** 马克·诺特维特考察喀麦隆学生赴华流动指出，双边政府全额奖学金供给呈现非对称性激增：2009 年提供 40 个名额即吸引 350 余名本土申请者竞逐，跃居喀第一大奖学金来源国；与西方侧重选拔精英攻读高阶研究生文凭不同，中方奖学金多投向工科、实用技术与语言等本科层次。然而，这种流动面临严峻的归国就业脱节困境：中资跨国基建企业多从国内自带工程技术骨干，加之受援国本土工业薄弱且公共科层缺乏相应编制，导致大批留华毕业生归国后面临就业无门的失业窘境，削弱了学生流动推动本土发展的长期效能。[[Argument_Nordtveit_2011_IJED|(Nordtveit, 2011, pp. 101–103)]]
@@ -299,10 +311,10 @@ updated: 2026-12-07
 > | [[Argument_Zhu_Yang_2023_HEP\|Zhu and Yang (2023)]] | 2008–2018 年在华留学生官方统计及 40 名中柬高教项目知情人（涵盖 16 名在华留学生与 24 名部委官员、大学领导与学者） | 定性[[Case Study\|案例研究]]（[[Semi-structured Interview\|半结构化访谈]]结合教育部统计年鉴追踪） | 留学生学科结构变迁、一带一路共建国生源占比、[[STEM Education\|STEM]] [[School Choice\|择校]]拉动力及课堂教学体验 | 在华理工科（[[STEM Education\|STEM]]）留学生比例由 8.55%（2008）激增至 16.69%（2018），语言进修生比例自 55.74% 降至 37.68%；一带一路共建国生源占 52.95%；世界一流工程学科声誉直接促成跨国转学抉择；单向灌输教学降低学业满意度 | — | 揭示南南跨境学生流动由单纯语言进修向高精尖工程科技的结构性转移，以及微观教学体验对流动吸引力的制约 |
 > | [[Argument_Zhu_Yang_2025_HE\|Zhu and Yang (2025)]] | 2008–2018 年在华[[ASEAN\|东盟]]留学生统计与在华柬埔寨留学生深度[[Qualitative Interview\|质性访谈]]样本（25 名学生及 10 名涉外管理干部与导师） | 政策文件与统计数据追踪结合半结构化质性访谈 | 东盟在华留学生规模结构、专业分布及学业考核标准 | 2018 年在华东盟留学生达 98,823 人（占全华留学生总数 20.08%，较 2008 年增长近两倍），理工科（[[STEM Education\|STEM]]）达 20,813 人（占 33.00% 居各学科首位）；部分高校存在将国际学生及格线降至 45 分（本土学生为 60 分）现象 | — | 聚焦中柬高教流动与东盟来华案例，反映以国家战略和基建合作为依托的南南高教流动动态 |
 > | [[Argument_Custer_2021_AidData\|Custer et al. (2021)]] | 南亚与中亚 13 国（2015–2019 年）跨国学生流动与奖学金体系 | 跨国[[Mixed Methods Research\|混合方法]]评估（行政资助追踪与多源数据库汇总） | 签证办理费用、政府奖学金总量、全英文项目占比与生源排名 | 签证费 $\le\$50$（平均 48 美元）；累计提供约 358,000 份奖学金；66.4% 南亚合作项目采用英文授课；成为中亚第二大、南亚第三大留学目的地国 | — | 聚焦南亚与中亚地缘走廊，反映[[Public Diplomacy\|公共外交]]与教育援助驱动的区域学生流动特征 |
-> | [[Argument_Velasco_2022_CSJ\|Velasco (2022)]] | 2014–2018 年在华外国留学生统计与东南亚赴华留学生群体 | 官方统计数据追踪与教育外交政策分析 | 留学生总量、东盟在华生源规模及时间传导机制 | 全国留学生由 2014 年 37.7 万人增至 2018 年 49.2 万人；东南亚在华留学生由 2016 年约 7 万人增至 2018 年约 8 万人；微观校友效应与宏观准外交中介 | — | 揭示区域性生源定向吸纳机制及向地缘战略互信转化的政治安全边界 |
-> | [[Argument_Indrarajah_2026_NJCIE\|Indrarajah (2026)]] | 东南亚国家联盟（ASEAN）高等教育跨境学生流动与跨国合作机制 | 批判性政策分析（CPA）与文献综合考察 | 区域内学生流动占比、对外依附流向 | 东南亚跨境留学生中仅约 10% 选择在区域内部国家间流动，绝大部分单向流向欧美及东亚大国（中、日），揭示出内生区域流动与本土人才培养资源的严重匮乏 | — | 反映东盟跨国高教流动对外单向依附与区域内生一体化不足的结构性矛盾 |
-> | [[Argument_Dang_2017_ORE\|Dang (2017)]] | 东南亚国家联盟（ASEAN）及其对话伙伴（中日韩 ASEAN+3、欧盟 ASEM）高等教育区域治理与跨国合作机制 | 质性多案例研究与政策文献追踪结合 30 余场深度访谈 | 区域学生流动项目覆盖（AIMS、CAMPUS Asia）、规制壁垒与生源流向格局 | AIMS 项目依托自愿互惠连接 7 国逾 60 所骨干大学推行灵活学分转移，规避了刚性学制限制；但东盟内部学生流动占比仍偏低，面临单向流向外部大国（中日韩及欧美）的生源流失风险与跨洲双向流动失衡 | — | 揭示自愿网络化协调在促进次区域学分流动上的务实弹性，以及东盟内部一体化流动相较于外向依附流动的深层结构性弱势 |
-> | [[Argument_Nordtveit_2011_IJED\|Nordtveit (2011)]] | 喀麦隆对华教育流动与合作项目（1993–2009 年） | 质性单国度案例研究（31 位关键知情人访谈与现场考察） | 奖学金配额、短训规模、孔院注册及联合培养规模 | 2009 年提供 40 个政府全额奖学金名额（申请人数超 350 人，跃居喀第一大奖学金供给国）；年培训 100–110 名技术人员与公务员；2009 年底孔院注册学员约 3000 人；微生物联合项目培养 28 名硕博研究生 | — | 揭示以本科与实用技术为重心的双边留学生吸纳特征，以及中资基建自带劳工导致的归国对口就业脱节边界（pp. 101–105） |
+> | [[Argument_Velasco_2022_CSJ\|Velasco (2022)]] | 2014–2018 年在华外国留学生统计与东南亚赴华留学生群体 | 官方统计数据追踪与教育外交政策分析 | 留学生总量、东盟在华生源规模及时间传导机制 | 全国留学生由 2014 年 37.7 万人增至 2018 年 49.2 万人；东南亚在华留学生由 2016 年约 7 万人增至 2018 年约 8 万人；微观校友效应与宏观准外交中介 | — | 揭示[[Regionness\|区域性]]生源定向吸纳机制及向地缘战略互信转化的政治安全边界 |
+> | [[Argument_Indrarajah_2026_NJCIE\|Indrarajah (2026)]] | 东南亚国家联盟（ASEAN）高等教育跨境学生流动与跨国合作机制 | [[Critical Policy Analysis\|批判性政策分析]]（CPA）与文献综合考察 | 区域内学生流动占比、对外依附流向 | 东南亚跨境留学生中仅约 10% 选择在区域内部国家间流动，绝大部分单向流向欧美及东亚大国（中、日），揭示出内生区域流动与本土人才培养资源的严重匮乏 | — | 反映东盟跨国高教流动对外单向依附与区域内生一体化不足的结构性矛盾 |
+> | [[Argument_Dang_2017_ORE\|Dang (2017)]] | 东南亚国家联盟（ASEAN）及其对话伙伴（中日韩 ASEAN+3、欧盟 [[Asia-Europe Meeting\|ASEM]]）高等教育区域治理与跨国合作机制 | 质性多案例研究与政策文献追踪结合 30 余场[[In-depth Interview\|深度访谈]] | 区域学生流动项目覆盖（AIMS、[[CAMPUS Asia]]）、规制壁垒与生源流向格局 | AIMS 项目依托自愿互惠连接 7 国逾 60 所骨干大学推行灵活学分转移，规避了刚性学制限制；但东盟内部学生流动占比仍偏低，面临单向流向外部大国（中日韩及欧美）的生源流失风险与跨洲双向流动失衡 | — | 揭示自愿网络化协调在促进次区域学分流动上的务实弹性，以及东盟内部一体化流动相较于外向依附流动的深层结构性弱势 |
+> | [[Argument_Nordtveit_2011_IJED\|Nordtveit (2011)]] | 喀麦隆对华教育流动与合作项目（1993–2009 年） | 质性单国度案例研究（31 位[[Elite Interview\|关键知情人访谈]]与现场考察） | 奖学金配额、短训规模、孔院注册及联合培养规模 | 2009 年提供 40 个政府全额奖学金名额（申请人数超 350 人，跃居喀第一大奖学金供给国）；年培训 100–110 名技术人员与公务员；2009 年底孔院注册学员约 3000 人；微生物联合项目培养 28 名硕博研究生 | — | 揭示以本科与实用技术为重心的双边留学生吸纳特征，以及中资基建自带劳工导致的归国对口就业脱节边界（pp. 101–105） |
 
 ---
 
@@ -331,5 +343,5 @@ updated: 2026-12-07
 > - [[Argument_Zhu_Yang_2025_HE|Zhu and Yang (2025)]] — 考察中国对[[ASEAN|东盟]]留学生流动的峰会驱动周期，揭示留学生对当代工业基础设施与社会治理经验的认同倾向，以及超国民待遇和考核降格引发的制度张力与声誉风险（pp. 6–10）。
 > - [[Argument_Custer_2021_AidData|Custer et al. (2021)]] — 针对南亚与中亚 13 国考察跨国学生流动机制，揭示低签证成本、大规模政府奖学金（35.8 万份）与高比例全[[English-Medium Instruction in Higher Education|英文授课项目]]（66.4%）对非对称教育流动的支撑作用与吸纳效能（pp. 31–34）。
 > - [[Argument_Velasco_2022_CSJ|Velasco (2022)]] — 结合东南亚在华留学生规模增长与区域生源结构，提出学生流动发挥作用的短期“校友效应”与长期“准外交角色”双重时间机制，并揭示地缘领土争议对教育好感向高阶政治互信转化的阻滞边界（pp. 83–86）。
-> - [[Argument_Indrarajah_2026_NJCIE|Indrarajah (2026)]] — 从认识论去殖民化视角揭示东南亚跨境学生流动中区域内部流动仅占约 10% 的结构性失衡，批判对外单向依附流动的现状，主张推进高教共同空间全员参与以建立本土人才循环网络（pp. 6–7, 13–15）。
+> - [[Argument_Indrarajah_2026_NJCIE|Indrarajah (2026)]] — 从[[Epistemology|认识论]]去殖民化视角揭示东南亚跨境学生流动中区域内部流动仅占约 10% 的结构性失衡，批判对外单向依附流动的现状，主张推进高教共同空间全员参与以建立本土人才循环网络（pp. 6–7, 13–15）。
 

@@ -11,7 +11,7 @@ aliases:
 summary: "基于逻辑规则与领域证据，对多重线索与信息进行批判性审视、筛选、演绎推导并辐合至唯一最优解的确定性认知加工过程。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 37
+related_count: 39
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Cognitive Offloading]]"
   - "[[Working Memory]]"
   - "[[Chain of Evidence]]"
+  - "[[Student Attitude]]"
   - "[[Reflexivity]]"
   - "[[Argument Mapping]]"
   - "[[Dialogue in Education]]"
@@ -39,6 +40,7 @@ related_concepts:
   - "[[Graphic Organizer]]"
   - "[[Epistemic Friction]]"
   - "[[Problem Solving]]"
+  - "[[Instructional Design]]"
   - "[[Alienation]]"
   - "[[Epistemology]]"
   - "[[Paradigm]]"
@@ -68,7 +70,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-08-25
-updated: 2026-11-15
+updated: 2026-12-13
 ---
 
 （聚合思维 / 辐合性认知加工）
@@ -93,7 +95,7 @@ updated: 2026-11-15
 > [!boundary]- 概念边界辨析
 > - **不等于 低阶记忆检索（Low-Order Recall）** 聚合思维不仅要求提取已知事实，更要求在[[Working Memory\|工作记忆]]中整合复杂约束条件，执行多步演绎推导与[[Chain of Evidence\|证据链]]条排查。
 > - **不等于 [[Divergent Thinking\|发散思维]]（Divergent Thinking）** 发散思维追求构想数量、多样性与独创性；聚合思维追求推理严密性、证据适切性与结论最优性。
-> - **不等于 [[Critical Thinking\|批判性思维]]全部（Critical Thinking as a Whole）** 批判性思维还包含怀疑倾向、[[Metacognition\|元认知]]监控与反思态度；聚合思维是其执行形式逻辑推导与方案辐合的核心认知执行构件。
+> - **不等于 [[Critical Thinking\|批判性思维]]全部（Critical Thinking as a Whole）** 批判性思维还包含怀疑倾向、[[Metacognition\|元认知]]监控与反思[[Student Attitude|态度]]；聚合思维是其执行形式逻辑推导与方案辐合的核心认知执行构件。
 
 ---
 
@@ -164,7 +166,7 @@ updated: 2026-11-15
 > [!contrast-table] 所有命题归纳
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
-> | **双元协同反馈回路命题** | 聚合思维与发散思维循环互补，共同支撑[[Problem Solving\|复杂问题解决]]与创造力 | 创新人才培养与思维教学设计 | Ezzeldin (2017); [[Mark A. Runco\|Runco et al. (2026)]] |
+> | **双元协同反馈回路命题** | 聚合思维与发散思维循环互补，共同支撑[[Problem Solving\|复杂问题解决]]与创造力 | 创新人才培养与思维[[Instructional Design\|教学设计]] | Ezzeldin (2017); [[Mark A. Runco\|Runco et al. (2026)]] |
 > | **干预敏感度级差命题** | 图形组织器对聚合思维促进稳健（$g = 0.680$），但低于发散思维（$g = 1.167$） | 差[[Alienation\|异化]]认知工具教学选配 | [[Argument_Lei_Ding_Chiu_2026_ERR\|Lei et al. (2026)]] |
 > | **技术中介反思命题** | AI 对聚合思维赋能依赖[[Epistemology\|认识论]]摩擦支架，否则诱发心智外包与退化 | 智能教育环境中的批判思维培养 | Strobl et al. (2024); [[Argument_Li_2026_CEAI\|Li et al. (2026)]] |
 

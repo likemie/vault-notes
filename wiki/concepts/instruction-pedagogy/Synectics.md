@@ -9,7 +9,7 @@ aliases:
 summary: "由威廉·戈登创立的系统性创造力隐喻与类比训练理论与方法体系，以“使陌生变得熟悉，使熟悉变得陌生”为核心认知原则。通过直接类比、拟人类比、象征类比与幻想类比四大结构化操作支架，引导学习者在不同知识域与情感体验之间构建深层隐喻桥梁，系统克服功能固着并实现创造性飞跃。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 30
+related_count: 32
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -29,9 +29,11 @@ related_concepts:
   - "[[Problem Solving]]"
   - "[[Brainstorming]]"
   - "[[SCAMPER]]"
+  - "[[Learning Strategies]]"
   - "[[Wicked Problem]]"
   - "[[Causality]]"
   - "[[Avatar]]"
+  - "[[Cognitive Activation]]"
   - "[[Variable]]"
   - "[[Heterogeneity]]"
   - "[[Corporate R&D Labs]]"
@@ -58,7 +60,7 @@ related_persons: []
 confidence: high
 status: active
 created: 2026-09-03
-updated: 2026-11-03
+updated: 2026-12-13
 ---
 
 ---
@@ -88,7 +90,7 @@ updated: 2026-11-03
 > |---|---|---|---|---|
 > | **核心突破机制** | **四大类比支架（拟人/直接/象征/幻想）** | 阶段式发散与辐合认知循环 | 39 矛盾矩阵与 40 通用工程原理 | 7 大微观操作算子定向提问 |
 > | **认知加工通道** | **深层隐喻映射、具身移情、矛盾修辞** | 目标清晰化、发散构思与行动落地 | 逻辑抽象、系统演化与因果溯源 | 针对既有原型的局部重组与替换 |
-> | **情感与直觉卷入** | **极高**（强调拟人体验与情绪张力） | 中等（偏向理性认知策略调控） | 最低（强调算法化与客观规律） | 较低（聚焦物理构件与属性参数） |
+> | **情感与直觉卷入** | **极高**（强调拟人体验与情绪张力） | 中等（偏向理性[[Learning Strategies\|认知策略]]调控） | 最低（强调算法化与客观规律） | 较低（聚焦物理构件与属性参数） |
 > | **最适应用领域** | 跨学科概念迁移、工程拟态、诗性创新 | 综合性不良结构实践挑战 | 技术、硬件与物理系统复杂革新 | 既有工业品或生活流程微创新 |
 > | **在干预中的定位** | **经典系统流派（Comprehensive Program）** | 宏观全周期框架（Systemic Model） | 算法化方法学（Methodology） | 战术型启发工具（Technique-based） |
 
@@ -142,7 +144,7 @@ updated: 2026-11-03
 > **悖论张力与概念重组** 和谐的描述维持现有范畴稳定；矛盾修辞打破了原有概念网络的平衡，迫使心智升维思考。
 
 > [!claim] Gordon; Mansfield et al.
-> **矛盾失谐升维重构命题** [[Creativity Training\|创造力干预]]研究揭示，象征类比中“矛盾压缩词组（Compressed Conflict，如‘受控的自由’、‘冰冷的燃烧’）”的构建具有极强的认知激活效能。心理语言学机制表明：当大脑遭遇两个相互排斥的语义符号时，常规的线性逻辑回路发生中断，诱发强烈的认知失谐（Cognitive Dissonance）；为了化解这一语法与意义冲突，心智被迫向更高阶、包含这两种对立特质的全新上位范畴升维转向，从而直接催生出具备突破性架构的新概念。Gordon (1961); Mansfield, Busse and Krepelka (1978)
+> **矛盾失谐升维重构命题** [[Creativity Training\|创造力干预]]研究揭示，象征类比中“矛盾压缩词组（Compressed Conflict，如‘受控的自由’、‘冰冷的燃烧’）”的构建具有极强的[[Cognitive Activation|认知激活]]效能。心理语言学机制表明：当大脑遭遇两个相互排斥的语义符号时，常规的线性逻辑回路发生中断，诱发强烈的认知失谐（Cognitive Dissonance）；为了化解这一语法与意义冲突，心智被迫向更高阶、包含这两种对立特质的全新上位范畴升维转向，从而直接催生出具备突破性架构的新概念。Gordon (1961); Mansfield, Busse and Krepelka (1978)
 
 ---
 

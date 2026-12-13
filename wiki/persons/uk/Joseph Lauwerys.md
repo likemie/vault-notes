@@ -9,10 +9,10 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 35
-person_related_level: 3
-person_related_stars: "💎"
-person_related_color: "#ede9fe"
+person_related_count: 40
+person_related_level: 4
+person_related_stars: "💎⭐"
+person_related_color: "#fce7f3"
 born: "1902"
 died: "1981"
 lifespan: "1902–1981"
@@ -22,7 +22,9 @@ tags:
   - theme/history-of-education
 related_concepts:
   - "[[Navigation Metaphor in Comparative Education]]"
+  - "[[International Understanding]]"
   - "[[Scientific Method]]"
+  - "[[Student Attitude]]"
   - "[[International Education]]"
   - "[[Dialogue in Education]]"
   - "[[Nationalism]]"
@@ -30,6 +32,7 @@ related_concepts:
   - "[[Lecturing]]"
   - "[[Champ]]"
   - "[[Paradigm]]"
+  - "[[Regionness]]"
   - "[[Academic Iconography]]"
   - "[[Disciplinary Institutionalization]]"
   - "[[Geopolitics]]"
@@ -41,6 +44,7 @@ related_concepts:
   - "[[Allgemeine Pädagogik]]"
 related_theories: []
 related_methods:
+  - "[[Inference to the Best Explanation]]"
   - "[[Philosophical Analysis in Education]]"
   - "[[Problem Approach]]"
 related_persons:
@@ -54,6 +58,7 @@ related_persons:
   - "[[Wolfgang Mitter]]"
   - "[[Oskar Anweiler]]"
 related_facts:
+  - "[[National Institute of Education]]"
   - "[[Comparative Education Society in Europe]]"
   - "[[Comparative and International Education Society]]"
   - "[[UNESCO]]"
@@ -64,18 +69,18 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-06-08
-updated: 2026-12-09
+updated: 2026-12-13
 ---
 
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 英国比较教育学家，伦敦大学教育学院（Institute of Education, University of London, IOE）首任比较教育教授（1947 年就职），[[Comparative Education Society in Europe\|欧洲比较教育学会]]（[[Comparative and International Education Society\|Comparative Education Society]] in Europe, CESE）首任主席（1961–1967），[[UNESCO\|联合国教科文组织]]（United Nations Educational, Scientific and Cultural Organization, UNESCO）早期核心顾问。
+> - **身份位置** 英国比较教育学家，伦敦大学教育学院（[[National Institute of Education|Institute of Education]], University of London, IOE）首任比较教育教授（1947 年就职），[[Comparative Education Society in Europe\|欧洲比较教育学会]]（[[Comparative and International Education Society\|Comparative Education Society]] in Europe, CESE）首任主席（1961–1967），[[UNESCO\|联合国教科文组织]]（United Nations Educational, Scientific and Cultural Organization, UNESCO）早期核心顾问。
 > - **核心角色** 将比较教育学科体制化全面嵌入二战后的跨国多边合作网络，是理性主义国际关系传统在比较教育中的核心代表人物。
 > - **代表贡献** 确立英国比较教育大学独立教席与系所体制；联合创立 CESE 并通过个人会员制构筑跨越冷战阵营的学术自治网络；提出比较教育[[Navigation Metaphor in Comparative Education|航海隐喻]]，确立审慎的政策咨询导向与科学人道主义价值体系。[[Argument_Mitter_2009_Europe|(Mitter, 2009, pp. 89–90, 95–96)]]
 
 > [!citation-card] 人物定位的关键来源
-> 劳韦里斯作为联合国教科文组织最早的顾问之一，终身致力于国际理解、民主理想和科学人道主义。[[Argument_Klerides_2023_CE\|(Klerides, 2023, p. 425)]]
+> 劳韦里斯作为联合国教科文组织最早的顾问之一，终身致力于[[International Understanding|国际理解]]、民主理想和科学人道主义。[[Argument_Klerides_2023_CE\|(Klerides, 2023, p. 425)]]
 >
 > *Lauwerys, one of the first consultants of UNESCO, was deeply committed to 'international understanding', as well as 'democratic ideals' and 'scientific humanism'.*
 
@@ -84,9 +89,9 @@ updated: 2026-12-09
 > [!timeline] 生平与职涯
 > - **1947** 获任伦敦大学教育学院比较教育教授，成为英国首位比较教育教授，开创英国比较教育大学独立教席地位与体制化进程。[[Argument_Klerides_2023_CE\|(Klerides, 2023, p. 425)]]
 > - **1940年代末–1950年代** 担任[[UNESCO\|联合国教科文组织]]核心顾问，深入参与教科文组织教育调查专家会议与战后重建使命，推动比较教育学者直接参与战后国际多边政策实践。
-> - **1950年代末–1960年代初** 在伦敦大学教育学院与国王学院的学术环境中，不同于当时文化主义学派对实证社会学的防范与恐惧，始终保持对跨学科社会[[Scientific Method\|科学方法]]的开放包容态度。[[Argument_Cowen_2009_HistoryCreation\|(Cowen, 2009a, p. 9)]]
+> - **1950年代末–1960年代初** 在伦敦大学教育学院与国王学院的学术环境中，不同于当时文化主义学派对实证社会学的防范与恐惧，始终保持对跨学科社会[[Scientific Method\|科学方法]]的开放包容[[Student Attitude|态度]]。[[Argument_Cowen_2009_HistoryCreation\|(Cowen, 2009a, p. 9)]]
 > - **1961–1967** 携手联合国教科文组织汉堡教育研究所所长索尔·罗宾松（[[Saul B. Robinsohn|Saul Robinsohn]]）发起成立[[Comparative Education Society in Europe\|欧洲比较教育学会]]并当选首任主席；在创会宪章中力主确立“个人会员制”（而非代表各国政府或国家分支），有效抵御了各国政府行政干预，保护了冷战东西方学者开展学术对话的独立性与自由度。[[Argument_Mitter_2009_Europe|(Mitter, 2009, pp. 89–90)]]
-> - **1960年代–1970年代** 展开跨洲学术穿梭，深度连接日内瓦的[[Jean Piaget\|让·皮亚杰]]（Jean Piaget）与[[International Education\|国际教育]]局（International Bureau of Education, IBE）、巴西的阿尼西奥·特谢拉（Anísio Teixeira）以及日本的平冢益德（Masunori Hiratsuka），成为跨文化知识流通的枢纽节点。
+> - **1960年代–1970年代** 展开跨洲学术穿梭，深度连接日内瓦的[[Jean Piaget\|让·皮亚杰]]（Jean Piaget）与[[International Education\|国际教育]]局（International Bureau of Education, [[Inference to the Best Explanation|IBE]]）、巴西的阿尼西奥·特谢拉（Anísio Teixeira）以及日本的平冢益德（Masunori Hiratsuka），成为跨文化知识流通的枢纽节点。
 
 ---
 
@@ -103,7 +108,7 @@ updated: 2026-12-09
 > > [!thesis-quote] 考恩论劳韦里斯的跨洲网络与学科肖像反思（[[Argument_Cowen_2009_HistoryCreation|Cowen, 2009a]]）
 > > 贝雷迪与劳韦里斯在跨文化与跨大洲之间连接了人物与思想，并在各自机构、比较教育学会以及数代研究生中产生了深远影响，其卓越的[[Lecturing|讲课]]才能亦使他们在学科领域内享有盛誉。然而，这间接引出了一个更为广泛的历史学问题：我们并不真正理解自身的肖像学。[[Argument_Cowen_2009_HistoryCreation|(Cowen, 2009a, p. 9)]]
 > >
-> > *Both Bereday and Lauwerys linked persons and ideas across cultures and continents and for quite justifiable reasons... are well known in the field of study; but they indirectly raise a broader question. We do not understand our own iconographies.*
+> > *Both Bereday and Lauwerys linked persons and ideas across cultures and continents and for quite justifiable reasons... are well known in the [[Champ|field]] of study; but they indirectly raise a broader question. We do not understand our own iconographies.*
 
 ---
 
@@ -111,7 +116,7 @@ updated: 2026-12-09
 > - **理论路径** 确立了比较教育中的理性主义传统，与[[Michael Sadler|迈克尔·萨德勒]]（Michael Sadler）代表的现实主义国家竞争[[Paradigm|范式]]形成鲜明对照，为后来的[[International Education|国际教育]]合作研究构建了理论基石。[[Argument_Klerides_2023_CE|(Klerides, 2023, pp. 420–425)]]
 > - **方法路径** 打破战后英国部分学者对定量与实证社会学的抵触，主张将严谨的社会科学调查与哲学诠释相结合，拓展了比较教育的方法论包容度。[[Argument_Cowen_2009_HistoryCreation\|(Cowen, 2009a, p. 9)]]
 > - **政策路径** 深度参与[[UNESCO\|联合国教科文组织]]早期教育议程的制定，协助将比较分析工具制度化地引入跨国技术援助与战后教育重建政策。
-> - **跨国传播** 作为国际学术外交家，跨越大西洋、欧洲与亚洲，直接将比较教育的机构网络扩展至拉丁美洲与东亚，推动了日本比较教育学会等区域性学术团体的萌芽与联结。
+> - **跨国传播** 作为国际学术外交家，跨越大西洋、欧洲与亚洲，直接将比较教育的机构网络扩展至拉丁美洲与东亚，推动了日本比较教育学会等[[Regionness|区域性]]学术团体的萌芽与联结。
 
 ---
 

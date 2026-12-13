@@ -13,9 +13,9 @@ subtype: event
 region: finland
 fact_region: "finland"
 fact_kind: "event"
-fact_related_count: 19
-fact_related_level: 1
-fact_related_stars: "⭐"
+fact_related_count: 21
+fact_related_level: 2
+fact_related_stars: "⭐⭐"
 fact_related_color: "#fef3c7"
 tags:
   - fact/event
@@ -29,6 +29,7 @@ related_concepts:
   - "[[New Public Management]]"
   - "[[Emergence]]"
   - "[[Competitiveness]]"
+  - "[[Social Economy]]"
   - "[[Class Size]]"
   - "[[Grit]]"
   - "[[Sisu]]"
@@ -42,6 +43,7 @@ related_methods: []
 related_instruments: []
 related_persons:
   - "[[Tim Cain]]"
+  - "[[Martin Luther]]"
 related_facts:
   - "[[National Board of General Education in Finland]]"
   - "[[PISA]]"
@@ -53,7 +55,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-11-08
-updated: 2026-11-11
+updated: 2026-12-13
 ---
 
 ---
@@ -89,7 +91,7 @@ updated: 2026-11-11
 ---
 
 > [!citation-card] 萨尔格伦论 1990 年代经济危机与体制转向
-> 1990 年代初的经济危机对芬兰的冲击远超其他北欧邻国，直接打乱了原有的社会经济运行轨迹。这场危机不仅加速了芬兰向高技术工业的转型步伐，更为国家教育行政机制向分权和市场化调整提供了最直接的现实驱动力。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, pp. 12, 30–31)]]
+> 1990 年代初的经济危机对芬兰的冲击远超其他北欧邻国，直接打乱了原有的[[Social Economy|社会经济]]运行轨迹。这场危机不仅加速了芬兰向高技术工业的转型步伐，更为国家教育行政机制向分权和市场化调整提供了最直接的现实驱动力。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, pp. 12, 30–31)]]
 >
 > *The 1990s economic crisis again led to divergence since it hit Finland particularly hard... this trajectory ensured a different societal and educational transition, serving as a critical catalyst for deregulation.*
 
@@ -123,7 +125,7 @@ updated: 2026-11-11
 > > 一种观点认为萧条迫使教育体系完成分权创新、激活了基层活力；另一种观点则指出萧条激发了全民应对危机的刻苦[[Student Motivation|学习动机]]与坚忍文化，成就了测验成绩的高峰。
 > >
 > > - **制度创新假说** 萧条冲垮了僵化的中央科层阻碍，使得更具柔性与专业自觉的[[School Autonomy|学校自主]]模式得以迅速建立。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, pp. 12–13)]]
-> > - **文化动员假说** 危机重新唤醒了路德宗勤勉敬业与坚忍毅力的生存本能，求学改变命运的朴素动力是高表现的关键社会资本。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, pp. 30–31)]]
+> > - **文化动员假说** 危机重新唤醒了[[Martin Luther|路德]]宗勤勉敬业与坚忍毅力的生存本能，求学改变命运的朴素动力是高表现的关键社会资本。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, pp. 30–31)]]
 
 ---
 

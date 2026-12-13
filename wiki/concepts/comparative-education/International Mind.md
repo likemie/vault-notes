@@ -5,7 +5,7 @@ aliases:
 summary: "两次世界大战期间国际联盟知识合作组织推动的概念，指世界各国人民中间一种比民族主义心态更适合国际合作的普遍心态。在理性主义国际关系传统下，该概念通过跨国教科书去偏见化和客观学校知识构建，成为二战后UNESCO和欧洲比较教育学会（CESE）推进科学治理与和平承诺的认知基础。"
 type: concept
 domain: "comparative-education"
-related_count: 16
+related_count: 18
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -23,7 +23,9 @@ related_concepts:
   - "[[Scientific Method]]"
   - "[[Dialogue in Education]]"
   - "[[Democratic Education]]"
+  - "[[International Understanding]]"
   - "[[Lifelong Learning]]"
+  - "[[Deglobalization]]"
   - "[[Disciplinary Institutionalization]]"
   - "[[Epistemology]]"
 related_theories: []
@@ -39,7 +41,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-06-08
-updated: 2026-11-11
+updated: 2026-12-13
 ---
 
 ---
@@ -103,7 +105,7 @@ updated: 2026-11-11
 > **学术与制度的共生** 这一维度的命题关注国际心智理念如何通过大学学科建设（比较教育学）和多边智囊机构走向制度化，并在大学与决策层之间建立循环。
 
 > [!claim] 约瑟夫·劳维斯的教育信念（1947年）
-> **“国际理解”作为比较教育的建制核心** 认为英国首个比较教育学系及后来的[[Comparative Education Society in Europe\|欧洲比较教育学会]]（CESE）成立的底色，是学者将“国际理解”、“民主理想”与“科学人文主义”深度结合的信念，以此将和平主义承诺固化为学术规范。([[Argument_Klerides_2023_CE\|Klerides, 2023, p. 424]])
+> **“[[International Understanding|国际理解]]”作为比较教育的建制核心** 认为英国首个比较教育学系及后来的[[Comparative Education Society in Europe\|欧洲比较教育学会]]（CESE）成立的底色，是学者将“国际理解”、“民主理想”与“科学人文主义”深度结合的信念，以此将和平主义承诺固化为学术规范。([[Argument_Klerides_2023_CE\|Klerides, 2023, p. 424]])
 
 > [!claim] 索尔·罗宾松的学术回流观（1970年代）
 > **多边学术交换对国内教育改革的反馈循环** 提出国际组织（如 [[UNESCO]] 教育研究所）所引导的学者跨国学术交流，能够形成一种超越国别的专业理性；这种“国际心智”的学术回流，将有力促进成员国内部学校制度的民主化与科学化重构。([[Argument_Klerides_2023_CE\|Klerides, 2023, p. 424]])
@@ -121,7 +123,7 @@ updated: 2026-11-11
 > [!dev-timeline] 概念演变
 > - **1920s–1930s — 起源与早期教科书互审运动** 国际联盟知识合作组织（ICIC/IIIC）成立，副主任 Zimmern 正式界定“国际心智”。北欧协会及美洲国家国际会议开展跨国历史教科书审查，确立“消除遗漏与刻板印象”以建构客观知识的实践模式。
 > - **1940s–1970s — [[UNESCO]]建制化与大学学科网络确立** 联合国教科文组织（UNESCO）继承该遗产，首位比较教育教授 [[Joseph Lauwerys]] 将其列为学科三大价值之首。伦敦大学IOE比较教育学系与[[Comparative Education Society in Europe\|欧洲比较教育学会]]（CESE，1961年）相继成立，将“国际理解”全面固化为专业建制[[Discourse|话语]]。([[Argument_Klerides_2023_CE\|Klerides, 2023, p. 424]])
-> - **1990s 至今 — [[Lifelong Learning\|终身学习]]与[[Global Citizenship\|全球公民]]教育（GCED）的融合** “国际心智”的核心与 UNESCO 的终身学习与全球公民教育倡议融合，继续作为理性主义话语框架，在逆全球化与地缘紧张局势中发挥跨国人文主义沟通的作用。
+> - **1990s 至今 — [[Lifelong Learning\|终身学习]]与[[Global Citizenship\|全球公民]]教育（GCED）的融合** “国际心智”的核心与 UNESCO 的终身学习与全球公民教育倡议融合，继续作为理性主义话语框架，在[[Deglobalization|逆全球化]]与地缘紧张局势中发挥跨国人文主义沟通的作用。
 
 ---
 

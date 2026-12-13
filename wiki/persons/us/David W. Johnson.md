@@ -12,7 +12,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 24
+person_related_count: 25
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -35,6 +35,7 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Problem Solving]]"
   - "[[Critical Thinking]]"
+  - "[[Student Self-Assessment]]"
   - "[[Effective Factor Bundle]]"
   - "[[Jigsaw]]"
   - "[[Group Investigation]]"
@@ -59,7 +60,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-28
-updated: 2026-11-28
+updated: 2026-12-13
 ---
 
 ---
@@ -95,7 +96,7 @@ updated: 2026-11-28
 > >
 > > *Johnson/Johnson/Holubec halten „drei Jahre für angemessen, um einen Lehrer in kooperativem Lernen auszubilden“.*
 
-> [!person-thesis] 主张二｜积极互赖推动促进性互动与自我评价校准，使合作学习在学业成就上稳定超越个体与竞争结构
+> [!person-thesis] 主张二｜积极互赖推动促进性互动与[[Student Self-Assessment|自我评价]]校准，使合作学习在学业成就上稳定超越个体与竞争结构
 > 约翰逊团队通过跨学科、跨学段的大规模比较[[Meta-analysis|元分析]]检验不同目标结构对学习结果的影响：当课堂确立积极互赖并在结构中嵌入经常性的小组评价与反思时，小组成员之间会自发产生互相讲解、即时核对与相互激励，帮助学习者不断校正自身对能力与理解程度的判断误差。这一合作交互机制使合作学习在[[Academic Achievement|学业成就]]与复杂任务表现上显著优于单纯个体学习与人际竞争学习，成为其后《[[Visible Learning|可见的学习]]》与[[Effective Factor Bundle|强效因子束]]分析采信合作教学实效的核心定量支柱。[[Argument_Kremers_2014_CooperativeLearning|(Kremers, 2014, pp. 82–85)]]
 >
 > > [!thesis-quote] 托马斯·克雷默斯转述约翰逊兄弟的三类学习概念与哈蒂元分析基准（2014）

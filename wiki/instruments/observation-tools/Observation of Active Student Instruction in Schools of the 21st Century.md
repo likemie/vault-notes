@@ -6,7 +6,7 @@ aliases:
 summary: "由约翰斯·霍普金斯大学教育研究与改革中心开发的课堂教学与技术整合观察工具，用于以五点量表记录学生参与、教学策略、技术设备使用及课堂环境指标。"
 type: instrument
 instrument_type: observation-tool
-instrument_related_count: 11
+instrument_related_count: 12
 instrument_related_level: 1
 instrument_related_stars: "⭐"
 instrument_related_color: "#cffafe"
@@ -40,20 +40,21 @@ related_methods:
 related_instruments: []
 related_persons: []
 related_facts:
+  - "[[Center for Research and Reform in Education]]"
   - "[[Students and Teachers Accessing Tomorrow]]"
 related_arguments:
   - "[[Argument_Ross_Morrison_2021_ECNUROE]]"
 confidence: medium
 status: draft
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-13
 ---
 
 ---
 
 > [!instrument-profile] Observation of Active Student Instruction in Schools of the 21st Century
 > - **工具类型** 课堂教学与技术应用结构化外部观察工具（observation-tool）。
-> - **开发者与年份** Ross and Morrison (2015)，依托约翰斯·霍普金斯大学教育研究与改革中心（Center for Research and Reform in Education, CRRE）开发。
+> - **开发者与年份** Ross and Morrison (2015)，依托[[Center for Research and Reform in Education|约翰斯·霍普金斯大学教育研究与改革中心]]（Center for Research and Reform in Education, CRRE）开发。
 > - **测量目的** 结合学区专业发展目标与课堂[[Technology Infusion|技术整合]]目标，评估中小学课堂中的学生参与、教学策略类型、数字设备使用方式及课堂环境特征。
 > - **实施方式** 经培训的独立观察员走访参与学校，每校随机抽取 4 至 6 间教室，每间教室持续观察 20 分钟并现场评分。
 

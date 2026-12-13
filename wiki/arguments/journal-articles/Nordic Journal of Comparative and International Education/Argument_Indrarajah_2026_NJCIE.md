@@ -36,6 +36,7 @@ related_concepts:
   - "[[Analytical Stance]]"
   - "[[Captive Mind]]"
   - "[[Alienation]]"
+  - "[[Scientific Hegemony]]"
   - "[[Transnational Education]]"
   - "[[Scientific Mobility]]"
   - "[[Neoliberalism]]"
@@ -83,14 +84,14 @@ sources:
 part_of:
 status: draft
 created: 2026-11-19
-updated: 2026-11-20
+updated: 2026-12-13
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Indrarajah_2026_NJCIE"
 argument_key: "Argument_Indrarajah_2026_NJCIE"
 argument_display_title: "Challenging neocoloniality in Southeast Asian higher education: Charting the ASEAN way of regionalization through a decolonial lens"
 argument_kind: "journal-article"
-argument_related_count: 53
+argument_related_count: 54
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -177,7 +178,7 @@ issuing_organization: ""
 > [!sub-claim] 1. 宗主国的制度移植使各国大学发展基础高度悬殊
 
 > [!mechanism] 殖民制度移植与高教底盘的历史分化机制
-> 英国与美国在马来西亚、新加坡和菲律宾的殖民统治确立了英语的学术霸权，使三国在战后迅速接入以西方为中心的学术评价网络（Altbach, 2007; Phillipson, 2012）；印度尼西亚在荷兰殖民后需优先整合1.7万座岛屿与多元族群，形成了公立系统与融合伊斯兰传统的穆罕默迪亚大学并行的庞大格局（[[Anthony Welch|安东尼·韦尔奇]]，Welch, 2012）；越南等中南半岛国家则在中法美苏等多重外部势力影响下，形成了依托国语字、兼具法式学院制与苏式工科的混合高教系统（Trinh, 2018）。这种历史起点差异使各国大学缺乏共同的制度底盘。
+> 英国与美国在马来西亚、新加坡和菲律宾的殖民统治确立了英语的[[Scientific Hegemony|学术霸权]]，使三国在战后迅速接入以西方为中心的学术评价网络（Altbach, 2007; Phillipson, 2012）；印度尼西亚在荷兰殖民后需优先整合1.7万座岛屿与多元族群，形成了公立系统与融合伊斯兰传统的穆罕默迪亚大学并行的庞大格局（[[Anthony Welch|安东尼·韦尔奇]]，Welch, 2012）；越南等中南半岛国家则在中法美苏等多重外部势力影响下，形成了依托国语字、兼具法式学院制与苏式工科的混合高教系统（Trinh, 2018）。这种历史起点差异使各国大学缺乏共同的制度底盘。
 
 > [!row-contrast] 东南亚重点国别高等教育历史演进与殖民地缘特征对比
 > | 案例国别与组群 | 殖民宗主与地缘力量 | 语言与制度遗产 | 战后高教模式与制度混合 | 对区域一体化的制度含义 |

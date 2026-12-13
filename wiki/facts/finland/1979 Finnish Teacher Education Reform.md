@@ -11,7 +11,7 @@ subtype: policy
 region: finland
 fact_region: "finland"
 fact_kind: "policy"
-fact_related_count: 24
+fact_related_count: 25
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dbeafe"
@@ -24,6 +24,7 @@ tags:
   - pisa
 related_concepts:
   - "[[Research Literacy]]"
+  - "[[Evidence-Based Teaching]]"
   - "[[Academic Achievement]]"
   - "[[Normal School]]"
   - "[[Competitiveness]]"
@@ -56,7 +57,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-06
-updated: 2026-11-21
+updated: 2026-12-13
 ---
 
 ---
@@ -73,7 +74,7 @@ updated: 2026-11-21
 > 1979 年改革全面取消传统初等师范讲习所，将初等学校班级教师培养权统一收归综合大学，确立以五年制研究型教育学硕士学位（Kasvatustieteen maisteri）作为从教法定义务准入标准的制度安排。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, pp. 16–17, 24–26)]]
 
 > [!policy-design] 政策设计
-> - **政策目标** 提升中小学教师的学术[[Research Literacy|研究素养]]、循证教学能力与专业自主权，使教师具备自主分析教育现象、改进教学法与开展校本科研的高阶专业能力。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, pp. 16, 25)]]
+> - **政策目标** 提升中小学教师的学术[[Research Literacy|研究素养]]、[[Evidence-Based Teaching|循证教学]]能力与专业自主权，使教师具备自主分析教育现象、改进教学法与开展校本科研的高阶专业能力。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, pp. 16, 25)]]
 > - **适用对象** 申请从事九年制综合学校 1 至 6 年级基础学科教学的班级教师（luokanopettaja）及 7 至 9 年级学科教师（aineenopettaja）。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, pp. 16, 25)]]
 > - **政策工具** 五年制本硕连读课程、强制性教育学实证课题研习、大学附属实习学校临床轮转（[[Teacher Training School System in Finland|Harjoittelukoulu]]）与全国统一的高淘汰率师范生遴选。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, pp. 16, 24–25)]]
 > - **约束机制** 建立严格的法定职业资格准入排他权，未经大学教育学院硕士学位认证的人员不得获得终身公办教师编制。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, pp. 16, 25)]]

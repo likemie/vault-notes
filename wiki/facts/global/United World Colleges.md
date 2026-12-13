@@ -9,7 +9,7 @@ subtype: organization
 region: global
 fact_region: "global"
 fact_kind: "organization"
-fact_related_count: 20
+fact_related_count: 22
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dcfce7"
@@ -21,6 +21,7 @@ tags:
 related_concepts:
   - "[[Network Governance]]"
   - "[[International Schools]]"
+  - "[[International Understanding]]"
   - "[[International Education]]"
   - "[[International Baccalaureate]]"
   - "[[Curriculum Connection]]"
@@ -31,6 +32,7 @@ related_concepts:
 related_persons:
   - "[[Louis Mountbatten]]"
   - "[[Desmond Hoare]]"
+  - "[[Karl Marx]]"
 related_arguments:
   - "[[Argument_Peterson_1987_OpenCourt_Ch05]]"
   - "[[Argument_Peterson_1987_OpenCourt_Ch07]]"
@@ -46,7 +48,7 @@ related_theories:
 confidence: high
 status: draft
 created: 2026-08-24
-updated: 2026-11-11
+updated: 2026-12-13
 ---
 
 ---
@@ -70,7 +72,7 @@ updated: 2026-11-11
 > - **1968–1972 年　国际组织成形** [[Louis Mountbatten|路易斯·蒙巴顿]]建立国际理事会、公司、办公室与国家委员会网络，使扩展从志愿行动转向专门组织。[[Argument_Peterson_1987_OpenCourt_Ch05|Peterson (1987, Ch. 5, pp. 104–107)]]
 > - **1975 年　两种成员模式同时获得确认** 莱斯特·B·皮尔逊书院以国家支持、寄宿和全奖目标代表经典强模式；东南亚书院则由全龄城市[[International Schools|国际学校]]转为正式成员。[[Argument_Peterson_1987_OpenCourt_Ch05|Peterson (1987, Ch. 5, pp. 115–122)]]
 > - **1977–1982 年　关联路径制度化** 1977年关联学校政策设置非正式联系期，沃特福德再经关联、课程转换和财政协议成为正式成员。[[Argument_Peterson_1987_OpenCourt_Ch05|Peterson (1987, Ch. 5, pp. 123–126)]]
-> - **1978–1985 年　使命向农业发展与地方社会问题扩展** 迪奇利公园会议（Ditchley Park Indaba）要求从人民关系、毕业生终身行动和地方真正需要重新解释服务。[[Simon Bolivar United World Institute of Experimental Agriculture|西蒙·玻利瓦尔联合世界实验农业学院]]把国际理解与农业管理、粮食及营养问题结合，但截至 1985 年仍因跨部门许可未能开学。[[Argument_Peterson_1987_OpenCourt_Ch07|Peterson (1987, Ch. 7, pp. 168–174)]]
+> - **1978–1985 年　使命向农业发展与地方社会问题扩展** 迪奇利公园会议（Ditchley Park Indaba）要求从人民关系、毕业生终身行动和地方真正需要重新解释服务。[[Simon Bolivar United World Institute of Experimental Agriculture|西蒙·玻利瓦尔联合世界实验农业学院]]把[[International Understanding|国际理解]]与农业管理、粮食及营养问题结合，但截至 1985 年仍因跨部门许可未能开学。[[Argument_Peterson_1987_OpenCourt_Ch07|Peterson (1987, Ch. 7, pp. 168–174)]]
 > - **1981–1982 年　美国西部书院快速成立** [[Armand Hammer United World College of the American West|阿曼德·哈默美国西部联合世界书院]]依靠单一资助者同时提供校址、赤字担保、未来捐赠和执行资源，在一年多内完成选址、治理和首届招生。[[Argument_Peterson_1987_OpenCourt_Ch07|Peterson (1987, Ch. 7, pp. 175–178)]]
 > - **1982–1984 年　地方政府支持的村落书院落地** 亚得里亚海书院以地方和中央政府资金、全奖政策及分散式村落空间形成另一种强模式。[[Argument_Peterson_1987_OpenCourt_Ch05|Peterson (1987, Ch. 5, pp. 126–129)]]
 
@@ -209,10 +211,10 @@ updated: 2026-11-11
 > [!factors] 扩展与地方多样化的资源条件
 > - **长期资助** 1982 年永久奖学金基金方案拟保障前四所寄宿书院；政府承担建校与学生交流责任是另一条融资方向。
 > - **奖学金比例** 新加坡和沃特福德等缴费生为主的[[International Schools|国际学校]]，需要增加主动寻求 UWC 教育的奖学金学生，才能更充分实现成员多样化的目的。
-> - **地方发展课程** 拟议印度书院和委内瑞拉农业学院需要把国际理解、学术学习和农村发展或农业训练结合起来，印度筹资还须避免挤占既有书院捐款来源。[[Argument_Peterson_1987_OpenCourt_Ch08|Peterson (1987, pp. 212–215)]]
+> - **地方发展课程** 拟议印度书院和委内瑞拉农业学院需要把[[International Understanding|国际理解]]、学术学习和农村发展或农业训练结合起来，印度筹资还须避免挤占既有书院捐款来源。[[Argument_Peterson_1987_OpenCourt_Ch08|Peterson (1987, pp. 212–215)]]
 
 > [!case] 东欧参与的失败与有条件的替代方案
-> 原文记录捷克斯洛伐克、匈牙利、波兰和罗马尼亚只有少数学生进入西方书院，哈默还促成两名苏联学生入学。这些个人突破没有形成持续交换，政治对抗、猜疑与经济不平衡仍构成障碍。Peterson 因而设想，在政治缓和足够深入时，先在非结盟国家或东欧建立政府支持的书院，初期招收社会主义及非结盟国家学生而不含西方学生；课程可能以马克思列宁主义为取向，与 IB 的联系仍需困难的协商。随后才可能通过短期互访和假期共同劳动营逐步建立跨阵营关系。这是条件性设想，原文没有报告书院成立或方案有效。[[Argument_Peterson_1987_OpenCourt_Ch08|Peterson (1987, pp. 213–214)]]
+> 原文记录捷克斯洛伐克、匈牙利、波兰和罗马尼亚只有少数学生进入西方书院，哈默还促成两名苏联学生入学。这些个人突破没有形成持续交换，政治对抗、猜疑与经济不平衡仍构成障碍。Peterson 因而设想，在政治缓和足够深入时，先在非结盟国家或东欧建立政府支持的书院，初期招收社会主义及非结盟国家学生而不含西方学生；课程可能以[[Karl Marx|马克思]]列宁主义为取向，与 IB 的联系仍需困难的协商。随后才可能通过短期互访和假期共同劳动营逐步建立跨阵营关系。这是条件性设想，原文没有报告书院成立或方案有效。[[Argument_Peterson_1987_OpenCourt_Ch08|Peterson (1987, pp. 213–214)]]
 
 > [!case] 永久基金与政府责任是两条尚未完成的融资路径
 > 1982 年贝塞提出永久奖学金基金，目标为 5,000 万美元，以长期保障前四所寄宿书院。提议遇到筹资时机不利、目标过高及各校各自建设基金的竞争，作者记述时尚无进展；扩大到更多书院也仍是问题。另一条路径是政府把本国建校及资助本国学生到其他书院学习，纳入国家和[[International Education|国际教育]]责任，加拿大与意大利提供了先例。印度方案须从不与既有书院竞争的资金来源筹资，说明新建校的成功不能建立在削弱原有学生奖学金的基础上。[[Argument_Peterson_1987_OpenCourt_Ch08|Peterson (1987, p. 214)]]

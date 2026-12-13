@@ -8,10 +8,10 @@ aliases:
 summary: "解释国家经济现代化演进与教育成就之间非线性关系的理论假说，由加布里埃尔·赫勒·萨尔格伦等学者系统阐发；主张人均财富增长对全社会求学动力与学业表现呈现倒U型曲线，后发追赶阶段带来强大勤勉动力，而在跨越富裕门槛后闲暇偏好与去权威化则内生性抑制学业产出。"
 type: theory
 theory_field: "political-economy-geopolitics"
-theory_related_count: 19
-theory_related_level: 1
-theory_related_stars: "⭐"
-theory_related_color: "#dbeafe"
+theory_related_count: 20
+theory_related_level: 2
+theory_related_stars: "⭐⭐"
+theory_related_color: "#e0e7ff"
 tags:
   - theory/political-economy
   - educational-economics
@@ -25,6 +25,7 @@ related_concepts:
   - "[[Direct Instruction]]"
   - "[[Internalised Centralisation]]"
   - "[[Research Question]]"
+  - "[[Student Attitude]]"
   - "[[Cultural Capital]]"
 related_theories:
   - "[[Modernization Theory]]"
@@ -47,7 +48,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-11-07
-updated: 2026-11-21
+updated: 2026-12-13
 ---
 
 ---
@@ -105,7 +106,7 @@ updated: 2026-11-21
 > [!theory-use] 框架入口
 > - **[[Research Question|研究问题]]** 解释后发国家在跨国大规模学业评估中的崛起时序，以及高收入国家在推行进步主义分权改革后成绩衰退的根本动因。
 > - **分析对象与单位** 国家与地区层面的长时段宏观经济时间序列（人均 GDP、公共福利转移占比）与多轮次跨国测试成绩聚合数据。
-> - **需要的材料** 历次跨期可比国际测试数据库（[[IEA]]、[[PISA]]）、国民经济核算账户历史档案、全国家庭价值观与家教态度调查。
+> - **需要的材料** 历次跨期可比国际测试数据库（[[IEA]]、[[PISA]]）、国民经济核算账户历史档案、全国家庭价值观与家教[[Student Attitude|态度]]调查。
 > - **解释目标** 破除脱离经济发展阶段盲目推崇“高福利即高教育水平”的简单化认知，揭示后发现代化中[[Cultural Capital|文化资本]]与求学纪律的不可再生性。
 
 ---

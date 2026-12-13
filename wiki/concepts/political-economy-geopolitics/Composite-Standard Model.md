@@ -8,7 +8,7 @@ aliases:
 summary: "演化经济学与路径依赖理论中用以解释复杂技术与制度系统如何演化锁定的核心模型；由 Taylor Boas 提出，将系统解构为底层的核心复合标准与上层的外围简单标准，揭示外围图层越繁荣（高厚度商），底层核心标准的转换成本与报酬递增效应越高，从而将整个系统推向不可逆路径锁定的因果机制。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 10
+related_count: 11
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -29,6 +29,7 @@ related_methods:
   - "[[Analytic Framework]]"
 related_instruments: []
 related_persons:
+  - "[[Charles Taylor]]"
   - "[[Jeroen van der Heijden]]"
   - "[[Kathleen Thelen]]"
 related_facts: []
@@ -37,13 +38,13 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-11
-updated: 2026-11-03
+updated: 2026-12-13
 ---
 
 ---
 
 > [!def] Composite-Standard Model
-> [[Evolutionary Economics|演化经济学]]、科技政策与[[Path Dependence|路径依赖]]理论中用以解释复杂技术协议与大型制度系统连续性机制的核心模型；由政治学者泰勒·博阿斯（Taylor Boas, 2007）系统提出。该模型将复杂系统划分为底层的“核心复合标准”（Composite Standard，如互联网 TCP/IP 协议）与建构于其上的“外围简单标准序列”（Simple Standards，如电子邮件、网页浏览与文件传输协议）；核心标准为外围应用提供通用基础平台，外围应用的繁荣叠加（博阿斯称之为“厚度商”，Thickness Quotient）虽然在表面上呈现出活跃的图层累加，但由于外围构件必须依赖底层核心运作，这一过程不仅没有改变核心规则，反而呈指数级推高了全系统的迁移转换成本，将核心标准彻底锁死。（Boas, 2007; [[Argument_VanDerHeijden_2011_Politics|Van der Heijden, 2011, p. 13]]）
+> [[Evolutionary Economics|演化经济学]]、科技政策与[[Path Dependence|路径依赖]]理论中用以解释复杂技术协议与大型制度系统连续性机制的核心模型；由政治学者[[Charles Taylor|泰勒]]·博阿斯（Taylor Boas, 2007）系统提出。该模型将复杂系统划分为底层的“核心复合标准”（Composite Standard，如互联网 TCP/IP 协议）与建构于其上的“外围简单标准序列”（Simple Standards，如电子邮件、网页浏览与文件传输协议）；核心标准为外围应用提供通用基础平台，外围应用的繁荣叠加（博阿斯称之为“厚度商”，Thickness Quotient）虽然在表面上呈现出活跃的图层累加，但由于外围构件必须依赖底层核心运作，这一过程不仅没有改变核心规则，反而呈指数级推高了全系统的迁移转换成本，将核心标准彻底锁死。（Boas, 2007; [[Argument_VanDerHeijden_2011_Politics|Van der Heijden, 2011, p. 13]]）
 
 > [!concept-lens] 概念透镜
 > - **含义** 解构“核心—外围”复合架构中外围创新繁荣反向加固底层核心的非对称因果机制。

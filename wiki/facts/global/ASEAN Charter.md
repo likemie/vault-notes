@@ -10,7 +10,7 @@ subtype: policy
 region: global
 fact_region: "global"
 fact_kind: "policy"
-fact_related_count: 22
+fact_related_count: 24
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dbeafe"
@@ -23,9 +23,11 @@ tags:
   - theme/regional-integration
   - theme/constitutional-charter
 related_concepts:
+  - "[[Horizontal Coordination]]"
   - "[[Geopolitics]]"
   - "[[Open-Mindedness]]"
   - "[[ASEAN Way]]"
+  - "[[Principle of Non-Interference]]"
   - "[[Institutional Mimesis]]"
   - "[[State Educational Sovereignty]]"
   - "[[Theoretical Perspective]]"
@@ -54,7 +56,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-29
-updated: 2026-11-19
+updated: 2026-12-13
 ---
 
 > [!policy-context] 政策背景
@@ -91,7 +93,7 @@ updated: 2026-11-19
 
 > [!actor-grid] 实施角色分工
 > - **最高决策主体（东盟首脑峰会）** 由十国领导人组成，每年举行两次会议，确立重大战略方针并拥有最终裁决权。[[Argument_Murray_Moxon-Browne_2013_JCMS|(Murray & Moxon-Browne, 2013, p. 523)]]
-> - **综合统筹主体（东盟协调理事会）** 由成员国外交部长组成，负责为峰会做准备并监督宪章条款的跨部门协调。
+> - **综合统筹主体（东盟协调理事会）** 由成员国外交部长组成，负责为峰会做准备并监督宪章条款的[[Horizontal Coordination|跨部门协调]]。
 > - **支柱业务主体（三大共同体理事会）** 统领政治安全（APSC）、经济（[[ASEAN Economic Community|AEC]]）、社会文化（ASCC）各自配置下的部长级专门委员会。[[Argument_Murray_Moxon-Browne_2013_JCMS|(Murray & Moxon-Browne, 2013, p. 523)]]
 > - **常设日常中介（CPR 与秘书处）** [[Committee of Permanent Representatives to ASEAN|常驻东盟代表委员会]]（CPR）负责常态化业务对接，东盟秘书处承担行政执行与记录保障。[[Argument_Murray_Moxon-Browne_2013_JCMS|(Murray & Moxon-Browne, 2013, pp. 532–533)]]
 
@@ -119,7 +121,7 @@ updated: 2026-11-19
 > > [!axis] 一体化抱负修辞 vs. 主权防卫保守妥协
 > > 批评《东盟宪章》在形式架构上过度借用欧洲联盟三大支柱与超国家机构词汇，但在实际条款中因坚守“[[ASEAN Way|东盟方式]]”而大幅削减了名人小组（EPG）最初建议的多数表决与制裁权限。
 > >
-> > - **批评视角（反方）** 学术界指出，宪章试图在不让渡实质主权的前提下获取一体化象征红利，在遭遇缅甸危机等政治动荡与人权事件时，因不干涉原则而无法启动实质问责，削弱了该组织的国际信誉。[[Argument_Murray_Moxon-Browne_2013_JCMS|(Murray & Moxon-Browne, 2013, pp. 523–524)]]
+> > - **批评视角（反方）** 学术界指出，宪章试图在不让渡实质主权的前提下获取一体化象征红利，在遭遇缅甸危机等政治动荡与人权事件时，因[[Principle of Non-Interference|不干涉原则]]而无法启动实质问责，削弱了该组织的国际信誉。[[Argument_Murray_Moxon-Browne_2013_JCMS|(Murray & Moxon-Browne, 2013, pp. 523–524)]]
 > > - **辩护视角（正方）** 东南亚外交界与决策者主张，东南亚成员国政治体制与经济发展落差极其显著，强行引入超国家强制管辖必然诱发组织分裂，保留协商一致是维持区域团结与合作稳定不可逾越的底线。[[Argument_Murray_Moxon-Browne_2013_JCMS|(Murray & Moxon-Browne, 2013, p. 528)]]
 >
 > > [!axis] 人权条款的制度突破 vs. 缺乏调查授权的象征化

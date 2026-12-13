@@ -10,7 +10,7 @@ title: "Argument_Peterson_1987_OpenCourt_Ch04"
 argument_key: "Argument_Peterson_1987_OpenCourt_Ch04"
 argument_display_title: "Schools Across Frontiers: The Story of the International Baccalaureate and the United World Colleges · Ch04"
 argument_kind: "book-chapter"
-argument_related_count: 53
+argument_related_count: 56
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -46,6 +46,7 @@ related_concepts:
   - "[[Academic Achievement]]"
   - "[[External Validity]]"
   - "[[Research Scope]]"
+  - "[[International Understanding]]"
   - "[[International Education]]"
   - "[[Professional Judgment]]"
   - "[[Language Skills]]"
@@ -60,6 +61,7 @@ related_concepts:
   - "[[Extracurricular Activities]]"
   - "[[School Leadership]]"
   - "[[Public Value]]"
+  - "[[Student Attitude]]"
 related_theories: []
 related_methods:
   - "[[Action Research]]"
@@ -84,6 +86,7 @@ related_facts:
   - "[[UNESCO]]"
   - "[[International School of Geneva]]"
   - "[[United World Colleges]]"
+  - "[[Gymnasium]]"
   - "[[Singapore-Cambridge GCE Ordinary Level]]"
   - "[[Gesamtschule]]"
   - "[[CERN]]"
@@ -93,7 +96,7 @@ sources:
 part_of: "[[Argument_Peterson_1987_OpenCourt]]"
 status: draft
 created: 2026-08-23
-updated: 2026-11-21
+updated: 2026-12-13
 ---
 ---
 
@@ -194,7 +197,7 @@ updated: 2026-11-21
 >
 > **时间判断** 学院代表因而拒绝把六年理解为一段可以在结束时简单撤回的试验期。学生一旦把升学前途交给新课程，学校和组织就承担了连续提供资格、争取大学承认并避免中途退出的责任。六年的功能是导入、修正和扩大制度，而不是把永久化推迟到研究完成之后。
 >
-> **研究的位置** 课程是否促进国际理解、考试技术是否可靠，仍可以在实施中研究；但这些问题不能取代资格能否使用这一首要判断。大西洋学院的立场由此把“研究对象”扩展为完整制度：课程、考试、大学承认、学校信任与组织生存必须同时成立。
+> **研究的位置** 课程是否[[International Understanding|促进国际理解]]、考试技术是否可靠，仍可以在实施中研究；但这些问题不能取代资格能否使用这一首要判断。大西洋学院的立场由此把“研究对象”扩展为完整制度：课程、考试、大学承认、学校信任与组织生存必须同时成立。
 >
 > **案例意义** 这一主张不是反对研究，而是重新排列目的层级：先确保现实中的学生拥有可用且连续的资格，再把运行过程中积累的资料转化为教育研究收益（p. 61）。
 
@@ -523,7 +526,7 @@ updated: 2026-11-21
 > **等值的进一步边界** 即使 IB 被认作法国大学入学的等值资格，法国国家会考仍可能是进入政府公职的法定条件；大学等值并不自动产生所有国内资格权利（pp. 70, 77–78）。
 
 > [!case] 瑞典与德国把单校特殊安排扩展为学校组承认
-> **单校起点** 欧洲大陆一些学校先直接与大学机关谈判个别豁免。法兰克福[[Johann Wolfgang von Goethe|歌德]]文理中学和斯德哥尔摩郊外的维格比霍尔姆学校采用过这种路径，为特定学校学生建立例外。
+> **单校起点** 欧洲大陆一些学校先直接与大学机关谈判个别豁免。法兰克福[[Johann Wolfgang von Goethe|歌德]][[Gymnasium|文理中学]]和斯德哥尔摩郊外的维格比霍尔姆学校采用过这种路径，为特定学校学生建立例外。
 >
 > **瑞典扩展** IBO 的目标不是让每届学生不断申请个案豁免，而是把单校安排扩展到所有 IB 学校。到 1969 年，曾任英国驻斯德哥尔摩大使的汉基勋爵（Lord Hankey）与 IB 理事安德伦博士（Dr Andren）推动瑞典完成这一扩展。
 >
@@ -917,7 +920,7 @@ updated: 2026-11-21
 #### 1978 年伦敦会议把后备方案固定为混合治理结构
 
 > [!case] UNESCO 拒绝整合后，成员国支持没有随之撤回
-> 彼得森推测，UNESCO 最终拒绝 IBO 方案，可能是因为它在教育领域通常把直接运营责任留给成员国，自身主要提供信息、促进会议、讨论和意见交换；这不同于它在科学和文化领域通过既有或新设独立组织开展工作的传统。原书没有提供 UNESCO 的正式拒绝文件或完整谈判记录，因此这一原因应视为彼得森的解释，而不是已经由组织档案独立证实的结论。关键结果是，拒绝没有改变个别成员国对 IB 的态度，海牙会议商定的第二次政府会议仍按计划举行（p. 97）。
+> 彼得森推测，UNESCO 最终拒绝 IBO 方案，可能是因为它在教育领域通常把直接运营责任留给成员国，自身主要提供信息、促进会议、讨论和意见交换；这不同于它在科学和文化领域通过既有或新设独立组织开展工作的传统。原书没有提供 UNESCO 的正式拒绝文件或完整谈判记录，因此这一原因应视为彼得森的解释，而不是已经由组织档案独立证实的结论。关键结果是，拒绝没有改变个别成员国对 IB 的[[Student Attitude|态度]]，海牙会议商定的第二次政府会议仍按计划举行（p. 97）。
 
 > [!event-context] 1978 年伦敦会议档案
 > - **时间／地点** 1978 年 2 月 15 日，英国伦敦兰开斯特宫。

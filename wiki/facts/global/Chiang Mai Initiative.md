@@ -12,9 +12,9 @@ subtype: policy
 region: global
 fact_region: "global"
 fact_kind: "policy"
-fact_related_count: 8
-fact_related_level: 0
-fact_related_stars: "☆"
+fact_related_count: 10
+fact_related_level: 1
+fact_related_stars: "⭐"
 fact_related_color: "#dbeafe"
 issuing_organization: "[[ASEAN]]"
 year: 2000
@@ -26,6 +26,8 @@ tags:
   - theme/crisis-governance
   - theme/economic-integration
 related_concepts:
+  - "[[Regionness]]"
+  - "[[Sector-Wide Approach]]"
   - "[[Zone of Discretion]]"
   - "[[Habitus]]"
 related_theories: []
@@ -43,7 +45,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-29
-updated: 2026-11-19
+updated: 2026-12-13
 ---
 
 ---
@@ -57,7 +59,7 @@ updated: 2026-11-19
 ---
 
 > [!claim] 政策核心
-> 清迈倡议（Chiang Mai Initiative, CMI，后升级为清迈倡议多边化 CMIM）是东盟与中日韩建立的区域性流动性互助与货币互换制度安排。协议通过搭建成员国双边及多边联合储备池，为面临国际收支失衡与短期资本外逃冲击的国家提供紧急外汇流动性支持；该机制在借鉴欧洲货币合作经验的同时坚持主权自治与政府间协商，体现出非西方规范主导的危机治理特征。[[Argument_Murray_Moxon-Browne_2013_JCMS|(Murray & Moxon-Browne, 2013, pp. 529–530)]]
+> 清迈倡议（Chiang Mai Initiative, CMI，后升级为清迈倡议多边化 CMIM）是东盟与中日韩建立的[[Regionness|区域性]]流动性互助与货币互换制度安排。协议通过搭建成员国双边及多边联合储备池，为面临国际收支失衡与短期资本外逃冲击的国家提供紧急外汇流动性支持；该机制在借鉴欧洲货币合作经验的同时坚持主权自治与政府间协商，体现出非西方规范主导的危机治理特征。[[Argument_Murray_Moxon-Browne_2013_JCMS|(Murray & Moxon-Browne, 2013, pp. 529–530)]]
 
 > [!policy-design] 政策设计
 > - **政策目标** 防范短期投机资本冲击造成的国际收支危机，通过区域央行联合流动性支持维护东亚金融稳定，补充全球金融安全网。[[Argument_Murray_Moxon-Browne_2013_JCMS|(Murray & Moxon-Browne, 2013, pp. 529–530)]]
@@ -68,7 +70,7 @@ updated: 2026-11-19
 > [!citation-card] 默里与莫克森-布朗论清迈倡议的欧洲刺激与非西方规范框架
 > 1996至1997年亚洲金融危机之后，东盟深刻认识到必须采取协同合作。这种区域合作的典型范例便是清迈货币互换倡议的创立；该倡议在东盟加三国家之间建立起央行外汇储备双边互换与回购协议网络，其虽然受到欧洲经济与货币联盟制度的刺激与启发，但在运作架构上却完全深嵌于非西方的规范环境之中。[[Argument_Murray_Moxon-Browne_2013_JCMS|(Murray & Moxon-Browne, 2013, p. 529)]]
 >
-> *Following the 1996–97 Asian financial crisis, there was recognition of the need to work collaboratively in ASEAN. One such example of this co-operation is the creation of the Chiang Mai currency swap initiative, which established a network of bilateral agreements to swap and repurchase central bank reserves among ASEAN Plus Three countries, 'stimulated by the system of EMU in Europe [...] but framed within non-Western norms' (Gilson, 2004, p. 197).*
+> *Following the 1996–97 Asian financial crisis, there was recognition of the need to work collaboratively in ASEAN. One such example of this co-operation is the creation of the Chiang Mai currency [[Sector-Wide Approach|swap]] initiative, which established a network of bilateral agreements to swap and repurchase central bank reserves among ASEAN Plus Three countries, 'stimulated by the system of EMU in Europe [...] but framed within non-Western norms' (Gilson, 2004, p. 197).*
 
 ---
 

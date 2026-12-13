@@ -11,7 +11,7 @@ subtype: program
 region: "chile"
 fact_region: "chile"
 fact_kind: "program"
-fact_related_count: 16
+fact_related_count: 17
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -24,6 +24,8 @@ tags:
   - region/chile
 related_concepts:
   - "[[Educational Privatisation]]"
+  - "[[Instructional Design]]"
+  - "[[Student Self-Assessment]]"
   - "[[Innovation Hub]]"
   - "[[Reliability]]"
   - "[[Reflexivity]]"
@@ -39,7 +41,6 @@ related_instruments:
   - "[[Framework for Teaching]]"
 related_persons: []
 related_facts:
-  - "[[Docentemás]]"
   - "[[SIMCE]]"
   - "[[SNED]]"
   - "[[Ley SEP]]"
@@ -48,7 +49,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-22
-updated: 2026-12-07
+updated: 2026-12-13
 ---
 
 ---
@@ -70,7 +71,7 @@ updated: 2026-12-07
 > [!policy-design] 方案设计
 > - **项目目标** 评估教师在备课、课堂环境营造、课堂教学以及专业责任履行等方面的专业素养，提升公立教学质量并优化师资资源配置。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 260)]]
 > - **覆盖对象** 市镇公立学校任教满一定年限的专任教师，每四年强制循环施测一次。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 260)]]
-> - **干预措施** 综合运用教学档案袋（含教学设计单元与现场课堂录像）、同行评价员专业结构化访谈、校领导与教研主任报告以及教师个人专业自我评价。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 260)]]
+> - **干预措施** 综合运用教学档案袋（含[[Instructional Design|教学设计]]单元与现场课堂录像）、同行评价员专业结构化访谈、校领导与教研主任报告以及教师个人专业[[Student Self-Assessment|自我评价]]。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 260)]]
 > - **实施控制** 实行匿名外部双盲评分机制，由经统一培训认证的同行评阅员打分，并由国家数据中心实施标准化等值校准。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, p. 260)]]
 
 > [!citation-card] 教师工会的次优选择与制度共建

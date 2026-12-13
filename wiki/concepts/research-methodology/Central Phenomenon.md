@@ -9,7 +9,7 @@ aliases:
 summary: "质性研究与扎根理论中探索、理解与理论建构的核心支点概念，在研究设计中界定单一研究聚焦点，在主轴与选择性编码中作为具备最大解释力的核心范畴整合全部因果机制与故事线。"
 type: concept
 domain: "research-methodology"
-related_count: 50
+related_count: 51
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -46,6 +46,7 @@ related_concepts:
   - "[[Constructivist Paradigm]]"
   - "[[Research Question]]"
   - "[[Document]]"
+  - "[[Immigrant Status]]"
   - "[[Construct]]"
 related_theories:
   - "[[Structural Functionalism]]"
@@ -77,7 +78,7 @@ related_arguments:
 confidence: high
 status: stable
 created: 2026-05-31
-updated: 2026-11-03
+updated: 2026-12-13
 ---
 
 ---
@@ -240,7 +241,7 @@ updated: 2026-11-03
 > | 疾病社会心理表征 | 慢性感染者对艾滋病病理与自我的认知表征建构 | 质性描述（Qualitative） | Anderson and Spencer (2002) |
 > | 创伤与哀伤经验 | 女性在晚期妊娠失子后的具身生活体验与记忆重建 | [[Phenomenology\|现象学]]（Phenomenology） | Lauterbach (1993) |
 > | 弱势学生支持机制 | 教师面向学业受挫学生的关怀关系与专业实践互动 | [[Case Study\|案例研究]]（Case Study） | Frelin (2015) |
-> | 移民二代课程认同 | 华裔移民学生在学校主流课程中家庭叙事的交织调和 | 叙事探究（Narrative） | Chan (2010) |
+> | 移民二代课程认同 | 华裔[[Immigrant Status\|移民学生]]在学校主流课程中家庭叙事的交织调和 | 叙事探究（Narrative） | Chan (2010) |
 > | 教师工作压力与应对 | 教师工作压力的多维结构、累积性本质与防御性应对机制 | [[Qualitative Content Analysis\|质性内容分析]]与[[Grounded Theory\|扎根理论]] | [[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch30\|Cohen et al. (2011, pp. 568–572)]] |
 
 ---

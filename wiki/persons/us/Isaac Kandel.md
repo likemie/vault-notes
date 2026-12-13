@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 53
+person_related_count: 54
 person_related_level: 5
 person_related_stars: "💎⭐⭐"
 person_related_color: "#ffedd5"
@@ -45,6 +45,7 @@ related_concepts:
   - "[[Epistemology]]"
   - "[[Student Attitude]]"
   - "[[Alienation]]"
+  - "[[International Understanding]]"
   - "[[Historical-Philosophical-Cultural Motif]]"
   - "[[Document]]"
   - "[[Reflexivity]]"
@@ -85,7 +86,7 @@ related_facts:
 confidence: high
 status: completed
 created: '2026-06-06'
-updated: 2026-12-09
+updated: 2026-12-13
 ---
 
 > [!person-profile] 人物档案
@@ -149,7 +150,7 @@ updated: 2026-12-09
 > > *In order to understand, appreciate and evaluate the real meaning of the educational system of a nation, it is essential to know something of its history and traditions, of the forces and attitudes governing its social organization.*
 
 > [!person-thesis] 主张三｜以多元包容的文化民族主义抵御极权政治民族主义对学校的同质化[[Alienation|异化]]
-> 面对两次世界大战之间极权主义利用学校进行政治灌输的危机，坎德尔区分了两种民族主义价值分野：[[Cultural Nationalism vs. Political Nationalism|文化民族主义]]倡导多元文化传承、精神自主与国际理解（International understanding），筑牢和平共处的人道底线；政治民族主义则沦为军国主义扩张与极权崇拜的工具，将教育[[Alienation|异化]]为排他性动员机器（[[Argument_Kazamias_2009_ForgottenThemes|Kazamias, 2009b, pp. 47–49]]，引 Kandel, 1933）。由此，比较教育学者必须借他者镜鉴反思本国教育矛盾，捍卫个体自由发展与民主社会的共同基石。
+> 面对两次世界大战之间极权主义利用学校进行政治灌输的危机，坎德尔区分了两种民族主义价值分野：[[Cultural Nationalism vs. Political Nationalism|文化民族主义]]倡导多元文化传承、精神自主与[[International Understanding|国际理解]]（International understanding），筑牢和平共处的人道底线；政治民族主义则沦为军国主义扩张与极权崇拜的工具，将教育[[Alienation|异化]]为排他性动员机器（[[Argument_Kazamias_2009_ForgottenThemes|Kazamias, 2009b, pp. 47–49]]，引 Kandel, 1933）。由此，比较教育学者必须借他者镜鉴反思本国教育矛盾，捍卫个体自由发展与民主社会的共同基石。
 >
 > > [!thesis-quote] 《比较教育》论教育折射国家深层政治文化抱负（Rust et al., 2009 征引）
 > > 正因为一个民族试图通过教育来塑造其国民的性格，并由此映照其政治、社会、经济与文化的深层目标，对教育体系展开探究便如同直接剖析其国家大政方针一样，能深刻增进对该国整体抱负与历史诉求的理解（[[Argument_Rust_2009_Reflections|Rust et al., 2009, p. 135]]，引 Kandel, 1933/1955）。

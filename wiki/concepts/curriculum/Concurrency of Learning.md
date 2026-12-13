@@ -7,7 +7,7 @@ aliases:
 summary: "课程设计原则，指学生在同一阶段内同时学习多门学科并在不同学科（尤其是核心课程组件）之间建立联系，以促进跨学科的整体学习体验。"
 type: concept
 domain: "curriculum"
-related_count: 12
+related_count: 17
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -17,26 +17,31 @@ tags:
 related_concepts:
   - "[[Constructivist Paradigm]]"
   - "[[International Baccalaureate]]"
-  - "[[IB Diploma Programme]]"
   - "[[Theory of Knowledge]]"
   - "[[Extended Essay]]"
   - "[[Creativity, Action, Service]]"
+  - "[[Creativity]]"
   - "[[Critical Thinking]]"
   - "[[Reflexivity]]"
   - "[[Theoretical Knowledge]]"
+  - "[[IB Diploma Programme]]"
   - "[[Variable]]"
+  - "[[Epistemology]]"
 related_theories: []
 related_methods:
   - "[[Mixed Methods Research]]"
 related_instruments: []
 related_persons: []
-related_facts: []
+related_facts:
+  - "[[IB Middle Years Programme]]"
+  - "[[Chinese Academy of Sciences]]"
+  - "[[Integrated Programme]]"
 related_arguments:
   - "[[Argument_Metli_2022_IJEdReform]]"
 confidence: medium
 status: active
 created: 2026-08-06
-updated: 2026-12-07
+updated: 2026-12-13
 ---
 
 ---
@@ -46,7 +51,7 @@ updated: 2026-12-07
 
 > [!concept-lens|notitle]
 > - **含义** 强调学习进程的时间同步性与跨学科认知维度的互联性。
-> - **用途** 用于评估[[International Baccalaureate|国际文凭]]（International Baccalaureate, IB）项目（如中学项目（Middle Years Programme, MYP）、预科项目（[[IB Diploma Programme|Diploma Programme]], DP））等强调整体教育的课程体系中，各科目与核心组件（如[[Theory of Knowledge|知识论]]（Theory of Knowledge, TOK）、拓展文章（[[Extended Essay]], EE）、[[Creativity, Action, Service|创意、行动、服务]]（Creativity, Activity, Service, CAS））是否形成了连贯的教育体验。
+> - **用途** 用于评估[[International Baccalaureate|国际文凭]]（International Baccalaureate, IB）项目（如中学项目（[[IB Middle Years Programme|Middle Years Programme]], MYP）、预科项目（Diploma Programme, DP））等强调整体教育的课程体系中，各科目与核心组件（如[[Theory of Knowledge|知识论]]（Theory of Knowledge, TOK）、拓展文章（[[Extended Essay]], EE）、[[Creativity, Action, Service|创意、行动、服务]]（[[Creativity]], Activity, Service, [[Chinese Academy of Sciences|CAS]]））是否形成了连贯的教育体验。
 > - **边界** 有别于单纯的多学科串行拼盘，要求学习者和教师具备跨领域建立知识链接的能力，通常需要制度化的反思与协同备课机制加以支撑。
 
 > [!boundary]- 概念边界
@@ -73,7 +78,7 @@ updated: 2026-12-07
 > [!contrast-table] 所有命题归纳
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
-> | **理念与实践脱节** | 教师虽认同跨学科连贯价值，但受制于协同备课时间、双轨考试压力与培训不足，核心组件仍趋于孤立运作 | 国际文凭（IBDP）等综合课程实施与校本协同备课改革 | [[Argument_Metli_2022_IJEdReform\|Metli & Akış (2022)]] |
+> | **理念与实践脱节** | 教师虽认同跨学科连贯价值，但受制于协同备课时间、双轨考试压力与培训不足，核心组件仍趋于孤立运作 | 国际文凭（[[IB Diploma Programme\|IBDP]]）等[[Integrated Programme\|综合课程]]实施与校本协同备课改革 | [[Argument_Metli_2022_IJEdReform\|Metli & Akış (2022)]] |
 
 ---
 
@@ -94,7 +99,7 @@ updated: 2026-12-07
 > | [[Constructivist Paradigm\|建构主义范式]] | 概念 | 并发学习背后的哲学基础，强调学习者主动建构跨学科整体理解 |
 > | [[International Baccalaureate\|国际文凭]] | 概念 | 明确将并发学习列为课程设计原则的代表性国际课程体系 |
 > | [[IB Diploma Programme\|IB 预科项目]] | 概念 | 并发学习实证考察的主要学段与课程载体 |
-> | [[Theory of Knowledge\|知识论]] | 概念 | IBDP 核心组件之一，承担跨学科认识论反思枢纽功能 |
+> | [[Theory of Knowledge\|知识论]] | 概念 | IBDP 核心组件之一，承担跨学科[[Epistemology\|认识论]]反思枢纽功能 |
 > | [[Extended Essay\|拓展文章]] | 概念 | IBDP 核心组件之一，体现跨学科独立研究与理论整合 |
 > | [[Creativity, Action, Service\|创意、行动、服务]] | 概念 | IBDP 核心组件之一，将课堂理论学习与实践反思联结 |
 > | [[Critical Thinking\|批判性思维]] | 概念 | 跨学科互联中迁移运用的核心认知技能 |

@@ -11,10 +11,10 @@ cssclasses:
   - person-page
 nationality: sweden
 person_region: "sweden"
-person_related_count: 40
-person_related_level: 4
-person_related_stars: "💎⭐"
-person_related_color: "#fce7f3"
+person_related_count: 39
+person_related_level: 3
+person_related_stars: "💎"
+person_related_color: "#ede9fe"
 born: 1985
 lifespan: "1985–至今"
 tags:
@@ -55,7 +55,6 @@ related_methods:
   - "[[Archival Research]]"
 related_instruments: []
 related_persons:
-  - "[[Jack Douglas]]"
   - "[[Julian Le Grand]]"
   - "[[Ágnes Heller]]"
   - "[[Pasi Sahlberg]]"
@@ -74,7 +73,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-11-06
-updated: 2026-11-15
+updated: 2026-12-13
 ---
 
 ---
@@ -82,7 +81,7 @@ updated: 2026-11-15
 > [!person-profile] 人物档案
 > - **身份位置** 瑞典籍经济学家，长期在英国学术界与政策智库任职，历任英国教育市场改革研究中心（Centre for the Study of Market Reform of Education, CMRE）研究主任、伦敦政治经济学院（LSE）经济学研究人员、瑞典斯德哥尔摩工业经济研究所（Research Institute of Industrial Economics, IFN）客座研究员。
 > - **核心角色** 在当代全球教育治理与比较教育政策争鸣中，运用微观计量经济学[[Causality|因果推断]]、长周期教育测量数据库对齐与[[Historical Institutionalism|历史制度主义]]分析，系统解构将芬兰模式提炼为“反市场、反问责、去中心化”乌托邦的流行论述。
-> - **代表贡献** 著作《真实的芬兰启示》（*Real Finnish Lessons*）获得 2014 年查尔斯·[[Jack Douglas|道格拉斯]]-霍姆纪念信托大奖（Charles Douglas-Home Memorial Trust Award）；提出后发工业化国家的[[Wealth Effect in Education|教育财富效应假说]]；系统论证了[[Direct Instruction|直接讲授]]教学法与严格中央督导体制对芬兰早期学业大幅进步的真实决定作用。
+> - **代表贡献** 著作《真实的芬兰启示》（*Real Finnish Lessons*）获得 2014 年查尔斯·道格拉斯-霍姆纪念信托大奖（Charles Douglas-Home Memorial Trust Award）；提出后发工业化国家的[[Wealth Effect in Education|教育财富效应假说]]；系统论证了[[Direct Instruction|直接讲授]]教学法与严格中央督导体制对芬兰早期学业大幅进步的真实决定作用。
 
 > [!citation-card] [[Finnish PISA Miracle|芬兰教育奇迹]]的实证解构定位
 > 芬兰[[Academic Achievement|学业表现]]的快速攀升发生于 1970 至 1980 年代中央集权体制之下，而非源自 1990 年代以后的分权改革；当去中心化与以学生为中心的教学模式真正落地时，芬兰学生的国际测验成绩反而步入了长达十余年的持续衰退通道。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, pp. 13–16)]]

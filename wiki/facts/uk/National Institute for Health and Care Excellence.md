@@ -11,7 +11,7 @@ subtype: organization
 region: uk
 fact_region: "uk"
 fact_kind: "organization"
-fact_related_count: 23
+fact_related_count: 24
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dcfce7"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Conflict of Interest in Research]]"
   - "[[Public Engagement with Science]]"
+  - "[[Evidence-Based Medicine]]"
   - "[[Educational Brokerage Agency]]"
   - "[[Continuing Professional Development]]"
   - "[[Technical Rationality]]"
@@ -58,7 +59,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-13
-updated: 2026-12-07
+updated: 2026-12-13
 ---
 
 ---
@@ -90,7 +91,7 @@ updated: 2026-12-07
 
 > [!pathways] 业务运行机制
 > - **真实临床困境选题与议程设立** 从国民健康前沿瓶颈、临床诊疗差异及重大疾病负担出发，经部长令或专业团体建议确立评估选题。
-> - **独立[[Systematic Review\|系统综述]]委托与卫生经济学建模** 强制委托外部独立大学循证医学团队开展穷尽式[[Systematic Review\|系统综述]]与[[Meta-analysis\|元分析]]，并构建严谨的卫生经济学马尔可夫模型，以质量调整生命年（QALY）测算干预的增量成本效果比（ICER）。
+> - **独立[[Systematic Review\|系统综述]]委托与卫生经济学建模** 强制委托外部独立大学[[Evidence-Based Medicine|循证医学]]团队开展穷尽式[[Systematic Review\|系统综述]]与[[Meta-analysis\|元分析]]，并构建严谨的卫生经济学马尔可夫模型，以质量调整生命年（QALY）测算干预的增量成本效果比（ICER）。
 > - **多元利益相关方社会价值审议** 在公开听证会上综合权衡科学有效性、经济可承受度与公平伦理，形成审议共识。
 > - **法定传导与 NHS 准入咬合** 最终建议具有法定执行力，NHS 必须在 90 天内落实医保覆盖与临床推广，实现知识到制度落地的无缝咬合。
 

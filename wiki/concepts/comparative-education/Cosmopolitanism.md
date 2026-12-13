@@ -9,7 +9,7 @@ aliases:
 summary: "主张个体首要伦理忠诚应归于全人类共同体而非特定民族国家的规范哲学与教育思潮。在比较教育中主张超越狭隘爱国主义培育世界公民；在政治哲学与战略治理中则引发深层张力——批评者指出抽象世界主义常制造公共道德真空，弱化民主政体的防卫意志与制度凝聚力；安德森在民族主义研究中揭示其对爱国政治之爱的病理化误判，并展示启蒙普遍主义如何使早期美洲独立实践被体验为自明的全人类真理。"
 type: concept
 domain: "comparative-education"
-related_count: 30
+related_count: 36
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -32,9 +32,13 @@ related_concepts:
   - "[[Dunbar's Number]]"
   - "[[Alienation]]"
   - "[[Pluriverse]]"
+  - "[[International Education]]"
   - "[[Perpetual Peace]]"
   - "[[Technological Republic]]"
   - "[[Construct]]"
+  - "[[International Baccalaureate]]"
+  - "[[International Understanding]]"
+  - "[[Cultural Hierarchy]]"
 related_theories:
   - "[[Pluralism]]"
   - "[[Imagined Community]]"
@@ -46,6 +50,7 @@ related_persons:
   - "[[Nicholas Zamiska]]"
   - "[[Richard Sennett]]"
   - "[[Alasdair MacIntyre]]"
+  - "[[Kwame Anthony Appiah]]"
   - "[[Martha Nussbaum]]"
   - "[[Immanuel Kant]]"
   - "[[Benedict Anderson]]"
@@ -53,6 +58,7 @@ related_facts: []
 related_arguments:
   - "[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch17]]"
   - "[[Argument_Anderson_2016_Verso_Ch08]]"
+  - "[[Argument_Wu_2022_SFE]]"
   - "[[Argument_Anderson_2016_Verso]]"
   - "[[Argument_Anderson_2016_Verso_Ch11]]"
   - "[[Argument_Karp_Zamiska_2025_Technological_Republic]]"
@@ -134,7 +140,7 @@ updated: 2026-12-13
 > **泛滥[[Pluriverse|多元世界]]主义对道德共同体的侵蚀** 警示脱离具体历史传统与实质美德实践的泛滥[[Pluralism|多元主义]]威胁着要将所有人淹没，强调必须在具体社群中重建维系崇高道德生活的新型共同体。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch17|(MacIntyre, 2007; quoted in Karp & Zamiska, 2025, p. 201)]]
 
 > [!claim] Appiah (2006); [[Argument_Wu_2022_SFE|伍绍杨等 (2022)]]
-> **有根的世界主义与流动家庭的文化张力** 阿皮亚（Kwame Anthony Appiah）提出有根的世界主义，主张个体可以既秉持世界主义、尊重文化多样性，又保持对一个或多个家乡地方社会的忠诚。然而在国际教育实践中，互联网与流行文化使年轻一代的“根”仍深受西方文化影响，演变为全球游牧民（global nomads）与第三文化孩子（third cultural kids）的认同漂流。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022)]]
+> **有根的世界主义与流动家庭的文化张力** [[Kwame Anthony Appiah|阿皮亚]]（Kwame Anthony Appiah）提出有根的世界主义，主张个体可以既秉持世界主义、尊重文化多样性，又保持对一个或多个家乡地方社会的忠诚。然而在[[International Education|国际教育]]实践中，互联网与流行文化使年轻一代的“根”仍深受西方文化影响，演变为全球游牧民（global nomads）与第三文化孩子（third cultural kids）的认同漂流。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022)]]
 
 ---
 
@@ -193,4 +199,4 @@ updated: 2026-12-13
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Karp_Zamiska_2025_Technological_Republic|Karp and Zamiska (2025)]] — 结合第17章剖析世界主义伦理，论证抽空国家叙事对公民防卫意志的深层侵蚀，阐明技术共和国在硬实力与共同体中的重构路径。
 > - [[Argument_Anderson_2016_Verso|Anderson (2016)]] — 反思欧洲世界主义知识分子对民族政治之爱的病理化偏见（第8章，[[Argument_Anderson_2016_Verso_Ch08]]），并揭示美国革命中自明普遍真理的跨国移植（第11章，[[Argument_Anderson_2016_Verso_Ch11]]）。
-> - [[Argument_Wu_2022_SFE|伍绍杨等 (2022)]] — 结合有根的世界主义，剖析国际文凭课程如何调和国际理解与国家认同张力及其文化等级后果。
+> - [[Argument_Wu_2022_SFE|伍绍杨等 (2022)]] — 结合有根的世界主义，剖析[[International Baccalaureate|国际文凭]]课程如何调和[[International Understanding|国际理解]]与国家认同张力及其[[Cultural Hierarchy|文化等级]]后果。

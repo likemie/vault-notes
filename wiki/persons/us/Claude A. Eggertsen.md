@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 23
+person_related_count: 24
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Transnational Education]]"
   - "[[Nationalism]]"
   - "[[Influences Across Cultures]]"
+  - "[[International Understanding]]"
   - "[[Scientific Paradigm]]"
   - "[[Postpositivism]]"
   - "[[Positivism]]"
@@ -55,7 +56,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-01
-updated: 2026-11-11
+updated: 2026-12-13
 ---
 
 ---
@@ -88,7 +89,7 @@ updated: 2026-11-11
 >   - **阶段转向** 局限于单一美利坚民族国家内部制度演进的考据视野。
 > - **1940年代中至 1960年代 — 跨国比较视阈的奠立与建制化探索** 战后反思狭隘[[Nationalism|民族主义]]危害，将历史主义批判方法扩展至欧洲、亚洲及跨大西洋教育互动；呼吁比较教育学者必须具备全球视野与人道主义关怀。
 >   - **代表著作** *Studies in the History of Higher Education* (1965); 密歇根大学系列比较教育考察报告。
->   - **关键概念** [[Influences Across Cultures]]、人文历史传统、国际理解教育。
+>   - **关键概念** [[Influences Across Cultures]]、人文历史传统、[[International Understanding|国际理解]]教育。
 >   - **阶段转向** 由“美国的学生”彻底转变为“世界的学生”，将单国历史方法升华提升为跨文化历史比较方法。[[Argument_Rust_2009_Reflections|Rust et al. (2009, p. 123)]]
 
 ---

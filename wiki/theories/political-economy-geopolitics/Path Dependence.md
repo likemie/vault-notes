@@ -9,10 +9,10 @@ aliases:
 summary: "由 David 与 Arthur 提出、经 Pierson 扩展至制度分析的演化经济学与制度主义核心理论；阐明历史偶然事件在规模报酬递增、自我强化机制、网络外部性与高转换成本驱动下，如何将技术轨道、产业标准或组织制度锁定于特定均衡；在半导体与高教领域，揭示高校通过“教育即标准”将开源架构内生化为全球产业生态路径依赖的微观机制。"
 type: theory
 theory_field: "political-economy-geopolitics"
-theory_related_count: 38
-theory_related_level: 3
-theory_related_stars: "💎"
-theory_related_color: "#ede9fe"
+theory_related_count: 41
+theory_related_level: 4
+theory_related_stars: "💎⭐"
+theory_related_color: "#fce7f3"
 tags:
   - theory/evolutionary-economics
   - theory/institutionalism
@@ -37,6 +37,7 @@ related_concepts:
   - "[[Giant Component]]"
   - "[[Determinism]]"
   - "[[Rule Ambiguity]]"
+  - "[[Alienation]]"
 related_theories:
   - "[[Technological Trajectories]]"
   - "[[Evolutionary Economics]]"
@@ -52,8 +53,10 @@ related_persons:
   - "[[Paul Pierson]]"
   - "[[Claudio de Moura Castro]]"
   - "[[Santo Fortunato]]"
+  - "[[Edmund Burke]]"
   - "[[James Mahoney]]"
 related_facts:
+  - "[[German Dual Education System]]"
   - "[[CHIPS and Science Act]]"
 related_arguments:
   - "[[Argument_Zhuo_2026_ICE]]"
@@ -67,7 +70,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-09
-updated: 2026-12-07
+updated: 2026-12-13
 ---
 
 ---
@@ -96,7 +99,7 @@ updated: 2026-12-07
 > - **2014–2026 — 开源生态与“教育即标准”机制拓展** Krste Asanović 与 David Patterson（2014）推动 RISC-V 架构发展，卓泽林进一步揭示大学如何通过课程教学体系、教材编写与跨层级工程人才培养，将开源指令集架构直接内生化为新一代软硬件开发者的认知事实标准，在全球范围内形成反向锁定与技术生态主导权。[[Argument_Zhuo_2026_ICE|(卓泽林, 2026, p. 20)]]
 > - **2018 — 科学学超图网络与学科拓扑路径依赖** [[Santo Fortunato|桑托·福图纳托]]（Santo Fortunato）等在《科学》（*Science*）综述中指出，科学知识网络的微观演化存在显著的近邻稠密化机制；研究者在开拓新课题时高度依赖自身或团队成员的既有专长，导致学术关联局限在相隔一至两步的近邻节点内，学术关系网的局部过度稠密反向锁定了学科发展轨道并阻碍向未知领域的跨界探索。[[Argument_Fortunato_2018_Science|(Fortunato et al., 2018, p. 2)]]
 > - **2019 — 国家行政传统对政策工具折射的路径依赖** 安东尼·维格（Antoni Verger）等学者揭示不同国家的历史行政传统（如英美[[New Public Management|新公共管理]]体制与欧洲大陆[[Neo-Weberian State|新韦伯主义]]体制）构成强大的制度路径依赖，系统性过滤与折射全球流动的标准化测验问责工具，抑制了全球政策走向同质模式。[[Argument_Verger_2019_Discourse|(Verger et al., 2019, pp. 250, 262–263)]]
-> - **2022 — 双元制职教系统的制度韧性与路径分化** [[Argument_Hippach-Schneider_Rieder_2022_RCIE|Hippach-Schneider and Rieder (2022)]] 将路径依赖理论引入双元制职业教育系统的跨国比较，指出面对数字化技术外部冲击，德瑞两国依托各自深厚的制度传统展现出极强韧性与自我存续特征，同时揭示两国宏观治理结构的差异使系统在应对相同冲击时沿着不同的路径依赖轨迹演进。
+> - **2022 — [[German Dual Education System|双元制]]职教系统的制度韧性与路径分化** [[Argument_Hippach-Schneider_Rieder_2022_RCIE|Hippach-Schneider and Rieder (2022)]] 将路径依赖理论引入双元制职业教育系统的跨国比较，指出面对数字化技术外部冲击，德瑞两国依托各自深厚的制度传统展现出极强韧性与自我存续特征，同时揭示两国宏观治理结构的差异使系统在应对相同冲击时沿着不同的路径依赖轨迹演进。
 
 ---
 
@@ -124,7 +127,7 @@ updated: 2026-12-07
 > 在计算机图形与异构计算生态中，NVIDIA 的 CUDA 架构通过早期对大学科研人员免费提供硬件、计算库与深度支持，形成了极其庞大的开发者与算法库生态；即便后续竞争对手推出理论算力更高的芯片，产业界因巨大的软件重写与转换成本依然深陷 CUDA 的生态锁定。
 
 > [!theory-proposition] 命题二｜高校通过科教融合将开源标准内生化为全球产业路径依赖
-> 在半导体软硬件[[Co-Design|协同设计]]领域，技术标准的锁定机制不仅发生于下游市场销售端，更深植于上游[[Knowledge Production|知识生产]]与人才培养源头。大学通过将自主研发的开源指令集（如加州大学伯克利分校研发的 RISC-V）全盘融入本科与研究生核心课程体系（如计算机体系结构设计、超大规模集成电路实验），使新一代工程师在受教育阶段即内化该标准的工具链与设计心智；随着这批工程师进入全球半导体领军企业与初创公司，开源标准便通过[[Human Capital Theory|人力资本]]流动与代际更替直接转化为行业事实标准，构筑起抗制衡的技术生态路径依赖。[[Argument_Zhuo_2026_ICE|(卓泽林, 2026, p. 20)]]
+> 在半导体软硬件[[Co-Design|协同设计]]领域，技术标准的锁定机制不仅发生于下游市场销售端，更深植于上游[[Knowledge Production|知识生产]]与人才培养源头。大学通过将自主研发的开源指令集（如加州大学[[Edmund Burke|伯克]]利分校研发的 RISC-V）全盘融入本科与研究生核心课程体系（如计算机体系结构设计、超大规模集成电路实验），使新一代工程师在受教育阶段即内化该标准的工具链与设计心智；随着这批工程师进入全球半导体领军企业与初创公司，开源标准便通过[[Human Capital Theory|人力资本]]流动与代际更替直接转化为行业事实标准，构筑起抗制衡的技术生态路径依赖。[[Argument_Zhuo_2026_ICE|(卓泽林, 2026, p. 20)]]
 
 > [!example|notitle]
 > 加州大学伯克利分校（UC Berkeley）电气工程与计算机科学系（EECS）师生基于开源指令集架构 RISC-V 编写教材并向全球大学公开，迅速在全球数十万计算机专业师生中形成不可逆的认知与设计惯性，使得该架构在工业界落地时跳过了高昂的生态推广阻力，成功重构全球微处理器设计的底层路径。
@@ -220,7 +223,7 @@ updated: 2026-12-07
 > - [[Argument_Fortunato_2018_Science|Fortunato et al. (2018)]] — 揭示科学学知识网络与学者合作中的拓扑路径依赖：生物医药超图分析表明新成果过度扎堆在相隔一至两步的近邻熟人圈与已知实体，局部过度稠密构筑起阻滞跨界科学发现的路径锁定。（p. 2）
 > - [[Argument_Hippach-Schneider_Rieder_2022_RCIE|Hippach-Schneider and Rieder (2022)]] — 将路径依赖运用于德瑞双元制比较，揭示两国面对数字化冲击时自我存续的制度韧性与分化路径。
 > - [[Argument_Mahoney_Thelen_2009_Gradual_Institutional_Change|Mahoney and Thelen (2009)]] — 批判路径依赖理论的刚性死锁假定，阐发以权力分配与[[Rule Ambiguity|规则模糊性]]为基石的渐进内生演化模型。
-> - [[Argument_Murray_Moxon-Browne_2013_JCMS|Murray and Moxon-Browne (2013)]] — 将路径依赖运用于跨区域组织比较，揭示二战后西欧主权自救与东南亚后殖民建国传统所锁定的差异化一体化轨道（pp. 524–527）。
+> - [[Argument_Murray_Moxon-Browne_2013_JCMS|Murray and Moxon-Browne (2013)]] — 将路径依赖运用于跨区域组织比较，揭示二战后西欧主权自救与东南亚后殖民建国传统所锁定的差[[Alienation|异化]]一体化轨道（pp. 524–527）。
 > - [[Argument_VanDerHeijden_2011_Politics|Van der Heijden (2011)]] — 评析复合技术标准中外围叠加与厚度商对核心标准的路径依赖加固机制，辨析制度再生产与[[Institutional Layering|制度层叠]]的分析边界。
 > - [[Argument_Verger_2019_Discourse|Verger et al. (2019)]] — 揭示国家行政传统（如英美新公共管理传统与欧洲大陆新韦伯主义传统）对全球教育测验问责政策折射的路径依赖效应，表明历史行政遗产锁定国家差异，抑制了全球均质化趋同。（pp. 250, 262–263）
 > - [[Argument_Zhuo_2026_ICE|卓泽林 (2026)]] — 运用路径依赖理论与开源标准锁定机制，阐释美国[[Research Universities|研究型大学]]如何通过科教融合将 RISC-V 指令集嵌入工程人才梯队，形成全球半导体产业生态的主导权。

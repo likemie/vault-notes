@@ -9,7 +9,7 @@ aliases:
 summary: "解释国家经济现代化进程中学生学业表现先升后降动态演变的理论假说；认为在经济起飞早期，收入增长与后发求学动力结合形成正向‘财富效应’；而当迈入后工业高福利富裕社会后，后物质主义价值转向、闲暇偏好与去权威化教学会侵蚀传统勤勉文化，导致学业表现触顶并步入下行区间。"
 type: concept
 domain: "sociology-of-education"
-related_count: 22
+related_count: 24
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -21,6 +21,8 @@ tags:
 related_concepts:
   - "[[Academic Achievement]]"
   - "[[Hypothesis]]"
+  - "[[Social Economy]]"
+  - "[[Habitus Hysteresis]]"
   - "[[Inquiry-Based Learning]]"
   - "[[Cultural Capital]]"
   - "[[Structured Teaching]]"
@@ -50,7 +52,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-11-06
-updated: 2026-11-11
+updated: 2026-12-13
 ---
 
 ---
@@ -61,7 +63,7 @@ updated: 2026-11-11
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 刻画国民财富、福利国家发展水平与跨国标准化测验学业表现之间的非线性长周期阶段性共变机制。
 > - **用途** 用于解释为什么部分后发经济体（如芬兰及东亚体系）在经济起飞期能在国际测评中迅速缩小与先发国家的差距甚至完成超越，以及为什么富裕福利国家在达到发展巅峰后普遍面临学业表现滞胀与下滑。
-> - **边界** 该假说强调宏观社会经济结构与家庭文化规范变迁的滞后效应（Cultural Lag），强调微观教学法（如结构化讲授对比[[Inquiry-Based Learning|探究式学习]]）的演变在该倒 U 型轨迹中发挥着关键的中介调节作用。
+> - **边界** 该假说强调宏观[[Social Economy|社会经济]]结构与家庭文化规范变迁的[[Habitus Hysteresis|滞后效应]]（Cultural Lag），强调微观教学法（如结构化讲授对比[[Inquiry-Based Learning|探究式学习]]）的演变在该倒 U 型轨迹中发挥着关键的中介调节作用。
 
 ---
 

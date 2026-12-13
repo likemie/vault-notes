@@ -13,10 +13,10 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 39
-person_related_level: 3
-person_related_stars: "💎"
-person_related_color: "#ede9fe"
+person_related_count: 44
+person_related_level: 4
+person_related_stars: "💎⭐"
+person_related_color: "#fce7f3"
 born: "1920"
 died: "1983"
 lifespan: "1920–1983"
@@ -32,7 +32,9 @@ related_concepts:
   - "[[Document]]"
   - "[[Disciplinary Institutionalization]]"
   - "[[Paradigm]]"
+  - "[[Area Studies]]"
   - "[[Working Hypothesis]]"
+  - "[[International Understanding]]"
   - "[[Comparative Education as a Cross-Sectional Area]]"
   - "[[Scientism]]"
   - "[[Philosophical Aesthetics]]"
@@ -57,6 +59,7 @@ related_methods:
   - "[[Sample Size Determination]]"
 related_instruments: []
 related_persons:
+  - "[[Ursula Springer]]"
   - "[[Joseph Lauwerys]]"
   - "[[Robert Ulich]]"
   - "[[Isaac Kandel]]"
@@ -67,6 +70,8 @@ related_persons:
   - "[[John Dewey]]"
 related_facts:
   - "[[Comparative and International Education Society]]"
+  - "[[European Education]]"
+  - "[[World Yearbook of Education]]"
 related_arguments:
   - "[[Argument_Cowen_2009_HistoryCreation]]"
   - "[[Argument_Mattheou_2009_ScientificParadigm]]"
@@ -74,14 +79,14 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-05
-updated: 2026-11-20
+updated: 2026-12-13
 ---
 
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 美籍波兰裔比较教育学家、法学家，哥伦比亚大学[[Normal School|师范学院]]（Teachers College, Columbia University）比较教育学讲座教授，[[Comparative and International Education Society|比较与国际教育学会]]（CIES）前身美国比较教育学会早期会长（1961–1962），学科旗舰期刊《比较教育评论》（*Comparative Education Review*, CER）创刊主编（1957–1968），《西欧教育》（*Western European Education*）创刊首届学术顾问委员会成员。
-> - **核心角色** 20 世纪 50 至 60 年代比较教育学从历史主义学派向[[Scientific Paradigm|科学范式]]过渡的关键桥梁学者；率先呼吁探讨方法论是比较教育教学与研究最紧迫的使命；创立经典的归纳式[[Bereday's Comparative Method|四步比较法]]；指导哥大博士生乌苏拉·施普林格创办《西欧教育》，将[[Primary and Secondary Documents|一手文献]]英译与跨案例并置确立为办刊核心；与[[Joseph Lauwerys|约瑟夫·劳韦里斯]]（Joseph Lauwerys）联合主持《世界教育年鉴》，构筑战后跨国思想立交桥。
+> - **身份位置** 美籍波兰裔比较教育学家、法学家，哥伦比亚大学[[Normal School|师范学院]]（Teachers College, Columbia University）比较教育学讲座教授，[[Comparative and International Education Society|比较与国际教育学会]]（CIES）前身美国比较教育学会早期会长（1961–1962），学科旗舰期刊《比较教育评论》（*Comparative Education Review*, CER）创刊主编（1957–1968），《[[European Education|西欧教育]]》（*Western European Education*）创刊首届学术顾问委员会成员。
+> - **核心角色** 20 世纪 50 至 60 年代比较教育学从历史主义学派向[[Scientific Paradigm|科学范式]]过渡的关键桥梁学者；率先呼吁探讨方法论是比较教育教学与研究最紧迫的使命；创立经典的归纳式[[Bereday's Comparative Method|四步比较法]]；指导哥大博士生[[Ursula Springer|乌苏拉·施普林格]]创办《西欧教育》，将[[Primary and Secondary Documents|一手文献]]英译与跨案例并置确立为办刊核心；与[[Joseph Lauwerys|约瑟夫·劳韦里斯]]（Joseph Lauwerys）联合主持《[[World Yearbook of Education|世界教育年鉴]]》，构筑战后跨国思想立交桥。
 > - **代表贡献** 著作《教育中的比较方法》（*Comparative Method in Education*, 1964）确立“描述-解释-并置-综合分析”四步归纳分析程序；创办并主持 CER 确立匿名同行评审阵地；指导《西欧教育》学术设计建立跨大西洋[[Document|文献]]桥梁。
 
 > [!citation-card] 考恩论贝雷迪的跨国学者网络与学科合法化建构
@@ -111,7 +116,7 @@ updated: 2026-11-20
 > - **1960年代 — 历史学派与科学[[Paradigm|范式]]之间的过渡桥梁：四步比较法与一手文献并置** 回应传统历史学派依靠直觉与无序史料堆砌的弊端，在不完全否定人文历史解释的前提下，审慎吸收社会科学工具，建立系统的经验归纳[[Analytic Framework|分析框架]]；在《西欧教育》学术设计中倡导打破语言壁垒。
 >   - **代表著作** *Comparative Method in Education* (1964); 《西欧教育》创刊学术指导文献。[[Argument_Silova_2009_EE|(Silova, 2009, pp. 19–21)]]
 >   - **关键方法** [[Bereday's Comparative Method|四步比较法]]（描述、解释、并置、综合分析）、一手文献译介、跨国范畴并置。
->   - **阶段转向** 明确区分区域研究与跨国比较研究，将比较教育终极目标推向探寻“所有教育体制据以构建的内在普遍力量”，以此推导跨国法则或类型学。[[Argument_Mattheou_2009_ScientificParadigm|(Mattheou, 2009, pp. 61–62)]]
+>   - **阶段转向** 明确区分[[Area Studies|区域研究]]与跨国比较研究，将比较教育终极目标推向探寻“所有教育体制据以构建的内在普遍力量”，以此推导跨国法则或类型学。[[Argument_Mattheou_2009_ScientificParadigm|(Mattheou, 2009, pp. 61–62)]]
 > - **1970年代至晚期 — 跨洲网络整合与比较法学拓展** 致力于将比较教育经验扩展至法律与人权范畴，依托《世界教育年渐》编务构建跨洲学者学术共同体。
 >   - **代表著作** 与 Lauwerys 联合编纂《世界教育年鉴》系列；*Universities for All* (1973).
 >   - **阶段转向** 超越单一教育范畴，打通教育与法律、社会公平之间的跨学科边界。
@@ -119,7 +124,7 @@ updated: 2026-11-20
 ---
 
 > [!person-thesis] 主张一｜比较教育学必须遵循由单国区域研究走向跨国综合分析的经验归纳四步程序
-> 比较教育学探究应当遵循逻辑严密的四个操作阶段：以搜集单国客观事实为起点的描述（Description）、以多学科视角深挖制度动因的解释（Interpretation）、将多国事实与解释依循统一范畴横向对照并提出[[Working Hypothesis|工作假说]]的并置（Juxtaposition），以及在同一分析框架下同时比对多国证据的综合分析（Comparison / Total Analysis）。单国描述与解释构成区域研究的基础，但比较研究的终极目标在于第四阶段的综合分析，旨在探寻所有教育体制据以构建的内在普遍力量，并由此提出能够促进国际理解并界定学校与其服务人群互动关系的法则或结构类型学。[[Argument_Mattheou_2009_ScientificParadigm|(Mattheou, 2009, pp. 61–62)]]
+> 比较教育学探究应当遵循逻辑严密的四个操作阶段：以搜集单国客观事实为起点的描述（Description）、以多学科视角深挖制度动因的解释（Interpretation）、将多国事实与解释依循统一范畴横向对照并提出[[Working Hypothesis|工作假说]]的并置（Juxtaposition），以及在同一分析框架下同时比对多国证据的综合分析（Comparison / Total Analysis）。单国描述与解释构成区域研究的基础，但比较研究的终极目标在于第四阶段的综合分析，旨在探寻所有教育体制据以构建的内在普遍力量，并由此提出能够[[International Understanding|促进国际理解]]并界定学校与其服务人群互动关系的法则或结构类型学。[[Argument_Mattheou_2009_ScientificParadigm|(Mattheou, 2009, pp. 61–62)]]
 >
 > > [!thesis-quote] 《教育中的比较方法》（1964）
 > > 尽管前三个步骤基本旨在理解和解释特定的教育现象，但其终极目标始终是综合分析；这项研究旨在探寻所有教育体制据以构建的内在普遍力量，并由此提出能够促进国际理解并界定学校与其服务人群之间复杂互动关系的法则或类型学。

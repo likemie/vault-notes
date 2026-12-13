@@ -8,10 +8,10 @@ aliases:
 summary: "一种协调理解、行动与享受能力的完整发展理念，把智识学习与社会、道德、审美、身体和精神经验纳入共同教育目标。"
 type: concept
 domain: "educational-philosophy"
-related_count: 31
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 42
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 tags: [theme/whole-person-education, theme/educational-aims, level/upper-secondary]
 related_concepts:
   - "[[International Baccalaureate]]"
@@ -20,8 +20,10 @@ related_concepts:
   - "[[General Education]]"
   - "[[Creativity, Action, Service]]"
   - "[[Judgment of Taste]]"
+  - "[[Teacher Effects]]"
   - "[[Theory of Knowledge]]"
   - "[[Praxis]]"
+  - "[[Student Attitude]]"
   - "[[Epistemology]]"
   - "[[Metacognition]]"
   - "[[Student Motivation]]"
@@ -33,12 +35,15 @@ related_concepts:
   - "[[Document]]"
   - "[[Teacher Personality]]"
   - "[[International Education]]"
+  - "[[Service Learning]]"
   - "[[Positivism]]"
   - "[[Empiricism]]"
   - "[[Cultural Capital]]"
+  - "[[Educational Space]]"
   - "[[Evidence Standards]]"
 related_theories:
   - "[[Human Capital Theory]]"
+  - "[[Governmentality]]"
 related_methods:
   - "[[Analytic Framework]]"
   - "[[Natural Experiment]]"
@@ -46,11 +51,17 @@ related_instruments: []
 related_persons:
   - "[[Alec Peterson]]"
 related_facts:
+  - "[[Integrated Programme]]"
   - "[[Science Technology and Social Change Curriculum Pilot]]"
+  - "[[Council of Europe]]"
+  - "[[IB Middle Years Programme]]"
+  - "[[IB Primary Years Programme]]"
+  - "[[IB Career-related Programme]]"
   - "[[PISA]]"
 related_arguments:
   - "[[Argument_Peterson_1987_OpenCourt_Ch03]]"
   - "[[Argument_Peterson_1987_OpenCourt_Ch08]]"
+  - "[[Argument_Wu_2022_SFE]]"
 confidence: high
 status: active
 created: 2026-08-23
@@ -78,7 +89,7 @@ updated: 2026-12-13
 > |---|---|---|---|---|
 > | **目标范围** | 理解、改变和享受内外环境 | 形成多种思维方式和迁移能力 | 满足特定专业或院系的先修要求 | 保护创造、身体活动和社会服务经验 |
 > | **经验领域** | 物质、社会、道德、审美与精神生活 | 语言、数学、历史、科学、道德与[[Judgment of Taste\|审美判断]] | 与目标专业直接相关的学科知识和技能 | 课堂外的行动、制作、参与和服务 |
-> | **制度载体** | 学科、核心经验、学校生活、教师影响与闲暇安排 | 学科分布、深度选项、[[Theory of Knowledge\|知识论]]（TOK）和综合评价 | 高级程度科目与外部考试成绩 | 文凭要求、学校方案和过程性参与 |
+> | **制度载体** | 学科、核心经验、学校生活、[[Teacher Effects\|教师影响]]与闲暇安排 | 学科分布、深度选项、[[Theory of Knowledge\|知识论]]（TOK）和综合评价 | 高级程度科目与外部考试成绩 | 文凭要求、学校方案和过程性参与 |
 > | **评价可能性** | 部分可观察，长期效果难以直接证实 | 可通过多样化探究任务间接观察 | 易于通过标准化学科考试测度 | 适合确认参与与反思，不宜等同于全人发展测量 |
 > | **关系定位** | 处于统领地位的总体教育目标 | 全人目标中的认知与判断结构 | 必须兼顾的现实资格条件 | 实现改变环境与行动维度的一个组成部分 |
 
@@ -92,7 +103,7 @@ updated: 2026-12-13
 > |---|---|---|---|---|---|
 > | **理解能力** | 运用数学和实验科学理解数量、物质与自然法则 | 运用历史与社会科学理解制度演进、人际关系与群体行动 | 分辨道德判断的理性根据与伦理原则 | 进入艺术经验并形成独立审美判断 | 探讨信念、知识体系与价值信念的边界 |
 > | **改变能力** | 开展技术设计、手工制作与创造性物理活动 | 组织群体活动、参与公共事务并服务社区 | 在复杂现实情境中作出道德抉择并承担责任 | 开展艺术创作并重塑感性经验世界 | 将抽象价值承诺转化为生活[[Praxis\|实践行动]] |
-> | **享受能力** | 发展体育运动、野外探索与手工艺制作兴趣 | 在协作活动与真诚交往中获得社会性满足 | 树立充实而有方向感的人生态度与生活取向 | 持续品味文学、音乐与视觉艺术之美 | 涵育深层内在精神世界并保持求知热情 |
+> | **享受能力** | 发展体育运动、野外探索与手工艺制作兴趣 | 在协作活动与真诚交往中获得社会性满足 | 树立充实而有方向感的人生[[Student Attitude\|态度]]与生活取向 | 持续品味文学、音乐与视觉艺术之美 | 涵育深层内在精神世界并保持求知热情 |
 >
 > - **三层课程配置回应机制**
 >   - **理解层** 六大学科组保障思维工具多样性，深度选项与独立专题探究支撑自主学术探究，[[Theory of Knowledge|知识论]]（TOK）促进跨学科[[Epistemology|认识论]]反思。
@@ -161,7 +172,7 @@ updated: 2026-12-13
 > **学术知识应用与地方社区整合维度** 阐明将真实社会挑战引入课程如何打破[[International Schools|国际学校]]的孤立象牙塔，将理论认知转化为实践力量。
 
 > [!claim] Peterson, A. D. C.
-> **共同现实议题架设连接思想理解与社会行动的桥梁** 新加坡开展的营养科学课程试点引导国际学校学生调研本地居民膳食结构与健康问题，成功克服了国际学校与周边本地社区相互隔离的局限。该实践表明，将跨学科知识与社区行动相结合不仅契合知识演进规律，更能激发普通学生的求知动机。然而，若该类综合课程仅置于选修地位，极易因大学理科或外语院系的严苛要求而被学生弃选；同时缺乏跨学科胜任师资也会阻碍推广。因此，[[Science Technology and Social Change Curriculum Pilot|科学、技术与社会变迁]]试点将教材开发、专家咨询与教师在职培训协同推进，证明全人行动力的培养需要正式课表地位与师资支持。[[Argument_Peterson_1987_OpenCourt_Ch08|(Peterson, 1987, pp. 204–207)]]
+> **共同现实议题架设连接思想理解与社会行动的桥梁** 新加坡开展的营养科学课程试点引导国际学校学生调研本地居民膳食结构与健康问题，成功克服了国际学校与周边本地社区相互隔离的局限。该实践表明，将跨学科知识与社区行动相结合不仅契合知识演进规律，更能激发普通学生的求知动机。然而，若该类[[Integrated Programme|综合课程]]仅置于选修地位，极易因大学理科或外语院系的严苛要求而被学生弃选；同时缺乏跨学科胜任师资也会阻碍推广。因此，[[Science Technology and Social Change Curriculum Pilot|科学、技术与社会变迁]]试点将教材开发、专家咨询与教师在职培训协同推进，证明全人行动力的培养需要正式课表地位与师资支持。[[Argument_Peterson_1987_OpenCourt_Ch08|(Peterson, 1987, pp. 204–207)]]
 
 ---
 
@@ -187,11 +198,11 @@ updated: 2026-12-13
 ---
 
 > [!dev-timeline] 概念演变
-> - **1960 年代初 — 萨莱诺研讨会确立三维目标框架** 皮特森在欧洲委员会萨莱诺研讨会上，首次提出教育目标应系统表述为发展个体理解、改变与享受内外环境的能力，覆盖物质、社会、道德、审美与精神五大领域，奠定了[[International Education|国际教育]]审视国别升学制度的哲学基准。
+> - **1960 年代初 — 萨莱诺研讨会确立三维目标框架** 皮特森在[[Council of Europe|欧洲委员会]]萨莱诺研讨会上，首次提出教育目标应系统表述为发展个体理解、改变与享受内外环境的能力，覆盖物质、社会、道德、审美与精神五大领域，奠定了[[International Education|国际教育]]审视国别升学制度的哲学基准。
 > - **1960 年 — 牛津方案开创文理跨界与第五时间区块** 牛津大学教育系提出跨越文理的四门专业学科与第五时间区块方案，首次将宗教反思、身体锻炼、[[Creativity|创造性]]艺术与综合性学习经验置于同一高中后期框架中，构成全人课程分工的早期雏形。
 > - **1960 年代末 — 六学科与三项核心经验的制度成型** 国际文凭组织正式确立六大学科组与三项核心要素的制度架构：六学科提供多维思维工具，独立专题探究支撑自主学术探究，[[Creativity, Action, Service|CASS]] 制度化保护行动与服务，[[Theory of Knowledge|知识论]]（TOK）引导批判反思，将抽象愿景具象化为课程规章。
 > - **1970–1985 年 — 运行经验反思与目标审慎回检** 国际文凭运作十五年后，皮特森回检创设初衷，指出“理解”维度已具备坚实课程载体，“改变”维度依然受限于校外社区条件，“享受”维度则高度依赖时间保护与教师示范，告诫教育界切勿将课程完成等同于全人发展的终极验证。
-> - **1990s–2010s — 分学段分离与职业路径缓冲学术挤压** 面对 80 年代以来大学入学标准对高中核心课程的挤压，国际文凭组织在 1994 年推出中学项目（MYP）、1997 年推出小学项目（PYP），以无外部统考的跨学科探究保留全人空间；2012 年推出职业相关课程（CP），为非学术路径学生提供服务学习与反思项目体验。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022)]]
+> - **1990s–2010s — 分学段分离与职业路径缓冲学术挤压** 面对 80 年代以来大学入学标准对高中核心课程的挤压，国际文凭组织在 1994 年推出中学项目（[[IB Middle Years Programme|MYP]]）、1997 年推出小学项目（[[IB Primary Years Programme|PYP]]），以无外部统考的跨学科探究保留全人空间；2012 年推出职业相关课程（[[IB Career-related Programme|CP]]），为非学术路径学生提供[[Service Learning|服务学习]]与反思项目体验。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022)]]
 > - **2000 年代以来 — 应对量化治理与功利测试的人文主义回响** 面对跨国标准化考试推行的技术问责与[[Human Capital Theory|人力资本]]窄化，全人教育传统（如洪堡人文教化理念）在德国 [[PISA]] 休克及欧洲各国的政策论辩中，持续充当抵御教育技术功利主义与维护育人本原的核心思想资源。
 
 ---
@@ -222,7 +233,7 @@ updated: 2026-12-13
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Peterson_1987_OpenCourt_Ch03|Peterson (1987)]] — 提出理解、改变和享受环境三维目标并回检国际文凭课程制度边界（第 3 章）；剖析升学筛选与终结性课程张力并拓展至社区试点（[[Argument_Peterson_1987_OpenCourt_Ch08|第 8 章]]）。
-> - [[Argument_Wu_2022_SFE|伍绍杨等 (2022)]] — 梳理国际文凭如何通过增设小学、中学与职业相关项目及软性治理术，在大学入学标准竞争中维持全人教育空间。
+> - [[Argument_Wu_2022_SFE|伍绍杨等 (2022)]] — 梳理国际文凭如何通过增设小学、中学与职业相关项目及软性[[Governmentality|治理术]]，在大学入学标准竞争中维持全人[[Educational Space|教育空间]]。
 
 ---
 

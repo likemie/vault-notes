@@ -5,10 +5,10 @@ aliases:
 summary: "Knight 界定的分析概念，指通过高等教育、科学研究与创新合作建立国家间互信互惠关系，超越零和博弈以协同应对全球共同危机。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 37
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 41
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 tags:
   - knowledge-diplomacy
   - soft-power
@@ -37,9 +37,12 @@ related_concepts:
   - "[[International Education]]"
   - "[[Engineering Education]]"
   - "[[Internationalization of Higher Education]]"
+  - "[[De-risking]]"
   - "[[China Competence]]"
+  - "[[Research Security]]"
   - "[[Operationalization]]"
 related_theories:
+  - "[[Institutional Logics]]"
   - "[[Tianxia Heuristic]]"
   - "[[Capability Approach]]"
   - "[[Neo-Tributary Perspective]]"
@@ -54,6 +57,7 @@ related_facts:
   - "[[University Alliance of the Silk Road]]"
   - "[[Asian Universities Alliance]]"
   - "[[Belt and Road Initiative]]"
+  - "[[EU]]"
 related_arguments:
   - "[[Argument_Yu_Xie_2025_JHE]]"
   - "[[Argument_Woo_2023_HEP]]"
@@ -64,7 +68,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-06-29
-updated: 2026-12-07
+updated: 2026-12-13
 ---
 
 ---
@@ -134,7 +138,7 @@ updated: 2026-12-07
 ---
 
 > [!concept-proposition] 命题三｜知识外交与[[Knowledge Power|知识权力]]在后西方秩序中呈现天下框架下的辩证共生
-> **超越二元对立的理论综合** 该命题旨在弥合[[Geopolitics|地缘政治]]竞争与[[Developmentalism|发展主义]]外交的二元割裂，探讨非西方新兴大国[[Outward-Oriented Internationalization|外向型国际化]]战略中的复合制度逻辑。
+> **超越二元对立的理论综合** 该命题旨在弥合[[Geopolitics|地缘政治]]竞争与[[Developmentalism|发展主义]]外交的二元割裂，探讨非西方新兴大国[[Outward-Oriented Internationalization|外向型国际化]]战略中的复合[[Institutional Logics|制度逻辑]]。
 
 > [!claim] Chou, M.-H. and Demiryol, T.
 > **开放型外交与精英型权力共同促成[[Normalization through Knowledge Cooperation|网络中心性常态化]]** 主流[[Document|文献]]将知识外交与[[Knowledge Power|知识权力]]割裂为发展主义与地缘政治的非此即彼对立，难以解释同一国家战略中两类联盟的长期并行。引入包容等级与平等的[[Tianxia Heuristic|天下启发式框架]]可以发现，开放包容的知识外交网络能够快速扩大连接广度，而排他精英的知识权力联盟则集中引领学术议程，二者辩证协同使新兴大国在全球学术网络中的核心地位实现常态化确立。[[Argument_Chou_Demiryol_2024_HE|(Chou & Demiryol, 2024, pp. 1702–1705)]]
@@ -172,8 +176,8 @@ updated: 2026-12-07
 >   刘伟（Wei Liu）等学者将简·奈特（Jane Knight）的知识外交五要素框架拓展至高校微观实证，系统呈现中亚油气、东南亚水电与非洲交通基建中校企协同的定向培养模式，确立了知识外交与国家长期经济利益的共生机制。[[Argument_Liu_2025_IndHE|(Liu et al., 2025, pp. 190–195)]]
 > - **2025 — 知识外交与[[Neo-Tributary Perspective|新朝贡视角]]的范式整合**
 >   朱柯锦与[[Rui Yang|杨锐]]（[[Argument_Zhu_Yang_2025_HE|Zhu & Yang, 2025]]）结合中柬跨境高等教育实证，主张将强调平等学术自主与跨国知识共享的知识外交，与揭示地缘现实中微观功利互动的新朝贡[[Analytic Framework|分析框架]]以及构想宏观共生秩序的[[Tianxia Heuristic|天下启发式]]深度融合，以破除自上而下行政主导导致的协议虚置困境，全面透视大国跨国高教战略的演进图景。[[Argument_Zhu_Yang_2025_HE|(Zhu & Yang, 2025, pp. 1052, 1054)]]
-> - **2026 — 欧洲地缘去风险对知识外交逻辑的解构与制度两难**
->   罗勋（[[Argument_Luo_2026_IFDCK|Luo, 2026]]）回顾德国十年来[[China Competence|中国能力]]资助政策流变，指出早期的知识外交范式（以语言文化理解、互信建构与双边科研合作为主导）随着欧盟将对华定位转向制度性对手而遭遇瓦解；第二阶段全面转向以科技去风险、科研安全合规审查与战略对策咨询为主导，揭示出知识外交在遭遇大国地缘博弈与出口管制时面临的深层体制两难。
+> - **2026 — 欧洲地缘[[De-risking|去风险]]对知识外交逻辑的解构与制度两难**
+>   罗勋（[[Argument_Luo_2026_IFDCK|Luo, 2026]]）回顾德国十年来[[China Competence|中国能力]]资助政策流变，指出早期的知识外交范式（以语言文化理解、互信建构与双边科研合作为主导）随着[[EU|欧盟]]将对华定位转向制度性对手而遭遇瓦解；第二阶段全面转向以科技去风险、[[Research Security|科研安全]]合规审查与战略对策咨询为主导，揭示出知识外交在遭遇大国地缘博弈与出口管制时面临的深层体制两难。
 
 ---
 

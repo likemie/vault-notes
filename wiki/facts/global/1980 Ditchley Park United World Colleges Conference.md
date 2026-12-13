@@ -11,9 +11,9 @@ subtype: event
 region: global
 fact_region: "global"
 fact_kind: "event"
-fact_related_count: 8
-fact_related_level: 0
-fact_related_stars: "☆"
+fact_related_count: 10
+fact_related_level: 1
+fact_related_stars: "⭐"
 fact_related_color: "#fef3c7"
 tags:
   - region/global
@@ -21,6 +21,7 @@ tags:
   - theme/community-service
   - theme/intercultural-education
 related_concepts:
+  - "[[International Understanding]]"
   - "[[International Baccalaureate]]"
   - "[[Intercultural Education]]"
   - "[[Creativity, Action, Service]]"
@@ -31,15 +32,17 @@ related_facts:
 related_arguments:
   - "[[Argument_Peterson_1987_OpenCourt_Ch07]]"
   - "[[Argument_Peterson_1987_OpenCourt_Ch05]]"
+related_persons:
+  - "[[Simón Bolívar]]"
 confidence: high
 status: draft
 created: 2026-10-04
-updated: 2026-10-22
+updated: 2026-12-13
 ---
 
 ---
 
-> [!claim] 国际理解必须延伸到地方社会问题
+> [!claim] [[International Understanding|国际理解]]必须延伸到地方社会问题
 > 1980 年迪奇利公园会议是[[United World Colleges|联合世界书院]]（United World Colleges, UWC）重新界定服务使命的重要节点。会议保留跨文化理解、共同生活和挑战教育，同时要求服务回应地方社区真正需要，并把处境不利、饥饿和贫困纳入和平教育。[[Argument_Peterson_1987_OpenCourt_Ch07|Peterson (1987, Ch. 7, pp. 168–170)]]
 
 > [!event-context] 事件背景
@@ -70,7 +73,7 @@ updated: 2026-10-22
 ---
 
 > [!case] 委内瑞拉农业教育项目体现了新的服务方向
-> 1978 年启动的西蒙·玻利瓦尔农业学院构想早于 1980 年会议，但与会议形成的使命取向一致。它把世界饥饿、热带农业、中小农场管理、跨国招生和地方技术服务连接起来，并在会议中被讨论为 [[United World Colleges|UWC]] 是否可以发展区域职业教育的案例。[[Argument_Peterson_1987_OpenCourt_Ch07|Peterson (1987, Ch. 7, pp. 169–174)]]
+> 1978 年启动的[[Simón Bolívar|西蒙·玻利瓦尔]]农业学院构想早于 1980 年会议，但与会议形成的使命取向一致。它把世界饥饿、热带农业、中小农场管理、跨国招生和地方技术服务连接起来，并在会议中被讨论为 [[United World Colleges|UWC]] 是否可以发展区域职业教育的案例。[[Argument_Peterson_1987_OpenCourt_Ch07|Peterson (1987, Ch. 7, pp. 169–174)]]
 
 > [!case] 沃特福德卡姆拉巴把使命调整转化为成员制度
 > 会议要求尽快处理沃特福德卡姆拉巴的正式加入。随后 UWC 与[[International Baccalaureate|国际文凭组织]]协调十一月考试季和财政安排，使南半球学校能够采用共同课程，并于 1982 年完成正式纳入。[[Argument_Peterson_1987_OpenCourt_Ch05|Peterson (1987, Ch. 5, pp. 125–126)]]

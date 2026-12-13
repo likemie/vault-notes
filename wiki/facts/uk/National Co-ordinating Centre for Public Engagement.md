@@ -10,7 +10,7 @@ subtype: organization
 region: uk
 fact_region: "uk"
 fact_kind: "organization"
-fact_related_count: 8
+fact_related_count: 9
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#dcfce7"
@@ -24,6 +24,7 @@ tags:
 related_concepts:
   - "[[Social License to Operate]]"
   - "[[Public Engagement with Science]]"
+  - "[[Professional Support Staff]]"
   - "[[Grandes Ecoles]]"
 related_facts:
   - "[[Higher Education Funding Council for England]]"
@@ -36,7 +37,7 @@ related_methods:
 confidence: high
 status: draft
 created: 2026-09-04
-updated: 2026-10-26
+updated: 2026-12-13
 ---
 
 ---
@@ -67,6 +68,6 @@ updated: 2026-10-26
 > - **科研卓越框架（REF）影响力案例深度分析**
 >   系统梳理 REF 2014 与 REF 2021 中近 50% 涉及[[Public Engagement with Science\|公众科学参与]]的影响力案例（Impact Case Studies），揭示公众参与在医疗健康改善、公共政策启发、文化繁荣及产业协同中的关键路径，并向政府与大学领导力证公众参与绝非科研副产品，而是催生实质社会影响的核心引擎。（[[Argument_RoyalSociety_2026_ScienceForSociety_Ch06\|The Royal Society, 2026, p. 101]]）
 > - **赋能专业支持队伍（Engagement Professionals）**
->   推动英国高校设立全职的公众参与专业支持团队，提供媒体公关、社区联络、伦理合规及伦理反思支持；这一努力直接促成 REF 2029 改革将专业支持人员编制规模正式纳入科研环境核算指标。（[[Argument_RoyalSociety_2026_ScienceForSociety_Ch06\|The Royal Society, 2026, pp. 98, 101]]）
+>   推动英国高校设立全职的公众参与专业支持团队，提供媒体公关、社区联络、伦理合规及伦理反思支持；这一努力直接促成 REF 2029 改革将[[Professional Support Staff|专业支持人员]]编制规模正式纳入科研环境核算指标。（[[Argument_RoyalSociety_2026_ScienceForSociety_Ch06\|The Royal Society, 2026, pp. 98, 101]]）
 > - **推动资助政策改革与多年期战略投入倡导**
 >   向资助机构与[[Grandes Ecoles|大学校]]长提供咨询，呼吁打破仅依赖个别研究项目短期课题经费的碎片化模式，设立长效、专门的公众参与基础设施基金。（[[Argument_RoyalSociety_2026_ScienceForSociety_Ch06\|The Royal Society, 2026, p. 104]]）

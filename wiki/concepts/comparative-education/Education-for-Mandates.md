@@ -7,7 +7,7 @@ aliases:
 summary: "Martens, Niemann, & Krogmann (2024) 与 Steiner-Khamsi et al. 提出的比较教育与全球治理分析概念，指原本缺乏专门教育法定职能的国际组织（如经合组织、世界银行、区域开发银行及贸易联盟），通过将教育重新编码为服务于经济增长、和平、可持续发展或知识经济等核心法定使命的工具性手段，从而合法化自身对教育政策领域的跨界介入与资源动员。"
 type: concept
 domain: "comparative-education"
-related_count: 33
+related_count: 35
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -17,6 +17,7 @@ tags:
   - theme/international-organizations
   - theme/policy-brokerage
 related_concepts:
+  - "[[International Understanding]]"
   - "[[Knowledge-Based Economy]]"
   - "[[Policy Brokerage]]"
   - "[[Geopolitics]]"
@@ -48,6 +49,7 @@ related_facts:
   - "[[World Bank]]"
   - "[[UNESCO]]"
   - "[[UNICEF]]"
+  - "[[McKinsey & Company]]"
   - "[[PISA]]"
   - "[[Global Education Monitoring Report]]"
   - "[[Organisation for European Economic Co-operation]]"
@@ -59,13 +61,13 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-12
-updated: 2026-11-15
+updated: 2026-12-13
 ---
 
 ---
 
 > [!def] Education-for-Mandates
-> 使命性教育嵌入（Education-for-Mandates，或称使命驱动型教育干预）是指在跨国公共政策与全球教育治理中，原本未被赋予专门教育政策法定管辖权（Direct Mandate）的非教育类国际组织、区域贸易集团或金融机构，通过将教育议题与自身核心的非教育法定使命——如经济增长、地缘和平、国际理解、可持续发展或[[Knowledge-Based Economy\|知识经济]]——进行策略性语义挂钩，从而为自身涉足教育政策制定、动员专项预算与推行跨国规制工具提供政治合法性与道义正当性的治理机制。该概念由克斯汀·马滕斯（[[Kerstin Martens]]）、丹尼斯·尼曼（Dennis Niemann）与迪尔克·克罗格曼（Dirk Krogmann）于 2024 年系统理论化，并被吉塔·施泰纳-哈姆西等学者用于解释冷战以来全球教育治理中经济与金融机构“反客为主”主导公共教育改革议程的深层制度动因。[[Argument_Steiner-Khamsi_2024_CE\|(Steiner-Khamsi, Martens, et al., 2024, pp. 543–544)]]
+> 使命性教育嵌入（Education-for-Mandates，或称使命驱动型教育干预）是指在跨国公共政策与全球教育治理中，原本未被赋予专门教育政策法定管辖权（Direct Mandate）的非教育类国际组织、区域贸易集团或金融机构，通过将教育议题与自身核心的非教育法定使命——如经济增长、地缘和平、[[International Understanding|国际理解]]、可持续发展或[[Knowledge-Based Economy\|知识经济]]——进行策略性语义挂钩，从而为自身涉足教育政策制定、动员专项预算与推行跨国规制工具提供政治合法性与道义正当性的治理机制。该概念由克斯汀·马滕斯（[[Kerstin Martens]]）、丹尼斯·尼曼（Dennis Niemann）与迪尔克·克罗格曼（Dirk Krogmann）于 2024 年系统理论化，并被吉塔·施泰纳-哈姆西等学者用于解释冷战以来全球教育治理中经济与金融机构“反客为主”主导公共教育改革议程的深层制度动因。[[Argument_Steiner-Khamsi_2024_CE\|(Steiner-Khamsi, Martens, et al., 2024, pp. 543–544)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 揭示非教育专业机构如何依靠“借壳包装”与“外延使命修辞”，突破主权国家与联合国专门机构的传统管辖壁垒。
@@ -86,7 +88,7 @@ updated: 2026-11-15
 > [!contrast-table] 概念辨析
 > | 维度 | 使命性教育嵌入（Education-for-Mandates） | 专门教育多边治理 | [[Global Education Industry\|全球教育产业]]外包 |
 > |---|---|---|---|
-> | **行动主体** | 经济协调组织（[[OECD]]、世行）、区域贸易组织（ASEAN、Caricom） | [[UNESCO\|联合国教科文组织]]（UNESCO）、[[UNICEF\|联合国儿童基金会]]（UNICEF） | 跨国出版集团（Pearson）、咨询巨头（McKinsey） |
+> | **行动主体** | 经济协调组织（[[OECD]]、世行）、区域贸易组织（ASEAN、Caricom） | [[UNESCO\|联合国教科文组织]]（UNESCO）、[[UNICEF\|联合国儿童基金会]]（UNICEF） | 跨国出版集团（Pearson）、咨询巨头（[[McKinsey & Company\|McKinsey]]） |
 > | **法定根基** | 无直接教育法定管辖权，依附于核心经济/安全使命 | 具有明文规定的[[International Education\|国际教育]]专门法定管辖权 | 商业合同、服务外包协议与政府采购招标 |
 > | **主导修辞** | “教育服务于经济增长/[[Human Capital Theory\|人力资本]]/[[Knowledge-Based Economy\|知识经济]]/和平稳定” | “受教育权为人本基本人权”、“包容与公平的优质教育” | “交付成效（Deliverology）”、“教育技术[[Return on Investment\|投资回报]]” |
 > | **治理工具** | 大型国际测验（[[PISA]]）、政策系统基准（SABER）、同行评审 | 国际公约、国家政策建议书、全球监测报告（[[Global Education Monitoring Report\|GEMR]]） | 数字化教学软件、自适应评测系统、私立学校加盟协议 |

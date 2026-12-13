@@ -9,7 +9,7 @@ title: "Argument_Klerides_2023_CE"
 argument_key: "Argument_Klerides_2023_CE"
 argument_display_title: "Comparative education and international relations"
 argument_kind: "journal-article"
-argument_related_count: 62
+argument_related_count: 65
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -39,15 +39,18 @@ related_concepts:
   - "[[Disciplinary Institutionalization]]"
   - "[[Research Translation]]"
   - "[[Development Turn in Comparative Education]]"
+  - "[[Area Studies]]"
   - "[[International Education]]"
   - "[[Discourse]]"
   - "[[Post-Fordism]]"
   - "[[Unit of Analysis]]"
   - "[[Reference Society]]"
+  - "[[International Understanding]]"
   - "[[International Mind]]"
   - "[[Externalization]]"
   - "[[Policy Entrepreneur]]"
   - "[[Travelling Policy]]"
+  - "[[Educational Space]]"
   - "[[Educated Identity]]"
   - "[[Global Citizenship]]"
   - "[[Methodological Nationalism]]"
@@ -95,7 +98,7 @@ sources:
 part_of: ''
 status: active
 created: 2026-06-08
-updated: 2026-11-19
+updated: 2026-12-13
 year: 2023
 doi: "10.1080/03050068.2023.2216045"
 citation_aliases:
@@ -191,7 +194,7 @@ citation_aliases:
 > - **1950s–1980s — 冷战前沿的意识形态动员** 比较教育被全面政治化与工具化，以服务于两大阵营的地缘意识形态斗争。
 >   - 1957年 苏联人造卫星发射成功引发美国科技教育恐慌，促使其高校与中学拥抱苏联模式对理工科与外语的重视，同时借鉴英国的“儿童中心”教学法来重振初等教育(Ravitch, 1983)。
 >   - 1950s 起 西德与东德建立专门的比较教育研究机构，分别将学科[[Research Translation\|研究转化]]为揭露对手“极权主义特征”或“资本主义阶级不平等”的政治工具(Waterkamp, 2008; Steiner-Khamsi, 2006)。
-> - **1960s–1970s — 战后霸权争夺下的[[Development Turn in Comparative Education\|发展转向]]** 美苏争夺第三世界新独立国家的忠诚，大量研究资金被导向发展中国家区域研究，通过将“落后地区”诊断为“滞后”来正当化西方的干预和技术顾问输出，并促使美国比较教育学会在名称中加入“国际”一词，更名为“[[Comparative and International Education Society\|比较与国际教育学会]]”。
+> - **1960s–1970s — 战后霸权争夺下的[[Development Turn in Comparative Education\|发展转向]]** 美苏争夺第三世界新独立国家的忠诚，大量研究资金被导向发展中国家[[Area Studies|区域研究]]，通过将“落后地区”诊断为“滞后”来正当化西方的干预和技术顾问输出，并促使美国比较教育学会在名称中加入“国际”一词，更名为“[[Comparative and International Education Society\|比较与国际教育学会]]”。
 >   - 1961年 [[OECD\|经合组织]]（OECD）成立，系统将教育规划纳入经济增长议程(Elfert, 2017)。
 >   - 1963年 [[UNESCO\|联合国教科文组织]]成立[[International Education\|国际教育]]规划研究所（[[International Institute for Educational Planning\|IIEP]]），由前美国助理国务卿库姆斯领导，将教育经济学与[[Human Capital Theory\|人力资本]]投资在全球推广，芝加哥大学 Anderson 的比较教育中心在融合比较教育与教育经济学中发挥了关键作用。
 > - **1990s 至今 — 新自由主义全球化的延续** 苏联解体后，“发展[[Paradigm\|范式]]”演变为新自由主义的“最佳实践”输出[[Discourse|话语]]，[[World Bank\|世界银行]]、OECD 等国际组织通过输出“高效教育系统”的标准模型，维持[[Post-Fordism|后福特主义]]的资本积累和以美国为核心的全球资本主义权力网络。
@@ -218,7 +221,7 @@ citation_aliases:
 > 从理性主义视角出发，全球治理机制和多边主义的兴起，将比较教育从国家主导的借用工具重塑为分析分散权威（dispersed authority）的治理平台，并将比较本身重构为一种[[Governing at a Distance\|远处治理]]的政治技术。
 
 > [!dev-timeline] 理性主义比较教育的演进脉络
-> - **1919–1939 — 国际理解与和平政治的萌芽** 国际联盟国际知识合作组织（IIIC）等跨国机构在两次世界大战期间推动教科书修订以消除歪曲和民族偏见，将比较作为服务于 Zimmern 所定义的“[[International Mind\|国际心智]]”（消除民族偏见的普遍合作心态）的中立平台。
+> - **1919–1939 — [[International Understanding|国际理解]]与和平政治的萌芽** 国际联盟国际知识合作组织（IIIC）等跨国机构在两次世界大战期间推动教科书修订以消除歪曲和民族偏见，将比较作为服务于 Zimmern 所定义的“[[International Mind\|国际心智]]”（消除民族偏见的普遍合作心态）的中立平台。
 > - **1945–1960s — 学科学术建制的大学化** 约瑟夫·劳维斯作为首位比较教育教授（1947年）与[[Comparative Education Society in Europe\|欧洲比较教育学会]]首任主席，致力于国际理解与科学人道主义，多边合作政治直接推动了学科在大学中的专业化学术网络建立。随着 Holmes et al. 参与 UNESCO 专家会议，伦敦大学 IOE 设立了专门的比较教育系。
 > - **1970s–1990s — 全球化的文化趋同与世界文化辩论** 随着全球多边治理的发展，关于全球化与本土适应的争论在学科中爆发。
 >   - 1970s 起 [[World Society Theory\|世界文化理论]]兴起，认为西方现代学校模型作为全球理性规范被各国共识性单向采纳以彰显世界社会成员身份(Meyer & Ramirez, 2000)。
@@ -226,7 +229,7 @@ citation_aliases:
 >   - 1990s 起 联结论学者强调教育转移背后隐藏的新帝国主义资本积累和强制性干预关系(Carney et al., 2012)。
 > - **2000s 至今 — 分散权威与基准数据治理** 全球治理取代了国家单向输出，大数据和 [[PISA]] 等基准测试以中立客观之名实施远处治理（governing from a distance），教育政策呈现为由国际组织、非政府组织、跨国公司及[[Policy Entrepreneur\|政策企业家]]共同交织的多行动者网络。
 >   - 子事件：跨国多行动者网络下，非国家行动者、慈善资本及跨国公司推进教育服务私有化，政策企业家推销“循证政策”方案。
->   - 子事件：引入[[Actor-Network Theory\|行动者网络理论]]（ANT），提出[[Travelling Policy\|旅途政策]]、流动话语（flowing discourses）与政策景观（policyscapes）以分析分散的全球教育空间。
+>   - 子事件：引入[[Actor-Network Theory\|行动者网络理论]]（ANT），提出[[Travelling Policy\|旅途政策]]、流动话语（flowing discourses）与政策景观（policyscapes）以分析分散的全球[[Educational Space|教育空间]]。
 >   - 子事件：[[Educated Identity\|受教育身份]]多元化，[[Global Citizenship\|全球公民]]、人权与生态身份挑战了基于[[Methodological Nationalism\|方法论民族主义]]、[[Methodological Statism\|方法论国家主义]]及[[Methodological Educationism\|方法论教育主义]]的传统国民身份。
 
 > [!evidence-grid-a] 在场（Presences）

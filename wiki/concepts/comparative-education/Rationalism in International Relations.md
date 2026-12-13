@@ -8,7 +8,7 @@ aliases:
 summary: "Martin Wight 国际关系三大传统之一（对应 Grotius 思想），视国际社会为通过多边合作与规则缓和无政府冲突的“存在制度缺陷的社会”，以“权威”为核心概念。在比较教育中，它将学科塑造成促进国际理解与远处治理规范趋同的“理性事业”。"
 type: concept
 domain: "comparative-education"
-related_count: 31
+related_count: 33
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Revolutionism]]"
   - "[[Realism in International Relations]]"
   - "[[International Mind]]"
+  - "[[International Understanding]]"
   - "[[Policy Mobility]]"
   - "[[Network Governance]]"
   - "[[Relational Space]]"
@@ -57,13 +58,14 @@ related_facts:
   - "[[OECD]]"
   - "[[Comparative Education Society in Europe]]"
   - "[[UNESCO]]"
+  - "[[European Education]]"
   - "[[PISA]]"
 related_arguments:
   - "[[Argument_Klerides_2023_CE]]"
 confidence: high
 status: active
 created: 2026-07-09
-updated: 2026-11-19
+updated: 2026-12-13
 ---
 
 ---
@@ -96,7 +98,7 @@ updated: 2026-11-19
 ---
 
 > [!feature] 核心要素
-> - **和平政治与[[International Mind\|国际心智]]培育（Peace Politics & International Understanding）** 比较教育被构想为消解民族利己主义、消除历史教科书偏见、促进跨国合作与培育“国际心智”的和平工具，其早期实证表现为国际联盟智力合作组织（IIIC）的工作。(引自 [[Argument_Klerides_2023_CE|Klerides, 2023, pp. 423–424]])
+> - **和平政治与[[International Mind\|国际心智]]培育（Peace Politics & [[International Understanding]]）** 比较教育被构想为消解民族利己主义、消除历史教科书偏见、促进跨国合作与培育“国际心智”的和平工具，其早期实证表现为国际联盟智力合作组织（IIIC）的工作。(引自 [[Argument_Klerides_2023_CE|Klerides, 2023, pp. 423–424]])
 > - **[[Governing at a Distance\|远处治理]]与中立数据技术（Benchmarking & Governing at a Distance）** 在冷战后将比较教育塑造为一种“治理模式”。多边组织（如 [[OECD]]）借助大数据、评估框架与基准测试（benchmarking），在“科学客观性”的外衣下行使远处规训，推动各国教育系统向效率指标渐进趋同。(引自 [[Argument_Klerides_2023_CE|Klerides, 2023, p. 424]])
 > - **多元[[Policy Mobility\|政策流动]]的网格化分析（[[Network Governance]] & [[Relational Space]]）** 突破单一国家的物理边界，使用[[Actor-Network Theory\|行动者网络理论]]（ANT），透视[[Policy Entrepreneur\|政策企业家]]、NGO、跨国企业与主权国家在“政策景观”（policyscapes）和“流动[[Discourse|话语]]”中的多维共谋与标准化对齐。(引自 [[Argument_Klerides_2023_CE|Klerides, 2023, pp. 424–425]])
 
@@ -116,7 +118,7 @@ updated: 2026-11-19
 > **科学人道主义与国际理解** 这一命题分析早期理性主义如何通过跨国合作制度化。
 
 > [!claim] [[Joseph Lauwerys|Lauwerys, J.]] et al.
-> **国际联盟 IIIC 与欧洲比较教育学社（[[Comparative Education Society in Europe|CESE]]）的和平理性实践** 阐明，在理性主义框架下，比较教育承载着消除[[Nationalism|民族主义]]狭隘性的 Pacifist 承诺。两战期间，国际思想合作组织（IIIC，国联下属机构）召集跨国比较，致力于清除学校历史教科书中的偏见与盲区，以构建跨主观客观的学校知识，塑造 Zimmern 提出的“[[International Mind|国际心智]]”；二战后，这一实践在 [[UNESCO]] 科学人道主义倡议下延续。Joseph Lauwerys（英国首位比较教育教授）与 [[Saul B. Robinsohn|Saul Robinsohn]]（UNESCO 教育研究所所长）紧密协作，于 1961 年建立 CESE 学会，旨在通过欧洲教育的跨国学术交换与技术探讨，实现民主化与人类福利的理性增长。([[Argument_Klerides_2023_CE|Klerides, 2023, pp. 423–424]])
+> **国际联盟 IIIC 与欧洲比较教育学社（[[Comparative Education Society in Europe|CESE]]）的和平理性实践** 阐明，在理性主义框架下，比较教育承载着消除[[Nationalism|民族主义]]狭隘性的 Pacifist 承诺。两战期间，国际思想合作组织（IIIC，国联下属机构）召集跨国比较，致力于清除学校历史教科书中的偏见与盲区，以构建跨主观客观的学校知识，塑造 Zimmern 提出的“[[International Mind|国际心智]]”；二战后，这一实践在 [[UNESCO]] 科学人道主义倡议下延续。Joseph Lauwerys（英国首位比较教育教授）与 [[Saul B. Robinsohn|Saul Robinsohn]]（UNESCO 教育研究所所长）紧密协作，于 1961 年建立 CESE 学会，旨在通过[[European Education|欧洲教育]]的跨国学术交换与技术探讨，实现民主化与人类福利的理性增长。([[Argument_Klerides_2023_CE|Klerides, 2023, pp. 423–424]])
 
 > [!concept-proposition] 命题二｜[[Neoliberalism|新自由主义]]全球化下，比较教育转化为由大数据基准驱动的“[[Governing at a Distance|远处治理]]”中介
 > **规训权力与科学客观性** 这一命题解析为何看似[[Value Neutrality|价值中立]]的数据测试会成为强效的跨国行政干预武器。

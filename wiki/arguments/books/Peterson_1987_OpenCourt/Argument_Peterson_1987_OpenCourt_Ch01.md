@@ -10,7 +10,7 @@ title: "Argument_Peterson_1987_OpenCourt_Ch01"
 argument_key: "Argument_Peterson_1987_OpenCourt_Ch01"
 argument_display_title: "Schools Across Frontiers: The Story of the International Baccalaureate and the United World Colleges · Ch01"
 argument_kind: "book-chapter"
-argument_related_count: 24
+argument_related_count: 28
 argument_related_level: 2
 argument_related_stars: "⭐⭐"
 argument_related_color: "#fef3c7"
@@ -32,14 +32,18 @@ related_concepts:
   - "[[International Baccalaureate]]"
   - "[[Intercultural Education]]"
   - "[[Student Attitude]]"
+  - "[[International Understanding]]"
   - "[[Homophily]]"
   - "[[Avatar]]"
+  - "[[Curricular Form]]"
   - "[[International Schools]]"
+  - "[[Natural Beauty]]"
   - "[[Assemblage]]"
   - "[[Philosophical Aesthetics]]"
   - "[[Boarding Schools]]"
   - "[[Normal School]]"
   - "[[Open-Mindedness]]"
+  - "[[Summer Vacation Length]]"
 related_theories: []
 related_methods: []
 related_instruments: []
@@ -51,9 +55,9 @@ related_persons:
   - "[[Pramoedya Ananta Toer]]"
   - "[[Georg Wilhelm Friedrich Hegel]]"
 related_facts:
-  - "[[Global Campaign for Education]]"
   - "[[Grammar School]]"
   - "[[United World Colleges]]"
+  - "[[Gymnasium]]"
   - "[[European Convention on the Equivalence of Diplomas Leading to Admission to Universities 1953]]"
   - "[[International School of Geneva]]"
   - "[[International Schools Examination Syndicate]]"
@@ -63,7 +67,7 @@ sources:
 part_of: "[[Argument_Peterson_1987_OpenCourt]]"
 status: draft
 created: 2026-08-17
-updated: 2026-11-14
+updated: 2026-12-13
 ---
 ---
 
@@ -71,7 +75,7 @@ updated: 2026-11-14
 > 大西洋学院的创办把[[International Education\|国际教育]]从价值宣言变成一组彼此依赖的制度安排：以共同服务改变青年行动，以创校领导和捐助网络维持组织，以跨国招生和共同生活形成越境关系，再以共同课程和资格承认保障学生前途。英国国家课程只能暂时解决共同上课的问题，却无法同时满足国际取向、公平评价与跨国升学，由此形成发展[[International Baccalaureate\|国际文凭]]（International Baccalaureate，IB）的直接制度动力。
 
 > [!phase] 本章讲述的故事
-> 故事从[[Alec Peterson\|亚历克·皮特森]]（Alec Peterson）在 1952–1954 年马来亚工作期间形成的[[Intercultural Education|跨文化教育]]问题意识开始，经由 1957 年与[[Kurt Hahn\|库尔特·哈恩]]（Kurt Hahn）相遇，转入大西洋学院的创办。筹备者先选择[[Desmond Hoare\|德斯蒙德·霍尔]]（Desmond Hoare），再取得圣多纳特城堡和捐助资金；学校随后以跨国招生、共同生活、救援服务和宽广课程把和平教育落实为日常制度。故事最后转向一个未解决的矛盾：以英国普通教育证书高级程度考试（General Certificate of Education Advanced Level，[[Global Campaign for Education|GCE]] A-level）维持共同教学，会重新带来国家偏向、语言不平等和回国升学障碍，大西洋学院因而成为 IB 的课程与制度前史（pp. 1–13）。
+> 故事从[[Alec Peterson\|亚历克·皮特森]]（Alec Peterson）在 1952–1954 年马来亚工作期间形成的[[Intercultural Education|跨文化教育]]问题意识开始，经由 1957 年与[[Kurt Hahn\|库尔特·哈恩]]（Kurt Hahn）相遇，转入大西洋学院的创办。筹备者先选择[[Desmond Hoare\|德斯蒙德·霍尔]]（Desmond Hoare），再取得圣多纳特城堡和捐助资金；学校随后以跨国招生、共同生活、救援服务和宽广课程把和平教育落实为日常制度。故事最后转向一个未解决的矛盾：以英国普通教育证书高级程度考试（General Certificate of Education Advanced Level，GCE A-level）维持共同教学，会重新带来国家偏向、语言不平等和回国升学障碍，大西洋学院因而成为 IB 的课程与制度前史（pp. 1–13）。
 
 > [!framework-table] 章节概念工具
 > | 概念工具 | 在论证中的作用 |
@@ -85,7 +89,7 @@ updated: 2026-11-14
 > - **关系延续前提** 青少年时期形成的学校友谊能够持续到成年。
 > - **影响扩散前提** 面向未来高等教育参与者的教育，会通过其日后在本国的影响力产生超出学校规模的效果。
 > - **适龄前提** 16 至 19 岁青年既已在本国文化中形成根基，又仍能快速学习其他文化。
-> - **经验转化前提** 共同承担真实任务比单纯讲授国际理解更能改变偏见、冷漠与行为。
+> - **经验转化前提** 共同承担真实任务比单纯讲授[[International Understanding|国际理解]]更能改变偏见、冷漠与行为。
 
 > [!logic-map]- 第1章历史叙事主线
 > ```mermaid
@@ -157,7 +161,7 @@ updated: 2026-11-14
 
 > [!info] 北约防务学院的制度背景
 > - **成立目的** 北约防务学院（NATO Defense College，NDC）由北约首任欧洲盟军最高司令[[Dwight D. Eisenhower|德怀特·艾森豪威尔]]（Dwight D. Eisenhower）倡议，1951 年 11 月 19 日在巴黎军事学校校舍内开设第一期课程。北约需要能够进入联盟关键岗位、理解共同防务整体问题的军官和文职官员，学院因而承担高级跨国人员培养任务。
-> - **学员与课程形态** 1950 年代的课程约为六个月，每期约五十人，主要招收中校或上校层级及同等军衔的三军军官，也包括少量文职官员。学员来自不同北约成员国，教学使用英语和法语，教职人员同样由多国军人与文职人员组成。
+> - **学员与[[Curricular Form|课程形态]]** 1950 年代的课程约为六个月，每期约五十人，主要招收中校或上校层级及同等军衔的三军军官，也包括少量文职官员。学员来自不同北约成员国，教学使用英语和法语，教职人员同样由多国军人与文职人员组成。
 > - **共同学习内容** 课程涵盖北约的组织与目标、联盟机构的工作方法，以及共同防务涉及的军事、经济、政治、社会和心理因素。各国人员需要解释本国制度、理解不同参谋程序与军事学说，并把国家经验放入联盟共同问题中讨论。
 > - **合作机制** NDC 把来自不同军种、国家和行政传统的高级人员置于同一期课程，使他们在持续接触中形成共同语言、工作关系和联盟视角。哈恩后来借鉴的正是这种组织形式：多国成员围绕无法由单一国家解决的问题共同工作，并在合作中形成关系。
 > - **达瓦尔的准确位置** 北约官方记录显示，首任院长是法国海军上将安德烈·勒莫尼耶（André Lemonnier），任期为 1951 至 1953 年；劳伦斯·达瓦尔（Lawrance Darvall）于 1953 至 1955 年接任，是第二任院长。皮特森第 3 页称达瓦尔为首任院长，与北约同期档案不符。[北约防务学院历史](https://www.ndc.nato.int/organization/history-2/)；[北约1956年机构记录](https://archives.nato.int/uploads/r/null/1/4/145629/0006_North_Atlantic_Treaty_Organization_1956_ENG.pdf)
@@ -210,7 +214,7 @@ updated: 2026-11-14
 ### 校址、服务设施与财政基础的建立（1958–1962）
 
 > [!claim] 校址本身承担课程功能
-> - **环境需要形成持久记忆** 哈恩相信自然美能够参与人格塑造。学生若要在成年后持续受到学校经历影响，校园应提供有利于身心健康的环境，并通过鲜明景观和历史关联留下长期记忆。
+> - **环境需要形成持久记忆** 哈恩相信[[Natural Beauty|自然美]]能够参与人格塑造。学生若要在成年后持续受到学校经历影响，校园应提供有利于身心健康的环境，并通过鲜明景观和历史关联留下长期记忆。
 > - **活动课程需要真实场所** 霍尔把海洋视为教育者。救生、海岸巡逻和悬崖救援要求可以反复训练的泳池、险峻海岸、开放水域及相应设施，校址因而直接限制哈恩教育方案能否实施。
 > - **国际招生需要交通条件** 学校既要远离普通城市校园，又要让多国学生能够抵达。圣多纳特城堡位于卡迪夫以西约十四英里，并可经交通网络连接希思罗机场，在自然隔离和国际可达性之间形成平衡（pp. 6–7）。
 
@@ -254,7 +258,7 @@ updated: 2026-11-14
 > - **单所学校承担试点功能** 创办者希望大西洋学院最终影响各国教育，但第一步是建立一所能够运行的学校，观察跨国招生、寄宿共同生活与共同任务能否形成持久关系（pp. 4–5）。
 
 > [!claim] 16 至 19 岁被视为跨文化学习的关键阶段
-> - **文化根基已经形成** 格奥尔格·威廉·弗里德里希·[[Georg Wilhelm Friedrich Hegel\|黑格尔]]（Georg Wilhelm Friedrich Hegel）担任纽伦堡文理中学校长时，把这一年龄视为接触其他文化的适合阶段。青年已在本国文化中形成一定根基，跨文化接触较少造成身份迷失。
+> - **文化根基已经形成** 格奥尔格·威廉·弗里德里希·[[Georg Wilhelm Friedrich Hegel\|黑格尔]]（Georg Wilhelm Friedrich Hegel）担任纽伦堡[[Gymnasium|文理中学]]校长时，把这一年龄视为接触其他文化的适合阶段。青年已在本国文化中形成一定根基，跨文化接触较少造成身份迷失。
 > - **学习[[Open-Mindedness|开放性]]仍然较高** 这一年龄的青年仍能迅速学习新的语言、习惯和关系规则，也能够在离开原有家庭与学校环境后重新组织日常生活。
 > - **教育阶段连接高等教育** 创办者希望学生回国升入大学，并在成年后发挥社会影响，因此把项目放在中学最后两年，年龄大约为 16 至 19 岁。
 > - **目标是扎根的国际主义** 学生继续作为美国人、英国人、法国人、德国人、墨西哥人、俄罗斯人及其他国家的人生活，同时增进相互理解、合作并建立跨国友谊（p. 5）。
@@ -304,7 +308,7 @@ updated: 2026-11-14
 > [!claim] 同一所[[International Schools\|国际学校]]不能长期依赖单一国家的课程与考试
 > 大西洋学院必须同时兑现两项承诺：多国学生在校内共同学习，毕业后又能回到各自国家升入大学。各国中学毕业考试分别建立在法国中学毕业会考、英国 GCE A-level、德国 Abitur 和其他国家资格之上，课程内容、必修科目与录取时间互不相同。逐国备考会提高师资成本，把学生重新分成国家群体，并使共同教学语言失去意义；统一采用英国资格虽能让学校开课，却把英国课程的学科结构、国家叙事和语言优势带入国际共同体。1962 至 1964 年的办学经验由此把课程选择问题推进为国际共同资格问题（pp. 9–13）。
 
-> [!event-context] 1962 年暑期：学校开学前才开始把教育理想转化为学术课程
+> [!event-context] 1962 年[[Summer Vacation Length|暑期]]：学校开学前才开始把教育理想转化为学术课程
 > - **设计任务进入最后阶段** 校长霍尔与副校长布莱克本已经能够把哈恩的行动教育原则落实到服务和共同生活，但 1962 年开学在即，学校仍需要一套既可共同教学、又能把学生送入大学的学术课程。
 > - **人文学科与科学共同参与** 已转任牛津大学教育系及教育研究所主任的皮特森负责较熟悉的人文学科，并把自己参与英国高中阶段课程拓宽的经验带入设计；约翰·考克饶夫特爵士（Sir John Cockcroft）提供科学方面的建议。皮特森与布莱克本整个暑期持续拟定课程方案。
 > - **升学原则限制了选择空间** 创办者坚持学生通常应回本国接受高等教育。欧洲大学入学竞争激烈，并依赖规定课程和毕业考试成绩，因此学校无法先设计一套完全独立的理想课程，再等待各国大学日后承认（pp. 9–10）。

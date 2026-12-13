@@ -7,7 +7,7 @@ title: "Argument_Kazamias_2009_ForgottenThemes"
 argument_key: "Argument_Kazamias_2009_ForgottenThemes"
 argument_display_title: "Forgotten men, forgotten themes: The historical-philosophical-cultural and liberal humanist motif in comparative education"
 argument_kind: "book-chapter"
-argument_related_count: 104
+argument_related_count: 105
 argument_related_level: 10
 argument_related_stars: "💎💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -68,6 +68,7 @@ related_concepts:
   - "[[Scientism]]"
   - "[[Independent Variable]]"
   - "[[Disciplina and Doctrina]]"
+  - "[[International Understanding]]"
   - "[[Cultural Nationalism vs. Political Nationalism]]"
   - "[[Nationalism]]"
   - "[[Alienation]]"
@@ -144,7 +145,7 @@ related_theories:
   - "[[Behaviorism]]"
 status: draft
 created: 2026-09-06
-updated: 2026-12-09
+updated: 2026-12-13
 ---
 ---
 
@@ -330,7 +331,7 @@ updated: 2026-12-09
 >    系统考察不同主权国家面对共同时代挑战（如战后教育重建、民主化危机与中等教育拓展）所采纳的政策方案与制度试验，评估其实践成效与经验教训，借由他者镜鉴反哺本国体系改革。（Kandel, 1933: xix; p.40）
 坎德尔将这一因果探究程序升华为极具唯心主义色彩的哲学纲领：1956 年在反思学科本质时，他明确断言比较教育的实质在于“比较各种观念、理想与形态（Comparison of ideas, ideals and forms）”（Kazamias & Schwartz, 1977: 154–155; 2009: 43）。比较研究的终极使命是穿透客观体制细节，捕捉潜沉其下的真实涵义与精神本质，使研究者形成洞悉教育本质的哲学态度（Kandel, 1933: xix; 1955: 12）。
 
-在政治改良诉求上，坎德尔推崇国家对社会政策的有限介入，倡导依托学校培育国际理解，以此构筑[[Cultural Nationalism vs. Political Nationalism|文化民族主义与政治民族主义]]的二元价值防线：（Herzog, 1960; Kazamias, 1963: 385; 2009: 47–49）
+在政治改良诉求上，坎德尔推崇国家对社会政策的有限介入，倡导依托学校培育[[International Understanding|国际理解]]，以此构筑[[Cultural Nationalism vs. Political Nationalism|文化民族主义与政治民族主义]]的二元价值防线：（Herzog, 1960; Kazamias, 1963: 385; 2009: 47–49）
 
 > [!tension] 坎德尔论[[Cultural Nationalism vs. Political Nationalism\|文化民族主义与政治民族主义]]的二元价值分野
 > - **文化[[Nationalism|民族主义]]（Cultural Nationalism）** 倡导多元文化传承、精神自主与思想包容，坚信依托学校教育培育公民批判理智与国际理解（International understanding），筑牢和平共处的人道主义底线。（Kandel, 1933; Kazamias, 1963: 385）

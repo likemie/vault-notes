@@ -5,9 +5,9 @@ aliases:
 summary: "由巴尔的摩郡公立学校开发的教师调查问卷，包含10道封闭式四点量表题与3道开放题，用于测量STAT技术教练的可及性、支持力度及专业发展效用。"
 type: instrument
 instrument_type: questionnaire
-instrument_related_count: 9
-instrument_related_level: 0
-instrument_related_stars: "☆"
+instrument_related_count: 10
+instrument_related_level: 1
+instrument_related_stars: "⭐"
 instrument_related_color: "#fef3c7"
 part_of: ""
 developers:
@@ -37,19 +37,20 @@ related_instruments: []
 related_persons: []
 related_facts:
   - "[[Students and Teachers Accessing Tomorrow]]"
+  - "[[Baltimore County Public Schools]]"
 related_arguments:
   - "[[Argument_Ross_Morrison_2021_ECNUROE]]"
 confidence: medium
 status: draft
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-13
 ---
 
 ---
 
 > [!instrument-profile] [[Students and Teachers Accessing Tomorrow|STAT]] Teacher Program Survey
 > - **工具类型** 教师项目实施反馈调查[[Questionnaire|问卷]]（questionnaire）。
-> - **开发者与年份** 巴尔的摩郡公立学校（Baltimore County Public Schools, BCPS）开发，年份未单独报告（[[Argument_Ross_Morrison_2021_ECNUROE|Ross & Morrison, 2021]]）。
+> - **开发者与年份** [[Baltimore County Public Schools|巴尔的摩郡公立学校]]（Baltimore County Public Schools, BCPS）开发，年份未单独报告（[[Argument_Ross_Morrison_2021_ECNUROE|Ross & Morrison, 2021]]）。
 > - **测量目的** 收集一线课堂教师对校内 STAT 技术教练（STAT teacher）的可及性、日常支持落实情况及各类专业发展活动帮助程度的评价。
 > - **实施方式** 教师自陈式年度秋季调查。
 

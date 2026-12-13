@@ -7,7 +7,7 @@ aliases:
 summary: "以经验及其重组促进学习与成长的教育概念，借连续性与个体—环境交互判定经验价值，并分析学术学习、社会服务与地方实践如何相互联系。"
 type: concept
 domain: "educational-philosophy"
-related_count: 20
+related_count: 21
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -22,6 +22,7 @@ related_concepts:
   - "[[Learning by Doing]]"
   - "[[International Schools]]"
   - "[[Academic Achievement]]"
+  - "[[International Understanding]]"
   - "[[International Baccalaureate]]"
   - "[[Curriculum Connection]]"
   - "[[Education as Growth]]"
@@ -44,7 +45,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-07-26
-updated: 2026-12-07
+updated: 2026-12-13
 ---
 
 ---
@@ -99,7 +100,7 @@ updated: 2026-12-07
 > **知识应用与社会接触** 关键问题是怎样使[[International Schools|国际学校]]学生的学术学习更直接联系周围社会，而非让服务与课堂成为彼此分离的教育部分。
 
 > [!claim] [[Alec Peterson|Peterson, A. D. C.]]
-> **理解问题与行动意愿需要在课程中相互连接** 营养科学以当地饮食调查让学生接触周围社会，并综合不同学科知识解释人类问题；这一联系有望减少国际学校与村落、贫困城市地区之间的隔离。Peterson 因而要求社会服务的经验学习与学术课程的理智学习更紧密整合，在严格学科学习之中增加回应社会问题的机会。该论证说明课程设计的理由与可能机制，尚不能证明参加服务一定提高[[Academic Achievement|学业成绩]]或产生持久国际理解。[[Argument_Peterson_1987_OpenCourt_Ch08|Peterson (1987, pp. 204–207)]]
+> **理解问题与行动意愿需要在课程中相互连接** 营养科学以当地饮食调查让学生接触周围社会，并综合不同学科知识解释人类问题；这一联系有望减少国际学校与村落、贫困城市地区之间的隔离。Peterson 因而要求社会服务的经验学习与学术课程的理智学习更紧密整合，在严格学科学习之中增加回应社会问题的机会。该论证说明课程设计的理由与可能机制，尚不能证明参加服务一定提高[[Academic Achievement|学业成绩]]或产生持久[[International Understanding|国际理解]]。[[Argument_Peterson_1987_OpenCourt_Ch08|Peterson (1987, pp. 204–207)]]
 
 > [!concept-proposition] 命题四｜地方问题导向的经验课程需要相应实施条件
 > **课程价值与实施可行性** 一项课程受到认可，仍可能因教师与选课安排不足而无法进入实际学习。

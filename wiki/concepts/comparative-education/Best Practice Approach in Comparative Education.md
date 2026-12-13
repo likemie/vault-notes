@@ -8,7 +8,7 @@ aliases:
 summary: "比较教育学与公共政策分析中的方法学与认识论概念，指未经严格反事实因果识别，机械地将当前国际测验高分国家所呈现的静态体制与文化特征标榜为具有普遍因果效力的制度经验向外部移植的经验主义归纳范式。"
 type: concept
 domain: "comparative-education"
-related_count: 33
+related_count: 35
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -29,7 +29,9 @@ related_concepts:
   - "[[Alienation]]"
   - "[[Cultural Capital]]"
   - "[[Structured Teaching]]"
+  - "[[Habitus Hysteresis]]"
   - "[[Constructivist Paradigm]]"
+  - "[[Typicality]]"
   - "[[New Public Management]]"
   - "[[Performance Indicators]]"
   - "[[Paradigm]]"
@@ -59,7 +61,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-11-06
-updated: 2026-11-15
+updated: 2026-12-13
 ---
 
 ---
@@ -126,10 +128,10 @@ updated: 2026-11-15
 > **制度时滞与历史归因倒置** 这类命题关注教育产出的长周期累积效应与文化惯性，阐明将历史集权与社会资本积累的成就错误归功于晚近去管制化政策的认识论偏差。
 
 > [!claim] Sahlgren, G. H.
-> **长时滞掩盖改革真实滞后效应** 教育改革从政策落地到在微观教学中产生可测量的产出变动，通常存在长达数十年的时间滞后。芬兰在 2000 年代初展现的国际测验顶峰，实际上是 1970 至 1980 年代中央集权大纲、严格督导及传统师范规训的滞后成果；而 1990 年代推进的全面放权与[[Constructivist Paradigm|建构主义]]课改，其真实的破坏效应延后至 2006 年之后才全面暴发。最佳实践法基于静态时点截面进行归因，造成了严重的因果时序错位。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, pp. 10–16, 58–61)]]
+> **长时滞掩盖改革真实[[Habitus Hysteresis|滞后效应]]** 教育改革从政策落地到在微观教学中产生可测量的产出变动，通常存在长达数十年的时间滞后。芬兰在 2000 年代初展现的国际测验顶峰，实际上是 1970 至 1980 年代中央集权大纲、严格督导及传统师范规训的滞后成果；而 1990 年代推进的全面放权与[[Constructivist Paradigm|建构主义]]课改，其真实的破坏效应延后至 2006 年之后才全面暴发。最佳实践法基于静态时点截面进行归因，造成了严重的因果时序错位。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, pp. 10–16, 58–61)]]
 
 > [!claim] Simola, H.
-> **制度时差维系表面奇迹** 芬兰基础教育在 1990 年代法定放权后维持的高表现，实质上是老一代受集权训育的教师在微观课堂中自觉抵御新思潮、坚持传统讲授的结果。政策倡导者将这种历史形成的职业惯性误读为放权与教师自由的直接成果，忽略了深层社会信任与权威认同的历史特殊性。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, pp. 45–46)]]
+> **制度时差维系表面奇迹** 芬兰基础教育在 1990 年代法定放权后维持的高表现，实质上是老一代受集权训育的教师在微观课堂中自觉抵御新思潮、坚持传统讲授的结果。政策倡导者将这种历史形成的职业惯性误读为放权与教师自由的直接成果，忽略了深层社会信任与权威认同的历史[[Typicality|特殊性]]。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, pp. 45–46)]]
 
 ---
 

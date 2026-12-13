@@ -10,7 +10,7 @@ subtype: event
 region: global
 fact_region: "global"
 fact_kind: "event"
-fact_related_count: 7
+fact_related_count: 8
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#fef3c7"
@@ -22,6 +22,7 @@ tags:
 related_concepts:
   - "[[International Baccalaureate]]"
 related_persons:
+  - "[[Roger Peel]]"
   - "[[John Goormaghtigh]]"
 related_facts:
   - "[[International Baccalaureate North America]]"
@@ -33,7 +34,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-04
-updated: 2026-10-22
+updated: 2026-12-13
 ---
 
 ---
@@ -43,7 +44,7 @@ updated: 2026-10-22
 
 > [!event-context] 事件背景
 > - **时间与制度地点** 1983 年，危机集中于受瑞士基金会法律约束的日内瓦中央组织。
-> - **关键主体** 新任总干事罗杰·皮尔（Roger Peel）、紧急委员会主席[[John Goormaghtigh|约翰·戈尔马蒂赫]]（John Goormaghtigh）、[[International Baccalaureate North America|国际文凭北美公司]]（International Baccalaureate North America, IBNA）、[[United World Colleges|联合世界书院]]（United World Colleges, UWC）和阿曼德·哈默（Armand Hammer）。
+> - **关键主体** 新任总干事[[Roger Peel|罗杰·皮尔]]（Roger Peel）、紧急委员会主席[[John Goormaghtigh|约翰·戈尔马蒂赫]]（John Goormaghtigh）、[[International Baccalaureate North America|国际文凭北美公司]]（International Baccalaureate North America, IBNA）、[[United World Colleges|联合世界书院]]（United World Colleges, UWC）和阿曼德·哈默（Armand Hammer）。
 > - **危机规模** 初步预算预计赤字超过 500,000 瑞士法郎。
 > - **法律风险** 若不能在当年纠正，组织可能依据瑞士慈善基金会法律被迫关闭。[[Argument_Peterson_1987_OpenCourt_Ch07|Peterson (1987, Ch. 7, pp. 185–186)]]
 

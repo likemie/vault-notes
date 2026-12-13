@@ -9,10 +9,10 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 38
-person_related_level: 3
-person_related_stars: "💎"
-person_related_color: "#ede9fe"
+person_related_count: 41
+person_related_level: 4
+person_related_stars: "💎⭐"
+person_related_color: "#fce7f3"
 born: "1944"
 died: ""
 lifespan: "1944–至今"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Document]]"
   - "[[Creativity]]"
   - "[[Variable]]"
+  - "[[Predictive Validity]]"
   - "[[Necessary and Sufficient Conditions]]"
   - "[[Technical Rationality]]"
   - "[[Phronesis]]"
@@ -54,6 +55,7 @@ related_methods:
   - "[[Philosophical Analysis in Education]]"
   - "[[Randomised Controlled Trials]]"
   - "[[Analytic Framework]]"
+  - "[[Meta-analysis]]"
 related_persons:
   - "[[Nick Cowen]]"
   - "[[Aristotle]]"
@@ -65,10 +67,11 @@ related_facts:
 related_arguments:
   - "[[Argument_Cowen_2015_CHESS]]"
   - "[[Argument_Brown_Greany_2018_LPS]]"
+  - "[[Argument_Cowen_2019_ERE]]"
 confidence: high
 status: active
 created: "2026-05-01"
-updated: 2026-12-08
+updated: 2026-12-13
 ---
 
 ---
@@ -104,7 +107,7 @@ updated: 2026-12-08
 > [!person-thesis] 主张一｜[[Randomised Controlled Trials|随机对照试验]]仅能证明“在某处有效”，本身不提供跨情境外推的[[Epistemology|认识论]]凭据
 > [[Randomised Controlled Trials|随机对照试验]]（RCT）的阳性结论仅表明干预措施在特定历史样本、特定时空与特定协同因素支撑下“在某处有效”（It works somewhere），绝不等于它具有普适有效性或“在我们这里也能起效”（It will work here）。由于研究者通常并不掌握影响结果的所有关键因果[[Variable|变量]]及其在试验人群与目标人群之间的同质亚群分布，RCT 与[[Meta-analysis|元分析]]本身均无法解决归纳推理谬误与样本外外推难题（[[Argument_Cowen_2015_CHESS|Cowen et al., 2015, p. 10]]；[[Argument_Cowen_2019_ERE|Cowen, 2019]]）。
 >
-> > [!thesis-quote] 《RCT 在预测有效性上的局限》（Cartwright & Munro, 2010, p. 263）
+> > [!thesis-quote] 《RCT 在[[Predictive Validity|预测有效性]]上的局限》（Cartwright & Munro, 2010, p. 263）
 > > 人们普遍承认，我们通常并不知道左右某项结果的所有关键因果[[Variable|变量]]，更不用说知晓试验人群与目标人群在这些同质亚群上的具体分布。RCT 本身并不提供外推凭据。
 > >
 > > *“It is widely acknowledged that we generally don't know all the important causes for a factor, let alone knowing the distribution of subpopulations homogeneous with respect to these in the study and the target populations.”*
@@ -145,7 +148,7 @@ updated: 2026-12-08
 > > [!axis] 是发展实验证据还是否定实验实证
 > > 争论卡特赖特对 [[Randomised Controlled Trials\|RCT]] 局限性的批判是否会削弱[[Evidence-Based Education\|循证教育]]的科学威信。
 > >
-> > - **实验主义捍卫者** 担忧过度强调机制未明与情境[[Heterogeneity|异质性]]会导致学校放弃高严谨性的大规模量化证据，重回[[Empiricism|经验主义]]清谈。
+> > - **[[Pragmatism in China|实验主义]]捍卫者** 担忧过度强调机制未明与情境[[Heterogeneity|异质性]]会导致学校放弃高严谨性的大规模量化证据，重回[[Empiricism|经验主义]]清谈。
 > > - **卡特赖特的回应** 明确阐明自己支持合理使用 RCT 实验，仅反对在完全不理解因果机制与边界条件的情况下开展盲目外推。[[Argument_Cowen_2015_CHESS\|(Cowen et al., 2015, p. 11)]]
 
 > [!warning] 实践[[Operationalization\|操作化]]的复杂度门槛

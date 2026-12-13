@@ -9,9 +9,9 @@ subtype: organization
 region: eu
 fact_region: "eu"
 fact_kind: "organization"
-fact_related_count: 3
-fact_related_level: 0
-fact_related_stars: "☆"
+fact_related_count: 42
+fact_related_level: 4
+fact_related_stars: "💎⭐"
 fact_related_color: "#dcfce7"
 org_type: academic-society
 headquarters: London / Hamburg / rotating European secretariat
@@ -25,20 +25,63 @@ related_arguments:
   - "[[Argument_Klerides_2023_CE]]"
   - "[[Argument_Mitter_2009_Europe]]"
   - "[[Argument_Cowen_2023_CE]]"
+related_concepts:
+  - "[[International Understanding]]"
+  - "[[Paradigm]]"
+  - "[[Comparative Education as a Cross-Sectional Area]]"
+  - "[[Positivism]]"
+  - "[[Knowledge Production]]"
+  - "[[Document]]"
+  - "[[Disciplinary Institutionalization]]"
+  - "[[Geopolitics]]"
+  - "[[Soft Power]]"
+  - "[[Nationalism]]"
+  - "[[The Sublime]]"
+  - "[[Perpetual Peace]]"
+  - "[[Epistemology]]"
+  - "[[Rich and Thick Description]]"
+  - "[[International Mind]]"
+  - "[[Lifelong Learning]]"
+  - "[[Development Turn in Comparative Education]]"
+  - "[[State Educational Sovereignty]]"
+  - "[[Navigation Metaphor in Comparative Education]]"
+  - "[[Disciplina and Doctrina]]"
+related_methods:
+  - "[[Problem Approach]]"
+related_persons:
+  - "[[Joseph Lauwerys]]"
+  - "[[Saul B. Robinsohn]]"
+  - "[[António Nóvoa]]"
+  - "[[Andreas Kazamias]]"
+  - "[[Edmund King]]"
+  - "[[Wolfgang Mitter]]"
+  - "[[Brian Holmes]]"
+related_facts:
+  - "[[Comparative and International Education Society]]"
+  - "[[UNESCO]]"
+  - "[[Gesamtschule]]"
+  - "[[British Association for International and Comparative Education]]"
+  - "[[Mediterranean Society of Comparative Education]]"
+  - "[[EU]]"
+  - "[[European Qualifications Framework]]"
+  - "[[European Education]]"
+  - "[[OECD]]"
+  - "[[Bologna Process]]"
+  - "[[PISA]]"
 confidence: high
 status: active
 created: '2026-09-29'
-updated: 2026-12-10
+updated: 2026-12-13
 ---
 
 > [!claim] 核心定位
-> 欧洲比较教育学会（Comparative Education Society in Europe, CESE）于 1961 年在英国伦敦创设，是欧洲首个跨国综合性比较教育专业学术学会。学会确立了跨国个人会员制与超然非政治化的学术自主定位，是战后欧洲多边主义合作、中等教育民主化改革以及比较教育学科大学建制化的制度产物（[[Argument_Klerides_2023_CE|Klerides, 2023, p. 424]]; [[Argument_Mitter_2009_Europe|Mitter, 2009, pp. 91–92]]）。
+> 欧洲比较教育学会（[[Comparative and International Education Society|Comparative Education Society]] in Europe, CESE）于 1961 年在英国伦敦创设，是欧洲首个跨国综合性比较教育专业学术学会。学会确立了跨国个人会员制与超然非政治化的学术自主定位，是战后欧洲多边主义合作、中等教育民主化改革以及比较教育学科大学建制化的制度产物（[[Argument_Klerides_2023_CE|Klerides, 2023, p. 424]]; [[Argument_Mitter_2009_Europe|Mitter, 2009, pp. 91–92]]）。
 
 > [!org-context] 机构背景
 > - **成立时间 / 创设背景** 1961 年于英国伦敦大学教育研究院（IOE）正式成立。当时二战后的欧洲正走向政治经济和解，[[UNESCO|联合国教科文组织]]（UNESCO）动员教育力量消解民族中心主义，欧洲比较教育学者需要一个正式的跨国学术共同体以推动中等教育民主化改革与学术交流（[[Argument_Klerides_2023_CE|Klerides, 2023, p. 424]]）。
 > - **总部地点 / 业务辐射** 发轫于英国伦敦与德国汉堡等学术重镇，辐射西欧、南欧、北欧及冷战后中东欧各国，并与北美[[Comparative and International Education Society|比较与国际教育学会]]（CIES）共同构成跨大西洋学术合作轴线。
 > - **法人属性与经费基础** 独立的跨国非营利专业学术团体；在组织模式上采纳跨国个人会员制，否决以国家为代表的联邦制结构，旨在排除国家意识形态与阵营政治对学术研究的干预（[[Argument_Mitter_2009_Europe|Mitter, 2009, pp. 91–92]]）。
-> - **核心宗旨与法定职责** 推动比较教育的跨国学术研究与大学教学，促进欧洲及其他地区在教育改革与政策制定上的学术交流，为国际理解与民主化进程做出学科贡献。
+> - **核心宗旨与法定职责** 推动比较教育的跨国学术研究与大学教学，促进欧洲及其他地区在教育改革与政策制定上的学术交流，为[[International Understanding|国际理解]]与民主化进程做出学科贡献。
 
 ---
 

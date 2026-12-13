@@ -9,7 +9,7 @@ aliases:
 summary: "从国际学校共同资格发展而来的跨国课程与质量保障体系，通过课程核心、考试评价、区域支持和公共治理协调共同标准与地方实施。"
 type: concept
 domain: "curriculum"
-related_count: 65
+related_count: 68
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -17,6 +17,7 @@ tags:
   - subject/curriculum
   - level/k12
 related_concepts:
+  - "[[International Understanding]]"
   - "[[International Schools]]"
   - "[[IB Diploma Programme]]"
   - "[[Theory of Knowledge]]"
@@ -60,6 +61,8 @@ related_persons:
   - "[[Alec Peterson]]"
   - "[[Michael S. Brown]]"
 related_facts:
+  - "[[IB Primary Years Programme]]"
+  - "[[IB Middle Years Programme]]"
   - "[[Chinese Academy of Sciences]]"
   - "[[Zhongkao]]"
   - "[[International School of Geneva]]"
@@ -97,10 +100,10 @@ updated: 2026-12-13
 ---
 
 > [!def] International Baccalaureate
-> 国际文凭（International Baccalaureate，IB）是一套跨国课程、资格与质量保障体系。它最初为跨国流动学生提供可被多国大学承认的高中毕业资格，后来发展为覆盖 3 至 19 岁学生的课程体系，包括小学项目（Primary Years Programme，PYP）、中学项目（Middle Years Programme，MYP）和大学预科项目（Diploma Programme，DP）。国际文凭组织（International Baccalaureate Organization，IBO）通过共同课程框架、学校授权、教师培训、内部与外部评价以及跨国治理维持标准。IB 因此既是一种课程设计，也是一套把学校、考试、大学承认和公共治理连接起来的制度安排。[[Argument_Peterson_1987_OpenCourt_Ch07|Peterson (1987, Ch. 7, pp. 161–168, 178–187)]] [[Argument_Slethaug_2010_InternationalEducation|(Slethaug, 2010, pp. 27–31)]]
+> 国际文凭（International Baccalaureate，IB）是一套跨国课程、资格与质量保障体系。它最初为跨国流动学生提供可被多国大学承认的高中毕业资格，后来发展为覆盖 3 至 19 岁学生的课程体系，包括小学项目（[[IB Primary Years Programme|Primary Years Programme]]，PYP）、中学项目（[[IB Middle Years Programme|Middle Years Programme]]，MYP）和大学预科项目（Diploma Programme，DP）。国际文凭组织（International Baccalaureate Organization，IBO）通过共同课程框架、学校授权、教师培训、内部与外部评价以及跨国治理维持标准。IB 因此既是一种课程设计，也是一套把学校、考试、大学承认和公共治理连接起来的制度安排。[[Argument_Peterson_1987_OpenCourt_Ch07|Peterson (1987, Ch. 7, pp. 161–168, 178–187)]] [[Argument_Slethaug_2010_InternationalEducation|(Slethaug, 2010, pp. 27–31)]]
 
 > [!concept-lens] 概念透镜
-> - **含义** IB 把跨学科课程、国际资格和共同评价结合起来。探究、反思和国际理解等价值，需要通过课程结构、教师工作与评价规程才能转化为学生经验。
+> - **含义** IB 把跨学科课程、国际资格和共同评价结合起来。探究、反思和[[International Understanding|国际理解]]等价值，需要通过课程结构、教师工作与评价规程才能转化为学生经验。
 > - **用途** 它为全球流动学生和[[International Schools|国际学校]]提供跨国可识别的升学资格，也可用于分析课程移植、国际标准与地方自主之间的关系。
 > - **边界** IB 有别于单一教学大纲，也不能与 IBO 或其中某一个项目互换。课程的跨国可用性仍受国家资格承认、学校资源、教师能力和地方文化条件限制。
 

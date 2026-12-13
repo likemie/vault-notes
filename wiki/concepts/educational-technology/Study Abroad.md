@@ -8,10 +8,10 @@ aliases:
 summary: "学习者跨越主权国界前往境外教育机构开展学分修读、学位攻读或研修实践的物理流动过程。作为第一代跨境教育的主导形态，出国留学是个人积累文化资本与语言技能的教育投资，也是国家培育全球化治理人才与吸纳国际知识要素的重要渠道；在当代高等教育与区域创新生态中，正与中外合作办学及国际教育枢纽等在地国际化路径形成协同。"
 type: concept
 domain: "educational-technology"
-related_count: 35
-related_level: 3
-related_stars: "💎"
-related_color: "#fde68a"
+related_count: 43
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 tags:
   - concept/study-abroad
   - theme/international-education
@@ -21,6 +21,7 @@ related_concepts:
   - "[[Transnational Education]]"
   - "[[Knowledge Transfer]]"
   - "[[Language Skills]]"
+  - "[[Brain Drain]]"
   - "[[International Education Hubs]]"
   - "[[Internationalization at Home]]"
   - "[[Internationalization of Higher Education]]"
@@ -31,13 +32,16 @@ related_concepts:
   - "[[International Branch Campus]]"
   - "[[Innovation Ecosystem]]"
   - "[[Flow]]"
+  - "[[International Understanding]]"
   - "[[Comprehensive Education]]"
+  - "[[Credential Inflation]]"
+  - "[[Academic Achievement]]"
+  - "[[Variable]]"
   - "[[Regional Innovation System]]"
   - "[[Visible Learning]]"
   - "[[Education Export]]"
   - "[[Paradigm]]"
   - "[[Alienation]]"
-  - "[[Credential Inflation]]"
   - "[[Educational Diplomacy]]"
   - "[[South-South Cooperation]]"
   - "[[Educational Assistance Modalities]]"
@@ -47,13 +51,17 @@ related_theories:
 related_methods:
   - "[[Meta-analysis]]"
   - "[[Effect Size]]"
+  - "[[Case Study]]"
+  - "[[Elite Interview]]"
 related_instruments: []
 related_persons:
+  - "[[Yajun Zheng]]"
   - "[[John Hattie]]"
 related_facts:
   - "[[Visible Learning Meta-X]]"
   - "[[GATS and Trade in Education Services]]"
   - "[[World Trade Organization]]"
+  - "[[Confucius Institute]]"
 related_arguments:
   - "[[Argument_Qu_2024_IJED]]"
   - "[[Argument_Nordtveit_2011_IJED]]"
@@ -72,7 +80,7 @@ updated: 2026-12-13
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 学习者主体发生跨国地理空间位移，在沉浸式的异文化学术与社会环境中完成受教育过程。
-> - **用途** 帮助研究者透视跨境人员流动的推拉动因、跨文化适应机理，以及国家在吸纳全球优质智力资源与防范人才外流风险之间的政策权衡。
+> - **用途** 帮助研究者透视跨境人员流动的推拉动因、跨文化适应机理，以及国家在吸纳全球优质智力资源与防范[[Brain Drain|人才外流]]风险之间的政策权衡。
 > - **边界** 严格界定为受教育者个体的跨国物理迁徙；不同于学习者免于出国而在本土接受外方教学的[[Transnational Education|跨国教育]]（TNE）或[[International Education Hubs|国际教育枢纽]][[Internationalization at Home|在地国际化]]项目。
 
 > [!citation-card] 跨国教育代际演变视阈下的留学定位
@@ -101,7 +109,7 @@ updated: 2026-12-13
 > - **物理跨境位移与[[Flow|沉浸体验]]** 学习者脱离本土原生文化与学术环境，直接置身于目标国语言、社会规范与大学组织之中。
 > - **双重制度嵌入与文凭认可** 学习者需同时遵守目的地国出入境法与高校学术规程，其所获学历需通过原籍国官方机构（如教育部留学服务中心）的跨境认证。
 > - **语言与跨文化能力加速** 沉浸式跨文化交往为二语习得与文化理解提供了高频真实情境，产生超越课堂讲授的认知发展效应。
-> - **[[Human Capital Theory|人力资本]]与智力环流载体** 出国留学不仅关乎个体层面的文凭溢价，亦关乎国家战略层面吸纳前沿科学技术、促进知华友华国际理解与推动创新要素回流。
+> - **[[Human Capital Theory|人力资本]]与智力环流载体** 出国留学不仅关乎个体层面的文凭溢价，亦关乎国家战略层面吸纳前沿科学技术、促进知华友华[[International Understanding|国际理解]]与推动创新要素回流。
 > - **三代跨境教育谱系的基线演进** 在国家高教发展初期作为弥补本土优质资源短缺的主渠道，后续演进为与中外合作办学及教育枢纽并行的三轨体系。[[Argument_Qu_2024_IJED|(Qu & Dai, 2024, pp. 2–3)]]
 > - **南南双边奖学金资助与技能导向（South-South Scholarship Modality）** 新兴大国（如中国）通过全额政府奖学金成规模资助全球南方青年赴华留学，以工科、农学、微观技术及语言等应用型本科专业为主，呈现强烈的供给驱动与发展合作特征。[[Argument_Nordtveit_2011_IJED|(Nordtveit, 2011, pp. 101–103)]]
 
@@ -133,10 +141,10 @@ updated: 2026-12-13
 ---
 
 > [!concept-proposition] 命题三｜高等教育扩张背景下出国留学构成优势阶层抵御文凭贬值的防御性策略与劳动力市场溢价通道
-> **文凭通胀与阶层再生产维度** 考察名校学子如何将境外求学经历转化为求职竞争优势，以及自费留学的经济门槛对社会流动的影响。
+> **[[Credential Inflation|文凭通胀]]与阶层再生产维度** 考察名校学子如何将境外求学经历转化为求职竞争优势，以及自费留学的经济门槛对社会流动的影响。
 
 > [!claim] [[Argument_Zheng_2023_ShanghaiSanlian_Ch01|郑雅君 (2023)]]
-> **防御性文凭投资与归国起薪溢价** 郑雅君（[[Argument_Zheng_2023_ShanghaiSanlian_Ch01|Zheng, 2023]]）在考察中国顶尖高校学生出路分化时指出，在高等教育规模扩张与文凭通胀背景下，出国深造已成为优势阶层抵御国内文凭贬值、维系社会地位再生产的关键通道。境外文凭与跨文化经历不仅作为国际视野与个人能力的象征符号，更能切实转化为劳动力市场溢价；控制个人、家庭、学校与在校学业表现等背景变量后，留学归国研究生的初次就业起薪仍比国内读研群体高出约 25%（p. 79；潘昆峰和刘佳辰, 2018）。然而，自费留学高昂的经济成本构成了坚固的制度性筛选门槛，使得这一通道高度偏向家庭资本充裕的优势群体。
+> **防御性文凭投资与归国起薪溢价** [[Yajun Zheng|郑雅君]]（[[Argument_Zheng_2023_ShanghaiSanlian_Ch01|Zheng, 2023]]）在考察中国顶尖高校学生出路分化时指出，在高等教育规模扩张与文凭通胀背景下，出国深造已成为优势阶层抵御国内文凭贬值、维系社会地位再生产的关键通道。境外文凭与跨文化经历不仅作为国际视野与个人能力的象征符号，更能切实转化为劳动力市场溢价；控制个人、家庭、学校与在校[[Academic Achievement|学业表现]]等背景[[Variable|变量]]后，留学归国研究生的初次就业起薪仍比国内读研群体高出约 25%（p. 79；潘昆峰和刘佳辰, 2018）。然而，自费留学高昂的经济成本构成了坚固的制度性筛选门槛，使得这一通道高度偏向家庭资本充裕的优势群体。
 
 ---
 
@@ -219,7 +227,7 @@ updated: 2026-12-13
 > |---|---|---|---|---|---|---|
 > | [[Argument_Qu_2024_IJED\|Qu and Dai (2024, pp. 2–3)]] | 中国高等教育与跨国人员流动（2019–2020 年） | 官方统计数据追踪与政策分析 | 高教毛入学率与留学目的地地位 | 2020 年中国高教毛入学率达 58.4%；2019 年为亚洲第一大、2020 年为全球第四大留学目的地国 | — | 宏观统计指标反映人员流动总体规模，需结合在地国际化办学质量综合审视 |
 > | [[Argument_Zheng_2023_ShanghaiSanlian_Ch01\|郑雅君 (2023, p. 79)]]；潘昆峰和刘佳辰 (2018) | 首都高校本科生毕业追踪调研面板数据 | 计量回归分析（控制背景变量） | 初次就业起薪工资溢价率 | 控制个人、家庭、学校与在校表现等多重变量后，留学归国研究生相比国内读研群体的初次就业起薪溢价率约为 25% | — | 揭示文凭通胀下留学经历作为防御性竞争与劳动力市场筛选信号的经济回报机制，受限于自费留学的家庭经济门槛 |
-> | [[Argument_Nordtveit_2011_IJED\|Nordtveit (2011)]] | 喀麦隆赴华留学与教育合作项目（1993–2009 年） | 质性单国度案例研究（31 位关键知情人访谈与实地考察） | 奖学金配额、申请人数及短期培训规模 | 2009 年提供 40 个全额奖学金名额（申请者超 350 人，跃居喀第一大奖学金供给国）；年培训 100–110 名技术人员与公务员；2009 年底孔院注册学员约 3000 人；微生物联合培养 28 名硕博研究生 | — | 揭示以本科实用技术为核心的双边留学生吸纳特征，以及中资企业自带劳工引发的归国对口就业脱节边界（pp. 101–105） |
+> | [[Argument_Nordtveit_2011_IJED\|Nordtveit (2011)]] | 喀麦隆赴华留学与教育合作项目（1993–2009 年） | 质性单国度[[Case Study\|案例研究]]（31 位[[Elite Interview\|关键知情人访谈]]与实地考察） | 奖学金配额、申请人数及短期培训规模 | 2009 年提供 40 个全额奖学金名额（申请者超 350 人，跃居喀第一大奖学金供给国）；年培训 100–110 名技术人员与公务员；2009 年底[[Confucius Institute\|孔院]]注册学员约 3000 人；微生物联合培养 28 名硕博研究生 | — | 揭示以本科实用技术为核心的双边留学生吸纳特征，以及中资企业自带劳工引发的归国对口就业脱节边界（pp. 101–105） |
 
 ---
 

@@ -11,7 +11,7 @@ subtype: program
 region: global
 fact_region: "global"
 fact_kind: "program"
-fact_related_count: 16
+fact_related_count: 17
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#ede9fe"
@@ -24,6 +24,7 @@ tags:
   - cross-national-survey
   - region/global
 related_concepts:
+  - "[[Alienation]]"
   - "[[Socioeconomic Status]]"
   - "[[Student-Teacher Relationship]]"
   - "[[Constructivist Paradigm]]"
@@ -49,7 +50,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-06
-updated: 2026-11-11
+updated: 2026-12-13
 ---
 
 ---
@@ -61,7 +62,7 @@ updated: 2026-11-11
 > - **立项时间 / 周期** 发起于 1982 年，首届调查于 1983/1984 学年实施，此后每四年开展一轮常态化全球调查，持续运行至今。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, p. 61)]]
 > - **发起方与资助机制** 由英国（英格兰、苏格兰、威尔士）与芬兰等国学者联合世界卫生组织共同创设，各参评国通过国家卫生与教育科研基金独立资助本国调研网络。
 > - **覆盖范围与对象** 辐射覆盖欧洲、北美及中亚 50 余个国家和地区，每轮调查在各国抽取具有人口代表性的学校和班级样本，总抽样规模达数十万人。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, p. 61)]]
-> - **核心问题导向** 应对青少年成长期面临的健康不平等、学校心理压力、同伴交往、吸烟饮酒、躯体症状及师生人际疏离等系统性社会心理挑战。
+> - **核心问题导向** 应对青少年成长期面临的健康不平等、学校心理压力、同伴交往、吸烟饮酒、躯体症状及师生人际[[Alienation|疏离]]等系统性社会心理挑战。
 
 ---
 

@@ -14,9 +14,9 @@ subtype: organization
 region: new-zealand
 fact_region: "new-zealand"
 fact_kind: "organization"
-fact_related_count: 29
-fact_related_level: 2
-fact_related_stars: "⭐⭐"
+fact_related_count: 30
+fact_related_level: 3
+fact_related_stars: "💎"
 fact_related_color: "#dcfce7"
 org_type: 教育管理组织 / 跨国商业教育咨询公司 / 慈善信托
 headquarters: Auckland, New Zealand
@@ -56,6 +56,7 @@ related_facts:
   - "[[Tomorrow's Schools Reforms]]"
   - "[[Visible Learning Branding and Global Influences]]"
   - "[[Corwin Press]]"
+  - "[[Osiris Educational]]"
   - "[[OECD]]"
   - "[[Jerudong International School Establishment]]"
 related_arguments:
@@ -66,7 +67,7 @@ related_arguments:
 confidence: high
 status: stable
 created: "2026-05-23"
-updated: 2026-11-24
+updated: 2026-12-13
 ---
 
 ---
@@ -117,7 +118,7 @@ updated: 2026-11-24
 > - **决策机构（Cognition Education Trust 理事会）** 慈善信托理事会作为最高控股方，拥有营利性运营公司的 100% 股权，负责任命董事、审定年度公益捐赠与战略方向。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, p. 66)]]
 > - **执行机构（Cognition Education Limited 商业实体）** 独立注册的营利性有限责任公司，负责全球咨询合同招标、[[Visible Learning Branding and Global Influences|Visible Learningplus]] 知识产品开发与跨国特许经营。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, pp. 66–67)]]
 > - **学术纽带与旋转门（学者兼任董事）** 知名学者[[John Hattie|约翰·哈蒂]]兼任 Cognition Education Trust 理事会董事，深度参与组织战略，每年为商业实体提供 30 天差旅宣讲，换取全球 23 国数万名一线师生实践数据的独家学术分析权，同时通过知识产权授权合同从商业实体获取巨额版税与服务酬金。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, p. 31)]]; [[Argument_Knudsen_2017_NordSTEP|(Knudsen, 2017, p. 260)]]
-> - **全球特许授权网络（Licensor Network）** 摒弃重资产海外自建分公司模式，在 23 个国家推行商业连锁特许专营（如与英国 Osiris、Challenging Learning、澳大利亚麦克米兰及美国[[Corwin Press|考文出版社]]合作）；依托奥克兰总部进行 5 轮[[Pilot Testing|实地测试]]定型逐字脚本化讲义，全球培训师录取淘汰率达五分之四并严厉禁止分享个人轶事，同时对外部独立学者进入奥克兰总部实地审计数据清洗与建模流程保持严密封闭。[[Argument_Bates_2017_CognitionEducationTrust|(Bates, 2017, p. 60)]]; [[Argument_ONeill_2016_Report|(O'Neill et al., 2016, p. 67)]]; [[Argument_Knudsen_2017_NordSTEP|(Knudsen, 2017, pp. 254–255)]]
+> - **全球特许授权网络（Licensor Network）** 摒弃重资产海外自建分公司模式，在 23 个国家推行商业连锁特许专营（如与英国 [[Osiris Educational|Osiris]]、Challenging Learning、澳大利亚麦克米兰及美国[[Corwin Press|考文出版社]]合作）；依托奥克兰总部进行 5 轮[[Pilot Testing|实地测试]]定型逐字脚本化讲义，全球培训师录取淘汰率达五分之四并严厉禁止分享个人轶事，同时对外部独立学者进入奥克兰总部实地审计数据清洗与建模流程保持严密封闭。[[Argument_Bates_2017_CognitionEducationTrust|(Bates, 2017, p. 60)]]; [[Argument_ONeill_2016_Report|(O'Neill et al., 2016, p. 67)]]; [[Argument_Knudsen_2017_NordSTEP|(Knudsen, 2017, pp. 254–255)]]
 
 > [!pathways] 业务运行机制
 > - **双层资本流转与税负屏蔽** 营利子公司 Limited 将运营利润以大额捐赠形式回流给唯一的慈善股东 Trust，凭借新西兰慈善信托免税政策大幅冲抵企业所得税，甚至连续多年实现账面零税负。[[Argument_ONeill_2016_Report|(O'Neill et al., 2016, pp. 71–73)]]

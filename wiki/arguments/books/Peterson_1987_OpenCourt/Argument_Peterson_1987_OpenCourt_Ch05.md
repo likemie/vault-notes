@@ -10,9 +10,9 @@ title: "Argument_Peterson_1987_OpenCourt_Ch05"
 argument_key: "Argument_Peterson_1987_OpenCourt_Ch05"
 argument_display_title: "Schools Across Frontiers: The Story of the International Baccalaureate and the United World Colleges · Ch05"
 argument_kind: "book-chapter"
-argument_related_count: 38
-argument_related_level: 3
-argument_related_stars: "💎"
+argument_related_count: 42
+argument_related_level: 4
+argument_related_stars: "💎⭐"
 argument_related_color: "#fef3c7"
 book_title: "Schools Across Frontiers: The Story of the International Baccalaureate and the United World Colleges"
 publication_place: "La Salle, IL"
@@ -35,7 +35,9 @@ related_concepts:
   - "[[Network Governance]]"
   - "[[International Baccalaureate]]"
   - "[[Open-Mindedness]]"
+  - "[[International Understanding]]"
   - "[[Boarding Schools]]"
+  - "[[Fine Art]]"
   - "[[Flow]]"
   - "[[Institutional Conversion]]"
   - "[[Necessary and Sufficient Conditions]]"
@@ -46,8 +48,10 @@ related_concepts:
   - "[[Philosophical Aesthetics]]"
   - "[[Space of Places]]"
   - "[[Research Utilization]]"
+  - "[[Area Studies]]"
   - "[[Grandes Ecoles]]"
   - "[[Attrition]]"
+  - "[[Student Attitude]]"
 related_persons:
   - "[[Louis Mountbatten]]"
   - "[[Kurt Hahn]]"
@@ -75,7 +79,7 @@ related_methods:
   - "[[Fieldwork]]"
 status: draft
 created: 2026-08-24
-updated: 2026-11-19
+updated: 2026-12-13
 ---
 ---
 
@@ -121,7 +125,7 @@ updated: 2026-11-19
 > |:---|:---|:---|
 > | **资源次序** | 加拿大委员会希望尽快建立新书院。 | 大西洋学院理事会（Council of Atlantic College）担心新项目分散学生、奖学金与筹款资源（pp. 100–103）。 |
 > | **治理尺度** | 统一规范有助于维持 UWC 身份。 | 地方自主有助于适应不同制度环境，过度分散又可能使名称失去实质（pp. 107, 115–117, 122–125）。 |
-> | **制度身份** | 国际理解和社会开放赋予书院公共使命。 | 资本募款、学费、奖学金和慈善法人仍维持私立财政与法律属性（pp. 107–109, 121–128）。 |
+> | **制度身份** | [[International Understanding\|国际理解]]和社会开放赋予书院公共使命。 | 资本募款、学费、奖学金和慈善法人仍维持私立财政与法律属性（pp. 107–109, 121–128）。 |
 
 > [!logic-map]- 从单校扩展到多模型国际网络
 > ```mermaid
@@ -197,7 +201,7 @@ updated: 2026-11-19
 > [!actor-grid] 加拿大第一轮扩展的关键角色
 > - **劳伦斯·达瓦尔（Sir Lawrence Darvall）与罗伯特·布莱克本（Robert Blackburn）** 1963 年底赴加建立国家委员会，希望形成稳定的学生选拔渠道，并推动加拿大社会理解大西洋学院。
 > - **莱斯特·皮尔逊（Lester Pearson）** 以国际合作和诺贝尔和平奖声望赋予项目政治正当性。委员会据此提出每个省选送两名学生的初步目标。
-> - **多纳德·卡梅伦（Donald Cameron）** 以班夫美术学校（Banff School of Fine Arts）创办人和负责人身份提出共享现有基地，并在联邦政府反对后继续等待政策变化。
+> - **多纳德·卡梅伦（Donald Cameron）** 以班夫美术学校（Banff School of [[Fine Art|Fine Arts]]）创办人和负责人身份提出共享现有基地，并在联邦政府反对后继续等待政策变化。
 > - **塞德里克·索比（Cedric Sowby）与肯·罗滕伯格（Ken Rotenberg）** 扩大大西洋学院在加拿大的知名度，组织选拔与招生；罗滕伯格在项目低潮期持续推动创校。
 > - **乔治·舒斯特（Sir George Schuster）与汉基勋爵（Lord Hankey）** 分别从首校财务安全和扩展次序出发审查加拿大方案。舒斯特强调资源竞争，汉基则在班夫之外寻找不列颠哥伦比亚的可能性（pp. 99–103）。
 
@@ -466,7 +470,7 @@ updated: 2026-11-19
 > 新加坡国际学校最初沿用大西洋学院采用 IB 之前的课程组合，以 A-level 配合校内辅助科目。1974 年引入 IB 时，主要阻力来自依赖剑桥海外普通教育证书（Cambridge Overseas General Certificate of Education）进入英国或英联邦大学的家长。学校先让 IB 与 A-level 并行，降低家庭对升学资格的担忧；学生选择、双轨师资安排和重复课程成本随后促使学校取消普通教育证书，只保留 IB。课程统一不是正式成员身份的自动结果，而是大学承认、家庭信任、学生偏好和行政成本共同作用（pp. 115–116）。
 
 > [!tension] 全龄国际学校能否成为正式 UWC
-> - **经典书院立场（蓝方）** UWC 应由择优选拔的 16 至 18 岁青年组成紧密寄宿共同体，学生主动选择国际理解、共同服务和探险生活。新加坡多数学生是随家庭迁居当地的缴费生，入学不以 UWC 使命为条件，也没有共同经历经典书院的寄宿和探险结构。
+> - **经典书院立场（蓝方）** UWC 应由择优选拔的 16 至 18 岁青年组成紧密寄宿共同体，学生主动选择[[International Understanding|国际理解]]、共同服务和探险生活。新加坡多数学生是随家庭迁居当地的缴费生，入学不以 UWC 使命为条件，也没有共同经历经典书院的寄宿和探险结构。
 > - **传播型立场（红方）** 经典书院主要接触已经认同运动并主动申请的学生，容易只向已有信念者强化信念。全龄国际学校可以让原本只因家庭工作地点而入学的学生接触 UWC 理念。九、十年级学生对共同目标的投入并不弱于十一、十二年级，教育影响因而不必以经典组织形态为前提（pp. 116–117）。
 
 > [!evidence-grid] 正式加入后的五项身份判断
@@ -708,7 +712,7 @@ updated: 2026-11-19
 > | **授课语言** | 以英语为教学语言 | 连接 IB 和国际学生共同课程 |
 > | **东道国语言** | 所有学生把意大利语列为一门 IB 语言 | 使国际书院与意大利社会保持制度联系 |
 > | **邻近语言** | 学习足以在周边交流的斯洛文尼亚语 | 的里雅斯特位于意大利、日耳曼和斯拉夫文化交汇处 |
-> | **区域研究** | 建立强有力的阿拉伯研究部门并吸引东地中海学生 | 把书院的招生与课程方向连接到亚得里亚海和地中海位置 |
+> | **[[Area Studies\|区域研究]]** | 建立强有力的阿拉伯研究部门并吸引东地中海学生 | 把书院的招生与课程方向连接到亚得里亚海和地中海位置 |
 > | **成人教育** | 建立与书院相连的国际成人教育中心（International Centre for Adult Education） | 扩[[Grandes Ecoles\|大学校]]对地区与国际社会的服务范围 |
 > | **探险与服务** | 发展帆船、滑雪、登山、洞穴活动、救援训练，甚至建议为村庄提供消防队 | 把当地自然环境转化为服务课程，而非机械复制大西洋学院的海上救援（pp. 117–118） |
 
@@ -902,7 +906,7 @@ updated: 2026-11-19
 
 > [!warning] 史料与解释边界
 > - **核心参与者视角** 蒙巴顿、国际办公室、加拿大和意大利筹备过程主要通过彼得森本人、同事回忆和内部信件呈现，能够重建决策逻辑，不能替代各国政府、家长与学生的独立记录。
-> - **成效证据有限** 章节说明学校数量、招生构成、奖学金安排和组织变化，没有系统比较各校学生的态度、学业、社会背景或长期和平影响。
+> - **成效证据有限** 章节说明学校数量、招生构成、奖学金安排和组织变化，没有系统比较各校学生的[[Student Attitude|态度]]、学业、社会背景或长期和平影响。
 > - **概念来源** 强弱两种[[United World Colleges\|UWC]] 构想来自彼得森对国家支持书院和[[Independent Schools Initiative|独立学校]]网络的区分，现有材料没有显示运动正式采纳了这一分类（pp. 108–109）。
 > - **财务数据不可合并审计** 资本筹资、专项捐款、慈善活动收入、改建估算、政府预算和奖学金名额来自不同年份并使用多种币种；原书没有统一汇率、逐年现金流或各校完整决算（pp. 101, 109, 112, 119, 121, 126–128）。
 > - **时间边界延伸** 章节名以蒙巴顿扩展时期为中心，却追踪沃特福德到 1982 年、亚得里亚海书院到 1984 年，以呈现他参与启动但未及看到的制度结果（pp. 125–129）。

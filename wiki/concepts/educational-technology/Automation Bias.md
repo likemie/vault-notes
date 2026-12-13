@@ -13,7 +13,7 @@ aliases:
 summary: "人机交互、认知心理学与人工智能伦理核心构念，指人类操作人员过度依赖自动化或人工智能决策支持系统的提示（或沉默），甚至在面对相左证据时仍放弃自主判断或忽视矛盾线索的系统性决策偏差。"
 type: concept
 domain: "educational-technology"
-related_count: 31
+related_count: 32
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -35,6 +35,7 @@ related_concepts:
   - "[[Instrumental Rationality]]"
   - "[[Cognitive Bias]]"
   - "[[Cognitive Deskilling]]"
+  - "[[Student Self-Assessment]]"
   - "[[Student Attitude]]"
   - "[[Meaningful Human Control]]"
   - "[[Defeater]]"
@@ -64,7 +65,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-22
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 
 （[[Automaticity|自动化]]偏差 / 弱自动化偏差与强自动化偏差）
@@ -142,7 +143,7 @@ updated: 2026-12-12
 > **自主行动能力与社会技术制度架构** 解构强自动化偏差如何破坏人类作为独立自主行动者的核心条件。
 
 > [!claim] [[Argument_Jovchevski_2026_PT|Jovchevski et al. (2026)]]
-> **信念修正失效与关系性权威削弱** 在程序主义视角下，理性自主要求行动者具备根据新证据修正信念的能力；操作人员在面对累积的反向证据时持续顺从系统错误输出，表明其信念修正能力受到系统性抑制，构成了程序性自主的瓦解。在实质主义与关系自主视角下，自动化偏差不仅是个人[[Cognitive Bias|认知偏差]]，更是由社会技术系统结构性诱发的：对算法客观中立的社会预设、组织要求偏离系统建议时承担极高举证成本的制度惯性，以及长期依赖导致的人类专业[[Cognitive Deskilling|去技能化]]（Deskilling），共同削弱了操作人员将自身视为合法决策权威的自我评价[[Student Attitude|态度]]，使自主能动性在制度层面受到削弱。[[Argument_Jovchevski_2026_PT|(Jovchevski et al., 2026, pp. 11–17)]]
+> **信念修正失效与关系性权威削弱** 在程序主义视角下，理性自主要求行动者具备根据新证据修正信念的能力；操作人员在面对累积的反向证据时持续顺从系统错误输出，表明其信念修正能力受到系统性抑制，构成了程序性自主的瓦解。在实质主义与关系自主视角下，自动化偏差不仅是个人[[Cognitive Bias|认知偏差]]，更是由社会技术系统结构性诱发的：对算法客观中立的社会预设、组织要求偏离系统建议时承担极高举证成本的制度惯性，以及长期依赖导致的人类专业[[Cognitive Deskilling|去技能化]]（Deskilling），共同削弱了操作人员将自身视为合法决策权威的[[Student Self-Assessment|自我评价]][[Student Attitude|态度]]，使自主能动性在制度层面受到削弱。[[Argument_Jovchevski_2026_PT|(Jovchevski et al., 2026, pp. 11–17)]]
 
 ---
 

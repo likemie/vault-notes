@@ -10,7 +10,7 @@ subtype: event
 region: china
 fact_region: "china"
 fact_kind: "event"
-fact_related_count: 16
+fact_related_count: 18
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#fef3c7"
@@ -18,7 +18,7 @@ issuing_organization: ''
 confidence: high
 status: active
 created: '2026-05-21'
-updated: 2026-11-11
+updated: 2026-12-13
 tags:
   - region/china
   - theme/confucianism
@@ -32,6 +32,7 @@ related_concepts:
   - "[[Zhonghua Minzu]]"
   - "[[Beijing Consensus]]"
   - "[[Academic Freedom]]"
+  - "[[Alienation]]"
   - "[[Performance Indicators]]"
   - "[[Cultural Hierarchy]]"
   - "[[Cultural Disembedding]]"
@@ -43,6 +44,7 @@ related_theories: []
 related_methods: []
 related_persons:
   - "[[Confucius]]"
+  - "[[Karl Marx]]"
 related_facts:
   - "[[Confucius Institute]]"
 related_arguments:
@@ -54,7 +56,7 @@ related_arguments:
 > [!fact-context] 事实背景
 > - **发端时间 / 主体** 发端于 1980 年代末，由民间学者、书院自发推动，后续被中国共产党（CCP）与国家教育宣传机构高度收编[[Argument_Yu_2024_CE\|(Yu & Zhao, 2024, pp. 59, 63)]]。
 > - **适用地区 / 对象** 全国范围内文化、政治与教育系统，并经由[[Confucius\|孔子]]学院延伸至全球[[Argument_Yu_2024_CE\|(Yu & Zhao, 2024, p. 63)]]。
-> - **问题背景** 改革开放后市场经济带来的价值观冲击、西方文化渗透，以及 1989 年后官方马克思主义意识形态吸引力下降与合法性危机[[Argument_Yu_2024_CE\|(Yu & Zhao, 2024, p. 63)]]。
+> - **问题背景** 改革开放后市场经济带来的价值观冲击、西方文化渗透，以及 1989 年后官方[[Karl Marx|马克思]]主义意识形态吸引力下降与合法性危机[[Argument_Yu_2024_CE\|(Yu & Zhao, 2024, p. 63)]]。
 > - **制度位置** 当代中国意识形态重塑、国族建构与课程文化政治的关键背景。
 
 ---
@@ -69,7 +71,7 @@ related_arguments:
 > - **2017至今 — 意识形态收紧与官控重塑** — 重新强调马克思主义正统，收紧[[Academic Freedom\|学术自由]]；压制自发民间书院，代之以国家主导的“优秀传统文化”运动[[Argument_Yu_2024_CE\|(Yu & Zhao, 2024, p. 72)]]。
 
 > [!citation-card] 关键表述
-> 官方主导的儒家版本将其呈现为单一汉文化的核心，要求所有较低等的民族尊崇效仿，这种叙事反而倾向于加剧文化分裂与疏离。[[Argument_Yu_2024_CE\|(Yu & Zhao, 2024, p. 71)]]
+> 官方主导的儒家版本将其呈现为单一汉文化的核心，要求所有较低等的民族尊崇效仿，这种叙事反而倾向于加剧文化分裂与[[Alienation|疏离]]。[[Argument_Yu_2024_CE\|(Yu & Zhao, 2024, p. 71)]]
 >
 > *“The dominant official version of Confucianism, presenting it as the core of a monolithic Han culture to be revered and imitated by all lesser minzu, thus tends to stoke cultural division and alienation.”*
 

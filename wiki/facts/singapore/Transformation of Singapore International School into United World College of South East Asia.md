@@ -10,7 +10,7 @@ subtype: event
 region: singapore
 fact_region: "singapore"
 fact_kind: "event"
-fact_related_count: 11
+fact_related_count: 12
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#fef3c7"
@@ -18,6 +18,7 @@ tags: [region/singapore, theme/international-education, theme/institution-buildi
 related_concepts:
   - "[[International Schools]]"
   - "[[International Baccalaureate]]"
+  - "[[International Understanding]]"
   - "[[International Education]]"
 related_theories: []
 related_methods: []
@@ -36,7 +37,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-01
-updated: 2026-10-30
+updated: 2026-12-13
 ---
 
 ---
@@ -91,7 +92,7 @@ updated: 2026-10-30
 
 > [!tension] 全龄[[International Schools\|国际学校]]能否成为正式 [[United World Colleges\|UWC]]
 > - **经典书院立场（蓝方）** 正式成员应由择优选拔的十六至十八岁青年组成紧密寄宿共同体，共同承担服务与探险。新加坡多数学生因家庭迁居入学并缴费，奖学金生只占少数。
-> - **传播型立场（红方）** 全龄学校能够让尚未主动认同 UWC 使命的学生接触国际理解、共同服务和户外活动。教育影响不必以经典寄宿形式为前提。[[Argument_Peterson_1987_OpenCourt_Ch05\|Peterson (1987, Ch. 5, pp. 116–117)]]
+> - **传播型立场（红方）** 全龄学校能够让尚未主动认同 UWC 使命的学生接触[[International Understanding|国际理解]]、共同服务和户外活动。教育影响不必以经典寄宿形式为前提。[[Argument_Peterson_1987_OpenCourt_Ch05\|Peterson (1987, Ch. 5, pp. 116–117)]]
 
 > [!warning] 区域身份与学生构成存在落差
 > 东南亚书院的名称和组织位置不能自动证明学生具有充分的区域代表性。1972 年首批九名奖学金生没有东南亚学生，后续平均规模也较小。正式成员身份主要反映学校的持续组织承诺，不能单由奖学金人数或校名解释。[[Argument_Peterson_1987_OpenCourt_Ch05\|Peterson (1987, Ch. 5, pp. 115, 122)]]

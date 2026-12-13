@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: austria
 person_region: "austria"
-person_related_count: 21
+person_related_count: 23
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -36,6 +36,7 @@ related_concepts:
   - "[[Engineering Mindset]]"
 related_theories:
   - "[[Critical Theory]]"
+  - "[[Schiller's Theory of Drives]]"
   - "[[Phenomenology]]"
 related_methods: []
 related_instruments: []
@@ -43,7 +44,8 @@ related_persons:
   - "[[Lucian Freud]]"
   - "[[Herbert Marcuse]]"
   - "[[Karl Popper]]"
-related_facts: []
+related_facts:
+  - "[[Philosophy of Art]]"
 related_arguments:
   - "[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch06]]"
   - "[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch14]]"
@@ -53,7 +55,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-08
-updated: 2026-12-07
+updated: 2026-12-13
 ---
 
 ---
@@ -115,7 +117,7 @@ updated: 2026-12-07
 ---
 
 > [!influence-path] 影响路径
-> - **理论路径** 开创精神分析学派，确立潜意识动力学、本能冲动与人格三元结构学说，深刻重塑了 20 世纪西方哲学、心理学、文学批评与批判理论；法兰克福学派学者[[Herbert Marcuse|马尔库塞]]（Herbert Marcuse）即尝试将其冲动学说与古典艺术总体性结合，并质疑其预设冲动具有超历史固定本性的观点（[[Argument_Hammermeister_2002_Cambridge_Ch08|Hammermeister, 2002, pp. 169–172]]）。
+> - **理论路径** 开创精神分析学派，确立潜意识动力学、本能冲动与人格三元结构学说，深刻重塑了 20 世纪西方哲学、心理学、文学批评与批判理论；法兰克福学派学者[[Herbert Marcuse|马尔库塞]]（Herbert Marcuse）即尝试将其[[Schiller's Theory of Drives|冲动学说]]与古典艺术总体性结合，并质疑其预设冲动具有超历史固定本性的观点（[[Argument_Hammermeister_2002_Cambridge_Ch08|Hammermeister, 2002, pp. 169–172]]）。
 > - **文化批判路径** 将超验宗教经验与神圣戒律解释为神经症式的本能压抑与父权依恋幻觉，深刻塑造了现代世俗精英阶层的不信文化与怀疑主义倾向。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch06|(Karp & Zamiska, 2025, p. 72)]]
 > - **社会化与教育哲学路径** 弗洛伊德在《文明及其缺憾》（1930）中阐发的个体本能冲动与文明秩序张力，被教育政策学者（[[Argument_Sahlgren_2015_CPS|Sahlgren, 2015, pp. 64–66]]）用于论证课堂维持教师权威与显性规则的必要性——未成年人秩序感与认知规范的养成必须依赖对外部权威的内化。
 
@@ -146,7 +148,7 @@ updated: 2026-12-07
 > > 围绕精神分析理论是否具备实证科学[[Falsification|可证伪性]]展开论辩。
 > >
 > > - **Popper (1963)** [[Karl Popper|卡尔·波普尔]]将弗洛伊德精神分析列为不可证伪的伪科学典型，指责其总能事后解释任何行为而不承担预测风险。
-> > - **现代临床与艺术哲学派** 指出弗洛伊德开创的不仅是特定假说，更是一种不带回避、深刻审视人类隐蔽动机的[[Epistemology|认识论]]勇气，这一穿透性洞察深刻启发了具象艺术观察与组织深层人际诊断。
+> > - **现代临床与[[Philosophy of Art|艺术哲学]]派** 指出弗洛伊德开创的不仅是特定假说，更是一种不带回避、深刻审视人类隐蔽动机的[[Epistemology|认识论]]勇气，这一穿透性洞察深刻启发了具象艺术观察与组织深层人际诊断。
 
 ---
 

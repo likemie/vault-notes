@@ -10,7 +10,7 @@ title: "Argument_Peterson_1987_OpenCourt_Ch08"
 argument_key: "Argument_Peterson_1987_OpenCourt_Ch08"
 argument_display_title: "Schools Across Frontiers: The Story of the International Baccalaureate and the United World Colleges · Ch08"
 argument_kind: "book-chapter"
-argument_related_count: 34
+argument_related_count: 35
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#fef3c7"
@@ -28,6 +28,7 @@ related_concepts:
   - "[[International Education]]"
   - "[[International Baccalaureate]]"
   - "[[Patriotic Education]]"
+  - "[[International Understanding]]"
   - "[[Whole Person Education]]"
   - "[[General Education]]"
   - "[[Terminal Courses]]"
@@ -65,7 +66,7 @@ sources:
   - "[[books/Peterson_1987_OpenCourt/Peterson_1987_OpenCourt|Peterson_1987_OpenCourt]]"
 status: draft
 created: 2026-10-07
-updated: 2026-11-25
+updated: 2026-12-13
 ---
 > [!question] [[International Education|国际教育]]的价值、教学与供给责任如何共同成立
 > 国际教育指什么，为什么值得追求？应怎样教、向谁提供？应由私人、国家政府还是国际机构承担？三个问题分别涉及价值分析、教育设计与政治供给，只有相互连接才能确定[[International Baccalaureate|国际文凭]]和[[United World Colleges|联合世界书院]]的未来方向。（p. 193）
@@ -80,7 +81,7 @@ updated: 2026-11-25
 > | 工具 | 论证用途 |
 > |---|---|
 > | [[International Education\|国际教育]] | 区分行政兼容、了解他国和主动促进理解合作等不同意图。 |
-> | [[Patriotic Education\|爱国主义教育]] | 区分地方文化情感与国家公民忠诚，说明多层归属如何与国际理解共存。 |
+> | [[Patriotic Education\|爱国主义教育]] | 区分地方文化情感与国家公民忠诚，说明多层归属如何与[[International Understanding\|国际理解]]共存。 |
 > | [[Whole Person Education\|全人教育]]（Whole Person Education）与[[General Education\|通识教育]] | 以理解、改变和享受的能力审查升学导向课程是否忽略行动、道德与审美。 |
 > | [[Terminal Courses\|终结性课程]]（Terminal Courses） | 重新界定不再深造的学科应怎样服务学生离校后的生活。 |
 >
@@ -179,7 +180,7 @@ updated: 2026-11-25
 >
 > 两种任务都应进入教育。区域主义复兴与更大政治联合同时出现，北美从族群熔炉转向文化根源保留，也说明单一国家认同不足以覆盖实际归属。（pp. 196–197）
 
-> [!sub-claim] 国际理解可以减少好战压力，并让多层归属共同存在
+> [!sub-claim] [[International Understanding|国际理解]]可以减少好战压力，并让多层归属共同存在
 
 > [!warrant]- [[International Education|国际教育]]可以构成爱国主义的制衡力量
 > 好战的公众压力可能把决策者推向自己不愿采取的行动，乔治·奥威尔（George Orwell）的《射象》被用作这种压力的类比。在现代战争可能毁灭本国的条件下，培养国际理解也可以符合国家利益。地方与国家的双重忠诚则借地方俱乐部／国家队的足球类比得到说明；马来亚经验进一步提示，同情理解其他族群可能帮助不同层次的归属共存。（pp. 197–199；Orwell, 1936）

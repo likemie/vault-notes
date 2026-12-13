@@ -11,7 +11,7 @@ subtype: organization
 region: global
 fact_region: "global"
 fact_kind: "organization"
-fact_related_count: 17
+fact_related_count: 18
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Academic Self-Concept]]"
   - "[[Habitus]]"
   - "[[Institutional Mimesis]]"
+  - "[[Mimesis]]"
   - "[[Theoretical Perspective]]"
 related_theories:
   - "[[Institutional Isomorphism]]"
@@ -51,7 +52,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-29
-updated: 2026-12-07
+updated: 2026-12-13
 ---
 
 > [!claim] 核心定位
@@ -144,7 +145,7 @@ updated: 2026-12-07
 > > - **机制建设立场** CPR 自 2011 年起逐步将发展合作议题与民间社会组织对话纳入职责范围，在渐进探索包容性沟通渠道。[[Argument_Murray_Moxon-Browne_2013_JCMS|(Murray & Moxon-Browne, 2013, p. 534)]]
 
 > [!citation-card] 代表性反思：制度拟态的复制限度
-> 若东盟试图通过所谓制度拟态走捷径，无法保证这种模仿能够取得成效；形式的直接移植并不意味着能够自动获得支撑该机制有效运转的政治意愿与规范土壤。[[Argument_Murray_Moxon-Browne_2013_JCMS|(Murray & Moxon-Browne, 2013, p. 532)]]
+> 若东盟试图通过所谓制度拟态走捷径，无法保证这种[[Mimesis|模仿]]能够取得成效；形式的直接移植并不意味着能够自动获得支撑该机制有效运转的政治意愿与规范土壤。[[Argument_Murray_Moxon-Browne_2013_JCMS|(Murray & Moxon-Browne, 2013, p. 532)]]
 >
 > *Thus if ASEAN attempts a quick fix by a process of what might be termed 'institutional mimesis' there is no guarantee that it will succeed. Neither is it to be assumed that this is what the CPR wishes to [[Achieve|achieve]].*
 

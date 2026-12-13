@@ -10,7 +10,7 @@ title: "Argument_RoyalSociety_2026_ScienceForSociety_Ch05"
 argument_key: "Argument_RoyalSociety_2026_ScienceForSociety_Ch05"
 argument_display_title: "Chapter five: Policy"
 argument_kind: "book-chapter"
-argument_related_count: 41
+argument_related_count: 44
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#fef3c7"
@@ -32,6 +32,7 @@ sources:
   - "[[sources/RoyalSociety_2026_ScienceForSociety/RoyalSociety_2026_ScienceForSociety|RoyalSociety_2026_ScienceForSociety]]"
 part_of: "[[Argument_RoyalSociety_2026_ScienceForSociety]]"
 related_concepts:
+  - "[[Student Attitude]]"
   - "[[Sage]]"
   - "[[Reliability]]"
   - "[[Geopolitics]]"
@@ -39,6 +40,7 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[Professional Judgment]]"
   - "[[Epistemology]]"
+  - "[[Social Economy]]"
   - "[[Generative Artificial Intelligence]]"
   - "[[Scientific Literacy]]"
   - "[[Alienation]]"
@@ -76,9 +78,11 @@ related_facts:
   - "[[Sense about Science]]"
   - "[[UK Research and Innovation]]"
 related_persons: []
+related_theories:
+  - "[[Institutional Logics]]"
 status: draft
 created: 2026-09-04
-updated: 2026-11-19
+updated: 2026-12-13
 ---
 ---
 
@@ -116,7 +120,7 @@ updated: 2026-11-19
 > [!example] 图5-1：英国国会议员履行公职时获取科学信息的主要来源分布（YouGov 专项调查，N = 108，p. 83）
 > ![](https://img.mylikemie.icu/sources/RoyalSociety_2026_ScienceForSociety/figures/RoyalSociety_2026_ScienceForSociety_Fig5-1_MPs_Scientific_Information_Sources.jpg)
 
-> [!example] 图5-2：英国公众对科学技术政策决策、专家建言与监管机构沟通态度的分布（PAS 2025，p. 85）
+> [!example] 图5-2：英国公众对科学技术政策决策、专家建言与监管机构沟通[[Student Attitude|态度]]的分布（PAS 2025，p. 85）
 > ![](https://img.mylikemie.icu/sources/RoyalSociety_2026_ScienceForSociety/figures/RoyalSociety_2026_ScienceForSociety_Fig5-2_PAS_Public_Attitudes_Science_Policy.jpg)
 
 ---
@@ -126,7 +130,7 @@ updated: 2026-11-19
 现代公共政策面临脱碳、国防安全、人口老龄化以及抗微生物药物耐药性（Antimicrobial Resistance, AMR）等层出不穷的系统性社会挑战，无一不需要突破性科学进展与持续日常科学研究的强力支撑。（pp. 79–80）
 
 > [!claim|lead] 步骤一核心主张
-> 英国现行将科学研究与专业建议整合至政府决策的体制历经 50 年演进，其制度逻辑始于 1971 年《[[Rothschild Report 1971\|罗斯柴尔德报告]]》确立的“市场化采购”模式；通过在政府各部委全面部署高级首席科学顾问（Chief Scientific Advisers, CSAs）网络，依托[[Government Office for Science\|政府科学办公室]]（Government Office for Science, GO-Science）统筹跨部委前瞻预见，并辅以[[Scientific Advisory Group for Emergencies\|紧急情况科学咨询小组]]（Scientific Advisory Group for Emergencies, [[Sage]]）与议会科学与技术办公室（[[Parliamentary Office of Science and Technology]], POST），构建了在全球范围内备受赞誉的行政与立法科学咨询双轨生态。（pp. 79–81）
+> 英国现行将科学研究与专业建议整合至政府决策的体制历经 50 年演进，其[[Institutional Logics|制度逻辑]]始于 1971 年《[[Rothschild Report 1971\|罗斯柴尔德报告]]》确立的“市场化采购”模式；通过在政府各部委全面部署高级首席科学顾问（Chief Scientific Advisers, CSAs）网络，依托[[Government Office for Science\|政府科学办公室]]（Government Office for Science, GO-Science）统筹跨部委前瞻预见，并辅以[[Scientific Advisory Group for Emergencies\|紧急情况科学咨询小组]]（Scientific Advisory Group for Emergencies, [[Sage]]）与议会科学与技术办公室（[[Parliamentary Office of Science and Technology]], POST），构建了在全球范围内备受赞誉的行政与立法科学咨询双轨生态。（pp. 79–81）
 
 > [!sub-claim] 主题一：现代重大社会挑战对前沿与日常科学支撑的双重依赖（pp. 79–80）
 
@@ -222,7 +226,7 @@ updated: 2026-11-19
 > | **智库与倡导团体** | **55%** | **第 1 位** | 政策交流所（Policy Exchange）、绿色联盟（Green Alliance）等 | **严重立场偏倚**。设立初衷多为特定意识形态或既定政策目标服务，缺乏客观综合与严格同行评议。 |
 > | **大学与高校学者** | **48%** | **第 2 位** | 全英各高校学科专家、讲席教授 | **个体观点局限**。学术声誉高，但多代表个人研究切面，往往缺乏跨学科共识与政策可操作性提炼。 |
 > | **互联网公开检索** | **47%** | **第 3 位** | 主流商业搜索引擎、开放学术数据库 | **质量泥沙俱下**。近半数议员依赖开放检索，缺乏经过验证的科学证据甄别与可靠性核查机制。 |
-> | **第三部门非营利组织** | **45%** | **第 4 位** | 医疗慈善机构、环保 NGO、行业联合会 | **诉求导向驱动**。深刻扎根社会痛点，但部分组织带有强烈的利益诉求，证据存在选择性呈现倾向。 |
+> | **[[Social Economy\|第三部门]]非营利组织** | **45%** | **第 4 位** | 医疗慈善机构、环保 NGO、行业联合会 | **诉求导向驱动**。深刻扎根社会痛点，但部分组织带有强烈的利益诉求，证据存在选择性呈现倾向。 |
 > | **非正式个人人脉联系** | **26%** | **第 5 位** | 议员私人学术好友、选区专业选民、前同事 | **高度主观随机**。信源完全取决于议员个人社交圈层，具有极大的信息盲区与偶然性。 |
 > | **议会科学技术办公室（POST）** | **22%** | **第 6 位** | 英国议会两院常设法定科技评估机构 | **法定中立中枢遇冷**。专为两院议员量身定制的同行评议简报，却仅有略超两成议员经常使用。 |
 > | **其他来源** | 14% | 第 7 位 | 地方选民信件、商业公司游说材料等 | 碎片化、偶发性输入。 |

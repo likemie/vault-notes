@@ -7,7 +7,7 @@ aliases:
 summary: "指区域或跨国组织为缓解治理赤字或争取国际合法性，主动移植并复制成熟区域一体化模板（如欧盟模式）的组织架构、决策机构与概念标签，但在缺乏实质性主权让渡与深层协商规范时容易导致纸面形式与实际运作分离的制度现象。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 13
+related_count: 14
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -18,6 +18,7 @@ tags:
   - theme/comparative-regionalism
   - theme/governance
 related_concepts:
+  - "[[Mimesis]]"
   - "[[Champ]]"
   - "[[Paradigm]]"
   - "[[Policy Borrowing]]"
@@ -37,13 +38,13 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-29
-updated: 2026-10-30
+updated: 2026-12-13
 ---
 
 ---
 
 > [!def] Institutional Mimesis
-> 制度拟态（Institutional Mimesis）指处在制度建设初期或面临合法性压力的区域与国际组织，在面临治理不确定性时，策略性借鉴并复制外部标杆组织（如[[EU|欧洲联盟]]（European Union, EU））的法定架构、权力分支与概念命名，试图借此加速一体化进程或提升国际声誉的组织社会学机制。[[Argument_Murray_Moxon-Browne_2013_JCMS|(Murray & Moxon-Browne, 2013, pp. 522, 532)]]
+> 制度拟态（Institutional [[Mimesis]]）指处在制度建设初期或面临合法性压力的区域与国际组织，在面临治理不确定性时，策略性借鉴并复制外部标杆组织（如[[EU|欧洲联盟]]（European Union, EU））的法定架构、权力分支与概念命名，试图借此加速一体化进程或提升国际声誉的组织社会学机制。[[Argument_Murray_Moxon-Browne_2013_JCMS|(Murray & Moxon-Browne, 2013, pp. 522, 532)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 指向跨区域治理体系中对外部组织模板的象征性借用，揭示组织表层架构移植与底层决策习惯之间的脱节。

@@ -17,7 +17,7 @@ subtype: policy
 region: china
 fact_region: "china"
 fact_kind: "policy"
-fact_related_count: 20
+fact_related_count: 21
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dbeafe"
@@ -44,6 +44,7 @@ related_concepts:
   - "[[Industry Advisory Board]]"
   - "[[Paradigm]]"
   - "[[International Schools]]"
+  - "[[Entrepreneurial Ecosystem]]"
   - "[[Innovation Park]]"
 related_theories:
   - "[[Human Capital Theory]]"
@@ -60,7 +61,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-11-10
-updated: 2026-11-10
+updated: 2026-12-13
 ---
 
 ---
@@ -144,7 +145,7 @@ updated: 2026-11-10
 > > - **长期创新投资视角** 地方政府与经济学家指出，布局国际合作教育样板区属于战略性[[Human Capital Theory|人力资本]]投资，科技城集聚的前沿企业群与高端人才集聚能够重塑海宁未来数十年的产业结构，其综合经济与社会溢出收益远超单纯的土地或财政贴水。
 
 > [!citation-card] 屈利娟与戴玉文论海宁样板区的示范价值
-> 浙江大学国际联合学院（海宁）样板区的区域发展模式体现为以 iZJU 为核心的单核驱动模型。它撬动了浙江大学多校区网络体系的学术实力，依托与世界一流大学的伙伴关系模式，与鹃湖国际科技城共同培育了有利于吸引全球顶尖科教人才的创新创业生态系统，将高校发展与海宁城市更新融为一体，为中国其他县级城市的高质量转型树立了示范样板。
+> 浙江大学国际联合学院（海宁）样板区的区域发展模式体现为以 iZJU 为核心的单核驱动模型。它撬动了浙江大学多校区网络体系的学术实力，依托与世界一流大学的伙伴关系模式，与鹃湖国际科技城共同培育了有利于吸引全球顶尖科教人才的创新[[Entrepreneurial Ecosystem|创业生态系统]]，将高校发展与海宁城市更新融为一体，为中国其他县级城市的高质量转型树立了示范样板。
 >
 > *Overall, the regional development model of iZJU is like a single-core-driven model with iZJU as the core, which leverages the strength of ZJU’s network model of campuses and iZJU’s partnership model with world-class universities, cultivates a knowledge, innovation, and entrepreneurial ecosystem with the Juanhu International [[Innovation Park|Science Park]] that is conducive to attracting international talent, and integrates the development of iZJU and the Haining city. It sets a role model for the transformation of other county-level cities in China.* [[Argument_Qu_2024_IJED|(Qu & Dai, 2024, p. 4)]]
 

@@ -11,9 +11,9 @@ aliases:
 summary: "个体或群体在特定情境中综合调动认知、情绪与环境资源生成新颖且适切成果的心理能力与综合表现，在教育与心理学中兼具预测变量与发展结果的双重属性；在科学学与创新政策视阈下，个体科学创造力呈现显著的早年黄金生命周期，易受学术评价增量偏好与共识评审的体制性抑制。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 135
-related_level: 13
-related_stars: "💎💎💎💎⭐"
+related_count: 141
+related_level: 14
+related_stars: "💎💎💎💎⭐⭐"
 related_color: "#ddd6fe"
 tags:
   - theme/creativity
@@ -67,6 +67,7 @@ related_concepts:
   - "[[Star Scientists]]"
   - "[[Big Science]]"
   - "[[Big Idea Famine]]"
+  - "[[Instrumental Rationality]]"
   - "[[Constructive Disobedience]]"
   - "[[Bureaucracy]]"
   - "[[Epistemology]]"
@@ -82,15 +83,19 @@ related_concepts:
   - "[[Polymath]]"
   - "[[Lifestyle Technology]]"
   - "[[Nature of Innovation]]"
+  - "[[Critical Pedagogy]]"
+  - "[[Direct Instruction]]"
   - "[[21st Century Skills and Competencies Discourse]]"
   - "[[Jigsaw]]"
   - "[[Cooperative Integrated Reading and Composition]]"
   - "[[Common Method Variance]]"
+  - "[[Learning Strategies]]"
   - "[[Externalization]]"
   - "[[Metacognition]]"
   - "[[Cognitive Offloading]]"
   - "[[Combinatorial Novelty]]"
   - "[[Critical Thinking Assessment]]"
+  - "[[Knowledge-Based Economy]]"
 related_methods:
   - "[[Effect Size]]"
   - "[[Meta-meta-analysis]]"
@@ -155,6 +160,7 @@ related_theories:
   - "[[Manso's Model of Innovation]]"
   - "[[Organizational Culture]]"
   - "[[Chance-Configuration Theory]]"
+  - "[[Developmental State]]"
 related_facts:
   - "[[Howard Hughes Medical Institute]]"
   - "[[National Institutes of Health]]"
@@ -302,7 +308,7 @@ updated: 2026-12-13
 > **科技哲学、文化批评与创新形态学维度** 探讨真正的开创性原真创造（Genuine Originality）与工业化/商业化衍生性重组（[[Technological Pastiche]]）之间的本质区隔，揭示消费主义与快节奏商业逻辑对深度创造力的稀释机制。
 
 > [!claim] Karp & Zamiska; Graeber
-> **原真创造力与技术拼贴的[[Ontology|本体论]]分野** 真正的创造力（如 Basquiat 的绘画艺术）表现为打破既有意义框架、直面未知并产出具有独立灵魂的开创性产物；然而在当代以生活方式为主导的科技狂潮中，资本与工程力量日益将创造力退化为“技术拼贴（[[Technological Pastiche]]）”——即对既有成熟组件、现有算法或生活便利设施进行表面化的排列组合与衍生包装（如自动猫砂盆、果汁机、宠物健康项圈）。Graeber (2012) 与 [[Argument_Karp_Zamiska_2025_Technological_Republic|Karp and Zamiska (2025)]] 指出，这种将创造力等同于快速迭代与功能拼凑的倾向，制造了繁荣的创新幻觉，实则掩盖了底层重大构想的枯竭（[[Big Idea Famine]]）。培育真正的创造力，需要超越工具理性与快速套现的束缚，保护直觉、跨界综合以及对根本性重大问题的深度探索。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch09|(Karp & Zamiska, 2025, pp. 106–107)]]
+> **原真创造力与技术拼贴的[[Ontology|本体论]]分野** 真正的创造力（如 Basquiat 的绘画艺术）表现为打破既有意义框架、直面未知并产出具有独立灵魂的开创性产物；然而在当代以生活方式为主导的科技狂潮中，资本与工程力量日益将创造力退化为“技术拼贴（[[Technological Pastiche]]）”——即对既有成熟组件、现有算法或生活便利设施进行表面化的排列组合与衍生包装（如自动猫砂盆、果汁机、宠物健康项圈）。Graeber (2012) 与 [[Argument_Karp_Zamiska_2025_Technological_Republic|Karp and Zamiska (2025)]] 指出，这种将创造力等同于快速迭代与功能拼凑的倾向，制造了繁荣的创新幻觉，实则掩盖了底层重大构想的枯竭（[[Big Idea Famine]]）。培育真正的创造力，需要超越[[Instrumental Rationality|工具理性]]与快速套现的束缚，保护直觉、跨界综合以及对根本性重大问题的深度探索。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch09|(Karp & Zamiska, 2025, pp. 106–107)]]
 
 ---
 
@@ -361,7 +367,7 @@ updated: 2026-12-13
 ---
 
 > [!dev-timeline] 概念演变
-> - **1950 年代 [[Genius|天才]]与智力脱钩** Guilford 在 APA 主席演讲中呼吁重视创造力研究，打破创造力等同于高智商的传统观点。
+> - **1950 年代 天才与智力脱钩** Guilford 在 APA 主席演讲中呼吁重视创造力研究，打破创造力等同于高智商的传统观点。
 > - **1960–1970 年代 4P 框架确立** Rhodes 提出创造者、创造过程、创造产品与创造环境四要素模型，奠定跨学科研究骨架。
 > - **1980–1990 年代 系统论与日常创造力转向** Csikszentmihalyi 提出领域-[[Champ|场域]]系统模型，Runco & Richards 倡导日常创造力与潜能观。
 > - **2005–2021 年 协作网络拓扑与团队创造力倒 U 形法则** Uzzi and Spiro (2005) 与 [[Argument_Wang_Barabasi_2021_Cambridge_Unit04|Wang and Barabási (2021)]] 建立小世界协作网络模型，量化确立了网络小世界商数 $W$ 与团队创造力之间的倒 U 形规律，揭示过度紧密抱团对突破性创新的扼杀机制。
@@ -445,7 +451,7 @@ updated: 2026-12-13
 > > 争论以高频测试与外显指令为主导的教学模式是有利于夯实认知基础，还是压制了学生的自主探索与创造力空间。
 > >
 > > - **可见学习与显性教学倡导者（Hattie, 2009）** 主张教师激活与显性指导能够最大化促进学业成就增长。
-> > - **批判教育学立场（[[Argument_Terhart_2014_HolyGrail|Terhart, 2014, p. 21]]; [[Argument_Zhao_2017_JEC|Zhao, 2017]]）** 指出以高频测试与外显指令为主导的直接教学模式具有技术官僚主义与生产主义色彩，实质上压缩了学生的自主探索空间并抑制了创造潜能。
+> > - **[[Critical Pedagogy|批判教育学]]立场（[[Argument_Terhart_2014_HolyGrail|Terhart, 2014, p. 21]]; [[Argument_Zhao_2017_JEC|Zhao, 2017]]）** 指出以高频测试与外显指令为主导的[[Direct Instruction|直接教学]]模式具有技术官僚主义与生产主义色彩，实质上压缩了学生的自主探索空间并抑制了创造潜能。
 
 ---
 
@@ -496,7 +502,7 @@ updated: 2026-12-13
 > - **[[Argument_Park_2026_TSC|Park et al. (2026)]] · 关联构念** 高于全部混合组合，支持表现型测量间存在真实认知重叠
 > - **[[Argument_Park_2026_TSC|Park et al. (2026)]] · 关联构念** 混合组合相关居中
 > - **[[Argument_Park_2026_TSC|Park et al. (2026)]] · 关联构念** 混合组合相关最低
-> - **[[Argument_Guo_2025_TSC|Guo et al. (2025)]] · 结果变量（创造力子构念）** 发散认知策略增益最高
+> - **[[Argument_Guo_2025_TSC|Guo et al. (2025)]] · 结果变量（创造力子构念）** 发散[[Learning Strategies|认知策略]]增益最高
 > - **[[Argument_Guo_2025_TSC|Guo et al. (2025)]] · 结果变量（创造力子构念）** 视觉空间重组与非言语表现提升显著
 > - **[[Argument_Guo_2025_TSC|Guo et al. (2025)]] · 结果变量（创造力子构念）** 语义远距离联想表现稳健
 > - **[[Argument_Guo_2025_TSC|Guo et al. (2025)]] · 结果变量（创造力子构念）** 非常规用途生成流畅性改善明显
@@ -566,4 +572,4 @@ updated: 2026-12-13
 > - [[Argument_Zhao_2025_JIntell|Zhao et al. (2025)]] — 元分析确立生成式 AI 对学生创造力的中等偏小促进效应（$g = 0.444$），揭示统计模型同质化瓶颈。
 > - [[Argument_Naeem_2026_Episteme|Naeem (2026)]] — 界定创造力为[[Epistemic Virtues and Vices|理智美德]]，揭示过度依赖 AI 导致的[[Cognitive Deskilling|去技能化]]风险，提出[[Counterfactual|反事实]]设问与经验图式交织的支架路径。
 > - [[Argument_Haubrock_2026_NHB|Haubrock et al. (2026)]] — 系统批判当代学术体制量化考核与雇佣不稳定对科学创造力的结构性抑制，确立创造力作为支持性生态环境系统涌现属性的宏观理论框架。
-> - [[Argument_Gopinathan_2007_GSE|Gopinathan (2007)]] — 批判强发展型国家在知识经济转型中对创造力的技术化理解，揭示统一升学统考刚性对真正创造潜能与发散思维的制度性抑制。
+> - [[Argument_Gopinathan_2007_GSE|Gopinathan (2007)]] — 批判强[[Developmental State|发展型国家]]在[[Knowledge-Based Economy|知识经济]]转型中对创造力的技术化理解，揭示统一升学统考刚性对真正创造潜能与发散思维的制度性抑制。

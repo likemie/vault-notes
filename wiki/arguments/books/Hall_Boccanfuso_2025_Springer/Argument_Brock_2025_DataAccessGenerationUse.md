@@ -17,9 +17,11 @@ related_concepts:
   - "[[Sponsored Research Agreement]]"
   - "[[Clinical Trial]]"
   - "[[Variable]]"
+  - "[[Student Attitude]]"
   - "[[Academic Freedom]]"
   - "[[FAIR Principles]]"
-related_theories: []
+related_theories:
+  - "[[Institutional Logics]]"
 related_methods:
   - "[[Questionnaire]]"
   - "[[Analytic Framework]]"
@@ -31,6 +33,7 @@ related_facts:
   - "[[EU]]"
   - "[[National Institutes of Health]]"
   - "[[World Bank]]"
+  - "[[Recommendation-Based Graduate Admission System]]"
   - "[[National Science Foundation]]"
   - "[[ICMJE Data Sharing Requirements 2018]]"
   - "[[Department of Defense]]"
@@ -41,16 +44,16 @@ part_of: "[[Hall_Boccanfuso_2025_Springer]]"
 related_instruments: []
 status: draft
 created: 2026-06-04
-updated: 2026-10-30
+updated: 2026-12-13
 subtype: book-chapter
 publication_type: book
 title: "Argument_Brock_2025_DataAccessGenerationUse"
 argument_key: "Argument_Brock_2025_DataAccessGenerationUse"
 argument_display_title: "Data: Access, generation, use"
 argument_kind: "book"
-argument_related_count: 18
-argument_related_level: 1
-argument_related_stars: "⭐"
+argument_related_count: 21
+argument_related_level: 2
+argument_related_stars: "⭐⭐"
 argument_related_color: "#ede9fe"
 book_title: "University-Industry Collaboration: Innovation at the Interface"
 year: 2025
@@ -158,7 +161,7 @@ citation_aliases:
 
 > [!abstract] 步骤 5：学术共享理想与企业保护本能之间存在深层张力
 
-学术界和企业界在数据共享问题上存在几乎对称但方向相反的张力：学术界理论上承认共享的好处但实践中抵触共享；企业界则出于结构性原因对共享持保留态度。
+学术界和企业界在数据共享问题上存在几乎对称但方向相反的张力：学术界理论上承认共享的好处但实践中抵触共享；企业界则出于结构性原因对共享持保留[[Student Attitude|态度]]。
 
 **学术界的数据共享差距。** 多项研究一致表明：尽管数据共享被广泛认为是现代科学的基石——能够提高数据质量、激发新合作、增加论文引用率——但实践中"许多科学家并不共享他们的研究数据"(Donaldson & Koepke, 2022, p.295)。研究者担心共享数据会丧失发表优先权，或导致其成果在未经同意的情况下被商业化使用。一项覆盖九大学科的对 Nature and Science 20 年间（2000–2019）发表论文的研究发现，不足 40% 的论文作者在收到请求后实际提供了数据(Tedersoo et al., 2021, pp.295–296)。拒绝数据请求的最常见理由包括：没有时间查找数据、数据已经丢失、隐私或法律顾虑。
 
@@ -200,7 +203,7 @@ citation_aliases:
 
 **通用数据存储库：** Harvard Dataverse 是一个免费、跨学科的数据存储库，向所有研究者开放，支持数据共享、存档、引用和探索。Data.gov 托管超过 30 万个美国政府开放数据集。[[World Bank]] Open Data 提供全球发展数据的免费开放获取，包括开放数据目录和微数据图书馆。
 
-**数据管理与发现工具：** DataCite 致力于确保研究成果和资源的开放连接，支持创建和管理持久标识符（Persistent Identifiers, PIDs）。Re3data 是由德国研究基金会资助的全球研究数据存储库注册系统。Data Curation Network 是由机构和数据存储库组成的会员组织，目标是通过使数据更加符合伦理、可重用和可理解来推进开放研究。
+**数据管理与发现工具：** DataCite 致力于确[[Recommendation-Based Graduate Admission System|保研]]究成果和资源的开放连接，支持创建和管理持久标识符（Persistent Identifiers, PIDs）。Re3data 是由德国研究基金会资助的全球研究数据存储库注册系统。Data Curation Network 是由机构和数据存储库组成的会员组织，目标是通过使数据更加符合伦理、可重用和可理解来推进开放研究。
 
 **大学内部资源：** 密歇根大学赞助项目办公室启动了 Research Data Stewardship Initiative，支持研究者在数据管理和共享方面的实践。耶鲁大学隐私办公室和外部的信息安全办公室合作，提供数据分类指南和风险评估问卷，帮助研究者确定适用于特定数据的安全级别。弗吉尼亚大学图书馆针对 NIH 数据管理和共享要求，提供模板、工具和关于政策、共享计划和存储库选择的指导。
 
@@ -208,7 +211,7 @@ citation_aliases:
 > [[FAIR Principles]](Wilkinson et al., 2016)为这一生态系统提供了统一的质量语言：可发现性（Findability）、可访问性（Accessibility）、互操作性（Interoperability）和可重用性（Reuse），核心强调机器可操作性（machine-actionability）以减少人工干预。联邦资助方——NIH、[[National Science Foundation\|NSF]] 等——已将数据共享和管理计划作为研究提案中的强制组成部分。国际医学期刊编辑委员会（International Committee of Medical Journal Editors, ICMJE）自 2018 年起要求（详见 [[ICMJE Data Sharing Requirements 2018]]）：希望列入 ICMJE 网站列表的期刊必须要求临床试验在首位受试者入组时或之前完成公共注册，并且发表临床试验结果的稿件必须包含数据共享声明。
 
 > [!example|notitle]
-> 一所大学的研究者在提交 NSF 研究提案时必须附上数据管理计划（Data Management Plan, DMP），说明研究数据将如何收集、存储、保护和共享。如果该研究涉及产学合作，DMP 需要额外回答：产业赞助方对哪些数据有访问权、访问的时间窗口是多久、共享是否以去标识化为前提。这里的制度逻辑是：联邦资助方的开放数据要求与产业赞助方的专有保护需求需要在同一份 DMP 中得到协调。一个可行的方案是将 DMP 分为"公共层"（满足 NSF 的开放要求，去标识化后的核心数据）和"受限层"（产业赞助方专有的衍生数据，在指定期限后转为公共层），并在产学协议中引用 DMP 的结构。
+> 一所大学的研究者在提交 NSF 研究提案时必须附上数据管理计划（Data Management Plan, DMP），说明研究数据将如何收集、存储、保护和共享。如果该研究涉及产学合作，DMP 需要额外回答：产业赞助方对哪些数据有访问权、访问的时间窗口是多久、共享是否以去标识化为前提。这里的[[Institutional Logics|制度逻辑]]是：联邦资助方的开放数据要求与产业赞助方的专有保护需求需要在同一份 DMP 中得到协调。一个可行的方案是将 DMP 分为"公共层"（满足 NSF 的开放要求，去标识化后的核心数据）和"受限层"（产业赞助方专有的衍生数据，在指定期限后转为公共层），并在产学协议中引用 DMP 的结构。
 
 ---
 

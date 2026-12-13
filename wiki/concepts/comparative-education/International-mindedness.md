@@ -6,7 +6,7 @@ aliases:
 summary: "国际文凭组织在21世纪提出的教育理念与培养目标，围绕多语言学习、跨文化理解和参与全球事务建构学习者品质"
 type: concept
 domain: "comparative-education"
-related_count: 20
+related_count: 21
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -20,6 +20,7 @@ related_concepts:
   - "[[IB Learner Profile]]"
   - "[[Transnational Education]]"
   - "[[Neoliberalism]]"
+  - "[[International Understanding]]"
   - "[[Global Citizenship]]"
   - "[[STEM Education]]"
   - "[[Student Attitude]]"
@@ -55,7 +56,7 @@ updated: 2026-12-13
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 国际情怀把[[Transnational Education|跨国教育]]理想转化为可观察的学习者品质与跨学科能力，强调在尊重文化多样性的同时参与全球事务并采取行动。
 > - **用途** 这一概念使国际文凭体系能够在后冷战与[[Neoliberalism|新自由主义]]全球化语境中，将跨国教育使命推广至各国公立与私立学校，同时满足全球劳动力市场对跨文化胜任力的需求。
-> - **边界** 与聚焦政治与历史视野的国际理解（international understanding）相比，国际情怀更偏重个人品质与实用技能，在实践中容易演变为去政治化的工具主义能力清单。
+> - **边界** 与聚焦政治与历史视野的[[International Understanding|国际理解]]（international understanding）相比，国际情怀更偏重个人品质与实用技能，在实践中容易演变为去政治化的工具主义能力清单。
 
 > [!citation-card|notitle] 国际情怀与去政治化转向
 > 与内涵相对模糊的“国际理解”相比，“国际情怀”直接聚焦学习者品质或者学科能力，反映出一种去政治化和非历史的意图。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022)]]

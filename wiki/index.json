@@ -1537,6 +1537,15 @@
     ]
   },
   {
+    "title": "International Understanding",
+    "type": "concept",
+    "path": "wiki/concepts/comparative-education/International Understanding.md",
+    "aliases": [
+      "国际理解",
+      "促进国际理解"
+    ]
+  },
+  {
     "title": "International-mindedness",
     "type": "concept",
     "path": "wiki/concepts/comparative-education/International-mindedness.md",
@@ -38968,6 +38977,15 @@
     ]
   },
   {
+    "title": "Roger Peel",
+    "type": "person",
+    "path": "wiki/persons/uk/Roger Peel.md",
+    "aliases": [
+      "罗杰·皮尔",
+      "Peel, R."
+    ]
+  },
+  {
     "title": "Rom Harré",
     "type": "person",
     "path": "wiki/persons/uk/Rom Harré.md",
@@ -48987,6 +49005,45 @@
       "HBSC",
       "WHO-Koululaistutkimus",
       "WHO Health Behaviour in School-aged Children Study"
+    ],
+    "subtype": "program"
+  },
+  {
+    "title": "IB Career-related Programme",
+    "type": "fact",
+    "path": "wiki/facts/global/IB Career-related Programme.md",
+    "aliases": [
+      "IB 职业相关课程",
+      "Career-related Programme",
+      "Career-related Program",
+      "CP",
+      "IB CP"
+    ],
+    "subtype": "program"
+  },
+  {
+    "title": "IB Middle Years Programme",
+    "type": "fact",
+    "path": "wiki/facts/global/IB Middle Years Programme.md",
+    "aliases": [
+      "IB 中学项目",
+      "Middle Years Programme",
+      "Middle Years Program",
+      "MYP",
+      "IB MYP"
+    ],
+    "subtype": "program"
+  },
+  {
+    "title": "IB Primary Years Programme",
+    "type": "fact",
+    "path": "wiki/facts/global/IB Primary Years Programme.md",
+    "aliases": [
+      "IB 小学项目",
+      "Primary Years Programme",
+      "Primary Years Program",
+      "PYP",
+      "IB PYP"
     ],
     "subtype": "program"
   },

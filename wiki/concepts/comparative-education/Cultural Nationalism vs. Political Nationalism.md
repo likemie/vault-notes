@@ -9,7 +9,7 @@ aliases:
 summary: "比较教育学在两次世界大战之间形成的政治哲学二元类型学，深刻区分以国家强权、意识形态灌输与政治极权动员为特征的政治民族主义，与以文化传统传承、公民健全心智发展及国际主义理解为导向的文化民族主义。"
 type: concept
 domain: "comparative-education"
-related_count: 21
+related_count: 22
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Democratic Education]]"
   - "[[Bildung]]"
   - "[[Academic Freedom]]"
+  - "[[International Understanding]]"
   - "[[Alienation]]"
   - "[[The Sublime]]"
   - "[[Educational Meliorism]]"
@@ -50,7 +51,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-07
-updated: 2026-12-09
+updated: 2026-12-13
 ---
 
 ---
@@ -89,7 +90,7 @@ updated: 2026-12-09
 > [!feature] 核心要素
 > - **文化传统传承与健全人格陶冶（Cultural Heritage & [[Bildung]]）** 文化民族主义以民族文学、艺术、语言与哲学传统为精神养分，旨在促进个体的全面自由发展与道德完善。[[Argument_Kazamias_2009_ForgottenThemes\|(Kazamias, 2009b, p. 49)]]
 > - **意识形态垄断与极权政治动员（Ideological [[Hegemony]] & Mobilisation）** 政治民族主义确立“观念的专政或个人权力的专政”，将学校沦为推行政权教条、排斥异己言论与[[Academic Freedom\|学术自由]]的单向传声筒。[[Argument_Kazamias_2009_ForgottenThemes\|(Kandel, 1933: xxv; Kazamias, 2009: 49, 引自 Kazamias, 2009b)]]
-> - **国际理解的有机文化基石（Organic Substratum for Internationalism）** 真正的跨国理解有别于空中楼阁，唯有深入体认本民族精神传统的深层意涵，方能以平视和鉴赏的眼光理解他国教育理想的合理性。(Kandel, 1933: xxv)
+> - **[[International Understanding|国际理解]]的有机文化基石（Organic Substratum for Internationalism）** 真正的跨国理解有别于空中楼阁，唯有深入体认本民族精神传统的深层意涵，方能以平视和鉴赏的眼光理解他国教育理想的合理性。(Kandel, 1933: xxv)
 
 > [!logic-map]- 要素关系
 > ```mermaid

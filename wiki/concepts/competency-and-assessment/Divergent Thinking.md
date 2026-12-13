@@ -10,7 +10,7 @@ aliases:
 summary: "从单一问题或起点向多个不同方向生成多样化、新颖与丰富构想的认知探索过程，是创造潜能与发散性认知加工的核心操作化构念。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 57
+related_count: 59
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -32,6 +32,8 @@ related_concepts:
   - "[[Problem Finding]]"
   - "[[Man-Computer Symbiosis]]"
   - "[[Externalization]]"
+  - "[[Instructional Design]]"
+  - "[[Learning Strategies]]"
   - "[[Creativity Training]]"
   - "[[Scaffolding]]"
   - "[[Working Memory]]"
@@ -86,7 +88,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-08-23
-updated: 2026-11-03
+updated: 2026-12-13
 ---
 
 （发散思维 / 发散性认知加工）
@@ -167,7 +169,7 @@ updated: 2026-11-03
 ---
 
 > [!concept-proposition] 命题二｜显式指导语、言语符号[[Externalization|外化]]与认知训练能显著提升发散思维任务表现并存在黄金时间窗口
-> **发散思维的可塑性、教学干预路径与时间窗口调节** 外部教学设计、显式言语反馈与认知策略训练对发散思维表现具有显著的促进效应，表明发散思维是一种高度可塑的认知技能。
+> **发散思维的可塑性、教学干预路径与时间窗口调节** 外部[[Instructional Design|教学设计]]、显式言语反馈与[[Learning Strategies|认知策略]]训练对发散思维表现具有显著的促进效应，表明发散思维是一种高度可塑的认知技能。
 
 > [!claim] Runco et al.
 > **干预与指导对发散生成的促进效应** 针对创造性思维与发散生成的专门干预程序（如[[Creative Problem Solving\|创造性问题解决模型]]、普渡创造性思维计划）及显式指导语（Explicit Instructions; Acar et al., 2020），在一阶与二阶[[Meta-analysis\|元分析]]中均表现出稳健的正向促进效应，证明发散思维能够通过教学设计得到有效激发。[[Argument_Runco_2026_CRJ\|(Runco et al., 2026, pp. 6–8)]]

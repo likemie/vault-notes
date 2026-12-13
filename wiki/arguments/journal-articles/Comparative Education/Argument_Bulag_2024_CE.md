@@ -17,15 +17,19 @@ related_concepts:
   - "[[Paradigm]]"
   - "[[National Rejuvenation Narrative]]"
   - "[[Geopolitics]]"
+  - "[[Typicality]]"
   - "[[Avatar]]"
   - "[[Retrotopia]]"
   - "[[Dialogue in Education]]"
   - "[[Document]]"
   - "[[Nationalism]]"
   - "[[Second-generation Ethnic Policy]]"
+  - "[[Champ]]"
+  - "[[Parteilichkeit]]"
   - "[[Grand Theory]]"
   - "[[Pragmatic Paradigm]]"
   - "[[Operationalization]]"
+  - "[[Selection Bias]]"
   - "[[External Validity]]"
 related_theories:
   - "[[Necropolitics]]"
@@ -33,7 +37,9 @@ related_theories:
   - "[[Settler Colonialism]]"
   - "[[Tianxia Heuristic]]"
   - "[[Human Capital Theory]]"
-related_methods: []
+related_methods:
+  - "[[Discourse Analysis]]"
+  - "[[Fieldwork]]"
 related_persons:
   - "[[Fei Xiaotong]]"
   - "[[Zhao Tingyang]]"
@@ -48,16 +54,16 @@ sources:
 part_of:
 status: draft
 created: 2026-05-25
-updated: 2026-12-07
+updated: 2026-12-13
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Bulag_2024_CE"
 argument_key: "Argument_Bulag_2024_CE"
 argument_display_title: "The wheel of history and minorities' 'self-sacrifice' for the Chinese nation"
 argument_kind: "journal-article"
-argument_related_count: 27
-argument_related_level: 2
-argument_related_stars: "⭐⭐"
+argument_related_count: 33
+argument_related_level: 3
+argument_related_stars: "💎"
 argument_related_color: "#dbeafe"
 journal: Comparative Education
 book_title: ""
@@ -98,7 +104,7 @@ citation_aliases:
 >   - 2022年：西方学者出版《新疆元年》（Xinjiang Year Zero），借用历史上消灭一切旧文化的“零年”惨剧隐喻，指出新疆政策标志着国家全面消除少数民族文化历史的起点。该书将西方的灭绝种族批判话语推向高潮，在客观上为西方惩罚中国的国际制裁提供了学术和道义依据。
 
 > [!claim] 核心主张
-> 西方的灭绝种族与死亡政治范式在分析中国案例时面临自我否定的政治悖论，且其去政治化的概念解构在客观上与国家的同化逻辑形成非意图合谋；中国民族政策的核心机制与道德基础是少数民族的自我牺牲——即通过将自身族群特殊性与文[[Avatar\|化身]]份的消亡，内化并包装为对中华民族复兴这一[[Retrotopia\|怀旧乌托邦]]的自愿道德贡献，从而完成国家同化暴力的道德正当化。
+> 西方的灭绝种族与死亡政治范式在分析中国案例时面临自我否定的政治悖论，且其去政治化的概念解构在客观上与国家的同化逻辑形成非意图合谋；中国民族政策的核心机制与道德基础是少数民族的自我牺牲——即通过将自身族群[[Typicality|特殊性]]与文[[Avatar\|化身]]份的消亡，内化并包装为对中华民族复兴这一[[Retrotopia\|怀旧乌托邦]]的自愿道德贡献，从而完成国家同化暴力的道德正当化。
 
 > [!concept-lens] 阅读透镜
 > - **对象** 中共对新疆与内蒙古少数民族实施的强力国族建构政策，以[[2020 Inner Mongolia Bilingual Education Reform\|2020 年内蒙古双语教育改革]]为主要经验案例。
@@ -135,7 +141,7 @@ citation_aliases:
 > | **政策[[Document\|文献]]** | 中共官方关于内蒙古双语教育改革的文件、国家通用语言文字推广法令、以及新疆和西藏相关的早期同化性语言政策法令。 |
 > | **学术文本** | 包括赵汀阳《天下体系》、[[Pan Yue\|潘岳]]“[[Wuhu Ruhua\|五胡入华]]”历史叙事文集、费孝通“多元一体”讲稿，以及西方建构论学者（如杜磊，Dru Gladney；墨磊宁，Thomas Mullaney）和人权学者（如《新疆元年》）的专著与报告。 |
 > | **个案材料** | 2020 年内蒙古双语改革抗议记录、11 例内蒙古少数民族自杀个案统计，重点关注基层蒙古族干部苏日娜（Surnaa）的遗书原件翻译文本。 |
-> | **研究性质** | 跨学科概念建构与批评话语分析（区别于一手实证田野调查）。 |
+> | **研究性质** | 跨学科概念建构与批评[[Discourse Analysis\|话语分析]]（区别于一手实证[[Fieldwork\|田野调查]]）。 |
 
 ---
 
@@ -187,7 +193,7 @@ citation_aliases:
 > 借用哈金（Ian Hacking, 1999）对社会建构论的分析：将某事物称为建构的本身就是一种反抗现状的姿态。西方学者称其为建构是为了抗议国家霸权；而中国政策学者接过来称其为建构，则是为了抗议现存的少数民族优待与自治制度，从而论证同化政策的正当性。同一概念工具在不同的政治语境中发生了 180 度的翻转。
 
 > [!warrant]- 步骤二推理桥梁
-> 知识分子的话语始终植根于具体的权力场域。西方左翼学术的解构冲动与现代主权国家的同化诉求在概念层面上找到了交汇点——两者都否定了本质化民族的合法性。这一学术挪用过程说明，概念去政治化的学术努力在威权统治下极易被转化为国家权力拆除少数民族自治法律屏障的政策工具。
+> 知识分子的话语始终植根于具体的权力[[Champ|场域]]。西方左翼学术的解构冲动与现代主权国家的同化诉求在概念层面上找到了交汇点——两者都否定了本质化民族的合法性。这一学术挪用过程说明，概念去政治化的学术努力在威权统治下极易被转化为国家权力拆除少数民族自治法律屏障的政策工具。
 
 ---
 
@@ -217,7 +223,7 @@ citation_aliases:
 > [!factors] “自我牺牲”逻辑的三重实践机制
 > 1. **精英收编与公开展示** 官方通过表彰使用国家通用语言的蒙古族精英（如授予歌手金花、副校长阿拉坦仓“北疆楷模”称号），并在媒体上公开展示，实质上是让少数民族精英进行族群身份的公开阉割。
 > 2. **权力清洗与威慑机制** 彻底免职和清除任何未能积极推动同化政策的蒙古族官员（如免职自治区主席布小林、解职国家民委主任巴特尔），表明在忠诚要求前族群特殊性是不被信任的隐患。
-> 3. **个体自绝的悲剧归宿** 在党性要求与族群道德的双重挤压下，基层干部（如苏日娜，Surnaa）无法调和矛盾，最终选择用生命去证明“自己已经尽力”，自杀成为其捍卫族群身份却又不违抗党性的终极悲剧表现。
+> 3. **个体自绝的悲剧归宿** 在[[Parteilichkeit|党性]]要求与族群道德的双重挤压下，基层干部（如苏日娜，Surnaa）无法调和矛盾，最终选择用生命去证明“自己已经尽力”，自杀成为其捍卫族群身份却又不违抗党性的终极悲剧表现。
 
 > [!exegesis]- 深度分析：苏日娜遗书的悲剧政治学
 > 苏日娜作为一名 33 岁的基层蒙古族党员干部，面临的是不可调和的矛盾：上级要求她支持普通话替代政策，而同族民众则要求她捍卫蒙古语。在抗议期间，她因无法忍受政治压力而选择自杀，并在遗书中写道：“我们用生命来证明我们已经尽力了。”她用母语撰写的遗书成为了最后的抗争形式。论述刻意避免将其定性为殉道者或民族烈士，她只是一个无法被纳入任何[[Grand Theory\|宏大叙事]]、最终被中国历史车轮碾碎的悲剧性个体。
@@ -267,7 +273,7 @@ citation_aliases:
 > - **忽略推广普通话的[[Pragmatic Paradigm\|实用主义]]维度** 忽视了通用语言作为国家通用教学媒介的[[Human Capital Theory\|人力资本]]投资价值，且无法合理解释在推行普通话的同时大规模投资英语教育与消灭少数民族语言定性之间的逻辑张力。
 > - **[[Retrotopia\|怀旧乌托邦]]批判的双向性缺失** 仅批判汉人中心的国家复古想象，但对少数民族文化保护运动中同样存在的坚守传统、试图修复前现代家园的怀旧结构保持沉默。
 > - **自我牺牲概念[[Operationalization\|操作化]]边界模糊** 将蒙古族精英接受官方表彰与基层干部悲剧性自杀等性质完全不同的行为统称为自我牺牲，模糊了策略服从与终极反抗的本质区别。
-> - **分析案例选择偏差限制[[External Validity\|外部效度]]** 案例高度聚焦于新疆和内蒙古，未能检验自我牺牲概念在西藏或西南多民族共存地区（如云贵）政策实践中的一般性与适用性。
+> - **分析案例[[Selection Bias|选择偏差]]限制[[External Validity\|外部效度]]** 案例高度聚焦于新疆和内蒙古，未能检验自我牺牲概念在西藏或西南多民族共存地区（如云贵）政策实践中的一般性与适用性。
 
 ---
 

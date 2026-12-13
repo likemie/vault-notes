@@ -8,7 +8,7 @@ aliases:
 summary: "由乔治·库（George Kuh）领衔、印第安纳大学高等教育研究中心常态化运营的全美标志性大学生体验调查，涵盖高级学习、反思性与整合性学习等核心分量表，是全球数十个国家学生投入调查的直接蓝本。"
 type: instrument
 instrument_type: questionnaire
-instrument_related_count: 10
+instrument_related_count: 11
 instrument_related_level: 1
 instrument_related_stars: "⭐"
 instrument_related_color: "#fef3c7"
@@ -40,7 +40,8 @@ related_theories: []
 related_methods:
   - "[[Questionnaire]]"
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[George Kuh]]"
 related_facts:
   - "[[OECD]]"
 related_arguments:
@@ -48,14 +49,14 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-08-27
-updated: 2026-10-16
+updated: 2026-12-13
 ---
 
 ---
 
 > [!instrument-profile] National Survey of [[Student Engagement]]（NSSE）
 > - **工具类型** 全国性大学生有效学习投入与学业挑战自陈调查系统（National Student Engagement Survey Instrument）。
-> - **开发者与年份** George Kuh 团队 / 印第安纳大学高等教育研究中心（Center for Postsecondary Research, CPR, 2000）。
+> - **开发者与年份** [[George Kuh]] 团队 / 印第安纳大学高等教育研究中心（Center for Postsecondary Research, CPR, 2000）。
 > - **测量目的** 测量大一新生与大四毕业生在促进[[Surface and Deep Learning\|深层学习]]、高阶思辨与全面发展的有效教育活动中的投入时间与精力。
 > - **实施方式** 年度在线标准化[[Questionnaire\|问卷]]施测，覆盖全美与加拿大逾 1,600 所四年制高等院校数百万本科生。
 

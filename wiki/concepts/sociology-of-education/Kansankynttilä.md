@@ -9,7 +9,7 @@ aliases:
 summary: "芬兰语中对国民学校教师的经典文化隐喻（意为“民族之烛”），诞生于19世纪芬诺曼民族运动，将教师定性为超越单纯课堂讲授的乡村世俗道德楷模、社区组织中枢与民族启蒙先锋，奠定了芬兰教师不依赖高薪即可吸纳顶尖认知生源的深厚社会声望。"
 type: concept
 domain: "sociology-of-education"
-related_count: 20
+related_count: 21
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Constructivist Paradigm]]"
   - "[[Normal School]]"
   - "[[Variable]]"
+  - "[[Student Attitude]]"
   - "[[Herbart-Zillerist Pedagogy]]"
 related_theories: []
 related_methods:
@@ -49,7 +50,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-06
-updated: 2026-11-14
+updated: 2026-12-13
 ---
 
 ---
@@ -130,7 +131,7 @@ updated: 2026-11-14
 >
 > | 研究 | 样本与情境 | 研究设计 | [[Variable\|变量]]或指标 | 原始统计结果（无效应量） | 不确定性或显著性 | 解释边界 |
 > |---|---|---|---|---|---|---|
-> | [[Argument_Sahlgren_2015_CPS\|Sahlgren (2015)]] | 2000 年北欧跨国公众态度调查 | 跨国代表性民意调查 | 认为教师职业处于低地位的受访公众比例 | 芬兰仅 20%；其余北欧三国（丹麦、挪威、瑞典）介于 40%–80% | — | 印证芬兰公众对基础教育教师的信任与职业尊崇显著领先于斯堪的纳维亚邻国 |
+> | [[Argument_Sahlgren_2015_CPS\|Sahlgren (2015)]] | 2000 年北欧跨国公众[[Student Attitude\|态度]]调查 | 跨国代表性民意调查 | 认为教师职业处于低地位的受访公众比例 | 芬兰仅 20%；其余北欧三国（丹麦、挪威、瑞典）介于 40%–80% | — | 印证芬兰公众对基础教育教师的信任与职业尊崇显著领先于斯堪的纳维亚邻国 |
 > | [[Argument_Sahlgren_2015_CPS\|Sahlgren (2015)]] | 2000–2009 年芬兰语与瑞典语师范项目申请者 | 招生录取档案统计 | 初等教育师范专业录取率 | 芬兰语项目为 10%；瑞典语项目高达 40% | — | 表明民族建构运动造就的崇高职业地位在芬兰语主流社会形成了极高的入职竞争壁垒 |
 > | [[Argument_Sahlgren_2015_CPS\|Sahlgren (2015)]] | PIAAC 国际成人能力评估各参与国执教群体 | 跨国代表性大样本测验 | 中小学教师认知技能（读写与算术） | 芬兰教师平均认知测试得分在所有参评国家中位居第一 | $p < 0.05$ | 证实崇高社会地位成功为芬兰基础教育系统锁定了顶尖认知素质的从业人员 |
 

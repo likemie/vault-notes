@@ -11,7 +11,7 @@ subtype: program
 region: global
 fact_region: "global"
 fact_kind: "program"
-fact_related_count: 26
+fact_related_count: 27
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#ede9fe"
@@ -51,6 +51,7 @@ related_facts:
   - "[[Second International Mathematics Study]]"
   - "[[TIMSS]]"
   - "[[PISA]]"
+  - "[[National Foundation for Educational Research]]"
   - "[[Finnish Institute for Educational Research]]"
   - "[[Gesamtschule]]"
   - "[[Research in Schools Evaluation]]"
@@ -61,7 +62,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-11-06
-updated: 2026-11-21
+updated: 2026-12-13
 ---
 
 ---
@@ -103,7 +104,7 @@ updated: 2026-11-21
 
 > [!actor-grid] 实施协同矩阵
 > - **发起与协调中枢** 国际教育成就评价协会（[[IEA]]）常设技术委员会与托尔斯滕·胡森领导的国际统筹工作组。
-> - **国家研发中心** 各参测国的国家教育研究机构（如英国国家教育研究基金会 NFER、美国高校测量专家团队及芬兰[[Finnish Institute for Educational Research|于韦斯屈莱大学教育研究所]]）。
+> - **国家研发中心** 各参测国的国家教育研究机构（如[[National Foundation for Educational Research|英国国家教育研究基金会]] NFER、美国高校测量专家团队及芬兰[[Finnish Institute for Educational Research|于韦斯屈莱大学教育研究所]]）。
 > - **一线受试样本** 12 个工业化国家的数千所公私立学校、数学教师与 13 万余名抽检学童。
 
 ---

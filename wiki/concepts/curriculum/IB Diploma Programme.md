@@ -9,10 +9,10 @@ aliases:
 summary: "IB 为 16–19 岁学生设计的两年制大学预科课程，由六学科组加 TOK、EE、CAS 三项核心要素组成，以显性批判性思维教学和跨学科整合为特色"
 type: concept
 domain: "curriculum"
-related_count: 28
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 35
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - theme/curriculum
   - theme/critical-thinking
@@ -37,15 +37,22 @@ related_concepts:
   - "[[Ways of Knowing]]"
   - "[[Areas of Knowledge]]"
   - "[[Mimesis]]"
+  - "[[Academic Achievement]]"
+  - "[[Whole Person Education]]"
 related_theories: []
 related_methods:
   - "[[Multiple-Choice Questions]]"
   - "[[Sample Size Determination]]"
+  - "[[Cohort Study]]"
   - "[[Mixed Methods Research]]"
 related_persons:
   - "[[Bruno Latour]]"
+  - "[[Roger Peel]]"
 related_facts:
   - "[[Chinese Academy of Sciences]]"
+  - "[[IB Primary Years Programme]]"
+  - "[[IB Middle Years Programme]]"
+  - "[[IB Career-related Programme]]"
 related_arguments:
   - "[[Argument_Slethaug_2010_InternationalEducation]]"
   - "[[Argument_Lakhani_2012_AKUIED]]"
@@ -66,7 +73,7 @@ updated: 2026-12-13
 > [!concept-lens] 概念透镜
 > - **含义** IB DP 的核心结构特征是学科学习与跨学科核心要素的并行。ToK 要求学生反思知识本质，EE 要求完成 4,000 字独立研究论文，CAS 要求参与社区服务活动。
 > - **用途** IB DP 以显性的[[Critical Thinking\|批判性思维]]教学——尤其是 ToK 课程——作为区别于其他大学预科课程的关键特征。教师被鼓励在各学科中发展学生的批判性思维，促进 ToK 学习的迁移。
-> - **边界** IB DP 不等同于 IB 整体（IB 还包括 PYP and MYP）。DP 的批判性思维培养依赖 ToK 课程和全校实施方式的配合，课程框架本身不自动保证效果。IB [[IB Learner Profile\|学习者培养目标]]（IB Learner Profile）将探究者、思考者、风险承担者、反思者和创造者等角色作为培养方向，这些角色在 TOK 课程中通过[[Epistemology\|认识论]]训练得以具体实践，支撑[[Learner Autonomy\|学习者自主性]]的发展（[[Argument_Lakhani_2012_AKUIED\|Lakhani, 2012, pp.177–178]]）。
+> - **边界** IB DP 不等同于 IB 整体（IB 还包括 [[IB Primary Years Programme|PYP]] and [[IB Middle Years Programme|MYP]]）。DP 的批判性思维培养依赖 ToK 课程和全校实施方式的配合，课程框架本身不自动保证效果。IB [[IB Learner Profile\|学习者培养目标]]（IB Learner Profile）将探究者、思考者、风险承担者、反思者和创造者等角色作为培养方向，这些角色在 TOK 课程中通过[[Epistemology\|认识论]]训练得以具体实践，支撑[[Learner Autonomy\|学习者自主性]]的发展（[[Argument_Lakhani_2012_AKUIED\|Lakhani, 2012, pp.177–178]]）。
 
 ---
 
@@ -121,20 +128,20 @@ Zemplén 进一步指出，TOK 的评估设计本身制造了三个相互嵌套�
 
 ## 历史调适与学业成效证据
 
-面对大学入学标准与应试倾向的挤压，DP 在 1990 年代通过增设跨学科课程与学段分流进行调适，并在 21 世纪凭借升学与学业表现维持了品牌信誉（[[Argument_Wu_2022_SFE|伍绍杨等, 2022, pp. 74–75]]）。
+面对大学入学标准与应试倾向的挤压，DP 在 1990 年代通过增设跨学科课程与学段分流进行调适，并在 21 世纪凭借升学与[[Academic Achievement|学业表现]]维持了品牌信誉（[[Argument_Wu_2022_SFE|伍绍杨等, 2022, pp. 74–75]]）。
 
 > [!proc] 1996 年学术事务委员会改革与学段分流
-> - **四项持续弱点（1996 年）** 时任总干事罗杰·皮尔（Roger Peel）指出 DP 存在四项弱点：学生全球视野有限、标准水平课程缺乏想象力、表演艺术认可不足以及内容讲授负担沉重（IBO, 1996, p. 19）。
+> - **四项持续弱点（1996 年）** 时任总干事[[Roger Peel|罗杰·皮尔]]（Roger Peel）指出 DP 存在四项弱点：学生全球视野有限、标准水平课程缺乏想象力、表演艺术认可不足以及内容讲授负担沉重（IBO, 1996, p. 19）。
 > - **跨学科改革与现实限度** 1996 年成立的学术事务委员会（Academic Affairs Board）将艺术设为独立大科，并推出文本与表演、生态系统与社会、世界文化三门跨学科标准水平课程（IBO, 1997, p. 21）；但由于小校师资受限且中学受大学录取标准制约，这些改革收效有限。
-> - **低龄项目分流** 随着 1994 年中学项目（Middle Years Programme, MYP）与 1997 年小学项目（Primary Years Programme, PYP）推出，IBO 将 MYP 与 PYP 定位为有益但非必需的铺垫，保持 DP 在大学预科阶段的独立学术地位，从而在学段上隔离了大学统考对低龄全人教育试验的挤压（[[Argument_Wu_2022_SFE|伍绍杨等, 2022, p. 74]]）。
+> - **低龄项目分流** 随着 1994 年中学项目（[[IB Middle Years Programme|Middle Years Programme]], MYP）与 1997 年小学项目（[[IB Primary Years Programme|Primary Years Programme]], PYP）推出，[[International Baccalaureate|IBO]] 将 MYP 与 PYP 定位为有益但非必需的铺垫，保持 DP 在大学预科阶段的独立学术地位，从而在学段上隔离了大学统考对低龄[[Whole Person Education|全人教育]]试验的挤压（[[Argument_Wu_2022_SFE|伍绍杨等, 2022, p. 74]]）。
 
 > [!evidence] 英美大学衔接与学业成就实证
 > - **英国大学衔接表现** 英国研究显示，DP 学生入读大学后的学业表现优于英国普通教育高级程度证书（General Certificate of Education Advanced Level, A-level）考生（Green & Vignoles, 2012, pp. 473–491）。
-> - **芝加哥公立学校追踪研究** 安娜·萨维德拉（Anna Saavedra）对 1.5 万名芝加哥公立学校学生的追踪研究显示，在控制先前学业能力、家庭收入、性别与种族后，DP 使高中毕业率提高 20%，美国大学入学考试（American College Testing, ACT）成绩提高 0.54 个标准差，两年制大学入学率提高 38%（Saavedra, 2014, pp. 15–33；转引自 [[Argument_Wu_2022_SFE|伍绍杨等, 2022, p. 75]]）。
+> - **芝加哥公立学校[[Cohort Study|追踪研究]]** 安娜·萨维德拉（Anna Saavedra）对 1.5 万名芝加哥公立学校学生的追踪研究显示，在控制先前学业能力、家庭收入、性别与种族后，DP 使高中毕业率提高 20%，美国大学入学考试（American College Testing, ACT）成绩提高 0.54 个标准差，两年制大学入学率提高 38%（Saavedra, 2014, pp. 15–33；转引自 [[Argument_Wu_2022_SFE|伍绍杨等, 2022, p. 75]]）。
 
 ---
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Cole_2015_AJE\|Cole et al. (2015)]] — 通过三阶段收敛式[[Mixed Methods Research\|混合方法研究]]，检验澳大利亚 DP 中 ToK 课程与[[Critical Thinking\|批判性思维]]技能发展的关系。
 > - [[Argument_Zemplen_2007_SciEduc\|Zemplén (2007)]] — 以 [[Theory of Knowledge\|TOK]] 课程为案例，揭示 DP 中批判性思维议程与科学教育议程之间的结构性冲突，指出 TOK 评估框架可能制造术语表演而非真正的批判性思维。
-> - [[Argument_Wu_2022_SFE\|伍绍杨等 (2022)]] — 梳理 DP 面对大学入学标准挤压的 1996 年跨学科改革、后续学术表现证据及 MYP/PYP/CP 的分流作用。
+> - [[Argument_Wu_2022_SFE\|伍绍杨等 (2022)]] — 梳理 DP 面对大学入学标准挤压的 1996 年跨学科改革、后续学术表现证据及 MYP/PYP/[[IB Career-related Programme|CP]] 的分流作用。

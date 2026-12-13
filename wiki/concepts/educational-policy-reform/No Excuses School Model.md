@@ -9,7 +9,7 @@ aliases:
 summary: "兴起于美国城市特许学校的高期望、严纪律与高结构直接讲授办学范式，拒绝将贫困或家庭劣势作为学业失败的借口，通过严明行为规范、延长有效教学时间与显性讲授显著提升弱势学生认知成绩。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 23
+related_count: 24
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Sisu]]"
   - "[[Homework]]"
   - "[[Determinism]]"
+  - "[[Summer Vacation Length]]"
   - "[[Placement, Formative, Diagnostic, and Summative Testing]]"
   - "[[Academic Achievement]]"
   - "[[Scaffolding]]"
@@ -52,7 +53,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-06
-updated: 2026-11-19
+updated: 2026-12-13
 ---
 
 ---
@@ -86,7 +87,7 @@ updated: 2026-11-19
 > - **高期望与无借口信念** 拒绝社会[[Determinism|决定论]]，坚信通过科学训练所有学生均能升入大学并达到严苛学术标准。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, p. 41)]]
 > - **权威主义纪律与行为代码** 制定极其细致的日常行为守则（如目光聚焦发言者、端正坐姿、迅速响应口令），通过高频外在强化建立井然有序的课堂秩序。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, p. 41)]]
 > - **显性直接教学与高强度练习** 以全班教学为重心，由教师分解细小知识节点并逐步讲授示范，配合即时提问与全员密集练习，最大限度降低认知负荷。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, pp. 41, 46)]]
-> - **延长时间与数据驱动** 每天延长 1 至 2 小时教学时间，设立周六辅导与暑期课程，频繁使用阶段性[[Placement, Formative, Diagnostic, and Summative Testing|形成性测验]]校准教学弱项。
+> - **延长时间与数据驱动** 每天延长 1 至 2 小时教学时间，设立周六辅导与[[Summer Vacation Length|暑期]]课程，频繁使用阶段性[[Placement, Formative, Diagnostic, and Summative Testing|形成性测验]]校准教学弱项。
 
 ---
 

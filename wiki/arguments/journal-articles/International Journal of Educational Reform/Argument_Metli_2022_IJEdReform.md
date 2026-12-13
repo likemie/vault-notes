@@ -50,6 +50,8 @@ related_instruments:
 related_persons: []
 related_facts:
   - "[[Chinese Academy of Sciences]]"
+  - "[[IB Primary Years Programme]]"
+  - "[[IB Middle Years Programme]]"
   - "[[National Education]]"
   - "[[Gaokao]]"
 related_arguments: []
@@ -58,14 +60,14 @@ sources:
 part_of:
 status: draft
 created: 2026-08-06
-updated: 2026-10-30
+updated: 2026-12-13
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Metli_2022_IJEdReform"
 argument_key: "Argument_Metli_2022_IJEdReform"
 argument_display_title: "Concurrency of learning: Strategies and challenges of promoting coherence in the core in the International Baccalaureate Diploma Programme (IBDP)"
 argument_kind: "journal-article"
-argument_related_count: 31
+argument_related_count: 33
 argument_related_level: 3
 argument_related_stars: "💎"
 argument_related_color: "#dbeafe"
@@ -122,7 +124,7 @@ issuing_organization: ""
 > - 有助于跨越孤立学科、实现 IB [[IB Learner Profile\|学习者培养目标]]
 > - 超过半数的参与者承认，核心组件在其学校内往往是“孤立运作”的
 > 
-> *注：并发学习在 IB 体系内的期待呈递进关系。在小学项目（PYP）中其存在但不严格；在中学项目（MYP）中是跨学科学习的核心；而在大学预科项目（[[IB Diploma Programme\|IBDP]]）中，它必须通过强有力的“反思”机制来实现整体学习（holistic learning）。*
+> *注：并发学习在 IB 体系内的期待呈递进关系。在小学项目（[[IB Primary Years Programme|PYP]]）中其存在但不严格；在中学项目（[[IB Middle Years Programme|MYP]]）中是跨学科学习的核心；而在大学预科项目（[[IB Diploma Programme\|IBDP]]）中，它必须通过强有力的“反思”机制来实现整体学习（holistic learning）。*
 
 ---
 

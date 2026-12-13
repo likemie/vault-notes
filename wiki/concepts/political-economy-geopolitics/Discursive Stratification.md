@@ -5,7 +5,7 @@ aliases:
 summary: "高等教育新政治经济学的两大分析路径之一，主张排名、评估和指标等话语实践积极参与建构社会不平等和等级秩序，而非仅仅反映既有的权力结构"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 14
+related_count: 15
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -34,13 +34,14 @@ related_methods:
   - "[[Comparative Policy Analysis]]"
 related_persons:
   - "[[Pierre Bourdieu]]"
+  - "[[Karl Marx]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Schulze-Cleven_2017_HE]]"
 confidence: medium
 status: draft
 created: 2026-06-01
-updated: 2026-10-22
+updated: 2026-12-13
 ---
 
 > [!info] 定义
@@ -84,7 +85,7 @@ Kim 通过对全球流动学者的分析展示了市场化如何改变符号位�
 > - **Bourdieu 的符号资本**[[Pierre Bourdieu]] 的符号商品和区分逻辑为理解学术竞争中的非货币维度提供了基础（Bourdieu, 1984）
 
 > [!note] 与分配冲突路径的关系
-> [[Discourse|话语]]分层与另一分析路径——分配冲突（distributional conflicts）——形成互补而非对立。分配冲突路径关注政策和资源分配机制，运用制度主义和马克思主义分析；话语分层路径关注意义建构和符号权力斗争。
+> [[Discourse|话语]]分层与另一分析路径——分配冲突（distributional conflicts）——形成互补而非对立。分配冲突路径关注政策和资源分配机制，运用制度主义和[[Karl Marx|马克思]]主义分析；话语分层路径关注意义建构和符号权力斗争。
 >
 > 两条路径在三个核心议题上存在紧张：
 > 1. 变革由政治选择驱动还是由功能需求和结构约束驱动？

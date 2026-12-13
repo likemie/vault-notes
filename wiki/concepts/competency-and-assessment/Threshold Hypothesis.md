@@ -8,7 +8,7 @@ aliases:
 summary: "主张智力是创造力的必要非充分条件，在智商低于临界阈值（约120）时两者呈正相关，超过阈值后智力与创造力脱钩或关联显著减弱。"
 type: concept
 domain: "competency-and-assessment"
-related_count: 17
+related_count: 18
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -20,6 +20,7 @@ related_concepts:
   - "[[Hypothesis]]"
   - "[[Creativity]]"
   - "[[Necessary and Sufficient Conditions]]"
+  - "[[Student Attitude]]"
   - "[[Determinism]]"
   - "[[Divergent Thinking]]"
   - "[[Working Memory]]"
@@ -42,7 +43,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-08-24
-updated: 2026-11-03
+updated: 2026-12-13
 ---
 
 ---
@@ -56,7 +57,7 @@ updated: 2026-11-03
 > - **边界** 门槛假说不主张智力与创造力完全无关，是界定基础认知支持的必要边界；门槛值并不绝对固定常数，会因测验领域（言语 vs 图形）与成就类型而浮动。
 
 > [!citation-card] 关键表述
-> 认知与外认知相关因素对创造力产生统计学上相近的效应（分别为 0.12 和 0.14），其[[Confidence Interval\|置信区间]]大体重合。这极为关键，因为它强化了创造力绝不能仅仅通过认知因素来理解的核心论点；动机、情感、态度与心境同样必须得到充分承认。[[Argument_Runco_2026_CRJ\|(Runco et al., 2026, p. 8)]]
+> 认知与外认知相关因素对创造力产生统计学上相近的效应（分别为 0.12 和 0.14），其[[Confidence Interval\|置信区间]]大体重合。这极为关键，因为它强化了创造力绝不能仅仅通过认知因素来理解的核心论点；动机、情感、[[Student Attitude|态度]]与心境同样必须得到充分承认。[[Argument_Runco_2026_CRJ\|(Runco et al., 2026, p. 8)]]
 >
 > *Cognitive and extracognitive correlates yielded statistically similar effects of .12 and .14, with largely overlapping confidence intervals. This is important because it reinforces the idea that creativity cannot be well understood by only taking cognitive factors into [[Accounts\|account]].*
 

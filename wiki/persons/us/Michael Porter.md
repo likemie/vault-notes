@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 32
+person_related_count: 33
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -49,6 +49,7 @@ related_concepts:
   - "[[Knowledge-Based Economization]]"
   - "[[Innovation Hub]]"
   - "[[Neoliberalism]]"
+  - "[[Entrepreneurial Ecosystem]]"
 related_theories:
   - "[[Critical Geopolitics]]"
   - "[[Evolutionary Economics]]"
@@ -71,7 +72,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-07
-updated: 2026-11-19
+updated: 2026-12-13
 ---
 
 ---
@@ -147,7 +148,7 @@ updated: 2026-11-19
 > *"As Michael Porter (1990) pointed out in his excellent book The Competitive Advantage of Nations, the globalization of competition might appear to make the nation less important, but instead it makes it more so."*
 
 > [!citation-card] 莫伊西奥论波特：[[Knowledge-Based Economization|知识经济化]]空间重构的先驱蓝图
-> [[Sami Moisio|萨米·莫伊西奥]]（Sami Moisio）指出，波特成功将传统上静态的领土国家概念，重构为由知识流动、技术创新网络与创业生态系统维系的弹性节点；这一转变深刻改变了 1990 年代以来西方国家对大学教育与科学技术的战略定位。[[Argument_Moisio_2022_Springer|(Moisio, 2022, pp. 26–27)]]
+> [[Sami Moisio|萨米·莫伊西奥]]（Sami Moisio）指出，波特成功将传统上静态的领土国家概念，重构为由知识流动、技术创新网络与[[Entrepreneurial Ecosystem|创业生态系统]]维系的弹性节点；这一转变深刻改变了 1990 年代以来西方国家对大学教育与科学技术的战略定位。[[Argument_Moisio_2022_Springer|(Moisio, 2022, pp. 26–27)]]
 >
 > *"Porter provided the foundational blueprint that reconceptualized territorial statehood into competitive nodes within global knowledge flows."*
 

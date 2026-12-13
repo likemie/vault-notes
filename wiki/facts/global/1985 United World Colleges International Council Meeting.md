@@ -10,7 +10,7 @@ subtype: event
 region: global
 fact_region: "global"
 fact_kind: "event"
-fact_related_count: 7
+fact_related_count: 8
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#fef3c7"
@@ -20,6 +20,7 @@ tags:
   - theme/network-governance
   - theme/alumni-engagement
 related_concepts:
+  - "[[International Understanding]]"
   - "[[International Baccalaureate]]"
   - "[[Intercultural Education]]"
   - "[[Network Governance]]"
@@ -32,13 +33,13 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-04
-updated: 2026-10-22
+updated: 2026-12-13
 ---
 
 ---
 
 > [!claim] 网络扩大后，使命必须延伸到离校后的持续行动
-> 1985 年[[United World Colleges|联合世界书院]]（United World Colleges, UWC）国际理事会会议确认，书院数量、国家委员会和校友规模的增长不足以自动实现国际理解。运动还需要稳定收入、扩大文化覆盖，并为校友提供持续联络、议题学习和行动渠道。[[Argument_Peterson_1987_OpenCourt_Ch07|Peterson (1987, Ch. 7, pp. 187–189)]]
+> 1985 年[[United World Colleges|联合世界书院]]（United World Colleges, UWC）国际理事会会议确认，书院数量、国家委员会和校友规模的增长不足以自动实现[[International Understanding|国际理解]]。运动还需要稳定收入、扩大文化覆盖，并为校友提供持续联络、议题学习和行动渠道。[[Argument_Peterson_1987_OpenCourt_Ch07|Peterson (1987, Ch. 7, pp. 187–189)]]
 
 > [!event-context] 事件背景
 > - **时间与地点** 1985 年 6 月 19–21 日，英国威尔士大西洋学院。

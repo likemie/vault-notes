@@ -5,9 +5,9 @@ aliases:
 summary: "跨越单一国家教育边界组织人员、共同生活、课程、评价与资格承认的教育实践和制度。既包含以跨文化理解为目的的教育计划，也包含全球化推动的流动市场扩张，以及当代发展型国家依托地缘战略资助推进南南合作的新型治理形态。"
 type: concept
 domain: "higher-education"
-related_count: 69
-related_level: 6
-related_stars: "💎💎"
+related_count: 71
+related_level: 7
+related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
 tags:
   - concept/higher-education
@@ -25,6 +25,7 @@ related_concepts:
   - "[[Internationalization of Higher Education]]"
   - "[[Global Universities Rankings]]"
   - "[[Praxis]]"
+  - "[[International Understanding]]"
   - "[[Student Attitude]]"
   - "[[Knowledge-Based Economy]]"
   - "[[South-South Cooperation]]"
@@ -90,6 +91,7 @@ related_arguments:
   - "[[Argument_Kuortti_2025_JEdPolicy]]"
   - "[[Argument_Rust_2009_Reflections]]"
   - "[[Argument_Vavrus_2006_CICE]]"
+  - "[[Argument_Wu_2022_SFE]]"
 confidence: high
 status: active
 created: 2026-05-16
@@ -130,7 +132,7 @@ updated: 2026-12-13
 
 > [!feature] 核心要素
 > - **跨国流动与多重归属** 学生、教师和家庭跨越国界，教育经历不再由单一居住国或国籍决定；短期交流、海外实习和教师交换也扩展了这种流动。[[Argument_Slethaug_2010_InternationalEducation|(Slethaug, 2010, pp. 1–2, 17–18)]]
-> - **共同生活与跨文化行动** 多国人员同时在场不会自动产生理解；寄宿共同体、共同服务、真实任务和冲突协商把文化差异转化为关系经验，并使国际理解从[[Student Attitude|态度]]声明进入行动。[[Argument_Peterson_1987_OpenCourt_Ch01|(Peterson, 1987, pp. 1–9)]]
+> - **共同生活与跨文化行动** 多国人员同时在场不会自动产生理解；寄宿共同体、共同服务、真实任务和冲突协商把文化差异转化为关系经验，并使[[International Understanding|国际理解]]从[[Student Attitude|态度]]声明进入行动。[[Argument_Peterson_1987_OpenCourt_Ch01|(Peterson, 1987, pp. 1–9)]]
 > - **课程、评价与资格的跨国制度化** 国际学校需要不被单一国家课程完全支配、又能进入多国大学的课程和考试；组织、资金、试验学校、评价规则和大学承认共同决定国际资格能否运行。[[Argument_Peterson_1987_OpenCourt_Ch02|(Peterson, 1987, pp. 15–31)]]; [[Argument_Peterson_1987_OpenCourt_Ch03|(Peterson, 1987, pp. 33–57)]]
 > - **全球比较、市场与[[Knowledge-Based Economy|知识经济]]** [[PISA|国际学生评估项目]]（PISA）、全球大学排名、国际学校学费和海外分校把教育纳入跨国测量、声誉竞争和服务市场；教育因而也被视为[[Knowledge-Based Economy|知识经济]]中的生产与竞争要素。[[Argument_Slethaug_2010_InternationalEducation|(Slethaug, 2010, pp. 1, 6–16, 22–26)]]
 > - **发展型国家地缘战略资助与[[South-South Cooperation|南南教育合作]]** 发展型国家突破了西方将国际教育作为出口创汇产业的商业模式，将跨国留[[Student Mobility|学生流动]]、联合办学与[[Technology Transfer|技术转移]]深度绑定于国家重大地缘走廊规划；依托政府全额奖学金与基础设施建设，将国际教育转化为培养知华友华技术管理精英、促进[[People-to-People Connectivity|民心相通]]与产能配套的公法推进工具。[[Argument_Woo_2023_HEP|(Woo, 2023, pp. 688–692)]]

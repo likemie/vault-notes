@@ -11,7 +11,7 @@ subtype: organization
 region: eu
 fact_region: "eu"
 fact_kind: "organization"
-fact_related_count: 17
+fact_related_count: 18
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Zone of Discretion]]"
   - "[[Constructivist Paradigm]]"
   - "[[Document]]"
+  - "[[Mimesis]]"
   - "[[Institutional Mimesis]]"
 related_theories:
   - "[[Institutional Isomorphism]]"
@@ -51,7 +52,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-29
-updated: 2026-11-02
+updated: 2026-12-13
 ---
 
 ---
@@ -163,7 +164,7 @@ updated: 2026-11-02
 > |:-----|:-----|:-----|
 > | [[EU]] | Fact (Organization) | Coreper 所属的超国家政治实体，Coreper 担任其理事会的常设预备中枢。 |
 > | [[ASEAN]] | Fact (Organization) | 依据[[ASEAN Charter\|《东盟宪章》]]设立常驻代表委员会（[[Committee of Permanent Representatives to ASEAN\|CPR]]）时将 Coreper 视作借鉴原型的区域组织。 |
-> | [[Committee of Permanent Representatives to ASEAN]] | Fact (Organization) | 东南亚国家联盟依据《东盟宪章》直接模仿 Coreper 设立的大使级常设机构。 |
+> | [[Committee of Permanent Representatives to ASEAN]] | Fact (Organization) | 东南亚国家联盟依据《东盟宪章》直接[[Mimesis\|模仿]] Coreper 设立的大使级常设机构。 |
 > | [[ASEAN Charter]] | Fact (Policy) | 依据第 12 条正式创设并法定赋权 CPR 的东南亚国家联盟最高宪制文本。 |
 > | [[Institutional Mimesis]] | Concept | 揭示东盟常驻代表委员会机械复制欧盟 Coreper 外壳而缺乏内在履约机制的制度现象。 |
 > | [[Institutional Isomorphism]] | Theory | 新制度主义用于解释跨国组织间出现类似决策架构趋同与模仿的理论。 |

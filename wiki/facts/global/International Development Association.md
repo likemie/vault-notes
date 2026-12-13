@@ -9,7 +9,7 @@ subtype: organization
 region: global
 fact_region: "global"
 fact_kind: "organization"
-fact_related_count: 25
+fact_related_count: 26
 fact_related_level: 2
 fact_related_stars: "⭐⭐"
 fact_related_color: "#dcfce7"
@@ -43,6 +43,7 @@ related_methods:
 related_instruments: []
 related_persons:
   - "[[Dwight D. Eisenhower]]"
+  - "[[Mark Bray]]"
   - "[[Claudio de Moura Castro]]"
   - "[[Stephen P. Heyneman]]"
 related_facts:
@@ -58,7 +59,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-15
-updated: 2026-11-19
+updated: 2026-12-13
 ---
 
 ---
@@ -67,7 +68,7 @@ updated: 2026-11-19
 > 国际开发协会（International Development Association, IDA）是[[World Bank|世界银行]]集团（World Bank Group, WBG）面向全球最贫困国家设立的特许优惠贷款与无偿赠款窗口。作为全球最不发达国家基础教育与公共服务领域最大的外部多边资助机构，国际开发协会旨在通过零利息或极低服务费的超长期“软贷款”（Concessional Loans / Soft Loans）以及无偿赠款，弥补[[World Bank|国际复兴开发银行]]（IBRD）商业化发债借贷模式在极贫国家由于偿债能力匮乏而形成的制度空白，构成国际多边发展援助体系的关键托底机制。[[Argument_Castro_2009_MultilateralBanks|(Castro, 2009, p. 476)]]
 
 > [!org-context] 机构背景
-> - **成立时间 / 创设背景** 1960 年 9 月 24 日正式成立运作。20 世纪 50 年代末，大批亚非拉殖民地独立并建立新政权，面临严重的资本匮乏、外汇枯竭与主权债务违约风险，无法承受国际复兴开发银行按国际金融市场成本计息的刚性主权借贷；同时，为遏制发展中国家在联合国大会建立完全由受援国主导的特设赠款基金（SUNFED）的倡议，美国[[Dwight D. Eisenhower|艾森豪威尔]]政府与世界银行推动创立国际开发协会，将针对最贫困国家的优惠资助渠道纳入布雷顿森林体系的轨道。
+> - **成立时间 / 创设背景** 1960 年 9 月 24 日正式成立运作。20 世纪 50 年代末，大批亚非拉殖民地独立并建立新政权，面临严重的资本匮乏、外汇枯竭与主权债务违约风险，无法承受国际复兴开发银行按国际金融市场成本计息的刚性主权借贷；同时，为遏制发展中国家在联合国大会建立完全由受援国主导的特设赠款基金（SUNFED）的倡议，美国[[Dwight D. Eisenhower|艾森豪威尔]]政府与世界银行推动创立国际开发协会，将针对最贫困国家的优惠资助渠道纳入[[Mark Bray|布雷]]顿森林体系的轨道。
 > - **总部地点 / 业务辐射** 总部设于美国华盛顿特区（与世界银行总部共址），业务覆盖全球 75 个最贫困国家（其中 39 国位于撒哈拉以南非洲），累计拥有 175 个成员国。
 > - **法人属性与经费基础** 依据多边政府间协议成立的特许多边发展金融机构。与国际复兴开发银行主要依托 AAA 主权评级在国际资本市场发债筹资截然不同，国际开发协会的初始与核心资金高度依赖富裕成员国（出资国/捐助国）每三年一度的自愿出资增资补充（IDA Replenishment），辅以世界银行与国际金融公司（IFC）的留存利润划拨、往期贷款本金偿付回流以及自第 18 期增资（IDA18）起开展的资本市场混合发债融资。[[Argument_Castro_2009_MultilateralBanks|(Castro, 2009, p. 476)]]
 > - **核心宗旨与法定职责** 消除绝对贫困、促进经济生产率与社会公平发展；重点针对人均国民总收入（GNI）低于特定借款门槛的低收入国家，提供旨在普及基础教育、保护女童受教育权、改善基层公共卫生与增强气候韧性的特许资金。

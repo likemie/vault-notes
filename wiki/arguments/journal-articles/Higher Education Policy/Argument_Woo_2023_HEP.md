@@ -71,6 +71,7 @@ related_methods:
   - "[[Discourse Analysis]]"
   - "[[Analytic Framework]]"
   - "[[Critical Policy Analysis]]"
+  - "[[Thematic Analysis]]"
 related_persons:
   - "[[Norman Fairclough]]"
   - "[[Roy Bhaskar]]"
@@ -84,6 +85,7 @@ related_facts:
   - "[[Opinions on Properly Conducting the Education Opening-up Work of the New Era]]"
   - "[[Bangkok Business School]]"
   - "[[University Alliance of the Silk Road]]"
+  - "[[Zhongkao]]"
   - "[[Luban Workshop]]"
   - "[[China Scholarship Council]]"
   - "[[Study in China]]"
@@ -94,16 +96,16 @@ related_facts:
   - "[[Sino-Soviet Educational Cooperation]]"
 status: active
 created: 2026-10-19
-updated: 2026-11-19
+updated: 2026-12-13
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Woo_2023_HEP"
 argument_key: "Argument_Woo_2023_HEP"
 argument_display_title: "Narrating the Belt and Road education policy: A critical policy discourse analysis"
 argument_kind: "journal-article"
-argument_related_count: 69
-argument_related_level: 6
-argument_related_stars: "💎💎"
+argument_related_count: 71
+argument_related_level: 7
+argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
 journal: "Higher Education Policy"
 sources:
@@ -164,7 +166,7 @@ sources:
 > [!method-panel] 研究设计与分析策略
 > | 模块 | 材料与处理方式 |
 > |------|----------------|
-> | **文本层框架分析** | 对两份基础性核心政策文本展开探索性与迭代式主题分析，提取诊断性、处方性与激励性三类框架要素。 |
+> | **文本层框架分析** | 对两份基础性核心政策文本展开探索性与迭代式[[Thematic Analysis\|主题分析]]，提取诊断性、处方性与激励性三类框架要素。 |
 > | **[[Discourse\|话语实践]]互文性分析** | 纳入6份关联性宏观政策文本与领导层演讲，通过考察互文性（Intertextuality）与[[Interdiscursivity\|互话语性]]（Interdiscursivity），透视驱动力、推进工具与价值导向。 |
 > | **宏观社会学生态批判** | 结合[[Critical Realism\|批判实在论]][[Explanatory Critique\|解释性批判]]与[[Retroduction\|逆推溯因]]逻辑，深入[[Discursive Field\|话语场域]]中的中国政治体制、[[Century of Humiliation\|百年屈辱史]]、[[National Rejuvenation Narrative\|民族复兴叙事]]及[[Beijing Consensus\|北京共识]]对[[Washington Consensus\|华盛顿共识]]的替代诉求，解构教育战略的制度成因。 |
 
@@ -251,7 +253,7 @@ sources:
 
 > [!sub-claim] 1. 政策话语全方位服务于中央政治意志
 
-将教育文件置于中央与各部委宏观战略的文本网络中考察，可以清晰透视出教育政策立项的驱动根源、执行手段与价值追求。
+将教育文件置于中央与各部委宏观战略的文本网络[[Zhongkao|中考]]察，可以清晰透视出教育政策立项的驱动根源、执行手段与价值追求。
 
 > [!tension-table] 政策表层修辞与深层战略实操张力对比
 > | 分析维度 | 表层政策宣称 | 话语实践实质 | 论证推导依据 |

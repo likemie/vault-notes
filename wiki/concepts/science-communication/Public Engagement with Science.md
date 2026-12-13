@@ -9,7 +9,7 @@ aliases:
 summary: "指科研人员、科学机构与多元公众之间开展的双向、参与式、对话驱动的互动过程，旨在增进相互理解、赋权公民参与并确立科学研究的社会合法性"
 type: concept
 domain: "science-communication"
-related_count: 20
+related_count: 23
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -22,7 +22,10 @@ tags:
 related_concepts:
   - "[[Social License to Operate]]"
   - "[[Deficit Model of Science Communication]]"
+  - "[[Student Attitude]]"
+  - "[[Inclusive Education]]"
   - "[[Socioeconomic Status]]"
+  - "[[Social Economy]]"
   - "[[Patient and Public Involvement]]"
   - "[[Paradigm]]"
   - "[[STEM Education]]"
@@ -49,7 +52,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-08-22
-updated: 2026-11-03
+updated: 2026-12-13
 ---
 
 ---
@@ -63,15 +66,15 @@ updated: 2026-11-03
 > - **边界** 不等于公关宣传或单向知识灌输，必须包含真正的双向反馈与公众发声机制。
 
 > [!boundary]- 概念边界
-> - 不等于 [[Deficit Model of Science Communication]] — 赤字模型假定公众只是因知识欠缺而持怀疑态度的被动接受者，而公众科学参与强调基于对话和信任的双向建构。
+> - 不等于 [[Deficit Model of Science Communication]] — 赤字模型假定公众只是因知识欠缺而持怀疑[[Student Attitude|态度]]的被动接受者，而公众科学参与强调基于对话和信任的双向建构。
 
 ---
 
 > [!feature] 核心要素
 > - **双向对话机制（Two-way Dialogue）** 从单向“告知”转向共同“探讨”，吸纳公众对科技伦理与风险的反馈。
 > - **科研全生命周期嵌入（Research Lifecycle Embedding）** 公众参与不仅发生在成果发布后，是贯穿问题构思、过程互动到成果转化的全过程。
-> - **多样性与包容性（Diversity and Inclusion）** 消除[[Socioeconomic Status|社会经济背景]]障碍，确保边缘和代表性不足的社群平等享有科学参与资源。
-> - **全域行动主体协同（Cross-sector Ecosystem）** 超越学术界单一视角，将承担国家主要研发职能的产业界企业与使命驱动型的第三部门（慈善基金会、患者组织、环保团体）深度纳入公众参与共同体。[[Argument_RoyalSociety_2026_ScienceForSociety_Ch04\|(The Royal Society, 2026, pp. 68, 74)]]
+> - **多样性与包容性（Diversity and [[Inclusive Education|Inclusion]]）** 消除[[Socioeconomic Status|社会经济背景]]障碍，确保边缘和代表性不足的社群平等享有科学参与资源。
+> - **全域行动主体协同（Cross-sector Ecosystem）** 超越学术界单一视角，将承担国家主要研发职能的产业界企业与使命驱动型的[[Social Economy|第三部门]]（慈善基金会、患者组织、环保团体）深度纳入公众参与共同体。[[Argument_RoyalSociety_2026_ScienceForSociety_Ch04\|(The Royal Society, 2026, pp. 68, 74)]]
 
 ---
 

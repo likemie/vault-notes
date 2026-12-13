@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: finland
 person_region: "finland"
-person_related_count: 13
+person_related_count: 14
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -39,6 +39,7 @@ related_persons:
 related_facts:
   - "[[Jyväskylä Teacher Seminary]]"
   - "[[National Board of General Education in Finland]]"
+  - "[[AIMS Programme]]"
   - "[[New Education Movement]]"
   - "[[Fennoman Movement]]"
 related_arguments:
@@ -46,7 +47,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-06
-updated: 2026-11-14
+updated: 2026-12-13
 ---
 
 ---
@@ -87,7 +88,7 @@ updated: 2026-11-14
 > [!citation-card] 手工艺劳作与品德养成
 > 劳作教育的宗旨在于发展儿童眼与手的敏锐协调、唤醒其实践[[Creativity|创造力]]，并在此过程中养成秩序、勤勉与尊重体力劳动的道德品质。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, p. 40)]]
 >
-> *Craft education aims not to turn children into craftsmen, but to develop manual dexterity, orderliness, industriousness, and respect for labour.*
+> *Craft education [[AIMS Programme|aims]] not to turn children into craftsmen, but to develop manual dexterity, orderliness, industriousness, and respect for labour.*
 
 ---
 

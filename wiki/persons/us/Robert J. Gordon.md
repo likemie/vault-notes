@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 11
+person_related_count: 12
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -34,13 +34,14 @@ related_persons:
   - "[[David Graeber]]"
 related_facts:
   - "[[National Bureau of Economic Research]]"
+  - "[[McKinsey & Company]]"
   - "[[Research in Schools Evaluation]]"
 related_arguments:
   - "[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch04]]"
 confidence: high
 status: active
 created: 2026-10-08
-updated: 2026-11-15
+updated: 2026-12-13
 ---
 
 ---
@@ -60,7 +61,7 @@ updated: 2026-11-15
 > - **1967** 获得麻省理工学院经济学博士学位，师从诺贝尔经济学奖得主罗伯特·索洛（Robert Solow）。
 > - **1973** 加入西北大学经济系，长期担任宏观经济学与生产率研究讲席教授。
 > - **1995–1996** 担任美国参议院博斯金委员会（Boskin Commission）核心成员，重新评估消费者物价指数（CPI）测量偏差。
-> - **2016** 出版里程碑巨著《美国增长的起伏》，荣获英国《金融时报》与麦肯锡年度商业图书奖等全球声誉。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch04|(Gordon, 2016; Karp & Zamiska, 2025, pp. 48–49)]]
+> - **2016** 出版里程碑巨著《美国增长的起伏》，荣获英国《金融时报》与[[McKinsey & Company|麦肯锡]]年度商业图书奖等全球声誉。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch04|(Gordon, 2016; Karp & Zamiska, 2025, pp. 48–49)]]
 
 ---
 

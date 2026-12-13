@@ -9,7 +9,7 @@ subtype: program
 region: venezuela
 fact_region: "venezuela"
 fact_kind: "program"
-fact_related_count: 3
+fact_related_count: 5
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#ede9fe"
@@ -21,21 +21,24 @@ tags:
   - theme/agricultural-education
   - theme/community-service
 related_concepts:
+  - "[[International Understanding]]"
   - "[[Creativity, Action, Service]]"
 related_facts:
   - "[[United World Colleges]]"
 related_arguments:
   - "[[Argument_Peterson_1987_OpenCourt_Ch07]]"
+related_persons:
+  - "[[Simón Bolívar]]"
 confidence: high
 status: draft
 created: 2026-09-29
-updated: 2026-10-22
+updated: 2026-12-13
 ---
 
 ---
 
 > [!claim] 项目定位
-> 西蒙·玻利瓦尔联合世界实验农业学院（Simon Bolivar United World Institute of Experimental Agriculture）是委内瑞拉政府与[[United World Colleges|联合世界书院]]自 1978 年起筹划的农业教育项目，拟培养热带美洲与加勒比中小农场管理者，并以跨国学生、世界农业议题和地方服务促进国际理解。[[Argument_Peterson_1987_OpenCourt_Ch07|Peterson (1987, Ch. 7, pp. 169–172)]]
+> [[Simón Bolívar|西蒙·玻利瓦尔]]联合世界实验农业学院（Simon Bolivar United World Institute of Experimental Agriculture）是委内瑞拉政府与[[United World Colleges|联合世界书院]]自 1978 年起筹划的农业教育项目，拟培养热带美洲与加勒比中小农场管理者，并以跨国学生、世界农业议题和地方服务[[International Understanding|促进国际理解]]。[[Argument_Peterson_1987_OpenCourt_Ch07|Peterson (1987, Ch. 7, pp. 169–172)]]
 
 > [!program-context] 项目背景
 > - **发起契机** 威尔士亲王 1978 年访问加拉加斯并与委内瑞拉总统讨论建立农业 UWC。

@@ -10,7 +10,7 @@ summary: "用于同时检验一个或多个分类自变量对两个或多个相�
 type: method
 method_type: quantitative
 method_family: "quantitative"
-method_related_count: 34
+method_related_count: 35
 method_related_level: 3
 method_related_stars: "💎"
 method_related_color: "#dcfce7"
@@ -35,6 +35,7 @@ related_concepts:
   - "[[Epistemological Beliefs]]"
   - "[[Construct Validity]]"
   - "[[Construct]]"
+  - "[[Selection Bias]]"
   - "[[Homophily]]"
   - "[[Hypothesis]]"
   - "[[Research Literacy]]"
@@ -66,7 +67,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-08-29
-updated: 2026-12-05
+updated: 2026-12-13
 ---
 
 ---
@@ -91,7 +92,7 @@ updated: 2026-12-05
 > - **知识观** 秉持系统论与整体主义的量化认识论，认为复杂心理与教育现象（如学业素养、[[Epistemological Beliefs\|认识论信念]]、职业倦怠）是由多个相互关联的子维度共同表征的有机系统，单维度的孤立测量容易割裂[[Variable\|变量]]间的内在关联。
 > - **研究者角色** 研究者需基于严谨的实质性理论预先确定[[Dependent Variable\|因变量]]集合，避免盲目堆砌不相关的因变量；在模型设定、前置假设诊断（多元正态性、协方差齐性）以及事后分解路径中行使审慎的统计判断。
 > - **有效性标准** 核心致力于保障统计结论效度（有效控制 $\alpha$ 错误膨胀并提升统计功效）与[[Construct Validity\|构念效度]]（通过多维指标联合表征复杂[[Construct\|构念]]）。
-> - **不声称回答的问题** MANOVA 本身属于观察或实验组间均值比较技术，**不能仅凭多元显著性直接推断因果机制（在非[[Random Assignment\|随机分配]]的[[Observation Method\|观察研究]]中仍受选择偏差制约）**；同时不能替代结构方程模型（[[Causal Modeling\|SEM]]）对因变量间双向因果路径与测量误差的直接建模。
+> - **不声称回答的问题** MANOVA 本身属于观察或实验组间均值比较技术，**不能仅凭多元显著性直接推断因果机制（在非[[Random Assignment\|随机分配]]的[[Observation Method\|观察研究]]中仍受[[Selection Bias|选择偏差]]制约）**；同时不能替代结构方程模型（[[Causal Modeling\|SEM]]）对因变量间双向因果路径与测量误差的直接建模。
 
 > [!method-stack] 方法层级
 > - **研究设计** [[Factorial Design\|析因实验]]设计（Factorial Experiments）、[[Quasi-Experimental Designs\|准实验设计]]（[[Quasi-Experimental Designs\|QED]]）、横断面比较调查（Cross-sectional Comparative Surveys）。

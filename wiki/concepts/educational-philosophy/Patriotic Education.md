@@ -4,13 +4,15 @@ aliases: [爱国主义教育, 爱国教育, education for patriotism]
 summary: "培养地方文化归属和国家公民责任的教育，两种忠诚需要区分，并以跨文化理解限制排他与战争动员。"
 type: concept
 domain: "educational-philosophy"
-related_count: 4
+related_count: 6
 related_level: 0
 related_stars: "☆"
 related_color: "#e5e7eb"
 tags: [theme/civic-education, theme/international-education]
 related_concepts:
   - "[[International Education]]"
+  - "[[International Understanding]]"
+  - "[[Student Attitude]]"
 related_persons:
   - "[[Alec Peterson]]"
 related_arguments:
@@ -20,7 +22,7 @@ related_facts:
 confidence: medium
 status: draft
 created: 2026-10-07
-updated: 2026-11-03
+updated: 2026-12-13
 ---
 
 ---
@@ -54,7 +56,7 @@ updated: 2026-11-03
 > | 积极作用 | 抵抗现代生活的孤立，维系人与共同体的联系 | 使政治共同体的责任成为可理解的公民要求 |
 > | 失衡风险 | 浪漫化地方忠诚可能转为恐怖主义和暴力排他 | 频繁改换国家可能滋生犬儒主义与道德空虚；好战舆论可能迫使决策者采取不愿采取的行动 |
 >
-> 两种任务都应进入教育，国际理解则为各层归属提供对他者的认识与制衡。[[Argument_Peterson_1987_OpenCourt_Ch08|Peterson (1987, pp. 196–198)]]
+> 两种任务都应进入教育，[[International Understanding|国际理解]]则为各层归属提供对他者的认识与制衡。[[Argument_Peterson_1987_OpenCourt_Ch08|Peterson (1987, pp. 196–198)]]
 
 ---
 
@@ -89,7 +91,7 @@ updated: 2026-11-03
 
 ---
 
-> [!concept-proposition] 命题二｜国际理解能够节制好战压力，并与国家公民责任相容
+> [!concept-proposition] 命题二｜[[International Understanding|国际理解]]能够节制好战压力，并与国家公民责任相容
 > **国家利益与跨国制衡** 跨境理解可以改善国家决策的条件，其教育价值不必以先取消国家利益为前提。
 
 两种制衡针对不同的失衡风险，国家决策的战争压力是其中一种具体情境。
@@ -124,7 +126,7 @@ updated: 2026-11-03
 心理解释的保留还要求对教学方案保持适度判断。
 
 > [!boundary]- 相容性的理由不等于完整的教育判准
-> 多层忠诚的类比没有提供可普遍复制的教学程序，如何使地方热爱免于暴力仍待说明；年龄顺序未被验证为发展规律。国际理解会培养态度，因而引出教育与政治灌输的边界问题，爱国教育与[[International Education|国际教育]]能够相容，并未独自解决这一边界。[[Argument_Peterson_1987_OpenCourt_Ch08|Peterson (1987, pp. 195, 198–199)]]
+> 多层忠诚的类比没有提供可普遍复制的教学程序，如何使地方热爱免于暴力仍待说明；年龄顺序未被验证为发展规律。[[International Understanding|国际理解]]会培养[[Student Attitude|态度]]，因而引出教育与政治灌输的边界问题，爱国教育与[[International Education|国际教育]]能够相容，并未独自解决这一边界。[[Argument_Peterson_1987_OpenCourt_Ch08|Peterson (1987, pp. 195, 198–199)]]
 
 ---
 
@@ -138,4 +140,4 @@ updated: 2026-11-03
 ---
 
 > [!evidence-grid] 研究索引
-> - [[Argument_Peterson_1987_OpenCourt_Ch08|Peterson (1987, pp. 195–199)]] 区分地方文化归属与国家公民忠诚，讨论国际理解的制衡作用、多层归属和年龄安排的证据边界。
+> - [[Argument_Peterson_1987_OpenCourt_Ch08|Peterson (1987, pp. 195–199)]] 区分地方文化归属与国家公民忠诚，讨论[[International Understanding|国际理解]]的制衡作用、多层归属和年龄安排的证据边界。

@@ -8,7 +8,7 @@ aliases:
 summary: "源自西方自由七艺与英国绅士品格培育传统的博雅教育理念，主张知识本身即为其目的，强调通过古典人文学术磨砺卓越心智与高尚品格，构成维多利亚时代大英帝国政治治理与抵御市侩庸俗主义的核心文化防线。"
 type: concept
 domain: "educational-philosophy"
-related_count: 47
+related_count: 48
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -48,6 +48,7 @@ related_concepts:
   - "[[Competitiveness]]"
   - "[[Return on Investment]]"
   - "[[Variable]]"
+  - "[[International Understanding]]"
   - "[[National Character]]"
   - "[[Original Innovation Capability]]"
 related_theories: []
@@ -75,7 +76,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-07
-updated: 2026-12-09
+updated: 2026-12-13
 ---
 
 ---
@@ -230,7 +231,7 @@ updated: 2026-12-09
 > | [[Matthew Arnold\|马修·阿诺德]] | 人物 | 19 世纪英国文化批评与督学泰斗，主张以自由教育（甜蜜与光明）抵御市侩庸俗主义与社会无政府。 |
 > | [[Alec Peterson\|亚历克·皮特森]] | 人物 | 英国教育家与 IB 奠基人，将传统自由教育改造为面向现代中等后期的多元思维工具通识教育。 |
 > | [[Robert Ulich\|罗伯特·乌利希]] | 人物 | 比较教育第二代际核心代表，倡导以人为本的古典博雅教化，作为抵御极权主义的思想屏障。 |
-> | [[Isaac Kandel\|艾萨克·坎德尔]] | 人物 | 比较教育史学奠基人，强调博雅自由教育对民主公民人格与国际理解的基石意义。 |
+> | [[Isaac Kandel\|艾萨克·坎德尔]] | 人物 | 比较教育史学奠基人，强调博雅自由教育对民主公民人格与[[International Understanding\|国际理解]]的基石意义。 |
 > | [[Nicholas Hans\|尼古拉斯·汉斯]] | 人物 | 强调西方基督教与古典人道主义自由教育传统对塑造欧洲[[National Character\|民族性格]]的持久作用。 |
 
 ---

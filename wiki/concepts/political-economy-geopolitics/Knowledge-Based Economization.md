@@ -5,10 +5,10 @@ aliases:
 summary: "指知识密集型资本主义的物质过程如何通过想象、指标和社会实践被话语建构并制度化的过程。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 49
-related_level: 4
-related_stars: "💎⭐"
-related_color: "#fdba74"
+related_count: 51
+related_level: 5
+related_stars: "💎⭐⭐"
+related_color: "#fecdd3"
 tags:
 - knowledge-based-economization
 - knowledge-based-economy
@@ -29,6 +29,7 @@ related_concepts:
   - "[[Innovation Ecosystem]]"
   - "[[Doxa]]"
   - "[[Knowledge Production]]"
+  - "[[Datafication of Education]]"
   - "[[Epistemology]]"
   - "[[Alienation]]"
   - "[[Hub and Flow Imaginaries]]"
@@ -46,6 +47,7 @@ related_concepts:
   - "[[Knowledge Transfer]]"
   - "[[Global Education Industry]]"
   - "[[Spatial Sortings]]"
+  - "[[Entrepreneurial Ecosystem]]"
   - "[[Progressive Neoliberalism]]"
 related_theories:
   - "[[Human Capital Theory]]"
@@ -74,7 +76,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: '2026-05-07'
-updated: 2026-11-15
+updated: 2026-12-13
 ---
 
 > [!info] 定义
@@ -162,7 +164,7 @@ Polanyi 提供了一个关键的方法论启示：**要理解经济，必须分�
 
 3. **作为治理数据采集的知识** 对政治社区作为知识经济体表现和发展数据的持续采集，用于政策制定和领土治理。这是国家将知识经济从[[Discourse|话语]]转化为可管理的治理对象的技术条件——没有数据采集，就没有管理知识经济的可能
 
-4. **作为数据化利润池的知识** 社会的普遍数据化（datafication）——数据成为关于人类行为、需求和欲望的有价值信息池，可被收集、储存、加工、商品化并最终实现为利润，也可用于政治监控和市场营销。这是四个含义中最具当代特征的一层：知识不仅是思想和创新，更是从社会生活的每一个角落被提取出来的数据
+4. **作为数据化利润池的知识** 社会的普遍数据化（[[Datafication of Education|datafication]]）——数据成为关于人类行为、需求和欲望的有价值信息池，可被收集、储存、加工、商品化并最终实现为利润，也可用于政治监控和市场营销。这是四个含义中最具当代特征的一层：知识不仅是思想和创新，更是从社会生活的每一个角落被提取出来的数据
 
 这四层含义不是平行的，而是嵌套的：第 1 层（生产要素）的运作依赖于第 2 层（履行性知识）为它提供合法性和方向，依赖于第 3 层（治理数据）为它提供可管理的对象，并日益依赖于第 4 层（数据化）为它提供利润来源。
 
@@ -230,7 +232,7 @@ Polanyi 提供了一个关键的方法论启示：**要理解经济，必须分�
 > - **[[EU|欧盟]]的制度化** 自 2000 年[[Lisbon Strategy\|里斯本战略]]以来，教育和研究被系统性地嵌入欧洲经济想象（[[Europe 2020 Strategy\|Europe 2020]]、[[Innovation Union]]、Horizon 2020），社会科学与人文学科被整合为服务于政策制定的证据基础（Thompson & Parreira do Amaral, 2022, pp.11–12）。
 > - **[[Global Education Industry\|全球教育产业]]的兴起** 经济化、商品化、私有化、数字化、市场化和标准化构成了 [[Global Education Industry]] 的运作逻辑，为不同参与者的[[Geopolitics|地缘政治]]抱负提供了肥沃的土壤和生产性的推力（Thompson & Parreira do Amaral, 2022, p.12）。
 > - **[[Minerva University]] 案例** 将高等教育彻底重塑为可扩展、可转让的商业和运营模型——无校园、全球城市沉浸、在线教学——体现了知识经济化在制度层面的极致运作（Thompson & Parreira do Amaral, 2022, pp.2–3）。
-> - **[[Spatial Sortings]]** 政策对创业生态系统和创新综合体的支持——被视为知识经济化的核心空间策略——实际上生产了民族国家的战略性城市化。公共和私人投资是这一结构过程的核心驱动因素。从[[Progressive Neoliberalism\|进步新自由主义]]的视角看，枢纽地区（大型城市创新综合体）拥有增长潜力，而枢纽之外地区因经济结构变迁经历相对衰退([[Argument_Moisio_2022_Springer\|Moisio, 2022, pp.30–31]])。
+> - **[[Spatial Sortings]]** 政策对[[Entrepreneurial Ecosystem|创业生态系统]]和创新综合体的支持——被视为知识经济化的核心空间策略——实际上生产了民族国家的战略性城市化。公共和私人投资是这一结构过程的核心驱动因素。从[[Progressive Neoliberalism\|进步新自由主义]]的视角看，枢纽地区（大型城市创新综合体）拥有增长潜力，而枢纽之外地区因经济结构变迁经历相对衰退([[Argument_Moisio_2022_Springer\|Moisio, 2022, pp.30–31]])。
 >
 
 > [!warning] 争议与批评

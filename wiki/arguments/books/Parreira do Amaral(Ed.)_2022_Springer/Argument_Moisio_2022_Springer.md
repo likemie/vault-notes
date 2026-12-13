@@ -9,7 +9,7 @@ title: "Argument_Moisio_2022_Springer"
 argument_key: "Argument_Moisio_2022_Springer"
 argument_display_title: "In what sense a geopolitical knowledge-based economy? In M"
 argument_kind: "book"
-argument_related_count: 42
+argument_related_count: 44
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#ede9fe"
@@ -26,6 +26,7 @@ tags:
 - level/higher-ed
 related_concepts:
   - "[[Geopolitics]]"
+  - "[[Technological Convergence]]"
   - "[[Knowledge-Based Economy]]"
   - "[[Relational Space]]"
   - "[[Knowledge-Based Economization]]"
@@ -46,6 +47,7 @@ related_concepts:
   - "[[Economic Patriotism]]"
   - "[[Selectivity]]"
   - "[[Geopolitical Subject]]"
+  - "[[Educational Space]]"
   - "[[Creativity]]"
   - "[[Spatial Sortings]]"
   - "[[Entrepreneurial Ecosystem]]"
@@ -77,7 +79,7 @@ sources:
 part_of: '[[Argument_Parreira do Amaral_2022_Springer]]'
 status: draft
 created: '2026-05-07'
-updated: 2026-12-03
+updated: 2026-12-13
 year: 2022
 doi: ""
 citation_aliases:
@@ -86,7 +88,7 @@ citation_aliases:
 ---
 > [!question]
 
-当代知识密集型资本主义在什么意义上是一种[[Geopolitics|地缘政治]]经济？Moisio 批驳将其单纯视为地缘经济（geoeconomic）现象的常规观点，核心论旨主张当代知识密集型资本主义作为一种“历史偶然的地缘政治星座”，将空间、城市、国家、[[Human Capital Theory|人力资本]]、教育和技术汇聚在一起——因为 [[Knowledge-Based Economy|KBE]] 不仅是市场交易，更是通过政治行动（国家、城市、区域）持续再领土化的[[Relational Space|关系性空间]]过程(p.21)。
+当代知识密集型资本主义在什么意义上是一种[[Geopolitics|地缘政治]]经济？Moisio 批驳将其单纯视为地缘经济（geoeconomic）现象的常规观点，核心论旨主张当代知识密集型资本主义作为一种“历史偶然的地缘政治星座”，将空间、城市、国家、[[Human Capital Theory|人力资本]]、教育和[[Technological Convergence|技术汇聚]]在一起——因为 [[Knowledge-Based Economy|KBE]] 不仅是市场交易，更是通过政治行动（国家、城市、区域）持续再领土化的[[Relational Space|关系性空间]]过程(p.21)。
 
 
 > [!abstract] 理论框架
@@ -183,7 +185,7 @@ Crouch & Le Galès（2012, p.406）观察到："国家将资源转移到大规�
 
 **3h. [[Geopolitical Subject|地缘政治主体]]：大学作为关键生产场所**
 
-论证的最后一层涉及主体生产。Harvey（1978, p.121）指出，资本积累体制的巩固涉及"将人们——包括经济和政治行动者——的行为带入某种将保持积累体制运转的配置"。在 KBE 化中，高等教育空间被用于塑造"新的'[[Creativity|创造性]]'资本主义集体主体"(p.29)。
+论证的最后一层涉及主体生产。Harvey（1978, p.121）指出，资本积累体制的巩固涉及"将人们——包括经济和政治行动者——的行为带入某种将保持积累体制运转的配置"。在 KBE 化中，高等[[Educational Space|教育空间]]被用于塑造"新的'[[Creativity|创造性]]'资本主义集体主体"(p.29)。
 
 Moisio 引用 Hardt & Negri（2000, p.xiii）论证知识密集型资本主义不仅需要"具有某些技能的人"，还需要"交际性、合作性和情感性劳动"——因此需要特定的主体性。由此提出 [[Geopolitical Subject]] 概念：一组被政治权力装备上特定理想技能、行为、取向和"空间心态"的人形集合，可以在全球竞争时代被调动服务于财富和竞争领土的生产(pp.29–30)。
 

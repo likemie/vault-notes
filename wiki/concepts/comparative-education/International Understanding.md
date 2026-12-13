@@ -1,0 +1,91 @@
+---
+title: International Understanding
+aliases:
+  - 国际理解
+  - 促进国际理解
+summary: "20 世纪战后国际教育与国际文凭创立初期的核心规范概念，融合自由人文主义与世界主义愿景；在民族国家主权制约与全球化变迁中经历从战略模糊、结合国家认同到被世界公民与去政治化国际情怀取代的语义演变。"
+type: concept
+domain: "comparative-education"
+related_count: 20
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
+tags:
+  - theme/international-education
+  - theme/curriculum
+  - theme/global-governance
+  - region/global
+related_concepts:
+  - "[[International Education]]"
+  - "[[International Baccalaureate]]"
+  - "[[Cosmopolitanism]]"
+  - "[[International-mindedness]]"
+  - "[[Discourse]]"
+  - "[[Global Citizenship]]"
+  - "[[Nationalism]]"
+  - "[[STEM Education]]"
+  - "[[Country Ownership]]"
+  - "[[Competitiveness]]"
+  - "[[Transnational Education]]"
+  - "[[Document]]"
+related_theories: []
+related_methods:
+  - "[[Discourse Analysis]]"
+related_instruments: []
+related_persons:
+  - "[[Alec Peterson]]"
+  - "[[Roger Peel]]"
+related_facts:
+  - "[[CORE Education]]"
+  - "[[National Education]]"
+  - "[[UNESCO]]"
+  - "[[International Baccalaureate North America]]"
+related_arguments:
+  - "[[Argument_Wu_2022_SFE]]"
+confidence: medium
+status: active
+created: 2026-12-13
+updated: 2026-12-13
+---
+
+---
+
+> [!def] International Understanding
+> 国际理解（International Understanding）是 20 世纪[[International Education|国际教育]]运动及[[International Baccalaureate|国际文凭]]（International Baccalaureate，IB）创立初期的[[CORE Education|核心教育]]理念，融合自由人文主义理想与[[Cosmopolitanism|世界主义]]愿景，旨在通过跨国课程与人文学科训练消解民族偏见、增进不同国家与文化群体间的理解与和平共处。在进入民族国家教育体系的过程中，该概念长期处于跨国理想与国家主权约束之间的张力之中，并在 21 世纪逐渐被更加聚焦学习者品质的[[International-mindedness|国际情怀]]（International-mindedness）所取代。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022, pp. 66–71)]]
+
+> [!concept-lens|notitle] 概念透镜
+> - **含义** 以跨文化尊重与国际合作为目标的教育价值取向，早期依托历史、外语与社会科等学科间接培育，而非直接灌输政治教条。
+> - **用途** 揭示国际教育组织如何在民族国家主导[[National Education|国民教育]]的制度格局下，通过[[Discourse|话语]]调适与去敏感化策略平衡跨国使命与本土政治合法性。
+> - **边界** 概念内涵偏重跨国关系与国家间理解；当全球化削弱国家边界并凸显国内多元文化差异后，其分析与动员力逐渐让位于“跨文化理解”、“[[Global Citizenship|全球公民]]”与“[[International-mindedness|国际情怀]]”。
+
+> [!boundary]- 概念边界
+> - 区别于 **[[International-mindedness|国际情怀]]（International-mindedness）** — 国际理解保留了国际主义与跨国和平的规范意涵，易被[[Nationalism|民族主义]]者视为对国家主权的潜在挑战；2000 年后兴起的国际情怀则将理念锚定在十项学习者品质与多语言、跨文化理解、参与全球事务等可操作能力上，呈现出明显的去政治化与非历史倾向。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022, p. 70)]]
+> - 区别于 **[[Global Citizenship|全球公民]]（Global Citizenship）** — 国际理解侧重认知层面的跨国理解与历史外语素养；全球公民（尤其是 21 世纪的“参与与行动”维度）更强调全球相互依存、基本人权与跨越差异的行动责任，核心学科重心亦转向科学、技术、工程和数学（[[STEM Education|STEM]]）与商科。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022, pp. 70–71)]]
+
+---
+
+> [!contrast-table|notitle] 国际教育核心使命概念的历时对比
+> | 维度 | 国际理解（1960s–1980s） | 世界公民（1990s） | 国际情怀（2000s 至今） |
+> |---|---|---|---|
+> | **时代语境** | 冷战格局与西方国际主义结盟 | 后冷战时期全球经济一体化 | 9·11 后新保守主义与全球人才竞争 |
+> | **核心关注** | 国家间相互理解、尊重差异 | 跨国流动性、人类多元性与全球治理 | 学习者个人品质、全球胜任力 |
+> | **与国家认同的关系** | 保持战略模糊，强调先巩固本国认同 | [[Country Ownership\|国家自主性]]弱化，强调跨界认同 | 淡化政治主权冲突，服务国家教育[[Competitiveness\|竞争力]] |
+> | **依托核心学科** | 历史、外语、社会科 | 跨文化课程与社会研究 | STEM 与商科比重上升 |
+
+---
+
+> [!dev-timeline] 概念演变
+> - **1960s–1970s — 战略模糊与务实项目定位** 国际文凭组织（IBO）将“国际理解”写入官方使命，但在早期年报中保持抽象而不具体界定公民身份形式；首任总干事亚历克斯·皮特森（[[Alec Peterson]]）明确将 IB 定位为扎根现实的课程与考试实验，以区别于[[UNESCO|联合国教科文组织]]的哲学式理想主义，从而规避意识形态争议。[[Argument_Wu_2022_SFE|(Peterson, 1977, pp. 55–57；转引自伍绍杨等, 2022, pp. 67–68)]]
+> - **1980s — 向国家认同退让与市场扩张妥协** 随着 [[International Baccalaureate North America|IBNA]] 推动北美公立学校迅速扩张，实用标准成为核心吸引力，IBO 在 1982 年重申国际理解地位的同时，IBNA 亦坦承项目并非专为国际理解而设计；总干事[[Roger Peel|罗杰·皮尔]]进一步提出国际理解始于对本国文化的认同，将国际主义与爱国主义并置为官方话语。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022, pp. 68–69)]]
+> - **1990s — 语义空乏与术语替代** 冷战结束后物理距离缩小而国家内部文化差异凸显，“国际理解”趋于空乏；IB 逐步采用“跨文化理解”与“世界公民”替代之，将国际性重构为适应全球化世界的能力与职业竞争力商品。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022, pp. 69–70)]]
+> - **2000s 至今 — 让位于去政治化的“国际情怀”** 9·11 事件后新保守主义抬头，IBO 转向使用[[International-mindedness|国际情怀]]等多元术语，将抽象的国际主义理想转化为十项具体学习者品质，使其顺畅融入美、英、日、澳等国的国家教育竞争力战略。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022, pp. 70–71)]]
+
+---
+
+> [!concept-proposition] 命题一｜[[Transnational Education|跨国教育]]理念进入民族国家体系时需经由去政治化与本土认同调适
+> **主权约束下的话语策略** 在国民教育由民族国家主导的格局下，直接宣扬超越国家的国际理解容易引发破坏公民忠诚的质疑。跨国课程机构因此倾向于采取“战略模糊”，或将国际理解重新界定为强化本国身份后的他者尊重，在确保政治可接受性的前提下换取制度落地空间。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022, pp. 67–69)]]
+
+---
+
+> [!evidence-grid-a] 相关研究索引
+> - [[Argument_Wu_2022_SFE|伍绍杨等 (2022)]] — 通过历史[[Document|文献]]与[[Discourse Analysis|话语分析]]，系统追踪“国际理解”自 1968 年以来如何应对国家认同张力并演变为“世界公民”与“国际情怀”（pp. 66–71）。

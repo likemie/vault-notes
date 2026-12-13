@@ -11,7 +11,7 @@ subtype: policy
 region: singapore
 fact_region: "singapore"
 fact_kind: "policy"
-fact_related_count: 7
+fact_related_count: 8
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#dbeafe"
@@ -24,6 +24,7 @@ tags:
   - theme/market-benchmarking
   - region/singapore
 related_concepts:
+  - "[[Brain Drain]]"
   - "[[Competitiveness]]"
   - "[[The Sublime]]"
   - "[[Asceticism]]"
@@ -37,7 +38,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-10-08
-updated: 2026-11-19
+updated: 2026-12-13
 ---
 
 ---
@@ -45,7 +46,7 @@ updated: 2026-11-19
 > [!policy-context] 政策背景
 > - **发布时间 / 发布主体** 1994 年 10 月至 11 月由新加坡政府向国会提交《竞争性薪酬确保廉洁高效政府》（*Competitive Salaries for Competent & Honest Government: Benchmarks for Ministers & Senior Public Officers*）白皮书，经议会充分辩论后正式确立。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch16|(Karp & Zamiska, 2025, p. 182)]]
 > - **适用地区 / 对象** 覆盖新加坡内阁部长、法官、高级政务官员以及高级文官行政服务序列（Administrative Service）。
-> - **问题背景** 伴随 1980–1990 年代新加坡金融、法律与高科技制造业的迅猛扩张，私营部门高管薪酬大幅飙升；公共部门面临顶尖专业人才流失加剧与潜在贪腐风险上升的治理挑战。
+> - **问题背景** 伴随 1980–1990 年代新加坡金融、法律与高科技制造业的迅猛扩张，私营部门高管薪酬大幅飙升；公共部门面临顶尖专业[[Brain Drain|人才流失]]加剧与潜在贪腐风险上升的治理挑战。
 > - **制度位置** 将以往零散的薪酬调整升级为制度化、透明化且与私营市场顶尖行业收入对标的法定公式，奠定新加坡现代文官制度的基石。
 
 ---

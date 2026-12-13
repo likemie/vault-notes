@@ -36,23 +36,23 @@ related_methods: []
 related_instruments: []
 related_persons:
   - "[[Tim Cain]]"
-  - "[[Jack Douglas]]"
   - "[[Gabriel Heller Sahlgren]]"
   - "[[Julian Le Grand]]"
 related_facts:
+  - "[[Independent Schools Initiative]]"
   - "[[Education Reform Act 1988]]"
 related_arguments:
   - "[[Argument_Sahlgren_2015_CPS]]"
 confidence: high
 status: completed
 created: 2026-11-06
-updated: 2026-11-11
+updated: 2026-12-13
 ---
 
 ---
 
 > [!claim] 核心定位
-> 政策研究中心（Centre for Policy Studies, [[Creative Problem Solving|CPS]]）是英国最具政治影响力的独立自由市场智库之一，以重塑战后英国政治经济共识、推广货币主义与供给侧改革为宗旨，长期为保守党政府提供私有化、[[School Vouchers|教育券]]、自主学校与公立教育外部问责等关键政策蓝图。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, pp. 1–3)]]
+> 政策研究中心（Centre for Policy Studies, [[Creative Problem Solving|CPS]]）是英国最具政治影响力的独立自由市场智库之一，以重塑战后英国政治经济共识、推广货币主义与供给侧改革为宗旨，长期为保守党政府提供私有化、[[School Vouchers|教育券]]、[[Independent Schools Initiative|自主学校]]与公立教育外部问责等关键政策蓝图。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, pp. 1–3)]]
 
 > [!org-context] 机构背景
 > - **成立时间 / 创设背景** 1974 年英国保守党大选失利后，基思·约瑟夫（Keith Joseph）、玛格丽特·撒切尔（Margaret Thatcher）与阿尔弗雷德·舍曼（Alfred Sherman）共同创立该机构，旨在从根本上清算战后主导英国的[[Tim Cain|凯恩]]斯主义与混合经济妥协路线。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, pp. 2–3)]]
@@ -75,7 +75,7 @@ updated: 2026-11-11
 >   直接主导了英国公用事业大规模私有化方案与住房委员会改革，在教育领域大力推动打破地方教育当局垄断，参与促成《[[Education Reform Act 1988|1988年教育改革法]]》（Education Reform Act 1988）中全国课程与学校直接拨款机制的设立。
 >
 >   - **1988** 政策倡议深度渗入英国教育市场化立法。
->   - **1990** 成立查尔斯·[[Jack Douglas|道格拉斯]]-霍姆纪念信托基金（Charles Douglas-Home Memorial Trust），表彰捍卫民主自由价值的研究专著。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, p. 3)]]
+>   - **1990** 成立查尔斯·道格拉斯-霍姆纪念信托基金（Charles Douglas-Home Memorial Trust），表彰捍卫民主自由价值的研究专著。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, p. 3)]]
 >
 > - **2010–至今** **公共服务外包与全球教育治理实证争鸣**
 >

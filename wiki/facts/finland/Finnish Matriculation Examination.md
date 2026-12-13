@@ -13,7 +13,7 @@ subtype: policy
 region: finland
 fact_region: "finland"
 fact_kind: "policy"
-fact_related_count: 11
+fact_related_count: 12
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dbeafe"
@@ -37,6 +37,7 @@ related_persons:
   - "[[Pasi Sahlberg]]"
   - "[[Gabriel Heller Sahlgren]]"
 related_facts:
+  - "[[Gymnasium]]"
   - "[[Gesamtschule]]"
   - "[[Centralized Textbook Approval System in Finland]]"
   - "[[Comprehensive School Reform in Finland]]"
@@ -46,14 +47,14 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-11-08
-updated: 2026-11-21
+updated: 2026-12-13
 ---
 
 ---
 
 > [!policy-context] 政策背景
 > - **发布时间 / 实施主体** 始创于 1852 年（沙皇俄国治下的芬兰大公国时期），由直属于芬兰教育文化部的独立法定机构“芬兰国家大学入学统考委员会”（Ylioppilastutkintolautakunta）统一领导、命题与阅卷。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, pp. 11, 18)]]
-> - **适用地区 / 对象** 全芬兰普通高级中学（Lukio）三年级毕业生，以及希望获取高等教育入学资格的社会自修考生。
+> - **适用地区 / 对象** 全芬兰普通[[Gymnasium|高级中学]]（Lukio）三年级毕业生，以及希望获取高等教育入学资格的社会自修考生。
 > - **问题背景** 19 世纪中叶帝国亚历山大大学（现赫尔辛基大学）设立入学筛选门槛，后演化为全国高中教育结业与学术水准鉴定的国家统一标准；进入现代大众高等教育普及期后，该统考承担了配置优质公立大学名额的核心功能。
 > - **制度位置** 芬兰基础教育（Peruskoulu，1–9 年级）全面废除国家统考与外部督学视导后，该考试成为芬兰普通教育全学段中**唯一保留的全国性高利害外部标准化测试**。
 

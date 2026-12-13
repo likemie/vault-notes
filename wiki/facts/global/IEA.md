@@ -9,7 +9,7 @@ subtype: organization
 region: global
 fact_region: "global"
 fact_kind: "organization"
-fact_related_count: 54
+fact_related_count: 56
 fact_related_level: 5
 fact_related_stars: "💎⭐⭐"
 fact_related_color: "#fecdd3"
@@ -43,6 +43,7 @@ related_concepts:
   - "[[Empiricism]]"
   - "[[Construct]]"
   - "[[Discourse]]"
+  - "[[Regression to the Mean]]"
   - "[[Navigation Metaphor in Comparative Education]]"
   - "[[Policy Borrowing]]"
 related_theories:
@@ -54,6 +55,7 @@ related_methods:
   - "[[Sampling Frame]]"
   - "[[Trend Study]]"
   - "[[Causal Modeling]]"
+  - "[[Case Study]]"
 related_instruments: []
 related_persons:
   - "[[Torsten Husén]]"
@@ -87,7 +89,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-09-08
-updated: 2026-11-20
+updated: 2026-12-13
 ---
 
 ---
@@ -196,7 +198,7 @@ updated: 2026-11-20
 > > - **生活能力素养测量（OECD 路径）** 主张摆脱课程大纲束缚，测验学生在成人生活情境中迁移知识的一般能力；然而实证研究表明二者在国家层面测量的是同一认知[[Construct|构念]]。[[Argument_Zhao_2020_JEC|(Zhao, 2020)]]
 >
 > > [!axis] 跨国量化实证 vs 深嵌历史制度文脉的多案例比较
-> > 围绕以 IEA 为代表的跨国标准化测验与深植欧洲历史语境的质性多案例研究路径的学科取向之争。
+> > 围绕以 IEA 为代表的跨国标准化测验与深植欧洲历史语境的质性多[[Case Study|案例研究]]路径的学科取向之争。
 > >
 > > - **跨国实证量化立场（IEA / 胡森等）** 坚持通过跨国大规模量化测验与多元统计控制排除环境干扰，寻找具有普遍解释力的教育产出法则。
 > > - **深层文脉质性立场（Silova 分析）** 指出以 IEA 和后续 PISA/TIMSS 为代表的去情境化测评割裂了学校制度与地方历史文化的深层共生关系；主张回归深嵌具体欧洲社会制度演进脉络的质性多案例比较。[[Argument_Silova_2009_EE|(Silova, 2009, pp. 20, 28–29)]]
@@ -215,7 +217,7 @@ updated: 2026-11-20
 > | [[Social Science as Legitimation Alibi]] | Concept | IEA 生产的量化排位硬数据长期被各国政客借用为推行预定政策的政治合法化借口。 |
 > | [[Positivism]] | Concept | IEA 依托实证主义哲学，假定跨文化认知能力可通过标准化工具客观度量。 |
 > | [[Variable]] | Concept | IEA 跨国数据为诺亚与埃克斯坦推行“以变量替代系统”纲领提供了关键经验载体。 |
-> | [[Multiple Regression]] | Method | IEA 大规模数据库结合多元统计回归，成为战后实证假说检验的标准分析技术。 |
+> | [[Multiple Regression]] | Method | IEA 大规模数据库结合多元[[Regression to the Mean\|统计回归]]，成为战后实证假说检验的标准分析技术。 |
 > | [[Harold Noah]] | Person | 哥大学派领袖，依托 IEA 跨国测评数据倡导以变量替代系统国名并展开回归建模。 |
 > | [[Max Eckstein]] | Person | 深度参与 IEA 跨国项目与中等教育成就评价，推动跨国经验比较实证规程的建立。 |
 > | [[A Nation at Risk 1983]] | Fact | 早期 IEA 测验中美国学生数学成绩落后的外部评估直接催生了该危急报告。 |

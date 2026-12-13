@@ -6,9 +6,9 @@ aliases:
 summary: "围绕知识生产、流动、控制和利用展开的地缘政治竞争形态，用于分析高等教育、科研和技术如何成为国际权力关系的一部分。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 95
-related_level: 9
-related_stars: "💎💎💎"
+related_count: 100
+related_level: 10
+related_stars: "💎💎💎⭐"
 related_color: "#ddd6fe"
 tags:
   - geopolitics-of-knowledge
@@ -29,6 +29,8 @@ related_concepts:
   - "[[Knowledge Transfer]]"
   - "[[Knowledge Exchange]]"
   - "[[National Competitive Advantage]]"
+  - "[[Deglobalization]]"
+  - "[[Educational Space]]"
   - "[[Soft Power]]"
   - "[[Multiplicity]]"
   - "[[Neoliberalism]]"
@@ -56,12 +58,14 @@ related_concepts:
   - "[[Global Education Industry]]"
   - "[[Spatial Sortings]]"
   - "[[Geopolitics of Higher Education]]"
+  - "[[Opportunity Structure]]"
   - "[[Developmentalism]]"
   - "[[Global Universities Rankings]]"
   - "[[Halo Effect]]"
   - "[[Economic Patriotism]]"
   - "[[Research Problem]]"
   - "[[Innovation Hub]]"
+  - "[[International Understanding]]"
   - "[[Internationalization of Higher Education]]"
   - "[[Public Value]]"
   - "[[Endogenous Privatisation]]"
@@ -85,6 +89,7 @@ related_theories:
   - "[[Governmentality]]"
   - "[[Governing at a Distance]]"
   - "[[Hegemony]]"
+  - "[[Institutional Logics]]"
   - "[[Decolonial Geopolitics of Knowledge]]"
   - "[[Path Dependence]]"
 related_methods:
@@ -120,7 +125,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: '2026-05-07'
-updated: 2026-11-19
+updated: 2026-12-13
 ---
 
 ---
@@ -158,7 +163,7 @@ updated: 2026-11-19
 > - **2018** [[Sami Moisio]] 提出[[Knowledge-Based Economization\|知识经济化]]概念，整合 Harvey 的[[Fixity-Motion Tension\|固着-流动张力]]与 Porter 的[[National Competitive Advantage\|国家竞争优势]]，将批判地缘政治学与全球经济过程相链接
 > - **2022a** [[Argument_Parreira do Amaral_2022_geopolitics-knowledge\|Parreira do Amaral（2022）]]将两条脉络综合为"新知识地缘政治"[[Analytic Framework\|分析框架]]，以 [[Horizon 2020 SSH Integration\|Horizon 2020 SSH]] 整合为[[Epistemology\|认识论]]治理的典型案例
 > - **2022b** [[Argument_Thompson_2022_Promising_Student\|Thompson et al.（2022）]]将 GPK 延伸至数字教学治理微观层面；[[Argument_Zelinka_2022_SCD_subjectivity\|Zelinka（2022）]]将（新）GPK 概念化为全球[[Governmentality\|治理术]]技术，揭示[[Governing at a Distance\|远距治理]]的三重机制
-> - **2025** [[Argument_Marginson_2025_ECNUROE\|Marginson（2025）]]基于 Massey [[Relational Space\|关系性空间]]理论，将 1990–2015 与 2015 至今界定为 GPK 的两个历史阶段，理论化西方部分去全球化与中美脱钩
+> - **2025** [[Argument_Marginson_2025_ECNUROE\|Marginson（2025）]]基于 Massey [[Relational Space\|关系性空间]]理论，将 1990–2015 与 2015 至今界定为 GPK 的两个历史阶段，理论化西方部分[[Deglobalization|去全球化]]与中美脱钩
 
 ---
 
@@ -167,7 +172,7 @@ updated: 2026-11-19
 [[Argument_Marginson_2025_ECNUROE|Marginson (2025)]]将当代高等教育 GPK 的历史演变分为两个主要阶段（[[Argument_Marginson_2025_ECNUROE|Marginson, 2025, pp. 15–32]]）：
 
 > [!phase] 第一阶段（1990–2015）：美国主导的霸权式全球化
-> 苏联解体后，美国以军事优势为后盾推行变革性的政治-经济-[[Hegemony\|文化霸权]]。英语大学在构建和殖民扩展中的全球高等教育空间中运作自如：在东亚/东南亚植入分校、建立合作联盟、吸引国际学生和博士人才。但在此表面的英美同质化之下，新加坡、中国、韩国、法国、北欧国家等也在采取全球性举措（[[Argument_Marginson_2025_ECNUROE\|Marginson, 2025, pp. 15–17]]）。
+> 苏联解体后，美国以军事优势为后盾推行变革性的政治-经济-[[Hegemony\|文化霸权]]。英语大学在构建和殖民扩展中的全球高等[[Educational Space|教育空间]]中运作自如：在东亚/东南亚植入分校、建立合作联盟、吸引国际学生和博士人才。但在此表面的英美同质化之下，新加坡、中国、韩国、法国、北欧国家等也在采取全球性举措（[[Argument_Marginson_2025_ECNUROE\|Marginson, 2025, pp. 15–17]]）。
 
 
 各国发展出不同的国家-全球协同（national/global synergy）模式（[[Argument_Marginson_2025_ECNUROE|Marginson, 2025, pp. 17–20]]）：
@@ -182,7 +187,7 @@ updated: 2026-11-19
 > - **中国**
 >   以不断增长的政府投资为支撑，侧重国内能力建设而非全球扩张。国家尺度和全球尺度活动相互强化，形成循环效应
 
-> [!phase] 第二阶段（2015 至今）：西方的部分去全球化与中美脱钩
+> [!phase] 第二阶段（2015 至今）：西方的部分[[Deglobalization|去全球化]]与中美脱钩
 > 不均衡但广泛的西方对跨境连接的反弹，由双重因素触发：（a）长期殖民秩序的侵蚀和全球[[Multiplicity\|多重性]]的增长——包括中国和全球南方大部分地区的崛起；（b）欧美人口的[[Neoliberalism|新自由主义]]贫困化催生了民粹政治。规范国际主义和[[Cosmopolitanism|世界主义]]让位于单一国家认同论、多边主义削弱、本土主义反移民（包括跨境[[Student Mobility|学生流动]]），以及美国推动的中美在政治经济-技术-科学-大学领域关系的部分破裂（[[Argument_Marginson_2025_ECNUROE\|Marginson, 2025, pp. 22–23]]）。
 >
 > 这一阶段证实了 Massey 的核心洞见：试图通过[[Discourse|话语]]或强力"固定"空间的策略最终都"逃避了空间的挑战——即空间作为多重性"（[[Argument_Marginson_2025_ECNUROE\|Marginson, 2025, p. 6]]）。英美全球化最终无法维持其同质化控制——"每个空间最终都会部分地从那些使用它的人手中逃脱"（Lefebvre, 1991, p. 26, cited in [[Argument_Marginson_2025_ECNUROE\|Marginson, 2025, p. 12]]）。
@@ -222,7 +227,7 @@ updated: 2026-11-19
 > [[Argument_Partaken_2022_Springer\|Partaken（2022）]]批评后殖民 GPK 传统过度聚焦**知识生产**（谁生产、以何种视角、为谁的利益），而忽视了知识一旦被生产后进入的动态过程——**[[Knowledge Transfer\|知识转移]]** 挪用、传授、窃取、审查、监视和破坏。当前国际关系默认以自上而下模态运作——从强制转移、间谍、监视、审查到破坏，这些动态构成了当代 GPK 竞争的实际主战场（[[Argument_Partaken_2022_Springer\|Partaken, 2022, pp.74–75, 84]]）。详见 [[Knowledge Transfer#核心要素]]。
 
 > [!line-b] 叙事知识衰退与认识论选择
-> Lyotard（1979/1984）区分的叙事知识（narrative knowledge）在全球 GPK 中处于急剧衰退——具有商业价值的科学知识得到国家和产业的有力赞助，叙事知识（人文社科的意义建构和伦理判断功能）被系统性边缘化（[[Argument_Partaken_2022_Springer\|Partaken, 2022, pp.74–75]]）。这与认识论治理的制度逻辑相互强化：不具商业价值的知识不仅得不到赞助，还被制度设计排除出"合理知识"的范畴（[[Argument_Parreira do Amaral_2022_geopolitics-knowledge\|Parreira do Amaral, 2022, pp.39–49]]）。详见 [[Narrative Knowledge]]。
+> Lyotard（1979/1984）区分的叙事知识（narrative knowledge）在全球 GPK 中处于急剧衰退——具有商业价值的科学知识得到国家和产业的有力赞助，叙事知识（人文社科的意义建构和伦理判断功能）被系统性边缘化（[[Argument_Partaken_2022_Springer\|Partaken, 2022, pp.74–75]]）。这与认识论治理的[[Institutional Logics|制度逻辑]]相互强化：不具商业价值的知识不仅得不到赞助，还被制度设计排除出"合理知识"的范畴（[[Argument_Parreira do Amaral_2022_geopolitics-knowledge\|Parreira do Amaral, 2022, pp.39–49]]）。详见 [[Narrative Knowledge]]。
 
 ---
 
@@ -247,7 +252,7 @@ updated: 2026-11-19
 >
 > 两条脉络并非前后替代——从不同学术起点出发，分别抵达"地缘政治与知识的关系"这一共同问题域。[[Argument_Parreira do Amaral_2022_geopolitics-knowledge\|Parreira do Amaral（2022）]]将两者整合为"新知识地缘政治"[[Analytic Framework\|分析框架]]，主张批判地缘政治学提供空间配置和话语建构的分析工具，去殖民传统则将注意力引向认识论本身的政治性（[[Argument_Parreira do Amaral_2022_geopolitics-knowledge\|Parreira do Amaral, 2022, pp.39–40]]）。
 
-[[Argument_Marginson_2025_ECNUROE|Marginson（2025）]]补充了一个关键分析维度：[[Geopolitics of Higher Education|高等教育地缘政治]]关系同时包含合作与竞争、水平性与等级性，在科学领域比国家间政治经济和军事关系更具合作性，尽管在结构上可能更加等级化（[[Argument_Marginson_2025_ECNUROE|Marginson, 2025, pp.11–12]]）。Moscovitz and Sabzalieva（2023）进一步提出"尺度-行动者-利益-机会结构"框架（scales, agents, interests and opportunity structures），为 GPK 实证研究提供了[[Operationalization|操作化]]工具，帮助识别特定情境中起作用的多种力量（[[Argument_Marginson_2025_ECNUROE|Marginson, 2025, p.14]]）。
+[[Argument_Marginson_2025_ECNUROE|Marginson（2025）]]补充了一个关键分析维度：[[Geopolitics of Higher Education|高等教育地缘政治]]关系同时包含合作与竞争、水平性与等级性，在科学领域比国家间政治经济和军事关系更具合作性，尽管在结构上可能更加等级化（[[Argument_Marginson_2025_ECNUROE|Marginson, 2025, pp.11–12]]）。Moscovitz and Sabzalieva（2023）进一步提出"尺度-行动者-利益-[[Opportunity Structure|机会结构]]"框架（scales, agents, interests and opportunity structures），为 GPK 实证研究提供了[[Operationalization|操作化]]工具，帮助识别特定情境中起作用的多种力量（[[Argument_Marginson_2025_ECNUROE|Marginson, 2025, p.14]]）。
 
 ---
 
@@ -296,7 +301,7 @@ updated: 2026-11-19
 
 关于"亚洲崛起意味着什么"，存在四种竞争性解读（中国中心论、中美对决论、多文明系统论、西方延续论），但无论接受哪种解读，亚洲崛起对全球高等教育的结构性影响都是不可否认的（[[Argument_Rizvi_2022_Springer|Rizvi, 2022, pp.92–96]]）。
 
-**国际化的理性转移** Rizvi 的核心发现是：国际化的主导话语和理性已从"发展主义"（帮助发展中国家现代化、能力建设、国际理解）转向"市场理性"（收入创造、全球排名、品牌建设、人力资源开发）。高等教育被视为**出口产业**——成功的标准从培养了多少人才转变为招了多少全额付费学生、全球排名上升了多少位([[Argument_Rizvi_2022_Springer|Rizvi, 2022, pp.96–97]])。详见 [[Internationalization of Higher Education|高等教育国际化]] > 概念演变。
+**国际化的理性转移** Rizvi 的核心发现是：国际化的主导话语和理性已从"发展主义"（帮助发展中国家现代化、能力建设、[[International Understanding|国际理解]]）转向"市场理性"（收入创造、全球排名、品牌建设、人力资源开发）。高等教育被视为**出口产业**——成功的标准从培养了多少人才转变为招了多少全额付费学生、全球排名上升了多少位([[Argument_Rizvi_2022_Springer|Rizvi, 2022, pp.96–97]])。详见 [[Internationalization of Higher Education|高等教育国际化]] > 概念演变。
 
 > [!finding-cards] 市场化转型的三重连锁后果
 > 1. **[[Public Value|公共价值]]被"挤出"** 随着国际学生学费成为主要收入来源，"政府不再感到有必要为高等教育机构提供所需的公共资金"（[[Argument_Rizvi_2022_Springer\|Rizvi, 2022, p.97]]）

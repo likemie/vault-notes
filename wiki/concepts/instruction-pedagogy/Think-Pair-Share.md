@@ -7,10 +7,10 @@ aliases:
 summary: "由 Frank Lyman（1981）提出的一种低门槛、短周期的即时合作学习策略，通过独立思考（Think）、同伴配对研讨（Pair）与全班展示（Share）三阶段结构，保障全体学生的课堂等待时间、认知加工深度与口头参与度。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 19
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 21
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - "instruction/pedagogy"
   - "theme/cooperative-learning"
@@ -22,6 +22,7 @@ related_concepts:
   - "[[Active Learning]]"
   - "[[Teacher Questioning]]"
   - "[[Scaffolding]]"
+  - "[[Totally Pedagogised Society]]"
   - "[[Group Investigation]]"
   - "[[Higher-Order Thinking Skills]]"
   - "[[Lecturing]]"
@@ -38,7 +39,8 @@ related_methods:
   - "[[Meta-meta-analysis]]"
   - "[[Meta-analysis]]"
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Robert Slavin]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Gungor_2026_CP]]"
@@ -46,7 +48,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-08-24
-updated: 2026-11-26
+updated: 2026-12-13
 ---
 
 ---
@@ -57,7 +59,7 @@ updated: 2026-11-26
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 通过微型时间结构的强制约束，将传统课堂中仅少数积极分子参与的师生单向问答，转化为全体学生均有独立思考与表达机会的同伴互动结构。
 > - **用途** 提供极低实施门槛的即时互动[[Scaffolding\|脚手架]]，适用于讲授式课堂中的概念检测、认知冲突激发与深层理解促进。
-> - **边界** TPS 属于微型课堂互动技术（Micro-strategy），缺乏大项目探究所需的长期角色分工与复杂互赖机制，通常作为大班教学或综合合作学习模式中的局部嵌入环节。
+> - **边界** [[Totally Pedagogised Society|TPS]] 属于微型课堂互动技术（Micro-strategy），缺乏大项目探究所需的长期角色分工与复杂互赖机制，通常作为大班教学或综合合作学习模式中的局部嵌入环节。
 
 > [!boundary]- 概念边界
 > - 不等于**全班公开提问（Whole-Class Questioning）**——传统提问仅有极少数举手学生能进行口头输出，而 TPS 强制要求 100% 的学生经历独立思考与同伴结对交流。
@@ -94,7 +96,7 @@ updated: 2026-11-26
 > [!concept-proposition] 命题一｜TPS 通过保证充足的思考等待时间与低风险口头排练显著提升深层概念理解
 > **认知排练与心理安全机制** 独立静思提供了深层语义加工的时间窗口，而同伴配对则提供了低风险的观点试错与口头排练机会，有效降低课堂焦虑并激活主动认知。
 
-> [!claim] Lyman, F.; Slavin, R.
+> [!claim] Lyman, F.; [[Robert Slavin|Slavin, R.]]
 > **等待时间与同伴协商驱动认知深化** TPS 突破了传统课堂“提问即回答”的浅层记忆反应模式；强制性的静思时间保证了复杂[[Higher-Order Thinking Skills\|高阶思维]]的发生，同伴间的促进性对话促使学生在向他人解释概念的过程中完成自我知识结构的重组与精细化加工。[[Argument_Gungor_2026_CP\|(Güngör et al., 2026, p. 3)]]
 
 ---
@@ -106,7 +108,7 @@ updated: 2026-11-26
 > **微技术对大班课堂全员参与的普适支撑** 在[[Meta-meta-analysis\|二阶元分析]]所涵盖的综合[[Cooperative Learning\|合作学习]]研究池中，TPS 是一线教师使用频次最高、普及面最广的即时交互技术，为合作学习整体取得学业与思维增益奠定了基础层面的全员参与保障。[[Argument_Gungor_2026_CP\|(Güngör et al., 2026, pp. 3–6)]]
 
 > [!claim] Kremers, T.
-> **三阶合作练兵枢纽与讲授课堂激活设计** 托马斯·克雷默斯（Thomas Kremers）指出，成熟的合作学习需按独学、配对与小组三阶段递进培养能力，其中 TPS 及其各类变式（先独立思考并[[Note-Taking|记笔记]]、再与同伴或团队交流、最后汇报小组结果）构成连接个体责任与配对交流的核心桥梁；在[[Lecturing|讲授式教学]]（Frontalunterricht）中适时嵌入 TPS，还能将合作过程的基础沟通结构转化为激活全体学生思考的工具。[[Argument_Kremers_2014_CooperativeLearning|(Kremers, 2014, pp. 80–81, 88)]]
+> **三阶合作练兵枢纽与讲授课堂激活设计** 托马斯·克雷默斯（Thomas Kremers）指出，成熟的合作学习需按独学、配对与小组三阶段递进培养能力，其中 TPS 及其各类变式（先独立思考并[[Note-Taking|记笔记]]、再与同伴或团队交流、最后汇报小组结果）构成连接个体责任与配对交流的核心桥梁；在讲授式教学（Frontalunterricht）中适时嵌入 TPS，还能将合作过程的基础沟通结构转化为激活全体学生思考的工具。[[Argument_Kremers_2014_CooperativeLearning|(Kremers, 2014, pp. 80–81, 88)]]
 
 ---
 

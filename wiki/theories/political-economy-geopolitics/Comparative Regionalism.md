@@ -8,10 +8,10 @@ aliases:
 summary: "国际关系学与国际政治经济学核心分析范式；主张超越以欧洲联盟为唯一样板的欧洲中心主义与特例论二分陷阱，通过跨地域、多尺度的制度与规范经验比较，系统解释不同区域组织在一体化动力、微观制度架构、主权让渡意愿及本土规范互动中的多样化治理路径。"
 type: theory
 theory_field: "political-economy-geopolitics"
-theory_related_count: 35
-theory_related_level: 3
-theory_related_stars: "💎"
-theory_related_color: "#ede9fe"
+theory_related_count: 44
+theory_related_level: 4
+theory_related_stars: "💎⭐"
+theory_related_color: "#fce7f3"
 tags:
   - theory/comparative-regionalism
   - regional-integration
@@ -24,23 +24,31 @@ related_concepts:
   - "[[Norm Localisation]]"
   - "[[Zone of Discretion]]"
   - "[[Engrenage]]"
+  - "[[Mimesis]]"
   - "[[Paradigm]]"
+  - "[[Networked Regionalism]]"
+  - "[[Network Governance]]"
   - "[[Institutional Mimesis]]"
   - "[[Recontextualization]]"
-  - "[[Networked Regionalism]]"
   - "[[Bologna Process Export Thesis]]"
   - "[[Falsification]]"
   - "[[Habitus]]"
   - "[[Unit of Analysis]]"
   - "[[ASEAN Way]]"
   - "[[Heterogeneity]]"
+  - "[[Bureaucracy]]"
+  - "[[The Strength of Weak Ties]]"
+  - "[[Mutual Learning]]"
+  - "[[Strategic Autonomy]]"
   - "[[Research Question]]"
   - "[[Commensuration]]"
+  - "[[Post-histoire]]"
 related_theories:
   - "[[Wight's Three Traditions of International Theory]]"
   - "[[Historical Institutionalism]]"
   - "[[Institutional Isomorphism]]"
   - "[[Path Dependence]]"
+  - "[[Multi-Level Governance]]"
 related_methods:
   - "[[Analytic Framework]]"
   - "[[Fieldwork]]"
@@ -56,6 +64,7 @@ related_facts:
   - "[[Coreper]]"
   - "[[Committee of Permanent Representatives to ASEAN]]"
   - "[[Bologna Process]]"
+  - "[[CAMPUS Asia]]"
 related_arguments:
   - "[[Argument_Murray_Moxon-Browne_2013_JCMS]]"
   - "[[Argument_Chou_2017_PolSoc]]"
@@ -63,7 +72,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-29
-updated: 2026-11-19
+updated: 2026-12-13
 ---
 
 ---
@@ -88,9 +97,9 @@ updated: 2026-11-19
 > [!dev-timeline] 理论版本与贡献
 > - **2000 年代初 — 新区域主义批判兴起** 学界打破以布鲁塞尔为中心的新功能主义教条，强调非西方区域主义多以非正式网络、主权捍卫与经济外向型合作为主轴。
 > - **2010 — 概念框架系统化** 菲洛梅娜·默里出版《比较区域主义与欧亚关系：导论》，正式确立连接欧洲研究与新区域主义的比较议程。
-> - **2013 — 微观委员会与[[Zone of Discretion|裁量空间]]拓展** 菲洛梅娜·默里与爱德华·莫克森-布朗在《公共市场研究杂志》（*JCMS*）推进微观制度比较，提出“裁量空间”（[[Zone of Discretion]]）与“[[Engrenage|齿轮啮合]]”（[[Engrenage]]）分析视角，揭示微观常设机构模仿与演化的真实机制。[[Argument_Murray_Moxon-Browne_2013_JCMS|(Murray & Moxon-Browne, 2013, pp. 522–535)]]
+> - **2013 — 微观委员会与[[Zone of Discretion|裁量空间]]拓展** 菲洛梅娜·默里与爱德华·莫克森-布朗在《公共市场研究杂志》（*JCMS*）推进微观制度比较，提出“裁量空间”（[[Zone of Discretion]]）与“[[Engrenage|齿轮啮合]]”（[[Engrenage]]）分析视角，揭示微观常设机构[[Mimesis|模仿]]与演化的真实机制。[[Argument_Murray_Moxon-Browne_2013_JCMS|(Murray & Moxon-Browne, 2013, pp. 522–535)]]
 > - **2017 — 政策部门导向转向与反思“扩散偏见”** 周孟娴与宝琳·拉维内（[[Argument_Chou_2017_PolSoc|Chou & Ravinet, 2017]]）推进比较区域主义方法论反思，针对学界普遍存在的“欧洲中心扩散偏见”与以组织为尺度的“阶梯幻觉”，提出“以政策部门为基准”（Policy Sector-based Approach）的比较[[Paradigm|范式]]；主张将具体的政策领域发展作为首要比较单位，并通过开展对扩散盲审（diffusion-blind）的扎根[[Fieldwork|田野研究]]，揭示相似性表象下的内生动力与[[Norm Localisation|规范本土化]]机制。[[Argument_Chou_2017_PolSoc|(Chou & Ravinet, 2017, pp. 147, 155–157)]]
-> - **2017 — 网络化区域主义与次区域高等教育治理比较** 邓氏清（Thi Thanh Dang）将比较区域主义与新区域主义方法（NRA）引入东亚与东南亚高等教育合作分析，对比欧洲刚性制度一体化与东亚依托弱连接的柔性网络治理模式，揭示高等教育部门从单纯经贸依附转向主动建构区域身份认同与地缘战略再定位的治理路径。[[Argument_Dang_2017_ORE|(Dang, 2017, pp. 11–13)]]
+> - **2017 — [[Networked Regionalism|网络化区域主义]]与次区域高等教育治理比较** 邓氏清（Thi Thanh Dang）将比较区域主义与新区域主义方法（NRA）引入东亚与东南亚高等教育合作分析，对比欧洲刚性制度一体化与东亚依托弱连接的柔性[[Network Governance|网络治理]]模式，揭示高等教育部门从单纯经贸依附转向主动建构区域身份认同与地缘战略再定位的治理路径。[[Argument_Dang_2017_ORE|(Dang, 2017, pp. 11–13)]]
 
 ---
 
@@ -121,16 +130,16 @@ updated: 2026-11-19
 >
 
 > [!theory-proposition] 命题三｜跨区域比较应当立足政策部门[[Unit of Analysis|分析单元]]并警惕欧洲中心扩散偏见
-> 周孟娴与宝琳·拉维内指出，传统比较区域主义过分执着于宏观宪制结构或组织历史，往往将欧洲联盟设定为参照尺度，从而将非西方区域判定为一体化欠发达；该命题主张将具体政策部门（如高等教育）确立为基本比较单元，聚焦观念在多层治理网络中的转译与竞争，通过对扩散盲审（diffusion-blind）的实地田野调查破解“表面相似即是扩散”的假性因果。[[Argument_Chou_2017_PolSoc|(Chou & Ravinet, 2017, pp. 147, 155–157)]]
+> 周孟娴与宝琳·拉维内指出，传统比较区域主义过分执着于宏观宪制结构或组织历史，往往将欧洲联盟设定为参照尺度，从而将非西方区域判定为一体化欠发达；该命题主张将具体政策部门（如高等教育）确立为基本比较单元，聚焦观念在[[Multi-Level Governance|多层治理]]网络中的转译与竞争，通过对扩散盲审（diffusion-blind）的实地田野调查破解“表面相似即是扩散”的假性因果。[[Argument_Chou_2017_PolSoc|(Chou & Ravinet, 2017, pp. 147, 155–157)]]
 
 > [!example|notitle]
 > 欧洲高等教育演化出[[Bologna Process|博洛尼亚进程]]主导的全域趋同旗舰模式，东南亚则依托[[ASEAN Way|东盟方式]]发展出名校结网与部委协调并立的竞逐模式；两地在高教领域的[[Heterogeneity|异质性]]充分印证了以政策部门为单位深入微观观念转译的必要性，推翻了单向模仿的制度同形预设。
 
-> [!theory-proposition] 命题四｜区域一体化模式呈现多样性，东亚柔性网络化治理展现出区别于欧洲超国家科层制的替代路径
-> 基于比较区域主义与新区域主义方法（NRA），区域一体化并不存在向布鲁塞尔式超国家中央集权演进的唯一步径。在东亚与东南亚高等教育区域合作中，区域治理超越了单纯的自由贸易或经济依附，依托“东盟方式”（ASEAN Way）的协商共识、弱连接（Weak Ties）与跨国大学网络，以常态化社会化与互学互鉴替代了自上而下的垂直科层指令链，使中小国家能够在不让渡主权前提下实现区域协调与地缘战略自主。[[Argument_Dang_2017_ORE|(Dang, 2017, pp. 11–13)]]
+> [!theory-proposition] 命题四｜区域一体化模式呈现多样性，东亚柔性网络化治理展现出区别于欧洲超国家[[Bureaucracy|科层制]]的替代路径
+> 基于比较区域主义与新区域主义方法（NRA），区域一体化并不存在向布鲁塞尔式超国家中央集权演进的唯一步径。在东亚与东南亚高等教育区域合作中，区域治理超越了单纯的自由贸易或经济依附，依托“东盟方式”（ASEAN Way）的协商共识、弱连接（[[The Strength of Weak Ties|Weak Ties]]）与跨国大学网络，以常态化社会化与[[Mutual Learning|互学互鉴]]替代了自上而下的垂直科层指令链，使中小国家能够在不让渡主权前提下实现区域协调与地缘[[Strategic Autonomy|战略自主]]。[[Argument_Dang_2017_ORE|(Dang, 2017, pp. 11–13)]]
 
 > [!example|notitle]
-> 东亚高教次区域通过“东盟+3”与“亚洲校园”（CAMPUS Asia）框架建立跨国流动与学分互认网络，其治理依托各教育部委、大学财团与认证机构之间的多中心协商，在缺乏常设超国家官僚总署的情境下印证了非正式网络化治理在异质性多元区域中的可行性。
+> 东亚高教次区域通过“东盟+3”与“[[CAMPUS Asia|亚洲校园]]”（CAMPUS Asia）框架建立跨国流动与学分互认网络，其治理依托各教育部委、大学财团与认证机构之间的多中心协商，在缺乏常设超国家官僚总署的情境下印证了非正式网络化治理在异质性多元区域中的可行性。
 
 ---
 
@@ -177,7 +186,7 @@ updated: 2026-11-19
 > [!debates] 学术争议
 >
 > > [!axis] 欧洲经验的可[[Commensuration|通约]]性 vs 区域发展的独特不可替代性
-> > 争论欧洲联盟模式究竟是全球区域一体化可供参照的中层知识库，还是完全由特定冷战与战后历史条件塑造的独一无二标本。
+> > 争论欧洲联盟模式究竟是全球区域一体化可供参照的中层知识库，还是完全由特定冷战与战[[Post-histoire|后历史]]条件塑造的独一无二标本。
 > >
 > > - **普适参照论者** 认为欧盟提供了丰富的规制工具、多层治理概念与微观技术模板，对非欧洲组织具有不可忽视的借鉴价值。[[Argument_Murray_Moxon-Browne_2013_JCMS|(Murray & Moxon-Browne, 2013, p. 525)]]
 > > - **批判特例论者** 强调各区域历史创伤、国家建构阶段与地缘环境迥异，以欧盟为蓝本往往陷入“一体化势利”或引发严重的治理排异。[[Argument_Murray_Moxon-Browne_2013_JCMS|(Murray & Moxon-Browne, 2013, p. 524)]]

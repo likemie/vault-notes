@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 10
+person_related_count: 11
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
@@ -26,6 +26,7 @@ related_concepts:
   - "[[International Schools]]"
   - "[[International Education]]"
   - "[[International Baccalaureate]]"
+  - "[[International Understanding]]"
   - "[[Document]]"
 related_persons:
   - "[[Desmond Hoare]]"
@@ -39,7 +40,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-08-24
-updated: 2026-10-30
+updated: 2026-12-13
 ---
 
 ---
@@ -110,7 +111,7 @@ updated: 2026-10-30
 ---
 
 > [!person-network] 关键关系
-> - **教育思想前驱** [[Kurt Hahn]] — 提供通过共同生活、服务与探险促进国际理解的教育愿景。
+> - **教育思想前驱** [[Kurt Hahn]] — 提供通过共同生活、服务与探险[[International Understanding|促进国际理解]]的教育愿景。
 > - **学校实践者** [[Desmond Hoare]] — 参与德国、加拿大、新加坡和意大利项目，并把大西洋学院经验带入扩展。
 > - **[[International Education|国际教育]]合作者** [[Alec Peterson]] — 连接 [[United World Colleges|UWC]] 与 IB 的课程、组织和人员合作。
 

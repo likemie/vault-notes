@@ -8,10 +8,10 @@ aliases:
 summary: "教育社会学与政策研究概念，指在法定行政分权与学校自主改革落地后，由于长期集权督导、严苛师资选拔与赫尔巴特学派教学传统的深层塑造，基层教师在微观课堂中内生化地延续统一教学规程、显性指导与权威秩序的制度惯性现象。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 19
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 20
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - theme/educational-policy-reform
   - theme/school-autonomy
@@ -28,6 +28,7 @@ related_concepts:
   - "[[Direct Instruction]]"
   - "[[Theories of Policy Change]]"
   - "[[Cultural Capital]]"
+  - "[[Habitus Hysteresis]]"
   - "[[Paradigm]]"
   - "[[Individualised Instruction]]"
   - "[[Herbart-Zillerist Pedagogy]]"
@@ -43,7 +44,7 @@ related_arguments:
 confidence: medium
 status: active
 created: 2026-11-06
-updated: 2026-11-11
+updated: 2026-12-13
 ---
 
 ---
@@ -113,7 +114,7 @@ updated: 2026-11-11
 > **专业保守主义抵御激进教改** 赫尔辛基大学社会学家[[Hannu Simola|汉努·西莫拉]]指出，芬兰教师在分权后展现出的专业自主，核心体现为利用自主权抵御行政官僚自上而下倡导的建构主义与探究式试验。拥有深厚威望的老教师坚守结构化课堂，使得新政策在长达十余年间未能真正渗透微观教学实践。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, pp. 45, 60)]]
 
 > [!claim] Sahlgren, G. H.
-> **代际退岗触发教学规范断裂** 内化集权本质上是旧体制受训教师所承载的[[Cultural Capital|文化资本]]活态存续。政策文本的颁布并不能即刻摧毁这种隐性惯性，唯有当老一代教师集中退休、接受建构主义新式训练的新一代教师接掌课堂时，内生化集权制才会彻底消解，政策改革的负向滞后效应也随之在测验数据中显现。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, pp. 16–17, 58–61)]]
+> **代际退岗触发教学规范断裂** 内化集权本质上是旧体制受训教师所承载的[[Cultural Capital|文化资本]]活态存续。政策文本的颁布并不能即刻摧毁这种隐性惯性，唯有当老一代教师集中退休、接受建构主义新式训练的新一代教师接掌课堂时，内生化集权制才会彻底消解，政策改革的负向[[Habitus Hysteresis|滞后效应]]也随之在测验数据中显现。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, pp. 16–17, 58–61)]]
 
 ---
 

@@ -10,7 +10,7 @@ subtype: organization
 region: global
 fact_region: "global"
 fact_kind: "organization"
-fact_related_count: 51
+fact_related_count: 55
 fact_related_level: 5
 fact_related_stars: "💎⭐⭐"
 fact_related_color: "#fecdd3"
@@ -43,6 +43,7 @@ related_concepts:
   - "[[Discourse]]"
   - "[[Internationalization of Vocational Education]]"
   - "[[Institutional Mimesis]]"
+  - "[[Epistemology]]"
   - "[[Global Regionalisms]]"
 related_theories:
   - "[[Human Capital Theory]]"
@@ -58,6 +59,7 @@ related_facts:
   - "[[Committee of Permanent Representatives to ASEAN]]"
   - "[[Belt and Road Initiative]]"
   - "[[Xiamen University Malaysia]]"
+  - "[[Soochow University in Laos]]"
   - "[[Confucius Institute]]"
   - "[[China-ASEAN Federation for Vocational Education]]"
   - "[[Chinese-ASEAN Modern Craftsmanship Institute]]"
@@ -66,9 +68,11 @@ related_facts:
   - "[[ASEAN Credit Transfer System]]"
   - "[[EU]]"
   - "[[SEAMEO RIHED]]"
+  - "[[ASEAN Work Plan on Education 2021-2025]]"
   - "[[China-ASEAN Education Cooperation Week]]"
   - "[[Ministry of Education of the People's Republic of China]]"
   - "[[Master Plan on ASEAN Connectivity]]"
+  - "[[Bangkok Business School]]"
   - "[[Royal University of Phnom Penh]]"
   - "[[Asian Infrastructure Investment Bank]]"
   - "[[Southeast Asian Higher Education Common Space]]"
@@ -84,7 +88,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-20
-updated: 2026-12-07
+updated: 2026-12-13
 ---
 
 ---
@@ -123,7 +127,7 @@ updated: 2026-12-07
 >   成为中国第一大贸易伙伴及“[[Belt and Road Initiative|一带一路]]”教育走廊的关键枢纽，深度融入大国高等教育地缘合作与人才培养网络。[[Argument_Zhu_Yang_2025_HE|(Zhu & Yang, 2025, pp. 2, 10, 17)]]
 >
 >   - **2010** 首届中国—东盟教育部长圆桌会议通过《贵阳宣言》，正式启动“中国—东盟双十万[[Student Mobility|学生流动]]计划”。[[Argument_Zhu_Yang_2025_HE|(Zhu & Yang, 2025, p. 10)]]
->   - **2013–2021** 中国高水平大学在东盟多点布局实体办学（如[[Xiamen University Malaysia|厦门大学马来西亚分校]]、老挝苏州大学）与 31 所[[Confucius Institute|孔子学院]]合作网络，推动高教双向深度对接。[[Argument_Velasco_2022_CSJ|(Velasco, 2022, pp. 84–85)]]
+>   - **2013–2021** 中国高水平大学在东盟多点布局实体办学（如[[Xiamen University Malaysia|厦门大学马来西亚分校]]、[[Soochow University in Laos|老挝苏州大学]]）与 31 所[[Confucius Institute|孔子学院]]合作网络，推动高教双向深度对接。[[Argument_Velasco_2022_CSJ|(Velasco, 2022, pp. 84–85)]]
 >   - **2015** 正式宣布建成以政治安全、经济、社会文化为支柱的“东盟共同体”。
 >   - **2018** 在华[[Study Abroad|留学]]的东盟学生规模攀升至 98,823 人，占中国国际学生总数的 20.08%。[[Argument_Zhu_Yang_2025_HE|(Zhu & Yang, 2025, p. 10)]]
 >   - **2022–2024** 成立[[China-ASEAN Federation for Vocational Education|中国—东盟职业教育联合会]]（汇聚中外 175 家院校机构与企业），推进“双百计划”，并在广西部区协同机制下立项建设约 10 个中国—东盟技术创新学院与[[Chinese-ASEAN Modern Craftsmanship Institute|现代工匠学院]]集群，构建全周期跨国产教协同载体。[[Argument_Wang_Liang_Chen_2025_CES|(Wang et al., 2025, pp. 294, 299)]]
@@ -146,7 +150,7 @@ updated: 2026-12-07
 ---
 
 > [!finding-cards] 核心产品与业务矩阵
-> - **东盟教育五年工作计划** 编制实施《东盟教育工作计划》（ASEAN Work Plan on Education），系统规划全域[[Lifelong Learning|终身学习]]、数字教育转型与[[Internationalization of Higher Education|高等教育国际化]]指标。
+> - **东盟教育五年工作计划** 编制实施《东盟教育工作计划》（[[ASEAN Work Plan on Education 2021-2025|ASEAN Work Plan on Education]]），系统规划全域[[Lifelong Learning|终身学习]]、数字教育转型与[[Internationalization of Higher Education|高等教育国际化]]指标。
 > - **高等教育质量保障体系（AUN-QA）** 东盟大学网络开发并推行的机构与专业双层评估标准，成为东南亚各国高校质量认证与学分互认的通用基准。
 > - **[[China-ASEAN Education Cooperation Week|中国—东盟教育交流周]]与合作计划** 与[[Ministry of Education of the People's Republic of China|中国教育部]]及省际政府联合推进“中国—东盟教育交流周”、“双十万[[Student Mobility|学生流动]]计划”与多边联合办学项目。[[Argument_Zhu_Yang_2025_HE|(Zhu & Yang, 2025, p. 10)]]
 > - **[[Master Plan on ASEAN Connectivity|东盟互联互通总体规划]]（MPAC）** 推动实体基础设施、制度规制以及包括高等教育人员往来在内的[[People-to-People Connectivity|人文互联互通]]（People-to-People Connectivity）。[[Argument_Zhu_Yang_2025_HE|(Zhu & Yang, 2025, p. 10)]]
@@ -161,7 +165,7 @@ updated: 2026-12-07
 > [!indicators] 影响力维度与指标
 > - **跨国生源集聚规模** 2018 年东盟在华留学生达到 98,823 人，占中国国际学生整体规模的 20.08%，成为中国来华留学生最为重要的区域来源地。[[Argument_Zhu_Yang_2025_HE|(Zhu & Yang, 2025, p. 10)]]; [[Argument_Velasco_2022_CSJ|(Velasco, 2022, p. 83)]]
 > - **经贸与战略依托地位** 东盟发展成为中国第一大对外贸易伙伴，为区域高教地缘合作与人才本地化培养提供了持续动力。[[Argument_Zhu_Yang_2025_HE|(Zhu & Yang, 2025, p. 2)]]
-> - **双向制度与实体互联互通** 催生了厦门大学马来西亚分校、老挝苏州大学、泰国曼谷商学院以及中柬中文大学等一系列跨国高教办学项目与智库合作实体。[[Argument_Zhu_Yang_2025_HE|(Zhu & Yang, 2025, pp. 11, 14)]]; [[Argument_Velasco_2022_CSJ|(Velasco, 2022, pp. 84–85)]]
+> - **双向制度与实体互联互通** 催生了厦门大学马来西亚分校、老挝苏州大学、泰国[[Bangkok Business School|曼谷商学院]]以及中柬中文大学等一系列跨国高教办学项目与智库合作实体。[[Argument_Zhu_Yang_2025_HE|(Zhu & Yang, 2025, pp. 11, 14)]]; [[Argument_Velasco_2022_CSJ|(Velasco, 2022, pp. 84–85)]]
 
 > [!finding-cards] 关键成效与辐射影响
 > - **地缘教育走廊重构** 东盟国家由传统依赖欧美前宗主国留学体系，逐步转向依托中国政府奖学金及联合办学项目的多维教育互联网络。[[Argument_Zhu_Yang_2025_HE|(Zhu & Yang, 2025, pp. 9, 10)]]
@@ -225,7 +229,7 @@ updated: 2026-12-07
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Indrarajah_2026_NJCIE|Indrarajah (2026)]] — 从认识论去殖民化视角反思东盟高等教育治理的消极不干涉局限，揭示欧美与东亚新殖民性对东盟内部流动的挤压，主张依托原住民哲学重塑东盟方式以驱动区域教育资源再平衡（pp. 4–15）。
+> - [[Argument_Indrarajah_2026_NJCIE|Indrarajah (2026)]] — 从[[Epistemology|认识论]]去殖民化视角反思东盟高等教育治理的消极不干涉局限，揭示欧美与东亚新殖民性对东盟内部流动的挤压，主张依托原住民哲学重塑东盟方式以驱动区域教育资源再平衡（pp. 4–15）。
 > - [[Argument_Zhu_Yang_2025_HE|Zhu and Yang (2025)]] — 实证分析中国作为东盟第一大贸易伙伴背景下在东盟（柬埔寨）的高等教育地缘拓展与制度博弈。
 > - [[Argument_Velasco_2022_CSJ|Velasco (2022)]] — 系统剖析面向东盟的教育外交三大支柱及领土争端约束下的软实力权力转化困境。
 > - [[Argument_Wang_Liang_Chen_2025_CES|Wang et al. (2025)]] — 结合中国—东盟全面战略伙伴关系与经贸走廊建设，系统论述职业教育高水平对外开放的政策链条、多边组织平台与现代工匠学院产教协同机制（pp. 286–301）。

@@ -8,7 +8,7 @@ aliases:
 summary: "由 David DeVries 与 Keith Edwards（1973）开创、Robert Slavin 发展的经典合作-竞赛混合教学模式。该方法以同质能力竞赛台（Tournament Tables）替代传统纸笔测验，通过异质小组互助备考与能力均等同伴竞赛，实现低焦虑、高动机的学业掌握与团队赋能。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 16
+related_count: 18
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -24,10 +24,12 @@ related_concepts:
   - "[[Learned Helplessness]]"
   - "[[Procedural Knowledge]]"
   - "[[Student Motivation]]"
+  - "[[The Interesting]]"
   - "[[Gamification]]"
   - "[[Self-Efficacy]]"
   - "[[Game-Based Learning]]"
   - "[[Student Attitude]]"
+  - "[[Alienation]]"
   - "[[Business as Usual]]"
   - "[[Peer-Supported Learning]]"
   - "[[Academic Achievement]]"
@@ -44,7 +46,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-08-24
-updated: 2026-11-03
+updated: 2026-12-13
 ---
 
 ---
@@ -58,7 +60,7 @@ updated: 2026-11-03
 > - **边界** TGT 高度依赖客观化、有明确标准答案的知识内容，不适用于高度开放、劣构或主观探究型课题。
 
 > [!boundary]- 概念边界
-> - 不等于**学生小组成就区分法（STAD）**——STAD 与 TGT 的小组合作备考阶段完全相同，但 STAD 在考核阶段采用个体独立纸笔测验并依据个人超越基线的“进步分（Improvement Points）”计算团队奖赏；而 TGT 则直接采用同质竞赛桌游戏抢分，趣味性与互动性更强。
+> - 不等于**学生小组成就区分法（STAD）**——STAD 与 TGT 的小组合作备考阶段完全相同，但 STAD 在考核阶段采用个体独立纸笔测验并依据个人超越基线的“进步分（Improvement Points）”计算团队奖赏；而 TGT 则直接采用同质竞赛桌游戏抢分，[[The Interesting|趣味性]]与互动性更强。
 > - 不等于**传统零和学业竞赛（Individual Competition）**——传统竞赛中不同能力学生在同一跑道竞争，低成就学生注定落败；TGT 的“同质分桌（Equal Competition）”规则确保了各能力层级学生为小组贡献最高分的机会完全均等。
 
 ---
@@ -110,7 +112,7 @@ updated: 2026-11-03
 > [!contrast-table] 所有命题归纳
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
-> | **均等机会与自我效能** | 同质分桌确保各层级学生均能为团队贡献最高分，消除学困生疏离感 | 中小学异质班级[[Business as Usual\|常态教学]] | DeVries and Edwards (1973); Slavin (1978) |
+> | **均等机会与自我效能** | 同质分桌确保各层级学生均能为团队贡献最高分，消除学困生[[Alienation\|疏离]]感 | 中小学异质班级[[Business as Usual\|常态教学]] | DeVries and Edwards (1973); Slavin (1978) |
 > | **游戏化动机赋能** | 合作备考与同伴竞赛有效结合，提升良构知识的记忆与保持率 | 基础学科复习与巩固阶段 | Slavin (1995); [[Argument_Gungor_2026_CP\|Güngör et al. (2026)]] |
 
 ---

@@ -5,10 +5,10 @@ aliases:
 summary: "围绕效应量作为教育有效性指标的多维度批评体系，涵盖计算口径不可比、聚合失真、关节点争议、试验清晰度论证及政策排名风险"
 type: concept
 domain: "research-methodology"
-related_count: 59
-related_level: 5
-related_stars: "💎⭐⭐"
-related_color: "#fecdd3"
+related_count: 62
+related_level: 6
+related_stars: "💎💎"
+related_color: "#ddd6fe"
 tags:
   - effect-size
   - meta-analysis
@@ -19,6 +19,7 @@ related_concepts:
   - "[[Unit of Analysis]]"
   - "[[Policy Translation]]"
   - "[[Research Utilization]]"
+  - "[[Teacher Expectations]]"
   - "[[Evidence-Based Education]]"
   - "[[Document]]"
   - "[[Visible Learning]]"
@@ -51,6 +52,7 @@ related_methods:
   - "[[Randomised Controlled Trials]]"
   - "[[Fixed-Effect Model]]"
   - "[[Intervention Research]]"
+  - "[[Pre-test and Post-test]]"
   - "[[Experimental Research]]"
   - "[[Effect Size Conversion]]"
   - "[[Sample Size Determination]]"
@@ -69,6 +71,7 @@ related_arguments:
   - "[[Argument_Terhart_2011_JCS]]"
   - "[[Argument_Kraft_2023_ER]]"
   - "[[Argument_Simpson_2019_ERE]]"
+  - "[[Argument_Higgins_2016_IJRME]]"
   - "[[Argument_Hattie_2017_SLM]]"
   - "[[Argument_Bergeron_2017_MJE]]"
   - "[[Argument_Wecker_2016_ZfE]]"
@@ -82,7 +85,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-07-15
-updated: 2026-12-06
+updated: 2026-12-13
 ---
 
 ---
@@ -120,7 +123,7 @@ updated: 2026-12-06
 > [[Lars Qvortrup]]（2015, pp.25–27）从支持者立场认为，教育[[Meta-analysis\|元分析]]不需要等待所有[[Research Utilization\|研究使用]]完全相同的学习结果定义才可比较；效应量提供的是干预组与控制组或干预前后之间的相对效果，因此可以跨研究比较"相对学习结果"。他同时承认这种比较的代价是学习结果变得抽象，因此提出[[Dynamic Knowledge and Learning Model]]来区分不同知识形式（[[Argument_Qvortrup_2015_Paideia\|Qvortrup, 2015, p.27]]）。
 
 > [!claim] Hattie, J. (2009) — 关节点论证
-> Hattie 将 $d = 0.40$ 设定为"期望效应"的关节点，认为它使研究者和实践者能够在统一的标尺上比较不同教育干预的相对效果。Hattie 强调该关节点的实证基础：约一半因素的效应量超过 0.4，$d = 0.40$ 大致对应教师在一学年中通常达到的平均效果（[[Argument_Terhart_2011_JCS\|Terhart, 2011, pp.427–428]]）。
+> Hattie 将 $d = 0.40$ 设定为"[[Teacher Expectations|期望效应]]"的关节点，认为它使研究者和实践者能够在统一的标尺上比较不同教育干预的相对效果。Hattie 强调该关节点的实证基础：约一半因素的效应量超过 0.4，$d = 0.40$ 大致对应教师在一学年中通常达到的平均效果（[[Argument_Terhart_2011_JCS\|Terhart, 2011, pp.427–428]]）。
 
 > [!claim] Kraft, M. (2020/2023) — 经验基准论证
 > Kraft 主张，尽管跨研究效应量由于设计、测量和样本差异而充满噪声，但完全禁止比较会削弱证据本位政策。只要承认噪声和限制，仍可从大量因果研究中获得有用的粗略参照（[[Argument_Kraft_2023_ER\|Kraft, 2023, p.184]])。详见上方[[#Kraft 的教育 [[Randomised Controlled Trials\|RCT]] 经验基准]]。
@@ -132,7 +135,7 @@ updated: 2026-12-06
 >
 > | 防御策略 | 效应量[[Document\|文献]]中的表现 |
 > | --- | --- |
-> | 假设是合理的 | Schneider and Preckel（2017）和 Higgins and Katsipataki（2016）列出假设但不检验其是否成立 |
+> | 假设是合理的 | Schneider and Preckel（2017）和 [[Argument_Higgins_2016_IJRME\|Higgins and Katsipataki (2016)]]列出假设但不检验其是否成立 |
 > | 假设不重要 | "许多继续使用效应量代表教育有效性的人似乎无法区分有缺陷的论证和某些结论可能碰巧正确的可能性"（p. 107） |
 > | 假设是保守的 | 隐含在列举假设但未检验的行为中（Berk, 2007, p. 264: "列举假设本身似乎就使元分析免于建模错误"） |
 > | 你不能证明假设是错的 | [[Argument_Hattie_2017_SLM\|Hattie (2017)]]辩称其"大胆推测"尚未被证伪——但"我们能够注意到他所使用的无效论证形式不允许得出这些结论"（p. 108） |
@@ -255,7 +258,7 @@ updated: 2026-12-06
 > 豆子肥料思想实验——第一位农民比较肥料 vs 无肥料（d=1.0），第二位比较同一肥料 vs 粪肥（d=0.5），不能因此说第一位农民的肥料效果更大。不同研究使用不同的比较基线（无干预 vs 替代处理 vs [[Business as Usual\|照常教学]]），使效应量不可比——"一个分析的实验组是另一个分析的控制组"（p.7）。Camilli et al.（2010）发现比较"无干预"的效应量是"替代处理"的 3 倍以上。系统性含义：反馈研究可在实验室使用"无反馈"比较，行为[[Intervention Research\|干预研究]]只能比较"更密集 vs 现有方案"——反馈效应量系统性地更高，源于可用的比较组设计不同，无法直接归因于反馈更有效（[[Argument_Simpson_2017_JEdPolicy\|Simpson, 2017, pp.5–7]]）。
 
 > [!claim] 偏差二：范围限制
-> 选择窄化样本减小方差从而放大效应量——10,000 次模拟显示中等能力组效应量膨胀 40%（pp.8–9）。英国 14 岁数学与 16 岁普通中等教育证书 r≈0.85，按此分班后研究效应量膨胀 50–75%。反馈和[[Metacognition\|元认知]]研究容易限制样本范围（前测失败者），[[Extending School Time|延长学校日]]或校服研究无法限制——反馈效应量系统性地更高（[[Argument_Simpson_2017_JEdPolicy\|Simpson, 2017, pp.7–11]]）。
+> 选择窄化样本减小方差从而放大效应量——10,000 次模拟显示中等能力组效应量膨胀 40%（pp.8–9）。英国 14 岁数学与 16 岁普通中等教育证书 r≈0.85，按此分班后研究效应量膨胀 50–75%。反馈和[[Metacognition\|元认知]]研究容易限制样本范围（[[Pre-test and Post-test|前测]]失败者），[[Extending School Time|延长学校日]]或校服研究无法限制——反馈效应量系统性地更高（[[Argument_Simpson_2017_JEdPolicy\|Simpson, 2017, pp.7–11]]）。
 
 > [!claim] 偏差三：测量设计——聚焦度与精确度
 > 研究者自编测试效应量比标准化测试平均高约 40%（p.12）；测试长度翻倍可膨胀效应量 20%–100%+。反馈元分析中仅 9/68 效应量用标准化测试，早期干预元分析中 37/39 个——反馈效应量系统性更高，源于测量工具的差异，无法直接归因于反馈更有效（[[Argument_Simpson_2017_JEdPolicy\|Simpson, 2017, pp.11–14]]）。

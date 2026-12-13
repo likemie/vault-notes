@@ -9,7 +9,7 @@ aliases:
 summary: "由 Elliot Aronson（1978）开创、Robert Slavin 发展的角色互补型合作学习模式。通过任务信息不对称构建高度积极互赖，经历原属组分工、专家组研讨、原属组轮流传授与个体独立测评，实现学业提升、偏见消除与同伴支持。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 20
+related_count: 24
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -26,22 +26,26 @@ related_concepts:
   - "[[Brainstorming]]"
   - "[[Metacognition]]"
   - "[[Critical Thinking]]"
+  - "[[Student Attitude]]"
   - "[[21st Century Skills and Competencies Discourse]]"
   - "[[Epistemic Responsibility]]"
   - "[[Higher-Order Thinking Skills]]"
-  - "[[Reciprocal Teaching]]"
   - "[[Learning Strategies]]"
+  - "[[Reciprocal Teaching]]"
+  - "[[Evidence-Based Teaching]]"
   - "[[Scaffolding]]"
   - "[[Heterogeneity]]"
-  - "[[Student Attitude]]"
   - "[[Creativity]]"
+  - "[[Cognitive Activation]]"
 related_theories: []
 related_methods:
   - "[[Meta-analysis]]"
   - "[[Meta-meta-analysis]]"
   - "[[Randomised Controlled Trials]]"
 related_instruments: []
-related_persons: []
+related_persons:
+  - "[[Robert Slavin]]"
+  - "[[Olaf Köller]]"
 related_facts: []
 related_arguments:
   - "[[Argument_Gungor_2026_CP]]"
@@ -49,7 +53,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-08-24
-updated: 2026-12-07
+updated: 2026-12-13
 ---
 
 > [!def] Jigsaw
@@ -106,11 +110,11 @@ updated: 2026-12-07
 > [!concept-proposition] 命题一｜信息不对称与角色互换为深度认知加工与高阶反思提供了制度化动力
 > **教学即最佳学习（Learning by Teaching）机制** “作为专家向他人传授”的责任感迫使学生在专家组阶段进行更深层的语义建构与[[Metacognition\|元认知]]监控，显著强化[[Critical Thinking\|批判性思维]]与概念整合。
 
-> [!claim] Aronson, E.; Slavin, R.; Güngör, S. et al.
-> **角色互换对高阶素养与态度的双重驱动** 实证[[Meta-analysis\|元分析]]显示，拼图法在常规学业掌握、临床护理[[Critical Thinking\|批判性思维]]、专业态度认同以及 21 世纪[[21st Century Skills and Competencies Discourse\|核心素养]]培育中均展现出突出成效，证实将[[Epistemic Responsibility\|认知责任]]制度化下沉至专家与轮讲角色能够有效激活[[Higher-Order Thinking Skills\|高阶思维]]。[[Argument_Gungor_2026_CP\|(Güngör et al., 2026, pp. 3–9)]]
+> [!claim] Aronson, E.; [[Robert Slavin|Slavin, R.]]; Güngör, S. et al.
+> **角色互换对高阶素养与[[Student Attitude|态度]]的双重驱动** 实证[[Meta-analysis\|元分析]]显示，拼图法在常规学业掌握、临床护理[[Critical Thinking\|批判性思维]]、专业态度认同以及 21 世纪[[21st Century Skills and Competencies Discourse\|核心素养]]培育中均展现出突出成效，证实将[[Epistemic Responsibility\|认知责任]]制度化下沉至专家与轮讲角色能够有效激活[[Higher-Order Thinking Skills\|高阶思维]]。[[Argument_Gungor_2026_CP\|(Güngör et al., 2026, pp. 3–9)]]
 
-> [!claim] Kremers, T.; Köller, O. et al.
-> **清晰课前结构与即时认知策略传授的协同增效** 托马斯·克雷默斯（Thomas Kremers）援引科勒等（Köller et al., 2013, p. 42）指出，拼图法（Gruppenpuzzle）与[[Reciprocal Teaching|互惠教学]]同为依托清晰课堂结构铺垫的高成效合作形式：当学生交替步入教师与学习者角色并得到教师在现场及时示范、传授如何提出问题与提炼复杂对象摘要等认知[[Learning Strategies|学习策略]]时，其知识与能力增益尤为显著。[[Argument_Kremers_2014_CooperativeLearning|(Kremers, 2014, p. 84)]]
+> [!claim] Kremers, T.; [[Olaf Köller|Köller, O.]] et al.
+> **清晰课前结构与即时[[Learning Strategies|认知策略]]传授的协同增效** 托马斯·克雷默斯（Thomas Kremers）援引科勒等（Köller et al., 2013, p. 42）指出，拼图法（Gruppenpuzzle）与[[Reciprocal Teaching|互惠教学]]同为依托清晰课堂结构铺垫的高成效合作形式：当学生交替步入教师与学习者角色并得到教师在现场及时示范、传授如何提出问题与提炼复杂对象摘要等认知[[Learning Strategies|学习策略]]时，其知识与能力增益尤为显著。[[Argument_Kremers_2014_CooperativeLearning|(Kremers, 2014, p. 84)]]
 
 ---
 
@@ -126,7 +130,7 @@ updated: 2026-12-07
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
 > | **角色互换与认知加工** | 专家责任、清晰结构与即时提问摘要策略指导协同促进批判思维、学业掌握与积极态度 | K-12 与高等教育概念/阅读/临床教学 | Aronson (1978); Slavin (1986); [[Argument_Kremers_2014_CooperativeLearning\|Kremers (2014)]]; [[Argument_Gungor_2026_CP\|Güngör et al. (2026)]] |
-> | **生态文化依赖** | 依赖班级长周期常态互动文化，短期人工脱嵌实验易失效 | 循证教学干预评估与课堂生态建构 | Stanczak et al. (2022); [[Argument_Gungor_2026_CP\|Güngör et al. (2026)]] |
+> | **生态文化依赖** | 依赖班级长周期常态互动文化，短期人工脱嵌实验易失效 | [[Evidence-Based Teaching\|循证教学]]干预评估与课堂生态建构 | Stanczak et al. (2022); [[Argument_Gungor_2026_CP\|Güngör et al. (2026)]] |
 
 ---
 
@@ -189,7 +193,7 @@ updated: 2026-12-07
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
 > | [[Cooperative Learning]] | 概念 | 拼图法依托任务信息不对称构建强制积极互赖的经典合作学习结构。 |
-> | [[Reciprocal Teaching]] | 概念 | 同为依托明确结构与学生—教师角色互换实现高成效认知激活的合作方法。 |
+> | [[Reciprocal Teaching]] | 概念 | 同为依托明确结构与学生—教师角色互换实现高成效[[Cognitive Activation\|认知激活]]的合作方法。 |
 > | [[Learning Strategies]] | 概念 | 拼图法显著受益于教师即时示范提问与复杂内容摘要等认知学习策略。 |
 > | [[Metacognition]] | 概念 | 专家研讨与回组讲解环节触发对自身理解边界的持续元认知监控。 |
 > | [[Scaffolding]] | 概念 | 清晰结构铺垫与表达支架是防止专家组误区传递并保障弱势学生参与的前提。 |

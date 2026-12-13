@@ -6,22 +6,68 @@ aliases:
 summary: "跨越单一国家教育体系、服务跨国流动家庭或本地国际课程需求的学校类型。从早期侨民通道发展出跨国资格协调、市场化连锁与国家调控规制形态。"
 type: concept
 domain: "comparative-education"
-related_count: 0
-related_level: 0
-related_stars: "☆"
-related_color: "#e5e7eb"
+related_count: 46
+related_level: 4
+related_stars: "💎⭐"
+related_color: "#fdba74"
 tags:
   - region/global
   - level/k12
   - comparative-education
   - international-education
-related_concepts: []
-related_theories: []
+related_concepts:
+  - "[[International Baccalaureate]]"
+  - "[[Transnational Education]]"
+  - "[[International Understanding]]"
+  - "[[Boarding Schools]]"
+  - "[[International Branch Campus]]"
+  - "[[Charter Schools]]"
+  - "[[International Education]]"
+  - "[[Alienation]]"
+  - "[[Scaling Up]]"
+  - "[[Discourse]]"
+  - "[[Policy Borrowing]]"
+  - "[[Knowledge-Based Economy]]"
+  - "[[Bilingual Education Policy]]"
+  - "[[Soft Policy Transfer]]"
+  - "[[State Educational Sovereignty]]"
+  - "[[Paradigm]]"
+  - "[[Fourth Culture]]"
+  - "[[Document]]"
+  - "[[Policy Brokerage]]"
+  - "[[Language-of-State]]"
+related_theories:
+  - "[[Developmental State]]"
+  - "[[Human Capital Theory]]"
+  - "[[Institutional Logics]]"
 related_methods: []
 related_instruments: []
-related_persons: []
-related_facts: []
-related_arguments: []
+related_persons:
+  - "[[Alec Peterson]]"
+  - "[[Jason Beech]]"
+  - "[[Georg Friedrich Meier]]"
+related_facts:
+  - "[[United World Colleges]]"
+  - "[[GEMS Education]]"
+  - "[[Nord Anglia Education]]"
+  - "[[National Education]]"
+  - "[[Education City Doha]]"
+  - "[[International School of Geneva]]"
+  - "[[International Schools Examination Syndicate]]"
+  - "[[Science Technology and Social Change Curriculum Pilot]]"
+  - "[[Singapore Ministry of Education]]"
+  - "[[International Schools Association]]"
+  - "[[English Schools Foundation Hong Kong]]"
+  - "[[Founding of the International Baccalaureate]]"
+related_arguments:
+  - "[[Argument_Peterson_1987_OpenCourt_Ch02]]"
+  - "[[Argument_Slethaug_2010_InternationalEducation]]"
+  - "[[Argument_Gopinathan_2007_GSE]]"
+  - "[[Argument_Beech_2009_GlobalGarden]]"
+  - "[[Argument_Wu_2022_SFE]]"
+  - "[[Argument_Peterson_1987_OpenCourt_Ch08]]"
+  - "[[Argument_Chua_2011_CILP]]"
+  - "[[Argument_Peterson_1987_OpenCourt]]"
 confidence: high
 status: active
 created: 2026-05-17
@@ -36,7 +82,7 @@ updated: 2026-12-13
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 学校类型由服务对象、课程体系、授课语言、证书资格与治理权力共同界定，不能单纯以学生国籍比例或课程商业标签进行单一维度判定。
 > - **用途** 用于分析跨国流动人员的教育安置、国家课程与跨国资格的协调机制，以及国际学校在全球精英阶层再生产与地方公共教育生态中所引发的社会分层。
-> - **边界** 国际课程采用、[[United World Colleges|联合世界书院]]（UWC）成员资格、国家公共财政资助与国际理解教育各属独立范畴，互不必然包含或担保。
+> - **边界** 国际课程采用、[[United World Colleges|联合世界书院]]（UWC）成员资格、国家公共财政资助与[[International Understanding|国际理解]]教育各属独立范畴，互不必然包含或担保。
 
 > [!citation-card] Peterson 与 Beech 论国际学校的功能演变
 > 战后大学选拔竞争加剧，促使多国学生汇聚的国际学校必须打破重复配置的多套母国升学轨道，通过创制跨国统一认证的国际文凭（IB）解决教学消耗与学生国籍分隔；而在 21 世纪，以 [[GEMS Education|GEMS]] 和[[Nord Anglia Education|诺德安达]]为代表的跨国教育财团崛起，使国际学校转变为培育全球精英并将私立市场逻辑输入国家政策咨询的关键节点。[[Argument_Peterson_1987_OpenCourt_Ch02|(Peterson, 1987, pp. 15–22)]]; [[Argument_Beech_2009_GlobalGarden|(Beech, 2009b, pp. 343–344)]]
@@ -97,7 +143,7 @@ updated: 2026-12-13
 > **制度接口与师资能力** 一项具备先进教育理念的国际课程即使获得广泛价值认同，若缺乏合格的专业师资支持体系以及在大学准入文凭中的法定科目位置，其推广实践依然会遭遇严重阻碍。
 
 > [!claim] Peterson, A. D. C.
-> **师资培训与资格协调决定创新能否规模化** 国际教育的跨学科特征对教师综合素养提出了极高要求。营养科学课程在远东多所国际学校推广受挫，核心症结在于缺乏胜任教师且推广预算匮乏；后续[[Science Technology and Social Change Curriculum Pilot|科学、技术与社会变迁]]试点吸取教训，将教师在职培训与资格协调同步推进，才使跨校[[Scaling Up|规模化]]成为可能。[[Argument_Peterson_1987_OpenCourt_Ch08|(Peterson, 1987, pp. 205–206)]]
+> **师资培训与资格协调决定创新能否[[Scaling Up|规模化]]** 国际教育的跨学科特征对教师综合素养提出了极高要求。营养科学课程在远东多所国际学校推广受挫，核心症结在于缺乏胜任教师且推广预算匮乏；后续[[Science Technology and Social Change Curriculum Pilot|科学、技术与社会变迁]]试点吸取教训，将教师在职培训与资格协调同步推进，才使跨校[[Scaling Up|规模化]]成为可能。[[Argument_Peterson_1987_OpenCourt_Ch08|(Peterson, 1987, pp. 205–206)]]
 
 ---
 
@@ -105,7 +151,7 @@ updated: 2026-12-13
 > **市场化连锁与政策渗透** 21 世纪以来，国际学校的发展已从早期的外交侨民非营利试验，转向由跨国营利性教育管理集团主导的商业化连锁扩张；这些企业不仅筛选并再生产具备全球流动资本的精英阶层，更组建专业智囊团直接向多国政府提供宏观政策咨询。
 
 > [!claim] [[Jason Beech|Beech, J.]] & Lauder, H.
-> **跨国教育集团的商业扩张与政府顾问角色** 跨国商业资本纵向穿透民族国家的教育主权，将私立市场的治理逻辑与[[Human Capital Theory|人力资本]][[Discourse|话语]]反向输入国家公共教育决策。[[GEMS Education|环球教育管理系统]]（GEMS）在 7 个国家运营逾 65 所学校，直接充当多国政府的政策顾问，推动全球[[Policy Borrowing|教育借用]]的商业化重构；此外，迈尔（A. P. Mayer, 2008）亦指出早期向 IB 靠拢的盎格鲁-撒克逊私立国际学校普遍珍视独立于国家的地位，倾向仅接受最低限度的政府监督。[[Argument_Beech_2009_GlobalGarden|(Beech, 2009b, pp. 343–344)]]；[[Argument_Wu_2022_SFE|(伍绍杨等, 2022)]]
+> **跨国教育集团的商业扩张与政府顾问角色** 跨国商业资本纵向穿透民族国家的教育主权，将私立市场的治理逻辑与[[Human Capital Theory|人力资本]][[Discourse|话语]]反向输入国家公共教育决策。[[GEMS Education|环球教育管理系统]]（GEMS）在 7 个国家运营逾 65 所学校，直接充当多国政府的政策顾问，推动全球[[Policy Borrowing|教育借用]]的商业化重构；此外，[[Georg Friedrich Meier|迈尔]]（A. P. Mayer, 2008）亦指出早期向 IB 靠拢的盎格鲁-撒克逊私立国际学校普遍珍视独立于国家的地位，倾向仅接受最低限度的政府监督。[[Argument_Beech_2009_GlobalGarden|(Beech, 2009b, pp. 343–344)]]；[[Argument_Wu_2022_SFE|(伍绍杨等, 2022)]]
 
 ---
 
@@ -122,7 +168,7 @@ updated: 2026-12-13
 > |---|---|---|---|
 > | **升学驱动创制** | 跨国大学准入竞争推动创制跨国统一认证资格 | 国际文凭等跨国资格的诞生动因 | [[Argument_Peterson_1987_OpenCourt_Ch02\|Peterson (1987, Ch. 2)]]; [[Argument_Wu_2022_SFE\|伍绍杨等 (2022)]] |
 > | **社会飞地脱节** | 国际课程与高学费无法自动消除阶层隔离飞地 | 国际学校地方社会服务与社区接触 | [[Argument_Peterson_1987_OpenCourt_Ch08\|Peterson (1987, Ch. 8)]]; [[Argument_Slethaug_2010_InternationalEducation\|Slethaug (2010)]] |
-> | **推广瓶颈约束** | 课程理念扩散受限于师资储备与文凭科目位置 | 跨国课程改革与教师专业发展配套 | [[Argument_Peterson_1987_OpenCourt_Ch08\|Peterson (1987, Ch. 8)]] |
+> | **推广瓶颈约束** | 课程[[Soft Policy Transfer\|理念扩散]]受限于师资储备与文凭科目位置 | 跨国课程改革与教师专业发展配套 | [[Argument_Peterson_1987_OpenCourt_Ch08\|Peterson (1987, Ch. 8)]] |
 > | **商业精英与自主** | 跨国财团连锁扩张加速精英生产，私立校倾向低政府监督 | [[Transnational Education\|跨国教育]]资本对[[State Educational Sovereignty\|国家教育主权]]的渗透 | [[Argument_Beech_2009_GlobalGarden\|Beech (2009b)]]; [[Argument_Wu_2022_SFE\|伍绍杨等 (2022)]] |
 > | **国家调控规制** | 发展型国家运用公民配额与双语规范防范去国家化 | 新加坡特许国际学校治理实践 | [[Argument_Gopinathan_2007_GSE\|Gopinathan (2007)]]; [[Argument_Chua_2011_CILP\|Chua (2011)]] |
 
@@ -184,7 +230,7 @@ updated: 2026-12-13
 > | [[State Educational Sovereignty\|国家教育主权]] | 概念 | 发展型国家通过公民配额与国民教育规范对国际学校施加的规制边界。 |
 > | [[Developmental State\|发展型国家]] | 理论 | 解释新加坡等东亚国家将国际学校纳入国家人才战略的宏观治理理论。 |
 > | [[Institutional Logics\|制度逻辑]] | 理论 | 解释国际学校在商业营利、跨国理解与国家认同之间的多重制度张力。 |
-> | [[Alec Peterson\|亚历克斯·皮特森]] | 人物 | 国际文凭创立者，记录日内瓦国际学校向共同资格转型的关键实践者。 |
+> | [[Alec Peterson\|亚历克斯·皮特森]] | 人物 | [[Founding of the International Baccalaureate\|国际文凭创立]]者，记录日内瓦国际学校向共同资格转型的关键实践者。 |
 > | [[Jason Beech\|杰森·比奇]] | 人物 | 揭示跨国教育财团商业扩张与政策咨询中介角色的比较教育学者。 |
 > | [[International School of Geneva\|日内瓦国际学校]] | 事实 | 1924 年创立的先锋多国国际学校，国际文凭课程的直接孵化基地。 |
 > | [[United World Colleges\|联合世界书院]] | 事实 | 强调跨文化共同生活与社会服务的国际学校联盟。 |

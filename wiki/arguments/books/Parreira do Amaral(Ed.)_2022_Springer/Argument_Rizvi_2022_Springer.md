@@ -9,10 +9,10 @@ title: "Argument_Rizvi_2022_Springer"
 argument_key: "Argument_Rizvi_2022_Springer"
 argument_display_title: "Rise of Asia, geopolitical shifts and higher education"
 argument_kind: "book"
-argument_related_count: 49
-argument_related_level: 4
-argument_related_stars: "💎⭐"
-argument_related_color: "#ede9fe"
+argument_related_count: 52
+argument_related_level: 5
+argument_related_stars: "💎⭐⭐"
+argument_related_color: "#fecdd3"
 book_title: 'Geopolitical Transformations in Higher Education: Imagining, Fabricating and Contesting Innovation'
 citation: "Rizvi, F. (2022). Rise of Asia, geopolitical shifts and higher education. In M. Parreira do Amaral & C. Thompson (Eds.), Geopolitical transformations in higher education: Imagining, fabricating and contesting innovation (pp. 89–103). Springer."
 publication_place: "Cham"
@@ -39,6 +39,7 @@ related_concepts:
   - "[[Necessary and Sufficient Conditions]]"
   - "[[International Schools]]"
   - "[[Study Abroad]]"
+  - "[[International Understanding]]"
   - "[[Public Value]]"
   - "[[Endogenous Privatisation]]"
   - "[[Doxa]]"
@@ -54,6 +55,7 @@ related_concepts:
   - "[[New Geopolitics]]"
   - "[[Knowledge-Based Economy]]"
   - "[[Document]]"
+  - "[[Brain Drain]]"
 related_theories:
   - "[[Critical Geopolitics]]"
   - "[[Post-colonial Theory]]"
@@ -76,6 +78,7 @@ related_facts:
   - "[[OECD]]"
   - "[[EU]]"
   - "[[European Research Area]]"
+  - "[[Asia-Europe Meeting]]"
   - "[[ASEAN]]"
 related_arguments: []
 sources:
@@ -83,7 +86,7 @@ sources:
 part_of: '[[Argument_Parreira do Amaral_2022_Springer]]'
 status: draft
 created: '2026-05-10'
-updated: 2026-11-19
+updated: 2026-12-13
 year: 2022
 doi: ""
 citation_aliases:
@@ -258,7 +261,7 @@ Rizvi 区分了驱动国际化的两种理性——"发展主义"和"市场理�
 > 国际化是为了什么？
 > - 现代化：帮助发展中国家建设高等教育体系
 > - 能力建设：培养发展所需的人力资源
-> - 国际理解：促进跨文化关系和世界和平
+> - [[International Understanding|国际理解]]：促进跨文化关系和世界和平
 >
 > 在这种理性下，西方大学招收国际学生被视为一种**援助和发展的延伸**——帮助发展中国家培养人才，就像冷战时期美苏的奖学金项目一样。
 
@@ -344,7 +347,7 @@ Rizvi 用澳大利亚作为具体案例来展示这些抽象分析如何落地�
 
 **网络化转型的理论表述**
 
-Rizvi 援引 Benkler (2006) 和 Castells (1996) 为这些变化提供理论表述——社会组织的主要模式正从国家代表的相对稳定的等级制转向更为流动的网络形式。早期网络如 Universitas 21 和 Global Universities Network (GUN) 已经失去吸引力，被新的、不那么正式的合作模态所取代。与此同时，超国家机构（[[OECD]] 研究协作体、[[EU|欧盟]] [[European Research Area]]、ASEM、EURAXESS-[[ASEAN]]）在协调和推动跨国研究合作中扮演越来越重要的角色。
+Rizvi 援引 Benkler (2006) 和 Castells (1996) 为这些变化提供理论表述——社会组织的主要模式正从国家代表的相对稳定的等级制转向更为流动的网络形式。早期网络如 Universitas 21 和 Global Universities Network (GUN) 已经失去吸引力，被新的、不那么正式的合作模态所取代。与此同时，超国家机构（[[OECD]] 研究协作体、[[EU|欧盟]] [[European Research Area]]、[[Asia-Europe Meeting|ASEM]]、EURAXESS-[[ASEAN]]）在协调和推动跨国研究合作中扮演越来越重要的角色。
 
 ### 第六步：当代转折——COVID-19 暴露了什么？（§6.6, pp.100–102）
 
@@ -447,7 +450,7 @@ Rizvi 论证疫情的作用不是"颠覆"了原有秩序，而是"暴露"了原�
 > [!warning] 局限性与批评
 > - **实证基础薄弱** 本章未提供系统的实证数据来支持"亚洲崛起重塑全球高等教育架构"这一核心主张。论证主要基于[[Document|文献]]综合和概念推演。例如，Rizvi 断言国际化的理性已从[[Developmentalism|发展主义]]转向市场理性，但没有提供系统的政策文本分析或访谈数据来支撑这一判断——读者需要依赖 Rizvi 提供的案例（如澳大利亚）来推断这一转变的普遍性。
 > - **亚洲内部差异性处理较为概括** 将"亚洲"作为一个整体讨论——"亚洲中产阶级"、"亚洲高等教育系统"——可能掩盖了东亚（日韩台）、东南亚（新马泰印尼越南）和南亚（印度巴基斯坦孟加拉）之间在经济发展阶段、高等教育治理模式、殖民遗产和文化传统上的显著差异。例如，印度的国际[[Student Mobility|学生流动]]模式与中国存在根本不同，但 Rizvi 没有对此进行区分讨论。
-> - **未充分讨论亚洲内部权力不对称** 虽然 Rizvi 批评了西方与亚洲之间的不对称关系，但他未充分讨论亚洲内部——特别是中国在亚洲高等教育中的主导地位及其对周边国家人才流失和学术依赖的影响。他提到了中国将高等教育"用作全球影响力的工具"(p.102)，但没有展开分析这对亚洲其他国家高等教育自主性的影响。
+> - **未充分讨论亚洲内部权力不对称** 虽然 Rizvi 批评了西方与亚洲之间的不对称关系，但他未充分讨论亚洲内部——特别是中国在亚洲高等教育中的主导地位及其对周边国家[[Brain Drain|人才流失]]和学术依赖的影响。他提到了中国将高等教育"用作全球影响力的工具"(p.102)，但没有展开分析这对亚洲其他国家高等教育自主性的影响。
 > - **"后疫情新国际化"愿景缺乏操作性** Rizvi 的结论部分提出了"对称性跨国连接"、"多元知识传统"等方向性原则，但这些原则如何从理念转化为制度和实践——例如，如何在实际的大学预算、排名压力和[[Geopolitics|地缘政治]]现实约束下实现"超越商业逻辑的国际化"——未得到具体讨论。
 > - **对 COVID-19 影响的分析受限于时间** 本章写作时疫情仍在发展中，Rizvi 的分析依赖于对早期趋势的观察和推断。疫情对国际学生流动的长期结构性影响、中美技术脱钩对[[Transnational Research Collaboration\|跨国研究合作]]的具体后果、以及亚洲高等教育系统在后疫情时代的战略调整——这些问题在 2022 年仍无法得到确切回答。
 

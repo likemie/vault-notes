@@ -7,7 +7,7 @@ aliases:
 summary: "国际文凭组织提出的一组核心育人目标（如探究者、反思者），将组织的全球公民使命操作化为10项具体特质，旨在通过各学科与核心组件的协同培养具有国际情怀和跨学科思维的终身学习者。"
 type: concept
 domain: "curriculum"
-related_count: 21
+related_count: 24
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -31,9 +31,11 @@ related_concepts:
   - "[[Critical Thinking]]"
   - "[[Higher-Order Thinking Skills]]"
   - "[[Reflexivity]]"
+  - "[[International Understanding]]"
   - "[[IB Diploma Programme]]"
   - "[[Variable]]"
-related_theories: []
+related_theories:
+  - "[[Governmentality]]"
 related_methods:
   - "[[Effect Size]]"
   - "[[Questionnaire]]"
@@ -44,6 +46,7 @@ related_facts:
 related_arguments:
   - "[[Argument_Metli_2022_IJEdReform]]"
   - "[[Argument_Bergeron_2015_TeachingTOK]]"
+  - "[[Argument_Wu_2022_SFE]]"
 confidence: high
 status: draft
 created: 2026-08-11
@@ -124,7 +127,7 @@ updated: 2026-12-13
 > [[Theory of Knowledge\|知识论]]（TOK）不仅使学习者特征变得“鲜活（brings it to life）”，拓宽了学生的思维，使学生变得更具“[[Reflexivity\|反思性]]”和“胸襟开阔”（在遇到不同观点时不直接轻信或拒斥，并愿意倾听和处理分歧）；它同时也强烈地作用于教师。研究发现，在教授探究课程的过程中，教师也被迫在课堂上亲自示范（model）“探究者”和“冒险者”等特质，这种实践深刻重塑了教师自身的教学哲学，打破了传统指令性教学的局限。[[Argument_Bergeron_2015_TeachingTOK\|(Bergeron & Rogers, 2015, pp. 4, 30, 55)]]
 
 > [!claim] [[Argument_Wu_2022_SFE|伍绍杨等 (2022)]]
-> **学习者培养目标的去政治化与治理术功能** 2006 年国际文凭组织发布学习者培养目标，将[[International-mindedness|国际情怀]]与十项个人品质绑定，推动教育使命从政治性的国际理解转向去政治化的个人能力清单；在学校实践中，印有学习者培养目标的海报、标志与宣传语构成福柯式治理术的符号工具，引导师生自主认同国际文凭理念。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022)]]
+> **学习者培养目标的去政治化与[[Governmentality|治理术]]功能** 2006 年国际文凭组织发布学习者培养目标，将[[International-mindedness|国际情怀]]与十项个人品质绑定，推动教育使命从政治性的[[International Understanding|国际理解]]转向去政治化的个人能力清单；在学校实践中，印有学习者培养目标的海报、标志与宣传语构成福柯式治理术的符号工具，引导师生自主认同国际文凭理念。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022)]]
 
 > [!contrast-table] 所有命题归纳
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |

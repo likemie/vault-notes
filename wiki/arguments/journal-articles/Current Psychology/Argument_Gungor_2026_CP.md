@@ -37,9 +37,11 @@ related_concepts:
   - "[[Group Investigation]]"
   - "[[Ecological Validity]]"
   - "[[STEM Education]]"
+  - "[[Evidence-Based Teaching]]"
   - "[[Dialogue in Education]]"
   - "[[Epistemology]]"
   - "[[Operationalization]]"
+  - "[[Student Self-Assessment]]"
   - "[[Heterogeneity]]"
   - "[[Dependent Variable]]"
   - "[[Criterion-Referenced Test]]"
@@ -54,6 +56,7 @@ related_concepts:
   - "[[Think-Pair-Share]]"
   - "[[Publication Bias]]"
   - "[[Curiosity-Driven Research]]"
+  - "[[Student Attitude]]"
   - "[[Evidence-Based Policy-Making]]"
   - "[[Task Structure]]"
   - "[[External Validity]]"
@@ -63,7 +66,9 @@ related_concepts:
   - "[[Deficiencies in Past Literature]]"
   - "[[Evidence-Based Education]]"
   - "[[Doctoral Dissertation]]"
+  - "[[Instructional Design]]"
   - "[[Collaborative Learning]]"
+  - "[[Learning Outcomes]]"
   - "[[Champ]]"
   - "[[Research Scope]]"
   - "[[Attitude Towards Content Domains]]"
@@ -103,14 +108,14 @@ sources:
 part_of: ""
 status: draft
 created: 2026-08-24
-updated: 2026-12-07
+updated: 2026-12-13
 subtype: journal-article
 publication_type: journal-article
 title: "Argument_Gungor_2026_CP"
 argument_key: "Argument_Gungor_2026_CP"
 argument_display_title: "A second-order meta-analysis on the effects of cooperative learning on students’ academic achievement, higher-order thinking, and affective behaviors"
 argument_kind: "journal-article"
-argument_related_count: 70
+argument_related_count: 75
 argument_related_level: 7
 argument_related_stars: "💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -138,7 +143,7 @@ issuing_organization: ""
 > [!concept-lens] 阅读透镜
 > - **对象** 2010 年至 2024 年间发表的 15 项探讨面对面合作学习对学生认知与情感学习产出影响的一阶元分析及其包含的 403 项原始实证研究。
 > - **张力** 一阶元分析碎片化与区域或学科偏倚与二阶元分析宏观证据整合的张力；严格实验室[[Random Assignment\|随机分配]]实验（零效应）与真实课堂常态准实验（高效应）的[[Ecological Validity\|生态效度]]冲突；科学、技术、工程与数学（Science, Technology, Engineering, and Mathematics，[[STEM Education\|STEM]]）领域过度代表与软科学（语言、社会科）元分析极度匮乏的文献图景失衡。
-> - **贡献** 首次在二阶统计层级确立合作学习对多维学习产出的宏观效应基准，实证确立其对高阶思维技能的优先促进价值，系统分解教学技术与学科情境的调节机制，并为未来循证教学干预与一阶元分析纠偏提供了清晰的研究议程。
+> - **贡献** 首次在二阶统计层级确立合作学习对多维学习产出的宏观效应基准，实证确立其对高阶思维技能的优先促进价值，系统分解教学技术与学科情境的调节机制，并为未来[[Evidence-Based Teaching|循证教学]]干预与一阶元分析纠偏提供了清晰的研究议程。
 
 ---
 
@@ -150,7 +155,7 @@ issuing_organization: ""
 > | **[[Bloom's Taxonomy\|布鲁姆教育目标分类学三维框架]]（Bloom's Tripartite Taxonomy）** | 将学习产出系统划分为认知领域（Cognitive Domain）、情感领域（Affective Domain）与动作技能领域（Psychomotor Domain）；本研究在此基础上因应[[Meta-analysis\|元分析]]数据实态，进一步将认知领域细分为低阶[[Academic Achievement\|学业成就]]与复杂[[Higher-Order Thinking Skills\|高阶思维技能]]。 |
 
 > [!warrant]- 理论如何支撑论证
-> [[Social Interdependence Theory\|社会互赖理论]]与社会建构主义将小群体教学活动[[Operationalization\|操作化]]为五大核心要素（积极互赖、促进性面对面互动、个体责任、人际与小群体技能、小组自我评价），从机制上解释了为何结构化的小组合作能够打破传统被动听讲的认知钝化，激发成员间的深层解释与互助；布鲁姆分类学则为整合[[Heterogeneity\|异质性]]一阶元分析中的多元[[Dependent Variable\|因变量]]提供了明确的[[Criterion-Referenced Test\|标准参照]]，使跨学科、跨学段的[[Effect Size\|效应量]]合并具备坚实的[[Construct Validity\|构念效度]]。
+> [[Social Interdependence Theory\|社会互赖理论]]与社会建构主义将小群体教学活动[[Operationalization\|操作化]]为五大核心要素（积极互赖、促进性面对面互动、个体责任、人际与小群体技能、小组[[Student Self-Assessment|自我评价]]），从机制上解释了为何结构化的小组合作能够打破传统被动听讲的认知钝化，激发成员间的深层解释与互助；布鲁姆分类学则为整合[[Heterogeneity\|异质性]]一阶元分析中的多元[[Dependent Variable\|因变量]]提供了明确的[[Criterion-Referenced Test\|标准参照]]，使跨学科、跨学段的[[Effect Size\|效应量]]合并具备坚实的[[Construct Validity\|构念效度]]。
 
 ### 核心变量与合作学习技术操作化编码表
 
@@ -199,7 +204,7 @@ issuing_organization: ""
 > | 一阶元分析研究 | 效应量 ES | 95% CI 下限 | 95% CI 上限 | 原始研究数 k | 学科领域 | 教育阶段 | 合作学习技术 | 研究区域 | 实验设计类型 | 测量产出 | 方法质量 | 发表偏倚 | 纳入文献年代 |
 > |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 > | **Çapar & Tarım (2015)** | 0.59 | 0.38 | 0.80 | 36 | 数学 | 混合学段 | 综合合作学习 | 土耳其与其他 | 全实验与准实验 | 学业成就 | 中等 | 无偏倚 | 1988–2010 |
-> | **Çapar & Tarım (2015)** | 0.52 | -0.20 | 1.24 | 7 | 数学 | 混合学段 | 综合合作学习 | 土耳其与其他 | 全实验与准实验 | 情感态度 | 中等 | 不清楚 | 1988–2010 |
+> | **Çapar & Tarım (2015)** | 0.52 | -0.20 | 1.24 | 7 | 数学 | 混合学段 | 综合合作学习 | 土耳其与其他 | 全实验与准实验 | 情感[[Student Attitude\|态度]] | 中等 | 不清楚 | 1988–2010 |
 > | **Fuad et al. (2023)** | 2.04 | 1.35 | 2.74 | 10 | 语言（阅读） | K-12 | 整合阅读（[[Cooperative Integrated Reading and Composition\|CIRC]]） | 印度尼西亚 | 准实验设计 | 学业成就 | 中等 | 无偏倚 | 2015–2021 |
 > | **Gürdoğan-Bayır & Bozkurt (2018)** | 0.96 | 0.72 | 1.19 | 32 | 社会科 | K-12 | 综合合作学习 | 土耳其 | 全实验与准实验 | 学业成就 | 中等 | 不清楚 | 2005–2016 |
 > | **Kyndt et al. (2013)** | 0.54 | 0.47 | 0.60 | 51 | 混合学科 | 混合学段 | 综合合作学习 | 非特定多国 | 全实验与准实验 | 学业成就 | 高 | 检出偏倚 | 1995–2012 |
@@ -386,7 +391,7 @@ issuing_organization: ""
 
 > [!chain-link] 证据到判断
 > - 尽管教师普遍认为自己在运用合作学习，但实际课堂活动常因过于零散随意且脱离具体方法论规范而沦为形式（Morgan, 2019; Hortigüela-Alcalá et al., 2020）。
-> - 学生合作技能的养成需要充足的时间保障与高度结构化的教学设计体验（Fernandez-Rio et al., 2022; Legrain et al., 2019）。
+> - 学生合作技能的养成需要充足的时间保障与高度结构化的[[Instructional Design|教学设计]]体验（Fernandez-Rio et al., 2022; Legrain et al., 2019）。
 > - 建议教育管理部门组织专项在职教师培训课程，并搭建基于网络的示范平台，推广经实证检验成效突出的合作学习技术（如 CIRC、小组调查法、Jigsaw 等）。
 > - 未来一阶元分析需重点填补语言、社会科与体育等学科的空白，开展涵盖博硕士学位论文的多语种系统综合，并进一步拓展至[[Collaborative Learning|协作学习]]、同伴学习与团队导向学习等相关[[Constructivist Paradigm\|建构主义]]模式。
 
@@ -414,7 +419,7 @@ issuing_organization: ""
 > [!citation-card] [[Meta-meta-analysis\|二阶元分析]]总体结论与调节分化
 > 本研究结果表明，[[Cooperative Learning\|合作学习]]对学习产出具有中等程度的影响（$ES = 0.71, 95\%\text{ CI} = [0.55, 0.87]$）。观察到合作学习对学习产出的影响在统计上因合作学习技术、学科领域以及一阶[[Meta-analysis\|元分析]]研究所涵盖的基础研究实验设计类型而异。
 >
-> *The results of this study reveal that CL has a moderate effect on learning outcomes (ES = 0.71 [CI = 0.55-0.87]). The impact of CL on learning outcomes was observed to statistically differ according to CL techniques, academic [[Champ\|field]], and the [[Experimental Research\|experimental design]] type of basic studies covered by FOM research.*
+> *The results of this study reveal that CL has a moderate effect on [[Learning Outcomes|learning outcomes]] (ES = 0.71 [CI = 0.55-0.87]). The impact of CL on learning outcomes was observed to statistically differ according to CL techniques, academic [[Champ\|field]], and the [[Experimental Research\|experimental design]] type of basic studies covered by FOM research.*
 
 > [!citation-card] [[Higher-Order Thinking Skills\|高阶思维技能]]的赋能潜力与社会建构价值
 > 相当大的[[Effect Size\|效应量]]表明了合作学习在增强高阶思维技能方面的潜力。鉴于合作学习对批判性和[[Creativity\|创造性]]思维技能的影响，审慎的做法是对合作学习进行进一步审查，以确定其在这一前景广阔领域的潜力。

@@ -11,7 +11,7 @@ subtype: organization
 region: hong-kong
 fact_region: "hong-kong"
 fact_kind: "organization"
-fact_related_count: 12
+fact_related_count: 13
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
@@ -38,13 +38,14 @@ related_theories: []
 related_methods: []
 related_persons: []
 related_facts:
+  - "[[IB Middle Years Programme]]"
   - "[[Liberal Studies]]"
 related_arguments:
   - "[[Argument_Slethaug_2010_InternationalEducation]]"
 confidence: medium
 status: draft
 created: '2026-05-16'
-updated: 2026-12-08
+updated: 2026-12-13
 ---
 
 ---
@@ -87,7 +88,7 @@ updated: 2026-12-08
 > - **学校管理委员会（School Councils）** 每所分校均设有由校长、家长、教师与社区代表组成的管委会，保障各校基层办学活力。
 
 > [!pathways] 业务运行机制
-> - **课程评估与学制对接** 全面引进国际文凭初中（MYP）与大学预科（DP）课程，兼顾英国 GCSE/BTEC 职业发展路径。
+> - **课程评估与学制对接** 全面引进国际文凭初中（[[IB Middle Years Programme|MYP]]）与大学预科（DP）课程，兼顾英国 GCSE/BTEC 职业发展路径。
 > - **语言教学与文化调适** 针对华裔生源需求，将中文教学重心从传统广东话全面转向普通话教学，设立分层语言课程体系。[[Argument_Slethaug_2010_InternationalEducation|(Slethaug, 2010, pp. 4–5)]]
 
 ---

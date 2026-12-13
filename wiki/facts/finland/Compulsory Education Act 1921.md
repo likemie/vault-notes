@@ -11,7 +11,7 @@ subtype: policy
 region: finland
 fact_region: "finland"
 fact_kind: "policy"
-fact_related_count: 12
+fact_related_count: 13
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dbeafe"
@@ -37,6 +37,7 @@ related_facts:
   - "[[National Education]]"
   - "[[1918 Finnish Civil War]]"
   - "[[Gesamtschule]]"
+  - "[[Gymnasium]]"
   - "[[Comprehensive School Reform in Finland]]"
   - "[[Fennoman Movement]]"
 related_arguments:
@@ -44,7 +45,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-06
-updated: 2026-11-21
+updated: 2026-12-13
 ---
 
 ---
@@ -98,7 +99,7 @@ updated: 2026-11-21
 > [!indicators] 评价指标
 > - **投入指标** 国家教育转移支付占财政支出比重、乡村国民学校数量与平均服务半径。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, pp. 20–21)]]
 > - **过程指标** 适龄儿童初等教育净入学率、[[Grade Retention|留级]]与辍学率。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, pp. 20–21)]]
-> - **结果指标** 国民总体识字率、完成全阶段初等教育人口比例、初等教育向文法中学升学过渡率。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, pp. 7, 20–21)]]
+> - **结果指标** 国民总体识字率、完成全阶段初等教育人口比例、初等教育向[[Gymnasium|文法中学]]升学过渡率。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, pp. 7, 20–21)]]
 
 > [!finding-cards] 效果与评价
 > - **确立后发赶超的制度基石** 1921 年法案在立法层面彻底终结了芬兰大众教育长期落后于西欧邻国的局面，为 20 世纪中叶芬兰从农业国迅速向高科技工业国转型储备了第一代具备普遍读写能力的产业劳动力。[[Argument_Sahlgren_2015_CPS|(Sahlgren, 2015, pp. 20–21, 30–31)]]

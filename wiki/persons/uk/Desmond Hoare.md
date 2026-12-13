@@ -23,6 +23,7 @@ tags:
   - theme/service-learning
 related_concepts:
   - "[[Teacher Support for Students]]"
+  - "[[International Understanding]]"
   - "[[Document]]"
 related_theories: []
 related_methods: []
@@ -33,7 +34,6 @@ related_persons:
   - "[[Louis Mountbatten]]"
 related_facts:
   - "[[United World Colleges]]"
-  - "[[Global Campaign for Education]]"
   - "[[Founding of Atlantic College]]"
 related_arguments:
   - "[[Argument_Peterson_1987_OpenCourt_Ch01]]"
@@ -41,7 +41,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-08-17
-updated: 2026-11-02
+updated: 2026-12-13
 ---
 
 ---
@@ -62,7 +62,7 @@ updated: 2026-11-02
 ---
 
 > [!claim] 共同任务与地方适应可以共同维持教育使命
-> 霍尔以严格技能训练、真实服务和共同生活落实国际理解，也支持在第三世界探索更简单、低成本的书院及不同于大西洋学院的泰国方案。他的实践取向包含学校日常制度建设与办学形式的地方适应，不能仅由大西洋学院校址和寄宿模式概括。第八章所述低成本方案是倡议立场，不等于已经开办。[[Argument_Peterson_1987_OpenCourt_Ch01|Peterson (1987, pp. 4–9)]] [[Argument_Peterson_1987_OpenCourt_Ch08|Peterson (1987, pp. 209–210)]]
+> 霍尔以严格技能训练、真实服务和共同生活落实[[International Understanding|国际理解]]，也支持在第三世界探索更简单、低成本的书院及不同于大西洋学院的泰国方案。他的实践取向包含学校日常制度建设与办学形式的地方适应，不能仅由大西洋学院校址和寄宿模式概括。第八章所述低成本方案是倡议立场，不等于已经开办。[[Argument_Peterson_1987_OpenCourt_Ch01|Peterson (1987, pp. 4–9)]] [[Argument_Peterson_1987_OpenCourt_Ch08|Peterson (1987, pp. 209–210)]]
 
 > [!feature] 从原则到学校制度
 > - **共同任务** 让不同国家的青年围绕真实服务合作。只在课堂中讨论国际理解与此不同。
@@ -95,7 +95,7 @@ updated: 2026-11-02
 
 > [!person-network] 关系网络
 > - **教育愿景** [[Kurt Hahn]] — 提出行动、共同服务与跨国和解原则。
-> - **学术课程** 罗伯特·布莱克本、[[Alec Peterson]] — 设计三门英国普通教育证书高级程度考试（General Certificate of Education Advanced Level，[[Global Campaign for Education|GCE]] A-level）与辅助学院课程的组合。
+> - **学术课程** 罗伯特·布莱克本、[[Alec Peterson]] — 设计三门英国普通教育证书高级程度考试（General Certificate of Education Advanced Level，GCE A-level）与辅助学院课程的组合。
 > - **共同领导** 娜奥米·霍尔 — 共同推动学院由男子学校转向男女同校。
 > - **扩展与资助** [[Louis Mountbatten]] — 共同设想奖学金与缴费生并存的长期模式。[[Argument_Peterson_1987_OpenCourt_Ch08|Peterson (1987, p. 210)]]
 

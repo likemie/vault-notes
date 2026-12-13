@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 36
+person_related_count: 37
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -60,6 +60,7 @@ related_persons:
   - "[[Bob Jessop]]"
   - "[[Roy Bhaskar]]"
 related_facts:
+  - "[[AIMS Programme]]"
   - "[[Dimensions]]"
   - "[[Belt and Road Initiative]]"
 related_arguments:
@@ -68,7 +69,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-10-19
-updated: 2026-11-19
+updated: 2026-12-13
 ---
 
 ---
@@ -81,7 +82,7 @@ updated: 2026-11-19
 > [!citation-card] 批判话语分析的学科定位
 > 批判话语分析将语言视为一种社会实践，通过考察文本、实践、社会过程与权力结构之间的多维关系，实现对社会现实的[[Scientific Explanation|科学解释]]与规范性批判。[[Argument_Woo_2023_HEP|(Fairclough, 2013b, cited in Woo, 2023, p. 680)]]
 >
-> *Critical discourse analysis studies policy texts as discourse with the goal of explanatory and normative critique. The former aims to explain existing realities, whereas the latter seeks to evaluate them.*
+> *Critical discourse analysis studies policy texts as discourse with the goal of explanatory and normative critique. The former [[AIMS Programme|aims]] to explain existing realities, whereas the latter seeks to evaluate them.*
 
 ---
 

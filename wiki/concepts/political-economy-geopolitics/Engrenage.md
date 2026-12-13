@@ -8,7 +8,7 @@ aliases:
 summary: "源自法语机器齿轮传动咬合的隐喻，在区域一体化与超国家治理研究中专指国家科层官僚与区域常设机构在微观委员会网络中通过密集日常互动、专业审议与双重忠诚形成的深层政策偏好融合机制，以欧盟常驻代表委员会及其下属数百个常设工作组为典型体现。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 13
+related_count: 14
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -20,6 +20,7 @@ tags:
   - multi-level-governance
 related_concepts:
   - "[[Institutional Mimesis]]"
+  - "[[Mimesis]]"
   - "[[Habitus]]"
   - "[[Zone of Discretion]]"
   - "[[Champ]]"
@@ -41,7 +42,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-29
-updated: 2026-11-11
+updated: 2026-12-13
 ---
 
 ---
@@ -60,7 +61,7 @@ updated: 2026-11-11
 > *Despite the brevity of the foregoing description of the institutional architecture in which Coreper is embedded, one can discern an intricate meshing together of EU and national interests at each level of the deliberative process. The French word 'engrenage' (normally used to describe the engagement of cogwheels in an engine) provides an apt metaphor for the unique blending of EU and national policy preferences in which Coreper plays a key role (Lewis, 2005).*
 
 > [!boundary]- 概念边界
-> - 不等于 [[Institutional Mimesis|制度拟态]]（Institutional Mimesis） — 制度拟态主要描述后发组织为了追赶成熟模式而采取的外观模仿与符号复制行为，缺乏深层嵌合；齿轮啮合则是长达数十年制度演化累积形成的实质性微观咬合与日常运作[[Habitus|惯习]]。
+> - 不等于 [[Institutional Mimesis|制度拟态]]（Institutional [[Mimesis]]） — 制度拟态主要描述后发组织为了追赶成熟模式而采取的外观模仿与符号复制行为，缺乏深层嵌合；齿轮啮合则是长达数十年制度演化累积形成的实质性微观咬合与日常运作[[Habitus|惯习]]。
 > - 不等于 一般意义上的政府间协商（Intergovernmental Consultation） — 常规外交协商基于明确的国家指令与零和博弈谈判，代表随时回撤；齿轮啮合则通过长期驻外与联合审议建构了具有规范约束力的社会化环境。
 
 ---

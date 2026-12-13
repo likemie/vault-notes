@@ -10,7 +10,7 @@ title: "Argument_Peterson_1987_OpenCourt_Ch07"
 argument_key: "Argument_Peterson_1987_OpenCourt_Ch07"
 argument_display_title: "Schools Across Frontiers: The Story of the International Baccalaureate and the United World Colleges · Ch07"
 argument_kind: "book-chapter"
-argument_related_count: 40
+argument_related_count: 45
 argument_related_level: 4
 argument_related_stars: "💎⭐"
 argument_related_color: "#fef3c7"
@@ -37,9 +37,11 @@ related_concepts:
   - "[[Reliability]]"
   - "[[International Schools]]"
   - "[[General Education]]"
+  - "[[International Understanding]]"
   - "[[International Education]]"
   - "[[Grandes Ecoles]]"
   - "[[21st Century Skills and Competencies Discourse]]"
+  - "[[Student Attitude]]"
   - "[[Epistemology]]"
   - "[[Summer School]]"
   - "[[Homework]]"
@@ -53,7 +55,9 @@ related_persons:
   - "[[Martin Luther]]"
   - "[[Kingman Brewster Jr.]]"
   - "[[Michael Fullan]]"
+  - "[[Edmund Burke]]"
   - "[[Alec Peterson]]"
+  - "[[Roger Peel]]"
 related_facts:
   - "[[United World Colleges]]"
   - "[[1981 Brussels Intergovernmental Conference on the International Baccalaureate]]"
@@ -64,6 +68,7 @@ related_facts:
   - "[[N and F Proposals]]"
   - "[[1979 Schools Council International Baccalaureate Feasibility Study]]"
   - "[[International Baccalaureate Examinations Office]]"
+  - "[[Zhongkao]]"
   - "[[1980 Ditchley Park United World Colleges Conference]]"
   - "[[Simon Bolivar United World Institute of Experimental Agriculture]]"
   - "[[Armand Hammer United World College of the American West]]"
@@ -77,7 +82,7 @@ related_theories:
   - "[[Theory of Mind]]"
 status: draft
 created: 2026-09-29
-updated: 2026-12-07
+updated: 2026-12-13
 ---
 ---
 
@@ -201,7 +206,7 @@ updated: 2026-12-07
 > | 节点 | 主要功能 | 形成依据 | 主要限制 |
 > |---|---|---|---|
 > | 日内瓦 | 中央行政、政策与国际治理 | 瑞士基金会身份与既有总部 | 成本高、工作许可与多语人员招聘困难 |
-> | [[International Baccalaureate Examinations Office\|巴斯考试办公室]] | 集中考试业务 | 大学合作、较低成本、交通与计算设施 | 英语业务占主导，需与多语承诺协调 |
+> | [[International Baccalaureate Examinations Office\|巴斯考试办公室]] | 集[[Zhongkao\|中考]]试业务 | 大学合作、较低成本、交通与计算设施 | 英语业务占主导，需与多语承诺协调 |
 > | 伦敦 | 欧洲、非洲和亚洲发展；与 [[United World Colleges\|UWC]] 协作 | 英语成为多数新增学校工作语言，英联邦与欧洲学校网络集中 | 对法语非洲的服务有限 |
 > | 布宜诺斯艾利斯／新加坡 | 拉丁美洲／远东区域工作 | 借学校与 UWC 人员共享旅行和联络成本 | 依赖区域人员与既有外侨或双国学校网络 |
 > | 地区代表 | 加勒比、墨西哥／中美洲、澳大利亚的联络 | 学校数量尚不足以支撑完整办公室 | 距离、通信和培训覆盖不足（pp. 166–168） |
@@ -232,7 +237,7 @@ updated: 2026-12-07
 UWC 早期把和平寄托于潜在领导者的跨国共同生活、救援服务和挑战经验。第二个十年将战争风险进一步联系到饥饿、南北差距和地方社会困境，并重新解释服务的对象与形式。
 
 > [!event-context] [[1980 Ditchley Park United World Colleges Conference|1980年迪奇利公园联合世界书院会议]]把服务重点从危险救援扩展到社区需要
-> - 国际理解应更重视人民之间而非政府之间的关系，并通过毕业生终身活动持续实现。
+> - [[International Understanding|国际理解]]应更重视人民之间而非政府之间的关系，并通过毕业生终身活动持续实现。
 > - 救援服务不应被过度强调，关键是提供当地真正需要的服务并建立社区联系。
 > - 救援和挑战也可以指帮助处境不利者摆脱社会问题，不必局限于海上或山地救生（pp. 168–169）。
 
@@ -323,7 +328,7 @@ UWC 早期把和平寄托于潜在领导者的跨国共同生活、救援服务�
 > [!dev-timeline] 八个月内从选址委员会推进到教师招聘
 > - **1981 年 5 月 1 日** 威尔士亲王主持华盛顿会议，否决租用圣迭戈美国国际大学部分校园的初步设想，成立由汤姆·西蒙斯（Tom Symons）、阿曼德·哈默、[[Kingman Brewster Jr.|金曼·布鲁斯特]]（Kingman Brewster）、特德·洛克伍德、约翰·尼科尔（John Nicol）、杰克·马修斯、乔治·[[Michael Fullan|富兰]]克林（George Franklin）与拉塞尔·帕尔默（Russell Palmer）组成的选址委员会。
 > - **1981 年 5–6 月** 吉姆·普加什在获得任务后考察一百多个地点，范围从圣迭戈转向亚利桑那州斯科茨代尔，再缩小到斯科茨代尔与新墨西哥州拉斯维加斯附近的蒙特祖马。
-> - **1981 年 8 月 26 日** 哈默在阿尔伯克基获得州长布鲁斯·金（Bruce King）与州教育主管支持，后者承诺清除行政障碍。
+> - **1981 年 8 月 26 日** 哈默在阿尔[[Edmund Burke|伯克]]基获得州长布鲁斯·金（Bruce King）与州教育主管支持，后者承诺清除行政障碍。
 > - **1981 年 8 月 27 日** 工作组结束临时使命，改组为正式校董会，由前哥伦比亚大学校长威廉·麦吉尔任主席。
 > - **1981 年 9 月至 1982 年 2 月** 特德·洛克伍德就任校长，杰克·马修斯任顾问，安德鲁·麦克尔霍斯（Andrew Maclehose）自大西洋学院加入课程规划；到 1982 年 2 月，十一项教师职位平均各收到约二十五份申请。
 > - **1982 年 9–10 月** 首届学生到校，10 月 27 日举行成立典礼（pp. 175–177）。
@@ -378,7 +383,7 @@ UWC 早期把和平寄托于潜在领导者的跨国共同生活、救援服务�
 
 > [!actor-grid] IBO 新任总干事接手了成熟课程和严重财政危机
 > - **杰拉德·雷诺** 1983 年结束六年总干事任期，继续担任教学顾问。他近二十年的组织服务跨越财务压力、快速扩张，以及课程／考试、文化、区域和利益之间的内部冲突。
-> - **罗杰·皮尔（Roger Peel）** 出生和受教育于英国，具有美国工作经验，使用英、法、西三语；曾任耶鲁大学西班牙语助理教授，并在明德学院管理欧洲外语学校网络。
+> - **[[Roger Peel|罗杰·皮尔]]（Roger Peel）** 出生和受教育于英国，具有美国工作经验，使用英、法、西三语；曾任耶鲁大学西班牙语助理教授，并在明德学院管理欧洲外语学校网络。
 > - **交接条件** 新任总干事接手时，课程方面总体健康但需要继续发展，财政和行政则面临组织成立以来最严重危机（pp. 178–179）。
 
 > [!warrant]- 个人信任和耐心弥补了正式架构的不足
@@ -394,7 +399,7 @@ UWC 早期把和平寄托于潜在领导者的跨国共同生活、救援服务�
 > | 组件 | 主要教育目的 | 质量保障办法 | 主要风险 |
 > |---|---|---|---|
 > | [[Theory of Knowledge\|TOK]] | 跨学科反思知识、证据与判断 | 教师评价、外部调节、教师培训；1985 年取消共同试卷 | 自由度过大时沦为零散时事讲座，外部考试过强时成为第七学科 |
-> | [[Extended Essay\|EE]] | 长期自主研究，连接高中与大学学习 | 外部考官评分，教师指导报告，奖励／扣分 | 题目过宽、资料不可得、超过 4,000 字、缺少学术态度 |
+> | [[Extended Essay\|EE]] | 长期自主研究，连接高中与大学学习 | 外部考官评分，教师指导报告，奖励／扣分 | 题目过宽、资料不可得、超过 4,000 字、缺少学术[[Student Attitude\|态度]] |
 > | [[Creativity, Action, Service\|CASS]] | 让创造、身体活动和社会服务进入完整教育 | 学校提供机会与指导，拟以档案而非分数增强记录 | 定义稀释、学校间文化差异、强制参与制造形式主义（pp. 178–185） |
 
 > [!case] TOK 用少量加减分避免被忽视，也避免变成第七门考试学科

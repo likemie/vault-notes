@@ -8,7 +8,7 @@ aliases:
 summary: "教育决策权从中央官僚机构向个别学校下放的制度安排。在微观实践中体现为资源配置与人事管理的权责重构，但深受新自由主义市场化逻辑扭曲而诱发学校残余化与不平等加剧；在全球治理中被世界银行与经合组织构造成全球教育话语五大支柱之一，通过与中央质量评估系统的捆绑实施远处治理并挤压受援国的政策探索空间；而在分权管辖中亦可与学校自我评估相结合，被地方教育当局作为抵御外来集权审计与市场化移植的专业防御机制。"
 type: concept
 domain: "educational-policy-reform"
-related_count: 56
+related_count: 58
 related_level: 5
 related_stars: "💎⭐⭐"
 related_color: "#fecdd3"
@@ -36,6 +36,8 @@ related_concepts:
   - "[[Document]]"
   - "[[Competitiveness]]"
   - "[[Alienation]]"
+  - "[[Horizontal Coordination]]"
+  - "[[Social Economy]]"
   - "[[School Choice]]"
   - "[[Socioeconomic Status]]"
   - "[[Institutional Displacement]]"
@@ -84,7 +86,7 @@ related_instruments: []
 confidence: high
 status: completed
 created: 2026-05-02
-updated: 2026-11-19
+updated: 2026-12-13
 ---
 
 ---
@@ -130,8 +132,8 @@ updated: 2026-11-19
 > - **决策权能的多维下放（Multi-dimensional Devolution）** 涵盖财政预算自主（统筹公用经费与校内资金）、人事聘用自主（直接招聘与绩效薪酬协商）、课程教学自主（校本课程开发与教学进度调控）三大支柱。
 > - **市场化逻辑驱动的四大悖论（Four Paradoxes of School Autonomy）** 凯迪等（Keddie et al., 2020）借鉴多兰（Dolan, 2020）悖论[[Analytic Framework|分析框架]]揭示：
 >   1. *经济效率与差[[Alienation|异化]]拨款悖论*：以经济效率为名削减区域支持体系，制造公私立学校间严重的资源分配不公；
->   2. *竞争与个人主义悖论*：倡导学校竞争与个人主义问责，瓦解了公立系统内部的横向协同与系统公平；
->   3. *权力下放与经济理性主义悖论*：官僚机构去中心化使深陷社会经济劣势的学校失去制度庇护；
+>   2. *竞争与个人主义悖论*：倡导学校竞争与个人主义问责，瓦解了公立系统内部的[[Horizontal Coordination|横向协同]]与系统公平；
+>   3. *权力下放与经济理性主义悖论*：官僚机构去中心化使深陷[[Social Economy|社会经济]]劣势的学校失去制度庇护；
 >   4. *需求本位拨款的执行赤字悖论*：缺乏透明度与精细支持的拨款模式，迫使校长沦为疲于填补经费窟窿的企业家。
 > - **公立学校残余化机制（Residualisation）** 市场驱动的[[School Choice|择校]]竞争导致优势学校通过隐性生源筛选吸引高阶层家庭，而将所谓“高成本、高需求”的学生（特殊需求、原住民、低 [[Socioeconomic Status|SES]] 家庭）推向弱势学校，使后者成为被社会抛弃与污名化的兜底残余机构。(Keddie et al., 2020, pp. 434, 437)
 > - **[[Global Educational Discourse|全球教育话语]]五大支柱的共生捆绑（Five Pillars Bundling）** 比奇（[[Argument_Beech_2009_GlobalGarden|Beech, 2009b, p. 348]]）指出，跨国机构将学校自主权与行政分权、教师专业化、能力本位灵活课程、中央质量评估系统成套捆绑推行，构成规训民族国家的主导模型。
