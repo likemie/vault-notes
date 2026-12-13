@@ -5,7 +5,7 @@ aliases:
 summary: "以目标导向的任务拆解、动态反馈循环与有能力他者的支架纠错为核心的结构化练习机制，通过组块化推动基础技能达至自动化并重塑神经回路。"
 type: concept
 domain: "learning-science-cognitive-science"
-related_count: 11
+related_count: 12
 related_level: 1
 related_stars: "⭐"
 related_color: "#bfdbfe"
@@ -16,6 +16,7 @@ tags:
 related_concepts:
   - "[[Neuroplasticity]]"
   - "[[Automaticity]]"
+  - "[[Overlearning]]"
   - "[[Working Memory]]"
   - "[[Scaffolding]]"
   - "[[Learning Progression]]"
@@ -34,13 +35,13 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-10-22
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 
 ---
 
 > [!def] Deliberate Practice
-> 刻意练习（Deliberate Practice）指遵循[[Neuroplasticity|神经可塑性]]规律、以实现基本[[Automaticity|技能自动化]]和高阶专长发展为目标的结构化练习过程。通过对离散知识元素进行有指导的过度学习与组块化，刻意练习促使信息转化为无需持续意识监控的认知模块，从而将有限的[[Working Memory|工作记忆]]资源从低阶加工中解放出来，服务于深度学习与迁移应用。[[Argument_Wu_Peng_2025_RED|(伍绍杨和彭正梅, 2025)]]
+> 刻意练习（Deliberate Practice）指遵循[[Neuroplasticity|神经可塑性]]规律、以实现基本[[Automaticity|技能自动化]]和高阶专长发展为目标的结构化练习过程。通过对离散知识元素进行有指导的[[Overlearning|过度学习]]与组块化，刻意练习促使信息转化为无需持续意识监控的认知模块，从而将有限的[[Working Memory|工作记忆]]资源从低阶加工中解放出来，服务于深度学习与迁移应用。[[Argument_Wu_Peng_2025_RED|(伍绍杨和彭正梅, 2025)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 具备明确认知目标、反馈校准与外部支架的结构化投入，区别于脱离监控的机械重复。

@@ -11,7 +11,7 @@ cssclasses:
   - person-page
 nationality: denmark
 person_region: "denmark"
-person_related_count: 47
+person_related_count: 49
 person_related_level: 4
 person_related_stars: "💎⭐"
 person_related_color: "#fce7f3"
@@ -41,6 +41,7 @@ related_concepts:
   - "[[Category Mistake]]"
   - "[[Variable]]"
   - "[[Construct Validity]]"
+  - "[[Interpretation Community]]"
   - "[[Constructivist Paradigm]]"
   - "[[Epoché]]"
   - "[[Bildung]]"
@@ -63,6 +64,7 @@ related_persons:
   - "[[Hannah Arendt]]"
   - "[[Ewald Terhart]]"
   - "[[Lars Qvortrup]]"
+  - "[[Per Fibæk Laursen]]"
   - "[[Karl Popper]]"
   - "[[Gert Biesta]]"
   - "[[Dylan Wiliam]]"
@@ -139,7 +141,7 @@ updated: 2026-12-13
 > - **跨国传播与论辩** 其 2018 年发表于 *EPAT* 的研究成果被全球教育哲学界与批评学者广泛引用，与德国[[Ewald Terhart|特哈特]]（Terhart）、英国威廉（Wiliam）、里格利（Wrigley）及荷兰比斯塔（Biesta）的研究形成跨国批判共鸣。
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Qvortrup_2019_NordSTEP|Qvortrup (2019)]] — 丹麦学者克沃特鲁普从支持者立场反驳罗默的反馈集权化论断，将其批评归入“解释社群”的误读。
+> - [[Argument_Qvortrup_2019_NordSTEP|Qvortrup (2019)]] — 丹麦学者克沃特鲁普从支持者立场反驳罗默的反馈集权化论断，将其批评归入“[[Interpretation Community|解释社群]]”的误读。
 > - [[Argument_Nielsen_2021_NordPsych|Nielsen and Klitmøller (2021a)]] — 丹麦心理学者与罗默就哈蒂底层理论是“激进[[Constructivist Paradigm|建构主义]]”还是“技术理性/[[Behaviorism|行为主义]]”展开深度学术商榷。
 > - [[Argument_Sarbiewska_2019_KiW|Sarbiewska (2019)]] — 在波兰教育学研究中系统引介罗默关于可见学习导致“教学双重瓦解”的哲学批判。
 
@@ -147,7 +149,7 @@ updated: 2026-12-13
 
 > [!person-network] 关系网络
 > - **批判靶标** [[John Hattie|约翰·哈蒂]] — 罗默系统哲学审查的核心对象，批判其评价图式吞噬教育、建构“[[Research Cage|研究牢笼]]”。
-> - **丹麦论辩对手** [[Lars Qvortrup|拉尔斯·克沃特鲁普]]、Niels Egelund、Per Fibæk Laursen — 丹麦可见学习主要引介与辩护者，围绕医学类比、反馈集权化与“解释社群”展开激烈论战。
+> - **丹麦论辩对手** [[Lars Qvortrup|拉尔斯·克沃特鲁普]]、Niels Egelund、[[Per Fibæk Laursen]] — 丹麦可见学习主要引介与辩护者，围绕医学类比、反馈集权化与“解释社群”展开激烈论战。
 > - **哲学与理论资源** [[John Dewey|约翰·杜威]]（经验与判断力）、[[Karl Popper|卡尔·波普尔]]（世界三与客观知识）、[[Immanuel Kant|伊曼努尔·康德]]（批判与反思判断）、[[Hannah Arendt|汉娜·阿伦特]]（新开端与公共领域）、[[Gert Biesta|格特·比斯塔]]（教育目的论与被动性）。
 > - **丹麦合作学者** Lene Tanggaard、Svend Brinkmann — 共同编著《不纯粹教育》，开创丹麦批判教育哲学的新流派。
 > - **国际批判同行** [[Ewald Terhart|埃瓦尔德·特哈特]]（德国教学论批判）、[[Dylan Wiliam|迪伦·威廉]]（反馈[[Construct|构念]]审视）、特里·里格利（方法论与社会正义批判）。

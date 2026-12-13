@@ -8,7 +8,7 @@ aliases:
 summary: "指通过刻意练习与过度学习将离散信息组块化为无需意识监控即可快速提取的稳定神经表征网络，从而突破工作记忆容量限制并释放认知资源以支撑深度学习与迁移。"
 type: concept
 domain: "learning-science-cognitive-science"
-related_count: 20
+related_count: 21
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -19,6 +19,7 @@ tags:
   - theme/deliberate-practice
 related_concepts:
   - "[[Deliberate Practice]]"
+  - "[[Overlearning]]"
   - "[[Working Memory]]"
   - "[[Synaptic Pruning]]"
   - "[[Inquiry-Based Learning]]"
@@ -47,13 +48,13 @@ related_arguments:
 confidence: medium
 status: draft
 created: 2026-12-12
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 
 ---
 
 > [!def] Automaticity
-> **自动化（Automaticity，亦称认知自动化）** 指学习者在结构化指导下通过[[Deliberate Practice|刻意练习]]与过度学习（overlearning），将离散信息要素组块化（chunking）为稳定的神经表征网络，使信息提取与基本技能执行无需持续意识监控即可快速完成。自动化是区分新手与专家的核心认知标志之一，也是打通表层知识提取、深度学习图式建构与迁移创新的关键枢纽（[[Argument_Wu_Peng_2025_RED|伍绍杨和彭正梅, 2025]]）。
+> **自动化（Automaticity，亦称认知自动化）** 指学习者在结构化指导下通过[[Deliberate Practice|刻意练习]]与[[Overlearning|过度学习]]（overlearning），将离散信息要素组块化（chunking）为稳定的神经表征网络，使信息提取与基本技能执行无需持续意识监控即可快速完成。自动化是区分新手与专家的核心认知标志之一，也是打通表层知识提取、深度学习图式建构与迁移创新的关键枢纽（[[Argument_Wu_Peng_2025_RED|伍绍杨和彭正梅, 2025]]）。
 
 > [!concept-lens|notitle]
 > > [!concept-lens-item] 认知机制

@@ -4,13 +4,13 @@ aliases:
   - 威廉·狄尔泰
   - 狄尔泰
   - Dilthey, W.
-summary: "德国历史主义哲学家与教育学家，柏林大学哲学教授；创立精神科学（Geisteswissenschaften）与生命解释学，提出自然科学的“说明”与精神科学的“理解”之二元划分，被公认为欧洲比较教育学三大先驱进路之一（精神科学/文化主义进路）的奠基人。"
+summary: "德国历史主义哲学家与教育学家，柏林大学哲学教授；创立精神科学（Geisteswissenschaften）与生命解释学，提出自然科学的“说明”与精神科学的“理解”之二元划分，被公认为欧洲比较教育学三大先驱进路之一（精神科学/文化主义进路）的开拓者。"
 type: person
 cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 22
+person_related_count: 23
 person_related_level: 2
 person_related_stars: "⭐⭐"
 person_related_color: "#e0e7ff"
@@ -38,6 +38,7 @@ related_instruments: []
 related_persons:
   - "[[Wolfgang Mitter]]"
   - "[[Marc-Antoine Jullien]]"
+  - "[[Theodor Litt]]"
   - "[[Auguste Comte]]"
   - "[[Michael Sadler]]"
   - "[[Victor Cousin]]"
@@ -55,7 +56,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-09-29
-updated: 2026-12-09
+updated: 2026-12-13
 ---
 
 ---
@@ -66,7 +67,7 @@ updated: 2026-12-09
 > - **代表贡献**
 >   - 创立**精神科学（Geisteswissenschaften）独立方法论** 提出自然科学在于“说明”（Erklären），精神科学在于“理解”（Verstehen），使历史、社会与教育研究摆脱机械自然主义与[[Positivism|实证主义]]的笼罩。
 >   - 开创**历史-解释学比较进路** 批判赫尔巴特式脱离时空的普遍有效教育学，论证教育制度与理念必须置于具体民族历史文化脉络与生命体验（Erlebnis）中进行比较与阐释。
->   - 奠定**德国[[Allgemeine Pädagogik|普通教育学]]与精神科学派基石** 深刻影响了诺尔（Herman Nohl）、斯普朗格（Eduard Spranger）、李特（Theodor Litt）等学者，成为德国[[Allgemeine Pädagogik|普通教育学]]的母体源头。
+>   - 奠定**德国[[Allgemeine Pädagogik|普通教育学]]与精神科学派基石** 深刻影响了诺尔（Herman Nohl）、斯普朗格（Eduard Spranger）、李特（[[Theodor Litt]]）等学者，成为德国[[Allgemeine Pädagogik|普通教育学]]的母体源头。
 
 > [!citation-card] 狄尔泰作为欧洲比较教育学的哲学与解释学先驱
 > 狄尔泰的哲学进路源于他对在历史研究与解释学-阐释性方法论（hermeneutic-interpretive methodology）基础上比较教育体系功用的反思……狄尔泰在光谱的另一端，为该学科的人文科学/精神科学（*geisteswissenschaftlich*）流派奠定了道路。[[Argument_Mitter_2009_Europe|(Mitter, 2009, pp. 88–89)]]
@@ -78,10 +79,10 @@ updated: 2026-12-09
 > [!timeline] 思想生平与学术建制
 > - **1833** 出生于普鲁士拿骚公国比布里希（Biebrich），早年在海德堡大学与柏林大学攻读神学、历史学与哲学，深受兰克（Leopold von Ranke）历史学派与施莱尔马赫（Friedrich Schleiermacher）解释学熏陶。
 > - **1864** 完成关于施莱尔马赫伦理学思想的教授资格论文，开启大学教职生涯。
-> - **1867–1882** 先后执教于巴塞尔大学（1867）、基尔大学（1868）与弗罗茨瓦夫大学（布雷斯劳大学，1871），潜心探索人文社会科学的[[Epistemology|认识论]]奠基问题。
+> - **1867–1882** 先后执教于巴塞尔大学（1867）、基尔大学（1868）与弗罗茨瓦夫大学（布雷斯劳大学，1871），潜心探索人文社会科学的[[Epistemology|认识论]]基础问题。
 > - **1882** 应聘前往柏林大学，接替鲁道夫·赫尔曼·洛采（Rudolf Hermann Lotze）的哲学讲座教授席位，在此任教直至逝世。
 > - **1883** 出版划时代著作《[[Geisteswissenschaften|精神科学]]引论》（*Einleitung in die Geisteswissenschaften*），系统提出精神科学的认识论自主性原则，正面抨击孔德（[[Auguste Comte]]）与斯宾塞（Herbert Spencer）的机械[[Positivism|实证主义]]。
-> - **1888** 发表里程碑式教育哲学论文《论一种普遍有效教育科学的可能性》（*Über die Möglichkeit einer allgemeingültigen pädagogischen Wissenschaft*），确立历史主义与解释学教育学的纲领。
+> - **1888** 发表《论一种普遍有效教育科学的可能性》（*Über die Möglichkeit einer allgemeingültigen pädagogischen Wissenschaft*），确立历史主义与解释学教育学的纲领。
 > - **1905–1910** 晚年发表《精神科学中历史世界的建构》（*Der Aufbau der geschichtlichen Welt in den Geisteswissenschaften*），将生命哲学、体验、表现与理解系统整合为解释学哲学体系。
 > - **1911** 逝世于奥地利蒂罗尔的塞西斯（Seis am Schlern）。
 
@@ -100,7 +101,7 @@ updated: 2026-12-09
 > - **另一极即威廉·狄尔泰的哲学与解释学进路** 代表历史主义与人文[[Geisteswissenschaften|精神科学]]，强调教育制度深深植根于民族历史文化土壤中，主张运用历史研究与解释学方法阐发教育现象背后的内在精神与价值关联；
 > - **教育旅行者与视学官的综合进路** [[Michael Sadler|萨德勒]]（[[Michael Sadler]]）、库赞（[[Victor Cousin]]）、阿诺德（[[Matthew Arnold]]）等人在搜集国外法律统计[[Document|文献]]的同时，高度依赖人文训练对外国学校文化开展[[Rich and Thick Description|深描]]与情境化解读，成为朱利安与狄尔泰双重进路的实践折中者。
 
-> [!logic-map]- 狄尔泰对欧洲比较教育学科[[Paradigm|范式]]的奠基脉络
+> [!logic-map]- 狄尔泰对欧洲比较教育学科[[Paradigm|范式]]的形成脉络
 > ```mermaid
 > flowchart TD
 >     A["威廉·狄尔泰 (Wilhelm Dilthey)"] -->|精神科学认识论| B["理解 (Verstehen) 与生命历史性"]

@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: new-zealand
 person_region: "new-zealand"
-person_related_count: 235
+person_related_count: 239
 person_related_level: 23
 person_related_stars: "💎💎💎💎💎💎💎⭐⭐"
 person_related_color: "#fef3c7"
@@ -125,6 +125,7 @@ related_theories:
   - "[[Stability vs. Variability Dilemma]]"
   - "[[Radical Constructivism]]"
   - "[[Legitimation Crisis]]"
+  - "[[Growth Mindset]]"
   - "[[Knowledge Integration]]"
   - "[[Phenomenology]]"
   - "[[Critical Theory]]"
@@ -212,6 +213,9 @@ related_arguments:
   - "[[Argument_Nielsen_2021_IRTP]]"
   - "[[Argument_Kelly_2025_ROE]]"
   - "[[Argument_Handley_2021_JFDL]]"
+  - "[[Argument_Wu_2026_ICE]]"
+  - "[[Argument_Wu_2021_OER]]"
+  - "[[Argument_Peng_2015_RED]]"
   - "[[Argument_Snook_2010_NZJES]]"
   - "[[Argument_Allerup_2015_Paideia]]"
   - "[[Argument_OConnor_2020_AJLL]]"
@@ -421,8 +425,8 @@ updated: 2026-12-13
 > - [[Argument_Kelly_2025_ROE|Kelly et al. (2025)]] — 比较英格兰、苏格兰与德国学校领导者对流行循证标签的调适，记录苏格兰依托[[Practitioner Enquiry|实践者探究]]的校准（pp. 20–21）。
 > - [[Argument_Handley_2021_JFDL|Handley and Hastings (2021)]] — 反思将哈蒂四项学校可控领域转化为形成性观察透镜以开展特许中学质性单[[Case Study|案例研究]]的设计迭代与实践经验。
 > - [[Argument_Wu_2026_ICE|伍绍杨和彭正梅 (2026)]] — 以可见的学习为案例比较八国政策嵌入、学术对话与商业驱动三种迁移模式，剖析哈蒂兼具地方与全球双重身份的制度转化机制。
-> - [[Argument_Wu_2021_OER|伍绍杨和彭正梅 (2021)]] — 系统述评哈蒂可见的学习反馈模型（正馈、后馈、前馈与四层面矩阵），并整合成长型思维、容错课堂及 DIE 循环等实践路径。
-> - [[Argument_Peng_2015_RED|彭正梅 (2015)]]：从方法论、欧陆[[Didaktik|普通教学论]]与东西方教育传统对比审视哈蒂《可见的学习》，剖析其与西方[[Neoliberalism|新自由主义]]问责改革及中国重师重教传统的双重关联。
+> - [[Argument_Wu_2021_OER|伍绍杨和彭正梅 (2021)]] — 系统述评哈蒂可见的学习反馈模型（正馈、后馈、前馈与四层面矩阵），并整合[[Growth Mindset|成长型思维]]、容错课堂及 DIE 循环等实践路径。
+> - [[Argument_Peng_2015_RED|彭正梅 (2015)]]：从方法论、欧陆普通教学论与东西方教育传统对比审视哈蒂《可见的学习》，剖析其与西方[[Neoliberalism|新自由主义]]问责改革及中国重师重教传统的双重关联。
 
 ---
 

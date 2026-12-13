@@ -5,9 +5,9 @@ aliases:
 summary: "John Hattie 发起的教育证据综合与学校改进框架，主张通过汇总海量元分析建立 d=0.40 关节点相对有效性判准，将教师确立为成就变异的核心因果枢纽（30%），依托学业进阶、显性成功标准与形成性反馈重塑教学评价性判断。"
 type: concept
 domain: "instruction-pedagogy"
-related_count: 264
-related_level: 26
-related_stars: "💎💎💎💎💎💎💎💎⭐⭐"
+related_count: 273
+related_level: 27
+related_stars: "💎💎💎💎💎💎💎💎💎"
 related_color: "#ddd6fe"
 tags:
   - visible-learning
@@ -96,6 +96,7 @@ related_concepts:
   - "[[Didaktik]]"
   - "[[Bildung]]"
   - "[[Streetlight Effect]]"
+  - "[[Overlearning]]"
   - "[[Sage]]"
   - "[[Pure Evaluation]]"
   - "[[Policy Borrowing]]"
@@ -129,6 +130,7 @@ related_concepts:
   - "[[Teacher Immediacy]]"
   - "[[Data Infrastructure]]"
   - "[[Automaticity]]"
+  - "[[Global Evidence-Based Educational Governance]]"
   - "[[Problematisation]]"
   - "[[Surface and Deep Structures of Instruction]]"
   - "[[Teacher Subject Matter Knowledge]]"
@@ -149,6 +151,7 @@ related_theories:
   - "[[Stability vs. Variability Dilemma]]"
   - "[[Process-Product Paradigm]]"
   - "[[Wilber's Four-Quadrant Epistemological Model]]"
+  - "[[Popper's Three Worlds Theory]]"
   - "[[Radical Constructivism]]"
   - "[[Layered Abstraction Framework]]"
   - "[[Didactic Triangle]]"
@@ -216,12 +219,16 @@ related_facts:
   - "[[Australian Council for Educational Research]]"
   - "[[German Translation of Visible Learning]]"
   - "[[Konrad-Adenauer-Stiftung]]"
+  - "[[PISA]]"
   - "[[Cognition Education]]"
   - "[[Corwin Press]]"
   - "[[Gonski 2.0]]"
   - "[[Victorian HITS and Literacy Toolkit]]"
   - "[[Danish Public School Reform]]"
   - "[[CORE Education]]"
+  - "[[Osiris Educational]]"
+  - "[[Swedish Institute for Educational Research]]"
+  - "[[Science of Learning Research Centre]]"
   - "[[Hattie på dansk]]"
   - "[[Visible Learning in Sweden]]"
   - "[[Russian Translation of Visible Learning]]"
@@ -254,6 +261,7 @@ related_arguments:
   - "[[Argument_Beywl_Zierer_2014_TranslationAndRevision]]"
   - "[[Argument_Terhart_2014_HolyGrail]]"
   - "[[Argument_Zierer_2015_KAS]]"
+  - "[[Argument_Peng_2015_RED]]"
   - "[[Argument_Bates_2017_CognitionEducationTrust]]"
   - "[[Argument_Rømer_2018_EPT]]"
   - "[[Argument_Blass_2020_JESP]]"
@@ -285,6 +293,7 @@ related_arguments:
   - "[[Argument_Nielsen_2021_IRTP]]"
   - "[[Argument_Handley_2021_JFDL]]"
   - "[[Argument_Wu_2026_ICE]]"
+  - "[[Argument_Wu_2021_OER]]"
 confidence: high
 status: active
 created: 2026-05-02
@@ -465,7 +474,7 @@ updated: 2026-12-13
 > - **2009–2010 — 著作出版与新西兰学术首发论战** 《可见的学习》专著出版，汇总 800 余项元分析引发全球轰动；[[Ivan Snook|斯努克]]等学者（[[Argument_Snook_2009_NZJES|Snook et al., 2009]]）随即在《新西兰教育研究杂志》（NZJES）发表首发批判性评论，直指其底层质控缺失、0.40 门槛武断（阿司匹林反例）、忽视 70%–80% 生源方差及政策误用风险，拉开学界长达三回合的 Snook-Hattie 论战序幕；[[John Hattie|哈蒂]]发文辩护（[[Argument_Hattie_2010_NZJES|Hattie, 2010]]）后，格雷斯（[[Argument_Grace_2010_NZJES|Grace, 2010]]）进一步发表学理质询，区隔学术领域批评者与[[Critic and Conscience of Society|社会的批评者与良知]]，指认排除非学校因素的[[Educational Reductionism|教育还原主义]]为维持现状与推卸阶级治理责任提供政治掩护。
 > - **2011 — [[Didaktik|欧陆教学论]]系统审视与双重困境提出** 德国学者[[Ewald Terhart|特哈特]]（[[Argument_Terhart_2011_JCS|Terhart, 2011]]）在《课程研究杂志》（JCS）发表首篇国际长篇书评，从德语教学论（Didaktik）与教化（[[Bildung]]）传统指出 VL 存在严重的学科实质内容真空（“肉在哪里”），通过福柯视角揭示其视觉隐喻下潜藏的现代化教师隐性主导与全景监控，并提出二阶元分析同时受制于[[Stability vs. Variability Dilemma|稳定性假说]]与变异性假说的内在双重困境。
 > - **2013–2014 — 德译修订本出版与德语区系统引介** 沃尔夫冈·贝伊尔（Wolfgang Beywl）与克劳斯·齐勒（Klaus Zierer）领衔六人团队历时约百日推出德译修订本《[[German Translation of Visible Learning|让学习可见]]》（*Lernen sichtbar machen*, 2013），围绕完整性、一致性与统计正确性校正原著缺漏、全部[[Common Language Effect Size|通用语言效应量]]（Common Language Effect Size, CLE）数值与 138 张气压计图形，并借配套网站遏制脱离细读的快餐式读榜误读（[[Argument_Beywl_Zierer_2014_TranslationAndRevision|Beywl & Zierer, 2014, pp. 147–161]]）。同期特哈特主持编撰德语学界对话专著《讨论中的哈蒂研究》（[[Argument_Terhart_2014_HolyGrail|Terhart, 2014]]），从[[Process-Product Paradigm|过程-结果范式]]的[[Streetlight Effect|路灯效应]]剖析其对不可度量育人维度的遮蔽，以福柯视角解构双向注视隐喻的微观心理规训，定性其为启发反思的经验矿藏。
-> - **2015 — 德国政策读本转化与四象限认识论边界界定** 克劳斯·齐勒应[[Konrad-Adenauer-Stiftung|康拉德·阿登纳基金会]]之邀出版政策分析报告，提出概念渊源、统计指标与原著评注三步防误读查法及六大领域红黄绿可控分层，并引入[[Wilber's Four-Quadrant Epistemological Model|威尔伯四象限认识论模型]]划定《可见的学习》聚焦有效学校的实证边界，强调好学校须兼顾愉悦、文化适配与功能适配（[[Argument_Zierer_2015_KAS|Zierer, 2015, pp. 15–18, 26–31]]）。同期，[[Argument_Peng_2015_RED|彭正梅 (2015)]] 在中文教育学界系统评介该研究，梳理其借波普尔三个世界理论提出的“教学主义的建构主义”与德语区普通教学论定位，指出二阶元分析与课堂现实隔有三层抽象距离（“戴着两层手套握手”），并警示勿因上海 [[PISA]] 表现而将低阶过度学习误读为对本土教学的全面背书。
+> - **2015 — 德国政策读本转化与四象限认识论边界界定** 克劳斯·齐勒应[[Konrad-Adenauer-Stiftung|康拉德·阿登纳基金会]]之邀出版政策分析报告，提出概念渊源、统计指标与原著评注三步防误读查法及六大领域红黄绿可控分层，并引入[[Wilber's Four-Quadrant Epistemological Model|威尔伯四象限认识论模型]]划定《可见的学习》聚焦有效学校的实证边界，强调好学校须兼顾愉悦、文化适配与功能适配（[[Argument_Zierer_2015_KAS|Zierer, 2015, pp. 15–18, 26–31]]）。同期，[[Argument_Peng_2015_RED|彭正梅 (2015)]] 在中文教育学界系统评介该研究，梳理其借波普尔[[Popper's Three Worlds Theory|三个世界理论]]提出的“教学主义的建构主义”与德语区普通教学论定位，指出二阶元分析与课堂现实隔有三层抽象距离（“戴着两层手套握手”），并警示勿因上海 [[PISA]] 表现而将低阶[[Overlearning|过度学习]]误读为对本土教学的全面背书。
 > - **2010–2018 — 品牌化扩张与全球政策采纳** 随着商业化品牌运作的推进，[[Cognition Education]] 与 [[Corwin Press|Corwin]]（[[Sage]] 集团）将 VL 转化为全球专业发展培训品牌；英国 [[Education Endowment Foundation|EEF]]、澳大利亚 [[Gonski 2.0]] 改革、维多利亚州 [[Victorian HITS and Literacy Toolkit|HITS]] 以及[[Danish Public School Reform|丹麦公立学校改革]]等相继将 VL 列为政策基准。[[Argument_Bates_2017_CognitionEducationTrust|(Bates, 2017)]]; [[Argument_Qvortrup_2019_NordSTEP|(Qvortrup, 2019)]]
 > - **2016 — 德语计量方法学系统质询与数学公理推导** [[Christof Wecker|韦克尔]]等人（[[Argument_Wecker_2016_ZfE|Wecker et al., 2016]]）在《教育科学杂志》（*Zeitschrift für Erziehungswissenschaft*）发表系统性批判，首次从[[Fixed-Effect Model|固定效应模型]]数学公理推导了二级元分析的代数等价性与六步规范规程，实证揭示[[John Hattie|哈蒂]]因混淆[[Standard Error|标准误]]、硬造假误差与忽略 93% 重叠导致网络学习排名雪崩，在科学上判定超级元分析不可行。
 > - **2017 — 数理统计审计与伪科学纸牌屋定性** 加拿大统计学家伯杰龙与里瓦尔（[[Argument_Bergeron_2017_MJE|Bergeron & Rivard, 2017]]）在《麦吉尔教育学刊》发表系统审查，通过受控模拟证实三类合法公式对同一数据得出完全相反排名，揭示[[Common Language Effect Size|普通语言效应量]]负概率与相关换算数学爆炸（$r=0.196 \to d=0.40$ 仅解释 3.85% 方差），确立教育研究全流程必须引入独立专业统计咨询。

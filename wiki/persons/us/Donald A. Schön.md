@@ -11,10 +11,10 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 37
-person_related_level: 3
-person_related_stars: "💎"
-person_related_color: "#ede9fe"
+person_related_count: 44
+person_related_level: 4
+person_related_stars: "💎⭐"
+person_related_color: "#fce7f3"
 born: "1930"
 died: "1997"
 lifespan: "1930–1997"
@@ -27,6 +27,7 @@ tags:
   - theme/educational-philosophy
   - region/us
 related_concepts:
+  - "[[Learnology]]"
   - "[[Epistemology]]"
   - "[[Reflexivity]]"
   - "[[Practical Epistemology]]"
@@ -35,22 +36,26 @@ related_concepts:
   - "[[Professional Judgment]]"
   - "[[Positivism]]"
   - "[[Paradigm]]"
+  - "[[Institutional Displacement]]"
   - "[[Discourse]]"
   - "[[Phronesis]]"
+  - "[[Alienation]]"
   - "[[Problem Finding]]"
   - "[[Visible Learning]]"
   - "[[Independent Variable]]"
   - "[[Dependent Variable]]"
   - "[[Construct]]"
   - "[[Neo-Taylorism]]"
-  - "[[Alienation]]"
+  - "[[Variable]]"
   - "[[Learning by Doing]]"
   - "[[Evidence-Based Education]]"
 related_theories:
   - "[[Bounded Rationality]]"
+  - "[[Critical Theory]]"
   - "[[Legitimation Crisis]]"
   - "[[Behaviorism]]"
 related_methods:
+  - "[[Accounts]]"
   - "[[Action Research]]"
   - "[[Meta-analysis]]"
   - "[[Analytic Framework]]"
@@ -59,11 +64,13 @@ related_instruments: []
 related_persons:
   - "[[John Dewey]]"
   - "[[John Hattie]]"
-  - "[[Herbert A. Simon]]"
   - "[[Stephen Kemmis]]"
   - "[[Klaus Nielsen]]"
   - "[[Jürgen Habermas]]"
+  - "[[Charles Taylor]]"
+  - "[[Herbert A. Simon]]"
 related_facts:
+  - "[[Research in Schools Evaluation]]"
   - "[[Department of Commerce]]"
 related_arguments:
   - "[[Argument_Nielsen_2021_IRTP]]"
@@ -73,20 +80,20 @@ related_arguments:
 confidence: high
 status: active
 created: '2026-05-03'
-updated: 2026-12-02
+updated: 2026-12-13
 ---
 
 ---
 
 > [!person-profile] 人物档案
-> - **身份位置** 唐纳德·舍恩（Donald A. Schön, 1930–1997），美国哲学家、组织学习学者与麻省理工学院（MIT）城市研究与规划荣休教授，当代专业[[Epistemology|认识论]]与[[Reflexivity|反思性]]实践理论开创者。
+> - **身份位置** [[Donald A. Schön|唐纳德·舍恩]]（Donald A. Schön, 1930–1997），美国哲学家、组织[[Learnology|学习学]]者与麻省理工学院（MIT）城市研究与规划荣休教授，当代专业[[Epistemology|认识论]]与[[Reflexivity|反思性]]实践理论开创者。
 > - **核心角色** 在专业[[Practical Epistemology|实践认识论]]与教育哲学网络中连接[[John Dewey|杜威]][[Pragmatic Paradigm|实用主义]]探究哲学与现代教师专业发展；首次系统批判以工程和医学为范本的[[Technical Rationality|技术理性]]模型，提出“反思性实践者”构想，确立以[[Professional Judgment|专业判断]]与行动中反思为核心的专业认识论。
 > - **代表贡献** 创立反思性实践理论（区分实践中反思与对实践的反思）；系统批判[[Positivism|实证主义]][[Technical Rationality|技术理性]]在专业实践“沼泽地”中的失效；与克里斯·阿吉里斯（Chris Argyris）共同提出单环/双环组织学习理论。
 
 > [!citation-card] 舍恩论技术理性的实证主义遗产
 > 支配现代专业教育与实践的技术理性是实证主义哲学的历史遗产，它将专业实践降格为单纯的科学规律应用。（Schön, 1983, p. 31）[[Argument_Nielsen_2021_IRTP|(Nielsen & Klitmøller, 2021b, p. 81)]]
 >
-> *Technical rationality is the heritage of Positivism, the powerful philosophical doctrine that grew up in the nineteenth century as an account of the rise of science and technology and as a social movement aimed at applying the achievements of science and technology to the well-being of mankind.*
+> *Technical rationality is the heritage of Positivism, the powerful philosophical doctrine that grew up in the nineteenth century as an [[Accounts|account]] of the [[Research in Schools Evaluation|rise]] of science and technology and as a social movement aimed at applying the achievements of science and technology to the well-being of mankind.*
 
 ---
 
@@ -102,7 +109,7 @@ updated: 2026-12-02
 
 > [!thought-timeline] 思想发展
 > - **1960s–1970s — 概念置换与组织学习阶段** 从实用主义哲学转向制度变革与专业行为机制的经验探究。
->   - **代表著作** *Displacement of Concepts*（1963）、*Beyond the Stable State*（1971）、与 Argyris 合著 *Theory in Practice*（1974）。
+>   - **代表著作** *[[Institutional Displacement|Displacement]] of Concepts*（1963）、*Beyond the Stable State*（1971）、与 Argyris 合著 *Theory in Practice*（1974）。
 >   - **关键概念／方法** 概念置换、动态保守主义、提倡理论 vs 使用理论、单环/双环学习。
 >   - **阶段转向** 突破纯哲学思辨，通过对专业组织与设计现场的观察揭示实践者行动背后未经反思的防卫性惯常程式。
 > - **1980s — 专业[[Practical Epistemology|实践认识论]]与[[Technical Rationality|技术理性]]批判阶段** 系统建构反思性实践理论体系。
@@ -124,20 +131,20 @@ updated: 2026-12-02
 > >
 > > *Reflective practitioners navigate uncertain and unique practice situations through reflection-in-action and reflection-on-action rather than merely applying standardized technical rules.*
 
-> [!person-thesis] 主张二｜实证主义技术理性向教育领域的机械移植诱发师生原子化异化
+> [!person-thesis] 主张二｜实证主义技术理性向教育领域的机械移植诱发师生原子化[[Alienation|异化]]
 > 舍恩指出，技术理性将工程分析与医学诊疗的手段-目的模式奉为一切专业实践的通则，却假定目标既定不变而无力处理“[[Problem Finding|问题界定]]”本身。当代教育研究批判者（[[Argument_Nielsen_2021_NordPsych|Nielsen & Klitmøller, 2021a]], 2021b）沿着这一批判脉络剖析[[John Hattie|约翰·哈蒂]]《[[Visible Learning|可见的学习]]》，指出其向教育行政系统提供可预测产出的技术理性承诺，代价是将师生原子化为彼此孤立的[[Independent Variable|自变量]]与[[Dependent Variable|因变量]]零件，剥夺了主体间承认与教育的情境性意义，并诱发[[Construct|构念]]混淆与[[Neo-Taylorism|新泰勒主义]]规训。[[Argument_Nielsen_2021_IRTP|(Nielsen & Klitmøller, 2021b, pp. 87–89)]]；[[Argument_Nielsen_2021_NordPsych|(Nielsen & Klitmøller, 2021a, pp. 13–15)]]
 >
 > > [!thesis-quote] [[Argument_Nielsen_2021_IRTP|Nielsen and Klitmøller (2021b)]]援引舍恩对技术理性因果还原的诊断
-> > 当教育系统盲目仿效工程与医学的手段-目的范式，将复杂课堂简化为输入自变量即产出既定结果的因果工程时，教育活动便被剥离出历史、文化与制度脉络。[[Argument_Nielsen_2021_IRTP|(Nielsen & Klitmøller, 2021b, pp. 81–82)]]
+> > 当教育系统盲目仿效工程与医学的手段-目的范式，将复杂课堂简化为输入自[[Variable|变量]]即产出既定结果的因果工程时，教育活动便被剥离出历史、文化与制度脉络。[[Argument_Nielsen_2021_IRTP|(Nielsen & Klitmøller, 2021b, pp. 81–82)]]
 > >
 > > *Treating teaching as a technical-rational means-end procedure modelled on engineering and medicine strips educational practice of its historical, cultural, and institutional contexts.*
 
 ---
 
 > [!influence-path] 影响路径
-> - **理论路径** 推动全球教师教育从“大学生产理论、一线机械套用”转向以[[Reflexivity|反思性]]实践、案例审议与专业自主为支柱的新[[Paradigm|范式]]；[[Argument_Qvortrup_2019_NordSTEP|Qvortrup (2019)]]将其反思性实践模型与[[Herbert A. Simon|西蒙]]的[[Bounded Rationality|有限理性]]整合，构建抵御机械循证问责的[[Professional Judgment|专业判断]]框架。
-> - **方法路径** 在[[Action Research|行动研究]]领域，舍恩与 John Elliott、Joseph Schwab、Lawrence Stenhouse 共同构成“反思实践传统”代表阵营：行动中反思与行动后反思分别支撑技术性与实践性行动研究，立足课堂现场以专业发展赢得专业自主权，与 Carr 和[[Stephen Kemmis|凯米斯]]的批判理论阵营形成鲜明对照。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18|(Cohen et al., 2011, Ch. 18, pp. 349–350)]]
-> - **政策路径** [[Klaus Nielsen|克劳斯·尼尔森]]与约恩·克利特默勒（[[Argument_Nielsen_2021_NordPsych|Nielsen & Klitmøller, 2021a]]; [[Argument_Nielsen_2021_IRTP|Nielsen & Klitmøller, 2021b]]）将舍恩的技术理性批判与[[Jürgen Habermas|哈贝马斯]][[Legitimation Crisis|合法化危机]]理论结合，揭示教育行政官僚采纳《[[Visible Learning|可见的学习]]》手段-目的因果承诺以平息治理危机的机制，并剖析其底层[[Meta-analysis|元分析]]中的[[Behaviorism|行为主义]]预设与新泰勒主义规训。
+> - **理论路径** 推动全球教师教育从“大学生产理论、一线机械套用”转向以[[Reflexivity|反思性]]实践、案例审议与专业自主为支柱的新[[Paradigm|范式]]；[[Argument_Qvortrup_2019_NordSTEP|Qvortrup (2019)]]将其反思性实践模型与西蒙的[[Bounded Rationality|有限理性]]整合，构建抵御机械循证问责的[[Professional Judgment|专业判断]]框架。
+> - **方法路径** 在[[Action Research|行动研究]]领域，舍恩与 John Elliott、Joseph Schwab、Lawrence Stenhouse 共同构成“反思实践传统”代表阵营：行动中反思与行动后反思分别支撑技术性与实践性行动研究，立足课堂现场以专业发展赢得专业自主权，与 Carr 和[[Stephen Kemmis|凯米斯]]的[[Critical Theory|批判理论]]阵营形成鲜明对照。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch18|(Cohen et al., 2011, Ch. 18, pp. 349–350)]]
+> - **政策路径** [[Klaus Nielsen|克劳斯·尼尔森]]与约恩·克利特默勒（[[Argument_Nielsen_2021_NordPsych|Nielsen & Klitmøller, 2021a]]; [[Argument_Nielsen_2021_IRTP|Nielsen & Klitmøller, 2021b]]）将舍恩的技术理性批判与[[Jürgen Habermas|哈贝马斯]][[Legitimation Crisis|合法化危机]]理论结合，揭示教育行政官僚采纳《[[Visible Learning|可见的学习]]》手段-目的因果承诺以平息治理危机的机制，并剖析其底层[[Meta-analysis|元分析]]中的[[Behaviorism|行为主义]]预设与新[[Charles Taylor|泰勒]]主义规训。
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Qvortrup_2019_NordSTEP|Qvortrup (2019, p. 6)]] — 将舍恩反思性实践模型与西蒙有限理性整合，构建教师专业判断[[Analytic Framework|分析框架]]。

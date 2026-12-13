@@ -9,7 +9,7 @@ aliases:
 summary: "一种主张真正知识唯独建立在感官经验、观察与实验基础之上的认识论立场，预设自然与社会遵循同质客观法则；在启蒙发轫期曾从属于全人道德教化与社会改良，而在20世纪演化为追求价值中立与法则概括的统治性实证范式。"
 type: concept
 domain: "educational-philosophy"
-related_count: 170
+related_count: 173
 related_level: 17
 related_stars: "💎💎💎💎💎⭐⭐"
 related_color: "#ddd6fe"
@@ -149,6 +149,8 @@ related_persons:
   - "[[Marianne Larsen]]"
   - "[[Francis Bacon]]"
   - "[[Karl Popper]]"
+  - "[[Wolfgang Brezinka]]"
+  - "[[Theodor Litt]]"
   - "[[Theodor Adorno]]"
   - "[[Karl Marx]]"
   - "[[Crane Brinton]]"
@@ -183,6 +185,7 @@ related_arguments:
   - "[[Argument_Meyer_2014_InterpretingData]]"
   - "[[Argument_Campbell_2026_JPCC]]"
   - "[[Argument_Brugelmann_2014_LocalPractice]]"
+  - "[[Argument_Peng_2015_RED]]"
   - "[[Argument_Mitter_2009_Europe]]"
   - "[[Argument_Eisenhart_Towne_2003_ER]]"
   - "[[Argument_Nielsen_2021_IRTP]]"
@@ -384,7 +387,7 @@ updated: 2026-12-13
 > - **1810–1830 年代 — 启蒙现代性准实证构想与道德改良引领** 朱利安与孔德坚信[[Scientific Method\|科学方法]]可推广至社会事务；朱利安创立比较教育分析图表与跨国[[Questionnaire\|问卷]]，其实证操作始终归属于欧陆二级[[Geisteswissenschaften|精神科学]]并服从于全人教化与教育改良。[[Argument_Kaloyannaki_Kazamias_2009_ModernistBeginnings\|(Kaloyannaki & Kazamias, 2009)]]
 > - **1830–1850 年代 — 孔德确立实证哲学[[Epistemology\|认识论]]总纲** 孔德出版六卷本《实证哲学教程》，系统确立神学—形而上学—实证三阶段法则，确立社会物理学/社会学的独立学科地位与跨领域方法论统一假设。[[Argument_Cohen_Manion_Morrison_2011_Routledge_Ch01\|(Cohen et al., 2011, Ch. 1, p. 113)]]
 > - **20 世纪前半叶 — 逻辑实证主义鼎盛与波普尔[[Falsification\|证伪主义]]超越** 维也纳学派追求经验证实与物理主义统一语言；波普尔（[[Karl Popper]]）提出证伪原则打破归纳证实神话，推动实证主义由粗糙证实走向批判理性主义。
-> - **20 世纪 50 年代至 2001 年 — 德语区元教育学转向与教育科学化争论** 德国教育学家[[Wolfgang Brezinka|沃尔夫冈·布雷钦卡]]（Brezinka, 1971, 1995）批评传统教育学缺乏科学性与预见性，主张转向基于心理学与社会学的因果性教育科学，引发德语区元教育学大讨论并在 2001 年德国 [[PISA Shock|PISA 震动]]后形成实证转向；精神科学教育学家特奥多尔·利特则警示，将技术性目的—手段图示套用于人际教育互动会消解儿童自主性，教育学须在实证研究与人文批判间保持辩证平衡（[[Argument_Peng_2015_RED|彭正梅, 2015]]）。
+> - **20 世纪 50 年代至 2001 年 — 德语区元教育学转向与教育科学化争论** 德国教育学家[[Wolfgang Brezinka|沃尔夫冈·布雷钦卡]]（Brezinka, 1971, 1995）批评传统教育学缺乏科学性与预见性，主张转向基于心理学与社会学的因果性教育科学，引发德语区元教育学大讨论并在 2001 年德国 PISA 震动后形成实证转向；精神科学教育学家[[Theodor Litt|特奥多尔·利特]]则警示，将技术性目的—手段图示套用于人际教育互动会消解儿童自主性，教育学须在实证研究与人文批判间保持辩证平衡（[[Argument_Peng_2015_RED|彭正梅, 2015]]）。
 > - **20 世纪 60 年代 — 比较教育实证[[Scientific Paradigm\|科学范式]]确立与[[Empiricism|唯方法论主义]]盛行** 战后自然科学工程突破与[[Behaviorism|行为主义]]革命共同推动科学化运动达到鼎盛；诺亚与埃克斯坦（Noah & Eckstein）与芝加哥学派（Anderson & Foster）确立可测量假设检验与预测标准，但被图尔敏（Toulmin, 1963）与巴伯（Barber, 1972）批评为迷信单一全能科学方法的“唯方法论主义”（Methodologism）；霍姆斯（[[Brian Holmes]]）则明确将[[Problem Approach|问题法]]界定为拒斥古典实证论的“后相对论社会科学”。[[Argument_Mattheou_2009_ScientificParadigm\|(Mattheou, 2009)]]；[[Argument_Kazamias_2009_ForgottenThemes\|(Kazamias, 2009b, pp. 53–56)]]；[[Argument_Kazamias_2009_HistoricalReflections\|Kazamias (2009a, pp. 147–151)]]
 > - **1960s–1980s — 德国社会学“实证主义之争”（[[Positivist Dispute in German Sociology|Positivismusstreit]]）与欧陆反思** 在英美实证量化范式盛行之际，欧陆爆发了以波普尔（批判理性主义）与[[Jürgen Habermas|哈贝马斯]]/[[Theodor Adorno|阿多诺]]（[[Critical Theory|批判理论]]）为焦点的德国社会学“实证主义之争”（*Positivismusstreit*）；米特尔指出，该争论连同新[[Karl Marx|马克思]]主义理论深刻重塑了欧洲比较教育学，解构了实证范式所谓[[Value Neutrality|价值中立]]的假象，迫使学界直面阶级权力与社会再生产机制。[[Argument_Mitter_2009_Europe|(Mitter, 2009, p. 94)]]
 > - **20 世纪 70–80 年代 — 批判政治经济学解构与实证主义意识形态借口暴露** 经济滞胀与第三世界发展危机戳破了实证预测神话；[[Martin Carnoy|马丁·卡诺伊]]（Carnoy, 1983）等激进学者揭露实证功能主义与[[Human Capital Theory|人力资本理论]]本质上充当了资本主义再生产与阶级妥协的“意识形态借口”（ideological alibi），学科走向复数的“[[Comparative Educations\|多个比较教育学]]”。[[Argument_Mattheou_2009_ScientificParadigm\|(Mattheou, 2009, pp. 68–69)]]；[[Argument_Kazamias_2009_HistoricalReflections\|Kazamias (2009a, pp. 153–154)]]

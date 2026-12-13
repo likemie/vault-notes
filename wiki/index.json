@@ -13669,6 +13669,14 @@
     ]
   },
   {
+    "title": "Overlearning",
+    "type": "concept",
+    "path": "wiki/concepts/instruction-pedagogy/Overlearning.md",
+    "aliases": [
+      "过度学习"
+    ]
+  },
+  {
     "title": "Pedagogical Hybridity",
     "type": "concept",
     "path": "wiki/concepts/instruction-pedagogy/Pedagogical Hybridity.md",
@@ -36521,6 +36529,15 @@
     ]
   },
   {
+    "title": "Theodor Litt",
+    "type": "person",
+    "path": "wiki/persons/germany/Theodor Litt.md",
+    "aliases": [
+      "特奥多尔·利特",
+      "Litt, T."
+    ]
+  },
+  {
     "title": "Thomas Fuchs",
     "type": "person",
     "path": "wiki/persons/germany/Thomas Fuchs.md",
@@ -39756,6 +39773,15 @@
       "Stowe, C.",
       "Stowe (1837)",
       "Stowe, 1837"
+    ]
+  },
+  {
+    "title": "Carl E. Wieman",
+    "type": "person",
+    "path": "wiki/persons/us/Carl E. Wieman.md",
+    "aliases": [
+      "Carl Wieman",
+      "卡尔·维曼"
     ]
   },
   {

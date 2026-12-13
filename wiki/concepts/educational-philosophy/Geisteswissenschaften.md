@@ -9,9 +9,9 @@ aliases:
 summary: "19世纪末由德国哲学家威廉·狄尔泰系统创立的人文与社会研究知识传统。主张精神科学（以历史、文化、社会与教育为对象）与自然科学具有根本的认识论分野：自然科学旨在通过外在因果规律“说明”自然现象，而精神科学则通过生命体验的内在重构与历史脉络进行“理解”与“解释”。安德烈亚斯·卡扎米亚斯将其视为比较教育学作为普罗透斯式认识体系的核心学术母体，揭示其实证主义放逐所导致的历史健忘症危机。"
 type: concept
 domain: "educational-philosophy"
-related_count: 67
-related_level: 6
-related_stars: "💎💎"
+related_count: 70
+related_level: 7
+related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
 tags:
   - subject/educational-philosophy
@@ -82,6 +82,8 @@ related_persons:
   - "[[Bernard Barber]]"
   - "[[Immanuel Kant]]"
   - "[[Karl Marx]]"
+  - "[[Theodor Litt]]"
+  - "[[Wolfgang Brezinka]]"
 related_facts:
   - "[[IEA]]"
   - "[[OECD]]"
@@ -92,6 +94,7 @@ related_arguments:
   - "[[Argument_Ertl_2006_ORE]]"
   - "[[Argument_Kazamias_2009_ForgottenThemes]]"
   - "[[Argument_Larsen_2019_EducSci]]"
+  - "[[Argument_Peng_2015_RED]]"
 confidence: high
 status: completed
 created: 2026-09-29
@@ -262,4 +265,4 @@ updated: 2026-12-13
 > - [[Argument_Mitter_2009_Europe|Mitter (2009)]] — 米特深入梳理欧洲比较教育学跨越两个世纪的学统演进，揭示[[Wilhelm Dilthey|狄尔泰]]精神科学传统如何深刻塑造德语[[Allgemeine Pädagogik|普通教育学]]母体，并构成了欧洲文化主义学统抵抗纯量化[[Positivism|实证主义]]的理论源泉（pp. 88–89, 93–94）。
 > - [[Argument_Larsen_2019_EducSci|Larsen (2019)]] — 承继德意志精神科学与教化传统，批判可见学习将教育降解为透明绩效测度的技术主义偏向，确立教育作为自足自主的人文反思根基（pp. 8–10）。
 > - [[Argument_Ertl_2006_ORE|Ertl (2006)]] — 对比精神科学教育学（*Geisteswissenschaftliche Pädagogik*）与经验教育研究的范式分歧，揭示德国应对 PISA 冲击过程中精神科学传统被实证[[Output-Oriented Governance|产出导向治理]]制度性替代的历程。
-> - [[Argument_Peng_2015_RED|彭正梅 (2015)]] — 借特奥多尔·利特的精神科学教育学实践观与布雷钦卡实证纲领对照，揭示技术性目的—手段图示对儿童自主性与人际教育互动的破坏风险。
+> - [[Argument_Peng_2015_RED|彭正梅 (2015)]] — 借[[Theodor Litt|特奥多尔·利特]]的精神科学教育学实践观与[[Wolfgang Brezinka|布雷钦卡]]实证纲领对照，揭示技术性目的—手段图示对儿童自主性与人际教育互动的破坏风险。

@@ -7,7 +7,7 @@ title: "Argument_Wu_Peng_2025_RED"
 argument_key: "Argument_Wu_Peng_2025_RED"
 argument_display_title: "学习科学证明了什么：哈蒂“可见的学习”的视角"
 argument_kind: "journal-article"
-argument_related_count: 104
+argument_related_count: 105
 argument_related_level: 10
 argument_related_stars: "💎💎💎⭐"
 argument_related_color: "#fecdd3"
@@ -66,6 +66,7 @@ related_concepts:
   - "[[Academic Achievement]]"
   - "[[Working Memory]]"
   - "[[Creativity]]"
+  - "[[Overlearning]]"
   - "[[Learning Progression]]"
   - "[[Learning Strategies]]"
   - "[[Mnemonic Strategies]]"
@@ -144,7 +145,7 @@ sources:
 part_of:
 status: draft
 created: 2026-12-12
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 
 ---
@@ -293,7 +294,7 @@ updated: 2026-12-12
 
 > [!chain-link] 从[[Working Memory|工作记忆]]限制到[[Creativity|创造性]]迁移的四级依赖链
 > - **工作记忆阈值限制** 人类工作记忆通常仅能同时处理 $7\pm2$ 个信息单元，离散元素超出承载范围即引发认知过载。
-> - **刻意练习与组块化** 通过目标导向的[[Cognitive Task Analysis|认知任务分析]]（分解为可达成的子目标）、动态优化的反馈循环以及更有能力的他者提供支架与纠错，对基础元素过度学习，形成稳定神经表征网络与无需意识监控的认知模块。
+> - **刻意练习与组块化** 通过目标导向的[[Cognitive Task Analysis|认知任务分析]]（分解为可达成的子目标）、动态优化的反馈循环以及更有能力的他者提供支架与纠错，对基础元素[[Overlearning|过度学习]]，形成稳定神经表征网络与无需意识监控的认知模块。
 > - **表层自动化支撑深度学习** 深度学习依赖表层知识的提取难易度；自动化的知识与技能充当建构复杂图式的认知积木，避免低阶任务持续挤占认知资源。
 > - **深度图式化支撑迁移与创造** 在迁移学习阶段，不同概念与图式组合构成心智模型，使学习者能够开展假设性模拟与预测，进而促成[[Creative Problem Solving|创造性问题解决]]。
 

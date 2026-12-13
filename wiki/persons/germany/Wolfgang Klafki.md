@@ -9,7 +9,7 @@ cssclasses:
   - person-page
 nationality: germany
 person_region: "germany"
-person_related_count: 36
+person_related_count: 38
 person_related_level: 3
 person_related_stars: "💎"
 person_related_color: "#ede9fe"
@@ -24,6 +24,7 @@ tags:
 related_concepts:
   - "[[Didaktik]]"
   - "[[Bildung]]"
+  - "[[Didactic Analysis]]"
   - "[[Phenomenon-Based Learning]]"
   - "[[Epochal Key Problems]]"
   - "[[General Education]]"
@@ -44,6 +45,7 @@ related_concepts:
   - "[[Neoliberalism]]"
 related_persons:
   - "[[Christian Wolff]]"
+  - "[[Theodor Litt]]"
   - "[[Hilbert Meyer]]"
   - "[[John Hattie]]"
   - "[[Edmund Husserl]]"
@@ -66,14 +68,14 @@ related_methods:
 confidence: high
 status: active
 created: '2026-05-06'
-updated: 2026-12-04
+updated: 2026-12-13
 ---
 
 ---
 
 > [!person-profile] 人物档案
 > - **身份位置** 德国教育学家，马尔堡大学（University of Marburg）教授，德国批判建设性教学论（Critical-constructive [[Didaktik]]）与范畴教化理论（Categorical [[Bildung]]）的代表学者。
-> - **核心角色** 重新阐释经典教化（Bildung）理论的社会政治意义，将教学论（Didaktik）与不确定的开放未来及公共责任相连，确立范畴教学分析标准，为芬兰[[Phenomenon-Based Learning|现象本位学习]]（PhBL）等跨学科课程改革奠定了哲学与课程组织基础。
+> - **核心角色** 重新阐释经典教化（Bildung）理论的社会政治意义，将教学论（Didaktik）与不确定的开放未来及公共责任相连，确立范畴[[Didactic Analysis|教学分析]]标准，为芬兰[[Phenomenon-Based Learning|现象本位学习]]（PhBL）等跨学科课程改革奠定了哲学与课程组织基础。
 > - **代表贡献** [[Epochal Key Problems|时代关键问题]]（Epochal Key Problems）、批判建设性教学论（Critical-constructive Didaktik）、范畴教化（Categorical Bildung）与[[General Education|通识教育]]（Allgemeinbildung）重构。
 
 > [!citation-card] 沙法尔与[[Christian Wolff|沃尔夫]]论克拉夫基连接教化与课程教学论
@@ -88,7 +90,7 @@ updated: 2026-12-04
 > - **1944–1945** 17 岁时获得毕业证明并被征召加入国家劳役团；二战后期作为伤残军人返乡。
 > - **1946–1948** 在汉诺威[[Normal School|师范学院]]接受国民学校教师（Volksschullehrer）培训。
 > - **1948–1952** 在林德霍斯特（Lindhorst）与吕德斯费尔德（Lüdersfeld）任教，践行民主教学风格，并通过第二阶段[[Teacher Qualifications|教师资格]]考试。
-> - **1952–1957** 在哥廷根大学师从韦尼格（Erich Weniger），在波恩大学师从利特（Theodor Litt）；哲学思考受普莱斯纳（Helmuth Plessner）与柯尼希（Josef König）启发。1957 年以《基本性教学论问题与范畴教育学理论》获博士学位，创立范畴教化论。
+> - **1952–1957** 在哥廷根大学师从韦尼格（Erich Weniger），在波恩大学师从利特（[[Theodor Litt]]）；哲学思考受普莱斯纳（Helmuth Plessner）与柯尼希（Josef König）启发。1957 年以《基本性教学论问题与范畴教育学理论》获博士学位，创立范畴教化论。
 > - **1963–1992** 担任马尔堡大学教育学正教授。引入法兰克福学派[[Critical Theory|批判理论]]，系统发展“批判建设性教学论”，自 1972 年起主持马尔堡小学实验项目。
 > - **1970s** 思想辐射至北欧，丹麦教育学界重读克拉夫基以反对威权灌输式教学，推进以学生为中心的[[Reform Pedagogy|改革教育学]]实验。[[Argument_Larsen_2019_EducSci|(Larsen, 2019, p. 8)]]
 > - **1990s** 时代关键问题课程理论深度影响北欧教育改革，被芬兰基础教育国家核心课程采纳为跨学科整合的重要依据。[[Argument_Schaffar_2024_CogentEdu|Schaffar & Wolff, 2024, pp. 7–8]]

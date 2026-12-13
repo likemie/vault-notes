@@ -10,10 +10,10 @@ aliases:
 summary: "大卫·伯林纳（David C. Berliner, 2002）提出的研究科学分类框架，以研究条件的可控性与复杂性取代传统的硬科学/软科学偏见，将物理、化学与地质归为易做科学，将受制于地方情境、10至15阶高阶交互及年代-发现短半衰期的社会科学与教育研究界定为最难做的科学。"
 type: concept
 domain: "educational-philosophy"
-related_count: 23
-related_level: 2
-related_stars: "⭐⭐"
-related_color: "#99f6e4"
+related_count: 30
+related_level: 3
+related_stars: "💎"
+related_color: "#fde68a"
 tags:
   - concept/educational-philosophy
   - theme/philosophy-of-science
@@ -26,8 +26,11 @@ related_concepts:
   - "[[Epistemology]]"
   - "[[Local Knowledge in Evidence-Based Policy]]"
   - "[[Grand Theory]]"
+  - "[[Academic Anxiety]]"
   - "[[Typicality]]"
   - "[[Scientific Method]]"
+  - "[[Variable]]"
+  - "[[Praxis]]"
 related_theories:
   - "[[Pluralism]]"
 related_methods:
@@ -40,15 +43,19 @@ related_methods:
   - "[[Time Series Design]]"
   - "[[Design-Based Research]]"
   - "[[Action Research]]"
+  - "[[Meta-meta-analysis]]"
 related_instruments: []
 related_persons:
   - "[[David Berliner]]"
   - "[[Lee J. Cronbach]]"
+  - "[[Carl E. Wieman]]"
+  - "[[John Hattie]]"
 related_facts:
   - "[[Follow-Through Study]]"
   - "[[National Research Council]]"
 related_arguments:
   - "[[Argument_Berliner_2002_ER]]"
+  - "[[Argument_Peng_2015_RED]]"
 confidence: high
 status: active
 created: 2026-12-06
@@ -89,7 +96,7 @@ updated: 2026-12-13
 
 > [!feature] 教育研究成为最难做科学的三重根源
 > - **情境力量（The Power of Contexts）** 师生嵌在复杂且每日变动的人际互动网络中，日常突发事件与各地人员、教法、预算、领导力及社区支持差异共同制约跨校复制；[[Follow-Through Study|跟进研究]]（House et al., 1978）证实项目内不同站点间的学生成绩方差大于项目间方差。[[Argument_Berliner_2002_ER|(Berliner, 2002, p. 19)]]
-> - **普遍高阶交互（The Ubiquity of Interactions）** 课堂教学普遍涉及 10 至 15 阶双向交互作用，教学行为与学生特征、教师特征、课程材料及社区环境交织成[[Lee J. Cronbach|克隆巴赫]]所称的“镜子迷宫”（hall of mirrors）；赫尔姆克在 93 个中小学课堂中的评价焦虑研究显示，逐班相关系数从 −0.80 跨至 +0.45，跨班均值彻底遮蔽局部规律。[[Argument_Berliner_2002_ER|(Berliner, 2002, pp. 19–20)]]
+> - **普遍高阶交互（The Ubiquity of Interactions）** 课堂教学普遍涉及 10 至 15 阶双向交互作用，教学行为与学生特征、教师特征、课程材料及社区环境交织成[[Lee J. Cronbach|克隆巴赫]]所称的“镜子迷宫”（hall of mirrors）；赫尔姆克在 93 个中小学课堂中的[[Academic Anxiety|评价焦虑]]研究显示，逐班相关系数从 −0.80 跨至 +0.45，跨班均值彻底遮蔽局部规律。[[Argument_Berliner_2002_ER|(Berliner, 2002, pp. 19–20)]]
 > - **年代与发现的交互（[[Decade-by-Findings Interaction]]）** 社会、文化与思想环境变迁使原本在当时严谨扎实的实证研究在十余年间失去相关性，形成明显短于自然科学的发现半衰期。[[Argument_Berliner_2002_ER|(Berliner, 2002, p. 20)]]
 
 ---
@@ -116,7 +123,7 @@ updated: 2026-12-13
 > > 围绕教育研究是否因情境与交互而具有不同于自然科学的独特难度，物理教学研究者与教育学者存在直接对话。
 > >
 > > - **教育研究最难论（[[Argument_Berliner_2002_ER|Berliner, 2002]]）** 主张教育研究因地方情境不可控、课堂多阶交互与发现易过时，在跨情境预测上远难于物理、化学等学科（pp. 18–20）。
-> > - **硬科学前沿同构论（Wieman, 2014；引自 [[Argument_Peng_2015_RED|彭正梅, 2015]]）** 物理学家卡尔·维曼（Carl E. Wieman）认为前沿物理学同样充满混乱、不确定性与不可重复结果，教科书呈现的只是整理后的“穿着整洁的小男孩”；教育研究与生物学类似 100–150 年前的物理与化学，在有限信息下识别并控制重要变量、追求结果预测性的基本标准并无二致。
+> > - **硬科学前沿同构论（Wieman, 2014；引自 [[Argument_Peng_2015_RED|彭正梅, 2015]]）** 物理学家[[Carl E. Wieman|卡尔·维曼]]（Carl E. Wieman）认为前沿物理学同样充满混乱、不确定性与不可重复结果，教科书呈现的只是整理后的“穿着整洁的小男孩”；教育研究与生物学类似 100–150 年前的物理与化学，在有限信息下识别并控制重要[[Variable|变量]]、追求结果预测性的基本标准并无二致。
 
 > [!warning] 适用局限
 > 伯林纳本人强调，物理学家或地质学家在业内同样面对纷乱复杂的现场与激烈的理论争论，容易反驳外行将其学科称作“易做科学”的说法；“难做/易做”的比较核心在于跨物理情境与跨社会情境发现稳定规律的相对难度差异，不宜被曲解为贬低自然科学的研究挑战。[[Argument_Berliner_2002_ER|(Berliner, 2002, p. 19)]]
@@ -138,4 +145,4 @@ updated: 2026-12-13
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Berliner_2002_ER|Berliner (2002)]] — 首次系统提出难做科学与易做科学的区分，以情境力量、普遍高阶交互与年代-发现交互论证教育研究是最难做的科学（pp. 18–20）。
-> - [[Argument_Peng_2015_RED|彭正梅 (2015)]] — 梳理伯林纳“最难做的科学”与维曼（Wieman, 2014）“硬科学同构论”的交锋，并结合哈蒂二阶元分析与利特实践哲学界定实证科学的边界。
+> - [[Argument_Peng_2015_RED|彭正梅 (2015)]] — 梳理伯林纳“最难做的科学”与维曼（Wieman, 2014）“硬科学同构论”的交锋，并结合[[John Hattie|哈蒂]][[Meta-meta-analysis|二阶元分析]]与利特[[Praxis|实践哲学]]界定实证科学的边界。
