@@ -5536,6 +5536,8 @@
     "Christopher Ansell, 2000": "Christopher Ansell, 2000",
     "Christopher Harrison (2010)": "Christopher Harrison, 2010",
     "Christopher Harrison, 2010": "Christopher Harrison, 2010",
+    "Christopher Jencks (1972)": "Christopher Jencks, 1972",
+    "Christopher Jencks, 1972": "Christopher Jencks, 1972",
     "Christopher Lubienski (2019)": "Christopher Lubienski, 2019",
     "Christopher Lubienski, 2019": "Christopher Lubienski, 2019",
     "Christopher Martin (2018)": "Christopher Martin, 2018",
@@ -5900,8 +5902,6 @@
     "Coleman (1990)": "Coleman, 1990",
     "Coleman (1991)": "Coleman, 1991",
     "Coleman (2009)": "Coleman, 2009",
-    "Coleman Report (1966)": "Coleman Report, 1966",
-    "Coleman Report, 1966": "Coleman Report, 1966",
     "Coleman et al. (1966)": "Coleman et al., 1966",
     "Coleman et al., 1966": "Coleman et al., 1966",
     "Coleman, 1988": "Coleman, 1988",
@@ -7711,7 +7711,9 @@
     "Downes & Roberts, 2018": "Downes & Roberts, 2018",
     "Downey (2025)": "Downey, 2025",
     "Downey et al. (2004)": "Downey et al., 2004",
+    "Downey et al. (2008)": "Downey et al., 2008",
     "Downey et al., 2004": "Downey et al., 2004",
+    "Downey et al., 2008": "Downey et al., 2008",
     "Downey, 2025": "Downey, 2025",
     "Downs (1974)": "Downs, 1974",
     "Downs (2016)": "Downs, 2016",
@@ -8535,11 +8537,9 @@
     "Ergen & Kanadli, 2017": "Ergen & Kanadli, 2017",
     "Eribon (2009)": "Eribon, 2009",
     "Eribon, 2009": "Eribon, 2009",
-    "Eric Hanushek (1992)": "Eric Hanushek, 1992",
     "Eric Hanushek (2005)": "Eric Hanushek, 2005",
     "Eric Hanushek et al. (2014)": "Eric Hanushek et al., 2014",
     "Eric Hanushek et al., 2014": "Eric Hanushek et al., 2014",
-    "Eric Hanushek, 1992": "Eric Hanushek, 1992",
     "Eric Hanushek, 2005": "Eric Hanushek, 2005",
     "Eric Schickler (2001a)": "Eric Schickler, 2001a",
     "Eric Schickler (2001b)": "Eric Schickler, 2001b",
@@ -12759,8 +12759,6 @@
     "Hippach-Schneider & Schneider, 2018": "Hippach-Schneider & Schneider, 2018",
     "Hippach-Schneider (2018)": "Hippach-Schneider, 2018",
     "Hippach-Schneider, 2018": "Hippach-Schneider, 2018",
-    "Hippel & Hughes (2008)": "Hippel & Hughes, 2008",
-    "Hippel & Hughes, 2008": "Hippel & Hughes, 2008",
     "Hippel et al. (2007)": "Hippel et al., 2007",
     "Hippel et al., 2007": "Hippel et al., 2007",
     "Hirai (2024)": "Hirai, 2024",
@@ -16560,8 +16558,6 @@
     "Lauder et al., 2006": "Lauder et al., 2006",
     "Lauder, 2007": "Lauder, 2007",
     "Lauder, 2015": "Lauder, 2015",
-    "Lauen & Gaddis (2013)": "Lauen & Gaddis, 2013",
-    "Lauen & Gaddis, 2013": "Lauen & Gaddis, 2013",
     "Lauer et al. (2004)": "Lauer et al., 2004",
     "Lauer et al. (2006)": "Lauer et al., 2006",
     "Lauer et al., 2004": "Lauer et al., 2004",
@@ -17778,6 +17774,8 @@
     "Lubart et al. (2011)": "Lubart et al., 2011",
     "Lubart et al., 2011": "Lubart et al., 2011",
     "Lubart, 2014": "Lubart, 2014",
+    "Lubienski & Lubienski (2013)": "Lubienski & Lubienski, 2013",
+    "Lubienski & Lubienski, 2013": "Lubienski & Lubienski, 2013",
     "Lubienski & Malin (2022)": "Lubienski & Malin, 2022",
     "Lubienski & Malin, 2022": "Lubienski & Malin, 2022",
     "Lubienski (2009)": "Lubienski, 2009",
@@ -20106,8 +20104,6 @@
     "Mowery et al., 2004": "Mowery et al., 2004",
     "Moyles (2002)": "Moyles, 2002",
     "Moyles, 2002": "Moyles, 2002",
-    "Moynihan Report (1965)": "Moynihan Report, 1965",
-    "Moynihan Report, 1965": "Moynihan Report, 1965",
     "Mubarok (2017)": "Mubarok, 2017",
     "Mubarok, 2017": "Mubarok, 2017",
     "Mueller (1976)": "Mueller, 1976",
@@ -20484,8 +20480,6 @@
     "Nathaniel L. Gage, 1989": "Nathaniel L. Gage, 1989",
     "National Bureau of Statistics of China (2021)": "National Bureau of Statistics of China, 2021",
     "National Bureau of Statistics of China, 2021": "National Bureau of Statistics of China, 2021",
-    "National Commission on Excellence in Education (1984)": "National Commission on Excellence in Education, 1984",
-    "National Commission on Excellence in Education, 1984": "National Commission on Excellence in Education, 1984",
     "National Education Association (2012)": "National Education Association, 2012",
     "National Education Association, 2012": "National Education Association, 2012",
     "National Education Policy Center (2019)": "National Education Policy Center, 2019",
@@ -59498,7 +59492,6 @@
         "wiki/arguments/books/Parreira do Amaral(Ed.)_2022_Springer/Argument_Amos_2022_Springer.md",
         "wiki/arguments/journal-articles/Peking University Education Review/Argument_Xie_2017_PKUER.md",
         "wiki/arguments/journal-articles/Sociology of Education/Argument_Downey_2016_SoE.md",
-        "wiki/facts/us/Coleman Report 1966.md",
         "wiki/methods/qualitative/Critical Ethnography.md",
         "wiki/theories/sociology-of-education/Refraction Framework.md"
       ],
@@ -73590,6 +73583,21 @@
       ],
       "title": ""
     },
+    "Christopher Jencks, 1972": {
+      "aliases": [
+        "Christopher Jencks, 1972",
+        "Christopher Jencks (1972)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Christopher Jencks, 1972"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/facts/us/Coleman Report 1966.md"
+      ],
+      "title": ""
+    },
     "Christopher Lubienski, 2019": {
       "aliases": [
         "Christopher Lubienski, 2019",
@@ -76211,21 +76219,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/curriculum/College and Career Readiness.md"
-      ],
-      "title": ""
-    },
-    "Coleman Report, 1966": {
-      "aliases": [
-        "Coleman Report, 1966",
-        "Coleman Report (1966)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Coleman Report, 1966"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/facts/us/Coleman Report 1966.md"
       ],
       "title": ""
     },
@@ -89622,6 +89615,21 @@
       ],
       "title": ""
     },
+    "Downey et al., 2008": {
+      "aliases": [
+        "Downey et al., 2008",
+        "Downey et al. (2008)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Downey et al., 2008"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/facts/us/Coleman Report 1966.md"
+      ],
+      "title": ""
+    },
     "Downey, 2025": {
       "aliases": [
         "Downey, 2025",
@@ -95711,21 +95719,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/facts/finland/1979 Finnish Teacher Education Reform.md"
-      ],
-      "title": ""
-    },
-    "Eric Hanushek, 1992": {
-      "aliases": [
-        "Eric Hanushek, 1992",
-        "Eric Hanushek (1992)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Eric Hanushek, 1992"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/facts/us/Coleman Report 1966.md"
       ],
       "title": ""
     },
@@ -103860,7 +103853,6 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/facts/us/Coleman Report 1966.md",
         "wiki/facts/us/Tennessee STAR Project 1985-1989.md"
       ],
       "title": ""
@@ -127056,21 +127048,6 @@
         "wiki/arguments/journal-articles/Research in Comparative and International Education/Argument_Hippach-Schneider_Rieder_2022_RCIE.md"
       ],
       "title": "Tertiäre Bildung von morgen - ein deutsch-schweizerischer Vergleich"
-    },
-    "Hippel & Hughes, 2008": {
-      "aliases": [
-        "Hippel & Hughes, 2008",
-        "Hippel & Hughes (2008)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Hippel & Hughes, 2008"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/facts/us/Coleman Report 1966.md"
-      ],
-      "title": ""
     },
     "Hippel et al., 2007": {
       "aliases": [
@@ -154769,21 +154746,6 @@
       ],
       "title": "Human Capital Theory, the Power of Transnational Companies and a Political Response in Relation to Education and Economic Development"
     },
-    "Lauen & Gaddis, 2013": {
-      "aliases": [
-        "Lauen & Gaddis, 2013",
-        "Lauen & Gaddis (2013)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Lauen & Gaddis, 2013"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/facts/us/Coleman Report 1966.md"
-      ],
-      "title": ""
-    },
     "Lauer et al., 2004": {
       "aliases": [
         "Lauer et al., 2004",
@@ -163604,6 +163566,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Thinking Skills and Creativity/Argument_Guo_2025_TSC.md"
+      ],
+      "title": ""
+    },
+    "Lubienski & Lubienski, 2013": {
+      "aliases": [
+        "Lubienski & Lubienski, 2013",
+        "Lubienski & Lubienski (2013)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Lubienski & Lubienski, 2013"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/facts/us/Coleman Report 1966.md"
       ],
       "title": ""
     },
@@ -180685,21 +180662,6 @@
       ],
       "title": ""
     },
-    "Moynihan Report, 1965": {
-      "aliases": [
-        "Moynihan Report, 1965",
-        "Moynihan Report (1965)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Moynihan Report, 1965"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/facts/us/Coleman Report 1966.md"
-      ],
-      "title": ""
-    },
     "Mubarok, 2017": {
       "aliases": [
         "Mubarok, 2017",
@@ -183464,21 +183426,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Chinese Studies Journal/Argument_Velasco_2022_CSJ.md"
-      ],
-      "title": ""
-    },
-    "National Commission on Excellence in Education, 1984": {
-      "aliases": [
-        "National Commission on Excellence in Education, 1984",
-        "National Commission on Excellence in Education (1984)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "National Commission on Excellence in Education, 1984"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/facts/us/Coleman Report 1966.md"
       ],
       "title": ""
     },
@@ -213597,8 +213544,7 @@
       "isbn": "9780394722269",
       "seen_in": [
         "wiki/arguments/journal-articles/Peking University Education Review/Argument_Xie_2017_PKUER.md",
-        "wiki/concepts/sociology-of-education/Hopelessness in Schooling.md",
-        "wiki/facts/us/Coleman Report 1966.md"
+        "wiki/concepts/sociology-of-education/Hopelessness in Schooling.md"
       ],
       "title": "Blaming the Victim"
     },
@@ -268224,7 +268170,8 @@
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Terhart_2011_JCS.md",
         "wiki/arguments/journal-articles/Nordic Psychology/Argument_Nielsen_2021_NordPsych.md",
         "wiki/arguments/journal-articles/Zeitschrift für Erziehungswissenschaft/Argument_Wecker_2016_ZfE.md",
-        "wiki/concepts/instruction-pedagogy/Constructivist Instruction.md"
+        "wiki/concepts/instruction-pedagogy/Constructivist Instruction.md",
+        "wiki/facts/us/Coleman Report 1966.md"
       ],
       "title": ""
     },

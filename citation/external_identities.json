@@ -15906,7 +15906,6 @@
         "wiki/arguments/books/Parreira do Amaral(Ed.)_2022_Springer/Argument_Amos_2022_Springer.md",
         "wiki/arguments/journal-articles/Peking University Education Review/Argument_Xie_2017_PKUER.md",
         "wiki/arguments/journal-articles/Sociology of Education/Argument_Downey_2016_SoE.md",
-        "wiki/facts/us/Coleman Report 1966.md",
         "wiki/methods/qualitative/Critical Ethnography.md",
         "wiki/theories/sociology-of-education/Refraction Framework.md"
       ],
@@ -24330,6 +24329,14 @@
       ],
       "title": ""
     },
+    "Christopher Jencks, 1972": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/facts/us/Coleman Report 1966.md"
+      ],
+      "title": ""
+    },
     "Christopher Lubienski, 2019": {
       "doi": "",
       "isbn": "",
@@ -25890,14 +25897,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/curriculum/College and Career Readiness.md"
-      ],
-      "title": ""
-    },
-    "Coleman Report, 1966": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/facts/us/Coleman Report 1966.md"
       ],
       "title": ""
     },
@@ -33828,6 +33827,14 @@
       ],
       "title": ""
     },
+    "Downey et al., 2008": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/facts/us/Coleman Report 1966.md"
+      ],
+      "title": ""
+    },
     "Downey, 2025": {
       "doi": "",
       "isbn": "",
@@ -37428,14 +37435,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/facts/finland/1979 Finnish Teacher Education Reform.md"
-      ],
-      "title": ""
-    },
-    "Eric Hanushek, 1992": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/facts/us/Coleman Report 1966.md"
       ],
       "title": ""
     },
@@ -42263,7 +42262,6 @@
       "doi": "",
       "isbn": "",
       "seen_in": [
-        "wiki/facts/us/Coleman Report 1966.md",
         "wiki/facts/us/Tennessee STAR Project 1985-1989.md"
       ],
       "title": ""
@@ -56129,14 +56127,6 @@
         "wiki/arguments/journal-articles/Research in Comparative and International Education/Argument_Hippach-Schneider_Rieder_2022_RCIE.md"
       ],
       "title": "Tertiäre Bildung von morgen - ein deutsch-schweizerischer Vergleich"
-    },
-    "Hippel & Hughes, 2008": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/facts/us/Coleman Report 1966.md"
-      ],
-      "title": ""
     },
     "Hippel et al., 2007": {
       "doi": "",
@@ -72705,14 +72695,6 @@
       ],
       "title": "Human Capital Theory, the Power of Transnational Companies and a Political Response in Relation to Education and Economic Development"
     },
-    "Lauen & Gaddis, 2013": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/facts/us/Coleman Report 1966.md"
-      ],
-      "title": ""
-    },
     "Lauer et al., 2004": {
       "datasets": [
         "metax:S0633"
@@ -78063,6 +78045,14 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Thinking Skills and Creativity/Argument_Guo_2025_TSC.md"
+      ],
+      "title": ""
+    },
+    "Lubienski & Lubienski, 2013": {
+      "doi": "",
+      "isbn": "",
+      "seen_in": [
+        "wiki/facts/us/Coleman Report 1966.md"
       ],
       "title": ""
     },
@@ -88303,14 +88293,6 @@
       ],
       "title": ""
     },
-    "Moynihan Report, 1965": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/facts/us/Coleman Report 1966.md"
-      ],
-      "title": ""
-    },
     "Mubarok, 2017": {
       "datasets": [
         "eef:oral-language-interventions"
@@ -89925,14 +89907,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Chinese Studies Journal/Argument_Velasco_2022_CSJ.md"
-      ],
-      "title": ""
-    },
-    "National Commission on Excellence in Education, 1984": {
-      "doi": "",
-      "isbn": "",
-      "seen_in": [
-        "wiki/facts/us/Coleman Report 1966.md"
       ],
       "title": ""
     },
@@ -107773,8 +107747,7 @@
       "isbn": "9780394722269",
       "seen_in": [
         "wiki/arguments/journal-articles/Peking University Education Review/Argument_Xie_2017_PKUER.md",
-        "wiki/concepts/sociology-of-education/Hopelessness in Schooling.md",
-        "wiki/facts/us/Coleman Report 1966.md"
+        "wiki/concepts/sociology-of-education/Hopelessness in Schooling.md"
       ],
       "title": "Blaming the Victim"
     },
@@ -140564,7 +140537,8 @@
         "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Terhart_2011_JCS.md",
         "wiki/arguments/journal-articles/Nordic Psychology/Argument_Nielsen_2021_NordPsych.md",
         "wiki/arguments/journal-articles/Zeitschrift für Erziehungswissenschaft/Argument_Wecker_2016_ZfE.md",
-        "wiki/concepts/instruction-pedagogy/Constructivist Instruction.md"
+        "wiki/concepts/instruction-pedagogy/Constructivist Instruction.md",
+        "wiki/facts/us/Coleman Report 1966.md"
       ],
       "title": ""
     },
