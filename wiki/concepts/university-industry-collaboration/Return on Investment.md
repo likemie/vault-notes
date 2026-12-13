@@ -249,7 +249,7 @@ updated: 2026-12-13
 ---
 
 > [!dev-timeline] 概念演变历程
-> - **1960–1974 — [[Human Capital Theory|人力资本理论]]奠基与明瑟收益率模型** 西奥多·舒尔茨（Theodore W. Schultz, 1961）与加里·贝克尔（Gary S. Becker, 1964）提出人力资本投资分析；雅各布·明瑟（Jacob Mincer, 1974）确立半对数收入方程，将[[Educational Level|受教育年限]]与工作经验转化为边际收益率，奠定了微观实证测算的标准模型。
+> - **1960–1974 — [[Human Capital Theory|人力资本理论]]确立与明瑟收益率模型** 西奥多·舒尔茨（Theodore W. Schultz, 1961）与加里·贝克尔（Gary S. Becker, 1964）提出人力资本投资分析；雅各布·明瑟（Jacob Mincer, 1974）确立半对数收入方程，将[[Educational Level|受教育年限]]与工作经验转化为边际收益率，确立了微观实证测算的标准模型。
 > - **1980–1990s — [[World Bank|世界银行]]放贷帝国与全球数据库霸权** 1980 年世行发布《教育部门政策文件》，高级顾问普萨查罗普洛斯（[[George Psacharopoulos]]）建立起跨越 139 个国家的全球教育收益率大样本库；世行借此推行“初等教育优先于高等教育”的放贷处方，将收益率测算转化为跨国技术官僚执法的核心依据。[[Argument_Steiner-Khamsi_2024_CE|(Steiner-Khamsi, Martens, et al., 2024, pp. 541–542)]]
 > - **1990s — [[OECD|经合组织]][[Knowledge-Based Economy|知识经济]][[Social Imaginary|社会想象]]与教育投资回报[[Paradigm|范式]]确立** 经合组织将教育政策重心转向“知识经济的社会想象”，系统评估国家教育系统在培养生产性人力资本方面的投资回报率（ROI）；教育经费被彻底从福利国家的“社会消费”重塑为驱动国家经济增长的“战略投资”，推动了全球范围内的产出绩效问责与成本分担改革。[[Argument_Rizvi_Lingard_2009_OECDEducationPolicy|(Rizvi & Lingard, 2009, pp. 442, 449–450)]]
 > - **2000s — [[Knowledge-Based Economy|知识经济]]与产学协同指标[[Counterfactual|反事实]]转向** 美国大学与产业示范伙伴关系（[[University Industry Demonstration Partnership]]，UIDP）提出超越单纯专利与文章计数，引入[[Counterfactual|反事实]]（Counterfactual）与影响额外性（Additionality）分析，强调根据利益相关者定制定制化叙事指标。[[Argument_OxfordUIDP_2019_UIPartnerships|(Oxford & UIDP, 2019, pp. 11–12)]]

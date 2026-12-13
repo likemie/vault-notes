@@ -107,7 +107,7 @@ updated: 2026-12-13
 ---
 
 > [!thought-timeline] 思想发展
-> - **2000–2010 — 后现代[[Epistemology|认识论]]反思与[[John Dewey|杜威]][[Pragmatic Paradigm|实用主义]]奠基** 此阶段主要回应后现代文化转向下学习与评价的关系，并借助实用主义重思民主社会的教育意义。
+> - **2000–2010 — 后现代[[Epistemology|认识论]]反思与[[John Dewey|杜威]][[Pragmatic Paradigm|实用主义]]转向** 此阶段主要回应后现代文化转向下学习与评价的关系，并借助实用主义重思民主社会的教育意义。
 >   - **代表著作** *Learning and assessment in [[Postmodernism|postmodern]] education* (2003); *Imagination and judgment: Intelligent transactions in a democratic context* (2012).
 >   - **关键概念／方法** [[Postmodernism]], [[Pragmatic Paradigm]], [[John Dewey]], 哲学概念分析, 判断力
 >   - **阶段转向** 从早期的后现代认识论解构，转向借助杜威实用主义阐发智能交易与被动承受（undergoing）的教育价值。

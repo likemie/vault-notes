@@ -115,7 +115,7 @@ updated: 2026-12-13
 ---
 
 > [!dev-timeline] 概念演变
-> - **2001 年 — [[Construct|构念]]奠基** 布莱斯·克罗宁（Blaise Cronin）在《JASIST》撰文正式提出“超署名（Hyperauthorship）”，探讨其对学术交流结构的深层冲击。
+> - **2001 年 — [[Construct|构念]]提出** 布莱斯·克罗宁（Blaise Cronin）在《JASIST》撰文正式提出“超署名（Hyperauthorship）”，探讨其对学术交流结构的深层冲击。
 > - **2014 年 — 机制形式化** 斯塔莎·米洛耶维奇（Stasa Milojević）在《PNAS》提出[[Core and Extended Teams Model|核心与扩展团队模型]]，从统计物理角度形式化解释千人巨型团队的幂律生成过程。[[Argument_Wang_Barabasi_2021_Cambridge_Unit05|(Wang & Barabási, 2021, pp. 125–127)]]
 > - **2015 年 — 历史峰值事件** CERN 大型强子对撞机 ATLAS 与 CMS 合作组发表 5,154 人联合署名论著，创下单篇学术论著署名人数历史纪录。[[Argument_Wang_Barabasi_2021_Cambridge_Unit05|(Wang & Barabási, 2021, pp. 124–125)]]
 

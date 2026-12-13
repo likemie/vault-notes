@@ -80,7 +80,7 @@ updated: 2026-12-13
 ---
 
 > [!claim] 核心干预／机制假说
-> DeSeCo 确立了以“[[Reflexivity\|反思性]]（Reflexivity）”为轴心的[[21st Century Skills and Competencies Discourse\|核心素养]]建构假说：能力不仅仅是割裂的认知技能或行为技巧，而是个体在复杂多变的情境中调动认知资源、心理社会资源、道德伦理与实际操作经验的综合心理构架，能够划分为三大互相关联的核心能力范畴。
+> DeSeCo 确立了以“[[Reflexivity\|反思性]]（Reflexivity）”为轴心的[[21st Century Skills and Competencies Discourse\|核心素养]]建构假说：能力超越割裂的认知技能或行为技巧，表现为个体在复杂多变的情境中调动认知资源、心理社会资源、道德伦理与实际操作经验的综合心理构架，能够划分为三大互相关联的核心能力范畴。
 
 > [!policy-design] 方案设计
 > - **项目目标** 界定现代社会中个体成功生活与社会健全运转所需的核心素养，为[[OECD\|经合组织]]跨国[[Performance Indicators\|教育指标]]与 [[PISA]] 测评体系奠定坚实的跨[[Discipline-Based Theory\|学科理论]]基础。
@@ -96,9 +96,9 @@ updated: 2026-12-13
 ---
 
 > [!dev-timeline] 项目推进历程
-> - **1997–1999 — 理论立项与跨学科概念奠基期** [[OECD\|经合组织]]教育委员会委托瑞士联邦统计局设立项目秘书处；1999 年在日内瓦召开首届 DeSeCo 国际研讨会，邀请人类学家、社会学家（如 Franz Weinert）与经济学家对[[21st Century Skills and Competencies Discourse\|核心素养]]展开[[Ontology\|本体论]]与[[Epistemology\|认识论]]论证。
+> - **1997–1999 — 理论立项与跨学科概念确立期** [[OECD\|经合组织]]教育委员会委托瑞士联邦统计局设立项目秘书处；1999 年在日内瓦召开首届 DeSeCo 国际研讨会，邀请人类学家、社会学家（如 Franz Weinert）与经济学家对[[21st Century Skills and Competencies Discourse\|核心素养]]展开[[Ontology\|本体论]]与[[Epistemology\|认识论]]论证。
 > - **2000–2001 — 国家政策审议与国别咨询扩展期** 伴随第一轮 [[PISA]] 测验的实施，DeSeCo 面向经合组织各成员国展开大规模国别政策咨询，出版首部里程碑专著《定义和选择关键能力》（*Defining and Selecting Key Competencies*, 2001），系统总结各学派对素养概念的争论。
-> - **2002–2003 — 框架统合、终期成果发布与机制化交割** 2003 年出版终期综合报告《为了成功人生与健全社会的核心素养》（*Key Competencies for a Successful Life and a Well-Functioning Society*），正式确立三大能力范畴；随后项目秘书处宣告解散，其研发成果机制化交割给经合组织教育与技能司，全面融入 PISA 测评与各成员国课程改革。
+> - **2002–2003 — 框架整合、终期成果发布与机制化交割** 2003 年出版终期综合报告《为了成功人生与健全社会的核心素养》（*Key Competencies for a Successful Life and a Well-Functioning Society*），正式确立三大能力范畴；随后项目秘书处宣告解散，其研发成果机制化交割给经合组织教育与技能司，全面融入 PISA 测评与各成员国课程改革。
 > - **2004–至今 — 全球扩散与北欧政策渗透** [[EU|欧盟]]委员会依据 DeSeCo 蓝图于 2006 年颁布《欧洲[[Lifelong Learning\|终身学习]]核心素养建议》，全球数十个国家启动“能力导向课程改革”；在北欧教育改革周期中，DeSeCo 成为各国政府合法化外部借力的绝对权威[[Document|文献]]。[[Argument_Steiner-Khamsi_2024_CE\|(Steiner-Khamsi, Martens, et al., 2024, pp. 547–548)]]
 
 ---
@@ -139,7 +139,7 @@ updated: 2026-12-13
 > > 批判学者指责 DeSeCo 框架带有浓厚的新自由主义与西方后工业社会色彩，将个人主义与经济理性隐性设定为全球通用基准，贬低了非西方社会的社群价值。
 > >
 > > - **批判文化学者** 质疑“自主行动”与“个人反思”在集体主义或传统社会中的适用性，警惕西方知识霸权的全球扩张。
-> > - **项目研发团队（Rychen & Salganik, 2003）** 辩护称[[Reflexivity\|反思性]]并非个人主义独有，而是现代复杂多元社会中所有公民化解冲突与适应变革所必需的心理社会资源。
+> > - **项目研发团队（Rychen & Salganik, 2003）** 辩护称[[Reflexivity\|反思性]]面向现代复杂多元社会中所有公民化解冲突与适应变革的需求，具有普遍的心理社会意义。
 >
 > > [!axis] 哲学复杂性与量化测验还原论的张力
 > > DeSeCo 所建构的能力包含丰富的态度、动机与伦理维度，但在转译为 [[PISA]] 等跨国纸笔测验时，往往被大幅还原为狭隘的认知技巧与分数排名。
@@ -147,7 +147,7 @@ updated: 2026-12-13
 > > - **教育哲学家** 批评测验实践[[Alienation|异化]]了 DeSeCo 的初衷，丢弃了[[Reflective Thinking\|反思性思维]]的批判灵魂，沦为技术官僚的管治工具。
 
 > [!lessons] 经验教训与启示
-> - **理论建构的政治生命力** DeSeCo 的成功表明，国际组织必须依托长周期的跨[[Discipline-Based Theory|学科基础理论]]沉淀，才能为后续的大规模指标规制赢得长达数十年的学理合法性。
+> - **理论建构的政治生命力** DeSeCo 的成功表明，国际组织必须依托长周期的跨[[Discipline-Based Theory|学科基础理论]]积累，才能为后续的大规模指标规制赢得长达数十年的学理合法性。
 > - **主权[[Policy Translation|政策转译]]的异化风险** 顶层概念极易被主权国家作为推卸本土改革争议的“外部合法化盾牌”，引发名义采纳与实践脱嵌（decoupling）。
 
 ---

@@ -86,9 +86,9 @@ updated: 2026-12-13
 ---
 
 > [!dev-timeline] 概念演变
-> - **古代至 18 世纪 — 古典起源与“有趣之物”** [[Aristotle|亚里士多德]]（《诗学》1448b）指出对丑陋对象的成功再现能带来快感；[[Plotinus|普罗提诺]]将丑归因于灵魂沉入肉体；18 世纪[[Poetics|诗学]]将丑视为美的反面与“有趣之物”（interesting）；1795 年弗里德里希·施莱格尔《论希腊诗的研究》成为德国唯心论语境下丑学的奠基文本之一。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, p. 105)]]
+> - **古代至 18 世纪 — 古典起源与“有趣之物”** [[Aristotle|亚里士多德]]（《诗学》1448b）指出对丑陋对象的成功再现能带来快感；[[Plotinus|普罗提诺]]将丑归因于灵魂沉入肉体；18 世纪[[Poetics|诗学]]将丑视为美的反面与“有趣之物”（interesting）；1795 年弗里德里希·施莱格尔《论希腊诗的研究》成为德国唯心论语境下丑学的开山文本之一。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, p. 105)]]
 > - **1830 — 黑格尔派体系化开端** 克里斯蒂安·赫尔曼·魏塞（Christian Hermann Weisse）在《美学体系》中论证美是[[The Sublime|崇高]]（美向真善过渡）与丑（美因恶而扭曲）的共同根基，而丑标志着崇高向滑稽的过渡。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, p. 106)]]
-> - **1853 — 罗森克兰茨《丑的美学》高峰** 罗森克兰茨建立复杂严谨的丑的形态学体系，系统剖析丑与美、伦理及喜剧的关系，并在论证总体性依赖丑时为独立丑学奠基。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, pp. 106–108)]]
+> - **1853 — 罗森克兰茨《丑的美学》高峰** 罗森克兰茨建立复杂严谨的丑的形态学体系，系统剖析丑与美、伦理及喜剧的关系，并在论证总体性依赖丑时确立了独立丑学体系。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, pp. 106–108)]]
 > - **1872–1889 — [[Friedrich Nietzsche|尼采]]的过渡与生理学重释** 尼采在《悲剧的诞生》（§24）将音乐不和谐音收编进和谐总体，尚未超越罗森克兰茨；晚期则脱离黑格尔派否定性框架，把丑直接界定为生命能量衰竭与颓废。[[Argument_Hammermeister_2002_Cambridge_Ch07|(Hammermeister, 2002, pp. 142, 145–146)]]
 > - **20 世纪 — 阿多诺的现代主义反转** 阿多诺针对现代艺术彻底反转罗森克兰茨的命题，断言当代艺术中的美总是从丑之中产生。[[Argument_Hammermeister_2002_Cambridge_Ch05|(Hammermeister, 2002, pp. 106–107)]]
 

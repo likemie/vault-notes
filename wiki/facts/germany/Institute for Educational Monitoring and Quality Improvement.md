@@ -83,7 +83,7 @@ updated: 2026-12-13
 ---
 
 > [!dev-timeline] 组织发展与职能演进
-> - **2006–2010 — 创设奠基与测评体系本土化** 依据 [[Standing Conference of the Ministers of Education and Cultural Affairs\|KMK]] 2006 年[[Gesamtstrategie zum Bildungsmonitoring\|国家教育监测总体战略]]正式创设，整合汉堡原有的分散评估机构。初期聚焦于研发契合汉堡[[Dual School System\|双轨制学制]]的 KERMIT（Kompetenzen ermitteln）全州统一能力诊断测试，确立从小学到高中的标准化测评基准。
+> - **2006–2010 — 机构创设与测评体系本土化** 依据 [[Standing Conference of the Ministers of Education and Cultural Affairs\|KMK]] 2006 年[[Gesamtstrategie zum Bildungsmonitoring\|国家教育监测总体战略]]正式创设，整合汉堡原有的分散评估机构。初期聚焦于研发契合汉堡[[Dual School System\|双轨制学制]]的 KERMIT（Kompetenzen ermitteln）全州统一能力诊断测试，确立从小学到高中的标准化测评基准。
 > - **2011–2018 — [[Data Infrastructure\|数据基础设施]]制度化与社会指数研发** 主导开发“汉堡社会指数”（Hamburger Sozialindex），依据全州普查家庭背景数据将全州学校划分为 1–6 级，奠定了补偿性教育资源精准配置的科学基石；同步上线面向校长的“学校一览表”（SchÜb）数字化概览系统，推动数据向[[School Autonomy|校本管理]]下沉（[[Argument_Hartong_Forschler_2019_BDS\|Hartong & Förschler, 2019, pp. 5–6]]）。
 > - **2019–至今 — 跨国比较视域下的形成性模式示范与深层协同** 在[[Transnational Education|跨国教育]]治理研究中，IfBQ 被广泛确立为欧洲低利害形成性治理的典范（[[Argument_Kelly_2025_ROE\|Kelly et al., 2025]]）。该机构在坚持去排名、去高利害淘汰的前提下，与汉堡州立师训与学校发展研究所（Landesinstitut für Lehrerbildung und Schulentwicklung, LI）深度协同，为基层校长开展同侪案例会商（Kollegiale Fallberatung）提供客观实证支撑。
 
@@ -116,7 +116,7 @@ updated: 2026-12-13
 > [!citation-card] 汉堡数据治理的形成性定位
 > 汉堡[[Data Infrastructure\|教育数据基础设施]]的设计原则是为学校改进提供镜像，而非建立优胜劣汰的竞争市场：
 > 
-> 数据不是用来公开羞辱学校或制造排名的杠杆，而是为学校管理者和督导员提供一个客观的镜子，使他们能够识别薄弱环节并在统计相似学校的参照系中寻求专业支持。（[[Argument_Hartong_Forschler_2019_BDS\|Hartong & Förschler, 2019, p. 8]]）
+> 数据旨在为学校管理者和督导员提供客观镜鉴，帮助其识别薄弱环节并在统计相似学校的参照系中寻求专业支持，用于公开羞辱或制造排名有悖其初衷。（[[Argument_Hartong_Forschler_2019_BDS\|Hartong & Förschler, 2019, p. 8]]）
 > 
 > *Data are not designed as a leverage to publicly name and shame schools or create [[Global Universities Rankings\|league tables]], but as an objective mirror for school administrators and inspectors to identify vulnerabilities and seek professional support within the comparative frame of statistically similar schools.*
 

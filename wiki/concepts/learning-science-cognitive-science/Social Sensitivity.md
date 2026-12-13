@@ -115,7 +115,7 @@ updated: 2026-12-13
 ---
 
 > [!dev-timeline] 概念演变
-> - **2001 年 — 测量工具奠基** [[Simon Baron-Cohen|西蒙·巴伦-科恩]]（Simon Baron-Cohen）研发成人修订版眼区读心测试，确立社会敏感度的标准化客观测量[[Paradigm|范式]]。
+> - **2001 年 — 测量工具确立** [[Simon Baron-Cohen|西蒙·巴伦-科恩]]（Simon Baron-Cohen）研发成人修订版眼区读心测试，确立社会敏感度的标准化客观测量[[Paradigm|范式]]。
 > - **2010 年 — [[Team Science|团队科学]]突破** 阿妮塔·威廉姆斯·伍利（Anita Williams Woolley）在《Science》发表里程碑研究，首次将社会敏感度从个体特质拓展为预测群体集体智慧的核心组织[[Construct|构念]]。[[Argument_Wang_Barabasi_2021_Cambridge_Unit05|(Wang & Barabási, 2021, p. 117)]]
 > - **2021 年 — 科学学系统化整合** [[Dashun Wang|王大顺]]与[[Albert-László Barabási|巴拉巴西]]在《The [[Metascience|Science of Science]]》中系统总结社会敏感度与发言均等性对跨学科攻关团队的微观机理。[[Argument_Wang_Barabasi_2021_Cambridge_Unit05|(Wang & Barabási, 2021, p. 117)]]
 

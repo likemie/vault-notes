@@ -128,7 +128,7 @@ updated: 2026-12-13
 ---
 
 > [!concept-proposition] 命题二｜硬事实通过国际排名与[[Naming and Shaming in Education Governance|命名羞辱]]机制激活主权国家国内危机叙事实现远处规制
-> **软法规制与政治动员** 揭示跨国数字如何跨越国家内外边界，改变国内政治博弈格局并倒逼政策妥协。
+> **软法规制与政治动员** 揭示跨国数字如何跨越国家内外边界，改变国内政治博弈格局并促使政策妥协。
 
 > [!claim] Ydesen (2019); [[Argument_Grek_2009_JEdPolicy|Grek (2009)]]
 > **危机投射与[[Governing at a Distance\|远处治理]]** 跨国测验与指标库的规制力量源于定期发布的排名引发的公众震荡与国际声誉受损。面对排名下滑的硬数据，国内决策者难以回避问责，转而借用国际组织推介的政策处方平息危机，使国际组织达成了无需直接行政指令的远处治理。[[Argument_Steiner-Khamsi_2024_CE\|(Steiner-Khamsi, Martens, et al., 2024, pp. 542–543, 548)]]
