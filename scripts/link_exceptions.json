@@ -3011,6 +3011,10 @@
     {
       "sentence": "围绕教育有效性建构知识体系，首先依赖能够超越单一研究噪声的三层递进证据评价体系，其次依托涵盖环境、行动者与干预三个维度的因素分类框架以定位教师行动的优先级。",
       "target": "wiki/concepts/educational-psychology/Constructed Knowledge.md"
+    },
+    {
+      "sentence": "**度量与可信度校验（影响有多大）**",
+      "target": "wiki/concepts/research-methodology/Reliability.md"
     }
   ]
 }
