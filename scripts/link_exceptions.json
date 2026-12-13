@@ -2982,5 +2982,11 @@
       "sentence": "美国国家教育统计中心（National Center for Education Statistics，NCES）2012–2013 年数据显示，美国 88.8% 的 IB 学校为公立校，其中低收入学生占比 50%、少数族裔占 59%（西班牙裔 24%、非洲裔 25%）；低收入家庭 IB 学生大学入学率达 79%（高于全美平均 46%），非洲裔达 84%（高于全美平均 57%）（Gordon et al., 2015b）。",
       "target": "wiki/facts/global/EdStats.md"
     }
+  ],
+  "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Peng_Wu_2026_JHE.md": [
+    {
+      "sentence": "以有效性为核心建构教育知识体系是英美实证传统与德国经验科学转型共同汇聚的方向；可见的学习通过三层递进的证据评价、环境—行动者—干预三维因素体系、研究与实践双循环以及包含 评估性思维 在内的可见的学习模型，将分散的循证证据转化为教师的专业判断，并在概率性知识论下与规范性讨论共同构成成熟教育学的两个维度。",
+      "target": "wiki/concepts/curriculum/Theory of Knowledge.md"
+    }
   ]
 }
