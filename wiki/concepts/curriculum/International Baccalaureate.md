@@ -9,10 +9,10 @@ aliases:
 summary: "从国际学校共同资格发展而来的跨国课程与质量保障体系，通过课程核心、考试评价、区域支持和公共治理协调共同标准与地方实施。"
 type: concept
 domain: "curriculum"
-related_count: 59
-related_level: 5
-related_stars: "💎⭐⭐"
-related_color: "#fecdd3"
+related_count: 65
+related_level: 6
+related_stars: "💎💎"
+related_color: "#ddd6fe"
 tags:
   - subject/curriculum
   - level/k12
@@ -39,14 +39,17 @@ related_concepts:
   - "[[Teacher Support for Students]]"
   - "[[Student Motivation]]"
   - "[[Epistemology]]"
+  - "[[Aesthetic Education]]"
   - "[[Knowledge Questions]]"
   - "[[Open-Mindedness]]"
   - "[[Variable]]"
   - "[[Document]]"
   - "[[International Education]]"
+  - "[[International-mindedness]]"
 related_theories:
   - "[[Theory of Mind]]"
   - "[[Knowledge Building Theory]]"
+  - "[[Governmentality]]"
 related_methods:
   - "[[Fieldwork]]"
   - "[[Random Sampling]]"
@@ -58,10 +61,12 @@ related_persons:
   - "[[Michael S. Brown]]"
 related_facts:
   - "[[Chinese Academy of Sciences]]"
+  - "[[Zhongkao]]"
   - "[[International School of Geneva]]"
   - "[[UNESCO]]"
   - "[[Science Technology and Social Change Curriculum Pilot]]"
   - "[[Standing Conference of Governments of the International Baccalaureate]]"
+  - "[[Integrated Programme]]"
   - "[[International Schools Examination Syndicate]]"
   - "[[International Baccalaureate Six-Year Experiment]]"
   - "[[International Baccalaureate North America]]"
@@ -82,6 +87,7 @@ related_arguments:
   - "[[Argument_Cole_2015_AJE]]"
   - "[[Argument_Peterson_1987_OpenCourt_Ch05]]"
   - "[[Argument_Peterson_1987_OpenCourt_Ch06]]"
+  - "[[Argument_Wu_2022_SFE]]"
 confidence: high
 status: active
 created: 2026-05-17
@@ -129,7 +135,7 @@ updated: 2026-12-13
 ### 共同标准依靠功能分权和持续协作维持
 
 > [!info] 职能配置
-> IBO 在第二个十年逐渐把政策、考试和学校支持分配到不同节点。日内瓦负责中央行政和国际治理，巴斯集中考试业务，伦敦及其他区域办公室负责学校发展、培训和联络。分权没有把课程标准交给各国自行决定，是把不同工作放到语言、交通、人员和成本更合适的地点。[[Argument_Peterson_1987_OpenCourt_Ch07|Peterson (1987, Ch. 7, pp. 166–168, 185–187)]]
+> IBO 在第二个十年逐渐把政策、考试和学校支持分配到不同节点。日内瓦负责中央行政和国际治理，巴斯集[[Zhongkao|中考]]试业务，伦敦及其他区域办公室负责学校发展、培训和联络。分权没有把课程标准交给各国自行决定，是把不同工作放到语言、交通、人员和成本更合适的地点。[[Argument_Peterson_1987_OpenCourt_Ch07|Peterson (1987, Ch. 7, pp. 166–168, 185–187)]]
 
 > [!row-contrast] 课程共同性由不同组织节点共同生产
 > | 组织节点 | 主要职责 | 为共同标准提供的条件 | 主要边界 |
@@ -233,7 +239,7 @@ updated: 2026-12-13
 > **选课空间与实施能力共同决定创新能否进入文凭** 文凭各组要求已占用多数科目位置，而欧洲科学专业通常要求第二门科学，现代语言专业也可能要求额外语言；这些需求会占用第六科，使仅列在第六组的校本创新对相应学生实际上不可选。即使其他学校认同新课程价值，没有具备相关知识的教师、在职培训和后续交流也难以采用。课程因此既需被认可为满足较有弹性的科目分布要求，又需同步建设教师能力。营养科学推广未能扩散与后续[[Science Technology and Social Change Curriculum Pilot|科学、技术与社会变迁]]试点增加培训投入的对照，支持这一实施解释；撰写者对失败原因的判断有别于经过控制比较的因果验证。[[Argument_Peterson_1987_OpenCourt_Ch08|Peterson (1987, pp. 204–206)]]
 
 > [!claim] Peterson, A. D. C.
-> **跨学科课程不必等到各门学科完全掌握之后才开始** 古典学本来就结合语言、文学、历史与文化，地理也联系自然与社会知识，学科边界本身并不固定。多数学生不会进入研究生阶段，若把人类问题导向的综合学习延后到专业学习完成后，就会使他们失去这种教育机会。在文凭已有高级学科训练的条件下，提供一个可选的辅助层级综合课程，可以把学术学习联系到现实问题并增强[[Student Motivation|学习动机]]；这有别于要求所有学生放弃学科基础，也有别于已证实大学录取不受影响。[[Argument_Peterson_1987_OpenCourt_Ch08|Peterson (1987, pp. 205–207)]]
+> **跨学科课程不必等到各门学科完全掌握之后才开始** 古典学本来就结合语言、文学、历史与文化，地理也联系自然与社会知识，学科边界本身并不固定。多数学生不会进入研究生阶段，若把人类问题导向的综合学习延后到专业学习完成后，就会使他们失去这种教育机会。在文凭已有高级学科训练的条件下，提供一个可选的辅助层级[[Integrated Programme|综合课程]]，可以把学术学习联系到现实问题并增强[[Student Motivation|学习动机]]；这有别于要求所有学生放弃学科基础，也有别于已证实大学录取不受影响。[[Argument_Peterson_1987_OpenCourt_Ch08|Peterson (1987, pp. 205–207)]]
 
 ---
 
@@ -279,7 +285,7 @@ updated: 2026-12-13
 >
 >   [[Standing Conference of Governments of the International Baccalaureate|国际文凭政府常设会议]]把成员国会费与理事代表制度化；日内瓦中央行政、巴斯考试办公室和区域办事处形成职责分工。TOK、EE 与 [[Chinese Academy of Sciences|CAS]] 分别发展外部调节、外部评分和教师指导及活动档案等质量保障方式。1983 年超过 500,000 瑞士法郎的预期赤字仍迫使组织暂停课程开发、缩减总部人员并依靠特别拨款，说明制度成熟没有消除财政脆弱性。[[Argument_Peterson_1987_OpenCourt_Ch07|Peterson (1987, Ch. 7, pp. 161–168, 178–190)]]
 >
-> - **1994–2021 年　全学段项目矩阵、全球中心布局与治理术品牌化**
+> - **1994–2021 年　全学段项目矩阵、全球中心布局与[[Governmentality|治理术]]品牌化**
 >
 >   IBO 陆续推出中学项目（MYP，1994 年）、小学项目（PYP，1997 年）与职业相关课程（CP，2012 年），并在 2008 年设立海牙、新加坡、华盛顿特区三大全球中心及卡迪夫课程与评估中心；同时借助学习者培养目标、学习方式框架与出版物等福柯式治理术构建全球认同，推动跨国 K-12 教育品牌成型。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022)]]
 
@@ -302,7 +308,7 @@ updated: 2026-12-13
 
 > [!tension] 升学资格与[[Whole Person Education|全人教育]]的课程取向
 > - **大学选拔的压力** 学术专门化向高中课程下移，学校容易把高阶学术训练当作主要目标，辅助课程则为混班便利而沿用高级课程用途。
-> - **全人教育的要求** 来自广泛 IB 学校的批评要求加强行动、道德与审美教育，同时增加不同文化参与课程复审。[[United World Colleges|UWC]] 从创立以来也试图结合严格学术、社会服务、审美活动和国际意识；这些目标能否同时达成仍须看实际实施。[[Argument_Peterson_1987_OpenCourt_Ch08|Peterson (1987, pp. 199–204)]]
+> - **全人教育的要求** 来自广泛 IB 学校的批评要求加强行动、道德与[[Aesthetic Education|审美教育]]，同时增加不同文化参与课程复审。[[United World Colleges|UWC]] 从创立以来也试图结合严格学术、社会服务、审美活动和国际意识；这些目标能否同时达成仍须看实际实施。[[Argument_Peterson_1987_OpenCourt_Ch08|Peterson (1987, pp. 199–204)]]
 
 > [!warning] [[Theory of Knowledge|TOK]] 初期适应困难
 > 学生刚进入 TOK 时，可能因[[Knowledge Questions|知识问题]]的[[Open-Mindedness|开放性]]和反思要求而感到困惑。部分参与者把这种经历称为 TOK 冲击（TOK shock），并报告随着课程推进才逐渐理解其价值。该现象说明课程需要明确的学习支架，不能把初期困难自动解释为必要且有益的发展过程。[[Argument_Cole_2015_AJE|(Cole et al., 2015, p. 259)]]

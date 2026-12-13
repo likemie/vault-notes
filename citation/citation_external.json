@@ -4196,8 +4196,10 @@
     "Bunge, 1985": "Bunge, 1985",
     "Bunketorp (2015)": "Bunketorp, 2015",
     "Bunketorp, 2015": "Bunketorp, 2015",
-    "Bunnell et al. (2020)": "Bunnell et al., 2020",
-    "Bunnell et al., 2020": "Bunnell et al., 2020",
+    "Bunnell et al. (2020a)": "Bunnell et al., 2020a",
+    "Bunnell et al. (2020b)": "Bunnell et al., 2020b",
+    "Bunnell et al., 2020a": "Bunnell et al., 2020a",
+    "Bunnell et al., 2020b": "Bunnell et al., 2020b",
     "Burawoy (1998)": "Burawoy, 1998",
     "Burawoy et al. (2000)": "Burawoy et al., 2000",
     "Burawoy et al., 2000": "Burawoy et al., 2000",
@@ -4583,6 +4585,8 @@
     "Camargo et al., 2021": "Camargo et al., 2021",
     "Cambourne (1988)": "Cambourne, 1988",
     "Cambourne, 1988": "Cambourne, 1988",
+    "Cambridge & Thompson (2004)": "Cambridge & Thompson, 2004",
+    "Cambridge & Thompson, 2004": "Cambridge & Thompson, 2004",
     "Cambridge Assessment (2001)": "Cambridge Assessment, 2001",
     "Cambridge Assessment (2003)": "Cambridge Assessment, 2003",
     "Cambridge Assessment (2008)": "Cambridge Assessment, 2008",
@@ -10935,9 +10939,12 @@
     "Gordon Tullock (2005)": "Gordon Tullock, 2005",
     "Gordon Tullock, 2005": "Gordon Tullock, 2005",
     "Gordon et al. (2005)": "Gordon et al., 2005",
-    "Gordon et al. (2015)": "Gordon et al., 2015",
+    "Gordon et al. (2015a)": "Gordon et al., 2015a",
+    "Gordon et al. (2015b)": "Gordon et al., 2015b",
     "Gordon et al., 2005": "Gordon et al., 2005",
-    "Gordon et al., 2015": "Gordon et al., 2015",
+    "Gordon et al., 2015": "Gordon et al., 2015a",
+    "Gordon et al., 2015a": "Gordon et al., 2015a",
+    "Gordon et al., 2015b": "Gordon et al., 2015b",
     "Gordon, 1961": "Gordon, 1961",
     "Gordon, 1985": "Gordon, 1985",
     "Gordon, 2000": "Gordon, 2000",
@@ -12334,6 +12341,8 @@
     "Healy, 2001": "Healy, 2001",
     "Heaney (2005)": "Heaney, 2005",
     "Heaney, 2005": "Heaney, 2005",
+    "Heater (2004)": "Heater, 2004",
+    "Heater, 2004": "Heater, 2004",
     "Heath & Hindmarsh (2002)": "Heath & Hindmarsh, 2002",
     "Heath & Hindmarsh, 2002": "Heath & Hindmarsh, 2002",
     "Heath (1982)": "Heath, 1982",
@@ -13497,22 +13506,34 @@
     "IBE, 1925": "IBE, 1925",
     "IBM NORC (1955)": "IBM NORC, 1955",
     "IBM NORC, 1955": "IBM NORC, 1955",
+    "IBO (1982)": "IBO, 1982",
     "IBO (1986)": "IBO, 1986",
     "IBO (1988)": "IBO, 1988",
     "IBO (1996)": "IBO, 1996",
+    "IBO (1997)": "IBO, 1997",
     "IBO (1999)": "IBO, 1999",
     "IBO (2000)": "IBO, 2000",
+    "IBO (2001)": "IBO, 2001",
     "IBO (2007)": "IBO, 2007",
     "IBO (2011)": "IBO, 2011",
+    "IBO (2013)": "IBO, 2013",
     "IBO (2014)": "IBO, 2014",
+    "IBO (2018)": "IBO, 2018",
+    "IBO (2019)": "IBO, 2019",
+    "IBO, 1982": "IBO, 1982",
     "IBO, 1986": "IBO, 1986",
     "IBO, 1988": "IBO, 1988",
     "IBO, 1996": "IBO, 1996",
+    "IBO, 1997": "IBO, 1997",
     "IBO, 1999": "IBO, 1999",
     "IBO, 2000": "IBO, 2000",
+    "IBO, 2001": "IBO, 2001",
     "IBO, 2007": "IBO, 2007",
     "IBO, 2011": "IBO, 2011",
+    "IBO, 2013": "IBO, 2013",
     "IBO, 2014": "IBO, 2014",
+    "IBO, 2018": "IBO, 2018",
+    "IBO, 2019": "IBO, 2019",
     "ICEF (2016)": "ICEF, 2016",
     "ICEF, 2016": "ICEF, 2016",
     "ICMJE (2005)": "ICMJE, 2005",
@@ -18826,10 +18847,14 @@
     "Mayberry et al., 2011": "Mayberry et al., 2011",
     "Mayer (2003)": "Mayer, 2003",
     "Mayer (2004)": "Mayer, 2004",
+    "Mayer (2008)": "Mayer, 2008",
+    "Mayer (2010)": "Mayer, 2010",
     "Mayer et al. (2017)": "Mayer et al., 2017",
     "Mayer et al., 2017": "Mayer et al., 2017",
     "Mayer, 2003": "Mayer, 2003",
     "Mayer, 2004": "Mayer, 2004",
+    "Mayer, 2008": "Mayer, 2008",
+    "Mayer, 2010": "Mayer, 2010",
     "Mayer-Kuckuk (2023)": "Mayer-Kuckuk, 2023",
     "Mayer-Kuckuk, 2023": "Mayer-Kuckuk, 2023",
     "Mayfield (1987)": "Mayfield, 1987",
@@ -27365,6 +27390,8 @@
     "Stiglitz, 2002": "Stiglitz, 2002",
     "Stillar (1998)": "Stillar, 1998",
     "Stillar, 1998": "Stillar, 1998",
+    "Stillisano et al. (2011)": "Stillisano et al., 2011",
+    "Stillisano et al., 2011": "Stillisano et al., 2011",
     "Stockard et al. (2018a)": "Stockard et al., 2018a",
     "Stockard et al. (2018b)": "Stockard et al., 2018b",
     "Stockard et al., 2018": "Stockard et al., 2018a",
@@ -27988,10 +28015,14 @@
     "Tao et al., 2022": "Tao et al., 2022",
     "Tarabini et al. (2017)": "Tarabini et al., 2017",
     "Tarabini et al., 2017": "Tarabini et al., 2017",
-    "Tarc (2009)": "Tarc, 2009",
+    "Tarc (2009a)": "Tarc, 2009a",
+    "Tarc (2009b)": "Tarc, 2009b",
     "Tarc (2012)": "Tarc, 2012",
-    "Tarc, 2009": "Tarc, 2009",
+    "Tarc (2019)": "Tarc, 2019",
+    "Tarc, 2009a": "Tarc, 2009a",
+    "Tarc, 2009b": "Tarc, 2009b",
     "Tarc, 2012": "Tarc, 2012",
+    "Tarc, 2019": "Tarc, 2019",
     "Tarhan (2007)": "Tarhan, 2007",
     "Tarhan, 2007": "Tarhan, 2007",
     "Tarim (2008)": "Tarim, 2008",
@@ -29782,7 +29813,8 @@
     "Walker (2004)": "Walker, 2004",
     "Walker (2009a)": "Walker, 2009a",
     "Walker (2009b)": "Walker, 2009b",
-    "Walker (2011)": "Walker, 2011",
+    "Walker (2011a)": "Walker, 2011a",
+    "Walker (2011b)": "Walker, 2011b",
     "Walker et al. (2019)": "Walker et al., 2019",
     "Walker et al., 2019": "Walker et al., 2019",
     "Walker, 1980": "Walker, 1980",
@@ -29791,7 +29823,9 @@
     "Walker, 2009": "Walker, 2009a",
     "Walker, 2009a": "Walker, 2009b",
     "Walker, 2009b": "Walker, 2009b",
-    "Walker, 2011": "Walker, 2011",
+    "Walker, 2011": "Walker, 2011a",
+    "Walker, 2011a": "Walker, 2011a",
+    "Walker, 2011b": "Walker, 2011b",
     "Walkerdine & Ringrose (2006)": "Walkerdine & Ringrose, 2006",
     "Walkerdine & Ringrose, 2006": "Walkerdine & Ringrose, 2006",
     "Walkington et al. (2012)": "Walkington et al., 2012",
@@ -48338,7 +48372,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
       ],
-      "title": ""
+      "title": "Implementation of the Diploma Programme in Ecuador's State Schools"
     },
     "Barnett, 2014": {
       "aliases": [
@@ -63853,20 +63887,35 @@
       "seen_in": [],
       "title": "Effects of a curricular physical activity intervention on children's school performance, wellness, and brain development"
     },
-    "Bunnell et al., 2020": {
+    "Bunnell et al., 2020a": {
       "aliases": [
-        "Bunnell et al., 2020",
-        "Bunnell et al. (2020)"
+        "Bunnell et al., 2020a",
+        "Bunnell et al. (2020a)"
       ],
       "doi": "",
       "identity_keys": [
-        "Bunnell et al., 2020"
+        "Bunnell et al., 2020a"
       ],
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
       ],
-      "title": ""
+      "title": "International Mindedness as a Platform for Class Solidarity"
+    },
+    "Bunnell et al., 2020b": {
+      "aliases": [
+        "Bunnell et al., 2020b",
+        "Bunnell et al. (2020b)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Bunnell et al., 2020b"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
+      ],
+      "title": "The Institutionalisation of Schools and the Implications for Identity of Experienced Teachers: The Case of International Baccalaureate World Schools"
     },
     "Burawoy et al., 2000": {
       "aliases": [
@@ -66727,6 +66776,21 @@
         "wiki/concepts/learning-science-cognitive-science/Simple View of Reading.md"
       ],
       "title": ""
+    },
+    "Cambridge & Thompson, 2004": {
+      "aliases": [
+        "Cambridge & Thompson, 2004",
+        "Cambridge & Thompson (2004)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Cambridge & Thompson, 2004"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
+      ],
+      "title": "Internationalism and Globalization As Contexts for International Education"
     },
     "Cambridge Assessment Admissions Testing, 2001": {
       "aliases": [
@@ -75562,7 +75626,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
       ],
-      "title": ""
+      "title": "Critic and Citizen: A Response"
     },
     "Coffey & Atkinson, 1996": {
       "aliases": [
@@ -107860,7 +107924,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
       ],
-      "title": ""
+      "title": "Flexible Learning, Contemporary Work and Enterprising Selves"
     },
     "Gartlehner et al., 2025": {
       "aliases": [
@@ -113407,20 +113471,33 @@
       ],
       "title": ""
     },
-    "Gordon et al., 2015": {
+    "Gordon et al., 2015a": {
       "aliases": [
-        "Gordon et al., 2015",
-        "Gordon et al. (2015)"
+        "Gordon et al., 2015a",
+        "Gordon et al. (2015a)"
       ],
       "doi": "",
       "identity_keys": [
         "Gordon et al., 2015"
       ],
       "isbn": "",
+      "seen_in": [],
+      "title": "Does music training enhance literacy skills? A meta-analysis."
+    },
+    "Gordon et al., 2015b": {
+      "aliases": [
+        "Gordon et al., 2015b",
+        "Gordon et al. (2015b)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Gordon et al., 2015b"
+      ],
+      "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
       ],
-      "title": "Does music training enhance literacy skills? A meta-analysis."
+      "title": "International Baccalaureate Programmes in Title I Schools in the United States: Accessibility, Participation and University Enrollment"
     },
     "Gordon, 1961": {
       "aliases": [
@@ -115243,7 +115320,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
       ],
-      "title": ""
+      "title": "An Empirical Method for Deriving Grade Equivalence for University Entrance Qualifications: An Application to A levels and the International Baccalaureate"
     },
     "Green, 1963": {
       "aliases": [
@@ -115284,7 +115361,8 @@
       ],
       "isbn": "",
       "seen_in": [
-        "wiki/arguments/journal-articles/Globalisation, Societies and Education/Argument_Gopinathan_2007_GSE.md"
+        "wiki/arguments/journal-articles/Globalisation, Societies and Education/Argument_Gopinathan_2007_GSE.md",
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
       ],
       "title": "Education, globalisation and the nation state"
     },
@@ -123975,6 +124053,21 @@
       ],
       "title": ""
     },
+    "Heater, 2004": {
+      "aliases": [
+        "Heater, 2004",
+        "Heater (2004)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Heater, 2004"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
+      ],
+      "title": "World Citizenship: Cosmopolitan Thinking and Its Opponents"
+    },
     "Heath & Hindmarsh, 2002": {
       "aliases": [
         "Heath & Hindmarsh, 2002",
@@ -126868,7 +126961,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
       ],
-      "title": ""
+      "title": "Internationally-minded Schools"
     },
     "Hill, 2003": {
       "aliases": [
@@ -126883,7 +126976,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
       ],
-      "title": ""
+      "title": "Early Stirrings in International Education, Part V: The ISA Primary Curriculum and Early Donors to the IB Project"
     },
     "Hill, 2007": {
       "aliases": [
@@ -126898,7 +126991,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
       ],
-      "title": ""
+      "title": "International Education As Developed By the International Baccalaureate Organization"
     },
     "Hill, 2011a": {
       "aliases": [
@@ -132518,6 +132611,21 @@
       ],
       "title": ""
     },
+    "IBO, 1982": {
+      "aliases": [
+        "IBO, 1982",
+        "IBO (1982)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "IBO, 1982"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
+      ],
+      "title": "Facts and Figures"
+    },
     "IBO, 1986": {
       "aliases": [
         "IBO, 1986",
@@ -132531,7 +132639,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
       ],
-      "title": ""
+      "title": "IBO Annual Bulletin No. 22"
     },
     "IBO, 1988": {
       "aliases": [
@@ -132546,7 +132654,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
       ],
-      "title": ""
+      "title": "IBO Annual Bulletin"
     },
     "IBO, 1996": {
       "aliases": [
@@ -132561,7 +132669,22 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
       ],
-      "title": ""
+      "title": "IBO Annual Report (1996)"
+    },
+    "IBO, 1997": {
+      "aliases": [
+        "IBO, 1997",
+        "IBO (1997)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "IBO, 1997"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
+      ],
+      "title": "IBO Annual Report (1997)"
     },
     "IBO, 1999": {
       "aliases": [
@@ -132576,7 +132699,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
       ],
-      "title": ""
+      "title": "IBO Annual Report (1999)"
     },
     "IBO, 2000": {
       "aliases": [
@@ -132591,7 +132714,22 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
       ],
-      "title": ""
+      "title": "IBO Annual Review (2000)"
+    },
+    "IBO, 2001": {
+      "aliases": [
+        "IBO, 2001",
+        "IBO (2001)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "IBO, 2001"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
+      ],
+      "title": "IBO Annual Review (2001)"
     },
     "IBO, 2007": {
       "aliases": [
@@ -132623,6 +132761,21 @@
       ],
       "title": ""
     },
+    "IBO, 2013": {
+      "aliases": [
+        "IBO, 2013",
+        "IBO (2013)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "IBO, 2013"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
+      ],
+      "title": "What Is An IB Education?"
+    },
     "IBO, 2014": {
       "aliases": [
         "IBO, 2014",
@@ -132638,6 +132791,36 @@
         "wiki/concepts/curriculum/IB Diploma Programme.md"
       ],
       "title": ""
+    },
+    "IBO, 2018": {
+      "aliases": [
+        "IBO, 2018",
+        "IBO (2018)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "IBO, 2018"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
+      ],
+      "title": "The International Baccalaureate 50 Years of Education for a Better World"
+    },
+    "IBO, 2019": {
+      "aliases": [
+        "IBO, 2019",
+        "IBO (2019)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "IBO, 2019"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
+      ],
+      "title": "Financial Overview of 2018-2019"
     },
     "ICEF, 2016": {
       "aliases": [
@@ -159015,7 +159198,7 @@
         "wiki/concepts/research-methodology/Online Research Ethics.md",
         "wiki/concepts/research-methodology/Research Ethics.md"
       ],
-      "title": ""
+      "title": "International But Not Global: How International School Curricula Fail to Address Global Issues and How This Must Change"
     },
     "Lewis, 2015": {
       "aliases": [
@@ -166072,7 +166255,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
       ],
-      "title": ""
+      "title": "IB Global Research Snapshot: Career-related Programme Graduates in Higher Education"
     },
     "Mackenzie, 2008": {
       "aliases": [
@@ -171331,6 +171514,36 @@
         "wiki/persons/us/Richard E. Mayer.md"
       ],
       "title": "Should there be a three-strikes rule against pure discovery learning?"
+    },
+    "Mayer, 2008": {
+      "aliases": [
+        "Mayer, 2008",
+        "Mayer (2008)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Mayer, 2008"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
+      ],
+      "title": "Expanding Opportunities for High Academic Achievement: An International Baccalaureate Diploma Program in An Urban High School"
+    },
+    "Mayer, 2010": {
+      "aliases": [
+        "Mayer, 2010",
+        "Mayer (2010)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Mayer, 2010"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
+      ],
+      "title": "Factors Influencing the Implementation of an International Baccalaureate Diploma program in a Diverse Urban High School"
     },
     "Mayer-Kuckuk, 2023": {
       "aliases": [
@@ -195516,7 +195729,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
       ],
-      "title": ""
+      "title": "Education for Life"
     },
     "Peeples, 1996": {
       "aliases": [
@@ -197263,7 +197476,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
       ],
-      "title": ""
+      "title": "International Baccalaureate—Acceptance Worldwide"
     },
     "Peterson, 1979": {
       "aliases": [
@@ -197320,7 +197533,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
       ],
-      "title": ""
+      "title": "Schools Across Frontiers: The Story of the International Baccalaureate and the United World Colleges"
     },
     "Petkovic et al., 2010": {
       "aliases": [
@@ -202756,7 +202969,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
       ],
-      "title": ""
+      "title": "Liberalism, Governmentality and Counter-conduct: An Introduction to Foucauldian Analytics of Liberal Civil Society Notions"
     },
     "PädagogInnenbildung Neu, 2013": {
       "aliases": [
@@ -206237,7 +206450,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
       ],
-      "title": ""
+      "title": "Knowledge and Social Control In A Multinational Context: An Analysis of the Development, Content and Potential of the International Baccalaureate"
     },
     "Remmer & Jernstedt, 1982": {
       "aliases": [
@@ -214647,7 +214860,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
       ],
-      "title": ""
+      "title": "The Academic Impact of Enrollment in International Baccalaureate Diploma Programs: A Case Study of Chicago Public Schools"
     },
     "Sabatier, 1991": {
       "aliases": [
@@ -226637,7 +226850,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
       ],
-      "title": ""
+      "title": "21st Century International Mindedness: An Exploratory Study of Its Conceptualisation and Assessment"
     },
     "Singhanayok, 1998": {
       "aliases": [
@@ -227284,7 +227497,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
       ],
-      "title": ""
+      "title": "The Transnational Capitalist Class"
     },
     "Skocpol, 1985": {
       "aliases": [
@@ -234352,6 +234565,21 @@
       ],
       "title": ""
     },
+    "Stillisano et al., 2011": {
+      "aliases": [
+        "Stillisano et al., 2011",
+        "Stillisano et al. (2011)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Stillisano et al., 2011"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
+      ],
+      "title": "Case Studies of Eight Texas Schools Implementing International Baccalaureate Programs"
+    },
     "Stockard et al., 2018a": {
       "aliases": [
         "Stockard et al., 2018a",
@@ -238794,7 +239022,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
       ],
-      "title": ""
+      "title": "Growing Up in Transit: The Politics of Belonging at an International School"
     },
     "Tanudtanud, 2023": {
       "aliases": [
@@ -238852,20 +239080,35 @@
       ],
       "title": ""
     },
-    "Tarc, 2009": {
+    "Tarc, 2009a": {
       "aliases": [
-        "Tarc, 2009",
-        "Tarc (2009)"
+        "Tarc, 2009a",
+        "Tarc (2009a)"
       ],
       "doi": "",
       "identity_keys": [
-        "Tarc, 2009"
+        "Tarc, 2009a"
       ],
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
       ],
-      "title": ""
+      "title": "Global Dreams, Enduring Tensions: International Baccalaureate in a Changing World"
+    },
+    "Tarc, 2009b": {
+      "aliases": [
+        "Tarc, 2009b",
+        "Tarc (2009b)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Tarc, 2009b"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
+      ],
+      "title": "What Is the 'international' in The International Baccalaureate? Three Structuring Tensions of the Early Years (1962-1973)"
     },
     "Tarc, 2012": {
       "aliases": [
@@ -238881,6 +239124,21 @@
         "wiki/arguments/journal-articles/Globalisation, Societies and Education/Argument_Beech_2015_GSE.md"
       ],
       "title": ""
+    },
+    "Tarc, 2019": {
+      "aliases": [
+        "Tarc, 2019",
+        "Tarc (2019)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Tarc, 2019"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
+      ],
+      "title": "Internationalization of Education as an Emerging Field? A Framing of International Education for Cross-domain Analyses"
     },
     "Tarhan, 2007": {
       "aliases": [
@@ -251977,20 +252235,33 @@
       "seen_in": [],
       "title": "Integrating collaboration and intelligent tutoring data in the evaluation of a reciprocal peer tutoring environment"
     },
-    "Walker, 2011": {
+    "Walker, 2011a": {
       "aliases": [
-        "Walker, 2011",
-        "Walker (2011)"
+        "Walker, 2011a",
+        "Walker (2011a)"
       ],
       "doi": "https://doi.org/10.1080/08929092.2011.569471",
       "identity_keys": [
         "Walker, 2011"
       ],
       "isbn": "",
+      "seen_in": [],
+      "title": "Contribution of drama-based strategies"
+    },
+    "Walker, 2011b": {
+      "aliases": [
+        "Walker, 2011b",
+        "Walker (2011b)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Walker, 2011b"
+      ],
+      "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
       ],
-      "title": "Contribution of drama-based strategies"
+      "title": "The Changing Face of International Education: Challenges for the IB"
     },
     "Walkerdine & Ringrose, 2006": {
       "aliases": [
@@ -260358,7 +260629,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
       ],
-      "title": ""
+      "title": "Why Offer the International Baccalaureate Middle Years Programme? A Comparison Between Schools In Asia-Pacific and Other Regions"
     },
     "Wright et al., 2020": {
       "aliases": [

@@ -7,9 +7,9 @@ summary: "通过系统分析课程文件、政府政策、媒体报道和学术�
 type: method
 method_type: qualitative
 method_family: "qualitative"
-method_related_count: 18
-method_related_level: 1
-method_related_stars: "⭐"
+method_related_count: 20
+method_related_level: 2
+method_related_stars: "⭐⭐"
 method_related_color: "#dbeafe"
 cssclasses:
   - method-manual
@@ -28,6 +28,7 @@ related_concepts:
   - "[[Learning Outcomes]]"
   - "[[Causality]]"
   - "[[Externalization]]"
+  - "[[International Baccalaureate]]"
 related_theories:
   - "[[Critical Theory]]"
   - "[[Cuban's Curriculum Change Theory]]"
@@ -41,6 +42,7 @@ related_methods:
 related_persons: []
 related_arguments:
   - "[[Argument_Yan_2025_JCS]]"
+  - "[[Argument_Wu_2022_SFE]]"
 related_facts:
   - "[[Citizenship and Social Development]]"
 confidence: medium
@@ -87,5 +89,5 @@ updated: 2026-12-13
 
 > [!example] 使用此方法的研究
 > - [[Argument_Yan_2025_JCS|Yan and Morris (2025)]] — 将 Cuban 框架应用于香港 LS 的历史分析，是此方法的示范性应用
-> - [[Argument_Wu_2022_SFE|伍绍杨等 (2022)]] — 追溯国际文凭课程五十余年的发展历程，对政策文件、年报、核心人物演讲与报告进行历史文本分析，剖析其应对三大张力的品牌化机制
+> - [[Argument_Wu_2022_SFE|伍绍杨等 (2022)]] — 追溯[[International Baccalaureate|国际文凭]]课程五十余年的发展历程，对政策文件、年报、核心人物演讲与报告进行历史文本分析，剖析其应对三大张力的品牌化机制
 

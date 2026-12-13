@@ -9,7 +9,7 @@ aliases:
 summary: "IB 为 16–19 岁学生设计的两年制大学预科课程，由六学科组加 TOK、EE、CAS 三项核心要素组成，以显性批判性思维教学和跨学科整合为特色"
 type: concept
 domain: "curriculum"
-related_count: 26
+related_count: 28
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -36,6 +36,7 @@ related_concepts:
   - "[[Scientism]]"
   - "[[Ways of Knowing]]"
   - "[[Areas of Knowledge]]"
+  - "[[Mimesis]]"
 related_theories: []
 related_methods:
   - "[[Multiple-Choice Questions]]"
@@ -50,6 +51,7 @@ related_arguments:
   - "[[Argument_Lakhani_2012_AKUIED]]"
   - "[[Argument_Zemplen_2007_SciEduc]]"
   - "[[Argument_Cole_2015_AJE]]"
+  - "[[Argument_Wu_2022_SFE]]"
 confidence: medium
 status: draft
 created: 2026-07-01
@@ -111,7 +113,7 @@ DP 的独特设计——将[[Critical Thinking|批判性思维]]课程（[[Theor
 Zemplén 进一步指出，TOK 的评估设计本身制造了三个相互嵌套的问题（pp.171–174）。[[Argument_Zemplen_2007_SciEduc|(Zemplén, 2007)]]
 
 > [!feature] 评估框架的三个结构性缺陷
-> - **框架问题（Framework-Problem）** TOK 不属于任何既有学科，必须自创一套术语（[[Ways of Knowing\|认知方式]]、[[Areas of Knowledge\|知识领域]]等）来组织教学和评分。这套术语反而成为评分依据，学生学会套用术语模仿批判性反思的语气来获取分数，框架无法容纳[[Bruno Latour\|布鲁诺·拉图尔]]式的主体消解或基于行动的感知理论等另类推理风格
+> - **框架问题（Framework-Problem）** TOK 不属于任何既有学科，必须自创一套术语（[[Ways of Knowing\|认知方式]]、[[Areas of Knowledge\|知识领域]]等）来组织教学和评分。这套术语反而成为评分依据，学生学会套用术语[[Mimesis|模仿]]批判性反思的语气来获取分数，框架无法容纳[[Bruno Latour\|布鲁诺·拉图尔]]式的主体消解或基于行动的感知理论等另类推理风格
 > - **黑箱化（Black-Boxing）** 评估程序一旦被接受为可靠，人们就不再追问它到底在测量什么。TOK 的课程审查讨论越来​​越多聚焦于寻找更好的评分描述符，而关于评估是否测量了正确的目标的根本问题反而被边缘化
 > - **批判性思维问题（Problem of Critical Thinking）** 课程没有明确期待什么层次、什么类型的批判性思维，而反思判断模型表明高中生的推理能力可能达不到课程隐含的期望水平
 

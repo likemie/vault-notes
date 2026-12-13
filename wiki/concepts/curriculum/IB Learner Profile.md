@@ -7,10 +7,10 @@ aliases:
 summary: "国际文凭组织提出的一组核心育人目标（如探究者、反思者），将组织的全球公民使命操作化为10项具体特质，旨在通过各学科与核心组件的协同培养具有国际情怀和跨学科思维的终身学习者。"
 type: concept
 domain: "curriculum"
-related_count: 19
-related_level: 1
-related_stars: "⭐"
-related_color: "#bfdbfe"
+related_count: 21
+related_level: 2
+related_stars: "⭐⭐"
+related_color: "#99f6e4"
 tags:
   - subject/curriculum
   - theme/student-development
@@ -18,12 +18,14 @@ tags:
   - level/k12
 related_concepts:
   - "[[International Baccalaureate]]"
+  - "[[International-mindedness]]"
   - "[[Lifelong Learning]]"
   - "[[Theory of Knowledge]]"
   - "[[Concurrency of Learning]]"
   - "[[Global Citizenship]]"
   - "[[Operationalization]]"
   - "[[Open-Mindedness]]"
+  - "[[Student Attitude]]"
   - "[[Whole Person Education]]"
   - "[[Creativity]]"
   - "[[Critical Thinking]]"
@@ -45,13 +47,13 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-08-11
-updated: 2026-11-03
+updated: 2026-12-13
 ---
 
 ---
 
 > [!def] IB Learner Profile
-> 学习者特征（IB Learner Profile）是[[International Baccalaureate\|国际文凭]]教育的核心使命宣言，包含 10 项特质（如探究者、思考者、反思者、胸襟开阔者等），旨在培养具有国际情怀的[[Lifelong Learning\|终身学习]]者。在课程实践中，它不仅是单一学科的德育目标，更是贯穿于所有学术科目与核心组件（[[Theory of Knowledge\|TOK]]、[[Chinese Academy of Sciences|CAS]]、EE）的统一价值观，为跨学科[[Concurrency of Learning\|并发学习]]提供了稳定的教育导向。[[Argument_Metli_2022_IJEdReform\|(Metli & Akış, 2022, pp. 227–228)]]
+> 学习者特征（IB Learner Profile）是[[International Baccalaureate\|国际文凭]]教育的核心使命宣言，包含 10 项特质（如探究者、思考者、反思者、胸襟开阔者等），旨在培养具有[[International-mindedness|国际情怀]]的[[Lifelong Learning\|终身学习]]者。在课程实践中，它不仅是单一学科的德育目标，更是贯穿于所有学术科目与核心组件（[[Theory of Knowledge\|TOK]]、[[Chinese Academy of Sciences|CAS]]、EE）的统一价值观，为跨学科[[Concurrency of Learning\|并发学习]]提供了稳定的教育导向。[[Argument_Metli_2022_IJEdReform\|(Metli & Akış, 2022, pp. 227–228)]]
 
 > [!concept-lens] 概念透镜
 > - **含义** 学习者特征将抽象的教育使命（如国际情怀、[[Global Citizenship\|全球公民]]）[[Operationalization\|操作化]]为师生应具备的 10 个具体认知与行为特质。
@@ -70,7 +72,7 @@ updated: 2026-11-03
 > [!contrast-table] 概念辨析
 > | 维度 | 学习者特征（Learner Profile） | 传统学术目标 |
 > |------|--------|----------------|
-> | 分析对象 | 学生的性格特质、态度、价值观与思维习惯 | 学生的学科知识掌握程度与特定技能水平 |
+> | 分析对象 | 学生的性格特质、[[Student Attitude\|态度]]、价值观与思维习惯 | 学生的学科知识掌握程度与特定技能水平 |
 > | 核心机制 | 贯穿全校所有科目与核心组件的统一价值观养成 | 依托于特定分科的教学大纲与知识结构进行系统传授 |
 > | 适用范围 | 评估学生是否成为具备国际情怀的[[Lifelong Learning\|终身学习]]者 | 评估学生是否达到升学或专业要求的标准化基准 |
 

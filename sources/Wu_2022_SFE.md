@@ -1,6 +1,7 @@
 ---
 citation: "伍绍杨, 张玉娴, 彭正梅. (2022). IB如何成长为最著名国际教育品牌：一种历史的考察. 外国教育研究, 49(6), 65–84."
-extracted_to: []
+extracted_to:
+  - "[[Argument_Wu_2022_SFE]]"
 processed_date: 2026-12-13
 ---
 
