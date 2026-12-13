@@ -13274,6 +13274,15 @@
     ]
   },
   {
+    "title": "Evaluative Thinking",
+    "type": "concept",
+    "path": "wiki/concepts/instruction-pedagogy/Evaluative Thinking.md",
+    "aliases": [
+      "评估性思维",
+      "评价性思考"
+    ]
+  },
+  {
     "title": "Evidence-Based Teaching",
     "type": "concept",
     "path": "wiki/concepts/instruction-pedagogy/Evidence-Based Teaching.md",
@@ -28885,6 +28894,14 @@
       "斯旺森假说",
       "Undiscovered Public Knowledge",
       "未被发现的公开知识"
+    ]
+  },
+  {
+    "title": "Luuise",
+    "type": "method",
+    "path": "wiki/methods/mixed/Luuise.md",
+    "aliases": [
+      "路易斯程序"
     ]
   },
   {
@@ -60159,6 +60176,11 @@
     "title": "Argument_Handley_2021_JFDL",
     "type": "argument",
     "path": "wiki/arguments/journal-articles/Journal of Formative Design in Learning/Argument_Handley_2021_JFDL.md"
+  },
+  {
+    "title": "Argument_Peng_Wu_2026_JHE",
+    "type": "argument",
+    "path": "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Peng_Wu_2026_JHE.md"
   },
   {
     "title": "Argument_Yu_Xie_2025_JHE",

@@ -3932,6 +3932,8 @@
     "Brooks, 2024": "Brooks, 2024",
     "Broome & Seabrooke (2012)": "Broome & Seabrooke, 2012",
     "Broome & Seabrooke, 2012": "Broome & Seabrooke, 2012",
+    "Brophy (1988)": "Brophy, 1988",
+    "Brophy, 1988": "Brophy, 1988",
     "Brosius et al. (2022)": "Brosius et al., 2022",
     "Brosius et al., 2022": "Brosius et al., 2022",
     "Broucker et al. (2017)": "Broucker et al., 2017",
@@ -61917,6 +61919,21 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Global Social Policy/Argument_Niemann_Martens_2018_GSP.md",
         "wiki/concepts/comparative-education/Cognitive Authority.md"
+      ],
+      "title": ""
+    },
+    "Brophy, 1988": {
+      "aliases": [
+        "Brophy, 1988",
+        "Brophy (1988)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Brophy, 1988"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Peng_Wu_2026_JHE.md"
       ],
       "title": ""
     },
@@ -123440,6 +123457,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/journal-articles/International and Comparative Education/Argument_Wu_2026_ICE.md",
+        "wiki/arguments/journal-articles/Journal of Higher Education/Argument_Peng_Wu_2026_JHE.md",
         "wiki/arguments/journal-articles/Research in Educational Development/Argument_Wu_Peng_2025_RED.md",
         "wiki/concepts/educational-technology/Study Abroad.md",
         "wiki/persons/new-zealand/John Hattie.md"
