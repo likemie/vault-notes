@@ -10,10 +10,10 @@ cssclasses:
   - person-page
 nationality: netherlands
 person_region: "netherlands"
-person_related_count: 47
-person_related_level: 4
-person_related_stars: "💎⭐"
-person_related_color: "#fce7f3"
+person_related_count: 50
+person_related_level: 5
+person_related_stars: "💎⭐⭐"
+person_related_color: "#ffedd5"
 born: "1957"
 died: ""
 lifespan: "1957–至今"
@@ -70,6 +70,7 @@ related_facts:
   - "[[OECD]]"
   - "[[PISA]]"
   - "[[McKinsey & Company]]"
+  - "[[EEF Teaching and Learning Toolkit]]"
 related_arguments:
   - "[[Argument_Biesta_2010_SPE]]"
   - "[[Argument_Terhart_2018_AllgemeineDidaktik]]"
@@ -78,10 +79,12 @@ related_arguments:
   - "[[Argument_Wrigley_2019_ERE]]"
   - "[[Argument_Larsen_2019_EducSci]]"
   - "[[Argument_Bainbridge_2022_ROE]]"
+  - "[[Argument_Peng_Wu_2026_JHE]]"
+  - "[[Argument_Higgins_2016_IJRME]]"
 confidence: high
 status: draft
 created: '2026-05-01'
-updated: 2026-12-09
+updated: 2026-12-14
 ---
 
 ---
@@ -151,6 +154,7 @@ updated: 2026-12-09
 > - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 援引比斯塔关于教育属于“开放、递归、符号系统”的本体论论断，批判循证教育将社会情境生物学化的方法论错误。
 > - [[Argument_Larsen_2019_EducSci|Larsen (2019)]] — 借用比斯塔的“学习化”概念，批判北欧教育改革将教师降格为学习促进者的[[Deprofessionalisation|去专业化]]趋势。
 > - [[Argument_Bainbridge_2022_ROE|Bainbridge et al. (2022)]] — 在分析英国议会选择性教育政策辩论时，运用比斯塔的哲学框架揭示政策证据借用中的“道德侧步”机制。
+> - [[Argument_Peng_Wu_2026_JHE|彭正梅和伍绍杨 (2026)]] — 在对《可见的学习》的规范目的批判维度中，援引比斯塔（Biesta, 2024）对“系统性教育遗忘”的诊断，指出教育学者只追问什么有效而使目的选择权让渡给政策制定者、跨国组织与市场逻辑（p. 103）。
 
 ---
 

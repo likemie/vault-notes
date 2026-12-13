@@ -6,7 +6,7 @@ aliases:
 summary: "跨越单一国家教育体系、服务跨国流动家庭或本地国际课程需求的学校类型。从早期侨民通道发展出跨国资格协调、市场化连锁与国家调控规制形态。"
 type: concept
 domain: "comparative-education"
-related_count: 46
+related_count: 47
 related_level: 4
 related_stars: "💎⭐"
 related_color: "#fdba74"
@@ -31,6 +31,7 @@ related_concepts:
   - "[[Bilingual Education Policy]]"
   - "[[Soft Policy Transfer]]"
   - "[[State Educational Sovereignty]]"
+  - "[[Internationalism]]"
   - "[[Paradigm]]"
   - "[[Fourth Culture]]"
   - "[[Document]]"
@@ -71,7 +72,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-17
-updated: 2026-12-13
+updated: 2026-12-14
 ---
 
 ---
@@ -175,9 +176,10 @@ updated: 2026-12-13
 ---
 
 > [!dev-timeline] 国际学校的历史演进阶段
+> - **1866–1921 年 — 早期国际主义先驱学校探索** 1866 年英国设立西方首所国际学校斯普林格罗夫学校（The Spring Grove School，运作至 1889 年），招收多国学生并呈现传统国内教育目标与全球社会准备之间的拉锯；随后 1910 年美国波士顿国际和平学校、1921 年印度桑蒂尼克坦（Santiniketan）国际学校与丹麦国际民众高等学校相继设立，均带有浓厚[[Internationalism|国际主义]]色彩（Sylvester, 2002）。
 > - **两战之间 — 侨民升学通道的初步建立** 英、法、德等国海外中学分别服务本国侨民，1924 年[[International School of Geneva|日内瓦国际学校]]创立，成为极少数面向多国共同体的先锋实践。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022)]]
 > - **二战后至 1960 年代 — 国家前哨站与共同资格探索** 海外学校多为本国公务员与商人子弟服务；高等教育扩张引发多轨国家课程并行的严重内耗，[[International Schools Association|国际学校协会]]（ISA）推动共同[[International Baccalaureate|国际文凭]]（IB）创制。[[Argument_Peterson_1987_OpenCourt_Ch02|(Peterson, 1987, pp. 15–22)]]
-> - **1964–2005 年 — 规模扩张与生源本土化** 全球国际学校从 1964 年约 50 所增至 2005 年 3,000 余所（学生超 200 万人）；创始国侨民学生占比由 70% 降至 30%，大量本地富裕家庭将国际学校视作通往西方名校的通道。[[Argument_Slethaug_2010_InternationalEducation|(Slethaug, 2010, pp. 22–25)]]
+> - **1964–2005 年 — 规模扩张与生源本土化** 全球国际学校从 1964 年约 50 所增至 2005 年 3,000 余所（学生超 200 万人）；创始国侨民学生占比由 70% 降至 30%，大量本地富裕家庭将国际学校视作通往西方名校的通道。面对高度多样化，迈克尔·马修斯（Michael Matthews, 1989）提出以“意识形态型（如 UWC）—市场型（如 ECIS、CIE）”连续谱定位国际学校，伊恩·希尔（Ian Hills, 2000）则将范围扩展为四类“具国际心灵的学校”（internationally-minded schools），香港中产专业阶层的涌入亦反映出国际学校向实用化小社会的转型（Yamato, 2003）。[[Argument_Slethaug_2010_InternationalEducation|(Slethaug, 2010, pp. 22–25)]]; [[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]
 > - **2000 年代中叶 — 跨国财团连锁化与全球精英再生产** [[GEMS Education|GEMS]]、[[Nord Anglia Education|诺德安达]]等[[Transnational Education|跨国教育]]公司推动连锁化扩张，国际学校演化为兼具商业营利与国家政策咨询功能的跨国节点。[[Argument_Beech_2009_GlobalGarden|(Beech, 2009b, pp. 343–344)]]
 > - **2000 年代至今 — [[Developmental State|发展型国家]]规制与公私混合治理** 新加坡等国通过 50% 公民配额、强制双语教育与[[National Education|国民教育]]大纲，开创了国家调控型特许国际学校治理[[Paradigm|范式]]。[[Argument_Gopinathan_2007_GSE|(Gopinathan, 2007, pp. 67–68)]]
 
@@ -228,6 +230,7 @@ updated: 2026-12-13
 > | [[Fourth Culture\|第四文化]] | 概念 | 本土学生在母国就读西化国际学校后可能形成的文化疏离认同形态。 |
 > | [[Policy Brokerage\|政策中介]] | 概念 | 跨国教育财团依托智囊团向主权政府提供咨询并介入政策借用的角色。 |
 > | [[State Educational Sovereignty\|国家教育主权]] | 概念 | 发展型国家通过公民配额与国民教育规范对国际学校施加的规制边界。 |
+> | [[Internationalism\|国际主义]] | 概念 | 驱动早期国际学校设立、并在全球化下从意识形态型向市场型位移的思想渊源。[[Argument_Chiu_2012_JCST\|(邱玉蟾, 2012)]] |
 > | [[Developmental State\|发展型国家]] | 理论 | 解释新加坡等东亚国家将国际学校纳入国家人才战略的宏观治理理论。 |
 > | [[Institutional Logics\|制度逻辑]] | 理论 | 解释国际学校在商业营利、跨国理解与国家认同之间的多重制度张力。 |
 > | [[Alec Peterson\|亚历克斯·皮特森]] | 人物 | [[Founding of the International Baccalaureate\|国际文凭创立]]者，记录日内瓦国际学校向共同资格转型的关键实践者。 |
@@ -246,3 +249,4 @@ updated: 2026-12-13
 > - [[Argument_Gopinathan_2007_GSE|Gopinathan (2007)]] — 剖析新加坡强发展型国家在特许名校创办国际学校时，运用 50% 公民配额、强制双语与国民教育大纲实施国家规制的[[Institutional Logics|制度逻辑]]。
 > - [[Argument_Chua_2011_CILP|Chua (2011)]] — 阐述新加坡双语教育规划与英语[[Language-of-State|国家语言]]地位对国际涉外人才吸引及本土学校涉外延伸的宏观支撑。
 > - [[Argument_Wu_2022_SFE|伍绍杨等 (2022)]] — 追溯国际文凭在日内瓦国际学校孵化及早期盎格鲁-撒克逊私立国际学校抵制政府监督的历史背景。
+> - [[Argument_Chiu_2012_JCST|邱玉蟾 (2012)]] — 梳理国际学校自 1866 年以来的国际主义渊源，并以意识形态型—市场型连续谱及具国际心灵的学校刻画其全球化转型。

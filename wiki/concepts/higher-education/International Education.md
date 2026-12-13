@@ -5,7 +5,7 @@ aliases:
 summary: "跨越单一国家教育边界组织人员、共同生活、课程、评价与资格承认的教育实践和制度。既包含以跨文化理解为目的的教育计划，也包含全球化推动的流动市场扩张，以及当代发展型国家依托地缘战略资助推进南南合作的新型治理形态。"
 type: concept
 domain: "higher-education"
-related_count: 71
+related_count: 78
 related_level: 7
 related_stars: "💎💎⭐"
 related_color: "#ddd6fe"
@@ -22,6 +22,8 @@ related_concepts:
   - "[[Transnational Education]]"
   - "[[International Baccalaureate]]"
   - "[[Study Abroad]]"
+  - "[[Education Internationalization]]"
+  - "[[Global Education]]"
   - "[[Internationalization of Higher Education]]"
   - "[[Global Universities Rankings]]"
   - "[[Praxis]]"
@@ -43,6 +45,10 @@ related_concepts:
   - "[[Sino-Foreign Cooperation in Running Schools]]"
   - "[[Geopolitics]]"
   - "[[Innovation Ecosystem]]"
+  - "[[Nationalism]]"
+  - "[[Internationalism]]"
+  - "[[Globalism]]"
+  - "[[Cosmopolitanism]]"
   - "[[Boarding Schools]]"
   - "[[Internationalization at Home]]"
   - "[[Education Export]]"
@@ -52,6 +58,7 @@ related_concepts:
   - "[[Alienation]]"
 related_theories:
   - "[[Developmental State]]"
+  - "[[International Education Ideology Framework]]"
   - "[[Human Capital Theory]]"
   - "[[Dependency Theory]]"
 related_methods: []
@@ -95,7 +102,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-16
-updated: 2026-12-13
+updated: 2026-12-14
 ---
 
 ---
@@ -117,6 +124,7 @@ updated: 2026-12-13
 > - 不等于跨境流动，[[Study Abroad|留学]]和教师交换是国际教育的组成部分，但概念还包括课程、共同生活、评价和资格承认。
 > - 不等于无国家性，国际项目仍依赖政府批准、大学录取和国家课程传统，也可能继续携带特定文化或语言的权力，甚至服务于国家地缘利益。
 > - 不等于国际主义口号，对和平、开放或世界公民的宣言，只有进入学校生活和制度安排后才成为可观察的国际教育实践。
+> - 区别于[[Education Internationalization|教育国际化]]与[[Global Education|全球教育]]：教育国际化指达成国际素养目标的中性过程与活动，国际教育则包含背后的意识形态目的；全球教育以跨国界全球议题为分析中心，传统国际教育以民族国家间交流为重心。[[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]
 
 ---
 
@@ -200,6 +208,14 @@ updated: 2026-12-13
 
 ---
 
+> [!concept-proposition] 命题六｜相同的教育国际化过程背后受四大意识形态目的支配与交错调配
+> **批判课程与意识形态分析维度** 剥离作为中性手段的教育国际化活动与背后的深层价值目的，揭示国际教育成为多元权力与意识形态角逐的场域。
+
+> [!claim] [[Argument_Chiu_2012_JCST|邱玉蟾 (2012)]]
+> **四大意识形态的坐标分野与调色盘组合** 邱玉蟾综整批判视角的国际教育研究，区分作为中性过程的[[Education Internationalization|教育国际化]]与承载目的的国际教育，提出[[International Education Ideology Framework|国际教育意识形态坐标架构]]。在“国家中心主义—非国家中心主义”与“差异—趋同”双轴下，国际教育同时受[[Nationalism|民族主义]]（强化国家意识与利益）、[[Internationalism|国际主义]]（促进世界秩序与和平福祉，但正由理想转向市场务实）、[[Globalism|全球主义]]（服务经济竞争与市场化趋同）和[[Cosmopolitanism|世界主义]]（尊重文化差异与全球伦理）支配；不同政府、机构与教育者在不同情境下会调配出各异的意识形态组合。[[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]
+
+---
+
 > [!contrast-table] 所有命题归纳
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
@@ -209,6 +225,7 @@ updated: 2026-12-13
 > | **多边治理与经贸规则** | 有限再分配转向财政紧缩与跨国教育服务贸易规制 | 全球多边机构、WTO/GATS 规则与结构调整 | [[Argument_Arnove_2009_WorldSystems\|Arnove (2009)]] |
 > | **地缘战略资助与脆弱性** | 发展型国家以全额资助推动国际教育对接战略走廊，但面临经济依附与地缘政治脆弱性 | “[[Belt and Road Initiative\|一带一路]]”跨国留学生流动、南南教育治理 | [[Argument_Woo_2023_HEP\|Woo (2023)]]; [[Argument_Liu_2025_IndHE\|Liu et al. (2025)]] |
 > | **三代演进与在地枢纽** | 国际教育从单向人员流动演进为跨境项目合作，进而在国家战略统筹下以在地教育枢纽实现集群化本土国际化 | 跨境教育转型、中外合作办学、国际教育枢纽 | [[Argument_Qu_2024_IJED\|Qu and Dai (2024)]] |
+> | **四大意识形态角逐** | 剥离中性教育国际化过程与深层目的，以双轴三同心圆定位民族、国际、全球与世界主义的混合配比 | 国际教育政策文本、课程批判与意识形态辨识 | [[Argument_Chiu_2012_JCST\|邱玉蟾 (2012)]] |
 
 ---
 
@@ -283,6 +300,11 @@ updated: 2026-12-13
 > | [[South-South Cooperation]] | 概念 | 发展型国家推进国际教育合作所依托的新型地缘战略框架。 |
 > | [[Student Mobility]] | 概念 | 国际教育中最直观的跨境人员流动表现形式。 |
 > | [[Teacher Mobility]] | 概念 | 支撑国际教育课程实施的跨国师资流动形态。 |
+> | [[Education Internationalization]] | 概念 | 实现国际素养学习目标的中性过程与四象限活动，区别于承载意识形态目的的国际教育。[[Argument_Chiu_2012_JCST\|(邱玉蟾, 2012)]] |
+> | [[Global Education]] | 概念 | 以非国家中心全球议题为核心、与传统国家中心国际教育相互辨析的相近概念。[[Argument_Chiu_2012_JCST\|(邱玉蟾, 2012)]] |
+> | [[Internationalism]] | 概念 | 现代国际教育最早的思想渊源，主张促进国际了解与和平福祉。[[Argument_Chiu_2012_JCST\|(邱玉蟾, 2012)]] |
+> | [[Globalism]] | 概念 | 推动国际教育走向市场化、高等教育商品化与中小学改革趋同的意识形态。[[Argument_Chiu_2012_JCST\|(邱玉蟾, 2012)]] |
+> | [[International Education Ideology Framework]] | 理论 | 剖析国际教育背后四种意识形态分布与全球化演变的双轴三同心圆分析框架。[[Argument_Chiu_2012_JCST\|(邱玉蟾, 2012)]] |
 > | [[Alec Peterson]] | 人物 | 国际文凭组织首任总干事，现代国际教育制度创立者之一。 |
 > | [[Robert Arnove]] | 人物 | 批判世界体系下国际教育与比较教育制度演化的学者。 |
 > | [[Iveta Silova]] | 人物 | 考证比较与国际教育学会建制史，剖析国际教育实务与比较学术传统的制度整合。[[Argument_Silova_2009_EE\|(Silova, 2009, pp. 20–22)]] |
@@ -304,3 +326,4 @@ updated: 2026-12-13
 > - [[Argument_Qu_2024_IJED|Qu and Dai (2024)]] — 梳理中国跨境教育从第一代单向流动、第二代中外合作办学到第三代教育枢纽的演进历程，分析国际教育在地化与区域创新发展的协同机制（pp. 1–11）。
 > - [[Argument_Vavrus_2006_CICE|Vavrus and Bartlett (2006)]] — 结合 CIES 建制口述史《[[Comparatively Speaking|相对而言]]》，揭示比较教育与国际教育在理论研究与发展援助咨询实务间的建制分裂，警示短期咨询中快餐式评估再生产不平等权力格局的风险（pp. 95–97, 100–101）。
 > - [[Argument_Wu_2022_SFE|伍绍杨等 (2022)]] — 考察国际文凭课程五十余年如何调和国家认同、学术标准与精英普及三重张力，揭示国际教育向国家战略嵌入与去政治化工具主义的转向。
+> - [[Argument_Chiu_2012_JCST|邱玉蟾 (2012)]] — 区分中性教育国际化与国际教育目的，综整民族、国际、全球与世界主义并构建国际教育意识形态坐标架构。

@@ -7,9 +7,9 @@ title: "Argument_Peng_Wu_2026_JHE"
 argument_key: "Argument_Peng_Wu_2026_JHE"
 argument_display_title: "建构以有效性为核心的教育知识体系——以哈蒂“可见的学习”为例的考察"
 argument_kind: "journal-article"
-argument_related_count: 118
-argument_related_level: 11
-argument_related_stars: "💎💎💎⭐⭐"
+argument_related_count: 126
+argument_related_level: 12
+argument_related_stars: "💎💎💎💎"
 argument_related_color: "#fecdd3"
 authors:
   - "彭正梅（Peng, Z.）"
@@ -36,7 +36,7 @@ related_concepts:
   - "[[Theory of Knowledge]]"
   - "[[Epistemology]]"
   - "[[Teacher Mindframes]]"
-  - "[[Student Attitude]]"
+  - "[[Pädagogische Haltung]]"
   - "[[Constructed Knowledge]]"
   - "[[School Effectiveness]]"
   - "[[Geisteswissenschaften]]"
@@ -54,6 +54,7 @@ related_concepts:
   - "[[Publication Bias]]"
   - "[[Zone of Desired Effects]]"
   - "[[Class Size]]"
+  - "[[Student Attitude]]"
   - "[[School Finances]]"
   - "[[Home Environment]]"
   - "[[Class Climate Effects]]"
@@ -82,19 +83,24 @@ related_concepts:
   - "[[Phonemic Awareness]]"
   - "[[Decodification]]"
   - "[[Problem Solving]]"
+  - "[[Intentional Teaching]]"
   - "[[Direct Instruction]]"
   - "[[Reciprocal Teaching]]"
   - "[[Problem-Solving Teaching]]"
   - "[[Jigsaw]]"
   - "[[Concept Mapping]]"
+  - "[[Visible Learning Model]]"
   - "[[System-Wide Improvement]]"
   - "[[Subjective Spirit]]"
+  - "[[Adaptive Expertise]]"
   - "[[Learner Autonomy]]"
   - "[[Metacognition]]"
   - "[[Neoliberalism]]"
+  - "[[Overlapping Consensus]]"
   - "[[Reflexivity]]"
   - "[[Heterogeneity]]"
   - "[[Determinism]]"
+  - "[[Bayesian Epistemology]]"
   - "[[Learning Analytics]]"
   - "[[Ontology]]"
   - "[[Neuroplasticity]]"
@@ -126,8 +132,10 @@ related_persons:
   - "[[Wolfgang Brezinka]]"
   - "[[Klaus Zierer]]"
   - "[[Wilhelm Dilthey]]"
-  - "[[Charles Taylor]]"
+  - "[[Heinrich Roth]]"
+  - "[[Ralph W. Tyler]]"
   - "[[James S. Coleman]]"
+  - "[[Michael Rutter]]"
   - "[[David Hargreaves]]"
   - "[[Jean Piaget]]"
   - "[[Karl Popper]]"
@@ -195,7 +203,7 @@ updated: 2026-12-14
 > [!method-panel] 研究设计
 > | 模块 | 材料与处理方式 |
 > |---|---|
-> | **思想史与比较分析**<br>Comparative & Historical Analysis | 平行梳理英美教育研究（从桑代克、[[Coleman Report 1966\|科尔曼报告]]到[[School Effectiveness\|学校效能]]与循证运动）与德语教育学（从赫尔巴特、[[Wilhelm Dilthey\|狄尔泰]][[Geisteswissenschaften\|精神科学]]到罗特现实主义转向与[[Wolfgang Brezinka\|布雷钦卡]]）两条演进脉络。 |
+> | **思想史与比较分析**<br>Comparative & Historical Analysis | 平行梳理英美教育研究（从桑代克、[[Coleman Report 1966\|科尔曼报告]]到[[School Effectiveness\|学校效能]]与循证运动）与德语教育学（从赫尔巴特、[[Wilhelm Dilthey\|狄尔泰]][[Geisteswissenschaften\|精神科学]]到[[Heinrich Roth\|罗特]]现实主义转向与[[Wolfgang Brezinka\|布雷钦卡]]）两条演进脉络。 |
 > | **元分析综合框架考察**<br>Examination of Meta-analytic Synthesis | 基于 Hattie (2023) 纳入 2100 多项元分析的数据集，解析 Cohen's $d$ 关节点、稳健性指数与五类研究类型学划分，并系统整理因素分类与加权效应量体系。 |
 > | **双案例实践路径比较**<br>Comparative Case Analysis | 对比英语区澳大利亚蒙米亚小学的可见的学习+三年周期学校文化重构与德语区瑞士图恩文理中学（Gymnasium Thun）的 [[Luuise\|路易斯程序]]微观行动研究。 |
 
@@ -230,7 +238,7 @@ updated: 2026-12-14
 > [!phase] 英美教育实证化的四个演进阶段
 > - **心理测量与课程科学化**
 >
->   20 世纪初爱德华·桑代克（Edward L. Thorndike）将心理学与哲学剥离，确立以[[Experimental Research|实验设计]]、标准化测试和统计分析为核心的[[Paradigm|研究范式]]；美国教育学由此倒向心理学框架，将可量化的学习行为与教学[[Variable|变量]]确立为基本单元，并经教育测量运动与拉尔夫·[[Charles Taylor|泰勒]]（Ralph W. Tyler）的课程科学化在 20 世纪中期牢固确立。
+>   20 世纪初爱德华·桑代克（Edward L. Thorndike）将心理学与哲学剥离，确立以[[Experimental Research|实验设计]]、标准化测试和统计分析为核心的[[Paradigm|研究范式]]；美国教育学由此倒向心理学框架，将可量化的学习行为与教学[[Variable|变量]]确立为基本单元，并经教育测量运动与拉尔夫·[[Ralph W. Tyler|泰勒]]（Ralph W. Tyler）的课程科学化在 20 世纪中期牢固确立。
 >
 > - **[[Coleman Report 1966|科尔曼报告]]的宿命论冲击**
 >
@@ -238,7 +246,7 @@ updated: 2026-12-14
 >
 > - **学校效能与过程—结果研究**
 >
->   罗纳德·埃德蒙兹（Ronald Edmonds）通过考察生源背景弱势但学业表现优异的学校，证明[[Instructional Leadership|教学领导力]]、高期望、有序环境与频繁学业监测能产生超越家庭背景的效果（Viteritti, 2025）；迈克尔·拉特（Michael Rutter）基于伦敦学校的纵向数据发现控制入学前背景后校际效果差异依然显著，指向组织特征与教学文化（Rutter, 1979）；随后过程—结果研究将焦点下沉至课堂，把教师具体课堂行为确立为独立变量（Brophy, 1988）。
+>   罗纳德·埃德蒙兹（Ronald Edmonds）通过考察生源背景弱势但学业表现优异的学校，证明[[Instructional Leadership|教学领导力]]、高期望、有序环境与频繁学业监测能产生超越家庭背景的效果（Viteritti, 2025）；[[Michael Rutter|迈克尔·拉特]]（Michael Rutter）基于伦敦学校的纵向数据发现控制入学前背景后校际效果差异依然显著，指向组织特征与教学文化（Rutter, 1979）；随后过程—结果研究将焦点下沉至课堂，把教师具体课堂行为确立为独立变量（Brophy, 1988）。
 >
 > - **[[New Public Management|新公共管理]]与循证运动制度化**
 >
@@ -253,7 +261,7 @@ updated: 2026-12-14
 >
 > - **哥廷根现实主义转向**
 >
->   1962 年海因里希·罗特（Heinrich Roth）在哥廷根大学发表题为《教育学研究中的现实主义转向》的就职演讲，呼吁德国教育学转向以经验方法描述和检验教育现实，成为科学化进程的标志性转折点。
+>   1962 年[[Heinrich Roth|海因里希·罗特]]（Heinrich Roth）在哥廷根大学发表题为《教育学研究中的现实主义转向》的就职演讲，呼吁德国教育学转向以经验方法描述和检验教育现实，成为科学化进程的标志性转折点。
 >
 > - **实在的教育科学构想**
 >

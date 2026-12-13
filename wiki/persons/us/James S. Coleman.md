@@ -12,7 +12,7 @@ cssclasses:
   - person-page
 nationality: us
 person_region: "us"
-person_related_count: 4
+person_related_count: 5
 person_related_level: 0
 person_related_stars: "☆"
 person_related_color: "#e5e7eb"
@@ -37,17 +37,18 @@ related_facts:
   - "[[Coleman Report 1966]]"
 related_arguments:
   - "[[Argument_Zheng_2023_ShanghaiSanlian_Ch01]]"
+  - "[[Argument_Peng_Wu_2026_JHE]]"
 confidence: high
 status: active
 created: 2026-11-17
-updated: 2026-11-17
+updated: 2026-12-14
 ---
 
 ---
 
 > [!person-profile] 人物档案
 > - **身份位置** 美国 20 世纪下半叶最重要的社会学泰斗之一，芝加哥大学社会学系教授、国家民意研究中心（NORC）主任，曾任美国社会学学会（ASA）会长。
-> - **核心角色** 教育社会学量化实证研究与教育公平理论奠基人、理性选择社会学创始人与社会资本理论开拓者，架设了连接个体行动与宏观社会结构的经典分析范式。
+> - **核心角色** 教育社会学量化实证研究与教育公平理论先驱、理性选择社会学创始人与社会资本理论开拓者，架设了连接个体行动与宏观社会结构的经典分析范式。
 > - **代表贡献** 主持美国历史上规模空前的《教育机会平等调查》（即划时代的[[Coleman Report 1966|《科尔曼报告》]]）；提出“社会资本”（Social Capital）的关系网络结构理论；出版鸿篇巨著《社会理论的基础》（*Foundations of Social Theory*, 1990）。
 
 > [!citation-card] 科尔曼论学校教育的真正使命
@@ -105,6 +106,7 @@ updated: 2026-11-17
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Zheng_2023_ShanghaiSanlian_Ch01|Zheng (2023, p. 24)]] — 将科尔曼关于“学校只有使学生前景免受社会出身制约才算完成使命”的名言确立为全书导论的开篇立论之纲与价值衡量尺度。
+> - [[Argument_Peng_Wu_2026_JHE|彭正梅和伍绍杨 (2026)]] — 梳理英美实证传统时，指出科尔曼对全美 4000 所学校、近 60 万名学生的调查使学校改善的政策意义面临质疑，而哈蒂《可见的学习》以教师可控因素效应量予以正面回应（pp. 98, 100）。
 
 ---
 

@@ -9,7 +9,7 @@ subtype: organization
 region: us
 fact_region: "us"
 fact_kind: "organization"
-fact_related_count: 14
+fact_related_count: 15
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
@@ -43,10 +43,11 @@ related_facts:
   - "[[Cognition Education]]"
 related_arguments:
   - "[[Argument_Johnson_2023_CritEduc]]"
+  - "[[Argument_Peng_Wu_2026_JHE]]"
 confidence: high
 status: draft
 created: "2026-10-16"
-updated: 2026-11-19
+updated: 2026-12-14
 ---
 
 ---
@@ -58,12 +59,12 @@ updated: 2026-11-19
 > - **成立时间 / 创设背景** 1990 年由 SAGE Publishing 在美国加利福尼亚州创立，旨在打通学术教育研究成果向基层中小学教师专业书籍与培训手册转化的商业通道。
 > - **总部地点 / 业务辐射** 总部位于美国加利福尼亚州千橡市（Thousand Oaks），分支机构与咨询顾问网络覆盖美国、加拿大、英国、澳大利亚、新西兰等数十个国家。
 > - **法人属性与经费基础** 营利性跨国出版与咨询企业；经费完全依赖图书出版销售、学区政府采购合同、个人认证培训收费及商业会议注册费用。
-> - **核心宗旨与法定职责** 宣称致力于为全球教育工作者提供以研究为基础、切实可行的解决方案；实际运营高度依赖排他性商业品牌加盟模式。
+> - **核心宗旨与法定职责** 宣称致力于为全球一线教师与学校管理者提供以研究为基础、切实可行的解决方案；实际运营高度依赖排他性商业品牌加盟模式。
 
 ---
 
 > [!org-evolution] 组织发展历程
-> - **1990–2000 年代** **专业教育书籍出版奠基期**
+> - **1990–2000 年代** **专业教育书籍出版起步期**
 >
 >   作为 [[Sage]] 旗下的独立出版品牌，主要面向北美中小学校长与教师发行[[Classroom Management|课堂管理]]、[[Differentiated Instruction|差异化教学]]及领导力指导丛书。
 >
@@ -89,6 +90,7 @@ updated: 2026-11-19
 > - **认证学校与学区咨询项目** 面向中小学校推行 Visible Learning School 评级认证，向地方学区兜售价值数万至数十万美元的整体入校指导合同。
 > - **旗舰会议与研讨会** 主办一年一度的 Visible Learning Annual Conference / Institute，单人参会门票达 369 美元。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, p. 25)]]
 > - **衍生图书与工具套装** 围绕气压计与十大策略衍生出版从 9.95 美元至 285 美元不等的成套白皮书、教学活页练习与管理核查手册。[[Argument_Johnson_2023_CritEduc|(Johnson & Janzen, 2023, p. 25)]]
+> - **可见的学习+（VL+）三年周期专业学习与诊断工具** 与[[John Hattie|哈蒂]]联合开发三年周期全校专业学习模式，围绕“可见的学习者、了解你的影响、有效反馈、有热忱且善激励的教师、可见的学习型学校”五大支柱展开，并以《学校能力评估矩阵》完成课堂反馈基线诊断与跨校观察追踪。[[Argument_Peng_Wu_2026_JHE|(彭正梅和伍绍杨, 2026, pp. 102–103)]]
 
 ---
 

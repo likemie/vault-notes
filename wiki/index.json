@@ -1040,6 +1040,16 @@
     ]
   },
   {
+    "title": "Education Internationalization",
+    "type": "concept",
+    "path": "wiki/concepts/comparative-education/Education Internationalization.md",
+    "aliases": [
+      "教育国际化",
+      "Internationalization of Education",
+      "Internationalisation of Education"
+    ]
+  },
+  {
     "title": "Education-for-Mandates",
     "type": "concept",
     "path": "wiki/concepts/comparative-education/Education-for-Mandates.md",
@@ -1261,6 +1271,14 @@
     ]
   },
   {
+    "title": "Global Education",
+    "type": "concept",
+    "path": "wiki/concepts/comparative-education/Global Education.md",
+    "aliases": [
+      "全球教育"
+    ]
+  },
+  {
     "title": "Global Education Governing Complex",
     "type": "concept",
     "path": "wiki/concepts/comparative-education/Global Education Governing Complex.md",
@@ -1334,6 +1352,20 @@
     "aliases": [
       "全球/地方二元对立",
       "global/local binary"
+    ]
+  },
+  {
+    "title": "Globalism",
+    "type": "concept",
+    "path": "wiki/concepts/comparative-education/Globalism.md",
+    "aliases": [
+      "全球主义",
+      "市场全球主义",
+      "Market Globalism",
+      "正义全球主义",
+      "Justice Globalism",
+      "圣战全球主义",
+      "Jihadist Globalism"
     ]
   },
   {
@@ -1552,6 +1584,15 @@
     "aliases": [
       "国际情怀",
       "international mindedness"
+    ]
+  },
+  {
+    "title": "Internationalism",
+    "type": "concept",
+    "path": "wiki/concepts/comparative-education/Internationalism.md",
+    "aliases": [
+      "国际主义",
+      "国际主义意识形态"
     ]
   },
   {
@@ -25247,6 +25288,16 @@
     ]
   },
   {
+    "title": "International Education Ideology Framework",
+    "type": "theory",
+    "path": "wiki/theories/comparative-education/International Education Ideology Framework.md",
+    "aliases": [
+      "国际教育意识形态坐标架构",
+      "国际教育意识形态框架",
+      "Chiu's International Education Ideology Framework"
+    ]
+  },
+  {
     "title": "Liberal-Pluralist Theory of the State",
     "type": "theory",
     "path": "wiki/theories/comparative-education/Liberal-Pluralist Theory of the State.md",
@@ -36236,6 +36287,15 @@
     ]
   },
   {
+    "title": "Heinrich Roth",
+    "type": "person",
+    "path": "wiki/persons/germany/Heinrich Roth.md",
+    "aliases": [
+      "海因里希·罗特",
+      "Roth, H."
+    ]
+  },
+  {
     "title": "Herbert Marcuse",
     "type": "person",
     "path": "wiki/persons/germany/Herbert Marcuse.md",
@@ -38834,6 +38894,16 @@
       "迈克尔·戈夫",
       "Michael Andrew Gove",
       "戈夫"
+    ]
+  },
+  {
+    "title": "Michael Rutter",
+    "type": "person",
+    "path": "wiki/persons/uk/Michael Rutter.md",
+    "aliases": [
+      "迈克尔·拉特",
+      "拉特",
+      "Rutter, M."
     ]
   },
   {
@@ -42143,6 +42213,16 @@
       "Pierre-Alexandre Azoulay",
       "P. Azoulay",
       "Azoulay, P."
+    ]
+  },
+  {
+    "title": "Ralph W. Tyler",
+    "type": "person",
+    "path": "wiki/persons/us/Ralph W. Tyler.md",
+    "aliases": [
+      "拉尔夫·泰勒",
+      "拉尔夫·W. 泰勒",
+      "Tyler, R. W."
     ]
   },
   {
@@ -60154,6 +60234,11 @@
     "title": "Argument_Yan_2025_JCS",
     "type": "argument",
     "path": "wiki/arguments/journal-articles/Journal of Curriculum Studies/Argument_Yan_2025_JCS.md"
+  },
+  {
+    "title": "Argument_Chiu_2012_JCST",
+    "type": "argument",
+    "path": "wiki/arguments/journal-articles/Journal of Curriculum Studies (Taiwan)/Argument_Chiu_2012_JCST.md"
   },
   {
     "title": "Argument_Bown_2024_JEconPersp",

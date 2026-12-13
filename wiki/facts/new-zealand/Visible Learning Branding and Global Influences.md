@@ -10,9 +10,9 @@ subtype: event
 region: new-zealand
 fact_region: "new-zealand"
 fact_kind: "event"
-fact_related_count: 101
-fact_related_level: 10
-fact_related_stars: "💎💎💎⭐"
+fact_related_count: 111
+fact_related_level: 11
+fact_related_stars: "💎💎💎⭐⭐"
 fact_related_color: "#fecdd3"
 tags:
   - visible-learning
@@ -58,6 +58,7 @@ related_concepts:
   - "[[Grand Theory]]"
   - "[[Learning Intentions]]"
   - "[[Critiques of Visible Learning]]"
+  - "[[Global Evidence-Based Educational Governance]]"
   - "[[Policy Entrepreneur]]"
   - "[[Formative Assessment]]"
   - "[[Educational Management Organisation]]"
@@ -78,6 +79,7 @@ related_methods:
   - "[[Intraclass Correlation Coefficient]]"
   - "[[Framework Synthesis]]"
   - "[[Research Synthesis]]"
+  - "[[Luuise]]"
 related_persons:
   - "[[John Hattie]]"
   - "[[Michael Fullan]]"
@@ -87,11 +89,15 @@ related_persons:
   - "[[Hans-Joachim von Olberg]]"
   - "[[Hilbert Meyer]]"
   - "[[Hans Anand Pant]]"
+  - "[[Douglas Fisher]]"
+  - "[[Nancy Frey]]"
+  - "[[Lea Waters]]"
 related_facts:
   - "[[Corwin Press]]"
   - "[[Cognition Education]]"
   - "[[Australian Institute for Teaching and School Leadership]]"
   - "[[Tomorrow's Schools Reforms]]"
+  - "[[Osiris Educational]]"
   - "[[Education Endowment Foundation]]"
   - "[[The New Zealand Curriculum]]"
   - "[[Institute of Education Sciences]]"
@@ -103,6 +109,9 @@ related_facts:
   - "[[Russian Translation of Visible Learning]]"
   - "[[German Translation of Visible Learning]]"
   - "[[Visible Learning Meta-X]]"
+  - "[[Danish Public School Reform]]"
+  - "[[Swedish Institute for Educational Research]]"
+  - "[[Science of Learning Research Centre]]"
 related_arguments:
   - "[[Argument_ONeill_2016_Report]]"
   - "[[Argument_Johnson_2023_CritEduc]]"
@@ -131,13 +140,14 @@ related_arguments:
   - "[[Argument_Jansen_2026_EPR]]"
   - "[[Argument_Hagevold_Forsstrom_Keles_2026_ERR]]"
   - "[[Argument_Wu_2026_ICE]]"
+  - "[[Argument_Peng_Wu_2026_JHE]]"
 related_instruments:
   - "[[Assessment Tools for Teaching and Learning]]"
   - "[[Visible Classroom]]"
 confidence: high
 status: stable
 created: '2026-05-04'
-updated: 2026-12-13
+updated: 2026-12-14
 ---
 
 > [!claim] 核心定性
@@ -323,3 +333,4 @@ updated: 2026-12-13
 > - [[Argument_Jansen_2026_EPR|Jansen et al. (2026)]] — 评测 Meta-X 数据库历史录入偏离并确立人机协同验证范式（pp. 16–18）。
 > - [[Argument_Hagevold_Forsstrom_Keles_2026_ERR|Hagevold et al. (2026)]] — 综合 109 项研究揭示标准循证问责下的象征性合规风险，呼吁转向信任与协同参与模式。
 > - [[Argument_Wu_2026_ICE|伍绍杨和彭正梅 (2026)]] — 比较可见的学习在英语国家、德日北欧与北美的全球迁移路径，揭示[[Transnational Education|跨国教育]]公司与科学合法性核心逻辑的拓扑维系机制。
+> - [[Argument_Peng_Wu_2026_JHE|彭正梅和伍绍杨 (2026)]] — 对比英语区“可见的学习+（VL+）”三年期领导层主导全校文化重构（《学校能力评估矩阵》与跨校观察采样）与德语区[[Luuise|路易斯程序（Luuise）]]回避行政问责、由教师个体操作的短周期微行动研究调适路径（pp. 102–103）。
