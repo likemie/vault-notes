@@ -1,6 +1,7 @@
 ---
 citation: "彭正梅, 伍绍杨. (2026). 建构以有效性为核心的教育知识体系——以哈蒂“可见的学习”为例的考察. 高等教育研究, 47(3), 97–109."
-extracted_to: []
+extracted_to:
+  - "[[Argument_Peng_Wu_2026_JHE]]"
 processed_date: 2026-12-13
 ---
 

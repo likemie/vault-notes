@@ -6,9 +6,9 @@ summary: "德语区学校发展的微观行动研究程序，教师以学生可�
 type: method
 method_type: mixed
 method_family: "mixed"
-method_related_count: 0
-method_related_level: 0
-method_related_stars: "☆"
+method_related_count: 14
+method_related_level: 1
+method_related_stars: "⭐"
 method_related_color: "#fef3c7"
 cssclasses:
   - method-manual
@@ -18,6 +18,24 @@ tags:
   - evidence-based-education
   - region/germany
   - region/switzerland
+related_concepts:
+  - "[[Visible Learning]]"
+  - "[[Unit of Analysis]]"
+  - "[[Epistemology]]"
+  - "[[Organizational Culture Change]]"
+  - "[[Causality]]"
+  - "[[Problem Finding]]"
+  - "[[Metacognition]]"
+  - "[[Classroom Management]]"
+related_methods:
+  - "[[Action Research]]"
+  - "[[Effect Size]]"
+  - "[[DIIE Framework]]"
+related_facts:
+  - "[[Visible Learning Meta-X]]"
+  - "[[Gymnasium]]"
+related_arguments:
+  - "[[Argument_Peng_Wu_2026_JHE]]"
 confidence: medium
 status: active
 created: 2026-12-13
@@ -27,12 +45,12 @@ updated: 2026-12-13
 ---
 
 > [!def] Luuise
-> 路易斯程序（Luuise，德语全称为 *Lehrende unterrichten und untersuchen integriert, sichtbar und effektiv*，意为“教师整合、可见且有效地进行教学与探究”）是德语区在吸收“可见的学习”框架过程中演化出的教师微观行动研究方法，旨在通过嵌入式课堂数据收集与师生共同评估改进具体教学困境 [[Argument_Peng_Wu_2026_JHE|(彭正梅和伍绍杨, 2026, p. 105)]]。
+> 路易斯程序（Luuise，德语全称为 *Lehrende unterrichten und untersuchen integriert, sichtbar und effektiv*，意为“教师整合、可见且有效地进行教学与探究”）是德语区在吸收“[[Visible Learning|可见的学习]]”框架过程中演化出的教师微观[[Action Research|行动研究]]方法，旨在通过嵌入式课堂数据收集与师生共同评估改进具体教学困境 [[Argument_Peng_Wu_2026_JHE|(彭正梅和伍绍杨, 2026, p. 105)]]。
 
 > [!method-scope] 方法范围
 > - **研究对象** 教师在日常课堂教学中面临的具体教学困境与学生学习反馈过程。
 > - **问题类型** 适合回答课堂微观干预的诊断、设计、即时监测与效果评价问题。
-> - **分析单位** 单个班级、特定教学阶段以及师生共同生成的即时课堂数据。
+> - **[[Unit of Analysis|分析单位]]** 单个班级、特定教学阶段以及师生共同生成的即时课堂数据。
 > - **输出形式** 针对特定教学困境的量化或可视化达成度证据，以及教学常规的调整方案。
 
 > [!citation-card] 本土化命名与方法取向
@@ -40,24 +58,24 @@ updated: 2026-12-13
 
 ---
 
-> [!method-position] 认识论与方法定位
+> [!method-position] [[Epistemology|认识论]]与方法定位
 > - **知识观** 将循证知识视为指导教师解决具体课堂困境的概率性起点，强调在真实教学情境中以可视化数据持续检验干预效果。
 > - **研究者角色** 教师既是行动者也是研究者，与学生共同收集和解读课堂数据，减少外部行政问责带来的防御反应。
 > - **有效性标准** 依据预设的 SMART 目标（Specific, Measurable, Achievable, Relevant, Time-bound）达成比例及师生双方对学习环境或学业进展的实证反馈来判断干预成效 [[Argument_Peng_Wu_2026_JHE|(彭正梅和伍绍杨, 2026, p. 105)]]。
-> - **不声称回答的问题** 聚焦教师个体层面的微观课堂改良，不直接替代全校层面的长期组织文化重构或跨校因果推断。
+> - **不声称回答的问题** 聚焦教师个体层面的微观课堂改良，不直接替代全校层面的长期[[Organizational Culture Change|组织文化重构]]或跨校[[Causality|因果推断]]。
 
 > [!method-stack] 方法层级
 > - **研究设计** 教师主导的课堂微观行动研究，遵循诊断、目标设定、干预选择、实施与评估循环。
 > - **数据收集** 将轻量化的即时反馈工具（如红黄绿交通灯卡片）嵌入教学流程，采集学生的实时主观感受或学习表现。
 > - **分析方法** 对照设定的可测量目标，统计并可视化干预周期前后的学生反馈比例变化。
-> - **辅助技术** 依托效应量数据库（如 [[Visible Learning Meta-X]]）检索匹配诊断结果的教学策略 [[Argument_Peng_Wu_2026_JHE|(彭正梅和伍绍杨, 2026, p. 105)]]。
+> - **辅助技术** 依托[[Effect Size|效应量]]数据库（如 [[Visible Learning Meta-X]]）检索匹配诊断结果的教学策略 [[Argument_Peng_Wu_2026_JHE|(彭正梅和伍绍杨, 2026, p. 105)]]。
 
 ---
 
 > [!proc] 通用程序
-> 1. **识别教学困境（诊断）** 界定课堂中反复出现的具体教学难题，区分表面现象与深层成因，例如将小组合作噪音问题界定为学生缺乏自我调节意识。
+> 1. **识别教学困境（诊断）** 界定课堂中反复出现的具体教学难题，区分表面现象与深层成因，例如将小组合作噪音[[Problem Finding|问题界定]]为学生缺乏自我调节意识。
 > 2. **转化改进目标** 将笼统的改进愿望转化为具体、可测量、可实现、相关且有时限的 SMART 目标，例如三周内让 70% 以上学生认为噪音水平可接受。
-> 3. **依据效应量选择策略** 在效应量数据库中检索与诊断病因相匹配的干预方法，如选择具备较高效应量支持的自我调节策略与元认知干预。
+> 3. **依据效应量选择策略** 在效应量数据库中检索与诊断病因相匹配的干预方法，如选择具备较高效应量支持的自我调节策略与[[Metacognition|元认知]]干预。
 > 4. **嵌入式数据收集（实施）** 设计轻量化数据工具并嵌入日常教学节点，使隐性的课堂感受或认知状态转化为可见的即时数据。
 > 5. **师生共同评估与优化** 师生围绕可视化数据共同审视目标达成程度，据此决定调整干预策略或将成功实践固化为班级常规 [[Argument_Peng_Wu_2026_JHE|(彭正梅和伍绍杨, 2026, p. 105)]]。
 
@@ -70,7 +88,7 @@ updated: 2026-12-13
 ---
 
 > [!method-fit] 适用判断
-> - **适合使用** 适合教师针对具体课堂管理、学习氛围或教学环节中的高频痛点开展低负担、短周期的精准改良，尤其适用于对外部自上而下“评估”较为敏感的学校文化情境。
+> - **适合使用** 适合教师针对具体[[Classroom Management|课堂管理]]、学习氛围或教学环节中的高频痛点开展低负担、短周期的精准改良，尤其适用于对外部自上而下“评估”较为敏感的学校文化情境。
 > - **谨慎使用** 当课堂问题源于跨年级结构性缺陷或需要全校协同重构反馈文化时，单靠教师个体的微观循环难以独立解决，需配合组织层面的系统推进 [[Argument_Peng_Wu_2026_JHE|(彭正梅和伍绍杨, 2026, p. 105)]]。
 
 ---
@@ -92,4 +110,4 @@ updated: 2026-12-13
 ---
 
 > [!evidence-grid-a] 相关研究索引
-> - [[Argument_Peng_Wu_2026_JHE|彭正梅和伍绍杨 (2026)]] — 梳理路易斯程序在德语区的本土化动因、五步操作流程及瑞士图恩文理中学课堂噪音自我调节的实践案例。
+> - [[Argument_Peng_Wu_2026_JHE|彭正梅和伍绍杨 (2026)]] — 梳理路易斯程序在德语区的本土化动因、五步操作流程及瑞士图恩[[Gymnasium|文理中学]]课堂噪音自我调节的实践案例。
