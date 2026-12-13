@@ -10,7 +10,7 @@ aliases:
 summary: "高等与基础教育语境中挑战传统国民身份的受教育者身份与品质能力分析框架。在理性主义脉络下，它表现为包含数字、文化、社会沟通及环境素养的跨界就业能力组合；在批判与革命主义视角中，它被视为缺乏精确性的“漂浮能指”，一方面为超国家组织的数据远处治理与新自由主义经济教义（如全球竞争力）背书，另一方面也构成了再西方化地缘话语的一部分。"
 type: concept
 domain: "higher-education"
-related_count: 30
+related_count: 36
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -39,6 +39,10 @@ related_concepts:
   - "[[Revolutionism]]"
   - "[[Competitiveness]]"
   - "[[Geopolitics]]"
+  - "[[International Baccalaureate]]"
+  - "[[STEM Education]]"
+  - "[[Student Attitude]]"
+  - "[[Scientific Hegemony]]"
   - "[[Variable]]"
   - "[[Operationalization]]"
 related_theories: []
@@ -51,12 +55,14 @@ related_methods:
   - "[[Content Analysis]]"
 related_persons:
   - "[[Eleftherios Klerides]]"
+  - "[[George Walker]]"
 related_facts:
   - "[[National Education]]"
 related_arguments:
   - "[[Argument_SpronkenSmith_2024_AEHE]]"
   - "[[Argument_Klerides_2023_CE]]"
   - "[[Argument_Wong_2022_HERD]]"
+  - "[[Argument_Wu_2022_SFE]]"
   - "[[Argument_Beech_2009_CE]]"
 confidence: medium
 status: active
@@ -142,7 +148,7 @@ updated: 2026-12-13
 
 > [!dev-timeline] 概念演变
 > - **2005 — 博士公民意识呼吁** Nerad 率先呼吁博士培养必须超越单纯的学术专精，涵盖公民参与和世界公民身份（world citizenship）的承诺。(Nerad, 2005, 引自 [[Argument_SpronkenSmith_2024_AEHE\|Spronken-Smith et al., 2024, p. 87]])
-> - **2007 — 国际文凭的三阶段全球公民框架** 在后冷战全球化语境下，国际文凭组织前任总干事乔治·沃克（George Walker）将全球公民培育划分为国际意识（食物、节日、服饰、名人和民俗）、全球意识（理解相互依存）与全球公民（基本人权与行动责任）三阶段，使课程重心从历史外语转向科学、技术、工程和数学（STEM）与商科。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022)]]
+> - **2007 — [[International Baccalaureate|国际文凭]]的三阶段全球公民框架** 在后冷战全球化语境下，国际文凭组织前任总干事[[George Walker|乔治·沃克]]（George Walker）将全球公民培育划分为国际意识（食物、节日、服饰、名人和民俗）、全球意识（理解相互依存）与全球公民（基本人权与行动责任）三阶段，使课程重心从历史外语转向科学、技术、工程和数学（[[STEM Education|STEM]]）与商科。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022)]]
 > - **2011 — 四维[[Analytic Framework\|分析框架]]建立** O'Brien 提出包含数字、文化与社会沟通的三素养分析框架，后经 Spronken-Smith (2018) 补充“环境素养”演变为经典的四维分析模式。(O'Brien, 2011, 引自 [[Argument_SpronkenSmith_2024_AEHE\|Spronken-Smith et al., 2024, pp. 87–88]])
 > - **2022–2024 — 高教[[Graduate Attributes\|毕业生特质]]检视** Wong et al. 揭示英国本科高教特质的表面化修辞，Spronken-Smith et al. 将全球公民明确列为博士特质七域分类的独立维度，并通过[[Mixed Methods Research\|混合方法]]对 PhD 毕业生的实证数据进行了赤字确诊。([[Argument_Wong_2022_HERD\|Wong et al., 2022, p. 1347]]; [[Argument_SpronkenSmith_2024_AEHE\|Spronken-Smith et al., 2024, pp. 98–99]])
 
@@ -158,14 +164,14 @@ updated: 2026-12-13
 > > [!axis] 自然代际拥有的禀赋 vs 必须系统化培养的素养
 > > 争论全球视野与跨文化同理心是否是年轻一代自然拥有的代际特征。
 > > - **Simon (USU2)** 认为年轻一代本身就具有强烈的全球公民关怀，属于代际特征，高校无需在博士阶段重复教授。
-> > - **[[Argument_SpronkenSmith_2024_AEHE\|Spronken-Smith et al. (2024)]]** 指出校友的实证自评数据处于历史低点，混淆“关怀态度”与“实际跨文化行动力”会导致培养体系的彻底缺位。
+> > - **[[Argument_SpronkenSmith_2024_AEHE\|Spronken-Smith et al. (2024)]]** 指出校友的实证自评数据处于历史低点，混淆“关怀[[Student Attitude|态度]]”与“实际跨文化行动力”会导致培养体系的彻底缺位。
 
 > [!critique] 外部批评
 > - **伞状术语下的政治模糊性** 比较教育学者指出，全球公民由于概念缺乏精确性，沦为政治上高度模糊（vagueness）的表面修辞，缺乏实际可供监督和测量的微观行为指标。([[Argument_Klerides_2023_CE\|Klerides, 2023, p. 425]])
 > - **地缘[[Re-Westernisation\|再西方化]]战略的代理** [[Revolutionism\|革命主义]]传统学者指出，当前的全球公民[[Discourse|话语]]实际上被注入了大量全球[[Competitiveness|竞争力]]和企业家的商业增殖价值，构成了维系既有不平等世界体系、配合世界秩序再西方化（re-Westernisation）的象征工具。([[Argument_Klerides_2023_CE\|Klerides, 2023, p. 429]])
 
 > [!warning] 适用局限
-> 概念在实证操作时，容易面临高影响力体验（如国际外展、非官方组织志愿服务）在“一切时间服从文章科研”这一学术霸权文化面前的系统性边缘化。([[Argument_SpronkenSmith_2024_AEHE\|Spronken-Smith et al., 2024, p. 97]])
+> 概念在实证操作时，容易面临高影响力体验（如国际外展、非官方组织志愿服务）在“一切时间服从文章科研”这一[[Scientific Hegemony|学术霸权]]文化面前的系统性边缘化。([[Argument_SpronkenSmith_2024_AEHE\|Spronken-Smith et al., 2024, p. 97]])
 
 ---
 

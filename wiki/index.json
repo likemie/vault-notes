@@ -2579,6 +2579,18 @@
     ]
   },
   {
+    "title": "Third Culture Kids",
+    "type": "concept",
+    "path": "wiki/concepts/comparative-education/Third Culture Kids.md",
+    "aliases": [
+      "第三文化孩子",
+      "Third Cultural Kids",
+      "TCKs",
+      "Global Nomads",
+      "全球游牧民"
+    ]
+  },
+  {
     "title": "Time-Space Compression",
     "type": "concept",
     "path": "wiki/concepts/comparative-education/Time-Space Compression.md",
@@ -34310,6 +34322,15 @@
     ]
   },
   {
+    "title": "Ian Hill",
+    "type": "person",
+    "path": "wiki/persons/australia/Ian Hill.md",
+    "aliases": [
+      "伊恩·希尔",
+      "Hill, I."
+    ]
+  },
+  {
     "title": "John Biggs",
     "type": "person",
     "path": "wiki/persons/australia/John Biggs.md",
@@ -38333,6 +38354,15 @@
     "aliases": [
       "Berkeley, G.",
       "贝克莱"
+    ]
+  },
+  {
+    "title": "George Walker",
+    "type": "person",
+    "path": "wiki/persons/uk/George Walker.md",
+    "aliases": [
+      "乔治·沃克",
+      "Walker, G."
     ]
   },
   {

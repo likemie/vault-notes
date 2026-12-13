@@ -85,9 +85,9 @@ updated: 2026-12-13
 > |:-----|:-----|:-----|
 > | [[International Baccalaureate]] | Concept | 所属国际课程品牌体系，将 IB 版图延伸至高中职业教育领域。 |
 > | [[IB Diploma Programme]] | Concept | 同属 16–19 岁高中学段项目，CP 为其提供了非学术分流路径。 |
-> | [[IB Middle Years Programme]] | Fact (Program) | 前置中学项目，学生在完成 MYP 后可在 DP 与 CP 间分流。 |
 > | [[Service Learning]] | Concept | CP 四项核心课程之一，承载社会实践与[[Whole Person Education\|全人教育]]目标。 |
 > | [[Employability]] | Concept | CP 宗旨明确提出的核心能力培养目标。 |
+> | [[IB Middle Years Programme]] | Fact (Program) | 前置中学项目，学生在完成 MYP 后可在 DP 与 CP 间分流。 |
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Wu_2022_SFE|伍绍杨等 (2022)]] — 梳理 CP 于 2012 年创立的制度背景、四项核心课程结构、缓解 DP 学术压力的定位及美国 87% 大学入学率追踪证据（pp. 65, 76）。

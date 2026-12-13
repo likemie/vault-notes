@@ -7,7 +7,7 @@ aliases:
 summary: "定居主义是一种将固定地域居住、扎根生活与空间稳定视为人类文明、秩序与理性默认基准的认识论偏见与治理意识形态；该观念将物理流动与漫游状态编码为落后、病态或缺乏教化的社会偏常，在现代教育体制中为强制定居化改造、学籍空间壁垒与学校封闭容器规训提供了正当性辩护。"
 type: concept
 domain: "comparative-education"
-related_count: 20
+related_count: 21
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -27,6 +27,7 @@ related_concepts:
   - "[[Migrant Children]]"
   - "[[Habitus]]"
   - "[[Home Environment]]"
+  - "[[Third Culture Kids]]"
   - "[[Variable]]"
   - "[[Student Mobility]]"
 related_theories:
@@ -46,7 +47,7 @@ related_arguments:
 confidence: high
 status: completed
 created: 2026-10-10
-updated: 2026-11-15
+updated: 2026-12-13
 ---
 
 ---
@@ -121,7 +122,7 @@ updated: 2026-11-15
 > | 命题类型 | 核心指向 | 适用情境 | 代表学者 |
 > |---|---|---|---|
 > | **话语病理化命题** | 教育政策将底层空间移动贬斥为无法定居的病态缺陷，掩盖结构性不平等 | 欧美基础教育学年中途转学问责话语 | Clifford (1997); [[Argument_Sobe_Fischer_2009_MobilityMigration\|Sobe and Fischer (2009)]] |
-> | **强制定居同化命题** | 国家借助正规学校物理围栏消除游牧与漫游习俗，强行植入定居文明规范 | 全球游牧民族与大篷车社群国家定居化运动 | Steiner-Khamsi and Stolpe (2006) |
+> | **强制定居同化命题** | 国家借助正规学校物理围栏消除游牧与漫游习俗，强行植入定居文明规范 | [[Third Culture Kids\|全球游牧民]]族与大篷车社群国家定居化运动 | Steiner-Khamsi and Stolpe (2006) |
 
 ---
 

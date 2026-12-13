@@ -6,7 +6,7 @@ aliases:
 summary: "国际文凭组织在21世纪提出的教育理念与培养目标，围绕多语言学习、跨文化理解和参与全球事务建构学习者品质"
 type: concept
 domain: "comparative-education"
-related_count: 21
+related_count: 22
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -36,6 +36,7 @@ related_theories: []
 related_methods: []
 related_instruments: []
 related_persons:
+  - "[[Ian Hill]]"
   - "[[Basil Bernstein]]"
   - "[[Karl Marx]]"
 related_facts:
@@ -51,7 +52,7 @@ updated: 2026-12-13
 ---
 
 > [!def] International-mindedness
-> 国际情怀（International-mindedness）是[[International Baccalaureate|国际文凭组织]]（International Baccalaureate Organization，IBO）自 2000 年起用来整合其全球教育使命的核心概念。伊恩·希尔（Ian Hill）在 2000 年提出建设有国际情怀的学校，将该理念从传统[[International Schools|国际学校]]扩展至所有学校；IBO 在 2006 年发布的[[IB Learner Profile|学习者培养目标]]（Learner Profile）中将其与十种学习者品质相联结，并在 2013 年的报告中将其界定为多语言学习、跨文化理解与参与全球事务三大支柱的结合。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022)]]
+> 国际情怀（International-mindedness）是[[International Baccalaureate|国际文凭组织]]（International Baccalaureate Organization，IBO）自 2000 年起用来整合其全球教育使命的核心概念。[[Ian Hill|伊恩·希尔]]（Ian Hill）在 2000 年提出建设有国际情怀的学校，将该理念从传统[[International Schools|国际学校]]扩展至所有学校；IBO 在 2006 年发布的[[IB Learner Profile|学习者培养目标]]（Learner Profile）中将其与十种学习者品质相联结，并在 2013 年的报告中将其界定为多语言学习、跨文化理解与参与全球事务三大支柱的结合。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022)]]
 
 > [!concept-lens|notitle] 概念透镜
 > - **含义** 国际情怀把[[Transnational Education|跨国教育]]理想转化为可观察的学习者品质与跨学科能力，强调在尊重文化多样性的同时参与全球事务并采取行动。

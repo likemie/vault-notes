@@ -94,9 +94,9 @@ updated: 2026-12-13
 > |:-----|:-----|:-----|
 > | [[International Baccalaureate]] | Concept | 所属国际课程品牌体系，构成其高中学段之前的中学支柱。 |
 > | [[IB Diploma Programme]] | Concept | 大学预科阶段项目，MYP 在学段上与之分流以隔离大学统考压力。 |
+> | [[Whole Person Education]] | Concept | MYP 免除外部统考束缚后重点落实的教育理念。 |
 > | [[IB Primary Years Programme]] | Fact (Program) | 1997 年推出的小学阶段项目，与 MYP 共享免外部统考的跨学科探究逻辑。 |
 > | [[IB Career-related Programme]] | Fact (Program) | 2012 年推出的高中职业路径，为完成 MYP 的学生提供 DP 之外的分流选择。 |
-> | [[Whole Person Education]] | Concept | MYP 免除外部统考束缚后重点落实的教育理念。 |
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Wu_2022_SFE|伍绍杨等 (2022)]] — 剖析 MYP 于 1994 年推出的制度动因、个人设计项目评估及与 DP、PYP、CP 之间的学段分流与衔接张力（pp. 65, 74–77）。

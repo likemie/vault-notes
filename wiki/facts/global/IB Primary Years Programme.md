@@ -89,9 +89,9 @@ updated: 2026-12-13
 > |:-----|:-----|:-----|
 > | [[International Baccalaureate]] | Concept | 所属国际课程品牌体系，构成其小学学段支柱。 |
 > | [[IB Diploma Programme]] | Concept | 大学预科阶段项目，两者采取分学段隔离逻辑以兼顾学术标准与全人理想。 |
-> | [[IB Middle Years Programme]] | Fact (Program) | 1994 年先期推出的中学阶段项目，与 PYP 共享免外部统考的跨学科探究逻辑。 |
 > | [[Whole Person Education]] | Concept | PYP 免除大学统考束缚后重点承载的教育哲学理念。 |
 > | [[Inquiry-Based Learning]] | Concept | PYP 课堂实施所依托的核心教学取向。 |
+> | [[IB Middle Years Programme]] | Fact (Program) | 1994 年先期推出的中学阶段项目，与 PYP 共享免外部统考的跨学科探究逻辑。 |
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Wu_2022_SFE|伍绍杨等 (2022)]] — 梳理 PYP 于 1997 年推出的历史背景、无固定大纲与合作展示的课程特征及其在缓解 DP 学术张力与扩大低龄受众中的作用（pp. 65, 74–75, 77）。

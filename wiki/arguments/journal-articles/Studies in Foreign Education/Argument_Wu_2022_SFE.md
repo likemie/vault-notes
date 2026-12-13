@@ -31,6 +31,7 @@ related_concepts:
   - "[[Discourse]]"
   - "[[International-mindedness]]"
   - "[[Cosmopolitanism]]"
+  - "[[Third Culture Kids]]"
   - "[[Document]]"
   - "[[IB Learner Profile]]"
   - "[[Geopolitics]]"
@@ -67,6 +68,8 @@ related_persons:
   - "[[Kwame Anthony Appiah]]"
   - "[[Alec Peterson]]"
   - "[[Roger Peel]]"
+  - "[[Ian Hill]]"
+  - "[[George Walker]]"
   - "[[Karl Marx]]"
 related_facts:
   - "[[International School of Geneva]]"
@@ -92,7 +95,7 @@ title: "Argument_Wu_2022_SFE"
 argument_key: "Argument_Wu_2022_SFE"
 argument_display_title: "IB如何成长为最著名国际教育品牌：一种历史的考察"
 argument_kind: "journal-article"
-argument_related_count: 55
+argument_related_count: 58
 argument_related_level: 5
 argument_related_stars: "💎⭐⭐"
 argument_related_color: "#fecdd3"
@@ -123,7 +126,7 @@ issuing_organization: ""
 > |---|---|
 > | **[[Governmentality\|治理术]]**<br>Governmentality | 说明 IBO 在统一考试之外，如何借助杂志出版、学习方式指南与标志[[Discourse\|话语]]系统引导师生自我规范，促使师生自主认同其理念并巩固全球品牌。 |
 > | **[[Bernstein's Theory of Pedagogic Codes\|表意性秩序与工具性秩序]]**<br>Expressive Order & Instrumental Order | 揭示[[International-mindedness\|国际情怀]]如何一方面作为表意性秩序塑造行为品格与道德规范，另一方面作为工具性秩序服务于跨国中产阶层的劳动力市场优势。 |
-> | **[[Cosmopolitanism\|有根的世界主义]]**<br>Rooted Cosmopolitanism | 解释全球流动家庭如何在秉持多元文化尊重的同时保持对家乡的地方认同，以及该理念在网络流行文化下演变为“全球游牧民”或“第三文化孩子”的漂流风险。 |
+> | **[[Cosmopolitanism\|有根的世界主义]]**<br>Rooted Cosmopolitanism | 解释全球流动家庭如何在秉持多元文化尊重的同时保持对家乡的地方认同，以及该理念在网络流行文化下演变为“[[Third Culture Kids\|全球游牧民]]”或“第三文化孩子”的漂流风险。 |
 
 > [!warrant]- 理论如何支撑论证
 > 三组社会与教育理论工具共同支撑对 IB 历史策略的批判性解读：福柯（Michel Foucault）的治理术解释了 IB 如何在不依赖强行政命令的条件下实现跨国标准的内化；[[Basil Bernstein|伯恩斯坦]]（Basil Bernstein）的双重秩序概念揭示了 IB 理念话语与精英阶层再生产之间的隐性关联；[[Kwame Anthony Appiah|阿皮亚]]（Kwame Anthony Appiah）的有根的世界主义则用于定位 21 世纪 IB 价值观从国家边界向文化与阶层边界的位移。
@@ -185,8 +188,8 @@ issuing_organization: ""
 > [!sub-claim] 4. 二十一世纪改用国际情怀聚焦个人能力，却也服务于跨国精英阶层
 
 > [!tension] 国际情怀是培养全球能力还是再生产精英特权
-> - **去政治化建构（蓝方）** 9·11 事件后新保守主义抬头促使 IB 转向多元术语。2000 年伊恩·希尔（Ian Hill）提出建设有国际情怀的学校（Hill, 2000, pp. 24–37），2006 年[[IB Learner Profile|学习者培养目标]]将[[International-mindedness|国际情怀]]与积极探究、知识渊博、勤于思考、善于交流、坚持原则、胸襟开阔、懂得关怀、勇于尝试、全面发展、及时反思十项学习者品质绑定。2013 年报告进一步将多语言学习、跨文化理解与参与全球事务确立为三大支柱（Singh & Qi, 2013, pp. 12–24），前任总干事乔治·沃克（George Walker）则将[[Global Citizenship|全球公民]]划分为国际意识（关注食物、节日、服饰、名人和民俗）、全球意识与全球公民（基本人权与行动责任）三阶段，核心学科重心也从历史、外语转向科学、技术、工程和数学（Science, Technology, Engineering, and Mathematics，[[STEM Education|STEM]]）与商科。这种去政治化框架使美、英、日、澳等国将 IB 纳入国家教育竞争力工具。
-> - **[[Cultural Hierarchy|文化等级]]与阶层固着（红方）** 尽管有根的世界主义试图解释流动家庭的文化归属，但网络流行文化使年轻一代趋向全球游牧民（global nomads）与第三文化孩子（third cultural kids）的漂流状态。达努·塔努（Danau Tanu）指出，教育国际化隐含将西方、白人与英语置于优越地位的文化等级，对非西方文化构成智识殖民（Tanu, 2017, pp. 1–3；Coetzee, 2000, pp. 109–111）。新[[Karl Marx|马克思]]主义研究则指出，国际情怀通过伯恩斯坦所言的表意性秩序规范道德举止，同时以工具性秩序赋予跨国统治阶层或全球中产阶级劳动力市场红利（Sklair, 2001, pp. 144–157；Bunnell et al., 2020a, pp. 712–728），主要惠及社会经济特权人群。
+> - **去政治化建构（蓝方）** 9·11 事件后新保守主义抬头促使 IB 转向多元术语。2000 年[[Ian Hill|伊恩·希尔]]（Ian Hill）提出建设有国际情怀的学校（Hill, 2000, pp. 24–37），2006 年[[IB Learner Profile|学习者培养目标]]将[[International-mindedness|国际情怀]]与积极探究、知识渊博、勤于思考、善于交流、坚持原则、胸襟开阔、懂得关怀、勇于尝试、全面发展、及时反思十项学习者品质绑定。2013 年报告进一步将多语言学习、跨文化理解与参与全球事务确立为三大支柱（Singh & Qi, 2013, pp. 12–24），前任总干事[[George Walker|乔治·沃克]]（George Walker）则将[[Global Citizenship|全球公民]]划分为国际意识（关注食物、节日、服饰、名人和民俗）、全球意识与全球公民（基本人权与行动责任）三阶段，核心学科重心也从历史、外语转向科学、技术、工程和数学（Science, Technology, Engineering, and Mathematics，[[STEM Education|STEM]]）与商科。这种去政治化框架使美、英、日、澳等国将 IB 纳入国家教育竞争力工具。
+> - **[[Cultural Hierarchy|文化等级]]与阶层固着（红方）** 尽管有根的世界主义试图解释流动家庭的文化归属，但网络流行文化使年轻一代趋向全球游牧民（global nomads）与[[Third Culture Kids|第三文化孩子]]（third cultural kids）的漂流状态。达努·塔努（Danau Tanu）指出，教育国际化隐含将西方、白人与英语置于优越地位的文化等级，对非西方文化构成智识殖民（Tanu, 2017, pp. 1–3；Coetzee, 2000, pp. 109–111）。新[[Karl Marx|马克思]]主义研究则指出，国际情怀通过伯恩斯坦所言的表意性秩序规范道德举止，同时以工具性秩序赋予跨国统治阶层或全球中产阶级劳动力市场红利（Sklair, 2001, pp. 144–157；Bunnell et al., 2020a, pp. 712–728），主要惠及社会经济特权人群。
 
 ---
 

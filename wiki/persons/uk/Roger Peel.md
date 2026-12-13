@@ -9,10 +9,13 @@ cssclasses:
   - person-page
 nationality: uk
 person_region: "uk"
-person_related_count: 13
+person_related_count: 12
 person_related_level: 1
 person_related_stars: "⭐"
 person_related_color: "#dbeafe"
+born: "1935"
+died: "2023"
+lifespan: "1935–2023"
 tags:
   - region/uk
   - theme/international-education
@@ -24,7 +27,6 @@ related_concepts:
   - "[[IB Diploma Programme]]"
   - "[[International Understanding]]"
   - "[[Whole Person Education]]"
-  - "[[Avatar]]"
 related_theories: []
 related_methods: []
 related_instruments: []
@@ -89,9 +91,9 @@ updated: 2026-12-13
 > | 条目 | 类型 | 关系 |
 > |:-----|:-----|:-----|
 > | [[International Baccalaureate]] | Concept | 1983 年起担任 IBO 总干事，协调组织危机修复与课程演进。 |
-> | [[1983 International Baccalaureate Financial Crisis]] | Fact (Event) | 接任总干事之初直面的组织预算赤字危机。 |
 > | [[IB Diploma Programme]] | Concept | 1996 年指出 DP 四项弱点并主导学术事务委员会跨学科改革。 |
-> | [[International Understanding]] | Concept | 1980–1990 年代主张国际理解必须植根于国家与文[[Avatar\|化身]]份认同。 |
+> | [[International Understanding]] | Concept | 1980–1990 年代主张国际理解必须植根于国家与文化认同。 |
+> | [[1983 International Baccalaureate Financial Crisis]] | Fact (Event) | 接任总干事之初直面的组织预算赤字危机。 |
 
 > [!evidence-grid-a] 相关研究索引
 > - [[Argument_Peterson_1987_OpenCourt_Ch07|Peterson (1987, Ch. 7)]] — 记录皮尔的英美教育工作背景、1983 年接任总干事时的财政危机条件及预算修复举措（pp. 178–179, 185–186）。

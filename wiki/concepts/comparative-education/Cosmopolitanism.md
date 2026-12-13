@@ -9,7 +9,7 @@ aliases:
 summary: "主张个体首要伦理忠诚应归于全人类共同体而非特定民族国家的规范哲学与教育思潮。在比较教育中主张超越狭隘爱国主义培育世界公民；在政治哲学与战略治理中则引发深层张力——批评者指出抽象世界主义常制造公共道德真空，弱化民主政体的防卫意志与制度凝聚力；安德森在民族主义研究中揭示其对爱国政治之爱的病理化误判，并展示启蒙普遍主义如何使早期美洲独立实践被体验为自明的全人类真理。"
 type: concept
 domain: "comparative-education"
-related_count: 36
+related_count: 37
 related_level: 3
 related_stars: "💎"
 related_color: "#fde68a"
@@ -33,6 +33,7 @@ related_concepts:
   - "[[Alienation]]"
   - "[[Pluriverse]]"
   - "[[International Education]]"
+  - "[[Third Culture Kids]]"
   - "[[Perpetual Peace]]"
   - "[[Technological Republic]]"
   - "[[Construct]]"
@@ -140,7 +141,7 @@ updated: 2026-12-13
 > **泛滥[[Pluriverse|多元世界]]主义对道德共同体的侵蚀** 警示脱离具体历史传统与实质美德实践的泛滥[[Pluralism|多元主义]]威胁着要将所有人淹没，强调必须在具体社群中重建维系崇高道德生活的新型共同体。[[Argument_Karp_Zamiska_2025_Technological_Republic_Ch17|(MacIntyre, 2007; quoted in Karp & Zamiska, 2025, p. 201)]]
 
 > [!claim] Appiah (2006); [[Argument_Wu_2022_SFE|伍绍杨等 (2022)]]
-> **有根的世界主义与流动家庭的文化张力** [[Kwame Anthony Appiah|阿皮亚]]（Kwame Anthony Appiah）提出有根的世界主义，主张个体可以既秉持世界主义、尊重文化多样性，又保持对一个或多个家乡地方社会的忠诚。然而在[[International Education|国际教育]]实践中，互联网与流行文化使年轻一代的“根”仍深受西方文化影响，演变为全球游牧民（global nomads）与第三文化孩子（third cultural kids）的认同漂流。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022)]]
+> **有根的世界主义与流动家庭的文化张力** [[Kwame Anthony Appiah|阿皮亚]]（Kwame Anthony Appiah）提出有根的世界主义，主张个体可以既秉持世界主义、尊重文化多样性，又保持对一个或多个家乡地方社会的忠诚。然而在[[International Education|国际教育]]实践中，互联网与流行文化使年轻一代的“根”仍深受西方文化影响，演变为[[Third Culture Kids|全球游牧民]]（global nomads）与第三文化孩子（third cultural kids）的认同漂流。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022)]]
 
 ---
 

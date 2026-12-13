@@ -1,0 +1,64 @@
+---
+title: Third Culture Kids
+aliases:
+  - 第三文化孩子
+  - Third Cultural Kids
+  - TCKs
+  - Global Nomads
+  - 全球游牧民
+summary: "指在跨国流动家庭与网络流行文化环境中成长、在文化认同与归属上呈现跨界杂糅与漂流状态的新世代儿童与青少年；在国际教育批判研究中常与有根的世界主义及文化等级再生产并置考察。"
+type: concept
+domain: "comparative-education"
+related_count: 9
+related_level: 0
+related_stars: "☆"
+related_color: "#e5e7eb"
+tags:
+  - theme/international-education
+  - theme/cosmopolitanism
+  - theme/identity
+  - region/global
+related_concepts:
+  - "[[International Education]]"
+  - "[[Discourse]]"
+  - "[[Epoché]]"
+  - "[[Cosmopolitanism]]"
+  - "[[International Schools]]"
+  - "[[Cultural Hierarchy]]"
+  - "[[Fourth Culture]]"
+related_theories: []
+related_methods: []
+related_instruments: []
+related_persons:
+  - "[[Kwame Anthony Appiah]]"
+related_facts: []
+related_arguments:
+  - "[[Argument_Wu_2022_SFE]]"
+confidence: medium
+status: active
+created: 2026-12-13
+updated: 2026-12-13
+---
+
+---
+
+> [!def] Third Culture Kids
+> 第三文化孩子（Third Culture Kids，TCKs），在[[International Education|国际教育]][[Discourse|话语]]共同体中亦常与“全球游牧民”（Global Nomads）并用，指在全球化流动家庭及互联网、社交网络环境中成长，既不完全归属于父母原生国文化，也未完全融入暂居地本土文化，从而在文化认同与情感归属上呈现出跨界杂糅与漂流状态的新世代儿童与青少年群体。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022, p. 71)]]
+
+> [!concept-lens|notitle] 概念透镜
+> - **含义** 刻画跨国流动群体子女在多文化接触与数字流行文化冲击下的身份[[Epoché|悬置]]与流动体验。
+> - **用途** 用于检验有根的[[Cosmopolitanism|世界主义]]（Rooted Cosmopolitanism）在数字时代的解释限度，并揭示[[International Schools|国际学校]]与国际化课程背后隐含的西方[[Cultural Hierarchy|文化等级]]。
+> - **边界** 该概念聚焦流动性带来的文化认同漂流，不同于仅指海外国际学校特定校内空间规范的“第三文化”（[[Fourth Culture|第四文化]]研究中的对比范畴），亦不等同于扎根特定家乡地方社会的“有根的世界主义”。
+
+> [!boundary]- 概念边界
+> - 区别于 **有根的世界主义（[[Cosmopolitanism]]）** — [[Kwame Anthony Appiah|阿皮亚]]倡导的有根的世界主义强调个体在尊重多元文化的同时忠诚于一个或多个视为家乡的地方社会；而“第三文化孩子”与“全球游牧民”则揭示在社交网络与西方主导流行文化影响下，流动青年的“根”往往趋向漂流或被杂糅同化。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022, p. 71)]]
+
+---
+
+> [!concept-proposition] 命题一｜网络流行文化与教育国际化容易将流动青年的“根”塑造成隐性文化等级下的漂流认同
+> **流动认同的权力维度** 国际教育研究一度以“有根的世界主义”概括流动家庭跨国受教育的体验；然而随着互联网与社交网络普及，年轻一代移植或生长的“根”难以回避西方及杂糅流行文化的渗透，形成“全球游牧民”与“第三文化孩子”的漂流状态。达努·塔努（Danau Tanu）进一步指出，此类“教育国际化”往往隐含将西方、白人与英语置于优越地位的[[Cultural Hierarchy|文化等级]]，对非西方文化构成“智识殖民”。[[Argument_Wu_2022_SFE|(Tanu, 2017, pp. 1–3；转引自伍绍杨等, 2022, p. 71)]]
+
+---
+
+> [!evidence-grid-a] 相关研究索引
+> - [[Argument_Wu_2022_SFE|伍绍杨等 (2022)]] — 借助“全球游牧民”与“第三文化孩子”对照阿皮亚“有根的世界主义”，并引述 Tanu (2017) 揭示教育国际化中的文化等级与智识殖民问题（p. 71）。
