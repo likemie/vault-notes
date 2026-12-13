@@ -47,7 +47,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-14
 ---
 
 ---
@@ -166,3 +166,4 @@ updated: 2026-11-19
 
 > [!evidence-grid-a|notitle] 相关研究索引
 > - [[Argument_Xie_2017_PKUER|谢爱磊 (2017)]] — 基于中部中县的民族志田野调查，提出“读书无望”概念，系统阐述底层家长如何基于机会结构与流动受阻形成分层的教育期望（pp. 95–106）。
+> - [[Argument_Peng_Wu_2026_JHE|彭正梅和伍绍杨 (2026)]] — 援引 Hattie (2023) 指出在可干预的家庭变量中父母教育期望（$d = 0.58$）效果最为显著，向父母教授学校教育语言优于直接监督作业。
