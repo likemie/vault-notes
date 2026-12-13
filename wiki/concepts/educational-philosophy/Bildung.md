@@ -122,7 +122,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-04
-updated: 2026-12-09
+updated: 2026-12-13
 ---
 
 ---
@@ -355,5 +355,6 @@ updated: 2026-12-09
 > - [[Argument_Ertl_2006_ORE|Ertl (2006)]] — 剖析德国 PISA 冲击后以国家能力标准替代传统教化（Bildung）导向教学大纲的“急剧经验转向”，揭示英美素养测评对欧陆精神科学教学论传统的系统性挤压与操作化真空。
 > - [[Argument_Terhart_2018_AllgemeineDidaktik|Terhart (2018)]] — 将教化范式定位为德语一般教学论三大范式之一，并论证供给-使用模型在放弃机械因果预设后与教化理论及对象—主体交织使命的兼容性（pp. 83–84, 93–95）。
 > - [[Argument_Wrigley_2019_ERE|Wrigley and McCusker (2019)]] — 援引 Rømer (2014) 指出教育兼具审美体验、批判思维与团结等多重教化目的，难以简化为单一临床疗效指标（p. 125）。
+> - [[Argument_Peng_2015_RED|彭正梅 (2015)]] — 转述齐雷尔对《可见的学习》暑假低效应量（$d=-0.09$）的辩护，指出留给父母、朋友与无聊的时间对青少年教化具有超越可测量功用的意义。
 
 
