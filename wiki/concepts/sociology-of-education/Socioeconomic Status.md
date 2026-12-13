@@ -85,7 +85,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-10-17
-updated: 2026-12-08
+updated: 2026-12-13
 ---
 
 > [!def] Socioeconomic Status
@@ -283,6 +283,7 @@ updated: 2026-12-08
 > - [[Argument_Ertl_2006_ORE|Ertl (2006)]] — 基于 PISA 2000 德国国家报告次级分析，确证最高与最低 SES 四分位数学生阅读差距高居 OECD 首位，且高管阶层子女升入文法中学的几率是非技术劳工子女的 5 倍，实证揭示中等教育三轨分流中社会选择性对学术选拔的系统性压倒（pp. 620–621）。
 > - [[Argument_Rolff_2014_SchoolStructure|Rolff (2014)]] — 结合 PISA 2000/2009 与 IGLU 2004/2011 证实德国多轨制强化 SES 与学业关联，且在同 SES 同认知能力下两轨仍差 49 分（pp. 70–72）。
 > - [[Argument_Hattie_Hamilton_2020_Corwin|Hattie and Hamilton (2020b)]] — 回应 [[Argument_Snook_2009_NZJES|Snook et al. (2009)]] 等对忽视校外家庭变量的批评，辩护称可见的学习重心置于校内可控因素旨在改善不同家庭背景学生的在校体验并防止将 SES 用作低成长借口（p. 20）。
+> - [[Argument_Peng_Wu_2026_JHE|彭正梅和伍绍杨 (2026)]] — 总结家庭社会经济地位（$d = 0.56$）经父母投资、家庭压力与语言符码传导的三重机制，并指出学校层面效应（$d = 0.73$）高于个体层面（$d = 0.55$）。
 
 ---
 

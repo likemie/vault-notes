@@ -266,3 +266,4 @@ updated: 2026-12-13
 > - [[Argument_Larsen_2019_EducSci|Larsen (2019)]] — 承继德意志精神科学与教化传统，批判可见学习将教育降解为透明绩效测度的技术主义偏向，确立教育作为自足自主的人文反思根基（pp. 8–10）。
 > - [[Argument_Ertl_2006_ORE|Ertl (2006)]] — 对比精神科学教育学（*Geisteswissenschaftliche Pädagogik*）与经验教育研究的范式分歧，揭示德国应对 PISA 冲击过程中精神科学传统被实证[[Output-Oriented Governance|产出导向治理]]制度性替代的历程。
 > - [[Argument_Peng_2015_RED|彭正梅 (2015)]] — 借[[Theodor Litt|特奥多尔·利特]]的精神科学教育学实践观与[[Wolfgang Brezinka|布雷钦卡]]实证纲领对照，揭示技术性目的—手段图示对儿童自主性与人际教育互动的破坏风险。
+> - [[Argument_Peng_Wu_2026_JHE|彭正梅和伍绍杨 (2026)]] — 梳理精神科学教育学经罗特现实主义转向与布雷钦卡经验科学转向的脉络，指出可见的学习以统计数据印证了该传统对教师不可替代性的人文坚持。
