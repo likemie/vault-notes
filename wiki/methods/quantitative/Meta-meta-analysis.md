@@ -626,3 +626,4 @@ updated: 2026-12-13
 > - [[Argument_Wiliam_2019_ERE|Wiliam (2019)]] — 明确断言元-元分析在教育政策制定中毫无作用，并将 Wrigley 与 McCusker 的批判转化为审查单篇元分析可[[Reliability|信度]]的十一项核查清单。
 > - [[Argument_Hattie_Hamilton_2018_Corwin|Hattie and Hamilton (2018)]] — 梳理三层证据综合架构（至 2018 年整合逾 1,440 项元分析与 250 项效应），强调机制叙事比单纯汇总更决定其理论定位并回应五项方法质疑（pp. 45–52）。
 > - [[Argument_Hattie_Hamilton_2020_Corwin|Hattie and Hamilton (2020b)]] — 基于 1,600 余项元分析系统回应二阶元分析方法论争议，以“教育版 TripAdvisor”隐喻界定概率性证据边界并取消效应量排名（pp. 7–21）。
+> - [[Argument_Peng_2015_RED|彭正梅 (2015)]]：梳理哈蒂 800 余项元分析的二阶综合体系与 138 项因素效应量排序，揭示二阶元分析与课堂实践之间存在三层抽象隔膜、年代滞后与多变量交互盲区（pp. 1–7）。
