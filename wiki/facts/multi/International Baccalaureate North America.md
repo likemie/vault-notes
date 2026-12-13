@@ -10,7 +10,7 @@ subtype: organization
 region: multi
 fact_region: "multi"
 fact_kind: "organization"
-fact_related_count: 11
+fact_related_count: 14
 fact_related_level: 1
 fact_related_stars: "⭐"
 fact_related_color: "#dcfce7"
@@ -21,11 +21,13 @@ tags:
   - theme/educational-finance
 related_concepts:
   - "[[International Baccalaureate]]"
-  - "[[Philosophical Aesthetics]]"
   - "[[Teacher Support for Students]]"
   - "[[Theory of Knowledge]]"
   - "[[International Schools]]"
   - "[[Advanced Placement Program]]"
+  - "[[Neoliberalism]]"
+  - "[[Magnet Schools]]"
+  - "[[School Choice]]"
 related_persons:
   - "[[Fred Block]]"
   - "[[Gilbert Nicol]]"
@@ -34,20 +36,24 @@ related_facts:
 related_arguments:
   - "[[Argument_Peterson_1987_OpenCourt_Ch06]]"
   - "[[Argument_Peterson_1987_OpenCourt_Ch07]]"
+  - "[[Argument_Wu_2022_SFE]]"
 related_theories: []
 confidence: high
-status: draft
+status: active
 created: 2026-09-01
-updated: 2026-11-14
+updated: 2026-12-13
 ---
 
 ---
 
-> [!event-context] 制度背景
-> - **时间／地点** [[International Baccalaureate|国际文凭]]北美公司（International Baccalaureate North America，IBNA）1975 年在美国纽约注册，主要服务美国和加拿大。[[Argument_Peterson_1987_OpenCourt_Ch06\|Peterson (1987, Ch. 6, pp. 140–142)]]
-> - **关键主体** [[International Baccalaureate\|国际文凭]]办公室（International Baccalaureate Office，IBO）、北[[Philosophical Aesthetics|美学]]校与学区、大学招生主管、教育基金会、[[Fred Block|布洛克]]·卡鲁斯（Blouke Carus）、汤姆·哈戈特和[[Gilbert Nicol\|吉尔伯特·尼科尔]]（Gilbert Nicol）。
+> [!claim] 核心定位
+> [[International Baccalaureate|国际文凭]]北美公司（International Baccalaureate North America，IBNA）是 1975 年在美国纽约注册的区域性非营利独立法人，通过本地筹资、学校推广、大学关系与教师培训推动 IB 进入美国和加拿大公立高中，同时在课程、大纲与考试标准上仍由日内瓦总部保持集中控制。[[Argument_Peterson_1987_OpenCourt_Ch06|Peterson (1987, Ch. 6, pp. 140–142)]]
+
+> [!org-context] 机构背景
+> - **时间与地点** 1975 年在美国纽约注册，主要服务美国和加拿大学校。
+> - **关键主体** [[International Baccalaureate|国际文凭]]办公室（International Baccalaureate Office，IBO）、北美学校与学区、大学招生主管、教育基金会、[[Fred Block|布洛克]]·卡鲁斯（Blouke Carus）、汤姆·哈戈特和[[Gilbert Nicol|吉尔伯特·尼科尔]]（Gilbert Nicol）。
 > - **制度背景** 日内瓦总部缺少推广资金，北美基金会又不愿把资金交给无法保证用于本地区的外国组织；地方课程自主权同时为公立学校采用 IB 提供了可能。
-> - **触发条件** 若要让学校董事会和公立高中了解 IB，需要独立办公室、专职人员和持续推广经费。区域法人化使北美资金可留在本地区使用，同时保留国际课程与考试控制（pp. 140–143）。
+> - **触发条件** 若要让学校董事会和公立高中了解 IB，需要独立办公室、专职人员和持续推广经费；区域法人化使北美资金可留在本地区使用，同时保留国际课程与考试控制（pp. 140–143）。
 
 > [!row-contrast] 区域能力与国际控制的分工
 > | 模块 | IBNA 的职责 | [[International Baccalaureate\|IBO]] 日内瓦的职责 |
@@ -81,9 +87,9 @@ updated: 2026-11-14
 > | 埃克森教育基金会 | 100,000 美元 | 支持区域组织成长 | 同上 |
 > | 杰拉尔丁·道奇基金会 | 85,000 美元 | 支持推广与学校服务 | 同上 |
 > | 加拿大其他捐助 | 21 次申请获得两笔约 10,000 美元资助 | 补充加拿大方面的推广资源 | 高申请量与低成功数说明课程创新筹资困难 |
-> | 企业 | 多笔较小的连续捐款 | 扩大资金来源 | 原文未列出完整企业和金额清单 |
+> | 企业 | 多笔较小的连续捐款 | 扩大资金来源 | 现有史料未列出完整企业和金额清单 |
 > | 学校订阅与考试相关收入 | 随授权学校增长而扩大 | 逐步取代基金会启动资金，并向全球组织输送收入 | 费用分配需持续协商 |
-> | 1983–1984 年危机特别拨款 | IBNA 向 [[International Baccalaureate\|IBO]] 提供 30,000 美元 | 帮助中央组织填补紧急缺口 | 一次性拨款不是永久收入制度 |
+> | 1983–1984 年危机特别拨款 | IBNA 向 [[International Baccalaureate\|IBO]] 提供 30,000 美元 | 帮助中央组织填补紧急缺口 | 一次性拨款属于临时救助，难以替代经常性收入制度 |
 >
 > 启动期金额见 [[Argument_Peterson_1987_OpenCourt_Ch06\|Peterson (1987, Ch. 6, pp. 148–149)]]；危机拨款见 [[Argument_Peterson_1987_OpenCourt_Ch07\|Peterson (1987, Ch. 7, pp. 185–186)]]。
 
@@ -94,7 +100,7 @@ updated: 2026-11-14
 > IBNA 早期需要本地法人身份来吸收限定用于北美的资金；当授权学校、订阅与考试收入成长后，它又成为 IBO 危机修复的内部资源。与中央重谈条件和 30,000 美元特别拨款显示，区域自主不只是保留本地收入，也需在区域成熟后分担全球共同成本。[[Argument_Peterson_1987_OpenCourt_Ch07\|Peterson (1987, Ch. 7, pp. 185–186)]]
 
 > [!finding-cards] 制度后果
-> - **公立学校扩张** 区域推广帮助 IB 从少数[[International Schools\|国际学校]]进入美国和加拿大的公立高中，到 1984 年北美授权学校达到 126 所。[[Argument_Peterson_1987_OpenCourt_Ch06\|Peterson (1987, Ch. 6, pp. 131, 149–152)]]
+> - **公立学校扩张与四项制度条件** 区域推广帮助 IB 从少数[[International Schools|国际学校]]进入美国和加拿大的公立高中，到 1984 年北美授权学校达到 126 所。[[Argument_Peterson_1987_OpenCourt_Ch06|Peterson (1987, Ch. 6, pp. 131, 149–152)]] 1980–1985 年间北美学校数量增至原先的 300%，这一扩张依托美国松散的教育行政结构、与美国先修课程（[[Advanced Placement Program|Advanced Placement]]，AP）的合作、公众对北美高中卓越标准下降的不满以及 IBNA 的建立，并借[[Neoliberalism|新自由主义]][[Magnet Schools|磁石学校]][[School Choice|择校]]改革切入公立体系。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022)]]
 > - **教师网络形成** 工作坊由先行学校教师、考官和主考官共同承担，把实施知识从少数先锋学校扩散到新校。
 > - **财务交叉补贴** 北美学校订阅与考试收入帮助 [[International Baccalaureate|IBO]] 维持全球业务，并支持在财务回报较低的新地区继续发展。
 > - **区域治理先例** 本地法人和国际学术控制的组合提高了资源动员能力，也持续产生费用分配、代表权和区域化疑虑。
