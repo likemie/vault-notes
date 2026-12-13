@@ -2114,12 +2114,14 @@
     "Barnett (1987)": "Barnett, 1987",
     "Barnett (2002)": "Barnett, 2002",
     "Barnett (2008)": "Barnett, 2008",
+    "Barnett (2013)": "Barnett, 2013",
     "Barnett (2014)": "Barnett, 2014",
     "Barnett (2016)": "Barnett, 2016",
     "Barnett, 1969": "Barnett, 1969",
     "Barnett, 1987": "Barnett, 1987",
     "Barnett, 2002": "Barnett, 2002",
     "Barnett, 2008": "Barnett, 2008",
+    "Barnett, 2013": "Barnett, 2013",
     "Barnett, 2014": "Barnett, 2014",
     "Barnett, 2016": "Barnett, 2016",
     "Barney Glaser (1978)": "Barney Glaser, 1978",
@@ -4194,6 +4196,8 @@
     "Bunge, 1985": "Bunge, 1985",
     "Bunketorp (2015)": "Bunketorp, 2015",
     "Bunketorp, 2015": "Bunketorp, 2015",
+    "Bunnell et al. (2020)": "Bunnell et al., 2020",
+    "Bunnell et al., 2020": "Bunnell et al., 2020",
     "Burawoy (1998)": "Burawoy, 1998",
     "Burawoy et al. (2000)": "Burawoy et al., 2000",
     "Burawoy et al., 2000": "Burawoy et al., 2000",
@@ -5797,6 +5801,8 @@
     "Coe, 2006": "Coe, 2006",
     "Coe, 2011": "Coe, 2011",
     "Coe, 2013": "Coe, 2013",
+    "Coetzee (2000)": "Coetzee, 2000",
+    "Coetzee, 2000": "Coetzee, 2000",
     "Coffey & Atkinson (1996)": "Coffey & Atkinson, 1996",
     "Coffey & Atkinson, 1996": "Coffey & Atkinson, 1996",
     "Coffey et al. (1996)": "Coffey et al., 1996",
@@ -10179,6 +10185,8 @@
     "Garrahan & Stewart, 1992": "Garrahan & Stewart, 1992",
     "Garrett (2015)": "Garrett, 2015",
     "Garrett, 2015": "Garrett, 2015",
+    "Garrick & Usher (2000)": "Garrick & Usher, 2000",
+    "Garrick & Usher, 2000": "Garrick & Usher, 2000",
     "Gartlehner et al. (2025)": "Gartlehner et al., 2025",
     "Gartlehner et al., 2025": "Gartlehner et al., 2025",
     "Garud & Karnøe (2003)": "Garud & Karnøe, 2003",
@@ -11170,6 +11178,8 @@
     "Green & Green, 2005": "Green & Green, 2005",
     "Green & Little (2016)": "Green & Little, 2016",
     "Green & Little, 2016": "Green & Little, 2016",
+    "Green & Vignoles (2012)": "Green & Vignoles, 2012",
+    "Green & Vignoles, 2012": "Green & Vignoles, 2012",
     "Green (1963)": "Green, 1963",
     "Green (1990)": "Green, 1990",
     "Green (1997)": "Green, 1997",
@@ -12707,6 +12717,9 @@
     "Hill & Kerber, 1967": "Hill & Kerber, 1967",
     "Hill & Tyson (2009)": "Hill & Tyson, 2009",
     "Hill & Tyson, 2009": "Hill & Tyson, 2009",
+    "Hill (2000)": "Hill, 2000",
+    "Hill (2003)": "Hill, 2003",
+    "Hill (2007)": "Hill, 2007",
     "Hill (2011a)": "Hill, 2011a",
     "Hill (2011b)": "Hill, 2011b",
     "Hill (2018)": "Hill, 2018",
@@ -12716,6 +12729,9 @@
     "Hill et al., 2008": "Hill et al., 2008",
     "Hill et al., 2016": "Hill et al., 2016",
     "Hill et al., 2021": "Hill et al., 2021",
+    "Hill, 2000": "Hill, 2000",
+    "Hill, 2003": "Hill, 2003",
+    "Hill, 2007": "Hill, 2007",
     "Hill, 2011": "Hill, 2011a",
     "Hill, 2011a": "Hill, 2011b",
     "Hill, 2011b": "Hill, 2011b",
@@ -13481,9 +13497,19 @@
     "IBE, 1925": "IBE, 1925",
     "IBM NORC (1955)": "IBM NORC, 1955",
     "IBM NORC, 1955": "IBM NORC, 1955",
+    "IBO (1986)": "IBO, 1986",
+    "IBO (1988)": "IBO, 1988",
+    "IBO (1996)": "IBO, 1996",
+    "IBO (1999)": "IBO, 1999",
+    "IBO (2000)": "IBO, 2000",
     "IBO (2007)": "IBO, 2007",
     "IBO (2011)": "IBO, 2011",
     "IBO (2014)": "IBO, 2014",
+    "IBO, 1986": "IBO, 1986",
+    "IBO, 1988": "IBO, 1988",
+    "IBO, 1996": "IBO, 1996",
+    "IBO, 1999": "IBO, 1999",
+    "IBO, 2000": "IBO, 2000",
     "IBO, 2007": "IBO, 2007",
     "IBO, 2011": "IBO, 2011",
     "IBO, 2014": "IBO, 2014",
@@ -18080,6 +18106,8 @@
     "Machtmes & Asher, 2000": "Machtmes & Asher, 2000",
     "Machts et al. (2016)": "Machts et al., 2016",
     "Machts et al., 2016": "Machts et al., 2016",
+    "Mack et al. (2017)": "Mack et al., 2017",
+    "Mack et al., 2017": "Mack et al., 2017",
     "Mackenzie (2008)": "Mackenzie, 2008",
     "Mackenzie, 2008": "Mackenzie, 2008",
     "Mackie (1993)": "Mackie, 1993",
@@ -22071,6 +22099,8 @@
     "Pedersen, 2011": "Pedersen, 2011",
     "Peek (2005)": "Peek, 2005",
     "Peek, 2005": "Peek, 2005",
+    "Peel (1997)": "Peel, 1997",
+    "Peel, 1997": "Peel, 1997",
     "Peeples (1996)": "Peeples, 1996",
     "Peeples, 1996": "Peeples, 1996",
     "Peers & Johnston (1994)": "Peers & Johnston, 1994",
@@ -22305,13 +22335,17 @@
     "Peterson & Meissel (2015)": "Peterson & Meissel, 2015",
     "Peterson & Meissel, 2015": "Peterson & Meissel, 2015",
     "Peterson (1970)": "Peterson, 1970",
+    "Peterson (1977)": "Peterson, 1977",
     "Peterson (1979)": "Peterson, 1979",
     "Peterson (1980)": "Peterson, 1980",
     "Peterson (1992)": "Peterson, 1992",
+    "Peterson (2011)": "Peterson, 2011",
     "Peterson, 1970": "Peterson, 1970",
+    "Peterson, 1977": "Peterson, 1977",
     "Peterson, 1979": "Peterson, 1979",
     "Peterson, 1980": "Peterson, 1980",
     "Peterson, 1992": "Peterson, 1992",
+    "Peterson, 2011": "Peterson, 2011",
     "Petkovic et al. (2010)": "Petkovic et al., 2010",
     "Petkovic et al., 2010": "Petkovic et al., 2010",
     "Petour & Assael (2020)": "Petour & Assael, 2020",
@@ -23041,6 +23075,8 @@
     "PwC, 2022": "PwC, 2022",
     "Pyle et al. (2017)": "Pyle et al., 2017",
     "Pyle et al., 2017": "Pyle et al., 2017",
+    "Pyykkönen (2015)": "Pyykkönen, 2015",
+    "Pyykkönen, 2015": "Pyykkönen, 2015",
     "PädagogInnenbildung Neu (2013)": "PädagogInnenbildung Neu, 2013",
     "PädagogInnenbildung Neu, 2013": "PädagogInnenbildung Neu, 2013",
     "Pépin (2006)": "Pépin, 2006",
@@ -23512,6 +23548,8 @@
     "Reljic et al., 2015": "Reljic et al., 2015",
     "Remaking Singapore (2003)": "Remaking Singapore, 2003",
     "Remaking Singapore, 2003": "Remaking Singapore, 2003",
+    "Remillard (1979)": "Remillard, 1979",
+    "Remillard, 1979": "Remillard, 1979",
     "Remmer & Jernstedt (1982)": "Remmer & Jernstedt, 1982",
     "Remmer & Jernstedt, 1982": "Remmer & Jernstedt, 1982",
     "Ren et al. (2023)": "Ren et al., 2023",
@@ -24645,6 +24683,8 @@
     "Saam, 2005": "Saam, 2005",
     "Saatci et al. (2020)": "Saatci et al., 2020",
     "Saatci et al., 2020": "Saatci et al., 2020",
+    "Saavedra (2014)": "Saavedra, 2014",
+    "Saavedra, 2014": "Saavedra, 2014",
     "Sabatier (1991)": "Sabatier, 1991",
     "Sabatier, 1991": "Sabatier, 1991",
     "Sabato (1993)": "Sabato, 1993",
@@ -26260,6 +26300,8 @@
     "Singer (2025)": "Singer, 2025",
     "Singer, 1975": "Singer, 1975",
     "Singer, 2025": "Singer, 2025",
+    "Singh & Qi (2013)": "Singh & Qi, 2013",
+    "Singh & Qi, 2013": "Singh & Qi, 2013",
     "Singhanayok (1998)": "Singhanayok, 1998",
     "Singhanayok, 1998": "Singhanayok, 1998",
     "Sinha & Kapur (2021)": "Sinha & Kapur, 2021",
@@ -26349,6 +26391,8 @@
     "Skinner, 1958": "Skinner, 1958",
     "Skitka et al. (2000)": "Skitka et al., 2000",
     "Skitka et al., 2000": "Skitka et al., 2000",
+    "Sklair (2001)": "Sklair, 2001",
+    "Sklair, 2001": "Sklair, 2001",
     "Skocpol (1985)": "Skocpol, 1985",
     "Skocpol, 1985": "Skocpol, 1985",
     "Skon (1981)": "Skon, 1981",
@@ -27934,6 +27978,8 @@
     "Tannock, 2022": "Tannock, 2022",
     "Tantowie (2022)": "Tantowie, 2022",
     "Tantowie, 2022": "Tantowie, 2022",
+    "Tanu (2017)": "Tanu, 2017",
+    "Tanu, 2017": "Tanu, 2017",
     "Tanudtanud (2023)": "Tanudtanud, 2023",
     "Tanudtanud, 2023": "Tanudtanud, 2023",
     "Tao & Zhang (2021)": "Tao & Zhang, 2021",
@@ -27942,7 +27988,9 @@
     "Tao et al., 2022": "Tao et al., 2022",
     "Tarabini et al. (2017)": "Tarabini et al., 2017",
     "Tarabini et al., 2017": "Tarabini et al., 2017",
+    "Tarc (2009)": "Tarc, 2009",
     "Tarc (2012)": "Tarc, 2012",
+    "Tarc, 2009": "Tarc, 2009",
     "Tarc, 2012": "Tarc, 2012",
     "Tarhan (2007)": "Tarhan, 2007",
     "Tarhan, 2007": "Tarhan, 2007",
@@ -30890,7 +30938,9 @@
     "Wright (1990)": "Wright, 1990",
     "Wright (2003)": "Wright, 2003",
     "Wright (2021)": "Wright, 2021",
+    "Wright et al. (2016)": "Wright et al., 2016",
     "Wright et al. (2020)": "Wright et al., 2020",
+    "Wright et al., 2016": "Wright et al., 2016",
     "Wright et al., 2020": "Wright et al., 2020",
     "Wright, 1985": "Wright, 1985",
     "Wright, 1990": "Wright, 1990",
@@ -48275,6 +48325,21 @@
       "seen_in": [],
       "title": "Educational effects of the Tools of the Mind curriculum  A randomized trial"
     },
+    "Barnett, 2013": {
+      "aliases": [
+        "Barnett, 2013",
+        "Barnett (2013)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Barnett, 2013"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
+      ],
+      "title": ""
+    },
     "Barnett, 2014": {
       "aliases": [
         "Barnett, 2014",
@@ -63788,6 +63853,21 @@
       "seen_in": [],
       "title": "Effects of a curricular physical activity intervention on children's school performance, wellness, and brain development"
     },
+    "Bunnell et al., 2020": {
+      "aliases": [
+        "Bunnell et al., 2020",
+        "Bunnell et al. (2020)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Bunnell et al., 2020"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
+      ],
+      "title": ""
+    },
     "Burawoy et al., 2000": {
       "aliases": [
         "Burawoy et al., 2000",
@@ -75468,6 +75548,21 @@
         "wiki/arguments/journal-articles/Educational Research and Evaluation/Argument_Cowen_2019_ERE.md"
       ],
       "title": "Improving education: A triumph of hope over experience"
+    },
+    "Coetzee, 2000": {
+      "aliases": [
+        "Coetzee, 2000",
+        "Coetzee (2000)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Coetzee, 2000"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
+      ],
+      "title": ""
     },
     "Coffey & Atkinson, 1996": {
       "aliases": [
@@ -107752,6 +107847,21 @@
       "seen_in": [],
       "title": "Impacts of Grouping and Time on the Math Learning of Language Minority Kindergartners"
     },
+    "Garrick & Usher, 2000": {
+      "aliases": [
+        "Garrick & Usher, 2000",
+        "Garrick & Usher (2000)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Garrick & Usher, 2000"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
+      ],
+      "title": ""
+    },
     "Gartlehner et al., 2025": {
       "aliases": [
         "Gartlehner et al., 2025",
@@ -113307,7 +113417,9 @@
         "Gordon et al., 2015"
       ],
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
+      ],
       "title": "Does music training enhance literacy skills? A meta-analysis."
     },
     "Gordon, 1961": {
@@ -115117,6 +115229,21 @@
         "wiki/arguments/journal-articles/Journal of Higher Education Policy and Management/Argument_VanderKloet_Campisi_2023_JHEPM.md"
       ],
       "title": "Family portrait: A profile of educational developers around the world"
+    },
+    "Green & Vignoles, 2012": {
+      "aliases": [
+        "Green & Vignoles, 2012",
+        "Green & Vignoles (2012)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Green & Vignoles, 2012"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
+      ],
+      "title": ""
     },
     "Green, 1963": {
       "aliases": [
@@ -126728,6 +126855,51 @@
       ],
       "title": "Internationalising higher education in Cambodia, Lao PDR, Myanmar, and Viet Nam: challenges and approaches"
     },
+    "Hill, 2000": {
+      "aliases": [
+        "Hill, 2000",
+        "Hill (2000)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Hill, 2000"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
+      ],
+      "title": ""
+    },
+    "Hill, 2003": {
+      "aliases": [
+        "Hill, 2003",
+        "Hill (2003)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Hill, 2003"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
+      ],
+      "title": ""
+    },
+    "Hill, 2007": {
+      "aliases": [
+        "Hill, 2007",
+        "Hill (2007)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Hill, 2007"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
+      ],
+      "title": ""
+    },
     "Hill, 2011a": {
       "aliases": [
         "Hill, 2011a",
@@ -132343,6 +132515,81 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/science-policy/Von Neumann Architecture.md"
+      ],
+      "title": ""
+    },
+    "IBO, 1986": {
+      "aliases": [
+        "IBO, 1986",
+        "IBO (1986)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "IBO, 1986"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
+      ],
+      "title": ""
+    },
+    "IBO, 1988": {
+      "aliases": [
+        "IBO, 1988",
+        "IBO (1988)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "IBO, 1988"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
+      ],
+      "title": ""
+    },
+    "IBO, 1996": {
+      "aliases": [
+        "IBO, 1996",
+        "IBO (1996)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "IBO, 1996"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
+      ],
+      "title": ""
+    },
+    "IBO, 1999": {
+      "aliases": [
+        "IBO, 1999",
+        "IBO (1999)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "IBO, 1999"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
+      ],
+      "title": ""
+    },
+    "IBO, 2000": {
+      "aliases": [
+        "IBO, 2000",
+        "IBO (2000)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "IBO, 2000"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
       ],
       "title": ""
     },
@@ -158764,6 +159011,7 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch05.md",
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md",
         "wiki/concepts/research-methodology/Online Research Ethics.md",
         "wiki/concepts/research-methodology/Research Ethics.md"
       ],
@@ -165810,6 +166058,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Accuracy of teachers' judgments of students' cognitive abilities: A meta-analysis"
+    },
+    "Mack et al., 2017": {
+      "aliases": [
+        "Mack et al., 2017",
+        "Mack et al. (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Mack et al., 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
+      ],
+      "title": ""
     },
     "Mackenzie, 2008": {
       "aliases": [
@@ -195240,6 +195503,21 @@
       ],
       "title": "PISA die Zweite. Anmerkungen und ein Plädoyer für genaueres Nachfragen und gegen vorschnelle Antworten"
     },
+    "Peel, 1997": {
+      "aliases": [
+        "Peel, 1997",
+        "Peel (1997)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Peel, 1997"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
+      ],
+      "title": ""
+    },
     "Peeples, 1996": {
       "aliases": [
         "Peeples, 1996",
@@ -196972,6 +197250,21 @@
       "seen_in": [],
       "title": "Development and evaluation of an individualized learning unit in science for the junior high school"
     },
+    "Peterson, 1977": {
+      "aliases": [
+        "Peterson, 1977",
+        "Peterson (1977)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Peterson, 1977"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
+      ],
+      "title": ""
+    },
     "Peterson, 1979": {
       "aliases": [
         "Peterson, 1979",
@@ -197013,6 +197306,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Orthographic analogy training with kindergarten children: Effects on analogy use, phonemic segmentation, and letter-sound knowledge"
+    },
+    "Peterson, 2011": {
+      "aliases": [
+        "Peterson, 2011",
+        "Peterson (2011)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Peterson, 2011"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
+      ],
+      "title": ""
     },
     "Petkovic et al., 2010": {
       "aliases": [
@@ -202435,6 +202743,21 @@
       "seen_in": [],
       "title": "Effects of expository text structure interventions on comprehension: A meta-analysis"
     },
+    "Pyykkönen, 2015": {
+      "aliases": [
+        "Pyykkönen, 2015",
+        "Pyykkönen (2015)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Pyykkönen, 2015"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
+      ],
+      "title": ""
+    },
     "PädagogInnenbildung Neu, 2013": {
       "aliases": [
         "PädagogInnenbildung Neu, 2013",
@@ -205898,6 +206221,21 @@
       "seen_in": [
         "wiki/facts/singapore/Economic Review Committee 2002.md",
         "wiki/facts/singapore/Remaking Singapore Committee.md"
+      ],
+      "title": ""
+    },
+    "Remillard, 1979": {
+      "aliases": [
+        "Remillard, 1979",
+        "Remillard (1979)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Remillard, 1979"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
       ],
       "title": ""
     },
@@ -214295,6 +214633,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Cancer survivors: a meta-analysis"
+    },
+    "Saavedra, 2014": {
+      "aliases": [
+        "Saavedra, 2014",
+        "Saavedra (2014)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Saavedra, 2014"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
+      ],
+      "title": ""
     },
     "Sabatier, 1991": {
       "aliases": [
@@ -226271,6 +226624,21 @@
       ],
       "title": ""
     },
+    "Singh & Qi, 2013": {
+      "aliases": [
+        "Singh & Qi, 2013",
+        "Singh & Qi (2013)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Singh & Qi, 2013"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
+      ],
+      "title": ""
+    },
     "Singhanayok, 1998": {
       "aliases": [
         "Singhanayok, 1998",
@@ -226900,6 +227268,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/educational-technology/Automation Bias.md"
+      ],
+      "title": ""
+    },
+    "Sklair, 2001": {
+      "aliases": [
+        "Sklair, 2001",
+        "Sklair (2001)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Sklair, 2001"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
       ],
       "title": ""
     },
@@ -238398,6 +238781,21 @@
       "seen_in": [],
       "title": "The Effect of Reciprocal Teaching Learning Model and Self-Concept on Reading Comprehension Ability"
     },
+    "Tanu, 2017": {
+      "aliases": [
+        "Tanu, 2017",
+        "Tanu (2017)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Tanu, 2017"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
+      ],
+      "title": ""
+    },
     "Tanudtanud, 2023": {
       "aliases": [
         "Tanudtanud, 2023",
@@ -238451,6 +238849,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Parreira do Amaral(Ed.)_2022_Springer/Argument_Rambla_2022_Springer.md"
+      ],
+      "title": ""
+    },
+    "Tarc, 2009": {
+      "aliases": [
+        "Tarc, 2009",
+        "Tarc (2009)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Tarc, 2009"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
       ],
       "title": ""
     },
@@ -251574,7 +251987,9 @@
         "Walker, 2011"
       ],
       "isbn": "",
-      "seen_in": [],
+      "seen_in": [
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
+      ],
       "title": "Contribution of drama-based strategies"
     },
     "Walkerdine & Ringrose, 2006": {
@@ -259927,6 +260342,21 @@
       "isbn": "",
       "seen_in": [
         "wiki/arguments/books/Cohen_Manion_Morrison_2011_Routledge/Argument_Cohen_Manion_Morrison_2011_Routledge_Ch21.md"
+      ],
+      "title": ""
+    },
+    "Wright et al., 2016": {
+      "aliases": [
+        "Wright et al., 2016",
+        "Wright et al. (2016)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Wright et al., 2016"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
       ],
       "title": ""
     },

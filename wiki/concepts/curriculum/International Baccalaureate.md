@@ -85,7 +85,7 @@ related_arguments:
 confidence: high
 status: active
 created: 2026-05-17
-updated: 2026-11-11
+updated: 2026-12-13
 ---
 
 ---
@@ -278,6 +278,10 @@ updated: 2026-11-11
 > - **1981–1985 年　公共治理、功能分权与课程质量保障成熟**
 >
 >   [[Standing Conference of Governments of the International Baccalaureate|国际文凭政府常设会议]]把成员国会费与理事代表制度化；日内瓦中央行政、巴斯考试办公室和区域办事处形成职责分工。TOK、EE 与 [[Chinese Academy of Sciences|CAS]] 分别发展外部调节、外部评分和教师指导及活动档案等质量保障方式。1983 年超过 500,000 瑞士法郎的预期赤字仍迫使组织暂停课程开发、缩减总部人员并依靠特别拨款，说明制度成熟没有消除财政脆弱性。[[Argument_Peterson_1987_OpenCourt_Ch07|Peterson (1987, Ch. 7, pp. 161–168, 178–190)]]
+>
+> - **1994–2021 年　全学段项目矩阵、全球中心布局与治理术品牌化**
+>
+>   IBO 陆续推出中学项目（MYP，1994 年）、小学项目（PYP，1997 年）与职业相关课程（CP，2012 年），并在 2008 年设立海牙、新加坡、华盛顿特区三大全球中心及卡迪夫课程与评估中心；同时借助学习者培养目标、学习方式框架与出版物等福柯式治理术构建全球认同，推动跨国 K-12 教育品牌成型。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022)]]
 
 > [!entry-map] 延伸条目
 > | 类型 | 条目 | 对理解 IB 的贡献 |
@@ -321,6 +325,8 @@ updated: 2026-11-11
 > | [[Argument_Peterson_1987_OpenCourt_Ch04\|Peterson (1987, Ch. 4, pp. 91–92)]] | 1977 年语言考试 | 第一语言与第二语言覆盖 | 24 种第一语言、29 种第二语言 | 开考规模不等于所有学校均有对应教师，也不表示各语种考生分布均衡 |
 > | [[Argument_Peterson_1987_OpenCourt_Ch07\|Peterson (1987, Ch. 7, pp. 166–168, 188–190)]] | 第二个十年考试工作及 1985 年收入 | 工作语言与政府出资比例 | 约九成学校以英语工作；政府贡献略高于总收入 10%，原先设想约三分之一 | 工作语言分布不等于母语分布；政府代表权不自动带来相应财政投入 |
 > | [[Argument_Peterson_1987_OpenCourt_Ch08\|Peterson (1987, pp. 205–206)]] | 营养科学推广与后续课程试点 | 资助额、培训与预期覆盖 | [[UNESCO]] 营养科学资助 2,000 美元；后续[[Science Technology and Social Change Curriculum Pilot\|科学、技术与社会变迁]]试点安排三周在职培训，撰写者预计可能进入 6–10 所学校 | 后者是条件性预计，所读文本明确成功尚不确定，不能列为实际覆盖数 |
+> | [[Argument_Wu_2022_SFE\|伍绍杨等 (2022)]] | 2018 年财务构成及 2021 年 2 月全球规模 | 收入比例与全球学校、项目、学生数 | 2018 年考试费占 50%、学校年费占 24%、培训与会议占 20%；2021 年 2 月覆盖 158 个国家和地区、5,400 余所学校、7,300 余个项目及 100 万余名学生 | 描述性官方统计，反映机构扩张与创收结构，不直接证明教学效能 |
+> | [[Argument_Wu_2022_SFE\|伍绍杨等 (2022)]] | 截至 2021 年 6 月主要国家 IB 学校性质 | 学校总数、公立学校数、公立占比与每百万人口学校数 | 美国 1,930 所（公立 1,714 所，88.8%）、加拿大 378 所（79.4%）、厄瓜多尔 236 所（68.6%）、中国大陆 224 所（28 所，12.5%）、印度 193 所（1 所，0.5%） | 反映公立财政支持与国家普及度的关联，各国内部地区差异未展开 |
 
 > [!ref-table]- 核心组件效益的其他实证结果
 > <span class="concept-other-empirical-table-marker" aria-hidden="true"></span>
@@ -352,3 +358,4 @@ updated: 2026-11-11
 > - [[Argument_Slethaug_2010_InternationalEducation|Slethaug (2010)]] — 分析了 IB 在[[International Education|国际教育]]中的扩张，并讨论了其质量保障机制及被引入非西方语境时的文化张力。
 > - [[Argument_Cole_2015_AJE|Cole et al. (2015)]] — 提供了澳大利亚 IB 毕业生在[[Critical Thinking|批判性思维]]和学术成就上的大规模量化实证数据。
 > - [[Argument_Metli_2022_IJEdReform|Metli & Akış (2022)]] — 聚焦 [[IB Diploma Programme|IBDP]] 核心组件，说明[[Concurrency of Learning|并发学习]]如何把学科与 [[Theory of Knowledge|TOK]]、EE、[[Chinese Academy of Sciences|CAS]] 连接为整体学习经验。
+> - [[Argument_Wu_2022_SFE|伍绍杨等 (2022)]] — 考察 IB 五十余年通过战略模糊、[[International-mindedness|国际情怀]]、分层项目与多元筹资应对三大张力的品牌化历程。

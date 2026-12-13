@@ -1537,6 +1537,15 @@
     ]
   },
   {
+    "title": "International-mindedness",
+    "type": "concept",
+    "path": "wiki/concepts/comparative-education/International-mindedness.md",
+    "aliases": [
+      "国际情怀",
+      "international mindedness"
+    ]
+  },
+  {
     "title": "Internationalization of Vocational Education",
     "type": "concept",
     "path": "wiki/concepts/comparative-education/Internationalization of Vocational Education.md",
@@ -60518,6 +60527,11 @@
     "title": "Argument_Downey_2016_SoE",
     "type": "argument",
     "path": "wiki/arguments/journal-articles/Sociology of Education/Argument_Downey_2016_SoE.md"
+  },
+  {
+    "title": "Argument_Wu_2022_SFE",
+    "type": "argument",
+    "path": "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
   },
   {
     "title": "Argument_DeJong_2024_SHE",

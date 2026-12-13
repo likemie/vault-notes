@@ -46,7 +46,7 @@ related_facts:
 confidence: medium
 status: draft
 created: '2026-05-01'
-updated: 2026-12-05
+updated: 2026-12-13
 ---
 
 > [!info] 定义
@@ -87,4 +87,5 @@ updated: 2026-12-05
 
 > [!example] 使用此方法的研究
 > - [[Argument_Yan_2025_JCS|Yan and Morris (2025)]] — 将 Cuban 框架应用于香港 LS 的历史分析，是此方法的示范性应用
+> - [[Argument_Wu_2022_SFE|伍绍杨等 (2022)]] — 追溯国际文凭课程五十余年的发展历程，对政策文件、年报、核心人物演讲与报告进行历史文本分析，剖析其应对三大张力的品牌化机制
 
