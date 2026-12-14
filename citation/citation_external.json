@@ -2088,6 +2088,8 @@
     "Bardach et al., 2024b": "Bardach et al., 2024b",
     "Bardeen et al. (1957)": "Bardeen et al., 1957",
     "Bardeen et al., 1957": "Bardeen et al., 1957",
+    "Barefoot (2004)": "Barefoot, 2004",
+    "Barefoot, 2004": "Barefoot, 2004",
     "Barends et al. (2014)": "Barends et al., 2014",
     "Barends et al., 2014": "Barends et al., 2014",
     "Barger et al. (2018)": "Barger et al., 2018",
@@ -7129,7 +7131,9 @@
     "Delamont (1981)": "Delamont, 1981",
     "Delamont, 1976": "Delamont, 1976",
     "Delamont, 1981": "Delamont, 1981",
+    "Delanty (2003)": "Delanty, 2003",
     "Delanty (2006)": "Delanty, 2006",
+    "Delanty, 2003": "Delanty, 2003",
     "Delanty, 2006": "Delanty, 2006",
     "Delen & Sen (2021)": "Delen & Sen, 2021",
     "Delen & Sen, 2021": "Delen & Sen, 2021",
@@ -7585,6 +7589,8 @@
     "Dogan et al. (2023)": "Dogan et al., 2023",
     "Dogan et al., 2021": "Dogan et al., 2021",
     "Dogan et al., 2023": "Dogan et al., 2023",
+    "Doherty (2009)": "Doherty, 2009",
+    "Doherty, 2009": "Doherty, 2009",
     "Dohn (2007)": "Dohn, 2007",
     "Dohn, 2007": "Dohn, 2007",
     "Doidge (2007)": "Doidge, 2007",
@@ -12661,6 +12667,8 @@
     "Hernandez, 1997": "Hernandez, 1997",
     "Hernandez-Torrano & Ibrayeva (2020)": "Hernandez-Torrano & Ibrayeva, 2020",
     "Hernandez-Torrano & Ibrayeva, 2020": "Hernandez-Torrano & Ibrayeva, 2020",
+    "Hernández Pérez (2005)": "Hernández Pérez, 2005",
+    "Hernández Pérez, 2005": "Hernández Pérez, 2005",
     "Heron & Reason (1997)": "Heron & Reason, 1997",
     "Heron & Reason, 1997": "Heron & Reason, 1997",
     "Herrera (2011a)": "Herrera, 2011a",
@@ -13579,6 +13587,7 @@
     "IBO (2000)": "IBO, 2000",
     "IBO (2001)": "IBO, 2001",
     "IBO (2007)": "IBO, 2007",
+    "IBO (2008)": "IBO, 2008",
     "IBO (2010)": "IBO, 2010",
     "IBO (2011)": "IBO, 2011",
     "IBO (2013)": "IBO, 2013",
@@ -13594,6 +13603,7 @@
     "IBO, 2000": "IBO, 2000",
     "IBO, 2001": "IBO, 2001",
     "IBO, 2007": "IBO, 2007",
+    "IBO, 2008": "IBO, 2008",
     "IBO, 2010": "IBO, 2010",
     "IBO, 2011": "IBO, 2011",
     "IBO, 2013": "IBO, 2013",
@@ -23741,8 +23751,12 @@
     "Resnick, 1989": "Resnick, 1989",
     "Resnik (2006)": "Resnik, 2006",
     "Resnik (2012)": "Resnik, 2012",
+    "Resnik (2015)": "Resnik, 2015",
+    "Resnik (2016)": "Resnik, 2016",
     "Resnik, 2006": "Resnik, 2006",
     "Resnik, 2012": "Resnik, 2012",
+    "Resnik, 2015": "Resnik, 2015",
+    "Resnik, 2016": "Resnik, 2016",
     "Rethlefsen et al. (2015)": "Rethlefsen et al., 2015",
     "Rethlefsen et al. (2021)": "Rethlefsen et al., 2021",
     "Rethlefsen et al., 2015": "Rethlefsen et al., 2015",
@@ -26011,6 +26025,8 @@
     "Shamir (2013)": "Shamir, 2013",
     "Shamir, 2006": "Shamir, 2006",
     "Shamir, 2013": "Shamir, 2013",
+    "Shanahan & Jones (2007)": "Shanahan & Jones, 2007",
+    "Shanahan & Jones, 2007": "Shanahan & Jones, 2007",
     "Shanahan (2015)": "Shanahan, 2015",
     "Shanahan et al. (2011)": "Shanahan et al., 2011",
     "Shanahan et al., 2011": "Shanahan et al., 2011",
@@ -28169,6 +28185,7 @@
     "Tarc (2009b)": "Tarc, 2009b",
     "Tarc (2012)": "Tarc, 2012",
     "Tarc (2019)": "Tarc, 2019",
+    "Tarc, 2009": "Tarc, 2009a",
     "Tarc, 2009a": "Tarc, 2009a",
     "Tarc, 2009b": "Tarc, 2009b",
     "Tarc, 2012": "Tarc, 2012",
@@ -38834,7 +38851,7 @@
         "Altbach & Knight, 2007",
         "Altbach & Knight (2007)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1177/1028315307303542",
       "identity_keys": [
         "Altbach & Knight, 2007"
       ],
@@ -40404,7 +40421,7 @@
         "Andrade, 2006",
         "Andrade (2006)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1177/1475240906065589",
       "identity_keys": [
         "Andrade, 2006"
       ],
@@ -40412,7 +40429,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Critical Studies in Education/Argument_Resnik_2019_CSE.md"
       ],
-      "title": ""
+      "title": "International students in English-speaking universities: Adjustment factors"
     },
     "Andrade, 2008": {
       "aliases": [
@@ -48364,6 +48381,21 @@
       ],
       "title": ""
     },
+    "Barefoot, 2004": {
+      "aliases": [
+        "Barefoot, 2004",
+        "Barefoot (2004)"
+      ],
+      "doi": "https://doi.org/10.1080/0268051042000177818",
+      "identity_keys": [
+        "Barefoot, 2004"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Critical Studies in Education/Argument_Resnik_2019_CSE.md"
+      ],
+      "title": "Higher education’s revolving door: Confronting the problem of student drop out in US colleges and universities open learning"
+    },
     "Barends et al., 2014": {
       "aliases": [
         "Barends et al., 2014",
@@ -51266,7 +51298,7 @@
         "Beech & Barrenechea, 2011",
         "Beech & Barrenechea (2011)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1080/17508487.2011.604077",
       "identity_keys": [
         "Beech & Barrenechea, 2011"
       ],
@@ -51275,7 +51307,7 @@
         "wiki/arguments/journal-articles/Critical Studies in Education/Argument_Resnik_2019_CSE.md",
         "wiki/arguments/journal-articles/Globalisation, Societies and Education/Argument_Beech_2015_GSE.md"
       ],
-      "title": ""
+      "title": "Pro-market educational governance: Is Argentina a black swan?"
     },
     "Beech & Larsen, 2014": {
       "aliases": [
@@ -75611,7 +75643,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Critical Studies in Education/Argument_Resnik_2019_CSE.md"
       ],
-      "title": ""
+      "title": "Perceptions of the International Baccalaureate diploma programme among Australian and New Zealand universities"
     },
     "Coates, 2020": {
       "aliases": [
@@ -75718,7 +75750,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Critical Studies in Education/Argument_Resnik_2019_CSE.md"
       ],
-      "title": ""
+      "title": "Working to my potential: The postsecondary experiences of CPS students in the International Baccalaureate Diploma Programme"
     },
     "Coccia, 2009": {
       "aliases": [
@@ -85684,6 +85716,21 @@
       ],
       "title": ""
     },
+    "Delanty, 2003": {
+      "aliases": [
+        "Delanty, 2003",
+        "Delanty (2003)"
+      ],
+      "doi": "https://doi.org/10.2304/pfie",
+      "identity_keys": [
+        "Delanty, 2003"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Critical Studies in Education/Argument_Resnik_2019_CSE.md"
+      ],
+      "title": "Ideologies of the knowledge society and the cultural contradictions of higher education"
+    },
     "Delanty, 2006": {
       "aliases": [
         "Delanty, 2006",
@@ -89012,6 +89059,21 @@
       "isbn": "",
       "seen_in": [],
       "title": "Effect of the Use of Six Thinking Hats Technique in Education on Academic Achievement: A Mixed-Meta Method Research."
+    },
+    "Doherty, 2009": {
+      "aliases": [
+        "Doherty, 2009",
+        "Doherty (2009)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Doherty, 2009"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Critical Studies in Education/Argument_Resnik_2019_CSE.md"
+      ],
+      "title": "The appeal of the International Baccalaureate in Australia’s educational market: A curriculum of choice for mobile futures"
     },
     "Dohn, 2007": {
       "aliases": [
@@ -100220,7 +100282,7 @@
         "wiki/arguments/journal-articles/Globalisation, Societies and Education/Argument_Beech_2015_GSE.md",
         "wiki/concepts/comparative-education/Assemblage.md"
       ],
-      "title": ""
+      "title": "Actor-network theory in education"
     },
     "Fenwick et al., 2014": {
       "aliases": [
@@ -100243,7 +100305,7 @@
         "Fenwick, 2011",
         "Fenwick (2011)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1111/j.1469-5812.2009.00609.x",
       "identity_keys": [
         "Fenwick, 2011"
       ],
@@ -100251,7 +100313,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Critical Studies in Education/Argument_Resnik_2019_CSE.md"
       ],
-      "title": ""
+      "title": "Reading educational reform with actor network theory: Fluid spaces, otherings, and ambivalences"
     },
     "Ferguson et al., 2013": {
       "aliases": [
@@ -101710,7 +101772,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Critical Studies in Education/Argument_Resnik_2019_CSE.md"
       ],
-      "title": ""
+      "title": "Sindicatos Docentes y Reformas Educativas en America Latina"
     },
     "Fish, 1980": {
       "aliases": [
@@ -126691,6 +126753,21 @@
       ],
       "title": ""
     },
+    "Hernández Pérez, 2005": {
+      "aliases": [
+        "Hernández Pérez, 2005",
+        "Hernández Pérez (2005)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Hernández Pérez, 2005"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Critical Studies in Education/Argument_Resnik_2019_CSE.md"
+      ],
+      "title": "Los modelos de financiamiento public a educacion superior en Argentina Brasil, Chile, Espana Y Mexico"
+    },
     "Heron & Reason, 1997": {
       "aliases": [
         "Heron & Reason, 1997",
@@ -127698,12 +127775,13 @@
         "Hill, 2007",
         "Hill (2007)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1007/s11159-007-9048-x",
       "identity_keys": [
         "Hill, 2007"
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Critical Studies in Education/Argument_Resnik_2019_CSE.md",
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
       ],
       "title": "International Education As Developed By the International Baccalaureate Organization"
@@ -133479,6 +133557,21 @@
         "wiki/arguments/books/Darwish_2009_Queens/Argument_Darwish_2009_Queens.md"
       ],
       "title": ""
+    },
+    "IBO, 2008": {
+      "aliases": [
+        "IBO, 2008",
+        "IBO (2008)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "IBO, 2008"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Critical Studies in Education/Argument_Resnik_2019_CSE.md"
+      ],
+      "title": "A review of research relating to the IB diploma programme"
     },
     "IBO, 2010": {
       "aliases": [
@@ -154654,7 +154747,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Critical Studies in Education/Argument_Resnik_2019_CSE.md"
       ],
-      "title": ""
+      "title": "Who pursues postsecondary education, who leaves and why: Results from the youth in transition survey"
     },
     "Lambert, 1975": {
       "aliases": [
@@ -155656,7 +155749,7 @@
         "Lassibille & Navarro Gómez, 2008",
         "Lassibille & Navarro Gómez (2008)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1080/09645290701523267",
       "identity_keys": [
         "Lassibille & Navarro Gómez, 2008"
       ],
@@ -155664,7 +155757,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Critical Studies in Education/Argument_Resnik_2019_CSE.md"
       ],
-      "title": ""
+      "title": "Why do higher education students drop out? Evidence from Spain"
     },
     "Lasswell, 1936": {
       "aliases": [
@@ -156442,7 +156535,7 @@
         "Law, 1992",
         "Law (1992)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1007/BF01059830",
       "identity_keys": [
         "Law, 1992"
       ],
@@ -156455,7 +156548,7 @@
         "wiki/concepts/educational-policy-reform/Policy Mobility.md",
         "wiki/theories/comparative-education/Actor-Network Theory.md"
       ],
-      "title": ""
+      "title": "Notes on the theory of the actor-network: Ordering, strategy, and heterogeneity"
     },
     "Law, 1994": {
       "aliases": [
@@ -157287,7 +157380,7 @@
         "Leach, 2013",
         "Leach (2013)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1080/03054985.2013.791618",
       "identity_keys": [
         "Leach, 2013"
       ],
@@ -157295,7 +157388,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Critical Studies in Education/Argument_Resnik_2019_CSE.md"
       ],
-      "title": ""
+      "title": "Participation and equity in higher education: Are we going back to the future?"
     },
     "Leak et al., 2010": {
       "aliases": [
@@ -174114,7 +174207,7 @@
         "McKenzie & Schweitzer, 2001",
         "McKenzie & Schweitzer (2001)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1080/07924360120043621",
       "identity_keys": [
         "McKenzie & Schweitzer, 2001"
       ],
@@ -174122,7 +174215,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Critical Studies in Education/Argument_Resnik_2019_CSE.md"
       ],
-      "title": ""
+      "title": "Who succeeds at university? Factors predicting academic performance in first year Australian university students"
     },
     "McKeown, 2009": {
       "aliases": [
@@ -180427,7 +180520,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Critical Studies in Education/Argument_Resnik_2019_CSE.md"
       ],
-      "title": ""
+      "title": "The demand for higher education in Spain"
     },
     "Morales, 2011": {
       "aliases": [
@@ -192034,7 +192127,7 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Critical Studies in Education/Argument_Resnik_2019_CSE.md"
       ],
-      "title": ""
+      "title": "Higher learning: Educational availability and flexible citizenship in global space"
     },
     "Ong, 2006": {
       "aliases": [
@@ -207974,7 +208067,7 @@
         "Resnik, 2012",
         "Resnik (2012)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1086/661770",
       "identity_keys": [
         "Resnik, 2012"
       ],
@@ -207982,7 +208075,37 @@
       "seen_in": [
         "wiki/arguments/journal-articles/Critical Studies in Education/Argument_Resnik_2019_CSE.md"
       ],
-      "title": ""
+      "title": "The denationalization of education and the expansion of the International Baccalaureate"
+    },
+    "Resnik, 2015": {
+      "aliases": [
+        "Resnik, 2015",
+        "Resnik (2015)"
+      ],
+      "doi": "https://doi.org/10.7459/ept/37.2.06",
+      "identity_keys": [
+        "Resnik, 2015"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Critical Studies in Education/Argument_Resnik_2019_CSE.md"
+      ],
+      "title": "The incorporation of the International Baccalaureate in Magnet schools in the United States: Survival strategies of low performing schools"
+    },
+    "Resnik, 2016": {
+      "aliases": [
+        "Resnik, 2016",
+        "Resnik (2016)"
+      ],
+      "doi": "",
+      "identity_keys": [
+        "Resnik, 2016"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Critical Studies in Education/Argument_Resnik_2019_CSE.md"
+      ],
+      "title": "The development of the International Baccalaureate in Spanish speaking countries: A global comparative approach"
     },
     "Rethlefsen et al., 2015": {
       "aliases": [
@@ -224826,6 +224949,21 @@
       "seen_in": [],
       "title": "E-Books for supporting the emergent literacy and emergent math of children at risk for learning disabilities  can metacognitive guidance make a difference?"
     },
+    "Shanahan & Jones, 2007": {
+      "aliases": [
+        "Shanahan & Jones, 2007",
+        "Shanahan & Jones (2007)"
+      ],
+      "doi": "https://doi.org/10.1080/07294360601166794",
+      "identity_keys": [
+        "Shanahan & Jones, 2007"
+      ],
+      "isbn": "",
+      "seen_in": [
+        "wiki/arguments/journal-articles/Critical Studies in Education/Argument_Resnik_2019_CSE.md"
+      ],
+      "title": "Shifting roles and approaches: Government coordination of post-secondary education in Canada, 1995–2006"
+    },
     "Shanahan et al., 2011": {
       "aliases": [
         "Shanahan et al., 2011",
@@ -240509,13 +240647,15 @@
       ],
       "doi": "",
       "identity_keys": [
+        "Tarc, 2009",
         "Tarc, 2009a"
       ],
       "isbn": "",
       "seen_in": [
+        "wiki/arguments/journal-articles/Critical Studies in Education/Argument_Resnik_2019_CSE.md",
         "wiki/arguments/journal-articles/Studies in Foreign Education/Argument_Wu_2022_SFE.md"
       ],
-      "title": "Global Dreams, Enduring Tensions: International Baccalaureate in a Changing World"
+      "title": "Global dreams, enduring tensions: International Baccalaureate in a changing world"
     },
     "Tarc, 2009b": {
       "aliases": [
@@ -251453,7 +251593,7 @@
         "Verger et al., 2016",
         "Verger et al. (2016)"
       ],
-      "doi": "",
+      "doi": "https://doi.org/10.1086/685557",
       "identity_keys": [
         "Verger et al., 2016"
       ],
@@ -251464,7 +251604,7 @@
         "wiki/arguments/journal-articles/Critical Studies in Education/Argument_Resnik_2019_CSE.md",
         "wiki/concepts/political-economy-geopolitics/Global Education Industry.md"
       ],
-      "title": ""
+      "title": "What are the role and impact of public-private partnerships in education? A realist evaluation of the chilean education quasi-market"
     },
     "Verhoeven et al., 2020": {
       "aliases": [
