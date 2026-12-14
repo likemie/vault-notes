@@ -24684,16 +24684,72 @@ html body .callout.callout.callout.callout.callout.callout.callout.callout[data-
  /* Body */
  & > .callout-content {
   padding: 0 !important; margin: 0 !important; background: none !important;
-  font-family: var(--ac-sans) !important; font-size: .96em !important; line-height: 1.85 !important;
-  letter-spacing: 0 !important; color: var(--text-normal) !important; overflow-wrap: anywhere;
+  font-family: var(--ac-sans) !important; font-size: .95em !important; line-height: 1.82 !important;
+  letter-spacing: 0 !important; color: color-mix(in srgb, var(--text-normal) 88%, transparent) !important; overflow-wrap: anywhere;
  }
  & > .callout-content > p { margin: .8em 0 !important; }
  & > .callout-content > :first-child { margin-top: 0 !important; }
  & > .callout-content > :last-child { margin-bottom: 0 !important; }
  /* No "because" lead word */
  & > .callout-content > p:first-child::before { content: none !important; display: none !important; }
- & > .callout-content > :is(ol, ul) > li::marker { color: var(--wr-accent); font-variant-numeric: tabular-nums; font-weight: 600; }
- & > .callout-content :is(li, p) > strong:first-of-type { color: var(--wr-ink) !important; font-weight: 650 !important; }
+ /* Structured warrant points: drafting index + prominent serif subheading */
+ & > .callout-content > :is(ul, ol) {
+  counter-reset: wr-pt; list-style: none !important;
+  margin: .35rem 0 0 !important; padding: 0 !important;
+ }
+ & > .callout-content > :is(ul, ol) > li {
+  counter-increment: wr-pt; position: relative !important;
+  margin: 0 !important; padding: .78rem 0 .78rem 2.35rem !important;
+  border: 0 !important; border-top: 1px solid color-mix(in srgb, var(--ac-hair) 72%, transparent) !important;
+  background: none !important; box-shadow: none !important; list-style: none !important;
+ }
+ & > .callout-content > :is(ul, ol) > li:first-child { border-top: 0 !important; padding-top: .22rem !important; }
+ & > .callout-content > :is(ul, ol) > li:last-child { padding-bottom: .15rem !important; }
+ & > .callout-content > :is(ul, ol) > li::marker { content: none !important; display: none !important; }
+ & > .callout-content > :is(ul, ol) > li > :is(.list-bullet, .list-collapse-indicator) { display: none !important; }
+ & > .callout-content > :is(ul, ol) > li::before {
+  content: counter(wr-pt, decimal-leading-zero) !important;
+  position: absolute !important; left: 0; top: .88rem;
+  display: inline-grid !important; place-items: center;
+  min-width: 1.65rem; height: 1.38rem; padding: 0 .25rem; box-sizing: border-box;
+  border: 1px solid color-mix(in srgb, var(--wr-accent) 42%, transparent);
+  border-radius: 4px;
+  background: color-mix(in srgb, var(--wr-accent) 14%, transparent);
+  font: 700 10.5px/1 var(--ac-mono) !important; letter-spacing: .06em !important;
+  color: var(--wr-ink) !important; font-variant-numeric: tabular-nums;
+  transition: background-color 220ms ease, border-color 220ms ease, color 220ms ease;
+ }
+ & > .callout-content > :is(ul, ol) > li:first-child::before { top: .32rem; }
+ & > .callout-content > :is(ul, ol) > li > strong:first-of-type,
+ & > .callout-content > :is(ul, ol) > li > p:first-child > strong:first-of-type {
+  display: block !important; width: fit-content; max-width: 100%;
+  margin: 0 0 .34rem !important; padding: 0 0 .22rem !important;
+  border: 0 !important; box-shadow: none !important;
+  font-family: var(--ac-serif) !important; font-size: 1.05em !important; font-weight: 600 !important;
+  line-height: 1.45 !important; letter-spacing: .02em !important;
+  color: #f4f8fa !important;
+  background-color: transparent !important;
+  background-image:
+   linear-gradient(var(--wr-accent), var(--wr-accent)),
+   linear-gradient(color-mix(in srgb, var(--wr-accent) 26%, transparent), color-mix(in srgb, var(--wr-accent) 26%, transparent)) !important;
+  background-repeat: no-repeat !important;
+  background-position: left bottom, left bottom !important;
+  background-size: 2.4rem 2px, 100% 1px !important;
+  transition: background-size 360ms var(--wr-ease) !important;
+ }
+ & > .callout-content > :is(ul, ol) > li > strong:first-of-type + br,
+ & > .callout-content > :is(ul, ol) > li > p:first-child > strong:first-of-type + br { display: none !important; }
+ & > .callout-content > :is(ul, ol) > li > p { margin: 0 !important; }
+ & > .callout-content > :is(ul, ol) > li > :is(ul, ol) { margin: .45rem 0 0 !important; padding-left: 1.2rem !important; }
+ & > .callout-content > :is(ul, ol) > li > :is(ul, ol) > li::marker { color: var(--wr-accent); font-weight: 600; }
+ & > .callout-content > p > strong:first-of-type { color: #f4f8fa !important; font-weight: 680 !important; }
+ & > .callout-content :is(h3, h4, h5, h6) {
+  margin: .9rem 0 .35rem !important; padding: 0 0 .22rem !important;
+  font-family: var(--ac-serif) !important; font-size: 1.05em !important; font-weight: 600 !important;
+  line-height: 1.45 !important; letter-spacing: .02em !important;
+  color: #f4f8fa !important;
+  border-bottom: 1px solid color-mix(in srgb, var(--wr-accent) 28%, transparent) !important;
+ }
  & > .callout-content a.internal-link { color: var(--wr-ink) !important; text-underline-offset: .22em; text-decoration-color: color-mix(in srgb, var(--wr-accent) 50%, transparent); }
  & a:focus-visible { outline: 2px solid var(--wr-accent); outline-offset: 3px; }
 
@@ -24715,6 +24771,14 @@ html body .callout.callout.callout.callout.callout.callout.callout.callout[data-
   &:hover > .callout-title .callout-title-inner::after { transform: translateY(0) scale(1.05); opacity: .95; }
   &:not(.is-collapsed):hover > .callout-title::after { background-size: 100% 1px, 100% 1px, 5px 5px, 5px 5px; }
   & > .callout-title:hover .callout-fold { background: color-mix(in srgb, var(--wr-accent) 16%, transparent); border-color: var(--wr-accent); }
+  & > .callout-content > :is(ul, ol) > li:hover::before {
+   background: color-mix(in srgb, var(--wr-accent) 26%, transparent);
+   border-color: var(--wr-accent); color: #f4f8fa !important;
+  }
+  & > .callout-content > :is(ul, ol) > li:hover > strong:first-of-type,
+  & > .callout-content > :is(ul, ol) > li:hover > p:first-child > strong:first-of-type {
+   background-size: 100% 2px, 100% 1px !important;
+  }
  }
 
  @container (max-width: 420px) {

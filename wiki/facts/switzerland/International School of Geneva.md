@@ -130,10 +130,10 @@ updated: 2026-12-14
 > | 条目 | 类型 | 关系 |
 > |:---|:---|:---|
 > | [[International Schools]] | Concept | Ecolint 集中呈现早期国际学校从侨民服务转向跨国共同课程的制度问题。 |
+> | [[International Baccalaureate]] | Concept | 共同课程与资格回应 Ecolint 多国考试并行造成的分割和资源负担。 |
 > | [[International Schools Association]] | Fact (Organization) | Ecolint 参与建立并为其提供空间，ISA 又把校内教师倡议连接到跨校网络。 |
 > | [[International Schools Examination Syndicate]] | Fact (Organization) | IB 项目因 Ecolint 与 ISA 的能力边界而分离为专门考试机构。 |
 > | [[Founding of the International Baccalaureate]] | Fact (Event) | Ecolint 贯穿 1925 年设想、1960 年代教师动员和首批考试试验。 |
-> | [[International Baccalaureate]] | Concept | 共同课程与资格回应 Ecolint 多国考试并行造成的分割和资源负担。 |
 > | [[International Baccalaureate Applied Chemistry Course]] | Fact (Program) | Ecolint 教师埃里克·安东尼设计的校本应用化学课程，后被 IBO 纳入常规选项。 |
 > | [[Alec Peterson]] | Person | 系统梳理 Ecolint 作为 IB 发源地、试验场与双语协调限制的历史进程。 |
 > | [[Bob Leach]] | Person | 1962 年在 Ecolint 领导社会研究教师召开会议，把国际毕业会考写入课程开发议程。 |
