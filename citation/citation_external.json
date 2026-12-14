@@ -22560,8 +22560,6 @@
     "Pesovski et al., 2024": "Pesovski et al., 2024",
     "Pete Dudley (2013)": "Pete Dudley, 2013",
     "Pete Dudley, 2013": "Pete Dudley, 2013",
-    "Peter A. Facione (1990)": "Peter A. Facione, 1990",
-    "Peter A. Facione, 1990": "Peter A. Facione, 1990",
     "Peter A. Hall & David Soskice (2001)": "Peter A. Hall & David Soskice, 2001",
     "Peter A. Hall & David Soskice, 2001": "Peter A. Hall & David Soskice, 2001",
     "Peter A. Hall & Kathleen Thelen (2009)": "Peter A. Hall & Kathleen Thelen, 2009",
@@ -199531,21 +199529,6 @@
       "isbn": "",
       "seen_in": [
         "wiki/concepts/teacher-education/Lesson Study.md"
-      ],
-      "title": ""
-    },
-    "Peter A. Facione, 1990": {
-      "aliases": [
-        "Peter A. Facione, 1990",
-        "Peter A. Facione (1990)"
-      ],
-      "doi": "",
-      "identity_keys": [
-        "Peter A. Facione, 1990"
-      ],
-      "isbn": "",
-      "seen_in": [
-        "wiki/theories/curriculum/APA Delphi Consensus on Critical Thinking.md"
       ],
       "title": ""
     },
