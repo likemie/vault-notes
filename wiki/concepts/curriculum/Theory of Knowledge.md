@@ -8,9 +8,9 @@ aliases:
 summary: "IB 文凭项目的跨学科核心必修课程，通过比较知识形成方式、证据标准与认识边界，连接学科学习、个人经验和批判性反思。"
 type: concept
 domain: "curriculum"
-related_count: 78
-related_level: 7
-related_stars: "💎💎⭐"
+related_count: 83
+related_level: 8
+related_stars: "💎💎⭐⭐"
 related_color: "#ddd6fe"
 tags:
   - theme/critical-thinking
@@ -32,6 +32,8 @@ related_concepts:
   - "[[General Education]]"
   - "[[Encyclopaedic Definition of Knowledge]]"
   - "[[Study Abroad]]"
+  - "[[Curricular Form]]"
+  - "[[Judgment of Taste]]"
   - "[[Metacognition]]"
   - "[[Reflexivity]]"
   - "[[Learner Autonomy]]"
@@ -71,6 +73,7 @@ related_concepts:
 related_theories:
   - "[[Knowledge Building Theory]]"
   - "[[Pragma-Dialectics]]"
+  - "[[Postmodernism]]"
 related_methods:
   - "[[Effect Size]]"
   - "[[Convenience Sampling]]"
@@ -83,6 +86,7 @@ related_persons:
   - "[[Baruch Spinoza]]"
   - "[[John Dewey]]"
   - "[[Paulo Freire]]"
+  - "[[Michael Rutter]]"
   - "[[Socrates]]"
 related_facts:
   - "[[Chinese Academy of Sciences]]"
@@ -99,6 +103,7 @@ related_arguments:
   - "[[Argument_Cole_2005_JRIE]]"
   - "[[Argument_Bergeron_2015_TeachingTOK]]"
   - "[[Argument_Zemplen_2007_SciEduc]]"
+  - "[[Argument_Peng_2023_TJE]]"
   - "[[Argument_Peterson_1987_OpenCourt_Ch06]]"
   - "[[Argument_Metli_2022_IJEdReform]]"
 related_instruments: []
@@ -161,7 +166,7 @@ updated: 2026-12-14
 > [!warrant]- 学科结构为什么必须进入显性反思
 > 杰罗姆·布鲁纳（Jerome Bruner）从三个方面说明统整课程的必要性。孤立教授题目和技能，会使学生难以把学习推广到后来遇到的情境；没有掌握一般原则的知识也较少产生智识兴趣，因为它无法在最初课堂之外继续用于思考；缺少结构联系的事实还会迅速遗忘。TOK 因而在保[[Study Abroad|留学]]科学习的基础上，帮助学生从已经获得的学科经验中辨认一般原则、比较适用范围，并形成能够带往新情境的知识结构。[[Argument_Peterson_1987_OpenCourt_Ch03\|Peterson (1987, Ch. 3, pp. 47–48)]]
 
-> [!actor-grid] 初始课程形态中的角色分工
+> [!actor-grid] 初始[[Curricular Form|课程形态]]中的角色分工
 > - **Alec Peterson 与牛津团队** 把通识教育解释为学习多种思考方式，并提供统整学科经验的课程草图。
 > - **Gerard Renaud** 完成法国哲学要求与国际共同课程之间的制度折中，并把知识反思置于六学科组合之上。
 > - **Dina Dreyfus** 参与课程内容细化和早期评价，使法国哲学训练进入可实施的国际课程。
@@ -177,7 +182,7 @@ updated: 2026-12-14
 > | 人文科学的构成 | 人文科学如何界定对象并建立解释。 |
 > | 历史知识 | 史料、解释、视角和历史主张。 |
 > | 道德与政治判断 | 价值判断的性质、基础与公共理由。 |
-> | 审美判断 | 审美经验和判断能否获得论证。 |
+> | [[Judgment of Taste\|审美判断]] | 审美经验和判断能否获得论证。 |
 > | 意见、信仰、知识与真理 | 不同信念状态、正当化与真理主张。 |
 >
 > 这些板块显示，最初 TOK 已经形成跨学科认识论取向，课程组织也没有采用哲学史缩编。牛津先行草图的每年不超过 60 小时属于前身设计，不能直接等同于后来正式指南的 100 学时要求。[[Argument_Peterson_1987_OpenCourt_Ch03\|Peterson (1987, Ch. 3, p. 48)]]
@@ -482,14 +487,14 @@ TOK 早期允许学校自行设计课程，并可因地方文化条件省略不�
 > - **自主批判优先** 独立的批判性思维课程允许学生质疑科学的权威、预设和价值，可能冲击科学课程维护的客观性叙事。[[Argument_Zemplen_2007_SciEduc\|(Zemplén, 2007, p. 181)]]
 
 > [!pathways] 可能的协调路径
-> - **科学史与哲学** 通过纽拉特式反基础主义和科学史案例呈现科学知识的形成过程。
+> - **科学史与哲学** 通过纽[[Michael Rutter|拉特]]式反基础主义和科学史案例呈现科学知识的形成过程。
 > - **统一论证框架** 以[[Pragma-Dialectics\|语用辩证法]]连接不同学科的论证与评价。
 > - **社会参与** 从学生自身利益、处境和边界出发组织知识探究。[[Argument_Zemplen_2007_SciEduc\|(Zemplén, 2007, pp. 182–188)]]
 
 > [!critique] 学习者与实践的批评
 > - **[[Empty Knower\|空无知者]]预设** 课程可能把学生当作等待理性框架塑造的[[Empty Knower\|空无知者]]，使哲学术语和应试规范压缩情感、[[Conatus\|欲力]]与创造空间。[[Argument_Cole_2005_JRIE\|(Cole, 2005, pp. 212, 220)]]
 > - **实践承诺不足** TOK 能够摆脱部分[[Banking Model of Education\|储蓄式教育]]特征，但一次论文与一次口头任务构成的终结性评估难以推动学生把反思转化为回应社会压迫的实践。[[Argument_Darwish_2009_Queens\|(Darwish, 2009, pp. 23–24)]]
-> - **宗教保守主义的认识论抵制** 在美国文化战争中，基督保守主义者抨击 TOK 将宗教信仰仅视为众多认知方式之一且带有偏见风险，指责其借助后现代主义视角与弗莱雷式批判教育学挑战传统等级秩序与宗教信条；与此同时，TOK 仍坚持以跨文化的理性标准检验不同文化知识。[[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
+> - **宗教保守主义的认识论抵制** 在美国文化战争中，基督保守主义者抨击 TOK 将宗教信仰仅视为众多认知方式之一且带有偏见风险，指责其借助[[Postmodernism|后现代主义]]视角与[[Paulo Freire|弗莱雷]]式[[Critical Pedagogy|批判教育学]]挑战传统等级秩序与宗教信条；与此同时，TOK 仍坚持以跨文化的理性标准检验不同文化知识。[[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
 
 ---
 

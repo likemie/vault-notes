@@ -1326,6 +1326,15 @@
     ]
   },
   {
+    "title": "Global Perspectives",
+    "type": "concept",
+    "path": "wiki/concepts/comparative-education/Global Perspectives.md",
+    "aliases": [
+      "全球视野",
+      "全球视角"
+    ]
+  },
+  {
     "title": "Global Policy Space",
     "type": "concept",
     "path": "wiki/concepts/comparative-education/Global Policy Space.md",
@@ -25234,6 +25243,16 @@
     ]
   },
   {
+    "title": "Four Quadrants of Educational Internationalization",
+    "type": "theory",
+    "path": "wiki/theories/comparative-education/Four Quadrants of Educational Internationalization.md",
+    "aliases": [
+      "教育国际化四象限",
+      "教育国际化内容坐标图",
+      "教育国际化四象限坐标模型"
+    ]
+  },
+  {
     "title": "Globalization from Below",
     "type": "theory",
     "path": "wiki/theories/comparative-education/Globalization from Below.md",
@@ -45117,6 +45136,29 @@
     "subtype": "organization"
   },
   {
+    "title": "Taiwan Higher Education Export Action Plan",
+    "type": "fact",
+    "path": "wiki/facts/east-asia/Taiwan Higher Education Export Action Plan.md",
+    "aliases": [
+      "高等教育輸出―擴大招收境外學生行動計畫",
+      "高等教育输出—扩大招收境外学生行动计划",
+      "萬馬奔騰計畫",
+      "万马奔腾计划"
+    ],
+    "subtype": "policy"
+  },
+  {
+    "title": "Taiwan White Paper on International Education for Primary and Secondary Schools",
+    "type": "fact",
+    "path": "wiki/facts/east-asia/Taiwan White Paper on International Education for Primary and Secondary Schools.md",
+    "aliases": [
+      "中小學國際教育白皮書",
+      "中小学国际教育白皮书",
+      "台湾中小学国际教育白皮书"
+    ],
+    "subtype": "policy"
+  },
+  {
     "title": "CAMPUS Asia",
     "type": "fact",
     "path": "wiki/facts/east-asia/CAMPUS Asia.md",
@@ -53204,6 +53246,16 @@
     "subtype": "organization"
   },
   {
+    "title": "The Spring Grove School",
+    "type": "fact",
+    "path": "wiki/facts/uk/The Spring Grove School.md",
+    "aliases": [
+      "斯普林格罗夫学校",
+      "Spring Grove School"
+    ],
+    "subtype": "organization"
+  },
+  {
     "title": "UK Centre for Evidence-based Policy",
     "type": "fact",
     "path": "wiki/facts/uk/UK Centre for Evidence-based Policy.md",
@@ -53592,6 +53644,16 @@
       "学生津贴",
       "Pupil Premium Grant",
       "PPG"
+    ],
+    "subtype": "policy"
+  },
+  {
+    "title": "Putting the World into World-Class Education",
+    "type": "fact",
+    "path": "wiki/facts/uk/Putting the World into World-Class Education.md",
+    "aliases": [
+      "把世界纳入世界一流教育",
+      "英国学校国际教育政策"
     ],
     "subtype": "policy"
   },
@@ -56834,6 +56896,17 @@
       "州际新教师评估与支持联盟标准",
       "InTASC Model Core Teaching Standards",
       "InTASC Consortium"
+    ],
+    "subtype": "policy"
+  },
+  {
+    "title": "International Educational Policy",
+    "type": "fact",
+    "path": "wiki/facts/us/International Educational Policy.md",
+    "aliases": [
+      "国际教育政策",
+      "克林顿国际教育政策",
+      "Clinton International Educational Policy"
     ],
     "subtype": "policy"
   },

@@ -7,7 +7,7 @@ aliases:
 summary: "主张政治单位与民族文化单位保持一致、将民族确立为至高政治忠诚与集体认同基石的意识形态与文化人造物。学术史呈现出原初主义、现代主义与族群象征主义的多重论争：欧内斯特·格尔纳视其为工业化对均质文化的功能性需求，本尼迪克特·安德森将其确立为依托印刷资本主义生成的想象政治共同体与模块化文化模型，艾瑞克·霍布斯鲍姆则揭示其作为统治精英发明传统以维系社会整合的制度技术。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 68
+related_count: 69
 related_level: 6
 related_stars: "💎💎"
 related_color: "#ddd6fe"
@@ -81,6 +81,7 @@ related_persons:
   - "[[Hugh Seton-Watson]]"
   - "[[Ernest Renan]]"
 related_facts:
+  - "[[International Educational Policy]]"
   - "[[Fulbright Program]]"
   - "[[1978-1979 Indochina Armed Conflicts]]"
 related_arguments:
@@ -176,7 +177,7 @@ updated: 2026-12-14
 ---
 
 > [!concept-proposition] 命题三｜全球化冲击促使民族主义借助[[International Education|国际教育]]政策与非国家组织获得强化
-> **国际教育与全球化反作用维度** 面对非国家行动体兴起与有条件忠诚社会对国家中心认同的挑战，主权国家反而借助国际教育政策与跨国课程机制强化国家安全、经济[[Competitiveness|竞争力]]与文化影响力。
+> **国际教育与全球化反作用维度** 面对非国家行动体兴起与有条件忠诚社会对国家中心认同的挑战，主权国家反而借助[[International Educational Policy|国际教育政策]]与跨国课程机制强化国家安全、经济[[Competitiveness|竞争力]]与文化影响力。
 
 > [!claim] [[Argument_Chiu_2012_JCST|邱玉蟾 (2012)]]
 > **国际教育中的民族主义反动与跨国渗透** 综合 Parker (2008)、Trilokekar (2010)、Qi and Zhang (2008)、Spring (2004) 与 Taylor and Porath (2006) 的研究指出，民族主义在[[International Education|国际教育]]中以国家安全、爱国情操、国家利益与外交[[Soft Power|软实力]]为典型[[Discourse|话语]]：美国将[[Foreign Languages|外语学习]]、[[Fulbright Program|富布赖特计划]]与迈向巅峰方案服务于经济竞争与军事战备；加拿大以高教国际化作为海外发展援助与国际文化关系的外交软实力；日本在 1980—1990 年代课程改革中推行先日本化再国际化的新民族主义；新加坡将国家忠诚与多语经济规划整合进教育体制。即便在宣称超国家的非国家机构（如[[International Baccalaureate|国际文凭组织]]）中，亦因课程西方化与单一化而渗入特定国家导向的民族主义影响。[[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]

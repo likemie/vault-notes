@@ -11,7 +11,7 @@ aliases:
 summary: "赋予全球化互动过程以特定价值与意义的意识形态体系，涵盖主流市场全球主义以及与之对抗的正义全球主义和圣战全球主义；在国际教育领域表现为新自由主义驱动的高等教育商品化、国家角色市场化转型与中小学标准化改革趋同。"
 type: concept
 domain: "comparative-education"
-related_count: 25
+related_count: 27
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -46,6 +46,8 @@ related_methods: []
 related_instruments: []
 related_persons: []
 related_facts:
+  - "[[Department for Education]]"
+  - "[[Putting the World into World-Class Education]]"
   - "[[EU]]"
   - "[[UNESCO]]"
   - "[[OECD]]"
@@ -89,7 +91,7 @@ updated: 2026-12-14
 > [!feature] 核心要素
 > - **三类意识形态分化** Steger (2009) 区分出占主流地位的市场全球主义、左派的正义全球主义与右派的圣战全球主义；后两者的抵制效应从反面印证了市场全球主义在当代全球化中的主导地位。
 > - **[[Neoliberalism|新自由主义]]基础与国家转型** 市场全球主义以新自由主义为核心目标，汇聚职业主义、经济理性主义、[[Human Capital Theory|人力资本理论]]与[[Public Choice Theory|公共选择理论]]等面向，将教育视为可交换的私有消费品；国际组织话语中的国家角色由此在 1970 年代至 2000 年代初从学习机会的提供者与赞助者转变为制定市场规则的协助者与裁决者（Schuetze, 2006）。
-> - **教育霸权与国际市场分工** 教育强国借助市场全球主义巩固竞争优势，例如英国教育与技能部（Department for Education and Skills, DfES）在《把世界纳入世界一流教育》政策文件中定位自身为教育霸权，对[[EU|欧盟]]采取联合策略以抗衡美国，对发展中国家则推行核心国生产教育、边缘国购买教育的世界体系分工（DfES, 2004, 2007）。
+> - **教育霸权与国际市场分工** 教育强国借助市场全球主义巩固竞争优势，例如英国教育与技能部（[[Department for Education]] and Skills, DfES）在《[[Putting the World into World-Class Education|把世界纳入世界一流教育]]》政策文件中定位自身为教育霸权，对[[EU|欧盟]]采取联合策略以抗衡美国，对发展中国家则推行核心国生产教育、边缘国购买教育的世界体系分工（DfES, 2004, 2007）。
 > - **分学段的制度趋同效应** 高等教育从公众之善转为国际贸易消费品，衍生跨国分校、学位互认与新加坡全球校舍计划等生源争夺策略（Rust, 1999; Pandit, 2009; Sidhu & Matthews, 2005）；中小学则普遍出现课程中央化、国家教育目标、标准化测验与学校绩效数据采集等相似改革举措（Guthrie, 2001）。[[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]
 
 ---

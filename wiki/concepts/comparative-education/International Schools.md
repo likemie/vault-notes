@@ -6,10 +6,10 @@ aliases:
 summary: "跨越单一国家教育体系、服务跨国流动家庭或本地国际课程需求的学校类型。从早期侨民通道发展出跨国资格协调、市场化连锁与国家调控规制形态。"
 type: concept
 domain: "comparative-education"
-related_count: 49
-related_level: 4
-related_stars: "💎⭐"
-related_color: "#fdba74"
+related_count: 50
+related_level: 5
+related_stars: "💎⭐⭐"
+related_color: "#fecdd3"
 tags:
   - region/global
   - level/k12
@@ -58,6 +58,7 @@ related_facts:
   - "[[International Schools Examination Syndicate]]"
   - "[[Science Technology and Social Change Curriculum Pilot]]"
   - "[[Singapore Ministry of Education]]"
+  - "[[The Spring Grove School]]"
   - "[[International Schools Association]]"
   - "[[English Schools Foundation Hong Kong]]"
   - "[[Founding of the International Baccalaureate]]"
@@ -178,7 +179,7 @@ updated: 2026-12-14
 ---
 
 > [!dev-timeline] 国际学校的历史演进阶段
-> - **1866–1921 年 — 早期[[Internationalism|国际主义]]先驱学校探索** 1866 年英国设立西方首所国际学校斯普林格罗夫学校（The Spring Grove School，运作至 1889 年），招收多国学生并呈现传统国内教育目标与全球社会准备之间的拉锯；随后 1910 年美国波士顿国际和平学校、1921 年印度桑蒂尼克坦国际学校与丹麦国际民众高等学校相继设立，均带有浓厚[[Internationalism|国际主义]]色彩（Sylvester, 2002）。
+> - **1866–1921 年 — 早期[[Internationalism|国际主义]]先驱学校探索** 1866 年英国设立西方首所国际学校[[The Spring Grove School|斯普林格罗夫学校]]（The Spring Grove School，运作至 1889 年），招收多国学生并呈现传统国内教育目标与全球社会准备之间的拉锯；随后 1910 年美国波士顿国际和平学校、1921 年印度桑蒂尼克坦国际学校与丹麦国际民众高等学校相继设立，均带有浓厚[[Internationalism|国际主义]]色彩（Sylvester, 2002）。
 > - **两战之间 — 侨民升学通道的初步建立** 英、法、德等国海外中学分别服务本国侨民，1924 年[[International School of Geneva|日内瓦国际学校]]创立，成为极少数面向多国共同体的先锋实践。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022)]]
 > - **二战后至 1960 年代 — 国家前哨站与共同资格探索** 海外学校多为本国公务员与商人子弟服务；高等教育扩张引发多轨国家课程并行的严重内耗，[[International Schools Association|国际学校协会]]（ISA）推动共同[[International Baccalaureate|国际文凭]]（IB）创制。[[Argument_Peterson_1987_OpenCourt_Ch02|(Peterson, 1987, pp. 15–22)]]
 > - **1964–2005 年 — 规模扩张与生源本土化** 全球国际学校从 1964 年约 50 所增至 2005 年 3,000 余所（学生超 200 万人）；创始国侨民学生占比由 70% 降至 30%，大量本地富裕家庭将国际学校视作通往西方名校的通道。面对高度多样化，迈克尔·马修斯（Michael Matthews）提出以意识形态型—市场型连续谱定位国际学校，分别以 UWC 及欧洲国际学校联合会议（European Council of International Schools, ECIS）、剑桥大学国际考试委员会（Cambridge International Examinations, CIE）为代表（Matthews, 1989）；[[Ian Hill|伊恩·希尔]]（Ian Hills）将范围扩展为四类具国际心灵的学校（internationally-minded schools）（Hills, 2000），香港中产专业阶层的涌入也反映出国际学校向实用化小社会的转型（Yamato, 2003）。[[Argument_Slethaug_2010_InternationalEducation|(Slethaug, 2010, pp. 22–25)]]; [[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]

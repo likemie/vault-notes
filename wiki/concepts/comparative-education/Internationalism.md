@@ -6,7 +6,7 @@ aliases:
 summary: "起源于 19 世纪对狭隘民族主义反动的意识形态，主张以民主与责任功能主义促进国际了解、世界秩序与和平福祉；在国际教育中最早体现为国际学校的设立，并在全球化时代呈现从意识形态理想向市场实用取向的转型。"
 type: concept
 domain: "comparative-education"
-related_count: 22
+related_count: 23
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -40,6 +40,7 @@ related_instruments: []
 related_persons:
   - "[[Ian Hill]]"
 related_facts:
+  - "[[The Spring Grove School]]"
   - "[[International School of Geneva]]"
   - "[[United World Colleges]]"
 related_arguments:
@@ -78,7 +79,7 @@ updated: 2026-12-14
 
 > [!feature] 核心要素
 > - **反民族主义的教育倡议** 19 世纪欧洲大众教育普遍服务于本土忠诚与爱国意识，英、法、德学者于是倡议跨越国界兴办学校，倡导积极的存在主义与实验教育哲学、个体道德发展、社区服务与世界公民责任（Sylvester, 2002; Cambridge & Thompson, 2004）。
-> - **国际学校与多边和平组织载体** 国际主义在教育上最早实体化于 1866 年英国设立的斯普林格罗夫学校（The Spring Grove School），随后出现 1910 年美国波士顿国际和平学校、1921 年印度桑蒂尼克坦国际学校与丹麦国际民众高等学校，以及 1924 年服务国际联盟人员子女的[[International School of Geneva|日内瓦国际学校]]和冷战时期的[[United World Colleges|联合世界书院]]（United World Colleges, UWC）。
+> - **国际学校与多边和平组织载体** 国际主义在教育上最早实体化于 1866 年英国设立的[[The Spring Grove School|斯普林格罗夫学校]]（The Spring Grove School），随后出现 1910 年美国波士顿国际和平学校、1921 年印度桑蒂尼克坦国际学校与丹麦国际民众高等学校，以及 1924 年服务国际联盟人员子女的[[International School of Geneva|日内瓦国际学校]]和冷战时期的[[United World Colleges|联合世界书院]]（United World Colleges, UWC）。
 > - **概念外延扩大至具国际心灵的学校** [[Ian Hill|伊恩·希尔]]（Ian Hills）将国际主义教育从狭义的国际学校扩展为四类具国际心灵的学校（internationally-minded schools）：国家海外学校配母国课程、母国国内学校配国际课程、国际学校配国际课程，以及国际学校配多国国定课程（Hills, 2000）。
 > - **意识形态型与市场型连续谱** 迈克尔·马修斯（Michael Matthews）以伞架词概括高度分化的国际学校，以意识形态型和市场型作为两端标定不同学校的价值定位，前者以 UWC 为代表，后者以欧洲国际学校联合会议（European Council of International Schools, ECIS）与剑桥大学国际考试委员会（Cambridge International Examinations, CIE）为代表（Matthews, 1989）。[[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]
 
@@ -88,7 +89,7 @@ updated: 2026-12-14
 > **理想与务实张力维度** 跨国人口流动增加与全球市场竞争强化，促使国际主义教育保留跨文化技能培养的表层工具，却逐步淡化促进世界和平的原始理想诉求。
 
 > [!claim] [[Argument_Chiu_2012_JCST|邱玉蟾 (2012)]]
-> **国际主义的技术化抽取与国际文凭两难** 综合 Jones (1998)、Yamato (2003)、Taylor and Porath (2006) 与 Van Oord (2007) 的研究指出，在全球化时代，国家行动体倡导的国际主义从对本土忠诚的绝对主义转向兼顾人类的相对主义，国际学校与跨国课程则明显从意识形态型向市场型倾斜。以[[International Baccalaureate|国际文凭]]（International Baccalaureate, IB）为例，其虽然宣称以埃德加·富尔（Edgar Faure）倡导的学会学习为核心理念并追求多元文化理解，但在[[Theory of Knowledge|知识论]]根基上仍以西方思想为主轴，陷入迎合西方大学录取的[[Pragmatic Paradigm|实用主义]]与推广多元文化的理想主义的两难；香港中产与专业阶层家庭亦多将国际学校视作子女获取跨国[[Employability|就业能力]]的工具，形成脱离原始和平理想的实用化小社会。[[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]
+> **国际主义的技术化抽取与[[International Baccalaureate|国际文凭]]两难** 综合 Jones (1998)、Yamato (2003)、Taylor and Porath (2006) 与 Van Oord (2007) 的研究指出，在全球化时代，国家行动体倡导的国际主义从对本土忠诚的绝对主义转向兼顾人类的相对主义，国际学校与跨国课程则明显从意识形态型向市场型倾斜。以[[International Baccalaureate|国际文凭]]（International Baccalaureate, IB）为例，其虽然宣称以埃德加·富尔（Edgar Faure）倡导的学会学习为核心理念并追求多元文化理解，但在[[Theory of Knowledge|知识论]]根基上仍以西方思想为主轴，陷入迎合西方大学录取的[[Pragmatic Paradigm|实用主义]]与推广多元文化的理想主义的两难；香港中产与专业阶层家庭亦多将国际学校视作子女获取跨国[[Employability|就业能力]]的工具，形成脱离原始和平理想的实用化小社会。[[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]
 
 ---
 

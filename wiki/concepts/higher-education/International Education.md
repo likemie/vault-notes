@@ -5,7 +5,7 @@ aliases:
 summary: "跨越单一国家教育边界组织人员、共同生活、课程、评价与资格承认的教育实践和制度。既包含以跨文化理解为目的的教育计划，也包含全球化推动的流动市场扩张，以及当代发展型国家依托地缘战略资助推进南南合作的新型治理形态。"
 type: concept
 domain: "higher-education"
-related_count: 80
+related_count: 81
 related_level: 8
 related_stars: "💎💎⭐⭐"
 related_color: "#ddd6fe"
@@ -75,6 +75,7 @@ related_facts:
   - "[[World Trade Organization]]"
   - "[[GATS and Trade in Education Services]]"
   - "[[Belt and Road Initiative]]"
+  - "[[International Educational Policy]]"
   - "[[Comparative and International Education Society]]"
   - "[[International Monetary Fund]]"
   - "[[National Education]]"
@@ -227,7 +228,7 @@ updated: 2026-12-14
 > | **多边治理与经贸规则** | 有限再分配转向财政紧缩与跨国教育服务贸易规制 | 全球多边机构、WTO/GATS 规则与结构调整 | [[Argument_Arnove_2009_WorldSystems\|Arnove (2009)]] |
 > | **地缘战略资助与脆弱性** | 发展型国家以全额资助推动国际教育对接战略走廊，但面临经济依附与地缘政治脆弱性 | “[[Belt and Road Initiative\|一带一路]]”跨国留学生流动、南南教育治理 | [[Argument_Woo_2023_HEP\|Woo (2023)]]; [[Argument_Liu_2025_IndHE\|Liu et al. (2025)]] |
 > | **三代演进与在地枢纽** | 国际教育从单向人员流动演进为跨境项目合作，进而在国家战略统筹下以在地教育枢纽实现集群化本土国际化 | 跨境教育转型、中外合作办学、国际教育枢纽 | [[Argument_Qu_2024_IJED\|Qu and Dai (2024)]] |
-> | **四大意识形态角逐** | 剥离中性教育国际化过程与深层目的，以双轴三同心圆定位民族、国际、全球与世界主义的混合配比 | 国际教育政策文本、课程批判与意识形态辨识 | [[Argument_Chiu_2012_JCST\|邱玉蟾 (2012)]] |
+> | **四大意识形态角逐** | 剥离中性教育国际化过程与深层目的，以双轴三同心圆定位民族、国际、全球与世界主义的混合配比 | [[International Educational Policy\|国际教育政策]]文本、课程批判与意识形态辨识 | [[Argument_Chiu_2012_JCST\|邱玉蟾 (2012)]] |
 
 ---
 

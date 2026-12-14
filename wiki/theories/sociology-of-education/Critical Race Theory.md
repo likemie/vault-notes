@@ -7,7 +7,7 @@ aliases:
 summary: "批判性分析框架，主张种族歧视与白人特权深植于现代社会制度与法律结构之中，在美国基础教育课程与文化战争中引发广泛立法争议"
 type: theory
 theory_field: "sociology-of-education"
-theory_related_count: 0
+theory_related_count: 7
 theory_related_level: 0
 theory_related_stars: "☆"
 theory_related_color: "#e5e7eb"
@@ -15,13 +15,20 @@ tags:
   - region/us
   - theme/politics-of-education
   - theme/multiculturalism
-related_concepts: []
-related_theories: []
+related_concepts:
+  - "[[International Baccalaureate]]"
+  - "[[Research Question]]"
+  - "[[Champ]]"
+  - "[[Discourse]]"
+  - "[[Patriotic Education]]"
+related_theories:
+  - "[[Critical Theory]]"
 related_methods: []
 related_instruments: []
 related_persons: []
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Peng_2023_TJE]]"
 confidence: medium
 status: draft
 created: 2026-12-14
@@ -33,7 +40,7 @@ updated: 2026-12-14
 > [!theory-position] 理论定位
 > - **解释对象** 现代社会制度、法律体系、历史叙事与日常生活中的系统性种族不平等。
 > - **理论问题** 挑战将种族主义仅归结为少数个体偏见的传统自由主义与保守主义叙事，揭示制度层面的结构性压迫机制。
-> - **理论类型** 批判理论与规范分析视角。
+> - **理论类型** [[Critical Theory|批判理论]]与规范分析视角。
 > - **知识位置** 在教育与社会研究中用于审视课程历史叙事、少数族裔教育机会及学校制度中的隐性文化权力结构。
 
 > [!claim] 核心判断
@@ -60,7 +67,7 @@ updated: 2026-12-14
 ---
 
 > [!theory-use] 框架入口
-> - **研究问题** 考察课程标准、历史教材、学校治理与教育政策如何再生产或挑战制度性种族不平等。
+> - **[[Research Question|研究问题]]** 考察课程标准、历史教材、学校治理与教育政策如何再生产或挑战制度性种族不平等。
 > - **分析对象与单位** 国家与州级课程法案、教材历史叙事、学校课程设置与族裔教育结果差异。
 > - **需要的材料** 课程大纲、立法文本、公开政策辩论与分族裔教育统计数据。
 > - **解释目标** 识别课程与制度文本中隐含的族群中心预设，并分析围绕历史叙事与教育公平展开的政治博弈。
@@ -75,13 +82,13 @@ updated: 2026-12-14
 
 > [!theory-boundary] 局限性与适用边界
 > - **适合分析** 历史课程争议、教育公平政策与多元文化教育中的结构性种族议题。
-> - **不能直接推出** 在公共政治场域中，CRT 常被贴上泛化的意识形态标签用于攻击所有带有多元文化色彩的课程（如 IB），实证分析需区分学校是否实际教授 CRT 与政治话语中的标签化指控。[[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
+> - **不能直接推出** 在公共政治[[Champ|场域]]中，CRT 常被贴上泛化的意识形态标签用于攻击所有带有多元文化色彩的课程（如 IB），实证分析需区分学校是否实际教授 CRT 与政治[[Discourse|话语]]中的标签化指控。[[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
 
 ---
 
 > [!debates] 理论争议
 >
-> > [!axis] 美国教育文化战争中的“爱国主义教育”与批判历史叙事之争
+> > [!axis] 美国教育文化战争中的“[[Patriotic Education|爱国主义教育]]”与批判历史叙事之争
 > > 围绕美国学校是否应在课堂探讨制度性种族主义，保守派与进步派形成尖锐对立。
 > >
 > > - **美国保守派与特朗普政府（2020–2021）** 指责 CRT 与多元文化教育是制造种族仇恨与国家分裂的“意识形态毒药”，成立“1776 委员会”推行“亲美课程”，并通过德克萨斯州等 26 个州的禁限措施禁止校园教授 CRT 及相关历史档案。[[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]

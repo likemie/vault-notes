@@ -9,9 +9,9 @@ aliases:
 summary: "从国际学校共同资格发展而来的跨国课程与质量保障体系，通过课程核心、考试评价、区域支持和公共治理协调共同标准与地方实施。"
 type: concept
 domain: "curriculum"
-related_count: 68
-related_level: 6
-related_stars: "💎💎"
+related_count: 80
+related_level: 8
+related_stars: "💎💎⭐⭐"
 related_color: "#ddd6fe"
 tags:
   - subject/curriculum
@@ -40,6 +40,10 @@ related_concepts:
   - "[[Teacher Support for Students]]"
   - "[[Student Motivation]]"
   - "[[Epistemology]]"
+  - "[[Pragmatic Paradigm]]"
+  - "[[Nationalism]]"
+  - "[[Paleoconservatism]]"
+  - "[[Neoliberalism]]"
   - "[[Aesthetic Education]]"
   - "[[Knowledge Questions]]"
   - "[[Open-Mindedness]]"
@@ -47,18 +51,23 @@ related_concepts:
   - "[[Document]]"
   - "[[International Education]]"
   - "[[International-mindedness]]"
+  - "[[Internationalism]]"
 related_theories:
   - "[[Theory of Mind]]"
   - "[[Knowledge Building Theory]]"
   - "[[Governmentality]]"
+  - "[[Actor-Network Theory]]"
 related_methods:
   - "[[Fieldwork]]"
   - "[[Random Sampling]]"
+  - "[[Global Comparative Approach]]"
 related_instruments:
   - "[[Critical Thinking Strategies Scale]]"
   - "[[California Critical Thinking Disposition Inventory]]"
 related_persons:
   - "[[Alec Peterson]]"
+  - "[[Fazal Rizvi]]"
+  - "[[Ian Hill]]"
   - "[[Michael S. Brown]]"
 related_facts:
   - "[[IB Primary Years Programme]]"
@@ -91,6 +100,9 @@ related_arguments:
   - "[[Argument_Peterson_1987_OpenCourt_Ch05]]"
   - "[[Argument_Peterson_1987_OpenCourt_Ch06]]"
   - "[[Argument_Wu_2022_SFE]]"
+  - "[[Argument_Chiu_2012_JCST]]"
+  - "[[Argument_Peng_2023_TJE]]"
+  - "[[Argument_Resnik_2019_CSE]]"
 confidence: high
 status: active
 created: 2026-05-17
@@ -308,12 +320,12 @@ updated: 2026-12-14
 > >
 > > - **IBO 官方立场** 主张意识形态中立，致力于培养超越国界的跨文化理解。
 > > - **Drake (2004) / [[Argument_Slethaug_2010_InternationalEducation|Slethaug (2010)]]** 要求以英语为主要载体，且大量课程设计预设了西方[[Epistemology|认识论]]模式，这种自上而下的引入本身就是一种带有意识形态色彩的西方化过程。[[Argument_Slethaug_2010_InternationalEducation|(Slethaug, 2010, p. 29)]]
-> > - **Van Oord (2007) / Taylor and Porath (2006)** 指出西方思想仍是课程的知识论基石，使其陷入迎合西方大学承认的实用主义与倡导多元文化的理想主义两难，并受内外部批评为过度单一化与西方化的非国家民族主义渗透。[[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]
+> > - **Van Oord (2007) / Taylor and Porath (2006)** 指出西方思想仍是课程的知识论基石，使其陷入迎合西方大学承认的[[Pragmatic Paradigm|实用主义]]与倡导多元文化的理想主义两难，并受内外部批评为过度单一化与西方化的非国家[[Nationalism|民族主义]]渗透。[[Argument_Chiu_2012_JCST|(邱玉蟾, 2012)]]
 >
 > > [!axis] 美国保守主义抵制与非西方智识殖民批评的双重张力
 > >
 > > - **美国[[Paleoconservatism|古典保守主义]]阵营** 从反联邦主义、基督保守主义、反全球化与反批判种族主义四重议程出发，指控 IB 破坏地方教育主权、挑战基督教自然秩序与美国例外论，将其定性为违宪和反美课程。[[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
-> > - **后殖民与新自由主义批评者** [[Fazal Rizvi|法扎尔·里兹维]]（Fazal Rizvi）、van Oord 等指出，IB 依托新自由主义市场逻辑与西方教育哲学（如阿诺德、布鲁纳、加德纳、霍夫斯泰德理论）扩张，边缘化非西方知识形态并构成智识殖民。[[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
+> > - **后殖民与[[Neoliberalism|新自由主义]]批评者** [[Fazal Rizvi|法扎尔·里兹维]]（Fazal Rizvi）、van Oord 等指出，IB 依托新自由主义市场逻辑与西方教育哲学（如阿诺德、布鲁纳、加德纳、霍夫斯泰德理论）扩张，边缘化非西方知识形态并构成智识殖民。[[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
 > > - **跨文化对话立场** [[Ian Hill|伊恩·希尔]]（Ian Hill）与彭正梅等指出，上述两种相反批评均带有文化本质主义倾向；IB 学习者培养目标与儒家“仁”“义”等传统存在交集，可在坚持理性检验标准的同时与地方文化形成互动。[[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
 
 > [!tension] 升学资格与[[Whole Person Education|全人教育]]的课程取向
@@ -376,7 +388,7 @@ updated: 2026-12-14
 > - [[Argument_Slethaug_2010_InternationalEducation|Slethaug (2010)]] — 分析了 IB 在[[International Education|国际教育]]中的扩张，并讨论了其质量保障机制及被引入非西方语境时的文化张力。
 > - [[Argument_Cole_2015_AJE|Cole et al. (2015)]] — 提供了澳大利亚 IB 毕业生在[[Critical Thinking|批判性思维]]和学术成就上的大规模量化实证数据。
 > - [[Argument_Metli_2022_IJEdReform|Metli & Akış (2022)]] — 聚焦 [[IB Diploma Programme|IBDP]] 核心组件，说明[[Concurrency of Learning|并发学习]]如何把学科与 [[Theory of Knowledge|TOK]]、EE、[[Chinese Academy of Sciences|CAS]] 连接为整体学习经验。
-> - [[Argument_Resnik_2019_CSE|Resnik (2019)]] — 运用行动者网络理论与全球比较取向比较五国大学承认 DP 的装配过程，揭示集权体制阻滞与分权体制游说机制如何塑造 IB 全球扩张。
+> - [[Argument_Resnik_2019_CSE|Resnik (2019)]] — 运用[[Actor-Network Theory|行动者网络理论]]与[[Global Comparative Approach|全球比较取向]]比较五国大学承认 DP 的装配过程，揭示集权体制阻滞与分权体制游说机制如何塑造 IB 全球扩张。
 > - [[Argument_Wu_2022_SFE|伍绍杨等 (2022)]] — 考察 IB 五十余年通过战略模糊、[[International-mindedness|国际情怀]]、分层项目与多元筹资应对三大张力的品牌化历程。
-> - [[Argument_Chiu_2012_JCST|邱玉蟾 (2012)]] — 剖析 IB 从国际主义理想走向实用主义与市场化的两难，以及非国家机构中隐蔽的西方化与民族主义渗透。
+> - [[Argument_Chiu_2012_JCST|邱玉蟾 (2012)]] — 剖析 IB 从[[Internationalism|国际主义]]理想走向实用主义与市场化的两难，以及非国家机构中隐蔽的西方化与民族主义渗透。
 > - [[Argument_Peng_2023_TJE|彭正梅等 (2023)]] — 分析美国中产焦虑与[[Paleoconservatism|古典保守主义]]对 IB 的四重抵制，指出批判性思维、国际情怀与多元文化特质构成核心张力。

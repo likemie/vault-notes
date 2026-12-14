@@ -10,7 +10,7 @@ subtype: event
 region: "us"
 fact_region: "us"
 fact_kind: "event"
-fact_related_count: 0
+fact_related_count: 5
 fact_related_level: 0
 fact_related_stars: "☆"
 fact_related_color: "#fef3c7"
@@ -18,13 +18,18 @@ tags:
   - region/us
   - theme/international-education
   - theme/politics-of-education
-related_concepts: []
+related_concepts:
+  - "[[International Baccalaureate]]"
+  - "[[Positional Good]]"
+  - "[[Student Attitude]]"
+  - "[[Paleoconservatism]]"
 related_theories: []
 related_methods: []
 related_instruments: []
 related_persons: []
 related_facts: []
-related_arguments: []
+related_arguments:
+  - "[[Argument_Peng_2023_TJE]]"
 confidence: medium
 status: draft
 created: 2026-12-14
@@ -60,7 +65,7 @@ updated: 2026-12-14
 
 > [!finding-cards] 关键后果与研究意义
 > - **凸显家长需求与政治抵制的错位** 尽管反 IB 运动在地方董事会层面一度得手，但社区家长通过集体抗议与诉讼成功迫使学区保留项目，证明美国家庭对 IB 升学优势的旺盛需求。[[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
-> - **折射中产阶级分化与[[Positional Good|位置性商品]]竞争** IB 在公立学校中既被中产阶级家长视为通向精英大学的重要通道，也因高昂成本和筛选性招致子女无法受益的纳税人怨恨，导致家长群体对 IB 的态度高度两极化。[[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
+> - **折射中产阶级分化与[[Positional Good|位置性商品]]竞争** IB 在公立学校中既被中产阶级家长视为通向精英大学的重要通道，也因高昂成本和筛选性招致子女无法受益的纳税人怨恨，导致家长群体对 IB 的[[Student Attitude|态度]]高度两极化。[[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
 
 ---
 

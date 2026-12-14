@@ -6,7 +6,7 @@ aliases:
 summary: "国际文凭组织在21世纪提出的教育理念与培养目标，围绕多语言学习、跨文化理解和参与全球事务建构学习者品质"
 type: concept
 domain: "comparative-education"
-related_count: 22
+related_count: 25
 related_level: 2
 related_stars: "⭐⭐"
 related_color: "#99f6e4"
@@ -41,8 +41,11 @@ related_persons:
   - "[[Karl Marx]]"
 related_facts:
   - "[[National Education]]"
+  - "[[Earth Charter]]"
+  - "[[UNESCO]]"
 related_arguments:
   - "[[Argument_Wu_2022_SFE]]"
+  - "[[Argument_Peng_2023_TJE]]"
 confidence: medium
 status: draft
 created: 2026-12-13
@@ -103,7 +106,7 @@ updated: 2026-12-14
 > [!dev-timeline] 概念演变
 > - **1968–1990s — 国际理解与世界公民过渡** 国际文凭组织早期以国际理解作为官方使命，但对国家教育系统采取战略模糊；20 世纪 90 年代一度转向世界公民与跨文化理解。
 > - **2000 年 — 概念提出** Ian Hill 提出建设有国际情怀的学校，将国际教育重新定位为所有学校均可践行的理念。
-> - **2006 年 — 学习者品质绑定与去政治化转向** 在支持[[Earth Charter|《地球宪章》]]引发美国保守派激烈抨击后，国际文凭组织一方面与[[UNESCO|联合国教科文组织]]（United Nations Educational, Scientific and Cultural Organization，UNESCO）保持距离，另一方面发布学习者培养目标，以相对中立的国际情怀概念关联十项[[Ideal Learner|理想学习者]]品质。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022)]] [[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
+> - **2006 年 — 学习者品质绑定与去政治化转向** 在支持《[[Earth Charter|地球宪章]]》引发美国保守派激烈抨击后，国际文凭组织一方面与[[UNESCO|联合国教科文组织]]（United Nations Educational, Scientific and Cultural Organization，UNESCO）保持距离，另一方面发布学习者培养目标，以相对中立的国际情怀概念关联十项[[Ideal Learner|理想学习者]]品质。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022)]] [[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
 > - **2013 年 — 三大支柱界定** 国际文凭组织报告将多语言学习、跨文化理解与参与全球事务确立为国际情怀的三大支柱，并融合全球公民的行动导向。[[Argument_Wu_2022_SFE|(伍绍杨等, 2022)]]
 
 ---

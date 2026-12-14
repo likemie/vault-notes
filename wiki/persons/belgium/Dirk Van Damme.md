@@ -10,7 +10,7 @@ cssclasses:
   - person-page
 nationality: belgium
 person_region: "belgium"
-person_related_count: 41
+person_related_count: 42
 person_related_level: 4
 person_related_stars: "💎⭐"
 person_related_color: "#fce7f3"
@@ -30,6 +30,7 @@ related_concepts:
   - "[[Replication in Education Research]]"
   - "[[Research Impact]]"
   - "[[Transnational Education]]"
+  - "[[Social Economy]]"
   - "[[Academic Achievement]]"
   - "[[Evidence-Based Education]]"
   - "[[Disciplinary Institutionalization]]"
@@ -71,7 +72,7 @@ related_arguments:
 confidence: high
 status: draft
 created: 2026-09-14
-updated: 2026-11-19
+updated: 2026-12-14
 ---
 
 ---
@@ -102,7 +103,7 @@ updated: 2026-11-19
 >   - **代表著作** *Higher Education in the Age of Globalisation: The need for a new regulatory framework for recognition and quality assurance* (2001)。
 >   - **关键概念／方法** 质量保障、文凭互认、高等教育治理。
 >   - **阶段转向** 从区域教育史与教育社会学研究，转向国家与[[Transnational Education|跨国教育]]政策治理体系设计。
-> - **2008–2018 — [[OECD\|经合组织]]教育创新、前瞻趋势与社会情感技能** 主要回应宏观社会经济大趋势对教育系统的深层冲击，探索未来学校形态与非认知能力测评。
+> - **2008–2018 — [[OECD\|经合组织]]教育创新、前瞻趋势与社会情感技能** 主要回应宏观[[Social Economy|社会经济]]大趋势对教育系统的深层冲击，探索未来学校形态与非认知能力测评。
 >   - **代表著作** *Trends Shaping Education* (OECD 系列旗舰报告)。
 >   - **关键概念／方法** [[Social-Emotional Learning]]、[[International Education]]、政策情景规划。
 >   - **阶段转向** 突破传统[[Academic Achievement\|学业成就]]评价框架，开创跨国社会情感能力测量与全球教育演变前瞻智库议程。

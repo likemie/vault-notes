@@ -3284,6 +3284,14 @@
         "Royal Society"
       ]
     },
+    "The Spring Grove School": {
+      "path": "wiki/facts/uk/The Spring Grove School.md",
+      "names": [
+        "The Spring Grove School",
+        "斯普林格罗夫学校",
+        "Spring Grove School"
+      ]
+    },
     "Thomas B. Fordham Institute": {
       "path": "wiki/facts/us/Thomas B. Fordham Institute.md",
       "names": [
@@ -3798,6 +3806,11 @@
         "wiki/facts/uk/Science Learning Centres Network.md"
       ]
     },
+    "and Skills (DfES)": {
+      "seen_in": [
+        "wiki/facts/uk/Putting the World into World-Class Education.md"
+      ]
+    },
     "APLU & AASCU": {
       "seen_in": [
         "wiki/facts/us/Voluntary System of Accountability.md"
@@ -4253,6 +4266,11 @@
         "wiki/facts/uk/The Perception Census.md"
       ]
     },
+    "White House / U.S. Federal Government": {
+      "seen_in": [
+        "wiki/facts/us/International Educational Policy.md"
+      ]
+    },
     "White House Office of Management and Budget (OMB)": {
       "seen_in": [
         "wiki/facts/us/OMB Uniform Guidance for Federal Awards.md"
@@ -4336,6 +4354,16 @@
     "及各地方教育行政部门": {
       "seen_in": [
         "wiki/facts/china/Zhongkao.md"
+      ]
+    },
+    "台湾地区教育部": {
+      "seen_in": [
+        "wiki/facts/east-asia/Taiwan White Paper on International Education for Primary and Secondary Schools.md"
+      ]
+    },
+    "台湾地区行政院": {
+      "seen_in": [
+        "wiki/facts/east-asia/Taiwan Higher Education Export Action Plan.md"
       ]
     },
     "国务院": {

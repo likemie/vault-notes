@@ -34,12 +34,10 @@ related_theories:
 related_methods:
   - "[[Global Comparative Approach]]"
   - "[[Semi-structured Interview]]"
-  - "[[Questionnaire]]"
   - "[[Documentary Analysis]]"
 related_instruments: []
 related_persons: []
-related_facts:
-  - "[[Zhongkao]]"
+related_facts: []
 related_arguments: []
 sources:
   - "[[sources/Resnik_2019_CSE|Resnik_2019_CSE]]"
@@ -53,7 +51,7 @@ title: "Argument_Resnik_2019_CSE"
 argument_key: "Argument_Resnik_2019_CSE"
 argument_display_title: "Struggling for recognition: Access to higher education through the International Baccalaureate"
 argument_kind: "journal-article"
-argument_related_count: 17
+argument_related_count: 15
 argument_related_level: 1
 argument_related_stars: "⭐"
 argument_related_color: "#dbeafe"
@@ -85,7 +83,7 @@ issuing_organization: ""
 > | **行动者网络理论**<br>[[Actor-Network Theory]] | 将科学知识、社会制度与教育项目视为人类与非人类异质要素克服阻力后结成的有序网络，网络规模与权力取决于能否持续招募并稳固新盟友（Latour, 1987; Law, 1992; Fenwick & Edwards, 2010）。 |
 > | **装配**<br>[[Assemblage]] | 区分作为庞大整体的 IB 全球网络与构成该网络的具体局部构型（如 DP–高等教育入学装配），用于追踪特定招生制度安排中异质要素的临时聚合、部分连接与断裂（Fenwick, 2011）。 |
 > | **转译**<br>[[Policy Translation]] | 界定实体之间相互连接、协商并改变彼此以成为网络组成部分的过程，例如将 DP 学生的学习技能转译为大学降低辍学率与提升留存率的解决方案（Law, 1992; Fenwick & Edwards, 2010）。 |
-> | **反方法论民族主义**<br>[[Methodological Nationalism]] | 批判将民族国家视为封闭静态比较单元的传统比较教育研究，主张将地方政府、学校协会与跨国区域办公室置于同一全球关系网络[[Zhongkao\|中考]]察（Robertson, 2010）。 |
+> | **反方法论民族主义**<br>[[Methodological Nationalism]] | 批判将民族国家视为封闭静态比较单元的传统比较教育研究，主张将地方政府、学校协会与跨国区域办公室置于同一全球关系网络中考察（Robertson, 2010）。 |
 
 > [!warrant]- 理论如何支撑论证
 > 传统比较教育往往把国家教育体制视为孤立的比较背景，难以解释同一个跨国课程项目何以在部分国家迅速普及而在另一些国家长期停滞。借助行动者网络理论的转译与装配概念，研究得以把大学招生办公室、高中文凭、全国统一入学考试、学生留存率研究报告与学校协会游说者放在同一分析平面上，追踪 IBO 如何通过重塑外部行动者的利益认知来招募盟友，并解释既有网络中的抗拒性实体如何阻断这种转译。
@@ -96,7 +94,7 @@ issuing_organization: ""
 > | 模块 | 材料与处理方式 |
 > |------|----------------|
 > | **全球比较取向**<br>[[Global Comparative Approach]] | 整合学校、省州、国家与全球四个分析层级，依据高教集权程度与 IB 学校增长模式的反差选取五国（美加分权且高速增长、阿智集权且停滞、西班牙混合制且稳步增长）展开宏观 ANT 比较。 |
-> | **半结构化访谈**<br>[[Semi-structured Interview]] | 2008 至 2011 年间在五国 63 所 IB 学校开展半结构化[[Questionnaire\|问卷]]访谈，并访谈 IBO 副总干事、三大区域办公室代表、各国 IB 学校协会理事长及省市与学区教育官员。 |
+> | **半结构化访谈**<br>[[Semi-structured Interview]] | 2008 至 2011 年间在五国 63 所 IB 学校开展半结构化问卷访谈，并访谈 IBO 副总干事、三大区域办公室代表、各国 IB 学校协会理事长及省市与学区教育官员。 |
 > | **文献与在线档案分析**<br>[[Documentary Analysis]] | 分析 IBO 在线政策文件、官网大学入学专栏、全球研究部发布的大学表现研究简报、西班牙国家官方公报法令（BOE-A-2010-7253）及 IBO 年度报告统计数据。 |
 
 > [!sample-panel]- 样本与材料快照

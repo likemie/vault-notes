@@ -9,22 +9,35 @@ subtype: policy
 region: "global"
 fact_region: "global"
 fact_kind: "policy"
-fact_related_count: 0
-fact_related_level: 0
-fact_related_stars: "☆"
+fact_related_count: 13
+fact_related_level: 1
+fact_related_stars: "⭐"
 fact_related_color: "#dbeafe"
 issuing_organization: "[[UNESCO]]"
 tags:
   - region/global
   - policy/international-education
   - theme/global-citizenship
-related_concepts: []
+related_concepts:
+  - "[[International Baccalaureate]]"
+  - "[[Champ]]"
+  - "[[Theory of Knowledge]]"
+  - "[[IB Learner Profile]]"
+  - "[[International-mindedness]]"
+  - "[[Cosmopolitanism]]"
+  - "[[Discourse]]"
+  - "[[Global Citizenship]]"
+  - "[[Paleoconservatism]]"
 related_theories: []
 related_methods: []
 related_instruments: []
-related_persons: []
-related_facts: []
-related_arguments: []
+related_persons:
+  - "[[Ian Hill]]"
+related_facts:
+  - "[[UNESCO]]"
+  - "[[Science Technology and Social Change Curriculum Pilot]]"
+related_arguments:
+  - "[[Argument_Peng_2023_TJE]]"
 confidence: medium
 status: draft
 created: 2026-12-14
@@ -35,7 +48,7 @@ updated: 2026-12-14
 
 > [!policy-context] 政策背景
 > - **起草与参与主体** 与[[UNESCO|联合国教科文组织]]（United Nations Educational, Scientific and Cultural Organization，UNESCO）相关的全球宣言文件；[[International Baccalaureate|国际文凭组织]]（International Baccalaureate Organization，IBO）核心领导者之一[[Ian Hill|伊恩·希尔]]（Ian Hill）曾以顾问委员会成员身份参与起草工作。[[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
-> - **教育场域位置** IBO 成为最早将《地球宪章》融入课程计划的教育机构，并在 2002 年报告中提出在[[Theory of Knowledge|知识论]]（Theory of Knowledge，TOK）、环境科学、技术与社会变迁、和平与冲突等学科领域探索应用该宪章。[[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
+> - **教育[[Champ|场域]]位置** IBO 成为最早将《地球宪章》融入课程计划的教育机构，并在 2002 年报告中提出在[[Theory of Knowledge|知识论]]（Theory of Knowledge，TOK）、环境[[Science Technology and Social Change Curriculum Pilot|科学、技术与社会变迁]]、和平与冲突等学科领域探索应用该宪章。[[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
 
 ---
 
@@ -62,7 +75,7 @@ updated: 2026-12-14
 > > IB 对《地球宪章》的背书集中暴露了培养“世界公民”还是“美国公民”的意识形态分歧。
 > >
 > > - **美国保守派批评者** 从四重角度猛烈抨击该宪章：财富再分配与免债被指为损害美国利益的“社会主义阴谋”；全球裁军被指削弱美国军事行动能力并威胁公民持枪权；普世人权条款被认为违背美国主流犹太-基督教原则；严格环保立法被指将损害美国就业与经济利益。[[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
-> > - **IB 与世界主义立场** 坚持人类社会面对生态危机与和平挑战需要跨国伦理承诺，并在 2006 年后以“国际情怀”这一去政治化话语继续推进共享地球与世界和平等课程主题。[[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
+> > - **IB 与[[Cosmopolitanism|世界主义]]立场** 坚持人类社会面对生态危机与和平挑战需要跨国伦理承诺，并在 2006 年后以“国际情怀”这一去政治化[[Discourse|话语]]继续推进共享地球与世界和平等课程主题。[[Argument_Peng_2023_TJE|(彭正梅等, 2023)]]
 
 ---
 

@@ -37,6 +37,7 @@ related_concepts:
   - "[[Value Neutrality]]"
   - "[[Educational Diplomacy]]"
   - "[[Development Education]]"
+  - "[[Global Perspectives]]"
   - "[[Study Abroad]]"
   - "[[International Baccalaureate]]"
   - "[[International Branch Campus]]"
@@ -53,10 +54,10 @@ related_concepts:
   - "[[Knowledge-Based Economy]]"
   - "[[Global Citizenship]]"
   - "[[Diversity Courses]]"
-  - "[[Necessary and Sufficient Conditions]]"
 related_theories:
   - "[[International Education Ideology Framework]]"
   - "[[Hegemony]]"
+  - "[[Four Quadrants of Educational Internationalization]]"
   - "[[Network Society]]"
   - "[[Human Capital Theory]]"
   - "[[Public Choice Theory]]"
@@ -83,11 +84,15 @@ related_facts:
   - "[[World Bank]]"
   - "[[OECD]]"
   - "[[EU]]"
+  - "[[Taiwan White Paper on International Education for Primary and Secondary Schools]]"
   - "[[Comparative and International Education Society]]"
   - "[[International School of Geneva]]"
+  - "[[International Educational Policy]]"
   - "[[Fulbright Program]]"
   - "[[Race to the Top]]"
-  - "[[National Education]]"
+  - "[[The Spring Grove School]]"
+  - "[[Putting the World into World-Class Education]]"
+  - "[[Taiwan Higher Education Export Action Plan]]"
 related_arguments: []
 sources:
   - "[[sources/Chiu_2012_JCST/Chiu_2012_JCST|Chiu_2012_JCST]]"
@@ -101,7 +106,7 @@ title: "Argument_Chiu_2012_JCST"
 argument_key: "Argument_Chiu_2012_JCST"
 argument_display_title: "全球化时代国际教育中的意识形态"
 argument_kind: "journal-article"
-argument_related_count: 64
+argument_related_count: 69
 argument_related_level: 6
 argument_related_stars: "💎💎"
 argument_related_color: "#fecdd3"
@@ -154,7 +159,7 @@ issuing_organization: ""
 > | **国家政策与安全案例** | 美国外国学生顾问协会（National Association of Foreign Student Advisers, NAFSA）收录的克林顿《国际教育政策》（NAFSA, 2000）、奥巴马 Start Talk 与《迈向巅峰》（US Department of Education, 2009）、加拿大联邦[[Educational Diplomacy\|高教外交]]软实力（Trilokekar, 2010）、日本课改新民族主义（Qi & Zhang, 2008）、[[Singapore National Education\|新加坡国民教育]]与全球校舍计划（Spring, 2004; Sidhu & Matthews, 2005）、英国教育与技能部（Department for Education and Skills, DfES）的《把世界纳入世界一流教育》（DfES, 2004, 2007）。 |
 > | **国际学校与课程案例** | 1866 年英国斯普林格罗夫学校（The Spring Grove School）及 1910—1924 年先驱国际学校（Sylvester, 2002）、[[United World Colleges\|联合世界书院]]、国际文凭组织（International Baccalaureate Organization, IBO）全球扩张与西方化争议（IBO, 2010; Van Oord, 2007）、香港市场导向国际学校（Yamato, 2003）。 |
 > | **国际组织与援助案例** | [[UNESCO\|联合国教科文组织]]的[[Education for All\|全民教育]]西方典范二元论与非洲传统世界观冲突（Lee & Friedrich, 2011; Avoseh, 2001）、[[World Bank\|世界银行]] EdInvest 贷款及发展中国家结构调整（Spring, 2004; Matthews & Sidhu, 2005）、[[OECD\|经济合作与发展组织]]与[[EU\|欧盟]]国家角色演变（Schuetze, 2006）。 |
-> | **台湾政策背景** | 台湾地区自 2008 年万马奔腾计划延续的高等教育输出行动计划（行政院, 2012）与台湾教育部《中小学国际教育白皮书》（教育部, 2011）。 |
+> | **台湾政策背景** | 台湾地区自 2008 年万马奔腾计划延续的高等教育输出行动计划（行政院, 2012）与台湾教育部《[[Taiwan White Paper on International Education for Primary and Secondary Schools\|中小学国际教育白皮书]]》（教育部, 2011）。 |
 
 ---
 
@@ -180,7 +185,7 @@ issuing_organization: ""
 > [!feature] 学校实务中的国际教育四类用法（Marshall, 2006）
 > - **[[Development Education|发展教育]]** 学校开展国际教育时将重心放在发展议题上所采用的称谓。
 > - **比较教育** 实务界常与国际教育混用。[[Michael Crossley|迈克尔·克罗斯利]]（Michael Crossley）与[[Patricia Broadfoot|帕特丽夏·布罗德富特]]（Patricia Broadfoot）区分了比较（将对象并置以寻找异同）与单国教育实践的描述、分析及建议；美国[[Comparative and International Education Society|比较与国际教育学会]]在会名中加入国际一词，正是为了凸显这一特质。欧文·爱泼斯坦（Erwin H. Epstein）、亚当斯（Adams）与泰森（Theisen）同样强调国际教育指各国教育的实际运作（杨深坑, 2009）。
-> - **全球教育** 将国际思维融入国内教育体制，源于对资源短缺、军备竞赛、移民、失业、通货膨胀与人口过剩等世界性议题的回应（Alger & Harf, 1984）。罗伯特·汉维（Robert G. Hanvey）界定其旨在学习跨国界问题以及生态、文化、经济、政治与科技跨系统互联关系，培养包含全球化意识、全球现况认知、跨文化认知、全球动态认识与人类抉择认知五向度的全球视野（Hanvey, 1976）。
+> - **全球教育** 将国际思维融入国内教育体制，源于对资源短缺、军备竞赛、移民、失业、通货膨胀与人口过剩等世界性议题的回应（Alger & Harf, 1984）。罗伯特·汉维（Robert G. Hanvey）界定其旨在学习跨国界问题以及生态、文化、经济、政治与科技跨系统互联关系，培养包含全球化意识、全球现况认知、跨文化认知、全球动态认识与人类抉择认知五向度的[[Global Perspectives|全球视野]]（Hanvey, 1976）。
 > - **[[Cosmopolitanism|世界主义]]** 指康拉德·冈内施（Konrad Gunesch）界定的个人文化认同形态，以及乌尔夫·汉纳茨（Ulf Hannerz）所指的对外部文化的理解力。
 
 > [!contrast-table] 国际教育、全球教育与教育国际化的区别
@@ -198,7 +203,7 @@ issuing_organization: ""
 > [!sub-claim] 2. 教育国际化覆盖高教与中小学四类活动，不能被窄化为招生或课程
 
 > [!term] 教育国际化的概念层级：中性过程与深层目的的分离
-> 教育国际化是学生从学习起点抵达学习目标（提升国际素养与发展国际态度）的中性活动过程；决定其价值方向的深层目的（最早体现为国际主义的促进世界秩序与和平福祉）则属于国际教育的意识形态范畴。从国际主义意识形态出发推行教育国际化，与单纯为了素养和态度目标开展教育国际化存在根本层级差别。尽管跨国教育交流历史悠久，但直至 20 世纪尤其是第二次世界大战后，教育国际化才成为各国教育体系的重要维度。修正潘迪特参考拜尔斯（Biles）与林德利（Lindley）所建的高等教育坐标后，教育国际化可沿国内—海外与国际学生—本国学生两轴划分为四个象限，同时覆盖高等教育与中小学（Pandit, 2009）。
+> 教育国际化是学生从学习起点抵达学习目标（提升国际素养与发展国际态度）的中性活动过程；决定其价值方向的深层目的（最早体现为国际主义的促进世界秩序与和平福祉）则属于国际教育的意识形态范畴。从国际主义意识形态出发推行教育国际化，与单纯为了素养和态度目标开展教育国际化存在根本层级差别。尽管跨国教育交流历史悠久，但直至 20 世纪尤其是第二次世界大战后，教育国际化才成为各国教育体系的重要维度。修正潘迪特参考拜尔斯（Biles）与林德利（Lindley）所建的高等教育坐标后，[[Four Quadrants of Educational Internationalization|教育国际化四象限]]沿国内—海外与国际学生—本国学生两轴划分为四个象限，同时覆盖高等教育与中小学（Pandit, 2009）。
 
 > [!figure]- 图1：教育国际化与国际教育的关系
 > ![](https://img.mylikemie.icu/sources/Chiu_2012_JCST/figures/Chiu_2012_JCST_Fig1_Internationalization_and_International_Education.jpg)
@@ -276,7 +281,7 @@ issuing_organization: ""
 > [!info] 民族主义的历史基底、忠诚结构松动与全球化反弹
 > - **民族国家体系与国家中心格局** [[Nationalism|民族主义]]在 19 世纪不断壮大，20 世纪伴随奥匈帝国与奥斯曼帝国解体及一战和平条约签署催生了大批独立民族国家；它表现为民众相信必须对民族国家承担责任并保持效忠的集体意识，常夹带民族优越感与对特有民族道德的歌颂，构成传统国际关系无政府状态与国家中心格局的基础（Shibata, 2005）。
 > - **现代有条件忠诚小社会的冲击** 社会学家斐迪南·滕尼斯（Ferdinand Tönnies）对比了两种忠诚结构：传统社会的忠诚扎根于群体高于个体的社区情感，现代社会则转向以社会满足自身需求为前提的有条件忠诚；不断壮大的有条件忠诚小社会持续冲击着国家中心的忠诚度与社会制度（Charon, 2009）。
-> - **全球化下的隐蔽反弹机制** 主权国家在全球化中依然是最主要的行动主体（Zambeta, 2005）；强国感到权力松动却不便公开对抗，转而借助国际教育政策释放更强烈的民族主义意图，一如冷战后不少国家将宗教制度化以重振国威（Robertson, 1992; Juergensmeyer, 1993; Robertson & White, 2003）。
+> - **全球化下的隐蔽反弹机制** 主权国家在全球化中依然是最主要的行动主体（Zambeta, 2005）；强国感到权力松动却不便公开对抗，转而借助[[International Educational Policy|国际教育政策]]释放更强烈的民族主义意图，一如冷战后不少国家将宗教制度化以重振国威（Robertson, 1992; Juergensmeyer, 1993; Robertson & White, 2003）。
 
 > [!row-contrast] 民族主义在各国政策与跨国机构中的表现
 > | 案例主体 | 政策或制度载体 | 意识形态核心诉求与语言 | [[Document\|文献]]依据 |
@@ -305,7 +310,7 @@ issuing_organization: ""
 >
 > - **早期先驱与国际和平运动期（1866—1924 年）**
 >
->   西方首所国际学校斯普林格罗夫学校 1866 年设立于如今英国希斯罗机场附近，随后 1910 年美国波士顿国际和平学校（后转型为世界和平基金会）、1921 年诺贝尔文学奖诗人拉宾德拉纳特·泰戈尔（Rabindranath Tagore）在加尔各答附近创办的桑蒂尼克坦国际学校、1921 年丹麦国际民众高等学校以及 1924 年服务国际联盟子女的日内瓦国际学校与战后纽约联合国国际学校相继出现，均带浓厚和平与国际主义色彩（Sylvester, 2002）。
+>   西方首所国际学校[[The Spring Grove School|斯普林格罗夫学校]] 1866 年设立于如今英国希斯罗机场附近，随后 1910 年美国波士顿国际和平学校（后转型为世界和平基金会）、1921 年诺贝尔文学奖诗人拉宾德拉纳特·泰戈尔（Rabindranath Tagore）在加尔各答附近创办的桑蒂尼克坦国际学校、1921 年丹麦国际民众高等学校以及 1924 年服务国际联盟子女的日内瓦国际学校与战后纽约联合国国际学校相继出现，均带浓厚和平与国际主义色彩（Sylvester, 2002）。
 >
 > - **规模剧增与概念外延扩大期（1964—2000 年代）**
 >
@@ -330,7 +335,7 @@ issuing_organization: ""
 > - **全球化的资本主义逐利逻辑** 依赖不受限制的资本主义市场操作追逐利润，其市场运行机制对民主原则构成根本威胁。
 
 > [!case] 三项案例：国际学校与 IB 如何从理想走向实用
-> - **斯普林格罗夫学校（1866—1889 年）：首所国际学校的 23 年拉锯** 位于如今英国希斯罗机场附近，首年招收 80 名来自法、德、意、西、葡、美、印度、巴西、智利、尼加拉瓜十国富裕家庭的学生，不限国籍、宗教与种族。学校课程具备三项特色：借物理科学与数学训练推理习惯、强化语文教育、推动国际主义。这所学校运作 23 年后于 1889 年关闭，全程呈现国内教育体系传统目标与国际教育为学生进入全球社会做准备之间的持续拉锯（Sylvester, 2002）。
+> - **[[The Spring Grove School|斯普林格罗夫学校]]（1866—1889 年）：首所国际学校的 23 年拉锯** 位于如今英国希斯罗机场附近，首年招收 80 名来自法、德、意、西、葡、美、印度、巴西、智利、尼加拉瓜十国富裕家庭的学生，不限国籍、宗教与种族。学校课程具备三项特色：借物理科学与数学训练推理习惯、强化语文教育、推动国际主义。这所学校运作 23 年后于 1889 年关闭，全程呈现国内教育体系传统目标与国际教育为学生进入全球社会做准备之间的持续拉锯（Sylvester, 2002）。
 > - **国际文凭（IB）的扩张与理想／实用两难** IBO 会员校自 1970 年 20 所增至 2012 年覆盖 143 国 3,459 所、学生达 1,044,000 人；总部位于瑞士日内瓦，并在英国巴斯、中国北京、卡迪夫、印度孟买、美国纽约、新加坡、澳洲悉尼、日本东京与加拿大温哥华设有分部（IBO, 2010）。IB 初创偏重意识形态型并沿用法国前教育部长埃德加·富尔（Edgar Faure）倡导的学会学习理念（Fox, 1998），如今却日趋实用化并常遭文化帝国主义批评。范奥德（Lodewijk Van Oord）从教育目标、课程内容与知识论三层面点出三重症结：①课程虽渐国际化，西方思想仍是知识论基石，实质偏向面向赴西方发展学生的西方自由课程；②真正促进国际了解的是国际学校多元环境，而非课程本身；③推动非西方知识向西方化转型（Van Oord, 2007）。IB 由此陷入实用主义（为获西方大学承认文凭须西方化）与理想主义（倡导多元文化）的结构两难（Taylor & Porath, 2006）。
 > - **香港国际学校与全球新游民小社会** 高度全球化主义者（hyperglobalist）预言全球经济将分化出新赢家与新输家，接受优质国际教育者成为牧本（Makimoto）与曼纳斯（Manners）笔下新游牧时代的全球新游民（[[Third Culture Kids|global nomads]]）与第三文化孩童（third culture kids）（Anttila-Muilu, 2004; Langford, 1998）。大和（Yoko Yamato）研究香港国际学校发现，市场导向下中产阶层尤其专业阶层家庭持续涌入，借国际教育培育子女未来赴海外工作的能力，国际学校据此建立起满足流动人口需求的封闭小社会，标志国际教育由和平理想全面转向培养跨文化能力的工具理念（Yamato, 2003）。
 
@@ -371,7 +376,7 @@ issuing_organization: ""
 > | **宏观结构后果** | 招生市场竞争成为大学核心国际化策略，催生区域高教枢纽争夺 | 各国虽有历史与政治差异，教育体系长期呈现日益相似的跨国趋同 |
 
 > [!case] 两项案例：英新两国的教育市场战略
-> - **英国教育与技能部（DfES）：教育霸权与双层伙伴关系策略** 英国教育与技能部在学校国际教育政策文件《把世界纳入世界一流教育》及其 2007 更新案中将自身定位为教育霸权，与教育弱国的国际教育视野形成鲜明反差（DfES, 2004, 2007）。其所谓伙伴关系暗含双层算计：对欧盟伙伴采取联合策略，旨在凝聚强有力教育势力与美国抗衡；对发展中国家采取世界体系策略，意在建立核心国家生产教育、边缘国家购买教育的国际市场分工，全面印证市场全球主义逻辑。
+> - **英国教育与技能部（DfES）：教育霸权与双层伙伴关系策略** 英国教育与技能部在学校国际教育政策文件《[[Putting the World into World-Class Education|把世界纳入世界一流教育]]》及其 2007 更新案中将自身定位为教育霸权，与教育弱国的国际教育视野形成鲜明反差（DfES, 2004, 2007）。其所谓伙伴关系暗含双层算计：对欧盟伙伴采取联合策略，旨在凝聚强有力教育势力与美国抗衡；对发展中国家采取世界体系策略，意在建立核心国家生产教育、边缘国家购买教育的国际市场分工，全面印证市场全球主义逻辑。
 > - **新加坡全球校舍计划** 为在新[[Knowledge-Based Economy|知识经济]]竞争中占据先机，新加坡推出全球校舍计划，核心目标在于推动该国跃居知识经济大国与亚洲大学教育中枢，大规模吸引国际学生就读（Sidhu & Matthews, 2005）。
 
 > [!sub-claim] 2. 世界主义既制衡市场趋同，也在教育援助与国内政治中屡遭霸权质疑
@@ -387,7 +392,7 @@ issuing_organization: ""
 
 > [!case] 三项案例：国际援助失衡与美国本土抵制
 > - **UNESCO [[Education for All|全民教育]]（Education for All, EFA）二元设计与非洲传统世界观的冲突** 李（Moosung Lee）与汤姆·弗里德里希（Tom Friedrich）剖析 UNESCO 推行的全民教育（EFA）政策指出，其二元论设计实质要求南方跟随西方，将西方政府与经济视作唯一典范（Lee & Friedrich, 2011）。阿沃塞（Mejai B. M. Avoseh）对照指出，许多非洲南方国家的世界观植根于精神世界与人类关系的深层关联性，认为人人皆负有教与学的责任，尤其应当照顾弱者以协调个人与社会利益；这与强调权利、财富、自我追求及强权即公理的西方主流价值格格不入（Avoseh, 2001）。
-> - **世界银行 EdInvest 计划与强弱国结构调整的不对称** [[World Bank|世界银行]]是全球最强大的外部教育资助者，其教育贷款大多流向 19 或 20 世纪的前殖民地国家，旨在经由贷款持续强化西方教育结构与方法。世行名为 EdInvest 的教育援助计划试图将民族国家改造为新自由主义国家，直接助推全球消费社会一致化（Spring, 2004）。跨国[[Case Study|个案研究]]进一步显示出鲜明不对称：世界强国的国家教育体系并未走向分权化，反而更紧密地服务于本国经济社会目的；发展中国家却被迫接受结构性调整，削弱本国政府对[[National Education|国民教育]]的影响力（Matthews & Sidhu, 2005）。
+> - **世界银行 EdInvest 计划与强弱国结构调整的不对称** [[World Bank|世界银行]]是全球最强大的外部教育资助者，其教育贷款大多流向 19 或 20 世纪的前殖民地国家，旨在经由贷款持续强化西方教育结构与方法。世行名为 EdInvest 的教育援助计划试图将民族国家改造为新自由主义国家，直接助推全球消费社会一致化（Spring, 2004）。跨国[[Case Study|个案研究]]进一步显示出鲜明不对称：世界强国的国家教育体系并未走向分权化，反而更紧密地服务于本国经济社会目的；发展中国家却被迫接受结构性调整，削弱本国政府对国民教育的影响力（Matthews & Sidhu, 2005）。
 > - **美国犹他州公立学校 IB 课程补助争议** 当美国犹他州投票拟增加财政补助以支持更多公立学校开设 IB 课程时，州参议员玛格丽特·戴顿（Margaret Dayton）公开反对并直陈：“我们要的是一个知道在全球竞争中该如何作的美国公民，而不是要一个全球公民”（Parker, 2008），鲜明呈现出世界主义的非国家中心理想在国内政治场域遭遇民族主义强势反弹的现实。
 
 ---
@@ -438,7 +443,7 @@ issuing_organization: ""
 > [!policy-context] 台湾国际教育政策背景与实践需要
 > - **发布主体** 台湾行政院与台湾教育部。
 > - **适用对象** 高等教育、技职教育与中小学各级学校及教育者。
-> - **政策举措** 行政院将源自 2008 年万马奔腾计划的高等教育输出—扩大招收境外学生行动计划列为重点服务业，每年编列新台币 13 亿余元，以精进在台留学友善环境与强化台湾高等教育优势营销两大主轴推动高教国际化（行政院, 2012）；教育部则于 2011 年 4 月 20 日发布《中小学国际教育白皮书》，自 2012 年起实施两个五年计划，旨在扎根培育二十一世纪国际化人才（教育部, 2011）。
+> - **政策举措** 行政院将源自 2008 年[[Taiwan Higher Education Export Action Plan|万马奔腾计划]]的[[Taiwan Higher Education Export Action Plan|高等教育输出—扩大招收境外学生行动计划]]列为重点服务业，每年编列新台币 13 亿余元，以精进在台留学友善环境与强化台湾高等教育优势营销两大主轴推动高教国际化（行政院, 2012）；教育部则于 2011 年 4 月 20 日发布《中小学国际教育白皮书》，自 2012 年起实施两个五年计划，旨在扎根培育二十一世纪国际化人才（教育部, 2011）。
 > - **实践指向** 随着各级教育者全面接触国际教育业务，运用坐标架构区分各类素材所使用的特定语言、文字与符号，有助于在权力不平等的国际关系中辨明他方真实意图并采取有利行动。
 
 ---

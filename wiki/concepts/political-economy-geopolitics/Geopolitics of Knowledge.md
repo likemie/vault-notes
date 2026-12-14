@@ -6,7 +6,7 @@ aliases:
 summary: "围绕知识生产、流动、控制和利用展开的地缘政治竞争形态，用于分析高等教育、科研和技术如何成为国际权力关系的一部分。"
 type: concept
 domain: "political-economy-geopolitics"
-related_count: 100
+related_count: 102
 related_level: 10
 related_stars: "💎💎💎⭐"
 related_color: "#ddd6fe"
@@ -34,6 +34,7 @@ related_concepts:
   - "[[Soft Power]]"
   - "[[Multiplicity]]"
   - "[[Neoliberalism]]"
+  - "[[Internationalism]]"
   - "[[Cosmopolitanism]]"
   - "[[Student Mobility]]"
   - "[[Flow]]"
@@ -101,6 +102,7 @@ related_persons:
   - "[[Doreen Massey]]"
   - "[[Sami Moisio]]"
 related_facts:
+  - "[[International Educational Policy]]"
   - "[[Horizon 2020 SSH Integration]]"
   - "[[Academic Ranking of World Universities]]"
   - "[[Australia in the Asian Century White Paper]]"
@@ -125,7 +127,7 @@ related_arguments:
 confidence: medium
 status: draft
 created: '2026-05-07'
-updated: 2026-12-13
+updated: 2026-12-14
 ---
 
 ---
@@ -139,7 +141,7 @@ updated: 2026-12-13
 > [!boundary]- 概念边界
 > - **不等于[[Classical Geopolitics\|古典地缘政治]]** 古典地缘政治以领土控制、军事力量和民族国家为中心；GPK 关注[[Relational Space\|关系性空间]]构型，核心维度是政治想象、全球连接性和[[Knowledge-Based Economization\|知识经济化]]（Thompson & Parreira do Amaral, 2022, pp.9–11）。
 > - **不等于地缘经济学（geoeconomics）** 地缘经济学强调贸易、投资和市场逻辑，与 GPK 共享经济竞争关注但较少涉及[[Knowledge Production\|知识生产]]的政治和[[Epistemology\|认识论]]维度（Thompson & Parreira do Amaral, 2022, p.11）。
-> - **不限于[[International Education\|国际教育]]政策** GPK 渗透到认识论治理（研究资助分配机制）和主体性生产的微观层面，远超出国际教育政策范畴。
+> - **不限于[[International Education\|国际教育]]政策** GPK 渗透到认识论治理（研究资助分配机制）和主体性生产的微观层面，远超出[[International Educational Policy|国际教育政策]]范畴。
 
 ---
 
@@ -188,7 +190,7 @@ updated: 2026-12-13
 >   以不断增长的政府投资为支撑，侧重国内能力建设而非全球扩张。国家尺度和全球尺度活动相互强化，形成循环效应
 
 > [!phase] 第二阶段（2015 至今）：西方的部分[[Deglobalization|去全球化]]与中美脱钩
-> 不均衡但广泛的西方对跨境连接的反弹，由双重因素触发：（a）长期殖民秩序的侵蚀和全球[[Multiplicity\|多重性]]的增长——包括中国和全球南方大部分地区的崛起；（b）欧美人口的[[Neoliberalism|新自由主义]]贫困化催生了民粹政治。规范国际主义和[[Cosmopolitanism|世界主义]]让位于单一国家认同论、多边主义削弱、本土主义反移民（包括跨境[[Student Mobility|学生流动]]），以及美国推动的中美在政治经济-技术-科学-大学领域关系的部分破裂（[[Argument_Marginson_2025_ECNUROE\|Marginson, 2025, pp. 22–23]]）。
+> 不均衡但广泛的西方对跨境连接的反弹，由双重因素触发：（a）长期殖民秩序的侵蚀和全球[[Multiplicity\|多重性]]的增长——包括中国和全球南方大部分地区的崛起；（b）欧美人口的[[Neoliberalism|新自由主义]]贫困化催生了民粹政治。规范[[Internationalism|国际主义]]和[[Cosmopolitanism|世界主义]]让位于单一国家认同论、多边主义削弱、本土主义反移民（包括跨境[[Student Mobility|学生流动]]），以及美国推动的中美在政治经济-技术-科学-大学领域关系的部分破裂（[[Argument_Marginson_2025_ECNUROE\|Marginson, 2025, pp. 22–23]]）。
 >
 > 这一阶段证实了 Massey 的核心洞见：试图通过[[Discourse|话语]]或强力"固定"空间的策略最终都"逃避了空间的挑战——即空间作为多重性"（[[Argument_Marginson_2025_ECNUROE\|Marginson, 2025, p. 6]]）。英美全球化最终无法维持其同质化控制——"每个空间最终都会部分地从那些使用它的人手中逃脱"（Lefebvre, 1991, p. 26, cited in [[Argument_Marginson_2025_ECNUROE\|Marginson, 2025, p. 12]]）。
 
